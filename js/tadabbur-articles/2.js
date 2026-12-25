@@ -5047,6 +5047,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:72": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Beginning Told Second",
+          "bn": "শুরুর কথা এল পরে"
+        },
+        "p": [
+          {
+            "en": "Wa-idh qataltum nafsan: and when you killed a soul. By the time these words are recited, the cow has already been described, found and slaughtered (2:67 to 2:71). Yet al-Baghawi says plainly that this is the beginning of the story, even though it comes later in the recitation. Al-Qurtubi reads it the same way and spells out the order he understands: when you killed a soul and disputed over it, Musa (AS) said, Allah commands you to do such and such. He compares the opening of al-Kahf (18:1 and 18:2), where a word recited later belongs earlier in the sense.",
+            "bn": "ওয়া ইয কাতালতুম নাফসা: আর যখন তোমরা একজন মানুষকে হত্যা করলে। এ কথায় পৌঁছানোর আগেই গরুর বর্ণনা, খোঁজ আর জবাই সব শেষ (২:৬৭ থেকে ২:৭১)। অথচ বাগাভী সোজা বলেন, কাহিনির শুরু এখানেই, যদিও তিলাওয়াতে এটি পরে এসেছে। কুরতুবীও এভাবেই পড়েন, আর তাঁর বোঝা ক্রমটা সাজিয়ে দেন: তোমরা একজনকে হত্যা করে তা নিয়ে বিবাদ করলে, তখন মূসা (আঃ) বললেন, আল্লাহ তোমাদের অমুক আদেশ দিচ্ছেন। তিনি সূরা কাহফের শুরুর সঙ্গে মেলান (১৮:১ ও ১৮:২), সেখানেও পরে পড়া একটি শব্দ অর্থের দিক থেকে আগের।"
+          },
+          {
+            "en": "In his note on 2:67 al-Qurtubi leaves a second possibility standing. The order of events may simply match the order of recitation: they were told to slaughter the cow and did so, then the killing took place, and they were told to strike the dead man with part of her. What makes the first view possible, he says, is that the word 'and' does not by itself impose a sequence.",
+            "bn": "২:৬৭ আয়াতের আলোচনায় কুরতুবী আরেকটা সম্ভাবনাও খোলা রাখেন। হতে পারে, তিলাওয়াতের ক্রম আর ঘটনার ক্রম একই। আগে গরু জবাইয়ের আদেশ এল, তারা জবাইও করল। তারপর হত্যার ঘটনাটা ঘটল, আর গরুর একটা অংশ দিয়ে নিহতকে আঘাত করতে বলা হলো। প্রথম মতটা কেন সম্ভব, সে কারণও তিনি দেন: 'আর' শব্দটা একা কোনো আগে-পরে ঠিক করে দেয় না।"
+          },
+          {
+            "en": "Why tell it in this order at all? Ma'arif al-Qur'an, in a note that covers 2:72 and 2:73 together, offers a reason. The passage is bringing out wrongs, and there are two here: a killing that people then tried to hide, and needless objections to a command of Allah. Told in order of time, the second might have looked like a mere ending to the first. Told this way, each of them stands as a charge of its own.",
+            "bn": "তাহলে এভাবে সাজিয়ে বলা কেন? মাআরিফুল কুরআন ২:৭২ ও ২:৭৩ আয়াতের একসঙ্গে করা আলোচনায় একটা কারণ দেখায়। এই অংশের উদ্দেশ্য অন্যায়গুলো তুলে ধরা, আর এখানে অন্যায় দুটি। এক, হত্যা করে তা লুকানোর চেষ্টা। দুই, আল্লাহর আদেশ নিয়ে অকারণ আপত্তি। সময়ের ক্রমে বললে দ্বিতীয়টাকে প্রথমটার লেজ মনে হতে পারত। এভাবে বলায় দুটোই আলাদা আলাদা অভিযোগ হয়ে দাঁড়ায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "You Killed, Said to Many",
+          "bn": "একজনের খুন, সম্বোধন সবাইকে"
+        },
+        "p": [
+          {
+            "en": "Both verbs are plural: qataltum, you killed, and iddara'tum, you disputed. At-Tabari paraphrases the opening as an address: and remember, O Children of Israel, when you killed a soul. Further on he says that Allah spoke these words to the descendants of those people, to the children who remained of them. As-Sa'di reads it as a reminder too: remember what happened to you with Musa (AS), when you killed someone and fell out over who had killed him.",
+            "bn": "দুটি ক্রিয়াই বহুবচন: কাতালতুম, তোমরা হত্যা করলে, আর ইদ্দারা'তুম, তোমরা বিবাদ করলে। তাবারী শুরুটাকে সম্বোধন হিসেবে খুলে বলেন: হে বনী ইসরাঈল, মনে করো, যখন তোমরা একজনকে হত্যা করেছিলে। একটু পরে তিনি বলেন, আল্লাহ কথাটা বলেছেন সেই লোকদের বংশধরদের, তাদের রয়ে যাওয়া সন্তানদের। সা'দীও একে স্মরণ করানো হিসেবেই পড়েন: মূসা (আঃ)-এর সঙ্গে তোমাদের কী ঘটেছিল মনে করো, যখন একজনকে হত্যা করে তোমরা তার হত্যাকারী নিয়ে বিবাদে জড়ালে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes one killing and the quarrel after it, among one group of people in one age. It licenses nothing against any Jewish person or any living community, and it makes no one today answerable for that death. No bearer of burdens bears the burden of another (6:164). The Qur'an does not name the killer, nor the one killed. It says nafsan, a soul, and leaves the reader with the deed and with what was done to hide it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি এক যুগের এক দল মানুষের মধ্যে একটি হত্যা আর তার পরের বিবাদের কথা বলে। কোনো ইহুদি মানুষ বা আজকের কোনো সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই। সেই মৃত্যুর দায়ও আজকের কারও উপর এতে বর্তায় না। কোনো বোঝা বহনকারী অন্যের বোঝা বইবে না (৬:১৬৪)। কুরআন হত্যাকারীর নাম বলে না, নিহতের নামও বলে না। শুধু বলে নাফসান, একটি প্রাণ। পাঠকের সামনে থাকে কাজটা, আর সেটা লুকাতে যা করা হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Iddara'tum: Dispute or Deflection",
+          "bn": "ইদ্দারা'তুম: বিবাদ, না দায় ঠেলা"
+        },
+        "p": [
+          {
+            "en": "The word at the centre is fa-iddara'tum fiha. At-Tabari, al-Qurtubi and al-Baghawi all say it was originally tadara'tum: the ta was merged into the dal, and an alif was brought in at the front. At-Tabari compares iddaraku in 7:38, and al-Baghawi compares iththaqaltum in 9:38. At-Tabari derives it from dar', and what dar' means here is answered in two ways.",
+            "bn": "আয়াতের কেন্দ্রে আছে ফাদ্দারা'তুম ফীহা। তাবারী, কুরতুবী ও বাগাভী তিনজনই বলেন, শব্দটা আসলে ছিল তাদারা'তুম। তা অক্ষরটি দাল অক্ষরে মিশে গেছে, আর সামনে একটি আলিফ আনা হয়েছে। তাবারী মিল দেখান ৭:৩৮ আয়াতের ইদ্দারাকূর সঙ্গে, বাগাভী ৯:৩৮ আয়াতের ইসসাকালতুমের সঙ্গে। তাবারী বলেন, মূল শব্দটা দারউন। এখানে তার মানে কী, এর উত্তর আছে দুই রকম।"
+          },
+          {
+            "en": "At-Tabari puts one sense first: you differed and disputed. He takes dar' as crookedness, and brings lines of poetry for it, explaining one of them as someone crooked and difficult. Mujahid glosses the word as ikhtalaftum, you differed; al-Baghawi gives the same from Ibn 'Abbas (RA) as well, and Ibn Kathir opens his note by reporting that al-Bukhari explained it so. 'Ata' al-Khurasani and ad-Dahhak say you argued with one another over it.",
+            "bn": "তাবারী আগে রাখেন একটি অর্থ: তোমরা মতভেদ করলে, ঝগড়া করলে। দারউন তাঁর কাছে বক্রতা। প্রমাণ হিসেবে তিনি কবিতার লাইন আনেন, আর একটির ব্যাখ্যায় বলেন, এর মানে বাঁকা ও কঠিন স্বভাবের লোক। মুজাহিদ বলেন ইখতালাফতুম, তোমরা মতভেদ করলে। বাগাভী ইবন আব্বাস (রাঃ) থেকেও একই অর্থ আনেন। ইবন কাসীর তাঁর আলোচনা শুরুই করেন এ কথা দিয়ে যে বুখারী শব্দটার এই ব্যাখ্যা দিয়েছেন। আতা আল-খুরাসানী ও দাহহাক বলেন, তোমরা এ নিয়ে একে অন্যের সঙ্গে তর্কে জড়ালে।"
+          },
+          {
+            "en": "The other sense is tadafa'tum, you pushed it at one another. At-Tabari reports it with the words 'it has been said', from dara'a, to ward off, as in 24:8, where punishment is warded off. Al-Baghawi names ar-Rabi' ibn Anas for it and explains: each of you shifted it to the other, everyone pushing it away from himself. At-Tabari finds the two senses close, because what those people pushed away was the killing, each party denying that it was the killer. As-Sa'di uses both words together, and the Muyassar joins the two ideas in one sentence.",
+            "bn": "অন্য অর্থটি তাদাফা'তুম, তোমরা দায়টা একে অন্যের দিকে ঠেলে দিলে। তাবারী এটি আনেন 'বলা হয়েছে' কথাটি দিয়ে। এর উৎস দারাআ, দূরে সরানো, যেমন ২৪:৮ আয়াতে শাস্তি সরিয়ে দেওয়ার কথা আছে। বাগাভী এ মতে রাবী ইবন আনাসের নাম নেন আর বুঝিয়ে দেন: তোমরা একজন আরেকজনের উপর চাপাচ্ছিলে, প্রত্যেকে নিজের গা থেকে ঝেড়ে ফেলছিল। তাবারীর চোখে অর্থ দুটি কাছাকাছি। কারণ তারা যা ঠেলছিল তা ওই হত্যাই, প্রতিটি পক্ষ বলছিল আমরা হত্যাকারী নই। সা'দী দুটি শব্দই পাশাপাশি ব্যবহার করেন, আর মুয়াসসার এক বাক্যে দুটি ভাবই ধরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No, You Killed Him",
+          "bn": "না, তোমরাই মেরেছ"
+        },
+        "p": [
+          {
+            "en": "Ibn Jurayj puts the quarrel into two lines. In Ibn Kathir's wording, some of them said, you killed him, and others said, no, it was you who killed him. Qatadah speaks of every tribe making accusations until the evil between them grew grave. As-Sa'di says the matter swelled, and great harm was close to breaking out among them, but for Allah making it clear. In none of these lines does anyone say what he knows.",
+            "bn": "ইবন জুরাইজ ঝগড়াটাকে দুটি বাক্যে ধরেন। ইবন কাসীরের ভাষায়, একদল বলল, তোমরা তাকে মেরেছ, অন্যদল বলল, না, তোমরাই মেরেছ। কাতাদা বলেন, প্রতিটি গোত্র অভিযোগ তুলছিল, শেষে তাদের মধ্যে অনিষ্ট ভয়ানক হয়ে উঠল। সা'দী বলেন, ব্যাপারটা এত দূর গড়াল যে আল্লাহ স্পষ্ট করে না দিলে তাদের মধ্যে বড় একটা অঘটন ঘটে যাওয়ার উপক্রম হয়েছিল। এসব কথার কোনোটিতে কেউ বলছে না, সে নিজে কী জানে।"
+          },
+          {
+            "en": "Longer accounts surround the scene. Al-Qurtubi counts two opinions on the motive, a daughter whose cousin was refused her hand, or the inheritance. These are Israelite reports. On 2:67 Ibn Kathir says that such versions appear to be taken from the books of the Children of Israel, and may be passed on but are neither affirmed nor denied, nor relied on except where they agree with the truth we hold. The Qur'an itself gives no motive. The story of the cow is told in the article on 2:67 to 2:71.",
+            "bn": "ঘটনাটাকে ঘিরে লম্বা লম্বা বর্ণনা আছে। হত্যার কারণ নিয়ে কুরতুবী দুটি মত গোনেন। হয় মেয়ের জন্য, চাচাতো ভাই যাকে বিয়ে করতে চেয়ে ফিরে গিয়েছিল। নয় মিরাসের জন্য। এগুলো ইসরাঈলি বর্ণনা। ২:৬৭ আয়াতে ইবন কাসীর বলেন, দেখে মনে হয় এগুলো বনী ইসরাঈলের কিতাব থেকে নেওয়া। এগুলো বর্ণনা করা চলে, কিন্তু সত্যও বলা হয় না, মিথ্যাও বলা হয় না। আমাদের কাছে যা সত্য, তার সঙ্গে না মিললে এগুলোর উপর ভরসাও করা হয় না। কুরআন নিজে কোনো কারণ বলে না। গরুর কাহিনি আছে ২:৬৭ থেকে ২:৭১ আয়াতের নিবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Partner Without Quarrel",
+          "bn": "যে শরিক ঝগড়া করেননি"
+        },
+        "p": [
+          {
+            "en": "To show how dar' is used, at-Tabari cites a report about as-Sa'ib (RA), who had once been the Prophet's ﷺ partner. Its wordings differ. In Abu Dawud's collection (4836), where he gives no grading and the chain runs through as-Sa'ib's unnamed guide, as-Sa'ib says: \"I came to the Prophet (ﷺ). The people began to praise me and make a mention of me. The Messenger of Allah (ﷺ) said: I know you, that is, he knew him. I said: My father and mother be sacrificed for you! you were my partner and how good a partner ; you neither disputed nor quarrelled.\"",
+            "bn": "দারউন শব্দটার ব্যবহার দেখাতে তাবারী একটি বর্ণনা আনেন সাইব (রাঃ)-কে নিয়ে, যিনি একসময় নবী ﷺ-এর শরিক ছিলেন। বর্ণনাটির ভাষা একেক জায়গায় একেক রকম। আবু দাউদের সংকলনে (৪৮৩৬) তিনি কোনো মান উল্লেখ করেননি, আর সনদে আছেন সাইব (রাঃ)-এর এক পথপ্রদর্শক, যাঁর নাম বলা হয়নি। সেখানে সাইব (রাঃ) বলেন: \"আমি নবী ﷺ-এর কাছে এলাম। লোকেরা আমার প্রশংসা করতে লাগল, আমার কথা বলতে লাগল। রাসূলুল্লাহ ﷺ বললেন: আমি তাকে তোমাদের চেয়ে বেশি চিনি। আমি বললাম: আপনি সত্য বলেছেন, আমার মা-বাবা আপনার জন্য কুরবান হোক! আপনি আমার শরিক ছিলেন, আর কত ভালো শরিক ছিলেন! আপনি না বিরোধ করতেন, না ঝগড়া।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The Arabic behind 'you neither disputed' is la tudari. At-Tabari explains it as not opposing your companion and partner, not contending with him, not dealing with him in ill will. The report belongs to the word, not to the killing. Yet the two scenes sit well side by side: people pushing a death onto one another, and a man remembered because he never dealt with his partner that way. The same root has a better use elsewhere. In 13:22 and 28:54 it praises those who push back evil with good. There the thing pushed away is the harm, not the blame.",
+            "bn": "'বিরোধ করতেন না' কথাটার আরবি লা তুদারী। তাবারী এর অর্থ করেন: নিজের সঙ্গী ও শরিকের বিরোধিতা না করা, তার সঙ্গে ঝগড়া না করা, তার সঙ্গে মন্দ আচরণে না জড়ানো। বর্ণনাটি শব্দটাকে বোঝায়, হত্যার ঘটনাকে নয়। তবু দুটি ছবি পাশাপাশি রাখলে অনেক কিছু চোখে পড়ে। একদিকে মানুষ একটা মৃত্যুর দায় একে অন্যের উপর ঠেলছে। অন্যদিকে একজনকে মনে রাখা হয়েছে, কারণ শরিকের সঙ্গে তিনি কখনো এমন করেননি। একই ধাতু কুরআনে ভালো কাজেও আসে। ১৩:২২ ও ২৮:৫৪ আয়াতে তাদের প্রশংসা আছে, যারা ভালো দিয়ে মন্দকে সরিয়ে দেয়। সেখানে সরানো হয় ক্ষতিটাকে, দোষটাকে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mukhrij: What Allah Brings Out",
+          "bn": "মুখরিজ: আল্লাহ যা বের করেন"
+        },
+        "p": [
+          {
+            "en": "Then the verse turns from them to Him: wa-Allahu mukhrijun ma kuntum taktumun. Al-Qurtubi reads it as a subject and its predicate, with 'what you were concealing' as the object of mukhrij. Al-Baghawi glosses mukhrij as muzhir, one who makes a thing appear. At-Tabari says mu'lin: Allah makes public what you were keeping secret. Bringing out, he explains, here means showing a thing to those from whom it was hidden, as in 27:25, where Allah brings out what is hidden in the heavens and the earth. It was hidden from people, never from Him.",
+            "bn": "এরপর আয়াতটি তাদের দিক থেকে তাঁর দিকে ফেরে: ওয়াল্লাহু মুখরিজুম মা কুনতুম তাকতুমূন। কুরতুবী একে স্বতন্ত্র একটি বাক্য হিসেবে পড়েন। আল্লাহ বের করে দেন, আর যা বের করে দেন তা হলো 'তোমরা যা লুকাচ্ছিলে'। বাগাভী মুখরিজের অর্থ করেন মুযহির, যিনি প্রকাশ করেন। তাবারী বলেন মু'লিন: তোমরা যা গোপন রাখছিলে, আল্লাহ তা সবার সামনে আনেন। তাঁর ব্যাখ্যায় বের করা মানে এখানে যাদের কাছে বিষয়টা গোপন ছিল তাদের দেখিয়ে দেওয়া। যেমন ২৭:২৫ আয়াতে আছে, আল্লাহ আসমান ও জমিনের লুকানো জিনিস বের করেন। ব্যাপারটা গোপন ছিল মানুষের কাছে, তাঁর কাছে কখনোই নয়।"
+          },
+          {
+            "en": "Who was doing the hiding? Al-Baghawi answers in the singular: the killer was concealing the killing. At-Tabari widens it. The killer hid it, and so did those who knew of it among the people who sided with him, until Allah showed it to those who did not know. Ma'arif al-Qur'an likewise speaks of supporters who wanted the crime hidden and so began accusing different people. The verse itself says only: you were concealing.",
+            "bn": "লুকাচ্ছিল কে? বাগাভীর উত্তর একবচনে: হত্যাকারী হত্যার কথা লুকাচ্ছিল। তাবারী পরিধি বাড়ান। হত্যাকারী লুকিয়েছিল, আর তার পক্ষের যারা জানত তারাও লুকিয়েছিল। শেষে আল্লাহ তা দেখিয়ে দিলেন তাদের, যারা জানত না। মাআরিফুল কুরআনও বলে, হত্যাকারীর কিছু সমর্থক ছিল যারা অপরাধটা ঢাকতে চেয়েছিল, আর তাই নানাজনের উপর দোষ দিতে শুরু করেছিল। আয়াত নিজে শুধু এটুকু বলে: তোমরা লুকাচ্ছিলে।"
+          },
+          {
+            "en": "The same words, ma kuntum taktumun, come in one other verse, 2:33, where Allah reminds the angels that He knows what they reveal and what they were concealing. There the stress falls on knowing; here it falls on bringing out. The word mukhrij returns once more in 9:64, addressed to hypocrites who feared a surah that would lay open their hearts: Allah is bringing out what you fear. How it was brought out this time is told in 2:73.",
+            "bn": "মা কুনতুম তাকতুমূন, এই কথাগুলো হুবহু আছে আর একটি আয়াতে, ২:৩৩। সেখানে আল্লাহ ফেরেশতাদের মনে করিয়ে দেন, তারা যা প্রকাশ করে আর যা লুকাচ্ছিল, তিনি সবই জানেন। ওখানে জোর জানার উপর, এখানে জোর বের করে দেওয়ার উপর। মুখরিজ শব্দটাও ফিরে আসে আর একবার, ৯:৬৪ আয়াতে। মুনাফিকরা ভয় পেত, কোনো সূরা নেমে তাদের মনের কথা ফাঁস করে দেবে। তাদের বলা হলো, তোমরা যার ভয় করছ আল্লাহ তা বের করে দেবেন। এবার লুকানো কথাটা কীভাবে বেরিয়ে এল, তা আছে ২:৭৩ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seven Houses, and a Cover",
+          "bn": "সাত ঘরের আড়াল, আর এক পর্দা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir ends his note with a saying he takes from Ibn Abi Hatim. It is the word of al-Musayyab ibn Rafi', not of the Prophet ﷺ, and Ibn Kathir does not grade it: \"No man does a good deed within seven houses but Allah makes it appear, and no man does a bad deed within seven houses but Allah makes it appear; and the confirmation of that is in the speech of Allah: and Allah is bringing out what you were concealing\" (our translation). So al-Musayyab read the verse as wider than one murder case.",
+            "bn": "ইবন কাসীর আলোচনা শেষ করেন ইবন আবী হাতিম থেকে নেওয়া একটি উক্তি দিয়ে। কথাটা মুসাইয়াব ইবন রাফির, নবী ﷺ-এর নয়, আর ইবন কাসীর এর কোনো মান বলেন না: \"কোনো লোক সাতটি ঘরের ভেতরে একটা ভালো কাজ করলেও আল্লাহ তা প্রকাশ করে দেন, আর কোনো লোক সাতটি ঘরের ভেতরে একটা মন্দ কাজ করলেও আল্লাহ তা প্রকাশ করে দেন। এর সত্যতা আছে আল্লাহর কালামে: আর তোমরা যা লুকাচ্ছিলে আল্লাহ তা বের করে দেন\" (আমাদের অনুবাদ)। অর্থাৎ মুসাইয়াব আয়াতটিকে একটা খুনের ঘটনার চেয়ে বড় করে পড়েছেন।"
+          },
+          {
+            "en": "This is no promise that every private sin will be put on show, and no reason to go looking for other people's. A general narration, which no tafsir read here attaches to this verse, keeps the balance. In Sahih Muslim (2590), from Abu Hurayrah (RA), the Prophet ﷺ said: \"The servant (whose fault) Allah conceals in this world, Allah would also conceal (his faults) on the Day of Resurrection.\" A sin between a person and the Lord calls for tawbah, not an audience. A wrong done to someone else is another matter. Hide that, and an innocent person may be left carrying the blame.",
+            "bn": "এর মানে এই নয় যে প্রতিটি গোপন গুনাহ মানুষের সামনে মেলে ধরা হবে। অন্যের গোপন দোষ খুঁজে বেড়ানোর অনুমতিও এতে নেই। একটি সাধারণ হাদীস এখানে ভারসাম্য রাখে, যদিও এখানে পড়া কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি। সহীহ মুসলিমে (২৫৯০) আবু হুরায়রা (রাঃ) থেকে আছে, নবী ﷺ বলেছেন: \"দুনিয়াতে আল্লাহ যে বান্দার দোষ ঢেকে রাখেন, কিয়ামতের দিনও আল্লাহ তার দোষ ঢেকে রাখবেন।\" (আমাদের অনুবাদ) বান্দা আর রবের মাঝখানের গুনাহ চায় তওবা, দর্শক নয়। কিন্তু অন্যের উপর করা অন্যায়ের কথা আলাদা। সেটা লুকালে দোষের বোঝা হয়তো বইতে হবে কোনো নির্দোষ মানুষকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proof, Not Rumour",
+          "bn": "গুজব নয়, চাই প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an draws a limit from this event. The dead man's statement counted against his killer, it says, because Allah had informed Musa (AS) through revelation that he would speak the truth. Otherwise no one can be declared guilty of murder without proper evidence, under rules the Shari'ah has laid down. What was brought out here came through a prophet and a sign. Nobody now can claim the same for a hunch, a dream or a story going round.",
+            "bn": "এ ঘটনা থেকে মাআরিফুল কুরআন একটা সীমা টেনে দেয়। নিহত লোকটির কথা হত্যাকারীর বিরুদ্ধে প্রমাণ হয়েছিল, কারণ আল্লাহ ওহীর মাধ্যমে মূসা (আঃ)-কে জানিয়ে দিয়েছিলেন যে সে সত্য বলবে। তা না হলে উপযুক্ত প্রমাণ ছাড়া কাউকে হত্যাকারী বলা যায় না, আর সে প্রমাণের নিয়ম শরীয়ত ঠিক করে দিয়েছে। এখানে সত্য বেরিয়ে এসেছিল একজন নবী আর একটি নিদর্শনের মাধ্যমে। আজ কেউ নিজের সন্দেহ, স্বপ্ন বা মুখে মুখে ঘোরা গল্পের জন্য সে দাবি করতে পারে না।"
+          },
+          {
+            "en": "At-Tabari's report about the partner explains a word; no commentator read here attaches a sound hadith to the killing itself. One general narration, again not attached to this verse, can still be set beside a hidden death. In Sahih al-Bukhari (6864), 'Abdullah (RA) narrates that the Prophet (ﷺ) said, \"The first cases to be decided among the people (on the Day of Resurrection) will be those of blood-shed.\" A killing that people never solved has not been forgotten.",
+            "bn": "শরিকের বর্ণনাটি তাবারী এনেছেন একটা শব্দ বোঝাতে। হত্যার ঘটনাটির সঙ্গে এখানে পড়া কোনো তাফসীরকার সহীহ হাদীস যুক্ত করেননি। একটি সাধারণ হাদীস তবু গোপন এক মৃত্যুর পাশে রাখা যায়, যদিও সেটিও এ আয়াতের সঙ্গে যুক্ত নয়। সহীহ বুখারীতে (৬৮৬৪) আবদুল্লাহ (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: \"মানুষের মধ্যে প্রথম যে বিষয়ের ফয়সালা হবে, তা রক্তপাতের।\" (আমাদের অনুবাদ) মানুষ যে হত্যার কূলকিনারা করতে পারেনি, তা ভুলে যাওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What I Know and Withhold",
+          "bn": "জেনেও যা চেপে রাখি"
+        },
+        "p": [
+          {
+            "en": "Few of us will ever stand near a killing. Most of us know the smaller version. Money is missing, a private message has spread, a child was hurt at play, a job was done badly, and at once the talk is about everyone else: not me, it was them. Often the one who knows says nothing, or says something true that helps nobody. After the killing, the verse names only the pushing and the hiding, and then it says who brings the hidden thing out.",
+            "bn": "হত্যার কাছাকাছি আমরা খুব কম লোকই কখনো যাব। কিন্তু এর ছোট চেহারাটা আমাদের প্রায় সবার চেনা। টাকা পাওয়া যাচ্ছে না, কারও গোপন মেসেজ ছড়িয়ে গেছে, খেলতে গিয়ে একটা বাচ্চা ব্যথা পেয়েছে, কোনো কাজ খারাপ হয়েছে। সঙ্গে সঙ্গে সবার মুখে অন্যের কথা: আমি না, ওরা। যে জানে সে অনেক সময় চুপ থাকে, কিংবা এমন সত্য বলে যাতে কারও উপকার হয় না। আয়াতটি হত্যার পর বলে শুধু দায় ঠেলাঠেলি আর লুকানোর কথা, তারপর জানিয়ে দেয় লুকানো জিনিস কে বের করেন।"
+          },
+          {
+            "en": "Is there something on which I know more than I have said, while suspicion rests on someone else? Then a plain sentence is owed, to the person harmed or to whoever has to decide, naming no more people than it must. 4:112 warns the one who earns a sin and then throws it on an innocent person. A du'a in our own words: O Allah, You bring out what we conceal. Give me the courage to tell the truth before then, and let no innocent person carry what I did.",
+            "bn": "এমন কোনো ব্যাপার কি আছে, যা নিয়ে আমি যতটুকু বলেছি তার চেয়ে বেশি জানি, অথচ সন্দেহটা পড়ে আছে অন্যের উপর? তাহলে একটা সোজা কথা বলা আমার উপর পাওনা। বলতে হবে যার ক্ষতি হয়েছে তাকে, কিংবা যাকে ফয়সালা দিতে হবে তাকে, আর দরকারের বাইরে কারও নাম না টেনে। ৪:১১২ আয়াত সতর্ক করে তাকে, যে নিজে গুনাহ করে তা ছুড়ে দেয় নির্দোষ কারও দিকে। আমাদের নিজের ভাষায় একটি দুআ: হে আল্লাহ, আমরা যা লুকাই আপনি তা বের করে দেন। তার আগেই আমাকে সত্য বলার সাহস দিন, আর আমার করা কাজের বোঝা কোনো নির্দোষ মানুষকে বইতে দেবেন না।"
+          }
+        ]
+      }
+    ]
+  },
   "2:74": {
     "sections": [
       {

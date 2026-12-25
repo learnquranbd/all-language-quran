@@ -58693,6 +58693,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What the earth holds was made for you: let it lead you to its Maker, use it in obedience, and give from it without fear of running short.",
     "lessonBn": "পৃথিবীর যা কিছু আছে আপনার জন্যই বানানো: তা দেখে স্রষ্টাকে চিনুন, তাঁর আনুগত্যে কাজে লাগান, আর ফুরিয়ে যাওয়ার ভয় না করে তা থেকে দান করুন।"
+  },
+  "2:72": {
+    "reflectionEn": "Someone lies dead, and all the talk is about who did it. Each side points at the other: you killed him; no, you did. The noise is loud, yet one thing is missing from it. Somebody there knows, and is not saying. The verse does not stop to settle the argument. It says that Allah brings out what you were hiding. I may never stand near a crime like that. But I know smaller rooms where something was lost or spoiled, where everyone said not me, and where I kept quiet about the part I knew. My silence did not keep the matter still. It let suspicion settle on someone else. Before He brings it out, can I say it myself?",
+    "reflectionBn": "একজন মানুষ মরে পড়ে আছে, আর চারদিকে একটাই কথা: কে করেছে? এ পক্ষ ও পক্ষের দিকে আঙুল তোলে, তোমরা মেরেছ। ও পক্ষ বলে, না, তোমরাই। হইচই অনেক, কিন্তু আসল কথাটা কেউ বলছে না। সেখানে কেউ একজন জানে, আর চুপ করে আছে। আয়াতটি তর্কের মীমাংসা করতে থামে না। শুধু বলে, তোমরা যা লুকাচ্ছিলে আল্লাহ তা বের করে দেন। এমন অপরাধের কাছাকাছি আমি হয়তো কোনোদিন যাব না। কিন্তু ছোট ছোট কিছু ঘর আমি চিনি, যেখানে কিছু একটা হারিয়েছিল বা নষ্ট হয়েছিল। সবাই বলেছিল, আমি না। আর আমি যেটুকু জানতাম, চেপে গিয়েছিলাম। আমার চুপ থাকায় ব্যাপারটা থেমে থাকেনি। সন্দেহ গিয়ে পড়েছিল অন্য কারও উপর। তিনি বের করে দেওয়ার আগে কথাটা কি আমি নিজেই বলতে পারি?",
+    "pointsEn": [
+      "What do I know about a wrong that others are still arguing over, and why have I not said it?",
+      "When something goes wrong at home or at work, is my first sentence about what happened, or about who else did it?",
+      "Has suspicion ever rested on someone because I stayed silent, and have I put that right?",
+      "Do I repeat an accusation I have never checked, simply because my own side is making it?",
+      "If what I am hiding came out tomorrow, what would I wish I had said today?"
+    ],
+    "pointsBn": [
+      "যে অন্যায় নিয়ে অন্যরা এখনো তর্ক করছে, তার কতটুকু আমি জানি? জেনেও বলিনি কেন?",
+      "ঘরে বা কাজে কোনো গোলমাল হলে আমার প্রথম কথাটা কী নিয়ে হয়: কী ঘটেছে, নাকি আর কে দায়ী?",
+      "আমি চুপ ছিলাম বলে কি কখনো অন্য কারও উপর সন্দেহ পড়েছে? সেটা কি আমি শুধরে দিয়েছি?",
+      "শুধু নিজের দলের লোক বলছে বলে কি আমি এমন অভিযোগ ছড়াই, যা কোনোদিন যাচাই করিনি?",
+      "যা লুকিয়ে রেখেছি তা যদি কাল বেরিয়ে আসে, তবে আজ কোন কথাটা বলে রাখলে ভালো হতো?"
+    ],
+    "lessonEn": "Blame pushed from hand to hand hides nothing from Allah; if you know the truth about a wrong, say it before an innocent person has to carry it.",
+    "lessonBn": "দায় এ হাত থেকে ও হাতে ঠেলে আল্লাহর কাছে কিছুই লুকানো যায় না। কোনো অন্যায়ের সত্যটা জানা থাকলে নির্দোষ কারও ঘাড়ে চাপার আগেই তা বলে দিন।"
   }
 };
 
