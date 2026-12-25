@@ -1523,6 +1523,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "Armies Gone, Fear Still Camped",
+          "bn": "চলে যাওয়া বাহিনী, রয়ে যাওয়া ভয়"
+        },
+        "p": [
+          {
+            "en": "Yahsabuna l-ahzaba lam yadhhabu: they think the confederates have not gone. Verse 33:9 has already told of the wind and the unseen hosts sent against those armies. This verse looks back at a group whose minds had not caught up with the event. At-Tabari says they are the hypocrites this passage has been describing. They suppose the armies have not withdrawn, although they had withdrawn, and they suppose it out of cowardice and panic. Al-Baghawi says the same, and al-Muyassar adds that these were the very armies on whom Allah had brought the worst of defeats.",
+            "bn": "ইয়াহসাবূনাল আহযাবা লাম ইয়াযহাবূ: তারা মনে করে, সম্মিলিত বাহিনী এখনো চলে যায়নি। বাহিনীর বিরুদ্ধে পাঠানো ঝড়ো হাওয়া আর অদেখা সৈন্যদের কথা ৩৩:৯ আয়াতেই বলা হয়ে গেছে। এ আয়াত ফিরে তাকায় এমন একদল লোকের দিকে, যাদের মন ঘটনার নাগাল পায়নি। তাবারী বলেন, এরা সেই মুনাফিকরাই, যাদের কথা এ অংশে চলছে। তারা ধরে নিয়েছে বাহিনী ফিরে যায়নি, অথচ বাহিনী ফিরে গেছে। এমন ভাবনার উৎস তাদের ভীরুতা আর আতঙ্ক। বাগাভীর কথাও তা-ই। মুয়াসসার যোগ করে, এ সেই বাহিনী, আল্লাহ যাদের শোচনীয়ভাবে পরাজিত করেছিলেন।"
+          },
+          {
+            "en": "How far off were the armies in this way of thinking? Mujahid, in at-Tabari, puts it briefly: they think them near. Al-Qurtubi leaves room for a grain of fact, since the armies had left, he says, but had not yet travelled far. Ibn Kathir looks ahead: in their minds the confederates are still close by and will be coming back. On all these accounts the siege goes on in only one place, inside the person who fears it. The army is on the road home, and he is still counting it.",
+            "bn": "এ ভাবনায় বাহিনী কত দূরে ছিল? মুজাহিদের কথা তাবারী এনেছেন অল্প কয়েক শব্দে: তারা মনে করে ওরা কাছেই আছে। কুরতুবী এর মধ্যে একটুখানি বাস্তবের জায়গা রাখেন। তাঁর মতে বাহিনী ফিরে গিয়েছিল ঠিকই, তবে পথ চলে তখনো বেশি দূরে যায়নি। ইবন কাসীর তাকান সামনের দিকে: তাদের ধারণায় বাহিনী এখনো কাছেই আছে, আবার ফিরেও আসবে। এসব ব্যাখ্যায় অবরোধ টিকে আছে শুধু একটা জায়গায়, ভীত মানুষটার মনের ভেতর। বাহিনী ফেরার পথ ধরেছে, আর সে এখনো শত্রু গুনছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reckoning That Came to Nothing",
+          "bn": "যে হিসাব মেলেনি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di hears something different in the same clause. On his reading it is about a forecast. They had supposed that these confederates, banded together for war on the Messenger of Allah ﷺ and his Companions, would not leave until they had wiped them out. Then he says what became of the forecast: their supposition failed and their reckoning came to nothing. The first reading describes a fear that outlived its cause. This one describes a judgement, made early, about how the siege would end, and the ending went the other way.",
+            "bn": "একই কথায় সা'দী শোনেন অন্য কিছু। তাঁর ব্যাখ্যায় কথাটা আগে থেকে কষে রাখা একটা হিসাব নিয়ে। তারা ধরে নিয়েছিল, রাসূলুল্লাহ ﷺ ও তাঁর সাহাবীদের বিরুদ্ধে যুদ্ধে জোট বাঁধা এ বাহিনী তাঁদের নিশ্চিহ্ন না করে ফিরবে না। সেই হিসাবের কী হলো, তা-ও তিনি বলেন: তাদের ধারণা ব্যর্থ হলো, হিসাব বাতিল হয়ে গেল। প্রথম ব্যাখ্যায় আছে এমন ভয়, যার কারণ ফুরিয়ে গেলেও ভয় ফুরায়নি। এ ব্যাখ্যায় আছে অবরোধের শেষ নিয়ে এক আগাম রায়, আর শেষটা হলো উল্টো।"
+          },
+          {
+            "en": "Who were these confederates? At-Tabari explains the word itself as groups, the singular being hizb, and relays through Ibn Ishaq from Yazid ibn Ruman that here they are Quraysh and Ghatafan. How Mujahid used this verse to explain the word is told in the reflection on 13:36. The names belong to the history of one siege. The verse does not stop to describe the armies at all. It shows what a group inside Madinah had made of them in their own minds.",
+            "bn": "এই বাহিনী কারা? তাবারী শব্দটার মানে বলেন দলসমূহ, একবচনে হিযব। আর ইবন ইসহাকের সূত্রে তিনি ইয়াযীদ ইবন রূমানের কথা আনেন: এখানে তারা কুরাইশ ও গাতাফান। মুজাহিদ এ আয়াত দিয়ে আহযাব শব্দটি কীভাবে বুঝিয়েছেন, ১৩:৩৬ আয়াতের আলোচনায় তা আছে। নামগুলো একটি অবরোধের ইতিহাসের অংশ। আয়াতটি বাহিনীর বর্ণনা দিতে থামে না। সে দেখায়, মদীনার ভেতরের একদল লোক মনে মনে সেই বাহিনীকে কী বানিয়ে রেখেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If They Came a Second Time",
+          "bn": "যদি আবার ফিরে আসে"
+        },
+        "p": [
+          {
+            "en": "Wa in ya'ti l-ahzab: and if the confederates should come. The armies have gone, and now the verse imagines them back. Al-Qurtubi takes it as their returning to fight, al-Baghawi as their coming back after having left, and as-Sa'di as a second time, just as they had come before. It is a test put to the heart without the event. Once a danger passes, people find it easy to say how firmly they would meet the next. Here Allah tells how these men would meet it. They would be no braver. They would wish they were somewhere else.",
+            "bn": "ওয়া ইন ইয়া'তিল আহযাব: আর যদি সম্মিলিত বাহিনী আসে। বাহিনী চলে গেছে, এবার আয়াত তাদের আবার হাজির করে কল্পনায়। কুরতুবীর কাছে এর মানে যুদ্ধের জন্য তাদের ফিরে আসা। বাগাভীর কাছে একবার চলে যাওয়ার পর আবার ফেরা। সা'দী বলেন, এবারের মতোই দ্বিতীয়বার আসা। ঘটনা ছাড়াই এ যেন অন্তরের পরীক্ষা। বিপদ কেটে গেলে মানুষ সহজেই বলে, পরেরবার সে কেমন শক্ত থাকবে। এখানে আল্লাহ জানিয়ে দিচ্ছেন, এ লোকগুলো পরেরবার কী করত। তাদের সাহস বাড়ত না। তারা চাইত অন্য কোথাও থাকতে।"
+          },
+          {
+            "en": "The wish is described closely. At-Tabari says they would long, out of fear and cowardice, to be away from the believers, in the desert with the bedouins, because they feared being killed. Ibn Kathir says they would wish not to be present with you in Madinah. As-Sa'di widens the distance: not in Madinah, and not near it either. Al-Qurtubi gives two motives together, caution against being killed and waiting for the turns of fortune. In 33:13 a party asked leave to go back to their homes. Here even home is too close to the danger.",
+            "bn": "ইচ্ছাটার বর্ণনা বেশ খুঁটিয়ে দেওয়া। তাবারী বলেন, ভয়ে আর ভীরুতায় তারা কামনা করত মুমিনদের কাছ থেকে দূরে, মরুভূমিতে আ'রাবদের সঙ্গে থাকতে, কারণ নিহত হওয়ার ভয় ছিল তাদের। ইবন কাসীরের ভাষায়, তারা চাইত মদীনায় তোমাদের সঙ্গে হাজির না থাকতে। সা'দী দূরত্ব আরও বাড়ান: মদীনায় নয়, মদীনার কাছেও নয়। কুরতুবী দুটি উদ্দেশ্য একসঙ্গে বলেন: প্রাণ বাঁচানোর সতর্কতা, আর দিন কোন দিকে মোড় নেয় সেই অপেক্ষা। ৩৩:১৩ আয়াতে একদল ঘরে ফেরার অনুমতি চেয়েছিল। এখানে সেই ঘরও তাদের কাছে বিপদের বড় বেশি কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Against the Desert",
+          "bn": "দোষ মরুভূমির নয়"
+        },
+        "p": [
+          {
+            "en": "Baduna fi l-a'rab: out in the desert among the bedouins. At-Tabari and al-Baghawi explain the verb in much the same way: it is used of someone who has gone out to the desert country. Al-Qurtubi also goes to the root, badw, which means appearing. And who are the a'rab? At-Tabari says the word is for the people of the desert, as 'arab is for the people of the towns, and that the two names were made to tell them apart. So the word speaks of where people live. The reflection on 9:97 treats it at more length.",
+            "bn": "বাদূনা ফিল আ'রাব: মরুভূমিতে আ'রাবদের মাঝে থাকা। ক্রিয়াটার মানে তাবারী ও বাগাভী কাছাকাছি কথায় বলেন: কেউ মরু অঞ্চলে বেরিয়ে গেলে তার বেলায় এ শব্দ চলে। কুরতুবী শব্দের মূলেও যান। মূল হলো বাদও, মানে প্রকাশ পাওয়া। আর আ'রাব কারা? তাবারী বলেন, মরু অঞ্চলের বাসিন্দাদের বলা হয় আ'রাব, আর শহরের বাসিন্দাদের আরব। দুই দলকে আলাদা করে চেনাতেই দুই নাম। শব্দটা তাই বলে মানুষ কোথায় থাকে সেই কথা। ৯:৯৭ আয়াতের আলোচনায় এ নিয়ে আরও বিস্তারিত আছে।"
+          },
+          {
+            "en": "Nothing here is said against the desert or its people. They are not blamed in this verse; they are only the company these men would have liked to hide among. What is blamed is the wish to be absent in the hour one is needed, and it would be the same wish if the hiding place were a palace or a market. None of the commentaries read here uses these words to belittle desert dwellers. And 9:99 speaks of bedouins who believe in Allah and the Last Day and take what they give as a means of nearness to Him.",
+            "bn": "মরুভূমি বা সেখানকার মানুষের বিরুদ্ধে এখানে কোনো কথা নেই। এ আয়াতে দোষ তাদের নয়। এ লোকগুলো শুধু তাদের ভিড়ে লুকাতে চাইত। দোষের জায়গা হলো প্রয়োজনের মুহূর্তে একজন মানুষের গরহাজির থাকার ইচ্ছা। লুকানোর জায়গাটা প্রাসাদ বা বাজার হলেও ইচ্ছাটা একই থাকত। এখানে যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ কথা ধরে মরুবাসীদের ছোট করেনি। আর ৯:৯৯ আয়াতে এমন আ'রাবদের কথাও আছে, যারা আল্লাহ ও শেষ দিনে ঈমান রাখে আর নিজেদের দানকে আল্লাহর নৈকট্যের উপায় মনে করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "News Without Being There",
+          "bn": "না থেকে শুধু খবর নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Yas'aluna 'an anba'ikum: asking about your news. On the first reading these words belong to the wish: they would be far away, and would ask from there. Al-Baghawi explains, your news and how your affair turned out. Al-Muyassar and Ibn Kathir leave the question neutral; for Ibn Kathir it is what happened between you and your enemy. At-Tabari hears something darker: have Muhammad ﷺ and his Companions perished? They would wish, he says, to hear the news of your destruction, and not to be present beside you where you fought.",
+            "bn": "ইয়াসআলূনা আন আম্বাইকুম: তোমাদের খবর জিজ্ঞেস করত। প্রথম ব্যাখ্যায় কথাটা সেই ইচ্ছারই অংশ। তারা দূরে থাকবে, আর সেখান থেকে খোঁজ নেবে। বাগাভী বলেন, তোমাদের খবর, আর তোমাদের ব্যাপারটা শেষে কোথায় গিয়ে দাঁড়াল। মুয়াসসার ও ইবন কাসীর প্রশ্নটাকে সাদামাটাই রাখেন। ইবন কাসীরের কাছে প্রশ্নটা হলো, শত্রুর সঙ্গে তোমাদের কী হলো। তাবারী এতে আরও অন্ধকার কিছু শোনেন: মুহাম্মাদ ﷺ ও তাঁর সাহাবীরা কি ধ্বংস হয়ে গেছেন? তাঁর মতে, তারা চাইত তোমাদের ধ্বংসের খবর শুনতে, আর চাইত লড়াইয়ের জায়গায় তোমাদের পাশে না থাকতে।"
+          },
+          {
+            "en": "Al-Qurtubi, too, first takes the asking as part of the wish: so great was their cowardice that they would rather ask than see the fighting. Then, under the words it is said, he adds two more views. One is that this is no imagined scene but their constant state: out of cowardice they are always asking for news of the believers and whether they have been struck. The other is that some of them were at the edges of Madinah and never came to the trench, and they kept asking about you and hoping for the Muslims' defeat. He does not weigh the two.",
+            "bn": "কুরতুবীও প্রথমে খবর নেওয়াকে ওই ইচ্ছার অংশ হিসেবেই ধরেন: ভীরুতা তাদের এত বেশি যে লড়াই চোখে দেখার বদলে তারা শুধু খবর নিতে চাইত। এরপর 'বলা হয়' বলে তিনি আরও দুটি মত আনেন। একটি মতে এটা কল্পনার দৃশ্য নয়, এটাই তাদের সব সময়ের অবস্থা: ভীরুতার কারণে তারা মুমিনদের খবর নিতেই থাকে, তাঁদের উপর কোনো আঘাত এল কি না। অন্য মতে, তাদের কেউ কেউ ছিল মদীনার প্রান্তে, খন্দকে তারা আসেনি। সেখান থেকে তারা তোমাদের খবর জিজ্ঞেস করত আর মুসলমানদের পরাজয় কামনা করত। দুই মতের কোনটা ভারী, তিনি তা বলেন না।"
+          },
+          {
+            "en": "There is also a second way of reciting the verb. Al-Baghawi gives it from Ya'qub, and al-Qurtubi from Ya'qub through Ruways: yassa'aluna, they ask each other. Al-Qurtubi fills in the talk: has Muhammad ﷺ not perished with his Companions, have the confederates not won? At-Tabari mentions this form only from 'Asim al-Jahdari. In the recitation of the great cities, he says, they ask the people who come to them for news of the believers' camp, and he holds to it because the reciters agree on it. Either the question goes to a traveller, or it goes round among themselves.",
+            "bn": "ক্রিয়াটি পড়ার আরেকটি কিরাআতও আছে। বাগাভী তা আনেন ইয়াকুব থেকে, কুরতুবী রুওয়াইসের সূত্রে ইয়াকুব থেকে: ইয়াসসাআলূনা, তারা একে অন্যকে জিজ্ঞেস করে। তাদের আলাপটাও কুরতুবী বলে দেন: মুহাম্মাদ ﷺ ও তাঁর সাহাবীরা কি ধ্বংস হননি, সম্মিলিত বাহিনী কি জেতেনি? তাবারী এ পাঠ উল্লেখ করেন শুধু আসিম জাহদারী থেকে। বড় শহরগুলোর কারীদের পাঠে তাঁর কাছে অর্থ হলো, যারা তাদের কাছে আসে, তাদের কাছ থেকে তারা মুমিনদের শিবিরের খবর জানতে চায়। কারীদের ঐকমত্যের কারণে এ পাঠই তিনি ধরে রাখেন। প্রশ্নটা হয় আগন্তুকের কাছে যায়, নয়তো নিজেদের মধ্যেই ঘোরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Enough to Say, We Fought",
+          "bn": "'আমরাও লড়েছি' বলার মতোটুকু"
+        },
+        "p": [
+          {
+            "en": "Wa law kanu fikum: and even if they were among you. The verse now sets the wish aside and keeps them in the city, and little changes: they would fight only a little. At-Tabari reads it as spoken to the believers: they would have been of no use to you, and would have fought the idolaters only to have an excuse, because they do not fight seeking Allah's reward or hoping for it. Al-Baghawi spells the excuse out. They would do just enough to be able to say, we fought.",
+            "bn": "ওয়া লাও কানূ ফীকুম: আর তারা যদি তোমাদের মধ্যেই থাকত। আয়াত এবার ইচ্ছার কথা সরিয়ে রেখে তাদের শহরেই রাখে। তাতেও বিশেষ কিছু বদলায় না, তারা লড়ত সামান্যই। তাবারীর ব্যাখ্যায় কথাটা মুমিনদের বলা হচ্ছে: তারা তোমাদের কোনো উপকারে আসত না। মুশরিকদের বিরুদ্ধে তাদের লড়াই হতো শুধু ওজর দেখানোর জন্য, কারণ তারা আল্লাহর কাছে সওয়াবের আশায় লড়ে না। ওজরটা কেমন, বাগাভী তা খুলে বলেন। এতটুকু লড়া, যাতে বলা যায়, আমরা তো লড়েছি।"
+          },
+          {
+            "en": "How little is a little? Al-Baghawi relays from al-Kalbi that it means throwing stones, and from Muqatil that it means for show and reputation, with no thought of reward. Al-Qurtubi speaks of arrows and stones, sent for people to see and hear about. Ibn Kathir looks for the cause: much cowardice and weak certainty. Verse 33:18 closed on nearly the same words, and the reflection there tells what such a little would weigh if it were done for Allah. Here the little follows a wish to be absent. The body would be in the line, and the heart far away.",
+            "bn": "সামান্য মানে কতটুকু? বাগাভী কালবীর কথা আনেন: পাথর ছোড়া। মুকাতিলের কথা আনেন: সওয়াবের নিয়ত ছাড়া, লোক দেখানো আর নাম কুড়ানোর জন্য। কুরতুবী বলেন তীর আর পাথর ছোড়ার কথা, তা-ও মানুষকে দেখাতে আর শোনাতে। ইবন কাসীর কারণ খোঁজেন: বেশি ভীরুতা আর দুর্বল ইয়াকীন। ৩৩:১৮ আয়াতের শেষেও প্রায় একই কথা ছিল। আল্লাহর জন্য হলে এমন সামান্যের ওজন কত হতো, সে কথা ওই আয়াতের আলোচনায় আছে। এখানে সামান্য কথাটা এসেছে গরহাজির থাকার ইচ্ছার পরে। শরীর থাকত কাতারে, মন থাকত অনেক দূরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Loss to the Line",
+          "bn": "কাতারের কোনো ক্ষতি হয়নি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di then turns to the believers, and the comfort of the verse lies there. These, he says, are not people whose presence is worth minding about. And after the words they would fight only a little, he adds: so do not mind them, and do not grieve over them. People under siege count heads, and every empty place in the line can feel like a loss. As-Sa'di's words suggest that nothing was really lost here. What they would have given, had they come, is the little that the verse has just measured.",
+            "bn": "সা'দী এবার মুখ ফেরান মুমিনদের দিকে, আর আয়াতের সান্ত্বনাটা সেখানেই। তিনি বলেন, এরা এমন লোক নয় যাদের হাজিরা নিয়ে ভাবতে হবে। আর 'তারা সামান্যই লড়ত' কথাটার পর তিনি যোগ করেন: তাই তোমরা তাদের পরোয়া কোরো না, তাদের জন্য দুঃখও কোরো না। অবরোধের সময় মানুষ মাথা গোনে। কাতারে একটা জায়গা খালি দেখলেও মনে হয়, কিছু হারিয়ে গেল। সা'দীর কথা থেকে বোঝা যায়, এখানে আসলে কিছু হারায়নি। তারা এলে যতটুকু দিত, আয়াত তা এইমাত্র মেপে দেখিয়েছে।"
+          },
+          {
+            "en": "Nor does the passage keep the believers staring at those who held back. The very next verse, 33:21, turns them to the pattern they have in the Messenger ﷺ. The abridged English Ibn Kathir ends its comment on these men by saying that Allah knows best about them, and a reader does well to stop there too. As for narrations, none of the commentaries read for this verse attaches a hadith to its words, or a separate occasion of revelation, so none is given here.",
+            "bn": "যারা সরে রইল, তাদের দিকে মুমিনদের চোখ আটকে রাখে না এই বর্ণনা। ঠিক পরের আয়াত ৩৩:২১ তাঁদের ফিরিয়ে দেয় রাসূল ﷺ-এর আদর্শের দিকে, যা তাঁদের সামনেই আছে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এ লোকদের আলোচনা শেষ করে এই বলে যে তাদের ব্যাপারে আল্লাহই সবচেয়ে ভালো জানেন। পাঠকেরও সেখানেই থামা ভালো। আর বর্ণনার কথা বললে, এখানে দেখা কোনো তাফসীরই এ আয়াতের সঙ্গে কোনো হাদীস বা নাযিলের আলাদা উপলক্ষ জোড়েনি। তাই এখানেও কোনোটি আনা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hearing of It, or Doing It",
+          "bn": "শুধু শোনা, নাকি নিজে করা"
+        },
+        "p": [
+          {
+            "en": "This has to be said plainly. The verse describes what a group hid in their hearts during one siege, and it was Allah who disclosed it. Nobody today has such knowledge of another heart. The verse licenses nothing against any living person or community. It gives no one the right to call a named person a hypocrite because they were afraid, stayed away or asked for news from a distance. Illness, other duties and ordinary fear keep people away too. It says nothing against desert people, and it is no measure for the wars or politics of our own day.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। একটি অবরোধের সময় একদল লোকের মনে কী লুকানো ছিল, আয়াতটি তা-ই বলছে, আর তা প্রকাশ করেছেন আল্লাহ নিজে। অন্যের অন্তরের এমন খবর আজ কারও হাতে নেই। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কেউ ভয় পেয়েছে, আসেনি বা দূর থেকে খবর নিয়েছে বলে নাম ধরে তাকে মুনাফিক বলার অধিকারও কাউকে দেয় না। অসুস্থতা, অন্য দায়িত্ব আর সাধারণ ভয়ও মানুষকে দূরে রাখে। মরুবাসীদের বিরুদ্ধেও এখানে কিছু নেই, আর আজকের যুদ্ধ বা রাজনীতি মাপার মাপকাঠিও এ আয়াত নয়।"
+          },
+          {
+            "en": "What stays with the reader is a mirror, and it shows only the reader's own face. There is a wish many of us know: let the hard thing get done, let it be over, and let me hear afterwards how it went. A parent's illness, a quarrel waiting for a peacemaker, the work at the mosque that always falls to the same few people: I can ask after all of it and be absent from all of it. Asking costs very little. So the verse leaves me with a question about my own duties only. Which of them am I content just to hear about?",
+            "bn": "পাঠকের জন্য থাকে আয়নাটা, আর তাতে দেখা যায় শুধু নিজের মুখ। একটা ইচ্ছা আমাদের অনেকেরই চেনা: কঠিন কাজটা হয়ে যাক, ঝামেলা মিটুক, আর আমি পরে শুনে নেব কেমন হলো। মা-বাবার অসুখ, মিটমাটের অপেক্ষায় থাকা কোনো ঝগড়া, মসজিদের যে কাজ প্রতিবার হাতেগোনা কয়েকজনের কাঁধে পড়ে: সবকিছুর খোঁজ আমি রাখতে পারি, আবার সবকিছু থেকে দূরেও থাকতে পারি। খবর নিতে তেমন কিছু লাগে না। তাই আয়াতটি আমার সামনে শুধু আমার নিজের দায়িত্ব নিয়ে প্রশ্ন রেখে যায়। কোন দায়িত্বের শুধু খবর শুনেই আমি সন্তুষ্ট আছি?"
+          }
+        ]
+      }
+    ]
+  },
   "33:21": {
     "sections": [
       {

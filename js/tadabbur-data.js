@@ -65369,6 +65369,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Own Allah's power over your life and own your sins before Him today, for the confession that cannot help in the Fire can still bring forgiveness now.",
     "lessonBn": "আপনার জীবন-মৃত্যু যে আল্লাহর হাতে, তা মেনে নিন, আর আজই তাঁর কাছে নিজের গুনাহ স্বীকার করুন। যে স্বীকারোক্তি জাহান্নামে কাজে আসে না, এখন তা-ই মাগফিরাত এনে দিতে পারে।"
+  },
+  "33:20": {
+    "reflectionEn": "The armies have marched away, and some people in Madinah still think they are there. In their fear the siege has not ended. And if the armies did come back, these men would not ask for courage. They would wish to be far out in the desert, asking passers-by how it went. Even if they stayed, they would do only a little. I cannot read anyone else's heart with this verse, and it does not ask me to. It asks about mine. There are duties I follow from a distance: I ask after them, I care how they turn out, and I hope someone else will carry them. Where have I settled for hearing news of a good deed I could have shared in?",
+    "reflectionBn": "বাহিনী চলে গেছে, অথচ মদীনার কিছু লোক এখনো ভাবছে তারা আছে। ভয়ের ভেতরে তাদের অবরোধ শেষ হয়নি। বাহিনী যদি সত্যিই ফিরে আসত, এ লোকগুলো সাহস চাইত না। তারা চাইত দূর মরুভূমিতে থাকতে, আর পথচলতি মানুষকে জিজ্ঞেস করতে কী হলো। শহরে থাকলেও তারা করত সামান্যই। এ আয়াত দিয়ে আমি অন্য কারও অন্তর পড়তে পারি না, আয়াত আমাকে তা করতে বলেও না। প্রশ্নটা আমার নিজের অন্তর নিয়ে। কিছু দায়িত্বের খোঁজ আমি দূর থেকে রাখি। খবর নিই, ভালোয় ভালোয় শেষ হোক তা-ও চাই, আর আশায় থাকি কাজটা অন্য কেউ করে দেবে। যে নেক কাজে আমি নিজে শরিক হতে পারতাম, কোথায় তার খবরটুকু শুনেই আমি সন্তুষ্ট হয়ে আছি?",
+    "pointsEn": [
+      "Which duty am I following from a distance this week, when I could be taking part in it?",
+      "What danger has already passed that I still live with as though it were at the door?",
+      "When I do turn up, do I give the work my heart, or just enough to say I was there?",
+      "When others stay away from something good, do I grow bitter over them, or get on with my own part?",
+      "If a hard day I have already met came again, what would my first wish be?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কোন দায়িত্বের খোঁজ আমি শুধু দূর থেকে রাখছি, যেখানে নিজেও হাত লাগাতে পারতাম?",
+      "কোন বিপদ অনেক আগেই কেটে গেছে, অথচ আমি এখনো এমনভাবে চলি যেন তা দরজায় দাঁড়িয়ে আছে?",
+      "কোনো কাজে হাজির হলে আমি কি মন দিয়ে করি, নাকি শুধু এতটুকু করি যাতে বলা যায় আমিও ছিলাম?",
+      "ভালো কাজ থেকে অন্যরা দূরে থাকলে আমি কি তাদের উপর তেতো হয়ে উঠি, নাকি নিজের অংশটুকু করে যাই?",
+      "যে কঠিন দিন একবার পার করেছি, তা আবার ফিরে এলে আমার মনের প্রথম ইচ্ছাটা কী হবে?"
+    ],
+    "lessonEn": "Do not be content to ask for news of a duty you could share in; turn up with your heart, and leave those who stay away to Allah.",
+    "lessonBn": "যে দায়িত্বে নিজে শরিক হতে পারেন, তার শুধু খবর নিয়ে সন্তুষ্ট থাকবেন না। মন নিয়ে হাজির হোন, আর যারা দূরে থাকে তাদের বিষয় আল্লাহর উপর ছেড়ে দিন।"
   }
 };
 
