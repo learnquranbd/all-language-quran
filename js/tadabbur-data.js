@@ -65093,6 +65093,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Lift your head and check where your life is heading, then walk the straight road honestly, and never read anyone's guidance from their body.",
     "lessonBn": "মাথা তুলে দেখুন জীবনটা কোন দিকে যাচ্ছে, তারপর সরল পথে সততার সঙ্গে চলুন। আর কারও শরীর দেখে তার হেদায়েত মাপবেন না।"
+  },
+  "91:10": {
+    "reflectionEn": "There is a way of losing that makes no noise. The surah has sworn by the sun, the moon and the sky, and after all of it names the one who failed: the person who took his own soul and pushed it out of sight. Nobody robbed him. He hid it himself, under a low habit, a fault he stayed close to, a good thing he kept leaving for later. A soul is noble, and it was never made to be pressed down. So I ask what I have covered over, and with what. I ask it only of myself, since nobody else's soul is mine to judge. And while I am still alive, I can begin to dig.",
+    "reflectionBn": "এমন এক হারও আছে, যার কোনো আওয়াজ নেই। সূর্য, চাঁদ আর আকাশের শপথ শেষ করে সূরাটি জানিয়ে দেয় কে ব্যর্থ: যে নিজের আত্মাকেই চোখের আড়ালে ঠেলে দিয়েছে। কেউ তার কিছু কেড়ে নেয়নি। সে নিজেই তাকে লুকিয়েছে। কখনো কোনো নিচু অভ্যাসের তলায়, কখনো এমন দোষের তলায় যার পাশ থেকে সে সরেনি, কখনো 'পরে করব' বলে ফেলে রাখা কোনো ভালো কাজের তলায়। আত্মা সম্মানের জিনিস, চেপে রাখার জন্য তা দেওয়া হয়নি। তাই নিজেকে জিজ্ঞেস করি, আমি কী চাপা দিয়ে রেখেছি, আর কী দিয়ে? প্রশ্নটা শুধু নিজেকেই করি, কারণ অন্যের আত্মার বিচার আমার কাজ নয়। আর যত দিন বেঁচে আছি, মাটি সরানো শুরু করতে পারি।",
+    "pointsEn": [
+      "What part of my soul have I pushed out of sight, and what did I lay on top of it?",
+      "Which good practice did I let lapse without ever deciding to, simply by leaving it for later?",
+      "When someone needs me, do I let myself be found, or do I quietly arrange not to be asked?",
+      "Where do people think better of me than I know to be true, and what would close that gap in private?",
+      "Which fault am I not committing, only standing close to?"
+    ],
+    "pointsBn": [
+      "আমার আত্মার কোন দিকটা আমি আড়ালে ঠেলে দিয়েছি? তার উপর কী চাপিয়ে রেখেছি?",
+      "কোন ভালো আমলটা ছেড়ে দেওয়ার সিদ্ধান্ত কখনো নিইনি, অথচ 'পরে করব' বলতে বলতেই ছুটে গেছে?",
+      "কারও আমাকে দরকার হলে আমি কি নাগালের মধ্যে থাকি, নাকি চুপচাপ এমন ব্যবস্থা করি যাতে কেউ চাইতেই না পারে?",
+      "মানুষ আমাকে কোথায় এমন ভালো ভাবে, যা আমি জানি সত্যি নয়? সবার আড়ালে কী করলে সেই ফাঁকটা কমবে?",
+      "কোন দোষটা আমি এখনো করছি না, শুধু তার খুব কাছে দাঁড়িয়ে আছি?"
+    ],
+    "lessonEn": "Your soul is noble and was not made to be hidden; do not bury it under low habits and postponed good, and start uncovering it while you can.",
+    "lessonBn": "আপনার আত্মা সম্মানের জিনিস, লুকিয়ে রাখার নয়। নিচু অভ্যাস আর ফেলে রাখা ভালো কাজের তলায় তাকে চাপা দেবেন না। সময় থাকতেই তার উপর থেকে মাটি সরাতে শুরু করুন।"
   }
 };
 

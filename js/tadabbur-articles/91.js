@@ -899,6 +899,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "91:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Verdict's Other Half",
+          "bn": "রায়ের বাকি অর্ধেক"
+        },
+        "p": [
+          {
+            "en": "Wa-qad khaba man dassaha: and he has failed who buries it. Four Arabic words answer the four of 91:9, and the two verses are built alike: qad, a verb of outcome, then man, whoever, and what he did with his soul. The reflection on 91:9 follows the seven oaths to the place where they land and sets out the pair together. This one stays with the second half, and above all with its last word, dassaha, which the Qur'an uses only here.",
+            "bn": "ওয়া কাদ খাবা মান দাসসাহা: আর সে-ই ব্যর্থ, যে তাকে চাপা দিয়েছে। ৯১:৯-এর চারটি আরবি শব্দের জবাবে এখানেও চারটি শব্দ, আর দুই আয়াতের গড়ন একই রকম: কাদ, তারপর পরিণতির ক্রিয়া, তারপর মান, অর্থাৎ যে, আর শেষে নিজের আত্মার সঙ্গে সে কী করেছে। সাতটি শপথ কোথায় গিয়ে থামে, আর জোড়াটা একসঙ্গে কী বলে, তা আছে ৯১:৯ আয়াতের আলোচনায়। এ লেখা থাকছে দ্বিতীয় অর্ধেকের সঙ্গে, বিশেষ করে তার শেষ শব্দ দাসসাহা-র সঙ্গে, কুরআনে যা শুধু এখানেই এসেছে।"
+          },
+          {
+            "en": "Khaba is a word about seeking. At-Tabari explains it here as failing in one's quest: the man did not reach the good he had sought for his own soul. Al-Qurtubi, al-Baghawi and the Muyassar use a plainer verb, khasira, to lose. The same opening, wa-qad khaba man, comes in two other verses, a link made here: 20:61, of whoever invents a lie, and 20:111, of whoever carries wrongdoing. At-Tabari's wording keeps the sad part in view. This person did want something good, and wanted it for the very soul that ended up buried.",
+            "bn": "খাবা শব্দের ভেতরে আছে চাওয়ার কথা। তাবারী এখানে এর অর্থ করেন চাওয়ায় ব্যর্থ হওয়া: নিজের আত্মার জন্য যে কল্যাণ সে খুঁজেছিল, তার নাগাল পায়নি। কুরতুবী, বাগাভী ও মুয়াসসার নেন আরও সোজা একটি ক্রিয়া, খাসিরা, ক্ষতিগ্রস্ত হওয়া। ওয়া কাদ খাবা মান, এই একই শুরু আরও দুই আয়াতে আছে, মিলটা এ লেখার দেখানো: ২০:৬১-এ, যে মিথ্যা বানায় তার কথায়, আর ২০:১১১-এ, যে যুলম বয়ে আনে তার কথায়। তাবারীর কথায় দুঃখের দিকটা চোখে পড়ে। লোকটা ভালো কিছুই চেয়েছিল, আর চেয়েছিল সেই আত্মার জন্যই, যা শেষে চাপা পড়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Letter Tucked Away",
+          "bn": "আড়ালে যাওয়া একটি অক্ষর"
+        },
+        "p": [
+          {
+            "en": "The word has a small history. Its older form, say at-Tabari, al-Qurtubi and al-Baghawi, is dassasaha, crowded with the letter s. One s was turned into a ya', and dassaha is what remains; al-Baghawi specifies that it was the second. At-Tabari adds that the Arabs do this often with a doubled letter, changing part of it sometimes to a ya' and sometimes to a waw, so the change is a habit of the language.",
+            "bn": "শব্দটির ছোট্ট একটা ইতিহাস আছে। তাবারী, কুরতুবী ও বাগাভী বলেন, এর আগের রূপ দাসসাসাহা, যাতে সীন অক্ষরের ভিড়। একটি সীন বদলে ইয়া হয়ে গেছে, রয়ে গেছে দাসসাহা। বাগাভী নির্দিষ্ট করে বলেন, বদলেছে দ্বিতীয় সীনটি। তাবারী যোগ করেন, দ্বিত্ব অক্ষরের বেলায় আরবরা এমন প্রায়ই করে, তার একাংশ কখনো ইয়া, কখনো ওয়াও বানিয়ে নেয়। তাই বদলটা ভাষারই অভ্যাস।"
+          },
+          {
+            "en": "The examples come from poetry and from daily talk. At-Tabari quotes the poet al-'Ajjaj, who has taqaddi for taqaddud in a line about a falcon, and the everyday tazannaytu for tazannantu, I supposed. Al-Qurtubi's example is humbler still: people say qassaytu azfari, I clipped my nails, where the older form is qassastu. A listener new to dassaha may well have met the same change already, in talk of falcons, guesses and fingernails.",
+            "bn": "উদাহরণগুলো এসেছে কবিতা থেকে, আবার ঘরোয়া কথা থেকেও। তাবারী কবি আজ্জাজের একটি পঙ্‌ক্তি আনেন, যেখানে বাজপাখির কথায় তাকাদ্দুদ-এর জায়গায় এসেছে তাকাদ্দী। আনেন রোজকার কথাও: তাযান্নানতু-র জায়গায় তাযান্নাইতু, আমি ধারণা করেছি। কুরতুবীর উদাহরণ আরও সাদামাটা। লোকে বলে কাসসাইতু আযফারী, আমি নখ কেটেছি, অথচ আগের রূপ কাসসাসতু। দাসসাহা শব্দটি যে শ্রোতার কাছে নতুন, এই একই বদল হয়তো সে আগেই শুনেছে, বাজপাখি, ধারণা আর নখের কথায়।"
+          },
+          {
+            "en": "What matters most is the noun behind the verb. Tadsis, say al-Qurtubi and al-Baghawi in the same words, is ikhfa' ash-shay', hiding a thing. So the word names no particular sin. It tells us what has become of the soul: it has been put out of sight. The reflection on 91:9 gives the related verb from Ma'arif al-Qur'an, to bury in the ground, with 16:59. There a father thinks of hiding a child in the dust; here what goes out of sight is a person's own soul.",
+            "bn": "সবচেয়ে জরুরি হলো ক্রিয়াটির পেছনের বিশেষ্য। কুরতুবী ও বাগাভী হুবহু একই কথায় বলেন, তাদসীস মানে ইখফাউশ শাই, কোনো জিনিস লুকিয়ে ফেলা। শব্দটি তাই নির্দিষ্ট কোনো গুনাহের নাম নেয় না। বলে আত্মার কী দশা হয়েছে: তাকে চোখের আড়ালে সরিয়ে দেওয়া হয়েছে। এর কাছাকাছি ক্রিয়াটি, মাটিতে পুঁতে ফেলা, মাআরিফুল কুরআন থেকে ১৬:৫৯ সহ এসেছে ৯১:৯ আয়াতের আলোচনায়। সেখানে এক বাবা সন্তানকে মাটিতে লুকিয়ে ফেলার কথা ভাবে। এখানে চোখের আড়ালে যায় মানুষের নিজেরই আত্মা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word for the Damage",
+          "bn": "ক্ষতির জন্য একটি করে শব্দ"
+        },
+        "p": [
+          {
+            "en": "The early reports in at-Tabari are very short. Through Khusayf, from Mujahid and Sa'id ibn Jubayr: one of them said aghwaha, misled it, and the other adallaha, led it astray. The reports differ over who said which. A second through Khusayf gives adallaha to Mujahid and aghwaha to Sa'id, while one through Ibn Abi Najih has aghwaha from Mujahid. The two words lie close together. Each report gives its verb and stops there, without naming who did it.",
+            "bn": "তাবারীতে প্রথম যুগের বর্ণনাগুলো খুবই ছোট। খুসাইফের সূত্রে মুজাহিদ ও সাঈদ ইবন জুবাইর থেকে: একজন বলেছেন আগওয়াহা, তাকে বিপথে নিয়েছে, অন্যজন বলেছেন আদাল্লাহা, তাকে পথ হারিয়ে দিয়েছে। কোনটি কার কথা, তা নিয়ে বর্ণনায় ফারাক আছে। খুসাইফের আরেক বর্ণনায় আদাল্লাহা মুজাহিদের, আগওয়াহা সাঈদের। আবার ইবন আবী নাজীহের বর্ণনায় মুজাহিদের কথাই আগওয়াহা। শব্দ দুটি কাছাকাছি। প্রতিটি বর্ণনা নিজের ক্রিয়াটি বলেই থেমে যায়, কাজটা কার, তার নাম নেয় না।"
+          },
+          {
+            "en": "Two more reports look towards the verses on either side. Qatadah says aththamaha wa afjaraha, made it sinful and made it wicked, and afjara has the same root letters as fujuraha, its wickedness, in 91:8. By the chain of Muhammad ibn Sa'd, Ibn Abbas (RA) explains the word as takdhibaha, its denial, and the next verse opens on that root: kadhdhabat, Thamud denied. Both links are observations made here; the reports give only the words.",
+            "bn": "আরও দুটি বর্ণনা যেন দুপাশের আয়াতের দিকে তাকিয়ে আছে। কাতাদা বলেন, আসসামাহা ওয়া আফজারাহা, তাকে গুনাহগার করেছে, পাপাচারী বানিয়েছে। আফজারা-র মূল অক্ষর আর ৯১:৮-এর ফুজূরাহা-র, অর্থাৎ 'তার পাপাচার' কথাটির, মূল অক্ষর এক। মুহাম্মাদ ইবন সা'দের সনদে ইবন আব্বাস (রাঃ) শব্দটির ব্যাখ্যা করেন তাকযীবাহা, তার অস্বীকার। পরের আয়াত শুরুই হয় সে মূল দিয়ে: কাযযাবাত, সামূদ অস্বীকার করেছিল। দুটি মিলই এ লেখার পর্যবেক্ষণ, বর্ণনায় আছে শুধু শব্দগুলো।"
+          },
+          {
+            "en": "Al-Qurtubi supports the gloss misled with a line of poetry he leaves unattributed. It accuses someone: you are the one who did this to 'Amr, dassayta 'Amran, and now his wives are widows with nobody to care for them. The verse warns me about my own soul. The poem adds, from outside the verse, that one person can do this to another, and that a whole household may pay for it.",
+            "bn": "'বিপথে নিয়েছে' অর্থের পক্ষে কুরতুবী কবিতার একটি পঙ্‌ক্তি আনেন, কবির নাম বলেন না। পঙ্‌ক্তিটি একজনকে দোষ দিচ্ছে: তুমিই তো আমরের এই দশা করেছ, দাসসাইতা আমরান, আর এখন তার স্ত্রীরা বিধবা, দেখার কেউ নেই। আয়াত আমাকে সাবধান করে আমার নিজের আত্মা নিয়ে। আয়াতের বাইরে থেকে কবিতা যোগ করে, একজন মানুষ অন্যের সঙ্গেও এমন করতে পারে, আর তার দাম দিতে হতে পারে গোটা একটা সংসারকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dimmed First, Then Disobedient",
+          "bn": "আগে নিভে আসা, পরে নাফরমানি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own explanation is fuller, and it has an order. The soul is made obscure and brought low, akhmalaha wa wada'a minha, by being left without help towards guidance, until its owner commits acts of disobedience and gives up obeying Allah. Ibn Kathir's Arabic says almost the same in almost the same words. In both, the sins stand at the end of the sentence, after until. As this article reads it, something had gone quiet inside before anything showed outside.",
+            "bn": "তাবারীর নিজের ব্যাখ্যা আরও বিস্তারিত, আর তাতে একটা ক্রম আছে। আত্মাকে অখ্যাত আর নিচু করে ফেলা হয়, আখমালাহা ওয়া ওয়াদাআ মিনহা। হিদায়াতের পথে সে আর সাহায্য পায় না। শেষ পর্যন্ত তার মালিক নাফরমানি করে বসে, আল্লাহর আনুগত্য ছেড়ে দেয়। ইবন কাসীরের আরবি তাফসীরেও প্রায় একই শব্দে একই কথা। দুজনের বাক্যেই গুনাহ আসে সবার শেষে, 'শেষ পর্যন্ত' কথাটির পরে। এ লেখার পাঠে, বাইরে কিছু দেখা দেওয়ার আগেই ভেতরে কিছু একটা চুপ হয়ে গিয়েছিল।"
+          },
+          {
+            "en": "Al-Baghawi brings a gloss from al-Hasan that takes the pair together. He has succeeded who purified his soul, set it right and urged it to obey Allah; he has failed who ruined it, led it astray and urged it to disobedience. Al-Baghawi adds that al-Hasan gives the act to the soul itself. The Arabic has one verb on both sides, hamalaha, he urged it. On his reading, as this article hears it, a soul can be carried towards obedience or away from it, and the small daily pushes count.",
+            "bn": "বাগাভী হাসানের একটি ব্যাখ্যা আনেন, যা জোড়াটিকে একসঙ্গে ধরে। সফল সে, যে নিজের আত্মাকে পবিত্র করেছে, ঠিক করেছে, আল্লাহর আনুগত্যের দিকে চালিয়েছে। ব্যর্থ সে, যে তাকে ধ্বংস করেছে, পথ হারিয়ে দিয়েছে, নাফরমানির দিকে চালিয়েছে। বাগাভী যোগ করেন, হাসান কাজটিকে আত্মার নিজের বলেই ধরেছেন। আরবিতে দুদিকেই একই ক্রিয়া, হামালাহা, তাকে চালিয়েছে। এ লেখা তাতে যা শোনে তা হলো, হাসানের পাঠে আত্মাকে আনুগত্যের দিকেও নেওয়া যায়, উল্টো দিকেও, আর রোজকার ছোট ছোট ঠেলাগুলোও হিসাবে আসে।"
+          },
+          {
+            "en": "Who does the burying is answered in two ways. At-Tabari names Allah, who leaves the soul without help. So do Ibn Abbas (RA) through Ali ibn Abi Talhah, Ibn Zayd, and the opening glosses of al-Qurtubi and al-Baghawi. Al-Hasan in al-Baghawi, Qatadah in al-Qurtubi, as-Sa'di and the Muyassar name the person himself. The reflection on 91:9 lays out both readings with those who hold them, and nothing is settled here. Both end on the same word, khaba.",
+            "bn": "চাপা দেয় কে, তার জবাব এসেছে দুভাবে। তাবারী বলেন আল্লাহর কথা, যিনি সেই আত্মাকে সাহায্য ছাড়া ছেড়ে দেন। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) আর ইবন যায়দও আল্লাহর কথাই বলেন, কুরতুবী ও বাগাভীর শুরুর ব্যাখ্যাতেও তা-ই। আবার বাগাভীতে হাসান, কুরতুবীতে কাতাদা, আর সা'দী ও মুয়াসসার বলেন মানুষটির নিজের কথা। কে কোন পাঠের পক্ষে, তা ৯১:৯ আয়াতের আলোচনায় সাজানো আছে, এখানে কোনো ফয়সালা দেওয়া হচ্ছে না। দুই পাঠই শেষ হয় একই শব্দে: খাবা, সে ব্যর্থ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fires on the High Ground",
+          "bn": "উঁচু টিলায় জ্বালানো আগুন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi next looks back at zakkaha, whose root he gives as growth and increase: a crop is said to do it when its yield is plentiful, and a judge's tazkiyah of a witness raises the man by vouching for him and speaking well of him. Whoever does kindness and hurries to works of piety, he writes, has made his soul known and lifted it up.",
+            "bn": "এরপর কুরতুবী ফিরে তাকান যাক্কাহা শব্দের দিকে। এর মূল অর্থ তিনি বলেন বৃদ্ধি ও বাড়তি। ফসলের ফলন বেশি হলে এ শব্দ বলা হয়। বিচারক সাক্ষীর তাযকিয়া করলে তার পক্ষে সাক্ষ্য দিয়ে, তার সুনাম করে তাকে উপরে তোলেন। কুরতুবী লেখেন, যে উপকার করে আর নেক কাজে এগিয়ে যায়, সে নিজের আত্মাকে পরিচিত করেছে, উপরে তুলেছে।"
+          },
+          {
+            "en": "Then comes the picture. The generous among the Arabs used to camp on hills and raised ground, so that people in need would know the place, and at night they lit fires for travellers arriving in the dark. The mean camped in valley bends, at the edges and in low hollows, so that those who came asking would not find them. The first, al-Qurtubi says, raised their souls and purified them; the second hid their souls and buried them.",
+            "bn": "তারপর আসে ছবিটা। আরবের দানশীলেরা তাঁবু ফেলতেন টিলায়, উঁচু জমিতে, যাতে অভাবী মানুষ জায়গাটা চেনে। রাতে আগুন জ্বালাতেন, অন্ধকারে এসে পড়া মুসাফিরের জন্য। আর কৃপণেরা তাঁবু ফেলত উপত্যকার বাঁকে, একপাশে, নিচু খাদে, যাতে যারা চাইতে আসে তারা খুঁজে না পায়। কুরতুবী বলেন, প্রথম দল নিজেদের আত্মাকে উপরে তুলেছে, পবিত্র করেছে। দ্বিতীয় দল নিজেদের আত্মাকে লুকিয়েছে, চাপা দিয়েছে।"
+          },
+          {
+            "en": "The picture needs one caution, which is this article's own. In al-Qurtubi's telling the fire is lit for the guest, and the height serves whoever is hungry or lost, so it is no invitation to show off; 2:271 praises charity given openly and calls it better when it is hidden and given to the poor. The hollow deserves a second look too. The man who camped there harmed nobody that anyone could point to. He had only arranged not to be asked.",
+            "bn": "ছবিটা নিয়ে একটা সাবধানতা দরকার, কথাটা এ লেখার নিজের। কুরতুবীর বর্ণনায় আগুন জ্বলে মেহমানের জন্য, আর উঁচু জায়গা কাজে লাগে ক্ষুধার্ত বা পথহারা মানুষের। তাই এ ছবি লোক দেখানোর ডাক নয়। ২:২৭১ আয়াত প্রকাশ্য দানকেও ভালো বলে, আর গোপনে গরিবের হাতে পৌঁছে দেওয়াকে বলে আরও ভালো। নিচু খাদটার দিকেও আরেকবার তাকানো যায়। সেখানে যে তাঁবু ফেলেছিল, সে কারও এমন ক্ষতি করেনি যা আঙুল দিয়ে দেখানো যায়। সে শুধু এমন ব্যবস্থা করেছিল, যাতে কেউ তার কাছে চাইতে না পারে।"
+          },
+          {
+            "en": "Al-Qurtubi carries the image into character. The wicked person, he says, is always hidden in his place, thin in manly honour, obscure as a person, his head hung low by the sins he commits. Set beside 91:7, a link made here, the contrast is sharp: there the surah swore by a soul that had been set level, and here a soul is bent down, out of sight.",
+            "bn": "কুরতুবী ছবিটাকে চরিত্রের ভেতরে নিয়ে যান। তিনি বলেন, পাপাচারী মানুষের জায়গা সব সময় আড়ালে, তার মর্যাদাবোধ ক্ষীণ, ব্যক্তিত্ব অস্পষ্ট, আর যে গুনাহ সে করে চলেছে তার ভারে মাথা নিচু। ৯১:৭-এর পাশে রাখলে তফাতটা স্পষ্ট, মিলটা এ লেখার দেখানো: সেখানে সূরা শপথ করেছিল সোজা করে গড়া এক প্রাণের, আর এখানে এক আত্মা নুয়ে আছে, চোখের আড়ালে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Slipped In Among the Good",
+          "bn": "ভালো মানুষের ভিড়ে লুকানো"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi closes with a reading from Ibn al-A'rabi that turns the hiding round: he has failed who slipped himself in among the company of the righteous while he is not one of them. Nothing is said here of open sin. The soul is out of sight behind good people, its real state covered by the company it keeps. Next to the earlier picture, a link made here, the low hollow has become a respected gathering, and the man in it is just as hard to find.",
+            "bn": "কুরতুবী শেষ করেন ইবনুল আ'রাবীর একটি পাঠ দিয়ে, যা লুকানোর ছবিটা ঘুরিয়ে দেয়: ব্যর্থ সে, যে নেককারদের দলে নিজেকে ঢুকিয়ে দিয়েছে, অথচ সে তাঁদের একজন নয়। এখানে প্রকাশ্য গুনাহের কোনো কথা নেই। আত্মা আড়ালে আছে ভালো মানুষের পেছনে, তার আসল অবস্থা ঢাকা পড়েছে তাঁদের সঙ্গে থাকায়। আগের ছবির পাশে রাখলে, মিলটা এ লেখার দেখানো, নিচু খাদটা হয়ে গেছে সম্মানিত এক মজলিস। সেখানেও মানুষটাকে খুঁজে পাওয়া ঠিক ততটাই কঠিন।"
+          },
+          {
+            "en": "This line is a mirror for oneself, and a mirror it must stay. Nor is it a reason to leave good company: whoever sits with the righteous hoping to become better is seeking, not hiding. 4:49 and 53:32, set beside it here, turn people away from claiming purity even for themselves, and 53:32 says Allah knows best who is mindful of Him. So nobody may use 91:10 to call a living person, or any community, a buried soul or a pretender among the righteous. The verse describes whoever buries his own soul. It hands no reader a verdict on someone else's, and licenses nothing against anyone.",
+            "bn": "কথাটা নিজের জন্য আয়না, আর আয়নাই থাকতে হবে। ভালো মানুষের সঙ্গ ছেড়ে দেওয়ার কারণও এটা নয়: আরও ভালো হওয়ার আশায় যে নেককারদের পাশে বসে, সে খুঁজছে, লুকাচ্ছে না। এ লেখা পাশে রাখছে ৪:৪৯ ও ৫৩:৩২, যা মানুষকে নিজের পবিত্রতার দাবি করা থেকেও ফিরিয়ে দেয়, আর ৫৩:৩২ বলে, কে আল্লাহকে ভয় করে চলে তা তিনিই ভালো জানেন। তাই ৯১:১০ দেখিয়ে কোনো জীবিত মানুষকে বা কোনো সম্প্রদায়কে চাপা পড়া আত্মা কিংবা নেককার সেজে থাকা লোক বলার অধিকার কারও নেই। আয়াত বর্ণনা করে তাকে, যে নিজের আত্মাকে চাপা দেয়। অন্যের আত্মা নিয়ে কোনো রায় তা পাঠকের হাতে তুলে দেয় না, কারও বিরুদ্ধে কোনো কিছুর অনুমতিও দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Too Noble to Press Down",
+          "bn": "চেপে রাখার মতো তুচ্ছ নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's single sentence on the verse begins with the worth of what is lost. The man has hidden nafsahu al-karimah, his noble soul, which did not deserve to be pressed down and hidden. Nothing in this says the soul was cheap and so ended up underground. It was precious and was put there all the same, and that, as this article hears it, is what makes failure the right word for it.",
+            "bn": "আয়াতটি নিয়ে সা'দীর একটিমাত্র বাক্য শুরু হয় যা হারিয়েছে তার দাম দিয়ে। মানুষটি লুকিয়ে ফেলেছে নাফসাহুল কারীমাহ, তার সম্মানিত আত্মাকে, যাকে দমিয়ে রাখা বা লুকিয়ে ফেলা মানায় না। আত্মাটা সস্তা ছিল বলে মাটির নিচে গেছে, এমন কথা এখানে নেই। সেটা দামি ছিল, তবু সেখানেই রাখা হয়েছে। এ লেখার চোখে এ কারণেই এর জন্য ব্যর্থতা শব্দটা এত মানানসই।"
+          },
+          {
+            "en": "Then he lists how it is done: staining the soul with low habits, drawing near to faults, committing sins, leaving what would complete it and make it grow, and using what disfigures and buries it. Of these five, one is the sin itself. Another is only nearness, and another is an absence, the good that was never done. The examples are this article's: a soul can also go under quietly, through a good deed kept for later, an apology never made, a fault kept close by.",
+            "bn": "তারপর তিনি বলেন কাজটা কীভাবে হয়: নিচু স্বভাবে আত্মাকে নোংরা করা, দোষের কাছাকাছি যাওয়া, গুনাহ করা, যা তাকে পূর্ণ করে আর বাড়ায় তা ছেড়ে দেওয়া, আর যা তাকে কুৎসিত করে ও চাপা দেয় তা কাজে লাগানো। পাঁচটির মধ্যে একটি সরাসরি গুনাহ। আরেকটি শুধু কাছে যাওয়া। আরেকটি এক শূন্যতা, যে ভালো কাজ করাই হয়নি। উদাহরণগুলো এ লেখার: আত্মা চুপচাপও চাপা পড়তে পারে, 'পরে করব' বলে রাখা ভালো কাজে, কখনো না চাওয়া ক্ষমায়, হাতের কাছে রেখে দেওয়া কোনো দোষে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While It Can Be Uncovered",
+          "bn": "মাটি সরানোর সময় থাকতে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith that explains dassaha. What Ibn Kathir and al-Baghawi both place under this verse is the supplication Zayd ibn Arqam (RA) passed on from the Prophet ﷺ, which Muslim records (2722). It asks for refuge from failings that include laziness and miserliness, and asks Allah to give the soul its taqwa and purify it. Its full wording is in the reflection on 91:9. Set beside al-Qurtubi's picture, a link made here, it is a request to be moved out of the hollow.",
+            "bn": "দাসসাহা-র ব্যাখ্যা দেয় এমন কোনো হাদীস এখানে পড়া তাফসীরগুলোর কোনোটিই যুক্ত করেনি। এ আয়াতের নিচে ইবন কাসীর ও বাগাভী দুজনেই রেখেছেন সেই দোয়া, যা যায়দ ইবন আরকাম (রাঃ) নবী ﷺ থেকে পৌঁছে দিয়েছেন আর মুসলিম বর্ণনা করেছেন (২৭২২)। তাতে আশ্রয় চাওয়া হয় এমন কিছু দুর্বলতা থেকে, যার মধ্যে অলসতা আর কৃপণতাও আছে। চাওয়া হয়, আল্লাহ যেন আত্মাকে তার তাকওয়া দেন, তাকে পবিত্র করেন। পুরো দোয়াটি আছে ৯১:৯ আয়াতের আলোচনায়। কুরতুবীর ছবির পাশে রাখলে, মিলটা এ লেখার দেখানো, এ যেন নিচু খাদ থেকে তুলে আনার আবেদন।"
+          },
+          {
+            "en": "What follows is this article's own reading, and no commentary read here says it. The verse announces an outcome, and a person still breathing has not reached his. Whoever feels buried need not take it as a sentence already passed on him: 39:53 tells those who went to excess against their own souls not to despair of Allah's mercy. As-Sa'di's list can be walked backwards while there is time: leave the low habit, step away from the fault, turn back from the sin, take up again whatever completes the soul. With Allah's help, what was laid on by habit can be lifted off by habit.",
+            "bn": "এরপরের কথাটা এ লেখার নিজের পাঠ, এখানে পড়া কোনো তাফসীরে তা নেই। আয়াত একটা পরিণতির ঘোষণা দেয়, আর যে মানুষ এখনো শ্বাস নিচ্ছে সে তার পরিণতিতে পৌঁছায়নি। যার মনে হয় সে চাপা পড়ে গেছে, সে যেন একে নিজের উপর হয়ে যাওয়া রায় ভেবে না বসে: যারা নিজেদের উপর বাড়াবাড়ি করেছে, ৩৯:৫৩ তাদের বলে আল্লাহর রহমত থেকে নিরাশ না হতে। সময় থাকতে সা'দীর তালিকা ধরে উল্টো দিকে হাঁটা যায়: নিচু অভ্যাস ছাড়া, দোষের কাছ থেকে সরে আসা, গুনাহ থেকে তওবা করা, যা আত্মাকে পূর্ণ করে তা আবার হাতে নেওয়া। যে মাটি অভ্যাসে জমেছে, আল্লাহর সাহায্যে অভ্যাসেই তা সরানো যায়।"
+          },
+          {
+            "en": "It can start small, and nobody else needs to know. I can let one person who needs me find me today. I can go back to one good practice that lapsed. I can name to Allah, alone, the thing I have been keeping out of sight, since He has seen it all along. The generous man on the hill lit his fire for somebody else on the road. On al-Qurtubi's telling, his own soul was raised by the same act.",
+            "bn": "শুরুটা ছোট হতে পারে, কারও জানারও দরকার নেই। আমাকে যার দরকার, আজ তাকে আমার নাগাল পেতে দিতে পারি। ছুটে যাওয়া একটা ভালো আমলে ফিরতে পারি। যে জিনিসটা আড়াল করে রেখেছি, একা বসে আল্লাহর কাছে তার নাম নিতে পারি। তিনি তো শুরু থেকেই তা দেখছেন। টিলার উপরের দানশীল মানুষটি আগুন জ্বালাতেন পথের অন্য কারও জন্য। কুরতুবীর বর্ণনায়, সেই একই কাজে উপরে উঠেছে তাঁর নিজের আত্মা।"
+          }
+        ]
+      }
+    ]
+  },
   "91:11": {
     "sections": [
       {
