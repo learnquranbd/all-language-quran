@@ -66307,6 +66307,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Titles will not protect anyone on the Day of Judgement; hold yours lightly now, and seek to be noble with Allah rather than in your own words.",
     "lessonBn": "কিয়ামতের দিন কোনো উপাধি কাউকে বাঁচাবে না। তাই নিজের উপাধি নিয়ে এখনই মাতামাতি কমান, আর নিজের মুখে নয়, আল্লাহর কাছে সম্মানিত হতে চেষ্টা করুন।"
+  },
+  "27:43": {
+    "reflectionEn": "Nothing was missing from her mind. The verse before has just shown the queen weighing every word. Yet something had stood between her and the worship of Allah, and here it is named: what she worshipped besides Him. She came from a people who bowed to the sun, and that was the way of everyone around her. The strongest barriers are often like this: they feel like home. A careful mind can examine everything put before it and still walk past the one thing it has never thought to question. This is no verdict on where anyone was born, and her own story does not end here. What have I simply received, and does it bring me nearer to Allah or quietly keep me back?",
+    "reflectionBn": "তাঁর বুদ্ধিতে কোনো কমতি ছিল না। আগের আয়াতেই দেখা গেছে, রানি প্রতিটি কথা কত মেপে বলেন। তবু তাঁর আর আল্লাহর ইবাদতের মাঝখানে কিছু একটা দাঁড়িয়ে ছিল। এ আয়াত তার নাম বলে দেয়: আল্লাহকে ছেড়ে তিনি যার পূজা করতেন, সেটাই। তিনি এসেছিলেন সূর্যকে সিজদা করা এক জাতি থেকে, চারপাশের সবার পথ ছিল সেটাই। সবচেয়ে শক্ত বাধাগুলো প্রায়ই এমন হয়। বাধা বলে মনেই হয় না, মনে হয় নিজের ঘর। সামনে রাখা সবকিছু যে মন যাচাই করে দেখে, সেও এমন একটা জিনিসের পাশ দিয়ে চলে যায়, যা নিয়ে প্রশ্ন তোলার কথা কখনো মাথায় আসেনি। কে কোথায় জন্মেছে, এ আয়াত তার উপর কোনো রায় নয়। তাঁর নিজের কাহিনিও এখানে শেষ হয়নি। আমি কোন জিনিসগুলো শুধু পেয়ে এসেছি বলে ধরে আছি? সেগুলো কি আমাকে আল্লাহর কাছে নেয়, নাকি চুপচাপ পেছনে টেনে রাখে?",
+    "pointsEn": [
+      "What do I do in my religion or my daily life only because everyone around me has always done it?",
+      "Is there something I love or fear losing that keeps taking the place Allah should have in my day?",
+      "In which matter am I sharp and careful, and in which have I never once stopped to ask whether I am right?",
+      "When someone does not see what seems clear to me, do I think about what they grew up with before I judge them?",
+      "If no one I know did it, would I still hold on to this habit and be ready to answer for it before Allah?"
+    ],
+    "pointsBn": [
+      "দ্বীনে বা রোজকার জীবনে কোন কাজটা আমি করি শুধু এজন্য যে আশপাশের সবাই বরাবর তা করে আসছে?",
+      "এমন কিছু কি আছে, যাকে ভালোবেসে বা হারানোর ভয়ে আমি আমার দিনের সেই জায়গাটা দিয়ে রেখেছি, যা আল্লাহর পাওয়ার কথা?",
+      "কোন ব্যাপারে আমি খুব হুঁশিয়ার, আর কোন ব্যাপারে একবারও থেমে জিজ্ঞেস করিনি যে আমি ঠিক আছি কি না?",
+      "আমার কাছে যা পরিষ্কার, অন্য কেউ তা না দেখলে তাকে বিচার করার আগে আমি কি ভাবি, সে কীসের মধ্যে বড় হয়েছে?",
+      "চেনা কেউ যদি কাজটা না করত, তবু কি আমি এই অভ্যাস ধরে রাখতাম, আর আল্লাহর সামনে এর জবাব দিতে রাজি থাকতাম?"
+    ],
+    "lessonEn": "A sharp mind is not enough while the heart leaves its oldest habits unquestioned; look honestly at what you have always done, and let nothing stand between you and Allah.",
+    "lessonBn": "মন যত ধারালোই হোক, পুরোনো অভ্যাসকে প্রশ্ন না করলে তা যথেষ্ট নয়; বরাবর যা করে আসছেন তা সৎভাবে যাচাই করুন, আর আপনার ও আল্লাহর মাঝখানে কিছুকে দাঁড়াতে দেবেন না।"
   }
 };
 

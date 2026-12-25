@@ -3847,6 +3847,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:43": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Look Back Mid-Story",
+          "bn": "কাহিনির মাঝে পেছন ফেরা"
+        },
+        "p": [
+          {
+            "en": "The surah has just let us hear the queen of Sheba weigh her words over a throne (27:42), and in 27:44 it will let us hear her again. Between the two stands a verse in which she says nothing. It is twelve words long in Arabic, and it looks backward. The first sentence names what had held her: wa-saddaha ma kanat ta'budu min dunillah, that which she was worshipping other than Allah had averted her. The second says where she came from: she was from a disbelieving people.",
+            "bn": "সিংহাসন নিয়ে সাবার রানি কত মেপে জবাব দিলেন, সূরা এইমাত্র তা শুনিয়েছে (২৭:৪২)। ২৭:৪৪ আয়াতে তাঁর কণ্ঠ আবার শোনা যাবে। এই দুইয়ের মাঝখানে এমন এক আয়াত, যেখানে তিনি নিজে কিছুই বলেন না। আরবিতে মাত্র বারোটি শব্দ, আর তার দৃষ্টি পেছনের দিকে। প্রথম বাক্য বলে, কী তাঁকে আটকে রেখেছিল: ওয়া সাদ্দাহা মা কানাত তা'বুদু মিন দূনিল্লাহ, আল্লাহকে ছেড়ে তিনি যার পূজা করতেন, তা-ই তাঁকে ফিরিয়ে রেখেছিল। দ্বিতীয় বাক্য বলে তিনি কোথা থেকে এসেছিলেন: তিনি ছিলেন এক কাফির সম্প্রদায়ের মানুষ।"
+          },
+          {
+            "en": "The verb is sadda, and at-Tabari and Ibn Kathir both explain it with mana'a, to hold back or prevent. The surah has used it before. In 27:24 the hoopoe reports that Satan made her people's deeds look fair to them and so barred them from the way. There the one who bars is Satan; here, on the reading the commentators put first, it is the thing she worshipped. The reflection on 27:24 follows how a wrong is dressed up. This verse asks what it then does to someone with a good mind. None of the commentaries read here attaches a hadith to it.",
+            "bn": "ক্রিয়াটি সাদ্দা। তাবারী আর ইবন কাসীর দুজনেই এর অর্থ করেন মানাআ দিয়ে, মানে আটকে রাখা, বাধা দেওয়া। এই সূরাতেই ক্রিয়াটি আগে এসেছে। ২৭:২৪ আয়াতে হুদহুদ খবর দেয়, শয়তান ওই জাতির কাজগুলো তাদের চোখে সুন্দর করে দিয়েছে, আর এভাবে তাদের পথ থেকে আটকে রেখেছে। সেখানে বাধা দেয় শয়তান। আর এখানে, তাফসীরকারেরা যে পাঠ আগে রাখেন সে অনুযায়ী, বাধা দেয় খোদ পূজার জিনিসটাই। মন্দ কাজ কীভাবে সাজানো হয়, ২৭:২৪ আয়াতের আলোচনায় তা এসেছে। এ আয়াতের প্রশ্ন তার পরেরটা: ভালো বুদ্ধির একজন মানুষের সঙ্গে সেই সাজানো জিনিস কী করে? এখানে দেখা কোনো তাফসীরই আয়াতটির সঙ্গে কোনো হাদিস আনে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sun Stood in Between",
+          "bn": "মাঝখানে দাঁড়িয়ে ছিল সূর্য"
+        },
+        "p": [
+          {
+            "en": "What barred her, and from what? At-Tabari answers that it was her worship of the sun, and that it kept her from worshipping Allah. Al-Baghawi agrees and adds a word: it kept her from tawhid, from holding Allah to be One, and from His worship. Al-Qurtubi speaks of the sun and the moon together. Al-Muyassar does not name the object; what she used to worship, it says, kept her from worshipping Allah alone. As-Sa'di puts the whole loss into a single phrase: it kept her from Islam.",
+            "bn": "কী তাঁকে আটকে রেখেছিল, আর কীসের থেকে? তাবারীর জবাব: তাঁর সূর্যপূজা তাঁকে আল্লাহর ইবাদত থেকে আটকে রেখেছিল। বাগাভীও তা-ই বলেন, সঙ্গে যোগ করেন তাওহীদের কথা। সূর্যের পূজা তাঁকে আল্লাহকে একমাত্র ইলাহ বলে মানা থেকে, আর তাঁর ইবাদত থেকে দূরে রেখেছিল। কুরতুবী সূর্য আর চাঁদের কথা বলেন একসঙ্গে। মুয়াসসার পূজার জিনিসটার নাম নেয় না, শুধু বলে, তিনি যার পূজা করতেন তা তাঁকে এক আল্লাহর ইবাদত থেকে বাধা দিয়েছিল। আর সা'দী গোটা ক্ষতিটা এক কথায় বলে দেন: ইসলাম থেকে।"
+          },
+          {
+            "en": "Others look behind the act to what it did to her knowing. At-Tabari transmits from Mujahid that it was her unbelief in what Allah had decreed that barred her from being guided to the truth. An-Nahhas, quoted by al-Qurtubi, says that her worship of it kept her from learning \"what we have learned\" (our translation), and so from submitting. On these wordings the obstacle is not an army or a locked gate. It is a devotion that already filled the place, and while it filled that place, He to whom all worship belongs was not sought there.",
+            "bn": "অন্যরা কাজটার পেছনে তাকান, দেখেন তা তাঁর জানার উপর কী প্রভাব ফেলেছিল। তাবারী মুজাহিদ থেকে বর্ণনা করেন, আল্লাহর ফয়সালাকে অস্বীকার করাই তাঁকে সত্যের দিশা পাওয়া থেকে আটকে রেখেছিল। কুরতুবীর উদ্ধৃতিতে নাহহাস বলেন, ওই পূজাই তাঁকে \"আমরা যা জেনেছি\" (আমাদের অনুবাদ) তা জানতে দেয়নি, তাই আত্মসমর্পণও করা হয়নি। এসব কথায় বাধাটা কোনো সৈন্যদল নয়, তালা দেওয়া ফটকও নয়। বাধা এমন এক ভক্তি, যা আগে থেকেই জায়গাটা দখল করে বসে ছিল। যতদিন তা বসে ছিল, ইবাদত যাঁর হক, সেখানে তাঁর খোঁজ পড়েনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Barring Was a Mercy",
+          "bn": "আটকানোটাই যদি রহমত হয়"
+        },
+        "p": [
+          {
+            "en": "The Arabic can also be heard the other way round. At-Tabari says that if someone explained it as Sulayman (AS) barring her from what she used to worship, standing between her and it, that would be a good reading; and if someone said that Allah barred her from it by granting her Islam, that too would be sound. Al-Qurtubi allows both. Al-Baghawi passes on the view about Sulayman (AS) under the words \"it is said\", and Ibn Kathir repeats at-Tabari's two possibilities.",
+            "bn": "আরবি বাক্যটা উল্টো দিক থেকেও শোনা যায়। তাবারী বলেন, কেউ যদি এর অর্থ করেন যে সুলাইমান (আঃ) তাঁকে ওই পূজা থেকে ফিরিয়ে রেখেছিলেন, তাঁর আর তাঁর পূজার জিনিসের মাঝখানে দাঁড়িয়েছিলেন, তবে সেটা ভালো ব্যাখ্যা। আর কেউ যদি বলেন, আল্লাহই ইসলামের তাওফীক দিয়ে তাঁকে তা থেকে ফিরিয়েছেন, তবে সেটাও সঠিক ব্যাখ্যা। কুরতুবী দুটোরই সুযোগ রাখেন। সুলাইমান (আঃ)-এর মতটি বাগাভী আনেন 'বলা হয়' কথাটি দিয়ে। আর ইবন কাসীর তাবারীর দুটি সম্ভাবনাই আবার উল্লেখ করেন।"
+          },
+          {
+            "en": "The difference turns on the small word ma: it is either the thing that does the barring or the thing she is barred from. On the first hearing the verse explains a delay. On the others it reports a rescue, with idolatry as the thing shut away from her. Those who list the alternatives put the first reading forward and leave the others standing, and this reflection settles nothing between them. Both hearings share something worth keeping. The worship of a created thing and the worship of Allah alone do not settle side by side in one heart; each keeps the other out.",
+            "bn": "পার্থক্যটা ছোট্ট 'মা' শব্দে। হয় সেটাই বাধা দিচ্ছে, নয়তো সেটার কাছ থেকেই তাঁকে ফেরানো হচ্ছে। প্রথম পাঠে আয়াতটি বোঝায়, কেন তাঁর দেরি হলো। অন্য পাঠগুলোতে আয়াতটি উদ্ধারের খবর, যেখানে শিরকের দরজাটাই তাঁর সামনে বন্ধ করে দেওয়া হয়েছে। যাঁরা এসব বিকল্প উল্লেখ করেন, তাঁরা প্রথম পাঠটি সামনে রাখেন আর বাকিগুলোও খোলা রাখেন। এই আলোচনাও এর কোনো মীমাংসা করছে না। তবে দুই পাঠেই একটা কথা মেলে, যা মনে রাখার মতো। সৃষ্ট কোনো জিনিসের পূজা আর এক আল্লাহর ইবাদত একই অন্তরে পাশাপাশি থিতু হয় না। একটা থাকলে অন্যটাকে সে বাইরে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sulayman's Words, or His Lord's",
+          "bn": "কথাগুলো সুলাইমানের, নাকি তাঁর রবের"
+        },
+        "p": [
+          {
+            "en": "Who is telling us this about her? Ibn Kathir reports from Mujahid and Sa'id ibn Jubayr that these words complete the speech of Sulayman (AS): having said that knowledge was given to him and his people before her, he adds what had kept her back. Ibn Kathir calls this view good, and supports it from the order of the story, since she made her Islam known only afterwards. As-Sa'di introduces the words with \"Allah the Exalted said\", and al-Baghawi says of the closing sentence that Allah informed us by it. Who speaks the sentence before this is a question of its own, treated in the reflection on 27:42.",
+            "bn": "রানির সম্পর্কে এ কথা আমাদের বলছেন কে? ইবন কাসীর মুজাহিদ আর সাঈদ ইবন জুবাইর থেকে জানান, এগুলো সুলাইমান (আঃ)-এর কথারই বাকি অংশ। তাঁকে ও তাঁর লোকদের রানির আগেই জ্ঞান দেওয়া হয়েছে, এ কথা বলার পর তিনি জানাচ্ছেন কী রানিকে আটকে রেখেছিল। ইবন কাসীর মতটিকে ভালো বলেন। কাহিনির ক্রম থেকে সমর্থনও দেখান: রানি তাঁর ইসলাম প্রকাশ করেছিলেন এর পরেই। অন্যদিকে সা'দী কথাগুলো শুরু করেন 'আল্লাহ তাআলা বলেছেন' বলে। আর বাগাভী শেষ বাক্যটি সম্পর্কে বলেন, এ দিয়ে আল্লাহ খবর দিয়েছেন। এর আগের বাক্যটি কার মুখের, সেটা আলাদা প্রশ্ন। ২৭:৪২ আয়াতের আলোচনায় তা এসেছে।"
+          },
+          {
+            "en": "What follows is this reflection's own remark, not a point the commentaries read here make. On either view, nothing in these words mocks the queen or calls her foolish. They name what held her back, and they name it before they mention her people. Whether it is Sulayman (AS) speaking of a ruler who has come to his court, or Allah giving the reason Himself, what reaches the listener is a reason, stated without a word of ridicule.",
+            "bn": "এবারের কথাটি এই আলোচনার নিজের পর্যবেক্ষণ, এখানে দেখা তাফসীরগুলোর কথা নয়। যে মতই ধরা হোক, এখানে রানিকে নিয়ে কোনো ঠাট্টা নেই, তাঁকে বোকাও বলা হয়নি। কথাগুলো বলে কী তাঁকে আটকে রেখেছিল, আর তা বলে তাঁর জাতির উল্লেখ করার আগেই। দরবারে আসা এক শাসকের কথা সুলাইমান (আঃ) বলছেন, কিংবা আল্লাহ নিজেই কারণটা জানাচ্ছেন, দুই ক্ষেত্রেই শ্রোতার কাছে পৌঁছায় একটা কারণ, যার সঙ্গে বিদ্রূপের একটি শব্দও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not for Lack of Understanding",
+          "bn": "বুঝের অভাবে নয়"
+        },
+        "p": [
+          {
+            "en": "Here the commentators are careful, and their care is the heart of the verse. At-Tabari says that what kept her from worshipping Allah was not ignorance on her part, nor that she could not reason. It was only her worship of the sun and the moon, and that belonged to the religion of her people and her fathers, whose tracks she followed. Al-Baghawi passes on a reading that says the same outright: she was not held back by any deficiency in her mind, but by what she used to worship besides Allah.",
+            "bn": "এ জায়গায় তাফসীরকারেরা খুব সাবধান, আর তাঁদের এই সাবধানতাই আয়াতটির প্রাণ। তাবারী বলেন, রানির অজ্ঞতা তাঁকে আল্লাহর ইবাদত থেকে আটকায়নি, তিনি বুঝতেন না এমনও নয়। আটকেছিল শুধু সূর্য আর চাঁদের পূজা। সেটা ছিল তাঁর জাতি ও বাপদাদার ধর্ম, আর তিনি চলেছিলেন তাঁদেরই পায়ের ছাপ ধরে। বাগাভী একটি ব্যাখ্যা উল্লেখ করেন, যেখানে কথাটা আরও খোলাখুলি: বুদ্ধির কোনো ঘাটতি তাঁকে আটকে রাখেনি, রেখেছিল আল্লাহকে ছেড়ে তিনি যার পূজা করতেন তা।"
+          },
+          {
+            "en": "Al-Muyassar and as-Sa'di say it in nearly the same sentence. She had intelligence and quickness enough to know truth from falsehood, \"but false beliefs take away the insight of the heart\" (our translation). The reflection on 27:42 has already shown that intelligence at work. This verse sets something beside it that a reader may not expect. A person can be sharp in every matter laid before them and still be kept from the greatest matter of all, because a quick mind and a seeing heart are not the same thing.",
+            "bn": "মুয়াসসার আর সা'দী প্রায় একই বাক্যে কথাটা বলেন। সত্য আর মিথ্যা আলাদা করে চেনার মতো মেধা ও তীক্ষ্ণ বুদ্ধি রানির ছিল, \"কিন্তু বাতিল আকীদা অন্তরের দৃষ্টি কেড়ে নেয়\" (আমাদের অনুবাদ)। সেই মেধা কীভাবে কাজ করে, ২৭:৪২ আয়াতের আলোচনায় তা দেখা গেছে। এ আয়াত তার পাশে এমন কিছু রাখে, যা পাঠক হয়তো আশা করেন না। সামনে আসা প্রতিটি ব্যাপারে মানুষ ধারালো হতে পারে, তবু সবচেয়ে বড় ব্যাপারটাতেই আটকে থাকতে পারে। কারণ চটপটে বুদ্ধি আর দেখতে পাওয়া অন্তর এক জিনিস নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Only Worship She Knew",
+          "bn": "যে পূজা ছাড়া কিছু জানতেন না"
+        },
+        "p": [
+          {
+            "en": "Then comes the second sentence: innaha kanat min qawmin kafirin, indeed, she was from a disbelieving people. At-Tabari, al-Baghawi and al-Qurtubi all note that it begins afresh, as a statement standing on its own. Al-Baghawi fills it in. She was from a people who worshipped the sun, she grew up among them, and she knew nothing except the worship of the sun. Al-Muyassar adds that she carried on in their religion. For someone raised like that, the worship is hardly a choice they remember making. It is simply how the world has always been.",
+            "bn": "এরপর দ্বিতীয় বাক্য: ইন্নাহা কানাত মিন কাওমিন কাফিরীন, তিনি ছিলেন এক কাফির সম্প্রদায়ের মানুষ। তাবারী, বাগাভী আর কুরতুবী তিনজনই খেয়াল করিয়ে দেন, বাক্যটি নতুন করে শুরু হয়েছে, নিজের পায়ে দাঁড়ানো আলাদা একটি কথা। বাগাভী ছবিটা ভরে দেন। রানি ছিলেন সূর্যপূজারি এক জাতির মানুষ, তাদের মধ্যেই বড় হয়েছেন, আর সূর্যের পূজা ছাড়া অন্য কিছু জানতেনই না। মুয়াসসার যোগ করে, তিনি তাদের ধর্মেই থেকে গিয়েছিলেন। এভাবে যে বড় হয়, এ পূজা সে কবে বেছে নিয়েছিল তা তার মনে থাকার কথা নয়। তার কাছে দুনিয়াটা বরাবর এমনই।"
+          },
+          {
+            "en": "This explains her without excusing the deed. At-Tabari reads the line as saying that she was herself an unbeliever, from an unbelieving people, and nothing in the verse treats the worship of the sun as harmless because it was handed down. Yet the verse takes the trouble to say where she came from. It lets us see a whole upbringing behind one person's error. That is a fuller way of looking at someone than asking only why they did not know better, and it keeps two things together that we often pull apart: the wrong is still wrong, and the person still has a history.",
+            "bn": "এতে রানিকে বোঝা যায়, কিন্তু কাজটা মাফ হয়ে যায় না। তাবারীর ব্যাখ্যায় বাক্যটির অর্থ, তিনি নিজেও কাফির ছিলেন, আর এসেছিলেন কাফির সম্প্রদায় থেকে। বাপদাদার কাছ থেকে পাওয়া বলে সূর্যপূজা নির্দোষ, এমন কথা আয়াতের কোথাও নেই। তবু তিনি কোথা থেকে এসেছেন, আয়াতটি তা আলাদা করে বলে। একজন মানুষের ভুলের পেছনে তার গোটা বেড়ে ওঠাটা দেখতে দেয়। কেন সে বুঝল না, শুধু এটুকু জিজ্ঞেস করার চেয়ে এই দেখা অনেক পূর্ণ। আমরা যে দুটি জিনিস প্রায়ই আলাদা করে ফেলি, আয়াতটি তা একসঙ্গে ধরে রাখে: অন্যায়টা অন্যায়ই, আবার মানুষটারও একটা অতীত আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Among the Rarest of Things",
+          "bn": "সবচেয়ে বিরল ঘটনার একটি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws out what follows from this. That a single person should break away from the people of a religion and a settled custom, over something he sees by his own reason to be their straying and error, is, he writes, among the rarest things there are; and so it is no wonder that she remained in unbelief. Most of us like to think that we would have seen through it, had we been raised there. As-Sa'di has already said that she had the mind to tell truth from falsehood, so the remark speaks of how strong a custom is, not of any weakness in her.",
+            "bn": "এ থেকে কী দাঁড়ায়, সা'দী তা খুলে বলেন। নিজের বুদ্ধিতে কোনো ধর্মের আর চলে আসা রীতির মানুষদের ভুল ও পথহারা দশা দেখে একজন মানুষ তাদের থেকে আলাদা হয়ে যাবে, তাঁর মতে এটা সবচেয়ে বিরল ঘটনাগুলোর একটি। তাই রানির কুফরে থেকে যাওয়ায় অবাক হওয়ার কিছু নেই। আমরা অনেকেই ভাবতে ভালোবাসি, ওখানে বড় হলে আমরা ঠিকই ভুলটা ধরে ফেলতাম। সা'দী আগেই বলেছেন, সত্য-মিথ্যা চেনার বুদ্ধি রানির ছিল। তাই কথাটা রীতির জোর কতখানি তা নিয়ে, রানির কোনো দুর্বলতা নিয়ে নয়।"
+          },
+          {
+            "en": "The Qur'an does show us such a rare break. In 6:78 Ibrahim (AS) watches the sun set and tells his people that he is free of what they associate with Allah, and in 6:79 he turns his face to the Maker of the heavens and the earth. The commoner answer is in 43:22, where people say that they found their fathers upon a religion and are guided in their footsteps. At-Tabari's word for the tracks the queen followed, athar, is the very word used there. Both 6:79 and 43:22 have reflections of their own.",
+            "bn": "এমন বিরল আলাদা হয়ে যাওয়া কুরআন আমাদের দেখিয়েছে। ৬:৭৮ আয়াতে ইবরাহীম (আঃ) সূর্যকে ডুবতে দেখেন, আর নিজের জাতিকে বলে দেন, তারা আল্লাহর সঙ্গে যাদের শরিক করে তাদের সঙ্গে তাঁর কোনো সম্পর্ক নেই। ৬:৭৯ আয়াতে তিনি মুখ ফেরান আসমান ও জমিনের স্রষ্টার দিকে। বেশির ভাগ মানুষের জবাবটা আছে ৪৩:২২ আয়াতে: বাপদাদাকে আমরা এক ধর্মের উপর পেয়েছি, তাদের পায়ের ছাপ ধরেই আমরা সঠিক পথে আছি। রানি যে পায়ের ছাপ ধরে চলেছিলেন, তার জন্য তাবারীর শব্দ 'আসার'। ওই আয়াতেও ঠিক সেই শব্দ। ৬:৭৯ ও ৪৩:২২ দুটি আয়াতেরই আলাদা আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Judging by Where Someone Began",
+          "bn": "শুরুটা দেখে কাউকে বিচার নয়"
+        },
+        "p": [
+          {
+            "en": "This must be said plainly. The verse speaks of the sun-worship of the queen's people in their own time, and of how it held one person back. It licenses nothing against any living person or community. It gives no one leave to judge anyone by the family, the town or the people they come from, or to treat anyone as closed to the truth because of where they grew up. The story itself refuses that use. The same queen of whom it says here that she was from a disbelieving people is, in the very next verse, submitting to the Lord of the worlds (27:44).",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলছে রানির জাতির সেই সময়ের সূর্যপূজার কথা, আর তা একজন মানুষকে কীভাবে আটকে রেখেছিল সেই কথা। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কে কোন পরিবার, কোন শহর বা কোন জাতি থেকে এসেছে, তা দেখে কাউকে বিচার করার অনুমতিও দেয় না। কেউ অমুক জায়গায় বড় হয়েছে বলে সত্য তার কাছে পৌঁছাবে না, এমন ধরে নেওয়ার অনুমতিও দেয় না। কাহিনিটা নিজেই সে পথ বন্ধ করে দেয়। এখানে যাঁকে কাফির সম্প্রদায়ের মানুষ বলা হলো, ঠিক পরের আয়াতেই তিনি বিশ্বজগতের রবের কাছে আত্মসমর্পণ করছেন (২৭:৪৪)।"
+          },
+          {
+            "en": "One more observation is this reflection's own, not the commentators'. The surah does not show the queen reasoning her way out of her people's worship alone. Word came to her from outside: a letter that opened with the name of Allah and called her to come in submission (27:30 and 27:31). If a break with inherited habit is as rare as as-Sa'di says, it is no surprise that someone had to carry the word to her. We can take from this a manner for ourselves: to someone who does not see what we see, offer a clear and courteous word, not our astonishment.",
+            "bn": "আরেকটি পর্যবেক্ষণও এই আলোচনার নিজের, তাফসীরকারদের নয়। রানি একা একা ভেবে নিজের জাতির পূজা থেকে বেরিয়ে এলেন, সূরা এমন ছবি আঁকে না। ডাকটা এসেছিল বাইরে থেকে: এক চিঠি, যার শুরু আল্লাহর নামে, আর যাতে ছিল আত্মসমর্পণ করে চলে আসার আহ্বান (২৭:৩০ ও ২৭:৩১)। পাওয়া অভ্যাস ভেঙে বেরিয়ে আসা যদি সা'দীর কথামতো এতই বিরল হয়, তাহলে কথাটা যে কাউকে তাঁর কাছে পৌঁছে দিতে হয়েছিল, তাতে অবাক হওয়ার কিছু নেই। এ থেকে আমরা নিজেদের জন্য একটা আদব নিতে পারি: আমরা যা দেখছি তা যে দেখছে না, তাকে আমাদের বিস্ময় না দেখিয়ে স্পষ্ট ও ভদ্র একটা কথা বলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking About What Feels Normal",
+          "bn": "যা স্বাভাবিক লাগে, তাকেই প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Turned toward the reader, the verse asks about the things we have never thought to examine. Something we grew up beside, honoured by everyone around us, can stand between us and what Allah asks without once looking like an obstacle. It may be the fear of what relatives will say, a grudge a family has kept for years, or a way of earning nobody at home has ever questioned. These are not the worship the verse speaks of, and should not be called by its name. But they too can take up a place in us and hold us back.",
+            "bn": "পাঠকের দিকে ফিরলে আয়াতটি সেসব জিনিস নিয়ে প্রশ্ন তোলে, যা যাচাই করার কথা আমাদের মাথায়ই আসেনি। যে জিনিসের পাশে আমরা বড় হয়েছি, চারপাশের সবাই যাকে সম্মান করে, তা আমাদের আর আল্লাহর হুকুমের মাঝখানে দাঁড়িয়ে থাকতে পারে, অথচ একবারও বাধা বলে মনে হবে না। হতে পারে তা আত্মীয়রা কী বলবে সেই ভয়, পরিবারে বছরের পর বছর পুষে রাখা কোনো রাগ, কিংবা এমন কোনো রোজগারের পথ যা নিয়ে ঘরে কেউ কখনো প্রশ্ন তোলেনি। আয়াতে যে পূজার কথা, এগুলো তা নয়, সে নামে এগুলোকে ডাকাও ঠিক নয়। তবু এগুলোও আমাদের ভেতরে জায়গা দখল করে আমাদের আটকে রাখতে পারে।"
+          },
+          {
+            "en": "The way out can start small. Take one thing you do only because it has always been done, and ask whether you would still answer for it before Allah if no one you know did it. What is good will pass the question and come out stronger, because now you hold it knowingly. What does not pass should be put down. And ask Him for what a quick mind cannot give itself: a heart that sees, and nothing loved so much that it stands between us and Him.",
+            "bn": "বেরোনোর পথটা ছোট করেই শুরু হতে পারে। এমন একটা কাজ বেছে নিন, যা করেন শুধু বরাবর করা হয়ে আসছে বলে। নিজেকে জিজ্ঞেস করুন, চেনা কেউ যদি এটা না করত, তবু কি আপনি আল্লাহর সামনে এর জবাব দিতে রাজি থাকতেন? যা ভালো, তা এই প্রশ্নে টিকে যাবে, আরও মজবুতও হবে, কারণ এখন আপনি তা জেনেবুঝে ধরে আছেন। যা টিকবে না, তা নামিয়ে রাখা দরকার। আর চটপটে বুদ্ধি নিজেকে যা দিতে পারে না, তা চেয়ে নিন আল্লাহর কাছে: এমন অন্তর যা দেখতে পায়, আর এমন কোনো ভালোবাসা নয় যা আমাদের ও তাঁর মাঝখানে দাঁড়িয়ে যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "27:45": {
     "sections": [
       {
