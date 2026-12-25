@@ -63733,6 +63733,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Obey Allah on easy days and tired ones alike, and do not fear that being faithful to Him will cost you what only He gives.",
     "lessonBn": "সহজ দিনে হোক বা ক্লান্ত দিনে, আল্লাহর আনুগত্য ধরে রাখুন। তাঁর প্রতি বিশ্বস্ত থাকলে এমন কিছু হারাবেন, এ ভয় করবেন না, যা কেবল তিনিই দেন।"
+  },
+  "29:40": {
+    "reflectionEn": "Four endings stand side by side here: a wind full of stones, a cry, the earth opening, the water closing. No names are attached. What the verse does say plainly is this: each was seized for his own sin, and Allah did not wrong them; they were wronging themselves. It tells of peoples whose story Allah Himself made known. So no flood, storm or earthquake of our day is mine to explain, and no one who suffers one is mine to judge. What is mine is the last clause. A person can wrong his own soul while quite sure he is doing it good. Which of my gains is really a loss? And what does my soul still have a right to that I keep from it?",
+    "reflectionBn": "এখানে পাশাপাশি চারটি পরিণতি: পাথরভরা ঝড়ো বাতাস, এক বিকট আওয়াজ, ফেটে যাওয়া জমিন, আর মাথার উপর বন্ধ হয়ে যাওয়া পানি। কোনোটির সঙ্গে কোনো নাম নেই। আয়াত যা সোজাসুজি বলে তা হলো: প্রত্যেকে ধরা পড়েছে নিজের গুনাহের কারণে, আর আল্লাহ তাদের উপর জুলুম করেননি, তারা নিজেরাই নিজেদের উপর জুলুম করছিল। এ কথা এমন সব জাতির, যাদের কাহিনি আল্লাহ নিজে জানিয়েছেন। তাই আজকের কোনো বন্যা, ঝড় বা ভূমিকম্পের কারণ বলে দেওয়া আমার কাজ নয়, তাতে বিপদে পড়া কারও বিচার করাও আমার কাজ নয়। আমার জন্য রয়ে গেছে শেষ বাক্যটি। মানুষ নিজের আত্মার উপর জুলুম করতে পারে, অথচ নিশ্চিত থাকে যে সে তার ভালোই করছে। আমার কোন লাভটা আসলে লোকসান? আর আমার আত্মার কোন হকটা আমি এখনো আটকে রেখেছি?",
+    "pointsEn": [
+      "Which habit of mine do I count as a benefit, though it leaves my soul a little poorer each time?",
+      "What has Allah given me this week, and did it bring me closer to worship or pull me away from it?",
+      "Which warning has already reached me, and how long have I been living on the time I was given after it?",
+      "When I hear of a flood or an earthquake, is my first thought to help and pray, or to guess at someone's sins?",
+      "Which sin of mine do I keep explaining by other people's faults, when the verse says each for his own?"
+    ],
+    "pointsBn": [
+      "আমার কোন অভ্যাসকে আমি লাভ বলে গুনি, অথচ প্রতিবার তা আমার আত্মাকে একটু করে গরিব করে দেয়?",
+      "এ সপ্তাহে আল্লাহ আমাকে কী দিয়েছেন? তা কি আমাকে ইবাদতের কাছে এনেছে, নাকি দূরে টেনে নিয়েছে?",
+      "কোন সতর্কবাণী আমার কাছে এর মধ্যেই পৌঁছে গেছে? তারপর পাওয়া সময়টুকু আমি কত দিন ধরে খরচ করে চলেছি?",
+      "বন্যা বা ভূমিকম্পের খবর শুনলে আমার প্রথম চিন্তা কি সাহায্য আর দোয়া, নাকি কারও গুনাহ নিয়ে আন্দাজ?",
+      "আমার কোন গুনাহের দায় আমি বারবার অন্যের দোষ দিয়ে বোঝাই, যখন আয়াত বলছে প্রত্যেকে নিজেরটার জন্য?"
+    ],
+    "lessonEn": "Answer for your own sins while there is still time, give your soul the worship it was made for, and never read another person's disaster as a verdict on them.",
+    "lessonBn": "সময় থাকতে নিজের গুনাহের হিসাব নিন, আত্মাকে দিন সেই ইবাদত যার জন্য তার সৃষ্টি, আর কারও বিপদকে কখনো তার বিরুদ্ধে রায় বলে পড়বেন না।"
   }
 };
 

@@ -2699,6 +2699,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "29:40": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Verb Over Four Ends",
+          "bn": "এক ক্রিয়ার নিচে চার পরিণতি"
+        },
+        "p": [
+          {
+            "en": "Fa-kullan akhadhna bi-dhanbihi: so each We seized for his sin. The sentence comes straight after a run of names: 'Ad and Thamud in 29:38, Qarun, Pharaoh and Haman in 29:39. Al-Qurtubi relays al-Kisa'i's note on its first word: kullan is the object of akhadhna, as if to say, We seized each for his sin. A reader may notice that in the verse itself each stands in front of the verb. Before any manner of death is mentioned, the reader has been told two things: no one in the list was passed over, and each was taken for something of his own.",
+            "bn": "ফাকুল্লান আখাযনা বিযাম্বিহী: অতঃপর প্রত্যেককে আমি তার গুনাহের কারণে পাকড়াও করেছি। কথাটি আসে একসারি নামের ঠিক পরে। ২৯:৩৮ আয়াতে আদ ও সামূদ, ২৯:৩৯ আয়াতে কারূন, ফেরাউন ও হামান। প্রথম শব্দটি নিয়ে কুরতুবী কিসাঈর একটি মন্তব্য আনেন: কুল্লান হলো আখাযনা ক্রিয়ার কর্ম, যেন বলা হচ্ছে আখাযনা কুল্লান, পাকড়াও করেছি প্রত্যেককে। পাঠক খেয়াল করতে পারেন, আয়াতে 'প্রত্যেক' শব্দটি এসেছে ক্রিয়ার আগে। কার মৃত্যু কীভাবে হলো, তা বলার আগেই পাঠক দুটি কথা জেনে যান। তালিকার কেউ বাদ পড়েনি, আর প্রত্যেকে ধরা পড়েছে তার নিজের কিছুর জন্য।"
+          },
+          {
+            "en": "Then the verse counts out four endings, and each opens with the same words, minhum man, among them was one who. On some We sent a hasib; some the cry seized; some We made the earth swallow; some We drowned. It attaches no name to any of the four. The reflection on 15:73 notes this and leaves the pairs unmade. The commentators did make them, and not all alike. How each side argued is worth as much as its answer, because the argument shows how a list in the Qur'an can be read.",
+            "bn": "এরপর আয়াত একে একে চারটি পরিণতি বলে, আর প্রতিটির শুরু একই কথায়: মিনহুম মান, তাদের মধ্যে কেউ ছিল এমন। কারও উপর আমি পাঠিয়েছি হাসিব, কাউকে ধরেছে বিকট আওয়াজ, কাউকে জমিনে ধসিয়ে দিয়েছি, কাউকে ডুবিয়ে দিয়েছি। চারটির কোনোটির সঙ্গেই কোনো নাম জোড়া নেই। ১৫:৭৩ আয়াতের আলোচনা এ কথাটা লক্ষ করে, আর জোড়া না মিলিয়েই ছেড়ে দেয়। তাফসীরকারেরা কিন্তু মিলিয়েছেন, তবে সবাই একভাবে নয়। কে কী উত্তর দিলেন, শুধু সেটাই দেখার বিষয় নয়, কে কীভাবে যুক্তি দিলেন সেটাও সমান দামি। কুরআনের একটি তালিকা কীভাবে পড়া যায়, তা ধরা পড়ে সেই যুক্তিতেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wind With Something to Throw",
+          "bn": "যে বাতাস কিছু ছুড়ে মারে"
+        },
+        "p": [
+          {
+            "en": "One of the four words needs explaining first. Al-Qurtubi and al-Baghawi define the hasib as a wind that carries hasba', small pebbles. At-Tabari widens what the wind may carry: the Arabs, he says, give the name to a storm wind with small pebbles in it, or snow, or hail and ice, and he quotes the poet al-Akhtal, whose wind pelts the thorn trees with a hasib of its snow. The word is studied at more length in the reflections on 17:68 and 54:34.",
+            "bn": "চারটি শব্দের একটিকে আগে বুঝে নেওয়া দরকার। কুরতুবী ও বাগাভী হাসিবের সংজ্ঞা দেন এমন বাতাস হিসেবে, যা হাসবা, অর্থাৎ ছোট ছোট নুড়ি বয়ে আনে। বাতাস আর কী বয়ে আনতে পারে, তাবারী সেই পরিসর বাড়িয়ে দেন। তাঁর কথায়, আরবরা এ নাম দেয় সেই ঝোড়ো বাতাসকে যাতে ছোট নুড়ি থাকে, কিংবা তুষার, কিংবা শিলা ও বরফ। তিনি কবি আখতালের কবিতা আনেন, যেখানে বাতাস কাঁটাগাছের গায়ে ছুড়ে মারে তার তুষারের হাসিব। শব্দটি নিয়ে আরও বিস্তারিত কথা আছে ১৭:৬৮ ও ৫৪:৩৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi then adds a short clause: the word is used for every punishment. As-Sa'di's gloss leans the same way, a punishment that pelts them, without saying with what. This breadth matters for what follows. Think of the hasib as a wind, and 'Ad come to mind, whose end was a wind. Think of what it throws, and the people of Lut (AS) come to mind, on whom stones fell. Al-Muyassar keeps both halves in one line, a violent wind throwing stones of clay at them, and gives it to the people of Lut.",
+            "bn": "এরপর কুরতুবী ছোট একটি বাক্য যোগ করেন: শব্দটি সব রকম আযাবের জন্যই ব্যবহৃত হয়। সা'দীর ব্যাখ্যাও সেদিকেই ঝোঁকে: এমন আযাব যা তাদের উপর ছুড়ে মারা হয়। কী ছোড়া হয়, তা তিনি বলেন না। সামনের আলোচনার জন্য এই প্রশস্ততা জরুরি। হাসিবকে বাতাস হিসেবে ভাবলে মনে আসে আদের কথা, যাদের শেষ হয়েছিল বাতাসে। আর সে বাতাস যা ছোড়ে তার কথা ভাবলে মনে আসে লূত (আঃ)-এর সম্প্রদায়ের কথা, যাদের উপর পাথর পড়েছিল। মুয়াসসার দুই দিকই এক লাইনে রাখে: প্রচণ্ড এক বাতাস, যা তাদের গায়ে মাটির পাথর ছুড়ছিল। আর সেটিকে সে লূতের সম্প্রদায়ের বলেই জানায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Ways to Fill the List",
+          "bn": "তালিকা পূরণের দুই পথ"
+        },
+        "p": [
+          {
+            "en": "On the hasib there are two answers. The people of Lut: so Ibn 'Abbas (RA) and Qatada in at-Tabari's reports, and at-Tabari himself, al-Baghawi, al-Qurtubi and al-Muyassar. 'Ad: so Ibn Kathir, and as-Sa'di, who quotes 69:7 on the wind set upon them for seven nights and eight days. On the cry, Ibn 'Abbas (RA) names Thamud, as do al-Baghawi, Ibn Kathir and as-Sa'di. Qatada names the people of Shu'ayb (AS). At-Tabari, al-Qurtubi and al-Muyassar name both.",
+            "bn": "হাসিব নিয়ে উত্তর দুটি। এক, লূতের সম্প্রদায়। তাবারীর আনা বর্ণনায় এ কথা ইবন আব্বাস (রাঃ) ও কাতাদার। তাবারী নিজে, বাগাভী, কুরতুবী ও মুয়াসসারও তা-ই বলেন। দুই, আদ। এ কথা ইবন কাসীরের, আর সা'দীরও। সা'দী ৬৯:৭ আয়াত উদ্ধৃত করেন, যেখানে সাতটি রাত আর আটটি দিন ধরে তাদের উপর বাতাস চাপিয়ে রাখার কথা আছে। বিকট আওয়াজের বেলায় ইবন আব্বাস (রাঃ) বলেন সামূদ। বাগাভী, ইবন কাসীর ও সা'দীও তা-ই বলেন। কাতাদা বলেন শু‘আয়ব (আঃ)-এর সম্প্রদায়। তাবারী, কুরতুবী ও মুয়াসসার দুটিরই নাম নেন।"
+          },
+          {
+            "en": "On the swallowing the commentaries read here agree: it is Qarun, whose story is told in the reflection on 28:81. On the drowning they part again. Ibn 'Abbas (RA) names the people of Nuh (AS), Qatada the people of Pharaoh; at-Tabari, al-Baghawi, al-Qurtubi and al-Muyassar name both; Ibn Kathir and as-Sa'di name Pharaoh, Haman and their troops. As-Sa'di words all four of his pairs as examples, like 'Ad, like the people of Salih (AS), like Qarun, like Pharaoh, so his list reads as cases rather than a closed count.",
+            "bn": "জমিনে ধসে যাওয়া নিয়ে এখানে পড়া তাফসীরগুলো একমত। এ হলো কারূন, আর তার কাহিনি আছে ২৮:৮১ আয়াতের আলোচনায়। ডুবে যাওয়া নিয়ে তাঁরা আবার আলাদা হয়ে যান। ইবন আব্বাস (রাঃ) বলেন নূহ (আঃ)-এর সম্প্রদায়, কাতাদা বলেন ফেরাউনের সম্প্রদায়। তাবারী, বাগাভী, কুরতুবী ও মুয়াসসার দুটিরই নাম নেন। ইবন কাসীর ও সা'দী বলেন ফেরাউন, হামান ও তাদের সৈন্যদল। সা'দী চারটি জোড়াই বলেন উদাহরণের ভাষায়: যেমন আদ, যেমন সালিহ (আঃ)-এর সম্প্রদায়, যেমন কারূন, যেমন ফেরাউন। তাই তাঁর তালিকা কয়েকটি নমুনার মতো শোনায়, শেষ হিসাবের মতো নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Allah Did Not Single Out",
+          "bn": "আল্লাহ যা আলাদা করে বলেননি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari paraphrases the opening as We seized all these nations that We have mentioned to you, O Muhammad. The peoples of Lut, Nuh and Shu'ayb (AS), whom he goes on to name, have all been told of earlier in this surah, so on his reading each reaches back well beyond the last five names. When he comes to the disputed endings, the cry and the drowning, he does not weigh one report against the other. He asks what the wording allows.",
+            "bn": "আয়াতের শুরুটা তাবারী নিজের ভাষায় বলেন এভাবে: হে মুহাম্মাদ, যেসব জাতির কথা তোমার কাছে উল্লেখ করেছি, তাদের সবাইকে আমি পাকড়াও করেছি। এরপর তিনি যাদের নাম নেন, তাদের মধ্যে আছে লূত, নূহ ও শু‘আয়ব (আঃ)-এর সম্প্রদায়। এ সূরায় আগেই তাদের কথা বলা হয়ে গেছে। তাই তাঁর পাঠে 'প্রত্যেক' শব্দটি শেষ পাঁচটি নাম ছাড়িয়ে অনেক পেছন পর্যন্ত পৌঁছায়। আওয়াজ আর ডুবে যাওয়া, এ দুই জায়গায় মতভেদ আছে। সেখানে এসে তিনি একটি বর্ণনার বিপরীতে আরেকটিকে ওজন করেন না। তিনি দেখেন, আয়াতের শব্দ কতটুকু জায়গা দেয়।"
+          },
+          {
+            "en": "Allah has told us elsewhere in His Book, he says, that Thamud and Shu'ayb's people of Madyan were both destroyed by the cry (see 11:67 and 11:94), and here He did not confine the statement to some of those the cry took and leave out others. So both are meant. He argues the drowning the same way: Allah did not single out one of the two nations, and He had destroyed both before this report came down. Where Allah has spoken in general, at-Tabari will not narrow it on his own account.",
+            "bn": "তাঁর যুক্তি এরকম। আল্লাহ তাঁর কিতাবের অন্য জায়গায় জানিয়েছেন যে সামূদ আর মাদইয়ানবাসী শু‘আয়বের সম্প্রদায়, দুটিকেই তিনি বিকট আওয়াজে ধ্বংস করেছেন (দেখুন ১১:৬৭ ও ১১:৯৪)। আর এখানে তিনি আওয়াজে ধরা পড়াদের কাউকে রেখে কাউকে বাদ দিয়ে কথাটা নির্দিষ্ট করেননি। তাই দুটিই উদ্দেশ্য। ডুবে যাওয়ার বেলায়ও একই যুক্তি: আল্লাহ দুই জাতির একটিকে আলাদা করে বলেননি, আর এ খবর নাযিলের আগেই তিনি দুটিকেই ধ্বংস করেছিলেন। আল্লাহ যেখানে সাধারণভাবে বলেছেন, তাবারী সেখানে নিজে থেকে তা সরু করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Folded First, Then Unfolded",
+          "bn": "আগে ভাঁজ, পরে ভাঁজ খোলা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads forward from the nearest names instead. What he has given, he writes, is the apparent sense of the passage, and it belongs to the figure called al-laff wa-n-nashr, folding and unfolding: the denying nations are mentioned, and then comes each We seized for his sin, meaning each of these just mentioned. He does not spell out the order; that observation is a reader's. Lay the two earlier verses beside this verse and it fits: 'Ad and the wind, Thamud and the cry, Qarun and the earth, Pharaoh with Haman and the water.",
+            "bn": "ইবন কাসীর এগোন উল্টো দিক থেকে, সবচেয়ে কাছের নামগুলো ধরে। তিনি লেখেন, তিনি যা বললেন তা-ই আয়াতের প্রসঙ্গের স্পষ্ট অর্থ। এটি এক বর্ণনাশৈলী, যার নাম আল-লাফফ ওয়ান-নাশর, অর্থাৎ ভাঁজ করা ও ভাঁজ খোলা। আগে অস্বীকারকারী জাতিগুলোর নাম বলা হলো। তারপর এলো, প্রত্যেককে আমি তার গুনাহের কারণে পাকড়াও করেছি, মানে এইমাত্র যাদের নাম বলা হলো তাদের। ক্রমটা তিনি নিজে খুলে বলেন না, সে পর্যবেক্ষণ পাঠকের। আগের দুই আয়াত এর পাশে রাখলে ক্রমটা মিলে যায়: আদ আর বাতাস, সামূদ আর আওয়াজ, কারূন আর জমিন, হামানসহ ফেরাউন আর পানি।"
+          },
+          {
+            "en": "He explains why he stopped to say this. It is reported through Ibn Jurayj that Ibn 'Abbas (RA) gave the hasib to the people of Lut and the drowning to the people of Nuh. Ibn Kathir calls that report broken, since Ibn Jurayj came too late to meet him. And this surah, he adds, has already told how both were destroyed, by the flood and by a punishment sent down from the sky, with a long stretch between those accounts and this one. Qatada's pairs he finds far-fetched for the same reason, and he ends: Allah knows best.",
+            "bn": "কথাটা কেন আলাদা করে বললেন, তাও তিনি জানান। ইবন জুরাইজের সূত্রে বর্ণিত আছে যে ইবন আব্বাস (রাঃ) হাসিবকে লূতের সম্প্রদায়ের আর ডুবে যাওয়াকে নূহের সম্প্রদায়ের বলেছেন। ইবন কাসীর এ বর্ণনাকে বিচ্ছিন্ন বলেন, কারণ ইবন জুরাইজ তাঁর সময় পাননি। তিনি আরও বলেন, এ দুই জাতির ধ্বংসের কথা এ সূরাতেই আগে বলা হয়ে গেছে, একটির প্লাবনে, আরেকটির আসমান থেকে নামা আযাবে। সেই বিবরণ আর এ আয়াতের মাঝখানে দূরত্বও অনেক। একই কারণে কাতাদার মেলানো জোড়াকেও তিনি দূরবর্তী ব্যাখ্যা মনে করেন। শেষে তিনি বলেন, আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "So one side asks what the words leave open, and the other asks what the words stand next to. Both are ways of letting the Qur'an explain itself: at-Tabari brings in what it says elsewhere about the same peoples, and Ibn Kathir holds on to the sentences just before. This page settles nothing between them. Neither side disputes the part the verse says out loud. Each was seized, and each for his own sin.",
+            "bn": "তাহলে এক পক্ষ দেখেন আয়াতের শব্দ কী কী খোলা রেখেছে, আরেক পক্ষ দেখেন শব্দগুলো কার পাশে দাঁড়িয়ে আছে। দুটিই কুরআনকে দিয়ে কুরআন বোঝার পথ। তাবারী টেনে আনেন একই জাতিগুলো নিয়ে কুরআন অন্য জায়গায় যা বলেছে। ইবন কাসীর ধরে রাখেন ঠিক আগের বাক্যগুলোকে। দুজনের মধ্যে কে ঠিক, এ লেখা তার মীমাংসা করে না। আয়াত যেটুকু মুখ ফুটে বলে, তা নিয়ে কোনো পক্ষেরই আপত্তি নেই। প্রত্যেকেই ধরা পড়েছে, আর প্রত্যেকে তার নিজের গুনাহের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Sin, and No One Else's",
+          "bn": "গুনাহ তার, অন্য কারও নয়"
+        },
+        "p": [
+          {
+            "en": "Bi-dhanbihi, for his sin. Ibn Kathir explains it in a few words: the punishment suited him. As-Sa'di says it was in the measure of the sin and fitting for it. Ibn Kathir shows this most openly with 'Ad: they had asked, who is stronger than us (the words are in 41:15), and what came to them was a wind, bitterly cold and violent, that tore them from the ground. Thamud had threatened to drive out Salih (AS) and to stone him; a cry came that stilled every voice and movement among them.",
+            "bn": "বিযাম্বিহী, তার গুনাহের কারণে। ইবন কাসীর অল্প কথায় বোঝান: শাস্তিটা ছিল তার সঙ্গে মানানসই। সা'দী বলেন, তা ছিল গুনাহের পরিমাণমতো, আর গুনাহের সঙ্গে মিলিয়ে। ইবন কাসীর এটি সবচেয়ে খুলে দেখান আদের বেলায়। তারা বলেছিল, আমাদের চেয়ে শক্তিশালী আর কে (কথাটা আছে ৪১:১৫ আয়াতে)? তাদের কাছে এলো কনকনে ঠান্ডা, প্রচণ্ড এক বাতাস, যা তাদের মাটি থেকে উপড়ে ফেলল। সামূদ হুমকি দিয়েছিল সালিহ (আঃ)-কে বের করে দেবে, পাথর মারবে। তাদের কাছে এলো এমন এক আওয়াজ, যা তাদের সব শব্দ আর নড়াচড়া থামিয়ে দিল।"
+          },
+          {
+            "en": "At-Tabari and al-Muyassar hear something else in the phrase, and they draw it out at the end of the verse: these nations were not destroyed for the sins of others. That would have been to wrong them, destroying them without their deserving it. They were destroyed, at-Tabari says, for their own sins, their disbelief in their Lord and their denial of His favours, while His kindness to them kept coming. The Qur'an states the rule elsewhere in one sentence: no bearer of burdens bears the burden of another (35:18).",
+            "bn": "তাবারী ও মুয়াসসার এ কথার মধ্যে আরেকটি দিক দেখেন, আর আয়াতের শেষে এসে তা খুলে বলেন। এই জাতিগুলোকে অন্যের গুনাহের জন্য ধ্বংস করা হয়নি। তা করলে তাদের উপর জুলুম হতো, প্রাপ্য না হওয়া সত্ত্বেও ধ্বংস করা হতো। তাবারী বলেন, তারা ধ্বংস হয়েছে নিজেদের গুনাহে, রবের সঙ্গে কুফরি করায় আর তাঁর নিয়ামত অস্বীকার করায়। অথচ তাদের উপর তাঁর অনুগ্রহ একের পর এক এসেই যাচ্ছিল। কুরআন এই নিয়মটা অন্য জায়গায় একটি বাক্যেই বলে: কোনো বোঝা বহনকারী অন্যের বোঝা বহন করবে না (৩৫:১৮)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Excuse Removed First",
+          "bn": "আগেই সব ওজর সরিয়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa-ma kana Allahu li-yazlimahum: and it was never for Allah to wrong them. Al-Qurtubi gives the reason as four steps: He warned them, gave them time, sent messengers to them, and removed every excuse. The surah itself has shown this at work. Nuh (AS) stayed among his people a thousand years less fifty before the flood took them (29:14). Shu'ayb (AS) called his people before the quake came (29:36 and 29:37). Musa (AS) brought clear proofs to Qarun, Pharaoh and Haman (29:39).",
+            "bn": "ওয়ামা কানাল্লাহু লিইয়াযলিমাহুম: আর আল্লাহ এমন নন যে তাদের উপর জুলুম করবেন। কারণটা কুরতুবী চারটি ধাপে বলেন: তিনি তাদের সতর্ক করেছেন, সময় দিয়েছেন, তাদের কাছে রাসূল পাঠিয়েছেন, আর সব ওজর সরিয়ে দিয়েছেন। এই সূরাতেই তার নমুনা আছে। প্লাবন এসে ধরার আগে নূহ (আঃ) তাঁর সম্প্রদায়ের মধ্যে ছিলেন পঞ্চাশ কম এক হাজার বছর (২৯:১৪)। কম্পন আসার আগে শু‘আয়ব (আঃ) তাঁর সম্প্রদায়কে ডেকেছেন (২৯:৩৬ ও ২৯:৩৭)। কারূন, ফেরাউন ও হামানের কাছে মূসা (আঃ) স্পষ্ট প্রমাণ নিয়ে এসেছিলেন (২৯:৩৯)।"
+          },
+          {
+            "en": "As-Sa'di comes to the phrase from the other side, from who Allah is. It is not fitting for Him, and does not befit Him, to wrong them, and he gives two grounds: the perfection of His justice, and His complete freedom from need of all creation. The second deserves a pause, and what follows is a reader's thought, not his. People mostly wrong one another to gain something or to hold on to it. He who needs nothing from anyone has nothing to gain that way. The reflection on 43:76 gathers other verses that close as this one does.",
+            "bn": "সা'দী কথাটায় আসেন অন্য দিক থেকে, স্বয়ং আল্লাহর গুণ থেকে। তাদের উপর জুলুম করা তাঁর জন্য সমীচীন নয়, তাঁর শানের উপযুক্ত নয়। সা'দী এর দুটি ভিত্তি বলেন: তাঁর ইনসাফের পূর্ণতা, আর গোটা সৃষ্টি থেকে তাঁর সম্পূর্ণ অমুখাপেক্ষিতা। দ্বিতীয়টির সামনে একটু থামা দরকার। পরের কথাটুকু পাঠকের ভাবনা, সা'দীর নয়। মানুষ একে অন্যের উপর জুলুম করে বেশির ভাগ সময় কিছু পেতে, বা হাতের জিনিস ধরে রাখতে। যাঁর কারও কাছে কোনো প্রয়োজন নেই, এভাবে তাঁর পাওয়ারও কিছু নেই। একইভাবে শেষ হওয়া আরও কয়েকটি আয়াত একসঙ্গে আছে ৪৩:৭৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Harmed Where They Expected Gain",
+          "bn": "লাভ ভেবে নিজেরই ক্ষতি"
+        },
+        "p": [
+          {
+            "en": "Wa-lakin kanu anfusahum yazlimun: but it was themselves they were wronging. How does anyone wrong himself? At-Tabari answers from the favours: they lived and moved among their Lord's blessings while worshipping other than Him and disobeying the One who had favoured them. Al-Muyassar says it in close to the same words, that they enjoyed the favours of their Lord and worshipped another. On this reading the wrong lies in what was done with the gift. It was accepted, and the worship went elsewhere.",
+            "bn": "ওয়ালাকিন কানূ আনফুসাহুম ইয়াযলিমূন: বরং তারা নিজেরাই নিজেদের উপর জুলুম করছিল। মানুষ নিজের উপর জুলুম করে কীভাবে? তাবারী উত্তর দেন নিয়ামতের দিক থেকে। তারা রবের নিয়ামতের মধ্যেই চলাফেরা করত, অথচ ইবাদত করত অন্যের, আর নাফরমানি করত তাঁরই, যিনি তাদের নিয়ামত দিয়েছেন। মুয়াসসার প্রায় একই কথা বলে: তারা রবের নিয়ামত ভোগ করত, আর ইবাদত করত অন্যের। এ পাঠে জুলুমটা হলো দান পেয়ে তা দিয়ে কী করা হলো, সেখানে। দান তারা হাত পেতে নিয়েছে, ইবাদত দিয়েছে আরেক জায়গায়।"
+          },
+          {
+            "en": "As-Sa'di goes to the soul itself. It had a right, he says, and they withheld it: souls are created for the worship of Allah alone, and these people put theirs to a use they were not made for, kept them busy with appetites and sins, and harmed them as badly as could be, on the very side where they thought they were doing them good. That last clause is the hardest to hear. They did not set out to hurt themselves. What was ruining them looked to them like profit.",
+            "bn": "সা'দী যান সোজা আত্মার কাছে। তিনি বলেন, আত্মার একটা হক ছিল, তারা সেটা আটকে রেখেছে। আত্মার সৃষ্টি একমাত্র আল্লাহর ইবাদতের জন্য। এরা তাকে এমন জায়গায় লাগিয়েছে, যা তার জায়গা নয়। তাকে ব্যস্ত রেখেছে খেয়ালখুশি আর গুনাহে। আর তার চরম ক্ষতি করেছে ঠিক সেখানে, যেখানে তারা ভাবছিল তার উপকার করছে। শেষ কথাটাই শুনতে সবচেয়ে কঠিন। নিজের ক্ষতি করবে বলে তারা পথে নামেনি। যা তাদের শেষ করে দিচ্ছিল, তাদের চোখে সেটাই ছিল লাভ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Storm Today Bears These Names",
+          "bn": "আজকের ঝড়কে আযাব বলা নয়"
+        },
+        "p": [
+          {
+            "en": "This has to be said firmly. The verse tells of peoples of the past whose guilt and whose end Allah Himself has made known, and it licenses nothing against any living person or community. No later flood, storm or earthquake, in our time or any other, may be called a punishment on the strength of it, and no one struck by such a thing is to be read through it. Commentators with the verse in front of them differed over which ancient people met the stone-bearing wind. Who, then, can name the reason behind a disaster about which nothing has been revealed?",
+            "bn": "কথাটা দৃঢ়ভাবে বলা দরকার। আয়াতটি অতীতের এমন সব জাতির কথা বলে, যাদের অপরাধ আর পরিণতি আল্লাহ নিজে জানিয়েছেন। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এ আয়াতের জোরে পরের কোনো বন্যা, ঝড় বা ভূমিকম্পকে আযাব বলা যাবে না, তা আমাদের সময়ের হোক বা অন্য কোনো সময়ের। তাতে যে মানুষ কষ্ট পাচ্ছে, তাকেও এ আয়াত দিয়ে মাপা যাবে না। আয়াত সামনে রেখেও তাফসীরকারেরা একমত হননি, পাথর বয়ে আনা বাতাস কোন প্রাচীন জাতির উপর এসেছিল। তাহলে যে দুর্যোগ নিয়ে কিছুই নাযিল হয়নি, তার কারণ কে বলে দিতে পারে?"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. A general narration, not about it, warns us away from such guesses. In al-Bukhari (2829) the Prophet ﷺ counts among the martyrs the one who drowns and the one who dies under a falling building; the wording is in the reflection on 3:169. The same water, then, can be the way an honoured servant leaves this world. What we owe people caught in a disaster is help and du'a, and silence about their sins.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি। তবে একটি সাধারণ হাদীস, যা এ আয়াত নিয়ে নয়, আমাদের এমন আন্দাজ থেকে সাবধান করে। বুখারীর (২৮২৯) বর্ণনায় নবী ﷺ শহীদদের মধ্যে গুনেছেন ডুবে মারা যাওয়া মানুষকে, আর ধসে পড়া ঘরের নিচে মারা যাওয়া মানুষকে। হাদীসটির ভাষ্য আছে ৩:১৬৯ আয়াতের আলোচনায়। তাহলে সেই একই পানি একজন সম্মানিত বান্দার দুনিয়া ছেড়ে যাওয়ার পথও হতে পারে। দুর্যোগে পড়া মানুষের কাছে আমাদের দায় হলো সাহায্য আর দোয়া, আর তাদের গুনাহ নিয়ে চুপ থাকা।"
+          },
+          {
+            "en": "The verse keeps its question for the one reading it. What have I been given today, and whose worship does it feed? What do I call a gain that is quietly costing my soul? The peoples in this list had their warning and their time, and then the time closed. Mine is still open. The right that was kept from the soul can still be paid to it, and it does not take a great plan to begin: one sin named honestly as my own, one favour turned back into thanks, and the next prayer.",
+            "bn": "আয়াত তার প্রশ্নটা রেখে দেয় পাঠকের জন্য। আজ আমি কী পেলাম, আর তা কার ইবাদতে খরচ হচ্ছে? কোন জিনিসকে আমি লাভ বলি, অথচ চুপচাপ তার দাম দিচ্ছে আমার আত্মা? এ তালিকার জাতিগুলো সতর্কবাণী পেয়েছিল, সময়ও পেয়েছিল, তারপর সেই সময় ফুরিয়ে গেছে। আমারটা এখনো ফুরায়নি। আত্মার যে হক আটকে রাখা হয়েছে, তা এখনো বুঝিয়ে দেওয়া যায়। শুরু করতে বড় কোনো পরিকল্পনা লাগে না। একটি গুনাহকে সৎভাবে নিজের বলে মেনে নেওয়া, একটি নিয়ামতের জবাবে শুকরিয়া, আর সামনের নামাযটি।"
+          }
+        ]
+      }
+    ]
+  },
   "29:41": {
     "sections": [
       {
