@@ -5231,6 +5231,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:92": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Second Reply to the Claim",
+          "bn": "দাবিটার দ্বিতীয় জবাব"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad ja'akum Musa bil-bayyinat: and Musa (AS) had certainly come to you with clear proofs. The verse before has just tested a claim. In 2:91 they say, we believe in what was sent down to us, and are asked why, then, the prophets were killed. Now a second reply reaches further back, to Musa (AS) himself, the messenger to whom their Book was given. Al-Qurtubi notes that the lam in la-qad is the lam of an oath, so the reminder comes with the weight of something sworn.",
+            "bn": "ওয়া লাকাদ জাআকুম মূসা বিল বায়্যিনাত: আর মূসা (আঃ) তো তোমাদের কাছে স্পষ্ট প্রমাণ নিয়ে এসেছিলেন। এর ঠিক আগে একটা দাবি যাচাই করা হয়েছে। ২:৯১ আয়াতে তারা বলে, আমাদের উপর যা নাযিল হয়েছে আমরা তাতে ঈমান রাখি। তখন প্রশ্ন আসে, তাহলে নবীদের হত্যা করা হলো কেন? এবার আসে দ্বিতীয় জবাব, আর তা পৌঁছে যায় আরও পেছনে, স্বয়ং মূসা (আঃ) পর্যন্ত, যাঁকে তাদের কিতাব দেওয়া হয়েছিল। কুরতুবী জানান, 'লাকাদ' শব্দের লাম কসমের লাম। তাই কথাটা আসে শপথের জোর নিয়ে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an states the argument openly: they lay claim to faith, yet fell into shirk, which denies not only Musa (AS) but Allah Himself. The commentators carry the same thread into the next verse. Al-Baghawi, on 2:93, says its closing words answer those who said, we believe in what was sent down to us, and al-Qurtubi, also on 2:93, finds there an argument against the same saying. So 2:92 stands in the middle of one long reply, drawn from their own history with their own prophet.",
+            "bn": "যুক্তিটা মাআরিফুল কুরআন খোলাখুলি বলে দেয়: তারা ঈমানের দাবি করে, অথচ জড়িয়েছিল শিরকে, আর শিরক শুধু মূসা (আঃ)-কে নয়, খোদ আল্লাহকেই অস্বীকার করা। তাফসীরকারেরা এই সুতো পরের আয়াতেও টেনে নেন। ২:৯৩ আয়াতের আলোচনায় বাগাভী বলেন, আয়াতের শেষ কথাগুলো তাদেরই জবাব, যারা বলেছিল আমাদের উপর যা নাযিল হয়েছে তাতে ঈমান রাখি। একই আয়াতে কুরতুবীও ঐ কথার বিপক্ষে দলিল দেখতে পান। ২:৯২ তাই লম্বা এক জবাবের মাঝখানের অংশ। এর সবটুকুই নেওয়া তাদের নিজেদের নবীর সঙ্গে তাদের নিজেদের ইতিহাস থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proofs That Speak for Themselves",
+          "bn": "যে প্রমাণ নিজেই কথা বলে"
+        },
+        "p": [
+          {
+            "en": "Bayyinat is the plural of bayyina, at-Tabari says, as tayyibat is of tayyiba. He explains why Allah gave the signs that name: it is plain to those who look at them that they are a miracle no human being could bring, unless Allah put it in his power. The clearness is there for anyone who looks. As-Sa'di glosses the word as clear evidences that make the truth plain. Al-Baghawi writes of clear indications and dazzling miracles.",
+            "bn": "তাবারী বলেন, বায়্যিনাত হলো বায়্যিনার বহুবচন, যেমন তায়্যিবাত তায়্যিবার। নিদর্শনগুলোর এমন নাম আল্লাহ কেন দিলেন, সেটাও তিনি বুঝিয়ে দেন। যে তাকায়, তার কাছেই পরিষ্কার হয়ে যায় যে এ এক মুজিযা। আল্লাহ সামর্থ্য না দিলে কোনো মানুষের পক্ষে তা আনা সম্ভব নয়। অর্থাৎ চোখ মেলে তাকালেই স্পষ্টতা ধরা পড়ে। সা'দীর ব্যাখ্যায় শব্দটির মানে এমন স্পষ্ট দলিল, যা সত্যকে পরিষ্কার করে দেয়। বাগাভী লেখেন স্পষ্ট প্রমাণ আর চোখ ধাঁধানো মুজিযার কথা।"
+          },
+          {
+            "en": "What did they prove? At-Tabari answers: the truthfulness of Musa (AS) and the soundness of his prophethood. Ibn Kathir names two things, that he is the Messenger of Allah and that there is no god but Allah, and calls the proofs decisive. Ma'arif al-Qur'an likewise says the miracles were meant to affirm the oneness and power of Allah, and to be evidence for the prophethood of Musa (AS). The point about oneness matters for what follows. A calf taken for worship contradicts the signs themselves, not only the man who brought them.",
+            "bn": "এগুলো কী প্রমাণ করেছিল? তাবারীর উত্তর: মূসা (আঃ) সত্যবাদী, আর তাঁর নবুওয়াত খাঁটি। ইবন কাসীর দুটি কথা বলেন: তিনি আল্লাহর রাসূল, আর আল্লাহ ছাড়া কোনো ইলাহ নেই। প্রমাণগুলোকে তিনি বলেন অকাট্য। মাআরিফুল কুরআনও বলে, এসব মুজিযার উদ্দেশ্য ছিল আল্লাহর একত্ব ও ক্ষমতা জানিয়ে দেওয়া আর মূসা (আঃ)-এর নবুওয়াতের দলিল হওয়া। একত্বের এই কথাটা সামনের অংশের জন্য জরুরি। ইবাদতের জন্য বাছুর বেছে নিলে শুধু নিদর্শন নিয়ে আসা মানুষটির বিরোধিতা হয় না, বিরোধিতা হয় নিদর্শনগুলোরও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Signs Does It Mean?",
+          "bn": "কোন নিদর্শনগুলোর কথা?"
+        },
+        "p": [
+          {
+            "en": "The verse gives no list, and the commentators fill it differently. At-Tabari names the staff that became a serpent, the hand brought out white, the sea split and its bed made a dry path, the locusts, the qummal, the frogs, and the rest. Al-Muyassar names the flood, the locusts, the qummal and the frogs, among others. Ma'arif al-Qur'an picks the staff, the shining hand and the parted sea, and says such miracles came before the Torah was given. What qummal means is discussed under 7:133.",
+            "bn": "আয়াতে কোনো তালিকা নেই, আর তাফসীরকারেরা তা পূরণ করেন একেকজন একেকভাবে। তাবারী বলেন সাপ হয়ে যাওয়া লাঠি, সাদা হয়ে বের হওয়া হাত, দুভাগ হওয়া সাগর আর তার তলায় শুকনো পথ, পঙ্গপাল, কুম্মাল, ব্যাঙ এবং বাকি নিদর্শনের কথা। মুয়াসসারে আছে তুফান, পঙ্গপাল, কুম্মাল, ব্যাঙ এবং আরও কিছু। মাআরিফুল কুরআন বেছে নেয় লাঠি, উজ্জ্বল হাত আর দুভাগ হওয়া সাগর। সঙ্গে জানায়, এসব মুজিযা এসেছিল তাওরাত দেওয়ার আগে। কুম্মাল কী, সে আলোচনা আছে ৭:১৩৩ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Al-Qurtubi ties the word to 17:101, nine clear signs, and here counts the staff, the years of drought, the hand, the blood, the flood, the locusts, the qummal, the frogs and the parting of the sea. Other counts of the nine are in the article on that verse. Ibn Kathir's list is longer. Besides most of these he has the shade of the clouds, the manna and quails, the rock, and other signs, he says, that they saw.",
+            "bn": "কুরতুবী শব্দটিকে জুড়ে দেন ১৭:১০১ আয়াতের নয়টি স্পষ্ট নিদর্শনের সঙ্গে। এখানে তাঁর গণনা এমন: লাঠি, খরার বছরগুলো, হাত, রক্ত, তুফান, পঙ্গপাল, কুম্মাল, ব্যাঙ আর সাগর দুভাগ হওয়া। এই নয়টির অন্য হিসাবগুলো পাবেন ঐ আয়াতের লেখায়। ইবন কাসীরের তালিকা আরও লম্বা। এগুলোর বেশির ভাগের সঙ্গে তিনি যোগ করেন মেঘের ছায়া, মান্না ও সালওয়া, সেই পাথর, আর এমন আরও নিদর্শন, যা তাঁর ভাষায় তারা নিজেরা দেখেছিল।"
+          },
+          {
+            "en": "Al-Qurtubi also records another reading, under the words it is said: the clear proofs are the Torah and the indications in it. At-Tabari, Ibn Kathir, al-Muyassar and Ma'arif al-Qur'an speak here only of the miracles. The article leaves the two readings side by side. In both, what Musa (AS) brought was evidence, something a person could look at and weigh, and the verse's rebuke rests on that.",
+            "bn": "কুরতুবী 'বলা হয়েছে' বলে আরেকটি মতও আনেন: স্পষ্ট প্রমাণ মানে তাওরাত আর তার ভেতরের দলিলগুলো। তাবারী, ইবন কাসীর, মুয়াসসার আর মাআরিফুল কুরআন এখানে শুধু মুজিযার কথাই বলে। দুটি মতই এখানে পাশাপাশি থাকল। তবে যেভাবেই পড়ুন, মূসা (আঃ) যা এনেছিলেন তা ছিল প্রমাণ, যা মানুষ দেখতে পারে, যাচাই করতে পারে। আয়াতের তিরস্কারও দাঁড়িয়ে আছে এরই উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "There Was Time to Look",
+          "bn": "ভেবে দেখার সময় ছিল"
+        },
+        "p": [
+          {
+            "en": "Thumma ittakhadhtumu al-'ijl: then you took the calf. A plain wa, and, could have joined the two halves. Al-Qurtubi explains why thumma stands there instead. The words are a rebuke, and thumma is stronger than wa in reproach: you took it after looking at the signs, and after they had been brought. This shows, he says, that they did it only after an interval of looking at the signs, and that makes their offence greater. In his reading one small connective carries the charge.",
+            "bn": "সুম্মাত তাখাযতুমুল ইজল: তারপর তোমরা বাছুরকে গ্রহণ করলে। দুই অংশ জোড়া দিতে শুধু 'ওয়া', অর্থাৎ 'আর' বললেও চলত। তার জায়গায় 'সুম্মা' কেন, কুরতুবী তা বুঝিয়ে দেন। কথাটা তিরস্কারের, আর তিরস্কারে 'ওয়া'-র চেয়ে 'সুম্মা' বেশি জোরালো। মানে দাঁড়ায়, নিদর্শন আনা হলো, তোমরা তা দেখলে, তারপর এ কাজ করলে। তাঁর মতে এতে বোঝা যায়, নিদর্শনগুলো দেখার জন্য কিছুটা সময় পেয়েই তারা কাজটা করেছিল, আর তাতে অপরাধ আরও বড় হয়ে যায়। তাঁর ব্যাখ্যায় ছোট্ট একটা শব্দই গোটা অভিযোগ বহন করছে।"
+          },
+          {
+            "en": "The verse does not say how the calf was made or what it was. That story, with its reports and open questions, belongs to the articles on 7:148 and 20:88, and 2:93 tells how love of it soaked into the heart. Here one noun is enough. Ibn Kathir adds only what it leaves unsaid: you took it as an object of worship besides Allah, in the time of Musa (AS) and his signs. At-Tabari adds that it could bring them neither harm nor benefit.",
+            "bn": "বাছুরটা কীভাবে তৈরি হলো, জিনিসটা কী ছিল, আয়াত তা বলে না। সে কাহিনি, তার নানা বর্ণনা আর খোলা প্রশ্নগুলো আছে ৭:১৪৮ ও ২০:৮৮ আয়াতের লেখায়। আর তার ভালোবাসা কীভাবে অন্তরে মিশে গেল, তা বলে ২:৯৩। এখানে একটা শব্দই যথেষ্ট। যেটুকু না বলা রইল, ইবন কাসীর সেটুকু যোগ করেন: মূসা (আঃ) ও তাঁর নিদর্শনের যুগেই তোমরা আল্লাহকে ছেড়ে তাকে মাবুদ বানালে। তাবারী যোগ করেন, তাদের ক্ষতি বা উপকার কোনোটাই করার ক্ষমতা তার ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After Him, or After It",
+          "bn": "তাঁর পরে, নাকি তার পরে"
+        },
+        "p": [
+          {
+            "en": "Min ba'dihi can be heard two ways, and at-Tabari allows both. In the first, the pronoun goes back to Musa (AS): they took the calf after he had parted from them, going to his Lord for the appointed meeting. In the second, it goes back to the coming: Musa (AS) brought you the clear proofs, then you took the calf after the proofs had come. He shows this from ordinary speech. You say, you came to me and I disliked it, meaning, I disliked your coming.",
+            "bn": "মিন বা'দিহী কথাটা দুভাবে বোঝা যায়, আর তাবারী দুটোরই সুযোগ রাখেন। এক, এখানে মূসা (আঃ)-এর কথা বলা হচ্ছে। তিনি রবের সঙ্গে নির্ধারিত সাক্ষাতে চলে যাওয়ার পর তারা বাছুরকে মাবুদ বানাল। দুই, এখানে বলা হচ্ছে আসার কথা। মূসা (আঃ) স্পষ্ট প্রমাণ আনলেন, আর সেই প্রমাণ আসার পরেই তোমরা বাছুরকে গ্রহণ করলে। দ্বিতীয় অর্থটা তিনি দেখান রোজকার কথা দিয়ে। কেউ বলে, তুমি আমার কাছে এলে আর আমার তা ভালো লাগল না। মানে, তোমার আসাটা ভালো লাগল না।"
+          },
+          {
+            "en": "The others give one side each. Ibn Kathir reads it as after Musa (AS) left for at-Tur to speak with Allah, and compares 7:148, where his people took a calf after him. Al-Muyassar agrees. As-Sa'di writes, after his coming, which is nearer the second sense. The readings place the warning differently: in one, what people do once the teacher is out of sight; in the other, what they do with evidence already in hand. The article keeps both.",
+            "bn": "বাকিরা একটি করে অর্থ দেন। ইবন কাসীরের মতে, মূসা (আঃ) আল্লাহর সঙ্গে কথা বলতে তূরে চলে যাওয়ার পর। মিলিয়ে দেখতে তিনি আনেন ৭:১৪৮, যেখানে তাঁর কওম তাঁর পরে এক বাছুর বানিয়ে নেয়। মুয়াসসারও তা-ই বলে। সা'দী লেখেন, তাঁর আসার পর, যা দ্বিতীয় অর্থের কাছাকাছি। দুই অর্থে সতর্কবার্তা পড়ে দুই জায়গায়। একটিতে প্রশ্ন, শিক্ষক চোখের আড়াল হলে মানুষ কী করে। অন্যটিতে প্রশ্ন, হাতে প্রমাণ থাকতেও মানুষ কী করে। এ লেখায় দুটোই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Excuse Left Standing",
+          "bn": "কোনো অজুহাত আর টেকে না"
+        },
+        "p": [
+          {
+            "en": "Wa antum zalimun: while you were wrongdoers. At-Tabari explains: worshipping the calf was not yours to do, and you worshipped other than the One you ought to worship, because worship belongs to none but Allah. Al-Muyassar has them overstepping the limits of Allah. Ma'arif al-Qur'an, on the same clause in 2:51, says injustice lies in putting things in improper places, and idolatry is essentially that. As-Sa'di is the briefest: in that, you have no excuse. The glosses differ in angle, not in verdict.",
+            "bn": "ওয়া আনতুম যালিমূন: আর তোমরা ছিলে যালিম। তাবারী বুঝিয়ে দেন, বাছুরের ইবাদত করা তোমাদের কাজ ছিল না। যাঁর ইবাদত করা উচিত, তাঁকে ছেড়ে তোমরা অন্যের ইবাদত করেছ, অথচ ইবাদত আল্লাহ ছাড়া আর কারও প্রাপ্য নয়। মুয়াসসারের কথায়, তারা আল্লাহর সীমা পার হয়ে গিয়েছিল। ২:৫১ আয়াতের একই অংশে মাআরিফুল কুরআন বলে, জিনিসকে ভুল জায়গায় রাখাই যুলুম, আর মূর্তিপূজা মূলত সেটাই। সবচেয়ে ছোট কথা সা'দীর: এতে তোমাদের কোনো অজুহাত নেই। দেখার দিক আলাদা, রায় একই।"
+          },
+          {
+            "en": "Ibn Kathir looks at what they knew: you were wrong in this deed, while you knew that there is no god but Allah. He supports it with 7:149, where they saw that they had gone astray and said, if our Lord does not have mercy on us and forgive us, we shall surely be among the losers. As-Sa'di, on 2:51, also reads the clause as knowing their wrong. Yet the words Ibn Kathir quotes are a plea as well as an admission, and 2:52 tells of the pardon that came.",
+            "bn": "তারা কী জানত, ইবন কাসীর তাকান সেদিকে: এ কাজে তোমরা যালিম ছিলে, আর তোমরা জানতে যে আল্লাহ ছাড়া কোনো ইলাহ নেই। এর পক্ষে তিনি আনেন ৭:১৪৯। সেখানে তারা বুঝতে পারে যে পথ হারিয়েছে, আর বলে: আমাদের রব যদি আমাদের উপর রহম না করেন, আমাদের মাফ না করেন, তবে আমরা নিশ্চয়ই ক্ষতিগ্রস্ত হয়ে যাব। ২:৫১ আয়াতে সা'দীও বলেন, তারা নিজেদের যুলুমের কথা জানত। তবে ইবন কাসীরের আনা কথাগুলোতে শুধু স্বীকারোক্তি নেই, মিনতিও আছে। আর সেই মাফের কথা বলে ২:৫২।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seven Words Heard Before",
+          "bn": "আগেও শোনা সাতটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "From thumma to zalimun, the verse repeats seven Arabic words that already closed 2:51. What differs is what stands in front of them. There it is the forty nights appointed for Musa (AS), and Ibn Kathir hears a call to remember Allah's favour in the pardon that followed. Here it is the clear proofs, and at-Tabari and al-Qurtubi hear a rebuke. The same deed is told once so that a favour may be remembered, and once so that a claim may be tested.",
+            "bn": "সুম্মা থেকে যালিমূন, আরবির এই সাতটি শব্দ আগেও এসেছে, হুবহু এভাবেই, ২:৫১ আয়াতের শেষে। বদলেছে শুধু তার আগের কথাটা। সেখানে আছে মূসা (আঃ)-এর জন্য ঠিক করা চল্লিশ রাত। ইবন কাসীর তাতে শোনেন এক ডাক: এরপর আল্লাহ যে মাফ করলেন, সেই নিয়ামত মনে করো। এখানে আছে স্পষ্ট প্রমাণ, আর তাবারী ও কুরতুবী এতে শোনেন তিরস্কার। একই ঘটনা একবার বলা হলো নিয়ামত মনে করাতে, আরেকবার দাবি যাচাই করতে।"
+          },
+          {
+            "en": "Two other verses use its key word for other people. In 40:34, the only other verse to say wa-laqad ja'akum, an earlier people hear that Yusuf (AS) had come to them with clear proofs, and they stayed in doubt. In 20:72 Pharaoh's magicians, under his threat, tell him: we will not prefer you over the clear proofs that have come to us. As-Sa'di glosses those proofs as signs that Allah alone is the Lord to be worshipped. The magicians held to such proofs at great cost; here they were left for a calf.",
+            "bn": "আয়াতের মূল শব্দটা আরও দুই জায়গায় এসেছে অন্য মানুষদের বেলায়। 'ওয়া লাকাদ জাআকুম' কথাটা আর একটি আয়াতেই আছে, ৪০:৩৪। আগের এক জাতিকে সেখানে বলা হয়, ইউসুফ (আঃ) তাদের কাছে স্পষ্ট প্রমাণ নিয়ে এসেছিলেন, তবু তারা সন্দেহেই রয়ে গেল। আর ২০:৭২ আয়াতে ফিরআউনের হুমকির মুখে জাদুকরেরা তাকে বলে: আমাদের কাছে যে স্পষ্ট প্রমাণ এসেছে, তার উপর আমরা তোমাকে প্রাধান্য দেব না। সা'দীর ব্যাখ্যায় সেগুলো এমন নিদর্শন, যা দেখায় ইবাদতের যোগ্য রব একমাত্র আল্লাহ। জাদুকরেরা চড়া দাম দিয়েও সে প্রমাণ আঁকড়ে ছিল। আর এখানে তা ছেড়ে দেওয়া হলো একটা বাছুরের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told to Those Who Came Later",
+          "bn": "পরের যুগের মানুষকে বলা"
+        },
+        "p": [
+          {
+            "en": "Those addressed lived long after Musa (AS). At-Tabari names them as the Jews of the Children of Israel, and hears in the verse a rebuke and a piece of news. People who knew their Lord as the One who worked at the hand of Musa (AS) what no creature could, and who had seen it so recently, still did this. So, he says, those so far from the time of Musa (AS) were quicker to deny Muhammad ﷺ and the description of him in their own books.",
+            "bn": "যাদের বলা হচ্ছে, তারা মূসা (আঃ)-এর বহু পরের মানুষ। তাবারী তাদের পরিচয় দেন বনী ইসরাঈলের ইহুদি বলে, আর আয়াতে শোনেন একসঙ্গে তিরস্কার ও একটা খবর। যারা জানত, মূসা (আঃ)-এর হাতে তাদের রব এমন কিছু ঘটিয়েছেন যা কোনো সৃষ্টি পারে না, আর যারা তা দেখেছিল এই সেদিন, তারাই এ কাজ করে বসল। তাই তাঁর কথায়, মূসা (আঃ)-এর যুগ থেকে এত দূরের মানুষেরা মুহাম্মাদ ﷺ-কে আর নিজেদের কিতাবে থাকা তাঁর বর্ণনাকে আরও তাড়াতাড়ি অস্বীকার করেছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an says the Jews of the Prophet's ﷺ time had not worshipped the calf themselves, but respected the forebears who had, and took their side. The reason it gives is siding with a wrong, not descent; the article on 2:91 works through that question. None of the commentaries fetched for this verse attaches a hadith to it, so none is offered here as its explanation.",
+            "bn": "মাআরিফুল কুরআন বলে, নবী ﷺ-এর যুগের ইহুদিরা নিজেরা বাছুরের ইবাদত করেনি। তবে যে পূর্বপুরুষেরা করেছিল, তাদের তারা সম্মান করত, তাদের পক্ষ নিত। অর্থাৎ এখানে কারণ অন্যায়ের পক্ষ নেওয়া, বংশ নয়। প্রশ্নটা খুলে আলোচনা করা হয়েছে ২:৯১ আয়াতের লেখায়। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি। তাই ব্যাখ্যা হিসেবে এখানে কোনো হাদীস আনা হলো না।"
+          },
+          {
+            "en": "This should be said plainly. The verse describes a wrong done by those who took the calf in the time of Musa (AS), and rebukes those of the Prophet's ﷺ time who made the claim of 2:91. It licenses nothing against any Jewish person or community living today, or against anyone else. Nor does the surah keep this measure for others. In a passage addressed to those who believe, 2:209 warns: if you slip after the clear proofs have come to you, know that Allah is Mighty, Wise.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। মূসা (আঃ)-এর যুগে যারা বাছুরকে মাবুদ বানিয়েছিল, আয়াত তাদের অন্যায়ের কথা বলে। আর তিরস্কার করে নবী ﷺ-এর যুগের সেই লোকদের, যারা ২:৯১ আয়াতের দাবিটা করেছিল। আজকের কোনো ইহুদি ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে, কিংবা অন্য কারও বিরুদ্ধে, কিছু করার অনুমতি এতে নেই। এই মাপকাঠি সূরাটি শুধু অন্যদের জন্য তুলেও রাখেনি। ঈমানদারদের ডেকে বলা কথার মধ্যেই ২:২০৯ সাবধান করে: তোমাদের কাছে স্পষ্ট প্রমাণ আসার পরেও যদি তোমরা পিছলে যাও, তবে জেনে রেখো, আল্লাহ পরাক্রমশালী, প্রজ্ঞাময়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What I Did With Mine",
+          "bn": "আমার পাওয়া প্রমাণের কী করলাম"
+        },
+        "p": [
+          {
+            "en": "What has come to us is not a staff or a parted sea. A general narration, not attached to this verse, helps here. In Sahih al-Bukhari (4981), Abu Hurayrah (RA) reports the Prophet ﷺ saying that earlier prophets were given signs on which people believed, and that what he was given was revelation; its wording is in the article on 4:152 and 4:153. The Qur'an calls itself by the same word: 2:185 describes it as guidance for people and bayyinat, clear proofs, of guidance.",
+            "bn": "আমাদের কাছে লাঠি আসেনি, দুভাগ হওয়া সাগরও না। এখানে একটি সাধারণ বর্ণনা কাজে লাগে, যদিও তা এ আয়াতের সঙ্গে যুক্ত নয়। সহীহ বুখারীতে (৪৯৮১) আবু হুরায়রা (রাঃ) জানান, নবী ﷺ বলেছেন যে আগের নবীদের এমন নিদর্শন দেওয়া হয়েছিল যা দেখে মানুষ ঈমান এনেছে, আর তাঁকে দেওয়া হয়েছে ওহী। পুরো কথাটা আছে ৪:১৫২ ও ৪:১৫৩ আয়াতের লেখায়। কুরআন নিজের জন্যও এই একই শব্দ বলে। ২:১৮৫ আয়াতে তা মানুষের জন্য হিদায়াত, আর হিদায়াতের বায়্যিনাত, স্পষ্ট প্রমাণ।"
+          },
+          {
+            "en": "So the verse becomes a question about what came after. Al-Qurtubi's interval is the part to look at, the quiet stretch between being convinced and being tested. I see once that prayer steadied me, or that a lie cost me something, or that help came when I had no means left. Weeks later I act as if I had seen nothing. No better argument has answered the old proof. I have only walked away from it.",
+            "bn": "আয়াত তাই জিজ্ঞেস করে, তারপর কী হলো? কুরতুবী যে মাঝের সময়টুকুর কথা বলেন, তাকাতে হবে সেখানেই। মন মেনে নিয়েছে, পরীক্ষা এখনো আসেনি, এমন চুপচাপ কিছু দিন। একবার দেখলাম, নামাজ আমাকে সামলে দিল। কিংবা একটা মিথ্যার দাম দিতে হলো। কিংবা সব উপায় ফুরিয়ে গেলে সাহায্য এল। কয়েক সপ্তাহ পরে এমনভাবে চলি, যেন কিছুই দেখিনি। এর চেয়ে ভালো কোনো যুক্তি এসে আগের প্রমাণকে হারায়নি। আমিই শুধু তার কাছ থেকে সরে এসেছি।"
+          },
+          {
+            "en": "The two readings of min ba'dihi suggest two habits. For days when the teacher is away, keep one reminder that does not depend on a person: a fixed portion of the Qur'an, read with its meaning. For proofs already in hand, write down in one line what once made a truth clear, and read it before the next decision that pulls the other way. And if I have already turned away, 7:149 shows where to begin: admit it, and ask our Lord for mercy.",
+            "bn": "মিন বা'দিহীর দুই অর্থ থেকে দুটো অভ্যাস নেওয়া যায়। শিক্ষক যেদিন কাছে নেই, সেদিনের জন্য এমন একটা উপদেশ রাখুন যা কোনো মানুষের উপর নির্ভর করে না: কুরআনের একটা বাঁধা অংশ, অর্থ বুঝে পড়া। আর যে প্রমাণ হাতে এসে গেছে, তার জন্য এক লাইনে লিখে রাখুন কী দেখে সত্যটা পরিষ্কার হয়েছিল। মন যখন উল্টো দিকে টানবে, সিদ্ধান্ত নেওয়ার আগে লাইনটা পড়ে নিন। আর যদি এরই মধ্যে সরে গিয়ে থাকি, কোথা থেকে শুরু করতে হবে ৭:১৪৯ তা দেখায়: ভুল মেনে নেওয়া, আর রবের কাছে রহমত চাওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "2:93": {
     "sections": [
       {

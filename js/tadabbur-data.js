@@ -58513,6 +58513,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Whispers come from unseen jinn and from people around you. Seek refuge from both, answer people with what is better, and never use this verse to brand anyone a devil.",
     "lessonBn": "কুমন্ত্রণা আসে অদেখা জিনের কাছ থেকে, আসে আশপাশের মানুষের কাছ থেকেও। দুটো থেকেই আল্লাহর আশ্রয় চান, মানুষের জবাব দিন উত্তম আচরণে, আর এ আয়াত দিয়ে কাউকে শয়তান বলে দাগাবেন না।"
+  },
+  "2:92": {
+    "reflectionEn": "Musa (AS) came to them with clear proofs. Then, the verse says, you took the calf. One small word, then, stands between the two halves, and everything turns on it. The signs had been seen. There had been time to think about them. The verse names no new argument that changed their minds. And still, after all that, they took something else to worship. It is a hard sentence, and it speaks of them, in their time; it gives no one a right to blame any people living now. But it leaves me with a question of my own. I have had clear moments too, when I knew without doubt what was true and what I owed. What did I do then, in the quiet weeks after?",
+    "reflectionBn": "মূসা (আঃ) তাদের কাছে এসেছিলেন স্পষ্ট প্রমাণ নিয়ে। আয়াত বলছে, তারপর তোমরা বাছুরকে গ্রহণ করলে। দুই কথার মাঝখানে ছোট্ট একটা শব্দ, 'তারপর'। পুরো আয়াত দাঁড়িয়ে আছে এই শব্দের উপর। নিদর্শন তারা দেখেছিল। ভেবে দেখার সময়ও পেয়েছিল। নতুন কোনো যুক্তি এসে তাদের মত বদলে দিয়েছে, এমন কথা আয়াতে নেই। তবু এত কিছুর পরেও তারা ইবাদতের জন্য অন্য কিছু বেছে নিল। কথাটা কঠিন, আর তা তাদের সময়ের, তাদেরই কথা। আজকের কোনো জাতিকে দোষ দেওয়ার অধিকার এতে কেউ পায় না। কিন্তু প্রশ্নটা আমার কাছেও রয়ে যায়। আমার জীবনেও তো এমন মুহূর্ত এসেছে, যখন কোনটা সত্য আর আমার কী করা উচিত, তা নিয়ে কোনো সন্দেহ ছিল না। তারপর চুপচাপ কেটে যাওয়া সপ্তাহগুলোতে আমি কী করেছি?",
+    "pointsEn": [
+      "What truth once became clear to me, beyond doubt, that I have since been living as if I never saw?",
+      "When the person who reminds me of Allah is away, what fills the space they leave?",
+      "Between being convinced and being tested there is usually some time. What do I do with it?",
+      "What do I say I believe that my own past week would argue against?",
+      "When I read of another people's wrong, do I look for my own face in it, or only for someone to blame?"
+    ],
+    "pointsBn": [
+      "কোন সত্য একদিন আমার কাছে একেবারে পরিষ্কার হয়ে গিয়েছিল, অথচ এখন এমনভাবে চলছি যেন তা কোনোদিন দেখিইনি?",
+      "যে মানুষটা আমাকে আল্লাহর কথা মনে করিয়ে দেন, তিনি দূরে থাকলে সেই ফাঁকা জায়গা কী দিয়ে ভরে?",
+      "মন থেকে মেনে নেওয়া আর পরীক্ষায় পড়া, এ দুইয়ের মাঝে সাধারণত কিছুটা সময় থাকে। সে সময়টা আমি কীভাবে কাটাই?",
+      "মুখে যা বিশ্বাস করি বলি, আমার গত এক সপ্তাহের চলাফেরা তার কোনটার বিপক্ষে সাক্ষ্য দেবে?",
+      "অন্য কোনো জাতির ভুলের কথা পড়ার সময় আমি কি তাতে নিজের চেহারা খুঁজি, নাকি শুধু দোষ দেওয়ার মতো কাউকে?"
+    ],
+    "lessonEn": "A proof you have seen does not hold you by itself; go back to what made the truth clear, above all when no one is near to remind you.",
+    "lessonBn": "প্রমাণ একবার দেখলেই তা আপনাকে ধরে রাখে না। যা দেখে সত্য পরিষ্কার হয়েছিল, তার কাছে বারবার ফিরে যান, বিশেষ করে যখন মনে করিয়ে দেওয়ার মতো কেউ পাশে নেই।"
   }
 };
 
