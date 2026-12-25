@@ -12707,6 +12707,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:158": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Doubt From Within",
+          "bn": "ভেতর থেকে ওঠা এক সংশয়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an reads this verse as part of a long passage about the House that opens at 2:124. The House becomes a place people return to, Ibrahim (AS) asks to be shown its rites, and it is made the qiblah of every prayer. Here it is the goal of hajj and 'umrah. Ma'arif sees two doubts answered along the way. The first came from outside: the objection to the change of qiblah. The second belonged to Muslims themselves, and this verse removes it: was it right to walk between two hills beside the Ka'bah, as people had done before Islam?",
+            "bn": "মাআরিফুল কুরআন আয়াতটিকে পড়ে কাবাঘর নিয়ে এক লম্বা আলোচনার অংশ হিসেবে, যার শুরু ২:১২৪ আয়াতে। ঘরটি হলো মানুষের বারবার ফিরে আসার জায়গা। ইবরাহীম (আঃ) চাইলেন তাঁকে হজের নিয়মকানুন দেখিয়ে দেওয়া হোক। এরপর ঘরটি হলো সব নামাজের কিবলা। আর এখানে তা আসছে হজ ও উমরার গন্তব্য হয়ে। মাআরিফের চোখে এই পথে দুটি সংশয়ের জবাব মেলে। প্রথমটি এসেছিল বাইরে থেকে: কিবলা বদলের আপত্তি। পরেরটি দূর হয় এ আয়াতে, আর তা ছিল মুসলিমদের নিজেদের মনের: কাবার পাশের দুই পাহাড়ের মাঝে হাঁটা কি ঠিক হবে, যেখানে ইসলামের আগেও মানুষ হাঁটত?"
+          },
+          {
+            "en": "The verse answers in three moves. It states a fact: as-Safa and al-Marwah are among the markers of Allah. It draws a permission from that fact: whoever comes to the House for hajj or 'umrah bears no blame for going between them. It closes with a promise to whoever brings some good freely. Most of the commentators' effort goes into the middle move, because words that sound like mere leave need a careful reader.",
+            "bn": "জবাবটা আসে তিনটি ধাপে। প্রথমে একটা সত্য: সাফা ও মারওয়া আল্লাহর নিদর্শনগুলোর মধ্যে পড়ে। সেই সত্য থেকে আসে অনুমতি: হজ বা উমরার জন্য যে এ ঘরে আসে, এ দুইয়ের মাঝে হাঁটলে তার কোনো গুনাহ নেই। শেষে ওয়াদা, নিজের ইচ্ছায় যে ভালো কিছু করে তার জন্য। তাফসীরকারেরা সবচেয়ে বেশি খেটেছেন মাঝের ধাপটি নিয়ে। শুনতে নিছক ছাড়ের মতো লাগে বলে কথাটা একটু মন দিয়ে পড়তে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Smooth Rock, Small Stone",
+          "bn": "মসৃণ পাথর, ছোট নুড়ি"
+        },
+        "p": [
+          {
+            "en": "The names are ordinary words for stone. As-safa, at-Tabari says, is the plural of safah, a smooth rock, and marwah is a small pebble. Al-Baghawi calls the first hard, smooth rock and the second a soft stone. Al-Qurtubi gathers more views on marw, from small, softish stones to hard ones and bright white ones that hold fire. His own conclusion is that the word covers hard and soft alike, the kind of stone that splinters and thins at the edge.",
+            "bn": "নাম দুটি আসলে পাথরেরই সাধারণ নাম। তাবারী বলেন, সাফা হলো সাফাত শব্দের বহুবচন, মানে মসৃণ পাথর, আর মারওয়া মানে ছোট নুড়ি। বাগাভীর কাছে প্রথমটি শক্ত ও মসৃণ পাথর, পরেরটি নরম পাথর। মারওয়া শব্দটি নিয়ে কুরতুবী আরও কিছু মত জড়ো করেন: খানিকটা নরম ছোট পাথর, কিংবা শক্ত পাথর, কিংবা ঝকঝকে সাদা পাথর, যার ভেতরে আগুন থাকে। তাঁর নিজের সিদ্ধান্ত, শক্ত আর নরম সব রকম পাথরই এর মধ্যে পড়ে, যে পাথর চিলতে হয়ে ভাঙে আর কিনারার দিকে পাতলা হয়ে আসে।"
+          },
+          {
+            "en": "What lifts these words above ordinary stone is a single small article. At-Tabari and al-Baghawi both explain that al- was added so that people would know Allah means the two well-known hills of Makkah and not smooth rocks and pebbles in general. Al-Muyassar describes them as two small hills near the Ka'bah, on its eastern side.",
+            "bn": "সাধারণ পাথরের নামকে এত উপরে তুলে দেয় ছোট্ট একটি আলিফ-লাম। তাবারী ও বাগাভী দুজনেই বলেন, এটি জুড়ে দেওয়া হয়েছে যেন মানুষ বোঝে, আল্লাহ মক্কার সেই চেনা দুই পাহাড়ের কথাই বলছেন, যেকোনো মসৃণ পাথর বা নুড়ির কথা নয়। মুয়াসসারের বর্ণনায় এরা কাবার কাছে, পূর্ব দিকে, ছোট দুটি পাহাড়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stated as Fact, Meant as Command",
+          "bn": "খবরের ভাষায় দেওয়া আদেশ"
+        },
+        "p": [
+          {
+            "en": "Min sha'a'iri llah: among the markers of Allah. At-Tabari explains them as landmarks Allah has set for His servants, where they worship Him by supplication, by remembrance or by doing what He has required of them there. Al-Baghawi traces the word to ish'ar, making known, and says that here it means the rites of pilgrimage. Mujahid took it as the tidings Allah has told you of, a reading at-Tabari calls far from what is understood. The word's wider reach is discussed under 5:2, and its use for sacrificial camels under 22:36.",
+            "bn": "মিন শাআইরিল্লাহ: আল্লাহর নিদর্শনগুলোর মধ্যে। তাবারী বলেন, এগুলো এমন চিহ্ন, যা আল্লাহ বান্দাদের জন্য ঠিক করে দিয়েছেন। সেখানে তারা তাঁর ইবাদত করে দোয়া দিয়ে, জিকির দিয়ে, কিংবা সেখানকার ফরজ কাজটুকু আদায় করে। বাগাভী শব্দটির মূল খুঁজে পান ইশআর-এ, যার মানে জানিয়ে দেওয়া। তাঁর মতে এখানে এর অর্থ হজের কাজগুলো। মুজাহিদ অর্থ করেছেন, যে খবর আল্লাহ তোমাদের দিয়েছেন। তাবারীর মতে এ অর্থ স্বাভাবিক বুঝ থেকে অনেক দূরে। শব্দটির বড় পরিসর নিয়ে কথা আছে ৫:২ আয়াতের আলোচনায়, আর কুরবানির উটের বেলায় এর ব্যবহার ২২:৩৬ আয়াতে।"
+          },
+          {
+            "en": "At-Tabari then notices something about the sentence: it is worded as information, but a command is meant by it. His argument runs through Ibrahim (AS). The walk is among the rites Allah ordered His friend to keep when he asked to be shown them, and the Prophet ﷺ was told to follow the way of Ibrahim (16:123). As-Sa'di takes another road. He sets this verse beside 22:32, where honouring Allah's markers comes from the taqwa of hearts, and since taqwa is required of everyone accountable, he concludes that the walk is binding too.",
+            "bn": "এরপর তাবারী বাক্যটির একটা দিক ধরিয়ে দেন। শুনতে এটি খবর, কিন্তু উদ্দেশ্য আদেশ। তাঁর যুক্তি যায় ইবরাহীম (আঃ)-এর ভেতর দিয়ে। তিনি যখন হজের নিয়ম দেখিয়ে দিতে বলেছিলেন, আল্লাহ তাঁর এই বন্ধুকে যেসব কাজের আদেশ দেন, এই সাঈ তারই একটি। আর নবী ﷺ-কে বলা হয়েছে ইবরাহীমের পথ ধরে চলতে (১৬:১২৩)। সা'দী আসেন অন্য পথে। আয়াতটিকে তিনি রাখেন ২২:৩২ আয়াতের পাশে, যেখানে আল্লাহর নিদর্শনকে সম্মান করা অন্তরের তাকওয়ার কাজ। তাকওয়া যেহেতু প্রত্যেক দায়িত্বপ্রাপ্ত মানুষের জন্য জরুরি, তাঁর সিদ্ধান্ত, সাঈও জরুরি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Groups Who Held Back",
+          "bn": "যে দুই দল থমকে গিয়েছিল"
+        },
+        "p": [
+          {
+            "en": "Why would believers hesitate before a marker of Allah? The reports give more than a single answer. In 'A'ishah's (RA) account the Ansar, before Islam, used to enter ihram for Manat, an idol worshipped at al-Mushallal, and whoever did so held back from walking between as-Safa and al-Marwah. When they became Muslim they asked the Messenger of Allah ﷺ about it, and the verse came (Bukhari 1643). Qatadah, in at-Tabari, speaks of people of Tihamah who had not walked there either. Manat itself is treated under 53:19.",
+            "bn": "আল্লাহর নিদর্শনের সামনে এসে মুমিন কেন থমকাবে? বর্ণনাগুলোতে এর একাধিক জবাব আছে। আয়েশা (রাঃ) জানান, ইসলামের আগে আনসাররা ইহরাম বাঁধতেন মানাতের নামে। মুশাল্লালে এই মূর্তির পূজা হতো। যাঁরা তার নামে ইহরাম বাঁধতেন, তাঁরা সাফা-মারওয়ার মাঝে হাঁটা থেকে বিরত থাকতেন। মুসলিম হওয়ার পর তাঁরা রাসূলুল্লাহ ﷺ-কে এ নিয়ে জিজ্ঞেস করেন, আর আয়াতটি নাযিল হয় (বুখারী ১৬৪৩)। তাবারীতে কাতাদা বলেন তিহামার কিছু মানুষের কথা, তারাও সেখানে হাঁটত না। মানাতের কথা আছে ৫৩:১৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Others had walked there, and that was their trouble. Ash-Sha'bi says an idol called Isaf stood on as-Safa and another called Na'ilah on al-Marwah, and people used to touch them on their rounds; once the idols were broken, Muslims thought the walk had only ever been for them. Anas (RA) speaks for those who drew back: \"We used to consider (i.e. going around) them a custom of the Pre-islamic period of Ignorance, so when Islam came, we gave up going around them.\" Then, he says, this verse was revealed (Bukhari 4496).",
+            "bn": "অন্যরা আবার সেখানে হাঁটত, আর অস্বস্তিটা সেখানেই। শা'বী বলেন, সাফার উপর ছিল ইসাফ নামের এক মূর্তি, মারওয়ার উপর নায়েলা নামের আরেকটি। চক্কর দেওয়ার সময় মানুষ এ দুটিকে ছুঁয়ে যেত। মূর্তিগুলো ভেঙে ফেলার পর মুসলিমরা ভাবলেন, এ হাঁটা তো ছিল ওদের জন্যই। যাঁরা সরে এসেছিলেন, তাঁদের হয়ে কথা বলেন আনাস (রাঃ): \"আমরা এ দুটিকে জাহিলিয়াতের কাজ মনে করতাম। তাই ইসলাম আসার পর আমরা এ থেকে বিরত থাকি\" (আমাদের অনুবাদ)। তিনি বলেন, এরপরই আল্লাহ আয়াতটি নাযিল করেন (বুখারী ৪৪৯৬)।"
+          },
+          {
+            "en": "Abu Bakr ibn 'Abd ar-Rahman had heard of a further scruple: people who used to walk there noticed that the Qur'an named the tawaf of the House and not the hills, and asked if the walk was still allowed. He thought the verse came down about both groups. At-Tabari also allows that both are meant, and adds that everyone agrees Allah had never forbidden the walk. Their hesitation came from faith, from the fear of mixing worship with what they had left behind. The verse sets that fear at rest, and it licenses nothing against any living person or community.",
+            "bn": "আবু বকর ইবন আবদুর রহমান আরেক রকম সংকোচের কথা শুনেছিলেন। যারা আগে সেখানে হাঁটত, তারা দেখল কুরআনে কাবাঘরের তাওয়াফের কথা আছে, পাহাড় দুটির কথা নেই। তাই তারা জানতে চাইল, হাঁটাটা কি এখনো চলবে? তাঁর ধারণা, আয়াতটি নাযিল হয়েছে দুই দলকে নিয়েই। তাবারীও দুই দলকেই বোঝানোর সুযোগ রাখেন। তিনি আরও বলেন, আল্লাহ যে এ হাঁটা কখনো নিষেধ করেননি, এ নিয়ে সবাই একমত। তাদের দ্বিধাটা এসেছিল ঈমান থেকে, ফেলে আসা জীবনের সঙ্গে ইবাদত মিশে যাওয়ার ভয় থেকে। আয়াতটি সেই ভয় দূর করে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Nephew Who Asked His Aunt",
+          "bn": "খালার কাছে ভাগ্নের প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "'Urwah was young, by his own account (Bukhari 4495), when he put a reading to his aunt 'A'ishah (RA): the verse says there is no blame in going between the hills, so surely there is no harm in leaving it. She told him he was wrong. \"Had this interpretation of yours been correct, the statement of Allah should have been, 'It is not harmful for him if he does not perform Tawaf between them.'\" (Bukhari 1643). She added that the Messenger of Allah ﷺ had made the walk his established practice, so nobody may leave it out.",
+            "bn": "উরওয়া নিজেই বলেন, তখন তাঁর বয়স কম (বুখারী ৪৪৯৫)। খালা আয়েশা (রাঃ)-এর সামনে তিনি আয়াতটির একটা অর্থ তুলে ধরেন: দুই পাহাড়ের মাঝে হাঁটলে গুনাহ নেই, তাহলে না হাঁটলেও নিশ্চয় কোনো ক্ষতি নেই। আয়েশা (রাঃ) বললেন, কথাটা ঠিক হয়নি। \"তুমি যে অর্থ করছ তা-ই যদি হতো, তবে আয়াতটি হতো: এ দুইয়ের মাঝে তাওয়াফ না করলে তার কোনো গুনাহ নেই\" (আমাদের অনুবাদ; বুখারী ১৬৪৩)। এরপর তিনি জানান, রাসূলুল্লাহ ﷺ এ হাঁটাকে সুন্নত হিসেবে চালু করেছেন, কাজেই কারও তা ছেড়ে দেওয়ার সুযোগ নেই।"
+          },
+          {
+            "en": "Al-Qurtubi quotes Ibn al-'Arabi on the difference. No blame on you if you do it: that permits doing. No blame on you if you do not: that permits leaving. The verse uses only the first form. It tells people who shrank from the walk, or who had once made it for the idols, that it is not forbidden to anyone whose intention is sound. As-Sa'di says it briefly: blame is denied to remove a mistaken fear, not because the walk is not binding. Ma'arif agrees that no sin here answers a question and does not make the walk optional.",
+            "bn": "দুই কথার ফারাকটা বোঝাতে কুরতুবী ইবনুল আরাবীর ব্যাখ্যা আনেন। করলে গুনাহ নেই, এ কথায় করার অনুমতি মেলে। না করলে গুনাহ নেই, এ কথায় ছেড়ে দেওয়ার অনুমতি মেলে। আয়াতে আছে শুধু প্রথম কথাটি। কথাটা বলা হয়েছে তাদের, যারা এ হাঁটায় সংকোচ করত, কিংবা একসময় মূর্তির জন্য হাঁটত। তাদের জানানো হচ্ছে, নিয়ত ঠিক থাকলে এতে নিষেধ নেই। সা'দী অল্প কথায় বলেন, গুনাহ নেই বলা হয়েছে ভুল ধারণা দূর করতে, কাজটা জরুরি নয় বলে নয়। মাআরিফও একমত: এখানে গুনাহ নেই কথাটা একটা প্রশ্নের জবাব, তাতে সাঈ ঐচ্ছিক হয়ে যায় না।"
+          },
+          {
+            "en": "Junah, blame, comes from a word for leaning. Al-Qurtubi hears the same root in jawanih, parts of the body named for their curve; al-Baghawi explains it as leaning away from the intended course. As-Suddi, in at-Tabari, adds what the phrase leaves unsaid: no sin on him, and a reward for him. How, at-Tabari asks, can one verse order the walk and then say there is no blame in it? Because it answers a fear. The idolaters used to go round the hills in disbelief, runs his paraphrase; you go round them in faith, affirming My Messenger and obeying My command.",
+            "bn": "জুনাহ মানে গুনাহ, আর শব্দটির মূলে আছে ঝুঁকে পড়ার অর্থ। কুরতুবী একই মূল দেখান জাওয়ানিহ শব্দে, শরীরের যে অংশগুলোর নাম হয়েছে বাঁকা গড়নের জন্য। বাগাভীর ব্যাখ্যায় এর মানে লক্ষ্যের পথ থেকে হেলে যাওয়া। আয়াত যা মুখে বলেনি, তাবারীতে সুদ্দী তা জুড়ে দেন: তার গুনাহ তো নেই-ই, বরং সওয়াব আছে। তাবারী প্রশ্ন তোলেন, একই আয়াত এ হাঁটার আদেশ দিয়ে আবার কীভাবে বলে, এতে গুনাহ নেই? কারণ কথাটা একটা ভয়ের জবাব। তাঁর ভাষ্যে কথাটা এমন: মুশরিকরা এ দুই পাহাড়ে চক্কর দিত কুফরি নিয়ে, আর তোমরা চক্কর দাও ঈমান নিয়ে, আমার রাসূলকে সত্য মেনে আর আমার আদেশ মেনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pillar, Duty or Free Gift",
+          "bn": "রুকন, ওয়াজিব না নফল"
+        },
+        "p": [
+          {
+            "en": "Is the walk required, then? The commentators carry the disagreement openly. At-Tabari reports that 'A'ishah (RA), Malik and ash-Shafi'i held that nothing stands in for it. Ath-Thawri and Abu Hanifah held that a sacrifice makes up for leaving it. Others counted it voluntary, and at-Tabari names Anas (RA), 'Abdullah ibn az-Zubayr (RA), 'Ata' and Mujahid; al-Qurtubi and al-Baghawi add Ibn 'Abbas (RA) and Ibn Sirin.",
+            "bn": "তাহলে কি সাঈ জরুরি? তাফসীরকারেরা মতভেদটা খোলাখুলিই তুলে ধরেন। তাবারীর বর্ণনায় আয়েশা (রাঃ), মালিক ও শাফিঈর মত, এর বদলে অন্য কিছু চলে না। সাওরী ও আবু হানীফার মত, ছুটে গেলে একটা কুরবানি দিয়ে তা পূরণ হয়। অন্যরা একে নফল গণ্য করেছেন। তাবারী তাঁদের মধ্যে নাম নেন আনাস (রাঃ), আবদুল্লাহ ইবনুয যুবাইর (রাঃ), আতা ও মুজাহিদের। কুরতুবী ও বাগাভী যোগ করেন ইবন আব্বাস (রাঃ) ও ইবন সীরীনের নাম।"
+          },
+          {
+            "en": "The books also place the same imams differently. Al-Qurtubi counts Ahmad among those who call the walk a pillar, while Ma'arif says he held it commendable. Ma'arif gives Abu Hanifah's view as wajib; al-Qurtubi has him say it is not, but a sunnah repaired by a sacrifice. At-Tabari, al-Qurtubi and Ibn Kathir themselves prefer obligation. At-Tabari argues from the Prophet ﷺ teaching the walk among the rites, the other two from his telling people to learn their rites from him (Muslim 1297, quoted under 2:200). As-Sa'di calls it the majority's position. Anyone preparing to travel should take the practical answer from a scholar they trust.",
+            "bn": "একই ইমামকে একেক কিতাব একেক জায়গায় রাখে। কুরতুবী আহমাদকে গণ্য করেন তাঁদের মধ্যে, যাঁরা সাঈকে রুকন বলেন। মাআরিফ বলে, তিনি একে মুস্তাহাব মনে করতেন। আবু হানীফার মত মাআরিফে ওয়াজিব। কুরতুবীর বর্ণনায় তাঁর কাছে তা ওয়াজিব নয়, বরং সুন্নত, যা ছুটলে কুরবানি দিয়ে পূরণ হয়। তাবারী, কুরতুবী ও ইবন কাসীর নিজেরা জরুরি হওয়ার মতটিকেই এগিয়ে রাখেন। তাবারীর যুক্তি, নবী ﷺ হজের নিয়ম শেখানোর সময় সাঈও শিখিয়েছেন। বাকি দুজনের যুক্তি, তিনি মানুষকে হজের নিয়ম তাঁর কাছ থেকেই শিখতে বলেছেন (মুসলিম ১২৯৭, ২:২০০ আয়াতের আলোচনায় উদ্ধৃত)। সা'দীর ভাষায় এটিই অধিকাংশের মত। যিনি সফরের প্রস্তুতি নিচ্ছেন, আমলের জবাবটা তিনি যেন ভরসার কোনো আলেমের কাছ থেকে জেনে নেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Starting With the First Name",
+          "bn": "প্রথমে যে নাম, শুরু সেখানেই"
+        },
+        "p": [
+          {
+            "en": "At-Tirmidhi records this from Jabir (RA) and calls it hasan sahih (862): \"When the Prophet arrived in Makkah, he performed seven (circuits) of Tawaf around the House. Then he came to the Maqam and said: And take you (people) the Maqam (place) of Ibrahim as a place of prayer. Then he prayed behind the Maqam. Then he came to the (Black) Stone to touch it. Then he said: 'We begin with what Allah began with.' So he began at As-Safa and recited: Indeed As-Safa and Al-Marwah are among the Symbols of Allah.\"",
+            "bn": "জাবির (রাঃ) থেকে তিরমিযী হাদীসটি এনেছেন (৮৬২), আর একে বলেছেন হাসান সহীহ: \"নবী ﷺ মক্কায় এসে কাবাঘরে সাতটি চক্কর দিলেন। তারপর মাকামে এসে পড়লেন: তোমরা ইবরাহীমের দাঁড়ানোর জায়গাকে নামাজের জায়গা বানাও। এরপর মাকামের পেছনে নামাজ পড়লেন। তারপর হাজরে আসওয়াদের কাছে এসে তা স্পর্শ করলেন। এরপর বললেন, আল্লাহ যা দিয়ে শুরু করেছেন, আমরাও তা দিয়েই শুরু করি। তিনি সাফা থেকে শুরু করলেন আর পড়লেন: নিশ্চয় সাফা ও মারওয়া আল্লাহর নিদর্শনগুলোর মধ্যে\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "Al-Qurtubi cites this narration under the verse, with at-Tirmidhi's note that the people of knowledge act on it. Muslim's long account from Jabir (1218) has the words in the first person, I begin; an-Nasa'i's Arabic (2962) has them as an instruction, \"begin with what Allah began with\" (our translation). In grammar wa, and, does not by itself fix a sequence, as the article on 3:43 shows. Here the Prophet ﷺ let the order of two names in a verse become the order of his steps.",
+            "bn": "কুরতুবী এ আয়াতের আলোচনায় হাদীসটি এনেছেন, সঙ্গে তিরমিযীর এ কথাও যে আলেমরা এর উপরই আমল করেন। জাবির (রাঃ) থেকে মুসলিমের লম্বা বর্ণনায় (১২১৮) নবীজি ﷺ নিজের কথা বলছেন: আমি শুরু করি। নাসাঈর আরবিতে (২৯৬২) এটি নির্দেশ: \"আল্লাহ যা দিয়ে শুরু করেছেন, তোমরাও তা দিয়ে শুরু করো\" (আমাদের অনুবাদ)। ব্যাকরণে 'ওয়া' মানে 'আর', শব্দটি নিজে থেকে আগে-পরে ঠিক করে দেয় না, ৩:৪৩ আয়াতের আলোচনায় তা দেখানো হয়েছে। এখানে নবীজি ﷺ আয়াতের দুটি নামের ক্রমকেই নিজের পা ফেলার ক্রম বানিয়ে নিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Isma'il's Mother Left Us",
+          "bn": "ইসমাঈলের মায়ের রেখে যাওয়া পথ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir goes back to where the walk came from. Allah made it a rite for Ibrahim (AS), he says, and its origin is Hajar's going back and forth between the hills, looking for water for her son. Her story is told under 14:37. Al-Qurtubi adds that Ibn 'Abbas (RA) saw people walking there and said: \"This is what your mother, the mother of Isma'il, left to you\" (our translation). In Sahih al-Bukhari (3364) the Prophet ﷺ himself ties the people's walk to hers.",
+            "bn": "এ হাঁটা কোথা থেকে এল, ইবন কাসীর সেখানে ফিরে যান। তিনি বলেন, আল্লাহ একে ইবরাহীম (আঃ)-এর জন্য হজের কাজ বানিয়েছেন। এর মূলে আছে হাজেরার ছোটাছুটি, ছেলের জন্য পানির খোঁজে তিনি দুই পাহাড়ের মাঝে বারবার গিয়েছেন আর এসেছেন। তাঁর কাহিনি আছে ১৪:৩৭ আয়াতের আলোচনায়। কুরতুবী আরও জানান, ইবন আব্বাস (রাঃ) মানুষকে সেখানে হাঁটতে দেখে বলেছিলেন: \"এ তো তোমাদের মা, ইসমাঈলের মা, তোমাদের জন্য রেখে গেছেন\" (আমাদের অনুবাদ)। সহীহ বুখারীতে (৩৩৬৪) নবী ﷺ নিজেই মানুষের সাঈকে তাঁর ছোটাছুটির সঙ্গে জুড়ে দিয়েছেন।"
+          },
+          {
+            "en": "For Ibn Kathir the point is what the walker carries. She went to and fro humbled, afraid and in need of Allah, until He lifted her distress and brought out Zamzam. So whoever walks there, he writes, should call to mind their own need of Him: for a guided heart, a mended state, forgiveness, and firmness on the straight path until death. The word hajj suits such a walk. At-Tabari explains it as returning to the House again and again, al-Qurtubi as setting out towards it with purpose.",
+            "bn": "ইবন কাসীরের কাছে আসল কথা, যে হাঁটছে সে মনে কী নিয়ে হাঁটছে। হাজেরা যাওয়া-আসা করেছেন বিনয়ে, ভয়ে, আল্লাহর মুখাপেক্ষী হয়ে। শেষে আল্লাহ তাঁর কষ্ট দূর করলেন, যমযম বের করে দিলেন। তাই তিনি লেখেন, সেখানে যে হাঁটে সে যেন নিজের অভাবের কথা মনে রাখে: অন্তরের হেদায়েত, অবস্থার সংশোধন, মাগফিরাত, আর মৃত্যু পর্যন্ত সরল পথে অটল থাকা, সবকিছুর জন্যই সে আল্লাহর মুখাপেক্ষী। হজ শব্দটি এমন হাঁটার সঙ্গে মানায়। তাবারীর ব্যাখ্যায় হজ মানে কাবাঘরে বারবার ফিরে আসা, কুরতুবীর ব্যাখ্যায় মনে উদ্দেশ্য নিয়ে তার দিকে রওনা হওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thanked for Something Small",
+          "bn": "অল্পেরও কদর করেন যিনি"
+        },
+        "p": [
+          {
+            "en": "Wa man tatawwa'a khayran: and whoever brings good of their own accord. Which good? Al-Baghawi lists the answers: the walk itself, in Mujahid's view; extra rounds beyond what is due, in that of Muqatil and al-Kalbi; and for al-Hasan, every good deed not required of a person, prayer, charity and tawaf among them. At-Tabari prefers a voluntary hajj or 'umrah after the obligatory hajj. As-Sa'di notes from the verse's own condition that the walk belongs to hajj and 'umrah and is not offered alone, as tawaf of the House is.",
+            "bn": "ওয়া মান তাতাওয়াআ খাইরান: আর যে নিজের ইচ্ছায় ভালো কিছু করে। কোন ভালো কাজ? বাগাভী জবাবগুলো সাজিয়ে দেন। মুজাহিদের মতে সাঈ নিজেই। মুকাতিল ও কালবীর মতে জরুরি অংশের পর বাড়তি চক্কর। হাসানের মতে ফরজ নয় এমন যেকোনো ভালো কাজ, নামাজ, দান, তাওয়াফ সবই এর মধ্যে। তাবারী এগিয়ে রাখেন ফরজ হজের পর নফল হজ বা উমরাকে। আয়াতের শর্তটি থেকে সা'দী দেখান, সাঈ হজ ও উমরার সঙ্গেই বাঁধা। কাবাঘরের তাওয়াফের মতো আলাদা করে তা করা হয় না।"
+          },
+          {
+            "en": "The verse ends on two names. Allah is Shakir: al-Baghawi says His thanks is to give the servant more than he deserves, much for a little. He is 'Alim: al-Baghawi says, of the intention; Ibn Kathir says, of the measure of the reward, so that nobody receives less than their due, and he quotes 4:40, where not an atom's weight is wronged and a good deed is multiplied. The verse came to people afraid that an old misuse had spoiled a good act. It leaves them with a Lord who knows why they come and thanks them for coming.",
+            "bn": "আয়াত শেষ হয় দুটি নামে। আল্লাহ শাকির। বাগাভী বলেন, তাঁর শোকর মানে বান্দাকে তার প্রাপ্যের চেয়ে বেশি দেওয়া, অল্পের বদলে অনেক। তিনি আলীম। বাগাভীর ব্যাখ্যায়, তিনি বান্দার নিয়ত জানেন। ইবন কাসীরের ব্যাখ্যায়, তিনি প্রতিদানের পরিমাণ জানেন, তাই কারও পাওনা কম পড়ে না। এখানে তিনি ৪:৪০ আয়াত আনেন, যেখানে অণু পরিমাণও জুলুম নেই, আর নেক কাজ বাড়িয়ে দেওয়া হয়। আয়াতটি এসেছিল এমন মানুষের কাছে, যারা ভয় পেত পুরোনো অপব্যবহার বুঝি একটা ভালো কাজকে নষ্ট করে দিয়েছে। আয়াতটি তাদের রেখে যায় এমন রবের কাছে, যিনি জানেন তারা কেন আসে, আর সেই আসার কদর করেন।"
+          }
+        ]
+      }
+    ]
+  },
   "2:159-160": {
     "sections": [
       {

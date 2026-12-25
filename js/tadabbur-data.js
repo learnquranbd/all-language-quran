@@ -58973,6 +58973,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When Allah asks something of you, answer before you bargain; you are only taking your place before the Lord of all the worlds, and the good of it is yours.",
     "lessonBn": "আল্লাহ কিছু চাইলে দরকষাকষির আগে জবাব দিন। আপনি তো কেবল জগৎসমূহের রবের সামনে নিজের জায়গায় দাঁড়াচ্ছেন, আর এর লাভ আপনারই।"
+  },
+  "2:158": {
+    "reflectionEn": "Two small hills near the Ka'bah, and Allah calls them His own markers. Then the tone turns gentle: no blame on anyone who walks between them. It is how you speak to a worshipper who hesitates, afraid that a step might belong to something wrong. Allah clears the way for that heart and claims the walk for Himself. The verse ends on a promise wider than the hills: whoever brings some good of their own accord will find Allah thankful and knowing. I think of the good I keep putting off because its past troubles me, or because it looks too small to matter. He says what is His. He knows why I came. And He thanks even the little I bring.",
+    "reflectionBn": "কাবার কাছে ছোট দুটি পাহাড়, আর আল্লাহ এদের বলছেন নিজের নিদর্শন। এরপর কথার সুর নরম হয়ে আসে: এ দুইয়ের মাঝে যে হাঁটে, তার কোনো গুনাহ নেই। যে বান্দা থমকে দাঁড়ায়, ভয় পায় পা বুঝি কোনো ভুলের দিকে পড়ল, তার সঙ্গে তো এভাবেই কথা বলতে হয়। আল্লাহ সেই মনের সামনে থেকে বাধা সরিয়ে দেন, আর হাঁটাটুকু নিজের বলে ঘোষণা করেন। শেষের ওয়াদাটা পাহাড় দুটির চেয়েও বড়: নিজের ইচ্ছায় যে কোনো ভালো কাজ করে, সে দেখবে আল্লাহ তার কদর করেন, তার সব খবর রাখেন। কত ভালো কাজ আমি ফেলে রাখি, কখনো তার অতীত নিয়ে মনে খচখচ করে বলে, কখনো তা খুব ছোট মনে হয় বলে। কোনটা তাঁর, সে কথা তিনিই বলে দেন। আমি কেন এসেছি, তিনি জানেন। আর যে সামান্যটুকু আনি, তারও তিনি কদর করেন।",
+    "pointsEn": [
+      "What good act do I avoid because of how other people once used it, though Allah has called it good?",
+      "When a verse eases my worry, do I hear leave to do less, or an invitation to come closer?",
+      "When I stand in worship, which need of my own do I bring to Allah, and have I ever said it to Him plainly?",
+      "What extra good, which nobody has asked of me, could I do this week for His sake alone?",
+      "If Allah knows exactly why I act, what would He find behind my last good deed?"
+    ],
+    "pointsBn": [
+      "কোন ভালো কাজটা আমি এড়িয়ে চলি শুধু এ জন্য যে একসময় অন্যরা তার ভুল ব্যবহার করেছে, অথচ আল্লাহ তাকে ভালো বলেছেন?",
+      "কোনো আয়াত আমার দুশ্চিন্তা হালকা করলে আমি কী শুনি, কম করার ছাড়, নাকি আরও কাছে আসার ডাক?",
+      "ইবাদতে দাঁড়িয়ে নিজের কোন অভাবটা আমি আল্লাহর কাছে নিয়ে যাই? সেটা কি কখনো তাঁকে খুলে বলেছি?",
+      "এ সপ্তাহে বাড়তি কোন ভালো কাজটা শুধু তাঁর জন্য করতে পারি, যা কেউ আমার কাছে চায়নি?",
+      "আমি কেন কী করি, আল্লাহ তা ঠিকঠাক জানেন। আমার শেষ ভালো কাজটার পেছনে তিনি কী দেখতে পাবেন?"
+    ],
+    "lessonEn": "Do not let an old misuse keep you from what Allah has marked as His; walk it for Him, add some good of your own, and trust that He knows and thanks.",
+    "lessonBn": "আল্লাহ যা নিজের নিদর্শন করেছেন, পুরোনো অপব্যবহারের ভয়ে তা ছেড়ে দেবেন না; তাঁর জন্যই করুন, নিজের ইচ্ছায় আরও কিছু ভালো যোগ করুন, আর ভরসা রাখুন তিনি জানেন, কদরও করেন।"
   }
 };
 
