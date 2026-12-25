@@ -3103,6 +3103,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:37": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Wrong Nothing Exceeds",
+          "bn": "যার চেয়ে বড় জুলুম নেই"
+        },
+        "p": [
+          {
+            "en": "Fa-man azlamu mimmani iftara 'ala Allahi kadhiban aw kadhdhaba bi-ayatihi: who, then, does greater wrong than whoever invents a lie about Allah or denies His verses? 7:35 promised messengers, and 7:36 named those who would deny what the messengers recited. Now comes a question that carries its own answer. No one does greater wrong, says Ibn Kathir. What wrong, asks al-Qurtubi, is more hideous? At-Tabari unfolds the comparison in three phrases: more mistaken in deed, more ignorant in speech, and farther gone from what is true and right.",
+            "bn": "ফামান আযলামু মিম্মানিফতারা আলাল্লাহি কাযিবান আও কাযযাবা বিআয়াতিহ: যে আল্লাহর নামে মিথ্যা বানায় কিংবা তাঁর আয়াতকে মিথ্যা বলে, তার চেয়ে বড় জালিম আর কে? ৭:৩৫ রাসূলদের আসার কথা জানিয়েছিল। রাসূলরা যা পড়ে শোনাবেন, তা যারা অস্বীকার করবে, তাদের কথা বলেছিল ৭:৩৬। এবার তাদের নিয়েই প্রশ্ন, আর জবাবটা প্রশ্নের ভেতরেই আছে। ইবন কাসীর বলেন, তার চেয়ে বড় জালিম কেউ নেই। কুরতুবীর কথায়, এর চেয়ে জঘন্য জুলুম আর কোনটা? তাবারী তুলনাটা খুলে বলেন তিনটি কথায়: কাজে এর চেয়ে বেশি ভুল, কথায় এর চেয়ে বেশি অজ্ঞ, আর হক ও সঠিক পথ থেকে এর চেয়ে বেশি দূরে আর কেউ নেই।"
+          },
+          {
+            "en": "What is the lie? At-Tabari takes his example from this surah: a person commits an indecency and says that Allah commanded it, the claim reported in 7:28. Al-Baghawi says it is making a partner for Him. As-Sa'di counts three kinds: ascribing a partner to Him, ascribing a defect to Him, and putting in His name words He did not say. As for the verses denied, al-Baghawi names the Qur'an, and at-Tabari the proofs of Allah's oneness and of His prophets' prophethood. The question returns in the same words in 10:17, and with changes in 6:21, 6:93 and 61:7, and the reflections on those verses discuss it.",
+            "bn": "মিথ্যাটা কী? তাবারী উদাহরণ নেন এই সূরা থেকেই। কেউ অশ্লীল কাজ করে বলে, আল্লাহই আমাদের এর হুকুম দিয়েছেন। দাবিটা এসেছে ৭:২৮ আয়াতে। বাগাভীর মতে মিথ্যাটা হলো তাঁর শরিক বানানো। সা'দী গোনেন তিনটি ধরন: তাঁর শরিক আছে বলা, তাঁর কোনো ত্রুটি আছে বলা, আর তিনি যা বলেননি তা তাঁর নামে চালিয়ে দেওয়া। আর যে আয়াতকে মিথ্যা বলা হলো, বাগাভীর কাছে তা কুরআন। তাবারীর কাছে তা আল্লাহর একত্ব আর তাঁর নবীদের নবুয়তের প্রমাণ। একই শব্দে প্রশ্নটা ফিরে এসেছে ১০:১৭ আয়াতে, আর কিছু অদলবদলে ৬:২১, ৬:৯৩ ও ৬১:৭ আয়াতে। ওই আয়াতগুলোর আলোচনায় এর কথা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Portion That Arrives",
+          "bn": "যে অংশ এসে পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "Ula'ika yanaluhum nasibuhum mina l-kitab: those are the people whom their portion of the Book will reach. At-Tabari paraphrases it as their share, of what Allah wrote for them in the Preserved Tablet, arriving at them. Al-Muyassar uses the same verb of arrival, and al-Baghawi the same word for share, hazz. In this wording it is the share that travels. It was written, and it comes to them, whatever they have said about the One who wrote it.",
+            "bn": "উলাইকা ইয়ানালুহুম নাসীবুহুম মিনাল কিতাব: এরাই তারা, কিতাব থেকে যাদের অংশ তাদের কাছে পৌঁছাবে। তাবারী কথাটা বুঝিয়ে বলেন এভাবে: আল্লাহ লাওহে মাহফুজে তাদের জন্য যা লিখেছেন, তার থেকে তাদের ভাগ তাদের কাছে এসে পৌঁছায়। পৌঁছানোর এই ক্রিয়াটি মুয়াসসারেও আছে, আর ভাগ বোঝাতে বাগাভীও একই শব্দ নেন, হায্য। এই কথায় চলাটা ভাগেরই। লেখা হয়েছিল, তাই আসছে। যিনি লিখেছেন তাঁর সম্পর্কে এরা যা-ই বলে থাকুক।"
+          },
+          {
+            "en": "Which Book is meant? At-Tabari, al-Baghawi, as-Sa'di and al-Muyassar all say the Preserved Tablet. Al-Qurtubi records that view beside another: that the Book here is the Qur'an, because the punishment of the disbelievers is mentioned in it. He introduces both with it was said, and does not choose. The difference, in our words: a share of the Tablet could be anything Allah decreed for a person, while a share of the Qur'an would be what it announces for people like these. What the share actually holds is, at-Tabari says, where the interpreters differed.",
+            "bn": "কোন কিতাব? তাবারী, বাগাভী, সা'দী ও মুয়াসসার সবাই বলেন লাওহে মাহফুজ। কুরতুবী এ মতের পাশে আরেকটি মত রাখেন: কিতাব মানে এখানে কুরআন, কারণ কাফিরদের শাস্তির কথা কুরআনে আছে। দুটি মতই তিনি আনেন 'বলা হয়েছে' বলে, কোনোটা বেছে নেন না। তফাতটা আমাদের ভাষায় এই: লাওহে মাহফুজের অংশ বলতে মানুষের জন্য আল্লাহর ঠিক করা যেকোনো কিছু হতে পারে। কুরআনের অংশ হলে তা হবে এমন লোকদের জন্য কুরআন যা জানিয়ে দিয়েছে। আর সেই অংশে আসলে কী আছে, তাবারী বলেন, ব্যাখ্যাকারদের মতভেদ ঠিক সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Six Answers, Some Names Recurring",
+          "bn": "ছয়টি উত্তর, কিছু নাম বারবার"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sorts the reports into six groups. The first says the portion is the punishment Allah has prepared for them: so Abu Salih, al-Hasan and as-Suddi. Al-Qurtubi gives the view of al-Hasan and Abu Salih with a measure attached, a punishment according to their disbelief. The second says it is the misery or happiness already decreed. Al-Baghawi names Sa'id ibn Jubayr and Mujahid for it. At-Tabari also has it from Ibn 'Abbas (RA) and from 'Atiyya.",
+            "bn": "তাবারী বর্ণনাগুলোকে ছয়টি ভাগে সাজান। প্রথম ভাগ বলে, অংশটা হলো আল্লাহর তৈরি করে রাখা শাস্তি। এ মত আবু সালিহ, হাসান ও সুদ্দীর। কুরতুবী হাসান ও আবু সালিহের মতটা আনেন একটা মাপ জুড়ে দিয়ে: তাদের কুফরি যতটা, শাস্তিও ততটা। দ্বিতীয় ভাগ বলে, এ হলো আগেই ঠিক হয়ে যাওয়া দুর্ভাগ্য বা সৌভাগ্য। এ মতে বাগাভী নাম নেন সাঈদ ইবন জুবাইর ও মুজাহিদের। তাবারী একই কথা আনেন ইবন আব্বাস (রাঃ) থেকেও, আর আতিয়্যা থেকে।"
+          },
+          {
+            "en": "The third says it is the recompense of their own deeds. Ibn 'Abbas (RA) puts it evenly: whoever did good is repaid for it, and whoever did evil is repaid for it. Qatada places it in the Hereafter, their portion of the deeds they did and sent ahead, and ad-Dahhak speaks likewise of good repaid with good and evil with its like. Mujahid has a report here too: from the rulings of the Book, in the measure of their deeds. The fourth says it is what they were promised in the Book, good or evil. Several routes report that from Mujahid; ad-Dahhak and Ibn 'Abbas have it too.",
+            "bn": "তৃতীয় ভাগ বলে, এ হলো তাদের নিজেদের আমলের প্রতিদান। ইবন আব্বাস (রাঃ) কথাটা বলেন দুই দিক সমান রেখে: যে ভালো করেছে সে তার প্রতিদান পাবে, যে মন্দ করেছে সে-ও তার প্রতিদান পাবে। কাতাদা একে রাখেন আখিরাতে: যে আমল তারা করেছে আর আগে পাঠিয়েছে, তার থেকে তাদের অংশ। দাহহাকও একই ধারায় বলেন, ভালোর বদলা ভালো, মন্দের বদলা তারই মতো। মুজাহিদের একটি বর্ণনাও এখানে আছে: কিতাবের বিধান থেকে, তাদের আমলের মাপে। চতুর্থ ভাগ বলে, এ হলো কিতাবে তাদের যে ওয়াদা দেওয়া হয়েছে, ভালো হোক বা মন্দ। মুজাহিদ থেকে এটি কয়েকটি সূত্রে এসেছে, এসেছে দাহহাক ও ইবন আব্বাস থেকেও।"
+          },
+          {
+            "en": "The fifth, in his list, comes from Ibn 'Abbas (RA) alone: it has been written that whoever invents a lie about Allah will have a darkened face. Al-Baghawi supports it with 39:60, which shows such faces on the Day of Resurrection and has its own reflection. The sixth says it is what was written for them of provision, work and lifespan. Muhammad ibn Ka'b al-Qurazi names all three, and ar-Rabi' ibn Anas names provision. Ibn Zayd adds that when these run out, the messengers come to take them, and they have finished with all of it.",
+            "bn": "তাবারীর তালিকায় পঞ্চম মতটি এসেছে শুধু ইবন আব্বাস (রাঃ) থেকে: লেখা হয়ে আছে, যে আল্লাহর নামে মিথ্যা বানায় তার চেহারা কালো হবে। বাগাভী এর পক্ষে আনেন ৩৯:৬০। কিয়ামতের দিনের সেই চেহারাগুলোর কথা ওই আয়াতের নিজের আলোচনায় আছে। ষষ্ঠ ভাগ বলে, এ হলো তাদের জন্য লেখা রিজিক, আমল আর আয়ু। মুহাম্মাদ ইবন কা'ব আল-কুরাযী তিনটিরই নাম নেন, রাবী ইবন আনাস বলেন রিজিকের কথা। ইবন যায়দ যোগ করেন, এসব ফুরিয়ে গেলে ফেরেশতারা তাদের প্রাণ নিতে আসেন, আর ততক্ষণে এর সবকিছুই তাদের শেষ।"
+          },
+          {
+            "en": "The names are worth a second look. Ibn 'Abbas (RA) stands under four of the six answers, Mujahid under three and ad-Dahhak under two. At-Tabari sets each report where its words put it and does not smooth the overlap away. Anyone who says that Ibn 'Abbas explained this phrase in such and such a way has, on these reports, passed on only part of what is related from him.",
+            "bn": "নামগুলোর দিকে আরেকবার তাকানো দরকার। ছয়টি উত্তরের চারটিতেই আছেন ইবন আব্বাস (রাঃ), তিনটিতে মুজাহিদ, দুটিতে দাহহাক। যে বর্ণনার ভাষা যেখানে মানায়, তাবারী তাকে সেখানেই রাখেন, এই মিশে যাওয়াটা ঢাকেন না। তাই কেউ যদি বলে ইবন আব্বাস কথাটার ব্যাখ্যা করেছেন ঠিক এইভাবে, তবে এসব বর্ণনা অনুযায়ী সে তাঁর থেকে আসা কথার একটা টুকরোই শুধু পৌঁছে দিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Weight of One Until",
+          "bn": "একটা 'যতক্ষণ না'র ওজন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari prefers the last group in a wider form: what was written for them in this world of good and evil, provision, work and term. His evidence is the next word, hatta, until: until, when Our messengers come to them. The portion therefore reaches them up to the hour their souls are taken. Had it been something prepared for the Hereafter, he argues, it could not have been limited by that coming. The messengers of death do not come in the Hereafter, and the punishment there has no end.",
+            "bn": "তাবারী শেষ মতটিকেই বেছে নেন, একটু বড় করে: দুনিয়ায় তাদের জন্য যে ভালো-মন্দ, রিজিক, আমল আর মেয়াদ লেখা হয়েছে। তাঁর দলিল ঠিক পরের শব্দটি, হাত্তা, যতক্ষণ না: যতক্ষণ না আমার দূতেরা তাদের কাছে আসে। তাহলে অংশটা তাদের কাছে পৌঁছাতে থাকে প্রাণ নেওয়ার সময় পর্যন্ত। তিনি যুক্তি দেন, এটা আখিরাতের জন্য তৈরি কিছু হলে দূতদের আসা দিয়ে তার সীমা টানা যেত না। মৃত্যুর দূতেরা তো আখিরাতে আসেন না, আর সেখানকার শাস্তিরও কোনো শেষ নেই।"
+          },
+          {
+            "en": "Ibn Kathir gives al-Qurazi's view, work, provision and lifespan, and says that it is strong in meaning and that the context points to it. He sets two passages beside it. In 10:69 and 10:70, those who invent lies about Allah have an enjoyment in this world, then the return to Him, then the severe punishment. In 31:23 and 31:24, those who disbelieve are given a little enjoyment and then driven to a harsh punishment. The order is the same in all three places: first what is allotted here, then the meeting. The reflection on 10:70 follows that passage closely.",
+            "bn": "ইবন কাসীর আনেন কুরাযীর মতটি: আমল, রিজিক ও আয়ু। তিনি বলেন, এ মত অর্থের দিক থেকে মজবুত, আয়াতের ধারাও এদিকেই ইশারা করে। এর পাশে তিনি দুটি জায়গা রাখেন। ১০:৬৯ ও ১০:৭০ আয়াতে আল্লাহর নামে মিথ্যা রচনাকারীদের জন্য আছে দুনিয়ার ভোগ, তারপর তাঁর কাছে ফেরা, তারপর কঠিন আজাব। ৩১:২৩ ও ৩১:২৪ আয়াতে কাফিরদের অল্প কিছু ভোগ করতে দেওয়া হয়, তারপর ঠেলে দেওয়া হয় কঠোর শাস্তির দিকে। তিনটি জায়গাতেই ক্রমটা এক: আগে এখানকার বরাদ্দ, তারপর সাক্ষাৎ। ১০:৭০-এর আলোচনা ওই অংশটা কাছ থেকে দেখেছে।"
+          },
+          {
+            "en": "Al-Qurtubi relays at-Tabari's choice, and then reads the small word differently. Hatta here, he says, is not a limit; it begins a new statement about these people. On that reading the verse turns a page: and then Our messengers come. He does not say what this does to the argument he has just relayed. This article would put it so: if the word only opens the next scene, it no longer proves that the portion stops at death, and the other five answers stay within reach. That step is ours, not his.",
+            "bn": "কুরতুবী তাবারীর পছন্দের কথাটা জানান, তারপর ছোট্ট শব্দটা পড়েন অন্যভাবে। তিনি বলেন, হাত্তা এখানে সীমা বোঝায় না, এদের সম্পর্কে নতুন একটা কথা শুরু করে। এভাবে পড়লে আয়াত যেন পাতা ওলটায়: তারপর আমার দূতেরা এসে পড়ে। একটু আগে আনা যুক্তিটার তাতে কী হলো, সে কথা তিনি বলেন না। এ লেখার কথা হলো: শব্দটা যদি শুধু পরের দৃশ্যের শুরু হয়, তবে অংশটা মৃত্যুতেই থেমে যায়, এর প্রমাণ আর তাতে থাকে না। বাকি পাঁচটি উত্তরও তখন নাগালে থাকে। এই ধাপটা আমাদের, তাঁর নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Full Shares Prove Nothing",
+          "bn": "অংশ পাওয়া মানেই সন্তুষ্টি নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws out what it means for them. Even if they enjoy this world, and their portion of what was written in the Preserved Tablet reaches them, it will avail them nothing: they enjoy a little, and then are punished long. Al-Muyassar stands nearer the first answer and reads the portion as their share of the punishment written there. On as-Sa'di's line the verse meets a question many people carry quietly. Why does someone who lies about Allah still eat, earn and grow old? Because a share was written, and it arrives.",
+            "bn": "তাদের জন্য এর মানে কী, সা'দী সেটা খুলে বলেন। তারা দুনিয়া ভোগ করলেও, লাওহে মাহফুজে লেখা অংশ তাদের কাছে পৌঁছালেও, তাতে তাদের কোনো লাভ নেই। অল্প ভোগ, তারপর লম্বা শাস্তি। মুয়াসসার আছেন প্রথম মতের কাছাকাছি: অংশ মানে সেখানে লেখা শাস্তি থেকে তাদের ভাগ। সা'দীর পথে চললে আয়াতটি এমন এক প্রশ্নের জবাব দেয়, যা অনেকে চুপচাপ বয়ে বেড়ান। আল্লাহর নামে যে মিথ্যা বলে, সে কেন তবু খায়, কামায়, বুড়ো হয়? কারণ তার একটা ভাগ লেখা ছিল, আর সেটা এসে পৌঁছায়।"
+          },
+          {
+            "en": "Read that way, the verse also corrects a private habit of measurement. The business did well, the illness passed, the children are thriving, so He must be pleased with me. Yet here the people whose wrong nothing exceeds are given provision and years as well. What arrives at my table cannot vouch for what I say about the One who sent it. 7:34 fixed the term; this verse adds what fills it: a share, delivered even to those who denied His verses.",
+            "bn": "এভাবে পড়লে আমাদের গোপনে মাপজোখ করার একটা অভ্যাসও শুধরে যায়। ব্যবসা ভালো গেছে, অসুখ সেরেছে, ছেলেমেয়েরা ভালো আছে, তার মানে তিনি নিশ্চয়ই আমার উপর খুশি। অথচ যাদের জুলুমের চেয়ে বড় জুলুম নেই, রিজিক আর বছর এখানে তারাও পাচ্ছে। আমার দস্তরখানে যা এসে পৌঁছায়, যিনি পাঠালেন তাঁর সম্পর্কে আমার কথা ঠিক কি না, তার সাক্ষ্য সেটা দিতে পারে না। ৭:৩৪ বলেছিল, মেয়াদ বাঁধা। সেই মেয়াদ কী দিয়ে ভরা থাকে, এ আয়াত তা যোগ করে: একটা ভাগ, যা তাঁর আয়াত অস্বীকারকারীদের কাছেও পৌঁছে দেওয়া হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Messengers No One Turns Away",
+          "bn": "যে দূতদের ফেরানো যায় না"
+        },
+        "p": [
+          {
+            "en": "Hatta idha ja'athum rusuluna yatawaffawnahum: until, when Our messengers come to them to take them. At-Tabari says these are the angel of death and his troops; al-Baghawi and al-Muyassar say the angel of death and his helpers; al-Qurtubi, the messengers of the angel of death. As-Sa'di describes them by their task, the angels charged with taking souls and completing their terms. The reflection on 32:11 explains the verb and the angel; 6:61 also speaks of such messengers.",
+            "bn": "হাত্তা ইযা জাআতহুম রুসুলুনা ইয়াতাওয়াফফাওনাহুম: যতক্ষণ না আমার দূতেরা তাদের প্রাণ নিতে তাদের কাছে আসে। তাবারী বলেন, এরা মৃত্যুর ফেরেশতা ও তাঁর বাহিনী। বাগাভী ও মুয়াসসার বলেন, মৃত্যুর ফেরেশতা ও তাঁর সহকারীরা। কুরতুবীর কথায়, মৃত্যুর ফেরেশতার দূতেরা। সা'দী তাঁদের চেনান কাজ দিয়ে: প্রাণ নেওয়া আর মেয়াদ পুরো করার দায়িত্ব যে ফেরেশতাদের। ক্রিয়াটি আর এই ফেরেশতার ব্যাখ্যা ৩২:১১-এর আলোচনায় আছে। এমন দূতদের কথা ৬:৬১ আয়াতেও আসে।"
+          },
+          {
+            "en": "The passage uses the noun rusul for two arrivals. In 7:35 the messengers come from among the children of Adam, relating verses, and a listener may believe them or turn away. In 7:37 the messengers are Allah's angels, and nobody is asked whether they will be received. Setting the two side by side is this article's observation, not a point taken from the commentaries. Whoever denied the first is met by the second, and between those two comings lies a whole life, with time in it to give a different answer.",
+            "bn": "এই অংশে রুসুল, অর্থাৎ দূতেরা, কথাটা এসেছে দুটি আগমনের জন্য। ৭:৩৫ আয়াতে তাঁরা আসেন আদম সন্তানদেরই মধ্য থেকে, আয়াত শোনান, আর শ্রোতা মানতেও পারে, মুখ ফিরিয়েও নিতে পারে। ৭:৩৭ আয়াতে তাঁরা আল্লাহর ফেরেশতা। তাঁদের গ্রহণ করা হবে কি না, সে প্রশ্ন কাউকে করা হয় না। দুটোকে এভাবে পাশাপাশি রাখা এ লেখার নিজের পর্যবেক্ষণ, তাফসীর থেকে নেওয়া নয়। প্রথম দূতদের যে মিথ্যা বলেছে, দ্বিতীয় দূতেরা তার সামনে এসে দাঁড়ান। এ দুই আগমনের মাঝখানে পড়ে থাকে গোটা একটা জীবন, অন্যরকম জবাব দেওয়ার সময়সহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked at the Hour of Need",
+          "bn": "দরকারের মুহূর্তে করা প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Qalu ayna ma kuntum tad'una min duni Allah: where, the angels say, are those you used to call on besides Allah? Al-Qurtubi and al-Baghawi gloss the calling as worship and the question as a rebuke. At-Tabari gives the rebuke at length: they do not push away what has come to you from Allah, who created you and them, so why do they not rescue you? As-Sa'di hears the timing: the hour of need has come, if they hold any benefit. 6:22 and 16:27 ask something close to this on the Day of Resurrection.",
+            "bn": "কালূ আইনা মা কুনতুম তাদঊনা মিন দূনিল্লাহ: ফেরেশতারা বলেন, আল্লাহকে ছেড়ে যাদের ডাকতে, তারা কোথায়? কুরতুবী ও বাগাভীর কাছে এই ডাকা মানে ইবাদত করা, আর প্রশ্নটা ধমক। তাবারী ধমকটা পুরো শোনান: যে আল্লাহ তোমাদের আর তাদের দুইকেই সৃষ্টি করেছেন, তাঁর কাছ থেকে যা এসে পড়েছে তা তো তারা ঠেকাচ্ছে না। তাহলে তোমাদের উদ্ধার করছে না কেন? সা'দী শোনেন সময়টাকে: দরকারের মুহূর্ত এসে গেছে, তাদের কাছে কোনো উপকার থাকলে এখনই তো দেখানোর কথা। কিয়ামতের দিনে এর কাছাকাছি প্রশ্ন আছে ৬:২২ ও ১৬:২৭ আয়াতে।"
+          },
+          {
+            "en": "Qalu dallu 'anna: they answer, they have strayed from us. At-Tabari explains that they took a road other than ours and left us when we needed them. Al-Qurtubi and as-Sa'di say that they came to nothing. Ibn Kathir says that they have gone, and we hope for no benefit or good from them. So the answer is heard as desertion, as emptiness and as hope given up. Ibn Kathir places the exchange at death; al-Qurtubi records, under it was said, that it happens in the Hereafter. 40:74 has the same words.",
+            "bn": "কালূ দাল্লূ আন্না: তারা জবাব দেয়, ওরা আমাদের কাছ থেকে হারিয়ে গেছে। তাবারীর ব্যাখ্যায়, ওরা আমাদের পথ ছেড়ে অন্য পথ ধরেছে, দরকারের সময় আমাদের ফেলে গেছে। কুরতুবী ও সা'দী বলেন, ওরা মিলিয়ে গেছে, বাতিল হয়ে গেছে। ইবন কাসীর বলেন, ওরা চলে গেছে, ওদের কাছে কোনো উপকার বা কল্যাণের আশা আমাদের নেই। জবাবটা তাই শোনা যায় তিনভাবে: ফেলে যাওয়া, শূন্য হয়ে যাওয়া, আশা ছেড়ে দেওয়া। ইবন কাসীরের মতে এ কথাবার্তা হয় মৃত্যুর সময়। কুরতুবী 'বলা হয়েছে' বলে আরেকটি মত আনেন, এটা ঘটবে আখিরাতে। একই কথা আছে ৪০:৭৪ আয়াতেও।"
+          },
+          {
+            "en": "Wa-shahidu 'ala anfusihim annahum kanu kafirin: and they bear witness against themselves that they were disbelievers. Al-Baghawi places the confession at the sight of death; Ibn Kathir calls it admitting and acknowledging. The verse opened with speech, a lie invented about Allah, and it closes with speech, a true word about the speakers. What as-Sa'di joins to that word is not relief but a lasting, humiliating punishment. The statement is accurate at last, and it comes when nothing can be built on it.",
+            "bn": "ওয়া শাহিদূ আলা আনফুসিহিম আন্নাহুম কানূ কাফিরীন: আর তারা নিজেদের বিরুদ্ধে সাক্ষ্য দেয় যে তারা কাফির ছিল। বাগাভীর মতে এই স্বীকারোক্তি আসে মৃত্যুকে চোখের সামনে দেখে। ইবন কাসীর একে বলেন মেনে নেওয়া, স্বীকার করা। আয়াত শুরু হয়েছিল মুখের কথা দিয়ে, আল্লাহর নামে বানানো মিথ্যা। শেষও হলো মুখের কথায়, এবার নিজেদের সম্পর্কে সত্যি কথা। সা'দী এ কথার সঙ্গে স্বস্তি জোড়েন না, জোড়েন স্থায়ী, লাঞ্ছনার শাস্তি। কথাটা অবশেষে ঠিক হলো, কিন্তু এমন সময়ে, যখন তার উপর আর কিছুই গড়া যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Name Belongs Here",
+          "bn": "এখানে কারও নাম বসে না"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: people who invent lies about Allah or deny His verses, and what is said to them at death. It licenses nothing against any living person or community. Nobody can say of a named person, a neighbour, a relative or a stranger in the news, that they died like this or will. The verse sets these words between the angels and the dying, and reports them of no named person. None of the commentaries read here attaches a hadith to the verse, so none is offered.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতে যা আছে, আয়াত শুধু সেটুকুই বর্ণনা করে: যারা আল্লাহর নামে মিথ্যা বানায় বা তাঁর আয়াতকে মিথ্যা বলে, আর মৃত্যুর সময় তাদের যা বলা হয়। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। প্রতিবেশী হোক, আত্মীয় হোক বা খবরের কোনো অচেনা মুখ, নাম ধরে কারও সম্পর্কে কেউ বলতে পারে না যে সে এভাবে মরেছে বা মরবে। আয়াত কথাগুলো রেখেছে ফেরেশতা আর মৃত্যুপথযাত্রীর মাঝখানে, কোনো মানুষের নাম নেয়নি। এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে হাদীস যুক্ত করেনি, তাই এখানেও আনা হলো না।"
+          },
+          {
+            "en": "What remains is for the reader. As-Sa'di's last kind of lie, words He did not say, needs no idol. It can be a ruling passed on unchecked, or a confident claim that He will never forgive someone. The first guard is on the tongue: to say of Allah what He has said, and otherwise to say that one does not know. The second is on the call, and on whose name rises first in fear. The confession in this verse comes too late to help. The same honesty, brought to Allah tonight, is called repentance.",
+            "bn": "বাকিটা পাঠকের নিজের জন্য। সা'দীর গোনা শেষ মিথ্যাটা, তিনি যা বলেননি তা তাঁর নামে বলা, এর জন্য কোনো মূর্তি লাগে না। যাচাই না করে পৌঁছে দেওয়া একটা ফতোয়াও তা হতে পারে। হতে পারে জোর গলায় বলা কথা, আল্লাহ অমুককে কখনো মাফ করবেন না। প্রথম পাহারা তাই জিহ্বায়: আল্লাহ যা বলেছেন সেটুকুই তাঁর সম্পর্কে বলা, না জানলে জানি না বলা। দ্বিতীয় পাহারা ডাকে: ভয়ের মুহূর্তে কার নাম আগে আসে। এ আয়াতের স্বীকারোক্তি এসেছে এমন দেরিতে, যখন আর কাজে লাগে না। সেই একই সততা আজ রাতে আল্লাহর কাছে নিয়ে গেলে তার নাম তওবা।"
+          }
+        ]
+      }
+    ]
+  },
   "7:38": {
     "sections": [
       {

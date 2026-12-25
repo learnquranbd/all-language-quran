@@ -61093,6 +61093,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not add your voice to a claim about Allah just because others agree on it; ask where He said it, and if no one can show you, withhold your testimony.",
     "lessonBn": "অন্যরা একমত বলেই আল্লাহর নামে কোনো দাবিতে গলা মেলাবেন না। জিজ্ঞেস করুন তিনি কোথায় বলেছেন, আর কেউ দেখাতে না পারলে নিজের সাক্ষ্যটুকু দেবেন না।"
+  },
+  "7:37": {
+    "reflectionEn": "A life can look well supplied. The food comes, the years pass, the work gets done, and nothing seems to say that anything is wrong. This verse speaks of people who invent lies about Allah or deny His verses, and it says that what was written for them will reach even them. Then comes the word until. The angels arrive to take the soul, and they ask: where are those you used to call on besides Allah? The answer is short. They have strayed from us. The witness they then bear is against themselves. So the things that reach me cannot tell me whether He is pleased with me. When I am afraid, whom do I call on first, and could that name answer me then?",
+    "reflectionBn": "একটা জীবন বাইরে থেকে বেশ ভরপুর দেখাতে পারে। খাবার আসে, বছর গড়ায়, কাজ হয়ে যায়, কোথাও কোনো গোলমাল আছে বলে মনেই হয় না। এ আয়াত বলছে তাদের কথা, যারা আল্লাহর নামে মিথ্যা বানায় বা তাঁর আয়াতকে মিথ্যা বলে। তাদের জন্য যা লেখা আছে, তা তাদের কাছেও পৌঁছাবে। তারপর আসে ছোট্ট একটা কথা: যতক্ষণ না। ফেরেশতারা প্রাণ নিতে এসে জিজ্ঞেস করেন, আল্লাহকে ছেড়ে যাদের ডাকতে, তারা কোথায়? জবাবটা ছোট: তারা আমাদের কাছ থেকে হারিয়ে গেছে। তখন তারা যে সাক্ষ্য দেয়, তা তাদের নিজেদেরই বিরুদ্ধে। তাই আমার হাতে যা এসে পৌঁছায়, তা দেখে বোঝার উপায় নেই তিনি আমার উপর খুশি কি না। ভয় পেলে আমি সবার আগে কাকে ডাকি? সেদিন সেই নাম কি আমাকে সাড়া দিতে পারবে?",
+    "pointsEn": [
+      "What have I been taking as proof that Allah is pleased with me, when it may only be the share that was written for me?",
+      "Have I ever said Allah wants this, or Allah will never forgive that, without knowing that He said it?",
+      "When bad news comes, whose name rises in me before His?",
+      "Which true sentence about myself am I putting off, though I could say it to Allah tonight?",
+      "Do I ever guess at how someone else's life ended with Allah, when that was never shown to me?"
+    ],
+    "pointsBn": [
+      "কোন জিনিসটাকে আমি আল্লাহর সন্তুষ্টির প্রমাণ ধরে বসে আছি, অথচ তা হয়তো শুধু আমার জন্য লেখা অংশটুকু?",
+      "আল্লাহ এটাই চান, কিংবা আল্লাহ ওটা কখনো মাফ করবেন না, এমন কথা কি না জেনেই কখনো বলে ফেলেছি?",
+      "খারাপ খবর এলে তাঁর নামের আগে আমার মনে কার নাম ভেসে ওঠে?",
+      "নিজের সম্পর্কে কোন সত্যি কথাটা আমি ফেলে রাখছি, যা আজ রাতেই আল্লাহকে বলতে পারতাম?",
+      "আল্লাহর কাছে অন্য কারও শেষটা কেমন হলো, তা নিয়ে কি আমি আন্দাজ করি, অথচ সে খবর আমাকে কখনো দেখানো হয়নি?"
+    ],
+    "lessonEn": "What reaches you in this life is no proof that Allah is pleased with you; say only what is true about Him, and call on Him alone while calling still helps.",
+    "lessonBn": "এ জীবনে হাতে যা আসে, তা আল্লাহর সন্তুষ্টির প্রমাণ নয়। তাঁর সম্পর্কে শুধু সত্যটুকুই বলুন, আর ডাক কাজে লাগার সময় থাকতে একমাত্র তাঁকেই ডাকুন।"
   }
 };
 
