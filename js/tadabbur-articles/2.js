@@ -18539,6 +18539,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:221": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Orphans to Marriage",
+          "bn": "এতিমের কথা থেকে বিয়ের কথায়"
+        },
+        "p": [
+          {
+            "en": "Wa la tankihu al-mushrikati hatta yu'minna: do not marry women who associate partners with Allah until they believe. The verse before it, 2:220, let guardians mix their affairs with those of the orphans in their care. Al-Qurtubi links the verses: having permitted mixing with orphans, and the mixing that marriage brings, Allah made clear that marriage with those who associate partners with Him is not valid. From here the surah moves through its family rulings as far as 2:242, and it starts where a family starts: whom to marry.",
+            "bn": "ওয়া লা তানকিহুল মুশরিকাতি হাত্তা ইউমিন্না: মুশরিক নারীরা ঈমান না আনা পর্যন্ত তাদের বিয়ে কোরো না। আগের আয়াত ২:২২০ অভিভাবকদের অনুমতি দিয়েছিল, নিজেদের দেখভালে থাকা এতিমদের সঙ্গে তারা মিলেমিশে চলতে পারে। কুরতুবী আয়াতগুলোকে এভাবে জোড়া দেন: এতিমদের সঙ্গে মেলামেশা আর বিয়ের মাধ্যমে যে মেলামেশা হয়, তার অনুমতি দেওয়ার পর আল্লাহ স্পষ্ট করে দিলেন, মুশরিকদের সঙ্গে বিয়ে শুদ্ধ নয়। এখান থেকে সূরাটি পরিবারের বিধানগুলোর ভেতর দিয়ে এগোয় ২:২৪২ পর্যন্ত। শুরুটাও হয় ঠিক সেখানে, যেখানে পরিবারের শুরু: বিয়ে করব কাকে?"
+          },
+          {
+            "en": "The verse is built in pairs. There are two prohibitions: do not marry, and do not give in marriage. There are two comparisons, a believing slave woman set above a woman who associates partners with Allah, and a believing slave set above a man who does. The attraction is granted both times, even though she pleases you, even though he pleases you. Then come two calls, to the Fire and to the Garden. Both prohibitions carry the same limit, until they believe. Of the women as-Sa'di says: as long as they remain upon their shirk. The bar rests on belief and lifts with it.",
+            "bn": "আয়াতটি জোড়ায় জোড়ায় গড়া। নিষেধ দুটি: বিয়ে কোরো না, আর বিয়ে দিয়ো না। তুলনাও দুটি: মুশরিক নারীর উপরে ঈমানদার দাসী, মুশরিক পুরুষের উপরে ঈমানদার দাস। দুবারই ভালো লাগার কথাটা মেনে নেওয়া হয়েছে, যদিও সে নারী তোমাদের মুগ্ধ করে, যদিও সে পুরুষ তোমাদের মুগ্ধ করে। এরপর আসে দুই দিকের ডাক, আগুনের দিকে আর জান্নাতের দিকে। দুই নিষেধের সীমাও একই: যতক্ষণ না তারা ঈমান আনে। নারীদের কথায় সা'দী বলেন, যতদিন তারা শিরকের উপর থাকে। বাধাটা দাঁড়িয়ে আছে বিশ্বাসের উপর, আর ঈমান এলেই তা উঠে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Women Were Meant",
+          "bn": "কোন নারীদের কথা বলা হয়েছে"
+        },
+        "p": [
+          {
+            "en": "Who are the mushrikat of this verse? At-Tabari sets out the split. Some said the words covered every such woman, Jewish and Christian women included, and that 5:5 then took the women of the People of the Book out of the ban; he reports this from Ibn 'Abbas, 'Ikrimah, al-Hasan, Mujahid and ar-Rabi'. Others said the People of the Book were never meant. Qatadah read it of the Arab women who had no scripture to recite, and Sa'id ibn Jubayr of the people of idols. On their view nothing was later lifted or excepted.",
+            "bn": "এ আয়াতের মুশরিকাত কারা? মতভেদটা তাবারী সাজিয়ে দেন। কারও মতে শব্দটি এমন সব নারীকেই ধরেছিল, ইহুদি ও খ্রিষ্টান নারীরাও তার মধ্যে ছিলেন, পরে ৫:৫ আয়াত আহলে কিতাবের নারীদের নিষেধ থেকে বের করে আনে। তাবারী এ মত বর্ণনা করেন ইবন আব্বাস (রাঃ), ইকরিমা, হাসান, মুজাহিদ ও রাবী' থেকে। অন্যদের মতে আহলে কিতাবের কথা এখানে গোড়া থেকেই ছিল না। কাতাদা বলেন, এরা সেই আরব নারী, যাদের পড়ার মতো কোনো কিতাব ছিল না। সাঈদ ইবন জুবাইর বলেন, এরা মূর্তিপূজারি। তাঁদের মতে পরে কিছুই রহিত হয়নি, কাউকে আলাদা করে বাদও দেওয়া হয়নি।"
+          },
+          {
+            "en": "A third report, from Shahr ibn Hawshab from Ibn 'Abbas, made no exception at all. At-Tabari prefers Qatadah's reading: general in its wording, particular in its meaning, with nothing abrogated, since whoever claims that a verse cancels another must bring proof. Ibn Kathir remarks that the reading limited to idol worshippers comes close in meaning to the first. Ibn 'Umar's caution over Christian and Jewish women is told under 5:5; an-Nahhas, in al-Qurtubi, places the view that forbids them outside the position of the wider body of scholars. The readings stand here side by side, and this article picks none.",
+            "bn": "তৃতীয় আরেকটি বর্ণনা এসেছে শাহর ইবন হাওশাবের সূত্রে ইবন আব্বাস (রাঃ) থেকে, তাতে কাউকেই বাদ দেওয়া হয়নি। তাবারী বেছে নেন কাতাদার ব্যাখ্যা: শব্দ ব্যাপক, উদ্দেশ্য নির্দিষ্ট, আর কিছুই রহিত হয়নি। কারণ এক আয়াত আরেক আয়াতকে রহিত করেছে, এ দাবি যে করে, প্রমাণ তাকেই আনতে হয়। ইবন কাসীর মন্তব্য করেন, শুধু মূর্তিপূজারিদের ধরার মতটি অর্থের দিক থেকে প্রথম মতের কাছাকাছি। খ্রিষ্টান ও ইহুদি নারীদের ব্যাপারে ইবন উমর (রাঃ)-এর সতর্কতার কথা আছে ৫:৫ আয়াতের আলোচনায়। তাঁদের নিষিদ্ধ বলার মতটিকে কুরতুবীর উদ্ধৃতিতে নাহহাস রাখেন আলেমদের বৃহত্তর জামাতের অবস্থানের বাইরে। মতগুলো এখানে পাশাপাশি রইল, এ লেখা কোনোটি বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Letter From 'Umar",
+          "bn": "উমর (রাঃ)-এর এক চিঠি"
+        },
+        "p": [
+          {
+            "en": "The report through Shahr also carries a scene. Talhah ibn 'Ubaydullah (RA) had married a Jewish woman and Hudhayfah ibn al-Yaman (RA) a Christian, and 'Umar (RA), in great anger, said he would take the women from them. At-Tabari sets this aside because it goes against what the community agrees Allah's Book made lawful, and Ibn Kathir calls it very strange. Both turn to another account. Hudhayfah had married a Jewish woman, and 'Umar wrote to him: let her go. He wrote back: do you claim she is unlawful, so that I should let her go?",
+            "bn": "শাহরের সূত্রের বর্ণনাটিতে একটি দৃশ্যও আছে। তালহা ইবন উবাইদুল্লাহ (রাঃ) বিয়ে করেছিলেন এক ইহুদি নারীকে, আর হুযাইফা ইবনুল ইয়ামান (রাঃ) এক খ্রিষ্টান নারীকে। উমর (রাঃ) ভীষণ রেগে গিয়ে বললেন, তিনি এই নারীদের তাঁদের কাছ থেকে সরিয়ে নেবেন। তাবারী এটি সরিয়ে রাখেন, কারণ আল্লাহর কিতাব যা হালাল করেছে বলে উম্মত একমত, এটি তার বিপরীত। ইবন কাসীর একে বলেন খুবই অদ্ভুত। দুজনেই অন্য একটি বর্ণনার দিকে যান। হুযাইফা এক ইহুদি নারীকে বিয়ে করেছিলেন। উমর তাঁকে লিখলেন, তাকে ছেড়ে দাও। জবাবে তিনি লিখলেন, আপনি কি দাবি করছেন সে হারাম, তাই আমি তাকে ছেড়ে দেব?"
+          },
+          {
+            "en": "'Umar answered that he did not claim she was unlawful; he feared they might take up with the unchaste among them. At-Tabari explains the worry more broadly: people might follow the example of such men and lose interest in Muslim women, or he had some other reason of that kind. Al-Baghawi relays the same letters, and mentions that 'Uthman (RA) married Na'ilah, a Christian who accepted Islam while married to him. In the account these commentators prefer, a caliph gives strong advice and still refuses to call forbidden what he does not hold forbidden. That restraint is worth keeping when speaking of this verse.",
+            "bn": "উমর (রাঃ) উত্তর দিলেন, সে হারাম, এমন দাবি তিনি করছেন না। তাঁর ভয়, তাঁরা হয়তো তাদের মধ্যকার অসচ্চরিত্র নারীদের দিকে চলে যাবেন। তাবারী দুশ্চিন্তাটা আরও খুলে বলেন: এমন মানুষদের দেখাদেখি লোকে হয়তো মুসলিম নারীদের প্রতি আগ্রহ হারাবে, কিংবা এ ধরনের অন্য কোনো কারণ ছিল। বাগাভীও এই চিঠির কথা আনেন। তিনি আরও জানান, উসমান (রাঃ) বিয়ে করেছিলেন নাইলাকে, যিনি খ্রিষ্টান ছিলেন এবং তাঁর সংসারে থাকতেই ইসলাম গ্রহণ করেন। যে বর্ণনা এই মুফাসসিরদের পছন্দ, তাতে একজন খলিফা কড়া পরামর্শ দেন, তবু নিজে যা হারাম মনে করেন না, তাকে হারাম বলেন না। এ আয়াত নিয়ে কথা বলার সময় এই সংযমটুকু ধরে রাখার মতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heavier Than Rank and Beauty",
+          "bn": "বংশ ও রূপের চেয়ে ভারী"
+        },
+        "p": [
+          {
+            "en": "Wa la-amatun mu'minatun khayrun min mushrikatin wa law a'jabatkum: a believing slave woman is better than a woman who associates partners with Allah, even though she pleases you. At-Tabari explains: better in Allah's sight than a free woman of that kind, however noble her descent, so do not go seeking marriages among such women for their rank. Ibn Jurayj puts the pull in a single word: their nobility. At-Tabari spells out what pleases as beauty, lineage and wealth; al-Baghawi says beauty and wealth. The verse does not deny that pull. It names it, and weighs faith as heavier.",
+            "bn": "ওয়ালাআমাতুম মুমিনাতুন খাইরুম মিম মুশরিকাতিওঁ ওয়ালাও আ'জাবাতকুম: ঈমানদার দাসী মুশরিক নারীর চেয়ে উত্তম, যদিও সে তোমাদের মুগ্ধ করে। তাবারী ব্যাখ্যা করেন: আল্লাহর কাছে সে এমন স্বাধীন নারীর চেয়ে উত্তম, তার বংশ যত উঁচুই হোক। তাই মর্যাদার লোভে এমন নারীদের মধ্যে বিয়ে খুঁজতে যেয়ো না। ইবন জুরাইজ টানটাকে একটা শব্দেই ধরেন: তাদের আভিজাত্য। কী মুগ্ধ করে, তাবারী তা খুলে বলেন: রূপ, বংশ আর সম্পদ। বাগাভী বলেন রূপ ও সম্পদ। আয়াতটি এই টানকে অস্বীকার করে না। তার নাম ধরে বলে, তারপর দেখায় ঈমানের ওজন বেশি।"
+          },
+          {
+            "en": "Does better mean that both choices are open and one is merely preferable? In a side debate over slave women of the People of the Book, al-Qurtubi relays an argument of that kind, that a comparison is made only between things that are both allowed. He gives the answer too: the language and the Qur'an also compare opposites. In 25:24 the companions of the Garden are better in their dwelling that Day, and 'Umar wrote to Abu Musa that returning to the truth is better than persisting in falsehood. A comparison, on this answer, can stand beside a prohibition without softening it.",
+            "bn": "উত্তম বলার মানে কি এই যে দুটি পথই খোলা, একটি শুধু একটু বেশি ভালো? আহলে কিতাবের দাসীদের নিয়ে এক পার্শ্ব-আলোচনায় কুরতুবী এ ধরনের একটি যুক্তি তুলে ধরেন: তুলনা নাকি কেবল এমন দুই জিনিসের মধ্যেই হয়, যার দুটিই জায়েজ। জবাবটাও তিনি দেন। ভাষায় যেমন, কুরআনেও তেমনি বিপরীত জিনিসের তুলনা আসে। ২৫:২৪ আয়াতে সেদিন জান্নাতবাসীদের ঠিকানা উত্তম বলা হয়েছে। উমর (রাঃ)-ও আবু মূসাকে লিখেছিলেন, বাতিলের উপর গোঁ ধরে থাকার চেয়ে হকের দিকে ফিরে আসা উত্তম। এই জবাব অনুযায়ী তুলনা নিষেধের পাশেই থাকতে পারে, তাতে নিষেধ একটুও নরম হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Behind the Comparison",
+          "bn": "তুলনার পেছনের বর্ণনাগুলো"
+        },
+        "p": [
+          {
+            "en": "As-Suddi, in at-Tabari, al-Baghawi, al-Qurtubi and Ibn Kathir, connects the comparison to 'Abdullah ibn Rawahah (RA). In anger he had slapped a slave woman of his; shaken by it, he went to the Prophet ﷺ and described her fasting, prayer and testimony of faith. He then freed her and married her. Some Muslims criticised him for marrying a slave, at a time when people wanted marriage ties with the idolaters for the sake of their lineage. At-Tabari's chain stops at as-Suddi, and these books grade nothing here, so the Prophet's ﷺ words in it are mentioned, not quoted.",
+            "bn": "সুদ্দী এই তুলনাকে যুক্ত করেন আবদুল্লাহ ইবন রাওয়াহা (রাঃ)-এর সঙ্গে। তাবারী, বাগাভী, কুরতুবী ও ইবন কাসীর সবাই তাঁর কথাটি এনেছেন। রাগের মাথায় তিনি নিজের এক দাসীকে চড় মেরেছিলেন। কী করে ফেলেছেন ভেবে অস্থির হয়ে নবী ﷺ-এর কাছে গেলেন, আর জানালেন সেই নারীর রোজা, নামাজ আর ঈমানের সাক্ষ্যের কথা। এরপর তিনি তাঁকে মুক্ত করে বিয়ে করলেন। দাসী বিয়ে করেছেন বলে কিছু মুসলিম তাঁর সমালোচনা করল। তখন লোকে বংশের টানে মুশরিকদের সঙ্গে বৈবাহিক সম্পর্ক গড়তে চাইত। তাবারীর সনদ সুদ্দীতে এসেই থেমে যায়, আর এ বইগুলো এর কোনো মান জানায় না। তাই এতে নবী ﷺ-এর যে কথা আছে, তার শুধু উল্লেখ রইল, উদ্ধৃতি নয়।"
+          },
+          {
+            "en": "Al-Baghawi and al-Qurtubi also name Khansa', a slave woman of Hudhayfah (RA), whom he freed and married; the report remarks on her colour and looks as people then judged them, and the verse judges by something else. For the opening words both tell of Abu Marthad al-Ghanawi, or in al-Qurtubi's second version his son Marthad, and 'Anaq, a woman of Makkah he had known before Islam. Abu Dawud (2051) records that story about Marthad, but there the verse revealed is 24:3 instead. The meaning of this verse does not hang on these reports.",
+            "bn": "বাগাভী ও কুরতুবী খানসা নামের আরেক নারীর কথাও আনেন। তিনি ছিলেন হুযাইফা (রাঃ)-এর দাসী, হুযাইফা তাঁকে মুক্ত করে বিয়ে করেন। তাঁর গায়ের রং আর চেহারা নিয়ে সে যুগের মানুষের মাপকাঠির কথা বর্ণনাটিতে আছে, কিন্তু আয়াতের মাপকাঠি আলাদা। আয়াতের শুরুর অংশ নিয়ে দুজনেই বলেন আবু মারসাদ গানাবীর ঘটনা, কুরতুবীর দ্বিতীয় বর্ণনায় তাঁর ছেলে মারসাদের। সঙ্গে আছে মক্কার এক নারী আনাক, যাকে তিনি ইসলামের আগে চিনতেন। আবু দাউদ (২০৫১) মারসাদের এই ঘটনা এনেছেন, তবে সেখানে নাযিল হওয়া আয়াতটি ২৪:৩, এটি নয়। এ আয়াতের অর্থ এসব বর্ণনার উপর ঝুলে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "All of Them Allah's Servants",
+          "bn": "সবাই আল্লাহরই বান্দা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records another way to hear amah, slave woman, and 'abd, slave. They need not mean owned people, since every man and woman belongs to Allah; the words then mean a believing woman and a believing man. He traces this to Abu al-'Abbas al-Jurjani, a judge in Basra, and calls it the best way to carry the verse, one that lifts the dispute. The others keep the plainer sense. Al-Muyassar speaks of an owned woman with no wealth or standing, and of a believing slave in his poverty. Ibn Kathir sets a believing man, even an Abyssinian slave, above a chief who associates partners with Allah.",
+            "bn": "আমাহ মানে দাসী, আবদ মানে দাস। শব্দ দুটি শোনার আরেকটি পথ কুরতুবী দেখান। এতে মালিকানাধীন মানুষ বোঝাতেই হবে এমন নয়, কারণ প্রতিটি নারী-পুরুষই আল্লাহর বান্দা। তখন কথাটার মানে দাঁড়ায় ঈমানদার নারী ও ঈমানদার পুরুষ। এ মত তিনি পান বসরার বিচারক আবুল আব্বাস জুরজানীর কাছ থেকে, আর বলেন, আয়াতটি বোঝার এটাই সবচেয়ে সুন্দর পথ, এতে বিরোধ মিটে যায়। অন্যরা সরল অর্থেই থাকেন। মুয়াসসার বলে এমন এক দাসীর কথা, যার সম্পদ নেই, বংশমর্যাদাও নেই, আর এমন এক ঈমানদার দাসের কথা, যে দরিদ্র। ইবন কাসীর একজন ঈমানদার মানুষকে, সে হাবশি দাস হলেও, রাখেন মুশরিক সরদারের উপরে।"
+          },
+          {
+            "en": "For his reading al-Qurtubi cites a saying of the Prophet ﷺ close to one in Muslim (2249), from Abu Hurayrah (RA): 'None of you should say: My bondman and my slave-girl, for all of you are the bondmen of Allah, and all your women are the slave-girls of Allah; but say: My servant, my girl, and my young man and my young girl.' It is a general narration on manners of speech, not tied to the revelation of this verse; another narration under the same number is quoted under 12:42. It leaves ownership to Allah.",
+            "bn": "নিজের ব্যাখ্যার পক্ষে কুরতুবী নবী ﷺ-এর একটি কথা আনেন। এর কাছাকাছি কথা মুসলিমে (২২৪৯) আছে আবু হুরায়রা (রাঃ) থেকে: 'তোমাদের কেউ যেন না বলে, আমার আবদ, আমার আমাহ। কারণ তোমরা সবাই আল্লাহর আবদ, আর তোমাদের সব নারী আল্লাহর আমাহ। বরং সে যেন বলে, আমার সেবক, আমার মেয়ে, আমার তরুণ, আমার তরুণী।' এটি কথাবার্তার আদব নিয়ে সাধারণ হাদীস, এ আয়াত নাযিলের সঙ্গে যুক্ত নয়। একই নম্বরের অন্য একটি বর্ণনা ১২:৪২ আয়াতের আলোচনায় উদ্ধৃত আছে। মালিকানা এখানে রইল আল্লাহর হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Vowel, Another Duty",
+          "bn": "এক হরকতে আরেক দায়িত্ব"
+        },
+        "p": [
+          {
+            "en": "Wa la tunkihu al-mushrikina hatta yu'minu: do not give believing women in marriage to men who associate partners with Allah until they believe. The earlier verb was tankihu, marry; this is tunkihu, give in marriage, and al-Qurtubi notes that the reciters read it with a damma. At-Tabari says the ban covers such men of every kind, and relays from Qatadah and az-Zuhri that Jewish and Christian men are included. Al-Baghawi and al-Qurtubi report consensus that a believing woman may not be married to a mushrik man, and as-Sa'di says the clause is general, with no exception. Ibn Kathir sets 60:10 beside it.",
+            "bn": "ওয়া লা তুনকিহুল মুশরিকীনা হাত্তা ইউমিনূ: মুশরিক পুরুষেরা ঈমান না আনা পর্যন্ত ঈমানদার নারীদের তাদের সঙ্গে বিয়ে দিয়ো না। আগের ক্রিয়াটি ছিল তানকিহু, বিয়ে করা। এবারেরটি তুনকিহু, বিয়ে দেওয়া। কুরতুবী জানান, কারীরা শব্দটি পেশ দিয়েই পড়েন। তাবারীর মতে এ নিষেধে সব ধরনের মুশরিক পুরুষ পড়ে। কাতাদা ও যুহরী থেকে তিনি বর্ণনা করেন, ইহুদি ও খ্রিষ্টান পুরুষও এর মধ্যে। বাগাভী ও কুরতুবী জানান, মুশরিক পুরুষের সঙ্গে ঈমানদার নারীর বিয়ে জায়েজ নয়, এ নিয়ে ইজমা আছে। সা'দী বলেন, এ অংশের কথা ব্যাপক, এতে কোনো ব্যতিক্রম নেই। ইবন কাসীর এর পাশে রাখেন ৬০:১০ আয়াত।"
+          },
+          {
+            "en": "The verb speaks to those who give a woman in marriage. Abu Ja'far Muhammad ibn 'Ali, in at-Tabari, took from it that marriage through a guardian is in Allah's Book, and al-Qurtubi and as-Sa'di find the same evidence in it. Al-Qurtubi then records that the scholars differed over marriage without a guardian. Many held it is no marriage; az-Zuhri, ash-Sha'bi and Abu Hanifah held that a woman who marries herself to a suitable match before two witnesses has a valid marriage. This article notes that they differ and gives no ruling.",
+            "bn": "ক্রিয়াটি কথা বলছে তাদের সঙ্গে, যারা কোনো নারীর বিয়ে দেয়। তাবারীর বর্ণনায় আবু জাফর মুহাম্মাদ ইবন আলী এখান থেকে বোঝেন, অভিভাবকের মাধ্যমে বিয়ের কথা আল্লাহর কিতাবেই আছে। কুরতুবী ও সা'দীও আয়াতটিতে একই দলিল পান। এরপর কুরতুবী জানান, অভিভাবক ছাড়া বিয়ে নিয়ে আলেমদের মতভেদ আছে। অনেকের মতে তা বিয়েই নয়। যুহরী, শা'বী ও আবু হানীফার মতে, কোনো নারী দুজন সাক্ষীর সামনে নিজেকে উপযুক্ত পাত্রের সঙ্গে বিয়ে দিলে সে বিয়ে বৈধ। এ লেখা শুধু মতভেদটুকু জানাচ্ছে, কোনো রায় দিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Called Two Ways at Once",
+          "bn": "একই সঙ্গে দুই দিকের ডাক"
+        },
+        "p": [
+          {
+            "en": "Ula'ika yad'una ila an-nar: those call to the Fire. At-Tabari explains it as calling to the deeds that bring a person into the Fire, and al-Baghawi and al-Qurtubi gloss it the same way. The call may never be spoken. As-Sa'di finds it in words, deeds and states. Ibn Kathir says close company stirs love of this world and a preference for it over the Hereafter, and al-Qurtubi thinks also of the children raised in such a home. Ma'arif al-Qur'an adds that marriage asks for mutual love and harmony, so what one spouse holds dear can slowly tilt the other's heart.",
+            "bn": "উলাইকা ইয়াদঊনা ইলান নার: তারা ডাকে আগুনের দিকে। তাবারীর ব্যাখ্যায় এ ডাক এমন কাজের দিকে, যা মানুষকে আগুনে নিয়ে যায়। বাগাভী ও কুরতুবীও একই অর্থ করেন। এ ডাক কখনো মুখে উচ্চারিত না-ও হতে পারে। সা'দী তা দেখেন কথায়, কাজে আর হালচালে। ইবন কাসীর বলেন, ঘনিষ্ঠ মেলামেশা দুনিয়ার ভালোবাসা জাগায় আর আখিরাতের চেয়ে দুনিয়াকে বড় করে তোলে। কুরতুবী সেই ঘরে বড় হওয়া সন্তানদের কথাও ভাবেন। মাআরিফুল কুরআন যোগ করে, বিয়ে চায় পরস্পরের ভালোবাসা ও মিল। তাই একজন যা আঁকড়ে থাকে, তা ধীরে ধীরে অন্যজনের মনকেও সেদিকে হেলিয়ে দিতে পারে।"
+          },
+          {
+            "en": "Wallahu yad'u ila al-jannati wal-maghfirati bi-idhnih: and Allah calls to the Garden and to forgiveness, by His permission. At-Tabari reads this as a call to the deeds that bring you into the Garden, and to what wipes away your sins. As-Sa'di names some of them: righteous deeds, sincere repentance, beneficial knowledge. Bi-idhnih is explained variously: by His command (az-Zajjaj, in al-Qurtubi), by His decree and will (al-Baghawi), by His law (Ibn Kathir), by making the way known to you (at-Tabari). He makes His signs clear, says at-Tabari, so that people tell the two calls apart and choose the better.",
+            "bn": "ওয়াল্লাহু ইয়াদঊ ইলাল জান্নাতি ওয়াল মাগফিরাতি বিইযনিহ: আর আল্লাহ তাঁর অনুমতিতে ডাকেন জান্নাত ও মাগফিরাতের দিকে। তাবারীর কাছে এ ডাক এমন আমলের দিকে, যা জান্নাতে নিয়ে যায়, আর এমন কিছুর দিকে, যা গুনাহ মুছে দেয়। সা'দী তার কয়েকটির নাম নেন: নেক আমল, খাঁটি তওবা, উপকারী ইলম। বিইযনিহ শব্দের ব্যাখ্যা নানা রকম। কুরতুবীর উদ্ধৃতিতে যাজ্জাজ বলেন, তাঁর আদেশে। বাগাভী বলেন, তাঁর ফয়সালা ও ইচ্ছায়। ইবন কাসীর বলেন, তাঁর শরিয়তের মাধ্যমে। তাবারী বলেন, পথটা তোমাদের জানিয়ে দেওয়ার মাধ্যমে। আল্লাহ তাঁর আয়াত স্পষ্ট করে দেন, তাবারী বলেন, যেন মানুষ এই দুই ডাক আলাদা করে চেনে আর ভালোটা বেছে নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rule, Not a Weapon",
+          "bn": "বিধান, কারও বিরুদ্ধে অস্ত্র নয়"
+        },
+        "p": [
+          {
+            "en": "This verse sets a rule about marriage. It licenses no contempt, harm or injustice against any living person or community, whatever they believe, and no pressure on anyone to believe. 60:8 says Allah does not forbid kindness and fairness towards those who have not fought you over religion or driven you from your homes. Nor does this article judge any living person's marriage, engagement or family, including a home where a husband or wife has come to Islam and the other has not. Such cases belong with a qualified scholar, asked directly.",
+            "bn": "আয়াতটি বিয়ের একটি বিধান দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়কে, তাদের বিশ্বাস যা-ই হোক, তুচ্ছ করার, ক্ষতি করার বা তাদের উপর জুলুম করার অনুমতি এতে নেই। ঈমান আনতে কাউকে চাপ দেওয়ার অনুমতিও নেই। ৬০:৮ আয়াত বলছে, যারা দ্বীন নিয়ে তোমাদের সঙ্গে লড়েনি আর তোমাদের ঘরছাড়া করেনি, তাদের সঙ্গে সদাচার ও ইনসাফ করতে আল্লাহ নিষেধ করেন না। কোনো জীবিত মানুষের বিয়ে, বাগদান বা সংসার নিয়েও এ লেখা রায় দেয় না। যে ঘরে স্বামী বা স্ত্রী ইসলাম গ্রহণ করেছেন আর অন্যজন করেননি, সে ঘর নিয়েও নয়। এসব প্রশ্ন যোগ্য আলেমের কাছে সরাসরি জিজ্ঞেস করার।"
+          },
+          {
+            "en": "For someone still choosing, Ibn Kathir cites narrations here. The narration on the four things a woman is married for, with its advice to choose religion, is quoted under 4:3. Another is in Muslim, listed under 715 in the edition used here, from 'Abdullah ibn 'Amr (RA), that Allah's Messenger ﷺ said: 'The whole world is a provision, and the best object of benefit of the world is the pious woman.' Both are general narrations, not tied to the verse's revelation. Beside the verse they turn the question from how much someone pleases me to where a life together will lead.",
+            "bn": "যিনি এখনো জীবনসঙ্গী খুঁজছেন, তাঁর জন্য ইবন কাসীর এখানে হাদীস আনেন। যে চারটি জিনিস দেখে নারীকে বিয়ে করা হয়, আর তার মধ্যে দ্বীনকে বেছে নেওয়ার যে পরামর্শ, সে হাদীসটি উদ্ধৃত আছে ৪:৩ আয়াতের আলোচনায়। আরেকটি আছে মুসলিমে, এখানে ব্যবহৃত সংস্করণে ৭১৫ নম্বরের নিচে, আবদুল্লাহ ইবন আমর (রাঃ) থেকে। আল্লাহর রাসূল ﷺ বলেছেন: 'গোটা দুনিয়াটাই ভোগের সামগ্রী, আর দুনিয়ার সবচেয়ে উত্তম সামগ্রী নেককার নারী।' দুটিই সাধারণ হাদীস, এ আয়াত নাযিলের সঙ্গে যুক্ত নয়। আয়াতের পাশে রাখলে এরা প্রশ্নটাই ঘুরিয়ে দেয়: মানুষটি আমাকে কতটা মুগ্ধ করে, তা নয়; একসঙ্গে কাটানো জীবনটা আমাদের কোথায় নিয়ে যাবে?"
+          }
+        ]
+      }
+    ]
+  },
   "2:222": {
     "sections": [
       {

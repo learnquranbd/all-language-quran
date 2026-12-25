@@ -59153,6 +59153,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not wait for a proof that leaves you no choice; answer Allah while answering still counts, and remember that every matter, yours and theirs, goes back to Him.",
     "lessonBn": "এমন প্রমাণের অপেক্ষায় থাকবেন না, যা এলে আর বেছে নেওয়ার কিছু থাকবে না। সাড়া দেওয়ার দাম থাকতেই আল্লাহর ডাকে সাড়া দিন, আর মনে রাখুন, আপনার হোক বা অন্যের, সব বিষয় ফেরে তাঁর কাছেই।"
+  },
+  "2:221": {
+    "reflectionEn": "The verse does not pretend that attraction is nothing. Twice it grants the point: even though she pleases you, even though he pleases you. Then it weighs that pull against something that never shows in a photograph or a family name. A believer whom society had placed lowest is called better than a person admired for rank and looks who does not worship Allah alone. The reason comes last. The people closest to us call us somewhere, often without a word, and Allah is calling us too, to the Garden and to forgiveness. I think of the voices I have let in nearest. Which way do my days lean after time with them? And whoever lives beside me, which way do they find themselves leaning?",
+    "reflectionBn": "ভালো লাগাটা যে কিছুই নয়, আয়াতটি এমন ভান করে না। দুবার সে কথাটা মেনে নেয়: যদিও সে নারী তোমাদের মুগ্ধ করে, যদিও সে পুরুষ তোমাদের মুগ্ধ করে। তারপর সেই টানটাকে দাঁড়িপাল্লায় তোলে এমন কিছুর বিপরীতে, যা ছবিতে ধরা পড়ে না, বংশের নামেও লেখা থাকে না। সমাজ যাকে সবার নিচে রেখেছিল, সেই ঈমানদার মানুষটিই উত্তম; রূপ আর মর্যাদায় সবার প্রশংসা পাওয়া অথচ এক আল্লাহর ইবাদত না করা মানুষটি নয়। কারণটা আসে শেষে। সবচেয়ে কাছের মানুষেরা আমাদের কোনো না কোনো দিকে ডাকে, অনেক সময় একটা কথাও না বলে। আল্লাহও ডাকছেন, জান্নাতের দিকে, মাগফিরাতের দিকে। আমি ভাবি সেই কণ্ঠগুলোর কথা, যাদের সবচেয়ে কাছে আসতে দিয়েছি। তাদের সঙ্গে সময় কাটানোর পর আমার দিনগুলো কোন দিকে ঝোঁকে? আর যে আমার পাশে থাকে, সে নিজেকে কোন দিকে ঝুঁকতে দেখে?",
+    "pointsEn": [
+      "When I choose a spouse, a close friend or a partner in work, what do I look at first, and what do I notice only much later?",
+      "Whom have I quietly ranked lower for their job, colour, income or family, though their faith may outshine mine?",
+      "Whose company draws me nearer to Allah, and have I ever told them so?",
+      "What has pleased me so much lately that I stopped asking where it was taking me?",
+      "If someone lived beside me for a year, what would my habits have been calling them towards?"
+    ],
+    "pointsBn": [
+      "জীবনসঙ্গী, কাছের বন্ধু বা কাজের সঙ্গী বেছে নেওয়ার সময় আমি সবার আগে কী দেখি? আর কোন জিনিসটা চোখে পড়ে অনেক পরে?",
+      "পেশা, গায়ের রং, আয় বা বংশ দেখে মনে মনে কাকে আমি নিচে রেখেছি, অথচ তার ঈমান হয়তো আমার চেয়ে উজ্জ্বল?",
+      "কার সঙ্গ আমাকে আল্লাহর আরও কাছে টানে? কথাটা কি তাকে কখনো বলেছি?",
+      "ইদানীং কোন জিনিস আমাকে এতটাই মুগ্ধ করেছে যে সেটা আমাকে কোথায় নিয়ে যাচ্ছে, সেই প্রশ্নটাই আর করিনি?",
+      "কেউ যদি এক বছর আমার পাশে থাকে, আমার অভ্যাসগুলো তাকে কোন দিকে ডেকে যাবে?"
+    ],
+    "lessonEn": "Choose the people closest to you for their faith before beauty, rank or wealth, because company always calls us somewhere, and let your own company call others towards Allah's forgiveness.",
+    "lessonBn": "কাছের মানুষ বাছাই করুন রূপ, মর্যাদা বা সম্পদের আগে ঈমান দেখে, কারণ সঙ্গ সব সময় কোথাও না কোথাও ডাকে। আর নিজের সঙ্গও এমন রাখুন, যা অন্যকে আল্লাহর মাগফিরাতের দিকে ডাকে।"
   }
 };
 
