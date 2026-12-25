@@ -58913,6 +58913,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Pass on the truth with its good news and its warning, honestly and kindly, then leave people's answer and their reckoning to Allah; never decide for Him who belongs to the Fire.",
     "lessonBn": "সুসংবাদ আর সতর্কবাণী মিলিয়ে সত্যটা সৎভাবে, দরদ দিয়ে পৌঁছে দিন। তারপর মানুষের সাড়া আর হিসাব আল্লাহর হাতে ছেড়ে দিন। কে আগুনের অধিবাসী, সে ফয়সালা নিজে করতে যাবেন না।"
+  },
+  "2:134": {
+    "reflectionEn": "A father is dying, his sons promise to worship his God, and then the verse turns from them to us. They have passed on. What they earned is theirs, what we earn is ours, and we will not be asked about their deeds. It is a relief and a loss at once. No grandfather's wrong is written against me, and no grandfather's fasting is counted as mine. I can love the good people who came before me, tell their stories, carry their name, and still arrive with empty hands. The verse does not ask me to forget them. It asks me to stop standing behind them. If everything borrowed were taken away tonight, which deeds would be left that are truly my own?",
+    "reflectionBn": "এক বাবা মৃত্যুশয্যায়, ছেলেরা কথা দিচ্ছেন তাঁর রবেরই ইবাদত করবেন। তারপর আয়াত তাঁদের ছেড়ে আমাদের দিকে ফেরে। তাঁরা চলে গেছেন। তাঁদের অর্জন তাঁদের, আমাদের অর্জন আমাদের, আর তাঁদের আমল নিয়ে আমাদের প্রশ্ন করা হবে না। কথাটায় স্বস্তি আছে, আবার হারানোও আছে। দাদার কোনো অন্যায় আমার নামে লেখা হয় না, দাদার রোজাও আমার বলে গোনা হয় না। আগের ভালো মানুষদের আমি ভালোবাসতে পারি, তাঁদের গল্প বলতে পারি, তাঁদের নাম বয়ে বেড়াতে পারি, তবু শেষে পৌঁছাতে পারি খালি হাতে। আয়াত তাঁদের ভুলে যেতে বলে না। বলে, তাঁদের আড়ালে দাঁড়ানো ছাড়তে। আজ রাতে যদি ধার করা সবকিছু সরিয়ে নেওয়া হয়, কোন আমলগুলো থাকবে যা সত্যিই আমার নিজের?",
+    "pointsEn": [
+      "Whose good name do I lean on when I want to feel safe about my own religion?",
+      "Which one deed of someone I admire from my family or past could I do myself this week, instead of only telling about it?",
+      "Is there a wrong done by those before me that I carry as my own guilt, or defend as if it were mine?",
+      "If I looked only at my state as it is today, would I call it fit for meeting Allah, and what would I change first?",
+      "What do I say about people who have died, now that their account is with Allah and not with me?"
+    ],
+    "pointsBn": [
+      "নিজের দ্বীন নিয়ে নিশ্চিন্ত থাকতে চাইলে আমি কার সুনামের উপর ভর দিই?",
+      "পরিবারের বা অতীতের যাঁকে আমি শ্রদ্ধা করি, তাঁর কোন একটি আমল এ সপ্তাহে শুধু গল্প না করে নিজেই করতে পারি?",
+      "আগের কারও করা কোনো অন্যায় কি আমি নিজের গুনাহ ভেবে বয়ে বেড়াচ্ছি, কিংবা নিজের জিনিসের মতো তার পক্ষ নিচ্ছি?",
+      "শুধু আজকের অবস্থাটা দেখলে আমি কি বলতে পারি, এ অবস্থা আল্লাহর সামনে দাঁড়ানোর উপযুক্ত? না হলে সবার আগে কী বদলাব?",
+      "যাঁরা মারা গেছেন, তাঁদের হিসাব আমার কাছে নয়, আল্লাহর কাছে। এ কথা জেনে তাঁদের সম্পর্কে আমি কী বলি?"
+    ],
+    "lessonEn": "Honour those who went before you without leaning on their deeds; look at your own state today, and send ahead something that is truly yours.",
+    "lessonBn": "আগে যাঁরা চলে গেছেন তাঁদের সম্মান করুন, তবে তাঁদের আমলের ভরসায় বসে থাকবেন না; আজ নিজের অবস্থাটা দেখুন, আর নিজের কিছু আমল আগে পাঠিয়ে রাখুন।"
   }
 };
 

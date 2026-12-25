@@ -10727,6 +10727,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:134": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between a Bedside and a Slogan",
+          "bn": "শয্যার কথা আর স্লোগানের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Tilka ummatun qad khalat, laha ma kasabat wa lakum ma kasabtum, wa la tus'aluna 'amma kanu ya'malun: that was a nation which has passed on; it has what it earned, and you have what you have earned, and you will not be asked about what they used to do. The verse before, 2:133, stood at Ya'qub's (AS) deathbed and heard his sons promise to worship God alone. The verse after, 2:135, opens with a slogan: be Jews or Christians and you will be guided. Between the family and those who claim it, this verse separates the two accounts.",
+            "bn": "তিলকা উম্মাতুন কাদ খালাত, লাহা মা কাসাবাত ওয়া লাকুম মা কাসাবতুম, ওয়া লা তুসআলূনা আম্মা কানূ ইয়া'মালূন: সেই উম্মত গত হয়ে গেছে। তারা যা অর্জন করেছে তা তাদের, তোমরা যা অর্জন করেছ তা তোমাদের, আর তারা যা করত সে সম্পর্কে তোমাদের জিজ্ঞেস করা হবে না। ঠিক আগের আয়াত ২:১৩৩ আমাদের নিয়ে গিয়েছিল ইয়াকূব (আঃ)-এর মৃত্যুশয্যার পাশে, যেখানে ছেলেরা এক আল্লাহর ইবাদতের কথা দিয়েছিলেন। ঠিক পরের আয়াত ২:১৩৫ শুরু হয় এক স্লোগান দিয়ে: ইয়াহূদী বা নাসারা হয়ে যাও, হিদায়াত পাবে। একদিকে সেই পরিবার, অন্যদিকে তার দাবিদারেরা। মাঝখানে এসে এ আয়াত দুই পক্ষের হিসাব আলাদা করে দেয়।"
+          },
+          {
+            "en": "None of the commentaries fetched for this verse reports an occasion for it, but they do say whom it faces. At-Tabari hears it spoken to the Jews and Christians, about the patriarchs they claimed. Ibn Kathir's abridged English treats 2:133 and 2:134 together, and it opens the passage with a wider audience: the Arab idolaters among the offspring of Isma'il, and the disbelievers among the Children of Israel. Both of those lines could name a prophet among their forefathers. The bedside scene is told in the article on 2:132 and 2:133.",
+            "bn": "এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই নাযিলের বিশেষ কোনো ঘটনা বলে না। তবে কথাটা কাদের দিকে মুখ করে বলা, তা তারা বলে। তাবারীর মতে এ কথা ইয়াহূদী ও নাসারাদের উদ্দেশে, সেই পূর্বপুরুষ নবীদের নিয়ে যাঁদের তারা নিজেদের বলে দাবি করত। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ২:১৩৩ ও ২:১৩৪ একসঙ্গে ধরে, আর শুরুতেই শ্রোতার পরিধি আরও বড় করে: ইসমাঈলের বংশের আরব মুশরিকরা, আর বনী ইসরাঈলের মধ্যে যারা অবিশ্বাসী ছিল তারা। দুই ধারার লোকই পূর্বপুরুষদের মধ্যে নবীর নাম বলতে পারত। মৃত্যুশয্যার সেই দৃশ্য বলা আছে ২:১৩২ ও ২:১৩৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Khala: Alone, Without a Companion",
+          "bn": "খালা: একা, পাশে কেউ নেই"
+        },
+        "p": [
+          {
+            "en": "Qad khalat is usually explained in a single word. Al-Baghawi, Ibn Kathir, as-Sa'di and al-Muyassar all gloss it with madat, it has passed. At-Tabari gives that too, it has gone on its way, and then explains why Arabic says khala of someone who has died. The dead person is described this way, he says, because he has withdrawn from the world and is now by himself, apart from the company he used to have in it with his family and his companions.",
+            "bn": "কাদ খালাত কথাটার ব্যাখ্যা সাধারণত এক শব্দেই সারা হয়। বাগাভী, ইবন কাসীর, সা'দী ও মুয়াসসার সবাই বলেন মাদাত, অর্থাৎ গত হয়ে গেছে। তাবারীও বলেন, নিজের পথে চলে গেছে। তারপর তিনি বুঝিয়ে দেন, মৃত মানুষের বেলায় আরবরা খালা শব্দটা কেন বলে। কারণ সে দুনিয়া থেকে সরে গেছে, এখন সে একা। পরিবার আর সঙ্গীদের নিয়ে দুনিয়ায় তার যে মেলামেশা ছিল, তা থেকে সে আলাদা হয়ে গেছে।"
+          },
+          {
+            "en": "He takes the word back to an ordinary scene. Its origin, he says, is the expression khala r-rajul, the man was alone, used when someone has come to a place where he has no companion and is cut off from people. Speech then carried it over to whoever dies, in that same sense. Behind passed on stands a person in an empty place, without the relatives and friends who used to fill his days.",
+            "bn": "শব্দটাকে তিনি ফিরিয়ে নেন খুব চেনা এক দৃশ্যে। এর মূল হলো আরবদের কথা খালার রাজুল, লোকটা একা হয়ে গেল। কেউ যখন এমন জায়গায় গিয়ে পৌঁছায় যেখানে তার কোনো সঙ্গী নেই, মানুষজন থেকে সে আলাদা, তখন এ কথা বলা হয়। পরে মৃত মানুষের বেলায়ও শব্দটা এই অর্থেই চলে আসে। 'গত হয়ে গেছে' কথাটার পেছনে আছে নির্জন জায়গায় একা এক মানুষ। যে আত্মীয় ও বন্ধুরা তার দিনগুলো ভরে রাখত, তারা কেউ পাশে নেই।"
+          },
+          {
+            "en": "On 2:141, where the same words return, at-Tabari adds where that solitude leads. The nation has gone its way and come to its Lord, and it has gone off with its deeds and its hopes. They have arrived, and what went with them is what they did. That prepares the ear for the next clause, laha ma kasabat, for it is what it earned: whoever has left every companion behind still has his work.",
+            "bn": "২:১৪১ আয়াতে একই শব্দগুলো ফিরে আসে। সেখানে তাবারী জানান, এই একাকিত্ব কোথায় গিয়ে পৌঁছায়। সেই উম্মত নিজের পথে চলে গিয়ে তার রবের কাছে পৌঁছেছে, সঙ্গে নিয়ে গেছে নিজের আমল আর আশা। তারা পৌঁছে গেছে, আর সঙ্গে গেছে যা তারা করেছিল। পরের অংশ লাহা মা কাসাবাত, তার জন্য যা সে অর্জন করেছে, শোনার জন্য কান এখানেই তৈরি হয়ে যায়। সব সঙ্গী পেছনে ফেলে গেলেও মানুষের আমল তার সঙ্গেই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Stands Behind That Nation",
+          "bn": "'সেই উম্মত' বলতে কারা"
+        },
+        "p": [
+          {
+            "en": "In this place, at-Tabari says, umma means a group, a generation of people; al-Baghawi also says a group. Who they were is answered more closely or more widely. At-Tabari names Ibrahim, Isma'il, Ishaq and Ya'qub (AS) and their children. Ibn Kathir reports the same four from Abu l-'Aliya, ar-Rabi' and Qatada, with al-asbat, the tribes. Al-Muyassar names no one and says: a nation from among your forebears. Ibn Kathir's own gloss is close to that: the forefathers who have passed, the prophets and righteous among your ancestors.",
+            "bn": "তাবারী বলেন, এ জায়গায় উম্মত মানে একদল মানুষ, এক প্রজন্ম। বাগাভীও বলেন একদল মানুষ। তাঁরা কারা, এর উত্তর কেউ দেন নাম ধরে, কেউ দেন খোলা রেখে। তাবারী নাম নেন ইবরাহীম, ইসমাঈল, ইসহাক ও ইয়াকূব (আঃ)-এর, সঙ্গে তাঁদের সন্তানদের। আবুল আলিয়া, রবী ও কাতাদা থেকে ইবন কাসীর ওই চারজনের কথাই আনেন, সঙ্গে আল-আসবাত অর্থাৎ গোত্রগুলো। মুয়াসসার কারও নাম নেন না, শুধু বলেন: তোমাদের পূর্বপুরুষদের এক উম্মত। ইবন কাসীরের নিজের ব্যাখ্যাও এর কাছাকাছি: তোমাদের বাপ-দাদাদের মধ্যে যে নবী ও নেককার মানুষেরা গত হয়েছেন।"
+          },
+          {
+            "en": "Al-Qurtubi allows two ways of hearing the sentence. In the first, that is the subject, a nation is what is said about it, and has passed describes the nation: that is a nation which has passed. In the second, nation only stands in for that, and the passing is itself the news: that nation has passed. At-Tabari leaves a similar choice open over the pronoun in laha, for it: refer it back to that, if you wish, or to the nation. Either way, the people meant are the same.",
+            "bn": "বাক্যটা কুরতুবী দুইভাবে শোনার সুযোগ রাখেন। প্রথমভাবে 'সেই' কথাটা দিয়ে যাদের দেখানো হচ্ছে, তাদের পরিচয় দেওয়া হচ্ছে: তারা এক উম্মত, এমন উম্মত যা গত হয়েছে। দ্বিতীয়ভাবে 'সেই' আর 'উম্মত' মিলে একই কথা, আর আসল খবরটা হলো চলে যাওয়া: সেই উম্মত গত হয়ে গেছে। লাহা, অর্থাৎ 'তার জন্য', এর 'তার' কোন শব্দের দিকে ফেরে, সেখানেও তাবারী দুটো পথ খোলা রাখেন। চাইলে 'সেই' কথাটার দিকে ফেরান, চাইলে 'উম্মত' শব্দের দিকে। যেভাবেই ধরা হোক, মানুষগুলো একই থাকেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Them, and For You",
+          "bn": "তাদেরটা তাদের, তোমাদেরটা তোমাদের"
+        },
+        "p": [
+          {
+            "en": "Laha ma kasabat wa lakum ma kasabtum: for it what it earned, and for you what you have earned. The two clauses are built alike, and only the owner changes. Al-Baghawi fills in the first briefly: what it earned of deeds. At-Tabari says what it did of good, and for you, likewise, what you have done. Al-Qurtubi, reaching what you have earned, takes it to cover good and evil. As-Sa'di and al-Muyassar make the point in nearly the same words: each has his own deeds, and each will be repaid for what he did.",
+            "bn": "লাহা মা কাসাবাত ওয়া লাকুম মা কাসাবতুম: তার জন্য যা সে অর্জন করেছে, তোমাদের জন্য যা তোমরা অর্জন করেছ। দুটি অংশ একই ছাঁচে গড়া, বদলায় শুধু মালিক। প্রথম অংশটা বাগাভী অল্প কথায় খুলে দেন: যে আমল সে অর্জন করেছে। তাবারী বলেন, যে ভালো কাজ সে করেছে, আর তেমনি তোমাদের জন্য যা তোমরা করেছ। 'তোমরা যা অর্জন করেছ' কথাটায় এসে কুরতুবী বলেন, এর মধ্যে ভালো ও মন্দ দুটোই আছে। সা'দী ও মুয়াসসার প্রায় একই ভাষায় বলেন: প্রত্যেকের আমল তার নিজের, আর প্রত্যেকে নিজের কাজেরই প্রতিদান পাবে।"
+          },
+          {
+            "en": "Al-Qurtubi also takes from the clause that deeds and earnings are ascribed to the servant, although it is Allah who gave him the power for them. At-Tabari states the rule underneath in words close to 2:286: every soul has what it earned, and bears what it incurred. A nearer echo, a link this article makes itself, is 2:139, where the Prophet ﷺ is told to say: for us are our deeds and for you are your deeds. There both sides are alive and arguing; here those spoken of have died. The accounts stay apart in both.",
+            "bn": "এ অংশ থেকে কুরতুবী আরেকটি কথা নেন: আমল ও অর্জনকে বান্দার নিজের বলেই ধরা হয়, যদিও তা করার ক্ষমতা আল্লাহই তাকে দিয়েছেন। এর নিচে যে নিয়ম কাজ করছে, তাবারী তা বলেন ২:২৮৬ আয়াতের কাছাকাছি ভাষায়: প্রত্যেকের জন্য তা-ই যা সে অর্জন করেছে, আর তার উপর বর্তায় যা সে কামিয়েছে। কাছেই আরেকটা প্রতিধ্বনি আছে, এ মিলটা এই লেখার নিজের: ২:১৩৯ আয়াতে নবী ﷺ-কে বলতে বলা হয়, আমাদের আমল আমাদের, তোমাদের আমল তোমাদের। সেখানে দুই পক্ষই জীবিত, তর্কে ব্যস্ত। এখানে যাঁদের কথা হচ্ছে, তাঁরা দুনিয়া ছেড়ে গেছেন। হিসাব দুই জায়গাতেই আলাদা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Question Crosses Over",
+          "bn": "একজনের প্রশ্ন আরেকজনের কাছে নয়"
+        },
+        "p": [
+          {
+            "en": "Wa la tus'aluna 'amma kanu ya'malun: and you will not be asked about what they used to do. Al-Baghawi: each is asked about his own deed, not about another's. Al-Qurtubi: no one is taken to task for another's sin, and he sets beside it the words of 6:164, that no bearer of burdens will bear the burden of another. At-Tabari also speaks of being taken to task, and on 2:141 he gives the reason: every soul that comes before Allah on the Day of Resurrection is asked about what it earned and sent ahead, not what others sent ahead.",
+            "bn": "ওয়া লা তুসআলূনা আম্মা কানূ ইয়া'মালূন: তারা যা করত, সে সম্পর্কে তোমাদের জিজ্ঞেস করা হবে না। বাগাভী বলেন, প্রত্যেককে জিজ্ঞেস করা হবে তার নিজের আমল নিয়ে, অন্যের আমল নিয়ে নয়। কুরতুবী বলেন, একজনের গুনাহের জন্য আরেকজনকে পাকড়াও করা হয় না। পাশে তিনি রাখেন ৬:১৬৪ আয়াতের কথা: কোনো বোঝা বহনকারী অন্যের বোঝা বইবে না। তাবারীও পাকড়াওয়ের কথাই বলেন, আর ২:১৪১ আয়াতে এসে কারণটা জানান। কিয়ামতের দিন যে-ই আল্লাহর সামনে হাজির হবে, তাকে জিজ্ঞেস করা হবে সে নিজে যা অর্জন করেছে আর আগে পাঠিয়েছে তা নিয়ে। অন্যরা যা পাঠিয়েছে তা নিয়ে নয়।"
+          },
+          {
+            "en": "Al-Muyassar adds the half this verse leaves unspoken: and they will not be asked about your deeds. 34:25, a link made here and not in that tafsir, says both halves aloud: you will not be asked about what we committed, and we will not be asked about what you do. Ma'arif al-Qur'an draws the line through a family. The good deeds of forefathers will not suffice someone who has done no good himself, and he will not suffer for their misdeeds if his own account is clean. The clause takes away a false comfort and a false fear together.",
+            "bn": "আয়াত যে অর্ধেকটা মুখে আনেনি, মুয়াসসার সেটা জুড়ে দেন: তাদেরও তোমাদের আমল নিয়ে জিজ্ঞেস করা হবে না। ৩৪:২৫ আয়াতে দুই অর্ধেকই উচ্চারিত, এ মিলটা সেই তাফসীরের নয়, এই লেখার: আমাদের অপরাধ নিয়ে তোমাদের জিজ্ঞেস করা হবে না, তোমরা যা করো তা নিয়ে আমাদেরও জিজ্ঞেস করা হবে না। মাআরিফুল কুরআন কথাটা নিয়ে আসে পরিবারের ভেতরে। নিজে ভালো কাজ না করলে বাপ-দাদার নেক আমল কারও জন্য যথেষ্ট হবে না। আবার নিজের হিসাব পরিষ্কার থাকলে তাদের মন্দ কাজের জন্য তাকে ভুগতেও হবে না। মিথ্যা ভরসা আর মিথ্যা ভয়, এক কথাতেই দুটো সরে যায়।"
+          },
+          {
+            "en": "A general narration, which none of these commentaries attaches to this verse, speaks of the dead in a similar way. Al-Bukhari's Sahih (1393) records from Aisha (RA) that the Prophet ﷺ said: \"Don't abuse the dead, because they have reached the result of what they forwarded.\" As-Sa'di, on 20:52, brings that thought and this verse together when Pharaoh asks about earlier generations: they have gone on to what they sent ahead and met their deeds, for that is a nation that has passed.",
+            "bn": "সাধারণ একটি হাদীস আছে, যা এই তাফসীরগুলোর কোনোটি এ আয়াতের সঙ্গে জোড়ে না। তবে মৃতদের কথা সেখানেও প্রায় এভাবেই আসে। সহীহ বুখারীতে (১৩৯৩) আয়েশা (রাঃ) থেকে বর্ণিত, নবী ﷺ বলেছেন: \"তোমরা মৃতদের গালি দিয়ো না, কারণ তারা যা আগে পাঠিয়েছে তার ফলের কাছে পৌঁছে গেছে।\" ফিরআউন যখন আগের প্রজন্মগুলোর কথা তোলে, তখন ২০:৫২ আয়াতে সা'দী সেই কথা আর এ আয়াতকে পাশাপাশি আনেন। তারা যা আগে পাঠিয়েছিল তার কাছে চলে গেছে, নিজেদের আমলের দেখা পেয়েছে। তারপর তিনি এ আয়াতেরই শব্দ আনেন: সেই উম্মত গত হয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Claim Cannot Buy",
+          "bn": "মুখের দাবিতে যা মেলে না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari hears in the verse a call to leave something off. Stop speaking of Ibrahim, Isma'il, Ishaq, Ya'qub and the Muslims among their children as other than what they were, he paraphrases, and do not ascribe to them a religion that was not theirs. His conclusion is about the ones who claim. Claims will not avail you with Allah. What avails you with Him is the good deeds you have already sent ahead, and he adds a condition: if you have done them and sent them.",
+            "bn": "তাবারী এ আয়াতে শোনেন কিছু একটা ছেড়ে দেওয়ার ডাক। তাঁর ভাষ্যে কথাটা এমন: ইবরাহীম, ইসমাঈল, ইসহাক, ইয়াকূব আর তাঁদের সন্তানদের মধ্যে যাঁরা মুসলিম ছিলেন, তাঁরা যা ছিলেন না তা বলে তাঁদের পরিচয় দেওয়া বন্ধ করো। যে ধর্ম তাঁদের ছিল না, তা তাঁদের নামে চাপিয়ো না। তাঁর শেষ কথাটা দাবিদারদের নিয়ে। আল্লাহর কাছে দাবি তোমাদের কোনো কাজে আসবে না। কাজে আসবে শুধু সেই নেক আমল, যা তোমরা আগেই পাঠিয়ে রেখেছ। সঙ্গে একটা শর্তও জুড়ে দেন: যদি সত্যিই তা করে থাকো আর পাঠিয়ে থাকো।"
+          },
+          {
+            "en": "As-Sa'di asks where the attention went. Your being occupied with them, he says, your claim to be upon their religion, and your contentment with mere words are an empty business with no reality to it. What you owe instead is to look at the state you are in: is it fit for salvation or not? The question is put to a person's present condition, not to his family history. And nothing benefits anyone, he and al-Muyassar both say, except his own faith and his taqwa, his mindfulness of Allah.",
+            "bn": "সা'দীর প্রশ্ন, মনোযোগটা গেল কোথায়? তিনি বলেন, তোমরা যে তাঁদের নিয়ে ব্যস্ত, তাঁদের দ্বীনে আছ বলে যে দাবি করছ, আর শুধু মুখের কথাতেই যে খুশি হয়ে আছ, এ সবই ফাঁকা ব্যাপার, এর ভেতরে কোনো বাস্তবতা নেই। তোমাদের আসল কাজ নিজেদের অবস্থার দিকে তাকানো: এ অবস্থা কি নাজাতের উপযুক্ত, নাকি না? প্রশ্নটা মানুষের আজকের অবস্থাকে করা, তার বংশের ইতিহাসকে নয়। তিনি ও মুয়াসসার দুজনেই বলেন, নিজের ঈমান আর তাকওয়া ছাড়া কোনো কিছু কারও উপকারে আসে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said Again, Seven Verses Later",
+          "bn": "সাত আয়াত পরে আবার সেই কথা"
+        },
+        "p": [
+          {
+            "en": "2:141 repeats this verse word for word, straight after the verse that asks whether the patriarchs were Jews or Christians. Al-Baghawi says it is repeated for emphasis. Al-Qurtubi says why emphasis was called for: the words carry the sense of threat and warning. If those prophets, for all their leadership and their merit, are repaid for what they earned, then you are all the more so. The point had to be stressed, he says, so it was repeated.",
+            "bn": "২:১৪১ আয়াতে এ আয়াতটিই হুবহু ফিরে আসে, যে আয়াত প্রশ্ন তোলে পূর্বপুরুষ নবীরা ইয়াহূদী বা নাসারা ছিলেন কি না, ঠিক তার পরে। বাগাভী বলেন, জোর দেওয়ার জন্য কথাটা আবার বলা হয়েছে। জোরের দরকার কেন হলো, কুরতুবী তা বলেন: এ কথার ভেতরে হুমকি আর ভয় দেখানোর অর্থ আছে। ওই নবীরা এত বড় ইমাম, এত মর্যাদাবান, তবু তাঁরা যদি নিজেদের অর্জনেরই প্রতিদান পান, তাহলে তোমাদের বেলায় কথাটা আরও বেশি খাটে। তাই কথাটা জোর দিয়ে বলা জরুরি ছিল, আর সে কারণেই তা আবার এসেছে।"
+          },
+          {
+            "en": "As-Sa'di gives the repetition a purpose in the listener: to cut off attachment to created beings. What counts, he says, is what a person himself is marked by, not the work of his ancestors and fathers, and real benefit lies in deeds, not in bare affiliation to men. At-Tabari's comment there carries an appeal: hasten to leave what you are upon by repentance and turning back to Allah, and give up relying on the merits of fathers and grandfathers. The appeal is made to the living, who can still act on it.",
+            "bn": "সা'দীর কাছে এই পুনরাবৃত্তির লক্ষ্য শ্রোতার মন: সৃষ্টির উপর নির্ভরতা কেটে দেওয়া। তিনি বলেন, ভরসা করার মতো জিনিস হলো মানুষের নিজের গুণ, তার পূর্বপুরুষ ও বাপ-দাদার আমল নয়। সত্যিকারের লাভ আমলে, কারও সঙ্গে শুধু নাম জুড়ে দেওয়ায় নয়। তাবারীর আলোচনায় সেখানে একটা আহ্বানও আছে: তোমরা যে অবস্থায় আছ, তওবা করে আর আল্লাহর দিকে ফিরে এসে তা থেকে তাড়াতাড়ি বেরিয়ে এসো, আর বাপ-দাদার মর্যাদার উপর ভরসা করে থাকা ছেড়ে দাও। এ আহ্বান জীবিতদের জন্য, যাদের এখনো কিছু করার সুযোগ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Noble Line Is No Exemption",
+          "bn": "উঁচু বংশ কাউকে ছাড় দেয় না"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse answers people who leaned on the patriarchs in a particular dispute, and it describes what the text describes. It licenses nothing against any Jew or Christian living today, nor against any other living person or community. Nor can it be turned into contempt for someone's ancestry, because its own rule stands in the way: if I will not be asked about the deeds of those before me, no one alive may be made to answer for the deeds of those before them.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। বিশেষ এক বিতর্কে যারা পূর্বপুরুষ নবীদের উপর ভর দিয়েছিল, আয়াত তাদের জবাব দেয়, আর আয়াতে যা বলা আছে শুধু তা-ই বর্ণনা করে। আজকের কোনো ইয়াহূদী বা খ্রিস্টানের বিরুদ্ধে, কিংবা জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে, এ আয়াত কোনো কিছুর অনুমতি দেয় না। কারও বংশকে তুচ্ছ করার হাতিয়ারও একে বানানো যায় না, কারণ এর নিজের নিয়মই তাতে বাধা দেয়। আমার আগের মানুষদের আমল নিয়ে যদি আমাকে জিজ্ঞেস করা না হয়, তাহলে আজকের কাউকেও তার আগের মানুষদের কাজের জন্য জবাবদিহি করানো যায় না।"
+          },
+          {
+            "en": "Ibn Kathir says that tracing yourselves to the prophets and righteous among your forefathers does not help you when you do no good whose benefit returns to you. Ma'arif al-Qur'an turns this on Muslims: let it warn those who descend from the Prophet ﷺ or from a saint and hope their sins will go unpunished for it. Both bring the narration that lineage does not hurry anyone whose deeds slow him; it is in Muslim's Sahih (2699), given in the article on 2:132 and 2:133. The Prophet's ﷺ warning to his kin is told at 26:214. Honour for his family remains, but descent cannot do the work of deeds.",
+            "bn": "ইবন কাসীর বলেন, নবী ও নেককার পূর্বপুরুষদের বংশধর বলে পরিচয় দিলে তোমাদের কোনো লাভ নেই, যদি এমন ভালো কাজ না করো যার সুফল তোমাদের কাছেই ফেরে। মাআরিফুল কুরআন কথাটা ফেরায় মুসলিমদের দিকে। নবী ﷺ-এর বংশে বা কোনো ওলীর বংশে জন্মেছে বলে যারা আশা করে তাদের গুনাহের শাস্তি হবে না, এ আয়াত তাদের জন্য সতর্কবাণী হোক। দুই তাফসীরই এখানে সহীহ মুসলিমের (২৬৯৯) সেই হাদীস আনে, যেখানে আমল যাকে পিছিয়ে দেয়, বংশ তাকে এগিয়ে নিতে পারে না। হাদীসটি আছে ২:১৩২ ও ২:১৩৩ আয়াতের আলোচনায়। নিকটাত্মীয়দের প্রতি নবী ﷺ-এর সতর্কবাণী আছে ২৬:২১৪ আয়াতের আলোচনায়। নবী-পরিবারের সম্মান তাতে কমে না। তবে আমলের কাজ বংশ দিয়ে চলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "My Own State, Tonight",
+          "bn": "আজ রাতে আমার নিজের অবস্থা"
+        },
+        "p": [
+          {
+            "en": "The verse leaves room to love those who have gone. Nor does it say the living can do nothing for the dead; that question, with the scholars' positions, is taken up at 53:39. What it closes is the habit of standing on someone else's merit. A grandfather who never missed Fajr, a teacher's respected name, a town known for its scholars: each is a gift, and each can become a place to hide. An honest use of a forebear's good deed is to do it, this week, as your own.",
+            "bn": "যাঁরা চলে গেছেন, তাঁদের ভালোবাসার জায়গা এ আয়াত কেড়ে নেয় না। জীবিতরা মৃতদের জন্য কিছুই করতে পারে না, এমন কথাও বলে না। সে প্রশ্ন আর আলেমদের মতগুলো আছে ৫৩:৩৯ আয়াতের আলোচনায়। আয়াত বন্ধ করে শুধু অন্যের নেকির উপর দাঁড়িয়ে থাকার অভ্যাস। যে দাদার কখনো ফজর ছুটত না, যে উস্তাদের নাম সবাই শ্রদ্ধায় নেয়, যে এলাকা আলেমদের জন্য পরিচিত, এর প্রতিটিই নেয়ামত। আবার প্রতিটিই হয়ে উঠতে পারে লুকিয়ে থাকার আড়াল। পূর্বপুরুষের ভালো কাজের সৎ ব্যবহার হলো এ সপ্তাহেই কাজটা নিজে করা।"
+          },
+          {
+            "en": "As-Sa'di's question fits an ordinary evening: this state I am in, is it fit for salvation or not? It also sets a person free. A wrong done by a parent is not on my account, and I need not defend it, hide it or carry it as guilt. A supplication on the verse's theme, composed here and not narrated: O Allah, have mercy on the believers who passed before us, forgive us what we claimed and did not do, and let what we earn be something we are glad to find with You.",
+            "bn": "সা'দীর প্রশ্নটা যেকোনো সাধারণ সন্ধ্যায় নিজেকে করা যায়: আমি এখন যে অবস্থায় আছি, তা কি নাজাতের উপযুক্ত? এ আয়াত মানুষকে মুক্তিও দেয়। বাবা-মায়ের করা অন্যায় আমার হিসাবে লেখা নেই। তার পক্ষ নেওয়ার, তা লুকানোর বা নিজের গুনাহ ভেবে বয়ে বেড়ানোর দরকার নেই। আয়াতের ভাব থেকে একটি দোয়া, এখানেই রচিত, কোনো বর্ণনা থেকে নেওয়া নয়: হে আল্লাহ, আমাদের আগে চলে যাওয়া মুমিনদের উপর রহম করুন। যা মুখে দাবি করেছি কিন্তু করিনি, তা মাফ করে দিন। আর আমাদের অর্জন এমন করুন, যা আপনার কাছে পেয়ে আমরা খুশি হব।"
+          }
+        ]
+      }
+    ]
+  },
   "2:135-138": {
     "sections": [
       {
