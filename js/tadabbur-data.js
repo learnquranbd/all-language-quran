@@ -67547,6 +67547,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Call your own wrongs by their name before Allah while you are still free to, for He already knows them, and leave every other person's ending to Him.",
     "lessonBn": "নিজের ইচ্ছায় বলার সুযোগ থাকতেই আল্লাহর সামনে নিজের অন্যায়কে তার আসল নামে ডাকুন, তিনি তো তা জানেনই। আর অন্য সবার শেষ পরিণতি তাঁর হাতে ছেড়ে দিন।"
+  },
+  "9:46": {
+    "reflectionEn": "They would swear they could not go. The answer looks past the oath to what was missing: nothing was ready. A person who means to travel gathers food, finds a mount, checks his gear, and they had done none of it. Then comes a quieter loss. Allah disliked their setting out and held them back, and they were told to sit with those who sit. The sick and the weak sat there without blame; these men were able. I cannot read anyone's heart from an empty bag, and I am not asked to. I can look at my own. For the good I keep promising, have I set out even one thing? And when a good deed grows heavy, do I ask Allah for help, or enjoy the rest?",
+    "reflectionBn": "তারা কসম খেয়ে বলবে, পারলে যেতাম। জবাবটা কসমের দিকে তাকায় না, তাকায় যা নেই তার দিকে: কোনো প্রস্তুতিই ছিল না। যে সত্যিই সফরে যাবে, সে খাবার জোগাড় করে, বাহন খোঁজে, জিনিসপত্র দেখে নেয়। এরা তার কিছুই করেনি। এরপর আসে আরও নীরব এক ক্ষতি। তাদের বের হওয়া আল্লাহ অপছন্দ করলেন, তাদের আটকে দিলেন, আর বলা হলো, যারা বসে আছে তাদের সঙ্গে বসে থাকো। অসুস্থ আর দুর্বলেরা সেখানে ছিল বিনা দোষে, কিন্তু এদের সামর্থ্য ছিল। খালি থলে দেখে কারও অন্তর পড়ার সাধ্য আমার নেই, সে দায়িত্বও আমাকে দেওয়া হয়নি। নিজেরটা দেখতে পারি। যে ভালো কাজের কথা বারবার দিই, তার জন্য একটা জিনিসও কি গুছিয়ে রেখেছি? আর কোনো নেক কাজ ভারী লাগতে শুরু করলে আমি কি আল্লাহর কাছে সাহায্য চাই, নাকি বিশ্রামটাই উপভোগ করি?",
+    "pointsEn": [
+      "Of the good deeds I talk about, which one still has nothing set aside for it: no time, no money, no first step?",
+      "Did the last excuse I gave come after I had tried, or in place of trying?",
+      "What good thing has grown heavy for me lately, and have I asked Allah to make it light again?",
+      "When someone tells me they could not come, do I take their word, or quietly put them on trial?",
+      "What can I get ready tonight so that tomorrow's Fajr does not depend on chance?"
+    ],
+    "pointsBn": [
+      "যেসব ভালো কাজের কথা মুখে বলি, তার কোনটার জন্য এখনো কিছুই আলাদা করে রাখিনি? না সময়, না টাকা, না প্রথম পদক্ষেপ?",
+      "শেষ যে ওজর দিয়েছি, তা কি চেষ্টা করার পরে এসেছিল, নাকি চেষ্টার বদলে?",
+      "ইদানীং কোন ভালো কাজটা আমার কাছে ভারী হয়ে উঠেছে? তা আবার হালকা করে দিতে আল্লাহর কাছে কি চেয়েছি?",
+      "কেউ যখন বলে সে আসতে পারেনি, আমি কি তার কথা মেনে নিই, নাকি মনে মনে তার বিচার বসাই?",
+      "কাল ফজরের নামাজ যেন কপালের উপর ছেড়ে দেওয়া না থাকে, সেজন্য আজ রাতেই কী গুছিয়ে রাখতে পারি?"
+    ],
+    "lessonEn": "Get something ready for the good you intend, and when a good deed grows heavy, ask Allah for help; leave other people's excuses to Him.",
+    "lessonBn": "যে ভালো কাজের নিয়ত করেছেন, তার জন্য কিছু একটা গুছিয়ে রাখুন। কাজটা ভারী লাগলে আল্লাহর সাহায্য চান, আর অন্যের ওজরের হিসাব তাঁর হাতে ছেড়ে দিন।"
   }
 };
 

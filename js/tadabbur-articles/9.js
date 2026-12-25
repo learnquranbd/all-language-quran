@@ -4671,6 +4671,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:46": {
+    "sections": [
+      {
+        "h": {
+          "en": "One If Answers Another",
+          "bn": "‘যদি’র জবাবে আরেক ‘যদি’"
+        },
+        "p": [
+          {
+            "en": "Wa-law aradu l-khuruja la-a'addu lahu 'uddatan: had they wanted to go out, they would have made some preparation for it. The sentence is sharper beside 9:42, which reports what these men would swear over the Tabuk campaign: had we been able, we would have gone out with you. Both lines open with law, if. The oath speaks about ability, and the answer speaks about wanting; the comparison is ours. As-Sa'di says Allah had made them able to go. What was missing was the will.",
+            "bn": "ওয়া লাও আরাদুল খুরূজা লাআআদ্দূ লাহূ উদ্দাহ: তারা যদি বের হতে চাইত, তাহলে এর জন্য কিছু না কিছু প্রস্তুতি নিত। ৯:৪২ পাশে রাখলে কথাটা আরও ধারালো শোনায়। সেখানে আছে, তাবুক অভিযান নিয়ে এরা কসম খেয়ে বলবে: পারলে আমরা নিশ্চয়ই তোমাদের সঙ্গে বের হতাম। দুই কথাই শুরু হয় লাও দিয়ে, মানে যদি। কসমে আছে পারা না-পারার কথা, জবাবে আছে চাওয়া না-চাওয়ার কথা। তুলনাটা আমাদের। সা'দী বলেন, যাওয়ার সামর্থ্য আল্লাহ তাদের দিয়েছিলেন। ছিল না শুধু ইচ্ছা।"
+          },
+          {
+            "en": "The verse is fifteen words in Arabic and moves in four steps: what they would have done had they meant it, what Allah disliked, what He did with them, and what was said to them. The verses around it have their own reflections: 9:44 and 9:45 on who asks to be excused, 9:47 on the harm these men would have carried into the ranks. Here the subject is a preparation that never happened, and what the verse says after it.",
+            "bn": "আরবিতে আয়াতটি পনেরো শব্দের, আর এগোয় চারটি ধাপে। সত্যিই চাইলে তারা কী করত। আল্লাহ কী অপছন্দ করলেন। তাদের সঙ্গে তিনি কী করলেন। আর তাদের কী বলা হলো। আশপাশের আয়াতগুলোর আলাদা আলোচনা আছে: কারা ছুটি চায়, তা ৯:৪৪ ও ৯:৪৫ আয়াতে; বাহিনীতে গেলে এরা কী ক্ষতি করত, তা ৯:৪৭ আয়াতে। এখানে কথা সেই প্রস্তুতি নিয়ে, যা কখনো নেওয়াই হয়নি, আর তার পরে আয়াত যা বলে তা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gear That Was Never Packed",
+          "bn": "যে সরঞ্জাম গোছানোই হয়নি"
+        },
+        "p": [
+          {
+            "en": "La-a'addu lahu 'uddatan: the verb and its noun come from one root. The commentators fill in the contents. At-Tabari: they would have equipped themselves for the journey and for the enemy, with what each calls for. Al-Baghawi: equipment and strength, meaning weapons and mounts. The Muyassar: provisions and an animal to ride. Al-Qurtubi: the gear of travel. These are things that can be seen and held, and that take time to gather. 8:60 uses the same verb as a command, make ready; its reflection covers readiness.",
+            "bn": "লাআআদ্দূ লাহূ উদ্দাহ: ক্রিয়া আর তার বিশেষ্য এসেছে একই ধাতু থেকে। সেই প্রস্তুতিতে কী কী থাকত, তাফসীরকারেরা বলে দেন। তাবারী বলেন, সফর আর শত্রু, যার জন্য যা লাগে তা তারা গুছিয়ে নিত। বাগাভী বলেন সাজসরঞ্জাম আর শক্তি, অর্থাৎ অস্ত্র ও বাহন। মুয়াসসারে আছে পাথেয় আর সওয়ারি। কুরতুবীর কথায় সফরের আয়োজন। প্রতিটি তালিকায় এমন জিনিস, যা চোখে দেখা যায়, হাতে ধরা যায়, আর জোগাড় করতে সময় লাগে। ৮:৬০ আয়াতে এই ক্রিয়াই এসেছে হুকুম হয়ে: তোমরা প্রস্তুত করো। প্রস্তুতির আলোচনা ওখানেই আছে।"
+          },
+          {
+            "en": "Al-Qurtubi draws the inference briefly: their leaving off the preparation is proof that they wanted to stay behind. As-Sa'di adds that signs had appeared from the hypocrites who stayed back, showing that they never meant to go out at all and that the excuses they gave were void; since they made nothing ready, it was known that they had not wanted to go. The empty bag had already spoken. But notice whose conclusion it is in the verse: Allah's, and He knew their hearts before any bag was left empty.",
+            "bn": "কুরতুবী অল্প কথায় সিদ্ধান্তে পৌঁছান: প্রস্তুতি না নেওয়াটাই প্রমাণ যে তারা পেছনে থেকে যেতে চেয়েছিল। সা'দী আরও বলেন, পেছনে থেকে যাওয়া মুনাফিকদের মধ্যে এমন সব আলামত দেখা গেছে, যা বলে দেয় বের হওয়ার ইচ্ছা তাদের একেবারেই ছিল না, আর তাদের দেখানো ওজরগুলো ছিল বাতিল। তারা যখন কোনো প্রস্তুতিই নিল না, তখন জানা গেল তারা যেতে চায়নি। খালি থলেই কথা বলে দিয়েছে। তবে খেয়াল করুন, আয়াতে এ সিদ্ধান্ত কার। সিদ্ধান্ত আল্লাহর, আর থলে খালি থাকার আগেই তিনি তাদের অন্তর জানতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Effort First, Then the Obstacle",
+          "bn": "আগে চেষ্টা, তারপর বাধা"
+        },
+        "p": [
+          {
+            "en": "From this as-Sa'di takes a definition. An excuse, he writes, is what holds a servant back once he has spent his effort and worked at the means of going out, and a lawful obstacle then stops him; such a person is excused. The order inside the definition does the work. Take the effort away and the same obstacle, however real, explains nothing, because it did not stop anyone who was moving. He measures the missing effort modestly too: they would have got ready and done what they could of the means.",
+            "bn": "এখান থেকেই সা'দী ওজরের একটা সংজ্ঞা দেন। তাঁর ভাষায়, ওজর হলো সেই বাধা, যা বান্দাকে আটকে দেয় সে নিজের সাধ্য খরচ করার পর, বের হওয়ার উপায়-উপকরণের পেছনে খাটার পর। তখন শরীয়তসম্মত কোনো কারণ তাকে থামিয়ে দিলে সে-ই মাজুর। সংজ্ঞাটার আসল জোর তার ক্রমে। চেষ্টাটুকু সরিয়ে নিলে একই বাধা, যত সত্যিই হোক, আর কিছুর ব্যাখ্যা দেয় না। যে চলতেই শুরু করেনি, বাধা তো তাকে থামায়নি। কতটুকু চেষ্টা, সেটাও সা'দী মেপে বলেন: তারা তৈরি হতো, আর উপায়ের মধ্যে যা তাদের পক্ষে সম্ভব তা করত।"
+          },
+          {
+            "en": "What they could is a merciful measure. This same surah shows people with almost nothing: in 9:92 some came to be given mounts, heard that there were none, and turned back with their eyes overflowing, grieving that they had nothing to spend. Set as-Sa'di's definition beside them, a pairing of our own, and it can be said that they had done what lay within reach; coming to ask was their preparation. The men of 9:46 are drawn differently. They were able, and nothing had been begun.",
+            "bn": "‘যা সম্ভব’ মাপটা দয়ার। এই সূরাতেই এমন মানুষ আছেন, যাঁদের প্রায় কিছুই ছিল না। ৯:৯২ আয়াতে কয়েকজন এসেছিলেন বাহন চাইতে। বাহন নেই শুনে তাঁরা ফিরে গেলেন চোখভরা পানি নিয়ে, খরচ করার মতো কিছু না থাকার দুঃখে। সা'দীর সংজ্ঞাটা তাঁদের পাশে রাখলে বলা যায়, নাগালের কাজটুকু তাঁরা করেছিলেন। পাশে রাখাটা আমাদের, সা'দীর নয়। চাইতে আসাটাই ছিল তাঁদের প্রস্তুতি। ৯:৪৬ আয়াতের লোকদের ছবি আলাদা। তাদের সামর্থ্য ছিল, অথচ কিছুই শুরু করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Road Grew Heavy",
+          "bn": "পথটা ভারী হয়ে উঠল"
+        },
+        "p": [
+          {
+            "en": "Wa-lakin kariha llahu inbi'athahum: but Allah disliked their setting out. At-Tabari, al-Baghawi and al-Qurtubi all explain inbi'ath simply as going out, and Ibn Kathir says Allah hated that they should go out with the Prophet ﷺ. Two of them give the reason for what comes next, the holding back. At-Tabari: Allah knew their hypocrisy and their deceit towards Islam and its people, and knew that had they gone they would have done harm and no good. Al-Qurtubi: because they had said, if we are not given leave to sit, we will cause corruption and stir people up against the believers. He finds this supported by the next verse, 9:47.",
+            "bn": "ওয়া লাকিন কারিহাল্লাহু ইনবিআসাহুম: কিন্তু তাদের বের হওয়া আল্লাহ অপছন্দ করলেন। ইনবিআস শব্দটিকে তাবারী, বাগাভী ও কুরতুবী সোজা অর্থে নেন, বের হওয়া। ইবন কাসীর বলেন, নবী ﷺ-এর সঙ্গে তাদের বের হওয়া আল্লাহর কাছে ঘৃণিত ছিল। এর পরেই আসে আটকে দেওয়ার কথা, আর তার কারণ বলেছেন দুজন। তাবারীর মতে আল্লাহ জানতেন তাদের নিফাকের কথা, ইসলাম ও মুসলিমদের সঙ্গে তাদের প্রতারণার কথা। আর জানতেন, সঙ্গে গেলে তারা ক্ষতিই করত, উপকার নয়। কুরতুবী বলেন, কারণ তারা বলেছিল, বসে থাকার অনুমতি না পেলে আমরা ফাসাদ বাধাব, মুমিনদের বিরুদ্ধে উসকানি দেব। এর সমর্থন তিনি দেখেন পরের আয়াতে, ৯:৪৭-এ।"
+          },
+          {
+            "en": "Fa-thabbatahum: so He held them back. Al-Baghawi: He prevented them and kept them from going out. Al-Qurtubi: He kept them back from the Prophet ﷺ and left them without help. Ibn Kathir: He put them behind. At-Tabari draws it from the inside. Allah made the going out heavy for them, until they thought it a light thing to sit in their homes behind the Prophet ﷺ and found the journey with him burdensome, and so they gave it up. The road grew heavy, the house grew light, and they stayed.",
+            "bn": "ফাসাব্বাতাহুম: তাই তিনি তাদের আটকে দিলেন। বাগাভী বলেন, বের হওয়া থেকে তাদের বাধা দিলেন, আটকে রাখলেন। কুরতুবী বলেন, নবী ﷺ-এর কাছ থেকে তাদের আটকে রাখলেন আর সাহায্যহীন ছেড়ে দিলেন। ইবন কাসীরের এক কথা: পিছিয়ে দিলেন। ব্যাপারটা ভেতর থেকে কেমন ছিল, তা আঁকেন তাবারী। আল্লাহ বের হওয়াটা তাদের কাছে এমন ভারী করে দিলেন যে নবী ﷺ-এর পেছনে ঘরে বসে থাকা তাদের কাছে হালকা মনে হলো, আর তাঁর সঙ্গে সফর মনে হলো বোঝা। তাই তারা যাওয়া ছেড়ে দিল। পথটা ভারী হলো, ঘরটা হালকা হলো, আর তারা থেকে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Commanded to Go, Not Helped",
+          "bn": "হুকুম ছিল, সাহায্য মেলেনি"
+        },
+        "p": [
+          {
+            "en": "In 9:41 the call had gone out: go forth, light or heavy. How then does Allah dislike that these men go? The commentators answer by separating two things. Ibn Kathir adds one word to the dislike and repeats it at the order to sit: qadaran, by decree. The abridged English version of his commentary adds: not that Allah legislated that they stay behind. The Muyassar says the going became heavy on them by decree, although He had commanded them to it by law.",
+            "bn": "৯:৪১ আয়াতে ডাক এসেছিল: বেরিয়ে পড়ো, হালকা হও বা ভারী। তাহলে এদের বের হওয়া আল্লাহ অপছন্দ করলেন কীভাবে? তাফসীরকারেরা দুটি জিনিস আলাদা করে জবাব দেন। ইবন কাসীর অপছন্দের কথায় একটা শব্দ জুড়ে দেন, বসে থাকার কথায় আবার সেটাই বলেন: কাদারান, তাকদীর হিসেবে। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ যোগ করে: আল্লাহ তাদের থেকে যাওয়াকে শরীয়তের বিধান করেছেন, তা নয়। মুয়াসসারে আছে, তাকদীর অনুযায়ী বের হওয়া তাদের কাছে ভারী হয়ে গেল, যদিও শরীয়তের দিক থেকে তিনি তাদের এর হুকুমই দিয়েছিলেন।"
+          },
+          {
+            "en": "As-Sa'di says it most fully. Allah held them back by decree, though He had commanded them, urged them on and made them able; but in His wisdom He did not will to help them, and left them to themselves. In the order of the verse, their not wanting comes first and the holding back after it; that is our own note on the wording, and it settles nothing. How decree and human choice meet is a larger question than this verse, and the commentaries read here do not argue it out. They keep both halves together: a command that stood, and a help that was not given.",
+            "bn": "সবচেয়ে পুরো করে বলেন সা'দী। আল্লাহ তাকদীর অনুযায়ী তাদের আটকে দিলেন, যদিও তিনি তাদের হুকুম দিয়েছিলেন, উৎসাহ দিয়েছিলেন, সামর্থ্যও দিয়েছিলেন। কিন্তু নিজের হিকমতে তিনি তাদের সাহায্য করতে চাননি, তাদের নিজেদের হাতেই ছেড়ে দিয়েছেন। আয়াতের ক্রমে আগে আসে তাদের না-চাওয়া, পরে আসে আটকে দেওয়া। শব্দের ক্রম নিয়ে এটুকু আমাদের নিজেদের কথা, এতে কোনো মীমাংসা হয় না। তাকদীর আর মানুষের ইচ্ছা কীভাবে মেলে, সে প্রশ্ন এ আয়াতের চেয়ে বড়। এখানে পড়া তাফসীরগুলো সে তর্কে যায় না। তারা দুটো কথাই একসঙ্গে ধরে রাখে: হুকুম বহাল ছিল, আর সাহায্য দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Told Them to Sit?",
+          "bn": "বসে থাকতে বলল কে"
+        },
+        "p": [
+          {
+            "en": "Wa-qila uq'udu: and it was said, sit. The verb hides its speaker, and the commentators offer several. They said it to each other: al-Baghawi and al-Qurtubi both give this first. Al-Baghawi's second view is that it was cast into their hearts. Al-Qurtubi's second is that the Prophet ﷺ said it, and that this is the leave mentioned earlier. His third: he ﷺ said it in displeasure, and they took the outward wording and said, he has given us leave. His fourth: the phrase stands for being left without help, Allah having placed the sitting in their hearts. Neither argues for one view over the rest.",
+            "bn": "ওয়া কীলাক উদূ: আর বলা হলো, বসে থাকো। কে বলল, ক্রিয়াটি তা লুকিয়ে রাখে। তাফসীরকারেরা কয়েকটি উত্তর দেন। তারা একে অপরকে বলেছিল, বাগাভী ও কুরতুবী দুজনেই এটা আগে আনেন। বাগাভীর দ্বিতীয় মত, কথাটা তাদের অন্তরে ঢেলে দেওয়া হয়েছিল। কুরতুবীর দ্বিতীয় মত, কথাটা নবী ﷺ-এর, আর এটাই আগে উল্লেখ করা সেই অনুমতি। তৃতীয় মত, তিনি ﷺ অসন্তুষ্ট হয়ে বলেছিলেন, আর তারা কথার বাইরের রূপটুকু ধরে বলল, আমাদের অনুমতি মিলে গেছে। চতুর্থ মত, এ হলো সাহায্যহীন ছেড়ে দেওয়ার প্রকাশ: আল্লাহ তাদের অন্তরে বসে থাকাটা ঢেলে দিলেন। কোনো একটি মতের পক্ষে দুজনের কেউ যুক্তি দেননি।"
+          },
+          {
+            "en": "The leave itself, and the pardon that opens the verse about it, belong to 9:43 and are told there. The third view is worth a second look for what it says about the listeners. On it, they heard words spoken in displeasure, kept the permission and dropped the displeasure. Anyone can slip into that way of listening, taking from a hard answer only the part that suits.",
+            "bn": "অনুমতির ঘটনা, আর যে ক্ষমা দিয়ে সে আয়াত শুরু হয়, তা ৯:৪৩ আয়াতের কথা, সেখানেই বলা আছে। তৃতীয় মতটা আরেকবার দেখার মতো, শ্রোতাদের জন্য। এই মতে তারা শুনেছিল অসন্তোষে বলা কিছু কথা। অনুমতিটুকু রেখে অসন্তোষটুকু ফেলে এসেছিল। এভাবে শোনার ভুল যে কারও হতে পারে: কঠিন এক জবাব থেকে শুধু নিজের সুবিধার অংশটুকু তুলে নেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Sit by Right",
+          "bn": "যাদের বসে থাকায় দোষ নেই"
+        },
+        "p": [
+          {
+            "en": "Ma'a l-qa'idin: with those who sit. At-Tabari: the sick, the weak who find nothing to spend, and women and children. Al-Baghawi: the sick and the chronically disabled, or, in a view he adds, women and children. Al-Qurtubi: people with an affliction, the blind, the disabled, women and children. As-Sa'di: women and the excused. None of them is blamed here, and 9:91 lifts the blame from the weak, the sick and the poor in plain words. The rebuke rests on able men who took a place among people whose staying was no fault. In 9:86 men of means ask for this same seat by name.",
+            "bn": "মাআল কাইদীন: বসে থাকা লোকদের সঙ্গে। তাবারীর তালিকায় আছে অসুস্থ মানুষ, খরচ করার মতো কিছু না পাওয়া দুর্বল মানুষ, নারী ও শিশু। বাগাভী বলেন অসুস্থ আর দীর্ঘদিনের অক্ষম, আর আরেকটি মতে নারী ও শিশু। কুরতুবী বলেন কষ্টে থাকা মানুষ, অন্ধ, অক্ষম, নারী ও শিশু। সা'দী বলেন নারী আর ওজরওয়ালারা। এঁদের কারও উপর এখানে কোনো দোষ নেই। দুর্বল, অসুস্থ আর নিঃস্বদের থেকে ৯:৯১ স্পষ্ট ভাষায় দোষ তুলে নেয়। তিরস্কার সেই সামর্থ্যবান লোকদের, যারা এই নির্দোষ মানুষদের কাতারে গিয়ে বসল। ৯:৮৬ আয়াতে সচ্ছল লোকেরা নাম ধরে এই আসনটাই চায়।"
+          },
+          {
+            "en": "In Sahih al-Bukhari (4423), on the way back from Tabuk, the Prophet ﷺ said that some people in Madinah had been with the army on every stretch of the road, held back by an excuse. The wording is in the reflection on 9:91, and none of the commentaries read here brings it to this verse. Its verb for held back, habasa, is the one al-Baghawi and al-Qurtubi use to explain thabbatahum; the link is ours. So two people could sit in the same town, one held by an excuse yet with the marchers, the other never having wanted the road.",
+            "bn": "সহীহ বুখারীতে (৪৪২৩) আছে, তাবুক থেকে ফেরার পথে নবী ﷺ জানালেন, মদীনায় এমন কিছু লোক আছে যারা পুরো পথেই বাহিনীর সঙ্গে ছিল, ওজর তাদের আটকে রেখেছিল। হাদীসের ভাষা আছে ৯:৯১ আয়াতের আলোচনায়। এখানে পড়া কোনো তাফসীর হাদীসটি এ আয়াতে আনেনি। এতে আটকে রাখার শব্দটি হাবাসা, আর সাব্বাতাহুম বোঝাতে বাগাভী ও কুরতুবী এ শব্দটিই ব্যবহার করেছেন। যোগসূত্রটা আমাদের টানা। তাই একই শহরে দুজন মানুষ বসে থাকতে পারেন। একজন ওজরে আটকা পড়েও পথিকদের সঙ্গে। আরেকজন পথটা কখনো চায়ইনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Alarm Set the Night Before",
+          "bn": "আগের রাতে দেওয়া অ্যালার্ম"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an draws from the verse a principle for every matter of excuses. An excuse is accepted from someone who was ready to carry out the order and was then stopped by some mishap. A person has got ready for the Friday prayer and is about to go when something prevents him: his excuse is sound, and Allah grants him the full reward of his worship. Another prepared nothing, and an obstacle happened to turn up later: he is holding a pretext. The obstacle may be the same; the difference lies in the hour before it.",
+            "bn": "মাআরিফুল কুরআন আয়াতটি থেকে এমন এক নীতি বের করে, যা ওজরের সব ব্যাপারেই খাটে। যে হুকুম মানতে তৈরি ছিল, তারপর হঠাৎ কোনো ঘটনায় আটকে গেল, তার ওজর মেনে নেওয়া যায়। কেউ জুমার জন্য সব গুছিয়ে বেরোতে যাচ্ছেন, এমন সময় কোনো বাধা এসে পড়ল। তাঁর ওজর সঙ্গত, আর আল্লাহ তাঁকে তাঁর ইবাদতের পুরো সওয়াব দেন। আরেকজন কোনো প্রস্তুতিই নেয়নি, পরে ঘটনাচক্রে একটা বাধা জুটে গেল। তার হাতে আছে কেবল অজুহাত। দুজনের বাধাটা হুবহু একও হতে পারে। তফাত তার আগের সময়টুকুতে।"
+          },
+          {
+            "en": "Its second example is Fajr. Someone sets an alarm, or asks another person to wake him; the arrangement fails and the prayer is missed. Ma'arif compares a night on a journey when the Prophet ﷺ had one person stay awake to wake the rest. Sleep overcame the watcher too, and they rose after sunrise. He ﷺ consoled them that there is no negligence in sleep. Sahih Muslim has such a night at 680 and the reply at 681, both told in the reflection on 15:42; they concern prayer, not this verse. The waking failed, but the arrangement had been made, and that is where Ma'arif rests the excuse.",
+            "bn": "দ্বিতীয় উদাহরণ ফজরের। কেউ অ্যালার্ম দিলেন, বা কাউকে ডেকে দিতে বললেন। ব্যবস্থাটা কাজ করল না, নামাজ ছুটে গেল। মাআরিফ এর পাশে রাখে এক সফরের রাত। নবী ﷺ একজনকে জেগে থেকে সবাইকে ডেকে দেওয়ার দায়িত্ব দিয়েছিলেন। তাঁকেও ঘুম পেয়ে বসল, সবাই উঠলেন সূর্য ওঠার পর। নবী ﷺ সান্ত্বনা দিয়ে জানালেন, ঘুমে কোনো অবহেলা নেই। সহীহ মুসলিমে এমন এক রাতের কথা আছে ৬৮০ নম্বরে, আর জবাবটি ৬৮১ নম্বরে। দুটিই বলা আছে ১৫:৪২ আয়াতের আলোচনায়। এগুলো নামাজ নিয়ে, এ আয়াত নিয়ে নয়। জাগানোটা বিফল হয়েছিল, কিন্তু ব্যবস্থা নেওয়া ছিল। মাআরিফ ওজরটিকে দাঁড় করায় এখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No One Else's Bag to Search",
+          "bn": "অন্যের থলে খোঁজার অধিকার নেই"
+        },
+        "p": [
+          {
+            "en": "A verse like this is easily turned outward, so its limits need stating. It describes the hypocrites who stayed back from one campaign, and it licenses nothing against any living person or community. It gives no one the right to weigh another person's excuse, or to call anyone a hypocrite for not seeming prepared. Allah knew what was in those men. We see only that someone did not come, and seldom know why. Nor is the verse a warrant for any political or military cause of our own day. None of the commentaries read here attaches a hadith to it as its occasion.",
+            "bn": "এমন আয়াত সহজেই অন্যের দিকে ঘুরিয়ে ধরা যায়, তাই এর সীমা বলে দেওয়া দরকার। আয়াতটি একটি অভিযান থেকে পিছিয়ে থাকা মুনাফিকদের বর্ণনা দেয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। অন্যের ওজর মাপার, কিংবা তৈরি মনে হয়নি বলে কাউকে মুনাফিক ডাকার অধিকার এতে কারও নেই। ওই লোকদের ভেতরে কী ছিল, আল্লাহ জানতেন। আমরা দেখি শুধু একজন আসেননি, কেন আসেননি তা জানি কমই। আমাদের সময়ের কোনো রাজনৈতিক বা সামরিক উদ্দেশ্যের সনদও এ আয়াত নয়। এখানে পড়া কোনো তাফসীর এর নাজিলের উপলক্ষ হিসেবে কোনো হাদীস আনেনি।"
+          },
+          {
+            "en": "My own bag remains. An intention can feel complete while it is still only a thought, and this verse looks for the first thing laid on the floor: the alarm set, the fare put aside, the message sent to the relative I mean to visit. The other half is harder: in at-Tabari's picture a good road grows heavy and a house grows light. When that happens to me, I can ask: O Allah, make me want what You love, help me get ready for it, and do not leave me to my own heaviness. The wording is built from this verse; it is not a Sunnah du'a.",
+            "bn": "বাকি থাকে আমার নিজের থলে। নিয়ত শুধু মনে থাকতেই তা পূর্ণ মনে হতে পারে। এ আয়াত খোঁজে মেঝেতে রাখা প্রথম জিনিসটা: ঠিক করে রাখা অ্যালার্ম, আলাদা করে রাখা ভাড়ার টাকা, যে আত্মীয়কে দেখতে যাব তাঁকে পাঠানো খবর। অন্য দিকটা আরও কঠিন। তাবারীর আঁকা ছবিতে ভালো একটা পথ ভারী হয়ে ওঠে, ঘর হয়ে যায় হালকা। আমার বেলায় এমন হলে আমি চাইতে পারি: হে আল্লাহ, আপনি যা ভালোবাসেন তা আমাকে চাইতে দিন, তার জন্য তৈরি হতে সাহায্য করুন, আর আমাকে আমার এই ভারের হাতে ছেড়ে দেবেন না। কথাগুলো এ আয়াত থেকে সাজানো, সুন্নাহর কোনো দোয়া নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "9:47": {
     "sections": [
       {
