@@ -62453,6 +62453,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold what Allah has promised as already certain, leave its hour to Him, and spend the wait preparing instead of doubting, mocking or demanding.",
     "lessonBn": "আল্লাহর ওয়াদাকে ঘটে যাওয়া সত্যের মতো নিশ্চিত জানুন, তার সময় তাঁর হাতে ছেড়ে দিন। অপেক্ষার দিনগুলো সন্দেহ, ঠাট্টা বা দাবিতে নয়, প্রস্তুতিতে কাটান।"
+  },
+  "13:14": {
+    "reflectionEn": "A thirsty man holds out his two palms to water. He may call it, point to it, wait for it. It does not come to his mouth, and it never will, because water does not answer. The verse sets this picture beside those who called on idols instead of Allah. But it does not begin with the thirsty man. It begins with the call that is never wasted: to Him belongs the call of truth. I know the thirst. I want safety, forgiveness, a way out of something. Where do my hands go first? People can help me, and I may ask them, but none of them owns what I need. Let me use the means I have, and let my heart call on the One who hears.",
+    "reflectionBn": "পিপাসায় কাতর একজন মানুষ পানির দিকে দুই হাতের তালু বাড়িয়ে রেখেছে। সে পানিকে ডাকতে পারে, ইশারা করতে পারে, অপেক্ষায় থাকতে পারে। পানি তার মুখে আসে না, কোনোদিন আসবেও না। পানি তো কারও ডাকে সাড়া দেয় না। যারা আল্লাহকে ছেড়ে মূর্তিকে ডাকত, আয়াত তাদের পাশে এই ছবিটা রাখে। তবে আয়াতের শুরু পিপাসার্ত লোকটিকে দিয়ে নয়। শুরু সেই ডাক দিয়ে, যা কখনো বিফলে যায় না: সত্যের ডাক তাঁরই। পিপাসাটা আমার চেনা। আমি নিরাপত্তা চাই, মাফ চাই, কোনো একটা বিপদ থেকে বেরোনোর পথ চাই। আমার হাত সবার আগে কোন দিকে যায়? মানুষ আমাকে সাহায্য করতে পারে, তাদের কাছে চাইতেও পারি। কিন্তু আমার যা দরকার, তার মালিক তারা কেউ নয়। হাতের কাছে যে উপায় আছে তা কাজে লাগাই, আর মন ডাকুক তাঁকেই, যিনি শোনেন।",
+    "pointsEn": [
+      "When something frightens me, whom does my heart turn to first, before I reach for the phone?",
+      "What have I been waiting to receive from something that has no power to give it?",
+      "When did I last ask Allah for one thing, with nobody else in my mind as its giver?",
+      "Which means has Allah already put in my hands that I leave unused while I wait?",
+      "Do I call on Him only in danger, or also on a quiet, ordinary day?"
+    ],
+    "pointsBn": [
+      "কোনো কিছুতে ভয় পেলে, ফোন হাতে নেওয়ারও আগে, আমার মন সবার আগে কার দিকে ফেরে?",
+      "যার দেওয়ার কোনো ক্ষমতাই নেই, তার কাছ থেকে কী পাওয়ার আশায় আমি বসে আছি?",
+      "দেনেওয়ালা হিসেবে আর কারও কথা মনে না রেখে শেষ কবে আল্লাহর কাছে একটা জিনিস চেয়েছি?",
+      "আল্লাহ কোন উপায়টা আগেই আমার হাতে দিয়ে রেখেছেন, অথচ আমি তা কাজে না লাগিয়ে শুধু অপেক্ষা করছি?",
+      "আমি কি শুধু বিপদে পড়লেই তাঁকে ডাকি, নাকি শান্ত, সাধারণ দিনেও?"
+    ],
+    "lessonEn": "Take your need to Allah first, for the true call belongs to Him; use the means He gives you, and do not expect from them what only He can give.",
+    "lessonBn": "নিজের প্রয়োজন সবার আগে আল্লাহর কাছে তুলে ধরুন, কারণ সত্যের ডাক তাঁরই। তিনি যে উপায় দিয়েছেন তা কাজে লাগান, কিন্তু যা শুধু তিনিই দিতে পারেন, উপায়ের কাছে তা আশা করবেন না।"
   }
 };
 

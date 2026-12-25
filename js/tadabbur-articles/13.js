@@ -1227,6 +1227,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "13:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "To Him Before Anyone Else",
+          "bn": "সবার আগে তাঁর কথা"
+        },
+        "p": [
+          {
+            "en": "Lahu da'watu l-haqq: to Him belongs the call of truth. The verse goes on: those they call upon besides Him answer them with nothing, except as one who stretches his two palms toward water for it to reach his mouth, and it will not reach it; and the call of the disbelievers is only astray. Al-Muyassar and as-Sa'di both add the word wahdahu, alone, to the opening: this call is for Allah and for no one else.",
+            "bn": "লাহু দা'ওয়াতুল হাক্ক: সত্যের ডাক তাঁরই। আয়াত এরপর বলে, তাঁকে ছাড়া যাদের তারা ডাকে, তারা কোনো কিছু দিয়েই সাড়া দেয় না। ব্যাপারটা কেবল সেই লোকের মতো, যে পানির দিকে দুই হাতের তালু বাড়িয়ে রাখে যেন পানি তার মুখে পৌঁছায়, অথচ তা পৌঁছানোর নয়। আর কাফিরদের ডাক তো কেবল ভ্রষ্টতার মধ্যেই। শুরুর কথাটির ব্যাখ্যায় মুয়াসসার ও সা'দী দুজনেই একটি শব্দ যোগ করেন: ওয়াহদাহু, একমাত্র। এ ডাক শুধু আল্লাহর জন্য, আর কারও জন্য নয়।"
+          },
+          {
+            "en": "Before a word is said about idols, the verse says where calling belongs. At-Tabari paraphrases: to Allah, from His creation, belongs the true call. He also explains the grammar. Da'wat al-haqq looks like a noun owning another noun, yet the call is itself the truth, just as 12:109 joins dar, home, to al-akhira, the Hereafter, though the home is the Hereafter. So the phrase tells us what kind of call this is: a true call.",
+            "bn": "মূর্তির কথা ওঠার আগেই তাহলে আয়াত জানিয়ে দেয়, ডাক আসলে কার প্রাপ্য। তাবারী কথাটা এভাবে বুঝিয়ে বলেন: সৃষ্টির কাছ থেকে সত্য ডাক আল্লাহরই পাওনা। শব্দের গাঁথুনিও তিনি খুলে দেন। দা'ওয়াতুল হাক্ক শুনলে মনে হয় এক শব্দ আরেক শব্দের মালিকানায়। আসলে ডাকটাই এখানে সত্য। ১২:১০৯ আয়াতেও তেমনি দার, মানে ঘর, জুড়ে আছে আখিরাতের সঙ্গে, অথচ সেই ঘরটাই আখিরাত। তাই কথাটা বলে দেয় ডাকটা কেমন: সত্য ডাক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Makes a Call True",
+          "bn": "কোন ডাক সত্যের ডাক"
+        },
+        "p": [
+          {
+            "en": "What is this true call? The oldest answers are short. Ibn 'Abbas (RA) and Qatada said: la ilaha illa-llah, there is no god but Allah, and Ibn Kathir has the same from Muhammad ibn al-Munkadir through Malik. At-Tabari reads it so too: the true call means tawhid, the oneness of Allah, and the testimony that there is no god but Him. He also quotes Ibn Zayd: these words suit no one but Allah, and it may not be said that so-and-so is the god of such-and-such a people. Al-Muyassar likewise has the call of tawhid.",
+            "bn": "এই সত্য ডাক কী? সবচেয়ে পুরোনো জবাবগুলো ছোট। ইবন আব্বাস (রাঃ) ও কাতাদা বলেছেন: লা ইলাহা ইল্লাল্লাহ, আল্লাহ ছাড়া কোনো ইলাহ নেই। ইবন কাসীর মালিকের সূত্রে মুহাম্মদ ইবনুল মুনকাদির থেকেও একই কথা এনেছেন। তাবারীও এভাবেই বোঝেন: সত্য ডাক মানে তাওহীদ, আল্লাহর একত্ব, আর এই সাক্ষ্য যে তিনি ছাড়া কোনো ইলাহ নেই। তিনি ইবন যায়দের কথাও উদ্ধৃত করেন: এ বাক্য আল্লাহ ছাড়া আর কারও বেলায় সাজে না, আর অমুক লোক অমুক গোষ্ঠীর ইলাহ, এমন কথা বলা চলে না। মুয়াসসারেও এটি তাওহীদের ডাক।"
+          },
+          {
+            "en": "Others hear the act of calling in it. Al-Hasan reasoned that Allah is the Truth, so calling on Him is the call of truth. Another view, unnamed in al-Baghawi and given by al-Qurtubi to some later scholars, is sincerity in du'a; purely sincere du'a, al-Baghawi adds, is for Allah alone. A third is calling on Him in fear, when none but He is called, as in 17:67, on danger at sea. Al-Mawardi, in al-Qurtubi, finds this closest to the context, since the verse goes on to those who call on others.",
+            "bn": "অন্যরা এখানে সরাসরি ডাকার কাজটাই শোনেন। হাসানের যুক্তি: আল্লাহই সত্য, তাই তাঁকে ডাকাই সত্যের ডাক। আরেকটি মত হলো দোয়ায় ইখলাস। বাগাভী এ মতের কারও নাম নেননি, কুরতুবী একে বলেন পরবর্তী যুগের কিছু আলেমের কথা। বাগাভী যোগ করেন, খাঁটি দোয়া কেবল আল্লাহর জন্যই হয়। তৃতীয় মত, ভয়ের সময় তাঁকে ডাকা, কারণ তখন তিনি ছাড়া কাউকে ডাকা হয় না। সাগরের বিপদ নিয়ে ১৭:৬৭ আয়াতে যেমন আছে। কুরতুবীর বর্ণনায় মাওয়ার্দী এ মতকেই প্রসঙ্গের সবচেয়ে কাছের বলেন, কারণ আয়াত এরপরই বলে তাদের কথা, যারা অন্যকে ডাকে।"
+          },
+          {
+            "en": "As-Sa'di holds several of these together. For him the true call is worshipping Allah alone, with both kinds of du'a kept purely for Him, the du'a of worship and the du'a of asking. He lists what should be turned to Him: du'a, fear, hope, love, longing, awe and turning back, because His godhood is true and any other is false. The readings stand side by side here, and no choice is made between them. What they share is the direction of the call.",
+            "bn": "সা'দী এর কয়েকটিকে এক জায়গায় ধরেন। তাঁর কাছে সত্য ডাক মানে একমাত্র আল্লাহর ইবাদত, আর দুই রকম দোয়াই তাঁর জন্য খাঁটি রাখা: ইবাদতের দোয়া আর চাওয়ার দোয়া। কী কী তাঁর দিকে ফেরাতে হবে, তার তালিকাও তিনি দেন: দোয়া, ভয়, আশা, ভালোবাসা, আগ্রহ, সমীহ আর তাঁর দিকে ফিরে আসা। কারণ তাঁর ইলাহ হওয়াই সত্য, অন্য কারও ইলাহ হওয়া বাতিল। ব্যাখ্যাগুলো এখানে পাশাপাশি রইল, কোনোটিকে বেছে নেওয়া হলো না। সবগুলোর মিল এক জায়গায়: ডাকটা কোন দিকে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hands That Fall Short",
+          "bn": "যে হাত নাগাল পায় না"
+        },
+        "p": [
+          {
+            "en": "Walladhina yad'una min dunihi: and those they call upon besides Him. At-Tabari takes them to be the gods the idolaters called lords; al-Qurtubi and al-Baghawi say idols. Min dunihi, at-Tabari adds, means that these gods fall short of Him, and that none may be god but Allah, the One, the Prevailing. For this sense of dun he quotes a poet answering a threat: your hands will surely fall short of me (our translation). A few words later, the verse itself shows a pair of hands falling short.",
+            "bn": "ওয়াল্লাযীনা ইয়াদ'ঊনা মিন দূনিহি: আর তাঁকে ছাড়া যাদের তারা ডাকে। তাবারীর মতে এরা সেই সব উপাস্য, মুশরিকরা যাদের রব বলত। কুরতুবী ও বাগাভী বলেন মূর্তি। তাবারী আরও বলেন, মিন দূনিহি কথাটার মানে, এসব উপাস্য তাঁর তুলনায় খাটো। একমাত্র ও প্রবল আল্লাহ ছাড়া কারও ইলাহ হওয়া চলে না। দূন শব্দের এই অর্থের জন্য তিনি এক কবির কথা আনেন, যিনি হুমকির জবাবে বলেছিলেন: তোমার হাত আমার নাগাল পাবেই না (আমাদের অনুবাদ)। কয়েক শব্দ পরে আয়াত নিজেই দেখায় এমন দুটি হাত, যা নাগাল পায় না।"
+          },
+          {
+            "en": "La yastajibuna lahum bi-shay': they answer them with nothing. At-Tabari fills in the nothing: nothing the callers want, whether a benefit or the pushing away of harm. As-Sa'di: neither little nor much, neither of this world nor of the next. Al-Qurtubi says they neither answer the du'a nor hear the cry. The reflection on 7:194 follows this verb of answering through several surahs. Here the verse does something else with it: it allows one exception, and the exception turns out to be a picture.",
+            "bn": "লা ইয়াসতাজীবূনা লাহুম বিশাইয়িন: তারা কোনো কিছু দিয়েই সাড়া দেয় না। এই 'কোনো কিছু' কী, তাবারী তা বলে দেন: যারা ডাকে তারা যা চায়, উপকার হোক বা ক্ষতি ঠেকানো। সা'দী বলেন, অল্পও নয়, বেশিও নয়, দুনিয়ার কিছুও নয়, আখিরাতের কিছুও নয়। কুরতুবীর কথায়, তারা দোয়ার জবাবও দেয় না, ডাক শোনেও না। সাড়া দেওয়ার এই ক্রিয়া কয়েকটি সূরায় কীভাবে এসেছে, ৭:১৯৪ আয়াতের আলোচনায় তা আছে। এখানে আয়াত অন্য কাজ করে। একটা ব্যতিক্রম রাখে, আর সেই ব্যতিক্রমটাই হয়ে ওঠে এক ছবি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Far Water, a Ropeless Well",
+          "bn": "দূরের পানি, রশিহীন কুয়া"
+        },
+        "p": [
+          {
+            "en": "Illa ka-basiti kaffayhi ila l-ma': except like one who stretches his palms toward the water. Most of the commentators see a thirsty man, and then place him differently. Mujahid has him call the water with his tongue and point to it with his hand, and it never comes. Al-Qurtubi, passing this on, gives the reason: water does not answer. Al-Muyassar, too, has him reach for it from afar, and as-Sa'di says it is the force of his thirst that makes him stretch out hands that cannot reach.",
+            "bn": "ইল্লা কাবাসিতি কাফফাইহি ইলাল মা: কেবল সেই লোকের মতো, যে পানির দিকে দুই তালু বাড়িয়ে দেয়। বেশির ভাগ তাফসীরকার এখানে একজন পিপাসার্ত মানুষকে দেখেন, তবে তাকে দাঁড় করান আলাদা আলাদা জায়গায়। মুজাহিদের ছবিতে সে মুখে পানিকে ডাকে, হাতে ইশারা করে, কিন্তু পানি কখনো আসে না। কুরতুবী এ কথা এনে কারণটা বলেন: পানি সাড়া দেয় না। মুয়াসসারেও সে দূর থেকে হাত বাড়ায়। সা'দী বলেন, পিপাসার তীব্রতাই তাকে হাত বাড়াতে বাধ্য করে, যদিও সে হাত পৌঁছানোর নয়।"
+          },
+          {
+            "en": "In another report the water lies down a well. Al-Baghawi gives it from 'Ata': a thirsty man sits at the edge and stretches his hand in. His hand does not get down to the water, and the water does not come up to him, so neither stretching nor calling helps him. Al-Qurtubi relays al-Farra', who held that the water here means the well, the place where water is found, and that the man reaches into it without a rope.",
+            "bn": "আরেক বর্ণনায় পানি আছে কুয়ার নিচে। বাগাভী তা আনেন আতা থেকে: পিপাসার্ত এক লোক কুয়ার কিনারায় বসে ভেতরে হাত বাড়ায়। তার হাত নিচের পানি পর্যন্ত যায় না, পানিও উপরে তার কাছে ওঠে না। হাত বাড়ানো বা পানিকে ডাকা, কোনোটাতেই তার লাভ হয় না। কুরতুবী ফাররার মতও তুলে ধরেন। ফাররার কথা, এখানে পানি বলতে কুয়াই বোঝানো হয়েছে, কারণ কুয়াই পানির উৎস। লোকটি রশি ছাড়াই কুয়ায় হাত বাড়াচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Image, and Open Palms",
+          "bn": "পানিতে নিজের ছায়া, খোলা তালু"
+        },
+        "p": [
+          {
+            "en": "Another picture comes from Ibn 'Abbas (RA) through 'Ali ibn Abi Talha. This, he says, is a likeness of someone who associates others with Allah: a thirsty man who looks from afar at his own image in the water, wants to take hold of it and cannot. At-Tabari reports it as a separate view. In al-Qurtubi's telling the man has stretched his palm into the water, and it does not reach his mouth, because his guess was false and his imagining corrupt.",
+            "bn": "আরেকটি ছবি আসে ইবন আব্বাস (রাঃ) থেকে, আলী ইবন আবি তালহার সূত্রে। তিনি বলেন, আল্লাহর সঙ্গে যে অন্যকে শরীক করে, এ তারই দৃষ্টান্ত। সে যেন পিপাসার্ত এক লোক, যে দূর থেকে পানিতে নিজের ছায়া দেখছে। সেটা ধরতে চায়, কিন্তু পারে না। তাবারী একে আলাদা মত হিসেবে এনেছেন। কুরতুবীর বর্ণনায় লোকটি পানিতে হাত মেলে ধরেছে, তবু পানি তার মুখে পৌঁছায় না, কারণ তার ধারণা মিথ্যা আর কল্পনা ভুল।"
+          },
+          {
+            "en": "A second chain gives Ibn 'Abbas a different scene: a man whom thirst has brought close to death, his palms already in the water, and they do not reach his mouth. Al-Baghawi's version gives the reason: they are no use until he scoops with them, and the water will not come to his mouth while he keeps them spread. Qatada, in one report, likewise has palms held open and never closed. In another the man dies of thirst first, and so it is with whoever calls on an idol until death comes.",
+            "bn": "অন্য এক সূত্রে ইবন আব্বাস থেকে আসে ভিন্ন দৃশ্য। পিপাসায় লোকটি মরণের কাছাকাছি, দুই তালু পানিতেই রাখা, অথচ তা মুখ পর্যন্ত ওঠে না। বাগাভীর বর্ণনায় কারণটা আছে: আঁজলা ভরে না তুললে ওই হাত কোনো কাজে আসে না, আর তালু মেলে রাখলে পানি মুখে পৌঁছায় না। কাতাদার একটি বর্ণনাতেও তালু খোলাই থাকে, কখনো মুঠো হয় না। আরেক বর্ণনায় পানি পাওয়ার আগেই লোকটি পিপাসায় মারা যায়। যে মৃত্যু আসা পর্যন্ত মূর্তিকে ডেকে যায়, তার অবস্থাও তেমনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Fist Closed on Water",
+          "bn": "মুঠোয় ধরা পানি"
+        },
+        "p": [
+          {
+            "en": "The last picture comes from everyday speech. The Arabs, say at-Tabari and al-Qurtubi, have a likeness for anyone who strives after what he will not catch: he is like a man grasping water. Both quote a line of verse for it: so I came to be, of the love there was between her and me, like one who grasps water in the hand (our translation). At-Tabari explains why the likeness works: whoever closes his hand on water has nothing in his hand.",
+            "bn": "শেষ ছবিটি এসেছে মানুষের মুখের কথা থেকে। তাবারী ও কুরতুবী বলেন, নাগালে আসবে না এমন কিছুর পেছনে যে ছোটে, আরবরা তাকে বলে পানি মুঠো করা লোকের মতো। দুজনেই এর জন্য কবিতার একটি চরণ আনেন: তার আর আমার মধ্যে যে ভালোবাসা ছিল, তা থেকে আমার দশা হলো হাতের মুঠোয় পানি ধরা লোকের মতো (আমাদের অনুবাদ)। উপমাটা কেন খাটে, তাবারী তা বুঝিয়ে দেন: পানির উপর যে মুঠো বন্ধ করে, তার হাতে কিছুই থাকে না।"
+          },
+          {
+            "en": "Al-Baghawi opens with this as the meaning of the verse itself: the man stretches out his palms to grasp water, holds nothing, and none of it gets to his mouth. Al-Qurtubi lists it as one of three meanings, and Ibn Kathir passes it on with the words it was said. So one scene has come down in several forms: far-off water, a well, an image, open palms, a closed fist. No choice is made between them here. Ibn Kathir's summary is simple: the man gets no benefit from water that never arrives at his mouth.",
+            "bn": "বাগাভী শুরুই করেন এই অর্থ দিয়ে, আয়াতের মূল ব্যাখ্যা হিসেবে। লোকটি পানি মুঠোয় নিতে হাত বাড়ায়, হাতে কিছু থাকে না, মুখেও কিছু পৌঁছায় না। কুরতুবী একে তিনটি অর্থের একটি হিসেবে গোনেন, আর ইবন কাসীর আনেন 'বলা হয়' কথাটি দিয়ে। একই দৃশ্য তাহলে নানা রূপে আমাদের কাছে এসেছে: দূরের পানি, কুয়া, পানিতে নিজের ছায়া, খোলা তালু, বন্ধ মুঠো। কোনটা ঠিক, সে রায় এখানে দেওয়া হলো না। ইবন কাসীর সারকথাটা সহজ করে বলেন: যে পানি মুখে পৌঁছায় না, তা দিয়ে লোকটির কোনো উপকার হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer Hung on the Impossible",
+          "bn": "অসম্ভবের সঙ্গে বাঁধা জবাব"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi notices something left unsaid. The verse denies any answer, then says except like a man who stretches his palms. The full sense, he explains, is: except like the answer such a man is given, and the giver meant, though unnamed, is the water. So the idols are granted exactly as much of a reply as water gives to a pair of hands. Wa-ma huwa bi-balighihi he allows two ways: the water does not reach the mouth, or the mouth does not reach the water.",
+            "bn": "কুরতুবী এখানে একটা না-বলা কথা ধরিয়ে দেন। আয়াত প্রথমে সব সাড়া অস্বীকার করে, তারপর বলে, কেবল সেই লোকের মতো, যে হাত বাড়ায়। পুরো অর্থ তাঁর মতে এই: পানির দিকে হাত বাড়ানো লোকটি যেটুকু সাড়া পায়, কেবল সেটুকুর মতো। নাম না নেওয়া হলেও সেখানে সাড়া দেওয়ার কথা পানির। তাই মূর্তির ভাগে জবাব জোটে ঠিক ততটুকু, বাড়ানো হাতকে পানি যতটুকু দেয়। ওয়া মা হুয়া বিবালিগিহি কথাটির তিনি দুটি অর্থ খোলা রাখেন: পানি মুখে পৌঁছায় না, অথবা মুখ পানিতে পৌঁছায় না।"
+          },
+          {
+            "en": "As-Sa'di counts this among the finest of likenesses, because it compares the thing to an impossibility. What the man wants cannot happen, so neither can what is hoped for from those gods, and hanging a thing on the impossible is among the strongest ways to deny it. He cites 7:40, with its camel and its needle's eye, which has its own reflection. The callers are poor, he adds, and those they call on are poor as well, owning, in the words of 34:22, not an atom's weight.",
+            "bn": "সা'দীর চোখে এ অতি সুন্দর উপমাগুলোর একটি, কারণ এখানে তুলনা করা হয়েছে অসম্ভব এক ব্যাপারের সঙ্গে। লোকটি যা চায় তা হওয়ার নয়, ওই সব উপাস্যের কাছে যা আশা করা হয় তাও হওয়ার নয়। কোনো কিছু নাকচ করার সবচেয়ে জোরালো উপায়গুলোর একটি হলো তাকে অসম্ভবের সঙ্গে বেঁধে দেওয়া। তিনি ৭:৪০ আয়াতের উট আর সুইয়ের ছিদ্রের কথা আনেন, যার আলোচনা আলাদা করে আছে। তিনি আরও বলেন, যারা ডাকে তারা অভাবী, যাদের ডাকে তারাও অভাবী। ৩৪:২২ আয়াতের ভাষায়, অণু পরিমাণ কিছুরও মালিক তারা নয়।"
+          },
+          {
+            "en": "At-Tabari looks at the means. Calling on these gods helps as much as holding out bare palms helps, when the water is not lifted in a vessel and the man expects it to rise because he calls it and points to it. As-Sa'di looks at the goal. A means fails when its goal is false, so that worship and that calling fail with it. The worship of Allah, the true King, is itself true, and its benefit to the worshipper continues in this world and the next.",
+            "bn": "তাবারী দেখেন উপায়ের দিকটা। এসব উপাস্যকে ডেকে ততটুকুই লাভ, যতটুকু লাভ পাত্রে পানি না তুলে শুধু হাত বাড়িয়ে রাখায়। লোকটি ভাবে, ডাকলে আর ইশারা করলেই পানি উঠে আসবে। সা'দী দেখেন লক্ষ্যের দিকটা। লক্ষ্য বাতিল হলে তার উপায়ও বাতিল হয়, তাই সেই ইবাদত আর সেই ডাকও বৃথা যায়। আর আল্লাহ সত্য বাদশাহ, তাঁর ইবাদতও সত্য। তার উপকার ইবাদতকারীর সঙ্গে লেগে থাকে দুনিয়ায়, আখিরাতেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Astray, or Lost When Needed",
+          "bn": "বিপথে, নাকি দরকারের সময় উধাও"
+        },
+        "p": [
+          {
+            "en": "Wa-ma du'a'u l-kafirina illa fi dalal: and the call of the disbelievers is only in dalal. The commentators hear two things in that last word. At-Tabari hears straying: their calling on idols and gods has no uprightness or guidance in it, because it sets partners beside Allah. Al-Qurtubi begins there too, taking the call to mean their worship of idols. Then he adds a second view, that the call is lost to them and they find no way to it, as in 7:37, where those once called upon are gone.",
+            "bn": "ওয়া মা দু'আউল কাফিরীনা ইল্লা ফী দালাল: আর কাফিরদের ডাক কেবল 'দালাল'-এর মধ্যেই। শেষ শব্দটিতে তাফসীরকারেরা দুটি অর্থ শোনেন। তাবারী শোনেন পথ হারানো: মূর্তি ও উপাস্যদের তারা যে ডাকে, তাতে না আছে সোজা পথ, না আছে হেদায়েত, কারণ তা আল্লাহর সঙ্গে শরীক করা। কুরতুবীও সেখান থেকেই শুরু করেন, ডাক বলতে তিনি ধরেন তাদের মূর্তিপূজা। তারপর আনেন দ্বিতীয় মত: সেই ডাক তাদের কাছ থেকে হারিয়ে যায়, তার কোনো পথ তারা খুঁজে পায় না। যেমন ৭:৩৭ আয়াতে, একদিন যাদের ডাকা হতো তারা উধাও হয়ে যায়।"
+          },
+          {
+            "en": "Al-Baghawi takes this second sense: their calling on idols is lost to them when they need it, and he quotes 6:24, that what they used to invent was lost from them. He also relays, through ad-Dahhak from Ibn 'Abbas (RA), that the clause means the disbelievers' call on their Lord, since their voices are veiled from Allah. It stands here as that report, no more; whether a disbeliever's du'a may be answered is taken up in the reflections on 7:15 and 29:64. The same sentence returns at the end of 40:50.",
+            "bn": "বাগাভী এই দ্বিতীয় অর্থই নেন: মূর্তিকে তারা যে ডেকেছে, দরকারের সময় তা তাদের কাছ থেকে হারিয়ে যায়। তিনি ৬:২৪ আয়াতের শেষ কথাটি আনেন, তারা যা বানিয়ে বলত তা তাদের থেকে উধাও হয়ে গেল। দাহহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকে তিনি আরেকটি বর্ণনাও দেন: এখানে নিজেদের রবের কাছে কাফিরদের ডাকের কথা বলা হয়েছে, কারণ তাদের আওয়াজ আল্লাহর কাছ থেকে আড়াল করা। কথাটি এখানে শুধু সেই বর্ণনা হিসেবেই রইল। কাফিরের দোয়া কবুল হতে পারে কি না, সে আলোচনা আছে ৭:১৫ ও ২৯:৬৪ আয়াতে। একই বাক্য আবার ফিরে আসে ৪০:৫০ আয়াতের শেষে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Calling the One Who Can Answer",
+          "bn": "যিনি সাড়া দিতে পারেন, তাঁকে ডাকা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse, so none is brought. It does need saying where the verse stops. It describes people who called on idols as gods besides Allah, as the text describes them, and it licenses nothing against any living person or community. It is no measure for judging another Muslim's du'a and no label for any group. Its opening gives the reader enough to do with his own.",
+            "bn": "এখানে যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটি এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস আনেনি, তাই এখানেও কোনো হাদীস আনা হলো না। আয়াতের সীমাটা কোথায়, তা অবশ্য বলা দরকার। যারা আল্লাহর পাশাপাশি মূর্তিকে ইলাহ বলে ডাকত, আয়াত তাদের কথা বলে, নিজের ভাষায় যেভাবে বলেছে সেভাবেই। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। অন্য মুসলিমের দোয়া মাপার দাঁড়িপাল্লা এটি নয়, কোনো দলের গায়ে সাঁটার তকমাও নয়। নিজের দোয়া নিয়ে ভাবার জন্য আয়াতের শুরুটুকুই পাঠকের জন্য যথেষ্ট।"
+          },
+          {
+            "en": "That opening is full of hope. Before the stretched-out hands comes lahu: there is a call that is true, and it is His. In 2:186 He says that He is near, and that He answers the da'wa of the caller when he calls upon Him. It is the word that opens this verse, da'wa, now with its answer promised. The thirsty man was not wrong to be thirsty, or to hold out his hands. He held them out to something that could not hear.",
+            "bn": "সেই শুরুটুকু আশায় ভরা। বাড়ানো হাতের ছবির আগে আসে লাহু: একটা ডাক আছে যা সত্য, আর তা তাঁরই। ২:১৮৬ আয়াতে তিনি বলেন, তিনি কাছেই আছেন, আর কেউ তাঁকে ডাকলে তিনি তার দা'ওয়াতের, তার ডাকের, জবাব দেন। এ আয়াতের শুরুতেও সেই দা'ওয়াত শব্দটিই ছিল, ওখানে তার সঙ্গে জবাবের ওয়াদাও আছে। পিপাসার্ত লোকটির পিপাসা লাগা ভুল ছিল না, হাত বাড়ানোও না। সে হাত বাড়িয়েছিল এমন কিছুর দিকে, যা শুনতেই পায় না।"
+          },
+          {
+            "en": "So the task the verse leaves is a small one. When the thirst comes, for safety, for forgiveness, for a way through, notice where the hands go first. Take up the vessel, as at-Tabari's picture suggests, and use the means that Allah has given; then ask Him, for the vessel and the water are both His. O Allah, the true call belongs to You. Keep my heart from waiting on what cannot answer, and let me call on You in ease as I do in fear.",
+            "bn": "আয়াত তাই ছোট একটা কাজ রেখে যায়। যখন পিপাসা জাগে, নিরাপত্তার, মাফের, কোনো পথ খুঁজে পাওয়ার, তখন খেয়াল করুন হাত সবার আগে কোথায় যায়। তাবারীর ছবিটা যেমন ইশারা করে, পাত্রটা হাতে নিন, আল্লাহর দেওয়া উপায় কাজে লাগান। তারপর চান তাঁর কাছেই, কারণ পাত্রও তাঁর, পানিও তাঁর। হে আল্লাহ, সত্যের ডাক তোমারই। যা সাড়া দিতে পারে না, তার অপেক্ষায় আমার মনকে বসিয়ে রেখো না। ভয়ের সময় তোমাকে যেভাবে ডাকি, স্বস্তির সময়ও যেন সেভাবেই ডাকতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "13:15": {
     "sections": [
       {
