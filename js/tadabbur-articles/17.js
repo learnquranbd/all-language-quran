@@ -2527,6 +2527,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Answer for Empty Hands",
+          "bn": "খালি হাতের জবাব"
+        },
+        "p": [
+          {
+            "en": "Wa-imma tu'ridanna 'anhumu btigha'a rahmatin min rabbika tarjuha fa-qul lahum qawlan maysura: and if you turn away from them, seeking a mercy from your Lord that you hope for, then speak to them an easy word. Two verses earlier, 17:26 told the giver to hand over what is due. As-Sa'di explains how the two commands fit. The first is for the time of ability and means. When there is nothing, or spending is difficult just now, Allah commanded that people be sent back in a beautiful way.",
+            "bn": "ওয়া ইম্মা তু'রিদান্না আনহুমুবতিগাআ রাহমাতিম মির রাব্বিকা তারজূহা ফাকুল লাহুম কাওলাম মাইসূরা: তোমার রবের কাছ থেকে যে রহমতের আশা করছ তার খোঁজে যদি তাদের দিক থেকে মুখ ফেরাও, তবে তাদের সঙ্গে সহজ কথা বলো। দুই আয়াত আগে ১৭:২৬ বলেছিল যার যা হক তা দিয়ে দিতে। দুটি হুকুম কীভাবে মেলে, সা'দী তা বুঝিয়ে দেন। আগেরটি সামর্থ্য আর সচ্ছলতার সময়ের জন্য। আর যখন কিছুই নেই, কিংবা এ মুহূর্তে খরচ করা কঠিন, তখন আল্লাহর হুকুম হলো মানুষকে সুন্দরভাবে ফেরানো।"
+          },
+          {
+            "en": "Who are they? At-Tabari answers: the people whose rights I commanded you to give them, whenever you find a way to do so. Al-Qurtubi traces the word back to those already mentioned, parents, relatives, the poor and travellers, though he also relays 'Ata' al-Khurasani saying that this verse is not about parents. For most of the commentators read here, the verse handles one hard moment. The request is fair, the right is real, and the hand that should give is empty.",
+            "bn": "তারা কারা? তাবারীর জবাব: যাদের হক দিতে আমি তোমাকে হুকুম করেছি, যখনই তুমি দেওয়ার পথ পাও। কুরতুবী বলেন, কথাটা ফিরে যায় আগে যাদের নাম এসেছে তাদের দিকে: মা-বাবা, আত্মীয়, মিসকীন আর মুসাফির। তবে আতা আল-খুরাসানীর একটি কথাও তিনি আনেন, এ আয়াত মা-বাবার প্রসঙ্গে নয়। এখানে যেসব তাফসীর দেখা হয়েছে, তার বেশির ভাগের মতে আয়াতটি একটা কঠিন মুহূর্তের কথা বলছে। চাওয়াটা ন্যায্য, হকটাও সত্যি, অথচ যে হাত দেবে সেটাই খালি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Turned Face Says",
+          "bn": "ফেরানো মুখ কী বলে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi calls the verse a wondrous training and a gentle, finely made way of speaking, with which Allah singled out His Prophet ﷺ. Its sense, he says: do not turn away from them like someone who thinks little of them, while you are well off and able, and so deprive them. Turning away is allowed only when some inability comes up or some obstacle stands in the way. Even then you are hoping that Allah will open a door of good, so that you can help the asker.",
+            "bn": "কুরতুবীর ভাষায় আয়াতটি বিস্ময়কর এক আদব শিক্ষা, কোমল আর অপূর্ব এক কথা, যা আল্লাহ বিশেষভাবে তাঁর নবী ﷺ-কে বলেছেন। তিনি এর মর্ম বলেন এভাবে: সচ্ছল আর সমর্থ থেকেও তাদের তুচ্ছ ভেবে মুখ ফিরিয়ে নিয়ো না, তাতে তারা বঞ্চিত হবে। মুখ ফেরানো চলে শুধু তখনই, যখন সত্যিই কোনো অক্ষমতা দেখা দেয় বা কোনো বাধা এসে দাঁড়ায়। তখনও তুমি আশায় থাকো, আল্লাহ কল্যাণের দরজা খুলে দেবেন, আর সেই পথে তুমি সাহায্যপ্রার্থীর পাশে দাঁড়াতে পারবে।"
+          },
+          {
+            "en": "At-Tabari looks at the face itself. You turn it aside when they ask you for what you have no way to give, he says, out of shyness before them and mercy towards them. So the gesture can look cold from the outside and be the opposite within. That is why a word is needed. The person who has just asked cannot see the reason behind a lowered face. All they can see is that it turned.",
+            "bn": "তাবারী তাকান মুখের দিকেই। তিনি বলেন, তারা যখন এমন কিছু চায় যা দেওয়ার কোনো পথ তোমার নেই, তখন তুমি মুখ ফেরাও তাদের সামনে লজ্জায়, আর তাদের প্রতি দয়ায়। তাহলে বাইরে থেকে যা শীতল মনে হয়, ভেতরে তা ঠিক উল্টো হতে পারে। এ কারণেই মুখের কথাটা দরকার। যে মানুষ এইমাত্র কিছু চাইল, সে নামানো চোখের পেছনের কারণ দেখতে পায় না। সে শুধু দেখে, মুখটা ফিরে গেল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an describes an unusual moral training, given through the Prophet ﷺ to the whole Muslim community. If people in need come and you have nothing, and must turn away, even that should carry no air of indifference and nothing the other person could take as an insult. It should come with an open word about your inability. The first thing the verse protects, then, is the dignity of whoever asked.",
+            "bn": "মাআরিফুল কুরআন একে বলে অসাধারণ এক নৈতিক প্রশিক্ষণ, যা নবী ﷺ-এর মাধ্যমে পুরো মুসলিম উম্মাহকে দেওয়া হচ্ছে। অভাবী মানুষ এল, আপনার কাছে কিছু নেই, মুখ ফেরাতে আপনি বাধ্য। তখনও যেন তাতে উদাসীনতার ভাব না থাকে, এমন কিছু না থাকে যা সামনের মানুষটির কাছে অপমান মনে হয়। নিজের অপারগতার কথাটা খুলে বলতে হবে। তাহলে আয়াতটি সবার আগে যা রক্ষা করে, তা হলো যে চেয়েছে তার সম্মান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Provision Called a Mercy",
+          "bn": "রিযকের নাম যখন রহমত"
+        },
+        "p": [
+          {
+            "en": "The verse does not say that the giver is waiting for money. It says he is waiting for a mercy, and several early authorities explain which. Ibn 'Abbas (RA), in at-Tabari, says provision, and recites 43:32, where Allah asks whether it is they who share out the mercy of your Lord, and says that He has shared out their livelihood among them. There, too, mercy and livelihood stand side by side. Mujahid, 'Ikrima and Ibrahim all speak of waiting for provision, and 'Abida says seeking provision.",
+            "bn": "আয়াতটি বলছে না যে দাতা টাকার অপেক্ষায় আছে। বলছে, সে এক রহমতের অপেক্ষায় আছে। কোন রহমত, তা প্রথম যুগের কয়েকজন মুফাসসির বলে দেন। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, রিযক। তারপর তিনি পড়েন ৪৩:৩২ আয়াত। সেখানে আল্লাহ জিজ্ঞেস করেন, তোমার রবের রহমত কি তারাই বণ্টন করে? আর জানান, তাদের জীবিকা তাদের মাঝে তিনিই বণ্টন করেছেন। রহমত আর জীবিকা সেখানেও পাশাপাশি। মুজাহিদ, ইকরিমা আর পূর্বসূরি আলেম ইবরাহীম, সবাই বলেন রিযকের অপেক্ষার কথা। আবীদা বলেন, রিযকের খোঁজ।"
+          },
+          {
+            "en": "At-Tabari puts it together: you are waiting for provision from your Lord and hoping that He will make it easy for you, so do not make them despair. The wording changes how an empty hand looks. What has not yet arrived is already called a mercy. It is from your Lord, and tarjuha, you hope for it, fills the waiting with hope. So the asker is not standing before a man whose door has closed. Both of them are waiting at a door.",
+            "bn": "তাবারী সব মিলিয়ে বলেন: তুমি রবের কাছ থেকে রিযকের অপেক্ষায় আছ, আশা করছ তিনি তোমার জন্য তা সহজ করে দেবেন, তাই তাদের নিরাশ কোরো না। এ শব্দগুলো খালি হাতের চেহারাটাই বদলে দেয়। যা এখনো আসেনি, তার নাম আগেই রহমত। তা আসবে তোমার রবের কাছ থেকে। আর তারজূহা, তুমি তার আশা করছ, এই কথাটি অপেক্ষাকে আশায় ভরে দেয়। তাহলে সাহায্যপ্রার্থী এমন কারও সামনে দাঁড়িয়ে নেই, যার দরজা বন্ধ হয়ে গেছে। দুজনেই আসলে এক দরজার সামনে অপেক্ষা করছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Waiting That Is Already Worship",
+          "bn": "অপেক্ষাও যখন ইবাদত"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws out something easy to pass over. It is part of Allah's gentleness to His servants, he says, that He told them to wait for mercy and provision from Him, because that waiting is worship. The promise is worship too. When people promise charity and kindness for the day things become easy, he calls it an act of worship present now, since intending a good deed is itself a good deed.",
+            "bn": "সহজে চোখ এড়িয়ে যায় এমন একটা কথা সা'দী তুলে আনেন। তিনি বলেন, বান্দাদের প্রতি এ আল্লাহর কোমলতা যে তিনি তাদের বলেছেন তাঁর কাছ থেকে রহমত আর রিযকের অপেক্ষায় থাকতে, কারণ সেই অপেক্ষাই ইবাদত। ওয়াদাটাও ইবাদত। সহজ দিন এলে দান আর ভালো কিছু করব, মানুষ যখন এ ওয়াদা করে, সা'দীর কাছে তা এখনকারই ইবাদত, কারণ নেক কাজের নিয়তও নেকি।"
+          },
+          {
+            "en": "He names no hadith here, but the principle matches one in Sahih al-Bukhari (6491), told in the reflection on 6:160: a good deed that a person intends and does not get to do is still written with Allah as a complete good deed. As-Sa'di then turns the point into advice. Do the good you can, and intend the good you cannot yet do, so that you are rewarded for it. And perhaps, he adds, Allah will make things easy for a person because of his hope.",
+            "bn": "এখানে তিনি কোনো হাদীসের নাম নেননি। তবে কথাটা মিলে যায় সহীহ বুখারীর (৬৪৯১) এক হাদীসের সঙ্গে, যা ৬:১৬০ আয়াতের আলোচনায় আছে: কেউ নেক কাজের নিয়ত করল কিন্তু করা হয়ে উঠল না, তবু আল্লাহর কাছে তা পূর্ণ একটি নেকি হিসেবে লেখা হয়। এরপর সা'দী কথাটাকে উপদেশে নিয়ে আসেন। যে ভালো কাজ করার সামর্থ্য আছে তা করুন, আর যা এখনো পারছেন না তার নিয়ত রাখুন, তাতেও সওয়াব পাবেন। তিনি আরও বলেন, হয়তো আশার কারণেই আল্লাহ মানুষের জন্য পথ সহজ করে দেবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Soft Word, Promise, Prayer, Excuse",
+          "bn": "নরম কথা, ওয়াদা, দু'আ, ওজর"
+        },
+        "p": [
+          {
+            "en": "What is an easy word? Al-Qurtubi derives maysur from yusr, ease, and says it means soft, gentle and pleasant. Al-Hasan says: say to them something soft and easy. 'Ikrima, in one report, needs a single word, gentleness, and Sa'id says something kind and fair. At-Tabari sets it against harsh speech and recalls 93:10, which forbids repulsing the one who asks.",
+            "bn": "সহজ কথা কোনটি? কুরতুবী বলেন, মাইসূর এসেছে ইউসর বা সহজতা থেকে, অর্থ নরম, কোমল, শুনতে ভালো লাগে এমন কথা। আল-হাসান বলেন: তাদের নরম আর সহজ কিছু বলো। এক বর্ণনায় ইকরিমা সেরে দেন একটি শব্দেই, কোমলতা। সাঈদ বলেন, ভালো ও সঙ্গত কথা। তাবারী একে রাখেন রূঢ় কথার বিপরীতে, আর মনে করিয়ে দেন ৯৩:১০ আয়াত, যা সাহায্যপ্রার্থীকে ধমক দিতে নিষেধ করে।"
+          },
+          {
+            "en": "Many hear something more definite, a promise. At-Tabari himself reads it so: say, Allah will provide, and then I will give to you. Ibrahim joins the two: soft, and you promise them. 'Ikrima supplies the words: when that comes to us, we will do it, we will give to you. Qatada says: promise them good. Ibn Kathir lists Mujahid, 'Ikrima, Sa'id ibn Jubayr, al-Hasan, Qatada and others for this reading. So al-Hasan and 'Ikrima stand on both sides, so close are the two readings.",
+            "bn": "অনেকে এতে শোনেন আরও নির্দিষ্ট কিছু: ওয়াদা। তাবারীর নিজের ব্যাখ্যাও তা-ই: বলো, আল্লাহ রিযক দেবেন, তখন আমি তোমাদের দেব। ইবরাহীম দুটোকে মিলিয়ে বলেন, নরম কথা, সঙ্গে তাদের ওয়াদাও দাও। কথাটা কেমন হবে, ইকরিমা তা বলে দেন: ওটা আমাদের কাছে এলে আমরা করব, তোমাদের দেব। কাতাদা বলেন: তাদের ভালো কিছুর ওয়াদা দাও। এ মতের পক্ষে ইবন কাসীর নাম নেন মুজাহিদ, ইকরিমা, সাঈদ ইবন জুবাইর, আল-হাসান, কাতাদা ও আরও অনেকের। তাহলে আল-হাসান আর ইকরিমা আছেন দুই দিকেই। বোঝা যায়, দুটি অর্থ কত কাছাকাছি।"
+          },
+          {
+            "en": "A third reading is a prayer. Al-Baghawi brings it with the words it is said: may Allah provide for us and for you. Al-Muyassar joins prayer and promise, and al-Qurtubi hears the prayer inside the word itself: make their poverty easy for them by praying for them. As-Sa'di adds an honest excuse, that it is not possible at present, so that they leave you with their hearts at rest. He then cites 2:263, on the kind word that is better than a charity hurt follows.",
+            "bn": "তৃতীয় অর্থ দু'আ। বাগাভী 'বলা হয়' বলে তা আনেন: আল্লাহ আমাদেরও রিযক দিন, তোমাকেও দিন। মুয়াসসার দু'আ আর ওয়াদা দুটোই একসঙ্গে রাখে। কুরতুবী দু'আটা শোনেন শব্দের ভেতরেই: তাদের জন্য দু'আ করে তাদের অভাব সহজ করে দাও। সা'দী যোগ করেন সত্যিকারের ওজর, এ মুহূর্তে সম্ভব হচ্ছে না, যাতে তারা শান্ত মনে তোমার কাছ থেকে ফেরে। এরপর তিনি আনেন ২:২৬৩ আয়াত: যে দানের পেছনে কষ্ট আসে, তার চেয়ে ভালো কথা উত্তম।"
+          },
+          {
+            "en": "Why should words matter to someone who leaves without money? Al-Qurtubi passes on an answer: a good word, an open excuse, a prayer, and the promise to help when you can, do for a person's gladness what sharing your wealth would do. He closes with some lines of poetry. In our paraphrase: if I ever have no silver to give those who ask, I am still a soft branch, and they will not miss good from me, either my gift or my gracious reply.",
+            "bn": "যে টাকা ছাড়াই ফিরে যাচ্ছে, কথায় তার কী আসে যায়? কুরতুবী একটি জবাব তুলে ধরেন: ভালো কথা, খোলা মনে বলা ওজর, দু'আ, আর সামর্থ্য হলে সাহায্যের ওয়াদা মানুষের মনে সেই আনন্দই আনে, যা আনত সম্পদের ভাগ। শেষে তিনি কবিতার কয়েকটি চরণ আনেন। আমাদের ভাষায় তার সারকথা: কোনোদিন প্রার্থীদের দেওয়ার মতো রুপা আমার কাছে না থাকলেও আমি নরম ডালের মতোই থাকি। আমার কাছ থেকে তারা ভালো কিছু পাবেই, হয় আমার দান, নয়তো আমার সুন্দর জবাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Jabir and the Bahrain Money",
+          "bn": "জাবির ও বাহরাইনের মাল"
+        },
+        "p": [
+          {
+            "en": "If the easy word is a promise, it is meant to be kept. Sahih al-Bukhari has a report of the Prophet ﷺ himself promising from money that had not yet come. It is a general report, and none of the commentaries read here ties it to this verse. But it sounds much like 'Ikrima's words above. Jabir (RA), to whom it was made, tells the story.",
+            "bn": "সহজ কথাটি যদি ওয়াদা হয়, তবে তা রাখার জন্যই। সহীহ বুখারীতে একটি বর্ণনা আছে, যেখানে নবী ﷺ নিজেই এমন মাল থেকে দেওয়ার ওয়াদা করেছিলেন যা তখনো আসেনি। এটি সাধারণ বর্ণনা, এখানে দেখা কোনো তাফসীর একে এ আয়াতের সঙ্গে যুক্ত করেনি। তবু ওপরে বলা ইকরিমার কথার সঙ্গে এর মিল অনেক। ওয়াদাটা যাঁকে দেওয়া হয়েছিল, সেই জাবির (রাঃ) নিজেই ঘটনাটা বলছেন।"
+          },
+          {
+            "en": "In al-Bukhari's collection (2598): \"Narrated Jabir: The Prophet (ﷺ) said to me, \"I will give you so much (the Prophet (ﷺ) pointed thrice with his hands) when funds of Bahrain will come to me.\" But the Prophet (ﷺ) died before the money reached him. (When it came) Abu Bakr ordered an announcer to announce that whoever had a money claim on the Prophet (ﷺ) or was promised to be given something, should come to Abu Bakr. I went to Abu Bakr and told him that the Prophet (ﷺ) had promised to give me so much. On that Abu Bakr gave me three handfuls (of money).\"",
+            "bn": "বুখারীর সংকলনে (২৫৯৮) জাবির (রাঃ) বলেন: \"নবী ﷺ আমাকে বলেছিলেন, 'বাহরাইনের মাল এলে আমি তোমাকে এতটা দেব', তিনবার হাত দিয়ে দেখিয়ে। কিন্তু সেই মাল আসার আগেই নবী ﷺ ইন্তেকাল করেন। পরে আবু বকর একজন ঘোষককে হুকুম দিলেন, সে ঘোষণা করল: নবী ﷺ-এর কাছে যার কোনো ওয়াদা বা পাওনা আছে, সে যেন আমাদের কাছে আসে। আমি তাঁর কাছে গিয়ে বললাম, নবী ﷺ আমাকে ওয়াদা দিয়েছিলেন। তখন তিনি আমাকে তিন আঁজলা ভরে দিলেন।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The promise outlived the one who made it. Abu Bakr (RA) called for those who had been promised something along with those who were owed money, and he paid. That shows the weight a kind word can carry: easy to hear, but not empty. If I say next month, I should mean next month. If I do not expect to help, a prayer and an honest excuse are the gentler answer. Later the same passage says to fulfil every commitment (17:34).",
+            "bn": "যিনি ওয়াদা করেছিলেন, তিনি চলে গেলেন, ওয়াদাটা রয়ে গেল। যাদের পাওনা ছিল তাদের সঙ্গে আবু বকর (রাঃ) ডাকলেন তাদেরও, যাদের কিছু দেওয়ার ওয়াদা ছিল, আর তা শোধ করলেন। নরম কথার ওজন কতখানি, এতে তা দেখা যায়: শুনতে সহজ, কিন্তু ফাঁপা নয়। 'আগামী মাসে' বললে আগামী মাসের নিয়তই থাকা চাই। আর সাহায্য করতে পারব বলে মনে না হলে দু'আ আর সত্যিকারের ওজরই বেশি কোমল জবাব। সামনে গিয়ে একই ধারায় এসেছে প্রতিটি অঙ্গীকার পূর্ণ করার হুকুম (১৭:৩৪)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn Zayd Hears It Differently",
+          "bn": "ইবন যায়দ শোনেন অন্যভাবে"
+        },
+        "p": [
+          {
+            "en": "Ibn Zayd understands the turning away in another way. In at-Tabari he explains it as the case where you fear that people will use your gift to strengthen themselves in disobeying Allah, and so you think it better to hold back. In al-Qurtubi's version, what is hoped for is the reward of not helping them in corruption. Yet the word stays soft even here. His own example is: may Allah provide for you, may Allah bless you.",
+            "bn": "ইবন যায়দ মুখ ফেরানোটা বোঝেন অন্যভাবে। তাবারীর বর্ণনায় তাঁর ব্যাখ্যা: তোমার আশঙ্কা হলো, দান পেয়ে তারা আল্লাহর নাফরমানিতে শক্তি পাবে, তাই না দেওয়াই তোমার কাছে ভালো মনে হলো। কুরতুবীর বর্ণনায় আশাটা হলো ফাসাদে তাদের সাহায্য না করার সওয়াব। তবু এ অর্থেও কথাটা নরমই থাকে। ইবন যায়দ নিজেই উদাহরণ দেন: আল্লাহ তোমাকে রিযক দিন, আল্লাহ তোমাকে বরকত দিন।"
+          },
+          {
+            "en": "At-Tabari finds this far from the plain sense of the verse, and he argues it out. For whom is the mercy hoped? If for the giver himself, the meaning stays as before: he is waiting for provision. If for the askers, it does not fit. Mercy is hoped for people who obey Allah, and those who would turn a gift to disobeying Him have more reason to fear His anger.",
+            "bn": "তাবারীর কাছে এ অর্থ আয়াতের সোজা কথা থেকে দূরের। তিনি যুক্তি দিয়ে তা দেখান। কার জন্য রহমতের আশা? দাতা যদি নিজের জন্য আশা করে, তবে অর্থ আগের মতোই থাকে: সে রিযকের অপেক্ষায় আছে। আর যদি প্রার্থীদের জন্য আশা করে, তবে কথাটা মেলে না। রহমতের আশা করা হয় তাদের জন্য, যারা আল্লাহর আনুগত্য করে। যারা দান পেয়ে তাঁর নাফরমানিতে লাগাবে, তাদের জন্য তাঁর ক্রোধের ভয়ই বেশি।"
+          },
+          {
+            "en": "He leaves one opening: if the refusal was meant to bring them to repentance, the wording could bear it, though it still differs from what the other commentators said. One thing needs saying plainly. Neither reading gives anyone leave to suspect a person who asks. The verse does not describe the character of the poor, and it licenses nothing against them or against any living person or community. All it puts into our mouths for them is gentleness.",
+            "bn": "তাবারী একটা পথ খোলা রাখেন: না দেওয়ার উদ্দেশ্য যদি হয় তাদের তওবার দিকে ফেরানো, তবে আয়াতের শব্দে তা ধরে, যদিও অন্য মুফাসসিরদের কথার সঙ্গে তা মেলে না। একটা কথা সোজাসুজি বলা দরকার। যে চায় তাকে সন্দেহ করার অনুমতি কোনো অর্থই কাউকে দেয় না। আয়াতটি গরিব মানুষের চরিত্রের বর্ণনা দিচ্ছে না। তাদের বিরুদ্ধে বা কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কোনো কিছুর অনুমতিও দেয় না। তাদের জন্য আয়াতটি আমাদের মুখে তুলে দেয় শুধু কোমল কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Had Come to Ask",
+          "bn": "কারা এসেছিলেন চাইতে"
+        },
+        "p": [
+          {
+            "en": "Several reports name the people behind the verse. Al-Baghawi says it came down about Mihja', Bilal, Suhayb, Salim and Khabbab (RA), who would at times ask the Prophet ﷺ for what they needed when he had nothing to give. 'Ata' al-Khurasani, in al-Qurtubi, speaks of people from Muzayna who came asking for mounts, a scene close to 9:92. Ma'arif al-Qur'an relays from the Musnad of Sa'id ibn Mansur that people came after a supply of cloth had all been given out.",
+            "bn": "আয়াতটির পেছনে কারা ছিলেন, কয়েকটি বর্ণনায় তা আসে। বাগাভী বলেন, এটি নাযিল হয়েছে মিহজা', বিলাল, সুহাইব, সালিম ও খাব্বাব (রাঃ)-এর ব্যাপারে। প্রয়োজনে তাঁরা মাঝে মাঝে নবী ﷺ-এর কাছে চাইতেন, আর তখন তাঁর কাছে দেওয়ার মতো কিছু থাকত না। কুরতুবীর বর্ণনায় আতা আল-খুরাসানী বলেন মুযাইনার কিছু লোকের কথা, যারা সওয়ারি চাইতে এসেছিল; দৃশ্যটা ৯:৯২ আয়াতের কাছাকাছি। মাআরিফুল কুরআন সাঈদ ইবন মানসুরের মুসনাদ থেকে আনে, কিছু কাপড় এসেছিল, সব বিলি হয়ে যাওয়ার পর আরও লোক এসেছিল।"
+          },
+          {
+            "en": "Ibn Zayd's account is another. None of these commentaries grades any of the reports, so no one occasion is settled here. What most of them share is the scene: people in need, and nothing left to give. Al-Baghawi and al-Qurtubi also relate how the Prophet ﷺ met such requests, and al-Qurtubi adds a short prayer for the askers. They name no collection and give no grading, so these are only mentioned here. What the verse asks depends on none of them: a gentle word for the person who asks.",
+            "bn": "ইবন যায়দের বর্ণনাও এর একটি। এসব তাফসীরের কোনোটিই বর্ণনাগুলোর মান বলেনি, তাই নাযিলের কারণ হিসেবে কোনোটিকেই এখানে নিশ্চিত ধরা হলো না। বেশির ভাগ বর্ণনায় দৃশ্যটা একই: অভাবী মানুষ, আর দেওয়ার মতো কিছু নেই। এমন চাওয়ার সময় নবী ﷺ কী করতেন, বাগাভী ও কুরতুবী সে বর্ণনাও আনেন। কুরতুবী আরও আনেন প্রার্থীদের জন্য একটি ছোট দু'আ। তাঁরা কোনো সংকলনের নাম বা মান বলেননি, তাই এখানে শুধু উল্লেখ করা হলো। আয়াত যা চায়, তা এসব ঘটনার ওপর নির্ভর করে না: যে চায়, তার জন্য একটি কোমল কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How the Asker Walks Away",
+          "bn": "প্রার্থী কেমন মনে ফেরে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di measures the answer by the heart of the person walking away. So look at them before you look away. Say plainly that it is not possible now. If help may come later, say so, and write it down. If it will not, ask Allah to provide for them, and mean it. O Allah, open for us a provision from Your mercy, let us share it with those who asked us, and until it comes, make our words easy for them to hear. (That du'a is composed here, not narrated.)",
+            "bn": "সা'দী জবাবটাকে মাপেন ফিরে যাওয়া মানুষটির মন দিয়ে। তাই চোখ সরানোর আগে তার দিকে তাকান। সোজাসুজি বলুন, এখন সম্ভব হচ্ছে না। পরে সাহায্যের সম্ভাবনা থাকলে তা বলুন, আর লিখেও রাখুন। না থাকলে আল্লাহর কাছে তার রিযক চান, মন থেকে চান। হে আল্লাহ, আপনার রহমত থেকে আমাদের জন্য রিযকের পথ খুলে দিন। যারা আমাদের কাছে চেয়েছে, তাদের সঙ্গে তা ভাগ করে নেওয়ার তাওফীক দিন। আর তা আসা পর্যন্ত আমাদের কথাগুলো তাদের জন্য সহজ করে দিন। (দু'আটি এখানে রচিত, বর্ণিত নয়।)"
+          }
+        ]
+      }
+    ]
+  },
   "17:29": {
     "sections": [
       {

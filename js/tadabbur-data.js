@@ -64573,6 +64573,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep what was told to you in confidence, and when you must correct someone you love, say what is needed and let the rest pass.",
     "lessonBn": "বিশ্বাস করে বলা কথা নিজের কাছেই রাখুন। আর প্রিয় কাউকে শোধরাতে হলে দরকারি কথাটুকু বলুন, বাকিটা ছেড়ে দিন।"
+  },
+  "17:28": {
+    "reflectionEn": "Someone asks, and my hand is empty. What does my face do in that moment? The verse allows for a turning away that is really a waiting: I have nothing now, and I am hoping for a mercy from my Lord. But it does not let me turn away with a shrug, or leave silence to do the talking. It asks for a word that is easy to hear, one that does not make a person feel smaller for having asked. It may be a prayer for them, an honest excuse, or a promise I truly intend to keep. So even with nothing in my hand, I still have something to give. When I cannot help, do people leave me hurt, or at peace?",
+    "reflectionBn": "কেউ কিছু চাইল, আর আমার হাত খালি। সেই মুহূর্তে আমার মুখের ভাব কেমন হয়? আয়াতটি এমন এক মুখ ফেরানোর কথা বলে, যা আসলে অপেক্ষা: এখন আমার কাছে কিছু নেই, আমি নিজেই রবের রহমতের আশায় আছি। কিন্তু কাঁধ ঝাঁকিয়ে সরে যাওয়ার সুযোগ আয়াতটি দেয় না, চুপ থেকে দায় সারারও না। সে চায় এমন কথা, যা শুনতে সহজ লাগে, চেয়েছে বলে যেন মানুষটি নিজেকে ছোট না ভাবে। সেটা হতে পারে তার জন্য দু'আ, হতে পারে সত্যিকারের ওজর, কিংবা এমন ওয়াদা যা রাখার নিয়ত আমার আছে। তাই হাত খালি থাকলেও দেওয়ার মতো কিছু থেকেই যায়। যখন সাহায্য করতে পারি না, মানুষ কি আমার কাছ থেকে কষ্ট নিয়ে ফেরে, নাকি শান্ত মনে?",
+    "pointsEn": [
+      "The last time I had to say no, what did my face say before my words did?",
+      "Which promise of help have I left unkept, and can I keep it this week, or honestly say that I cannot?",
+      "Do I treat my own tight days as a closed door, or as a time to hope for my Lord's mercy?",
+      "Do I pray for the person I could not help, or do I forget them once they have gone?",
+      "Have I ever said that I had nothing, when the truth was that I did not want to give?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন 'না' বলতে হয়েছিল, মুখে কিছু বলার আগেই আমার চেহারা কী বলে দিয়েছিল?",
+      "সাহায্যের কোন ওয়াদাটা দিয়ে আমি আর রাখিনি? এ সপ্তাহে কি তা রাখতে পারি, নাকি সোজাসুজি জানিয়ে দিতে পারি যে পারছি না?",
+      "নিজের টানাটানির দিনগুলোকে আমি কি বন্ধ দরজা ভাবি, নাকি রবের রহমতের আশায় থাকার সময়?",
+      "যাকে সাহায্য করতে পারিনি তার জন্য কি দু'আ করি, নাকি সে চলে গেলেই ভুলে যাই?",
+      "আমি কি কখনো বলেছি 'আমার কাছে কিছু নেই', অথচ আসল কথা ছিল দিতে ইচ্ছে করছে না?"
+    ],
+    "lessonEn": "When you have nothing to give, still give a gentle word: an honest excuse, a prayer, or a promise you will keep, while you hope for your Lord's mercy.",
+    "lessonBn": "দেওয়ার মতো কিছু না থাকলেও নরম কথাটুকু দিন: সত্যিকারের ওজর, দু'আ, কিংবা এমন ওয়াদা যা আপনি রাখবেন; আর নিজে থাকুন রবের রহমতের আশায়।"
   }
 };
 
