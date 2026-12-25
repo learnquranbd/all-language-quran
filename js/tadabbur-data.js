@@ -63433,6 +63433,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "If your words have wounded someone's honour, turn back to Allah, take them back and mend the harm; and when someone else repents, stop naming them by their old fault.",
     "lessonBn": "আপনার কথায় কারও সম্মানে আঘাত লেগে থাকলে আল্লাহর দিকে ফিরে আসুন, কথাটা ফিরিয়ে নিন, ক্ষতিটা শুধরে দিন। আর অন্য কেউ তওবা করলে পুরোনো দোষের নামে তাকে আর ডাকবেন না।"
+  },
+  "28:68": {
+    "reflectionEn": "Your Lord creates what He wills, and He chooses. Two verbs, one Lord. I tend to grant Him the first and keep a share of the second for myself: who should have been honoured, what should have come to me, which door should have opened. The verse was first heard among people who had made selections of their own, and it ends by declaring Allah far above every partner. It does not tell me to stop planning, asking or working. It reminds me whose choice stands at the end. Some things reached me without my asking. Others I asked for and never received. Can I look at both lists and say that the One who made me is the One who chose?",
+    "reflectionBn": "আপনার রব যা চান সৃষ্টি করেন, আর তিনিই বেছে নেন। ক্রিয়া দুটি, রব একজন। প্রথমটা আমি সহজেই তাঁর বলে মানি, কিন্তু দ্বিতীয়টায় নিজের একটু ভাগ রেখে দিতে চাই: কার সম্মান পাওয়া উচিত ছিল, আমার ভাগে কী আসার কথা ছিল, কোন দরজাটা খুললে ঠিক হতো। আয়াতটি প্রথম শুনেছিল এমন মানুষ, যারা নিজেদের মতো করে নানা কিছু বেছে নিয়েছিল। আর এর শেষ কথা, আল্লাহ সব শরীকের অনেক ঊর্ধ্বে। পরিকল্পনা করা, চাওয়া কিংবা খাটা ছেড়ে দিতে আয়াত বলে না। শুধু মনে করিয়ে দেয়, শেষ বাছাইটা কার। কিছু জিনিস না চাইতেই পেয়েছি। কিছু চেয়েও পাইনি। দুটো তালিকার দিকে তাকিয়ে কি বলতে পারি, যিনি আমাকে বানিয়েছেন, বেছেও দিয়েছেন তিনিই?",
+    "pointsEn": [
+      "Which of Allah's choices in my life am I still arguing with?",
+      "When someone else received what I had wanted, whom did I resent, and what did that say about where I think gifts come from?",
+      "Before my last big decision, did I ask Allah to choose, or only to approve what I had already settled?",
+      "What good do I have today that I never asked for and could not have earned?",
+      "Have I ever used a gift I did not choose, such as family, talent or health, as a reason to look down on someone?"
+    ],
+    "pointsBn": [
+      "আমার জীবনে আল্লাহর কোন বাছাই নিয়ে আমি এখনো মনে মনে তর্ক করছি?",
+      "আমি যা চেয়েছিলাম তা যখন অন্য কেউ পেল, আমার রাগটা কার উপর গিয়ে পড়েছিল? দান কার কাছ থেকে আসে বলে আমি ভাবি, সেটা কি তাতে ধরা পড়ে?",
+      "শেষ বড় সিদ্ধান্তটার আগে আমি কি আল্লাহকে বেছে দিতে বলেছিলাম, নাকি আগেই ঠিক করে রাখা জিনিসে শুধু তাঁর সম্মতি চেয়েছিলাম?",
+      "আজ আমার কাছে এমন কী ভালো আছে, যা আমি কখনো চাইনি, নিজের জোরে কামাইও করতে পারতাম না?",
+      "বংশ, মেধা বা সুস্থতার মতো যে দান আমি নিজে বাছিনি, তা দিয়ে কি কখনো কাউকে ছোট করে দেখেছি?"
+    ],
+    "lessonEn": "Creating is Allah's, and so is choosing. Plan, ask and work, then be at peace with what your Lord chooses, and never use His gifts to look down on anyone.",
+    "lessonBn": "সৃষ্টি আল্লাহর, বাছাইও তাঁরই। পরিকল্পনা করুন, চান, খাটুন, তারপর রবের বাছাই মন থেকে মেনে নিন। আর তাঁর দেওয়া দান দেখিয়ে কাউকে ছোট করবেন না।"
   }
 };
 

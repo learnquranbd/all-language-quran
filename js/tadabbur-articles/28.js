@@ -5495,6 +5495,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:68": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Lord, Two Verbs",
+          "bn": "এক রব, দুই ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "The surah has just shown the Day of Reckoning in 28:62 to 28:66, and in 28:67 the person who repented in time. Now it turns to speak of Allah Himself. Wa rabbuka yakhluqu ma yasha'u wa yakhtar: and your Lord creates what He wills, and He chooses. At-Tabari hears the word your as addressed to the Prophet ﷺ: your Lord, O Muhammad. Read a first way, the second verb stops there and leaves unsaid what He chooses; read another way, the words that follow tell us. Much of the commentary turns on that small difference.",
+            "bn": "২৮:৬২ থেকে ২৮:৬৬ পর্যন্ত সূরাটি দেখিয়েছে হিসাবের দিন। ২৮:৬৭ আয়াতে দেখিয়েছে সেই মানুষকে, যে সময় থাকতে তওবা করেছিল। এবার কথা ফেরে স্বয়ং আল্লাহর দিকে। ওয়া রাব্বুকা ইয়াখলুকু মা ইয়াশাউ ওয়া ইয়াখতার: আপনার রব যা চান সৃষ্টি করেন, আর তিনিই বেছে নেন। তাবারীর মতে 'আপনার' কথাটা নবী ﷺ-কে বলা: হে মুহাম্মাদ, আপনার রব। এক পাঠে 'বেছে নেন' বলে কথা ওখানেই থামে, কী বাছেন তা আর বলা হয় না। আরেক পাঠে পরের শব্দগুলোই তা বলে দেয়। এখানে মুফাসসিরদের আলোচনার বড় অংশ এই ছোট্ট ফারাকটুকু ঘিরে।"
+          },
+          {
+            "en": "Ibn Kathir says what the two verbs have in common. Allah tells us that He is alone in creating and alone in choosing, that no one contends with Him in this and no one overturns His judgement. What He wills comes to be, and what He does not will does not. All matters are in His hand, and to Him they go back. The Muyassar fills in the second verb: He selects whom He wills of His creation for His wilaya, His closeness. He who made is also He who picks.",
+            "bn": "দুই ক্রিয়ার মিল কোথায়, ইবন কাসীর তা বলে দেন। আল্লাহ জানাচ্ছেন, সৃষ্টিতে তিনি একা, বাছাইয়েও একা। এ নিয়ে তাঁর সঙ্গে টানাটানি করার কেউ নেই, তাঁর ফয়সালা উল্টে দেওয়ারও কেউ নেই। তিনি যা চান তা হয়, যা চান না তা হয় না। সব বিষয় তাঁর হাতে, আর সব ফিরেও যায় তাঁর কাছে। দ্বিতীয় ক্রিয়াটা মুয়াসসার এভাবে পূর্ণ করে: নিজের সৃষ্টির মধ্যে যাকে চান, তাকে তিনি নিজের বেলায়াত বা নৈকট্যের জন্য বেছে নেন। যিনি বানিয়েছেন, বেছে নেন তিনিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Reciter Stops Here",
+          "bn": "থামা যদি এখানেই হয়"
+        },
+        "p": [
+          {
+            "en": "The next words are ma kana lahumu l-khiyara, and the short word ma can be heard in two ways. On the first it means not: the choice was not theirs. Then the sentence before it is complete, and the reciter pauses after wa yakhtar. Ibn Kathir calls this the sounder of the two views and sets beside it 33:36, where no believing man or woman keeps a choice in a matter once Allah and His Messenger have decided it. Al-Baghawi, reporting both views, words it like this: they may not choose over Allah.",
+            "bn": "এরপর আসে মা কানা লাহুমুল খিয়ারাহ। ছোট্ট 'মা' শব্দটা এখানে দুভাবে শোনা যায়। প্রথম পাঠে এর মানে 'না': বাছাইয়ের অধিকার তাদের ছিল না। তখন আগের কথাটা ওখানেই পূর্ণ, আর তিলাওয়াতকারী থামেন ওয়া ইয়াখতার বলে। ইবন কাসীর দুই মতের মধ্যে একেই বেশি সঠিক বলেন। পাশে রাখেন ৩৩:৩৬ আয়াত, যেখানে আল্লাহ ও তাঁর রাসূল কোনো বিষয়ে ফয়সালা দিলে মুমিন নারী-পুরুষ কারও আর তাতে নিজের মতো বেছে নেওয়ার সুযোগ থাকে না। বাগাভী দুই মতই আনেন, আর এটিকে বলেন এভাবে: আল্লাহর উপর দিয়ে কিছু বেছে নেওয়া তাদের সাজে না।"
+          },
+          {
+            "en": "Others read it the same way. The Muyassar and as-Sa'di say in nearly identical words that no one has any part in the command or the choice. Al-Qurtubi gathers more names. For an-Nahhas the full pause is at wa yakhtar, and the sense is that Allah does not send as messenger the man they picked. Al-Qushayri calls this the sound view, because, he says, there is agreement on pausing there. Ath-Tha'labi also takes it as a denial. Az-Zamakhshari points out that no \"and\" joins the two clauses, since the second explains the first: the choice in His acts is Allah's, and He knows best the wisdom in them.",
+            "bn": "এ পাঠে আরও অনেকে আছেন। মুয়াসসার ও সা'দী প্রায় একই ভাষায় বলেন, হুকুমে বা বাছাইয়ে কারও কোনো অংশ নেই। কুরতুবী আরও কয়েকজনের নাম জড়ো করেন। নাহহাসের মতে পূর্ণ বিরতি ওয়া ইয়াখতার শব্দেই, আর অর্থ হলো, লোকেরা যাকে বেছেছে আল্লাহ তাকে রাসূল করে পাঠান না। কুশাইরী একে সঠিক মত বলেন, কারণ তাঁর কথায় ওখানে থামার ব্যাপারে সবাই একমত। সা'লাবীও এখানে 'না' অর্থই ধরেন। যামাখশারী ধরিয়ে দেন, দুই অংশের মাঝখানে কোনো 'আর' নেই, কারণ দ্বিতীয়টি প্রথমটিরই ব্যাখ্যা: নিজের কাজে বাছাই আল্লাহর, আর সে কাজের হিকমত তিনিই সবচেয়ে ভালো জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Sentence Runs On",
+          "bn": "বাক্য যদি না থামে"
+        },
+        "p": [
+          {
+            "en": "On the second reading ma means that which, and the sentence runs on without a break: He chooses that in which the best lies for them. This is at-Tabari's reading. Al-Qurtubi reports that az-Zajjaj and others allow it, and of al-Baghawi's two views it is the first: Allah chooses what is most fitting and good. Al-Baghawi also shows how the word can carry either sense. Khiyara is used for the act of choosing, and it is also a name for the person chosen, as when people say that Muhammad ﷺ is Allah's khiyara from His creation.",
+            "bn": "দ্বিতীয় পাঠে 'মা' মানে 'যা', আর বাক্য মাঝখানে কোথাও না থেমে এগিয়ে যায়: যাতে তাদের জন্য সেরাটা আছে, তিনি তা-ই বেছে নেন। এটি তাবারীর পাঠ। কুরতুবী জানান, যাজ্জাজ ও আরও কেউ কেউ এ পাঠেরও সুযোগ রাখেন। বাগাভীর দুই মতের মধ্যে এটিই প্রথম: যা সবচেয়ে উপযোগী ও ভালো, আল্লাহ তা বেছে নেন। শব্দটা কীভাবে দুই অর্থই বইতে পারে, বাগাভী সেটাও দেখান। খিয়ারাহ বলতে বেছে নেওয়ার কাজ বোঝায়, আবার যাঁকে বেছে নেওয়া হলো তাঁকেও খিয়ারাহ বলে। যেমন লোকে বলে, মুহাম্মাদ ﷺ আল্লাহর সৃষ্টির মধ্যে তাঁর খিয়ারাহ।"
+          },
+          {
+            "en": "At-Tabari argues for his reading on several grounds. One is that if ma meant not, it would deny them a choice only in the past, as when you tell someone this was not yours, and it would leave open that the choice might be theirs later. Yet what people never had of this, they will never have. Another is that nothing earlier in the passage had claimed such a choice for anyone, so there was no claim for a denial to answer.",
+            "bn": "নিজের পাঠের পক্ষে তাবারী কয়েকটি যুক্তি দেন। একটি হলো, 'মা' মানে 'না' ধরলে তা শুধু অতীতের কথা হয়। কাউকে যদি বলা হয় 'এটা তোমার ছিল না', তাতে পরে তার হওয়ার পথ খোলাই থাকে। অথচ এ ব্যাপারে মানুষের যা কোনোদিন ছিল না, তা তাদের কখনো হবেও না। আরেকটি হলো, আগের আয়াতগুলোতে কারও জন্য এমন অধিকারের দাবি আসেনি, যার জবাবে 'না' বলতে হবে।"
+          },
+          {
+            "en": "Al-Qurtubi quotes an answer to these two points. This ma can deny the present and the future as well. And verses used to come down to the Prophet ﷺ in reply to what he was asked, and to deeds people were persisting in, even where the text does not mention them. So both readings stand in the books of tafsir, each with its reasons, and this reflection does not choose between them. What they share is clear. Whether the clause takes the choice out of other hands or describes what is chosen, the choosing is Allah's.",
+            "bn": "এ দুটি যুক্তির একটি জবাব কুরতুবী উদ্ধৃত করেন। এই 'মা' বর্তমান আর ভবিষ্যতের বেলায়ও 'না' বোঝাতে পারে। আর নবী ﷺ-এর কাছে আয়াত নাযিল হতো তাঁকে করা প্রশ্নের জবাবে, লোকেরা যে কাজে গোঁ ধরে থাকত তার জবাবেও, আয়াতের ভাষায় সেসবের উল্লেখ না থাকলেও। তাই তাফসীরের কিতাবে দুই পাঠই আছে, যার যার যুক্তি নিয়ে। এ লেখা দুটোর কোনোটিকে বেছে নিচ্ছে না। মিলটুকু পরিষ্কার। কথাটা অন্যের হাত থেকে বাছাই সরিয়ে নিক, কিংবা কী বাছা হলো তা জানাক, যিনি বাছেন তিনি আল্লাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Had Been Choosing?",
+          "bn": "বাছাই করছিল কারা?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reports from Ibn 'Abbas (RA) that in the days of ignorance people set aside the best of their wealth for their gods. He explains the verse by that comparison: as the idolaters picked the finest of what they owned for their idols, so your Lord picks for Himself the finest of His dominion and His creation. Al-Qurtubi opens with another link, to the verses just before. They had chosen partners to worship, hoping for their intercession, and the reply is that the choice of intercessors belongs to Allah and not to them.",
+            "bn": "তাবারী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, জাহিলিয়াতের যুগে লোকেরা নিজেদের সম্পদের সেরা অংশটা দেবতাদের জন্য আলাদা করে রাখত। এ তুলনার উপরেই তিনি আয়াতটা বোঝান। মুশরিকরা যেমন নিজেদের মালিকানার সেরাটা মূর্তির জন্য বাছত, আপনার রবও তেমনি নিজের রাজত্ব আর সৃষ্টির সেরাটা নিজের জন্য বেছে নেন। কুরতুবী শুরু করেন অন্য একটা যোগসূত্র দিয়ে, ঠিক আগের আয়াতগুলোর সঙ্গে। তারা শরীকদের বেছে নিয়ে ইবাদত করত সুপারিশের আশায়। জবাব হলো, সুপারিশকারী কে হবে, সে বাছাই আল্লাহর, তাদের নয়।"
+          },
+          {
+            "en": "Al-Baghawi names a different moment. The verse, he says, came down in reply to the idolaters who asked why the Qur'an was not sent to a great man of the two towns: Allah does not send messengers by their selection. He gives no chain, and al-Qurtubi brings a similar account with \"it is said\". The reflections on 43:31 and 43:32 follow that objection, and 6:124 has a related demand. Al-Qurtubi also lists a view that it answers some Jews of that time who objected to Jibril (AS) as the bringer of revelation.",
+            "bn": "বাগাভী বলেন অন্য এক মুহূর্তের কথা। মুশরিকরা প্রশ্ন তুলেছিল, এ কুরআন দুই জনপদের কোনো বড় মানুষের কাছে এল না কেন? তাঁর মতে আয়াতটি তারই জবাবে নাযিল হয়: আল্লাহ তাদের পছন্দ ধরে রাসূল পাঠান না। তিনি কোনো সনদ দেন না, আর কুরতুবী কাছাকাছি একটা বর্ণনা আনেন 'বলা হয়েছে' বলে। সেই আপত্তির আলোচনা আছে ৪৩:৩১ ও ৪৩:৩২ আয়াতের লেখায়, আর কাছাকাছি একটা দাবির কথা আছে ৬:১২৪ আয়াতে। কুরতুবী আরও একটি মত আনেন: সে সময়ের কিছু ইহুদি আপত্তি তুলেছিল, ওহী কেন জিবরীল (আঃ) আনেন, আয়াতটি তাদের জবাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Chosen for What?",
+          "bn": "কিসের জন্য এ বাছাই"
+        },
+        "p": [
+          {
+            "en": "The commentators also differ on what He chooses. For at-Tabari it is people: for guidance, faith and good deeds He picks those He already knew to be the best of them. He finds support in the next verse, 28:69, since Allah chooses for His obedience those whose hidden and open sides He knows to be sound. Yahya ibn Sallam, whom al-Qurtubi quotes, says that He chooses whom He wills for His prophethood, and the reflection on 22:75 is about that choosing.",
+            "bn": "তিনি কী বেছে নেন, তা নিয়েও মুফাসসিরদের কথা নানা রকম। তাবারীর কাছে তা মানুষ: কারা তাদের মধ্যে সেরা, আল্লাহ আগে থেকেই জানেন, আর হিদায়াত, ঈমান ও সৎকাজের জন্য তিনি তাদেরই বেছে নেন। পরের আয়াত ২৮:৬৯ থেকে তিনি এর সমর্থন পান, কারণ যাদের ভেতর-বাহির দুটোই ভালো বলে আল্লাহ জানেন, নিজের আনুগত্যের জন্য তিনি তাদেরই বাছেন। কুরতুবী উদ্ধৃত করেন ইয়াহইয়া ইবন সাল্লামের কথা: তিনি যাকে চান, তাকে নবুওয়াতের জন্য বেছে নেন। সেই বাছাইয়ের কথা আছে ২২:৭৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "As-Sa'di opens it wider: He alone chooses and singles out whom and what He will, among persons, commands and places. Ma'arif al-Qur'an gives a reading about commands: as He has no partner in creating, He has none in commanding. Al-Qurtubi also brings a report from Jabir (RA), found in al-Bazzar, on the choosing of the Companions. That book is not among the collections consulted here, so the words are not quoted.",
+            "bn": "সা'দী কথাটা আরও ছড়িয়ে দেন: ব্যক্তি, হুকুম আর স্থানের মধ্যে কাকে বা কোনটাকে আলাদা মর্যাদা দেবেন, তা আল্লাহ একাই বেছে নেন। মাআরিফুল কুরআন হুকুম নিয়ে একটা ব্যাখ্যা দেয়: সৃষ্টিতে যেমন তাঁর কোনো শরীক নেই, হুকুম দেওয়াতেও নেই। সাহাবিদের বেছে নেওয়া নিয়ে জাবির (রাঃ)-এর একটি বর্ণনাও আনেন কুরতুবী, সেটি আছে বাযযারের কিতাবে। সে কিতাব এখানে দেখা হয়নি, তাই বর্ণনাটির কথা উদ্ধৃত করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Rank Is Given",
+          "bn": "মর্যাদা যখন দান"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an passes on a rule that Ibn al-Qayyim drew from this verse. The higher standing of some things in this world was not earned by their own effort; it came from the Creator's direct selection. He made seven heavens and preferred the highest, though all are of the same material. He preferred al-Firdaws over the rest of the Garden, some angels over others, the prophets among people, and certain places, days and nights over ordinary ones. In each case the rank came from His choice.",
+            "bn": "ইবনুল কাইয়্যিম এ আয়াত থেকে একটা মূলনীতি বের করেছেন, মাআরিফুল কুরআন তা তুলে ধরে। এ জগতে কোনো কোনো জিনিসের যে বাড়তি মর্যাদা, তা তারা নিজের চেষ্টায় কামাই করেনি, এসেছে সরাসরি স্রষ্টার বাছাই থেকে। আল্লাহ সাতটি আসমান বানিয়েছেন, সবগুলোর উপাদান এক, তবু সবচেয়ে উঁচুটিকে দিয়েছেন বেশি মর্যাদা। জান্নাতের মধ্যে ফিরদাউসকে, ফেরেশতাদের মধ্যে কয়েকজনকে, মানুষের মধ্যে নবীদের, আর কিছু স্থান, দিন ও রাতকে তিনি বাকিদের উপরে তুলেছেন। প্রতিটি মর্যাদাই এসেছে তাঁর বাছাই থেকে।"
+          },
+          {
+            "en": "Then comes the part within our reach. Preference, Ma'arif al-Qur'an says, rests on two things. One is Allah's selection, which no one controls. The other can be gained by sincere effort, righteous deeds and good character, so that people, and even the places where they live and do good, come to be preferred. To remember the first leaves little room for pride, since nobody picked his own gifts. To remember the second leaves little room for excuses. And neither gives anyone the right to look down on another person.",
+            "bn": "তারপর আসে আমাদের নাগালের অংশটুকু। মাআরিফুল কুরআন বলে, মর্যাদার ভিত্তি দুটি জিনিস। একটি আল্লাহর বাছাই, তাতে কারও হাত নেই। অন্যটি অর্জন করা যায় আন্তরিক চেষ্টা, নেক আমল আর সুন্দর চরিত্র দিয়ে। এভাবে মানুষ মর্যাদা পায়, আর যেখানে তারা থাকে ও ভালো কাজ করে, সে জায়গাও পায়। প্রথমটি মনে থাকলে অহংকার টেকে না, কারণ নিজের পাওয়া দান কেউ নিজে বাছেনি। দ্বিতীয়টি মনে থাকলে অজুহাতও টেকে না। আর দুটোর কোনোটাই অন্য মানুষকে ছোট করে দেখার অধিকার কাউকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clear of Every Partner",
+          "bn": "সব শরীকের ঊর্ধ্বে"
+        },
+        "p": [
+          {
+            "en": "The verse closes with subhana Allahi wa ta'ala 'amma yushrikun: glory be to Allah, and high is He above what they associate. At-Tabari reads it as declaring Allah clear of the partnership the idolaters ascribed to Him and of the lies they guessed at; some scholars of Arabic, he adds, took it as above the things they set beside Him. Ibn Kathir ties the ending back to the two verbs: the idols and rivals create nothing and choose nothing. As-Sa'di lists what He is free of: partner, backer, helper, child and spouse.",
+            "bn": "আয়াত শেষ হয় সুবহানাল্লাহি ওয়া তাআলা আম্মা ইউশরিকূন দিয়ে: আল্লাহ পবিত্র, তারা যা শরীক করে তিনি তার অনেক ঊর্ধ্বে। তাবারীর ব্যাখ্যায়, মুশরিকরা আল্লাহর নামে যে শিরক আর আন্দাজে গড়া মিথ্যা জুড়ে দিয়েছিল, এখানে তাঁকে তা থেকে মুক্ত ঘোষণা করা হলো। তিনি জানান, আরবি ভাষার কোনো কোনো পণ্ডিত অর্থ করেছেন, তারা যেসব জিনিসকে শরীক করে, তিনি সেগুলোর ঊর্ধ্বে। ইবন কাসীর শেষটাকে জুড়ে দেন শুরুর দুই ক্রিয়ার সঙ্গে: সেই মূর্তি আর প্রতিদ্বন্দ্বীরা কিছু সৃষ্টিও করে না, বেছেও নেয় না। সা'দী গুনে দেন আল্লাহ কী কী থেকে মুক্ত: শরীক, পৃষ্ঠপোষক, সাহায্যকারী, সন্তান আর স্ত্রী।"
+          },
+          {
+            "en": "This has to be said plainly. The idolaters here are the people this passage speaks about, who set partners beside Allah and made their own selections, and the objectors and the Jews mentioned in the reports are people of that time. The verse licenses nothing against any living person or community, and it seats no one in judgement over whom Allah has or has not chosen. What follows turns to His knowledge in 28:69, and the reflection on 28:70 takes up His oneness, His praise and His decision.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। এখানে মুশরিক বলতে সেই লোকেরা, যাদের কথা এ অংশে চলছে, যারা আল্লাহর সঙ্গে শরীক দাঁড় করিয়ে নিজেদের মতো বাছাই করেছিল। বর্ণনায় যে আপত্তিকারী ও ইহুদিদের কথা এসেছে, তারাও সে সময়ের মানুষ। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আল্লাহ কাকে বেছেছেন আর কাকে বাছেননি, সে রায় দেওয়ার আসনেও কাউকে বসায় না। এরপর ২৮:৬৯ আয়াতে আসে তাঁর জ্ঞানের কথা, আর তাঁর একত্ব, প্রশংসা ও ফয়সালা নিয়ে কথা আছে ২৮:৭০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Rak'ahs Before the Matter",
+          "bn": "কাজে নামার আগে দুই রাকাত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then turns to daily life. Some scholars, he writes, said that no one should go ahead with a worldly matter before asking Allah to choose for him in it, by praying the two rak'ahs of istikhara. Some shaykhs preferred to recite this verse in the first rak'ah and 33:36 in the second, while others named Surah al-Kafirun and Surah al-Ikhlas; each, he says, is good. This is their practice as he reports it, and no ruling is drawn from it here.",
+            "bn": "কুরতুবী এবার আয়াতটিকে রোজকার জীবনে নামিয়ে আনেন। তিনি লেখেন, আলিমদের কেউ কেউ বলেছেন, দুনিয়ার কোনো কাজে নামার আগে আল্লাহকে বলা উচিত তিনি যেন বেছে দেন, আর তা দুই রাকাত ইস্তিখারার নামাজ পড়ে। কোনো কোনো শায়খের পছন্দ ছিল প্রথম রাকাতে এ আয়াত আর দ্বিতীয় রাকাতে ৩৩:৩৬ পড়া। অন্যেরা বলেছেন সূরা কাফিরূন ও সূরা ইখলাসের কথা। কুরতুবীর কথায়, প্রতিটিই ভালো। এ শুধু তাঁদের আমলের বর্ণনা, এখান থেকে কোনো বিধান টানা হচ্ছে না।"
+          },
+          {
+            "en": "The prayer itself is in Sahih al-Bukhari (1166), from Jabir ibn 'Abdullah (RA), who says the Prophet ﷺ taught it to them for all matters. It is general guidance, not a comment on this verse, and the reflection on 6:50 quotes its opening. In gist, the servant asks the Lord, who knows and is able, to grant the matter if it is good for his religion, livelihood and end, to turn it away if it is bad, and to decree the good for him wherever it is and make him content with it.",
+            "bn": "নামাজটির কথা আছে সহীহ বুখারীতে (১১৬৬)। জাবির ইবন আবদুল্লাহ (রাঃ) বলেন, নবী ﷺ তাঁদের সব বিষয়ে ইস্তিখারা শেখাতেন। এটা সাধারণ শিক্ষা, এ আয়াতের ব্যাখ্যা নয়। দোয়ার শুরুর কথাগুলো উদ্ধৃত আছে ৬:৫০ আয়াতের আলোচনায়। মোটামুটি কথাটা এই: রব জানেন, রব পারেন, তাই বান্দা তাঁর কাছে চায়, কাজটা তার দ্বীন, জীবিকা আর শেষ পরিণামের জন্য ভালো হলে যেন হয়, মন্দ হলে যেন সরে যায়। আর ভালো যেখানেই থাকুক, তিনি যেন তা-ই তার জন্য ঠিক করে দেন, তাতে তাকে খুশিও রাখেন।"
+          },
+          {
+            "en": "Two shorter reports are mentioned here by topic only: a brief supplication for Allah's choice, which at-Tirmidhi (3516) himself calls gharib, through a narrator he reports as weak, and one from Anas (RA) on repeating the istikhara, for which al-Qurtubi gives no grading. Al-Qurtubi then adds the scholars' counsel that a person empty the heart of every passing thought until it leans toward no side. That may be harder than the prayer, because a heart that has already settled on its answer is not really asking.",
+            "bn": "আরও দুটি ছোট বর্ণনার এখানে শুধু বিষয়টুকু বলা হলো। একটি আল্লাহর কাছে বেছে দেওয়ার ছোট্ট দোয়া। তিরমিযী (৩৫১৬) নিজেই একে গরীব বলেছেন, আর জানিয়েছেন, এর এক বর্ণনাকারী দুর্বল। অন্যটি আনাস (রাঃ)-এর সূত্রে, বারবার ইস্তিখারা করা নিয়ে, কুরতুবী তার কোনো মান উল্লেখ করেন না। এরপর তিনি আনেন আলিমদের পরামর্শ: মন থেকে সব ভাবনা সরিয়ে ফেলতে হবে, যেন কোনো দিকেই ঝোঁক না থাকে। নামাজ পড়ার চেয়ে এটা হয়তো বেশি কঠিন। কারণ যে মন উত্তর আগেই ঠিক করে রেখেছে, সে আসলে চাইছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Working, Asking, Consenting",
+          "bn": "খাটা, চাওয়া, মেনে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "How does a person live with a verse like this? Not by giving up on decisions. The scholars al-Qurtubi cites told people to pray over their affairs, and the rule in Ma'arif al-Qur'an keeps a place for sincere effort. We study, apply, plan, take treatment and ask for advice. What the verse settles is whose word is last. My choice is a request. His choice is what comes to be, and He makes it with a knowledge of me that I do not have.",
+            "bn": "এমন আয়াত নিয়ে মানুষ চলবে কীভাবে? সিদ্ধান্ত নেওয়া ছেড়ে দিয়ে নয়। কুরতুবী যে আলিমদের কথা এনেছেন, তাঁরা মানুষকে নিজের কাজ নিয়ে নামাজে দাঁড়াতে বলেছেন। মাআরিফুল কুরআনের মূলনীতিতেও আন্তরিক চেষ্টার জায়গা আছে। আমরা পড়ব, আবেদন করব, পরিকল্পনা করব, চিকিৎসা নেব, পরামর্শ চাইব। আয়াত ঠিক করে দেয় শেষ কথাটা কার। আমার বাছাই একটা আরজি। তাঁর বাছাই-ই বাস্তবে হয়, আর তা তিনি করেন আমার সম্পর্কে এমন জ্ঞান নিয়ে, যা আমার নিজেরও নেই।"
+          },
+          {
+            "en": "So there are two habits to carry away. Before a matter, ask Him to choose, and mean it. Afterwards, if the outcome is not what you named, do not take it as a sign that you were forgotten; He who chose is He who made you. Grief is no fault, and neither is asking again. And when someone else receives what you wanted, leave the choice with its Owner, which the objectors of 43:31 would not do. He creates what He wills, and He chooses.",
+            "bn": "তাই সঙ্গে নেওয়ার মতো অভ্যাস দুটি। কাজের আগে তাঁকে বলুন বেছে দিতে, আর কথাটা মন থেকে বলুন। কাজের পরে ফলটা যদি আপনার চাওয়ার সঙ্গে না মেলে, ধরে নেবেন না যে আপনাকে ভুলে যাওয়া হয়েছে। যিনি বেছেছেন, আপনাকে বানিয়েছেনও তিনি। কষ্ট পাওয়ায় দোষ নেই, আবার চাওয়াতেও নেই। আর আপনি যা চেয়েছিলেন তা যদি অন্য কেউ পায়, বাছাইটা তার মালিকের হাতেই থাকতে দিন। ৪৩:৩১ আয়াতের আপত্তিকারীরা এটুকুই মানতে চায়নি। তিনি যা চান সৃষ্টি করেন, আর তিনিই বেছে নেন।"
+          }
+        ]
+      }
+    ]
+  },
   "28:70": {
     "sections": [
       {
