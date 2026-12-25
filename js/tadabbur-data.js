@@ -61893,6 +61893,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a verse comes close to something you are hiding, stay and listen. The moment that uncovers a fault is also the moment to mend it, and Allah already sees you.",
     "lessonBn": "কোনো আয়াত আপনার লুকিয়ে রাখা কিছুর কাছে এলে সরে যাবেন না, থেকে শুনুন। যে মুহূর্তে দোষ ধরা পড়ে, শোধরানোর সুযোগও সেই মুহূর্তেই। আর আল্লাহ তো আপনাকে দেখছেনই।"
+  },
+  "10:9": {
+    "reflectionEn": "Anyone who walks at night wants to know what will get him home. This verse tells the believers: their Lord will guide them because of their faith, to gardens with rivers flowing beneath them. The faith meant here is more than a word on the tongue. It stands beside righteous deeds, as a root stands with its branches. What I believe and act on in this life is what I will be led by on a Day when I cannot find the way alone. So I look at my faith as a traveller looks at a lamp. Does it have oil? Is it lit, or only carried? And I ask the One the verse calls 'their Lord' to keep guiding me until the road ends.",
+    "reflectionBn": "রাতের পথে যে হাঁটে, সে জানতে চায় কীসের ভরসায় বাড়ি পৌঁছাবে। মুমিনকে এ আয়াত সেই কথাটাই বলে: তাদের রব তাদের ঈমানের কারণে তাদের পথ দেখাবেন, এমন জান্নাতের দিকে যার তলদেশে নদী বয়ে যায়। এখানে ঈমান শুধু মুখের কথা নয়। নেক আমলের পাশেই তার জায়গা, শিকড়ের সঙ্গে যেমন ডালপালা। এ জীবনে আমি যা বিশ্বাস করি আর যা মেনে চলি, তা-ই আমাকে নিয়ে যাবে এমন এক দিনে, যেদিন একা পথ চেনার সাধ্য আমার থাকবে না। তাই মুসাফির যেভাবে নিজের বাতির দিকে তাকায়, আমি সেভাবে তাকাই নিজের ঈমানের দিকে। তাতে তেল আছে তো? বাতিটা জ্বলছে, নাকি শুধু হাতে ঝোলানো? আয়াত যাঁকে 'তাদের রব' বলেছে, তাঁর কাছেই চাই, পথ না ফুরানো পর্যন্ত তিনি যেন আমাকে পথ দেখিয়ে যান।",
+    "pointsEn": [
+      "What did my faith make me do this week, and what did it stop me from doing?",
+      "Which deed of mine, done where no one saw it, would I be glad to meet again on that Day?",
+      "Do I ask Allah for guidance as someone who always needs it, or only when I already feel lost?",
+      "Where in my life have I let what I believe and what I do drift apart?",
+      "What feeds my faith, and when did I last give it that?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে আমার ঈমান আমাকে দিয়ে কোন কাজটা করিয়েছে, আর কোন কাজ থেকে ফিরিয়ে রেখেছে?",
+      "কেউ দেখেনি এমন কোন আমলের সঙ্গে সেদিন আবার দেখা হলে আমি খুশি হব?",
+      "আল্লাহর কাছে হেদায়েত কি আমি সব সময়ের দরকার ভেবে চাই, নাকি শুধু পথ হারিয়েছি মনে হলে?",
+      "জীবনের কোন জায়গায় আমার বিশ্বাস আর আমার কাজ আলাদা হয়ে গেছে?",
+      "কীসে আমার ঈমান তাজা হয়? শেষ কবে তাকে সেই খোরাক দিয়েছি?"
+    ],
+    "lessonEn": "Feed your faith with good deeds and ask your Lord for guidance every day, for by that faith He guides you in this life and brings you to the Garden.",
+    "lessonBn": "নেক আমল দিয়ে ঈমানকে তাজা রাখুন, আর প্রতিদিন রবের কাছে হেদায়েত চান। এই ঈমানের কারণেই তিনি দুনিয়ায় পথ দেখান, আর জান্নাতে পৌঁছে দেন।"
   }
 };
 

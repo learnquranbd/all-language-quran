@@ -763,6 +763,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Passage, Two Destinations",
+          "bn": "এক প্রসঙ্গে দুই ঠিকানা"
+        },
+        "p": [
+          {
+            "en": "Inna alladhina amanu wa-'amilu as-salihat: indeed, those who believed and did righteous deeds. The verse has fifteen Arabic words, and it opens with the same inna that opened 10:7. There, a people were described who do not hope for the meeting with Allah, who are content with this world and heedless of His signs, and 10:8 named their refuge as the Fire. As-Sa'di marks the turn in a single line: when Allah had mentioned their punishment, He mentioned the reward of those who obey. How the two verses word their causes is set out in the reflection on 10:8.",
+            "bn": "ইন্নাল্লাযীনা আমানূ ওয়া আমিলুস সালিহাত: নিশ্চয়ই যারা ঈমান এনেছে আর নেক আমল করেছে। আয়াতে আরবি শব্দ পনেরোটি। শুরুটা সেই ইন্না দিয়ে, যা দিয়ে শুরু হয়েছিল ১০:৭। সেখানে ছিল এমন মানুষের কথা, যারা আল্লাহর সঙ্গে সাক্ষাতের আশা রাখে না, দুনিয়া নিয়েই খুশি, তাঁর নিদর্শন থেকে উদাসীন। ১০:৮ জানিয়ে দিয়েছে, তাদের ঠিকানা আগুন। মোড়টা সা'দী ধরেন একটি মাত্র লাইনে: তাদের শাস্তির কথা বলার পর আল্লাহ বললেন অনুগতদের সওয়াবের কথা। দুই আয়াতে কারণ বলার ভঙ্গি কোথায় মেলে, সে কথা আছে ১০:৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an describes this second group by what they did with the signs. They are the fortunate people who pondered over the signs of Allah, came to recognise Him through them, believed in Him, and then took on what that faith asked of them. The sun, the moon and the turning of night and day, set out in 10:5 and 10:6, were in front of both groups. Some passed them by; others stopped. The rest of the verse moves in three steps: who these people are, what their Lord does for them, and where they arrive.",
+            "bn": "এই দ্বিতীয় দলের পরিচয় মাআরিফুল কুরআন দেয় একটি কথা দিয়ে: নিদর্শন সামনে পেয়ে তারা কী করেছিল। তারা সৌভাগ্যবান। আল্লাহর নিদর্শন নিয়ে ভেবেছে, ভাবতে ভাবতে তাঁকে চিনেছে, তাঁর উপর ঈমান এনেছে, তারপর সেই ঈমান যা চায় তা নিজের দায়িত্ব বলে মেনে নিয়েছে। ১০:৫ ও ১০:৬ আয়াতের সূর্য, চাঁদ আর রাত-দিনের পালাবদল তো দুই দলেরই চোখের সামনে ছিল। কেউ পাশ কাটিয়ে গেছে, কেউ থেমেছে। আয়াতের বাকি অংশ এগোয় তিনটি ধাপে: তারা কারা, তাদের রব তাদের জন্য কী করেন, আর শেষে তারা কোথায় পৌঁছায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Stands Beside Belief",
+          "bn": "ঈমানের পাশে যা দাঁড়িয়ে আছে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains amanu as those who affirmed Allah and His Messenger, and the righteous deeds as acting in obedience to Allah and keeping to His command. Al-Qurtubi glosses belief with a single verb: saddaqu, they affirmed. Ibn Kathir sets the whole description in order: they believed in Allah, affirmed the messengers, carried out what they were commanded, and so did righteous deeds. In all three, accepting the truth comes first, and living by it follows.",
+            "bn": "তাবারীর ব্যাখ্যায় আমানূ মানে যারা আল্লাহ ও তাঁর রাসূলকে সত্য বলে মেনেছে। আর নেক আমল মানে আল্লাহর আনুগত্যে কাজ করা, তাঁর আদেশের ভেতরে থাকা। কুরতুবী ঈমানের অর্থ দেন একটি ক্রিয়া দিয়ে: সাদ্দাকূ, তারা সত্য বলে মেনেছে। ইবন কাসীর পুরো পরিচয়টা সাজান ক্রম ধরে। তারা আল্লাহর উপর ঈমান এনেছে, রাসূলদের সত্য বলে মেনেছে, যা আদেশ পেয়েছে তা পালন করেছে, আর এভাবেই নেক আমল করেছে। তিনজনের কথাতেই আগে সত্যকে মেনে নেওয়া, তারপর সেই মতো চলা।"
+          },
+          {
+            "en": "As-Sa'di draws the link tighter. They joined faith, he says, with carrying out what faith requires, and he counts two kinds of deeds within that: deeds of the heart and deeds of the limbs, done with sincerity and in following. On that reading, what nobody sees belongs on the list as well. An honest intention kept in the chest is a deed, and so is the charity that leaves the hand. The two examples are ours; the division is his.",
+            "bn": "সা'দী সম্পর্কটা আরও শক্ত করে বাঁধেন। তাঁর কথায়, তারা ঈমানের সঙ্গে মিলিয়েছে ঈমান যা দাবি করে তা পালন করাকে। সেই পালনের মধ্যে তিনি দুই রকম আমল গোনেন: অন্তরের আমল আর অঙ্গপ্রত্যঙ্গের আমল। আর তা হতে হবে ইখলাসের সঙ্গে, অনুসরণের সঙ্গে। এ ব্যাখ্যা ধরলে যে আমল কেউ দেখে না, তালিকায় তারও জায়গা আছে। বুকের ভেতরে রাখা খাঁটি নিয়ত আমল, হাত থেকে বেরিয়ে যাওয়া সদকাও আমল। উদাহরণ দুটি আমাদের, ভাগটা তাঁর।"
+          },
+          {
+            "en": "This matters for the next clause, because there only faith is named. The verse does not say that their Lord guides them by their faith and their deeds. Ma'arif al-Qur'an takes up the point: since belief was coupled with good deeds just before, the belief meant here is belief that good deeds support. So the shorter wording does not drop the deeds. They are already inside the word, the way we say a tree and mean its fruit too.",
+            "bn": "পরের অংশের জন্য কথাটা জরুরি, কারণ সেখানে নাম এসেছে শুধু ঈমানের। তাদের রব তাদের ঈমান ও আমলের কারণে পথ দেখান, আয়াত এভাবে বলেনি। মাআরিফুল কুরআন বিষয়টা ধরে। একটু আগেই ঈমানের সঙ্গে নেক আমল জুড়ে দেওয়া হয়েছে, তাই এখানে ঈমান মানে সেই ঈমান, যার পেছনে নেক আমলের জোর আছে। কথা ছোট হয়েছে, আমল বাদ পড়েনি। গাছ বললে আমরা যেমন তার ফলও বুঝি, আমল তেমনি ঈমান শব্দটির ভেতরেই রয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Small Letter Before Faith",
+          "bn": "ঈমানের আগে ছোট্ট হরফটি"
+        },
+        "p": [
+          {
+            "en": "Yahdihim rabbuhum bi-imanihim: their Lord guides them by their faith. A search of the Arabic text finds the pair yahdihim rabbuhum, their Lord guides them, in this verse alone. The discussion turns on the letter ba, joined to the word for faith. Ibn Kathir allows it two senses. It may give the cause: because of their faith in this world, Allah guides them on the Day of Resurrection over the Sirat, until they cross it and come through safely to the Garden.",
+            "bn": "ইয়াহদীহিম রাব্বুহুম বিঈমানিহিম: তাদের রব তাদের ঈমানের কারণে তাদের পথ দেখান। আরবি পাঠে খুঁজলে দেখা যায়, ইয়াহদীহিম রাব্বুহুম, অর্থাৎ তাদের রব তাদের পথ দেখান, এই জোড়া শব্দ কেবল এ আয়াতেই আছে। আলোচনাটা ঘোরে ঈমান শব্দের গায়ে লাগা বা হরফটিকে ঘিরে। ইবন কাসীরের মতে এর দুই অর্থ হতে পারে। হতে পারে এটি কারণ বোঝায়। দুনিয়ায় তারা ঈমান এনেছিল, সেই কারণে কিয়ামতের দিন আল্লাহ তাদের সিরাতের উপর পথ দেখাবেন, যতক্ষণ না তারা তা পার হয়ে নিরাপদে জান্নাতে পৌঁছায়।"
+          },
+          {
+            "en": "Or it may point to a help, isti'ana: faith itself assists them on the way. For this Ibn Kathir quotes Mujahid, whose words at-Tabari records through several chains: it will be for them a light by which they walk. Al-Baghawi and al-Qurtubi give Mujahid's view more fully, that He guides them over the Sirat to the Garden and makes for them a light by which they walk. The light of that Day has verses of its own, and the reflections on 57:12 and 57:28 treat it.",
+            "bn": "আবার হতে পারে এটি সহায়তা বোঝায়, আরবিতে ইস্তিআনা: ঈমান নিজেই পথে তাদের সহায় হবে। এর পক্ষে ইবন কাসীর মুজাহিদের কথা আনেন, যা তাবারী কয়েকটি সনদে বর্ণনা করেছেন: তা তাদের জন্য আলো হবে, সেই আলোয় তারা হাঁটবে। বাগাভী ও কুরতুবীর কাছে মুজাহিদের মতটি আরও খোলা। আল্লাহ তাদের সিরাতের উপর দিয়ে জান্নাতের পথ দেখাবেন, আর তাদের জন্য এমন আলো করে দেবেন যাতে তারা হেঁটে যাবে। সেদিনের আলোর কথা আলাদা আয়াতেই আছে, আলোচনা রয়েছে ৫৭:১২ ও ৫৭:২৮ আয়াতে।"
+          },
+          {
+            "en": "As-Sa'di and the Muyassar take the first sense: because of the faith they have. Ibn Kathir introduces both with it may be, and leaves them there. The difference lies in the angle. On the first, faith is the reason Allah guides them; on the second, it is also what helps them walk. In neither does faith do the guiding on its own. The subject of the verb is rabbuhum, their Lord, and the letter only tells us how He does it.",
+            "bn": "সা'দী ও মুয়াসসার প্রথম অর্থটি নেন: তাদের সঙ্গে যে ঈমান আছে, তার কারণে। ইবন কাসীর দুটির আগেই বলেন 'হতে পারে', তারপর সেভাবেই রেখে দেন। তফাতটা দেখার কোণে। প্রথম অর্থে আল্লাহ কেন তাদের পথ দেখান, ঈমান তার কারণ। দ্বিতীয় অর্থে ঈমান তাদের হাঁটতেও সাহায্য করে। তবে কোনো অর্থেই ঈমান একা একা পথ দেখায় না। ক্রিয়ার কর্তা রাব্বুহুম, তাদের রব। হরফটি শুধু বলে, কাজটা তিনি কীভাবে করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Guiding Leads",
+          "bn": "এ পথ কোথায় গিয়ে থামে"
+        },
+        "p": [
+          {
+            "en": "Guided to what? At-Tabari answers: their Lord directs them, by their faith in Him, to the Garden. Abu Rawq, in al-Qurtubi, says the same, and al-Baghawi supplies the words he finds left unsaid: to a garden, where the rivers flow beneath them. The Muyassar adds the road that leads there. Allah shows them the way to the Garden, grants them the deeds that bring them to it, and then rewards them with entry and His good pleasure.",
+            "bn": "কীসের দিকে পথ দেখান? তাবারীর জবাব: তাঁর উপর ঈমানের কারণে তাদের রব তাদের জান্নাতের পথ দেখান। কুরতুবীর তাফসীরে আবু রাওকও একই কথা বলেন। বাগাভীর মতে এখানে কিছু কথা উহ্য আছে, আর তিনি তা বসিয়ে দেন: এমন জান্নাতের দিকে, যেখানে তাদের তলদেশে নদী বয়ে যায়। মুয়াসসার সেখানে যাওয়ার রাস্তাটার কথাও বলে। আল্লাহ তাদের জান্নাতের পথ চেনান, যে আমল সেখানে পৌঁছে দেয় তার তাওফীক দেন, তারপর সওয়াব হিসেবে দেন জান্নাতে প্রবেশ আর তাঁর সন্তুষ্টি।"
+          },
+          {
+            "en": "Al-Qurtubi's own gloss looks elsewhere: He increases them in guidance, as in 47:17, where those who are guided are given more of it. Another view places the guiding in this life: by their faith their Lord guides them to His religion, meaning that He guided them because they affirmed the truth. At-Tabari reports it from others, and al-Baghawi under it is said; neither text names who held it.",
+            "bn": "কুরতুবীর নিজের ব্যাখ্যা যায় অন্য দিকে: তিনি তাদের হেদায়েত বাড়িয়ে দেন। যেমন ৪৭:১৭ আয়াতে, যারা হেদায়েত পেয়েছে তারা পায় আরও হেদায়েত। আরেকটি মত এই পথ দেখানোকে রাখে দুনিয়ার জীবনেই। ঈমানের কারণে তাদের রব তাদের তাঁর দীনের পথ দেখান, অর্থাৎ তারা সত্যকে মেনে নিয়েছে বলেই তিনি তাদের হেদায়েত দিয়েছেন। তাবারী মতটি আনেন 'অন্যরা বলেন' বলে, বাগাভী আনেন 'বলা হয়' বলে। মতটি কার, দুই তাফসীরের কোনোটিতেই তা লেখা নেই।"
+          },
+          {
+            "en": "Two early voices hear the gift itself in the verb. 'Atiyya, in al-Qurtubi, says He guides them means He rewards and recompenses them; al-Hasan says it means He has mercy on them. The commentaries list these answers side by side, and this article does not choose between them. Whatever is given, the road, more guidance, the reward or the mercy, the verse itself ties it to faith.",
+            "bn": "আগের যুগের দুজন ক্রিয়াটির মধ্যেই দানের কথা শোনেন। কুরতুবীর তাফসীরে আতিয়্যা বলেন, পথ দেখান মানে তিনি তাদের সওয়াব ও প্রতিদান দেন। হাসান বলেন, মানে তিনি তাদের উপর রহম করেন। তাফসীরগুলো জবাবগুলোকে পাশাপাশি রাখে, এ লেখাও কোনো একটি বেছে নেয় না। যা-ই দেওয়া হোক, পথ, আরও হেদায়েত, সওয়াব কিংবা রহমত, আয়াত নিজেই তাকে বাঁধে ঈমানের সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shown the Road, or Taken There",
+          "bn": "রাস্তা চেনানো, না পৌঁছে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an stops at the verb. The well-known sense of hidaya, it says, is to tell or show the way; at times it also means taking someone all the way to where he wants to go. Here it holds that the second is intended, and that the destination is the Garden, as the words that follow make clear. The first sense gives a traveller directions. The second brings him to the door.",
+            "bn": "মাআরিফুল কুরআন থামে ক্রিয়াটির কাছে। হেদায়েতের পরিচিত অর্থ পথ বলে দেওয়া বা দেখিয়ে দেওয়া। কখনো কখনো এর অর্থ হয় কাউকে একেবারে গন্তব্যে পৌঁছে দেওয়া। মাআরিফের মতে এখানে দ্বিতীয় অর্থটিই উদ্দেশ্য, আর গন্তব্য হলো জান্নাত, পরের শব্দগুলো থেকেই তা পরিষ্কার। প্রথম অর্থে মুসাফির রাস্তার খোঁজ পায়। দ্বিতীয় অর্থে তাকে দরজা পর্যন্ত পৌঁছে দেওয়া হয়।"
+          },
+          {
+            "en": "As-Sa'di keeps the verb open to both worlds. The greatest reward, he says, is guidance itself. In this life Allah teaches them what benefits them, favours them with the deeds that grow out of guidance, and guides them to look into His signs. He guides them to the straight path and also along it, and in the next life to the path that leads to the Gardens of Bliss. Someone already on the road still needs guiding at every step.",
+            "bn": "সা'দী ক্রিয়াটিকে দুই জগতের জন্যই খোলা রাখেন। তাঁর কথায়, সবচেয়ে বড় সওয়াব হলো হেদায়েত নিজেই। দুনিয়ায় আল্লাহ তাদের উপকারী জ্ঞান দেন, হেদায়েত থেকে যে আমল জন্মায় তা দিয়ে অনুগ্রহ করেন, আর তাঁর নিদর্শনের দিকে তাকানোর পথ দেখান। তিনি তাদের সরল পথের দিকে নেন, আবার সেই পথের উপর চলতেও পথ দেখান। আর আখিরাতে নেন সেই পথে, যা পৌঁছায় নেয়ামতে ভরা জান্নাতে। যে রাস্তায় উঠে গেছে, প্রতিটি কদমে তারও তো পথ দেখানো দরকার।"
+          },
+          {
+            "en": "Two other verses stand close by. The reflection on 47:6 asks when and where such guiding happens. And in 7:43 the people of the Garden, with rivers flowing beneath them, say: praise to Allah, who guided us to this. Here their Lord promises to guide them; there they look back and thank Him for having done it. The link between the two is our own reading, not a commentator's.",
+            "bn": "কাছাকাছি আরও দুটি আয়াত আছে। এমন পথ দেখানো কখন হয়, কোথায় হয়, সে প্রশ্ন তোলা হয়েছে ৪৭:৬ আয়াতের আলোচনায়। আর ৭:৪৩ আয়াতে জান্নাতবাসীদের তলদেশে নদী বইছে, আর তারা বলছে: সব প্রশংসা আল্লাহর, যিনি আমাদের এর পথ দেখিয়েছেন। এখানে তাদের রব পথ দেখানোর ওয়াদা করছেন। সেখানে তারা পেছন ফিরে সেই পথ দেখানোর জন্যই শোকর করছে। দুই আয়াতের এই যোগসূত্র আমাদের নিজের পড়া, কোনো তাফসীরকারের কথা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "I Am Your Deed",
+          "bn": "আমি তোমার আমল"
+        },
+        "p": [
+          {
+            "en": "Ibn Jurayj explains the clause with a scene, carried by at-Tabari and Ibn Kathir. When the believer rises from his grave, his deed is given a handsome form and a good scent. It comes to meet him and gives him good news of every kind. He asks, Who are you? It says, I am your deed. It is made a light before him until it brings him into the Garden. That, says Ibn Jurayj, is their Lord guides them by their faith.",
+            "bn": "ইবন জুরাইজ কথাটি বোঝান একটি দৃশ্য দিয়ে, যা তাবারী ও ইবন কাসীর দুজনেই এনেছেন। মুমিন যখন কবর থেকে উঠবে, তার আমলকে দেওয়া হবে সুন্দর চেহারা আর সুঘ্রাণ। আমল এগিয়ে এসে তাকে সব রকম কল্যাণের সুখবর দেবে। সে জিজ্ঞেস করবে, তুমি কে? জবাব আসবে, আমি তোমার আমল। তারপর তাকে করে দেওয়া হবে তার সামনের আলো, যতক্ষণ না সে তাকে জান্নাতে ঢুকিয়ে দেয়। ইবন জুরাইজ বলেন, তাদের রব তাদের ঈমানের কারণে পথ দেখান, এ কথার অর্থ এটাই।"
+          },
+          {
+            "en": "These are an early scholar's words, not the Prophet's ﷺ. Qatada has a similar account, introduced only with it has reached us that the Prophet ﷺ said. Ibn Kathir calls it mursal, with no one named between Qatada and the Prophet ﷺ, and adds that Allah knows best. Al-Qurtubi relays something close to it as the meaning of a hadith, and names no collection. So it is mentioned here and not quoted. The commentaries read here attach no other hadith to this verse.",
+            "bn": "এ হলো আগের যুগের একজন আলেমের কথা, নবী ﷺ-এর কথা নয়। কাতাদার কাছেও এমন এক বর্ণনা আছে, যার শুরুতে তিনি শুধু বলেন, আমাদের কাছে পৌঁছেছে যে নবী ﷺ বলেছেন। ইবন কাসীর একে বলেন মুরসাল, অর্থাৎ কাতাদা ও নবী ﷺ-এর মাঝে কারও নাম নেই, আর যোগ করেন, আল্লাহই ভালো জানেন। কুরতুবী কাছাকাছি একটি কথা আনেন 'হাদীসের মর্ম' বলে, কোনো কিতাবের নাম দেন না। তাই এখানে শুধু উল্লেখ করা হলো, উদ্ধৃত করা হলো না। এখানে পড়া তাফসীরগুলো এ আয়াতের সঙ্গে আর কোনো হাদীস জোড়েনি।"
+          },
+          {
+            "en": "A general narration in Sahih al-Bukhari (6514), not tied to this verse, says that of all that follows a person to the grave, only the deeds stay; its wording is in the reflection on 19:95. Ibn Jurayj's scene has another half, where the deed of one who denied the truth takes an ugly form and clings to him until it casts him into the Fire. That half belongs with 10:8, and it passes no sentence on anyone living.",
+            "bn": "সহীহ বুখারীর (৬৫১৪) একটি সাধারণ হাদীস আছে, যা এ আয়াতের সঙ্গে জোড়া নয়। তার মর্ম: মানুষের সঙ্গে কবর পর্যন্ত যা যা যায়, তার মধ্যে থেকে যায় কেবল আমল। পুরো পাঠ আছে ১৯:৯৫ আয়াতের আলোচনায়। ইবন জুরাইজের দৃশ্যের আরেকটা অর্ধেক আছে। সেখানে সত্য অস্বীকারকারীর আমল কুৎসিত চেহারা নিয়ে তার গায়ে লেগে থাকে, শেষে তাকে আগুনে ফেলে। সে অংশের জায়গা ১০:৮ আয়াতে। জীবিত কারও উপর তা কোনো রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rivers in Front, or Below",
+          "bn": "নদী সামনে, নাকি নিচে"
+        },
+        "p": [
+          {
+            "en": "Tajri min tahtihimu al-anhar: rivers flow beneath them. At-Tabari raises the puzzle himself. The rivers of the Garden run on the surface, without furrows, so how can they pass beneath its people? He answers that beneath them means before them, in the orchards of bliss. In 19:24 Maryam (AS) hears that her Lord has placed a stream beneath her, and she was not sitting on top of it. In 43:51 Pharaoh says rivers flow beneath him, meaning in front of him. Al-Baghawi reads it the same way, with the verse of Maryam (AS).",
+            "bn": "তাজরী মিন তাহতিহিমুল আনহার: তাদের তলদেশে নদী বয়ে যায়। প্রশ্নটা তাবারী নিজেই তোলেন। জান্নাতের নদী তো বয় মাটির উপর দিয়ে, কোনো খাদ ছাড়াই। তাহলে তা মানুষের নিচ দিয়ে যায় কীভাবে? তাঁর জবাব: এখানে তাদের নিচে মানে তাদের সামনে, নেয়ামতের বাগানে। ১৯:২৪ আয়াতে মারইয়াম (আঃ) শোনেন, তাঁর রব তাঁর নিচে একটি ঝরনা রেখেছেন, অথচ তিনি ঝরনার উপরে বসে ছিলেন না। ৪৩:৫১ আয়াতে ফেরাউন বলে নদী তার নিচ দিয়ে বয়, মানে তার সামনে দিয়ে। বাগাভীও মারইয়াম (আঃ)-এর আয়াতটি এনে একই অর্থ করেন।"
+          },
+          {
+            "en": "Other answers stand beside this. Al-Baghawi reports, under it is said, that beneath them means by their command. Al-Qurtubi records two more: beneath their orchards, with an unspoken and before the clause, or beneath their couches, which he finds the better picture for delight and for the view. The same words are used of the people of the Garden in 7:43 and 18:31, while the more frequent phrase is beneath it, of the gardens themselves; the reflection on 2:25 takes that up.",
+            "bn": "এর পাশে আরও জবাব আছে। বাগাভী 'বলা হয়' বলে আনেন, তাদের নিচে মানে তাদের হুকুমে। কুরতুবী আরও দুটি মত লেখেন। একটিতে বাক্যের আগে একটি 'আর' উহ্য, অর্থ তাদের বাগানের নিচ দিয়ে। অন্যটিতে অর্থ তাদের আসনের নিচ দিয়ে, আর আনন্দ ও দৃশ্যের দিক থেকে এটিই তাঁর কাছে বেশি সুন্দর। জান্নাতবাসীদের বেলায় হুবহু এই শব্দ আছে ৭:৪৩ ও ১৮:৩১ আয়াতেও। তবে বেশি দেখা যায় 'তার তলদেশে', অর্থাৎ বাগানের। সে কথা আছে ২:২৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bliss of Heart and Body",
+          "bn": "অন্তরের সুখ, শরীরের সুখ"
+        },
+        "p": [
+          {
+            "en": "Fi jannati an-na'im: in the gardens of bliss. As-Sa'di says Allah tied the gardens to bliss because they hold it complete, and he divides it in two. The heart has joy and gladness, the sight of the Most Merciful and the hearing of His speech, delight in His pleasure and nearness, and the company of loved ones. The body has food, drink and more that no mind has pictured. He lists the heart's share first, and at greater length. The phrase, with the other verses that carry it, is gathered in the reflection on 37:43.",
+            "bn": "ফী জান্নাতিন নাঈম: নেয়ামতে ভরা জান্নাতে। সা'দী বলেন, আল্লাহ জান্নাতকে নেয়ামতের সঙ্গে জুড়েছেন, কারণ সেখানে নেয়ামত পরিপূর্ণ। তিনি একে দুই ভাগে দেখান। অন্তরের জন্য আছে আনন্দ আর খুশি, পরম দয়াময়কে দেখা, তাঁর কথা শোনা, তাঁর সন্তুষ্টি ও নৈকট্যের সুখ, আর প্রিয়জনদের সঙ্গ। শরীরের জন্য আছে খাবার, পানীয় আর এমন আরও কিছু, যা কারও কল্পনায় আসেনি। অন্তরের ভাগটাই তিনি আগে বলেন, বলেনও বেশি করে। শব্দ দুটি আর যেসব আয়াতে আছে, সেগুলো একসঙ্গে পাওয়া যাবে ৩৭:৪৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Faith to Walk By",
+          "bn": "যে ঈমান নিয়ে পথ চলা"
+        },
+        "p": [
+          {
+            "en": "A limit needs stating. The verse describes those who believed and did righteous deeds. It names no living person, and it licenses no one to declare himself or anyone else safely arrived, or to use 10:8 to shut a neighbour out. Allah alone knows whose faith is sound and how a life will end. What a believer takes from the verse is hope, and a reason to look after the faith he will be led by.",
+            "bn": "একটা সীমা বলে রাখা দরকার। আয়াতটি তাদের পরিচয় দেয়, যারা ঈমান এনেছে আর নেক আমল করেছে। জীবিত কারও নাম এতে নেই। নিজেকে বা অন্য কাউকে নিশ্চিত জান্নাতি ঘোষণা করার অনুমতি এ আয়াত কাউকে দেয় না, ১০:৮ দেখিয়ে কোনো প্রতিবেশীকে বাইরে ঠেলে দেওয়ার অনুমতিও দেয় না। কার ঈমান খাঁটি, কার জীবন কীভাবে শেষ হবে, তা জানেন কেবল আল্লাহ। মুমিন এখান থেকে নেয় আশা, আর যে ঈমানের কারণে সে পথ পাবে, তার যত্ন নেওয়ার তাগিদ।"
+          },
+          {
+            "en": "One prayer suits it. In a general narration in Sahih Muslim (2725), the Prophet ﷺ taught 'Ali (RA) to ask Allah for guidance and, while asking, to think of finding the road; its wording is in the reflection on 26:78. Say it today, then ask: what did my faith make me do since morning? What did it hold me back from? If it were my only light tonight, how far ahead could I see?",
+            "bn": "একটি দোয়া এর সঙ্গে মানায়। সহীহ মুসলিমের (২৭২৫) এক সাধারণ হাদীসে নবী ﷺ আলী (রাঃ)-কে শিখিয়েছেন আল্লাহর কাছে হেদায়েত চাইতে, আর চাওয়ার সময় রাস্তা খুঁজে পাওয়ার কথা মনে রাখতে। পুরো পাঠ আছে ২৬:৭৮ আয়াতের আলোচনায়। আজই দোয়াটি করুন, তারপর নিজেকে জিজ্ঞেস করুন: সকাল থেকে আমার ঈমান আমাকে দিয়ে কী করিয়েছে? কী থেকে ফিরিয়ে রেখেছে? আজ রাতে এটিই যদি আমার একমাত্র আলো হতো, কত দূর পর্যন্ত দেখতে পেতাম?"
+          }
+        ]
+      }
+    ]
+  },
   "10:11": {
     "sections": [
       {
