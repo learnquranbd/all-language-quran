@@ -13763,6 +13763,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:154": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Scene Picks Up Again",
+          "bn": "কাহিনি আবার এগোয়"
+        },
+        "p": [
+          {
+            "en": "The two verses before it stepped out of the story. 7:152 gave the sentence on those who took the calf, and 7:153 opened the way back to everyone who repents. This verse returns to Musa (AS), last seen at prayer in 7:151, asking for forgiveness and mercy. It has fifteen Arabic words and three things to tell. The anger fell silent. He took up the tablets. And in what was written in them was guidance and mercy, for those who fear their Lord.",
+            "bn": "আগের দুটি আয়াত কাহিনি থেকে একটু সরে দাঁড়িয়েছিল। যারা বাছুরকে উপাস্য বানিয়েছিল, ৭:১৫২ তাদের রায় শুনিয়েছে। ৭:১৫৩ ফেরার পথ খুলে দিয়েছে প্রত্যেক তওবাকারীর জন্য। এবার কথা ফিরল মূসা (আঃ)-এর কাছে। তাঁকে শেষ দেখা গিয়েছিল ৭:১৫১ আয়াতে, দোয়ায়, ক্ষমা আর রহমত চাইছেন। আরবিতে আয়াতটি পনেরো শব্দের, বলার কথা তিনটি। রাগ চুপ হয়ে গেল। তিনি ফলকগুলো তুলে নিলেন। আর সেগুলোর লেখায় ছিল পথনির্দেশ ও রহমত, তাদের জন্য যারা নিজেদের রবকে ভয় করে।"
+          },
+          {
+            "en": "Set the verse beside 7:150 and the same tablets stand in both. There he cast them down; here he takes them up, and the word has not changed: al-alwah, the tablets. Between the two come his brother's answer, the prayer, the sentence and the promise. This verse is about the other end of the scene: what followed once the anger was over, and what was there to be picked up.",
+            "bn": "৭:১৫০ আয়াতের পাশে রাখলে দেখা যায়, দুই জায়গায় সেই একই ফলক। সেখানে তিনি ফেলে দিয়েছিলেন, এখানে তুলে নিলেন। শব্দটা বদলায়নি: আল-আলওয়াহ, ফলকগুলো। মাঝখানে এসেছে ভাইয়ের জবাব, দোয়া, রায় আর ক্ষমার আশ্বাস। এ আয়াতের বিষয় দৃশ্যের অন্য প্রান্ত: রাগ ফুরানোর পর কী হলো, আর তুলে নেওয়ার মতো কী সেখানে ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Anger That Fell Silent",
+          "bn": "রাগ যখন চুপ হলো"
+        },
+        "p": [
+          {
+            "en": "Wa lamma sakata 'an Musa al-ghadab: word for word, and when the anger fell silent from Musa. The root s-k-t, silence, comes only once in the whole Qur'an, here. Al-Muyassar, Ibn Kathir, al-Baghawi and al-Qurtubi all explain it with a neighbouring word, sakana: it grew still. At-Tabari says it held back from him and grew still, and that whoever holds back from a thing is called silent from it. A person who stops talking is called silent, he says, only because he has held back from speech.",
+            "bn": "ওয়া লাম্মা সাকাতা আম মূসাল গাদাব: হুবহু ধরলে, আর যখন মূসার কাছ থেকে রাগ চুপ হয়ে গেল। স-ক-ত ধাতুর মানে চুপ হওয়া, আর গোটা কুরআনে ধাতুটি এসেছে মাত্র একবার, এখানেই। মুয়াসসার, ইবন কাসীর, বাগাভী ও কুরতুবী সবাই একে বোঝান কাছাকাছি আরেক শব্দে, সাকানা: শান্ত হলো। তাবারী বলেন, রাগ তাঁর থেকে বিরত হলো ও শান্ত হলো। যে-ই কোনো কিছু থেকে বিরত হয়, আরবিতে তাকে বলা হয় সেটা থেকে চুপ। কথা থামানো মানুষকেও চুপ বলা হয় শুধু এ জন্যই যে, সে কথা থেকে বিরত হয়েছে।"
+          },
+          {
+            "en": "At-Tabari adds a usage reported from Yunus al-Jarmi: it is said, the grief fell silent from him, and Yunus claimed the same could be said of anything. Al-Qurtubi goes to the root of the word. Silence, he says, is at bottom stillness and holding back, and he gives the saying that the valley ran for three days and then grew still, meaning it held back from running. In both examples something was moving with force, and then it was not. Grief, a flood, and here, anger.",
+            "bn": "তাবারী ইউনুস আল-জারমী থেকে একটা ব্যবহার আনেন: বলা হয়, তার দুঃখ চুপ হয়ে গেল। ইউনুসের দাবি, যেকোনো কিছুর বেলায়ই এমন বলা চলে। কুরতুবী যান শব্দের গোড়ায়। তাঁর মতে চুপ হওয়ার মূল কথা স্থির হওয়া আর থেমে যাওয়া। উদাহরণ দেন এই কথা দিয়ে: উপত্যকায় পানি বইল টানা তিনটি দিন, তারপর শান্ত হলো, মানে বয়ে চলা থামাল। দুই উদাহরণেই কিছু একটা জোরে চলছিল, তারপর আর চলল না। দুঃখ, পানির স্রোত, আর এখানে রাগ।"
+          },
+          {
+            "en": "'Ikrima, in al-Qurtubi, takes the phrase as turned round: it was Musa (AS) who fell silent from the anger. The comparison given is that people say both I put the finger into the ring and I put the ring onto the finger. On the first reading the anger goes quiet; on 'Ikrima's, the man does. Al-Qurtubi, who himself explains the verb as growing still, sets this beside it without argument. Both arrive at the same moment: the anger is over.",
+            "bn": "কুরতুবী ইকরিমার কথাও আনেন। তাঁর মতে বাক্যটা উল্টে বলা: আসলে মূসা (আঃ)-ই রাগ থেকে চুপ হলেন। যেমন লোকে দুভাবেই বলে, আঙুল আংটিতে ঢোকালাম, আবার আংটি আঙুলে ঢোকালাম। প্রথম ব্যাখ্যায় চুপ হয় রাগ, ইকরিমার ব্যাখ্যায় চুপ হন মানুষটি। কুরতুবী নিজে ক্রিয়াটির অর্থ করেন শান্ত হওয়া, আর ইকরিমার কথাটি তর্ক ছাড়াই পাশে রাখেন। দুই পথ গিয়ে মেলে একই মুহূর্তে: রাগ ফুরিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Angry for Allah, Then Calm",
+          "bn": "আল্লাহর জন্য রাগ, তারপর শান্তি"
+        },
+        "p": [
+          {
+            "en": "This was no ordinary temper. Ibn Kathir says the anger was at his people for worshipping the calf, and that he had cast the tablets down in its intensity, out of jealous care for Allah and anger for His sake. Most of the other commentaries read here simply note that these are the tablets he had cast, and none finds fault with him. Why he cast them is discussed in the reflection on 7:150, which also carries a line quoted by al-Qurtubi: Musa (AS) was quick to return.",
+            "bn": "এ সাধারণ মেজাজের রাগ ছিল না। ইবন কাসীর বলেন, রাগ ছিল নিজের জাতির উপর, তারা বাছুরের পূজা করেছিল বলে। সেই রাগের তীব্রতায় তিনি ফলকগুলো ফেলেছিলেন, আর তা ছিল আল্লাহর জন্য গায়রত, আল্লাহরই জন্য রাগ। এখানে পড়া বাকি তাফসীরগুলোর বেশির ভাগ শুধু জানায়, এগুলো সেই ফলক যা তিনি ফেলেছিলেন। কোনোটিই তাঁর দোষ ধরে না। কেন ফেলেছিলেন, সে আলোচনা আছে ৭:১৫০-এর লেখায়। সেখানে কুরতুবীর উদ্ধৃত একটি কথাও আছে: মূসা (আঃ) দ্রুত ফিরে আসতেন।"
+          },
+          {
+            "en": "As-Sa'di describes the stillness from within. His anger settled, he writes, his soul returned to its calm, and he knew the situation he was in; so he busied himself with the thing most important to him, and took up the tablets. The tablets, he adds, were great in worth and noble. Whatever else was waiting in that camp, the only act of his this verse mentions is taking up the words of his Lord.",
+            "bn": "শান্ত হওয়ার ভেতরের ছবিটা আঁকেন সা'দী। তাঁর ভাষায়, রাগ থামল, মন আবার শান্ত হলো, আর তিনি কোন অবস্থায় আছেন তা বুঝলেন। তখন মন দিলেন নিজের কাছে সবচেয়ে জরুরি বিষয়ে, ফলকগুলো তুলে নিলেন। সা'দী আরও বলেন, ফলকগুলো ছিল মর্যাদায় বিরাট ও মহান। সেই শিবিরে আর যা-ই তাঁর অপেক্ষায় থাকুক, এ আয়াত তাঁর একটাই কাজের কথা বলে: রবের বাণী হাতে তুলে নেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In What State He Found Them",
+          "bn": "ফলকগুলো তখন কী অবস্থায়"
+        },
+        "p": [
+          {
+            "en": "The verse says he took the tablets; it does not say in what state he found them. The commentators fill that in from reports, and the reports do not agree. Ibn Kathir says many commentators hold that they broke when he cast them and that he gathered them afterwards. That, he adds, is why some of the early generations said that he found guidance and mercy in them while the detail had gone. At-Tabari says only that he took them after casting them, when some of them had gone, and does not say how much.",
+            "bn": "আয়াত বলে তিনি ফলকগুলো নিলেন। কী অবস্থায় পেলেন, তা বলে না। তাফসীরকারেরা সে জায়গাটা ভরেন বর্ণনা দিয়ে, আর বর্ণনাগুলো এক কথা বলে না। ইবন কাসীর জানান, অনেক তাফসীরকারের মতে ফেলার সময় সেগুলো ভেঙে গিয়েছিল, পরে তিনি জড়ো করেন। তিনি যোগ করেন, এ জন্যই সালাফের কেউ কেউ বলেছেন: মূসা (আঃ) সেগুলোতে পথনির্দেশ ও রহমত পেলেন, তবে বিস্তারিত অংশ চলে গেছে। তাবারী শুধু বলেন, ফেলার পর তিনি সেগুলো তুলে নিলেন, তখন তার কিছু চলে গেছে। কতটুকু, তা বলেন না।"
+          },
+          {
+            "en": "Others give a measure. Al-Baghawi says six sevenths had gone. 'Ata', in al-Qurtubi, says that only a seventh was left, and the text adds at once that nothing of the limits and rulings was lost. Another account, from Ibn 'Abbas (RA) and 'Amr ibn Dinar, is that Musa (AS) fasted forty days and they were returned to him in two tablets; in al-Qurtubi's version nothing of them was missing. Ma'arif al-Qur'an mentions reports that they had broken, and says that this time Allah gave him the Torah written on some other material.",
+            "bn": "অন্যরা পরিমাণও বলেন। বাগাভীর মতে সাত ভাগের ছয়টি ভাগ চলে গিয়েছিল। কুরতুবীর উদ্ধৃতিতে আতা বলেন, বাকি ছিল কেবল সাত ভাগের এক ভাগ। সঙ্গে সঙ্গেই সেখানে যোগ করা আছে, তবে হুদুদ ও বিধিবিধানের কিছুই হারায়নি। আরেক বর্ণনা ইবন আব্বাস (রাঃ) ও আমর ইবন দীনারের: মূসা (আঃ) চল্লিশ দিন রোজা রাখলেন, তারপর দুটি ফলকে সেগুলো তাঁকে ফিরিয়ে দেওয়া হলো। কুরতুবীর বর্ণনায় আছে, তার কিছুই খোয়া যায়নি। মাআরিফুল কুরআন এমন বর্ণনার কথা বলে যে সেগুলো ভেঙে গিয়েছিল, আর জানায়, এবার আল্লাহ তাঁকে তাওরাত দিলেন অন্য কিছুর উপর লেখা।"
+          },
+          {
+            "en": "None of this is settled here. A caution from Ibn al-Jawzi on whether they broke at all, relayed by al-Qurtubi, is in the reflection on 7:150. What is worth noticing is where every account ends. Gathered from pieces, kept in part, or given back whole, the tablets he took up held the two things this verse names. No one quoted above says that the guidance or the mercy was what went missing.",
+            "bn": "এ মতভেদের মীমাংসা এখানে করা হচ্ছে না। আদৌ ভেঙেছিল কি না, সে বিষয়ে ইবনুল জাওযীর যে সতর্কবার্তা কুরতুবী এনেছেন, তা আছে ৭:১৫০-এর লেখায়। খেয়াল করার বিষয় হলো, সব বর্ণনা গিয়ে কোথায় থামে। টুকরো জড়ো করা হোক, আংশিক থাকুক, কিংবা পুরোটাই ফিরিয়ে দেওয়া হোক, তিনি যে ফলক তুলে নিলেন তাতে ছিল আয়াতে বলা জিনিস দুটি। পথনির্দেশ বা রহমত হারিয়ে গিয়েছিল, উপরে যাঁদের কথা এসেছে তাঁদের কেউ তা বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nuskha: A Copy of What",
+          "bn": "নুসখা: কিসের অনুলিপি"
+        },
+        "p": [
+          {
+            "en": "Wa fi nuskhatiha: and in their inscription. Al-Qurtubi explains the word from naskh, carrying what is in one book over into another, and says that the original you copied from is called a nuskha and the copy made from it is called a nuskha too. Ma'arif al-Qur'an, whose translation has contents here, says the word signifies a writing copied from a book or other writings. If this is a copy, what was it copied from? The commentators answer in more than one way.",
+            "bn": "ওয়া ফী নুসখাতিহা: আর সেগুলোর লেখায়। কুরতুবী শব্দটা বোঝান নাসখ থেকে, যার মানে এক কিতাবে যা আছে তা আরেক কিতাবে তুলে নেওয়া। যে মূল থেকে লেখা হলো সেটাকেও নুসখা বলে, যে অনুলিপি হলো সেটাকেও। মাআরিফুল কুরআনের অনুবাদে এখানে আছে 'বিষয়বস্তু', তবে সেখানেও বলা হয়েছে, শব্দটির মানে কোনো কিতাব বা অন্য লেখা থেকে নকল করা লেখা। তাহলে একটা প্রশ্ন ওঠে: এ যদি অনুলিপি হয়, তবে কিসের? তাফসীরকারেরা এর জবাব দেন একাধিকভাবে।"
+          },
+          {
+            "en": "One answer looks upward. The tablets are meant, al-Baghawi reports, because they were copied from the Preserved Tablet, and al-Qurtubi lists the same source. A second answer looks at the broken pieces, from which another copy was made. Al-Qushayri, in al-Qurtubi, joins this to the account of the tablets being given back: the guidance and mercy are in what was copied from the broken tablets and carried over to the new ones. 'Ata' takes the word as what was left of them.",
+            "bn": "একটি জবাব তাকায় উপরের দিকে। বাগাভী বর্ণনা করেন, এখানে ফলকগুলোই উদ্দেশ্য, কারণ সেগুলো লাওহে মাহফুজ থেকে অনুলিপি করা। কুরতুবীও একই উৎসের কথা উল্লেখ করেন। আরেক জবাব তাকায় ভাঙা টুকরোর দিকে, যা থেকে আরেক অনুলিপি তৈরি হয়েছিল। কুরতুবীর উদ্ধৃতিতে কুশাইরী একে মেলান ফলক ফিরিয়ে দেওয়ার বর্ণনার সঙ্গে: ভাঙা ফলক থেকে নকল করে যা নতুন ফলকে তুলে আনা হলো, তাতেই ছিল পথনির্দেশ ও রহমত। আতার মতে শব্দটির মানে, সেগুলোর যতটুকু বাকি ছিল।"
+          },
+          {
+            "en": "The last answer needs no original at all. At-Tabari reads the word simply as what was written in them. Al-Qurtubi closes his list with the same sense: what was written in them for him, with no need for a source to carry it from, as one says, copy what so-and-so says, meaning set it down in your book. The same root returns in 45:29, of deeds being written down: Indeed, We were having transcribed whatever you used to do. That comparison is made here; the commentaries on this verse do not draw it.",
+            "bn": "শেষ জবাবে কোনো মূল কপি লাগেই না। তাবারী শব্দটির সহজ অর্থ নেন: সেগুলোতে যা লেখা হয়েছে। কুরতুবীও তালিকা শেষ করেন এই অর্থে: তাঁর জন্য সেগুলোতে যা লেখা হলো, কোনো মূল থেকে নকল হওয়ার দরকার নেই। যেমন কেউ বলে, অমুক যা বলছে তা নকল করো, মানে তোমার খাতায় লিখে রাখো। একই ধাতু ফিরে আসে ৪৫:২৯ আয়াতে, আমল লিখে রাখার কথায়: তোমরা যা করতে, আমি তা লিপিবদ্ধ করাচ্ছিলাম। মিলটা এখানে দেখানো হলো, এ আয়াতের তাফসীরগুলোতে তা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Writing Held",
+          "bn": "লেখার ভেতরে যা ছিল"
+        },
+        "p": [
+          {
+            "en": "Hudan wa rahma: guidance and mercy. At-Tabari and al-Muyassar explain the first as a making clear of the truth. Al-Qurtubi and al-Baghawi say what each delivers from: guidance from misguidance, and mercy from punishment. As-Sa'di opens the guidance out. In the tablets, he says, was the way out of misguidance, the telling apart of truth and falsehood, the deeds that are good and the deeds that are evil, and direction to the best of actions, character and manners. The counsel and rulings written on them are taken up under 7:145.",
+            "bn": "হুদান ওয়া রাহমাহ: পথনির্দেশ আর রহমত। তাবারী ও মুয়াসসার প্রথমটির অর্থ করেন সত্যকে স্পষ্ট করে দেওয়া। কুরতুবী ও বাগাভী বলে দেন কোনটা কী থেকে বাঁচায়: পথনির্দেশ গুমরাহি থেকে, রহমত আজাব থেকে। সা'দী পথনির্দেশ কথাটা খুলে বলেন। ফলকে ছিল গুমরাহি থেকে বেরোনোর পথ, হক ও বাতিলের ফারাক, ভালো আমল ও মন্দ আমলের পরিচয়, আর সবচেয়ে সুন্দর কাজ, চরিত্র ও আদবের দিশা। ফলকে লেখা উপদেশ ও বিধানের আলোচনা আছে ৭:১৪৫-এর লেখায়।"
+          },
+          {
+            "en": "Mercy, in as-Sa'di's words, belongs to someone: it is mercy and happiness for whoever acts on them and knows their rulings and their meanings. A thought follows from his sentence. A book does not become mercy by being owned, or by being kept safe on a high shelf; it becomes mercy as it is learned and lived. The people around Musa (AS) had bowed to a calf that, as 7:148 says, could neither speak to them nor guide them. What he now took up could guide.",
+            "bn": "সা'দীর কথায় রহমতটা কারও জন্য: যে এগুলো অনুযায়ী আমল করে, আর এর বিধান ও অর্থ জানে, এ তার জন্য রহমত ও সৌভাগ্য। তাঁর বাক্য থেকে একটা ভাবনা বেরিয়ে আসে। কিতাব ঘরে থাকলে বা উঁচু তাকে যত্নে তোলা থাকলেই রহমত হয় না, হয় যখন তা শেখা হয় আর জীবনে নামে। মূসা (আঃ)-এর চারপাশের লোকেরা ঝুঁকেছিল এমন এক বাছুরের দিকে, যা ৭:১৪৮ আয়াতের ভাষায় তাদের সঙ্গে কথাও বলে না, পথও দেখায় না। তিনি এখন যা তুলে নিলেন, তা পথ দেখায়।"
+          },
+          {
+            "en": "The pair returns where the Qur'an speaks of revealed books. Of the Scripture given to Musa (AS), 6:154 and 28:43 both say guidance and mercy. Earlier in this surah, 7:52 speaks of a Book brought as guidance and mercy to a people who believe, and near its end 7:203 has the Prophet ﷺ say the same of what is revealed to him from his Lord. In those two verses the pair is tied to people who believe. Here it is tied to those who fear their Lord.",
+            "bn": "আসমানি কিতাবের কথায় কুরআনে এই জোড়া বারবার ফেরে। মূসা (আঃ)-কে দেওয়া কিতাব সম্পর্কে ৬:১৫৪ ও ২৮:৪৩ দুটি আয়াতই বলে পথনির্দেশ ও রহমত। এ সূরারই আগের দিকে ৭:৫২ বলে এমন এক কিতাবের কথা, যা আনা হয়েছে ঈমানদার লোকদের জন্য পথনির্দেশ ও রহমত হিসেবে। শেষ দিকে ৭:২০৩ আয়াতে নবী ﷺ একই কথা বলেন তাঁর রবের কাছ থেকে তাঁর প্রতি যা ওহী হয় তা নিয়ে। ওই দুই আয়াতে জোড়াটি বাঁধা ঈমানদারদের সঙ্গে। এখানে বাঁধা তাদের সঙ্গে, যারা নিজেদের রবকে ভয় করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Letter Before Their Lord",
+          "bn": "রবের আগে ছোট্ট একটি হরফ"
+        },
+        "p": [
+          {
+            "en": "Lilladhina hum li-rabbihim yarhabun: for those who fear their Lord. At-Tabari says these are people who fear Allah and dread His punishment for disobeying Him, and al-Muyassar says nearly the same. Is the guidance closed, then, to everyone else? As-Sa'di answers that not everyone accepts Allah's guidance and mercy. The ones who accept it, yield to it and receive it willingly are those who fear Him. Whoever fears neither Allah nor the standing before Him grows through it only in arrogance and aversion, and Allah's proof stands against him.",
+            "bn": "লিল্লাযীনা হুম লিরাব্বিহিম ইয়ারহাবূন: তাদের জন্য, যারা নিজেদের রবকে ভয় করে। তাবারীর ব্যাখ্যায় এরা আল্লাহকে ভয় করে, আর নাফরমানির জন্য তাঁর শাস্তির ভয় রাখে। মুয়াসসারও প্রায় তাই বলে। তাহলে বাকিদের জন্য কি এ পথনির্দেশ বন্ধ? সা'দীর জবাব, আল্লাহর হেদায়াত ও রহমত সবাই কবুল করে না। কবুল করে, মেনে নেয় আর খুশিমনে গ্রহণ করে তারাই, যারা তাঁকে ভয় করে। যে আল্লাহকে ভয় করে না, তাঁর সামনে দাঁড়ানোকেও না, এতে তার কেবল ঔদ্ধত্য আর বিমুখতাই বাড়ে, আর আল্লাহর প্রমাণ তার বিরুদ্ধে দাঁড়িয়ে যায়।"
+          },
+          {
+            "en": "Ibn Kathir listens to the small li- before their Lord. Rahba, the fear named here, has been given the sense of submission as well, he says, and that is why the verb is joined to its object by this letter. On his reading, then, the fear is more than alarm. A frightened person may run from what he fears; the person in this verse lowers himself before his Lord. It is easier to see, in that light, why he would find guidance in the writing: he comes to it ready to be told.",
+            "bn": "'তাদের রব' কথাটার আগে ছোট্ট এক লাম আছে, লি-রাব্বিহিম। ইবন কাসীর কান পাতেন সেখানে। তিনি বলেন, এখানে রাহবা বা ভয়ের ভেতরে নত হওয়ার অর্থও ভরে দেওয়া হয়েছে, তাই ক্রিয়াটি এই হরফ দিয়ে কর্মের সঙ্গে জুড়েছে। এ ব্যাখ্যায় ভয়টা নিছক আতঙ্ক নয়। আতঙ্কিত মানুষ যা ভয় করে তা থেকে পালাতে পারে। আয়াতের মানুষটি নিজের রবের সামনে নত হয়। ওই লেখায় সে কেন পথ খুঁজে পাবে, তা তখন বোঝা সহজ হয়: সে আসে শুনতে তৈরি হয়ে।"
+          },
+          {
+            "en": "Others explain the letter differently. The grammarians of Kufa, in al-Qurtubi, count it as extra; al-Baghawi says it is added for emphasis; and al-Kisa'i passes on a similar usage from someone who heard al-Farazdaq. Another view is that the object stands before its verb here, and so the letter sits well, as in 12:43. Al-Akhfash reads it as because of: it is for their Lord's sake that they fear, not to be seen and not to be heard of.",
+            "bn": "হরফটির ব্যাখ্যা অন্যরা দেন অন্যভাবে। কুরতুবীর বিবরণে কুফার ব্যাকরণবিদদের মতে এটি অতিরিক্ত। বাগাভী বলেন, জোর দেওয়ার জন্য বাড়তি আনা। কিসাঈ এমনই এক ব্যবহার বর্ণনা করেন এমন একজনের কাছ থেকে, যিনি ফারাযদাককে তা বলতে শুনেছেন। আরেক মতে, কর্ম এখানে ক্রিয়ার আগে এসেছে, তাই লাম মানিয়ে গেছে, যেমন ১২:৪৩ আয়াতে। আখফাশ পড়েন 'জন্য' অর্থে: তারা ভয় করে রবেরই জন্য, লোককে দেখাতে নয়, সুনাম কুড়াতেও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What to Do With Quiet",
+          "bn": "চুপ হওয়ার পরের কাজ"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse tells of a prophet and of the tablets given to him for the Children of Israel, in a story whose wrong, the worship of the calf, belongs to a people of history. It licenses nothing against any living person or community. None of the commentaries read here attaches a hadith of the Prophet ﷺ to it, and none is brought here. Nor does the verse set his anger beside ours: his, Ibn Kathir says, was for Allah.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একজন নবীর কথা বলে, আর বনী ইসরাঈলের জন্য তাঁকে দেওয়া ফলকের কথা। কাহিনির অন্যায়টা, বাছুরের পূজা, ইতিহাসের এক জাতির। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এখানে পড়া তাফসীরগুলোর কোনোটি এ আয়াতে নবী ﷺ-এর কোনো হাদীস আনে না, তাই এখানেও আনা হলো না। আয়াত তাঁর রাগকে আমাদের রাগের পাশেও বসায় না। ইবন কাসীর বলেন, তাঁর রাগ ছিল আল্লাহর জন্য।"
+          },
+          {
+            "en": "Most of us know the hour when anger has gone quiet and the room is still full of what was said in it. The verse shows a use for that quiet, and as-Sa'di names it: turning to what matters most. A prayer put off, a page of the Qur'an left open, a promise made to someone at home. Two verses on, in 7:156, mercy is to be written for those who fear Allah, give zakah and believe in His signs. Here mercy was already in the writing.",
+            "bn": "রাগ চুপ হয়ে গেছে, অথচ ঘরজুড়ে তখনও রাগের মাথায় বলা কথাগুলো ভাসছে, এমন সময় আমাদের প্রায় সবারই চেনা। আয়াত দেখায় সেই নীরবতা কাজে লাগানোর পথ, আর সা'দী তা বলে দেন: সবচেয়ে জরুরি জিনিসে মন দেওয়া। পিছিয়ে দেওয়া নামাজ, খোলা পড়ে থাকা কুরআনের পাতা, ঘরের কাউকে দেওয়া কথা। দুই আয়াত পরে, ৭:১৫৬ আয়াতে, রহমত লিখে দেওয়ার কথা আসে তাদের জন্য, যারা আল্লাহকে ভয় করে, যাকাত দেয় আর তাঁর আয়াতসমূহে ঈমান আনে। এখানে রহমত ছিল লেখার ভেতরেই।"
+          }
+        ]
+      }
+    ]
+  },
   "7:155": {
     "sections": [
       {

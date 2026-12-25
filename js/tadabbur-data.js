@@ -61373,6 +61373,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Leave the date of the Hour with Allah, who alone knows it, and put your care into being ready today; there is no shame in saying, I do not know.",
     "lessonBn": "কিয়ামতের তারিখ আল্লাহর কাছেই থাক, তা শুধু তিনিই জানেন। আপনি মন দিন আজকের প্রস্তুতিতে। 'আমি জানি না' বলতে কোনো লজ্জা নেই।"
+  },
+  "7:154": {
+    "reflectionEn": "The Qur'an picks a striking word for the end of Musa's (AS) anger: it fell silent. That anger had been for Allah, over a people bowing to a calf. Once it went quiet, the verse shows him doing one thing. He took up the tablets. And it tells us what was written in them: guidance and mercy, for those who fear their Lord. My own anger is seldom so clean, but I know that quiet, the stillness when the loud hour has passed. I can fill it by going back over who was right. Or I can reach for what matters most: my prayer, my Qur'an, a duty someone is waiting for. What do I usually pick up first?",
+    "reflectionBn": "মূসা (আঃ)-এর রাগ শেষ হওয়ার কথা বলতে কুরআন বেছে নেয় চমকে দেওয়ার মতো এক শব্দ: রাগ চুপ হয়ে গেল। সে রাগ ছিল আল্লাহর জন্য, একদল মানুষ বাছুরের সামনে ঝুঁকে পড়েছিল বলে। চুপ হওয়ার পর আয়াতে তাঁর একটাই কাজ দেখা যায়। তিনি ফলকগুলো তুলে নিলেন। আয়াত জানিয়ে দেয় তাতে কী লেখা ছিল: পথনির্দেশ আর রহমত, তাদের জন্য যারা নিজেদের রবকে ভয় করে। আমার রাগ এত পরিষ্কার হয় কমই, তবে ওই নীরবতা আমি চিনি, ঝড়ের সময়টা কেটে গেলে যা নামে। কে ঠিক ছিল সেই হিসাব কষে আমি তা ভরে ফেলতে পারি। আবার হাত বাড়াতে পারি সবচেয়ে জরুরি জিনিসের দিকে: আমার নামাজ, আমার কুরআন, এমন কোনো দায়িত্ব যার জন্য কেউ অপেক্ষা করছে। সাধারণত আমি আগে কোনটা তুলে নিই?",
+    "pointsEn": [
+      "When my last anger went quiet, what was the first thing I reached for?",
+      "Whose cause was that anger serving: Allah's, someone who had been wronged, or only my own pride?",
+      "Is there something good I set aside in a hard week and have not yet picked up again?",
+      "Do I open the Qur'an as someone who fears his Lord and wants to be led, or as someone who has already made up his mind?",
+      "Which line of its guidance have I read many times and still not acted on?"
+    ],
+    "pointsBn": [
+      "শেষবার রাগ চুপ হওয়ার পর আমি সবার আগে কোন জিনিসের দিকে হাত বাড়িয়েছিলাম?",
+      "সেই রাগ কার পক্ষে ছিল: আল্লাহর জন্য, যার উপর অন্যায় হয়েছে তার জন্য, নাকি শুধু আমার নিজের অহংকারের জন্য?",
+      "কঠিন কোনো সপ্তাহে সরিয়ে রাখা এমন কোন ভালো কাজ আছে, যা আমি আজও আবার হাতে তুলে নিইনি?",
+      "আমি কি কুরআন খুলি রবকে ভয় করে, পথ পেতে চেয়ে, নাকি আগেই মন স্থির করে ফেলে?",
+      "এর পথনির্দেশের কোন কথাটা আমি বহুবার পড়েছি, অথচ এখনো আমলে আনিনি?"
+    ],
+    "lessonEn": "When anger goes quiet, reach first for what matters most: go back to the Book of your Lord, for its guidance and mercy are for those who fear Him.",
+    "lessonBn": "রাগ চুপ হলে আগে হাত বাড়ান সবচেয়ে জরুরি জিনিসের দিকে। ফিরে যান আপনার রবের কিতাবের কাছে, কারণ তার পথনির্দেশ ও রহমত তাদেরই জন্য, যারা তাঁকে ভয় করে।"
   }
 };
 
