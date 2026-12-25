@@ -4027,6 +4027,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:49": {
+    "sections": [
+      {
+        "h": {
+          "en": "Set Down in Every Hand",
+          "bn": "সবার হাতে রাখা খাতা"
+        },
+        "p": [
+          {
+            "en": "The mountains are gone, the ground lies bare, and people stand in rows before their Lord (18:47 and 18:48). Now something is placed: wa wudi'a l-kitab, and the book is set down. The verb does not name who places it. At-Tabari does: on that Day Allah places the book of His servants' deeds in their hands, and some take it with the right hand and some with the left. Al-Muyassar says the same of each person's record. As-Sa'di says who wrote it: these are the books of deeds that the noble angels wrote, now brought forward.",
+            "bn": "পাহাড় সরে গেছে, জমিন উন্মুক্ত, মানুষ তাদের রবের সামনে সারি বেঁধে দাঁড়িয়ে (১৮:৪৭ ও ১৮:৪৮)। এবার কিছু একটা রাখা হয়: ওয়া উদিআল কিতাব, আর কিতাব রাখা হবে। কে রাখবেন, ক্রিয়াটি তা বলে না। তাবারী বলেন: সেদিন আল্লাহ বান্দাদের আমলের কিতাব তাদের হাতে রাখবেন, কেউ তা নেবে ডান হাতে, কেউ বাঁ হাতে। মুয়াসসারও প্রত্যেকের আমলনামা নিয়ে এ কথাই বলে। কিতাবগুলো কার লেখা, তা জানান সা'দী: সম্মানিত ফেরেশতারা আমলের যে কিতাব লিখেছিলেন, সেগুলোই তখন হাজির করা হবে।"
+          },
+          {
+            "en": "Al-kitab is singular, but al-Qurtubi calls it a noun for a whole kind, and al-Baghawi explains it as books. On the placing there are other views. Al-Baghawi adds, under 'it is said', that they are placed before Allah. Al-Kalbi, in al-Qurtubi, takes the book to mean the reckoning, named so because people are reckoned by their written deeds. Al-Qurtubi gives the view of the hands from Muqatil and calls it the more apparent. With it he brings a long account that Ka'b gave 'Umar (RA), through an unnamed man; it is only mentioned here. The same opening words stand in 39:69, where more readings are told.",
+            "bn": "আল-কিতাব শব্দটি একবচন। তবে কুরতুবীর কথায় এটি গোটা জাতটাকে বোঝায়, আর বাগাভী এর ব্যাখ্যা করেন বহু কিতাব বলে। রাখা হবে কোথায়, তা নিয়ে আরও মত আছে। বাগাভী 'বলা হয়' বলে যোগ করেন, রাখা হবে আল্লাহর সামনে। কুরতুবীতে কালবীর মত: কিতাব মানে এখানে হিসাব। মানুষের হিসাব হবে তাদের লেখা আমল ধরে, তাই হিসাবকেই কিতাব বলা হয়েছে। হাতে রাখার মতটি কুরতুবী আনেন মুকাতিল থেকে, আর একেই বেশি স্পষ্ট বলেন। সঙ্গে আনেন উমর (রাঃ)-কে বলা কা'বের এক লম্বা বর্ণনা, যার সূত্রে একজন নাম-না-জানা লোক আছেন। এখানে তার উল্লেখটুকুই থাকল। ৩৯:৬৯ আয়াতেও শুরুর এই শব্দগুলো আছে, আরও কিছু ব্যাখ্যা সেখানে বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Afraid of Their Own Page",
+          "bn": "নিজের পাতার ভয়"
+        },
+        "p": [
+          {
+            "en": "Fa-tara l-mujrimina mushfiqina mimma fih: and you see the criminals fearful of what is in it. At-Tabari explains: afraid and in dread of the evil deeds written there, which they did in this world, in case they are held to account for them. Who are they? At-Tabari reads the criminals as those who set up partners with Allah; al-Muyassar says the disobedient. As-Sa'di describes the moment: when the books are brought, hearts fly, distress grows heavy, and solid rock could almost melt.",
+            "bn": "ফাতারাল মুজরিমীনা মুশফিকীনা মিম্মা ফীহ: তখন আপনি অপরাধীদের দেখবেন, কিতাবে যা আছে তার ভয়ে তারা আতঙ্কিত। তাবারীর ব্যাখ্যা: দুনিয়ায় করা যেসব মন্দ কাজ সেখানে লেখা, সেগুলোর জন্য পাকড়াও হওয়ার আশঙ্কায় তারা ভীত ও শঙ্কিত। এরা কারা? তাবারীর মতে, যারা আল্লাহর সঙ্গে শরীক করত। মুয়াসসার বলে, নাফরমানেরা। মুহূর্তটার ছবি আঁকেন সা'দী: কিতাব হাজির হতেই অন্তর উড়ে যায়, কষ্ট ভারী হয়ে ওঠে, নিরেট পাথরও যেন গলে যাওয়ার জোগাড়।"
+          },
+          {
+            "en": "Mushfiq is not a word kept for the guilty; the articles on 70:27 and 52:27 set the believer's early fear beside this late fear. A hadith in Sahih Muslim (190), general and not attached to this verse, uses it of the last man to enter Paradise. His small sins are shown to him, he cannot deny them, and he is mushfiq, fearful, that the great sins will be shown next. His story ends in mercy: he is told that in place of every evil deed he has a good deed. The article on 25:70 gives the narration at length.",
+            "bn": "মুশফিক শব্দটা শুধু অপরাধীদের জন্য তোলা নয়। মুমিনের আগেভাগের ভয় আর এই দেরিতে আসা ভয়, দুটিকে পাশাপাশি রাখা হয়েছে ৭০:২৭ ও ৫২:২৭ আয়াতের আলোচনায়। সহীহ মুসলিমের এক হাদীসে (১৯০) শব্দটি এসেছে সবার শেষে জান্নাতে ঢোকা মানুষটিকে নিয়ে। হাদীসটি সাধারণ, এ আয়াতের সঙ্গে বাঁধা নয়। তার ছোট গুনাহগুলো তাকে দেখানো হয়, সে অস্বীকার করতে পারে না। আর সে মুশফিক, ভয়ে থাকে যে এরপর বড়গুলোও দেখানো হবে। শেষটা রহমতের: তাকে জানানো হয়, প্রতিটি মন্দ কাজের জায়গায় তার জন্য আছে নেকি। বর্ণনাটি বিস্তারিত আছে ২৫:৭০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Cry Aimed at a Book",
+          "bn": "কিতাব দেখে আর্তনাদ"
+        },
+        "p": [
+          {
+            "en": "Ya waylatana: O woe to us. Al-Baghawi explains wayl and waylah as ruin, and says that whoever falls into ruin cries out woe; the call is there to make those addressed take notice. Al-Muyassar puts it as O our ruin. Ibn Kathir hears regret in it: O our sorrow, for all that we let slip in our lives. The related cry, ya waylana, and the verses where it comes, are gathered at 37:20. The form used here, waylatana, appears in no other verse of the Qur'an.",
+            "bn": "ইয়া ওয়াইলাতানা: হায়, আমাদের দুর্ভোগ! বাগাভী বলেন, ওয়াইল আর ওয়াইলাহ মানে ধ্বংস। ধ্বংসে যে-ই পড়ে, সে-ই হায় হায় করে ওঠে। আর ডাকার ভঙ্গিটা এসেছে শ্রোতাদের সজাগ করতে। মুয়াসসারের ভাষায়: হায় আমাদের ধ্বংস! ইবন কাসীর এতে শোনেন আফসোস: জীবনভর যা কিছু হেলায় হারিয়েছি, তার জন্য হায়! কাছাকাছি আর্তনাদ ইয়া ওয়াইলানা কোন কোন আয়াতে আছে, তা জড়ো করা আছে ৩৭:২০ আয়াতের আলোচনায়। এখানকার রূপটি, ওয়াইলাতানা, কুরআনের আর কোনো আয়াতে নেই।"
+          },
+          {
+            "en": "Then the question: mali hadha l-kitab, what is it with this book? At-Tabari glosses it as what is the matter with this book, and he says they speak once they have read it. They have seen their small sins and their great sins written down, they are certain of the punishment, and they raise a clamour over deeds they recognise; they cannot deny that the record is true. As-Sa'di widens what the pages hold: every deed, secret or open, by night or by day, kept and not forgotten.",
+            "bn": "এরপর প্রশ্ন: মালি হাযাল কিতাব, এ কিতাবের হলোটা কী? তাবারী অর্থ করেন, এ কিতাবের ব্যাপারটা কী। তাঁর মতে, কথাটা তারা বলবে কিতাব পড়ার পর। ছোট গুনাহ, বড় গুনাহ সবই লেখা দেখেছে, আযাব যে আসছে তা নিশ্চিত জেনেছে। নিজেদের কাজ চিনতে পেরে তারা শোরগোল তুলবে, কিন্তু লেখাটা যে সত্য তা অস্বীকার করতে পারবে না। সা'দী আরও খুলে বলেন পাতায় কী আছে: গোপন হোক বা প্রকাশ্য, রাতের হোক বা দিনের, প্রতিটি আমল সেখানে সংরক্ষিত, কোনোটা ভুলে যাওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No One Complained of Injustice",
+          "bn": "জুলুমের নালিশ কেউ তোলেনি"
+        },
+        "p": [
+          {
+            "en": "Qatada, in at-Tabari and al-Qurtubi, noticed what the cry leaves out. The people complained, as you hear, of the counting, he said, and no one complained of being wronged. It is a close reading of the verse's own words. The guilty say that the book is complete. They do not say that it is false, or that it was written about someone else, or that the sentence is too heavy. Their complaint is itself a testimony for the record. And the closing words, your Lord wrongs no one, say aloud what their cry had already conceded.",
+            "bn": "আর্তনাদে কোন কথাটা নেই, তা ধরেছিলেন কাতাদা। তাবারী ও কুরতুবী দুজনেই তাঁর কথাটি আনেন: শুনতেই পাচ্ছ, লোকেরা নালিশ করল গণনা নিয়ে, অথচ জুলুম হয়েছে বলে কেউ নালিশ করল না। আয়াতের শব্দ খুঁটিয়ে পড়লে সত্যিই তা-ই দেখা যায়। অপরাধীরা বলছে, কিতাবে কিছু বাদ নেই। বলছে না যে লেখাটা মিথ্যা, অন্য কারও কথা, কিংবা সাজাটা বেশি হয়ে গেছে। তাদের নালিশটাই কিতাবের পক্ষে সাক্ষ্য। আর শেষের কথা, আপনার রব কারও উপর জুলুম করেন না, সেটাই মুখ ফুটে বলে যা তাদের আর্তনাদ আগেই মেনে নিয়েছে।"
+          },
+          {
+            "en": "From this Qatada drew a warning: beware of sins that are held to be slight, for they gather upon a person until they destroy him. That sentence is his own. On the same subject al-Baghawi brings a narration with his own chain from Sahl ibn Sa'd (RA), and Ibn Kathir brings another from at-Tabarani; both use an image of gathered sticks. Qatada says that such a comparison was mentioned to him from the Prophet ﷺ. The commentators give these three no grading here, so they are mentioned and not quoted. The warning given to 'A'ishah (RA) about slight deeds is at 54:53.",
+            "bn": "এখান থেকেই কাতাদা সাবধান করেন: যেসব গুনাহকে তুচ্ছ মনে হয়, সেগুলো থেকে বেঁচে থাকো। ওগুলো মানুষের উপর জমতে জমতে শেষে তাকে ধ্বংস করে ফেলে। কথাটা কাতাদার নিজের। একই বিষয়ে বাগাভী নিজের সনদে সাহল ইবন সা'দ (রাঃ) থেকে এক বর্ণনা আনেন, ইবন কাসীর আনেন তাবারানীর আরেক বর্ণনা। দুই জায়গাতেই আছে জড়ো করা কাঠির উদাহরণ। কাতাদাও বলেন, নবী ﷺ-এর এমন এক উদাহরণের কথা তাঁকে বলা হয়েছে। এই তিনটি বর্ণনার কোনোটির মান তাফসীরকারেরা এখানে বলেননি, তাই শুধু উল্লেখ থাকল, উদ্ধৃতি নয়। তুচ্ছ আমল নিয়ে আয়েশা (রাঃ)-কে করা সতর্কবাণীটি আছে ৫৪:৫৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Small Named, Then Great",
+          "bn": "আগে ছোট, তারপর বড়"
+        },
+        "p": [
+          {
+            "en": "La yughadiru saghiratan wa la kabiratan: it leaves out nothing small and nothing great. Al-Qurtubi relates that when al-Fudayl ibn 'Iyad recited this verse he would say: O woe, they cried out to Allah over the small sins before the great ones. The order is found elsewhere too; as this article's own comparison, 2:282, 9:121, 10:61, 34:3 and 54:53 all name the small, or the smaller, before the great. Perhaps people expect to find their great sins on the page. It is the small sins, long excused and long forgotten, that they did not expect to see again.",
+            "bn": "লা ইউগাদিরু সগীরাতাওঁ ওয়ালা কাবীরাহ: ছোট কিছুও বাদ দেয় না, বড় কিছুও না। কুরতুবী জানান, ফুদাইল ইবন ইয়াদ এ আয়াত পড়লে বলতেন: হায়, বড় গুনাহের আগে তারা ছোট গুনাহ নিয়েই আল্লাহর কাছে চিৎকার করে উঠল! ক্রমটা অন্য জায়গাতেও আছে। আমরা মিলিয়ে দেখেছি, ২:২৮২, ৯:১২১, ১০:৬১, ৩৪:৩ ও ৫৪:৫৩ আয়াতেও ছোট বা আরও ছোটর কথা আগে, বড়র কথা পরে। বড় গুনাহ পাতায় থাকবে, মানুষ হয়তো তা ধরেই নেয়। কিন্তু যে ছোটগুলোকে সে এতকাল অজুহাত দিয়ে সরিয়ে রেখেছে, ভুলেও গেছে, সেগুলো আবার দেখতে হবে বলে ভাবেনি।"
+          },
+          {
+            "en": "Illa ahsaha: without having counted it. The commentators gloss the verb in neighbouring ways. At-Tabari says it preserved it; as-Suddi, that it wrote it and fixed it; Muqatil ibn Hayyan, that it kept it; al-Qurtubi, that it counted it and encompassed it. Al-Qurtubi adds that the counting is ascribed to the book by an extension of language. Ibn Kathir carries the reach beyond sins: the book leaves no sin, small or great, and no deed, however small. The verb for leaving out comes in the Qur'an only here and in 18:47, and its root is told there: on that Day no person is left behind, and here no deed is.",
+            "bn": "ইল্লা আহসাহা: গুনে রাখা ছাড়া। ক্রিয়াটির অর্থ তাফসীরকারেরা কাছাকাছি ভাষায় দেন। তাবারী: সংরক্ষণ করেছে। সুদ্দী: লিখেছে, পাকা করে রেখেছে। মুকাতিল ইবন হাইয়ান: হেফাজত করেছে। কুরতুবী: গুনেছে, ঘিরে রেখেছে। কুরতুবী আরও বলেন, গোনার কাজটা কিতাবের নামে বলা হয়েছে ভাষার প্রশস্ততায়। ইবন কাসীর পরিধিটা গুনাহের বাইরেও নিয়ে যান: ছোট-বড় কোনো গুনাহ বাদ যায় না, কোনো আমলও না, তা যত ছোটই হোক। বাদ দেওয়ার এই ক্রিয়াটি কুরআনে আছে শুধু এখানে আর ১৮:৪৭ আয়াতে, মূল ধাতুর কথা সেখানেই বলা হয়েছে। সেদিন কোনো মানুষ বাদ পড়বে না, আর এখানে বাদ পড়ে না কোনো আমল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Small Might Be",
+          "bn": "ছোট বলতে কোনটা"
+        },
+        "p": [
+          {
+            "en": "What are the small and the great? The early reports answer with examples. From Ibn 'Abbas (RA), al-Qurtubi has the small as a smile and the great as laughter, explained as what is done in disobedience to Allah; al-Baghawi has loud laughter for the great. At-Tabari carries another report from him that names laughter as the small, and al-Qurtubi finds the same in al-Mawardi. He reconciles them: laughing at a sin is being pleased with it, and that pleasure is itself a sin, so such laughter is great; it may be small where there is no disobedience in it; or the word there means a smile, as in 27:19.",
+            "bn": "কোনটা ছোট, কোনটা বড়? প্রথম যুগের বর্ণনাগুলো জবাব দেয় উদাহরণ দিয়ে। ইবন আব্বাস (রাঃ) থেকে কুরতুবী আনেন: ছোট হলো মুচকি হাসি, বড় হলো হাসি। সঙ্গে ব্যাখ্যা, মানে আল্লাহর নাফরমানিতে যে হাসি। বাগাভীর বর্ণনায় বড়টি অট্টহাসি। তাবারী তাঁর থেকে আরেকটি বর্ণনা আনেন, সেখানে হাসিই ছোট। কুরতুবী মাওয়ারদীতেও তা-ই পান। এরপর তিনি দুটোকে মেলান। গুনাহ দেখে হাসা মানে তাতে খুশি হওয়া, আর গুনাহে খুশি হওয়া নিজেই গুনাহ, তাই সে হাসি বড়। নাফরমানি না থাকলে তা ছোট হতে পারে। অথবা সেখানে হাসি বলতে মুচকি হাসিই বোঝানো হয়েছে, যেমন ২৭:১৯ আয়াতে।"
+          },
+          {
+            "en": "Sa'id ibn Jubayr gives a different pair: the small are lapses such as touching and kissing, and the great is zina. What such a lapse is, lamam, is set out at 53:32. A further gloss, from the unnamed man of Banu Asad in the account of Ka'b and 'Umar (RA), makes everything short of shirk small, and shirk great. These are examples, and the verse itself draws no line. Whatever a person calls small and whatever he calls great, both words stand in the same sentence, and the book leaves out neither.",
+            "bn": "সাঈদ ইবন জুবাইরের জোড়াটা আলাদা: ছোট হলো ছোঁয়া বা চুমুর মতো পদস্খলন, বড় হলো যিনা। এমন পদস্খলন বা লামাম কাকে বলে, তা আছে ৫৩:৩২ আয়াতের আলোচনায়। কা'ব ও উমর (রাঃ)-এর সেই বর্ণনায় বনু আসাদের নাম-না-জানা লোকটির আরেক ব্যাখ্যা আছে: শিরকের নিচে যা কিছু সব ছোট, আর শিরক বড়। এগুলো উদাহরণ, আয়াত নিজে কোনো সীমারেখা টানেনি। মানুষ যাকেই ছোট বলুক আর যাকেই বড় বলুক, দুটো শব্দই আছে একই বাক্যে, আর কিতাব কোনোটাই বাদ দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Found Present, and How",
+          "bn": "হাজির পাওয়া, কোন অর্থে"
+        },
+        "p": [
+          {
+            "en": "Wa wajadu ma 'amilu hadira: and they find what they did present. Present how? At-Tabari says written and fixed in their book, and al-Baghawi says the same. Al-Qurtubi says they find the count of what they did present, then adds, under 'it is said', that they find its recompense present. As-Sa'di draws the consequence: they are not able to deny it. Ibn Kathir reads the clause of good and evil alike. He sets beside it 3:30, where every soul finds its good brought forward, 75:13, where a person is told what he sent ahead and left behind, and 86:9, where secrets are laid open.",
+            "bn": "ওয়া ওয়াজাদূ মা আমিলূ হাদিরা: তারা যা করেছে তা হাজির পাবে। হাজির কীভাবে? তাবারী বলেন, তাদের কিতাবে লেখা ও পাকা অবস্থায়। বাগাভীর কথাও তা-ই। কুরতুবীর মতে, তারা হাজির পাবে নিজেদের কাজের গণনা। এরপর 'বলা হয়' বলে যোগ করেন, হাজির পাবে কাজের প্রতিদান। ফলটা কী দাঁড়ায়, বলেন সা'দী: তারা তা অস্বীকার করতে পারবে না। ইবন কাসীর কথাটাকে ভালো-মন্দ দুয়ের জন্যই পড়েন। পাশে রাখেন ৩:৩০, যেখানে প্রত্যেকে নিজের ভালো কাজ সামনে পায়। রাখেন ৭৫:১৩, যেখানে মানুষকে জানানো হয় সে কী আগে পাঠিয়েছে আর কী পেছনে রেখে এসেছে। আর ৮৬:৯, যেখানে গোপন সব প্রকাশ হয়ে পড়ে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an relays another reading from its author's teacher, Anwar Shah Kashmiri. He held that there is no need to supply the word recompense, because the deeds themselves will become the recompense: good deeds will take the form of the blessings of Paradise, and evil deeds the form of the Fire. The article on 4:10 gives Ma'arif's example of the matchbox, and the one on 28:41 its use of the same view. All these readings keep the deed tied to its doer. They differ over what he will see: the entry, the wage, or the deed itself.",
+            "bn": "মাআরিফুল কুরআন আরেকটি ব্যাখ্যা আনে লেখকের উস্তাদ আনওয়ার শাহ কাশ্মীরী থেকে। তাঁর মতে, এখানে আলাদা করে 'প্রতিদান' শব্দটি ধরে নেওয়ার দরকার নেই, কারণ আমলগুলোই প্রতিদান হয়ে যাবে। নেক আমল রূপ নেবে জান্নাতের নিয়ামতে, মন্দ আমল রূপ নেবে আগুনে। মাআরিফের দেশলাই বাক্সের উদাহরণটি আছে ৪:১০ আয়াতের আলোচনায়, আর একই মতের আরেকটি প্রয়োগ আছে ২৮:৪১ আয়াতের আলোচনায়। সব ব্যাখ্যাতেই আমল তার মালিকের সঙ্গে বাঁধা। তফাত শুধু সে কী দেখবে তা নিয়ে: লেখাটা, মজুরিটা, নাকি কাজটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Last Clause Is Justice",
+          "bn": "শেষ কথাটা ইনসাফের"
+        },
+        "p": [
+          {
+            "en": "Wa la yazlimu rabbuka ahada: and your Lord wrongs no one. At-Tabari hears the Prophet ﷺ addressed in 'your Lord'. Nobody, he explains, is repaid with anything but what he is fit for: good is given only to those who did good, and evil only to those who did evil, and that is justice. Ad-Dahhak, in al-Qurtubi, says that He takes no person for another's crime, nor for what that person did not do. Al-Muyassar states both sides: nothing is cut from the reward of the obedient, and nothing is added to the punishment of the disobedient.",
+            "bn": "ওয়ালা ইয়াযলিমু রব্বুকা আহাদা: আর আপনার রব কারও উপর জুলুম করেন না। 'আপনার রব' কথাটায় তাবারী শোনেন নবী ﷺ-কে করা সম্বোধন। তাঁর ব্যাখ্যা: যে যার যোগ্য, তার বাইরে কিছু দিয়ে কাউকে প্রতিদান দেওয়া হয় না। ভালোর প্রতিদান পায় শুধু ভালো কাজের মানুষ, মন্দের প্রতিদান শুধু মন্দ কাজের মানুষ, আর এটাই ইনসাফ। কুরতুবীতে দাহহাকের কথা: আল্লাহ কাউকে অন্যের অপরাধে ধরেন না, যা সে করেনি তার জন্যও ধরেন না। মুয়াসসার দুই দিকই বলে: অনুগতের সওয়াব থেকে কিছু কমানো হবে না, নাফরমানের শাস্তিতে কিছু বাড়ানো হবে না।"
+          },
+          {
+            "en": "Ibn Kathir names mercy beside justice. Allah judges His creatures and wrongs none; He pardons, overlooks and has mercy, and punishes whom He wills by His power, wisdom and justice, the Judge who neither oppresses nor wrongs. He cites 4:40 and 21:47, the atom's weight and the mustard seed. The hadith of the banner raised for every betrayer, which he brings here from Ahmad through Anas (RA), is told from Ibn 'Umar (RA) at 16:27, and the hornless sheep at 20:111. Another report from Ahmad, on settling rights, for which Jabir (RA) travelled a month (18:60), is only mentioned. As-Sa'di ends: they are not outside His justice and His favour.",
+            "bn": "ইনসাফের পাশেই ইবন কাসীর রহমতের কথা বলেন। আল্লাহ সৃষ্টির মধ্যে বিচার করবেন, কারও উপর জুলুম করবেন না। তিনি মাফ করেন, ছাড় দেন, রহম করেন, আর নিজের কুদরত, হিকমত ও ইনসাফে যাকে চান শাস্তি দেন। তিনি সেই বিচারক, যিনি অন্যায়ও করেন না, জুলুমও না। ইবন কাসীর আনেন ৪:৪০ ও ২১:৪৭, অণু পরিমাণ আর সরিষার দানার কথা। প্রত্যেক বিশ্বাসঘাতকের জন্য পতাকা তোলার হাদীসটি তিনি এখানে আনেন আহমাদ থেকে, আনাস (রাঃ)-এর সূত্রে। ইবন উমর (রাঃ)-এর সূত্রে তা আছে ১৬:২৭ আয়াতের আলোচনায়, আর শিংহীন ভেড়ার কথা ২০:১১১ আয়াতের আলোচনায়। হকের ফয়সালা নিয়ে আহমাদের আরেক বর্ণনার জন্য জাবির (রাঃ) এক মাসের পথ গিয়েছিলেন (১৮:৬০)। বর্ণনাটির শুধু উল্লেখ থাকল। সা'দী শেষ করেন এভাবে: তারা তাঁর ইনসাফ ও অনুগ্রহের বাইরে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nobody Else's Page to Read",
+          "bn": "অন্যের পাতা আমার পড়ার নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what people will find in their own records on that Day, and it licenses nothing against any living person or community. 'The criminals' is Allah's word for those He will judge; it is no label for a neighbour, a rival or a group today. In this scene people are afraid of what is in their own book, and find what they themselves did. No reader of the Qur'an has been handed another person's record, or knows what in it has been forgiven.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। মানুষ সেদিন নিজের আমলনামায় কী পাবে, আয়াত তারই বর্ণনা দেয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। 'অপরাধী' কথাটা আল্লাহর, যাদের বিচার তিনি করবেন তাদের জন্য। আজকের কোনো প্রতিবেশী, প্রতিপক্ষ বা দলের গায়ে সেঁটে দেওয়ার নাম এটা নয়। এ দৃশ্যে মানুষ ভয় পায় নিজের কিতাবে যা আছে তাতে, আর হাজির পায় নিজেরই করা কাজ। কুরআনের কোনো পাঠকের হাতে অন্যের আমলনামা দেওয়া হয়নি। সেখানে কতটুকু মাফ হয়ে গেছে, তা-ও কেউ জানে না।"
+          },
+          {
+            "en": "What remains is a person and a page still being written. Qatada's warning suggests where to begin: with the wrongs that feel too light to mention, the careless word, the small unfairness, the borrowed thing never returned. The article on 4:31 sets out what is promised to those who keep away from the major sins. On Ibn Kathir's reading the small good is written too, the help nobody noticed and the prayer nobody heard. So a day can close with a short and honest count of one's own: ask forgiveness for what is there, give back what is owed, and add something good while the page is open.",
+            "bn": "বাকি থাকে একজন মানুষ, আর তার পাতা, যা এখনো লেখা হচ্ছে। শুরুটা কোথা থেকে, কাতাদার সাবধানবাণীতে তার ইশারা আছে: যেসব অন্যায় এত হালকা লাগে যে মুখেও আনি না। একটা বেখেয়াল কথা, ছোট একটা বেইনসাফি, ধার নিয়ে ফেরত না দেওয়া কোনো জিনিস। বড় গুনাহ থেকে যারা দূরে থাকে তাদের জন্য কী ওয়াদা আছে, তা আছে ৪:৩১ আয়াতের আলোচনায়। ইবন কাসীরের ব্যাখ্যায় ছোট নেকিও লেখা হয়, যে সাহায্য কারও চোখে পড়েনি, যে দোয়া কেউ শোনেনি। তাই দিনটা শেষ হতে পারে নিজের ছোট, সৎ একটা হিসাব দিয়ে। যা আছে তার জন্য মাফ চান, পাওনা ফিরিয়ে দিন, আর পাতাটা খোলা থাকতেই ভালো কিছু যোগ করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "18:50": {
     "sections": [
       {

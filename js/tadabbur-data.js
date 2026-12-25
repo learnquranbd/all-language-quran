@@ -62753,6 +62753,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let the Prophet ﷺ make the Qur'an clear to you, through his words and his life. Then do the part left to you: think a verse over until it changes something.",
     "lessonBn": "নবী ﷺ-এর কথা আর জীবন থেকে কুরআন বুঝে নিন। তারপর নিজের অংশটুকু করুন: একটা আয়াত নিয়ে ততক্ষণ ভাবুন, যতক্ষণ না তা আপনার ভেতরে কিছু বদলায়।"
+  },
+  "18:49": {
+    "reflectionEn": "The pages are set down, and the people who filled them are afraid to look. Then the cry comes: what kind of book is this, that leaves out nothing small or great? They do not say it is false. They do not say someone else's deeds were written there. They only say that it missed nothing. I know how I sort my own days. The large things I remember; the small ones I excuse: a sharp word, a glance, a promise let slip. The verse names the small first. The small good is there too, the kindness nobody saw. And the last words hold me steady: your Lord wrongs no one. Nothing will be added that I did not do. Today the page is still open.",
+    "reflectionBn": "খাতা সামনে রাখা হলো, আর যারা সেই খাতা ভরেছে তারাই তাকাতে ভয় পাচ্ছে। তারপর আর্তনাদ: এ কেমন কিতাব, ছোট-বড় কিছুই বাদ দেয়নি! তারা বলে না যে এতে মিথ্যা লেখা আছে। বলে না যে অন্য কারও কাজ তাদের নামে উঠেছে। শুধু বলে, কিছুই বাদ পড়েনি। নিজের দিনগুলোর হিসাব আমি কীভাবে রাখি, তা আমার জানা। বড় কাজগুলো মনে রাখি, ছোটগুলোর জন্য অজুহাত খুঁজি: কড়া একটা কথা, একবারের দৃষ্টি, দিয়ে না রাখা কথা। অথচ আয়াতে ছোটর নামই আগে। ছোট নেকিও সেখানে আছে, যে উপকারটুকু কেউ দেখেনি। আর শেষ কথাটা মনকে স্থির করে: আপনার রব কারও উপর জুলুম করেন না। যা আমি করিনি, তা আমার নামে যোগ হবে না। আজও পাতাটা খোলা আছে।",
+    "pointsEn": [
+      "Which small wrong have I stopped noticing because I do it so often?",
+      "If today's page were handed to me tonight, which line would I wish were not on it?",
+      "When someone points out a fault of mine, do I answer for the fault, or complain that they kept count?",
+      "What small good did I do this week that nobody saw, and can I be content to leave it unseen?",
+      "Whose record have I been trying to read, when the book that will be put in my hand is my own?"
+    ],
+    "pointsBn": [
+      "কোন ছোট অন্যায়টা এত ঘন ঘন করি যে এখন আর চোখেই পড়ে না?",
+      "আজকের পাতাটা যদি আজ রাতেই হাতে পেতাম, কোন লাইনটা দেখে মনে হতো, এটা না থাকলেই ভালো ছিল?",
+      "কেউ আমার ভুল ধরিয়ে দিলে আমি কি ভুলটার জবাব দিই, নাকি সে হিসাব রেখেছে বলে তার উপরই রাগ করি?",
+      "এ সপ্তাহে কোন ছোট ভালো কাজটা করেছি যা কেউ দেখেনি? সেটা অদেখা থেকে গেলে আমি কি খুশি থাকতে পারব?",
+      "কার আমলনামা পড়ার চেষ্টায় আছি আমি, অথচ আমার হাতে যে কিতাব দেওয়া হবে সেটা তো আমারই?"
+    ],
+    "lessonEn": "Do not wave away the small wrong or the small good, for both are being written. Put right today what you would fear to read, and trust the Lord who wrongs no one.",
+    "lessonBn": "ছোট অন্যায় বা ছোট নেকি, কোনোটাকেই হালকা ভাববেন না, দুটোই লেখা হচ্ছে। যা পড়তে ভয় পাবেন, আজই তা শুধরে নিন। আর ভরসা রাখুন সেই রবের উপর, যিনি কারও উপর জুলুম করেন না।"
   }
 };
 
