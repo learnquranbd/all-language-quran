@@ -63073,6 +63073,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The good you do is for yourself, and the evil you do comes back to you; send out only what you would be glad to receive, and put the rest right today.",
     "lessonBn": "ভালো যা করেন নিজের জন্যই করেন, আর মন্দ যা করেন তা আপনার কাছেই ফিরে আসে। তাই যা ফেরত পেলে খুশি হবেন শুধু তা-ই করুন, আর বাকিটা আজই শুধরে নিন।"
+  },
+  "19:26": {
+    "reflectionEn": "Maryam (AS) is far from home with a newborn in her arms, worn out by labour, and the words that reach her begin with food. Eat. Drink. Let your eye be at rest. Only then does the verse mention people, and even for them it gives her a single sentence: she has made a vow to the Most Merciful, and today she will speak to no human being. Her answer was coming from elsewhere. I often live this in reverse. I skip the meal, lose the sleep, and rehearse my defence for people who may never ask. Her silence was commanded to her, for her day; nobody asks me to copy it. But I can learn what comes first, and which words were never mine to say.",
+    "reflectionBn": "লোকালয় থেকে অনেক দূরে মারইয়াম (আঃ), কোলে সদ্যজাত শিশু, শরীর প্রসবের ধকলে ক্লান্ত। এমন সময় তাঁর কাছে যে কথা পৌঁছাল, তার শুরুটা খাবার নিয়ে। খাও। পান করো। চোখ জুড়াও। মানুষের কথা এল এরপরে, আর তাদের জন্যও তাঁকে দেওয়া হলো মাত্র একটি বাক্য: তিনি রহমানের জন্য মানত করেছেন, আজ কোনো মানুষের সঙ্গে কথা বলবেন না। জবাবটা আসছিল অন্য দিক থেকে। আমি প্রায়ই উল্টোটা করি। না খেয়ে থাকি, ঘুম নষ্ট করি, আর এমন লোকদের জন্য মনে মনে সাফাই সাজাই, যারা হয়তো কোনোদিন জিজ্ঞেসই করবে না। ওই নীরবতার হুকুম ছিল তাঁর জন্য, তাঁর সেই দিনের জন্য। আমাকে তা নকল করতে কেউ বলেনি। কিন্তু কোনটা আগে আসে, আর কোন কথা আদৌ আমার বলার ছিল না, সেটুকু আমি শিখতে পারি।",
+    "pointsEn": [
+      "When I am worn out, do I accept the food, rest and help Allah puts within reach, or wave them away as if needing them were a weakness?",
+      "Whose talk have I been losing sleep over this week, and has anyone actually asked me about it?",
+      "Is there a question I could answer in one honest sentence and then leave alone?",
+      "On a day when I fast, would the people around me know it from the way I speak?",
+      "Who near me has just come through something hard, and needs a meal and some quiet before my questions?"
+    ],
+    "pointsBn": [
+      "ক্লান্ত হয়ে পড়লে আল্লাহ হাতের নাগালে যে খাবার, বিশ্রাম আর সাহায্য রাখেন, আমি কি তা নিই, নাকি দরকার হওয়াটাকেই দুর্বলতা ভেবে ফিরিয়ে দিই?",
+      "এ সপ্তাহে কার কথা ভেবে আমার ঘুম নষ্ট হয়েছে? আসলে কেউ কি আমাকে সে ব্যাপারে কিছু জিজ্ঞেস করেছে?",
+      "এমন কোনো প্রশ্ন কি আছে, যার জবাব এক বাক্যে সত্যি করে বলে দিয়ে আমি সেখানেই থামতে পারি?",
+      "যেদিন রোজা রাখি, আমার কথা বলার ধরন দেখে আশপাশের মানুষ কি তা টের পায়?",
+      "আমার কাছের কে এইমাত্র কঠিন একটা সময় পার করল, যার এখন আমার প্রশ্নের আগে একবেলা খাবার আর একটু নিরিবিলি দরকার?"
+    ],
+    "lessonEn": "Take the rest and provision Allah places within your reach, and do not wear yourself out answering every voice; some answers are His to give, in His own time.",
+    "lessonBn": "আল্লাহ হাতের নাগালে যে বিশ্রাম আর রিজিক রাখেন তা গ্রহণ করুন। সবার কথার জবাব দিতে গিয়ে নিজেকে ক্ষয় করবেন না, কিছু জবাব আল্লাহই দেন, তাঁর নিজের সময়ে।"
   }
 };
 

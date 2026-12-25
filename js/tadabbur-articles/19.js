@@ -2263,6 +2263,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:26": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eat, Drink, Be at Ease",
+          "bn": "খাও, পান করো, শান্ত হও"
+        },
+        "p": [
+          {
+            "en": "Fa-kuli wa-shrabi wa-qarri 'ayna: so eat and drink and be contented. Three short commands open the verse, each of them a kindness. At-Tabari ties the first two to what has just been given: eat of the fresh dates that fall to you, drink from the water of the stream your Lord has placed beneath you, and fear neither hunger nor thirst. Al-Baghawi and the Muyassar read these two in the same way. How the dates came belongs to the reflection on 19:25.",
+            "bn": "ফাকুলী ওয়াশরাবী ওয়া কাররী আইনা: অতঃপর খাও, পান করো আর চোখ জুড়াও। আয়াতের শুরুতে পরপর তিনটি ছোট হুকুম, আর তিনটিতেই মমতা। প্রথম দুটিকে তাবারী একটু আগে পাওয়া নেয়ামতের সঙ্গে মিলিয়ে দেন: তোমার উপর যে তাজা খেজুর ঝরছে তা খাও, তোমার রব তোমার নিচে যে ঝরনা রেখেছেন তার পানি পান করো, ক্ষুধা বা পিপাসার ভয় কোরো না। বাগাভী আর মুয়াসসারও এ দুটি হুকুম এভাবেই পড়েন। খেজুর কীভাবে এল, সে কথা ১৯:২৫ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "As-Sa'di sees two cares answered here. A safe delivery, food and drink are her reassurance for the body, he says, and then the verse turns to the talk of people. Ma'arif al-Qur'an, citing Ruh al-Ma'ani, notices the order: eating is named here before drinking, since a person usually eats first and then drinks. As for who is speaking, at-Tabari, Ibn Zayd and Wahb ibn Munabbih hear her son 'Isa (AS), while al-Qurtubi mentions both him and the angel Jibril (AS). This reflection leaves the question open.",
+            "bn": "সা'দী দেখেন, এখানে দুটি দুশ্চিন্তার জবাব আছে। প্রসবের কষ্ট থেকে নিরাপদে পার হওয়া, তারপর খাবার আর পানি পাওয়া, এ হলো শরীরের দিকের সান্ত্বনা। এরপর আয়াত ফেরে মানুষের কথাবার্তার দিকে। রূহুল মাআনীর বরাতে মাআরিফুল কুরআন ক্রমটা খেয়াল করে: এখানে খাওয়ার কথা আগে, পানের কথা পরে, কারণ মানুষ সাধারণত আগে খায়, পরে পানি পান করে। কথাগুলো কে বলছেন? তাবারী, ইবন যায়দ ও ওয়াহব ইবন মুনাব্বিহ এখানে তাঁর ছেলে ঈসা (আঃ)-এর কণ্ঠ শোনেন। কুরতুবী তাঁর সঙ্গে ফেরেশতা জিবরীল (আঃ)-এর কথাও উল্লেখ করেন। এ আলোচনা কোনোটিকে চূড়ান্ত বলছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Eye Allowed to Rest",
+          "bn": "চোখ পেল বিশ্রাম"
+        },
+        "p": [
+          {
+            "en": "Behind qarri 'ayna lies the idea of an eye that cools, or settles. At-Tabari explains the words as: be glad at heart, rejoice that you have borne me, and do not grieve. The sense, he adds, is let your eye find its rest in your child; the verb was moved from the eye to its owner, just as 4:4 speaks of the women being pleased when it is their hearts that are pleased. Al-Qurtubi says, by seeing the child who is a prophet. The old saying about the cool tear of joy and the hot tear of grief is told at 20:40 and 25:74.",
+            "bn": "কাররী আইনা কথাটার মূলে আছে চোখ ঠান্ডা হওয়া, থিতু হওয়া। তাবারী এর অর্থ করেন: মন খুশি করো, আমাকে জন্ম দিয়েছ বলে আনন্দ করো, দুঃখ কোরো না। তাঁর ব্যাখ্যায় মূল কথাটা হলো, সন্তানকে পেয়ে তোমার চোখ জুড়াক। পরে ক্রিয়াটি চোখ থেকে সরে চোখের মালিকের সঙ্গে জুড়েছে, যেমন ৪:৪ আয়াতে খুশি হয় মন, অথচ বলা হয়েছে নারীরা খুশি হলে। কুরতুবী বলেন, এমন সন্তানকে দেখে যিনি নবী। আনন্দের ঠান্ডা অশ্রু আর দুঃখের গরম অশ্রুর পুরোনো কথাটা আছে ২০:৪০ ও ২৫:৭৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Another reading is gentler still. Al-Qurtubi relates from ash-Shaybani that the words mean sleep: she was being urged to eat, to drink and to sleep. Abu 'Amr explains the common Arabic blessing in the same way, that Allah gives a person's eye sleep and takes away its wakefulness, and al-Baghawi lists this sense too, under 'it is said'. A mother who has just given birth is told to take food, water, joy in her child, and perhaps sleep, before a word is said about anyone outside.",
+            "bn": "আরেকটি অর্থ আরও কোমল। কুরতুবী শাইবানী থেকে বর্ণনা করেন, কথাটার মানে ঘুমাও: তাঁকে খেতে, পান করতে আর ঘুমাতে উৎসাহ দেওয়া হচ্ছিল। আরবদের মুখে প্রচলিত 'আল্লাহ তার চোখ জুড়ান' দোয়াটিও আবু আমর এভাবেই বোঝেন: আল্লাহ তার চোখে ঘুম দিন, রাতজাগা দূর করুন। বাগাভীও 'বলা হয়' বলে এ অর্থটি রাখেন। সদ্য মা হওয়া একজনকে বলা হচ্ছে খাবার নিতে, পানি নিতে, সন্তানকে নিয়ে খুশি হতে, হয়তো একটু ঘুমাতেও। বাইরের কারও কথা তখনো ওঠেইনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Anyone Should Ask",
+          "bn": "কেউ যদি জানতে চায়"
+        },
+        "p": [
+          {
+            "en": "Then the outside world enters: fa-imma tarayinna mina l-bashari ahada, and if you see from among humanity anyone. Ibn Kathir takes it broadly, any person you see. Al-Qurtubi points out that something is left unsaid between the condition and its answer: and he asks you about your child, then say. Al-Baghawi and the Muyassar supply a question in the same way. At-Tabari fills it out: if anyone speaks to you, or asks about you, or your child, or how you came to bear him.",
+            "bn": "এবার আসে বাইরের দুনিয়া। ফাইম্মা তারায়িন্না মিনাল বাশারি আহাদা: মানুষের মধ্যে কাউকে যদি দেখো। ইবন কাসীর কথাটা ব্যাপক রাখেন, যাকেই দেখো না কেন। কুরতুবী ধরিয়ে দেন, শর্ত আর তার জবাবের মাঝখানে একটা কথা উহ্য আছে: আর সে তোমার সন্তানের ব্যাপারে জিজ্ঞেস করে, তবে বলবে। বাগাভী ও মুয়াসসারও এভাবে একটা প্রশ্ন ধরে নেন। তাবারী আরও খুলে বলেন: কেউ যদি তোমার সঙ্গে কথা বলে, কিংবা তোমার ব্যাপারে, তোমার সন্তানের ব্যাপারে বা তার জন্ম কীভাবে হলো তা নিয়ে কিছু জানতে চায়।"
+          },
+          {
+            "en": "The answer she is given is short: inni nadhartu li-r-Rahmani sawma, I have vowed to the Most Merciful abstention. At-Tabari and the Muyassar gloss the vow as making something binding on herself for Allah. Nothing in the sentence argues with the questioner, and nothing in it explains the child. It says only to whom her day has been given. The name is ar-Rahman, the same name by which Maryam (AS) sought refuge in 19:18. Then comes the limit: fa-lan ukallima l-yawma insiyya, so I will not speak today to any human being.",
+            "bn": "যে জবাব তাঁকে শেখানো হলো তা ছোট: ইন্নী নাযারতু লির রাহমানি সাওমা, আমি রহমানের জন্য সাওমের মানত করেছি। তাবারী ও মুয়াসসার মানতের অর্থ করেন, আল্লাহর জন্য কোনো কিছু নিজের উপর ওয়াজিব করে নেওয়া। এ বাক্যে প্রশ্নকারীর সঙ্গে কোনো তর্ক নেই, সন্তান নিয়ে কোনো ব্যাখ্যাও নেই। শুধু জানানো হলো, দিনটা কার জন্য দেওয়া। নামটি রহমান, ১৯:১৮ আয়াতে এ নামেই মারইয়াম (আঃ) আশ্রয় চেয়েছিলেন। তারপর আসে সীমারেখা: ফালান উকাল্লিমাল ইয়াওমা ইনসিয়্যা, তাই আজ আমি কোনো মানুষের সঙ্গে কথা বলব না।"
+          },
+          {
+            "en": "How could she say that she would not speak? Al-Qurtubi reports that most hold she was allowed to utter these very words, and as-Suddi says she was told not to add to them. Others take 'say' to mean by sign. Ibn Kathir is among them, since spoken words would clash with the promise not to speak, and so is as-Sa'di. The reflection on 19:29 weighs the two views at the moment she points to her son.",
+            "bn": "কথা বলবেন না, এ কথাটাই বা তিনি বলবেন কীভাবে? কুরতুবী জানান, অধিকাংশের মতে এ শব্দগুলো মুখে বলার অনুমতি তাঁর ছিল। সুদ্দী বলেন, তাঁকে বলে দেওয়া হয়েছিল, এর বেশি কিছু বলবে না। অন্যরা 'বলবে' শব্দটির অর্থ করেন ইশারায় জানানো। ইবন কাসীর তাঁদের একজন, কারণ মুখে বললে 'কথা বলব না' কথাটার সঙ্গেই তা মেলে না। সা'দীও তা-ই বলেন। মারইয়াম (আঃ) যখন ছেলের দিকে ইশারা করেন, সেই মুহূর্ত ধরে দুই মতের বিচার আছে ১৯:২৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Sort of Fast",
+          "bn": "কেমন ছিল সেই সাওম"
+        },
+        "p": [
+          {
+            "en": "What did sawm mean here? In the language, al-Baghawi says, it is holding back from food, drink and speech. Anas ibn Malik (RA), Ibn 'Abbas (RA) and ad-Dahhak, in the reports of at-Tabari and Ibn Kathir, read it here as silence. Al-Qurtubi says that report after report from the hadith scholars and the transmitters of the language gives this meaning, because fasting is a holding back and silence is a holding back from speech. The reflection on 2:183 cites this verse for that same root.",
+            "bn": "সাওম বলতে এখানে কী বোঝানো হয়েছে? বাগাভী বলেন, ভাষার দিক থেকে সাওম হলো খাবার, পানীয় ও কথা থেকে বিরত থাকা। তাবারী ও ইবন কাসীরের বর্ণনায় আনাস ইবন মালিক (রাঃ), ইবন আব্বাস (রাঃ) ও দাহহাক এখানে এর অর্থ করেন নীরবতা। কুরতুবী বলেন, মুহাদ্দিস আর ভাষার বর্ণনাকারীদের কাছ থেকে একের পর এক বর্ণনায় এ অর্থই এসেছে। কারণ রোজা মানে বিরত থাকা, আর নীরবতা মানে কথা থেকে বিরত থাকা। এই মূল অর্থের জন্যই ২:১৮৩ আয়াতের আলোচনায় এ আয়াতটি এসেছে।"
+          },
+          {
+            "en": "Others understood a full fast. Qatada says she fasted from food, drink and speech. As-Suddi says that whoever fasted in that time did not speak until evening. Ibn Kathir names them both with Ibn Zayd and explains that in their law a fasting person was barred from food and from speech alike. Al-Qurtubi gives it as a second view, the fast we know, with silence binding on a fast day except by sign. Both views have her silent. How such a fast sits with the command to eat and drink, the commentaries read here do not discuss.",
+            "bn": "অন্যরা এখানে পুরো রোজাই বোঝেন। কাতাদা বলেন, তিনি খাবার, পানীয় ও কথা সব থেকেই রোজা রেখেছিলেন। সুদ্দী বলেন, সে যুগে কেউ রোজা রাখলে সন্ধ্যা পর্যন্ত কথা বলত না। এ দুজনের সঙ্গে ইবন যায়দের নাম নিয়ে ইবন কাসীর বুঝিয়ে দেন, তাদের শরীয়তে রোজাদারের জন্য খাবার ও কথা দুটোই নিষেধ ছিল। কুরতুবী এটিকে দ্বিতীয় মত হিসেবে আনেন: এটা আমাদের চেনা রোজাই, আর রোজার দিনে ইশারা ছাড়া চুপ থাকা তাদের জন্য জরুরি ছিল। দুই মতেই তিনি নীরব। খাওয়া ও পান করার হুকুমের সঙ্গে এমন রোজা কীভাবে মেলে, এখানে দেখা তাফসীরগুলো তা আলোচনা করে না।"
+          },
+          {
+            "en": "Either way, the silence faced in one direction. Ad-Dahhak says that among the Children of Israel a person who strove in worship would fast from speech as he fasted from food, except for the remembrance of Allah, and that her fast was of this kind. Al-Baghawi relays, under 'it is said', that she would speak with the angels and not with people. We may add that it suits the last word, insiyya, a human being. As-Sa'di says silence was known among them as a prescribed act of worship.",
+            "bn": "যে মতই নেওয়া হোক, নীরবতাটা ছিল শুধু একটা দিকে। দাহহাক বলেন, বনী ইসরাঈলের মধ্যে কেউ ইবাদতে বেশি মেহনত করতে চাইলে খাবারের মতো কথা থেকেও রোজা রাখত, তবে আল্লাহর জিকির চলত। মারইয়াম (আঃ)-এর রোজাও ছিল এ ধরনের। বাগাভী 'বলা হয়' বলে আনেন, তিনি ফেরেশতাদের সঙ্গে কথা বলতেন, মানুষের সঙ্গে নয়। আমাদের চোখে, আয়াতের শেষ শব্দ ইনসিয়্যা, মানে মানুষ, এর সঙ্গে কথাটা মানায়। সা'দী বলেন, তাদের কাছে নীরবতা শরীয়তসম্মত ইবাদত হিসেবেই পরিচিত ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Answers to Why",
+          "bn": "কেন চুপ, তিন জবাব"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says the commentators differed over why she was told to keep from speaking, and he sets out three answers. The first is that she had no outward proof to show people, so she was told to hold back and let her child speak for her. For this he cites Ibn Mas'ud (RA), and also Wahb ibn Munabbih, who gives the promise in a few words: I will take care of the speaking for you. Ibn Kathir adds a line to Ibn Mas'ud's report, that the vow would serve as her excuse when she was asked.",
+            "bn": "কেন তাঁকে কথা না বলতে বলা হলো? তাবারী জানান, এ নিয়ে তাফসীরকারদের মধ্যে মতভেদ আছে, আর তিনি তিনটি জবাব আনেন। প্রথমটি হলো, মানুষকে দেখানোর মতো বাহ্যিক কোনো প্রমাণ তাঁর হাতে ছিল না। তাই তাঁকে থামতে বলা হলো, যাতে তাঁর হয়ে সন্তানই কথা বলে। এ মতের পক্ষে তাবারী আনেন ইবন মাসঊদ (রাঃ)-এর কথা, আর ওয়াহব ইবন মুনাব্বিহের বর্ণনা, যেখানে আশ্বাসটা কয়েক শব্দের: তোমার হয়ে কথা বলার ভার আমার। ইবন মাসঊদের বর্ণনার সঙ্গে ইবন কাসীর যোগ করেন, কেউ জিজ্ঞেস করলে এ মানত হবে তাঁর ওজর।"
+          },
+          {
+            "en": "The second answer is Qatada's: it was a sign that Allah sent for Maryam (AS) and her son. The third is as-Suddi's: she was fasting that day, a fast in that time included silence, and she was given leave for this much speech and no more. None of the three treats the silence as shame, or as an admission of anything. At-Tabari sets them side by side here without choosing.",
+            "bn": "দ্বিতীয় জবাব কাতাদার: এটা ছিল নিদর্শন, যা আল্লাহ মারইয়াম (আঃ) ও তাঁর ছেলের জন্য পাঠিয়েছিলেন। তৃতীয়টি সুদ্দীর: তিনি সেদিন রোজা রেখেছিলেন, সে যুগের রোজায় কথাও বন্ধ থাকত, আর তাঁকে শুধু এইটুকু বলার অনুমতি দেওয়া হয়েছিল। তিন জবাবের কোনোটিতেই নীরবতা লজ্জার চিহ্ন নয়, কোনো কিছুর স্বীকারোক্তিও নয়। তাবারী এখানে তিনটিকে পাশাপাশি রাখেন, কোনোটিকে বেছে নেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Proof of Its Own Kind",
+          "bn": "ঘটনা যেমন, প্রমাণও তেমন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di gives the fullest account of the wisdom in it. She was to keep from addressing them, he says, so that she could rest from their words and their talk. She was not told to argue her own case, because people would not have believed her and there was no benefit in it. And it was so that her innocence would be declared by the words of 'Isa (AS) in the cradle, the greatest witness to it. What her people said belongs to the reflections on 19:28 and 19:29.",
+            "bn": "এর হিকমত সবচেয়ে খুলে বলেন সা'দী। তাঁর কথায়, মানুষের সঙ্গে কথা বলতে মানা করা হলো, যাতে তাদের কথাবার্তা থেকে তিনি একটু স্বস্তি পান। নিজের পক্ষে যুক্তি দিতে তাঁকে বলা হয়নি, কারণ লোকে তাঁকে বিশ্বাস করত না, তাতে লাভও হতো না। আরেকটি কারণ, তিনি যে নির্দোষ, সে ঘোষণা যেন আসে দোলনার শিশু ঈসা (আঃ)-এর মুখ থেকে, যা এর সবচেয়ে বড় সাক্ষী। তাঁর লোকেরা কী বলেছিল, তা আছে ১৯:২৮ ও ১৯:২৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Then he gives the deeper reason. That a woman should bear a child without a husband, and say that no one was involved, is among the greatest of claims. Had a number of witnesses been brought for it, he says, it would still not have been believed. So the proof of an event so far outside the ordinary was made something of its own kind: the speech of 'Isa (AS) while he was still very small. We add that her word was true, though no human testimony could have carried it; He who gave the sign also gave its evidence.",
+            "bn": "এরপর তিনি আরও গভীর কারণটি বলেন। স্বামী ছাড়া একজন নারীর সন্তান হয়েছে, আর তিনি বলছেন এতে কারও কোনো ভূমিকা নেই, এ তো সবচেয়ে বড় দাবিগুলোর একটি। তাঁর কথায়, বেশ কয়েকজন সাক্ষী দাঁড় করালেও এমন দাবি কেউ বিশ্বাস করত না। তাই স্বাভাবিক নিয়মের বাইরের এ ঘটনার প্রমাণও দেওয়া হলো একই জাতের: একেবারে ছোট্ট বয়সে ঈসা (আঃ)-এর কথা বলা। এর সঙ্গে আমাদের নিজের কথা শুধু এটুকু: মারইয়াম (আঃ)-এর কথা সত্য ছিল, যদিও কোনো মানুষের সাক্ষ্য তা বহন করতে পারত না, আর নিদর্শন যিনি দিয়েছেন, তার প্রমাণও দিয়েছেন তিনিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Order Him to Speak",
+          "bn": "তাকে কথা বলতে বলো"
+        },
+        "p": [
+          {
+            "en": "May someone make such a vow today? Al-Qurtubi weighs two possibilities. One is that a vow not to speak to anyone is an act of nearness to Allah, and so binding. The other is that it is not allowed in our law, because it constricts and torments the self, like a vow to stand in the sun. He judges the second to be sound. The Muyassar says likewise that silence was worship in their law and not in the law of Muhammad ﷺ, and Qatada says that no one may vow to keep silent for a day until night. These are their words; this reflection rules on no vow.",
+            "bn": "আজ কেউ কি এমন মানত করতে পারে? কুরতুবী দুটি সম্ভাবনা সামনে রাখেন। একটি হলো, কারও সঙ্গে কথা না বলার মানত আল্লাহর নৈকট্যের কাজ, তাই তা পূরণ করা জরুরি। অন্যটি হলো, আমাদের শরীয়তে তা জায়েজ নয়, কারণ এতে নিজেকে সংকটে ফেলা হয়, কষ্ট দেওয়া হয়, যেমন রোদে দাঁড়িয়ে থাকার মানত। দ্বিতীয়টিকেই তিনি সঠিক বলেন। মুয়াসসারও জানায়, নীরবতা তাদের শরীয়তে ইবাদত ছিল, মুহাম্মাদ ﷺ-এর শরীয়তে নয়। আর কাতাদা বলেন, দিনভর রাত পর্যন্ত চুপ থাকার মানত করা কারও জন্য হালাল নয়। কথাগুলো তাঁদের, মানত নিয়ে এ আলোচনা নিজের পক্ষ থেকে কোনো বিধান দেয় না।"
+          },
+          {
+            "en": "Al-Qurtubi's evidence is a hadith recorded by al-Bukhari (6704), here in the published English: Narrated Ibn `Abbas: While the Prophet (ﷺ) was delivering a sermon, he saw a man standing, so he asked about that man. They (the people) said, \"It is Abu Israil who has vowed that he will stand and never sit down, and he will never come in the shade, nor speak to anybody, and will fast.'' The Prophet (ﷺ) said, \"Order him to speak and let him come in the shade, and make him sit down, but let him complete his fast.\"",
+            "bn": "কুরতুবীর দলিল বুখারীর বর্ণিত একটি হাদীস (৬৭০৪)। ইবন আব্বাস (রাঃ) বর্ণনা করেন, নবী ﷺ খুতবা দিচ্ছিলেন, এমন সময় দেখলেন এক লোক দাঁড়িয়ে আছে। তিনি তার ব্যাপারে জানতে চাইলেন। লোকেরা বলল, \"সে আবু ইসরাঈল। সে মানত করেছে যে দাঁড়িয়ে থাকবে, বসবে না, ছায়ায় যাবে না, কারও সঙ্গে কথা বলবে না, আর রোজা রাখবে।\" নবী ﷺ বললেন, \"তাকে আদেশ দাও, সে যেন কথা বলে, ছায়ায় যায় আর বসে, তবে তার রোজাটা যেন পূর্ণ করে।\""
+          },
+          {
+            "en": "The fast was kept; the silence, the standing and the sun were not. The report is not about Maryam (AS), and al-Qurtubi brings it only for the ruling. At-Tabari and Ibn Kathir also carry Harithah's account. He was with Ibn Mas'ud (RA) when two men came, and one gave the greeting of peace while the other did not. His companions said he had sworn not to speak to people that day. Ibn Mas'ud told him to speak to people and greet them; the other case, he said, meaning Maryam's, was a woman who knew no one would believe she had conceived without a husband.",
+            "bn": "রোজাটা রইল। চুপ থাকা, দাঁড়িয়ে থাকা আর রোদে থাকা রইল না। হাদীসটি মারইয়াম (আঃ)-কে নিয়ে নয়, কুরতুবী এটি এনেছেন শুধু বিধানটা বোঝাতে। তাবারী ও ইবন কাসীর হারিসার বর্ণনাও আনেন। তিনি ইবন মাসঊদ (রাঃ)-এর কাছে ছিলেন, এমন সময় দুজন লোক এল। একজন সালাম দিল, অন্যজন দিল না। তার সঙ্গীরা জানাল, সে কসম করেছে আজ মানুষের সঙ্গে কথা বলবে না। ইবন মাসঊদ তাকে বললেন মানুষের সঙ্গে কথা বলতে, তাদের সালাম দিতে। মারইয়াম (আঃ)-এর দিকে ইঙ্গিত করে তিনি বললেন, ওটা ছিল এমন একজন নারীর ব্যাপার, যিনি জানতেন স্বামী ছাড়া তাঁর গর্ভধারণের কথা কেউ বিশ্বাস করবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Tongue Can Keep",
+          "bn": "জিহ্বার জন্য যা রইল"
+        },
+        "p": [
+          {
+            "en": "Something of that fast does remain. Al-Qurtubi says that our own way in fasting is to hold back from ugly speech, and he recalls two teachings of the Prophet ﷺ: that a fasting person who is insulted should say that he is fasting, and a warning to whoever gives up food but not false speech. Both are told in the reflection on 2:183. He also relays from az-Zamakhshari a lesson drawn from this verse, that silence before a foolish person is obligatory.",
+            "bn": "সেই রোজার কিছু অংশ আমাদের জন্যও রয়ে গেছে। কুরতুবী বলেন, রোজায় আমাদের সুন্নত হলো মন্দ কথা থেকে বিরত থাকা। এ প্রসঙ্গে তিনি নবী ﷺ-এর দুটি শিক্ষা মনে করিয়ে দেন। রোজাদারকে কেউ গালি দিলে সে জানিয়ে দেবে যে সে রোজাদার। আর যে খাবার ছাড়ে কিন্তু মিথ্যা কথা ছাড়ে না, তার জন্য আছে সতর্কবাণী। দুটিই আছে ২:১৮৩ আয়াতের আলোচনায়। যামাখশারী থেকে তিনি এ আয়াতের আরেকটি শিক্ষা আনেন: নির্বোধ লোকের সামনে চুপ থাকা ওয়াজিব।"
+          },
+          {
+            "en": "The verse speaks of one woman, on one day, among the people of her own time. It licenses nothing against any person or community alive today, or against the descendants of those who questioned her. Nor does it tell someone who has been wronged to keep quiet about it. Her silence was commanded to her, for that day, and her answer was already on its way.",
+            "bn": "আয়াতটি বলছে একজন নারীর কথা, একটি দিনের কথা, তাঁর নিজের সময়ের মানুষের মাঝে। আজকের কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে, কিংবা যারা তাঁকে প্রশ্ন করেছিল তাদের বংশধরদের বিরুদ্ধে, এ আয়াত কোনো কিছুর অনুমতি দেয় না। যার উপর অন্যায় হয়েছে, তাকে মুখ বুজে থাকতেও বলে না। এ নীরবতার হুকুম ছিল মারইয়াম (আঃ)-এর জন্য, ওই দিনের জন্য, আর তাঁর জবাব তখন আসার পথে।"
+          },
+          {
+            "en": "What a reader can carry away is the order of the verse. First came food, water and rest for a tired heart; only then the question of what people would say. And when that question came, she was given one sentence and excused from the rest. We often do it the other way round. We lose sleep over the talk first, and compose long answers for people who have not asked. Her day was given to the Most Merciful, so it did not belong to the crowd. Some of our explaining can be left with Allah too, while we eat, rest, and do what He has asked.",
+            "bn": "পাঠক যা সঙ্গে নিতে পারেন, তা হলো আয়াতের ক্রমটা। আগে এল খাবার, পানি আর ক্লান্ত মনের স্বস্তি। মানুষ কী বলবে, সে প্রশ্ন এল পরে। এলেও তাঁকে দেওয়া হলো একটিমাত্র বাক্য, বাকি কথা থেকে ছুটি। আমরা প্রায়ই উল্টো পথে হাঁটি। আগে মানুষের কথা ভেবে ঘুম হারাই, আর যারা জিজ্ঞেসই করেনি তাদের জন্য লম্বা জবাব সাজাই। তাঁর দিনটা রহমানের জন্য দেওয়া ছিল, তাই তা ভিড়ের হাতে যায়নি। আমাদেরও কিছু ব্যাখ্যা আল্লাহর উপর ছেড়ে দেওয়া যায়। ততক্ষণে আমরা খাই, বিশ্রাম নিই, আর তিনি যা করতে বলেছেন তা করি।"
+          }
+        ]
+      }
+    ]
+  },
   "19:28": {
     "sections": [
       {
