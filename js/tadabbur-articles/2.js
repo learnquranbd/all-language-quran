@@ -14883,6 +14883,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:179": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eight Words After a Ruling",
+          "bn": "বিধানের পরে আট শব্দ"
+        },
+        "p": [
+          {
+            "en": "2:178 laid down qisas, retribution in cases of murder, and left open the way of pardon and payment. This verse adds no new rule. In eight Arabic words, wa-lakum fil-qisasi hayatun ya uli al-albabi la'allakum tattaqun, it says what the ruling is for: there is life for you in qisas, people of understanding, so that you may be mindful. As-Sa'di introduces it in just that way: then Allah made clear His great wisdom in legislating qisas.",
+            "bn": "২:১৭৮ আয়াত হত্যার মামলায় কিসাসের বিধান দিয়েছে, আর মাফ ও বিনিময়ের পথও খোলা রেখেছে। এ আয়াত নতুন কোনো হুকুম যোগ করে না। আরবি মাত্র আটটি শব্দে, ওয়া লাকুম ফিল কিসাসি হায়াতুন ইয়া উলিল আলবাবি লা'আল্লাকুম তাত্তাকূন, জানিয়ে দেয় বিধানটি কীসের জন্য: হে বোধসম্পন্ন মানুষ, কিসাসে তোমাদের জন্য জীবন আছে, যাতে তোমরা তাকওয়া অবলম্বন করো। সা'দী ঠিক এভাবেই আয়াতটির কথা শুরু করেন: এরপর আল্লাহ কিসাসের বিধান দেওয়ার পেছনে তাঁর মহান হিকমত স্পষ্ট করলেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, which treats 2:178 and 2:179 together, says qisas literally means likeness, and in law an equal retaliation for a wrong done to someone's body, allowed only where like for like is strictly kept. It sets 2:194 and 16:126 beside it for the same principle. At-Tabari lets the word reach past murder: the qisas Allah made binding in lives, wounds and head injuries is what held some of you back from killing others, and so, he says, you lived. The word's root and the list of wounds are told at 5:45.",
+            "bn": "মাআরিফুল কুরআন ২:১৭৮ ও ২:১৭৯ একসঙ্গে আলোচনা করে। সেখানে কিসাসের শাব্দিক অর্থ দেওয়া হয়েছে সাদৃশ্য বা সমতা। আর বিধানের ভাষায় এর মানে কারও শরীরে করা আঘাতের সমান বদলা, যা বৈধ কেবল তখনই, যখন সমানে সমান নীতি কড়াভাবে মানা হয়। একই নীতির জন্য সেখানে ২:১৯৪ আর ১৬:১২৬ আয়াত পাশে রাখা হয়েছে। তাবারী শব্দটিকে হত্যার বাইরেও নিয়ে যান: জান, জখম আর মাথার আঘাতে আল্লাহ যে কিসাস ফরজ করেছেন, তা-ই তোমাদের একজনকে আরেকজনের হত্যা থেকে আটকে রেখেছে, আর তাতেই তোমরা বেঁচে গেছ। শব্দটির ধাতু আর জখমের তালিকার কথা আছে ৫:৪৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Hand That Stops",
+          "bn": "থেমে যাওয়া হাত"
+        },
+        "p": [
+          {
+            "en": "How can a penalty that ends a life be called life? At-Tabari says the interpreters differed, and the first group answers as he does: the life is the killing that never happens. Mujahid gives it in two words, a deterrent and a holding back. Qatadah says Allah made this qisas life, a deterrent and an admonition for the foolish and ignorant; how many a man set his mind on something terrible, and would have fallen into it but for the fear of qisas. Ar-Rabi' says much the same.",
+            "bn": "যে শাস্তিতে একটা প্রাণ যায়, তাকে জীবন বলা হয় কীভাবে? তাবারী জানান, তাফসীরকারেরা এতে ভিন্নমত পোষণ করেছেন। প্রথম দলের জবাব তাঁর নিজের জবাবের মতোই: যে হত্যা আর ঘটেই না, সেটাই এখানে জীবন। মুজাহিদ বলেন দুই শব্দে: ভয় জাগানো শাস্তি আর বিরত রাখা। কাতাদা বলেন, আল্লাহ এই কিসাসকে জীবন বানিয়েছেন, আর নির্বোধ ও অজ্ঞ লোকদের জন্য বানিয়েছেন ভয় ও উপদেশের বিষয়। কত মানুষ ভয়ংকর কিছু করার ইচ্ছা করেছে, কিসাসের ভয় না থাকলে তা করেই বসত। রাবী'ও প্রায় একই কথা বলেন।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, puts himself in the scene: someone who may want me dead remembers that he would be killed for me, is afraid, and leaves me alone. Ibn Kathir quotes Abu al-'Aliyah to the same effect. So two people are saved, not one. In this lies the survival, al-Baghawi says, of the one who meant to kill and of the one he meant to kill; both live by it, says al-Qurtubi. As-Sa'di adds those who look on: when they see the price paid, they take fright and hold back.",
+            "bn": "তাবারীর বর্ণনায় ইবন যায়দ নিজেকেই দৃশ্যের ভেতরে দাঁড় করান: যে হয়তো আমাকে মারতে চায়, তার মনে পড়ে, আমার বদলে তাকেও মরতে হবে। সে ভয় পায়, আমাকে ছেড়ে দেয়। ইবন কাসীর আবুল আলিয়ার একই অর্থের কথা উদ্ধৃত করেন। তাহলে বাঁচে একজন নয়, দুজন। বাগাভীর কথায়, যে মারতে চেয়েছিল আর যাকে মারতে চেয়েছিল, দুজনেরই বেঁচে থাকা এর মধ্যে। কুরতুবীও বলেন, এতে দুজনেই বেঁচে যায়। সা'দী যোগ করেন আশপাশের মানুষদের কথা: হত্যাকারীকে দাম দিতে দেখলে অন্যরাও ভয় পেয়ে থেমে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Only the One Who Killed",
+          "bn": "শুধু যে হত্যা করেছে"
+        },
+        "p": [
+          {
+            "en": "A second group, at-Tabari reports, found the life elsewhere. When qisas is taken from the killer, everyone else survives, because in Allah's judgement no one but the killer may be killed for the person he killed. His witness is as-Suddi, who glosses life as survival: none is killed but the killer, for his own crime. At-Tabari supplies the background: before Islam, people would kill a man in return for a woman, and a free man in return for a slave.",
+            "bn": "তাবারীর বর্ণনায় দ্বিতীয় দল জীবন খুঁজে পেয়েছে অন্য জায়গায়। কিসাস হত্যাকারীর কাছ থেকে নেওয়া হলে বাকি সবাই বেঁচে থাকে, কারণ আল্লাহর হুকুমে নিহতের বদলে হত্যাকারী ছাড়া আর কাউকে মারা যায় না। এ মতের পক্ষে তিনি আনেন সুদ্দীর কথা: জীবন মানে টিকে থাকা, নিজের অপরাধের জন্য হত্যাকারী ছাড়া আর কেউ নিহত হবে না। পটভূমিটাও তাবারী বলে দেন: জাহিলি যুগে তারা নারীর বদলে পুরুষকে আর দাসের বদলে স্বাধীন মানুষকে হত্যা করত।"
+          },
+          {
+            "en": "Al-Qurtubi paints the wider scene. When one man killed another among the Arabs, their two tribes would flare up and fight, and that drew in the killing of great numbers; once Allah laid down qisas, all were content with it and left off fighting, and in that they had life. At-Tabari's own explanation stands with the first group, and he records the second without arguing against it. This article settles nothing between them. One reading saves the person a killer might have reached, the other the person who might have died in the killer's place.",
+            "bn": "কুরতুবী আঁকেন আরও বড় ছবি। আরবদের মধ্যে একজন আরেকজনকে মারলে দুজনের দুই গোত্রই ক্ষেপে উঠে লড়াইয়ে নামত, আর তাতে বহু মানুষের প্রাণ যেত। আল্লাহ কিসাসের বিধান দিলে সবাই তাতেই সন্তুষ্ট হলো, লড়াই ছেড়ে দিল, আর এতেই তাদের জীবন। তাবারীর নিজের ব্যাখ্যা প্রথম দলের সঙ্গে, তবে দ্বিতীয়টি তিনি খণ্ডন না করেই উল্লেখ করেন। এ লেখা দুইয়ের মধ্যে কোনো ফয়সালা দেয় না। এক ব্যাখ্যায় বাঁচে সেই মানুষ, হত্যাকারীর হাত যার কাছে পৌঁছাতে পারত। অন্য ব্যাখ্যায় বাঁচে সে, হত্যাকারীর জায়গায় যাকে মরতে হতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Life Left Unmeasured",
+          "bn": "যে জীবনের মাপ নেই"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi passes on a third sense under the words 'it is said', naming no one. The life is safety from the retaliation of the Hereafter: if qisas is taken from a person here, he lives there, and if it is not taken from him in this world, it is taken from him in the next. On this view his debt is closed on this side of death and is not carried across to the other.",
+            "bn": "বাগাভী 'বলা হয়' কথাটি দিয়ে তৃতীয় আরেকটি অর্থ আনেন, কারও নাম না নিয়ে। এখানে জীবন মানে আখিরাতের কিসাস থেকে নিরাপদ থাকা। কারও কাছ থেকে দুনিয়ায় কিসাস নেওয়া হলে সে আখিরাতে জীবন পায়। দুনিয়ায় নেওয়া না হলে আখিরাতে তার কাছ থেকে নেওয়া হবে। এ মতে তার দেনা মৃত্যুর এপারেই চুকে যায়, ওপারে আর বয়ে নিতে হয় না।"
+          },
+          {
+            "en": "Al-Muyassar describes the life as secure. As-Sa'di notices how the word itself is given: not 'the life' but simply 'life', hayah, and he says this conveys greatness and abundance. What comes out of the ruling is great in worth and plentiful in number. The Qur'an gives no figure for the lives it means, and no one could count them, since a killing that did not happen leaves no trace. Some of us may be alive today because of a restraint we will never hear about.",
+            "bn": "মুয়াসসার একে বলে নিরাপদ জীবন। সা'দী লক্ষ করেন শব্দটি কীভাবে এসেছে: নির্দিষ্ট করে 'সেই জীবন' নয়, শুধু 'জীবন', হায়াত। তাঁর মতে এতে মহত্ত্ব আর প্রাচুর্য বোঝানো হয়েছে। এ বিধান থেকে যা আসে, তা দামেও বড়, পরিমাণেও অনেক। কত প্রাণ বাঁচে, কুরআন তার কোনো সংখ্যা বলেনি, আর মানুষের পক্ষেও তা গোনা সম্ভব নয়। যে হত্যা ঘটেনি, তার তো কোনো চিহ্ন থাকে না। হয়তো আমাদের কেউ কেউ আজ বেঁচে আছি অন্য কারও এমন এক সংযমের কারণে, যার খবর কোনোদিন পাব না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Beside an Old Saying",
+          "bn": "পুরোনো এক কথার পাশে"
+        },
+        "p": [
+          {
+            "en": "Two of the commentators set an older saying beside this verse: al-qatlu anfa lil-qatl, killing is what best keeps killing away. Ibn Kathir says it is in the earlier Books. Al-Baghawi cites it as a proverb, next to another, that killing makes killing less. Neither says which Book, or who first said it. Ibn Kathir then compares the two: the expression that came in the Qur'an is clearer, more eloquent and more concise.",
+            "bn": "দুজন তাফসীরকার এ আয়াতের পাশে পুরোনো একটি কথা রাখেন: আল-কাতলু আনফা লিল-কাতল, হত্যাই হত্যাকে সবচেয়ে বেশি দূরে রাখে। ইবন কাসীর বলেন, এটি আছে আগের কিতাবগুলোতে। বাগাভী একে আনেন প্রবাদ হিসেবে, পাশে আরেকটি প্রবাদসহ: হত্যা হত্যাকে কমায়। কোন কিতাবে আছে, বা কথাটি প্রথম কে বলেছে, দুজনের কেউই তা বলেন না। এরপর ইবন কাসীর দুটোর তুলনা করেন: কুরআনে যে ভাষা এসেছে, তা আরও প্রাঞ্জল, আরও অলঙ্কারময়, আরও সংক্ষিপ্ত।"
+          },
+          {
+            "en": "He does not spell out why; what follows is our own observation, not his. The old saying names killing twice and life not at all. The verse does not use the word killing. It says qisas, which carries its own limit, like for like, and beside it sets the word life. Someone who wants to kill and call it prevention could easily repeat the old saying. This verse gives him nothing to lean on: what it praises is a measured ruling, and what it promises is life.",
+            "bn": "কেন, তা তিনি খুলে বলেন না। এরপর যা বলছি, তা আমাদের নিজেদের পর্যবেক্ষণ, তাঁর নয়। পুরোনো কথাটিতে হত্যা শব্দটি আছে দুবার, জীবন একবারও নেই। আয়াতে হত্যা শব্দটিই নেই। আছে কিসাস, যার নিজের ভেতরেই সীমা টানা, সমানে সমান। আর তার পাশেই আছে জীবন। যে মারতে চায় আর তাকে প্রতিরোধ নাম দেয়, পুরোনো কথাটি সে সহজেই আওড়াতে পারে। এ আয়াতে তার ভর দেওয়ার মতো কিছু নেই। এখানে প্রশংসা মাপে বাঁধা এক বিধানের, আর প্রতিশ্রুতি জীবনের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never by One's Own Hand",
+          "bn": "নিজের হাতে কখনো নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's second point under this verse is about who may act. The leading scholars of legal opinion agree, he says, that no one may take his due in retaliation from another without the ruler; it belongs to the ruler or to whomever he appoints. That, he adds, is why Allah made the ruler: to hold people's hands back from each other. The life in the verse, then, also depends on the wronged person not seizing the matter himself.",
+            "bn": "এ আয়াতের অধীনে কুরতুবীর দ্বিতীয় আলোচনা এ নিয়ে যে কাজটা করবে কে। তিনি বলেন, ফতোয়ার ইমামেরা একমত: শাসককে বাদ দিয়ে কেউ কারও কাছ থেকে নিজের হকের কিসাস নিতে পারে না। এ কাজ শাসকের, অথবা শাসক যাকে নিয়োগ করেন তার। তিনি যোগ করেন, আল্লাহ শাসক রেখেছেন এ জন্যই, যাতে মানুষের হাত একে অন্যের থেকে আটকে রাখা যায়। আয়াতের জীবন তাই এর উপরও নির্ভর করে যে মজলুম নিজে বিচার হাতে তুলে নেবে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an says the same of the heirs of a murdered person. The right is theirs, yet by the unanimous agreement of scholars they cannot kill the killer on their own; they must turn to the ruler or his deputy. Its reason is practical. When qisas is due and when it is not is an intricate matter, and people in the heat of anger may go too far. Pardon and blood-money belong to 2:178, and what the heir is granted is told at 17:33.",
+            "bn": "নিহতের ওয়ারিশদের ব্যাপারে মাআরিফুল কুরআনও একই কথা বলে। হক তাদেরই, তবু আলেমদের সর্বসম্মত মতে তারা নিজেরা হত্যাকারীকে মারতে পারে না। যেতে হবে শাসক বা তাঁর প্রতিনিধির কাছে। কারণটা বাস্তব। কখন কিসাস ওয়াজিব হয় আর কখন হয় না, সে হিসাব জটিল, আর রাগের মাথায় মানুষ বাড়াবাড়ি করে ফেলতে পারে। মাফ ও রক্তপণের আলোচনা ২:১৭৮ আয়াতের, আর ওয়ারিশকে কী অধিকার দেওয়া হয়েছে তা আছে ১৭:৩৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The verse explains the wisdom of a ruling that rests with lawful judgement, not with the angry. It licenses nothing against any living person or community: no private revenge, no punishing of an offender's relatives, no threat in a quarrel. Whoever recites that there is life in qisas while taking the law into his own hands has turned the verse against itself, for the deterrent it describes is meant to hold back every hand, his included.",
+            "bn": "আয়াতটি এমন এক বিধানের হিকমত জানায়, যা থাকে বৈধ বিচারের হাতে, রেগে থাকা মানুষের হাতে নয়। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না: ব্যক্তিগত প্রতিশোধের নয়, অপরাধীর আত্মীয়কে শাস্তি দেওয়ার নয়, ঝগড়ার মধ্যে হুমকি দেওয়ারও নয়। কিসাসে জীবন আছে, এ কথা আওড়াতে আওড়াতে যে আইন নিজের হাতে তুলে নেয়, সে আয়াতকে তার নিজের বিরুদ্ধেই দাঁড় করায়। কারণ এখানে যে ভয়ের কথা, তা সবার হাত থামানোর জন্য, তার নিজের হাতও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Ruler Under the Rule",
+          "bn": "শাসকও বিধানের অধীন"
+        },
+        "p": [
+          {
+            "en": "Then al-Qurtubi turns the rule round to face the ruler. The ruler is one of the people, he says; what sets him apart is only that he looks after their affairs, as a guardian or an agent does, and between him and ordinary people there is no difference in Allah's rulings. The point touches a real fear, since the hand that judges can also be the hand that wrongs. A report he brings shows 'Umar (RA) answering that fear in public.",
+            "bn": "এরপর কুরতুবী বিধানটিকে ঘুরিয়ে শাসকের মুখোমুখি দাঁড় করান। তিনি বলেন, শাসকও মানুষদেরই একজন। তাঁর বাড়তি দায়িত্ব শুধু এটুকু যে তিনি তাদের দেখাশোনা করেন, যেমন করেন অভিভাবক বা প্রতিনিধি। আল্লাহর বিধানে তাঁর আর সাধারণ মানুষের মধ্যে কোনো ফারাক নেই। কথাটা একটা সত্যিকার ভয়কে ছুঁয়ে যায়, কারণ যে হাত বিচার করে, জুলুম সে হাতেও হতে পারে। কুরতুবীর আনা একটি বর্ণনায় দেখা যায়, উমর (রাঃ) সবার সামনে সেই ভয়ের জবাব দিচ্ছেন।"
+          },
+          {
+            "en": "It is in Abu Dawud, whose text (4537) reads: \"Narrated Abu Firas: 'Umar b. al-Khattab (ra) addressed us and said: I did not send my collectors (of zakat) so that they strike your bodies and that they take your property. If that is done with someone and he appeals to me, I shall take retaliation on him. Amr ibn al-'As said: If any man (i.e. governor) inflicts disciplinary punishment on his subjects, would you take retaliation on him too? He said: Yes, by Him in Whose hand my soul is, I shall take retaliation on him. I saw that the Messenger of Allah (ﷺ) has given retaliation on himself.\"",
+            "bn": "বর্ণনাটি আছে আবু দাউদে (৪৫৩৭)। তার পাঠ: \"আবু ফিরাস থেকে বর্ণিত, তিনি বলেন, উমর ইবনুল খাত্তাব (রাঃ) আমাদের উদ্দেশে ভাষণ দিলেন। তিনি বললেন, আমি আমার কর্মকর্তাদের এ জন্য পাঠাইনি যে তারা তোমাদের শরীরে আঘাত করবে, কিংবা তোমাদের সম্পদ নিয়ে নেবে। কারও সঙ্গে এমন করা হলে সে যেন আমার কাছে তা তোলে, আমি তার কাছ থেকে কিসাস নেব। আমর ইবনুল আস বললেন, কেউ যদি তার প্রজাদের কাউকে শাসন করে, তার কাছ থেকেও কি আপনি কিসাস নেবেন? তিনি বললেন, হ্যাঁ, যাঁর হাতে আমার প্রাণ তাঁর কসম, আমি তার কাছ থেকে কিসাস নেব। আমি তো রাসূলুল্লাহ ﷺ-কে নিজের কিসাস দিতে দেখেছি।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Abu Dawud gives no grading for it, and it is not a report about this verse; al-Qurtubi brings it in to support his point. Beside it he sets a report from Abu Sa'id al-Khudri (RA), in an-Nasa'i (4774, also without a grading), in which the Prophet ﷺ offers a man retaliation against himself and the man pardons him. If the Messenger ﷺ put himself under the rule, no one who holds authority over others stands above it.",
+            "bn": "আবু দাউদ এর কোনো মান উল্লেখ করেননি, আর এটি এ আয়াত নিয়ে বর্ণনাও নয়। নিজের কথার সমর্থনে কুরতুবী এটি এনেছেন। পাশে তিনি রাখেন আবু সাঈদ খুদরী (রাঃ)-এর আরেকটি বর্ণনা, নাসাঈর সংকলনে (৪৭৭৪, সেখানেও মানের উল্লেখ নেই)। তাতে নবী ﷺ এক ব্যক্তিকে নিজের কাছ থেকে কিসাস নিতে বলেন, আর সে তাঁকে মাফ করে দেয়। রাসূল ﷺ নিজেকেই যখন বিধানের অধীনে রেখেছেন, তখন অন্যের উপর কর্তৃত্ব রাখা কেউই এর ঊর্ধ্বে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Summoned by Their Minds",
+          "bn": "আকল ধরে ডাকা"
+        },
+        "p": [
+          {
+            "en": "Between the ruling's reason and its purpose comes a call: ya uli al-albab. At-Tabari explains albab as the plural of lubb, the mind, and says such people are singled out because they are the ones who grasp Allah's commands and prohibitions and ponder His signs and proofs. Ibn Kathir's words for what they have are minds, understanding and good sense. To someone who stops at the first thought, life in qisas sounds like a contradiction. The call asks for a second thought.",
+            "bn": "বিধানের কারণ আর তার উদ্দেশ্যের মাঝখানে একটা ডাক আসে: ইয়া উলিল আলবাব। তাবারী বলেন, আলবাব হলো লুব্ব শব্দের বহুবচন, আর লুব্ব মানে আকল। আকলওয়ালাদের আলাদা করে ডাকা হয়েছে, কারণ তারাই আল্লাহর আদেশ-নিষেধ বোঝে, তাঁর আয়াত ও প্রমাণ নিয়ে চিন্তা করে। ইবন কাসীরের শব্দে তারা আকল, বুঝ আর বিবেচনার মানুষ। যে প্রথম ভাবনাতেই থেমে যায়, তার কানে কিসাসে জীবন থাকার কথাটা উল্টো শোনায়। এ ডাক তাকে দ্বিতীয়বার ভাবতে বলে।"
+          },
+          {
+            "en": "As-Sa'di goes further. Only people of complete minds know the real nature of this ruling, he says, so they are the ones addressed, and this shows that Allah loves His servants to set their thoughts to work on the wisdom and benefit in His rulings, which point to His perfection, His justice and His wide mercy. Qatadah had said something close to it in at-Tabari: Allah never commanded a thing that was not good for this world and the next, and He knows best what sets His creation right.",
+            "bn": "সা'দী আরও এগিয়ে যান। তিনি বলেন, এ বিধানের আসল রূপ চেনে কেবল পূর্ণ আকলের মানুষ, তাই ডাকটা তাদেরই। এতে বোঝা যায়, আল্লাহ পছন্দ করেন তাঁর বান্দারা চিন্তা খাটাক, তাঁর বিধানের হিকমত ও কল্যাণ খুঁজে দেখুক, যা তাঁর পূর্ণতা, ইনসাফ আর প্রশস্ত রহমতের কথা বলে। তাবারীর বর্ণনায় কাতাদার কথাও এর কাছাকাছি: আল্লাহ যা-ই আদেশ করেছেন, তাতে দুনিয়া ও আখিরাতের কল্যাণ আছে, আর কীসে তাঁর সৃষ্টির ভালো, তা তিনিই সবচেয়ে ভালো জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From One Fear to Taqwa",
+          "bn": "এক ভয় থেকে তাকওয়া"
+        },
+        "p": [
+          {
+            "en": "The last two words are la'allakum tattaqun. Guard yourselves against what? At-Tabari keeps it close to the subject: so that you fear qisas and stop short of killing. Ibn Zayd says: perhaps you will beware of killing him, and so being killed for him. Al-Baghawi agrees that they give up killing for fear of retaliation. Ibn Kathir opens it wide: you hold back and leave what Allah has forbidden, for taqwa is a name that gathers acts of obedience and the leaving of wrongs.",
+            "bn": "আয়াতের শেষ দুই শব্দ লা'আল্লাকুম তাত্তাকূন, যাতে তোমরা বেঁচে চলো। কী থেকে? তাবারী কথাটা বিষয়ের কাছেই রাখেন: যাতে তোমরা কিসাসকে ভয় করে হত্যা থেকে বিরত থাকো। ইবন যায়দ বলেন, হয়তো তুমি তাকে হত্যা করা থেকে বেঁচে থাকবে, নইলে তার বদলে তোমাকেও মরতে হবে। বাগাভীর কথাও তা-ই, বদলার ভয়ে হত্যা থেকে বিরত থাকা। ইবন কাসীর অর্থটা বড় করে খুলে দেন: তোমরা থেমে যাবে, আল্লাহর হারাম করা কাজ ছেড়ে দেবে। কারণ তাকওয়া এমন এক নাম, যার ভেতরে নেক আমল করা আর মন্দ ছাড়া দুটোই জমা আছে।"
+          },
+          {
+            "en": "Al-Qurtubi joins the near sense to the far one. What is meant here, he says, is that you guard against killing and so are safe from qisas, and then this draws you to other kinds of taqwa, because Allah rewards obedience with obedience. As-Sa'di reaches the same breadth by another road: whoever comes to know the wisdom in Allah's law is led to submit to His command, to see disobedience as grave and leave it, and so deserves to be among the mindful. The same closing words return at 2:183, about fasting.",
+            "bn": "কুরতুবী কাছের অর্থটিকে দূরের অর্থের সঙ্গে জুড়ে দেন। তাঁর মতে এখানে উদ্দেশ্য হলো, তোমরা হত্যা থেকে বেঁচে থাকবে, ফলে কিসাস থেকেও নিরাপদ থাকবে। তারপর সেটাই টেনে নেবে তাকওয়ার অন্য সব দিকে, কারণ আল্লাহ আনুগত্যের প্রতিদান দেন আনুগত্য দিয়েই। সা'দী একই প্রশস্ততায় পৌঁছান অন্য পথে। আল্লাহর বিধানের হিকমত যে চিনতে পারে, সে তাঁর হুকুমের সামনে নত হয়, নাফরমানিকে গুরুতর জেনে ছেড়ে দেয়, আর এভাবে মুত্তাকীদের একজন হওয়ার যোগ্য হয়। রোজার আয়াত ২:১৮৩ শেষ হয়েছে এ একই কথায়।"
+          },
+          {
+            "en": "Few of us will ever stand near a killing. Most of us know the moment just before harm, when the hand, the message or the word is ready and nothing has happened yet. There is room in this verse for whoever stops there, even if all that stopped him at first was fear. It only asks that fear not remain the whole reason. Today, leave one hard reply unsent for the sake of Allah, and ask Him to let that first restraint grow into taqwa.",
+            "bn": "আমাদের খুব কম মানুষই কখনো কোনো হত্যার কাছাকাছি দাঁড়াব। কিন্তু ক্ষতি করার ঠিক আগের মুহূর্তটা আমরা প্রায় সবাই চিনি। হাত, মেসেজ বা কথা তৈরি, অথচ এখনো কিছু ঘটেনি। যে সেখানে থেমে যায়, এ আয়াতে তার জায়গা আছে, শুরুতে শুধু ভয়ই তাকে থামিয়ে থাকলেও। তবে ভয়টুকুই যেন একমাত্র কারণ হয়ে না থাকে। আজ আল্লাহর জন্য একটা কড়া জবাব না পাঠিয়ে রেখে দিন। আর তাঁর কাছে চান, এই প্রথম সংযম যেন তাকওয়া হয়ে বেড়ে ওঠে।"
+          }
+        ]
+      }
+    ]
+  },
   "2:180-182": {
     "sections": [
       {

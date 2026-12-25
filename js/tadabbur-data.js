@@ -59033,6 +59033,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Leave alone what you know is not yours, even if missing proof, a clever argument or a verdict would let you keep it; no ruling changes what you know.",
     "lessonBn": "যা আপনার নয় বলে জানেন, তাতে হাত দেবেন না, প্রমাণের অভাব, চতুর যুক্তি বা আদালতের রায় সেটা রাখার সুযোগ দিলেও। কোনো রায় আপনার জানা সত্যকে বদলে দেয় না।"
+  },
+  "2:179": {
+    "reflectionEn": "A ruling about death is followed by the word life. It sounds strange, until I think of a hand that was raised and came down empty because someone remembered what it would cost. Two people went home that night, and one of them may never know how close it was. Good feelings alone do not keep life safe; sometimes it is kept by a limit everyone knows is real. But that limit is not mine to enforce with my own hands, and it never reaches past the guilty to someone who did nothing. The verse calls me to think, not to rage. And it hopes for more than fear from me: that stopping at the edge of harm will become a habit of my heart before Allah.",
+    "reflectionBn": "মৃত্যুর এক বিধানের ঠিক পরেই এসেছে জীবন শব্দটি। শুনতে অদ্ভুত লাগে। তারপর ভাবি সেই হাতের কথা, যা উঠেছিল, কিন্তু আঘাত না করেই নেমে গেছে, কারণ কেউ একজন পরিণামটা মনে করেছিল। সে রাতে দুজন মানুষ ঘরে ফিরেছে, আর তাদের একজন হয়তো কোনোদিন জানবেই না বিপদ কত কাছ দিয়ে গেছে। শুধু ভালো মন দিয়ে জীবন রক্ষা পায় না। কখনো তাকে বাঁচায় এমন এক সীমা, যা সত্যিই আছে বলে সবাই জানে। কিন্তু সে সীমা নিজের হাতে কার্যকর করার অধিকার আমার নেই। অপরাধীকে ছাড়িয়ে নির্দোষ কারও দিকেও তা কখনো যায় না। আয়াতটি আমাকে রাগতে নয়, ভাবতে ডাকে। আর আমার কাছে শুধু ভয় নয়, আরও বেশি কিছু আশা করে: ক্ষতির কিনারায় এসে থেমে যাওয়া যেন আল্লাহর সামনে আমার অন্তরের অভ্যাস হয়ে ওঠে।",
+    "pointsEn": [
+      "When did I last stop just short of harming someone, and what was it that stopped me?",
+      "Who might be safe today because someone held back, and have I thanked Allah for dangers I never saw?",
+      "When I am angry with one person, does my anger spread to relatives, friends or a whole group who did nothing?",
+      "When I am wronged, do I seek justice through the right door, or do I want to settle it with my own hands?",
+      "Which of Allah's commands have I obeyed without ever stopping to think about the good in it?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কারও ক্ষতি করার ঠিক আগে আমি থেমে গিয়েছিলাম? কোন জিনিসটা আমাকে থামিয়েছিল?",
+      "কেউ নিজেকে সামলে নিয়েছে বলে আজ কে কে হয়তো নিরাপদে আছে? যে বিপদ আমি দেখিইনি, তার জন্য কি আল্লাহর শোকর করেছি?",
+      "একজনের উপর রাগ হলে তা কি এমন আত্মীয়, বন্ধু বা গোটা দলের উপরও ছড়িয়ে পড়ে, যারা কিছুই করেনি?",
+      "আমার উপর অন্যায় হলে আমি কি সঠিক পথে বিচার চাই, নাকি নিজের হাতেই হিসাব চুকাতে চাই?",
+      "আল্লাহর কোন হুকুম আমি মেনে চলছি, অথচ তার ভেতরের কল্যাণ নিয়ে একবারও থেমে ভাবিনি?"
+    ],
+    "lessonEn": "Let the limits Allah has set stop your hand before harm is done, leave justice to those entrusted with it, and let that first restraint grow into taqwa.",
+    "lessonBn": "ক্ষতি হওয়ার আগেই আল্লাহর দেওয়া সীমা যেন আপনার হাত থামায়। বিচার ছেড়ে দিন যাঁদের উপর তার দায়িত্ব, তাঁদের হাতে, আর সেই প্রথম সংযমকে তাকওয়ায় বেড়ে উঠতে দিন।"
   }
 };
 
