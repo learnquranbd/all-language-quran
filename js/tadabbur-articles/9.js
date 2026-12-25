@@ -3603,6 +3603,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:41": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Command Comes Round Again",
+          "bn": "আদেশটা আবার ফিরে এল"
+        },
+        "p": [
+          {
+            "en": "Infiru khifafan wa-thiqalan: go forth, light and heavy. In 9:38 the believers were asked why, when told to go forth, they grew heavy toward the earth. 9:39 warned them, and 9:40 told them that Allah had already helped His Messenger ﷺ, with or without them. Now the command itself returns, and Ma'arif al-Qur'an says that the order given earlier is repeated here for emphasis. Heaviness returns with it. In 9:38 it was the fault. Here it is named inside the command itself, side by side with its opposite.",
+            "bn": "ইনফিরূ খিফাফাও ওয়া সিকালা: বেরিয়ে পড়ো, হালকা হও বা ভারী। ৯:৩৮ আয়াতে ঈমানদারদের জিজ্ঞেস করা হয়েছিল, বের হতে বলা হলে তোমরা মাটির দিকে ভারী হয়ে পড়ো কেন। ৯:৩৯ তাদের সতর্ক করেছে। ৯:৪০ জানিয়ে দিয়েছে, তারা সাহায্য করুক বা না করুক, আল্লাহ তাঁর রাসূল ﷺ-কে আগেই সাহায্য করেছেন। এবার আদেশটা নিজেই ফিরে এল। মাআরিফুল কুরআন বলে, আগের হুকুমই এখানে জোর দেওয়ার জন্য আবার বলা হয়েছে। সঙ্গে ফিরে এসেছে ভারের কথাও। ৯:৩৮ আয়াতে ভারী হয়ে পড়াটা ছিল দোষ। এখানে সেই ভারের নামই উঠে এল আদেশের ভেতরে, ঠিক তার উল্টো শব্দটার পাশে।"
+          },
+          {
+            "en": "Whose going forth is this? At-Tabari answers in so many words: Allah commanded the believers among the Companions of His Messenger to go out with His Messenger ﷺ. Ibn Kathir dates the order to the year of the campaign of Tabuk. The verse therefore has an address and a date. It records one campaign, called by the Prophet ﷺ himself. It is no call to arms to anyone reading it now, and it licenses nothing against any living person or community. This article asks only what its words meant to those who first heard them.",
+            "bn": "কাদের বের হওয়ার কথা এটা? তাবারী স্পষ্ট ভাষায় উত্তর দেন: আল্লাহ তাঁর রাসূলের সাহাবিদের মধ্যকার মুমিনদের আদেশ করেছেন তাঁর রাসূল ﷺ-এর সঙ্গে বের হতে। ইবন কাসীর আদেশটির সময় জানান: তাবুক অভিযানের বছর। আয়াতটির তাই নির্দিষ্ট ঠিকানা আছে, নির্দিষ্ট তারিখও আছে। এটি একটিমাত্র অভিযানের কথা বলে, যার ডাক দিয়েছিলেন স্বয়ং নবী ﷺ। আজকের কোনো পাঠকের জন্য এ অস্ত্র ধরার ডাক নয়, আর জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এ লেখার প্রশ্ন শুধু এটুকু: যাঁরা প্রথম শুনেছিলেন, তাঁদের কাছে কথাগুলোর অর্থ কী ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Words Came Down First?",
+          "bn": "সবার আগে নেমেছিল কোন কথা?"
+        },
+        "p": [
+          {
+            "en": "Some early reports put this verse at the head of the whole surah in time. At-Tabari and Ibn Kathir carry it from Abu ad-Duha, Muslim ibn Subayh: the first of Bara'a to come down was go forth, light and heavy. Al-Qurtubi has the same from Abu Malik al-Ghifari, and his passage adds that the surah's beginning and end came down afterwards. Mujahid, in at-Tabari, gives the place to another verse, 9:25, about Allah's help in many places. At-Tabari sets the reports one after the other and does not choose.",
+            "bn": "প্রথম যুগের কিছু বর্ণনা বলে, সময়ের হিসাবে গোটা সূরার শুরু এ আয়াত দিয়েই। তাবারী ও ইবন কাসীর কথাটা এনেছেন আবুদ দুহা মুসলিম ইবন সুবাইহ থেকে: সূরা বারাআতের প্রথম যা নাযিল হয়, তা হলো ইনফিরূ খিফাফাও ওয়া সিকালা। কুরতুবী একই কথা আনেন আবু মালিক গিফারী থেকে, আর তাঁর বর্ণনায় বাড়তি আছে যে সূরার শুরু ও শেষ নাযিল হয়েছে এর পরে। তাবারীতে মুজাহিদ কিন্তু প্রথম স্থানটা দেন আরেক আয়াতকে। সেটি ৯:২৫, যেখানে বহু জায়গায় আল্লাহর সাহায্যের কথা আছে। তাবারী বর্ণনাগুলো পরপর সাজিয়ে দেন, কোনোটা বেছে নেন না।"
+          },
+          {
+            "en": "What prompted it is told in several ways. Ibn Kathir relays from Hadrami, who had it from someone he does not name, that people who were perhaps ill or old used to say, I am not sinning, and the verse came down. As-Suddi speaks of a man who asked to be let off and was refused. Mujahid's account, of people who pointed to the needy and the busy among them, is told in the reflection on 9:38. The commentators who pass these on do not grade them, so none is treated here as an established occasion.",
+            "bn": "কী উপলক্ষে আয়াতটি এল, তা নিয়ে কথা একাধিক। ইবন কাসীর হাদরামী থেকে বর্ণনা করেন, আর হাদরামী কার কাছে শুনেছেন তা বলেননি: কেউ হয়তো অসুস্থ বা বয়স্ক ছিলেন, তাঁরা বলতেন, আমার তো গুনাহ হচ্ছে না। তখন আয়াতটি নাযিল হয়। সুদ্দী বলেন এমন একজনের কথা, যিনি অব্যাহতি চেয়েছিলেন, কিন্তু পাননি। মুজাহিদের বর্ণনায় লোকেরা নিজেদের মধ্যকার অভাবী আর ব্যস্ত মানুষদের কথা তুলেছিল। সেটি ৯:৩৮ আয়াতের আলোচনায় বলা হয়েছে। যে তাফসীরকারেরা এগুলো এনেছেন, তাঁরা মান জানাননি। তাই কোনোটিকেই এখানে প্রতিষ্ঠিত উপলক্ষ ধরা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Light How, and Heavy How?",
+          "bn": "কিসে হালকা, কিসে ভারী?"
+        },
+        "p": [
+          {
+            "en": "The verse never says what the lightness is. Al-Qurtubi parses the two words as a hal, the state people are in as they go, and at-Tabari opens by noting that the interpreters differed over both. The reading with the most names looks at age: young and old. At-Tabari carries it from al-Hasan, 'Ikrima, ad-Dahhak and Abu Talha (RA), among others. Another looks at the will. Ibn 'Abbas (RA) and Qatada say: eager and not eager. On that reading the command does not wait for the mood to arrive.",
+            "bn": "হালকা হওয়াটা কিসে, আয়াত তা বলে না। কুরতুবীর ব্যাকরণে শব্দ দুটি হাল, অর্থাৎ বের হওয়ার সময় মানুষ যে অবস্থায় থাকে তার বর্ণনা। আর তাবারী শুরুতেই জানান, দুটো শব্দ নিয়েই ব্যাখ্যাকারদের মতভেদ আছে। সবচেয়ে বেশি নাম পাওয়া যায় বয়সের ব্যাখ্যায়: তরুণ ও বৃদ্ধ। তাবারী এটি আনেন হাসান বসরী, ইকরিমা, দাহহাক, আবু তালহা (রাঃ) ও আরও কয়েকজন থেকে। আরেক ব্যাখ্যা তাকায় মনের দিকে। ইবন আব্বাস (রাঃ) ও কাতাদা বলেন: উদ্যম থাকুক বা না থাকুক। এ অর্থে আদেশটা মন তৈরি হওয়ার অপেক্ষায় বসে থাকে না।"
+          },
+          {
+            "en": "Others look at what a person would have to leave behind or bring along. Al-Hakam ibn 'Utayba says the busy and the unoccupied. For Ibn Zayd the heavy man has an estate he hates to neglect, and the light man has none; Zayd ibn Aslam, in al-Qurtubi, says the same of a family to support. Al-Awza'i thinks of riding and walking. Ibn Kathir has him tie the two words to the route taken, while in al-Qurtubi he calls the men on foot light and the horsemen heavy. Al-Baghawi adds the healthy and the sick, from Murra al-Hamdani.",
+            "bn": "অন্যরা দেখেন, বের হতে গেলে মানুষকে কী ফেলে যেতে হবে বা কী সঙ্গে নিতে হবে। হাকাম ইবন উতাইবা বলেন, ব্যস্ত ও অবসর। ইবন যায়েদের মতে ভারী সে, যার জমিজমা আছে আর তা নষ্ট হতে দিতে মন সায় দেয় না। হালকা সে, যার তা নেই। কুরতুবীতে যায়েদ ইবন আসলাম একই কথা বলেন পরিবারের ভরণপোষণ নিয়ে। আওযাঈর চিন্তা বাহনে চড়া আর পায়ে হাঁটা নিয়ে। ইবন কাসীরের বর্ণনায় তিনি শব্দ দুটিকে মেলান কোন পথে যাওয়া হচ্ছে তার সঙ্গে। কুরতুবীতে তিনি পায়ে হাঁটা লোকদের বলেন হালকা, ঘোড়সওয়ারদের ভারী। বাগাভী মুররা হামদানী থেকে যোগ করেন সুস্থ ও অসুস্থ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Is Wealth the Weight?",
+          "bn": "সম্পদ কি তবে বোঝা?"
+        },
+        "p": [
+          {
+            "en": "One pair turned over in the commentators' hands. Those who read the words as rich and poor agree on the two groups and part over which is which. Al-Baghawi quotes Abu Salih: light in wealth, meaning the poor, and heavy, meaning the rich. Al-Qurtubi quotes Mujahid the other way round, the light one rich and the heavy one poor. Al-Baghawi also relays from Ibn 'Abbas (RA) that the light are people at ease in wealth and the heavy are people in hardship.",
+            "bn": "একটা জোড়া তাফসীরকারদের হাতে উল্টে গেছে। যাঁরা শব্দ দুটিকে ধনী ও গরিব অর্থে নেন, দুই দল নিয়ে তাঁরা একমত। মতভেদ হলো কে হালকা আর কে ভারী। বাগাভী আবু সালিহের কথা আনেন: সম্পদে হালকা, মানে গরিব, আর ভারী মানে ধনী। কুরতুবী মুজাহিদ থেকে আনেন ঠিক উল্টোটা: হালকা হলো ধনী, ভারী হলো গরিব। বাগাভী ইবন আব্বাস (রাঃ) থেকেও বর্ণনা করেন যে হালকা তারা, যাদের সম্পদে সচ্ছলতা আছে, আর ভারী তারা, যারা অনটনে আছে।"
+          },
+          {
+            "en": "It is easy to see how both could be said. A man with little has no mount and no provision, so every mile costs him more. A man with much has property to guard and comfort to give up, and that is a weight too. The same purse can lift one person and pin another down. The commentaries read here do not settle the matter, and neither does this article. How far real need excuses a person is a separate question, which 9:91 takes up.",
+            "bn": "দুটো কথাই কীভাবে বলা যায়, তা বোঝা কঠিন নয়। যার অল্প আছে, তার বাহন নেই, পাথেয়ও নেই। প্রতিটি মাইল তার জন্য বেশি কষ্টের। যার অনেক আছে, তার আছে সম্পত্তি পাহারা দেওয়ার চিন্তা আর ছেড়ে যাওয়ার মতো আরাম। সেটাও ভার। একই টাকার থলি কাউকে উঠতে সাহায্য করে, কাউকে আটকে রাখে। এখানে পড়া তাফসীরগুলো বিষয়টির মীমাংসা করে না, এ লেখাও করছে না। সত্যিকারের অভাব মানুষকে কতটা অব্যাহতি দেয়, সে আলাদা প্রশ্ন, তার উত্তর আছে ৯:৯১ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No One Kind Singled Out",
+          "bn": "কাউকে আলাদা করা হয়নি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari weighs the list and will not pick from it. Among the light, he says, may come everyone for whom setting out is easy: strong, healthy and young, with money, free time and something to ride. Among the heavy comes everyone who is otherwise: weak or ill, short of money, tied to land or livelihood, without a mount, old, or with a family to support. Allah did not single out one kind, neither in the Book nor on the tongue of His Messenger ﷺ, nor set up any proof that only one was meant.",
+            "bn": "তাবারী পুরো তালিকাটা যাচাই করেন, কিন্তু সেখান থেকে একটাকে বেছে নিতে রাজি নন। তিনি বলেন, হালকাদের মধ্যে পড়তে পারে সবাই, যার জন্য বের হওয়া সহজ: শরীরে শক্তি আছে, সুস্থ, তরুণ, হাতে টাকা আছে, অবসর আছে, চড়ার বাহন আছে। ভারীদের মধ্যে পড়ে বাকি সবাই: দুর্বল বা অসুস্থ, টাকার টানাটানিতে থাকা, জমি বা জীবিকায় বাঁধা, বাহনহীন, বয়স্ক, কিংবা যার কাঁধে পরিবার। আল্লাহ কোনো এক দলকে আলাদা করেননি, কিতাবেও না, তাঁর রাসূল ﷺ-এর মুখেও না। শুধু একদলই উদ্দেশ্য, এমন কোনো প্রমাণও তিনি রাখেননি।"
+          },
+          {
+            "en": "Al-Qurtubi reaches a similar place by another road. He counts ten sayings, some of them about soldiers more than circumstances, such as the vanguard and the main army. Then he gives what he holds to be the sound meaning: the people were commanded as a body, whether moving was light for them or heavy. The ten, he says, are only examples of weight and lightness. Ibn Kathir too says the views he lists all follow from the verse's general wording. As-Sa'di names conditions instead of people: hardship and ease, willingness and reluctance, heat and cold.",
+            "bn": "কুরতুবী অন্য পথে কাছাকাছি জায়গাতেই পৌঁছান। তিনি দশটি মত গোনেন। তার কয়েকটি মানুষের অবস্থা নিয়ে যতটা, তার চেয়ে বেশি সৈন্যদল নিয়ে, যেমন অগ্রবর্তী দল আর মূল বাহিনী। তারপর বলেন কোন অর্থটিকে তিনি সঠিক মনে করেন: চলা হালকা লাগুক বা ভারী, আদেশ ছিল সবার জন্য একসঙ্গে। তাঁর মতে দশটি মত শুধু ভার আর হালকা হওয়ার উদাহরণ। ইবন কাসীরও বলেন, তাঁর আনা মতগুলো সবই আয়াতের ব্যাপক শব্দ থেকেই বেরিয়ে আসে। সা'দী মানুষের বদলে অবস্থার নাম নেন: কষ্ট ও স্বস্তি, আগ্রহ ও অনিচ্ছা, গরম ও শীত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lifted Later, or Still Standing?",
+          "bn": "পরে রহিত, নাকি এখনো বহাল?"
+        },
+        "p": [
+          {
+            "en": "Did so wide a command last? As-Suddi says that it weighed hard on the people when it came down, and that Allah abrogated it with 9:91, which clears the weak, the sick and those with nothing to spend. Al-Baghawi relays from Ibn 'Abbas (RA), through 'Ata' al-Khurasani, that the abrogating verse is 9:122, which says the believers should not go forth all together. Ibn Kathir reports the same from Ibn 'Abbas, Muhammad ibn Ka'b, 'Ata' and others. So even those who say it was lifted do not name the same verse.",
+            "bn": "এত ব্যাপক একটা আদেশ কি পরেও থেকে গেল? সুদ্দী বলেন, নাযিল হওয়ার পর এটি মানুষের জন্য খুব কঠিন হয়ে পড়েছিল। তখন আল্লাহ ৯:৯১ দিয়ে একে রহিত করেন, যেখানে দুর্বল, অসুস্থ আর যাদের খরচ করার কিছু নেই তাদের দোষমুক্ত করা হয়েছে। বাগাভী আতা খুরাসানীর সূত্রে ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, রহিতকারী আয়াত হলো ৯:১২২, যা বলে মুমিনদের সবার একসঙ্গে বের হওয়া ঠিক নয়। ইবন কাসীর একই মত উল্লেখ করেন ইবন আব্বাস, মুহাম্মাদ ইবন কা'ব, আতা ও অন্যদের থেকে। তার মানে, যাঁরা রহিত বলেন, তাঁরাও একই আয়াতের নাম নেন না।"
+          },
+          {
+            "en": "Al-Qurtubi reports both claims and judges that the verse is not abrogated. His evidence is what is related of Companions and of the generation after them, who went on applying it to themselves even when old, or with the sight of one eye gone. The question stays open here, with each view under its own name. On any of these views 9:91 is still recited, and it says plainly that there is no blame on those who cannot go, when they are sincere. The reflections on 9:91 and 9:122 take up those two verses in their own words.",
+            "bn": "কুরতুবী দুটো দাবিই উল্লেখ করেন, তারপর নিজের রায় দেন: আয়াতটি রহিত নয়। তাঁর প্রমাণ সাহাবিদের এবং তাঁদের পরের প্রজন্মের বর্ণিত আমল। বৃদ্ধ বয়সে, এমনকি একটি চোখের দৃষ্টি হারানোর পরও তাঁরা আয়াতটিকে নিজেদের উপর প্রয়োগ করে গেছেন। এ লেখা প্রশ্নটার মীমাংসা করছে না, প্রতিটি মত যাঁর, তাঁর নামেই থাকল। তবে যে মতই নেওয়া হোক, ৯:৯১ আজও তিলাওয়াত করা হয়। সেখানে সোজা কথায় বলা আছে, যারা যেতে অপারগ, আন্তরিক থাকলে তাদের কোনো দোষ নেই। আয়াত দুটির নিজেদের কথা আছে ৯:৯১ ও ৯:১২২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Counted Themselves In",
+          "bn": "নিজেকেই যাঁরা এর মধ্যে ধরেছিলেন"
+        },
+        "p": [
+          {
+            "en": "What al-Qurtubi leans on is a handful of lives. Abu Talha (RA) was reciting the surah, reached this verse and told his sons to equip him. They reminded him that he had gone out with the Prophet ﷺ, with Abu Bakr (RA) and with 'Umar (RA) until each had died, and offered to go in his place. He refused, went by sea and died there. No island was found to bury him on for seven days in al-Qurtubi's telling, nine in Ibn Kathir's. Abu Ayyub (RA), at-Tabari relays, used to say that he found himself only light or heavy.",
+            "bn": "কুরতুবী ভর করেন কয়েকজন মানুষের জীবনের উপর। আবু তালহা (রাঃ) সূরাটি পড়ছিলেন। এ আয়াতে এসে তিনি ছেলেদের বললেন তাঁর সফরের সামান গুছিয়ে দিতে। ছেলেরা মনে করিয়ে দিলেন, তিনি নবী ﷺ, আবু বকর (রাঃ) ও উমর (রাঃ)-এর সঙ্গে তাঁদের মৃত্যু পর্যন্ত অভিযানে গেছেন, এবার তাঁর হয়ে তাঁরাই যাবেন। তিনি মানলেন না। সমুদ্রপথে রওনা হলেন, সেখানেই মারা গেলেন। তাঁকে দাফন করার মতো দ্বীপ মিলল কুরতুবীর বর্ণনায় ৭ দিন পর, ইবন কাসীরের বর্ণনায় ৯ দিন পর। তাবারীর বর্ণনায় আবু আইয়ুব (রাঃ) বলতেন, নিজেকে তিনি হয় হালকা পান, নয় ভারী।"
+          },
+          {
+            "en": "Al-Miqdad (RA) was seen at Hims preparing to set out. Told that Allah had excused him, he answered with this verse. Az-Zuhri tells of Sa'id ibn al-Musayyab going out after losing the sight of one eye: if he could not fight, he said, he would add to the numbers and guard the baggage. These are reports about individuals, passed on by the commentators without a grading, and no rule is built on them here. In most of them others offer the excuse and the man himself sets it aside. That was his choice, not a measure for the sick.",
+            "bn": "মিকদাদ (রাঃ)-কে হিমসে দেখা গিয়েছিল রওনা হওয়ার প্রস্তুতি নিতে। তাঁকে বলা হলো, আল্লাহ তো আপনাকে অব্যাহতি দিয়েছেন। জবাবে তিনি এ আয়াতই শোনালেন। যুহরী বলেন সাঈদ ইবনুল মুসাইয়াবের কথা, যিনি একটি চোখের দৃষ্টি হারানোর পরও বেরিয়েছিলেন। তাঁর কথা ছিল, লড়তে না পারলে অন্তত দলের সংখ্যা বাড়াব, মালপত্র পাহারা দেব। এগুলো ব্যক্তিবিশেষের ঘটনা। তাফসীরকারেরা মান না জানিয়েই এনেছেন, তাই এর উপর এখানে কোনো বিধান দাঁড় করানো হচ্ছে না। বেশির ভাগ ঘটনায় অব্যাহতির কথা তুলেছেন অন্যরা, আর তা সরিয়ে রেখেছেন মানুষটি নিজে। সেটা তাঁর নিজের বেছে নেওয়া, অসুস্থ কাউকে মাপার মাপকাঠি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Property, Person and Tongue",
+          "bn": "সম্পদ, প্রাণ আর জবান"
+        },
+        "p": [
+          {
+            "en": "Wa-jahidu bi-amwalikum wa-anfusikum: and strive with your wealth and your lives. Al-Qurtubi derives the verb from jahd, exertion, and as-Sa'di explains it in the same spirit: spend your effort in this, and use all your capacity in wealth and in self. He also finds here a proof that striving with wealth is a duty, just as striving in person is, where need requires it. Al-Qurtubi says wealth is named first because it is the first thing spent when people are being equipped; the reflections on 49:15 and 61:10 dwell on that order.",
+            "bn": "ওয়া জাহিদূ বিআমওয়ালিকুম ওয়া আনফুসিকুম: আর জিহাদ করো তোমাদের মাল দিয়ে, তোমাদের জান দিয়ে। কুরতুবী ক্রিয়াটির উৎস বলেন জাহদ, অর্থাৎ খাটুনি। সা'দীর ব্যাখ্যার সুরও তাই: এ পথে তোমাদের চেষ্টা ঢেলে দাও, মাল আর জান দুটোতেই পুরো সামর্থ্য কাজে লাগাও। তিনি এখানে আরেকটি প্রমাণ পান। প্রয়োজন দেখা দিলে নিজে চেষ্টা করা যেমন ওয়াজিব, মাল দিয়ে চেষ্টা করাও তেমনি ওয়াজিব। কুরতুবী বলেন, মালের নাম আগে এসেছে, কারণ প্রস্তুতির সময় সবার আগে খরচ হয় মালই। এই ক্রম নিয়ে কথা আছে ৪৯:১৫ ও ৬১:১০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi sets a hadith beside the pair. In Sunan Abu Dawud (2504), from Anas (RA), the Prophet ﷺ said: \"Strive against the polytheists with your wealth, your selves and your tongues\" (our translation). Abu Dawud gives no grading there. It is a general narration, not reported as the occasion of this verse, and al-Qurtubi calls it a description of striving at its fullest. What it adds to the verse is speech. It is quoted here as part of the Prophet's ﷺ own mission in his own day, and it gives no reader a commission against anyone alive now.",
+            "bn": "এ জোড়ার পাশে কুরতুবী একটি হাদীস রাখেন। সুনানে আবু দাউদে (২৫০৪) আনাস (রাঃ) থেকে বর্ণিত, নবী ﷺ বলেছেন: \"মুশরিকদের বিরুদ্ধে জিহাদ করো তোমাদের মাল, তোমাদের জান ও তোমাদের জবান দিয়ে\" (আমাদের অনুবাদ)। আবু দাউদ সেখানে কোনো মান জানাননি। হাদীসটি সাধারণ, এ আয়াতের উপলক্ষ হিসেবে বর্ণিত নয়। কুরতুবীর ভাষায় এতে আছে জিহাদের সবচেয়ে পূর্ণ রূপের বর্ণনা। আয়াতের সঙ্গে এটি যোগ করে মুখের কথা। এখানে হাদীসটি আনা হলো নবী ﷺ-এর নিজের সময়ে তাঁর নিজের দায়িত্বের অংশ হিসেবে। আজকের জীবিত কারও বিরুদ্ধে এটি কোনো পাঠকের হাতে কোনো দায়িত্ব তুলে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better Than What, Exactly?",
+          "bn": "ঠিক কিসের চেয়ে উত্তম?"
+        },
+        "p": [
+          {
+            "en": "Dhalikum khayrun lakum: that is better for you. Better than what, the verse leaves unsaid, and the commentators supply it. At-Tabari reaches back to 9:38: better than sinking heavily to the earth when called, and than accepting this world's small enjoyment in exchange for the Hereafter. As-Sa'di says better than sitting back, because Allah's pleasure and high ranks with Him lie in it. Ibn Kathir reads it of this world and the next, and brings 2:216, that you may dislike a thing while it is good for you. The promise made to whoever strives is taken up at 4:74.",
+            "bn": "যালিকুম খাইরুল লাকুম: এটাই তোমাদের জন্য উত্তম। কিসের চেয়ে উত্তম, আয়াত তা বলেনি, বলে দেন তাফসীরকারেরা। তাবারী ফিরে যান ৯:৩৮ আয়াতে: ডাক এলে মাটির দিকে ভারী হয়ে বসে পড়ার চেয়ে উত্তম, আখিরাতের বদলে দুনিয়ার সামান্য ভোগে রাজি হয়ে যাওয়ার চেয়ে উত্তম। সা'দী বলেন, বসে থাকার চেয়ে উত্তম, কারণ এতে আছে আল্লাহর সন্তুষ্টি আর তাঁর কাছে উঁচু মর্যাদা। ইবন কাসীর একে নেন দুনিয়া ও আখিরাত দুই জায়গার জন্যই। তিনি আনেন ২:২১৬: তোমরা কোনো কিছু অপছন্দ করতে পারো, অথচ তা তোমাদের জন্য ভালো। যে জিহাদ করে তাকে আল্লাহ কী কথা দিয়েছেন, তা আছে ৪:৭৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Then the condition: in kuntum ta'lamun, if you only knew. At-Tabari takes the knowledge to be of the merit that had been made clear to them. The clause is gentle about the difficulty. It does not deny that the road was heavy; it says that the good in it could be known before it could be felt. The next verse, 9:42, turns to people who would have come along had the gain been near and the journey short.",
+            "bn": "তারপর শর্ত: ইন কুনতুম তা'লামূন, যদি তোমরা জানতে। তাবারীর কাছে এ জানা হলো সেই মর্যাদাকে জানা, যা তাদের কাছে স্পষ্ট করে দেওয়া হয়েছিল। কষ্টের ব্যাপারে কথাটা কোমল। পথটা যে ভারী, আয়াত তা অস্বীকার করে না। শুধু বলে, এর ভেতরের ভালোটুকু মনে টের পাওয়ার আগেও জানা যায়। পরের আয়াত ৯:৪২ বলে এমন লোকদের কথা, লাভ হাতের কাছে আর সফর ছোট হলে যারা সঙ্গে আসত।"
+          },
+          {
+            "en": "What can a reader carry from a march that ended long ago? Not the march. But the two words describe states everyone knows, and the verse accepts neither as a reason by itself. In the ordinary duties Allah has already laid on us, a prayer, a debt, a parent, a promise, we also wait: for more time on light days, for less strain on heavy ones. It is fair to ask which of the two I am using today. The question is only for oneself. Whoever is truly unable has 9:91, and nobody should turn this verse against them.",
+            "bn": "বহু আগে শেষ হয়ে যাওয়া এক অভিযান থেকে পাঠক কী নিয়ে যেতে পারেন? অভিযানটা নয়। কিন্তু ওই দুটি শব্দ যে অবস্থার কথা বলে, তা সবার চেনা, আর আয়াত কোনোটাকেই শুধু সে কারণে অজুহাত হিসেবে মেনে নেয় না। আল্লাহ আমাদের উপর যেসব সাধারণ দায়িত্ব আগেই দিয়ে রেখেছেন, নামাজ, ঋণ, মা-বাবা, দেওয়া কথা, সেখানেও আমরা অপেক্ষা করি। হালকা দিনে ভাবি সময় আছে, ভারী দিনে ভাবি চাপ কমুক। আজ আমি এ দুটোর কোনটা কাজে লাগাচ্ছি, নিজেকে সে প্রশ্ন করা যায়। প্রশ্নটা কেবল নিজের জন্যই। যে সত্যিই অপারগ, তার জন্য আছে ৯:৯১। এ আয়াত তার বিরুদ্ধে দাঁড় করানো কারও উচিত নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "9:43": {
     "sections": [
       {

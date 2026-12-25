@@ -61993,6 +61993,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you say it was only a joke, ask what the joke was about; where it touched Allah, His verses or His Messenger, drop the excuse and repent.",
     "lessonBn": "'শুধু মজা করছিলাম' বলার আগে দেখুন মজাটা কী নিয়ে ছিল। তা আল্লাহ, তাঁর আয়াত বা তাঁর রাসূলকে ছুঁয়ে গেলে অজুহাত ছেড়ে তওবা করুন।"
+  },
+  "9:41": {
+    "reflectionEn": "The call does not first ask anyone how they feel. Light and heavy, it says, and leaves both words open. This was one march, summoned by the Prophet ﷺ himself; it hands me no battle and no enemy. What it leaves with me is those two words, because I know them from the inside. On light days I tell myself there is plenty of time. On heavy days I say I will begin when things ease. Between the two, a good deed can wait for years. Real inability is another matter, and Allah Himself lifts the blame from it. But some of what I call heavy is only unwelcome. The verse calls the harder road better, if I only knew. Can I trust that before I see it?",
+    "reflectionBn": "ডাক এসে গেছে। কার মন কেমন আছে, ডাকটা আগে তা জিজ্ঞেস করে না। শুধু বলে, হালকা হও বা ভারী, আর শব্দ দুটো খোলা রেখে দেয়। এ ছিল নির্দিষ্ট এক অভিযান, স্বয়ং নবী ﷺ যার ডাক দিয়েছিলেন। আয়াতটি আমার হাতে কোনো যুদ্ধ তুলে দেয় না, কোনো শত্রুও দেখিয়ে দেয় না। আমার কাছে থেকে যায় ওই দুটো শব্দ, কারণ ভেতর থেকে আমি এদের চিনি। হালকা দিনে নিজেকে বলি, সময় তো পড়েই আছে। ভারী দিনে বলি, চাপটা কমুক, তারপর শুরু করব। এই দুইয়ের মাঝখানে একটা নেক আমল বছরের পর বছর পড়ে থাকতে পারে। সত্যিকারের অপারগতা আলাদা কথা, আল্লাহ নিজেই তার উপর থেকে দোষ তুলে নিয়েছেন। কিন্তু যাকে আমি ভারী বলি, তার কিছুটা আসলে শুধু অপছন্দের। আয়াতটি কঠিন পথকেই বলছে উত্তম, যদি আমি জানতাম। চোখে দেখার আগেই কি আমি এ কথায় ভরসা রাখতে পারি?",
+    "pointsEn": [
+      "Which good deed have I been saving for a lighter day, and how many light days have already passed?",
+      "When I say something is too heavy for me, do I mean that I cannot do it, or that I would rather not?",
+      "What do I own or look after that has quietly become my standing reason for saying no to Allah?",
+      "Of my money and my own effort, which do I offer easily so that nobody asks me for the other?",
+      "When someone really is unable, do I leave them in peace, or make them prove it to me?"
+    ],
+    "pointsBn": [
+      "কোন নেক কাজটা আমি হালকা কোনো দিনের জন্য তুলে রেখেছি? এর মধ্যে কয়টা হালকা দিন পার হয়ে গেছে?",
+      "যখন বলি কাজটা আমার জন্য বেশি ভারী, তখন কি বোঝাই যে আমি পারি না, নাকি আমার ইচ্ছে করে না?",
+      "আমার কোন সম্পদ বা কোন দায়িত্ব চুপচাপ আল্লাহকে 'না' বলার স্থায়ী কারণ হয়ে গেছে?",
+      "টাকা আর নিজের খাটুনি, এ দুটোর কোনটা আমি সহজে দিয়ে দিই, যাতে কেউ অন্যটা না চায়?",
+      "কেউ যখন সত্যিই অপারগ, আমি কি তাকে শান্তিতে থাকতে দিই, নাকি তার কাছে প্রমাণ চাই?"
+    ],
+    "lessonEn": "Do not wait for a lighter day to do the good you already owe Allah; name honestly what weighs on you, and leave the truly unable free of blame.",
+    "lessonBn": "আল্লাহর যে হক এখনই আপনার উপর আছে, তা আদায় করতে হালকা দিনের অপেক্ষায় থাকবেন না। কী আপনাকে ভারী করে রেখেছে, সৎভাবে তার নাম দিন। আর যে সত্যিই অপারগ, তাকে দোষ দেবেন না।"
   }
 };
 
