@@ -63333,6 +63333,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a shared duty has gathered you, do not simply disappear: ask before you leave, accept the answer, and when others must go, send them off with a prayer.",
     "lessonBn": "সবার কাজে একত্র হলে চুপচাপ উধাও হয়ে যাবেন না। যাওয়ার আগে অনুমতি চান, উত্তরটা মেনে নিন, আর অন্য কাউকে যেতে হলে দুআ দিয়ে বিদায় দিন।"
+  },
+  "24:11": {
+    "reflectionEn": "The verse does not begin by weighing the story. It begins by calling it what it is: a lie, brought by a group from among you. Then it turns to the people who were hurt and tells them not to count it an evil, for there is good in it for them. That comfort is for the wronged alone. The next words are for those who spoke: each one carries exactly what he earned, and the one who took up the greatest part faces a great punishment. Nobody can hide in the crowd. So when a story about someone reaches me, what will my share of it be? And when the lie is about me, can I leave the good in it to Allah, who knows the truth?",
+    "reflectionBn": "আয়াত গল্পটা যাচাই করতে বসে না। শুরুতেই তার আসল নাম দিয়ে দেয়: মিথ্যা, আর তা এনেছে তোমাদেরই মধ্যকার একটা দল। তারপর যারা আঘাত পেয়েছে তাদের দিকে ফিরে বলে, এটাকে মন্দ ভেবো না, এতে তোমাদের জন্য ভালো আছে। এ সান্ত্বনা শুধু মজলুমের জন্য। পরের কথাগুলো যারা মুখ খুলেছিল তাদের জন্য: প্রত্যেকে ঠিক ততটুকুই বইবে যতটুকু সে কামিয়েছে, আর যে সবচেয়ে বড় ভাগটা নিয়েছে তার জন্য আছে মহা শাস্তি। ভিড়ের আড়ালে লুকানোর সুযোগ কারও নেই। কারও সম্পর্কে কোনো কথা আমার কানে এলে তাতে আমার ভাগ কতটুকু হবে? আর মিথ্যাটা যদি আমার নামেই বলা হয়, তার ভেতরের ভালোটুকু কি আমি আল্লাহর উপর ছেড়ে দিতে পারি, যিনি সত্যটা জানেন?",
+    "pointsEn": [
+      "Is there a story about someone that I passed on without knowing it was true, and what can I still do to put it right?",
+      "When a whole group is talking, do I feel that my own words count for less? What would my exact share look like?",
+      "In the last rumour I heard, was I the one who added to it, the one who nodded, or the one who stayed silent?",
+      "When I was lied about, what good did Allah bring me through it that I could not see at the time?",
+      "Do I tell a hurt person that it is all for the best, when what they need first is to hear me say that it was a lie?"
+    ],
+    "pointsBn": [
+      "এমন কোনো কথা কি আছে, যা সত্য কি না না জেনেই আমি কারও সম্পর্কে অন্যকে বলেছি? সেটা শুধরে নিতে এখনো কী করতে পারি?",
+      "সবাই মিলে যখন কথা বলে, তখন কি মনে হয় আমার কথাটুকুর ওজন কম? আমার ভাগটা আলাদা করলে কেমন দেখাত?",
+      "শেষ যে গুজবটা শুনেছি, তাতে আমি কি কিছু জুড়ে দিয়েছি, মাথা নেড়ে সায় দিয়েছি, নাকি চুপ করে থেকেছি?",
+      "আমার নামে যখন মিথ্যা বলা হয়েছিল, আল্লাহ তার ভেতর দিয়ে আমাকে এমন কী ভালো দিয়েছেন, যা তখন চোখে পড়েনি?",
+      "কষ্ট পাওয়া মানুষকে কি আমি বলি 'যা হয় ভালোর জন্যই হয়', অথচ তার আগে দরকার ছিল আমার মুখে শোনা যে কথাটা মিথ্যা?"
+    ],
+    "lessonEn": "Call a lie about an innocent person a lie, add nothing of your own to it, and if you are the one wronged, trust Allah to bring good out of it.",
+    "lessonBn": "নির্দোষ মানুষের নামে বলা মিথ্যাকে মিথ্যাই বলুন, তাতে নিজের কিছু জুড়বেন না। আর অন্যায়টা আপনার উপর হলে ভরসা রাখুন, আল্লাহ তা থেকে ভালো বের করে আনবেন।"
   }
 };
 

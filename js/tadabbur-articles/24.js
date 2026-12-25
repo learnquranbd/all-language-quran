@@ -743,6 +743,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "24:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "Named a Lie From the First",
+          "bn": "শুরুতেই যার নাম মিথ্যা"
+        },
+        "p": [
+          {
+            "en": "Inna alladhina ja'u bi-l-ifki: those who came with the slander. Before the verse says how many they were or what awaits them, it has already judged what they carried. It is al-ifk, the lie. The verse does not repeat what was said, and it names neither the person it was said about nor the person who began it. The reader is given the verdict first and never the story. In a passage about a tale passed from tongue to tongue (24:15), that order is worth noticing.",
+            "bn": "ইন্নাল্লাযীনা জাঊ বিল ইফক: যারা এই অপবাদ নিয়ে এসেছিল। তারা কতজন, তাদের সামনে কী আছে, সেসব বলার আগেই আয়াত রায় দিয়ে দেয় তারা যা বয়ে এনেছিল তার উপর। সেটা ইফক, মিথ্যা। কী বলা হয়েছিল, আয়াত তা আর উচ্চারণ করে না। কার নামে বলা হয়েছিল, কে শুরু করেছিল, তাদের নামও নেয় না। পাঠক তাই রায়টা হাতে পান সবার আগে, গল্পটা পান না কখনোই। যে কথা মুখে মুখে ছড়িয়েছিল (২৪:১৫), তার আলোচনায় এই ক্রমটা খেয়াল করার মতো।"
+          },
+          {
+            "en": "As-Sa'di explains why it stands here. The surah had just spoken of the gravity of accusing people's chastity in general, and that became like a preface to this affair, which touched the noblest of women, the Mother of the Believers, 'A'isha (RA). Ibn Kathir says these ten verses all came down about her, and that Allah sent down her innocence to protect the honour of His Messenger ﷺ. The Qur'an itself has cleared her, and nothing here reopens what Allah has closed.",
+            "bn": "আয়াতটা ঠিক এখানে কেন, সা'দী তা বলেন। সূরা এর আগে সাধারণভাবে চরিত্রে অপবাদ দেওয়ার ভয়াবহতা বলেছে, আর সেটাই যেন হয়ে গেছে এই ঘটনার ভূমিকা। ঘটনাটা সবচেয়ে মর্যাদাবান নারী, উম্মুল মুমিনীন আয়েশা (রাঃ)-কে ঘিরে। ইবন কাসীর বলেন, এই দশটি আয়াতের সবই তাঁর ব্যাপারে নাজিল হয়েছে। রাসূল ﷺ-এর সম্মান রক্ষায় আল্লাহ তাঁর নির্দোষিতা নাজিল করেছেন। তাঁকে নির্দোষ ঘোষণা করেছে স্বয়ং কুরআন। আল্লাহ যা মিটিয়ে দিয়েছেন, এ লেখা তা নতুন করে খোলে না।"
+          },
+          {
+            "en": "What happened can be told briefly, from as-Sa'di's summary. On one of the Prophet's ﷺ campaigns 'A'isha (RA) was held back searching for a necklace that had broken, and the army moved off without missing her. Safwan ibn al-Mu'attal (RA), one of the best of the Companions, found her and made his camel kneel; she mounted without either speaking to the other, and he led her to the army. Some hypocrites on that journey then spread a lie. Al-Qurtubi relays two dates for the campaign: the sixth year from Ibn Ishaq, the fourth from Musa ibn 'Uqba.",
+            "bn": "ঘটনাটা সা'দীর সংক্ষিপ্ত বর্ণনা থেকে অল্প কথায় বলা যায়। নবী ﷺ-এর এক অভিযানে আয়েশা (রাঃ) ছিঁড়ে যাওয়া হার খুঁজতে গিয়ে আটকে পড়েন। তিনি যে সঙ্গে নেই, কেউ তা টের পায়নি, বাহিনী এগিয়ে যায়। শ্রেষ্ঠ সাহাবীদের একজন সাফওয়ান ইবনুল মুআত্তাল (রাঃ) তাঁকে দেখতে পেয়ে নিজের উট বসিয়ে দেন, আর তিনি তাতে ওঠেন। দুজনের মধ্যে একটি কথাও হয়নি। সাফওয়ান উট টেনে তাঁকে বাহিনীর কাছে পৌঁছে দেন। এরপর সেই সফরের কিছু মুনাফিক একটা মিথ্যা ছড়ায়। অভিযানটা কোন সালের, কুরতুবী সে বিষয়ে দুটি মত আনেন: ইবন ইসহাক থেকে ষষ্ঠ হিজরি, মূসা ইবন উকবা থেকে চতুর্থ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turned From Its Proper Face",
+          "bn": "সত্যের মুখ ঘুরিয়ে দেওয়া কথা"
+        },
+        "p": [
+          {
+            "en": "Ifk is a heavier word than an ordinary lie. Al-Baghawi calls it the worst of lying and explains the name: it is turned away from the truth, from the Arabic for turning a thing over from its proper face. Ma'arif al-Qur'an gives the same sense, to turn over or reverse, and describes a lie that makes truth false and falsehood true, and labels the God-fearing a sinner and the sinner God-fearing.",
+            "bn": "ইফক সাধারণ মিথ্যার চেয়ে ভারী শব্দ। বাগাভী একে বলেন সবচেয়ে জঘন্য মিথ্যা। নামটা কেন এমন, তাও তিনি বুঝিয়ে দেন: কথাটাকে সত্য থেকে ঘুরিয়ে দেওয়া হয়েছে। আরবরা কোনো জিনিসকে তার আসল দিক থেকে উল্টে দেওয়া বোঝাতে এ শব্দ বলত। মাআরিফুল কুরআনও একই অর্থ দেয়, উল্টে দেওয়া বা পাল্টে দেওয়া। সেখানে এমন মিথ্যার কথা আছে, যা সত্যকে মিথ্যা আর মিথ্যাকে সত্য বানায়, আল্লাহভীরুকে গুনাহগার আর গুনাহগারকে আল্লাহভীরু বলে চালায়।"
+          },
+          {
+            "en": "Al-Baghawi then applies the sense to this case. 'A'isha (RA) deserved praise, he says, for the chastity and honour that were hers, so whoever spoke ill of her turned the matter over from its face. The word is more than a label for something untrue. It describes what was done to her: a good name was taken and held upside down. In 37:86 the same word is used of false gods.",
+            "bn": "এরপর বাগাভী অর্থটা এই ঘটনার সঙ্গে মিলিয়ে দেন। আয়েশা (রাঃ) তাঁর সতীত্ব ও মর্যাদার কারণে প্রশংসারই যোগ্য ছিলেন। তাই যে তাঁর সম্পর্কে মন্দ বলেছে, সে ব্যাপারটাকে তার আসল চেহারা থেকে উল্টে দিয়েছে। শব্দটা তাহলে শুধু অসত্যের একটা নাম নয়। তাঁর সঙ্গে কী করা হয়েছিল, সেটাই এটা বলে দেয়: একটা সুনাম হাতে নিয়ে উল্টো করে ধরা হয়েছিল। ৩৭:৮৬ আয়াতে একই শব্দ এসেছে মিথ্যা উপাস্যদের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Band Among Yourselves",
+          "bn": "তোমাদেরই ভেতরের একটি দল"
+        },
+        "p": [
+          {
+            "en": "'Usbatun minkum: a group from among you. Not one person and not two, says Ibn Kathir, but a group. On its size al-Qurtubi relays several figures: from Ibn 'Abbas three men, and also three to ten; from Mujahid ten to fifteen; from Ibn 'Uyayna forty. Ma'arif al-Qur'an says ten to forty, though the word is used for fewer or more. The verse does not count them. At its root, al-Qurtubi adds, the word means a company whose members take one another's side. The brothers of Yusuf (AS) call themselves by it in 12:14.",
+            "bn": "উসবাতুম মিনকুম: তোমাদেরই মধ্য থেকে একটা দল। ইবন কাসীর বলেন, একজন নয়, দুজনও নয়, একটা দল। দলটা কত বড়, সে বিষয়ে কুরতুবী কয়েকটি সংখ্যা আনেন। ইবন আব্বাস থেকে তিনজন, আবার তাঁর থেকেই ৩ থেকে ১০ জন। মুজাহিদের মতে ১০ থেকে ১৫ জন, ইবন উয়ায়নার মতে ৪০ জন। মাআরিফুল কুরআন বলে ১০ থেকে ৪০, তবে কম বা বেশির জন্যও শব্দটা চলে। আয়াত নিজে তাদের গোনে না। কুরতুবী আরও বলেন, মূলে শব্দটা বোঝায় এমন এক জামাআত, যারা একে অন্যের পক্ষ নেয়। ১২:১৪ আয়াতে ইউসুফ (আঃ)-এর ভাইয়েরা নিজেদের এই শব্দেই ডাকে।"
+          },
+          {
+            "en": "How did it spread? Ibn Kathir says its leader kept gathering the talk and drawing it out until it entered the minds of some Muslims, who spoke of it, and this lasted nearly a month. As-Sa'di says the group held the sincere believer and the hypocrite alike, and that some believers were deceived. Ma'arif al-Qur'an explains how hypocrites can be from among you: they claimed to be Muslims. The Muslims who had joined in, it adds, felt remorse, and Allah accepted their repentance. This reflection leaves them unnamed, as the verse does.",
+            "bn": "কথাটা ছড়াল কীভাবে? ইবন কাসীর বলেন, মূল হোতা কথাটা জড়ো করত আর খুঁচিয়ে খুঁচিয়ে বাড়াত। শেষে তা কিছু মুসলমানের মনে ঢুকে যায়, আর তারাও তা বলে। এভাবে চলে প্রায় এক মাস। সা'দী বলেন, দলটার মধ্যে খাঁটি মুমিনও ছিল, মুনাফিকও ছিল, আর কিছু মুমিন ধোঁকায় পড়েছিল। মুনাফিক কীভাবে 'তোমাদের মধ্য থেকে' হয়, মাআরিফুল কুরআন তা বুঝিয়ে দেয়: তারা নিজেদের মুসলমান বলে দাবি করত। সেখানে আরও আছে, যে মুসলমানরা এতে জড়িয়েছিল তারা অনুতপ্ত হয়েছিল, আর আল্লাহ তাদের তওবা কবুল করেছিলেন। আয়াত তাদের নাম নেয়নি, এ লেখাও নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Whom the Comfort Speaks",
+          "bn": "সান্ত্বনার কথাটা কাদের উদ্দেশে"
+        },
+        "p": [
+          {
+            "en": "La tahsabuhu sharran lakum: do not count it an evil for you. Who is you? The commentators differ. Ibn Kathir: O family of Abu Bakr (RA). Al-Baghawi: 'A'isha (RA) and Safwan (RA), with a second view that adds her parents and the Prophet ﷺ. Al-Qurtubi: 'A'isha (RA), her family and Safwan (RA). Ma'arif al-Qur'an: the Prophet ﷺ, 'A'isha (RA), Safwan (RA) and all the Muslims hurt by the rumour. All four agree on this much: the words are for the people the lie wounded.",
+            "bn": "লা তাহসাবূহু শাররাল লাকুম: এটাকে তোমাদের জন্য মন্দ ভেবো না। এই 'তোমরা' কারা? তাফসীরকারদের উত্তর এক নয়। ইবন কাসীর বলেন, হে আবু বকর (রাঃ)-এর পরিবার। বাগাভী বলেন, আয়েশা (রাঃ) ও সাফওয়ান (রাঃ)। তিনি আরেকটি মতও আনেন, তাতে আয়েশা (রাঃ)-এর বাবা-মা আর নবী ﷺ-ও আছেন। কুরতুবী বলেন, আয়েশা (রাঃ), তাঁর পরিবার ও সাফওয়ান (রাঃ)। মাআরিফুল কুরআন বলে, নবী ﷺ, আয়েশা (রাঃ), সাফওয়ান (রাঃ) আর এ গুজবে কষ্ট পাওয়া সব মুসলমান। তবু এটুকুতে চারটি মতই মেলে: কথাটা তাদের জন্য, মিথ্যাটা যাদের আঘাত করেছিল।"
+          },
+          {
+            "en": "As-Sa'di hears a wider you. Allah made the address general to all the believers, he says, and told them that when they disparage one another it is as if they disparaged themselves. In their affection and mercy they are like one body. As a person hates to have his own honour attacked, let him hate it when anyone attacks his believing brother, who stands in the place of himself.",
+            "bn": "সা'দী এই 'তোমরা'-কে আরও বড় করে শোনেন। তিনি বলেন, আল্লাহ এখানে সব মুমিনকে সম্বোধন করেছেন। আর জানিয়েছেন, মুমিনরা একে অন্যের দোষ রটালে তা যেন নিজেদেরই দোষ রটানো। ভালোবাসা আর দয়ায় তারা যেন একটাই শরীর। নিজের সম্মানে কেউ আঘাত করুক, মানুষ তা চায় না। মুমিন ভাইয়ের সম্মানে কেউ আঘাত করলেও তার তেমনই খারাপ লাগা উচিত, কারণ সে ভাই তার নিজেরই মতো।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, supplies the other half: the evil of the lie was an evil for those who spoke it. At-Tabari's own paraphrase runs: do not suppose that what they brought is an evil for you with Allah and with people; it is good for you with Him and with the believers. So the harm does not disappear. It moves, from the person who was spoken about to the people who spoke.",
+            "bn": "বাকি অর্ধেকটা আসে ইবন যায়দের কথায়, তাবারী যা উদ্ধৃত করেছেন: এ মিথ্যার মন্দটা ছিল যারা তা বলেছে তাদেরই জন্য। তাবারীর নিজের ভাষ্য এমন: তারা যা এনেছে, আল্লাহর কাছে আর মানুষের কাছে তাকে নিজেদের জন্য মন্দ ভেবো না, বরং তাঁর কাছে আর মুমিনদের কাছে তা তোমাদের জন্য ভালো। ক্ষতিটা তাহলে মিলিয়ে যায় না। যার সম্পর্কে বলা হয়েছিল তার কাছ থেকে সরে গিয়ে তা পড়ে যারা বলেছিল তাদের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "More Benefit Than Harm",
+          "bn": "ক্ষতির চেয়ে লাভ যেখানে বেশি"
+        },
+        "p": [
+          {
+            "en": "Bal huwa khayrun lakum: rather, it is good for you. How can a slander be good? Al-Qurtubi answers with a definition. Good is what brings more benefit than harm, and evil what brings more harm than benefit. Affliction that comes down on Allah's friends is good, he says, because its pain in this world is slight and its reward in the next abundant. So Allah was alerting 'A'isha (RA), her family and Safwan (RA) that the benefit outweighed.",
+            "bn": "বাল হুওয়া খাইরুল লাকুম: বরং এটা তোমাদের জন্য ভালো। একটা অপবাদ ভালো হয় কী করে? কুরতুবী উত্তর দেন একটা সংজ্ঞা দিয়ে। ভালো সেটাই, যাতে ক্ষতির চেয়ে লাভ বেশি। মন্দ সেটাই, যাতে লাভের চেয়ে ক্ষতি বেশি। আল্লাহর প্রিয় বান্দাদের উপর যে বিপদ নামে, তাঁর মতে তা ভালো। কারণ দুনিয়ায় তার কষ্ট সামান্য, আর আখিরাতে তার সওয়াব প্রচুর। এভাবেই আল্লাহ আয়েশা (রাঃ), তাঁর পরিবার আর সাফওয়ান (রাঃ)-কে জানিয়ে দিচ্ছিলেন, লাভের পাল্লাই ভারী।"
+          },
+          {
+            "en": "The others count the benefits. At-Tabari names three: Allah makes it an expiation for the person accused, brings that innocence to light, and opens a way out. Al-Baghawi says reward, and innocence made plain. Ibn Kathir says a true good name in this world and raised stations in the next, and an honour shown to that family through Allah's care for 'A'isha (RA). Al-Muyassar adds the sifting of the believers.",
+            "bn": "বাকিরা লাভগুলো গুনে দেখান। তাবারী বলেন তিনটি কথা: যাকে অপবাদ দেওয়া হয়েছে আল্লাহ এটাকে তার জন্য কাফফারা বানান, তার নির্দোষিতা প্রকাশ করেন, আর তার বেরিয়ে আসার পথ করে দেন। বাগাভী বলেন সওয়াব আর প্রকাশ্য নির্দোষিতার কথা। ইবন কাসীর বলেন, দুনিয়ায় সত্য সুনাম আর আখিরাতে উঁচু মর্যাদা। আয়েশা (রাঃ)-এর প্রতি আল্লাহর এই যত্নে সে পরিবারের সম্মানও প্রকাশ পেয়েছে। মুয়াসসার যোগ করে মুমিনদের যাচাই-বাছাইয়ের কথা।"
+          },
+          {
+            "en": "As-Sa'di looks beyond that one family. Because of this affair people were given verses they cannot do without, to be acted on until the Day of Resurrection. All of it is a great good, he says, and it came about only because of what the people of the slander said; when Allah wills a thing, He makes a cause for it. The good lies in what Allah brought out of the lie. The lie itself stays with its tellers, as the next clause says.",
+            "bn": "সা'দী একটি পরিবার ছাড়িয়ে আরও দূরে তাকান। এই ঘটনার সূত্রে মানুষ এমন কিছু আয়াত পেয়েছে, যা ছাড়া তাদের চলে না, আর কিয়ামত পর্যন্ত যার উপর আমল চলবে। তিনি বলেন, এর সবটাই বিরাট কল্যাণ। অপবাদকারীরা কথাটা না বললে এসব হতো না। আল্লাহ কিছু চাইলে তার একটা কারণ তৈরি করে দেন। ভালোটা তাই মিথ্যার ভেতরে নয়, আল্লাহ তা থেকে যা বের করে এনেছেন তার ভেতরে। মিথ্যাটা থেকে যায় যারা বলেছে তাদের ঘাড়ে, পরের বাক্যেই তা বলা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Too Small in Her Own Eyes",
+          "bn": "নিজের চোখে যিনি ছিলেন ছোট"
+        },
+        "p": [
+          {
+            "en": "This verse is the first of the ten that 'A'isha (RA) says came down to declare her innocence. Her long account is in both al-Bukhari (4750) and Muslim (2770). Lying on her bed, she knew that she was innocent and that Allah would show it. What she never imagined was that He would do so in revelation to be recited, \"as I considered myself too unworthy to be talked of by Allah with something that was to be recited\".",
+            "bn": "আয়েশা (রাঃ) বলেছেন, তাঁর নির্দোষিতার ঘোষণায় দশটি আয়াত নাজিল হয়। এ আয়াতটি তার প্রথম। তাঁর দীর্ঘ বর্ণনাটি বুখারী (৪৭৫০) ও মুসলিম (২৭৭০) দুই কিতাবেই আছে। বিছানায় শুয়ে তিনি জানতেন যে তিনি নির্দোষ, আর আল্লাহ তা প্রকাশ করবেন। কিন্তু সেটা যে হবে তিলাওয়াত করার মতো ওহী দিয়ে, তা তিনি ভাবতেও পারেননি। তিনি বলেন, \"নিজের কাছে আমার ব্যাপারটা এর চেয়ে অনেক তুচ্ছ ছিল যে, আল্লাহ আমার সম্পর্কে এমন কোনো কথা বলবেন যা তিলাওয়াত করা হবে\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "She had every right to expect to be cleared, and she did expect it; she only thought herself too slight for it to come this way. The smaller thing she had hoped for is told in the reflection on 24:12, and the Prophet's ﷺ words to her when the verses came at 24:14. Ma'arif al-Qur'an says the Qur'an's declaration raised her esteem further. The woman who thought herself too small to be spoken of is honoured wherever this surah is recited.",
+            "bn": "নির্দোষ প্রমাণিত হওয়ার আশা করার পুরো হক তাঁর ছিল, আর সে আশা তিনি করেছিলেনও। শুধু ভেবেছিলেন, তা এভাবে আসার মতো বড় কেউ তিনি নন। তিনি যে আরও ছোট কিছুর আশা করেছিলেন, তা আছে ২৪:১২ আয়াতের আলোচনায়। আয়াত নাজিলের পর নবী ﷺ তাঁকে কী বলেছিলেন, তা আছে ২৪:১৪ আয়াতের আলোচনায়। মাআরিফুল কুরআন বলে, কুরআনের এই ঘোষণায় তাঁর মর্যাদা আরও উঁচু হয়েছে। যিনি নিজেকে উল্লেখের মতো বড় ভাবেননি, এ সূরা যেখানেই পড়া হয়, সেখানেই তিনি সম্মানিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each One's Own Share",
+          "bn": "যার যতটুকু, তার ততটুকু"
+        },
+        "p": [
+          {
+            "en": "Li-kulli imri'in minhum ma iktasaba mina al-ithm: for every person among them is what he earned of the sin. The verse that began with a group now takes the group apart. At-Tabari explains it as the recompense of the offence each person committed by bringing what he brought. Al-Baghawi adds the measure: according to how far he waded into it. As-Sa'di calls it a threat to those who came with the slander. Nobody's portion is lost in the crowd, and nobody is charged with the whole.",
+            "bn": "লিকুল্লিমরিইম মিনহুম মাকতাসাবা মিনাল ইসম: তাদের প্রত্যেকের জন্য আছে যতটুকু গুনাহ সে কামিয়েছে। শুরুতে আয়াত বলেছিল একটা দলের কথা। এবার দলটাকে ভেঙে সে একেকজন মানুষের কাছে আসে। তাবারীর ব্যাখ্যায় এটা সেই অপরাধের বদলা, যা প্রত্যেকে করেছে ওই কথা নিয়ে এসে। বাগাভী মাপটা জুড়ে দেন: যে এতে যতটা ডুবেছে, ততটা। সা'দী একে বলেন অপবাদকারীদের প্রতি হুঁশিয়ারি। ভিড়ের মধ্যে কারও ভাগ হারিয়ে যায় না। আবার গোটা বোঝাটা একজনের ঘাড়েও চাপে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an says every person's sin is recorded in exact proportion to his part, and it grades the parts. The heaviest account is for whoever invented the rumour. For whoever endorsed it when it reached him, a little less. For whoever heard it and kept quiet, less again, but he too is in the count. That last step is the easiest to leave out, since a listener feels that he only happened to be in the room. Here silence is weighed as well, and 24:12 says what ought to have been spoken instead.",
+            "bn": "মাআরিফুল কুরআন বলে, যার ভূমিকা যতটুকু, তার গুনাহ ঠিক ততটুকুই লেখা হয়। ভাগগুলোকে সেখানে ধাপে ধাপে সাজানো হয়েছে। সবচেয়ে ভারী হিসাব তার, যে গুজবটা বানিয়েছে। কানে আসার পর যে তাতে সায় দিয়েছে, তার একটু কম। যে শুনে চুপ থেকেছে, তার আরও কম, তবে হিসাবে সে-ও আছে। এই শেষ ধাপটাই ভুলে যাওয়া সবচেয়ে সহজ। যে শোনে তার মনে হয়, সে তো শুধু ঘরে উপস্থিত ছিল। এখানে চুপ থাকাও ওজন করা হচ্ছে। চুপ না থেকে কী বলা উচিত ছিল, ২৪:১২ তা বলে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Man Who Took the Bulk",
+          "bn": "বোঝার বড় ভাগ যার কাঁধে"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhi tawalla kibrahu minhum: and the one among them who took up its greater part. At-Tabari explains kibr here as the bulk of the sin and the lie, and al-Baghawi and as-Sa'di gloss it in the same way. Most reciters say kibrahu; Ya'qub reads kubrahu. Al-Baghawi cites al-Kisa'i that these are two dialect forms. At-Tabari prefers the first, the reading of the great body of reciters.",
+            "bn": "ওয়াল্লাযী তাওয়াল্লা কিবরাহূ মিনহুম: আর তাদের মধ্যে যে এর বড় অংশটা তুলে নিয়েছে। তাবারী এখানে কিবর শব্দের অর্থ করেন গুনাহ আর মিথ্যার সিংহভাগ। বাগাভী ও সা'দীও একই অর্থ দেন। বেশির ভাগ কারী পড়েন কিবরাহূ, ইয়াকুব পড়েন কুবরাহূ। বাগাভী কিসাঈর কথা আনেন, এ দুটি আরবদের দুই উপভাষার রূপ। তাবারী প্রথমটিকে এগিয়ে রাখেন, কারণ কারীদের বিশাল অংশ তা-ই পড়েন।"
+          },
+          {
+            "en": "What did taking it up mean? In at-Tabari, ad-Dahhak and Mujahid say it is the man who began it, while a report from 'A'isha (RA) describes a man who kept drawing the talk out and gathering it. Al-Bukhari (4749) records her naming him, in one line on this very verse: \"And as for him among them who had the greater share..' (24.11) was `Abdullah bin Ubai bin Salul.\" At-Tabari says scholars of the Prophet's ﷺ life do not dispute that he began it and gathered its people to tell them of it.",
+            "bn": "তুলে নেওয়া মানে কী? তাবারীতে দাহহাক ও মুজাহিদ বলেন, সে হলো যে কথাটা শুরু করেছিল। সেখানেই আয়েশা (রাঃ)-এর এক বর্ণনায় এমন একজনের কথা আছে, যে কথাটা খুঁচিয়ে বের করত আর জড়ো করত। সে কে, এ আয়াত প্রসঙ্গেই বুখারীর (৪৭৪৯) এক লাইনের বর্ণনায় তিনি তা বলে দেন: \"'আর যে এর বড় অংশটা তুলে নিয়েছে' (২৪.১১), তিনি বললেন, সে আবদুল্লাহ ইবন উবাই ইবন সালূল\" (আমাদের অনুবাদ)। তাবারী বলেন, নবী ﷺ-এর সীরাতের আলেমদের মধ্যে এতে কোনো মতভেদ নেই যে, কথাটা সে-ই শুরু করেছিল, আর এর লোকদের জড়ো করে সে-ই তাদের শোনাত।"
+          },
+          {
+            "en": "At-Tabari, al-Qurtubi and Ibn Kathir all take this man to be Ibn Ubayy, and Ibn Kathir adds that the hadith names him outright. Lahu 'adhabun 'azim: for him is a great punishment. At-Tabari places it on the Day of Resurrection, and al-Baghawi explains it as the Fire in the Hereafter. The verse says this of one man, whose own share was the largest, and says no more than that. It leaves the matter there, with Allah, and so does this page.",
+            "bn": "তাবারী, কুরতুবী আর ইবন কাসীর, তিনজনের মতেই এই লোক ইবন উবাই। ইবন কাসীর আরও বলেন, হাদীসেই তার নাম স্পষ্ট করে বলা আছে। লাহূ আযাবুন আযীম: তার জন্য আছে মহা শাস্তি। তাবারী এ শাস্তিকে রাখেন কিয়ামতের দিনে, বাগাভী বলেন এটা আখিরাতের আগুন। আয়াত কথাটা বলে একজন মানুষের সম্পর্কে, যার নিজের ভাগটাই ছিল সবচেয়ে বড়। এর বেশি কিছু বলে না। ব্যাপারটা এখানেই আল্লাহর হাতে ছেড়ে দেয়, এ লেখাও তা-ই করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What This Comfort Never Excuses",
+          "bn": "এ সান্ত্বনা যার অজুহাত নয়"
+        },
+        "p": [
+          {
+            "en": "A caution follows from the verse's own order. It is good for you was said to the people who were wronged. It was not said to those who spoke; their share of the sin comes in the very next clause. So it gives nobody leave to tell a slandered person that the lie did them good, or to shrug at a rumour because something better may follow. It gives the hurt a reason to hope and the talkers no excuse.",
+            "bn": "আয়াতের কথার ক্রম থেকেই একটা সতর্কতা বেরিয়ে আসে। 'এটা তোমাদের জন্য ভালো', কথাটা বলা হয়েছিল যাদের উপর অন্যায় হয়েছে তাদের। যারা কথা রটিয়েছিল, তাদের এ কথা বলা হয়নি। তাদের গুনাহের ভাগ আসে ঠিক পরের বাক্যে। তাই অপবাদের শিকার কাউকে 'এতে তো আপনার ভালোই হলো' বলার অনুমতি এ আয়াত দেয় না। পরে ভালো কিছু হতে পারে ভেবে গুজবকে হালকা করে দেখার অনুমতিও দেয় না। আহত মানুষকে এটা আশা দেয়, রটনাকারীকে কোনো অজুহাত দেয় না।"
+          },
+          {
+            "en": "The verse describes one lie and the people who brought it. It licenses nothing against any living person or community, nothing against women, and no suspicion of anyone who says they were wronged. The believers who were deceived repented. And 'A'isha (RA) stands where the Qur'an placed her, cleared. What remains for the reader is small and daily: when a story about someone arrives, to remember that a share comes attached to it, and that its size is still mine to decide.",
+            "bn": "আয়াতটি বলে একটি মিথ্যার কথা আর যারা তা এনেছিল তাদের কথা। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটা কিছুরই অনুমতি দেয় না। নারীদের বিরুদ্ধেও নয়। কেউ যদি বলে তার উপর অন্যায় হয়েছে, তাকে সন্দেহ করারও নয়। যে মুমিনরা ধোঁকায় পড়েছিল, তারা তওবা করেছিল। আর আয়েশা (রাঃ) আছেন কুরআন তাঁকে যেখানে রেখেছে সেখানেই, সম্পূর্ণ নির্দোষ। পাঠকের জন্য যা থাকে তা ছোট, প্রতিদিনের কাজ: কারও সম্পর্কে কোনো কথা কানে এলে মনে রাখা, এর সঙ্গে একটা ভাগ জুড়ে আছে, আর সেই ভাগ কতটুকু হবে তা এখনো আমার হাতে।"
+          }
+        ]
+      }
+    ]
+  },
   "24:12": {
     "sections": [
       {
