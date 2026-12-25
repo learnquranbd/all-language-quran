@@ -5399,6 +5399,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:75": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Trustworthy Man Comes First",
+          "bn": "আমানতদারের কথাই আগে"
+        },
+        "p": [
+          {
+            "en": "Until now this passage has dealt with betrayal in matters of faith. In 3:70 to 3:72 people of the Book are asked why they deny Allah's verses and mix truth with falsehood, and a group of them plans to believe in the morning and deny by evening. In 3:73 and 3:74 the reply is that bounty and mercy are Allah's to give. With 3:75 the subject becomes money. Ma'arif al-Qur'an marks the step: after breach of faith comes breach of trust in matters of property.",
+            "bn": "এ পর্যন্ত কথা চলছিল দ্বীনের ব্যাপারে বিশ্বাসভঙ্গ নিয়ে। ৩:৭০ থেকে ৩:৭২ আয়াতে আহলে কিতাবকে প্রশ্ন করা হয়, কেন তারা আল্লাহর আয়াত অস্বীকার করে, কেন সত্যের সঙ্গে মিথ্যা মেশায়। তাদের একদল ফন্দি আঁটে, সকালে ঈমান আনবে আর সন্ধ্যায় অস্বীকার করবে। ৩:৭৩ ও ৩:৭৪ আয়াতে জবাব আসে: অনুগ্রহ আর রহমত আল্লাহরই দেওয়ার জিনিস। ৩:৭৫ আয়াতে এসে প্রসঙ্গ দাঁড়ায় টাকাপয়সা। মাআরিফুল কুরআন এই ধাপটা ধরিয়ে দেয়: দ্বীনের ব্যাপারে বিশ্বাসভঙ্গের পর এবার সম্পদের আমানতে বিশ্বাসভঙ্গ।"
+          },
+          {
+            "en": "Yet the verse does not open with the breach. Wa-min ahli l-kitabi man in ta'manhu bi-qintarin yu'addihi ilayk: among the People of the Book is one who, if you trust him with a heap of wealth, returns it to you. Only then, with wa-minhum, and among them, does the other man appear. At-Tabari reads it as Allah's report that there are people of trust among them, who hand it back and do not betray it, and that among them too is the betrayer. As-Sa'di needs only a pair of words: al-kha'in and al-amin, the treacherous and the trustworthy.",
+            "bn": "অথচ আয়াতের শুরু বিশ্বাসভঙ্গ দিয়ে নয়। ওয়া মিন আহলিল কিতাবি মান ইন তা'মানহু বিকিনতারিন ইউআদ্দিহী ইলাইক: আহলে কিতাবের মধ্যে একজন এমন, যার কাছে সম্পদের স্তূপ আমানত রাখলেও সে তা আপনাকে ফিরিয়ে দেবে। এরপর ওয়া মিনহুম, 'আর তাদের মধ্যে', বলে অন্যজনের কথা আসে। তাবারীর ভাষায় এ হলো আল্লাহর দেওয়া খবর: তাদের মধ্যে আমানতদার মানুষ আছে, যারা আমানত ফিরিয়ে দেয়, খিয়ানত করে না। আবার খিয়ানতকারীও আছে। সা'দী দুটি শব্দেই কথা সারেন: আল-খাইন ও আল-আমীন, খিয়ানতকারী আর আমানতদার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Heap and a Single Coin",
+          "bn": "স্বর্ণের স্তূপ আর এক দিনার"
+        },
+        "p": [
+          {
+            "en": "Two measures carry the contrast. Al-Baghawi explains qintar as standing for much wealth and dinar for little, so the sense is: one of them returns a trust however great it is, and another does not return it however small. Qintar appears again in 4:20, for a wife's dowry that may not be taken back, and its plural in 3:14, among the things people love. The dinar is named in this verse and nowhere else in the Qur'an. Al-Qurtubi gives its weight: 24 qirats of 3 medium grains of barley each, 72 grains in all.",
+            "bn": "দুটি মাপ দিয়ে তুলনাটা টানা। বাগাভী বলেন, কিনতার মানে এখানে অনেক সম্পদ, আর দিনার মানে সামান্য সম্পদ। তাহলে অর্থ দাঁড়ায়: তাদের একজন আমানত যত বড়ই হোক ফিরিয়ে দেয়, আরেকজন যত ছোটই হোক ফেরায় না। কিনতার শব্দটি আবার আসে ৪:২০ আয়াতে, স্ত্রীর সেই মোহর প্রসঙ্গে যা ফেরত নেওয়া যায় না। এর বহুবচন আছে ৩:১৪ আয়াতে, মানুষের প্রিয় জিনিসের তালিকায়। আর দিনারের নাম গোটা কুরআনে শুধু এই আয়াতেই এসেছে। কুরতুবী এর ওজনও জানান: ২৪ কীরাত, প্রতি কীরাত মাঝারি আকারের ৩টি যবের দানা, সব মিলিয়ে ৭২টি দানা।"
+          },
+          {
+            "en": "The gap between the two amounts teaches by itself. Whoever gives back a heap, say Ibn Kathir and as-Sa'di, will all the more give back what is less; and whoever withholds a dinar will all the more withhold what is above it. Al-Qurtubi calls the verse the clearest proof for reasoning from what is said to what is left unsaid, though he adds that scholars differ a good deal over that principle.",
+            "bn": "দুই অঙ্কের মাঝের ফারাকটাই একটা শিক্ষা। ইবন কাসীর ও সা'দী বলেন, যে স্তূপ ফিরিয়ে দেয়, তার চেয়ে কম কিছু সে আরও সহজেই ফেরাবে। আর যে এক দিনার আটকে রাখে, তার চেয়ে বেশি কিছু সে আরও শক্ত করে আটকাবে। মুখে বলা কথা থেকে না-বলা কথা বুঝে নেওয়ার পক্ষে কুরতুবী এই আয়াতকে সবচেয়ে স্পষ্ট দলিল বলেন, তবে এ-ও জানান যে নীতিটি নিয়ে আলেমদের মধ্যে যথেষ্ট মতভেদ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Were Particular Men Meant?",
+          "bn": "নির্দিষ্ট কেউ কি উদ্দেশ্য?"
+        },
+        "p": [
+          {
+            "en": "The commentators differ over who stands behind the two descriptions. At-Tabari, al-Baghawi and al-Muyassar take the People of the Book here to be the Jews, and speak of the two kinds in general, without a name: some of them return a trust and some do not. Al-Baghawi then passes on a narrower reading from Muqatil. Those who return the heap are the believers among the People of the Book, such as 'Abdullah ibn Salam (RA) and his companions; those who withhold the dinar are the ones who disbelieved, such as Ka'b ibn al-Ashraf and his companions.",
+            "bn": "এই দুই বর্ণনার পেছনে কারা, তা নিয়ে তাফসীরকারদের মত এক নয়। তাবারী, বাগাভী ও মুয়াসসারের মতে এখানে আহলে কিতাব মানে ইহুদিরা। দুই ধরনের মানুষের কথা তাঁরা বলেন সাধারণভাবে, কারও নাম না নিয়ে: তাদের কেউ আমানত ফেরায়, কেউ ফেরায় না। এরপর বাগাভী মুকাতিলের একটি সংকীর্ণ ব্যাখ্যা আনেন। যারা স্তূপ ফেরায় তারা আহলে কিতাবের মুমিনরা, যেমন আবদুল্লাহ ইবন সালাম (রাঃ) ও তাঁর সঙ্গীরা। আর যারা দিনার আটকায় তারা অবিশ্বাসীরা, যেমন কা'ব ইবন আশরাফ ও তার সঙ্গীরা।"
+          },
+          {
+            "en": "Another report in al-Baghawi, through Juwaybir and ad-Dahhak from Ibn 'Abbas (RA), makes each side a single man: someone left 1,200 uqiyyas of gold with 'Abdullah ibn Salam (RA), who gave it back, and a man of Quraysh left one dinar with Finhas ibn 'Azura, who betrayed him. Al-Baghawi gives it no grading, so nothing is built on it here. Al-Qurtubi names the same two, the first with the word mithl, such as, and records Ka'b and his companions under 'it is said'. The verse itself names no one; it describes a conduct.",
+            "bn": "বাগাভীর আরেকটি বর্ণনা এসেছে জুওয়াইবির ও দাহহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকে। তাতে দুই পাশে দুজন নির্দিষ্ট মানুষ। একজন আবদুল্লাহ ইবন সালাম (রাঃ)-এর কাছে ১,২০০ উকিয়া সোনা রেখেছিলেন, তিনি তা ফিরিয়ে দেন। আর কুরাইশের একজন ফিনহাস ইবন আযূরার কাছে এক দিনার রেখেছিলেন, সে খিয়ানত করে। বাগাভী এর মান জানাননি, তাই এর উপর এখানে কোনো কথা দাঁড় করানো হলো না। কুরতুবীও এই দুজনের নাম নেন, প্রথমজনের বেলায় 'মিসল' অর্থাৎ 'যেমন' শব্দ দিয়ে, আর কা'ব ও তার সঙ্গীদের কথা আনেন 'বলা হয়' বলে। আয়াত নিজে কারও নাম নেয়নি, একটা আচরণের কথা বলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Standing Over Him Means",
+          "bn": "মাথার উপর দাঁড়ানো মানে কী"
+        },
+        "p": [
+          {
+            "en": "Illa ma dumta 'alayhi qa'iman: unless you keep standing over him. Some took the standing as pursuit of the claim. Qatada says: unless you demand it and follow it up. Mujahid says: persistently. Al-Baghawi has Ibn 'Abbas (RA) saying: insisting. As-Suddi stayed closer to the letter: the man admits the trust as long as you stand at his head, and if you get up and come back later to ask for it, he denies you.",
+            "bn": "ইল্লা মা দুমতা আলাইহি কাইমা: যদি না আপনি তার উপর দাঁড়িয়ে থাকেন। কেউ কেউ এই দাঁড়ানোর অর্থ করেছেন পাওনা আদায়ে লেগে থাকা। কাতাদা বলেন: যদি না আপনি তা চান আর পিছু লেগে থাকেন। মুজাহিদ বলেন: নাছোড় হয়ে। বাগাভীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন: পীড়াপীড়ি করে। সুদ্দী থাকেন শব্দের আরও কাছে: যতক্ষণ আপনি তার মাথার কাছে দাঁড়িয়ে, ততক্ষণ সে আমানতের কথা মানে। উঠে গিয়ে পরে আবার চাইতে এলে সে অস্বীকার করে বসে।"
+          },
+          {
+            "en": "At-Tabari prefers the first. The Arabs, he notes, say that so-and-so stood for my right against someone until he got it out of him, meaning that he worked and strove for it. The passage gives him a reason too. These men held the wealth of the ummiyyin lawful, and standing at a man's head does not change what he holds lawful, while pressing him and taking him to judgment may still recover the right.",
+            "bn": "তাবারী প্রথম মতটিকেই এগিয়ে রাখেন। তিনি দেখান, আরবরা বলে: অমুক আমার হকের জন্য অমুকের বিরুদ্ধে দাঁড়াল, শেষে তা বের করে আনল। মানে সে এর জন্য খেটেছে, চেষ্টা চালিয়েছে। আয়াতের প্রসঙ্গ থেকেও তিনি যুক্তি পান। এই মানুষগুলোর পরিচয় দেওয়া হয়েছে এভাবে যে তারা উম্মীদের সম্পদ হালাল মনে করে। কারও মাথার কাছে দাঁড়িয়ে থাকলেই সে যা হালাল ভাবে তা থেকে সরে আসে না। কিন্তু তাগাদা দিলে আর বিচারে নিলে হক আদায় হতেও পারে।"
+          },
+          {
+            "en": "Al-Qurtubi adds another picture under 'it is said': standing with your face to him, so that he is in awe of you and ashamed before you, for shame is in the eyes, a saying he cites from Ibn 'Abbas (RA). He also records that Abu Hanifa drew from the clause a creditor's right to keep close to his debtor, while other scholars refused the inference; that belongs to the jurists. What any reader can see is plainer. The coin comes back because of whoever asks for it, not because of whoever holds it.",
+            "bn": "কুরতুবী 'বলা হয়' বলে আরেকটি ছবি আনেন: আপনি তার মুখোমুখি দাঁড়ান, যাতে সে আপনাকে সমীহ করে, আপনার সামনে লজ্জা পায়। কারণ লজ্জা থাকে চোখে, কথাটি তিনি ইবন আব্বাস (রাঃ) থেকে আনেন। তিনি এ-ও জানান, আবূ হানীফা এই অংশ থেকে ঋণদাতার জন্য দেনাদারের সঙ্গে লেগে থাকার অধিকার বের করেছেন, আর অন্য আলেমরা তা মানেননি। সে আলোচনা ফকীহদের। সাধারণ পাঠকের চোখে যা ধরা পড়ে তা আরও সোজা। মুদ্রাটা ফেরত আসে যে চাইছে তার কারণে, যার হাতে আছে তার কারণে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Excuse and Its Versions",
+          "bn": "অজুহাত, আর তার নানা রূপ"
+        },
+        "p": [
+          {
+            "en": "Then comes the second man's reason: dhalika bi-annahum qalu laysa 'alayna fi l-ummiyyina sabil, that is because they say there is no way against us over the ummiyyin. Sabil is literally a way; at-Tabari explains it as no blame and no sin, and al-Baghawi compares 9:91, where there is no way against those who do good. At-Tabari, al-Baghawi, Ibn Kathir and al-Muyassar take the ummiyyun as the Arabs; the article on 62:2 goes further into the word.",
+            "bn": "এরপর আসে দ্বিতীয় লোকটির যুক্তি: যালিকা বিআন্নাহুম কালূ লাইসা আলাইনা ফিল উম্মিয়্যীনা সাবীল, এটা এ কারণে যে তারা বলে, উম্মীদের ব্যাপারে আমাদের বিরুদ্ধে কোনো পথ নেই। সাবীল মানে পথ। তাবারীর ব্যাখ্যায় কথাটার অর্থ: আমাদের কোনো দোষ নেই, গুনাহ নেই। বাগাভী মিলিয়ে দেখান ৯:৯১ আয়াতের সঙ্গে, যেখানে সৎকর্মশীলদের বিরুদ্ধে কোনো পথ নেই। তাবারী, বাগাভী, ইবন কাসীর ও মুয়াসসারের মতে উম্মী মানে আরবরা। শব্দটির আরও আলোচনা আছে ৬২:২ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Their grounds are reported variously. Qatada: this is the wealth of the Arabs, or, in another chain, of idolaters who are not People of the Book. As-Suddi: Allah has made it lawful for us. Al-Kalbi, in al-Baghawi: all wealth was ours, and they seized it from us. Ibn Jurayj, in at-Tabari, tells of sales made before Islam: when the sellers became Muslims and asked for the price, they were told nothing was owed, since they had left their religion. Al-Baghawi has the same from al-Hasan and Muqatil. The versions differ, but the move is the same: the debt is real, and the person owed does not count.",
+            "bn": "তাদের যুক্তি কী ছিল, তা নিয়ে বর্ণনা নানা রকম। কাতাদা বলেন: এ তো আরবদের সম্পদ। আরেক সূত্রে তাঁর কথা: মুশরিকদের সম্পদ, যারা আহলে কিতাব নয়। সুদ্দী: আল্লাহ এটা আমাদের জন্য হালাল করেছেন। বাগাভীর কিতাবে কালবী: সব সম্পদ আমাদেরই ছিল, ওরা কেড়ে নিয়েছে। তাবারীর কিতাবে ইবন জুরাইজ ইসলামের আগের কেনাবেচার কথা বলেন। বিক্রেতারা মুসলিম হয়ে দাম চাইলে তাদের বলা হলো, তোমাদের কিছু পাওনা নেই, তোমরা তো নিজেদের ধর্ম ছেড়ে দিয়েছ। বাগাভী হাসান ও মুকাতিল থেকেও একই কথা আনেন। বর্ণনা আলাদা, চালটা এক: দেনা সত্যি, কিন্তু পাওনাদার মানুষটা গোনায় আসে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Wrong Claims Permission",
+          "bn": "অন্যায় যখন অনুমতি দাবি করে"
+        },
+        "p": [
+          {
+            "en": "Wa-yaquluna 'ala Allahi l-kadhiba wa-hum ya'lamun: they speak a lie about Allah while they know. Withholding the coin was already a wrong done to a person. Saying that Allah allowed it made it a lie about Him as well, and at-Tabari stresses that it was told deliberately. Ibn Jurayj says the lie was their claim to have found the saying in their Book. Ibn Kathir answers it directly: they made it up, for Allah had forbidden them to consume wealth except by right.",
+            "bn": "ওয়া ইয়াকূলূনা আলাল্লাহিল কাযিবা ওয়া হুম ইয়া'লামূন: তারা জেনেশুনে আল্লাহর নামে মিথ্যা বলে। মুদ্রাটা আটকে রাখা এমনিতেই ছিল মানুষের উপর জুলুম। তার উপর যখন বলা হলো আল্লাহ এর অনুমতি দিয়েছেন, তখন তা আল্লাহর নামেও মিথ্যা হয়ে গেল। তাবারী জোর দিয়ে বলেন, এ মিথ্যা বলা হয়েছে ইচ্ছা করেই। ইবন জুরাইজের মতে মিথ্যাটা ছিল এই দাবি যে কথাটা তারা নিজেদের কিতাবে পেয়েছে। ইবন কাসীর সোজা জবাব দেন: এ তাদের বানানো কথা, কারণ হক ছাড়া কারও সম্পদ খাওয়া আল্লাহ তাদের জন্য হারাম করেছিলেন।"
+          },
+          {
+            "en": "As-Sa'di finds two things joined in the excuse: consuming what is forbidden, and believing it lawful. Behind both he sees contempt, for they looked down on the ummiyyin and allowed them no inviolability. It is a lie about Allah, he explains, because when a learned man declares a forbidden thing lawful, people know him to be reporting Allah's ruling, not his own. The same clause closes 3:78, where the words of the Book itself are twisted.",
+            "bn": "সা'দী এই অজুহাতে দুটি জিনিস একসঙ্গে দেখেন: হারাম খাওয়া, আর তাকে হালাল বলে বিশ্বাস করা। দুটোর পেছনে তিনি দেখেন তাচ্ছিল্য। তারা উম্মীদের ছোট চোখে দেখত, তাদের হক বা মর্যাদার কোনো পরোয়া করত না। কথাটা কেন আল্লাহর নামে মিথ্যা, তা-ও তিনি বুঝিয়ে দেন। কোনো আলেম যখন হারাম জিনিসকে হালাল বলেন, মানুষ ধরে নেয় তিনি নিজের কথা নয়, আল্লাহর হুকুম জানাচ্ছেন। একই বাক্য দিয়ে শেষ হয় ৩:৭৮ আয়াত, যেখানে কিতাবের কথাই ঘুরিয়ে দেওয়া হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good Is Called Good",
+          "bn": "ভালোকে ভালো বলা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an stops on the praise and asks whom it covers. If it means those of the People of the Book who had embraced Islam, there is no difficulty. If it means them in general, someone may ask how a person who does not believe can be praised. The answer separates two matters: whether a deed is accepted with Allah is a separate question from having a good word for it. Islam, it concludes, does not resort to prejudice, and appreciates excellence even in an adversary.",
+            "bn": "মাআরিফুল কুরআন থামে প্রশংসাটার উপরেই, আর জানতে চায় এ প্রশংসা কাদের। যদি আহলে কিতাবের সেই মানুষদের হয় যাঁরা ইসলাম গ্রহণ করেছিলেন, তাহলে কোনো প্রশ্ন ওঠে না। আর যদি সাধারণভাবে আহলে কিতাবের হয়, তবে কেউ বলতে পারে, যে ঈমান আনেনি তার প্রশংসা হয় কী করে? জবাবে দুটি বিষয় আলাদা করা হয়: আমল আল্লাহর কাছে কবুল হয় কি না সেটা আলাদা প্রশ্ন, তাকে ভালো বলা যায় কি না সেটা আলাদা। তার শেষ কথা, ইসলাম সংকীর্ণতা বা পক্ষপাতের পথে চলে না, প্রতিপক্ষের গুণেরও কদর করে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what some people did and said then, and it licenses nothing against any Jew or Christian, or any other person or community, living today: no suspicion, no insult, no taking of anyone's property. Its own first sentence praises people among them. At-Tabari himself raises the thought that human beings have always been like this, some returning a trust and some betraying it. He answers that the report cautioned the believers about entrusting their wealth, because many of those people held it lawful to take.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। সে সময়ের কিছু মানুষ কী করেছিল আর কী বলেছিল, আয়াতটি তারই বর্ণনা। আজকের কোনো ইহুদি বা খ্রিস্টান, কিংবা অন্য কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না: সন্দেহ নয়, অপমান নয়, কারও সম্পদ নেওয়াও নয়। এর প্রথম বাক্যই তো তাদের একদল মানুষের প্রশংসা। তাবারী নিজেই প্রশ্ন তোলেন, মানুষ তো বরাবরই এমন, কেউ আমানত ফেরায়, কেউ খিয়ানত করে। তাঁর জবাব: এ খবর মুমিনদের নিজেদের সম্পদ আমানত রাখার ব্যাপারে সাবধান করেছিল, কারণ ওই লোকদের অনেকে তা নেওয়া হালাল মনে করত।"
+          },
+          {
+            "en": "Nor does the excuse belong to them alone. When a man told Ibn 'Abbas (RA) of Muslims saying something very like it, he answered with this very sentence; the exchange is told at 3:76 and 3:77. Believers are commanded in 5:8 not to let hatred of a people keep them from justice. And the Prophet ﷺ himself dealt with a Jew over food for his family and left his armour in pledge, as the article on 4:161 recounts.",
+            "bn": "এই অজুহাত শুধু তাদেরও নয়। মুসলিমদের মুখে প্রায় একই রকম কথার খবর শুনে ইবন আব্বাস (রাঃ) ঠিক এই বাক্য দিয়েই জবাব দিয়েছিলেন। সে ঘটনা আছে ৩:৭৬ ও ৩:৭৭ আয়াতের লেখায়। ৫:৮ আয়াতে মুমিনদের হুকুম দেওয়া হয়েছে, কোনো জাতির প্রতি বিদ্বেষ যেন তাদের ইনসাফ থেকে সরিয়ে না দেয়। আর নবীজি ﷺ নিজে পরিবারের খাবারের জন্য এক ইহুদির সঙ্গে লেনদেন করেছেন, নিজের বর্ম বন্ধক রেখেছেন। ৪:১৬১ আয়াতের লেখায় তার বর্ণনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Owner May Speak",
+          "bn": "পাওনাদারের কথা বলার হক"
+        },
+        "p": [
+          {
+            "en": "The commentaries read here attach no sound hadith to this verse as its occasion. At-Tabari and Ibn Kathir relay through Sa'id ibn Jubayr a saying of the Prophet ﷺ about trusts, from when it came down, without a grading; al-Qurtubi recalls another, on returning trusts, which at-Tirmidhi (1264) grades hasan gharib. Both are only mentioned here. The hadith of trust being lifted from the heart, which al-Qurtubi also cites, is at 33:73.",
+            "bn": "এখানে পড়া তাফসীরগুলো আয়াতটির নাযিলের উপলক্ষ হিসেবে কোনো সহীহ হাদীস আনেনি। তাবারী ও ইবন কাসীর সাঈদ ইবন জুবাইরের সূত্রে আমানত নিয়ে নবীজি ﷺ-এর একটি কথা আনেন, আয়াত নাযিলের সময়কার, কিন্তু মান জানান না। কুরতুবী আমানত ফেরত দেওয়া নিয়ে আরেকটি হাদীস মনে করিয়ে দেন, তিরমিযী (১২৬৪) যাকে হাসান গরীব বলেছেন। দুটিই এখানে শুধু উল্লেখ করা হলো। অন্তর থেকে আমানত উঠে যাওয়ার হাদীসটিও কুরতুবী আনেন, সেটি আছে ৩৩:৭৩ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Ibn Kathir finds another narration fitting here (Bukhari 2291): a man of the Children of Israel borrowed a thousand dinars with Allah as his witness and surety, and, finding no ship when the term came, sent the money across the sea inside a piece of wood. The article on 2:282 tells the story. Here it is enough to see a fortune returned with nobody standing over the man who owed it.",
+            "bn": "ইবন কাসীরের মতে আরেকটি বর্ণনা এখানে মানানসই (বুখারী ২২৯১)। বনী ইসরাঈলের একজন মানুষ আল্লাহকে সাক্ষী ও জামিন রেখে এক হাজার দিনার ধার নেন। মেয়াদ এলে জাহাজ না পেয়ে টাকাটা কাঠের টুকরোর ভেতরে ভরে সাগরে ভাসিয়ে দেন। ঘটনাটি আছে ২:২৮২ আয়াতের লেখায়। এখানে এটুকু দেখাই যথেষ্ট: বিপুল টাকা ফেরত এল, অথচ দেনাদারের মাথার উপর কেউ দাঁড়িয়ে ছিল না।"
+          },
+          {
+            "en": "As for standing over someone, the owner of a right may press for it. Al-Bukhari (2401) records from Abu Hurayrah (RA): \"A man came to the Prophet (ﷺ) and demanded his debts and used harsh words. The companions of the Prophet wanted to harm him, but the Prophet (ﷺ) said, \"Leave him, as the creditor (owner of the right) has the right to speak.\"\" It is a general narration, and no commentary read here attaches it to 3:75. Asking belongs to the owner; making him ask again and again is the holder's fault.",
+            "bn": "আর মাথার উপর দাঁড়ানোর কথা যদি বলেন, হক যার, তাগাদা দেওয়ার অধিকারও তার। বুখারী (২৪০১) আবূ হুরাইরা (রাঃ) থেকে বর্ণনা করেন: \"এক লোক নবীজি ﷺ-এর কাছে এসে পাওনা চাইল আর কড়া কথা বলল। সাহাবীরা তাকে শায়েস্তা করতে চাইলেন। তিনি বললেন, 'তাকে ছেড়ে দাও, কারণ হক যার, তার কথা বলার অধিকার আছে।'\" বর্ণনাটি সাধারণ, এখানে পড়া কোনো তাফসীর একে ৩:৭৫ আয়াতের সঙ্গে জোড়েনি। চাওয়াটা মালিকের অধিকার। তাকে বারবার চাইতে বাধ্য করাটা যার কাছে জিনিসটা আছে, তার দোষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "With Nobody Asking",
+          "bn": "কেউ না চাইলেও"
+        },
+        "p": [
+          {
+            "en": "Most of us will never be left a heap of gold. We hold smaller things: a borrowed book, a deposit, a colleague's idea, too much change from a shopkeeper. The dinar of this verse is about that size. Do such things go back on their own, or only after the second reminder? A short list can settle it today: what do I have that is not mine, whose is it, and when does it return?",
+            "bn": "আমাদের বেশির ভাগের কাছে কেউ কোনোদিন স্বর্ণের স্তূপ রেখে যাবে না। আমাদের হাতে থাকে ছোট ছোট জিনিস: ধার নেওয়া বই, জামানতের টাকা, সহকর্মীর একটা ভাবনা, দোকানির ভুলে বেশি দেওয়া খুচরো। এ আয়াতের দিনারটাও প্রায় সেই মাপের। এসব কি নিজে থেকেই ফেরত যায়, নাকি দ্বিতীয়বার মনে করিয়ে দেওয়ার পর? ছোট একটা তালিকা আজই ব্যাপারটা মিটিয়ে দিতে পারে: আমার কাছে কী আছে যা আমার নয়, সেটা কার, আর কবে ফেরত যাবে?"
+          },
+          {
+            "en": "The harder work is with the excuse. It rarely arrives as greed. It says they can afford it, they will not notice, they are not our kind, they would do the same to us. Each is a small laysa 'alayna, and now and then religion is brought in to sign it. The verse asks for another habit: to owe everyone in full, to give an honest person due praise whatever he believes, and to keep Allah's name off what we merely wanted.",
+            "bn": "কঠিন কাজটা অজুহাত নিয়ে। সে লোভের চেহারায় আসে না বললেই চলে। সে বলে, ওদের তো অনেক আছে, ওরা টেরও পাবে না, ওরা আমাদের কেউ নয়, সুযোগ পেলে ওরাও তাই করত। প্রতিটাই ছোট আকারের একেকটা 'লাইসা আলাইনা', আমাদের দোষ নেই। মাঝে মাঝে তার নিচে সই করাতে দ্বীনকেও টেনে আনা হয়। আয়াত চায় অন্য অভ্যাস: সবার পাওনা পুরো মেটানো, সৎ মানুষের বিশ্বাস যা-ই হোক তার প্রাপ্য প্রশংসা করা, আর যা নিছক আমাদের চাওয়া, তা থেকে আল্লাহর নাম দূরে রাখা।"
+          }
+        ]
+      }
+    ]
+  },
   "3:76-77": {
     "sections": [
       {

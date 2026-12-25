@@ -59773,6 +59773,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not read Allah's love off the day you are having: hold on to your faith when the day turns against you, and stay humble and just when it turns your way.",
     "lessonBn": "আজকের দিনটা দেখে আল্লাহর ভালোবাসা মাপবেন না। দিন বিপক্ষে গেলে ঈমান আঁকড়ে থাকুন, আর পক্ষে এলে বিনয়ী ও ন্যায়পরায়ণ থাকুন।"
+  },
+  "3:75": {
+    "reflectionEn": "Two people are holding something that is not theirs. One has a heap of gold, and it comes back whole. The other has a single coin, and it comes back only while the owner stands there asking. The verse names the honest one first, and finds him among the People of the Book. Then it lets us hear the other one's excuse: those people are not like us, so nothing we take from them counts. He even says Allah allows it, and he knows that is not true. The excuse does not belong to one people; it can live in me. Whose money, time or trust do I treat as lighter because they are not one of mine? And with nobody standing over me, what would I give back?",
+    "reflectionBn": "দুজন মানুষের হাতে অন্যের জিনিস। একজনের কাছে স্বর্ণের স্তূপ, সে পুরোটাই ফিরিয়ে দেয়। আরেকজনের কাছে মোটে একটা মুদ্রা, আর তা ফেরত আসে শুধু ততক্ষণ, যতক্ষণ মালিক সামনে দাঁড়িয়ে চাইতে থাকে। আয়াত আগে বলে সৎ মানুষটির কথা, আর তাকে খুঁজে পায় আহলে কিতাবের মধ্যেই। তারপর শোনায় অন্যজনের অজুহাত: ওরা আমাদের মতো নয়, ওদেরটা নিলে দোষ হয় না। সে এমনও বলে যে আল্লাহই এর অনুমতি দিয়েছেন, অথচ জানে কথাটা মিথ্যা। এ অজুহাত কোনো এক জাতির সম্পত্তি নয়, আমার ভেতরেও তা বাসা বাঁধতে পারে। আপন নয় বলে কার টাকা, কার সময়, কার বিশ্বাস আমার কাছে হালকা হয়ে যায়? আর মাথার উপর কেউ দাঁড়িয়ে না থাকলে আমি কতটুকু ফিরিয়ে দিতাম?",
+    "pointsEn": [
+      "What am I holding right now that belongs to someone else, and am I waiting for them to ask twice?",
+      "Is there a group of people whose loss weighs less with me because of their faith, their country or their class?",
+      "When did I last excuse a wrong because of who was on the other side of it?",
+      "Can I praise the honesty of someone I disagree with, aloud and without adding a \"but\"?",
+      "Have I ever put Allah's name on something I simply wanted, without checking that He said it?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে আমার কাছে অন্যের কী আছে? ফেরত দিতে কি তার দ্বিতীয়বার চাওয়ার অপেক্ষায় আছি?",
+      "ধর্ম, দেশ বা শ্রেণি আলাদা বলে কোন মানুষদের ক্ষতি আমার কাছে কম ভারী লাগে?",
+      "ওপাশের মানুষটা কে, তা দেখে শেষ কবে আমি কোনো অন্যায়কে মাফ করে দিয়েছি?",
+      "যার সঙ্গে আমার মতের মিল নেই, তার সততার কথা কি আমি মুখ ফুটে বলতে পারি, পেছনে একটা \"কিন্তু\" না জুড়ে?",
+      "নিজের কোনো চাওয়ার গায়ে কি কখনো আল্লাহর নাম বসিয়েছি, তিনি তা বলেছেন কি না যাচাই না করেই?"
+    ],
+    "lessonEn": "Give back what was trusted to you, large or small, whoever owns it and whether or not anyone is watching; and never call your own greed Allah's permission.",
+    "lessonBn": "আমানত ছোট হোক বা বড়, মালিক যে-ই হোক, কেউ দেখুক বা না দেখুক, ফিরিয়ে দিন। আর নিজের লোভকে কখনো আল্লাহর অনুমতি বলে চালাবেন না।"
   }
 };
 
