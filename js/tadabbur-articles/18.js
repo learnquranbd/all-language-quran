@@ -1787,6 +1787,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:25": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Stay, Put Into Years",
+          "bn": "অবস্থানের হিসাব এলো বছরে"
+        },
+        "p": [
+          {
+            "en": "Wa-labithu fi kahfihim thalatha mi'atin sinina wa-zdadu tis'a: and they stayed in their cave 300 years, and added nine. The Arabic has eight words, and most of them measure something. 18:11 had said only that the sleep lasted for years that were counted, and in 18:19 the youths guessed at a day, or part of a day. Now a length is given outright. Ibn Kathir marks its two ends: it runs from when Allah put them to sleep until He raised them and let the people of that time find them.",
+            "bn": "ওয়া লাবিসু ফী কাহফিহিম সালাসা মিআতিন সিনীনা ওয়াযদাদূ তিস'আ: তারা তাদের গুহায় ছিল ৩০০ বছর, আর তার উপর আরও ৯। আরবিতে শব্দ আটটি, তার বেশির ভাগই মাপের কথা। ১৮:১১ শুধু বলেছিল, ঘুমটা ছিল গোনা কিছু বছরের। ১৮:১৯ আয়াতে যুবকেরা নিজেরা আন্দাজ করেছিল, একদিন বা দিনের কিছু অংশ। এবার মেয়াদটা সরাসরি বলা হলো। ইবন কাসীর এর দুই প্রান্ত দেখিয়ে দেন। আল্লাহ যখন তাদের ঘুম পাড়ালেন, সেখান থেকে শুরু। তিনি যখন তাদের জাগালেন আর সে যুগের মানুষকে তাদের সন্ধান দিলেন, সেখানে শেষ।"
+          },
+          {
+            "en": "As-Sa'di explains why the answer comes here. The Prophet ﷺ had just been told not to ask others about the youths, because they had no knowledge of the matter. Allah, who knows the unseen and the seen, then informed him of the length of the stay Himself, and told him that the knowledge of it rests with Him alone. The order not to ask belongs to 18:22. On the words 'in their cave', at-Tabari keeps a short gloss from Mujahid: between two mountains.",
+            "bn": "জবাবটা ঠিক এখানে কেন এলো, সা'দী তা বুঝিয়ে বলেন। একটু আগেই নবী ﷺ-কে বলা হয়েছে, এই যুবকদের ব্যাপারে অন্যদের কাছে কিছু জানতে চাইবেন না, কারণ বিষয়টা তাদের জানা নেই। আর আল্লাহ দৃশ্য ও অদৃশ্য সবই জানেন। তাই অবস্থানের মেয়াদ তিনি নিজেই নবীকে জানালেন, সাথে জানালেন যে এ জ্ঞান কেবল তাঁরই কাছে। জিজ্ঞেস না করার আদেশটি ১৮:২২ আয়াতের বিষয়। 'তাদের গুহায়' কথাটির পাশে তাবারী মুজাহিদের ছোট্ট একটা ব্যাখ্যা রাখেন: দুই পাহাড়ের মাঝখানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Sentence Is This?",
+          "bn": "সংখ্যাটা কার মুখের কথা"
+        },
+        "p": [
+          {
+            "en": "Commentators differ over whose words the figure is. Qatada called it the saying of some of the People of the Book, which Allah then answered in 18:26; Matar al-Warraq said much the same. At-Tabari sets out the reasoning behind this view. Had Allah Himself been reporting the length of the stay, the next words, 'Say, Allah knows best how long they stayed', would have no clear sense, since He would already have told His creation the amount. The reading of Ibn Mas'ud that Qatada brought as proof, and Ibn Kathir's reply to it, are in the reflection on 18:26.",
+            "bn": "সংখ্যাটা কার কথা, তা নিয়ে তাফসীরকারদের মতভেদ আছে। কাতাদা বলেন, এটা আহলে কিতাবের কিছু লোকের কথা, আর ১৮:২৬ আয়াতে আল্লাহ তার জবাব দিয়েছেন। মাতার আল-ওয়াররাকের কথাও প্রায় তা-ই। এ মতের পেছনের যুক্তি তাবারী তুলে ধরেন। আল্লাহ নিজেই যদি মেয়াদটা জানিয়ে থাকেন, তবে সৃষ্টির তো তা জানা হয়েই গেল। তাহলে পরের কথা, 'বলো, তারা কত কাল ছিল আল্লাহই ভালো জানেন', এর আর স্পষ্ট কোনো অর্থ থাকে না। কাতাদা প্রমাণ হিসেবে ইবন মাসউদ (রাঃ)-এর যে কিরাআত আনেন, আর ইবন কাসীর তার যে জবাব দেন, দুটিই আছে ১৮:২৬-এর আলোচনায়।"
+          },
+          {
+            "en": "Others hear Allah's own report. Mujahid says of the phrase: the number of what they stayed. At-Tabari chooses this side, al-Qurtubi opens his comment with it, al-Baghawi calls it the sounder view, and Ibn Kathir explains the verse by it. Ma'arif al-Qur'an says that most commentators take both this sentence and the next as the word of Allah. A count of names is not used here to close the question. Both views have come down from early commentators, and they stay side by side in what follows.",
+            "bn": "অন্যরা এখানে শোনেন আল্লাহর নিজের দেওয়া খবর। মুজাহিদ কথাটির ব্যাখ্যা করেন এভাবে: তারা যত কাল ছিল তার সংখ্যা। তাবারী এ মতই বেছে নেন। কুরতুবী তাঁর আলোচনা শুরুই করেন এ কথা দিয়ে। বাগাভীর বিচারে এটিই বেশি সঠিক, আর ইবন কাসীরও আয়াতের ব্যাখ্যা করেন এভাবেই। মাআরিফুল কুরআন জানায়, বেশির ভাগ তাফসীরকারের মতে এ বাক্য আর এর পরের বাক্য, দুটিই আল্লাহর কথা। তবে নাম গুনে এখানে প্রশ্নটা বন্ধ করা হচ্ছে না। দুটি মতই এসেছে প্রথম যুগের তাফসীরকারদের কাছ থেকে, আর এ লেখায় দুটিই পাশাপাশি থাকবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Asks for Proof",
+          "bn": "তাবারী প্রমাণ চান"
+        },
+        "p": [
+          {
+            "en": "At-Tabari argues from the way the sentence opens. Allah began the report of their stay as a fresh statement, he says, and put no sign in it that He was relating what some people had said. A report may not be taken from the one giving it and handed to somebody else without proof. If that were allowed here, it would be allowed in every report Allah gives; and then the reports of others could in turn be ascribed to Him. To at-Tabari that would be turning realities upside down.",
+            "bn": "তাবারীর যুক্তি শুরু হয় বাক্যটির সূচনা থেকে। তিনি বলেন, তাদের অবস্থানের খবরটা আল্লাহ নতুন কথা হিসেবে শুরু করেছেন। কিছু লোকের কথা উদ্ধৃত করছেন, এমন কোনো ইশারা তাতে রাখেননি। একজন যে খবর দিচ্ছেন, প্রমাণ ছাড়া তা অন্যের কথা বলে চালানো যায় না। এখানে তা চললে আল্লাহর দেওয়া প্রতিটি খবরেই চলবে। তখন উল্টো দিকে অন্যদের খবরও আল্লাহর নামে চালিয়ে দেওয়া যাবে। তাবারীর চোখে এর মানে সত্যকে উল্টে দেওয়া।"
+          },
+          {
+            "en": "He then meets the strongest objection. Someone may suppose that 18:26 is itself the sign that a quotation has gone before. That would follow, he replies, if the words 'Allah knows best how long they stayed' could carry no other meaning; but they can carry another, so the conclusion is not forced. And no report has come, he adds, nor any proof that must be accepted, to show that the figure is other people's speech. That is his case. Qatada's side takes 18:26 as the very sign he finds missing.",
+            "bn": "এরপর তিনি সবচেয়ে জোরালো আপত্তিটার জবাব দেন। কেউ ভাবতে পারে, ১৮:২৬ আয়াতটিই তো ইশারা যে আগের কথাটা উদ্ধৃতি। তাবারী বলেন, 'তারা কত কাল ছিল আল্লাহই ভালো জানেন', এ কথার যদি আর কোনো অর্থ না থাকত, তবে তা মানতে হতো। কিন্তু অন্য অর্থ সম্ভব, তাই এ সিদ্ধান্তে আসতেই হবে এমন নয়। তিনি আরও বলেন, সংখ্যাটা যে অন্য লোকের কথা, এমন কোনো বর্ণনা আসেনি, মেনে নিতেই হবে এমন কোনো দলিলও নেই। এ হলো তাঁর যুক্তি। আর কাতাদার পক্ষ ঠিক ১৮:২৬ আয়াতকেই সেই ইশারা মনে করে, যা তাবারী খুঁজে পান না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verb, Two Stretches of Time",
+          "bn": "একই শব্দ, দুই সময়"
+        },
+        "p": [
+          {
+            "en": "What is that other meaning? At-Tabari divides the time. The 309 years are the sleep, from when the youths took shelter until Allah roused them and let them be found. 'Allah knows best' is about what came later, from the taking of their souls down to the Prophet's ﷺ own day; that, he says, is known only to Allah and to those He informs. As background he supposes, adding 'if Allah wills', that some of the People of the Book in that age had stretched the same 309 years from the entry into the cave to their own time.",
+            "bn": "সেই অন্য অর্থটা কী? তাবারী সময়টাকে ভাগ করে নেন। ৩০৯ বছর হলো ঘুমের মেয়াদ, গুহায় আশ্রয় নেওয়া থেকে শুরু করে আল্লাহ তাদের জাগানো আর লোকে তাদের খুঁজে পাওয়া পর্যন্ত। 'আল্লাহই ভালো জানেন' কথাটা তার পরের সময় নিয়ে, তাদের রূহ কবজ হওয়া থেকে নবী ﷺ-এর যুগ পর্যন্ত। তাবারী বলেন, সেটুকু জানেন কেবল আল্লাহ, আর তিনি যাকে জানান সে। এর একটা পটভূমিও তিনি ধরে নেন, সাথে বলেন 'ইনশাআল্লাহ'। সে যুগের আহলে কিতাবের কিছু লোক এই ৩০৯ বছরকেই টেনে এনেছিল গুহায় ঢোকার দিন থেকে নিজেদের সময় পর্যন্ত।"
+          },
+          {
+            "en": "Al-Qurtubi relays this and adds Ibn 'Atiyya's way of putting it. The first 'they stayed' means the sleep in the cave; the second means the time after they were found, up to Muhammad ﷺ, or until decay had done away with them. Al-Baghawi has a similar account under the words 'it is said'. The further spans that early commentators proposed for the verb are listed in the reflection on 18:26.",
+            "bn": "কুরতুবী তাবারীর এ কথা তুলে ধরেন, আর তার সাথে আনেন ইবন আতিয়্যার ভাষ্য। প্রথম 'তারা ছিল' মানে গুহার ঘুমে থাকা। দ্বিতীয় 'তারা ছিল' মানে খোঁজ মেলার পরের সময়, মুহাম্মদ ﷺ পর্যন্ত, অথবা ক্ষয়ে গিয়ে তাদের বিলীন হওয়া পর্যন্ত। বাগাভীও 'বলা হয়েছে' বলে কাছাকাছি একটি বর্ণনা দেন। প্রথম যুগের তাফসীরকারেরা এ শব্দের জন্য আর যেসব সময়সীমার কথা বলেছেন, তার তালিকা আছে ১৮:২৬-এর আলোচনায়।"
+          },
+          {
+            "en": "There is also a way to join the two sentences without dividing the time. Al-Baghawi says: if they dispute with you about the length, answer them with 'Allah knows best', meaning that He knows better than you do, and He has told us how long it was. Ma'arif al-Qur'an reads them in a similar spirit. The first sentence describes the fact as it is. The second warns those who differ with it that conjecture has no standing once the statement has come from Allah.",
+            "bn": "সময় ভাগ না করেও বাক্য দুটিকে মেলানো যায়। বাগাভী বলেন, তারা মেয়াদ নিয়ে আপনার সাথে তর্ক করলে জবাব দিন, 'আল্লাহই ভালো জানেন'। অর্থাৎ তিনি তোমাদের চেয়ে বেশি জানেন, আর মেয়াদটা তিনি আমাদের জানিয়ে দিয়েছেন। মাআরিফুল কুরআনের পাঠও এর কাছাকাছি। প্রথম বাক্য ঘটনাটা যেমন, তেমনই বলে দেয়। দ্বিতীয় বাক্য সতর্ক করে তাদের, যারা এর সাথে দ্বিমত করে: আল্লাহর কাছ থেকে কথা এসে যাওয়ার পর আন্দাজের আর কোনো দাম থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Days, Months, or Years?",
+          "bn": "দিন, মাস, নাকি বছর?"
+        },
+        "p": [
+          {
+            "en": "In the Arabic the number comes first and the unit after it. An early report makes a small scene of that order. Ad-Dahhak says that the verse came down as far as '300', that people asked whether days, months or years were meant, and that 'years, and added nine' then came down. At-Tabari gives it with his chain; al-Qurtubi has a version in which weeks are asked about too; al-Baghawi tells it under 'it is said', with no name. None of them grades it, so it is mentioned here only as a report.",
+            "bn": "আরবি বাক্যে সংখ্যাটা আসে আগে, একক আসে পরে। প্রথম যুগের একটি বর্ণনায় এই ক্রম নিয়েই ছোট্ট একটা দৃশ্য আছে। দাহহাক বলেন, আয়াতটি প্রথমে '৩০০' পর্যন্ত নাযিল হয়। লোকে জিজ্ঞেস করল, দিন, মাস, নাকি বছর? তখন নাযিল হলো, 'বছর, আর তার উপর আরও ৯'। তাবারী এটি এনেছেন নিজের সনদে। কুরতুবীর বর্ণনায় প্রশ্নের মধ্যে সপ্তাহের কথাও আছে। বাগাভী কারও নাম না নিয়ে 'বলা হয়েছে' বলে আনেন। তাঁদের কেউ এর মান বলেননি, তাই এখানে শুধু একটা বর্ণনা হিসেবেই উল্লেখ থাকল।"
+          },
+          {
+            "en": "Al-Baghawi ends his comment with another report, from al-Kalbi. Some of the People of the Book, it runs, said that they knew of the 300 but had no knowledge of the nine. He gives no chain and no grading for this either, so nothing is built on it. What the two reports share is the place where a listener stops: in one at the unit, in the other at the remainder. On the first, the verse as we recite it leaves no doubt, because it says years. The second number has no unit set beside it.",
+            "bn": "বাগাভী তাঁর আলোচনা শেষ করেন কালবীর আরেকটি বর্ণনা দিয়ে। আহলে কিতাবের কিছু লোক নাকি বলেছিল, ৩০০-এর কথা তাদের জানা, কিন্তু ৯-এর কথা জানা নেই। এরও কোনো সনদ বা মান তিনি দেননি, তাই এর উপর কিছু দাঁড় করানো হচ্ছে না। দুটি বর্ণনার মিল এক জায়গায়: শ্রোতা কোথায় এসে থমকে যায়। একটিতে সে থামে এককে, অন্যটিতে বাড়তি সংখ্যায়। প্রথম প্রশ্নে আমরা যে আয়াত তিলাওয়াত করি তাতে কোনো সন্দেহ নেই, সেখানে স্পষ্ট বলা আছে বছর। দ্বিতীয় সংখ্যাটির পাশে অবশ্য কোনো একক বসানো নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nine of What, Then?",
+          "bn": "বাড়তি ৯ কিসের?"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi relays an opinion, without naming its holder, that the nine was unclear to people. When the verse said 'and added nine', they did not know whether hours were meant, or days, weeks, months or years. They differed over it, and Allah commanded that the knowledge of the nine be returned to Him. On this view the word is left mubham, undefined. Al-Qurtubi then says that the sense understood from the plain speech of the Arabs is that they are years.",
+            "bn": "কুরতুবী কারও নাম না করে একটি মত আনেন: এই ৯ লোকের কাছে অস্পষ্ট ঠেকেছিল। 'আর তার উপর আরও ৯' শুনে তারা বুঝতে পারেনি, এটা ঘণ্টা, দিন, সপ্তাহ, মাস, নাকি বছর। এ নিয়ে তারা মতভেদ করল, আর আল্লাহ আদেশ দিলেন, ৯-এর জ্ঞান তাঁর কাছেই ফিরিয়ে দিতে। এ মতে শব্দটি মুবহাম, মানে খুলে বলা হয়নি। এরপর কুরতুবী বলেন, আরবদের কথার সাধারণ ধরন থেকে যা বোঝা যায়, তাতে এগুলো বছরই।"
+          },
+          {
+            "en": "The reason is given by al-Qushayri, whom he quotes. Years have already been mentioned, so nobody hears nine nights or nine hours in it. A person who says 'I have a hundred dirhams and five' is understood to mean five dirhams. 'Abdullah ibn 'Ubayd ibn 'Umayr, in at-Tabari, says it in two Arabic words: and nine years. Abu 'Ali looks instead at the verb. 'They added nine', he says, means that they added a stay of nine, and the word for the stay was dropped. Read this way, the whole comes to 309 years.",
+            "bn": "কারণটা তিনি আনেন কুশাইরীর মুখে। বছরের কথা আগেই বলা হয়ে গেছে, তাই ৯ শুনে কেউ ৯ রাত বা ৯ ঘণ্টা বোঝে না। কেউ যদি বলে, 'আমার কাছে একশো দিরহাম আছে, আর পাঁচ', তাহলে সবাই বোঝে পাঁচ দিরহাম। তাবারীর কিতাবে আবদুল্লাহ ইবন উবাইদ ইবন উমাইর কথাটা সারেন মাত্র দুটি আরবি শব্দে: আর ৯ বছর। আবু আলী তাকান ক্রিয়াটির দিকে। তাঁর মতে 'তারা ৯ বাড়িয়েছিল' মানে তারা ৯-এর অবস্থান বাড়িয়েছিল, 'অবস্থান' শব্দটি উহ্য আছে। এভাবে পড়লে সব মিলিয়ে দাঁড়ায় ৩০৯ বছর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hundred and Its Plural",
+          "bn": "একশোর পরে বহুবচন"
+        },
+        "p": [
+          {
+            "en": "The words for '300 years' are recited in two ways. Most readers, al-Qurtubi says, give mi'atin its tanwin and keep sinina apart from it; Hamza and al-Kisa'i drop the tanwin and join the two. At-Tabari traces the first to the readers of Madina and Basra and some of Kufa, and the second to the readers of Kufa in general. He glosses the first as: they stayed in their cave years, 300 of them. Al-Qurtubi relays the same underlying order from al-Farra', al-Kisa'i and Abu 'Ubayda.",
+            "bn": "'৩০০ বছর' কথাটি দুইভাবে তিলাওয়াত করা হয়। কুরতুবী বলেন, বেশির ভাগ কারী 'মিআতিন' শব্দে তানবীন দেন আর 'সিনীনা' আলাদা রাখেন। হামযা ও কিসাঈ তানবীন বাদ দিয়ে শব্দ দুটিকে জুড়ে পড়েন। তাবারী প্রথম পাঠের জন্য বলেন মদীনা ও বসরার কারীদের কথা, সাথে কুফার কয়েকজন। দ্বিতীয়টি কুফার সাধারণ কারীদের পাঠ। প্রথম পাঠের অর্থ তিনি করেন এভাবে: তারা তাদের গুহায় ছিল বছরের পর বছর, সংখ্যায় ৩০০। ফাররা, কিসাঈ ও আবু উবাইদা থেকেও কুরতুবী বাক্যের এই মূল বিন্যাসই আনেন।"
+          },
+          {
+            "en": "At-Tabari prefers the tanwin, and his reason is usage. After a hundred, Arabs join the thing counted in the singular, as in mi'atu dinar, a hundred dinars; when a plural follows, they give the number its tanwin. Others supply a ground for the joined recitation. Al-Qurtubi says that sinina is treated there like sana, 'year', since both mean the same; Abu 'Ali says that such numbers may be joined to plurals; on the plural itself, al-Baghawi cites al-Farra' that some Arabs put sinin in the place of sana. The preference is between two recitations, and both give 300 and nine.",
+            "bn": "তাবারীর পছন্দ তানবীনের পাঠ, আর তাঁর যুক্তি ভাষার ব্যবহার। একশোর পরে আরবরা গোনার জিনিসটা একবচনে জুড়ে দেয়, যেমন 'মিআতু দীনার', একশো দীনার। পরে বহুবচন এলে সংখ্যাটিতে তানবীন দেয়। জুড়ে পড়ার ভিত্তি দেখান অন্যরা। কুরতুবী বলেন, এ পাঠে 'সিনীনা' যেন 'সানাহ', মানে বছর, শব্দের মতোই ধরা হয়েছে, কারণ দুটির অর্থ একই। আবু আলী বলেন, এমন সংখ্যা বহুবচনের সাথেও জুড়তে পারে। আর বহুবচনটি নিয়ে বাগাভী ফাররার কথা আনেন, কিছু আরব 'সানাহ' শব্দের জায়গায় 'সিনীন' বসায়। দুটিই তিলাওয়াতের পাঠ, তাবারীর পছন্দ তার একটি। মেয়াদ দুটিতেই ৩০০, সাথে আরও ৯।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Nine Stands Apart",
+          "bn": "৯ কেন আলাদা করে বলা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an asks why the verse does not say 309 at once. Its answer, given from commentators, is that by the solar count the stay was 300, while the lunar count adds nine, and the wording is there to show the difference. Al-Qurtubi relays something close from an-Naqqash: the report was given to an Arab Prophet ﷺ, who would understand lunar years, so the nine was mentioned. Ibn Kathir, too, explains the nine by the two calendars. The basic count, 3 years in each hundred, is set out at 18:26.",
+            "bn": "মাআরিফুল কুরআন প্রশ্ন তোলে, আয়াতটি একবারেই ৩০৯ বলল না কেন? তাফসীরকারদের বরাতে সেখানে জবাবও আছে। সৌর হিসাবে মেয়াদ ৩০০। চান্দ্র হিসাবে তাতে আরও ৯ যোগ হয়, আর এই ফারাকটা দেখাতেই কথাটা এভাবে বলা। কুরতুবী নাক্কাশের কাছ থেকে কাছাকাছি কথা আনেন: খবরটা দেওয়া হচ্ছে আরব নবী ﷺ-কে, যিনি বছর বলতে চান্দ্র বছর বুঝবেন, তাই ৯-এর উল্লেখ। ইবন কাসীরও ৯-এর ব্যাখ্যা দেন দুই পঞ্জিকার ফারাক দিয়ে। প্রতি একশো বছরে ৩ বছরের যে মূল হিসাব, তা আছে ১৮:২৬-এর আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi gives the sum more finely: the two reckonings drift apart by one year in every thirty-three and a third, which makes nine in 300. Al-Muyassar simply calls the 309 years lunar. All this is the commentators' account of why the verse is worded in two steps. The verse itself names neither the sun nor the moon. So it is passed on here as their remark, and no claim about calendars or science is rested on it.",
+            "bn": "কুরতুবী হিসাবটা আরও সূক্ষ্ম করে দেন। প্রতি ৩৩ বছর ও এক-তৃতীয়াংশে দুই গণনার মধ্যে ১ বছরের ফারাক পড়ে, ৩০০ বছরে তা দাঁড়ায় ৯। মুয়াসসার সোজাসুজি বলে, ৩০৯ বছরটা চান্দ্র। কথাটা কেন দুই ধাপে বলা, এ হলো তাফসীরকারদের দেওয়া তার ব্যাখ্যা। আয়াত নিজে সূর্য বা চাঁদ কোনোটিরই নাম নেয়নি। তাই এখানে কথাটা তাঁদের মন্তব্য হিসেবেই থাকল। পঞ্জিকা বা বিজ্ঞান নিয়ে কোনো দাবি এর উপর দাঁড় করানো হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told Through His Messengers",
+          "bn": "রাসূলদের মুখে যা জানা যায়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws his lesson from the kind of knowledge this is. The length of the stay belongs to the unseen of the heavens and the earth, which is Allah's alone. What He tells of it on the tongues of His messengers is the certain truth, in which there is no doubt; what He does not disclose to His messengers, no one in creation knows. The verse does not say, for instance, when the youths lived. Al-Qurtubi thinks it was shortly after 'Isa (AS) and notes that other things are said; 18:13 goes into it.",
+            "bn": "এটা কোন ধরনের জ্ঞান, সা'দী সেখান থেকেই শিক্ষাটা টানেন। অবস্থানের মেয়াদ আসমান ও যমীনের অদৃশ্যের অংশ, আর সে অদৃশ্য কেবল আল্লাহর। রাসূলদের মুখে তিনি তার যেটুকু জানান, তা নিশ্চিত সত্য, তাতে কোনো সন্দেহ নেই। যেটুকু রাসূলদেরও জানান না, সৃষ্টির কেউ তা জানে না। যেমন, যুবকেরা কোন যুগের মানুষ ছিল, আয়াত তা বলেনি। কুরতুবীর কাছে মনে হয় তারা ঈসা (আঃ)-এর অল্প পরের মানুষ, তবে তিনি জানিয়ে দেন যে অন্য কথাও বলা হয়েছে। সে আলোচনা আছে ১৮:১৩ আয়াতে।"
+          },
+          {
+            "en": "None of the commentaries read here ties a hadith to this verse. The views that connect the figure with some of the People of the Book speak of what is reported to have been said in that age. They describe no community living now, and they license nothing against anyone. The disagreement was about a number and its speaker, not about anybody's worth.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সাথে কোনো হাদীস যুক্ত করেনি। সংখ্যাটাকে যাঁরা আহলে কিতাবের কিছু লোকের সাথে মিলিয়েছেন, তাঁরা সে যুগে যা বলা হয়েছিল বলে বর্ণিত, শুধু তারই বিবরণ দিয়েছেন। আজকের কোনো সম্প্রদায়ের বর্ণনা এতে নেই, আর কারও বিরুদ্ধে কোনো কিছুর অনুমতিও এ থেকে মেলে না। মতভেদটা ছিল একটা সংখ্যা আর তার বক্তাকে নিয়ে, কারও মর্যাদা নিয়ে নয়।"
+          },
+          {
+            "en": "What can stay with a reader is at-Tabari's care over a voice. He would not let a sentence be moved from its speaker to another without proof, and those who read it otherwise also brought their reasons. The habit serves in smaller matters: the quotation with no source, the saying passed around as a hadith, the opinion that sounds like revelation once its owner is left out. Beside it stands the figure itself. The youths thought it was a day. Years had passed, and they were known to Him who had put them to sleep.",
+            "bn": "পাঠকের সাথে যা থেকে যেতে পারে, তা হলো কার কথা কে বলছে সে ব্যাপারে তাবারীর সতর্কতা। প্রমাণ ছাড়া একজনের কথা আরেকজনের মুখে বসাতে তিনি রাজি হননি। যাঁরা ভিন্নভাবে পড়েছেন, তাঁরাও নিজেদের যুক্তি দিয়েছেন। ছোট ছোট বিষয়েও এ অভ্যাস কাজে লাগে। যেমন সূত্রহীন উদ্ধৃতি, হাদীস বলে ছড়ানো কথা, কিংবা এমন মত, যা কার তা না বললে ওহীর মতো শোনায়। এর পাশে থাকে সংখ্যাটা। যুবকেরা ভেবেছিল একদিন। আসলে কেটে গেছে বহু বছর, আর যিনি তাদের ঘুম পাড়িয়েছিলেন, সে বছরগুলো তাঁর জানা ছিল।"
+          }
+        ]
+      }
+    ]
+  },
   "18:26": {
     "sections": [
       {

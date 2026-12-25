@@ -62633,6 +62633,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You cannot read what is written about you or anyone else, so keep asking the One who erases and confirms, and do today the good He has put within your reach.",
     "lessonBn": "নিজের বা অন্যের জন্য কী লেখা আছে, তা আপনি পড়তে পারেন না। তাই যিনি মুছে দেন আর বহাল রাখেন, তাঁর কাছে চাইতে থাকুন, আর তিনি যে ভালো কাজ হাতের নাগালে রেখেছেন, তা আজই করুন।"
+  },
+  "18:25": {
+    "reflectionEn": "Three hundred years, and nine more. The sleepers themselves had guessed a day, or part of a day. What they never felt passing, the verse sets down in years. Around these few words people then asked two questions: who is speaking here, and nine of what? Both are good questions to carry away. I repeat figures and sayings all day long. Do I ask whose words they are before I hand them on, or do I let a rumour borrow a voice it never had? What Allah has told me, I can hold as certain. What He has not told, I can leave unsaid without shame. And the years that are being counted for me now, do I notice them going by?",
+    "reflectionBn": "তিনশো বছর, তার উপর আরও নয়। অথচ ঘুম ভেঙে তারা নিজেরা ভেবেছিল, একদিন বা দিনের কিছু অংশ। যে সময়টা তারা টেরই পায়নি, আয়াতটি তা জানিয়ে দেয় বছরের হিসাবে। এই অল্প কটা শব্দ ঘিরে লোকে পরে দুটি প্রশ্ন তুলেছে। এখানে কথাটা কার? আর নয় মানে কিসের নয়? দুটিই সঙ্গে রাখার মতো প্রশ্ন। সারা দিন আমি কত সংখ্যা আর কত কথা অন্যকে শোনাই। শোনানোর আগে কি জেনে নিই কথাটা কার? নাকি উড়ো কথাকে এমন কারও নামে চালিয়ে দিই, যিনি তা বলেনইনি? আল্লাহ যা জানিয়েছেন, তা আমি নিশ্চিত বলে ধরতে পারি। যা জানাননি, সেখানে চুপ থাকতে লজ্জার কিছু নেই। আর আমার যে বছরগুলো এখন গোনা হচ্ছে, সেগুলো যে চলে যাচ্ছে, আমি কি তা খেয়াল করি?",
+    "pointsEn": [
+      "Which claim did I pass on this week without knowing who first said it?",
+      "Have I ever let my own opinion sound like the word of Allah, or of a scholar, by leaving out that it was mine?",
+      "When a verse tells me something plainly, do I receive it, or start looking for a way around it?",
+      "The sleepers thought it was a day. Which years of mine have gone by just as unnoticed, and what were they filled with?",
+      "On which matter could I say 'I have not been told' and feel no need to add a guess?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কোন কথাটা আমি অন্যকে বলেছি, অথচ সেটা প্রথমে কে বলেছিল তা-ই জানি না?",
+      "নিজের মতটা যে নিজের, সে কথা চেপে গিয়ে আমি কি কখনো তাকে আল্লাহর কথা বা কোনো আলিমের কথার মতো শুনিয়েছি?",
+      "কোনো আয়াত যখন সোজাসুজি কিছু জানায়, আমি কি তা মেনে নিই, নাকি পাশ কাটানোর পথ খুঁজি?",
+      "ঘুমিয়ে থাকা যুবকেরা ভেবেছিল একদিন গেছে। আমার কোন বছরগুলো এভাবেই টের না পেয়ে চলে গেল, আর সেগুলো কী দিয়ে ভরা ছিল?",
+      "কোন বিষয়ে আমি বলতে পারি 'এটা আমাকে জানানো হয়নি', আর সাথে একটা আন্দাজ জুড়ে না দিয়েই থামতে পারি?"
+    ],
+    "lessonEn": "Hold as certain what Allah has told you, admit what you have not been told, and before you pass on any words, ask whose they are.",
+    "lessonBn": "আল্লাহ যা জানিয়েছেন তা নিশ্চিত বলে ধরুন, যা জানানো হয়নি তা জানেন না বলে মেনে নিন, আর কোনো কথা অন্যকে শোনানোর আগে জেনে নিন কথাটা কার।"
   }
 };
 
