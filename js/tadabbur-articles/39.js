@@ -1991,6 +1991,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "39:22": {
+    "sections": [
+      {
+        "h": {
+          "en": "Ten Words to Each Side",
+          "bn": "দুই পক্ষের জন্য দশ শব্দ"
+        },
+        "p": [
+          {
+            "en": "Afa-man sharaha llahu sadrahu lil-islam fa-huwa 'ala nurin min rabbihi: is he, then, whose breast Allah has opened to Islam, so that he is upon a light from his Lord...? The verse before it, 39:21, showed rain, springs and a field turning yellow, and called them a reminder for people of understanding. This verse asks about the heart that such a reminder has to enter. Ma'arif al-Qur'an explains the opened breast in the same terms: a heart able to take lessons from Allah's signs in the heavens, the earth and a person's own creation, and from what He revealed as scripture and injunctions.",
+            "bn": "আফামান শারাহাল্লাহু সাদরাহু লিল-ইসলাম ফাহুয়া আলা নূরিম মির রাব্বিহী: আল্লাহ যার বুক ইসলামের জন্য খুলে দিয়েছেন, ফলে সে তার রবের দেওয়া এক আলোর উপর আছে, সে কি...? ঠিক আগের আয়াত ৩৯:২১ দেখিয়েছে বৃষ্টি, ঝর্ণা আর হলুদ হয়ে আসা ফসলের মাঠ, আর বলেছে এতে বোধসম্পন্ন মানুষের জন্য উপদেশ আছে। এ আয়াত প্রশ্ন তোলে সেই অন্তর নিয়ে, যেখানে এমন উপদেশকে ঢুকতে হয়। মাআরিফুল কুরআনও খোলা বুকের অর্থ করে এভাবেই: এমন অন্তর, যা আসমানে, যমীনে আর মানুষের নিজের সৃষ্টিতে আল্লাহর নিদর্শন দেখে শিক্ষা নিতে পারে। শিক্ষা নিতে পারে তাঁর নাযিল করা কিতাব ও বিধান থেকেও।"
+          },
+          {
+            "en": "In Arabic the verse has twenty words, and they divide evenly. Ten belong to the man whose breast was opened; ten belong to the hardened hearts and the straying they are in. The first side is one man, with his breast and his Lord; the second is plural, their hearts. Al-Qurtubi relays several names for that first man: 'Ali and Hamza, 'Umar, 'Ammar ibn Yasir (RA), or the Prophet ﷺ himself. Then he says the verse is general, for everyone whose breast Allah has opened by creating faith in him.",
+            "bn": "আরবিতে আয়াতটি বিশ শব্দের, আর শব্দগুলো সমান দুই ভাগে পড়ে। দশটি তার জন্য, যার বুক খুলে দেওয়া হয়েছে। বাকি দশটি কঠিন অন্তরগুলো আর তাদের বিভ্রান্তির জন্য। প্রথম পক্ষে মাত্র একজন মানুষ: তার বুক, তার রব। দ্বিতীয় পক্ষে অনেকে: তাদের অন্তর। প্রথম মানুষটি কে, তা নিয়ে কুরতুবী কয়েকটি নাম আনেন: আলী ও হামযা (রাঃ), উমর (রাঃ), আম্মার ইবন ইয়াসির (রাঃ), অথবা স্বয়ং নবী ﷺ। তারপর তিনি বলেন, আয়াতটি সবার বেলায় খাটে। ঈমান সৃষ্টি করে আল্লাহ যারই বুক খুলে দিয়েছেন, সে এর মধ্যে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Opening Lets In",
+          "bn": "খোলা বুকে যা জায়গা পায়"
+        },
+        "p": [
+          {
+            "en": "The word sharh, opening and widening, is worked through in the reflections on 6:125 and 94:1. What belongs to this verse is what its commentators say the breast was opened for. At-Tabari names four things: knowing Allah, acknowledging His oneness, yielding to His lordship, and submitting in obedience to Him. Al-Baghawi says it was widened to accept the truth. The Muyassar says Allah widened the man's breast, and so he was happy in accepting Islam, submitting to it and believing in it.",
+            "bn": "শারহ মানে খোলা, প্রশস্ত করা। শব্দটির বিস্তারিত আলোচনা আছে ৬:১২৫ ও ৯৪:১ আয়াতের লেখায়। এ আয়াতের নিজের কথা হলো, তাফসীরকারেরা এখানে বলেছেন বুকটা খোলা হয়েছে কিসের জন্য। তাবারী চারটি জিনিসের নাম নেন: আল্লাহকে চেনা, তিনি এক বলে স্বীকার করা, তাঁর রুবুবিয়্যাতের সামনে নত হওয়া, আর বিনয়ের সঙ্গে তাঁর আনুগত্য করা। বাগাভী বলেন, বুক প্রশস্ত হয়েছে সত্য কবুল করার জন্য। মুয়াসসারের কথায়, আল্লাহ তার বুক প্রশস্ত করেছেন, তাই ইসলাম কবুল করে, তা মেনে নিয়ে আর তার উপর ঈমান এনে সে সুখী হয়েছে।"
+          },
+          {
+            "en": "As-Sa'di looks at what the wide breast does. It has grown roomy enough to receive Allah's rulings and to act on them, and its owner is open-hearted, content, and clear about his own affair. In his description the room and the contentment come together with the acting. So a person need not wait for a feeling to know how wide his breast is. A command of Allah arrives, about money, or speech, or an hour of sleep given up for prayer. Does it find a place ready, or does it have to push its way in?",
+            "bn": "সা'দী দেখেন, প্রশস্ত বুক কী করে। আল্লাহর বিধান গ্রহণ করার আর তার উপর আমল করার জায়গা সেখানে হয়েছে। মানুষটির মন খোলা, চোখ জুড়ানো, নিজের ব্যাপারে তার দৃষ্টি পরিষ্কার। তাঁর বর্ণনায় প্রশস্ততা আর তৃপ্তির সঙ্গে আমলও আছে। তাই বুক কতটা খুলেছে, তা বুঝতে বিশেষ কোনো অনুভূতির জন্য বসে থাকতে হয় না। আল্লাহর একটি হুকুম এল, টাকাপয়সা নিয়ে, কথা বলা নিয়ে, কিংবা নামাজের জন্য এক ঘণ্টা ঘুম ছেড়ে দেওয়া নিয়ে। সে হুকুম কি এসে তৈরি জায়গা পায়, নাকি তাকে ঠেলে ঢুকতে হয়?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Islam, or After It",
+          "bn": "ইসলামের আগে, নাকি পরে"
+        },
+        "p": [
+          {
+            "en": "When does the opening happen? Al-Qurtubi sets two early explanations side by side. Ibn 'Abbas (RA) said that Allah widened the man's breast for Islam until it took firm hold there. As-Suddi said that He widened it by Islam, for joy in it and rest in it. From this al-Qurtubi draws a consequence. On as-Suddi's wording, the opening can only come after Islam. On that of Ibn 'Abbas, it may come before. He reports both and does not choose between them.",
+            "bn": "বুক খোলে কখন? কুরতুবী আগের যুগের দুটি ব্যাখ্যা পাশাপাশি রাখেন। ইবন আব্বাস (রাঃ) বলেছেন, আল্লাহ ইসলামের জন্য তার বুক প্রশস্ত করেছেন, শেষে ইসলাম সেখানে দৃঢ় হয়ে বসেছে। সুদ্দী বলেছেন, আল্লাহ ইসলাম দিয়েই তার বুক প্রশস্ত করেছেন, যাতে সে তাতে আনন্দ পায়, প্রশান্তি পায়। এখান থেকে কুরতুবী একটা ফল বের করেন। সুদ্দীর কথা ধরলে বুক খোলে কেবল ইসলামের পরে। ইবন আব্বাস (রাঃ)-এর কথা ধরলে তা ইসলামের আগেও হতে পারে। কুরতুবী দুটিই বর্ণনা করেন, কোনোটি বেছে নেন না।"
+          },
+          {
+            "en": "The difference rests on one small word: for Islam, or by Islam. The verse itself has lil-islam, for Islam. At-Tabari also carries as-Suddi's explanation, through a chain, and there it says only that He widened his breast for Islam, with nothing about joy and rest; so the view that it comes only after rests on the wording al-Qurtubi relays. Read together, which is this article's own step, the two sayings can speak to people at different points: someone still on the way in, for whom room is being made, and someone already inside, who has found Islam itself the wider place.",
+            "bn": "পার্থক্যটা দাঁড়িয়ে আছে ছোট একটি শব্দের উপর: ইসলামের জন্য, নাকি ইসলাম দিয়ে। আয়াতের নিজের শব্দ লিল-ইসলাম, ইসলামের জন্য। সুদ্দীর ব্যাখ্যা তাবারীও সনদসহ এনেছেন। সেখানে আছে শুধু এটুকু: আল্লাহ ইসলামের জন্য তার বুক প্রশস্ত করেছেন। আনন্দ আর প্রশান্তির কথা সেখানে নেই। তাই 'কেবল ইসলামের পরে' মতটি দাঁড়ায় কুরতুবীর আনা শব্দের উপর। একসঙ্গে পড়লে, আর এভাবে পড়া এ লেখার নিজের কাজ, কথা দুটি পথের দুই জায়গার মানুষকে কিছু বলতে পারে। একজন এখনো আসছে, তার ভেতরে জায়গা তৈরি হচ্ছে। আরেকজন এসে গেছে, আর ইসলামকেই সে পেয়েছে আরও প্রশস্ত জায়গা হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Upon a Light From His Lord",
+          "bn": "রবের দেওয়া আলোর উপর"
+        },
+        "p": [
+          {
+            "en": "Fa-huwa 'ala nurin min rabbihi: so he is upon a light from his Lord. The light is explained in several ways. At-Tabari: he has clear sight and certainty about what he is upon, because the truth has lit up his heart. Qatada: it is the Book of Allah. As-Suddi says guidance, and al-Qurtubi's own gloss is guidance from his Lord; the Muyassar has both, clear sight of his affair and guidance. As-Sa'di says that clear sight of his own affair is what the words mean. None of them argues against another.",
+            "bn": "ফাহুয়া আলা নূরিম মির রাব্বিহী: তাই সে তার রবের দেওয়া এক আলোর উপর। এই আলোর ব্যাখ্যা একাধিক। তাবারী বলেন, সত্য তার অন্তরকে আলোকিত করেছে, তাই যে পথে সে আছে তা নিয়ে তার স্পষ্ট দৃষ্টি আর ইয়াকীন আছে। কাতাদা বলেন, এ হলো আল্লাহর কিতাব। সুদ্দী বলেন হিদায়াত, আর কুরতুবীর নিজের ব্যাখ্যাও রবের দেওয়া হিদায়াত। মুয়াসসার দুটিই রাখে: নিজের ব্যাপারে স্পষ্ট দৃষ্টি আর হিদায়াত। সা'দীর মতে, নিজের ব্যাপারে এই স্পষ্ট দৃষ্টিই কথাটির উদ্দেশ্য। তাঁদের কেউ অন্যের মত খণ্ডন করেন না।"
+          },
+          {
+            "en": "They also say how the light shows. For at-Tabari, it is why the man follows Allah's command and stops at what He has forbidden, in what pleases Him. Qatada says of the Book that the believer takes from it and ends at it. Ibn Kathir sets 6:122 beside the verse, where a man who was dead is given life and a light by which he walks among people. Both times the light is Allah's gift, and here it shows in where a person goes and where he stops.",
+            "bn": "আলোটা কীভাবে প্রকাশ পায়, সে কথাও তাঁরা বলেন। তাবারীর ভাষায়, এ আলোর কারণেই মানুষটি আল্লাহর হুকুম মেনে চলে, তাঁর নিষেধের সামনে থেমে যায়, আর তাঁর সন্তুষ্টির পথে থাকে। কাতাদা আল্লাহর কিতাব সম্পর্কে বলেন, মুমিন তা থেকেই নেয়, আর তার কাছে গিয়েই থামে। ইবন কাসীর আয়াতটির পাশে রাখেন ৬:১২২, যেখানে মৃত এক মানুষ জীবন পায়, আর পায় এমন আলো যা নিয়ে সে মানুষের মাঝে চলে। দুই জায়গাতেই আলো আল্লাহর দান। আর এখানে তা চেনা যায় মানুষ কোন দিকে যায় আর কোথায় থামে, তা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Woe in the Answer's Place",
+          "bn": "জবাবের জায়গায় ধ্বংসের কথা"
+        },
+        "p": [
+          {
+            "en": "The question breaks off before its second half, as it does at 39:19 and 39:24, where the form is discussed. At-Tabari gives two reasons for the silence here: the listeners know what is meant, and the woe on the hardened stands where the other man would have been named. His own completion runs: like a man whose heart Allah has hardened, emptied of His remembrance, and made too narrow to hear the truth, follow guidance or do what is right. Mujahid's answer is shorter: a man whose breast is opened is not like a man whose heart is hard.",
+            "bn": "প্রশ্নটি দ্বিতীয় অর্ধেকে পৌঁছানোর আগেই থেমে যায়। ৩৯:১৯ ও ৩৯:২৪ আয়াতেও তা-ই হয়, আর এই ধরনটির আলোচনা সেখানেই আছে। এখানকার নীরবতার দুটি কারণ দেখান তাবারী। শ্রোতারা জানেন কী বোঝানো হচ্ছে, আর দ্বিতীয় মানুষটির কথা যেখানে আসার ছিল, সেখানে এসেছে কঠিন অন্তরের জন্য ধ্বংসের কথা। বাকি অর্ধেক তিনি নিজে পূরণ করেন এভাবে: সে কি ওই ব্যক্তির মতো, যার অন্তর আল্লাহ কঠিন করে দিয়েছেন, তাঁর জিকির থেকে খালি করে দিয়েছেন, আর এত সংকীর্ণ করেছেন যে তা সত্য শোনে না, হিদায়াত মানে না, ঠিক কাজ করে না? মুজাহিদের জবাব ছোট: যার বুক খোলা, সে কঠিন অন্তরের মানুষের মতো নয়।"
+          },
+          {
+            "en": "Who did the hardening? The verse says that Allah opened the breast; of the other hearts it says only that they are hard. At-Tabari, al-Baghawi and al-Qurtubi complete the sense by saying that Allah hardened them. As-Sa'di and the Muyassar speak of what those hearts do: they turn away, in as-Sa'di's words from their Lord and towards something other than Him. Both are reported here, and neither is argued for. The woe itself, wayl, the Muyassar glosses as destruction.",
+            "bn": "অন্তর কঠিন করল কে? বুক খোলার বেলায় আয়াত আল্লাহর নাম নেয়। অন্য অন্তরগুলো সম্পর্কে শুধু বলে, সেগুলো কঠিন। তাবারী, বাগাভী ও কুরতুবী কথাটা পূর্ণ করেন এভাবে যে আল্লাহই তা কঠিন করেছেন। সা'দী ও মুয়াসসার বলেন, অন্তরগুলো নিজেরা কী করে: মুখ ফিরিয়ে নেয়। সা'দীর ভাষায়, নিজের রব থেকে মুখ ফিরিয়ে তারা তাকায় অন্য কিছুর দিকে। দুই কথাই এখানে বর্ণনা হিসেবে থাকল, কোনোটির পক্ষে যুক্তি দেওয়া হলো না। ওয়াইল শব্দের অর্থ মুয়াসসার করে ধ্বংস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Solid, Neither Tender Nor Soft",
+          "bn": "শক্ত অন্তর, যা গলে না"
+        },
+        "p": [
+          {
+            "en": "Al-qasiyati qulubuhum: those whose hearts are hard. Al-Qurtubi takes the word from al-Mubarrad: the heart is said to harden, qasa al-qalb, when it becomes solid, and a hard heart is solid, neither tender nor soft. Ma'arif al-Qur'an finds two things in the word: having no mercy for anyone, and being left entirely unmoved by the need to remember Allah and follow what He enjoins. The first faces people, the second faces Allah. The likeness of such hearts to stones belongs to 2:74; this verse gives none.",
+            "bn": "আল-কাসিয়াতি কুলূবুহুম: যাদের অন্তর কঠিন। কুরতুবী শব্দটির অর্থ আনেন মুবাররাদের কাছ থেকে। অন্তর যখন শক্ত হয়ে যায়, তখন বলা হয় কাসাল কালব। আর কঠিন অন্তর মানে শক্ত অন্তর, যা গলে না, নরমও হয় না। মাআরিফুল কুরআন শব্দটির মধ্যে দুটি জিনিস দেখে: কারও প্রতি দয়া না থাকা, আর আল্লাহকে স্মরণ করা ও তাঁর বিধান মানার ডাকে একটুও সাড়া না দেওয়া। প্রথমটির মুখ মানুষের দিকে, দ্বিতীয়টির আল্লাহর দিকে। পাথরের সঙ্গে এমন অন্তরের তুলনা আছে ২:৭৪ আয়াতে, এ আয়াতে কোনো তুলনা নেই।"
+          },
+          {
+            "en": "The commentators then say what a hard heart does not do. For Ibn Kathir, it does not soften when Allah is mentioned, nor humble itself, nor take in, nor understand. As-Sa'di lists three things: it does not soften to His Book, does not take heed of His verses, and does not find rest in His remembrance. Each describes something that should happen in a heart when Allah's words are heard, and does not. The next verse, 39:23, pictures what should: skins that shiver, then skins and hearts that soften.",
+            "bn": "কঠিন অন্তর কী করে না, তাফসীরকারেরা এবার তা বলেন। ইবন কাসীরের কথায়, আল্লাহর জিকিরে তা নরম হয় না, বিনীত হয় না, কিছু ধরে রাখে না, বোঝেও না। সা'দী তিনটি জিনিস বলেন: আল্লাহর কিতাবের সামনে তা নরম হয় না, তাঁর আয়াত থেকে উপদেশ নেয় না, আর তাঁর জিকিরে শান্তি পায় না। আল্লাহর কালাম কানে এলে অন্তরে যা ঘটার কথা, এগুলো তারই না ঘটার বিবরণ। যা ঘটার কথা, তার ছবি আছে পরের আয়াত ৩৯:২৩-এ: গা শিউরে ওঠে, তারপর দেহ আর অন্তর দুটোই কোমল হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Away From It, or By It",
+          "bn": "জিকির থেকে দূরে, নাকি জিকিরেই"
+        },
+        "p": [
+          {
+            "en": "Min dhikri llah: the small word min is read in two ways. At-Tabari explains it as standing in the place of 'an, away from, and compares everyday speech, where a man can use either word to say that food he ate gave him indigestion, with one meaning. His gloss of the clause points the same way: hearts that moved far from the remembrance of Allah and turned aside. Al-Qurtubi words this reading as hearts too hard to accept the remembrance of Allah, and says it is at-Tabari's choice.",
+            "bn": "মিন যিকরিল্লাহ: ছোট্ট শব্দ মিন এখানে দুভাবে পড়া হয়েছে। তাবারীর ব্যাখ্যায় মিন বসেছে আন শব্দের জায়গায়, যার মানে 'থেকে দূরে'। তিনি মুখের কথার উদাহরণ দেন: কোনো খাবার খেয়ে বদহজম হলে আরবিতে দুটি শব্দের যেকোনোটি দিয়েই তা বলা চলে, অর্থ একই থাকে। বাক্যটির যে অর্থ তিনি করেন, তার দিকও এটাই: সেসব অন্তর আল্লাহর জিকির থেকে দূরে সরে গেছে, মুখ ফিরিয়ে নিয়েছে। কুরতুবী এ পাঠের কথা বলেন এভাবে: তাদের অন্তর আল্লাহর জিকির কবুল করার বেলায় কঠিন হয়ে গেছে। তিনি জানান, এটিই তাবারীর পছন্দ।"
+          },
+          {
+            "en": "Al-Qurtubi's other reading, which he gives first, is more unsettling: their hearts grow harder from hearing Him remembered. Later in this surah, 39:45 speaks of hearts like that: when Allah alone is mentioned, the hearts of those who do not believe in the Hereafter shrink with aversion. Setting the two verses together is this article's own step, not al-Qurtubi's. He gives both readings under the words it is said.",
+            "bn": "কুরতুবী আগে যে পাঠটি আনেন, তা আরও অস্বস্তিকর: আল্লাহর জিকির শুনে তাদের অন্তরের কঠোরতা আরও বেড়ে যায়। এ সূরারই পরের এক আয়াত ৩৯:৪৫ এমন অন্তরের কথা বলে: যখন শুধু আল্লাহর কথা বলা হয়, আখিরাতে যারা বিশ্বাস করে না তাদের অন্তর বিতৃষ্ণায় সংকুচিত হয়ে যায়। দুই আয়াতকে এভাবে পাশাপাশি রাখা এ লেখার নিজের কাজ, কুরতুবীর নয়। তিনি দুটি পাঠই আনেন 'বলা হয়' কথাটি দিয়ে।"
+          },
+          {
+            "en": "What is the remembrance itself? At-Tabari says it is the Qur'an, which Allah sent down to remind His servants, and which the hard heart neither believed in nor accepted as true. As-Sa'di mentions the Book of Allah, His verses and His remembrance in turn. The phrase returns in the next verse: here hearts are hard min dhikri llah, there they soften ila dhikri llah, towards the remembrance of Allah. The same words, dhikr Allah, stand in both verses. What differs is the heart that meets them.",
+            "bn": "জিকির বলতে এখানে কী? তাবারী বলেন কুরআন, যা আল্লাহ নাযিল করেছেন তাঁর বান্দাদের স্মরণ করিয়ে দিতে। কঠিন অন্তর তাতে ঈমান আনেনি, তাতে যা আছে তা সত্য বলে মানেনি। সা'দী একে একে বলেন আল্লাহর কিতাব, তাঁর আয়াত আর তাঁর জিকিরের কথা। শব্দটি পরের আয়াতেও ফিরে আসে। এখানে অন্তর কঠিন মিন যিকরিল্লাহ, সেখানে অন্তর কোমল হয় ইলা যিকরিল্লাহ, আল্লাহর জিকিরের দিকে। দুই আয়াতেই শব্দ দুটি এক: যিকরুল্লাহ। তফাত সেই অন্তরে, যে তার সামনে এসে দাঁড়ায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sight Behind the Care",
+          "bn": "সতর্কতার পেছনের দৃষ্টি"
+        },
+        "p": [
+          {
+            "en": "Several commentators bring here a report, raised to the Prophet ﷺ, in which he is asked how a breast is opened and by what sign it is known. The reflection on 6:125 names it and leaves it unquoted, because no grading was found for it. Nor is it graded in the commentaries read here: al-Baghawi gives a chain, al-Qurtubi relays it in two versions, and Ma'arif al-Qur'an names al-Hakim and al-Bayhaqi for it. They attach no graded hadith to this verse, so none is quoted.",
+            "bn": "এ আয়াতে কয়েকজন তাফসীরকার নবী ﷺ-এর দিকে সম্পর্কিত একটি বর্ণনা আনেন। তাতে তাঁকে জিজ্ঞেস করা হয়, বুক কীভাবে খোলে আর কোন আলামতে তা চেনা যায়। ৬:১২৫ আয়াতের লেখায় বর্ণনাটির উল্লেখ আছে, উদ্ধৃতি নেই, কারণ তার মান পাওয়া যায়নি। এখানে পড়া তাফসীরগুলোতেও একই অবস্থা। বাগাভী তা আনেন সনদসহ, কুরতুবী আনেন দুটি বর্ণনায়, আর মাআরিফুল কুরআন হাকিম ও বাইহাকীর নাম নেয়। কিন্তু কেউই মান বলেন না। মান উল্লেখ করা কোনো হাদীসই তাঁরা এ আয়াতের সঙ্গে আনেন না। তাই এখানে কোনো হাদীস উদ্ধৃত হলো না।"
+          },
+          {
+            "en": "After relaying the report, al-Qurtubi unfolds it in his own words, and that part can be taken as a commentator's advice, not as the words of the Prophet ﷺ. He pictures a person who throws himself into good deeds, whose greed for this world has died down, who is content with what is enough for him, and who looks into every matter before acting: pausing, checking, wary, keeping away from what is doubtful. Behind this care, he says, lies a way of seeing: they keep death and the Hereafter in view, and so they know this world for what it is.",
+            "bn": "তবে বর্ণনাটি আনার পর কুরতুবী নিজের ভাষায় তার ব্যাখ্যা করেন। এ অংশটি একজন তাফসীরকারের উপদেশ হিসেবে নেওয়া যায়, নবী ﷺ-এর কথা হিসেবে নয়। তিনি এমন মানুষের ছবি আঁকেন, যে নেক আমলে নিজেকে ঢেলে দেয়। দুনিয়ার লোভ তার নিভে এসেছে, যতটুকুতে চলে ততটুকুতেই সে তুষ্ট। প্রতিটি কাজের আগে সে দেখে নেয়, থামে, যাচাই করে, সাবধান থাকে, সন্দেহের জিনিস এড়িয়ে চলে। কুরতুবী বলেন, এই সতর্কতার পেছনে আছে দেখার একটা ধরন। মৃত্যু আর আখিরাত তাদের চোখের সামনে থাকে, তাই দুনিয়া আসলে কী, তা তারা চেনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Only Heart I Can Search",
+          "bn": "যে অন্তর আমি খুঁজতে পারি"
+        },
+        "p": [
+          {
+            "en": "Ula'ika fi dalalin mubin: those are in plain straying. Plain to whom? At-Tabari answers: to whoever reflects on it and considers it with understanding. As-Sa'di asks what straying could be greater than that of someone who turns away from his Guardian, when all happiness lies in turning to Him, whose heart is hard to His remembrance, and who goes towards everything that harms him. Malik ibn Dinar, quoted by al-Baghawi and al-Qurtubi, said that no servant is struck with a punishment greater than hardness of heart.",
+            "bn": "উলাইকা ফী দালালিম মুবীন: তারা আছে স্পষ্ট বিভ্রান্তিতে। স্পষ্ট কার কাছে? তাবারীর জবাব: যে বুঝে-শুনে তা নিয়ে ভাবে, তার কাছে। সা'দীর প্রশ্ন, এর চেয়ে বড় বিভ্রান্তি আর কী হতে পারে? মানুষ তার অভিভাবক থেকে মুখ ফিরিয়ে নেয়, অথচ সব সুখ তাঁরই দিকে ফেরায়। তাঁর জিকিরের ব্যাপারে তার অন্তর কঠিন হয়ে থাকে, আর সে এগোয় এমন সবকিছুর দিকে, যা তার ক্ষতি করে। বাগাভী ও কুরতুবী মালিক ইবন দীনারের একটি কথা আনেন: অন্তর কঠিন হয়ে যাওয়ার চেয়ে বড় কোনো শাস্তি কোনো বান্দাকে দেওয়া হয়নি।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes, hearts that Allah alone sees into, and it licenses nothing against any living person or community. No reader can look at a neighbour, a relative or an opponent and pronounce that heart hard or that breast closed. Nor is grief this hardness, or a dry season when recitation brings no tears; the reflection on 6:125 says more about a heavy chest. To be troubled by the dryness is itself a kind of response.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত যা বর্ণনা করে তা-ই বর্ণনা করে: এমন অন্তর, যার ভেতর কেবল আল্লাহ দেখেন। কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। প্রতিবেশী, আত্মীয় বা বিরোধী কারও দিকে তাকিয়ে কোনো পাঠক রায় দিতে পারেন না যে তার অন্তর কঠিন, তার বুক বন্ধ। দুঃখও এই কঠোরতা নয়। তিলাওয়াতে চোখে পানি আসে না, এমন শুকনো সময়ও নয়। ভারী বুক নিয়ে আরও কথা আছে ৬:১২৫ আয়াতের লেখায়। অন্তর শুকিয়ে গেছে বলে যে কষ্ট পায়, তার সেই কষ্টও একরকম সাড়া।"
+          },
+          {
+            "en": "What is left is my own heart, and I can ask two things about it. When a verse reaches me, does anything in my day move because of it? And has hearing the Qur'an made me gentler with people, since hardness shows on that side too? The opening is Allah's act, so it is asked of Him. The words of this verse can shape the asking, offered here as that and not as a transmitted du'a: O Allah, open my breast to Islam, keep me upon a light from You, and do not let my heart grow hard towards Your remembrance.",
+            "bn": "থাকে আমার নিজের অন্তর, আর তাকে নিয়ে দুটি প্রশ্ন করা যায়। কোনো আয়াত আমার কাছে পৌঁছালে আমার দিনের কিছু কি তাতে বদলায়? কুরআন শুনতে শুনতে আমি কি মানুষের প্রতি আরও নরম হয়েছি? কঠোরতা তো সেদিকেও ধরা পড়ে। বুক খোলা আল্লাহর কাজ, তাই তা চাইতে হয় তাঁরই কাছে। এ আয়াতের শব্দ দিয়ে চাওয়াটা সাজানো যায়। এটা সেভাবেই দেওয়া হলো, বর্ণিত কোনো দোয়া হিসেবে নয়। হে আল্লাহ, ইসলামের জন্য আমার বুক খুলে দাও, আমাকে তোমার দেওয়া আলোর উপর রাখো, আর তোমার জিকিরের ব্যাপারে আমার অন্তরকে কঠিন হতে দিয়ো না।"
+          }
+        ]
+      }
+    ]
+  },
   "39:23": {
     "sections": [
       {

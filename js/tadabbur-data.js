@@ -64993,6 +64993,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The people you know now may know you again on the Day Allah gathers everyone. Put things right with them today, and live as one who expects to meet Him.",
     "lessonBn": "আজ যাদের চেনেন, আল্লাহ যেদিন সবাইকে একত্র করবেন, সেদিন তারাও হয়তো আপনাকে চিনবে। আজই তাদের সঙ্গে সব ঠিক করে নিন, আর এমনভাবে চলুন যেন আল্লাহর সাক্ষাতের অপেক্ষায় আছেন।"
+  },
+  "39:22": {
+    "reflectionEn": "The verse asks a question and leaves half of it unsaid. Is the one whose breast Allah has opened to Islam, who stands on a light from his Lord, like...? Where the other half should be, there is a woe, for hearts that have gone hard towards the remembrance of Allah. The opening is His gift, so I can ask Him for it. The hardness is easy to miss, because a hard heart does not hurt. It hears the Qur'an and nothing in it gives way. The verse does not send me to search for this in the people around me. It gives me enough to search my own heart: what I do after His words reach me, and where I turn when I want rest.",
+    "reflectionBn": "আয়াতটি একটি প্রশ্ন করে, আর তার অর্ধেকটা না বলেই রেখে দেয়। আল্লাহ যার বুক ইসলামের জন্য খুলে দিয়েছেন, যে তার রবের দেওয়া আলোর উপর আছে, সে কি...? বাকি অর্ধেক যেখানে আসার কথা, সেখানে আসে ধ্বংসের কথা, তাদের জন্য যাদের অন্তর আল্লাহর জিকিরের ব্যাপারে কঠিন হয়ে গেছে। বুক খুলে দেওয়া তাঁর দান, তাই তাঁর কাছে তা চাইতে পারি। অন্তরের কঠোরতা সহজে ধরা পড়ে না, কারণ কঠিন অন্তরে ব্যথা লাগে না। সে কুরআন শোনে, কিন্তু ভেতরে কিছুই নরম হয় না। আশপাশের মানুষের মধ্যে এটা খুঁজতে আয়াত আমাকে পাঠায় না। নিজের অন্তর খুঁজে দেখার মতো যথেষ্ট কথা সে আমাকে দিয়ে দেয়: তাঁর কালাম কানে আসার পর আমি কী করি, আর শান্তি চাইলে কার দিকে ফিরি?",
+    "pointsEn": [
+      "When did a verse last change something I did, and not only something I felt?",
+      "Which of Allah's commands find room in me straight away, and which ones do I still meet with a closed chest?",
+      "When I want rest, is the remembrance of Allah one of the first places I go, or the last?",
+      "Has hearing the Qur'an made me gentler with the people I live with?",
+      "Have I ever called someone hard-hearted when I could have asked Allah to open that person's breast, and mine?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কোনো আয়াত আমার কাজে কিছু বদলে দিয়েছে, শুধু অনুভূতিতে নয়?",
+      "আল্লাহর কোন হুকুম আমার ভেতরে সঙ্গে সঙ্গে জায়গা পায়, আর কোনটার সামনে আমার বুক এখনো বন্ধ হয়ে থাকে?",
+      "মন যখন শান্তি খোঁজে, আমি কি শুরুতেই আল্লাহর জিকিরের কাছে যাই, নাকি সবশেষে?",
+      "কুরআন শুনতে শুনতে আমি কি ঘরের মানুষদের প্রতি আরও নরম হয়েছি?",
+      "আমি কি কখনো কাউকে কঠিন হৃদয়ের মানুষ বলে ফেলেছি, অথচ তখন তার আর আমার দুজনেরই বুক খুলে দিতে আল্লাহর কাছে চাইতে পারতাম?"
+    ],
+    "lessonEn": "Ask Allah to open your breast to Islam, stay close to His Book, and search for hardness in your own heart, never in someone else's.",
+    "lessonBn": "ইসলামের জন্য বুক খুলে দিতে আল্লাহর কাছে চান, তাঁর কিতাবের কাছাকাছি থাকুন, আর কঠোরতা খুঁজুন নিজের অন্তরে, কখনো অন্যের অন্তরে নয়।"
   }
 };
 
