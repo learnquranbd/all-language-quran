@@ -64113,6 +64113,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What is repeated to you night and day shapes you, so choose what you keep listening to; on that Day, saying others persuaded you will not carry your deeds for you.",
     "lessonBn": "রাত-দিন যা শোনেন, তা-ই আপনাকে গড়ে তোলে, তাই কোন কথা শুনতে থাকবেন তা বেছে নিন। সেদিন অন্যের প্ররোচনার কথা বললেও নিজের আমলের ভার নিজেকেই বইতে হবে।"
+  },
+  "44:37": {
+    "reflectionEn": "They had asked for their fathers back from the grave. The reply is a question: are they better, or the people of Tubba' and those before them? That was a great people with a famous line of kings, and those listening knew the name. We destroyed them, the verse says, and it gives one reason: they were criminals. Not weak, not unlucky. So the question is hard to slip away from. If strength did not save the strong, what will save those who have less of it? I know how easily I hear a warning and think of someone else. Do I believe, somewhere inside, that I am the exception? And what would I point to if I were asked why?",
+    "reflectionBn": "তারা কবর থেকে বাপ-দাদাদের ফেরত চেয়েছিল। জবাবে এল একটা প্রশ্ন: এরা ভালো, নাকি তুব্বার সম্প্রদায় আর তাদের আগের লোকেরা? সে ছিল এক বিরাট জাতি, নামকরা রাজাদের বংশধারা তাদের। শ্রোতারা নামটা চিনত। আয়াত বলছে, আমি তাদের ধ্বংস করেছি। কারণও বলছে একটাই: তারা ছিল অপরাধী। দুর্বল ছিল বলে নয়, কপাল খারাপ ছিল বলেও নয়। তাই প্রশ্নটা এড়িয়ে যাওয়া কঠিন। শক্তি যদি শক্তিমানকেই না বাঁচায়, যার শক্তি আরও কম তাকে কী বাঁচাবে? সতর্কবাণী শুনলে কত সহজে আমার অন্য কারও কথা মনে পড়ে, তা আমি জানি। ভেতরে ভেতরে আমি কি ধরে নিয়েছি যে আমার বেলায় হিসাবটা আলাদা? কেন আলাদা, জিজ্ঞেস করা হলে আমি কী দেখাব?",
+    "pointsEn": [
+      "What do I quietly count on to make me the exception: my family, my learning, my savings, my good name?",
+      "When I read about a people who were destroyed, do I look for my own habits in the story, or only for theirs?",
+      "If the person whose faith I lean on most were gone tomorrow, how much of my own practice would stay?",
+      "Which wrong am I still doing that I would readily condemn in people of the past?",
+      "When trouble strikes others, do I guess at their sins, or do I ask what I should mend in myself?"
+    ],
+    "pointsBn": [
+      "মনে মনে কোন জিনিসের ভরসায় নিজেকে আলাদা ভাবি: বংশ, পড়াশোনা, জমানো টাকা, নাকি সুনাম?",
+      "ধ্বংস হয়ে যাওয়া কোনো জাতির কথা পড়ার সময় সেখানে কি নিজের অভ্যাসগুলোও খুঁজি, নাকি শুধু তাদের দোষ দেখি?",
+      "যাঁর ঈমানের উপর আমি সবচেয়ে বেশি ভর দিয়ে চলি, কাল তিনি না থাকলে আমার নিজের আমল কতটুকু টিকবে?",
+      "কোন অন্যায় আমি এখনো করে যাচ্ছি, অথচ আগের যুগের মানুষ করলে সহজেই নিন্দা করতাম?",
+      "অন্যের উপর বিপদ এলে আমি কি তাদের গুনাহ আন্দাজ করতে বসি, নাকি ভাবি নিজের কোনটা শুধরানো দরকার?"
+    ],
+    "lessonEn": "No strength, wealth or name makes anyone an exception; leave the wrong that ruined those before you instead of trusting that you are better than they were.",
+    "lessonBn": "শক্তি, সম্পদ বা নামডাক কাউকে আলাদা ছাড় দেয় না। আগের লোকদের চেয়ে নিজেকে ভালো ভেবে নিশ্চিন্ত না থেকে, যে অন্যায় তাদের শেষ করেছে তা ছেড়ে দিন।"
   }
 };
 

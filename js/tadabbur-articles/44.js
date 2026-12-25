@@ -2659,6 +2659,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "44:37": {
+    "sections": [
+      {
+        "h": {
+          "en": "Their Dare Meets a Question",
+          "bn": "দাবির জবাবে একটি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "A-hum khayrun am qawmu Tubba'in walladhina min qablihim: are they better, or the people of Tubba' and those before them? The deniers had just asked for their dead forefathers to be brought back, a demand treated in the reflection on 44:35 and 44:36. They are answered with a people whose name they knew. The verse has twelve words in Arabic and moves in three steps: first the question, then ahlaknahum, We destroyed them, and then the reason, innahum kanu mujrimin, they were criminals.",
+            "bn": "আহুম খাইরুন আম কাওমু তুব্বায়িন ওয়াল্লাযীনা মিন কাবলিহিম: এরা ভালো, নাকি তুব্বার সম্প্রদায় আর তাদের আগের লোকেরা? অস্বীকারকারীরা এইমাত্র মৃত বাপ-দাদাদের ফিরিয়ে আনতে বলেছিল। সে দাবির কথা আছে ৪৪:৩৫ ও ৪৪:৩৬ আয়াতের আলোচনায়। জবাবে তাদের সামনে আনা হলো এমন এক জাতিকে, যার নাম তারা জানত। আরবিতে আয়াতটিতে বারোটি শব্দ, ধাপ তিনটি। প্রথমে প্রশ্ন। তারপর আহলাকনাহুম, আমি তাদের ধ্বংস করেছি। শেষে কারণ, ইন্নাহুম কানূ মুজরিমীন, তারা ছিল অপরাধী।"
+          },
+          {
+            "en": "The question is not asked to learn something. Al-Qurtubi calls it istifham inkar, a question that denies: for what they said they deserve the punishment, since they are no better than the people of Tubba' and the other nations destroyed, and if those were destroyed, so too may these be. Ibn Kathir hears the tone. Allah is threatening them, he says, and warning them of a might that cannot be turned back, as it came down on others like them who joined partners to Allah and denied the raising.",
+            "bn": "কিছু জানার জন্য এ প্রশ্ন নয়। কুরতুবী একে বলেন ইসতিফহাম ইনকার, অর্থাৎ যে প্রশ্ন আসলে অস্বীকার। এমন কথা বলে তারা শাস্তিরই যোগ্য হয়েছে, কারণ তুব্বার সম্প্রদায় বা ধ্বংস হওয়া অন্য জাতিগুলোর চেয়ে তারা ভালো নয়। ওদের যখন ধ্বংস করা হয়েছে, এদের বেলায়ও তা-ই হতে পারে। ইবন কাসীর ধরিয়ে দেন কথার সুরটা। তিনি বলেন, আল্লাহ এখানে তাদের হুমকি দিচ্ছেন, সাবধান করছেন এমন এক পাকড়াও সম্পর্কে যা ফেরানো যায় না। তাদের মতো যারা শিরক করেছিল আর পুনরুত্থান অস্বীকার করেছিল, তাদের উপর তা নেমে এসেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better, but in What?",
+          "bn": "ভালো, কিন্তু কোন দিক দিয়ে?"
+        },
+        "p": [
+          {
+            "en": "The word khayr, better, does not say what is being measured, and the commentators supply it. Al-Baghawi reads it as power: they are not better, meaning not stronger, tougher and more numerous than the people of Tubba'. Al-Qurtubi passes on two more answers, each under the words it is said. One is about comfort: are these more visibly favoured and richer? The other is about safety: are these mightier, tougher and better defended? The reflection on 28:24 lists strength among the meanings of khayr and points to this verse.",
+            "bn": "খাইর, ভালো। কিন্তু কোন মাপকাঠিতে ভালো, শব্দটা তা বলে না। তাফসীরকারেরা সেটা খুলে বলেন। বাগাভী একে শক্তির কথা হিসেবে পড়েন: এরা ভালো নয়, মানে তুব্বার সম্প্রদায়ের চেয়ে বেশি শক্তিশালী, বেশি কঠিন বা সংখ্যায় বেশি নয়। কুরতুবী 'বলা হয়েছে' বলে আরও দুটি উত্তর আনেন। একটি সচ্ছলতা নিয়ে: এদের নেয়ামত কি বেশি চোখে পড়ে, ধনসম্পদ কি বেশি? অন্যটি নিরাপত্তা নিয়ে: এরা কি বেশি প্রতাপশালী, বেশি কঠিন, বেশি সুরক্ষিত? ২৮:২৪ আয়াতের আলোচনায় খাইরের নানা অর্থের মধ্যে শক্তির কথাও আছে, উদাহরণ হিসেবে আছে এ আয়াতটিই।"
+          },
+          {
+            "en": "At-Tabari measures something else. These are no better than those, he explains, such that We should pardon them and not destroy them, while they disbelieve in Allah just as the destroyed nations did. The Muyassar says the same in fewer words. On this reading nobody is being ranked for strength. The question looks for a ground of exemption and finds none. As-Sa'di puts it bluntly: they are not better, they have shared in the crime, so let them expect the destruction that struck their brothers in crime.",
+            "bn": "তাবারী মাপেন অন্য কিছু। তাঁর ব্যাখ্যায়, এরা ওদের চেয়ে এমন কিছু ভালো নয় যে আমি এদের মাফ করে দেব, ধ্বংস করব না, অথচ ধ্বংস হওয়া জাতিগুলোর মতো এরাও আল্লাহকে অস্বীকার করে চলেছে। মুয়াসসার আরও অল্প কথায় একই কথা বলে। এভাবে পড়লে এখানে কে বেশি শক্তিশালী সে তুলনা নেই। প্রশ্নটা খুঁজছে ছাড় পাওয়ার কোনো ভিত্তি, আর তা পাওয়া যাচ্ছে না। সা'দী বলেন একেবারে সোজাসুজি: এরা ওদের চেয়ে ভালো নয়, অপরাধে এরাও শরিক। কাজেই অপরাধী ভাইদের উপর যে ধ্বংস নেমেছিল, এরাও তার অপেক্ষায় থাকুক।"
+          },
+          {
+            "en": "The two readings meet in the listener. If strength did not protect the stronger people, it will not protect the weaker one; and the same denial cannot be ruinous in one nation and harmless in the next. The Qur'an asks a question of the same shape in 54:43, this time turning to its hearers: are your disbelievers better than those, or have you immunity in the scriptures? In both places the hearer is left to search for the exemption, and to notice that there is nothing to show.",
+            "bn": "দুটি ব্যাখ্যা এসে মেলে শ্রোতার কাছে। শক্তি যদি বেশি শক্তিশালী জাতিকে না বাঁচায়, কম শক্তির জাতিকেও বাঁচাবে না। আর একই অস্বীকার এক জাতির বেলায় সর্বনাশ, আরেক জাতির বেলায় নিরীহ, এমনও হতে পারে না। ৫৪:৪৩ আয়াতে কুরআন একই ধাঁচের প্রশ্ন করে, এবার শ্রোতাদের দিকে ফিরে: তোমাদের কাফিররা কি ওদের চেয়ে ভালো, নাকি আসমানী কিতাবে তোমাদের জন্য কোনো ছাড়পত্র লেখা আছে? দুই জায়গাতেই শ্রোতাকে সেই ছাড় খুঁজতে দেওয়া হয়, আর সে টের পায় দেখানোর মতো কিছু তার হাতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Near in Land, Large in Fame",
+          "bn": "ঘরের কাছে, চোখেও বড়"
+        },
+        "p": [
+          {
+            "en": "Why this people, out of all the nations destroyed? Al-Qurtubi relays an answer from Ka'b. Allah made them an example for Quraysh because their home was near, and because they were great in the eyes of Quraysh. The consequence follows: when Allah destroyed them and those before them for being criminals, whoever commits the crime with a weak hand and small numbers is closer still to destruction. On this account the example was chosen to be felt. It came from nearby, and from a people Quraysh looked up to.",
+            "bn": "ধ্বংস হওয়া এত জাতির মধ্যে এদের কথাই কেন? কা'ব থেকে একটা উত্তর আনেন কুরতুবী। আল্লাহ কুরাইশের সামনে এদের দৃষ্টান্ত রাখলেন, কারণ এদের বাসভূমি ছিল কাছে, আর কুরাইশের মনে এরা ছিল বিরাট কিছু। এরপর আসে ফলাফল। অপরাধী ছিল বলে আল্লাহ যখন এদের আর এদের আগের লোকদের ধ্বংস করলেন, তখন দুর্বল হাত আর অল্প জনবল নিয়ে যে একই অপরাধ করে, সে ধ্বংসের আরও কাছে। এ বর্ণনা মতে দৃষ্টান্তটা বেছে নেওয়াই হয়েছে যেন মনে গিয়ে লাগে। তা এসেছে কাছের দেশ থেকে, এমন এক জাতির কাছ থেকে যাদের কুরাইশ বড় চোখে দেখত।"
+          },
+          {
+            "en": "Ibn Kathir adds two more points of likeness. One is descent: those were Arabs of the line of Qahtan, as these were Arabs of the line of 'Adnan. The other is the denial. He sets the people of Tubba' beside idolaters who denied the raising, and that is what the Makkans had just said aloud in 44:35. So this could hardly be waved away as a foreign tale. On his comparison the same denial had been heard before, from people they knew of, and those people were gone.",
+            "bn": "ইবন কাসীর আরও দুটি মিল দেখান। একটা বংশের: ওরা ছিল কাহতানের ধারার আরব, যেমন এরা ছিল আদনানের ধারার আরব। অন্যটা অস্বীকারের। পুনরুত্থান অস্বীকার করা মুশরিকদের পাশেই তিনি তুব্বার সম্প্রদায়কে রাখেন। মক্কার লোকেরা ৪৪:৩৫ আয়াতে এইমাত্র ঠিক সেই অস্বীকারই মুখে এনেছে। তাই ভিনদেশি গল্প বলে এটা উড়িয়ে দেওয়ার উপায় ছিল না। তাঁর তুলনা মতে একই অস্বীকার আগেও শোনা গেছে, এমন মানুষদের মুখে যাদের নাম তারা জানত। আর সেই মানুষেরা এখন নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Royal Title, One Known Man",
+          "bn": "রাজার উপাধি, চেনা এক মানুষ"
+        },
+        "p": [
+          {
+            "en": "Who was Tubba'? The reflection on 50:14 asks whether the word is a name or a title. It also notes that the messenger sent to his people is left unnamed, and that the blame falls on them, not on him. On this verse Ibn Kathir explains the title by its neighbours: Himyar called every king of theirs Tubba', as the king of Persia was called Kisra and the king of the Romans Qaysar. Al-Qurtubi makes the same comparison, and relays from Abu 'Ubayda that each was called Tubba' because he followed the one before him.",
+            "bn": "তুব্বা কে ছিলেন? শব্দটা নাম না উপাধি, সে আলোচনা আছে ৫০:১৪ আয়াতের পাতায়। সেখানে আরও আছে, তাঁর জাতির কাছে পাঠানো রাসূলের নাম বলা হয়নি, আর নিন্দাটা পড়েছে জাতির উপর, তাঁর উপর নয়। এ আয়াতে এসে ইবন কাসীর উপাধিটা বোঝান পাশের দেশের উদাহরণ দিয়ে। হিময়ার গোত্র তাদের প্রত্যেক রাজাকে ডাকত তুব্বা, যেমন পারস্যের রাজাকে বলা হতো কিসরা আর রোমের রাজাকে কায়সার। একই তুলনা কুরতুবীও দেন। আবু উবায়দা থেকে তিনি আনেন, প্রত্যেকে আগের জনের পেছনে পেছনে আসতেন, অনুসরণ করতেন, তাই এ নাম।"
+          },
+          {
+            "en": "Yet al-Qurtubi does not stop at the title. What appears from the verses, he writes, is that Allah meant one of these kings, whom the Arabs knew by this name better than they knew any other. He takes him, adding that Allah knows best, to be Abu Karib, who covered the Ka'ba. As'ad Abu Karib is also the name in a report al-Baghawi gives from Ibn 'Abbas, and Ibn Kathir has nearly the same. Then comes another dispute in al-Qurtubi: Ibn 'Abbas said Tubba' was a prophet, Ka'b that he was one of the kings. The verse names only his people, and this page settles neither question.",
+            "bn": "তবে কুরতুবী উপাধিতেই থামেন না। তিনি লেখেন, আয়াতগুলো থেকে যা বোঝা যায়, আল্লাহ এই রাজাদের একজনকেই বুঝিয়েছেন, আর আরবরা এ নামে তাঁকেই সবচেয়ে বেশি চিনত। আল্লাহই ভালো জানেন বলে তিনি মত দেন, ইনি আবু কারিব, যিনি কাবায় গিলাফ পরিয়েছিলেন। ইবন আব্বাস (রাঃ) থেকে বাগাভীর আনা এক বর্ণনায়ও নামটা আসআদ আবু কারিব। ইবন কাসীরের দেওয়া নামও প্রায় একই। এরপর কুরতুবী আরেকটা মতভেদ জানান। ইবন আব্বাস (রাঃ) বলেছেন, তুব্বা ছিলেন নবী। কা'ব বলেছেন, তিনি রাজাদের একজন। আয়াত শুধু তাঁর জাতির কথা বলে। এ পাতাও দুই প্রশ্নের কোনোটির মীমাংসা করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Madinah Spared, the Ka'ba Covered",
+          "bn": "মদীনা রক্ষা পেল, কাবা পেল গিলাফ"
+        },
+        "p": [
+          {
+            "en": "Long reports gather around this king. In Ibn Kathir's telling he marched out of Yemen and came by Madinah, in the days before Islam, meaning to fight its people. They fought him by day and fed him as a guest by night, until he was ashamed and held back. Two rabbis told him he had no way to this town, since a prophet would migrate there. He turned away and took them along. At Makkah he meant to pull down the Ka'ba, and they stopped him again, telling him how great the House was. He honoured it, walked around it and covered it.",
+            "bn": "এ রাজাকে ঘিরে লম্বা লম্বা বর্ণনা আছে। ইবন কাসীর যেভাবে বলেন, তিনি ইয়ামান থেকে বাহিনী নিয়ে বেরিয়ে জাহেলি যুগে মদীনার পাশ দিয়ে যাচ্ছিলেন। ইচ্ছা ছিল সেখানকার লোকদের সঙ্গে লড়বেন। দিনে তারা তাঁর সঙ্গে লড়ত, আর রাতে মেহমান হিসেবে খাওয়াত। শেষে তিনি লজ্জা পেয়ে থেমে যান। দুজন ইহুদি আলেম তাঁকে জানান, এ শহরের উপর তাঁর কোনো জোর চলবে না, কারণ এক নবী এখানে হিজরত করে আসবেন। তিনি ফিরে যান, সঙ্গে নেন ওই দুজনকে। মক্কায় এসে কাবা ভাঙতে চাইলে তাঁরা আবার তাঁকে থামান, বোঝান এ ঘর কত মহান। তখন তিনি ঘরটিকে সম্মান করেন, তাওয়াফ করেন, গিলাফ পরান।"
+          },
+          {
+            "en": "Al-Baghawi's version is longer, and he credits it to Ibn Ishaq and others. That Tubba' covered the House is also the word of Sa'id ibn Jubayr, in at-Tabari and al-Baghawi. Elsewhere the reports pull apart. At-Tabari has from Qatada, who says only that it was mentioned to them, that this king came to Samarqand and razed it; al-Baghawi has from Qatada that he built it. None of these accounts is traced to the Prophet ﷺ in the commentaries read here. They are what early scholars passed on, and the verse's warning does not lean on them.",
+            "bn": "বাগাভীর বর্ণনা আরও দীর্ঘ, আর তিনি তা আনেন ইবন ইসহাক ও অন্যদের বরাতে। তুব্বা যে কাবায় গিলাফ পরিয়েছিলেন, এ কথা সাঈদ ইবন জুবাইরও বলেছেন, আছে তাবারী ও বাগাভীতে। অন্য জায়গায় বর্ণনাগুলো মেলে না। তাবারী কাতাদা থেকে আনেন, এই রাজা সমরকন্দে গিয়ে তা গুঁড়িয়ে দেন। কাতাদা নিজে শুধু বলেন, আমাদের কাছে এমনটা বলা হয়েছে। অথচ বাগাভীতে সেই কাতাদা থেকেই আছে, তিনি সমরকন্দ গড়েছিলেন। এখানে পড়া তাফসীরগুলোতে এসব কাহিনির কোনোটির সূত্র নবী ﷺ পর্যন্ত পৌঁছায়নি। আগের যুগের আলেমরা যা শুনে এসেছেন, এ তা-ই। আয়াতের সতর্কবাণী এর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Careful Words About a King",
+          "bn": "এক রাজাকে নিয়ে সংযত কথা"
+        },
+        "p": [
+          {
+            "en": "The early voices are careful about the man himself. At-Tabari and al-Baghawi both give the saying of 'A'isha (RA): do not revile Tubba', for he was a righteous man. It is her own word, and at-Tabari brings it through Qatada. At-Tabari also reports that Sa'id ibn Jubayr forbade reviling him, and that Ka'b used to say he was described as a righteous man is described. The verse tells of a people destroyed and says nothing against the king it names them by, and these speakers kept to the same line.",
+            "bn": "মানুষটিকে নিয়ে প্রথম যুগের মানুষেরা কথা বলেন সাবধানে। তাবারী ও বাগাভী দুজনেই আয়েশা (রাঃ)-এর উক্তি আনেন: তুব্বাকে গালি দিয়ো না, তিনি ছিলেন একজন নেককার মানুষ। এটা তাঁর নিজের কথা, তাবারীতে এসেছে কাতাদার সূত্রে। তাবারী আরও জানান, সাঈদ ইবন জুবাইর তাঁকে গালি দিতে নিষেধ করতেন। আর কা'ব বলতেন, তাঁর বর্ণনা এসেছে একজন নেককার মানুষের বর্ণনার মতো। আয়াত একটি জাতির ধ্বংসের কথা বলে। যে রাজার নামে তাদের পরিচয়, তাঁর বিরুদ্ধে কিছু বলে না। এই মানুষেরাও সেই সীমাটা মেনে চলেছেন।"
+          },
+          {
+            "en": "Narrations attributed to the Prophet ﷺ about Tubba' are mentioned here too. One, on how he should be spoken of, is relayed by Ahmad from Sahl ibn Sa'd through Ibn Lahi'a, and by at-Tabarani from Ibn 'Abbas. Another, on whether he was a prophet, is relayed by 'Abd ar-Razzaq from Abu Hurayrah. A third, on his standing, is in Sunan Abi Dawud (4674), with no grading shown. None comes with its collector's grading in the texts read here, so they are mentioned without being quoted, and nothing on this page is built on them.",
+            "bn": "তুব্বা সম্পর্কে নবী ﷺ-এর নামে কয়েকটি বর্ণনাও এখানে উল্লেখ করা হয়। একটির বিষয় তাঁকে নিয়ে কীভাবে কথা বলা উচিত। আহমাদ তা এনেছেন সাহল ইবন সা'দ (রাঃ) থেকে, ইবন লাহীআর সূত্রে, আর তাবারানী এনেছেন ইবন আব্বাস (রাঃ) থেকে। আরেকটির বিষয় তিনি নবী ছিলেন কি না। আবদুর রাযযাক তা এনেছেন আবু হুরায়রা (রাঃ) থেকে। তৃতীয়টি তাঁর অবস্থান নিয়ে, আছে সুনানে আবু দাউদে (৪৬৭৪), সেখানে কোনো মান দেখানো নেই। এখানে পড়া লেখাগুলোতে কোনোটির সঙ্গেই সংকলকের দেওয়া মান পাওয়া যায়নি। তাই শুধু উল্লেখ করা হলো, উদ্ধৃত করা হলো না। এ পাতার কোনো কথাও এগুলোর উপর দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Once the King Was Gone",
+          "bn": "রাজা চলে যাওয়ার পর"
+        },
+        "p": [
+          {
+            "en": "What had his people done? The verse says only that they were criminals. Ibn Kathir takes them to be Saba', the people of the surah of that name, their land ruined and themselves scattered. In his account they accepted the king's faith, the religion of Musa (AS), at his hands; when he died they went back to worshipping idols and fire, and Allah punished them. Al-Baghawi opens differently: the king called his people to Islam and they denied him, though the long report he brings ends with Himyar accepting it. Both accounts are left standing. The flood on Saba' is treated at 34:16; their scattering is in 34:19.",
+            "bn": "তাঁর জাতি কী করেছিল? আয়াত শুধু বলে, তারা ছিল অপরাধী। ইবন কাসীরের মতে এরাই সাবা, যাদের নামে একটি সূরা আছে। তাদের দেশ বিরান হয়েছে, তারা নিজেরা ছড়িয়ে ছিটিয়ে গেছে। তাঁর বর্ণনায়, রাজার হাতেই তারা রাজার দ্বীন, মূসা (আঃ)-এর দ্বীন, কবুল করেছিল। রাজা মারা গেলে আবার মূর্তি আর আগুনের পূজায় ফিরে যায়, তখন আল্লাহ তাদের শাস্তি দেন। বাগাভী শুরু করেন অন্য কথা দিয়ে: রাজা জাতিকে ইসলামের দিকে ডেকেছিলেন, আর তারা তাঁকে অস্বীকার করেছিল। তবে তাঁর আনা লম্বা বর্ণনাটির শেষে হিময়ার তা মেনে নেয়। দুটি বর্ণনা পাশাপাশিই থাকল। সাবার উপর পাঠানো বন্যার কথা আছে ৩৪:১৬ আয়াতের আলোচনায়, আর তাদের ছড়িয়ে পড়ার কথা এসেছে ৩৪:১৯ আয়াতে।"
+          },
+          {
+            "en": "Taken only as his account, Ibn Kathir's version carries a quiet warning. A whole people believed while the believer on the throne was alive, and when he died the old fires were lit again. Faith borrowed from a strong person lasts as long as that person does. The Makkans leaned on others in a different way: they would not believe until their dead fathers were brought back to them. In both cases, what someone else did or failed to do stood in the place where a person's own answer to Allah should have been.",
+            "bn": "শুধু তাঁর বর্ণনা হিসেবে নিলেও ইবন কাসীরের কথায় একটা নীরব সতর্কতা আছে। সিংহাসনে যতদিন ঈমানদার রাজা ছিলেন, গোটা জাতি ততদিন ঈমানদার। তিনি মারা যেতেই পুরনো আগুন আবার জ্বলে উঠল। শক্ত কোনো মানুষের কাছ থেকে ধার করা ঈমান ততদিনই টেকে, যতদিন সেই মানুষটা থাকে। মক্কার লোকেরা অন্যের উপর ভর দিয়েছিল আরেকভাবে। মৃত বাপ-দাদাদের ফিরিয়ে না আনলে তারা মানবে না। দুই জায়গাতেই আল্লাহকে নিজের যে জবাব দেওয়ার কথা, তার জায়গা দখল করে আছে অন্য কারও করা বা না-করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reason Is Kept for Last",
+          "bn": "কারণটা এল সবার শেষে"
+        },
+        "p": [
+          {
+            "en": "The question does not stop at one people. Walladhina min qablihim, and those before them: at-Tabari explains, from the nations that disbelieved in their Lord, and al-Baghawi agrees. The verse gives no names, no number and no land. Al-Qurtubi parses the phrase in several ways, either joined to the people of Tubba' or opening a statement of its own whose news is We destroyed them. The sense he draws is an argument: will you not take heed, that as We were able to destroy those mentioned, We are able to destroy the idolaters?",
+            "bn": "প্রশ্নটা একটি জাতিতে থেমে যায় না। ওয়াল্লাযীনা মিন কাবলিহিম, আর তাদের আগের লোকেরা। তাবারী বুঝিয়ে দেন, এরা সেইসব জাতি যারা নিজেদের রবকে অস্বীকার করেছিল। বাগাভীও তা-ই বলেন। আয়াতে কোনো নাম নেই, সংখ্যা নেই, দেশের কথাও নেই। কুরতুবী বাক্যাংশটির গঠন কয়েকভাবে দেখান: হয় এটা তুব্বার সম্প্রদায়ের সঙ্গে জোড়া, নয়তো এখান থেকেই নতুন কথা শুরু, যার খবর হলো 'আমি তাদের ধ্বংস করেছি'। এ থেকে তিনি যে অর্থ বের করেন, তা একটা যুক্তি: তোমরা কি শিক্ষা নেবে না যে, যাদের কথা বলা হলো তাদের ধ্বংস করতে আমি যেমন সক্ষম, মুশরিকদের ধ্বংস করতেও তেমনি সক্ষম?"
+          },
+          {
+            "en": "Then the sentence gives its ground, innahum kanu mujrimin. At-Tabari reads it plainly: We destroyed them only for their crime and their disbelief in their Lord. The Muyassar names the same two things. No other cause is offered. The verse does not say they fell for their land, their descent, their wealth or their king. That matters for the question it began with. If crime is what brought them down, then being better could only have meant leaving the crime, and those who were listening in Makkah could still do that.",
+            "bn": "এরপর বাক্যটি ভিত্তিটা জানায়, ইন্নাহুম কানূ মুজরিমীন। তাবারী সরল অর্থই নেন: আমি তাদের ধ্বংস করেছি কেবল তাদের অপরাধ আর রবকে অস্বীকার করার কারণে। মুয়াসসারও এ দুটি কথাই বলে। আর কোনো কারণ দেখানো হয়নি। দেশ, বংশ, সম্পদ বা রাজার কারণে তারা শেষ হয়েছে, আয়াত এমন বলে না। শুরুর প্রশ্নটার জন্য এ কথা জরুরি। অপরাধই যদি তাদের ডুবিয়ে থাকে, তবে তাদের চেয়ে ভালো হওয়ার একটাই মানে হতে পারত, অপরাধ ছেড়ে দেওয়া। মক্কায় বসে যারা শুনছিল, তাদের হাতে সে সুযোগ তখনো ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Exception We Think We Are",
+          "bn": "নিজেকে আলাদা ভাবার অভ্যাস"
+        },
+        "p": [
+          {
+            "en": "One thing needs saying plainly. The verse describes what it describes: a people long gone, the nations before them, and the deniers in Makkah who heard the question. It licenses nothing against any living person or community, whatever their land, their family or their faith. No one alive belongs to the people of Tubba' in this verse, and when disaster strikes a people now, nothing here allows us to call them criminals. Allah knew those nations and named their crime Himself. We have been given no such knowledge about our neighbours.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াত যাদের কথা বলে, শুধু তাদের কথাই বলে: বহু আগে শেষ হয়ে যাওয়া এক জাতি, তাদের আগের জাতিগুলো, আর মক্কার সেই অস্বীকারকারীরা যারা প্রশ্নটা শুনেছিল। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না, তাদের দেশ, বংশ বা ধর্ম যা-ই হোক। আজ বেঁচে আছে এমন কেউ এ আয়াতের তুব্বার সম্প্রদায়ের অংশ নয়। এখন কোনো জাতির উপর বিপদ নেমে এলে তাদের অপরাধী বলার সুযোগও এখানে নেই। ওই জাতিগুলোকে আল্লাহ জানতেন, তাদের অপরাধের কথা তিনি নিজে জানিয়েছেন। প্রতিবেশীর ব্যাপারে তেমন কোনো জ্ঞান আমাদের দেওয়া হয়নি।"
+          },
+          {
+            "en": "What remains for us is the question. Most of us keep an unspoken list of reasons why old warnings are about other people: we know more, we live better, we were born into the right home. The verse asks what such a list is worth. Strength, wealth, numbers and safety were all weighed by the commentators, and none of them held anything back when the time came. So the question can be turned on ourselves while there is time: what did they refuse to give up that I have given up? An honest answer to that is worth more than the whole list.",
+            "bn": "আমাদের জন্য থেকে যায় প্রশ্নটা। পুরনো সতর্কবাণী কেন অন্যদের জন্য, আমাদের জন্য নয়, তার একটা না-বলা তালিকা অনেকেরই মনে থাকে। আমরা বেশি জানি, ভালো আছি, ঠিক ঘরে জন্মেছি। আয়াত জিজ্ঞেস করে, এ তালিকার দাম কতটুকু? শক্তি, সম্পদ, জনবল, নিরাপত্তা, তাফসীরকারেরা সবই মেপে দেখেছেন। সময় যখন এল, কোনোটাই কিছু ঠেকাতে পারেনি। তাই সময় থাকতে প্রশ্নটা নিজের দিকে ঘোরানো যায়: ওরা যা ছাড়তে রাজি হয়নি, আমি কি তা ছেড়েছি? এর একটা সৎ উত্তরের দাম গোটা তালিকার চেয়ে বেশি।"
+          }
+        ]
+      }
+    ]
+  },
   "44:38": {
     "sections": [
       {
