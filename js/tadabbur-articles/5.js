@@ -2723,6 +2723,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Crow Sent to Teach",
+          "bn": "শেখাতে এল এক কাক"
+        },
+        "p": [
+          {
+            "en": "Fa-ba'atha Allahu ghuraban yabhathu fil-ard: then Allah sent a crow, digging in the earth. The killing was told in 5:30, a verse of nine words, and it ended with the killer among the losers. This verse stays with him beside the body. The commentators call the two brothers Qabil and Habil, names that come from reports; the verse names neither. It gives the next move to a bird.",
+            "bn": "ফাবাআসাল্লাহু গুরাবান ইয়াবহাসু ফিল আরদ: তারপর আল্লাহ একটা কাক পাঠালেন, সে মাটি খুঁড়ছিল। খুনের কথা বলা হয়ে গেছে ৫:৩০ আয়াতে, মাত্র ৯টি শব্দে, আর তা শেষ হয়েছে খুনিকে ক্ষতিগ্রস্তদের দলে রেখে। এ আয়াত তাকে ছেড়ে যায় না, দাঁড়িয়ে থাকে লাশের পাশে। তাফসীরকারেরা দুই ভাইকে ডাকেন কাবিল আর হাবিল নামে। নাম দুটো এসেছে বর্ণনা থেকে, আয়াতে কারও নাম নেই। এর পরের কাজটা আয়াত তুলে দেয় একটা পাখির হাতে।"
+          },
+          {
+            "en": "At-Tabari explains the sending as Allah stirring up a crow for the killer, since he did not know what to do with his slain brother. Yabhathu, he says, means that it digs in the ground and throws up the soil. Al-Qurtubi pictures the beak searching through the dust and turning it over, and adds that Surat Bara'ah was given a name from this same verb, because it searched out the hypocrites. Then comes the purpose: li-yuriyahu, to show him how to cover his brother.",
+            "bn": "তাবারী বলেন, পাঠানোর মানে আল্লাহ খুনির জন্য একটা কাক এনে হাজির করলেন, কারণ নিহত ভাইকে নিয়ে কী করবে তা সে জানত না। ইয়াবহাসু মানে সে মাটি খোঁড়ে আর ধুলো তুলে ফেলে। কুরতুবীর ছবিতে কাকটা ঠোঁট দিয়ে মাটি ঘেঁটে উল্টে দিচ্ছে। তিনি আরও জানান, সূরা বারাআতের একটা নাম এসেছে এই ক্রিয়া থেকেই, কারণ সূরাটি মুনাফিকদের খুঁজে বের করেছে। এরপর আসে উদ্দেশ্য: লিইউরিয়াহু, যাতে তাকে দেখানো যায় ভাইকে কীভাবে ঢাকতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Did He See?",
+          "bn": "সে কী দেখেছিল?"
+        },
+        "p": [
+          {
+            "en": "The verse mentions one crow and its digging. What was it digging for? At-Tabari says something has been left out because the wording already points to it: the crow showed him by digging in the ground for another crow, a dead one, and covering it there. Al-Muyassar and as-Sa'di read it the same way, a crow digging to bury a dead crow. How that second crow came to be dead is where the early reports part.",
+            "bn": "আয়াতে আছে একটা কাক আর তার মাটি খোঁড়ার কথা। কিসের জন্য খুঁড়ছিল? তাবারী বলেন, এখানে কিছু কথা উহ্য আছে, কারণ বাক্য থেকেই তা বোঝা যায়। কাকটা তাকে দেখিয়েছিল আরেকটা মরা কাকের জন্য মাটি খুঁড়ে, আর সেখানে তাকে ঢেকে দিয়ে। মুয়াসসার আর সা'দীও এভাবেই পড়েন: এক কাক খুঁড়ছে আরেক মরা কাককে দাফন করতে। দ্বিতীয় কাকটা মরল কীভাবে, প্রথম যুগের বর্ণনাগুলো আলাদা হয় সেখানে।"
+          },
+          {
+            "en": "In one account two crows fought, one killed the other, then dug for it and threw earth over it. At-Tabari carries this through as-Suddi's chains to Ibn 'Abbas, 'Abdullah and some of the Companions, also from Qatada, and in one report from Mujahid. In the other account a living crow came to a dead one and covered it with soil. That is given from Ibn 'Abbas, in a report through 'Ali ibn Abi Talha among others, from ad-Dahhak and Abu Malik, and in two more reports from Mujahid.",
+            "bn": "এক বর্ণনায় দুটো কাক লড়াই করে, একটা অন্যটাকে মেরে ফেলে, তারপর তার জন্য গর্ত খুঁড়ে উপরে মাটি ছিটিয়ে দেয়। তাবারী এটা এনেছেন সুদ্দীর সনদে, ইবন আব্বাস (রাঃ), আবদুল্লাহ (রাঃ) ও কয়েকজন সাহাবি থেকে। কাতাদা থেকেও এনেছেন, আর মুজাহিদের একটি বর্ণনায়ও তা আছে। অন্য বর্ণনায় জীবিত এক কাক এল মরা এক কাকের কাছে, এসে তাকে মাটি দিয়ে ঢেকে দিল। এ কথা এসেছে ইবন আব্বাস (রাঃ) থেকে, যার একটি সূত্র আলী ইবন আবী তালহা। এসেছে দাহহাক ও আবু মালিক থেকে, আর মুজাহিদের আরও দুটি বর্ণনায়।"
+          },
+          {
+            "en": "Al-Qurtubi records a third picture, under the words it is said: the crow was scratching earth over its food, to hide it until it was needed, as crows do, and the killer took the hint and covered his brother. The verse settles none of these. It gives what its purpose needs: a crow, the earth, the digging, and a man who understood what he was being shown.",
+            "bn": "'বলা হয়' কথাটি দিয়ে কুরতুবী তৃতীয় একটা ছবি আনেন। কাকটা নিজের খাবারের উপর মাটি টানছিল, দরকারের সময় পর্যন্ত লুকিয়ে রাখতে, যেমনটা কাকের স্বভাব। তা দেখেই খুনির মাথায় এল, ভাইকেও ঢেকে দেওয়া যায়। আয়াত এর কোনোটাকেই চূড়ান্ত করে না। উদ্দেশ্যের জন্য যেটুকু লাগে, সেটুকুই দেয়: একটা কাক, মাটি, খোঁড়া, আর এমন এক মানুষ যে বুঝেছিল তাকে কী দেখানো হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Did He Know of Graves?",
+          "bn": "কবরের কথা কি সে জানত?"
+        },
+        "p": [
+          {
+            "en": "Why did he need showing? As-Sa'di says he did not know what to do with his brother, who was the first of Adam's children to die. Ibn Ishaq relays the same from some people versed in the first scripture, and al-Qurtubi calls it the apparent sense of the verse: Habil died first, so the practice of covering the dead was unknown. At-Tabari uses that ignorance as evidence about who the two brothers were, a question the article on 5:27 takes up.",
+            "bn": "তাকে দেখাতে হলো কেন? সা'দী বলেন, ভাইকে নিয়ে কী করবে সে জানত না, কারণ আদম-সন্তানদের মধ্যে তিনিই প্রথম মারা যান। ইবন ইসহাক প্রথম কিতাবের কিছু জ্ঞানী লোকের সূত্রে একই কথা আনেন। কুরতুবী একে বলেন আয়াতের বাহ্যিক অর্থ: হাবিলই প্রথম মৃত, তাই মৃতকে ঢেকে দেওয়ার রীতি তখনো কারও জানা ছিল না। এই না-জানাটাকে তাবারী প্রমাণ বানান দুই ভাই আসলে কারা ছিল সেই প্রশ্নে, যার আলোচনা আছে ৫:২৭ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Some held otherwise, al-Qurtubi reports. The killer knew about burial and left his brother in the open out of contempt for him. Allah then sent a crow to scratch earth over Habil himself, and the cry that follows came when the killer saw how Allah had honoured him. In the first reading the crow teaches a man who does not know; in the second it shames a man who does. Both are on record, and this page does not choose between them.",
+            "bn": "কুরতুবী জানান, একদল লোকের মত অন্যরকম। খুনি দাফনের কথা জানত, তবু তাচ্ছিল্য করে ভাইকে খোলা জায়গায় ফেলে রেখেছিল। আল্লাহ তখন কাক পাঠালেন, যে হাবিলের উপরেই মাটি টেনে দিল। পরের আর্তনাদটা এল তখন, যখন খুনি দেখল আল্লাহ তাঁকে কতটা সম্মান দিয়েছেন। প্রথম পাঠে কাক শেখায় এক অজানা মানুষকে, দ্বিতীয় পাঠে লজ্জা দেয় এমন একজনকে যে জানত। দুটো মতই লেখা আছে, এ লেখা কোনোটা বেছে নিচ্ছে না।"
+          },
+          {
+            "en": "Reports also say he carried the body before he buried it: for a year, according to ad-Dahhak from Ibn 'Abbas, and Malik as al-Qurtubi cites him; for a hundred years, according to Mujahid; until it began to smell, according to 'Atiyya. These stand beside the verse and are not part of it, and the year and the hundred years cannot both be right. What they share is a man who could not put down what he had done.",
+            "bn": "কিছু বর্ণনায় আছে, দাফনের আগে সে লাশ বয়ে বেড়িয়েছে। দাহহাক ইবন আব্বাস (রাঃ) থেকে বলেন এক বছর, কুরতুবীর উদ্ধৃতিতে মালিকও তা-ই বলেন। মুজাহিদ বলেন একশো বছর। আতিয়্যা বলেন, গন্ধ ছড়ানো পর্যন্ত। এসব আয়াতের পাশের বর্ণনা, আয়াতের অংশ নয়। আর এক বছর ও একশো বছর দুটোই তো একসঙ্গে ঠিক হতে পারে না। তবে সবগুলোতে একই মানুষকে দেখা যায়, নিজের কাজের বোঝা যে নামিয়ে রাখতে পারছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word Saw'ah",
+          "bn": "সাওআহ শব্দের দুই অর্থ"
+        },
+        "p": [
+          {
+            "en": "What must he cover? The verse says saw'ata akhihi, his brother's saw'ah, and then he repeats the word himself. At-Tabari takes it as the corpse and says that is its more likely sense here, the sense the interpreters gave, though he allows that the private parts could be meant. Al-Baghawi also gives the corpse, then adds, under the words it is said, that it means his nakedness, because he had been stripped of his clothes.",
+            "bn": "কী ঢাকতে হবে তাকে? আয়াত বলে সাওআতা আখীহি, তার ভাইয়ের সাওআহ। তারপর শব্দটা সে নিজের মুখেও বলে। তাবারী এর অর্থ করেন লাশ। তাঁর মতে এখানে এই অর্থটাই বেশি জোরালো, তাফসীরবিদরাও তা-ই বলেছেন। তবে লজ্জাস্থান বোঝানোর সম্ভাবনাও তিনি রাখেন। বাগাভীও প্রথমে বলেন লাশ, তারপর 'বলা হয়' দিয়ে যোগ করেন, এর মানে তাঁর সতর, কারণ তাঁর গায়ের কাপড় খুলে নেওয়া হয়েছিল।"
+          },
+          {
+            "en": "As-Sa'di brings the two senses together. Saw'ah is the brother's body, he says, because the body of a dead person becomes 'awrah, something to be covered. Al-Muyassar uses that word as well: have I failed to do as this crow did, and cover my brother's 'awrah? Read this way, covering the dead is about dignity. The living can cover themselves. The dead cannot, so someone must do it for them, and here that someone is the man who killed him.",
+            "bn": "সা'দী দুই অর্থকে এক জায়গায় আনেন। সাওআহ মানে ভাইয়ের শরীর, কারণ মৃত মানুষের গোটা শরীরই সতর হয়ে যায়, যা ঢেকে রাখতে হয়। মুয়াসসারও এই শব্দই ব্যবহার করে: এই কাক যা করল, আমি কি তা করতে পারলাম না, ভাইয়ের সতরটা ঢাকতে? এভাবে পড়লে মৃতকে ঢেকে দেওয়া সম্মানের প্রশ্ন। জীবিত মানুষ নিজেকে নিজেই ঢাকে। মৃত তা পারে না, তাই কাউকে না কাউকে তা করে দিতে হয়। আর এখানে সেই কেউ হলো তার নিজের খুনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Outdone by a Bird",
+          "bn": "একটা পাখির কাছে হার"
+        },
+        "p": [
+          {
+            "en": "Ya waylata: woe to me. Al-Baghawi calls it a word of grief. Al-Qurtubi gives, from Sibawayh, that the Arabs call it out at the moment of ruin, and explains its form: it was ya waylati, and the final ya was changed to an alif. After the cry comes a question, a-'ajaztu, have I been unable to be like this crow? Al-Muyassar hears astonishment in it.",
+            "bn": "ইয়া ওয়াইলাতা: হায় আমার ধ্বংস! বাগাভী একে বলেন আফসোসের শব্দ। কুরতুবী সীবাওয়াইহ থেকে জানান, ধ্বংসের মুখে পড়লে আরবরা এভাবে ডেকে ওঠে। শব্দের গঠনও তিনি বুঝিয়ে দেন: মূলে ছিল ইয়া ওয়াইলাতী, শেষের ইয়া বদলে আলিফ হয়েছে। আর্তনাদের পরেই আসে প্রশ্ন, আআজাযতু, আমি কি এই কাকটার মতো হতেও অক্ষম হলাম? মুয়াসসার এতে শোনে বিস্ময়।"
+          },
+          {
+            "en": "Al-Baghawi passes on a reading of what struck him. When he saw the crow bury, he realised that it knew more than he did and that what he had done was ignorance, so he regretted and grieved. A man whose soul had talked him into taking a life measures himself against a bird and falls short. It had covered its dead. He had left his brother lying there.",
+            "bn": "কী তাকে নাড়া দিয়েছিল, সে বিষয়ে বাগাভী একটা মত পৌঁছে দেন। কাককে দাফন করতে দেখে সে বুঝল, কাকটা তার চেয়ে বেশি জানে, আর সে যা করেছে তা ছিল মূর্খতা। তাই সে অনুতপ্ত হলো, আফসোস করল। যে মানুষ মনের ফুসলানিতে একটা প্রাণ নিয়েছে, সে নিজেকে মাপছে একটা পাখির সঙ্গে, আর পিছিয়ে পড়ছে। পাখিটা তার মৃতকে ঢেকে দিয়েছে। সে নিজের ভাইকে ফেলে রেখেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Among the Regretful, Over What?",
+          "bn": "অনুতপ্ত, কিন্তু কিসের জন্য?"
+        },
+        "p": [
+          {
+            "en": "Fa-asbaha mina n-nadimin: and he became one of the regretful. The sentence has the shape of the end of 5:30, and he became one of the losers. First loss, then regret. But regret over what? The verse does not say, and the commentators divide. At-Tabari reads it directly: he regretted the disobedience to Allah that he had fallen into by killing his brother. 'Atiyya, in at-Tabari's report, puts the regret right at the killing: when he had killed him he regretted, and held him close.",
+            "bn": "ফাআসবাহা মিনান নাদিমীন: আর সে অনুতপ্তদের একজন হয়ে গেল। বাক্যটার গড়ন ৫:৩০ আয়াতের শেষের মতোই, যেখানে সে হয়েছিল ক্ষতিগ্রস্তদের একজন। আগে ক্ষতি, তারপর অনুতাপ। কিন্তু কিসের অনুতাপ? আয়াত তা বলে না, আর এখানেই তাফসীরকারেরা ভাগ হয়ে যান। তাবারী সোজা পড়েন: ভাইকে হত্যা করে সে আল্লাহর যে নাফরমানিতে পড়েছিল, অনুতাপ তারই জন্য। তাবারীর আনা এক বর্ণনায় আতিয়্যা অনুতাপটা রাখেন ঠিক হত্যার পরেই: তাঁকে হত্যা করেই সে অনুতপ্ত হলো, আর তাঁকে বুকে জড়িয়ে রাখল।"
+          },
+          {
+            "en": "Al-Baghawi reads it the other way: he regretted carrying him on his shoulder, not killing him. Or, it is said, he regretted being parted from his brother. Or, it is said, he regretted how little the killing had brought him, since he had angered his parents and gained nothing; it was not regret over the killing or the sin. Al-Qurtubi too reports the view that it was over losing him and not over killing him.",
+            "bn": "বাগাভী পড়েন উল্টো দিক থেকে: অনুতাপ ছিল তাঁকে কাঁধে বয়ে বেড়ানোর জন্য, হত্যার জন্য নয়। অথবা, বলা হয়, ভাইকে হারানোর জন্য। অথবা, বলা হয়, হত্যা করে তার প্রায় কোনো লাভই হয়নি বলে, কারণ সে মা-বাবাকে রাগিয়েছে, অথচ পায়নি কিছুই। হত্যা বা গুনাহর জন্য সে অনুতাপ ছিল না। কুরতুবীও এই মত উল্লেখ করেন যে অনুতাপ ছিল তাঁকে হারানোর জন্য, তাঁকে হত্যার জন্য নয়।"
+          },
+          {
+            "en": "Was it repentance? Al-Qurtubi relays several answers. It was not the regret of repentance; or he did not meet its conditions; or he regretted and it did not last; or regret at that time did not count as repentance. From Ibn 'Abbas he relays that had the regret been over the killing, it would have been repentance. Then he writes that Allah knows best about all of it. Al-Hasan, in Ibn Kathir, says Allah covered him with regret after loss, and al-Muyassar calls the regret a punishment.",
+            "bn": "এ কি তওবা ছিল? কুরতুবী কয়েকটা জবাব তুলে ধরেন। এ তওবার অনুতাপ ছিল না। অথবা সে তওবার শর্ত পূরণ করেনি। অথবা অনুতপ্ত হয়েছিল, কিন্তু তা টেকেনি। অথবা সে সময়ে অনুতাপ তওবা বলে গণ্য হতো না। ইবন আব্বাস (রাঃ) থেকে তিনি আনেন, অনুতাপ যদি হত্যার জন্য হতো, তবে তা তওবাই হতো। তারপর লেখেন, এসবের ব্যাপারে আল্লাহই ভালো জানেন। ইবন কাসীরের উদ্ধৃতিতে হাসান বলেন, আল্লাহ তাকে ক্ষতির পর অনুতাপে ঢেকে দিলেন। আর মুয়াসসার এই অনুতাপকে বলে শাস্তি।"
+          },
+          {
+            "en": "So the regret is certain and its object is not. This page leaves the views side by side, and draws no ruling from them about the repentance of anyone who has killed. As-Sa'di takes from the ending what every reader can use: such is the outcome of sins, regret and loss. For a verse that speaks openly of turning back after a wrong and mending it, the surah has 5:39, a few lines on.",
+            "bn": "তাই অনুতাপটা নিশ্চিত, তার কারণটা নয়। এ লেখা মতগুলোকে পাশাপাশিই রাখছে। যে কাউকে হত্যা করেছে তার তওবা নিয়ে এখান থেকে কোনো বিধান টানছে না। সা'দী আয়াতের শেষটুকু থেকে নেন এমন কথা, যা প্রত্যেক পাঠকের কাজে লাগে: গুনাহর পরিণাম এমনই, অনুতাপ আর ক্ষতি। আর অন্যায়ের পর ফিরে আসা ও তা শুধরে নেওয়ার কথা খোলাখুলি আছে এ সূরাতেই, একটু পরে, ৫:৩৯ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Duty the Living Carry",
+          "bn": "জীবিতদের কাঁধে মৃতের হক"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws out the ruling. Allah sent the crow so that the son of Adam would see how covering is done, and he sets beside it 80:21, then He causes his death and gives him a grave. The crow's act, he says, became a lasting practice among people, a duty on all of them together: when some carry it out, the rest are released. Those nearest in kin have the first claim to it, then the neighbours, then the rest of the Muslims.",
+            "bn": "বিধানের দিকটা খুলে ধরেন কুরতুবী। আল্লাহ কাক পাঠিয়েছিলেন যাতে আদমের পুত্র দেখে নেয় কীভাবে ঢাকতে হয়। পাশে তিনি রাখেন ৮০:২১ আয়াত, তারপর তিনি তার মৃত্যু ঘটান এবং তাকে কবর দেন। তাঁর কথায়, কাকের কাজটা মানুষের মধ্যে স্থায়ী রীতি হয়ে গেল। এটা সবার উপর সম্মিলিত ফরজ, কয়েকজন আদায় করলে বাকিরা দায়মুক্ত। এতে সবার আগে হক নিকট আত্মীয়দের, তারপর প্রতিবেশীদের, তারপর বাকি মুসলিমদের।"
+          },
+          {
+            "en": "He holds it recommended that a grave be wide and well made, from a narration of Hisham ibn 'Amir in Ibn Majah (no. 1560), where the Prophet ﷺ orders this; Ibn Majah gives no grading there. Then he describes the lahd, a niche dug in the side of the grave where the soil is firm. The dead person is laid in it, bricks are set over it, and the earth is poured back. The article on 7:180 looks at the word itself.",
+            "bn": "তাঁর মতে কবর প্রশস্ত আর সুন্দর করে করা মুস্তাহাব। দলিল হলো ইবন মাজাহ (নং ১৫৬০)-এ হিশাম ইবন আমির (রাঃ)-এর বর্ণনা, যেখানে নবী ﷺ এর আদেশ দেন। ইবন মাজাহ সেখানে হাদীসটির মান বলেননি। এরপর তিনি লাহদের বর্ণনা দেন: মাটি শক্ত হলে কবরের এক পাশে খোঁড়া খোপ। মৃতকে তাতে শোয়ানো হয়, উপরে ইট বসানো হয়, তারপর মাটি ঢেলে দেওয়া হয়। শব্দটা নিয়ে কথা আছে ৭:১৮০ আয়াতের লেখায়।"
+          },
+          {
+            "en": "For the lahd he cites Muslim. 'Amir ibn Sa'd relates (no. 966) that Sa'd ibn Abi Waqqas said in the illness from which he died: 'Make a lahd for me, and set the bricks upright over me, as was done for the Messenger of Allah ﷺ' (our translation). It is a general narration about burial, not attached to this verse. Still, it shows how far that first lesson travelled: a dying man asks to be laid in the earth, and says how.",
+            "bn": "লাহদের পক্ষে তিনি মুসলিমের বর্ণনা আনেন। আমির ইবন সা'দ বলেন (নং ৯৬৬), সা'দ ইবন আবী ওয়াক্কাস (রাঃ) তাঁর মৃত্যুর অসুখে বলেছিলেন: 'আমার জন্য লাহদ কবর খুঁড়ো, আর আমার উপর ইট খাড়া করে বসিয়ে দিও, যেমন করা হয়েছিল আল্লাহর রাসূল ﷺ-এর বেলায়।' (আমাদের অনুবাদ) বর্ণনাটি দাফন নিয়ে সাধারণ কথা, এ আয়াতের সঙ্গে জোড়া নয়। তবু বোঝা যায়, প্রথম সেই শিক্ষা কত দূর এসেছে। মৃত্যুপথযাত্রী একজন মানুষ মাটিতে শোয়ানোর কথা বলছেন, কীভাবে তা-ও বলে দিচ্ছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After the Earth Is Smoothed",
+          "bn": "মাটি সমান হয়ে যাওয়ার পর"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes the story with a hadith, without naming its collection. At-Tirmidhi records it from Abu Bakrah (no. 2511) and grades it hasan sahih. It is about the two sins that most deserve a punishment hastened in this world besides what is kept for the next: transgression, and cutting the ties of kinship. The article on 10:23 quotes it whole. Both came together, Ibn Kathir says, in what Qabil did.",
+            "bn": "ইবন কাসীর কাহিনি শেষ করেন একটা হাদীস দিয়ে, কোন সংকলনের তা না বলেই। তিরমিযী (নং ২৫১১) এটা আবু বাকরা (রাঃ) থেকে এনেছেন এবং হাসান সহীহ বলেছেন। হাদীসটি দুটি গুনাহ নিয়ে: সীমালঙ্ঘন আর আত্মীয়তার সম্পর্ক ছিন্ন করা। আখিরাতের শাস্তি তো জমা থাকেই, দুনিয়াতেও তাড়াতাড়ি শাস্তি আসার সবচেয়ে বেশি উপযুক্ত এ দুটোই। পুরো হাদীসটি আছে ১০:২৩ আয়াতের লেখায়। ইবন কাসীর বলেন, কাবিলের কাজে দুটোই একসঙ্গে জমা হয়েছিল।"
+          },
+          {
+            "en": "At-Tabari calls the story a parable struck for Adam's children, so that they take after the better brother and not the other. Al-Hasan and Bakr ibn 'Abdullah also raise a report about the two to the Prophet ﷺ, naming no Companion in between, so it is only mentioned here. Ibn Ishaq relays, from the people of the Torah, a dialogue between Allah and the killer after the crime; that too is left as a report from an earlier scripture.",
+            "bn": "তাবারী কাহিনিটাকে বলেন আদম-সন্তানদের জন্য দেওয়া এক দৃষ্টান্ত, যাতে তারা দুজনের মধ্যে ভালো জনের পথ ধরে, অন্যজনের নয়। হাসান আর বকর ইবন আবদুল্লাহও দুই ভাইকে নিয়ে একটা কথা নবী ﷺ পর্যন্ত পৌঁছান, কিন্তু মাঝখানে কোনো সাহাবির নাম বলেন না। তাই এখানে শুধু তার উল্লেখ রইল। ইবন ইসহাক তাওরাতের অনুসারীদের থেকে আনেন খুনের পর আল্লাহ ও খুনির কথোপকথন। সেটাও আগের কিতাবের একটা বর্ণনা হিসেবেই থাকল।"
+          },
+          {
+            "en": "This needs saying plainly. The verse tells what one man saw and felt after one murder. It describes what the text describes and licenses nothing against any living person or community. If anything, it points the other way: the wronged man must not be left lying in the open, and even the one who wronged him is shown how to do right by him.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। একটা খুনের পর একজন মানুষ কী দেখল আর কী অনুভব করল, আয়াত শুধু তা-ই বলে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। বরং ইশারাটা উল্টো দিকে। যার উপর জুলুম হলো, তাঁকে খোলা জায়গায় ফেলে রাখা চলবে না। আর যে জুলুম করল, তাকেও শেখানো হলো কীভাবে তাঁর হক আদায় করতে হয়।"
+          },
+          {
+            "en": "What remains is a question about my own regrets. After I have hurt someone, what exactly am I sorry for: the harm I did, or the weight I now carry, the people I upset, the little I gained? The commentators could not see into that man's heart, so they recorded several answers. I can look into mine. And if a crow could be his teacher, I should not be too proud to learn from whoever is sent to me.",
+            "bn": "শেষে থেকে যায় আমার নিজের অনুতাপ নিয়ে একটা প্রশ্ন। কাউকে কষ্ট দেওয়ার পর আমি ঠিক কিসের জন্য দুঃখিত? যে কষ্ট দিলাম তার জন্য, নাকি এখন যে বোঝা বইছি, যাদের রাগালাম, যেটুকু লাভ হলো না, তার জন্য? তাফসীরকারেরা ওই মানুষটার মনের ভেতর দেখতে পাননি, তাই কয়েকটা জবাব লিখে গেছেন। আমি কিন্তু নিজের মনের ভেতর তাকাতে পারি। আর একটা কাক যদি তার শিক্ষক হতে পারে, তবে আমার কাছে যাকে পাঠানো হয়, তার কাছ থেকে শিখতে আমার অহংকারে বাধা উচিত নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "5:32": {
     "sections": [
       {

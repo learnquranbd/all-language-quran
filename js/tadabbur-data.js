@@ -60553,6 +60553,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Remember what Allah gave you and what you promised Him, and let your heart mean the yes your tongue has said, because He knows what the breast holds.",
     "lessonBn": "আল্লাহ আপনাকে যা দিয়েছেন আর আপনি তাঁকে যে কথা দিয়েছেন, দুটোই মনে রাখুন। মুখের হ্যাঁ যেন মনেরও হ্যাঁ হয়, কারণ বুকের খবর তিনি জানেন।"
+  },
+  "5:31": {
+    "reflectionEn": "He has done what he swore to do, and now his brother's body lies before him, uncovered. Then Allah sends a crow. It digs in the earth, to show the killer how to cover the brother he killed. He cries out: woe to me, could I not even be like this crow? And he became one of the regretful. The verse does not say what he regretted, and that silence turns the question toward me. When I have hurt someone, am I sorry for the harm, or only for the weight of it afterwards? What do I still owe the person I wronged? And would I accept the lesson if it came from someone I look down on?",
+    "reflectionBn": "যা করার কসম খেয়েছিল, তা সে করে ফেলেছে। এখন সামনে পড়ে আছে ভাইয়ের লাশ, ঢাকা হয়নি। তখন আল্লাহ একটা কাক পাঠালেন। কাকটা মাটি খুঁড়ছে, খুনিকে দেখাতে যে নিজের হাতে মারা ভাইকে কীভাবে ঢাকতে হয়। সে চিৎকার করে ওঠে: হায় আমার ধ্বংস, আমি কি এই কাকটার মতোও হতে পারলাম না? তারপর সে অনুতপ্তদের একজন হয়ে গেল। কিসের জন্য অনুতাপ, আয়াত তা বলে না। এই না-বলাটাই প্রশ্নটা আমার দিকে ঘুরিয়ে দেয়। কাউকে কষ্ট দিয়ে আমি কি সেই কষ্টের জন্য দুঃখিত, নাকি শুধু পরে যে ভার বইতে হয় তার জন্য? যার উপর অন্যায় করেছি, তার কাছে আমার কী দেনা রয়ে গেছে? আর যাকে আমি ছোট চোখে দেখি, শিক্ষাটা তার কাছ থেকে এলে কি আমি নেব?",
+    "pointsEn": [
+      "When I think of the last time I hurt someone, what exactly do I regret: the wrong itself, or what it cost me?",
+      "Is there something still owed to a person I wronged that I could do for them this week?",
+      "Who have I refused to learn from because I thought they were beneath me?",
+      "When someone dies, do I turn up, help with the burial, and guard the dignity of a person who can no longer guard it?",
+      "What am I angry enough to do today that I would not know how to live with tomorrow?"
+    ],
+    "pointsBn": [
+      "শেষ যেবার কাউকে কষ্ট দিয়েছি, সেটা মনে পড়লে আসলে কিসের জন্য আফসোস হয়: অন্যায়টার জন্য, নাকি তাতে আমার যা ক্ষতি হলো তার জন্য?",
+      "যার উপর অন্যায় করেছি, তার কোন হকটা এখনো বাকি, যা এ সপ্তাহেই আদায় করতে পারি?",
+      "কাকে ছোট ভেবে তার কাছ থেকে শিখতে রাজি হইনি?",
+      "কেউ মারা গেলে আমি কি হাজির হই, দাফনে হাত লাগাই, আর যে নিজের সম্মান আর রক্ষা করতে পারে না তার সম্মান রক্ষা করি?",
+      "আজ রাগের মাথায় এমন কী করে ফেলতে পারি, যা নিয়ে কাল কীভাবে বাঁচব তা আমার জানা নেই?"
+    ],
+    "lessonEn": "Let regret reach the wrong itself, not only its weight: turn back to Allah, give what is still owed to the one you hurt, and take the lesson humbly, whoever brings it.",
+    "lessonBn": "অনুতাপ যেন শুধু বোঝার ভারে নয়, অন্যায়টার জন্যই হয়: আল্লাহর দিকে ফিরুন, যাকে কষ্ট দিয়েছেন তার হক আদায় করুন, আর শিক্ষা যার হাতেই আসুক, বিনয়ের সঙ্গে নিন।"
   }
 };
 
