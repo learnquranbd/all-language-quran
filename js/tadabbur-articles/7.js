@@ -5531,6 +5531,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:58": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Rain Meets the Ground",
+          "bn": "এবার বৃষ্টি আর মাটি"
+        },
+        "p": [
+          {
+            "en": "The verse before this followed the rain: winds, heavy clouds, a dead land, water, fruit of every kind, and then the raising of the dead (7:57). This verse stays with the same rain but looks down. As-Sa'di marks the step: next, he says, Allah mentioned how the lands on which the rain falls differ from one another. The question now is what each piece of ground does with what it has been given.",
+            "bn": "আগের আয়াতে চোখ ছিল বৃষ্টির দিকে: বাতাস, ভারী মেঘ, মৃত ভূমি, পানি, সব রকম ফল, আর শেষে মৃতদের বের করে আনা (৭:৫৭)। এ আয়াতে বৃষ্টি সেই একই, তবে দৃষ্টি নেমে আসে মাটিতে। সা'দী এই মোড়টা ধরিয়ে দেন। তিনি বলেন, এরপর আল্লাহ উল্লেখ করলেন, যেসব জমিতে বৃষ্টি নামে সেগুলো একটি আরেকটির মতো নয়। এখনকার প্রশ্ন হলো, যা পেল তা দিয়ে কোন জমি কী করে।"
+          },
+          {
+            "en": "The verse itself does not mention rain; at-Tabari supplies it, when Allah sends down the rain. The word for land also comes only once. Al-balad at-tayyib is the good land, and what stands against it is simply alladhi khabutha, that which is bad. Al-Baghawi fills the gap: the salt land is meant. Ma'arif al-Qur'an sums it up: the mercy of rain is common to every town and land, but lands are of two kinds in what they yield.",
+            "bn": "আয়াতে বৃষ্টি শব্দটা নেই। তাবারী তা জুড়ে দেন: আল্লাহ যখন বৃষ্টি নামান। ভূমি শব্দটাও এসেছে মাত্র একবার। আল-বালাদুত তাইয়িব মানে ভালো ভূমি। তার বিপরীতে আছে শুধু আল্লাযী খাবুসা, যা খারাপ। ফাঁকটা বাগাভী পূরণ করেন: উদ্দেশ্য লোনা জমি। মাআরিফুল কুরআনের সারকথা: বৃষ্টির রহমত সব জনপদ আর সব জমির জন্য সমান, কিন্তু ফলনের দিক থেকে জমি দুই রকম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sweet Soil, Salt Soil",
+          "bn": "মিঠা মাটি, লোনা মাটি"
+        },
+        "p": [
+          {
+            "en": "The commentators first describe real ground. At-Tabari's good land has good soil and sweet watering places, and when Allah sends the rain its growth comes out with good fruit, at its proper time and season. As-Sa'di calls it good in soil and substance, bringing out the growth it was made ready for. Al-Muyassar calls it clean land, whose plants come out good and without trouble. In each account the rain arrives from outside; the land's part is to be fit to receive it.",
+            "bn": "তাফসীরকারেরা আগে আসল জমির বর্ণনাই দেন। তাবারীর ভালো জমির মাটি উৎকৃষ্ট, পানির ঘাট মিঠা। আল্লাহ বৃষ্টি পাঠালে তার গাছপালা ঠিক সময়ে, ঠিক মৌসুমে ভালো ফল নিয়ে বের হয়। সা'দী বলেন, তার মাটিও ভালো, উপাদানও ভালো। যে ফসলের জন্য সে তৈরি, তা-ই সে বের করে আনে। মুয়াসসারের ভাষায় তা পরিষ্কার জমি, যার উদ্ভিদ ভালো হয়ে সহজেই বেরিয়ে আসে। সব বর্ণনাতেই বৃষ্টি আসে বাইরে থেকে। জমির কাজ শুধু তা নেওয়ার যোগ্য থাকা।"
+          },
+          {
+            "en": "The bad land has several descriptions as well. In at-Tabari its soil is poor and its waters are salty. Al-Hasan, whom al-Qurtubi relays, says it is land with stones or thorns in its soil. Mujahid, as-Suddi and al-Baghawi speak of salt marsh, and Ma'arif al-Qur'an of land that is hard, barren or saline. What these fields share is that the rain reached them and little came of it.",
+            "bn": "খারাপ জমির বর্ণনাও কয়েক রকম। তাবারীর কথায় তার মাটি নিকৃষ্ট, পানি লোনা। কুরতুবী হাসান থেকে বর্ণনা করেন, এ হলো সেই জমি যার মাটিতে পাথর বা কাঁটা আছে। মুজাহিদ, সুদ্দী আর বাগাভী বলেন লোনা জমির কথা। মাআরিফুল কুরআন বলে শক্ত, অনুর্বর বা লবণাক্ত জমির কথা। জমিগুলোর মিল এক জায়গায়: বৃষ্টি তাদের কাছেও পৌঁছেছিল, অথচ তা থেকে বের হলো সামান্যই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Harvest Given Leave",
+          "bn": "অনুমতি পেয়ে বেরোনো ফসল"
+        },
+        "p": [
+          {
+            "en": "Yakhruju nabatuhu bi-idhni rabbihi: its growth comes out by the permission of its Lord. Al-Muyassar explains this as Allah's permission and will, and as-Sa'di as His intent and will. From these words as-Sa'di draws a rule: causes do not bring things into being on their own, until Allah permits it. Good soil and fallen rain, by this rule, are still not enough. The shoot that splits the ground has been given leave to come out.",
+            "bn": "ইয়াখরুজু নাবাতুহু বি-ইযনি রাব্বিহী: তার ফসল বের হয় তার রবের অনুমতিতে। মুয়াসসারের ব্যাখ্যায় এ হলো আল্লাহর অনুমতি ও ইচ্ছা, সা'দীর ব্যাখ্যায় তাঁর ইরাদা ও ইচ্ছা। এখান থেকে সা'দী একটি মূলনীতি বের করেন: আল্লাহ অনুমতি না দেওয়া পর্যন্ত কোনো উপায়-উপকরণ নিজে থেকে কিছু ঘটাতে পারে না। মাটি ভালো হতে পারে, বৃষ্টিও নামতে পারে, তবু এ নীতিতে তা যথেষ্ট নয়। মাটি ফুঁড়ে যে অঙ্কুরটি মাথা তোলে, সে বেরোনোর অনুমতি পেয়েই বেরোয়।"
+          },
+          {
+            "en": "Ibn Kathir explains the phrase by the quality of the growth: it comes out quickly and well. He compares 3:37, where Maryam's Lord accepted her and made her grow a good growth. The verse praises the good land and, in the same breath, takes the credit out of its hands. Whoever finds some good in themselves, a prayer kept on time, a temper held, can read it the same way: it grew by leave. The fitting answer is thanks, and that is where the verse ends.",
+            "bn": "ইবন কাসীর কথাটা বোঝান ফলনের ধরন দিয়ে: তা বের হয় দ্রুত, সুন্দরভাবে। তুলনা দেন ৩:৩৭ আয়াতের সঙ্গে, যেখানে মারইয়ামকে তাঁর রব কবুল করে নিলেন আর সুন্দরভাবে বড় করে তুললেন। আয়াত ভালো জমির প্রশংসা করে, আবার একই নিঃশ্বাসে কৃতিত্বটা তার হাত থেকে নিয়ে নেয়। নিজের ভেতরে কেউ কোনো ভালো দেখলে, সময়মতো পড়া নামাজ কিংবা সামলে নেওয়া রাগ, তা-ও এভাবেই পড়া চলে: এ বেড়েছে তাঁর অনুমতিতে। এর ঠিক জবাব শোকর, আর আয়াত শেষও হয় সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Grudging Yield",
+          "bn": "কৃপণ জমির ফলন"
+        },
+        "p": [
+          {
+            "en": "Illa nakidan: nothing comes out of the bad land except what is nakid. The commentators gloss the word in different ways. At-Tabari: hard, with strain. As-Suddi: a little thing that is of no use. Al-Baghawi: hard and little, with toil and trouble. As-Sa'di: poor growth with no use in it and no blessing. Ma'arif al-Qur'an finds two faults in one word, useless and scanty both. Al-Qurtubi's gloss could describe a person: the hard one who refuses to give any good.",
+            "bn": "ইল্লা নাকিদান: খারাপ জমি থেকে নাকিদ ছাড়া কিছুই বের হয় না। শব্দটির অর্থ তাফসীরকারেরা নানাভাবে করেন। তাবারী: কঠিন, কষ্টে পাওয়া। সুদ্দী: সামান্য জিনিস, যা কোনো কাজে আসে না। বাগাভী: কঠিন ও অল্প, তাও খাটুনি আর কষ্টের পর। সা'দী: নিম্নমানের ফসল, যাতে উপকারও নেই, বরকতও নেই। মাআরিফুল কুরআন একটিমাত্র শব্দে দুটি দোষ দেখে: যেমন অকেজো, তেমনি সামান্য। কুরতুবীর অর্থটা মানুষের বেলায়ও খাটে: সেই কঠিন জন, যে কোনো ভালো দিতে নারাজ।"
+          },
+          {
+            "en": "At-Tabari hears the same human sense in poetry. He quotes a poet: \"You do not keep the promise when you promise, and when you give, you give what is paltry and nakid\" (our translation). The paltry, he explains, is the little, and nakid is the hard. In another line he quotes, the poet says: \"Give what you give as something good\" (our translation), and sees no good in the grudging kind. The poet's word for a good gift, tayyib, is the verse's word for the good land.",
+            "bn": "তাবারী একই অর্থ শোনেন কবিতায়, মানুষের বেলায়। এক কবির চরণ তিনি আনেন: \"ওয়াদা করলে তুমি ওয়াদা রাখো না, আর দিলে দাও তুচ্ছ ও নাকিদ জিনিস\" (আমাদের অনুবাদ)। তাঁর ব্যাখ্যায় তুচ্ছ মানে অল্প, আর নাকিদ মানে কঠিন। তাঁর আনা আরেক চরণে কবি বলেন: \"যা দাও, ভালো জিনিস হিসেবেই দাও\" (আমাদের অনুবাদ), আর কৃপণ হাতের দানে তিনি কোনো কল্যাণ দেখেন না। ভালো দানের জন্য কবির শব্দ তাইয়িব। আয়াতেও ভালো জমির বেলায় এসেছে এ শব্দই।"
+          },
+          {
+            "en": "The word is read in two ways, as al-Baghawi reports: Abu Ja'far reads nakadan, with a fatha on the kaf, and the others nakidan, with a kasra. Al-Qurtubi, who calls the first reader Ibn al-Qa'qa', explains nakadan as a verbal noun, and also relays a view that the two are simply two forms of one word. At-Tabari prefers nakidan, since the authoritative readers of the cities agree on it. That is his preference, and neither reading changes the picture of the land.",
+            "bn": "শব্দটি দুইভাবে পড়া হয়, বাগাভী তা জানান। আবু জাফর পড়েন নাকাদান, কাফে যবর দিয়ে। অন্যরা পড়েন নাকিদান, কাফে যের দিয়ে। কুরতুবী প্রথম কারীর নাম বলেন ইবনুল কা'কা'। তাঁর ব্যাখ্যায় নাকাদান একটি মাসদার। তিনি আরেকটি মতও আনেন যে, দুটো একই শব্দের দুই রূপ মাত্র। তাবারী নাকিদান পড়াকে অগ্রাধিকার দেন, কারণ বড় শহরগুলোর নির্ভরযোগ্য কারীরা এতে একমত। এ তাঁর নিজের পছন্দ। কোনো পাঠেই জমির ছবিটা বদলায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Two Lands Picture",
+          "bn": "দুই জমিতে কাদের ছবি"
+        },
+        "p": [
+          {
+            "en": "What do the two lands stand for? Several commentators hear the believer and the disbeliever. At-Tabari says so himself and relays it from Ibn 'Abbas, for whom the believer is good and his deeds are good, as the good land's fruit is good; he relays the same pair from Qatada. In al-Baghawi one person hears the Qur'an, holds it, understands it and benefits by it, while another hears it and it leaves no mark. Al-Muyassar adds that in the believer the verses bear fruit as a good life.",
+            "bn": "দুই জমি তাহলে কাদের ছবি? কয়েকজন তাফসীরকার এতে দেখেন মুমিন আর কাফিরকে। তাবারী নিজে তা-ই বলেন, আর ইবন আব্বাস (রাঃ) থেকেও বর্ণনা করেন: মুমিন ভালো, তার আমলও ভালো, যেমন ভালো জমির ফল ভালো। কাতাদা থেকেও তিনি এই জোড়ার কথাই আনেন। বাগাভীর বর্ণনায় একজন কুরআন শোনে, মনে রাখে, বোঝে আর উপকৃত হয়। আরেকজন শোনে, অথচ তার উপর কোনো ছাপ পড়ে না। মুয়াসসার যোগ করে, মুমিনের ভেতরে আয়াতগুলো ফল দেয় সুন্দর এক জীবন হয়ে।"
+          },
+          {
+            "en": "Others speak of hearts. As-Suddi says that when the Qur'an entered the believing heart, it believed and faith took hold there, while the disbelieving heart held on to nothing of it that would benefit it. Al-Hasan, in al-Qurtubi, contrasts a heart that accepts admonition with a disobedient heart that recoils from it. For as-Sa'di, revelation is what hearts live by, as rain is what the land lives by, and it leaves no effect on hearts that are heedless, turned away or resisting. He points to 13:17, where each valley carries its own measure.",
+            "bn": "অন্যরা বলেন অন্তরের কথা। সুদ্দী বলেন, কুরআন মুমিনের অন্তরে ঢুকলে সে অন্তর তাতে ঈমান আনে, আর ঈমান সেখানে গেঁথে যায়। কাফিরের অন্তর তা থেকে নিজের উপকারের কিছুই ধরে রাখে না। কুরতুবীতে হাসানের কথা আছে: এক অন্তর উপদেশ মেনে নেয়, আরেক অবাধ্য অন্তর তা থেকে ছিটকে সরে যায়। সা'দীর কাছে ওহি অন্তরের প্রাণের উপাদান, যেমন বৃষ্টি জমিনের প্রাণের উপাদান। যে অন্তর গাফেল, বিমুখ বা বিরোধী, তার উপর ওহির কোনো ছাপ পড়ে না। তিনি ১৩:১৭ আয়াতের দিকে ইঙ্গিত করেন, যেখানে প্রতিটি উপত্যকা নিজের মাপে পানি বয়ে নেয়।"
+          },
+          {
+            "en": "Al-Qurtubi relays two more readings. From Qatada he has a different pair from the one in at-Tabari: the believer who works willingly, hoping for reward, and the hypocrite who does not. To this he joins a saying of the Prophet ﷺ about the 'Isha' prayer, a version of which is discussed at 4:72. An-Nahhas takes the lands as the quick and the slow to understand; that is a comparison, not a verdict on anyone's ability. These readings stand side by side.",
+            "bn": "কুরতুবী আরও দুটি ব্যাখ্যা আনেন। কাতাদা থেকে তাঁর বর্ণনা তাবারীর বর্ণনা থেকে আলাদা: একদিকে সেই মুমিন, যে সওয়াবের আশায় খুশিমনে আমল করে, আরেকদিকে মুনাফিক, যে সে আশা রাখে না। এর সঙ্গে তিনি এশার নামাজ নিয়ে নবী ﷺ-এর একটি কথা জুড়ে দেন, যার একটি ভাষ্যের আলোচনা আছে ৪:৭২ আয়াতে। নাহহাসের কাছে দুই জমি হলো দ্রুত বোঝা আর দেরিতে বোঝা মানুষ। এ কেবল তুলনা, কারও মেধার উপর রায় নয়। ব্যাখ্যাগুলো পাশাপাশিই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "All From One Soul",
+          "bn": "সবাই এক প্রাণ থেকে"
+        },
+        "p": [
+          {
+            "en": "Mujahid's reading, which at-Tabari relays, goes back the furthest. The rain benefits the good land and it grows; the salt marsh gets no benefit from it. This, he says, is a likeness Allah struck for Adam (AS) and all his offspring. They were created from one soul; then some of them believed in Allah and His Book, and so became good, and some disbelieved in Allah and His Book, and so became bad.",
+            "bn": "মুজাহিদের ব্যাখ্যা ফিরে যায় একেবারে শুরুতে। তাবারী তা বর্ণনা করেন। বৃষ্টি ভালো জমির উপকারে আসে, তাই সেখানে ফসল হয়। লোনা জমির তা কোনো উপকারে আসে না। তিনি বলেন, এ উপমা আল্লাহ দিয়েছেন আদম (আঃ) ও তাঁর সব সন্তানের জন্য। সবাইকে সৃষ্টি করা হয়েছে একই প্রাণ থেকে। তারপর তাদের কেউ আল্লাহ ও তাঁর কিতাবে ঈমান আনল, তাই ভালো হলো। কেউ আল্লাহ ও তাঁর কিতাবকে অস্বীকার করল, তাই খারাপ হলো।"
+          },
+          {
+            "en": "Notice where that report puts the difference. The soul at the start is one. The words became good and became bad come after belief and after disbelief, and no family or people is singled out. This is our own inference, not the words of Mujahid or the other commentaries read here: nobody is born as bad ground. We mean nothing by it about what Allah has decreed for anyone. The difference the report itself names is faith in Allah and His Book, or its refusal. For anyone still alive, that Book is still there to be heard.",
+            "bn": "খেয়াল করুন, বর্ণনাটি তফাতটা কোথায় রাখে। শুরুর প্রাণ একটাই। ভালো হলো আর খারাপ হলো, কথা দুটো আসে ঈমান আর অস্বীকারের পরে। কোনো বংশ বা জাতিকে আলাদা করে দেখানো হয়নি। এখান থেকে আমরা নিজেরা একটা কথা বুঝি: কেউ খারাপ জমি হয়ে জন্মায় না। এ আমাদের নিজেদের অনুমান। মুজাহিদ কথাটা এভাবে বলেননি, এখানে পড়া অন্য তাফসীরগুলোতেও তা নেই। আল্লাহ কার জন্য কী নির্ধারণ করেছেন, সে বিষয়েও এ দিয়ে আমরা কিছু বলছি না। বর্ণনাটি নিজে যে তফাতের নাম নেয়, তা হলো আল্লাহ ও তাঁর কিতাবে ঈমান, নয়তো তা অস্বীকার। আর যে এখনো বেঁচে আছে, তার শোনার জন্য সেই কিতাব এখনো আছে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes two lands, and it licenses nothing against any living person or community. The bad ground is nobody's name. No one may point at a neighbour, a relative or a whole people and say, that is the land that yields nothing. We do not see what another heart has taken in, or what the next rain will bring out of it, and the permission is its Lord's, not ours. What we can each do with the likeness is read our own heart.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি দুই জমির বর্ণনা দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। খারাপ জমি কারও নাম নয়। কোনো প্রতিবেশী, আত্মীয় বা গোটা কোনো জাতিকে দেখিয়ে বলা চলে না, ওই তো সেই জমি, যেখানে কিছুই ফলে না। আরেকজনের অন্তর কী গ্রহণ করেছে, তা আমরা দেখি না। পরের বৃষ্টিতে সেখান থেকে কী বের হবে, তা-ও জানি না। অনুমতি তার রবের হাতে, আমাদের হাতে নয়। এ উপমা দিয়ে প্রত্যেকে যা করতে পারে, তা হলো নিজের অন্তর পড়ে দেখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Lands, Then a Third",
+          "bn": "দুই জমির পাশে তৃতীয় জমি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and al-Baghawi both bring a hadith under this verse: Abu Musa's report, in Sahih al-Bukhari (79), which likens the guidance and knowledge the Prophet ﷺ was sent with to abundant rain on different kinds of ground. Ibn Kathir adds that Muslim and an-Nasa'i record it too. Its full wording is in the reflection on 13:17. In outline, one ground takes the water in and turns green, one holds it so that people can use it, and one neither holds it nor grows anything.",
+            "bn": "ইবন কাসীর ও বাগাভী দুজনেই এ আয়াতের নিচে একটি হাদীস আনেন। সহীহ বুখারীতে (৭৯) আবু মূসা (রাঃ)-এর এ বর্ণনায় নবী ﷺ যে হিদায়াত ও জ্ঞান নিয়ে প্রেরিত, তার তুলনা দেওয়া হয়েছে নানা রকম জমিতে নামা প্রচুর বৃষ্টির সঙ্গে। ইবন কাসীর জানান, মুসলিম ও নাসাঈও এটি বর্ণনা করেছেন। পুরো ভাষ্য আছে ১৩:১৭ আয়াতের আলোচনায়। মোটামুটি কথাটা এমন: এক জমি পানি শুষে সবুজ হয়ে ওঠে, এক জমি পানি ধরে রাখে, যাতে মানুষ তা কাজে লাগায়, আর এক জমি পানিও ধরে না, কিছু ফলায়ও না।"
+          },
+          {
+            "en": "The report itself does not mention this verse; the two commentators set them together. Side by side, the hadith has one field more: between the land that yields well and the land that yields poorly, it puts a ground that grows nothing of its own and is still of use, because others drink from it. Yet its closing words name only two people: the one who understood the religion, benefited, learned and taught, and the one who paid it no attention and did not accept the guidance.",
+            "bn": "হাদীসটিতে এ আয়াতের কথা নেই। দুটোকে পাশাপাশি বসিয়েছেন এই দুই তাফসীরকার। মিলিয়ে দেখলে হাদীসে একটি জমি বেশি। আয়াতে আছে এক জমি যা ভালো ফলন দেয়, আরেক জমি যার ফলন নগণ্য। হাদীস এ দুয়ের মাঝে রাখে এমন এক জমি, যা নিজে কিছু ফলায় না, তবু কাজে আসে, কারণ অন্যরা সেখান থেকে পানি পান করে। তবে শেষ কথায় মানুষ আছে দুজনই: একজন দ্বীনের বুঝ পেল, উপকৃত হলো, শিখল আর শেখাল। আরেকজন সেদিকে মনই দিল না, হিদায়াতও গ্রহণ করল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Thankful Are Named",
+          "bn": "শোকরগুজারদের কথা কেন"
+        },
+        "p": [
+          {
+            "en": "Kadhalika nusarrifu al-ayat: thus We vary the signs. At-Tabari unfolds the verb: We make clear one verse after another, bring one argument after another, and strike one parable after another. Al-Qurtubi takes the signs to be proofs: as We have turned them to refute shirk, so We turn them in everything people need. The verb is explained more fully in the reflections on 6:105 and 17:41. Here it follows an example of itself: the rain was a proof of the raising in 7:57, and now it is a parable of hearts.",
+            "bn": "কাযালিকা নুসাররিফুল আয়াত: এভাবেই আমি নিদর্শনগুলো নানাভাবে ফিরিয়ে ফিরিয়ে বলি। তাবারী ক্রিয়াটি খুলে দেন: আমি একটির পর একটি আয়াত স্পষ্ট করি, একটির পর একটি যুক্তি আনি, একটির পর একটি উপমা দিই। কুরতুবীর কাছে আয়াত মানে প্রমাণ। শিরক খণ্ডনে আমি যেমন এগুলো ফিরিয়ে ফিরিয়ে এনেছি, মানুষের যা কিছু দরকার তার সবকিছুতেই তেমনি আনি। ক্রিয়াটির বিস্তারিত আলোচনা আছে ৬:১০৫ ও ১৭:৪১ আয়াতে। এখানে নমুনাটা চোখের সামনেই: ৭:৫৭ আয়াতে বৃষ্টি ছিল পুনরুত্থানের প্রমাণ, আর এখন তা অন্তরের উপমা।"
+          },
+          {
+            "en": "The verse closes not on the good but li-qawmin yashkurun, for a people who give thanks. Al-Qurtubi gives the reason: the thankful are singled out because they are the ones who benefit. Ma'arif al-Qur'an says it with the rain in view: guidance is open to all, as rain is, but the benefit goes to those who are grateful for what they receive and recognise its worth.",
+            "bn": "আয়াত ভালোদের কথা দিয়ে শেষ হয় না, শেষ হয় লি-কাওমিন ইয়াশকুরূন কথায়, সেই লোকদের জন্য যারা শোকর করে। কারণটা কুরতুবী বলেন: শোকরগুজারদের আলাদা করে বলা হলো, কারণ উপকার পায় তারাই। মাআরিফুল কুরআন একই কথা বলে বৃষ্টিকে সামনে রেখে। হিদায়াত বৃষ্টির মতোই সবার জন্য খোলা, তবে উপকার পায় তারা, যারা পাওয়া জিনিসের জন্য কৃতজ্ঞ আর তার আসল দাম বোঝে।"
+          },
+          {
+            "en": "As-Sa'di describes what this thanks looks like: acknowledging Allah's favours, admitting them, and spending them in what pleases Him. Such people see the verses as among the greatest favours to reach them from their Lord. So they receive them as people who need them and are glad of them, then study them and reflect, and the meanings become clear to them according to their readiness.",
+            "bn": "এ শোকর দেখতে কেমন, সা'দী তার বর্ণনা দেন: আল্লাহর নিয়ামতকে চেনা, তা স্বীকার করা, আর তাঁর সন্তুষ্টির পথে তা খরচ করা। এমন মানুষ আয়াতগুলোকে রবের কাছ থেকে পাওয়া সবচেয়ে বড় নিয়ামতগুলোর মধ্যে গোনে। তাই সেগুলো নেয় অভাবীর মতো, আবার খুশি হয়েও। তারপর তা নিয়ে গভীরভাবে ভাবে, চিন্তা করে। আর যার যেমন প্রস্তুতি, সে অনুযায়ী তার কাছে অর্থ খুলে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reading My Own Soil",
+          "bn": "নিজের মাটি নিজে পড়া"
+        },
+        "p": [
+          {
+            "en": "Need, gladness and reflection make a short test for the next time I hear the Qur'an. Did I come to it the way dry ground meets rain, or as someone who already had enough? Was I glad of it? Did I stay with one verse long enough for it to sink below the surface? Al-Baghawi's order for the believer is worth keeping too: hear, hold, understand, benefit. Much of what falls on me is lost between the first of these and the second.",
+            "bn": "অভাব, খুশি আর চিন্তা: পরের বার কুরআন শোনার সময় এ তিনটি দিয়ে নিজেকে ছোট্ট একটা পরীক্ষা করা যায়। আমি কি শুকনো মাটির মতো তৃষ্ণা নিয়ে এসেছি, নাকি এমনভাবে, যেন আমার আর কিছু লাগবে না? আমি কি খুশি হয়েছি? একটি আয়াতের কাছে কি এতক্ষণ থেকেছি যে তা উপরের স্তর পেরিয়ে গভীরে যেতে পারে? মুমিনের বেলায় বাগাভীর বলা ধাপগুলোও মনে রাখার মতো: শোনা, ধরে রাখা, বোঝা, উপকৃত হওয়া। আমার উপর যা নামে, তার অনেকটাই হারিয়ে যায় প্রথম আর দ্বিতীয় ধাপের মাঝখানে।"
+          },
+          {
+            "en": "Then there is nakid. Some good does come out of me, but how? Help that has to be asked for again and again, an apology squeezed out, charity given with a sigh: the yield is small and the giving is hard. So this week I can choose one thing I usually give slowly and give it early, with good grace. And since even the good land grows only by leave, I ask the Lord of that land to let it come out, and thank Him if it does.",
+            "bn": "এরপর নাকিদ শব্দটা। আমার ভেতর থেকেও কিছু ভালো বের হয়, তবে কীভাবে? যে সাহায্যের জন্য বারবার বলতে হয়, যে ক্ষমা চাওয়া জোর করে বের করতে হয়, যে দান আসে দীর্ঘশ্বাসের সঙ্গে: ফলন সেখানে সামান্য, দেওয়াটাও কঠিন। তাই এ সপ্তাহে এমন একটা জিনিস বেছে নিই, যা দিতে আমি সাধারণত দেরি করি। সেটা আগেভাগে, হাসিমুখে দিই। আর ভালো জমিও যেহেতু অনুমতি ছাড়া কিছু ফলায় না, সে জমির রবের কাছেই চাই, তিনি যেন তা বের হতে দেন। বের হলে তাঁরই শোকর করি।"
+          }
+        ]
+      }
+    ]
+  },
   "7:59": {
     "sections": [
       {

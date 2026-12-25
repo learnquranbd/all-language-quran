@@ -61233,6 +61233,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Never swear, or quietly decide, that Allah's mercy will not reach someone; that verdict is His, so correct the wrong, leave the person to Him, and ask mercy for you both.",
     "lessonBn": "কারও কাছে আল্লাহর রহমত পৌঁছাবে না, এমন কসম খাবেন না, মনে মনে ধরেও নেবেন না। সে ফয়সালা তাঁর। অন্যায়টা শুধরে দিন, মানুষটাকে তাঁর হাতে ছেড়ে দিন, আর দুজনের জন্যই রহমত চান।"
+  },
+  "7:58": {
+    "reflectionEn": "The rain falls the same everywhere. What differs is the ground. One field drinks it in and turns green, yet the verse says its growth comes out by its Lord's permission, so the good field has nothing to boast about. Another gets the same water and gives back little, and that with difficulty. My first thought is of other people. The verse was not sent to me for that. The bad ground is nobody's name, and I have no right to hang it on anyone. It asks what happens in me when the words of Allah come down. Do they sink in and grow, or run off the surface? And the good I do give, does it come freely, or does it have to be dragged out of me?",
+    "reflectionBn": "বৃষ্টি সবখানে একই রকম নামে। তফাতটা মাটিতে। এক জমি পানি শুষে নিয়ে সবুজ হয়ে ওঠে। তবু আয়াত বলছে, তার ফসল বের হয় রবের অনুমতিতে। তাই ভালো জমিরও গর্ব করার কিছু নেই। আরেক জমি একই পানি পায়, অথচ ফেরত দেয় প্রায় কিছুই না। যেটুকু দেয়, তাও অনেক কষ্টে। পড়তে গিয়ে প্রথমেই আমার মনে পড়ে অন্য মানুষের কথা। আয়াত তো সে জন্য আমার কাছে আসেনি। খারাপ জমি কারও নাম নয়, কারও গায়ে এ নাম সেঁটে দেওয়ার হকও আমার নেই। আয়াতের প্রশ্ন আমাকে নিয়ে: আল্লাহর কথা যখন নামে, আমার ভেতরে কী ঘটে? তা কি গভীরে গিয়ে অঙ্কুর মেলে, নাকি উপর দিয়ে গড়িয়ে চলে যায়? আর যেটুকু ভালো আমি দিই, তা কি খুশিমনে আসে, নাকি টেনে বের করতে হয়?",
+    "pointsEn": [
+      "Which verse that I heard this month grew into something I did, and which one ran off me?",
+      "What stones or thorns in my own heart keep the words of Allah from taking root, and which one can I clear out first?",
+      "When I help or forgive, do I do it freely, or do people have to ask until I give in?",
+      "When something good comes out of me, do I thank the One who permitted it, or quietly credit myself?",
+      "Is there someone I have written off as hopeless, and will I make du'a for them instead?"
+    ],
+    "pointsBn": [
+      "এ মাসে শোনা কোন আয়াতটি আমার কোনো আমলে গিয়ে ফল দিয়েছে, আর কোনটি আমার উপর দিয়ে গড়িয়ে চলে গেছে?",
+      "আমার নিজের অন্তরে কোন পাথর বা কাঁটা আল্লাহর কথাকে শেকড় গাড়তে দেয় না? সবার আগে কোনটি সরাতে পারি?",
+      "কাউকে সাহায্য বা মাফ করার সময় আমি কি খুশিমনে করি, নাকি বারবার চাইতে চাইতে তারপর আমি নরম হই?",
+      "আমার হাত দিয়ে কোনো ভালো কাজ হলে আমি কি যিনি অনুমতি দিলেন তাঁর শোকর করি, নাকি চুপচাপ কৃতিত্বটা নিজেই নিয়ে নিই?",
+      "এমন কেউ কি আছে, যাকে আমি আশাহীন ভেবে বাদ দিয়ে রেখেছি? তার বদলে আমি কি তার জন্য দোয়া করব?"
+    ],
+    "lessonEn": "Take the good ground and the bad as a question about your own heart, never a label for someone else, and thank Allah for whatever good He lets grow in you.",
+    "lessonBn": "ভালো জমি আর খারাপ জমিকে নিজের অন্তর নিয়ে প্রশ্ন হিসেবে নিন, অন্যের গায়ে লাগানোর তকমা হিসেবে নয়। আর আপনার ভেতরে আল্লাহ যেটুকু ভালো গজাতে দেন, তার জন্য শোকর করুন।"
   }
 };
 
