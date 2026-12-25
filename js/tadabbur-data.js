@@ -62213,6 +62213,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Turn back while turning back still helps, and return what you owe. When the fear passes, keep the faith it woke in you and use the time you were given.",
     "lessonBn": "ফেরা যখন কাজে লাগে, তখনই ফিরে আসুন, আর যার যা পাওনা তা ফেরত দিন। ভয় কেটে গেলে তার জাগানো ঈমানটুকু ধরে রাখুন, আর পাওয়া সময়টা কাজে লাগান।"
+  },
+  "10:71": {
+    "reflectionEn": "He had called them for centuries, and they had only grown weary of him. So he says it plainly: if my staying among you and my reminding you has become too heavy, then I have put my trust in Allah. He does not offer to speak less, and he does not plead to be spared. Settle your plan, he says, call whatever you worship beside Allah, hide nothing, and do not wait. He named no army; he named his Lord. I am seldom asked to stand that alone. Yet when a true word of mine becomes unwelcome, what do I reach for first: a weaker message, a side to join, or the One I say I rely on?",
+    "reflectionBn": "শত শত বছর ধরে তিনি তাদের ডেকেছেন, আর তারা কেবল তাঁর উপর বিরক্তই হয়েছে। এবার তিনি সোজাসুজি বলে দেন: তোমাদের মাঝে আমার থাকা আর আমার উপদেশ যদি এতই ভারী লাগে, তবে আমি আল্লাহর উপর ভরসা করেছি। তিনি কম বলার প্রস্তাব দেন না, রেহাইও চান না। বলেন, তোমাদের পরিকল্পনা পাকা করো, আল্লাহর পাশে যাদের পূজা করো তাদেরও ডাকো, কিছু লুকিয়ো না, দেরিও কোরো না। তিনি কোনো সৈন্যদলের নাম নেননি, নিয়েছেন নিজের রবের নাম। এতটা একা দাঁড়ানোর ডাক আমার জীবনে কমই আসে। তবু আমার মুখের কোনো সত্য কথা যখন কারও কাছে অপ্রিয় হয়ে ওঠে, আমি আগে কিসের দিকে হাত বাড়াই? কথাটাকে হালকা করে ফেলি, কোনো দল খুঁজি, নাকি যাঁর উপর ভরসার কথা বলি তাঁর দিকেই ফিরি?",
+    "pointsEn": [
+      "When my reminding someone of Allah becomes unwelcome, do I go silent, turn harsh, or stay steady and kind?",
+      "When I feel outnumbered, what do I name first: people, money, a plan, or Allah?",
+      "Is there something true I have stopped saying only because others grew tired of hearing it?",
+      "Do I say that I trust Allah before I count my supports, or only after they have failed me?",
+      "When someone's reminder feels heavy to me, is it the person I find heavy, or the truth being told?"
+    ],
+    "pointsBn": [
+      "কাউকে আল্লাহর কথা মনে করিয়ে দেওয়া যখন তার আর ভালো লাগে না, আমি কি চুপ হয়ে যাই, রুক্ষ হয়ে উঠি, নাকি শান্ত থেকে মমতা নিয়ে লেগে থাকি?",
+      "নিজেকে যখন দলে হালকা মনে হয়, আমার মুখে প্রথমে কী আসে: মানুষ, টাকা, কোনো কৌশল, নাকি আল্লাহ?",
+      "এমন কোনো সত্য কথা কি আছে, যা আমি বলা ছেড়ে দিয়েছি শুধু এ কারণে যে শুনতে শুনতে অন্যরা ক্লান্ত?",
+      "আল্লাহর উপর ভরসার কথা আমি কি নিজের অবলম্বন গোনার আগেই বলি, নাকি সবগুলো ভেঙে পড়ার পরে?",
+      "কারও উপদেশ যখন আমার ভারী লাগে, তখন আসলে কোনটা ভারী: মানুষটা, নাকি তার বলা সত্যটা?"
+    ],
+    "lessonEn": "When the truth you carry becomes unwelcome, do not drop it and do not panic. Lean on Allah, say so plainly, and leave what others can do to you in His hands.",
+    "lessonBn": "আপনার বলা সত্য কথা কারও কাছে অপ্রিয় হয়ে উঠলে তা ছেড়ে দেবেন না, ঘাবড়েও যাবেন না। আল্লাহর উপর ভর দিন, কথাটা সোজাসুজি বলুন, আর মানুষ আপনার কী করতে পারে তা তাঁর হাতে ছেড়ে দিন।"
   }
 };
 

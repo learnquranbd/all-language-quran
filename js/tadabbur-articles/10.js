@@ -5655,6 +5655,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:71": {
+    "sections": [
+      {
+        "h": {
+          "en": "News for the People of Makkah",
+          "bn": "মক্কাবাসীর জন্য এক খবর"
+        },
+        "p": [
+          {
+            "en": "Wa-tlu 'alayhim naba'a Nuh: and recite to them the news of Nuh (AS). At-Tabari says who they are: the idolaters of the Prophet's own people who had said that Allah has taken a son, the claim answered in 10:68. Ibn Kathir says the disbelievers of Makkah who deny and oppose you, and he gives the purpose: let them beware that the ruin which struck those people may strike them too. None of the commentaries read here reports an occasion of revelation.",
+            "bn": "ওয়াতলু আলাইহিম নাবাআ নূহ: তাদের নূহ (আঃ)-এর খবর পড়ে শোনাও। 'তাদের' বলতে কারা? তাবারী বলেন, নবী ﷺ-এর কওমের সেই মুশরিকরা, যারা বলেছিল আল্লাহ সন্তান গ্রহণ করেছেন। সে দাবির জবাব এসেছে ১০:৬৮ আয়াতে। ইবন কাসীর বলেন, মক্কার কাফিররা, যারা আপনাকে মিথ্যাবাদী বলে আর আপনার বিরোধিতা করে। উদ্দেশ্যটাও তিনি বলে দেন: ওই কওমের উপর যে ধ্বংস নেমেছিল, এরা সাবধান হোক, যেন তা এদের উপরও নেমে না আসে। এখানে দেখা কোনো তাফসীরেই আয়াতটি নাযিলের বিশেষ উপলক্ষের কথা নেই।"
+          },
+          {
+            "en": "Of the verse's thirty-three Arabic words, the first seven give the command and set the scene; the other twenty-six are Nuh's own speech. It moves from a condition to its answer, and then to four instructions. His long years of calling are told in the reflections on 71:5 and 29:14, and the flood in the reflection on 10:73. What this verse keeps is a single moment, when his people's patience with him had run out and he answered them. His speech runs on into 10:72, where he says that he has asked them for no wage.",
+            "bn": "আয়াতের তেত্রিশটি আরবি শব্দের প্রথম সাতটিতে আছে আদেশ আর প্রসঙ্গ। বাকি ছাব্বিশটি নূহ (আঃ)-এর নিজের কথা। সে কথা শুরু হয় একটা শর্ত দিয়ে, তারপর আসে শর্তের জবাব, তারপর চারটি নির্দেশ। তাঁর দীর্ঘ দাওয়াতের কথা আছে ৭১:৫ ও ২৯:১৪ আয়াতের আলোচনায়, আর প্লাবনের কথা ১০:৭৩ আয়াতের আলোচনায়। এ আয়াত ধরে রাখে একটিমাত্র মুহূর্ত: কওমের ধৈর্য ফুরিয়ে গেছে, আর তিনি তাদের জবাব দিচ্ছেন। তাঁর কথা চলতে থাকে ১০:৭২ আয়াতেও। সেখানে তিনি বলেন, তিনি তাদের কাছে কোনো পারিশ্রমিক চাননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When His Staying Became Heavy",
+          "bn": "তাঁর থাকাটাই যখন ভারী"
+        },
+        "p": [
+          {
+            "en": "In kana kabura 'alaykum maqami: if my maqam has become great upon you. The commentators explain kabura as 'azuma, it became a great matter, and al-Qurtubi and al-Baghawi add that it weighed on them. Maqami they read as his staying: at-Tabari and Ibn Kathir say my being in your midst, al-Baghawi the length of my remaining among you. Al-Qurtubi looks at the form. With a fatha on the mim, he says, maqam is the place of standing; with a damma it is the staying, and he knows of no one who read it so here. Yet his own gloss is: if my remaining among you has grown long for you.",
+            "bn": "ইন কানা কাবুরা আলাইকুম মাকামী: আমার মাকাম যদি তোমাদের কাছে বড় হয়ে ওঠে। তাফসীরকারেরা কাবুরার ব্যাখ্যা দেন আযুমা দিয়ে, অর্থাৎ ব্যাপারটা গুরুতর হয়ে দাঁড়াল। কুরতুবী ও বাগাভী যোগ করেন, তা তাদের উপর ভারী হয়ে উঠল। মাকামী বলতে তাঁরা বোঝেন তাঁর থাকা। তাবারী ও ইবন কাসীরের ভাষায় তোমাদের মাঝে আমার থাকা, বাগাভীর ভাষায় তোমাদের মধ্যে আমার দীর্ঘ অবস্থান। কুরতুবী শব্দের গড়নটাও দেখেন। মীমে যবর হলে মাকাম মানে দাঁড়ানোর জায়গা, আর পেশ হলে মানে অবস্থান করা। তবে এখানে কেউ পেশ দিয়ে পড়েছেন বলে তাঁর জানা নেই। তবু অর্থ বলার সময় তিনিও বলেন: তোমাদের মাঝে আমার থাকা যদি তোমাদের কাছে দীর্ঘ হয়ে যায়।"
+          },
+          {
+            "en": "Two things had grown heavy: his presence, and his tadhkir, his reminding them by the signs of Allah. At-Tabari explains the reminding as admonishing them with Allah's proofs and alerting them; as-Sa'di, as reminding them of what benefits them, by clear evidences. As-Sa'di also says how it came to this. Nuh (AS) stayed among them a thousand years less fifty, his calling increased them only in transgression, and they grew weary and tired of him, while he was neither lazy nor slack in calling them.",
+            "bn": "ভারী হয়ে উঠেছিল দুটি জিনিস: তাঁর উপস্থিতি, আর তাঁর তাযকীর, আল্লাহর আয়াত দিয়ে তাদের মনে করিয়ে দেওয়া। তাবারীর ব্যাখ্যায় তা হলো আল্লাহর দলিল দিয়ে উপদেশ দেওয়া আর সজাগ করা। সা'দীর ব্যাখ্যায়, স্পষ্ট প্রমাণ দিয়ে তাদের উপকারের কথাগুলো মনে করিয়ে দেওয়া। ব্যাপারটা এ পর্যন্ত গড়াল কীভাবে, সা'দী তা-ও বলেন। নূহ (আঃ) তাদের মাঝে ছিলেন পঞ্চাশ কম এক হাজার বছর। তাঁর ডাকে তাদের সীমালঙ্ঘনই কেবল বেড়েছে। তারা বিরক্ত হয়েছে, হাঁপিয়ে উঠেছে। অথচ দাওয়াতে তাঁর কোনো আলসেমি ছিল না, ঢিলেমিও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Answer to His Own If",
+          "bn": "নিজের 'যদি'র জবাব"
+        },
+        "p": [
+          {
+            "en": "The speech opens with if, and a listener might wait for a concession. At-Tabari fills in the rest of the condition: if my staying and my reminding are hard on you, and you have resolved on killing me or driving me out. Al-Qurtubi and al-Baghawi add the same resolve. What comes next is fa-'ala Allahi tawakkaltu, then upon Allah I have relied, and al-Qurtubi says this is the answer to the condition. Ibn Kathir spells out what it means for them: I do not mind, and I will not hold back from you, whether it weighs on you or not.",
+            "bn": "কথা শুরু হয় 'যদি' দিয়ে। শ্রোতা ভাবতে পারে, এবার বুঝি কোনো ছাড়ের কথা আসবে। শর্তের বাকিটা তাবারী এভাবে খুলে দেন: তোমাদের মাঝে আমার থাকা আর আমার উপদেশ যদি তোমাদের কাছে কঠিন লাগে, আর তোমরা আমাকে হত্যা করার বা তাড়িয়ে দেওয়ার সংকল্প করে থাকো। কুরতুবী ও বাগাভীও সেই একই সংকল্পের কথা যোগ করেন। এরপর আসে ফাআলাল্লাহি তাওয়াক্কালতু: তবে আল্লাহর উপরই আমি ভরসা করেছি। কুরতুবী বলেন, শর্তের জবাব এটাই। তাদের জন্য এর মানে কী দাঁড়ায়, ইবন কাসীর তা খুলে বলেন: আমি পরোয়া করি না, তোমাদের কাছে ভারী লাগুক বা না লাগুক, আমি তোমাদের থেকে হাত গুটিয়ে নেব না।"
+          },
+          {
+            "en": "Al-Qurtubi then answers a question the words invite. Nuh (AS) relied on Allah in every state, so why say it here? So that his people would know, he explains, that Allah suffices him against them; the sense is, if you do not help me, I rely on the One who helps me. At-Tabari has him call Allah my support and my back. As-Sa'di explains the reliance as covering two things, the warding off of every evil intended for him and the message he calls to, and has him say: this is my army and my equipment.",
+            "bn": "কথাটা শুনলে একটা প্রশ্ন জাগে, কুরতুবী তার জবাব দেন। নূহ (আঃ) তো সব অবস্থাতেই আল্লাহর উপর ভরসা করতেন, তাহলে এখানে আলাদা করে বলা কেন? যেন তাঁর কওম জেনে নেয়, তাদের মোকাবিলায় আল্লাহই তাঁর জন্য যথেষ্ট। অর্থ হলো, তোমরা সাহায্য না করলে আমি ভরসা করি তাঁর উপর, যিনি আমাকে সাহায্য করেন। তাবারীর ব্যাখ্যায় তিনি আল্লাহকে বলেন আমার অবলম্বন, আমার পিঠের জোর। সা'দীর মতে এ ভরসা দুটি জিনিস নিয়ে: তাঁর বিরুদ্ধে যত অনিষ্টের ইচ্ছা, তা ঠেকানো, আর যে বার্তার দিকে তিনি ডাকছেন। সা'দী তাঁর মুখে বসান: এই আমার সৈন্যদল, এই আমার সরঞ্জাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Your Plan and Your Partners",
+          "bn": "তোমাদের পরিকল্পনা, তোমাদের শরীক"
+        },
+        "p": [
+          {
+            "en": "Fa-ajmi'u amrakum: at-Tabari reads, prepare your affair and resolve on what you intend concerning me; al-Baghawi, make your affair firm and resolve on it. For the sense of resolving, at-Tabari cites a narration about intending a fast from the night before. He brings it for the verb, not for this verse, and its wording is given in the reflection on 20:64, where Pharaoh's sorcerers use the same verb. As-Sa'di hears how wide the call is: all of you, none staying behind, and hold back nothing of your effort.",
+            "bn": "ফাআজমিউ আমরাকুম: তাবারী বলেন, তোমাদের ব্যাপার গুছিয়ে নাও, আমাকে নিয়ে যা করতে চাও তার সংকল্প করো। বাগাভী বলেন, তোমাদের ব্যাপার পাকা করো আর তাতে দৃঢ় হও। সংকল্পের অর্থ বোঝাতে তাবারী রাত থেকেই রোজার নিয়ত করার একটি বর্ণনা আনেন। তিনি তা এনেছেন ক্রিয়াটির জন্য, এ আয়াতের জন্য নয়। বর্ণনাটির পাঠ আছে ২০:৬৪ আয়াতের আলোচনায়, যেখানে ফিরআউনের জাদুকরেরা একই ক্রিয়া ব্যবহার করে। এ ডাক কতটা খোলা, তা ধরা পড়ে সা'দীর ব্যাখ্যায়: তোমরা সবাই এসো, কেউ পেছনে থেকো না, চেষ্টার কিছু বাকি রেখো না।"
+          },
+          {
+            "en": "How does wa-shuraka'akum, and your partners, join the sentence? At-Tabari relays from al-A'raj, make your affair firm and call your partners, and he takes it the same way, with the verb call left unspoken. Al-Qurtubi gives that reading from al-Kisa'i and al-Farra': call them to help you. Muhammad ibn Yazid joins the noun by its sense, as a poet speaks of a man wearing a sword and a spear, though a spear is not worn. Az-Zajjaj reads, together with your partners. Ya'qub recites wa-shuraka'ukum, which al-Baghawi explains as: resolve on your affair, you and your partners.",
+            "bn": "ওয়া শুরাকাআকুম, আর তোমাদের শরীকদের: শব্দটি বাক্যে জুড়ল কীভাবে? তাবারী আ'রাজ থেকে আনেন, তোমাদের ব্যাপার পাকা করো আর তোমাদের শরীকদের ডাকো। তিনি নিজেও তা-ই ধরেন, 'ডাকো' ক্রিয়াটা এখানে উহ্য। কুরতুবী একই ব্যাখ্যা দেন কিসাঈ ও ফাররার নামে: তোমাদের সাহায্যের জন্য তাদের ডাকো। মুহাম্মাদ ইবন ইয়াযীদ শব্দটিকে জোড়েন অর্থের দিক থেকে। যেমন এক কবি বলেন, লোকটি তলোয়ার আর বর্শা ঝুলিয়েছে, অথচ বর্শা ঝোলানো হয় না। যাজ্জাজের কাছে অর্থ, তোমাদের শরীকদের সঙ্গে নিয়ে। আর ইয়াকুবের কিরাআত ওয়া শুরাকাউকুম। বাগাভী তার অর্থ করেন: তোমরা আর তোমাদের শরীকেরা মিলে ব্যাপারটা পাকা করো।"
+          },
+          {
+            "en": "Who are the partners? Their gods and idols, says at-Tabari; al-Baghawi says their gods, and Ibn Kathir every idol and image they called on besides Allah. So the invitation carries a point of its own. At-Tabari says Nuh (AS) is letting them know that these gods neither harm nor benefit: seek their help against me, along with everyone who sides with you.",
+            "bn": "শরীক কারা? তাবারী বলেন, তাদের উপাস্য আর মূর্তিগুলো। বাগাভী বলেন তাদের উপাস্য, আর ইবন কাসীর বলেন আল্লাহকে ছেড়ে যত মূর্তি আর প্রতিমাকে তারা ডাকত। ফলে এই ডাকের ভেতরেই একটা কথা লুকিয়ে আছে। তাবারী বলেন, নূহ (আঃ) তাদের জানিয়ে দিচ্ছেন, এই উপাস্যরা ক্ষতিও করতে পারে না, উপকারও না: যারা তোমাদের পক্ষে আছে তাদের সঙ্গে এদেরও সাহায্য চাও আমার বিরুদ্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ghumma, Like a Hidden Moon",
+          "bn": "গুম্মা: আড়ালে থাকা চাঁদের মতো"
+        },
+        "p": [
+          {
+            "en": "Thumma la yakun amrukum 'alaykum ghumma: then let your affair not be ghumma to you. At-Tabari and al-Baghawi explain it as something unclear and vague, and both cite what is said when the new moon is obscured and people cannot make it out: ghumma 'ala n-nasi l-hilal. Al-Qurtubi says the word means covering, and draws out the sense: let your affair be open and uncovered, so that you can do in it whatever you wish, unlike someone whose affair is hidden and who cannot do what he wants.",
+            "bn": "সুম্মা লা ইয়াকুন আমরুকুম আলাইকুম গুম্মাহ: এরপর তোমাদের ব্যাপার যেন তোমাদের কাছে গুম্মা না থাকে। তাবারী ও বাগাভীর ব্যাখ্যায় গুম্মা মানে ঘোলাটে, অস্পষ্ট কিছু। নতুন চাঁদ আড়ালে পড়ে গেলে আর মানুষ তা ঠাহর করতে না পারলে যা বলা হয়, দুজনেই সেটা আনেন: গুম্মা আলান নাসিল হিলাল। কুরতুবী বলেন, শব্দটির মানে ঢেকে যাওয়া। অর্থটাও তিনি খুলে দেন: তোমাদের ব্যাপার খোলা আর প্রকাশ্য হোক, যেন তাতে যা খুশি করতে পারো। যার ব্যাপার লুকানো, সে তো যা চায় তা করে উঠতে পারে না।"
+          },
+          {
+            "en": "Others hear distress in the word. Az-Zajjaj explains ghumma as having ghamm, grief. Abu 'Ubaydah gives darkness and tightness. At-Tabari records, as something that has been said, that it comes from ghamm because the chest grows tight with it and a man finds no way out that would relieve his heart. Qatada, through at-Tabari, glosses the clause as let your affair not be too great for you, la yakbur 'alaykum, which echoes the verb the condition began with. As-Sa'di stays with the first sense: not doubtful and hidden, but open and public.",
+            "bn": "কেউ কেউ শব্দটিতে শোনেন কষ্টের সুর। যাজ্জাজের ব্যাখ্যায় গুম্মা মানে যাতে গাম্ম বা দুঃখ আছে। আবু উবাইদা বলেন অন্ধকার আর সংকীর্ণতা। তাবারী 'বলা হয়েছে' বলে আনেন যে শব্দটি গাম্ম থেকেই এসেছে, কারণ দুঃখে বুক চেপে আসে, আর মনের ভার নামানোর পথ মানুষ খুঁজে পায় না। তাবারীর বর্ণনায় কাতাদা বাক্যটির অর্থ করেন লা ইয়াকবুর আলাইকুম: তোমাদের ব্যাপার যেন তোমাদের কাছে বড় হয়ে না দাঁড়ায়। শর্তের শুরুতে যে ক্রিয়া ছিল, এখানে তারই প্রতিধ্বনি। সা'দী থাকেন প্রথম অর্থে: সন্দেহে ঢাকা বা গোপন নয়, খোলাখুলি আর প্রকাশ্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Then Carry It Out on Me",
+          "bn": "এরপর আমার উপরেই তা চালাও"
+        },
+        "p": [
+          {
+            "en": "Thumma iqdu ilayya is a short clause with several explanations. Al-Qurtubi cites a report from Ibn 'Abbas: proceed against me and do not delay. At-Tabari's own wording is, carry out on me what is in yourselves and be done with it. He supports it from Mujahid, carry out on me what is in yourselves, and from Qatada, carry out on me what you were going to carry out. Scholars of Arabic differed over the verb, he adds: some took it as going on, others as finishing.",
+            "bn": "সুম্মাকদূ ইলাইয়া ছোট্ট একটা কথা, কিন্তু ব্যাখ্যা কয়েকটি। কুরতুবী ইবন আব্বাস (রাঃ)-এর নামে একটি বর্ণনা আনেন: আমার বিরুদ্ধে এগিয়ে এসো, দেরি কোরো না। তাবারীর নিজের ভাষা এ রকম: তোমাদের মনে যা আছে আমার উপর তা চালাও, তারপর তা থেকে ফারেগ হও। এর সমর্থনে মুজাহিদ থেকে তিনি আনেন, তোমাদের মনে যা আছে আমার উপর তা চালাও। কাতাদা থেকে আনেন, তোমরা যা করতে যাচ্ছিলে আমার উপর তা-ই করো। তিনি আরও জানান, ক্রিয়াটির অর্থ নিয়ে আরবি ভাষার পণ্ডিতেরা একমত নন: কেউ ধরেছেন এগিয়ে যাওয়া অর্থে, কেউ শেষ করা অর্থে।"
+          },
+          {
+            "en": "Al-Akhfash and al-Kisa'i, in al-Qurtubi, compare it with wa qadayna ilayhi dhalika l-amr in 15:66, which they explain as bringing the matter to him and conveying it. Al-Baghawi lists others: turn to me with killing and harm, or decide whatever you are deciding, which he likens to what the magicians said to Pharaoh in 20:72. As-Sa'di and al-Muyassar take it as sentence passed on him: whatever punishment and harm is in your power. Whichever is taken, the small word ilayya, to me, turns the whole affair toward one man.",
+            "bn": "কুরতুবীর বর্ণনায় আখফাশ ও কিসাঈ কথাটিকে মেলান ১৫:৬৬ আয়াতের ওয়া কাদাইনা ইলাইহি যালিকাল আমর-এর সঙ্গে। তার অর্থ তাঁরা করেন, ব্যাপারটা তাঁর কাছে পৌঁছে দেওয়া, তাঁকে জানিয়ে দেওয়া। বাগাভী আরও কয়েকটি ব্যাখ্যা দেন: হত্যা আর অনিষ্ট নিয়ে আমার দিকে এসো, কিংবা যা ফয়সালা করার করে ফেলো। শেষেরটিকে তিনি মেলান ২০:৭২ আয়াতে ফিরআউনকে বলা জাদুকরদের কথার সঙ্গে। সা'দী ও মুয়াসসার একে নেন তাঁর বিরুদ্ধে রায় হিসেবে: তোমাদের সাধ্যে যত শাস্তি আর ক্ষতি আছে, সব দাও। যে ব্যাখ্যাই নেওয়া হোক, ছোট্ট শব্দ ইলাইয়া, আমার দিকে, গোটা ব্যাপারটা ঘুরিয়ে দেয় একজন মানুষের দিকে।"
+          },
+          {
+            "en": "Wa la tunzirun, and give me no respite, is the last instruction. At-Tabari says it means do not delay, and compares the way a man gives his debtor more time: anzartu fulanan, I granted so-and-so a delay. Ibn Kathir makes the measure a single hour, and as-Sa'di and al-Muyassar say an hour of a day. Time is what a threatened person usually asks for. Here he asks for none of it.",
+            "bn": "ওয়ালা তুনযিরূন, আমাকে কোনো অবকাশ দিয়ো না: এটাই শেষ নির্দেশ। তাবারী বলেন, এর মানে দেরি কোরো না। তিনি মেলান দেনাদারকে বাড়তি সময় দেওয়ার কথার সঙ্গে: আনযারতু ফুলানান, আমি অমুককে সময় দিলাম। ইবন কাসীরের মাপে তা একটি ঘণ্টাও নয়, সা'দী ও মুয়াসসারের ভাষায় দিনের একটা ঘণ্টাও নয়। হুমকির মুখে মানুষ সাধারণত সময়টাই চায়। তিনি তার একটুও চাইলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Man Without Clan or Soldiers",
+          "bn": "গোত্র নেই, সৈন্যও নেই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di counts this speech as a decisive proof and a great sign that his message was true. He was alone, with no clan to protect him and no soldiers to shelter him. He had openly faulted his people's opinions, their religion and their gods; their hatred of him was greater than firm mountains, and they were people of power and might. He told them to gather with their partners and whomever they could, and to bring every plot they were able to, and they could do none of it. Al-Qurtubi is briefer: he was telling them that they would not reach him, and this is among the signs of prophethood.",
+            "bn": "সা'দীর চোখে এ কথাগুলো তাঁর রিসালাতের সত্যতার অকাট্য দলিল, এক মহান নিদর্শন। তিনি ছিলেন একা। বাঁচানোর মতো গোত্র ছিল না, আশ্রয় দেওয়ার মতো সৈন্য ছিল না। কওমের মতামত, তাদের ধর্ম আর তাদের উপাস্যদের দোষ তিনি প্রকাশ্যে ধরিয়ে দিয়েছিলেন। তাঁর প্রতি তাদের বিদ্বেষ ছিল অটল পাহাড়ের চেয়েও বড়, আর ক্ষমতা ও দাপট ছিল তাদেরই হাতে। তিনি তাদের বললেন, শরীকদের নিয়ে, যাকে পারো তাকে নিয়ে জড়ো হও, সাধ্যে যত চক্রান্ত আছে সব চালাও। তারা তার কিছুই পারল না। কুরতুবী বলেন আরও সংক্ষেপে: তিনি জানিয়ে দিচ্ছিলেন যে তারা তাঁর নাগাল পাবে না, আর এটা নবুওয়াতের নিদর্শনগুলোর মধ্যে পড়ে।"
+          },
+          {
+            "en": "Al-Baghawi names the manner of these commands: they are by way of ta'jiz, showing people that they cannot do what they are told to do. Nuh (AS), he says, trusted in Allah's help and did not fear his people's plotting, knowing that neither they nor their gods held any benefit or harm unless Allah wills. At-Tabari has Nuh (AS) say: I am certain you will not harm me unless my Lord wills.",
+            "bn": "এ আদেশগুলো কোন ঢঙে বলা, বাগাভী তার নাম দেন: তা'জীয। অর্থাৎ মানুষকে এমন কিছু করতে বলা, যাতে সে যে তা পারে না সেটাই ধরা পড়ে। তিনি বলেন, নূহ (আঃ) আল্লাহর সাহায্যে আস্থা রাখতেন, কওমের চক্রান্তকে ভয় করতেন না। কারণ তিনি জানতেন, আল্লাহ না চাইলে তাদের হাতে বা তাদের উপাস্যদের হাতে কোনো উপকারও নেই, ক্ষতিও নেই। তাবারী নূহ (আঃ)-এর মুখে বসান: আমি নিশ্চিত, আমার রব না চাইলে তোমরা আমার ক্ষতি করতে পারবে না।"
+          },
+          {
+            "en": "The news was also for the Prophet ﷺ who was told to recite it. At-Tabari says that although this is a report about Nuh (AS), it is an urging from Allah to His Prophet Muhammad ﷺ to follow his example, and it shows him the right path in the message he was charged to deliver. Al-Qurtubi calls it a consolation for him and a strengthening of his heart. Ibn Kathir sets beside it the words of Hud (AS), treated in the reflections on 11:54 and 11:56. In 7:195 the Prophet ﷺ is told to say something close to it himself.",
+            "bn": "যাঁকে এ খবর পড়ে শোনাতে বলা হলো, কথাগুলো তাঁর জন্যও। তাবারী বলেন, এটা নূহ (আঃ) সম্পর্কে খবর হলেও এর ভেতরে আল্লাহ তাঁর নবী মুহাম্মাদ ﷺ-কে উৎসাহ দিচ্ছেন নূহ (আঃ)-এর আদর্শ ধরতে। যে বার্তা পৌঁছানোর ভার তাঁকে দেওয়া হয়েছে, তাতে সঠিক পথ কোনটা, তা-ও দেখিয়ে দিচ্ছেন। কুরতুবীর কাছে এটা তাঁর জন্য সান্ত্বনা, তাঁর মনের জোর বাড়ানো। ইবন কাসীর এর পাশে রাখেন হূদ (আঃ)-এর কথা, যার আলোচনা আছে ১১:৫৪ ও ১১:৫৬ আয়াতে। আর ৭:১৯৫ আয়াতে নবী ﷺ-কে নিজের মুখেই এর কাছাকাছি কথা বলতে বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Licence to Provoke",
+          "bn": "উসকানি দেওয়ার ছাড়পত্র নয়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse; the narration about the fast was cited only for a verb. The verse describes the people of Nuh (AS), who denied a prophet and meant him harm, and it licenses nothing against any living person or community. Nor does it permit anyone to dare others to violence, or ask a believer under threat to refuse safety. As-Sa'di and al-Qurtubi read the challenge as a proof of prophethood, and al-Baghawi as a way of showing the deniers that they were powerless.",
+            "bn": "এখানে দেখা কোনো তাফসীরই এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয় না। রোজার বর্ণনাটি এসেছিল কেবল ক্রিয়াটির জন্য। আয়াতটি বলছে নূহ (আঃ)-এর কওমের কথা, যারা এক নবীকে মিথ্যাবাদী বলেছিল আর তাঁর অনিষ্ট চেয়েছিল। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কাউকে মারামারির চ্যালেঞ্জ ছোড়ার অনুমতিও দেয় না, হুমকির মুখে থাকা মুমিনকে নিরাপদ পথ প্রত্যাখ্যান করতেও বলে না। সা'দী ও কুরতুবী এ চ্যালেঞ্জকে দেখেন নবুওয়াতের দলিল হিসেবে, আর বাগাভী দেখেন অস্বীকারকারীরা যে কত অক্ষম তা ধরিয়ে দেওয়ার উপায় হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Still Reminding, Still Relying",
+          "bn": "উপদেশও থামেনি, ভরসাও না"
+        },
+        "p": [
+          {
+            "en": "Few of us will face the anger of a whole people, but many know a small version of the first clause: a reminder that was once welcome grows heavy, and then the person who gives it does too. The verse shows an order worth keeping. He spoke of Allah first and of their plan second. In a family, an office or a friendship, it helps to settle whom I rely on before I count who is against me.",
+            "bn": "গোটা এক কওমের রাগের সামনে আমাদের কম জনকেই দাঁড়াতে হয়। তবে প্রথম কথাটার ছোট একটা রূপ অনেকেরই চেনা: যে উপদেশ একদিন ভালো লাগত তা ভারী হয়ে ওঠে, তারপর উপদেশ দেওয়া মানুষটাও। আয়াতটি একটা ক্রম দেখায়, যা ধরে রাখার মতো। তিনি আগে বললেন আল্লাহর কথা, পরে তাদের পরিকল্পনার কথা। পরিবারে, অফিসে বা বন্ধুত্বে কে কে আমার বিপক্ষে তা গোনার আগে ঠিক করে নেওয়া ভালো, আমার ভরসা কার উপর।"
+          },
+          {
+            "en": "The verse can also be heard from the other side. His people found both the man and his reminding heavy. If someone's counsel has begun to tire me, I can ask whether it is the manner I mind or the truth in it. And when I say tawakkaltu, I have relied, al-Qurtubi's explanation gives me two questions. Is reliance my state on ordinary days, as it was his? And on the hard day, would the people around me learn from how I stand that I believe Allah is enough?",
+            "bn": "আয়াতটি উল্টো দিক থেকেও শোনা যায়। তাঁর কওমের কাছে মানুষটা আর তাঁর উপদেশ, দুটোই ভারী লেগেছিল। কারও উপদেশ যদি আমাকে ক্লান্ত করতে শুরু করে, নিজেকে জিজ্ঞেস করতে পারি: আমার আপত্তি কি তার বলার ধরনে, নাকি কথার সত্যটায়? আর যখন বলি তাওয়াক্কালতু, আমি ভরসা করেছি, তখন কুরতুবীর ব্যাখ্যা থেকে দুটি প্রশ্ন ওঠে। সাধারণ দিনগুলোতেও কি আমি ভরসা নিয়ে থাকি, যেমন তিনি থাকতেন? আর কঠিন দিনে আমার দাঁড়ানোর ভঙ্গি দেখে আশপাশের মানুষ কি বুঝবে, আমি বিশ্বাস করি আল্লাহই যথেষ্ট?"
+          }
+        ]
+      }
+    ]
+  },
   "10:73": {
     "sections": [
       {
