@@ -2079,6 +2079,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:25": {
+    "sections": [
+      {
+        "h": {
+          "en": "Twelve Words After the Commands",
+          "bn": "হুকুমের পরে বারোটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Rabbukum a'lamu bima fi nufusikum, in takunu salihina fa-innahu kana li-l-awwabina ghafura: your Lord knows best what is in your souls; if you are righteous, He is ever forgiving to those who keep returning. The verses before it, 17:23 and 17:24, gave orders: no sigh, no rebuke, a noble word, a lowered wing, a prayer. These twelve Arabic words add no new order. They say what Allah knows, set a condition, and make a promise. At-Tabari and al-Muyassar open their comments with the same address: O people.",
+            "bn": "রাব্বুকুম আ'লামু বিমা ফী নুফূসিকুম, ইন তাকূনূ সালিহীনা ফাইন্নাহূ কানা লিল আওয়াবীনা গাফূরা: তোমাদের মনে কী আছে, তোমাদের রব তা সবচেয়ে ভালো জানেন। তোমরা নেককার হলে, যারা বারবার ফিরে আসে তাদের জন্য তিনি পরম ক্ষমাশীল। আগের আয়াতগুলো, ১৭:২৩ ও ১৭:২৪, হুকুম দিয়েছে: উফ নয়, ধমক নয়, সম্মানের কথা, নামানো ডানা, আর দোয়া। এই বারোটি আরবি শব্দে নতুন কোনো হুকুম নেই। আছে আল্লাহ কী জানেন সেই কথা, একটি শর্ত আর একটি ওয়াদা। তাবারী ও মুয়াসসারের ব্যাখ্যা শুরু হয় একই ডাকে: হে মানুষ।"
+          },
+          {
+            "en": "Why does it stand here? Ma'arif al-Qur'an answers from daily life. Children live with their parents all the time, and conditions at home do not stay the same. On some occasion a word may come out that falls short of the respect due, and then the warning of Hell stands before the person who said it. This verse, it explains, was spoken to remove that doubt and burning of the heart. Whoever said such a thing out of anxiety or lack of thought, with no wish to be disrespectful, must repent and resolve never to do it again.",
+            "bn": "আয়াতটি এখানে কেন? মাআরিফুল কুরআন জবাব দেয় রোজকার জীবন থেকে। সন্তান সারাক্ষণ মা-বাবার সঙ্গেই থাকে, আর ঘরের অবস্থা সবসময় এক রকম যায় না। কোনো এক সময়ে মুখ থেকে এমন কথা বেরিয়ে যেতে পারে যা আদবের খেলাফ। তখন যে বলেছে, তার সামনে এসে দাঁড়ায় জাহান্নামের সতর্কবাণী। মাআরিফ বলে, মনের সেই খটকা আর জ্বালা দূর করতেই এ আয়াত। অসম্মানের ইচ্ছা ছাড়া, অস্থিরতায় বা না ভেবে যে এমন কথা বলে ফেলেছে, তাকে তওবা করতে হবে, আর মনে পাকা করে নিতে হবে যে এমনটা আর কখনো করবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tenderness, Contempt, or Show",
+          "bn": "মমতা, তাচ্ছিল্য, নাকি লোকদেখানো"
+        },
+        "p": [
+          {
+            "en": "What is it that He knows best? At-Tabari fills the phrase from both sides. It is the honour you give your fathers and mothers and your devotion to them. It is also any belief that their rights are a light matter, any undutifulness, and whatever else your breasts conceal. None of it is hidden from Him, and He will repay you for the good of it and the bad. So beware, he concludes, of hiding ill will toward them or tying your hearts to disobeying them. The verse warns before it comforts.",
+            "bn": "তিনি সবচেয়ে ভালো জানেন, কিন্তু কী জানেন? তাবারী দুই দিক থেকেই জবাব দেন। মা-বাবাকে আপনারা যে সম্মান দেন, তাঁদের প্রতি যে সদাচরণ করেন, তা তিনি জানেন। আবার তাঁদের হককে হালকা ভাবা, তাঁদের অবাধ্যতা, বুকের ভেতরে লুকানো আর যা কিছু আছে, তা-ও জানেন। এর কিছুই তাঁর কাছে গোপন নয়, আর ভালো-মন্দ দুটোরই বদলা তিনি দেবেন। তাই তাবারীর শেষ কথা: সাবধান, তাঁদের প্রতি মনে খারাপ কিছু লুকিয়ে রাখবেন না, অবাধ্যতার ইচ্ছা পুষে রাখবেন না। আয়াতটি সান্ত্বনা দেওয়ার আগে সতর্ক করে।"
+          },
+          {
+            "en": "Al-Qurtubi's list goes a step further. The heart may hold mercy and tenderness for them. It may hold the opposite, undutifulness. Or it may have turned the outward kindness into riya', a show for other people. A son or daughter can do everything the previous verses ask while guests are watching, with a heart that is somewhere else. Nobody at the table would know. The verse speaks about the place that nobody at the table can see.",
+            "bn": "কুরতুবীর তালিকা আরও এক ধাপ এগোয়। মনে থাকতে পারে মা-বাবার জন্য দয়া আর মমতা। থাকতে পারে তার উল্টোটা, অবাধ্যতা। আবার এমনও হতে পারে, বাইরের সদাচরণটুকু হয়ে গেছে রিয়া, মানুষকে দেখানোর জিনিস। মেহমানের সামনে একজন ছেলে বা মেয়ে আগের আয়াতের সব হুকুমই মেনে চলতে পারে, অথচ মন পড়ে থাকে অন্য কোথাও। দস্তরখানে বসা কেউ তা টের পাবে না। যে জায়গাটা দস্তরখানের কেউ দেখতে পায় না, আয়াত কথা বলছে সেটা নিয়েই।"
+          },
+          {
+            "en": "As-Sa'di says it in terms of where Allah looks: at your hearts and the good and bad in them, not at your outward works and bodies. A hadith in Sahih Muslim (2564), from Abu Hurayrah (RA), is close to this and names deeds beside hearts; the reflection on 22:37 gives its wording. It is a general teaching, and no commentary read here ties it to this verse. For a child at home it cuts both ways. Good manners do not hide contempt, and a clumsy sentence does not cancel love.",
+            "bn": "সা'দী কথাটা বলেন আল্লাহ কোথায় তাকান সেই দিক থেকে: তিনি দেখেন তোমাদের অন্তর আর তার ভালো-মন্দ, তোমাদের বাইরের কাজ আর শরীর নয়। সহীহ মুসলিমে (২৫৬৪) আবু হুরায়রা (রাঃ) থেকে এর কাছাকাছি একটি হাদীস আছে। সেখানে অন্তরের পাশে আমলের কথাও এসেছে। হাদীসের পুরো কথাটা আছে ২২:৩৭ আয়াতের আলোচনায়। এটি সাধারণ শিক্ষা, এখানে পড়া কোনো তাফসীর একে এই আয়াতের সঙ্গে জোড়েনি। ঘরে থাকা সন্তানের জন্য কথাটার দুটো দিক আছে। ভালো আদবকায়দা তাচ্ছিল্যকে আড়াল করতে পারে না, আবার বেখেয়ালি একটা বাক্য ভালোবাসাকে মুছে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word That Escaped",
+          "bn": "মুখ ফসকে বেরোনো কথা"
+        },
+        "p": [
+          {
+            "en": "An early reading of the verse turns on the word badira, a thing that gets out before it is meant. In at-Tabari, Sa'id ibn Jubayr says the verse is about the badira that comes from a man toward his parents when he means nothing but good by it. Al-Qurtubi's version of the saying compares it to a thing that escapes and to a slip, toward both parents or either of them, with no harm intended. The abridged English Ibn Kathir has it as a man who said something he did not think would offend his parents.",
+            "bn": "আয়াতটির একটি পুরোনো ব্যাখ্যা দাঁড়িয়ে আছে 'বাদিরা' শব্দের উপর, মানে ইচ্ছা করার আগেই বেরিয়ে আসা কিছু। তাবারীর বর্ণনায় সাঈদ ইবন জুবাইর বলেন, আয়াতটি সেই বাদিরা নিয়ে, যা মা-বাবার প্রতি কারও মুখ থেকে বেরিয়ে যায়, অথচ সে ভালো ছাড়া আর কিছু চায়নি। কুরতুবীর বর্ণনায় এর তুলনা হাত ফসকে যাওয়া জিনিস আর পা পিছলানোর সঙ্গে। তা দুজনের প্রতিই হতে পারে, কিংবা তাঁদের যেকোনো একজনের প্রতি, মনে কোনো খারাপ ইচ্ছা ছাড়াই। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে কথাটা এমন: লোকটি এমন কিছু বলেছে, যা মা-বাবার মনে লাগবে বলে সে ভাবেনি।"
+          },
+          {
+            "en": "Al-Baghawi's version of Sa'id's words adds the outcome: he is not taken to task for it. At-Tabari describes the case in his own words, a lapse that came from you, or a slip in some duty you owe them, while you keep the other obligations Allah laid on you. None of them pretends that the word was never said. It was said, and a parent heard it. The verse answers a different question: whether the person who said it can still come back.",
+            "bn": "বাগাভীর বর্ণনায় সাঈদের কথার সঙ্গে ফলটাও আছে: এর জন্য তাকে পাকড়াও করা হবে না। তাবারী নিজের ভাষায় অবস্থাটা বোঝান: তোমাদের কাছ থেকে হয়ে যাওয়া কোনো ত্রুটি, কিংবা তাঁদের পাওনা কোনো হকে পিছলে যাওয়া, যখন আল্লাহর দেওয়া অন্য ফরযগুলো তোমরা ঠিকই পালন করছ। কথাটা যে বলাই হয়নি, এমন ভান কেউ করেন না। কথাটা বলা হয়েছে, মা বা বাবা তা শুনেছেনও। আয়াত জবাব দেয় অন্য প্রশ্নের: যে বলেছে, সে কি এখনো ফিরে আসতে পারে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Passing Lapse, Settled Will",
+          "bn": "ক্ষণিকের ভুল, স্থির ইচ্ছা"
+        },
+        "p": [
+          {
+            "en": "In takunu salihin: if you are righteous. The commentators explain the condition in ways that lie close together. At-Tabari: if you have set right your intentions toward them, obeyed Allah in the devotion He commanded and stood by their rights over you. Al-Baghawi: if you are dutiful and obedient after having fallen short. Al-Qurtubi: if you are truthful in your intention to be good to your parents. As-Sa'di and al-Muyassar: if your will and your aims are set on Allah's pleasure and on what brings you near Him.",
+            "bn": "ইন তাকূনূ সালিহীন: তোমরা যদি নেককার হও। শর্তটার ব্যাখ্যায় তাফসীরকারদের কথাগুলো কাছাকাছি। তাবারী: যদি তাঁদের ব্যাপারে নিজেদের নিয়ত ঠিক করে নাও, আল্লাহ যে সদাচরণের হুকুম দিয়েছেন তা মেনে চলো, আর তোমাদের উপর তাঁদের যে হক তা আদায় করো। বাগাভী: যদি কমতির পরে তোমরা সৎ ও অনুগত হও। কুরতুবী: যদি মা-বাবার সঙ্গে ভালো ব্যবহারের নিয়তে তোমরা সত্যবাদী হও। সা'দী ও মুয়াসসার: যদি তোমাদের ইচ্ছা আর লক্ষ্য হয় আল্লাহর সন্তুষ্টি, আর যা তোমাদের তাঁর কাছে নেয়।"
+          },
+          {
+            "en": "As-Sa'di then draws a distinction that keeps the promise honest. The righteous, he says, have no settled wishes in their hearts for anything other than Allah. What they are forgiven are the passing things that do not settle, the kind that human nature brings on at some moment or other. A sharp word that is regretted passes. Sharpness that has become the ordinary way of speaking at home has settled, and it would be hard to find shelter for it in his words.",
+            "bn": "এরপর সা'দী এমন এক পার্থক্য টানেন, যা ওয়াদাটাকে খাঁটি রাখে। তিনি বলেন, নেককারদের অন্তরে আল্লাহ ছাড়া আর কারও জন্য স্থির হয়ে বসা কোনো ইচ্ছা থাকে না। তাদের যা মাফ করা হয়, তা হলো ক্ষণিকের ব্যাপার, যা মনে গেঁথে বসে না। মানুষের স্বভাব থেকেই কোনো না কোনো সময় তা এসে পড়ে। যে ধারালো কথার জন্য পরে অনুতাপ হয়, তা ক্ষণিকের। কিন্তু ঘরে রুক্ষভাবে কথা বলাটাই যদি নিত্যদিনের ধরন হয়ে যায়, তবে তা গেঁথে বসেছে। সা'দীর কথায় তার জন্য আশ্রয় খুঁজে পাওয়া কঠিন।"
+          },
+          {
+            "en": "Al-Qurtubi calls the end of the verse a promise of forgiveness with a condition: righteousness, and return after return to obeying Allah. So it is no permit for a habit of harshness. Nor should anyone quote it at a parent who has been hurt. It tells the child how to come back; it does not tell the parent how to feel. And since at-Tabari's condition includes standing by the rights they hold over you, coming back means putting things right with them as well.",
+            "bn": "আয়াতের শেষ অংশকে কুরতুবী বলেন শর্তযুক্ত ক্ষমার ওয়াদা। শর্ত হলো নেককার হওয়া, আর আল্লাহর আনুগত্যের দিকে একবারের পর আরেকবার ফিরে আসা। তাই রুক্ষতাকে অভ্যাস বানানোর কোনো অনুমতি এখানে নেই। কষ্ট পাওয়া মা বা বাবাকে এ আয়াত শুনিয়ে দেওয়াও ঠিক নয়। আয়াতটি সন্তানকে শেখায় কীভাবে ফিরতে হয়, মা-বাবাকে বলে দেয় না তাঁদের কেমন লাগা উচিত। তাবারীর শর্তে তাঁদের হক আদায়ের কথাও আছে। তাই ফিরে আসা মানে তাঁদের সঙ্গে ব্যাপারটা মিটিয়ে নেওয়াও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Counts as an Awwab",
+          "bn": "আওয়াব বলা হবে কাকে"
+        },
+        "p": [
+          {
+            "en": "The promise is made to al-awwabin, and at-Tabari records that the commentators differed over who they are. Some said those who glorify Allah; he relates it from Ibn 'Abbas (RA) and 'Amr ibn Shurahbil. Al-Baghawi gives the evidence for that view, the call to the mountains about Dawud (AS) in 34:10, ya jibalu awwibi ma'ahu, O mountains, echo with him. Others said the obedient who do good, which is also related from Ibn 'Abbas. Qatada said the obedient, the people of prayer.",
+            "bn": "ওয়াদাটা আওয়াবীনদের জন্য। তাবারী জানান, এরা কারা তা নিয়ে তাফসীরকারদের মত এক নয়। কেউ বলেন, যারা আল্লাহর তাসবীহ পড়ে। তাবারী এটি বর্ণনা করেন ইবন আব্বাস (রাঃ) ও আমর ইবন শুরাহবীল থেকে। এ মতের দলিল দেন বাগাভী: ৩৪:১০ আয়াতে দাঊদ (আঃ)-এর প্রসঙ্গে পাহাড়কে বলা কথা, ইয়া জিবালু আওয়িবী মাআহূ, হে পাহাড়, তাঁর সঙ্গে সুর মেলাও। কেউ বলেন, এরা অনুগত ও সৎকর্মশীল মানুষ। এ কথাও ইবন আব্বাস থেকেই বর্ণিত। কাতাদা বলেন, অনুগত মানুষ, নামাযের মানুষ।"
+          },
+          {
+            "en": "A further group tied the name to an hour of prayer. Al-Baghawi quotes Muhammad ibn al-Munkadir: the awwab is whoever prays between maghrib and 'isha'. 'Awn al-'Uqayli, in at-Tabari and al-Qurtubi, said those who pray the duha, the forenoon prayer. Beside this al-Baghawi and al-Qurtubi set a hadith found in Sahih Muslim (748), from Zayd ibn Arqam (RA), in which the Prophet ﷺ names the prayer of the awwabin and gives its time, once the sun has grown hot. The reflection on 38:18 quotes it whole.",
+            "bn": "আরেক দল নামটিকে জোড়েন নামাযের বিশেষ এক সময়ের সঙ্গে। বাগাভী মুহাম্মাদ ইবনুল মুনকাদিরের কথা আনেন: আওয়াব সে, যে মাগরিব আর ইশার মাঝে নামায পড়ে। তাবারী ও কুরতুবীর বর্ণনায় আওন আল-উকাইলী বলেন, যারা দুহার নামায পড়ে, মানে সকালের রোদ চড়ার পরের নামায। এর পাশে বাগাভী ও কুরতুবী একটি হাদীস রাখেন, যা সহীহ মুসলিমে (৭৪৮) যায়দ ইবন আরকাম (রাঃ) থেকে এসেছে। নবী ﷺ সেখানে আওয়াবীনের নামাযের কথা বলেছেন আর তার সময় জানিয়েছেন, রোদ যখন তেতে ওঠে। পুরো হাদীসটি আছে ৩৮:১৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The evening prayer carries the same name in other reports, as the reflection on 32:16 notes. Al-Baghawi relates a saying of Ibn 'Abbas (RA) about it, and Ma'arif al-Qur'an mentions a hadith about extra prayers after maghrib; neither gives a grading, so they are only noted here. Ma'arif does hear a hint in the verse: the ability to pray such prayers is granted to people who turn back and repent.",
+            "bn": "অন্য কিছু বর্ণনায় সন্ধ্যার নামাযেরও এই নাম এসেছে, ৩২:১৬ আয়াতের আলোচনায় যেমন বলা আছে। এ নিয়ে বাগাভী ইবন আব্বাস (রাঃ)-এর একটি কথা আনেন, আর মাআরিফুল কুরআন মাগরিবের পরের নফল নিয়ে একটি হাদীসের উল্লেখ করে। কোনোটিরই মান সেখানে বলা নেই, তাই এখানে শুধু উল্লেখটুকুই থাকল। তবে মাআরিফ আয়াতটিতে একটি ইশারা পায়: এমন নামাযের তাওফীক পায় তারাই, যারা ফিরে আসে আর তওবা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Same Fall Repeats",
+          "bn": "বারবার পড়ে গেলে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari relates another answer through chain after chain. Asked about this verse, Sa'id ibn al-Musayyib said: the servant who sins, then repents, then sins, then repents. 'Ata' ibn Yasar told it with Allah's side included. The servant sins and repents, and Allah accepts his repentance; he sins again and repents, and Allah accepts it again; and if he repents after the third time, Allah turns to him with an acceptance that is not wiped away. Neither of them praises the falling. What earns the name is that he comes back each time.",
+            "bn": "আরেকটি জবাব তাবারী আনেন সনদের পর সনদে। আয়াতটি নিয়ে জিজ্ঞেস করা হলে সাঈদ ইবনুল মুসাইয়িব বলেন: সেই বান্দা, যে গুনাহ করে তারপর তওবা করে, আবার গুনাহ করে আবার তওবা করে। আতা ইবন ইয়াসার বলেন আল্লাহর দিকের কথাটাও। বান্দা গুনাহ করে তওবা করে, আল্লাহ তা কবুল করেন। আবার গুনাহ করে তওবা করে, আল্লাহ আবার কবুল করেন। তৃতীয়বারের পরও যদি সে তওবা করে, আল্লাহ তা এমনভাবে কবুল করেন যা আর মুছে যায় না। পড়ে যাওয়ার প্রশংসা এঁরা কেউ করেননি। নামটা সে পায় প্রতিবার ফিরে আসে বলে।"
+          },
+          {
+            "en": "'Ubayd ibn 'Umayr described the awwab as the person who remembers his sins when he is alone and asks Allah to forgive them, and Mujahid agreed. Al-Qurtubi has a close saying from Ibn 'Abbas (RA): the awwab is the hafiz, the watchful, who asks forgiveness whenever he recalls his faults. In another report 'Ubayd says: we used to count as the watchful awwab whoever says, O Allah, forgive me what I did in this gathering of mine. Those are his own words, not a hadith. Awwab and hafiz stand side by side again in 50:32.",
+            "bn": "উবাইদ ইবন উমাইরের বর্ণনায় আওয়াব সেই মানুষ, যে একা থাকলে নিজের গুনাহগুলো মনে করে আর আল্লাহর কাছে মাফ চায়। মুজাহিদও এ কথায় একমত। কুরতুবী ইবন আব্বাস (রাঃ) থেকে এর কাছাকাছি একটি কথা আনেন: আওয়াব হলো হাফীয, মানে সজাগ মানুষ, নিজের ভুল মনে পড়লেই যে ইস্তিগফার করে। আরেক বর্ণনায় উবাইদ বলেন: আমরা সজাগ আওয়াব বলে গণ্য করতাম তাকে, যে বলে, হে আল্লাহ, আমার এই মজলিসে আমি যা করেছি তা মাফ করে দিন। কথাটা তাঁর নিজের, হাদীস নয়। আওয়াব আর হাফীয আবার পাশাপাশি এসেছে ৫০:৩২ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Home From a Journey",
+          "bn": "সফর থেকে ঘরে ফেরা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari weighs these answers and chooses: the awwab is the person who repents of sin, returning from disobeying Allah to obeying Him, from what He dislikes to what pleases Him. His reason is the word itself. The Arabs say aba of someone who comes home from his journey, or passes out of a state into another, and he cites the poet 'Abid ibn al-Abras: every absent person returns, but the absent in death does not return (our translation). So a man is a'ib from his journey, he says, and awwab from his sins.",
+            "bn": "এসব জবাব যাচাই করে তাবারী বেছে নেন একটি: আওয়াব সে, যে গুনাহ থেকে তওবা করে, আল্লাহর নাফরমানি থেকে তাঁর আনুগত্যে ফেরে, তাঁর অপছন্দের কাজ থেকে ফেরে তাঁর পছন্দের কাজে। তাঁর যুক্তি শব্দটার ভেতরেই। কেউ সফর থেকে ঘরে ফিরলে, কিংবা এক অবস্থা থেকে আরেক অবস্থায় গেলে আরবরা বলে 'আবা'। তাবারী কবি আবীদ ইবনুল আবরাসের পঙ্‌ক্তিও আনেন: দূরে যাওয়া প্রত্যেকেই ফিরে আসে, কিন্তু মৃত্যু যাকে দূরে নিয়েছে সে ফেরে না (আমাদের অনুবাদ)। তাই তিনি বলেন, মানুষ সফর থেকে ফিরলে 'আয়িব', আর গুনাহ থেকে ফিরলে 'আওয়াব'।"
+          },
+          {
+            "en": "Ibn Kathir calls this correct, since awwab comes from awb, returning, and brings 88:25, to Us is their return. He also cites, more briefly, a hadith. In Sahih al-Bukhari (1797), Ibn 'Umar (RA) relates the Prophet's ﷺ words on returning from a campaign, Hajj or 'Umra: \"None has the right to be worshipped but Allah; He is One and has no partner. All the kingdoms is for Him, and all the praises are for Him, and He is Omnipotent. We are returning with repentance, worshipping, prostrating, and praising our Lord. He has kept up His promise and made His slave victorious, and He Alone defeated all the clans of (nonbelievers).\"",
+            "bn": "ইবন কাসীর এটিকেই সঠিক মত বলেন, কারণ আওয়াব এসেছে 'আওব' থেকে, মানে ফেরা। তিনি ৮৮:২৫ আয়াত আনেন, আমাদের কাছেই তাদের ফিরে আসা। একটি হাদীসও আনেন, তবে ছোট আকারে। সহীহ বুখারীতে (১৭৯৭) ইবন উমর (রাঃ) বলেন, নবী ﷺ যখনই যুদ্ধ, হজ বা উমরা থেকে ফিরতেন, বলতেন: \"আল্লাহ ছাড়া কোনো ইলাহ নেই, তিনি একা, তাঁর কোনো শরীক নেই। রাজত্ব তাঁরই, প্রশংসাও তাঁরই, আর তিনি সবকিছুর উপর ক্ষমতাবান। আমরা ফিরছি তওবা করতে করতে, ইবাদত করতে করতে, সিজদা করতে করতে, আমাদের রবের প্রশংসা করতে করতে। আল্লাহ তাঁর ওয়াদা সত্য করেছেন, তাঁর বান্দাকে সাহায্য করেছেন, আর একাই সব দলকে পরাজিত করেছেন।\""
+          },
+          {
+            "en": "The hadith is about travel, not about this verse; Ibn Kathir brings it for ayibun, returning, a word from the same family as awwab. Al-Qurtubi does not choose. After the sayings of Ibn al-Musayyib, Ibn 'Abbas and 'Ubayd he remarks that they are close to each other, and he too traces the word to coming back. The picture that remains is of a traveller nearing home with repentance on his tongue, who will have to set out and come home many times more.",
+            "bn": "হাদীসটি সফর নিয়ে, এ আয়াত নিয়ে নয়। ইবন কাসীর এটি এনেছেন 'আয়িবূন' শব্দের জন্য, মানে যারা ফিরছে, আওয়াব শব্দেরই পরিবারের একটি শব্দ। কুরতুবী কোনো মত বেছে নেন না। ইবনুল মুসাইয়িব, ইবন আব্বাস আর উবাইদের কথাগুলো এনে তিনি বলেন, এগুলো একে অন্যের কাছাকাছি। শব্দটার গোড়ায় তিনিও দেখেন ফিরে আসা। শেষে যে ছবিটা থেকে যায়, তা এক মুসাফিরের। মুখে তওবা নিয়ে সে ঘরের কাছে চলে এসেছে, আর তাকে আরও বহুবার বেরোতে হবে, আবার ফিরতেও হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After a Hard Evening at Home",
+          "bn": "ঘরে কঠিন এক সন্ধ্যার পরে"
+        },
+        "p": [
+          {
+            "en": "What would this look like tonight? Do not dress the word up, since your Lord knows better than you what lay behind it. Ask whether it was tiredness or the contempt at-Tabari warned of. When you are alone, seek forgiveness, as 'Ubayd described, and make the resolve Ma'arif asks for. Then go back into the room and take up the duty that slipped. If it happens again, return again; but let each return aim at being the last such evening.",
+            "bn": "আজ রাতে ব্যাপারটা কেমন হতে পারে? কথাটাকে সাজিয়ে-গুছিয়ে ঢাকতে যাবেন না, এর পেছনে কী ছিল তা আপনার রব আপনার চেয়ে ভালো জানেন। নিজেকে জিজ্ঞেস করুন, সেটা ক্লান্তি ছিল, নাকি সেই তাচ্ছিল্য যার ব্যাপারে তাবারী সাবধান করেছেন। একা হলে মাফ চান, উবাইদ যেমন বলেছেন। মাআরিফ যে সংকল্পের কথা বলে, তা করুন। তারপর ঘরে ফিরে যান, যে দায়িত্বে পিছলে গিয়েছিলেন সেটা আবার হাতে নিন। আবার হয়ে গেলে আবার ফিরুন। তবে প্রতিবার ফেরার সময় চাওয়াটা যেন হয়, এমন সন্ধ্যা এটাই শেষ।"
+          },
+          {
+            "en": "Some readers carry something heavier. Your parents may have died before you could take a word back, or they may have been hard on you, so that this passage hurts to read. The verse does not ask you to pretend. It begins by saying that your Lord knows what is in your souls, and the hurt is known to Him too. It passes no verdict on your family, and it gives nobody the means to judge another's. If they have died, the reflection on 17:23 and 17:24 speaks about praying for them. The way back to a forgiving Lord is still open to you.",
+            "bn": "কোনো কোনো পাঠক আরও ভারী কিছু বয়ে বেড়ান। হয়তো কথাটা ফিরিয়ে নেওয়ার আগেই আপনার মা-বাবা চলে গেছেন। হয়তো তাঁরা আপনার প্রতি কঠোর ছিলেন, আর তাই এই আয়াতগুলো পড়তে কষ্ট হয়। আয়াতটি আপনাকে ভান করতে বলে না। শুরুতেই সে বলে, আপনার মনে কী আছে আপনার রব তা জানেন। কষ্টটাও তাঁর জানা। আপনার পরিবার নিয়ে সে কোনো রায় দেয় না, অন্যের পরিবারকে বিচার করার উপায়ও কারও হাতে তুলে দেয় না। তাঁরা চলে গিয়ে থাকলে, তাঁদের জন্য দোয়ার কথা আছে ১৭:২৩ ও ১৭:২৪ আয়াতের আলোচনায়। আর ক্ষমাশীল রবের দিকে ফেরার পথ আপনার জন্য এখনো খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "17:26": {
     "sections": [
       {

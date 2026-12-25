@@ -63113,6 +63113,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When something of yours is damaged, mend what you can and wait before you call it a loss; and treat people who have little with gentleness, never as easy prey.",
     "lessonBn": "আপনার কিছু নষ্ট হলে যতটা পারেন সারিয়ে নিন, তাকে নিছক ক্ষতি বলার আগে একটু অপেক্ষা করুন; আর যাদের সম্বল অল্প, তাদের সহজ শিকার না ভেবে কোমল আচরণ করুন।"
+  },
+  "17:25": {
+    "reflectionEn": "An ordinary kitchen, a tired evening. A question is asked for the third time, and a sharp word is out before I have chosen it. Nobody in the room can see what was behind it: whether I was worn out and meant no harm, or had been nursing an old contempt. This verse says my Lord knows, better than I do. That warns me, because a polite face can cover a cold heart. It also comforts me, because a slip is not the whole of me. The promise is for those who keep coming back. So I will not use it to excuse tomorrow's sharp word. I will use it to go back into the kitchen, soften my voice, and ask Allah to forgive me.",
+    "reflectionBn": "সাধারণ একটা রান্নাঘর, ক্লান্ত এক সন্ধ্যা। একই প্রশ্ন তৃতীয়বার এল, আর ভেবে ওঠার আগেই মুখ থেকে বেরিয়ে গেল ধারালো একটা কথা। এর পেছনে কী ছিল, ঘরের কেউ তা দেখতে পায় না। আমি কি শুধু ক্লান্ত ছিলাম, মনে খারাপ কিছু ছিল না? নাকি পুরোনো কোনো তাচ্ছিল্য মনে পুষে রেখেছিলাম? আয়াতটি বলছে, আমার রব জানেন, আমার নিজের চেয়েও ভালো জানেন। কথাটা আমাকে সাবধান করে, কারণ ভদ্র মুখের আড়ালে ঠান্ডা মন লুকিয়ে থাকতে পারে। আবার সান্ত্বনাও দেয়, কারণ একবারের পিছলে যাওয়াই আমার সবটুকু নয়। ওয়াদাটা তাদের জন্য, যারা বারবার ফিরে আসে। তাই কালকের ধারালো কথার অজুহাত আমি এখানে খুঁজব না। বরং রান্নাঘরে ফিরে যাব, গলা নরম করব, আর আল্লাহর কাছে মাফ চাইব।",
+    "pointsEn": [
+      "When did a sharp word to my mother or father last escape me, and what was really behind it?",
+      "Is my manner with my parents the same when no one is there to see it?",
+      "Is there a habit of harshness in me that I keep calling a slip?",
+      "After I have done wrong, how long do I usually wait before I turn back to Allah?",
+      "If my parents have died, or were hard on me, what do I still carry about them that I could bring to Allah?"
+    ],
+    "pointsBn": [
+      "মা বা বাবাকে বলা ধারালো কোনো কথা শেষ কবে আমার মুখ ফসকে বেরিয়েছে? তার পেছনে আসলে কী ছিল?",
+      "কেউ দেখার না থাকলেও কি মা-বাবার সঙ্গে আমার ব্যবহার একই রকম থাকে?",
+      "আমার ভেতরে কি রুক্ষতার এমন কোনো অভ্যাস আছে, যাকে আমি বারবার 'হঠাৎ হয়ে গেছে' বলে চালিয়ে দিই?",
+      "অন্যায় করে ফেলার পর আল্লাহর দিকে ফিরতে আমি সাধারণত কতটা দেরি করি?",
+      "আমার মা-বাবা যদি মারা গিয়ে থাকেন, কিংবা আমার প্রতি কঠোর থেকে থাকেন, তবে তাঁদের নিয়ে মনে জমে থাকা কোন কথাটা আমি আল্লাহর কাছে তুলে ধরতে পারি?"
+    ],
+    "lessonEn": "Allah knows what lay behind a word that slipped out; mend your intention toward your parents, and each time you fall short, return to Him: He forgives those who keep returning.",
+    "lessonBn": "মুখ ফসকে বেরোনো কথার পেছনে কী ছিল, আল্লাহ জানেন। মা-বাবার প্রতি নিয়তটা ঠিক করে নিন, আর যতবার ত্রুটি হয় ততবার তাঁর দিকে ফিরুন। যারা বারবার ফিরে আসে, তিনি তাদের মাফ করেন।"
   }
 };
 
