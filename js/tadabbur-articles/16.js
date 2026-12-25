@@ -10187,6 +10187,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:121": {
+    "sections": [
+      {
+        "h": {
+          "en": "His Quality, Then Allah's Acts",
+          "bn": "তাঁর গুণ, তারপর আল্লাহর কাজ"
+        },
+        "p": [
+          {
+            "en": "Shakiran li-an'umihi, ijtabahu wa-hadahu ila siratin mustaqim: grateful for His favours; He chose him and guided him to a straight path. Seven Arabic words carry the portrait of Ibrahim (AS) a step further. The sentence opens without a verb of its own, and al-Qurtubi supplies it: he was grateful. The word leans back on kana, he was, in 16:120, so thanks joins the list begun there: an umma, obedient to Allah, a hanif, not of the idolaters. What those words mean is taken up in the reflection on 16:120.",
+            "bn": "শাকিরান লি-আনউমিহি, ইজতাবাহু ওয়া হাদাহু ইলা সিরাতিম মুস্তাকীম: তাঁর নিয়ামতের শোকরগুজার; তিনি তাকে বেছে নিয়েছেন আর সরল পথ দেখিয়েছেন। সাতটি আরবি শব্দে ইবরাহীম (আঃ)-এর পরিচয় আরও এক ধাপ এগোয়। বাক্যের শুরুতে নিজস্ব কোনো ক্রিয়া নেই, কুরতুবী সেটি বসিয়ে দেন: তিনি শোকরগুজার ছিলেন। শব্দটি ভর দিয়ে আছে ১৬:১২০ আয়াতের 'কানা', অর্থাৎ 'ছিলেন' কথাটির উপর। সেখানে বলা হয়েছিল তিনি এক উম্মত, আল্লাহর অনুগত, হানীফ, মুশরিকদের কেউ নন। সেই তালিকায় এবার যোগ হলো শোকর। ওই শব্দগুলোর অর্থ আছে ১৬:১২০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Then the sentence turns over. Up to this point the words describe Ibrahim (AS); from ijtabahu onwards Allah is the one who acts. Even the small pronouns change places. In li-an'umihi, for His favours, the ending stands for Allah; in the very next word, ijtabahu, He chose him, the ending stands for Ibrahim. One quality of the servant is followed at once by two acts of his Lord, choosing and guiding, and 16:122 goes on to a third, giving. This remark on the order is the article's own; the commentaries read here explain the clauses one at a time.",
+            "bn": "এরপর বাক্যের মোড় ঘোরে। এ পর্যন্ত কথাগুলো ইবরাহীম (আঃ)-এর বর্ণনা, আর ইজতাবাহু থেকে সব কাজ আল্লাহর। ছোট ছোট সর্বনামও জায়গা বদলায়। লি-আনউমিহি, তাঁর নিয়ামতের জন্য, এখানে শেষের 'তাঁর' মানে আল্লাহর। ঠিক পরের শব্দ ইজতাবাহু, তাকে বেছে নিয়েছেন, এখানে 'তাকে' মানে ইবরাহীমকে। বান্দার একটি গুণের পরপরই আসে রবের দুটি কাজ, বেছে নেওয়া আর পথ দেখানো। ১৬:১২২ আয়াতে আসে তৃতীয়টি, দান করা। এই ক্রমের কথাটি এ লেখার নিজের পর্যবেক্ষণ। এখানে পড়া তাফসীরগুলো প্রতিটি অংশ আলাদা করে ব্যাখ্যা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thanks Without a Rival",
+          "bn": "শোকরে কোনো অংশীদার নেই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives the first word a sharp edge. Ibrahim (AS), he says, kept his thanks purely for Allah in what He had favoured him with. In thanking Him for His favours he set no partner beside Him, from the gods, the rivals or anything else, as the idolaters of Quraysh do. Other commentators speak of thanks being given; at-Tabari asks who received it. What follows from his wording is uncomfortable: a person may enjoy a gift, even give thanks for it, and still send the thanks to the wrong address.",
+            "bn": "প্রথম শব্দটিকে তাবারী বেশ ধারালো করে তোলেন। তিনি বলেন, আল্লাহ ইবরাহীম (আঃ)-কে যা কিছু নিয়ামত দিয়েছেন, তার শোকর তিনি খাঁটিভাবে কেবল আল্লাহর জন্যই রাখতেন। সেই শোকরে তিনি কোনো উপাস্য, কোনো সমকক্ষ বা অন্য কিছুকে আল্লাহর শরিক করতেন না, যেমনটা কুরাইশের মুশরিকরা করে। অন্য তাফসীরকারেরা বলেন শোকর আদায়ের কথা। তাবারী প্রশ্ন তোলেন, শোকরটা গেল কার কাছে? তাঁর কথা থেকে যা দাঁড়ায় তা অস্বস্তিকর। মানুষ নিয়ামত ভোগ করতে পারে, এমনকি শোকরও করতে পারে, তবু সেই শোকর চলে যেতে পারে ভুল ঠিকানায়।"
+          },
+          {
+            "en": "This ties the word to what stands just before it. 16:120 ends by saying that he was not of those who associate others with Allah, and this verse begins with his thanks. Read in at-Tabari's way, the second statement shows the first at work: the man whose worship had no partner in it had none in his gratitude either. His own call to his people says as much, though these links are ours, not at-Tabari's: in 29:17 he tells them that what they worship has no power to provide for them, and that they should seek provision from Allah, worship Him and be grateful to Him.",
+            "bn": "এতে শব্দটি জুড়ে যায় ঠিক আগের কথার সঙ্গে। ১৬:১২০ আয়াত শেষ হয় এই বলে যে তিনি মুশরিকদের দলে ছিলেন না। আর এ আয়াত শুরু হয় তাঁর শোকর দিয়ে। তাবারীর মতো করে পড়লে দ্বিতীয় কথাটিতে প্রথমটিরই বাস্তব রূপ দেখা যায়: যাঁর ইবাদতে কোনো শরিক ছিল না, তাঁর কৃতজ্ঞতাতেও ছিল না। নিজের কওমকেও তিনি এ কথাই বলেছিলেন। যোগসূত্রগুলো অবশ্য আমাদের, তাবারীর নয়। ২৯:১৭ আয়াতে তিনি জানান, তোমরা যাদের পূজা কর তারা তোমাদের রিজিক দেওয়ার ক্ষমতা রাখে না। তাই রিজিক চাও আল্লাহর কাছে, ইবাদত কর তাঁর, আর শোকর কর তাঁরই।"
+          },
+          {
+            "en": "None of this makes it wrong to thank a person. At-Tabari is speaking of gods and rivals, and not of a neighbour who helped or a mother who stayed awake. The Qur'an itself joins the two kinds of thanks in 31:14: be grateful to Me and to your parents. The question his gloss raises is where gratitude finally comes to rest. The hand that passes a gift along can be thanked as a hand. The Giver Himself has no equal to share His place, and a heart that knows this can be generous in thanking people.",
+            "bn": "এর মানে এই নয় যে মানুষকে ধন্যবাদ দেওয়া ভুল। তাবারী বলছেন উপাস্য আর সমকক্ষ বানানোর কথা। যে প্রতিবেশী সাহায্য করলেন, যে মা রাত জাগলেন, তাঁদের কথা নয়। কুরআন নিজেই ৩১:১৪ আয়াতে দুই শোকরকে পাশাপাশি রেখেছে: আমার প্রতি কৃতজ্ঞ হও, আর তোমার পিতামাতার প্রতি। তাবারীর ব্যাখ্যা যে প্রশ্ন তোলে তা হলো, কৃতজ্ঞতা শেষ পর্যন্ত গিয়ে কোথায় থামে। যে হাত দানটা পৌঁছে দেয়, তাকে হাত হিসেবে ধন্যবাদ দেওয়া যায়। কিন্তু যিনি আসলে দিলেন, তাঁর জায়গায় ভাগ বসানোর মতো কেউ নেই। এ কথা যে মন জানে, মানুষকে ধন্যবাদ দিতে সে কৃপণতা করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rising to What Thanks Asks",
+          "bn": "শোকরের হক আদায়ে উঠে দাঁড়ানো"
+        },
+        "p": [
+          {
+            "en": "Two other commentators describe the thanks by what it did. Ibn Kathir's gloss is qa'iman bi-shukri ni'ami Allah, standing by the thanks due for Allah's favours, and he sets a verse beside it, 53:37: and Ibrahim, who fulfilled. He explains that verse too: he carried out everything that Allah commanded him. So the evidence Ibn Kathir offers for this gratitude is not a phrase Ibrahim (AS) was heard to say but a duty he was given and completed. On this reading, thanks looks much like obedience.",
+            "bn": "আর দুজন তাফসীরকার এই শোকরকে চেনান কাজ দিয়ে। ইবন কাসীরের ব্যাখ্যা: কাইমান বি-শুকরি নিআমিল্লাহ, আল্লাহর নিয়ামতের শোকর আদায়ে যিনি দাঁড়িয়ে গেছেন। এর পাশে তিনি রাখেন ৫৩:৩৭ আয়াত: আর ইবরাহীম, যিনি পুরোপুরি পালন করেছেন। একই সঙ্গে তার অর্থও বলে দেন: আল্লাহ তাঁকে যা যা আদেশ করেছিলেন, সবই তিনি পালন করেছেন। অর্থাৎ এই কৃতজ্ঞতার প্রমাণ হিসেবে ইবন কাসীর ইবরাহীম (আঃ)-এর মুখের কোনো বাক্য আনেন না। আনেন একটি দায়িত্ব, যা তাঁকে দেওয়া হয়েছিল আর তিনি পূর্ণ করেছিলেন। এ পাঠে শোকরের চেহারা অনেকটাই আনুগত্যের মতো।"
+          },
+          {
+            "en": "As-Sa'di uses the same verb of standing. Allah gave him good in this world, he writes, and favoured him with favours zahira wa-batina, outward and inward, fa-qama bi-shukriha, so he rose to the thanks for them. As-Sa'di does not list which were which. The Qur'an, though, lets us hear Ibrahim (AS) naming both kinds together, and the link is ours: in 26:78 to 26:80 he speaks of the One who created him and guides him, who feeds him and gives him drink, and who cures him when he is ill. Guidance and a meal are credited to one Giver.",
+            "bn": "দাঁড়ানোর এই একই ক্রিয়া আছে সা'দীর কথায়ও। তিনি লেখেন, আল্লাহ তাঁকে দুনিয়ায় কল্যাণ দিয়েছেন, আর দিয়েছেন যাহিরা ওয়া বাতিনা, প্রকাশ্য ও অপ্রকাশ্য নানা নিয়ামত। ফা-কামা বি-শুকরিহা: আর তিনি সেগুলোর শোকর আদায়ে দাঁড়িয়ে গেছেন। কোনটি প্রকাশ্য, কোনটি অপ্রকাশ্য, সা'দী তার তালিকা দেননি। তবে কুরআনে ইবরাহীম (আঃ)-এর মুখেই দুই রকম নিয়ামতের কথা একসঙ্গে শোনা যায়। এই যোগসূত্রটি আমাদের। ২৬:৭৮ থেকে ২৬:৮০ আয়াতে তিনি বলেন সেই সত্তার কথা, যিনি তাঁকে সৃষ্টি করেছেন ও পথ দেখান, খাওয়ান ও পান করান, আর অসুস্থ হলে সারিয়ে তোলেন। হেদায়েত আর এক বেলার খাবার, দুটিরই দাতা একজন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Words, Followed Elsewhere",
+          "bn": "শব্দ দুটি আর যেখানে আছে"
+        },
+        "p": [
+          {
+            "en": "The singular shakir, one who thanks, comes in four places in the Qur'an. Twice it is said of Allah, who appreciates the good His servants do (2:158, 4:147). Once, in 76:3, it names one side of the choice before every human being: shown the way, he is either grateful or ungrateful. The fourth place is this verse. Nuh (AS) is praised with a related form, shakur, in 17:3, but shakir itself is given to only one named person, Ibrahim (AS). What 76:3 leaves open for everyone, this verse reports as settled in one life.",
+            "bn": "একবচনে শাকির, মানে শোকরগুজার, কুরআনে এসেছে চারটি জায়গায়। দুবার আল্লাহর ব্যাপারে, যিনি বান্দার ভালো কাজের কদর করেন (২:১৫৮, ৪:১৪৭)। একবার ৭৬:৩ আয়াতে, প্রতিটি মানুষের সামনে থাকা দুই পথের একটির নাম হিসেবে: পথ দেখানো হয়েছে, এখন সে হয় কৃতজ্ঞ, নয় অকৃতজ্ঞ। চতুর্থ জায়গাটি এই আয়াত। নূহ (আঃ)-এর প্রশংসায় ১৭:৩ আয়াতে এসেছে কাছাকাছি আরেকটি রূপ, শাকূর। কিন্তু শাকির শব্দটি নাম ধরে একজন মানুষের জন্যই এসেছে, তিনি ইবরাহীম (আঃ)। ৭৬:৩ আয়াত যা সবার জন্য খোলা রেখেছে, একটি জীবনে তার ফয়সালা কী হয়েছিল, এ আয়াত তা জানায়।"
+          },
+          {
+            "en": "The other word is rarer still. An'um, this form of the plural for favours, appears in only two verses, and both are in this surah. In 16:112 a secure and well-supplied town denied the an'um of Allah; here one man is grateful for them. The form of the plural is discussed in the reflection on 16:112, and the contrast in the one on 16:114. The Giver was the same in both verses, and so was the word for what He gave. The difference lay in the answer.",
+            "bn": "অন্য শব্দটি আরও বিরল। আনউম, নিয়ামত শব্দের এই বহুবচন রূপটি, এসেছে মাত্র দুটি আয়াতে, আর দুটিই এই সূরায়। ১৬:১১২ আয়াতে নিরাপদ, সচ্ছল এক জনপদ আল্লাহর আনউম অস্বীকার করেছিল। এখানে একজন মানুষ সেই আনউমের জন্য শোকরগুজার। বহুবচনের গঠন নিয়ে কথা আছে ১৬:১১২ আয়াতের আলোচনায়, আর দুইয়ের বৈপরীত্য নিয়ে ১৬:১১৪ আয়াতের আলোচনায়। দুই আয়াতেই দাতা একজন, দানের নামও এক। তফাত শুধু জবাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Picked Out for Which Honour",
+          "bn": "কোন মর্যাদার জন্য বাছাই"
+        },
+        "p": [
+          {
+            "en": "Ijtabahu: He chose him. Al-Qurtubi and al-Baghawi each explain it with a single verb, ikhtarahu, He selected him. Ibn Kathir adds a second, istafahu, He picked him out as choice. None of the three says here what the choosing was for, and the verse does not say either. Ibn Kathir's second verb is the one the Qur'an uses of Ibrahim (AS) in 2:130, and the reflection there explains its root. The root of ijtaba, with its picture of water gathered into a basin, is taken up at 12:6.",
+            "bn": "ইজতাবাহু: তিনি তাকে বেছে নিয়েছেন। কুরতুবী আর বাগাভী দুজনেই একটিমাত্র ক্রিয়ায় এর অর্থ বলেন, ইখতারাহু, তিনি তাকে বাছাই করেছেন। ইবন কাসীর সঙ্গে আরেকটি যোগ করেন, ইস্তাফাহু, সেরা হিসেবে তুলে নিয়েছেন। কিসের জন্য এই বাছাই, তিনজনের কেউ এখানে তা বলেননি, আয়াতও বলেনি। ইবন কাসীরের দ্বিতীয় ক্রিয়াটি কুরআন নিজেই ২:১৩০ আয়াতে ইবরাহীম (আঃ)-এর জন্য ব্যবহার করেছে, তার মূল নিয়ে কথা আছে সেখানকার আলোচনায়। আর ইজতাবার মূলে আছে হাউজে পানি জমা করার ছবি, সে আলোচনা আছে ১২:৬ আয়াতে।"
+          },
+          {
+            "en": "Three others fill the gap, and they do not fill it alike. At-Tabari says that Allah chose him li-khullatihi, for His close friendship. As-Sa'di says that his Lord singled him out for that same khulla, and made him one of the choicest of His creation and of the best of the servants brought near to Him. Al-Muyassar says that Allah chose him for His message. One reading names a nearness and the other an office, and the Qur'an speaks of both elsewhere: the friendship in 4:125, the sending in 57:26. The commentators do not argue the point, and it is left open here.",
+            "bn": "এই ফাঁকা জায়গা পূরণ করেন অন্য তিনজন, তবে একভাবে নয়। তাবারী বলেন, আল্লাহ তাঁকে বেছে নিয়েছেন লি-খুল্লাতিহি, নিজের অন্তরঙ্গ বন্ধুত্বের জন্য। সা'দী বলেন, রব তাঁকে সেই খুল্লাহ দিয়ে বিশেষ মর্যাদা দিয়েছেন, তাঁকে করেছেন সৃষ্টির সেরাদের একজন, নৈকট্য পাওয়া উত্তম বান্দাদের একজন। মুয়াসসার বলে, আল্লাহ তাঁকে বেছে নিয়েছেন নিজের রিসালাতের জন্য। এক ব্যাখ্যায় নৈকট্য, অন্যটিতে দায়িত্ব। কুরআনে দুটির কথাই অন্য জায়গায় আছে: বন্ধুত্ব ৪:১২৫ আয়াতে, রাসূল করে পাঠানো ৫৭:২৬ আয়াতে। তাফসীরকারেরা এ নিয়ে তর্কে যাননি। এখানেও প্রশ্নটা খোলাই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fruit of Thanks, or Earlier Gift",
+          "bn": "শোকরের ফল, নাকি আগের দান"
+        },
+        "p": [
+          {
+            "en": "Did the choosing answer the thanks, or was a gift there before it? As-Sa'di is explicit. The result of these excellent qualities, he writes, was that his Lord chose him. The qualities come first, gratitude among them, and the choosing is their fruit. Ibn Kathir explains the same word with a verse that looks the other way in time, 21:51: And We had certainly given Ibrahim his sound judgement before, and We knew him well. There the gift is already in place, min qablu, before. The reflection on 21:51 weighs what that before refers to.",
+            "bn": "বেছে নেওয়া কি শোকরের জবাব ছিল, নাকি তারও আগে কোনো দান ছিল? সা'দীর কথা স্পষ্ট। তিনি লেখেন, এই উত্তম গুণগুলোর ফল হলো, তাঁর রব তাঁকে বেছে নিলেন। তাঁর পাঠে গুণ আসে আগে, শোকরও তার একটি, আর বাছাই তার ফল। ইবন কাসীর একই শব্দের ব্যাখ্যায় আনেন এমন এক আয়াত, যার দৃষ্টি সময়ের উল্টো দিকে, ২১:৫১: আর আমি আগেই ইবরাহীমকে তার সঠিক বিচারবোধ দিয়েছিলাম, আর তাকে আমি ভালো করেই জানতাম। সেখানে দানটি আগেই দেওয়া হয়ে গেছে, মিন কাবলু। এই 'আগে' কিসের আগে, তা নিয়ে কথা আছে ২১:৫১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn Kathir does not say that he is answering anyone, and as-Sa'di does not deny an earlier gift, so the two stand here as two emphases, each under its own name. The verse itself supplies no link. It does not say so He chose him, or because of this; ijtabahu simply follows, with no joining word in front of it. Thanking is spoken of here as something a servant does, and choosing only as something Allah does.",
+            "bn": "ইবন কাসীর বলেননি যে তিনি কারও জবাব দিচ্ছেন। সা'দীও আগের কোনো দান অস্বীকার করেননি। তাই এখানে কথা দুটি থাকল দুজনের নামে, দুই দিকের গুরুত্ব হিসেবে। আয়াত নিজে কোনো যোগসূত্র বলে দেয়নি। 'তাই তিনি তাকে বেছে নিলেন' বা 'এ কারণে', এমন কিছু সেখানে নেই। ইজতাবাহু এসেছে সোজাসুজি, সামনে কোনো সংযোজক শব্দ ছাড়াই। শোকর এখানে এসেছে বান্দার কাজ হিসেবে, আর বেছে নেওয়া কেবলই আল্লাহর কাজ হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Straight Path Was",
+          "bn": "সেই সরল পথ কোনটি"
+        },
+        "p": [
+          {
+            "en": "Wa-hadahu ila siratin mustaqim: and He guided him to a straight path. The path is named in different ways. At-Tabari says that Allah directed him to the straight way, and that it is the religion of Islam; al-Muyassar also says Islam. Al-Baghawi writes, to the religion of truth. Ibn Kathir defines it by its content: worshipping Allah alone, with no partner, according to a law He is pleased with. The link is ours, but Islam here can be heard with the verb 2:131 gives Ibrahim (AS) himself. His Lord told him, aslim, submit, and he said, aslamtu, I have submitted.",
+            "bn": "ওয়া হাদাহু ইলা সিরাতিম মুস্তাকীম: আর তাকে সরল পথ দেখিয়েছেন। পথটির নাম একেক তাফসীরকার একেকভাবে বলেন। তাবারীর মতে আল্লাহ তাঁকে সোজা রাস্তার দিশা দিয়েছেন, আর তা হলো দ্বীন ইসলাম। মুয়াসসারও বলে ইসলাম। বাগাভী লেখেন, সত্য দ্বীনের দিকে। ইবন কাসীর পথটিকে চেনান তার ভেতরের জিনিস দিয়ে: এক আল্লাহর ইবাদত, যাঁর কোনো শরিক নেই, এমন শরীয়ত মেনে যা তাঁর পছন্দের। যোগসূত্রটি আমাদের, তবে ইসলাম শব্দটি এখানে শোনা যায় সেই ক্রিয়ার সঙ্গে, যা ২:১৩১ আয়াতে ইবরাহীম (আঃ)-এর নিজের মুখে আছে। রব তাঁকে বললেন, আসলিম, আত্মসমর্পণ কর। তিনি বললেন, আসলামতু, আমি আত্মসমর্পণ করলাম।"
+          },
+          {
+            "en": "As-Sa'di looks at the walking more than the road. He was guided to a straight path, he says, in his knowledge and in his action: he knew the truth and preferred it to everything else. Both halves matter. A person may know what is right and still pick what is easier, or be eager to do good and not know what it is. Ibn Kathir's definition has a pair inside it too: whom to worship, and in what way. Set side by side, the two comments make guidance a matter of seeing and of choosing.",
+            "bn": "সা'দী পথের চেয়ে পথচলার দিকে বেশি তাকান। তাঁর কথায়, ইবরাহীম (আঃ) সরল পথের হেদায়েত পেয়েছিলেন ইলমে ও আমলে, দুই জায়গাতেই। তিনি সত্য জেনেছেন, আর অন্য সব কিছুর উপরে তাকে স্থান দিয়েছেন। দুটোই দরকার। কেউ ঠিকটা জেনেও সহজটা বেছে নেয়। আবার কেউ ভালো কিছু করতে উদগ্রীব, কিন্তু ভালোটা কী তা-ই জানে না। ইবন কাসীরের সংজ্ঞার ভেতরেও এমন এক জোড়া আছে: কার ইবাদত, আর কীভাবে। দুজনের কথা পাশাপাশি রাখলে হেদায়েত দাঁড়ায় দেখতে পাওয়া আর বেছে নেওয়া, এ দুইয়ের নাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Chosen and Guided, Verse After Verse",
+          "bn": "বাছাই ও হেদায়েত, আরও আয়াতে"
+        },
+        "p": [
+          {
+            "en": "Choosing and guiding stand together in other verses as well. 6:87 closes a long roll of prophets with almost the same words: We chose them and guided them to a straight path. In 20:122 they are said of Adam (AS): then his Lord chose him, turned to him and guided him. 19:58 has them in the other order, those whom We guided and chose. What this verse says of one man is said there of others too. Ibrahim (AS), whom 16:120 called an umma, is also one of a company that Allah chose and guided.",
+            "bn": "বেছে নেওয়া আর পথ দেখানো আরও কিছু আয়াতে পাশাপাশি এসেছে। ৬:৮৭ আয়াত নবীদের দীর্ঘ এক তালিকা শেষ করে প্রায় একই কথায়: আমি তাদের বেছে নিয়েছি আর সরল পথ দেখিয়েছি। ২০:১২২ আয়াতে কথা দুটি আদম (আঃ)-এর ব্যাপারে: তারপর তার রব তাকে বেছে নিলেন, তার তওবা কবুল করলেন, তাকে পথ দেখালেন। ১৯:৫৮ আয়াতে ক্রমটা উল্টো: যাদের আমি পথ দেখিয়েছি আর বেছে নিয়েছি। এখানে যা একজনকে নিয়ে বলা, সেখানে তা অন্যদের নিয়েও বলা। ১৬:১২০ আয়াত যাঁকে এক উম্মত বলেছে, সেই ইবরাহীম (আঃ) আল্লাহর বাছাই করা, পথ দেখানো এক কাফেলারও একজন।"
+          },
+          {
+            "en": "Two more verses bring the pair nearer to the reader. 42:13, which names Ibrahim (AS) among those given the same charge, ends: Allah chooses for Himself whom He wills, and guides to Himself whoever turns back. And 22:78 tells the believers, He has chosen you, with the verb used here, and in the same verse speaks of the religion of your father Ibrahim. That makes no reader a prophet, but turning back is open to anyone, and so is thanks. The commentaries read here do not set these verses beside 16:121; the gathering is the article's own.",
+            "bn": "আরও দুটি আয়াত কথাটিকে পাঠকের কাছে নিয়ে আসে। যাঁদের একই দায়িত্ব দেওয়া হয়েছিল, ৪২:১৩ আয়াত তাঁদের মধ্যে ইবরাহীম (আঃ)-এর নাম নেয়। তার শেষ কথা: আল্লাহ যাকে চান নিজের জন্য বেছে নেন, আর যে তাঁর দিকে ফেরে তাকে নিজের পথ দেখান। ২২:৭৮ আয়াত মুমিনদের বলে, তিনি তোমাদের বেছে নিয়েছেন, ক্রিয়াটি এখানকারটিই। একই আয়াতে আছে তোমাদের পিতা ইবরাহীমের মিল্লাতের কথা। এ কথা শুনে কেউ নবী হয়ে যায় না। তবে তাঁর দিকে ফেরার পথ সবার জন্য খোলা, শোকরের পথও। এখানে পড়া তাফসীরগুলো ১৬:১২১ আয়াতে এগুলো একত্র করেনি, কাজটি এ লেখার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whoever Says He Follows Him",
+          "bn": "যে বলে আমি তাঁর অনুসারী"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an, in its comment on 16:120 to 16:122, hears a warning in this verse. The idolaters of Makkah claimed to follow Ibrahim (AS). On its reading, the words about his gratitude and the straight path put a question to them: how could people so ungrateful call themselves his followers? That comment concerns those claimants and that dispute. Neither it, nor at-Tabari's line on Quraysh, licenses contempt or harm towards any living person or community, and the verse itself accuses no one. The question is best kept for one's own claim to him.",
+            "bn": "মাআরিফুল কুরআন ১৬:১২০ থেকে ১৬:১২২ আয়াতের আলোচনায় এ আয়াতের মধ্যে একটি সতর্কবাণী শোনে। মক্কার মুশরিকরা নিজেদের ইবরাহীম (আঃ)-এর অনুসারী বলে দাবি করত। মাআরিফের পাঠে, তাঁর শোকর আর সরল পথের কথাটি তাদের সামনে একটি প্রশ্ন রাখে: এত অকৃতজ্ঞ লোকেরা নিজেদের তাঁর অনুসারী বলে কোন মুখে? কথাটি সেই দাবিদারদের আর সেই বিতর্কের। এ মন্তব্য হোক বা কুরাইশ নিয়ে তাবারীর কথা, কোনোটিই আজকের কোনো ব্যক্তি বা সম্প্রদায়কে ঘৃণা করার বা কষ্ট দেওয়ার অনুমতি দেয় না। আয়াত নিজেও কাউকে অভিযুক্ত করে না। প্রশ্নটা বরং নিজের দাবির জন্যই তুলে রাখা ভালো।"
+          },
+          {
+            "en": "No commentary read here attaches a hadith to this verse, so the lesson rests on its own words. It can be tried on a small scale. Name one favour today, an outward one like a meal or an inward one like a calm heart. Follow it back past the hands that brought it to the One who gave it. Thank the hands, and thank Him with no rival beside Him. Then carry out one duty He has set you, as thanks. The verse begins with what a servant can do; the choosing and the guiding are asked for, never claimed.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি। শিক্ষাটা তাই আয়াতের নিজের শব্দেই, আর ছোট পরিসরে তা করে দেখা যায়। আজ একটি নিয়ামতের নাম নিন। প্রকাশ্য হতে পারে, যেমন এক বেলার খাবার। অপ্রকাশ্যও হতে পারে, যেমন শান্ত একটা মন। যে হাতগুলো তা পৌঁছে দিল, সেগুলো পেরিয়ে পৌঁছান তাঁর কাছে, যিনি দিয়েছেন। হাতগুলোকে ধন্যবাদ দিন, আর তাঁর শোকর করুন কাউকে শরিক না করে। তারপর শোকর হিসেবেই তাঁর দেওয়া একটি দায়িত্ব পালন করুন। আয়াত শুরু হয় বান্দার সাধ্যের কাজটি দিয়ে। বাছাই আর হেদায়েত চেয়ে নেওয়ার জিনিস, দাবি করার নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "16:122": {
     "sections": [
       {

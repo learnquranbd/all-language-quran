@@ -63673,6 +63673,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Skill is a gift like any garden. Do your work well, thank the One who taught your hands, and notice when being good at it turns into being pleased with yourself.",
     "lessonBn": "দক্ষতাও বাগানের মতোই নিয়ামত। কাজটা ভালো করে করুন, যিনি আপনার হাতকে শিখিয়েছেন তাঁর শুকরিয়া করুন, আর খেয়াল রাখুন কখন কাজের দক্ষতা নিজেকে নিয়ে মুগ্ধতায় বদলে যাচ্ছে।"
+  },
+  "16:121": {
+    "reflectionEn": "A gift can be enjoyed and its thanks still go to the wrong address. I credit my own cleverness, my contacts, my luck, and the One who gave it hears nothing from me. This verse opens with one quality of Ibrahim (AS): he was grateful for his Lord's favours. And he kept that gratitude for Allah alone. Then it tells what Allah did. He chose him, and He guided him to a straight path. I cannot choose myself, and I cannot guide myself. What lies within my reach is the first word of the verse. I can notice what I have been given, trace it back to its Giver, and answer it with something He loves. The rest I ask Him for.",
+    "reflectionBn": "নিয়ামত ভোগ করলাম, অথচ শোকরটা চলে গেল ভুল ঠিকানায়, এমন হয়। আমি কৃতিত্ব দিই নিজের বুদ্ধিকে, চেনাজানা লোককে, ভাগ্যকে। যিনি দিলেন, তিনি আমার মুখ থেকে কিছুই শোনেন না। এ আয়াত শুরু হয় ইবরাহীম (আঃ)-এর একটি গুণ দিয়ে: তিনি ছিলেন রবের নিয়ামতের শোকরগুজার। সেই শোকর তিনি রেখেছিলেন একমাত্র আল্লাহর জন্য। তারপর আসে আল্লাহ কী করলেন, সেই কথা। তিনি তাঁকে বেছে নিলেন, তাঁকে সরল পথ দেখালেন। নিজেকে বেছে নেওয়া আমার হাতে নেই, নিজেকে হেদায়েত দেওয়াও নয়। আমার নাগালে আছে আয়াতের প্রথম শব্দটি। কী পেয়েছি তা খেয়াল করতে পারি, কে দিয়েছেন তা মনে করতে পারি, আর তাঁর পছন্দের কোনো কাজ দিয়ে তার জবাব দিতে পারি। বাকিটা তাঁর কাছেই চাই।",
+    "pointsEn": [
+      "When something good reaches me, whose name comes to my mind first, and how long before I think of Allah?",
+      "Which favour have I been crediting to my own effort or luck, and how would I say thank You for it today?",
+      "Which favours can no one see but me, and have I ever thanked Allah for one of them by name?",
+      "What is one duty I could carry out this week as my answer to something He has given me?",
+      "I know what is right in some matter already. Do I also prefer it when something easier is on offer?"
+    ],
+    "pointsBn": [
+      "ভালো কিছু হাতে এলে সবার আগে কার নাম মনে আসে? আল্লাহর কথা মনে পড়তে কতক্ষণ লাগে?",
+      "কোন নিয়ামতকে আমি এতদিন নিজের পরিশ্রম বা ভাগ্যের ফল বলে চালিয়ে এসেছি? আজ তার জন্য কীভাবে শোকর আদায় করব?",
+      "আমার কোন নিয়ামতগুলো আমি ছাড়া আর কেউ দেখে না? তার একটিরও নাম ধরে কি কখনো আল্লাহর শোকর করেছি?",
+      "তিনি যা দিয়েছেন তার জবাবে এ সপ্তাহে কোন দায়িত্বটা আমি ঠিকমতো পালন করতে পারি?",
+      "কোনো কোনো ব্যাপারে কোনটা ঠিক তা আমার জানাই আছে। সহজ কিছু সামনে এলেও কি আমি ঠিকটাই বেছে নিই?"
+    ],
+    "lessonEn": "Keep your thanks undivided: trace each favour back to Allah, answer it with obedience, and ask Him to keep you on the straight path.",
+    "lessonBn": "শোকরে কাউকে ভাগ দেবেন না। প্রতিটি নিয়ামতের সূত্র ধরে আল্লাহর কাছে ফিরুন, আনুগত্য দিয়ে তার জবাব দিন, আর সরল পথে টিকে থাকার তাওফিক তাঁর কাছেই চান।"
   }
 };
 
