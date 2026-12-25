@@ -60633,6 +60633,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Enjoy the good things Allah allows, treat what you know as something taught to you, begin with His name, and live ready for an account that comes quickly.",
     "lessonBn": "আল্লাহ যেসব ভালো জিনিস হালাল করেছেন তা উপভোগ করুন, নিজের জানাকে শেখানো জিনিস বলে মানুন, তাঁর নামে শুরু করুন, আর দ্রুত আসা হিসাবের জন্য তৈরি থাকুন।"
+  },
+  "6:18": {
+    "reflectionEn": "The verse before this one says that if Allah touches you with harm, no one can lift it but Him. This verse says who He is: the One who prevails over all His servants, the Wise, the Aware. I know what it is to want something, work for it honestly, and watch it not happen. So does everyone, including people far stronger than I am. The verse does not explain each disappointment to me. It tells me that the power which decided it belongs to One who is wise, and who knows what I cannot see. That steadies me in two places: when I am afraid of people who seem powerful, and when my own plans succeed and I start to think I did it alone.",
+    "reflectionBn": "আগের আয়াত বলেছে, আল্লাহ কষ্ট দিলে তিনি ছাড়া কেউ তা সরাতে পারে না। এ আয়াত জানায় তিনি কে: সব বান্দার উপর যিনি প্রবল, যিনি প্রজ্ঞাময়, সব বিষয়ে অবহিত। কিছু একটা মন থেকে চাওয়া, তার জন্য সৎভাবে খাটা, তারপর সেটা না হওয়া, এ অভিজ্ঞতা আমার আছে। সবারই আছে, আমার চেয়ে অনেক শক্তিশালী মানুষেরও। প্রতিটি না-পাওয়ার কারণ আয়াতটি আমাকে বলে দেয় না। শুধু জানায়, ফয়সালা যাঁর ক্ষমতায় হলো, তিনি প্রজ্ঞাময়, আর আমি যা দেখি না তিনি তা জানেন। দুই জায়গায় কথাটা আমাকে সামলে রাখে। একবার, যখন ক্ষমতাবান মানুষকে ভয় পাই। আরেকবার, যখন নিজের পরিকল্পনা সফল হয় আর ভাবতে শুরু করি, সব আমি একাই করেছি।",
+    "pointsEn": [
+      "Whose power am I most afraid of right now, and would I be as afraid if I remembered that this person is also one of His servants?",
+      "Which wish of mine did not come true, and have I ever thanked Allah for something He kept from me?",
+      "When a plan of mine works, how long does it take me to remember who let it work?",
+      "Whom do I have power over, at home or at work, and do I treat them as His servants or as mine?",
+      "What am I still refusing to hand over to the One who is wiser than I am and knows more than I do?"
+    ],
+    "pointsBn": [
+      "এ মুহূর্তে কার ক্ষমতাকে আমি সবচেয়ে বেশি ভয় পাচ্ছি? সে-ও আল্লাহরই এক বান্দা, কথাটা মনে থাকলে কি ভয়টা এতখানি হতো?",
+      "আমার কোন চাওয়াটা পূরণ হয়নি? আল্লাহ যা আমাকে দেননি, তার জন্য কি কখনো শুকরিয়া আদায় করেছি?",
+      "আমার কোনো পরিকল্পনা সফল হলে কতক্ষণ পর মনে পড়ে, কে সেটা হতে দিয়েছেন?",
+      "ঘরে বা কাজের জায়গায় কাদের উপর আমার জোর চলে? আমি কি তাদের আল্লাহর বান্দা ভেবে চলি, নাকি নিজের?",
+      "যিনি আমার চেয়ে বেশি জানেন, যাঁর প্রজ্ঞা আমার চেয়ে বেশি, তাঁর হাতে কোন বিষয়টা আমি এখনো ছেড়ে দিতে পারছি না?"
+    ],
+    "lessonEn": "No one's will gets past the will of Allah, not a ruler's and not yours, so fear people less, ask Him more, and trust His wisdom in what He holds back.",
+    "lessonBn": "আল্লাহর ইচ্ছার বিপরীতে কারও ইচ্ছা চলে না, শাসকেরও না, আপনারও না। তাই মানুষকে কম ভয় করুন, তাঁর কাছে বেশি চান, আর তিনি যা দেননি তাতে তাঁর প্রজ্ঞার উপর ভরসা রাখুন।"
   }
 };
 

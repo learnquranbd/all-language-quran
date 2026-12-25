@@ -1447,6 +1447,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "From a Touch to a Name",
+          "bn": "ছোঁয়া থেকে নামের দিকে"
+        },
+        "p": [
+          {
+            "en": "6:17 speaks to one person about what can reach him. If Allah touches you with harm, no one removes it but He; if He touches you with good, He is able to do all things. Then 6:18 stops describing what happens and says who He is: wa huwa al-qahiru fawqa 'ibadih, wa huwa al-hakimu al-khabir. And He is the subjugator over His servants, and He is the Wise, the Aware. Seven Arabic words make two short sentences, and each opens with the same phrase, and He is.",
+            "bn": "৬:১৭ আয়াত একজন মানুষকে জানায়, তার কাছে কী কী পৌঁছাতে পারে। আল্লাহ কষ্ট দিলে তিনি ছাড়া কেউ তা সরাতে পারে না। আর তিনি কল্যাণ দিলে, তিনি তো সবকিছুই করতে সক্ষম। এরপর ৬:১৮ আয়াতে ঘটনার বর্ণনা থামে, আসে তাঁর পরিচয়: ওয়া হুয়াল কাহিরু ফাওকা ইবাদিহ, ওয়া হুয়াল হাকীমুল খাবীর। তিনি তাঁর বান্দাদের উপর একচ্ছত্র নিয়ন্ত্রণকারী, আর তিনি প্রজ্ঞাময়, সব বিষয়ে অবহিত। আরবিতে মোট সাতটি শব্দ, ছোট দুটি বাক্য। দুটিই শুরু হয়েছে একই কথায়: আর তিনি।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic joins the two verses with a small phrase, wa li-hadha, and this is why. On 6:17 he had said that no one overturns Allah's judgement or turns back His decree. He had set 35:2 beside it, where no one can withhold a mercy Allah opens, and recalled a supplication of the Prophet ﷺ about giving and withholding. It is in Sahih al-Bukhari 844, and its wording is in the article on 5:64. Our verse is where that comment arrives. None of the commentaries read here attaches a hadith to 6:18 itself or reports an occasion for its revelation.",
+            "bn": "ইবন কাসীরের আরবি তাফসীরে দুটি আয়াতকে জুড়ে দেয় ছোট্ট একটা কথা: ওয়া লিহাযা, আর এ কারণেই। ৬:১৭ আয়াতে তিনি বলেছিলেন, আল্লাহর ফয়সালা কেউ উল্টাতে পারে না, তাঁর সিদ্ধান্ত কেউ ফেরাতে পারে না। পাশে এনেছিলেন ৩৫:২ আয়াত: আল্লাহ যে রহমত খুলে দেন, তা কেউ আটকাতে পারে না। আরও এনেছিলেন দেওয়া আর আটকে রাখা নিয়ে নবী ﷺ-এর একটি দোয়া। দোয়াটি আছে সহীহ বুখারী ৮৪৪ নম্বরে, এর কথাগুলো ৫:৬৪ আয়াতের আলোচনায় দেওয়া আছে। তাঁর সেই আলোচনা এসে পৌঁছায় আমাদের আয়াতে। এখানে পড়া তাফসীরগুলোর কোনোটিই খোদ ৬:১৮ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি, নাযিলের কোনো উপলক্ষও বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Qahr Means",
+          "bn": "কাহর কাকে বলে"
+        },
+        "p": [
+          {
+            "en": "The name comes from qahr. Al-Qurtubi defines it with a single word, ghalaba, prevailing, so al-qahir is the one who prevails. Al-Baghawi glosses the name the same way, and the Muyassar sets the two words side by side. Al-Qurtubi also shows how the word is used of people: it is said of a man who has ended up overpowered and brought low. He quotes a line of poetry for this, about a man who hoped for mastery and by evening had himself been humbled and overpowered.",
+            "bn": "নামটি এসেছে কাহর থেকে। কুরতুবী একটি শব্দেই এর মানে বলেন: গালাবা, প্রবল হওয়া। তাই আল-কাহির মানে যিনি প্রবল, যিনি জয়ী। বাগাভীও নামটির এই অর্থই দেন, আর মুয়াসসার শব্দ দুটিকে পাশাপাশি বসায়। মানুষের বেলায় শব্দটি কীভাবে চলে, কুরতুবী তা-ও দেখান। কেউ যখন পরাস্ত ও হেয় হয়ে পড়ে, তার সম্পর্কে এই শব্দ বলা হয়। প্রমাণ হিসেবে তিনি কবিতার একটি চরণ আনেন। এক লোক কর্তৃত্বের আশা করেছিল, আর সন্ধ্যা নামতে নামতে সে নিজেই হেয় ও পরাস্ত।"
+          },
+          {
+            "en": "At-Tabari unfolds the name in three parts: He makes His creation submissive, He holds them as servants, and He is high above them. Ibn Kathir shows it from below, through those it reaches. Necks have bowed to Him, tyrants have been brought low before Him, faces have been humbled; He has overpowered everything, and creatures have submitted to Him and grown small before His greatness. The Muyassar keeps the first two of these, the bowed necks and the humbled tyrants, in nearly the same words.",
+            "bn": "তাবারী নামটি খুলে বলেন তিনটি কথায়: তিনি সৃষ্টিকে অনুগত করেন, তাদের নিজের বান্দা করে রাখেন, আর তিনি তাদের উপরে সমুচ্চ। ইবন কাসীর ছবিটা আঁকেন নিচের দিক থেকে, যারা বশ মেনেছে তাদের দিয়ে। সব ঘাড় তাঁর সামনে নত, বড় বড় প্রতাপশালী তাঁর কাছে হীন, সব চেহারা বিনীত। সবকিছুর উপর তিনি প্রবল, আর সৃষ্টি তাঁর আনুগত্য মেনে তাঁর মহত্ত্বের সামনে ছোট হয়ে গেছে। মুয়াসসার এর প্রথম দুটি কথা, নত ঘাড় আর হীন হওয়া প্রতাপশালী, প্রায় একই ভাষায় রেখে দেয়।"
+          },
+          {
+            "en": "A sister of this name is better known: al-Qahhar. It comes in six verses, 12:39, 13:16, 14:48, 38:65, 39:4 and 40:16, and each time it stands directly after al-Wahid, the One. The form al-Qahir is used of Allah only here and in 6:61, which opens with exactly the same words. There the sentence goes on to guardians and to death, and those belong to that verse. The article on 14:48 looks at al-Qahhar. Here the sentence goes on to wisdom.",
+            "bn": "কাছাকাছি আরেকটি নাম বেশি পরিচিত: আল-কাহহার। নামটি আছে ছয়টি আয়াতে: ১২:৩৯, ১৩:১৬, ১৪:৪৮, ৩৮:৬৫, ৩৯:৪ ও ৪০:১৬। প্রতিবারই ঠিক তার আগে আছে আল-ওয়াহিদ, এক ও একমাত্র। আল্লাহর জন্য আল-কাহির রূপটি এসেছে শুধু এখানে আর ৬:৬১ আয়াতে। সে আয়াত শুরুও হয়েছে হুবহু এই কথায়। তবে সেখানে এরপর আসে পাহারাদার আর মৃত্যুর কথা, তা ওই আয়াতেরই বিষয়। আল-কাহহার নিয়ে কথা আছে ১৪:৪৮ আয়াতের আলোচনায়। আর এখানে এরপর আসে প্রজ্ঞার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "More Than Being Able",
+          "bn": "সক্ষমতার চেয়ে বেশি কিছু"
+        },
+        "p": [
+          {
+            "en": "Would it not have been enough to say that He is able? 6:17 has just closed on that word, qadir, able to do all things. Al-Baghawi and al-Qurtubi say, in nearly the same words, that qahr carries a meaning beyond qudra, ability: it also keeps others from reaching what they want. Ability tells us what He can do. Qahr tells us as well that no other will gets through against His. Neither of them links this to the last word of 6:17; it is the order of the verses that sets the two words close together.",
+            "bn": "শুধু 'তিনি সক্ষম' বললেই কি হতো না? ৬:১৭ তো সে কথাতেই শেষ হয়েছে: তিনি সবকিছুর উপর কাদীর, সক্ষম। বাগাভী ও কুরতুবী প্রায় একই ভাষায় বলেন, কাহর শব্দে কুদরত বা সক্ষমতার চেয়ে বাড়তি একটা অর্থ আছে। তা হলো, অন্যকে তার উদ্দেশ্যে পৌঁছাতে না দেওয়া। সক্ষমতা জানায়, তিনি কী পারেন। কাহর আরও জানায়, তাঁর ইচ্ছার বিপরীতে আর কারও ইচ্ছা চলে না। ৬:১৭ আয়াতের শেষ শব্দের সঙ্গে দুজনের কেউ কথাটা জোড়েননি। তবে আয়াতের ক্রমে শব্দ দুটি কাছাকাছিই পড়ে।"
+          },
+          {
+            "en": "Al-Baghawi then passes on another explanation under qila, it is said, without naming who said it: al-Qahir is He who alone manages affairs and who brings creation to what He wills. The first explanation looks at what is held back, a wish that does not arrive. The second looks at what is carried out, an arrangement that does. Ibn Kathir, in the abridged English that takes 6:17 to 6:21 together, opens with something close to both: none can resist His judgment or prevent what He decrees.",
+            "bn": "এরপর বাগাভী 'বলা হয়' বলে আরেকটি ব্যাখ্যা আনেন, কার কথা তা বলেন না। আল-কাহির তিনি, যিনি একাই সবকিছু পরিচালনা করেন আর সৃষ্টিকে নিজের ইচ্ছামতো চালান। প্রথম ব্যাখ্যার নজর যা আটকে গেল তার দিকে, যে চাওয়া পূরণ হলো না। দ্বিতীয়টির নজর যা ঘটে গেল তার দিকে, যে ব্যবস্থা কার্যকর হলো। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে ৬:১৭ থেকে ৬:২১ একসঙ্গে আলোচিত। তার শুরুতেই দুটোর কাছাকাছি কথা আছে: তাঁর ফয়সালা কেউ ঠেকাতে পারে না, তিনি যা নির্ধারণ করেন তা কেউ রুখতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Above His Servants, Four Glosses",
+          "bn": "বান্দাদের উপরে, চার তাফসীরে"
+        },
+        "p": [
+          {
+            "en": "The next words are fawqa 'ibadihi, above His servants, and the commentaries do not explain them alike. They are set down here in turn, close to each author's own words. At-Tabari says the verse has above His servants because Allah has described Himself as subduing them, and it belongs to the description of whoever subdues a thing that he is high over it. So the meaning, he says, is that Allah prevails over His servants and humbles them, high over them by humbling them and by creating them. He is above them by His subduing them, and they are below Him.",
+            "bn": "এরপরের কথা ফাওকা ইবাদিহ, তাঁর বান্দাদের উপরে। তাফসীরগুলো এর ব্যাখ্যা দেয় ভিন্ন ভিন্নভাবে। এখানে সেগুলো একের পর এক রাখা হলো, প্রত্যেকের নিজের কথার কাছাকাছি থেকে। তাবারী বলেন, 'বান্দাদের উপরে' বলা হয়েছে, কারণ আল্লাহ নিজের পরিচয় দিয়েছেন তাদের বশকারী হিসেবে। আর যে কোনো কিছুকে বশ করে, তার উপরে থাকাটা তার পরিচয়েরই অংশ। তাই তাঁর কাছে কথাটার মানে: আল্লাহ বান্দাদের উপর প্রবল, তিনি তাদের অনুগত করেন। তাদের অনুগত করা ও সৃষ্টি করার মধ্য দিয়ে তিনি তাদের উপরে সমুচ্চ। তাদের বশ করার মধ্য দিয়ে তিনি তাদের উপরে, আর তারা তাঁর নিচে।"
+          },
+          {
+            "en": "Al-Qurtubi explains it as an aboveness of being high over them through subduing and prevailing: they are under His taskhir, His control. He adds that it is not an aboveness of place, and his comparison comes from ordinary speech: people say that the sultan is above his subjects, meaning in rank and eminence. Al-Baghawi's gloss is a single line. It is the attribute of isti'la', highness, which belongs to Allah, Mighty and Majestic, alone.",
+            "bn": "কুরতুবীর ব্যাখ্যায় এ হলো বশ করা ও প্রবল হওয়ার দিক থেকে উপরে থাকা। বান্দারা তাঁর তাসখীর, অর্থাৎ নিয়ন্ত্রণের অধীনে। তিনি যোগ করেন, এ উপরে থাকা স্থানের দিক থেকে নয়। উদাহরণ দেন সাধারণ কথাবার্তা থেকে: লোকে বলে, সুলতান তাঁর প্রজাদের উপরে, মানে পদ ও মর্যাদায়। বাগাভীর ব্যাখ্যা মাত্র এক লাইনের। এ হলো ইসতি'লা, সমুচ্চতার গুণ, যা একমাত্র মহান আল্লাহরই।"
+          },
+          {
+            "en": "The Muyassar says that the verse affirms aboveness, fawqiyya, for Allah over all His creation, an absolute aboveness that befits His majesty. Ibn Kathir and as-Sa'di do not stop on the word in their comments here; Ibn Kathir only counts highness among the things before which creation has humbled itself. The four explanations are not the same, and this article does not judge between them.",
+            "bn": "মুয়াসসার বলে, এ আয়াত সমস্ত সৃষ্টির উপরে আল্লাহর ফাওকিয়্যাহ, অর্থাৎ উপরে থাকা, সাব্যস্ত করে। সে উপরে থাকা নিঃশর্ত, তাঁর মহিমার সঙ্গে মানানসই। ইবন কাসীর ও সা'দী এখানে শব্দটি নিয়ে আলাদা করে থামেননি। সৃষ্টি যেসবের সামনে বিনীত হয়েছে, ইবন কাসীর শুধু তার মধ্যে তাঁর উচ্চতার কথাও গোনেন। চারটি ব্যাখ্যা এক নয়, আর এই লেখা তাদের মধ্যে কোনো রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kings Among the Subdued",
+          "bn": "বাদশাহরাও এই দলেই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di turns the phrase toward daily life. No one among the servants acts, nothing moves and nothing comes to rest, except by His will. Kings and everyone else, he says, have no way out of His dominion and authority; they are managed and subdued. On al-Qahhar at 14:48 he says something close to this; here he adds the kings. The people whose orders others follow are, in this verse, servants like everybody else.",
+            "bn": "সা'দী কথাটাকে নিয়ে আসেন প্রতিদিনের জীবনে। বান্দাদের কেউ কিছু করে না, কিছু নড়ে না, কিছু থামেও না, তাঁর ইচ্ছা ছাড়া। বাদশাহ হোক বা অন্য কেউ, তাঁর রাজত্ব ও কর্তৃত্বের বাইরে যাওয়ার উপায় কারও নেই। তারা সবাই তাঁর পরিচালনার অধীন, তাঁর বশে। ১৪:৪৮ আয়াতে আল-কাহহার নাম নিয়েও তিনি কাছাকাছি কথা বলেন। এখানে বাড়তি হলো বাদশাহদের উল্লেখ। যাদের হুকুমে অন্যরা চলে, এ আয়াতে তারাও আর সবার মতোই বান্দা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws from the same words an explanation of something everyone has noticed. Because all remain under His power and control at every moment, it says, no human being succeeds in everything or has every wish granted, however great, whether a prophet close to Allah or the most powerful ruler in the world. It does not call this a fault in anyone. It is simply what being a servant means: a person can want, plan and work, and the outcome is still not in his hands.",
+            "bn": "মাআরিফুল কুরআন এই কথা থেকেই এমন একটা ব্যাপারের ব্যাখ্যা বের করে, যা সবাই দেখেছে। সবাই সব সময় তাঁর ক্ষমতা ও নিয়ন্ত্রণের অধীন। তাই মানুষ যত বড়ই হোক, সব কাজে সফল হয় না, সব ইচ্ছাও তার পূরণ হয় না। তিনি আল্লাহর নিকটবর্তী নবী হোন বা দুনিয়ার সবচেয়ে ক্ষমতাধর শাসক। তাফসীরটি একে কারও ত্রুটি বলে না। বান্দা হওয়ার মানেই এই। মানুষ চাইতে পারে, পরিকল্পনা করতে পারে, খাটতেও পারে, কিন্তু ফল তার হাতে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never Strength by Itself",
+          "bn": "শুধু শক্তির কথা নয়"
+        },
+        "p": [
+          {
+            "en": "The verse does not leave the strength standing by itself. The second sentence follows at once: and He is the Wise, the Aware. At-Tabari reads the Wise back into the first sentence: wise in being high over His servants, in subduing them by His power, and in all the rest of His managing. He is Aware of what is good for things and what harms them. Neither how matters end nor how they first appear is hidden from Him, no flaw falls into His managing, and nothing corrupt enters His judgement.",
+            "bn": "আয়াতটি শক্তির কথা বলেই থেমে যায় না। সঙ্গে সঙ্গে আসে দ্বিতীয় বাক্য: আর তিনি প্রজ্ঞাময়, সব বিষয়ে অবহিত। তাবারী 'প্রজ্ঞাময়' নামটিকে প্রথম বাক্যের সঙ্গে মিলিয়ে পড়েন। বান্দাদের উপরে সমুচ্চ হওয়ায়, নিজ ক্ষমতায় তাদের বশ করায়, আর বাকি সব পরিচালনায় তিনি প্রজ্ঞাময়। আর তিনি অবহিত, কোন জিনিসে কল্যাণ আর কোনটায় ক্ষতি। কোনো বিষয়ের পরিণতি তাঁর কাছে গোপন নয়, শুরুটাও নয়। তাঁর পরিচালনায় কোনো ত্রুটি ঘটে না, তাঁর ফয়সালায় কোনো গলদ ঢোকে না।"
+          },
+          {
+            "en": "Ibn Kathir says He is wise in everything He does and aware of where each thing belongs, so He gives only to those who deserve it and withholds only from those who deserve that. As-Sa'di spreads the wisdom over what He commanded and forbade, rewarded and punished, created and decreed, and the awareness over secrets and the thoughts hearts keep. Al-Qurtubi and al-Baghawi are brief: wise in His command, aware of His servants' deeds. The Muyassar says He puts things in their places as His wisdom requires, and nothing is hidden from Him.",
+            "bn": "ইবন কাসীর বলেন, তিনি যা কিছু করেন সবকিছুতেই প্রজ্ঞাময়, আর কোন জিনিসের জায়গা কোথায়, তা তিনি জানেন। তাই যে পাওয়ার উপযুক্ত, তাকেই দেন, আর যাকে না দেওয়াই উপযুক্ত, তাকেই দেন না। সা'দীর কথায়, তাঁর প্রজ্ঞা আছে আদেশ ও নিষেধে, পুরস্কার ও শাস্তিতে, সৃষ্টি ও তাকদীরে। আর তিনি জানেন গোপন কথা, জানেন মনের লুকানো ভাবনা। কুরতুবী ও বাগাভী সংক্ষেপে বলেন: তাঁর আদেশে প্রজ্ঞাময়, বান্দাদের আমল সম্পর্কে অবহিত। মুয়াসসার বলে, প্রজ্ঞা অনুযায়ী তিনি প্রতিটি জিনিসকে তার জায়গায় রাখেন, আর কিছুই তাঁর কাছে গোপন নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the names as perfections set together: al-Qahir points to His perfect power, al-Hakim to His all-encompassing knowledge, and both in full belong to Allah alone. The same closing, the Wise, the Aware, ends 6:73 and 34:1, and the articles there look at that pair more closely. What is particular to 6:18 is the company the pair keeps. The servant is told in the same breath that nothing lies outside His power, and that this power never acts without wisdom and knowledge.",
+            "bn": "মাআরিফুল কুরআন নামগুলোকে পড়ে পাশাপাশি রাখা পূর্ণতা হিসেবে। আল-কাহির দেখায় তাঁর পূর্ণ ক্ষমতা, আল-হাকীম তাঁর সর্বব্যাপী জ্ঞান। দুটিই পূর্ণরূপে একমাত্র আল্লাহর। 'প্রজ্ঞাময়, সব বিষয়ে অবহিত', এই একই সমাপ্তি আছে ৬:৭৩ ও ৩৪:১ আয়াতে। নাম দুটি নিয়ে আরও কাছ থেকে আলোচনা সেখানেই আছে। ৬:১৮ আয়াতের বিশেষত্ব হলো, নাম দুটি এখানে কোন কথার পাশে বসেছে। বান্দাকে একই নিঃশ্বাসে জানানো হচ্ছে, তাঁর ক্ষমতার বাইরে কিছু নেই, আর সে ক্ষমতা কখনো প্রজ্ঞা ও জ্ঞান ছাড়া চলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why No Partner Fits",
+          "bn": "শরিকের জায়গা কোথায়"
+        },
+        "p": [
+          {
+            "en": "Several of the commentaries draw the same conclusion. Al-Qurtubi and the Muyassar word it almost identically: whoever has these attributes must not be given a partner. As-Sa'di argues it from the name itself. Since Allah is al-Qahir and everything other than Him is subdued, He is the one who deserves worship. All of this, he closes, is among the proofs of tawhid, the oneness of Allah.",
+            "bn": "কয়েকটি তাফসীর একই সিদ্ধান্তে পৌঁছায়। কুরতুবী ও মুয়াসসারের কথা প্রায় হুবহু এক: যাঁর এসব গুণ আছে, তাঁর সঙ্গে কাউকে শরিক করা চলে না। সা'দী যুক্তিটা টানেন নামটি থেকেই। আল্লাহ আল-কাহির, আর তিনি ছাড়া বাকি সবাই তাঁর বশে। তাই ইবাদতের হকদার একমাত্র তিনিই। শেষে তিনি বলেন, এর সবটুকুই তাওহীদের, অর্থাৎ আল্লাহর একত্বের প্রমাণ।"
+          },
+          {
+            "en": "The surah around the verse is making the same case. In 6:14 the Prophet ﷺ is told to ask whether he should take anyone but Allah as a protector, and in 6:19 he is told to say that he is free of what they associate with Him. 6:18 stands between them and supplies a reason. Whatever a person leans on instead of Allah is itself among the servants the verse speaks of. The six verses of al-Qahhar say as much with two names, the One, the Prevailing.",
+            "bn": "আয়াতের আশপাশেও সূরা এই কথাই বলছে। ৬:১৪ আয়াতে নবী ﷺ-কে বলতে বলা হয়েছে, আমি কি আল্লাহ ছাড়া অন্য কাউকে অভিভাবক বানাব? ৬:১৯ আয়াতে তাঁকে বলতে বলা হয়েছে, তোমরা যে শরিক সাব্যস্ত করো, আমি তা থেকে মুক্ত। মাঝখানে দাঁড়িয়ে ৬:১৮ এর একটা কারণ জোগায়। আল্লাহকে বাদ দিয়ে মানুষ যার উপরই ভরসা করুক, সে নিজেও এ আয়াতের বান্দাদেরই দলে। আল-কাহহার যে ছয়টি আয়াতে আছে, সেখানেও একই কথা মাত্র দুটি নামে: আল-ওয়াহিদ, আল-কাহহার, এক ও প্রবল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Title to Borrow",
+          "bn": "এ নাম ধার নেওয়ার নয়"
+        },
+        "p": [
+          {
+            "en": "The verse describes Allah, and it lends no part of the description to anyone else. It is no permit for a parent, an employer, a spouse or an official to break another person's will and call that Allah's decree. The people someone has power over are first of all 'ibadihi, His servants. Where the Qur'an puts a verb from this same root into a command, in 93:9, the command is a prohibition: as for the orphan, do not overpower him.",
+            "bn": "আয়াতটি আল্লাহর পরিচয় দেয়, সে পরিচয়ের কোনো অংশ আর কাউকে ধার দেয় না। মা-বাবা, কাজের মালিক, স্বামী বা স্ত্রী, কর্মকর্তা, কেউই এর দোহাই দিয়ে অন্যের ইচ্ছা ভেঙে বলতে পারে না, এটাই আল্লাহর ফয়সালা। যাদের উপর কারও জোর চলে, তারা সবার আগে ইবাদিহ, আল্লাহর বান্দা। এই একই মূলের ক্রিয়া দিয়ে কুরআন যেখানে হুকুম দেয়, সেই ৯৩:৯ আয়াতে হুকুমটা এসেছে নিষেধ হয়ে: ইয়াতীমের উপর জোর খাটানো যাবে না।"
+          },
+          {
+            "en": "Nor is it a verdict on anyone's loss. The verse names no ruler and no people, and it licenses nothing against any living person or community. No one may point at a neighbour's illness, a lost job or a defeated side and announce what Allah meant by it; the Wise and the Aware are His names, and the reasons are with Him. The same holds when we look at ourselves. A refusal does not prove that we are despised.",
+            "bn": "কারও ক্ষতির উপর রায়ও নয় এ আয়াত। এখানে কোনো শাসকের নাম নেই, কোনো জাতিরও নয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুর অনুমতি দেয় না। প্রতিবেশীর অসুখ, কারও চাকরি হারানো, কোনো পক্ষের হার দেখিয়ে কেউ ঘোষণা করতে পারে না, আল্লাহ এর মাধ্যমে কী বুঝিয়েছেন। প্রজ্ঞাময় ও সব বিষয়ে অবহিত তাঁরই নাম, কারণও তাঁরই জানা। নিজের বেলাতেও তাই। কিছু না পাওয়া এ কথা প্রমাণ করে না যে আমরা তাঁর কাছে তুচ্ছ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "On Days of Yes and No",
+          "bn": "পাওয়ার দিনে, না-পাওয়ার দিনে"
+        },
+        "p": [
+          {
+            "en": "The verse is of use on an ordinary bad day. The visa is refused, the job goes to someone else, the treatment that should have worked does not. Qahr, as al-Qurtubi and al-Baghawi explain it, includes exactly this: someone kept from reaching what was wanted. If a person acted unjustly, justice can still be sought, and effort can go on. But the last word is with Him who, in at-Tabari's gloss, is aware of what does good and what does harm. So the asking goes on as well, and it goes to Him.",
+            "bn": "সাধারণ একটা খারাপ দিনে আয়াতটি কাজে লাগে। ভিসা হলো না, চাকরিটা অন্য কেউ পেল, যে চিকিৎসায় কাজ হওয়ার কথা ছিল তাতে কাজ হলো না। কুরতুবী ও বাগাভী কাহরের যে অর্থ দেন, তার মধ্যে ঠিক এটাও পড়ে: যা চাওয়া হলো, সে পর্যন্ত পৌঁছাতে না দেওয়া। কেউ অন্যায় করে থাকলে তার বিচার চাওয়া যায়, চেষ্টাও চালিয়ে যাওয়া যায়। তবে শেষ কথাটা তাঁর, তাবারীর ব্যাখ্যায় যিনি জানেন কোনটায় কল্যাণ আর কোনটায় ক্ষতি। তাই চাওয়াও চলতে থাকে, আর তা তাঁরই কাছে।"
+          },
+          {
+            "en": "It is for the good days too. Someone who keeps getting what he wants begins to feel that he arranged it all himself. A short supplication on the verse's theme can be said on either kind of day; it is composed here and is not a transmitted du'a. O Allah, You prevail over all Your servants, and I am among them. You know what helps me and what harms me, and I do not. Give me what is good, keep what is harmful away from me, and let my heart rest in Your decision.",
+            "bn": "ভালো দিনের জন্যও আয়াতটি। যা চাই তা-ই পেতে থাকলে মনে হতে শুরু করে, সবটা আমি নিজেই গুছিয়েছি। আয়াতের ভাব নিয়ে ছোট একটা দোয়া দুই রকম দিনেই পড়া যায়। দোয়াটি এখানে সাজানো, হাদীসে বর্ণিত নয়। হে আল্লাহ, আপনি আপনার সব বান্দার উপর প্রবল, আমিও তাদের মধ্যে আছি। কিসে আমার ভালো আর কিসে ক্ষতি, তা আপনি জানেন, আমি জানি না। যা ভালো তা আমাকে দিন, যা ক্ষতির তা আমার কাছ থেকে দূরে রাখুন, আর আপনার ফয়সালায় আমার মনকে শান্ত রাখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "6:19": {
     "sections": [
       {
