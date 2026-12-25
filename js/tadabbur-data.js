@@ -63893,6 +63893,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you have no answer, admit it instead of reaching for force, and give your worship only to the One who never needs you to protect Him.",
     "lessonBn": "জবাব না থাকলে জোর খাটাতে যাবেন না, সোজাসুজি মেনে নিন। আর ইবাদত রাখুন শুধু তাঁর জন্য, যাঁকে রক্ষা করতে আপনাকে কোনোদিন লাগে না।"
+  },
+  "14:50": {
+    "reflectionEn": "A shirt is meant to be on your side. It keeps off the sun, covers what should be covered, and goes on each morning almost without a thought. In this verse the criminals of that Day wear something else: garments of pitch, while the Fire covers their faces. What they wear guards nothing, and the face, the part a person guards first, has no shield. The verse says no more than that. The next one gives the reason: every soul is repaid what it earned. This is a scene of the Hereafter, and it points at no one alive. I am still here, still dressing each morning, still able to turn back. What am I putting on with my deeds today?",
+    "reflectionBn": "জামার কাজই মানুষকে আগলে রাখা। রোদ ঠেকায়, লজ্জা ঢাকে, আর রোজ সকালে আমরা তা গায়ে চড়াই প্রায় কিছু না ভেবেই। এ আয়াতে সেদিনের অপরাধীদের গায়ে অন্য জিনিস: আলকাতরার জামা, আর আগুন ঢেকে ফেলছে তাদের মুখ। যা গায়ে আছে তা কিছুই ঠেকায় না। মানুষ সবার আগে যে মুখ বাঁচাতে চায়, তারও কোনো আড়াল নেই। আয়াত এর বেশি কিছু বলে না। কারণটা বলে দেয় পরের আয়াত: প্রত্যেকে তা-ই ফেরত পাবে, যা সে কামাই করেছে। দৃশ্যটা আখিরাতের, জীবিত কারও দিকে আঙুল তোলে না। আমি তো এখনো এখানে আছি। রোজ সকালে জামা পরছি, ফিরে আসার পথও খোলা। আজ আমার আমল দিয়ে আমি নিজেকে কী পরাচ্ছি?",
+    "pointsEn": [
+      "When I dress tomorrow morning, which one good deed do I want to begin the day with?",
+      "Which wrong have I grown so used to that I hardly notice it on me any more?",
+      "What have I been meaning to repent of later, and what exactly am I waiting for?",
+      "I take care of how my face looks to people; what do I do for the day I stand before Allah?",
+      "When I read of punishment, does someone else's name come to my mind before my own?"
+    ],
+    "pointsBn": [
+      "কাল সকালে জামা পরার সময় কোন একটা নেক আমল দিয়ে দিনটা শুরু করতে চাই?",
+      "কোন গুনাহ এত গা-সওয়া হয়ে গেছে যে তা আর টেরই পাই না?",
+      "কোন জিনিস থেকে 'পরে তওবা করব' বলে রেখেছি? আসলে কীসের অপেক্ষা করছি?",
+      "মানুষের সামনে মুখটা কেমন দেখায়, সে খেয়াল তো রাখি। আল্লাহর সামনে দাঁড়ানোর দিনের জন্য কী করছি?",
+      "শাস্তির আয়াত পড়লে নিজের আগে কি অন্য কারও নাম মনে আসে?"
+    ],
+    "lessonEn": "Turn back to Allah while you still choose what you put on, because on that Day every soul is repaid only for what it earned.",
+    "lessonBn": "কী গায়ে জড়াবেন তা বেছে নেওয়ার সুযোগ থাকতেই আল্লাহর দিকে ফিরে আসুন। সেদিন প্রত্যেকে শুধু নিজের কামাইয়ের প্রতিদানই পাবে।"
   }
 };
 

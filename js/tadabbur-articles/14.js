@@ -3907,6 +3907,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "14:50": {
+    "sections": [
+      {
+        "h": {
+          "en": "What They Wear, What Covers Them",
+          "bn": "গায়ে যা, মুখ ঢাকে যা"
+        },
+        "p": [
+          {
+            "en": "Sarabiluhum min qatiranin wa-taghsha wujuhahumu n-nar: their garments are of pitch, and the Fire covers their faces. In Arabic the verse is six words long, the same length as the one before it, and it carries on the same sight. The Prophet ﷺ has just been told that he will see the criminals that Day bound together in fetters (14:49). The word their, in their garments and their faces, points back to them. Two things are said of them here: what they wear, and what covers their faces.",
+            "bn": "সারাবীলুহুম মিন কাতিরানিন ওয়া তাগশা উজূহাহুমুন নার: তাদের জামা আলকাতরার, আর আগুন তাদের মুখ ঢেকে ফেলছে। আরবিতে আয়াতটিতে ছয়টি শব্দ, ঠিক আগের আয়াতের সমান। দৃশ্যটাও একই, সেখান থেকেই চলছে। নবী ﷺ-কে একটু আগে বলা হয়েছে, সেদিন তিনি অপরাধীদের শিকলে একসঙ্গে বাঁধা দেখবেন (১৪:৪৯)। এখানে 'তাদের' বলতে সেই অপরাধীরাই। তাদের সম্পর্কে এ আয়াত দুটি কথা বলে: গায়ে কী আছে, আর মুখ কীসে ঢাকা পড়ছে।"
+          },
+          {
+            "en": "At-Tabari, opening this passage, says who they are: those who disbelieved in Allah and so, in this world, committed the crime of shirk. How they are bound, and to whom, is the subject of the reflection on 14:49, and the changed earth has its own at 14:48; neither is retold here. This article stays with the two things the verse names and with what the commentators say about its words. It adds nothing of its own to the picture, because the verse itself stops after six words.",
+            "bn": "এরা কারা, তাবারী এ অংশের শুরুতেই তা বলে দেন: যারা আল্লাহকে অস্বীকার করেছে, আর এভাবে দুনিয়ায় শিরকের অপরাধ করেছে। তারা কীভাবে বাঁধা, কার সঙ্গে বাঁধা, সে আলোচনা আছে ১৪:৪৯ আয়াতের লেখায়। বদলে যাওয়া পৃথিবীর কথা আছে ১৪:৪৮ আয়াতের লেখায়। এখানে সেসব আবার বলা হচ্ছে না। আয়াত যে দুটি জিনিসের নাম নিয়েছে, আর তাফসীরকারেরা এর শব্দগুলো নিয়ে যা বলেছেন, এ লেখা তাতেই থাকবে। ছবিতে নিজে থেকে কিছু যোগ করবে না, কারণ আয়াত নিজেই ছয়টি শব্দে থেমে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sirbal, an Ordinary Shirt",
+          "bn": "সিরবাল মানে সাধারণ জামা"
+        },
+        "p": [
+          {
+            "en": "Sarabil is the plural of sirbal. At-Tabari explains it as the shirts they wear, and relays the same from Ibn Zayd: the sarabil are shirts. As proof he quotes half a line of Imru' al-Qays in which the poet forgets his own sirbal. Al-Baghawi gives the same meaning and the same singular. Al-Qurtubi credits it to Ibn Durayd and others, and adds the verbs that come from it: tasarbaltu, I put on a sirbal, and sarbaltu, I put one on someone else.",
+            "bn": "সারাবীল শব্দটি সিরবালের বহুবচন। তাবারী এর অর্থ করেন, যে জামা তারা গায়ে দেয়। ইবন যায়দ থেকেও তিনি একই কথা আনেন: সারাবীল মানে জামা। প্রমাণ হিসেবে তোলেন ইমরুউল কায়সের আধখানা পঙ্‌ক্তি, যেখানে কবি নিজের সিরবালের কথাই ভুলে যান। বাগাভীও একই অর্থ আর একই একবচন দেন। কুরতুবী অর্থটি আনেন ইবন দুরাইদ ও অন্যদের থেকে। সঙ্গে এ শব্দের ক্রিয়াও দেখান: তাসারবালতু, আমি সিরবাল পরলাম, আর সারবালতু, আমি অন্যকে পরালাম।"
+          },
+          {
+            "en": "Al-Qurtubi's own witness is a line of Ka'b ibn Malik about the band around the Prophet ﷺ, whose sarabil in battle are of the weaving of Dawud (AS), the prophet whom Allah taught to make armour (21:80). Others use a wider word: Ibn Kathir, as-Sa'di and al-Muyassar all say thiyab, their clothes. So nothing in the word itself is strange or frightening. It is what a person pulls on in the morning, or what a fighter wears for safety. What frightens comes in the next two words, min qatiran, of pitch.",
+            "bn": "কুরতুবী নিজে সাক্ষী আনেন কা'ব ইবন মালিক (রাঃ)-এর একটি পঙ্‌ক্তি। সেখানে নবী ﷺ-এর চারপাশের দলটির কথা, যুদ্ধে যাদের গায়ের সারাবীল দাউদ (আঃ)-এর বোনা। এই নবীকেই আল্লাহ বর্ম বানানো শিখিয়েছিলেন (২১:৮০)। অন্যরা আরও সাধারণ একটা শব্দ নেন: ইবন কাসীর, সা'দী আর মুয়াসসার তিন জায়গাতেই আছে সিয়াব, মানে কাপড়চোপড়। তাই শব্দটার নিজের মধ্যে ভয়ের কিছু নেই। সকালে মানুষ যা গায়ে দেয়, কিংবা যোদ্ধা যা পরে প্রাণ বাঁচাতে, সিরবাল সেটাই। ভয়টা আসে পরের দুই শব্দে: মিন কাতিরান, আলকাতরার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Word, Once a Gift",
+          "bn": "একই শব্দ, যেখানে তা নিয়ামত"
+        },
+        "p": [
+          {
+            "en": "The word sarabil stands in only two verses of the Qur'an, and the other is 16:81. There it comes twice, and both times as a favour: Allah made for you garments that guard you from the heat, and garments that guard you in your fighting. The reflection on 16:81 goes through those gifts one by one. Setting that verse beside this one is this article's own step; none of the commentaries read here takes it. But the two verses share a rare word, and the contrast between them is plain.",
+            "bn": "সারাবীল শব্দটি কুরআনে আছে মাত্র দুটি আয়াতে। অন্যটি ১৬:৮১। সেখানে শব্দটি এসেছে দুবার, আর দুবারই নিয়ামত হিসেবে: আল্লাহ তোমাদের জন্য এমন জামা দিয়েছেন যা গরম থেকে বাঁচায়, আর এমন জামা যা লড়াইয়ে বাঁচায়। ১৬:৮১ আয়াতের লেখায় সেই নিয়ামতগুলোর কথা একে একে আছে। আয়াত দুটিকে পাশাপাশি রাখা এ লেখার নিজের কাজ, এখানে পড়া কোনো তাফসীরে তা নেই। তবে এমন বিরল একটা শব্দ দুই জায়গায় এলে তফাতটা চোখে পড়েই।"
+          },
+          {
+            "en": "In 16:81 the garment stands between the body and what would hurt it. Here the garment is of qatiran, and on either explanation of that word it guards from nothing. For the people of this verse, what was given in the world as a shield is no longer one. A related picture comes in 22:19, with the other word, thiyab: garments of fire cut out for those who disbelieved. Both verses take one of the plainest comforts a person has, being clothed, and show a Day on which it gives no comfort at all.",
+            "bn": "১৬:৮১ আয়াতে জামা দাঁড়ায় শরীর আর কষ্টের মাঝখানে। এখানে জামা কাতিরানের। এ শব্দের যে ব্যাখ্যাই নেওয়া হোক, সে জামা কিছুই ঠেকায় না। দুনিয়ায় যা ঢাল হিসেবে দেওয়া হয়েছিল, এ আয়াতের মানুষগুলোর জন্য তা আর ঢাল নয়। কাছাকাছি একটা ছবি আছে ২২:১৯ আয়াতে, অন্য শব্দটি দিয়ে, সিয়াব: যারা কুফরি করেছে তাদের জন্য কাটা আগুনের পোশাক। গায়ে কাপড় থাকা মানুষের সবচেয়ে সাধারণ আরামগুলোর একটি। দুই আয়াতই এমন এক দিন দেখায়, যেদিন তাতে কোনো আরাম নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tar Kept for Camels",
+          "bn": "উটের গায়ে মাখার আলকাতরা"
+        },
+        "p": [
+          {
+            "en": "What is qatiran? The first answer is something the Arabs kept for their animals: the tar smeared on camels. At-Tabari gives this as his own explanation and supports it from al-Hasan, who says it is the qatiran of camels, and in another chain explains it as the salve put on them. Al-Qurtubi also names al-Hasan for this view. Al-Baghawi states it without naming anyone. Ibn Kathir says it is what camels are coated with, and credits that to Qatada.",
+            "bn": "কাতিরান কী? প্রথম উত্তরটা আরবদের পশুপালনের জিনিস: উটের গায়ে যে আলকাতরা মাখানো হয়। তাবারী নিজের ব্যাখ্যা হিসেবে এটাই দেন, আর সমর্থন আনেন হাসান থেকে। হাসান বলেন, এ হলো উটের কাতিরান। আরেক সনদে তিনি এর অর্থ করেন উটের গায়ে দেওয়ার মলম। কুরতুবীও এ মত আনেন হাসানের নামে। বাগাভী কারও নাম না নিয়ে একই কথা বলেন। ইবন কাসীর বলেন, উটের গায়ে যা লেপা হয় তা-ই কাতিরান, আর কথাটি তিনি কাতাদার বলে জানান।"
+          },
+          {
+            "en": "Why that substance? Ibn Kathir's text says that nothing clings to fire more closely. Al-Qurtubi says it makes the fire blaze in them more strongly. As-Sa'di mentions three things: how fiercely the fire flares, its heat, and its foul smell. Al-Muyassar calls it highly flammable, and Ma'arif al-Qur'an describes a tar-like oil that would catch fire instantly. These are the commentators' reasons, and they are given here as theirs. The verse itself names the material and leaves it at that.",
+            "bn": "এত কিছু থাকতে এ জিনিস কেন? ইবন কাসীরের কিতাবে আছে, আগুনের সঙ্গে এর চেয়ে বেশি লেগে থাকে এমন কিছু নেই। কুরতুবী বলেন, এতে তাদের গায়ে আগুন আরও জোরে জ্বলে। সা'দী তিনটি কথা বলেন: আগুনের তীব্র জ্বলে ওঠা, তার উত্তাপ আর তার দুর্গন্ধ। মুয়াসসার একে বলে অত্যন্ত দাহ্য। মাআরিফুল কুরআনের ভাষায় এ আলকাতরার মতো এক তেল, যাতে মুহূর্তেই আগুন ধরে যায়। কারণগুলো তাফসীরকারদের, এখানে তাঁদের কথা হিসেবেই রাখা হলো। আয়াত শুধু জিনিসটার নাম নিয়েছে, আর কিছু বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Copper, Melted and Hot",
+          "bn": "নাকি গলানো গরম তামা"
+        },
+        "p": [
+          {
+            "en": "The second answer is copper. At-Tabari introduces it with the words some of them said, and gives chains to Mujahid, to Ibn 'Abbas through Ibn Jurayj, and to Qatada. Ibn Kathir writes that Ibn 'Abbas used to say the qatiran is molten copper, and that hot copper at the limit of its heat is also related from Mujahid, 'Ikrima, Sa'id ibn Jubayr, al-Hasan and Qatada. Al-Qurtubi has it through Hammad. Beside molten copper he recalls 18:96, where qitr is called for to be poured, and both he and al-Baghawi recall the scalding water of 55:44.",
+            "bn": "দ্বিতীয় উত্তর তামা। 'কেউ কেউ বলেছেন' বলে তাবারী কথাটি তোলেন, আর সনদ দেন মুজাহিদ, ইবন জুরাইজের সূত্রে ইবন আব্বাস (রাঃ), আর কাতাদা পর্যন্ত। ইবন কাসীর লেখেন, ইবন আব্বাস (রাঃ) বলতেন, কাতিরান হলো গলানো তামা। উত্তাপের শেষ সীমায় পৌঁছা গরম তামার কথা মুজাহিদ, ইকরিমা, সাঈদ ইবন জুবাইর, হাসান আর কাতাদা থেকেও বর্ণিত। কুরতুবী তা আনেন হাম্মাদের সূত্রে। গলানো তামার প্রসঙ্গে তিনি মনে করান ১৮:৯৬ আয়াত, যেখানে ঢালার জন্য কিতর চাওয়া হয়। আর তিনি ও বাগাভী দুজনেই আনেন ৫৫:৪৪ আয়াতের ফুটন্ত পানির কথা।"
+          },
+          {
+            "en": "The two answers do not divide neatly by name. Al-Hasan stands for camel tar in at-Tabari and al-Qurtubi, and for hot copper in Ibn Kathir's list. Qatada stands for the tar in Ibn Kathir and for copper in at-Tabari, and Ibn Kathir names him for copper as well. At-Tabari's own explanation is the tar, yet he records the copper without arguing against that meaning. This article leaves both standing. They meet on one point: tar that takes fire, or metal at its hottest, is a shirt that does the opposite of a shirt's work.",
+            "bn": "নাম ধরে দুই মতকে পরিষ্কার দুই ভাগ করা যায় না। তাবারী আর কুরতুবীর কিতাবে হাসান আছেন উটের আলকাতরার পক্ষে, অথচ ইবন কাসীরের তালিকায় তিনি গরম তামার পক্ষে। কাতাদা ইবন কাসীরের কাছে আলকাতরার পক্ষে, তাবারীর কাছে তামার পক্ষে, আবার ইবন কাসীরও তামার বেলায় তাঁর নাম নেন। তাবারীর নিজের ব্যাখ্যা আলকাতরা, তবু তামার অর্থটা তিনি তুলে ধরেন কোনো আপত্তি ছাড়াই। এ লেখাও দুটোকেই রেখে দিচ্ছে। একটা জায়গায় দুটো মিলে যায়: আগুন ধরে যাওয়া আলকাতরা হোক বা চরম গরম ধাতু, এ জামা করে জামার কাজের ঠিক উল্টোটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Over the Noblest Part",
+          "bn": "সবচেয়ে সম্মানের অঙ্গটি"
+        },
+        "p": [
+          {
+            "en": "Wa-taghsha wujuhahumu n-nar: and the Fire covers their faces. The commentators explain the verb in words that are close but not the same. Al-Baghawi: it rises over them. Al-Qurtubi: it strikes their faces and so covers them. At-Tabari and al-Muyassar: it scorches their faces and burns them. Ibn Kathir compares 23:104, where the Fire scorches their faces. As-Sa'di: it surrounds them, and they burn in it from every side. From the same root comes al-Ghashiya, the Covering, the name in 88:1, which has its own reflection.",
+            "bn": "ওয়া তাগশা উজূহাহুমুন নার: আর আগুন তাদের মুখ ঢেকে ফেলছে। ক্রিয়াটির ব্যাখ্যায় তাফসীরকারদের কথা কাছাকাছি, তবে এক নয়। বাগাভী: আগুন মুখের উপরে উঠে আসে। কুরতুবী: আগুন মুখে আঘাত করে, আর এভাবে ঢেকে ফেলে। তাবারী ও মুয়াসসার: আগুনের আঁচ মুখে লাগে আর তা পুড়িয়ে দেয়। ইবন কাসীর মিলিয়ে দেখেন ২৩:১০৪ আয়াতের সঙ্গে, যেখানে আগুন তাদের মুখ ঝলসে দেয়। সা'দী: আগুন মুখকে ঘিরে ফেলে, আর সব দিক থেকে তা পোড়ে। একই ধাতু থেকে এসেছে আল-গাশিয়া, যা ঢেকে ফেলে। নামটি আছে ৮৮:১ আয়াতে, তার আলাদা লেখাও আছে।"
+          },
+          {
+            "en": "Why are the faces named, when the garment is already on the body? As-Sa'di answers in passing: the face is the noblest part of the body, and what is said of it holds for the rest all the more. The face and the Fire meet in 21:39 too, where those who disbelieved cannot hold it back from their faces, and in 39:24, where a man shields himself with his face from the worst of the punishment. Each of those verses has its own reflection. The point here is short: the shirt guards nothing, and no shield for the face is mentioned.",
+            "bn": "জামা তো শরীরে আছেই, তাহলে আলাদা করে মুখের কথা কেন? সা'দী কথার ফাঁকে উত্তরটা দিয়ে দেন: মুখ শরীরের সবচেয়ে সম্মানিত অঙ্গ, তাই মুখের যে অবস্থা, বাকি শরীরের বেলায় তা আরও বেশি খাটে। মুখ আর আগুনের কথা একসঙ্গে আছে ২১:৩৯ আয়াতেও, যেখানে কাফিররা মুখ থেকে আগুন সরাতে পারবে না। আছে ৩৯:২৪ আয়াতে, যেখানে মানুষ কঠিন আযাব ঠেকাতে চায় নিজের মুখ দিয়ে। দুটি আয়াতেরই আলাদা লেখা আছে। এখানে কথাটা ছোট: জামা কিছুই ঠেকায় না, আর মুখের জন্য কোনো ঢালের কথা আয়াতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Repaid, Not Wronged",
+          "bn": "জুলুম নয়, নিজের কামাই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes his comment by turning from the scene to its justice. This, he says, is no wrong done to them by Allah; it is only the recompense for what they sent ahead and earned. The next verse, 14:51, gives that reason in the Qur'an's own words: so that Allah may repay every soul for what it earned. At-Tabari reads it as the reason for what comes before it. Allah did this to them as a recompense for the sins they earned in the world, and He repays the doer of good for his good and the doer of evil for his evil.",
+            "bn": "সা'দী শেষ করেন দৃশ্য থেকে ইনসাফের দিকে ফিরে। তিনি বলেন, এ আল্লাহর পক্ষ থেকে তাদের উপর কোনো জুলুম নয়। তারা আগে যা পাঠিয়েছে আর যা কামাই করেছে, এ শুধু তারই প্রতিদান। পরের আয়াত ১৪:৫১ কারণটা বলে কুরআনের নিজের ভাষায়: যাতে আল্লাহ প্রত্যেককে তার কামাইয়ের প্রতিদান দেন। তাবারীও একে আগের কথার কারণ হিসেবেই পড়েন। দুনিয়ায় যে গুনাহ তারা কামাই করেছিল, আল্লাহ তারই বদলা দিলেন। যে ভালো করেছে তাকে তিনি দেন ভালোর প্রতিদান, আর যে মন্দ করেছে তাকে মন্দের।"
+          },
+          {
+            "en": "That changes how the garment looks. It was not handed to them by accident on the Day. In as-Sa'di's words it answers to what they themselves sent ahead from the life they lived here. The picture that follows is this article's own: a person dresses for that Day a little at a time, with each thing he does and each thing he refuses to turn back from. And 14:51 leaves the other side open as well. Every soul is repaid for what it earned, and that includes the soul that spent its days earning good.",
+            "bn": "এভাবে দেখলে জামাটার মানে বদলে যায়। সেদিন হঠাৎ করে তা তাদের হাতে ধরিয়ে দেওয়া হয়নি। সা'দীর কথায়, এখানকার জীবন থেকে তারা নিজেরা আগে যা পাঠিয়েছিল, এ তারই জবাব। এরপরের ছবিটা এ লেখার নিজের: মানুষ সেদিনের পোশাক গায়ে তোলে একটু একটু করে, প্রতিটি কাজ দিয়ে, আর যা থেকে সে ফিরে আসতে চায় না তা দিয়ে। ১৪:৫১ আয়াত অন্য দিকটাও খোলা রাখে। প্রত্যেকে তার কামাইয়ের প্রতিদান পাবে। যে মানুষ সারা জীবন নেকি কামাই করেছে, সে-ও তো এই প্রত্যেকের মধ্যেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If She Does Not Repent",
+          "bn": "যদি তওবা না করে"
+        },
+        "p": [
+          {
+            "en": "One hadith in Sahih Muslim (934) uses two of this verse's words, sirbal and qatiran, and Ibn Kathir and al-Qurtubi both set it beside the verse. Abu Malik al-Ash'ari relates it. The Prophet ﷺ named four customs from before Islam that his community would not abandon, wailing among them, and warned that a wailing woman who does not repent before she dies will be made to stand on the Day of Resurrection in a garment of pitch. Its full wording is in the reflection on 26:76. Ibn Kathir adds a similar report from Abu Umama with no collection or grading, so it is only mentioned.",
+            "bn": "সহীহ মুসলিমের একটি হাদীসে (৯৩৪) এ আয়াতের দুটি শব্দ আছে, সিরবাল আর কাতিরান। ইবন কাসীর ও কুরতুবী দুজনেই হাদীসটি এ আয়াতের পাশে রাখেন। বর্ণনা করেছেন আবু মালিক আশআরী (রাঃ)। নবী ﷺ জাহিলিয়াতের চারটি অভ্যাসের নাম নেন, যা তাঁর উম্মত ছাড়বে না। বিলাপ করা তার একটি। তিনি সতর্ক করেন, যে বিলাপকারিণী মৃত্যুর আগে তওবা করে না, কিয়ামতের দিন তাকে দাঁড় করানো হবে আলকাতরার জামা গায়ে। পুরো বর্ণনা আছে ২৬:৭৬ আয়াতের লেখায়। আবু উমামা (রাঃ) থেকে কাছাকাছি আরেকটি বর্ণনা ইবন কাসীর আনেন, কিন্তু কোন সংকলনের বা কোন মানের তা বলেন না। তাই এখানে শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "The weight of the hadith lies in its condition: if she does not repent before she dies. While she lives, repentance is still open to her. Nor is this a word against grief itself. The reflection on 53:38 keeps tears that cannot be held back apart from the formal wailing that was forbidden, and the reflection on 60:12 tells of the women who pledged to give that wailing up. So the verse shows a garment on a Day when nothing can be changed, and the hadith speaks of the time before it, when something can.",
+            "bn": "হাদীসটির ভার তার শর্তে: যদি মৃত্যুর আগে তওবা না করে। যতদিন সে বেঁচে আছে, তওবার পথ তার জন্য খোলা। আর এ কথা শোকের বিরুদ্ধেও নয়। যে কান্না চেপে রাখা যায় না, আর যে আনুষ্ঠানিক বিলাপ নিষেধ করা হয়েছে, দুটো যে আলাদা, তা আছে ৫৩:৩৮ আয়াতের লেখায়। আর যে নারীরা সেই বিলাপ ছেড়ে দেওয়ার অঙ্গীকার করেছিলেন, তাঁদের কথা আছে ৬০:১২ আয়াতের লেখায়। আয়াত দেখায় এমন এক দিনের জামা, যেদিন আর কিছুই বদলানো যায় না। হাদীস বলে তার আগের সময়টার কথা, যখন বদলানো যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Clothes Are Fixed",
+          "bn": "পোশাক বদলানোর সময় থাকতে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: the criminals of 14:49, on the Day of Resurrection, under Allah's judgement. It licenses nothing against any living person or community: no insult, no threat, no harm, and no guessing at who will wear this garment. The hadith gives no such licence either. It is not a weapon to use on a woman weeping for her dead, or on women as a group; someone in grief needs gentleness. Who will stand among these criminals is known to Allah, and the verse names no one.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে তা এই: ১৪:৪৯ আয়াতের অপরাধীরা, কিয়ামতের দিন, আল্লাহর বিচারের সামনে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। অপমান নয়, হুমকি নয়, ক্ষতি নয়, এ জামা কার গায়ে উঠবে তা নিয়ে অনুমানও নয়। হাদীসটিও তেমন কোনো অনুমতি দেয় না। আপনজন হারিয়ে যে নারী কাঁদছেন, তাঁর বিরুদ্ধে বা নারীজাতির বিরুদ্ধে এ কোনো অস্ত্র নয়। শোকের মানুষের দরকার নরম ব্যবহার। এই অপরাধীদের মধ্যে কে থাকবে তা আল্লাহ জানেন, আয়াত কারও নাম নেয়নি।"
+          },
+          {
+            "en": "Then why show the scene at all? The reflection on 14:52 gives the answer Ma'arif al-Qur'an draws from the surah's last verse: it was described to warn people, so that whoever has some sense left would give up shirk while there was still time. Those inside the scene can change nothing in it. Those who hear it now can still change a great deal, and it is told to them for that reason.",
+            "bn": "তাহলে এ দৃশ্য দেখানো কেন? সূরার শেষ আয়াত থেকে মাআরিফুল কুরআন যে উত্তর দেয়, তা আছে ১৪:৫২ আয়াতের লেখায়: এ দৃশ্যের কথা বলা হয়েছে মানুষকে সতর্ক করার জন্য, যাতে যার মধ্যে কিছুটা বোধবুদ্ধি বাকি আছে, সে সময় থাকতেই শিরক ছেড়ে দেয়। দৃশ্যের ভেতরে যারা আছে, তারা সেখানে কিছুই বদলাতে পারে না। যারা আজ তা শুনছে, তারা এখনো অনেক কিছু বদলাতে পারে। তাদের শোনানো হচ্ছে সেজন্যই।"
+          },
+          {
+            "en": "So a small habit may be worth keeping. A shirt goes on every morning, and the face is washed in every wudu. Each can carry one quiet question: what am I earning today, and what should I turn back from before night? The Qur'an speaks of another garment too, the garment of taqwa, and calls it better (7:26). It is put on in ordinary hours, by what a person does and by what he leaves for Allah's sake. The garment of this verse is seen on that Day, but what leads to it, or away from it, is chosen here.",
+            "bn": "তাই ছোট একটা অভ্যাস গড়ে নেওয়া যায়। জামা তো রোজ সকালেই পরি, মুখও ধুই প্রতিবার ওযুতে। এর যেকোনোটার সঙ্গে জুড়ে যেতে পারে একটা নীরব প্রশ্ন: আজ আমি কী কামাই করছি, আর রাত নামার আগে কোন জিনিস থেকে আমার ফিরে আসা দরকার? কুরআন আরেক পোশাকের কথাও বলে, তাকওয়ার পোশাক, আর তাকেই বলে উত্তম (৭:২৬)। সে পোশাক গায়ে ওঠে সাধারণ দিনগুলোতেই, মানুষ যা করে আর আল্লাহর জন্য যা ছেড়ে দেয় তা দিয়ে। এ আয়াতের জামা দেখা যাবে সেদিন। কিন্তু সেদিকে যাওয়া বা তা থেকে সরে আসা, বেছে নেওয়া হয় এখানেই।"
+          }
+        ]
+      }
+    ]
+  },
   "14:52": {
     "sections": [
       {
