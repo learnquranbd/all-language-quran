@@ -1059,6 +1059,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Guide, Then the One Guided",
+          "bn": "পথ দেখানো কিতাব, তারপর মানুষ"
+        },
+        "p": [
+          {
+            "en": "17:9 said that this Qur'an guides to what is most upright, and 17:10 finished its sentence with a warning. Then the subject changes from the Book to the person holding it. 17:11 has eight Arabic words, and al-insan, man, stands among them twice: wa yad'u al-insanu bi-sh-sharri du'a'ahu bi-l-khayr, and man prays for evil as he prays for good; wa kana al-insanu 'ajula, and man is ever hasty. Ma'arif al-Qur'an takes this as a weakness of human beings in general.",
+            "bn": "১৭:৯ বলেছে, এ কুরআন সবচেয়ে সোজা পথটি দেখায়। ১৭:১০ সেই বাক্য শেষ করেছে একটি সতর্কবাণী দিয়ে। এবার কথা সরে আসে কিতাব থেকে কিতাব হাতে নেওয়া মানুষের দিকে। ১৭:১১ আয়াতে আরবি শব্দ আটটি, আর তার মধ্যে আল-ইনসান, অর্থাৎ মানুষ, এসেছে দুইবার। ওয়া ইয়াদ'উল ইনসানু বিশশাররি দু'আআহু বিলখাইর: মানুষ অকল্যাণ চেয়ে দোয়া করে, যেমন সে কল্যাণ চেয়ে দোয়া করে। ওয়া কানাল ইনসানু 'আজূলা: আর মানুষ বড়ই তাড়াহুড়াপ্রবণ। মাআরিফুল কুরআন একে দেখে সাধারণভাবে সব মানুষের এক দুর্বলতা হিসেবে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an also suggests, with a perhaps, why the verse comes here. On 17:9 it had said that a person does not see things in their full setting, and so cannot identify even his own good and harm with certainty. It is perhaps on this link, it says, that the next words speak of a man who hurriedly asks for something that would ruin him. The man being guided does not always know what he is asking for.",
+            "bn": "আয়াতটি ঠিক এখানে কেন, তারও একটি ব্যাখ্যা দেয় মাআরিফুল কুরআন, তবে 'সম্ভবত' বলে। ১৭:৯ প্রসঙ্গে সেখানে বলা হয়েছিল, মানুষ কোনো কিছুকে তার পুরো প্রেক্ষাপটে দেখতে পায় না, তাই নিজের ভালো-মন্দও নিশ্চিত করে চিনতে পারে না। সম্ভবত এই সূত্রেই এরপর এমন মানুষের কথা আসে, যে তাড়াহুড়া করে এমন কিছু চেয়ে বসে, যা তাকে ধ্বংস করে দেবে। যাকে পথ দেখানো হচ্ছে, সে সব সময় জানে না যে সে কী চাইছে।"
+          },
+          {
+            "en": "Ibn Kathir, al-Qurtubi and as-Sa'di all explain the verse by quoting 10:11, where Allah says that if He hastened evil for people as He hastens good for them, their term would have been ended. The reflection on 10:11 treats that verse, and the curse spoken in anger, at length. The question here is narrower: what do these few words add? They add a comparison, as he prays for good, and they add a trait of character, ever hasty.",
+            "bn": "ইবন কাসীর, কুরতুবী ও সা'দী তিনজনই আয়াতটি বোঝাতে ১০:১১ টেনে আনেন। সেখানে আল্লাহ বলেন, মানুষের কল্যাণ তিনি যেমন দ্রুত দেন, অকল্যাণও যদি তেমন দ্রুত দিতেন, তবে তাদের আয়ু ফুরিয়ে যেত। সেই আয়াত আর রাগের মাথার বদদোয়া নিয়ে বিস্তারিত কথা আছে ১০:১১ আয়াতের আলোচনায়। এখানে প্রশ্নটা ছোট: এই অল্প কটি শব্দ নতুন কী যোগ করে? যোগ করে একটি তুলনা, 'যেমন সে কল্যাণ চায়', আর স্বভাবের একটি পরিচয়, 'বড়ই তাড়াহুড়াপ্রবণ'।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Letter Dropped, a Meaning Kept",
+          "bn": "অক্ষর পড়ে গেছে, অর্থ থেকে গেছে"
+        },
+        "p": [
+          {
+            "en": "The first verb, yad'u, he prays or calls, is written here without its final waw. Al-Qurtubi and al-Baghawi explain it the same way: the waw is dropped in speech because it meets the unvowelled lam of the next word, and it is dropped in the writing too, but it is not dropped in the meaning, as with sanad'u in 96:18. The verse is not telling anyone to pray like this; it states what man does.",
+            "bn": "প্রথম ক্রিয়া ইয়াদ'উ, অর্থাৎ সে ডাকে বা দোয়া করে, এখানে লেখা হয়েছে শেষের ওয়াও অক্ষর ছাড়া। কুরতুবী ও বাগাভী একই ব্যাখ্যা দেন। পরের শব্দের সাকিন লামের সঙ্গে মিলে যাওয়ায় উচ্চারণে ওয়াও পড়ে গেছে, লেখাতেও তা বাদ গেছে, কিন্তু অর্থ থেকে বাদ যায়নি। ৯৬:১৮ আয়াতের সানাদ'উ শব্দেও তা-ই হয়েছে। আয়াতটি কাউকে এভাবে দোয়া করতে বলছে না, মানুষ কী করে সেটাই জানাচ্ছে।"
+          },
+          {
+            "en": "Then comes the comparison. At-Tabari, al-Qurtubi and al-Baghawi read du'a'ahu bi-l-khayr as like his prayer for good, and they say what that good is. In at-Tabari he asks his Lord to give him well-being and to grant him safety in himself, his property and his children; in al-Baghawi, blessing and well-being. So the good and the evil he asks for fall on the same things. In the morning he prays for his child's safety, and by evening, in a temper, he prays against that child.",
+            "bn": "এরপর আসে তুলনাটা। তাবারী, কুরতুবী ও বাগাভী দু'আআহু বিলখাইর কথাটি পড়েন 'তার কল্যাণের দোয়ার মতো' অর্থে, আর সেই কল্যাণ কী, তা-ও বলে দেন। তাবারীর ভাষায়, সে রবের কাছে চায় সুস্থতা, চায় নিজের, নিজের সম্পদের আর সন্তানদের নিরাপত্তা। বাগাভীর ভাষায়, নেয়ামত আর সুস্থতা। তাহলে দেখা যাচ্ছে, তার চাওয়া কল্যাণ আর অকল্যাণ দুটোই গিয়ে পড়ে একই জায়গায়। সকালে সে সন্তানের নিরাপত্তা চেয়ে দোয়া করে, আর সন্ধ্যায় মেজাজ বিগড়ালে সেই সন্তানের বিরুদ্ধেই দোয়া করে বসে।"
+          },
+          {
+            "en": "As-Sa'di hears the likeness in the speed: man rushes into that prayer, he says, just as he rushes into the prayer for good. Al-Qurtubi says something close when he reaches the end of the verse, that man hurries to ask for evil as he hurries to ask for good. The comparison is not between good people and bad: the same person makes both prayers, with the same urgency, to the same Lord.",
+            "bn": "সা'দী মিলটা খুঁজে পান গতিতে। তিনি বলেন, মানুষ কল্যাণের দোয়ায় যেমন ঝাঁপিয়ে পড়ে, এই দোয়াতেও তেমনি ঝাঁপিয়ে পড়ে। আয়াতের শেষে এসে কুরতুবীও কাছাকাছি কথা বলেন: মানুষ যেমন তাড়াহুড়া করে কল্যাণ চায়, তেমনি তাড়াহুড়া করে অকল্যাণও চায়। তুলনাটা তাই ভালো মানুষ আর মন্দ মানুষের মধ্যে নয়। একই মানুষ দুটো দোয়াই করে, একই আকুলতা নিয়ে। আর দুটোই সে পেশ করে একই রবের দরবারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Everyone on the List Is His",
+          "bn": "তালিকার সবাই তার আপনজন"
+        },
+        "p": [
+          {
+            "en": "Whom does he pray against? The commentaries gather the early answers. Ibn 'Abbas (RA), in al-Qurtubi: himself and his child, when he is vexed. Qatada, in at-Tabari's reports: himself, his child, his servant, his property. Mujahid, also in at-Tabari: his child and his wife. At-Tabari sums it up as himself, his children and his property, in a moment of vexation and anger. Ibn Kathir says this happens at times, and names what is asked for: death, ruin, destruction, a curse.",
+            "bn": "সে দোয়াটা করে কার বিরুদ্ধে? তাফসীরগুলো প্রথম যুগের উত্তরগুলো একত্র করে। কুরতুবীতে ইবন আব্বাস (রাঃ)-এর উত্তর: বিরক্তির মুহূর্তে নিজের আর নিজের সন্তানের বিরুদ্ধে। তাবারীর আনা বর্ণনায় কাতাদার উত্তর: নিজের, সন্তানের, খাদেমের আর সম্পদের বিরুদ্ধে। তাবারীতেই মুজাহিদের উত্তর: সন্তান আর স্ত্রীর বিরুদ্ধে। তাবারী সারকথা টানেন এভাবে: বিরক্তি আর রাগের সময় নিজের, সন্তানদের আর সম্পদের বিরুদ্ধে। ইবন কাসীর বলেন, এমনটা কখনো কখনো ঘটে। কী চাওয়া হয়, তা-ও তিনি বলেন: মৃত্যু, ধ্বংস, বরবাদি, লানত।"
+          },
+          {
+            "en": "Read the list again and something stands out, though the commentaries do not remark on it. Himself, his child, his wife, his servant, what he owns: all of it belongs to the small circle he lives in and depends on. Mujahid adds the detail that explains the scene: the man hurries and prays against the other, and he does not like that it should befall him. Al-Qurtubi's wording from Ibn 'Abbas (RA) agrees, a prayer he would not love to have answered. The tongue asks for something the heart would dread to see.",
+            "bn": "তালিকাটা আবার পড়লে একটা জিনিস চোখে পড়ে, যদিও তাফসীরগুলো তা নিয়ে কিছু বলে না। নিজে, সন্তান, স্ত্রী, খাদেম, নিজের সহায়-সম্পদ: সবই সেই ছোট্ট গণ্ডির, যার ভেতরে তার বসবাস, যার উপর তার নির্ভর। পুরো দৃশ্যটা বোঝা যায় মুজাহিদের বাড়তি একটি কথায়: মানুষটা তাড়াহুড়া করে বদদোয়া করে, অথচ সেটা তার উপর এসে পড়ুক, তা সে চায় না। কুরতুবী ইবন আব্বাস (রাঃ) থেকে যে কথা আনেন, তা-ও এর সঙ্গে মেলে: এমন দোয়া, যা কবুল হোক বলে সে নিজেই পছন্দ করে না। জিভ যা চাইছে, চোখের সামনে তা ঘটতে দেখলে অন্তর কেঁপে উঠত।"
+          },
+          {
+            "en": "This describes a failing and excuses nobody. A wife, a child or a worker who is cursed at home has been hurt, whatever the speaker meant, and the verse cannot be held up to them as a reason to put up with it. In the hadith of Jabir (RA) in Abu Dawud (1532), the Prophet ﷺ forbids praying against oneself, one's children, servants or property, in case the words meet an hour when Allah grants what is asked. Ibn Kathir recalls a version of it here; the wording is in the reflection on 10:11.",
+            "bn": "এখানে একটি দোষের বর্ণনা আছে, কারও জন্য কোনো অজুহাত নেই। ঘরের ভেতর স্ত্রী, সন্তান বা কাজের মানুষকে বদদোয়া দেওয়া হলে সে কষ্ট পায়, বক্তার মনে যা-ই থাকুক। এ আয়াত দেখিয়ে তাকে তা সহ্য করতে বলা চলে না। আবু দাউদে (১৫৩২) জাবির (রাঃ)-এর হাদিসে নবী ﷺ নিজের, সন্তানের, খাদেমের বা সম্পদের বিরুদ্ধে দোয়া করতে নিষেধ করেছেন। কারণ কথাটা এমন এক সময়ের সঙ্গে মিলে যেতে পারে, যখন আল্লাহ চাওয়া জিনিস দিয়ে দেন। ইবন কাসীর এখানে এ হাদিসের একটি বর্ণনা স্মরণ করিয়ে দেন। পুরো ভাষ্য আছে ১০:১১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Favour Hidden in Silence",
+          "bn": "নীরবতার আড়ালে এক নেয়ামত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens his comment with a phrase that sets the tone for all that follows: Allah says this, reminding His servants of His favours to them. A verse about man's bad prayers is introduced as a reminder of gifts, and the gift is something that did not happen. If man were answered when he prays for evil against himself, his property and his children, as he is answered in the good, he would perish, at-Tabari says; but Allah, by His grace, does not answer him in that.",
+            "bn": "তাবারী তাঁর আলোচনা শুরু করেন এমন এক কথায়, যা পরের সবকিছুর সুর বেঁধে দেয়: বান্দাদের উপর নিজের অনুগ্রহগুলো স্মরণ করিয়ে দিতে আল্লাহ এ কথা বলছেন। মানুষের মন্দ দোয়ার আয়াত শুরু হচ্ছে নেয়ামত স্মরণ করানোর কথা দিয়ে। আর নেয়ামতটা হলো এমন কিছু, যা ঘটেনি। তাবারী বলেন, কল্যাণের দোয়া যেমন কবুল হয়, নিজের, সম্পদের আর সন্তানদের বিরুদ্ধে করা অকল্যাণের দোয়াও যদি তেমনি কবুল হতো, তবে মানুষ ধ্বংস হয়ে যেত। কিন্তু আল্লাহ নিজ অনুগ্রহে সেই দোয়ায় সাড়া দেন না।"
+          },
+          {
+            "en": "Others name the same kindness from their own angle. Al-Qurtubi and al-Baghawi also say by His grace. As-Sa'di says by His gentleness: He answers man in the good and does not answer him in the evil. Al-Muyassar calls it part of Allah's mercy to man, and it gives a reason: because He knows that man does not really intend what he is asking for. The Lord who heard the words also knew what lay behind them.",
+            "bn": "একই দয়ার কথা অন্যরা বলেন যার যার ভাষায়। কুরতুবী ও বাগাভীও বলেন, আল্লাহর অনুগ্রহে। সা'দী বলেন, তাঁর কোমলতায়: কল্যাণের দোয়ায় তিনি সাড়া দেন, অকল্যাণের দোয়ায় দেন না। মুয়াসসার একে মানুষের প্রতি আল্লাহর রহমত বলে, আর কারণটাও জানায়: তিনি জানেন, মানুষ যা চাইছে তা আসলে তার ইচ্ছা নয়। যে রব কথাগুলো শুনেছেন, কথার পেছনের মনটাও তাঁর জানা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an puts it a little differently: Allah does not answer such prayers at once, until the man himself comes to see that what he asked for was a mistake and would have ruined him. Yet grace is not a guarantee. The hadith Ibn Kathir recalls here warns that a harsh prayer may coincide with an hour of answering. So be grateful for every such prayer that was left unanswered, and do not count on the next being left.",
+            "bn": "মাআরিফুল কুরআন কথাটা বলে একটু অন্যভাবে। এমন দোয়া আল্লাহ সঙ্গে সঙ্গে কবুল করেন না, যতক্ষণ না মানুষ নিজেই বুঝতে পারে যে তার চাওয়াটা ভুল ছিল, তা তাকে ধ্বংস করে দিত। তবে অনুগ্রহ মানে নিশ্চয়তা নয়। ইবন কাসীর এখানে যে হাদিস স্মরণ করান, তা সাবধান করে দেয়: কঠিন একটি দোয়া কবুলের মুহূর্তের সঙ্গে মিলেও যেতে পারে। তাই এমন যত দোয়া কবুল হয়নি, তার জন্য শোকর করুন। আর পরেরটাও কবুল হবে না, এমন ভরসায় থাকবেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Prayers the Verse May Mean",
+          "bn": "যে দোয়াগুলোও উদ্দেশ্য হতে পারে"
+        },
+        "p": [
+          {
+            "en": "Not every reading stops at the angry curse. Al-Qurtubi records, with the words it is said and no chain, that the verse came down about an-Nadr ibn al-Harith, who used to pray in the words of 8:32 for stones from the sky or a painful punishment, if this was the truth from Allah. Ma'arif al-Qur'an says some authorities linked it to him, so that man means him and those like him. Who spoke those words is itself disputed, and the reflection on 8:32 gives the sides.",
+            "bn": "সব ব্যাখ্যা রাগের মাথার বদদোয়ায় থেমে থাকে না। কুরতুবী কোনো সনদ ছাড়া, 'বলা হয়' বলে জানান যে আয়াতটি নাদর ইবনুল হারিসকে নিয়ে নাযিল হয়েছে। সে ৮:৩২ আয়াতের ভাষায় দোয়া করত: এটাই যদি আল্লাহর কাছ থেকে আসা সত্য হয়, তবে আকাশ থেকে পাথর নামুক কিংবা যন্ত্রণাদায়ক শাস্তি আসুক। মাআরিফুল কুরআন বলে, কোনো কোনো তাফসীরবিদ আয়াতটিকে তার সঙ্গে জুড়েছেন। তখন 'মানুষ' বলতে বোঝাবে সে আর তার মতো লোকেরা। কথাটা আসলে কে বলেছিল, তা নিয়েও মতভেদ আছে। সেই মতগুলো আছে ৮:৩২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "A second reading in al-Qurtubi, again under it is said, needs no anger at all: a man prays for what is forbidden just as he prays for what is allowed. Here the evil is not ruin called down on somebody. It is a wish, asked for calmly and perhaps at length, for a thing Allah has not permitted. Someone who never curses anybody may still find himself in it, by looking not at his tone but at what he is requesting.",
+            "bn": "কুরতুবীর আনা দ্বিতীয় ব্যাখ্যাটিও 'বলা হয়' কথার অধীনে, আর তাতে রাগের কোনো দরকারই নেই: মানুষ হারাম জিনিস চেয়ে দোয়া করে, ঠিক যেভাবে হালাল জিনিস চেয়ে দোয়া করে। এখানে অকল্যাণ মানে কারও উপর ধ্বংস ডেকে আনা নয়। এ এক ইচ্ছা, শান্ত মনে, হয়তো অনেকক্ষণ ধরে চাওয়া, অথচ জিনিসটার অনুমতি আল্লাহ দেননি। যে মানুষ কাউকে কখনো বদদোয়া দেয় না, সে-ও নিজেকে এখানে খুঁজে পেতে পারে। তার জন্য দেখতে হবে গলার সুর নয়, চাওয়ার জিনিসটা।"
+          },
+          {
+            "en": "A third stands inside Ibn 'Abbas's report in at-Tabari, after the words it is also said. It ties the verse to 10:12, where man calls on Allah lying down, sitting or standing when harm touches him. The point the report draws is that remembering and obeying Allah in good times, the way he calls on Him in trouble, would have been better for him. On this reading the fault is not in the prayer. What is missing is the same devotion when nothing hurts.",
+            "bn": "তৃতীয় ব্যাখ্যাটি আছে তাবারীর আনা ইবন আব্বাস (রাঃ)-এর বর্ণনার ভেতরেই, 'আরও বলা হয়' কথাটির পরে। সেটি আয়াতকে জুড়ে দেয় ১০:১২ আয়াতের সঙ্গে, যেখানে কষ্ট ছুঁলে মানুষ শুয়ে, বসে বা দাঁড়িয়ে আল্লাহকে ডাকে। বর্ণনাটির মূল কথা হলো, বিপদে সে যেভাবে আল্লাহকে ডাকে, সুখের দিনেও সেভাবে তাঁকে স্মরণ করা আর তাঁর আনুগত্য করাই তার জন্য ভালো হতো। এ পাঠে দোষটা দোয়ার মধ্যে নয়। ঘাটতি হলো, যখন কোথাও ব্যথা নেই, তখন সেই একই টান আর থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hasty in What, Exactly",
+          "bn": "তাড়াহুড়াটা আসলে কিসে"
+        },
+        "p": [
+          {
+            "en": "The last clause calls man hasty, and at-Tabari says that its meaning is disputed. On the first side stand Mujahid and those who read the verse as he did: man is hasty in praying for what he would hate to have answered. Al-Baghawi gives this meaning from a group of the commentators. Here the evil prayer is itself the haste. Ibn Kathir ties the two clauses together: what drives the son of Adam to such a prayer is his haste and his restlessness.",
+            "bn": "শেষ বাক্যাংশ মানুষকে তাড়াহুড়াপ্রবণ বলে, আর তাবারী জানান, এর অর্থ নিয়ে মতভেদ আছে। প্রথম পক্ষে আছেন মুজাহিদ আর যাঁরা আয়াতটি তাঁর মতো করে পড়েছেন: যে দোয়া কবুল হওয়া মানুষ অপছন্দ করবে, সেই দোয়াতেই তার তাড়াহুড়া। বাগাভী এ অর্থ আনেন একদল তাফসীরবিদের কাছ থেকে। তখন মন্দ দোয়াটাই হলো তাড়াহুড়া। ইবন কাসীর দুই বাক্যাংশকে জোড়েন এভাবে: আদমসন্তানকে এমন দোয়ার দিকে ঠেলে দেয় তার তাড়া আর অস্থিরতা।"
+          },
+          {
+            "en": "The other side in at-Tabari says the clause points to Adam (AS): Salman al-Farisi (RA) and Ibn 'Abbas (RA) relate that, as the spirit was breathed into him, he wished to rise before it had reached the whole of his body, and at-Tabari explains that his children were then described by that haste. These are reports from Companions, they charge Adam (AS) with nothing, and the reflection on 21:37 tells the scene with its variants.",
+            "bn": "তাবারীর আনা অন্য পক্ষ বলে, ইঙ্গিতটা আদম (আঃ)-এর দিকে। সালমান ফারসী (রাঃ) ও ইবন আব্বাস (রাঃ) বর্ণনা করেন, তাঁর মধ্যে রূহ ফুঁকে দেওয়ার সময় তা সারা দেহে পৌঁছানোর আগেই তিনি উঠে দাঁড়াতে চেয়েছিলেন। তাবারী বুঝিয়ে বলেন, সেই সূত্রেই তাঁর সন্তানদের পরিচয় দেওয়া হয়েছে তাড়াহুড়া দিয়ে। এগুলো সাহাবীদের বর্ণনা, আর এতে আদম (আঃ)-এর উপর কোনো অভিযোগ নেই। দৃশ্যটি নানা বর্ণনাসহ আছে ২১:৩৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Patience in Ease Either",
+          "bn": "সুখেও যার সবর নেই"
+        },
+        "p": [
+          {
+            "en": "Others hear a description of human nature. Al-Qurtubi and al-Muyassar both say that man is hasty by his very nature. Al-Baghawi gives a portrait of temper from Ibn 'Abbas (RA): vexed, with no patience in ease or in hardship. So haste is not only a trouble of bad days. A person can be impatient with comfort as well, reaching for the next thing before thanking Allah for what is already in hand.",
+            "bn": "অন্যরা এখানে শোনেন মানুষের স্বভাবের কথা। কুরতুবী ও মুয়াসসার দুজনেই বলেন, তাড়াহুড়া মানুষের প্রকৃতিতেই আছে। বাগাভী ইবন আব্বাস (রাঃ) থেকে আনেন মেজাজের এক ছবি: অস্থির, বিরক্ত, সুখেও সবর নেই, দুঃখেও নেই। তার মানে তাড়াহুড়া কেবল খারাপ দিনের রোগ নয়। আরামের মধ্যেও মানুষ অধৈর্য হতে পারে। হাতে যা আছে তার জন্য আল্লাহর শোকর করার আগেই সে হাত বাড়ায় পরের জিনিসটার দিকে।"
+          },
+          {
+            "en": "A last reading looks at what haste chooses. Al-Qurtubi records, once more under it is said, that man prefers what is immediate, however small, over what comes later, however great. Ma'arif al-Qur'an describes the same weakness: he keeps his eye on passing profit and loss, and takes a little comfort now over a greater and more lasting comfort. The surah returns to this choice in 17:18 and 17:19, and 75:20 says it to people directly. In prayer it means asking for the near thing because it is near.",
+            "bn": "শেষ একটি ব্যাখ্যা দেখে, তাড়াহুড়া মানুষকে দিয়ে কী বাছাই করায়। কুরতুবী আবারও 'বলা হয়' বলে জানান, মানুষ হাতের কাছের জিনিসকে, তা যত সামান্যই হোক, পরে আসা জিনিসের উপর প্রাধান্য দেয়, তা যত বড়ই হোক। মাআরিফুল কুরআনও এই দুর্বলতার কথা বলে: তার চোখ থাকে ক্ষণিকের লাভ-লোকসানে, বড় আর স্থায়ী আরাম ছেড়ে সে নেয় এখনকার অল্প আরামটুকু। সূরাটি এই বাছাইয়ের কথায় ফিরে আসে ১৭:১৮ ও ১৭:১৯ আয়াতে, আর ৭৫:২০ তা মানুষকে সরাসরি বলে। দোয়ার বেলায় এর মানে দাঁড়ায়, জিনিসটা কাছে বলেই তা চাওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turning a Hard Word Around",
+          "bn": "কঠিন কথাকে ফিরিয়ে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi sets another prayer beside this verse, and it runs the opposite way. In Sahih Muslim (2601), from Abu Hurayrah (RA), the Prophet ﷺ asks his Lord that any hard word of his to a believer should become for that believer an expiation and a means of nearness to Allah on the Day of Resurrection. The hadith does not mention the verse; it shows his mercy to his people. A reader can learn its direction, from a hard word towards that person's good.",
+            "bn": "কুরতুবী এ আয়াতের পাশে আরেকটি দোয়া রাখেন, যার গতি ঠিক উল্টো দিকে। সহীহ মুসলিমে (২৬০১) আবু হুরায়রা (রাঃ)-এর বর্ণনায় নবী ﷺ তাঁর রবের কাছে চান, কোনো মুমিনকে বলা তাঁর যেকোনো কঠিন কথা যেন সেই মুমিনের জন্য কিয়ামতের দিন গুনাহের কাফফারা আর আল্লাহর নৈকট্যের উপায় হয়ে যায়। হাদিসে এ আয়াতের উল্লেখ নেই। তাতে ফুটে ওঠে নিজের উম্মতের প্রতি তাঁর দয়া। পাঠক এর দিকটা শিখে নিতে পারেন: কঠিন কথা থেকে সেই মানুষটির কল্যাণের দিকে।"
+          },
+          {
+            "en": "So the verse can be practised at home. When temper rises, leave the sentence unfinished. If it has already been said, do not leave it lying there: ask Allah's forgiveness, ask pardon of the person who heard it, and then ask for the good that answers the harm, health for the child who was cursed, blessing in the thing that was wished away. The same person, the verse says, makes both prayers.",
+            "bn": "আয়াতটির আমল তাই শুরু হতে পারে ঘর থেকেই। মেজাজ চড়লে বাক্যটা শেষ করবেন না। বলা হয়ে গিয়ে থাকলে কথাটা সেভাবে ফেলে রাখবেন না। আল্লাহর কাছে মাফ চান, যে শুনেছে তার কাছেও মাফ চান। তারপর সেই ক্ষতির জবাবে কল্যাণটুকু চেয়ে নিন: যে সন্তানকে বদদোয়া দিয়েছেন তার সুস্থতা, যে জিনিস ধ্বংস হোক বলেছেন তাতে বরকত। আয়াত নিজেই বলছে, একই মানুষ দুটো দোয়াই করে।"
+          },
+          {
+            "en": "Whichever reading is followed, an-Nadr or everyone, the verse describes what the text describes and licenses nothing against any living person or community. It is safest read in the first person. Would I want this if it came tonight, exactly as I have worded it? Am I asking because it is good, or because it is quick? Man is called hasty here by the Lord who, on at-Tabari's reading, is reminding him of a favour: he has been spared his own words.",
+            "bn": "নাদরের কথা ধরা হোক বা সব মানুষের কথা, পাঠ যা বর্ণনা করে, আয়াত তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। আয়াতটি নিজের দিকে ফিরিয়ে পড়াই সবচেয়ে নিরাপদ। যা চাইছি, যে ভাষায় চাইছি, হুবহু সেভাবে আজ রাতেই তা এসে গেলে কি আমি খুশি হতাম? চাইছি কি জিনিসটা ভালো বলে, নাকি তাড়াতাড়ি পাওয়া যাবে বলে? এখানে মানুষকে তাড়াহুড়াপ্রবণ বলছেন সেই রব, যিনি তাবারীর ব্যাখ্যায় একটি অনুগ্রহ মনে করিয়ে দিচ্ছেন: নিজের মুখের কথা থেকে তাকে বাঁচিয়ে রাখা হয়েছে।"
+          }
+        ]
+      }
+    ]
+  },
   "17:13": {
     "sections": [
       {

@@ -63933,6 +63933,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Most Merciful sent word of the raising long before it comes. Take that warning as His mercy, and believe the messengers now, while believing can still change how you live.",
     "lessonBn": "পুনরুত্থানের খবর দয়াময় আল্লাহ অনেক আগেই পাঠিয়ে দিয়েছেন। সেই সতর্কবাণীকে তাঁর রহমত বলে গ্রহণ করুন, আর রাসূলগণের কথা এখনই বিশ্বাস করুন, যখন সেই বিশ্বাস আপনার জীবন বদলে দিতে পারে।"
+  },
+  "17:11": {
+    "reflectionEn": "Something breaks, a child will not listen, and a curse is out before the thought is finished. An hour later the same mouth asks Allah for health and safety. In eight words this verse sets the two prayers side by side: man prays for harm as he prays for good, and man is ever hasty. If every sentence of mine had been granted as fast as I said it, what would be left of my home? So the silence after some of my prayers was not neglect. It was kindness to someone who did not mean what he said. The verse does not excuse the words. It shows me my hurry, and asks me to slow down before I speak to Allah about the people I love.",
+    "reflectionBn": "কিছু একটা ভাঙল, সন্তান কথা শুনছে না। ভাবনাটা শেষ হওয়ার আগেই মুখ থেকে একটা বদদোয়া বেরিয়ে গেল। ঘণ্টাখানেক পরে সেই মুখই আল্লাহর কাছে চাইছে সুস্থতা আর নিরাপত্তা। মাত্র আট শব্দে এ আয়াত দুটি দোয়াকে পাশাপাশি রাখে: মানুষ অকল্যাণ চায় ঠিক যেভাবে কল্যাণ চায়, আর মানুষ বড়ই তাড়াহুড়াপ্রবণ। আমার প্রতিটি কথা যদি বলামাত্র কবুল হয়ে যেত, আমার ঘরের কতটুকু আজ টিকে থাকত? তাই কোনো কোনো দোয়ার পর যে নীরবতা পেয়েছি, তা অবহেলা ছিল না। তা ছিল এমন একজনের প্রতি দয়া, যে নিজের কথাটা আসলে মন থেকে চায়নি। আয়াতটি সেই কথার পক্ষে কোনো অজুহাত দেয় না। সে আমাকে আমার তাড়াটা দেখিয়ে দেয়। আর বলে, ভালোবাসার মানুষদের নিয়ে আল্লাহর কাছে কিছু বলার আগে একটু থামুন।",
+    "pointsEn": [
+      "When I am tired and annoyed, which words about my family or my belongings come out first?",
+      "Is there someone at home who has heard me wish them harm, and have I ever gone back to tell them I did not mean it?",
+      "What am I asking Allah for mainly because I want it soon, and would I still ask for it if I had to wait a year?",
+      "Do I call on Allah in an easy week with anything like the urgency I have in a hard one?",
+      "What short, good prayer could I keep ready for the moment my temper rises?"
+    ],
+    "pointsBn": [
+      "ক্লান্ত আর বিরক্ত অবস্থায় পরিবার বা নিজের জিনিসপত্র নিয়ে আমার মুখ থেকে সবার আগে কোন কথাগুলো বেরোয়?",
+      "ঘরে কি এমন কেউ আছে, যে নিজের কানে শুনেছে আমি তার অমঙ্গল চাইছি? পরে কি কখনো তার কাছে গিয়ে বলেছি যে কথাটা মন থেকে ছিল না?",
+      "আল্লাহর কাছে এখন এমন কী চাইছি, যা চাওয়ার বড় কারণ শুধু তাড়াতাড়ি পাওয়ার ইচ্ছা? এক বছর অপেক্ষা করতে হলেও কি সেটা চাইতাম?",
+      "কঠিন সপ্তাহে যে আকুলতা নিয়ে আল্লাহকে ডাকি, সহজ সপ্তাহে তার কতটুকু থাকে?",
+      "রাগ মাথায় ওঠার মুহূর্তের জন্য ছোট, সুন্দর কোন দোয়াটা আমি আগে থেকে তৈরি রাখতে পারি?"
+    ],
+    "lessonEn": "Slow down before you pray in anger. Allah in His kindness leaves many of our harsh prayers unanswered; thank Him for that, and ask Him for good instead.",
+    "lessonBn": "রাগের মাথায় দোয়া করার আগে থামুন। আমাদের অনেক কঠিন দোয়া আল্লাহ দয়া করেই কবুল করেন না। সেজন্য তাঁর শোকর করুন, আর তাঁর কাছে কল্যাণ চান।"
   }
 };
 
