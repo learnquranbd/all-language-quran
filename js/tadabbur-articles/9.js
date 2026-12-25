@@ -3459,6 +3459,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:37": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four by Count, Not by Name",
+          "bn": "সংখ্যায় চার, নামে নয়"
+        },
+        "p": [
+          {
+            "en": "9:36 counts twelve months, four of them sacred; this verse turns to what some people had done with the four. Innama n-nasi'u ziyadatun fi l-kufr: at-Tabari reads the opening as a restriction, the nasi' is nothing but an increase in disbelief. Al-Baghawi defines the practice as deferring the sanctity of one month to another. The Muyassar says they kept four months a year sacred by number and not by the names Allah had set, putting ordinary months in place of sacred ones as their need for fighting required.",
+            "bn": "৯:৩৬ জানিয়ে দেয়, আল্লাহর কাছে মাস বারোটি, তার চারটি সম্মানিত। সেই চারটি নিয়ে কিছু মানুষ কী করেছিল, এ আয়াত সে কথায় আসে। ইন্নামান নাসীউ যিয়াদাতুন ফিল কুফর। তাবারীর ব্যাখ্যায় বাক্যের শুরুটাই সীমা টেনে দেয়: নাসী কুফরে বৃদ্ধি ছাড়া আর কিছুই নয়। বাগাভী প্রথাটির সংজ্ঞা দেন এভাবে: একটা মাসের সম্মান পিছিয়ে অন্য মাসে নিয়ে যাওয়া। মুয়াসসার বলে, তারা বছরে চারটি মাস হারাম মানত সংখ্যা ধরে, আল্লাহর ঠিক করে দেওয়া নাম ধরে নয়। যুদ্ধের দরকার পড়লে সম্মানিত মাসের জায়গায় বসিয়ে দিত সাধারণ কোনো মাস।"
+          },
+          {
+            "en": "Where does the word come from? Al-Baghawi takes it from delay, and sets beside it nasi'a, a sale on deferred payment. Al-Qurtubi agrees, citing the philologists al-Kisa'i and al-Jawhari. At-Tabari takes it from increase: nasa'a llahu fi ajalik means that Allah has added to the days of your life, and milk stretched with water is called nasi'. Yet in explaining the verse he too speaks of delaying, by which they pushed a sacred month back.",
+            "bn": "শব্দটি এল কোথা থেকে? বাগাভীর মতে দেরি করা থেকে। পাশে তিনি রাখেন নাসীআ শব্দটি, মানে বাকিতে বেচাকেনা। কুরতুবীও শব্দের একই উৎস দেখান, আর ভাষাবিদ কিসাঈ ও জাওহারীর কথা আনেন। তাবারীর মতে শব্দটি এসেছে বাড়ানো থেকে। নাসাআল্লাহু ফী আজালিক মানে আল্লাহ তোমার আয়ু বাড়িয়েছেন। পানি মিশিয়ে দুধ বাড়ানো হলে সেই দুধকেও বলা হয় নাসী। তবে আয়াতের অর্থ বলার সময় তাবারীও সেই পিছিয়ে দেওয়ার কথাই বলেন, যা দিয়ে তারা সম্মানিত মাস সরিয়ে দিত।"
+          },
+          {
+            "en": "Is the nasi' the act or the month? Al-Baghawi records both views: a verbal noun, the postponing, or a word formed like qatil, someone killed, and so the month postponed. At-Tabari allows the second but finds the first closer to the sense: the delaying itself, which made the forbidden lawful and the lawful forbidden, is the increase. Most readers, al-Baghawi says, read the word with a hamza at its end; Warsh, from Nafi', reads it with a doubled ya and no hamza.",
+            "bn": "নাসী কি কাজটার নাম, নাকি মাসটার? বাগাভী দুটি মতই আনেন। এক মতে এটা কাজের নাম, পিছিয়ে দেওয়া। অন্য মতে শব্দটি কাতীলের মতো, যার মানে নিহত। তখন নাসী মানে পিছিয়ে দেওয়া মাস। তাবারী দ্বিতীয়টিকে সম্ভব বলেন, তবে প্রথমটিকেই অর্থের বেশি কাছে মনে করেন। হারামকে হালাল আর হালালকে হারাম বানানো সেই পিছিয়ে দেওয়াটাই কুফরে বৃদ্ধি। বাগাভী বলেন, অধিকাংশ কারী শব্দটির শেষে হামযা পড়েন। নাফি থেকে ওয়ারশ পড়েন হামযা ছাড়া, ইয়াতে তাশদীদ দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Too Long Without a Raid",
+          "bn": "হামলা ছাড়া লম্বা তিন মাস"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi grants the Arabs that they believed in honouring the sacred months, something they had held on to from the religion of Ibrahim (AS). But most of their living came from hunting and raiding, and going without for three months in a row was hard on them. Al-Qurtubi gives their complaint: if three months pass one after another and we gain nothing, we shall perish. Ibn Kathir points to anger and fierce pride, for which three months without fighting an enemy felt too long.",
+            "bn": "বাগাভী আরবদের একটা ভালো দিক মেনে নেন। সম্মানিত মাসকে বড় করে দেখা ছিল তাদের বিশ্বাস। ইবরাহীম (আঃ)-এর দীনের যা কিছু তারা ধরে রেখেছিল, এটা তার একটি। কিন্তু তাদের রুজির বড় অংশ আসত শিকার আর লুটতরাজ থেকে। টানা তিনটি মাস তা বন্ধ রাখা তাদের জন্য কঠিন ছিল। কুরতুবী তাদের অভিযোগটা তুলে ধরেন: পরপর তিন মাস যদি কিছু হাতে না আসে, আমরা তো শেষ হয়ে যাব। ইবন কাসীর দেখান আরেকটি কারণ। তাদের রাগ আর জেদ ছিল প্রবল, শত্রুর সঙ্গে লড়তে তিন মাস অপেক্ষা করা তাদের কাছে বড় লম্বা মনে হতো।"
+          },
+          {
+            "en": "So they wanted two things at once. Ma'arif al-Qur'an says they thought the shifting would serve their material interests and also earn them the credit of having complied with Allah's injunction. As-Sa'di says that, by their own corrupt opinions, they saw fit to preserve the number of the sacred months while moving some of them later or earlier. The disobedience came dressed as care for the rule.",
+            "bn": "তারা তাই দুটি জিনিসই চাইল একসঙ্গে। মাআরিফুল কুরআন বলে, তাদের ধারণা ছিল মাস আগে-পিছে করলে নিজেদের স্বার্থও রক্ষা হবে, আবার আল্লাহর হুকুম মানার কৃতিত্বও মিলবে। সা'দী বলেন, নিজেদের ভ্রান্ত মতে তারা ঠিক করেছিল সম্মানিত মাসের সংখ্যাটা বজায় রাখবে, আর কোনো কোনো মাসকে পিছিয়ে বা এগিয়ে দেবে। নাফরমানি এখানে এসেছে নিয়ম মানার পোশাক পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Voice at the Season's End",
+          "bn": "মৌসুম শেষে এক ঘোষক"
+        },
+        "p": [
+          {
+            "en": "How was it announced? Mujahid, in at-Tabari, describes a man of Banu Kinana who came to the Hajj season each year on a donkey. He told the people that he could not be faulted and his word could not be turned back; then he declared al-Muharram sacred and Safar put off, and the next year the reverse. In Qatada's report the announcer speaks in the name of the idols: your gods have made al-Muharram sacred this year. In al-Kalbi's, which al-Baghawi brings, the crowd answers labbayk and asks for a month in which to raid.",
+            "bn": "ঘোষণাটা হতো কীভাবে? তাবারীর বর্ণনায় মুজাহিদ বলেন, বনু কিনানার এক লোক প্রতি বছর গাধায় চড়ে হজের মৌসুমে আসত। সে বলত, তার কোনো দোষ ধরা যাবে না, তার কথা ফেরানোও যাবে না। তারপর ঘোষণা দিত, মুহাররাম হারাম থাকল, সফর পিছিয়ে গেল। পরের বছর বলত ঠিক উল্টোটা। কাতাদার বর্ণনায় ঘোষক কথা বলে মূর্তির নামে: তোমাদের দেবতারা এ বছর মুহাররামকে হারাম করেছে। বাগাভীর আনা কালবীর বর্ণনায় মানুষ তাকে জবাব দেয় লাব্বাইক বলে, আর হামলা চালানোর জন্য একটা মাস চেয়ে নেয়।"
+          },
+          {
+            "en": "In al-Kalbi's account, if the announcer said Safar was forbidden this year, they loosened their bowstrings and took off their spearheads; if he said it was lawful, they strung the bows, fixed the iron and raided. Al-Qurtubi adds that whoever held the office gained leadership among the Arabs. Their poet made a boast of it: \"Are we not the ones who postpone for Ma'add, making the ordinary months sacred?\" (our translation) Ibn Kathir gives the line to 'Umayr ibn Qays, al-Qurtubi to al-Kumayt.",
+            "bn": "কালবীর বর্ণনায়, ঘোষক এ বছর সফরকে হারাম বললে তারা ধনুকের ছিলা খুলে রাখত, বর্শার ফলাও খুলে নিত। হালাল বললে ছিলা বাঁধত, লোহা আঁটত, হামলায় বেরোত। কুরতুবী যোগ করেন, এ কাজ যার হাতে থাকত, আরবদের মধ্যে সে নেতৃত্ব পেয়ে যেত। তাদের কবি এ নিয়ে গর্বও করেছে: \"মাআদের জন্য মাস পিছিয়ে দিই, সে কি আমরাই নই? সাধারণ মাসকে আমরাই তো হারাম বানাই।\" (আমাদের অনুবাদ) ইবন কাসীর চরণটি উমাইর ইবন কাইসের বলে জানান, কুরতুবী বলেন কুমাইতের।"
+          },
+          {
+            "en": "Who began it is reported in several ways, and none is settled here. Ibn Ishaq, in Ibn Kathir, names al-Qalammas of Kinana and his descendants after him. Ibn 'Abbas (RA), Qatada and ad-Dahhak, in al-Qurtubi, name Banu Malik ibn Kinana; al-Kalbi names Nu'aym ibn Tha'laba. A report from Ibn 'Abbas (RA) through Juwaybir names 'Amr ibn Luhayy, and the hadith about him is on the pages for 6:143 and 6:144. The last, Ibn Ishaq says, was Junada ibn 'Awf, in whose time Islam came.",
+            "bn": "প্রথাটা কে শুরু করেছিল, তা নিয়ে বর্ণনা কয়েক রকম। এখানে কোনোটাকে চূড়ান্ত ধরা হচ্ছে না। ইবন কাসীরের উদ্ধৃতিতে ইবন ইসহাক নাম নেন কিনানার কালাম্মাসের, তারপর তার বংশধরদের। কুরতুবীর বর্ণনায় ইবন আব্বাস (রাঃ), কাতাদা ও দাহহাক বলেন বনু মালিক ইবন কিনানার কথা। কালবী বলেন নুআইম ইবন সা'লাবা। জুওয়াইবিরের সূত্রে ইবন আব্বাস (রাঃ) থেকে আরেক বর্ণনায় আসে আমর ইবন লুহাই, আর তার হাদীস আছে ৬:১৪৩ ও ৬:১৪৪ আয়াতের পাতায়। ইবন ইসহাক বলেন, এ কাজে সবার শেষে ছিলেন জুনাদা ইবন আওফ, তাঁর সময়েই ইসলাম আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Safar in Place of al-Muharram",
+          "bn": "মুহাররামের বদলে সফর"
+        },
+        "p": [
+          {
+            "en": "The commentators differ on how the shifting worked. Ibn 'Abbas (RA), through 'Ali ibn Abi Talha, describes taking turns, Safar made sacred one year and al-Muharram the other, and Abu Wa'il's report is close to it. Ibn Kathir explains it the same way: the names, order and number of the months stayed as they were, and only the last of the three in a row was sometimes kept and sometimes put off to Safar. Al-Baghawi and al-Qurtubi have it pushed on month after month until it had gone round the whole year.",
+            "bn": "অদলবদলটা কীভাবে চলত, তা নিয়ে মুফাসসিরদের মত এক নয়। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন পালা করে বদলানোর কথা: একটা বছর সফর হারাম, অন্য বছর মুহাররাম। আবু ওয়াইলের বর্ণনাও এর কাছাকাছি। ইবন কাসীরও এভাবেই বোঝান। মাসের নাম, ক্রম আর সংখ্যা যেমন ছিল তেমনই থাকত। শুধু পরপর তিনটি মাসের শেষেরটির সম্মান কখনো নিজের জায়গায় থাকত, কখনো পিছিয়ে যেত সফরে। বাগাভী ও কুরতুবীর বর্ণনায় সেই সম্মান মাস থেকে মাসে সরতে সরতে গোটা বছর ঘুরে আসে।"
+          },
+          {
+            "en": "Ibn Zayd has al-Qalammas count both months as Safar one year and make both sacred the next. Ibn Kathir finds this strange: it leaves three sacred months in one year and five in the other, so where is the matching of the number? Mujahid says they held the Hajj in each month for two years, until the Farewell Hajj fell in Dhu l-Hijja. Ibn Kathir questions that too, since the announcement of 9:3, on the day of the greater Hajj, was made in Abu Bakr's (RA) Hajj.",
+            "bn": "ইবন যায়দ বলেন, কালাম্মাস একটা বছর দুটি মাসকেই সফর ধরত, পরের বছর দুটিকেই হারাম বানাত। ইবন কাসীরের কাছে কথাটা অদ্ভুত লাগে। তাহলে এক বছরে সম্মানিত মাস হয় তিনটি, পরের বছর পাঁচটি। সংখ্যা মেলানো হলো কোথায়? মুজাহিদ বলেন, তারা একেক মাসে দুই বছর করে হজ করত, শেষে বিদায় হজ এসে পড়ে যুলহিজ্জায়। ইবন কাসীর এতেও প্রশ্ন তোলেন। ৯:৩ আয়াতের বড় হজের দিনের ঘোষণা তো দেওয়া হয়েছিল আবু বকর (রাঃ)-এর হজেই।"
+          },
+          {
+            "en": "Iyas ibn Mu'awiya says they reckoned the year as twelve months and fifteen days, so the Hajj drifted. Al-Qurtubi finds this closest to the Prophet's ﷺ words that time had come back to its original state and that the year is twelve months, a hadith quoted on the page for 9:36. None is preferred here; what they share is that people had taken the setting of sacred time into their own hands.",
+            "bn": "ইয়াস ইবন মুআবিয়া বলেন, তারা বছর ধরত বারোটি মাস আর ১৫ দিনে, তাই হজ সরে সরে যেত। কুরতুবীর মতে নবী ﷺ-এর কথার সঙ্গে এ মতটাই সবচেয়ে মেলে। তিনি জানিয়েছিলেন, সময় ঘুরে তার আদি অবস্থায় ফিরেছে, আর বছর বারো মাসে। হাদীসটি আছে ৯:৩৬ আয়াতের পাতায়। কোনো মতকেই এখানে এগিয়ে রাখা হচ্ছে না। এক জায়গায় সবগুলো মেলে: সম্মানিত সময় ঠিক করার ভার মানুষ নিজের হাতে তুলে নিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Added on Top of Disbelief",
+          "bn": "কুফরের উপর আরেক কুফর"
+        },
+        "p": [
+          {
+            "en": "Why an increase in disbelief? At-Tabari answers that it was disbelief through the nasi', added to the disbelief in Allah that came before it, and Mujahid says the same. Al-Qurtubi sets it at the end of a list. They asked what the Most Merciful is (25:60) and who would revive decayed bones (36:78), they denied that messengers are sent, and then they claimed that allowing and forbidding belonged to them. That last claim is the subject of the page for 9:31.",
+            "bn": "একে কুফরে বৃদ্ধি বলা হলো কেন? তাবারীর জবাব, নাসী উদ্ভাবনের আগেই তারা আল্লাহকে অস্বীকার করত, নাসী দিয়ে তার সঙ্গে যোগ হলো আরেক কুফর। মুজাহিদও একই কথা বলেন। কুরতুবী একে রাখেন এক তালিকার শেষে। রহমান আবার কী, এ প্রশ্ন তারা করেছিল (২৫:৬০)। পচে যাওয়া হাড়ে কে প্রাণ দেবে, সে প্রশ্নও (৩৬:৭৮)। রসূল পাঠানোকেও তারা অস্বীকার করেছে। সবশেষে দাবি করেছে, হালাল-হারাম ঠিক করার হকও তাদের। শেষ দাবিটা নিয়ে আলোচনা আছে ৯:৩১ আয়াতের পাতায়।"
+          },
+          {
+            "en": "Yudallu bihi lladhina kafaru has three readings, which al-Baghawi sets out. Hamza, al-Kisa'i and Hafs read yudallu: the disbelievers are led astray by it, a passive like zuyyina later in the verse. Ya'qub reads yudillu: by it the disbelievers lead people astray. The rest read yadillu: they go astray by it themselves. For this reading al-Baghawi finds the reason in the words that follow, since it is they who make it lawful or forbidden from year to year.",
+            "bn": "ইউদাল্লু বিহিল্লাযীনা কাফারূ, বাগাভী এখানে তিনটি কিরাআত দেখান। হামযা, কিসাঈ ও হাফস পড়েন ইউদাল্লু: এ দিয়ে কাফিরদের পথভ্রষ্ট করা হয়। সামনের যুইয়িনা শব্দটিও এমন, সেখানেও কে করল তা বলা নেই। ইয়াকূব পড়েন ইউদিল্লু: এ দিয়ে কাফিররা মানুষকে পথভ্রষ্ট করে। বাকিরা পড়েন ইয়াদিল্লু: এতে তারা নিজেরাই পথ হারায়। এই শেষ পাঠের কারণ বাগাভী খুঁজে পান ঠিক পরের কথায়: বছরে বছরে একে হালাল আর হারাম তো তারা নিজেরাই করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Number Kept, the Month Lost",
+          "bn": "সংখ্যা রইল, মাস হারাল"
+        },
+        "p": [
+          {
+            "en": "Li-yuwati'u 'iddata ma harrama llah: to match the number of what Allah made sacred. At-Tabari explains the verb as agreeing with someone and backing him; Ibn 'Abbas (RA) glosses it as making a likeness. They neither added to the four nor took from them, at-Tabari says, though they moved months earlier and later. Al-Baghawi gives the bookkeeping: no sacred month was freed without an ordinary one closed in its place, and none closed without a sacred one freed.",
+            "bn": "লিইউওয়াতিঊ ইদ্দাতা মা হাররামাল্লাহ: আল্লাহ যা হারাম করেছেন তার সংখ্যার সঙ্গে মিলিয়ে রাখতে। তাবারী ক্রিয়াটির অর্থ করেন কারও সঙ্গে একমত হয়ে তাকে সাহায্য করা। ইবন আব্বাস (রাঃ) এক কথায় বলেন, তারা সাদৃশ্য আনত। তাবারীর ভাষায়, চারটি মাসের উপর তারা বাড়াতও না, কমাতও না, যদিও আগে-পিছে করত। হিসাবটা বাগাভী খুলে দেখান। একটা সম্মানিত মাস হালাল করলে বদলে একটা সাধারণ মাস হারাম করত। সাধারণ মাস হারাম করলে বদলে ছেড়ে দিত একটা সম্মানিত মাস।"
+          },
+          {
+            "en": "Then comes the result: fa-yuhillu ma harrama llah, and so they make lawful what Allah has forbidden. Ma'arif al-Qur'an draws the principle that conforming to the number cannot stand for obeying the command, because the month the command names is the month in which it must be carried out. As-Sa'di counts the harms. They invented this themselves and gave it the rank of Allah's law; they turned lawful and unlawful upside down; they used deceit and trickery in His religion. A fourth, about habit, comes back below.",
+            "bn": "এরপর ফলটা আসে: ফাইউহিল্লূ মা হাররামাল্লাহ, এভাবে আল্লাহ যা হারাম করেছেন তারা তা হালাল করে ফেলে। মাআরিফুল কুরআন এখান থেকে মূলনীতিটা বের করে। সংখ্যা মেলালেই হুকুম মানা হয় না। যে মাসের জন্য হুকুম এসেছে, সে মাসেই তা পালন করতে হবে। সা'দী ক্ষতিগুলো একে একে গোনেন। এটা তাদের নিজেদের বানানো, অথচ একে তারা দিয়েছে আল্লাহর শরীয়তের মর্যাদা। হালালকে হারাম আর হারামকে হালাল বানিয়েছে। আল্লাহর দীনে ধোঁকা আর ফন্দি খাটিয়েছে। চতুর্থ ক্ষতিটা অভ্যাস নিয়ে, সে কথা সামনে আসছে।"
+          },
+          {
+            "en": "A comparison of this article's own may help. In 2:185 Allah tells whoever is ill or travelling in Ramadan to fast 'iddatun min ayyamin ukhar, a number of other days. There too a count is kept and the days change, with the same word, 'idda. The difference is who made the change. In 2:185 the One who set the fast moved it, wanting ease for His servants. In 9:37 people moved what He had set, for their own ends, and pointed to the total.",
+            "bn": "এখানে একটা তুলনা টানা যায়, তুলনাটা এ লেখার নিজের। ২:১৮৫ আয়াতে রমযানে অসুস্থ বা মুসাফিরকে আল্লাহ রোযা রাখতে বলেন ইদ্দাতুম মিন আইয়ামিন উখার, অন্য দিনে সমান সংখ্যায়। সেখানেও সংখ্যা ঠিক থাকে, দিন বদলায়, শব্দটাও সেই ইদ্দা। তফাত হলো বদলটা কে করলেন। ২:১৮৫ আয়াতে রোযা যিনি ফরয করেছেন, তিনিই বান্দার সহজের জন্য দিন সরিয়ে দিয়েছেন। ৯:৩৭ আয়াতে আল্লাহর ঠিক করা সময় সরিয়েছে মানুষ, নিজের দরকারে, তারপর দেখিয়েছে মোট সংখ্যাটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sermon on Sacred Things",
+          "bn": "সম্মানিত জিনিস নিয়ে এক খুতবা"
+        },
+        "p": [
+          {
+            "en": "Under this verse al-Baghawi brings, through al-Bukhari, the Prophet's ﷺ sermon on the Day of Sacrifice. Abu Bakra (RA) narrates that he asked which month it was, which town and which day, and then said: \"Your blood, properties and honor are as sacred to one another as this day of yours in this town of yours in this month of yours. You will meet your Lord, and He will ask you about your deeds. Beware! Do not go astray after me by cutting the necks of each other.\" (Bukhari 5550) This is a part of it; the opening, on the twelve months, is on the page for 9:36.",
+            "bn": "কুরবানির দিনে নবী ﷺ-এর দেওয়া একটি খুতবা বাগাভী বুখারীর সূত্রে এ আয়াতের নিচে আনেন। আবু বাকরা (রাঃ) বলেন, নবী ﷺ জানতে চান এটা কোন মাস, কোন শহর, কোন দিন। তারপর বলেন: \"তোমাদের রক্ত, সম্পদ আর ইজ্জত একে অপরের জন্য তেমনি হারাম, যেমন হারাম তোমাদের এই দিন, তোমাদের এই শহরে, তোমাদের এই মাসে। তোমরা তোমাদের রবের সামনে হাজির হবে, আর তিনি তোমাদের আমল সম্পর্কে জিজ্ঞেস করবেন। সাবধান! আমার পরে তোমরা একে অপরের গর্দান মেরে পথভ্রষ্ট হয়ে যেয়ো না।\" (আমাদের অনুবাদ) (বুখারী ৫৫৫০) এটা খুতবার একটা অংশ। শুরুর অংশে আছে বারোটি মাসের কথা, সেটি ৯:৩৬ আয়াতের পাতায়।"
+          },
+          {
+            "en": "The sermon does not name the nasi'; it is the commentator who sets the two together. The listeners already honoured the month, and its sanctity is used to teach them the sanctity of a person. Ibn Kathir also relays from Ibn Abi Hatim, without a grading, a report of Ibn 'Umar (RA) on the nasi' itself.",
+            "bn": "খুতবায় নাসীর নাম নেই। দুটিকে পাশাপাশি এনেছেন মুফাসসির। শ্রোতারা মাসের সম্মান আগে থেকেই মানতেন, আর সেই চেনা সম্মান দিয়েই তাঁদের শেখানো হলো মানুষের সম্মান। ইবন কাসীর ইবন আবী হাতিম থেকে খোদ নাসী নিয়ে ইবন উমর (রাঃ)-এর একটি বর্ণনাও আনেন, মান উল্লেখ না করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Wrong Starts to Please",
+          "bn": "মন্দ যখন সুন্দর লাগে"
+        },
+        "p": [
+          {
+            "en": "Zuyyina lahum su'u a'malihim: the evil of their deeds was made pleasing to them. At-Tabari says their ugly deeds were made to look good and made dear to them. Ibn 'Abbas (RA), in al-Baghawi, and the Muyassar name Shaytan as the doer; as-Sa'di says the devils. His fourth harm belongs here: customs that go against the law, if kept up, lose their ugliness, and may even be taken for good.",
+            "bn": "যুইয়িনা লাহুম সূউ আ'মালিহিম: তাদের মন্দ কাজগুলো তাদের চোখে সুন্দর করে তোলা হয়েছে। তাবারী বলেন, কুৎসিত আমলগুলো তাদের কাছে ভালো করে দেখানো হয়েছে, প্রিয় করে তোলা হয়েছে। কাজটা কে করল? বাগাভীর আনা ইবন আব্বাস (রাঃ)-এর কথায় আর মুয়াসসারে নাম আসে শয়তানের, সা'দীর ভাষায় শয়তানদের। তাঁর গোনা চতুর্থ ক্ষতিটা এখানেই মেলে। শরীয়তবিরোধী প্রথা চলতে থাকলে মন থেকে তার কদর্যতা মুছে যায়, কখনো কখনো সেটাকে ভালো প্রথা বলেও মনে হয়।"
+          },
+          {
+            "en": "Allah does not guide the disbelieving people, the verse ends. At-Tabari explains that He does not grant success in good deeds to those who deny His oneness and the prophethood of Muhammad ﷺ. As-Sa'di sees hearts so dyed in disbelief that no sign would move them. Allah alone sees that state of a heart; it is not ours to pronounce over anyone by name.",
+            "bn": "আয়াতের শেষ কথা: আল্লাহ কাফির সম্প্রদায়কে পথ দেখান না। তাবারীর ব্যাখ্যায়, যারা তাঁর তাওহীদ আর মুহাম্মাদ ﷺ-এর নবুয়ত অস্বীকার করে, তিনি তাদের ভালো কাজের তাওফীক দেন না। সা'দী এখানে দেখেন এমন অন্তর, যেখানে কুফরের রং এতটা বসে গেছে যে কোনো নিদর্শনেই তা নড়ে না। অন্তরের এ অবস্থা শুধু আল্লাহ দেখেন। কারও নাম ধরে এ রায় দেওয়া আমাদের কাজ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Practice, Not a People",
+          "bn": "প্রথার কথা, কোনো জাতির নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes a practice of the Arab idolaters before Islam and licenses nothing against any living person or community, descendants of the tribes named here included. Nor is it an argument against calendars. Some, Ma'arif al-Qur'an notes, took it to forbid adding a month to even out a count of years; it answers that such reckoning does not touch the rulings of the Shari'a. Days may be counted by sun or moon (10:5), while fasting, Hajj and zakah follow the lunar months.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি ইসলামের আগের আরব মুশরিকদের একটি প্রথার বর্ণনা দেয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না, বর্ণনায় যে গোত্রগুলোর নাম এসেছে তাদের উত্তরসূরিদের বিরুদ্ধেও না। পঞ্জিকার বিরুদ্ধেও এটা দলিল নয়। মাআরিফুল কুরআন জানায়, বছরের হিসাব মেলাতে বাড়তি মাস যোগ করাকে কেউ কেউ এ আয়াতের কারণে নাজায়েয ভেবেছেন। মাআরিফের জবাব, সে হিসাব শরীয়তের বিধানে হাত দেয় না। দিন গোনা যায় সূর্য দিয়েও, চাঁদ দিয়েও (১০:৫)। তবে রোযা, হজ আর যাকাত চলে চান্দ্র মাসে।"
+          },
+          {
+            "en": "What is left for a reader is the small version of the same move. A prayer slips past its time and something we prefer is offered in its place; a debt goes unpaid while charity is given in public. Nobody who does this is being put under the verse's word disbelief; the likeness is only in the trick. As-Sa'di's first harm gives the question to ask: did Allah arrange this, or did I? Then take one command you have been trading away, and give it back its own place this week.",
+            "bn": "পাঠকের জন্য থাকে একই কৌশলের ছোট রূপটা। নামাযের সময় পার হয়ে যায়, আর তার জায়গায় রাখি নিজের পছন্দের কোনো আমল। দেনা শোধ হয় না, অথচ দান চলে মানুষের চোখের সামনে। এমন কাউকে আয়াতের কুফর শব্দটির নিচে ফেলা হচ্ছে না, মিলটা শুধু কৌশলে। সা'দীর প্রথম ক্ষতিটাই প্রশ্নটা জুগিয়ে দেয়: এ ব্যবস্থা কি আল্লাহর, নাকি আমার? তারপর যে হুকুমটা এত দিন অন্য কিছু দিয়ে বদলে রেখেছেন, এ সপ্তাহে তাকে তার নিজের জায়গায় ফিরিয়ে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "9:38": {
     "sections": [
       {

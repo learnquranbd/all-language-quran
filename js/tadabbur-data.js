@@ -62313,6 +62313,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Know what you stand on and say it clearly, but do not try to force it into another heart. Telling the truth is your part; the outcome is with Allah.",
     "lessonBn": "নিজে কীসের উপর দাঁড়িয়ে আছেন তা জানুন, পরিষ্কার করে বলুন, কিন্তু অন্যের অন্তরে তা জোর করে ঢোকাতে যাবেন না। সত্য জানানো আপনার কাজ, ফল আল্লাহর হাতে।"
+  },
+  "9:37": {
+    "reflectionEn": "They did not cancel the sacred months. That would have been too plain. They kept the count at four and moved one: this year al-Muharram is open for raiding and Safar is closed in its place, next year the other way round. By the count, nothing was missing. The verse calls it an increase in disbelief, for people had taken it on themselves to decide when Allah's command would suit them. The practice belongs to the Arab idolaters of that age, and the verse is no weapon against anyone today. But I know the habit of mind. I skip what was asked of me and set something of my own choosing in its place. The number still comes out right. Whose choice was it?",
+    "reflectionBn": "সম্মানিত মাসগুলো তারা বাতিল করেনি। তা করলে অন্যায়টা সবার চোখে পড়ত। তারা সংখ্যাটা চারেই রেখেছে, শুধু একটা মাস সরিয়ে দিয়েছে। এ বছর মুহাররামে হামলা চলবে, তার বদলে সফর বন্ধ। পরের বছর উল্টো। গুনে দেখলে কিছুই কম পড়ে না। আয়াতটি একে বলছে কুফরে আরও বৃদ্ধি। কারণ আল্লাহর হুকুম কখন চলবে, মানুষ তা নিজেদের সুবিধা দেখে ঠিক করতে শুরু করেছিল। প্রথাটা সে যুগের আরব মুশরিকদের। আজকের কারও বিরুদ্ধে এ আয়াত কোনো অস্ত্র নয়। তবু মনের এই অভ্যাসটা আমি চিনি। আমার কাছে যা চাওয়া হয়েছে তা বাদ দিই, আর তার জায়গায় রাখি নিজের পছন্দের কিছু। সংখ্যা ঠিকই মিলে যায়। কিন্তু বাছাইটা কার ছিল?",
+    "pointsEn": [
+      "Which duty have I quietly moved to a time that suits me better, while telling myself it still counts?",
+      "Where do I keep the number of an act of worship and lose what was actually asked of me?",
+      "What did I once find ugly that now seems normal, only because I have gone on doing it?",
+      "When I want something Allah has forbidden, do I stop, or do I start looking for an arrangement that makes it feel allowed?",
+      "Who in my life could tell me honestly that a habit I am pleased with is not a good one?"
+    ],
+    "pointsBn": [
+      "কোন দায়িত্বটা আমি চুপচাপ নিজের সুবিধার সময়ে সরিয়ে নিয়েছি, আর নিজেকে বলছি এতেও তো আদায় হচ্ছে?",
+      "কোন ইবাদতে আমি সংখ্যাটা ঠিক রাখি, অথচ আসলে যা চাওয়া হয়েছিল তা হারিয়ে ফেলি?",
+      "একসময় যা খারাপ লাগত, এমন কোন কাজ এখন স্বাভাবিক মনে হয়, শুধু করতে করতে অভ্যাস হয়ে গেছে বলে?",
+      "আল্লাহ যা হারাম করেছেন তার দিকে মন টানলে আমি কি থেমে যাই, নাকি এমন কোনো ব্যবস্থা খুঁজি যাতে সেটা জায়েয বলে মনে হয়?",
+      "যে অভ্যাস নিয়ে আমি খুশি, সেটা যে ভালো নয়, এ কথা আমাকে সৎভাবে বলতে পারে এমন কে আছে?"
+    ],
+    "lessonEn": "Keep what Allah asked, when and as He asked it; getting the number right does not turn an arrangement of your own into His command.",
+    "lessonBn": "আল্লাহ যা চেয়েছেন, যখন আর যেভাবে চেয়েছেন, সেভাবেই তা রাখুন। সংখ্যা মিলে গেলেই নিজের বানানো ব্যবস্থা তাঁর হুকুম হয়ে যায় না।"
   }
 };
 
