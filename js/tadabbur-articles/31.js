@@ -1951,6 +1951,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "31:32": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Passengers Come Into View",
+          "bn": "এবার চোখ যাত্রীদের দিকে"
+        },
+        "p": [
+          {
+            "en": "Wa-idha ghashiyahum mawjun ka-z-zulal: and when waves cover them like canopies, they call on Allah, sincere to Him in religion. When He brings them safe to land, some of them are muqtasid; and none denies Our signs except everyone who is khattar, kafur. The previous verse (31:31) spoke of ships that run by Allah's favour, to show you some of His signs. Here the you becomes them. The listener is left on the quay, watching other people go through the storm.",
+            "bn": "ওয়া ইযা গাশিয়াহুম মাওজুন কাযযুলাল: ঢেউ যখন চাঁদোয়ার মতো তাদের ঢেকে ফেলে, তারা আল্লাহকে ডাকে, আনুগত্যকে তাঁর জন্য খাঁটি করে। তারপর তিনি যখন তাদের উদ্ধার করে ডাঙায় পৌঁছে দেন, তখন তাদের কেউ কেউ মুকতাসিদ। আর আমার নিদর্শন অস্বীকার করে কেবল প্রত্যেক খাত্তার, কাফূর। আগের আয়াতে (৩১:৩১) ছিল আল্লাহর অনুগ্রহে চলা জাহাজের কথা, তোমাদের তাঁর কিছু নিদর্শন দেখানোর জন্য। এখানে এসে 'তোমরা' হয়ে গেল 'তারা'। শ্রোতা যেন ঘাটে দাঁড়িয়ে আছেন, আর চোখের সামনে অন্যদের ঝড় পার হতে দেখছেন।"
+          },
+          {
+            "en": "Who are they? At-Tabari takes them from the argument the surah has been making: those who call on gods and idols besides Allah, once they have boarded their ships. The Muyassar also says the idolaters, and adds the terror that seized them as the waves rose around them. As-Sa'di words it more widely: Allah mentions the state of people when they ride the sea and the waves come over them. His wording leaves room for anyone who has ever prayed in fear.",
+            "bn": "এরা কারা? সূরার এতক্ষণের যুক্তি থেকেই তাবারী তাদের চিনিয়ে দেন: যারা আল্লাহকে ছেড়ে নানা উপাস্য আর মূর্তিকে ডাকে, জাহাজে ওঠার পর তাদের কথা। মুয়াসসারও মুশরিকদের কথাই বলে, সঙ্গে যোগ করে চারপাশে ঢেউ উঠতে দেখে তাদের আতঙ্কের কথা। সা'দীর ভাষা আরও খোলা: মানুষ যখন সাগরে চড়ে আর ঢেউ তাদের উপর ছেয়ে আসে, আল্লাহ তখনকার অবস্থাটা বলছেন। ভয়ের মুহূর্তে যে কখনো দোয়া করেছে, তার জন্যও এ কথায় জায়গা থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Roof Made of Water",
+          "bn": "পানির তৈরি ছাদ"
+        },
+        "p": [
+          {
+            "en": "Zulal is the plural of zulla, a canopy. What is the likeness? Muqatil said: like mountains. Al-Kalbi said: like clouds, and al-Qurtubi gives this as Qatada's view too. Ibn Kathir and the Muyassar keep both, mountains and clouds together. The ark of Nuh (AS) also ran through waves like mountains, and that image belongs to 11:42. As-Sa'di adds the direction here: the waves come like shade above them. The water these people sailed on is now over their heads.",
+            "bn": "যুলাল হলো যুল্লাহ শব্দের বহুবচন, মানে চাঁদোয়া। তুলনাটা কিসের সঙ্গে? মুকাতিল বলেন, পাহাড়ের মতো। কালবী বলেন, মেঘের মতো, আর কুরতুবী জানান কাতাদাও তা-ই বলেছেন। ইবন কাসীর ও মুয়াসসার দুটোই রাখেন, পাহাড় আর মেঘ একসঙ্গে। নূহ (আঃ)-এর নৌকাও পাহাড়সমান ঢেউয়ের ভেতর দিয়ে চলেছিল, সে ছবির জায়গা ১১:৪২ আয়াত। সা'দী এখানে দিকটাও বলে দেন: ঢেউ আসে মাথার উপর ছায়ার মতো। যে পানির উপর ভেসে তারা চলছিল, সেই পানিই এখন তাদের মাথার উপরে।"
+          },
+          {
+            "en": "They differ too on the point of the comparison. At-Tabari finds it in colour: the waves are like canopies in the intense blackness of so much water, and he quotes a line in which an-Nabigha, the poet of Banu Ja'da, describes a sea as green and full of shade. Al-Qurtubi finds it in size and height, al-Baghawi in number and height. The first reading darkens the scene, the second raises it.",
+            "bn": "মিলটা ঠিক কোথায়, তা নিয়েও মত আলাদা। তাবারী মিল খুঁজে পান রঙে: এত পানির ঘন কালো রঙের কারণে ঢেউকে চাঁদোয়ার মতো দেখায়। তিনি বানু জা'দার কবি নাবিগার একটি পঙ্‌ক্তিও আনেন, যেখানে সাগর সবুজ আর ছায়ায় ভরা। কুরতুবী মিল পান আকারে ও উচ্চতায়, বাগাভী পান সংখ্যার আধিক্যে ও উচ্চতায়। প্রথম ব্যাখ্যায় দৃশ্যটা অন্ধকার হয়ে আসে, দ্বিতীয়টায় ঢেউ মাথা তুলে দাঁড়ায়।"
+          },
+          {
+            "en": "At-Tabari, al-Baghawi and al-Qurtubi all stop at a small puzzle. Mawj, wave, is singular, while zulal, canopies, is plural: why is one thing likened to many? They answer from the water itself. A wave comes one part after another, and, at-Tabari and al-Qurtubi add, it rides up over itself. Al-Qurtubi records another answer as well: mawj has a plural meaning and was left unpluralised because it is a verbal noun, its root sense being movement and crowding, as when people are said to surge.",
+            "bn": "ছোট্ট একটা ধাঁধার সামনে তাবারী, বাগাভী আর কুরতুবী তিনজনই থামেন। মাওজ মানে ঢেউ, শব্দটা একবচন। অথচ যুলাল বহুবচন। একটা জিনিসকে অনেকগুলোর সঙ্গে তুলনা করা হলো কেন? উত্তর তাঁরা পানি থেকেই নেন। ঢেউ আসে একটার পর একটা, আর তাবারী ও কুরতুবী যোগ করেন, তার এক অংশ আরেক অংশের উপর চড়ে বসে। কুরতুবী আরেকটি উত্তরও লিখে রাখেন: মাওজ শব্দে বহুবচনের অর্থ আছে, তবে ক্রিয়ামূল বলে তার বহুবচন করা হয়নি। এর গোড়ার অর্থ নড়াচড়া আর ঠাসাঠাসি, যেমন মানুষের ভিড়কেও ঢেউয়ের মতো দুলছে বলা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Other Name Out There",
+          "bn": "সেখানে আর কারও নাম নেই"
+        },
+        "p": [
+          {
+            "en": "Da'awu llaha mukhlisina lahu d-din: they call on Allah, sincere to Him in religion. At-Tabari describes it closely. They feared drowning, so they fled to Allah in prayer, sincere in obedience to Him, associating nothing with Him there, calling on no one alongside Him and seeking help from no other. His word hunalika, there, is quiet and exact: it marks the place where this sincerity was found. Al-Qurtubi says they affirmed His oneness and called on none but Him for their rescue.",
+            "bn": "দা'আউল্লাহা মুখলিসীনা লাহুদ্দীন: তারা আল্লাহকে ডাকে, আনুগত্যকে তাঁর জন্য খাঁটি করে। তাবারী দৃশ্যটা খুব কাছ থেকে দেখান। ডুবে যাওয়ার ভয়ে তারা দোয়া নিয়ে আল্লাহর কাছে ছুটে যায়। তাদের আনুগত্য তখন খাঁটি। সেখানে তারা তাঁর সঙ্গে কাউকে শরিক করে না, তাঁর পাশাপাশি আর কাউকে ডাকে না, অন্য কারও কাছে সাহায্যও চায় না। তাবারীর হুনালিকা, অর্থাৎ 'সেখানে', শব্দটা ছোট কিন্তু মাপা। এই ইখলাস কোথায় পাওয়া গিয়েছিল, শব্দটা সেই জায়গা দেখিয়ে দেয়। কুরতুবী বলেন, তারা আল্লাহকে এক মেনে নেয়, আর বাঁচার জন্য তাঁকে ছাড়া কাউকে ডাকে না।"
+          },
+          {
+            "en": "Ibn Kathir sets two verses beside this one: 17:67, where all whom people call on at sea are lost except Him, and 29:65, where those who board the ship call on Him sincerely. The reflections on 6:40, 6:63 and 27:62 take up the prayer of the distressed, so it needs no retelling here. What this verse adds lies on the far side of the rescue. He brings them to land, out of the drowning and ruin they had feared, and one word describes what some of them became.",
+            "bn": "ইবন কাসীর এ আয়াতের পাশে দুটি আয়াত রাখেন। ১৭:৬৭ আয়াতে সাগরে বিপদ এলে মানুষ যাদের ডাকে তারা সবাই হারিয়ে যায়, থাকেন কেবল আল্লাহ। ২৯:৬৫ আয়াতে জাহাজে উঠে তারা আল্লাহকে ডাকে খাঁটি মনে। বিপন্ন মানুষের দোয়ার কথা আছে ৬:৪০, ৬:৬৩ ও ২৭:৬২ আয়াতের আলোচনায়, তাই এখানে আবার বলার দরকার নেই। এ আয়াতের নতুন কথা উদ্ধারের ওপারে। যে ডুবে মরা আর ধ্বংসের ভয় তাদের ছিল, তা থেকে বাঁচিয়ে তিনি তাদের ডাঙায় আনেন। তারপর তাদের কেউ কেউ কেমন হলো, তা বলে দেয় একটিমাত্র শব্দ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faithful, or Only Fair-Spoken",
+          "bn": "বিশ্বস্ত, নাকি শুধু মুখে ভালো"
+        },
+        "p": [
+          {
+            "en": "Fa-minhum muqtasid: some of them keep a middle course. Is the word praise? Some say yes. Ibn 'Abbas (RA), as al-Qurtubi reports him, said it is he who fulfils what he pledged to Allah at sea, and an-Naqqash explained it as being just in the pledge and keeping it on land. Al-Baghawi explains it the same way, adding that he stood firm in his faith. Al-Hasan's gloss is close: a believer who holds to tawhid and obedience.",
+            "bn": "ফামিনহুম মুকতাসিদ: তাদের কেউ কেউ মাঝপথ ধরে চলে। শব্দটা কি প্রশংসার? এক মতে, হ্যাঁ। কুরতুবীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, এ সেই লোক, যে সাগরে আল্লাহকে দেওয়া কথা পূরণ করে। নাক্কাশের ব্যাখ্যায় সে অঙ্গীকারে ন্যায়নিষ্ঠ, ডাঙায় উঠেও কথা রাখে। বাগাভীর ব্যাখ্যাও এমনই, সঙ্গে তিনি বলেন, সে নিজের ঈমানে অটল রইল। হাসানের কথাও কাছাকাছি: এমন মুমিন, যে তাওহীদ ও আনুগত্য আঁকড়ে থাকে।"
+          },
+          {
+            "en": "Another reading hears something hollow. Mujahid said: moderate in speech, while hiding disbelief. At-Tabari takes this as his own explanation, moderate in what he says and in acknowledging his Lord, yet concealing disbelief in Him. Al-Baghawi reports a related sense from al-Kalbi: moderate in speech, meaning one of the disbelievers, since some of them were harsher in what they said and went further in fabrication than others. On Mujahid's reading the tongue came ashore changed and the heart did not.",
+            "bn": "আরেক মতে শব্দটার ভেতরটা ফাঁপা। মুজাহিদ বলেন, সে কথায় মধ্যপন্থী, কিন্তু মনে কুফর লুকিয়ে রাখে। তাবারী এটাকেই নিজের ব্যাখ্যা হিসেবে নেন: কথায় আর রবকে স্বীকার করায় সে মধ্যপন্থী, অথচ ভেতরে তাঁর প্রতি কুফর গোপন। বাগাভী কালবীর কাছ থেকে কাছাকাছি একটা অর্থ আনেন: কথায় মধ্যপন্থী, অর্থাৎ কাফিরদেরই একজন। কারণ তাদের কেউ কেউ ছিল অন্যদের চেয়ে কথায় কড়া, মিথ্যা রটনায় আরও বাড়াবাড়ি করা। মুজাহিদের ব্যাখ্যা ধরলে মুখ বদলে ডাঙায় উঠেছে, মন বদলায়নি।"
+          },
+          {
+            "en": "Then there is Ibn Zayd. At-Tabari quotes him as saying that the muqtasid is one who is on a sound footing in the matter; Ibn Kathir gives his view as the one who is middling in deeds. So a single word has been heard as a promise kept, as faith, as mild speech over denial, and as ordinary effort. The commentaries hand these down with no agreed answer, and this reflection does not choose among them.",
+            "bn": "এরপর আছেন ইবন যায়দ। তাবারী তাঁর কথা এভাবে আনেন: মুকতাসিদ সে, যে ব্যাপারটায় ভালো অবস্থার উপর আছে। ইবন কাসীর তাঁর মত জানান এভাবে: আমলে যে মাঝামাঝি। তাহলে একই শব্দে কেউ শুনেছেন রাখা কথা, কেউ ঈমান, কেউ কুফর ঢাকা নরম ভাষা, কেউ সাধারণ মাপের চেষ্টা। তাফসীরগুলো মতগুলো তুলে দেয়, সর্বসম্মত কোনো উত্তর দেয় না। এ আলোচনাও কোনো একটিকে বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Middling Is a Reproach",
+          "bn": "মাঝামাঝি থাকাও যখন তিরস্কার"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir takes Ibn Zayd's sense and thinks it through. The same word stands in 35:32, beside the one who wrongs himself and the one who is foremost in good deeds, and there, he says, it means the middling in deeds. It may be meant here too, but then it comes as a rebuke. These people had witnessed those terrors, those immense matters and dazzling signs at sea, and had then been given the gift of rescue.",
+            "bn": "ইবন কাসীর ইবন যায়দের অর্থটা ধরে আরও ভাবেন। একই শব্দ আছে ৩৫:৩২ আয়াতে, নিজের উপর জুলুমকারী আর নেক কাজে অগ্রগামীর পাশে। তাঁর মতে সেখানে অর্থ আমলে মাঝামাঝি। এখানেও সে অর্থ হতে পারে, তবে তখন কথাটা আসে তিরস্কার হয়ে। এ মানুষগুলো সাগরে সেই বিভীষিকা, সেই বিশাল সব ব্যাপার আর চোখধাঁধানো নিদর্শন নিজের চোখে দেখেছে। তারপর পেয়েছে বেঁচে ফেরার নিয়ামত।"
+          },
+          {
+            "en": "Such a person, he continues, ought to have answered with complete work, persistence in worship and haste towards good deeds; whoever is only middling after that has, in this situation, fallen short. He closes with wa-llahu a'lam, and Allah knows best, and offers this as a possibility. It is a searching thought. What is a middle rank in 35:32 would be a shortfall here, because of what the person had just been shown.",
+            "bn": "ইবন কাসীর বলেন, এমন মানুষের উচিত ছিল পূর্ণ আমল দিয়ে, ইবাদতে লেগে থেকে আর নেক কাজে ছুটে গিয়ে এর জবাব দেওয়া। এত কিছুর পরও যে কেবল মাঝামাঝি, এ অবস্থায় সে ঘাটতি করেছে। শেষে তিনি বলেন ওয়াল্লাহু আ'লাম, আল্লাহই ভালো জানেন। কথাটা তিনি রাখেন সম্ভাবনা হিসেবে। তবু কথাটা মনে বিঁধে থাকে। ৩৫:৩২ আয়াতে যা মাঝের স্তর, এখানে তা-ই হবে ঘাটতি, কারণ মানুষটা এইমাত্র এত কিছু দেখে এসেছে।"
+          },
+          {
+            "en": "As-Sa'di and the Muyassar reach a similar place by a shorter road. As-Sa'di says the rescued divided into two groups, and the muqtasid group did not give Allah thanks in full measure; they are sinners who wrong themselves. The Muyassar says the same of the middling one, whose thanks to Allah was not complete. On this reading they are not charged with returning to partners, as the passengers of 29:65 are. Their fault is quieter: the thanks fell short.",
+            "bn": "সা'দী ও মুয়াসসার প্রায় একই জায়গায় পৌঁছান, আরও ছোট পথে। সা'দী বলেন, উদ্ধার পাওয়া লোকেরা দুই দলে ভাগ হয়ে গেল। মুকতাসিদ দল আল্লাহর শুকরিয়া পুরোপুরি আদায় করেনি, তারা গুনাহগার, নিজেদের উপর জুলুমকারী। মুয়াসসারও মাঝামাঝি লোকটির কথা একইভাবে বলে, আল্লাহর প্রতি তার শুকরিয়া পূর্ণ হয়নি। এ ব্যাখ্যায় তাদের বিরুদ্ধে আবার শরিক করার অভিযোগ নেই, যেমন আছে ২৯:৬৫ আয়াতের যাত্রীদের বেলায়। তাদের দোষটা চুপচাপ ধরনের: শুকরিয়ায় কমতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Vow That Was Kept",
+          "bn": "যে কথা রাখা হয়েছিল"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi attaches a name to the praising sense. The verse came down, he says, about Ikrimah ibn Abi Jahl (RA), who fled to the sea in the year of the conquest of Makkah, met a violent wind, and vowed that if Allah saved him he would go back and put his hand in the hand of Muhammad ﷺ; he returned, and became a good Muslim. Al-Baghawi gives no chain or grading, and the reflection on 29:64 tells the story. No commentary read here cites a hadith of the Prophet ﷺ on this verse.",
+            "bn": "প্রশংসার অর্থটার সঙ্গে বাগাভী একটি নাম জুড়ে দেন। তিনি বলেন, আয়াতটি নাযিল হয়েছে ইকরিমা ইবন আবি জাহল (রাঃ) সম্পর্কে। মক্কা বিজয়ের বছর তিনি সাগরে পালিয়ে যান। প্রচণ্ড বাতাসে পড়ে তিনি কথা দেন, আল্লাহ বাঁচালে ফিরে গিয়ে মুহাম্মাদ ﷺ-এর হাতে হাত রাখবেন। তিনি ফিরে আসেন এবং ভালো মুসলিম হন। বাগাভী কোনো সনদ বা মান উল্লেখ করেননি, ঘটনাটি বলা আছে ২৯:৬৪ আয়াতের আলোচনায়। এখানে পড়া কোনো তাফসীর এ আয়াতে নবী ﷺ-এর কোনো হাদিস আনেনি।"
+          },
+          {
+            "en": "If some are muqtasid, what of the rest? Al-Qurtubi records the view that part of the sentence has been left out: among them is a muqtasid, and among them is a disbeliever. The missing half is shown by the clause that follows, about those who deny His signs. As-Sa'di and the Muyassar likewise speak of a second group, which denies Allah's favour. The verse names the one and lets the listener find the other in its next breath.",
+            "bn": "কেউ কেউ যদি মুকতাসিদ হয়, বাকিরা কী? কুরতুবী একটি মত লিখে রাখেন যে বাক্যের একটা অংশ উহ্য আছে: তাদের কেউ মুকতাসিদ, আর কেউ কাফির। উহ্য অংশটা ধরিয়ে দেয় পরের কথাটুকু, যেখানে তাঁর নিদর্শন অস্বীকারকারীদের কথা আছে। সা'দী ও মুয়াসসারও দ্বিতীয় এক দলের কথা বলেন, যারা আল্লাহর নিয়ামত অস্বীকার করে। এক দলের কথা আয়াত মুখে বলে, অন্য দলকে শ্রোতা খুঁজে পান ঠিক পরের কথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Khattar, the Worst of Treachery",
+          "bn": "খাত্তার: জঘন্যতম বিশ্বাসঘাতক"
+        },
+        "p": [
+          {
+            "en": "The reflection on 31:31 set sabbar shakur against khattar kafur and left the second pair to this verse. Khattar comes from khatr, which in the usage of the Arabs, at-Tabari says, is the ugliest treachery; al-Baghawi and al-Qurtubi call it the worst. The commentators quote 'Amr ibn Ma'dikarib, who told his hearer that had he seen Abu 'Umayr, he would have filled both hands with treachery and khatr. Mujahid, al-Hasan and Qatada gloss khattar as the treacherous one, and al-Qurtubi cites al-Mawardi that this is the view of the majority.",
+            "bn": "৩১:৩১ আয়াতের আলোচনায় সাব্বার শাকূরের বিপরীতে ছিল খাত্তার কাফূর, আর দ্বিতীয় জোড়াটার অর্থ রাখা হয়েছিল এ আয়াতের জন্য। খাত্তার এসেছে খাতর থেকে। তাবারী বলেন, আরবদের ভাষায় এর মানে সবচেয়ে কুৎসিত বিশ্বাসঘাতকতা। বাগাভী ও কুরতুবী বলেন সবচেয়ে খারাপ বিশ্বাসঘাতকতা। তাফসীরকারেরা আমর ইবন মা'দীকারিবের একটি পঙ্‌ক্তি আনেন। শ্রোতাকে তিনি বলেন, আবু উমাইরকে দেখলে তুমি বিশ্বাসঘাতকতা আর খাতরে দুহাত ভরে ফেলতে। মুজাহিদ, হাসান ও কাতাদা খাত্তারের অর্থ করেন বিশ্বাসঘাতক। কুরতুবী মাওয়ার্দীর কথা আনেন যে এটাই অধিকাংশের মত।"
+          },
+          {
+            "en": "Ibn Kathir makes it a habit: the one who breaks his pledge every time he gives one. In one of at-Tabari's reports Qatada says it in a few words: the one who betrays his pledge. There is a second gloss. Ibn 'Abbas (RA), in at-Tabari, explains the phrase as every ungrateful denier, and al-Qurtubi reports the denier from 'Atiyya. The Muyassar's wording of the whole phrase carries both notes: treacherous, a breaker of the pledge, and a denier of the favours Allah has given him.",
+            "bn": "ইবন কাসীর একে দেখান অভ্যাস হিসেবে: যতবার অঙ্গীকার করে, ততবারই যে তা ভাঙে। তাবারীর একটি বর্ণনায় কাতাদা অল্প কথায় বলেন: যে নিজের অঙ্গীকারে বিশ্বাসঘাতকতা করে। দ্বিতীয় একটা অর্থও আছে। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) কথাটার ব্যাখ্যা করেন, প্রত্যেক অকৃতজ্ঞ অস্বীকারকারী। কুরতুবীও আতিয়্যার কাছ থেকে অস্বীকারকারী অর্থটা আনেন। পুরো কথাটার অর্থ করতে গিয়ে মুয়াসসার দুটো দিকই রাখে: সে বিশ্বাসঘাতক, অঙ্গীকার ভাঙে, আর আল্লাহ তাকে যে নিয়ামত দিয়েছেন তা অস্বীকার করে।"
+          },
+          {
+            "en": "But how does a passenger betray Him who saved him? As-Sa'di answers: he had pledged to his Lord, if You save us from the sea and its hardship we will surely be among the thankful, and then he betrayed the pledge and did not fulfil it. The passengers of 10:22 make nearly the same vow. Kafur completes the picture. At-Tabari explains it as denying favours and giving no thanks for them, and Ibn Kathir adds that he lets himself forget them.",
+            "bn": "কিন্তু যিনি বাঁচালেন, তাঁর সঙ্গে যাত্রী বিশ্বাসঘাতকতা করে কীভাবে? সা'দী জবাব দেন: সে রবকে কথা দিয়েছিল, সাগর আর তার বিপদ থেকে আমাদের বাঁচালে আমরা অবশ্যই কৃতজ্ঞদের দলে থাকব। তারপর সে কথা ভাঙল, পূরণ করল না। ১০:২২ আয়াতের যাত্রীরা প্রায় একই কথা দেয়। ছবিটা পূর্ণ করে কাফূর শব্দটি। তাবারীর ব্যাখ্যায় সে নিয়ামত অস্বীকার করে, তার জন্য শুকরিয়াও করে না। ইবন কাসীর যোগ করেন, সে নিয়ামতগুলো ভুলে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Denying What a Sign Proves",
+          "bn": "নিদর্শনের প্রমাণটুকু না মানা"
+        },
+        "p": [
+          {
+            "en": "The last clause says yajhadu bi-ayatina, and al-Qurtubi draws a line at that small bi-. To deny the signs, without it, is to deny the things themselves; to deny with it is to deny what they point to. At-Tabari's gloss fits: the signs here are Our proofs and arguments. The Muyassar names what they prove, the perfection of Allah's power and His oneness. So the person described need not claim there was no storm. He can grant the wave and still refuse what it showed him.",
+            "bn": "শেষ কথাটায় আছে ইয়াজহাদু বিআয়াতিনা, আর ওই ছোট্ট 'বি'-র উপর কুরতুবী একটা দাগ টানেন। 'বি' ছাড়া নিদর্শন অস্বীকার মানে জিনিসগুলোকেই অস্বীকার করা। 'বি' সহ অস্বীকার মানে জিনিসগুলো যা প্রমাণ করে তা না মানা। তাবারীর ব্যাখ্যাও এর সঙ্গে মেলে: এখানে নিদর্শন মানে আমার দলিল ও প্রমাণ। সেগুলো কী প্রমাণ করে, মুয়াসসার তা বলে দেয়: আল্লাহর কুদরতের পূর্ণতা আর তাঁর একত্ব। তাই এ মানুষকে বলতে হয় না যে ঝড় হয়নি। ঢেউয়ের কথা সে মেনে নিতে পারে, তবু ঢেউ তাকে যা দেখিয়েছে তা না মানতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Shore Does to Promises",
+          "bn": "ডাঙায় উঠে কথার কী হয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes idolaters at sea and what became of them on land. It licenses nothing against any living person or community, and it gives no one the right to judge another's prayer in distress: to call it false, or to decide that a neighbour who wept in a hospital corridor and later went quiet is khattar. What was in that prayer is known to Allah. The pattern is there for each reader to check against one life, their own.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি সাগরে থাকা মুশরিকদের কথা বলছে, আর ডাঙায় উঠে তাদের কী হলো সে কথা। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। বিপদে পড়া অন্য কারও দোয়া বিচার করার অধিকারও কাউকে দেয় না। সে দোয়াকে মিথ্যা বলা যাবে না। যে প্রতিবেশী হাসপাতালের বারান্দায় কেঁদেছিলেন, পরে চুপ হয়ে গেছেন, তাঁকে খাত্তার ঠাওরানোও যাবে না। সে দোয়ায় কী ছিল, আল্লাহ জানেন। প্রত্যেক পাঠক এ ছবি মিলিয়ে দেখবেন একটাই জীবনের সঙ্গে, নিজের জীবন।"
+          },
+          {
+            "en": "Most of us have prayed under some wave: a test result, a late call, a child's fever. Something was promised then. As-Sa'di ends with a question: does anything befit those whom Allah saved from this hardship except to stand fully in thanks for His favours? Between full thanks and betrayal lies the stretch where many promises settle, growing a little lighter each month. So recall one rescue and the words that went with it, see what is left of them on shore, and do one part of it today, while the sea is calm.",
+            "bn": "আমরা প্রায় সবাই কোনো না কোনো ঢেউয়ের নিচে দোয়া করেছি: একটা রিপোর্ট, গভীর রাতের ফোন, সন্তানের জ্বর। তখন কিছু একটা কথা দিয়েছিলাম। সা'দী শেষ করেন প্রশ্ন দিয়ে: আল্লাহ যাদের এই বিপদ থেকে বাঁচালেন, তাঁর নিয়ামতের পূর্ণ শুকরিয়ায় দাঁড়ানো ছাড়া আর কিছু কি তাদের মানায়? পূর্ণ শুকরিয়া আর বিশ্বাসঘাতকতার মাঝখানে লম্বা একটা জায়গা আছে। অনেক কথা সেখানেই থিতিয়ে পড়ে, মাসে মাসে একটু করে হালকা হয়। তাই একটি উদ্ধারের কথা মনে করুন, তখন কী বলেছিলেন তা-ও। ডাঙায় উঠে তার কতটুকু বাকি আছে দেখুন। তারপর সাগর শান্ত থাকতেই আজ তার একটা অংশ করে ফেলুন।"
+          }
+        ]
+      }
+    ]
+  },
   "31:34": {
     "sections": [
       {

@@ -63153,6 +63153,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let no gathering of yours amuse itself by hurting someone; be the one who says enough, and when you are the one corrected, listen instead of mocking.",
     "lessonBn": "আপনার কোনো আড্ডার আনন্দ যেন কাউকে কষ্ট দিয়ে না হয়; থামতে বলার মানুষটা আপনিই হোন, আর কেউ আপনার ভুল ধরিয়ে দিলে উপহাস না করে শুনুন।"
+  },
+  "31:32": {
+    "reflectionEn": "The wave stands over the ship like a roof, and every other name is forgotten. There is only One to call, and they call Him with nothing held back. Then the keel touches sand. Some of them, the verse says, keep a middle course, and only the treacherous and ungrateful deny His signs. I know that shore. I have stood in a corridor and prayed with my whole heart, and made promises I meant. The danger passed, and nothing dramatic followed. The promise only grew lighter, until I stopped feeling its weight. This is no measure for anyone else's prayer. It is a question about mine: what did I say when I was afraid, and how much of it am I still living?",
+    "reflectionBn": "ঢেউ জাহাজের উপর ছাদের মতো দাঁড়িয়ে গেছে, বাকি সব নাম মানুষ ভুলে গেছে। ডাকার মতো আছেন একজনই, আর তারা তাঁকে ডাকে মনপ্রাণ উজাড় করে। তারপর জাহাজের তলা বালিতে ঠেকে। আয়াত বলছে, তাদের কেউ কেউ মাঝপথ ধরে চলে, আর তাঁর নিদর্শন অস্বীকার করে কেবল বিশ্বাসঘাতক, অকৃতজ্ঞ লোক। ওই ডাঙা আমার চেনা। আমিও কোনো বারান্দায় দাঁড়িয়ে সমস্ত মন দিয়ে দোয়া করেছি, কথা দিয়েছি, আর মন থেকেই দিয়েছি। বিপদ কেটে গেল, নাটকীয় কিছু ঘটল না। কথাটা শুধু একটু একটু করে হালকা হলো, শেষে তার ভার আর টেরই পেলাম না। এ দিয়ে অন্য কারও দোয়া মাপা চলে না। প্রশ্নটা আমার নিজের দোয়া নিয়ে: ভয় পেয়ে কী বলেছিলাম, আর তার কতটুকু আজও আমার জীবনে আছে?",
+    "pointsEn": [
+      "What exactly did I promise Allah the last time I was truly afraid, and could I repeat the words today?",
+      "Which part of that promise have I kept, and which part has quietly shrunk since things became easy?",
+      "When I am safe and busy, do I still turn first to the One I called on in danger?",
+      "Is there a rescue in my life that I have stopped mentioning, to Him or to my family?",
+      "Do I weigh how others pray in trouble, when I should be looking at how I live after mine?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন সত্যিই ভয় পেয়েছিলাম, আল্লাহকে ঠিক কী কথা দিয়েছিলাম? আজ কি সেই কথাগুলো আবার বলতে পারব?",
+      "সে কথার কোন অংশ রেখেছি, আর দিন সহজ হওয়ার পর কোন অংশ চুপচাপ ছোট হয়ে গেছে?",
+      "নিরাপদে আর ব্যস্ততায় থাকলে আমি কি এখনো সবার আগে তাঁর দিকেই ফিরি, বিপদে যাঁকে ডেকেছিলাম?",
+      "আমার জীবনে কি এমন কোনো উদ্ধার আছে, যার কথা তাঁর কাছে বা পরিবারের কাছে বলা ছেড়ে দিয়েছি?",
+      "বিপদে অন্যেরা কেমন দোয়া করে আমি কি তা মাপতে বসি, যেখানে দেখা উচিত নিজের বিপদ কাটার পর আমি কেমন চলি?"
+    ],
+    "lessonEn": "The promise you made to Allah in fear is still owed in safety: remember the rescue, keep your word, and do not let full thanks shrink into a comfortable middle.",
+    "lessonBn": "ভয়ের মুহূর্তে আল্লাহকে দেওয়া কথা নিরাপদ দিনেও পাওনা থাকে। উদ্ধারের কথা মনে রাখুন, কথা রাখুন, পূর্ণ শুকরিয়াকে আরামের মাঝামাঝিতে নামতে দেবেন না।"
   }
 };
 
