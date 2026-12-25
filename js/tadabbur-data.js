@@ -64553,6 +64553,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Settle your heart with Allah before your hands begin. Obedience does not ask you to stop loving; it asks that your love stand beneath His command.",
     "lessonBn": "হাত কাজে নামার আগে আল্লাহর সামনে মনকে স্থির করুন। আনুগত্য আপনাকে ভালোবাসা ছাড়তে বলে না, বলে ভালোবাসাকে তাঁর আদেশের নিচে রাখতে।"
+  },
+  "66:3": {
+    "reflectionEn": "Something was said in confidence, and it was passed on. Allah let His Prophet ﷺ know. He could have laid out all of it; he had the whole account, from the One who misses nothing. Instead he mentioned a part and let the rest go by. The verse does not tell us which part he left, and it names nobody. Even the telling keeps a discretion of its own. When I catch someone in a mistake, I usually want them to know how much I know. Each detail feels like my right. Here the Prophet ﷺ was sure of his facts and still left another person her dignity. And what of the words people have trusted me with: are they still where they were put?",
+    "reflectionBn": "একটা কথা বলা হয়েছিল বিশ্বাস করে, আর তা অন্যের কাছে পৌঁছে গেল। আল্লাহ তাঁর নবী ﷺ-কে জানিয়ে দিলেন। তিনি চাইলে সবটুকু সামনে মেলে ধরতে পারতেন। পুরো খবর তাঁর জানা, আর জানিয়েছেন তিনি, যাঁর কাছ থেকে কিছুই এড়ায় না। অথচ নবী ﷺ কিছুটা বললেন, বাকিটা ছেড়ে দিলেন। কোন অংশ ছেড়ে দিলেন, আয়াত তা জানায় না, কারও নামও নেয় না। বর্ণনার ভেতরেও আড়াল রাখা হয়েছে। কারও ভুল ধরতে পারলে আমি সাধারণত চাই সে জানুক, আমি কতটা জানি। প্রতিটি খুঁটিনাটি শোনানো যেন আমার পাওনা। এখানে নবী ﷺ নিশ্চিত জেনেও আরেকজনের সম্মানটুকু অক্ষত রাখলেন। আর মানুষ বিশ্বাস করে যেসব কথা আমার কাছে রেখেছে, সেগুলো কি এখনো যেখানে রাখা হয়েছিল সেখানেই আছে?",
+    "pointsEn": [
+      "Whose confidence am I holding right now, and have I let any of it out, even to someone I trust?",
+      "When I last corrected a person close to me, did I say what was needed, or everything I knew?",
+      "Is there an old detail I keep bringing up at home that I could pass over from today and never mention again?",
+      "If someone asked me, who told you this, would my answer protect people or set them against each other?",
+      "How does it sit with me that Allah knows every private word I have repeated, and every one I have kept?"
+    ],
+    "pointsBn": [
+      "এ মুহূর্তে কার গোপন কথা আমার কাছে আমানত আছে? তার কোনো অংশ কি বাইরে গেছে, হোক তা খুব বিশ্বস্ত কারও কাছে?",
+      "কাছের কাউকে শেষবার শোধরাতে গিয়ে আমি কি শুধু দরকারি কথাটুকু বলেছি, নাকি যা জানি সবই শুনিয়ে দিয়েছি?",
+      "ঘরে কোন পুরনো কথাটা আমি বারবার তুলি, যা আজ থেকে ছেড়ে দিয়ে আর কখনো না তুললেও চলে?",
+      "কেউ যদি জিজ্ঞেস করে, এ কথা আপনাকে কে বলল, আমার উত্তর কি মানুষকে বাঁচাবে, নাকি একজনকে আরেকজনের বিরুদ্ধে দাঁড় করাবে?",
+      "আড়ালে শোনা যত কথা আমি অন্যকে বলেছি আর যত কথা চেপে রেখেছি, আল্লাহ সবই জানেন। এ ভাবনাটা আমার মনে কেমন লাগে?"
+    ],
+    "lessonEn": "Keep what was told to you in confidence, and when you must correct someone you love, say what is needed and let the rest pass.",
+    "lessonBn": "বিশ্বাস করে বলা কথা নিজের কাছেই রাখুন। আর প্রিয় কাউকে শোধরাতে হলে দরকারি কথাটুকু বলুন, বাকিটা ছেড়ে দিন।"
   }
 };
 

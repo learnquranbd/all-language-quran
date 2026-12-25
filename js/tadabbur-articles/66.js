@@ -155,6 +155,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "66:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "Told Without Any Names",
+          "bn": "আয়াত যাঁদের নাম নেয়নি"
+        },
+        "p": [
+          {
+            "en": "Wa-idh asarra-n-nabiyyu ila ba'di azwajihi hadithan: and when the Prophet confided a matter to one of his wives. The two verses before this were spoken directly: 66:1 asks him a question, and 66:2 tells the believers how an oath is released. Here the voice changes. He is spoken about, by his title, and a brief scene from his home is recalled. Al-Qurtubi hears an unspoken command at its head: remember when this happened. Then the verse moves in four quick steps: a word given in secret, the word passed on, Allah making that known, and the way the Prophet ﷺ dealt with it.",
+            "bn": "ওয়া ইয আসাররান নাবিয়্যু ইলা বা'দি আযওয়াজিহী হাদীসা: আর যখন নবী তাঁর স্ত্রীদের একজনকে গোপনে একটি কথা বললেন। আগের দুই আয়াতে কথা চলছিল সরাসরি। ৬৬:১ তাঁকে প্রশ্ন করে, ৬৬:২ মু'মিনদের জানায় কসম থেকে মুক্ত হওয়ার উপায়। এখানে এসে সুর বদলায়। এবার তাঁর সম্পর্কে বলা হচ্ছে, উপাধি ধরেই, আর মনে করিয়ে দেওয়া হচ্ছে তাঁর ঘরের ছোট্ট এক মুহূর্ত। কুরতুবী শুরুতে একটি না-বলা আদেশ ধরে নেন: স্মরণ করুন, যখন এমনটা হয়েছিল। তারপর আয়াত দ্রুত চারটি ধাপে এগোয়: গোপনে বলা কথা, সে কথা অন্যের কাছে পৌঁছানো, আল্লাহর তা জানিয়ে দেওয়া, আর নবী ﷺ যেভাবে বিষয়টি সামলালেন।"
+          },
+          {
+            "en": "The scene is told with great reserve. The verse says one of his wives, and no more. It does not say who she was, to whom she repeated the word, what the word was, or which part of it the Prophet ﷺ later mentioned. Ma'arif al-Qur'an raises the question of identity, and its first answer is that the Qur'an is silent and does not name them. This article stays with that silence. As-Sa'di, when he speaks of her, calls her Mother of the Believers and prays that Allah be pleased with her. That is the tone in which the verse is read here.",
+            "bn": "দৃশ্যটি বলা হয়েছে খুব সংযত ভাষায়। আয়াত শুধু বলে, তাঁর স্ত্রীদের একজন। তিনি কে, কাকে কথাটা বলেছিলেন, কথাটা কী ছিল, নবী ﷺ পরে তার কোন অংশ উল্লেখ করলেন, এর কিছুই জানায় না। পরিচয়ের প্রশ্নটা মাআরিফুল কুরআন তোলে, আর তার প্রথম উত্তর হলো, কুরআন এ বিষয়ে নীরব, কারও নাম নেয়নি। এ লেখাও সেই নীরবতার সঙ্গেই থাকছে। সা'দী তাঁর কথা বলতে গিয়ে তাঁকে বলেন উম্মুল মু'মিনীন, মু'মিনদের মা, আর দোয়া করেন আল্লাহ যেন তাঁর উপর সন্তুষ্ট থাকেন। আয়াতটি এখানে সেই সুরেই পড়া হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked to Tell No One",
+          "bn": "কাউকে না বলার অনুরোধ"
+        },
+        "p": [
+          {
+            "en": "The commentaries read here mention a request that came with the confiding. As-Sa'di says he told her something and told her to let nobody know. Ibn Zayd, in at-Tabari, explains the opening words by that request alone, that she was not to mention it, and al-Baghawi speaks of it as well. What the word itself was, the verse leaves closed, and this article does not open it. The background to the surah's first lines belongs to the reflection on 66:1, and what follows does not depend on it. As we read it, the verse turns our eyes to how the matter was handled, not to what was said.",
+            "bn": "এখানে পড়া তাফসীরগুলো জানায়, গোপনে বলা কথাটির সঙ্গে একটি অনুরোধও ছিল। সা'দী বলেন, নবী ﷺ তাঁকে কিছু বলেছিলেন, আর বলেছিলেন তা যেন কাউকে না জানানো হয়। তাবারীর বর্ণনায় ইবন যাইদ আয়াতের শুরুটা ব্যাখ্যা করেন শুধু এ অনুরোধ দিয়েই: তিনি যেন কথাটা কারও কাছে না তোলেন। বাগাভীও অনুরোধটির কথা বলেন। কথাটা কী ছিল, আয়াত তা খোলেনি, এ লেখাও খুলছে না। সূরার প্রথম আয়াতগুলোর পটভূমি আছে ৬৬:১ আয়াতের আলোচনায়, সামনের কথাগুলো তার উপর নির্ভর করে না। আমাদের পাঠে আয়াতটি নজর ফেরায় বিষয়টা কীভাবে সামলানো হলো সেদিকে, কী বলা হয়েছিল সেদিকে নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an says why silence was wanted: the Prophet ﷺ did not want the feelings of another of his wives to be hurt. It says so on the account it holds to be the most authentic, and on that reading the request was itself a kindness. The next thought is our own. Many confidences are like this. They hide no wrong; they shield somebody who is not in the room. Whoever is told such a thing has been handed something to look after. The reflection on 23:8 carries as-Sa'di's word on it: secrets, like wealth, are among the trusts a servant must render.",
+            "bn": "কথাটা কেন গোপন রাখতে চাওয়া হলো, মাআরিফুল কুরআন তার কারণ জানায়: নবী ﷺ চাননি তাঁর আরেক স্ত্রীর মনে কষ্ট লাগুক। যে বর্ণনাকে এ তাফসীর সবচেয়ে সহীহ মনে করে, সে অনুযায়ীই কথাটি বলা। এই ব্যাখ্যায় অনুরোধটাই ছিল মমতা। এর পরের ভাবনাটুকু আমাদের নিজেদের। অনেক গোপন কথাই এমন। তার ভেতরে কোনো অন্যায় লুকানো থাকে না, থাকে অনুপস্থিত কারও মন বাঁচানোর চেষ্টা। যাকে এমন কথা বলা হয়, তার হাতে আসলে দেখে রাখার মতো কিছু তুলে দেওয়া হয়। ২৩:৮ আয়াতের আলোচনায় এ নিয়ে সা'দীর কথা এসেছে: সম্পদের মতো গোপন কথাও সেসব আমানতের মধ্যে পড়ে, যা বান্দাকে আদায় করতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Allah Let Him Know",
+          "bn": "জানিয়ে দিলেন আল্লাহ নিজে"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma nabba'at bihi wa-azharahu-llahu 'alayhi: then, when she had told of it and Allah disclosed it to him. The verse spends two words on the telling and turns at once to Allah. At-Tabari glosses the second clause: Allah made His Prophet Muhammad ﷺ aware that she had informed her companion of it. As-Sa'di and the Muyassar say the same in their own words. Nobody in the house is said to have brought him the news, and no questioning is mentioned. In the verse's telling, he knew because he was told from above.",
+            "bn": "ফালাম্মা নাব্বাআত বিহী ওয়া আযহারাহুল্লাহু আলাইহি: তারপর যখন তিনি তা জানালেন, আর আল্লাহ বিষয়টি নবীর কাছে প্রকাশ করে দিলেন। কথাটা অন্যকে জানানোর জন্য আয়াত খরচ করে মাত্র দুটি শব্দ, তারপরই ফিরে যায় আল্লাহর দিকে। দ্বিতীয় অংশের ব্যাখ্যায় তাবারী বলেন, তাঁর স্ত্রী যে সঙ্গিনীকে কথাটা জানিয়েছেন, আল্লাহ তা তাঁর নবী মুহাম্মাদ ﷺ-কে অবগত করলেন। সা'দী ও মুয়াসসার নিজেদের ভাষায় একই কথা বলেন। ঘরের কেউ এসে খবর দিয়েছে, এমন কথা আয়াতে নেই, জিজ্ঞাসাবাদের কথাও নেই। আয়াতের বর্ণনায় তিনি জেনেছেন, কারণ উপর থেকে তাঁকে জানানো হয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi, al-Baghawi and the Muyassar explain the clause with one verb, atla'a: Allah let him see that she had told of it. The verse's own verb, azhara, is also the verb of 72:26, where Allah discloses His unseen to no one, and 72:27 adds the exception: a messenger whom He approves. Setting the two places side by side is our own step; the reflection on 72:26 follows the commentators on how much such a messenger is shown. In our verse the Qur'an says that Allah informed him. It does not quote the words in which he was informed, and nothing is added to that here.",
+            "bn": "কুরতুবী, বাগাভী ও মুয়াসসার অংশটি বোঝান একই ক্রিয়া দিয়ে, আতলাআ: কথাটা যে জানানো হয়ে গেছে, আল্লাহ তা তাঁকে জানতে দিলেন। আয়াতের নিজের ক্রিয়া আযহারা আছে ৭২:২৬ আয়াতেও। সেখানে আল্লাহ তাঁর গায়ব কারও কাছে প্রকাশ করেন না, আর ৭২:২৭ তাতে ব্যতিক্রম যোগ করে: তাঁর মনোনীত রাসূল। দুই জায়গাকে পাশাপাশি রাখাটা আমাদের নিজেদের কাজ। এমন রাসূলকে গায়বের কতটুকু দেখানো হয়, তাফসীরকারদের সেই আলোচনা আছে ৭২:২৬ আয়াতের লেখায়। আমাদের আয়াতে কুরআন বলে, আল্লাহ তাঁকে জানিয়েছেন। কোন ভাষায় জানিয়েছেন, তা উদ্ধৃত করে না, এখানেও তাতে কিছু যোগ করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Mentioned Only a Part",
+          "bn": "বললেন শুধু কিছুটা"
+        },
+        "p": [
+          {
+            "en": "'Arrafa ba'dahu wa-a'rada 'an ba'd: he made part of it known and passed over part. This is the heart of the verse. At-Tabari explains the second clause simply: he left off telling her some of it. The commentators then give the reason, and their answers meet. As-Suddi, in al-Qurtubi, says it was out of nobility, takarruman, and the Muyassar uses the same word. As-Sa'di names two qualities, his generosity of spirit and his forbearance. Ibn Zayd, in at-Tabari, follows the words with a short comment: and he was generous, may Allah bless him and give him peace.",
+            "bn": "আররাফা বা'দাহূ ওয়া আ'রাদা আন বা'দ: তিনি তার কিছুটা জানালেন, আর কিছুটা এড়িয়ে গেলেন। আয়াতের প্রাণ এখানেই। দ্বিতীয় অংশের ব্যাখ্যা তাবারী দেন সহজ কথায়: কিছু অংশ তিনি তাঁকে আর বললেন না। কেন বললেন না, সে প্রশ্নে তাফসীরকারদের উত্তর এক জায়গায় এসে মেলে। কুরতুবীর আনা বর্ণনায় সুদ্দী বলেন, তাকাররুমান, মহত্ত্বের কারণে। মুয়াসসারও ঠিক এই শব্দটিই ব্যবহার করে। সা'দী দুটি গুণের নাম নেন: তাঁর উদারতা ও সহনশীলতা। আর তাবারীর বর্ণনায় ইবন যাইদ আয়াতাংশটির পরে ছোট্ট একটি মন্তব্য করেন: তিনি ছিলেন মহানুভব, সাল্লাল্লাহু আলাইহি ওয়া সাল্লাম।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an puts the reason in terms of her feelings. He held part of it back out of magnanimity and high morals, because laying out everything Allah had told him would have embarrassed her most profoundly. The restraint was for her sake. He knew more than he said, and a painful moment was not made more painful than it had to be. The verse does not tell us which part he mentioned and which he left. This article does not try to fill that gap, since leaving it alone was his own choice.",
+            "bn": "মাআরিফুল কুরআন কারণটা দেখে তাঁর স্ত্রীর অনুভূতির দিক থেকে। নবী ﷺ কিছু অংশ চেপে গেলেন মহানুভবতা ও উঁচু চরিত্রের কারণে। আল্লাহ তাঁকে যা জানিয়েছিলেন সবটা খুলে বললে তাঁর স্ত্রী ভীষণ লজ্জায় পড়তেন। সংযমটা ছিল তাঁরই মুখ চেয়ে। নবী ﷺ যতটা জানতেন, বলেছেন তার চেয়ে কম। একটা কষ্টের মুহূর্ত যতটুকু ভারী না হলেই নয়, তার চেয়ে ভারী হতে দেননি। কোন অংশ বললেন আর কোন অংশ ছাড়লেন, আয়াত তা জানায় না। এ লেখাও সেই ফাঁক ভরাট করতে যাচ্ছে না। কথাটা না তোলাই তো ছিল তাঁর নিজের সিদ্ধান্ত।"
+          },
+          {
+            "en": "The first verb is recited in two ways. Nearly all the reciters of the great cities, at-Tabari says, double its middle letter, 'arrafa: he let her know part. Al-Kisa'i reads it light, 'arafa, which is explained as holding her to account for part of it. At-Tabari prefers the doubled form because the reciters whose agreement counts as proof agree on it. Al-Qurtubi names Abu 'Ubayd among those who chose it, and points to the words that follow, he passed over part, as its counterpart: some he told her, and some he did not. Both are canonical recitations, and neither is called a mistake here.",
+            "bn": "প্রথম ক্রিয়াটি পড়া হয় দুইভাবে। তাবারী জানান, বড় বড় শহরের প্রায় সব কারী মাঝের হরফে তাশদীদ দিয়ে পড়েছেন আররাফা: তিনি তাঁকে কিছুটা জানালেন। কিসাঈ পড়েছেন তাশদীদ ছাড়া, আরাফা। তার ব্যাখ্যা করা হয়েছে এভাবে যে, কিছু অংশের জন্য তিনি তাঁর কাছে জবাব চেয়েছিলেন। তাবারীর পছন্দ তাশদীদের পাঠ, কারণ যেসব কারীর ঐকমত্য দলিল হিসেবে গণ্য, তাঁরা এতে একমত। কুরতুবী জানান, আবু উবাইদও সেটাই বেছে নিয়েছেন। কুরতুবী দেখান, পরের কথাটি, কিছুটা এড়িয়ে গেলেন, এরই জোড়া: কিছু তাঁকে বললেন, কিছু বললেন না। দুটোই স্বীকৃত কিরাআত, এখানে কোনোটিকেই ভুল বলা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never Pressed to the End",
+          "bn": "শেষ পর্যন্ত চেপে ধরা নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi and al-Qurtubi both carry a saying of al-Hasan on these words: \"No noble person has ever pressed a matter to its very end\" (our translation). He then cites the verse: he made part of it known and passed over part. This is al-Hasan's own remark, not a saying of the Prophet ﷺ, and it turns the verse into a measure of character. A person may have every fact, and every right to state it, and still stop early. Such stopping need not be weakness or forgetfulness. By al-Hasan's word, it is what noble people do.",
+            "bn": "এ কথার প্রসঙ্গে বাগাভী ও কুরতুবী দুজনেই হাসানের একটি উক্তি এনেছেন: \"মহৎ কোনো মানুষ কখনো কোনো বিষয় একেবারে শেষ পর্যন্ত ঘাঁটেননি\" (আমাদের অনুবাদ)। এরপর তিনি আয়াতটি তুলে ধরেন: তিনি তার কিছুটা জানালেন, আর কিছুটা এড়িয়ে গেলেন। উক্তিটি হাসানের নিজের, নবী ﷺ-এর হাদীস নয়। তবে এতে আয়াতটি হয়ে ওঠে চরিত্র মাপার এক মাপকাঠি। কারও হাতে সব তথ্য থাকতে পারে, সব বলার হকও থাকতে পারে, তবু তিনি আগেই থেমে যেতে পারেন। এই থামা মানেই দুর্বলতা বা ভুলে যাওয়া নয়। হাসানের কথায়, মহৎ মানুষ এমনই করেন।"
+          },
+          {
+            "en": "Consider, as a reflection of our own, what the Prophet ﷺ had in hand. The matter touched him personally. His information came from Allah, so there was no chance of a mistake in it. If anyone was entitled to say everything he knew, it was he, and he did not. Nor was he silent altogether: she was told that he knew. The matter was raised in part and then allowed to rest. 68:4 says of him that he is upon a great character, and the reflection there gathers what the commentators say of it. Here it can be watched in a single exchange at home.",
+            "bn": "নবী ﷺ-এর হাতে কী ছিল, একবার ভাবুন। ভাবনাটা আমাদের নিজেদের। বিষয়টা তাঁর নিজের সঙ্গে জড়িত। খবর এসেছে আল্লাহর কাছ থেকে, তাতে ভুলের কোনো সুযোগ নেই। যা জানেন সব বলার হক যদি কারও থাকে, তবে তাঁরই ছিল। তবু তিনি বলেননি। আবার একেবারে চুপও থাকেননি, তাঁর স্ত্রীকে জানিয়েছেন যে তিনি জানেন। কথাটা উঠল, কিছুটা বলা হলো, তারপর সেখানেই থেমে গেল। ৬৮:৪ আয়াত তাঁর সম্পর্কে বলে, তিনি মহান চরিত্রের উপর আছেন। সে চরিত্র নিয়ে তাফসীরকারদের কথা আছে ওই আয়াতের আলোচনায়। এখানে ঘরের একটিমাত্র কথোপকথনেই তা চোখে দেখা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Told You This?",
+          "bn": "কে জানাল আপনাকে?"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma nabba'aha bihi qalat man anba'aka hadha: when he told her of it, she said, who told you this? It is a natural question. Ibn Zayd, in at-Tabari, says she did not doubt that her companion had told him about her, and al-Qurtubi says she supposed so. As-Sa'di words her surprise differently: who told you this news, which has not gone out from us? Either way she looks for a human source, as most of us would, since people are how news usually reaches us.",
+            "bn": "ফালাম্মা নাব্বাআহা বিহী কালাত মান আম্বাআকা হাযা: নবী ﷺ যখন তাঁকে তা জানালেন, তিনি বললেন, এ কথা আপনাকে কে জানাল? খুব স্বাভাবিক প্রশ্ন। তাবারীর বর্ণনায় ইবন যাইদ বলেন, তাঁর সন্দেহই ছিল না যে সঙ্গিনীই তাঁর কথা জানিয়ে দিয়েছেন। কুরতুবী বলেন, তিনি তেমনটাই ধারণা করেছিলেন। সা'দী তাঁর বিস্ময়টা অন্যভাবে ফোটান: যে খবর আমাদের বাইরে যায়নি, তা আপনাকে কে জানাল? দুই ব্যাখ্যাতেই তিনি খুঁজছেন কোনো মানুষকে, আমরা অনেকেই যেমন খুঁজতাম। খবর তো সাধারণত মানুষের মাধ্যমেই আমাদের কাছে আসে।"
+          },
+          {
+            "en": "Qala nabba'aniya-l-'alimu-l-khabir: he said, the All-Knowing, the All-Aware told me. The answer names no person. As we read it, it also does something quiet for the companion she had in mind: if Allah told him, nobody else needed to have done so. It is truthful, and it sets no person against another. Four verbs of telling run through the verse, all from the same root: she told, he told her, who told you, He told me. Al-Qurtubi notes that the two shapes used, nabba'a and anba'a, are two forms current among the Arabs. The last telling in the row is Allah's.",
+            "bn": "কালা নাব্বাআনিয়াল আলীমুল খাবীর: তিনি বললেন, আমাকে জানিয়েছেন সর্বজ্ঞ, সব খবর যিনি রাখেন। উত্তরে কোনো মানুষের নাম নেই। আমাদের পাঠে, যে সঙ্গিনীর কথা তাঁর মনে এসেছিল, উত্তরটা নীরবে তাঁরও উপকার করে: আল্লাহ যদি জানিয়ে থাকেন, তবে আর কারও জানানোর দরকারই পড়ে না। কথাটা সত্য, আর তা একজনকে আরেকজনের বিরুদ্ধে দাঁড় করায় না। গোটা আয়াতে জানানোর ক্রিয়া এসেছে চারটি, সব একই ধাতু থেকে: তিনি জানালেন, নবী তাঁকে জানালেন, আপনাকে কে জানাল, আমাকে জানিয়েছেন আল্লাহ। কুরতুবী বলেন, এখানে ব্যবহৃত দুটি রূপ, নাব্বাআ ও আম্বাআ, দুটোই আরবদের ভাষায় চালু। সারির শেষ জানানোটি আল্লাহর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Whom Nothing Is Hidden",
+          "bn": "যাঁর কাছে কিছুই গোপন নয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari unfolds the two names. Al-'Alim is the One Who knows the secrets of His servants and what their hearts keep. Al-Khabir is the One aware of their affairs, from Whom nothing is hidden. As-Sa'di ends his comment in the same place: He knows the secret and what is more hidden still, which is the wording of 20:7. More on al-Khabir can be found in the reflection on 67:14. Both names suit the scene. The verse is about a word whispered, passed on and brought to light, and it closes on the One to Whom it had never been a secret.",
+            "bn": "নাম দুটি তাবারী খুলে বলেন। আল-আলীম তিনি, যিনি বান্দাদের গোপন কথা আর অন্তরে লুকিয়ে রাখা বিষয় জানেন। আল-খাবীর তিনি, যিনি তাদের সব ব্যাপারের খবর রাখেন, যাঁর কাছে কিছুই গোপন থাকে না। সা'দীর কথাও শেষ হয় একই জায়গায়: তিনি গোপন কথা জানেন, তার চেয়েও গোপন যা, তাও জানেন। এ ভাষা ২০:৭ আয়াতের। আল-খাবীর নামটি নিয়ে আরও কথা আছে ৬৭:১৪ আয়াতের আলোচনায়। দৃশ্যটির সঙ্গে দুটি নামই মানায়। আয়াতজুড়ে আছে ফিসফিস করে বলা একটি কথা, যা একজন থেকে আরেকজনে গেল, তারপর প্রকাশ পেল। আর আয়াত শেষ হলো তাঁর নামে, যাঁর কাছে তা কখনো গোপনই ছিল না।"
+          },
+          {
+            "en": "The same two qualities stand side by side in three other verses, 4:35, 31:34 and 49:13, there without the definite article. The last of them touches our theme, though the link is our own. It says that the noblest of people in Allah's sight, akramakum, is the most mindful of Him, and then calls Him Knowing, Aware. The word shares a root with karim, the noble person of al-Hasan's saying. Who is truly noble is for Him to know. Nothing we repeat escapes Him, and nothing we quietly overlook for someone's sake escapes Him either.",
+            "bn": "এ দুটি গুণ পাশাপাশি এসেছে আরও তিনটি আয়াতে: ৪:৩৫, ৩১:৩৪ ও ৪৯:১৩। সেখানে শব্দ দুটির আগে নির্দিষ্টতার আলিফ-লাম নেই। শেষেরটি আমাদের প্রসঙ্গ ছুঁয়ে যায়, তবে যোগসূত্রটা আমাদের নিজেদের। ৪৯:১৩ বলে, মানুষের মধ্যে আল্লাহর কাছে সবচেয়ে সম্মানিত, আকরামাকুম, তিনিই, যিনি সবচেয়ে বেশি তাকওয়া রাখেন। তারপর আয়াত আল্লাহকে বলে সর্বজ্ঞ, সব বিষয়ে অবহিত। হাসানের উক্তিতে মহৎ মানুষের জন্য যে কারীম শব্দটি আছে, তার ধাতুও একই। কে সত্যিই মহৎ, তা আল্লাহই জানেন। আমরা যা অন্যের কানে তুলি, তা তাঁর অগোচর নয়। কারও মুখ চেয়ে নীরবে যা ছেড়ে দিই, তাও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Honour Kept on Every Side",
+          "bn": "সবার সম্মান অটুট রেখে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The wives of the Prophet ﷺ are the Mothers of the Believers (33:6), and this verse takes nothing away from that. It describes what it describes: a moment in his home, told so that believers may learn from it. It licenses no contempt for any of his wives, no gossip about his household, and no use of the verse against wives, against women in general, or against any living person. A reader who comes away thinking less of any of them has missed the conduct the commentators praise here, which is his restraint.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। নবী ﷺ-এর স্ত্রীগণ মু'মিনদের মা (৩৩:৬), আর এ আয়াত সেই মর্যাদা থেকে কিছুই কমায় না। আয়াত যা বর্ণনা করে, তা-ই বর্ণনা করে: তাঁর ঘরের একটি মুহূর্ত, যা বলা হয়েছে মু'মিনদের শেখার জন্য। তাঁর কোনো স্ত্রীর প্রতি অবজ্ঞা, তাঁর পরিবার নিয়ে কানাকানি, কিংবা স্ত্রীদের, সাধারণভাবে নারীদের বা জীবিত কোনো মানুষের বিরুদ্ধে আয়াতটির ব্যবহার, এর কোনোটিরই অনুমতি এখানে নেই। পড়া শেষে তাঁদের কাউকে যদি কারও চোখে ছোট লাগে, তবে আসল জিনিসটাই তার নজর এড়িয়ে গেছে। তাফসীরকারেরা এখানে যে আচরণের প্রশংসা করেন, তা হলো নবী ﷺ-এর সংযম।"
+          },
+          {
+            "en": "Two things are left for the reader. A word given in confidence is a trust for whoever receives it, man or woman, however small it looks. And correction need not empty out everything we know: say enough to be honest, then let the rest pass. That has a limit, as we see it. What the Prophet ﷺ passed over here concerned himself. Overlooking a hurt done to us can be generosity; staying quiet while another is being harmed is a different matter, and this verse is no argument for it. Before the next hard conversation, we can ask how much of what we know the other person needs to hear.",
+            "bn": "পাঠকের ভাগে থাকে দুটি জিনিস। বিশ্বাস করে বলা কথা আমানত। যাঁকে বলা হলো তিনি নারী হোন বা পুরুষ, বিষয়টা ছোট মনে হলেও, তা আমানতই থাকে। আর কাউকে শোধরাতে গিয়ে যা জানি সব উজাড় করে দিতে হয় না। সততার জন্য যতটুকু দরকার ততটুকু বলে বাকিটা ছেড়ে দেওয়া যায়। তবে আমাদের বুঝে এর একটা সীমা আছে। নবী ﷺ এখানে যা এড়িয়ে গেছেন, তা ছিল তাঁর নিজের ব্যাপার। নিজের পাওয়া কষ্ট উপেক্ষা করা উদারতা হতে পারে। কিন্তু অন্য কারও ক্ষতি হচ্ছে দেখেও চুপ থাকা আলাদা কথা, এ আয়াত তার পক্ষে কোনো দলিল নয়। পরের কঠিন আলাপটার আগে নিজেকে জিজ্ঞেস করা যায়: আমি যা জানি, তার কতটুকু শোনা এ মানুষটির সত্যিই দরকার?"
+          }
+        ]
+      }
+    ]
+  },
   "66:4": {
     "sections": [
       {
