@@ -63713,6 +63713,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Notice the favours you can see and remember the ones you cannot. Thank Allah by loving Him and using His gifts to obey Him, and never argue about Him without knowledge.",
     "lessonBn": "যে নিয়ামত চোখে পড়ে তা খেয়াল করুন, যা চোখে পড়ে না তাও মনে রাখুন। আল্লাহকে ভালোবেসে, তাঁর দেওয়া জিনিস তাঁর আনুগত্যে লাগিয়ে শুকরিয়া আদায় করুন, আর না জেনে তাঁকে নিয়ে কখনো তর্ক করবেন না।"
+  },
+  "16:52": {
+    "reflectionEn": "Everything in the heavens and the earth is His: He made it, He feeds it, He keeps it alive. So the obedience that never runs out is His as well. Everyone else I have obeyed will lose that hold one day. The teacher retires, the ruler dies, the friend whose opinion weighed so much moves away. Then the verse turns to me with a question that stings: is it other than Allah that you fear? My fear is usually quieter than that sounds. I worry that an honest word will cost me a sale, or a prayer on time will cost me a chance, as though keeping faith with Him could empty my hands. But who filled them? What could anyone take from me that He did not first give?",
+    "reflectionBn": "আসমান ও জমিনে যা আছে সব তাঁরই। তিনিই বানিয়েছেন, তিনিই খাওয়ান, তিনিই বাঁচিয়ে রাখেন। তাই যে আনুগত্য কোনো দিন ফুরায় না, সেটাও তাঁরই। আর যাদের কথা আমি মেনে চলেছি, একদিন তাদের সবার জোর শেষ হবে। শিক্ষক অবসরে যাবেন, শাসক মারা যাবেন, যে বন্ধুর মতামতের এত ওজন ছিল সে দূরে চলে যাবে। তারপর আয়াতটা আমার দিকে ফিরে এমন প্রশ্ন করে, যা গায়ে লাগে: তবে কি তোমরা আল্লাহ ছাড়া অন্য কাউকে ভয় করো? আমার ভয় সাধারণত এত জোরে কথা বলে না। মনে হয়, সত্যি কথাটা বললে বিক্রিটা হবে না, সময়মতো নামাজে গেলে সুযোগটা হাতছাড়া হবে। যেন তাঁর প্রতি বিশ্বস্ত থাকলে আমার হাত খালি হয়ে যাবে। কিন্তু এ হাত ভরেছে কে? তিনি আগে দেননি, এমন কী আছে যা কেউ আমার কাছ থেকে কেড়ে নিতে পারে?",
+    "pointsEn": [
+      "What am I afraid of losing if I obey Allah fully in the matter in front of me now?",
+      "Whose approval have I been working for that will not matter at all in twenty years?",
+      "On the days when worship feels heavy, do I treat my tiredness as an excuse or bring it with me to the prayer?",
+      "When did I last keep quiet about the truth because it might cost me money or a chance?",
+      "Which thing I am guarding so anxiously did I first receive from Allah without asking?"
+    ],
+    "pointsBn": [
+      "এখন আমার সামনে যে বিষয়টা আছে, তাতে আল্লাহর কথা পুরোপুরি মানলে আমি কী হারানোর ভয় পাচ্ছি?",
+      "কার খুশির জন্য আমি এত খাটছি, বিশ বছর পরে যার কোনো দামই থাকবে না?",
+      "যেদিন ইবাদত ভারী লাগে, সেদিন ক্লান্তিকে কি অজুহাত বানাই, নাকি ক্লান্তি নিয়েই নামাজে দাঁড়াই?",
+      "টাকা বা সুযোগ হারানোর ভয়ে শেষ কবে আমি সত্য কথাটা চেপে গেছি?",
+      "যে জিনিসটা এত দুশ্চিন্তায় আগলে রাখছি, তার কোনটা আল্লাহ আমাকে না চাইতেই দিয়েছিলেন?"
+    ],
+    "lessonEn": "Obey Allah on easy days and tired ones alike, and do not fear that being faithful to Him will cost you what only He gives.",
+    "lessonBn": "সহজ দিনে হোক বা ক্লান্ত দিনে, আল্লাহর আনুগত্য ধরে রাখুন। তাঁর প্রতি বিশ্বস্ত থাকলে এমন কিছু হারাবেন, এ ভয় করবেন না, যা কেবল তিনিই দেন।"
   }
 };
 

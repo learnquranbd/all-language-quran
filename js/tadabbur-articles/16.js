@@ -4671,6 +4671,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:52": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Reason Behind 'Fear Me'",
+          "bn": "'আমাকে ভয় করো', কিন্তু কেন"
+        },
+        "p": [
+          {
+            "en": "Wa lahu ma fi-s-samawati wa-l-ard, wa lahu-d-dinu wasiba, a-fa-ghayra-llahi tattaqun: and His is what is in the heavens and the earth, and His is the din, constantly; is it then other than Allah that you fear? These are eleven Arabic words in three clauses. The verse before, 16:51, ended on a command: fear Me. This verse supplies the ground for that command and then hands it back as a question. After it, 16:53 turns to every favour the listener has.",
+            "bn": "ওয়া লাহু মা ফিস সামাওয়াতি ওয়াল আরদ, ওয়া লাহুদ দীনু ওয়াসিবা, আফাগাইরাল্লাহি তাত্তাকূন: আসমান ও জমিনে যা আছে সব তাঁরই, আর দ্বীনও তাঁরই, সব সময়। তবে কি তোমরা আল্লাহ ছাড়া অন্য কাউকে ভয় করো? আরবিতে ১১টি শব্দ, তিনটি বাক্যাংশ। আগের আয়াত ১৬:৫১ থেমেছিল এক হুকুমে: আমাকেই ভয় করো। এ আয়াত সেই হুকুমের ভিত্তিটা জানায়, তারপর হুকুমটাকেই প্রশ্ন করে শ্রোতার হাতে ফিরিয়ে দেয়। এর পরে ১৬:৫৩ কথা তোলে শ্রোতার পাওয়া প্রতিটি নিয়ামত নিয়ে।"
+          },
+          {
+            "en": "Two of the three clauses open with the same small word, lahu, His. First, what exists is His: the heavens, the earth and whatever they hold. Then, what is owed is His: the din. At-Tabari and al-Muyassar explain the two in that order, ownership and then obedience. A listener who grants the first clause has already been given the reason for the second, and the third asks why anyone would go on living as though neither were true.",
+            "bn": "তিনটি বাক্যাংশের দুটিই শুরু হয় একই ছোট্ট শব্দে: লাহু, তাঁরই। প্রথমে যা কিছু আছে তা তাঁর: আসমান, জমিন আর এদের ভেতরের সবকিছু। তারপর যা পাওনা তা-ও তাঁর: দ্বীন। তাবারী আর মুয়াসসার এ ক্রমেই ব্যাখ্যা করেন, আগে মালিকানা, পরে আনুগত্য। প্রথম কথাটা যে মেনে নিল, দ্বিতীয় কথার কারণ সে হাতে পেয়ে গেছে। তৃতীয় বাক্যাংশ জিজ্ঞেস করে, তাহলে মানুষ এমনভাবে চলে কেন, যেন দুটির কোনোটাই সত্য নয়?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made, Fed and Held",
+          "bn": "সৃষ্টি তাঁর, রিযিকও তাঁর"
+        },
+        "p": [
+          {
+            "en": "At-Tabari begins with ownership. To Allah belongs the dominion of whatever is in the heavens and the earth, and He has no partner in any of it. Then he names what stands behind the claim: it is He who created them and He who provides for them, and in His hand are their life and their death. People call a thing their own because they bought it or inherited it. What at-Tabari describes reaches from a creature's beginning, through every meal, to its end, and no other owner can say as much.",
+            "bn": "তাবারী শুরু করেন মালিকানা দিয়ে। আসমান ও জমিনে যা আছে তার রাজত্ব আল্লাহর, এর কোনো কিছুতেই তাঁর শরীক নেই। এরপর তিনি বলেন এ দাবির পেছনে কী আছে: তিনিই তাদের সৃষ্টি করেছেন, তিনিই তাদের রিযিক দেন, আর তাঁরই হাতে তাদের জীবন ও মৃত্যু। মানুষ কোনো জিনিসকে নিজের বলে, কারণ সে তা কিনেছে বা উত্তরাধিকারে পেয়েছে। তাবারী যে মালিকানার কথা বলছেন তা সৃষ্টির শুরু থেকে প্রতি বেলার খাবার হয়ে শেষ নিঃশ্বাস পর্যন্ত ছড়ানো। আর কোনো মালিক এতখানি দাবি করতে পারে না।"
+          },
+          {
+            "en": "Al-Muyassar puts it briefly: all of it is His as creation, as dominion and as servants. The last word matters for what comes next. What fills the heavens and the earth is more than property, in the way a field is property; it is made up of servants, and a servant has someone to obey. So the gloss already leans towards the next clause.",
+            "bn": "মুয়াসসার কথাটা বলে খুব সংক্ষেপে: সবই তাঁর, সৃষ্টি হিসেবে, রাজত্ব হিসেবে আর বান্দা হিসেবে। পরের কথার জন্য শেষ শব্দটাই জরুরি। আসমান-জমিন ভরে যা আছে তা জমিজমার মতো নিছক সম্পত্তি নয়। তারা বান্দা, আর বান্দার তো কারও কথা মেনে চলার থাকে। ব্যাখ্যাটা তাই আগেভাগেই পরের বাক্যাংশের দিকে ঝুঁকে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Obedience With Nothing Mixed In",
+          "bn": "ভেজাল ছাড়া আনুগত্য"
+        },
+        "p": [
+          {
+            "en": "Din is often rendered as religion. The commentators fill it in with two plainer words. Al-Qurtubi and al-Baghawi both gloss it as obedience and sincerity, and at-Tabari paraphrases the clause with the same pair. Mujahid, whose view at-Tabari carries by more than one chain, gives only the second: the din here is sincerity. On these readings the clause asks two things of a life: whom does it obey, and is that obedience kept unmixed?",
+            "bn": "দ্বীন শব্দের চেনা অনুবাদ ধর্ম। তাফসীরকারেরা একে ভরে দেন আরও সোজা দুটি শব্দে। কুরতুবী ও বাগাভী দুজনেই বলেন, দ্বীন মানে আনুগত্য ও ইখলাস। তাবারীও বাক্যাংশটা বোঝান এ জোড়া দিয়েই। মুজাহিদের মত তিনি একাধিক সনদে এনেছেন, সেখানে আছে শুধু দ্বিতীয়টি: এখানে দ্বীন মানে ইখলাস। এভাবে পড়লে বাক্যাংশটা একটা জীবনকে দুটি প্রশ্ন করে। সে কার কথা মানে? আর সেই মানার ভেতরে অন্য কিছু মিশে আছে কি না?"
+          },
+          {
+            "en": "As-Sa'di describes the same thing as a condition a person lives in. The din, worship and humility, at all times, belong to Allah alone; it is for the creatures to make it purely His, and to take on the colour of their servitude to Him. His verb, yansabighu, pictures something soaking up a dye. A dyed cloth keeps its colour when it is folded away and when it is worn in the street. Read with that picture, the clause is not satisfied by an hour of worship that leaves the rest of the day untouched.",
+            "bn": "সা'দী একই কথা বলেন মানুষের গোটা হাল হিসেবে। দ্বীন, ইবাদত আর বিনয়, সব সময়ে, কেবল আল্লাহরই। সৃষ্টির দায়িত্ব তা খাঁটিভাবে তাঁর জন্য করা, আর তাঁর বন্দেগির রঙে রঙিন হয়ে ওঠা। তাঁর ব্যবহার করা ক্রিয়া ইয়ানসাবিগু, যেন কোনো জিনিস রং শুষে নিচ্ছে। রাঙানো কাপড় ভাঁজ করে তুলে রাখলেও তার রং থাকে, গায়ে দিয়ে রাস্তায় বেরোলেও থাকে। এ ছবি মাথায় রেখে পড়লে বোঝা যায়, এক ঘণ্টার ইবাদত যদি দিনের বাকিটা ছুঁয়েও না যায়, এ বাক্যাংশের দাবি তাতে মেটে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Wasiban Rests On",
+          "bn": "ওয়াসিবান শব্দের দলিল"
+        },
+        "p": [
+          {
+            "en": "The word that draws the most comment is wasiban. At-Tabari paraphrases it with three adjectives together: lasting, firm and binding. He then sets out the early voices. For lasting he cites Ibn 'Abbas (RA), 'Ikrima, Mujahid, ad-Dahhak, Qatada and Ibn Zayd, and al-Qurtubi names al-Hasan as well. Others, he says, took it in this place as binding, and that too comes from Ibn 'Abbas (RA), through 'Ikrima. The reflection on 16:53 lists such glosses in brief. What follows here is what the commentators rest them on.",
+            "bn": "সবচেয়ে বেশি আলোচনা হয়েছে ওয়াসিবান শব্দ নিয়ে। তাবারী এর ব্যাখ্যায় তিনটি বিশেষণ একসঙ্গে আনেন: স্থায়ী, অটল ও অপরিহার্য। তারপর তিনি আগের যুগের মতগুলো সাজান। স্থায়ী অর্থে আছেন ইবন আব্বাস (রাঃ), ইকরিমা, মুজাহিদ, দাহহাক, কাতাদা ও ইবন যাইদ। কুরতুবী এ দলে আল-হাসানের নামও দেন। তাবারী জানান, অন্যরা এখানে এর অর্থ নিয়েছেন অপরিহার্য, আর সেটাও এসেছে ইবন আব্বাস (রাঃ) থেকেই, ইকরিমার সূত্রে। ১৬:৫৩ আয়াতের আলোচনায় এসব অর্থ সংক্ষেপে আছে। এখানে দেখা যাক, তাফসীরকারেরা কিসের উপর ভর করে এগুলো বলেন।"
+          },
+          {
+            "en": "For lasting, the support is the Qur'an's own usage. Do you not see, says Qatada, that He says 'adhabun wasib, meaning lasting? The phrase stands in 37:9, a verse number this page supplies. Al-Qurtubi cites the same words and adds how the verb is used of people: it is said of a man who keeps at a matter steadily. He and at-Tabari both quote the poet ad-Du'ali, who wants no praise that stays a little while at the price of blame that stays for all time.",
+            "bn": "স্থায়ী অর্থের দলিল কুরআনের নিজের ব্যবহার। কাতাদা বলেন, দেখো না, তিনি বলেন আযাবুন ওয়াসিব, অর্থাৎ স্থায়ী আযাব? কথাটা আছে ৩৭:৯ আয়াতে; আয়াতের নম্বরটা এই আলোচনার যোগ করা। কুরতুবীও একই শব্দগুলো আনেন, আর যোগ করেন মানুষের বেলায় ক্রিয়াটা কীভাবে চলে: যে লোক কোনো কাজে একটানা লেগে থাকে, তার জন্য। তিনি ও তাবারী দুজনেই কবি দুআলীর একটি পঙ্‌ক্তি আনেন। কবি এমন প্রশংসা চান না যা অল্প দিন টেকে, অথচ যার দাম চিরকালের নিন্দা।"
+          },
+          {
+            "en": "For binding, al-Qurtubi's own summary shows how near the two senses stand: obedience to Allah, he writes, is obligatory for ever. Lasting speaks of how long, binding of how firmly. He also reports a third sense, pure, from al-Farra' and al-Kalbi, though a few lines earlier he has given al-Farra' for lasting. Ibn Kathir gives Mujahid for lasting and for pure, while in at-Tabari Mujahid's sincerity explains the word din and his gloss on wasiban is lasting. The commentators leave these readings side by side, and so does this page.",
+            "bn": "অপরিহার্য আর স্থায়ী, দুই অর্থ কত কাছাকাছি, কুরতুবীর নিজের সারকথাতেই তা ধরা পড়ে: আল্লাহর আনুগত্য চিরকালের জন্য ওয়াজিব। স্থায়ী বলে কত দিন, অপরিহার্য বলে কত জোরালো। তিনি তৃতীয় একটি অর্থও আনেন, খাঁটি, আল-ফাররা ও কালবী থেকে। অথচ কয়েক লাইন আগে আল-ফাররার নামেই তিনি স্থায়ী অর্থটি দিয়েছেন। ইবন কাসীর মুজাহিদের নামে স্থায়ী আর খাঁটি, দুটি অর্থই আনেন। তাবারীতে কিন্তু মুজাহিদের ইখলাস কথাটা দ্বীন শব্দের ব্যাখ্যা, আর ওয়াসিবান সম্পর্কে তাঁর কথা হলো স্থায়ী। তাফসীরকারেরা অর্থগুলো পাশাপাশি রেখে দেন, এখানেও তা-ই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Owed Even in Weariness",
+          "bn": "ক্লান্ত হলেও পাওনা থাকে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records one more reading, under the words it is said. It takes the word from wasab, fatigue and exhaustion, so that the sense becomes: obedience to Allah is due even if the servant grows tired in it. He supports it with a line of poetry about a man who does not clutch his leg from weariness or fatigue. At-Tabari knows this word too, and quotes a version of the same line, but he keeps it apart. That form, he says, is used of pain, when a man is worn out and weary. For the verse he stays with lasting, firm and binding.",
+            "bn": "কুরতুবী আরও একটি পাঠ আনেন, 'বলা হয়' কথাটি দিয়ে। এতে শব্দটি আসে ওয়াসাব থেকে, যার অর্থ ক্লান্তি ও অবসাদ। তখন মানে দাঁড়ায়: আল্লাহর আনুগত্য ওয়াজিব, বান্দা তাতে ক্লান্ত হয়ে পড়লেও। সমর্থনে তিনি একটি কবিতার পঙ্‌ক্তি আনেন, এমন এক লোককে নিয়ে যে ক্লান্তি বা অবসাদে নিজের পা চেপে ধরে না। তাবারীও শব্দটা চেনেন, একই পঙ্‌ক্তির আরেকটি রূপও আনেন, তবে তিনি একে আলাদা রাখেন। তাঁর কথায়, ওই রূপটা চলে ব্যথার বেলায়, মানুষ যখন কাহিল ও অবসন্ন হয়ে পড়ে। আয়াতের জন্য তিনি থাকেন স্থায়ী, অটল ও অপরিহার্য অর্থেই।"
+          },
+          {
+            "en": "Whether or not the word carries that sense here, the thought describes something every worshipper meets. Some mornings the prayer is easy, and some nights standing up for it costs a great deal. On the reading al-Qurtubi reports, tiredness does not cancel what is owed, and feeling it is no sign that the worship has gone wrong. The One to whom it is due is the same on both days. This is reflection and not a ruling on what an ill or exhausted person must do. Beside it this page sets a verse of its own choosing, 2:286: Allah does not burden a soul beyond what it can bear.",
+            "bn": "শব্দটা এখানে এ অর্থ বহন করুক বা না করুক, কথাটা প্রতিটি ইবাদতকারীর চেনা। কোনো কোনো সকালে নামাজ সহজ লাগে, আবার কোনো রাতে উঠে দাঁড়াতেই অনেক কষ্ট হয়। কুরতুবীর আনা এ পাঠে ক্লান্তি পাওনাটাকে মুছে দেয় না। আর ক্লান্ত লাগছে মানেই ইবাদতে গলদ আছে, এমনও নয়। যাঁর পাওনা, দুই দিনেই তিনি একই আছেন। এটা চিন্তার কথা, অসুস্থ বা অবসন্ন মানুষের কী করণীয় তার ফতোয়া নয়। এর পাশে এই আলোচনা নিজে থেকে একটি আয়াত রাখছে, ২:২৮৬: আল্লাহ কারও উপর তার সাধ্যের বেশি বোঝা চাপান না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Other Obedience Ends",
+          "bn": "আর সব আনুগত্য একদিন ফুরায়"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi draws from lasting a thought the others do not spell out. It means, he writes, that there is no one to whom people submit and whom they obey but that this is cut off from him, by passing away or by ruin, except Allah; obedience to Him lasts and is not cut off. The sentence covers anyone who has ever been obeyed, and it needs no tyrant to make its point. A just governor, a loved father, a respected teacher: for each there comes a day after which no one is waiting for his word.",
+            "bn": "স্থায়ী অর্থ থেকে বাগাভী এমন একটা কথা বের করেন, যা অন্যরা খুলে বলেননি। তিনি লেখেন, এর মানে, মানুষ যার কাছেই নত হোক আর যাকেই মেনে চলুক, একদিন তার সেই পাওনা কেটে যায়, বিদায়ে বা ধ্বংসে। ব্যতিক্রম শুধু আল্লাহ। তাঁর আনুগত্য চলতেই থাকে, কখনো ছিন্ন হয় না। যাকেই কোনো দিন মানা হয়েছে, সবাই এ কথার ভেতরে পড়ে। এর জন্য কোনো জালিমের উদাহরণ লাগে না। ন্যায়পরায়ণ শাসক, প্রিয় বাবা, শ্রদ্ধেয় শিক্ষক: সবারই এমন একটা দিন আসে, যার পরে তাঁর কথার অপেক্ষায় আর কেউ থাকে না।"
+          },
+          {
+            "en": "Qatada, in at-Tabari, gives the other half. After glossing the word as lasting he adds a reason: Allah has left nothing of His creation that does not serve Him, willingly or unwillingly. Ibn Kathir reads the clause as worship due to Him alone from whoever is in the heavens and on earth, and brings 3:83, which has the same pair, willingly and unwillingly. On Qatada's reasoning, the obedience that never lapses is already being given by the whole creation. This page adds a link of its own: 16:48 and 16:49 had just shown the shadows, the creatures and the angels bowing.",
+            "bn": "অন্য দিকটা আসে কাতাদার কথায়, তাবারীর বর্ণনায়। শব্দের অর্থ স্থায়ী বলে তিনি কারণও জুড়ে দেন: আল্লাহ তাঁর সৃষ্টির এমন কিছুই বাকি রাখেননি যা তাঁর ইবাদত করে না, ইচ্ছায় হোক বা অনিচ্ছায়। ইবন কাসীর বাক্যাংশটা পড়েন এভাবে: আসমান ও জমিনে যারা আছে, সবার ইবাদত একা তাঁরই প্রাপ্য। সঙ্গে আনেন ৩:৮৩, যেখানে একই জোড়া আছে, ইচ্ছায় ও অনিচ্ছায়। কাতাদার যুক্তিতে, যে আনুগত্যে কখনো ছেদ পড়ে না, গোটা সৃষ্টি তা আগে থেকেই দিয়ে চলেছে। এই আলোচনা নিজে থেকে একটা যোগ দেখায়: ১৬:৪৮ ও ১৬:৪৯ একটু আগেই দেখিয়েছে, ছায়া, প্রাণী আর ফেরেশতারা সিজদায় নত।"
+          },
+          {
+            "en": "This is where Ibn Kathir's remark, reported in the reflection on 16:53, begins to matter in practice. On the view of Ibn 'Abbas (RA) and 'Ikrima the clause states what is the case; on Mujahid's it makes a demand, and Ibn Kathir sets 39:3 beside it, that the pure din is for Allah. If it states, then obedience to Him is something I already live inside, and what is left to me is to join it gladly. If it demands, then that gladness is the very thing being asked for.",
+            "bn": "ইবন কাসীরের যে মন্তব্যের কথা ১৬:৫৩ আয়াতের আলোচনায় আছে, এখানে এসে তার কাজ বোঝা যায়। ইবন আব্বাস (রাঃ) ও ইকরিমার মত অনুযায়ী বাক্যাংশটা জানায় বাস্তবে কী আছে। মুজাহিদের মত অনুযায়ী এটা একটা দাবি, আর ইবন কাসীর এর পাশে রাখেন ৩৯:৩: খাঁটি দ্বীন আল্লাহরই জন্য। যদি এটা খবর হয়, তাহলে তাঁর আনুগত্যের ভেতরেই আমার বাস, আমার কাজ শুধু খুশিমনে তাতে শামিল হওয়া। আর যদি দাবি হয়, তাহলে ওই খুশিমনটাই আমার কাছে চাওয়া হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Answer Already Given",
+          "bn": "উত্তর জানা, তবু প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Then the verse turns to face its hearers: a-fa-ghayra-llahi tattaqun, is it then other than Allah that you fear? Al-Baghawi glosses the verb as fearing, and calls the form a question by way of rebuke. Al-Qurtubi puts it as a plain sentence: you ought not to fear other than Allah. Al-Muyassar asks it over again: does it befit you to fear other than Allah and to worship it? None of them hears a request for information. The two clauses before have already given the answer.",
+            "bn": "এবার আয়াত শ্রোতাদের মুখোমুখি হয়: আফাগাইরাল্লাহি তাত্তাকূন, তবে কি তোমরা আল্লাহ ছাড়া অন্য কাউকে ভয় করো? বাগাভী বলেন, ক্রিয়াটার অর্থ ভয় করা, আর প্রশ্নটা তিরস্কারের। কুরতুবী একে সোজা বাক্যে বলে দেন: আল্লাহ ছাড়া অন্যকে ভয় করা তোমাদের উচিত নয়। মুয়াসসার প্রশ্নটাই আবার করে: আল্লাহ ছাড়া অন্যকে ভয় করা আর তার ইবাদত করা কি তোমাদের মানায়? কেউই মনে করেননি যে এখানে কিছু জানতে চাওয়া হচ্ছে। উত্তরটা আগের দুই বাক্যাংশই দিয়ে রেখেছে।"
+          },
+          {
+            "en": "At-Tabari hears something more particular. Is it other than Allah that you fear, people, he paraphrases, dreading that it will strip you of Allah's favour upon you because you made your worship purely your Lord's and kept your obedience for Him alone, when you have no one to benefit you but Him? The fear he describes is a fear of what devotion will cost. At-Tabari's last words meet that worry: no one else was ever the source of the benefit.",
+            "bn": "তাবারী এতে আরও নির্দিষ্ট একটা কথা শোনেন। তাঁর ব্যাখ্যায় প্রশ্নটা এ রকম: হে মানুষ, তোমরা কি আল্লাহ ছাড়া অন্য কাউকে ভয় করছ? ভাবছ, রবের ইবাদত খাঁটি করেছ আর আনুগত্য একা তাঁর জন্য রেখেছ বলে সে তোমাদের থেকে আল্লাহর নিয়ামত কেড়ে নেবে? অথচ তিনি ছাড়া তোমাদের উপকার করার কেউ নেই। এ ভয় আসলে দ্বীনদারির দাম দেওয়ার ভয়। তাবারীর শেষ কথাটা এ দুশ্চিন্তারই জবাব: উপকারটা তো অন্য কারও কাছ থেকে কোনো দিন আসেইনি।"
+          },
+          {
+            "en": "As-Sa'di answers the same fear by naming everyone who might be its object. Whether they are of the people of the earth or of the people of the heavens, he says, they hold neither harm nor benefit for you. The high are included with the low. His words also send the reader back to the opening clause, which spoke of the heavens and the earth together. Whoever I am afraid of is somewhere in those two, and the verse began by saying whose they are.",
+            "bn": "সা'দী এ ভয়ের জবাব দেন যাকে যাকে ভয় করা যেতে পারে তাদের সবাইকে গুনে। তিনি বলেন, জমিনের বাসিন্দা হোক বা আসমানের, তারা তোমাদের ক্ষতি বা উপকার কোনোটারই মালিক নয়। ছোটদের সঙ্গে বড়রাও এর ভেতরে পড়ে যায়। তাঁর কথাটা পাঠককে আবার আয়াতের শুরুতে নিয়ে যায়, যেখানে আসমান ও জমিনের কথা একসঙ্গে এসেছিল। আমি যাকেই ভয় করি, সে এ দুইয়ের কোথাও না কোথাও আছে। আর এ দুই কার, আয়াত তো সেটা বলেই শুরু হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What I Expect Faithfulness to Cost",
+          "bn": "বিশ্বস্ত থাকার যে দাম ভাবি"
+        },
+        "p": [
+          {
+            "en": "What follows is reflection. A shopkeeper tells a customer about the fault in the goods, or pulls down the shutter when the prayer is called, and feels a small pinch: will this leave me with less? That pinch is a near relative of the fear at-Tabari describes. The verse makes no promise here that the honest sale will be the larger one by evening. It asks something else. Who gave the stock, the customer and the day, and can anyone he is wary of take away what Allah has given?",
+            "bn": "এরপরের কথাগুলো ভাবনা। এক দোকানদার ক্রেতাকে মালের খুঁতটা দেখিয়ে দেন, কিংবা আযান শুনে শাটার নামান। আর বুকের ভেতর ছোট্ট একটা খোঁচা লাগে: এতে আমার কম পড়ে যাবে না তো? তাবারী যে ভয়ের কথা বলেছেন, এ খোঁচা তারই কাছের আত্মীয়। সৎ থাকলে সন্ধ্যায় হিসাবে বেশি টাকা জমবে, আয়াত এখানে এমন কথা দেয় না। তার প্রশ্ন অন্য জায়গায়। এ মাল, এ ক্রেতা, এ দিনটা দিল কে? আর যার ভয় তিনি পাচ্ছেন, সে কি আল্লাহর দেওয়া জিনিস কেড়ে নিতে পারে?"
+          },
+          {
+            "en": "Al-Baghawi's sentence can be carried into the same moment. Whoever's displeasure I am guarding against holds that place for a while and then loses it, and I will still be answerable to Allah, whose claim did not lapse. So before a choice that frightens me, I can name what I think I will lose, and then say over it the first words of the verse: His is what is in the heavens and the earth. The loss may still come. But I will have stopped treating someone else as its owner.",
+            "bn": "বাগাভীর কথাটাও এ মুহূর্তে সঙ্গে রাখা যায়। যার অসন্তুষ্টি থেকে আমি গা বাঁচাচ্ছি, তার সে জায়গা কিছুদিনের, তারপর তা হাতছাড়া হবে। আর আল্লাহর পাওনা কখনো ফুরায় না, তাঁর কাছে আমার জবাবদিহি থেকেই যাবে। তাই কোনো সিদ্ধান্ত নিতে ভয় লাগলে আগে নাম ধরে বলি, কী হারাব ভাবছি। তারপর তার উপর আয়াতের প্রথম কথাটা পড়ি: আসমান ও জমিনে যা আছে সব তাঁরই। ক্ষতিটা হয়তো তবু আসবে। কিন্তু অন্য কাউকে তার মালিক ভাবা আমি ছেড়ে দিয়েছি।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith or an occasion of revelation to this verse, so none is given. Ma'arif al-Qur'an, in its section on 16:47 to 16:56, does not comment on it. Read beside 16:51 and 16:54, a link this page makes itself, the question is put to people who took other gods beside Allah. The verse describes what the text describes and licenses nothing against any living person or community, and it is no measure for judging what someone else is afraid of.",
+            "bn": "এখানে দেখা তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস বা নাযিলের উপলক্ষ জোড়েনি, তাই এখানেও কিছু দেওয়া হলো না। মাআরিফুল কুরআন ১৬:৪৭ থেকে ১৬:৫৬ পর্যন্ত অংশের আলোচনায় এ আয়াত নিয়ে কিছু বলে না। ১৬:৫১ ও ১৬:৫৪ আয়াতের পাশে রেখে পড়লে, আর এ যোগটা এই আলোচনার নিজের, প্রশ্নটা করা হয়েছে তাদের, যারা আল্লাহর সঙ্গে অন্য ইলাহ ধরেছিল। আয়াত পাঠে যা আছে তা-ই বর্ণনা করে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। অন্য কেউ কী ভয় পায়, তা মাপার কাঠিও এটা নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "16:53": {
     "sections": [
       {
