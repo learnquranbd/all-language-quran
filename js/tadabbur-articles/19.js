@@ -11,6 +11,154 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "19:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Word, Five Letter Names",
+          "bn": "এক শব্দে পাঁচ হরফের নাম"
+        },
+        "p": [
+          {
+            "en": "Kaf, Ha, Ya, 'Ayn, Sad. The whole verse is one written word, and the voice gives it out as the names of five letters. It opens Surah Maryam, which al-Qurtubi calls Makkan by consensus, with ninety-eight verses. No other surah begins with this group. For the general question of what such letters are, the commentators mostly send the reader elsewhere: the Muyassar and the abridged Ibn Kathir to the start of al-Baqara, and al-Qurtubi to what he has already said about the openings of the surahs.",
+            "bn": "কাফ, হা, ইয়া, আইন, সাদ। পুরো আয়াতটি লেখায় একটিমাত্র শব্দ, আর মুখে তা উচ্চারিত হয় পাঁচটি হরফের নাম হয়ে। এ দিয়েই সূরা মারইয়ামের শুরু। কুরতুবীর কথায় সূরাটি সর্বসম্মতভাবে মাক্কী, আয়াত আটানব্বইটি। অন্য কোনো সূরা এই পাঁচ হরফ দিয়ে শুরু হয়নি। এমন হরফ আসলে কী, সেই সাধারণ প্রশ্নে তাফসীরকারেরা পাঠককে সাধারণত অন্য জায়গায় পাঠান। মুয়াসসার ও সংক্ষিপ্ত ইবন কাসীর ফেরত পাঠান সূরা বাকারার শুরুতে। কুরতুবী মনে করিয়ে দেন, সূরার সূচনাগুলো নিয়ে তিনি আগেই বলে এসেছেন।"
+          },
+          {
+            "en": "That general question has its own reflections. How the two sides argued is told at 2:1, the range of answers at 13:1, letters standing for names at 15:1, and why these five are a single verse while Ha-Mim 'Ayn-Sin-Qaf is two at 42:1. The reflection on 19:2 has a short summary of the views on this group. This article stays with what the commentaries record for these five alone: a long file of early reports, taken letter by letter, then the way the five are recited, and a scene in which they were heard.",
+            "bn": "সেই সাধারণ প্রশ্নের আলোচনা অন্য আয়াতগুলোতে আছে। দুই পক্ষের যুক্তি আছে ২:১ আয়াতে, নানা উত্তরের তালিকা ১৩:১ আয়াতে, হরফ দিয়ে নাম বোঝানোর মত ১৫:১ আয়াতে। এই পাঁচ হরফ মিলে এক আয়াত, অথচ হা-মীম আইন-সীন-কাফ কেন দুই আয়াত, সে কথা আছে ৪২:১ আয়াতে। এই হরফগুলো নিয়ে মতামতের ছোট্ট সারকথা পাবেন ১৯:২ আয়াতের আলোচনায়। এখানে থাকছে কেবল এই পাঁচটির নিজস্ব কথা। প্রথমে হরফ ধরে ধরে পুরোনো বর্ণনার লম্বা এক তালিকা, তারপর তিলাওয়াতের ধরন, শেষে এমন এক দৃশ্য যেখানে হরফগুলো শোনা গিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Answers for Kaf",
+          "bn": "কাফ নিয়ে তিন উত্তর"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes the letters one at a time and begins with kaf. Some said it is a letter from Allah's name Kabir, the Great. By that letter He pointed to the name, and mentioning it made it needless to mention the rest. At-Tabari carries this through Sa'id ibn Jubayr from Ibn 'Abbas (RA), by more than one chain, and also as Sa'id's own word. This is how the whole family of reports works: a single sound is spoken, and a full name is understood from it.",
+            "bn": "তাবারী হরফগুলো ধরেন একটা একটা করে, শুরু করেন কাফ দিয়ে। কেউ কেউ বলেছেন, এটি আল্লাহর কাবীর নামের একটি হরফ, যার অর্থ মহান। হরফটি দিয়ে তিনি নামটির দিকে ইশারা করেছেন, তাই নামের বাকি অংশ আর বলার দরকার পড়েনি। তাবারী কথাটি আনেন সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাস (রাঃ) থেকে, একাধিক সনদে। আবার সাঈদের নিজের কথা হিসেবেও আনেন। এ ধরনের সব বর্ণনা এভাবেই চলে: উচ্চারিত হয় একটিমাত্র ধ্বনি, আর তা থেকে বোঝা হয় পুরো একটি নাম।"
+          },
+          {
+            "en": "Others heard a different name. Ad-Dahhak ibn Muzahim and al-Kalbi said Kafin, the One who suffices, and at-Tabari has this from Sa'id too. A third answer, once more by a chain to Sa'id ibn Jubayr, is Karim, the Generous. In al-Qurtubi there is a report from Ibn 'Abbas with Kafin; in al-Baghawi, one from him with Karim and Kabir together. Three names, then, are reported for a single letter, and at-Tabari sets them down one after another without saying here which of them he prefers.",
+            "bn": "অন্যরা শুনেছেন ভিন্ন নাম। দাহহাক ইবন মুযাহিম ও কালবী বলেছেন কাফী, অর্থাৎ যিনি যথেষ্ট। তাবারী সাঈদ থেকেও এ কথা আনেন। তৃতীয় উত্তরটিও পৌঁছেছে সাঈদ ইবন জুবাইর পর্যন্ত যাওয়া এক সনদে: কারীম, যিনি মহানুভব দাতা। কুরতুবীতে ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা আছে, তাতে নামটি কাফী। বাগাভীতে তাঁর থেকেই আরেকটি, তাতে কারীম ও কাবীর দুটোই আছে। এক হরফের জন্য তাহলে তিনটি নাম পাওয়া গেল। তাবারী এগুলো পরপর লিখে গেছেন, কোনটি তাঁর পছন্দ তা এখানে বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Agreement on Ha, Not Ya",
+          "bn": "হা-তে মিল, ইয়া-তে অমিল"
+        },
+        "p": [
+          {
+            "en": "On ha the file is short. Everyone at-Tabari quotes for it gives one name, Hadin, the One who guides: Ibn 'Abbas, Sa'id ibn Jubayr, ad-Dahhak and al-Kalbi. Al-Baghawi and al-Qurtubi have the same name and no other. Yet this is agreement inside one approach, among people who had already taken each letter as part of a name. Those who heard the five as a single word, and those who left them unexplained, are not counted in it. A short list with one answer is still a list of reports.",
+            "bn": "হা নিয়ে বর্ণনা কম, উত্তরও একটাই। তাবারী যাঁদের কথা আনেন, সবাই বলেন হাদী, অর্থাৎ যিনি পথ দেখান। তাঁরা হলেন ইবন আব্বাস (রাঃ), সাঈদ ইবন জুবাইর, দাহহাক ও কালবী। বাগাভী ও কুরতুবীতেও এই একটি নামই আছে। তবে এ মিল একটি বিশেষ পথের ভেতরকার মিল। প্রতিটি হরফকে কোনো নামের অংশ ধরে নিয়েই তাঁরা এগিয়েছেন। যাঁরা পাঁচটিকে মিলিয়ে এক শব্দ ধরেছেন, কিংবা যাঁরা অর্থ বলতেই যাননি, তাঁরা এই হিসাবে নেই। তালিকায় উত্তর একটা হলেও তা বর্ণনারই তালিকা।"
+          },
+          {
+            "en": "With ya the answers scatter. In at-Tabari, a report from Sa'id ibn Jubayr hears the name Hakim, the Wise. Another turns the letter into a call: ar-Rabi' ibn Anas explained it as, O You who protects and against whom none can protect, close to the wording of 23:88. Al-Qurtubi has Hakim from Ibn 'Abbas too, and both he and al-Baghawi record a further name, Rahim, the Merciful. In Hakim and in Rahim the ya stands inside the name, not at its head, so these reports are not simply reading first letters.",
+            "bn": "ইয়া-তে এসে উত্তরগুলো ছড়িয়ে পড়ে। তাবারীতে সাঈদ ইবন জুবাইর থেকে এক বর্ণনায় আছে হাকীম নামটি, যিনি প্রজ্ঞাময়। আরেক বর্ণনায় হরফটি হয়ে যায় এক ডাক। রাবী ইবন আনাস এর ব্যাখ্যা করেন এভাবে: হে সেই সত্তা, যিনি আশ্রয় দেন, আর যাঁর বিরুদ্ধে কেউ আশ্রয় দিতে পারে না। কথাটা ২৩:৮৮ আয়াতের ভাষার কাছাকাছি। কুরতুবীতে ইবন আব্বাস (রাঃ) থেকেও হাকীম নামটি আছে। তিনি ও বাগাভী দুজনেই আরও একটি নাম আনেন, রাহীম, যিনি পরম দয়ালু। হাকীম ও রাহীম নামে ইয়া আছে ভেতরে, শুরুতে নয়। কাজেই বর্ণনাগুলো শুধু নামের প্রথম হরফ ধরে চলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names Heard in 'Ayn and Sad",
+          "bn": "আইন আর সাদে শোনা নাম"
+        },
+        "p": [
+          {
+            "en": "For 'ayn, at-Tabari again has three names. One is the Knower, 'Alim, from Ibn 'Abbas, Sa'id, al-Kalbi and al-Musayyab ibn Rafi'. Another is the Mighty, 'Aziz, from Ibn 'Abbas and Sa'id once more. The third is the Just, 'Adl, from ad-Dahhak. Al-Baghawi and al-Qurtubi also carry 'Azim, the Magnificent. Then sad draws the reports together again. It is Sadiq, the True, from Ibn 'Abbas, Sa'id, ad-Dahhak and al-Kalbi alike, and none of these commentaries records a second name for it.",
+            "bn": "আইন হরফেও তাবারী তিনটি নাম আনেন। একটি আলিম, যিনি জানেন। এটি বর্ণিত ইবন আব্বাস (রাঃ), সাঈদ, কালবী ও মুসাইয়াব ইবন রাফি থেকে। আরেকটি আযীয, যিনি পরাক্রমশালী, এটিও আবার ইবন আব্বাস (রাঃ) ও সাঈদ থেকে। তৃতীয়টি আদল, যিনি ন্যায়পরায়ণ, দাহহাক থেকে। বাগাভী ও কুরতুবীতে আযীম নামটিও আছে, যিনি সুমহান। সাদে এসে বর্ণনাগুলো আবার এক জায়গায় মেলে। নামটি সাদিক, যিনি সত্যবাদী। ইবন আব্বাস (রাঃ), সাঈদ, দাহহাক ও কালবী সবাই তা-ই বলেন। এই তাফসীরগুলোতে সাদের জন্য দ্বিতীয় কোনো নাম নেই।"
+          },
+          {
+            "en": "Some then joined the letters into one sense. Al-Qurtubi cites ath-Tha'labi for it, from al-Kalbi, as-Suddi, Mujahid and ad-Dahhak, and al-Baghawi has it from al-Kalbi in nearly the same words. They speak of Him as sufficient for His creation, a guide to His servants, knowing of them, and true to His promise. Heard so, the five letters become a short description of the Lord whose mercy the next verse names. It is still a report of what early teachers said, and neither commentator brings a proof for it from the Qur'an or the Prophet ﷺ.",
+            "bn": "কেউ কেউ এরপর হরফগুলো জুড়ে একটা পুরো অর্থ দাঁড় করিয়েছেন। কুরতুবী তা আনেন সা'লাবীর বরাতে, কালবী, সুদ্দী, মুজাহিদ ও দাহহাক থেকে। বাগাভী প্রায় একই ভাষায় আনেন কালবী থেকে। তাঁরা আল্লাহর কথা বলেন এভাবে: তিনি তাঁর সৃষ্টির জন্য যথেষ্ট, বান্দাদের পথ দেখান, তাদের সম্পর্কে জানেন, আর নিজের ওয়াদায় সত্যবাদী। এভাবে শুনলে পাঁচটি হরফ হয়ে ওঠে সেই রবের ছোট্ট পরিচয়, পরের আয়াতে যাঁর রহমতের কথা আসছে। তবু এ হলো আগের যুগের শিক্ষকদের কথার বর্ণনা। এর পক্ষে কুরআন বা নবী ﷺ থেকে কোনো দলিল দুই তাফসীরকারের কেউই আনেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Teacher on Several Sides",
+          "bn": "এক শিক্ষক, কয়েক পক্ষে"
+        },
+        "p": [
+          {
+            "en": "One name keeps returning in these lists. From Sa'id ibn Jubayr at-Tabari has Kabir by one road, Kafin by another and Karim by a third. For 'ayn he has both the Knower and the Mighty from him. The same thing happens one step higher. Ibn 'Abbas is quoted for the Knower and for the Mighty, and both reports pass through the same narrators, Husayn, then Isma'il ibn Rashid, then Sa'id. At-Tabari does not grade these chains here, and he does not try to reconcile what they say.",
+            "bn": "এই তালিকাগুলোতে একটি নাম বারবার ফিরে আসে। সাঈদ ইবন জুবাইর থেকে তাবারী এক পথে আনেন কাবীর, আরেক পথে কাফী, তৃতীয় পথে কারীম। আইন হরফে তাঁর থেকে আছে আলিম, আবার আযীযও। এক ধাপ উপরেও একই ব্যাপার। ইবন আব্বাস (রাঃ) থেকে আলিমও বর্ণিত, আযীযও বর্ণিত। দুটি বর্ণনাই এসেছে একই বর্ণনাকারীদের হাত ধরে: হুসাইন, তারপর ইসমাঈল ইবন রাশিদ, তারপর সাঈদ। তাবারী এখানে এসব সনদের মান বলেননি, কথাগুলোর মধ্যে মিল ঘটানোর চেষ্টাও করেননি।"
+          },
+          {
+            "en": "The commentators do not explain how one teacher came to give several answers, and this article will not guess. What the file shows is modest and useful. No one should quote a single name as the meaning of kaf or of 'ayn, as though the early teachers had agreed on it, when the same teacher stands on more than one side. There is a second thing to notice in at-Tabari's pages on this verse. Every report in them stops at a Companion or at someone who came later. Not one is raised to the Prophet ﷺ.",
+            "bn": "একজন শিক্ষকের কাছ থেকে এত রকম উত্তর কীভাবে এল, তাফসীরকারেরা তা বলেননি। এখানেও অনুমান করা হবে না। তবে তালিকাটা একটা ছোট অথচ কাজের কথা শেখায়। একই শিক্ষক যখন একাধিক পক্ষে আছেন, তখন কোনো একটি নাম তুলে ধরে বলা ঠিক নয় যে কাফ বা আইনের অর্থ এটাই, আর আগের যুগের সবাই এতে একমত। এই আয়াতে তাবারীর আলোচনায় আরেকটা জিনিস চোখে পড়ে। প্রতিটি বর্ণনা গিয়ে থেমেছে কোনো সাহাবী বা তাঁর পরের কারও কাছে। একটিও নবী ﷺ পর্যন্ত পৌঁছায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whole, Not Letter by Letter",
+          "bn": "ভেঙে নয়, পুরোটা একসঙ্গে"
+        },
+        "p": [
+          {
+            "en": "Others did not divide the word at all. Some, at-Tabari says, held that the whole of it is one of Allah's names. Under that view he places a report that 'Ali (RA) called on Allah by it when asking forgiveness; he gives it no grading here, and nothing is built on it. From Ibn 'Abbas he has two things together: it is an oath Allah swore by, and it is among His names. As-Suddi, in al-Qurtubi, called it Allah's greatest name. Abu l-'Aliya stands between the two approaches: there is no letter in it, he said, that is not a name.",
+            "bn": "অন্যরা শব্দটিকে ভাঙেননি। তাবারী বলেন, কারও কারও মতে পুরোটাই আল্লাহর একটি নাম। এই মতের নিচে তিনি একটি বর্ণনা রাখেন যে আলী (রাঃ) মাগফিরাত চাইতে গিয়ে এ নামে আল্লাহকে ডাকতেন। বর্ণনাটির মান তিনি এখানে বলেননি, তাই এর উপর কিছু দাঁড় করানো হচ্ছে না। ইবন আব্বাস (রাঃ) থেকে তিনি দুটি কথা একসঙ্গে আনেন: এটি আল্লাহর করা এক শপথ, আর এটি তাঁর নামগুলোর একটি। কুরতুবীতে আছে, সুদ্দী একে বলেছেন আল্লাহর সবচেয়ে মহান নাম। আবুল আলিয়া দাঁড়িয়ে আছেন দুই পথের মাঝখানে। তাঁর কথা, এর এমন কোনো হরফ নেই যা একটি নাম নয়।"
+          },
+          {
+            "en": "Two more views look to the recited Book itself. Qatada said it is one of the names of the Qur'an. Others said it is the name of this surah, and al-Qurtubi notes that al-Qushayri chose this for the opening letters. He adds a point others made from it: the sense is then complete at the letters, as though the surah's name had been announced, the way one says, the book of such a matter, or the chapter of such a matter, and then begins the subject. Whether the letters instead belong to the sentence about Zakariyya (AS) is taken up at 19:2.",
+            "bn": "আরও দুটি মত তাকায় তিলাওয়াত করা কিতাবের দিকেই। কাতাদা বলেছেন, এটি কুরআনের নামগুলোর একটি। অন্যরা বলেছেন, এটি এই সূরার নাম। কুরতুবী জানান, সূচনার হরফগুলোর বেলায় কুশাইরী এ মতটিই বেছে নিয়েছেন। এ মত ধরে অন্যদের বলা একটা কথাও তিনি আনেন: তাহলে হরফগুলোতেই কথা পূর্ণ হয়ে যায়, যেন সূরার নামটা ঘোষণা করা হলো। মানুষ যেমন আগে বলে নেয়, অমুক বিষয়ের কিতাব বা অমুক বিষয়ের অধ্যায়, তারপর মূল কথা শুরু করে। হরফগুলো বরং যাকারিয়্যা (আঃ)-এর কাহিনির প্রথম বাক্যেরই অংশ কি না, সে আলোচনা আছে ১৯:২ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Voice Leans",
+          "bn": "কণ্ঠ যেখানে হেলে পড়ে"
+        },
+        "p": [
+          {
+            "en": "The meaning was left open, but the sound was recorded with care. In ha and ya some reciters lean the long a towards i, which is called imala. Al-Baghawi lists them. Abu 'Amr leaned ha and kept ya open; Ibn 'Amir and Hamza kept ha open and leaned ya; al-Kisa'i and the reciter Abu Bakr leaned both; the rest kept both open. Al-Qurtubi's list agrees and is a little finer. He adds Khalaf to those who leaned both, and he places Nafi' and others of Madina between the two sounds.",
+            "bn": "অর্থ খোলা রয়ে গেছে, কিন্তু উচ্চারণের হিসাব রাখা হয়েছে যত্ন করে। হা ও ইয়া পড়তে গিয়ে কোনো কোনো কারী লম্বা আ-ধ্বনিকে ই-এর দিকে হেলিয়ে দেন। একে বলে ইমালা। বাগাভী তাঁদের নাম দেন। আবু আমর হা হেলিয়ে পড়েন, ইয়া রাখেন খোলা। ইবন আমির ও হামযা হা রাখেন খোলা, হেলিয়ে পড়েন ইয়া। কিসাঈ ও কারী আবু বকর দুটোই হেলিয়ে পড়েন। বাকিরা দুটোই পড়েন খোলা। কুরতুবীর তালিকা এর সঙ্গে মেলে, তবে আরেকটু সূক্ষ্ম। দুটোই যাঁরা হেলিয়ে পড়েন তাঁদের সঙ্গে তিনি খালাফের নাম যোগ করেন। আর নাফি ও মদীনার অন্য কারীদের রাখেন দুই ধ্বনির মাঝামাঝি।"
+          },
+          {
+            "en": "The last letter raises a small question of its own. Its name ends in a dal, and the next verse opens with a dhal, in dhikr. Nafi', Ibn Kathir and 'Asim sound the dal clearly, and al-Qurtubi counts Ya'qub with them; the others merge it into the dhal. This Ibn Kathir is a reciter, not the commentator. Al-Qurtubi notes that Abu 'Ubayd chose the clear dal, and he quotes an-Nahhas that the Madinan way with these letters is among the finest, while leaning ha and ya is allowed. Where the dal is merged, the last of the five letters runs straight into the mention of mercy.",
+            "bn": "শেষ হরফটি নিয়ে আরেকটা ছোট প্রশ্ন আছে। সাদ নামটা শেষ হয় দাল দিয়ে, আর পরের আয়াত শুরু হয় যাল দিয়ে, যিকর শব্দে। নাফি, ইবন কাসীর ও আসিম দালটা স্পষ্ট করে পড়েন। কুরতুবী তাঁদের সঙ্গে ইয়াকূবকেও ধরেন। বাকিরা দালকে যালের সঙ্গে মিলিয়ে দেন। এই ইবন কাসীর একজন কারী, তাফসীরকার নন। কুরতুবী জানান, আবু উবাইদ স্পষ্ট দালই পছন্দ করেছেন। নাহহাসের কথাও তিনি আনেন: এখানে মদীনার কারীদের পড়া সবচেয়ে সুন্দরগুলোর একটি, আর হা ও ইয়া হেলিয়ে পড়াও চলে। যাঁরা দাল মিলিয়ে পড়েন, তাঁদের মুখে পাঁচ হরফের শেষটি সোজা গিয়ে মেশে রহমতের কথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Recited Before the Negus",
+          "bn": "নাজাশীর সামনে তিলাওয়াত"
+        },
+        "p": [
+          {
+            "en": "The commentaries tie a scene to the opening of this surah. Ibn Kathir says that Ibn Ishaq, in the Sira, from Umm Salama, and Ahmad ibn Hanbal, from Ibn Mas'ud, relate in the account of the emigration to Abyssinia that Ja'far ibn Abi Talib (RA) recited its first part to the Negus and his companions. Al-Qurtubi quotes the Sira at more length. The king asked whether he had with him anything of what the Prophet ﷺ had brought from Allah. Ja'far said yes, and recited Kaf-Ha-Ya-'Ayn-Sad. The Negus wept until his beard was wet, and his bishops wept too.",
+            "bn": "এ সূরার শুরুর সঙ্গে তাফসীরগুলো একটি দৃশ্য জুড়ে দেয়। ইবন কাসীর জানান, হাবশায় হিজরতের ঘটনা ইবন ইসহাক তাঁর সীরাতে এনেছেন উম্মে সালামা (রাঃ) থেকে, আর আহমাদ ইবন হাম্বল এনেছেন ইবন মাসঊদ (রাঃ) থেকে। তাতে আছে, জাফর ইবন আবী তালিব (রাঃ) নাজাশী ও তাঁর সঙ্গীদের সামনে এ সূরার প্রথম অংশ তিলাওয়াত করেছিলেন। কুরতুবী সীরাত থেকে আরেকটু বেশি তুলে ধরেন। বাদশাহ জানতে চাইলেন, নবী ﷺ আল্লাহর কাছ থেকে যা এনেছেন তার কিছু তাঁর কাছে আছে কি না। জাফর (রাঃ) হ্যাঁ বললেন, তারপর তিলাওয়াত করলেন কাফ-হা-ইয়া-আইন-সাদ। নাজাশী কাঁদলেন, দাড়ি ভিজে গেল। তাঁর বিশপরাও কাঁদলেন।"
+          },
+          {
+            "en": "Al-Qurtubi has another account as well, set after Badr. In it the Negus gathers monks and priests and tells Ja'far to recite to them, and they rise with their eyes overflowing. He connects that account with the passage that runs through 5:82 and 5:83, whose reports are told there. The two differ in time and in detail, so they are kept apart here, and neither he nor Ibn Kathir grades them in these pages. The passage from the Sira says the bishops wept when they heard what was being recited to them. As it is told, that recitation began with these five sounds.",
+            "bn": "কুরতুবী আরেকটি বর্ণনাও আনেন, সেটি বদরের পরের সময়ের। সেখানে নাজাশী সন্ন্যাসী ও পাদ্রিদের জড়ো করেন, জাফর (রাঃ)-কে বলেন তাঁদের সামনে তিলাওয়াত করতে। তাঁরা উঠে দাঁড়ান, চোখ বেয়ে তখন পানি ঝরছে। এই বর্ণনাকে তিনি মেলান ৫:৮২ ও ৫:৮৩ আয়াতের সঙ্গে। সেখানকার বর্ণনাগুলোর কথা ওই আয়াতের আলোচনায় আছে। দুটি বর্ণনার সময় আলাদা, খুঁটিনাটিও আলাদা, তাই এখানে এগুলো মেলানো হলো না। এই আলোচনায় কুরতুবী বা ইবন কাসীর কেউই এগুলোর মান বলেননি। সীরাতের অংশটিতে আছে, যা তিলাওয়াত হচ্ছিল তা শুনে বিশপরা কেঁদেছিলেন। বর্ণনামতে সেই তিলাওয়াতের শুরু ছিল এই পাঁচটি ধ্বনি দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "True Without the Letters' Help",
+          "bn": "হরফের ভরসা ছাড়াও যা সত্য"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's counsel on such letters, told at 19:2 and 42:1, is silence about their meaning unless the revealed law gives a basis; he calls that the safest course, and is certain they were not sent down in vain. Ma'arif al-Qur'an says their meaning is known only to Allah, and people should not attempt to probe it. This article leaves it with Him too. At-Tabari's view here matches his view on Alif Lam Mim, told at 2:1. None of the commentaries read here brings a hadith of the Prophet ﷺ that explains these five, and no number or date is to be drawn from them, as 13:1 tells from Ibn Kathir.",
+            "bn": "এমন হরফ নিয়ে সা'দীর পরামর্শ ১৯:২ ও ৪২:১ আয়াতে বলা হয়েছে। শরীয়তের ভিত্তি না থাকলে অর্থ নিয়ে চুপ থাকাই তাঁর কাছে সবচেয়ে নিরাপদ পথ, আর তিনি নিশ্চিত যে এগুলো অনর্থক নাযিল হয়নি। মাআরিফুল কুরআন বলে, এগুলোর অর্থ শুধু আল্লাহই জানেন, মানুষের তা খুঁজতে যাওয়া উচিত নয়। এ লেখাও তা তাঁর কাছেই রেখে দেয়। তাবারীর মত এখানে আলিফ লাম মীমের বেলায় যা ছিল তা-ই। সে মত আছে ২:১ আয়াতের আলোচনায়। এই পাঁচ হরফের ব্যাখ্যা দেয় এমন কোনো হাদিস এখানে পড়া তাফসীরগুলোর কোনোটিতে নেই। এগুলো থেকে কোনো সংখ্যা বা তারিখও বের করার নয়, ইবন কাসীরের সেই কথা আছে ১৩:১ আয়াতে।"
+          },
+          {
+            "en": "The names in those reports lose nothing by this, because they do not depend on the letters. 39:36 asks: is not Allah sufficient for His servant? 22:54 says that Allah guides those who believe to a straight path. 2:29 says that He knows all things, and 4:122 asks who is truer in word than Allah. In this same surah, 19:61 says that His promise always comes to pass. Those verses are plain, and a heart can put its whole weight on them. The five letters can be recited with the same love, and their meaning left with the One who sent them down.",
+            "bn": "এতে বর্ণনার নামগুলোর কোনো ক্ষতি হয় না, কারণ নামগুলো এই হরফের উপর দাঁড়িয়ে নেই। ৩৯:৩৬ আয়াত জিজ্ঞেস করে, আল্লাহ কি তাঁর বান্দার জন্য যথেষ্ট নন? ২২:৫৪ আয়াত বলে, যারা ঈমান এনেছে আল্লাহ তাদের সরল পথ দেখান। ২:২৯ আয়াত বলে, তিনি সবকিছু জানেন। ৪:১২২ আয়াতের প্রশ্ন, কথায় আল্লাহর চেয়ে বেশি সত্যবাদী কে? আর এই সূরাতেই ১৯:৬১ আয়াত জানায়, তাঁর ওয়াদা পূরণ হয়েই থাকে। এসব আয়াত স্পষ্ট, মন এগুলোর উপর পুরো ভর দিতে পারে। হরফ পাঁচটিও তিলাওয়াত করা যায় একই ভালোবাসায়, আর অর্থ থাকুক তাঁর কাছেই, যিনি এগুলো নাযিল করেছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "19:2": {
     "sections": [
       {

@@ -62693,6 +62693,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not read delay as neglect. Everything ahead of you, behind you and between belongs to Allah, and He forgets nothing; so do what He commands today and leave the timing to Him.",
     "lessonBn": "দেরিকে অবহেলা ভাববেন না। আপনার সামনে, পেছনে আর মাঝে যা আছে সব আল্লাহর, আর তিনি কিছুই ভোলেন না। তাই আজকের হুকুমটা আজ পালন করুন, সময়ের ভার তাঁর হাতে ছেড়ে দিন।"
+  },
+  "19:1": {
+    "reflectionEn": "Five letters are named, one after another, and the verse is over. Early teachers heard names of Allah in them: the One who suffices, the Guide, the Knower, the True. Yet their lists were not all alike, and no one handed me a final answer. I find that restful. Those names are true whether or not these letters stand for them, because Allah has said elsewhere, in plain words, that He is enough for His servant and that He guides. So I can recite the five slowly and leave their secret where it is. Here I want to learn a small honesty: to say I know only when I know, to say it is reported when it is only reported, and to be at peace with Allah knows best.",
+    "reflectionBn": "একটার পর একটা পাঁচটি হরফের নাম, তারপরই আয়াত শেষ। আগের যুগের শিক্ষকদের কেউ কেউ এতে আল্লাহর নাম শুনেছেন: যিনি যথেষ্ট, যিনি পথ দেখান, যিনি জানেন, যিনি সত্যবাদী। তবু তাঁদের সবার তালিকা এক নয়, আর চূড়ান্ত কোনো উত্তরও আমার হাতে কেউ তুলে দেননি। এতে আমি বরং স্বস্তি পাই। হরফগুলো ওসব নামের ইশারা হোক বা না হোক, নামগুলো সত্যই। কারণ আল্লাহ অন্য জায়গায় সোজা ভাষায় বলেছেন, বান্দার জন্য তিনিই যথেষ্ট, আর তিনিই পথ দেখান। তাই হরফ পাঁচটি আমি ধীরে ধীরে পড়তে পারি, এর রহস্য থাকুক যেখানে আছে। এখান থেকে আমি ছোট্ট একটা সততা শিখতে চাই। জানলে তবেই বলব জানি, শুধু শোনা কথা হলে বলব এমন বর্ণনা আছে, আর আল্লাহই ভালো জানেন বলে মনে শান্তি রাখব।",
+    "pointsEn": [
+      "When did I last say, I do not know, Allah knows best, and feel no shame in saying it?",
+      "Do I pass on things I have only heard as though they were settled?",
+      "He suffices, He guides, He knows, He is true to His word: which of these do I most need to live by this week?",
+      "Do I recite the parts of the Qur'an I cannot explain with the same care as the parts I can?",
+      "When good teachers give different answers, do I listen to each of them, or only look for a winner?"
+    ],
+    "pointsBn": [
+      "শেষ কবে বলেছি, আমি জানি না, আল্লাহই ভালো জানেন, আর তা বলতে একটুও লজ্জা পাইনি?",
+      "শুধু কানে শোনা কথা কি আমি এমনভাবে ছড়াই, যেন তা মীমাংসা হয়ে গেছে?",
+      "তিনি যথেষ্ট, তিনি পথ দেখান, তিনি জানেন, তাঁর কথা সত্য: এ সপ্তাহে এর কোনটি আঁকড়ে চলা আমার সবচেয়ে বেশি দরকার?",
+      "কুরআনের যে অংশ বুঝিয়ে বলতে পারি না, তা কি ততটাই যত্ন নিয়ে পড়ি, যতটা যত্ন নিয়ে পড়ি বোঝা অংশটুকু?",
+      "ভালো শিক্ষকেরা আলাদা আলাদা উত্তর দিলে আমি কি প্রত্যেকের কথা মন দিয়ে শুনি, নাকি শুধু খুঁজি কে জিতল?"
+    ],
+    "lessonEn": "Recite with love even what you cannot explain, call a report a report, and rest your heart on what Allah has said plainly about Himself.",
+    "lessonBn": "যা বুঝিয়ে বলতে পারেন না, তাও ভালোবেসে তিলাওয়াত করুন। বর্ণনাকে বর্ণনাই বলুন, আর মনের ভরসা রাখুন নিজের সম্পর্কে আল্লাহ যা স্পষ্ট করে বলেছেন তার উপর।"
   }
 };
 
