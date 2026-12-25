@@ -1787,6 +1787,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "42:22": {
+    "sections": [
+      {
+        "h": {
+          "en": "Shown, Not Only Told",
+          "bn": "শুধু শোনানো নয়, দেখানো"
+        },
+        "p": [
+          {
+            "en": "The verse before closed by saying that the wrongdoers will have a painful punishment. Here the surah moves from saying it to showing it: tara z-zalimina mushfiqin, you will see the wrongdoers fearful. At-Tabari hears the words as spoken to the Prophet ﷺ, 'you will see, O Muhammad', and places the sight on the Day of Resurrection. The Muyassar does the same with 'O Messenger'. Ibn Kathir adds the ground they stand on, 'arasat al-qiyama, the open plains of the Rising. A Day that has not come is put before the eyes.",
+            "bn": "আগের আয়াত শেষ হয়েছিল এ কথায় যে যালিমদের জন্য আছে যন্ত্রণাদায়ক শাস্তি। এ আয়াত কথাটা শুধু বলে না, চোখের সামনে এনে দেখায়: তারায যালিমীনা মুশফিকীন, আপনি যালিমদের দেখবেন ভীত। তাবারীর ব্যাখ্যায় কথাটা নবী ﷺ-কে বলা, 'হে মুহাম্মাদ, আপনি দেখবেন', আর দৃশ্যটা কিয়ামতের দিনের। মুয়াসসারও তা-ই বলে, সম্বোধন করে 'হে রাসূল'। ইবন কাসীর জানান তারা কোথায় দাঁড়িয়ে: আরাসাতুল কিয়ামাহ, পুনরুত্থানের খোলা ময়দানে। যে দিন এখনো আসেনি, তাকে এভাবে চোখের সামনে রাখা হলো।"
+          },
+          {
+            "en": "Then, inside the same twenty-four words, the view passes to other people altogether, in the meadows of the gardens. The first group is described by what it feels, the second by where it is and what it is given. That is only our remark on the shape of the verse, but Ibn Kathir rests his comment on the same contrast, and his question about it closes this reflection. The verse that follows, 42:23, calls the second half good news, and its own reflection starts from there.",
+            "bn": "তারপর সেই একই চব্বিশ শব্দের ভেতরে দৃষ্টি চলে যায় একেবারে অন্য মানুষদের দিকে, জান্নাতের বাগিচায়। প্রথম দলের পরিচয় তাদের মনের অবস্থা দিয়ে। দ্বিতীয় দলের পরিচয় তারা কোথায় আছে আর কী পাচ্ছে, তা দিয়ে। আয়াতের গড়ন নিয়ে এ শুধু আমাদের কথা। তবে ইবন কাসীরের আলোচনাও দাঁড়িয়ে আছে এই তফাতের উপর, আর তাঁর তোলা প্রশ্ন দিয়েই এ লেখা শেষ হবে। পরের আয়াত ৪২:২৩ এই দ্বিতীয় অংশকে বলে সুসংবাদ। সেখানকার আলোচনা শুরু হয়েছে ওই কথা থেকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wrongdoers, by Three Descriptions",
+          "bn": "যালিম কারা, তিন রকম জবাব"
+        },
+        "p": [
+          {
+            "en": "Who are az-zalimun here? At-Tabari says those who disbelieved in Allah, and the Muyassar says the disbelievers. Al-Qurtubi agrees and argues from the verse itself: it divides people into the believer and the disbeliever, so the wrongdoers must be the group set against those who believed. Al-Baghawi names the idolaters. As-Sa'di describes them by what they did: they wronged themselves by disbelief and by acts of disobedience. The answers overlap, but they are not the same answer, and each is left here with its owner.",
+            "bn": "এখানে যালিম কারা? তাবারী বলেন, যারা আল্লাহকে অস্বীকার করেছে। মুয়াসসারও বলে, কাফিররা। কুরতুবীর মতও তা-ই, আর দলিল তিনি নেন আয়াত থেকেই: এখানে মানুষ ভাগ হয়েছে মুমিন আর কাফিরে, কাজেই ঈমানদারদের বিপরীতে যাদের রাখা হয়েছে তারাই যালিম। বাগাভী নাম নেন মুশরিকদের। সা'দী তাদের চেনান কাজ দিয়ে: কুফর আর নাফরমানি করে তারা নিজেদের উপর যুলুম করেছে। জবাবগুলো কাছাকাছি, তবে হুবহু এক নয়। যাঁর কথা, এখানে তাঁর নামেই রাখা হলো।"
+          },
+          {
+            "en": "One thing needs saying plainly. The verse describes a group seen on a Day when Allah has judged, and it licenses nothing against any living person or community. No reader may look at someone alive and count them among those wrongdoers. The scene belongs to a time when deeds are finished, and the deeds of the living are not finished. What a reader can take from as-Sa'di's wording is a question for himself: where have I been wronging my own soul?",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করছে এমন এক দলকে, যাদের দেখা যাবে সেই দিনে, যেদিন আল্লাহ ফয়সালা করে দিয়েছেন। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। বেঁচে আছে এমন কাউকে দেখিয়ে কোনো পাঠক বলতে পারেন না, এ ওই যালিমদের একজন। দৃশ্যটা এমন সময়ের, যখন আমল শেষ। আর যে বেঁচে আছে, তার আমল তো এখনো শেষ হয়নি। সা'দীর কথা থেকে পাঠক বরং নিজের জন্য একটা প্রশ্ন নিতে পারেন: আমি কোথায় নিজের উপর যুলুম করে চলেছি?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Afraid of Their Own Earnings",
+          "bn": "নিজের কামাইকেই ভয়"
+        },
+        "p": [
+          {
+            "en": "Mushfiqina mimma kasabu: fearful of what they earned. Taken as they stand, the words say that the thing feared is the earning itself. The commentators supply what lies between the deed and the dread. Al-Qurtubi writes min jaza'i ma kasabu, of the recompense of what they earned, and al-Baghawi says that the recompense of their earning will befall them. At-Tabari has them afraid of Allah's punishment for the wicked deeds they earned in the world, and as-Sa'di has them afraid of being punished for it.",
+            "bn": "মুশফিকীনা মিম্মা কাসাবূ: যা তারা কামাই করেছে তার ভয়ে ভীত। শব্দগুলো যেমন আছে তেমন পড়লে, ভয়টা খোদ সেই কামাইকেই। কাজ আর ভয়ের মাঝখানে কী আছে, তাফসীরকারেরা তা জুড়ে দেন। কুরতুবী লেখেন, মিন জাযাই মা কাসাবূ, অর্থাৎ কামাইয়ের প্রতিফলের ভয়ে। বাগাভী বলেন, তাদের কামাইয়ের প্রতিফল তাদের উপর এসে পড়বে। তাবারীর ব্যাখ্যায় দুনিয়ায় করা মন্দ কাজের জন্য তারা আল্লাহর শাস্তিকে ভয় পাচ্ছে। সা'দীর ব্যাখ্যায় ভয়টা এই যে, এসবের জন্য তাদের শাস্তি দেওয়া হবে।"
+          },
+          {
+            "en": "The sense is agreed, yet the brevity is worth a pause, and this remark is ours. With the word recompense left unsaid, the deed and its outcome stand side by side, as if a person were looking at his own work and finding that this is what frightens him. Nothing foreign has been brought in. What was once chosen is now dreaded. Later in the surah, 42:30 speaks again of what hands have earned, there about affliction, and adds that Allah pardons much; it has its own reflection.",
+            "bn": "অর্থ নিয়ে মতভেদ নেই। তবু কথাটা কত সংক্ষেপে বলা, সেখানে একটু থামা যায়, আর এ মন্তব্য আমাদের। 'প্রতিফল' শব্দটা উহ্য থাকায় কাজ আর তার পরিণাম পাশাপাশি এসে দাঁড়ায়। যেন মানুষ নিজের হাতের কাজের দিকে তাকিয়ে টের পাচ্ছে, ভয়টা একেই। বাইরে থেকে কিছু আনা হয়নি। একদিন যা নিজে বেছে নিয়েছিল, আজ তাকেই ভয়। এ সূরাতেই সামনে ৪২:৩০ আয়াতে আবার আসে হাতের কামাইয়ের কথা, সেখানে বিপদ প্রসঙ্গে। সেই সঙ্গে আছে, আল্লাহ অনেক কিছু মাফ করে দেন। তার আলোচনা আলাদা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Feared Thing Lands",
+          "bn": "ভয়ের জিনিস যখন এসে পড়ে"
+        },
+        "p": [
+          {
+            "en": "Wa huwa waqi'un bihim: and it will befall them. As-Sa'di explains why this had to be added. A person who fears something may meet what he fears, and may not; fear alone does not settle it. So Allah tells us that the punishment they dreaded does fall on them. Al-Qurtubi's gloss is nazilun bihim, it comes down on them. At-Tabari, the Muyassar and Ibn Kathir all add la mahala, there is no escaping it, and the first two say that they will taste it.",
+            "bn": "ওয়া হুয়া ওয়াকিউম বিহিম: আর তা তাদের উপর এসে পড়বেই। কথাটা আলাদা করে বলতে হলো কেন, সা'দী তা বুঝিয়ে দেন। মানুষ যা ভয় করে, তা কখনো ঘটে, কখনো ঘটে না। শুধু ভয় দিয়ে কিছু ঠিক হয়ে যায় না। তাই আল্লাহ জানিয়ে দিলেন, যে শাস্তির ভয় তারা পাচ্ছিল তা তাদের উপর পড়বে। কুরতুবীর ব্যাখ্যা: নাযিলুম বিহিম, তা তাদের উপর নেমে আসবে। তাবারী, মুয়াসসার ও ইবন কাসীর তিনজনেই যোগ করেন 'লা মাহালাহ', এর থেকে রেহাই নেই। প্রথম দুজনের কথায়, তারা এর স্বাদ পাবেই।"
+          },
+          {
+            "en": "As-Sa'di then gives the reason, in three steps. They came with the complete cause that brings punishment on. Nothing stood against that cause, neither repentance nor anything else. And they had reached a place where respite and delay were already gone. Turn the three around, and this turning is ours, and they describe the life we are in now: respite is still running, and repentance can still stand between a sin and its outcome. Three verses on, 42:25 says that Allah accepts repentance from His servants, and its reflection sets out what repentance asks.",
+            "bn": "এরপর সা'দী কারণটা বলেন তিন ধাপে। শাস্তি ডেকে আনার পুরো কারণ তারা সঙ্গে করেই এনেছে। সেই কারণকে ঠেকানোর মতো কিছু ছিল না, না তওবা, না অন্য কিছু। আর তারা এমন জায়গায় পৌঁছে গেছে, যেখানে অবকাশ আর সময় পাওয়ার সুযোগ ফুরিয়ে গেছে। তিনটি কথা উল্টে ধরলে, আর উল্টে ধরাটা আমাদের, পাওয়া যায় আমাদের এখনকার জীবন: অবকাশ এখনো চলছে, গুনাহ আর তার পরিণামের মাঝখানে তওবা এখনো দাঁড়াতে পারে। তিন আয়াত পরেই ৪২:২৫ বলছে, আল্লাহ তাঁর বান্দাদের তওবা কবুল করেন। তওবা কী চায়, সে কথা আছে ওই আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The surah has already used this word for fear, and used it of the other side. In 42:18 the believers are mushfiquna minha, fearful of the Hour, and know that it is the truth, while those who do not believe in it ask for it to be hurried. Here it is the wrongdoers who are mushfiqin. Set side by side, and the comparison is ours, the believers' fear is felt while the Hour is still ahead, the wrongdoers' when it has arrived. The reflections on 52:27 and 70:27 follow this early fear and late fear through the Qur'an.",
+            "bn": "ভয়ের এ শব্দটি সূরায় আগেও এসেছে, তবে অন্য পক্ষের জন্য। ৪২:১৮ আয়াতে মুমিনরা 'মুশফিকূনা মিনহা', কিয়ামতকে তারা ভয় করে আর জানে তা সত্য। আর যারা তাতে বিশ্বাস করে না, তারা চায় তা তাড়াতাড়ি আসুক। আর এখানে 'মুশফিকীন' হলো যালিমরা। পাশাপাশি রাখলে, আর এ তুলনা আমাদের, মুমিনের ভয় কিয়ামত সামনে থাকতেই, যালিমের ভয় তা এসে যাওয়ার পর। আগেভাগের ভয় আর দেরিতে আসা ভয়, কুরআনজুড়ে এ দুটির খোঁজ আছে ৫২:২৭ ও ৭০:২৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deeds of Heart and Limb",
+          "bn": "অন্তরের আমল, অঙ্গের আমল"
+        },
+        "p": [
+          {
+            "en": "Against them the verse sets alladhina amanu wa 'amilu s-salihat, those who believed and did righteous deeds. At-Tabari explains: they believed in Allah and obeyed Him in this world in what He commanded and what He forbade. As-Sa'di opens both halves. They believed with their hearts in Allah, His books, His messengers and what those messengers brought. And the righteous deeds take in every good act, those of the heart and those of the limbs, the obligatory and the recommended.",
+            "bn": "তাদের বিপরীতে আয়াত রাখে আল্লাযীনা আমানূ ওয়া আমিলুস সালিহাত, যারা ঈমান এনেছে আর নেক আমল করেছে। তাবারীর ব্যাখ্যা: তারা আল্লাহর উপর ঈমান এনেছে, আর দুনিয়ায় তাঁর আদেশ ও নিষেধ মেনে চলেছে। সা'দী দুটি অংশই খুলে দেখান। তারা অন্তর দিয়ে ঈমান এনেছে আল্লাহর উপর, তাঁর কিতাব ও রাসূলদের উপর, আর রাসূলেরা যা এনেছেন তার উপর। আর নেক আমলের মধ্যে পড়ে সব ভালো কাজ: অন্তরের আমল, অঙ্গের আমল, ফরয-ওয়াজিব যেমন, মুস্তাহাবও তেমন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rawda, Where Plants Grow Thick",
+          "bn": "রাওদা, সবুজে ভরা জায়গা"
+        },
+        "p": [
+          {
+            "en": "Fi rawdati l-jannat: in the meadows of the gardens. A rawda, says at-Tabari, is a place where plants grow in abundance, and the Arabs do not use the word for places of trees; he cites a line of the poet Abu n-Najm. Al-Qurtubi calls it a pleasant spot, full of green, and refers back to his comment in Surah ar-Rum, where 30:15 has the word in the singular. The Muyassar paraphrases more freely: the orchards of the gardens, their palaces, and the bliss of the Hereafter.",
+            "bn": "ফী রাওদাতিল জান্নাত: জান্নাতের বাগিচাগুলোতে। তাবারী বলেন, রাওদা হলো এমন জায়গা যেখানে প্রচুর লতাপাতা জন্মায়। গাছপালার জায়গাকে আরবরা এ নামে ডাকে না। এর পক্ষে তিনি কবি আবুন নাজমের একটি পঙ্‌ক্তি আনেন। কুরতুবীর কথায় রাওদা মনোরম জায়গা, সবুজে ভরা। তিনি মনে করিয়ে দেন, শব্দটির আলোচনা সূরা রূমে হয়ে গেছে। সেখানে ৩০:১৫ আয়াতে শব্দটি আছে একবচনে। মুয়াসসারের ভাষা আরও খোলামেলা: জান্নাতের বাগান, তার প্রাসাদ আর আখিরাতের নিয়ামত।"
+          },
+          {
+            "en": "Behind the picture, at-Tabari says, stands its meaning: it tells of the joy and bliss they are in. Through his own chain he relays from Ibn 'Abbas (RA) that they are in the meadows of Paradise and its bliss. As-Sa'di reasons from how the two words are joined. A thing takes its measure from what it is attached to, so a meadow that belongs to Paradise is not to be judged by meadows seen here. He speaks of flowing rivers, fruiting trees, singing birds and the company of everyone loved, growing only lovelier with time.",
+            "bn": "তাবারী বলেন, এ ছবির আড়ালে আসল কথা হলো তারা যে আনন্দ আর নিয়ামতে আছে তার খবর। নিজের সনদে তিনি ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: তারা থাকবে জান্নাতের বাগিচায় ও তার নিয়ামতে। সা'দী যুক্তি নেন দুই শব্দের জোড় থেকে। কোনো জিনিস যার সঙ্গে যুক্ত, তার মান হয় সেটির মতোই। তাই যে বাগিচা জান্নাতের, তাকে এখানকার বাগিচা দিয়ে মাপা চলে না। তিনি বলেন বয়ে চলা নদী, ফলে ভরা গাছ, পাখির গান আর প্রিয় সবার সঙ্গে মিলনের কথা। যত দিন যায়, তার সৌন্দর্য কেবল বাড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Asked Is Refused",
+          "bn": "চাইলে ফেরানো হয় না"
+        },
+        "p": [
+          {
+            "en": "Lahum ma yasha'una 'inda rabbihim: they have whatever they wish, with their Lord. At-Tabari glosses it as what their souls desire and what their eyes delight in. As-Sa'di says that whatever they want is there, and whatever they ask for comes. Ibn Kathir names some of the wishes: food and drink, clothing, homes, sights, spouses and other delights. What the words 'with their Lord' add is taken up at 39:34, where the same promise returns, and the reach of every wish at 16:31.",
+            "bn": "লাহুম মা ইয়াশাঊনা ইনদা রাব্বিহিম: তাদের রবের কাছে তারা যা চাইবে, তা-ই তাদের জন্য। তাবারীর ব্যাখ্যায়, মন যা চায় আর চোখ যাতে জুড়ায়। সা'দী বলেন, তারা যা ইচ্ছা করবে তা হাজির, যা চাইবে তা মিলবে। ইবন কাসীর কিছু চাওয়ার নাম করেন: খাবার, পানীয়, পোশাক, ঘর, দৃশ্য, জীবনসঙ্গী আর নানা আনন্দ। 'তাদের রবের কাছে' কথাটি কী যোগ করে, সে আলোচনা আছে ৩৯:৩৪ আয়াতে, যেখানে এই ওয়াদা আবার এসেছে। আর সব চাওয়া পূরণের ব্যাপ্তি নিয়ে কথা আছে ১৬:৩১ আয়াতে।"
+          },
+          {
+            "en": "Al-Qurtubi's gloss on the wish is brief: of bliss and abundant reward. Ibn Kathir and as-Sa'di go further and describe these delights with a phrase about what no eye has seen, without naming where it comes from; the hadith that carries it is quoted in full in the reflection on 32:17. None of the commentaries read here names a hadith for this verse, so none is presented here as its explanation.",
+            "bn": "এই চাওয়া নিয়ে কুরতুবীর ব্যাখ্যা ছোট: নিয়ামত আর প্রচুর প্রতিদান। ইবন কাসীর ও সা'দী আরও এগিয়ে এসব আনন্দের বর্ণনায় সেই কথাটি ব্যবহার করেন, যা কোনো চোখ দেখেনি। কথাটি কোথা থেকে এসেছে তা তাঁরা বলেন না। যে হাদীসে এটি আছে, তা পুরো উদ্ধৃত হয়েছে ৩২:১৭ আয়াতের আলোচনায়। এখানে দেখা কোনো তাফসীর এ আয়াতের জন্য কোনো হাদীসের নাম করেনি। তাই এর ব্যাখ্যা হিসেবে এখানে কোনো হাদীস আনা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Great, in Whose Measure?",
+          "bn": "কার মাপে এত বড়?"
+        },
+        "p": [
+          {
+            "en": "Dhalika huwa l-fadlu l-kabir: that is the great bounty. At-Tabari explains the size by comparison: it is a bounty from Allah to them, and it exceeds every bliss and honour by which some people of this world are set above others. Al-Qurtubi declines to measure it. It cannot be described, and minds cannot reach what it truly is, for when the True One says 'great', who is there to estimate its extent? The Muyassar speaks in the same way. For Ibn Kathir it is the tremendous triumph and the complete blessing that takes in everything.",
+            "bn": "যালিকা হুওয়াল ফাদলুল কাবীর: এটাই বড় অনুগ্রহ। কত বড়, তাবারী তা বোঝান তুলনা দিয়ে। এ তাদের উপর আল্লাহর অনুগ্রহ, আর দুনিয়ায় যত নিয়ামত ও সম্মানে একজন আরেকজনের চেয়ে এগিয়ে থাকে, এ তার সব কিছুকে ছাড়িয়ে যায়। কুরতুবী মাপতেই যান না। এর বর্ণনা হয় না, এর আসল রূপ পর্যন্ত বুদ্ধি পৌঁছায় না। কারণ যিনি পরম সত্য তিনি যখন বলেন 'বড়', তখন তার পরিমাণ আন্দাজ করবে কে? মুয়াসসারের কথাও একই ধাঁচের। ইবন কাসীরের কাছে এ হলো বিরাট সাফল্য আর পরিপূর্ণ নিয়ামত, যা সব কিছুকে ঘিরে নেয়।"
+          },
+          {
+            "en": "As-Sa'di looks past the gardens to the One who gives them. Is there any triumph, he asks, greater than winning Allah's pleasure and enjoying nearness to Him in the home of His honour? A remark of our own: the verse has just named this group's faith and deeds, yet what they receive is called fadl, a bounty, and not a wage. The word comes back in 42:26, where He gives them increase from His bounty. And 33:47 announces a great bounty to the believers; its reflection reads that promise through this verse.",
+            "bn": "সা'দীর চোখ বাগান পেরিয়ে যায় বাগানের দাতার দিকে। তাঁর প্রশ্ন: আল্লাহর সন্তুষ্টি পাওয়া আর তাঁর সম্মানের ঘরে তাঁর নৈকট্যের স্বাদ পাওয়ার চেয়ে বড় সাফল্য কি আর আছে? আমাদের একটা কথা: আয়াত একটু আগেই এ দলের ঈমান আর আমলের কথা বলেছে, তবু তারা যা পায় তার নাম দিয়েছে ফাদল, অনুগ্রহ। মজুরি বলেনি। শব্দটি ফিরে আসে ৪২:২৬ আয়াতে, যেখানে তিনি নিজ অনুগ্রহে তাদের আরও বাড়িয়ে দেন। আর ৩৩:৪৭ মুমিনদের শোনায় এক বড় অনুগ্রহের সুসংবাদ। সেখানকার আলোচনা ওই ওয়াদাকে পড়ে এ আয়াতের আলোয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Is This Beside That?",
+          "bn": "কোথায় এ, আর কোথায় সে?"
+        },
+        "p": [
+          {
+            "en": "Having gone through both groups, Ibn Kathir stops and asks: fa-ayna hadha min hadha, where is this one beside that one? One stands on the open plains, humbled and disgraced, in a fear made certain against him by his own wrongdoing. The other is in the meadows of the gardens, among whatever he wishes. He gives no answer; the verse has already set the two next to each other. By our own count, eight of its words go to the wrongdoers and sixteen to the believers and what they are given.",
+            "bn": "দুই দলের কথা শেষ করে ইবন কাসীর থেমে প্রশ্ন করেন: ফা আইনা হাযা মিন হাযা, কোথায় এ আর কোথায় সে? একজন দাঁড়িয়ে খোলা ময়দানে, অপমানিত, লাঞ্ছিত। যে ভয় সে পাচ্ছে, তার নিজের যুলুমই সেটাকে নিশ্চিত করেছে। আরেকজন জান্নাতের বাগিচায়, যা চায় তার মাঝে। ইবন কাসীর জবাব দেন না। আয়াত তো দুজনকে আগেই পাশাপাশি রেখে দিয়েছে। আমাদের গোনায়, আয়াতের আটটি শব্দ যালিমদের নিয়ে, আর ষোলোটি মুমিনদের আর তাদের পাওয়া নিয়ে।"
+          },
+          {
+            "en": "That distance does not open on the Day itself. In the verse's own terms each side goes back to something done before it: what they earned on one side, belief and good deeds on the other. So the fear is worth letting in now, while it can still lead somewhere. If a particular wrong comes to mind on reading this, it can be left today, Allah can be asked to forgive it, and whatever was taken from someone can be given back. Fear that ends in a step like that has done its work.",
+            "bn": "এই দূরত্ব সেদিন হঠাৎ তৈরি হয় না। আয়াতের নিজের ভাষাতেই দুই পক্ষের গোড়া আগের কাজে: এক পাশে যা তারা কামাই করেছিল, আরেক পাশে ঈমান আর নেক আমল। তাই ভয়টাকে এখনই মনে জায়গা দেওয়া ভালো, যখন তা মানুষকে কোথাও পৌঁছে দিতে পারে। এ আয়াত পড়তে গিয়ে যদি নিজের কোনো অন্যায়ের কথা মনে পড়ে, আজই তা ছেড়ে দেওয়া যায়, আল্লাহর কাছে মাফ চাওয়া যায়, কারও কিছু নিয়ে থাকলে ফিরিয়ে দেওয়া যায়। যে ভয় এমন একটা পদক্ষেপে গিয়ে শেষ হয়, সে তার কাজ করে ফেলেছে।"
+          },
+          {
+            "en": "Hope deserves as much room. The verse that shows the fear goes on to the meadows and stays there until its last word. So take up a good deed as well, of the heart or of the hand, do it for His pleasure, and leave the size of the reward to the One who called it great. Who will stand where on that Day is also His to say.",
+            "bn": "আশাকেও ততটাই জায়গা দিতে হয়। যে আয়াত ভয় দেখায়, সে-ই এরপর বাগিচায় গিয়ে পৌঁছায়, আর শেষ শব্দ পর্যন্ত সেখানেই থাকে। তাই সঙ্গে একটা নেক আমলও হাতে তুলে নিন, অন্তরের হোক বা অঙ্গের। করুন তাঁর সন্তুষ্টির জন্য। প্রতিদান কত বড় হবে, তা ছেড়ে দিন তাঁর হাতে, যিনি তাকে বড় বলেছেন। সেদিন কে কোথায় দাঁড়াবে, সে কথাও তাঁরই বলার।"
+          }
+        ]
+      }
+    ]
+  },
   "42:23": {
     "sections": [
       {

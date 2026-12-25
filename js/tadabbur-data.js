@@ -65507,6 +65507,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When someone tells you the sin is on them, remember that the promise is empty; choose as the one who will answer for it, and never make that offer to anyone else.",
     "lessonBn": "কেউ যদি বলে 'গুনাহ আমার ঘাড়ে', মনে রাখুন কথাটা ফাঁকা। সিদ্ধান্ত নিন এটা জেনে যে জবাব আপনাকেই দিতে হবে, আর এমন প্রস্তাব নিজে কাউকে কখনো দেবেন না।"
+  },
+  "42:22": {
+    "reflectionEn": "You will see them afraid, the verse says, of what they themselves have earned, and what they fear will come down on them. Someone who is afraid can often still be spared. Here nothing is left to stand in the way, because the time for turning back is over. Then the same verse turns to those who believed and did good: green meadows in the gardens, whatever they wish, with their Lord, and a gift that He Himself calls great. I do not know where I will stand, and I cannot say it of anyone else. But I am still on this side of that Day, and a fear that comes to me now can still change something. What will I let it change?",
+    "reflectionBn": "আয়াত বলছে, আপনি তাদের দেখবেন ভীত, নিজেদেরই কামাই করা কাজের ভয়ে। আর যা নিয়ে ভয়, তা তাদের উপর এসে পড়বেই। ভয় পেলেও মানুষ অনেক সময় বেঁচে যায়। এখানে ঠেকানোর মতো আর কিছু নেই, কারণ ফিরে আসার সময় শেষ। এরপর একই আয়াত তাকায় তাদের দিকে, যারা ঈমান এনেছে আর ভালো কাজ করেছে: জান্নাতের সবুজ বাগিচা, রবের কাছে যা চায় তা-ই, আর এমন এক দান যাকে তিনি নিজে বড় বলেছেন। আমি কোথায় দাঁড়াব জানি না, অন্য কারও বেলায়ও বলতে পারি না। তবে সেই দিনের এপারে আমি এখনো আছি। যে ভয় আজ মনে আসে, তা এখনো কিছু বদলে দিতে পারে। আমি তাকে কী বদলাতে দেব?",
+    "pointsEn": [
+      "Which thing that I have done would I be afraid to see again, and what can I still put right about it this week?",
+      "When fear of Allah visits me, does it lead to a step, or do I wait for the feeling to pass?",
+      "Which good deed of the heart, one that nobody will see, can I begin today?",
+      "If I could have whatever I wish with my Lord, what would I ask for first, and am I living towards it?",
+      "Do I ever catch myself deciding who will be among the wrongdoers, when it is my own record I should be reading?"
+    ],
+    "pointsBn": [
+      "আমার করা কোন কাজটা আবার চোখের সামনে দেখতে ভয় লাগবে? এ সপ্তাহেই তার কতটুকু শুধরে নেওয়া যায়?",
+      "মনে আল্লাহর ভয় এলে আমি কি কোনো পদক্ষেপ নিই, নাকি ভয়টা কেটে যাওয়ার অপেক্ষা করি?",
+      "অন্তরের কোন নেক আমল, যা কেউ দেখবে না, আমি আজই শুরু করতে পারি?",
+      "রবের কাছে যা চাই তা-ই যদি পেতাম, সবার আগে কী চাইতাম? আমার জীবন কি সেদিকেই চলছে?",
+      "কে যালিমদের দলে পড়বে, আমি কি মনে মনে সেই ফয়সালা করতে বসি, অথচ পড়ার কথা ছিল নিজের আমলনামা?"
+    ],
+    "lessonEn": "Let the fear of what you have earned come now, while repentance can still answer it, and keep doing good in hope of the bounty that Allah Himself calls great.",
+    "lessonBn": "নিজের কামাইয়ের ভয়টা এখনই আসতে দিন, যখন তওবা দিয়ে তার জবাব দেওয়া যায়। আর আল্লাহ নিজে যে অনুগ্রহকে বড় বলেছেন, তার আশায় নেক আমল করে যান।"
   }
 };
 
