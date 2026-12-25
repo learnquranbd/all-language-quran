@@ -59913,6 +59913,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Honour those your parents honoured, let no old custom make a wrong thing right, and once you have turned from a past mistake, leave it with Allah's pardon.",
     "lessonBn": "মা-বাবা যাঁদের মান দিতেন, আপনিও তাঁদের মান দিন। পুরোনো রেওয়াজ বলে কোনো অন্যায়কে ঠিক ভাববেন না। আর অতীতের ভুল থেকে ফিরে এলে তা আল্লাহর ক্ষমার হাতে ছেড়ে দিন।"
+  },
+  "4:45": {
+    "reflectionEn": "Some of my worries have faces: who dislikes me, what they are saying, what they might do next. This verse was spoken to believers who had real opponents, and it did not hand them a list to study. It told them that Allah knows their enemies better than they do. Then it said twice that He is enough: enough to take care of them, and enough to help them. It gives me nobody to hate. It gives me somewhere to put the fear. I can be sensible, refuse advice that pulls me away from my faith, and stop trying to work out everything that others hold in their hearts. He knows it already. Can I tell Him tonight that He is enough, and then let myself rest?",
+    "reflectionBn": "আমার কিছু দুশ্চিন্তার মুখ আছে, মানুষের মুখ। কে আমাকে অপছন্দ করে, কে কী বলছে, সামনে কে কী করতে পারে। এ আয়াত যে মুমিনদের বলা হয়েছিল, তাদের সত্যিই বিরোধী ছিল। তবু তাদের হাতে মুখস্থ করার মতো কোনো তালিকা দেওয়া হয়নি। বলা হয়েছে, আল্লাহ তাদের শত্রুদের তাদের চেয়েও ভালো জানেন। তারপর দুবার বলা হয়েছে, তিনিই যথেষ্ট: আগলে রাখার জন্য যথেষ্ট, সাহায্য করার জন্যও যথেষ্ট। এ আয়াত আমাকে ঘৃণা করার মতো কাউকে দেয় না, দেয় ভয়টা নামিয়ে রাখার জায়গা। আমি সাবধান থাকতে পারি। যে পরামর্শ আমাকে ঈমান থেকে দূরে টানে, তা ফিরিয়ে দিতে পারি। কিন্তু কার মনে কী আছে, তার সবটা বের করার চেষ্টা এবার থামুক। তিনি তো আগে থেকেই জানেন। আজ রাতে কি তাঁকে বলতে পারি, আপনিই যথেষ্ট, আর তারপর একটু শান্ত হতে পারি?",
+    "pointsEn": [
+      "Whose dislike do I keep turning over in my mind, and what would change if I believed that Allah already knows it better than I do?",
+      "Whose advice about my faith do I listen to most, and is it bringing me nearer to Allah or slowly moving me away?",
+      "When I feel threatened, do I turn to Allah first, or only after every other support has failed?",
+      "Do I ask Allah only to remove what harms me, or also to take care of me and make what is good easy for me?",
+      "Have I ever called someone an enemy on a guess, when the real knowledge belongs to Allah?"
+    ],
+    "pointsBn": [
+      "কার অপছন্দের কথা আমি মনে মনে বারবার ঘুরিয়ে দেখি? আল্লাহ তা আমার চেয়ে ভালো জানেন, এ কথা মন থেকে মানলে কী বদলে যেত?",
+      "দ্বীনের ব্যাপারে কার কথা আমি সবচেয়ে বেশি শুনি? তা কি আমাকে আল্লাহর কাছে আনছে, নাকি ধীরে ধীরে দূরে সরাচ্ছে?",
+      "ভয় পেলে আমি কি আগে আল্লাহর দিকে ফিরি, নাকি আর সব ভরসা ফুরিয়ে গেলে তবেই?",
+      "আমি কি আল্লাহর কাছে শুধু ক্ষতি সরিয়ে দেওয়ার দোয়া করি, নাকি এটাও চাই যে তিনি আমার ভার নিন, ভালো কাজ আমার জন্য সহজ করে দিন?",
+      "আসল জানা তো আল্লাহর কাছে। তবু শুধু অনুমানের উপর কাউকে কি কখনো শত্রু বলে ফেলেছি?"
+    ],
+    "lessonEn": "Leave what you cannot know about those who oppose you to Allah, who knows it best, and ask Him for both things promised here: His care and His help.",
+    "lessonBn": "বিরোধীদের মনের যে কথা আপনার জানার উপায় নেই, তা ছেড়ে দিন আল্লাহর উপর, তিনিই সবচেয়ে ভালো জানেন। আর এখানে যে দুটির প্রতিশ্রুতি আছে, দুটিই তাঁর কাছে চান: তাঁর অভিভাবকত্ব আর তাঁর সাহায্য।"
   }
 };
 

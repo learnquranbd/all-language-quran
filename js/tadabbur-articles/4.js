@@ -3615,6 +3615,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:45": {
+    "sections": [
+      {
+        "h": {
+          "en": "Reassurance Before the Details",
+          "bn": "বিবরণের আগে আশ্বাস"
+        },
+        "p": [
+          {
+            "en": "Verse 4:44 has just shown the believers a group who were given a portion of the Scripture, who buy error and want them to lose the way too. What a listener expects next is detail: who are they, and what have they done? That detail does come, in 4:46. But between the warning and the particulars the Qur'an sets nine Arabic words addressed to the believers themselves: Allah knows your enemies best, Allah is enough as a wali, and Allah is enough as a nasir. The reassurance arrives before the explanation.",
+            "bn": "৪:৪৪ আয়াতে মুমিনদের দেখানো হলো একদল মানুষকে, যাদের কিতাবের একটা অংশ দেওয়া হয়েছিল। তারা গোমরাহি কিনে নেয়, আর চায় মুমিনরাও পথ হারাক। শ্রোতা এবার বিবরণ শুনতে চাইবে: এরা কারা, কী করেছে? সে বিবরণ আসে ৪:৪৬ আয়াতে। কিন্তু সতর্কবার্তা আর বিবরণের মাঝখানে কুরআন বসিয়ে দেয় নয়টি আরবি শব্দ, যার সম্বোধন সোজা মুমিনদের দিকে। আল্লাহ তোমাদের শত্রুদের সবচেয়ে ভালো জানেন, ওয়ালী হিসেবে আল্লাহই যথেষ্ট, নাসীর হিসেবেও আল্লাহই যথেষ্ট। ব্যাখ্যা আসার আগেই আশ্বাস এসে গেল।"
+          },
+          {
+            "en": "The verse makes three short statements, and the name of Allah stands in each of them. The enemies are mentioned once, in a single word, and nothing is said here about their numbers, their strength or their plans. What the verse describes is the One who stands with the believers. At-Tabari introduces it as Allah telling them of the enmity of those whose advice He had forbidden them to seek in their religion, and then he turns to the two promises that follow.",
+            "bn": "আয়াতে ছোট ছোট তিনটি কথা, আর তিনটিতেই আল্লাহর নাম আছে। শত্রুদের উল্লেখ একবার, একটিমাত্র শব্দে। তাদের সংখ্যা কত, শক্তি কেমন, পরিকল্পনা কী, এখানে তার কিছুই বলা হয়নি। আয়াত চেনায় তাঁকে, যিনি মুমিনদের সঙ্গে আছেন। তাবারী আয়াতটি শুরু করেন এভাবে: দ্বীনের ব্যাপারে যাদের পরামর্শ নিতে আল্লাহ মুমিনদের নিষেধ করেছিলেন, তাদের শত্রুতার খবর তিনি এবার জানিয়ে দিচ্ছেন। তারপর তিনি যান পরের দুটি প্রতিশ্রুতির কথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No One's Name Goes Here",
+          "bn": "এখানে কারও নাম বসানো যায় না"
+        },
+        "p": [
+          {
+            "en": "One thing must be clear before going further. At-Tabari and al-Muyassar say that the enemies meant are \"these Jews\", pointing back to the group in 4:44. They are particular people, around Madinah in the lifetime of the Prophet ﷺ, and the article on 4:46 sets out what they did. The verse describes them, and it licenses nothing against any Jew today or against any living person or community. The words \"your enemies\" are not a blank in which a reader may write a neighbour, a relative or a people.",
+            "bn": "সামনে এগোনোর আগে একটা কথা পরিষ্কার থাকা দরকার। তাবারী ও মুয়াসসার বলেন, এখানে শত্রু বলতে \"এই ইহুদিরা\", অর্থাৎ ৪:৪৪ আয়াতের সেই দলটি। তারা নবী ﷺ-এর জীবদ্দশায় মদীনার আশপাশের নির্দিষ্ট কিছু মানুষ। তারা কী করেছিল, তা আছে ৪:৪৬ আয়াতের আলোচনায়। আয়াতটি তাদেরই বর্ণনা দেয়। আজকের কোনো ইহুদির বিরুদ্ধে, কিংবা জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে, এ আয়াত কোনো কিছুর অনুমতি দেয় না। \"তোমাদের শত্রু\" কথাটা কোনো ফাঁকা ঘর নয় যে পাঠক সেখানে প্রতিবেশী, আত্মীয় বা কোনো জাতির নাম লিখে দেবে।"
+          },
+          {
+            "en": "The comment itself keeps the matter narrow. What at-Tabari says was forbidden is seeking these people's advice \"in your religion\"; he does not speak here of trade, of neighbours or of fair dealing. Those have their own verse: 60:8 says that Allah does not forbid kindness and justice towards people who have not fought the believers over religion or driven them from their homes. And if it is Allah who knows best who an enemy is, that is a reason for the rest of us to be slow with the word.",
+            "bn": "তাফসীরের কথাও বিষয়টাকে ছোট পরিসরে রাখে। তাবারীর ভাষায় নিষেধ ছিল এদের কাছে \"তোমাদের দ্বীনের ব্যাপারে\" পরামর্শ চাওয়া। বেচাকেনা, পাড়াপড়শি বা ন্যায্য আচরণের কথা তিনি এখানে তোলেননি। সেসবের জন্য আলাদা আয়াত আছে। ৬০:৮ বলে, যারা দ্বীনের কারণে মুমিনদের সঙ্গে লড়েনি, তাদের ঘরবাড়ি থেকেও বের করে দেয়নি, তাদের প্রতি সদাচার ও ইনসাফ করতে আল্লাহ নিষেধ করেন না। আর কে শত্রু তা যদি আল্লাহই সবচেয়ে ভালো জানেন, তাহলে শব্দটা মুখে আনতে আমাদেরই তো দেরি করা উচিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better Than You Know Them",
+          "bn": "তোমাদের চেয়েও ভালো জানেন"
+        },
+        "p": [
+          {
+            "en": "A'lam has the shape of a comparative, so a question follows: He knows better than whom? Most of the comments supply the answer in a word, minkum, than you. At-Tabari has it: Allah knows better than you, believers, the enmity these people bear you. Al-Muyassar says nearly the same, and al-Baghawi and al-Qurtubi add only that one word. Read this way, the verse sets two kinds of knowledge side by side. The believers hear words and see conduct; Allah knows what is carried behind them.",
+            "bn": "আ'লাম শব্দটির গড়ন তুলনার। তাই প্রশ্ন ওঠে, কার চেয়ে ভালো জানেন? বেশির ভাগ তাফসীর উত্তরটা দেয় এক শব্দে: মিনকুম, তোমাদের চেয়ে। তাবারী বলেন, হে মুমিনরা, তোমাদের প্রতি এদের শত্রুতার কথা আল্লাহ তোমাদের চেয়ে ভালো জানেন। মুয়াসসারের কথাও প্রায় তা-ই, আর বাগাভী ও কুরতুবী শুধু ওই একটি শব্দই যোগ করেন। এভাবে পড়লে দুই রকম জানা পাশাপাশি এসে দাঁড়ায়। মুমিনরা কথা শোনে, আচরণ দেখে। সেসবের আড়ালে কী আছে, তা জানেন আল্লাহ।"
+          },
+          {
+            "en": "Al-Qurtubi then allows a second reading. A'lam may carry the sense of 'alim, Knowing, with nobody being compared. His parallel is 30:27, where ahwan, which looks like \"easier\", is explained as hayyin, easy; the debate over that word is told in the article on that verse. He leaves both readings standing. The first humbles the believers' judgement, since they are told that they see less than He does. The second needs no rival at all: Allah knows your enemies, whether anyone else knows them or not.",
+            "bn": "এরপর কুরতুবী দ্বিতীয় একটি পাঠের সুযোগ রাখেন। আ'লাম এখানে 'আলীম অর্থেও হতে পারে, অর্থাৎ যিনি জানেন, কারও সঙ্গে তুলনা ছাড়াই। নজির হিসেবে তিনি আনেন ৩০:২৭ আয়াতের আহওয়ান শব্দটি। দেখতে তা \"বেশি সহজ\", অথচ ব্যাখ্যা করা হয় হাইয়্যিন, মানে সহজ। সেই শব্দ নিয়ে মতভেদের কথা আছে ওই আয়াতের আলোচনায়। দুটি পাঠই তিনি রেখে দেন। প্রথমটি মুমিনদের নিজের বিচারবুদ্ধি নিয়ে বিনয়ী করে, কারণ তাঁর তুলনায় তারা কমই দেখে। দ্বিতীয়টিতে তুলনার কেউ নেই: আর কেউ জানুক বা না জানুক, আল্লাহ তোমাদের শত্রুদের জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told So They Would Beware",
+          "bn": "জানানো হলো, যাতে সাবধান হয়"
+        },
+        "p": [
+          {
+            "en": "Why tell the believers this at all? At-Tabari explains the purpose. They are to stop, in obedience, at what they were forbidden, and not go to these people for advice in their religion, because Allah knows better the deceit, the enmity and the envy they hold towards them. They seek to bring ruin on the believers, he says, and want them to stray from the clear road of truth and so perish. Ibn Kathir needs only a few words for it: He knows them, and He warns you against them.",
+            "bn": "মুমিনদের এ কথা জানানোর দরকার কী ছিল? উদ্দেশ্যটা তাবারী খুলে বলেন। যা নিষেধ করা হয়েছে, আনুগত্যের সঙ্গে সেখানে থেমে যেতে হবে। দ্বীনের ব্যাপারে এদের কাছে পরামর্শ চাওয়া যাবে না। কারণ মুমিনদের প্রতি এদের মনে যে ধোঁকা, শত্রুতা আর হিংসা আছে, তা আল্লাহই ভালো জানেন। তাবারী বলেন, এরা মুমিনদের বিপদ খোঁজে, আর চায় তারা হকের খোলা রাস্তা থেকে সরে গিয়ে ধ্বংস হোক। ইবন কাসীরের লাগে অল্প কয়েকটি শব্দ: তিনি তাদের জানেন, আর তোমাদের তাদের ব্যাপারে সতর্ক করছেন।"
+          },
+          {
+            "en": "The commentators word the practical point differently. Al-Baghawi says: so do not seek their advice, for they are your enemies. Al-Qurtubi says: so do not take them as companions, for they are your enemies. At-Tabari has the limit already seen, in your religion. On this verse none of the three speaks of attacking anyone or of hunting for hidden hostility. What they ask for is care over whom a believer goes to, for advice or for company. And that care rests on what Allah has told them, not on their own suspicion.",
+            "bn": "কাজের কথাটা একেকজন একেক শব্দে বলেন। বাগাভী বলেন, কাজেই তাদের কাছে পরামর্শ চেয়ো না, কারণ তারা তোমাদের শত্রু। কুরতুবী বলেন, কাজেই তাদের সঙ্গী বানিয়ো না, কারণ তারা তোমাদের শত্রু। তাবারীর সীমাটা আগেই দেখা গেছে: তোমাদের দ্বীনের ব্যাপারে। এ আয়াতের ব্যাখ্যায় তিনজনের কেউই কাউকে আক্রমণ করার কথা বলেন না, লুকানো শত্রুতা খুঁজে বেড়ানোর কথাও না। তাঁরা চান সতর্কতা: পরামর্শ বা সঙ্গের জন্য মুমিন কার কাছে যাচ্ছে। সেই সতর্কতা দাঁড়িয়ে আছে আল্লাহর জানানো কথার উপর, নিজের সন্দেহের উপর নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Statement That Asks Something",
+          "bn": "খবরের ভেতরে এক নির্দেশ"
+        },
+        "p": [
+          {
+            "en": "Wa kafa bi-llahi waliyyan: and Allah is enough as a wali. As it stands, this is a statement. Al-Qurtubi looks at the small ba' in front of the name of Allah and calls it extra, added because of the meaning: iktafu bi-llah, be content with Allah, and He will be enough for you against your enemies. Al-Baghawi quotes az-Zajjaj to the same effect: be content with Allah as wali, and be content with Allah as nasir. A sentence shaped like news is heard as something to do.",
+            "bn": "ওয়া কাফা বিল্লাহি ওয়ালিয়্যা: ওয়ালী হিসেবে আল্লাহই যথেষ্ট। বাক্যটা দেখতে একটা খবর। আল্লাহর নামের আগে যে ছোট্ট বা হরফ, কুরতুবী তাকে বলেন অতিরিক্ত। অর্থের প্রয়োজনেই তা এসেছে: ইকতাফূ বিল্লাহ, আল্লাহকেই যথেষ্ট মেনে নাও, তোমাদের শত্রুদের মোকাবিলায় তিনিই যথেষ্ট হবেন। বাগাভী যাজ্জাজের একই রকম কথা আনেন: ওয়ালী হিসেবে আল্লাহকে যথেষ্ট মেনে নাও, নাসীর হিসেবেও আল্লাহকে যথেষ্ট মেনে নাও। বাক্যের চেহারা খবরের, অথচ শ্রোতা তাতে করার মতো একটা কাজ শুনতে পায়।"
+          },
+          {
+            "en": "At-Tabari hears the same call and spells it out in three commands: trust in Allah, rely on Him, and turn your longing to Him and to no one besides Him. Then he says what follows: He will take care of what weighs on you, and He will help you against your enemies. In the verse the sufficiency is stated as a fact, already true before anyone acts on it. In his comment the believers are asked to live by that fact. As for waliyyan and nasiran, al-Qurtubi says they either clarify in what respect He is enough or describe a state.",
+            "bn": "তাবারীও একই ডাক শোনেন, আর তিনটি আদেশে তা খুলে দেন: আল্লাহর উপর আস্থা রাখো, তাঁর উপর ভরসা করো, আর মনের চাওয়া তাঁর দিকেই ফেরাও, অন্য কারও দিকে নয়। এরপর বলেন এর ফল কী: তোমাদের যা ভাবনায় ফেলে, তার জন্য তিনিই যথেষ্ট হবেন, আর শত্রুদের বিরুদ্ধে তোমাদের সাহায্য করবেন। আয়াতে যথেষ্ট হওয়াটা এমন সত্য, যা কেউ কিছু করার আগে থেকেই সত্য। তাবারীর ব্যাখ্যায় মুমিনদের বলা হচ্ছে সেই সত্যের উপর চলতে। ওয়ালিয়্যান ও নাসীরান শব্দ দুটি নিয়ে কুরতুবী বলেন, হয় তা খোলাসা করে কোন দিক থেকে তিনি যথেষ্ট, নয়তো অবস্থা বোঝায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Wali Guards",
+          "bn": "ওয়ালী যা আগলে রাখেন"
+        },
+        "p": [
+          {
+            "en": "What does this wali do? At-Tabari answers that Allah takes charge of you and of your affairs, surrounding you with care and standing guard over you. Then he names what the guarding is against: that your enemies should unsettle you out of your religion, or turn you back from following your Prophet. He mentions no loss of land or goods. The danger he has in view is already named in 4:44, losing the way, and what this wali keeps safe is the believers' hold on their faith.",
+            "bn": "এই ওয়ালী কী করেন? তাবারীর উত্তর: আল্লাহ তোমাদের ভার নেন, তোমাদের বিষয়াদির ভার নেন, চারদিক থেকে তোমাদের আগলে রাখেন আর পাহারা দেন। পাহারা কিসের বিরুদ্ধে, তা-ও তিনি বলে দেন: শত্রুরা যেন তোমাদের টলিয়ে দ্বীন থেকে সরিয়ে না দেয়, তোমাদের নবীর অনুসরণ থেকে ফিরিয়ে না আনে। জমি বা সম্পদ হারানোর কথা তিনি তোলেননি। তাঁর চোখে বিপদ সেটাই, যার নাম ৪:৪৪ আয়াতে এসেছে: পথ হারানো। এই ওয়ালী নিরাপদ রাখেন মুমিনের ঈমান আঁকড়ে থাকাকে।"
+          },
+          {
+            "en": "As-Sa'di describes the same charge from its gentler side. Allah takes care of the states of His servants, is kind to them in all their affairs, and makes easy for them what leads to their happiness and success. Ibn Kathir adds for whom this is: He is enough as a wali for whoever takes refuge in Him. Put side by side, the three comments say what the believers are guarded from, how they are looked after while they are guarded, and who it is that receives this care.",
+            "bn": "সা'দী একই দায়িত্বের কোমল দিকটা দেখান। আল্লাহ তাঁর বান্দাদের সব অবস্থার ভার নেন, তাদের প্রতিটি বিষয়ে তাদের সঙ্গে কোমল আচরণ করেন, আর যাতে তাদের সৌভাগ্য ও সফলতা, তা তাদের জন্য সহজ করে দেন। এ আশ্রয় কার জন্য, সে কথা যোগ করেন ইবন কাসীর: যে তাঁর কাছে আশ্রয় নেয়, ওয়ালী হিসেবে তিনি তার জন্য যথেষ্ট। তিনটি ব্যাখ্যা পাশাপাশি রাখলে পুরো ছবি মেলে। মুমিনকে কী থেকে আগলে রাখা হয়, আগলে রেখে কেমন যত্ন নেওয়া হয়, আর কে এই যত্ন পায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Help That Also Makes Clear",
+          "bn": "যে সাহায্য চিনিয়েও দেয়"
+        },
+        "p": [
+          {
+            "en": "The second name faces outward. Allah is enough, says at-Tabari, as a helper for you against your enemies and the enemies of your religion, and against anyone who seeks your ruin and wants your religion made crooked. Ibn Kathir again says for whom: for whoever asks Him for help. As-Sa'di's sentence has three parts. Allah helps His servants against their enemies, He makes clear to them what they should beware of from them, and He aids them against them.",
+            "bn": "দ্বিতীয় নামটির মুখ বাইরের দিকে। তাবারী বলেন, তোমাদের শত্রু ও তোমাদের দ্বীনের শত্রুদের বিরুদ্ধে সাহায্যকারী হিসেবে আল্লাহই যথেষ্ট। যে তোমাদের বিপদ খোঁজে আর তোমাদের দ্বীনকে বাঁকা করতে চায়, তার বিরুদ্ধেও। কার জন্য, ইবন কাসীর এখানেও তা বলেন: যে তাঁর কাছে সাহায্য চায়, তার জন্য। সা'দীর বাক্যে তিনটি অংশ। আল্লাহ শত্রুদের বিরুদ্ধে বান্দাদের সাহায্য করেন, তাদের দিক থেকে কোন ব্যাপারে সাবধান থাকতে হবে তা স্পষ্ট করে দেন, আর তাদের মোকাবিলায় সহায়তা দেন।"
+          },
+          {
+            "en": "The middle part is easy to pass over. For as-Sa'di, being shown what to beware of is itself part of Allah's help, and that joins the end of the verse to its beginning: He who knows the enemies best is He who makes the danger plain. As-Sa'di then weighs the two names against each other. In Allah's care there is good arriving; in His help there is harm removed. The articles on 2:107 and 29:22 look at the same pair where the verse denies it to all besides Allah. Here it is affirmed of Him.",
+            "bn": "মাঝের অংশটা সহজেই চোখ এড়িয়ে যায়। কোথায় সাবধান হতে হবে তা দেখিয়ে দেওয়াকেও সা'দী আল্লাহর সাহায্যের মধ্যে ধরেন। এতে আয়াতের শেষটা এসে মেলে তার শুরুর সঙ্গে। যিনি শত্রুদের সবচেয়ে ভালো জানেন, বিপদটা স্পষ্ট করে দেন তিনিই। এরপর সা'দী নাম দুটি পাশাপাশি ওজন করেন: আল্লাহর অভিভাবকত্বে কল্যাণ আসে, আর তাঁর সাহায্যে অনিষ্ট দূর হয়। ২:১০৭ ও ২৯:২২ আয়াতের আলোচনায় এই জোড়াটাই আছে, তবে সেখানে বলা হয়েছে, আল্লাহ ছাড়া আর কেউ এমন নেই। এখানে সরাসরি বলা হলো, তিনি আছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Enough, Said Twice Over",
+          "bn": "যথেষ্ট, এক আয়াতে দুবার"
+        },
+        "p": [
+          {
+            "en": "The words kafa bi-llah, Allah is enough, come in sixteen verses of the Qur'an, and eight of the sixteen are in this surah. He is enough as Reckoner (4:6), as Knower (4:70), as Witness (4:79), as the One entrusted with affairs (4:81). Only in 4:45 are the words said twice in one verse. Compare 25:31, where a single \"enough\" carries two names, a guide and a helper. The tafsirs read here do not comment on the repetition. What a reader can see is that each name has been given a whole sentence of its own.",
+            "bn": "কাফা বিল্লাহ, আল্লাহই যথেষ্ট, কথাটি কুরআনের ষোলোটি আয়াতে এসেছে, তার আটটিই এই সূরায়। তিনি যথেষ্ট হিসাব গ্রহণকারী হিসেবে (৪:৬), সর্বজ্ঞ হিসেবে (৪:৭০), সাক্ষী হিসেবে (৪:৭৯), কাজের ভার যাঁকে দেওয়া হয় সেই হিসেবে (৪:৮১)। এক আয়াতে দুবার কথাটি এসেছে শুধু ৪:৪৫ আয়াতে। তুলনা করুন ২৫:৩১ আয়াতের সঙ্গে, সেখানে একটি \"যথেষ্ট\" দুটি নাম বহন করে: পথপ্রদর্শক ও সাহায্যকারী। এখানে দেখা তাফসীরগুলো এই পুনরাবৃত্তি নিয়ে কিছু বলে না। পাঠক যা দেখতে পান তা হলো, প্রতিটি নামকে দেওয়া হয়েছে নিজের একটা পুরো বাক্য।"
+          },
+          {
+            "en": "Thirty verses later the two words return as a prayer. In 4:75 oppressed men, women and children ask their Lord to appoint for them, from Himself, a wali, and to appoint for them, from Himself, a nasir; the article on 4:74 to 4:76 tells of them. What this verse states, they ask for. No tafsir read here attaches a hadith to 4:45. A general narration in Sunan Abu Dawud (1537), not tied to this verse and with no grading from the collector on that page, has the Prophet ﷺ turning to Allah for protection when he feared a people. Its wording is in the article on 40:27.",
+            "bn": "ত্রিশ আয়াত পরে শব্দ দুটি ফিরে আসে দোয়া হয়ে। ৪:৭৫ আয়াতে নিপীড়িত পুরুষ, নারী ও শিশুরা তাদের রবের কাছে চায়, তিনি যেন নিজের পক্ষ থেকে তাদের জন্য একজন ওয়ালী ঠিক করে দেন, নিজের পক্ষ থেকে একজন নাসীরও ঠিক করে দেন। তাদের কথা আছে ৪:৭৪ থেকে ৪:৭৬ আয়াতের আলোচনায়। এ আয়াত যা জানায়, তারা সেটাই চায়। এখানে দেখা কোনো তাফসীর ৪:৪৫ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি। সুনান আবু দাউদে (১৫৩৭) একটি সাধারণ বর্ণনা আছে, যা এ আয়াতের সঙ্গে যুক্ত নয়, আর সেখানে সংকলকের দেওয়া কোনো মানও নেই। কোনো কওমের ব্যাপারে আশঙ্কা হলে নবী ﷺ আল্লাহর কাছে সুরক্ষা চাইতেন, বর্ণনাটি সে কথাই বলে। তার ভাষ্য আছে ৪০:২৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Less Guessing, More Asking",
+          "bn": "অনুমান কমুক, চাওয়া বাড়ুক"
+        },
+        "p": [
+          {
+            "en": "The verse leaves a believer with work to do, but the work is not keeping watch on people. An evening can go by in counting who dislikes us, what was said, and what may be coming next. All of that is known already, and by One who does not have to guess. Sensible care still has its place, since as-Sa'di counts being shown the danger as part of the help: a wrong can be reported, a door can be locked. What the verse takes away is the need to know everything before we can rest.",
+            "bn": "এ আয়াত মুমিনের হাতে কাজ দেয়, তবে সে কাজ মানুষের উপর নজরদারি নয়। কে আমাদের অপছন্দ করে, কে কী বলল, সামনে কী আসতে পারে, এসব গুনতে গুনতেই একটা সন্ধ্যা কেটে যায়। অথচ সবই আগে থেকে জানা আছে তাঁর, যাঁকে অনুমান করতে হয় না। সাধারণ সাবধানতার জায়গা তাতে ফুরায় না, কারণ সা'দী বিপদ দেখিয়ে দেওয়াকেও সাহায্যের অংশ বলেছেন। অন্যায় হলে জানানো যায়, দরজায় তালা দেওয়া যায়। শুধু একটা বোঝা নেমে যায়: সব জেনে তবেই শান্ত হতে হবে, এই বোঝা।"
+          },
+          {
+            "en": "The verse also leaves a question about oneself, and about no group of people. What at-Tabari says this wali guards is a believer's hold on the religion and on following the Prophet ﷺ. So the thing to watch is that hold, in my own heart. After a month of what I have read, heard and repeated, am I nearer to the prayer, the Qur'an and the way of the Prophet ﷺ, or have I been moved a little from each of them? Where I have been moved, the verse has already told me whom to turn to: Allah, who is enough as a wali.",
+            "bn": "আয়াতটি একটা প্রশ্নও রেখে যায়। প্রশ্নটা নিজেকে নিয়ে, কোনো দলের মানুষকে নিয়ে নয়। তাবারীর কথায় এই ওয়ালী যা আগলে রাখেন, তা হলো দ্বীনের উপর আর নবী ﷺ-এর অনুসরণের উপর মুমিনের অটল থাকা। তাই খেয়াল রাখার জিনিস সেটাই, আর তা আমার নিজের অন্তরে। এক মাস ধরে যা পড়েছি, শুনেছি আর বলেছি, তার পর আমি কি সালাত, কুরআন আর নবী ﷺ-এর পথের আরও কাছে এসেছি, নাকি প্রতিটি থেকেই একটু একটু করে সরে গেছি? যেখানে সরে গেছি, সেখানে কার দিকে ফিরতে হবে, আয়াত তা আগেই বলে দিয়েছে: আল্লাহর দিকে, ওয়ালী হিসেবে যিনি যথেষ্ট।"
+          },
+          {
+            "en": "Then ask, using the verse's two words. This is not a narrated supplication, only its meaning turned into a request: O Allah, You know what I do not know. Be my wali, and keep my heart from being shaken out of its faith. Be my nasir, and show me what I should beware of. You are enough for me. And one question to end on: of the two things promised here, the good He brings and the harm He removes, which do I forget to ask Him for?",
+            "bn": "তারপর আয়াতের শব্দ দুটি নিয়েই চান। এটি বর্ণিত কোনো দোয়া নয়, আয়াতের অর্থটাকেই চাওয়ার ভাষায় বলা: হে আল্লাহ, আমি যা জানি না আপনি তা জানেন। আপনি আমার ওয়ালী হোন, আমার অন্তরকে ঈমান থেকে টলে যাওয়া থেকে আগলে রাখুন। আপনি আমার নাসীর হোন, কোথায় সাবধান হতে হবে তা আমাকে দেখিয়ে দিন। আমার জন্য আপনিই যথেষ্ট। শেষে একটা প্রশ্ন: এখানে দুটি জিনিসের প্রতিশ্রুতি আছে, যে কল্যাণ তিনি এনে দেন আর যে অনিষ্ট তিনি সরিয়ে দেন। এর কোনটা চাইতে আমি ভুলে যাই?"
+          }
+        ]
+      }
+    ]
+  },
   "4:46": {
     "sections": [
       {
