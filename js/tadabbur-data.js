@@ -64633,6 +64633,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Only Allah knows the unseen; believe no one who claims it. Thank Him for every support you lean on, rest your trust in Him, and live ready for a term you cannot see.",
     "lessonBn": "গায়েব জানেন শুধু আল্লাহ, তাই এ দাবি যে করে তাকে বিশ্বাস করবেন না। যেসব ভরসায় ভর দিয়ে আছেন তার জন্য তাঁর শোকর করুন, আসল ভরসা রাখুন তাঁরই উপর, আর না-দেখা মেয়াদের জন্য তৈরি থাকুন।"
+  },
+  "25:10": {
+    "reflectionEn": "They had drawn up a list for him: a treasure sent down from above, a garden to eat from. The answer does not argue over the list. It turns to the Prophet ﷺ himself and says: blessed is He who, if He willed, could give you better than that, gardens with rivers running beneath them, and palaces. Not one garden but many. Nothing they had named was out of His reach, and nothing here says that going without it made him less. I keep lists too, for my own life and for other people's. When something on them does not arrive, I am quick to decide that I have been passed over. The verse sets one short clause in front of that verdict: if He willed.",
+    "reflectionBn": "তাঁর জন্য তারা একটা তালিকা বানিয়েছিল: উপর থেকে নেমে আসা ধনভান্ডার, খাওয়ার মতো একটা বাগান। জবাব সেই তালিকা নিয়ে তর্ক করে না। মুখ ফেরায় সরাসরি তাঁর দিকে: বরকতময় তিনি, যিনি চাইলে আপনাকে এর চেয়েও ভালো দিতে পারেন, নিচ দিয়ে নদী বয়ে যাওয়া বাগান আর প্রাসাদ। একটা নয়, অনেক বাগান। তারা যা কিছুর নাম নিয়েছিল, কোনোটাই তাঁর নাগালের বাইরে ছিল না। আর সেসব না থাকায় মানুষটি ছোট হয়ে গেছেন, এমন কথাও এখানে নেই। আমিও তালিকা রাখি, নিজের জীবনের জন্য, অন্যের জীবনের জন্যও। তালিকার কিছু না পেলেই চট করে ধরে নিই, আমাকে বাদ দেওয়া হয়েছে। আয়াত সেই রায়ের সামনে ছোট একটা কথা রেখে দেয়: তিনি যদি চান।",
+    "pointsEn": [
+      "What is on the list I keep for my own life, and which missing item do I read as a sign that I have been passed over?",
+      "When I say that Allah could have given me this, do I say it with trust or as a complaint?",
+      "Whom have I measured this month by the house they live in or the work they do?",
+      "If what I am asking for came tomorrow, what would change in my worship, and what would stay the same?",
+      "Which gift already in my hands would I miss most if it were taken, and when did I last give thanks for it?"
+    ],
+    "pointsBn": [
+      "নিজের জীবনের জন্য যে তালিকা রেখেছি, তাতে কী কী আছে? কোন জিনিসটা না পেয়ে ধরে নিয়েছি যে আমাকে বাদ দেওয়া হয়েছে?",
+      "'আল্লাহ চাইলে তো আমাকে এটা দিতে পারতেন', কথাটা কি ভরসা থেকে বলি, নাকি অভিযোগ থেকে?",
+      "এ মাসে কাকে আমি তার ঘর বা তার কাজ দেখে মেপেছি?",
+      "যা চাইছি তা যদি কালই পেয়ে যাই, আমার ইবাদতে কী বদলাবে, আর কী আগের মতোই থাকবে?",
+      "হাতে থাকা কোন নিয়ামতটা হারালে সবচেয়ে বেশি কষ্ট পাব? তার জন্য শেষ কবে শুকরিয়া আদায় করেছি?"
+    ],
+    "lessonEn": "What you lack is not beyond Allah, and its absence is not a verdict on you. Ask Him, do your work, and trust the wisdom of the One who could give better.",
+    "lessonBn": "যা আপনার নেই তা আল্লাহর নাগালের বাইরে নয়, আর তা না থাকা আপনার উপর কোনো রায়ও নয়। তাঁর কাছে চান, নিজের কাজ করে যান, আর যিনি আরও ভালো দিতে পারেন তাঁর হিকমতে ভরসা রাখুন।"
   }
 };
 

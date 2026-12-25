@@ -747,6 +747,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "Said to Him, Not to Them",
+          "bn": "তাদের নয়, কথাটা তাঁকেই বলা"
+        },
+        "p": [
+          {
+            "en": "The deniers of Quraysh had asked, in 25:7 and 25:8, why this messenger ate food and walked in the markets, why no treasure was cast down to him, and why he had no garden to eat from. 25:9 told him to look at the comparisons they struck. Now 25:10 says: blessed is He who, if He willed, could make for you better than that, gardens beneath which rivers flow, and could make for you palaces. The demands themselves are weighed in the reflections on 25:7 and 25:8; this one stays with the answer.",
+            "bn": "২৫:৭ ও ২৫:৮ আয়াতে কুরাইশের অস্বীকারকারীরা জানতে চেয়েছিল, এ রাসূল খাবার খান কেন, বাজারে হাঁটেন কেন, তাঁর কাছে ধনভান্ডার নেমে আসে না কেন, আর খাওয়ার মতো একটা বাগানই বা তাঁর নেই কেন। ২৫:৯ তাঁকে বলল, দেখুন, তারা আপনার জন্য কেমন সব তুলনা দাঁড় করাচ্ছে। এবার ২৫:১০ বলছে: বরকতময় তিনি, যিনি চাইলে আপনার জন্য এর চেয়ে ভালো কিছু করে দিতে পারেন, এমন সব বাগান যার নিচ দিয়ে নদী বয়ে যায়, আর আপনার জন্য গড়ে দিতে পারেন প্রাসাদ। দাবিগুলোর বিচার আছে ২৫:৭ ও ২৫:৮ আয়াতের আলোচনায়। এখানে আমরা থাকব জবাবটুকু নিয়ে।"
+          },
+          {
+            "en": "Look first at who is addressed. In 25:8 the talk was about him: a treasure cast to him, a garden for him. Here it is said to him, and laka, for you, comes twice in seventeen words; the count is our own. Al-Muyassar adds the address openly: O Messenger. Ibn Kathir begins the same way. Allah is telling His Prophet that, had He willed, He would have given him in this world something better than what they were saying, finer and more excellent. The verse opens with tabaraka, blessed is He, a word traced in the reflections on 25:1 and 25:61.",
+            "bn": "প্রথমে দেখার বিষয়, কথাটা কাকে বলা হচ্ছে। ২৫:৮ আয়াতে কথা হচ্ছিল তাঁকে নিয়ে: তাঁর কাছে ভান্ডার, তাঁর জন্য বাগান। এখানে বলা হচ্ছে সরাসরি তাঁকে, আর সতেরো শব্দের মধ্যে 'লাকা', অর্থাৎ আপনার জন্য, এসেছে দুবার; গোনাটা আমাদের। মুয়াসসার সম্বোধনটা খুলেই লেখে: হে রাসূল। ইবন কাসীরও এভাবেই শুরু করেন। আল্লাহ তাঁর নবীকে জানাচ্ছেন, তিনি চাইলে দুনিয়াতেই তাঁকে এমন কিছু দিতেন যা তাদের কথার চেয়ে ভালো, আরও উত্তম, আরও সুন্দর। আয়াতের শুরু 'তাবারাকা' দিয়ে, বরকতময় তিনি। শব্দটির আলোচনা আছে ২৫:১ ও ২৫:৬১ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better Than Which Thing?",
+          "bn": "কোন জিনিসের চেয়ে ভালো?"
+        },
+        "p": [
+          {
+            "en": "Khayran min dhalika: better than that. Dhalika points back, but to what? At-Tabari reports two answers. The first is Mujahid's: better than what they said. In a second chain Mujahid adds, and wished for you, so that in its place Allah would make for you gardens beneath which rivers flow. On this reading \"that\" is the treasure and the orchard. Al-Baghawi puts the same meaning first, better than the treasure and the orchard they mentioned; as-Sa'di writes, better than what they said; al-Muyassar, better than what they wished for you.",
+            "bn": "খাইরাম মিন যালিকা: তার চেয়ে ভালো। 'তার' বলতে কী? তাবারী দুটি জবাব বর্ণনা করেন। প্রথমটি মুজাহিদের: তারা যা বলেছে তার চেয়ে ভালো। দ্বিতীয় এক সনদে মুজাহিদ আরেকটু যোগ করেন: আর আপনার জন্য যা কামনা করেছে, তার বদলে আল্লাহ আপনাকে দেবেন এমন বাগান যার নিচ দিয়ে নদী বয়। এ ব্যাখ্যায় 'তার' মানে সেই ভান্ডার আর বাগান। বাগাভীও এ অর্থটিই আগে রাখেন: তারা যে ভান্ডার আর বাগানের কথা তুলেছিল, তার চেয়ে উত্তম। সা'দী লেখেন, তারা যা বলেছে তার চেয়ে ভালো। মুয়াসসার লেখে, তারা আপনার জন্য যা কামনা করেছে তার চেয়ে ভালো।"
+          },
+          {
+            "en": "The second answer comes from Ibn 'Abbas (RA), in at-Tabari through a chain that leaves open whether Sa'id ibn Jubayr or 'Ikrima carried it, and in al-Baghawi from 'Ikrima. On it, \"that\" is the walking itself: better than going about in the markets and seeking a living as people seek it. The two answers look at different halves of the complaint. One hears Allah naming more than the wealth they wished on him. The other hears Him speaking of the daily labour they held against him, and of what He could give in its place.",
+            "bn": "দ্বিতীয় জবাব ইবন আব্বাস (রাঃ)-এর। কথাটি সাঈদ ইবন জুবায়রের মাধ্যমে এসেছে, নাকি ইকরিমার, তাবারীর সনদে তা খোলা থেকে যায়। বাগাভী আনেন ইকরিমার সূত্রে। এ ব্যাখ্যায় 'তার' মানে খোদ বাজারে হাঁটাটাই: মানুষ যেমন বাজারে ঘুরে জীবিকা খোঁজে, তার চেয়ে ভালো কিছু। দুই জবাব তাকায় অভিযোগের দুই অংশের দিকে। একটিতে আল্লাহ সেই সম্পদের চেয়ে বড় কিছুর কথা বলছেন, যা তারা তাঁর জন্য চেয়েছিল। অন্যটিতে বলছেন সেই রোজকার পরিশ্রমের কথা, যা নিয়ে তারা তাঁকে খোঁটা দিত, আর তার বদলে তিনি কী দিতে পারেন।"
+          },
+          {
+            "en": "At-Tabari prefers Mujahid's answer, and his reason is worth following. The idolaters thought it a grave thing that he had no garden to eat from and that no treasure was cast to him, while his walking in the markets was something they objected to in a messenger of Allah. So when Allah makes him a promise, at-Tabari reasons, it more fittingly promises what is better than the thing they held great, not better than the thing they found objectionable. He calls this closer to the meaning of the verse. Ibn 'Abbas's answer still stands beside it.",
+            "bn": "তাবারী বেছে নেন মুজাহিদের জবাব, আর তাঁর যুক্তিটা মন দিয়ে দেখার মতো। খাওয়ার মতো বাগান নেই, ভান্ডারও নেমে আসেনি, মুশরিকদের চোখে এটাই ছিল বিরাট ব্যাপার। আর আল্লাহর রাসূল হয়ে বাজারে হাঁটা ছিল তাদের আপত্তির বিষয়। তাবারী বলেন, আল্লাহ যখন তাঁকে প্রতিশ্রুতি দেন, তখন তারা যেটাকে বড় মনে করত তার চেয়ে ভালো কিছুর প্রতিশ্রুতিই বেশি মানানসই, যেটাকে তারা আপত্তিকর ভাবত তার চেয়ে ভালো কিছুর নয়। তাঁর কাছে এটাই আয়াতের অর্থের বেশি কাছাকাছি। ইবন আব্বাস (রাঃ)-এর জবাবও পাশে থেকে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gardens for Their One Garden",
+          "bn": "এক বাগানের জবাবে অনেক বাগান"
+        },
+        "p": [
+          {
+            "en": "The verse then says what the better thing is. As-Sa'di and al-Baghawi both treat the words that follow as its explanation. They had spoken of a garden, jannah, one; the answer says jannat, gardens. At-Tabari explains them as orchards with rivers running at the roots of their trees, and reports a one-word gloss from Mujahid, hawa'it, orchards. Al-Muyassar says many gardens threaded with rivers. They had wanted a garden he could eat from. Nothing is said here of eating, only of the water that runs under the trees.",
+            "bn": "ভালো জিনিসটা কী, আয়াত এরপর নিজেই বলে দেয়। সা'দী ও বাগাভী দুজনেই পরের শব্দগুলোকে তার ব্যাখ্যা হিসেবে দেখেন। তারা বলেছিল 'জান্নাহ', একটা বাগান। জবাবে শব্দটি বহুবচনে, অনেক বাগান। তাবারীর ব্যাখ্যায় এগুলো এমন বাগান, যার গাছের গোড়ায় গোড়ায় নদী বয়ে যায়। মুজাহিদ থেকে তিনি এক শব্দের একটা অর্থও আনেন: হাওয়াইত, অর্থাৎ বাগবাগিচা। মুয়াসসার বলে, অনেক বাগান, যার ভেতর দিয়ে নদী বয়ে গেছে। তারা চেয়েছিল এমন বাগান, যা থেকে তিনি খাবেন। এখানে খাওয়ার কথা নেই, আছে শুধু গাছের নিচে বয়ে চলা পানির কথা।"
+          },
+          {
+            "en": "Something they asked for is also missing. The treasure, kanz, which 25:8 put first, is not named in the answer. No commentary read here remarks on it, so this is only an observation of ours: of their two wishes the verse takes up the garden, makes it many, and sets beside it something 25:8 had not mentioned, palaces. A garden with rivers driven through it is also demanded in 17:91, and a house of gold in 17:93, and each of those has its own reflection.",
+            "bn": "তাদের চাওয়া একটা জিনিস আবার জবাবে নেই। ২৫:৮ আয়াতে সবার আগে ছিল কানয, ধনভান্ডার। জবাবে তার নাম আসেনি। এখানে দেখা কোনো তাফসীর এ নিয়ে কিছু বলেনি, তাই এ শুধু আমাদের চোখে পড়া একটা কথা। তাদের দুই চাওয়ার মধ্যে আয়াত বাগানটাকে নেয়, এক থেকে অনেক করে, আর তার পাশে রাখে এমন কিছু যার কথা ২৫:৮ আয়াতে ছিলই না: প্রাসাদ। ভেতর দিয়ে নদী বইয়ে দেওয়া বাগানের দাবি আছে ১৭:৯১ আয়াতেও, আর সোনার ঘরের দাবি ১৭:৯৩ আয়াতে। দুটিরই আলাদা আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Stone House Was a Palace",
+          "bn": "পাথরের ঘরকেই তারা প্রাসাদ বলত"
+        },
+        "p": [
+          {
+            "en": "Qusur is the plural of qasr. At-Tabari explains it plainly as built houses, and reports from Mujahid: houses built and raised high. Mujahid then says how the word was used by the people who first heard it. Quraysh regarded a house of stone as a qasr, whatever it was. In Ibn Kathir's quotation the phrase is, whether it was large or small. Al-Baghawi makes the usage wider: the Arabs call every raised house a qasr. As-Sa'di describes the palaces of the verse as lofty and ornamented.",
+            "bn": "কুসূর হলো কাসর শব্দের বহুবচন। তাবারী সোজা করে বলেন, এর মানে নির্মিত ঘর। মুজাহিদ থেকে তিনি বর্ণনা করেন: গেঁথে তোলা উঁচু ঘর। যারা প্রথম এ শব্দ শুনেছিল, তারা এটি কীভাবে ব্যবহার করত, সে কথাও মুজাহিদ জানান। কুরাইশ পাথরের ঘর মাত্রকেই কাসর মনে করত, তা যেমনই হোক। ইবন কাসীরের উদ্ধৃতিতে কথাটা এমন: বড় হোক বা ছোট। বাগাভীর কথা আরও ব্যাপক: আরবরা উঁচু করে গাঁথা প্রতিটি ঘরকেই কাসর বলে। সা'দীর বর্ণনায় আয়াতের প্রাসাদগুলো উঁচু আর কারুকার্যময়।"
+          },
+          {
+            "en": "Al-Qurtubi looks inside the word. Qasr in the language, he says, is al-habs, holding in, and a palace is called qasr because whoever is inside it is kept from being reached. He adds from al-Qushayri, under the words it is said, that the Arabs call houses of clay qasr, while what is made from wool and hair is called bayt. The reflection on 55:72 meets the same sense of holding in, in another setting.",
+            "bn": "কুরতুবী শব্দটির ভেতরে তাকান। তাঁর কথায়, ভাষায় কাসর মানে আটকে রাখা। প্রাসাদের নাম কাসর হয়েছে, কারণ ভেতরে যে থাকে, তার কাছে পৌঁছানোর পথ আটকানো থাকে। কুশাইরীর বরাতে তিনি আরেকটা কথাও আনেন, 'বলা হয়' বলে: আরবরা মাটির ঘরকে বলে কাসর, আর পশম ও চুল দিয়ে যা বানানো হয় তাকে বলে বাইত। আটকে রাখার এই অর্থটাই অন্য এক প্রসঙ্গে এসেছে ৫৫:৭২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "These notes bring the picture down to the size of the town. We hear palace and think of kings. By Mujahid's account the first listeners could use this name for a stone house, whatever its size. That does not shrink what Allah could give, since as-Sa'di's lofty, ornamented buildings stand beside it. It does show how near the answer was to their own speech. The verse speaks to that town with a word its people already used for houses they could see.",
+            "bn": "এসব কথায় ছবিটা নেমে আসে মক্কার মাপে। প্রাসাদ শুনলে আমাদের মনে আসে রাজাদের কথা। অথচ মুজাহিদের বর্ণনা অনুযায়ী, প্রথম শ্রোতারা যেকোনো মাপের পাথরের ঘরকে এ নামে ডাকতে পারত। তাতে আল্লাহ যা দিতে পারেন তা ছোট হয়ে যায় না, সা'দীর বলা উঁচু কারুকার্যময় দালান তো পাশেই আছে। তবে বোঝা যায়, জবাবটা তাদের নিজেদের ভাষার কত কাছে। চোখের সামনে দেখা ঘরের জন্য যে শব্দ তারা ব্যবহার করত, আয়াত সেই শব্দেই কথা বলছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Vowel on One Lam",
+          "bn": "এক লামের হরকত, দুই অর্থ"
+        },
+        "p": [
+          {
+            "en": "The last clause is recited in two ways, and the difference is one vowel. Al-Baghawi names the reciters. Ibn Kathir the reciter, Ibn 'Amir, and 'Asim in Abu Bakr's transmission read wa-yaj'alu, with u on the lam. The others read wa-yaj'al, with no vowel there, joined to the answer of the condition: if He willed, He would make for you. Al-Qurtubi gives the reading with u as that of the people of Sham, and says it is also related from 'Asim.",
+            "bn": "শেষ অংশটি দুই ভাবে পড়া হয়, পার্থক্য মাত্র একটি হরকতের। কারা কীভাবে পড়েন, বাগাভী তা জানান। কিরাআতের ইমাম ইবন কাসীর, ইবন আমির, আর আবু বকরের বর্ণনায় আসিম পড়েন 'ওয়া ইয়াজআলু', লামে পেশ দিয়ে। বাকিরা পড়েন 'ওয়া ইয়াজআল', লামে জযম দিয়ে। তখন এটি জুড়ে যায় শর্তের জবাবের সঙ্গে: তিনি চাইলে আপনার জন্য করে দিতেন। কুরতুবী পেশ দিয়ে পড়াটাকে শামবাসীদের কিরাআত হিসেবে উল্লেখ করেন, আর বলেন, আসিম থেকেও এটি বর্ণিত আছে।"
+          },
+          {
+            "en": "Read without the vowel, the palaces belong inside the condition: if Allah willed, He would make gardens for you and would make palaces for you. Both are things He could do. Read with it, al-Qurtubi explains, the clause is cut off from what came before, and he gives its sense: and He will make for you palaces in the Hereafter. In that reading the gardens are still spoken of under \"if He willed\", while the palaces become a promise.",
+            "bn": "জযম দিয়ে পড়লে প্রাসাদও শর্তের ভেতরেই থাকে: আল্লাহ চাইলে আপনার জন্য বাগান করে দিতেন, প্রাসাদও করে দিতেন। দুটোই তিনি পারেন। পেশ দিয়ে পড়লে, কুরতুবীর ব্যাখ্যায়, কথাটা আগের অংশ থেকে আলাদা হয়ে যায়। তখন তিনি অর্থ করেন: আর তিনি আখিরাতে আপনার জন্য প্রাসাদ করে দেবেন। এ কিরাআতে বাগানের কথা থাকে 'তিনি চাইলে' কথাটার অধীনে, আর প্রাসাদ হয়ে যায় প্রতিশ্রুতি।"
+          },
+          {
+            "en": "That raises a question of place. Mujahid, in Ibn Kathir, says the verse means in this world, and at-Tabari has the same from him on the palaces: raised houses, in this world. Al-Muyassar likewise puts both the gardens and the palaces in this world. Al-Qurtubi's gloss on the reading with u sets the palaces in the Hereafter. Neither side needs to be settled here. One shows what Allah could have given him among these very people; the other, what He will give him afterwards. The lasting Garden is named in 25:15, which has its own reflection.",
+            "bn": "তাতে প্রশ্ন ওঠে, এসব কোথায়? ইবন কাসীরের উদ্ধৃতিতে মুজাহিদ বলেন, দুনিয়ায়। প্রাসাদের বেলায় তাবারীও তাঁর কাছ থেকে একই কথা আনেন: দুনিয়ার উঁচু ঘর। মুয়াসসারও বাগান আর প্রাসাদ দুটোকেই দুনিয়ার বলে ধরে। অন্যদিকে পেশ দিয়ে পড়ার যে অর্থ কুরতুবী করেন, তাতে প্রাসাদ আখিরাতের। কোনো এক পক্ষে রায় দেওয়ার দরকার এখানে নেই। একটি দেখায়, এই মানুষদের মাঝেই আল্লাহ তাঁকে কী দিতে পারতেন। অন্যটি দেখায়, পরে তাঁকে কী দেবেন। চিরস্থায়ী জান্নাতের নাম আসে ২৫:১৫ আয়াতে, তার আলোচনা আলাদা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Able to Give, Wise in Giving",
+          "bn": "দেওয়ার ক্ষমতা, দেওয়ার হিকমত"
+        },
+        "p": [
+          {
+            "en": "In sha'a, if He willed, is the hinge of the sentence. As-Sa'di says what it rules out: Allah's power and will do not fall short of such things. He then says why they were not poured out. Since this world is, with Him, at the furthest point of remoteness and lowliness, He gave His close friends and His messengers of it what His wisdom called for. On this account, what the Prophet ﷺ did not have measures neither what Allah could do nor where the Prophet ﷺ stood with Him.",
+            "bn": "ইন শাআ, যদি তিনি চান: পুরো বাক্য দাঁড়িয়ে আছে এ কথার উপর। এ কথায় কোন ভুল ধারণা বাদ পড়ে, সা'দী তা বলেন: আল্লাহর ক্ষমতা ও ইচ্ছার কাছে এসব মোটেই অসাধ্য নয়। তাহলে ঢেলে দেওয়া হলো না কেন, সেটাও তিনি বলেন। দুনিয়া আল্লাহর কাছে অতি দূরের, অতি তুচ্ছ জিনিস। তাই নিজের প্রিয় বান্দা ও রাসূলদের তিনি দুনিয়া থেকে ততটুকু দিয়েছেন, যতটুকু তাঁর হিকমত চেয়েছে। এ ব্যাখ্যা ধরলে, নবী ﷺ-এর যা ছিল না তা দিয়ে আল্লাহর ক্ষমতা মাপা যায় না, আল্লাহর কাছে নবী ﷺ-এর মর্যাদাও মাপা যায় না।"
+          },
+          {
+            "en": "As-Sa'di ends with a judgement on the proposal itself: that their enemies should suggest the messengers be given a very great provision was wrongdoing and audacity. As we read him, the fault lies in setting the terms, not in wealth. The distinction is worth keeping. The verse does not call gardens and palaces bad; it calls them something Allah could give, and better than what was asked. Nor does it say that going without is a proof of closeness to Him. 43:33, on roofs of silver, comes near this point, and its reflection treats it in full.",
+            "bn": "সা'দী শেষ করেন খোদ প্রস্তাবটার বিচার দিয়ে। রাসূলদের কেন দুনিয়ার বিপুল রিজিক দেওয়া হলো না, শত্রুদের তোলা এমন প্রস্তাবকে তিনি বলেন জুলুম আর দুঃসাহস। আমরা তাঁর কথা যেভাবে বুঝি, দোষটা শর্ত বসানোয়, সম্পদে নয়। এ পার্থক্যটা ধরে রাখা দরকার। আয়াত বাগান আর প্রাসাদকে মন্দ বলেনি। বলেছে, আল্লাহ চাইলে তা দিতে পারেন, আর তা তাদের চাওয়ার চেয়ে ভালো। আবার না থাকাটাকেও আল্লাহর নৈকট্যের প্রমাণ বলেনি। রুপার ছাদ নিয়ে ৪৩:৩৩ আয়াতের কথা এর কাছাকাছি, তার আলোচনায় সেটা পুরো আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Offer in the Reports",
+          "bn": "বর্ণনায় এক প্রস্তাবের কথা"
+        },
+        "p": [
+          {
+            "en": "Several commentators attach a report to the verse, about the Prophet ﷺ being offered the treasures of the earth. At-Tabari gives it from Habib; Ibn Kathir and al-Qurtubi give it through Habib ibn Abi Thabit from Khaythama. In all three the report says the verse came down about it. None of the three names a Companion who told it, a collection that holds it, or a grading. So it is mentioned here as something they relate. Its wording is not quoted, and nothing is built on it.",
+            "bn": "কয়েকজন তাফসীরকার আয়াতের সঙ্গে একটা বর্ণনা জোড়েন। বিষয়: নবী ﷺ-কে দুনিয়ার ধনভান্ডার দেওয়ার প্রস্তাব। তাবারী এটি আনেন হাবীব থেকে। ইবন কাসীর ও কুরতুবী আনেন হাবীব ইবন আবু সাবিতের মাধ্যমে খায়সামা থেকে। তিনজনের কাছেই বর্ণনাটি বলে, আয়াতটি এ প্রসঙ্গে নাযিল হয়েছে। কিন্তু কোন সাহাবী এটি বলেছেন, কোন হাদীসগ্রন্থে আছে, এর মান কী, তিনজনের কেউই তা জানান না। তাই এখানে শুধু জানানো হলো যে তাঁরা এটি বর্ণনা করেন। এর কথাগুলো উদ্ধৃত করা হলো না, এর উপর কিছু দাঁড়ও করানো হলো না।"
+          },
+          {
+            "en": "Al-Baghawi attaches two others, both with his own chains. One, from Abu Umamah (RA), concerns the valley of Makkah being offered as gold. The reflection on 25:20 tells it, and the one on 17:93 notes what at-Tirmidhi says of its chain. The other, from 'A'ishah (RA), concerns a choice between being a prophet and servant and being a prophet and king; 25:20 touches on that too. Al-Baghawi grades neither of them here.",
+            "bn": "বাগাভী নিজের সনদে আরও দুটি আনেন। একটি আবু উমামা (রাঃ) থেকে, মক্কার উপত্যকাকে সোনা করে দেওয়ার প্রস্তাব নিয়ে। সেটি আছে ২৫:২০ আয়াতের আলোচনায়, আর তিরমিযী এর সনদ নিয়ে কী বলেন তা আছে ১৭:৯৩ আয়াতের আলোচনায়। অন্যটি আয়েশা (রাঃ) থেকে, নবী ও বান্দা হওয়া আর নবী ও বাদশাহ হওয়ার মধ্যে বেছে নেওয়ার প্রসঙ্গে। ২৫:২০ আয়াতের আলোচনা সেটিও ছুঁয়ে গেছে। বাগাভী এখানে দুটির কোনোটির মান জানান না।"
+          },
+          {
+            "en": "No commentary read here attaches to this verse a hadith that it calls sound. What the Prophet ﷺ asked for his own household is known from a general narration, not reported about 25:10. Muslim records in his Sahih (no. 1055), from Abu Hurayrah (RA), that the Prophet ﷺ said: \"O Allah, make for the family of Muhammad the provision which is a bare subsistence.\" Set beside \"if He willed\", our own step, it shows that he knew whom to ask, and what he asked for there was not a palace. He asked it for his own family; we do not bring it here as a rule for everyone's table.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে এমন কোনো হাদীস জোড়েনি, যাকে সে নিজে সহীহ বলেছে। তবে নিজের পরিবারের জন্য নবী ﷺ কী চেয়েছিলেন, তা একটি সাধারণ হাদীসে জানা যায়, যা ২৫:১০ সম্পর্কে বর্ণিত নয়। মুসলিম তাঁর সহীহ গ্রন্থে (১০৫৫) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: \"হে আল্লাহ, মুহাম্মাদের পরিবারের রিজিক করে দিন কেবল জীবনধারণের মতো।\" 'তিনি চাইলে' কথাটার পাশে একে রাখছি আমরা নিজেরা। তাতে দেখা যায়, কার কাছে চাইতে হয় তা তিনি জানতেন, আর সেখানে তিনি যা চাইলেন তা প্রাসাদ নয়। দোয়াটি ছিল তাঁর নিজের পরিবারের জন্য। সবার সংসারের নিয়ম হিসেবে এখানে তা আনা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If He Willed, Said Calmly",
+          "bn": "'তিনি চাইলে', শান্ত মনে বলা"
+        },
+        "p": [
+          {
+            "en": "It needs saying plainly what the verse describes: an answer given to the Prophet ﷺ about what some deniers in Makkah had demanded of him. It licenses nothing against any living person or community. It gives nobody the right to read a neighbour's comfort as distance from Allah, or an empty purse as His displeasure. And whoever asks Allah for a better house or an easier living does nothing this verse blames. The fault as-Sa'di names lay with those who set terms for His messengers.",
+            "bn": "আয়াতটি কী বর্ণনা করে, তা সোজাসুজি বলা দরকার। মক্কার কিছু অস্বীকারকারী নবী ﷺ-এর কাছে যা দাবি করেছিল, এ তারই জবাব, আর বলা হয়েছে তাঁকেই। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এতে নেই। প্রতিবেশীর সচ্ছলতা দেখে তাকে আল্লাহ থেকে দূরে ভাবার অধিকার কেউ পায় না, খালি পকেট দেখে আল্লাহর অসন্তুষ্টি ধরে নেওয়ারও না। আর যে আল্লাহর কাছে একটা ভালো ঘর বা একটু সহজ জীবিকা চায়, সে এমন কিছু করে না যাকে এ আয়াত দোষ দেয়। সা'দী যে দোষের কথা বলেন, তা তাদের, যারা আল্লাহর রাসূলদের জন্য শর্ত বেঁধে দিচ্ছিল।"
+          },
+          {
+            "en": "What it leaves me with is a way of thinking about what I do not have. The next verse, 25:11, uncovers the real cause of their complaints. Here there is only a calm answer: He could, if He willed. I can say those words bitterly, as someone passed over. The verse puts them after tabaraka, after praise, and says them to the Prophet ﷺ, who still walked the markets for his living. Said in that order, they leave me free to ask, to work, and to trust the One who decides.",
+            "bn": "আমার যা নেই তা নিয়ে কীভাবে ভাবব, আয়াতটি আমাকে তা শেখায়। অভিযোগগুলোর আসল কারণ খুলে বলে পরের আয়াত, ২৫:১১। এখানে আছে শুধু শান্ত একটা জবাব: তিনি চাইলে পারতেন। এ কথা আমি তেতো মনেও বলতে পারি, যেন আমাকে বাদ দেওয়া হয়েছে। আয়াত কথাটা বলে 'তাবারাকা' বলার পরে, প্রশংসার পরে। আর বলে নবী ﷺ-কে, যিনি তখনো জীবিকার খোঁজে বাজারে হাঁটতেন। এভাবে বললে চাইতে বাধা থাকে না, খাটতেও না, আর ফয়সালা যাঁর হাতে তাঁর উপর ভরসা করাও সহজ হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "25:11": {
     "sections": [
       {
