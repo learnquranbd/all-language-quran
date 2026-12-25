@@ -10107,6 +10107,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:109": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Heaviest Oath They Had",
+          "bn": "তাদের সবচেয়ে ভারী কসম"
+        },
+        "p": [
+          {
+            "en": "The verses before this one taught the Prophet ﷺ and the believers how to live among people who refuse: follow the revelation, turn away, do not insult what they call upon (6:106, 6:107 and 6:108). Now the surah lets those people speak. Wa-aqsamu bi-llahi jahda aymanihim: they swore by Allah the utmost of their oaths that if a sign came they would surely believe in it. At-Tabari describes them as those who set up equals to Allah, and calls this the firmest, hardest and strongest oath in their power.",
+            "bn": "এর ঠিক আগের আয়াতগুলো নবী ﷺ ও মুমিনদের শিখিয়েছে, যারা মানতে চায় না তাদের মাঝে কীভাবে চলতে হবে: ওয়াহীর অনুসরণ করো, মুখ ফিরিয়ে নাও, তারা যাদের ডাকে তাদের গালি দিয়ো না (৬:১০৬, ৬:১০৭ ও ৬:১০৮)। এবার সূরা সেই মানুষগুলোর মুখের কথা শোনায়। ওয়া আকসামূ বিল্লাহি জাহদা আইমানিহিম: তারা আল্লাহর নামে চূড়ান্ত কসম খেয়ে বলল, একটা নিদর্শন এলে তারা অবশ্যই তাতে ঈমান আনবে। তাবারী এদের পরিচয় দেন এভাবে: যারা আল্লাহর সমকক্ষ দাঁড় করায়। তাঁর মতে এর চেয়ে জোরালো, কঠিন আর শক্ত কসম তাদের সাধ্যে ছিল না।"
+          },
+          {
+            "en": "Why was it the utmost? Al-Qurtubi answers from what they believed. They held that Allah is the greatest god, and that they worshipped the others only to be brought nearer to Him, as 39:3 reports in their own words. They swore by their fathers, by the idols and by Allah; when an oath was by Allah, they called it the utmost. So they knew which Name outweighs every other. The same phrase describes an oath in 16:38, 24:53 and 35:42, and the reflection on 24:53 looks at its wording.",
+            "bn": "কেন এটাই চূড়ান্ত? কুরতুবী জবাব খোঁজেন তাদের বিশ্বাসের ভেতরে। তারা মানত, আল্লাহই সবচেয়ে বড় ইলাহ। অন্যদের ইবাদত তারা করত এই ধারণায় যে ওরা তাদের আল্লাহর কাছাকাছি পৌঁছে দেবে, ৩৯:৩ আয়াতে তাদের মুখের কথাতেই যা এসেছে। তারা বাপ-দাদার নামে কসম খেত, মূর্তির নামে খেত, আবার আল্লাহর নামেও খেত। কসমটা আল্লাহর নামে হলে তারা তাকে বলত চূড়ান্ত কসম। অর্থাৎ কোন নামের ওজন সবচেয়ে বেশি, তা তারা জানত। একই শব্দে কসমের কথা আছে ১৬:৩৮, ২৪:৫৩ ও ৩৫:৪২ আয়াতেও। শব্দগুলো নিয়ে কথা আছে ২৪:৫৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked to Swear, They Swore",
+          "bn": "কসম চাইতেই তারা কসম খেল"
+        },
+        "p": [
+          {
+            "en": "The oath did not come from nowhere. At-Tabari gives Mujahid's account with its chain: Quraysh asked Muhammad ﷺ to bring them a sign, and he had them swear that they would believe in it. At-Tabari also opens up the promise itself. Let a sign come, like those that reached earlier nations, confirming what Muhammad ﷺ says, and by its coming they would believe that he is a messenger sent by Allah and that what he brought is the truth from Him. One wonder, they swore, and they would accept the whole message.",
+            "bn": "কসমটা হঠাৎ আসেনি। তাবারী সনদসহ মুজাহিদের কথা আনেন: কুরাইশ মুহাম্মাদ ﷺ-এর কাছে একটি নিদর্শন চাইল, আর তিনি তাদের দিয়ে কসম করিয়ে নিলেন যে তারা তাতে ঈমান আনবে। প্রতিশ্রুতিটার ভেতরে কী ছিল, তাবারী তা-ও খুলে বলেন। আগের জাতিগুলোর কাছে যেমন এসেছিল, তেমন একটা নিদর্শন এসে মুহাম্মাদ ﷺ-এর কথার সত্যতা দেখাক। তাহলে তারা মেনে নেবে, তিনি আল্লাহর পাঠানো রাসূল, আর তিনি যা এনেছেন তা আল্লাহর কাছ থেকে আসা সত্য। একটা মুজিযা এলেই পুরো বার্তা মেনে নেবে, এই ছিল তাদের কসম।"
+          },
+          {
+            "en": "A longer report from Muhammad ibn Ka'b al-Qurazi stands in at-Tabari, with its chain, and in al-Baghawi and Ibn Kathir. Al-Qurtubi, who names al-Kalbi beside him, introduces it as what the commentators mention about the cause of the verse. It carries words of the Prophet ﷺ and of Jibril (AS) that none of these commentaries traces to a hadith collection, so only its subject is given here: Quraysh wanted as-Safa turned to gold. The reflection on 17:59 relates a like demand from Ibn Abbas (RA).",
+            "bn": "মুহাম্মাদ ইবন কাব আল-কুরাযী থেকে লম্বা একটি বর্ণনা আছে। তাবারী তা সনদসহ আনেন, বাগাভী ও ইবন কাসীরেও তা আছে। কুরতুবী তাঁর সঙ্গে কালবীর নামও নেন, আর বলেন, তাফসীরকারেরা আয়াতের কারণ হিসেবে এটি উল্লেখ করেছেন। এতে নবী ﷺ ও জিবরীল (আঃ)-এর কিছু কথা আছে, যা এসব তাফসীরের কোনোটি কোনো হাদীসগ্রন্থের সূত্রে দেয়নি। তাই এখানে শুধু বিষয়টুকু বলা হলো: কুরাইশ চেয়েছিল সাফা পাহাড় সোনা হয়ে যাক। এমন দাবির কথা ১৭:৫৯ আয়াতের আলোচনায় ইবন আব্বাস (রাঃ) থেকে বলা হয়েছে।"
+          },
+          {
+            "en": "Al-Baghawi's version, from Muhammad ibn Ka'b and al-Kalbi, has two more requests: raise some of our dead so that we can ask about you, or show us the angels bearing witness for you. Both return in 6:111, and the reflection on that verse follows them through. What matters here is who does the choosing: in these reports the sign is picked by the people who are asking for it.",
+            "bn": "বাগাভীর বর্ণনা মুহাম্মাদ ইবন কাব ও কালবী থেকে। তাতে আরও দুটি দাবি আছে: আমাদের কিছু মৃতকে জীবিত করে দাও, আমরা তোমার ব্যাপারে জিজ্ঞেস করব; অথবা ফেরেশতাদের দেখাও, তারা তোমার পক্ষে সাক্ষ্য দিক। দুটিই ফিরে আসে ৬:১১১ আয়াতে, আর সে আলোচনা ওই আয়াতেই আছে। এখানে খেয়াল করার বিষয় একটাই, বাছাইটা কার হাতে। এসব বর্ণনায় নিদর্শন বেছে দিচ্ছে তারাই, যারা সেটা চাইছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Demand, Not a Search",
+          "bn": "দাবি ছিল, সন্ধান ছিল না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di looks past the words to the aim. What they said, he writes, was not meant as a way to right guidance. It was meant to ward off objection from themselves and to reject outright what the Messenger ﷺ had brought. Allah had already supported His Messenger with clear signs and plain proofs that leave not the least doubt for anyone who attends to them. To ask for signs after that, he says, is obstinacy, and such a request does not have to be answered.",
+            "bn": "সা'দী কথার আড়ালে উদ্দেশ্যটা দেখেন। তাঁর মতে, এ কথায় তাদের লক্ষ্য হেদায়েত ছিল না। লক্ষ্য ছিল নিজেদের ওপর আসা আপত্তি ঠেকানো, আর রাসূল ﷺ যা এনেছেন তা সরাসরি ফিরিয়ে দেওয়া। আল্লাহ আগেই তাঁর রাসূলকে স্পষ্ট নিদর্শন আর পরিষ্কার দলিল দিয়ে সাহায্য করেছেন। কেউ সেদিকে মন দিলে সামান্য সন্দেহও থাকে না। এর পরও নিদর্শন চাওয়া, সা'দীর কথায়, একগুঁয়েমি, আর এমন দাবি পূরণ করা জরুরি নয়।"
+          },
+          {
+            "en": "Ibn Kathir reads the request the same way: they asked out of obstinacy, disbelief and stubborn resistance, not to be guided. Neither of them is speaking here about a person who sincerely asks Allah for help with a doubt. They describe proofs that came and were passed over, while the talk moved to a proof that had not come. Earlier in this surah, 6:37 reports the same demand, and the next verse, 6:110, recalls that they did not believe the first time.",
+            "bn": "ইবন কাসীরও দাবিটাকে এভাবেই পড়েন: তারা চাইছিল একগুঁয়েমি, কুফর আর জেদ থেকে, হেদায়েতের খোঁজে নয়। যে মানুষ আন্তরিকভাবে কোনো সংশয় কাটাতে আল্লাহর সাহায্য চায়, তার কথা দুজনের কেউই এখানে বলছেন না। তাঁরা বলছেন অন্য এক অবস্থার কথা। সেখানে প্রমাণ সামনে এসেছে, তাকে পাশ কাটানো হয়েছে, আর কথা ঘুরে গেছে যে প্রমাণ আসেনি সেটার দিকে। এই সূরারই ৬:৩৭ আয়াতে একই দাবি আগেও এসেছে। আর ঠিক পরের আয়াত, ৬:১১০, মনে করিয়ে দেয় যে প্রথমবারও তারা ঈমান আনেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Signs Are Kept",
+          "bn": "নিদর্শন থাকে যাঁর কাছে"
+        },
+        "p": [
+          {
+            "en": "Qul innama l-ayatu 'inda llah: say, the signs are only with Allah. At-Tabari explains that He is able to bring them, to the exclusion of every one of His creatures. Al-Qurtubi adds that He brings them only when He wills. In Ibn Kathir the answer faces the askers: these signs go back to Allah; if He wills He answers you, and if He wills He leaves you. The reflection on 29:50, where the clause returns, stays with it longer.",
+            "bn": "কুল ইন্নামাল আয়াতু ইনদাল্লাহ: বলো, নিদর্শন তো কেবল আল্লাহর কাছে। তাবারীর ব্যাখ্যা: সৃষ্টির আর কেউ নয়, একমাত্র তিনিই তা আনতে পারেন। কুরতুবী যোগ করেন, তিনি আনেন কেবল যখন তিনি চান। ইবন কাসীরের ব্যাখ্যায় জবাবটা সরাসরি দাবিদারদের দিকে: এসব নিদর্শনের বিষয় আল্লাহর দিকেই ফেরে। তিনি চাইলে তোমাদের সাড়া দেবেন, চাইলে তোমাদের ছেড়ে দেবেন। ২৯:৫০ আয়াতে বাক্যটি আবার আসে, সেখানকার আলোচনায় এটি আরও খুলে বলা হয়েছে।"
+          },
+          {
+            "en": "As-Sa'di explains the clause in the Messenger's ﷺ voice. Allah sends the signs when He wills and withholds them when He wills; nothing of the matter is mine. So asking me for them is an injustice, a request for what I do not own. What you may ask of me is to make plain what I brought and to confirm it, and that has been done. Faced with an oath about wonders, he is told to say aloud what is not in his hands.",
+            "bn": "সা'দী কথাটা বোঝান রাসূল ﷺ-এর জবানিতে। নিদর্শন আল্লাহ চাইলে পাঠান, চাইলে আটকে রাখেন; এ ব্যাপারে আমার হাতে কিছু নেই। তাই আমার কাছে তা চাওয়া অন্যায়, এমন জিনিস চাওয়া যার মালিক আমি নই। আমার কাছে তোমরা চাইতে পারো, আমি যা এনেছি তা যেন খুলে বলি আর তার সত্যতা দেখাই। সে কাজ হয়ে গেছে। মুজিযা নিয়ে এত বড় কসমের সামনে তাঁকে নিজের মুখেই বলতে শেখানো হলো, কোনটা তাঁর হাতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Being Asked Here",
+          "bn": "প্রশ্নটা আসলে কাকে"
+        },
+        "p": [
+          {
+            "en": "Then the verse asks: wa-ma yush'irukum, what will make you perceive? The commentators gloss it as ma yudrikum, what will let you know. But who is \"you\"? Two answers are reported. The first is the idolaters who swore. Mujahid, in at-Tabari, puts it so: what will let you know that you would believe when it comes? Then Allah turns to telling about them: when it comes they will not believe. Al-Qurtubi names Ibn Zayd beside Mujahid for this view.",
+            "bn": "এরপর আয়াত প্রশ্ন তোলে: ওয়া মা ইউশইরুকুম, তোমরা কী করে টের পাবে? তাফসীরকারেরা এর অর্থ করেন মা ইউদরীকুম, তোমাদের কিসে জানাবে। কিন্তু এই 'তোমরা' কারা? দুটি উত্তর বর্ণিত হয়েছে। প্রথম উত্তর: যারা কসম খেয়েছিল, সেই মুশরিকরা। তাবারীতে মুজাহিদের কথা এ রকম: নিদর্শন এলে তোমরা যে ঈমান আনবে, তা তোমাদের কিসে জানাল? তারপর আল্লাহ তাদের সম্পর্কে খবর দিতে শুরু করেন: এলেও তারা ঈমান আনবে না। এ মতে কুরতুবী মুজাহিদের সঙ্গে ইবন যায়দের নামও নেন।"
+          },
+          {
+            "en": "On this answer the question stops at yush'irukum and a new statement begins. Ibn Kathir words the question: what lets you know that you are truthful in these oaths you swear? It fits the reading innaha, with a kasra, which can open a sentence. Al-Baghawi gives that reading to Ibn Kathir (the early reciter, not the commentator quoted here), the people of Basra, and Abu Bakr from 'Asim. Al-Qurtubi names Mujahid, Abu 'Amr and Ibn Kathir.",
+            "bn": "এই মতে বাক্য থেমে যায় ইউশইরুকুম শব্দে, তারপর নতুন কথা শুরু। ইবন কাসীর প্রশ্নটা সাজান এভাবে: এই যে কসম খাচ্ছ, তাতে তোমরা সত্যবাদী, এ কথা তোমাদের কে জানাল? এর সঙ্গে মেলে যের দিয়ে 'ইন্নাহা' পাঠ, যা নতুন বাক্য শুরু করে। বাগাভী এ পাঠের কারী হিসেবে নাম নেন ইবন কাসীর (ইনি প্রাচীন কারী, এ লেখায় উদ্ধৃত তাফসীরকার নন), বসরাবাসী আর আসিম থেকে আবু বকরের। কুরতুবী নেন মুজাহিদ, আবু আমর ও ইবন কাসীরের নাম।"
+          },
+          {
+            "en": "The second answer is that the believers are addressed. In al-Qurtubi, al-Farra' and others give the reason: the believers had said, Messenger of Allah, if the sign came down, perhaps they would believe. Al-Baghawi likewise says the Muslims used to ask him to pray that these people be shown what they demanded, so that they would believe. The oath had raised a hope, and on this reading the question is put to that hope. Al-Muyassar takes it this way.",
+            "bn": "দ্বিতীয় উত্তর: প্রশ্নটা মুমিনদের। কুরতুবীতে ফাররা ও অন্যরা কারণটা বলেন। মুমিনরা বলেছিলেন, হে আল্লাহর রাসূল, নিদর্শনটা নেমে এলে হয়তো তারা ঈমান আনত। বাগাভীও বলেন, মুসলিমরা তাঁর কাছে চাইতেন তিনি যেন আল্লাহর কাছে দোয়া করেন, ওরা যা দাবি করেছে তা যেন দেখানো হয়, যাতে ওরা ঈমান আনে। ওই কসম একটা আশা জাগিয়েছিল, আর এ মতে প্রশ্নটা সেই আশাকেই করা। মুয়াসসারও সম্বোধনটা মুমিনদের প্রতি ধরে।"
+          },
+          {
+            "en": "At-Tabari prefers the second, and his reason is the last word. The readers of the cities widely recite la yu'minun, \"they\" will not believe. Had the idolaters been addressed, he argues, it would be la tu'minun, \"you\" will not believe, and he mentions some readers of Makkah who recited it so. Al-Qurtubi and Ibn Kathir mention that reading too, and al-Qurtubi says the first answer resembles it. Both answers stay here under the names of those who gave them.",
+            "bn": "তাবারী দ্বিতীয় মতটাই বেছে নেন, আর তাঁর যুক্তি আয়াতের শেষ শব্দে। বিভিন্ন শহরের কারীদের মাঝে প্রচলিত পাঠ 'লা ইউমিনূন': তারা ঈমান আনবে না। তিনি বলেন, সম্বোধন মুশরিকদের হলে পাঠ হতো 'লা তুমিনূন': তোমরা ঈমান আনবে না। মক্কার কিছু কারী এভাবে পড়েছেন, এ কথাও তিনি জানান। কুরতুবী ও ইবন কাসীরও পাঠটির উল্লেখ করেন, আর কুরতুবী বলেন, প্রথম মতটি এই পাঠের কাছাকাছি। দুটি উত্তরই এখানে যাঁদের, তাঁদের নামেই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Small Word Not",
+          "bn": "ছোট্ট একটি 'না'"
+        },
+        "p": [
+          {
+            "en": "The other reciters, al-Baghawi says, read annaha, with a fatha, and the two halves are joined. Said to believers who hoped for the opposite, its \"not\" needs explaining, and there are three explanations. The first takes annaha as \"perhaps\": what will let you know? Perhaps when it comes they will not believe. Al-Qurtubi gives this from al-Khalil, through Sibawayh, and compares 80:3, where the same kind of question is followed by la'allahu, perhaps he. At-Tabari chooses it.",
+            "bn": "বাগাভী বলেন, অন্য কারীরা যবর দিয়ে 'আন্নাহা' পড়েন। তখন দুই অংশ একসঙ্গে জুড়ে যায়। কিন্তু মুমিনরা তো আশা করছিলেন উল্টোটা, তাই 'না' শব্দটার ব্যাখ্যা দরকার হয়। ব্যাখ্যা আছে তিনটি। প্রথমটিতে আন্নাহা মানে 'হয়তো': তোমাদের কিসে জানাবে? হয়তো নিদর্শন এলেও তারা ঈমান আনবে না। কুরতুবী এটি আনেন খলীল থেকে, সীবাওয়াইহের সূত্রে, আর তুলনা করেন ৮০:৩ আয়াতের সঙ্গে, যেখানে একই ধরনের প্রশ্নের পর আসে লাআল্লাহু, হয়তো সে। তাবারী এ ব্যাখ্যাই বেছে নেন।"
+          },
+          {
+            "en": "The second takes the \"not\" as sila, an added word that does not negate here: what will let you know that they would believe? Al-Baghawi has this from al-Kisa'i, al-Qurtubi from al-Kisa'i and al-Farra', with 7:12 and 21:95 as parallels; az-Zajjaj and an-Nahhas, al-Qurtubi adds, call it a mistake. The third, from an-Nahhas and others, supposes words left unsaid: they will not believe, or they will. This article does not choose. On all of them, the believers are told that they cannot be sure what a sign would do.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় 'না' শব্দটি সিলা, অর্থাৎ যোগ করা শব্দ, এখানে যা নাকচ করে না: তারা যে ঈমান আনবে, তা তোমাদের কিসে জানাবে? বাগাভী এটি আনেন কিসাঈ থেকে, কুরতুবী কিসাঈ ও ফাররা থেকে, আর নজির হিসেবে থাকে ৭:১২ ও ২১:৯৫। কুরতুবী জানান, যাজ্জাজ ও নাহহাস একে ভুল বলেন। তৃতীয় ব্যাখ্যা নাহহাস ও অন্যদের, যেখানে কিছু কথা উহ্য: তারা ঈমান আনবে না, নাকি আনবে। এ লেখা কোনোটা বেছে নিচ্ছে না। তবে সবগুলোতেই মুমিনদের বলা হচ্ছে, নিদর্শন এলে কী হবে, সে ব্যাপারে তাঁরা নিশ্চিত হতে পারেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kinder Left Unanswered",
+          "bn": "সাড়া না দেওয়াই যখন দয়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari finishes his sentence with a danger: perhaps, believers, when the signs come these idolaters will not believe, and punishment would then meet them at once, with no delay. As-Sa'di says the same from Allah's way with His servants. When people name the signs they want from their messengers, and the signs come and they still do not believe, He hastens their punishment. So leaving the request unanswered, he says, may be better for them.",
+            "bn": "তাবারী তাঁর বাক্য শেষ করেন একটা আশঙ্কা দিয়ে: হে মুমিনরা, হয়তো এই মুশরিকদের কাছে নিদর্শন এলে তারা ঈমান আনবে না, আর তখনই তাদের ওপর শাস্তি নেমে আসবে, কোনো সময় দেওয়া হবে না। সা'দীও একই কথা বলেন বান্দাদের সঙ্গে আল্লাহর রীতি থেকে। যারা রাসূলদের কাছে নিজেরা বেছে নিদর্শন চায়, তারপর তা এলেও ঈমান আনে না, তাদের শাস্তি তিনি দ্রুত দেন। তাই, সা'দী বলেন, দাবিটা পূরণ না করাই হয়তো তাদের জন্য বেশি ভালো।"
+          },
+          {
+            "en": "The believers wanted these people to believe, and on as-Sa'di's account that wish may have been better served by the sign not coming. 6:8 says something close about the angel they asked for: had an angel been sent down, the matter would have been decided, with no respite. The demand returns in 10:20, and the answer there is to wait. The sign was held back; the time to turn back was left open.",
+            "bn": "মুমিনরা চাইতেন মানুষগুলো ঈমান আনুক। সা'দীর কথা ধরলে, সেই চাওয়ার জন্যও হয়তো নিদর্শন না আসাটাই বেশি ভালো ছিল। তারা যে ফেরেশতা চেয়েছিল, তা নিয়ে ৬:৮ আয়াতেও কাছাকাছি কথা আছে: ফেরেশতা নামানো হলে ফয়সালা হয়ে যেত, তারা আর অবকাশ পেত না। দাবিটা আবার আসে ১০:২০ আয়াতে, সেখানে জবাব হলো অপেক্ষা করো। আটকে রাখা হয়েছিল নিদর্শনটা। ফিরে আসার সময়টুকু খোলাই ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Oath Over Anyone's End",
+          "bn": "কারও পরিণতি নিয়ে কসম নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi says the words \"they will not believe\" concern a particular people. At-Tabari mentions that the askers are said to be those idolaters of his people of whose faith Allah had made His Prophet ﷺ despair. Al-Qurtubi says that anyone whose refusal Allah has eternally known does not believe, even if he swears that he will. That knowledge is His alone, and none of the commentaries read here offers a way to recognise such a person.",
+            "bn": "'তারা ঈমান আনবে না', বাগাভীর মতে কথাটা নির্দিষ্ট কিছু লোক সম্পর্কে। তাবারী উল্লেখ করেন, বলা হয়েছে, নিদর্শন চেয়েছিল নবী ﷺ-এর কওমের সেই মুশরিকরা, যাদের ঈমানের ব্যাপারে আল্লাহ তাঁকে নিরাশ করে দিয়েছিলেন। কুরতুবীর কথায়, আল্লাহর চিরন্তন জ্ঞানে যার ঈমান না আনা আগেই জানা, সে কসম খেলেও ঈমান আনে না। সে জ্ঞান একা আল্লাহর। এখানে পড়া কোনো তাফসীর এমন মানুষ চেনার উপায় বলে দেয় না।"
+          },
+          {
+            "en": "As-Sa'di words the outcome as what is usual. It is not known, he says, that they would believe and accept if the signs came; what mostly happens with someone in this state is that he does not believe. His sentence describes a state, and people can leave a state. None of these commentaries attaches a sound hadith to the verse. A general narration in Sahih Muslim (2621), not tied to this verse, tells how a man swore that Allah would not forgive someone, and Allah forgave that person and brought the man's own deeds to nothing.",
+            "bn": "সা'দী পরিণতির কথাটা বলেন সাধারণত যা ঘটে, সেই হিসেবে। তাঁর কথায়, নিদর্শন এলে তারা ঈমান আনবে ও সত্য বলে মেনে নেবে, এটা জানা কথা নয়। বরং যার অবস্থা এমন, সে বেশির ভাগ ক্ষেত্রে ঈমান আনে না। কথাটা একটা অবস্থা নিয়ে, আর মানুষ অবস্থা থেকে বেরিয়েও আসতে পারে। এসব তাফসীরের কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। সহীহ মুসলিমের (২৬২১) একটি সাধারণ বর্ণনায়, যা এ আয়াতের সঙ্গে যুক্ত নয়, এক ব্যক্তি কসম খেয়েছিল যে আল্লাহ অমুককে ক্ষমা করবেন না; আল্লাহ সেই মানুষটিকে ক্ষমা করে দিলেন, আর কসম খাওয়া লোকটির আমল বরবাদ করে দিলেন।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes particular people who swore an oath in Makkah, and it licenses nothing against any living person or community: no contempt, no harm, no verdict. Nobody may say of someone alive today that he will never believe, or dismiss a neighbour's honest question as obstinacy. The reflection on 17:90 tells of a man who had sworn he would not believe, and later did. For us, too, the question stands: what will let you know?",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি মক্কার নির্দিষ্ট কিছু মানুষের কথা বলে, যারা একটা কসম খেয়েছিল। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না: অবজ্ঞা নয়, ক্ষতি নয়, রায়ও নয়। জীবিত কারও সম্পর্কে কেউ বলতে পারে না যে সে কখনো ঈমান আনবে না। প্রতিবেশীর আন্তরিক প্রশ্নকে জেদ বলে উড়িয়ে দেওয়ার অধিকারও কারও নেই। ১৭:৯০ আয়াতের আলোচনায় এমন একজনের কথা আছে, যিনি ঈমান না আনার কসম খেয়েছিলেন, পরে ঈমান এনেছেন। প্রশ্নটা আমাদের জন্যও থেকে যায়: তোমাদের কিসে জানাবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The If Inside My Faith",
+          "bn": "আমার ঈমানের ভেতরের 'যদি'"
+        },
+        "p": [
+          {
+            "en": "The shape of their promise is familiar. A believer can say it about prayer, a debt or a habit, and mean it: if this comes, I will surely do that. On the first reading above, the verse asks how much the speaker really knows about himself. As-Sa'di's point applies too: if what has already come is enough to begin on, waiting for the next sign is a way of putting it off.",
+            "bn": "প্রতিশ্রুতির এই ধরনটা চেনা: এটা হলে আমি অবশ্যই ওটা করব। নামাজ নিয়ে, ঋণ শোধ নিয়ে, কোনো অভ্যাস ছাড়া নিয়ে মুমিনও এমন কথা বলে, আর বলার সময় মন থেকেই বলে। ওপরের প্রথম মতটি ধরলে আয়াতের প্রশ্ন হলো, বক্তা নিজেকে আসলে কতটা জানে। সা'দীর কথাটাও এখানে খাটে। যা এসে গেছে তা যদি শুরু করার জন্য যথেষ্ট হয়, তাহলে পরের নিদর্শনের অপেক্ষা আসলে পিছিয়ে দেওয়ার আরেক নাম।"
+          },
+          {
+            "en": "A few questions, then. Which obedience have I placed behind an \"if\"? What did I promise Allah in a hard time, and has that time passed? Whose heart was I sure a good argument would change, and can I keep praying for them without being sure? When something I begged for did not come, might that have been the kinder answer? The request we are taught in 1:6 names no wonder: guide us to the straight path.",
+            "bn": "নিরিবিলি কোনো সময়ে নিজেকে কয়েকটা প্রশ্ন করা যায়। কোন আমলটাকে আমি একটা 'যদি'র পেছনে দাঁড় করিয়ে রেখেছি? কঠিন সময়ে আল্লাহর কাছে কী ওয়াদা করেছিলাম, আর সে সময়টা কি পার হয়ে গেছে? কার ব্যাপারে আমি নিশ্চিত ছিলাম যে একটা ভালো যুক্তিতেই তার মন বদলাবে? নিশ্চয়তা ছাড়াই কি তার জন্য দোয়া করে যেতে পারি? যে জিনিস চেয়ে পাইনি, না পাওয়াটাই কি বেশি দয়ার ছিল? ১:৬ আয়াত আমাদের যে চাওয়া শেখায়, তাতে কোনো মুজিযার নাম নেই: আমাদের সরল পথ দেখাও।"
+          }
+        ]
+      }
+    ]
+  },
   "6:111": {
     "sections": [
       {

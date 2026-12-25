@@ -61133,6 +61133,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Never pass off a habit as Allah's command: say honestly what you inherited, and speak in His name only of what you truly know.",
     "lessonBn": "অভ্যাসকে আল্লাহর হুকুম বলে চালাবেন না। যা উত্তরাধিকারে পেয়েছেন তা সততার সঙ্গে বলুন, আর তাঁর নামে শুধু সেটুকুই বলুন যা সত্যিই জানেন।"
+  },
+  "6:109": {
+    "reflectionEn": "They swore by Allah, the heaviest oath they had: one sign, and we will surely believe. It sounds like a heart standing at the edge of faith. The reply does not argue with the oath. It says that the signs are with Allah alone, and then it asks: what will make you perceive that, even if one came, they would not believe? Proof had already reached them; more of it was not what they lacked. I know this kind of promise. When the work settles, I will pray on time. When this trouble ends, I will come back. Each one moves my obedience to a day I do not own. What has Allah already shown me that I keep asking to be shown again?",
+    "reflectionBn": "আল্লাহর নামে কসম, তাদের জানা সবচেয়ে ভারী কসম: একটা নিদর্শন আসুক, আমরা অবশ্যই ঈমান আনব। শুনলে মনে হয়, অন্তরটা ঈমানের একেবারে দোরগোড়ায়। জবাবে কসম নিয়ে কোনো তর্ক নেই। শুধু বলা হলো, নিদর্শন কেবল আল্লাহর কাছে। তারপর একটা প্রশ্ন: নিদর্শন এলেও যে তারা ঈমান আনবে না, তা তোমরা কী করে টের পাবে? প্রমাণ তাদের কাছে আগেই পৌঁছেছিল, আরও প্রমাণের অভাবে তারা আটকে ছিল না। এ রকম ওয়াদা আমারও চেনা। কাজের চাপ কমলে সময়মতো নামাজ পড়ব। এই বিপদটা কাটলে ফিরে আসব। প্রতিবারই আমার আমল সরে যায় এমন এক দিনের দিকে, যে দিন আমার হাতে নেই। আল্লাহ আমাকে কী আগেই দেখিয়ে দিয়েছেন, যা আমি বারবার নতুন করে দেখতে চাইছি?",
+    "pointsEn": [
+      "Which act of obedience have I tied to an \"if\", and what would it take to begin it today without the condition?",
+      "When I ask Allah for a sign, am I looking for guidance, or for a reason to put off what I already know?",
+      "What did I promise Allah in a hard moment, and what became of that promise once the moment passed?",
+      "Is there someone I have quietly decided will never change, and who gave me that knowledge?",
+      "Which proof of His care have I stopped noticing because I am waiting for a bigger one?"
+    ],
+    "pointsBn": [
+      "কোন আমলটাকে আমি একটা 'যদি'র সঙ্গে বেঁধে রেখেছি? শর্তটা বাদ দিয়ে আজই শুরু করতে কী লাগবে?",
+      "আল্লাহর কাছে যখন কোনো ইশারা চাই, তখন কি হেদায়েত খুঁজি, নাকি যা জানি তা পিছিয়ে দেওয়ার একটা কারণ খুঁজি?",
+      "কঠিন মুহূর্তে আল্লাহর কাছে কী ওয়াদা করেছিলাম? মুহূর্তটা কেটে যাওয়ার পর সেই ওয়াদার কী হলো?",
+      "এমন কেউ কি আছে, যার ব্যাপারে মনে মনে ধরে নিয়েছি সে কখনো বদলাবে না? সে খবর আমাকে কে দিল?",
+      "আরও বড় কিছুর অপেক্ষায় থেকে তাঁর যত্নের কোন প্রমাণটা আমি আর খেয়ালই করি না?"
+    ],
+    "lessonEn": "Do not swear to a faith that starts later; what Allah has already shown you is enough to begin on now, and what comes next is His to send.",
+    "lessonBn": "পরে শুরু হবে এমন ঈমানের কসম খাবেন না। আল্লাহ যা দেখিয়ে দিয়েছেন, এখনই শুরু করার জন্য তা যথেষ্ট। এরপর কী আসবে, তা পাঠানো তাঁর হাতে।"
   }
 };
 
