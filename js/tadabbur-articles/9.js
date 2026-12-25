@@ -10291,6 +10291,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:127": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Second Surah, a Silent Answer",
+          "bn": "আবার সূরা, এবার নীরব চাহনি"
+        },
+        "p": [
+          {
+            "en": "Wa idha ma unzilat suratun: and whenever a surah is sent down. 9:124 opened with the same words, and there some of the hypocrites put a question into speech. Here the words return, and what follows is a look. At-Tabari fills in the setting: a surah of the Qur'an that tells the faults of these hypocrites, the people this surah has been describing, and they are with the Messenger of Allah ﷺ when it comes.",
+            "bn": "ওয়া ইযা মা উনযিলাত সূরাতুন: আর যখনই কোনো সূরা নাযিল হয়। ৯:১২৪ আয়াতও শুরু হয়েছিল এই শব্দগুলো দিয়ে। সেখানে মুনাফিকদের কেউ কেউ মুখ খুলে প্রশ্ন করেছিল। এখানে একই শব্দ ফিরে এসেছে, কিন্তু এর পরে আসে শুধু চাহনি। দৃশ্যটা তাবারী খুলে বলেন: কুরআনের এমন সূরা নামল, যাতে এই মুনাফিকদের দোষের কথা আছে, যাদের বর্ণনা এ সূরা দিয়ে আসছে, আর তখন তারা রাসূলুল্লাহ ﷺ-এর কাছেই আছে।"
+          },
+          {
+            "en": "As-Sa'di joins the scene to 9:64. These are the people who dreaded a surah that would tell them what was in their hearts, and now one has come down for them to believe in and act on. At-Tabari reports from Ibn 'Abbas (RA) and from Ibn Zayd that the hypocrites are meant. None of the commentaries read here gives an occasion for the verse, and none brings a hadith of the Prophet ﷺ on it. They explain the scene, and three of them add a saying of Ibn 'Abbas about how we speak of prayer.",
+            "bn": "সা'দী দৃশ্যটিকে ৯:৬৪ আয়াতের সঙ্গে মেলান। এরা সেই লোক, যারা ভয়ে থাকত, না জানি কোন সূরা নেমে তাদের মনের কথা বলে দেয়। এখন সূরা নেমেছে, যেন তারা তাতে ঈমান আনে আর সে অনুযায়ী চলে। তাবারী ইবন আব্বাস (রাঃ) ও ইবন যায়দ থেকে জানান, এখানে মুনাফিকদের কথাই বলা হচ্ছে। যে তাফসীরগুলো এখানে পড়া হয়েছে, তার কোনোটিতে আয়াতটি নাযিলের উপলক্ষ নেই, নবী ﷺ-এর কোনো হাদিসও আনা হয়নি। তাফসীরগুলো দৃশ্যটা বুঝিয়ে দেয়, আর তিনটিতে আছে নামাযের কথা কীভাবে বলব, তা নিয়ে ইবন আব্বাসের একটি উক্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was in That Look",
+          "bn": "সেই চাহনিতে কী ছিল"
+        },
+        "p": [
+          {
+            "en": "Nazara ba'duhum ila ba'd: they look at each other. The verse does not say what the look held, and the commentaries fill it in differently. The Muyassar sees winking: they signalled with their eyes, denying that the surah had been sent down, mocking, and angry at what it said of their faults and deeds. Al-Qurtubi sees fear. When the Messenger ﷺ recited something that exposed them, or exposed any of them, they exchanged a look of terror that pressed the other for an answer.",
+            "bn": "নাযারা বা'দুহুম ইলা বা'দ: তারা একে অন্যের দিকে তাকায়। সেই তাকানোয় কী ছিল, আয়াত তা বলে না। তাফসীরগুলো তাই নানাভাবে তা ভরে দেয়। মুয়াসসার দেখে চোখ টেপাটেপি: সূরা যে নাযিল হয়েছে তা না মানা, ঠাট্টা, আর নিজেদের দোষ ও কাজকর্মের কথা এসেছে বলে রাগ। কুরতুবী দেখেন ভয়। রাসূল ﷺ যখন এমন কিছু তিলাওয়াত করতেন, যাতে তাদের বা তাদের কারও মুখোশ খুলে যায়, তখন তারা আতঙ্কের চোখে একে অন্যের দিকে তাকাত, যেন জবাব চাইছে।"
+          },
+          {
+            "en": "Al-Baghawi reads an intention in it: they wanted to get away. As-Sa'di reads a decision already taken. They were set on not acting on the surah, and were waiting for a chance to hide from the believers' eyes. Ibn Kathir says only that they turned about, and the English abridgement of his work has them turning their heads right and left. These readings need not exclude each other, and no choice is made between them here.",
+            "bn": "বাগাভী তাতে একটা মতলব দেখেন: তারা পালাতে চাইছিল। সা'দী দেখেন আগেই নেওয়া সিদ্ধান্ত। সূরা অনুযায়ী আমল করবে না, এটা তারা ঠিক করেই রেখেছে, এখন শুধু মুমিনদের চোখ এড়ানোর সুযোগ খুঁজছে। ইবন কাসীর শুধু বলেন, তারা এদিক-ওদিক ফিরল। তাঁর তাফসীরের ইংরেজি সংক্ষেপে আছে, তারা ডানে-বাঁয়ে মাথা ঘোরায়। এর এক ব্যাখ্যা আরেকটিকে বাতিল করে না, আর এখানে কোনোটিকে বেছে নেওয়াও হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Was the Question Ever Spoken?",
+          "bn": "প্রশ্নটা কি মুখে বলা হয়েছিল?"
+        },
+        "p": [
+          {
+            "en": "Hal yarakum min ahad: does anyone see you? The verse goes from the look straight to the question, with no word for saying in between. At-Tabari reports that the scholars of Arabic differed over what brings the question in. A grammarian of Basra took it as though the verse had said that some of them said to others, because their looking, in this place, was a gesture or something like it. A grammarian of Kufa held that this is simply the meaning: they said to each other, does anyone see you?",
+            "bn": "হাল ইয়ারাকুম মিন আহাদ: কেউ কি তোমাদের দেখছে? আয়াত চাহনি থেকে সোজা প্রশ্নে চলে যায়, মাঝখানে 'বলল' কথাটা নেই। তাহলে প্রশ্নটা এল কোথা থেকে? তাবারী জানান, এ নিয়ে আরবি ভাষাবিদদের মধ্যে মতভেদ আছে। বসরার এক ব্যাকরণবিদের মতে, কথাটা যেন এমন: তাদের কেউ কেউ অন্যদের বলল। কারণ এখানে তাকানোটাই ছিল ইশারা, বা ইশারার মতো কিছু। কুফার এক ব্যাকরণবিদের মতে, অর্থ সরাসরি এটাই: তারা একে অন্যকে বলল, কেউ কি তোমাদের দেখছে?"
+          },
+          {
+            "en": "Another Kufan disagreed. This look does not mean speaking, he said; it is the looking that draws a question after it, as when the Arabs say, gather, which of them understands more, meaning gather to look into it. Al-Qurtubi adds, as something said, that looked here has the sense of informed. Al-Baghawi's wording brings the two sides close: they say it to each other by a sign.",
+            "bn": "কুফার আরেকজন তা মানেননি। তাঁর কথা, এই তাকানোর মানে বলা নয়। এ হলো এমন তাকানো, যা নিজেই একটা প্রশ্ন টেনে আনে। যেমন আরবরা বলে, জড়ো হও, তাদের মধ্যে কে বেশি বোঝে, অর্থাৎ জড়ো হয়ে বিষয়টা দেখো। কুরতুবী 'বলা হয়' বলে আরেকটি মত যোগ করেন, এখানে তাকানোর অর্থ জানিয়ে দেওয়া। বাগাভীর ভাষায় দুই দিক কাছাকাছি আসে: তারা একে অন্যকে কথাটা বলে ইশারায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Afraid of Which Witness?",
+          "bn": "কোন সাক্ষীকে নিয়ে ভয়?"
+        },
+        "p": [
+          {
+            "en": "Does anyone see you doing what? For al-Baghawi and the Muyassar it is leaving: does anyone see you if you get up? Al-Baghawi describes how it went. If none of the believers saw them, they went out of the mosque; if they knew that someone did, they stayed where they were. For at-Tabari and al-Qurtubi it is talking. At-Tabari has them speak or whisper about faults, with someone who might report it, and al-Qurtubi has someone who would carry their words to the Prophet ﷺ.",
+            "bn": "কী করতে দেখছে? বাগাভী ও মুয়াসসারের মতে, উঠে যেতে: তোমরা উঠলে কেউ কি দেখবে? ব্যাপারটা কীভাবে ঘটত, বাগাভী তা-ও বলেন। মুমিনদের কেউ না দেখলে তারা মসজিদ থেকে বেরিয়ে যেত। আর কেউ দেখছে জানলে যেখানে ছিল সেখানেই থাকত। তাবারী ও কুরতুবীর মতে প্রশ্নটা কথা বলা নিয়ে। তাবারীর ব্যাখ্যায় তারা দোষত্রুটি নিয়ে কথা বলে বা কানাকানি করে, আর ভয় থাকে কেউ তা জানিয়ে দেবে। কুরতুবীর ব্যাখ্যায় ভয়টা হলো, কেউ তাদের কথা নবী ﷺ-এর কাছে পৌঁছে দেবে।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, hears the question looking backwards. When something came down that told of what they had said, they asked: did someone see you, someone who heard your talk and told him? Was anyone with you? Al-Qurtubi names what this misses. It was ignorance of his prophethood, and of the fact that Allah makes known to him what He wills of His unseen. They were looking for an informer among people, when the news had come from Allah.",
+            "bn": "তাবারীতে ইবন যায়দের ব্যাখ্যায় প্রশ্নটা পেছনের দিকে তাকায়। তাদের বলা কথা ফাঁস করে কিছু নাযিল হলে তারা জিজ্ঞেস করত: কেউ কি তোমাদের দেখেছিল, যে তোমাদের কথা শুনে তাঁকে জানিয়ে দিয়েছে? তোমাদের সঙ্গে কি কেউ ছিল? এতে কোন কথাটা তাদের চোখ এড়িয়ে গেল, কুরতুবী তা বলে দেন। এ ছিল তাঁর নবুওয়াত সম্পর্কে অজ্ঞতা। আল্লাহ নিজের গায়েব থেকে যা চান তাঁকে জানিয়ে দেন, এ কথাও তারা জানত না। তারা মানুষের মধ্যে খবরদাতা খুঁজছিল, অথচ খবর এসেছিল আল্লাহর কাছ থেকে।"
+          },
+          {
+            "en": "One link here is this article's own; no commentary read here makes it. 4:108 says of others who concealed themselves that they hide from people and do not hide from Allah, while He is with them as they plan by night the words He does not accept. The question in our verse has the same gap. Al-Baghawi fills in its anyone as one of the believers. That they are seen by the One whose words are being recited is a possibility nobody in the exchange brings up.",
+            "bn": "এখানে একটি মিল এই লেখার নিজের টানা, এখানে পড়া কোনো তাফসীরে তা নেই। নিজেদের আড়াল করত এমন আরেক দলের কথা ৪:১০৮ আয়াতে আছে: তারা মানুষের কাছ থেকে লুকায়, আল্লাহর কাছ থেকে লুকায় না, অথচ রাতে যখন তারা তাঁর অপছন্দের কথা নিয়ে শলা করে, তিনি তাদের সঙ্গেই থাকেন। আমাদের আয়াতের প্রশ্নেও সেই একই ফাঁক। 'কেউ' বলতে বাগাভী বোঝেন মুমিনদের কেউ। যাঁর কালাম তিলাওয়াত হচ্ছে, তিনি যে দেখছেন, এ কথাটা তাদের কারও মুখে আসে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaving the Place, or the Faith",
+          "bn": "জায়গা ছাড়া, নাকি ঈমান ছাড়া"
+        },
+        "p": [
+          {
+            "en": "Thumma nsarafu: then they turned away. This can be read as done with the feet. At-Tabari: they got up and left the Messenger of Allah ﷺ, and did not listen to the recitation of the surah that had their faults in it. The Muyassar gives the motive, fear of exposure. Al-Baghawi records this too, as something said: they left the places where they were listening. But he puts another meaning first, that they turned away from believing in the surah. Ibn Kathir reads that they turned their backs on the truth, and al-Qurtubi that they turned from the path of guidance.",
+            "bn": "সুম্মানসারাফূ: তারপর তারা সরে গেল। এ সরে যাওয়া পায়ে হেঁটেও হতে পারে। তাবারী বলেন, তারা উঠে রাসূলুল্লাহ ﷺ-এর কাছ থেকে চলে গেল, যে সূরায় তাদের দোষের কথা আছে তার তিলাওয়াত শুনল না। কেন গেল, মুয়াসসার তা বলে: ধরা পড়ার ভয়ে। বাগাভীও 'বলা হয়' বলে এ অর্থ আনেন: যেখানে বসে শুনছিল, সেখান থেকে তারা চলে গেল। তবে আগে তিনি রাখেন অন্য অর্থ, তারা সূরাটির প্রতি ঈমান আনা থেকে মুখ ফিরিয়ে নিল। ইবন কাসীরের ব্যাখ্যায় তারা সত্যের দিকে পিঠ ফিরিয়েছে, আর কুরতুবীর ব্যাখ্যায় সরে গেছে হেদায়াতের পথ থেকে।"
+          },
+          {
+            "en": "As-Sa'di keeps both, the slipping off and the turning away, and then widens the scene. The point, he says, is to show how strongly they recoiled from jihad and from the other laws of faith, and he quotes 47:20: when a decisive surah is sent down and fighting is mentioned in it, you see those with disease in their hearts looking at you with the look of someone fainting at death. There too a surah comes down, and there too the Qur'an describes their eyes.",
+            "bn": "সা'দী দুটোই রাখেন, চুপিসারে সরে পড়া আর মুখ ফেরানো। তারপর দৃশ্যটাকে আরও বড় করে দেখেন। তাঁর মতে এখানে দেখানো হচ্ছে, জিহাদ আর ঈমানের অন্য সব বিধান থেকে তারা কত জোরে ছিটকে যেত। তিনি ৪৭:২০ আয়াত আনেন: যখন সুস্পষ্ট কোনো সূরা নাযিল হয় আর তাতে যুদ্ধের কথা থাকে, তখন আপনি দেখবেন, যাদের অন্তরে রোগ আছে তারা আপনার দিকে তাকাচ্ছে মৃত্যুর ঘোরে বেহুঁশ মানুষের মতো। সেখানেও সূরা নামছে, আর সেখানেও কুরআন তাদের চোখের কথাই বলছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Chance Inside the Exposure",
+          "bn": "ধরা পড়ার মুহূর্তেই ছিল সুযোগ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi stops over what was lost in that moment. When their secrets were laid open and they were told of matters they had kept out of sight, wonder, a pause and some reflection were bound to come over them. Had they been guided, he says, that would have been the time to expect faith from them. Instead they set themselves on disbelief and sank into its confusion, and so it was as if they had walked away from the very state in which sound reflection and guidance could be expected.",
+            "bn": "সেই মুহূর্তে কী হারিয়ে গেল, কুরতুবী সেখানে এসে থামেন। তাদের গোপন কথা যখন খুলে গেল, আড়ালে রাখা বিষয়ের খবর যখন তাদের শোনানো হলো, তখন অবাক হওয়া, থমকে যাওয়া আর একটু ভাবা তো স্বাভাবিক ছিল। তিনি বলেন, তারা হেদায়াত নিলে তাদের ঈমান আনার আশা করার সময় হতো সেটাই। কিন্তু তারা কুফরিতেই অটল রইল, তার বিভ্রান্তিতেই জড়িয়ে গেল। ব্যাপারটা তাই এমন দাঁড়াল, যে অবস্থায় ঠিকমতো ভাবা আর পথ পাওয়ার আশা করা যেত, সেই অবস্থা ছেড়েই যেন তারা চলে গেল।"
+          },
+          {
+            "en": "They did not hear the Prophet's ﷺ recitation, he goes on, as a person hears who ponders it and looks into its verses. He ends with words from 8:22, on the deaf and dumb who do not use reason, and from 47:24, on pondering the Qur'an or hearts with locks upon them. Ibn Kathir sets other verses here: 74:49 to 74:51, people fleeing the reminder like startled donkeys, and 70:36 and 70:37, people in groups to the right and the left. The reflections on 74:50 and 70:36 look at those pictures closely.",
+            "bn": "তিনি আরও বলেন, নবী ﷺ-এর তিলাওয়াত তারা সেভাবে শোনেনি, যেভাবে শোনে এমন মানুষ, যে তা নিয়ে ভাবে আর আয়াতগুলো মন দিয়ে দেখে। শেষে তিনি আনেন ৮:২২ আয়াতের কথা, সেই বধির ও বোবাদের নিয়ে যারা বুদ্ধি খাটায় না, আর ৪৭:২৪ আয়াতের কথা, কুরআন নিয়ে ভাবা আর তালাবদ্ধ অন্তর নিয়ে। ইবন কাসীর এখানে রাখেন অন্য আয়াত: ৭৪:৪৯ থেকে ৭৪:৫১, যেখানে মানুষ উপদেশ থেকে পালায় ভড়কে যাওয়া গাধার মতো, আর ৭০:৩৬ ও ৭০:৩৭, যেখানে মানুষ ডানে-বাঁয়ে দলে দলে। ছবিগুলো কাছ থেকে দেখা হয়েছে ৭৪:৫০ ও ৭০:৩৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They Turned, and Were Turned",
+          "bn": "তারা ফিরল, অন্তরও ফেরানো হলো"
+        },
+        "p": [
+          {
+            "en": "Sarafa llahu qulubahum: Allah turned their hearts. The word for their leaving comes back here for what was done to their hearts, and the commentators differ over what kind of sentence it is. At-Tabari reads a statement that begins afresh: Allah turned the hearts of these hypocrites away from good, from being granted success, and from faith in Him and His Messenger. As-Sa'di calls it a punishment of the same kind as the deed, since they had turned from acting on the surah. Al-Baghawi quotes az-Zajjaj, who also calls it a repayment for what they did.",
+            "bn": "সারাফাল্লাহু কুলূবাহুম: আল্লাহ তাদের অন্তর ফিরিয়ে দিলেন। তাদের সরে যাওয়ার শব্দটাই ফিরে এসেছে তাদের অন্তরের পরিণতি বোঝাতে। এ বাক্য কোন ধরনের, তা নিয়ে তাফসীরকারদের মত আলাদা। তাবারীর কাছে এটি নতুন করে শুরু হওয়া এক সংবাদ: আল্লাহ এই মুনাফিকদের অন্তর ফিরিয়ে দিয়েছেন কল্যাণ থেকে, তাওফীক থেকে, আর তাঁর ও তাঁর রাসূলের প্রতি ঈমান থেকে। সা'দীর মতে শাস্তিটা কাজেরই অনুরূপ, কারণ তারা আগে সূরা অনুযায়ী আমল করা থেকে সরে গিয়েছিল। বাগাভী যাজ্জাজের কথা আনেন, তিনিও একে বলেন তাদের কাজের প্রতিফল।"
+          },
+          {
+            "en": "Al-Qurtubi puts a different reading first: it is a prayer against them, so that the listener is told to say this to them. He compares the expression qatalahumu llah, may Allah destroy them. He then allows the other reading, that it reports their being turned from good in return for what they did. The difference is left standing here. Ibn Kathir places 61:5 beside the words: when they swerved, Allah made their hearts swerve. In that verse, as in ours, their own turning is mentioned first.",
+            "bn": "কুরতুবী আগে রাখেন ভিন্ন এক পাঠ: এটি তাদের বিরুদ্ধে দোয়া, অর্থাৎ তাদের উদ্দেশে এ কথা বলো। তিনি তুলনা দেন কাতালাহুমুল্লাহ কথাটির সঙ্গে, আল্লাহ তাদের ধ্বংস করুন। এরপর অন্য পাঠটিও তিনি মেনে নেন: এটি সংবাদ, কাজের বদলা হিসেবে তাদের কল্যাণ থেকে ফিরিয়ে দেওয়া হয়েছে। মতভেদটা এখানে মতভেদ হিসেবেই থাকল। ইবন কাসীর এর পাশে রাখেন ৬১:৫ আয়াতের কথা: তারা যখন বাঁকা পথ ধরল, আল্লাহ তাদের অন্তর বাঁকা করে দিলেন। এ আয়াতের মতো সেখানেও আগে আসে তাদের নিজেদের সরে যাওয়ার কথা।"
+          },
+          {
+            "en": "The reason closes the verse: because they are a people who do not understand. At-Tabari: they do not take in Allah's admonitions, out of arrogance and hypocrisy. Ibn Kathir: they do not understand Allah's address, do not set out to understand it, and do not want it. The Muyassar: they neither understand nor ponder. As-Sa'di says which understanding is missing, the kind that would benefit them. Had they had it, they would have believed in a surah when it came down and submitted to what it commanded.",
+            "bn": "আয়াত শেষ হয় কারণটা বলে: কেননা তারা এমন লোক যারা বোঝে না। তাবারী বলেন, অহংকার আর মুনাফিকির কারণে তারা আল্লাহর উপদেশ বোঝে না। ইবন কাসীর বলেন, তারা আল্লাহর কথা বোঝে না, বোঝার চেষ্টা করে না, বুঝতে চায়ও না। মুয়াসসারের কথায়, তারা বোঝেও না, ভাবেও না। কোন বুঝটা নেই, সা'দী তা বলে দেন: যে বুঝ তাদের কাজে লাগত। তা থাকলে সূরা নাযিল হলে তারা ঈমান আনত আর তার হুকুম মেনে নিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn 'Abbas on Finishing the Prayer",
+          "bn": "নামায শেষ করা নিয়ে ইবন আব্বাস"
+        },
+        "p": [
+          {
+            "en": "One saying on this verse concerns how we talk. At-Tabari carries it from Ibn 'Abbas (RA) through four chains, and al-Baghawi and al-Qurtubi have it too: do not say insarafna, we turned away, from the prayer, for some people turned away and Allah turned their hearts; say instead, we have completed the prayer. In one of at-Tabari's chains, where the man who passed it on is unnamed, the wording to use is: we have prayed. The verb describes people who left badly here, and he did not want it said of leaving the prayer.",
+            "bn": "এ আয়াত প্রসঙ্গে একটি উক্তি আমাদের মুখের কথা নিয়ে। তাবারী চারটি সনদে ইবন আব্বাস (রাঃ) থেকে তা বর্ণনা করেন, বাগাভী ও কুরতুবীতেও তা আছে: ইনসারাফনা মিনাস সালাহ, অর্থাৎ নামায থেকে আমরা ফিরে গেলাম, এমন কথা বোলো না। কেননা একদল লোক ফিরে গিয়েছিল, আর আল্লাহ তাদের অন্তর ফিরিয়ে দিয়েছেন। বরং বলো, আমরা নামায পূর্ণ করেছি। তাবারীর একটি সনদে মাঝের বর্ণনাকারীর নাম নেই, সেখানে বলতে বলা হয়েছে: আমরা নামায পড়েছি। এখানে ক্রিয়াটি এসেছে মন্দভাবে চলে যাওয়া লোকদের জন্য। নামায শেষ করার বেলায় সেই শব্দ তিনি চাননি।"
+          },
+          {
+            "en": "Al-Qurtubi quotes Ibn al-'Arabi doubting it: this needs looking into, and I do not think it is sound, given how its sentence is put together. A funeral story follows. The announcer called out insarifu, turn away, may Allah have mercy on you, and Abu l-Fadl al-Jawhari objected: Allah said that of people He blamed. Say inqalibu, go back, for of people He praised Allah said they went back with His favour and bounty, untouched by harm (3:174). Both are given here as a care over words, not as a ruling.",
+            "bn": "কুরতুবী ইবনুল আরাবীর সংশয়ও তুলে ধরেন: এতে ভাবার বিষয় আছে, বাক্যের গাঁথুনি দেখে আমার মনে হয় না এটি সহীহ। এরপর আসে এক জানাযার ঘটনা। ঘোষক বললেন, ইনসারিফূ, ফিরে যান, আল্লাহ আপনাদের রহম করুন। আবুল ফাদল আল-জাওহারী আপত্তি করলেন: আল্লাহ এ কথা বলেছেন এমন লোকদের নিয়ে, যাদের তিনি নিন্দা করেছেন। বলুন ইনকালিবূ, ফিরে চলুন। কারণ যাদের তিনি প্রশংসা করেছেন, তাদের নিয়ে বলেছেন, তারা আল্লাহর নেয়ামত ও অনুগ্রহ নিয়ে ফিরল, কোনো ক্ষতি তাদের ছোঁয়নি (৩:১৭৪)। দুটো কথাই এখানে আনা হলো শব্দের প্রতি যত্ন হিসেবে, শরিয়তের বিধান হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Staying When It Names You",
+          "bn": "আয়াত নিজের কথা বললে থাকুন"
+        },
+        "p": [
+          {
+            "en": "A limit first. The verse describes hypocrites in the time of the Messenger ﷺ, whose hearts Allah knew, and it licenses nothing against any living person or community. No one alive may be called a hypocrite on the strength of it. It is not about someone who leaves a lesson early, glances round the room or sits near the door. People leave for work, for a child, for an illness, and owe us no account of it. Allah made known the question behind that look; we have no such knowledge of anyone's eyes.",
+            "bn": "আগে সীমাটা বলে রাখা দরকার। আয়াতটি রাসূল ﷺ-এর যুগের মুনাফিকদের বর্ণনা দেয়, যাদের অন্তরের খবর আল্লাহ জানতেন। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এটি দেয় না। এর জোরে জীবিত কাউকে মুনাফিক বলা যাবে না। কেউ দ্বীনি মজলিস থেকে আগে উঠে গেলেন, এদিক-ওদিক তাকালেন বা দরজার কাছে বসলেন, এ আয়াত তাঁকে নিয়ে নয়। মানুষ কাজের জন্য, সন্তানের জন্য, অসুখের জন্য ওঠে, আমাদের কাছে তার কৈফিয়ত দিতে সে বাধ্য নয়। সেই চাহনির পেছনের প্রশ্নটা আল্লাহ জানিয়ে দিয়েছেন। কারও চোখ দেখে তেমন কিছু জানার উপায় আমাদের নেই।"
+          },
+          {
+            "en": "Turned inward, the verse gives us something to do. A passage is recited and comes close to something I have kept hidden. The first impulse may be to wonder who knows, to think of someone it fits better, or to close the book for today. Stay instead until the passage ends, and ask Allah's forgiveness for what it touched before getting up. What al-Qurtubi said of them can hold for us: when something hidden is laid open, that is also a time to hope for guidance. And 3:8 has words to ask with: our Lord, do not let our hearts swerve after You have guided us.",
+            "bn": "নিজের দিকে ফেরালে আয়াতটি আমাদের একটা কাজ দেয়। তিলাওয়াত চলছে, আর তা আমার লুকিয়ে রাখা কিছুর কাছে চলে এল। প্রথমেই হয়তো মনে হবে, কে কে জানে? কিংবা মনে পড়বে এমন কারও কথা, যার সঙ্গে আয়াতটা বেশি মেলে। কিংবা ইচ্ছে হবে আজকের মতো কুরআন বন্ধ করে রাখতে। তা না করে অংশটা শেষ হওয়া পর্যন্ত থাকুন। যে জায়গায় আয়াতটা লাগল, ওঠার আগে তার জন্য আল্লাহর কাছে মাফ চান। কুরতুবী তাদের নিয়ে যা বলেছেন, তা আমাদের বেলায়ও খাটতে পারে: গোপন কিছু যখন সামনে চলে আসে, সেটা হেদায়াতের আশা করারও সময়। চাওয়ার ভাষা আছে ৩:৮ আয়াতে: হে আমাদের রব, আপনি আমাদের হেদায়াত দেওয়ার পর আমাদের অন্তর বাঁকা করে দেবেন না।"
+          }
+        ]
+      }
+    ]
+  },
   "9:128": {
     "sections": [
       {

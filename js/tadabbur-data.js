@@ -61873,6 +61873,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When the other side leans toward peace, meet it with a lean of your own; the step can be small, and what follows it rests with Allah.",
     "lessonBn": "অপর পক্ষ শান্তির দিকে ঝুঁকলে আপনিও সেদিকে ঝুঁকুন। পা-টা ছোট হলেও চলে, এরপর যা হবে তা আল্লাহর হাতে।"
+  },
+  "9:127": {
+    "reflectionEn": "A surah comes down, and some of those present are not listening. Their eyes meet, and the look asks: does anyone see you? Then they are gone, away from the very words they most needed to hear. The verse says that Allah turned their hearts, because they are a people who do not understand. It describes hypocrites in the time of the Messenger ﷺ, whom Allah knew. I have no such knowledge of anyone, so I can only ask about myself. When a verse comes close to something I am hiding, where do my eyes go, to the words or to the people around me? Their question left someone out. The One whose words were being recited could see them.",
+    "reflectionBn": "সূরা নাযিল হচ্ছে, অথচ সামনে থাকা কিছু মানুষের কান সেদিকে নেই। চোখে চোখ পড়ে, আর সেই চাহনি জিজ্ঞেস করে: কেউ দেখছে না তো? তারপর তারা সরে পড়ে, ঠিক সেই কথাগুলো থেকে, যা শোনা তাদের সবচেয়ে বেশি দরকার ছিল। আয়াত বলছে, আল্লাহ তাদের অন্তর ফিরিয়ে দিয়েছেন, কারণ তারা এমন লোক যারা বোঝে না। এ বর্ণনা রাসূল ﷺ-এর যুগের মুনাফিকদের, যাদের আল্লাহ চিনতেন। কারও ব্যাপারে আমার সে জ্ঞান নেই, তাই প্রশ্নটা শুধু নিজেকেই করতে পারি। কোনো আয়াত যখন আমার লুকিয়ে রাখা কিছুর কাছে চলে আসে, আমার চোখ তখন কোথায় যায়? আয়াতের দিকে, নাকি আশপাশের মানুষের দিকে? তাদের প্রশ্নে একজনের কথা বাদ পড়ে গিয়েছিল। যাঁর কালাম পড়া হচ্ছিল, তিনি তো তাদের দেখছিলেন।",
+    "pointsEn": [
+      "Which passage of the Qur'an do I hurry past, and what does it say that I would rather not hear?",
+      "When I worry about being seen, do I think first of people or of Allah?",
+      "The last time a verse described a fault of mine, did I stay with it or find a reason to move on?",
+      "Whose face came to my mind when I last heard a warning recited, someone else's or my own?",
+      "What is one thing the last surah I heard asked of me, and have I started on it?"
+    ],
+    "pointsBn": [
+      "কুরআনের কোন অংশটা আমি তাড়াহুড়ো করে পার হয়ে যাই? সেখানে এমন কী আছে, যা শুনতে মন চায় না?",
+      "কেউ দেখে ফেলবে, এই ভয় যখন আসে, আগে কার কথা মনে পড়ে, মানুষের নাকি আল্লাহর?",
+      "শেষবার কোনো আয়াতে নিজের দোষের কথা পেয়ে আমি কি সেখানে থেমেছিলাম, নাকি সরে যাওয়ার অজুহাত খুঁজেছিলাম?",
+      "শেষ যেবার সতর্কবাণী তিলাওয়াত হতে শুনলাম, কার মুখ মনে ভেসেছিল? অন্য কারও, নাকি নিজের?",
+      "সবশেষে যে সূরাটি শুনেছি, তা আমার কাছে কোন কাজটি চেয়েছে? সে কাজ কি আমি শুরু করেছি?"
+    ],
+    "lessonEn": "When a verse comes close to something you are hiding, stay and listen. The moment that uncovers a fault is also the moment to mend it, and Allah already sees you.",
+    "lessonBn": "কোনো আয়াত আপনার লুকিয়ে রাখা কিছুর কাছে এলে সরে যাবেন না, থেকে শুনুন। যে মুহূর্তে দোষ ধরা পড়ে, শোধরানোর সুযোগও সেই মুহূর্তেই। আর আল্লাহ তো আপনাকে দেখছেনই।"
   }
 };
 
