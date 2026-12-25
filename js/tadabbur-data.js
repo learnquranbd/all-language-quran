@@ -62913,6 +62913,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Put your hope in Allah, who commands justice, not in things you must hold up yourself; speak for what is fair, and let your own conduct walk the same straight path.",
     "lessonBn": "যা আপনাকেই ধরে রাখতে হয় তার উপর নয়, ভরসা রাখুন আল্লাহর উপর, যিনি ইনসাফের আদেশ দেন। ন্যায্য কথা বলুন, আর নিজের আচরণকেও সেই সরল পথে রাখুন।"
+  },
+  "22:25": {
+    "reflectionEn": "A stranger walks into the holiest place on earth, dusty from the road, and stands there level with the man who was born beside it. That is how Allah made it: for people, the one who stays and the one who comes, equal. Then the verse turns from feet to hearts. It warns whoever so much as intends a crooked, unjust thing there. Not the hand yet, only the wish. I guard doors of my own: a row in the mosque, a seat at the table, a circle of friends. Do I treat being first as being owner? And what am I quietly planning that I would be ashamed to plan in front of the House?",
+    "reflectionBn": "পথের ধুলো গায়ে নিয়ে এক অচেনা মানুষ ঢুকল পৃথিবীর সবচেয়ে পবিত্র জায়গায়। আর দাঁড়াল তার সমান হয়ে, যার জন্মই এর পাশে। আল্লাহ জায়গাটাকে এভাবেই বানিয়েছেন: মানুষের জন্য, যে থাকে আর যে আসে, দুজনেই সমান। এরপর আয়াত পা থেকে চলে যায় মনের দিকে। সেখানে যে বাঁকা, জুলুমের কিছু চায়, তাকেও সতর্ক করে। হাত তখনো ওঠেনি, আছে শুধু ইচ্ছা। আমিও কিছু দরজা আগলে রাখি: মসজিদের কাতার, খাওয়ার টেবিলের আসন, বন্ধুদের আড্ডা। আগে এসেছি বলেই কি নিজেকে মালিক ভাবি? আর মনে মনে এমন কী ফন্দি আঁটছি, আল্লাহর ঘরের সামনে দাঁড়িয়ে যা ভাবতেও লজ্জা পেতাম?",
+    "pointsEn": [
+      "Where have I been so long that I began to treat the place as mine, and who felt unwelcome because of it?",
+      "When someone new arrives, at the mosque, at work or in the family, do I make room, or make them prove they belong?",
+      "Have I ever kept a person from something good, by a rule, a look or a word?",
+      "Is there a wrong I have not done yet but am still planning, and what would it take to drop it today?",
+      "How does my speech change in a place I honour, and what stops me carrying that care home?"
+    ],
+    "pointsBn": [
+      "কোন জায়গায় আমি এত দিন ধরে আছি যে সেটাকে নিজের ভাবতে শুরু করেছি? আর সে কারণে কে সেখানে নিজেকে অবাঞ্ছিত মনে করেছে?",
+      "মসজিদে, কাজের জায়গায় বা পরিবারে নতুন কেউ এলে আমি কি জায়গা করে দিই, নাকি তাকেই প্রমাণ করতে হয় যে সে এখানকার?",
+      "কোনো নিয়ম, চাহনি বা কথা দিয়ে আমি কি কখনো কাউকে ভালো কিছু থেকে দূরে সরিয়ে রেখেছি?",
+      "এমন কোনো অন্যায় কি আছে, যা এখনো করিনি কিন্তু মনে মনে সাজাচ্ছি? আজই সেটা ছেড়ে দিতে কী লাগবে?",
+      "সম্মানের জায়গায় গেলে আমার কথাবার্তা কীভাবে বদলে যায়? সেই যত্নটা ঘরে নিয়ে আসতে বাধা কোথায়?"
+    ],
+    "lessonEn": "Allah made His Mosque level ground for the one who stays and the one who comes; claim no rank there, and let go of a wrong while it is still only an intention.",
+    "lessonBn": "আল্লাহ তাঁর মসজিদে বাসিন্দা আর আগন্তুককে সমান করেছেন। সেখানে নিজের কোনো আলাদা মর্যাদা দাবি করবেন না, আর অন্যায়টা মনের ইচ্ছা থাকতেই ছেড়ে দিন।"
   }
 };
 

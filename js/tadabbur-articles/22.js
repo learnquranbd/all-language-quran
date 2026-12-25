@@ -1811,6 +1811,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "22:25": {
+    "sections": [
+      {
+        "h": {
+          "en": "Barring as a Settled Habit",
+          "bn": "বাধা দেওয়াই যাদের স্বভাব"
+        },
+        "p": [
+          {
+            "en": "Inna alladhina kafaru wa yasudduna: those who disbelieved, and who bar people from the way of Allah and from al-Masjid al-Haram. The Muyassar places the barring in the year of al-Hudaybiya, when the Prophet ﷺ and the believers were kept from the Mosque. Al-Qurtubi says the same, adding that before it only individuals are known to have been barred, early in the mission. Ibn Kathir takes the verse as evidence that it came down in Madina, and sets 2:217 beside it. The reflection on 48:25 tells the scene itself.",
+            "bn": "ইন্নাল্লাযীনা কাফারূ ওয়া ইয়াসুদ্দূনা: যারা কুফরি করেছে, আর মানুষকে আল্লাহর পথ ও মাসজিদুল হারাম থেকে আটকে রাখে। মুয়াসসার এই বাধা দেওয়াকে বসায় হুদায়বিয়ার বছরে, যখন নবী ﷺ ও মুমিনদের মসজিদে ঢুকতে দেওয়া হয়নি। কুরতুবীও তা-ই বলেন। তিনি যোগ করেন, এর আগে শুধু আলাদা আলাদা মানুষকে আটকানোর কথা জানা যায়, নবুয়তের শুরুর দিকে। ইবন কাসীর এ আয়াতকে মদীনায় নাজিল হওয়ার প্রমাণ হিসেবে দেখেন, আর পাশে রাখেন ২:২১৭। মূল ঘটনাটা আছে ৪৮:২৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The two verbs do not match. Kafaru is past, yasudduna is not. At-Tabari answers that barring is named here as a lasting attribute of theirs, so a past form would not have served. Al-Qurtubi and Ibn Kathir explain it the same way, and all three compare 13:28, those who believed and whose hearts find rest in the remembrance of Allah. The sentence also never states outright what became of these people. Al-Qurtubi supplies the missing words after al-bad, the visitor: they have lost.",
+            "bn": "দুটি ক্রিয়ার কাল মেলে না। কাফারূ অতীতের কথা, ইয়াসুদ্দূনা তা নয়। তাবারীর উত্তর: বাধা দেওয়াটা এখানে তাদের স্থায়ী স্বভাব হিসেবে এসেছে, তাই অতীতের রূপে কথাটা ফুটত না। কুরতুবী ও ইবন কাসীরের ব্যাখ্যাও একই। তিনজনেই মিলিয়ে দেখান ১৩:২৮ আয়াতের সঙ্গে: যারা ঈমান এনেছে আর আল্লাহর জিকিরে যাদের অন্তর শান্তি পায়। এই লোকদের কী পরিণতি হলো, বাক্যে তা খোলাখুলি বলাও নেই। কুরতুবী আল-বাদ, অর্থাৎ আগন্তুক শব্দটির পরে না-বলা কথাটুকু বসিয়ে দেন: তারা ক্ষতিগ্রস্ত হয়েছে।"
+          },
+          {
+            "en": "Alladhi ja'alnahu lin-nas, which We made for the people: at-Tabari takes this as all who believe in Him, with none singled out over others. Al-Baghawi spells out what it was made for, a direction for their prayer and a place for their rites and worship, and recalls 3:96, the House set up for mankind. As-Sa'di is blunter. The Mosque belonged neither to them nor to their fathers, yet they kept from it the best of creation, Muhammad ﷺ, and his Companions. Its true guardians are the subject of 8:34.",
+            "bn": "আল্লাযী জাআলনাহু লিন্নাস, যাকে আমি মানুষের জন্য বানিয়েছি। তাবারীর মতে এরা তাঁর উপর ঈমান আনা সব মানুষ, কাউকে বাদ দিয়ে কাউকে বেছে নেওয়া হয়নি। কিসের জন্য বানানো, বাগাভী তা খুলে বলেন: নামাজের কিবলা, হজের কাজ আর ইবাদতের জায়গা। তিনি মনে করিয়ে দেন ৩:৯৬, মানবজাতির জন্য স্থাপিত ঘরের কথা। সা'দী আরও সোজা বলেন। মসজিদটা তাদের সম্পত্তি ছিল না, তাদের বাপ-দাদারও না। অথচ তারা সেখান থেকে ফিরিয়ে দিল সৃষ্টির সেরা মানুষ মুহাম্মাদ ﷺ ও তাঁর সাহাবীদের। এর আসল অভিভাবক কারা, সে কথা ৮:৩৪ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Resident and Newcomer on One Footing",
+          "bn": "বাসিন্দা আর আগন্তুক সমান"
+        },
+        "p": [
+          {
+            "en": "Sawa'an al-'akifu fihi wal-bad: equal in it are the resident and the visitor. The 'akif is whoever stays there; the badi, says al-Qurtubi, is the desert dweller and whoever arrives from outside. In at-Tabari, Abu Hasin asked Sa'id ibn Jubayr about making i'tikaf in Makkah, and he said, You are already an 'akif, and recited these words. They are recited in two ways. Hafs from 'Asim, and Ya'qub, read sawa'an, which completes \"We made it\"; the others read sawa'un, which begins afresh after \"for the people\".",
+            "bn": "সাওয়াআনিল আকিফু ফীহি ওয়াল বাদ: যে সেখানে থাকে আর যে বাইরে থেকে আসে, দুজনেই সেখানে সমান। আকিফ মানে স্থায়ী বাসিন্দা। আর বাদী, কুরতুবীর কথায়, মরুবাসী ও বাইরে থেকে আসা যে কেউ। তাবারীর বর্ণনায় আবু হাসীন সাঈদ ইবন জুবাইরকে মক্কায় ইতিকাফ করার কথা জিজ্ঞেস করলেন। তিনি বললেন, আপনি তো আকিফই আছেন, তারপর এই অংশ তিলাওয়াত করলেন। শব্দটির কিরাআত দুই রকম। আসিম থেকে হাফস, আর ইয়াকুব পড়েন সাওয়াআন, যা 'আমি বানিয়েছি' কথাটাকে পূর্ণ করে। বাকিরা পড়েন সাওয়াউন, যাতে 'মানুষের জন্য' কথাটির পর নতুন বাক্য শুরু হয়।"
+          },
+          {
+            "en": "Equal in what? Mujahid, al-Hasan and others, as al-Baghawi lists them, said in honouring its sanctity and performing the rites, so the Mosque itself is meant. Ibn 'Abbas (RA), Sa'id ibn Jubayr, Qatada and Ibn Zayd said in lodging, so the whole Haram is meant: no one has a better right to a place there than another, though whoever came first is not disturbed. At-Tabari chose the first. The verse opens with believers barred from their rites, he argues, so its equality concerns those rites and not ownership.",
+            "bn": "সমান কিসে? বাগাভীর তালিকায় মুজাহিদ, হাসান ও আরও কয়েকজন বলেছেন, এর মর্যাদা রাখা আর হজের কাজগুলো করায়। তাহলে উদ্দেশ্য মসজিদটাই। ইবন আব্বাস (রাঃ), সাঈদ ইবন জুবাইর, কাতাদা ও ইবন যায়দ বলেছেন, থাকার জায়গায়। তাহলে উদ্দেশ্য গোটা হারাম: সেখানে থাকার জায়গায় কারও হক অন্যের চেয়ে বেশি নয়, তবে যে আগে এসে জায়গা নিয়েছে তাকে সরানো হবে না। তাবারী বেছে নেন আগের মতটি। তাঁর যুক্তি, আয়াতের শুরুতেই আছে মুমিনদের ইবাদতে বাধা দেওয়ার কথা, তাই সমতাও সেই ইবাদতেই, মালিকানায় নয়।"
+          },
+          {
+            "en": "Al-Qurtubi reports that all agree on equality in the Mosque itself, and differ only over Makkah. The plain wording points to the mosque, he says, while others take the name for the whole Haram, since that is what was closed at al-Hudaybiya. Ma'arif al-Qur'an reads it so, and adds that the jurists are unanimous about the places of the rites, the walk between Safa and Marwa and the open grounds of Mina, 'Arafat and Muzdalifa: these are held in trust for all Muslims, and no individual can own them.",
+            "bn": "কুরতুবী জানান, মসজিদটার ভেতরে সবাই যে সমান, তাতে কারও দ্বিমত নেই। মতভেদ শুধু মক্কা শহর নিয়ে। তিনি বলেন, শব্দের সোজা অর্থ মসজিদ, আবার কেউ কেউ নামটা দিয়ে গোটা হারাম বোঝেন, কারণ হুদায়বিয়ায় বন্ধ করা হয়েছিল সেটাই। মাআরিফুল কুরআনও তা-ই ধরে। সেখানে আরও আছে, হজের কাজের জায়গাগুলো নিয়ে ফকীহরা একমত: সাফা ও মারওয়ার মাঝের পথ, আর মিনা, আরাফা ও মুযদালিফার খোলা মাঠ সব মুসলিমের জন্য ওয়াকফ, কোনো ব্যক্তি এর মালিক হতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The First Doors in Makkah",
+          "bn": "মক্কার ঘরে প্রথম দরজা"
+        },
+        "p": [
+          {
+            "en": "The view about lodging had a history in the town's own houses. At-Tabari relates from Ibn Sabit that when pilgrims arrived, no one in Makkah had a better right to his lodging than they had, and a man stayed wherever he found room. Then theft spread, and someone fitted a door. 'Umar (RA) sent to ask him: have you taken a door against the pilgrims of Allah's House? No, he said, I only made it to keep their goods safe. Al-Qurtubi's account adds that 'Umar let him be, and people took to having doors.",
+            "bn": "থাকার জায়গা নিয়ে যে মত, তার পেছনে মক্কার ঘরবাড়ির এক ইতিহাস আছে। ইবন সাবিত থেকে তাবারী বর্ণনা করেন, হাজিরা মক্কায় এলে নিজের থাকার জায়গায়ও কোনো মক্কাবাসীর হক তাঁদের চেয়ে বেশি ছিল না। যে যেখানে জায়গা পেত, সেখানেই উঠত। তারপর চুরি বেড়ে গেল, আর একজন নিজের ঘরে দরজা লাগাল। উমর (রাঃ) লোক পাঠিয়ে জানতে চাইলেন, আল্লাহর ঘরের হাজিদের মুখের উপর তুমি দরজা লাগিয়েছ? সে বলল, না, আমি তো লাগিয়েছি শুধু তাঁদের মালপত্র বাঁচাতে। কুরতুবীর বর্ণনায় আরও আছে, উমর (রাঃ) তাকে ছেড়ে দিলেন, এরপর লোকেরা দরজা রাখতে শুরু করল।"
+          },
+          {
+            "en": "One house entered the debate for another reason. 'Umar (RA), it is related, bought it in Makkah from Safwan ibn Umayya for four thousand dirhams and turned it into a prison. Al-Qurtubi sets beside this the feeling of Tawus, who disliked having a prison in Makkah at all and used to say that a house of punishment ought not to stand in a house of mercy. The purchase became an argument, because what is bought must have an owner.",
+            "bn": "একটা বাড়ি এই আলোচনায় ঢুকেছে অন্য কারণে। বর্ণিত আছে, উমর (রাঃ) মক্কায় সাফওয়ান ইবন উমাইয়ার কাছ থেকে ৪ হাজার দিরহামে সেটি কিনে কয়েদখানা বানিয়েছিলেন। এর পাশে কুরতুবী রাখেন তাউসের মনোভাব। মক্কায় কয়েদখানা থাকাটাই তাঁর অপছন্দ ছিল। তিনি বলতেন, রহমতের ঘরে আজাবের ঘর থাকা উচিত নয়। কেনার ঘটনাটা দলিল হয়ে দাঁড়াল, কারণ যা কেনা হয়, তার মালিক থাকতেই হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Can a House There Be Sold?",
+          "bn": "সেখানকার বাড়ি কি বেচা যায়?"
+        },
+        "p": [
+          {
+            "en": "Here the jurists part, and each ruling belongs to the one who gave it. Ash-Shafi'i held that the dwellings of Makkah are owned, inherited and rented out, and Ibn Kathir names Tawus and 'Amr ibn Dinar with him. Ash-Shafi'i's evidence was that purchase, and a hadith: asked by Usama ibn Zayd (RA) about staying in his own house in Makkah, the Prophet ﷺ asked in reply whether 'Aqil had left any property (Bukhari 1588). Al-Baghawi and al-Qurtubi bring 22:40 for this side too, where the homes people were driven from are called theirs. Al-Baghawi counts the reading behind this side nearer to what is right.",
+            "bn": "এখানে এসে ফকীহদের পথ আলাদা হয়, আর প্রতিটি মত যিনি দিয়েছেন তাঁরই। শাফিঈর মতে মক্কার ঘরবাড়ির মালিক হওয়া যায়, উত্তরাধিকার চলে, ভাড়াও দেওয়া যায়। ইবন কাসীর তাঁর সঙ্গে নাম নেন তাউস ও আমর ইবন দীনারের। শাফিঈর দলিল ওই কেনার ঘটনা, আর একটি হাদিস। উসামা ইবন যায়দ (রাঃ) নবী ﷺ-কে মক্কায় নিজের বাড়িতে ওঠার কথা জিজ্ঞেস করলে তিনি পাল্টা জানতে চান, আকীল কোনো সম্পত্তি রেখে গেছে কি না (বুখারী ১৫৮৮)। এ মতের পক্ষে বাগাভী ও কুরতুবী ২২:৪০ আয়াতও আনেন, যেখানে ঘর থেকে বের করে দেওয়ার কথায় ঘরগুলোকে তাদেরই বলা হয়েছে। এ মতের পেছনের ব্যাখ্যাকে বাগাভী সঠিকের বেশি কাছাকাছি ধরেন।"
+          },
+          {
+            "en": "Others said no. 'Abdullah ibn 'Amr (RA) is reported as saying that neither selling the houses of Makkah nor renting them is lawful. Mujahid and 'Ata' opposed renting, and Ishaq ibn Rahwayh argued their side against ash-Shafi'i. Al-Qurtubi traces the split to how Makkah was opened: by force, held Malik, Abu Hanifa and al-Awza'i, so its houses are not sold or rented; by treaty, held ash-Shafi'i, so they stayed with their owners. Yet al-Qurtubi also relates from Malik that owners may keep others out, and Ma'arif records both views from Abu Hanifa.",
+            "bn": "অন্যেরা বলেছেন, না। আবদুল্লাহ ইবন আমর (রাঃ)-এর কথা হিসেবে বর্ণিত, মক্কার ঘর বেচাও হালাল নয়, ভাড়া দেওয়াও নয়। মুজাহিদ ও আতা ভাড়ার বিপক্ষে ছিলেন, আর ইসহাক ইবন রাহওয়াইহ শাফিঈর সামনে এই পক্ষেই যুক্তি দেন। কুরতুবী প্রশ্নটাকে জুড়ে দেন মক্কা বিজয়ের ধরনের সঙ্গে। ইমাম মালিক, আবু হানীফা ও আওযাঈর মতে বিজয় হয়েছিল শক্তি দিয়ে, তাই সেখানকার ঘর বেচা বা ভাড়া দেওয়া চলে না। শাফিঈর মতে হয়েছিল সন্ধিতে, তাই ঘর মালিকদেরই থেকে যায়। তবে ইমাম মালিক থেকে কুরতুবী এ কথাও আনেন যে ঘরের মালিক অন্যকে ঢুকতে না-ও দিতে পারে। আর মাআরিফে আবু হানীফার নামে দুটি মতই আছে।"
+          },
+          {
+            "en": "Ahmad ibn Hanbal was present when ash-Shafi'i and Ishaq debated this in the mosque of al-Khayf. By his son Salih's account he took a middle road, owned and inherited but not rented, so as to bring the evidence together. Al-Qurtubi adds a hadith about Mina: 'A'isha (RA) asked whether to build the Prophet ﷺ something to shade him from the sun, and he declined, since the place belongs to whoever reaches it first (Abu Dawud 2019, with no grading from him). This article settles nothing between them and gives no ruling.",
+            "bn": "মাসজিদুল খাইফে শাফিঈ ও ইসহাক যখন এ নিয়ে তর্ক করেন, আহমাদ ইবন হাম্বলও সেখানে ছিলেন। ছেলে সালিহের বর্ণনায় তিনি মাঝের পথ নেন: মালিকানা আর উত্তরাধিকার চলবে, ভাড়া চলবে না, যাতে সব দলিল একসঙ্গে মেলে। কুরতুবী মিনা নিয়ে একটি হাদিসও আনেন। আয়েশা (রাঃ) নবী ﷺ-এর জন্য রোদ থেকে ছায়া দেওয়ার মতো কিছু বানাতে চাইলে তিনি রাজি হননি, কারণ জায়গাটা তার, যে আগে পৌঁছায় (আবু দাউদ ২০১৯, তিনি কোনো মান বলেননি)। এ লেখা কোনো পক্ষকে জিতিয়ে দেয় না, ফতোয়াও দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaning Away by Wrongdoing",
+          "bn": "জুলুমের দিকে হেলে পড়া"
+        },
+        "p": [
+          {
+            "en": "Wa man yurid fihi bi-ilhadin bi-zulmin: and whoever intends in it a deviation by wrongdoing. Ilhad in the language is leaning, says al-Qurtubi, and Allah made clear that leaning by wrongdoing is what is meant. Ibn Kathir reads bi-zulm as knowingly, of someone who means the wrong and is not merely mistaken. Which wrong? Shirk, said Ibn 'Abbas (RA) in one report, and so said Mujahid and Qatada. In another, Ibn 'Abbas spoke of making lawful there what Allah forbade: wronging one who does not wrong you, and killing one who would not kill you.",
+            "bn": "ওয়া মাইঁ ইউরিদ ফীহি বিইলহাদিম বিযুলম: আর যে সেখানে জুলুম করে বাঁকা পথে যেতে চায়। কুরতুবী বলেন, ভাষায় ইলহাদ মানে হেলে পড়া, আর আল্লাহ পরিষ্কার করে দিয়েছেন, এখানে উদ্দেশ্য জুলুমের দিকে হেলে পড়া। ইবন কাসীর বিযুলমের অর্থ করেন জেনেশুনে: মানুষটা অন্যায়ই চায়, শুধু ভুল বোঝেনি। কোন অন্যায়? একটি বর্ণনায় ইবন আব্বাস (রাঃ) বলেছেন শিরক, মুজাহিদ ও কাতাদাও তা-ই বলেছেন। আরেক বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, আল্লাহ যা হারাম করেছেন সেখানে তা হালাল বানিয়ে নেওয়া: যে আপনার উপর জুলুম করে না তার উপর জুলুম করা, যে আপনাকে মারতে চায় না তাকে মেরে ফেলা।"
+          },
+          {
+            "en": "Then the answers grow smaller. 'Ata' named entering the Haram without ihram, killing its game and cutting its trees. Habib ibn Abi Thabit named hoarding food in Makkah; Abu Dawud (2020) has a narration on that subject from Ya'la ibn Umayya (RA), and gives it no grading. Sa'id ibn Jubayr counted abusing a servant, and anything beyond it. At-Tabari relates that 'Abdullah ibn 'Amr (RA) kept two tents, one outside the Haram and one inside, and reproved his family only in the outer one, because they used to be told that even No, by Allah and Yes, by Allah were deviation there.",
+            "bn": "এরপর উত্তরগুলো ছোট থেকে আরও ছোট বিষয়ে নামে। আতা বলেন ইহরাম ছাড়া হারামে ঢোকা, সেখানকার শিকার মারা আর গাছ কাটার কথা। হাবীব ইবন আবী সাবিত বলেন মক্কায় খাবার মজুত করে রাখার কথা। এ বিষয়ে ইয়া'লা ইবন উমাইয়া (রাঃ) থেকে আবু দাউদে (২০২০) একটি বর্ণনা আছে, তিনি এর কোনো মান বলেননি। সাঈদ ইবন জুবাইর ধরেন খাদেমকে গালি দেওয়া, আর তার চেয়ে বড় যা কিছু। তাবারী বর্ণনা করেন, আবদুল্লাহ ইবন আমর (রাঃ)-এর দুটি তাঁবু ছিল, একটি হারামের বাইরে, একটি ভেতরে। পরিবারকে বকাঝকা করতে হলে তিনি বাইরের তাঁবুতে গিয়ে করতেন। কারণ তাঁদের বলা হতো, 'না, আল্লাহর কসম' আর 'হ্যাঁ, আল্লাহর কসম' বলাও সেখানে ইলহাদ।"
+          },
+          {
+            "en": "At-Tabari then declines to pick one item from the list. Allah spoke generally and singled out no wrong above another, so every disobedience to Him is meant. Ibn Kathir agrees that the verse is wider than all these reports. They name true examples, he says, and point to what is graver still, as when the People of the Elephant set out to ruin the House (105:1). Al-Qurtubi gathers it into one phrase: from disbelief down to the small sins.",
+            "bn": "তাবারী এই তালিকা থেকে কোনো একটিকে বেছে নিতে রাজি নন। আল্লাহ সাধারণভাবে বলেছেন, কোনো জুলুমকে আলাদা করেননি। তাই তাঁর যেকোনো নাফরমানিই এর মধ্যে পড়ে। ইবন কাসীরও মনে করেন, আয়াতটি এসব বর্ণনার চেয়ে ব্যাপক। তাঁর কথা, এগুলো সত্যিকারের উদাহরণ, আর ইশারা করে আরও গুরুতর কিছুর দিকে, যেমন হাতিওয়ালারা বেরিয়েছিল ঘরটি ধ্বংস করতে (১০৫:১)। কুরতুবী এক কথায় গুটিয়ে আনেন: কুফর থেকে শুরু করে ছোট গুনাহ পর্যন্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Intending Is Enough",
+          "bn": "যেখানে নিয়তই যথেষ্ট"
+        },
+        "p": [
+          {
+            "en": "The verb is yurid, intends, and early readers took it at its word. Al-Baghawi relates from Ibn Mas'ud (RA): \"If a man intended a sin, it would not be written against him so long as he did not do it. But if a man intended to kill a man in Makkah while he was in Aden Abyan, or in another land, Allah would make him taste of a painful punishment\" (our translation). Ibn Kathir notes that its transmitters differed over raising it to the Prophet ﷺ, and thinks it likelier to stop at Ibn Mas'ud, so it is given here as his.",
+            "bn": "ক্রিয়াটি ইউরিদ, ইচ্ছা করে। শুরুর যুগের মানুষেরা শব্দটাকে সেভাবেই ধরেছেন। বাগাভী ইবন মাসউদ (রাঃ) থেকে বর্ণনা করেন: 'কেউ কোনো গুনাহের ইচ্ছা করলে, না করা পর্যন্ত তা তার বিরুদ্ধে লেখা হয় না। কিন্তু কেউ যদি আদন আবইয়ানে বা অন্য কোনো দেশে বসে মক্কার কোনো মানুষকে হত্যার ইচ্ছা করে, আল্লাহ তাকে যন্ত্রণাদায়ক শাস্তির স্বাদ দেবেন' (আমাদের অনুবাদ)। ইবন কাসীর জানান, কথাটা নবী ﷺ পর্যন্ত পৌঁছায় কি না, তা নিয়ে বর্ণনাকারীদের মধ্যে ভিন্নতা আছে। তাঁর মতে এটি ইবন মাসউদ (রাঃ)-এর নিজের কথা হওয়াই বেশি সম্ভব। এখানেও তাই তাঁর কথা হিসেবেই দেওয়া হলো।"
+          },
+          {
+            "en": "Al-Qurtubi calls this view correct, names ad-Dahhak and Ibn Zayd for it, and refers ahead to Surat al-Qalam (see 68:19). As-Sa'di draws the contrast: in the Haram the mere will to do wrong brings punishment, while elsewhere a servant is punished only for the deed. Ibn Kathir finds the sense in the grammar. Some call the ba' of bi-ilhad extra, as in 23:20; he prefers that the verb carries the meaning of resolving on something. As-Suddi, in al-Baghawi, leaves the way back open: unless he repents.",
+            "bn": "কুরতুবী এ মতকে সঠিক বলেন, এর পক্ষে দাহহাক ও ইবন যায়দের নাম নেন, আর সামনে সূরা আল-কলমের দিকে ইশারা করেন (দেখুন ৬৮:১৯)। সা'দী তফাতটা দেখিয়ে দেন: হারামে জুলুমের ইচ্ছাটুকুই শাস্তি ডেকে আনে, অন্য জায়গায় বান্দা শাস্তি পায় শুধু কাজের জন্য। ইবন কাসীর অর্থটা খুঁজে পান ভাষার ভেতরেই। কেউ কেউ বিইলহাদের বা অক্ষরটিকে অতিরিক্ত ধরেন, যেমন ২৩:২০ আয়াতে। তাঁর পছন্দ, ক্রিয়াটির মধ্যেই আছে মনস্থির করার অর্থ। আর বাগাভীর বর্ণনায় সুদ্দী ফেরার পথ খোলা রাখেন: তবে যদি সে তওবা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Army, Many Intentions",
+          "bn": "এক বাহিনী, অনেক নিয়ত"
+        },
+        "p": [
+          {
+            "en": "A narration in Sahih al-Bukhari (2118) turns on intention too: Narrated `Aisha: Allah's Messenger (ﷺ) said, \"An army will invade the Ka`ba and when the invaders reach Al-Baida', all the ground will sink and swallow the whole army.\" I said, \"O Allah's Messenger (ﷺ)! How will they sink into the ground while amongst them will be their markets (the people who worked in business and not invaders) and the people not belonging to them?\" The Prophet (ﷺ) replied, \"all of those people will sink but they will be resurrected and judged according to their intentions.\"",
+            "bn": "নিয়তের কথা আছে সহীহ বুখারীর এক হাদিসেও (২১১৮)। আয়েশা (রাঃ) থেকে বর্ণিত, আল্লাহর রাসূল ﷺ বলেছেন, 'এক বাহিনী কাবায় হামলা করতে আসবে। তারা যখন বাইদায় পৌঁছাবে, তখন তাদের প্রথম থেকে শেষ সবাইকে নিয়ে জমিন ধসে যাবে।' আমি বললাম, 'হে আল্লাহর রাসূল, প্রথম থেকে শেষ সবাইকে নিয়ে কীভাবে ধসবে, অথচ তাদের মধ্যে থাকবে বাজারের লোকজন, আর এমন মানুষ যারা তাদের কেউ নয়?' তিনি বললেন, 'প্রথম থেকে শেষ সবাইকে নিয়েই ধসবে, তারপর তাদের ওঠানো হবে যার যার নিয়ত অনুযায়ী' (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "Al-Bukhari does not attach these words to 22:25. Under this verse Ibn Kathir cites the opening of such a narration, where he speaks of those who mean harm to the House. Side by side, the two look at intention from opposite ends. The verse warns that in the Haram a wrong may be answered for before it is carried out. The narration speaks of people overtaken together on the same ground, traders among fighters, and yet raised to be judged by what each of them had meant.",
+            "bn": "বুখারী এই কথাগুলোকে ২২:২৫ আয়াতের সঙ্গে জুড়ে দেননি। তবে এমন এক বাহিনীর হাদিসের শুরুটুকু ইবন কাসীর এ আয়াতের আলোচনায় আনেন, যেখানে তিনি ঘরটির ক্ষতি চাওয়া লোকদের কথা বলেন। পাশাপাশি রাখলে দেখা যায়, দুটোই নিয়তের কথা বলে, তবে দুই দিক থেকে। আয়াত সতর্ক করে, হারামে অন্যায় ঘটানোর আগেই তার জবাব দিতে হতে পারে। আর হাদিসে একই মাটিতে একসঙ্গে ধসে যায় যোদ্ধা আর বাজারের মানুষ, অথচ ওঠার পর প্রত্যেকের বিচার হয় তার নিজের নিয়ত ধরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Honour the Place, Accuse No One",
+          "bn": "জায়গার মর্যাদা, কাউকে দোষারোপ নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the idolaters of Makkah in the Prophet's ﷺ own time, who disbelieved and barred the believers from the Mosque. It licenses nothing against any living person or community. The views about houses and rent stay with the jurists who held them, and a reader with a practical question should take it to a qualified scholar.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ আয়াতে আছে নবী ﷺ-এর সময়ের মক্কার মুশরিকদের কথা, যারা কুফরি করেছিল আর মুমিনদের মসজিদে যেতে দেয়নি। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। ঘরবাড়ি আর ভাড়ার মতগুলো যে ফকীহদের, তাঁদেরই থাকে। বাস্তব কোনো প্রশ্ন থাকলে তা নিয়ে যোগ্য আলেমের কাছে যাওয়াই উচিত।"
+          },
+          {
+            "en": "As-Sa'di draws three things from the verse: respect for the Haram is a duty, its sanctity is to be held in the highest regard, and one must beware of both wanting to sin there and doing so. The first half leaves a question for anyone long settled in a good place: do I make room for the one who arrives late and from far away? The second leaves another: what wrong am I still only planning, and why not drop it now?",
+            "bn": "সা'দী এ আয়াত থেকে তিনটি কথা নেন: হারামকে সম্মান করা ওয়াজিব, এর মর্যাদাকে খুব বড় করে দেখতে হবে, আর সেখানে গুনাহ করা তো বটেই, গুনাহের ইচ্ছা থেকেও সাবধান থাকতে হবে। ভালো কোনো জায়গায় যিনি অনেক দিন ধরে আছেন, আয়াতের শুরুর অংশ তাঁর জন্য একটা প্রশ্ন রেখে যায়: দূর থেকে দেরিতে যে এল, আমি কি তার জন্য জায়গা ছাড়ি? শেষের অংশ রাখে আরেকটা: কোন অন্যায়টা এখনো শুধু আমার মনের ফন্দি, আর এখনই সেটা ছেড়ে দিচ্ছি না কেন?"
+          }
+        ]
+      }
+    ]
+  },
   "22:26": {
     "sections": [
       {
