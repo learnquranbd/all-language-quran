@@ -1151,6 +1151,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "Ownership Told in Hours",
+          "bn": "সময়ের ভাষায় মালিকানা"
+        },
+        "p": [
+          {
+            "en": "Wa-lahu ma sakana fi l-layli wa-n-nahar, wa-huwa s-Sami'u l-'Alim: and to Him belongs what rests in the night and the day, and He is the Hearing, the Knowing. The verse is nine words long. The one before it, 6:12, asked who owns what is in the heavens and the earth, and answered: Allah. That sentence spoke of His ownership by place. This one speaks of it by time. Al-Qurtubi hears one argument continuing: this too, he says, is a proof brought against them.",
+            "bn": "ওয়া লাহু মা সাকানা ফিল লাইলি ওয়ান নাহার, ওয়া হুয়াস সামীউল আলীম: রাতে ও দিনে যা কিছু স্থিত, সব তাঁরই; তিনি সব শোনেন, সব জানেন। আয়াতটি মাত্র ৯ শব্দের। ঠিক আগের আয়াতে (৬:১২) প্রশ্ন ছিল, আসমান-জমিনে যা আছে তা কার? উত্তরও সেখানেই ছিল: আল্লাহর। সেখানে মালিকানার কথা এসেছে জায়গা ধরে, এখানে এসেছে সময় ধরে। কুরতুবী দুটিকে একই যুক্তির ধারা হিসেবে দেখেন। তাঁর কথায়, এটিও তাদের বিরুদ্ধে পেশ করা এক প্রমাণ।"
+          },
+          {
+            "en": "At-Tabari joins it to the last words of 6:12, they do not believe. Those who set idols equal to Allah, he writes, do not believe so as to make their devotion to Him sincere, keep obedience for Him alone and acknowledge His divinity, and the cause is ignorance. Yet His is whatever rests in the night and the day. Read this way, the opening and carries a quiet contrast. People may refuse to acknowledge their Owner; the refusal does not take them out of His ownership.",
+            "bn": "তাবারী আয়াতটিকে জুড়ে দেন ৬:১২ আয়াতের শেষ কথার সঙ্গে: তারা ঈমান আনে না। তিনি লেখেন, যারা মূর্তিকে আল্লাহর সমান বানায় তারা এমন ঈমান আনে না যাতে তাওহীদ খাঁটি হয়, আনুগত্য শুধু তাঁর জন্য থাকে আর তাঁর ইলাহ হওয়া স্বীকার করা হয়। এর কারণ অজ্ঞতা। অথচ রাতে ও দিনে যা কিছু স্থিত, সব তাঁরই। এভাবে পড়লে শুরুর 'আর' শব্দটিতে এক নীরব বৈপরীত্য ধরা পড়ে। মানুষ নিজের মালিককে অস্বীকার করতে পারে, কিন্তু তাতে সে তাঁর মালিকানার বাইরে চলে যায় না।"
+          },
+          {
+            "en": "Al-Qurtubi also relays an occasion for the verse, about an offer of wealth made to the Prophet ﷺ. It comes under it is said, with no chain and no names, and no other commentary read here mentions it. So it is not treated as established, and nothing in this article rests on it. A report of a similar offer is told in the reflection on 94:5 and 94:6, and how Allah enriched him in the reflection on 93:8.",
+            "bn": "আয়াতটি নাযিলের একটি উপলক্ষও কুরতুবী উল্লেখ করেন। তার বিষয় নবী ﷺ-কে সম্পদ দেওয়ার এক প্রস্তাব। তা এসেছে 'বলা হয়' কথা দিয়ে, কোনো সনদ নেই, কারও নামও নেই। এখানে পড়া আর কোনো তাফসীরে এর উল্লেখ নেই। তাই একে প্রমাণিত ধরা হয়নি, এ লেখার কোনো কথাও এর উপর দাঁড়িয়ে নেই। এ রকম এক প্রস্তাবের বর্ণনা আছে ৯৪:৫ ও ৯৪:৬ আয়াতের আলোচনায়। আর আল্লাহ কীভাবে তাঁকে অভাবমুক্ত করলেন, তা আছে ৯৩:৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "As-Sa'di begins his comment here with a remark about the whole surah. It establishes the oneness of Allah with every proof of reason and revelation, and it is almost entirely, he says, about that subject and about arguing with those who gave Allah partners and denied His Messenger ﷺ. These nine words are a step in that case, and 6:14 will turn it into a question.",
+            "bn": "সা'দী এখানে কথা শুরু করেন গোটা সূরা নিয়ে এক মন্তব্য দিয়ে। আকল ও ওহীর সব রকম দলিল দিয়ে এ সূরা তাওহীদ প্রতিষ্ঠা করে। তাঁর কথায়, সূরাটির প্রায় পুরোটাই তাওহীদ নিয়ে, আর যারা আল্লাহর সঙ্গে শরিক করেছে ও তাঁর রাসূল ﷺ-কে মিথ্যা বলেছে তাদের সঙ্গে যুক্তিতর্ক নিয়ে। এ আয়াতের ৯টি শব্দ সেই যুক্তিরই একটি ধাপ, আর ৬:১৪ আয়াতে যুক্তিটি প্রশ্ন হয়ে সামনে আসবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Settles, What Stays",
+          "bn": "যা থিতু হয়, যা থাকে"
+        },
+        "p": [
+          {
+            "en": "Everything turns on the verb sakana. At-Tabari gives one early explanation with its chain, from as-Suddi: ma istaqarra, whatever has settled in the night and the day. Al-Baghawi opens with the same gloss. Al-Qurtubi first writes thabata, it stayed firm, and a few lines later hada'a wa-staqarra, it grew calm and settled. The root is familiar from other verses: the night is made sakan, a rest, in 6:96, and in 30:21 spouses are created so that people may find rest in them.",
+            "bn": "পুরো আয়াত দাঁড়িয়ে আছে সাকানা ক্রিয়াটির উপর। তাবারী সনদসহ সুদ্দীর একটি প্রাচীন ব্যাখ্যা আনেন: মাসতাকাররা, রাতে ও দিনে যা কিছু স্থির হয়ে আছে। বাগাভীও এই অর্থ দিয়েই শুরু করেন। কুরতুবী প্রথমে লেখেন সাবাতা, অর্থাৎ টিকে রইল। কয়েক লাইন পরে লেখেন হাদাআ ওয়াসতাকাররা, শান্ত হলো ও থিতু হলো। ধাতুটি অন্য আয়াত থেকেও চেনা। ৬:৯৬ আয়াতে রাতকে বানানো হয়েছে সাকান, মানে বিশ্রাম। আর ৩০:২১ আয়াতে জীবনসঙ্গী সৃষ্টির কথা এসেছে, যেন মানুষ তাদের কাছে প্রশান্তি পায়।"
+          },
+          {
+            "en": "At-Tabari's own reading is as wide as it can be. His is the ownership of everything, he writes, and he gives the reason: \"for there is nothing of Allah's creation that is not dwelling in the night and the day\" (our translation). From this, he says, the meaning is known. On this reading sakana does not single out the sleeping or the motionless. A river, a traveller and a mountain all live inside the same night and day, and so all of them are counted.",
+            "bn": "তাবারীর নিজের ব্যাখ্যা যতটা সম্ভব ব্যাপক। তিনি লেখেন, সবকিছুর মালিকানা তাঁরই। কারণটাও বলে দেন: \"কেননা আল্লাহর সৃষ্টির মধ্যে এমন কিছুই নেই যা রাত ও দিনের মধ্যে অবস্থান করছে না\" (আমাদের অনুবাদ)। তাঁর মতে, আয়াতের অর্থ এ থেকেই জানা হয়ে যায়। এ ব্যাখ্যায় সাকানা শুধু ঘুমন্ত বা নিশ্চল জিনিসকে আলাদা করে বোঝায় না। নদী, মুসাফির, পাহাড় সবাই একই রাত-দিনের ভেতরে বাস করে। তাই হিসাবে সবাই আছে।"
+          },
+          {
+            "en": "Al-Baghawi passes on a line from the same scholar, whom he calls Muhammad ibn Jarir: everything on which the sun rises and sets is among the dwellers of the night and the day. The sense he gives with it is all that is on the earth. At-Tabari's wording on this verse, nothing of Allah's creation, sets no such limit. Ma'arif al-Qur'an offers this as the first of two senses: Allah is the Master of everything present in the night and the day.",
+            "bn": "বাগাভী একই আলেমের একটি কথা আনেন, তাঁকে ডাকেন মুহাম্মাদ ইবন জারীর নামে: যার উপর সূর্য ওঠে আর ডোবে, তার সবই রাত ও দিনের বাসিন্দা। সঙ্গে অর্থ দেন, পৃথিবীতে যা কিছু আছে সব। এ আয়াতে তাবারীর নিজের ভাষা কিন্তু 'আল্লাহর সৃষ্টির মধ্যে কিছুই নেই', সেখানে পৃথিবীর সীমা টানা হয়নি। মাআরিফুল কুরআন দুটি সম্ভাব্য অর্থের প্রথমটি হিসেবে এটিই রাখে: রাতে ও দিনে যা কিছু আছে, আল্লাহ তার সবকিছুর মালিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Half Spoken, Half Understood",
+          "bn": "অর্ধেক বলা, অর্ধেক বোঝা"
+        },
+        "p": [
+          {
+            "en": "A second explanation keeps sakana in its everyday sense, being still, and asks about what moves. Al-Qurtubi answers that both are meant, what is still and what is in motion, and that the second was left out because the listener knows it. Al-Baghawi reports this view under it is said, with a parallel from 16:81, garments that protect you from the heat, meaning heat and cold. For Ma'arif al-Qur'an it is the second possibility: movement, the opposite of stillness, is obvious enough to go unsaid.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় সাকানা থাকে তার চেনা অর্থে, স্থির থাকা। তখন প্রশ্ন ওঠে, যা নড়াচড়া করে তার কী হবে? কুরতুবীর উত্তর, দুটিই উদ্দেশ্য, যা স্থির আর যা চলমান। দ্বিতীয়টি উহ্য রাখা হয়েছে, কারণ শ্রোতা তা জানেই। বাগাভী মতটি আনেন 'বলা হয়' কথা দিয়ে, আর মিল দেখান ১৬:৮১ আয়াতের সঙ্গে: এমন পোশাক যা তোমাদের গরম থেকে বাঁচায়, অর্থাৎ গরম ও ঠান্ডা দুটো থেকেই। মাআরিফুল কুরআনে এটি দ্বিতীয় সম্ভাবনা: নড়াচড়া স্থিরতার উল্টো দিক, তা এতই স্পষ্ট যে না বললেও চলে।"
+          },
+          {
+            "en": "The Muyassar writes the unspoken half into its paraphrase: everything in the heavens and the earth is Allah's, whether still or moving, hidden or plain to see. Not every commentator reads 16:81 as leaving a word out, and the reflection on that verse tells how they differed. Here the result is simple. If the bird asleep on its branch is His, the bird in flight is no less His.",
+            "bn": "না-বলা অর্ধেকটা মুয়াসসার নিজের ভাষ্যে লিখেই দেয়: আসমান ও জমিনের সবকিছু আল্লাহর, তা স্থির থাকুক বা নড়ুক, লুকিয়ে থাকুক বা প্রকাশ পাক। ১৬:৮১ আয়াতে একটি শব্দ উহ্য আছে, এ কথা সব তাফসীরকার মানেন না। তাঁদের মতভেদ সেই আয়াতের আলোচনায় বলা আছে। এখানে ফলটা সহজ। ডালে ঘুমিয়ে থাকা পাখি যদি তাঁর হয়, উড়ন্ত পাখিও তার চেয়ে কম তাঁর নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Stillness Was the One Named",
+          "bn": "তাহলে স্থিরতার নামই কেন"
+        },
+        "p": [
+          {
+            "en": "If both are meant, why name the still and not the moving? The commentaries keep two answers, each under it is said, with no name attached. Al-Qurtubi's is about number: what stillness covers is more than what motion covers. Al-Baghawi's is about kindness: stillness is mentioned because the favour in it is greater. The first makes the word a wider net. The second makes it a gift, so that a verse about ownership also reminds its hearers of something they receive.",
+            "bn": "দুটিই যদি উদ্দেশ্য হয়, তাহলে চলমানের কথা না বলে স্থিরের কথা বলা হলো কেন? তাফসীরে দুটি উত্তর পাওয়া যায়। দুটিই এসেছে 'বলা হয়' কথা দিয়ে, কারও নাম ছাড়া। কুরতুবীর আনা উত্তরটি সংখ্যার: নড়াচড়া যত কিছুকে ঘিরে রাখে, স্থিরতা ঘিরে রাখে তার চেয়ে বেশি। বাগাভীর আনা উত্তরটি অনুগ্রহের: স্থিরতার কথা বলা হয়েছে, কারণ এতে নেয়ামত বেশি। প্রথম উত্তরে শব্দটির নাগাল বড় হয়। দ্বিতীয় উত্তরে শব্দটি হয়ে ওঠে উপহার। মালিকানার আয়াত তখন শ্রোতাকে তার পাওয়া নেয়ামতের কথাও মনে করিয়ে দেয়।"
+          },
+          {
+            "en": "The Qur'an speaks of that gift openly elsewhere. In 28:72 people are asked what god besides Allah could bring them a night to rest in, and 28:73 counts the night and the day as part of His mercy. The commentaries read here do not cite those verses at this point; the pairing is only a help to the reader. Nobody can order himself to sleep. Rest comes to him, from Him to whom he belongs.",
+            "bn": "কুরআন অন্য জায়গায় এ নেয়ামতের কথা খোলাখুলি বলে। ২৮:৭২ আয়াতে মানুষকে জিজ্ঞেস করা হয়, আল্লাহ ছাড়া আর কোন ইলাহ তাদের বিশ্রামের জন্য রাত এনে দিতে পারে? আর ২৮:৭৩ আয়াত রাত ও দিনকে তাঁর রহমতের মধ্যে গোনে। এখানে পড়া তাফসীরগুলো এ জায়গায় ওই আয়াত দুটি আনেনি। পাঠকের বোঝার সুবিধার জন্যই পাশাপাশি রাখা হলো। নিজেকে হুকুম দিয়ে কেউ ঘুম পাড়াতে পারে না। বিশ্রাম আসে, আর আসে তাঁরই কাছ থেকে, মানুষটি নিজেও যাঁর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Everything the Hours Pass Over",
+          "bn": "রাত-দিন যার উপর দিয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi keeps one more view for last, and it is the one he prefers. The meaning is whatever Allah created, every creature, moving or still, because night and day pass over all of it. On this view sukun is not the opposite of motion; what is meant is creation itself. His verdict is plain: \"this is the best of what has been said, because it gathers the scattered views\" (our translation). Al-Baghawi lists a like view briefly, what the night and the day pass over, and states no preference.",
+            "bn": "কুরতুবী আরেকটি মত শেষে রাখেন, আর সেটিই তাঁর পছন্দ। অর্থ হলো, আল্লাহ যা কিছু সৃষ্টি করেছেন সব। চলমান হোক বা স্থির, প্রতিটি সৃষ্টিই এর ভেতরে, কারণ রাত আর দিন সবার উপর দিয়েই যায়। এ মতে সুকুন মানে নড়াচড়ার উল্টোটা নয়, উদ্দেশ্য হলো সৃষ্টি। তাঁর রায় পরিষ্কার: \"যা কিছু বলা হয়েছে তার মধ্যে এটিই সবচেয়ে সুন্দর, কারণ এটি ছড়িয়ে থাকা মতগুলোকে এক করে\" (আমাদের অনুবাদ)। কাছাকাছি একটি মত বাগাভীও সংক্ষেপে উল্লেখ করেন, যার উপর দিয়ে রাত ও দিন যায়। তবে কোনোটিকে তিনি এগিয়ে রাখেননি।"
+          },
+          {
+            "en": "Set side by side, the readings part over a word and meet over a fact. For at-Tabari, who cites as-Suddi, the verb means settling, and nothing created is outside it. For those who supply what moves, it means stillness, with its opposite understood. For al-Qurtubi it stands for everything created under the passing hours. No reading leaves a single creature outside the words to Him belongs.",
+            "bn": "মতগুলো পাশাপাশি রাখলে দেখা যায়, ভিন্নতা একটি শব্দ নিয়ে, আর মিল আসল কথায়। তাবারী সুদ্দীর কথা এনে ক্রিয়াটির অর্থ করেন স্থিত হওয়া, আর কোনো সৃষ্টিই এর বাইরে নয়। যাঁরা চলমানকেও উহ্য ধরেন, তাঁদের কাছে এর অর্থ স্থির থাকা, উল্টো দিকটা বুঝে নিতে হয়। কুরতুবীর কাছে এর মানে বয়ে চলা রাত-দিনের নিচে থাকা সব সৃষ্টি। কোনো ব্যাখ্যাতেই একটি সৃষ্টিও 'তাঁরই' কথাটির বাইরে পড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Angels to Lifeless Things",
+          "bn": "ফেরেশতা থেকে জড়বস্তু পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "Who is included? Ibn Kathir says every creature in the heavens and the earth: all are His servants and His creation, under His power, His disposal and His management, and there is no god but He. As-Sa'di counts them out, humans, jinn, angels, animals and lifeless things, and says that all are creatures under management and servants made subject to their mighty Lord. The angel has no more claim to worship than the pebble, since both are owned.",
+            "bn": "এর মধ্যে কারা আছে? ইবন কাসীর বলেন, আসমান ও জমিনের প্রতিটি প্রাণী। সবাই তাঁর বান্দা ও সৃষ্টি, তাঁর ক্ষমতা, কর্তৃত্ব ও পরিচালনার অধীন, আর তিনি ছাড়া কোনো ইলাহ নেই। সা'দী একে একে গোনেন: মানুষ, জিন, ফেরেশতা, জীবজন্তু ও জড়বস্তু। তাঁর কথায়, সবাই এমন সৃষ্টি যাদের পরিচালনা করা হয়, এমন বান্দা যারা মহান রবের হুকুমে বাঁধা। ফেরেশতার ইবাদত পাওয়ার দাবি একটা নুড়িপাথরের চেয়ে বেশি নয়, কারণ দুজনেরই মালিক আছেন।"
+          },
+          {
+            "en": "From this as-Sa'di draws his question. Can it be right, by reason or revelation, to worship one of these owned beings, who holds neither benefit nor harm, and to abandon sincerity to the Creator, the Manager, the Owner? Or do sound minds and upright natures call for worship, love, fear and hope to be given purely to Allah, Lord of all the worlds? The surah puts its own question next: in 6:14 the Prophet ﷺ is told to ask whether he should take a protector other than Allah.",
+            "bn": "এখান থেকেই সা'দী তাঁর প্রশ্নটি তোলেন। এই মালিকানাধীনদের কারও হাতে লাভ-ক্ষতি কিছুই নেই। তাদের একজনের ইবাদত করা, আর যিনি স্রষ্টা, পরিচালক ও মালিক তাঁর প্রতি ইখলাস ছেড়ে দেওয়া, আকল বা ওহী কোনো দিক থেকে কি তা ঠিক হতে পারে? নাকি সুস্থ বিবেক ও সরল ফিতরাত ডাকে ইবাদত, ভালোবাসা, ভয় ও আশা খাঁটিভাবে রাব্বুল আলামীন আল্লাহকে দিতে? এর পরেই সূরা নিজের প্রশ্নটি রাখে। ৬:১৪ আয়াতে নবী ﷺ-কে জিজ্ঞেস করতে বলা হয়, আমি কি আল্লাহ ছাড়া অন্য কাউকে অভিভাবক বানাব?"
+          },
+          {
+            "en": "This is a case put to the mind, first to people who set idols beside Allah, and it licenses nothing against any living person or community. If anything, it restrains the hand. The neighbour who disagrees with me, the worker under me and the animal in my yard rest and stir in the same night and day as I do, and all of them belong to Someone else. Whoever remembers whose they are will not treat them as his own to harm.",
+            "bn": "এ যুক্তি রাখা হয়েছে মানুষের বিবেকের সামনে, প্রথমে তাদের কাছে যারা আল্লাহর পাশে মূর্তি দাঁড় করিয়েছিল। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। আয়াতটি বরং হাত টেনে ধরে। যে প্রতিবেশী আমার সঙ্গে একমত নয়, যে কর্মচারী আমার অধীনে, যে পশুটি আমার উঠানে, সবাই আমার মতোই একই রাত-দিনে জিরোয় আর চলে। তাদের সবার মালিক অন্য একজন। তারা কার, এ কথা যার মনে থাকে সে তাদের নিজের জিনিস ভেবে কষ্ট দেবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard in Every Tongue",
+          "bn": "সব ভাষার ডাক শোনেন তিনি"
+        },
+        "p": [
+          {
+            "en": "The verse closes with two names, as-Sami', the Hearing, and al-'Alim, the Knowing. At-Tabari ties them to the argument. Allah hears what these idolaters say about Him when they claim He has a partner, and He hears what the rest of His creation says. He knows what they hide within themselves and what they show with their limbs. None of it is concealed from Him, and He keeps count of it, to pay every person in full the reward of what he earned and the recompense of what he did.",
+            "bn": "আয়াত শেষ হয় দুটি নামে: আস-সামী, যিনি সব শোনেন, আর আল-আলীম, যিনি সব জানেন। তাবারী নাম দুটিকে যুক্তির সঙ্গে জুড়ে দেন। এই মুশরিকরা আল্লাহর শরিক আছে বলে তাঁর সম্পর্কে যা দাবি করে, তিনি তা শোনেন। তাঁর বাকি সৃষ্টি যা বলে, তা-ও শোনেন। তারা মনে যা লুকায় আর অঙ্গপ্রত্যঙ্গ দিয়ে যা প্রকাশ করে, দুটোই তিনি জানেন। কিছুই তাঁর কাছে গোপন থাকে না। সবকিছু তিনি গুনে রাখেন, যেন প্রত্যেক মানুষকে তার উপার্জনের সওয়াব আর তার কাজের প্রতিদান পুরোপুরি দেন।"
+          },
+          {
+            "en": "Al-Baghawi and al-Qurtubi are brief: He hears their voices and knows their secrets. Ibn Kathir adds that He knows His servants' movements and inner thoughts. As-Sa'di widens both names. The hearing takes in all voices, in their different languages and with their many kinds of need. The knowing takes in what was, what will be, and what never was, how it would have been if it had been.",
+            "bn": "বাগাভী ও কুরতুবী অল্প কথায় সারেন: তিনি তাদের আওয়াজ শোনেন, তাদের গোপন কথা জানেন। ইবন কাসীর যোগ করেন, বান্দাদের নড়াচড়া আর মনের ভাবনাও তিনি জানেন। সা'দী দুটি নামকেই আরও মেলে ধরেন। তাঁর শোনার মধ্যে আছে সব আওয়াজ, নানা ভাষায়, নানা রকম প্রয়োজন নিয়ে। তাঁর জানার মধ্যে আছে যা হয়েছে, যা হবে, আর যা হয়নি তা হলে কেমন হতো।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse, and none is added. What follows is only a reader's thought. The two names suit a verse about stillness. When a house goes quiet at night, people stop hearing one another, and someone lying awake can feel that nobody knows what he is carrying. The verse says otherwise about that very hour: whatever has gone still is His, heard by Him and known to Him.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদিস যুক্ত করেনি, তাই এখানেও কোনো হাদিস আনা হলো না। এর পরের কথাটুকু শুধু একজন পাঠকের ভাবনা। স্থিরতার আয়াতে এ দুটি নাম খুব মানায়। রাতে ঘর নীরব হয়ে গেলে মানুষ একে অন্যের কথা আর শোনে না। জেগে শুয়ে থাকা মানুষটির মনে হতে পারে, তার বুকের ভার কেউ জানে না। ঠিক ওই সময়টা নিয়েই আয়াত অন্য কথা বলে: যা কিছু নীরব হয়ে গেছে তা তাঁরই, তিনি তা শোনেন, তিনি তা জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lying Down as His",
+          "bn": "তাঁরই হয়ে ঘুমাতে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "One way to live with the verse is to use both its times. At night, when the work stops half done, remember that you belong to Allah asleep exactly as you did when busy, and that the unfinished things are His too. By day, before a purchase, a promotion or a quarrel over property, set the word mine beside the word lahu, to Him. What I hold, I hold for a time, as a trust.",
+            "bn": "আয়াতটি নিয়ে বাঁচার একটা উপায় হলো তার দুটো সময়কেই কাজে লাগানো। রাতে যখন কাজ আধা ফেলে থামতে হয়, মনে করুন, ব্যস্ততার সময় আপনি যেমন আল্লাহর ছিলেন, ঘুমের মধ্যেও ঠিক তেমনি তাঁরই। পড়ে থাকা কাজগুলোও তাঁর। দিনে কিছু কেনার আগে, পদোন্নতির সময়, জমিজমার ঝগড়ায়, 'আমার' শব্দটির পাশে রাখুন 'লাহু', তাঁর। আমার হাতে যা আছে, তা আছে কিছু সময়ের জন্য, আমানত হিসেবে।"
+          },
+          {
+            "en": "Then come the questions the verse leaves behind. Whom have I been fearing or flattering as if my provision were in their hands, when they are as owned as I am? What did I say today in a low voice, sure that no one heard? Which need have I been too ashamed to put into words, though He hears every language and knows what has none? And which of my things would I find hardest to call His, if someone asked me tonight?",
+            "bn": "এরপর থাকে আয়াতের রেখে যাওয়া প্রশ্নগুলো। আমার রিজিক যেন কারও হাতে, এমন ভেবে আমি কাকে ভয় বা তোষামোদ করে চলেছি, অথচ আমার মতো তারও মালিক আছেন? আজ কোন কথাটা নিচু গলায় বলেছি, কেউ শোনেনি ভেবে নিশ্চিন্ত হয়ে? কোন প্রয়োজনের কথা লজ্জায় মুখে আনতে পারিনি, অথচ তিনি সব ভাষা শোনেন, যার কোনো ভাষা নেই তা-ও জানেন? আর আজ রাতে কেউ যদি জিজ্ঞেস করে, কোন জিনিসটাকে 'তাঁর' বলতে আমার সবচেয়ে বেশি কষ্ট হবে?"
+          }
+        ]
+      }
+    ]
+  },
   "6:15": {
     "sections": [
       {

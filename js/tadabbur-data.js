@@ -60713,6 +60713,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your own hardship bring you low before Allah and asking, never read another person's hardship as His verdict on them, and never invent hardship to please Him.",
     "lessonBn": "নিজের কষ্ট আপনাকে আল্লাহর সামনে নত করুক, চাইতে শেখাক। অন্যের কষ্টকে তার বিরুদ্ধে আল্লাহর রায় ভাববেন না, আর তাঁকে খুশি করতে নিজে থেকে কষ্ট বানিয়ে নেবেন না।"
+  },
+  "6:13": {
+    "reflectionEn": "The house goes quiet. The phone is face down, the street has emptied, and for a few hours I decide nothing and guard nothing. The verse before this one asked who owns the heavens and the earth. This one asks nothing. It simply says that whatever rests in the night and the day is His. That takes in the sleeper and the one who cannot sleep, the money I counted, the people I worry about. It takes in me, whether I remember it or not. Then it says that He hears and He knows: the words I spoke, the ones I swallowed, the need I have no words for. If I am His in my stillest hour, why do I live the busy ones as though I were my own?",
+    "reflectionBn": "ঘর নীরব হয়ে আসে। ফোনটা উল্টো করে রাখা, রাস্তা ফাঁকা। কয়েক ঘণ্টা আমি কিছুই ঠিক করি না, কিছুই পাহারা দিই না। আগের আয়াতে প্রশ্ন ছিল, আসমান-জমিন কার? এ আয়াতে কোনো প্রশ্ন নেই। শুধু জানিয়ে দেওয়া হয়, রাতে ও দিনে যা কিছু স্থিত, সব তাঁরই। ঘুমন্ত মানুষ, যার ঘুম আসে না সে, আমার গোনা টাকা, যাদের নিয়ে আমার দুশ্চিন্তা, সবাই এর মধ্যে। আমিও আছি, মনে রাখি আর না রাখি। তারপর আয়াত বলে, তিনি শোনেন, তিনি জানেন: যে কথা বলেছি, যে কথা গিলে ফেলেছি, যে প্রয়োজনের কোনো ভাষা খুঁজে পাইনি। সবচেয়ে নীরব সময়টাতে যদি আমি তাঁরই হই, তাহলে ব্যস্ত সময়গুলো কেন এমনভাবে কাটাই, যেন আমি নিজেই নিজের মালিক?",
+    "pointsEn": [
+      "When I lie down tonight, what am I still gripping as if it would fall without me?",
+      "Which of my possessions do I speak of most often as mine, and what would change if I called it a trust?",
+      "Whom do I treat as though my provision or my safety were in their hands?",
+      "What have I been carrying in silence that I could put before the One who already hears and knows it?",
+      "Is there a person or an animal in my care whom I handle as my own property, forgetting whose they are?"
+    ],
+    "pointsBn": [
+      "আজ রাতে শুতে গিয়ে কোন জিনিসটা আমি এখনো আঁকড়ে আছি, যেন আমি না ধরলে তা পড়ে যাবে?",
+      "কোন জিনিসকে আমি সবচেয়ে বেশি 'আমার' বলি? সেটাকে আমানত বললে কী বদলাত?",
+      "কার সঙ্গে আমি এমন আচরণ করি, যেন আমার রিজিক বা নিরাপত্তা তার হাতে?",
+      "কোন ভার আমি চুপচাপ বয়ে চলেছি, যা তাঁর সামনে রাখতে পারতাম, যিনি আগে থেকেই তা শোনেন ও জানেন?",
+      "আমার দায়িত্বে থাকা কোনো মানুষ বা প্রাণীকে কি আমি নিজের সম্পত্তি ভাবি, ভুলে যাই সে আসলে কার?"
+    ],
+    "lessonEn": "You belong to Allah asleep and awake, so hold what you have as a trust and bring your unspoken needs to the One who already hears and knows them.",
+    "lessonBn": "ঘুমে ও জাগরণে আপনি আল্লাহরই। তাই যা আছে তা আমানত ভেবে রাখুন, আর না-বলা প্রয়োজনগুলো তাঁর কাছেই নিয়ে যান, যিনি আগে থেকেই তা শোনেন ও জানেন।"
   }
 };
 
