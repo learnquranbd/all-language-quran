@@ -63473,6 +63473,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every comfort here is a short stop. Prepare with faith and sincere deeds for the place where you will settle, and ask Allah for the rest that nothing disturbs.",
     "lessonBn": "দুনিয়ার প্রতিটি আরাম অল্প সময়ের বিরতি। যেখানে চিরদিনের জন্য থিতু হবেন, ঈমান আর খাঁটি আমল দিয়ে তার প্রস্তুতি নিন, আর আল্লাহর কাছে সেই বিশ্রাম চান যাতে কোনো ব্যাঘাত নেই।"
+  },
+  "22:52": {
+    "reflectionEn": "Every messenger and prophet met this. He recited what Allah gave him, and Satan threw doubts in the way, so that people would turn from the words before the words could reach them. The verse does not hide it, and it does not stop there. Allah removes what Satan casts, then makes His own verses firm. The noise passes and the Book stays. I hear objections too: on a screen, from a friend, sometimes inside my own head in the middle of a page. Some of them unsettle me for days. Do I let the loudest voice decide, or do I seek refuge, go back to the verse and ask someone who knows? And when I share something true and it is doubted, do I fall silent?",
+    "reflectionBn": "প্রত্যেক রাসূল আর নবী এর মুখে পড়েছেন। আল্লাহ যা দিয়েছেন তিনি তা তিলাওয়াত করেছেন, আর শয়তান পথে সন্দেহ ছুড়ে দিয়েছে, যাতে কথাগুলো মনে পৌঁছানোর আগেই মানুষ মুখ ফিরিয়ে নেয়। আয়াত এ কথা লুকায় না, আবার এখানেই থামেও না। শয়তান যা ছোড়ে আল্লাহ তা মুছে দেন, তারপর নিজের আয়াতগুলো মজবুত করেন। হট্টগোল মিলিয়ে যায়, কিতাব থেকে যায়। আপত্তি আমার কানেও আসে: কখনো পর্দায়, কখনো বন্ধুর মুখে, কখনো তিলাওয়াতের মাঝখানে নিজের মাথার ভেতর। কোনো কোনোটা কয়েক দিন ধরে আমাকে অস্থির রাখে। সবচেয়ে জোরালো গলাটাকেই কি আমি রায় দিতে দিই? নাকি আশ্রয় চাই, আয়াতে ফিরে যাই, যিনি জানেন তাঁকে জিজ্ঞেস করি? আর আমার বলা কোনো সত্য কথা নিয়ে কেউ সন্দেহ তুললে আমি কি চুপ হয়ে যাই?",
+    "pointsEn": [
+      "Which doubt about the Qur'an have I carried for a long time without once taking it to someone who could answer it?",
+      "When my mind wanders or argues in the middle of reciting, do I stop and seek refuge, or read on without noticing?",
+      "What do I listen to more in a week: the verses themselves, or people's opinions about them?",
+      "When something true I said was met with mockery, what made me fall silent, and was it a good reason?",
+      "If someone brought me an honest question about the Book today, would they leave feeling answered or feeling judged?"
+    ],
+    "pointsBn": [
+      "কুরআন নিয়ে কোন সংশয়টা আমি অনেক দিন ধরে বয়ে বেড়াচ্ছি, অথচ যিনি জবাব দিতে পারতেন তাঁর কাছে একবারও যাইনি?",
+      "তিলাওয়াতের মাঝখানে মন ছুটে গেলে বা তর্ক জুড়ে দিলে আমি কি থেমে আশ্রয় চাই, নাকি খেয়াল না করেই পড়ে যাই?",
+      "এক সপ্তাহে আমি কোনটা বেশি শুনি: আয়াতগুলো, নাকি আয়াত নিয়ে মানুষের মতামত?",
+      "আমার বলা কোনো সত্য কথা নিয়ে কেউ ঠাট্টা করলে কী আমাকে চুপ করিয়ে দিয়েছিল? কারণটা কি যথেষ্ট ছিল?",
+      "আজ কেউ কিতাব নিয়ে আন্তরিক কোনো প্রশ্ন আনলে সে কি জবাব নিয়ে ফিরবে, নাকি মনে করবে তার বিচার করা হলো?"
+    ],
+    "lessonEn": "Doubts thrown at Allah's words pass, and His verses stay. When one reaches you, seek refuge in Him, return to the verse, and ask someone who knows.",
+    "lessonBn": "আল্লাহর কথার দিকে ছোড়া সংশয় চলে যায়, তাঁর আয়াত থেকে যায়। এমন সংশয় আপনার কাছে এলে তাঁর আশ্রয় চান, আয়াতে ফিরে যান, আর যিনি জানেন তাঁকে জিজ্ঞেস করুন।"
   }
 };
 

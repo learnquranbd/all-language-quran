@@ -4811,6 +4811,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "22:52": {
+    "sections": [
+      {
+        "h": {
+          "en": "Others Before Him Met This",
+          "bn": "আগের নবীরাও এর মুখে পড়েছেন"
+        },
+        "p": [
+          {
+            "en": "Three verses earlier, in 22:49, the Prophet ﷺ is told to say that he is only a clear warner. Now the address turns to him: wa ma arsalna min qablika min rasulin wa la nabiyyin. We did not send before you any messenger or prophet but that, when he recited, Satan cast doubts about what he recited, as Ma'arif al-Qur'an renders it. Then Allah removes what Satan casts and establishes His own verses, and Allah is Knowing, Wise.",
+            "bn": "তিনটি আয়াত আগে, ২২:৪৯ আয়াতে নবী ﷺ-কে বলতে বলা হয়েছে, তিনি কেবল এক স্পষ্ট সতর্ককারী। এবার কথা ফেরে সরাসরি তাঁর দিকে: ওয়া মা আরসালনা মিন কাবলিকা মির রাসূলিন ওয়ালা নাবিয়্যিন। মাআরিফুল কুরআনের অনুবাদ ধরে অর্থটা এই: আপনার আগে আমি এমন কোনো রাসূল বা নবী পাঠাইনি, যাঁর তিলাওয়াত নিয়ে শয়তান সন্দেহ ছোড়েনি। তারপর শয়তান যা ছোড়ে আল্লাহ তা মুছে দেন, আর নিজের আয়াতগুলো সুপ্রতিষ্ঠিত করেন। আল্লাহ সর্বজ্ঞ, প্রজ্ঞাময়।"
+          },
+          {
+            "en": "Ibn Kathir hears comfort in it. Let this not trouble you, he explains, for the like of it befell the messengers and prophets before you. Ma'arif al-Qur'an comes to the same point from the other side: the disputes the disbelievers raised over Allah's message were nothing new, since earlier people raised similar doubts when their prophets brought them the truth. Elsewhere, 6:112 and 25:31 both say that every prophet was given an enemy. Opposition is part of the road.",
+            "bn": "ইবন কাসীর এখানে সান্ত্বনার সুর শোনেন। তাঁর ব্যাখ্যায় কথাটা এই: এতে আপনি বিচলিত হবেন না, আপনার আগের রাসূল ও নবীদের বেলায়ও এমনই ঘটেছে। মাআরিফুল কুরআন একই জায়গায় পৌঁছায় অন্য দিক থেকে। আল্লাহর বাণী নিয়ে কাফিররা যে তর্ক তুলত, তা নতুন কিছু ছিল না। আগের যুগের লোকেরাও নবীদের মুখে সত্য শুনে এমন সন্দেহই তুলেছে। অন্য জায়গায় ৬:১১২ আর ২৫:৩১, দুই আয়াতই বলে, প্রত্যেক নবীর জন্য শত্রু রাখা হয়েছিল। বিরোধিতা এ পথেরই অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Messenger, and Also Prophet",
+          "bn": "রাসূল, আবার নবীও"
+        },
+        "p": [
+          {
+            "en": "The verse names two offices, rasul and nabi, and the commentators ask how they differ. Al-Qurtubi gives al-Farra's answer: a messenger is sent to people with Jibril (AS) coming to him openly, while a prophet's prophethood comes by inspiration or in a dream, so every messenger is a prophet but not every prophet is a messenger. Al-Baghawi explains the two words the same way. That not every prophet is a messenger is the correct view, al-Mahdawi says, and Qadi 'Iyad says the great majority hold it.",
+            "bn": "আয়াতে দুটি পরিচয় পাশাপাশি এসেছে, রাসূল আর নবী। মুফাসসিরদের প্রশ্ন, দুটোর তফাত কোথায়? কুরতুবী ফাররার জবাব তুলে ধরেন। রাসূল তিনি, যাঁকে মানুষের কাছে পাঠানো হয় আর জিবরীল (আঃ) যাঁর কাছে প্রকাশ্যে আসেন। আর নবীর নবুওয়াত আসে ইলহামে বা স্বপ্নে। তাই প্রত্যেক রাসূলই নবী, কিন্তু প্রত্যেক নবী রাসূল নন। বাগাভীও শব্দ দুটির একই ব্যাখ্যা দেন। প্রত্যেক নবী যে রাসূল নন, এ কথাকে মাহদাবী সঠিক বলেন, আর কাযী ইয়ায জানান, বিপুল সংখ্যাগরিষ্ঠ আলিমের মতও তা-ই।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an says there is no agreement on the exact difference, and draws the line by what each brings. A messenger receives a Scripture and a code of laws. A prophet is appointed to reform his people and receives revelation, but he may be told to carry an earlier Book and law. Musa (AS) and 'Isa (AS) received their own; Harun (AS), whom 19:53 calls a prophet, was directed to spread the teachings of the Torah. The distinction is for human beings only, it adds, since an angel who carries revelation is also called a messenger, as in 22:75.",
+            "bn": "মাআরিফুল কুরআন বলে, তফাতটা ঠিক কোথায় তা নিয়ে সবাই একমত নন। এরপর তাফসীরটি রেখা টানে কে কী নিয়ে আসেন, তা দিয়ে। রাসূল পান কিতাব আর শরীয়ত। নবীকে নিয়োগ করা হয় নিজের জাতিকে শোধরাতে, তাঁর কাছেও ওহি আসে, তবে তাঁকে আগের কোনো কিতাব ও শরীয়ত পৌঁছে দিতে বলা হতে পারে। মূসা (আঃ) ও ঈসা (আঃ) নিজস্ব কিতাব পেয়েছেন। আর হারূন (আঃ), ১৯:৫৩ যাঁকে নবী বলেছে, তাওরাতের শিক্ষা ছড়ানোর দায়িত্ব পেয়েছিলেন। তাফসীরটি আরও বলে, এই ভাগ শুধু মানুষের বেলায়। ওহি বয়ে আনা ফেরেশতাকেও রাসূল বলা হয়, ২২:৭৫ আয়াতে শব্দটি সেভাবেই এসেছে।"
+          },
+          {
+            "en": "Others, al-Qurtubi reports, hold that no one may be called a prophet unless he is sent. Their proof is this very verse, because the words We did not send cover the prophet as well as the messenger. They add that nabi means a person who brings news from Allah, and that bringing news from Allah is itself being sent. The question stays open between them, and the comfort of the verse does not depend on settling it.",
+            "bn": "কুরতুবী আরেক দলের কথাও জানান। তাঁদের মতে, পাঠানো না হলে কাউকে নবী বলাই চলে না। তাঁদের দলিল খোদ এই আয়াত, কারণ 'আমি পাঠাইনি' কথাটা রাসূলের সঙ্গে নবীকেও ধরে। তাঁরা আরও বলেন, নবী মানে যিনি আল্লাহর পক্ষ থেকে খবর দেন, আর আল্লাহর পক্ষ থেকে খবর দেওয়াটাই তো প্রেরিত হওয়া। দুই পক্ষের মাঝে প্রশ্নটা খোলাই থাকে। আয়াতের সান্ত্বনা পেতে এর মীমাংসা লাগে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Recited, Spoke or Said",
+          "bn": "তিলাওয়াত, না কথা বলা"
+        },
+        "p": [
+          {
+            "en": "What was the prophet doing when Satan cast? The verb is tamanna. Most commentators, al-Baghawi reports, take it as he recited Allah's Book, and umniyya as his recitation. Ad-Dahhak says the same, and as-Sa'di, al-Muyassar and Ma'arif al-Qur'an explain it so. As-Sa'di fills in the scene: it is the recitation by which he reminds people, commands and forbids. Ibn 'Abbas (RA), through 'Ali ibn Abi Talha, says when he spoke, and Mujahid says when he said something.",
+            "bn": "শয়তান যখন ছুড়ে দেয়, নবী তখন কী করছিলেন? ক্রিয়াটি হলো তামান্না। বাগাভী জানান, বেশিরভাগ মুফাসসিরের কাছে এর মানে আল্লাহর কিতাব তিলাওয়াত করা, আর উমনিয়্যা মানে সেই তিলাওয়াত। দাহহাকও তা-ই বলেন। সা'দী, মুয়াসসার আর মাআরিফুল কুরআনের ব্যাখ্যাও এটাই। সা'দী দৃশ্যটা আরেকটু খুলে দেন: এ সেই তিলাওয়াত, যা দিয়ে নবী মানুষকে উপদেশ দেন, আদেশ করেন, নিষেধ করেন। আলী ইবন আবু তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন, যখন তিনি কথা বলেন। আর মুজাহিদ বলেন, যখন তিনি কিছু বলেন।"
+          },
+          {
+            "en": "Can the verb carry the sense of reading aloud? Al-Qurtubi reports from al-Kisa'i and al-Farra' that it can mean recited. Al-Baghawi and Ibn Kathir cite a poet's line on the killing of 'Uthman (RA), where the same verb describes him reciting the Book of Allah in the first part of a night at whose end he met his decreed death. The noun has company too: the reflection on 2:78 and 2:79 shows its plural, amani, read as recitation by some and otherwise by others.",
+            "bn": "এই ক্রিয়া কি সত্যিই তিলাওয়াতের অর্থ দেয়? কুরতুবী কিসাঈ ও ফাররা দুজনের কাছ থেকেই জানান, দেয়। বাগাভী ও ইবন কাসীর উসমান (রাঃ)-এর নিহত হওয়া নিয়ে এক কবির চরণ আনেন। সেখানে এই ক্রিয়া দিয়েই বলা হয়েছে, রাতের প্রথম ভাগে তিনি আল্লাহর কিতাব তিলাওয়াত করছিলেন, আর রাতের শেষে তাকদীরে লেখা মৃত্যু তাঁর কাছে এল। বিশেষ্যটিরও সঙ্গী আছে। ২:৭৮ ও ২:৭৯ নিয়ে লেখায় দেখা যায়, এর বহুবচন আমানীকে কেউ তিলাওয়াত অর্থে পড়েছেন, কেউ অন্য অর্থে।"
+          },
+          {
+            "en": "At-Tabari prefers recited, and his reason comes from the verse itself. What Allah makes firm at the end is His verses, and those are beyond doubt the verses He sent down, so the moment in question is one in which His Book was being read out. His closing summary still leaves room for spoke. Either way, the scene is a messenger delivering his message while Satan works against the delivery.",
+            "bn": "তাবারীর পছন্দ তিলাওয়াতের অর্থ, আর যুক্তিটা তিনি নেন আয়াত থেকেই। শেষে আল্লাহ যা মজবুত করেন, তা তাঁর আয়াত। সেগুলো যে তাঁর নাযিল করা আয়াত, এতে কোনো সন্দেহ নেই। তাহলে কথা হচ্ছে সেই মুহূর্তের, যখন তাঁর কিতাব পড়া হচ্ছিল। তবে সারকথা বলার সময় তাবারী কথা বলার অর্থটাও খোলা রাখেন। যে অর্থই নিন, দৃশ্য একটাই: রাসূল বার্তা পৌঁছে দিচ্ছেন, আর শয়তান তার বিরুদ্ধে লেগে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Doubts Thrown at the Listeners",
+          "bn": "নিশানা ছিল শ্রোতার মন"
+        },
+        "p": [
+          {
+            "en": "What does Satan cast? Al-Muyassar answers: whispers and doubts, to turn people away from following what is being read and recited to them. Ma'arif al-Qur'an says that he cast doubts about the message into the hearts of the disbelievers, and it notes that many commentators took the verse this way, Abu Hayyan among them. In both accounts his target is the listeners. He has no power over the message itself.",
+            "bn": "শয়তান কী ছোড়ে? মুয়াসসারের জবাব: কুমন্ত্রণা আর সন্দেহ, যাতে মানুষ তাদের সামনে যা পড়া হচ্ছে তার অনুসরণ থেকে সরে যায়। মাআরিফুল কুরআন বলে, সে কাফিরদের অন্তরে বার্তাটি নিয়ে সন্দেহ ঢুকিয়ে দেয়। তাফসীরটি জানায়, আবু হাইয়ানসহ অনেক মুফাসসির আয়াতটি এভাবেই বুঝেছেন। দুই ব্যাখ্যাতেই তার নিশানা শ্রোতা। খোদ বার্তার উপর তার কোনো ক্ষমতা নেই।"
+          },
+          {
+            "en": "One small word needs care: fi umniyyatihi, in his recitation. Al-Qurtubi relays Sulayman ibn Harb, who reads fi here in the sense of 'inda, at: Satan cast into the hearts of the disbelievers at the time the Prophet ﷺ was reciting. He compares the words spoken to Musa (AS) in 26:18, labithta fina, you stayed in us, which means with us. So the phrase tells us when the casting happened. It does not say that anything entered the revelation, and nothing did. Where it landed is taken up in 22:53, which speaks of the hearts tried by it.",
+            "bn": "একটা ছোট শব্দ খেয়াল করে পড়া দরকার: ফী উমনিয়্যাতিহী, তাঁর তিলাওয়াতের মধ্যে। কুরতুবী সুলাইমান ইবন হারবের কথা আনেন। তিনি এখানে 'ফী' পড়েন 'ইনদা', অর্থাৎ 'সময়ে' বা 'কাছে' অর্থে: নবী ﷺ যখন তিলাওয়াত করছিলেন, তখন শয়তান কাফিরদের অন্তরে ছুড়ে দিয়েছিল। তিনি তুলনা দেন ২৬:১৮ আয়াতে মূসা (আঃ)-কে বলা কথার সঙ্গে: লাবিসতা ফীনা, যার মানে তুমি আমাদের কাছে থেকেছ। তাই কথাটা জানায় শুধু ছোড়ার সময়টা। ওহিতে কিছু ঢুকেছে, এমন কথা এতে নেই, আর ঢোকেওনি। তা কোথায় গিয়ে পড়ল, সে কথা বলে ২২:৫৩, যেখানে পরীক্ষায় পড়া অন্তরগুলোর বর্ণনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Delivery Was Protected",
+          "bn": "পৌঁছে দেওয়ায় ছিল আল্লাহর হেফাজত"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not let the reader reach the end of the sentence with a wrong idea. Satan casts, by his ways and his plots, what runs against the recitation; yet Allah has protected the messengers in what they convey from Him, and has guarded His revelation from being confused or mixed with anything else. As for the casting itself, he says, it neither settles nor continues. It is a passing thing that comes up and then goes.",
+            "bn": "বাক্যের শেষে পৌঁছে পাঠক ভুল কিছু ভেবে বসবেন, সা'দী সে সুযোগই রাখেন না। শয়তান তার নানা পথ ও চক্রান্ত দিয়ে এমন কিছু ছোড়ে, যা তিলাওয়াতের উল্টো। অথচ রাসূলগণ আল্লাহর পক্ষ থেকে যা পৌঁছে দেন, তাতে আল্লাহ তাঁদের হেফাজত করেছেন। নিজের ওহিকেও তিনি পাহারা দিয়েছেন, যাতে তা নিয়ে গোলমাল না হয়, অন্য কিছু তাতে না মেশে। আর শয়তানের ওই ছুড়ে দেওয়া জিনিস? সা'দী বলেন, তা থিতুও হয় না, চলতেও থাকে না। হঠাৎ এসে পড়ে, আবার চলে যায়।"
+          },
+          {
+            "en": "Al-Qurtubi quotes Qadi 'Iyad to the same effect. In whatever is conveyed from Allah, the community agrees that the Prophet ﷺ was protected from reporting a thing as other than it is, whether on purpose or by mistake. Ibn Kathir, on the verses that follow, says that Allah revealed the truth under His protection and guards it from being mixed with anything else, and he cites 41:42, that falsehood cannot come to it from before it or behind it. In 15:9 Allah takes the guarding of the Reminder upon Himself.",
+            "bn": "কুরতুবী কাযী ইয়াযের যে কথা উদ্ধৃত করেন, তার সুরও এক। আল্লাহর পক্ষ থেকে যা পৌঁছানো হয়, তাতে আসল কথার বাইরে কিছু জানানো থেকে নবী ﷺ সুরক্ষিত, ইচ্ছায়ও নয়, ভুলেও নয়। এ ব্যাপারে গোটা উম্মত একমত। পরের আয়াতগুলোর ব্যাখ্যায় ইবন কাসীর বলেন, আল্লাহ সত্যকে নিজের হেফাজতে নাযিল করেছেন আর অন্য কিছুর সঙ্গে মিশে যাওয়া থেকে তাকে পাহারা দেন। তিনি ৪১:৪২ আয়াত আনেন: বাতিল এর কাছে সামনে থেকেও আসতে পারে না, পেছন থেকেও না। আর ১৫:৯ আয়াতে এই উপদেশবাণী হেফাজতের ভার আল্লাহ নিজেই নিয়েছেন।"
+          },
+          {
+            "en": "Some books attach reports to this verse, and the commentators who weighed them do not accept them: Ibn Kathir saw no sound, connected chain for any of them, al-Qurtubi says that none of them is sound, and Ma'arif al-Qur'an says that authentic sources do not prove them. Nothing here rests on them, and the reflection on 22:53 says more about why. None of the commentaries read here brings a sound hadith that explains the verse, so its meaning is taken from its own words.",
+            "bn": "কিছু কিতাবে এ আয়াতের সঙ্গে কয়েকটি বর্ণনা জুড়ে দেওয়া হয়েছে, আর যে মুফাসসিররা সেগুলো যাচাই করেছেন তাঁরা তা মানেননি: ইবন কাসীর এর কোনোটির সহীহ ও অবিচ্ছিন্ন সনদ পাননি, কুরতুবী বলেন এর কিছুই সহীহ নয়, আর মাআরিফুল কুরআন জানায়, নির্ভরযোগ্য সূত্রে এগুলো প্রমাণিত নয়। এ লেখার কোনো কথা সেগুলোর উপর দাঁড়িয়ে নেই। কারণটা আরও খুলে বলা আছে ২২:৫৩ নিয়ে লেখায়। এখানে পড়া তাফসীরগুলোর কোনোটি আয়াতের ব্যাখ্যায় কোনো সহীহ হাদীস আনে না। তাই অর্থটা নেওয়া হলো আয়াতের নিজের শব্দ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lifted Away, Then Made Firm",
+          "bn": "আগে মুছে দেওয়া, তারপর মজবুত করা"
+        },
+        "p": [
+          {
+            "en": "Fa-yansakhu llahu ma yulqi sh-shaytan. Naskh in the language, says Ibn Kathir, is removing and lifting away, and he passes on Ibn 'Abbas's gloss: Allah cancels what Satan cast. As-Sa'di uses three verbs, He removes it, takes it away and cancels it, and adds that Allah makes clear that it is not from His verses. The object of the verb matters. What is lifted here is Satan's doubt, which was never part of Allah's word. In 2:106 the same verb is used of a verse, and that is another subject.",
+            "bn": "ফাইয়ানসাখুল্লাহু মা ইয়ুলকিশ শাইতান। ইবন কাসীর বলেন, ভাষার দিক থেকে নাসখ মানে সরিয়ে দেওয়া, তুলে নেওয়া। ইবন আব্বাসের ব্যাখ্যাও তিনি জানান: শয়তান যা ছুড়েছে আল্লাহ তা বাতিল করে দেন। সা'দী পরপর তিনটি ক্রিয়া আনেন: আল্লাহ তা সরান, দূর করেন, বাতিল করেন। সঙ্গে জানান, তা যে আল্লাহর আয়াত নয়, এটাও আল্লাহ পরিষ্কার করে দেন। এখানে কী মোছা হচ্ছে, সেটাই আসল কথা। মোছা হচ্ছে শয়তানের ছোড়া সন্দেহ, যা কখনোই আল্লাহর বাণীর অংশ ছিল না। ২:১০৬-এ একই ক্রিয়া এসেছে আয়াতের বেলায়, সে আলোচনা আলাদা।"
+          },
+          {
+            "en": "Thumma yuhkimu llahu ayatihi: then Allah establishes His verses. This is where the sentence has been heading. As-Sa'di explains that He perfects them, makes them exact and guards them, so that they remain pure, with nothing of Satan's casting mixed in. Remain is the word to notice: they were pure all along. Al-Muyassar joins the two steps: Allah cancels Satan's scheme, clears away his whispers and establishes His own plain verses. The first step deals with Satan's scheme, the second with the Book.",
+            "bn": "সুম্মা ইয়ুহকিমুল্লাহু আয়াতিহী: তারপর আল্লাহ নিজের আয়াতগুলো সুপ্রতিষ্ঠিত করেন। বাক্যটা শুরু থেকে এখানেই আসছিল। সা'দীর ব্যাখ্যায় আল্লাহ সেগুলো নিখুঁত করেন, নির্ভুল রাখেন, হেফাজত করেন। ফলে আয়াতগুলো খাঁটিই থেকে যায়, শয়তানের ছোড়া কিছুই তাতে মেশে না। 'থেকে যায়' কথাটা খেয়াল করুন: এগুলো বরাবরই খাঁটি ছিল। মুয়াসসার দুই ধাপ একসঙ্গে বলে: আল্লাহ শয়তানের চক্রান্ত বাতিল করেন, তার কুমন্ত্রণা দূর করেন, আর নিজের সুস্পষ্ট আয়াতগুলো প্রতিষ্ঠিত রাখেন। প্রথম ধাপ শয়তানের চক্রান্ত নিয়ে, দ্বিতীয় ধাপ কিতাব নিয়ে।"
+          },
+          {
+            "en": "Count the names. Satan is named twice, both times with the same verb, to cast. Allah, who says We when He speaks of sending the messengers, is then named three times: He removes, He establishes, and He is Knowing, Wise. Satan's act sits in the middle of the verse; the end belongs to Allah and His verses. A listener who stops there hears only the noise. Whoever hears the verse through finds that the noise has already been answered.",
+            "bn": "আয়াতের নামগুলো গুনে দেখুন। শয়তানের নাম এসেছে দুবার, দুবারই তার কাজ একটাই, ছুড়ে দেওয়া। রাসূল পাঠানোর কথায় আল্লাহ বলেছেন 'আমি', তারপর তাঁর নাম এসেছে তিনবার: তিনি মুছে দেন, তিনি সুপ্রতিষ্ঠিত করেন, তিনি সর্বজ্ঞ, প্রজ্ঞাময়। শয়তানের কাজটা আয়াতের মাঝখানে; শেষটা আল্লাহর আর তাঁর আয়াতের। যে শ্রোতা ওখানেই থেমে যান, তাঁর কানে বাজে শুধু হট্টগোল। যিনি পুরো আয়াত শোনেন, তিনি দেখেন হট্টগোলের জবাব দেওয়া হয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Names That Seal It",
+          "bn": "যে দুই নামে আয়াত থামে"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu 'alimun hakim. Ibn Kathir explains Knowing as aware of all that will be, affairs and events, with nothing hidden from Him, and Wise as wise in His decree, His creation and His command, with complete wisdom and conclusive argument. Al-Muyassar adds to the first that He knows what was as well as what will be. Al-Qurtubi ties the first Name to this very scene: Allah knows what He revealed to His Prophet ﷺ, and He is wise in His creation.",
+            "bn": "ওয়াল্লাহু আলীমুন হাকীম। ইবন কাসীরের ব্যাখ্যায় সর্বজ্ঞ মানে যা কিছু ঘটবে, সব বিষয় ও ঘটনা তিনি জানেন, কিছুই তাঁর কাছে লুকানো নয়। আর প্রজ্ঞাময় মানে তাঁর ফয়সালা, সৃষ্টি ও হুকুমে তিনি প্রজ্ঞাবান; পূর্ণ হিকমত আর অকাট্য প্রমাণ তাঁরই। মুয়াসসার প্রথম নামের সঙ্গে যোগ করে, যা হয়ে গেছে তা-ও তিনি জানেন, যা হবে তা-ও। কুরতুবী প্রথম নামটিকে এই দৃশ্যের সঙ্গেই বেঁধে দেন: নিজের নবী ﷺ-এর কাছে আল্লাহ কী ওহি করেছেন তা তিনি জানেন, আর নিজের সৃষ্টিতে তিনি প্রজ্ঞাময়।"
+          },
+          {
+            "en": "So the One who removes what Satan casts is the One who knows exactly what He sent down, and nothing foreign can pass for His word. Why let the casting happen at all? This verse answers only with a Name, Wise. The next two give reasons: a trial for hearts that are sick or hard (22:53), and, for those given knowledge, the certainty that this is the truth from their Lord (22:54).",
+            "bn": "তাহলে শয়তানের ছোড়া জিনিস যিনি মোছেন, তিনিই ঠিক ঠিক জানেন কী তিনি নাযিল করেছেন। তাই বাইরের কিছু তাঁর বাণী বলে চলে যেতে পারে না। কিন্তু শয়তানকে ছুড়তে দেওয়াই বা কেন? এ আয়াত জবাব দেয় শুধু একটি নামে: প্রজ্ঞাময়। কারণ জানায় পরের দুই আয়াত। রোগা আর কঠিন অন্তরের জন্য তা পরীক্ষা (২২:৫৩)। আর যাদের জ্ঞান দেওয়া হয়েছে, তারা যেন নিশ্চিত জানে, এ তাদের রবের পক্ষ থেকে আসা সত্য (২২:৫৪)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Doubt Reaches Your Reading",
+          "bn": "আপনার তিলাওয়াতে সংশয় এলে"
+        },
+        "p": [
+          {
+            "en": "The protection in this verse belongs to the messengers and the revelation. An ordinary reader has no such guarantee, and a hadith in Sahih Muslim (2203), not attached to this verse, shows what he has instead. 'Uthman ibn Abi al-'As (RA) told the Prophet ﷺ that Satan came between him and his prayer and recitation. The reply, and what followed: 'That is (the doing of a) Satan (devil) who is known as Khinzab, and when you perceive its effect, seek refuge with Allah from it and spit three times to your left. I did that and Allah dispelled that from me.'",
+            "bn": "এ আয়াতের হেফাজত রাসূলদের জন্য, ওহির জন্য। সাধারণ পাঠকের এমন নিশ্চয়তা নেই। তার হাতে কী আছে, তা দেখায় সহীহ মুসলিমের একটি হাদীস (২২০৩), যদিও হাদীসটি এ আয়াতের সঙ্গে জোড়া নয়। উসমান ইবন আবুল আস (রাঃ) নবী ﷺ-কে জানালেন, শয়তান তাঁর আর তাঁর নামাজ ও তিলাওয়াতের মাঝে এসে দাঁড়ায়। জবাব আর তার ফল: 'ওটা এক শয়তান, যাকে খিনযাব বলা হয়। তাকে টের পেলে তার থেকে আল্লাহর আশ্রয় চাইবে আর বাঁ দিকে তিনবার থুতু ফেলবে। তিনি বলেন: আমি তা-ই করলাম, আর আল্লাহ তাকে আমার কাছ থেকে দূর করে দিলেন।' (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The Companion was not told that his faith was false, nor left to argue with the whisper. He was told to turn to Allah, and it left him. The same refuge is asked for before reciting in 16:98. So when an objection to the Qur'an unsettles you, do not hand it the last word. Seek refuge, go back to the verse, read what comes before and after it, and ask someone who knows. What Satan casts passes; the verses stay.",
+            "bn": "সাহাবীকে বলা হয়নি যে তাঁর ঈমান মিথ্যা। কুমন্ত্রণার সঙ্গে তর্ক করতেও তাঁকে ছেড়ে দেওয়া হয়নি। তাঁকে বলা হলো আল্লাহর দিকে ফিরতে, আর তা দূর হয়ে গেল। তিলাওয়াতের আগে এই আশ্রয় চাওয়ার কথাই আছে ১৬:৯৮ আয়াতে। তাই কুরআন নিয়ে কোনো আপত্তি যখন আপনাকে নাড়িয়ে দেয়, শেষ কথাটা তার হাতে তুলে দেবেন না। আশ্রয় চান, আয়াতে ফিরে যান, আগে-পরে কী আছে পড়ুন, যিনি জানেন তাঁকে জিজ্ঞেস করুন। শয়তানের ছোড়া জিনিস চলে যায়, আয়াত থেকে যায়।"
+          },
+          {
+            "en": "One caution needs saying plainly. The verse describes what Satan did against the message and what Allah did for His revelation, and it licenses nothing against any living person or community. It gives no one the right to call a questioner's doubt the voice of Satan, or to shame a person who asks. The Prophet ﷺ himself was told, three verses earlier, that he is only a clear warner. Answer a question with knowledge and patience, and leave the rest to the One who removes what Satan casts and establishes His verses.",
+            "bn": "একটা সাবধানতা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে, বার্তার বিরুদ্ধে শয়তান কী করেছে আর নিজের ওহির জন্য আল্লাহ কী করেছেন। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। কারও প্রশ্নকে শয়তানের কথা বলে দাগিয়ে দেওয়ার, কিংবা যে জানতে চায় তাকে লজ্জা দেওয়ার অধিকারও কাউকে দেয় না। স্বয়ং নবী ﷺ-কে তিনটি আয়াত আগে বলতে বলা হয়েছে, তিনি কেবল স্পষ্ট সতর্ককারী। প্রশ্নের জবাব দিন জ্ঞান আর ধৈর্য দিয়ে। বাকিটা ছেড়ে দিন তাঁর হাতে, যিনি শয়তানের ছোড়া জিনিস মুছে দেন আর নিজের আয়াতগুলো সুপ্রতিষ্ঠিত করেন।"
+          }
+        ]
+      }
+    ]
+  },
   "22:53": {
     "sections": [
       {
