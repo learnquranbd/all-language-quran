@@ -66167,6 +66167,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your worship rest on what Allah sent down, not on habit alone, and give even those you think wrong their full due, as Allah pays every share undiminished.",
     "lessonBn": "ইবাদতকে শুধু অভ্যাসের উপর নয়, আল্লাহ যা নাযিল করেছেন তার উপর দাঁড় করান। আর যাকে ভুল মনে করেন, তাকেও তার হক পুরো দিন, কারণ আল্লাহ প্রত্যেকের অংশ কমতি ছাড়াই দেন।"
+  },
+  "50:5": {
+    "reflectionEn": "They had an argument ready: how could dust ever live again? The verse looks behind the argument and finds something simpler. The truth came, and they denied it. What followed was not relief but confusion. One time they had one name for the Messenger ﷺ, another time another, and no explanation would stay in place. I know a small version of this. When I push away something I have recognised as true, I need a reason, and then a second reason to hold up the first. My story shifts with whoever is listening. An honest question is different, because it is willing to be answered. So when my reasons keep changing, I can stop and ask what I heard, and put aside, before the changing began.",
+    "reflectionBn": "তাদের হাতে যুক্তি তৈরি ছিল: মাটি আবার জীবিত হয় কী করে? আয়াতটি সেই যুক্তির পেছনে তাকায়, আর দেখে কারণটা অনেক সোজা। সত্য এসেছিল, তারা তা অস্বীকার করেছে। তাতে স্বস্তি মেলেনি, এসেছে বিভ্রান্তি। রাসূল ﷺ-কে তারা একবার এক নামে ডাকে, আরেকবার আরেক নামে, কোনো ব্যাখ্যাই টেকে না। এর একটা ছোট রূপ আমারও চেনা। যা সত্য বলে চিনেছি, তা সরিয়ে দিলে একটা অজুহাত লাগে। তারপর সেটাকে দাঁড় করাতে লাগে আরেকটা। কে শুনছে, তা দেখে আমার গল্পও বদলে যায়। সৎ প্রশ্ন এমন নয়, সে উত্তর মেনে নিতে রাজি থাকে। তাই আমার কারণগুলো যখন বারবার বদলায়, তখন একটু থেমে নিজেকে জিজ্ঞেস করতে পারি: এই বদল শুরু হওয়ার আগে কোন কথাটা শুনে সরিয়ে রেখেছিলাম?",
+    "pointsEn": [
+      "What truth reached me recently that I turned away before I had really weighed it?",
+      "Is there something in my life that I explain differently to different people, and what am I avoiding by doing so?",
+      "When I say I am confused about a matter of faith, am I still looking for the answer, or have I already refused it?",
+      "When someone brings me an honest question about faith, do I meet it with patience or with a label?",
+      "Which one deed this week would show that I mean what I say?"
+    ],
+    "pointsBn": [
+      "সম্প্রতি কোন সত্য আমার কাছে এসেছিল, যা ভালো করে ভেবে দেখার আগেই ফিরিয়ে দিয়েছি?",
+      "আমার জীবনে এমন কিছু কি আছে, যার ব্যাখ্যা একেকজনকে একেকভাবে দিই? এতে আসলে কী এড়িয়ে যাচ্ছি?",
+      "দ্বীনের কোনো বিষয়ে যখন বলি আমি বিভ্রান্ত, তখন কি এখনো উত্তর খুঁজছি, নাকি উত্তরটা আগেই ফিরিয়ে দিয়েছি?",
+      "কেউ ঈমান নিয়ে সৎ প্রশ্ন করলে আমি কি ধৈর্য ধরে শুনি, নাকি তার গায়ে একটা তকমা লাগিয়ে দিই?",
+      "এ সপ্তাহে কোন একটা কাজ দেখাবে যে আমি যা বলি, তা মন থেকেই বলি?"
+    ],
+    "lessonEn": "When your reasons keep changing, go back to the truth you put aside; following it steadies your affairs and lets your deeds bear out your words.",
+    "lessonBn": "অজুহাত বারবার বদলাতে থাকলে সরিয়ে রাখা সত্যটার কাছে ফিরে যান; সত্যের পথে চললে জীবন স্থির হয়, আর কাজ মুখের কথাকে সত্য প্রমাণ করে।"
   }
 };
 

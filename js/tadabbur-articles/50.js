@@ -467,6 +467,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "50:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Argument Was Hiding",
+          "bn": "যুক্তির আড়ালে যা ছিল"
+        },
+        "p": [
+          {
+            "en": "Bal kadhdhabu bi-l-haqqi lamma ja'ahum fa-hum fi amrin marij: rather, they denied the truth when it came to them, so they are in a confused affair. The verse has nine Arabic words. In 50:3 the deniers had called a return after death far-fetched, and 50:4 had answered them from Allah's knowledge. Now the surah leaves the objection and speaks about the objectors. A bal, rather, had already opened 50:2, where it introduced their wonder at a warner. The bal of this verse goes further in and names what they did.",
+            "bn": "বাল কাযযাবূ বিলহাক্কি লাম্মা জাআহুম ফাহুম ফী আমরিম মারীজ: বরং সত্য যখন তাদের কাছে এল, তারা তা অস্বীকার করল, তাই তারা এক এলোমেলো অবস্থায় পড়ে আছে। আরবিতে নয়টি শব্দ। ৫০:৩ আয়াতে অস্বীকারকারীরা মৃত্যুর পর ফিরে আসাকে বহু দূরের কথা বলেছিল। ৫০:৪ আয়াত আল্লাহর জ্ঞানের কথা দিয়ে তার জবাব দিয়েছে। এবার সূরা আপত্তি ছেড়ে আপত্তিকারীদের কথা তোলে। ৫০:২ আয়াতও শুরু হয়েছিল 'বাল' বা 'বরং' দিয়ে, সেখানে ছিল সতর্ককারীকে দেখে তাদের বিস্ময়। এ আয়াতের 'বরং' আরও ভেতরে ঢোকে, আর তারা আসলে কী করেছে তা নাম ধরে বলে।"
+          },
+          {
+            "en": "At-Tabari hears the bal as a judgement on that earlier speech. These idolaters, who asked whether they would return once they were dust, were not right in what they said; rather, they denied the truth. As-Sa'di says the talk that came from them was only stubbornness and denial. Ibn Kathir says that Allah here makes plain the cause of their disbelief, their obstinacy, and their treating as far what is not far. On all three readings, the question about dust was not the root of the matter. The denial was.",
+            "bn": "তাবারী এই 'বাল'-এ শোনেন তাদের আগের কথার উপর একটি রায়। মাটি হয়ে যাওয়ার পর আবার ফেরা হবে কি না, এ প্রশ্ন যে মুশরিকরা তুলেছিল, তাদের কথা ঠিক ছিল না; বরং তারা সত্যকে অস্বীকার করেছে। সা'দী বলেন, তাদের মুখ থেকে যা বেরিয়েছে, তা নিছক জেদ আর অস্বীকার। ইবন কাসীরের ভাষায়, আল্লাহ এখানে খুলে বলেছেন কেন তাদের এই কুফরি, এই জেদ, আর যা দূরের নয় তাকে দূরের ভাবা। তিনজনের ব্যাখ্যা থেকেই বোঝা যায়, মাটি হওয়ার প্রশ্নটা গোড়ার কথা ছিল না। গোড়ায় ছিল অস্বীকার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Truth at the Door",
+          "bn": "দুয়ারে এসে দাঁড়ানো সত্য"
+        },
+        "p": [
+          {
+            "en": "Which truth did they deny? At-Tabari answers that it is the Qur'an, and he brings Qatada saying the same: they denied the Qur'an. Al-Baghawi and the Muyassar agree. Al-Qurtubi relays from al-Mawardi that this is everyone's view, yet he goes on to record two others, each introduced with qila, it is said: that the truth here is Islam, and that it is Muhammad ﷺ. He does not argue for or against either. In practice the three are hard to pull apart, since the Messenger ﷺ brought the Book, and the Book calls to Islam.",
+            "bn": "কোন সত্য তারা অস্বীকার করেছিল? তাবারীর উত্তর, কুরআন। কাতাদার কথাও তিনি আনেন: তারা কুরআনকে অস্বীকার করেছে। বাগাভী আর মুয়াসসারও তা-ই বলেন। কুরতুবী মাওয়ার্দীর বরাতে জানান, এটাই সবার মত। তবু এরপর তিনি 'বলা হয়' কথা দিয়ে আরও দুটি মত তুলে ধরেন: সত্য মানে এখানে ইসলাম, আর সত্য মানে মুহাম্মাদ ﷺ। কোনোটির পক্ষে বা বিপক্ষে তিনি যুক্তি দেন না। বাস্তবে তিনটিকে আলাদা করাও কঠিন। রাসূল ﷺ কিতাব নিয়ে এসেছেন, আর কিতাব ডাকে ইসলামের দিকে।"
+          },
+          {
+            "en": "As-Sa'di describes this truth as the highest kind of truthfulness. To the words when it came to them, at-Tabari adds a short phrase: from Allah. What follows is this article's own observation, not a commentator's. The verse places the denial at the moment of arrival. It mentions no pause in which the message was weighed, tested and found wanting. The truth came, and they denied it. A refusal that quick tells us something about the one who refuses. It does not show any fault in what was refused.",
+            "bn": "সা'দী এ সত্যকে বলেন সত্যবাদিতার সবচেয়ে উঁচু স্তর। 'যখন তাদের কাছে এল' অংশে তাবারী ছোট্ট একটি কথা জুড়ে দেন: আল্লাহর কাছ থেকে। এরপরের কথাটুকু কোনো তাফসীরকারের নয়, এ লেখার নিজের পর্যবেক্ষণ। আয়াতটি অস্বীকারকে বসায় ঠিক আগমনের মুহূর্তে। মাঝখানে এমন কোনো বিরতির কথা নেই, যখন বার্তাটি ভেবে দেখা হয়েছে, যাচাই করা হয়েছে, তারপর তাতে ভুল পাওয়া গেছে। সত্য এল, আর তারা অস্বীকার করে বসল। এত দ্রুত ফিরিয়ে দেওয়া থেকে জানা যায় যে ফেরাল তার কথা। যা ফেরানো হলো, তাতে কোনো খুঁত এতে প্রমাণ হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seven Glosses for Marij",
+          "bn": "মারীজের সাত অর্থ"
+        },
+        "p": [
+          {
+            "en": "The verse then says where that left them: fi amrin marij. The commentators explain marij with a whole family of words. Ibn Zayd, in at-Tabari, says it means mukhtalit, mixed up. Sa'id ibn Jubayr and Mujahid say multabis, unclear. At-Tabari's own paraphrase joins the two: they are in an affair that is mixed up and unclear to them, and they do not know what is true in it from what is false. Al-Qurtubi gives the sense of unclear from al-Hasan too, and from Qatada he gives mukhtalif, differing.",
+            "bn": "এরপর আয়াত জানায়, এতে তারা কোথায় গিয়ে পড়ল: ফী আমরিম মারীজ। মারীজ বোঝাতে তাফসীরকারেরা একগুচ্ছ শব্দ আনেন। তাবারীর বর্ণনায় ইবন যায়দ বলেন মুখতালিত, মিশে একাকার। সাঈদ ইবন জুবাইর আর মুজাহিদ বলেন মুলতাবিস, অস্পষ্ট ও ঘোলাটে। তাবারীর নিজের ব্যাখ্যায় দুটি অর্থ এক হয়ে যায়: তারা এমন এক ব্যাপারে পড়ে আছে, যা তাদের কাছে মিশে ঘোলাটে হয়ে গেছে; তার কোনটা হক আর কোনটা বাতিল, তারা চেনে না। কুরতুবী হাসান থেকেও অস্পষ্ট অর্থটি আনেন, আর কাতাদা থেকে আনেন মুখতালিফ, নানা রকম।"
+          },
+          {
+            "en": "From Ibn 'Abbas (RA) at-Tabari records three answers through three chains. In one, marij is munkar, a thing strange and not recognised. In another it is mukhtalif, differing. In the third, they are in an affair of dalala, straying. Al-Qurtubi relays a fourth from him through 'Imran ibn Abi 'Ata': mixed up. He also gives fasid, corrupt, from Abu Hurayra (RA), and mutaghayyir, changing, under it is said. Ma'arif al-Qur'an explains how corrupt fits: a thing mixed up with different elements generally becomes spoiled.",
+            "bn": "ইবন আব্বাস (রাঃ) থেকে তাবারী তিন সনদে তিনটি উত্তর আনেন। একটিতে মারীজ মানে মুনকার, অচেনা ও অদ্ভুত জিনিস। আরেকটিতে মুখতালিফ, নানা রকম। তৃতীয়টিতে তারা আছে দালালায়, মানে পথহারা অবস্থায়। কুরতুবী ইমরান ইবন আবি আতার সূত্রে তাঁর থেকে চতুর্থ একটি উত্তর আনেন: মিশে একাকার। আবু হুরায়রা (রাঃ) থেকে তিনি আনেন ফাসিদ, নষ্ট; আর 'বলা হয়' দিয়ে আনেন মুতাগাইয়ির, বদলে যাওয়া। নষ্ট অর্থটি কীভাবে খাপ খায়, মাআরিফুল কুরআন তা বুঝিয়ে দেয়: নানা উপাদান মিশে গেলে জিনিস সাধারণত নষ্ট হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Steps to One Meaning",
+          "bn": "চার ধাপে এক অর্থ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not ask the reader to choose. The expressions differ, he says, but their meanings are close, and he shows how one leads to the next. A thing that is differing and unclear has a meaning that is hard to make out. If it is like that, it is munkar, unrecognised, because what is recognised, the ma'ruf, is plain and evident. And if it is not recognised, it is without doubt straying, because guidance is plain and has no unclearness in it.",
+            "bn": "তাবারী পাঠককে এর মধ্যে একটি বেছে নিতে বলেন না। তাঁর কথা হলো, শব্দ আলাদা হলেও অর্থগুলো কাছাকাছি। একটি থেকে আরেকটিতে কীভাবে পৌঁছানো যায়, তাও তিনি দেখান। যে জিনিস নানা রকম আর ঘোলাটে, তার অর্থ বোঝা কঠিন। এমন হলে তা মুনকার বা অচেনা, কারণ যা চেনা, যাকে মারূফ বলে, তা তো স্পষ্ট ও পরিষ্কার। আর যা চেনা নয়, তা নিঃসন্দেহে পথহারা অবস্থা, কারণ হিদায়াত স্পষ্ট, তাতে ঘোলাটে কিছু নেই।"
+          },
+          {
+            "en": "Al-Qurtubi comes to a similar place in fewer words: after mixed, differing and unclear, he says that the meaning is close. Ibn Kathir sets several of the glosses together as one definition: what is differing, disturbed, unclear and strange. So the list describes one condition from several sides. The surah comes back to it in 50:15, where the deniers are fi labsin, in confusion, about a new creation. Labs shares its root with multabis, the gloss of Sa'id ibn Jubayr and Mujahid; that link is this article's own.",
+            "bn": "কুরতুবী আরও অল্প কথায় কাছাকাছি জায়গায় পৌঁছান: মিশে একাকার, নানা রকম আর অস্পষ্ট, এই অর্থগুলো দিয়ে তিনি বলেন, অর্থ কাছাকাছি। ইবন কাসীর কয়েকটি অর্থ মিলিয়ে একটিই সংজ্ঞা দেন: যা নানা রকম, অস্থির, ঘোলাটে আর অচেনা। তালিকাটি তাই একই অবস্থাকে কয়েক দিক থেকে দেখায়। ৫০:১৫ আয়াতে সূরা আবার এ কথায় ফেরে, সেখানে অস্বীকারকারীরা নতুন সৃষ্টি নিয়ে 'ফী লাবস', মানে বিভ্রান্তিতে। লাবস আর মুলতাবিস একই ধাতুর শব্দ, আর মুলতাবিস হলো সাঈদ ইবন জুবাইর ও মুজাহিদের দেওয়া অর্থ। এ যোগসূত্রটুকু এ লেখার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Ring on a Thinned Finger",
+          "bn": "শুকনো আঙুলে ঢিলে আংটি"
+        },
+        "p": [
+          {
+            "en": "Behind the glosses is a root with a picture in it. The origin of marj, al-Qurtubi says, is disturbance and looseness. People say it of a ring: marija al-khatam fi isba'i, the ring has come loose on my finger, when the finger has grown thin. They say it too of people's affairs and of the affair of religion. At-Tabari has the same expression for people, marija amr an-nas, said when their affair becomes mixed up and is left untended.",
+            "bn": "এসব অর্থের পেছনে আছে এক ধাতু, আর সেই ধাতুর ভেতরে আছে একটি ছবি। কুরতুবী বলেন, মারজ শব্দের মূল অর্থ অস্থিরতা আর নড়বড়ে হওয়া। আংটির বেলায় বলা হয়, মারিজাল খাতামু ফী ইসবাঈ: আঙুল শুকিয়ে যাওয়ায় আংটিটা আমার আঙুলে ঢিলে হয়ে গেছে। মানুষের অবস্থা আর দ্বীনের অবস্থার বেলায়ও কথাটি চলে। তাবারীও মানুষের বেলায় একই কথা আনেন, মারিজা আমরুন নাস। মানুষের ব্যাপার যখন মিশে একাকার হয় আর দেখাশোনা ছাড়া পড়ে থাকে, তখন এমন বলা হয়।"
+          },
+          {
+            "en": "The image is worth a moment, as a reflection and not as tafsir. The ring in that saying is the same ring it always was. What has changed is the finger, which no longer holds it firmly. In other verses the root describes other things: a flame of fire in 55:15, and two seas let loose in 55:19, each treated in its own reflection. Here it describes people whose own affair no longer sits firmly in its place.",
+            "bn": "ছবিটার কাছে একটু থামা যায়, তবে তাফসীর হিসেবে নয়, ভাবনা হিসেবে। আংটিটা আগে যেমন ছিল, তেমনই আছে। বদলে গেছে আঙুল, সে আর আংটিকে শক্ত করে ধরে রাখতে পারছে না। একই ধাতু অন্য আয়াতে অন্য জিনিস বোঝায়: ৫৫:১৫ আয়াতে আগুনের শিখা, ৫৫:১৯ আয়াতে ছেড়ে দেওয়া দুই সাগর। সেগুলোর আলোচনা সেখানেই আছে। এখানে কথাটি এমন মানুষদের নিয়ে, যাদের নিজেদের ব্যাপারই আর জায়গামতো স্থির নেই।"
+          },
+          {
+            "en": "Al-Qurtubi also points to a hadith that uses the word. Abu Dawud has it in two versions from 'Abdullah ibn 'Amr (RA), numbers 4342 and 4343, and gives no grading with either. Its subject is a time when people's covenants become marijat, and the Prophet ﷺ interlaced his fingers to show it. Al-Qurtubi's wording matches neither version exactly. The report shows the word in use; it is not a comment on this verse. None of the commentaries read here brings a hadith that explains 50:5.",
+            "bn": "কুরতুবী এমন একটি হাদিসের কথাও বলেন, যেখানে শব্দটি এসেছে। আবু দাউদে আবদুল্লাহ ইবন আমর (রাঃ) থেকে এর দুটি বর্ণনা আছে, নম্বর ৪৩৪২ ও ৪৩৪৩। কোনোটির সঙ্গেই তিনি হাদিসের মান উল্লেখ করেননি। বিষয়টি এমন এক সময়, যখন মানুষের অঙ্গীকার মারিজাত হয়ে যাবে; তা বোঝাতে নবী ﷺ এক হাতের আঙুল আরেক হাতের আঙুলে ঢুকিয়ে দেখান। কুরতুবীর শব্দ দুটির কোনোটির সঙ্গেই হুবহু মেলে না। এ বর্ণনা শব্দটির ব্যবহার দেখায়, আয়াতের ব্যাখ্যা দেয় না। এ লেখার জন্য পড়া কোনো তাফসীরেই ৫০:৫ আয়াতের ব্যাখ্যায় কোনো হাদিস আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Name Stayed Put",
+          "bn": "কোনো নামই টিকল না"
+        },
+        "p": [
+          {
+            "en": "What did this mixed-up affair look like? The commentators point to the names the deniers used. Ad-Dahhak and Ibn Zayd, in al-Qurtubi, say that they called the Prophet ﷺ a sorcerer one time, a poet another and a soothsayer another. As-Sa'di lists sorcerer, madman and poet. The reflections on 21:5 and 51:9 take up those labels, so here they are only mentioned. Ibn Kathir finds the same state in 51:8: you are in speech that differs.",
+            "bn": "এই এলোমেলো অবস্থাটা দেখতে কেমন ছিল? তাফসীরকারেরা দেখান, অস্বীকারকারীরা কত নামে ডাকছিল। কুরতুবীর বর্ণনায় দাহহাক আর ইবন যায়দ বলেন, নবী ﷺ-কে তারা একবার বলত জাদুকর, একবার কবি, একবার গণক। সা'দীর তালিকায় আছে জাদুকর, পাগল আর কবি। ২১:৫ ও ৫১:৯ আয়াতের আলোচনায় এসব নামের কথা আছে, তাই এখানে শুধু উল্লেখটুকুই থাকল। ইবন কাসীর একই অবস্থা দেখতে পান ৫১:৮ আয়াতে: তোমরা তো নানা রকম কথার মধ্যে পড়ে আছ।"
+          },
+          {
+            "en": "The Book was treated the same way. Al-Baghawi relays from az-Zajjaj that they called the Qur'an magic one time, rajaz verse another and an invention another, so their affair was mixed up and unclear to them. As-Sa'di ties this to their breaking the Qur'an into pieces, which 15:91 speaks of, each saying about it what his own corrupt opinion required. The Muyassar sums up the result: they do not stay firm on anything, and nothing settles for them. What kept changing was the description, not the thing described.",
+            "bn": "কিতাবের সঙ্গেও একই আচরণ হয়েছে। বাগাভী যাজ্জাজের বরাতে জানান, কুরআনকে তারা একবার বলত জাদু, একবার রাজায ছন্দের কবিতা, একবার বানানো কথা। ফলে তাদের ব্যাপারটা তাদের কাছেই মিশে ঘোলাটে হয়ে গিয়েছিল। সা'দী একে মেলান কুরআনকে টুকরো টুকরো করার সঙ্গে, যার কথা আছে ১৫:৯১ আয়াতে: প্রত্যেকের নিজের ভ্রান্ত মত যা চেয়েছে, কুরআন নিয়ে সে তা-ই বলেছে। ফলাফলটা মুয়াসসার অল্প কথায় বলে দেয়: তারা কোনো কিছুতেই অটল থাকে না, কোথাও থিতু হতে পারে না। বারবার বদলেছে তাদের বর্ণনা। যার বর্ণনা, তা বদলায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Denial First, Disorder After",
+          "bn": "আগে অস্বীকার, পরে বিশৃঙ্খলা"
+        },
+        "p": [
+          {
+            "en": "The order of the verse matters. The denial is named first, and the confused state follows it with fa, so. Al-Baghawi brings two early authorities who state that order as a rule. Qatada said of this verse: whoever leaves the truth, his affair becomes mixed up for him and his religion becomes unclear to him. Al-Hasan said that no people ever left the truth without their affair falling into disorder. Neither of them offers the confusion as the reason for the denial. In both sayings it is what comes after.",
+            "bn": "আয়াতে কথার ক্রমটা খেয়াল করার মতো। আগে অস্বীকারের কথা, তারপর 'ফা' বা 'তাই' দিয়ে এলোমেলো অবস্থার কথা। বাগাভী আগের যুগের দুজন আলেমের কথা আনেন, যাঁরা এই ক্রমকেই একটি নিয়ম হিসেবে বলেছেন। এ আয়াত সম্পর্কে কাতাদা বলেন, যে হক ছেড়ে দেয়, তার ব্যাপার তার কাছে এলোমেলো হয়ে যায় আর তার দ্বীন তার কাছে ঘোলাটে হয়ে যায়। হাসান বলেন, যে সম্প্রদায়ই হক ছেড়েছে, তাদের ব্যাপার এলোমেলো হয়ে গেছে। বিভ্রান্তিকে দুজনের কেউই অস্বীকারের কারণ হিসেবে দেখাননি। দুজনের কথাতেই তা আসে পরে।"
+          },
+          {
+            "en": "Later commentators keep the rule. Ibn Kathir says that this is the state of everyone who departs from the truth: whatever he says after that is false. As-Sa'di says that whoever denies the truth is in a mixed-up affair, with no direction or resting place to be known for it, so that you see his affairs contradicting each other. Someone might expect that dropping a demanding truth would make life simpler. These sayings point the other way. In this article's own words, each new excuse has to carry the weight the truth was carrying, and none of them holds for long.",
+            "bn": "পরের তাফসীরকারেরাও নিয়মটি ধরে রাখেন। ইবন কাসীর বলেন, হক থেকে যে-ই বেরিয়ে যায়, তার অবস্থা এমনই: এরপর সে যা-ই বলুক, তা বাতিল। সা'দী বলেন, যে-ই হককে অস্বীকার করে, সে এক এলোমেলো অবস্থায় থাকে, তার কোনো দিক বা স্থিরতা বোঝা যায় না; দেখবেন, তার এক বিষয় আরেক বিষয়ের উল্টো। কেউ ভাবতে পারে, কঠিন একটা সত্য ঝেড়ে ফেললে জীবন সহজ হয়ে যাবে। এসব কথা উল্টো দিকটাই দেখায়। এ লেখার নিজের ভাষায় বললে, সত্য যে ভার বইছিল, এবার প্রতিটি নতুন অজুহাতকে তা বইতে হয়, আর কোনোটিই বেশি দিন টেকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Honest Question Is Not This",
+          "bn": "সৎ প্রশ্ন এই অস্বীকার নয়"
+        },
+        "p": [
+          {
+            "en": "These words have a setting. At-Tabari names the people meant as the idolaters who spoke in 50:3, and Ibn Kathir's English abridgement notes that the surah was revealed in Makkah. The verse describes what they did when the Qur'an reached them. It licenses nothing against any living person or community, and it gives no one the right to tell a confused or doubting neighbour that this verse is about them. The rule in the sayings above is best kept for testing oneself, not for sorting other people.",
+            "bn": "এ কথাগুলোর একটা প্রেক্ষাপট আছে। তাবারী বলে দেন কাদের কথা হচ্ছে: ৫০:৩ আয়াতের কথাটি যে মুশরিকরা বলেছিল, তারা। আর ইবন কাসীরের ইংরেজি সংক্ষিপ্ত রূপে আছে, সূরাটি মক্কায় নাযিল হয়েছে। কুরআন তাদের কাছে পৌঁছালে তারা কী করেছিল, আয়াতটি তারই বর্ণনা। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। দ্বিধায় বা সংশয়ে থাকা কোনো প্রতিবেশীকে 'আয়াতটা তোমাকে নিয়েই' বলার অধিকারও কাউকে দেয় না। উপরের কথাগুলোর নিয়মটি নিজেকে যাচাই করার জন্য রাখাই ভালো, অন্যদের ভাগ করার জন্য নয়।"
+          },
+          {
+            "en": "An honest question is also a different thing from this denial. Someone who asks how the dead can be raised because they want to know, and who is ready to accept an answer, has not refused a truth on its arrival. The next verse, 50:6, asks the deniers themselves whether they have not looked at the sky above them. A believer who meets a sincere questioner can answer patiently, admit what they do not know, and go with them to someone who does. Being unsure on the way to the truth is not the confusion of having left it.",
+            "bn": "তা ছাড়া সৎ প্রশ্ন আর এই অস্বীকার এক জিনিস নয়। মৃতেরা কীভাবে আবার উঠবে, কেউ যদি জানার ইচ্ছা থেকে এ প্রশ্ন করে আর উত্তর মেনে নিতে তৈরি থাকে, সে তো কাছে আসা সত্যকে ফিরিয়ে দেয়নি। পরের আয়াত ৫০:৬ খোদ অস্বীকারকারীদেরই জিজ্ঞেস করে, তারা কি মাথার উপরের আকাশের দিকে তাকিয়ে দেখেনি? আন্তরিক প্রশ্নকারীর দেখা পেলে একজন মুমিন ধৈর্য ধরে উত্তর দিতে পারেন, যা জানেন না তা স্বীকার করতে পারেন, আর যিনি জানেন তাঁর কাছে তাকে সঙ্গে নিয়ে যেতে পারেন। সত্যের দিকে যেতে যেতে দ্বিধায় থাকা এক কথা, সত্য ছেড়ে এসে বিভ্রান্ত হওয়া আরেক কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Deeds Match the Words",
+          "bn": "কথার সঙ্গে কাজের মিল"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not stop at the deniers. He gives the other half of the picture in the same sentence: whoever follows the truth and believes in it, his affair has become straight, his path has become balanced, and his deed bears out his word. On one side is a life whose parts contradict each other. On the other is a life in which the tongue and the hand say the same thing. His sentence says nothing about temperament. It ties the steadiness to what a person follows.",
+            "bn": "সা'দী অস্বীকারকারীদের কথা বলেই থামেন না। একই বাক্যে ছবির অন্য অর্ধেকটাও দেখান। যে হকের অনুসরণ করে আর তাকে সত্য বলে মানে, তার ব্যাপার সোজা হয়ে যায়, তার পথ ভারসাম্য পায়, আর তার কাজ তার কথাকে সত্য প্রমাণ করে। একদিকে এমন জীবন, যার এক অংশ আরেক অংশের উল্টো। অন্যদিকে এমন জীবন, যেখানে মুখ আর হাত একই কথা বলে। কার মেজাজ কেমন, সে কথা তিনি তোলেন না। মানুষ কিসের অনুসরণ করছে, স্থিরতাকে তিনি তার সঙ্গেই জুড়ে দেন।"
+          },
+          {
+            "en": "His last phrase gives a test that is easy to use: does what I do bear out what I say? A person may notice that they explain a missed prayer one way to a friend, another way to a parent and a third way to themselves. When the explanations keep changing, something true may have been heard and put aside. Going back is then shorter than finding a better excuse. Return to what was put aside, do the next small part of it, and ask Allah to set your affair straight.",
+            "bn": "তাঁর শেষ কথাটি থেকে নিজেকে যাচাই করার একটা সহজ প্রশ্ন পাওয়া যায়: আমার কাজ কি আমার কথাকে সত্য প্রমাণ করে? কেউ হয়তো খেয়াল করল, নামাজ ছুটে যাওয়ার কারণ সে বন্ধুকে বলে একরকম, মা-বাবাকে আরেক রকম, আর নিজেকে তৃতীয় রকম। অজুহাত যখন বারবার বদলায়, তখন হতে পারে কোনো সত্য কথা শোনা হয়েছিল, তারপর সরিয়ে রাখা হয়েছে। তখন আরও ভালো অজুহাত খোঁজার চেয়ে ফিরে যাওয়ার পথটাই ছোট। সরিয়ে রাখা সত্যটার কাছে ফিরে যান, তার পরের ছোট কাজটুকু করুন, আর আল্লাহর কাছে চান, তিনি যেন আপনার ব্যাপার সোজা করে দেন।"
+          }
+        ]
+      }
+    ]
+  },
   "50:7": {
     "sections": [
       {
