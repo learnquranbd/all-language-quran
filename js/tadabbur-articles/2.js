@@ -4587,6 +4587,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:62": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between the Blame and the Mountain",
+          "bn": "তিরস্কার আর পাহাড়ের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Inna alladhina amanu wa-lladhina hadu wa-n-nasara wa-s-sabi'in: indeed, those who believed, and those who became Jews, and the Christians, and the Sabians. The verses around this one recall scenes from the story of the Children of Israel. 2:61 closes on humiliation, poverty and the anger of Allah; 2:63 resumes with a mountain raised over their covenant. Between the two stands a single sentence that recalls no scene. It states a rule: who has a reward with his Lord.",
+            "bn": "ইন্নাল্লাযীনা আমানূ ওয়াল্লাযীনা হাদূ ওয়ান-নাসারা ওয়াস-সাবিঈন: নিশ্চয়ই যারা ঈমান এনেছে, যারা ইয়াহূদী হয়েছে, নাসারারা আর সাবিয়ীরা। আশপাশের আয়াতগুলো বনী ইসরাঈলের একেকটা ঘটনা মনে করিয়ে দেয়। ২:৬১ শেষ হয় লাঞ্ছনা, দারিদ্র্য আর আল্লাহর গজবের কথায়। ২:৬৩ আবার শুরু করে তাদের অঙ্গীকারের উপর তুলে ধরা পাহাড় দিয়ে। এ দুইয়ের মাঝখানে দাঁড়িয়ে আছে একটি বাক্য, যেখানে কোনো ঘটনা নেই। আছে শুধু একটা নিয়ম: কার প্রতিদান তার রবের কাছে আছে।"
+          },
+          {
+            "en": "Why here? As-Sa'di says that after such blame some might imagine that all of the Children of Israel fell under it, so Allah made clear, by their quality, those whom it does not touch; and since the ruling could then seem to be for them alone, He made it general for all. Ma'arif al-Qur'an hears an answer to despair: people with that record might suppose their repentance would not be accepted. Ibn Kathir hears a balance: after the punishment of those who broke the commands, the good recompense of the obedient in past nations, and so until the Hour for whoever follows the unlettered Prophet ﷺ.",
+            "bn": "কথাটা ঠিক এখানে কেন? সা'দী বলেন, এত তিরস্কারের পর কারও মনে হতে পারত, বনী ইসরাঈলের সবাই বুঝি এর ভেতরে পড়ে গেল। তাই কাদের গায়ে এ তিরস্কার লাগে না, আল্লাহ তা তাদের গুণ দিয়ে জানিয়ে দিলেন। আবার নিয়মটা শুধু তাদেরই জন্য মনে হতে পারত, তাই তিনি একে সব দলের জন্য ব্যাপক করে দিলেন। মাআরিফুল কুরআন এখানে হতাশার জবাব শোনে: এমন অতীত যাদের, তারা ভাবতে পারত তাদের তওবা আর কবুল হবে না। ইবন কাসীর শোনেন ভারসাম্য: হুকুম অমান্যকারীদের শাস্তির কথার পর এল আগের উম্মতদের অনুগত মানুষের উত্তম প্রতিদানের কথা। আর কিয়ামত পর্যন্ত যে উম্মী নবী ﷺ-এর অনুসরণ করবে, তার জন্যও তা-ই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Names and Their Roots",
+          "bn": "দুটি নাম, তাদের শিকড়"
+        },
+        "p": [
+          {
+            "en": "Hadu is a verb before it is a name. At-Tabari says it means they repented, and reports from Ibn Jurayj that the Jews were so called because of the words inna hudna ilayka, we have turned back to You (7:156). For al-Qurtubi they are named after Yahudha, the eldest son of Ya'qub (AS), the Arabs having changed the foreign dhal into dal; repentance comes second, as something that is said. Ibn Kathir offers affection or repentance as the root.",
+            "bn": "হাদূ নাম হওয়ার আগে একটি ক্রিয়া। তাবারী বলেন, এর মানে তারা তওবা করেছে। ইবন জুরাইজ থেকে তিনি বর্ণনা করেন, ইন্না হুদনা ইলাইকা, আমরা তোমারই দিকে ফিরে এসেছি (৭:১৫৬), এ কথা থেকেই ইয়াহূদীদের এ নাম। কুরতুবীর কাছে নামটা এসেছে ইয়াকুব (আঃ)-এর বড় ছেলে ইয়াহূযার নাম থেকে, আরবরা বিদেশি যাল হরফকে দাল বানিয়ে নিয়েছে। তওবার ব্যাখ্যাটা তিনি আনেন এর পরে, 'বলা হয়' বলে। ইবন কাসীরের কাছে শব্দটার মূলে আছে মমতা অথবা তওবা।"
+          },
+          {
+            "en": "For an-nasara the commentators carry several explanations. At-Tabari finds mutual support in the word, nusra, and cites lines of poetry for it. Others tie it to a place called Nasira, where, in Qatadah's report, Isa (AS) used to live. Others again point to his question, who are my helpers for Allah, in 61:14, and the disciples' answer to it. None of this decides who is rewarded. Yet these explanations hear something good at the root of both names: turning back, affection, help.",
+            "bn": "নাসারা শব্দের ব্যাখ্যা তাফসীরকারেরা কয়েকভাবে দেন। তাবারী এতে শোনেন নুসরাহ, একে অন্যকে সাহায্য করা, আর প্রমাণ হিসেবে কবিতার চরণ আনেন। কেউ কেউ নামটাকে জোড়েন নাসিরা নামের এক জায়গার সঙ্গে, কাতাদার বর্ণনায় ঈসা (আঃ) সেখানে থাকতেন। আবার কেউ দেখান ৬১:১৪ আয়াতে তাঁর প্রশ্ন, আল্লাহর পথে কে আমার সাহায্যকারী, আর হাওয়ারীদের দেওয়া জবাব। কে প্রতিদান পাবে, এর কোনোটা থেকে তার ফয়সালা হয় না। তবু এ ব্যাখ্যাগুলো দুটি নামের গোড়াতেই ভালো কিছু শোনে: ফিরে আসা, মমতা, সাহায্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word for Going Out",
+          "bn": "বেরিয়ে আসার শব্দ"
+        },
+        "p": [
+          {
+            "en": "The fourth name is also an ordinary word. At-Tabari defines the sabi' as someone who takes up a religion other than his own, and says the Arabs use it of everyone who leaves one religion for another. Al-Qurtubi adds that this is why they said of anyone who accepted Islam, he has become a Sabian. At-Tabari relays from Ibn Zayd that the idolaters said it of the Prophet ﷺ and his Companions, and Ibn Kathir's verb for it is one used of insulting nicknames.",
+            "bn": "চতুর্থ নামটা সাধারণ একটা শব্দও বটে। তাবারীর সংজ্ঞায় সাবি হলো সে, যে নিজের ধর্ম ছেড়ে অন্য ধর্ম ধরে। তিনি বলেন, এক ধর্ম ছেড়ে আরেক ধর্মে যাওয়া প্রত্যেককেই আরবরা এ নামে ডাকে। কুরতুবী যোগ করেন, এ কারণেই কেউ ইসলাম কবুল করলে আরবরা বলত, সে সাবি হয়ে গেছে। তাবারী ইবন যায়দ থেকে বর্ণনা করেন, মুশরিকরা নবী ﷺ ও তাঁর সাহাবীদেরও এ কথা বলত। ইবন কাসীর এর জন্য যে ক্রিয়া আনেন, তা মন্দ নামে ডাকার ক্রিয়া।"
+          },
+          {
+            "en": "Who the Sabians of the verse were is a separate question, and the differing reports are gathered in the article on 5:69. Here Ibn Kathir goes further than a list. The most apparent view, he says, and Allah knows best, is that of Mujahid and those who followed him, and of Wahb ibn Munabbih: a people who were not Jews, Christians, Magians or idolaters, but remained on their natural disposition with no settled religion to follow. As-Sa'di holds otherwise: the correct view, for him, is that they were among the groups of the Christians. At-Tabari states no preference here.",
+            "bn": "আয়াতের সাবিয়ীরা কারা ছিল, সেটা আলাদা প্রশ্ন। এ নিয়ে নানা বর্ণনা ৫:৬৯ আয়াতের লেখায় একসঙ্গে রাখা আছে। এখানে ইবন কাসীর শুধু তালিকা দিয়ে থামেন না। তিনি বলেন, সবচেয়ে স্পষ্ট মত, আর আল্লাহই ভালো জানেন, মুজাহিদ ও তাঁর অনুসারীদের আর ওয়াহব ইবন মুনাব্বিহের মত। অর্থাৎ তারা ইয়াহূদী, নাসারা, অগ্নিপূজক বা মুশরিক কোনোটাই ছিল না। তারা রয়ে গিয়েছিল নিজেদের ফিতরাতের উপর, অনুসরণ করার মতো কোনো নির্দিষ্ট ধর্ম তাদের ছিল না। সা'দীর মত ভিন্ন। তাঁর কাছে সঠিক কথা হলো, তারা নাসারাদেরই নানা দলের একটি। তাবারী এখানে কোনো মতকে এগিয়ে রাখেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Can a Believer Believe?",
+          "bn": "মুমিন আবার ঈমান আনবে কীভাবে?"
+        },
+        "p": [
+          {
+            "en": "The sentence opens with those who believed, then asks for whoever believes. At-Tabari puts the puzzle in a questioner's mouth: how does a believer believe? For the believer, he answers, it is not a move between religions; it is to stay firm on his faith and not exchange it. For the Jews, the Christians and the Sabians, he says, it is to affirm Muhammad ﷺ and what he brought. Whoever does so, does good, and stays unchanged until he dies has his reward.",
+            "bn": "বাক্যের শুরুতে আছে যারা ঈমান এনেছে, তারপর আবার শর্ত আসে যে ঈমান আনে। তাবারী ধাঁধাটা এক প্রশ্নকারীর মুখে তুলে দেন: মুমিন আবার ঈমান আনবে কীভাবে? তাঁর জবাব, মুমিনের বেলায় এর মানে ধর্ম বদলানো নয়। এর মানে নিজের ঈমানের উপর অটল থাকা, তা বদলে না ফেলা। আর ইয়াহূদী, নাসারা ও সাবিয়ীদের জন্য, তাঁর ভাষায়, এর মানে মুহাম্মাদ ﷺ ও তিনি যা এনেছেন তা সত্য বলে মানা। যে তা করে, নেক আমল করে, আর মৃত্যু পর্যন্ত বদলে না যায়, তার প্রতিদান তার জন্য আছে।"
+          },
+          {
+            "en": "Does the condition reach the first group at all? At-Tabari records another reading, drawn from Mujahid and as-Suddi: whoever believed refers only to those among the Jews, the Christians and the Sabians. He prefers his own first reading as closer to the apparent wording of the revelation. Allah, he reasons, did not single out some of His creation over others for reward on good deeds joined to faith, and the words whoever believed speak of all who were mentioned at the start of the verse.",
+            "bn": "শর্তটা কি আদৌ প্রথম দলের উপর পড়ে? তাবারী আরেকটা পাঠও লিখে রাখেন। মুজাহিদ ও সুদ্দীর বর্ণনা থেকে তিনি যে ব্যাখ্যা বের করেন, তাতে 'যে ঈমান এনেছে' কথাটা কেবল ইয়াহূদী, নাসারা ও সাবিয়ীদের ভেতরের লোকদের নিয়ে। তবে নিজের প্রথম ব্যাখ্যাটাই তিনি এগিয়ে রাখেন, কারণ তা আয়াতের বাহ্যিক শব্দের বেশি কাছে। তাঁর যুক্তি, ঈমানের সঙ্গে নেক আমলের প্রতিদান দিতে গিয়ে আল্লাহ তাঁর সৃষ্টির কাউকে বাদ দিয়ে কাউকে আলাদা করেননি। আর 'যে ঈমান এনেছে' কথাটা আয়াতের শুরুতে যাদের নাম এসেছে, তাদের সবাইকে নিয়ে।"
+          },
+          {
+            "en": "Others hear the opening words themselves differently. Al-Qurtubi quotes Sufyan: they are the hypocrites, believers in outward appearance, and so they are named beside the other groups. Al-Baghawi lists many views and chooses none. If the faith is real, some said, these are seekers of religion before the Prophet's ﷺ mission; others said the believers of past nations, or of this community. If the word is figurative, some said people who believed in the earlier prophets but not in him, and others the hypocrites.",
+            "bn": "অন্যরা শুরুর শব্দগুলোই ভিন্নভাবে শোনেন। কুরতুবী সুফিয়ানের কথা আনেন: এরা মুনাফিক, বাইরে থেকে দেখতে মুমিন, তাই অন্য দলগুলোর পাশে তাদের নাম এসেছে। বাগাভী অনেকগুলো মত সাজিয়ে দেন, কোনোটাকে বেছে নেন না। ঈমান কথাটা যদি আসল অর্থে হয়, তাহলে কেউ বলেছেন, এরা নবী ﷺ-এর আগমনের আগে দ্বীনের সন্ধানীরা। কেউ বলেছেন আগের উম্মতদের মুমিন, কেউ বলেছেন এ উম্মতের। আর কথাটা যদি রূপক অর্থে হয়, তাহলে কারও মতে এরা আগের নবীদের মানত কিন্তু তাঁকে মানেনি, কারও মতে এরা মুনাফিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Time Does It Speak Of?",
+          "bn": "আয়াতটি কোন সময়ের কথা বলে?"
+        },
+        "p": [
+          {
+            "en": "The commentators part most clearly over time. For as-Sa'di the ruling concerns these groups as they were, not with regard to faith in Muhammad ﷺ, because it is a report about them before he was sent. Ibn Kathir takes each age in turn: whoever followed the messenger of his time was on guidance and salvation, the followers of Musa (AS) until Isa (AS) was sent, and those of Isa until Muhammad ﷺ was sent. Al-Muyassar likewise speaks of the earlier nations before his mission, next to the believers of this community.",
+            "bn": "সবচেয়ে স্পষ্ট মতভেদটা সময় নিয়ে। সা'দীর মতে হুকুমটা এ দলগুলোর নিজ নিজ অবস্থা ধরে, মুহাম্মাদ ﷺ-এর প্রতি ঈমানের প্রসঙ্গে নয়, কারণ এ হলো তাঁকে পাঠানোর আগে তাদের অবস্থার খবর। ইবন কাসীর একেকটা যুগ ধরে এগোন। যে নিজের সময়ের রাসূলকে অনুসরণ করেছে, সে ছিল হেদায়েত আর নাজাতের পথে: মূসা (আঃ)-এর অনুসারীরা ঈসা (আঃ) আসা পর্যন্ত, ঈসার অনুসারীরা মুহাম্মাদ ﷺ আসা পর্যন্ত। মুয়াসসারও তাঁর আগমনের আগের উম্মতদের কথাই বলে, সঙ্গে রাখে এ উম্মতের মুমিনদের।"
+          },
+          {
+            "en": "At-Tabari, as seen above, reads the faith asked of the other groups as faith in the Prophet ﷺ who had now come. Ma'arif al-Qur'an reads the verse as a general principle and an invitation: whatever a person's past, full submission to Allah's commands in belief and deed is accepted, and after the Qur'an that means accepting Islam and following him. Al-Baghawi records both directions: whoever among them died a believer, or, as a possible reading, whoever believes after you, O Muhammad, until the Day of Resurrection. And al-Qurtubi notes that belief in Allah and the Last Day already contains belief in the messengers and the Books.",
+            "bn": "তাবারী, উপরে যেমন দেখা গেল, অন্য দলগুলোর কাছে চাওয়া ঈমানকে পড়েন ততদিনে এসে যাওয়া নবী ﷺ-এর প্রতি ঈমান হিসেবে। মাআরিফুল কুরআন আয়াতটিকে পড়ে সবার জন্য এক নিয়ম আর এক দাওয়াত হিসেবে। কার অতীত কেমন ছিল তা বড় কথা নয়, বিশ্বাসে ও কাজে আল্লাহর হুকুমের কাছে পুরোপুরি নত হলে তা কবুল হয়। আর কুরআন নাযিলের পর তার মানে ইসলাম গ্রহণ করা ও তাঁর অনুসরণ করা। বাগাভী দুই দিকই লিখে রাখেন: তাদের মধ্যে যে মুমিন অবস্থায় মারা গেছে, অথবা, এভাবেও পড়া যায়, হে মুহাম্মাদ, আপনার পরে কিয়ামত পর্যন্ত যে ঈমান আনবে। আর কুরতুবী বলেন, আল্লাহ ও শেষ দিনের প্রতি ঈমানের ভেতরেই রাসূল ও কিতাবের প্রতি ঈমান ধরা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read Beside Another Verse",
+          "bn": "আরেক আয়াতের পাশে রেখে পড়া"
+        },
+        "p": [
+          {
+            "en": "3:85 says that whoever desires a religion other than Islam, it will never be accepted from him. At-Tabari reports, through Ali ibn Abi Talhah, that Ibn Abbas (RA) said Allah sent it down after this verse. At-Tabari infers that Ibn Abbas held the promise here to have been made to those Jews, Christians and Sabians who did good, and then abrogated by 3:85. Al-Qurtubi also records abrogation as narrated from Ibn Abbas, and then the view of others: it is not abrogated, and it concerns those who believe in the Prophet ﷺ and stay firm.",
+            "bn": "৩:৮৫ আয়াত বলে, যে ইসলাম ছাড়া অন্য কোনো দ্বীন চায়, তার কাছ থেকে তা কখনো কবুল করা হবে না। তাবারী আলী ইবন আবী তালহার সূত্রে বর্ণনা করেন, ইবন আব্বাস (রাঃ) বলেছেন, আল্লাহ সে আয়াত নাযিল করেছেন এ আয়াতের পরে। তা থেকে তাবারী বুঝে নেন, ইবন আব্বাসের মতে এখানকার ওয়াদা ছিল নেক আমলকারী ইয়াহূদী, নাসারা ও সাবিয়ীদের জন্য, পরে ৩:৮৫ তা রহিত করে। কুরতুবীও ইবন আব্বাস থেকে রহিত হওয়ার বর্ণনা আনেন। তারপর আনেন অন্যদের মত: আয়াতটি রহিত নয়, এ তাদের নিয়ে যারা নবী ﷺ-এর প্রতি ঈমান এনে তাতে অটল থাকে।"
+          },
+          {
+            "en": "Ibn Kathir explains the same report without speaking of abrogation. It is information, in his view: after Allah sent Muhammad ﷺ, no way and no deed is accepted from anyone unless it agrees with his law, while before that every follower of a messenger in his own time was guided. Al-Muyassar ends its comment on this verse with the same statement about the time after his mission. Whether one verse abrogated the other or explained it is their difference, and it is left here as they left it.",
+            "bn": "একই বর্ণনা ইবন কাসীরও আনেন, তবে রহিত হওয়ার কথা তোলেন না। তাঁর কাছে ইবন আব্বাসের কথাটা এক খবর: আল্লাহ মুহাম্মাদ ﷺ-কে পাঠানোর পর কারও কোনো পথ বা আমল কবুল হবে না, যদি তা তাঁর শরীয়তের সঙ্গে না মেলে। এর আগে যে নিজের যুগের রাসূলের অনুসরণ করেছে, সে হেদায়েতের উপর ছিল। মুয়াসসার এ আয়াতের আলোচনা শেষ করে তাঁর আগমনের পরের সময় নিয়ে একই কথা বলে। তাহলে মতভেদটা এই: একটি আয়াত অন্যটিকে রহিত করেছে, নাকি তার ব্যাখ্যা দিয়েছে। মতভেদ তাফসীরকারদের, তাঁরা যেভাবে রেখেছেন এখানেও সেভাবেই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Seeker by the Ka'ba",
+          "bn": "কাবায় হেলান দেওয়া এক সন্ধানী"
+        },
+        "p": [
+          {
+            "en": "Two reports tie the verse to Salman al-Farisi (RA) speaking to the Prophet ﷺ about worshippers he had once lived among. At-Tabari transmits a long one from as-Suddi and a short one from Mujahid; Ibn Kathir cites as-Suddi and Ibn Abi Hatim. None of them grades these reports, so they are mentioned by topic only and nothing is built on them. Al-Qurtubi, explaining the word an-nasara, quotes two sayings of the Prophet ﷺ without naming a collection. One corresponds to Muslim 153, which the article on 5:69 quotes whole and discusses.",
+            "bn": "দুটি বর্ণনা আয়াতটিকে জুড়ে দেয় সালমান ফারসী (রাঃ)-এর সঙ্গে। একসময় যে ইবাদতকারীদের মাঝে তিনি ছিলেন, তাদের কথা তিনি নবী ﷺ-এর কাছে তুলেছিলেন। তাবারী আনেন সুদ্দীর দীর্ঘ বর্ণনা আর মুজাহিদের সংক্ষিপ্ত বর্ণনা। ইবন কাসীর উল্লেখ করেন সুদ্দী ও ইবন আবী হাতিমের বর্ণনা। কেউই এগুলোর মান জানাননি। তাই এখানে শুধু বিষয়টুকু বলা হলো, এর উপর কোনো কথা দাঁড় করানো হয়নি। কুরতুবী নাসারা শব্দের আলোচনায় নবী ﷺ-এর দুটি বাণী আনেন, কোন গ্রন্থে আছে তা বলেন না। একটি মিলে যায় সহীহ মুসলিমের ১৫৩ নম্বর হাদীসের সঙ্গে, ৫:৬৯ আয়াতের লেখায় তা পুরোটা উদ্ধৃত ও আলোচিত।"
+          },
+          {
+            "en": "Among the seekers before the mission, al-Baghawi names Zayd ibn Amr ibn Nufayl. Al-Bukhari (3828) has a narration about him, introduced with the words, and al-Layth said, and gives no grading of it. It is general, and none of the commentaries read here attaches it to this verse. It shows what such seeking could look like: a declaration about the religion of Ibrahim (AS), and a deed done at his own expense. It reads:",
+            "bn": "নবী ﷺ-এর আগমনের আগের সন্ধানীদের মধ্যে বাগাভী যায়দ ইবন আমর ইবন নুফাইলের নাম নেন। তাঁকে নিয়ে বুখারীতে (৩৮২৮) একটি বর্ণনা আছে। বুখারী সেটি শুরু করেন 'আর লাইস বলেছেন' কথাটি দিয়ে, মান নিয়ে কিছু বলেন না। বর্ণনাটি সাধারণ, এখানে পড়া কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি। এমন সন্ধান দেখতে কেমন হতে পারে, এখানে তার ছবি আছে: ইবরাহীম (আঃ)-এর দ্বীন নিয়ে মুখের ঘোষণা, আর নিজের খরচে করা একটা কাজ। বর্ণনাটি এই:"
+          },
+          {
+            "en": "Narrated Asma bint Abi Bakr: I saw Zaid bin Amr bin Nufail standing with his back against the Ka'ba and saying, \"O people of Quraish! By Allah, none amongst you is on the religion of Abraham except me.\" He used to preserve the lives of little girls: If somebody wanted to kill his daughter he would say to him, \"Do not kill her for I will feed her on your behalf.\" So he would take her, and when she grew up nicely, he would say to her father, \"Now if you want her, I will give her to you, and if you wish, I will feed her on your behalf.\"",
+            "bn": "আসমা বিনত আবী বকর (রাঃ) বর্ণনা করেন: আমি যায়দ ইবন আমর ইবন নুফাইলকে কাবার গায়ে পিঠ ঠেকিয়ে দাঁড়িয়ে বলতে দেখেছি, 'হে কুরাইশের লোকেরা! আল্লাহর কসম, আমি ছাড়া তোমাদের কেউ ইবরাহীমের দ্বীনের উপর নেই।' তিনি ছোট মেয়েদের প্রাণ বাঁচাতেন। কেউ নিজের মেয়েকে মেরে ফেলতে চাইলে তিনি তাকে বলতেন, 'ওকে মেরো না, তোমার হয়ে ওর ভরণপোষণ আমিই করব।' এরপর তিনি মেয়েটিকে নিয়ে যেতেন। সে সুন্দরভাবে বেড়ে উঠলে তার বাবাকে বলতেন, 'তুমি চাইলে এখন ওকে তোমার হাতে দিয়ে দেব, আর চাইলে তোমার হয়ে আমিই ওর ভরণপোষণ করে যাব।'"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Alone at the Condition, Together After",
+          "bn": "শর্তে একা, প্রতিদানে সবাই"
+        },
+        "p": [
+          {
+            "en": "The wording shifts in the middle. Whoever believed, amana, and did good, 'amila, are singular; then come their reward, their Lord, upon them, they. At-Tabari and al-Qurtubi answer the listener who notices: man, whoever, is a single word that can mean one person, two or many, so the verb follows its form and the pronouns its meaning. At-Tabari shows both in neighbouring verses, 10:42 with a plural verb and 10:43 with a singular. Each person meets the condition alone; the promise speaks of them all together.",
+            "bn": "আয়াতের মাঝখানে শব্দের ধরন বদলে যায়। যে ঈমান এনেছে, আমানা, আর নেক আমল করেছে, আমিলা, দুটোই একবচন। তারপর আসে তাদের প্রতিদান, তাদের রব, তাদের উপর, তারা। যে শ্রোতা এটা খেয়াল করে, তাবারী ও কুরতুবী তাকে জবাব দেন। মান, অর্থাৎ যে, শব্দটা দেখতে একটি হলেও এর মানে হতে পারে একজন, দুজন বা অনেকে। তাই ক্রিয়া চলে শব্দের চেহারা ধরে, আর সর্বনাম চলে অর্থ ধরে। তাবারী পাশাপাশি দুই আয়াতে দুটোই দেখান: ১০:৪২-এ ক্রিয়া বহুবচন, ১০:৪৩-এ একবচন। শর্তের সামনে প্রত্যেকে দাঁড়ায় একা, আর ওয়াদা কথা বলে সবাইকে একসঙ্গে নিয়ে।"
+          },
+          {
+            "en": "Theirs is their reward, with their Lord: at-Tabari explains it as the reward of their righteous deeds. 5:69 lacks this phrase, but 2:112, 2:262, 2:274 and 2:277 each join a reward with the Lord to the same closing promise, for those who submit and do good, who spend without hurting, who spend by night and day, who believe, pray and give zakat. On that close Ibn Kathir recalls 10:62, the friends of Allah, and 41:30, the angels' words to those who stood firm. Al-Baghawi divides it: no fear on them in this world, no grief in the Hereafter.",
+            "bn": "তাদের প্রতিদান তাদের রবের কাছে। তাবারীর ব্যাখ্যায় এ হলো তাদের নেক আমলের সওয়াব। ৫:৬৯-এ এ কথাটুকু নেই। কিন্তু ২:১১২, ২:২৬২, ২:২৭৪ ও ২:২৭৭ প্রতিটিতেই রবের কাছে প্রতিদানের সঙ্গে আছে একই সমাপ্তি। সেখানে কথা হচ্ছে তাদের নিয়ে, যারা আল্লাহর কাছে নত হয়ে সৎকাজ করে, যারা দান করে কষ্ট দেয় না, যারা রাতে ও দিনে দান করে, যারা ঈমান আনে, নামায পড়ে ও যাকাত দেয়। এ সমাপ্তির কাছে ইবন কাসীর মনে করান ১০:৬২, আল্লাহর বন্ধুদের কথা, আর ৪১:৩০, অটল মানুষদের প্রতি ফেরেশতাদের কথা। বাগাভী ভাগ করেন এভাবে: দুনিয়ায় তাদের উপর ভয় নেই, আখিরাতে দুঃখ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Staying, Not Only Starting",
+          "bn": "শুধু শুরু নয়, টিকে থাকা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse names communities in order to state a promise and its condition, and the commentators differ over whom and which time it means. It describes what it describes and licenses nothing against any living person or community: no contempt, no harm, no injustice. Nor does it hand a reader the verdict on a neighbour. 22:17 names the same groups, with others beside them, and says that Allah will judge between them on the Day of Resurrection.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নানা সম্প্রদায়ের নাম নিয়েছে একটি ওয়াদা আর তার শর্ত জানাতে। কাদের কথা, কোন সময়ের কথা, তা নিয়ে তাফসীরকারদের মত ভিন্ন। আয়াত যা বর্ণনা করে, তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এ দেয় না: তাচ্ছিল্যের নয়, ক্ষতির নয়, বেইনসাফির নয়। প্রতিবেশীর উপর রায় দেওয়ার ভারও পাঠকের হাতে তুলে দেয় না। এই একই দলগুলোর নাম ২২:১৭ আয়াতেও আছে, সঙ্গে আরও কয়েকটি। সেখানে বলা হয়েছে, কিয়ামতের দিন আল্লাহই তাদের মধ্যে ফয়সালা করবেন।"
+          },
+          {
+            "en": "What the verse leaves in my hands is my own part. For someone who already believes, at-Tabari's gloss was staying firm and not exchanging it, until death. Al-Baghawi says the truth of faith is in what a person dies upon. So a name received at birth is not the measure, and neither is a good beginning. Which practice did I start well and let slip? What would I do today if I remembered that its reward is kept with my Lord? Begin with the smallest of these, and keep it tomorrow.",
+            "bn": "আয়াত আমার হাতে রেখে যায় আমার নিজের অংশটুকু। যে আগে থেকেই মুমিন, তার জন্য তাবারীর ব্যাখ্যা ছিল অটল থাকা, মৃত্যু পর্যন্ত ঈমান বদলে না ফেলা। বাগাভী বলেন, ঈমানের আসল পরিচয় মানুষ কোন অবস্থায় মারা যায় তাতে। তাই জন্মসূত্রে পাওয়া নাম মাপকাঠি নয়, সুন্দর একটা শুরুও নয়। কোন আমলটা ভালোভাবে শুরু করে পরে ঢিলে দিয়েছি? প্রতিদান আমার রবের কাছে রাখা আছে, এ কথা মনে থাকলে আজ আমি কী করতাম? সবচেয়ে ছোটটা দিয়ে শুরু করুন, আর কালও সেটা ধরে রাখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "2:63": {
     "sections": [
       {

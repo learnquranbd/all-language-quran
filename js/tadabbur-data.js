@@ -58713,6 +58713,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Blame pushed from hand to hand hides nothing from Allah; if you know the truth about a wrong, say it before an innocent person has to carry it.",
     "lessonBn": "দায় এ হাত থেকে ও হাতে ঠেলে আল্লাহর কাছে কিছুই লুকানো যায় না। কোনো অন্যায়ের সত্যটা জানা থাকলে নির্দোষ কারও ঘাড়ে চাপার আগেই তা বলে দিন।"
+  },
+  "2:62": {
+    "reflectionEn": "Four names stand in a row: those who believed, those who became Jews, the Christians, the Sabians. My own name comes first, and for a moment I relax. Then the sentence goes on, and one condition follows the names: belief in Allah, belief in the Last Day, and righteous work. Being first on the list did not excuse me from the question. What is promised is gentle: a reward kept with their Lord, no fear over them, no grief. What lies in anyone else's heart, and how it ends, is with Allah. What is mine is smaller and nearer. Did my belief show today, in anything I did? And will I still be holding it when I am called back?",
+    "reflectionBn": "পরপর চারটি নাম: যারা ঈমান এনেছে, যারা ইয়াহূদী হয়েছে, নাসারারা, সাবিয়ীরা। আমার নিজের নামটা সবার আগে, তাই একমুহূর্ত নিশ্চিন্ত লাগে। কিন্তু বাক্য সেখানে থামে না। নামগুলোর পরে আসে একটাই শর্ত: আল্লাহর প্রতি ঈমান, শেষ দিনের প্রতি ঈমান, আর নেক আমল। তালিকার শুরুতে আছি বলে প্রশ্নটা থেকে আমি রেহাই পাইনি। ওয়াদাটা বড় কোমল: তাদের প্রতিদান রাখা আছে তাদের রবের কাছে, তাদের কোনো ভয় নেই, দুঃখও নেই। অন্যের অন্তরে কী আছে, কার শেষটা কেমন হবে, সে খবর আল্লাহর কাছে। আমার ভাগের কাজটা ছোট, আর অনেক কাছের। আজ আমার কোনো কাজে কি আমার ঈমান দেখা গেছে? আর যেদিন ফিরে যাওয়ার ডাক আসবে, সেদিনও কি আমি একে ধরে থাকব?",
+    "pointsEn": [
+      "If the name I was given at birth were set aside, what in this week would still show that I believe in Allah and the Last Day?",
+      "Which good habit did I begin well and then quietly let go, and how can I take it up again today?",
+      "When I speak of people of another faith, am I fair to them, and do I leave their reckoning to Allah?",
+      "Which decision in front of me would change if I remembered that its reward is kept with my Lord?",
+      "Which fear about tomorrow, or grief about yesterday, do I most need to bring to this promise?"
+    ],
+    "pointsBn": [
+      "জন্মের সময় পাওয়া নামটা সরিয়ে রাখলে, এ সপ্তাহের কোন কাজটা তখনো বলে দেবে যে আমি আল্লাহ ও শেষ দিনে ঈমান রাখি?",
+      "কোন ভালো অভ্যাসটা সুন্দরভাবে শুরু করে পরে চুপচাপ ছেড়ে দিয়েছি? আজ সেটা আবার ধরব কীভাবে?",
+      "অন্য ধর্মের মানুষদের কথা বলার সময় আমি কি ইনসাফ রাখি, আর তাদের হিসাব কি আল্লাহর হাতে ছেড়ে দিই?",
+      "সামনে থাকা কোন সিদ্ধান্তটা বদলে যেত, যদি মনে রাখতাম এর প্রতিদান আমার রবের কাছে রাখা আছে?",
+      "আগামীর কোন ভয়, কিংবা ফেলে আসা দিনের কোন দুঃখ নিয়ে এই ওয়াদার কাছে আমার সবচেয়ে বেশি আসা দরকার?"
+    ],
+    "lessonEn": "A name on a list is not the condition: believe in Allah and the Last Day, do what is right, and stay with it until you meet your Lord.",
+    "lessonBn": "তালিকায় নাম থাকাই শর্ত নয়। আল্লাহ ও শেষ দিনে ঈমান রাখুন, নেক আমল করুন, আর রবের সঙ্গে দেখা হওয়া পর্যন্ত এর উপর অটল থাকুন।"
   }
 };
 
