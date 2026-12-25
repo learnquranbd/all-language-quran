@@ -8147,6 +8147,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:115": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Charge Given Long Before",
+          "bn": "বহু আগে দেওয়া এক নির্দেশ"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad 'ahidna ila Adama min qablu fa-nasiya wa-lam najid lahu 'azma: and We had given a charge to Adam before, but he forgot, and We did not find in him 'azm. The verse has eleven Arabic words, and the commentators spend most of their effort on three: the charge, the forgetting and the 'azm. The first is the simplest. At-Tabari, as-Sa'di and the Muyassar explain 'ahidna as wassayna, We enjoined. Ma'arif al-Qur'an takes it as commanding or enjoining, and Ibn 'Atiyya, whom al-Qurtubi quotes, also reads the 'ahd here as an instruction.",
+            "bn": "ওয়ালাকাদ ‘আহিদনা ইলা আদামা মিন কাবলু ফানাসিয়া ওয়ালাম নাজিদ লাহু ‘আযমা: আমি এর আগে আদমকে নির্দেশ দিয়েছিলাম, কিন্তু তিনি ভুলে গেলেন, আর আমি তাঁর মধ্যে ‘আযম পাইনি। আরবিতে আয়াতটিতে আছে ১১টি শব্দ। তাফসীরকারদের আলোচনার বেশির ভাগ ঘোরে তিনটি শব্দ ঘিরে: নির্দেশ, ভুলে যাওয়া আর ‘আযম। প্রথমটা সবচেয়ে সহজ। তাবারী, সা'দী ও মুয়াসসার ‘আহিদনা-র মানে বলেন ওয়াসসাইনা, আমি তাকিদ দিয়ে নির্দেশ দিয়েছিলাম। মাআরিফুল কুরআনও একে আদেশ বা তাকিদ অর্থে নেয়। কুরতুবী ইবন আতিয়্যার যে কথা উদ্ধৃত করেন, সেখানেও ‘আহদ মানে ওসিয়ত, অর্থাৎ নির্দেশ।"
+          },
+          {
+            "en": "What was the charge? Al-Baghawi says Allah commanded Adam (AS), and revealed to him, that he should not eat from the tree. At-Tabari finds it in the words of 20:117, that Iblis was an enemy to him and to his wife, and Ibn Zayd reads on through the verses after it. The Muyassar joins the two: leave the tree, and know who your enemy is. The scene itself, the tree, the whisper and the leaves, belongs to the reflections on 2:35 to 2:39, 20:117, 20:120 and 20:121.",
+            "bn": "নির্দেশটা কী ছিল? বাগাভী বলেন, আল্লাহ আদম (আঃ)-কে আদেশ করেছিলেন এবং ওহী করেছিলেন যেন তিনি গাছটি থেকে না খান। তাবারী নির্দেশটা খুঁজে পান ২০:১১৭ আয়াতের কথায়: ইবলিস তাঁর ও তাঁর স্ত্রীর শত্রু। ইবন যাইদ সেখান থেকে পরের আয়াতগুলোও পড়ে যান। মুয়াসসার দুটি কথাকে এক করে: গাছটি ছেড়ে থাকো, আর জেনে রাখো শত্রু কে। গাছ, কুমন্ত্রণা আর পাতার সেই দৃশ্য আছে ২:৩৫ থেকে ২:৩৯, ২০:১১৭, ২০:১২০ ও ২০:১২১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Before what, though? The verse leaves min qablu, before, without an object. At-Tabari and al-Baghawi supply before these people, the ones to whom the Qur'an's warnings were addressed in 20:113, and Ma'arif likewise says long before the time of the Prophet ﷺ. Al-Qurtubi and the Muyassar supply before he ate from the tree. On the first reading the phrase tells how old the story is; on the second, that the word reached him first and the test came afterwards.",
+            "bn": "কিন্তু কীসের আগে? মিন কাবলু মানে 'এর আগে', আয়াত খুলে বলেনি কীসের আগে। তাবারী ও বাগাভীর মতে, এই লোকদের আগে, অর্থাৎ ২০:১১৩ আয়াতে কুরআনের সতর্কবাণী যাদের শোনানো হয়েছে। মাআরিফের কথাও সেদিকেই যায়: নবী ﷺ-এর যুগের বহু আগে। কুরতুবী ও মুয়াসসারের মতে, গাছ থেকে খাওয়ার আগে। প্রথম অর্থে কথাটা বলে কাহিনিটা কত পুরোনো। দ্বিতীয় অর্থে বলে, আগে তাঁর কাছে কথা পৌঁছেছে, পরীক্ষা এসেছে পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Adam Is Named Here",
+          "bn": "এখানে আদম (আঃ)-এর কথা কেন"
+        },
+        "p": [
+          {
+            "en": "The surah has been speaking of the Last Day and of the Qur'an, and then it speaks of Adam (AS). Why here? Al-Qurtubi first gives this answer: the aim is to console the Prophet ﷺ. If these people break the covenant, Adam too was given a charge and he forgot; that the children of Adam give in to Shaytan is an old matter. He relates this from al-Qushayri and says at-Tabari held the same. Al-Baghawi's wording is close: they broke the covenant, and to Adam too We gave a charge, and he forgot.",
+            "bn": "সূরাটি এতক্ষণ বলছিল শেষ দিনের কথা, কুরআনের কথা। তারপর এল আদম (আঃ)-এর কথা। এখানে কেন? কুরতুবী প্রথমে এই জবাব দেন: উদ্দেশ্য নবী ﷺ-কে সান্ত্বনা দেওয়া। এই লোকেরা যদি অঙ্গীকার ভাঙে, তবে আদমকেও তো নির্দেশ দেওয়া হয়েছিল, তিনি ভুলে গিয়েছিলেন। আদম সন্তানের শয়তানের কথায় সায় দেওয়া পুরোনো ব্যাপার। কথাটা তিনি আনেন কুশাইরী থেকে, আর বলেন তাবারীর মতও তা-ই। বাগাভীর ভাষ্যও কাছাকাছি: তারা অঙ্গীকার ভেঙেছে, আর আদমকেও আমি নির্দেশ দিয়েছিলাম, তিনি ভুলে গেলেন।"
+          },
+          {
+            "en": "On this reading the verse speaks to someone reciting warnings before people who turn away, and tells him that a charge slipping from human hands did not begin with his listeners. The people meant are those who heard the Prophet ﷺ in his own day and broke their word. The verse describes them and licenses nothing against any person or community living now.",
+            "bn": "এই ব্যাখ্যায় আয়াতটি কথা বলে এমন একজনের সঙ্গে, যিনি সতর্কবাণী শোনাচ্ছেন আর শ্রোতারা মুখ ফিরিয়ে নিচ্ছে। আয়াত তাঁকে জানায়, মানুষের হাত থেকে নির্দেশ ফসকে যাওয়া এই শ্রোতাদের দিয়ে শুরু হয়নি। এখানে উদ্দেশ্য সেই লোকেরা, যারা নবী ﷺ-এর যুগে তাঁর মুখে শুনেও কথা ভেঙেছিল। আয়াত তাদের বর্ণনা দেয়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার বা বলার অনুমতি এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Objection for Adam's Honour",
+          "bn": "আদম (আঃ)-এর সম্মানের পক্ষে আপত্তি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi does not leave that answer unchallenged. He quotes Ibn 'Atiyya: this interpretation is weak. That Adam (AS) should be an example of deniers who reject Allah is, in his words, nothing at all, and the comparison takes something away from him. The objection belongs beside the first view wherever that view is told. The one named here is a prophet, and the word the verse uses is that he forgot. It does not say that he denied.",
+            "bn": "কুরতুবী এ জবাবকে বিনা আপত্তিতে ছেড়ে দেন না। তিনি ইবন আতিয়্যার কথা উদ্ধৃত করেন: এ ব্যাখ্যা দুর্বল। আল্লাহকে অস্বীকারকারীদের দৃষ্টান্ত হবেন আদম (আঃ), তাঁর ভাষায় এ কোনো কথাই নয়। এমন তুলনায় তাঁর মর্যাদা খাটো হয়। প্রথম মতটা যেখানেই বলা হবে, পাশে এই আপত্তিও থাকা উচিত। এখানে যাঁর নাম এসেছে তিনি একজন নবী। আয়াতের শব্দ হলো তিনি ভুলে গেলেন। তিনি অস্বীকার করেছেন, এমন কথা আয়াতে নেই।"
+          },
+          {
+            "en": "Ibn 'Atiyya offers two other accounts. Either a new story simply begins here, with no tie to what came before, or it is tied to 20:114: Muhammad ﷺ had been charged not to hasten with the Qur'an, so he was shown a prophet before him who was given a charge and forgot, to make the caution stronger. Ma'arif looks back to 20:99, where Allah relates to the Prophet ﷺ news of what has passed; the first of those stories, it says, and in some ways the most instructive, is Adam's. These answers stand here side by side.",
+            "bn": "ইবন আতিয়্যা নিজে আরও দুটি পথ দেখান। হয় এখানে নতুন একটা কাহিনি শুরু হয়েছে, আগের কথার সঙ্গে যার যোগ নেই। নয়তো এর যোগ ২০:১১৪-এর সঙ্গে। সেখানে মুহাম্মদ ﷺ-কে বলা হয়েছিল কুরআন নিয়ে তাড়াহুড়ো না করতে। তাই তাঁর সামনে আনা হলো আগের এক নবীকে, যাঁকে নির্দেশ দেওয়া হয়েছিল আর তিনি ভুলে গিয়েছিলেন। এতে সতর্কতা আরও জোরালো হয়। মাআরিফ তাকায় আরও পেছনে, ২০:৯৯-এর দিকে। সেখানে আল্লাহ নবী ﷺ-কে বলেন, তিনি তাঁকে অতীতের সংবাদ শোনান। মাআরিফের মতে সেসব কাহিনির প্রথমটি, আর কোনো কোনো দিক থেকে সবচেয়ে শিক্ষণীয়টি, আদম (আঃ)-এর। জবাবগুলো এখানে পাশাপাশিই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left Aside, or Slipped Away",
+          "bn": "ছেড়ে দেওয়া, না মন থেকে সরা"
+        },
+        "p": [
+          {
+            "en": "Fa-nasiya: the everyday sense is that he forgot, yet al-Qurtubi says most commentators read it here as he left it, that is, he left the command and the charge. At-Tabari gives this as his own reading, with Ibn 'Abbas (RA) through 'Ali ibn Abi Talha and Mujahid behind it. Ibn Kathir names Mujahid and al-Hasan for it. Al-Qurtubi points to 9:67 for the same use of the verb. Only the usage is shared; that verse speaks of other people entirely.",
+            "bn": "ফানাসিয়া: সাধারণ অর্থ 'তিনি ভুলে গেলেন'। তবু কুরতুবী বলেন, বেশির ভাগ তাফসীরকার এখানে এর মানে করেন 'তিনি ছেড়ে দিলেন', অর্থাৎ আদেশ ও নির্দেশ ছেড়ে দিলেন। তাবারী এটাকেই নিজের ব্যাখ্যা হিসেবে দেন। তাঁর পেছনে আছেন মুজাহিদ, আর আলী ইবন আবি তালহার সূত্রে ইবন আব্বাস (রাঃ)। ইবন কাসীর এ মতে মুজাহিদ ও আল-হাসানের নাম নেন। ক্রিয়াটির একই ব্যবহার দেখাতে কুরতুবী ৯:৬৭ আয়াতের কথা তোলেন। মিল শুধু শব্দের ব্যবহারে, ওই আয়াত একেবারে অন্য মানুষদের নিয়ে।"
+          },
+          {
+            "en": "Others keep the plain sense. Al-Qurtubi relays from Ibn 'Abbas (RA) that the word here comes from inattention and forgetting, and that the human being, insan, is named from it because he was given a charge and forgot; the reflection on 20:120 has that saying. Ibn Zayd says he forgot what Allah had charged him with in this matter, after reciting the warning about the enemy. So Ibn 'Abbas (RA) stands on both sides, through different reports, and neither side can claim him alone.",
+            "bn": "অন্যরা সাধারণ অর্থেই থাকেন। কুরতুবী ইবন আব্বাস (রাঃ) থেকে আনেন, শব্দটি এখানে এসেছে বেখেয়াল হওয়া ও ভুলে যাওয়ার অর্থে। মানুষের 'ইনসান' নামও এখান থেকেই, কারণ তাকে নির্দেশ দেওয়া হয়েছিল আর সে ভুলে গিয়েছিল। কথাটা ২০:১২০-এর আলোচনায় আছে। ইবন যাইদ শত্রু সম্পর্কে সতর্কবাণীটুকু তিলাওয়াত করে বলেন, এ বিষয়ে আল্লাহ তাঁকে যে নির্দেশ দিয়েছিলেন তিনি তা ভুলে গেলেন। তাই ইবন আব্বাস (রাঃ) আছেন দুই দিকেই, আলাদা আলাদা বর্ণনায়। কোনো পক্ষ তাঁকে একা নিজের বলে দাবি করতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Is Forgetting Answered For?",
+          "bn": "ভুলে যাওয়ারও কি জবাবদিহি আছে?"
+        },
+        "p": [
+          {
+            "en": "The two readings meet at a question. If he truly forgot, why did leaving the Garden follow? Ibn 'Atiyya answers by closing the second reading: real absent-mindedness is not possible here, since no penalty attaches to one who forgets. Al-Baghawi raises the question himself and keeps the reading open. It may be, he says, that Adam (AS) forgot the command, and that forgetting had not yet been lifted from people at that time as it has been lifted from us. Or, as some said, he forgot the penalty and took the ban for one of mere discouragement.",
+            "bn": "দুই ব্যাখ্যা এসে মেলে একটা প্রশ্নে। তিনি যদি সত্যিই ভুলে গিয়ে থাকেন, তবে এরপর জান্নাত ছাড়তে হলো কেন? ইবন আতিয়্যা দ্বিতীয় ব্যাখ্যার পথই বন্ধ করে দেন: এখানে সত্যিকারের বেখেয়াল হওয়া সম্ভব নয়, কারণ যে ভুলে যায় তার উপর শাস্তি আসে না। বাগাভী নিজেই প্রশ্নটা তোলেন, তবে পথ খোলা রাখেন। তাঁর কথায়, হতে পারে আদম (আঃ) আদেশটা ভুলে গিয়েছিলেন, আর ভুলে যাওয়ার দায় তখনো মানুষের উপর থেকে তোলা হয়নি, যেমন আমাদের উপর থেকে তোলা হয়েছে। কারও কারও মতে, তিনি শাস্তির কথাটা ভুলে গিয়েছিলেন আর ভেবেছিলেন নিষেধটা কেবল অপছন্দ বোঝানোর জন্য।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an comes at it from another side. Forgetting, it says, is beyond a person's control and is no sin; it cites 2:286 and a report on error and forgetfulness, whose wording and chain are discussed at 16:106. Yet there are means that keep a person from forgetting, and the prophets, who stand high in Allah's favour, carry a special responsibility to use them. It was in view of that high position, Ma'arif says, that Adam (AS) was admonished, though forgetting cannot be counted a sin.",
+            "bn": "মাআরিফুল কুরআন আসে আরেক দিক থেকে। তার কথায়, ভুলে যাওয়া মানুষের সাধ্যের বাইরে, তাই তা গুনাহ নয়। প্রমাণ হিসেবে আনে ২:২৮৬ আয়াত, আর ভুল ও বিস্মৃতি নিয়ে একটি বর্ণনা। সেটির ভাষ্য আর সনদের কথা আছে ১৬:১০৬-এর আলোচনায়। তবে ভুলে যাওয়া ঠেকানোর উপায়ও আছে। আল্লাহর কাছে নবীদের মর্যাদা উঁচু, তাই সেসব উপায় কাজে লাগানোর বিশেষ দায়িত্ব তাঁদের। মাআরিফের কথায়, ভুলে যাওয়াকে গুনাহ ধরা যায় না, তবু ওই উঁচু মর্যাদার বিবেচনাতেই আদম (আঃ)-কে সতর্ক করা হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Patience, Keeping, or Resolve",
+          "bn": "সবর, হেফাজত, নাকি সংকল্প"
+        },
+        "p": [
+          {
+            "en": "Then the last clause: wa-lam najid lahu 'azma. At-Tabari sets out two early answers on what 'azm means here. One is patience: Qatada's gloss is sabr, and al-Baghawi has al-Hasan explain it as patience over what he had been forbidden. The other is hifz, keeping: 'Atiyya says keeping what he was commanded, Ibn 'Abbas (RA) is reported with the same, and Ibn Zayd describes 'azm as guarding what Allah ordered to be guarded and holding fast to it. Al-Qurtubi adds an-Nahhas on the language: a person of 'azm has patience and steadiness in guarding himself from sins.",
+            "bn": "এবার শেষ অংশ: ওয়ালাম নাজিদ লাহু ‘আযমা। এখানে ‘আযম মানে কী, তা নিয়ে তাবারী প্রথম যুগের দুটি জবাব সাজান। একটি সবর। কাতাদার ব্যাখ্যা এটাই, আর বাগাভীর বর্ণনায় আল-হাসান বলেন, যা থেকে তাঁকে নিষেধ করা হয়েছিল তার বেলায় সবর। অন্যটি হিফয, অর্থাৎ হেফাজত করা। আতিয়্যা বলেন, যা আদেশ করা হয়েছিল তা ধরে রাখা। ইবন আব্বাস (রাঃ) থেকেও একই কথা বর্ণিত। ইবন যাইদের কাছে ‘আযম মানে আল্লাহ যা হেফাজত করতে বলেছেন তা পাহারা দেওয়া আর আঁকড়ে থাকা। কুরতুবী ভাষার দিক থেকে নাহহাসের কথা যোগ করেন: কারও ‘আযম আছে মানে তার সবর আছে, গুনাহ থেকে নিজেকে বাঁচানোয় সে অটল।"
+          },
+          {
+            "en": "A third answer is resolve. Al-Qurtubi gives ad-Dahhak's gloss, firmness in a matter; al-Baghawi has Ibn Qutayba's, a settled judgement, and himself defines 'azm as settling the self upon doing something. The fourth turns the clause in Adam's favour. According to Ibn Kaysan, in al-Qurtubi, what was not found in him was israr, insistence. Read so, the words are a defence. Al-Qushayri, al-Qurtubi adds, thought the first explanation nearer to the sense of the wording.",
+            "bn": "তৃতীয় জবাব সংকল্প। কুরতুবী দাহহাকের ব্যাখ্যা দেন: কোনো ব্যাপারে দৃঢ়তা। বাগাভী আনেন ইবন কুতাইবার কথা, স্থির করা সিদ্ধান্ত। আর নিজে ‘আযমের সংজ্ঞা দেন: কোনো কাজ করার জন্য মনকে বসিয়ে নেওয়া। চতুর্থ জবাবে বাক্যটা ঘুরে যায় আদম (আঃ)-এর পক্ষে। কুরতুবীর উদ্ধৃতিতে ইবন কাইসান বলেন, তাঁর মধ্যে যা পাওয়া যায়নি তা হলো ইসরার, মানে জিদ ধরে থাকা। এভাবে পড়লে কথাটা তাঁর পক্ষে সাফাই। কুরতুবী এরপর জানান, কুশাইরীর চোখে প্রথম ব্যাখ্যাটাই কথার অর্থের বেশি কাছে।"
+          },
+          {
+            "en": "At-Tabari then looks beneath the answers for the root. 'Azm, he says, is the heart's settling on a thing: a man has 'azm for something when his heart is fixed on it and he intends it. Keeping a thing belongs to that settling, and so does patience over it. So the early answers are not rivals for him; one word holds them both, and no explanation says it better than the word Allah chose.",
+            "bn": "এরপর তাবারী জবাবগুলোর নিচে শিকড়টা খোঁজেন। তাঁর মতে ‘আযমের মূল অর্থ কোনো কিছুর উপর অন্তর স্থির হওয়া। কারও অন্তর যখন একটা কাজে গেঁথে যায় আর সে তা করার নিয়ত করে, তখনই বলা হয় সে ‘আযম করেছে। কোনো কিছু হেফাজত করা অন্তরের এই স্থিরতারই অংশ, তার উপর সবর করাও তা-ই। তাই প্রথম যুগের জবাব দুটি তাঁর কাছে পরস্পরের প্রতিদ্বন্দ্বী নয়, এক শব্দেই দুটো ধরা আছে। আল্লাহ যে শব্দ বেছে নিয়েছেন, তার চেয়ে ভালো কোনো ব্যাখ্যাও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Abu Umama's Pair of Scales",
+          "bn": "আবু উমামার দাঁড়িপাল্লা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, al-Baghawi and al-Qurtubi all carry one more saying under this clause, and it guards against a wrong conclusion. It is from Abu Umama al-Bahili (RA). In at-Tabari's wording: suppose the forbearance of all the children of Adam, from the day Allah created Adam until the Hour, were gathered in one pan of a balance, and Adam's own forbearance placed in the other: his would outweigh theirs. And Allah, he goes on, has said, We did not find in him 'azm. These are a Companion's words, not the Prophet's ﷺ. He does not explain the pairing. He sets the praise and the verse side by side and stops.",
+            "bn": "এ অংশের নিচে তাবারী, বাগাভী ও কুরতুবী তিনজনই আরেকটি কথা আনেন, যা ভুল সিদ্ধান্ত থেকে বাঁচায়। কথাটা আবু উমামা আল-বাহিলী (রাঃ)-এর। তাবারীর ভাষ্যে: ধরুন, আল্লাহ যেদিন আদমকে সৃষ্টি করেছেন সেদিন থেকে কিয়ামত পর্যন্ত সব আদম সন্তানের সহনশীলতা জড়ো করে রাখা হলো দাঁড়িপাল্লার এক পাশে, আর অন্য পাশে রাখা হলো শুধু আদম (আঃ)-এর সহনশীলতা। তাঁর পাল্লাই ভারী হবে। তারপর তিনি বলেন, আর আল্লাহ বলেছেন, আমি তাঁর মধ্যে ‘আযম পাইনি। এ একজন সাহাবীর কথা, নবী ﷺ-এর নয়। দুটো কথা কেন পাশাপাশি রাখলেন, তিনি তা খুলে বলেননি। প্রশংসা আর আয়াত পাশাপাশি রেখেই থেমে গেছেন।"
+          },
+          {
+            "en": "Whoever reads this verse and feels larger than Adam (AS) has that balance to answer. The verse also entered another discussion: who are the messengers of firm resolve in 46:35? Al-Qurtubi reports that some left Adam (AS) out on the strength of this verse, while the greater number held that all the messengers are people of resolve; the reflection on 46:35 has the names and the arguments. Ma'arif, commenting on this very verse, counts Adam (AS) among the prophets whom Allah endowed with constancy and determination.",
+            "bn": "এ আয়াত পড়ে কেউ যদি নিজেকে আদম (আঃ)-এর চেয়ে বড় ভাবে, তাকে আগে ওই দাঁড়িপাল্লার জবাব দিতে হবে। আয়াতটি আরেক আলোচনাতেও এসেছে: ৪৬:৩৫-এ দৃঢ় সংকল্পের রাসূল বলতে কারা? কুরতুবী জানান, কেউ কেউ এ আয়াতের ভিত্তিতে আদম (আঃ)-কে তালিকার বাইরে রেখেছেন, আর বেশির ভাগের মতে সব রাসূলই দৃঢ় সংকল্পের অধিকারী। নাম আর যুক্তিগুলো আছে ৪৬:৩৫-এর আলোচনায়। মাআরিফ ঠিক এই আয়াতের ব্যাখ্যাতেই আদম (আঃ)-কে সেই নবীদের মধ্যে গোনে, যাঁদের আল্লাহ অবিচলতা ও দৃঢ়তা দিয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Accepted, and He Resolved",
+          "bn": "মেনে নিয়েছিলেন, সংকল্পও করেছিলেন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di tells the verse as a sequence. Allah gave Adam (AS) a charge to carry out; he took it upon himself, yielded and submitted to it, and resolved to carry it out. Even so he forgot what he had been commanded, and his firm resolve came undone. In this telling the resolve was real before it gave way. Ma'arif says much the same: he was fully determined to comply with the commands of Allah, but the scheming of Shaytan weakened his resolve, and unmindfulness made him lose his grip on it.",
+            "bn": "সা'দী আয়াতটি বলেন ধাপে ধাপে। আল্লাহ আদম (আঃ)-কে পালন করার মতো একটা নির্দেশ দিলেন। তিনি তা নিজের উপর নিলেন, মাথা পেতে মানলেন, আর পালন করার সংকল্পও করলেন। তারপরও তিনি আদেশটা ভুলে গেলেন, তাঁর পাকা সংকল্পের বাঁধন খুলে গেল। এ বর্ণনায় সংকল্পটা ছিল সত্যিকারের, আলগা হয়েছে পরে। মাআরিফের কথাও প্রায় একই: আল্লাহর হুকুম মানতে তিনি পুরোপুরি দৃঢ় ছিলেন। কিন্তু শয়তানের চক্রান্ত তাঁর সংকল্পকে দুর্বল করে দেয়, আর বেখেয়ালে তা তাঁর মুঠো থেকে ফসকে যায়।"
+          },
+          {
+            "en": "Ibn 'Atiyya's definition, in al-Qurtubi, fits beside this: 'azm is going through with what one holds, whatever the matter may be. On his account intention and 'azm are two different things, and Adam (AS) did hold that he would not eat from the tree. A person can mean a thing sincerely in the morning and still need something more when the whisper comes. What fills the gap is what the others named: patience, keeping, and remembering who the enemy is.",
+            "bn": "কুরতুবীর উদ্ধৃতিতে ইবন আতিয়্যার সংজ্ঞাটা এর পাশে মানায়: বিষয় যা-ই হোক, মনে যা স্থির আছে তা শেষ পর্যন্ত করে যাওয়াই ‘আযম। এ হিসাবে নিয়ত আর ‘আযম আলাদা দুটি জিনিস। গাছ থেকে খাবেন না, আদম (আঃ)-এর মনে এটাই স্থির ছিল। সকালে কেউ মন থেকেই একটা কাজের নিয়ত করতে পারে, তবু কুমন্ত্রণা এলে তার আরও কিছু লাগে। সেই ফাঁকটা ভরে অন্যদের বলা জিনিসগুলো: সবর, হেফাজত আর শত্রু কে তা মনে রাখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taking After Their Father",
+          "bn": "সন্তান যখন বাবার মতো"
+        },
+        "p": [
+          {
+            "en": "The verb of charging in this verse is used again in 36:60, where all the children of Adam are asked whether Allah did not enjoin upon them not to worship Shaytan, their clear enemy. That charge, against the same enemy, is addressed to the whole family. The commentaries read here bring no hadith about this verse that they show to be sound. Nothing in the verse lays blame on Hawwa', whom it does not mention, and nothing in it invites anyone to speak of Adam (AS) below the honour Allah gave him.",
+            "bn": "এ আয়াতের নির্দেশ দেওয়ার ক্রিয়াটি আবার এসেছে ৩৬:৬০ আয়াতে। সেখানে সব আদম সন্তানকে জিজ্ঞেস করা হয়, আল্লাহ কি তাদের নির্দেশ দেননি যে শয়তানের ইবাদত করো না, সে তোমাদের প্রকাশ্য শত্রু? একই শত্রুর ব্যাপারে ওই নির্দেশ গোটা পরিবারের জন্য। এখানে পড়া তাফসীরগুলো এ আয়াত নিয়ে এমন কোনো হাদীস আনে না, যা তারা সহীহ বলে দেখিয়েছে। আয়াতে হাওয়ার উল্লেখই নেই, তাঁর উপর দোষ চাপানোর মতো কিছুও নেই। আর আল্লাহ আদম (আঃ)-কে যে সম্মান দিয়েছেন, তার নিচে নেমে তাঁর কথা বলার সুযোগও এ আয়াত কাউকে দেয় না।"
+          },
+          {
+            "en": "As-Sa'di does not stop at the forgetting. Adam (AS), he writes, became a lesson for his offspring, and their natures became like his: Adam forgot, and his offspring forgot. Then he turns to what came next. Adam (AS) hurried to repent, confessed, and was forgiven; and whoever resembles his father has done no wrong. The likeness is offered in both halves. A child of Adam who forgets has taken after his father, and so has whoever hurries back. 20:122 completes the picture: his Lord chose him, turned to him and guided him.",
+            "bn": "সা'দী ভুলে যাওয়াতেই থামেন না। তিনি লেখেন, আদম (আঃ) তাঁর বংশধরদের জন্য শিক্ষা হয়ে রইলেন, আর তাদের স্বভাবও হলো তাঁর স্বভাবের মতো: আদম ভুলে গেলেন, তাঁর বংশধররাও ভুলে গেল। তারপর তিনি বলেন এর পরের কথা। আদম (আঃ) দেরি না করে তওবা করলেন, স্বীকার করে নিলেন, আর ক্ষমা পেলেন। যে তার বাবার মতো হয়, সে তো কোনো অন্যায় করেনি। মিলটা দুই দিকেই। যে আদম সন্তান ভুলে যায় সে বাবার মতো, যে ছুটে ফিরে আসে সেও বাবার মতো। ২০:১২২ ছবিটা পূর্ণ করে: তাঁর রব তাঁকে বেছে নিলেন, তাঁর তওবা কবুল করলেন, তাঁকে পথ দেখালেন।"
+          }
+        ]
+      }
+    ]
+  },
   "20:117": {
     "sections": [
       {

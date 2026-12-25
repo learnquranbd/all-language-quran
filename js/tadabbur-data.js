@@ -63213,6 +63213,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Promise only what is right and what you mean to keep. Once you give your word in Allah's name, honour it, because the other person trusted you on account of that name.",
     "lessonBn": "যা ঠিক আর যা রাখার ইচ্ছা আছে, শুধু সেই কথাই দিন। আল্লাহর নামে কথা দিলে তা রাখুন, কারণ সেই নামের ভরসাতেই মানুষটা আপনাকে বিশ্বাস করেছে।"
+  },
+  "20:115": {
+    "reflectionEn": "Allah gave our father Adam (AS) a charge, and this verse tells what followed in a few quiet words: he forgot, and We did not find in him firm resolve. We know such forgetting from the inside. We take up a promise gladly, and we mean it. Then days pass, another voice speaks, and our hold loosens at no moment we could point to. The verse does not seat us as judges over the first of us. It turns us to our own charge and how we keep it. He hurried back to his Lord and was forgiven, and that too belongs to the family. Which promise of mine has gone quiet lately, and what would it take to pick it up again today?",
+    "reflectionBn": "আল্লাহ আমাদের পিতা আদম (আঃ)-কে একটা নির্দেশ দিয়েছিলেন। তারপর কী হলো, আয়াতটি তা বলে অল্প কটি শান্ত শব্দে: তিনি ভুলে গেলেন, আর আমি তাঁর মধ্যে দৃঢ় সংকল্প পাইনি। এমন ভুলে যাওয়া আমাদের খুব চেনা। আমরা খুশি মনেই কথা দিই, মন থেকেই দিই। তারপর দিন যায়, অন্য একটা কণ্ঠ কানে আসে, আর মুঠো কখন আলগা হয়ে গেল টেরও পাই না। আয়াতটি মানবজাতির প্রথম মানুষটির বিচারক বানিয়ে আমাদের বসায় না। সে আমাদের ফেরায় নিজের দায়িত্বের দিকে, আমরা তা কীভাবে রাখছি সেই প্রশ্নের দিকে। তিনি দেরি না করে রবের কাছে ফিরেছিলেন, ক্ষমাও পেয়েছিলেন। সেটাও এ পরিবারেরই উত্তরাধিকার। আমার কোন কথাটা ইদানীং চুপ হয়ে গেছে? আজই সেটা আবার হাতে তুলে নিতে কী লাগবে?",
+    "pointsEn": [
+      "Which charge from Allah did I once accept with my whole heart, and have since let slip from my mind?",
+      "What do I use to keep myself from forgetting: a fixed time, a written line, a friend who will ask me?",
+      "When my resolve last gave way, was it shaken all at once, or had it been loosening for weeks?",
+      "Do I tell the story of Adam (AS) as the story of a father I honour, or as something I would never have done?",
+      "After I forget, how long does it usually take me to come back and say so to my Lord?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোন নির্দেশ একদিন পুরো মন দিয়ে মেনে নিয়েছিলাম, অথচ এখন তা মন থেকে সরে গেছে?",
+      "ভুলে যাওয়া ঠেকাতে আমি কী কাজে লাগাই: বাঁধা একটা সময়, লিখে রাখা একটা লাইন, নাকি এমন কোনো বন্ধু যে আমাকে জিজ্ঞেস করবে?",
+      "শেষবার আমার সংকল্প যখন টলে গেল, তা কি হঠাৎ এক ধাক্কায়, নাকি কয়েক সপ্তাহ ধরেই আলগা হচ্ছিল?",
+      "আদম (আঃ)-এর কাহিনি আমি কি এক সম্মানিত পিতার কাহিনি হিসেবে বলি, নাকি এমনভাবে বলি যেন আমি হলে কখনো এমন করতাম না?",
+      "ভুলে যাওয়ার পর রবের কাছে ফিরে এসে তা স্বীকার করতে আমার সাধারণত কত দিন লাগে?"
+    ],
+    "lessonEn": "A good intention still needs guarding: keep before your eyes what Allah has charged you with, and when you forget, hurry back to Him as your father Adam (AS) did.",
+    "lessonBn": "নিয়ত ভালো হলেও তা পাহারা দিতে হয়। আল্লাহ যে দায়িত্ব দিয়েছেন তা চোখের সামনে রাখুন, আর ভুলে গেলে পিতা আদম (আঃ)-এর মতো দেরি না করে তাঁর কাছে ফিরে আসুন।"
   }
 };
 
