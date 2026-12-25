@@ -63233,6 +63233,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A good intention still needs guarding: keep before your eyes what Allah has charged you with, and when you forget, hurry back to Him as your father Adam (AS) did.",
     "lessonBn": "নিয়ত ভালো হলেও তা পাহারা দিতে হয়। আল্লাহ যে দায়িত্ব দিয়েছেন তা চোখের সামনে রাখুন, আর ভুলে গেলে পিতা আদম (আঃ)-এর মতো দেরি না করে তাঁর কাছে ফিরে আসুন।"
+  },
+  "24:29": {
+    "reflectionEn": "Some doors ask me to stop. A home where people live is not mine to walk into, even when nobody answers. Then Allah names another kind of place: one that nobody lives in, where I have some rightful use. A shelter by the road. A hall built for whoever needs it. There, He says, no blame is on me. The One who taught me to wait also tells me where I need not wait. But the verse does not end at the door. It ends with what I show and what I hide. No host may be there to ask why I came, and no one may see how I leave the place. He knows. The entry is allowed; what I came in for is still mine to answer.",
+    "reflectionBn": "কিছু দরজা আমাকে থামতে বলে। যে ঘরে মানুষ বাস করে, সাড়া না পেলেও সেখানে ঢুকে পড়ার হক আমার নেই। এরপর আল্লাহ আরেক রকম জায়গার কথা বলেন: সেখানে কেউ বাস করে না, অথচ আমার কোনো বৈধ প্রয়োজন আছে। পথের ধারের আশ্রয়, কিংবা সবার কাজে লাগার জন্য বানানো কোনো ঘর। সেখানে ঢুকলে, তিনি বলছেন, আমার কোনো গুনাহ নেই। যিনি আমাকে অপেক্ষা করতে শিখিয়েছেন, কোথায় অপেক্ষা লাগবে না তা-ও তিনিই জানিয়ে দিলেন। তবে আয়াতটি দরজায় এসে শেষ হয় না। শেষ হয় আমি যা দেখাই আর যা লুকাই, তার কথা দিয়ে। কেন এলাম, তা জিজ্ঞেস করার মতো কেউ হয়তো সেখানে নেই। জায়গাটা কী অবস্থায় রেখে গেলাম, তা-ও হয়তো কেউ দেখে না। তিনি জানেন। ঢোকার অনুমতি আছে, কিন্তু কেন ঢুকলাম, সে জবাব আমাকেই দিতে হবে।",
+    "pointsEn": [
+      "When I use a place that belongs to everyone, do I leave it as I would want to find it?",
+      "Where have I treated an empty room, desk or house as open to me, only because no one was there to object?",
+      "Is there an ease Allah has given that I refuse, as if making things harder were the same as being careful?",
+      "What was my real reason for the last place I went, and would I be content to have it known?",
+      "Who could use a shelter, a seat or a resting place that I am able to help provide?"
+    ],
+    "pointsBn": [
+      "যে জায়গা সবার, তা ব্যবহার করে আমি কি এমন অবস্থায় রেখে আসি, যেমনটা নিজে গিয়ে পেতে চাইতাম?",
+      "আপত্তি করার কেউ ছিল না বলেই কোন ফাঁকা ঘর, টেবিল বা বাড়িকে আমি নিজের জন্য খোলা ধরে নিয়েছি?",
+      "আল্লাহর দেওয়া কোনো সহজতা কি আমি ফিরিয়ে দিচ্ছি, যেন নিজের উপর কঠিন করাটাই সাবধান থাকা?",
+      "শেষ যেখানে গিয়েছিলাম, যাওয়ার আসল কারণটা কী ছিল? সেটা জানাজানি হলে কি আমার আপত্তি থাকত না?",
+      "একটু আশ্রয়, বসার জায়গা বা বিশ্রামের ব্যবস্থা কার দরকার, যা জোগাতে আমি হাত লাগাতে পারি?"
+    ],
+    "lessonEn": "Go in freely where Allah has lifted the blame, hold back where a home belongs to others, and keep an honest reason in both, for He knows what you hide.",
+    "lessonBn": "আল্লাহ যেখানে বাধা তুলে নিয়েছেন সেখানে নিশ্চিন্তে যান, যে ঘর অন্যের সেখানে থেমে যান, আর দুই জায়গাতেই উদ্দেশ্য সৎ রাখুন। আপনি যা লুকান, তিনি তা জানেন।"
   }
 };
 

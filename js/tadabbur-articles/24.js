@@ -2091,6 +2091,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "24:29": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Third Word About Doors",
+          "bn": "দরজা নিয়ে তৃতীয় কথা"
+        },
+        "p": [
+          {
+            "en": "Two verses have just spoken about doors. The first, 24:27, told believers not to enter homes that are not theirs until they have sought leave and greeted. The second, 24:28, told them to stay out when they find no one there, until leave is given. Now comes a third sentence, and it opens with ease: laysa 'alaykum junahun, there is no blame on you. It allows entering buyutan ghayra maskunatin, houses that are not lived in, where there is mata', something of use, for you.",
+            "bn": "আগের দুটি আয়াতও দরজা নিয়েই। প্রথমটি, ২৪:২৭, বলেছে: অন্যের ঘরে ঢুকবেন না, যতক্ষণ না অনুমতি চান আর সালাম দেন। দ্বিতীয়টি, ২৪:২৮, বলেছে: ভেতরে কাউকে না পেলেও ঢুকবেন না, যতক্ষণ না অনুমতি মেলে। এবার তৃতীয় কথা, আর তার শুরুটাই সহজ করে দেওয়া দিয়ে: লাইসা আলাইকুম জুনাহুন, তোমাদের কোনো গুনাহ নেই। কোথায় ঢুকলে? বুয়ূতান গাইরা মাসকূনাতিন, এমন ঘরে, যেখানে কেউ বাস করে না, আর যেখানে তোমাদের জন্য আছে মাতা', অর্থাৎ কাজে লাগার মতো কিছু।"
+          },
+          {
+            "en": "At-Tabari explains junah as sin and constraint: there is none on people who enter houses without a resident bi-ghayri isti'dhan, without asking leave. The verse does not spell out those last words; he and al-Baghawi both supply them. As-Sa'di draws out the other side of the sentence. If blame is lifted here, he says, that shows that entering the houses mentioned before without leave is forbidden and carries blame.",
+            "bn": "তাবারী জুনাহ শব্দের অর্থ করেন গুনাহ ও বাধা। যে ঘরে কোনো বাসিন্দা নেই, সেখানে বিগাইরি ইস্তিআযান, মানে অনুমতি না চেয়ে ঢুকলে মানুষের উপর এর কোনোটাই নেই। 'অনুমতি না চেয়ে' কথাটা আয়াতে সরাসরি নেই, তাবারী ও বাগাভী দুজনেই তা যোগ করে অর্থ খুলে দেন। সা'দী দেখান বাক্যটির উল্টো পিঠ। এখানে গুনাহ তুলে নেওয়া হলো মানেই বোঝা গেল, আগে বলা ঘরগুলোতে বিনা অনুমতিতে ঢোকা হারাম, তাতে গুনাহ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Empty House Is Not Enough",
+          "bn": "ঘর খালি হলেই হলো না"
+        },
+        "p": [
+          {
+            "en": "It would be easy to take this as a rule about any empty building. The verse just before it closes that reading. In 24:28 the visitor also finds no one inside, and still he may not enter until leave is given. Ibn Kathir explains that verse as a matter of other people's property, which its owner may open or keep closed as he wishes. An owner who has gone out is still the owner. So the word to weigh here is maskuna, lived in.",
+            "bn": "মনে হতে পারে, যেকোনো খালি বাড়ির জন্যই বুঝি এ বিধান। ঠিক আগের আয়াতটিই সে পথ বন্ধ করে দেয়। ২৪:২৮ আয়াতেও আগন্তুক ভেতরে কাউকে পায় না, তবু অনুমতি না মেলা পর্যন্ত তার ঢোকা চলে না। ইবন কাসীর সেখানে বলেন, ব্যাপারটা অন্যের মালিকানার। মালিক চাইলে অনুমতি দেবেন, না চাইলে দেবেন না। মালিক বাইরে গেলেও ঘরটা তাঁরই থাকে। তাই এখানে আসল শব্দ হলো মাসকূনা, যেখানে মানুষ বাস করে।"
+          },
+          {
+            "en": "At-Tabari marks these houses by two things they lack: residents, and known owners. The Muyassar puts it by purpose: houses not set aside for particular people to live in but for the use of whoever needs them, such as those given in charity for travellers on the road. Ibn Kathir gives a closer example, the house made ready for a guest. If the guest has some use there and was given leave the first time, he says, that is enough.",
+            "bn": "তাবারী এসব ঘর চেনান দুটি জিনিসের অভাব দিয়ে: বাসিন্দা নেই, জানাশোনা কোনো মালিকও নেই। মুয়াসসার চেনায় উদ্দেশ্য দিয়ে: ঘরগুলো নির্দিষ্ট কারও থাকার জন্য নয়, যার দরকার তার কাজে লাগার জন্য, যেমন পথের মুসাফিরদের জন্য সদকা করা ঘর। ইবন কাসীর আরও কাছের একটি উদাহরণ দেন, মেহমানের জন্য তৈরি রাখা ঘর। সেখানে মেহমানের কোনো প্রয়োজন থাকলে আর প্রথমবার তাকে অনুমতি দেওয়া হয়ে থাকলে, তাঁর কথায়, সেটুকুই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Inn, Ruin, Shop or Tent",
+          "bn": "সরাইখানা, ভাঙা ঘর, দোকান, তাঁবু"
+        },
+        "p": [
+          {
+            "en": "Which houses did the verse first have in view? Several early voices say the inns on the roads. At-Tabari reports this from Muhammad ibn al-Hanafiyya, from Qatadah, who calls them inns for people on journeys, and from Mujahid, who speaks of houses where travellers stop and no one lives. Mujahid also recalls a custom: on the Madinah road people used to leave pack-saddles and goods in houses with nobody in them, and it was made lawful for them to go in without asking.",
+            "bn": "আয়াতটি প্রথমত কোন ঘরের কথা বলছে? প্রথম যুগের কয়েকজনের মতে, পথের সরাইখানা। তাবারী এ কথা বর্ণনা করেন মুহাম্মাদ ইবনুল হানাফিয়্যা থেকে। কাতাদা থেকেও করেন, যিনি বলেন এগুলো সফরকারীদের সরাইখানা। আর মুজাহিদ থেকে, যাঁর কথায় এসব ঘরে মুসাফিররা নামে, কিন্তু কেউ বাস করে না। মুজাহিদ একটি রেওয়াজের কথাও বলেন। মদিনার পথে লোকে জনশূন্য কিছু ঘরে উটের পালান আর মালপত্র রেখে যেত। বিনা অনুমতিতে সেখানে ঢোকা তাদের জন্য হালাল করা হলো।"
+          },
+          {
+            "en": "Others point elsewhere. Ad-Dahhak speaks of houses that have no people of their own, on the roads and in ruins, where a traveller shelters in winter and summer. 'Ata' says ruins. Ibn Zayd and ash-Sha'bi say the shops of the markets. A second report from Ibn al-Hanafiyya names the houses of Makkah. Ibn Kathir relays through Malik, from Zayd ibn Aslam, that they are tents of hair.",
+            "bn": "অন্যদের মত আলাদা। দাহহাক বলেন, যেসব ঘরের নিজস্ব কোনো বাসিন্দা নেই, পথের ধারের আর ভাঙাচোরা ঘর, শীতে-গ্রীষ্মে মুসাফির যেখানে মাথা গোঁজে। আতা বলেন, পরিত্যক্ত ভাঙা ঘর। ইবন যায়দ ও শা'বী বলেন, বাজারের দোকান। ইবনুল হানাফিয়্যা থেকে আরেকটি বর্ণনায় আছে মক্কার ঘরবাড়ির কথা। আর ইবন কাসীর মালিকের সূত্রে যায়দ ইবন আসলাম থেকে আনেন, এগুলো পশমের তাঁবু।"
+          },
+          {
+            "en": "At-Tabari declines to pick a single place. Allah's words are general, he says, and take in every house without a resident in which we have some use. He sees no ground for singling out some of these over others: a house built by the road for passers-by, or a ruin whose people are gone. Al-Baghawi records the same breadth as the last view on his list, with no name attached. One item, though, at-Tabari leaves outside, and it is the shop.",
+            "bn": "তাবারী কোনো একটি জায়গা বেছে নিতে রাজি নন। তাঁর কথায়, আল্লাহ এখানে ব্যাপকভাবে বলেছেন। বাসিন্দা নেই অথচ আমাদের কোনো প্রয়োজন আছে, এমন প্রতিটি ঘর এর মধ্যে পড়ে। কিছু ঘরকে আলাদা করে বাকিগুলো বাদ দেওয়ার কোনো কারণ তিনি দেখেন না। পথচারীদের জন্য পথে বানানো ঘর হোক, কিংবা যার বাসিন্দারা হারিয়ে গেছে এমন ভাঙা ঘর। বাগাভী তাঁর তালিকার শেষে একই রকম ব্যাপক মত আনেন, কারও নাম ছাড়া। তবে একটি জিনিস তাবারী বাইরে রাখেন, আর তা হলো দোকান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Does an Open Shop Say Come",
+          "bn": "খোলা দোকান কি ডাকছে?"
+        },
+        "p": [
+          {
+            "en": "Ibn Zayd reads the verse as the traders' houses, the shops in the markets: people may enter them without asking, and the mata' in them is goods for everyone. Ash-Sha'bi, in al-Qurtubi, gives the reason. The traders brought their wares, set them out there and said to people, come. Ibrahim an-Nakha'i holds, in al-Baghawi, that market shops need no leave. Yet al-Baghawi adds that Ibn Sirin, on reaching a shop in the market, would say, 'Peace be upon you, may I enter?' and then go in.",
+            "bn": "ইবন যায়দের মতে এখানে ব্যবসায়ীদের ঘর, মানে বাজারের দোকান বোঝানো হয়েছে। সেখানে অনুমতি না চেয়েই ঢোকা যায়, আর ভেতরের মাতা' হলো সব মানুষের জন্য রাখা পণ্য। কুরতুবীর উদ্ধৃতিতে শা'বী কারণটা বলেন: ব্যবসায়ীরা মাল এনে সেখানে সাজিয়েছে, তারপর লোকজনকে ডেকেছে, এসো। বাগাভীর বর্ণনায় ইবরাহীম নাখায়ীর মত, বাজারের দোকানে অনুমতি লাগে না। আবার বাগাভীই জানান, ইবন সীরীন বাজারের দোকানে এলে বলতেন, 'আসসালামু আলাইকুম, ভেতরে আসব?' তারপর ঢুকতেন।"
+          },
+          {
+            "en": "At-Tabari answers at length. No one, he says, may enter the traders' houses without the leave of their owners. Someone may suppose that a trader who opens his shop and sits down for customers has thereby given leave; at-Tabari disagrees, for no one enters another's property without its owner's leave, unless driven by need or allowed by some cause. But if a trader is known to mean his open door as leave, whoever enters has entered by leave after all. A shop is also an occupied place, so for him the verse is not about it.",
+            "bn": "তাবারী এর জবাব দেন বিস্তারিত। তাঁর কথায়, মালিকের অনুমতি ছাড়া ব্যবসায়ীর ঘরে কেউ ঢুকতে পারে না। কেউ ভাবতে পারে, দোকান খুলে খদ্দেরের জন্য বসা মানেই তো অনুমতি দেওয়া। তাবারী তা মানেন না। একান্ত প্রয়োজন বা ঢোকার কোনো বৈধ কারণ না থাকলে অন্যের সম্পত্তিতে মালিকের অনুমতি ছাড়া ঢোকা যায় না। তবে কোনো ব্যবসায়ী দরজা খোলা রাখাকে অনুমতি হিসেবেই ধরেন বলে জানা থাকলে, যে ঢুকল সে অনুমতি নিয়েই ঢুকল। তা ছাড়া দোকান তো জনশূন্যও নয়। তাই তাঁর মতে এ আয়াত দোকান নিয়ে নয়।"
+          },
+          {
+            "en": "Ibn al-'Arabi, quoted by al-Qurtubi, also turns the shop reading away. The market houses, he says, are closed off because of people's property; by consensus they are not open to everyone who wishes to go in, and their owners are there to keep people back. So the commentaries stay divided: some hear an invitation in the open shop, others still ask for the owner's leave. Both are set down here as their holders gave them, not as a ruling for the reader.",
+            "bn": "কুরতুবীর উদ্ধৃতিতে ইবনুল আরাবীও দোকানের ব্যাখ্যাটি ফিরিয়ে দেন। তাঁর কথায়, বাজারের ঘরগুলোতে মানুষের মাল থাকে বলেই সেখানে ঢোকায় বাধা আছে। যে কেউ চাইলেই ঢুকতে পারবে, এমন নয়, আর এ ব্যাপারে সবাই একমত। মালিকেরা সেখানে থাকেনই লোক ঠেকানোর জন্য। কাজেই এ কিতাবগুলোতে দুটি মত পাশাপাশি আছে। এক পক্ষ খোলা দোকানে ডাক শোনে, অন্য পক্ষ তবু মালিকের অনুমতি চায়। যাঁর যে মত, এখানে তা-ই তুলে ধরা হলো, পাঠকের জন্য ফতোয়া হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Goods, or Any Good Use",
+          "bn": "মালপত্র, নাকি যেকোনো উপকার"
+        },
+        "p": [
+          {
+            "en": "The verse adds a condition: fiha mata'un lakum, in them is mata' for you. Mujahid's report uses the word for goods left in such houses. Al-Qurtubi brings a wider sense from Jabir ibn Zayd. Mata' here does not mean baggage, he says, but any other need: a place where people stop by night or day, a ruin entered to relieve oneself, a house one goes to look at. Every benefit of this world is mata'. An-Nahhas called this a good explanation, in agreement with the language.",
+            "bn": "আয়াতে একটি শর্ত আছে: ফীহা মাতাউল লাকুম, সেখানে তোমাদের মাতা' আছে। মুজাহিদের বর্ণনায় শব্দটি এসেছে এসব ঘরে রেখে যাওয়া মালপত্র বোঝাতে। কুরতুবী জাবির ইবন যায়দ থেকে আনেন আরও প্রশস্ত অর্থ। তিনি বলেন, এখানে মাতা' মানে সফরের সামান নয়, এর বাইরের যেকোনো প্রয়োজন। রাতে বা দিনে নামার জায়গা, হাজত সারতে ঢোকা ভাঙা ঘর, কিংবা দেখতে যাওয়া কোনো বাড়ি। দুনিয়ার সব উপকারই মাতা'। নাহহাসের মতে ব্যাখ্যাটি সুন্দর, আর ভাষার সঙ্গেও মেলে।"
+          },
+          {
+            "en": "Al-Baghawi likewise glosses the word as benefit, and beside Qatadah's inns he spells it out: stopping there, sheltering one's goods, keeping off the heat and the cold. 'Ata' takes it as relieving oneself in the ruins. Ibn al-'Arabi preferred the sense that covers every use, and he pictured it. The student enters the school to seek knowledge, the lodger enters the inn, the customer enters the shop to buy, and each place is approached in its own way, by its own door.",
+            "bn": "বাগাভীও শব্দটির অর্থ করেন উপকার। কাতাদার সরাইখানার কথায় তিনি তা খুলে বলেন: সেখানে নামা, মালপত্র রাখা, গরম আর ঠান্ডা থেকে বাঁচা। আতার মতে এর অর্থ ভাঙা ঘরে হাজত সারা। ইবনুল আরাবী পছন্দ করেন সেই অর্থ, যা সব রকম উপকারকে ধরে, আর তার একটা ছবিও আঁকেন। ছাত্র মাদরাসায় ঢোকে ইলমের খোঁজে, মুসাফির ঢোকে সরাইখানায় থাকতে, খদ্দের দোকানে ঢোকে কিনতে। প্রতিটি জায়গায় যেতে হয় তার নিজের নিয়মে, নিজের দরজা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Excepted, or a Separate Rule",
+          "bn": "ব্যতিক্রম, নাকি আলাদা বিধান"
+        },
+        "p": [
+          {
+            "en": "How does this verse stand to 24:27? At-Tabari reports through Ibn Jurayj that Ibn 'Abbas (RA) recited the command not to enter other people's houses and said that it was then abrogated and an exception made, in the words of this verse. At-Tabari reports the same from 'Ikrimah, and Ibn Kathir adds al-Hasan al-Basri. On this view the first command reached every house that is not one's own, and this verse then took some of them out of it.",
+            "bn": "২৪:২৭ আয়াতের সঙ্গে এ আয়াতের সম্পর্ক কী? তাবারী ইবন জুরাইজের সূত্রে ইবন আব্বাস (রাঃ)-এর কথা আনেন। তিনি অন্যের ঘরে না ঢোকার হুকুমটি পড়লেন, তারপর বললেন, এরপর তা মানসূখ হয়েছে আর এ আয়াতের কথা দিয়ে ব্যতিক্রম করা হয়েছে। তাবারী ইকরিমা থেকেও একই কথা আনেন, ইবন কাসীর যোগ করেন হাসান বসরীর নাম। এ মতে প্রথম হুকুমটি নিজের ঘর ছাড়া সব ঘরকেই ধরেছিল, পরে এ আয়াত কিছু ঘরকে তা থেকে বের করে আনল।"
+          },
+          {
+            "en": "At-Tabari himself disagrees. Nothing in this verse, he says, shows that it is an exception to the other. The first is Allah's ruling on houses that have residents and owners; the second is His ruling on houses with no residents and no known owners. Each speaks of something other than what its companion speaks of, and a thing is excepted only from its own kind.",
+            "bn": "তাবারী নিজে এ মতের সঙ্গে একমত নন। তাঁর কথায়, এ আয়াত যে আগেরটির ব্যতিক্রম, এমন কোনো ইঙ্গিত এর মধ্যে নেই। প্রথমটি সেই ঘর নিয়ে আল্লাহর বিধান, যার বাসিন্দা আর মালিক আছে। দ্বিতীয়টি সেই ঘর নিয়ে, যার বাসিন্দা নেই, জানাশোনা মালিকও নেই। দুটির বিষয়ই আলাদা, আর ব্যতিক্রম তো হয় কেবল একই জাতের জিনিস থেকে।"
+          },
+          {
+            "en": "As-Sa'di describes the link in his own way, as one of the Qur'an's wonderful precautions. The words 'do not enter houses other than your own' are general and cover every house a person does not own. So Allah brought out of them the houses that are not his, that hold his mata' and have no one living in them, and He dropped the blame for entering these. The commentators differ over how the verses are joined, but none of these views opens a lived-in home to someone who has not asked.",
+            "bn": "সা'দী সম্পর্কটা বোঝান নিজের মতো করে। তাঁর চোখে এ হলো কুরআনের বিস্ময়কর সতর্কতার একটি। 'নিজের ঘর ছাড়া অন্য ঘরে ঢুকো না' কথাটি ব্যাপক, মানুষ যে ঘরের মালিক নয় তার সবই এতে পড়ে। তাই আল্লাহ সেখান থেকে বের করে আনলেন এমন ঘর, যা তার নয়, অথচ সেখানে তার মাতা' আছে আর কেউ বাস করে না। সেখানে ঢোকার গুনাহ তিনি তুলে নিলেন। আয়াতগুলো কীভাবে জোড়া, তা নিয়ে তাফসীরকারদের মত আলাদা। কিন্তু যে অনুমতি চায়নি, তার জন্য বসতঘর এর কোনো মতই খুলে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Reason Falls Away",
+          "bn": "কারণ সরে গেলে বিধানও সরে"
+        },
+        "p": [
+          {
+            "en": "Why is leave not needed here? Al-Qurtubi answers from the purpose of asking. It exists for fear of uncovering what is private, and when the cause goes, the ruling goes with it. Al-Baghawi gives the same reason beside the unnamed view that all unlived-in houses are meant: asking came so that no one looks upon what should stay covered, and where that is not feared a person may go in. The hadith that ties asking leave to sight is quoted in the reflection on 24:27.",
+            "bn": "এখানে অনুমতি লাগে না কেন? কুরতুবী উত্তর খোঁজেন অনুমতি চাওয়ার উদ্দেশ্যে। এ বিধান এসেছে মানুষের আড়াল খুলে যাওয়ার ভয় থেকে, আর কারণ না থাকলে বিধানও থাকে না। যে মতে সব জনশূন্য ঘরই উদ্দেশ্য, বাগাভী তার পাশে একই কারণ লেখেন। অনুমতি চাওয়া এসেছে যাতে ঢেকে রাখার জিনিসে কারও চোখ না পড়ে। সে ভয় যেখানে নেই, সেখানে ঢোকা যায়। অনুমতি চাওয়াকে দৃষ্টির সঙ্গে যে হাদিস জুড়ে দেয়, তা উদ্ধৃত আছে ২৪:২৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "At-Tabari sets out two purposes. Leave is sought to put the person inside at ease beforehand, so that no one bursts in on what he would not like to be seen, or it is sought so that an owner or resident may grant it. Where there is no owner whose leave is needed, and no resident to greet and set at ease, asking has no meaning. The Muyassar adds a plainer point: in such places, having to ask would be a hardship.",
+            "bn": "তাবারী দুটি উদ্দেশ্যের কথা বলেন। অনুমতি চাওয়া হয় ভেতরের মানুষকে আগে থেকে স্বস্তি দেওয়ার জন্য, যাতে সে যা দেখাতে চায় না তার উপর কেউ হুট করে এসে না পড়ে। অথবা চাওয়া হয় যাতে মালিক বা বাসিন্দা অনুমতি দিতে পারেন। যেখানে অনুমতি নেওয়ার মতো মালিক নেই, সালাম দিয়ে স্বস্তি দেওয়ার মতো বাসিন্দাও নেই, সেখানে অনুমতি চাওয়ার কোনো মানে হয় না। মুয়াসসার আরও সোজা একটি কথা যোগ করে: এমন জায়গায় অনুমতি চাইতে হলে তা কষ্টকর হতো।"
+          },
+          {
+            "en": "On the occasion of the verse, two of the commentaries read here carry a report. Al-Qurtubi's, introduced only by 'it is reported', concerns people who carried the asking of leave very far. The one in Ma'arif al-Qur'an, taken from Mazhari on the authority of Ibn Abi Hatim, concerns the halting places of travelling traders. Neither is graded there, so each is mentioned by its topic only and nothing is built on it. No commentary read here attaches a sound hadith to this verse itself.",
+            "bn": "নাজিলের উপলক্ষ নিয়ে এখানে পড়া দুটি তাফসীরে একটি করে বর্ণনা আছে। কুরতুবী তাঁরটি আনেন শুধু 'বর্ণিত আছে' বলে। তার বিষয় এমন কিছু মানুষ, যাঁরা অনুমতি চাওয়াকে অনেক দূর পর্যন্ত নিয়ে গিয়েছিলেন। মাআরিফুল কুরআনেরটি মাযহারীর বরাতে ইবন আবী হাতিম থেকে নেওয়া, তার বিষয় সফররত ব্যবসায়ীদের পথের বিশ্রামস্থল। সেখানে কোনোটিরই মান বলা নেই, তাই এখানে শুধু বিষয়টুকু উল্লেখ করা হলো, এগুলোর উপর কিছু দাঁড় করানো হলো না। এখানে পড়া কোনো তাফসীরই খোদ এ আয়াতের সঙ্গে কোনো সহীহ হাদিস জুড়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shared Places and Their Limits",
+          "bn": "সবার জায়গা, তবু সীমা আছে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an carries the verse to places built for common use, among them inns, mosques, schools, hospitals, railway stations and airports. It adds that whatever conditions their owners or managers set for entry must be kept, and that rooms reserved there for staff do not count as uninhabited houses and are not entered without permission.",
+            "bn": "মাআরিফুল কুরআন আয়াতটিকে নিয়ে যায় সবার ব্যবহারের জন্য বানানো জায়গায়: মুসাফিরখানা, মসজিদ, মাদরাসা, হাসপাতাল, রেলস্টেশন, বিমানবন্দর। সেখানে এ-ও আছে যে মালিক বা কর্তৃপক্ষ ঢোকার যে শর্ত দেয় তা মানতে হবে, আর কর্মীদের জন্য আলাদা রাখা কামরা জনশূন্য ঘরের মধ্যে পড়ে না, সেখানে বিনা অনুমতিতে ঢোকা যায় না।"
+          },
+          {
+            "en": "The verse should not be stretched past its words. It speaks of places where no one lives and where a person has a rightful use. It gives no licence to enter, occupy or take anything from a home whose people are away, displaced or unable to defend it, and it licenses nothing against any living person or community.",
+            "bn": "আয়াতের কথাকে তার শব্দের চেয়ে দূরে টেনে নেওয়া ঠিক নয়। এখানে বলা হচ্ছে এমন জায়গার কথা, যেখানে কেউ বাস করে না আর মানুষের বৈধ প্রয়োজন আছে। যে ঘরের মানুষ বাইরে গেছে, উচ্ছেদ হয়েছে বা ঘর রক্ষা করতে পারছে না, সেখানে ঢোকার, দখল করার বা কিছু নেওয়ার কোনো অনুমতি এ আয়াত দেয় না। জীবিত কোনো মানুষ বা গোষ্ঠীর বিরুদ্ধে কোনো কিছুর ছাড়পত্রও এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Doorway Cannot See",
+          "bn": "দরজা যা দেখতে পায় না"
+        },
+        "p": [
+          {
+            "en": "The verse closes: wa-llahu ya'lamu ma tubduna wa-ma taktumun, and Allah knows what you show and what you hide. At-Tabari ties both halves to the doorway. What you show is the asking on your tongues when you seek leave of people in lived-in houses. What you hide is what you hold in your chests as you do it: whether you mean by it to obey Allah and keep to His command, or something else. The same polite words can carry either.",
+            "bn": "আয়াতের শেষ কথা: ওয়াল্লাহু ইয়া'লামু মা তুবদূনা ওয়ামা তাকতুমূন, আল্লাহ জানেন তোমরা যা দেখাও আর যা লুকাও। তাবারী দুটি অংশকেই দরজার সঙ্গে বাঁধেন। যা দেখাও, তা হলো বসতঘরের লোকদের কাছে অনুমতি চাওয়ার সময় মুখের কথা। যা লুকাও, তা হলো সে সময় বুকের ভেতরের নিয়ত। উদ্দেশ্য কি আল্লাহর আনুগত্য আর তাঁর হুকুম মেনে চলা, নাকি অন্য কিছু? একই ভদ্র কথার পেছনে দুটোর যেকোনোটাই থাকতে পারে।"
+          },
+          {
+            "en": "As-Sa'di reads the words more broadly, as your open and hidden states, and he adds a reason for the ease. Allah knew what is good for you, and so He laid down for you the rulings you need. Set beside at-Tabari's reading, the close holds both comfort and a question. He made the way in easy, and He knows why I took it. The next verse, 24:30, turns from the feet that enter to the eyes that look.",
+            "bn": "সা'দী কথাটিকে আরও প্রশস্ত করে পড়েন: তোমাদের প্রকাশ্য আর গোপন সব অবস্থা। সহজ করার কারণও তিনি যোগ করেন। তোমাদের কীসে ভালো, আল্লাহ তা জানেন, তাই তোমাদের যে বিধান দরকার তা-ই দিয়েছেন। তাবারীর ব্যাখ্যার পাশে রাখলে শেষ কথাটিতে সান্ত্বনাও মেলে, প্রশ্নও জাগে। ঢোকার পথ তিনি সহজ করেছেন, আর কেন সে পথে গেলাম তা-ও তিনি জানেন। পরের আয়াত ২৪:৩০ পায়ের কথা ছেড়ে চোখের কথায় যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "24:30": {
     "sections": [
       {
