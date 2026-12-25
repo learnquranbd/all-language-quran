@@ -10375,6 +10375,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:133": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Questions, Thirteen Words",
+          "bn": "তেরো শব্দে দুই প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Wa-qalu lawla ya'tina bi-ayatin min rabbih: and they say, why does he not bring us a sign from his Lord? A-wa-lam ta'tihim bayyinatu ma fi s-suhufi l-ula: has the clear proof of what is in the former scriptures not come to them? Thirteen Arabic words hold two questions. The first is theirs, and it is a complaint about what is missing. The second is Allah's reply, and it turns them towards what has already reached them.",
+            "bn": "ওয়া কালূ লাওলা ইয়া'তীনা বিআয়াতিম মির রাব্বিহ: তারা বলে, সে তার রবের কাছ থেকে আমাদের কাছে কোনো নিদর্শন আনে না কেন? আওয়ালাম তা'তিহিম বাইয়িনাতু মা ফিস সুহুফিল ঊলা: আগের কিতাবগুলোতে যা আছে, তার স্পষ্ট প্রমাণ কি তাদের কাছে আসেনি? আরবি তেরোটি শব্দে দুটি প্রশ্ন। প্রথমটা তাদের, আর তা আসলে অভিযোগ: কী নেই, তার কথা। দ্বিতীয়টা আল্লাহর জবাব, যা তাদের মুখ ফেরায় সেদিকে, যা আগেই পৌঁছে গেছে।"
+          },
+          {
+            "en": "The speakers are named in different words. At-Tabari says they are the idolaters whom the verses before have described; al-Qurtubi says the disbelievers of Makkah; the Muyassar says those who denied the Messenger. Ibn Kathir glosses lawla as halla, a pressing why not, and the sign they ask for as a mark showing that he is truthful in being Allah's Messenger. One contrast is this reflection's own, not found in the commentaries read here: in this verse they say his Lord, while in 20:134, in the plea they would have made had they been destroyed before he came, they say our Lord, why did You not send us a messenger?",
+            "bn": "কারা বলছে, তাফসীরকারেরা তা নানা শব্দে জানান। তাবারীর মতে এরা সেই মুশরিক, আগের আয়াতগুলোতে যাদের বর্ণনা গেছে। কুরতুবী বলেন মক্কার কাফিররা, আর মুয়াসসার বলে রসূলকে যারা অস্বীকার করেছিল তারা। ইবন কাসীর লাওলা-র অর্থ দেন হাল্লা, তাগিদভরা 'কেন নয়'। তাঁর ভাষায় নিদর্শন মানে এমন আলামত, যা দেখিয়ে দেবে যে আল্লাহর রসূল হওয়ার কথায় তিনি সত্যবাদী। একটা তুলনা এ আলোচনার নিজের, এখানে পড়া তাফসীরগুলোতে তা নেই: এ আয়াতে তারা বলছে 'তার রব', আর ২০:১৩৪ আয়াতে, তিনি আসার আগেই ধ্বংস হলে যে আরজি তারা জানাত, সেখানে বলছে 'আমাদের রব, আমাদের কাছে একজন রসূল পাঠালে না কেন?'"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Camel, a Staff, a Spring",
+          "bn": "উটনী, লাঠি আর ঝরনা"
+        },
+        "p": [
+          {
+            "en": "What kind of sign did they have in mind? At-Tabari answers with earlier prophets: as Salih (AS) brought his people the she-camel, and as 'Isa (AS) brought the raising of the dead and the healing of the blind and the leper. Al-Qurtubi sets out three possibilities. It could be a sign that forces certain knowledge on whoever sees it. It could be an open sign like the camel and the staff. Or it could be, in their own voice, the signs that we ourselves propose, as the prophets before him brought them.",
+            "bn": "কোন ধরনের নিদর্শন তাদের মনে ছিল? তাবারী জবাব দেন আগের নবীদের দিয়ে: যেমন সালিহ (আঃ) তাঁর জাতির কাছে এনেছিলেন উটনী, আর ঈসা (আঃ) এনেছিলেন মৃতকে জীবিত করার আর অন্ধ ও কুষ্ঠরোগীকে সারিয়ে তোলার নিদর্শন। কুরতুবী তিনটি সম্ভাবনা সাজান। হতে পারে এমন নিদর্শন, যা দেখামাত্র নিশ্চিত জ্ঞান মেনে নিতে বাধ্য করে। হতে পারে উটনী বা লাঠির মতো প্রকাশ্য কোনো নিদর্শন। অথবা, তাদেরই ভাষায়, আমরা নিজেরা যেসব নিদর্শনের প্রস্তাব দিই সেগুলো, আগের নবীরা যেমন এনেছিলেন।"
+          },
+          {
+            "en": "As-Sa'di takes the last of these and lets them speak for themselves. He calls these the signs of their own proposing, and quotes the demands of 17:90 to 17:92: a spring bursting from the earth, a garden of palms and vines with rivers running through it, the sky brought down on them in pieces, Allah and the angels brought before them. He describes the asking as obstinacy, stubbornness and injustice. The reflections on 17:90 and 17:93 go through that list. Here it is enough to see that the sign was to be of their choosing.",
+            "bn": "সা'দী এর শেষটা ধরেন, আর তাদের কথা তাদের মুখেই শোনান। তাঁর ভাষায় এগুলো নিজেদের ফরমায়েশ করা নিদর্শন। তিনি তুলে আনেন ১৭:৯০ থেকে ১৭:৯২ আয়াতের দাবিগুলো: মাটি ফুঁড়ে ঝরনা, খেজুর আর আঙুরের এমন বাগান যার ভেতর দিয়ে নদী বয়, টুকরো টুকরো হয়ে তাদের উপর ভেঙে পড়া আকাশ, আর আল্লাহ ও ফেরেশতাদের সামনে এনে হাজির করা। এ চাওয়াকে তিনি বলেন হঠকারিতা, জেদ আর যুলম। ১৭:৯০ ও ১৭:৯৩ আয়াতের আলোচনায় তালিকাটা ধরে ধরে দেখা হয়েছে। এখানে এটুকু বুঝলেই চলে যে নিদর্শনটা হতে হবে তাদের পছন্দের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As If Nothing Had Come",
+          "bn": "যেন কিছুই আসেনি"
+        },
+        "p": [
+          {
+            "en": "The complaint carries a claim inside it. To ask why he brings no sign is to say that none has come. Al-Baghawi answers in half a line: they meant the sign they had proposed, for he had already brought them many signs. As-Sa'di goes further. Their words, he writes, imply that no sign of his truthfulness and no clear proof of his being right had reached them. This, he says, is a lie and an invention, since he had come with dazzling miracles and overpowering signs, of which even a part would have been enough.",
+            "bn": "অভিযোগটার ভেতরে একটা দাবি লুকিয়ে আছে। নিদর্শন আনে না কেন, এ প্রশ্ন তোলা মানে বলা যে কোনো নিদর্শন আসেইনি। বাগাভী আধা লাইনে জবাব দেন: তারা বোঝাচ্ছিল নিজেদের প্রস্তাব করা নিদর্শন, কারণ তিনি তো আগেই তাদের কাছে বহু নিদর্শন এনেছিলেন। সা'দী আরও এগিয়ে যান। তিনি লেখেন, তাদের কথার মানে দাঁড়ায় যে তাঁর সত্যবাদিতার কোনো নিদর্শন, তাঁর হক হওয়ার কোনো স্পষ্ট প্রমাণ তাদের কাছে পৌঁছায়নি। তাঁর ভাষায় এটা মিথ্যা ও বানানো কথা। কারণ তিনি এসেছিলেন উজ্জ্বল মুজিযা আর অপ্রতিরোধ্য নিদর্শন নিয়ে, যার একাংশই যথেষ্ট ছিল।"
+          },
+          {
+            "en": "He adds a reason that has nothing to do with how many signs there were. They and the Messenger ﷺ, he says, are alike human beings and servants of Allah, so it does not befit them to propose signs according to their wishes. It is Allah who sends signs down, choosing what He chooses of them by His wisdom. On this reasoning the deniers were in no place to order a sign, and the Messenger ﷺ could not be told to supply it. Why such requests were left unanswered is told in the reflections on 17:59, 6:109 and 29:50.",
+            "bn": "তিনি আরেকটা কারণ যোগ করেন, যার সঙ্গে নিদর্শনের সংখ্যার কোনো সম্পর্ক নেই। তিনি বলেন, তারা আর রসূল ﷺ, সবাই মানুষ, সবাই আল্লাহর বান্দা। তাই খেয়াল-খুশিমতো নিদর্শনের ফরমায়েশ করা তাদের সাজে না। নিদর্শন যিনি নামান, আর নিজের হিকমত অনুযায়ী যেটা চান বেছে নেন, তিনি আল্লাহ। এ যুক্তিতে অস্বীকারকারীদের নিদর্শন ফরমায়েশ করার জায়গাই ছিল না, আর রসূল ﷺ-ও এমন কেউ নন যাঁকে তা জোগান দেওয়ার হুকুম করা চলে। এমন দাবিতে সাড়া দেওয়া হয়নি কেন, সে কথা আছে ১৭:৫৯, ৬:১০৯ ও ২৯:৫০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clear Proof of What?",
+          "bn": "কীসের স্পষ্ট প্রমাণ?"
+        },
+        "p": [
+          {
+            "en": "The reply turns on one word, bayyina. Al-Baghawi explains it as bayan, a making clear; al-Qurtubi as bayan and burhan, a making clear and a proof. Both use that meaning to explain two ways of reciting the verb. The readers of Madina and Basra, and Hafs from 'Asim, read ta'tihim, because bayyina is a feminine word. The others read ya'tihim, because the verb comes first and because bayyina carries the sense of bayan. Whichever is recited, the question asked is the same.",
+            "bn": "জবাবটা দাঁড়িয়ে আছে একটি শব্দের উপর: বাইয়িনা। বাগাভী এর অর্থ করেন বায়ান, স্পষ্ট করে দেওয়া। কুরতুবী বলেন বায়ান ও বুরহান, স্পষ্ট করে দেওয়া আর প্রমাণ। এই অর্থ ধরেই দুজন ক্রিয়াটির দুই রকম পাঠ বুঝিয়ে দেন। মদীনা ও বসরার কারীরা আর আসিম থেকে হাফস পড়েন তা'তিহিম, কারণ বাইয়িনা শব্দটি স্ত্রীলিঙ্গ। বাকিরা পড়েন ইয়া'তিহিম, কারণ ক্রিয়াটি আগে এসেছে, আর বাইয়িনার ভেতরের অর্থ বায়ান। যেভাবেই পড়া হোক, প্রশ্নটা একই থাকে।"
+          },
+          {
+            "en": "The former scriptures, as-suhuf al-ula, are also spelled out. Mujahid, in at-Tabari, says the Torah and the Injil. Al-Qurtubi says the Torah, the Injil and the earlier Books, and Ma'arif al-Qur'an names the scriptures given to Ibrahim (AS) as well. Qatada's answer, also kept by at-Tabari, comes below. So the question is about something those Books contain. But what is the clear proof of it that had already reached the people of Makkah? Here the commentators give several answers, and this reflection sets them out without choosing between them.",
+            "bn": "আগের কিতাব, আস-সুহুফুল ঊলা, বলতে কী বোঝায় তা-ও বলা আছে। তাবারীর বর্ণনায় মুজাহিদ বলেন, তাওরাত ও ইনজীল। কুরতুবী বলেন তাওরাত, ইনজীল ও আগের কিতাবগুলো, আর মাআরিফুল কুরআন ইবরাহীম (আঃ)-কে দেওয়া সহীফার নামও নেয়। কাতাদার কথাও তাবারীতে আছে, তা নিচে আসছে। তাহলে প্রশ্নটা এমন কিছু নিয়ে, যা ওই কিতাবগুলোতে আছে। কিন্তু তার যে স্পষ্ট প্রমাণ মক্কার মানুষের কাছে আগেই পৌঁছে গিয়েছিল, সেটা কী? এখানে তাফসীরকারদের জবাব একাধিক। এ আলোচনা সেগুলো পাশাপাশি রাখছে, কোনোটা বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Recitation as the Reply",
+          "bn": "তিলাওয়াতই যখন জবাব"
+        },
+        "p": [
+          {
+            "en": "The first answer is the Qur'an itself. The Muyassar words the reply this way: has this Qur'an not come to them, confirming the truth that is in the earlier Books? Al-Baghawi puts it first as well: the making clear of what those scriptures hold is the Qur'an, the strongest in what it shows and the plainest sign. As-Sa'di describes it as the mighty Qur'an that confirms what is in the first scriptures, agrees with them, and tells what they told. On this reading they were asking for a sign while a sign was being recited to them.",
+            "bn": "প্রথম জবাব: কুরআন নিজেই। মুয়াসসার কথাটা এভাবে সাজায়: তাদের কাছে কি এই কুরআন আসেনি, যা আগের কিতাবগুলোর সত্যকে সত্য বলে সমর্থন করে? বাগাভীও এটাকেই আগে রাখেন। ওই কিতাবগুলোতে যা আছে তার স্পষ্ট বর্ণনা হলো কুরআন, প্রমাণ হিসেবে সবচেয়ে জোরালো, নিদর্শন হিসেবে সবচেয়ে পরিষ্কার। সা'দীর বর্ণনায় এ সেই মহান কুরআন, যা আগের কিতাবের কথা সমর্থন করে, তার সঙ্গে মেলে, আর সেগুলো যে খবর দিয়েছিল সেই খবরই দেয়। এই পাঠে তারা নিদর্শন চাইছিল এমন সময়, যখন তাদের সামনেই একটি নিদর্শন তিলাওয়াত হচ্ছিল।"
+          },
+          {
+            "en": "Ibn Kathir shows why it counts as a sign. Allah sent it down to a man who was unlettered, not versed in writing, and who had not studied with the People of the Book. Yet it carries the news of the ancients, what happened among them in ages long past, in agreement with such of the earlier Books as are sound. He adds that the Qur'an is a guardian, muhaymin, over those Books, confirming what is sound and showing the error of what was falsely put into them or attributed to them. The reflection on 5:48 takes up that word in full.",
+            "bn": "কুরআন কেন নিদর্শন, ইবন কাসীর তা দেখিয়ে দেন। আল্লাহ এটি নাযিল করেছেন এমন একজনের উপর, যিনি উম্মী, লেখালেখিতে অভ্যস্ত নন, আহলে কিতাবের কাছে পড়াশোনাও করেননি। অথচ এতে আছে আগের মানুষদের খবর, বহু যুগ আগে তাদের মধ্যে যা ঘটেছিল তার কথা, আর আগের কিতাবের মধ্যে যেগুলো সহীহ, তার সঙ্গে তা মিলে যায়। তিনি আরও বলেন, কুরআন ওই কিতাবগুলোর উপর মুহাইমিন, অর্থাৎ তত্ত্বাবধায়ক। যা সহীহ তাকে সে সমর্থন করে, আর মিথ্যা করে যা তাতে ঢোকানো বা তার নামে চালানো হয়েছে, তার ভুল ধরিয়ে দেয়। শব্দটি নিয়ে পুরো কথা আছে ৫:৪৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Older Books Carried",
+          "bn": "আগের কিতাব যা বহন করত"
+        },
+        "p": [
+          {
+            "en": "A second answer looks at the telling. Al-Qurtubi's first gloss names the Torah, the Injil and the earlier Books, and then says: and that is the greatest sign, since he told them what is in them. The proof here is that the Prophet ﷺ reported what those Books contain. Placed beside Ibn Kathir's words about a man who had not studied them, the two answers stand close together. The first points to the Book he recited, the second to his being able to tell what the older Books held.",
+            "bn": "দ্বিতীয় জবাবের চোখ খবর দেওয়ার ঘটনাটার দিকে। কুরতুবী প্রথমেই তাওরাত, ইনজীল ও আগের কিতাবগুলোর নাম নেন, তারপর বলেন: আর এটাই সবচেয়ে বড় নিদর্শন, কারণ সেগুলোতে যা আছে তিনি তার খবর দিয়েছেন। এখানে প্রমাণ হলো, নবী ﷺ ওই কিতাবগুলোর ভেতরের কথা জানিয়ে দিয়েছেন। তিনি সেগুলো কারও কাছে পড়েননি, ইবন কাসীরের এ কথার পাশে রাখলে দুই জবাব কাছাকাছি এসে দাঁড়ায়। প্রথমটা দেখায় তাঁর তিলাওয়াত করা কিতাবকে, দ্বিতীয়টা দেখায় যে আগের কিতাবে কী ছিল তা তিনি বলে দিতে পেরেছেন।"
+          },
+          {
+            "en": "A third answer, which al-Qurtubi gives under it is said, turns to good news: has there not come to them the sign that points to his prophethood, in the glad tidings found in the earlier Books? Ma'arif al-Qur'an reads the verse this way. All the old revealed Books, it says, bear witness to the prophethood of the last Prophet ﷺ, and it asks whether that is not evidence enough. As-Sa'di joins this to the first answer: the Qur'an confirms those Books, and they in turn mention its truth and give good news of the Messenger. For the scholars who recognised it, see the reflection on 26:197.",
+            "bn": "তৃতীয় জবাব সুসংবাদ নিয়ে, কুরতুবী এটি আনেন 'বলা হয়' বলে। আগের কিতাবগুলোতে যে সুসংবাদ পাওয়া গেছে, তাতে কি তাঁর নবুওয়াতের নিদর্শন তাদের কাছে আসেনি? মাআরিফুল কুরআন আয়াতটি এভাবেই পড়ে। তার কথা হলো, আগের সব আসমানী কিতাব শেষ নবী ﷺ-এর নবুওয়াতের সাক্ষ্য দেয়, তারপর সে প্রশ্ন রাখে, প্রমাণ হিসেবে এটুকু কি যথেষ্ট নয়? সা'দী একে প্রথম জবাবের সঙ্গে জুড়ে দেন। কুরআন ওই কিতাবগুলোকে সমর্থন করে, আবার ওই কিতাবেও কুরআনের সত্যতার কথা আছে, আছে রসূলের আগমনের সুসংবাদ। যে আলেমরা তা চিনেছিলেন, তাঁদের কথা আছে ২৬:১৯৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "News of Earlier Askers",
+          "bn": "আগে যারা চেয়েছিল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes the words another way. The clear proof is the account, in the Books before the Qur'an, of the nations before them whom Allah destroyed. They asked for signs, disbelieved in them when they came, and the punishment was hastened to them for it. Then comes the force of the question: what makes these people safe, if the sign comes to them, from ending in the same state as those? Al-Baghawi and al-Qurtubi both record this view as well, each under the words it is said.",
+            "bn": "তাবারী কথাটা ধরেন অন্যভাবে। তাঁর মতে স্পষ্ট প্রমাণ হলো আগের কিতাবগুলোতে থাকা সেই জাতিদের খবর, যাদের আল্লাহ এদের আগে ধ্বংস করেছেন। তারা নিদর্শন চেয়েছিল, নিদর্শন আসার পর তা অস্বীকার করেছিল, আর সে কারণে শাস্তি তাদের উপর তাড়াতাড়ি নেমে এসেছিল। এবার প্রশ্নটার ধার টের পাওয়া যায়: নিদর্শন যদি এদের কাছেও আসে, তবে এদের দশাও যে ওদের মতো হবে না, সে নিশ্চয়তা কোথায়? বাগাভী ও কুরতুবীও এ মত উল্লেখ করেন, দুজনেই 'বলা হয়' বলে।"
+          },
+          {
+            "en": "Qatada's short gloss fits beside it: the Books that went before, of the nations in whose dwellings they walk. At-Tabari sets it, with Mujahid's, behind his own reading. The wording recalls 20:128, which asks whether it has not guided them, how many generations were destroyed before them, as they walk among their dwellings. On this reading the request is answered by its own history. A sign demanded and then denied did not save those who had asked for it. So the reply carries a warning.",
+            "bn": "এর পাশেই মানায় কাতাদার ছোট্ট ব্যাখ্যা: আগে গত হওয়া সেই জাতিদের কিতাব, যাদের বাসভূমির উপর দিয়ে এরা হাঁটে। তাবারী একে মুজাহিদের কথার সঙ্গে নিজের পাঠের সমর্থনে আনেন। কাতাদার শব্দগুলো ২০:১২৮ আয়াতের কথা মনে করিয়ে দেয়। সেখানে প্রশ্ন, আগের কত প্রজন্মকে ধ্বংস করা হয়েছে, তা কি এদের পথ দেখাল না, যখন এরা তাদেরই বাসভূমিতে চলাফেরা করে? এই পাঠে দাবিটার জবাব দেয় দাবিটার নিজের ইতিহাস। নিদর্শন চেয়ে নিয়ে তারপর অস্বীকার করা, যারা চেয়েছিল তাদের বাঁচায়নি। জবাবটা তাই সতর্কবার্তাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Enough, and for Whom",
+          "bn": "যথেষ্ট, কিন্তু কার জন্য"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here gives an occasion for the verse. Ibn Kathir and as-Sa'di both send the reader to 29:51: is it not enough for them that We have sent down to you the Book, recited to them? Ibn Kathir then recalls a hadith on the signs given to every prophet, and on revelation as what was given to the Prophet ﷺ; its wording, from Sahih al-Bukhari (4981), is in the reflection on 10:40. He adds that only the greatest of his signs, the Qur'an, is mentioned here, and that he had other miracles beyond counting.",
+            "bn": "এখানে পড়া কোনো তাফসীরই আয়াতটি নাযিলের আলাদা কোনো ঘটনা উল্লেখ করে না। ইবন কাসীর ও সা'দী দুজনেই পাঠককে নিয়ে যান ২৯:৫১ আয়াতে: তাদের জন্য কি এটা যথেষ্ট নয় যে আমি আপনার উপর কিতাব নাযিল করেছি, যা তাদের পড়ে শোনানো হয়? এরপর ইবন কাসীর একটি হাদীসের কথা আনেন, যার বিষয় প্রত্যেক নবীকে দেওয়া নিদর্শন আর নবী ﷺ-কে দেওয়া ওহী। সহীহ বুখারীর (৪৯৮১) সেই হাদীসের পুরো কথা আছে ১০:৪০ আয়াতের আলোচনায়। তিনি আরও বলেন, এখানে শুধু তাঁর সবচেয়ে বড় নিদর্শন কুরআনের কথাই এসেছে, এ ছাড়াও তাঁর মুজিযা ছিল অগণিত।"
+          },
+          {
+            "en": "As-Sa'di then says whom a sign helps. Signs benefit the believers, who grow by them in faith and certainty. Those who turn away from them and oppose them do not believe through them and gain nothing from them, and he closes with 10:96 and 10:97, on those who will not believe even if every sign came to them, until they see the punishment. He also hears a condition inside the question: has the clear proof not come to them, if they are truthful in what they say and are seeking the truth by its evidence?",
+            "bn": "নিদর্শনে কার উপকার হয়, সা'দী এরপর তা বলেন। নিদর্শন উপকার করে মুমিনদের, তাতে তাদের ঈমান আর ইয়াকীন বাড়ে। যারা মুখ ফিরিয়ে নেয় আর বিরোধিতা করে, তারা তা দেখে ঈমানও আনে না, কোনো ফায়দাও পায় না। শেষে তিনি আনেন ১০:৯৬ ও ১০:৯৭, যেখানে এমন লোকদের কথা, সব নিদর্শন এলেও যারা শাস্তি না দেখা পর্যন্ত ঈমান আনবে না। প্রশ্নটার ভেতরে তিনি একটা শর্তও শোনেন: তাদের কাছে কি স্পষ্ট প্রমাণ আসেনি, যদি তারা নিজেদের কথায় সত্যবাদী হয়, আর সত্যকে তার দলীল দিয়েই খুঁজে থাকে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Asking Is Honest",
+          "bn": "চাওয়াটা যখন সৎ"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports what the idolaters of Makkah said in the Prophet's own time, and the reply they were given. It describes them, and it licenses nothing against any living person or community. Nor is Ibn Kathir's remark about the earlier Books a weapon to turn on Jews or Christians today. And someone who sincerely asks for a reason to believe is not repeating this demand. As-Sa'di's own condition leaves room for him: to seek the truth by its evidence is to look for the very thing the verse says has come.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। নবী ﷺ-এর সময়ে মক্কার মুশরিকরা কী বলেছিল আর কী জবাব পেয়েছিল, আয়াতটি তারই বর্ণনা। এ বর্ণনা তাদের নিয়ে। আজকের কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এতে নেই। আগের কিতাব নিয়ে ইবন কাসীরের মন্তব্যও আজকের ইহুদি বা খ্রিষ্টানদের দিকে তাক করার অস্ত্র নয়। আর ঈমান আনার জন্য যে মন থেকে কারণ খোঁজে, সে এই দাবির পুনরাবৃত্তি করছে না। সা'দীর শর্তেই তার জায়গা আছে। দলীল দিয়ে সত্য খোঁজা মানে সেই জিনিসই খোঁজা, আয়াত যার কথা বলছে যে তা এসে গেছে।"
+          },
+          {
+            "en": "For a reader who already believes, the verse becomes a quieter check. I may wait for a dream, a coincidence or a change of circumstance before I obey what I already know, and call the waiting a need for proof. The reply given in Makkah pointed to what was already there. So before asking what has not been sent to me, I can ask what has: a page I have not opened, a passage I understood and then left where it was. The next step may need no new sign, only an answer to what has come.",
+            "bn": "যে পাঠক আগে থেকেই ঈমান এনেছেন, তাঁর জন্য আয়াতটি নিজেকে চুপচাপ যাচাই করার সুযোগ। যা আমি জানি, তা মানার আগে হয়তো কোনো স্বপ্ন, কোনো কাকতালীয় মিল বা অবস্থা বদলের অপেক্ষায় থাকি, আর সেই অপেক্ষার নাম দিই প্রমাণের দরকার। মক্কায় দেওয়া জবাব দেখিয়ে দিয়েছিল সেই জিনিস, যা আগে থেকেই ছিল। তাই আমার কাছে কী পাঠানো হয়নি, সে প্রশ্নের আগে ভাবতে পারি কী পাঠানো হয়েছে। হয়তো না-খোলা একটা পাতা, হয়তো বুঝেও ফেলে রাখা একটা কথা। পরের পা ফেলতে হয়তো নতুন নিদর্শন লাগবে না, লাগবে যা এসে গেছে তার জবাব।"
+          }
+        ]
+      }
+    ]
+  },
   "20:135": {
     "sections": [
       {

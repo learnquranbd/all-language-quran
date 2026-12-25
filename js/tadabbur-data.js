@@ -66827,6 +66827,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you decide, speak or act in matters of faith, first ask what Allah and His Messenger ﷺ have said, and let your own opinion walk behind it.",
     "lessonBn": "দ্বীনের ব্যাপারে সিদ্ধান্ত নেওয়া, কথা বলা বা কাজ করার আগে জেনে নিন আল্লাহ ও তাঁর রাসূল ﷺ কী বলেছেন, আর নিজের মতকে তার পেছনে চলতে দিন।"
+  },
+  "20:133": {
+    "reflectionEn": "They ask why he does not bring a sign from his Lord, and the question sounds fair until the reply turns it round: has clear proof of what the earlier scriptures hold not already reached them? They speak of what is missing; the verse speaks of what has come. Something had been given, but it was not the kind they had picked for themselves. These words describe people of Makkah who set their own terms. An honest question is something else, and no sincere seeker is being scolded here. Still, I know the habit. I wait for a clearer sign before doing what I already know is right, while the Book lies closed on the shelf. What has already come to me that I have not yet answered?",
+    "reflectionBn": "তারা বলে, সে তার রবের কাছ থেকে কোনো নিদর্শন আনে না কেন? শুনতে কথাটা ন্যায্যই লাগে। কিন্তু জবাব এসে প্রশ্নটাকেই ঘুরিয়ে দেয়: আগের কিতাবগুলোতে যা আছে, তার স্পষ্ট প্রমাণ কি তাদের কাছে আসেনি? তারা বলছে কী নেই, আর আয়াত বলছে কী এসে গেছে। কিছু একটা তো দেওয়াই হয়েছিল, শুধু তা তাদের পছন্দমতো ছিল না। এ কথা মক্কার সেই লোকদের নিয়ে, যারা শর্ত ঠিক করত নিজেরাই। সৎ প্রশ্ন আলাদা জিনিস, মন থেকে যে সত্য খোঁজে তাকে এখানে বকা হচ্ছে না। তবু অভ্যাসটা আমার চেনা। যা ঠিক বলে জানি, তা করার আগে আমি আরও স্পষ্ট কোনো ইশারার অপেক্ষায় থাকি, অথচ কিতাব পড়ে থাকে তাকের উপর, বন্ধ। কোন জিনিস আমার কাছে আগেই এসে গেছে, যার জবাব আমি এখনো দিইনি?",
+    "pointsEn": [
+      "What am I waiting to be shown before I do something I already know is right?",
+      "Which passage of the Qur'an have I understood clearly and then quietly left where it was?",
+      "When I ask for proof, would I accept it in a form I did not choose?",
+      "Do I listen to someone else's honest doubts with patience, or treat every question as stubbornness?",
+      "If I listed what has already reached me of guidance, what would be first on the list?"
+    ],
+    "pointsBn": [
+      "যে কাজটা ঠিক বলে আমি জানি, তা শুরু করার আগে আমি আর কী দেখার অপেক্ষায় আছি?",
+      "কুরআনের কোন কথাটা আমি পরিষ্কার বুঝেছি, তারপর চুপচাপ সেখানেই ফেলে রেখে এসেছি?",
+      "আমি যখন প্রমাণ চাই, তা আমার পছন্দের চেহারায় না এলে কি মেনে নেব?",
+      "অন্যের সৎ সংশয় কি আমি ধৈর্য ধরে শুনি, নাকি সব প্রশ্নকেই জেদ বলে ধরে নিই?",
+      "হেদায়াতের যা কিছু আমার কাছে পৌঁছে গেছে, তার তালিকা করলে সবার আগে কী লিখব?"
+    ],
+    "lessonEn": "Before asking for a new sign, answer the one already given: open the Qur'an that has reached you, and act on what you have understood of it.",
+    "lessonBn": "নতুন নিদর্শন চাওয়ার আগে যা এসে গেছে তাতে সাড়া দিন: যে কুরআন আপনার কাছে পৌঁছেছে তা খুলুন, আর যতটুকু বুঝেছেন সে অনুযায়ী আমল করুন।"
   }
 };
 
