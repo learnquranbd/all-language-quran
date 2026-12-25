@@ -8039,6 +8039,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:82": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Message Gains Two Witnesses",
+          "bn": "খবরের সঙ্গে এল দুই সাক্ষী"
+        },
+        "p": [
+          {
+            "en": "In 12:81 the brother who stays in Egypt gives the others a message for their father: your son has stolen, we testify only to what we know, and we were no keepers of the unseen. This verse finishes it. Wa-s'ali l-qaryata llati kunna fiha: ask the town we were in. Wa-l-'ira llati aqbalna fiha: and the caravan we came back in. Wa-inna la-sadiqun: and we are truthful. The words send the father to a town, then to a caravan, and only after that do the speakers say that they are truthful.",
+            "bn": "১২:৮১ আয়াতে মিসরে থেকে যাওয়া ভাইটি অন্যদের মুখে পিতার জন্য একটা বার্তা তুলে দেয়: আপনার ছেলে চুরি করেছে, আমরা যা জানি শুধু তারই সাক্ষ্য দিচ্ছি, আর অদৃশ্যের পাহারাদার আমরা ছিলাম না। এ আয়াতে সেই বার্তা শেষ হয়। ওয়াসআলিল কারইয়াতাল্লাতী কুন্না ফীহা: আমরা যে জনপদে ছিলাম, তাকে জিজ্ঞেস করুন। ওয়াল ঈরাল্লাতী আকবালনা ফীহা: আর যে কাফেলায় আমরা ফিরেছি, তাকেও। ওয়া ইন্না লাসাদিকূন: আর আমরা সত্যবাদী। কথাটা পিতাকে প্রথমে পাঠায় এক জনপদের কাছে, তারপর এক কাফেলার কাছে। নিজেরা যে সত্যবাদী, সে দাবি আসে সবার শেষে।"
+          },
+          {
+            "en": "The commentators hear a condition under the words. At-Tabari spells it out: if you suspect us and do not believe what we say, that your son has stolen, then ask. As-Sa'di puts it in a phrase: if you doubt what we say. Al-Qurtubi names the aim. With this they made their testimony firm before him and lifted the suspicion from themselves, so that he would not suspect them. The father has not spoken yet. The message makes room for his doubt before he has said a word.",
+            "bn": "কথাটার নিচে একটা শর্ত চাপা আছে, তাফসীরকারেরা সেটা ধরিয়ে দেন। তাবারী খুলে বলেন: আপনি যদি আমাদের সন্দেহ করেন, আপনার ছেলে চুরি করেছে বলে যা বলছি তা যদি বিশ্বাস না করেন, তাহলে জিজ্ঞেস করুন। সা'দী বলেন অল্প কথায়: আমাদের কথায় যদি আপনার সন্দেহ থাকে। উদ্দেশ্যটা বলেন কুরতুবী। এ কথা দিয়ে তারা পিতার কাছে নিজেদের সাক্ষ্য পোক্ত করল, আর নিজেদের উপর থেকে অভিযোগ সরিয়ে দিল, যাতে তিনি তাদের সন্দেহ না করেন। পিতা তখনো একটা কথাও বলেননি। তাঁর সন্দেহের জায়গাটা বার্তার ভেতরে আগে থেকেই রাখা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Worded in Egypt, Spoken at Home",
+          "bn": "মিসরে ঠিক, ঘরে এসে বলা"
+        },
+        "p": [
+          {
+            "en": "Who thought of adding this? Ibn Ishaq's report, which at-Tabari carries, points to the brother who had said in 12:80 that he would not leave the land. Rubil knew, it says, as he answered his brothers, that they were under suspicion with their father because of what they had done in the matter of Yusuf. Al-Baghawi passes on Ibn Ishaq's words without a name, calling him the brother held back in Egypt, and adds that he therefore told them to say this to their father. Which brother he was is discussed at 12:81.",
+            "bn": "কথাটা জুড়ে দেওয়ার ভাবনা কার? তাবারী ইবন ইসহাকের যে বর্ণনা আনেন, তা ইশারা করে সেই ভাইয়ের দিকে, যে ১২:৮০ আয়াতে বলেছিল এ ভূখণ্ড ছেড়ে সে যাবে না। বর্ণনাটি বলে, ভাইদের জবাব দেওয়ার সময় রূবীল জানত, ইউসুফের ব্যাপারে যা করেছিল তার কারণে পিতার চোখে তারা সন্দেহের পাত্র। বাগাভীও ইবন ইসহাকের কথাটা আনেন, তবে নাম নেন না। তিনি বলেন মিসরে আটকে থাকা ভাই, আর যোগ করেন, এ কারণেই সে তাদের পিতাকে এ কথা বলার আদেশ দিয়েছিল। সে কোন ভাই, তার আলোচনা আছে ১২:৮১ আয়াতের প্রবন্ধে।"
+          },
+          {
+            "en": "Ibn Ishaq's report also opens the sentence out: ask them, for they knew what we knew and witnessed what we witnessed, if you do not believe us. Al-Muyassar describes the far end of the road. The brothers came back, told their father what had happened, and asked him to make sure of it for himself, saying these words. Ma'arif al-Qur'an explains why they were needed. The brothers had deceived their father before and knew he would not be satisfied with their statement, so they added this for emphasis.",
+            "bn": "ইবন ইসহাকের বর্ণনা বাক্যটার মানেও খুলে দেয়: আমাদের বিশ্বাস না করলে ওদের জিজ্ঞেস করুন, আমরা যা জেনেছি ওরাও তা জেনেছে, আমরা যা দেখেছি ওরাও তা দেখেছে। মুয়াসসার দেখায় পথের অন্য প্রান্ত। ভাইয়েরা ফিরে এসে পিতাকে ঘটনা জানাল, আর এ কথা বলেই অনুরোধ করল, তিনি যেন নিজে যাচাই করে নিশ্চিত হন। কথাটা কেন দরকার হলো, সেটা বলে মাআরিফুল কুরআন। তারা আগে একবার পিতাকে ধোঁকা দিয়েছিল। জানত, শুধু মুখের কথায় তিনি আশ্বস্ত হবেন না। তাই জোর দিতে এটুকু যোগ করল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word the Ear Supplies",
+          "bn": "যে শব্দ কান নিজেই বসিয়ে নেয়"
+        },
+        "p": [
+          {
+            "en": "A town is walls, lanes and a gate. How does anyone ask it? The usual answer is that its people are meant. At-Tabari paraphrases: ask those of its people who are in it. Al-Baghawi: the people of the town. Al-Muyassar writes the people of Egypt straight into its retelling. Al-Qurtubi says what has happened to the sentence: the sense is its people, and the word has been dropped. He puts this first and in his own voice, and none of the other commentaries read here mentions a different reading.",
+            "bn": "জনপদ মানে তো দেয়াল, গলি আর ফটক। তাকে জিজ্ঞেস করে কীভাবে? সাধারণ উত্তর হলো, এখানে উদ্দেশ্য তার মানুষ। তাবারীর ভাষায়: সেখানে যে বাসিন্দারা আছে, তাদের জিজ্ঞেস করুন। বাগাভী বলেন: জনপদের লোকদের। মুয়াসসার নিজের বর্ণনায় সরাসরি লিখে দেয় মিসরের লোকদের। বাক্যটায় কী ঘটেছে, তা বলেন কুরতুবী: অর্থ হলো তার বাসিন্দাদের, আর শব্দটা উহ্য রাখা হয়েছে। এ কথা তিনি সবার আগে, নিজের কথা হিসেবে বলেন। এখানে পড়া অন্য কোনো তাফসীর ভিন্ন কোনো অর্থের কথা বলে না।"
+          },
+          {
+            "en": "The phrase is so clear that it became a stock example. Commentators quote it elsewhere to show that a word can go unsaid when the sentence already points to it. Al-Qurtubi does so at 2:25, where rivers are said to run though it is the water that runs, and at-Tabari at 31:14, where weaning in two years means at the close of two years. 47:13 can be set beside it too, though that pairing is this page's own: there, says at-Tabari, the statement is made about a town and its people are meant.",
+            "bn": "কথাটা এত পরিষ্কার যে তাফসীরে এটি একটা চেনা উদাহরণ হয়ে গেছে। কোনো শব্দ না বললেও যে বাক্য থেকেই তা বোঝা যায়, এটা দেখাতে তাফসীরকারেরা অন্য আয়াতেও ‘জনপদকে জিজ্ঞেস করুন’ কথাটি টানেন। ২:২৫ আয়াতে বলা হয়েছে নদী বয়ে চলে, অথচ আসলে বয়ে চলে পানি। সেখানে কুরতুবী এ উদাহরণ দেন। ৩১:১৪ আয়াতে দুই বছরে দুধ ছাড়ানোর মানে দুই বছর পূর্ণ হলে, সেখানে দেন তাবারী। ৪৭:১৩ আয়াতকেও এর পাশে রাখা যায়, তবে এই মিল টানা এই পাতার নিজের। তাবারী সেখানে বলেন, কথাটা বলা হয়েছে জনপদ নিয়ে, উদ্দেশ্য তার মানুষ।"
+          },
+          {
+            "en": "We talk this way ourselves. The whole village came out, someone says, and nobody pictures the houses walking. As-Sa'di does not stop to explain the phrase, but his gloss goes the same way: ask them, for they have come to know what we told you of. By they he means people, those who were present and can answer.",
+            "bn": "আমরাও এভাবেই কথা বলি। কেউ যদি বলে গোটা গ্রাম ছুটে এসেছে, কেউ ভাবে না যে ঘরবাড়ি হেঁটে এসেছে। সা'দী কথাটা আলাদা করে বুঝিয়ে দেন না, তবে তাঁর ব্যাখ্যাও একই দিকে যায়: তাদের জিজ্ঞেস করুন, আপনাকে আমরা যা জানিয়েছি তা তারা জেনেছে। এখানে ‘তারা’ মানে মানুষ, যারা সেখানে হাজির ছিল আর জবাব দিতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Let the Town Itself Speak",
+          "bn": "নাকি জনপদ নিজেই কথা বলবে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then records another reading, with only 'it is said' before it. Ask the town itself, lifeless though it is, because you are the prophet of Allah, and He makes lifeless things speak to you. On this view, he notes, there is no need to suppose a hidden word. The sentence means exactly what it says. The brothers would be talking to their father as a man to whom Allah could give an answer from the walls. No name is attached to the reading, and al-Qurtubi does not rule on it.",
+            "bn": "কুরতুবী এরপর আরেকটি ব্যাখ্যা আনেন, শুধু ‘বলা হয়’ বলে। জড় হলেও জনপদকেই জিজ্ঞেস করুন, কারণ আপনি আল্লাহর নবী, আর আল্লাহ আপনার জন্য জড় বস্তুকেও কথা বলান। তিনি লেখেন, এ ব্যাখ্যায় কোনো উহ্য শব্দ ধরার দরকার পড়ে না। বাক্যে যা আছে, অর্থও হুবহু তা-ই। তাহলে ভাইয়েরা পিতার সঙ্গে কথা বলছে এমন একজন হিসেবে, যাঁকে আল্লাহ চাইলে দেয়ালের কাছ থেকেও জবাব এনে দিতে পারেন। ব্যাখ্যাটি কার, সে নাম দেওয়া নেই। কুরতুবীও এ নিয়ে কোনো রায় দেন না।"
+          },
+          {
+            "en": "He follows it with a rule from Sibawayh about how far such dropping can go. You may not say speak to Hind when you mean Hind's servant, because that would confuse. He does not spell out the link; a reader may supply it. Hind can be spoken to, so the listener stops at her and never thinks of the servant. A town cannot, so the mind goes straight to the people in it. Al-Qurtubi ends by saying that the caravan is to be understood just as the town is.",
+            "bn": "এর পরেই তিনি সীবাওয়াইহের একটি নিয়ম আনেন, শব্দ উহ্য রাখা কতদূর চলে তা নিয়ে। হিন্দের গোলামকে বোঝাতে ‘হিন্দের সঙ্গে কথা বলো’ বলা যায় না, কারণ তাতে গোল বাধে। আয়াতের সঙ্গে এর যোগ তিনি খুলে বলেন না, পাঠক তা নিজেই ধরে নিতে পারেন। হিন্দের সঙ্গে কথা বলা যায়, তাই শ্রোতা হিন্দেই থেমে যাবে, গোলামের কথা তার মাথায়ই আসবে না। জনপদের সঙ্গে কথা বলা যায় না, তাই মন সোজা চলে যায় সেখানকার মানুষের কাছে। শেষে কুরতুবী বলেন, কাফেলার বেলায়ও কথাটা হুবহু জনপদের মতোই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Egypt, or One of Its Villages",
+          "bn": "মিসর, নাকি তার কোনো গ্রাম"
+        },
+        "p": [
+          {
+            "en": "Which town? The brothers give no name. Most of the commentaries read here say Egypt. At-Tabari says it in his own words and then from Qatada and from Ibn 'Abbas (RA), the second through Ibn Jurayj. So do al-Baghawi, al-Qurtubi and al-Muyassar, and Ma'arif al-Qur'an says the city in Egypt. Ibn Kathir gives Egypt from Qatada and, beside it, the view that it is some other place, without saying who held that or where the place was.",
+            "bn": "কোন জনপদ? ভাইয়েরা নাম বলেনি। এখানে পড়া বেশির ভাগ তাফসীর বলে মিসর। তাবারী কথাটা নিজের ভাষায় বলেন, তারপর আনেন কাতাদা ও ইবন আব্বাস (রাঃ) থেকে, দ্বিতীয়টি ইবন জুরাইজের সূত্রে। বাগাভী, কুরতুবী আর মুয়াসসারও বলেন মিসর। মাআরিফুল কুরআন বলে মিসরের শহরটি। ইবন কাসীর কাতাদা থেকে মিসর বলেন, আর তার পাশে রাখেন আরেকটি মত, এটি অন্য কোনো জায়গা। সে মত কার, আর জায়গাটা কোথায়, তা তিনি বলেন না।"
+          },
+          {
+            "en": "Two reports narrow it to a village. Al-Baghawi gives from Ibn 'Abbas (RA) that it was one of the villages of Egypt, from which they had travelled on to Egypt. Al-Qurtubi relays, with 'it is said', that it was one of its villages where they had stopped and bought their grain. So two answers stand under Ibn 'Abbas's name, Egypt in at-Tabari and a village in al-Baghawi. No commentary read here weighs one against the other, so both are left side by side.",
+            "bn": "দুটি বর্ণনা জায়গাটাকে গ্রামে নামিয়ে আনে। বাগাভী ইবন আব্বাস (রাঃ) থেকে আনেন, এটি মিসরের গ্রামগুলোর একটি, যেখান থেকে তারা মিসরে রওনা হয়েছিল। কুরতুবী ‘বলা হয়’ বলে আনেন, এটি মিসরের এমন এক গ্রাম, যেখানে তারা থেমেছিল আর খাদ্যশস্য কিনেছিল। তাহলে ইবন আব্বাস (রাঃ)-এর নামেই দুটি উত্তর: তাবারীতে মিসর, বাগাভীতে এক গ্রাম। এখানে পড়া কোনো তাফসীর একটিকে আরেকটির উপরে রাখেনি, তাই দুটিই পাশাপাশি থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Neighbours Who Rode Along",
+          "bn": "সঙ্গে ফিরেছিল পড়শিরাও"
+        },
+        "p": [
+          {
+            "en": "The second witness is al-'ir, the caravan. At-Tabari explains it as the company they were in and came back with. The same word was used of the brothers themselves in 12:70, when the crier called: O caravan, you are thieves. There a caravan stood accused; here a caravan is asked to testify. The two verses even end on words that sound alike, la-sariqun, thieves, and la-sadiqun, truthful. No commentary read here remarks on this, but a listener may hear it.",
+            "bn": "দ্বিতীয় সাক্ষী আল-ঈর, মানে কাফেলা। তাবারীর ব্যাখ্যায় এটি সেই দল, যার ভেতরে তারা ছিল আর যার সঙ্গে ফিরে এসেছে। ১২:৭০ আয়াতে এই শব্দেই ডাকা হয়েছিল ভাইদের। ঘোষক হেঁকেছিল: হে কাফেলা, তোমরা তো চোর। সেখানে কাফেলার ঘাড়ে অভিযোগ, এখানে কাফেলার কাছে সাক্ষ্য চাওয়া হচ্ছে। দুই আয়াতের শেষ শব্দ দুটিও শুনতে কাছাকাছি: লাসারিকূন, চোর, আর লাসাদিকূন, সত্যবাদী। এখানে পড়া কোনো তাফসীর এ মিলের কথা বলেনি। তবে শ্রোতার কানে তা ধরা পড়তে পারে।"
+          },
+          {
+            "en": "Al-Baghawi adds a detail about who was in it. People from Canaan, neighbours of Ya'qub (AS), had travelled with them. If so, the second witness lives close by. Egypt was far away, but a neighbour can be asked at his own door. Ibn Kathir widens what they could be asked. His gloss has the father ask these companions of the road about our truthfulness, our trustworthiness, our care and our guarding. So the caravan could also say how these men had behaved along the way.",
+            "bn": "কাফেলায় কারা ছিল, সে ব্যাপারে বাগাভী একটা তথ্য যোগ করেন। কানআনের কিছু লোক তাদের সঙ্গী হয়েছিল, তারা ইয়াকুব (আঃ)-এর প্রতিবেশী। তা হলে দ্বিতীয় সাক্ষী থাকে একেবারে কাছে। মিসর অনেক দূরে, কিন্তু প্রতিবেশীকে তার দরজায় গিয়েই জিজ্ঞেস করা যায়। কী জিজ্ঞেস করা যায়, ইবন কাসীর সেটাও বড় করে দেন। তাঁর ব্যাখ্যায় পথের এই সঙ্গীদের কাছে জানতে চাওয়া হবে আমাদের সত্যবাদিতা, আমানতদারি, দেখাশোনা আর পাহারার কথা। তাই পথে এই মানুষগুলোর আচরণ কেমন ছিল, কাফেলা সে কথাও বলতে পারবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Lied, Not Altered, Not Swapped",
+          "bn": "মিথ্যা নয়, অদলবদলও নয়"
+        },
+        "p": [
+          {
+            "en": "Wa-inna la-sadiqun: and we are truthful. At-Tabari ties it to the news they brought: truthful in what we have told you of him. Ibn Kathir fills in the content, that he stole and was taken for his theft. As-Sa'di unfolds the word into three denials, we have not lied, we have not altered, we have not swapped anything, and adds: this is what happened. At-Tabari has them say that the father, if he asks, will learn the truth of it.",
+            "bn": "ওয়া ইন্না লাসাদিকূন: আর আমরা সত্যবাদী। তাবারী কথাটাকে জুড়ে দেন তাদের আনা খবরের সঙ্গে: তার ব্যাপারে আপনাকে যা জানিয়েছি, তাতে আমরা সত্যবাদী। খবরটা কী, তা বলে দেন ইবন কাসীর: সে চুরি করেছে, আর চুরির দায়ে তাকে ধরে রাখা হয়েছে। সা'দী শব্দটাকে তিনটি অস্বীকারে খুলে দেন: আমরা মিথ্যা বলিনি, কিছু পাল্টাইনি, এক কথার জায়গায় আরেক কথা বসাইনি। তারপর যোগ করেন: এটাই ঘটেছে। তাবারীর ব্যাখ্যায় তারা বলে, পিতা জিজ্ঞেস করলেই এর সত্যতা জেনে যাবেন।"
+          },
+          {
+            "en": "The word has a past in this family, though the link is this page's own. In 12:17 the brothers told their father that he would not believe them even if they were truthful, and that day they were not. This time they report what they saw. The reader is told what they could not see: the cup was placed in the bag in 12:70, and in 12:76 Allah calls the plan His. So Binyamin was no thief, and his brothers, saying he had stolen, were not inventing it. How their father answered, and why a true report met an old doubt, is the subject of 12:83.",
+            "bn": "এ পরিবারে শব্দটার একটা অতীত আছে, তবে এই যোগটা এই পাতার নিজের। ১২:১৭ আয়াতে ভাইয়েরা পিতাকে বলেছিল, আমরা সত্যবাদী হলেও আপনি আমাদের বিশ্বাস করবেন না। সেদিন তারা সত্য বলেনি। এবার তারা যা দেখেছে, তা-ই জানাচ্ছে। যা তারা দেখতে পায়নি, পাঠককে তা জানানো হয়েছে: ১২:৭০ আয়াতে পেয়ালাটা বস্তায় রেখে দেওয়া হয়েছিল, আর ১২:৭৬ আয়াতে আল্লাহ পরিকল্পনাটিকে নিজের বলে জানান। তাই বিনইয়ামীন চোর ছিলেন না। আর ভাইয়েরা যে বলল তিনি চুরি করেছেন, সেটাও তারা বানিয়ে বলেনি। পিতা কী জবাব দিলেন, আর সত্য খবর কেন পুরোনো সন্দেহের মুখে পড়ল, সে আলোচনা ১২:৮৩ আয়াতের প্রবন্ধে।"
+          },
+          {
+            "en": "Al-Baghawi also speaks here of why Yusuf (AS) had not told his father where he was. The answer he calls sound is that Yusuf did it by the command of Allah, so that the trial of Ya'qub (AS) would increase, his reward be multiplied and his rank joined to that of his forefathers. Ma'arif al-Qur'an, from Tafsir Mazhari, also says that it was by Allah's command, as the reflection on 12:81 notes. The silence was obedience, and the honour of father and son is safe in it.",
+            "bn": "ইউসুফ (আঃ) কোথায় আছেন তা পিতাকে কেন জানাননি, বাগাভী এখানে সে কথাও বলেন। যে জবাবকে তিনি সঠিক বলেন তা হলো: ইউসুফ (আঃ) এটা করেছিলেন আল্লাহর আদেশে, যাতে ইয়াকুব (আঃ)-এর পরীক্ষা বাড়ে, সওয়াব বহুগুণ হয়, আর মর্যাদায় তিনি তাঁর পূর্বপুরুষদের সঙ্গে মিলিত হন। মাআরিফুল কুরআনও তাফসীরে মাযহারী থেকে জানায়, এটা ছিল আল্লাহর আদেশে। ১২:৮১ আয়াতের প্রবন্ধে তার উল্লেখ আছে। এ নীরবতা ছিল আনুগত্য, আর এতে পিতা ও পুত্র দুজনের সম্মানই অটুট থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lift the Suspicion Yourself",
+          "bn": "সন্দেহ নিজেই সরান"
+        },
+        "p": [
+          {
+            "en": "From this verse al-Qurtubi draws a rule of conduct. Whoever is in the right, and knows that he may be thought or imagined to be otherwise, should lift the suspicion and every doubt from himself and state plainly the truth he stands on, until no one has anything left to say. Ma'arif al-Qur'an takes the same rule from these verses and says whom it protects: the people looking on, so that they do not fall into the sin of unwarranted suspicion. Explaining yourself can be a kindness to them.",
+            "bn": "এ আয়াত থেকে কুরতুবী আচরণের একটা নিয়ম বের করেন। যে হকের উপর আছে, অথচ জানে যে তার ব্যাপারে উল্টো ধারণা হতে পারে, তার উচিত নিজের উপর থেকে অভিযোগ ও সব সন্দেহ সরিয়ে দেওয়া, আর যে সত্যের উপর সে আছে তা খোলাখুলি বলা। এতটাই, যেন কারও আর কিছু বলার না থাকে। মাআরিফুল কুরআনও এসব আয়াত থেকে একই নিয়ম নেয়, আর বলে দেয় এতে রক্ষা পায় কারা: যারা দেখছে, তারা যেন অকারণ সন্দেহের গুনাহে না পড়ে। তাই নিজের কথা খুলে বলাটাও অন্যের প্রতি দয়া হতে পারে।"
+          },
+          {
+            "en": "Both commentaries support it from the conduct of the Prophet ﷺ, citing al-Bukhari and Muslim. He was walking his wife Safiyya (RA) home from the mosque when two men passed, and he told them who she was. It weighed on them, and he explained that he feared Satan might cast something into their hearts. The narration, in al-Bukhari (2035) and Muslim (2175), tells of that night and does not mention this verse; its wording is in the reflection on 35:6. The Prophet ﷺ himself did not leave two passers-by with a question.",
+            "bn": "দুই তাফসীরই এর সমর্থনে নবী ﷺ-এর আমল আনে, বুখারী ও মুসলিমের বরাতে। স্ত্রী সাফিয়্যা (রাঃ)-কে তিনি মসজিদ থেকে বাড়ির দিকে এগিয়ে দিচ্ছিলেন, এমন সময় দুজন লোক পাশ দিয়ে গেলেন। তিনি তাঁদের জানিয়ে দিলেন ইনি কে। কথাটা তাঁদের কাছে ভারী ঠেকল। তখন তিনি বুঝিয়ে বললেন, তাঁর ভয় হয়েছিল শয়তান তাঁদের মনে কিছু ঢুকিয়ে দেবে। বর্ণনাটি বুখারী (২০৩৫) ও মুসলিমে (২১৭৫) আছে। এটি সেই রাতের ঘটনা, এ আয়াতের উল্লেখ তাতে নেই। এর মূল কথাগুলো আছে ৩৫:৬ আয়াতের প্রবন্ধে। নবী ﷺ নিজেও দুজন পথচারীকে মনে প্রশ্ন নিয়ে চলে যেতে দেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Branded by an Old Wrong",
+          "bn": "পুরোনো ভুল কারও পরিচয় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what a few brothers said in one story, and it licenses nothing against any living person or community. It also gives no one the right to brand another for good. These men had done a grave wrong to Yusuf (AS), and the Qur'an does not hide it. It also lets them be heard here telling the truth, and in 12:91 and 12:97 admitting their fault. Someone who once lied to us may be speaking truthfully today.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একটা কাহিনিতে কয়েকজন ভাইয়ের কথার বর্ণনা দেয়। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। কাউকে চিরদিনের জন্য দাগিয়ে দেওয়ার অধিকারও কাউকে দেয় না। এই ভাইয়েরা ইউসুফ (আঃ)-এর সঙ্গে বড় অন্যায় করেছিল, কুরআন তা আড়াল করে না। আবার এখানে তাদের সত্য কথাটাও শোনায়, আর ১২:৯১ ও ১২:৯৭ আয়াতে শোনায় নিজেদের দোষ স্বীকার করতে। যে একদিন আমাদের মিথ্যা বলেছিল, সে আজ সত্য বলতেই পারে।"
+          },
+          {
+            "en": "For the one who speaks, the verse shows a way to behave when trust is thin. Being offended that people hesitate does not help. What helps is to say the thing clearly, to point to those who saw it, and to leave the door open for checking. Their father's answer, in 12:83, is one of patience and of hope in Allah. Openness does not always bring belief at once. It is still the right way to carry a true word.",
+            "bn": "আস্থা যখন কমে যায়, তখন কথা বলার মানুষটি কী করবে, আয়াতটি তার একটা পথ দেখায়। কেউ দ্বিধা করছে বলে রাগ করে লাভ নেই। কাজে লাগে কথাটা পরিষ্কার করে বলা, যারা দেখেছে তাদের দেখিয়ে দেওয়া, আর যাচাইয়ের দরজা খোলা রাখা। তাঁদের পিতা ১২:৮৩ আয়াতে জবাব দেন ধৈর্য আর আল্লাহর কাছে আশা দিয়ে। খোলামেলা হলেই যে সঙ্গে সঙ্গে বিশ্বাস ফিরে আসে, তা নয়। তবু সত্য কথা বয়ে নেওয়ার এটাই ঠিক পথ।"
+          }
+        ]
+      }
+    ]
+  },
   "12:83": {
     "sections": [
       {

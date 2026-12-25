@@ -67665,6 +67665,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Speak of your people's faults as among us, without names and without excuses, and look for the desire of your own that is widening the split.",
     "lessonBn": "নিজের মানুষদের দোষের কথা বলুন আমাদের মধ্যে বলে, নাম না নিয়ে, অজুহাত না দিয়ে। আর খুঁজে দেখুন, আপনার নিজের কোন ঝোঁক ফাটলটা বাড়িয়ে দিচ্ছে।"
+  },
+  "12:82": {
+    "reflectionEn": "The brothers have hard news for their father, and they know he has reason to doubt them. Years before, they came home with a story about a wolf. So this message carries more than their own word. Ask the town we were in, they say, and ask the caravan we came back with. Then: we are truthful. This time they are telling what they saw, though the whole of it is hidden from them. There is something to learn in how they speak. They do not simply ask to be believed; they point to people who can be asked. When trust in me has worn thin, do I demand belief, or do I open the door and let others look?",
+    "reflectionBn": "পিতাকে একটা কঠিন খবর দিতে হবে। ভাইয়েরা জানে, তাদের সন্দেহ করার কারণ পিতার আছে। বহু বছর আগে তারা এক নেকড়ের গল্প নিয়ে ঘরে ফিরেছিল। তাই এবারের বার্তায় মুখের কথার চেয়ে বেশি কিছু আছে। তারা বলে, আমরা যে জনপদে ছিলাম তাকে জিজ্ঞেস করুন, যে কাফেলার সঙ্গে ফিরেছি তাকেও জিজ্ঞেস করুন। তারপর বলে, আমরা সত্যবাদী। এবার তারা যা দেখেছে তা-ই বলছে, যদিও পুরো ঘটনা তাদের চোখের আড়ালে। তাদের বলার ধরনে শেখার কিছু আছে। শুধু বিশ্বাস করতে বলে তারা থেমে যায় না, এমন মানুষদের দেখিয়ে দেয় যাদের জিজ্ঞেস করা যায়। আমার উপর কারও আস্থা যখন কমে আসে, আমি কি জোর করে বিশ্বাস চাই, নাকি দরজা খুলে দিয়ে বলি, নিজেই দেখে নিন?",
+    "pointsEn": [
+      "Who has good reason to doubt my word, and what have I done to make it easier for them to check it?",
+      "When someone questions my account, do I get angry first or explain first?",
+      "Is there a misunderstanding about me that one plain sentence could clear up today?",
+      "If the people I live, work or travel with were asked about my honesty, what would they say?",
+      "When someone who once wronged me brings me news, do I ask and check before I decide?"
+    ],
+    "pointsBn": [
+      "আমার কথায় সন্দেহ করার ন্যায্য কারণ কার আছে? সে যেন সহজে যাচাই করতে পারে, তার জন্য আমি কী করেছি?",
+      "কেউ আমার কথা নিয়ে প্রশ্ন তুললে আমি আগে রেগে যাই, নাকি আগে বুঝিয়ে বলি?",
+      "আমাকে নিয়ে এমন কোনো ভুল বোঝাবুঝি কি আছে, যা আজই একটা সোজা কথায় মিটে যেতে পারে?",
+      "যাদের সঙ্গে থাকি, কাজ করি বা পথ চলি, আমার সততা নিয়ে তাদের জিজ্ঞেস করা হলে তারা কী বলবে?",
+      "একদিন যে আমার সঙ্গে অন্যায় করেছিল, সে কোনো খবর আনলে আমি কি সিদ্ধান্তের আগে জিজ্ঞেস করি, যাচাই করি?"
+    ],
+    "lessonEn": "When you are in the right but may be doubted, say the truth plainly and let others check it, so that no one is left to think ill of you.",
+    "lessonBn": "আপনি হকের উপর আছেন, তবু কেউ সন্দেহ করতে পারে, এমন হলে সত্যটা খুলে বলুন আর যাচাই করার সুযোগ দিন, যাতে আপনাকে নিয়ে কারও মনে খারাপ ধারণা না থাকে।"
   }
 };
 
