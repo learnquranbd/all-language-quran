@@ -59233,6 +59233,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before asking how much to give, ask who is waiting: begin with your parents and those nearest to you, and count no good too small for Allah to know.",
     "lessonBn": "কত দেবেন ভাবার আগে ভাবুন কে অপেক্ষায় আছে। শুরু করুন মা-বাবা ও সবচেয়ে কাছের মানুষদের দিয়ে, আর কোনো ভালো কাজকেই এত ছোট ভাববেন না যে আল্লাহ তা জানবেন না।"
+  },
+  "2:239": {
+    "reflectionEn": "The verse before this asks me to stand before Allah in stillness. This one admits that danger can put stillness out of reach: if you fear, then pray on foot or riding. The posture may bend; the prayer is not forgotten. That concession belongs to real danger, not to my crowded afternoon, and that is what unsettles me. If someone running for their life is still shown a way to pray, what exactly is my reason for the prayer I let slip between two errands? Then comes a half I forget just as easily: when you are safe, remember Allah, as He taught you what you did not know. Safety is not where prayer ends. It is where the whole of it, unhurried and grateful, becomes possible again.",
+    "reflectionBn": "আগের আয়াত আমাকে আল্লাহর সামনে স্থির হয়ে দাঁড়াতে বলে। এ আয়াত মেনে নেয় যে বিপদে সেই স্থিরতা হাতের নাগালে থাকে না: ভয় করলে পায়ে হেঁটে কিংবা আরোহী অবস্থায় সালাত পড়ো। ভঙ্গি বদলাতে পারে, সালাতের কথা ভোলা হয় না। এই ছাড় সত্যিকারের বিপদের জন্য, আমার ব্যস্ত বিকেলের জন্য নয়। এখানেই আমি থমকে যাই। যে মানুষ প্রাণ বাঁচাতে ছুটছে, তাকেও যদি সালাতের পথ দেখানো হয়, তবে দুই কাজের ফাঁকে যে সালাত আমি হারিয়ে ফেলি, তার অজুহাতটা ঠিক কী? এরপর আসে আরেক অংশ, সেটাও আমি সহজে ভুলি: নিরাপদ হলে আল্লাহকে স্মরণ করো, যেভাবে তিনি শিখিয়েছেন যা তোমরা জানতে না। নিরাপদ হলেই সালাত শেষ হয়ে যায় না। বরং তখনই ধীরেসুস্থে, কৃতজ্ঞ মনে পুরো সালাতটা আবার পড়া যায়।",
+    "pointsEn": [
+      "When a day turns frightening or crowded, what is the first thing I let go of, and is it the prayer?",
+      "Have I been borrowing an excuse that belongs to real danger for what is only a busy hour?",
+      "If I were ill, travelling or badly shaken, would I know the form of prayer open to me, or would I simply stop?",
+      "After the last fear that passed, did I turn to Allah with thanks, or just get on with things?",
+      "Who taught me what I know of prayer, and have I ever thanked Allah for that teaching?"
+    ],
+    "pointsBn": [
+      "দিনটা যখন ভয়ের বা ব্যস্ততার হয়ে ওঠে, সবার আগে আমি কী ছেড়ে দিই? সেটা কি সালাত?",
+      "যে ছাড় সত্যিকারের বিপদের জন্য, নিছক ব্যস্ত সময়ের অজুহাতে আমি কি সেটাই ধার করছি?",
+      "অসুস্থ হলে, সফরে থাকলে বা খুব ভেঙে পড়লে কীভাবে সালাত পড়তে হয়, আমি কি জানি? নাকি তখন পড়াই ছেড়ে দেব?",
+      "শেষ যে ভয়টা কেটে গেল, তারপর কি আমি আল্লাহর শুকরিয়া করেছি, নাকি চুপচাপ নিজের কাজে ফিরে গেছি?",
+      "সালাত নিয়ে যা জানি, তা আমাকে কে শিখিয়েছিল? সেই শিক্ষার জন্য কি কখনো আল্লাহর শুকরিয়া করেছি?"
+    ],
+    "lessonEn": "When danger presses, pray in whatever way is open to you; when it passes, return to the full prayer and thank Allah for teaching you both.",
+    "lessonBn": "বিপদ চেপে ধরলে যেভাবে পারেন সেভাবেই সালাত পড়ুন; বিপদ কেটে গেলে পূর্ণ সালাতে ফিরে আসুন, আর দুটোই শেখানোর জন্য আল্লাহর শুকরিয়া করুন।"
   }
 };
 

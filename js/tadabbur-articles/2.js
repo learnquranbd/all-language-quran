@@ -20339,6 +20339,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:239": {
+    "sections": [
+      {
+        "h": {
+          "en": "When Standing Still Is Impossible",
+          "bn": "যখন স্থির দাঁড়ানো যায় না"
+        },
+        "p": [
+          {
+            "en": "Fa-in khiftum fa-rijalan aw rukbanan: and if you fear, then on foot or riding. The verse before, 2:238, told the believers to stand before Allah devoutly; this verse takes up the moment when that is out of reach. At-Tabari joins them in a single sentence: if you fear an enemy so that you cannot pray standing on the ground in devotion, then pray walking on your feet, in the midst of your fighting, or on the backs of your mounts, and that will suffice you.",
+            "bn": "ফাইন খিফতুম ফারিজালান আও রুকবানা: আর যদি তোমরা ভয় করো, তবে পায়ে হেঁটে কিংবা আরোহী অবস্থায়। আগের আয়াত, ২:২৩৮, মুমিনদের বলেছিল আল্লাহর সামনে বিনীতভাবে দাঁড়াতে। এ আয়াত ধরেছে সেই মুহূর্তের কথা, যখন তা আর সম্ভব হয় না। তাবারী দুটিকে এক বাক্যে জুড়ে দেন: শত্রুর ভয়ে যদি মাটিতে দাঁড়িয়ে বিনীতভাবে সালাত পড়তে না পারো, তবে লড়াইয়ের মধ্যেই পায়ে হেঁটে পড়ো, কিংবা বাহনের পিঠে বসে পড়ো। তখন সেটাই তোমাদের জন্য যথেষ্ট।"
+          },
+          {
+            "en": "Al-Qurtubi sees two states in turn. First comes standing in qunut, which he explains here as gravity, calm and stillness of the limbs; that is the usual state, the state of safety. Then comes the fear that breaks in at times, and with it the clarification that this worship does not fall away from a servant in any state. Ibn Kathir calls it the situation in which a person is kept from praying in the fullest manner.",
+            "bn": "কুরতুবীর চোখে এখানে পরপর দুটি অবস্থার কথা এসেছে। প্রথমটি কুনূতের সঙ্গে দাঁড়ানো। এখানে তিনি কুনূতের অর্থ করেন গাম্ভীর্য, প্রশান্তি আর অঙ্গপ্রত্যঙ্গের স্থিরতা। মানুষ সাধারণত এ অবস্থাতেই থাকে, এটা নিরাপত্তার অবস্থা। এরপর আসে সেই ভয়, যা মাঝে মাঝে হঠাৎ হানা দেয়। সঙ্গে এ কথাও পরিষ্কার করে দেওয়া হয় যে কোনো অবস্থাতেই বান্দার ওপর থেকে এ ইবাদত উঠে যায় না। ইবন কাসীরের ভাষায় এ হলো সেই অবস্থা, যখন মানুষ পরিপূর্ণভাবে সালাত আদায় করার সুযোগ পায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rijal Here Means Walkers",
+          "bn": "রিজাল মানে এখানে পথচারী"
+        },
+        "p": [
+          {
+            "en": "The first noun can mislead, because rijal is also the common plural of 'man'. Here it is the plural of rajil, a person going on foot. Al-Qurtubi explains that the verb is used of someone who has no mount and walks on his own feet. At-Tabari quotes a saying heard from the people of the Hijaz: so-and-so went to the House of Allah barefoot, on foot.",
+            "bn": "প্রথম শব্দটি ভুল বোঝাতে পারে, কারণ রিজাল 'পুরুষ' শব্দেরও পরিচিত বহুবচন। এখানে কিন্তু এটি রাজিল শব্দের বহুবচন, অর্থাৎ যে পায়ে হেঁটে চলে। কুরতুবী বলেন, যার বাহন নেই, নিজের পায়ে হাঁটে, তার বেলায় এ ক্রিয়া বলা হয়। হিজাযের লোকদের মুখে শোনা একটি কথাও তাবারী আনেন: অমুক খালি পায়ে হেঁটে আল্লাহর ঘরে গেছে।"
+          },
+          {
+            "en": "At-Tabari preserves Malik's answer when Ibn Wahb asked him about the phrase. It means riding and walking, he said; had people been meant, only rijalan would have come. Then he recited 22:27, where the pilgrims come rijalan and on every lean camel: they come walking and riding. So the two words describe two ways of moving, not two kinds of people. As for rukban, as-Sa'di names horses, camels and other mounts. The verb is left unspoken, and al-Qurtubi supplies it: pray.",
+            "bn": "ইবন ওয়াহব ইমাম মালিককে এ কথাটির অর্থ জিজ্ঞেস করেছিলেন। মালিকের উত্তর তাবারী তুলে রেখেছেন: এর অর্থ আরোহী আর পদচারী। মানুষ বোঝানো উদ্দেশ্য হলে শুধু রিজালান শব্দটিই আসত। এরপর তিনি ২২:২৭ পড়েন, যেখানে হাজিরা আসে রিজালান আর প্রতিটি শীর্ণ উটের পিঠে। তিনি বুঝিয়ে দেন, তারা আসে হেঁটে আর বাহনে চড়ে। তাই শব্দ দুটি চলার দুটি ধরন বোঝায়, দুই জাতের মানুষ নয়। রুকবান প্রসঙ্গে সা'দী ঘোড়া, উট ও অন্য বাহনের কথা বলেন। আয়াতে ক্রিয়াটি উহ্য আছে, কুরতুবী তা বসিয়ে দেন: সালাত পড়ো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fear Left Unnamed",
+          "bn": "যে ভয়ের নাম বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "What is feared? The verse does not say, and as-Sa'di explains the silence: it lets the words cover a disbeliever, an oppressor, a wild beast and every other kind of danger. At-Tabari agrees that Allah's Book singles out no type of fear, but he sets its weight. It is fear for life itself, when swords are drawn and clashing, or from an armed attacker, a pursuing beast, a charging camel or a flood that may drown; in short, wherever keeping the prayer's full form would most likely mean death.",
+            "bn": "ভয়টা কিসের? আয়াত তা বলে না। সা'দী এ নীরবতার কারণ বলেন: এতে কাফির, জালিম, হিংস্র জন্তু আর সব ধরনের বিপদ কথাটির মধ্যে এসে যায়। তাবারীও বলেন, আল্লাহর কিতাব এখানে ভয়ের কোনো বিশেষ ধরন আলাদা করেনি। তবে ভয়ের মাত্রা তিনি বেঁধে দেন। এ হলো প্রাণের ভয়: যখন তলোয়ার বেরিয়ে পড়েছে আর আঘাত চলছে, কিংবা ভয় সশস্ত্র হামলাকারীর, পিছু নেওয়া হিংস্র জন্তুর, তেড়ে আসা উটের, বা ডুবিয়ে দেওয়ার মতো বন্যার। মোটকথা, যেখানে পুরো নিয়মে সালাত পড়তে গেলে মৃত্যুর আশঙ্কাই বেশি।"
+          },
+          {
+            "en": "Al-Qurtubi records two finer points. Malik separated an enemy in battle from the rest: whoever prayed like this for fear of a beast or a flood, and then became safe, should preferably repeat the prayer within its time. Most jurists, he says, treat these fears alike. And ash-Shafi'i set how near an enemy must be: in plain sight, within reach of weapons, with the Muslims outside any fortress, or reported by a trustworthy person to be close and advancing. Otherwise, in his view, a person may not pray this way.",
+            "bn": "কুরতুবী এখানে দুটি সূক্ষ্ম কথা আনেন। মালিক যুদ্ধের শত্রুকে বাকি বিপদ থেকে আলাদা করেছেন। হিংস্র জন্তু বা বন্যার ভয়ে কেউ এভাবে সালাত পড়ল, তারপর নিরাপদ হলো; ওয়াক্ত থাকতে সালাতটি আবার পড়ে নেওয়া তাঁর কাছে পছন্দনীয়। কুরতুবী বলেন, অধিকাংশ ফকীহ এসব ভয়কে একই চোখে দেখেন। আর শত্রু কত কাছে হলে এ হুকুম খাটে, তার সীমা ঠিক করেছেন শাফিঈ: শত্রু চোখের সামনে, অস্ত্রের নাগালের মধ্যে, আর মুসলিমরা কোনো দুর্গের ভেতরে নেই; কিংবা বিশ্বস্ত কেউ খবর দিয়েছে যে শত্রু কাছেই, এগিয়ে আসছে। তা না হলে তাঁর মতে এভাবে সালাত পড়া যাবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nodding Where None Can Bow",
+          "bn": "যেখানে ইশারাই রুকূ ও সিজদা"
+        },
+        "p": [
+          {
+            "en": "How is such a prayer performed? Ibrahim an-Nakha'i, in at-Tabari, said a person prays whichever way he is facing, riding or on foot, by gestures, making the prostration lower than the bowing. Al-Baghawi extends this to someone running ahead of a beast or a flood. Mujahid allowed whatever a person can manage, a nod of the head or words on the tongue. Ibn Sirin, asked about the prayer of a man fleeing defeat, said only: however he can.",
+            "bn": "এমন সালাত পড়া হয় কীভাবে? তাবারীর বর্ণনায় ইবরাহীম নাখঈ বলেন, যেদিকে মুখ আছে সেদিকেই পড়বে, আরোহী হোক বা পদচারী, ইশারায়। সিজদার ইশারা হবে রুকূর চেয়ে নিচু। হিংস্র জন্তু বা বন্যার আগে আগে যে ছুটছে, বাগাভী তার বেলায়ও একই কথা বলেন। মুজাহিদ বলেন, যতটুকু পারে ততটুকুই, মাথার ইশারা হোক বা মুখের উচ্চারণ। পরাজিত হয়ে পালাচ্ছে এমন লোকের সালাত নিয়ে ইবন সীরীনকে জিজ্ঞেস করা হলে তিনি শুধু বলেন: যেভাবে পারে।"
+          },
+          {
+            "en": "At-Tabari keeps a scene from the field. Jabir ibn Ghurab recalled fighting under Harim ibn Hayyan, facing east, when the time came and the men called out: the prayer, the prayer! Harim told them that each man should make a prostration whichever way he was facing. In another version he adds: or whatever comes easily, which the narrator Abu Nadrah explained as a nod. The call came from the soldiers themselves.",
+            "bn": "ময়দানের একটি দৃশ্য তাবারী ধরে রেখেছেন। জাবির ইবন গুরাব বলেন, তাঁরা হারিম ইবন হাইয়ানের অধীনে লড়ছিলেন, মুখ ছিল পুব দিকে। এমন সময় ওয়াক্ত হলো, আর লোকেরা ডেকে উঠল: সালাত, সালাত! হারিম বললেন, যার মুখ যেদিকে আছে সেদিকেই সে একটি সিজদা করুক। আরেক বর্ণনায় তিনি যোগ করেন, অথবা যতটুকু সহজ হয়। বর্ণনাকারী আবূ নাদরা এর অর্থ করেন ইশারা। সালাতের ডাকটা এসেছিল সৈনিকদের মুখ থেকেই।"
+          },
+          {
+            "en": "Muslim records in one narration (839): \"Ibn Umar reported that the Messenger of Allah (ﷺ) observed prayer in danger on some day (in this way): a group stood with him (the Holy Prophet) (for prayer) and the other group stood In front of the enemy. Then those who were with (him) observed one rak'ah of prayer and they went back and the others came and they observed one rak'ah (with him). Then both the groups completed one rak'ah each. Ibn Umar said: When there is greater danger, then observe prayer even on the ride or with the help of gestures in a standing posture.\"",
+            "bn": "সহীহ মুসলিমের একটি বর্ণনায় (৮৩৯) ইবন উমর (রাঃ) বলেন: \"রাসূলুল্লাহ ﷺ তাঁর কোনো এক দিনে সালাতুল খাওফ আদায় করলেন। একদল তাঁর সঙ্গে দাঁড়াল, আরেক দল রইল শত্রুর মুখোমুখি। সঙ্গে যারা ছিল, তাদের নিয়ে তিনি এক রাকাত পড়লেন। তারপর তারা চলে গেল, অন্যরা এল, তাদের নিয়েও তিনি এক রাকাত পড়লেন। এরপর দুই দলই এক রাকাত এক রাকাত করে পূর্ণ করল। ইবন উমর বলেছেন: ভয় যখন এর চেয়েও বেশি হয়, তখন আরোহী অবস্থায় বা দাঁড়িয়ে ইশারায় সালাত পড়ো।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Ibn 'Umar (RA) keeps two cases apart. At-Tabari draws from his report that the Prophet ﷺ himself distinguished fear short of close combat from fear at its most severe, and that this verse means the second. The divided congregation belongs to 4:102. Al-Bukhari's longer version (4535) ends with the same allowance, facing the qiblah or not, and Nafi' adds that he does not think Ibn 'Umar said this except from the Messenger of Allah ﷺ. Another report there (943) attributes it to the Prophet ﷺ directly.",
+            "bn": "ইবন উমর (রাঃ) দুটি অবস্থা আলাদা রাখেন। তাঁর বর্ণনা থেকে তাবারী বলেন, মুখোমুখি লড়াই শুরু হয়নি এমন ভয় আর চরম ভয়, এ দুয়ের মধ্যে নবী ﷺ নিজেই পার্থক্য করেছেন, আর এ আয়াত দ্বিতীয়টির কথা বলে। দুই দলে ভাগ হয়ে জামাতের কথা আছে ৪:১০২ আয়াতে। বুখারীর দীর্ঘ বর্ণনার (৪৫৩৫) শেষেও একই অনুমতি আছে, কিবলার দিকে মুখ থাকুক বা না থাকুক। নাফি সেখানে বলেন, তাঁর ধারণা ইবন উমর এ কথা রাসূলুল্লাহ ﷺ-এর কাছ থেকেই বলেছেন। বুখারীর আরেক বর্ণনায় (৯৪৩) তা সরাসরি নবী ﷺ-এর কথা হিসেবে এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Short May It Become?",
+          "bn": "কত ছোট হতে পারে সালাত"
+        },
+        "p": [
+          {
+            "en": "The posture bends; does the count? At-Tabari would like the cycles not to be cut below their number in safety, but if someone prayed a single cycle he would consider it sufficient, because of Ibn 'Abbas's report that the prayer in fear is one cycle. Muslim has it (687), and the article on 4:102 and 4:103 gives it. In his reports, an-Nakha'i and az-Zuhri said two cycles, while Qatadah said two if he can, otherwise one.",
+            "bn": "ভঙ্গি তো নরম হলো, রাকাতের সংখ্যাও কি কমে? তাবারী এখানে নিজের পছন্দ জানিয়ে উত্তর দেন। নিরাপদ অবস্থায় রাকাত যত, তার চেয়ে না কমানোই তাঁর পছন্দ। তবে কেউ একটিমাত্র রাকাত পড়লে তিনি সেটাকে যথেষ্ট মনে করেন। দলিল ইবন আব্বাস (রাঃ)-এর বর্ণনা, যেখানে ভয়ের সালাত এক রাকাত। বর্ণনাটি মুসলিমে আছে (৬৮৭), আর ৪:১০২ ও ৪:১০৩ আয়াতের প্রবন্ধে তা আনা হয়েছে। তাঁর আনা বর্ণনায় নাখঈ ও যুহরী বলেন দুই রাকাত। কাতাদা বলেন, পারলে দুই, না পারলে এক।"
+          },
+          {
+            "en": "Al-Baghawi says most scholars hold that fear takes nothing from the number. Al-Qurtubi names Malik and ash-Shafi'i among those who allow no fewer cycles than the traveller's prayer, and passes on Ibn 'Abd al-Barr's advice: whoever prays two in his fear and his journey has left disagreement for certainty. Ad-Dahhak went the other way: one cycle, and two takbirs for someone who cannot manage it. These are reported positions, not a ruling for any reader.",
+            "bn": "বাগাভী বলেন, অধিকাংশ আলেমের মতে ভয়ের কারণে রাকাত কমে না। কুরতুবী মালিক ও শাফিঈসহ একদল আলেমের কথা বলেন, যাঁদের মতে মুসাফিরের সালাতের চেয়ে রাকাত আর কমে না। ইবন আবদিল বারের পরামর্শও তিনি আনেন: ভয় ও সফরে যে দুই রাকাত পড়ল, সে মতভেদ থেকে বেরিয়ে নিশ্চিত জায়গায় পৌঁছাল। দাহহাক গেছেন উল্টো দিকে: একটি রাকাত, তা-ও না পারলে দুই তাকবীর। এগুলো বর্ণিত মত, কোনো পাঠকের জন্য ফতোয়া নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Can the Prayer Wait?",
+          "bn": "সালাত কি দেরি করা যায়"
+        },
+        "p": [
+          {
+            "en": "And if even a gesture is impossible? Ibn Kathir quotes what al-Bukhari placed in his chapter on storming forts. Al-Awza'i said that when they cannot gesture, they delay the prayer until the fighting clears or they are safe, and a takbir alone does not suffice; Makhul agreed. Anas (RA) remembered the assault on the fort of Tustar at daybreak. The fighting blazed so fiercely that they could not pray until the day was well up; then they prayed with Abu Musa (RA), and the fort fell to them. The world and all it holds, Anas said, would not please him in place of that prayer.",
+            "bn": "কিন্তু ইশারাও যদি সম্ভব না হয়? দুর্গ আক্রমণের সময়কার সালাত নিয়ে বুখারী যে অধ্যায় বেঁধেছেন, ইবন কাসীর সেখান থেকে উদ্ধৃত করেন। আওযাঈ বলেন, ইশারাও না পারলে লড়াই থামা বা নিরাপদ হওয়া পর্যন্ত সালাত পিছিয়ে দেবে, শুধু তাকবীরে হবে না। মাকহুলের মতও তা-ই। আনাস (রাঃ) স্মরণ করেন ভোরের আলোয় তুসতার দুর্গ আক্রমণের কথা। লড়াই এমন জ্বলে উঠেছিল যে বেলা চড়ার আগে তাঁরা সালাত পড়তে পারেননি। তারপর আবূ মূসা (রাঃ)-এর সঙ্গে তা আদায় করেন, আর দুর্গও জয় হয়। আনাস (রাঃ) বলেন, সেই সালাতের বদলে দুনিয়া ও দুনিয়ার সবকিছু পেলেও তিনি খুশি হতেন না।"
+          },
+          {
+            "en": "Al-Bukhari, Ibn Kathir says, chose this view, citing the Trench and the road to Banu Qurayzah. There, in al-Bukhari's report (946), the Prophet ﷺ had said that nobody should pray 'Asr except at their place; when its time came on the way, some waited and others prayed, and he blamed neither. The majority disagree: the fear prayer, they say, was not yet legislated at the Trench. The other side replies that its coming later does not forbid delay in so rare a case, and that what the Companions did at Tustar became known and drew no objection.",
+            "bn": "ইবন কাসীরের মতে বুখারী এ মতটিই বেছে নিয়েছেন। তাঁর দলিল খন্দকের ঘটনা আর বনু কুরাইযার পথের ঘটনা। বুখারীর বর্ণনায় (৯৪৬) নবী ﷺ বলেছিলেন, কেউ যেন তাদের এলাকায় না পৌঁছে আসর না পড়ে। পথেই ওয়াক্ত হয়ে গেলে কেউ অপেক্ষা করলেন, কেউ পড়ে নিলেন, আর তিনি কোনো দলকেই দোষ দেননি। অধিকাংশ আলেমের মত ভিন্ন। তাঁরা বলেন, খন্দকের সময় সালাতুল খাওফের বিধানই আসেনি। অন্য পক্ষের জবাব: বিধান পরে এলেও এমন বিরল অবস্থায় দেরি করা নিষিদ্ধ হয়ে যায় না। তুসতারে সাহাবীরা যা করেছিলেন তা জানাজানি হয়েছিল, কেউ আপত্তি করেনি।"
+          },
+          {
+            "en": "As-Sa'di reads the verse as stress on the time itself. Prayer is commanded in its hour even when many of its pillars and conditions are impaired, so it may not be delayed even here, and praying like this is better, indeed more binding, than praying calmly after the time. Ma'arif al-Qur'an holds otherwise: a person may pray standing in place with gestures, but not while walking, and if actual fighting prevents that, the prayer may be delayed and made up. Which view to follow is a question for a qualified scholar.",
+            "bn": "সা'দী আয়াতটিকে দেখেন ওয়াক্তের ওপর জোর হিসেবে। অনেক রুকন ও শর্ত পূরণ না হলেও সালাত সময়মতোই পড়ার হুকুম এসেছে। তাই এমন কঠিন অবস্থায়ও দেরি করা যাবে না। ওয়াক্ত পেরিয়ে শান্তভাবে পড়ার চেয়ে এভাবে পড়াই উত্তম, বরং বেশি জরুরি। মাআরিফুল কুরআনের মত আলাদা: এক জায়গায় দাঁড়িয়ে ইশারায় পড়া যাবে, তবে হাঁটতে হাঁটতে নয়। লড়াইয়ের কারণে তা-ও না পারলে দেরি করে কাযা পড়া যাবে। কোন মত অনুসরণ করবেন, তা যোগ্য আলেমের কাছে জেনে নেওয়ার বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Safe From What, Exactly?",
+          "bn": "নিরাপদ হওয়া মানে কী"
+        },
+        "p": [
+          {
+            "en": "Fa-idha amintum: then when you are secure. For at-Tabari this means secure from the enemy who might have killed you while you were occupied with prayer, and from whatever else you feared. Ibn Zayd says the same: when you are safe, pray as Allah made it obligatory for you; the concession was for when fear came. Mujahid read it otherwise: you are secure when you have left the abode of travel for the abode of residence.",
+            "bn": "ফাইযা আমিনতুম: তারপর যখন তোমরা নিরাপদ হও। তাবারীর কাছে এর অর্থ, সালাতে ব্যস্ত থাকার সুযোগে যে শত্রু তোমাদের মেরে ফেলতে পারত তার থেকে নিরাপদ, আর অন্য যা কিছুর ভয় ছিল তা থেকেও। ইবন যায়দের কথাও তা-ই: নিরাপদ হলে আল্লাহ যেভাবে ফরজ করেছেন সেভাবে পড়ো, ছাড়টা ছিল ভয়ের সময়ের জন্য। মুজাহিদ অর্থ করেছেন অন্যভাবে: নিরাপদ হওয়া মানে সফরের জায়গা ছেড়ে বসবাসের জায়গায় ফিরে আসা।"
+          },
+          {
+            "en": "At-Tabari prefers the first reading and argues for it. All agree that once fear ends, the prayer is owed with its bowing and prostration, standing on the ground, even on a journey. The verse has not mentioned travel, only safety and severe fear. And had residence been meant, the wording would have been fa-idha aqamtum, when you have settled, not amintum. Fear can also end halfway through a prayer. Malik, al-Qurtubi reports, has the rider dismount and continue from where he was; Abu Yusuf lets nobody build on what came before.",
+            "bn": "তাবারী প্রথম অর্থটিই বেছে নেন, যুক্তিও দেন। সবাই একমত যে ভয় কেটে গেলে সফরে থাকলেও রুকূ-সিজদাসহ, মাটিতে দাঁড়িয়েই সালাত পড়তে হবে। আয়াতে সফরের কোনো উল্লেখ নেই, আছে শুধু নিরাপত্তা আর প্রচণ্ড ভয়ের কথা। আর ঘরে ফেরা বোঝানো উদ্দেশ্য হলে শব্দ হতো ফাইযা আকামতুম, যখন তোমরা থিতু হও; আমিনতুম নয়। ভয় আবার সালাতের মাঝখানেও কেটে যেতে পারে। কুরতুবী জানান, মালিকের মতে আরোহী তখন নেমে যেখানে ছিল সেখান থেকেই বাকিটা পড়বে। আবূ ইউসুফের মতে আগে পড়া অংশের সঙ্গে জুড়ে বাকিটা পড়া কারও চলবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taught, Therefore Thankful",
+          "bn": "শিখিয়েছেন, তাই শুকরিয়া"
+        },
+        "p": [
+          {
+            "en": "Fa-dhkuru-llaha: then remember Allah. Ibn Kathir explains this as the prayer restored: perform it as you were commanded, with its bowing, prostration, standing, sitting and humility complete, and he compares 4:103. Al-Baghawi says: pray the five prayers in full, with all that is due to them. As-Sa'di lets the words cover every kind of remembrance, the complete prayer among them. At-Tabari too looks beyond the prayer: remember Him in it and outside it, with thanks and praise for guiding you to the truth.",
+            "bn": "ফাযকুরুল্লাহ: তাহলে আল্লাহকে স্মরণ করো। ইবন কাসীরের ব্যাখ্যায় এ হলো সালাতকে আগের রূপে ফিরিয়ে আনা: যেভাবে হুকুম হয়েছে সেভাবে পড়ো, রুকূ, সিজদা, দাঁড়ানো, বসা আর খুশু সবই পূর্ণ করে। তিনি ৪:১০৩ আয়াতের সঙ্গে এর তুলনা টানেন। বাগাভী বলেন, পাঁচ ওয়াক্ত সালাত সব হক আদায় করে পুরোপুরি পড়ো। সা'দীর মতে কথাটির মধ্যে সব রকম জিকির আছে, পূর্ণাঙ্গ সালাতও তার মধ্যে পড়ে। তাবারীও সালাতের বাইরে তাকান: সালাতে ও সালাতের বাইরে আল্লাহকে স্মরণ করো, হকের পথ দেখানোর জন্য তাঁর শুকরিয়া আর প্রশংসা করে।"
+          },
+          {
+            "en": "The last words give the reason: as He taught you what you did not know. Al-Qurtubi relays a close reading: thank Him for teaching you this very prayer, so that no prayer slipped past you. At-Tabari reads it widely, as His rulings and the accounts of past nations and of what is to come. For Ibn Kathir it is guidance to faith and all that helps in this life and the next. As-Sa'di adds that thanks keeps the favour and increases it. In 2:151 almost the same words describe what the Messenger ﷺ was sent to teach.",
+            "bn": "শেষ কথাটুকু কারণ জানায়: যেভাবে তিনি তোমাদের শিখিয়েছেন, যা তোমরা জানতে না। কুরতুবী কাছের একটি অর্থ তুলে ধরেন: এই সালাতই তিনি শিখিয়েছেন, ফলে কোনো সালাত তোমাদের হাতছাড়া হয়নি, সেজন্য তাঁর শুকরিয়া করো। তাবারী অর্থটি ছড়িয়ে দেন: আল্লাহর বিধান, অতীত জাতিগুলোর খবর আর সামনে যা ঘটবে তার খবর। ইবন কাসীরের কাছে এ হলো ঈমানের পথ দেখানো, আর দুনিয়া-আখিরাতে যা কাজে লাগে তার সবটুকু শেখানো। সা'দী যোগ করেন, শুকরিয়ায় নিয়ামত টিকে থাকে, বাড়েও। রাসূল ﷺ কী শেখাতে এসেছেন, ২:১৫১ আয়াতে তা প্রায় একই শব্দে এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As Far as a Glance",
+          "bn": "চোখের ইশারা পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi ends with an argument from the prayer's own nature, which he relays from the scholars of his school. Salah at its root is supplication, and fear is the state that calls for supplication most, so fear does not cancel it. If fear does not, illness and the like have even less claim to. What is wanted, they say, is that the prayer be done in whatever way is possible, even if all that remains is a sign with the eye.",
+            "bn": "কুরতুবী শেষ করেন সালাতের স্বভাব থেকে টানা এক যুক্তি দিয়ে, যা তিনি নিজের মাযহাবের আলেমদের কাছ থেকে আনেন। সালাতের মূল হলো দুআ, আর দুআর দরকার সবচেয়ে বেশি ভয়ের সময়ে, তাই ভয় সালাতকে বাতিল করে না। ভয়ই যখন পারে না, অসুস্থতা বা তেমন কিছু তো আরও পারে না। তাঁদের কথায় উদ্দেশ্য হলো, যেভাবে সম্ভব সেভাবেই সালাত আদায় হোক, এমনকি চোখের ইশারা ছাড়া আর কিছু বাকি না থাকলেও।"
+          },
+          {
+            "en": "This verse teaches worshippers how to pray when their lives are in danger. It names no enemy, and nothing here licenses harm to any living person or community. Nor is it a pass for an ordinary busy day, since at-Tabari and al-Qurtubi tie it to fear for life. Anyone in real danger, or in a hospital bed, should ask a scholar which form fits. The rest of us can keep its order: do not let fear have the last word over prayer, and when it lifts, return to the full prayer.",
+            "bn": "প্রাণ যখন বিপদে, তখন কীভাবে সালাত পড়তে হয়, এ আয়াত মুসল্লিকে তা-ই শেখায়। কোনো শত্রুর নাম এতে নেই, আর জীবিত কোনো মানুষ বা সম্প্রদায়ের ক্ষতি করার কোনো অনুমতিও এখানে নেই। রোজকার ব্যস্ততার জন্যও এটা ছাড়পত্র নয়, কারণ তাবারী ও কুরতুবী একে প্রাণের ভয়ের সঙ্গে বেঁধেছেন। যিনি সত্যিই বিপদে আছেন বা হাসপাতালের বিছানায়, তিনি কোন নিয়মে পড়বেন তা আলেমের কাছে জেনে নিন। বাকিরা আয়াতের ক্রমটুকু মনে গেঁথে নিতে পারি: ভয়ের কাছে সালাতকে হার মানতে দেব না, আর ভয় কাটলে ফিরে আসব পূর্ণ সালাতে।"
+          }
+        ]
+      }
+    ]
+  },
   "2:240-242": {
     "sections": [
       {
