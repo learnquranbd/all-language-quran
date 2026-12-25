@@ -163,6 +163,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "14:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Name Comes Forward",
+          "bn": "এবার নামটা এল"
+        },
+        "p": [
+          {
+            "en": "The road of 14:1 ended on two descriptions of its Owner, the Mighty, the Praiseworthy. 14:2 opens with His name, Allah, says what belongs to Him, and then turns to a warning. The Book, the darknesses and those two descriptions are taken up in the reflection on 14:1, and the people under the warning are drawn, trait by trait, in the reflection on 14:3. Between them this verse has three things of its own: the Name, the ownership and the woe.",
+            "bn": "১৪:১ আয়াতের পথ শেষ হয়েছিল তার মালিকের দুটি গুণ দিয়ে: মহাপরাক্রমশালী, প্রশংসিত। ১৪:২ শুরু হয় তাঁর নাম দিয়ে, আল্লাহ। তারপর বলে কী কী তাঁর, আর শেষে আসে সাবধানবাণী। কিতাব, অন্ধকার আর ওই দুই গুণের আলোচনা আছে ১৪:১ আয়াতের আলোচনায়। সাবধানবাণী যাদের উপর, তাদের স্বভাব একে একে এসেছে ১৪:৩ আয়াতের আলোচনায়। মাঝখানে এ আয়াতের নিজের তিনটি জিনিস: নাম, মালিকানা আর দুর্ভোগের কথা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an marks the step from description to Name: after the two attributes comes Allah, that particular Being who created everything in the heavens and the earth and is its absolute Sovereign, with no partner or associate. The Muyassar lets both verses run as a single sentence, in which Islam is the road of Allah, the Prevailing, praised in every state, Allah to whom belongs what is in the heavens and the earth. The road is known by whose it is.",
+            "bn": "গুণ থেকে নামে আসার এই ধাপটা মাআরিফুল কুরআন ধরিয়ে দেয়। দুই গুণের পরে এলেন আল্লাহ, সেই সত্তা যিনি আসমান-জমিনের সবকিছু সৃষ্টি করেছেন, যিনি এর একচ্ছত্র অধিপতি, যাঁর কোনো শরীক নেই। মুয়াসসার দুই আয়াতকে এক বাক্যে পড়ে যায়: ইসলাম সেই আল্লাহর পথ, যিনি সবার উপর প্রবল, সব অবস্থায় প্রশংসিত, আসমান-জমিনে যা আছে সব যাঁর। পথের পরিচয় এখানে তার মালিকের পরিচয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Allahu or Allahi",
+          "bn": "আল্লাহু, নাকি আল্লাহি"
+        },
+        "p": [
+          {
+            "en": "The first word of the verse is recited in two ways. With a final u, Allahu, it begins a new sentence; with a final i, Allahi, it is carried on from the two descriptions before it. At-Tabari gives Allahu to the reciters of Madina and Sham generally, and Allahi to those of Iraq, Kufa and Basra. Al-Qurtubi names Nafi' and Ibn 'Amir, with others, for Allahu; al-Baghawi names Abu Ja'far and Ibn 'Amir. Both give Allahi to the remaining reciters.",
+            "bn": "আয়াতের প্রথম শব্দটা দুইভাবে তিলাওয়াত হয়। শেষে পেশ দিয়ে আল্লাহু পড়লে নতুন বাক্য শুরু হয়। যের দিয়ে আল্লাহি পড়লে আগের দুই গুণের সঙ্গে কথাটা জুড়ে থাকে। তাবারীর বর্ণনায় মদীনা ও শামের কারীরা সাধারণভাবে পড়েন আল্লাহু, আর ইরাক, কুফা ও বসরার কারীরা আল্লাহি। আল্লাহু পাঠে কুরতুবী নাম নেন নাফি' ও ইবন আমিরের, সঙ্গে আরও কয়েকজনের কথা বলেন। বাগাভী নাম নেন আবু জা'ফর ও ইবন আমিরের। দুজনেই বলেন, বাকি কারীরা পড়েন আল্লাহি।"
+          },
+          {
+            "en": "At-Tabari does not choose. These are two well-known readings, he says, each recited by leading reciters; their meaning is one, and whoever recites either is right. He adds that a person reading Allahu may intend the same joined sense, and raise the word only because it stands apart from the verse before. His example is 9:111, which says that Allah has bought from the believers their persons and their wealth, and 9:112, which then starts afresh: those who repent, those who worship.",
+            "bn": "তাবারী কোনো একটাকে বেছে নেন না। তাঁর কথায় দুটিই প্রসিদ্ধ কিরাআত, দুটিই বড় বড় কারী পড়েছেন, দুটির অর্থও এক। যে যেটাই পড়ুক, ঠিকই পড়ল। তিনি আরও বলেন, যিনি আল্লাহু পড়েন তিনিও হয়তো জোড়া অর্থটাই বোঝান, শুধু আগের আয়াত থেকে আলাদা বলে শব্দে পেশ দেন। তাঁর উদাহরণ ৯:১১১ ও ৯:১১২। প্রথমটি বলে, আল্লাহ মুমিনদের কাছ থেকে তাদের জান ও মাল কিনে নিয়েছেন। পরেরটি আবার নতুন করে শুরু হয়: তওবাকারী, ইবাদতকারী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Endings, Several Explanations",
+          "bn": "পেশ আর যেরের ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "On the reading Allahu, al-Qurtubi gives two ways to complete the sentence. Either 'to whom belongs' is itself the statement being made about Allah, or it describes Him and the statement is left unspoken: Allah, to whom belongs whatever is in the heavens and whatever is on the earth, is able to do all things. The first ends where the words end; the second leaves the listener to finish the thought.",
+            "bn": "আল্লাহু পড়লে বাক্যটা কীভাবে পূর্ণ হয়, কুরতুবী তার দুটি পথ দেখান। এক, 'যাঁর মালিকানায় সবকিছু' কথাটাই আল্লাহ সম্পর্কে মূল বক্তব্য। দুই, এটি তাঁর গুণ, আর মূল বক্তব্যটা উহ্য: আসমানসমূহে যা আছে আর পৃথিবীতে যা আছে সব যাঁর, সেই আল্লাহ সবকিছু করতে সক্ষম। প্রথমটায় কথা শেষ হয় শব্দের সঙ্গে সঙ্গেই। দ্বিতীয়টায় বাকি কথাটুকু শ্রোতা নিজের মনে পূর্ণ করে নেয়।"
+          },
+          {
+            "en": "On the reading Allahi, the explanations differ. Abu 'Amr, as al-Qurtubi and al-Baghawi cite him, held that the Name comes later in the wording but first in the sense: to the road of Allah, the Mighty, the Praiseworthy, to whom belongs what is in the heavens and on the earth. Others, al-Qurtubi reports, call the Name a substitute for the Praiseworthy and not a description, because Allah has become like a proper name, and a proper name is not used to describe. Al-Kisa'i, in at-Tabari's report, says the reader means it to be one continuous speech.",
+            "bn": "আল্লাহি পাঠের ব্যাখ্যায় মত একাধিক। কুরতুবী ও বাগাভীর উদ্ধৃতিতে আবু আমর বলেন, নামটা শব্দে পরে এলেও অর্থে আগে: আল্লাহর পথে, যিনি মহাপরাক্রমশালী, প্রশংসিত, আসমানসমূহে আর পৃথিবীতে যা আছে সব যাঁর। কুরতুবী আরেক দলের মত জানান। তাঁদের কাছে নামটা 'প্রশংসিত' শব্দের গুণ নয়, তার জায়গায় বসা বদল। কারণ আল্লাহ নামটা ব্যক্তিনামের মতো হয়ে গেছে, আর ব্যক্তিনাম দিয়ে কারও গুণ বলা হয় না। তাবারীর বর্ণনায় কিসাঈর কথা সোজা: যিনি যের দেন, তিনি পুরোটাকে একটানা এক কথা হিসেবে নেন।"
+          },
+          {
+            "en": "The choice also reaches the reciter's pause. The reciter Ya'qub, al-Qurtubi reports, read Allahu when he stopped at the Praiseworthy, the last word of 14:1, and Allahi when he went straight on. Ibn al-Anbari said that whoever reads Allahi pauses after 'and whatever is on the earth'. On that reading the road, its Owner and all that He owns are recited as a single sentence, and the warning starts after the pause.",
+            "bn": "কোথায় থামতে হবে, সে প্রশ্নেও এর প্রভাব পড়ে। কুরতুবী জানান, কারী ইয়াকুব ১৪:১ আয়াতের শেষ শব্দ আল-হামীদে থামলে পড়তেন আল্লাহু, আর না থেমে এগিয়ে গেলে পড়তেন আল্লাহি। ইবনুল আম্বারী বলেছেন, যিনি আল্লাহি পড়েন তিনি থামেন 'আর পৃথিবীতে যা আছে' বলার পর। এ পাঠে পথ, পথের মালিক আর তাঁর মালিকানার সবকিছু এক বাক্যেই তিলাওয়াত হয়ে যায়। সাবধানবাণী শুরু হয় থামার পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Is His, and How",
+          "bn": "কী তাঁর, কীভাবে তাঁর"
+        },
+        "p": [
+          {
+            "en": "Lahu: to Him belongs. At-Tabari says it plainly: He owns all that is in the heavens and all that is on the earth. Al-Qurtubi unfolds the word into four senses: it is His as property, as servants, by origination and by creation. The Muyassar has creation, ownership and disposal; as-Sa'di has dominion in creating, providing and managing. The lists differ in length, and none of them leaves a corner of either realm to a second owner.",
+            "bn": "লাহু: তাঁরই। তাবারী সোজা কথায় বলেন, আসমানসমূহে যা কিছু আছে আর পৃথিবীতে যা কিছু আছে, তিনি সবটার মালিক। কুরতুবী শব্দটাকে চারটি অর্থে খুলে দেন: মালিকানায় তাঁর, বান্দা হিসেবে তাঁর, উদ্ভাবনে তাঁর, সৃষ্টিতে তাঁর। মুয়াসসার বলে সৃষ্টি, মালিকানা ও পরিচালনার কথা। সা'দী বলেন রাজত্বের কথা, সৃষ্টিতে, রিযিকে আর ব্যবস্থাপনায়। তালিকাগুলো ছোট-বড়, তবে কোনোটিতেই আসমান বা জমিনের কোনো কোণ দ্বিতীয় মালিকের জন্য খালি থাকে না।"
+          },
+          {
+            "en": "One word in al-Qurtubi's list deserves a second look: 'abidan, as servants. Whatever is on the earth includes the person reading the verse. The same clause stands in 2:255 and 34:1, and the reflections there take up its other lessons. Here it comes after a road and before a warning, and it tells you something about yourself as you walk: you are not only heading towards the Owner of everything, you are part of what He owns.",
+            "bn": "কুরতুবীর তালিকার একটা শব্দের দিকে আরেকবার তাকানো দরকার: আবীদান, বান্দা হিসেবে। পৃথিবীতে যা কিছু আছে, তার মধ্যে এ আয়াতের পাঠকও আছেন। একই কথা ২:২৫৫ ও ৩৪:১ আয়াতেও এসেছে, এর অন্য শিক্ষাগুলো সেখানকার আলোচনায় আছে। এখানে কথাটা বসেছে পথের পরে, সাবধানবাণীর আগে। চলতে চলতে তা আপনাকে নিজের পরিচয়টাও জানিয়ে দেয়। আপনি শুধু সবকিছুর মালিকের দিকে যাচ্ছেন না, আপনি নিজেও তাঁর মালিকানার অংশ।"
+          },
+          {
+            "en": "Ibn Kathir sets the clause beside 7:158, where the Prophet ﷺ is told to present himself to all people as the Messenger of Allah, to whom belongs the dominion of the heavens and the earth. There the ownership says who stands behind the Messenger; here it says whose road the Book leads to. The reflection on 7:158 takes up that verse in full.",
+            "bn": "ইবন কাসীর কথাটাকে রাখেন ৭:১৫৮ আয়াতের পাশে। সেখানে নবী ﷺ-কে বলা হয়েছে সব মানুষের সামনে নিজের পরিচয় দিতে: তিনি সেই আল্লাহর রাসূল, আসমানসমূহ ও পৃথিবীর রাজত্ব যাঁর। সেখানে মালিকানার কথা জানিয়ে দেয় রাসূলকে কে পাঠিয়েছেন। এখানে জানিয়ে দেয়, কিতাব যে পথে নিয়ে যায় সে পথ কার। ওই আয়াতের পুরো আলোচনা ৭:১৫৮-এর পাতায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ownership Settles Worship",
+          "bn": "মালিক যিনি, ইবাদতও তাঁর"
+        },
+        "p": [
+          {
+            "en": "At-Tabari turns the description into the purpose of the Book. In his paraphrase Allah tells His Prophet ﷺ: We sent this Book down to you so that you call My servants to the worship of Him whose description this is. This verse has just given that description: He is the Owner of all that is in the heavens and all that is on the earth. Read with that paraphrase, the clause is not an aside between the road and the warning. It says whose worship the Book is calling people to.",
+            "bn": "তাবারী এই পরিচয়ের মধ্যে কিতাব নাযিলের উদ্দেশ্য দেখতে পান। তাঁর ভাষ্যে আল্লাহ নবী ﷺ-কে বলছেন: আমি তোমার প্রতি এ কিতাব নাযিল করেছি, যাতে তুমি আমার বান্দাদের ডাকো সেই সত্তার ইবাদতের দিকে, যাঁর পরিচয় এই। পরিচয়টা এ আয়াতেই এইমাত্র এসেছে: আসমানসমূহে যা আছে আর পৃথিবীতে যা আছে, তিনি সবকিছুর মালিক। তাবারীর এ কথার সঙ্গে মিলিয়ে পড়লে মালিকানার কথাটা পথ আর সাবধানবাণীর মাঝখানে বাড়তি কিছু থাকে না। কিতাব মানুষকে কার ইবাদতের দিকে ডাকছে, এ কথা তা-ই জানিয়ে দেয়।"
+          },
+          {
+            "en": "The Muyassar states what follows: creation, ownership and disposal are His, so worship must be for Him alone. The verse leaves no room for a second claim. Anything a person might turn to in place of Allah is itself somewhere in the heavens or on the earth, and so it is already among the things that are His. Ownership here is more than a fact about the sky. It settles whom a person may worship and call upon.",
+            "bn": "এরপর যা দাঁড়ায়, মুয়াসসার তা বলে দেয়: সৃষ্টি, মালিকানা ও পরিচালনা তাঁর, তাই ইবাদতও হতে হবে একমাত্র তাঁর। দ্বিতীয় কারও দাবির জায়গা এ আয়াতে থাকে না। আল্লাহর বদলে মানুষ যার দিকেই ফিরুক, সে নিজেও আসমান বা জমিনেরই কিছু, কাজেই আগে থেকেই তাঁর মালিকানায়। মালিকানা এখানে আকাশ নিয়ে দূরের কোনো তথ্য নয়। মানুষ কার ইবাদত করবে, কাকে ডাকবে, তার ফয়সালা এতেই হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Road as Evidence",
+          "bn": "পথই যখন প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di starts from the road itself. The path of Allah, he says, is among the greatest proofs of the attributes of perfection and majesty that are His. The One who set it up for His servants is mighty in authority and praised in His words, His acts and His rulings, and He is worshipped through acts of worship that are the stations of the straight path. In this picture worship does not lie beside the road. It is the road's own stages, reached one after another.",
+            "bn": "সা'দী শুরু করেন পথটা থেকেই। তাঁর কথায়, আল্লাহর যত পূর্ণতা আর মহিমার গুণ, তার সবচেয়ে বড় প্রমাণগুলোর একটি হলো তাঁর পথ। বান্দাদের জন্য যিনি এ পথ গড়েছেন, তাঁর কর্তৃত্ব পরাক্রমশালী, নিজের কথায়, কাজে ও হুকুমে তিনি প্রশংসিত। আর তাঁর ইবাদত হয় সেসব আমল দিয়ে, যেগুলো সরল পথের একেকটা মনজিল। এ ছবিতে ইবাদত পথের পাশে পড়ে থাকা কিছু নয়। ইবাদতই পথের মনজিল, একটার পর একটা পার হতে হয়।"
+          },
+          {
+            "en": "He then draws ownership and command together. Just as the dominion of the heavens and the earth is His, in creating, providing and managing, so the right to rule His servants through the rulings of religion is His too, because they are His property, and it does not befit Him to leave them suda, untended. The reflection on 75:36 takes up that word. A command, read this way, is a sign that whoever is commanded has not been forgotten.",
+            "bn": "তারপর তিনি মালিকানা আর হুকুমকে এক সুতোয় গাঁথেন। সৃষ্টি, রিযিক ও ব্যবস্থাপনায় আসমান-জমিনের রাজত্ব যেমন তাঁর, দ্বীনের বিধান দিয়ে বান্দাদের উপর হুকুম চালানোর হকও তেমনি তাঁর। কারণ তারা তাঁরই মালিকানায়, আর তাদের সুদা, মানে লাগামহীন, ছেড়ে রাখা তাঁর শানের সঙ্গে মানায় না। সুদা শব্দটির আলোচনা আছে ৭৫:৩৬ আয়াতের পাতায়। এভাবে দেখলে হুকুম পাওয়া মানে এই যে, যাকে হুকুম দেওয়া হলো তাকে ভুলে যাওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Woe, and Its Meanings",
+          "bn": "ওয়াইল শব্দের অর্থ"
+        },
+        "p": [
+          {
+            "en": "Wa-waylun li-l-kafirina min 'adhabin shadid: and woe to the disbelievers from a severe punishment. Al-Qurtubi quotes az-Zajjaj: wayl is a word said for punishment and ruin, and the severe punishment, al-Qurtubi adds, is that of Jahannam. Ma'arif al-Qur'an takes the word as severe punishment and a fatal end, and the Muyassar as ruin on the Day of Resurrection. At-Tabari takes it as a place, the valley that runs with the pus of the people of Jahannam. The narration about that valley, and how it was graded, is in the reflection on 2:78 and 2:79.",
+            "bn": "ওয়া ওয়াইলুল লিল কাফিরীনা মিন আযাবিন শাদীদ: আর কঠিন শাস্তির দুর্ভোগ কাফিরদের জন্য। কুরতুবী যাজ্জাজের কথা আনেন: ওয়াইল শব্দটা বলা হয় শাস্তি আর ধ্বংস বোঝাতে। কুরতুবী নিজে যোগ করেন, কঠিন শাস্তিটা জাহান্নামের। মাআরিফুল কুরআনের কাছে এর অর্থ কঠিন শাস্তি আর সর্বনাশা পরিণাম, মুয়াসসারের কাছে কিয়ামতের দিনের ধ্বংস। তাবারী শব্দটাকে নেন এক জায়গার নাম হিসেবে, যে উপত্যকায় জাহান্নামীদের পুঁজ বয়ে যায়। সে উপত্যকা নিয়ে বর্ণনাটি আর তার মান নিয়ে আলোচনা আছে ২:৭৮ ও ২:৭৯ আয়াতের পাতায়।"
+          },
+          {
+            "en": "As-Sa'di does not try to define it. Of this woe and this punishment he says only that its measure cannot be gauged and its matter cannot be described. The verse itself supplies a single adjective, shadid, severe, and stops. The commentators read here are brief as well, and a reader loses nothing by being as brief: the word is there to be taken seriously, not to be pictured in detail.",
+            "bn": "সা'দী এর সংজ্ঞা দিতে যান না। এই দুর্ভোগ আর এই শাস্তি নিয়ে তিনি শুধু বলেন, এর পরিমাণ মাপা যায় না, এর অবস্থা বর্ণনা করা যায় না। আয়াত নিজেও একটামাত্র বিশেষণ দেয়, শাদীদ, কঠিন। তারপর থেমে যায়। যে তাফসীরগুলো এখানে পড়া হয়েছে, সেগুলোও অল্প কথায় সেরেছে। পাঠকও অল্পে থামলে কিছু হারান না। শব্দটা এসেছে গুরুত্ব দিয়ে নেওয়ার জন্য, খুঁটিয়ে ছবি আঁকার জন্য নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Evidence First, Then Warning",
+          "bn": "আগে দলিল, পরে সাবধানবাণী"
+        },
+        "p": [
+          {
+            "en": "Why the woe? Several of the commentators tie it to a refusal. At-Tabari: it is for whoever denied Allah's oneness, worshipped another beside Him, and did not answer His Messenger's call to sincere tawhid. Ibn Kathir: woe to them on the Day of Resurrection, because they opposed you, O Muhammad, and denied you. Ma'arif al-Qur'an: they dismissed and denied the blessing of the Qur'an and preferred to go on living in their many darknesses.",
+            "bn": "দুর্ভোগ কেন? একাধিক তাফসীরকার একে জুড়ে দেন কোনো না কোনো অস্বীকারের সঙ্গে। তাবারী বলেন, এটা তার জন্য যে আল্লাহর একত্ব অস্বীকার করেছে, তাঁর সঙ্গে অন্যের ইবাদত করেছে, আর খাঁটি তাওহীদের দিকে রাসূলের ডাকে সাড়া দেয়নি। ইবন কাসীর বলেন, কিয়ামতের দিন তাদের দুর্ভোগ, কারণ হে মুহাম্মাদ, তারা তোমার বিরোধিতা করেছে, তোমাকে অস্বীকার করেছে। মাআরিফুল কুরআন বলে, কুরআনের মতো নিয়ামতকে তারা উড়িয়ে দিয়েছে, অস্বীকার করেছে, আর নানা অন্ধকারেই থেকে যেতে চেয়েছে।"
+          },
+          {
+            "en": "As-Sa'di notices the order. When Allah had made the proof and the evidence clear, he says, He then warned whoever would not yield to it. The two verses run just so: first the Book and the road, then the Name of the road's Owner and all that is His, and only after these the woe. 14:3 goes on to say what the people under it do.",
+            "bn": "সা'দীর চোখ পড়ে ক্রমটার দিকে। তিনি বলেন, দলিল আর প্রমাণ স্পষ্ট করে দেওয়ার পরই আল্লাহ সাবধান করেছেন তাদের, যারা তা মেনে নেয়নি। আয়াত দুটিও ঠিক এভাবেই এগোয়। আগে কিতাব আর পথ, তারপর পথের মালিকের নাম আর তাঁর মালিকানার কথা। দুর্ভোগের কথা আসে এসবের পরে। যাদের উপর এ সাবধানবাণী, তারা কী করে, তা বলবে ১৪:৩।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Word to Throw",
+          "bn": "কারও দিকে ছোড়ার শব্দ নয়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an says the warning is plainly for those who deny from the outset that the Qur'an is the word of Allah. It does not stop there. It goes on to those who believe in the Book and to their own dealings with it, and names three: reciting it, trying to understand it, and acting on it. At the end of a day those three become questions for oneself. When did I last recite it? Did I try to follow what it was saying? What did I do differently because of it? They are for me to answer, not to put to a neighbour.",
+            "bn": "মাআরিফুল কুরআন বলে, কুরআন যে আল্লাহর কালাম, এ কথা যারা গোড়াতেই অস্বীকার করে, সাবধানবাণী স্পষ্টতই তাদের জন্য। কথা সেখানেই থামে না। এরপর আসে যারা এ কিতাবে বিশ্বাস করে তাদের কথা, কিতাবের সঙ্গে তাদের নিজেদের আচরণের কথা। তিনটি কাজের নাম আসে: তিলাওয়াত করা, বোঝার চেষ্টা করা, আমল করা। দিনশেষে এই তিনটিই নিজের কাছে প্রশ্ন হয়ে দাঁড়ায়। শেষ কবে তিলাওয়াত করেছি? কী বলা হচ্ছে, তা বোঝার চেষ্টা করেছি? এর কারণে আমার কোন কাজটা বদলেছে? উত্তরগুলো আমার নিজের দেওয়ার, প্রতিবেশীকে জিজ্ঞেস করার নয়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes those who refused Allah's oneness and denied His Messenger ﷺ, and it licenses nothing against any living person or community. It gives nobody the right to say 'woe to you' to someone else: the word here is Allah's, and so is the judgement. None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse, and none of them reports an occasion for its revelation.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করছে তাদের, যারা আল্লাহর একত্ব মানেনি আর তাঁর রাসূল ﷺ-কে অস্বীকার করেছে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কাউকে 'তোমার দুর্ভোগ হোক' বলার অধিকারও কাউকে দেয় না। শব্দটা এখানে আল্লাহর, ফয়সালাও তাঁর। যে তাফসীরগুলো এখানে পড়া হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি, নাযিলের কোনো উপলক্ষও জানায়নি।"
+          },
+          {
+            "en": "What remains is a relation. The heavens, the earth and the reader have one Owner, and He has sent a Book, shown a road and told people whose road it is. A few verses later, in 14:8, Musa (AS) tells his people that if they and everyone on earth were to disbelieve, Allah would still be free of need and praiseworthy. So the call is not for His benefit. It is for the one who hears it, and an answer can begin today with one line of His Book, recited, understood and lived.",
+            "bn": "শেষে যা থাকে, তা একটা সম্পর্ক। আসমান, জমিন আর এ আয়াতের পাঠক, সবার মালিক একজন। তিনি কিতাব পাঠিয়েছেন, পথ দেখিয়েছেন, পথটা কার তা-ও জানিয়ে দিয়েছেন। কয়েক আয়াত পরে, ১৪:৮-এ, মূসা (আঃ) তাঁর কওমকে বলেন, তারা আর পৃথিবীর সবাই মিলে কুফরি করলেও আল্লাহ অভাবমুক্ত, প্রশংসিত। তাই এ ডাক তাঁর নিজের লাভের জন্য নয়, যে শোনে তার জন্য। সাড়া দেওয়া শুরু হতে পারে আজই, তাঁর কিতাবের একটা লাইন দিয়ে: তিলাওয়াত করে, বুঝে, জীবনে এনে।"
+          }
+        ]
+      }
+    ]
+  },
   "14:3": {
     "sections": [
       {

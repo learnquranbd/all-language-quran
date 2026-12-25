@@ -64853,6 +64853,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When the verdict has not come, leave it with Allah: keep turning back to Him yourself, and speak of others with hope, because no servant knows how another's story will end.",
     "lessonBn": "ফয়সালা না আসা পর্যন্ত তা আল্লাহর হাতেই ছেড়ে দিন। নিজে তাঁর দিকে ফিরতে থাকুন, আর অন্যের কথা বলুন আশা নিয়ে। কার শেষ কেমন হবে, কোনো বান্দা তা জানে না।"
+  },
+  "14:2": {
+    "reflectionEn": "The road out of the darknesses has an Owner, and this verse gives His name: Allah, to whom belongs whatever is in the heavens and whatever is on the earth. I say my house, my time, my child, my own body, and every one of them is on that list. So am I. What I hold, I hold from Him. And the One who owns me has not left me untended: He sent a Book and showed me a road. Then comes a grave word, woe, for those who refuse Him. It is not mine to aim at anyone. I can only let it ask me how I treat the Book that was sent to lead me out.",
+    "reflectionBn": "অন্ধকার থেকে বেরোনোর যে পথ, তার একজন মালিক আছেন। এ আয়াত তাঁর নামটা জানিয়ে দেয়: আল্লাহ, আসমানসমূহে যা কিছু আছে আর পৃথিবীতে যা কিছু আছে, সবই যাঁর। আমি বলি আমার ঘর, আমার সময়, আমার সন্তান, আমার শরীর। এর প্রতিটিই সেই তালিকায় আছে। আমিও আছি। আমার হাতে যা আছে, তাঁর কাছ থেকেই পাওয়া। আর যিনি আমার মালিক, তিনি আমাকে এমনি ছেড়ে রাখেননি। কিতাব পাঠিয়েছেন, পথ দেখিয়েছেন। তারপর আসে এক ভারী শব্দ, দুর্ভোগ, যারা তাঁকে মানতে রাজি নয় তাদের জন্য। শব্দটা কারও দিকে তাক করার অধিকার আমার নেই। আমি শুধু নিজেকে জিজ্ঞেস করতে পারি, যে কিতাব আমাকে বের করে আনতে এসেছে, তার সঙ্গে আমার আচরণ কেমন?",
+    "pointsEn": [
+      "What do I call mine most easily, and how would I treat it today if I remembered whose it is?",
+      "When I am afraid, whom or what do I turn to first, and is it not itself among the things that belong to Allah?",
+      "Do I hear Allah's commands as a weight, or as a sign that He has not left me untended?",
+      "When did I last recite a line of the Qur'an, try to understand it, and then act on it?",
+      "When I meet a warning in the Qur'an, do I think first of other people or of myself?"
+    ],
+    "pointsBn": [
+      "কোন জিনিসটাকে আমি সবচেয়ে সহজে 'আমার' বলি? আসল মালিক কে, তা মনে রাখলে আজ সেটার সঙ্গে আমার আচরণ কেমন হতো?",
+      "ভয় পেলে আমি প্রথমে কার কাছে বা কীসের কাছে ছুটে যাই? সে নিজেও কি আল্লাহর মালিকানার মধ্যেই নয়?",
+      "আল্লাহর হুকুম কি আমার কাছে বোঝা মনে হয়, নাকি বুঝি যে তিনি আমাকে এমনি ছেড়ে রাখেননি?",
+      "শেষ কবে কুরআনের একটা লাইন তিলাওয়াত করে, বোঝার চেষ্টা করে, তার উপর আমল করেছি?",
+      "কুরআনে কোনো সাবধানবাণী পড়লে আগে কার কথা মনে আসে, অন্যদের, না নিজের?"
+    ],
+    "lessonEn": "Live as someone who belongs to Allah: worship Him alone, hold what you have as His, and let the warnings of His Book turn you to yourself first.",
+    "lessonBn": "আল্লাহর মালিকানার মানুষ হয়ে বাঁচুন: ইবাদত করুন শুধু তাঁর, হাতে যা আছে তা তাঁরই জিনিস বলে রাখুন, আর তাঁর কিতাবের সাবধানবাণী শুনে আগে নিজের দিকে তাকান।"
   }
 };
 
