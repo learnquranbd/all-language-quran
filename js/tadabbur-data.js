@@ -65987,6 +65987,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Stay close to Allah in both seasons: thank Him when life is easy, and when it hurts keep asking, because a late answer is no reason to lose hope in Him.",
     "lessonBn": "সুখে-দুঃখে আল্লাহর কাছাকাছি থাকুন: ভালো দিনে শোকর করুন, আর কষ্টের দিনে চাইতে থাকুন, কারণ জবাব আসতে দেরি হওয়া তাঁর উপর আশা হারানোর কারণ নয়।"
+  },
+  "24:1": {
+    "reflectionEn": "Before it gives a single command, the surah introduces itself. This is a surah: We sent it down, We made it binding, We placed clear signs in it, so that you may remember. Only then do the rulings begin, on guarding my own chastity and other people's good names, on asking leave at a door, on lowering the gaze. It is like a letter with a line written across the top: this is meant for you. I can easily come to such verses looking for someone else's fault. The opening does not let me. It says you, and today that is whoever is reading. Something has been sent to me and made plain, and it asks to be remembered when the moment comes, not only admired.",
+    "reflectionBn": "একটা হুকুম দেওয়ার আগেই সূরাটি নিজের পরিচয় দিচ্ছে। এ এক সূরা: আমি তা নাযিল করেছি, তা ফরয করেছি, তাতে সুস্পষ্ট আয়াত রেখেছি, যেন তোমরা মনে রাখো। বিধানের কথা শুরু হয় এর পরে: নিজের সতীত্ব আর অন্যের সুনাম রক্ষা, কারও দরজায় অনুমতি চাওয়া, দৃষ্টি নামিয়ে রাখা। যেন এক চিঠি, যার মাথায় লেখা: এ চিঠি আপনার জন্যই। এমন আয়াতের কাছে আমি সহজেই অন্যের দোষ খুঁজতে চলে আসি। শুরুর কথাটাই আমাকে থামিয়ে দেয়। বলা হচ্ছে 'তোমরা', আর আজ যে পড়ছে, সে-ও তাদেরই একজন। আমার কাছে কিছু পাঠানো হয়েছে, খুলে বুঝিয়েও দেওয়া হয়েছে। পাতায় দেখে মুগ্ধ হওয়াই যথেষ্ট নয়, সময়মতো তা মনে পড়া চাই।",
+    "pointsEn": [
+      "Which command in this surah do I know well, yet quietly treat as if it were addressed to other people?",
+      "When I open the Qur'an, am I reading words sent to me, or gathering words to use on someone else?",
+      "What did I once learn clearly from the Qur'an and have since let slip, and how can I bring it back this week?",
+      "Is there a duty I call unclear only because I do not want to carry it?",
+      "With whom at home could I sit and learn one passage of this surah, so that we both know it first-hand?"
+    ],
+    "pointsBn": [
+      "এ সূরার কোন হুকুমটা আমি ভালো করেই জানি, অথচ মনে মনে ধরে নিই সেটা অন্যদের জন্য?",
+      "কুরআন খুলে আমি কি নিজের কাছে পাঠানো কথা পড়ি, নাকি অন্যকে শোনানোর মতো কথা জোগাড় করি?",
+      "কুরআন থেকে পরিষ্কার শিখেছিলাম, পরে হাত ফসকে গেছে, এমন কী আছে? এ সপ্তাহেই তা কীভাবে ফিরিয়ে আনতে পারি?",
+      "এমন কোনো দায়িত্ব কি আছে, যা বইতে চাই না বলেই আমি 'বুঝি না' বলে সরিয়ে রাখি?",
+      "ঘরের কার সঙ্গে বসে এ সূরার একটা অংশ শিখতে পারি, যাতে দুজনেই তা সরাসরি জানি?"
+    ],
+    "lessonEn": "Read each command in the Qur'an as sent to you and binding on you first, and keep returning to its clear signs until they come to mind when you need them.",
+    "lessonBn": "কুরআনের প্রতিটি হুকুম আগে নিজের জন্য নাযিল হওয়া, নিজের উপর ফরয কথা হিসেবে পড়ুন, আর এর সুস্পষ্ট আয়াতগুলোর কাছে বারবার ফিরুন, যেন দরকারের সময় তা মনে পড়ে।"
   }
 };
 

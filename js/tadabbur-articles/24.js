@@ -11,6 +11,154 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "24:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Surah That Introduces Itself",
+          "bn": "নিজের পরিচয় দিয়ে শুরু"
+        },
+        "p": [
+          {
+            "en": "Suratun anzalnaha wa faradnaha wa anzalna fiha ayatin bayyinatin la'allakum tadhakkarun: a surah which We have sent down and made binding, and in which We have sent down clear signs, so that you may remember. Nine Arabic words, and not yet a single command. The surah speaks about itself first: who sent it, what it lays on its hearers, what it holds and what it is for. Of all the surahs in the mushaf, this alone begins with the word surah.",
+            "bn": "সূরাতুন আনযালনাহা ওয়া ফারাদনাহা ওয়া আনযালনা ফীহা আয়াতিম বাইয়িনাতিল লা'আল্লাকুম তাযাক্কারূন: এ এক সূরা, যা আমি নাযিল করেছি ও ফরয করেছি, আর তাতে সুস্পষ্ট আয়াত নাযিল করেছি, যেন তোমরা মনে রাখো। আরবিতে নয়টি শব্দ, এখনো কোনো হুকুম আসেনি। সূরাটি আগে নিজের কথা বলছে: কে পাঠিয়েছেন, শ্রোতার উপর কী দায়িত্ব দিচ্ছে, ভেতরে কী আছে, আর কেন এসেছে। মুসহাফের সব সূরার মধ্যে কেবল এটিই শুরু হয়েছে 'সূরা' শব্দটি দিয়ে।"
+          },
+          {
+            "en": "The commentators ask what this first word hangs on. At-Tabari, al-Baghawi, Ibn Kathir and as-Sa'di all supply an unspoken this: this is a surah. Al-Qurtubi also records a view that makes surah the subject and finds its predicate in 24:2; the reflections on 9:1, 19:2 and 39:1 go further into that grammar. On where it came down he reports no dispute: Madinan, by consensus. The commentaries read here give no occasion for this verse, and none of them attaches a hadith of the Prophet ﷺ to it.",
+            "bn": "প্রথম শব্দটি বাক্যে কীসের উপর দাঁড়িয়ে আছে, তাফসীরকারেরা সে প্রশ্ন তুলেছেন। তাবারী, বাগাভী, ইবন কাসীর ও সা'দী সবাই একটি অনুক্ত 'এই' ধরে নেন: এই হলো এক সূরা। কুরতুবী আরেকটি মতও আনেন, যেখানে 'সূরা' উদ্দেশ্য আর তার বিধেয় আছে ২৪:২ আয়াতে। এই ব্যাকরণ নিয়ে আরও কথা আছে ৯:১, ১৯:২ ও ৩৯:১ আয়াতের আলোচনায়। কোথায় নাযিল হয়েছে, তা নিয়ে তিনি কোনো মতভেদ জানান না: সবার ঐকমত্যে মাদানী। এখানে পড়া তাফসীরগুলো এ আয়াতের কোনো শানে নুযূল দেয় না, এর সঙ্গে নবী ﷺ-এর কোনো হাদীসও জুড়ে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Say It of This One",
+          "bn": "এ সূরার বেলায় আলাদা করে কেন"
+        },
+        "p": [
+          {
+            "en": "Every surah of the Qur'an was sent down. Why, then, say so here? Ibn Kathir answers in a single line: the wording draws attention to the care this surah is owed, and it does not deny the same of the others. So the verse is no ground for ranking surahs against each other. It works more like a hand laid on the reader's arm before the reading begins, asking for the attention that what follows will need.",
+            "bn": "কুরআনের প্রতিটি সূরাই তো নাযিল হয়েছে। তাহলে এটির বেলায় আলাদা করে বলা কেন? ইবন কাসীর এক লাইনে জবাব দেন: এ সূরা কতটা যত্ন পাওয়ার যোগ্য, এ কথায় সেদিকে দৃষ্টি ফেরানো হয়েছে, আর অন্য সূরাগুলোর বেলায় তা অস্বীকার করা হয়নি। কাজেই এ আয়াত ধরে এক সূরাকে অন্যগুলোর উপরে তোলার সুযোগ নেই। পড়া শুরুর আগে কেউ যেন পাঠকের হাতে আলতো করে হাত রাখল, সামনের কথাগুলো যে মনোযোগ চায় তা চেয়ে নিল।"
+          },
+          {
+            "en": "As-Sa'di hears two things in We sent it down. It came as a mercy from Allah to His servants, and He guarded it from every devil. The first is worth holding on to, because the surah goes on to speak of grave wrongs and firm limits. On his reading, the earliest thing to be known about all of it is that it was sent as a mercy. A reader who forgets that may hear only sternness in the pages ahead; this last inference is drawn here, not by him.",
+            "bn": "'আমি তা নাযিল করেছি' কথাটিতে সা'দী দুটি জিনিস শোনেন। এ সূরা এসেছে বান্দাদের প্রতি আল্লাহর রহমত হয়ে, আর তিনি একে প্রত্যেক শয়তান থেকে হেফাজত করেছেন। প্রথম কথাটা মনে ধরে রাখার মতো, কারণ সামনে এ সূরা গুরুতর অন্যায় আর কঠিন সীমার কথা বলবে। তাঁর ব্যাখ্যা ধরলে পুরো সূরা সম্পর্কে সবার আগে জানার বিষয় এটাই যে, তা এসেছে রহমত হয়ে। এ কথা ভুলে গেলে পাঠক সামনের পাতাগুলোয় হয়তো শুধু কঠোরতাই শুনবেন। শেষ কথাটি অবশ্য এখানকার ভাবনা, তাঁর নয়।"
+          },
+          {
+            "en": "The verb of sending comes twice. Anzalnaha, We sent it down, is said of the whole surah; wa anzalna fiha, and We sent down in it, is said of the signs inside. Faradnaha, We made it binding, stands between the two, and We is the speaker each time. The commentaries read here do not dwell on the repetition, so only what the wording itself shows is claimed: the surah as a whole is from Him, and so is each clear sign within it.",
+            "bn": "নাযিল করার ক্রিয়াটি এসেছে দুবার। আনযালনাহা, আমি তা নাযিল করেছি, বলা হয়েছে গোটা সূরা নিয়ে। ওয়া আনযালনা ফীহা, আর তাতে আমি নাযিল করেছি, বলা হয়েছে ভেতরের আয়াতগুলো নিয়ে। এ দুটির মাঝখানে আছে ফারাদনাহা, আমি তা ফরয করেছি। তিনবারই বক্তা 'আমি'। এখানে পড়া তাফসীরগুলো এই পুনরাবৃত্তি নিয়ে আলাদা কিছু বলে না, তাই শব্দে যতটুকু দেখা যায় ততটুকুই বলা চলে: পুরো সূরাটি তাঁর কাছ থেকে, এর প্রতিটি সুস্পষ্ট আয়াতও তাঁরই কাছ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word for High Standing",
+          "bn": "উঁচু মর্যাদার এক নাম"
+        },
+        "p": [
+          {
+            "en": "What does the word surah itself mean? Al-Qurtubi answers that in the language it is a name for a noble rank, and that this is why a surah of the Qur'an is called one. His witness is a line of verse he gives as Zuhayr's: \"Do you not see that Allah has given you a surah, beneath which you see every king wavering?\" (our translation). The surah in that line is no chapter of a book. It is a height of honour, and beside it kings look unsteady.",
+            "bn": "'সূরা' শব্দটির নিজের অর্থ কী? কুরতুবী বলেন, আরবি ভাষায় এটি উচ্চ মর্যাদার নাম, আর এ কারণেই কুরআনের সূরাকে সূরা বলা হয়। সাক্ষী হিসেবে তিনি একটি কবিতার লাইন আনেন, যা তিনি যুহাইরের বলে উল্লেখ করেছেন: \"তুমি কি দেখো না, আল্লাহ তোমাকে এমন এক সূরা দিয়েছেন, যার নিচে প্রত্যেক রাজাকে তুমি টলমল করতে দেখো?\" (আমাদের অনুবাদ)। এখানে সূরা মানে কোনো বইয়ের অধ্যায় নয়। এ হলো সম্মানের এমন উচ্চতা, যার পাশে রাজারাও নড়বড়ে।"
+          },
+          {
+            "en": "At-Tabari only touches on this here. Surah, he says, describes what stands raised up, and he sends his reader back to the place where he has already brought the evidence. As-Sa'di and al-Muyassar put the thought straight into their paraphrases: a surah great in worth, a mighty surah of the Qur'an. On this account the first word is praise before it is a label. The reader is told that what lies ahead stands high, and is then told, in the next breath, that it has been sent down to people.",
+            "bn": "তাবারী এখানে কথাটা শুধু ছুঁয়ে যান। তাঁর কথায়, যা উঁচু হয়ে আছে 'সূরা' তারই বর্ণনা, আর এর প্রমাণ তিনি আগে যেখানে দিয়েছেন পাঠককে সেখানে ফিরিয়ে দেন। সা'দী ও মুয়াসসার ভাবটা সরাসরি নিজেদের ব্যাখ্যায় বসিয়ে দেন: মহান মর্যাদার এক সূরা, কুরআনের এক মহান সূরা। এ হিসেবে প্রথম শব্দটি নাম হওয়ার আগে প্রশংসা। পাঠক জানতে পারেন, সামনে যা আছে তার আসন অনেক উঁচুতে। আর ঠিক পরের শব্দেই জানতে পারেন, সেই উঁচু জিনিসই নামিয়ে দেওয়া হয়েছে মানুষের কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verb, Two Recitations",
+          "bn": "এক শব্দ, দুই রকম পাঠ"
+        },
+        "p": [
+          {
+            "en": "The weight of the verse rests on faradnaha, and the reciters have it in two ways. With a light ra', as in the text quoted above, at-Tabari gives it to the reciters of Madinah, Kufah and Sham in general, and explains: We made the rulings in it obligatory on you, bound you to them and made that clear to you. With a doubled ra', farradnaha, he gives it to some reciters of the Hijaz and Basra. Al-Baghawi names two of them, Abu 'Amr and Ibn Kathir, the reciter and not the commentator.",
+            "bn": "আয়াতের ভার ফারাদনাহা শব্দটির উপর, আর কারীরা তা পড়েছেন দুভাবে। উপরে উদ্ধৃত পাঠে 'রা' হালকা। তাবারীর হিসাবে মদীনা, কুফা ও শামের কারীরা সাধারণভাবে এভাবেই পড়েন। এর ব্যাখ্যায় তিনি বলেন: এতে যেসব বিধান আছে তা আমি তোমাদের উপর ওয়াজিব করেছি, তোমাদের জন্য বাধ্যতামূলক করেছি, আর তোমাদের তা পরিষ্কার জানিয়ে দিয়েছি। অন্য পাঠে 'রা' দ্বিগুণ, ফাররাদনাহা। হিজায ও বসরার কিছু কারীর পাঠ এটি। বাগাভী তাঁদের দুজনের নাম দেন: আবু আমর ও ইবন কাসীর। এই ইবন কাসীর কারী, তাফসীরকার নন।"
+          },
+          {
+            "en": "The doubled form is explained in several ways. Those who recite it so, at-Tabari says, take it to mean: We set it out in detail and sent down various duties in it. Mujahid recited it like this, and explained it as the command to what is lawful and the prohibition of what is unlawful. Al-Qurtubi and al-Baghawi relay a further account, in which the doubling marks quantity, because the duties the surah contains are many.",
+            "bn": "দ্বিগুণ 'রা'-এর পাঠটির ব্যাখ্যা একাধিক। তাবারী জানান, যাঁরা এভাবে পড়েন তাঁরা এর অর্থ করেন: আমি একে বিস্তারিত করে দিয়েছি, আর এতে নানা রকম ফরয নাযিল করেছি। মুজাহিদ এভাবেই পড়তেন। তিনি এর ব্যাখ্যা দেন হালালের আদেশ আর হারামের নিষেধ দিয়ে। কুরতুবী ও বাগাভী আরেকটি ব্যাখ্যা তুলে ধরেন। তাতে দ্বিগুণ উচ্চারণ সংখ্যার আধিক্য বোঝায়, কারণ এ সূরায় ফরয বিধান অনেক।"
+          },
+          {
+            "en": "At-Tabari does not choose between the two. Both recitations are well known, he says, scholars among the reciters have recited each of them, and whoever recites either is right. His reason lies in the surah itself. Allah did detail it and send down kinds of rulings in it, and He did command and forbid in it and lay duties on His servants, so both senses are found there. The difference leaves the reader with two true descriptions of one surah.",
+            "bn": "দুটির মধ্যে তাবারী কোনো একটিকে বেছে নেন না। তাঁর কথায় দুটি কিরাআতই সুপরিচিত, আলিম কারীরা দুটিই পড়েছেন, আর যে যেটিই পড়ুক সে সঠিক। কারণটা তিনি খুঁজে পান সূরার ভেতরেই। আল্লাহ একে বিস্তারিত করেছেন, এতে নানা ধরনের বিধান নাযিল করেছেন। আবার এতে আদেশ-নিষেধ করেছেন, বান্দাদের উপর ফরযও আরোপ করেছেন। তাই দুটি অর্থই এখানে আছে। পাঠের এই ভিন্নতায় পাঠক একই সূরার দুটি সত্য বর্ণনা পান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cut, Measured, and Made Binding",
+          "bn": "কাটা, মাপা, বাধ্যতামূলক করা"
+        },
+        "p": [
+          {
+            "en": "Beneath both recitations lies the root f-r-d. Al-Qurtubi says that fard is cutting, and gathers what grew out of it: the notch of a bow, the shares of an inheritance, the maintenance fixed for someone. The reflections on 2:197 and on 4:118 to 4:120 meet the same root. From Abu 'Amr he relays a sense of the doubled form that keeps close to it: We cut it up in the sending down, portion by portion. From him he relays another too: We set it out and made it clear.",
+            "bn": "দুই কিরাআতেরই গোড়ায় আছে ফ-র-দ ধাতু। কুরতুবী বলেন, ফরয মানে কাটা। এ থেকে যা যা এসেছে তা-ও তিনি জড়ো করেন: ধনুকের খাঁজ, উত্তরাধিকারের অংশ, কারও জন্য বেঁধে দেওয়া খোরপোশ। ২:১৯৭ আয়াতের আর ৪:১১৮ থেকে ৪:১২০ আয়াতের আলোচনাতেও এই ধাতুর কথা আছে। দ্বিগুণ পাঠের একটি অর্থ তিনি আবু আমর থেকে আনেন, যা এই মূলের খুব কাছে: আমি একে নাযিল করার সময় ভাগ করেছি, কিস্তিতে কিস্তিতে। তাঁর থেকে আরেকটি অর্থও আনেন: আমি একে বিস্তারিত ও পরিষ্কার করেছি।"
+          },
+          {
+            "en": "Al-Baghawi adds a sense of measuring out, introduced with it is said: We measured out the limits that are in it. He supports it with 2:237, half of what you have fixed, where the same verb is used of a dower. For the light recitation in the sense of duty he cites 28:85, He who made the Qur'an binding on you; the reflection on that verse gives the other senses proposed there. As-Sa'di's paraphrase leans to measure as well: We ordained in it what We ordained, of limits, testimonies and other matters.",
+            "bn": "বাগাভী 'বলা হয়' বলে আরেকটি অর্থ যোগ করেন, পরিমাণ ঠিক করে দেওয়া: এতে যেসব সীমা আছে আমি তা নির্ধারণ করেছি। প্রমাণ হিসেবে আনেন ২:২৩৭, তোমরা যা নির্ধারণ করেছ তার অর্ধেক; সেখানে একই ক্রিয়া এসেছে মোহর নিয়ে। হালকা পাঠে ফরয করার অর্থের পক্ষে তিনি আনেন ২৮:৮৫, যিনি আপনার উপর কুরআন ফরয করেছেন। সে আয়াতে ক্রিয়াটির আর কী কী অর্থ বলা হয়েছে, তা আছে ওই আয়াতের আলোচনায়। সা'দীর ব্যাখ্যাও নির্ধারণের দিকে ঝোঁকে: এতে আমি যা নির্ধারণ করার তা করেছি, সীমা, সাক্ষ্য ও অন্যান্য বিষয়।"
+          },
+          {
+            "en": "Side by side, the pictures do not quarrel. What is cut to a measure has an edge: it is this much, and not more or less. The commentators do not say it in these words, but their glosses together suggest it. A duty that Allah has measured is not the reader's to trim when it feels heavy, and it is not the reader's to stretch in His name when it falls on somebody else.",
+            "bn": "পাশাপাশি রাখলে ছবিগুলোর মধ্যে বিরোধ নেই। মাপমতো কাটা জিনিসের একটা কিনারা থাকে: ঠিক এতটুকু, বেশিও নয়, কমও নয়। তাফসীরকারেরা ঠিক এ ভাষায় বলেননি, তবে তাঁদের ব্যাখ্যাগুলো একসঙ্গে পড়লে এমনটাই মনে হয়। আল্লাহ যে দায়িত্ব মেপে দিয়েছেন, ভারী লাগলে পাঠক তা ছেঁটে ফেলতে পারেন না। আবার সেটা অন্যের ঘাড়ে পড়লে আল্লাহর নামে টেনে বাড়াতেও পারেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "You, and Those After You",
+          "bn": "আপনারা, আর আপনাদের পরের মানুষ"
+        },
+        "p": [
+          {
+            "en": "On whom is it binding? Ibn Kathir quotes al-Bukhari: whoever recites faradnaha is saying, We made it binding on you and on those after you. At-Tabari and al-Baghawi carry the phrase to its far end, until the Hour comes. They differ over where it belongs. At-Tabari offers it as a second possible sense of the doubled form, and al-Baghawi also sets it there, while al-Qurtubi gives on you and on those after you under the light one. The meaning they reach is the same.",
+            "bn": "ফরয কার উপর? ইবন কাসীর বুখারীর কথা আনেন: যে ফারাদনাহা পড়ে, সে বলছে, আমি তা ফরয করেছি তোমাদের উপর আর তোমাদের পরে যারা আসবে তাদের উপর। তাবারী ও বাগাভী কথাটাকে শেষ সীমা পর্যন্ত নিয়ে যান, কিয়ামত হওয়া পর্যন্ত। তবে কথাটা কোন পাঠের সঙ্গে যাবে, তা নিয়ে তাঁদের হিসাব এক নয়। তাবারী একে দ্বিগুণ পাঠের আরেকটি সম্ভাব্য অর্থ হিসেবে দেন, বাগাভীও সেখানেই রাখেন। কুরতুবী 'তোমাদের উপর ও তোমাদের পরের মানুষদের উপর' কথাটি আনেন হালকা পাঠের নিচে। যে অর্থে তাঁরা পৌঁছান, তা একই।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, brings it nearer still. We made it binding, he explains, for this one who recites it. He does not speak of a people long ago or of a crowd somewhere else; he points at the person with the words on their tongue. Whoever opens the surah today is among those after. The first hearers in Madinah stand at one end of the sentence and the present reader at the other, and the verse has one address for them both.",
+            "bn": "তাবারীর বর্ণনায় ইবন যায়দ কথাটাকে আরও কাছে নিয়ে আসেন। তাঁর ব্যাখ্যা: আমি তা ফরয করেছি এই মানুষটির জন্য, যে এটি তিলাওয়াত করছে। বহু আগের কোনো জাতির কথা তিনি বলেন না, দূরের কোনো ভিড়ের কথাও নয়। তিনি দেখিয়ে দেন সেই মানুষকে, যার মুখে এখন এই শব্দগুলো। আজ যিনি সূরাটি খুলছেন, তিনিও সেই 'পরে যারা আসবে' তাদের একজন। বাক্যের এক প্রান্তে মদীনার প্রথম শ্রোতারা, অন্য প্রান্তে আজকের পাঠক। আয়াত দুজনকেই ডাকে একই সম্বোধনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clear to Whoever Considers Them",
+          "bn": "ভেবে দেখলেই স্পষ্ট"
+        },
+        "p": [
+          {
+            "en": "Ayatin bayyinat, clear signs. At-Tabari describes them as marks and pointers to the truth, clear to whoever considers them and reflects on them with a sound mind: clear that they are from Allah, for they are the plain truth and they guide to the straight path. The clarity is real, yet his sentence asks something of the reader. Ibn Jurayj names what the signs contain: the lawful, the unlawful and the limits. As-Sa'di widens it to weighty rulings, commands and restraints, and great wisdoms.",
+            "bn": "আয়াতিম বাইয়িনাত, সুস্পষ্ট নিদর্শন। তাবারীর বর্ণনায় এগুলো সত্যের চিহ্ন ও পথনির্দেশ, যা স্পষ্ট তার কাছে, যে মন দিয়ে দেখে আর বিবেক খাটিয়ে ভাবে। তার কাছে পরিষ্কার হয়ে যায় যে এগুলো আল্লাহর কাছ থেকে, কারণ এগুলো প্রকাশ্য সত্য, আর এগুলো সরল পথ দেখায়। স্পষ্টতা এখানে আছেই, তবু তাঁর বাক্য পাঠকের কাছেও কিছু চায়। ভেতরে কী আছে, ইবন জুরাইজ তার নাম দেন: হালাল, হারাম আর সীমারেখা। সা'দী আরও ছড়িয়ে বলেন: গুরুত্বপূর্ণ বিধান, আদেশ ও সতর্কবাণী, আর মহান সব হিকমত।"
+          },
+          {
+            "en": "The surah keeps coming back to this promise. In 24:18, 24:58 and 24:61 it says that Allah makes the signs clear to you, and in 24:34 and 24:46 that He has sent down signs that make things clear. What the first verse announces, later verses say again, some of them straight after a ruling. Ibn 'Abbas (RA), in at-Tabari, explains even faradnaha in this way: We made it clear. A duty was laid down here, and it was not left as a riddle.",
+            "bn": "সূরাটি বারবার এই প্রতিশ্রুতিতে ফিরে আসে। ২৪:১৮, ২৪:৫৮ ও ২৪:৬১ আয়াতে বলা হয়, আল্লাহ তোমাদের জন্য আয়াতগুলো স্পষ্ট করে দেন। ২৪:৩৪ ও ২৪:৪৬ আয়াতে আছে, তিনি এমন আয়াত নাযিল করেছেন যা সব খুলে বলে। প্রথম আয়াত যা ঘোষণা করে, পরের আয়াতগুলো তা আবার শোনায়, কোনো কোনোটি বিধানের ঠিক পরেই। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) ফারাদনাহা শব্দটিরও ব্যাখ্যা করেন এভাবে: আমি তা স্পষ্ট করেছি। দায়িত্ব এখানে দেওয়া হয়েছে, কিন্তু ধাঁধা বানিয়ে রাখা হয়নি।"
+          },
+          {
+            "en": "Then the purpose: la'allakum tadhakkarun, so that you may remember. As-Sa'di ties it to teaching: when We make it clear to you and teach you what you did not know. Al-Baghawi glosses it as taking admonition. Al-Muyassar adds the last step, that the believers be reminded by these clear signs and act on them. To be taught, to take it to heart, to act: remembering here covers the whole road. The same two words close 24:27, on asking leave before entering a house.",
+            "bn": "এরপর উদ্দেশ্য: লা'আল্লাকুম তাযাক্কারূন, যেন তোমরা মনে রাখো। সা'দী একে শেখানোর সঙ্গে জুড়ে দেন: যখন আমি তোমাদের কাছে স্পষ্ট করি আর তোমরা যা জানতে না তা শেখাই। বাগাভীর ব্যাখ্যা, যেন তোমরা উপদেশ নাও। মুয়াসসার শেষ ধাপটি যোগ করেন: মুমিনরা যেন এসব সুস্পষ্ট আয়াত থেকে উপদেশ নেয় আর সে অনুযায়ী আমল করে। শেখা, মনে গেঁথে নেওয়া, আমল করা: মনে রাখা মানে এখানে পুরো পথটাই। এই একই দুটি শব্দ দিয়ে শেষ হয়েছে ২৪:২৭, কারও ঘরে ঢোকার আগে অনুমতি চাওয়ার আয়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked of Women and Men",
+          "bn": "নারী-পুরুষ সবার কাছে চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi names the aim of the surah: to set out the rulings of chastity and covering. That aim is not set before women alone. The very next verse names the woman and the man together. 24:30 speaks to believing men about their eyes and their chastity before 24:31 speaks to believing women about theirs. Al-Muyassar reads the you of this opening as an address to the believers. Chastity, modesty and care for another person's name are asked of both, and anyone who quotes the surah at one of them only has left half of it unread.",
+            "bn": "কুরতুবী এ সূরার উদ্দেশ্য বলে দেন: সতীত্ব ও আবরুর বিধান জানানো। এ উদ্দেশ্য শুধু নারীদের সামনে রাখা হয়নি। ঠিক পরের আয়াতেই নারী ও পুরুষের নাম এসেছে একসঙ্গে। ২৪:৩০ আয়াত আগে মুমিন পুরুষদের বলে তাদের দৃষ্টি আর সতীত্বের কথা, তারপর ২৪:৩১ মুমিন নারীদের বলে তাদেরটা। শুরুর এই 'তোমরা' কারা, মুয়াসসার তা বলে দেন: হে মুমিনগণ। সতীত্ব, লজ্জাশীলতা আর অন্যের সুনামের প্রতি যত্ন চাওয়া হয়েছে দুজনের কাছেই। যে এ সূরা শুধু একজনের দিকে তাক করে শোনায়, সে এর অর্ধেকটাই পড়েনি।"
+          },
+          {
+            "en": "Grave rulings follow, and the reflection on 24:2 explains why they belong to a court and not to private hands. This verse calls the surah binding; it gives no reader authority over another. It licenses no suspicion of any living person, no prying, no accusation and no private enforcement. Its you begins with whoever is holding the page. Which of these clear signs was I once taught, and have since let slip? That is a question the opening leaves with each of us before the second verse begins.",
+            "bn": "সামনে গুরুতর বিধান আসছে। সেগুলো কেন আদালতের কাজ, কারও ব্যক্তিগত হাতের নয়, তা বলা আছে ২৪:২ আয়াতের আলোচনায়। এ আয়াত সূরাটিকে ফরয বলছে, এক পাঠককে অন্যের উপর কর্তৃত্ব দিচ্ছে না। জীবিত কোনো মানুষকে সন্দেহ করা, কারও গোপন খোঁজা, অভিযোগ তোলা বা নিজের হাতে বিধান প্রয়োগ করা, কোনোটির অনুমতিই এখানে নেই। এর 'তোমরা' শুরু হয় তাঁকে দিয়ে, যাঁর হাতে এখন পাতাটি খোলা। এই সুস্পষ্ট আয়াতগুলোর কোনটা আমাকে একদিন শেখানো হয়েছিল, আর আমি ভুলে বসে আছি? দ্বিতীয় আয়াত শুরু হওয়ার আগেই প্রথম আয়াত আমাদের প্রত্যেকের সামনে এই প্রশ্ন রেখে যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "24:2": {
     "sections": [
       {
