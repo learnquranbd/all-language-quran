@@ -67047,6 +67047,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give your worship only to the One who made the earth and the heavens, and say nothing about Him that you cannot trace to sound knowledge.",
     "lessonBn": "ইবাদত করুন শুধু তাঁরই, যিনি আসমান ও যমীন সৃষ্টি করেছেন। আর তাঁর সম্পর্কে এমন কিছু বলবেন না, যার পেছনে নির্ভরযোগ্য জ্ঞানের সূত্র নেই।"
+  },
+  "52:21": {
+    "reflectionEn": "The verse before speaks of couches and companions, the verse after of fruit and meat, and between them comes a family. Those who believed, and whose offspring followed them in faith, will have their offspring joined to them, and nothing is taken from anyone's deeds to pay for it. The one who is behind is lifted; no one is brought down. Then a short rule closes the verse: each person is pledged for what he earned. So love does not stand in for my own faith, and nobody else's failing is charged to me. The verse does not tell me where any particular child is, and I should not speak as if it did. It shows me His generosity to families, and leaves me my own walk and my prayers.",
+    "reflectionBn": "আগের আয়াতে আসন আর সঙ্গী, পরের আয়াতে ফল আর গোশত। মাঝখানে এসেছে পরিবার। যারা ঈমান এনেছে আর যাদের সন্তানেরা ঈমান নিয়ে তাদের পেছনে চলেছে, সেই সন্তানদের তাদের সঙ্গে মিলিয়ে দেওয়া হবে। এর দাম মেটাতে কারও আমল থেকে কিছু কাটা হবে না। যে পিছিয়ে আছে তাকে তোলা হয়, কাউকে নামানো হয় না। তারপর ছোট্ট একটা নিয়ম দিয়ে আয়াত শেষ: প্রত্যেকে নিজের উপার্জনের কাছে বন্ধক। তাই ভালোবাসা আমার নিজের ঈমানের বদলি হয় না, আবার অন্যের দোষও আমার ঘাড়ে চাপে না। নির্দিষ্ট কোনো শিশু কোথায় আছে, আয়াত আমাকে তা বলে না। আমিও যেন এমনভাবে কথা না বলি, যেন বলেছে। আয়াত দেখায় পরিবারের প্রতি আল্লাহর উদারতা। আর আমার হাতে রেখে যায় নিজের পথ চলা আর দোয়া।",
+    "pointsEn": [
+      "What are the children around me learning about faith from the way I live at home, more than from what I tell them?",
+      "Which parent or elder, living or gone, have I not remembered in prayer for a long time?",
+      "When did I last lift someone in my family without making them feel what it cost me?",
+      "Do I lean on a devout parent or a good family name for something only my own deeds can answer?",
+      "When a parent is grieving, do I offer company and prayer, or do I start explaining what only Allah knows?"
+    ],
+    "pointsBn": [
+      "মুখে যা বলি তার চেয়ে বেশি, ঘরে আমার চলাফেরা দেখে আশপাশের ছোটরা ঈমান সম্পর্কে কী শিখছে?",
+      "মা-বাবা বা মুরব্বিদের মধ্যে কাকে, বেঁচে থাকুন বা চলে গিয়ে থাকুন, অনেক দিন দোয়ায় মনে করিনি?",
+      "শেষ কবে পরিবারের কাউকে টেনে তুলেছি, অথচ তাতে আমার কত কষ্ট হলো তা তাকে বুঝতে দিইনি?",
+      "যে জবাব কেবল আমার নিজের আমলই দিতে পারে, সেখানে কি আমি পরহেজগার মা-বাবা বা বংশের সুনামের উপর ভর করে আছি?",
+      "সন্তান হারিয়ে কেউ যখন শোকে, আমি কি পাশে বসি আর দোয়া করি, নাকি এমন কিছু বোঝাতে শুরু করি যা কেবল আল্লাহ জানেন?"
+    ],
+    "lessonEn": "Allah joins believing families without taking anything from anyone; walk in faith yourself, pray for those you love, and leave to Him what only He knows.",
+    "lessonBn": "আল্লাহ কারও ভাগ না কমিয়েই মুমিন পরিবারকে এক করেন। আপনি নিজে ঈমানের পথে চলুন, প্রিয়জনদের জন্য দোয়া করুন, আর যা কেবল তিনিই জানেন তা তাঁর হাতেই ছেড়ে দিন।"
   }
 };
 

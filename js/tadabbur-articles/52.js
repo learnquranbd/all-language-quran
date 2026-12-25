@@ -1631,6 +1631,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "52:21": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between the Couches and the Fruit",
+          "bn": "আসন আর ফলের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhina amanu wa-ttaba'at-hum dhurriyyatuhum bi-iman: and those who believed, and whose offspring followed them in faith. Nineteen words in Arabic, with a scene of ease on either side. In 52:20 the people of the Garden recline on couches set in rows; in 52:22 they are given fruit and meat. Between the seat and the table comes the family. Alhaqna bihim dhurriyyatahum: We joined their offspring to them. As-Sa'di places the sentence with what surrounds it: this, he says, belongs to the completeness of the bliss of the people of the Garden.",
+            "bn": "ওয়াল্লাযীনা আমানূ ওয়াত্তাবাআতহুম যুররিয়্যাতুহুম বিঈমান: আর যারা ঈমান এনেছে, আর যাদের সন্তানেরা ঈমান নিয়ে তাদের অনুসরণ করেছে। আরবিতে আয়াতটি ১৯ শব্দের, দুই পাশে আরামের দুটি দৃশ্য। ৫২:২০ আয়াতে জান্নাতবাসীরা সারি বাঁধা আসনে হেলান দিয়ে বসে। ৫২:২২ আয়াতে তাদের দেওয়া হয় ফল আর গোশত। বসা আর খাওয়ার মাঝখানে আসে পরিবার। আলহাকনা বিহিম যুররিয়্যাতাহুম: তাদের সন্তানদের আমি তাদের সঙ্গে মিলিয়ে দিলাম। সা'দী কথাটিকে তার চারপাশের সঙ্গেই রাখেন। তিনি বলেন, এ হলো জান্নাতবাসীদের নিয়ামত পূর্ণ হওয়ারই অংশ।"
+          },
+          {
+            "en": "Al-Qurtubi quotes az-Zamakhshari counting the joys gathered here: happiness in themselves, being paired with the hur, the company of believing brothers, and their children and descendants brought together with them. Three statements follow in turn. Offspring are joined. Nothing is lessened of their deeds. Each person is pledged for what he earned. Most of the commentators read here call the first a favour or an honour, and they differ over who is meant. This page sets their answers side by side without choosing.",
+            "bn": "কুরতুবী যামাখশারীর কথা আনেন, যিনি এখানে জমা হওয়া আনন্দগুলো গুনেছেন: নিজেদের সুখ, সঙ্গী হিসেবে হূর, মুমিন ভাইদের সাহচর্য, আর নিজের সন্তান ও বংশধরদের একসঙ্গে পাওয়া। আয়াতে পরপর তিনটি কথা। সন্তানদের মিলিয়ে দেওয়া হয়। তাদের আমল থেকে কিছু কমানো হয় না। প্রত্যেকে নিজের উপার্জনের কাছে বন্ধক। এখানে যে তাফসীরগুলো পড়া হয়েছে, তার বেশির ভাগই প্রথম কথাটিকে অনুগ্রহ বা সম্মান বলে। তবে ঠিক কাদের কথা বলা হচ্ছে, তা নিয়ে মত আলাদা। এ লেখা মতগুলো পাশাপাশি রাখে, কোনো একটিকে বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fewer Deeds, the Same Rank",
+          "bn": "আমল কম, মর্যাদা সমান"
+        },
+        "p": [
+          {
+            "en": "The first answer: these are offspring who believed, but whose deeds fell short of their parents'. At-Tabari reports from Sa'id ibn Jubayr that Ibn 'Abbas (RA) said: Allah raises the believer's offspring to his rank, though they were below him in deeds, so that his eye may be cooled by them. Then he recited this verse. Al-Muyassar gives the same sense. Ibn Kathir adds how it is done: the one whose deeds are lacking is raised through the one whose deeds are complete, and nothing is taken from the deeds or the rank of the second.",
+            "bn": "প্রথম উত্তর: এরা সেই সন্তান, যারা ঈমান এনেছে, কিন্তু আমলে মা-বাবার সমান হতে পারেনি। তাবারী সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাস (রাঃ)-এর কথা আনেন: আল্লাহ মুমিনের সন্তানদের তার মর্যাদায় তুলে দেন, আমলে তারা তার নিচে হলেও, যাতে তাদের পেয়ে তার চোখ জুড়ায়। এরপর তিনি এ আয়াত পড়েন। মুয়াসসারও একই অর্থ দেয়। কাজটা কীভাবে হয়, ইবন কাসীর তা যোগ করেন: যার আমল কম, তাকে তোলা হয় যার আমল পূর্ণ তার সূত্রে। আর তাতে দ্বিতীয়জনের আমল বা মর্যাদা থেকে কিছুই কমে না।"
+          },
+          {
+            "en": "At-Tabari lists several sayings and prefers this answer. He spells it out: offspring who lived to reach faith, who believed in Allah and His Messenger, are placed with their parents in the Garden, in their ranks, though their deeds were shorter than their parents' deeds, as an honour to those parents. His reason is modest. This, he says, is the most prevalent of the verse's meanings, and he adds that the other sayings have their grounds too.",
+            "bn": "তাবারী কয়েকটি মত উল্লেখ করে এটিকেই অগ্রাধিকার দেন। তিনি খুলে বলেন: যে সন্তানেরা ঈমান আনার বয়স পেয়েছে এবং আল্লাহ ও তাঁর রাসূলের উপর ঈমান এনেছে, জান্নাতে তাদের মা-বাবার সঙ্গে তাঁদের মর্যাদায় রাখা হয়, আমলে তাঁদের চেয়ে পিছিয়ে থাকলেও। এ হলো সেই মা-বাবার সম্মানে। কারণটাও তিনি সংযত ভাষায় বলেন। তাঁর মতে আয়াতের অর্থগুলোর মধ্যে এটিই সবচেয়ে প্রবল, তবে অন্য মতগুলোরও ভিত্তি আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Room for the Little Ones",
+          "bn": "ছোটদেরও জায়গা আছে"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi opens with a reading that takes in children of every age. The followers are the small and the grown together: the grown through their own faith, the small through the faith of their parents. Their believing offspring are joined to them as an honour to the parents, so that their eyes are cooled, and he calls this Sa'id ibn Jubayr's narration from Ibn 'Abbas. As-Sa'di stands close by: he explains the followers as children attached by their parents' faith, then says it holds all the more for those who followed with their own.",
+            "bn": "বাগাভী শুরু করেন এমন এক ব্যাখ্যা দিয়ে, যেখানে সব বয়সের সন্তান আছে। অনুসরণকারী বলতে ছোট-বড় সবাই: বড়রা নিজেদের ঈমানে, ছোটরা মা-বাবার ঈমানে। এই মুমিন সন্তানদের মিলিয়ে দেওয়া হয় মা-বাবার সম্মানে, যাতে তাঁদের চোখ জুড়ায়। বাগাভী একে বলেন ইবন আব্বাস (রাঃ) থেকে সাঈদ ইবন জুবাইরের বর্ণনা। সা'দীর কথাও এর কাছাকাছি। প্রথমে তিনি অনুসরণকারীদের ব্যাখ্যা করেন সেই সন্তান হিসেবে, যারা মা-বাবার ঈমানের সূত্রে তাঁদের সঙ্গে যুক্ত। তারপর বলেন, যারা নিজেদের ঈমান নিয়ে অনুসরণ করেছে, তাদের বেলায় কথাটা আরও বেশি খাটে।"
+          },
+          {
+            "en": "Others divide the verse differently: the followers are grown children who believed, and the ones joined are the small, who had not reached the age of faith. Al-Baghawi gives this from ad-Dahhak and from al-'Awfi's narration from Ibn 'Abbas. Then he writes: Allah gathers for His believing servant his offspring in the Garden, as he used to love in this world that they should gather to him; He admits them by His favour and joins them to his rank through their father's deeds. So the small child has a place in both readings he sets out.",
+            "bn": "অন্যরা আয়াতটি ভাগ করেন আরেকভাবে। অনুসরণকারীরা হলো বড় সন্তান, যারা ঈমান এনেছে। আর যাদের মিলিয়ে দেওয়া হয় তারা ছোট, ঈমানের বয়সে পৌঁছায়নি। বাগাভী এ মত আনেন দাহহাক থেকে, আর ইবন আব্বাস (রাঃ) থেকে আওফীর বর্ণনায়। তারপর তিনি লেখেন: আল্লাহ তাঁর মুমিন বান্দার জন্য জান্নাতে তার সন্তানদের একত্র করেন, যেমন দুনিয়ায় সে ভালোবাসত যে তারা তার কাছে জড়ো হোক। তিনি নিজের অনুগ্রহে তাদের জান্নাতে নেন, আর বাবার আমলের সূত্রে তার মর্যাদায় মিলিয়ে দেন। তাই তাঁর আনা দুটি ব্যাখ্যাতেই ছোট শিশুর জায়গা আছে।"
+          },
+          {
+            "en": "At-Tabari keeps other arrangements beside these. Ibn Zayd speaks of children who lived to do their parents' deeds, and whose own little ones were then joined to them. 'Amir says the offspring entered the Garden through their fathers' deeds. Ibn Kathir holds that al-'Awfi's wording comes back to the first answer. Ibn 'Abbas himself is quoted for more than one of these, reason enough not to press a single answer on anyone.",
+            "bn": "এগুলোর পাশে তাবারী আরও কয়েকটি বিন্যাস রাখেন। ইবন যায়দ বলেন সেই সন্তানদের কথা, যারা মা-বাবার মতো আমল করার বয়স পেয়েছে, তারপর তাদের নিজেদের ছোট শিশুদের তাদের সঙ্গে মিলিয়ে দেওয়া হয়েছে। আমির বলেন, সন্তানেরা জান্নাতে গেছে বাবাদের আমলের সূত্রে। আবার ইবন কাসীরের মতে আওফীর কথাটি প্রথম উত্তরেই ফিরে যায়। স্বয়ং ইবন আব্বাস (রাঃ) থেকেই একাধিক মত এসেছে। কারও উপর একটিমাত্র উত্তর চাপিয়ে না দেওয়ার জন্য এটুকু কারণই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Faith Carries Them",
+          "bn": "কার ঈমানের সূত্রে"
+        },
+        "p": [
+          {
+            "en": "Much of this rests on two small words, bi-iman, in faith. Al-Qurtubi quotes al-Mahdawi: the word dhurriyya falls on the small and the grown alike. If the small are meant here, the faith is their parents'; if the grown are meant, the faith is the children's own, since they are the ones who follow. The verse says only in faith, without saying whose, and so each of the readings above can stand on its wording.",
+            "bn": "অনেক কিছু দাঁড়িয়ে আছে ছোট্ট একটি কথার উপর: বিঈমান, ঈমান নিয়ে। কুরতুবী মাহদাভীর কথা আনেন: যুররিয়্যা শব্দটি ছোট-বড় দুই রকম সন্তানকেই বোঝায়। এখানে ছোটরা উদ্দেশ্য হলে ঈমানটা তাদের মা-বাবার। আর বড়রা উদ্দেশ্য হলে ঈমানটা সন্তানদের নিজেদের, কারণ অনুসরণ তারাই করছে। আয়াত শুধু বলে ঈমান নিয়ে, কার ঈমান তা বলে না। তাই উপরের প্রতিটি ব্যাখ্যাই আয়াতের শব্দের উপর দাঁড়াতে পারে।"
+          },
+          {
+            "en": "Al-Qurtubi carries wider answers too, again from Ibn 'Abbas. In one, those who believed are the Emigrants and the Helpers, and the offspring are the Successors. In another the lifting runs both ways: if the parents are higher in rank, Allah raises the children to them, and if the children are higher, He raises the parents to the children. Parents then come under the word dhurriyya, as in 36:41, where Allah says He carried their dhurriyya in the laden ship.",
+            "bn": "কুরতুবী আরও প্রশস্ত উত্তরও আনেন, সেগুলোও ইবন আব্বাস (রাঃ) থেকে। একটিতে যারা ঈমান এনেছে তারা মুহাজির ও আনসার, আর সন্তান মানে তাবিঈগণ। আরেকটিতে তোলার কাজটা চলে দুই দিকেই। মা-বাবার মর্যাদা উঁচু হলে আল্লাহ সন্তানদের তাঁদের কাছে তোলেন, আর সন্তানদের মর্যাদা উঁচু হলে মা-বাবাকে তোলেন সন্তানদের কাছে। তখন মা-বাবাও যুররিয়্যা শব্দের ভেতরে পড়েন, যেমন ৩৬:৪১ আয়াতে আল্লাহ বলেন, তিনি তাদের যুররিয়্যাকে বোঝাই নৌকায় বহন করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Followed, or Made to Follow",
+          "bn": "অনুসরণ করা, নাকি করানো"
+        },
+        "p": [
+          {
+            "en": "The verse has several established recitations. Most read wa-ttaba'at-hum, their offspring followed them. Abu 'Amr read wa-atba'nahum, We made their offspring follow them, and al-Qurtubi and al-Baghawi explain that this matches alhaqna, We joined, so that the wording runs in the same pattern. The two words for offspring are recited in the singular or the plural. At-Tabari, who lists the readings of Madinah, of Kufa and of Abu 'Amr, calls them well known, widespread and close in meaning: whichever of them a reciter reads, he is right.",
+            "bn": "আয়াতটির একাধিক প্রতিষ্ঠিত কিরাআত আছে। বেশির ভাগ কারী পড়েন ওয়াত্তাবাআতহুম, তাদের সন্তানেরা তাদের অনুসরণ করেছে। আবু আমর পড়েছেন ওয়া আতবা'নাহুম, আমি তাদের সন্তানদের দিয়ে তাদের অনুসরণ করিয়েছি। কুরতুবী ও বাগাভী বলেন, এতে শব্দটি আলহাকনা, অর্থাৎ আমি মিলিয়ে দিলাম, এর সঙ্গে মেলে, আর পুরো বাক্য একই ধারায় চলে। সন্তান বোঝানো শব্দ দুটিও কোথাও একবচনে, কোথাও বহুবচনে পড়া হয়। তাবারী মদীনার, কুফার ও আবু আমরের কিরাআত উল্লেখ করে বলেন, এগুলো সুপরিচিত, বহুল প্রচলিত, অর্থেও কাছাকাছি। কারী যেটিই পড়ুন, ঠিক পড়েছেন।"
+          },
+          {
+            "en": "Set together, the two verbs show one event from two sides. In one a son or daughter walks after a parent; in the other Allah does the bringing. That is this page's own observation, but believing parents may recognise it. You teach, you pray, you try to be worth following, and still you cannot place faith in another heart. Where children did follow, the second reading gives the thanks to Allah. Where they have not, neither reading turns a parent's sorrow into a charge.",
+            "bn": "দুটি ক্রিয়া পাশাপাশি রাখলে একই ঘটনা দুই দিক থেকে দেখা যায়। একটিতে ছেলে বা মেয়ে মা-বাবার পেছনে হাঁটে। অন্যটিতে সেই পথে আনেন আল্লাহ। এটা এ লেখার নিজের কথা। তবে মুমিন মা-বাবা হয়তো নিজেদের অভিজ্ঞতা এতে চিনবেন। আপনি শেখান, দোয়া করেন, অনুসরণ করার মতো মানুষ হতে চান। তবু অন্যের অন্তরে ঈমান বসিয়ে দেওয়া আপনার হাতে নেই। সন্তান যেখানে অনুসরণ করেছে, দ্বিতীয় কিরাআত তার শুকরিয়া আল্লাহর দিকে ফেরায়। আর যেখানে করেনি, কোনো কিরাআতই মা-বাবার কষ্টকে অভিযোগ বানায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Taken to Pay for It",
+          "bn": "কারও ভাগ না কেটে"
+        },
+        "p": [
+          {
+            "en": "Wa-ma alatnahum min 'amalihim min shay': and We have not lessened them anything of their deeds. Alt, at-Tabari says, is shortfall, giving less than what is due. Al-Qurtubi and al-Baghawi note that Ibn Kathir, the reciter and not the commentator, read alitnahum, and the rest alatnahum. In at-Tabari, Ibn 'Abbas glosses it as We did not lessen them; Qatadah and ad-Dahhak say, We did not wrong them.",
+            "bn": "ওয়া মা আলাতনাহুম মিন আমালিহিম মিন শাই: আর তাদের আমল থেকে আমি কিছুই কমাইনি। তাবারী বলেন, আলত মানে ঘাটতি, পাওনার চেয়ে কম দেওয়া। কুরতুবী ও বাগাভী জানান, ইবন কাসীর পড়েছেন আলিতনাহুম, বাকিরা আলাতনাহুম। এই ইবন কাসীর কারী, তাফসীরকার নন। তাবারীতে ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা: আমি তাদের কম দিইনি। কাতাদা ও দাহহাক বলেন: আমি তাদের উপর জুলুম করিনি।"
+          },
+          {
+            "en": "Lessened whom? The parents, most answer. Mujahid says nothing was cut from the fathers for the sons, and at-Tabari explains that the parents were paid in full, and their children raised to them as a favour. Al-Qurtubi takes in both sides: the children are not given less because their lives were short, and the parents lose nothing by being joined with them. Ibn Zayd is briefest: Allah did not take the work of the grown to repay the small, but admitted them by His mercy.",
+            "bn": "কাদের কমানো হয়নি? বেশির ভাগের উত্তর: মা-বাবার। মুজাহিদ বলেন, সন্তানদের জন্য বাবাদের থেকে কিছু কাটা হয়নি। তাবারী বুঝিয়ে বলেন, মা-বাবার প্রতিদান পুরোটাই দেওয়া হয়েছে, আর সন্তানদের তাঁদের কাছে তোলা হয়েছে অনুগ্রহ করে। কুরতুবী দুই পক্ষকেই ধরেন: জীবন ছোট ছিল বলে সন্তানদের কম দেওয়া হয়নি, আর সন্তানদের সঙ্গে মেলানোর কারণে মা-বাবারও কিছু কমেনি। সবচেয়ে সংক্ষেপে বলেন ইবন যায়দ। ছোটদের প্রতিদান দিতে আল্লাহ বড়দের আমল কেটে নেননি, ছোটদের জান্নাতে নিয়েছেন নিজের রহমতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After the Gift, a Rule",
+          "bn": "দানের পরে এক নিয়ম"
+        },
+        "p": [
+          {
+            "en": "The verse closes with a sentence of another kind: kullu-mri'in bima kasaba rahin, each person is pledged for what he earned. Ibn Kathir explains the turn. First came the station of favour, children raised to their parents' place without deeds that called for it. Now comes the station of justice: Allah holds no one to account for another's sin, whether father or son. The word pledged is opened in the reflection on 74:38, and the burden no one else carries in the one on 6:164.",
+            "bn": "আয়াত শেষ হয় অন্য ধরনের এক বাক্যে: কুল্লুমরিইন বিমা কাসাবা রাহীন, প্রত্যেকে নিজের উপার্জনের কাছে বন্ধক। ইবন কাসীর এই মোড় বুঝিয়ে দেন। আগে এসেছে অনুগ্রহের কথা: এমন আমল না থাকলেও সন্তানদের মা-বাবার জায়গায় তোলা হয়েছে। এবার আসে ন্যায়বিচারের কথা: একজনের গুনাহের জন্য আল্লাহ আরেকজনকে ধরেন না, বাবা হোক বা ছেলে। বন্ধক শব্দের ভেতরের ছবিটা আছে ৭৪:৩৮ আয়াতের আলোচনায়, আর যে বোঝা অন্য কেউ বয় না তার কথা ৬:১৬৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "As-Sa'di names a mistake the sentence prevents. Someone might suppose that the people of the Fire are treated the same way, with their children joined to them there. So the verse tells us that the two homes do not share one rule: the Fire is the home of justice, and by His justice He punishes no one except for a sin. As for who is pledged, al-Qurtubi gives two answers: the people of the Fire, or every human being. Al-Baghawi has the first from Muqatil, who sets the believer apart by 74:38 and 74:39.",
+            "bn": "এ বাক্য কোন ভুল ঠেকায়, সা'দী তা বলে দেন। কেউ ভাবতে পারে, জাহান্নামবাসীদের বেলাতেও বুঝি একই নিয়ম, তাদের সন্তানদেরও সেখানে তাদের সঙ্গে মিলিয়ে দেওয়া হবে। তাই আয়াত জানিয়ে দেয়, দুই ঘরের নিয়ম এক নয়। জাহান্নাম ন্যায়বিচারের ঘর, আর আল্লাহর ন্যায়বিচারেরই অংশ যে গুনাহ ছাড়া তিনি কাউকে শাস্তি দেন না। বন্ধক কে, এ প্রশ্নে কুরতুবী দুটি উত্তর দেন: জাহান্নামবাসীরা, অথবা প্রত্যেক মানুষ। প্রথমটি বাগাভী আনেন মুকাতিল থেকে, যিনি ৭৪:৩৮ ও ৭৪:৩৯ আয়াত দিয়ে মুমিনকে আলাদা রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Child Sends Up",
+          "bn": "সন্তান যা উপরে পাঠায়"
+        },
+        "p": [
+          {
+            "en": "Allah's favour to children came through the blessing of their parents' deeds, Ibn Kathir says; His favour to parents comes through the blessing of their children's prayer. He brings a narration for it from Ahmad, and Sunan Ibn Majah (3660) has one close to it from the Prophet ﷺ, through Abu Hurayrah (RA). In short, it tells of a man raised in rank in the Garden because his child asked forgiveness for him. Ibn Majah gives it no grading, so only the gist is given here. It is a general narration, which Ibn Kathir sets beside this verse.",
+            "bn": "ইবন কাসীর বলেন, মা-বাবার আমলের বরকতে সন্তানের প্রতি আল্লাহর অনুগ্রহ, আর সন্তানের দোয়ার বরকতে মা-বাবার প্রতি তাঁর অনুগ্রহ। এর জন্য তিনি আহমাদ থেকে একটি হাদীস আনেন। সুনান ইবন মাজাহতেও (৩৬৬০) এর কাছাকাছি একটি হাদীস আছে, আবু হুরায়রা (রাঃ)-এর সূত্রে নবী ﷺ থেকে। সংক্ষেপে তাতে এমন এক ব্যক্তির কথা আছে, সন্তান তার জন্য ক্ষমা চেয়েছে বলে জান্নাতে যার মর্যাদা উঁচু করা হয়। ইবন মাজাহ এর কোনো মান উল্লেখ করেননি, তাই এখানে শুধু সারকথা দেওয়া হলো। হাদীসটি সাধারণ, এ আয়াতের পাশে একে রেখেছেন ইবন কাসীর।"
+          },
+          {
+            "en": "Beside it he places the hadith in Sahih Muslim (1631) on what continues after a person dies, a righteous child's prayer among the three; its wording is given in the reflection on 2:128. A report he relays from at-Tabarani, on someone in the Garden asking after his family, is given only as what its narrator thinks is from the Prophet ﷺ; Sa'id ibn Jubayr's own telling is in the reflection on 40:8. None of these commentaries names an occasion for the verse.",
+            "bn": "এর পাশে তিনি রাখেন সহীহ মুসলিমের (১৬৩১) সেই হাদীস, যেখানে মৃত্যুর পরেও চলতে থাকা তিনটি জিনিসের একটি হলো নেক সন্তানের দোয়া। তার পুরো পাঠ আছে ২:১২৮ আয়াতের আলোচনায়। তাবারানী থেকেও তিনি একটি বর্ণনা আনেন, জান্নাতে কারও নিজের পরিবারের খোঁজ নেওয়া নিয়ে। বর্ণনাকারী শুধু বলেন, তাঁর ধারণা এটি নবী ﷺ থেকে। সাঈদ ইবন জুবাইরের নিজের বর্ণনাটি আছে ৪০:৮ আয়াতের আলোচনায়। আয়াতটি কোন ঘটনায় নাযিল হয়েছে, এ তাফসীরগুলোর কোনোটিই তা বলে না।"
+          },
+          {
+            "en": "And whose words are those quoted earlier from Ibn 'Abbas? Sufyan ath-Thawri and Shu'ba carry them as his own. Al-Baghawi, through his own chain, and al-Bazzar, in Ibn Kathir, relay such a report from the Prophet ﷺ, though al-Bazzar notes that ath-Thawri stops at Ibn 'Abbas. An-Nahhas, in al-Qurtubi, argues that it must go back to the Prophet ﷺ, since Ibn 'Abbas would not say on his own what Allah will do. Both forms are reported here, with no grading.",
+            "bn": "আর শুরুতে ইবন আব্বাস (রাঃ)-এর যে কথা এসেছে, তা আসলে কার? সুফিয়ান সাওরী ও শু'বা একে তাঁর নিজের কথা হিসেবেই বর্ণনা করেন। বাগাভী নিজের সনদে, আর ইবন কাসীরের উদ্ধৃতিতে বাযযার, এমন বর্ণনা আনেন নবী ﷺ থেকে। তবে বাযযার জানিয়ে দেন, সাওরীর বর্ণনা ইবন আব্বাস পর্যন্ত গিয়েই থামে। কুরতুবীর উদ্ধৃতিতে নাহহাসের যুক্তি, কথাটি নবী ﷺ থেকেই হতে হবে, কারণ আল্লাহ কী করবেন তা ইবন আব্বাস নিজে থেকে বলতেন না। দুটি রূপই এখানে জানানো হলো, কোনো মান উল্লেখ না করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left With the One Who Knows",
+          "bn": "যিনি জানেন, তাঁর হাতে"
+        },
+        "p": [
+          {
+            "en": "If you have buried a child, someone may already have read this verse to you. It speaks of gathering, and of a Giver who takes nothing from anyone to bring it about. Its commentators speak of eyes that find rest, and they kept the little ones in view. This page cannot tell you more about your child than Allah has told us, and it will not pretend to. Read the verse as slowly as you need. Weep, and let nobody hurry you or explain your loss to you.",
+            "bn": "আপনি যদি সন্তানকে কবরে রেখে এসে থাকেন, কেউ হয়তো এ আয়াত আপনাকে আগেই শুনিয়েছেন। আয়াত বলে একত্র হওয়ার কথা। বলে এমন এক দাতার কথা, যিনি তা করতে কারও কিছু কমান না। তাফসীরকারেরা বলেন চোখ জুড়ানোর কথা, আর ছোটদেরও তাঁরা মনে রেখেছেন। আপনার নিজের সন্তান সম্পর্কে আল্লাহ যা জানিয়েছেন, তার বেশি কিছু এ লেখা বলতে পারে না, বলার ভানও করবে না। যত ধীরে দরকার, তত ধীরে আয়াতটি পড়ুন। কাঁদুন। কেউ যেন আপনাকে তাড়া না দেয়, আপনার হারানোর ব্যাখ্যাও না শোনায়।"
+          },
+          {
+            "en": "Others come to this verse from a family of another faith, or love a grown child who has left the faith they were raised in. The verse says what Allah gives to those it describes. It does not name your mother, your father or your child, or say how the story of anyone you love will end. It licenses nothing against any living person or community, and nobody may use it to tell a family where their dead are. The reflection on 13:23 speaks to homes where faith is not shared.",
+            "bn": "কারও পরিবার অন্য ধর্মের। কারও বড় সন্তান ছেড়ে গেছে সেই ঈমান, যার মধ্যে সে বড় হয়েছিল, অথচ মা-বাবার ভালোবাসা কমেনি। তাঁরাও এ আয়াত পড়েন। আয়াত যাদের বর্ণনা দেয়, আল্লাহ তাদের কী দেবেন সেটুকুই বলে। আপনার মা, বাবা বা সন্তানের নাম এতে নেই। আপনার প্রিয় কারও জীবনের শেষ কেমন হবে, তা-ও বলা নেই। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কোনো পরিবারকে তাদের মৃতরা কোথায় আছে তা শোনাতে কেউ একে ব্যবহার করতে পারে না। যে ঘরে সবার বিশ্বাস এক নয়, তার কথা আছে ১৩:২৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "What stays in our hands is small and near. The offspring in this verse followed, so someone was walking ahead of them. This week, let the young ones at home see you pray without being called to watch. Pray for a parent or teacher who once walked ahead of you. Lift somebody who has fallen behind, and do not let them feel the cost. And look after your own deeds, because the verse's last words are about each person alone.",
+            "bn": "আমাদের হাতে যা থাকে তা ছোট, আর কাছেই। এ আয়াতের সন্তানেরা অনুসরণ করেছে, তার মানে কেউ তাদের আগে আগে হাঁটছিল। এ সপ্তাহে ঘরের ছোটরা আপনাকে নামায পড়তে দেখুক, দেখার জন্য ডাকতে হবে না। যে মা, বাবা বা শিক্ষক একদিন আপনার আগে হেঁটেছেন, তাঁর জন্য দোয়া করুন। পিছিয়ে পড়া কাউকে টেনে তুলুন, আর এতে আপনার কী গেল তা তাকে বুঝতে দেবেন না। আর নিজের আমলের যত্ন নিন, কারণ আয়াতের শেষ কথা প্রত্যেক মানুষকে নিয়ে, আলাদা আলাদা করে।"
+          }
+        ]
+      }
+    ]
+  },
   "52:23": {
     "sections": [
       {
