@@ -59513,6 +59513,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not lean on a safety you promised yourself; live today as someone who will be paid in full, and fairly, for what they earned.",
     "lessonBn": "নিজেকে নিজের দেওয়া অভয়ের উপর হেলান দেবেন না। আজকের দিনটা এমনভাবে কাটান, যেন নিজের কামাই একদিন পুরোপুরি আর ইনসাফের সঙ্গে বুঝে পাবেন।"
+  },
+  "2:282": {
+    "reflectionEn": "The longest verse in the Qur'an is about something most of us would rather not bring up: a loan between people who know each other. Write it down, it says, small or large, with a fair hand between you and people who can remember it. The one who owes does the speaking, and is told to fear his Lord while he speaks. None of this has to mean that the other person is a cheat. People forget, fall ill, die, and remember in their own favour. A page can guard the friendship as well as the money. And whoever helps, by writing or by witnessing, must not be made to suffer for it. When did I last leave something unclear because being clear felt unkind?",
+    "reflectionBn": "কুরআনের দীর্ঘতম আয়াতটি এমন এক বিষয় নিয়ে, যা তুলতে আমাদের বেশির ভাগেরই অস্বস্তি হয়: চেনা মানুষের মধ্যে টাকা ধার। আয়াতটি বলে, লিখে রাখো, অঙ্ক ছোট হোক বা বড়। দুজনের মাঝে থাকুক একটি ন্যায়পরায়ণ কলম, আর এমন মানুষ যারা কথাটা মনে রাখবে। মুখে বলবেন যিনি ঋণী, আর বলার সময় তাঁকে রবকে ভয় করতে বলা হয়েছে। এর মানে এই নয় যে অন্যজন ঠকবাজ। মানুষ ভুলে যায়, অসুস্থ হয়, মারা যায়, আর নিজের সুবিধামতো মনে রাখে। একটা কাগজ টাকার সঙ্গে সম্পর্কটাও বাঁচাতে পারে। আর যে লিখে দিয়ে বা সাক্ষী হয়ে সাহায্য করে, তাকে যেন সেজন্য ভুগতে না হয়। স্পষ্ট করে বললে খারাপ দেখাবে ভেবে শেষ কবে আমি কোনো কথা ঝাপসা রেখে দিয়েছি?",
+    "pointsEn": [
+      "Which loan in my life, given or taken, still lives only in memory, and when will I write it down?",
+      "If I owe someone, would I state the amount and the date exactly as they would state them?",
+      "What skill has Allah taught me that someone near me needs, and do I offer it or keep putting them off?",
+      "When I ask people to help me or to speak up for me, do I count what it costs them?",
+      "Have I ever stayed silent about something I witnessed because telling it was inconvenient?"
+    ],
+    "pointsBn": [
+      "দেওয়া বা নেওয়া কোন ধারের কথা এখনো শুধু মনের মধ্যেই আছে? কবে তা লিখে ফেলব?",
+      "আমি যদি কারও কাছে ঋণী হই, টাকার অঙ্ক আর তারিখ কি ঠিক সেভাবেই বলব, যেভাবে পাওনাদার নিজে বলতেন?",
+      "আল্লাহ আমাকে এমন কোন কাজ শিখিয়েছেন, যা কাছের কারও দরকার? আমি কি এগিয়ে গিয়ে তা করে দিই, নাকি তাকে ঘোরাতে থাকি?",
+      "কাউকে যখন সাহায্য করতে বা আমার হয়ে কথা বলতে ডাকি, তার কতটা কষ্ট হচ্ছে সে হিসাব কি রাখি?",
+      "নিজের চোখে দেখা কোনো ব্যাপারে কি কখনো চুপ থেকেছি, শুধু বলতে গেলে ঝামেলা হবে বলে?"
+    ],
+    "lessonEn": "Write down what you owe and what you are owed, state it in full as if only Allah were listening, and never let those who help you pay for their help.",
+    "lessonBn": "দেনা-পাওনা লিখে রাখুন, আল্লাহ শুনছেন জেনে পুরোটাই বলুন, আর যারা আপনাকে সাহায্য করে, সাহায্যের দাম যেন তাদের দিতে না হয়।"
   }
 };
 

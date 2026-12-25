@@ -24907,6 +24907,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:282": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Longest Verse, on a Loan",
+          "bn": "দীর্ঘতম আয়াত, বিষয় ঋণ"
+        },
+        "p": [
+          {
+            "en": "After the verses on riba, the time owed to a debtor in hardship (2:280) and the Day of return (2:281), al-Baqara turns to the everyday debt. Ibn Kathir opens by calling this the longest verse in the Qur'an; counted here, it has 128 words. It begins: ya ayyuha alladhina amanu idha tadayantum bi-daynin ila ajalin musamman fa-ktubuhu, you who believe, when you deal together in a debt until a named term, write it down.",
+            "bn": "সুদের আয়াত গেল, কষ্টে পড়া ঋণীকে সময় দেওয়ার কথা গেল (২:২৮০), আল্লাহর কাছে ফেরার দিনের কথাও গেল (২:২৮১)। এবার সূরা আল-বাকারা আসে রোজকার ধারের কথায়। ইবন কাসীর শুরুতেই বলেন, এটি কুরআনের দীর্ঘতম আয়াত। এখানে ধরা হিসাবে এতে ১২৮টি শব্দ। শুরুটা এমন: ইয়া আইয়ুহাল্লাযীনা আমানূ ইযা তাদায়ানতুম বিদাইনিন ইলা আজালিম মুসাম্মান ফাকতুবূহ। হে মুমিনগণ, নির্দিষ্ট মেয়াদ পর্যন্ত যখন নিজেদের মধ্যে ঋণের কারবার করো, তা লিখে রাখো।"
+          },
+          {
+            "en": "One article cannot carry all of it. Al-Qurtubi relates a count of thirty rulings in the verse, Ma'arif al-Qur'an mentions twenty, and al-Qurtubi's own discussion runs to 52 questions. So this reading takes only a few clauses, and says so: the named term, the command to write, the scribe, the debtor's dictation, the witnesses and the woman who reminds, and the ban on harming those who help. The rest is left to the books of fiqh. Whether the verse came down last is discussed under 2:281.",
+            "bn": "একটি প্রবন্ধে এর সবটুকু ধরা যায় না। কুরতুবী একটি হিসাব উল্লেখ করেন, যেখানে আয়াতটির বিধান ৩০টি। মাআরিফুল কুরআনে আসে বিশটির কথা। আর কুরতুবীর নিজের আলোচনাই গড়ায় ৫২টি মাসআলায়। তাই এখানে অল্প কয়েকটি অংশ বেছে নেওয়া হলো, কথাটা খোলাখুলি বলে রাখা ভালো: নির্দিষ্ট মেয়াদ, লেখার আদেশ, লেখক, ঋণীর মুখে বলা বয়ান, সাক্ষী আর মনে করিয়ে দেওয়া নারী, এবং সাহায্যকারীর ক্ষতি করতে নিষেধ। বাকিটা ফিকহের কিতাবের জন্য রইল। আয়াতটি সবশেষে নাজিল হয়েছে কি না, সে আলোচনা আছে ২:২৮১ আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Until a Known Day",
+          "bn": "জানা এক দিন পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "Dayn, al-Qurtubi explains, is any dealing in which one side is paid now and the other stays owed. At-Tabari reads the named term as a time the two of you have fixed, and he includes credit sales, loans and goods paid for ahead of delivery, called salam. He carries from Ibn 'Abbas that the verse came down about salam. Al-Qurtubi takes this to mean that Madinah's salam trade was the occasion, while the verse covers every debt by consensus.",
+            "bn": "কুরতুবীর ব্যাখ্যায় দাইন হলো এমন যেকোনো লেনদেন, যার একটা দিক এখনই মিটে যায় আর অন্য দিক বাকি থাকে। তাবারীর কাছে নির্দিষ্ট মেয়াদ মানে এমন সময়, যা তোমরা দুজন মিলে ঠিক করেছ। এর মধ্যে তিনি ধরেন বাকিতে কেনাবেচা, কর্জ, আর আগাম দাম দিয়ে পরে মাল নেওয়া, যার নাম সালাম। ইবন আব্বাস (রাঃ) থেকে তিনি আনেন, আয়াতটি সালাম নিয়ে নাজিল হয়েছে। কুরতুবী কথাটা এভাবে বোঝেন: মদীনার সালাম-কারবার ছিল উপলক্ষ, আর আয়াতটি সর্বসম্মতভাবে সব ঋণকেই ধরে।"
+          },
+          {
+            "en": "Ibn Kathir and al-Qurtubi bring a hadith here. In al-Bukhari's wording (2240), Ibn 'Abbas says the Prophet ﷺ came to Madinah while people were paying two and three years ahead for dates, and he said: \"Whoever pays in advance for something, let it be in a known measure and a known weight, until a known term\" (our translation). As-Sa'di says an unknown term is not lawful, since it is uncertainty and risk.",
+            "bn": "ইবন কাসীর ও কুরতুবী এখানে একটি হাদীস আনেন। বুখারীর বর্ণনায় (২২৪০) ইবন আব্বাস (রাঃ) বলেন, নবী ﷺ যখন মদীনায় এলেন, লোকে তখন ২ বছর, ৩ বছর আগেই খেজুরের দাম দিয়ে রাখত। তিনি বললেন: \"কেউ কোনো কিছুর জন্য আগাম দাম দিলে তা যেন হয় জানা মাপে, জানা ওজনে, জানা মেয়াদ পর্যন্ত\" (আমাদের অনুবাদ)। সা'দী বলেন, অজানা মেয়াদ হালাল নয়, কারণ তাতে অনিশ্চয়তা আর ঝুঁকি থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Is Writing a Duty?",
+          "bn": "লেখা কি বাধ্যতামূলক?"
+        },
+        "p": [
+          {
+            "en": "How strong is the command fa-ktubuhu, write it? At-Tabari holds it binding on the parties and on the scribe: Allah's command is a duty until some proof shows it to be advice, and he finds none here. He cites ad-Dahhak, and Ibn Jurayj, who said that whoever takes a debt should write and whoever sells should call witnesses. Others held that it was a duty and was then lifted by the words of 2:283, if one of you trusts another. Ibn Kathir names ash-Sha'bi, al-Hasan and Ibn Zayd among them.",
+            "bn": "ফাকতুবূহ, তা লিখে রাখো। আদেশটা কত জোরালো? তাবারীর মতে দুই পক্ষ আর লেখক সবার জন্যই তা ফরয। আল্লাহর আদেশ মানেই অবশ্যপালনীয়, যতক্ষণ না প্রমাণ মেলে যে সেটা কেবল পরামর্শ। এখানে তেমন প্রমাণ তিনি পান না। তিনি আনেন দাহহাকের কথা, আর ইবন জুরাইজের কথা: যে ঋণ নেয় সে যেন লেখে, যে বেচে সে যেন সাক্ষী রাখে। অন্যরা বলেছেন, এটা আগে ফরয ছিল, পরে ২:২৮৩ আয়াতের এই কথায় রহিত হয়: তোমাদের একজন যদি অন্যজনকে বিশ্বাস করে। ইবন কাসীর তাঁদের মধ্যে শা'বী, হাসান ও ইবন যায়দের নাম নেন।"
+          },
+          {
+            "en": "At-Tabari answers that 2:283 speaks of a time when no scribe can be found, and compares the dry ablution of 5:6, which does not cancel water where water exists. Most scholars, says al-Qurtubi, read the command as a recommendation, to guard property and remove doubt. As-Sa'di lets it vary with the case: it can become a duty when you hold someone else's right, such as an orphan's. This article does not rule between them. If the debtor is God-fearing, al-Qurtubi adds, the writing does him no harm.",
+            "bn": "তাবারীর জবাব, ২:২৮৩ সেই সময়ের কথা বলে যখন কোনো লেখক পাওয়া যায় না। তুলনা দেন ৫:৬ আয়াতের তায়াম্মুমের: পানি থাকলে তায়াম্মুমের অনুমতি পানির বিধানকে বাতিল করে না। কুরতুবী জানান, অধিকাংশ আলেম আদেশটিকে মুস্তাহাব ধরেছেন, যাতে সম্পদ বাঁচে আর সন্দেহ দূর হয়। সা'দীর মতে অবস্থাভেদে বিধান বদলায়। এতিমের মতো অন্য কারও হক আপনার হাতে থাকলে লেখা ফরযও হতে পারে। এ প্রবন্ধ মতগুলোর মধ্যে কোনো ফয়সালা দেয় না। কুরতুবী যোগ করেন, ঋণী যদি আল্লাহভীরু হয়, লেখায় তার কোনো ক্ষতি নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pen That Leans Neither Way",
+          "bn": "যে কলম কারও দিকে ঝোঁকে না"
+        },
+        "p": [
+          {
+            "en": "The scribe is to write baynakum, between you, and bil-'adl, with justice. Al-Qurtubi dwells on the first word. The verse does not say one of you, because the lender would be suspected in what he wrote about the borrower, and the borrower likewise. So Allah appointed someone other than the two, with no leaning to either in his heart or his pen. Al-Baghawi spells out the justice: nothing added, nothing dropped, the term neither brought forward nor pushed back.",
+            "bn": "লেখক লিখবেন বাইনাকুম, তোমাদের মাঝে, আর বিল-আদল, ন্যায়ের সঙ্গে। কুরতুবী প্রথম শব্দটিতে থামেন। আয়াত বলেনি তোমাদের একজন লিখুক। কারণ ঋণদাতা লিখলে ঋণগ্রহীতার ব্যাপারে তাঁকে সন্দেহ করা হতো, ঋণগ্রহীতা লিখলেও তা-ই। তাই আল্লাহ ঠিক করে দিলেন দুজনের বাইরের আরেকজনকে, যাঁর মনে বা কলমে কারও প্রতি টান নেই। ন্যায় বলতে কী বোঝায়, বাগাভী তা খুলে বলেন: কিছু বাড়ানো নয়, কমানো নয়, মেয়াদ এগিয়ে আনা নয়, পিছিয়ে দেওয়াও নয়।"
+          },
+          {
+            "en": "Then comes a word to the scribe himself: wa la ya'ba katibun an yaktuba kama 'allamahu Allah, let no scribe refuse to write as Allah has taught him. Ibn Kathir finds the reason in those last words: Allah taught him what he did not know, so let him give it as charity to those who cannot write well. As-Sa'di calls writing one of Allah's favours, and serving people's needs with it part of complete thanks. How far it binds is disputed: a duty for Mujahid and 'Ata'; for al-Hasan, only where there is no other scribe.",
+            "bn": "এরপর কথা আসে সোজা লেখকের কাছে: ওয়ালা ইয়া'বা কাতিবুন আইঁ ইয়াকতুবা কামা আল্লামাহুল্লাহ, আল্লাহ যেমন শিখিয়েছেন, লেখক যেন তেমন লিখতে অস্বীকার না করে। শেষ কথাটিতে ইবন কাসীর একটি কারণ খুঁজে পান। সে যা জানত না, আল্লাহ তাকে তা শিখিয়েছেন। তাই যারা ভালো লিখতে পারে না, তাদের জন্য সে লেখাটা সদকা হিসেবে করে দিক। সা'দী বলেন, লেখা আল্লাহর এক নিয়ামত, আর তা দিয়ে মানুষের প্রয়োজন মেটানো পূর্ণ শোকরের অংশ। এ কাজ কতটা বাধ্যতামূলক, তাতে মতভেদ আছে। মুজাহিদ ও আতার কাছে তা ওয়াজিব। হাসানের কাছে তখনই, যখন আর কোনো লেখক নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dictated by the One Who Owes",
+          "bn": "বয়ান দেবেন ঋণী নিজেই"
+        },
+        "p": [
+          {
+            "en": "Who speaks while the scribe writes? Wa-l-yumlili alladhi 'alayhi al-haqq: let him who owes dictate. Al-Qurtubi explains that the witnessing rests on his own acknowledgement. The wording is the borrower's, and a warning comes with it: let him fear Allah, his Lord, and diminish nothing of it. At-Tabari tells him to beware of cheating the lender, for it may be taken from him when he has nothing to repay it with but his good deeds. As-Sa'di lists what must not shrink: the amount, the description, any condition.",
+            "bn": "লেখক লিখছেন, কিন্তু মুখে বলছেন কে? ওয়াল ইউমলিলিল্লাযী আলাইহিল হাক্ক: যার ওপর হক আছে, সে-ই বলে লেখাক। কুরতুবী বুঝিয়ে দেন, সাক্ষ্য দাঁড়ায় ঋণীর নিজের স্বীকৃতির ওপর। তাই ভাষাটা ঋণগ্রহীতার। সঙ্গে আসে সতর্কবাণী: সে যেন তার রব আল্লাহকে ভয় করে, আর তা থেকে কিছু না কমায়। তাবারী তাকে পাওনাদারকে ঠকানোর ব্যাপারে সাবধান করেন। এমন সময় সেই হক আদায় করা হতে পারে, যখন শোধ দেওয়ার মতো নেক আমল ছাড়া তার হাতে আর কিছু থাকবে না। কী কী কমানো চলবে না, সা'দী তার তালিকা দেন: পরিমাণ, বিবরণ, কোনো শর্ত।"
+          },
+          {
+            "en": "If the debtor is safih, or weak, or cannot dictate, then waliyyuhu dictates, with justice. At-Tabari takes safih as someone who does not know how to dictate rightly; ad-Dahhak and as-Suddi took it as a small child. The pronoun is disputed too. For ad-Dahhak, Ibn Zayd and al-Qurtubi, waliyyuhu is the debtor's guardian; for at-Tabari and ar-Rabi' it is the owner of the debt. Al-Qurtubi objects: how can a lender's own dictation place money on such a person's account? On either reading, whoever speaks for another is held to the same word, justice.",
+            "bn": "ঋণী যদি সাফীহ হয়, দুর্বল হয়, বা বলে লেখাতে না পারে, তবে ওয়ালিয়্যুহু ন্যায়ের সঙ্গে বলে লেখাবে। তাবারীর কাছে সাফীহ সে, যে ঠিকভাবে বলে লেখাতে জানে না। দাহহাক ও সুদ্দী বলেছেন ছোট শিশু। সর্বনামটি নিয়েও মতভেদ আছে। দাহহাক, ইবন যায়দ ও কুরতুবীর কাছে ওয়ালিয়্যুহু মানে ঋণীর অভিভাবক। তাবারী ও রাবীর কাছে পাওনার মালিক। কুরতুবী আপত্তি তোলেন: ঋণদাতার নিজের বয়ানে এমন মানুষের ঘাড়ে টাকার দায় চাপে কী করে? যে ব্যাখ্যাই নেওয়া হোক, অন্যের হয়ে যে কথা বলে, তার জন্য শর্ত একটাই: ন্যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "So That She May Remind Her",
+          "bn": "একজন ভুললে অন্যজন মনে করাবেন"
+        },
+        "p": [
+          {
+            "en": "For witnesses the verse asks for two men, and if there are not two men, a man and two women from those you accept as witnesses, an tadilla ihdahuma fa-tudhakkira ihdahuma al-ukhra. Al-Baghawi explains: tadilla means forgets, and when one of the two forgets her testimony the other reminds her, saying, were we not present at such a gathering, and did we not hear such and such? Most scholars, al-Qurtubi says, accept a man and two women even where two men could be had.",
+            "bn": "সাক্ষীর জন্য আয়াত চায় দুজন পুরুষ। দুজন পুরুষ না হলে একজন পুরুষ ও দুজন নারী, যাঁদের সাক্ষী হিসেবে তোমরা পছন্দ করো: আন তাদিল্লা ইহদাহুমা ফাতুযাক্কিরা ইহদাহুমাল উখরা। বাগাভী বুঝিয়ে দেন, তাদিল্লা মানে ভুলে যাওয়া। দুজনের একজন সাক্ষ্যের কথা ভুলে গেলে অন্যজন মনে করিয়ে দেবেন: আমরা কি অমুক মজলিসে ছিলাম না? অমুক অমুক কথা কি শুনিনি? কুরতুবী জানান, অধিকাংশ আলেমের মতে দুজন পুরুষ পাওয়া গেলেও একজন পুরুষ ও দুজন নারীর সাক্ষ্য চলে।"
+          },
+          {
+            "en": "Another reading, related from Sufyan ibn 'Uyaynah, made the verb say that the second woman turns the pair into the like of a male witness. At-Tabari calls it a mistake that goes against all the interpreters, and al-Qurtubi and Ibn Kathir find it far-fetched. The word is about memory, and the verse fears forgetting in everyone. Ibn Kathir says writing helps the witness who sees his own hand and recalls, since without it he might forget, as usually happens. As-Sa'di draws a rule for any witness: a lapse does no harm once a reminder has cured it.",
+            "bn": "সুফিয়ান ইবন উয়াইনা থেকে আরেকটি ব্যাখ্যা বর্ণিত আছে। তাতে ক্রিয়াটির মানে দাঁড়ায়, দ্বিতীয় নারী মিলে দুজনের সাক্ষ্য একজন পুরুষের সাক্ষ্যের মতো হয়ে যায়। তাবারী একে ভুল বলেন, কারণ তা সব ব্যাখ্যাকারের কথার বিপরীত। কুরতুবী ও ইবন কাসীরের কাছেও এটা দূরের কথা। শব্দটা স্মৃতির, আর ভুলে যাওয়ার ভয় আয়াতটি সবার বেলাতেই রাখে। ইবন কাসীর বলেন, লেখা সাক্ষীকে সাহায্য করে। নিজের হাতের লেখা দেখে তার মনে পড়ে, না লিখলে ভুলে যেতে পারত, বেশির ভাগ সময় তা-ই হয়। সা'দী যেকোনো সাক্ষীর জন্য নিয়ম টানেন: মনে করিয়ে দেওয়ায় ভুল কেটে গেলে তাতে ক্ষতি নেই।"
+          },
+          {
+            "en": "The scope matters. Al-Baghawi reports agreement that women testify with men in matters of property and disagreement on much beyond it. Al-Qurtubi looks for the reason in property itself: its dealings are so many and so frequent that Allah gave several ways to secure them, writing, witnesses, pledge and guarantee, and brought women's testimony beside men's into them all. As-Sa'di keeps the pairing to worldly rights; in narration and fatwa, he says, a woman stands in a man's place. The clause arranges proof for a debt and gives its own purpose: that she may remind her. It licenses nothing against any woman's mind, faith or worth, then or now.",
+            "bn": "কথাটা কতদূর যায়, তা দেখা জরুরি। বাগাভী জানান, সম্পদের ব্যাপারে পুরুষের সঙ্গে নারীর সাক্ষ্য সর্বসম্মতভাবে গ্রহণযোগ্য, এর বাইরে অনেক কিছুতে মতভেদ আছে। কুরতুবী কারণটা খোঁজেন সম্পদের মধ্যেই। এর লেনদেন এত বেশি আর এত ঘন ঘন হয় যে আল্লাহ তা নিরাপদ রাখার কয়েকটি পথ দিয়েছেন: লেখা, সাক্ষী, বন্ধক, জামিন। আর সবগুলোতেই পুরুষের পাশে নারীর সাক্ষ্যকে জায়গা দিয়েছেন। দুজন নারীর এই নিয়মকে সা'দী রাখেন দুনিয়াবি হকের ভেতরে। তাঁর কথায়, হাদীস বর্ণনা ও ফতোয়ায় নারী পুরুষের জায়গাতেই দাঁড়ান। বাক্যটি ঋণের প্রমাণ সাজায়, নিজের উদ্দেশ্যও নিজেই বলে দেয়: একজন যেন অন্যজনকে মনে করিয়ে দেন। কোনো নারীর বুদ্ধি, ঈমান বা মর্যাদার বিরুদ্ধে কিছু বলার অনুমতি এতে নেই, তখনও ছিল না, এখনও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Thousand Dinars at Sea",
+          "bn": "সাগরে ভাসানো হাজার দিনার"
+        },
+        "p": [
+          {
+            "en": "Beside the dispute over writing, Ibn Kathir places a loan with no witness but Allah. Al-Bukhari (2291), opening with \"al-Layth said\", relates it from Abu Hurayrah from the Prophet ﷺ. It is long and is shortened here. A man of the Children of Israel asked another for a thousand dinars. The lender wanted witnesses, then a guarantor; each time he was told that Allah is enough, and he agreed, for a named term. The borrower crossed the sea and then found no ship to bring him back in time. He hollowed out a piece of wood and sealed the money in it with a letter.",
+            "bn": "লেখা নিয়ে মতভেদের পাশেই ইবন কাসীর রাখেন এমন এক ঋণের কথা, যার সাক্ষী ছিলেন শুধু আল্লাহ। বুখারী (২২৯১) শুরু করেন \"লাইস বলেছেন\" কথাটি দিয়ে, তারপর আবু হুরায়রা (রাঃ)-এর সূত্রে নবী ﷺ থেকে তা বর্ণনা করেন। হাদীসটি দীর্ঘ, এখানে সংক্ষেপ করা হলো। বনী ইসরাঈলের এক লোক আরেকজনের কাছে হাজার দিনার ধার চাইল। ঋণদাতা প্রথমে সাক্ষী চাইলেন, তারপর জামিন। প্রতিবার জবাব এল, আল্লাহই যথেষ্ট। তিনি রাজি হলেন, মেয়াদ ঠিক হলো। ঋণগ্রহীতা সাগর পাড়ি দিল, কিন্তু সময়মতো ফেরার জাহাজ পেল না। তখন এক টুকরো কাঠ খুঁড়ে টাকা আর একটি চিঠি ভেতরে রেখে মুখ বন্ধ করে দিল।"
+          },
+          {
+            "en": "At the water he said: \"O Allah, You know that I borrowed a thousand dinars from so-and-so. He asked me for a guarantor, and I said, Allah is enough as a guarantor, and he was content with You. He asked me for a witness, and I said, Allah is enough as a witness, and he was content with You. I have tried hard to find a ship to send him what is his, and I could not. I entrust it to You\" (our translation).",
+            "bn": "পানির ধারে এসে সে বলল: \"হে আল্লাহ, আপনি জানেন, আমি অমুকের কাছে হাজার দিনার ধার নিয়েছিলাম। সে আমার কাছে জামিন চাইল। আমি বললাম, জামিন হিসেবে আল্লাহই যথেষ্ট। সে আপনাকে নিয়েই সন্তুষ্ট হলো। সে সাক্ষী চাইল। আমি বললাম, সাক্ষী হিসেবে আল্লাহই যথেষ্ট। সে আপনাকে নিয়েই সন্তুষ্ট হলো। তার পাওনা পাঠানোর জন্য একটা জাহাজ পেতে আমি অনেক চেষ্টা করেছি, পারিনি। তাই এটা আপনার কাছেই আমানত রাখছি\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "He threw it in and kept looking for a ship. The lender, out watching for one, carried the wood home as fuel, cut it open and found the money and the letter. When the borrower arrived he brought another thousand; the lender told him that Allah had already delivered what he sent, and let him go home with the new coins. The narration does not mention this verse, and nothing in it argues against writing. It shows what the page is meant to protect: a debtor who takes the term seriously, and a lender who will not be paid twice.",
+            "bn": "কাঠটা সে সাগরে ছুড়ে দিল, তারপরও জাহাজ খুঁজতে থাকল। ওদিকে ঋণদাতা জাহাজের আশায় বেরিয়ে কাঠটা পেলেন, জ্বালানি ভেবে বাড়ি নিয়ে গেলেন। চিরতেই বেরোল টাকা আর চিঠি। শেষে ঋণগ্রহীতা যখন পৌঁছাল, সঙ্গে আনল আরও হাজার দিনার। ঋণদাতা জানালেন, তুমি যা পাঠিয়েছিলে আল্লাহ তা আগেই পৌঁছে দিয়েছেন, আর নতুন টাকাটা তাকে ফিরিয়ে নিয়ে যেতে দিলেন। বর্ণনায় এ আয়াতের উল্লেখ নেই, লেখার বিপক্ষেও এতে কোনো যুক্তি নেই। কাগজ যা বাঁচাতে চায়, কাহিনিটি তা দেখিয়ে দেয়: এমন ঋণী, যে মেয়াদকে গুরুত্ব দেয়, আর এমন ঋণদাতা, যিনি একই পাওনা দুবার নেবেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "However Small the Sum",
+          "bn": "অঙ্ক যত ছোটই হোক"
+        },
+        "p": [
+          {
+            "en": "Wa la tas'amu: do not grow weary of writing it, small or large, until its term. It is aqsat, more just with Allah; aqwam lish-shahada, firmer for testimony; and adna alla tartabu, nearer to keeping you from doubt. At-Tabari says the page holds the very words the parties acknowledged, so the witnesses do not differ over them. Ibn Kathir adds that in a dispute you go back to what you wrote, and it settles the matter. Trade passed hand to hand, with no term in it, may go unwritten without blame.",
+            "bn": "ওয়ালা তাসআমূ: ছোট হোক বা বড়, মেয়াদ পর্যন্ত তা লিখতে বিরক্ত হয়ো না। এটা আকসাত, আল্লাহর কাছে বেশি ন্যায়সংগত। আকওয়ামু লিশ-শাহাদাহ, সাক্ষ্যের জন্য বেশি মজবুত। আর আদনা আল্লা তারতাবূ, সন্দেহ থেকে দূরে রাখার বেশি কাছাকাছি। তাবারী বলেন, দুই পক্ষ যে শব্দে স্বীকার করেছে, কাগজে ঠিক সেই শব্দই থাকে, তাই সাক্ষীদের মধ্যে তা নিয়ে গরমিল হয় না। ইবন কাসীর যোগ করেন, বিবাদ বাধলে তোমরা নিজেদের লেখার কাছেই ফিরে যাও, আর তা মীমাংসা করে দেয়। হাতে হাতে যে কেনাবেচা, যাতে কোনো মেয়াদ নেই, তা না লিখলে দোষ নেই।"
+          },
+          {
+            "en": "Witnesses, too, must not refuse idha ma du'u, when they are called. Called to what? Qatada and ar-Rabi' said to take the testimony on, and tell of a man who went round a large gathering seeking witnesses while nobody followed him. Mujahid and 'Ata' said to deliver what they had already witnessed; at-Tabari prefers this, since a person is not called a witness before he has witnessed something. Al-Hasan said the verse joins the two.",
+            "bn": "সাক্ষীরাও যেন অস্বীকার না করে, ইযা মা দুঊ, যখন তাদের ডাকা হয়। কিসের জন্য ডাকা? কাতাদা ও রাবী বলেন, সাক্ষী হওয়ার জন্য। তাঁরা এক লোকের কথা বলেন, যে বড় এক জমায়েতে ঘুরে ঘুরে সাক্ষী খুঁজত, অথচ কেউ তার সঙ্গে যেত না। মুজাহিদ ও আতা বলেন, আগে যা দেখেছে-শুনেছে তা জানানোর জন্য। তাবারী এটাই বেছে নেন, কারণ কিছুর সাক্ষী হওয়ার আগে কাউকে সাক্ষী বলা হয় না। হাসান বলেন, আয়াতটি দুটি অর্থই একসঙ্গে ধরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Harm to the Helpers",
+          "bn": "যারা সাহায্য করে, তাদের ক্ষতি নয়"
+        },
+        "p": [
+          {
+            "en": "Having asked people to help, the verse protects them: wa la yudarra katibun wa la shahid. The verb is read in two directions. Al-Hasan and Qatada take it as a ban on the scribe and witness doing harm, by writing what was not dictated or testifying to what was not heard. Ibn 'Abbas takes it as a ban on harming them: a man calls them, they say they are busy, and he presses them with, you were commanded to answer. As-Sa'di holds both and widens it: nobody who does a kindness may be harmed or loaded beyond what he can bear.",
+            "bn": "মানুষকে সাহায্য করতে বলে আয়াতটি এবার তাদের আগলে রাখে: ওয়ালা ইউদাররা কাতিবুন ওয়ালা শাহীদ। ক্রিয়াটি দুই দিকেই পড়া যায়। হাসান ও কাতাদার কাছে নিষেধটা লেখক আর সাক্ষীর প্রতি। তারা যেন ক্ষতি না করে, যা বলা হয়নি তা না লেখে, যা শোনেনি তার সাক্ষ্য না দেয়। ইবন আব্বাস (রাঃ)-এর কাছে নিষেধ হলো তাদের ক্ষতি করা। কেউ তাদের ডাকে, তারা বলে আমরা ব্যস্ত, আর সে চাপ দেয়: তোমাদের তো সাড়া দেওয়ার আদেশ আছে। সা'দী দুটো অর্থই রাখেন, তারপর কথাটা আরও বড় করেন: যে কারও উপকার করে, তার ক্ষতি করা বা তার ঘাড়ে সাধ্যের বেশি চাপানো জায়েয নয়।"
+          },
+          {
+            "en": "If you do it, that is fusuqun bikum. As-Sa'di notices that the verse does not say you are fasiqs; disobedience is in a person by the measure of what he did. Then the close: fear Allah, and Allah teaches you. Ibn Kathir sets it beside 8:29 and 57:28; as-Sa'di notes that it is cited as proof that taqwa leads to knowledge, and finds 8:29 clearer. Early in the verse the scribe hears that Allah taught him; by the end everyone does. Before the next loan, then: would I dictate the same words if only Allah were listening?",
+            "bn": "যদি তা করো, তবে তা ফুসূকুম বিকুম। সা'দী খেয়াল করেন, আয়াত বলেনি তোমরা ফাসিক। মানুষ যতটুকু অবাধ্যতা করে, ততটুকুই তার মধ্যে থাকে। তারপর সমাপ্তি: আল্লাহকে ভয় করো, আর আল্লাহ তোমাদের শেখান। ইবন কাসীর এর পাশে রাখেন ৮:২৯ ও ৫৭:২৮। সা'দী জানান, এ বাক্য থেকে দলিল নেওয়া হয়েছে যে তাকওয়া জ্ঞানের দিকে নিয়ে যায়, তবে এ ব্যাপারে ৮:২৯ তাঁর কাছে বেশি স্পষ্ট। আয়াতের শুরুর দিকে লেখক শোনে, আল্লাহ তাকে শিখিয়েছেন। শেষে এসে সে কথা শোনে সবাই। পরের ধারটির আগে তাই নিজেকে জিজ্ঞেস করা যায়: শুধু আল্লাহ শুনছেন জানলে আমি কি ঠিক এই কথাগুলোই লেখাতাম?"
+          }
+        ]
+      }
+    ]
+  },
   "2:284": {
     "sections": [
       {
