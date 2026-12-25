@@ -60573,6 +60573,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let regret reach the wrong itself, not only its weight: turn back to Allah, give what is still owed to the one you hurt, and take the lesson humbly, whoever brings it.",
     "lessonBn": "অনুতাপ যেন শুধু বোঝার ভারে নয়, অন্যায়টার জন্যই হয়: আল্লাহর দিকে ফিরুন, যাকে কষ্ট দিয়েছেন তার হক আদায় করুন, আর শিক্ষা যার হাতেই আসুক, বিনয়ের সঙ্গে নিন।"
+  },
+  "5:22": {
+    "reflectionEn": "Musa (AS) has just told his people to enter the land Allah wrote for them. Their answer names the obstacle before anything else: inside is a people of overpowering strength. Then the decision: we will never enter until they leave. Last, an offer: if they leave, we will go in. The promise in the verse before goes unmentioned. Perhaps they spoke from fear more than defiance; Allah knows their hearts. But I recognise the sentence. I will obey when it becomes easy. I will begin when the hard thing has gone away. The verse tells of one people at one moment and judges no one living. It asks me where I look first: at the size of what frightens me, or towards the One who told me to go.",
+    "reflectionBn": "মূসা (আঃ) এইমাত্র তাঁর কওমকে বলেছেন সেই ভূমিতে ঢুকতে, যা আল্লাহ তাদের জন্য লিখে রেখেছেন। জবাবে সবার আগে এল বাধার কথা: ওখানে আছে প্রবল শক্তিধর এক জাতি। তারপর সিদ্ধান্ত: ওরা না বেরোলে আমরা কখনো ঢুকব না। সবশেষে একটা প্রস্তাব: ওরা বেরিয়ে গেলে আমরা ঢুকব। ঠিক আগের আয়াতের ওয়াদাটার কথা তারা মুখেও আনল না। হয়তো অবাধ্যতার চেয়ে ভয়ই তাদের দিয়ে এ কথা বলিয়েছিল, মনের খবর আল্লাহই জানেন। কিন্তু কথাটা আমার চেনা। সহজ হলে মানব। কঠিন জিনিসটা নিজে থেকে সরে গেলে শুরু করব। আয়াতটি এক জাতির এক মুহূর্তের কথা বলে, আজকের কারও বিচার করে না। আমাকে শুধু জিজ্ঞেস করে, আমি আগে কোন দিকে তাকাই: যা আমাকে ভয় দেখায় তার আকারের দিকে, নাকি যিনি আমাকে যেতে বলেছেন তাঁর দিকে?",
+    "pointsEn": [
+      "Which command of Allah am I willing to obey only after the difficulty has left?",
+      "When I describe what stands in my way, do I also mention what Allah has promised, or only how big it is?",
+      "Have I ever passed on a frightening story that was larger than the facts, and left other people weaker for it?",
+      "Whose strength looks so great to me that I have forgotten they too are a child of Adam?",
+      "Is there someone at home or at work who finds me overbearing, and what would mending that look like?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোন আদেশটা আমি মানতে রাজি আছি কেবল কষ্টটা সরে যাওয়ার পর?",
+      "আমার সামনের বাধার বর্ণনা দেওয়ার সময় আমি কি আল্লাহর ওয়াদার কথাও বলি, নাকি শুধু বলি বাধাটা কত বড়?",
+      "সত্যের চেয়ে বড় করে বলা কোনো ভয়ের গল্প কি আমি কখনো ছড়িয়েছি, যা শুনে অন্যদের মনের জোর কমে গেছে?",
+      "কার শক্তি আমার চোখে এত বড় হয়ে গেছে যে ভুলেই গেছি, সে-ও আদমসন্তান?",
+      "ঘরে বা কাজের জায়গায় এমন কেউ কি আছে, যার কাছে আমি জবরদস্ত মানুষ? সেটা শোধরাতে হলে আমাকে কী করতে হবে?"
+    ],
+    "lessonEn": "Do not make obedience wait until the hard thing has gone; set the obstacle beside Allah's promise, and remember that the strong one is whoever Allah helps.",
+    "lessonBn": "কঠিন জিনিসটা সরে যাওয়ার অপেক্ষায় আনুগত্যকে ঝুলিয়ে রাখবেন না। বাধাকে আল্লাহর ওয়াদার পাশে রেখে দেখুন, আর মনে রাখুন, শক্তিশালী সে-ই যাকে আল্লাহ সাহায্য করেন।"
   }
 };
 

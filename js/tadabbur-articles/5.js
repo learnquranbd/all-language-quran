@@ -1987,6 +1987,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:22": {
+    "sections": [
+      {
+        "h": {
+          "en": "First the Obstacle, Then the Terms",
+          "bn": "আগে বাধা, তারপর শর্ত"
+        },
+        "p": [
+          {
+            "en": "Qalu ya Musa inna fiha qawman jabbarin: they said, O Musa, there is in it a people of overpowering strength. Wa-inna lan nadkhulaha hatta yakhruju minha: and we will never enter it until they leave it. Fa-in yakhruju minha fa-inna dakhilun: if they leave it, then we will enter. In 5:21 Musa (AS) had given his people a command, to enter the holy land, and with it a promise, that Allah had written it for them. Their reply names the people inside and the terms, and leaves the promise unmentioned.",
+            "bn": "কালূ ইয়া মূসা ইন্না ফীহা কাওমান জাব্বারীন: তারা বলল, হে মূসা, সেখানে আছে প্রবল শক্তিধর এক জাতি। ওয়া ইন্না লান নাদখুলাহা হাত্তা ইয়াখরুজূ মিনহা: ওরা সেখান থেকে বের না হওয়া পর্যন্ত আমরা কখনো ঢুকব না। ফা ইন ইয়াখরুজূ মিনহা ফা ইন্না দাখিলূন: ওরা বেরিয়ে গেলে আমরা ঢুকব। ৫:২১ আয়াতে মূসা (আঃ) তাঁর কওমকে পবিত্র ভূমিতে প্রবেশের আদেশ দিয়েছিলেন। সঙ্গে শুনিয়েছিলেন ওয়াদা: আল্লাহ তা তোমাদের জন্য লিখে রেখেছেন। তাদের জবাবে ভেতরের লোকদের কথা আছে, শর্তের কথা আছে। ওয়াদার কথা নেই।"
+          },
+          {
+            "en": "At-Tabari opens by saying what the verse is: Allah's report of how the people of Musa (AS) answered when he ordered them in. They refused him, he says, and gave as their excuse that the land held jabbarin whom they had no strength to fight. Ibn Kathir also calls it an excuse: a people of immense build and severe power, whom we cannot withstand. The command itself, and the land it named, are told at 5:21.",
+            "bn": "আয়াতটা কী, তাবারী শুরুতেই তা বলে দেন: মূসা (আঃ) যখন তাঁর কওমকে ঢুকতে আদেশ করলেন, তখন তারা কী জবাব দিয়েছিল, এ হলো আল্লাহর দেওয়া সেই খবর। তিনি বলেন, তারা আদেশ মানতে রাজি হয়নি। অজুহাত দিয়েছিল, ওই ভূমিতে এমন জাব্বার লোক আছে যাদের সঙ্গে লড়ার শক্তি তাদের নেই। ইবন কাসীরও একে অজুহাত বলেন: বিশাল গড়ন আর প্রচণ্ড শক্তির এক জাতি, যাদের সামনে আমরা টিকতে পারব না। আদেশটা কী আর কোন ভূমির কথা, সে আলোচনা ৫:২১ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word That Began With Mending",
+          "bn": "যে শব্দের শুরু জোড়া লাগানোয়"
+        },
+        "p": [
+          {
+            "en": "What is a jabbar? At-Tabari starts from a gentle place. In its origin the jabbar is a person who sets right his own affair and the affair of others, from the saying jabara fulanun hadha al-kasr, so-and-so set this break, when he mends it and joins it. Then, he says, the word was used of anyone who draws benefit to himself, by right or by wrong. In the end it was said of the man who reaches for what is not his, wronging people, overpowering them, insolent towards his Lord.",
+            "bn": "জাব্বার কাকে বলে? তাবারী শুরু করেন কোমল এক জায়গা থেকে। গোড়ার অর্থে জাব্বার সে, যে নিজের ব্যাপার শুধরে নেয়, অন্যের ব্যাপারও শুধরে দেয়। কথাটা এসেছে ‘জাবারা ফুলানুন হাযাল কাসর’ থেকে, অমুক এই ভাঙাটা জোড়া লাগিয়ে সারিয়ে তুলেছে। তারপর, তিনি বলেন, শব্দটা চলতে লাগল এমন সবার বেলায়, যে হক পথে হোক বা নাহক পথে, নিজের দিকে লাভ টেনে নেয়। শেষে তা বলা হলো তাকে, যে নিজের নয় এমন জিনিসে হাত বাড়ায়, মানুষের উপর জুলুম করে, তাদের দাবিয়ে রাখে, রবের সামনে ঔদ্ধত্য দেখায়।"
+          },
+          {
+            "en": "Az-Zajjaj, quoted by al-Qurtubi, takes another road. Among human beings the jabbar is the insolent person who forces people to what he wants, so the word comes from ijbar, compulsion. Al-Farra' looked at its form: he had heard this pattern built from such a verb in only two words, jabbar from ajbara, to compel, and darrak from adraka, to reach. Al-Qurtubi also gives, under it was said, a view that joins the roads: even the setting of a bone goes back to the sense of compulsion. He chooses none of them.",
+            "bn": "কুরতুবীর উদ্ধৃতিতে যাজ্জাজ হাঁটেন অন্য পথে। মানুষের মধ্যে জাব্বার হলো সেই উদ্ধত লোক, যে নিজের ইচ্ছা মানতে অন্যদের বাধ্য করে। তাই শব্দটা এসেছে ইজবার থেকে, মানে জবরদস্তি। ফাররা দেখেন শব্দের গড়ন। এমন ক্রিয়া থেকে এই ছাঁচের শব্দ তিনি শুনেছেন মাত্র দুটি: আজবারা, অর্থাৎ বাধ্য করা, থেকে জাব্বার, আর আদরাকা, অর্থাৎ নাগাল পাওয়া, থেকে দাররাক। কুরতুবী ‘বলা হয়েছে’ বলে এমন এক মতও আনেন, যা দুই পথকে মিলিয়ে দেয়: হাড় জোড়া লাগানোর মধ্যেও আছে বাধ্য করার অর্থ। এগুলোর কোনোটি তিনি বেছে নেন না।"
+          },
+          {
+            "en": "A third line is about height. Al-Baghawi says the jabbar is, in origin, someone who holds himself great and cannot be overpowered, and that a palm is called jabbara when it is tall and beyond the reach of hands. These people got the name, he says, because their height and bodily strength put them out of reach. Al-Qurtubi has the same palm. As a name of Allah, at-Tabari notes, al-Jabbar means He who sets right the affairs of His servants and overpowers them by His power. The link to 59:23, where the name stands, is this reflection's own.",
+            "bn": "তৃতীয় ধারাটা উচ্চতার। বাগাভী বলেন, গোড়ার অর্থে জাব্বার সে, যে নিজেকে বড় মনে করে আর যাকে কাবু করা যায় না। খেজুরগাছ যখন এত লম্বা হয় যে হাতে নাগাল পাওয়া যায় না, তখন তাকে বলে জাব্বারা। তাঁর মতে, উচ্চতা আর দেহের জোরে এরা ছিল নাগালের বাইরে, তাই এদের এই নাম। কুরতুবীও এই খেজুরগাছের কথা এনেছেন। আর আল্লাহর নাম হিসেবে, তাবারী বলেন, আল-জাব্বার মানে যিনি বান্দাদের সব ব্যাপার শুধরে দেন আর নিজ কুদরতে তাদের উপর প্রবল। নামটি আছে ৫৯:২৩ আয়াতে; এই যোগসূত্র এ লেখার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Large Bodies, or Low Character",
+          "bn": "বিশাল দেহ, নাকি নীচ স্বভাব"
+        },
+        "p": [
+          {
+            "en": "Most of the reports at-Tabari brings here are about size. Qatada said: it was mentioned to us that they had bodies and builds that others did not have. At-Tabari himself says, as it was told to us, that the severity of their grip and the greatness of their build had let them subdue every other nation. Ad-Dahhak stands apart. His gloss in at-Tabari has nothing about size: low people with no share of good. The others measure strength; he passes a judgement on character.",
+            "bn": "তাবারী এখানে যেসব বর্ণনা এনেছেন, তার বেশির ভাগই আকার নিয়ে। কাতাদা বলেন, আমাদের কাছে উল্লেখ করা হয়েছে, ওদের দেহ আর গড়ন ছিল এমন, যা আর কারও ছিল না। তাবারী নিজে ‘আমাদের যেমন বলা হয়েছে’ বলে জানান, প্রচণ্ড দাপট আর বিশাল গড়নের জোরে ওরা অন্য সব জাতিকে কাবু করে ফেলেছিল। দাহহাক একা অন্য কথা বলেন। তাবারীর আনা তাঁর ব্যাখ্যায় আকারের কোনো কথা নেই: নীচ লোক, কল্যাণে যাদের কোনো অংশ নেই। বাকিরা মাপেন শক্তি, তিনি রায় দেন স্বভাবের উপর।"
+          },
+          {
+            "en": "The Qur'an uses the word of people elsewhere too; the four verses set side by side here are this reflection's own comparison. In 26:130 Hud (AS) tells 'Ad that when they seize, they seize as jabbarin. In 19:14 Yahya (AS) is described as not being a jabbar, and in 19:32 'Isa (AS) says that Allah did not make him a jabbar. In 50:45 the Prophet ﷺ is told that he is not a jabbar over the people; his task is to remind them with the Qur'an. Three times, prophets are cleared of this word.",
+            "bn": "কুরআন অন্য জায়গায়ও মানুষের বেলায় শব্দটা এনেছে। চারটি আয়াত এখানে পাশাপাশি রাখা হলো, এই তুলনা এ লেখার নিজের। ২৬:১৩০ আয়াতে হূদ (আঃ) আদ জাতিকে বলেন, তোমরা যখন পাকড়াও করো, পাকড়াও করো জাব্বার হয়ে। ১৯:১৪ আয়াতে ইয়াহইয়া (আঃ)-এর পরিচয়ে আছে, তিনি জাব্বার ছিলেন না। ১৯:৩২ আয়াতে ঈসা (আঃ) বলেন, আল্লাহ তাঁকে জাব্বার বানাননি। আর ৫০:৪৫ আয়াতে নবী ﷺ-কে বলা হয়েছে, আপনি তাদের উপর জাব্বার নন, আপনার কাজ কুরআন দিয়ে উপদেশ দেওয়া। তিনবার নবীদের এই শব্দ থেকে মুক্ত ঘোষণা করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Held the Town",
+          "bn": "শহরটা কাদের দখলে ছিল"
+        },
+        "p": [
+          {
+            "en": "The verse says only a people. The commentators add names, and they do not agree. Al-Baghawi says they were of the Amalekites and the remnant of the people of 'Ad; Ma'arif al-Qur'an makes the Amalekites themselves an offshoot of 'Ad. Al-Qurtubi gives two views, each under it was said: remnants of 'Ad, or descendants of 'Isu son of Ishaq (AS), who were of the Rum. He picks neither. These are names offered to explain an ancient scene, and nothing in them points to any people alive today.",
+            "bn": "আয়াত বলে শুধু এক জাতির কথা। নাম জুড়েছেন তাফসীরকারেরা, আর তাঁরা একমত নন। বাগাভী বলেন, ওরা ছিল আমালেকা আর আদ জাতির অবশিষ্ট লোক। মাআরিফুল কুরআনের মতে আমালেকা নিজেরাই আদ জাতির এক শাখা। কুরতুবী ‘বলা হয়েছে’ বলে দুটি মত দেন: আদ জাতির অবশিষ্ট লোক, অথবা ইসহাক (আঃ)-এর ছেলে ইসূর বংশধর, যারা ছিল রূমের অন্তর্ভুক্ত। কোনোটিই তিনি বেছে নেন না। প্রাচীন এক দৃশ্য বোঝাতে নামগুলো বলা হয়েছে। আজকের জীবিত কোনো জাতির দিকে এসব নাম আঙুল তোলে না।"
+          },
+          {
+            "en": "And the place? For al-Qurtubi it is the town, Iliya', and it is also said Ariha, Jericho, which the reports of as-Suddi, and of Ibn 'Abbas through 'Ikrima, name as well. Which land was called holy, and why at-Tabari declines to fix it, belongs to 5:21. Here the scene is simple: a people with an order in their hands knew who was inside, and stopped.",
+            "bn": "আর জায়গাটা? যেখানে তারা ঢুকতে চায়নি, কুরতুবীর মতে তা হলো ইলিয়া শহর, আবার বলা হয় আরীহা, অর্থাৎ জেরিকো। সুদ্দীর বর্ণনায়, আর ইকরিমার সূত্রে ইবন আব্বাস (রাঃ)-এর বর্ণনায়ও আরীহার নাম আছে। পবিত্র ভূমি বলতে কোন ভূমি, আর তাবারী কেন তা নির্দিষ্ট করতে রাজি নন, সে আলোচনা ৫:২১ আয়াতের। এখানে দৃশ্যটা সরল। হাতে আদেশ নিয়ে এক কওম জানল ভেতরে কারা আছে, আর থেমে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Twelve Men in a Sleeve",
+          "bn": "আস্তিনের ভেতর বারোজন মানুষ"
+        },
+        "p": [
+          {
+            "en": "How did they know? Some commentaries answer with reports of scouts. In one, from Ibn 'Abbas through 'Ikrima, Musa (AS) sent twelve. They entered a walled garden; its owner came to pick fruit, followed their tracks, and put each man he caught into his sleeve with the fruit. He scattered them before the king, who said: you have seen how we are, so go and tell your companion. As-Suddi has a man carry the twelve in his waistband, and his wife advises letting them go.",
+            "bn": "তারা জানল কীভাবে? কোনো কোনো তাফসীর এর জবাব দেয় গুপ্তচরদের বর্ণনা দিয়ে। ইকরিমার সূত্রে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনায়, মূসা (আঃ) ১২ জনকে পাঠালেন। তারা দেয়ালঘেরা এক বাগানে ঢুকল। বাগানের মালিক ফল পাড়তে এসে তাদের পায়ের ছাপ ধরে এগোল, আর যাকে পেল তাকেই ফলের সঙ্গে আস্তিনে ভরল। তারপর রাজার সামনে তাদের ছড়িয়ে দিল। রাজা বলল, আমাদের অবস্থা তো দেখলে, এবার গিয়ে তোমাদের সঙ্গীকে জানাও। সুদ্দীর বর্ণনায় এক লোক এই ১২ জনকে কোমরের কাপড়ে গুঁজে নিয়ে যায়। তার স্ত্রী পরামর্শ দেয়, ওদের ছেড়ে দাও।"
+          },
+          {
+            "en": "Mujahid's report has measurements of its own: two of the scouts fitted into one sleeve, a cluster of the people's grapes took five men to carry on a beam, and half a pomegranate, emptied of its seeds, held five men or four. At-Tabari brings them to show how great these people's build was. They are reports and no more, and none of the commentaries read here traces them to the Prophet ﷺ. The verse itself gives no measurements.",
+            "bn": "মুজাহিদের বর্ণনায় মাপজোখও আছে। এক আস্তিনে ঢুকে যেত দুজন গুপ্তচর। ওদের আঙুরের একটি থোকা কাঠে ঝুলিয়ে বইতে লাগত পাঁচজন। আর দানা বের করে নিলে আধখানা ডালিমের খোলে ধরত পাঁচজন বা চারজন। ওদের গড়ন কত বিশাল ছিল, তা দেখাতেই তাবারী এগুলো এনেছেন। এগুলো কেবল বর্ণনা, তার বেশি কিছু নয়। এখানে পড়া কোনো তাফসীর এগুলোকে নবী ﷺ পর্যন্ত পৌঁছায় না। আয়াত নিজে কোনো মাপ দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Tale Ibn Kathir Refuses",
+          "bn": "যে গল্প ইবন কাসীর মানেননি"
+        },
+        "p": [
+          {
+            "en": "One tale went further. Many commentators, says Ibn Kathir, mention invented stories here about the size of these people, among them a man called 'Uj ibn 'Unuq. Al-Qurtubi relays the tale with its figures, which are not repeated here. Ibn Kathir calls it a thing shameful to mention. Of the part where this man, a disbeliever, refuses the ark and the Flood does not reach his knee, he writes that it is a lie and a fabrication. Whether such a man existed at all, he adds, needs examination.",
+            "bn": "একটি গল্প আরও দূরে গেছে। ইবন কাসীর বলেন, অনেক তাফসীরকার এখানে ওই লোকদের আকার নিয়ে বানানো কাহিনি উল্লেখ করেছেন। তার মধ্যে আছে উজ ইবন উনুক নামে এক লোকের গল্প। কুরতুবী মাপের সংখ্যাসহ তা এনেছেন, এখানে সেগুলো আর বলা হলো না। ইবন কাসীরের কথায়, এ জিনিস মুখে আনতেও লজ্জা লাগে। গল্পের এক অংশে এই কাফির লোকটি নৌকায় উঠতে রাজি হয় না, আর প্লাবনের পানি তার হাঁটু পর্যন্তও পৌঁছায় না। এ অংশ নিয়ে তিনি লেখেন, এ মিথ্যা, মনগড়া কথা। এমন কেউ আদৌ ছিল কি না, তা-ও তাঁর মতে খতিয়ে দেখার বিষয়।"
+          },
+          {
+            "en": "He tests the tale against the Qur'an: the prayer of Nuh (AS) in 71:26 that no disbeliever be left on the earth, the rescue of those in the ship and the drowning of the rest in 26:119 and 26:120, and the words of 11:43 that nothing protects that day from Allah's command except His mercy. If the disbelieving son of Nuh (AS) himself drowned, he asks, how could this man remain? Neither reason nor revelation allows it. Ma'arif al-Qur'an agrees with him.",
+            "bn": "গল্পটাকে তিনি কুরআনের সামনে দাঁড় করান। ৭১:২৬ আয়াতে নূহ (আঃ)-এর দোয়া, পৃথিবীতে কোনো কাফিরকে যেন ছেড়ে দেওয়া না হয়। ২৬:১১৯ ও ২৬:১২০ আয়াতে নৌকার লোকদের উদ্ধার আর বাকিদের ডুবে যাওয়া। ১১:৪৩ আয়াতের কথা, সেদিন আল্লাহর রহমত ছাড়া তাঁর হুকুম থেকে বাঁচানোর কেউ নেই। তিনি প্রশ্ন করেন, নূহ (আঃ)-এর নিজের কাফির ছেলেই যখন ডুবে গেল, এ লোক টিকে থাকে কীভাবে? আকল বা শরীয়ত, কোনোটিই তা মানে না। মাআরিফুল কুরআন তাঁর সঙ্গে একমত।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a sound hadith to 5:22 itself. The narration Ibn Kathir brings is there to test the tale: in the Sahih, Adam (AS) was created sixty cubits tall, and people have gone on growing smaller since. It is Sahih al-Bukhari 3326, a general narration not tied to this verse, and the reflection on 89:6 and 89:7 quotes it in full.",
+            "bn": "এখানে পড়া কোনো তাফসীর খাস ৫:২২ আয়াতের সঙ্গে কোনো সহীহ হাদিস যুক্ত করেনি। ইবন কাসীর যেটি আনেন, তা গল্পটা যাচাই করার জন্য। সহীহতে আছে, আদম (আঃ)-কে সৃষ্টি করা হয়েছিল ষাট হাত লম্বা করে, আর তারপর থেকে মানুষ ছোট হয়েই চলেছে। বর্ণনাটি সহীহ বুখারীর ৩৩২৬ নম্বর, সাধারণ হাদিস, এ আয়াতের সঙ্গে বাঁধা নয়। ৮৯:৬ ও ৮৯:৭ আয়াতের লেখায় তা পুরোটা উদ্ধৃত আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cowardice, or Only Fear",
+          "bn": "ভীরুতা, নাকি শুধু ভয়"
+        },
+        "p": [
+          {
+            "en": "Why did they refuse? At-Tabari answers in a phrase: out of cowardice, and dread of fighting them. As-Sa'di hears weak hearts, failing spirits and little concern for the command of Allah and His messenger, and traces it to cowardice and a lack of certainty. Had their good sense been with them, he says, they would have known that all of them were children of Adam, that the strong are those whom Allah helps with strength from Himself, and that victory over these people had been promised to them in particular.",
+            "bn": "তারা রাজি হলো না কেন? তাবারী এক কথায় জবাব দেন: ভীরুতা, আর ওদের সঙ্গে লড়াইয়ের আতঙ্ক। সা'দী তাদের কথায় শোনেন দুর্বল মন, ভেঙে পড়া সাহস, আর আল্লাহ ও তাঁর রাসূলের আদেশের প্রতি গা-ছাড়া ভাব। এর মূলে তিনি দেখেন ভীরুতা আর ইয়াকীনের অভাব। তাঁর মতে, হুঁশ ঠিক থাকলে তারা বুঝত, ওরা সবাই আদমেরই সন্তান। বুঝত, শক্তিশালী সে-ই, আল্লাহ যাকে নিজের কাছ থেকে শক্তি দিয়ে সাহায্য করেন। আর এ-ও বুঝত, এই লোকদের উপর বিজয়ের খাস ওয়াদা তাদেরই দেওয়া হয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi leaves room for a softer reading. He explains until they leave it as until they hand it over to us without fighting. Then, under it was said, he gives this: they spoke from fear of the jabbarin and did not intend disobedience, since they went on to say, if they leave it, then we will enter. On that view the last clause is a sincere offer. At-Tabari spells out its other half: otherwise, we cannot bear to enter while they are inside. Both are set down here without a choice. The harsher reply comes in 5:24.",
+            "bn": "কুরতুবী একটু নরম ব্যাখ্যার জায়গা রাখেন। ‘ওরা বের না হওয়া পর্যন্ত’ কথাটার অর্থ তিনি করেন, যতক্ষণ না ওরা বিনা যুদ্ধে শহরটা আমাদের হাতে তুলে দেয়। তারপর ‘বলা হয়েছে’ বলে আনেন আরেকটি মত: কথাটা তারা বলেছিল জাব্বারদের ভয়ে, নাফরমানির ইচ্ছা তাদের ছিল না। কারণ এর পরেই তারা বলেছে, ওরা বেরিয়ে গেলে আমরা ঢুকব। এ মতে শেষ বাক্যটা আন্তরিক প্রস্তাব। তাবারী এর বাকি অর্ধেকটা খুলে বলেন: নইলে ওরা ভেতরে থাকতে আমাদের ঢোকার সাধ্য নেই। দুটি মতই এখানে তুলে ধরা হলো, কোনোটি বেছে নেওয়া হলো না। আরও কঠোর জবাবটা আসে ৫:২৪ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weeping for Egypt",
+          "bn": "মিসরের জন্য কান্না"
+        },
+        "p": [
+          {
+            "en": "Some of the commentaries add what the camp was saying. Ibn Ishaq, in at-Tabari, has the scouts report that the land's men were huge and that in their eyes we were like locusts. The people wept that night: would that we had died in Egypt, or could die in this wilderness, rather than Allah bringing us into a land to fall in war, our women, children and goods made spoil. One man would say to another: come, let us set a head over us and go back to Egypt. Al-Baghawi gives the lament in nearly the same words.",
+            "bn": "শিবিরে তখন কী কথা চলছিল, কয়েকটি তাফসীরে তা আছে। তাবারীর আনা ইবন ইসহাকের বর্ণনায় গুপ্তচরেরা এসে বলল, ওখানকার পুরুষেরা বিশালদেহী, ওদের চোখে আমরা ছিলাম পঙ্গপালের মতো। সে রাতে লোকেরা কাঁদল। হায়, আমরা যদি মিসরেই মরে যেতাম, কিংবা এই মরুপ্রান্তরেই মরতাম! তবু যদি আল্লাহ আমাদের এমন দেশে না ঢোকাতেন, যেখানে যুদ্ধে পড়ব আর আমাদের নারী, সন্তান ও মালপত্র হবে গনীমত। একজন আরেকজনকে বলতে লাগল, এসো, একজন নেতা ঠিক করে মিসরে ফিরে যাই। বাগাভীও প্রায় একই ভাষায় এ বিলাপ এনেছেন।"
+          },
+          {
+            "en": "This is a report, not the verse. Yet it can be set beside the Qur'an's own memory of Egypt, a link this reflection makes for itself. In 2:49 the same people are reminded how Pharaoh's people afflicted them with the worst torment, slaughtering their sons and sparing their women. If the report is sound, fear had made even that place look safe. The hard thing ahead grows, and the harm behind shrinks. The scouts' words bend the same way: they measured themselves by how small they thought they looked to someone else.",
+            "bn": "এ হলো বর্ণনা, আয়াতে এ কথা নেই। তবে মিসরের যে স্মৃতি কুরআন নিজে বলে, তার পাশে একে রেখে দেখা যায়; এই মিল টানা এ লেখার নিজের। ২:৪৯ আয়াতে এই কওমকেই মনে করিয়ে দেওয়া হয়েছে, ফেরাউনের লোকেরা তাদের কী নিষ্ঠুর আযাব দিত, ছেলেদের জবাই করত আর নারীদের বাঁচিয়ে রাখত। বর্ণনাটি ঠিক হলে বলতে হয়, ভয়ের চোখে সেই জায়গাও নিরাপদ মনে হয়েছিল। সামনের কষ্ট তখন বড় হয়ে ওঠে, পেছনের যন্ত্রণা ছোট হয়ে যায়। গুপ্তচরদের কথায়ও চোখের এই ভুল ধরা পড়ে। অন্যের চোখে নিজেদের যত ছোট ভেবেছে, নিজেদের মেপেছে ততটুকুই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Terms Are Mine",
+          "bn": "শর্তটা যখন আমার নিজের"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The command was Allah's, Musa (AS) delivered it faithfully, and the refusal lays no fault on him. The verse describes what the text describes, the answer of one people at one moment, and it licenses nothing against any living person or community. What a reader may weigh by it is his or her own reply.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আদেশ ছিল আল্লাহর, মূসা (আঃ) তা বিশ্বস্তভাবে পৌঁছে দিয়েছেন, আর তাদের অস্বীকৃতির কোনো দায় তাঁর উপর পড়ে না। আয়াতটি যা বর্ণনা করে, তা একটি কওমের একটি মুহূর্তের জবাব। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। এ আয়াত দিয়ে পাঠক মাপতে পারেন কেবল নিজের জবাবটাকে।"
+          },
+          {
+            "en": "So begin with your own terms. Most of us have said some form of then we will enter: I will pray on time when work calms down, I will give when I earn more, I will make peace when he speaks first. Each sounds willing, and leaves the decision with something outside us. Take one of them and remove the if. Ask which small part of the command can be done this week with the obstacle still standing, do that part, and ask Allah for the strength that comes from Him.",
+            "bn": "তাহলে নিজের শর্ত দিয়েই শুরু করুন। ‘তাহলে আমরা ঢুকব’ কথাটা আমরা প্রায় সবাই কোনো না কোনোভাবে বলেছি। কাজের চাপ কমলে সময়মতো নামায পড়ব। আয় বাড়লে দান করব। সে আগে কথা বললে মিটমাট করব। শুনতে রাজি হওয়ার মতোই লাগে, অথচ সিদ্ধান্তটা ছেড়ে দেওয়া হয় বাইরের কিছুর হাতে। এর একটা বেছে নিয়ে ‘যদি’টুকু বাদ দিন। বাধা যেমন আছে থাকুক, আদেশের কোন ছোট অংশটা এ সপ্তাহেই করা যায় দেখুন, সেটুকু করুন, আর আল্লাহর কাছে সেই শক্তি চান যা তাঁর কাছ থেকেই আসে।"
+          },
+          {
+            "en": "Two more habits are worth keeping. Before passing on a frightening account of how strong someone is, do as Ibn Kathir did, and ask whether it stands beside what Allah has said. And listen to the word jabbar for yourself. In az-Zajjaj's sense it is anyone who bends others to his will, and that can happen at a dinner table or a desk. If someone in your care is afraid of you, go back to the older sense at-Tabari found, and set right what is broken.",
+            "bn": "আরও দুটি অভ্যাস ধরে রাখার মতো। কারও শক্তি নিয়ে ভয়ের কোনো গল্প ছড়ানোর আগে ইবন কাসীরের মতো করুন: আল্লাহ যা বলেছেন, তার পাশে গল্পটা টেকে কি না দেখুন। আর জাব্বার শব্দটা নিজের বেলায়ও শুনুন। যাজ্জাজের অর্থে জাব্বার সে-ই, যে অন্যকে নিজের ইচ্ছার সামনে নোয়ায়। খাবার টেবিলে বা অফিসের ডেস্কেও তা ঘটতে পারে। আপনার দায়িত্বে থাকা কেউ যদি আপনাকে ভয় পায়, তাহলে ফিরে যান তাবারীর বলা সেই পুরোনো অর্থে, আর যা ভেঙেছে তা জোড়া লাগান।"
+          }
+        ]
+      }
+    ]
+  },
   "5:23": {
     "sections": [
       {
