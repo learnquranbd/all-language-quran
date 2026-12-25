@@ -60473,6 +60473,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Messiah and the angels brought near are glad to be Allah's servants; wear that name with love, and let no pride or embarrassment keep you from worshipping Him.",
     "lessonBn": "মাসীহ (আঃ) আর নৈকট্যপ্রাপ্ত ফেরেশতারা আল্লাহর বান্দা হতে পেরেই খুশি; আপনিও ভালোবেসে এ পরিচয় ধারণ করুন, অহংকার বা লজ্জা যেন তাঁর ইবাদত থেকে আপনাকে দূরে না রাখে।"
+  },
+  "4:146": {
+    "reflectionEn": "The verse before this one closed on the lowest place there is, with no helper in sight. Then comes one small word: except. The sentence was not finished. The way back is described with care, in four steps. They repent. They put right what went wrong. They hold fast to Allah, after leaning for so long on whoever looked stronger. And they make their religion sincere for Him, after living so long for other people's eyes. Then the promise: those are with the believers, and Allah will give the believers a great reward. If that road was left open for them, who am I to call it closed for myself, or for anyone else?",
+    "reflectionBn": "আগের আয়াত থেমেছিল সবচেয়ে নিচের জায়গাটায়, যেখানে কোনো সাহায্যকারী নেই। তারপর আসে ছোট্ট একটা শব্দ: তবে। কথা তাহলে শেষ হয়নি। ফেরার পথটা বলা হয়েছে যত্ন করে, চার ধাপে। তারা তওবা করে। যা নষ্ট হয়েছে তা শুধরে নেয়। এতদিন যাকে শক্তিশালী মনে হয়েছে তার গায়েই হেলান দিয়েছে, এবার আঁকড়ে ধরে আল্লাহকে। এতদিন বেঁচেছে মানুষের চোখের জন্য, এবার দ্বীনকে খাঁটি করে কেবল তাঁর জন্য। এরপর ওয়াদা: তারা মুমিনদের সঙ্গে, আর আল্লাহ মুমিনদের দেবেন মহা প্রতিদান। তাদের জন্য যদি সে পথ খোলা থাকে, তবে নিজের জন্য বা অন্য কারও জন্য সেটা বন্ধ বলার আমি কে?",
+    "pointsEn": [
+      "Of the four steps, repenting, mending, holding fast and being sincere, which one do I usually stop before?",
+      "What have I spoiled that is still within my reach to repair, and what is the first thing I can do about it this week?",
+      "When I feel unsafe, whose approval or protection do I reach for before I turn to Allah?",
+      "Which good deed of mine would quietly stop if nobody could ever find out about it?",
+      "Is there someone whose change of heart I refuse to believe, though only Allah can see it?"
+    ],
+    "pointsBn": [
+      "তওবা করা, শুধরে নেওয়া, আল্লাহকে আঁকড়ে ধরা আর খাঁটি হওয়া, এই চার ধাপের কোনটার আগে এসে আমি সাধারণত থেমে যাই?",
+      "আমার হাতে নষ্ট হওয়া কোন জিনিসটা এখনো ঠিক করা সম্ভব? এ সপ্তাহেই তার প্রথম কাজটা কী হতে পারে?",
+      "ভয় বা অনিশ্চয়তায় পড়লে আল্লাহর দিকে ফেরার আগে আমি কার সমর্থন, কার আশ্রয় খুঁজি?",
+      "কেউ কোনোদিন জানতে পারবে না, এমন হলে আমার কোন নেক আমলটা চুপচাপ বন্ধ হয়ে যেত?",
+      "এমন কেউ কি আছে, যার বদলে যাওয়া আমি বিশ্বাস করতে চাই না, অথচ তার অন্তর দেখেন শুধু আল্লাহ?"
+    ],
+    "lessonEn": "The door back is open while you live, even after the worst pretence: repent, mend, hold fast to Allah, and do it for Him alone. Never call it closed on anyone.",
+    "lessonBn": "যতদিন বেঁচে আছেন, ফেরার দরজা খোলা, সবচেয়ে খারাপ ভানের পরেও। তওবা করুন, শুধরে নিন, আল্লাহকে আঁকড়ে ধরুন, আর সবটা করুন কেবল তাঁর জন্য। কারও বেলায় সে দরজা বন্ধ বলবেন না।"
   }
 };
 

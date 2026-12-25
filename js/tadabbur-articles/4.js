@@ -12235,6 +12235,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:146": {
+    "sections": [
+      {
+        "h": {
+          "en": "Except, After the Lowest Place",
+          "bn": "সবচেয়ে নিচের পরেও একটি 'তবে'"
+        },
+        "p": [
+          {
+            "en": "Illa alladhina tabu wa-aslahu wa'tasamu bi-Llahi wa-akhlasu dinahum li-Llah: except those who repent, set things right, hold fast to Allah and make their religion sincere for Allah. The verse opens on illa, except, and the word reaches back to 4:145, where the hypocrites were placed in the lowest level of the Fire. At-Tabari calls it an exception made by Allah Himself. Those who turn back from hypocrisy, mend, make religion sincerely His and affirm His Messenger ﷺ will not be lodged with the ones who kept to hypocrisy until death reached them.",
+            "bn": "ইল্লাল্লাযীনা তাবূ ওয়া আসলাহূ ওয়া'তাসামূ বিল্লাহি ওয়া আখলাসূ দীনাহুম লিল্লাহ: তবে তারা ছাড়া, যারা তওবা করে, শুধরে নেয়, আল্লাহকে আঁকড়ে ধরে আর নিজেদের দ্বীনকে আল্লাহর জন্য খাঁটি করে। আয়াত শুরু হয় ইল্লা দিয়ে, মানে 'তবে' বা 'ছাড়া'। শব্দটা ফিরে তাকায় ৪:১৪৫ আয়াতের দিকে, যেখানে মুনাফিকদের জায়গা বলা হয়েছে আগুনের সবচেয়ে নিচের স্তরে। তাবারী বলেন, এ ব্যতিক্রম করেছেন আল্লাহ নিজে। যারা নিফাক ছেড়ে ফিরে আসে, শুধরে নেয়, দ্বীনকে কেবল তাঁর জন্য খাঁটি করে আর তাঁর রসূল ﷺ-কে সত্য বলে মানে, মৃত্যু পর্যন্ত নিফাকে অটল থাকা লোকদের সঙ্গে তাদের রাখা হবে না।"
+          },
+          {
+            "en": "Ibn Kathir puts a time on it: whoever of them repents in this world, Allah turns to him and accepts his regret, if he is sincere in his repentance, mends his deeds and holds fast to his Lord in all his affairs. As-Sa'di words the exception as a gift: except those whom Allah has favoured with repentance from their evil deeds. Read together, the two say that the road back is open while life lasts, and that finding it is itself a favour.",
+            "bn": "ইবন কাসীর এর সময়টাও বলে দেন। তাদের মধ্যে যে দুনিয়ায় থাকতে তওবা করে, আল্লাহ তার দিকে ফেরেন, তার অনুতাপ কবুল করেন। শর্ত হলো, তার তওবা খাঁটি হবে, সে আমল শুধরে নেবে, আর সব ব্যাপারে নিজের রবকে আঁকড়ে থাকবে। সা'দী এ ব্যতিক্রমকে বলেন দান হিসেবে: তবে তারা ছাড়া, যাদের উপর আল্লাহ অনুগ্রহ করেছেন মন্দ কাজ থেকে তওবা দিয়ে। দুটি কথা পাশাপাশি রাখলে বোঝা যায়, জীবন যতদিন আছে ফেরার পথ খোলা, আর সে পথ খুঁজে পাওয়াটাও তাঁরই অনুগ্রহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Verbs, One Repentance",
+          "bn": "চার ক্রিয়া, এক তওবা"
+        },
+        "p": [
+          {
+            "en": "Four verbs follow illa, and al-Qurtubi makes the last three the condition of the first. Whoever repents of hypocrisy must set right his words and his deeds, hold fast to Allah and make his religion sincere for Him, as the verse states; without that, he says, such a person has not repented. The first verb is tabu. At-Tabari explains it as going back to the truth, from hypocrisy to affirming the oneness of Allah and believing His Messenger ﷺ and what he brought from his Lord. Al-Baghawi is brief: they repented of hypocrisy and believed.",
+            "bn": "ইল্লার পরে আসে চারটি ক্রিয়া। কুরতুবী পরের তিনটিকে ধরেন প্রথমটির শর্ত। যে নিফাক থেকে তওবা করে, তাকে কথা আর কাজ শুধরে নিতে হবে, আল্লাহকে আঁকড়ে ধরতে হবে, দ্বীনকে তাঁর জন্য খাঁটি করতে হবে, আয়াতে যেমন বলা আছে। তা না হলে, তিনি বলেন, সে তওবাকারীই নয়। প্রথম ক্রিয়া তাবূ। তাবারীর ব্যাখ্যায় এর মানে সত্যের দিকে ফিরে আসা: নিফাক ছেড়ে আল্লাহর একত্ব মেনে নেওয়া, আর তাঁর রসূল ﷺ-কে ও রবের কাছ থেকে তিনি যা এনেছেন তাকে সত্য বলে মানা। বাগাভী বলেন অল্প কথায়: তারা নিফাক থেকে তওবা করেছে আর ঈমান এনেছে।"
+          },
+          {
+            "en": "Then wa-aslahu, and they set right. At-Tabari reads it through conduct: they mended their deeds, did what Allah commanded, performed His obligations and stopped at what He forbade. As-Sa'di widens it to the outward and the inward alike. The Muyassar speaks of repair, they set right what they had spoiled of their condition, and adds that they gave their loyalty to His believing servants. A reader may hear in that last clause an answer to 4:139, where the hypocrites had taken their allies elsewhere. The article on 3:89 compares this pair across several surahs.",
+            "bn": "তারপর ওয়া আসলাহূ, আর তারা শুধরে নিয়েছে। তাবারী এটা পড়েন আচরণ দিয়ে: তারা আমল ঠিক করেছে, আল্লাহ যা আদেশ করেছেন তা করেছে, তাঁর ফরজগুলো আদায় করেছে, আর যা নিষেধ করেছেন তা থেকে সরে এসেছে। সা'দী এর মধ্যে ভেতর-বাহির দুটোকেই ধরেন। মুয়াসসার বলে মেরামতের কথা: নিজেদের অবস্থার যা নষ্ট করেছিল, তা তারা ঠিক করেছে। সঙ্গে যোগ করে, তারা আল্লাহর মুমিন বান্দাদের আপন করে নিয়েছে। শেষ কথাটায় পাঠক ৪:১৩৯ আয়াতের একটা জবাব শুনতে পারেন, যেখানে মুনাফিকরা বন্ধু বানিয়েছিল অন্যদের। তওবা আর শুধরে নেওয়া, এ দুটি শব্দ নানা সূরায় কীভাবে একসঙ্গে আসে, ৩:৮৯ আয়াতের লেখায় তার তুলনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Hand Holds",
+          "bn": "হাত কী আঁকড়ে ধরে"
+        },
+        "p": [
+          {
+            "en": "Wa'tasamu bi-Llah: and they held fast to Allah. The commentators describe this hold in different words. At-Tabari says i'tisam is holding and clinging, and that what is held is Allah's covenant, the pact He made with His creation in His Book, to obey Him and leave disobedience. Al-Baghawi reads it as trust: they relied on Allah. Al-Qurtubi reads it as shelter: a person makes Allah his refuge and place of safety. As-Sa'di too speaks of taking refuge in Him, to bring what benefits them and drive off what harms them.",
+            "bn": "ওয়া'তাসামূ বিল্লাহ: আর তারা আল্লাহকে আঁকড়ে ধরেছে। এই ধরাটাকে তাফসীরকারেরা নানা শব্দে বোঝান। তাবারী বলেন, ই'তিসাম মানে শক্ত করে ধরা, লেগে থাকা। এখানে যা ধরা হচ্ছে তা আল্লাহর অঙ্গীকার, নিজের কিতাবে সৃষ্টির কাছ থেকে তিনি যে অঙ্গীকার নিয়েছেন: তাঁর আনুগত্য করা আর নাফরমানি ছেড়ে দেওয়া। বাগাভী পড়েন ভরসা অর্থে: তারা আল্লাহর উপর আস্থা রেখেছে। কুরতুবী পড়েন আশ্রয় অর্থে: মানুষ আল্লাহকে বানিয়ে নেয় তার ঠাঁই আর নিরাপদ জায়গা। সা'দীও বলেন তাঁর কাছে আশ্রয় নেওয়ার কথা, যাতে উপকার আসে আর ক্ষতি দূর হয়।"
+          },
+          {
+            "en": "A pact kept, a trust placed, a refuge sought: none of the three sets the others aside. 4:143 had just shown people swaying, belonging neither to these nor to those. The way back gives them one hold in place of two camps. The same verb returns in 4:175, where those who believe in Allah and hold fast to Him are promised mercy from Him and bounty; the rope of Allah in 3:103 has its own article.",
+            "bn": "অঙ্গীকার রাখা, ভরসা করা, আশ্রয় নেওয়া। তিনটির কোনোটি অন্যটিকে বাতিল করে না। একটু আগেই ৪:১৪৩ আয়াত দেখিয়েছে দোদুল্যমান মানুষ, যারা না এদের, না ওদের। ফেরার পথে দুই শিবিরের বদলে তাদের ধরার জায়গা একটাই। একই ক্রিয়া আবার আসে ৪:১৭৫ আয়াতে, সেখানে যারা আল্লাহর উপর ঈমান আনে আর তাঁকে আঁকড়ে ধরে, তাদের জন্য তাঁর রহমত ও অনুগ্রহের ওয়াদা। ৩:১০৩ আয়াতের আল্লাহর রশি নিয়ে আলাদা লেখা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Religion for One Audience",
+          "bn": "দ্বীন যখন একজনেরই জন্য"
+        },
+        "p": [
+          {
+            "en": "Wa-akhlasu dinahum li-Llah: and they made their religion sincere for Allah. At-Tabari sets sincerity against two things. One is display: they want Allah by their obedience and their deeds, and do not act to be seen by people. The other is doubt: they do not act while unsure of their religion, or while suspecting that Allah keeps no count of what they do. They are certain that good will be rewarded and evil repaid, unless a person's Lord favours him with pardon, and by their deeds they seek nearness to Allah and want His Face.",
+            "bn": "ওয়া আখলাসূ দীনাহুম লিল্লাহ: আর তারা নিজেদের দ্বীনকে আল্লাহর জন্য খাঁটি করেছে। তাবারী ইখলাসকে দাঁড় করান দুটি জিনিসের বিপরীতে। একটি লোক দেখানো: তাদের আনুগত্য আর আমলে তারা চায় আল্লাহকে, মানুষের চোখে পড়তে নয়। অন্যটি সন্দেহ: নিজের দ্বীন নিয়ে দ্বিধা রেখে, কিংবা আল্লাহ আমলের হিসাব রাখেন কি না সে সংশয় নিয়ে তারা কাজ করে না। তারা নিশ্চিত জানে, ভালো কাজের প্রতিদান আছে, মন্দ কাজের প্রতিফল আছে, যদি না রব অনুগ্রহ করে মাফ করে দেন। আর এই আমল দিয়ে তারা আল্লাহর নৈকট্য খোঁজে, চায় তাঁর চেহারা।"
+          },
+          {
+            "en": "Al-Baghawi looks for the place where this happens. What is meant, he says, is sincerity of the heart, because hypocrisy is the heart's disbelief, and it goes away through the heart's sincerity. As-Sa'di describes the result: they intended the Face of Allah in their outward and inward deeds, and were safe from showing off and from hypocrisy. Their religion, for him, takes in islam, iman and ihsan together. So the last condition is beyond what any neighbour could confirm. It lies between a person and Allah.",
+            "bn": "কাজটা কোথায় ঘটে, বাগাভী সেটা দেখান। তিনি বলেন, এখানে উদ্দেশ্য অন্তরের ইখলাস। কারণ নিফাক হলো অন্তরের কুফরি, তাই তা দূরও হয় অন্তরের ইখলাস দিয়ে। সা'দী বলেন ফলাফলের কথা: প্রকাশ্য আর গোপন সব আমল তারা করেছে আল্লাহর চেহারার উদ্দেশে, আর লোক দেখানো ও নিফাক থেকে বেঁচে গেছে। তাঁর কাছে এখানে দ্বীন মানে ইসলাম, ঈমান আর ইহসান, তিনটিই। শেষ শর্তটি তাই এমন, যা কোনো প্রতিবেশী কখনো যাচাই করতে পারবে না। এটা বান্দা আর আল্লাহর মাঝখানের ব্যাপার।"
+          },
+          {
+            "en": "Ibn Kathir words it as an exchange: they replaced showing off with sincerity, so a good deed now benefits them even if it is small. He then relays from Ibn Abi Hatim, through Mu'adh ibn Jabal (RA), a report raised to the Prophet ﷺ on sincerity in religion, and gives no grading; it is mentioned here and nothing is built on it. Ma'arif al-Qur'an, commenting on 4:145 to 4:148 together, defines the sincere person, citing Mazhari, as one who acts for Allah alone and does not like people to praise him for it. The article on 15:40 has a saying very close to it.",
+            "bn": "ইবন কাসীর বলেন অদলবদলের কথা: তারা লোক দেখানো সরিয়ে সেখানে ইখলাস বসিয়েছে, তাই নেক আমল অল্প হলেও এখন তাদের কাজে আসে। এরপর তিনি ইবন আবী হাতিমের সূত্রে মু'আয ইবন জাবাল (রাঃ) থেকে নবী ﷺ-এর নামে একটি বর্ণনা আনেন, দ্বীনে ইখলাস নিয়ে। এর মান তিনি বলেননি। এখানে তার উল্লেখটুকুই থাকল, এর উপর কোনো কথা দাঁড় করানো হলো না। মাআরিফুল কুরআন ৪:১৪৫ থেকে ৪:১৪৮ আয়াতের যৌথ আলোচনায় মাযহারীর বরাতে মুখলিসের পরিচয় দেয়: সে কাজ করে কেবল আল্লাহর জন্য, আর সে কাজে মানুষের প্রশংসা ভালোবাসে না। এর খুব কাছাকাছি একটি উক্তি আছে ১৫:৪০ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Already Included, Yet Named",
+          "bn": "ভেতরেই ছিল, তবু আলাদা নাম"
+        },
+        "p": [
+          {
+            "en": "Setting right, as-Sa'di points out, already includes holding fast and sincerity, since both are part of mending. Why, then, are these two named on their own? Because, he says, the need for them is severe, above all in this tight place where hypocrisy has taken hold of hearts. Nothing removes it except holding hard to Allah, and constantly turning to Him in need to push it away. Sincerity, for its part, is opposed to hypocrisy in every respect. The two are named for their merit too, and because deeds, outward and inward, depend on them.",
+            "bn": "সা'দী ধরিয়ে দেন, শুধরে নেওয়ার মধ্যেই তো আল্লাহকে আঁকড়ে ধরা আর ইখলাস পড়ে, দুটোই সংশোধনের অংশ। তাহলে আলাদা করে নাম নেওয়া কেন? তিনি বলেন, কারণ এ দুটির দরকার খুব বেশি, বিশেষ করে এই সংকটের জায়গায়, যেখানে নিফাক অন্তরে গেড়ে বসেছে। আল্লাহকে শক্ত করে ধরা, আর তা দূর করতে সবসময় তাঁর কাছে মুখাপেক্ষী হয়ে আশ্রয় চাওয়া ছাড়া এটা যায় না। আর ইখলাস সব দিক থেকেই নিফাকের উল্টো। এ দুটির নাম নেওয়া হয়েছে তাদের মর্যাদার জন্যও, আর এজন্যও যে প্রকাশ্য-গোপন সব আমল এদের উপর দাঁড়িয়ে থাকে।"
+          },
+          {
+            "en": "Set the two beside what the passage has said, and the choice looks exact. 4:142 described people who stand in prayer to be seen; sincerity takes away the audience. 4:143 described people swaying between two camps; holding fast ends the swaying. This pairing is an observation made in this article, not a statement found in the commentators read for it. Each habit that fed the pretence is met by a verb that undoes it.",
+            "bn": "আগের আয়াতগুলোর পাশে এ দুটি রাখলে বাছাইটা মাপমতো মনে হয়। ৪:১৪২ আয়াতে ছিল সেই মানুষ, যারা নামাজে দাঁড়ায় লোককে দেখাতে। ইখলাস সেই দর্শককেই সরিয়ে দেয়। ৪:১৪৩ আয়াতে ছিল দুই শিবিরের মাঝে দুলতে থাকা মানুষ। আঁকড়ে ধরলে সেই দোলা থামে। এই মিলটা এ লেখার নিজের পর্যবেক্ষণ, এখানে পড়া কোনো তাফসীরে কথাটা এভাবে নেই। যে যে অভ্যাস ভানটাকে টিকিয়ে রেখেছিল, তার প্রতিটির সামনে একটি করে ক্রিয়া এসেছে সেটা ভাঙতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "With Them, or Of Them?",
+          "bn": "সঙ্গে, নাকি তাদেরই একজন?"
+        },
+        "p": [
+          {
+            "en": "Fa-ula'ika ma'a al-mu'minin: those are with the believers. Why with, and not simply, those are the believers? Al-Farra', whom al-Qurtubi and al-Baghawi both cite, takes it to mean min al-mu'minin, of the believers. Al-Qutabi, whom al-Qurtubi quotes next, hears distance in the wording: the speech turned aside from them in anger, saying those are with the believers, and not saying they are the believers. Al-Qurtubi sets the two readings side by side and does not choose.",
+            "bn": "ফাউলাইকা মাআল মু'মিনীন: তারা মুমিনদের সঙ্গে। 'সঙ্গে' কেন? সোজা 'তারাই মুমিন' বলা হলো না কেন? কুরতুবী ও বাগাভী দুজনেই ফাররার কথা আনেন। তাঁর মতে এর অর্থ মিনাল মু'মিনীন, মুমিনদেরই অন্তর্ভুক্ত। কুরতুবী এরপর আনেন কুতাবীর কথা। তিনি এ শব্দে শোনেন একটা দূরত্ব: তাদের উপর ক্রোধের কারণে কথা এখানে ঘুরে গেছে, তাই বলা হয়েছে তারা মুমিনদের সঙ্গে, বলা হয়নি তারাই মুমিন। কুরতুবী দুটি পাঠ পাশাপাশি রাখেন, কোনো একটি বেছে নেন না।"
+          },
+          {
+            "en": "Others say where this being with takes place. At-Tabari: in the Garden, where Allah will settle them with the believers in the place of honour and house them in their dwellings, not with the hypocrites who died on their hypocrisy. Ibn Kathir: in their company on the Day of Resurrection. The Muyassar: in this world and the next. As-Sa'di names three stages, this world, the barzakh and the Day of Resurrection. The answers differ in reach, and each is left here as its author gave it.",
+            "bn": "এই সঙ্গে থাকাটা কোথায়, অন্যরা সেটা বলেন। তাবারীর মতে জান্নাতে। সেখানে আল্লাহ তাদের মুমিনদের সঙ্গে সম্মানের জায়গায় রাখবেন, মুমিনদের বাসস্থানেই থাকতে দেবেন, নিফাক নিয়ে মারা যাওয়া মুনাফিকদের সঙ্গে নয়। ইবন কাসীরের মতে কিয়ামতের দিন, মুমিনদের দলের মধ্যে। মুয়াসসার বলে, দুনিয়া ও আখিরাতে। সা'দী নাম নেন তিনটি পর্বের: দুনিয়া, বারযাখ আর কিয়ামতের দিন। উত্তরগুলোর ব্যাপ্তি এক নয়। যিনি যেভাবে বলেছেন, এখানে সেভাবেই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why It Says the Believers",
+          "bn": "প্রতিদান কেন মুমিনদের নামে"
+        },
+        "p": [
+          {
+            "en": "Wa-sawfa yu'ti Allahu al-mu'minina ajran 'azima: and Allah will give the believers a great reward. As-Sa'di asks why it does not say, He will give them, when the talk is about these very people. He answers with a habit of the Qur'an: when a passage treats a particular case, and its reward or punishment is shared with the wider class it belongs to, the outcome is tied to the general ruling, so that no one imagines it is confined to that case. The hypocrite who repents, he concludes, is with the believers and has their reward.",
+            "bn": "ওয়া সাওফা ইউ'তিল্লাহুল মু'মিনীনা আজরান আযীমা: আর আল্লাহ মুমিনদের দেবেন মহা প্রতিদান। সা'দী প্রশ্ন তোলেন, কথা তো চলছে এই লোকদের নিয়েই, তাহলে 'তাদের দেবেন' বলা হলো না কেন? জবাবে তিনি কুরআনের একটা রীতি দেখান। আলোচনা যখন কোনো বিশেষ ঘটনা নিয়ে, আর তার পুরস্কার বা শাস্তি যখন সেই ঘটনা যে বড় শ্রেণিতে পড়ে তাদের সবার জন্যই, তখন ফলটা জুড়ে দেওয়া হয় সাধারণ বিধানের সঙ্গে। এতে কেউ ভাবে না যে কথাটা শুধু ওই ঘটনার জন্য। তাঁর শেষ কথা: মুনাফিকদের মধ্যে যে তওবা করে সে মুমিনদের সঙ্গে, আর তাদের প্রতিদান তারও।"
+          },
+          {
+            "en": "Al-Qurtubi hears sawfa differently: the believers' reward is put in the future because the hypocrites have been joined to them, and Allah knows best. At-Tabari says those described are given it for their repentance, mending, holding fast and sincerity, and for their faith, and explains it as degrees in the Garden. Al-Baghawi says the Garden; as-Sa'di, that only Allah knows its true nature. The final ya of yu'ti is left out in writing, al-Qurtubi and al-Baghawi note, because it drops in speech before the lam of Allah's name.",
+            "bn": "সাওফা শব্দে কুরতুবী শোনেন অন্য কথা। মুমিনদের প্রতিদান এখানে ভবিষ্যতের উপর রাখা হয়েছে, কারণ মুনাফিকরা এসে তাদের সঙ্গে যুক্ত হয়েছে। শেষে তিনি বলেন, আল্লাহই ভালো জানেন। তাবারীর মতে, যাদের বর্ণনা দেওয়া হলো তারাই এটা পাবে, তাদের তওবা, সংশোধন, আঁকড়ে ধরা আর ইখলাসের জন্য, আর তাদের ঈমানের জন্য। এ প্রতিদান তাঁর কাছে জান্নাতের নানা স্তর। বাগাভী বলেন, জান্নাত। সা'দী বলেন, এর আসল রূপ আল্লাহ ছাড়া কেউ জানে না। কুরতুবী ও বাগাভী আরও জানান, ইউ'তি শব্দের শেষের ইয়া লেখায় নেই, কারণ আল্লাহ নামের লামের আগে উচ্চারণেও সেটা পড়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pebbles Across the Mosque",
+          "bn": "মসজিদে ছোড়া কাঁকর"
+        },
+        "p": [
+          {
+            "en": "The one report of the Prophet's ﷺ words that these tafsirs attach to the verse, Mu'adh's, comes without a grading. Two of the tafsirs also bring words of the Companion Hudhayfah (RA). At-Tabari says his own reading is the meaning of what Hudhayfah said, and records through Ibrahim that he declared: people who had been hypocrites will surely enter the Garden. 'Abdullah asked how he knew. Hudhayfah grew angry and moved away, and when the gathering dispersed he told 'Alqamah that his companion knew what he had said, then recited this verse.",
+            "bn": "নবী ﷺ-এর কথা হিসেবে এই তাফসীরগুলো আয়াতটির সঙ্গে একটি বর্ণনাই আনে, মু'আযেরটি, আর তার মান বলা নেই। দুটি তাফসীর এর সঙ্গে আনে সাহাবী হুযাইফা (রাঃ)-এর কথা। তাবারী বলেন, তিনি আয়াতটি যেভাবে পড়েছেন, হুযাইফার কথার অর্থও তা-ই। ইবরাহীমের সূত্রে তিনি বর্ণনা করেন, হুযাইফা বলেছিলেন, একদল লোক জান্নাতে যাবেই, যারা একসময় মুনাফিক ছিল। আবদুল্লাহ জিজ্ঞেস করলেন, আপনি তা জানলেন কীভাবে? হুযাইফা রেগে গিয়ে সরে বসলেন। সবাই চলে গেলে তিনি আলকামাকে ডেকে বললেন, আমি কী বলেছি তোমার সঙ্গী তা জানেন। তারপর এ আয়াত পড়লেন।"
+          },
+          {
+            "en": "Al-Bukhari (4602) records from al-Aswad: \"We were in 'Abdullah's circle when Hudhayfah came, stood over us, gave greeting, then said: 'Hypocrisy was sent down upon people better than you.' Al-Aswad said: 'Subhan Allah! Allah says: The hypocrites are in the lowest level of the Fire.' 'Abdullah smiled, and Hudhayfah sat at the side of the mosque. 'Abdullah got up and his companions dispersed. He [Hudhayfah] threw pebbles at me, so I went to him. Hudhayfah said: 'I wondered at his laughing, when he knew what I said. Hypocrisy was sent down upon people who were better than you; then they repented, and Allah turned to them.'\" (our translation)",
+            "bn": "বুখারী (৪৬০২) আল-আসওয়াদ থেকে বর্ণনা করেন: \"আমরা আবদুল্লাহর মজলিসে ছিলাম। হুযাইফা এসে আমাদের সামনে দাঁড়ালেন, সালাম দিলেন, তারপর বললেন: 'তোমাদের চেয়ে ভালো একদল লোকের উপর নিফাক নেমে এসেছিল।' আল-আসওয়াদ বললেন: 'সুবহানাল্লাহ! আল্লাহ তো বলেন: মুনাফিকরা থাকবে আগুনের সবচেয়ে নিচের স্তরে।' আবদুল্লাহ মুচকি হাসলেন, আর হুযাইফা মসজিদের এক পাশে গিয়ে বসলেন। আবদুল্লাহ উঠে গেলেন, তাঁর সঙ্গীরাও চলে গেলেন। তখন তিনি [হুযাইফা] আমার দিকে কাঁকর ছুড়লেন, আমি তাঁর কাছে গেলাম। হুযাইফা বললেন: 'তাঁর হাসিতে আমি অবাক হয়েছি, অথচ আমি কী বলেছি তিনি তা জানতেন। নিফাক নেমে এসেছিল এমন একদল লোকের উপর, যারা তোমাদের চেয়ে ভালো ছিল। তারপর তারা তওবা করল, আর আল্লাহ তাদের দিকে ফিরলেন।'\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "These are the words of a Companion, not of the Prophet ﷺ. Al-Aswad answered with 4:145, as though the matter ended there, and Hudhayfah's last words carry the reply of 4:146: thumma tabu, then they repented. The narration unsettles its listeners in two ways. People better than you, he tells a circle seated in a mosque, so sitting in good company is no guarantee. And those same people found the way back. He names none of them, and neither does this article.",
+            "bn": "এগুলো একজন সাহাবীর কথা, নবী ﷺ-এর নয়। আল-আসওয়াদ জবাব দিয়েছিলেন ৪:১৪৫ আয়াত দিয়ে, যেন কথা সেখানেই শেষ। হুযাইফার শেষ কথাটায় আছে ৪:১৪৬ আয়াতের উত্তর: সুম্মা তাবূ, তারপর তারা তওবা করল। বর্ণনাটি শ্রোতাকে দুই দিক থেকে নাড়া দেয়। মসজিদে গোল হয়ে বসা মানুষদের তিনি বলছেন, তোমাদের চেয়ে ভালো লোক। তার মানে ভালো সঙ্গে বসা কোনো নিশ্চয়তা নয়। আবার সেই মানুষগুলোই ফেরার পথ খুঁজে পেয়েছিল। তিনি তাদের কারও নাম নেননি, এ লেখাও নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Ours to Shut",
+          "bn": "এ দরজা আমাদের বন্ধ করার নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the hypocrites of whom the passage speaks, and the way out that was left to them. It licenses nothing against any living person or community. No one may use it to call another person a hypocrite, to doubt a repentance someone has declared, or to rule on whether someone else has met the verse's conditions. Sincerity, the last of them, is seen by Allah alone. Al-Qurtubi's strict wording is best turned toward oneself.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ আয়াত বর্ণনা দেয় সেই মুনাফিকদের, যাদের কথা এ অংশে চলছে, আর তাদের জন্য খোলা রাখা পথটির। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এটা দেখিয়ে কাউকে মুনাফিক বলা চলে না। কেউ তওবার কথা জানালে তাতে সন্দেহ করাও চলে না, অন্য কেউ আয়াতের শর্তগুলো পূরণ করল কি না সে রায় দেওয়াও চলে না। শেষ শর্ত ইখলাস, আর তা দেখেন শুধু আল্লাহ। কুরতুবীর কড়া কথাটা তাই নিজের দিকে ঘোরানোই ভালো।"
+          },
+          {
+            "en": "Turned that way, the four verbs give a person somewhere to begin. What have I drifted into, and have I said so to Allah? What did I spoil that can still be mended, a debt, someone's good name, a prayer gone cold? When I am afraid, what do I grip first? Which of my good deeds would continue if no one ever knew? The next verse, 4:147, asks what Allah would do with your punishment if you are grateful and believe.",
+            "bn": "নিজের দিকে ঘোরালে চারটি ক্রিয়াই শুরু করার একটা জায়গা দেয়। আমি কিসের মধ্যে ভেসে গেছি, আর আল্লাহকে কি তা বলেছি? কী নষ্ট করেছি যা এখনো ঠিক করা যায়: কোনো ঋণ, কারও সুনাম, নাকি প্রাণহীন হয়ে যাওয়া নামাজ? ভয় পেলে সবার আগে কী আঁকড়ে ধরি? কেউ কোনোদিন না জানলেও আমার কোন নেক আমলটা চলতে থাকত? পরের আয়াত ৪:১৪৭ জিজ্ঞেস করে, তোমরা যদি শোকর করো আর ঈমান আনো, তবে তোমাদের শাস্তি দিয়ে আল্লাহ কী করবেন?"
+          }
+        ]
+      }
+    ]
+  },
   "4:148": {
     "sections": [
       {
