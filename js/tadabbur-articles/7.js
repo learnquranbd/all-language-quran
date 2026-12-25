@@ -16459,6 +16459,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:187": {
+    "sections": [
+      {
+        "h": {
+          "en": "Asked Twice, Answered Twice",
+          "bn": "দুবার প্রশ্ন, দুবার জবাব"
+        },
+        "p": [
+          {
+            "en": "Two verses earlier, 7:185 asked the deniers whether their own term might have drawn near. Here people ask the Prophet ﷺ about a larger term. Ma'arif al-Qur'an says the verse turns to the life of the Hereafter, and explains as-sa'ah: in ordinary Arabic a short stretch of time, in the Qur'an the day when creation ends and also the day when all are raised before their Lord.",
+            "bn": "দুই আয়াত আগে, ৭:১৮৫-এ, অস্বীকারকারীদের জিজ্ঞেস করা হয়েছিল, তাদের নিজেদের মেয়াদ কি ঘনিয়ে আসেনি? এখানে লোকেরা নবী ﷺ-কে প্রশ্ন করছে আরও বড় মেয়াদ নিয়ে। মাআরিফুল কুরআন বলে, এ আয়াতে কথা ঘুরেছে আখিরাতের জীবনের দিকে। আস-সাআহ শব্দটাও সেখানে খুলে বলা হয়েছে। সাধারণ আরবিতে এর মানে অল্প কিছু সময়। কুরআনে এটা সেই দিনের নাম যেদিন সৃষ্টি শেষ হবে, আবার সেই দিনেরও নাম যেদিন সবাইকে তুলে রবের সামনে হাজির করা হবে।"
+          },
+          {
+            "en": "The verse moves in two rounds. They ask when the Hour will arrive, and qul, say, brings four short statements: its knowledge is only with my Lord; none will reveal it at its time but He; it is heavy in the heavens and the earth; it will not come to you except suddenly. Then the asking is reported again, with the manner of it, and a second qul repeats the answer. Three expressions on the way are easy to read past: mursaha, thaqulat and hafiyyun 'anha.",
+            "bn": "আয়াতটি এগোয় দুই দফায়। তারা জিজ্ঞেস করে কিয়ামত কবে আসবে। কুল, অর্থাৎ বলো, এ শব্দের পরে আসে চারটি ছোট কথা: এর জ্ঞান কেবল আমার রবের কাছে; ঠিক সময়ে একে প্রকাশ করবেন শুধু তিনি; আসমান ও যমীনে তা ভারী; তোমাদের কাছে তা আসবে শুধু আচমকা। এরপর প্রশ্নটার কথা আবার আসে, এবার প্রশ্ন করার ধরনসহ, আর দ্বিতীয় কুল জবাবটা আবার শোনায়। মাঝপথে তিনটি শব্দ সহজেই চোখ এড়িয়ে যায়: মুরসাহা, সাকুলাত আর হাফিয়্যুন আনহা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Report Settles the Askers",
+          "bn": "কারা প্রশ্ন করেছিল, নিশ্চিত নয়"
+        },
+        "p": [
+          {
+            "en": "Who asked? At-Tabari reports from Qatada that Quraysh said to the Prophet ﷺ: there is kinship between us and you, so tell us secretly when the Hour is. Al-Baghawi brings the same report, and the Muyassar names the disbelievers of Makkah. Ibn Kathir finds this likelier, because the verse is Makkan, and says they asked because they thought the Hour far-fetched and denied it, as in 21:38: when is this promise, if you should be truthful?",
+            "bn": "প্রশ্নটা করেছিল কারা? তাবারী কাতাদা থেকে বর্ণনা করেন, কুরাইশরা নবী ﷺ-কে বলেছিল: আমাদের আর তোমার মধ্যে আত্মীয়তা আছে, তাই কিয়ামত কবে তা আমাদের গোপনে বলে দাও। বাগাভীও এ বর্ণনা এনেছেন, আর মুয়াসসার নাম নেয় মক্কার কাফিরদের। ইবন কাসীরের কাছে এ মতটাই বেশি মানানসই, কারণ আয়াতটি মাক্কী। তিনি বলেন, তারা প্রশ্ন করত কিয়ামতকে অসম্ভব ভেবে, একে মিথ্যা বলে। যেমন ২১:৩৮ আয়াতে তাদের কথা: এ ওয়াদা কবে পূরণ হবে, তোমরা যদি সত্যবাদী হও?"
+          },
+          {
+            "en": "At-Tabari's other account, through Ibn Ishaq from Ibn 'Abbas (RA), has two men of the Jews say: tell us when the Hour is, if you are a prophet as you say. Al-Qurtubi mentions that question too, and adds that the idolaters are related to have asked it out of excess of denial. At-Tabari declines to choose: the askers may have been from Quraysh or from the Jews, he says, and no report we have allows a firm statement. This article leaves it there.",
+            "bn": "তাবারীর অন্য বর্ণনাটি ইবন ইসহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকে। সেখানে দুজন ইহুদি বলে: তুমি যেমন বলো তেমন নবী যদি হও, তবে আমাদের জানাও কিয়ামত কবে। কুরতুবীও এ প্রশ্নের কথা বলেন, আর যোগ করেন, মুশরিকরাও চরম অস্বীকার থেকে এ প্রশ্ন করেছিল বলে বর্ণিত আছে। এরপর তাবারী কোনো একটা বেছে নেন না। তিনি বলেন, প্রশ্নকারীরা কুরাইশ হতে পারে, ইহুদিও হতে পারে; আমাদের কাছে এমন কোনো বর্ণনা নেই যার জোরে নিশ্চিত করে কিছু বলা যায়। এ লেখাও সেখানেই থামছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word for Setting Down",
+          "bn": "মুরসাহা: থিতু হওয়ার শব্দ"
+        },
+        "p": [
+          {
+            "en": "Ayyana means when; at-Tabari and al-Qurtubi both gloss it as mata. Mursaha says more. At-Tabari explains it as the Hour's standing, and takes it from arsa, to hold a thing in place. Al-Qurtubi agrees: arsaha Allah means Allah made it firm, so they are asking when it will be fixed, that is, when it will happen. From the same root he cites the fixed cauldrons, qudurin rasiyat, of 34:13.",
+            "bn": "আইয়ানা মানে কবে; তাবারী ও কুরতুবী দুজনেই এর অর্থ করেন মাতা। মুরসাহা শব্দে আছে আরও কিছু। তাবারীর ব্যাখ্যায় এর মানে কিয়ামতের কায়েম হওয়া। তিনি শব্দটা নেন আরসা থেকে, অর্থাৎ কোনো কিছুকে এক জায়গায় আটকে রাখা। কুরতুবীও তাই বলেন: আরসাহাল্লাহ মানে আল্লাহ একে স্থির করেছেন। তাহলে তারা জানতে চাইছে, কবে তা স্থির হবে, মানে কবে ঘটবে। একই মূল থেকে তিনি আনেন ৩৪:১৩ আয়াতের কুদূরির রাসিয়াত, নিজের জায়গায় গেঁথে থাকা ডেগগুলোর কথা।"
+          },
+          {
+            "en": "The early glosses lie close together. As-Suddi and Qatada say: when will it stand? Ibn 'Abbas says muntahaha, its end, and at-Tabari notes that this is near in meaning, since its end is its reaching its time. Ibn Kathir unfolds that gloss: when is it set down, and when is the last of this world's span, which is the first of the Hour? 79:42 reports the same question in the same words.",
+            "bn": "প্রথম যুগের ব্যাখ্যাগুলো কাছাকাছি। সুদ্দী ও কাতাদা বলেন: কবে তা কায়েম হবে? ইবন আব্বাস (রাঃ) বলেন মুনতাহাহা, এর শেষ সীমা। তাবারী জানান, দুই কথার অর্থ কাছাকাছি, কারণ এর শেষ মানে নিজের সময়ে গিয়ে পৌঁছানো। ইবন কাসীর এ ব্যাখ্যা খুলে বলেন: কবে তা এসে নামবে? দুনিয়ার মেয়াদের শেষ মুহূর্ত কবে, যেটা কিয়ামতের প্রথম মুহূর্ত? ৭৯:৪২ আয়াতেও হুবহু একই শব্দে একই প্রশ্ন এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept Until He Shows It",
+          "bn": "তিনি না দেখানো পর্যন্ত আড়ালে"
+        },
+        "p": [
+          {
+            "en": "That its knowledge is with Allah is said in other verses, and the reflections on 33:63, 41:47 and 67:26 stay with it. What 7:187 adds is the next clause, la yujalliha li-waqtiha illa huwa: none will reveal it at its time but He. Al-Qurtubi explains the verb as bringing a thing out into view, as when a man makes a piece of news plain to you. Mujahid makes it more active, none brings it but He, and as-Suddi says none sends it at its time but He.",
+            "bn": "কিয়ামতের জ্ঞান আল্লাহর কাছে, এ কথা অন্য আয়াতেও আছে; ৩৩:৬৩, ৪১:৪৭ আর ৬৭:২৬ আয়াতের আলোচনায় তা বিস্তারিত এসেছে। ৭:১৮৭ যোগ করে পরের কথাটা, লা ইউজাল্লীহা লিওয়াক্তিহা ইল্লা হুওয়া: ঠিক সময়ে একে প্রকাশ করবেন শুধু তিনি। কুরতুবীর ব্যাখ্যায় ক্রিয়াটির মানে কোনো কিছু সামনে নিয়ে আসা, যেমন কেউ আপনার কাছে একটা খবর পরিষ্কার করে তুলে ধরে। মুজাহিদের কথায় কাজটা আরও স্পষ্ট: একে আনবেন শুধু তিনি। আর সুদ্দী বলেন, ঠিক সময়ে একে পাঠাবেন শুধু তিনি।"
+          },
+          {
+            "en": "So two things stay with Allah here: the knowledge of the Hour and the bringing of it. Al-Qurtubi gives a reason for the silence. Allah has not made it plain to anyone, so that the servant may be always on his guard. Ma'arif al-Qur'an adds another wisdom: people could not have lived in peace if the fixed time of their death were known to them.",
+            "bn": "তাহলে এখানে দুটি জিনিস আল্লাহর কাছেই থাকছে: কিয়ামতের জ্ঞান, আর তাকে নিয়ে আসা। এই নীরবতার একটা কারণ কুরতুবী বলেন। আল্লাহ কাউকে তা পরিষ্কার করে জানাননি, যাতে বান্দা সব সময় সতর্ক থাকে। মাআরিফুল কুরআন আরেকটি হিকমতের কথা বলে: মৃত্যুর নির্দিষ্ট সময় জানা থাকলে মানুষ শান্তিতে বাঁচতে পারত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heavy, but in What Sense?",
+          "bn": "ভারী, কিন্তু কোন অর্থে"
+        },
+        "p": [
+          {
+            "en": "Thaqulat fi s-samawati wal-ard: it is heavy in the heavens and the earth. Some find the weight in not knowing. As-Suddi says it is hidden there, so that no angel brought near and no prophet sent knew when it will rise. Qatada, in Ibn Kathir's text, says its knowledge is heavy on their people, for they do not know. Al-Qurtubi explains why hiddenness is called weight: everything whose knowledge is hidden lies heavy on the heart.",
+            "bn": "সাকুলাত ফিস সামাওয়াতি ওয়াল আরদ: আসমান ও যমীনে তা ভারী। একদলের মতে ভারটা না জানার। সুদ্দী বলেন, আসমান ও যমীনে তা গোপন, তাই কবে তা কায়েম হবে, কোনো নৈকট্যপ্রাপ্ত ফেরেশতা জানেন না, কোনো প্রেরিত নবীও না। ইবন কাসীরের গ্রন্থে কাতাদার কথা: এর জ্ঞান আসমান ও যমীনের বাসিন্দাদের উপর ভারী, কারণ তারা জানে না। না জানাকে ভার বলা কেন? কুরতুবী বোঝান, যে জিনিসের জ্ঞান গোপন, তা মনের উপর ভারী হয়ে থাকে।"
+          },
+          {
+            "en": "Others find the weight in the event. Al-Hasan says that when it comes it will be too great for the people of heaven and earth. Ibn Jurayj lists what comes with it: the sky split, the stars scattered, the sun wound up, the mountains set moving; that, he says, is its weight. Ibn 'Abbas, through ad-Dahhak, says that nothing in creation escapes the harm of that Day.",
+            "bn": "অন্য দলের মতে ভারটা ঘটনার নিজের। হাসান বলেন, কিয়ামত যখন আসবে, আসমান ও যমীনের বাসিন্দাদের জন্য তা হবে বিরাট ভারী। ইবন জুরাইজ বলেন সঙ্গে কী কী ঘটবে: আসমান ফেটে যাবে, তারাগুলো ছিটকে পড়বে, সূর্য গুটিয়ে যাবে, পাহাড় চলতে শুরু করবে। তাঁর কথায়, এটাই এর ভার। দাহহাকের সূত্রে ইবন আব্বাস (রাঃ) বলেন, সৃষ্টির এমন কিছু নেই, সেদিনের কষ্ট যাকে ছোঁবে না।"
+          },
+          {
+            "en": "At-Tabari prefers the first and argues from the verse's order. Before the phrase stands none will reveal it but He; after it, not except suddenly. Both speak of hiddenness, so what lies between them is best read the same way. Ibn Kathir agrees, then adds that this does not rule out the heaviness of its coming. As-Sa'di holds them together: its knowledge is hidden from the people of the heavens and the earth, its matter is severe upon them as well, and they are in dread of it.",
+            "bn": "তাবারী প্রথম মতটাকে এগিয়ে রাখেন, আর যুক্তি নেন আয়াতের বিন্যাস থেকে। কথাটার আগে আছে, একে প্রকাশ করবেন শুধু তিনি; পরে আছে, তা আসবে শুধু আচমকা। আগে-পরে দুটোই গোপন থাকার কথা, তাই মাঝেরটাও সে অর্থে নেওয়া ভালো। ইবন কাসীর একমত, তবে যোগ করেন, এতে কিয়ামত আসার ভার বাতিল হয় না। সা'দী দুটোকে এক করেন: আসমান ও যমীনের বাসিন্দাদের কাছে এর জ্ঞান গোপন, ব্যাপারটাও তাদের জন্য কঠিন, আর তারা এর ভয়ে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Youngest Man Among Them",
+          "bn": "তাদের সবচেয়ে কমবয়সী মানুষটি"
+        },
+        "p": [
+          {
+            "en": "La ta'tikum illa baghta: it will not come to you except suddenly. You will not sense its coming, says at-Tabari; as-Sa'di adds that people will not have prepared for it. Al-Baghawi and Ibn Kathir set beside the clause a hadith of Abu Hurayra (RA) in al-Bukhari (6506), of two men with a cloth spread between them whose sale is never finished. Its wording is in the reflection on 26:202. The Hour finds people halfway through ordinary work.",
+            "bn": "লা তা'তীকুম ইল্লা বাগতাতান: তোমাদের কাছে তা আসবে শুধু আচমকা। তাবারী বলেন, এর আসা তোমরা টেরই পাবে না। সা'দী যোগ করেন, মানুষ তখন এর জন্য তৈরি থাকবে না। বাগাভী ও ইবন কাসীর এ কথার পাশে আনেন বুখারীতে (৬৫০৬) আবু হুরায়রা (রাঃ)-এর একটি হাদীস: দুজন লোকের মাঝে কাপড় মেলে রাখা, অথচ সে বেচাকেনা আর শেষ হয় না। হাদীসটির ভাষ্য আছে ২৬:২০২ আয়াতের আলোচনায়। কিয়ামত মানুষকে পাবে সাধারণ কাজের মাঝপথে।"
+          },
+          {
+            "en": "Sahih Muslim (2952) shows this very question being answered: \"'A'isha reported that when the desert Arabs came to Allah's Messenger (ﷺ) they asked about the Last Hour as to when that would come. And he looked towards the youngest amongst them and said: If he lives he would not grow very old that he would find your Last Hour coming to you (he would see you dying).\" The last brackets are the English translator's. Ibn Kathir, quoting the hadith under this verse, explains it the same way: he means their death, which brings them into the barzakh.",
+            "bn": "ঠিক এ প্রশ্নের জবাব কীভাবে দেওয়া হয়েছিল, তা আছে সহীহ মুসলিমে (২৯৫২)। আয়েশা (রাঃ) বলেন: \"মরুবাসী আরবেরা রাসূলুল্লাহ ﷺ-এর কাছে এলে তাঁকে কিয়ামত নিয়ে জিজ্ঞেস করত, কিয়ামত কবে? তিনি তাদের মধ্যে সবচেয়ে কমবয়সী মানুষটির দিকে তাকিয়ে বলতেন: এ যদি বেঁচে থাকে, তার বার্ধক্য আসার আগেই তোমাদের কিয়ামত তোমাদের উপর এসে যাবে\" (আমাদের অনুবাদ)। ছাপা ইংরেজি অনুবাদে বন্ধনীতে যোগ করা আছে, সে তোমাদের মৃত্যু দেখবে। এ আয়াতের নিচে হাদীসটি এনে ইবন কাসীরও একই ব্যাখ্যা দেন: উদ্দেশ্য তাদের মৃত্যু, যা তাদের নিয়ে যায় বারযাখে।"
+          },
+          {
+            "en": "Your Hour, he told them, and the word your matters. In Muslim (2953) Anas (RA) reports similar answers that say only the Hour, and read alone they could be mistaken for a date. Ibn Kathir says that open wording is to be understood through the limited one in 'A'isha's hadith. Nor did the answer change with time. Jabir (RA) heard the Prophet ﷺ say, a month before his death, that people asked him about the Hour while its knowledge is with Allah (Muslim 2538).",
+            "bn": "তিনি বলেছিলেন, তোমাদের কিয়ামত। 'তোমাদের' কথাটা এখানে জরুরি। মুসলিমে (২৯৫৩) আনাস (রাঃ) একই ধরনের জবাব বর্ণনা করেন, যেখানে শুধু 'কিয়ামত' বলা আছে। আলাদা করে পড়লে কেউ একে তারিখ ভেবে ভুল করতে পারে। ইবন কাসীর বলেন, ওই খোলা কথাটা বুঝতে হবে আয়েশা (রাঃ)-এর হাদীসের নির্দিষ্ট কথাটা দিয়ে। সময়ের সঙ্গে জবাবও বদলায়নি। জাবির (রাঃ) নবী ﷺ-কে তাঁর ইন্তেকালের এক মাস আগে বলতে শুনেছেন, লোকেরা তাঁকে কিয়ামত নিয়ে জিজ্ঞেস করে, অথচ এর জ্ঞান আল্লাহর কাছে (মুসলিম ২৫৩৮)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As Though You Were Hafiyy",
+          "bn": "'হাফিয়্যুন আনহা' কথাটার দুই পাঠ"
+        },
+        "p": [
+          {
+            "en": "They ask you ka-annaka hafiyyun 'anha, and the early commentators read hafiyy in two ways. In the first it is warmth towards the askers. Ibn 'Abbas, through al-'Awfi, says: as though there were affection between you and them, as though you were a friend of theirs. As-Suddi says the same, and Qatada ties it to the plea of kinship from Quraysh. Al-Qurtubi explains that the words are then understood in another order: they ask you about it as though you were hafiyy to them, kind to them and glad of their asking.",
+            "bn": "তারা তোমাকে জিজ্ঞেস করে কাআন্নাকা হাফিয়্যুন আনহা। প্রথম যুগের তাফসীরকারেরা হাফিয়্য শব্দটা পড়েছেন দুই ভাবে। প্রথম পাঠে এর মানে প্রশ্নকারীদের প্রতি আন্তরিকতা। আওফীর সূত্রে ইবন আব্বাস (রাঃ) বলেন: যেন তোমার আর তাদের মধ্যে ভালোবাসা আছে, যেন তুমি তাদের বন্ধু। সুদ্দীও তাই বলেন, আর কাতাদা একে জুড়ে দেন কুরাইশের আত্মীয়তার দোহাইয়ের সঙ্গে। কুরতুবী বোঝান, তখন কথাগুলোর ক্রম অন্যভাবে ধরতে হয়: তারা এ নিয়ে তোমাকে জিজ্ঞেস করে, যেন তুমি তাদের প্রতি সদয়, তাদের প্রশ্নে খুশি।"
+          },
+          {
+            "en": "In the second, hafiyy is someone who has pressed a question to its end. Mujahid says: as though you had asked and asked about it until you knew it. Ad-Dahhak: as though you know it, a gloss Ibn Kathir relays through him from Ibn 'Abbas too. At-Tabari judges this the better of the two, and Ibn Kathir finds it weightier in meaning. At-Tabari explains the preposition too: hafawa belongs to asking, a cheerful manner and much questioning, and Arabic mostly asks 'an, about, a thing.",
+            "bn": "দ্বিতীয় পাঠে হাফিয়্য সেই ব্যক্তি, যে প্রশ্ন করতে করতে বিষয়টার শেষ পর্যন্ত গেছে। মুজাহিদ বলেন: যেন তুমি এ নিয়ে বারবার জিজ্ঞেস করে শেষে জেনে নিয়েছ। দাহহাক বলেন: যেন তুমি তা জানো; ইবন কাসীর তাঁর সূত্রে ইবন আব্বাস (রাঃ) থেকেও এ ব্যাখ্যা এনেছেন। দুটির মধ্যে তাবারী এটাকেই বেশি সঠিক মনে করেন, আর ইবন কাসীরের কাছে অর্থের দিক থেকে এটাই বেশি জোরালো। আনহা কেন বলা হলো, সে প্রশ্নের জবাবও তাবারী দেন। হাফাওয়া হয় প্রশ্ন করার বেলায়, হাসিমুখে আর বারবার জিজ্ঞেস করায়। আরবিতে প্রশ্নের সঙ্গে বেশির ভাগ সময় 'আন' বসে, তাই আয়াতে এসেছে হাফিয়্যুন আনহা।"
+          },
+          {
+            "en": "As-Sa'di follows the second reading and turns it towards the Prophet ﷺ himself. They did not realise, he says, that because you know your Lord so completely, and know which questions bring benefit, you are not concerned to ask about it and not eager for it. Then why do they not follow you, and leave a question that brings no good and whose answer is out of reach? On this reading his calm before the unknown is something to be learned from him.",
+            "bn": "সা'দী দ্বিতীয় পাঠ ধরেন, তারপর কথাটা ফেরান নবী ﷺ-এর নিজের দিকে। তিনি বলেন, তারা বোঝেনি যে তুমি তোমার রবকে পূর্ণভাবে জানো, কোন প্রশ্নে উপকার আছে তাও জানো। তাই এ নিয়ে প্রশ্ন করার কোনো ভাবনা তোমার নেই, আগ্রহও নেই। তাহলে তারা তোমার অনুসরণ করে না কেন? যে প্রশ্নে কোনো কল্যাণ নেই, যার উত্তর জানার উপায়ও নেই, তা ছেড়ে দেয় না কেন? এ পাঠে অজানার সামনে তাঁর এই নিশ্চিন্ত থাকাটাই তাঁর কাছ থেকে শেখার জিনিস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where They Think It Is Kept",
+          "bn": "এ জ্ঞান তারা যেখানে খোঁজে"
+        },
+        "p": [
+          {
+            "en": "The second qul repeats the answer with one change: with Allah, where the first had with my Lord. Al-Qurtubi says this is no mere repetition, for one knowledge is of the Hour's happening and the other of its inmost nature, kunh. Then the verse ends: but most people do not know. Know what? At-Tabari answers: that no one but Allah knows this; they suppose the knowledge can be found with some of His creatures. As-Sa'di describes people who leave the knowledge they are obliged to seek and chase what no one can reach and no one is asked to know.",
+            "bn": "দ্বিতীয় কুল জবাবটা আবার শোনায়, শুধু একটা বদল আছে: প্রথমে ছিল 'আমার রবের কাছে', এখানে 'আল্লাহর কাছে'। কুরতুবী বলেন, এ নিছক পুনরাবৃত্তি নয়। এক জ্ঞান কিয়ামত ঘটার, আরেক জ্ঞান এর আসল স্বরূপের, কুনহ-এর। তারপর আয়াতটি শেষ হয়: কিন্তু অধিকাংশ মানুষ জানে না। কী জানে না? তাবারীর জবাব: আল্লাহ ছাড়া কেউ যে তা জানে না, এ কথাটাই। তারা ভাবে, এ জ্ঞান তাঁর কোনো কোনো সৃষ্টির কাছে মিলবে। সা'দী এমন লোকদের কথা বলেন, যারা নিজেদের উপর আবশ্যক জ্ঞান ছেড়ে এমন কিছুর পেছনে ছোটে, যা কেউ জানতে পারবে না, যা জানতে কাউকে বলাও হয়নি।"
+          },
+          {
+            "en": "So the reply takes nothing from the one who gives it. Ma'arif al-Qur'an says a prophet is not required to know the time of that Day, and that not knowing it is no proof against his prophethood; 7:188 carries this on, and the reflection on 33:63 has more. Ibn Kathir also relays, through Ahmad and Ibn Majah, a report from Ibn Mas'ud (RA) about Ibrahim, Musa and 'Isa (AS) and the Hour, and through Ahmad one from Hudhayfa (RA). He states no grading for either here, so they are only mentioned.",
+            "bn": "তাই এ জবাব যিনি দিচ্ছেন, তাঁর মর্যাদা এতে একটুও কমে না। মাআরিফুল কুরআন বলে, সেই দিনের সময় জানা নবীর জন্য শর্ত নয়, আর তা না জানা তাঁর নবুওয়াতের বিপক্ষে কোনো প্রমাণও নয়। ৭:১৮৮ আয়াত এ কথাই এগিয়ে নেয়, আর ৩৩:৬৩ আয়াতের আলোচনায় আরও আছে। ইবন কাসীর আহমাদ ও ইবন মাজাহর সূত্রে ইবন মাসউদ (রাঃ)-এর একটি বর্ণনাও আনেন, ইবরাহীম, মূসা ও ঈসা (আঃ) আর কিয়ামত নিয়ে; আর আহমাদের সূত্রে হুযায়ফা (রাঃ)-এর একটি। এখানে তিনি কোনোটির মান বলেননি, তাই শুধু উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Date to Announce",
+          "bn": "ঘোষণা করার মতো তারিখ নেই"
+        },
+        "p": [
+          {
+            "en": "This should be said plainly. The verse describes a question put to the Prophet ﷺ in his own time and the answer he was told to give. It licenses nothing against any living person or community, and it does not turn everyone who asks about the Hour into a denier. Nor does it leave anyone a date to announce. Ma'arif al-Qur'an says that reports giving the world an age of seven thousand years are not authentic and have no basis in the Qur'an and the Sunnah.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে নবী ﷺ-এর নিজের সময়ে তাঁকে করা একটি প্রশ্ন, আর যে জবাব তাঁকে দিতে বলা হয়েছিল। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কিয়ামত নিয়ে প্রশ্ন করলেই কেউ অস্বীকারকারী হয়ে যায় না। আবার ঘোষণা করার মতো কোনো তারিখও এ আয়াত কারও হাতে দেয় না। মাআরিফুল কুরআন বলে, যেসব বর্ণনায় দুনিয়ার বয়স ৭ হাজার বছর বলা হয়েছে, সেগুলো নির্ভরযোগ্য নয়, কুরআন ও সুন্নাহয় সেগুলোর কোনো ভিত্তিও নেই।"
+          },
+          {
+            "en": "What people were given in place of a date was a direction. Under this verse Ibn Kathir recalls the reply to Jibril (AS), told at 41:47, and the reply to the man who was asked what he had prepared, told at 42:17. Then he draws the rule: when the Prophet ﷺ was asked about this thing they had no need to know, he guided them to what mattered more for them, preparing for it before it came, even if they did not know its exact time.",
+            "bn": "তারিখের বদলে মানুষ পেয়েছে একটা দিকনির্দেশ। এ আয়াতের নিচে ইবন কাসীর মনে করিয়ে দেন জিবরীল (আঃ)-কে দেওয়া জবাবটা, যা ৪১:৪৭ আয়াতের আলোচনায় আছে। আর সেই লোকটিকে দেওয়া জবাব, যাকে জিজ্ঞেস করা হয়েছিল সে কী প্রস্তুতি নিয়েছে; তা আছে ৪২:১৭ আয়াতের আলোচনায়। তারপর তিনি মূল কথাটা বলেন: যা জানার দরকার মানুষের নেই, তা নিয়ে প্রশ্ন এলে নবী ﷺ তাদের নিয়ে যেতেন তাদের জন্য যা বেশি জরুরি সেদিকে, অর্থাৎ কিয়ামত আসার আগেই তার জন্য তৈরি হওয়া, ঠিক সময়টা জানা না থাকলেও।"
+          },
+          {
+            "en": "The reader is left with a smaller question than the one the verse opens with: not when is the Hour, but when is mine, and that is hidden too. The youngest in the room may outlive me, and the bargain in my hands may be the one left unfinished. What have I put off because I assumed there was time? When I do not know, can I say so without feeling smaller? Which prayer, apology or debt could I see to today?",
+            "bn": "পাঠকের হাতে থেকে যায় আয়াতের শুরুর চেয়ে ছোট একটা প্রশ্ন। কিয়ামত কবে, তা নয়; আমার কিয়ামত কবে? সেটাও গোপন। ঘরের সবচেয়ে কমবয়সী মানুষটি হয়তো আমার পরেও থাকবে, আর আমার হাতের বেচাকেনাটাই হয়তো অসমাপ্ত থেকে যাবে। সময় আছে ভেবে কোন কাজটা আমি ফেলে রেখেছি? না জানলে কি বলতে পারি যে জানি না, নিজেকে ছোট না ভেবে? কোন নামায, কোন ক্ষমা চাওয়া, কোন ঋণ আমি আজই মিটিয়ে ফেলতে পারি?"
+          }
+        ]
+      }
+    ]
+  },
   "7:188": {
     "sections": [
       {

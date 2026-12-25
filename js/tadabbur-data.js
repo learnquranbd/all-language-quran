@@ -61353,6 +61353,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not call good corruption because it unsettles you, and do not stand over anyone as if no one stood over you: above all His servants is Allah.",
     "lessonBn": "ভালো কথা আপনাকে অস্থির করে বলে তাকে ফাসাদ নাম দেবেন না। আর কারও উপর এমনভাবে চেপে বসবেন না, যেন আপনার উপরে কেউ নেই: সব বান্দার উপরে আছেন আল্লাহ।"
+  },
+  "7:187": {
+    "reflectionEn": "The question comes twice in one verse, and so does the answer. When is the Hour? Its knowledge is with my Lord. They ask again, as though he had searched it out and must know, and he is told to give the same reply: its knowledge is with Allah. The best of people said openly that this was not his to tell. I find relief in that. The Hour is real, it is heavy, and it will come without notice, and none of this waits on a date from me. I spend so much care on when: when this ends, when my own time runs out. The verse leaves the when with its Owner, and leaves me with today.",
+    "reflectionBn": "একই আয়াতে প্রশ্নটা আসে দুবার, জবাবও আসে দুবার। কিয়ামত কবে? এর জ্ঞান আমার রবের কাছে। তারা আবার জিজ্ঞেস করে, যেন তিনি খুঁজে খুঁজে তা জেনে নিয়েছেন। তাঁকে একই জবাব দিতে বলা হয়: এর জ্ঞান আল্লাহর কাছে। সৃষ্টির সেরা মানুষটি সবার সামনে বলে দিলেন, এ খবর দেওয়া তাঁর হাতে নেই। কথাটা আমাকে স্বস্তি দেয়। কিয়ামত সত্য, তা ভারী, আর তা আসবে জানান না দিয়ে। এর কোনোটাই আমার কাছে তারিখের অপেক্ষায় নেই। অথচ 'কবে' নিয়েই আমার যত ভাবনা: এ কষ্ট কবে শেষ হবে, আমার সময় কবে ফুরাবে। আয়াতটি 'কবে'-কে তার মালিকের কাছেই রেখে দেয়, আর আমার হাতে রেখে যায় আজকের দিনটা।",
+    "pointsEn": [
+      "If the Hour found me in the middle of an ordinary task today, which task would I be glad to be found at?",
+      "Which 'when' do I keep asking about, and what could I be preparing in the meantime?",
+      "When I am asked about something in the religion that I do not know, do I say so plainly?",
+      "Have I ever passed on a claim about when the end will come without asking where it came from?",
+      "What have I put off only because I assume there is plenty of time?"
+    ],
+    "pointsBn": [
+      "আজ কোনো সাধারণ কাজের মাঝখানে কিয়ামত এসে গেলে, কোন কাজে থাকা অবস্থায় তা এলে আমি খুশি হতাম?",
+      "কোন 'কবে' নিয়ে আমি বারবার প্রশ্ন করি? সেই ফাঁকে কোন প্রস্তুতিটা নিতে পারতাম?",
+      "দ্বীনের যে কথা আমি জানি না, তা কেউ জিজ্ঞেস করলে আমি কি সোজা বলে দিই যে জানি না?",
+      "দুনিয়া কবে শেষ হবে, এমন কোনো দাবি কি আমি কখনো উৎস না খুঁজেই অন্যের কাছে পৌঁছে দিয়েছি?",
+      "হাতে অনেক সময় আছে ভেবে কোন কাজটা আমি ফেলে রেখেছি?"
+    ],
+    "lessonEn": "Leave the date of the Hour with Allah, who alone knows it, and put your care into being ready today; there is no shame in saying, I do not know.",
+    "lessonBn": "কিয়ামতের তারিখ আল্লাহর কাছেই থাক, তা শুধু তিনিই জানেন। আপনি মন দিন আজকের প্রস্তুতিতে। 'আমি জানি না' বলতে কোনো লজ্জা নেই।"
   }
 };
 
