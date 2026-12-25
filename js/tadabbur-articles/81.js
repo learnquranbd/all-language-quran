@@ -599,6 +599,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "81:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Second Six Begins",
+          "bn": "যেখান থেকে দ্বিতীয় ছয়ের শুরু"
+        },
+        "p": [
+          {
+            "en": "Wa-idha al-nufusu zuwwijat: and when the souls are paired. The clause is three Arabic words. The verse before it speaks of the seas (81:6), and the verse after it of the girl buried alive (81:8), so here the run turns from the world around people to people themselves. The verb says that the souls are paired and, like the verbs of those two neighbours, names no one who does it. Nor does it say with whom, or with what, each soul is paired. That gap is what the commentaries read here set out to fill, and they fill it in several ways.",
+            "bn": "ওয়া ইযান নুফূসু যুউবিজাত: আর যখন প্রাণগুলোকে জোড়া মেলানো হবে। আরবিতে বাক্যটি তিনটি শব্দের। ঠিক আগে এসেছে সাগরের কথা (৮১:৬), ঠিক পরে আসবে জীবন্ত পুঁতে ফেলা মেয়েটির কথা (৮১:৮)। অর্থাৎ মানুষের চারপাশের জগৎ ছেড়ে কথা এবার এসে পড়ল খোদ মানুষের উপর। ক্রিয়াটি জানায়, প্রাণগুলোর জোড়া মেলানো হবে। কে মেলাবেন, আগে-পরের দুই আয়াতের ক্রিয়ার মতো এখানেও তা বলা নেই। কার সঙ্গে বা কীসের সঙ্গে, তা-ও নেই। এ লেখার জন্য পড়া তাফসীরগুলো এই ফাঁকটাই ভরতে চায়, আর ভরে একাধিক উপায়ে।"
+          },
+          {
+            "en": "Two early sayings give the verse its place in the order of events. Al-Baghawi relays from Ibn 'Abbas (RA) that these are twelve traits, six in this world and six in the Hereafter, and he sets that saying beside this verse. Counting the clauses that open with idha, when, this is the seventh, so on that count the second six open here; the article on 81:14 covers the division itself. At-Tabari ends his comment on this verse with Abu al-'Aliyah, who said of the surah's opening that its first part will come while people look on, and its last part when the souls are paired.",
+            "bn": "ঘটনার ক্রমে আয়াতটির জায়গা কোথায়, প্রথম যুগের দুটি কথা তা দেখিয়ে দেয়। বাগাভী ইবন আব্বাস (রাঃ) থেকে আনেন, এগুলো বারোটি বৈশিষ্ট্য, ছয়টি দুনিয়ায় আর ছয়টি আখিরাতে। কথাটা তিনি রেখেছেন এ আয়াতেরই পাশে। ‘ইযা’ বা ‘যখন’ দিয়ে শুরু বাক্যগুলো গুনলে এটি সপ্তম, তাই ওই হিসাবে দ্বিতীয় ছয়টি শুরু হয় এখান থেকেই। ভাগটা নিয়ে আলোচনা আছে ৮১:১৪-এর প্রবন্ধে। তাবারী এ আয়াতের আলোচনা শেষ করেন আবুল আলিয়ার কথা দিয়ে। সূরার শুরুর কথাটি নিয়ে তিনি বলেছেন, এর প্রথম অংশ আসবে মানুষের চোখের সামনে, আর শেষ অংশ আসবে যখন প্রাণগুলোর জোড়া মেলানো হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Thing Joined With Its Like",
+          "bn": "যার মতো যে, তার সঙ্গে সে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives the verb a definition: tazwij is that a thing be joined with its like. The sense of the verse, he goes on, is that the souls are joined to those who resemble them, in the Garden and in the Fire. Ibn Kathir opens his comment the same way, every kind gathered to its counterpart, and al-Muyassar says that the souls are joined with their likes and their counterparts. All three hear likeness in the word. Pairing, on this hearing, does not bring opposites together to complete each other; it sets same beside same.",
+            "bn": "কুরতুবী ক্রিয়াটির সংজ্ঞা দেন: তাযবীজ মানে কোনো জিনিসকে তার মতো জিনিসের সঙ্গে মেলানো। তাঁর কথায় আয়াতের অর্থ দাঁড়ায়, প্রাণগুলোকে মেলানো হবে তাদেরই মতো প্রাণের সঙ্গে, জান্নাতে আর জাহান্নামে। ইবন কাসীরও এভাবেই শুরু করেন: প্রত্যেক ধরনকে জড়ো করা হবে তার সমতুল্যের কাছে। মুয়াসসার বলে, প্রাণগুলোকে মেলানো হবে তাদের অনুরূপ আর সমকক্ষদের সঙ্গে। তিনটি তাফসীরেই শব্দটা থেকে শোনা যাচ্ছে মিলের কথা। এ অর্থে জোড়া মানে দুই বিপরীতের একে অন্যকে পূর্ণ করা নয়। জোড়া মানে একই রকম দুজন পাশাপাশি।"
+          },
+          {
+            "en": "One early voice guards against a mishearing. The verb is kin to zawj, the everyday word for a spouse, which the article on 37:22 looks at closely. 'Abd al-Rahman ibn Zayd, in al-Qurtubi, says that people are made into azwaj according to the likeness of their deeds, and that this is not marriage: the people of the right are one zawj, the people of the left another, the foremost another. A zawj here is a kind. The verse is not promising anyone a partner. In his reading it tells how a vast crowd is brought into order.",
+            "bn": "শব্দটা শুনে যেন ভুল না হয়, সে দিকে নজর রেখেছেন প্রথম যুগের একজন। ক্রিয়াটি ‘যাওজ’-এর আত্মীয়, যা দিয়ে রোজকার কথায় স্বামী বা স্ত্রী বোঝায়। সে শব্দের আলোচনা আছে ৩৭:২২-এর প্রবন্ধে। কুরতুবীর বর্ণনায় আব্দুর রহমান ইবন যায়দ বলেন, আমলের মিল ধরে মানুষকে ভাগে ভাগে সাজানো হবে, এ কোনো বিয়ে নয়। ডান দিকের লোকেরা এক যাওজ, বাম দিকের লোকেরা আরেক, আর অগ্রবর্তীরা আরেক। এখানে যাওজ মানে শ্রেণি। আয়াতটি কাউকে জীবনসঙ্গী দেওয়ার কথা বলছে না। তাঁর ব্যাখ্যায় এটি বলছে, বিশাল এক ভিড় কীভাবে গোছানো হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question That Met Silence",
+          "bn": "প্রশ্ন শুনে সবাই চুপ"
+        },
+        "p": [
+          {
+            "en": "One answer has come down with its scene. Ibn Kathir relays from Ibn Abi Hatim, through an-Nu'man ibn Bashir (RA), that 'Umar (RA) said to the people: what do you say in explaining this verse? They were silent. So he answered it himself: it is the man who is paired with his counterpart among the people of the Garden, and the man who is paired with his counterpart among the people of the Fire. Then he recited from 37:22, gather those who did wrong and their azwaj.",
+            "bn": "একটি উত্তর এসেছে তার দৃশ্যটাকে সঙ্গে নিয়ে। ইবন কাসীর ইবন আবী হাতিমের সূত্রে নু'মান ইবন বাশীর (রাঃ) থেকে আনেন, উমর (রাঃ) লোকদের জিজ্ঞেস করলেন, এ আয়াতের ব্যাখ্যায় তোমরা কী বলো? সবাই চুপ করে রইল। তখন তিনি নিজেই জবাব দিলেন: এ হলো সেই মানুষ, জান্নাতিদের মধ্যে যার জোড়া মিলবে তারই সমকক্ষের সঙ্গে, আর সেই মানুষ, জাহান্নামিদের মধ্যে যার জোড়া মিলবে তারই সমকক্ষের সঙ্গে। তারপর তিনি ৩৭:২২ থেকে পড়লেন, একত্র করো যারা যুলুম করেছে তাদের, আর তাদের আযওয়াজকে।"
+          },
+          {
+            "en": "The chains given for his answer all run through an-Nu'man, and the wording varies. In one that at-Tabari gives, the paired are the two men who do the same deed and by it enter the Garden or the Fire. In another, which al-Baghawi also has, 'Umar (RA) is asked about the verse and says that the righteous man is joined with the righteous man in the Garden, and the bad man with the bad man in the Fire. In a third, an-Nu'man hears him in a sermon, reciting the verses on the three kinds, then this one, and saying: pairs in the Garden, and pairs in the Fire.",
+            "bn": "তাঁর জবাবের যত সনদ দেওয়া আছে, সবই গেছে নু'মানের মাধ্যমে, তবে শব্দে কিছু তফাত আছে। তাবারীর এক বর্ণনায় জোড়া হলো সেই দুই ব্যক্তি, যারা একই আমল করে আর তা দিয়েই জান্নাতে বা জাহান্নামে যায়। আরেক বর্ণনা বাগাভীও এনেছেন। সেখানে উমর (রাঃ)-কে আয়াতটি নিয়ে জিজ্ঞেস করা হলে তিনি বলেন, নেককার মানুষকে নেককারের সঙ্গে মেলানো হবে জান্নাতে, আর মন্দ মানুষকে মন্দের সঙ্গে জাহান্নামে। তৃতীয় বর্ণনায় নু'মান তাঁকে খুতবায় শুনছেন। তিনি তিনটি শ্রেণির আয়াতগুলো পড়লেন, তারপর এ আয়াত, আর বললেন: জান্নাতে জোড়ায় জোড়ায়, জাহান্নামেও জোড়ায় জোড়ায়।"
+          },
+          {
+            "en": "What he does in several of them is explain the Qur'an by the Qur'an. One proof is 56:7 to 56:10, where people become three kinds; the other is 37:22. Both use azwaj, the plural of zawj, for people who belong together, and he carries that sense into the verb of this verse. Notice, too, how little his two men are said to share. The report gives them no common family, land or century, and does not say that they ever met. It gives them one deed, and the deed is enough to join them.",
+            "bn": "কয়েকটি বর্ণনায় তিনি আসলে কুরআন দিয়েই কুরআনের ব্যাখ্যা করছেন। এক দলিল ৫৬:৭ থেকে ৫৬:১০, যেখানে মানুষ তিনটি শ্রেণিতে ভাগ হয়ে যায়। আরেক দলিল ৩৭:২২। দুই জায়গাতেই ‘আযওয়াজ’, মানে যাওজ-এর বহুবচন, এসেছে একসঙ্গে থাকার মতো মানুষদের বোঝাতে। সেই অর্থটাই তিনি এ আয়াতের ক্রিয়ায় নিয়ে আসেন। খেয়াল করুন, তাঁর ওই দুই ব্যক্তির মধ্যে মিল কত অল্প। তারা এক পরিবারের কি না, এক দেশের বা এক যুগের কি না, কোনোদিন দেখা হয়েছিল কি না, বর্ণনায় কিছুই নেই। আছে শুধু একটা আমল, আর দুজনকে মেলাতে সেটুকুই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Finer Lines Within the Groups",
+          "bn": "দলের ভেতরেও সূক্ষ্ম ভাগ"
+        },
+        "p": [
+          {
+            "en": "Others of the early generations said the same more briefly. Ibn 'Abbas (RA) said: that is when people will be three kinds. Mujahid said that those who are alike among people are brought together. Ar-Rabi' ibn Khuthaym said that a man is gathered with the one who shared his deed, and in at-Tabari's second report from him, that he arrives with him. Al-Hasan and Qatadah said that each person is joined to his own party. As-Sa'di puts it as a rule: everyone who did a deed is joined with his counterpart, the righteous with the righteous and the wicked with the wicked.",
+            "bn": "প্রথম যুগের অন্যরাও একই কথা বলেছেন, আরও সংক্ষেপে। ইবন আব্বাস (রাঃ) বলেন, এ সেই সময়, যখন মানুষ তিনটি শ্রেণিতে ভাগ হবে। মুজাহিদের কথা, মানুষের মধ্যে যারা একে অন্যের মতো, তাদের এক জায়গায় আনা হবে। রাবী' ইবন খুসাইম বলেন, মানুষের হাশর হবে তার আমলের সঙ্গীর সঙ্গে। তাবারীতে তাঁর দ্বিতীয় বর্ণনায় আছে, সে এসে হাজির হবে ওই সঙ্গীর সঙ্গে। হাসান ও কাতাদা বলেন, প্রত্যেককে মেলানো হবে তার নিজের দলের সঙ্গে। সা'দী কথাটা বলেন নিয়মের মতো করে: প্রত্যেক আমলকারী মিলবে তার সমকক্ষের সঙ্গে, নেককার নেককারের সঙ্গে, পাপাচারী পাপাচারীর সঙ্গে।"
+          },
+          {
+            "en": "Two commentaries draw the lines finer than good and bad. Al-Qurtubi, giving another saying from Ibn 'Abbas (RA), has whoever excels in obedience joined to his like, whoever is in the middle to his like, and the people of disobedience to theirs. Ma'arif al-Qur'an says people will be grouped by belief and deeds, and offers examples: those who served knowledge in one group, those devoted to worship in another, those known chiefly for giving in charity in another, while thieves and robbers stand with their own. What marks a person there is what his life was mostly given to.",
+            "bn": "দুটি তাফসীর ভালো আর মন্দের চেয়েও সূক্ষ্ম দাগ টানে। কুরতুবী ইবন আব্বাস (রাঃ)-এর আরেকটি কথা এনে দেখান, আনুগত্যে যে সবার আগে সে মিলবে তার মতো মানুষের সঙ্গে, যে মাঝামাঝি সে মাঝামাঝিদের সঙ্গে, আর নাফরমানরা নাফরমানদের সঙ্গে। মাআরিফুল কুরআন বলে, মানুষকে দলে ভাগ করা হবে ঈমান আর আমল দেখে। উদাহরণও দেয়: যাঁরা ইলমের খেদমত করেছেন তাঁরা একটি দলে, যাঁরা ইবাদতে ডুবে ছিলেন তাঁরা আরেক দলে, দান-সদকাই যাঁদের বড় পরিচয় তাঁরা অন্য এক দলে। চোর আর ডাকাতও থাকবে নিজের নিজের লোকের সঙ্গে। জীবনের বেশিরভাগটা যে কাজে গেছে, সেখানে সেটাই মানুষের পরিচয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spirits Sent Back to Bodies",
+          "bn": "রূহ যখন দেহে ফেরে"
+        },
+        "p": [
+          {
+            "en": "A second reading finds the pair inside a single person. Others said, at-Tabari reports, that what is meant is the spirits being returned to the bodies and paired with them, that is, given a mate in them. He has it from 'Ikrimah, who said that the spirits go back to the bodies, and from ash-Sha'bi, who said that the spirits were paired with the bodies. Ibn Kathir adds Abu al-'Aliyah, Sa'id ibn Jubayr and al-Hasan al-Basri to those two, and gives their sense briefly: paired with the bodies.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় জোড়াটা একজন মানুষের ভেতরেই। তাবারী জানান, অন্যরা বলেছেন, এখানে রূহগুলোকে দেহে ফিরিয়ে দিয়ে দেহের সঙ্গে জোড়া মেলানোর কথা হচ্ছে, অর্থাৎ দেহকেই করা হবে রূহের জোড়া। এ কথা তিনি আনেন ইকরিমার কাছ থেকে, যিনি বলেছেন, রূহেরা দেহে ফিরে যাবে। আর আনেন শা'বীর কাছ থেকে, যাঁর কথায় রূহের জোড়া মেলানো হবে দেহের সঙ্গে। এ দুজনের সঙ্গে ইবন কাসীর যোগ করেন আবুল আলিয়া, সাঈদ ইবন জুবাইর আর হাসান বসরীর নাম। তাঁদের কথার সারও তিনি দেন ছোট্ট করে: দেহের সঙ্গে জোড়া মেলানো হবে।"
+          },
+          {
+            "en": "The two readings set the listener at different moments. If the pairing is of like with like, the verse shows people already raised and being placed. If it is of spirit with body, the verse speaks of the raising itself, before anyone is placed anywhere: what death had parted is put together again. 'Ikrimah and ash-Sha'bi say arwah, spirits, where the verse says nufus, souls. Their short sayings do not describe that return, and nothing is added to them here.",
+            "bn": "দুই ব্যাখ্যা শ্রোতাকে দাঁড় করায় দুই আলাদা মুহূর্তে। জোড়া যদি হয় একই রকম মানুষে মানুষে, তাহলে আয়াতে দেখা যাচ্ছে মানুষ উঠে দাঁড়িয়েছে, এখন তাদের জায়গা ঠিক হচ্ছে। আর জোড়া যদি হয় রূহে আর দেহে, তাহলে কথাটা খোদ পুনরুত্থানের, কারও জায়গা ঠিক হওয়ারও আগের। মৃত্যু যা আলাদা করেছিল, তা আবার এক করা হচ্ছে। আয়াতে আছে ‘নুফূস’, আর ইকরিমা ও শা'বী বলেন ‘আরওয়াহ’, মানে রূহগুলো। সেই ফেরা কেমন হবে, তাঁদের ছোট্ট কথায় তার বর্ণনা নেই। এখানেও তার উপর কিছু যোগ করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deeds, Leaders and Companions",
+          "bn": "আমল, নেতা আর সঙ্গী"
+        },
+        "p": [
+          {
+            "en": "Shorter answers stand beside these two. Al-Baghawi and al-Qurtubi both record, under the words it is said, that the souls are paired with their deeds. Al-Qurtubi adds the reason: a soul's deeds belong to it so particularly that the bond becomes like a pairing. Al-Baghawi names 'Ata' and Muqatil for another, that the souls of the believers are paired with the hur of Paradise and those of the disbelievers joined with devils. As-Sa'di sets this last view alongside like with like, as if the verse had room for both.",
+            "bn": "এ দুটির পাশে আছে আরও কিছু ছোট উত্তর। ‘বলা হয়’ বলে বাগাভী ও কুরতুবী দুজনেই লিখেছেন, প্রাণের জোড়া মেলানো হবে তার আমলের সঙ্গে। কারণটা দেন কুরতুবী: আমল এমনভাবে শুধু ওই প্রাণেরই যে সম্পর্কটা জোড়ার মতো হয়ে যায়। বাগাভী আতা ও মুকাতিলের নামে আনেন আরেকটি কথা। মুমিনদের প্রাণের জোড়া হবে জান্নাতের হূরদের সঙ্গে, আর কাফিরদের প্রাণকে মেলানো হবে শয়তানদের সঙ্গে। সা'দী এ শেষ কথাটিকে রেখেছেন সমানে সমানে মেলার কথার পাশেই, যেন আয়াতে দুটোরই জায়গা আছে।"
+          },
+          {
+            "en": "Two more, which al-Qurtubi records without a name, turn from what a person did to whom he followed. In one, every man is joined to the king or ruler he used to attach himself to, and 37:22 is cited for it. In the other, the one who was misled is joined to whoever misled him, devil or human, in hatred and enmity, while the obedient one is joined to those who called him to obedience, prophets and believers. In this second saying an old tie comes back for both of them, but hatred is mentioned only for the misled.",
+            "bn": "আরও দুটি কথা কুরতুবী আনেন কারও নাম না নিয়ে। সেখানে প্রশ্নটা মানুষ কী করেছে তা নয়, সে কার পেছনে চলেছে। একটিতে আছে, প্রত্যেককে মেলানো হবে সেই রাজা বা শাসকের সঙ্গে, যার সঙ্গে সে লেগে থাকত। এর দলিল হিসেবে আসে ৩৭:২২। অন্যটিতে, পথহারা মানুষকে মেলানো হবে তার সঙ্গে, যে তাকে পথ ভুলিয়েছিল, সে শয়তান হোক বা মানুষ। সেই মিলন হবে ঘৃণা আর শত্রুতার। আর অনুগত মানুষ মিলবে তাঁদের সঙ্গে, যাঁরা তাকে আনুগত্যের দিকে ডেকেছিলেন, নবীগণ ও মুমিনগণ। পুরোনো সম্পর্ক দুজনের বেলাতেই ফিরে আসে, তবে ঘৃণার কথা বলা হয়েছে শুধু পথহারা মানুষটির বেলায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names That Stand on Both Sides",
+          "bn": "দুই পক্ষেই যাঁদের নাম"
+        },
+        "p": [
+          {
+            "en": "At-Tabari weighs only the first two readings, and calls the reading 'Umar (RA) gave the sounder, for the reason 'Umar himself gave: 56:7 and 37:22 speak, without doubt, of those who are alike in good and evil, and so does this verse. Ibn Kathir reports that choice and says of it: that is the sound view. As-Sa'di adds 39:71 and 39:73, where people are driven or led in companies. Al-Baghawi lists the views and picks none. Al-Qurtubi states the sense of likeness early, then goes on to record the others without rejecting them.",
+            "bn": "তাবারী ওজন করেন শুধু প্রথম দুই ব্যাখ্যা। উমর (রাঃ)-এর দেওয়া ব্যাখ্যাটিকেই তিনি বেশি সঠিক বলেন, আর কারণটাও উমরেরই: ৫৬:৭ ও ৩৭:২২ নিঃসন্দেহে তাদের কথা বলে যারা ভালোয় বা মন্দে একে অন্যের মতো, এ আয়াতও তা-ই। ইবন কাসীর তাবারীর এ পছন্দের কথা জানিয়ে বলেন, এটাই সঠিক। সা'দী যোগ করেন ৩৯:৭১ ও ৩৯:৭৩, যেখানে মানুষকে নিয়ে যাওয়া হয় দলে দলে। বাগাভী মতগুলো একে একে বলে যান, কোনোটা বেছে নেন না। কুরতুবী শুরুর দিকেই মিলের অর্থটা জানান, তারপর অন্যগুলোও লিখে যান, কোনোটা বাতিল করেন না।"
+          },
+          {
+            "en": "The names do not divide as neatly as the readings do. Ibn Kathir lists al-Hasan among those who said like with like, and again among those who said spirits and bodies. Al-Baghawi calls 'Umar's answer the view of 'Ikrimah too, then relays from 'Ikrimah the return of the spirits. Al-Qurtubi has Ibn 'Abbas (RA) for the three kinds, for the hur and the devils, and for like with like. The reports do not explain how these fit together. They are left here as they stand, and this article settles on none of them.",
+            "bn": "ব্যাখ্যাগুলো যত পরিষ্কার ভাগ হয়, নামগুলো তত হয় না। ইবন কাসীর হাসানের নাম লেখেন সমানে সমানে মেলার পক্ষে, আবার রূহ আর দেহের পক্ষেও। বাগাভী বলেন, উমর (রাঃ)-এর জবাবটি ইকরিমারও মত, তারপর ইকরিমার কাছ থেকেই আনেন রূহ ফেরার কথা। কুরতুবীতে ইবন আব্বাস (রাঃ)-এর নামে আছে তিনটি শ্রেণির কথা, হূর আর শয়তানের কথা, আবার সমানে সমানে মেলার কথাও। এগুলো কীভাবে একসঙ্গে মেলে, বর্ণনাগুলো তা বলে না। এখানে সেগুলো যেমন আছে তেমনই রইল। এ লেখা কোনো একটির পক্ষ নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Grade, So No Quote",
+          "bn": "মান জানা নেই, উদ্ধৃতিও নেই"
+        },
+        "p": [
+          {
+            "en": "One report on this verse is raised to the Prophet ﷺ himself, also through an-Nu'man (RA). At-Tabari has it, Ibn Kathir takes it from Ibn Abi Hatim, and al-Qurtubi gives it without a chain. None of them says how sound it is, so it is only mentioned here and its words are not quoted, as in the article on 56:8. No commentary read here attaches to this verse a hadith from the collections of al-Bukhari or Muslim. A sound general narration, not attached to this verse, about whom a person will be with, is quoted in the article on 37:22.",
+            "bn": "এ আয়াত নিয়ে একটি বর্ণনা সরাসরি নবী ﷺ-এর দিকে সম্বন্ধিত, সেটাও নু'মান (রাঃ)-এর মাধ্যমে। তাবারী তা এনেছেন, ইবন কাসীর নিয়েছেন ইবন আবী হাতিম থেকে, আর কুরতুবী দিয়েছেন সনদ ছাড়া। বর্ণনাটি কতটা নির্ভরযোগ্য, তিনজনের কেউই তা বলেননি। তাই ৫৬:৮-এর প্রবন্ধের মতো এখানেও শুধু উল্লেখ করা হলো, কথাগুলো উদ্ধৃত করা হলো না। এ লেখার জন্য পড়া কোনো তাফসীর এ আয়াতের সঙ্গে বুখারী বা মুসলিমের সংকলনের কোনো হাদীস জোড়েনি। মানুষ কার সঙ্গে থাকবে, তা নিয়ে একটি সহীহ সাধারণ বর্ণনা উদ্ধৃত আছে ৩৭:২২-এর প্রবন্ধে। সেটি এ আয়াতের সঙ্গে যুক্ত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Place Is Ours to Assign",
+          "bn": "কারও জায়গা ঠিক করা আমাদের নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks of a pairing that takes place on that Day, and it licenses nothing against any living person or community. It gives no one the right to put a neighbour, a relative, a rival or a whole people into a group now, or to announce who will be standing beside whom. The clause names no one who does the pairing and no one who is paired. The sorting is Allah's, by deeds that He alone knows in full, and it has not yet happened.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলছে সেই দিনের জোড়া মেলানোর কথা। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। প্রতিবেশী, আত্মীয়, প্রতিপক্ষ বা গোটা কোনো জাতিকে আজই কোনো দলে ফেলে দেওয়ার অধিকার এ থেকে কেউ পায় না। কে কার পাশে দাঁড়াবে, তা ঘোষণা করার অধিকারও না। কে জোড়া মেলাবেন, কাদের মেলানো হবে, বাক্যে কোনো নামই নেই। এ বাছাই আল্লাহর। আমলের পুরো খবর একমাত্র তিনিই জানেন, আর সে বাছাই এখনো হয়নি।"
+          },
+          {
+            "en": "What is left to the reader is his own company and his own habits. 'Umar's two men are joined by a deed, and a deed done daily is easy to stop noticing. It can be asked about while there is time: what do I do most, who else lives by it, and would I be content to be found among them? Whoever gave me a habit matters as well, and so does whoever is learning mine; the article on 25:29 has the hadith on what a companion leaves on a person. A habit can still be changed today, and with it the people it joins us to.",
+            "bn": "পাঠকের হাতে থাকে শুধু নিজের সঙ্গ আর নিজের অভ্যাস। উমর (রাঃ)-এর ওই দুই ব্যক্তিকে মিলিয়েছে একটা আমল। রোজ যা করা হয়, একসময় তা আর চোখে পড়ে না। সময় থাকতে নিজেকে জিজ্ঞেস করা যায়: আমি সবচেয়ে বেশি কী করি? আর কারা এভাবে চলে? তাদের মাঝে আমাকে পাওয়া গেলে আমি কি খুশি হব? অভ্যাসটা কার কাছে পেয়েছি, সেটাও দেখার বিষয়। আমার কাছ থেকে কে তা শিখছে, সেটাও। সঙ্গী মানুষের গায়ে কী রেখে যায়, সে হাদীস আছে ২৫:২৯-এর প্রবন্ধে। অভ্যাস আজও বদলানো যায়। আর অভ্যাস বদলালে বদলে যায় সেই মানুষেরাও, যাদের সঙ্গে তা আমাদের মেলায়।"
+          }
+        ]
+      }
+    ]
+  },
   "81:8": {
     "sections": [
       {

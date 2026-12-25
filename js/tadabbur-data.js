@@ -67067,6 +67067,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah joins believing families without taking anything from anyone; walk in faith yourself, pray for those you love, and leave to Him what only He knows.",
     "lessonBn": "আল্লাহ কারও ভাগ না কমিয়েই মুমিন পরিবারকে এক করেন। আপনি নিজে ঈমানের পথে চলুন, প্রিয়জনদের জন্য দোয়া করুন, আর যা কেবল তিনিই জানেন তা তাঁর হাতেই ছেড়ে দিন।"
+  },
+  "81:7": {
+    "reflectionEn": "Six clauses have undone the sky, the mountains and the seas. The seventh comes to people: and when the souls are paired. It does not say with whom. Some of the earliest believers heard in it each person set beside those who lived as he lived; others heard the soul sent back to its own body. The first hearing stays with me. Two people may never have met, may share no family, no street and no language, and still be joined, because day after day they did the same thing. It is not for me to guess who will stand with whom. But I can look at what I repeat. A habit is also a company I am joining. Which one did I join today?",
+    "reflectionBn": "ছয়টি বাক্যে আকাশ, পাহাড় আর সাগর ওলটপালট হয়ে গেছে। সপ্তমটি আসে মানুষের কাছে: আর যখন প্রাণগুলোকে জোড়া মেলানো হবে। কার সঙ্গে, আয়াত তা বলে না। প্রথম যুগের কেউ কেউ এতে শুনেছেন, যে যেমন জীবন কাটিয়েছে তাকে তেমন মানুষদের পাশেই দাঁড় করানো হবে। অন্যরা শুনেছেন, রূহ ফিরে যাবে নিজের দেহে। প্রথম কথাটা আমার মনে গেঁথে থাকে। দুজন মানুষের হয়তো কোনোদিন দেখাই হয়নি। পরিবার আলাদা, পাড়া আলাদা, ভাষাও আলাদা। তবু তারা এক জায়গায় মিলবে, কারণ দিনের পর দিন তারা একই কাজ করে গেছে। কে কার পাশে দাঁড়াবে, তা আন্দাজ করা আমার কাজ নয়। তবে আমি বারবার কী করি, সেটা তো দেখতে পারি। অভ্যাসও এক রকম দল, যেখানে আমি নাম লেখাচ্ছি। আজ আমি কোন দলে নাম লেখালাম?",
+    "pointsEn": [
+      "Which act have I repeated most this month, and would I be glad to be known by it on that Day?",
+      "If someone I have never met lives by the same habit as mine, would I be pleased or ashamed to be placed beside them?",
+      "Whom have I been following without asking where they lead, and who may be following me?",
+      "Which good deed do I want to share with the people I love on that Day, and have we begun it together?",
+      "If this soul is to be given back to this body, how am I treating them both now?"
+    ],
+    "pointsBn": [
+      "এ মাসে কোন কাজটা আমি সবচেয়ে বেশি বার করেছি? সেদিন ওই কাজের পরিচয়ে পরিচিত হতে কি আমার ভালো লাগবে?",
+      "যাকে কোনোদিন দেখিনি, তার অভ্যাস যদি হুবহু আমার মতো হয়, তার পাশে দাঁড়াতে আমি খুশি হব, নাকি লজ্জা পাব?",
+      "কার পেছনে চলছি, অথচ সে কোথায় নিয়ে যাচ্ছে কখনো জিজ্ঞেস করিনি? আর আমার পেছনেই বা কে চলছে?",
+      "প্রিয় মানুষদের সঙ্গে সেদিন কোন নেক আমলটা ভাগ করে নিতে চাই? সেটা কি আমরা একসঙ্গে শুরু করেছি?",
+      "এই রূহ যদি এই দেহেই ফিরিয়ে দেওয়া হয়, তাহলে আজ দুটোর সঙ্গে আমি কেমন আচরণ করছি?"
+    ],
+    "lessonEn": "What you do again and again may already be choosing your company for that Day. Keep to deeds you would gladly be joined by, and leave the pairing of others to Allah.",
+    "lessonBn": "যে কাজ আপনি বারবার করেন, তা হয়তো এখনই ঠিক করে দিচ্ছে সেদিন আপনার সঙ্গী কারা হবে। তাই এমন আমল ধরে রাখুন যার টানে কারও সঙ্গে মিলতে আপনার ভালো লাগবে, আর অন্যদের জোড়া মেলানোর ভার আল্লাহর হাতেই ছেড়ে দিন।"
   }
 };
 
