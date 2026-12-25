@@ -61593,6 +61593,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a duty keeps being put off, name the person you are afraid of; then remember that Allah has more right to be feared, and that nobody can harm you without His leave.",
     "lessonBn": "কোনো দায়িত্ব বারবার পিছিয়ে গেলে নিজেকে বলুন, আসলে কাকে ভয় পাচ্ছেন। তারপর মনে রাখুন, আল্লাহকেই বেশি ভয় করা উচিত, আর তাঁর অনুমতি ছাড়া কেউ আপনার ক্ষতি করতে পারে না।"
+  },
+  "7:158": {
+    "reflectionEn": "In the verse before, he was being described. Now he is told to say it himself, and to say it to everyone: I am the Messenger of Allah to you all. Not to one people, and not to one age, so I am inside that sentence too. Before anything is asked of me, I am told who sent him: the One who owns the heavens and the earth, besides whom there is no god, who gives life and causes death. Then come two requests, believe and follow. Between them sits a quiet detail: this Prophet ﷺ himself believes in Allah and His words. He calls me only to what he already lives. Do I live what I say I believe, or does my following stop at my tongue?",
+    "reflectionBn": "আগের আয়াতে তাঁর পরিচয় দেওয়া হচ্ছিল। এবার তাঁকে বলা হলো নিজের মুখে বলতে, আর বলতে সবাইকে: আমি তোমাদের সবার কাছে আল্লাহর রাসূল। শুধু এক জাতির কাছে নয়, শুধু এক যুগের কাছেও নয়। এ বাক্যের ভেতরে তাই আমিও আছি। আমার কাছে কিছু চাওয়ার আগেই জানিয়ে দেওয়া হলো কে তাঁকে পাঠিয়েছেন: আসমান ও জমিনের রাজত্ব যাঁর, যিনি ছাড়া কোনো ইলাহ নেই, যিনি জীবন দেন ও মৃত্যু দেন। তারপর আসে দুটি আহ্বান, ঈমান আনো আর অনুসরণ করো। মাঝখানে চুপচাপ একটা কথা রয়ে গেছে: এই নবী ﷺ নিজেও আল্লাহ ও তাঁর বাণীগুলোর উপর ঈমান রাখেন। তিনি আমাকে ডাকেন এমন কিছুর দিকেই, যা তিনি নিজে মেনে চলেন। আমি যা বিশ্বাস করি বলে দাবি করি, তা কি আমার জীবনে আছে? নাকি আমার অনুসরণ মুখ পর্যন্ত এসেই থেমে যায়?",
+    "pointsEn": [
+      "Which teaching of the Prophet ﷺ have I been hearing as if it were meant for somebody else?",
+      "I say that I believe. What did I do today that only makes sense because I follow him?",
+      "When I ask something of my family, have they already seen me doing it?",
+      "If I kept in mind that the One who gave me life will also end it, which decision would I make differently this week?",
+      "Is there a person or a people I have quietly decided this message is not for?"
+    ],
+    "pointsBn": [
+      "নবী ﷺ-এর কোন শিক্ষাটা আমি এতদিন এমনভাবে শুনেছি, যেন তা অন্য কারও জন্য?",
+      "আমি বলি, আমি ঈমান এনেছি। আজ এমন কী করেছি, যার একমাত্র কারণ আমি তাঁর অনুসরণ করি?",
+      "পরিবারের কাছে যখন কিছু চাই, তারা কি আগে আমাকেই তা করতে দেখেছে?",
+      "যিনি জীবন দিয়েছেন, তিনিই একদিন তা নিয়ে নেবেন, এ কথা মনে থাকলে এ সপ্তাহে কোন সিদ্ধান্তটা অন্যভাবে নিতাম?",
+      "এমন কোনো মানুষ বা জাতি কি আছে, যাদের ব্যাপারে আমি মনে মনে ঠিক করে রেখেছি যে এ বার্তা তাদের জন্য নয়?"
+    ],
+    "lessonEn": "The Messenger ﷺ was sent to all people, and so to you: believe in the One who sent him, and let that belief show in the way you follow him.",
+    "lessonBn": "রাসূল ﷺ সব মানুষের কাছে প্রেরিত, তাই আপনার কাছেও। যিনি তাঁকে পাঠিয়েছেন তাঁর উপর ঈমান আনুন, আর সেই ঈমান যেন তাঁর অনুসরণে দেখা যায়।"
   }
 };
 

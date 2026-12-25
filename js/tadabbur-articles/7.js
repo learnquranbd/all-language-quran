@@ -14671,6 +14671,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:158": {
+    "sections": [
+      {
+        "h": {
+          "en": "Now He Says It Himself",
+          "bn": "এবার তিনি নিজেই বলেন"
+        },
+        "p": [
+          {
+            "en": "The two verses before this one led up to him. In 7:156 and 7:157 mercy is written for those who follow the Messenger, the unlettered prophet whom they find written with them in the Torah and the Gospel. Then comes one command, qul, say, and the one described begins to speak: O mankind, I am the Messenger of Allah to you all. As-Sa'di explains: the people of the Torah among the Children of Israel had just been called to follow him, and someone might imagine the ruling was limited to them. So the next words make it general.",
+            "bn": "আগের দুই আয়াত তাঁর দিকেই এগোচ্ছিল। ৭:১৫৬ ও ৭:১৫৭ আয়াতে রহমত লেখা হয়েছে তাদের জন্য, যারা রাসূলের অনুসরণ করে, সেই উম্মী নবীর, যাঁকে তারা নিজেদের কাছে তাওরাত ও ইনজীলে লিখিত পায়। তারপর আসে একটি আদেশ, কুল, বলুন। এতক্ষণ যাঁর বর্ণনা চলছিল, এবার তিনিই কথা বলেন: হে মানুষ, আমি তোমাদের সবার কাছে আল্লাহর রাসূল। মোড়টা কেন এল, সা'দী তা বুঝিয়ে দেন। বনী ইসরাঈলের তাওরাতের অনুসারীদের সবেমাত্র তাঁর অনুসরণে ডাকা হয়েছে। কেউ ভাবতে পারত, হুকুমটা বুঝি শুধু তাদের জন্য। তাই পরের কথাটি তা সবার জন্য করে দেয়।"
+          },
+          {
+            "en": "Al-Qurtubi hears another turn in the same place, from being announced to announcing. It has been mentioned, he says, that Musa (AS) and 'Isa (AS) gave good news of him; then Allah commanded him to say it himself: I am the Messenger of Allah to you all. From here the claim is in his own mouth, and it is there because he was ordered to make it. The sentence that presents him to the world begins with a command given to him.",
+            "bn": "কুরতুবী একই জায়গায় আরেকটা মোড় দেখান: এতদিন অন্যরা তাঁর খবর দিয়েছেন, এবার খবর দেবেন তিনি নিজে। তাঁর কথায়, আগে উল্লেখ হয়েছে যে মূসা (আঃ) তাঁর সুসংবাদ দিয়েছেন, ঈসা (আঃ)-ও দিয়েছেন। তারপর আল্লাহ তাঁকে আদেশ করলেন নিজের মুখে বলতে: আমি তোমাদের সবার কাছে আল্লাহর রাসূল। এখান থেকে দাবিটা তাঁর নিজের মুখে, আর তা এসেছে আদেশ পেয়ে। যে বাক্য তাঁকে দুনিয়ার সামনে দাঁড় করায়, তার শুরুটাই তাঁকে দেওয়া এক আদেশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To You All, Leaving Out None",
+          "bn": "সবার কাছে, কেউ বাদ নয়"
+        },
+        "p": [
+          {
+            "en": "Jami'an, all of you. At-Tabari fills it out in the Prophet's own voice: not to some of you and leaving others, as messengers before me were sent to some people and not to others; my message is not for part of you but for all of you. Ibn Kathir calls it an address to the red and the black, the Arab and the non-Arab, and as-Sa'di adds the People of the Book and everyone else. Ma'arif al-Qur'an stretches it through time, to all who come until the Day of Judgement, and so counts him the last of the prophets.",
+            "bn": "জামীআন, তোমরা সবাই। তাবারী কথাটা নবী ﷺ-এর জবানিতেই খুলে বলেন: আমি তোমাদের কারও কাছে প্রেরিত আর কারও কাছে নই, এমন নয়। আমার আগের রাসূলেরা প্রেরিত হয়েছেন কিছু মানুষের কাছে, অন্যদের কাছে নয়। আমার বার্তা তোমাদের একাংশের জন্য নয়, সবার জন্য। ইবন কাসীর বলেন, এ ডাক লাল ও কালো, আরব ও অনারব সবার প্রতি। সা'দী যোগ করেন আহলে কিতাব ও বাকি সবাইকে। মাআরিফুল কুরআন একে সময়ের দিকেও বাড়িয়ে দেয়: কিয়ামত পর্যন্ত যারা আসবে, সবার জন্য। সেই হিসেবে তিনিই শেষ নবী।"
+          },
+          {
+            "en": "The breadth itself is told elsewhere: 34:28, 25:1, 25:51, 21:107 and 6:19 each take it up from their own side. Al-Bukhari (335) records from Jabir ibn 'Abdullah (RA) five things given to no one before the Prophet ﷺ, one of them that he was sent to all mankind. Its wording is in the reflection on 12:2, and 34:28 takes it up too. It is a general narration, not the cause of this verse's revelation.",
+            "bn": "এই ব্যাপ্তির কথা অন্য জায়গায় বলা হয়েছে। ৩৪:২৮, ২৫:১, ২৫:৫১, ২১:১০৭ ও ৬:১৯ আয়াত প্রতিটি নিজের দিক থেকে তা তুলে ধরে। বুখারী (৩৩৫) জাবির ইবন আবদুল্লাহ (রাঃ) থেকে পাঁচটি জিনিসের কথা বর্ণনা করেন, যা নবী ﷺ-এর আগে কাউকে দেওয়া হয়নি। তার একটি হলো, তাঁকে সব মানুষের কাছে পাঠানো হয়েছে। হাদিসের ভাষ্য আছে ১২:২ আয়াতের আলোচনায়, আর ৩৪:২৮ আয়াতের আলোচনাতেও প্রসঙ্গটা এসেছে। বর্ণনাটি সাধারণ, এ আয়াত নাযিলের কারণ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer in One Word",
+          "bn": "এক শব্দে আবু বকরের জবাব"
+        },
+        "p": [
+          {
+            "en": "One hadith carries this verse's own words, and Ibn Kathir notes that al-Bukhari brought it on this verse. Al-Bukhari (4640) records it from Abu ad-Darda' (RA). In it the Prophet ﷺ recalls telling the people that he was the Messenger of Allah to them all. He was met with denial, while Abu Bakr (RA) answered that he had spoken the truth. The Prophet ﷺ calls him my companion, and recalls that answer to his credit. The narration is longer; only the part that carries this verse is told here.",
+            "bn": "একটি হাদিসে এ আয়াতের কথাগুলোই আছে, আর ইবন কাসীর জানান, বুখারী তা এনেছেন এ আয়াতের তাফসীরে। বুখারী (৪৬৪০) এটি বর্ণনা করেন আবুদ দারদা (রাঃ) থেকে। তাতে নবী ﷺ স্মরণ করেন, তিনি মানুষকে বলেছিলেন যে তিনি তাদের সবার কাছে আল্লাহর রাসূল। জবাবে এসেছিল অস্বীকার, আর আবু বকর (রাঃ) বলেছিলেন, তিনি সত্য বলেছেন। নবী ﷺ তাঁকে বলেন আমার সাথী, আর সেই জবাবকে তাঁর কৃতিত্ব হিসেবে মনে করেন। বর্ণনাটি আরও দীর্ঘ। এখানে বলা হলো শুধু সেই অংশ, যাতে এ আয়াতের কথা আছে।"
+          },
+          {
+            "en": "That answer is worth setting beside the verse. Where the verse says believe in Allah and His Messenger, at-Tabari and the Muyassar both explain believe with the verb saddiqu, affirm as true. Abu Bakr's (RA) word in the hadith is sadaqta, you have spoken the truth, from the same root. What the verse asks of all people, he said in a single word. None of the commentaries read here gives an occasion of revelation for this verse, and this hadith does not say that the verse came down then.",
+            "bn": "এই জবাবটি আয়াতের পাশে রেখে দেখার মতো। আয়াত বলে, আল্লাহ ও তাঁর রাসূলের উপর ঈমান আনো। তাবারী ও মুয়াসসার দুই তাফসীরেই 'ঈমান আনো' কথাটি বোঝানো হয়েছে সাদ্দিকূ ক্রিয়া দিয়ে, অর্থাৎ সত্য বলে মানো। হাদিসে আবু বকর (রাঃ)-এর শব্দটি সাদাকতা, আপনি সত্য বলেছেন। দুটি শব্দ একই ধাতু থেকে। আয়াত সব মানুষের কাছে যা চায়, তিনি তা বলেছিলেন এক শব্দে। এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের শানে নুযূল উল্লেখ করে না, আর এ হাদিসও বলে না যে আয়াতটি তখন নাযিল হয়েছিল।"
+          },
+          {
+            "en": "The verse keeps an order for everyone who hears it. Ibn Kathir points it out: people are first told that he is Allah's Messenger to them, then commanded to follow him and believe in him. At-Tabari adds what he was sent to do, to call to Allah's oneness and to obedience to Him. So people are told who is speaking, who sent him and what he calls to, and then they are asked. Abu Bakr (RA) heard the claim and affirmed it. A reader today has the same sentence in front of them, and the same answer to give.",
+            "bn": "যে-ই শোনে, তার জন্য আয়াতটি একটি ক্রম মেনে চলে। ইবন কাসীর তা দেখিয়ে দেন: আগে মানুষকে জানানো হলো যে তিনি তাদের কাছে আল্লাহর রাসূল, তারপর আদেশ করা হলো তাঁর অনুসরণ করতে ও তাঁর উপর ঈমান আনতে। তাবারী যোগ করেন তাঁকে কেন পাঠানো হয়েছে: আল্লাহর একত্ব ও আনুগত্যের দিকে ডাকতে। মানুষকে তাই আগে বলা হয় কে কথা বলছেন, কে তাঁকে পাঠিয়েছেন আর তিনি কীসের দিকে ডাকছেন, তারপর তাদের কাছে চাওয়া হয়। আবু বকর (রাঃ) দাবিটা শুনেছিলেন, আর সত্য বলে মেনে নিয়েছিলেন। আজকের পাঠকের সামনেও সেই একই বাক্য, আর দেওয়ার মতো সেই একই জবাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Stands Behind the Message",
+          "bn": "বার্তার পেছনে কে আছেন"
+        },
+        "p": [
+          {
+            "en": "The sentence goes on to describe the Sender. At-Tabari notes that alladhi, who, belongs to the name Allah, so the sense runs: I am the Messenger of Allah, who has the dominion of the heavens and the earth, to you. Dominion, he says, is authority over the heavens, the earth and what is in them, and the managing and directing of it all. Ibn Kathir puts it in the Prophet's voice: He who sent me is the Creator, Lord and King of everything; in His hand are rule, giving life and causing death.",
+            "bn": "বাক্যটা 'আল্লাহর রাসূল' বলেই থামে না। যিনি পাঠিয়েছেন, তাঁর পরিচয়ও দেয়। তাবারী বলেন, আল্লাযী, অর্থাৎ যিনি, কথাটি আল্লাহ নামের সঙ্গে যুক্ত। অর্থ তাই দাঁড়ায়: আমি তোমাদের কাছে সেই আল্লাহর রাসূল, আসমান ও জমিনের রাজত্ব যাঁর। তাঁর ব্যাখ্যায় রাজত্ব মানে আসমান, জমিন আর এ দুয়ের ভেতরের সব কিছুর উপর কর্তৃত্ব, আর সেসবের পরিচালনা ও নিয়ন্ত্রণ। ইবন কাসীর কথাটা নবী ﷺ-এর মুখে এভাবে সাজান: যিনি আমাকে পাঠিয়েছেন, তিনি সব কিছুর স্রষ্টা, রব ও মালিক। রাজত্ব, জীবন দেওয়া আর মৃত্যু দেওয়া তাঁরই হাতে।"
+          },
+          {
+            "en": "As-Sa'di shows that dominion at work. Allah governs the heavens and the earth by two kinds of ruling: His decrees in creation, and His rulings in religion. Among the second is this, that He sent you a great messenger, who calls you to Allah and to the home of His honour, and warns you of whatever would keep you far from both. Sending a messenger is then itself an act of the King. A letter takes its weight from its sender, and this one comes from the owner of the ground its readers stand on.",
+            "bn": "সা'দী দেখান, এই রাজত্ব কীভাবে চলে। আল্লাহ আসমান ও জমিন চালান দুই রকম হুকুমে: একটি সৃষ্টিজগতে তাঁর ফয়সালা, অন্যটি দ্বীনের বিধান। দ্বিতীয়টিরই অংশ হলো, তিনি তোমাদের কাছে এক মহান রাসূল পাঠিয়েছেন। তিনি ডাকেন আল্লাহর দিকে আর তাঁর সম্মানের ঘরের দিকে, আর সাবধান করেন এমন সব কিছু থেকে, যা এ দুয়ের কাছ থেকে দূরে সরিয়ে দেয়। রাসূল পাঠানো তাহলে নিজেই বাদশাহর এক কাজ। চিঠির ওজন বোঝা যায় কে পাঠিয়েছেন তা দিয়ে। আর এ চিঠি এসেছে তাঁর কাছ থেকে, পাঠকের পায়ের নিচের মাটিটুকুও যাঁর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Death as a Bridge",
+          "bn": "মৃত্যু যেখানে সেতু"
+        },
+        "p": [
+          {
+            "en": "Next comes the reason worship is His alone. Godhood and worship, at-Tabari says, befit none of the rivals and idols set beside Him, only Him who has authority over everything, who can bring into being whatever He wills and give it life, and end it when He wills its death. The Muyassar adds raising it again. As-Sa'di reads the phrase as no one rightly worshipped except Allah alone, and joins a point to it: His worship is not known except by way of His messengers. So the creed itself leaves a person needing the Messenger who is speaking.",
+            "bn": "এবার আসে ইবাদত শুধু তাঁরই হওয়ার কারণ। তাবারী বলেন, উপাস্য হওয়া আর ইবাদত পাওয়া তাঁর পাশে দাঁড় করানো কোনো সমকক্ষ বা মূর্তিকে মানায় না। মানায় কেবল তাঁকে, সব কিছুর উপর যাঁর কর্তৃত্ব, যিনি যা চান সৃষ্টি করে জীবন দিতে পারেন, আবার চাইলে মৃত্যু দিয়ে তা শেষও করতে পারেন। মুয়াসসার যোগ করে, আবার জীবিত করে তুলতেও পারেন। সা'দী বাক্যটি বোঝান এভাবে: এক আল্লাহ ছাড়া ইবাদতের সত্যিকার হকদার কেউ নেই। সঙ্গে জুড়ে দেন, তাঁর ইবাদত কেমন, তা জানা যায় শুধু তাঁর রাসূলদের পথ ধরে। এই কালিমাই তাই মানুষকে রাসূলের মুখাপেক্ষী করে।"
+          },
+          {
+            "en": "Giving life and causing death, for as-Sa'di, belong to that same governing, and no one shares in them. Then he says what death is: Allah has made it a bridge, a crossing from which people pass over to the lasting home, and whoever believes in that home affirms the Messenger Muhammad ﷺ with certainty. Two small verbs, yuhyi and yumit, bring the claim close. The One who sent this message gave me the breath I hear it with, and He will end it. The Messenger speaks about what lies past that end.",
+            "bn": "জীবন দেওয়া ও মৃত্যু দেওয়া, সা'দীর ভাষায়, সেই একই পরিচালনার অংশ, তাতে কারও অংশীদারি নেই। তারপর তিনি বলেন মৃত্যু আসলে কী। আল্লাহ মৃত্যুকে বানিয়েছেন সেতু, পার হওয়ার পথ, যা দিয়ে মানুষ চিরস্থায়ী ঘরে পৌঁছায়। সেই ঘরে যে বিশ্বাস করে, সে নিশ্চিতভাবেই রাসূল মুহাম্মাদ ﷺ-কে সত্য বলে মানে। ইউহয়ী আর ইউমীত, ছোট দুটি ক্রিয়া, দাবিটাকে একেবারে কাছে এনে দেয়। যে নিঃশ্বাসে আমি এ বার্তা শুনছি, তা তাঁরই দেওয়া, আর একদিন তিনিই তা থামিয়ে দেবেন। রাসূল কথা বলছেন সেই শেষের ওপারে যা আছে, তা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Words, Read Four Ways",
+          "bn": "তাঁর কালিমাত: চার রকম ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "The Prophet ﷺ is described as believing in Allah wa kalimatihi, and His words. Which words? At-Tabari records two answers. Qatada said His verses, and al-Baghawi gives that as his own reading: His verses, and they are the Qur'an. Mujahid and as-Suddi said 'Isa the son of Maryam (AS), which al-Baghawi relays too. The Qur'an does call 'Isa (AS) a word from Allah at 3:45 and His word at 4:171, and the reflections there explain in what sense.",
+            "bn": "নবী ﷺ-এর পরিচয়ে বলা হলো, তিনি ঈমান রাখেন আল্লাহর উপর ওয়া কালিমাতিহী, আর তাঁর বাণীগুলোর উপর। কোন বাণী? তাবারী দুটি জবাব লিপিবদ্ধ করেন। কাতাদা বলেন, তাঁর আয়াতসমূহ। বাগাভী এটিকেই নিজের ব্যাখ্যা হিসেবে আনেন: তাঁর আয়াত, আর তা হলো কুরআন। মুজাহিদ ও সুদ্দী বলেন, উদ্দেশ্য ঈসা ইবন মারইয়াম (আঃ)। বাগাভীও এ মত তুলে ধরেন। কুরআন ৩:৪৫ আয়াতে ঈসা (আঃ)-কে আল্লাহর পক্ষ থেকে এক কালিমা বলেছে, ৪:১৭১ আয়াতে বলেছে তাঁর কালিমা। কোন অর্থে, তা সেখানকার আলোচনায় আছে।"
+          },
+          {
+            "en": "Others look to the revealed books. For al-Qurtubi, the words of Allah are His books, the Torah, the Gospel and the Qur'an. The Muyassar has what was sent down to him from his Lord and what was sent down to the prophets before him, and Ma'arif al-Qur'an agrees. Ibn Kathir names only what was sent down to him from his Lord. The wider reading ties back to 7:157: the Messenger found written in the Torah and the Gospel is himself a believer in the Torah and the Gospel that Allah sent down.",
+            "bn": "অন্যরা তাকান নাযিল হওয়া কিতাবগুলোর দিকে। কুরতুবীর কাছে আল্লাহর কালিমাত হলো তাঁর কিতাবসমূহ: তাওরাত, ইনজীল ও কুরআন। মুয়াসসার বলে, রবের কাছ থেকে তাঁর উপর যা নাযিল হয়েছে আর তাঁর আগের নবীদের উপর যা নাযিল হয়েছে। মাআরিফুল কুরআনও এ কথায় একমত। ইবন কাসীর বলেন শুধু সেটুকু, যা রবের কাছ থেকে তাঁর উপর নাযিল হয়েছে। প্রশস্ত ব্যাখ্যাটি ৭:১৫৭ আয়াতের সঙ্গে জুড়ে যায়। যে রাসূলকে তাওরাত ও ইনজীলে লিখিত পাওয়া যায়, তিনি নিজেও ঈমান রাখেন সেই তাওরাত ও ইনজীলের উপর, যা আল্লাহ নাযিল করেছিলেন।"
+          },
+          {
+            "en": "At-Tabari then chooses. The right view, he says, is that Allah commanded His servants to affirm the prophethood of the unlettered Prophet who believes in Allah and His words, and in telling of that belief He did not single out some words over others; He spoke of them all. So the statement must be left general, for the Messenger of Allah ﷺ believed in all the words of Allah. Left general, the phrase has room for each answer above: the verses recited to him, the earlier books, and 'Isa (AS), who is called a word from Allah.",
+            "bn": "এরপর তাবারী নিজের মত দেন। তাঁর কাছে সঠিক কথা হলো, আল্লাহ বান্দাদের আদেশ করেছেন সেই উম্মী নবীর নবুওয়াত মানতে, যিনি আল্লাহ ও তাঁর বাণীগুলোর উপর ঈমান রাখেন। এই ঈমানের খবর দিতে গিয়ে আল্লাহ কিছু বাণীকে আলাদা করে নেননি, বলেছেন সব বাণীর কথা। কথাটা তাই ব্যাপক রাখতে হবে, কারণ রাসূলুল্লাহ ﷺ আল্লাহর সব বাণীর উপরই ঈমান রাখতেন। ব্যাপক রাখলে উপরের প্রতিটি জবাবের জায়গা হয়ে যায়: তাঁর উপর নাযিল হওয়া আয়াত, আগের কিতাবগুলো, আর ঈসা (আঃ), যাঁকে আল্লাহর পক্ষ থেকে কালিমা বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Believes What He Calls To",
+          "bn": "যেদিকে ডাকেন, নিজেও সেখানে"
+        },
+        "p": [
+          {
+            "en": "The word Messenger is followed by three descriptions: the prophet, the unlettered, and the believer in Allah and His words. The unlettered is explained at 7:157; Ibn Kathir adds here that he is the prophet promised to you in the earlier books. The third belongs to this verse. Ibn Kathir reads it: his deeds confirm his speech, and he believes in what was sent down to him from his Lord. As-Sa'di has: believe in this Messenger, upright in his beliefs and his deeds.",
+            "bn": "রাসূল শব্দটির পরে তিনটি পরিচয় আসে: নবী, উম্মী, আর যিনি আল্লাহ ও তাঁর বাণীগুলোর উপর ঈমান রাখেন। উম্মী শব্দের ব্যাখ্যা আছে ৭:১৫৭ আয়াতের আলোচনায়। ইবন কাসীর এখানে যোগ করেন, ইনি সেই নবী, আগের কিতাবগুলোতে যাঁর প্রতিশ্রুতি তোমাদের দেওয়া হয়েছিল। তৃতীয় পরিচয়টি এ আয়াতের নিজের। ইবন কাসীর তা পড়েন এভাবে: তাঁর কাজ তাঁর কথাকে সত্য প্রমাণ করে, আর রবের কাছ থেকে তাঁর উপর যা নাযিল হয়েছে, তিনি তাতে ঈমান রাখেন। সা'দী বলেন, এই রাসূলের উপর ঈমান আনো, যিনি আকীদায় ও আমলে সোজা পথে অটল।"
+          },
+          {
+            "en": "People are told aminu billahi, believe in Allah, and the one calling them yu'minu billahi, believes in Allah. He asks for nothing he is not already doing. Many voices ask for patience or honesty from a safe distance; this verse sets its Messenger ﷺ inside his own message, under the same Lord as his listeners. Whoever teaches, parents or leads has a measure here: am I living what I ask of others?",
+            "bn": "মানুষকে বলা হচ্ছে আমিনূ বিল্লাহ, আল্লাহর উপর ঈমান আনো। আর যিনি ডাকছেন তিনি ইউ'মিনু বিল্লাহ, আল্লাহর উপর ঈমান রাখেন। তিনি এমন কিছু চাইছেন না, যা নিজে করছেন না। নিরাপদ দূরত্বে দাঁড়িয়ে অনেকেই অন্যের কাছে সবর আর সততা চায়। এ আয়াত তার রাসূল ﷺ-কে রাখে তাঁর নিজের বার্তার ভেতরেই, শ্রোতাদের মতো একই রবের অধীনে। যিনি পড়ান, সন্তান মানুষ করেন কিংবা নেতৃত্ব দেন, তাঁর জন্য এখানে একটা মাপকাঠি আছে: অন্যের কাছে যা চাইছি, আমি নিজে কি তা মেনে চলছি?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Believe, and Then Follow",
+          "bn": "ঈমানের পর অনুসরণ"
+        },
+        "p": [
+          {
+            "en": "Two commands close the verse: believe, and follow him. The first, for at-Tabari, is to affirm the signs of Allah, acknowledge that He is one and that worship is His, and affirm that Muhammad ﷺ is sent to His creation. As-Sa'di calls it faith in the heart that takes in the deeds of heart and limb. Ma'arif al-Qur'an notices that a second command follows the first: belief alone, or saying the words, is not enough. It relays al-Junayd's remark that every path to Allah is closed except the one the Prophet ﷺ laid out.",
+            "bn": "আয়াত শেষ হয় দুটি আদেশে: ঈমান আনো, আর তাঁর অনুসরণ করো। প্রথমটি, তাবারীর ব্যাখ্যায়, আল্লাহর আয়াতগুলোকে সত্য বলে মানা, তিনি এক এবং ইবাদত তাঁরই, তা স্বীকার করা, আর মুহাম্মাদ ﷺ যে আল্লাহর সৃষ্টির কাছে প্রেরিত, তা সত্য বলে মানা। সা'দীর ভাষায়, এ হলো অন্তরের এমন ঈমান, যার ভেতরে অন্তর ও অঙ্গের আমলও আছে। মাআরিফুল কুরআন লক্ষ করে, প্রথমটির পরেই দ্বিতীয় আদেশ এসেছে। তার মানে শুধু বিশ্বাস, বা শুধু মুখে বলা, যথেষ্ট নয়। জুনাইদের একটি কথাও এ তাফসীর আনে: আল্লাহর দিকে যাওয়ার সব পথ বন্ধ, নবী ﷺ-এর দেখানো পথ ছাড়া।"
+          },
+          {
+            "en": "Wattabi'uhu: take his road and walk in his footsteps, says Ibn Kathir. At-Tabari has: be guided by him, and act on the obedience to Allah that he commands. In 7:157 those who follow him were praised; here everyone is asked to. The fruit is la'allakum tahtadun, that you may be guided: so that you reach the truth by following him, says at-Tabari. As-Sa'di extends it to your good in religion and in this world.",
+            "bn": "ওয়াত্তাবিঊহু: তাঁর পথে চলো, তাঁর পায়ের ছাপ ধরে এগোও, বলেন ইবন কাসীর। তাবারী বলেন, তাঁর মাধ্যমে হেদায়েত নাও, আর আল্লাহর আনুগত্যের যে আদেশ তিনি দেন তা পালন করো। ৭:১৫৭ আয়াতে তাঁর অনুসারীদের প্রশংসা ছিল, এখানে অনুসরণ চাওয়া হলো সবার কাছে। ফল হলো লাআল্লাকুম তাহতাদূন, যাতে তোমরা হেদায়েত পাও। তাবারীর কথায়, যাতে তাঁর অনুসরণ করে তোমরা হকের নাগাল পাও। সা'দী একে দ্বীন ও দুনিয়া দুয়ের কল্যাণ পর্যন্ত বাড়িয়ে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Addressed, Not Sorted",
+          "bn": "ডাকা হয়েছে, বাছাই করা হয়নি"
+        },
+        "p": [
+          {
+            "en": "A call this wide can be misused, so it should be said plainly. The verse describes a Messenger ﷺ told to present himself to all people, and people told to believe and follow. It licenses nothing against any living person or community, and it sorts no one alive into saved and lost. As-Sa'di names the People of the Book here as people included in the address, alongside everyone else. The next verse, 7:159, speaks of a community among the people of Musa (AS) that guides by the truth.",
+            "bn": "এত প্রশস্ত ডাকেরও অপব্যবহার হতে পারে, তাই কথাটা সোজাসুজি বলা দরকার। আয়াতের বর্ণনা এটুকু: এক রাসূল ﷺ-কে বলা হলো সব মানুষের সামনে নিজের পরিচয় দিতে, আর মানুষকে বলা হলো ঈমান আনতে ও অনুসরণ করতে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। আজকের কাউকে নাজাতপ্রাপ্ত আর ধ্বংসপ্রাপ্ত দলে ভাগও করে দেয় না। সা'দী এখানে আহলে কিতাবের কথা বলেন এ ডাকের শ্রোতা হিসেবে, বাকি সবার সঙ্গেই। ঠিক পরের আয়াত, ৭:১৫৯, মূসা (আঃ)-এর কওমের এমন এক দলের কথা বলে, যারা সত্য দিয়ে পথ দেখায়।"
+          },
+          {
+            "en": "What remains is for the reader. If he was sent to all, he was sent to me: what have I been hearing as though it were meant for somebody else? Where, this week, could anyone see me following him? And when I know that a teaching is his, how long do I take to answer as Abu Bakr (RA) did, that he has spoken the truth?",
+            "bn": "বাকিটা পাঠকের জন্য। তিনি সবার কাছে প্রেরিত হলে আমার কাছেও প্রেরিত। তাঁর কোন কথাটা আমি এতদিন এমনভাবে শুনেছি, যেন তা অন্য কারও জন্য? এ সপ্তাহে কেউ কি কোথাও দেখবে যে আমি তাঁর অনুসরণ করছি? আর যখন জানি যে কোনো শিক্ষা তাঁরই, তখন আবু বকর (রাঃ)-এর মতো বলতে আমার কতটা সময় লাগে যে তিনি সত্য বলেছেন?"
+          }
+        ]
+      }
+    ]
+  },
   "7:160": {
     "sections": [
       {
