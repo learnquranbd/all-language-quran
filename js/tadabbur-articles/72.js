@@ -735,6 +735,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "72:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "Spoken Among Themselves",
+          "bn": "নিজেদের মধ্যে বলা কথা"
+        },
+        "p": [
+          {
+            "en": "In 72:10 the jinn said what they did not know: whether evil or right guidance was intended for those on earth. Here they turn to something they do know, themselves. Wa-anna minna-s-salihuna wa-minna duna dhalik, kunna tara'iqa qidada: and among us are the righteous, and among us are others, not so; we were ways cut apart. Nine Arabic words hold two groups and one summary. The next two verses, 72:12 and 72:13, move on to Allah's power and to their faith, and have reflections of their own.",
+            "bn": "৭২:১০ আয়াতে জিনেরা বলেছিল তারা কী জানে না: পৃথিবীবাসীর জন্য অকল্যাণ চাওয়া হয়েছে, নাকি সঠিক পথ। এবার তারা আসে এমন এক বিষয়ে যা তারা জানে, নিজেদের কথায়। ওয়া আন্না মিন্নাস সালিহূনা ওয়া মিন্না দূনা যালিক, কুন্না তারাইকা কিদাদা: আমাদের মধ্যে আছে নেককার, আবার এমনও আছে যারা তেমন নয়; আমরা ছিলাম কেটে ভাগ হয়ে যাওয়া নানা পথ। আরবিতে নয়টি শব্দ, তাতে দুটি দল আর একটি সারকথা। পরের দুই আয়াত, ৭২:১২ ও ৭২:১৩, যায় আল্লাহর ক্ষমতা আর তাদের ঈমানের কথায়। সেগুলোর আলোচনা আলাদা।"
+          },
+          {
+            "en": "Al-Qurtubi opens by saying whose speech this is. It is the jinn's own, some of them saying it to others, when they called their companions to faith in Muhammad ﷺ. Ibn Kathir likewise says they were giving news of themselves. So this is a confession made in the middle of an invitation. None of the commentaries read here attaches a saying of the Prophet ﷺ to the verse, and none gives an occasion for it, so nothing is borrowed. The sentence has to be heard in its own words.",
+            "bn": "কুরতুবী শুরুতেই বলে দেন কথাটা কার। এ জিনদের নিজেদের কথা। সঙ্গীদের মুহাম্মাদ ﷺ-এর উপর ঈমান আনতে ডাকার সময় তারা একে অন্যকে এ কথা বলেছিল। ইবন কাসীরও বলেন, তারা এখানে নিজেদের খবর দিচ্ছে। তাহলে দাওয়াতের মাঝখানেই এই স্বীকারোক্তি। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জোড়ে না, নাযিলের কোনো উপলক্ষও দেয় না। তাই বাইরে থেকে কিছু ধার করা হলো না। বাক্যটিকে শুনতে হবে তার নিজের শব্দেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Righteous, and Short of That",
+          "bn": "নেককার, আর যারা তেমন নয়"
+        },
+        "p": [
+          {
+            "en": "The first group has a name, as-salihun, the righteous. At-Tabari explains them as the Muslims who act in obedience to Allah. The Muyassar calls them al-abrar al-muttaqun, the good who are mindful of Allah. At-Tabari's short phrase holds submission and practice together, so on his wording righteousness is something done, not a title worn. How many such jinn there were, or who they were, the speakers do not say. They say only that they were to be found, and found minna, among us.",
+            "bn": "প্রথম দলের একটা নাম আছে: আস-সালিহূন, নেককাররা। তাবারীর ব্যাখ্যায় তারা সেই মুসলিম, যারা আল্লাহর আনুগত্যে আমল করে। মুয়াসসার বলে আল-আবরার আল-মুত্তাকূন, সৎ ও মুত্তাকী লোকেরা। তাবারীর ছোট কথাটায় আত্মসমর্পণ আর আমল পাশাপাশি আছে। তাই নেককার হওয়া তাঁর ভাষায় করে দেখানোর জিনিস, গায়ে লাগানো উপাধি নয়। এমন জিন কতজন ছিল, কারা ছিল, বক্তারা তা বলে না। শুধু বলে, তারা ছিল, আর ছিল মিন্না, আমাদের মধ্যেই।"
+          },
+          {
+            "en": "The second group is given no name, only duna dhalik, and the commentators do not gloss it alike. For Ibn Kathir it means other than that. At-Tabari and al-Baghawi keep the word duna and only fill in what the phrase points back to: below the righteous. As-Sa'di and the Muyassar say who stands there: as-Sa'di lists the disobedient, the wicked and the disbelievers, and the Muyassar has disbelievers and the disobedient. The glosses are close, yet the picture shifts between a different kind and a lower step.",
+            "bn": "দ্বিতীয় দলের কোনো নাম নেই, আছে শুধু দূনা যালিক। তাফসীরকারেরা সবাই একভাবে এর অর্থ করেন না। ইবন কাসীরের কাছে এর অর্থ তা ছাড়া অন্য কিছু। তাবারী ও বাগাভী দূনা শব্দটি রেখেই শুধু বলে দেন যালিক কাদের দিকে ফেরে: নেককারদের নিচে। সেখানে কারা আছে, তা বলে দেন সা'দী ও মুয়াসসার। সা'দীর তালিকায় আছে ফাসিক, পাপাচারী ও কাফির; মুয়াসসারে আছে কাফির ও ফাসিক। কথাগুলো কাছাকাছি, তবু ছবিটা বদলে যায়: একবার আলাদা ধরন, আরেকবার নিচের ধাপ।"
+          },
+          {
+            "en": "The same phrase stands in 7:168, where some of a community are righteous and some are duna dhalik, and the reflection there sets out how it is read in that verse. What the two verses share is a manner of speaking. One side is named by its good; the other is only measured against it. How far below, and through which fault, the jinn leave unsaid. That observation is this page's own, not a commentator's.",
+            "bn": "একই কথা আছে ৭:১৬৮ আয়াতে। সেখানেও এক সম্প্রদায়ের কেউ নেককার, কেউ দূনা যালিক। ওই আয়াতে কথাটা কীভাবে পড়া হয়েছে, তা সেখানকার আলোচনায় আছে। দুই আয়াতের মিলটা বলার ধরনে। এক পক্ষের পরিচয় তার ভালো দিয়ে, অন্য পক্ষকে শুধু তার পাশে রেখে মাপা হয়। কতটা নিচে, কোন দোষে, জিনেরা সে কথা তোলে না। এটুকু কোনো তাফসীরকারের কথা নয়, এ লেখার নিজের লক্ষ করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Halves, Three Kinds",
+          "bn": "দুই অংশে তিন ধরনের জিন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi first paraphrases the sentence in the plainest way: before we listened to the Qur'an, among us were the righteous and among us were the disbelievers. Then he relays another reading. Duna dhalik means below the righteous in righteousness itself, and he calls this likelier, ashbah, than taking the phrase to mean faith against shirk. The second group can then include those who believe and still fall short.",
+            "bn": "কুরতুবী প্রথমে বাক্যটি সবচেয়ে সোজা কথায় খুলে বলেন: কুরআন শোনার আগে আমাদের মধ্যে নেককার ছিল, আর ছিল কাফির। তারপর তিনি আরেকটি পাঠ আনেন। দূনা যালিক মানে নেকির দিক থেকেই নেককারদের নিচে। ঈমান আর শিরকের ভাগ ধরার চেয়ে এই অর্থ তাঁর কাছে বেশি মানানসই, আশবাহ। তাহলে যারা ঈমান রাখে অথচ পিছিয়ে আছে, তারাও দ্বিতীয় দলে পড়তে পারে।"
+          },
+          {
+            "en": "He then draws the meaning together. Not all the jinn were disbelievers, he says; they differed. Some were disbelievers, some were believers who were righteous, and some were believers who were not righteous. So the two halves of the verse open out into three kinds. At-Tabari, explaining the closing words, names two: the believer and the disbeliever among us. Both counts stand in the commentaries, and the verse itself gives no number.",
+            "bn": "এরপর তিনি অর্থটা গুছিয়ে দেন। সব জিন কাফির ছিল না, তারা ছিল নানা রকম। কেউ কাফির, কেউ নেককার মুমিন, আর কেউ এমন মুমিন যে নেককার নয়। আয়াতের দুটি অংশ থেকে এভাবে তিনটি ধরন বেরিয়ে আসে। তাবারী শেষ কথাগুলোর ব্যাখ্যায় নাম নেন দুই দলের: আমাদের মধ্যকার মুমিন আর কাফির। দুই হিসাবই তাফসীরে আছে, আর আয়াত নিজে কোনো সংখ্যা বলে না।"
+          },
+          {
+            "en": "The third kind may be the hardest for a listener to pass over. If the only line runs between faith and disbelief, a believer can settle on the good side of it and stop asking. Al-Qurtubi's count does not allow that rest: in his third group faith is real, and righteousness is still missing. Nobody is told here who belongs to it, and no one is invited to guess about others. The count helps only when whoever counts turns it on himself.",
+            "bn": "তৃতীয় ধরনটাই হয়তো শ্রোতার পক্ষে এড়িয়ে যাওয়া সবচেয়ে কঠিন। দাগটা যদি শুধু ঈমান আর কুফরের মাঝখানে হয়, ঈমানদার মানুষ ভালো দিকটায় বসে নিজেকে প্রশ্ন করা থামিয়ে দিতে পারে। কুরতুবীর হিসাব সেই আরামটুকু দেয় না। তাঁর তৃতীয় দলে ঈমান সত্যি আছে, কিন্তু নেকি এখনো বাকি। কে সেই দলে, এখানে কাউকে তা বলা হয়নি, অন্যদের নিয়ে আন্দাজ করতেও ডাকা হয়নি। যে গুনছে, হিসাবটা তার নিজের দিকে ফেরালে তবেই কাজে লাগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Qur'an, or After?",
+          "bn": "কুরআন শোনার আগে, নাকি পরে?"
+        },
+        "p": [
+          {
+            "en": "The last clause is in the past: kunna, we were. Al-Qurtubi relays two views about the time meant. Some held that the jinn speak of themselves after hearing the Qur'an: we differ, believers among us and disbelievers among us. He rewords this as the righteous among us, and believers who have not reached the full measure of righteousness.",
+            "bn": "শেষ বাক্যটা অতীতের: কুন্না, আমরা ছিলাম। কোন সময়ের কথা, তা নিয়ে কুরতুবী দুটি মত আনেন। একদল বলেন, জিনেরা কুরআন শোনার পরের অবস্থা বলছে: আমরা ভিন্ন ভিন্ন, আমাদের মধ্যে মুমিনও আছে, কাফিরও আছে। কথাটা তিনি আরেকভাবেও সাজান: আমাদের মধ্যে আছে নেককার, আর আছে এমন মুমিন যারা নেকির পূর্ণতায় পৌঁছায়নি।"
+          },
+          {
+            "en": "He himself prefers the other view, that they mean the time before, and calls it better, ahsan. He gives two reasons. Among the jinn were some who had believed in Musa and 'Isa (AS); he points to their words in 46:30 about a book sent down after Musa, and takes them to show that some had faith in the Torah. And he sees no benefit in their announcing: we are now divided into believer and disbeliever. How others read those words is set out in the reflection on 46:30.",
+            "bn": "তিনি নিজে অন্য মতটি পছন্দ করেন: তারা বলছে আগের কথা। একে তিনি বলেন বেশি ভালো, আহসান। কারণ দেন দুটি। জিনদের মধ্যে এমন কেউ কেউ ছিল যারা মূসা ও ঈসা (আঃ)-এর উপর ঈমান এনেছিল। এর পক্ষে তিনি আনেন ৪৬:৩০ আয়াতে তাদের মুখের কথা, মূসার পরে নাযিল হওয়া এক কিতাবের কথা। তাঁর মতে এতে বোঝা যায়, তাদের একদল তাওরাতে ঈমান রাখত। আর আমরা এখন মুমিন ও কাফিরে বিভক্ত, এ কথা জানানোয় তিনি কোনো ফায়দা দেখেন না। ওই কথা অন্যরা কীভাবে পড়েছেন, তা আছে ৪৬:৩০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Read his way, the sentence is a memory put to work. Al-Qurtubi describes it as the jinn going to great lengths in calling those they called to faith. They do not claim that everyone before the Qur'an was lost, nor that everyone was sound. The same verb stands in 72:9, where they say what they used to do and then set it against now. No commentator here argues from that verse, but the echo sits easily beside the view he prefers.",
+            "bn": "তাঁর পাঠে বাক্যটি কাজে লাগানো এক স্মৃতি। কুরতুবীর ভাষায়, যাদের তারা ডাকছিল তাদের ঈমানের দিকে আনতে এ ছিল জিনদের প্রাণপণ চেষ্টা। কুরআনের আগে সবাই পথহারা ছিল, এমন দাবি তারা করে না। সবাই ঠিক ছিল, তা-ও বলে না। একই ক্রিয়া আছে ৭২:৯ আয়াতে। সেখানে তারা বলে আগে কী করত, তারপর তার পাশে রাখে এখনকার কথা। এখানে কোনো তাফসীরকার ওই আয়াত থেকে দলিল টানেন না, তবে তাঁর পছন্দের মতের পাশে মিলটা সহজেই বসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tara'iq, a Person's Own Way",
+          "bn": "তারাইক, যার যার চলার পথ"
+        },
+        "p": [
+          {
+            "en": "Tara'iq is the plural of tariqa. At-Tabari explains that a man's tariqa is his way and the course he holds to, and al-Qurtubi gives the same meaning. He adds that people are called tara'iq when they follow scattered courses. The jinn do not say that they were on different ways. They say kunna tara'iqa, we were ways. To our ear, and no commentator here says it, it is as if each group had become the road it kept walking.",
+            "bn": "তারাইক শব্দটি তারীকা শব্দের বহুবচন। তাবারী বলেন, মানুষের তারীকা হলো তার পথ, যে ধারা ধরে সে চলে। কুরতুবীও একই অর্থ দেন। তিনি যোগ করেন, লোকেরা নানা ধারায় ছড়িয়ে গেলে তাদের তারাইক বলা হয়। আমরা নানা পথে ছিলাম, এ কথা জিনেরা বলে না। বলে কুন্না তারাইকা, আমরা ছিলাম নানা পথ। আমাদের কানে শোনায়, যেন প্রতিটি দল যে পথে হেঁটে চলেছে, নিজেই সেই পথ হয়ে গেছে। এ কথা এখানকার কোনো তাফসীরকারের নয়।"
+          },
+          {
+            "en": "Ibn Kathir opens the word out as many differing ways and scattered opinions, so what people think is counted among the things that part them. Five verses later, in 72:16, the same word returns in the singular: at-tariqa, the way. Ibn Kathir reports two readings of which way is meant there, the path of Islam or a path of misguidance. On the first of them, a surah in which many ways were confessed comes to speak of one. Setting the two verses together is this page's own step.",
+            "bn": "ইবন কাসীর শব্দটি খুলে বলেন এভাবে: অনেক ভিন্ন ভিন্ন পথ, ছড়ানো নানা মত। মানুষকে যা আলাদা করে, তার মধ্যে চিন্তাও তাহলে পড়ে। পাঁচ আয়াত পরে, ৭২:১৬ আয়াতে, শব্দটি ফিরে আসে একবচনে: আত-তারীকা, সেই পথ। সেখানে কোন পথ বোঝানো হয়েছে, ইবন কাসীর তার দুটি পাঠ জানান: ইসলামের পথ, অথবা ভ্রষ্টতার পথ। প্রথম পাঠ ধরলে, যে সূরায় অনেক পথের স্বীকারোক্তি এসেছে, সেখানেই পরে আসে একটি পথের কথা। দুই আয়াত এভাবে মেলানো এ লেখার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strips Cut From a Hide",
+          "bn": "চামড়া থেকে কাটা ফালি"
+        },
+        "p": [
+          {
+            "en": "Qidad is the plural of qidda. Al-Baghawi defines it as a piece of a thing, from qadd, cutting, and says people are described as qidad when their conditions differ. Al-Qurtubi traces it to the cutting of straps, and adds that qidd is a strap cut from untanned hide. He cites Labid mourning his brother Arbad: “The eye did not reach all that it craved, on the night the fine horses became like strips” (our translation).",
+            "bn": "কিদাদ হলো কিদ্দা শব্দের বহুবচন। বাগাভীর সংজ্ঞায় কিদ্দা মানে কোনো জিনিসের টুকরো, এসেছে কাদ্দ থেকে, যার অর্থ কাটা। তিনি বলেন, মানুষের অবস্থা আলাদা আলাদা হয়ে গেলে বলা হয় তারা কিদাদ হয়ে গেছে। কুরতুবী শব্দটির মূল খোঁজেন চামড়ার ফিতা কাটার মধ্যে। তিনি জানান, কিদ্দ মানে কাঁচা চামড়া থেকে কাটা ফালি। ভাই আরবাদের শোকে লেখা লাবীদের একটি চরণ তিনি আনেন: “চোখ তার সব তৃষ্ণা মেটাতে পারেনি, যে রাতে ভালো জাতের ঘোড়াগুলো হয়ে গেল ফালির মতো” (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "For al-Qurtubi, then, qidad is close in meaning to tara'iq and is there to stress it. At-Tabari explains it as different sorts and kinds, and al-Baghawi relays a similar gloss, sorts, from Abu 'Ubayda. Al-Qurtubi has another line of verse, from a poet he does not name, about a day when 'Amr's horsemen turned away qidada, in scattered bands (our translation).",
+            "bn": "কুরতুবীর কাছে তাই কিদাদ অর্থে তারাইকের কাছাকাছি, এসেছে তাকেই জোর দিতে। তাবারীর ব্যাখ্যায় এর মানে আলাদা আলাদা ধরন ও জাত। বাগাভী আবু উবাইদা থেকে প্রায় একই অর্থ আনেন: নানা শ্রেণি। কুরতুবী আরেকটি চরণও দেন, কবির নাম না বলে। তাতে এমন এক দিনের কথা, যেদিন আমরের ঘোড়সওয়াররা পিঠ ফিরিয়েছিল কিদাদ হয়ে, ছত্রভঙ্গ নানা দলে (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "In the Qur'an this root is found in only one other place, the story of Yusuf (AS), where a shirt is torn, from 12:25 to 12:28. None of the commentaries read here links the two, and nothing is argued from it. It only helps the ear: the word the jinn choose for their own division belongs to the same family as the word for that torn cloth.",
+            "bn": "কুরআনে এই ধাতু আর একটি জায়গাতেই আছে: ইউসুফ (আঃ)-এর কাহিনিতে, ছেঁড়া জামার কথায়, ১২:২৫ থেকে ১২:২৮ আয়াতে। এখানে পড়া কোনো তাফসীর দুটিকে মেলায় না, এ লেখাও তা থেকে কোনো দলিল টানে না। শুধু শোনার সময় মিলটা কানে লাগে: নিজেদের বিভক্তির জন্য জিনেরা যে শব্দ বেছে নেয়, তা ওই ছেঁড়া কাপড়ের শব্দেরই পরিবারের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Group and Its Desire",
+          "bn": "যার যার মনের ঝোঁক"
+        },
+        "p": [
+          {
+            "en": "How did the early commentators explain the closing words? Several reach for one term, ahwa', desires. 'Ikrima says differing desires, and Qatada says the people were upon scattered desires, both in at-Tabari. Ibn 'Abbas (RA), also there, joins two ideas: scattered desires, the Muslim among us and the one who associates partners. Mujahid says Muslims and disbelievers. Ad-Dahhak, in al-Qurtubi, says different religions, and Sa'id ibn Jubayr, in al-Baghawi, many colours.",
+            "bn": "প্রথম যুগের মুফাসসিররা শেষ কথাগুলো কীভাবে বুঝেছেন? কয়েকজন একটি শব্দই বেছে নেন: আহওয়া, মনের ঝোঁক। তাবারীর বর্ণনায় ইকরিমা বলেন ভিন্ন ভিন্ন ঝোঁক, আর কাতাদা বলেন লোকেরা ছিল ছড়ানো নানা ঝোঁকের উপর। সেখানেই ইবন আব্বাস (রাঃ) দুটি কথা একসঙ্গে আনেন: ছড়ানো নানা ঝোঁক, আমাদের মধ্যে মুসলিমও আছে, মুশরিকও আছে। মুজাহিদ বলেন মুসলিম ও কাফির। কুরতুবীতে দাহহাক বলেন ভিন্ন ভিন্ন দ্বীন, আর বাগাভীতে সাঈদ ইবন জুবাইর বলেন নানা রং।"
+          },
+          {
+            "en": "Al-Baghawi relays from Ibn Kaysan that they were parties and groups, each with a desire of its own, like the desires of people. The jinn's division is not presented as something strange that belongs to another kind of creature; on his words it looks like ours. Al-Qurtubi's evidence, if we set it beside this, points the same way. He quotes a line about a time of strife among people, “when their desires were in pieces” (our translation), and the word there is again qidad.",
+            "bn": "বাগাভী ইবন কাইসান থেকে আনেন: তারা ছিল নানা দল ও উপদল, প্রত্যেক দলের নিজের একটা ঝোঁক, মানুষের ঝোঁকের মতোই। জিনদের বিভক্তিকে এখানে অন্য জাতের সৃষ্টির কোনো আজব ব্যাপার বলে দেখানো হয়নি, তাঁর কথায় এ দেখতে আমাদেরটার মতোই। আমরা পাশে রাখলে কুরতুবীর উদ্ধৃতিও একই দিকে যায়। মানুষের ফিতনার সময় নিয়ে এক কবির চরণ তিনি আনেন: “যখন তাদের ঝোঁকগুলো টুকরো টুকরো” (আমাদের অনুবাদ)। শব্দটি সেখানেও কিদাদ।"
+          },
+          {
+            "en": "As-Sa'di ends his comment with a phrase: each party pleased with what it has. Those are the words of 23:53 and 30:32, and the reflections there explain them. Placed here, they suggest why a division lasts. A desire pulls one person away from another, and being pleased with it keeps them apart. No one mends a cut he has come to be proud of. That last step is this page's own, not as-Sa'di's.",
+            "bn": "সা'দী তাঁর ব্যাখ্যা শেষ করেন এই কথায়: প্রত্যেক দল নিজের কাছে যা আছে তা নিয়ে খুশি। কথাগুলো ২৩:৫৩ ও ৩০:৩২ আয়াতের, ব্যাখ্যাও সেখানকার আলোচনায় আছে। এখানে বসে কথাটা ইশারা দেয়, বিভক্তি কেন টিকে থাকে। ঝোঁক একজনকে আরেকজনের কাছ থেকে সরিয়ে নেয়, আর তা নিয়ে খুশি থাকা দুজনকে আলাদাই রেখে দেয়। যে কাটা দাগ নিয়ে মানুষ গর্ব করতে শুরু করে, তা আর সে জোড়া দেয় না। শেষের কথাটুকু এ লেখার নিজের, সা'দীর নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Among Us, Said Twice",
+          "bn": "দুবার বলা, আমাদের মধ্যে"
+        },
+        "p": [
+          {
+            "en": "Minna, among us, comes twice in the verse, once for the righteous and once for the rest. The jinn do not say among them. They do not say which group the speaker stood in, do not name anyone who fell short, and offer no excuse for the split. In the setting al-Qurtubi describes, all this was said while inviting others to faith. Their invitation had room for the truth about their own side.",
+            "bn": "মিন্না, আমাদের মধ্যে, কথাটা আয়াতে আসে দুবার: একবার নেককারদের জন্য, একবার বাকিদের জন্য। জিনেরা বলে না, ওদের মধ্যে। বক্তা নিজে কোন দলে ছিল, তা জানায় না। কে পিছিয়ে ছিল, তার নাম নেয় না। বিভক্তির কোনো অজুহাতও দেয় না। কুরতুবী যে প্রেক্ষাপট বলেন, তাতে এসব বলা হচ্ছিল অন্যদের ঈমানের দিকে ডাকতে ডাকতে। সে ডাকে নিজেদের ঘরের সত্য কথাটারও জায়গা ছিল।"
+          },
+          {
+            "en": "The verse reports what some jinn said of themselves, and it stops there. No Muslim group, no other community and no person may be pointed to as one of these ways, and the verse licenses nothing against any living person or community. It gives no ground either for tales about jinn or for claims about them in anyone's life. In 72:14 the same speakers divide themselves once more, in other terms, and that verse has its own questions.",
+            "bn": "আয়াতটি জানায় কিছু জিন নিজেদের সম্পর্কে কী বলেছিল, এর বেশি নয়। কোনো মুসলিম দল, অন্য কোনো সম্প্রদায় বা কোনো ব্যক্তিকে দেখিয়ে বলা যাবে না, এরা সেই পথগুলোর একটি। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। জিনদের নিয়ে গল্প ফাঁদার, বা কারও জীবনে জিন নিয়ে কোনো দাবি করার ভিত্তিও এতে নেই। ৭২:১৪ আয়াতে একই বক্তারা নিজেদের আবার ভাগ করে, অন্য ভাষায়। সে আয়াতের প্রশ্ন আলাদা।"
+          },
+          {
+            "en": "What remains is a question for the reader, and it has two sides. Where do I stand today, among as-salihun or short of that? And which desire of mine is cutting me off from someone I ought to be walking beside? The jinn could say among us about both the good and the bad in their own kind. To speak of a family or a town that way, without names and without excuses, is already a step back towards each other.",
+            "bn": "বাকি থাকে পাঠকের জন্য প্রশ্ন, তার দুটি দিক। আজ আমি কোথায় দাঁড়িয়ে আছি, সালিহূনের মধ্যে, নাকি তার নিচে? আর আমার কোন ঝোঁক আমাকে এমন কারও কাছ থেকে কেটে আলাদা করছে, যার পাশে আমার হাঁটার কথা? নিজেদের ভালো আর মন্দ, দুটো নিয়েই জিনেরা বলতে পেরেছিল, আমাদের মধ্যে। নিজের পরিবার বা এলাকার কথা এভাবে বলা, নাম না নিয়ে আর অজুহাত না দিয়ে, একে অন্যের দিকে ফিরে আসার পথে এক কদম।"
+          }
+        ]
+      }
+    ]
+  },
   "72:12": {
     "sections": [
       {

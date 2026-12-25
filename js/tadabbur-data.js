@@ -67645,6 +67645,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a verse moves your heart, do not explain the feeling away: it is the speech of your Lord reaching someone in need, so act on it while the heart is still soft.",
     "lessonBn": "কোনো আয়াত মন নাড়া দিলে অনুভূতিটাকে অন্য কারণ দেখিয়ে সরিয়ে দেবেন না। এ আপনার রবের কালাম, এসেছে অভাবী এক বান্দার কাছে। মন নরম থাকতে থাকতেই সে অনুযায়ী কিছু করুন।"
+  },
+  "72:11": {
+    "reflectionEn": "The jinn are calling their own kind to faith, and they could have begun with how good they were. Instead they say: among us are the righteous, and among us are others, not so; we were ways cut apart. No names, no excuse, no hint of which group the speaker stood in. Twice they say among us. That small phrase is hard for me. When I speak of what is wrong in my family or my town, I usually say them. This verse does not hand me a list for sorting other people. It leaves me with two quieter questions. Where do I stand today, among the righteous or short of that? And what desire of mine is cutting me off from someone I should be walking beside?",
+    "reflectionBn": "জিনেরা নিজেদের জাতকে ঈমানের দিকে ডাকছে। তারা কত ভালো, সে কথা দিয়েই শুরু করতে পারত। তার বদলে বলে: আমাদের মধ্যে নেককার আছে, আবার এমনও আছে যারা তেমন নয়; আমরা ছিলাম কেটে ভাগ হয়ে যাওয়া নানা পথ। কারও নাম নেই, অজুহাত নেই, বক্তা নিজে কোন দলে ছিল তারও ইঙ্গিত নেই। দুবার বলে, আমাদের মধ্যে। এই ছোট কথাটাই আমার কাছে কঠিন। নিজের পরিবার বা এলাকার দোষের কথা উঠলে আমি সাধারণত বলি, ওরা। অন্যদের ভাগ করার কোনো তালিকা এ আয়াত আমার হাতে দেয় না। রেখে যায় দুটি শান্ত প্রশ্ন। আজ আমি কোথায় দাঁড়িয়ে, নেককারদের মধ্যে, নাকি তার নিচে? আর আমার কোন ঝোঁক আমাকে এমন কারও কাছ থেকে কেটে আলাদা করছে, যার পাশে আমার হাঁটার কথা?",
+    "pointsEn": [
+      "When I talk about faults in my family or community, do I say among us, or do I say them?",
+      "Where do I honestly stand today: righteous, or believing and still falling short?",
+      "Which desire of mine has quietly cut me off from someone I should be walking beside?",
+      "Am I so pleased with my own corner that I have stopped trying to mend a break?",
+      "When I invite someone to good, can I admit my own side's failings without naming others or making excuses?"
+    ],
+    "pointsBn": [
+      "নিজের পরিবার বা সমাজের দোষের কথা বলতে গিয়ে আমি কি বলি আমাদের মধ্যে, নাকি বলি ওরা?",
+      "সত্যি করে বললে আজ আমি কোথায়: নেককার, নাকি ঈমান আছে অথচ এখনো পিছিয়ে?",
+      "আমার কোন ঝোঁক চুপচাপ আমাকে এমন কারও কাছ থেকে আলাদা করে দিয়েছে, যার পাশে আমার হাঁটার কথা?",
+      "নিজের কোণটুকু নিয়ে আমি কি এতই খুশি যে ভাঙা সম্পর্ক জোড়া দেওয়ার চেষ্টাই ছেড়ে দিয়েছি?",
+      "কাউকে ভালোর দিকে ডাকার সময় আমি কি অন্যের নাম না নিয়ে, অজুহাত না দিয়ে নিজেদের ঘাটতি মেনে নিতে পারি?"
+    ],
+    "lessonEn": "Speak of your people's faults as among us, without names and without excuses, and look for the desire of your own that is widening the split.",
+    "lessonBn": "নিজের মানুষদের দোষের কথা বলুন আমাদের মধ্যে বলে, নাম না নিয়ে, অজুহাত না দিয়ে। আর খুঁজে দেখুন, আপনার নিজের কোন ঝোঁক ফাটলটা বাড়িয়ে দিচ্ছে।"
   }
 };
 
