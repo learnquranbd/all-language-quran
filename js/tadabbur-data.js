@@ -59453,6 +59453,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Count what you have and use it, but never take the count for the whole truth: help belongs to Allah, who strengthens whom He wills.",
     "lessonBn": "যা আছে গুনে নিন, কাজেও লাগান। তবে সংখ্যাকেই পুরো সত্য ভাববেন না: সাহায্য আল্লাহর হাতে, তিনি যাকে চান শক্তি জোগান।"
+  },
+  "2:272": {
+    "reflectionEn": "Someone near me is in need, and I wish they lived differently. The thought comes quietly: help them once they change. Then this verse lifts something off my shoulders. Their guidance was never mine to deliver; Allah guides whom He wills. What is mine is the gift in my hand, and even that is less for them than for me, because it comes back in full. So I can give without a condition hidden inside it, without waiting for a thank you or a changed life. The verse asks only what I was looking for when I gave. If it was the face of Allah, nothing has been lost, whoever received it. Whose need have I been treating as an argument?",
+    "reflectionBn": "কাছের একজন মানুষ অভাবে আছে, আর আমি চাই সে অন্যভাবে চলুক। মনের ভেতর চুপচাপ একটা কথা আসে: আগে বদলাক, তারপর সাহায্য করব। এ আয়াত তখন কাঁধ থেকে একটা বোঝা নামিয়ে দেয়। তাকে হিদায়াত এনে দেওয়া কখনো আমার কাজ ছিল না। আল্লাহ যাকে চান, হিদায়াত দেন। আমার কাজ হাতের দানটুকু। সেটাও তার চেয়ে বেশি আমার নিজের জন্য, কারণ তা পুরোটাই ফিরে আসবে। তাই দানের ভেতরে কোনো শর্ত লুকিয়ে রাখার দরকার নেই। ধন্যবাদের অপেক্ষা নেই, তার বদলে যাওয়ারও অপেক্ষা নেই। আয়াত শুধু জানতে চায়, দেওয়ার সময় আমি কী খুঁজছিলাম। যদি আল্লাহর চেহারা খুঁজে থাকি, তবে যার হাতেই পৌঁছাক, কিছুই নষ্ট হয়নি। কার অভাবকে আমি এতদিন তর্কের যুক্তি বানিয়ে রেখেছি?",
+    "pointsEn": [
+      "Whose help have I been holding back until they become the person I want them to be?",
+      "When I give to someone whose beliefs or choices differ from mine, do I add a lecture they did not ask for?",
+      "What was I looking for the last time money left my hand: thanks, influence, a good name, or the face of Allah?",
+      "Is there a person whose guidance I carry like a debt, when my part was only to speak kindly, give and pray?",
+      "If I truly believed this gift was for myself, would I still remind anyone of it?"
+    ],
+    "pointsBn": [
+      "কার সাহায্য আমি আটকে রেখেছি এই আশায় যে, আগে সে আমার মনের মতো হোক?",
+      "যার বিশ্বাস বা চলাফেরা আমার থেকে আলাদা, তাকে কিছু দেওয়ার সময় আমি কি না চাইতেই উপদেশ জুড়ে দিই?",
+      "শেষবার যখন হাত থেকে টাকা গেল, আমি কী খুঁজছিলাম: ধন্যবাদ, প্রভাব, সুনাম, নাকি আল্লাহর চেহারা?",
+      "এমন কেউ কি আছে যার হিদায়াতের ভার আমি ঋণের মতো বয়ে বেড়াচ্ছি, অথচ আমার কাজ ছিল শুধু নরম কথা বলা, দেওয়া আর দোয়া করা?",
+      "দানটা যে আসলে আমার নিজের জন্য, এ কথা সত্যিই বিশ্বাস করলে আমি কি কাউকে তা মনে করিয়ে দিতাম?"
+    ],
+    "lessonEn": "Help the person in need without making their change the price; guidance is Allah's to give, and the good you spend for His sake comes back to you in full.",
+    "lessonBn": "অভাবী মানুষকে সাহায্য করুন, তার বদলে যাওয়াকে শর্ত বানাবেন না। হিদায়াত দেওয়া আল্লাহর কাজ, আর তাঁর জন্য যা খরচ করেন তা পুরোটাই আপনার কাছে ফিরে আসবে।"
   }
 };
 

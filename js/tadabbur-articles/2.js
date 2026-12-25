@@ -23867,6 +23867,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:272": {
+    "sections": [
+      {
+        "h": {
+          "en": "Guidance Inside a Passage on Giving",
+          "bn": "দানের আলোচনায় হিদায়াতের কথা"
+        },
+        "p": [
+          {
+            "en": "Laysa 'alayka hudahum: their guidance is not upon you. The passage on spending has been running since 2:261, through the warning against reminders in 2:264 and the choice between open and hidden giving in 2:271. Now a sentence about guidance steps into the middle of it. This 'you' is singular, and al-Muyassar hears it addressed to the Messenger ﷺ. In the clauses on spending the 'you' turns plural, and the subject is giving again.",
+            "bn": "লাইসা আলাইকা হুদাহুম: তাদের হিদায়াতের দায় তোমার উপর নয়। দানের আলোচনা চলছে ২:২৬১ থেকে। পথে এসেছে ২:২৬৪ আয়াতের সতর্কতা, দান করে খোঁটা দিও না। এসেছে ২:২৭১ আয়াতে প্রকাশ্যে আর গোপনে দেওয়ার কথা। সেই আলোচনার মাঝখানে এবার ঢুকে পড়ল হিদায়াতের কথা। এখানে কথাটা বলা হচ্ছে একজনকে, আর মুয়াসসারের মতে তিনি রাসূল ﷺ। খরচের অংশে এসে কথাটা হয়ে যায় সবার উদ্দেশে, আর বিষয় আবার সেই দান।"
+          },
+          {
+            "en": "Why does guidance stand next to giving? Al-Qurtubi answers that the words are joined to the mention of charities, as if to explain that charity may be given to polytheists. He also records, without naming who held it, another possibility: that the clause is not tied to what came before and opens a fresh statement. The reports about its occasion fit the first reading. They speak of relatives, of need, and of a hand held back.",
+            "bn": "দানের পাশে হিদায়াতের কথা কেন? কুরতুবীর জবাব, কথাটা আগের দান-সদকার আলোচনার সঙ্গেই জোড়া। যেন বুঝিয়ে দেওয়া হচ্ছে, মুশরিকদেরও সদকা দেওয়া যায়। কার মত তা না জানিয়ে তিনি আরেকটি সম্ভাবনাও লিখে রাখেন: আগের কথার সঙ্গে এর যোগ নেই, এখান থেকে নতুন কথা শুরু। তবে নাযিলের যে উপলক্ষগুলো বর্ণিত হয়েছে, সেগুলো প্রথম পাঠের সঙ্গেই মেলে। সেখানে আছে আত্মীয়ের কথা, অভাবের কথা, আর গুটিয়ে রাখা হাতের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Relatives Were Left Waiting",
+          "bn": "যে আত্মীয়রা অপেক্ষায় রইল"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir opens with a report an-Nasa'i transmits through Sa'id ibn Jubayr from Ibn 'Abbas (RA): they disliked making gifts to their polytheist relatives, they asked, they were permitted, and this verse came down. At-Tabari has the same account from Ibn 'Abbas. Through another chain he gives a narrower setting from him: some of the Ansar had in-laws and kin in Qurayzah and an-Nadir, and they avoided giving them charity because they wanted them to become Muslims.",
+            "bn": "ইবন কাসীর শুরু করেন নাসাঈর একটি বর্ণনা দিয়ে। সাঈদ ইবন জুবাইর তা বর্ণনা করেন ইবন আব্বাস (রাঃ) থেকে: তাঁরা মুশরিক আত্মীয়দের কিছু দিতে অপছন্দ করতেন। তাঁরা জিজ্ঞেস করলেন, অনুমতি পেলেন, আর এ আয়াত নাযিল হলো। তাবারীও ইবন আব্বাস থেকে একই ঘটনা আনেন। আরেক সনদে তাঁর থেকেই তাবারী আরও নির্দিষ্ট প্রেক্ষাপট দেন। আনসারদের কারও কারও কুরাইযা ও নাযীর গোত্রে বৈবাহিক ও রক্তের আত্মীয় ছিল। তাঁরা চাইতেন এই আত্মীয়রা মুসলিম হোক, তাই তাদের সদকা দেওয়া এড়িয়ে চলতেন।"
+          },
+          {
+            "en": "Others tell it differently. In al-Baghawi, al-Kalbi speaks of Muslims with kin and in-laws among the Jews, whom they used to support and then, after becoming Muslims, disliked supporting. At-Tabari has Qatadah say that some Companions asked whether to give to people not of their religion. He has ar-Rabi' describe a Muslim whose polytheist relative was in need and got nothing from him, because, he said, 'he is not of my religion' (our translation). Al-Qurtubi adds that some commentators connect the verse with Asma (RA) and her grandfather Abu Quhafah. No choice is made among them here.",
+            "bn": "অন্যদের বর্ণনা আলাদা। বাগাভীর তাফসীরে কালবী বলেন এমন মুসলিমদের কথা, ইহুদিদের মধ্যে যাঁদের রক্তের ও বৈবাহিক আত্মীয় ছিল। আগে তাঁরা এদের খরচ দিতেন, নিজেরা মুসলিম হওয়ার পর তা আর পছন্দ করলেন না। তাবারীর বর্ণনায় কাতাদা বলেন, কয়েকজন সাহাবী জানতে চেয়েছিলেন, যারা আমাদের দীনের নয় তাদের কি সদকা দেব? সেখানেই রাবী' বলেন এক মুসলিমের কথা। তার মুশরিক আত্মীয় অভাবে ছিল, তবু সে কিছু দিত না। বলত, ‘সে তো আমার দীনের লোক নয়’ (আমাদের অনুবাদ)। কুরতুবী আরও জানান, কোনো কোনো তাফসীরকার আয়াতটিকে আসমা (রাঃ) ও তাঁর দাদা আবু কুহাফার সঙ্গে জোড়েন। এগুলোর মধ্যে কোনোটিকে এখানে বেছে নেওয়া হলো না।"
+          },
+          {
+            "en": "One more group of reports, carried through Sa'id ibn Jubayr, concerns an instruction about who should receive charity before the verse came. Al-Baghawi and al-Qurtubi relay it, and al-Qurtubi notes that its chain names no Companion. Ibn Kathir has a related one from Ibn Abi Hatim. None of them gives it a grading, so it is only mentioned here.",
+            "bn": "আরও কিছু বর্ণনা আছে, এসেছে সাঈদ ইবন জুবাইরের সূত্রে। বিষয় হলো, এ আয়াত আসার আগে সদকা কারা পাবে তা নিয়ে একটি নির্দেশ। বাগাভী ও কুরতুবী তা উদ্ধৃত করেন, আর কুরতুবী জানিয়ে দেন যে এর সনদে কোনো সাহাবীর নাম নেই। কাছাকাছি একটি বর্ণনা ইবন কাসীর আনেন ইবন আবী হাতিম থেকে। তাঁদের কেউ এর মান জানাননি। তাই এখানে শুধু উল্লেখটুকু রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where His Duty Ended",
+          "bn": "তাঁর দায়িত্বের সীমা যেখানে"
+        },
+        "p": [
+          {
+            "en": "Which guidance is meant? Al-Baghawi separates two. What the clause means, he says, is the guidance of tawfiq, the enabling by which a person accepts. Guidance in the sense of explaining and calling was upon the Messenger of Allah ﷺ. As-Sa'di puts it briefly: guiding people is not on you, only the clear conveying is, and guidance is in the hand of Allah. Al-Muyassar describes what stays with Allah as opening the heart of whomever He wills to His religion.",
+            "bn": "কোন হিদায়াতের কথা হচ্ছে? বাগাভী দুটি জিনিস আলাদা করেন। তাঁর মতে এখানে উদ্দেশ্য তাওফীকের হিদায়াত, যার জোরে মানুষ সত্য মেনে নেয়। আর বুঝিয়ে বলা ও ডাকার অর্থে যে হিদায়াত, সেটা রাসূলুল্লাহ ﷺ-এর দায়িত্বেই ছিল। সা'দী অল্প কথায় বলেন: মানুষকে হিদায়াত দেওয়া তোমার উপর নয়, তোমার উপর শুধু স্পষ্ট করে পৌঁছে দেওয়া, হিদায়াত আল্লাহর হাতে। যা আল্লাহর কাছে থাকে, মুয়াসসার তার বর্ণনা দেয় এভাবে: তিনি যার জন্য চান, তার বুক নিজের দীনের জন্য খুলে দেন।"
+          },
+          {
+            "en": "So the words take nothing away from his duty and find no fault with how he carried it. They tell him where it ends. The same boundary appears in 28:56, 16:125, 29:50 and 42:48, and those articles follow it further. What belongs to this verse is the place where the boundary is drawn. It is not a debate or a sermon. It is the moment of giving, when a person in need stands before someone who has something to give.",
+            "bn": "তাই এ কথায় তাঁর দায়িত্ব এতটুকু কমে না, দায়িত্ব পালনে কোনো ত্রুটিও ধরা হয় না। শুধু জানিয়ে দেওয়া হয়, দায়িত্বটা কোথায় গিয়ে শেষ। একই সীমারেখা আছে ২৮:৫৬, ১৬:১২৫, ২৯:৫০ ও ৪২:৪৮ আয়াতে, সেখানকার লেখায় এর বিস্তারিত পাবেন। এ আয়াতের নিজের বিষয় হলো, রেখাটা টানা হলো কোন জায়গায়। তর্কের আসরে নয়, ওয়াজের মঞ্চেও নয়। টানা হলো দেওয়ার মুহূর্তে, যখন অভাবী একজন মানুষ দাঁড়িয়ে আছে এমন কারও সামনে, যার হাতে দেওয়ার মতো কিছু আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hunger Is Not an Argument",
+          "bn": "ক্ষুধা কোনো দলিল নয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari draws the consequence inside his paraphrase. Guiding the polytheists to Islam is not upon you, he writes, so that you would refuse them voluntary charity and leave them to enter Islam out of need for it. Allah guides whom He wills of His creation, so do not withhold charity from them. Al-Baghawi explains the link in nearly the same words. Ma'arif al-Qur'an says a Muslim should not avoid giving to poor non-Muslims in the hope of persuading them towards Islam, because he is not charged with bringing them to the right path.",
+            "bn": "তাবারী আয়াতের অর্থ বলতে গিয়েই এর ফলটা দেখিয়ে দেন। তিনি লেখেন: মুশরিকদের ইসলামে নিয়ে আসা তোমার দায়িত্ব নয় যে, তুমি তাদের নফল সদকা আটকে দেবে, আর তারা অভাবের চাপে ইসলামে ঢুকবে। আল্লাহ তাঁর সৃষ্টির মধ্যে যাকে চান হিদায়াত দেন, কাজেই তাদের সদকা বন্ধ করো না। বাগাভী প্রায় একই ভাষায় যোগসূত্রটা বোঝান। মাআরিফুল কুরআন বলে, গরিব অমুসলিমরা ইসলামের দিকে ঝুঁকবে এই আশায় তাদের দান করা থেকে বিরত থাকা মুসলিমের উচিত নয়। কারণ তাদের সঠিক পথে আনার দায়িত্ব তাকে দেওয়া হয়নি।"
+          },
+          {
+            "en": "As-Sa'di hears a wide rule here: spending may go to a Muslim or to someone who is not, even if that person never comes to guidance. The reports name polytheist and Jewish relatives because those were the families the first Muslims had. They describe households of that time and license nothing against any living person or community. The verse moves the other way, towards opening a hand that had closed. Whoever uses it to keep bread from a neighbour of another faith has turned it upside down.",
+            "bn": "সা'দী এখানে বড় একটা নিয়ম দেখতে পান: খরচ মুসলিমের জন্য যেমন হতে পারে, অমুসলিমের জন্যও হতে পারে, সে কখনো হিদায়াত না পেলেও। বর্ণনাগুলোতে মুশরিক ও ইহুদি আত্মীয়দের নাম এসেছে, কারণ প্রথম যুগের মুসলিমদের পরিবারে তাঁরাই ছিলেন। এগুলো সে সময়ের কিছু ঘরের কথা। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। আয়াতের টান বরং উল্টো দিকে, গুটিয়ে যাওয়া হাত খুলে দেওয়ার দিকে। এ আয়াত দেখিয়ে কেউ যদি অন্য ধর্মের প্রতিবেশীর মুখের রুটি আটকায়, সে আয়াতটাকেই উল্টে ফেলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Charity Opens Here",
+          "bn": "কোন দানের দরজা এখানে খোলে"
+        },
+        "p": [
+          {
+            "en": "Which charity is this? At-Tabari names it voluntary. Al-Baghawi agrees: Allah has allowed voluntary charity to be placed among Muslims and among non-Muslims living under their protection, while the obligatory kind goes only to Muslims, the holders of the shares named in surat at-Tawbah (9:60). Ma'arif al-Qur'an likewise says zakah is not meant. Al-Qurtubi quotes Ibn al-Mundhir that all the scholars whose views he had preserved agreed that a protected non-Muslim is given nothing from the zakah on wealth.",
+            "bn": "এ কোন দান? তাবারী বলেন, নফল সদকা। বাগাভীও একমত: নফল সদকা মুসলিমদের দেওয়া যায়, মুসলিমদের নিরাপত্তায় থাকা অমুসলিমদেরও দেওয়া যায়, আল্লাহ তা বৈধ করেছেন। তবে ফরজ সদকা কেবল মুসলিমদের, সূরা তাওবায় (৯:৬০) যাদের অংশ বলা আছে তাদের। মাআরিফুল কুরআনও বলে, এখানে যাকাত উদ্দেশ্য নয়। কুরতুবী ইবনুল মুনযিরের কথা আনেন: যত আলেমের মত তাঁর জানা আছে, সবাই একমত যে নিরাপত্তাপ্রাপ্ত অমুসলিমকে সম্পদের যাকাত থেকে কিছু দেওয়া হয় না।"
+          },
+          {
+            "en": "He records the dissent too. Al-Mahdawi read the verse as letting Muslims give polytheist relatives from obligatory charity; Ibn 'Atiyyah answers that consensus rejects this. Abu Hanifah allowed them zakat al-fitr; Ibn al-'Arabi calls that weak and without basis. For voluntary charity al-Qurtubi sets 76:8, on feeding the captive, and 60:8, on kindness to those who have not fought you, beside this verse, and concludes that it is given to them when they are in need. A question about your own zakah belongs with a scholar who knows your case.",
+            "bn": "ভিন্নমতও তিনি লিখে রাখেন। মাহদাভীর মতে এ আয়াতের ভিত্তিতে মুসলিমরা মুশরিক আত্মীয়দের ফরজ সদকা থেকেও দিতে পারেন। ইবন আতিয়্যার জবাব, ইজমা এ মত নাকচ করে। আবু হানীফা তাদের যাকাতুল ফিতর দেওয়ার অনুমতি দেন, ইবনুল আরাবী একে বলেন দুর্বল ও ভিত্তিহীন। নফল দানের বেলায় কুরতুবী এ আয়াতের পাশে রাখেন ৭৬:৮, বন্দিকে খাওয়ানোর কথা, আর ৬০:৮, যারা তোমাদের সঙ্গে লড়েনি তাদের প্রতি সদাচারের কথা। তাঁর সিদ্ধান্ত, অভাবে পড়লে তাদের তা দেওয়া হবে। আপনার নিজের যাকাতের প্রশ্ন নিয়ে যান এমন আলেমের কাছে, যিনি আপনার অবস্থা জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Oath About Doing Good",
+          "bn": "ভালো কাজ নিয়ে এক কসম"
+        },
+        "p": [
+          {
+            "en": "Wa ma tunfiqu min khayrin fa-li-anfusikum: whatever good you spend is for yourselves. Al-Qurtubi says khayr, good, means wealth here, and gives his reason: it comes joined to spending. He is guarding against a saying of 'Ikrimah that every khayr in the Book of Allah is wealth, and he points to places where it need not be, such as the atom's weight of good in 99:7. As-Sa'di fills out the clause: little or much, to any person, Muslim or not, its benefit returns to you.",
+            "bn": "ওয়া মা তুনফিকূ মিন খাইরিন ফালিআনফুসিকুম: ভালো যা কিছু খরচ করো, তা তোমাদের নিজেদের জন্যই। কুরতুবীর মতে এখানে খাইর মানে সম্পদ। কারণটাও তিনি বলেন: শব্দটা এসেছে খরচের কথার সঙ্গে জুড়ে। ইকরিমার একটি কথা আছে, আল্লাহর কিতাবে যেখানেই খাইর, সেখানেই তার মানে সম্পদ। কুরতুবী এ থেকে সাবধান করতে চান। তিনি এমন জায়গা দেখান যেখানে সে অর্থ জরুরি নয়, যেমন ৯৯:৭ আয়াতের অণু পরিমাণ ভালো কাজ। সা'দী বাক্যটি আরও খুলে বলেন: কম হোক বা বেশি, মুসলিম হোক বা অমুসলিম, যাকেই দাও, এর উপকার ফিরে আসে তোমাদের কাছেই।"
+          },
+          {
+            "en": "Al-Qurtubi then tells of a scholar who used to do a great deal of kindness and would swear that he had never done anyone any good. Asked about it, he would say, 'I only did it to myself' (our translation), and recite this clause. Ibn Kathir compares the words whoever does righteousness, it is for himself, in 41:46 and 45:15. The person who receives may be helped for a day or a year. The one who gives has put something away where it cannot be lost.",
+            "bn": "এরপর কুরতুবী এক আলেমের কথা শোনান। তিনি মানুষের অনেক উপকার করতেন, আবার কসম করে বলতেন, জীবনে কারও কোনো উপকার করেননি। লোকে কারণ জানতে চাইলে বলতেন, ‘আমি তো কেবল নিজের সঙ্গেই করেছি’ (আমাদের অনুবাদ), তারপর এই অংশটুকু তিলাওয়াত করতেন। ইবন কাসীর মিলিয়ে দেখান ৪১:৪৬ ও ৪৫:১৫ আয়াতের কথা: যে নেক আমল করে, সে নিজের জন্যই করে। যে পেল, তার হয়তো একটা দিন চলল, কিংবা একটা বছর। আর যে দিল, সে এমন জায়গায় জমা রাখল যেখান থেকে কিছু হারায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praise, Command or Condition",
+          "bn": "প্রশংসা, আদেশ, নাকি শর্ত"
+        },
+        "p": [
+          {
+            "en": "Wa ma tunfiquna illa btigha'a wajhi llah: and you do not spend except seeking the face of Allah. The form is a plain statement. What is it doing? As-Sa'di takes it as a report about believers: the spending that comes out of their faith is only for Allah's face, because faith holds them back from base aims. Al-Hasan al-Basri, in Ibn Kathir, says likewise that when a believer spends, he seeks only that. Al-Qurtubi records a view that it is Allah's own testimony for the Companions.",
+            "bn": "ওয়া মা তুনফিকূনা ইল্লাবতিগাআ ওয়াজহিল্লাহ: আর তোমরা খরচ করো না আল্লাহর চেহারা চাওয়া ছাড়া। বাক্যটা দেখতে সাধারণ বিবৃতি। কিন্তু এর কাজটা কী? সা'দীর মতে এটি মুমিনদের সম্পর্কে একটি খবর। ঈমান থেকে যে খরচ বেরোয় তা শুধু আল্লাহর চেহারার জন্যই হয়, কারণ ঈমান তাদের হীন উদ্দেশ্য থেকে ফিরিয়ে রাখে। ইবন কাসীরের উদ্ধৃতিতে হাসান বসরীও বলেন, মুমিন যখন খরচ করে, শুধু এটাই চায়। কুরতুবী একটি মত লিখে রাখেন যে, এ হলো সাহাবীদের পক্ষে স্বয়ং আল্লাহর সাক্ষ্য।"
+          },
+          {
+            "en": "Al-Baghawi hears an instruction: the wording denies, the meaning forbids, so do not spend except seeking Allah's face. The reading al-Qurtubi gives first is a condition: only spending that seeks His face counts as accepted, and the condition covers the rest of the community along with the Companions. He then cites the hadith of the morsel a man puts in his wife's mouth; its wording is at 11:3. Al-Muyassar speaks of seeking Allah's pleasure, and adds that the verse affirms the Face as an attribute of Allah as befits Him.",
+            "bn": "বাগাভী এখানে নির্দেশ শোনেন: ভাষাটা না-বাচক, অর্থটা নিষেধের। অর্থাৎ আল্লাহর চেহারা চাওয়া ছাড়া খরচ কোরো না। কুরতুবী যে ব্যাখ্যা আগে দেন, তাতে এটি শর্ত। কবুল হিসেবে গণ্য হয় শুধু সেই খরচ যা তাঁর চেহারা চেয়ে করা, আর এ শর্ত সাহাবীদের সঙ্গে উম্মতের বাকিদের উপরও খাটে। এরপর তিনি আনেন স্ত্রীর মুখে তুলে দেওয়া লোকমার হাদীসটি, যার পুরো ভাষ্য আছে ১১:৩ আয়াতের লেখায়। মুয়াসসার আল্লাহর সন্তুষ্টি চাওয়ার কথা বলে। সঙ্গে জানায়, এ আয়াতে আল্লাহর জন্য চেহারার সিফাত সাব্যস্ত হয়, যেমনটা তাঁর শানের উপযুক্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Alms People Talked About",
+          "bn": "যে সদকা নিয়ে লোকে বলাবলি করল"
+        },
+        "p": [
+          {
+            "en": "What if a gift reaches someone who does not deserve it? Ibn Kathir quotes 'Ata' al-Khurasani: when you have given for the face of Allah, what the other person's deeds were is not upon you. Ibn Kathir calls this a good meaning. The giver's reward rests with Allah, he explains, whether the gift reached someone righteous or wicked, deserving or not, because he is rewarded for what he intended. His proof is the end of this verse, and a hadith found in the two Sahihs.",
+            "bn": "দান যদি এমন কারও হাতে যায় যে এর যোগ্য নয়? ইবন কাসীর আতা আল-খুরাসানীর কথা আনেন: তুমি যখন আল্লাহর চেহারার জন্য দিয়েছ, তখন সে লোকের আমল কেমন ছিল তার দায় তোমার উপর নয়। ইবন কাসীর বলেন, অর্থটা সুন্দর। তিনি বুঝিয়ে দেন, দাতার সওয়াব আল্লাহর জিম্মায় থেকে যায়। দান নেককারের হাতে যাক বা গুনাহগারের, হকদারের হাতে যাক বা অন্য কারও, দাতা সওয়াব পায় তার নিয়তের জন্য। তাঁর দলিল এ আয়াতেরই শেষ অংশ, আর দুই সহীহ গ্রন্থের একটি হাদীস।"
+          },
+          {
+            "en": "Al-Bukhari (1421) records it: \"Narrated Abu Huraira: Allah's Messenger (ﷺ) (p.b.u.h) said, \"A man said that he would give something in charity. He went out with his object of charity and unknowingly gave it to a thief. Next morning the people said that he had given his object of charity to a thief. (On hearing that) he said, \"O Allah! All the praises are for you. I will give alms again.\"\"",
+            "bn": "বুখারী (১৪২১) হাদীসটি এনেছেন আবু হুরাইরা (রাঃ) থেকে। রাসূলুল্লাহ ﷺ বলেছেন: “এক লোক বলল, আমি অবশ্যই কিছু সদকা করব। সে তার সদকা নিয়ে বের হলো আর তা রাখল এক চোরের হাতে। সকালে লোকে বলাবলি করতে লাগল, চোরকে সদকা দেওয়া হয়েছে! সে বলল, হে আল্লাহ, সব প্রশংসা তোমার। আমি অবশ্যই আবার সদকা করব।” (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The narration goes on: \"And so he again went out with his alms and (unknowingly) gave it to an adulteress. Next morning the people said that he had given his alms to an adulteress last night. The man said, \"O Allah! All the praises are for you. (I gave my alms) to an adulteress. I will give alms again.\" So he went out with his alms again and (unknowingly) gave it to a rich person. (The people) next morning said that he had given his alms to a wealthy person.\"",
+            "bn": "বর্ণনা এগিয়ে চলে: “সে আবার সদকা নিয়ে বের হলো আর তা রাখল এক ব্যভিচারিণীর হাতে। সকালে লোকে বলাবলি করতে লাগল, গত রাতে ব্যভিচারিণীকে সদকা দেওয়া হয়েছে! সে বলল, হে আল্লাহ, সব প্রশংসা তোমার, ব্যভিচারিণীকে দেওয়ার জন্যও। আমি অবশ্যই আবার সদকা করব। সে আবার সদকা নিয়ে বের হলো আর তা রাখল এক ধনীর হাতে। সকালে লোকে বলাবলি করতে লাগল, ধনীকে সদকা দেওয়া হয়েছে!” (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "It ends: \"He said, \"O Allah! All the praises are for you. (I had given alms) to a thief, to an adulteress and to a wealthy man.\" Then someone came and said to him, \"The alms which you gave to the thief, might make him abstain from stealing, and that given to the adulteress might make her abstain from illegal sexual intercourse (adultery), and that given to the wealthy man might make him take a lesson from it and spend his wealth which Allah has given him, in Allah's cause.\"\" In Muslim's version (1022) the man is first told that his charity was accepted.",
+            "bn": "শেষটা এমন: “সে বলল, হে আল্লাহ, সব প্রশংসা তোমার, চোরকে, ব্যভিচারিণীকে আর ধনীকে দেওয়ার জন্যও। তখন তার কাছে কেউ এল। তাকে বলা হলো, চোরকে তুমি যে সদকা দিলে, হয়তো তাতে সে চুরি থেকে ফিরে থাকবে। আর ব্যভিচারিণী, হয়তো সে তার ব্যভিচার থেকে ফিরে থাকবে। আর ধনী লোকটি, হয়তো সে শিক্ষা নেবে, আর আল্লাহ তাকে যা দিয়েছেন তা থেকে খরচ করবে।” (আমাদের অনুবাদ) মুসলিমের বর্ণনায় (১০২২) লোকটিকে আগেই জানানো হয়, তার সদকা কবুল হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Paid Whole, Nothing Missing",
+          "bn": "পুরোটাই পাবেন, কিছুই কমবে না"
+        },
+        "p": [
+          {
+            "en": "Wa ma tunfiqu min khayrin yuwaffa ilaykum wa antum la tuzlamun: whatever good you spend will be paid to you in full, and you will not be wronged. Al-Qurtubi calls this an emphasis and explanation of 'for yourselves': the reward comes whole, and any shortfall would have been a wrong done to you. As-Sa'di places the payment on the Day of Resurrection, with not an atom's weight taken from your deeds, just as nothing is added to your sins.",
+            "bn": "ওয়া মা তুনফিকূ মিন খাইরিন ইউওয়াফফা ইলাইকুম ওয়া আনতুম লা তুযলামূন: ভালো যা কিছু খরচ করো, তা তোমাদের পুরোপুরি দেওয়া হবে, তোমাদের উপর কোনো জুলুম হবে না। কুরতুবীর মতে এ হলো ‘তোমাদের নিজেদের জন্যই’ কথাটির জোর আর ব্যাখ্যা। সওয়াব আসবে পুরোটাই, কম পড়লে সেটা হতো তোমাদের উপর জুলুম। সা'দীর মতে এ পাওনা মেটানো হবে কিয়ামতের দিন। আমল থেকে অণু পরিমাণও কমানো হবে না, গুনাহের খাতায়ও বাড়তি কিছু উঠবে না।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, turns this clause to the giver. It is coming back to you, he says, so what business have you hurting this person and reminding him of your favour? Your spending is for yourself, seeking the face of Allah, and Allah repays you. His question fits an ordinary week: money sent to a cousin who has stopped praying, a meal carried to a neighbour of another faith. Give it without a lecture attached. Pray for their guidance, and leave it with Him who guides.",
+            "bn": "তাবারীর বর্ণনায় ইবন যায়দ এ অংশের মুখ ঘুরিয়ে দেন দাতার দিকে। তিনি বলেন, এ তো তোমার কাছেই ফিরে আসছে, তাহলে এ মানুষটাকে কষ্ট দেওয়ার আর খোঁটা দেওয়ার তুমি কে? তোমার খরচ তোমার নিজের জন্য, আল্লাহর চেহারা চেয়ে, আর আল্লাহই তোমাকে প্রতিদান দেন। প্রশ্নটা আমাদের রোজকার জীবনেও খাটে। নামায ছেড়ে দেওয়া চাচাতো ভাইকে পাঠানো টাকা, কিংবা অন্য ধর্মের প্রতিবেশীর ঘরে নিয়ে যাওয়া খাবার। দিন, সঙ্গে উপদেশের বোঝা চাপাবেন না। তাদের হিদায়াতের জন্য দোয়া করুন, আর বাকিটা ছেড়ে দিন তাঁর হাতে, যিনি হিদায়াত দেন।"
+          }
+        ]
+      }
+    ]
+  },
   "2:273": {
     "sections": [
       {
