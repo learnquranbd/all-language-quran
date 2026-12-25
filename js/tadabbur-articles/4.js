@@ -6947,6 +6947,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:81": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Word Said to His Face",
+          "bn": "সামনে বসে বলা একটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa yaquluna ta'atun: and they say, obedience. 4:80 has just declared that whoever obeys the Messenger ﷺ has obeyed Allah, and now come people who have the right word ready. It stands almost alone, and the commentators fill out the sentence. At-Tabari hears: your command is obedience, and you have obedience from us in what you order and forbid. Al-Baghawi quotes the grammarians: our affair and our concern is that we obey you. Al-Qurtubi gives two forms: our affair is obedience, or, we obey in obedience.",
+            "bn": "ওয়া ইয়াকূলূনা তাআতুন: আর তারা বলে, আনুগত্য। ৪:৮০ এইমাত্র জানিয়েছে, যে রাসূল ﷺ-এর আনুগত্য করে, সে আল্লাহরই আনুগত্য করে। এবার এল এমন লোকদের কথা, যাদের মুখে ঠিক শব্দটা তৈরিই থাকে। আয়াতে শব্দটা প্রায় একা দাঁড়িয়ে আছে, বাকি বাক্য পূরণ করেন তাফসীরকারেরা। তাবারীর ব্যাখ্যায় কথাটা এই: আপনার আদেশ মানেই আনুগত্য, আপনি যা আদেশ করেন আর যা নিষেধ করেন তাতে আমাদের আনুগত্য পাবেন। বাগাভী ব্যাকরণবিদদের কথা আনেন: আপনাকে মেনে চলাই আমাদের কাজ, আমাদের ব্যাপার। কুরতুবী দুটি রূপ দেন: আমাদের ব্যাপার আনুগত্য, অথবা, আমরা আনুগত্যই করি।"
+          },
+          {
+            "en": "Then fa-idha barazu min 'indika, when they go out from you. Ibn Kathir explains: they leave and pass out of your sight. As-Sa'di adds that they are now alone, in a state where nobody looks in on them. The Muyassar places the first scene in the Prophet's ﷺ own gathering and the second after they have left it. Ma'arif al-Qur'an says the verse condemns those who practise double-dealing, saying a thing with the tongue while hiding something else in the heart.",
+            "bn": "তারপর ফাইযা বারাযূ মিন ইনদিকা, যখন তারা আপনার কাছ থেকে বেরিয়ে যায়। ইবন কাসীরের ব্যাখ্যা: তারা বের হয়ে আপনার চোখের আড়ালে চলে যায়। সা'দী যোগ করেন, এখন তারা একা, এমন অবস্থায় যেখানে কেউ তাদের খবর পায় না। মুয়াসসার প্রথম দৃশ্যটা রাখে নবী ﷺ-এর মজলিসে, দ্বিতীয়টা মজলিস ছেড়ে যাওয়ার পরে। মাআরিফুল কুরআন বলে, যারা মুখে এক কথা বলে আর মনে আরেক কথা লুকিয়ে রাখে, আয়াতটি সেই দুমুখো আচরণের নিন্দা করছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Were the Speakers?",
+          "bn": "কথাটা কারা বলত?"
+        },
+        "p": [
+          {
+            "en": "Most commentators, al-Qurtubi says, take this to be about the hypocrites, and al-Baghawi and Ibn Kathir explain it the same way. At-Tabari ties the speakers to the passage: they are the party of 4:77 who, when fighting was prescribed, feared people as they fear Allah or more; further on he too calls them hypocrites. He also relays from Ibn 'Abbas (RA) that they were people who used to say before the Messenger of Allah ﷺ, we believe in Allah and His Messenger, to be safe in their lives and property, and who went against it once they had left him.",
+            "bn": "কুরতুবী বলেন, অধিকাংশ তাফসীরকারের মতে কথাটা মুনাফিকদের নিয়ে। বাগাভী ও ইবন কাসীরও সেভাবেই ব্যাখ্যা করেন। তাবারী এদের চেনান আগের আয়াতের সূত্রে: এরা ৪:৭৭ আয়াতের সেই দল, লড়াই ফরজ হওয়ার পর যারা মানুষকে আল্লাহর মতো বা তার চেয়েও বেশি ভয় করেছিল। পরে তিনিও এদের মুনাফিক বলেন। ইবন আব্বাস (রাঃ) থেকে তিনি আরও আনেন: এরা রাসূলুল্লাহ ﷺ-এর সামনে বলত, আমরা আল্লাহ ও তাঁর রাসূলের উপর ঈমান এনেছি, যাতে তাদের প্রাণ ও সম্পদ নিরাপদ থাকে। আর তাঁর কাছ থেকে বেরিয়ে গেলেই চলত তার উল্টো পথে।"
+          },
+          {
+            "en": "The verse speaks of people around the Prophet ﷺ whose hidden state Allah knew and disclosed. It licenses nothing against any living person or community, and no reader may use it to brand anyone a hypocrite. None of the commentaries read here names a single one of the men. What it leaves a reader is a question: is the yes I say in front of people still a yes when I am out of the room?",
+            "bn": "আয়াতটি বলছে নবী ﷺ-এর আশপাশের এমন কিছু মানুষের কথা, যাদের ভেতরের অবস্থা আল্লাহ জানতেন এবং তিনিই তা প্রকাশ করেছেন। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। কাউকে মুনাফিক বলে দাগিয়ে দেওয়ার অধিকারও কোনো পাঠকের নেই। এ আয়াতের জন্য দেখা তাফসীরগুলোর একটিও ওই লোকদের কারও নাম নেয়নি। পাঠকের জন্য থাকে নিজেকে করার মতো একটা প্রশ্ন: মানুষের সামনে যে হ্যাঁ বলি, ঘর থেকে বেরিয়ে আসার পরও কি তা হ্যাঁ থাকে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Senses of Bayyata",
+          "bn": "বাইয়াতা শব্দের তিন অর্থ"
+        },
+        "p": [
+          {
+            "en": "Bayyata ta'ifatun minhum ghayra alladhi taqul. A party of them, and something other than what you say: so much is clear. On the verb bayyata itself the commentators differ. One group hears change. At-Tabari explains that a number of them altered by night what you tell them, and relays the sense of altering from Ibn 'Abbas (RA), Qatada and as-Suddi; al-Baghawi has it from Qatada and al-Kalbi. Al-Qurtubi puts another sense first, that they falsified the matter and dressed it up, and then reports altering, replacing and distorting what the Prophet ﷺ had charged them with.",
+            "bn": "বাইয়াতা তাইফাতুম মিনহুম গাইরাল্লাযী তাকূল। তাদের একটা দল, আর আপনার কথার বাইরে অন্য কিছু: এটুকু পরিষ্কার। কিন্তু বাইয়াতা ক্রিয়াটির অর্থ নিয়ে তাফসীরকারদের মত আলাদা। এক পক্ষ বলেন, বদলে ফেলা। তাবারীর ব্যাখ্যায় তাদের একটা দল রাতে আপনার বলা কথা পাল্টে ফেলে। এ অর্থ তিনি আনেন ইবন আব্বাস (রাঃ), কাতাদা ও সুদ্দী থেকে, আর বাগাভী আনেন কাতাদা ও কালবী থেকে। কুরতুবী সবার আগে রাখেন আরেক অর্থ: তারা মিথ্যা সাজিয়ে তার উপর রং চড়ায়। এরপর তিনি উল্লেখ করেন, নবী ﷺ তাদের যে দায়িত্ব দিয়েছিলেন তারা তা পাল্টে দেয়, বদলে দেয়, বিকৃত করে।"
+          },
+          {
+            "en": "Others hear planning. Al-Baghawi reports from Abu 'Ubayda and al-Qutaybi: they said and settled by night something other than what they had given you by day, and whatever is determined at night is tabyit. Al-Akhfash, he adds, says the Arabs use the word for a thing measured out, likening it to the measuring of lines of verse. As-Sa'di and the Muyassar speak of arranging by night, and Ibn Kathir of a secret kept among themselves at night, other than what they had shown. These senses stand side by side in the books, and this article does not choose.",
+            "bn": "অন্যরা বলেন, রাতে পরিকল্পনা করা। বাগাভী আবু উবাইদা ও কুতাইবী থেকে আনেন: দিনে আপনাকে যা বলে গিয়েছিল, রাতে তারা বলে ও ঠিক করে তার বাইরে অন্য কিছু। রাতে যা-ই ঠিক করা হয়, তা-ই তাবয়ীত। তিনি আখফাশের কথাও যোগ করেন: কোনো জিনিস মেপে ঠিক করা হলে আরবরা এ শব্দ বলে, কবিতার চরণ মেপে সাজানোর সঙ্গে মিলিয়ে। সা'দী ও মুয়াসসার বলেন রাতে ফন্দি আঁটার কথা। ইবন কাসীর বলেন, বাইরে যা দেখিয়েছিল, রাতে নিজেদের মধ্যে গোপন রাখে তার বাইরে অন্য কিছু। অর্থগুলো কিতাবে পাশাপাশি আছে, এ লেখা কোনোটা বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Plan Waited for Dark",
+          "bn": "অন্ধকারের অপেক্ষায় থাকা পরামর্শ"
+        },
+        "p": [
+          {
+            "en": "Every deed done at night, at-Tabari says, has been buyyita, and falling upon an enemy in the dark takes its name from the same word. Al-Qurtubi adds that the Arabs call a matter settled by night when it has been made firm, and he explains why night is singled out: it is the time when a person is free for such things. As-Sa'di draws the consequence. Tabyit is arranging a matter at night so that opinion comes to rest on it, and so the word itself shows that what they settled on was something other than obedience.",
+            "bn": "তাবারী বলেন, রাতে করা প্রতিটি কাজকেই বলা যায় বুয়্যিতা। অন্ধকারে শত্রুর উপর ঝাঁপিয়ে পড়ার নামও এসেছে এই শব্দ থেকে। কুরতুবী যোগ করেন, কোনো বিষয় পাকাপোক্ত হয়ে গেলে আরবরা বলে, ব্যাপারটা রাতেই ঠিক করা। রাতের কথা আলাদা করে কেন বলা হলো, তার কারণও তিনি দেন: এ সময়েই মানুষ এমন কাজের অবসর পায়। সা'দী এখান থেকে একটা সিদ্ধান্তে পৌঁছান। তাবয়ীত হলো রাতে কোনো বিষয় এমনভাবে গোছানো, যাতে মত এক জায়গায় স্থির হয়। তাই শব্দটাই দেখিয়ে দেয়, তারা যেখানে স্থির হয়েছিল তা আনুগত্য নয়।"
+          },
+          {
+            "en": "Al-Qurtubi quotes 4:108 here, where the verb returns: they arrange by night words that He is not pleased with. He also gives the plain verb bata, said of doing a thing by night, and that verb appears in 25:64, in very different company: those who pass the night, yabituna, for their Lord, prostrating and standing. The two verses share the night and little else. The same free hours can hold a plot or a prayer.",
+            "bn": "কুরতুবী এখানে ৪:১০৮ আয়াত আনেন, যেখানে ক্রিয়াটি আবার এসেছে: তারা রাতে এমন কথা ঠিক করে, যা আল্লাহ পছন্দ করেন না। তিনি সাধারণ ক্রিয়া বাতার কথাও বলেন, মানে রাতে কিছু করা। এই ক্রিয়াই এসেছে ২৫:৬৪ আয়াতে, একেবারে ভিন্ন মানুষদের বেলায়: যারা রাত কাটায়, ইয়াবীতূনা, তাদের রবের জন্য সিজদা করে ও দাঁড়িয়ে। দুই আয়াতে মিল শুধু রাতটুকুতে। একই অবসরে ষড়যন্ত্রও চলে, নামাজও চলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Party of Them, Not All",
+          "bn": "একটা দল, সবাই নয়"
+        },
+        "p": [
+          {
+            "en": "The verse opens with all of them, they say, and then narrows to ta'ifatun minhum, a party of them. Al-Qurtubi stops here to ask what wisdom lies in beginning with the whole and then naming a part. He relays two answers. In the first, the verse tells of those whom Allah knew would remain in their disbelief and hypocrisy, and passes over those whom He knew would turn back from it. In the second, it tells of those who were present at the affair, and does not mention those who heard and kept silent. He ends with wa Allahu a'lam, and Allah knows best, preferring neither.",
+            "bn": "আয়াত শুরু হয় সবাইকে নিয়ে, তারা বলে। তারপর পরিধি ছোট হয়ে আসে: তাইফাতুম মিনহুম, তাদের একটা দল। কুরতুবী এখানে থেমে প্রশ্ন তোলেন, পুরো দলের কথা দিয়ে শুরু করে পরে একটা অংশের কথা বলার হেকমত কী। তিনি দুটি উত্তর আনেন। প্রথমটি হলো, আল্লাহ যাদের ব্যাপারে জানতেন যে তারা কুফর ও নিফাকেই থেকে যাবে, আয়াত তাদের কথা বলেছে। আর যাদের ব্যাপারে জানতেন যে তারা ফিরে আসবে, তাদের কথা এড়িয়ে গেছে। দ্বিতীয়টি হলো, যারা ওই ব্যাপারে হাজির ছিল, আয়াত তাদের কথা বলেছে। যারা শুনে চুপ থেকেছে, তাদের উল্লেখ করেনি। শেষে তিনি বলেন, ওয়াল্লাহু আলাম, আল্লাহই ভালো জানেন। কোনোটাকে এগিয়ে রাখেন না।"
+          },
+          {
+            "en": "On the first answer, the narrowing is itself a kindness. Some who said the word with a divided heart were known to Allah as people who would come back, and He left them unmentioned. Both answers keep a reader from treating a crowd as one block. If revelation, speaking of such people, says a party of them, we have every reason to be slow to say all of them about any group we know far less well.",
+            "bn": "প্রথম উত্তর ধরলে, এই পরিধি ছোট করাটাই একরকম দয়া। দোটানা মন নিয়ে যারা কথাটা বলেছিল, তাদের কেউ কেউ যে ফিরে আসবে, আল্লাহ তা জানতেন, আর তাদের কথা তিনি তোলেননি। দুই উত্তরই পাঠককে শেখায়, একটা ভিড়কে এক ছাঁচে ফেলা যায় না। এমন লোকদের নিয়ে বলতে গিয়ে ওহী যদি বলে তাদের একটা দল, তাহলে যাদের আমরা অনেক কম চিনি, তাদের বেলায় 'সবাই এমন' বলার আগে আমাদের থামা উচিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Other Record of That Night",
+          "bn": "সেই রাতের আরেকটি হিসাব"
+        },
+        "p": [
+          {
+            "en": "Wa Allahu yaktubu ma yubayyitun: and Allah writes what they arrange by night. At-Tabari places this writing in the books of their deeds, which His guardian angels write. Ibn Kathir says that He knows it and writes it against them through what He commands His recording angels, who are appointed over the servants. Al-Qurtubi says He sets it down in the pages of their deeds, so that He may repay them for it, and then gives az-Zajjaj's reading: the meaning is that He sends it down to you in the Book. On that reading the night's talk is laid open in revelation itself.",
+            "bn": "ওয়াল্লাহু ইয়াকতুবু মা ইউবায়্যিতূন: আর তারা রাতে যা ঠিক করে, আল্লাহ তা লেখেন। তাবারীর মতে এ লেখা তাদের আমলনামায়, যা লেখেন তাঁর হেফাজতকারী ফেরেশতারা। ইবন কাসীর বলেন, আল্লাহ তা জানেন, আর বান্দাদের উপর নিযুক্ত লেখক ফেরেশতাদের আদেশ দিয়ে তাদের বিরুদ্ধে তা লিখিয়ে রাখেন। কুরতুবী বলেন, আল্লাহ তা তাদের আমলনামায় তুলে রাখেন, যাতে এর বদলা তাদের দেওয়া হয়। এরপর তিনি যাজ্জাজের ব্যাখ্যা আনেন: এর অর্থ, তিনি তা কিতাবে আপনার উপর নাযিল করেন। এ মতে রাতের সেই কথা ফাঁস হয় খোদ ওহীতেই।"
+          },
+          {
+            "en": "What is written? What they say, answers as-Suddi in at-Tabari; what they conceal of hypocrisy, says Ibn 'Abbas (RA) through ad-Dahhak in al-Baghawi. Ibn Kathir and as-Sa'di both hear a threat in the sentence: Allah tells them that He knows what they agree on by night and will repay them for it. The Muyassar names what they had missed: they did not know that Allah was counting against them everything they arranged. They had picked an hour and a company in which no one would report them, and the report was being written as they spoke.",
+            "bn": "কী লেখা হয়? তাবারীর বর্ণনায় সুদ্দীর উত্তর: তারা যা বলে। বাগাভীর বর্ণনায় দাহহাকের সূত্রে ইবন আব্বাস (রাঃ) বলেন: তারা যে নিফাক লুকিয়ে রাখে। ইবন কাসীর ও সা'দী দুজনেই বাক্যটিতে হুঁশিয়ারি শোনেন: রাতে তারা যাতে একমত হয়, আল্লাহ তা জানেন আর তার বদলা দেবেন। তারা কী খেয়াল করেনি, মুয়াসসার তা বলে দেয়: তারা জানত না, যা কিছু তারা আঁটছে আল্লাহ তার সবই গুনে রাখছেন। তারা এমন সময় আর এমন সঙ্গী বেছে নিয়েছিল, যেখানে কেউ খবর ফাঁস করবে না। অথচ কথা বলতে বলতেই তা লেখা হয়ে যাচ্ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Obeying When No One Sees",
+          "bn": "কেউ না দেখলেও আনুগত্য"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di begins his comment with a rule for the believer, before he reaches the hypocrites at all. Obedience to Allah and His Messenger has to be outward and inward, in presence and in absence. Someone may show obedience and commitment in company, and then, alone with himself or with his own kind, leave it and turn to its opposite. The obedience he displayed is of no use or benefit to him, and he has come to resemble those of whom Allah said, and they say, obedience. The word is resemble: a warning about a likeness, not a verdict on anyone.",
+            "bn": "মুনাফিকদের কথায় যাওয়ার আগেই সা'দী মুমিনের জন্য একটা নিয়ম দিয়ে শুরু করেন। আল্লাহ ও তাঁর রাসূলের আনুগত্য হতে হবে বাইরে ও ভেতরে, সামনে ও আড়ালে। কেউ হয়তো সবার সামনে আনুগত্য দেখায়, মেনে চলার ভাব করে। তারপর একা হলে বা নিজের মতো লোকদের মাঝে গেলে তা ছেড়ে উল্টো পথ ধরে। যে আনুগত্য সে দেখিয়েছিল, তা তার কোনো কাজে আসে না, কোনো উপকার দেয় না। যাদের ব্যাপারে আল্লাহ বলেছেন, তারা বলে আনুগত্য, সে তাদের মতো হয়ে গেছে। সা'দীর শব্দটা হলো মতো হওয়া। এ এক মিলের ব্যাপারে সাবধানবাণী, কারও উপর রায় নয়।"
+          },
+          {
+            "en": "Al-Qurtubi reaches the same place by another road. The verse, he says, is evidence that the bare word gives nothing. They said obedience and pronounced it, and Allah did not confirm their obedience or judge it sound, because they did not believe in it. A person is obedient only by holding obedience as a conviction while also carrying it out. Ibn Kathir sets 24:47 beside the verse: they say we believe in Allah and the Messenger and we obey, and then a party of them turns away.",
+            "bn": "কুরতুবী একই জায়গায় পৌঁছান অন্য পথে। তিনি বলেন, শুধু মুখের কথা যে কিছুই দেয় না, এ আয়াত তার দলিল। তারা আনুগত্য শব্দটা বলেছে, উচ্চারণ করেছে। কিন্তু আল্লাহ তাদের আনুগত্যকে সত্য বলে মেনে নেননি, শুদ্ধ বলেও রায় দেননি, কারণ তারা মন থেকে তা বিশ্বাস করত না। আনুগত্যকে বিশ্বাস হিসেবে ধরা আর কাজে তা করা, দুটো একসঙ্গে থাকলে তবেই কেউ অনুগত। ইবন কাসীর পাশে রাখেন ২৪:৪৭ আয়াত: তারা বলে, আমরা আল্লাহ ও রাসূলের উপর ঈমান এনেছি, আনুগত্য করেছি, তারপর তাদের একটা দল মুখ ফিরিয়ে নেয়।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a saying of the Prophet ﷺ to this verse; the hadith that obeying him is obeying Allah, which al-Bukhari records (7137), belongs to Ibn Kathir's comment on 4:80. The verse can still be tried on an ordinary day. I nod at a reminder about backbiting and reopen the same talk on the way home. Nobody in the first room will know. As-Sa'di's rule asks only whether the second room would recognise what I said in the first.",
+            "bn": "এখানে দেখা কোনো তাফসীরই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি। তাঁর আনুগত্য মানে আল্লাহর আনুগত্য, এ হাদীস আছে বুখারীতে (৭১৩৭), আর ইবন কাসীর তা এনেছেন ৪:৮০ আয়াতের আলোচনায়। তবু সাধারণ একটা দিনে আয়াতটি নিজের উপর মিলিয়ে দেখা যায়। গীবত নিয়ে নসিহত শুনে মাথা নাড়ি, আর বাড়ি ফেরার পথেই সেই আলাপ আবার শুরু করি। প্রথম ঘরের কেউ জানবে না। সা'দীর নিয়মের প্রশ্ন একটাই: প্রথম ঘরে যা বলেছি, দ্বিতীয় ঘরে কি তা চেনা যাবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Turning Away Asked of Him",
+          "bn": "মুখ ফেরানো বলতে কী বোঝানো হলো"
+        },
+        "p": [
+          {
+            "en": "Fa-a'rid 'anhum: so turn away from them. The threat is followed by an order of restraint, and the commentators fill it in differently. Do not tell their names, says ad-Dahhak in al-Qurtubi. Do not punish them, says al-Baghawi, and then reports the names view under it is said. Ibn Kathir gathers several: pardon them, be forbearing, do not take them to task, do not expose their affairs to people, and do not fear them either. As-Sa'di says to turn away without harsh rebuke. At-Tabari says to leave them to the misguidance they are in, and be content that Allah will requite them.",
+            "bn": "ফাআরিদ আনহুম: তাই তাদের থেকে মুখ ফিরিয়ে নিন। হুঁশিয়ারির পরেই এল সংযমের আদেশ। এতে কী কী পড়ে, তাফসীরকারেরা তা আলাদা আলাদা করে বলেন। কুরতুবীর বর্ণনায় দাহহাক বলেন, তাদের নাম জানাবেন না। বাগাভী বলেন, তাদের শাস্তি দেবেন না, তারপর নামের কথাটা আনেন 'বলা হয়' বলে। ইবন কাসীর কয়েকটা কথা একসঙ্গে বলেন: ক্ষমা করুন, সহনশীল হোন, পাকড়াও করবেন না, মানুষের সামনে তাদের ব্যাপার ফাঁস করবেন না, আবার তাদের ভয়ও পাবেন না। সা'দী বলেন, মুখ ফিরিয়ে নিন, কড়া ধমক দেবেন না। তাবারী বলেন, তারা যে গোমরাহিতে আছে তাতেই তাদের ছেড়ে দিন, আর তাদের প্রতিফল দেওয়ার জন্য আল্লাহকেই যথেষ্ট মানুন।"
+          },
+          {
+            "en": "Did the instruction stay in force? Al-Qurtubi reports, under it is said, that it was abrogated by the words O Prophet, strive against the disbelievers and the hypocrites, which stand in 9:73 and 66:9. The other commentaries read here explain the command without mentioning any abrogation. This article settles nothing between them. Either way the person addressed is the Prophet ﷺ, and no private reader is handed a task against anybody. In 4:63 the same command to turn away is joined to admonishing them; here it is joined to reliance on Allah.",
+            "bn": "এ আদেশ কি পরেও বহাল ছিল? কুরতুবী 'বলা হয়' বলে একটা মত আনেন: হে নবী, কাফির ও মুনাফিকদের বিরুদ্ধে জিহাদ করুন, এ কথা দিয়ে আদেশটি রহিত হয়ে গেছে। কথাটা আছে ৯:৭৩ ও ৬৬:৯ আয়াতে। এখানে দেখা অন্য তাফসীরগুলো আদেশটি ব্যাখ্যা করেছে, রহিত হওয়ার কথা তোলেনি। এ লেখা এর কোনো মীমাংসা করে না। যেটাই ধরা হোক, কথাটা বলা হয়েছে নবী ﷺ-কে, কোনো সাধারণ পাঠকের হাতে কারও বিরুদ্ধে কোনো দায়িত্ব তুলে দেওয়া হয়নি। ৪:৬৩ আয়াতে মুখ ফেরানোর এই একই আদেশের সঙ্গে এসেছে তাদের উপদেশ দেওয়ার কথা। এখানে এসেছে আল্লাহর উপর ভরসার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaving Them to One Who Suffices",
+          "bn": "যিনি যথেষ্ট, তাঁর হাতে ছেড়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa tawakkal 'ala Allah: at-Tabari explains it as entrust your affair to Allah, have confidence in Him in your affairs, and put them in His charge. Wa kafa billahi wakila: He is enough for you, defending you and helping you. Ibn Kathir says He suffices as protector, supporter and helper for whoever relies on Him and turns back to Him. As-Sa'di ties the two commands together: such people do him no harm at all once he relies on Allah and seeks His help. The article on 33:3 compares the five verses that end on these words, and 4:132 looks at the name Wakil.",
+            "bn": "ওয়া তাওয়াক্কাল আলাল্লাহ: তাবারীর ব্যাখ্যায়, আপনার ব্যাপার আল্লাহর হাতে সঁপে দিন, নিজের সব কাজে তাঁর উপর আস্থা রাখুন, সেগুলোর ভার তাঁকেই দিন। ওয়া কাফা বিল্লাহি ওয়াকীলা: আপনার জন্য তিনিই যথেষ্ট, তিনি আপনাকে রক্ষা করেন, সাহায্য করেন। ইবন কাসীর বলেন, যে তাঁর উপর ভরসা করে ও তাঁর দিকে ফেরে, অভিভাবক, সহায় ও সাহায্যকারী হিসেবে তিনিই তার জন্য যথেষ্ট। সা'দী দুই আদেশকে এক সুতোয় বাঁধেন: তিনি যখন আল্লাহর উপর ভরসা করেন ও তাঁর সাহায্য চান, তখন এরা তাঁর কোনো ক্ষতিই করতে পারে না। এ কথায় শেষ হওয়া পাঁচটি আয়াতের তুলনা আছে ৩৩:৩ আয়াতের লেখায়, আর ওয়াকীল নামের আলোচনা আছে ৪:১৩২ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an says their duplicity caused the Prophet ﷺ great pain, and that he was told to ignore them and go on with his mission. Its lesson for anyone who leads people: false charges will come, and enemies dressed as friends; hold to the work with resolve and trust in Allah. A smaller form of it reaches everyone: someone agrees to my face and undoes it behind my back. Where a right is at stake I can ask for it openly. The rest is already written, and what is left to me is to keep my own word after I leave the room.",
+            "bn": "মাআরিফুল কুরআন বলে, তাদের এই দুমুখো আচরণে নবী ﷺ খুব কষ্ট পেয়েছিলেন, আর তাঁকে বলা হয়েছিল তাদের উপেক্ষা করে নিজের কাজ চালিয়ে যেতে। মানুষকে যারা নেতৃত্ব দেয়, তাদের জন্য এখান থেকে একটা শিক্ষাও সে টানে: মিথ্যা অভিযোগ আসবে, বন্ধুর বেশে শত্রুও আসবে, তবু দৃঢ় থেকে আল্লাহর উপর ভরসা করে কাজে লেগে থাকতে হবে। ছোট আকারে কথাটা সবার বেলায় খাটে। কেউ আমার সামনে রাজি হবে, আড়ালে গিয়ে তা ভেঙে দেবে। হকের প্রশ্ন থাকলে আমি তা খোলাখুলিই চাইতে পারি। বাকিটা লেখা হয়ে আছে। আমার জন্য থাকে ঘর থেকে বেরিয়েও নিজের কথা রাখা।"
+          }
+        ]
+      }
+    ]
+  },
   "4:82": {
     "sections": [
       {

@@ -60353,6 +60353,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Be glad of the good that reaches others, join the work before you know what it will pay, and keep the word success for what Allah calls success.",
     "lessonBn": "অন্যের কাছে পৌঁছানো কল্যাণে খুশি হোন, কী মিলবে তা জানার আগেই ভালো কাজে শরিক হোন, আর সাফল্য নামটা তুলে রাখুন সেই জিনিসের জন্য, আল্লাহ যাকে সাফল্য বলেন।"
+  },
+  "4:81": {
+    "reflectionEn": "In front of the Prophet ﷺ they had one word ready: obedience. Then they went out, and a party of them spent the night arranging something other than what he had said. They chose an hour with no onlookers, and the verse tells us that Allah was writing. The Prophet ﷺ is told only to turn away from them and rely on Allah, who is enough. These were people whose hearts Allah knew. I do not know anyone's heart, so the verse gives me no right to call another person a hypocrite. It leaves me with a question about my own word. What becomes of the yes I gave in the room, once the door has closed and nobody who heard it is near?",
+    "reflectionBn": "নবী ﷺ-এর সামনে তাদের মুখে একটা শব্দ তৈরিই থাকত: আনুগত্য। তারপর তারা বেরিয়ে যেত, আর তাদের একটা দল রাত জেগে ঠিক করত এমন কিছু, যা তাঁর কথার সঙ্গে মেলে না। সময়টা তারা বেছে নিয়েছিল এমন, যখন দেখার কেউ নেই। আয়াত জানায়, আল্লাহ তখন লিখছিলেন। নবী ﷺ-কে বলা হলো শুধু তাদের থেকে মুখ ফিরিয়ে নিতে আর আল্লাহর উপর ভরসা করতে, তিনিই যথেষ্ট। এদের অন্তরের খবর আল্লাহ জানতেন। আমি কারও অন্তরের খবর জানি না, তাই কাউকে মুনাফিক বলার অধিকার এ আয়াত আমাকে দেয় না। সে আমার সামনে রাখে আমারই কথা নিয়ে একটা প্রশ্ন। সবার সামনে যে হ্যাঁ বলে এলাম, দরজা বন্ধ হওয়ার পর, যারা শুনেছিল তারা দূরে চলে গেলে, সেই হ্যাঁ-র কী হয়?",
+    "pointsEn": [
+      "What did I agree to this week in front of someone, and quietly drop once they were gone?",
+      "Is there a part of my obedience to Allah that exists only while people can see it?",
+      "What do my night hours hold when nobody is watching how I spend them?",
+      "When someone agrees with me openly and works against me behind my back, can I leave it with Allah and go on with what is right?",
+      "Whom have I labelled in my mind over something only Allah can see?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কারও সামনে কোন কথায় রাজি হয়েছি, আর সে চলে যেতেই চুপচাপ ছেড়ে দিয়েছি?",
+      "আল্লাহর প্রতি আমার আনুগত্যের এমন কোনো অংশ কি আছে, যা মানুষ দেখলে থাকে, না দেখলে থাকে না?",
+      "কেউ যখন দেখছে না, আমার রাতের সময়টুকু তখন কীসে কাটে?",
+      "কেউ সামনে আমার সঙ্গে একমত হয়ে আড়ালে উল্টো কাজ করলে, আমি কি বিষয়টা আল্লাহর হাতে ছেড়ে ঠিক কাজটা চালিয়ে যেতে পারি?",
+      "যে বিষয় শুধু আল্লাহই দেখেন, তা নিয়ে মনে মনে কাকে আমি দাগিয়ে রেখেছি?"
+    ],
+    "lessonEn": "Let your yes mean the same alone as it does in company, and when others go back on theirs, leave it to Allah and carry on with what is right.",
+    "lessonBn": "সবার সামনে দেওয়া কথা একা থাকলেও রাখুন, আর অন্যরা কথা ভাঙলে তা আল্লাহর হাতে ছেড়ে ঠিক কাজে লেগে থাকুন।"
   }
 };
 
