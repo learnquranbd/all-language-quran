@@ -159,6 +159,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "76:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Beginning With a Name",
+          "bn": "যে শুরুর নাম আছে"
+        },
+        "p": [
+          {
+            "en": "Inna khalaqna-l-insana min nutfatin amshajin nabtalihi fa-ja'alnahu sami'an basira: indeed, We created man from a mingled drop, to test him, and We made him hearing and seeing. The verse is ten Arabic words. 76:1 looked back to a time when man was not a thing mentioned. This verse names what he began from, says that he is tested, and says what he was given.",
+            "bn": "ইন্না খালাকনাল ইনসানা মিন নুতফাতিন আমশাজিন নাবতালীহি ফাজাআলনাহু সামীআম বাসীরা: আমি মানুষকে সৃষ্টি করেছি মিশ্রিত এক বিন্দু থেকে, তাকে পরীক্ষা করব বলে, আর তাকে করেছি শ্রবণ ও দৃষ্টিশক্তির অধিকারী। আরবিতে শব্দ দশটি। ৭৬:১ ফিরে তাকিয়েছিল এমন এক সময়ের দিকে, যখন মানুষ উল্লেখ করার মতো কিছুই ছিল না। এ আয়াত বলে দেয় তার শুরু কী থেকে, জানায় যে তার পরীক্ষা হচ্ছে, আর জানায় তাকে কী দেওয়া হয়েছে।"
+          },
+          {
+            "en": "Who is man here? On 76:1 the commentators divided between Adam (AS) and all of us, and the reflection there sets out both views. Here those who take up the question agree. At-Tabari says the offspring of Adam, al-Baghawi says the same, and al-Qurtubi adds that there is no dispute about it. As-Sa'di puts the two beginnings in order: Allah created Adam, the father, from clay, and then continued his descendants from a mingled drop. The sentence is about whoever receives it.",
+            "bn": "এখানে মানুষ বলতে কে? ৭৬:১ আয়াতে তাফসীরকারেরা দুই ভাগ হয়েছিলেন: কেউ বলেছেন আদম (আঃ), কেউ বলেছেন আমরা সবাই। দুই মতই সেখানকার আলোচনায় আছে। এখানে যাঁরা প্রশ্নটা তুলেছেন, তাঁরা একমত। তাবারী বলেন আদমের বংশধর, বাগাভীও তাই বলেন, আর কুরতুবী যোগ করেন যে এতে কোনো মতভেদ নেই। সা'দী দুই শুরুকে পরপর সাজান: আল্লাহ পিতা আদমকে সৃষ্টি করলেন মাটি থেকে, তারপর তাঁর বংশধারা চালু রাখলেন মিশ্রিত বিন্দু থেকে। কাজেই কথাটা যার কাছেই পৌঁছায়, তাকে নিয়েই।"
+          },
+          {
+            "en": "One limit should be stated at the start. What follows reports how these commentators understood the words. It does not claim that the verse foretold any later discovery, and it does not measure the verse by one. The stages a child passes through are told in the reflections on 22:5, 71:14 and 75:37, and again where the Qur'an lists them, from 23:12 to 23:14, so they are not retold here. This verse has its own subject: a mingled beginning, a test, and two gifts.",
+            "bn": "শুরুতেই একটি সীমা বলে রাখা দরকার। তাফসীরকারেরা শব্দগুলো কীভাবে বুঝেছেন, এ লেখা শুধু তা-ই জানায়। আয়াতটি পরের যুগের কোনো আবিষ্কারের আগাম খবর দিয়েছে, এমন দাবি এখানে নেই। কোনো আবিষ্কার দিয়ে আয়াতকে মাপাও হচ্ছে না। সন্তান যেসব ধাপ পার হয়, তার কথা আছে ২২:৫, ৭১:১৪ ও ৭৫:৩৭ আয়াতের আলোচনায়, আর কুরআন যেখানে ধাপগুলো পরপর গুনে দেয়, সেই ২৩:১২ থেকে ২৩:১৪ আয়াতে। তাই এখানে তা আবার বলা হলো না। এ আয়াতের নিজের বিষয় আলাদা: মিশ্রিত এক শুরু, এক পরীক্ষা, আর দুটি দান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Little Water in a Vessel",
+          "bn": "পাত্রে রাখা একটু পানি"
+        },
+        "p": [
+          {
+            "en": "Nutfa is a homely word. At-Tabari explains it as any small amount of water in a vessel, whether a well or a waterskin, and al-Qurtubi says much the same, describing it also as water that drips. Both bring a line in which 'Abdullah ibn Rawahah (RA) speaks to his own soul. In al-Qurtubi's fuller form it runs: \"Why do I see you disliking the Garden? Are you anything but a nutfa in a waterskin?\" (our translation).",
+            "bn": "নুতফা একেবারে ঘরোয়া শব্দ। তাবারীর ব্যাখ্যায় এর মানে পাত্রে থাকা যেকোনো অল্প পানি, তা কুয়া হোক বা মশক। কুরতুবীও প্রায় একই কথা বলেন, সঙ্গে জানান যে এ হলো ফোঁটা ফোঁটা ঝরা পানি। দুজনেই এমন এক পঙ্‌ক্তি আনেন, যেখানে আব্দুল্লাহ ইবন রাওয়াহা (রাঃ) নিজের নফসের সঙ্গে কথা বলছেন। কুরতুবীর কাছে পঙ্‌ক্তিটি আরও পূর্ণ: \"কী হলো, তোমাকে যে দেখি জান্নাত অপছন্দ করছ? মশকের ভেতর একটু নুতফা ছাড়া তুমি আর কী?\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "Al-Qurtubi says he was reproaching himself, and that shows what the word can do. A Companion turns it on his own reluctance, not on anyone else. As-Sa'di takes the same direction when he glosses the drop as lowly water, which people find distasteful. In both places the word is aimed at pride. It gives no reason to despise the body, and none to think less of the mother and father through whom a person came.",
+            "bn": "কুরতুবী বলেন, তিনি নিজেকেই তিরস্কার করছিলেন। শব্দটা কী কাজ করতে পারে, তা এতেই বোঝা যায়। একজন সাহাবী একে লাগান নিজের অনীহার বিরুদ্ধে, অন্য কারও বিরুদ্ধে নয়। সা'দীও একই দিকে যান, যখন তিনি বিন্দুটিকে বলেন তুচ্ছ পানি, যা মানুষের কাছে অরুচিকর। দুই জায়গাতেই নিশানা হলো অহংকার। এতে শরীরকে ঘৃণা করার কোনো কারণ নেই। যে মা-বাবার মাধ্যমে মানুষ আসে, তাঁদের খাটো করে দেখারও কোনো কারণ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mingled, but Mingled How?",
+          "bn": "মিশ্রণটা আসলে কীসের"
+        },
+        "p": [
+          {
+            "en": "Amshaj means mixed things. At-Tabari and al-Qurtubi give its singular as mishj or mashij, from a verb that means to mix one thing with another. What is mixed? The first answer is the fluid of the man and the fluid of the woman, when they come together. At-Tabari carries it from Ibn 'Abbas (RA), 'Ikrimah, ar-Rabi' ibn Anas, al-Hasan and Mujahid, and Ibn Kathir names the same five. Al-Muyassar explains the verse this way as well.",
+            "bn": "আমশাজ মানে মিশে থাকা জিনিস। তাবারী ও কুরতুবী এর একবচন বলেন মিশজ বা মাশীজ, আর যে ক্রিয়া থেকে এসেছে তার অর্থ একটার সঙ্গে আরেকটা মেশানো। কী মিশেছে? প্রথম উত্তর: পুরুষের পানি আর নারীর পানি, যখন দুটি একত্র হয়। তাবারী এ মত আনেন ইবন আব্বাস (রাঃ), ইকরিমা, রাবী ইবন আনাস, হাসান ও মুজাহিদ থেকে। ইবন কাসীরও এই পাঁচজনের নামই নেন। মুয়াসসারও আয়াতটিকে এভাবেই ব্যাখ্যা করে।"
+          },
+          {
+            "en": "The second answer is the stages a person passes through: a drop, then a clot, then a lump, then bones clothed with flesh. At-Tabari reports it from Qatadah, and in other chains from Ibn 'Abbas and 'Ikrimah too, so those two names stand on both sides. Others took the word of the drop's hues, as Mujahid does in some reports, or of its veins, a view al-Baghawi gives from Ibn Mas'ud (RA). At-Tabari lists all of these before he weighs them.",
+            "bn": "দ্বিতীয় উত্তর: মানুষ যেসব ধাপ পার হয়ে আসে। প্রথমে বিন্দু, তারপর জমাট রক্ত, তারপর মাংসপিণ্ড, তারপর হাড়, যার উপর মাংসের আবরণ। তাবারী এটি বর্ণনা করেন কাতাদা থেকে, আর অন্য সনদে ইবন আব্বাস ও ইকরিমা থেকেও। ফলে এই দুজনের নাম দুই দিকেই পাওয়া যায়। কেউ কেউ শব্দটিকে নিয়েছেন বিন্দুর রং অর্থে, কিছু বর্ণনায় মুজাহিদের কথাও তাই। আবার কেউ নিয়েছেন তার শিরা অর্থে, বাগাভী এ মত দেন ইবন মাসউদ (রাঃ) থেকে। তাবারী আগে সবগুলো মত সাজান, তারপর যাচাই করেন।"
+          },
+          {
+            "en": "He finds the first answer nearest to what is right, and his reason is a close reading of the words. Allah described the drop itself as mingled. Once it has become a clot, at-Tabari says, it has passed beyond the meaning of a drop, so how could it be a mingled drop while it is a clot? The other reading keeps its support: al-Qurtubi sets beside Qatadah's view the opening of the passage in Surat al-Mu'minun, 23:12, on man's creation from an extract of clay.",
+            "bn": "তাঁর কাছে প্রথম মতটিই সঠিকের সবচেয়ে কাছাকাছি, আর যুক্তিটা আসে শব্দের দিকে মন দিয়ে তাকানো থেকে। আল্লাহ মিশ্রিত বলেছেন বিন্দুকেই। তাবারী বলেন, বিন্দু যখন জমাট রক্ত হয়ে গেল, তখন তো তা আর বিন্দুর অর্থে রইল না। তাহলে জমাট রক্ত থাকা অবস্থায় তা মিশ্রিত বিন্দু হয় কী করে? অন্য মতটিরও নিজের সমর্থন আছে। কাতাদার কথার পাশে কুরতুবী রাখেন সূরা আল-মুমিনূনের সেই অংশের শুরু, ২৩:১২, যেখানে মাটির নির্যাস থেকে মানুষ সৃষ্টির কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Male and Female, Both Present",
+          "bn": "নারী ও পুরুষ, দুজনেই আছেন"
+        },
+        "p": [
+          {
+            "en": "There is a small puzzle of grammar here. The drop is one, yet amshaj is a plural. Al-Qurtubi passes on an explanation from scholars of meaning: the word gathers several things but has the sense of a singular, because it describes the drop, just as Arabic says burmatun a'shar of a cooking pot and thawbun akhlaq of a garment. So a single drop is described by a word that holds more than one thing inside it.",
+            "bn": "এখানে ব্যাকরণের ছোট্ট একটা ধাঁধা আছে। বিন্দু তো একটি, অথচ আমশাজ শব্দটি বহুবচন। অর্থবিশারদদের একটি ব্যাখ্যা কুরতুবী তুলে ধরেন: শব্দটি অনেক কিছুকে জড়ো করে, তবু অর্থে একবচন, কারণ তা বিন্দুরই বিশেষণ। আরবিতে যেমন হাঁড়ির বেলায় বলা হয় বুরমাতুন আ'শার, আর কাপড়ের বেলায় সাওবুন আখলাক। কাজেই একটিমাত্র বিন্দুর পরিচয় দেওয়া হচ্ছে এমন শব্দে, যার ভেতরে একের বেশি জিনিস ধরা আছে।"
+          },
+          {
+            "en": "Among at-Tabari's reports is one in which Mujahid supports the first answer with another verse. Allah created the child, he says, from the fluid of the man and the fluid of the woman, and Allah has said: O mankind, indeed We created you from male and female (49:13). Mujahid quotes only that much. The same verse goes on to say that the most honoured before Allah is the most mindful of Him. Read beside it, the mingled drop leaves little room for boasting about ancestry.",
+            "bn": "তাবারীর বর্ণনাগুলোর একটিতে মুজাহিদ প্রথম উত্তরের পক্ষে আরেকটি আয়াত আনেন। তিনি বলেন, আল্লাহ সন্তানকে সৃষ্টি করেছেন পুরুষের পানি ও নারীর পানি থেকে, আর আল্লাহ তো বলেছেন: হে মানুষ, আমি তোমাদের সৃষ্টি করেছি এক পুরুষ ও এক নারী থেকে (৪৯:১৩)। মুজাহিদ এটুকুই উদ্ধৃত করেন। ওই আয়াতই পরে বলে, আল্লাহর কাছে সবচেয়ে সম্মানিত সে, যে সবচেয়ে বেশি তাকওয়াবান। এর পাশে রেখে পড়লে মিশ্রিত বিন্দুর কথায় বংশ নিয়ে বড়াই করার জায়গা আর তেমন থাকে না।"
+          },
+          {
+            "en": "On this reading neither parent is left out of the sentence. The reflection on 86:6 asks how two waters can be named as one, and that need not be repeated. One thought can be added, for the reader and not as a gloss. Someone who has been hurt by one side of the family, or who never knew it, still has a beginning that is not in doubt. The verse opens with We created, and that comes before every family story.",
+            "bn": "এ পাঠে বাবা বা মা, কেউই বাক্য থেকে বাদ পড়েন না। দুই পানিকে কীভাবে এক নামে ডাকা যায়, সে কথা ৮৬:৬ আয়াতের আলোচনায় আছে, এখানে আর বলার দরকার নেই। একটি ভাবনা শুধু যোগ করা যায়, তাফসীর হিসেবে নয়, পাঠকের জন্য। পরিবারের কোনো এক দিক থেকে যিনি কষ্ট পেয়েছেন, কিংবা সেই দিকটিকে কখনো চেনেনইনি, তাঁর শুরুটাও কিন্তু অনিশ্চিত নয়। আয়াত শুরু হয় 'আমি সৃষ্টি করেছি' দিয়ে, আর সে কথা সব পারিবারিক কাহিনির আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Test Is Made Of",
+          "bn": "কী দিয়ে এই পরীক্ষা"
+        },
+        "p": [
+          {
+            "en": "Nabtalihi: We test him. At-Tabari and Ibn Kathir gloss it with one plain verb, We try him. What does the trying consist of? Al-Qurtubi gives two answers. Al-Kalbi says it is by good and by ill. Al-Hasan says that a person's thanks are tried in ease and his patience in hardship. The two sit well together, and 21:35, which has its own reflection, says it outright: Allah tests people with evil and with good.",
+            "bn": "নাবতালীহি: আমি তাকে পরীক্ষা করি। তাবারী ও ইবন কাসীর এর ব্যাখ্যায় সোজা একটি ক্রিয়াই রাখেন: আমি তাকে যাচাই করি। যাচাই হয় কী দিয়ে? কুরতুবী দুটি উত্তর দেন। কালবী বলেন, ভালো দিয়ে আর মন্দ দিয়ে। হাসান বলেন, সুখের সময় যাচাই হয় মানুষের শোকর, আর কষ্টের সময় তার সবর। দুটি কথা পাশাপাশি ভালোই মানায়। ২১:৩৫ আয়াত, যার আলাদা আলোচনা আছে, কথাটা খোলাখুলি বলে দেয়: আল্লাহ মানুষকে মন্দ দিয়েও পরীক্ষা করেন, ভালো দিয়েও।"
+          },
+          {
+            "en": "Others look to duty. Al-Baghawi says He tests him by command and prohibition, and al-Muyassar by the obligations of the religion, which come to him later. Al-Qurtubi records a similar sense, We charge him with duties, and under it Muqatil's view that this means deeds, after the creating is done. On these readings the test is no trap laid for anyone. It is a life with responsibilities in it.",
+            "bn": "অন্যরা তাকান দায়িত্বের দিকে। বাগাভী বলেন, আল্লাহ তাকে পরীক্ষা করেন আদেশ ও নিষেধ দিয়ে। মুয়াসসার বলে, শরীয়তের বিধিবিধান দিয়ে, যা তার উপর আসে পরে। কুরতুবীও কাছাকাছি এক অর্থ আনেন, আমি তাকে দায়িত্ব দিই, আর এর অধীনে রাখেন মুকাতিলের মত: সৃষ্টির পর আমল দিয়ে। এসব পাঠে পরীক্ষা মানে কাউকে ফাঁদে ফেলা নয়। পরীক্ষা মানে এমন এক জীবন, যাতে দায়িত্ব আছে।"
+          },
+          {
+            "en": "Two more readings stay close to the drop. From Ibn 'Abbas (RA), al-Qurtubi relays: We turn him through form after form of creation, in order to test him by good and ill. As-Sa'di makes the beginning itself the test. Will a person see his first state and take heed of it, or will he forget it and be deceived by his own self? That question can be asked in the middle of a success as easily as in a loss.",
+            "bn": "আরও দুটি পাঠ বিন্দুর কাছাকাছিই থাকে। ইবন আব্বাস (রাঃ) থেকে কুরতুবী আনেন: আমি তাকে সৃষ্টির রূপের পর রূপ পার করাই, যাতে ভালো ও মন্দ দিয়ে তাকে পরীক্ষা করি। আর সা'দীর কাছে শুরুটাই পরীক্ষা। মানুষ কি নিজের প্রথম অবস্থার দিকে তাকিয়ে সজাগ হবে, নাকি তা ভুলে গিয়ে নিজের নফসের ধোঁকায় পড়বে? এ প্রশ্ন ক্ষতির দিনে যেমন করা যায়, সাফল্যের মাঝখানেও তেমনি করা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Does the Sentence Run Backwards?",
+          "bn": "বাক্যের ক্রম কি উল্টো"
+        },
+        "p": [
+          {
+            "en": "The verse says that Allah tests man, and then, so We made him hearing and seeing. Some scholars of Arabic held that the sense runs the other way. Al-Qurtubi names al-Farra': the meaning, and Allah knows best, is We made him hearing and seeing in order to test him, so what is placed first belongs, in meaning, after. Al-Baghawi reports this from some of the people of Arabic. Both commentators give the reason: testing takes place only once the creation is complete.",
+            "bn": "আয়াত আগে বলে আল্লাহ মানুষকে পরীক্ষা করেন, তারপর বলে, তাই তাকে করেছি শ্রবণ ও দৃষ্টিশক্তির অধিকারী। আরবি ভাষার কোনো কোনো পণ্ডিতের মতে অর্থের ক্রম আসলে উল্টো। কুরতুবী ফাররার নাম নেন। তাঁর কথায় অর্থ দাঁড়ায়, আর আল্লাহই ভালো জানেন: আমি তাকে শ্রবণ ও দৃষ্টিশক্তি দিয়েছি, যাতে তাকে পরীক্ষা করি। অর্থাৎ যা আগে বসেছে, অর্থে তার জায়গা পরে। বাগাভী এ মত আনেন আরবি ভাষার কিছু পণ্ডিতের বরাতে। কারণটা দুই তাফসীরকারই দেন: সৃষ্টি পূর্ণ হওয়ার আগে পরীক্ষা হয় না।"
+          },
+          {
+            "en": "At-Tabari knows this view and sees no sound basis for it. Testing, he says, depends on sound faculties and a mind free of impairment, even where hearing and sight are absent. Why, then, are the two named? To remind us of Allah's favours, he answers, and to point to the place where thanks are due. As for the test, it comes with being created sound in nature and in mind, and he cites 51:56, on jinn and mankind being created only to worship Allah.",
+            "bn": "তাবারী এ মত জানেন, কিন্তু এর কোনো সঠিক ভিত্তি দেখেন না। তিনি বলেন, পরীক্ষা নির্ভর করে সুস্থ সামর্থ্য আর ত্রুটিমুক্ত বোধশক্তির উপর, শ্রবণ ও দৃষ্টি না থাকলেও। তাহলে এ দুটির নাম এল কেন? তাঁর উত্তর: আল্লাহর নিয়ামত মনে করিয়ে দিতে, আর শোকরের জায়গাটা দেখিয়ে দিতে। পরীক্ষার ভিত্তি হলো সুস্থ স্বভাব ও সুস্থ বোধ নিয়ে সৃষ্টি হওয়া। এর পক্ষে তিনি আনেন ৫১:৫৬ আয়াত, যেখানে আছে জিন ও মানুষের সৃষ্টি শুধু আল্লাহর ইবাদতের জন্য।"
+          },
+          {
+            "en": "Put simply, on the first view hearing and sight are given for the test; on the second they are gifts named beside it, and the test would stand without them. Al-Muyassar, whose wording is given under 76:3, ties the two senses to the test as well, though it does not discuss the order of the words. The difference concerns how one sentence is built. No one on either side doubts that man is tested, or that his hearing and sight come from Allah.",
+            "bn": "সোজা কথায়, প্রথম মতে শ্রবণ ও দৃষ্টি দেওয়া হয়েছে পরীক্ষার জন্যই। দ্বিতীয় মতে এ দুটি পরীক্ষার পাশে উল্লেখ করা দান, এগুলো ছাড়াও পরীক্ষা থাকত। মুয়াসসারও এ দুই শক্তিকে পরীক্ষার সঙ্গে জুড়ে দেয়, তার কথাগুলো ৭৬:৩ আয়াতের আলোচনায় আছে। তবে শব্দের আগে-পরে নিয়ে সে কিছু বলে না। মতভেদটা একটি বাক্যের গড়ন নিয়ে। মানুষের পরীক্ষা হয়, আর তার শোনা ও দেখার শক্তি আল্লাহর দেওয়া, এ নিয়ে কোনো পক্ষেরই সন্দেহ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Those Without Either Sense",
+          "bn": "যিনি শোনেন না বা দেখেন না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's remark matters to anyone who meets this verse without hearing, or without sight. In his account such a person is not outside it. The verse speaks of mankind in general and names two gifts that are generally given. It does not say that someone who lacks one of them is less honoured, or that the lack is a punishment, and none of the commentaries read here says so on this verse. It is no slight to anyone who is deaf or blind.",
+            "bn": "যিনি কানে শোনেন না, কিংবা চোখে দেখেন না, তাঁর কাছে এ আয়াত পৌঁছালে তাবারীর কথাটির আলাদা মূল্য আছে। তাঁর ব্যাখ্যায় এমন মানুষ আয়াতের বাইরে নন। আয়াত বলছে গোটা মানবজাতির কথা, আর এমন দুটি দানের নাম নিচ্ছে যা সাধারণত মানুষ পায়। যাঁর একটি নেই তাঁর সম্মান কম, কিংবা না থাকাটা কোনো শাস্তি, আয়াত এমন কথা বলে না। এখানে দেখা কোনো তাফসীরেও এ আয়াতের আলোচনায় তেমন কথা নেই। বধির বা অন্ধ কারও প্রতি এতে কোনো তাচ্ছিল্য নেই।"
+          },
+          {
+            "en": "Elsewhere the Qur'an places the loss that matters most in the heart: it is not the eyes that are blind, but the hearts within the breasts (22:46). The reflection on 8:22 shows the same of deafness, and in 24:61 the blind are the first of those told there is no blame on them. So this verse licenses nothing against any living person or community. Whatever reaches someone, through sound, print, touch, signs or another's patience, can be met with thanks.",
+            "bn": "কুরআন অন্য জায়গায় জানিয়ে দেয়, সবচেয়ে বড় হারানোটা অন্তরের: চোখ তো অন্ধ হয় না, অন্ধ হয় বুকের ভেতরের অন্তর (২২:৪৬)। বধিরতার বেলায়ও কথাটা তা-ই, ৮:২২ আয়াতের আলোচনায় তা আছে। আর যাদের উপর কোনো দোষ নেই বলে জানানো হয়েছে, ২৪:৬১ আয়াতে তাদের মধ্যে সবার আগে আছেন অন্ধ মানুষ। কাজেই এ আয়াত জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। আওয়াজ, লেখা, স্পর্শ, ইশারা বা অন্য কারও ধৈর্য, যে পথেই কারও কাছে কিছু পৌঁছাক, তার জবাব হতে পারে শোকর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Favour, Kindness, and a Proof",
+          "bn": "নিয়ামত, মমতা আর দলিল"
+        },
+        "p": [
+          {
+            "en": "Fa-ja'alnahu sami'an basira. At-Tabari puts it plainly: We made him possessed of hearing to hear with and sight to see with. Then he says what the giving was: a favour from Allah to His servants, kindness from Him to them, and a proof for Him against them. The first two ask for thanks. The third asks for care, since a gift that is also a proof is one a person will answer for.",
+            "bn": "ফাজাআলনাহু সামীআম বাসীরা। তাবারী সহজ ভাষায় বলেন: আমি তাকে দিয়েছি শোনার জন্য শ্রবণশক্তি আর দেখার জন্য দৃষ্টিশক্তি। তারপর বলেন, এই দেওয়াটা কী ছিল: বান্দাদের প্রতি আল্লাহর নিয়ামত, তাদের প্রতি তাঁর মমতা, আর তাদের বিপক্ষে তাঁর দলিল। প্রথম দুটি চায় শোকর। তৃতীয়টি চায় সাবধানতা, কারণ যে দান একই সঙ্গে দলিল, তার জবাবও দিতে হবে।"
+          },
+          {
+            "en": "What are the two for? Al-Qurtubi records an answer: hearing with which to hear guidance, and sight with which to see it. As-Sa'di, speaking of people in general, widens the list to all the powers, inner and outer, given so that a person can reach his aims. The commentaries read here attach no graded hadith to these words.",
+            "bn": "এ দুটি কীসের জন্য? কুরতুবী একটি উত্তর আনেন: এমন শ্রবণ যা দিয়ে সে হিদায়াত শুনবে, এমন দৃষ্টি যা দিয়ে সে হিদায়াত দেখবে। সা'দী সাধারণভাবে মানুষের কথা বলতে গিয়ে তালিকাটা বড় করেন: ভেতরের ও বাইরের সব শক্তি, যাতে মানুষ নিজের লক্ষ্যে পৌঁছাতে পারে। এখানে দেখা তাফসীরগুলো এ কথার সঙ্গে মান উল্লেখ করা কোনো হাদিস জোড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What I Do With This Much",
+          "bn": "এতটুকু পেয়ে আমি কী করি"
+        },
+        "p": [
+          {
+            "en": "The next verse, 76:3, says that Allah guided man to the way, whether he is grateful or ungrateful. By then he has been created, given means to take in the truth, and shown the road, and none of it was his own work. So, once a day, before speaking of what I have achieved, I can recall the little water I began as. Then I can name the day honestly, ease or hardship, and give it what al-Hasan says it is testing: my thanks, or my patience.",
+            "bn": "পরের আয়াত ৭৬:৩ বলে, আল্লাহ মানুষকে পথ দেখিয়ে দিয়েছেন, সে কৃতজ্ঞ হোক বা অকৃতজ্ঞ। ততক্ষণে তাকে সৃষ্টি করা হয়েছে, সত্য গ্রহণের উপায় দেওয়া হয়েছে, রাস্তাও দেখানো হয়েছে। এর কোনোটিই তার নিজের অর্জন নয়। তাই দিনে একবার, নিজের সাফল্যের গল্প করার আগে, মনে করতে পারি সেই সামান্য পানির কথা, যা দিয়ে আমার শুরু। তারপর দিনটাকে সৎভাবে চিনে নিতে পারি: সুখের, নাকি কষ্টের? আর হাসানের কথা অনুযায়ী দিনটি যা যাচাই করছে, তা-ই দিতে পারি: শোকর, অথবা সবর।"
+          }
+        ]
+      }
+    ]
+  },
   "76:3": {
     "sections": [
       {

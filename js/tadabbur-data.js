@@ -66947,6 +66947,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Qur'an's rank is settled with Allah and does not wait for our approval; honour it by opening it, trusting its wisdom and yielding to what it asks.",
     "lessonBn": "কুরআনের মর্যাদা আল্লাহর কাছেই ঠিক হয়ে আছে, আমাদের স্বীকৃতির অপেক্ষায় নেই। তাকে সম্মান করুন তা খুলে পড়ে, তার হিকমতে ভরসা রেখে, আর তার কথা মেনে।"
+  },
+  "76:2": {
+    "reflectionEn": "I did not begin as someone. I began as a small mingled drop, from a father and a mother, and I had no say in it. The verse sets that beginning beside two other things: I am being tested, and I was given ways to take in the world. It does not say this to shame the body, or the parents I came through. It says it so that I remember. Some people hear and see, and some do not, and the verse is no slight to them. Whatever reaches me, by whichever door, is a favour to be thanked for. So the question it leaves me with is a simple one: having been given this much, what am I doing with it today?",
+    "reflectionBn": "শুরুতে আমি কেউ ছিলাম না। ছিলাম বাবা আর মায়ের থেকে আসা সামান্য এক মিশ্রিত বিন্দু, তাতে আমার কোনো হাতও ছিল না। আয়াতটি সেই শুরুর পাশে আরও দুটি কথা রাখে: আমার পরীক্ষা চলছে, আর জগৎকে জানার উপায় আমাকে দেওয়া হয়েছে। শরীরকে ছোট করতে এ কথা বলা হয়নি, যে মা-বাবার মাধ্যমে এসেছি তাঁদের ছোট করতেও নয়। বলা হয়েছে, যেন মনে রাখি। কেউ শোনে ও দেখে, কেউ শুনতে বা দেখতে পায় না। এ আয়াতে তাদের প্রতি কোনো তাচ্ছিল্য নেই। যে দরজা দিয়েই হোক, আমার কাছে যা পৌঁছায় তা এক নিয়ামত, তার শোকর করা চাই। তাই শেষে প্রশ্নটা সোজা: এত কিছু পেয়ে আজ আমি তা দিয়ে কী করছি?",
+    "pointsEn": [
+      "When did I last remember how small my beginning was, and did it change the way I spoke to someone?",
+      "Is my test at the moment in ease or in hardship, and am I answering it with thanks or with patience?",
+      "What did I take in today, by ear, eye or hand, that I would be glad to be asked about?",
+      "What could I say to Allah today about the two people I came through, whether that story is easy or painful?",
+      "Is anyone near me left out because they cannot hear or see, and what can I change about that this week?"
+    ],
+    "pointsBn": [
+      "নিজের শুরুটা কত সামান্য ছিল, শেষ কবে সে কথা মনে করেছি? তাতে কারও সঙ্গে আমার কথা বলার ধরন কি বদলেছে?",
+      "এখন আমার পরীক্ষা কি সুখের মধ্যে, নাকি কষ্টের মধ্যে? আমি কি তার জবাব শোকর দিয়ে দিচ্ছি, নাকি সবর দিয়ে?",
+      "কান, চোখ বা হাত দিয়ে আজ এমন কী গ্রহণ করেছি, যার হিসাব চাইলে আমি খুশিমনে দিতে পারব?",
+      "যে দুজন মানুষের মাধ্যমে পৃথিবীতে এসেছি, তাঁদের কথা আজ আল্লাহকে কীভাবে বলতে পারি, সে কাহিনি সহজ হোক বা কষ্টের?",
+      "শুনতে বা দেখতে পায় না বলে আমার কাছের কেউ কি বাদ পড়ে যাচ্ছে? এ সপ্তাহে আমি তার জন্য কী বদলাতে পারি?"
+    ],
+    "lessonEn": "Remember the small beginning you were brought from, give thanks for every means of knowing you were given, and use it today to find the way and keep to it.",
+    "lessonBn": "যে সামান্য শুরু থেকে আপনাকে আনা হয়েছে তা মনে রাখুন, জানার যত উপায় পেয়েছেন তার শোকর করুন, আর আজই তা কাজে লাগান পথ চিনতে ও পথে টিকে থাকতে।"
   }
 };
 
