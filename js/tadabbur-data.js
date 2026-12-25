@@ -58793,6 +58793,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Wherever the day takes you, keep the same direction before Allah, because it is the truth from Him and nothing you do on the way escapes Him.",
     "lessonBn": "দিন আপনাকে যেখানেই নিয়ে যাক, আল্লাহর সামনে একই দিকে স্থির থাকুন। কারণ এ তাঁর পক্ষ থেকে সত্য, আর পথে আপনি যা করেন তার কিছুই তাঁর অগোচরে নয়।"
+  },
+  "2:110": {
+    "reflectionEn": "Some days are mostly waiting. A quarrel is not settled, an answer has not come, and the heart wants something large to do. The verse before this one asked for pardon until Allah brings His command. This one says what to do with the hours: pray, give, and keep sending good ahead. The surprise is in the words for yourselves. What leaves my hand is the part that stays mine; what I hold on to, I will one day leave. And nothing is lost on the way, because Allah sees it being sent: the gift nobody thanked me for, the prayer nobody noticed, and the grudge I thought I had hidden. What has already gone ahead of me, and what will I find when I arrive?",
+    "reflectionBn": "কিছু দিন কাটে শুধু অপেক্ষায়। ঝগড়া মেটেনি, উত্তর আসেনি, আর মন চায় বড় কিছু একটা করতে। আগের আয়াত বলেছিল, আল্লাহ তাঁর হুকুম আনা পর্যন্ত ক্ষমা করে যাও। এ আয়াত বলছে, সেই সময়টা কী দিয়ে ভরবেন: নামাজ, যাকাত, আর একের পর এক নেকি আগে পাঠানো। চমকটা 'নিজেদের জন্য' কথাটায়। হাত থেকে যা বেরিয়ে যায়, সেটুকুই আমার থাকে। যা আঁকড়ে ধরে রাখি, একদিন তা রেখেই চলে যেতে হবে। পথে কিছুই হারায় না, কারণ পাঠানোর মুহূর্তটাই আল্লাহ দেখছেন: যে দানের জন্য কেউ ধন্যবাদ দেয়নি, যে নামাজ কারও চোখে পড়েনি, আর যে ক্ষোভ লুকিয়ে রেখেছি ভেবেছিলাম। আমার আগে এর মধ্যে কী পৌঁছে গেছে? আর গিয়ে আমি কী পাব?",
+    "pointsEn": [
+      "What am I waiting for right now, and what have I stopped doing while I wait?",
+      "When I give, is my heart willing, or do I hand it over the way I would pay a fine?",
+      "If I counted only what I have already sent ahead, how much would I really own today?",
+      "After my last mistake, did I turn to prayer and giving, or only to explaining myself?",
+      "Which deed of mine this week would I be glad to find waiting for me, and which would I not?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে আমি কিসের অপেক্ষায় আছি? আর অপেক্ষা করতে করতে কোন আমলটা ছেড়ে দিয়েছি?",
+      "দেওয়ার সময় মন কি খুশি থাকে, নাকি জরিমানা শোধ করার মতো করে দিই?",
+      "শুধু যেটুকু আগে পাঠিয়েছি সেটুকু গুনলে, আজ আমার নিজের বলতে কতটা থাকে?",
+      "শেষ ভুলটার পরে আমি কি নামাজ আর দানের দিকে ফিরেছি, নাকি শুধু নিজের পক্ষে যুক্তি দিয়ে গেছি?",
+      "এ সপ্তাহের কোন কাজটা ওপারে গিয়ে পেলে আমি খুশি হব, আর কোনটা পেলে হব না?"
+    ],
+    "lessonEn": "Fill the time of waiting with prayer, zakah and quiet good: what you send ahead is what you will truly own, and Allah sees all of it.",
+    "lessonBn": "অপেক্ষার সময়টা নামাজ, যাকাত আর নীরব নেকি দিয়ে ভরে রাখুন। যা আগে পাঠাবেন, আসলে সেটুকুই আপনার, আর তার সবটাই আল্লাহ দেখেন।"
   }
 };
 

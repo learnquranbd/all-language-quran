@@ -8735,6 +8735,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:110": {
+    "sections": [
+      {
+        "h": {
+          "en": "Commands Given While Waiting",
+          "bn": "অপেক্ষার দিনে হাতের কাজ"
+        },
+        "p": [
+          {
+            "en": "Wa-aqimu as-salata wa-atu az-zakata: and establish the prayer and give the zakah. The verse before ended on a wait: pardon and overlook until Allah brings His command. What that command was, and how the commentators differ over it, is told in the article on 2:109. This verse fills the waiting. In 17 Arabic words it gives two commands, makes a promise, that whatever good you send ahead for yourselves you will find with Allah, and closes with a reason: Allah sees what you do.",
+            "bn": "ওয়া আকীমুস সালাতা ওয়া আতুয যাকাত: আর নামাজ কায়েম করো ও যাকাত দাও। আগের আয়াত থেমেছিল এক অপেক্ষায়: আল্লাহ তাঁর হুকুম আনা পর্যন্ত ক্ষমা করো ও উপেক্ষা করো। সেই হুকুম কী, আর তা নিয়ে মুফাসসিরদের মতভেদ কোথায়, সে কথা ২:১০৯ আয়াতের প্রবন্ধে আছে। এ আয়াত অপেক্ষার সময়টাকে কাজে ভরে দেয়। আরবিতে মাত্র ১৭টি শব্দ। তাতে আছে দুটি হুকুম, তারপর এক ওয়াদা: নিজেদের জন্য যে নেকিই আগে পাঠাবে, আল্লাহর কাছে তা পাবে। শেষে কারণটাও বলা আছে: তোমরা যা করো, আল্লাহ দেখেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, which comments on 2:109 and 2:110 together, reads the link this way. The believers are asked to go on with their prayer and zakah, and not to suppose that until they can take part in jihad, prayer and fasting alone will fail to bring them the merit they long for. They will be rewarded in full in the next world for every good deed, and not a particle of it will be lost. Ibn Kathir says Allah is urging them to be busy with what benefits them and what will return to them on the Day of Resurrection.",
+            "bn": "মাআরিফুল কুরআন ২:১০৯ আর ২:১১০ আয়াতের আলোচনা একসঙ্গে করেছে। যোগসূত্রটা সেখানে এ রকম: মুমিনদের বলা হচ্ছে নামাজ আর যাকাত চালিয়ে যেতে। তারা যেন না ভাবে, জিহাদে শরিক হওয়ার আগ পর্যন্ত শুধু নামাজ-রোজায় কাঙ্ক্ষিত মর্যাদা মিলবে না। প্রতিটি নেক কাজের পুরো প্রতিদান তারা আখিরাতে পাবে, এক কণাও নষ্ট হবে না। ইবন কাসীর বলেন, যা তাদের উপকারে আসবে আর কিয়ামতের দিন যার ফল তাদের কাছেই ফিরবে, আল্লাহ তাদের সেই কাজে ব্যস্ত থাকতে উৎসাহ দিচ্ছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Done Whole, Given Willingly",
+          "bn": "পুরোটা আদায়, খুশিমনে দান"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not repeat here what he has already explained, but he gives each command a line. Establishing the prayer is performing it with its limits and its obligations. Giving the zakah is handing it over with a willing heart, in the way it was made obligatory. The Muyassar is briefer still: perform the prayer in its correct form, and give the obligatory zakah. The article on 2:42 and 2:43 sets out the senses of iqamah and the roots proposed for the word zakah.",
+            "bn": "আগে যা ব্যাখ্যা করে এসেছেন, তাবারী এখানে তা আর খুলে বলেন না। তবে দুটি হুকুমেরই সারকথা এক লাইনে জানিয়ে দেন। নামাজ কায়েম করা মানে তার সীমা ও ফরজগুলোসহ তা আদায় করা। যাকাত দেওয়া মানে যেভাবে তা ফরজ হয়েছে সেভাবে খুশিমনে তা তুলে দেওয়া। মুয়াসসার আরও সংক্ষেপে বলে: নামাজ সঠিকভাবে আদায় করো, আর ফরজ যাকাত দাও। ইকামত শব্দের অর্থ আর যাকাত শব্দের উৎস নিয়ে আলোচনা আছে ২:৪২ ও ২:৪৩ আয়াতের প্রবন্ধে।"
+          },
+          {
+            "en": "So each command carries a how along with its what. By at-Tabari's definition, a prayer with its obligations cut short has not been established, and a zakah paid to the last coin with a resentful heart has missed something he put into the meaning of giving it. On 2:3, Ibn Kathir explains why the Quran so often joins prayer to spending. Prayer is the right of Allah and worship of Him; spending is kindness to creatures, a benefit that crosses over to them, and the nearest people have the first claim to it.",
+            "bn": "কাজেই প্রতিটি হুকুমের সঙ্গে শুধু 'কী করব' নয়, 'কীভাবে করব' কথাটাও জুড়ে আছে। তাবারীর সংজ্ঞা ধরলে, ফরজ কেটেছেঁটে পড়া নামাজ কায়েম করা হলো না। আর যে যাকাতের শেষ পয়সাটাও শোধ হয়েছে, কিন্তু মন ছিল বেজার, তাতেও দেওয়ার অর্থের একটা অংশ বাদ পড়ে গেল। কুরআন কেন বারবার নামাজের সঙ্গে খরচের কথা আনে, ২:৩ আয়াতে ইবন কাসীর তা বুঝিয়ে দেন। নামাজ আল্লাহর হক, তাঁরই ইবাদত। আর খরচ হলো সৃষ্টির প্রতি দয়া, যার উপকার অন্যের কাছে পৌঁছায়। সেখানে সবার আগে হক কাছের মানুষদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before You, Not Behind You",
+          "bn": "পেছনে ফেলে নয়, সামনে পাঠিয়ে"
+        },
+        "p": [
+          {
+            "en": "Wa-ma tuqaddimu li-anfusikum: and whatever you send ahead for yourselves. At-Tabari spells it out: whatever righteous deed you do in the days of your life, and so send on before your death as a store for yourselves in the life to come, you will find its reward with your Lord on the Day of Resurrection, and He will repay you for it. Al-Baghawi puts the verb in a word, tuslifu, you give in advance. On both readings the deed sets out first, and its owner meets it later.",
+            "bn": "ওয়ামা তুকাদ্দিমু লি-আনফুসিকুম: আর নিজেদের জন্য তোমরা যা কিছু আগে পাঠাও। তাবারী কথাটা ভেঙে বলেন। জীবনের দিনগুলোতে তোমরা যে নেক কাজই করো, আর মৃত্যুর আগেই আখিরাতে নিজেদের সঞ্চয় হিসেবে পাঠিয়ে দাও, কিয়ামতের দিন তোমাদের রবের কাছে তার সওয়াব পাবে, আর তিনি তার প্রতিদান দেবেন। বাগাভী ক্রিয়াটির অর্থ দেন এক শব্দে, তুসলিফূ, মানে তোমরা অগ্রিম দাও। দুজনের ব্যাখ্যাতেই আমল রওনা হয় আগে, আর আমলের মালিক গিয়ে তার দেখা পায় পরে।"
+          },
+          {
+            "en": "The words for yourselves turn giving around. What leaves my hand as zakah reaches someone else, and the time spent in prayer looks like time gone, yet the verse counts both as put by for me. Al-Qurtubi, on 2:223, notes that send ahead for yourselves is said there without naming what to send, and that this verse names it: good.",
+            "bn": "'নিজেদের জন্য' কথাটা দেওয়ার হিসাবটাই উল্টে দেয়। যাকাত হয়ে যা আমার হাত থেকে যায়, তা পৌঁছায় অন্যের কাছে। নামাজে কাটানো সময়টাও মনে হয় চলে যাওয়া সময়। অথচ আয়াতের চোখে দুটোই আমার নামে জমা। ২:২২৩ আয়াতে কুরতুবী ধরিয়ে দেন, সেখানে 'নিজেদের জন্য আগে পাঠাও' বলা হয়েছে, কিন্তু কী পাঠাতে হবে তা বলা হয়নি। এ আয়াত সেটা বলে দিয়েছে: নেকি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Word Good Covers",
+          "bn": "খাইর কতখানি জায়গা জুড়ে"
+        },
+        "p": [
+          {
+            "en": "Min khayrin: of good. How wide is it? At-Tabari answers in a line: good is the deed that pleases Allah. Al-Baghawi's first gloss is close to his, obedience and righteous deeds. Read this way, the promise runs past the two commands that come before it. Prayer and zakah are named, and then the verse opens out to every deed that pleases Him. The pardon asked for in 2:109 belongs here too, though it leaves no receipt and the person pardoned may never know.",
+            "bn": "মিন খাইর: যেকোনো নেকি। এর সীমানা কত দূর? তাবারীর উত্তর এক লাইনের: খাইর হলো সেই কাজ, যাতে আল্লাহ সন্তুষ্ট হন। বাগাভীর প্রথম ব্যাখ্যাও এর কাছাকাছি: আনুগত্য ও নেক আমল। এভাবে পড়লে ওয়াদাটা আগের দুটি হুকুম ছাড়িয়ে অনেক দূর চলে যায়। নামাজ আর যাকাতের নাম এসেছে, তারপর আয়াতের দরজা খুলে গেছে তাঁকে খুশি করা প্রতিটি কাজের জন্য। ২:১০৯ আয়াতে যে ক্ষমার কথা বলা হয়েছে, সেটাও এর ভেতরে। তার কোনো রসিদ থাকে না, যাকে ক্ষমা করা হলো সে হয়তো কোনোদিন জানতেও পারে না।"
+          },
+          {
+            "en": "Al-Baghawi then gives another view, introduced with it is said: by good He meant wealth, as in 2:180, if he leaves good, so what is meant here is zakah and charity. You will find it with Allah, he writes, even the morsel, like Uhud. He does not choose between the readings, and neither does this page. A sound narration about the worth of a single date given from honest earnings is quoted in the article on 30:39; it is general, not tied to this verse.",
+            "bn": "এরপর বাগাভী আরেকটি মত আনেন, 'বলা হয়েছে' কথাটি দিয়ে: খাইর বলতে এখানে সম্পদ বোঝানো হয়েছে, যেমন ২:১৮০ আয়াতে, যদি সে খাইর রেখে যায়। তাহলে এখানে কথাটা যাকাত ও সদকা নিয়ে। তিনি লেখেন, আল্লাহর কাছে তোমরা তা পাবে, এমনকি এক লোকমাও, উহুদ পাহাড়ের মতো। কোনটা ঠিক, তিনি তা বলেননি, এই লেখাও কোনো পক্ষ নিচ্ছে না। হালাল উপার্জন থেকে দেওয়া একটা খেজুরের মূল্য নিয়ে এক সহীহ হাদীস ৩০:৩৯ আয়াতের প্রবন্ধে উদ্ধৃত আছে। সেটি সাধারণ বর্ণনা, এ আয়াতের সঙ্গে বাঁধা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Money Is It Really?",
+          "bn": "টাকাটা আসলে কার?"
+        },
+        "p": [
+          {
+            "en": "Under this clause al-Qurtubi brings a narration from 'Abdullah (RA), recorded by al-Bukhari and an-Nasa'i. In al-Bukhari's wording (6442) the Prophet ﷺ said: 'To which of you is his heir's wealth dearer than his own wealth?' They said: 'Messenger of Allah, there is none of us but his own wealth is dearer to him.' He said: 'Then his wealth is what he has sent ahead, and his heir's wealth is what he has kept back' (our translation).",
+            "bn": "এ অংশের ব্যাখ্যায় কুরতুবী আবদুল্লাহ (রাঃ)-এর একটি বর্ণনা আনেন, যা বুখারী ও নাসাঈ দুজনেই সংকলন করেছেন। বুখারীর ভাষ্যে (৬৪৪২) নবী ﷺ বললেন: 'তোমাদের মধ্যে কে আছে, যার কাছে নিজের সম্পদের চেয়ে তার ওয়ারিসের সম্পদ বেশি প্রিয়?' তাঁরা বললেন: 'হে আল্লাহর রাসূল, আমাদের মধ্যে এমন কেউ নেই, যার কাছে নিজের সম্পদই বেশি প্রিয় নয়।' তিনি বললেন: 'তাহলে তার সম্পদ তো সেটাই, যা সে আগে পাঠিয়েছে। আর তার ওয়ারিসের সম্পদ হলো যা সে রেখে দিয়েছে' (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "The verb in the Prophet's ﷺ answer, qaddama, is the verb of our verse, though the narration does not mention the verse. In an-Nasa'i's wording (3612) the turn is sharper: he tells them that every one of them in fact holds his heir's wealth dearer than his own, and then gives the same measure. Nothing in this forbids leaving something for one's family; the Quran itself sets out the heirs' shares in 4:11 and 4:12. It asks how much of my money will still be mine once I am gone.",
+            "bn": "নবীজির ﷺ উত্তরে যে ক্রিয়া, কাদ্দামা, সেটাই আমাদের আয়াতের ক্রিয়া। তবে হাদীসটিতে আয়াতের উল্লেখ নেই। নাসাঈর ভাষ্যে (৩৬১২) কথাটা আরও ধারালো। সেখানে তিনি জানিয়ে দেন, আসলে তাঁদের প্রত্যেকের কাছেই ওয়ারিসের সম্পদ নিজের সম্পদের চেয়ে বেশি প্রিয়। তারপর একই মাপকাঠি দেন। পরিবারের জন্য কিছু রেখে যেতে এখানে নিষেধ নেই। ওয়ারিসদের অংশ তো কুরআন নিজেই ঠিক করে দিয়েছে ৪:১১ ও ৪:১২ আয়াতে। প্রশ্নটা অন্য জায়গায়: আমি চলে যাওয়ার পরও আমার টাকার কতটুকু আমার থাকবে?"
+          },
+          {
+            "en": "Al-Qurtubi follows it with lines from several poets, and calls Abu l-'Atahiya's the finest of them. Their gist: be happy with your wealth while you live, since what stays behind you goes to someone who will mend or someone who will ruin; and if you can, be your own heir, for whoever inherits from himself is well guided.",
+            "bn": "এরপর কুরতুবী কয়েকজন কবির পঙক্তি তুলে দেন, আর সবচেয়ে সুন্দর বলেন আবুল আতাহিয়ার পঙক্তিগুলোকে। সেগুলোর সারকথা: বেঁচে থাকতেই নিজের সম্পদ দিয়ে সুখী হও। কারণ পেছনে যা থাকবে, তা যাবে এমন কারও হাতে যে গড়বে, নয়তো এমন কারও হাতে যে নষ্ট করবে। আর পারলে নিজেই নিজের ওয়ারিস হও, কারণ যে নিজের কাছ থেকেই মিরাস পায়, সে সঠিক পথে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Arriving to Find It",
+          "bn": "গিয়ে যা হাতে পাবেন"
+        },
+        "p": [
+          {
+            "en": "Tajiduhu 'inda Allah: you will find it with Allah. The meaning, at-Tabari says, is you will find its reward, a gloss he also relays from ar-Rabi'. The word is left out because the sense is plain enough for a listener to supply it. He quotes the poet 'Umar ibn Laja': the city glorified, do not blame it; it saw a moon in their market by day. The poet meant, he explains, the people of the city.",
+            "bn": "তাজিদূহু ইনদাল্লাহ: আল্লাহর কাছে তোমরা তা পাবে। তাবারী বলেন, এর অর্থ তোমরা তার সওয়াব পাবে। এ ব্যাখ্যা তিনি রাবী থেকেও বর্ণনা করেন। সওয়াব শব্দটা আয়াতে নেই, কারণ অর্থ এত স্পষ্ট যে শ্রোতা নিজেই সেটা বসিয়ে নেয়। নজির হিসেবে তিনি কবি উমর ইবন লাজার পঙক্তি আনেন: শহরটা তাসবীহ পড়ল, তাকে দোষ দিও না, দিনের আলোয় তাদের বাজারে সে চাঁদ দেখেছিল। তিনি বুঝিয়ে দেন, কবি বোঝাতে চেয়েছেন শহরের মানুষ।"
+          },
+          {
+            "en": "The Muyassar reads it the same way: you will find its reward with Allah in the Hereafter. The verb still leaves a picture, of coming upon something you once sent. 3:30 has a scene like it, every soul finding the good it did brought before it, and the article on that verse tells it. 73:20 comes closest. After the same two commands, and a goodly loan to Allah, it repeats this clause word for word and adds huwa khayran wa-a'zama ajra: it is better, and greater in reward.",
+            "bn": "মুয়াসসারও একইভাবে পড়ে: আখিরাতে আল্লাহর কাছে তোমরা তার সওয়াব পাবে। তবু ক্রিয়াটা মনে এক ছবি রেখে যায়: একদিন যা পাঠিয়েছিলেন, পথের শেষে গিয়ে তারই দেখা পাওয়া। ৩:৩০ আয়াতে এমন এক দৃশ্য আছে, যেখানে প্রত্যেকে নিজের করা নেকি সামনে হাজির পায়। সে আয়াতের প্রবন্ধে তা বলা হয়েছে। সবচেয়ে কাছের মিল ৭৩:২০ আয়াতে। সেখানে একই দুটি হুকুম, তারপর আল্লাহকে উত্তম ঋণ দেওয়ার কথা, আর তারপর হুবহু এ কথাটাই। তার সঙ্গে যোগ হয় হুওয়া খাইরাও ওয়া আ'যামা আজরা: তা আরও উত্তম, আর প্রতিদানে আরও বড়।"
+          },
+          {
+            "en": "Better than what? On 73:20, Ibn Kathir says all that you send on is yours, secured, and better than what you kept for yourselves in this world. Al-Baghawi says its reward is better than what you gave, and greater than what you held back and never sent. At-Tabari lists what may go ahead: charity, spending in good causes, or any obedience such as prayer, fasting and hajj. The article on 73:20 covers the night prayer around this clause.",
+            "bn": "কিসের চেয়ে উত্তম? ৭৩:২০ আয়াতে ইবন কাসীর বলেন, যা কিছু আগে পাঠাও তার সবই তোমাদের, সবই নিশ্চিত, আর দুনিয়ায় নিজেদের জন্য যা রেখে দিয়েছ তার চেয়ে উত্তম। বাগাভী বলেন, যা দিয়েছ তার চেয়ে এর সওয়াব উত্তম, আর যা আটকে রেখেছ, পাঠাওনি, তার চেয়ে বড়। কী কী আগে পাঠানো যায়, তাবারী তার তালিকা দেন: সদকা, ভালো কাজে খরচ, কিংবা নামাজ, রোজা, হজের মতো যেকোনো আনুগত্য। এ কথার চারপাশে রাতের নামাজের যে আলোচনা, তা আছে ৭৩:২০ আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Worship After a Slip",
+          "bn": "ভুলের পরে নামাজ ও দান"
+        },
+        "p": [
+          {
+            "en": "Why these commands at this point in the passage? At-Tabari offers a reason of his own. The believers were told to pray, give zakah and send good ahead so that they would be cleansed of an earlier mistake: some of them had sought counsel from Jews, some had leaned toward them, and some had been rough in addressing the Messenger ﷺ with the word ra'ina, the subject of 2:104. Prayer, he says, expiates sins, zakah cleanses souls and bodies of their stains, and sending good ahead reaches Allah's good pleasure.",
+            "bn": "আলোচনার ঠিক এ জায়গায় এই হুকুমগুলো কেন? তাবারী নিজের দিক থেকে একটা কারণ বলেন। মুমিনদের নামাজ পড়তে, যাকাত দিতে আর নেকি আগে পাঠাতে বলা হলো, যাতে আগের এক ভুল থেকে তারা পবিত্র হয়। তাদের কেউ ইহুদিদের কাছে পরামর্শ চেয়েছিল, কেউ তাদের দিকে ঝুঁকেছিল, আর কেউ রাসূলুল্লাহ ﷺ-কে 'রাইনা' বলে ডাকায় রূঢ়তা করে ফেলেছিল। শেষের কথাটা ২:১০৪ আয়াতের বিষয়। তিনি বলেন, নামাজ গুনাহের কাফফারা, যাকাত মন ও শরীরকে গুনাহের ময়লা থেকে সাফ করে, আর নেকি আগে পাঠালে মেলে আল্লাহর সন্তুষ্টি।"
+          },
+          {
+            "en": "This is a reading of events among people of the Prophet's ﷺ time, and it licenses nothing against any living person or community. Its weight falls on the believers themselves. The slip was theirs, and what they are given for it is worship and giving. Anyone who has said something careless, or trusted badly, can use that order: turn to prayer, give something, then go and put it right. On prayer as expiation, a narration in Sahih Muslim (233) is quoted in the article on 11:114, with its condition that the major sins be avoided.",
+            "bn": "এ ব্যাখ্যা নবীজির ﷺ সময়ের কিছু মানুষ আর ঘটনা নিয়ে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। এর ভার পড়ে মুমিনদের নিজেদের উপরেই। ভুলটা ছিল তাদের, আর তার জন্য তাদের হাতে দেওয়া হলো ইবাদত আর দান। যে কেউ বেফাঁস কিছু বলে ফেলেছে কিংবা ভুল জায়গায় ভরসা করেছে, সে এই ধারাটা কাজে লাগাতে পারে: নামাজে দাঁড়ানো, কিছু দান করা, তারপর গিয়ে ভুলটা শুধরে নেওয়া। নামাজ যে গুনাহের কাফফারা, সে বিষয়ে সহীহ মুসলিমের একটি হাদীস (২৩৩) ১১:১১৪ আয়াতের প্রবন্ধে উদ্ধৃত আছে, বড় গুনাহ থেকে বেঁচে থাকার শর্তসহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report With a Command Inside",
+          "bn": "খবরের ভেতরে হুকুম"
+        },
+        "p": [
+          {
+            "en": "Inna Allaha bima ta'maluna basir: indeed Allah sees what you do. At-Tabari calls it news given to the believers these verses address. Whatever good or evil they do, in secret or in the open, He sees it, and nothing of it is hidden from Him; He repays good with its reward and evil with its like. Though the sentence has the form of a report, he says, it holds a promise and a threat, a command and a deterrent. What our Lord threatens over is forbidden, and what He promises for is commanded.",
+            "bn": "ইন্নাল্লাহা বিমা তা'মালূনা বাসীর: তোমরা যা করো, নিশ্চয়ই আল্লাহ তা দেখেন। তাবারীর মতে এ এক খবর, আর যে মুমিনদের উদ্দেশে এই আয়াতগুলো, খবরটা তাদেরই জন্য। ভালো-মন্দ যা-ই তারা করুক, গোপনে বা প্রকাশ্যে, তিনি তা দেখেন, কিছুই তাঁর কাছে লুকানো নয়। ভালোর বদলা তিনি দেন তার প্রতিদান দিয়ে, মন্দের বদলা তার সমান দিয়ে। তিনি বলেন, বাক্যটা শুনতে খবর, কিন্তু এর ভেতরে আছে ওয়াদা ও হুঁশিয়ারি, আদেশ ও বারণ। আমাদের রব যে কাজে শাস্তির ভয় দেখান তা নিষেধ, আর যে কাজে ওয়াদা দেন তা-ই তাঁর হুকুম।"
+          },
+          {
+            "en": "Ibn Kathir quotes this passage and puts the point in his own words: Allah is not heedless of anyone's deed, and no deed is lost with Him, good or evil. At-Tabari adds that basir is mubsir, one who sees, turned into another form, as mubdi' is turned into badi' and mu'lim into alim. Ibn Kathir also relays from Ibn Abi Hatim a narration through 'Uqba ibn 'Amir (RA) in which the Prophet ﷺ explains Allah's sight. He gives the chain but no grading, so it is only mentioned here.",
+            "bn": "ইবন কাসীর এ কথাগুলো উদ্ধৃত করেন, আর নিজের ভাষায় বলেন: কারও আমল সম্পর্কে আল্লাহ বেখবর নন, আর তাঁর কাছে কোনো আমল হারায় না, ভালো হোক বা মন্দ। তাবারী আরও বলেন, বাসীর এসেছে মুবসির থেকে, যিনি দেখেন। শব্দটা অন্য ছাঁচে ঢালা হয়েছে, যেমন মুবদি' থেকে বাদী আর মু'লিম থেকে আলীম। ইবন কাসীর ইবন আবী হাতিমের সূত্রে উকবা ইবন আমির (রাঃ)-এর একটি বর্ণনাও আনেন, যেখানে নবী ﷺ আল্লাহর দেখা বুঝিয়ে দেন। তিনি সনদ দিয়েছেন, মান বলেননি। তাই এখানে শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "On the matching clause in 73:20 al-Qurtubi passes on, without a chain, a story that suits this ending. 'Umar (RA) had a dish of dates and milk prepared, a poor man came, and he handed it to him. Someone remarked that this poor man would not know what it was. 'Umar said: but the Lord of the poor man knows what it is. It is a report about a Companion, not from the Prophet ﷺ. The one who receives may never know what a gift cost, and the verse says who does.",
+            "bn": "৭৩:২০ আয়াতের একই রকম অংশে কুরতুবী সনদ ছাড়া একটি ঘটনা বর্ণনা করেন, যা এ আয়াতের শেষের সঙ্গে বেশ মেলে। উমর (রাঃ) খেজুর আর দুধের একটা খাবার তৈরি করিয়েছিলেন। এক মিসকীন এলে তিনি সেটা তার হাতে তুলে দিলেন। কেউ বলল, এই মিসকীন তো জানেই না এটা কী। উমর বললেন, কিন্তু মিসকীনের রব জানেন এটা কী। এটি এক সাহাবীর ঘটনা, নবীজির ﷺ হাদীস নয়। যে পায়, সে হয়তো কোনোদিন জানবে না উপহারটা দিতে কতটা ছাড়তে হয়েছে। কে জানেন, আয়াতটা সে কথাই বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Went Ahead Today",
+          "bn": "আজ কী আগে পাঠালাম"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir looks at both ends of the promise. Through establishing prayer and giving zakah, he says, Allah makes a way for the believers to be helped in the life of this world and on the Day the witnesses rise, words that echo 40:51. He goes straight on to 40:52, the Day when the excuses of the wrongdoers will not benefit them. Some arrive to find what they sent; others arrive with an explanation, and it is no longer of any use.",
+            "bn": "ইবন কাসীর ওয়াদাটার দুই প্রান্তই দেখেন। তিনি বলেন, নামাজ কায়েম আর যাকাত আদায়ের মধ্য দিয়ে আল্লাহ মুমিনদের জন্য সাহায্যের পথ করে দেন, দুনিয়ার জীবনে, আর যেদিন সাক্ষীরা দাঁড়াবে সেদিনও। তাঁর কথায় ৪০:৫১ আয়াতের প্রতিধ্বনি শোনা যায়। এরপরই তিনি আনেন ৪০:৫২, যেদিন যালিমদের ওজর তাদের কোনো কাজে আসবে না। কেউ পৌঁছে গিয়ে পায় নিজের পাঠানো জিনিস। কেউ পৌঁছায় শুধু অজুহাত নিয়ে, আর তখন তার আর কোনো দাম নেই।"
+          },
+          {
+            "en": "The verse can be lived in small pieces. Choose a prayer that has become hurried and give it back its parts. If zakah is due, work it out before being reminded, and pay it gladly. Then send one thing ahead that no one will thank you for: a debt eased, a grudge dropped, a meal left at a door. In the evening, instead of asking what I earned today, ask what went ahead of me today. Allah has already seen it, and with Him it is waiting to be found.",
+            "bn": "এ আয়াত ছোট ছোট কাজেও বাঁচিয়ে রাখা যায়। যে নামাজটা তাড়াহুড়োয় পড়া অভ্যাস হয়ে গেছে, সেটার রুকন-আরকান ধীরে ধীরে ফিরিয়ে আনুন। যাকাত ফরজ হলে কেউ মনে করিয়ে দেওয়ার আগেই হিসাব করুন, আর খুশিমনে দিন। তারপর এমন একটা কিছু আগে পাঠান যার জন্য কেউ ধন্যবাদ দেবে না: কারও ঋণের বোঝা একটু হালকা করা, মনের ক্ষোভটা ছেড়ে দেওয়া, কারও দরজায় খাবার রেখে আসা। রাতে আজ কত আয় হলো না ভেবে ভাবুন, আজ আমার আগে কী গেল। আল্লাহ তা দেখে ফেলেছেন, আর তাঁর কাছেই তা অপেক্ষা করছে।"
+          }
+        ]
+      }
+    ]
+  },
   "2:111": {
     "sections": [
       {
