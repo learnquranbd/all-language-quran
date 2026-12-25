@@ -13567,6 +13567,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:166": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Unspoken Question Before But",
+          "bn": "‘কিন্তু’র আগের না-বলা প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Lakini-llahu yashhadu bima anzala ilayk: but Allah bears witness to what He has sent down to you. The verse is 13 Arabic words long and opens on a but, and a but needs something to push against. The verses just before it do not supply it: 4:163 to 4:165 spoke of revelation given to a line of prophets, and of messengers sent so that people would have no argument left. The objection is not written out; the listener has to hear it.",
+            "bn": "লাকিনিল্লাহু ইয়াশহাদু বিমা আনযালা ইলাইক: কিন্তু আল্লাহ সাক্ষ্য দেন, তোমার প্রতি যা নাযিল করেছেন তার পক্ষে। আয়াতে আরবি শব্দ ১৩টি, আর শুরুটাই ‘কিন্তু’ দিয়ে। ‘কিন্তু’ বলতে হলে আগে একটা কথা থাকতে হয়। ঠিক আগের আয়াতগুলোতে সে কথা নেই। ৪:১৬৩ থেকে ৪:১৬৫ পর্যন্ত আছে নবীদের ধারায় ওহি আসার কথা, আর রাসূল পাঠানোর কথা, যাতে মানুষের হাতে কোনো অজুহাত না থাকে। আপত্তিটা তাই লেখা নেই, শ্রোতাকে শুনে নিতে হয়।"
+          },
+          {
+            "en": "Al-Qurtubi hears it. Something is left out, he explains, and the words themselves point to it. It is as though the disbelievers had said: we do not bear witness for you, Muhammad, in what you say, so who bears witness for you? Then came the answer: but Allah bears witness. Heard this way, the verse is the second half of a conversation. The first half was a refusal with a challenge attached, and the reply names the Witness who was asked for.",
+            "bn": "কুরতুবী সেটা শুনতে পান। তিনি বলেন, এখানে কিছু একটা ঊহ্য আছে, আর বাক্য নিজেই সেদিকে ইশারা করে। যেন কাফিররা বলেছিল: মুহাম্মাদ, তুমি যা বলছ আমরা তার পক্ষে সাক্ষ্য দিই না, তাহলে তোমার পক্ষে সাক্ষ্য দেবে কে? তখন জবাব এল: কিন্তু আল্লাহ সাক্ষ্য দেন। এভাবে শুনলে আয়াতটি এক কথোপকথনের দ্বিতীয় ভাগ। প্রথম ভাগে ছিল অস্বীকার, সঙ্গে চ্যালেঞ্জ। যে সাক্ষী চাওয়া হয়েছিল, জবাব তাঁরই নাম বলে দেয়।"
+          },
+          {
+            "en": "At-Tabari fills the gap from the passage. He speaks of the Jews who asked for a book brought down from the sky (4:153) and who, he says, told the Prophet ﷺ that Allah had sent nothing down to any human being, a claim the Qur'an answers in 6:91. If they disbelieve in what We revealed to you, he explains, they have spoken falsely, and the matter is not as they say. The Muyassar widens the setting to the Jews and others, and Ibn Kathir to whoever denied and opposed him.",
+            "bn": "তাবারী ফাঁকটা ভরেন আয়াতের আশপাশ থেকে। তিনি বলেন সেই ইহুদিদের কথা, যারা আসমান থেকে কিতাব নামিয়ে আনার দাবি তুলেছিল (৪:১৫৩), আর তাঁর ভাষ্যে নবী ﷺ-কে এ-ও বলেছিল যে আল্লাহ কোনো মানুষের উপর কিছুই নাযিল করেননি। সে দাবির জবাব কুরআন দেয় ৬:৯১ আয়াতে। তাবারীর ব্যাখ্যায়, আমি তোমার কাছে যে ওহি পাঠিয়েছি তারা যদি তা অস্বীকার করে, তবে তারা মিথ্যা বলেছে, ব্যাপার তাদের কথার মতো নয়। মুয়াসসার পরিধি বাড়িয়ে বলে ইহুদি ও অন্যরা। ইবন কাসীর আরও খোলা রাখেন: যে কেউ তাঁকে মিথ্যা বলেছে, তাঁর বিরোধিতা করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What His Testimony Consists Of",
+          "bn": "কীসের সাক্ষ্য, কীভাবে সাক্ষ্য"
+        },
+        "p": [
+          {
+            "en": "To what does Allah testify? At-Tabari stays with the wording: to His sending down to you what He sent down of His Book and His revelation. Ibn Kathir moves from the Book to its bearer: Allah testifies that you are His Messenger, to whom the Book was sent, and he describes that Book in the words of 41:42, that no falsehood comes to it from before it or behind it. As-Sa'di joins the two: it is testimony to the Prophet's ﷺ messengership and to the soundness of what he brought.",
+            "bn": "আল্লাহ কীসের সাক্ষ্য দেন? তাবারী আয়াতের শব্দেই থাকেন: তিনি যে তাঁর কিতাব ও ওহি তোমার কাছে নাযিল করেছেন, সেই নাযিলেরই সাক্ষ্য। ইবন কাসীর কিতাব থেকে যান কিতাবের বাহকের দিকে: আল্লাহ সাক্ষ্য দেন, তুমি তাঁর রাসূল, যাঁর উপর কিতাব নাযিল হয়েছে। সেই কিতাবের পরিচয় তিনি দেন ৪১:৪২ আয়াতের ভাষায়, সামনে বা পেছন কোনো দিক থেকেই বাতিল যার কাছে আসে না। সা'দী দুটি কথাই একসঙ্গে বলেন: এ সাক্ষ্য নবী ﷺ-এর রিসালাতের পক্ষে, আর তিনি যা এনেছেন তার সত্যতার পক্ষে।"
+          },
+          {
+            "en": "How is the testimony given? Ma'arif al-Qur'an, commenting on 4:165 to 4:169 together, finds it in the Qur'an itself: Allah is a witness to his prophethood through the miraculous Qur'an, a perfect message from out of His knowledge. The Book whose origin was disputed is itself the testimony, and whoever wishes to examine it can open it and read.",
+            "bn": "সাক্ষ্যটা দেওয়া হয় কীভাবে? মাআরিফুল কুরআন ৪:১৬৫ থেকে ৪:১৬৯ একসঙ্গে ব্যাখ্যা করতে গিয়ে উত্তর পায় কুরআনের মধ্যেই। অলৌকিক এই কুরআন দিয়েই আল্লাহ তাঁর নবুয়তের সাক্ষী, এ এমন নিখুঁত বার্তা যা এসেছে আল্লাহর জ্ঞান থেকে। যে কিতাবের উৎস নিয়ে বিতর্ক, সেই কিতাবই সাক্ষ্য। যে যাচাই করতে চায়, সে খুলে পড়তে পারে।"
+          },
+          {
+            "en": "As-Sa'di looks at what Allah does. He sent down this Qur'an with its commands and prohibitions, knowing it, knowing the state of the man He sent it to, and knowing that he called people to it. All the while He gives him strength, helps him time after time and answers his prayers. Is there, as-Sa'di asks, any testimony greater than this? To fault it, he adds, a person would first have to fault Allah's knowledge, power and wisdom. His account of witness by word and by deed is at 13:43.",
+            "bn": "সা'দী তাকান আল্লাহর কাজের দিকে। আদেশ-নিষেধ নিয়ে আসা এই কুরআন তিনি নাযিল করেছেন জেনেশুনে। যাঁর উপর নাযিল করলেন তাঁর অবস্থাও তিনি জানেন, আর জানেন যে সেই নবী ﷺ মানুষকে এর দিকে ডেকেছেন। পুরো সময়টা জুড়ে তিনি তাঁকে শক্তি দেন, বারবার সাহায্য করেন, তাঁর দোয়া কবুল করেন। সা'দীর প্রশ্ন, এর চেয়ে বড় সাক্ষ্য আর আছে কি? এতে খুঁত ধরতে হলে আগে আল্লাহর জ্ঞান, ক্ষমতা ও হিকমতে খুঁত ধরতে হবে। কথা আর কাজ দিয়ে দেওয়া সাক্ষ্য নিয়ে তাঁর ব্যাখ্যা আছে ১৩:৪৩ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "With His Knowledge, Read Three Ways",
+          "bn": "‘নিজের জ্ঞানসহ’ কথার তিন পাঠ"
+        },
+        "p": [
+          {
+            "en": "Anzalahu bi-'ilmihi: He sent it down with His knowledge. The verse repeats its own verb in order to add this phrase, and the commentators take it differently. For at-Tabari the knowledge concerns the Prophet ﷺ himself: Allah sent it down knowing that you are His choice out of His creation and His chosen servant. Al-Qurtubi has it in a short line: He knows that you are worthy of having it sent down to you. Ma'arif al-Qur'an likewise says it came with full realization that he deserves it.",
+            "bn": "আনযালাহু বিইলমিহি: তিনি তা নাযিল করেছেন নিজের জ্ঞানসহ। এ কথাটুকু যোগ করতেই নাযিলের ক্রিয়াটা আয়াতে আবার এসেছে। তবে এর মানে সব তাফসীরকার একভাবে নেননি। তাবারীর মতে জ্ঞানটা খোদ নবী ﷺ-এর ব্যাপারে: সৃষ্টির মধ্যে তুমি তাঁর বাছাই করা, বান্দাদের মধ্যে তাঁর মনোনীত, এ কথা জেনেই আল্লাহ নাযিল করেছেন। কুরতুবী বলেন ছোট্ট কথায়: তিনি জানেন, তোমার উপর তা নাযিল হওয়ার যোগ্য তুমি। মাআরিফুল কুরআনও বলে, তিনি যে এর উপযুক্ত তা পুরোপুরি জেনেই কিতাবটি নাযিল করা হয়েছে।"
+          },
+          {
+            "en": "Ibn Kathir finds the knowledge inside the Book. In it, he says, is the knowledge Allah wished His servants to see: clear proofs and guidance, what He loves and what He dislikes, the unseen of past and future, and His holy attributes, which no sent prophet and no angel brought near knows unless Allah teaches him. He cites 2:255, that they encompass nothing of His knowledge except what He wills, and 20:110, that they do not encompass Him in knowledge.",
+            "bn": "ইবন কাসীর জ্ঞানটা দেখেন কিতাবের ভেতরে। তাঁর কথায়, আল্লাহ নিজের যে জ্ঞান বান্দাদের জানাতে চেয়েছেন, তা এতে আছে: স্পষ্ট প্রমাণ ও হিদায়াত, তিনি কী ভালোবাসেন আর কী অপছন্দ করেন, অতীত ও ভবিষ্যতের গায়েবের খবর, আর তাঁর পবিত্র গুণাবলি। আল্লাহ না জানালে এসব গুণের কথা কোনো প্রেরিত নবী বা কাছের ফেরেশতাও জানেন না। তিনি আনেন ২:২৫৫, আল্লাহ যতটুকু চান তার বাইরে তাঁর জ্ঞানের কিছুই তারা আয়ত্ত করতে পারে না। আরও আনেন ২০:১১০, জ্ঞান দিয়ে তারা তাঁকে আয়ত্ত করতে পারে না।"
+          },
+          {
+            "en": "As-Sa'di offers two possibilities and does not choose. The first is close to Ibn Kathir's: the Qur'an came down containing His knowledge, in its teaching about Allah, its rulings and its reports of the unseen. The second is that it came down out of His knowledge, and this, he says, hints at how Allah bears witness, since He knew the Book and knew its bearer. So the phrase has been read in three directions: toward the receiver, the content and the source. None is preferred here.",
+            "bn": "সা'দী দুটি সম্ভাবনা রাখেন, কোনোটা বেছে নেন না। প্রথমটা ইবন কাসীরের কথার কাছাকাছি: কুরআন এসেছে আল্লাহর জ্ঞান বুকে নিয়ে, তাতে আছে আল্লাহ সম্পর্কে শিক্ষা, বিধান আর গায়েবের খবর। দ্বিতীয়টা হলো, কুরআন এসেছে তাঁর জ্ঞান থেকে। সা'দীর মতে, আল্লাহ কীভাবে সাক্ষ্য দেন তার ইশারা আছে এখানে, কারণ কিতাবও তাঁর জানা, কিতাবের বাহকও তাঁর জানা। কথাটা তাহলে তিনটি দিকে পড়া হয়েছে: যিনি পেলেন, যা এল আর যেখান থেকে এল। এখানে কোনোটাকে এগিয়ে রাখা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Angels Called to Testify",
+          "bn": "ফেরেশতারাও যেখানে সাক্ষী"
+        },
+        "p": [
+          {
+            "en": "Wal-mala'ikatu yashhadun: and the angels bear witness. Ibn Kathir says what they testify to: the truth of what came to you, was revealed to you and was sent down to you, alongside Allah's own testimony. Why mention them at all? Al-Qurtubi answers from the missing conversation. Their testimony is mentioned to stand opposite the refusal of those who would not testify.",
+            "bn": "ওয়াল মালাইকাতু ইয়াশহাদুন: আর ফেরেশতারাও সাক্ষ্য দেন। ইবন কাসীর জানান কীসের সাক্ষ্য: তোমার কাছে যা এসেছে, যা ওহি হয়েছে, যা নাযিল হয়েছে, তার সত্যতার। আল্লাহর নিজের সাক্ষ্যের পাশেই এ সাক্ষ্য। কিন্তু তাঁদের কথা আনা কেন? কুরতুবী উত্তর দেন সেই ঊহ্য কথোপকথন থেকে। যারা সাক্ষ্য দিতে রাজি হয়নি, তাদের অস্বীকারের মুখোমুখি রাখতেই ফেরেশতাদের সাক্ষ্যের উল্লেখ।"
+          },
+          {
+            "en": "As-Sa'di gives a different reason, drawn from the weight of the case. Allah tells of the angels' testimony because their faith is complete and because what is witnessed is so majestic; on great matters, he says, only the elect are called as witnesses. He compares 3:18, where Allah, the angels and the people of knowledge testify that there is no deity except Him. There the matter is Allah's oneness; here it is the Book He sent down.",
+            "bn": "সা'দী কারণ খোঁজেন বিষয়টার গুরুত্বে। ফেরেশতাদের ঈমান পূর্ণ, আর যার সাক্ষ্য দেওয়া হচ্ছে তা অতি মহান, তাই আল্লাহ তাঁদের সাক্ষ্যের খবর দেন। তিনি বলেন, বড় বিষয়ে সাক্ষী ডাকা হয় কেবল বিশিষ্টদের। তুলনায় তিনি আনেন ৩:১৮, যেখানে আল্লাহ, ফেরেশতারা আর জ্ঞানীরা সাক্ষ্য দেন যে তিনি ছাড়া কোনো ইলাহ নেই। সেখানে বিষয় আল্লাহর একত্ব, এখানে তাঁর নাযিল করা কিতাব।"
+          },
+          {
+            "en": "Qatada, in at-Tabari's report, sums up the verse in a few words: witnesses, by Allah, who are under no suspicion. In ordinary disputes a witness is weighed before he is believed. Did he see it? Does he gain by it? Has he lied before? Qatada's oath says that nothing of that kind can be asked here. What remains open is the listener, and what he will do now that he has heard.",
+            "bn": "তাবারীর বর্ণনায় কাতাদা অল্প কথায় আয়াতটা গুটিয়ে আনেন: আল্লাহর কসম, এঁরা এমন সাক্ষী যাঁদের উপর কোনো সন্দেহ চলে না। সাধারণ বিবাদে সাক্ষীকে বিশ্বাস করার আগে যাচাই করা হয়। সে কি নিজে দেখেছে? এতে কি তার লাভ আছে? আগে কি কখনো মিথ্যা বলেছে? কাতাদার কসম বলে দেয়, এখানে এসব প্রশ্নের জায়গা নেই। প্রশ্ন বাকি থাকে শ্রোতাকে নিয়ে: শোনার পর এখন সে কী করবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Enough Without Anyone Else",
+          "bn": "আর কেউ না থাকলেও যথেষ্ট"
+        },
+        "p": [
+          {
+            "en": "Wa kafa bi-llahi shahida: and Allah is enough as witness. Witnessing is named here for the third time in the verse: He bears witness, the angels bear witness, and now the noun, a witness. The Muyassar explains that Allah's testimony alone is sufficient. So the verse mentions the angels and then comes back to Allah by Himself, and nobody is left to imagine that His word had needed their support.",
+            "bn": "ওয়া কাফা বিল্লাহি শাহীদা: আর সাক্ষী হিসেবে আল্লাহই যথেষ্ট। আয়াতে সাক্ষ্যের কথা এল এই নিয়ে তৃতীয়বার: তিনি সাক্ষ্য দেন, ফেরেশতারা সাক্ষ্য দেন, আর এবার ‘সাক্ষী’ শব্দটাই। মুয়াসসার বুঝিয়ে দেয়, আল্লাহর একার সাক্ষ্যই যথেষ্ট। ফেরেশতাদের কথা বলে আয়াত তাই আবার ফিরে আসে কেবল তাঁর কাছে। কেউ যেন ভেবে না বসে, তাঁর কথার জন্য ফেরেশতাদের সমর্থন দরকার ছিল।"
+          },
+          {
+            "en": "At-Tabari turns the clause into comfort. Let the denial of those who deny you not grieve you, he says, nor the opposition of those who oppose you. Allah is enough for you as a witness to your truthfulness, without anyone else in His creation, for when your Lord has testified that you are truthful, a denier's denial does you no harm. Notice what this does not promise. At-Tabari does not say the denial will stop; he says it cannot harm.",
+            "bn": "তাবারী কথাটার মধ্যে সান্ত্বনা দেখান। যারা তোমাকে মিথ্যা বলে তাদের অস্বীকার যেন তোমাকে দুঃখ না দেয়, যারা বিরোধিতা করে তাদের বিরোধিতাও নয়। তুমি যে সত্যবাদী, তার সাক্ষী হিসেবে আল্লাহই তোমার জন্য যথেষ্ট, সৃষ্টির আর কাউকে লাগে না। তোমার রব যখন তোমার সত্যতার সাক্ষ্য দিয়েছেন, তখন কারও অস্বীকারে তোমার ক্ষতি নেই। খেয়াল করুন, কোন প্রতিশ্রুতি এখানে নেই। অস্বীকার থেমে যাবে, তাবারী এমন বলেন না। বলেন, তা ক্ষতি করতে পারবে না।"
+          },
+          {
+            "en": "The same closing words end 4:79, and 13:43 and 46:8 come very near them. Those articles follow the phrase in its other settings. Beside the last two, 4:166 differs in the direction of the speech. There the Prophet ﷺ is given words to say to those who reject him. Here he is given nothing to say. Allah speaks to him, to you, and it is he who receives the testimony.",
+            "bn": "৪:৭৯ শেষ হয় হুবহু এ কথায়, ১৩:৪৩ আর ৪৬:৮ আয়াতের কথাও খুব কাছাকাছি। অন্য প্রসঙ্গে কথাটা কী বোঝায়, তা আছে সেসব আয়াতের লেখায়। শেষের দুটির পাশে রাখলে ৪:১৬৬ আয়াতের পার্থক্য হলো, কথাটা কাকে বলা হচ্ছে। সে দুই আয়াতে নবী ﷺ-কে কথা শিখিয়ে দেওয়া হয়, যারা তাঁকে মানে না তাদের বলার জন্য। এখানে তাঁকে কিছু বলতে বলা হয়নি। আল্লাহ সরাসরি তাঁকেই বলছেন, ‘তোমার প্রতি’। সাক্ষ্যটা শুনছেন তিনি নিজে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Meeting Told Beside It",
+          "bn": "আয়াতের পাশে বলা এক সাক্ষাৎ"
+        },
+        "p": [
+          {
+            "en": "Some commentators tell an occasion for this verse. At-Tabari introduces it with the words it has been said, and gives it through Ibn Ishaq from Ibn 'Abbas (RA); Ibn Kathir gives the same report. It concerns a meeting between the Prophet ﷺ and a group of Jews, about his messengership. Al-Baghawi, without a chain, adds the chiefs of Makkah to the story, and Ma'arif al-Qur'an retells the meeting from Ibn 'Abbas without naming a book. None of them grades it or names a hadith collection for it, so it is only mentioned here.",
+            "bn": "কয়েকজন তাফসীরকার এ আয়াত নাযিলের এক প্রেক্ষাপট বলেন। তাবারী তা শুরু করেন ‘বলা হয়েছে’ কথাটি দিয়ে, আর ইবন ইসহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন। ইবন কাসীরেও সেই বর্ণনা আছে। বিষয় হলো নবী ﷺ আর একদল ইহুদির সাক্ষাৎ, তাঁর রিসালাত নিয়ে। বাগাভী সনদ ছাড়াই ঘটনায় মক্কার নেতাদের কথাও যোগ করেন। মাআরিফুল কুরআন ইবন আব্বাস (রাঃ)-এর বরাতে সাক্ষাতের কথা বলে, কোনো কিতাবের নাম দেয় না। কেউই এর মান বলেননি, কোনো হাদিসগ্রন্থের নামও নেননি। তাই এখানে শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "The meaning does not depend on the report. At-Tabari explains the verse in full before he mentions it, and as-Sa'di explains it without telling it at all. And let this be said openly: the verse describes a refusal in the Prophet's ﷺ own time and comforts him in it. It licenses no contempt, suspicion or hostility toward any living person or community, Jews included, and it gives no reader the right to declare what is hidden in someone else's heart.",
+            "bn": "আয়াতের অর্থ এই বর্ণনার উপর নির্ভর করে না। তাবারী এর উল্লেখ করার আগেই আয়াতটি পুরো ব্যাখ্যা করেছেন, আর সা'দী ব্যাখ্যা করেছেন এর কথা না তুলেই। একটা কথা খোলাখুলি বলা দরকার। আয়াতটি নবী ﷺ-এর সময়ের এক অস্বীকারের কথা বলে, আর তাতে তাঁকে সান্ত্বনা দেয়। আজকের কোনো মানুষ বা সম্প্রদায়ের প্রতি অবজ্ঞা, সন্দেহ বা শত্রুতার অনুমতি এ আয়াত দেয় না, ইহুদিদের প্রতিও না। অন্যের মনে কী লুকানো আছে, তা ঘোষণা করার অধিকারও কোনো পাঠককে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "You Have Taken Allah's Knowledge",
+          "bn": "‘তুমি আল্লাহর ইলম নিয়েছ’"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir preserves, from Ibn Abi Hatim, a scene of this verse in use. 'Ata' ibn as-Sa'ib learned to recite the Qur'an from Abu 'Abd ar-Rahman as-Sulami. When a student recited the Qur'an to him, he would say: \"You have taken the knowledge of Allah, so no one today is better than you except by deeds\" (our translation). Then he would recite this verse, from He sent it down with His knowledge to its end. This is the teacher's own saying, not a hadith of the Prophet ﷺ.",
+            "bn": "এ আয়াত পাঠের আসরে কীভাবে উঠে আসত, তার একটি দৃশ্য ইবন কাসীর এনেছেন ইবন আবি হাতিম থেকে। আতা ইবনুস সায়িব কুরআন পড়া শিখেছিলেন আবু আবদির রহমান আস-সুলামীর কাছে। কোনো ছাত্র তাঁকে কুরআন পড়ে শোনালে তিনি বলতেন: \"তুমি আল্লাহর ইলম নিয়েছ। তাই আজ তোমার চেয়ে উত্তম কেউ নেই, আমলের দিক থেকে ছাড়া\" (আমাদের অনুবাদ)। তারপর পড়তেন এ আয়াত, ‘তিনি তা নাযিল করেছেন নিজের জ্ঞানসহ’ থেকে শেষ পর্যন্ত। কথাটা শিক্ষকের নিজের, নবী ﷺ-এর হাদিস নয়।"
+          },
+          {
+            "en": "Apart from the report above, the commentaries read here attach no hadith to this verse. The same teacher, though, stands in the chain of a general narration in Sahih al-Bukhari (5027), which none of them links to it. Narrated `Uthman: The Prophet (ﷺ) said, \"The best among you (Muslims) are those who learn the Qur'an and teach it.\" Al-Bukhari's text adds that Abu 'Abd ar-Rahman taught recitation from 'Uthman's rule until the time of al-Hajjaj, and said: \"That is what has seated me in this seat of mine\" (our translation).",
+            "bn": "সাক্ষাতের বর্ণনাটি বাদ দিলে, এখানে পড়া তাফসীরগুলো এ আয়াতের সঙ্গে কোনো হাদিস জোড়েনি। তবে সহীহ বুখারীর এক সাধারণ হাদিসের (৫০২৭) সনদে এই শিক্ষকের নামই আছে। কোনো তাফসীর সেটিকে এ আয়াতের সঙ্গে মেলায়নি। উসমান (রাঃ) থেকে বর্ণিত, নবী ﷺ বলেছেন: \"তোমাদের মধ্যে সেরা সে-ই, যে কুরআন শেখে আর তা শেখায়\" (আমাদের অনুবাদ)। বুখারীর পাঠে আরও আছে, আবু আবদির রহমান উসমান (রাঃ)-এর শাসনকাল থেকে হাজ্জাজের সময় পর্যন্ত কুরআন পড়িয়েছেন, আর বলেছেন: \"সেটাই আমাকে আমার এই আসনে বসিয়েছে\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "The teacher's sentence has two halves, and the second guards the first. Whoever has taken in the Qur'an has received something of the knowledge Allah sent down, and that is an honour no wealth or family name can give. Yet a way is left open by which others may pass ahead of him: deeds. The student hears in the same breath how much has been placed in his hands and what is still expected of them.",
+            "bn": "শিক্ষকের কথাটার দুটি অংশ, আর দ্বিতীয়টা প্রথমটাকে পাহারা দেয়। যে কুরআন বুকে নিয়েছে, সে আল্লাহর নাযিল করা জ্ঞানের ভাগ পেয়েছে। এ সম্মান সম্পদ বা বংশের নামে মেলে না। তবু অন্যদের এগিয়ে যাওয়ার পথ খোলা থাকে, আর সে পথ আমলের। ছাত্র এক নিঃশ্বাসেই শুনে নেয় তার হাতে কত বড় জিনিস তুলে দেওয়া হলো, আর সেই হাতের কাছে এখনো কী চাওয়া হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Holding What He Vouched For",
+          "bn": "যে কিতাবের সাক্ষী আল্লাহ নিজে"
+        },
+        "p": [
+          {
+            "en": "What can a reader do with this verse? He can begin with the way he opens the Book. If it came down with Allah's knowledge, then he comes to it to be taught, not to have his own opinion confirmed. Ibn Kathir's list makes a good companion for the next page: what does it show of what Allah loves, of what He dislikes, of the unseen, of Allah Himself?",
+            "bn": "এ আয়াত নিয়ে পাঠক কী করতে পারেন? শুরু করতে পারেন কুরআন খোলার ধরন থেকে। এ কিতাব যদি আল্লাহর জ্ঞান নিয়ে এসে থাকে, তবে এর কাছে আসতে হয় শিখতে, নিজের মতের সমর্থন খুঁজতে নয়। পরের পৃষ্ঠাটা পড়ার সময় ইবন কাসীরের তালিকা ভালো সঙ্গী হতে পারে। আল্লাহ কী ভালোবাসেন, কী অপছন্দ করেন? গায়েবের কোন খবর আছে এখানে? আল্লাহ সম্পর্কে কী জানা গেল?"
+          },
+          {
+            "en": "The verse also serves on days when faith is met with a shrug. A person is asked who else agrees with him, and feels less sure with every head that shakes. This verse does not make his peace wait until they are won over, nor does it teach him to despise them; 4:170 soon calls all mankind to believe. Allah has borne witness, and that was enough for His Messenger ﷺ. So hold the Book calmly, learn from it, and let what you have taken show in your deeds.",
+            "bn": "ঈমানের কথা লোকে যেদিন পাত্তা দেয় না, সেদিনও আয়াতটি কাজে আসে। কেউ জিজ্ঞেস করে, আর কে আপনার সঙ্গে একমত? একেকজন মাথা নাড়ে, আর ভেতরের জোরটা একটু একটু করে কমে। তারা মেনে নেওয়া পর্যন্ত মনের শান্তি তুলে রাখতে এ আয়াত বলে না। তাদের ছোট করে দেখতেও শেখায় না, একটু পরেই তো ৪:১৭০ সব মানুষকে ঈমানের দিকে ডাকে। আল্লাহ সাক্ষ্য দিয়েছেন, তাঁর রাসূল ﷺ-এর জন্য সেটাই যথেষ্ট ছিল। তাই শান্ত মনে কিতাবটি ধরে থাকুন, এর কাছ থেকে শিখুন, আর যা নিয়েছেন তা আপনার আমলে ফুটে উঠুক।"
+          }
+        ]
+      }
+    ]
+  },
   "4:167": {
     "sections": [
       {

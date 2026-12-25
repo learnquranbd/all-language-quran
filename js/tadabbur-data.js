@@ -60433,6 +60433,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Follow what pleases Allah, with His Book as your guide, and ask Him for the light and the straight path; peace is on the ways He shows, and they open by His permission.",
     "lessonBn": "আল্লাহর কিতাবকে দিশা ধরে তাঁর সন্তুষ্টির পেছনে চলুন, আর আলো ও সরল পথ চান তাঁরই কাছে; শান্তি তাঁর দেখানো পথে, আর সে পথ খোলে তাঁর অনুমতিতে।"
+  },
+  "4:166": {
+    "reflectionEn": "The verse opens with but, as if answering people who had said: we will not vouch for you. It does not argue with them or wait for them to come round. It names another Witness. Allah bears witness to what He sent down to you; He sent it down with His knowledge; the angels bear witness too; and Allah is enough. I notice how much of my calm depends on who agrees with me. I notice also that the Book being vouched for is the same Book that lies in my own house. If it carries His knowledge, why do I open it as though I already knew what it would say? And whose agreement am I still waiting for before I live by it?",
+    "reflectionBn": "আয়াতটি শুরু হয় ‘কিন্তু’ দিয়ে। যেন কেউ বলেছিল, আমরা তোমার পক্ষে সাক্ষ্য দেব না, আর এটা তারই জবাব। আয়াত তাদের সঙ্গে তর্ক করে না, তারা কবে মানবে সে অপেক্ষাও করে না। অন্য এক সাক্ষীর কথা বলে। তোমার প্রতি যা নাযিল হয়েছে, আল্লাহ তার সাক্ষ্য দেন। তিনি তা নাযিল করেছেন নিজের জ্ঞানসহ। ফেরেশতারাও সাক্ষ্য দেন, আর আল্লাহই যথেষ্ট। খেয়াল করি, আমার মনের শান্তি কতখানি ঝুলে থাকে কে আমার সঙ্গে একমত তার উপর। আরও খেয়াল করি, যে কিতাবের পক্ষে এই সাক্ষ্য, সেটা আমার ঘরেই আছে। তাতে যদি আল্লাহর জ্ঞান থাকে, তবে এমনভাবে খুলি কেন যেন ভেতরে কী আছে আগেই জানি? আর এ কিতাব মেনে চলার আগে আমি এখনো কার সম্মতির অপেক্ষায় আছি?",
+    "pointsEn": [
+      "When people will not confirm something I know to be true, what have I really lost: the truth, or only their company?",
+      "The Qur'an came down with Allah's knowledge. Which decision did I make this month without asking what it says?",
+      "If I opened the Qur'an today to be taught rather than to be agreed with, which page would I read more slowly?",
+      "Whose approval could I stop chasing if Allah's witness were truly enough for me?",
+      "What have I already learned from the Qur'an that has not yet become a deed?"
+    ],
+    "pointsBn": [
+      "যা সত্য বলে জানি, লোকে তাতে সায় না দিলে আমি আসলে কী হারাই: সত্যটা, নাকি শুধু তাদের সঙ্গ?",
+      "কুরআন এসেছে আল্লাহর জ্ঞান নিয়ে। এ মাসে কোন সিদ্ধান্তটা নিয়েছি কুরআন কী বলে তা না জেনেই?",
+      "আজ যদি কুরআন খুলি শেখার জন্য, নিজের মতের সমর্থন পাওয়ার জন্য নয়, তাহলে কোন পৃষ্ঠাটা আরও ধীরে পড়তাম?",
+      "আল্লাহর সাক্ষ্য যদি সত্যিই আমার জন্য যথেষ্ট হতো, তাহলে কার বাহবা পাওয়ার পেছনে ছোটা বন্ধ করতাম?",
+      "কুরআন থেকে কোন কথাটা শিখেছি, অথচ এখনো আমলে আনিনি?"
+    ],
+    "lessonEn": "Allah Himself bears witness to the Qur'an He sent down with His knowledge. Let His witness be enough for you, come to His Book to learn, and let your deeds follow.",
+    "lessonBn": "নিজের জ্ঞানসহ যে কুরআন নাযিল করেছেন, আল্লাহ নিজেই তার সাক্ষী। তাঁর সাক্ষ্যকেই যথেষ্ট জানুন, শেখার মন নিয়ে তাঁর কিতাবের কাছে আসুন, আর যা শেখেন তা আমলে আনুন।"
   }
 };
 
