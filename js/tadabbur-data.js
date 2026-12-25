@@ -62933,6 +62933,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah made His Mosque level ground for the one who stays and the one who comes; claim no rank there, and let go of a wrong while it is still only an intention.",
     "lessonBn": "আল্লাহ তাঁর মসজিদে বাসিন্দা আর আগন্তুককে সমান করেছেন। সেখানে নিজের কোনো আলাদা মর্যাদা দাবি করবেন না, আর অন্যায়টা মনের ইচ্ছা থাকতেই ছেড়ে দিন।"
+  },
+  "18:1": {
+    "reflectionEn": "Think of the last few times you said alhamdulillah. A meal, a clear test result, a child home safe. This surah opens with the same words and gives them a different reason: Allah has sent down a Book. Before the cave, before the two gardens, before any story is told, praise is given for the fact that He spoke to us at all. Then one thing is said about what He sent: He put no crookedness in it. Nothing in it leans to flatter me, and nothing in it is bent to mislead me. I have thanked Him for far smaller gifts than this. The Book has been on my shelf for years. Have I ever opened it the way one opens a gift?",
+    "reflectionBn": "শেষ কয়েকবার কখন আলহামদুলিল্লাহ বলেছেন, মনে করে দেখুন। খাওয়ার পর, ভালো একটা রিপোর্ট হাতে পেয়ে, সন্তান নিরাপদে ঘরে ফেরায়। এই সূরাও শুরু হয় ওই একই কথায়, তবে কারণটা অন্য: আল্লাহ একটি কিতাব নাযিল করেছেন। গুহার কথা আসেনি, দুই বাগানের কথা আসেনি, কোনো কাহিনিই শুরু হয়নি। তার আগেই প্রশংসা, শুধু এজন্য যে তিনি আমাদের সঙ্গে কথা বলেছেন। এরপর সেই কিতাব নিয়ে একটা কথা জানানো হয়: তিনি তাতে কোনো বক্রতা রাখেননি। আমাকে খুশি করতে এর কিছু হেলে পড়েনি, আমাকে ভুল পথে নিতেও কিছু বাঁকানো হয়নি। এর চেয়ে কত ছোট নিয়ামতের জন্য আমি তাঁর শুকরিয়া করেছি! অথচ কিতাবটা বছরের পর বছর আমার তাকেই আছে। উপহার যেভাবে খোলে, সেভাবে কি কখনো খুলেছি?",
+    "pointsEn": [
+      "When did I last say alhamdulillah for the Qur'an itself, and not for something I was given or spared?",
+      "If someone watched my week, what would they say I treat as the greatest gift I own?",
+      "When a verse unsettles me, which do I suspect first, the verse or the leaning in myself?",
+      "Which part of the Book do I skip or soften when I share it with others, and what am I afraid they will think?",
+      "What is one thing I could do this week as thanks for a Book: read it, learn a line of it, or act on one?"
+    ],
+    "pointsBn": [
+      "কিছু পেয়ে বা কোনো বিপদ থেকে বেঁচে নয়, শুধু কুরআনের জন্যই আলহামদুলিল্লাহ শেষ কবে বলেছি?",
+      "কেউ যদি আমার গোটা সপ্তাহটা দেখত, তার কাছে কোন জিনিসটাকে আমার সবচেয়ে বড় পাওয়া বলে মনে হতো?",
+      "কোনো আয়াত যখন আমাকে অস্বস্তিতে ফেলে, আগে কাকে সন্দেহ করি: আয়াতটাকে, নাকি নিজের ভেতরের ঝোঁকটাকে?",
+      "অন্যদের শোনানোর সময় কিতাবের কোন অংশ আমি এড়িয়ে যাই বা নরম করে বলি? তারা কী ভাববে বলে আমার ভয়?",
+      "একটা কিতাবের শুকরিয়া হিসেবে এ সপ্তাহে কোন কাজটা করতে পারি: পড়া, একটা লাইন শেখা, নাকি একটা লাইন মেনে চলা?"
+    ],
+    "lessonEn": "Thank Allah for the Qur'an as you would for the greatest gift you have, and trust what it tells you: He put nothing crooked in it.",
+    "lessonBn": "কুরআনকে জীবনের সবচেয়ে বড় উপহার জেনে আল্লাহর শুকরিয়া করুন, আর এর কথায় ভরসা রাখুন: তিনি এতে বাঁকা কিছুই রাখেননি।"
   }
 };
 

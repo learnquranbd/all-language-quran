@@ -11,6 +11,166 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "18:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Book as the Reason",
+          "bn": "যে প্রশংসার কারণ একটি কিতাব"
+        },
+        "p": [
+          {
+            "en": "Al-hamdu li-llahi lladhi anzala 'ala 'abdihi l-kitab: praise belongs to Allah, who sent down the Book upon His servant. Other surahs open with the same praise and then name its ground. In 6:1 it is creating the heavens and the earth and making darkness and light. In 34:1 it is owning all that they hold. In 35:1 it is originating them and sending angels as messengers. Here the ground is a Book, sent down to one man, and the praise comes before anything the surah has to tell.",
+            "bn": "আলহামদু লিল্লাহিল্লাযী আনযালা আলা আবদিহিল কিতাব: সকল প্রশংসা আল্লাহর, যিনি তাঁর বান্দার প্রতি কিতাব নাযিল করেছেন। একই প্রশংসা দিয়ে আরও কয়েকটি সূরা শুরু হয়, আর প্রতিবার সঙ্গে কারণটাও বলা থাকে। ৬:১ আয়াতে কারণ আসমান-জমিনের সৃষ্টি, অন্ধকার আর আলোর সৃষ্টি। ৩৪:১ আয়াতে কারণ, আসমানে ও জমিনে যা আছে সবই তাঁর। ৩৫:১ আয়াতে কারণ, তিনি এগুলোর সূচনা করেছেন আর ফেরেশতাদের বার্তাবাহক বানিয়েছেন। এখানে কারণ একটি কিতাব, যা একজন মানুষের কাছে নাযিল হলো। সূরা আর কিছু বলার আগেই সেই প্রশংসা।"
+          },
+          {
+            "en": "Al-Muyassar and as-Sa'di explain this praise in nearly the same words. It is extolling Allah for His attributes, all of them attributes of perfection, and for His favours, the outward and the inward, those of religion and those of this world. As-Sa'di then ranks the favours. The most majestic of them, without exception, is that He sent down the mighty Book upon His servant and Messenger, Muhammad ﷺ. On his reading, then, the verse begins with the gift at the top of the list.",
+            "bn": "এই প্রশংসার অর্থ মুয়াসসার ও সা'দী প্রায় একই ভাষায় বলেন। আল্লাহর গুণাবলির জন্য তাঁর গুণগান করা, যার প্রতিটিই পূর্ণতার গুণ। আর তাঁর নিয়ামতের জন্যও, প্রকাশ্য হোক বা গোপন, দ্বীনের হোক বা দুনিয়ার। এরপর সা'দী নিয়ামতগুলোর মধ্যে মর্যাদা ঠিক করে দেন। তাঁর মতে কোনো ব্যতিক্রম ছাড়াই সবচেয়ে মহান নিয়ামত হলো, আল্লাহ তাঁর বান্দা ও রাসূল মুহাম্মাদ ﷺ-এর প্রতি এই মহান কিতাব নাযিল করেছেন। তাঁর ব্যাখ্যায় তাই আয়াতটি শুরু হয়েছে নিয়ামতের তালিকার একেবারে উপরেরটা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praising Himself, Teaching Us",
+          "bn": "নিজের প্রশংসায় আমাদের শিক্ষা"
+        },
+        "p": [
+          {
+            "en": "Who is speaking this praise? Ibn Kathir says that Allah praises His own holy Self at the openings of matters and at their closings, because He is praised in every state, and praise is His in this life and the next. Here He praises Himself for sending down His mighty Book upon His noble Messenger ﷺ. Ibn Kathir calls that the greatest blessing Allah has bestowed on the people of the earth, for by it He brought them out of darkness into light.",
+            "bn": "এই প্রশংসা কার মুখের কথা? ইবন কাসীর বলেন, আল্লাহ নিজেই নিজের পবিত্র সত্তার প্রশংসা করেন, কাজের শুরুতেও, শেষেও। কারণ সব অবস্থায় প্রশংসা তাঁরই প্রাপ্য, দুনিয়াতেও প্রশংসা তাঁর, আখিরাতেও। এখানে তিনি নিজের প্রশংসা করেছেন তাঁর সম্মানিত রাসূল ﷺ-এর প্রতি মহান কিতাব নাযিল করার জন্য। ইবন কাসীরের ভাষায়, পৃথিবীবাসীকে আল্লাহ যত নিয়ামত দিয়েছেন, এটি তার মধ্যে সবচেয়ে বড়। কারণ এর মাধ্যমেই আল্লাহ তাদের অন্ধকার থেকে আলোয় বের করে এনেছেন।"
+          },
+          {
+            "en": "As-Sa'di hears a lesson folded inside. Allah praised Himself, he writes, and within that lies guidance for His servants: that they praise Him for sending the Messenger to them and for sending down the Book upon them. Then he looks from the other side: a Book described like this deserves that Allah should praise Himself for having sent it. So the praise is a lesson, and no exaggeration.",
+            "bn": "সা'দী এর ভেতরে একটা শিক্ষা দেখতে পান। তিনি লেখেন, আল্লাহ নিজের প্রশংসা করেছেন, আর তার মধ্যেই বান্দাদের জন্য পথনির্দেশ আছে: তাদের কাছে রাসূল পাঠানোর জন্য, তাদের প্রতি কিতাব নাযিল করার জন্য তারাও যেন তাঁর প্রশংসা করে। এরপর তিনি উল্টো দিক থেকেও দেখেন: যে কিতাবের বর্ণনা এমন, তা নাযিল করার জন্য আল্লাহ নিজের প্রশংসা করবেন, এটাই সেই কিতাবের প্রাপ্য। এ প্রশংসা তাই আমাদের জন্য একটা শিক্ষা, আর এতে বাড়াবাড়ি কিছু নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Servant, a Gift to All",
+          "bn": "এক বান্দার কাছে, সবার নিয়ামত"
+        },
+        "p": [
+          {
+            "en": "The Book came down 'ala 'abdihi, upon His servant. The servant is Muhammad ﷺ, and at-Tabari spells out what lies behind the word: Allah singled him out for His message, chose him to convey it from Him, sent him to His creation as a prophet and messenger, and sent down His Book upon him. Why the title servant is an honour is told in the reflections on 17:1 and 25:1. What 18:1 adds is the setting: he is named so in the very sentence that praises Allah for the Book.",
+            "bn": "কিতাব নাযিল হয়েছে আলা আবদিহি, তাঁর বান্দার প্রতি। এই বান্দা মুহাম্মাদ ﷺ। শব্দটার পেছনে কী আছে, তাবারী তা খুলে বলেন: আল্লাহ তাঁর রিসালাতের জন্য তাঁকে আলাদা করে নিয়েছেন, নিজের পক্ষ থেকে তা পৌঁছে দিতে তাঁকে বেছে নিয়েছেন, সৃষ্টির কাছে নবী ও রাসূল করে পাঠিয়েছেন, আর তাঁর প্রতি নিজের কিতাব নাযিল করেছেন। 'বান্দা' উপাধিটা কেন সম্মানের, তা ১৭:১ ও ২৫:১ আয়াতের আলোচনায় আছে। ১৮:১ এতে যোগ করে উপলক্ষটা: যে বাক্যে কিতাবের জন্য আল্লাহর প্রশংসা, ঠিক সেই বাক্যেই তাঁর এই পরিচয়।"
+          },
+          {
+            "en": "Al-Baghawi says whose blessing this is. Allah praised Himself for His favour to His creatures, and He singled out His Messenger ﷺ for mention because the sending down of the Qur'an upon him was a blessing to him in particular and to the rest of mankind in general. The Book came to one man, and whoever opens it today stands inside the second half of that sentence. So the praise at the head of this surah is ours to say as well.",
+            "bn": "নিয়ামতটা কার, বাগাভী তা বলে দেন। সৃষ্টির প্রতি অনুগ্রহের জন্য আল্লাহ নিজের প্রশংসা করেছেন। আর রাসূল ﷺ-এর কথা আলাদা করে বলেছেন, কারণ তাঁর প্রতি কুরআন নাযিল হওয়া বিশেষভাবে তাঁর জন্য নিয়ামত, আবার সাধারণভাবে বাকি সব মানুষের জন্যও। কিতাব এসেছে একজন মানুষের কাছে, কিন্তু আজ যে তা খুলে বসে, সে-ও ওই কথার দ্বিতীয় অংশের ভেতরে আছে। তাই সূরার শুরুর এই প্রশংসা আমাদেরও মুখের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer Before the Stories",
+          "bn": "কাহিনির আগে যে জবাব"
+        },
+        "p": [
+          {
+            "en": "Why does a surah of stories open this way? At-Tabari relays an explanation under the words 'it has been said'. Allah began with mention of Himself, as He deserves, and with news of sending His Book upon His Messenger, to tell the idolaters of Makkah that Muhammad ﷺ is His Messenger. They had put questions to him. The revelation was slow in coming, and they told one another that he had made it up. The surah came with the answers, and its opening denies their talk before any answer is given.",
+            "bn": "কাহিনিভরা একটি সূরা কেন এভাবে শুরু হলো? 'বলা হয়েছে' কথাটি দিয়ে তাবারী একটি ব্যাখ্যা আনেন। আল্লাহ শুরু করেছেন নিজের কথা দিয়ে, যেমনটা তাঁর শোভা পায়, আর রাসূলের প্রতি কিতাব নাযিলের খবর দিয়ে। উদ্দেশ্য মক্কার মুশরিকদের জানানো যে মুহাম্মাদ ﷺ তাঁর রাসূল। তারা তাঁকে কিছু প্রশ্ন করেছিল। ওহী আসতে দেরি হলো, আর তারা নিজেদের মধ্যে বলাবলি করতে লাগল, এসব তাঁর বানানো কথা। সূরাটি এল জবাব নিয়ে। কিন্তু কোনো জবাবে যাওয়ার আগে শুরুর কথাটাই তাদের রটনা মিথ্যা বলে দিল।"
+          },
+          {
+            "en": "Beneath this at-Tabari sets a report from Ibn Ishaq, who heard it from a shaykh of the people of Egypt whom he leaves unnamed, from 'Ikrima, from Ibn 'Abbas (RA). At-Tabari gives it no grading. It tells of Quraysh, the rabbis of Madinah, three questions and a wait of fifteen nights, and the reflection on 18:23 and 18:24 has that story. What belongs here is Ibn Ishaq's gloss on 18:1, which al-Qurtubi carries: 'His servant' means Muhammad ﷺ, as if to say, you are a messenger from Me, confirming the prophethood they had asked about.",
+            "bn": "এর নিচে তাবারী ইবন ইসহাকের একটি বর্ণনা রাখেন। ইবন ইসহাক তা শুনেছেন মিসরের এক শায়খের কাছে, যাঁর নাম তিনি বলেননি। সেই শায়খ ইকরিমা থেকে, আর ইকরিমা ইবন আব্বাস (রাঃ) থেকে। তাবারী এর কোনো মান বলেননি। তাতে আছে কুরাইশ, মদীনার ইহুদি আলেমগণ, তিনটি প্রশ্ন আর পনেরো রাতের অপেক্ষা। সে ঘটনা ১৮:২৩ ও ১৮:২৪ আয়াতের আলোচনায় বলা আছে। এখানকার জন্য দরকারি হলো ১৮:১ নিয়ে ইবন ইসহাকের ব্যাখ্যা, যা কুরতুবী এনেছেন: 'তাঁর বান্দা' মানে মুহাম্মাদ ﷺ, যেন বলা হচ্ছে, আপনি আমার পক্ষ থেকে রাসূল। যে নবুওয়াত নিয়ে তারা প্রশ্ন তুলেছিল, এ তারই সত্যায়ন।"
+          },
+          {
+            "en": "Notice the order, then. In that report they ask about some youths, a far traveller and the spirit. The surah's first sentence takes up none of these. It says who sent the Book and who received it, and the stories follow on that footing. The people of the report appear only as it describes them, some men of Quraysh and some rabbis at one moment, and nothing in the verse or the report licenses anything against any living person or community, the Jews included.",
+            "bn": "ক্রমটা তাহলে খেয়াল করুন। ওই বর্ণনায় তারা জানতে চায় কয়েকজন যুবক, এক দূরের মুসাফির আর রূহ সম্পর্কে। সূরার প্রথম বাক্য এর একটাও ধরে না। বলে শুধু কিতাব কে পাঠিয়েছেন আর কার কাছে এসেছে। কাহিনিগুলো আসে এই ভিত্তির উপর দাঁড়িয়ে। বর্ণনার মানুষগুলোকে আমরা চিনি শুধু বর্ণনাতে যতটুকু আছে ততটুকুই: এক বিশেষ সময়ে কুরাইশের কিছু লোক আর কয়েকজন ইহুদি আলেম। এ আয়াত বা এ বর্ণনা ইহুদিসহ আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Negation Shuts Out",
+          "bn": "কোন কোন বক্রতা নেই"
+        },
+        "p": [
+          {
+            "en": "Wa lam yaj'al lahu 'iwaja: and He put no crookedness in it. The word is 'iwaj with an i, which at-Tabari explains as the bend in things that do not stand upright before the eye, such as religion or a road; the reflections on 14:3 and 3:99 set it beside its twin with an a. Ibn Kathir spreads the denial over three words: no crookedness, no swerving, no leaning. Rather, Allah made the Book balanced and straight. Al-Muyassar puts it briefly: He put in it nothing of leaning away from the truth.",
+            "bn": "ওয়া লাম ইয়াজআল লাহু ইওয়াজা: আর তিনি তাতে কোনো বক্রতা রাখেননি। শব্দটা ইওয়াজ, শুরুতে ই ধ্বনি। তাবারী বলেন, যা চোখের সামনে খাড়া দাঁড়িয়ে থাকে না, যেমন দ্বীন বা রাস্তা, তার বাঁক বোঝাতে এটি আসে। শুরুতে আ ধ্বনি দিয়ে এর যমজ যে শব্দ, তার সঙ্গে তুলনা আছে ১৪:৩ ও ৩:৯৯ আয়াতের আলোচনায়। ইবন কাসীর তিনটি শব্দে অস্বীকৃতিটা মেলে ধরেন: বক্রতা নেই, বিচ্যুতি নেই, হেলে পড়া নেই। বরং আল্লাহ কিতাবটিকে করেছেন ভারসাম্যপূর্ণ ও সোজা। মুয়াসসার সংক্ষেপে বলে: সত্য থেকে সরে যাওয়ার কিছুই তিনি এতে রাখেননি।"
+          },
+          {
+            "en": "At-Tabari looks at how the parts stand to one another. There is no conflict in the Book and no disparity, he says; part of it confirms part, and part bears witness to part, with no crookedness in it and no leaning from the truth. He also hands down, with his chain, what Ibn 'Abbas (RA) used to say of the clause: He did not make it multabis, that is, confused or unclear. The one reading guards the agreement of the verses, the other their clearness.",
+            "bn": "তাবারী দেখেন কিতাবের অংশগুলো একে অন্যের পাশে কীভাবে দাঁড়ায়। তিনি বলেন, এতে কোনো বিরোধ নেই, কোনো অসামঞ্জস্য নেই। এর এক অংশ আরেক অংশকে সত্য বলে, এক অংশ আরেক অংশের পক্ষে সাক্ষ্য দেয়। এতে বক্রতা নেই, সত্য থেকে হেলে পড়াও নেই। এ কথাটি নিয়ে ইবন আব্বাস (রাঃ) যা বলতেন, তাবারী সনদসহ তা-ও আনেন: আল্লাহ একে মুলতাবিস করেননি, মানে গোলমেলে বা অস্পষ্ট করেননি। একটি ব্যাখ্যা পাহারা দেয় আয়াতগুলোর মিলকে, অন্যটি পাহারা দেয় তাদের স্পষ্টতাকে।"
+          },
+          {
+            "en": "Al-Qurtubi says there is no 'ayb, no flaw, in the Qur'an: it is not contradictory and not made up. He cites 4:82, had it been from other than Allah they would have found much discrepancy in it, and he gives Muqatil's gloss that 'iwaj here means discrepancy. Ma'arif al-Qur'an stretches the word widest, to crookedness of any kind, leaning to a side or departure from what is upright, and says the Qur'an is free of it all in the perfection of its words and its meanings. The readings stand side by side, each naming another bend that is not there.",
+            "bn": "কুরতুবী বলেন, কুরআনে কোনো আইব, মানে কোনো খুঁত নেই: এটি স্ববিরোধী নয়, বানানোও নয়। তিনি ৪:৮২ আয়াত সামনে আনেন: এটি আল্লাহ ছাড়া অন্য কারও কাছ থেকে এলে তারা এতে অনেক গরমিল পেত। মুকাতিলের ব্যাখ্যাও তিনি দেন, এখানে ইওয়াজ মানে গরমিল। মাআরিফুল কুরআন শব্দটাকে সবচেয়ে ছড়িয়ে ধরে: যেকোনো রকম বক্রতা, একদিকে ঝুঁকে পড়া, সোজা পথ থেকে সরে যাওয়া। এর ভাষায়, শব্দ ও অর্থের পূর্ণতায় কুরআন এর সবকিছু থেকে মুক্ত। ব্যাখ্যাগুলো পাশাপাশি থাকে। প্রতিটি এমন একেকটা বাঁকের নাম বলে, যা এ কিতাবে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Its Reports and Its Commands",
+          "bn": "তার খবর, তার হুকুম"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di turns the denial into something a reader can hold. The Book, he says, is described in two ways that together show it complete in every respect: crookedness is denied of it, and straightness is affirmed. From the denial two things follow. There is no lie in what it reports. And there is no injustice in what it commands and forbids, nor anything pointless.",
+            "bn": "সা'দী এই অস্বীকৃতিকে এমন রূপ দেন, যা পাঠক হাতে ধরে রাখতে পারে। তাঁর কথায়, কিতাবের দুটি বর্ণনা এসেছে, আর দুটো মিলে দেখায় এটি সব দিক থেকে পূর্ণ: এর বক্রতা অস্বীকার করা হয়েছে, আর এটি যে সোজা তা জানানো হয়েছে। বক্রতা নেই, এ কথা থেকে দুটি জিনিস দাঁড়ায়। এর দেওয়া খবরে কোনো মিথ্যা নেই। আর এর আদেশ-নিষেধে কোনো জুলুম নেই, অর্থহীন কিছুও নেই।"
+          },
+          {
+            "en": "The affirmation is the next word, qayyiman, whose meanings are told at 18:2. At-Tabari and al-Baghawi take it to belong in sense before this clause; al-Qurtubi gives Qatada's view that the words run in their plain order. As-Sa'di says what it adds. The Book reports only the most majestic of news, the kind that fills hearts with knowledge, faith and reason: Allah's names, attributes and acts, and unseen things past and still to come. Its commands and prohibitions purify souls, make them grow and complete them, because they hold full justice, sincerity and servitude to Allah alone.",
+            "bn": "সোজা হওয়ার কথাটি আসে পরের শব্দে, কায়্যিমান। তার অর্থ ১৮:২ আয়াতের আলোচনায় আছে। তাবারী ও বাগাভীর মতে অর্থের দিক থেকে শব্দটির জায়গা এ অংশের আগে। কুরতুবী কাতাদার মত আনেন, শব্দগুলো নিজের স্বাভাবিক ক্রমেই আছে। এতে কী যোগ হয়, সা'দী তা বলেন। কিতাব শুধু সবচেয়ে মহান খবরগুলোই দেয়, যেগুলো অন্তরকে জ্ঞান, ঈমান ও বোধে ভরে তোলে: আল্লাহর নাম, গুণ ও কাজের কথা, অতীতের আর সামনের গায়েবের কথা। এর আদেশ-নিষেধ মানুষের নফসকে পরিশুদ্ধ করে, বাড়িয়ে তোলে, পূর্ণ করে। কারণ তাতে আছে পুরোপুরি ইনসাফ, ইখলাস আর একমাত্র আল্লাহর দাসত্ব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mist Over a Man Reciting",
+          "bn": "তিলাওয়াতকারীর মাথার উপর মেঘ"
+        },
+        "p": [
+          {
+            "en": "No commentary read here attaches a sound hadith to this verse's meaning. Ibn Kathir opens the surah with a narration about reciting it. Al-Bukhari (3614) records: \"Narrated Al-Bara' bin `Azib: A man recited Surat-al-Kahf (in his prayer) and in the house there was a (riding) animal which got frightened and started jumping. The man finished his prayer with Taslim, but behold! A mist or a cloud hovered over him. He informed the Prophet (ﷺ) of that and the Prophet (ﷺ) said, \"O so-and-so! Recite, for this (mist or cloud) was a sign of peace descending for the recitation of Qur'an.\"\"",
+            "bn": "এ আয়াতের অর্থ নিয়ে এখানে পড়া কোনো তাফসীর সহীহ হাদীস আনেনি। ইবন কাসীর সূরাটি শুরু করেন এর তিলাওয়াত নিয়ে একটি বর্ণনা দিয়ে। বুখারী (৩৬১৪) বর্ণনা করেন: \"বারা ইবন আযিব (রাঃ) থেকে বর্ণিত: এক ব্যক্তি (নামাযে) সূরা কাহফ পড়ছিলেন। ঘরে একটি (আরোহণের) পশু ছিল, সেটি ভয় পেয়ে লাফাতে শুরু করল। লোকটি সালাম ফিরিয়ে নামায শেষ করলেন, আর দেখেন, তাঁর মাথার উপর কুয়াশা বা মেঘ ভাসছে। তিনি নবী ﷺ-কে তা জানালেন। নবী ﷺ বললেন: হে অমুক, পড়ো! এই (কুয়াশা বা মেঘ) ছিল প্রশান্তির নিদর্শন, যা কুরআন তিলাওয়াতের জন্য নেমে আসছিল।\""
+          },
+          {
+            "en": "The explanatory words in brackets belong to the English translator. Muslim records the event as well (795). In another of al-Bukhari's narrations (5011) the animal is a horse tied with two ropes, the cloud keeps drawing nearer, and the man tells the Prophet ﷺ in the morning. These narrations call him only 'a man'. Ibn Kathir identifies him as Usayd ibn Hudayr (RA), whose night with Surat al-Baqara is told at 2:1.",
+            "bn": "বন্ধনীর ভেতরের ব্যাখ্যামূলক শব্দগুলো ইংরেজি অনুবাদকের। ঘটনাটি মুসলিমও এনেছেন (৭৯৫)। বুখারীর আরেকটি বর্ণনায় (৫০১১) পশুটি দুই দড়িতে বাঁধা একটি ঘোড়া, মেঘ একটু একটু করে কাছে আসতে থাকে, আর লোকটি সকালে গিয়ে নবী ﷺ-কে জানান। এসব বর্ণনায় তাঁর নাম নেই, শুধু 'এক ব্যক্তি'। ইবন কাসীর তাঁকে চিহ্নিত করেন উসাইদ ইবন হুদাইর (রাঃ) বলে। সূরা বাকারা নিয়ে তাঁর সেই রাতের কথা ২:১ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "This narration is about the surah as a whole, and it explains no word of 18:1. Yet it sits well beside the verse. The verse praises Allah for a Book that came down. The hadith tells of tranquillity coming down because that Book was being recited, noticed by a frightened animal before the man himself looked up. And what he had been reciting was this surah, the one that begins with this praise.",
+            "bn": "বর্ণনাটি গোটা সূরা নিয়ে, ১৮:১ আয়াতের কোনো শব্দের ব্যাখ্যা এতে নেই। তবু আয়াতটির পাশে এটি সুন্দর মানায়। আয়াতে আল্লাহর প্রশংসা, কারণ একটি কিতাব নেমে এসেছে। হাদীসে সেই কিতাবেরই তিলাওয়াতের জন্য নেমে আসে প্রশান্তি। লোকটি চোখ তুলে তাকানোর আগেই ভয় পাওয়া এক পশু তা টের পেয়ে যায়। আর তিনি তখন পড়ছিলেন এই সূরাটিই, যার শুরু এই প্রশংসা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The First Ten, and Fridays",
+          "bn": "প্রথম দশ আয়াত ও জুমার দিন"
+        },
+        "p": [
+          {
+            "en": "Muslim (809) records from Abu ad-Darda' (RA) a promise of protection from the Dajjal for whoever learns the first ten verses of al-Kahf, beginning with this one, by heart, and he notes a transmission that has the end of the surah instead; the wording is quoted in the reflection on 18:5. Muslim also has a long narration about the Dajjal from an-Nawwas ibn Sam'an (RA) (2937), in which the surah's opening verses are mentioned. Al-Qurtubi points to both. They speak of the merit of these verses, not of what 18:1 means.",
+            "bn": "মুসলিম (৮০৯) আবুদ দারদা (রাঃ) থেকে একটি সুসংবাদ বর্ণনা করেন: যে সূরা কাহফের প্রথম দশটি আয়াত মুখস্থ করে, যার শুরু এই আয়াত দিয়ে, তার জন্য দাজ্জাল থেকে সুরক্ষা। তিনি এটাও জানান যে একটি সূত্রে শুরুর জায়গায় সূরার শেষ অংশের কথা আছে। হাদীসটির শব্দ ১৮:৫ আয়াতের আলোচনায় উদ্ধৃত। দাজ্জাল নিয়ে নাওয়াস ইবন সামআন (রাঃ) থেকে মুসলিমের আরেকটি লম্বা বর্ণনাতেও (২৯৩৭) এ সূরার শুরুর আয়াতগুলোর উল্লেখ আছে। কুরতুবী দুটোর কথাই বলেন। এগুলো আয়াতগুলোর ফযীলত নিয়ে, ১৮:১ আয়াতের অর্থ নিয়ে নয়।"
+          },
+          {
+            "en": "Several reports speak of reciting the surah on a Friday, and Ibn Kathir and al-Qurtubi gather some at its opening. Some are raised to the Prophet ﷺ, and some are a Companion's own words. We name only the topic and rest nothing on it. Al-Qurtubi also says where these verses came down. The surah is Makkan in the view of all the commentators, he writes. A group is reported to have held that its opening, to the last word of 18:8, came down in Madinah, and he calls the first view sounder.",
+            "bn": "জুমার দিন সূরাটি পড়া নিয়েও কয়েকটি বর্ণনা আছে। সূরার শুরুতে ইবন কাসীর ও কুরতুবী তার কিছু জড়ো করেছেন। কোনোটি এসেছে নবী ﷺ-এর কথা হিসেবে, কোনোটি একজন সাহাবীর নিজের কথা হিসেবে। আমরা এখানে শুধু বিষয়টার উল্লেখ করলাম, এর উপর ভর করে কিছু বলিনি। আয়াতগুলো কোথায় নাযিল হয়েছে, কুরতুবী তা-ও বলেন। তাঁর ভাষায়, সব মুফাসসিরের মতে সূরাটি মাক্কী। একটি দল থেকে বর্ণিত আছে, শুরু থেকে ১৮:৮ আয়াতের শেষ শব্দ পর্যন্ত অংশটি মদীনায় নাযিল হয়েছে। কুরতুবী প্রথম মতটিকেই বেশি সঠিক বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thanks Before the First Page",
+          "bn": "পাতা খোলার আগে শুকরিয়া"
+        },
+        "p": [
+          {
+            "en": "The verse gives us a way to begin. Praise comes first, then the gift, then what the gift is like. As-Sa'di's remark makes that order ours: we are being taught to praise Allah for the Book. Most of us keep al-hamdu lillah for food, health and good news. Say it once today for the Qur'an itself, before opening it, and mean what al-Baghawi said: its coming down was a blessing to you as well.",
+            "bn": "আয়াতটি আমাদের শুরু করার একটা পথ দেখায়। আগে প্রশংসা, তারপর উপহার, তারপর উপহারটা কেমন। সা'দীর কথায় এই ক্রম আমাদেরও হয়ে যায়: কিতাবের জন্য আল্লাহর প্রশংসা করতে আমাদের শেখানো হচ্ছে। আমরা বেশিরভাগ মানুষ আলহামদুলিল্লাহ তুলে রাখি খাবার, সুস্থতা আর ভালো খবরের জন্য। আজ একবার শুধু কুরআনের জন্যই বলুন, খোলার আগে। আর বাগাভীর কথাটা মনে রেখে বলুন: এর নাযিল হওয়া আপনার জন্যও নিয়ামত।"
+          },
+          {
+            "en": "Then let the second clause steady the reading. When a line seems hard, or seems to pull against another, at-Tabari's words are a place to start: part of it confirms part. Read what stands around the line, and ask someone who knows, before deciding that the bend is in the Book. When a command feels heavy, as-Sa'di's words help: there is no injustice in it, and nothing pointless. The surah will go on to a cave, two gardens, a journey and a wall. It first says why its telling can be trusted.",
+            "bn": "এরপর দ্বিতীয় অংশটা পড়ার সময় আপনাকে স্থির রাখুক। কোনো আয়াত কঠিন লাগলে, কিংবা অন্য আয়াতের সঙ্গে মিলছে না মনে হলে, তাবারীর কথাটা দিয়ে শুরু করা যায়: এর এক অংশ আরেক অংশকে সত্য বলে। বাঁকটা কিতাবে আছে ধরে নেওয়ার আগে আশপাশের আয়াতগুলো পড়ুন, যিনি জানেন তাঁকে জিজ্ঞেস করুন। কোনো হুকুম ভারী লাগলে কাজে আসে সা'দীর কথা: এতে জুলুম নেই, অর্থহীন কিছুও নেই। সূরাটি এরপর যাবে গুহায়, দুই বাগানে, এক সফরে, এক দেয়ালের কাছে। তার আগে সে বলে নেয়, তার কথায় কেন ভরসা করা যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "18:2": {
     "sections": [
       {
