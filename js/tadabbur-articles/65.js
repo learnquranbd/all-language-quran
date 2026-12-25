@@ -315,6 +315,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "65:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "Women Still Awaiting Their Count",
+          "bn": "যাঁদের হিসাব তখনো বাকি"
+        },
+        "p": [
+          {
+            "en": "The surah opens on divorce and says: keep count of the waiting period (65:1). For women who menstruate the count was already known, the three quru' of 2:228. But what of a woman whose cycle has ended, or one who is carrying a child? Al-Qurtubi explains the order: once divorce and taking back had been made clear for those who menstruate, this surah taught the waiting period of those who do not see the blood. As-Sa'di says the divorce Allah commands is one timed to the waiting period, so here He sets that period out.",
+            "bn": "সূরাটি শুরু হয় তালাক দিয়ে, আর বলে: ইদ্দতের হিসাব রাখো (৬৫:১)। যাঁদের হায়েয হয়, তাঁদের হিসাব আগেই জানা ছিল: ২:২২৮ আয়াতের তিনটি কুরূ। কিন্তু যাঁর হায়েয বন্ধ হয়ে গেছে, কিংবা যাঁর গর্ভে একটি সন্তান, তাঁর কী হবে? কুরতুবী ধারাটা বুঝিয়ে দেন: যাঁদের হায়েয হয় তাঁদের তালাক ও ফিরিয়ে নেওয়ার কথা পরিষ্কার হওয়ার পর এ সূরা শেখাল তাঁদের ইদ্দত, যাঁরা রক্ত দেখেন না। সা'দী বলেন, আল্লাহ যে তালাকের আদেশ দিয়েছেন তা দিতে হয় ইদ্দতের দিকে খেয়াল রেখে, তাই এখানে তিনি সেই ইদ্দতের কথা খুলে বললেন।"
+          },
+          {
+            "en": "The commentators relay that someone asked. At-Tabari and Ibn Kathir carry a report that Ubayy ibn Ka'b (RA) told the Prophet ﷺ some women had not been mentioned, and this verse came down. Al-Baghawi and al-Qurtubi relay from Muqatil that Khallad ibn an-Nu'man (RA) put the question, and al-Qurtubi adds, with it is said, Mu'adh ibn Jabal (RA). None of them grades these reports here, so nothing is built on them. The reflection on 5:101 tells how al-Qurtubi used this verse to show that a question born of need was never forbidden.",
+            "bn": "তাফসীরকারেরা জানান, কেউ একজন প্রশ্নটা করেছিলেন। তাবারী ও ইবন কাসীর একটি বর্ণনা আনেন: উবাই ইবন কা'ব (রাঃ) নবী ﷺ-কে জানিয়েছিলেন যে কিছু নারীর কথা এখনো আসেনি, তারপর এ আয়াত নাযিল হয়। বাগাভী ও কুরতুবী মুকাতিলের সূত্রে বলেন, প্রশ্নটা তুলেছিলেন খাল্লাদ ইবন নু'মান (রাঃ)। 'বলা হয়' কথাটি জুড়ে কুরতুবী মুআয ইবন জাবাল (রাঃ)-এর নামও আনেন। এখানে তাঁরা কেউ এসব বর্ণনার মান জানাননি, তাই এগুলোর উপর কিছু দাঁড় করানো হচ্ছে না। প্রয়োজন থেকে জন্ম নেওয়া প্রশ্ন যে কখনো নিষিদ্ধ ছিল না, কুরতুবী তা এ আয়াত দিয়েই দেখান। সে কথা আছে ৫:১০১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Months in Place of Cycles",
+          "bn": "ঋতুর বদলে মাসের হিসাব"
+        },
+        "p": [
+          {
+            "en": "Wa-lla'i ya'isna mina l-mahid: those who have given up expecting menstruation. At-Tabari explains them as women whose hope of it has been lifted, so that they no longer expect it. Their waiting period is three months, in place of the three quru', and as-Sa'di gives the reasoning: a month set against each menstruation. He allows that the cycle may have stopped through age or something else, so long as its return is not hoped for. Ma'arif al-Qur'an mentions old age and illness.",
+            "bn": "ওয়াল্লাঈ ইয়াইসনা মিনাল মাহীদ: যাঁরা হায়েযের আশা ছেড়ে দিয়েছেন। তাবারী বুঝিয়ে বলেন, এঁদের মন থেকে সে আশা উঠে গেছে, আবার হায়েয হবে বলে তাঁরা আর ভাবেন না। তাঁদের ইদ্দত তিন কুরূর বদলে ৩ মাস। সা'দী এর যুক্তিটা দেখান: প্রতিটি হায়েযের জায়গায় এক মাস। তিনি এও বলেন, হায়েয বন্ধ হতে পারে বয়সের কারণে, আবার অন্য কারণেও, যদি তা ফিরে আসার আশা না থাকে। মাআরিফুল কুরআন বার্ধক্য ও অসুস্থতার কথা উল্লেখ করে।"
+          },
+          {
+            "en": "The same three months, the verse adds, are for those who have not menstruated: the commentators read here name the young whose menstruation has not begun, and as-Sa'di adds grown women who never had a cycle at all. The verse is counting a waiting period after divorce. Nothing in it permits anyone to marry a child, or to harm one, and any real case belongs with a qualified scholar and with the law.",
+            "bn": "আয়াত এরপর জানায়, যাঁদের হায়েয হয়নি তাঁদের মেয়াদও ওই ৩ মাস: এখানে পড়া তাফসীরগুলো বলে, এরা সেই অল্পবয়সীরা যাদের হায়েয এখনো শুরু হয়নি, আর সা'দী যোগ করেন সেই প্রাপ্তবয়স্ক নারীদের, যাঁদের কখনোই হায়েয হয়নি। আয়াতটি তালাকের পরের ইদ্দত গুনছে। কোনো শিশুকে বিয়ে করার, কিংবা একটি শিশুরও ক্ষতি করার অনুমতি এতে কারও জন্য নেই। বাস্তবে এমন কিছু সামনে এলে তা যাবে যোগ্য আলেম ও আইনের কাছে।"
+          },
+          {
+            "en": "Between the groups stands a woman whose cycle stops early. Al-Baghawi reports that most scholars have her wait until it returns and she counts by it, or until she reaches the age when it ends and counts by months. From 'Umar (RA) he relates nine months and then three, and al-Qurtubi gives Malik's answer as a year. These are the scholars' rulings, reported as theirs. A woman living with the question should take it, with her own details, to a scholar she trusts.",
+            "bn": "এঁদের মাঝামাঝি আছেন আরেকজন: যাঁর হায়েয সময়ের আগেই থেমে গেছে। বাগাভী জানান, বেশির ভাগ আলেমের মতে তিনি অপেক্ষা করবেন হায়েয ফিরে আসা পর্যন্ত, তারপর সেই হিসাবে গুনবেন। না ফিরলে অপেক্ষা করবেন হায়েয বন্ধের বয়স পর্যন্ত, তারপর মাস গুনবেন। উমার (রাঃ) থেকে তিনি বর্ণনা করেন ৯ মাস, তারপর আরও ৩ মাস। কুরতুবী মালিকের মত জানান: এক বছর। এগুলো আলেমদের মত, তাঁদের মত হিসেবেই বলা। যাঁর জীবনে প্রশ্নটা সত্যিই এসেছে, তিনি নিজের অবস্থা খুলে বলে জেনে নেবেন ভরসা করার মতো কোনো আলেমের কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Doubt, and About What?",
+          "bn": "সন্দেহ কার, আর কী নিয়ে?"
+        },
+        "p": [
+          {
+            "en": "Ini rtabtum: if you are in doubt. Some heard a question about blood. Ibn Kathir names Mujahid, az-Zuhri and Ibn Zayd: she sees blood, and it is unclear whether it is menstruation or another bleeding. In at-Tabari, 'Ikrimah, with Qatadah agreeing, thinks of a woman whose cycle will not settle, coming several times in a month, or once in several months.",
+            "bn": "ইনিরতাবতুম: যদি তোমাদের সন্দেহ হয়। কেউ কেউ এখানে রক্তের প্রশ্ন শুনেছেন। ইবন কাসীর নাম নেন মুজাহিদ, যুহরী ও ইবন যায়দের: নারী রক্ত দেখলেন, কিন্তু তা হায়েয না অন্য রক্তক্ষরণ, বোঝা যাচ্ছে না। তাবারীর বর্ণনায় ইকরিমা ভাবেন সেই নারীর কথা, যাঁর হায়েয নিয়মে আসে না। কখনো এক মাসে কয়েকবার, কখনো কয়েক মাসে একবার। কাতাদাও তাঁর সঙ্গে একমত।"
+          },
+          {
+            "en": "Others heard a question about the ruling. Ibn Kathir reports this from Sa'id ibn Jubayr and calls it the more evident meaning. At-Tabari argues for it at length. The verse speaks to men, he says; were the doubt about blood, the women themselves would be the ones in doubt, and the words would have been addressed to them. Besides, to despair is to stop hoping, and nobody hopes and stops hoping at the same moment. So: if you do not know their ruling, it is three months.",
+            "bn": "অন্যরা শুনেছেন বিধানের প্রশ্ন। ইবন কাসীর এ মত আনেন সাঈদ ইবন জুবাইর থেকে, আর বলেন, অর্থের দিক থেকে এটাই বেশি স্পষ্ট। তাবারী এর পক্ষে লম্বা যুক্তি দেন। তিনি বলেন, আয়াতের সম্বোধন পুরুষদের প্রতি। সন্দেহটা রক্ত নিয়ে হলে সন্দেহে পড়তেন নারীরা নিজেরাই, কথাটাও বলা হতো তাঁদের। তা ছাড়া নিরাশ হওয়া মানেই তো আশা ফুরিয়ে যাওয়া। একই মুহূর্তে কেউ আশা করে আবার আশা ছেড়েও দেয়, তা হয় না। তাই অর্থ দাঁড়ায়: তাঁদের বিধান যদি তোমাদের জানা না থাকে, তবে তা ৩ মাস।"
+          },
+          {
+            "en": "Al-Qurtubi casts wider. He relays that some took the word as its opposite, if you are certain, and he calls soundest a reading tied to the surah's opening: do not put them out of their homes if you are unsure whether the term has ended. Ma'arif al-Qur'an places the doubt with the women, unsure how to count without a cycle. The readings are left here side by side. Where there is doubt, each has an answer for her: a number, or a roof.",
+            "bn": "কুরতুবী আরও দূর পর্যন্ত যান। তিনি জানান, কেউ কেউ শব্দটির উল্টো অর্থ নিয়েছেন: যদি তোমরা নিশ্চিত হও। আর তাঁর কাছে সবচেয়ে সঠিক সেই ব্যাখ্যা, যা কথাটাকে জুড়ে দেয় সূরার শুরুর সঙ্গে: ইদ্দত শেষ হয়েছে কি না সন্দেহ থাকলে তাঁদের ঘর থেকে বের করে দিয়ো না। মাআরিফুল কুরআন সন্দেহটা রাখে নারীদের মনে: হায়েয নেই, তবে গুনবেন কীভাবে? ব্যাখ্যাগুলো এখানে পাশাপাশিই রাখা হলো। সন্দেহ যেখানে আছে, সেখানে প্রতিটি ব্যাখ্যাতেই তাঁর জন্য একটা জবাব আছে: হয় নির্দিষ্ট মেয়াদ, নয়তো মাথার উপর ছাদ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Her Waiting Ends at Birth",
+          "bn": "সন্তান এলেই অপেক্ষার শেষ"
+        },
+        "p": [
+          {
+            "en": "Wa-ulatu l-ahmali ajaluhunna an yada'na hamlahunna: and those who are pregnant, their term is that they deliver what they carry. No number is given now, because her waiting follows the child. As-Sa'di says it ends with all that is in her womb, one or more, and that neither months nor anything else is counted then. Qatadah, in at-Tabari, says that once she has delivered, her waiting period is complete, and that menstruation has no part in her case while she is pregnant.",
+            "bn": "ওয়া উলাতুল আহমালি আজালুহুন্না আন ইয়াদা'না হামলাহুন্না: আর যাঁরা গর্ভবতী, তাঁদের মেয়াদ গর্ভের সন্তান প্রসব করা পর্যন্ত। এবার আর কোনো সংখ্যা নেই, কারণ তাঁর অপেক্ষা চলে সন্তানের সঙ্গে সঙ্গে। সা'দী বলেন, গর্ভে যা আছে, একজন হোক বা একাধিক, সবার জন্মে মেয়াদ শেষ হয়। তখন মাস বা অন্য কিছুর হিসাব আর চলে না। তাবারীর বর্ণনায় কাতাদা বলেন, প্রসব হয়ে গেলেই ইদ্দত পূর্ণ, আর গর্ভবতী থাকা অবস্থায় তাঁর ব্যাপারে হায়েযের কোনো ভূমিকাই নেই।"
+          },
+          {
+            "en": "For a pregnant woman who has been divorced, at-Tabari reports the agreement of all the people of knowledge. Ma'arif al-Qur'an adds that the length makes no difference. In the view of most scholars, Ibn Kathir says, the birth ends her term even if it follows the divorce, or the husband's death, by no more than the brief pause in milking a camel. So the same rule may mean long months for one woman and a single day for another.",
+            "bn": "তালাকপ্রাপ্তা গর্ভবতীর বেলায় তাবারী সব আলেমের ঐকমত্যের কথা জানান। মাআরিফুল কুরআন যোগ করে, সময় কম না বেশি, তাতে কিছু যায় আসে না। ইবন কাসীর বলেন, অধিকাংশ আলেমের মতে তালাক বা স্বামীর মৃত্যুর পর উটনী দোহনের মাঝে যতটুকু বিরতি পড়ে, ততটুকু সময়ের মধ্যে প্রসব হলেও মেয়াদ শেষ। একই বিধান তাই একজনের জন্য লম্বা কয়েকটা মাস, আরেকজনের জন্য মোটে এক দিন।"
+          },
+          {
+            "en": "The clause names her by what she carries. It does not hand her a date to meet. And 65:6, two verses on, turns to the people around a divorced woman who is pregnant: house her, do her no harm, spend on her until she gives birth. The surah that ends her waiting at the birth also makes others answerable for the months before it.",
+            "bn": "আয়াত তাঁর পরিচয় দেয় তিনি যা বহন করছেন তা দিয়ে। কোনো তারিখ তাঁর হাতে ধরিয়ে দেয় না। আর দুই আয়াত পরে ৬৫:৬ ফেরে তালাকপ্রাপ্তা গর্ভবতীর আশপাশের মানুষের দিকে: তাঁকে থাকার জায়গা দাও, কষ্ট দিয়ো না, প্রসব পর্যন্ত তাঁর খরচ চালাও। যে সূরা প্রসবে তাঁর অপেক্ষা শেষ করে, সেই সূরাই তার আগের মাসগুলোর দায় তুলে দেয় অন্যদের কাঁধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kurayb Is Sent to Ask",
+          "bn": "কুরাইব গেলেন উত্তর জানতে"
+        },
+        "p": [
+          {
+            "en": "And if the husband has died? 2:234 gives a widow four months and ten days; this verse gives a pregnant woman the birth. Most scholars, early and late, Ibn Kathir says, let the birth decide for the widow too. From 'Ali and Ibn 'Abbas (RA) it is reported that she waits for the later of the two terms. At-Tabari holds the clause general, since Allah did not single out the divorced. The reflection on 2:234 sets out both sides.",
+            "bn": "আর যদি স্বামী মারা গিয়ে থাকেন? ২:২৩৪ বিধবার জন্য রেখেছে ৪ মাস ১০ দিন, আর এ আয়াত গর্ভবতীর জন্য রেখেছে প্রসব। ইবন কাসীর বলেন, আগের ও পরের যুগের অধিকাংশ আলেমের মতে বিধবার বেলাতেও প্রসবই শেষ কথা। আলী ও ইবন আব্বাস (রাঃ) থেকে বর্ণিত আছে, দুই মেয়াদের যেটি পরে শেষ হয়, তিনি অপেক্ষা করবেন সেটি পর্যন্ত। তাবারী আয়াতটিকে সবার জন্য ধরেন, কারণ আল্লাহ শুধু তালাকপ্রাপ্তাদের আলাদা করে বলেননি। দুই পক্ষের কথাই আছে ২:২৩৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Bukhari (4909) lets us hear the question asked. A man came to Ibn 'Abbas, with Abu Hurayrah (RA) sitting by, about a woman who gave birth forty nights after her husband died. Ibn 'Abbas answered, in the Arabic, akhiru l-ajalayn, the later of the two terms. Abu Salamah, who tells the story, recited this verse to him, and Abu Hurayrah sided with Abu Salamah. Ibn 'Abbas did not leave it there. He sent Kurayb to ask Umm Salamah (RA).",
+            "bn": "প্রশ্নটা কীভাবে উঠেছিল, বুখারী (৪৯০৯) তা আমাদের শোনান। ইবন আব্বাসের কাছে এক ব্যক্তি এলেন, পাশে বসা আবু হুরায়রা (রাঃ)। প্রশ্ন এক নারীকে নিয়ে, স্বামীর মৃত্যুর ৪০ রাত পর যাঁর সন্তান হয়েছে। ইবন আব্বাস বললেন, আখিরুল আজালাইন, অর্থাৎ দুই মেয়াদের যেটি পরে শেষ হয়। ঘটনাটি বলছেন আবু সালামা। তিনি তখন এ আয়াতটি পড়ে শোনালেন, আর আবু হুরায়রা আবু সালামার পক্ষ নিলেন। ইবন আব্বাস সেখানেই থেমে যাননি। কুরাইবকে পাঠালেন উম্মু সালামা (রাঃ)-এর কাছে জিজ্ঞেস করতে।"
+          },
+          {
+            "en": "Her reply, in the published English: \"The husband of Subai'a al Aslamiya was killed while she was pregnant, and she delivered a baby forty days after his death. Then her hand was asked in marriage and Allah's Messenger (ﷺ) married her (to somebody). Abu As-Sanabil was one of those who asked for her hand in marriage\". Muslim's longer telling (1484), given at 2:234, says he died during the Farewell Pilgrimage. The details differ; the outcome does not: she was free to marry. A question about a mother's term was carried to a woman who knew.",
+            "bn": "উম্মু সালামা জানালেন: \"সুবাইআ আল-আসলামিয়ার স্বামী নিহত হন, তখন তিনি গর্ভবতী। স্বামীর মৃত্যুর ৪০ দিন পর তাঁর সন্তান হলো। এরপর তাঁর কাছে বিয়ের প্রস্তাব এল, আর রাসূলুল্লাহ ﷺ (একজনের সঙ্গে) তাঁর বিয়ে দিলেন। যাঁরা তাঁকে বিয়ে করতে চেয়েছিলেন, আবুস সানাবিল তাঁদের একজন।\" মুসলিমের লম্বা বর্ণনাটি (১৪৮৪) আছে ২:২৩৪ আয়াতের আলোচনায়। সেখানে স্বামী মারা যান বিদায় হজের সময়। খুঁটিনাটিতে তফাত আছে, ফলাফলে নেই: তিনি বিয়ে করতে পেরেছিলেন। একজন মায়ের মেয়াদের প্রশ্ন নিয়ে যাওয়া হয়েছিল এমন এক নারীর কাছে, যাঁর জানা ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Hard Side Only?",
+          "bn": "শুধু কঠিন দিকটাই কেন?"
+        },
+        "p": [
+          {
+            "en": "Someone who had sat with Ibn Mas'ud (RA) was asked what he used to say of the pregnant widow. The answer, in al-Bukhari (4532, and again under 4910), was a question of his own: why lay the strict side on her, and not allow her the concession? His ground was the order of revelation. The shorter surah of women, his name for this surah, came down after the longer, al-Baqarah.",
+            "bn": "ইবন মাসঊদ (রাঃ)-এর মজলিসে বসা এক ব্যক্তিকে জিজ্ঞেস করা হয়েছিল, গর্ভবতী বিধবার ব্যাপারে তিনি কী বলতেন। বুখারীতে (৪৫৩২, আবার ৪৯১০ নম্বরেও) যে উত্তর এসেছে, তা আসলে ইবন মাসঊদের পাল্টা প্রশ্ন: তাঁর উপর কঠোর দিকটা চাপাবে, অথচ ছাড়ের দিকটা দেবে না কেন? তাঁর যুক্তির ভিত্তি নাযিলের ক্রম। এ সূরাকে তিনি বলতেন নারীদের ছোট সূরা। তাঁর কথায়, এটি নাযিল হয়েছে বড়টির, অর্থাৎ বাকারার, পরে।"
+          },
+          {
+            "en": "At-Tabari's telling shows the steps. Suppose, he asked those with him, that four months and ten days pass and she has not given birth: is she free? They said no. Then would you lay the hard part on her, he said, and not allow her the easy part? His argument rests on fairness: if the birth holds her when it comes late, it should release her when it comes early.",
+            "bn": "তিনি কীভাবে সেখানে পৌঁছালেন, তাবারীর বর্ণনায় তা ধাপে ধাপে পাওয়া যায়। সঙ্গীদের তিনি জিজ্ঞেস করলেন, ধরো ৪ মাস ১০ দিন পার হয়ে গেল, কিন্তু সন্তান হলো না, তিনি কি মুক্ত? তাঁরা বললেন, না। তিনি বললেন, তাহলে কঠিনটা তাঁর উপর চাপাবে, আর সহজটা তাঁকে দেবে না? তাঁর যুক্তি দাঁড়িয়ে আছে ইনসাফের উপর: প্রসব দেরিতে হলে যদি তা তাঁকে আটকে রাখে, তবে আগে হলে তা তাঁকে মুক্তও করবে।"
+          },
+          {
+            "en": "Whatever ruling a scholar gives, the question is worth keeping. It asks those with a say over a tired woman to notice when every rule they remember weighs against her. Her term here is tied to an event she does not control, and it ends there. The verse gives nobody a reason to add to it out of suspicion or custom.",
+            "bn": "আলেম যে মতই দিন, প্রশ্নটা মনে রাখার মতো। ক্লান্ত এক নারীর ব্যাপারে যাঁদের কথার ওজন আছে, এ প্রশ্ন তাঁদের একবার থামায়: যত নিয়ম মনে পড়ছে, সবই কি তাঁর বিপক্ষে যাচ্ছে? এখানে তাঁর মেয়াদ বাঁধা এমন কিছুর সঙ্গে, যা তাঁর নিজের হাতে নেই, আর সেখানেই তার শেষ। সন্দেহ বা সামাজিক রীতির দোহাই দিয়ে সে মেয়াদ বাড়ানোর কোনো কারণ আয়াতটি কাউকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ease, in Which Matter?",
+          "bn": "সহজ হবে কোন কাজটা?"
+        },
+        "p": [
+          {
+            "en": "Wa-man yattaqi llaha yaj'al lahu min amrihi yusra: whoever fears Allah, He will make for him ease in his affair. At-Tabari says what that fear looks like here: keeping away from what Allah forbids, doing what He made a duty, and not going against His permission in divorcing. Then he finds the ease inside the divorce itself. If the man longs for her, returning to her is made easy while she waits, and once the term is over he can still propose.",
+            "bn": "ওয়া মাই ইয়াত্তাকিল্লাহা ইয়াজআল লাহু মিন আমরিহী ইউসরা: যে আল্লাহকে ভয় করে, তিনি তার কাজ সহজ করে দেন। এখানে সেই ভয় কেমন, তাবারী তা বলেন: আল্লাহ যা নিষেধ করেছেন তা থেকে দূরে থাকা, যা ফরজ করেছেন তা আদায় করা, আর তালাক দেওয়ার বেলায় তাঁর অনুমতির বাইরে না যাওয়া। সহজটাও তিনি খুঁজে পান তালাকের ভেতরেই। মন যদি স্ত্রীর জন্য কাঁদে, ইদ্দত চলাকালে তাঁর কাছে ফেরা সহজ হয়। মেয়াদ ফুরিয়ে গেলেও আবার বিয়ের প্রস্তাব দেওয়া যায়।"
+          },
+          {
+            "en": "Al-Qurtubi relays two early voices. Ad-Dahhak: whoever divorces according to the Sunnah is given ease in taking her back. Muqatil: whoever avoids disobedience is given ease by being helped to obey. Others open the promise out. Ibn Kathir speaks of an affair made light, relief close by and a quick way out. Al-Baghawi and Ma'arif al-Qur'an have it cover this world and the next, and as-Sa'di says every hard thing is made easy for him.",
+            "bn": "কুরতুবী প্রথম যুগের দুজনের কথা আনেন। যাহহাক বলেন, যে সুন্নাহ মেনে তালাক দেয়, স্ত্রীকে ফিরিয়ে নেওয়া তার জন্য সহজ হয়। মুকাতিল বলেন, যে নাফরমানি থেকে বাঁচে, আনুগত্যের তাওফীক দিয়ে তার কাজ সহজ করা হয়। অন্যরা ওয়াদাটাকে আরও বড় করে দেখেন। ইবন কাসীরের কথায়, তার কাজ হালকা হয়, স্বস্তি কাছে আসে, বেরোনোর পথ দ্রুত মেলে। বাগাভী ও মাআরিফুল কুরআনের মতে এতে দুনিয়া ও আখিরাত দুটিই আছে। আর সা'দী বলেন, প্রতিটি কঠিন জিনিস তার জন্য সহজ করে দেওয়া হয়।"
+          },
+          {
+            "en": "65:2 had promised a way out, told in the reflection on 65:2 and 65:3, and 65:7 will promise ease after hardship. Between them stand women counting months and a woman near her time. Read as widely as as-Sa'di reads it, the promise is hers too. None of the commentaries read here makes it a promise of painless labour, and a hard pregnancy is no sign of weak faith. What it promises is ease from Allah, in the form He chooses.",
+            "bn": "বেরোনোর পথের ওয়াদা এসেছিল ৬৫:২ আয়াতে, তার কথা আছে ৬৫:২ ও ৬৫:৩ আয়াতের আলোচনায়। আর ৬৫:৭ ওয়াদা করবে কষ্টের পর স্বস্তির। এ দুইয়ের মাঝখানে আছেন মাস গুনতে থাকা নারীরা, আর প্রসবের কাছাকাছি এক মা। সা'দীর মতো ব্যাপক অর্থে পড়লে ওয়াদাটা তাঁরও। তবে এখানে পড়া কোনো তাফসীরই একে ব্যথাহীন প্রসবের ওয়াদা বানায়নি। গর্ভকাল কষ্টের হলে তা দুর্বল ঈমানের লক্ষণও নয়। ওয়াদাটা আল্লাহর কাছ থেকে সহজতার, আর তা কোন রূপে আসবে সে পছন্দ তাঁর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kindness While She Waits",
+          "bn": "অপেক্ষার দিনগুলোতে একটু যত্ন"
+        },
+        "p": [
+          {
+            "en": "The rulings above are reported from named scholars, and this reflection gives no fatwa. If you are divorced, widowed, pregnant or unsure of your dates, take your own case to a scholar you trust, and your health to a doctor. The count is there so that nobody has to guess, and so that no husband, in-law or neighbour can stretch a woman's waiting by their own feeling.",
+            "bn": "ওপরের বিধানগুলো আলেমদের নামসহ তাঁদের মত হিসেবে বলা, এ লেখা কোনো ফতোয়া দিচ্ছে না। আপনি যদি তালাকপ্রাপ্তা, বিধবা বা গর্ভবতী হন, কিংবা তারিখ নিয়ে নিশ্চিত না হন, তবে নিজের অবস্থাটা নিয়ে যান ভরসা করার মতো আলেমের কাছে, আর শরীরের প্রশ্ন নিয়ে ডাক্তারের কাছে। হিসাবটা দেওয়াই হয়েছে যেন কাউকে আন্দাজ করতে না হয়, আর স্বামী, শ্বশুরবাড়ি বা প্রতিবেশী কেউ যেন নিজের মর্জিতে একজন নারীর অপেক্ষা টেনে লম্বা করতে না পারে।"
+          },
+          {
+            "en": "For everyone else there is plenty to do. A pregnant woman whose marriage has ended may be counting the weeks alone. Ask what she needs before she has to ask you: a ride to the clinic, a cooked meal, help with the rent, someone in the next room at night. An older woman divorced after many years is in this verse too, named before anyone else. For someone waiting tonight, you may be part of how the promised ease arrives.",
+            "bn": "বাকি সবার করার মতো কাজ অনেক। সংসার ভেঙে যাওয়া কোনো গর্ভবতী মা হয়তো একা একা সপ্তাহ গুনছেন। তিনি চাওয়ার আগেই জিজ্ঞেস করুন কী লাগবে: ক্লিনিকে পৌঁছে দেওয়া, রান্না করা খাবার, বাসাভাড়ায় একটু সাহায্য, রাতে পাশের ঘরে কেউ থাকা। বহু বছরের সংসারের পর তালাক পাওয়া বয়স্ক নারীর কথাও এ আয়াতে আছে, আর আছে সবার আগে। আজ রাতে যিনি অপেক্ষায় আছেন, তাঁর কাছে ওয়াদার সেই সহজটুকু হয়তো পৌঁছাবে আপনার হাত দিয়েই।"
+          }
+        ]
+      }
+    ]
+  },
   "65:6": {
     "sections": [
       {

@@ -64253,6 +64253,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not let a blessing grow dull because it is near; thank Allah for ease while it lasts, and be patient enough to stay content within it.",
     "lessonBn": "কাছে আছে বলেই কোনো নিয়ামতকে একঘেয়ে হতে দেবেন না। আরাম থাকতেই তার জন্য আল্লাহর শোকর করুন, আর তাতে সন্তুষ্ট থাকার সবরটুকু ধরে রাখুন।"
+  },
+  "65:4": {
+    "reflectionEn": "Some people are easy to count, and some get left out until someone asks. Here the Qur'an turns to women whose waiting after a marriage ends had not yet been spelled out. The older woman whose cycle has stopped is given three months. The pregnant woman is given no number at all: her waiting lasts until her child is born. She does not have to guess, and nobody may stretch it for her. Then, in the middle of these plain rules, comes a promise: whoever fears Allah, He will make their affair easy. Who near me is waiting for something to end, or for something to begin? Do I make that waiting lighter, or do I only add my questions to it?",
+    "reflectionBn": "কিছু মানুষের কথা সহজেই মনে থাকে। আর কিছু মানুষ বাদ পড়ে যান, যতক্ষণ না কেউ তাঁদের কথা তোলে। সংসার ভাঙার পর যেসব নারীর অপেক্ষার মেয়াদ তখনো খুলে বলা হয়নি, কুরআন এখানে তাঁদের দিকে ফেরে। যে বয়স্ক নারীর হায়েয বন্ধ হয়ে গেছে, তাঁর জন্য তিন মাস। গর্ভবতী নারীর জন্য কোনো সংখ্যাই নেই: সন্তান জন্ম নেওয়া পর্যন্তই তাঁর অপেক্ষা। তাঁকে আন্দাজ করতে হয় না, আর কেউ সে অপেক্ষা টেনে লম্বা করতেও পারে না। তারপর এই সাদামাটা বিধানগুলোর মাঝখানে আসে এক ওয়াদা: যে আল্লাহকে ভয় করে, তিনি তার কাজ সহজ করে দেন। আমার আশপাশে কে অপেক্ষা করছেন কোনো কিছু শেষ হওয়ার, কিংবা শুরু হওয়ার? আমি কি সেই অপেক্ষা একটু হালকা করি, নাকি শুধু নিজের প্রশ্নগুলো তার সঙ্গে জুড়ে দিই?",
+    "pointsEn": [
+      "Is there a pregnant woman near me who is carrying more than her child, and what could I take off her this week?",
+      "When I am unsure what is right in a family matter, do I ask someone who knows, or let my doubt become another person's burden?",
+      "Whom do our family's rules and habits forget, and have I ever spoken up for them?",
+      "When I quote a rule to someone tired, do I also tell them about the ease that came with it?",
+      "Which affair of mine feels hard now, and what would fearing Allah look like inside it today?"
+    ],
+    "pointsBn": [
+      "আমার কাছাকাছি কি এমন কোনো গর্ভবতী মা আছেন, যিনি সন্তানের সঙ্গে আরও অনেক কিছুর ভার বইছেন? এ সপ্তাহে তার কোনটা আমি নামিয়ে দিতে পারি?",
+      "পরিবারের কোনো ব্যাপারে কী ঠিক তা না জানলে আমি কি জানা মানুষের কাছে যাই, নাকি আমার সন্দেহের ভার অন্য কাউকে বইতে হয়?",
+      "আমাদের পরিবারের নিয়ম আর অভ্যাসে কার কথা কেউ মনে রাখে না? আমি কি কখনো তাঁর হয়ে মুখ খুলেছি?",
+      "ক্লান্ত কাউকে কোনো নিয়ম শোনানোর সময় আমি কি তার সঙ্গে আসা ছাড়টুকুর কথাও বলি?",
+      "এখন আমার কোন কাজটা কঠিন লাগছে, আর আজ সেই কাজের ভেতরে আল্লাহকে ভয় করে চলা মানে কী?"
+    ],
+    "lessonEn": "Fear Allah in how you treat someone who is waiting, above all a pregnant woman: do not stretch her burden, help her carry it, and trust Him for the ease He promises.",
+    "lessonBn": "যিনি অপেক্ষায় আছেন, বিশেষ করে গর্ভবতী মায়ের সঙ্গে আচরণে আল্লাহকে ভয় করুন। তাঁর ভার বাড়াবেন না, বইতে হাত লাগান, আর আল্লাহর ওয়াদা করা সহজতার উপর ভরসা রাখুন।"
   }
 };
 
