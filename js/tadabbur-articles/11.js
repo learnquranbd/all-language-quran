@@ -2443,6 +2443,174 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where His Answer Begins",
+          "bn": "যেখান থেকে তাঁর জবাব শুরু"
+        },
+        "p": [
+          {
+            "en": "The chiefs of Nuh's people have just spoken. In 11:27 they say that they see in him only a man like themselves, followed by the lowest among them, and that they think them all liars. At-Tabari introduces 11:28 as Allah's report of what Nuh (AS) said when they denied him and threw back the sincere counsel he had brought them. It is the first step of his reply. The wage and the poor believers come next, in 11:29 and 11:31.",
+            "bn": "নূহ (আঃ)-এর কওমের সর্দাররা এইমাত্র কথা শেষ করেছে। ১১:২৭ আয়াতে তারা বলেছে, তাঁকে তারা নিজেদের মতো একজন মানুষ ছাড়া কিছু দেখছে না, তাঁর পেছনে চলছে তাদের সবচেয়ে নিচু লোকেরা, আর তাদের ধারণায় এরা সবাই মিথ্যাবাদী। তাবারী ১১:২৮ আয়াতের শুরুতেই বলেন, তারা যখন নূহ (আঃ)-কে মিথ্যাবাদী বলল আর তাঁর আনা আন্তরিক নসিহত ফিরিয়ে দিল, তখন তিনি কওমকে কী বলেছিলেন, আল্লাহ এখানে সেই খবর দিচ্ছেন। এ তাঁর জবাবের প্রথম ধাপ। বিনিময় আর গরিব মুমিনদের কথা আসে এর পরে, ১১:২৯ ও ১১:৩১ আয়াতে।"
+          },
+          {
+            "en": "The verse has nineteen Arabic words and two halves. The first puts a condition to the listeners: ara'aytum, have you considered, if I am on clear evidence from my Lord, and He has given me mercy from Himself, and it has been hidden from you? The second is a question: a-nulzimukumuha, shall we force it on you, while you are averse to it?",
+            "bn": "আয়াতটিতে আরবি শব্দ উনিশটি, আর ভাগ দুটি। প্রথম ভাগে শ্রোতাদের সামনে একটি শর্ত রাখা হয়। আরাআইতুম, তোমরা কি ভেবে দেখেছ: আমি যদি আমার রবের কাছ থেকে আসা সুস্পষ্ট প্রমাণের উপর থাকি, তিনি যদি নিজের কাছ থেকে আমাকে রহমত দিয়ে থাকেন, আর তা যদি তোমাদের চোখের আড়ালে থেকে যায়? দ্বিতীয় ভাগ একটি প্রশ্ন। আনুলযিমুকুমূহা: তোমরা যখন তা অপছন্দ করছ, তখন আমরা কি জোর করে তা তোমাদের উপর চাপিয়ে দেব?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Not an Angel, Then",
+          "bn": "তবে ফেরেশতা নয় কেন"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an takes this verse as the answer to the chiefs' first objection, that he was a man like them. They thought a messenger should be an angel, whose standing everyone would have to recognise. Its reply is that a human messenger is just how it should be. An angel is not hungry, thirsty or tired, so how would he feel for human weakness, and how could people follow what he did? The reflection on 17:95 goes further into that.",
+            "bn": "মাআরিফুল কুরআন এ আয়াতকে সর্দারদের প্রথম আপত্তির জবাব হিসেবে নেয়: তুমি তো আমাদের মতোই মানুষ। তারা ভাবত, রাসূল হবেন ফেরেশতা, যাঁর মর্যাদা সবাইকে মেনে নিতেই হবে। মাআরিফের জবাব হলো, মানুষের কাছে মানুষই রাসূল হয়ে আসবেন, এমনটাই তো হওয়ার কথা। ফেরেশতার ক্ষুধা নেই, পিপাসা নেই, ক্লান্তি নেই। মানুষের দুর্বলতা তিনি টের পাবেন কীভাবে? আর তাঁর কাজ দেখে মানুষই বা চলবে কীভাবে? ১৭:৯৫ আয়াতের আলোচনায় প্রশ্নটি আরও খুলে বলা হয়েছে।"
+          },
+          {
+            "en": "Its second reason touches the end of our verse. To see an angel and then believe, it says, would have become an exercise in compulsion, for who would dare to be obstinate in front of him? What is needed is that the man who is sent brings proof from Allah, so that people can accept him. Read this way, a messenger who can be refused is part of the design, and such a messenger is speaking here.",
+            "bn": "মাআরিফের দ্বিতীয় কারণটি এসে মেলে আমাদের আয়াতের শেষ অংশের সঙ্গে। চোখের সামনে ফেরেশতা দেখে ঈমান আনলে সেটা হতো একরকম বাধ্য হওয়া। তাঁর সামনে জেদ ধরার সাহস কার হতো? দরকার আসলে অন্য কিছু: যাঁকে পাঠানো হলো, তিনি আল্লাহর কাছ থেকে প্রমাণ নিয়ে আসবেন, যাতে মানুষ তাঁকে মেনে নিতে পারে। এভাবে পড়লে বোঝা যায়, রাসূলকে যে ফিরিয়ে দেওয়া যায়, সেটাও এই ব্যবস্থারই অংশ। এখানে তেমন একজন রাসূলই কথা বলছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Ground Under His Feet",
+          "bn": "পায়ের নিচের মাটি যেখানে শক্ত"
+        },
+        "p": [
+          {
+            "en": "'Ala bayyinatin min rabbi: on clear evidence from my Lord. What is the evidence? Al-Qurtubi puts certainty first, the explanation of Abu 'Imran al-Jawni, and then, as something that was said, a miracle. Ibn Kathir has certainty, a plain matter and true prophethood. As-Sa'di has certainty and firm conviction, and al-Baghawi a clear statement. The Muyassar looks from the listeners' side: a manifest argument that shows you I am on the truth.",
+            "bn": "আলা বাইয়িনাতিম মির রাব্বী: আমার রবের কাছ থেকে আসা সুস্পষ্ট প্রমাণের উপর। প্রমাণটা কী? কুরতুবী প্রথমে আনেন আবু ইমরান আল-জাওনীর ব্যাখ্যা: ইয়াকীন, অর্থাৎ দৃঢ় বিশ্বাস। তারপর 'বলা হয়েছে' বলে আনেন আরেকটি, মুজিযা। ইবন কাসীরের কাছে এর অর্থ ইয়াকীন, পরিষ্কার বিষয় আর সত্য নবুওয়াত। সা'দী বলেন ইয়াকীন ও নিশ্চয়তা, বাগাভী বলেন সুস্পষ্ট বর্ণনা। মুয়াসসার দেখে শ্রোতাদের দিক থেকে: এমন প্রকাশ্য দলিল, যা তোমাদের কাছে পরিষ্কার করে দেয় যে আমি সত্যের উপর আছি।"
+          },
+          {
+            "en": "At-Tabari gives the phrase a content. It is knowledge from Allah of what binds Nuh (AS) towards Him: to worship Him sincerely and to set no idols beside Him. Ibn Jurayj, whom he quotes, is close to this: I have come to know it, and by it I have come to know His command, and that there is no god but He. At-Tabari's word for what binds him, yalzamuni, shares its root with the verse's a-nulzimukumuha. The link is our own remark: he is bound by what he knows, and he will not bind them with it.",
+            "bn": "কথাটার ভেতরে কী আছে, তাবারী তা খুলে বলেন। এ হলো আল্লাহর কাছ থেকে পাওয়া জ্ঞান, যা নূহ (আঃ)-কে জানিয়ে দেয় তাঁর উপর আল্লাহর কী হক: খাঁটি মনে তাঁরই ইবাদত করা, তাঁর সঙ্গে কোনো মূর্তিকে শরিক না করা। তাবারী যাঁকে উদ্ধৃত করেন, সেই ইবন জুরাইজের কথাও কাছাকাছি: আমি তা চিনেছি, তা দিয়েই তাঁর নির্দেশ চিনেছি, আর জেনেছি যে তিনি ছাড়া কোনো ইলাহ নেই। নূহ (আঃ)-এর উপর যা আবশ্যক, তা বোঝাতে তাবারী বলেন ইয়ালযামুনী। আয়াতের আনুলযিমুকুমূহা এসেছে একই ধাতু থেকে। এই মিলটা আমাদের নিজেদের চোখে পড়া: যা তিনি জানেন তা তাঁকে বেঁধে রেখেছে, কিন্তু তা দিয়ে তিনি তাদের বাঁধবেন না।"
+          },
+          {
+            "en": "As-Sa'di gives weight to who is speaking. This is a messenger whom people of understanding follow, and he is truthful. When such a man says, I am on clear evidence from my Lord, the saying itself is enough, as-Sa'di writes, as testimony for him and confirmation. The if in the sentence need not be heard as doubt, then. It asks the listeners to suppose that this is so, and to consider where it leaves them.",
+            "bn": "কথাটা কে বলছেন, সা'দী সেদিকে নজর ফেরান। ইনি এমন রাসূল, বুদ্ধিমান মানুষ যাঁর অনুসরণ করে, আর তিনি সত্যবাদী। এমন মানুষ যখন বলেন, আমি আমার রবের কাছ থেকে আসা সুস্পষ্ট প্রমাণের উপর আছি, তখন সা'দীর মতে তাঁর সত্যতার সাক্ষ্য হিসেবে এই কথাটুকুই যথেষ্ট। তাহলে বাক্যের 'যদি' শব্দে সন্দেহ খোঁজার দরকার নেই। শ্রোতাদের যেন বলা হচ্ছে: ধরে নাও ব্যাপারটা এমনই, এবার ভেবে দেখো তোমরা কোথায় দাঁড়িয়ে আছ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy to Him and to Them",
+          "bn": "রহমত তাঁর জন্য, তাদের জন্যও"
+        },
+        "p": [
+          {
+            "en": "Wa atani rahmatan min 'indihi: and He has given me mercy from Himself. Al-Qurtubi lists three explanations: prophethood and the message, from Ibn 'Abbas (RA); being guided to Allah by proofs; and faith and Islam. The Muyassar keeps to the first. Al-Baghawi says guidance and knowledge. At-Tabari has Allah's granting of success, prophethood and wisdom, by which Nuh (AS) believed and obeyed. Ibn Jurayj, in at-Tabari, counts Islam, guidance, faith, wisdom and prophethood.",
+            "bn": "ওয়া আতানী রাহমাতাম মিন ইনদিহী: আর তিনি নিজের কাছ থেকে আমাকে রহমত দিয়েছেন। কুরতুবী তিনটি ব্যাখ্যা আনেন: ইবন আব্বাস (রাঃ) থেকে নবুওয়াত ও রিসালাত; দলিল-প্রমাণের মাধ্যমে আল্লাহর পথ পাওয়া; আর ঈমান ও ইসলাম। মুয়াসসার প্রথমটিতেই থাকে। বাগাভী বলেন হেদায়েত ও জ্ঞান। তাবারীর মতে আল্লাহর দেওয়া তাওফীক, নবুওয়াত ও হিকমত, যার ফলে নূহ (আঃ) ঈমান এনেছেন ও আনুগত্য করেছেন। তাবারীর আনা বর্ণনায় ইবন জুরাইজ গোনেন ইসলাম, হেদায়েত, ঈমান, হিকমত ও নবুওয়াত।"
+          },
+          {
+            "en": "Whose mercy is it? The sentence says He gave me, but two commentators do not leave it with one man. Al-Qurtubi, after the first explanation, adds that it is a mercy to the creation. Ibn Kathir calls true prophethood the great mercy of Allah to him and to them. So what the chiefs are turning down is not only an honour given to Nuh (AS). It is something sent for their good as well as his.",
+            "bn": "এ রহমত কার? আয়াতে নূহ (আঃ) বলছেন, আমাকে দিয়েছেন। কিন্তু দুজন তাফসীরকার একে একজনের মধ্যে আটকে রাখেন না। প্রথম ব্যাখ্যাটি দিয়ে কুরতুবী যোগ করেন, এ রহমত সৃষ্টির জন্য। ইবন কাসীর সত্য নবুওয়াতকে বলেন আল্লাহর বিরাট রহমত, তাঁর প্রতিও, তাদের প্রতিও। তাহলে সর্দাররা যা ফিরিয়ে দিচ্ছে, তা শুধু নূহ (আঃ)-কে দেওয়া একটি সম্মান নয়। তা পাঠানো হয়েছিল যেমন তাঁর ভালোর জন্য, তেমনি তাদের ভালোর জন্যও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hidden From You, or Dark",
+          "bn": "আড়াল করা, নাকি অন্ধকার হয়ে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "The next word is recited in two ways. Al-Baghawi names Hamza, al-Kisa'i and Hafs for fa-'ummiyat, with a doubled m: it was made obscure to you. At-Tabari gives the lighter form, fa-'amiyat, as the reading of Madinah's reciters in general and of some in Basra and Kufa, and explains it: the mercy was dark to you, so you were not guided to it, to acknowledge it and to believe your messenger about it.",
+            "bn": "পরের শব্দটি দুই ভাবে পড়া হয়। বাগাভী হামযা, কিসাঈ ও হাফসের নাম করেন ফাউম্মিয়াত পাঠের জন্য, যেখানে মীম দ্বিত্ব: তা তোমাদের কাছে অস্পষ্ট করে দেওয়া হয়েছে। হালকা পাঠটি ফাআমিয়াত। তাবারী বলেন, মদিনার কারীরা সাধারণভাবে এভাবেই পড়েন, বসরা ও কুফারও কেউ কেউ। তাঁর ব্যাখ্যায় এর অর্থ: রহমতটা তোমাদের কাছে অন্ধকার হয়ে রইল, তাই তোমরা তার দিশা পেলে না, তা স্বীকার করলে না, তা নিয়ে তোমাদের রাসূলকে সত্য বলেও মানলে না।"
+          },
+          {
+            "en": "In al-Baghawi's glosses the two come close: it was hidden and confused to you, or it was made doubtful and confused to you. At-Tabari still prefers the doubled form, and part of his reason lies inside the verse. Nuh (AS) has just said that Allah gave him the mercy, so it is more fitting, he argues, that its being hidden from the others should be ascribed to Allah too.",
+            "bn": "বাগাভীর ব্যাখ্যায় দুই পাঠ কাছাকাছি এসে যায়: তা তোমাদের কাছে আড়াল ও ঝাপসা হয়ে গেছে, অথবা তা সন্দেহময় ও ঝাপসা করে দেওয়া হয়েছে। তবু তাবারী মীম দ্বিত্বের পাঠটিকেই অগ্রাধিকার দেন, আর তাঁর কারণের একাংশ আয়াতের ভেতরেই আছে। নূহ (আঃ) এইমাত্র বলেছেন, রহমতটা তাঁকে দিয়েছেন আল্লাহ। তাই তাবারীর যুক্তি, অন্যদের কাছ থেকে তা আড়াল করার কাজটিও আল্লাহর দিকে সম্বন্ধ করাই বেশি মানানসই।"
+          },
+          {
+            "en": "But can a mercy be blind? The verb is the verb of blindness, and at-Tabari answers that the Arabs move a verb from its place when the meaning is known. It is the person who goes blind to the truth. They say, the ring went into my hand and the boot onto my foot, though it is the finger that enters the ring and the foot that enters the boot. Al-Qurtubi relays the same point with the same boot: the mercy is not blind, people are blind to it.",
+            "bn": "কিন্তু রহমত কি অন্ধ হয়? ক্রিয়াটি তো অন্ধত্বের। তাবারী জবাব দেন, অর্থ জানা থাকলে আরবরা ক্রিয়াকে তার জায়গা থেকে সরিয়ে বলে। সত্য দেখতে না পেয়ে অন্ধ হয় মানুষই। আরবরা বলে, আংটি আমার হাতে ঢুকেছে, চামড়ার মোজা আমার পায়ে ঢুকেছে। অথচ আঙুলই ঢোকে আংটিতে, আর পা ঢোকে মোজায়। কুরতুবীও একই কথা আনেন, ওই মোজার উদাহরণ দিয়েই: রহমত অন্ধ হয় না, মানুষ তার প্রতি অন্ধ হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Doing the Darkness Was",
+          "bn": "এই অন্ধকার কার কাজ"
+        },
+        "p": [
+          {
+            "en": "Who made it obscure? At-Tabari and al-Qurtubi name Allah: He hid it from you. The Muyassar names Him too and adds the cause: because of your ignorance and your conceit. Ibn Kathir does not say who hid it. It was hidden from you, he writes, so you were not guided to it and did not know its worth; rather, you rushed to deny and reject it. Ma'arif al-Qur'an speaks only of the people: their aversion and hostility made them blind.",
+            "bn": "কে আড়াল করলেন? তাবারী ও কুরতুবী আল্লাহর নাম নেন: তিনিই তা তোমাদের কাছ থেকে আড়াল করেছেন। মুয়াসসারও আল্লাহর নামই নেয়, সঙ্গে কারণটাও বলে: তোমাদের অজ্ঞতা ও আত্মগর্বের কারণে। কে আড়াল করেছেন, ইবন কাসীর তা বলেন না। তিনি লেখেন, তা তোমাদের কাছে আড়াল রয়ে গেল, তাই তোমরা তার দিশাও পেলে না, কদরও বুঝলে না, বরং তাড়াহুড়া করে তাকে মিথ্যা বলে ফিরিয়ে দিলে। মাআরিফুল কুরআন শুধু মানুষগুলোর কথা বলে: তাদের অপছন্দ আর শত্রুতাই তাদের অন্ধ করে দিয়েছিল।"
+          },
+          {
+            "en": "These are not one answer, and the commentators read here do not argue it out with one another. Some speak of what Allah did, some of what the people did, and the Muyassar of both. The verse does not leave the listeners out: its last words name something of their own, you are averse to it. Which came first, the not seeing or the not wanting? This article leaves the question where they leave it.",
+            "bn": "জবাবগুলো এক নয়, আর এখানে দেখা তাফসীরগুলো এ নিয়ে পরস্পরের সঙ্গে তর্কেও যায় না। কেউ বলেন আল্লাহ কী করেছেন, কেউ বলেন মানুষ কী করেছে, আর মুয়াসসার বলে দুটোই। আয়াত অবশ্য শ্রোতাদের বাদ রাখে না। শেষ কথাটায় তাদের নিজেদের একটা জিনিসের নাম আসে: তোমরা তা অপছন্দ করছ। কোনটা আগে এসেছিল, দেখতে না পাওয়া, নাকি না চাওয়া? তাফসীরকারেরা প্রশ্নটি যেখানে রেখে গেছেন, এ লেখাও সেখানেই রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked, and Already Answered",
+          "bn": "যে প্রশ্নের উত্তর প্রশ্নেই আছে"
+        },
+        "p": [
+          {
+            "en": "A-nulzimukumuha is a whole sentence in one word: shall we force it on you? Al-Qurtubi gives three answers to what it stands for: the testimony that there is no god but Allah, or the mercy, or the evidence, in the sense, shall we compel you to accept it? Al-Baghawi takes the evidence and the mercy together. At-Tabari explains it as entering Islam: shall we compel you to that, when Allah has hidden it from you?",
+            "bn": "আনুলযিমুকুমূহা একটিমাত্র শব্দ, অথচ তার ভেতরে আস্ত একটি বাক্য: আমরা কি তা তোমাদের উপর জোর করে চাপিয়ে দেব? 'তা' বলতে কী, কুরতুবী তিনটি জবাব আনেন: আল্লাহ ছাড়া কোনো ইলাহ নেই, এই সাক্ষ্য; অথবা রহমত; অথবা সুস্পষ্ট প্রমাণ, অর্থাৎ তা মেনে নিতে কি তোমাদের বাধ্য করব? বাগাভী প্রমাণ ও রহমত দুটোকেই একসঙ্গে ধরেন। তাবারী বলেন ইসলামে প্রবেশের কথা: আল্লাহ যখন তা তোমাদের কাছ থেকে আড়াল করেছেন, তখন আমরা কি তোমাদের তাতে বাধ্য করব?"
+          },
+          {
+            "en": "Al-Qurtubi calls the question one of denial: I cannot compel you to recognise it. At-Tabari writes out the answer: we do not do that; we leave your affair to Allah, until He is the one who decides in it what He sees and wills. The Muyassar says nearly the same. On the closing words al-Qurtubi adds that acceptance is not valid along with aversion. Force might bring out the words. It could not bring what the words are for.",
+            "bn": "কুরতুবী বলেন, এ প্রশ্ন অস্বীকারের অর্থে: তোমাদের তা চিনতে বাধ্য করা আমার পক্ষে সম্ভব নয়। তাবারী জবাবটা লিখেই দেন: আমরা তা করি না। তোমাদের ব্যাপার আমরা আল্লাহর হাতে ছেড়ে দিই, যাতে তিনিই সে বিষয়ে যা দেখেন ও চান সেই ফয়সালা করেন। মুয়াসসারের কথাও প্রায় একই। শেষ কথাটি নিয়ে কুরতুবী যোগ করেন, অপছন্দ নিয়ে মেনে নিলে সে মেনে নেওয়া শুদ্ধ হয় না। জোর করলে মুখ থেকে কথা হয়তো বের করা যায়। কিন্তু কথাটা যে জিনিসের জন্য, তা আসে না।"
+          },
+          {
+            "en": "As-Sa'di hears strength here, not defeat. Shall we compel you, he paraphrases, to what we have made certain of and you have doubted? Your eagerness to reject it does not harm us or dent our certainty. The most your words can do is keep you yourselves from yielding to the truth. When things have reached that point, he concludes, we are not able to force on you what you shrink from.",
+            "bn": "সা'দী এখানে হার মানার সুর শোনেন না, শোনেন দৃঢ়তা। তাঁর ব্যাখ্যায়: যা আমরা নিশ্চিত জেনেছি আর তোমরা সন্দেহ করেছ, তা কি জোর করে তোমাদের মানাব? তা ফিরিয়ে দিতে তোমাদের এত আগ্রহ আমাদের কোনো ক্ষতি করে না, আমাদের ইয়াকীনেও আঁচড় কাটে না। তোমাদের কথা বড়জোর তোমাদের নিজেদেরই সত্য মেনে নেওয়া থেকে আটকে রাখতে পারে। শেষে তিনি বলেন, অবস্থা যখন এখানে পৌঁছায়, তখন যা থেকে তোমরা সরে যাচ্ছ তা তোমাদের উপর চাপানোর ক্ষমতা আমাদের নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What No Prophet Was Given",
+          "bn": "কোনো নবীর হাতেই যা ছিল না"
+        },
+        "p": [
+          {
+            "en": "One early comment appears in three of the commentaries, in slightly different words. Qatada says that a prophet would have made his people hold to it if he could, but it was not in his hand. At-Tabari's version has the Prophet of Allah, al-Qurtubi's names Nuh (AS), and al-Baghawi's speaks of all the prophets. These are Qatada's words, not a hadith. None of the commentaries read here attaches a narration from the Prophet ﷺ to this verse.",
+            "bn": "পুরোনো একটি মন্তব্য তিনটি তাফসীরে আছে, শব্দে সামান্য তফাত নিয়ে। কাতাদা বলেন, নবী পারলে তাঁর কওমকে তা ধরিয়েই দিতেন, কিন্তু তা তাঁর হাতে ছিল না। তাবারীর বর্ণনায় আছে আল্লাহর নবী, কুরতুবীর বর্ণনায় নূহ (আঃ)-এর নাম, আর বাগাভীর বর্ণনায় কথাটা সব নবীকে নিয়ে। এগুলো কাতাদার কথা, হাদীস নয়। এখানে দেখা কোনো তাফসীরই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an finds the same wish hinted at in the verse: the prophet would have passed on the wealth of faith if he could, despite their denial, but this was against the divine law. A blessing has to be wanted. From this it draws a general statement: in no prophet's time was it ever permissible to compel people to become believers. A link of our own: at 10:99 the Prophet ﷺ is himself asked about compelling people.",
+            "bn": "মাআরিফুল কুরআন আয়াতেই এমন এক আকাঙ্ক্ষার ইঙ্গিত পায়: তারা অস্বীকার করলেও নবী পারলে ঈমানের সম্পদ তাদের হাতে তুলে দিতেন, কিন্তু তা আল্লাহর বিধানের বিরুদ্ধে। নিয়ামত মানুষকে চেয়ে নিতে হয়। এখান থেকে মাআরিফ একটি সাধারণ কথা বের করে: কোনো নবীর যুগেই মানুষকে জোর করে মুমিন বানানোর অনুমতি ছিল না। একটা মিল আমরা নিজেরা টানছি: ১০:৯৯ আয়াতে মানুষকে বাধ্য করার প্রশ্নটি নবী ﷺ-কেও করা হয়েছে।"
+          },
+          {
+            "en": "Two more prophets in this surah open an answer with the same words, O my people, have you considered, if I am on clear evidence from my Lord: Salih (AS) in 11:63 and Shu'ayb (AS) in 11:88. In 7:88 the word for averse stands on the other side. The chiefs give Shu'ayb (AS) a choice between expulsion and their religion, and he asks, even if we are averse? The comparison is ours: there, deniers would force a prophet; here, a prophet will not force deniers.",
+            "bn": "এ সূরায় আরও দুজন নবী ঠিক এই কথা দিয়েই জবাব শুরু করেন: হে আমার কওম, তোমরা কি ভেবে দেখেছ, আমি যদি আমার রবের কাছ থেকে আসা সুস্পষ্ট প্রমাণের উপর থাকি। ১১:৬৩ আয়াতে সালিহ (আঃ), আর ১১:৮৮ আয়াতে শুআইব (আঃ)। ৭:৮৮ আয়াতে অপছন্দের শব্দটি দাঁড়ায় উল্টো পাশে। সর্দাররা শুআইব (আঃ)-এর সামনে দুটি পথ রাখে: হয় বহিষ্কার, নয় তাদের ধর্ম। তিনি জিজ্ঞেস করেন, আমরা অপছন্দ করলেও? তুলনাটা আমাদের নিজেদের: সেখানে অস্বীকারকারীরা নবীকে বাধ্য করতে চায়, আর এখানে নবী অস্বীকারকারীদের বাধ্য করতে চান না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sure, and Still Not Pushing",
+          "bn": "নিশ্চিত, তবু জবরদস্তি নয়"
+        },
+        "p": [
+          {
+            "en": "First, a plain limit. The verse describes what the text describes: a prophet answering the chiefs of a people who are long gone. It licenses nothing against any living person or community. It gives no one the right to tell a neighbour that Allah has hidden the truth from them. Nuh (AS) spoke to his own people as a messenger, and nobody now holds that commission or knows what another heart has been shown.",
+            "bn": "আগে একটা সীমা পরিষ্কার করে নেওয়া দরকার। আয়াতটি যা বর্ণনা করে, তার বেশি কিছু নয়: বহু আগে বিলীন হয়ে যাওয়া এক কওমের সর্দারদের একজন নবীর দেওয়া জবাব। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। আল্লাহ তোমার কাছ থেকে সত্য আড়াল করেছেন, প্রতিবেশীকে এ কথা বলার অধিকারও এ আয়াত কাউকে দেয় না। নূহ (আঃ) নিজের কওমের সঙ্গে কথা বলেছিলেন রাসূল হিসেবে। সে দায়িত্ব আজ কারও হাতে নেই, আর অন্যের অন্তরকে কী দেখানো হয়েছে তা-ও কেউ জানে না।"
+          },
+          {
+            "en": "What it leaves us is a way of being certain. Nuh (AS) does not water down what he knows in order to be liked, and he does not turn it into pressure. A parent with a grown child, or a friend with a friend, may reach for guilt or a raised voice once plain words have been refused. The verse asks what that would win. A yes given with aversion was never what was being asked for.",
+            "bn": "আয়াতটি আমাদের শেখায়, নিশ্চিত থেকেও কীভাবে চলতে হয়। মানুষের মন পেতে নূহ (আঃ) নিজের জানা সত্যে পানি মেশান না, আবার তা দিয়ে চাপও তৈরি করেন না। সামনে বড় হয়ে যাওয়া সন্তান, কিংবা কোনো বন্ধু। সোজা কথায় কাজ না হলে তখন আমরা অপরাধবোধ জাগাই বা গলা চড়াই। আয়াতটি যেন জিজ্ঞেস করে, তাতে কী পাওয়া যাবে? অপছন্দ নিয়ে বলা 'হ্যাঁ' তো কখনোই চাওয়া হয়নি।"
+          },
+          {
+            "en": "There is a question for the listener too. A mercy can stand in front of a person and stay dark, and the commentators name what went with it here: haste to reject, conceit, dislike. Before saying that something makes no sense, I can ask whether I have looked at it or only decided about it. A prayer can be shaped from the verse's words, not as a transmitted one: my Lord, give me mercy from Yourself, and let it not be hidden from me.",
+            "bn": "যিনি শুনছেন, তাঁর জন্যও প্রশ্ন আছে। রহমত চোখের সামনে থেকেও অন্ধকার হয়ে থাকতে পারে। এখানে তার সঙ্গে আর কী কী ছিল, তাফসীরকারেরা তা বলেছেন: ফিরিয়ে দেওয়ার তাড়া, আত্মগর্ব, অপছন্দ। তাই কোনো কথাকে অর্থহীন বলার আগে নিজেকে জিজ্ঞেস করা যায়, আমি কি সত্যিই তা দেখেছি, নাকি না দেখেই রায় দিয়ে ফেলেছি? আয়াতের শব্দ দিয়ে একটি দুআও সাজানো যায়, তবে তা বর্ণিত কোনো দুআ নয়: হে আমার রব, আপনার কাছ থেকে আমাকে রহমত দিন, আর তা যেন আমার কাছ থেকে আড়াল না থাকে।"
+          }
+        ]
+      }
+    ]
+  },
   "11:29": {
     "sections": [
       {

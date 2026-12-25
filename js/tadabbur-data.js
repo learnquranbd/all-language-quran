@@ -62293,6 +62293,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When someone's grief lasts longer than you expected, do not hurry them to forget; stay near, help them keep their strength, and speak gently.",
     "lessonBn": "কারও শোক আপনার ধারণার চেয়ে লম্বা হলে তাকে ভুলে যাওয়ার তাড়া দেবেন না। পাশে থাকুন, তার শক্তিটুকু ধরে রাখতে সাহায্য করুন, আর কথা বলুন নরম গলায়।"
+  },
+  "11:28": {
+    "reflectionEn": "Nuh (AS) is sure. He stands on clear evidence from his Lord, and he has been given a mercy he would gladly see his people share. They cannot see it, and they do not want it. Then comes the question that shows what he will do with his certainty: shall we force it on you while you are averse to it? The question answers itself. He will not. A yes dragged out of an unwilling heart is not the faith he was sent to call to. So he goes on speaking, goes on calling them my people, and leaves the rest to Allah. Most of us miss this in one of two ways. We push because we are sure, or we fall silent because we were refused. He did neither.",
+    "reflectionBn": "নূহ (আঃ) নিশ্চিত। তিনি দাঁড়িয়ে আছেন তাঁর রবের দেওয়া সুস্পষ্ট প্রমাণের উপর। তাঁকে এমন এক রহমত দেওয়া হয়েছে, যার ভাগ কওমও পেলে তিনি খুশি হতেন। কিন্তু তারা তা দেখতে পায় না, চায়ও না। তখন আসে সেই প্রশ্ন, যা দেখিয়ে দেয় নিজের নিশ্চয়তা নিয়ে তিনি কী করবেন: তোমরা যখন তা অপছন্দ করছ, তখন আমরা কি জোর করে তা তোমাদের উপর চাপিয়ে দেব? জবাবটা প্রশ্নের ভেতরেই আছে। তিনি তা করবেন না। অনিচ্ছুক মন থেকে টেনে বের করা 'হ্যাঁ' সেই ঈমান নয়, যার দিকে ডাকতে তাঁকে পাঠানো হয়েছে। তাই তিনি কথা বলে যান, 'হে আমার কওম' বলে ডেকে যান, আর বাকিটা ছেড়ে দেন আল্লাহর হাতে। আমরা বেশির ভাগ মানুষ এখানে দুভাবে ভুল করি। নিশ্চিত বলে চাপ দিই, নয়তো কেউ ফিরিয়ে দিলে চুপ হয়ে যাই। তিনি এর কোনোটাই করেননি।",
+    "pointsEn": [
+      "When I am certain I am right, does my certainty make me calmer with people, or louder?",
+      "Whom am I trying to push towards something good, and what has the pushing done to the way they listen to me?",
+      "Is there a truth I say I cannot see, when the more honest word is that I do not want it?",
+      "If someone agreed with me only to end the argument, what would I really have gained?",
+      "What clear evidence does my own faith stand on, and when did I last go back to it?"
+    ],
+    "pointsBn": [
+      "আমি ঠিক, এ ব্যাপারে যখন নিশ্চিত থাকি, তখন মানুষের সঙ্গে কি আমি আরও শান্ত হই, নাকি গলা আরও চড়ে?",
+      "কাকে আমি ভালো কিছুর দিকে ঠেলছি? এই ঠেলাঠেলির পর সে আমার কথা আগের চেয়ে বেশি শোনে, নাকি কম?",
+      "এমন কোনো সত্য কি আছে, যা দেখতে পাই না বলি, অথচ সৎ কথাটা হলো আমি তা চাই না?",
+      "কেউ যদি শুধু তর্ক থামাতে আমার কথা মেনে নেয়, আমি আসলে কী পেলাম?",
+      "আমার নিজের ঈমান কোন সুস্পষ্ট প্রমাণের উপর দাঁড়িয়ে আছে? শেষ কবে আমি সেখানে ফিরে গিয়েছি?"
+    ],
+    "lessonEn": "Know what you stand on and say it clearly, but do not try to force it into another heart. Telling the truth is your part; the outcome is with Allah.",
+    "lessonBn": "নিজে কীসের উপর দাঁড়িয়ে আছেন তা জানুন, পরিষ্কার করে বলুন, কিন্তু অন্যের অন্তরে তা জোর করে ঢোকাতে যাবেন না। সত্য জানানো আপনার কাজ, ফল আল্লাহর হাতে।"
   }
 };
 
