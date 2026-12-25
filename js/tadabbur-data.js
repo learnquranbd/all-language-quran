@@ -66707,6 +66707,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Tell Allah exactly what you fear, take the sensible step that is yours, and go on knowing that He hears and sees all that you are walking into.",
     "lessonBn": "কীসের ভয়, আল্লাহকে খুলে বলুন। নিজের করণীয় পদক্ষেপটা নিন। তারপর এগিয়ে যান এই জেনে যে, যেখানে যাচ্ছেন সেখানকার সবই তিনি শোনেন ও দেখেন।"
+  },
+  "24:24": {
+    "reflectionEn": "Nobody is brought in from outside to testify in this verse. The witnesses are the tongue, the hands and the feet, and they were there for everything. The tongue is named first, in verses about harm done by talk: a false charge thrown at women who did not know they were being discussed. A sentence leaves the mouth in a second and the speaker forgets it. It is not lost. For someone who was lied about, there is comfort in that: the truth about that talk is kept where no one can edit it. For someone who talks, there is a question to carry into today. If my own tongue were asked tonight what it had done, what would it say?",
+    "reflectionBn": "এ আয়াতে সাক্ষ্য দিতে বাইরে থেকে কাউকে ডাকা হয় না। সাক্ষী হলো জিহ্বা, হাত আর পা। সব কিছুর সময় তারা হাজির ছিল। সবার আগে এসেছে জিহ্বার নাম, আর আশপাশের আয়াতগুলোও কথার আঘাত নিয়েই: এমন নারীদের দিকে অপবাদ ছোড়া হয়েছিল, যারা জানতেনও না তাঁদের নিয়ে কথা হচ্ছে। একটা বাক্য মুখ থেকে বেরোয় এক পলকে, যে বলেছে সে ভুলেও যায়। কিন্তু কথাটা হারায় না। যার নামে মিথ্যা রটেছে, তার জন্য এতে সান্ত্বনা আছে। সেই কথার সত্যটা এমন জায়গায় জমা আছে, যেখানে কেউ তা বদলাতে পারে না। আর যে কথা বলে, তার জন্য আছে আজ সারাদিন সঙ্গে রাখার মতো এক প্রশ্ন। আজ রাতেই যদি আমার জিহ্বাকে জিজ্ঞেস করা হতো সে কী করেছে, সে কী বলত?",
+    "pointsEn": [
+      "What did my tongue do today that I would be content to hear it repeat on that Day?",
+      "Is there someone I spoke about without knowing, and what would it take to put that right with them?",
+      "When I am shown a fault, do I admit it while my tongue is free to, or do I begin with a denial?",
+      "If I have been lied about, can I leave with Allah the part that no one here may ever correct?",
+      "What good could my hands and feet do this week that I would be glad to have them speak of?"
+    ],
+    "pointsBn": [
+      "আমার জিহ্বা আজ এমন কী করেছে, যা সেদিন তার মুখে আবার শুনলে আমার ভালো লাগবে?",
+      "না জেনে কার সম্পর্কে কথা বলেছি? তার সঙ্গে সেটা ঠিক করে নিতে আমাকে কী করতে হবে?",
+      "কেউ আমার ভুল ধরিয়ে দিলে জিহ্বা স্বাধীন থাকতেই কি তা মেনে নিই, নাকি শুরুতেই অস্বীকার করি?",
+      "আমার নামে মিথ্যা রটে থাকলে, যেটুকু এ দুনিয়ায় হয়তো কেউ শোধরাবে না, সেটুকু কি আল্লাহর হাতে ছেড়ে দিতে পারি?",
+      "এ সপ্তাহে আমার হাত আর পা এমন কোন ভালো কাজ করতে পারে, যার কথা তারা বললে আমি খুশি হব?"
+    ],
+    "lessonEn": "Give your tongue, hands and feet good work now, for on that Day they testify; and if you were slandered, the truth about you is not lost with Allah.",
+    "lessonBn": "জিহ্বা, হাত আর পা-কে এখনই ভালো কাজে লাগান, সেদিন তারা সাক্ষ্য দেবে। আর আপনার নামে মিথ্যা রটে থাকলে জেনে রাখুন, আল্লাহর কাছে সত্যটা হারায়নি।"
   }
 };
 

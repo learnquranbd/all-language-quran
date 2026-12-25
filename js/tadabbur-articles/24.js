@@ -2239,6 +2239,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "24:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Day This Sentence Names",
+          "bn": "যেদিনের কথা এ বাক্যে"
+        },
+        "p": [
+          {
+            "en": "Nine Arabic words: yawma tashhadu 'alayhim alsinatuhum wa aydihim wa arjuluhum bima kanu ya'malun, on a Day when their tongues, their hands and their feet will bear witness against them about what they used to do. The sentence does not begin afresh. At-Tabari attaches yawma, the Day, to the great punishment that closes 24:23, and as-Sa'di and the Muyassar read it the same way: that punishment is on the Day of Resurrection. So 24:24 says when it comes, and it says who will speak when it does.",
+            "bn": "আরবিতে মোটে নয়টি শব্দ: ইয়াওমা তাশহাদু আলাইহিম আলসিনাতুহুম ওয়া আইদীহিম ওয়া আরজুলুহুম বিমা কানূ ইয়া'মালূন। যেদিন তাদের জিহ্বা, তাদের হাত আর তাদের পা তাদের বিরুদ্ধে সাক্ষ্য দেবে, তারা যা করত সে বিষয়ে। বাক্যটা নতুন করে শুরু হয়নি। 'ইয়াওমা', অর্থাৎ 'যেদিন', শব্দটিকে তাবারী জুড়ে দেন ২৪:২৩ আয়াতের শেষের সেই গুরুতর শাস্তির সঙ্গে। সা'দী আর মুয়াসসারও এভাবেই পড়েন: সেই শাস্তি কিয়ামতের দিনে। ২৪:২৪ তাই জানিয়ে দেয় শাস্তি কবে আসবে, আর তখন কথা বলবে কারা।"
+          },
+          {
+            "en": "By the run of the passage, the people spoken of are those of 24:23, who threw a false charge of indecency at chaste, unaware, believing women. Who those women were, and what the commentators say about repentance, is told at 24:23 and is not repeated here. The next verse, 24:25, turns to the full recompense Allah will pay that Day. Between the two stands a short scene of testimony. This article stays with its three witnesses, and with the question the first of them raises: how can a tongue speak when the mouth is sealed?",
+            "bn": "আয়াতের ধারা ধরে দেখলে, যাদের কথা হচ্ছে তারা ২৪:২৩ আয়াতেরই মানুষ। সতী, বেখবর, ঈমানদার নারীদের দিকে তারা অশ্লীলতার অপবাদ ছুড়েছিল। সেই নারীরা কারা, আর তওবা নিয়ে তাফসীরকারেরা কী বলেছেন, তা ২৪:২৩ আয়াতের আলোচনায় আছে, এখানে আর বলা হচ্ছে না। পরের আয়াত ২৪:২৫ বলে সেই পুরো প্রতিদানের কথা, যা আল্লাহ সেদিন মিটিয়ে দেবেন। এ দুটির মাঝখানে সাক্ষ্যের ছোট্ট এক দৃশ্য। এ লেখা সেই দৃশ্যের তিনজন সাক্ষীকে নিয়ে, আর প্রথম সাক্ষীকে ঘিরে ওঠা প্রশ্নটি নিয়ে: মুখে মোহর পড়ে গেলে জিহ্বা কথা বলে কী করে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Tongue Is Called First",
+          "bn": "সবার আগে জিহ্বার ডাক"
+        },
+        "p": [
+          {
+            "en": "Other verses also describe the body testifying, each with its own list. In 36:65 the mouths are sealed while the hands speak and the feet testify; in 41:20 the witnesses are hearing, eyes and skins. Of these three lists, only the list in 24:24 calls the tongue itself as a witness, and it calls the tongue before the hands and the feet. None of the commentaries read here explains that order, so what follows is our own reading of it.",
+            "bn": "শরীরের সাক্ষ্যের কথা অন্য আয়াতেও আছে, একেক জায়গায় একেক তালিকা। ৩৬:৬৫ আয়াতে মুখে মোহর পড়ে, হাত কথা বলে, পা সাক্ষ্য দেয়। ৪১:২০ আয়াতে সাক্ষী হয় কান, চোখ আর চামড়া। এই তিনটি তালিকার মধ্যে কেবল ২৪:২৪ আয়াতেই জিহ্বা নিজে সাক্ষী, আর তার ডাক পড়ে হাত ও পায়েরও আগে। এখানে দেখা তাফসীরগুলোর কোনোটিই এই ক্রমের কারণ বলে না। তাই এর পরের কথাটুকু আমাদের নিজেদের বোঝা।"
+          },
+          {
+            "en": "The wrong in this passage was done by talking. In 24:15 the slander is received with tongues and said with mouths, by people who had no knowledge of it. When the Day comes, the part of the body that did the harm is the first called to speak about it. Hands and feet may have had their share, but the charge itself was made of words.",
+            "bn": "এ অংশের অন্যায়টা হয়েছিল কথা দিয়েই। ২৪:১৫ আয়াতে দেখা যায়, অপবাদটা লোকে জিহ্বায় জিহ্বায় নিয়েছে, মুখে বলেছে, অথচ সে বিষয়ে তাদের কোনো জ্ঞান ছিল না। সেদিন এলে শরীরের যে অঙ্গ আঘাতটা করেছিল, সে বিষয়ে বলার ডাকও সবার আগে পড়বে তারই। হাত-পায়েরও হয়তো ভাগ ছিল, কিন্তু অপবাদ জিনিসটা তৈরি শব্দ দিয়ে।"
+          },
+          {
+            "en": "Not everyone quoted here ties the scene to the slanderers. Ibn Kathir opens with a Companion's saying, relayed through Ibn Abi Hatim, that places it among the idolaters, when they choose to deny what they did. Al-Qurtubi's first explanation keeps it with the talk of this passage: what they used to do is slander and false accusation, qadhf and buhtan. At-Tabari, in his own explanation, names no group and speaks of the moment when one of them denies his sins. The difference is left here as it stands.",
+            "bn": "উদ্ধৃত সবাই অবশ্য দৃশ্যটাকে অপবাদদাতাদের সঙ্গে বাঁধেন না। ইবন কাসীর শুরু করেন একজন সাহাবীর একটি কথা দিয়ে, ইবন আবী হাতিমের সূত্রে। তাতে দৃশ্যটা মুশরিকদের, যখন তারা নিজেদের কাজ অস্বীকার করার পথ ধরে। কুরতুবীর প্রথম ব্যাখ্যা থাকে এ অংশের প্রসঙ্গেই: তারা যা করত, তা হলো অপবাদ আর মিথ্যা দোষারোপ, কাযফ ও বুহতান। তাবারী নিজের ব্যাখ্যায় কোনো দলের নাম নেন না। তিনি বলেন সেই মুহূর্তের কথা, যখন তাদের একজন নিজের গুনাহ অস্বীকার করে। এই ভিন্নতা যেমন আছে, এখানে তেমনই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Mouths Are Sealed, Who Speaks?",
+          "bn": "মোহরের পরে কার জিহ্বা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets the moment. It is the Day of Resurrection, when one of them denies the sins he earned in the world as Allah confronts him with them; then Allah seals their mouths, and their hands and feet testify to what they used to do. Having said that, he stops for an objection a careful reader would raise: how do their tongues testify against them when their mouths have been sealed? The commentators give more than one answer, and the answers differ.",
+            "bn": "মুহূর্তটা ঠিক করে দেন তাবারী। কিয়ামতের দিন আল্লাহ তাদের একজনের সামনে তার দুনিয়ার গুনাহগুলো তুলে ধরবেন, আর সে তা অস্বীকার করবে। তখন আল্লাহ তাদের মুখে মোহর মেরে দেবেন, আর তাদের হাত-পা সাক্ষ্য দেবে তারা কী করত। এটুকু বলে তিনি থামেন এমন এক আপত্তিতে, যা মন দিয়ে পড়া যেকোনো পাঠকের মনে আসবে: মুখে মোহর পড়ে গেলে তাদের জিহ্বা তাদের বিরুদ্ধে সাক্ষ্য দেয় কীভাবে? তাফসীরকারেরা এর একাধিক জবাব দেন, আর জবাবগুলো এক নয়।"
+          },
+          {
+            "en": "At-Tabari's own answer is that the tongues belong to other people. The meaning, he says, is that the tongues of some of them testify against others, and not that their tongues speak while the mouths are sealed. Al-Qurtubi gives this explanation first and ties it to the slander: some testify against others about the false charge they used to make. Al-Baghawi records it too, introduced with it is said, and he adds the hands and the feet to it.",
+            "bn": "তাবারীর নিজের জবাব, জিহ্বাগুলো অন্য মানুষের। তাঁর কথায় এর মানে, তাদের কারও জিহ্বা অন্য কারও বিরুদ্ধে সাক্ষ্য দেবে। মুখে মোহর থাকা অবস্থায় তাদের জিহ্বা কথা বলবে, এমন মানে নয়। কুরতুবী এ ব্যাখ্যাই আনেন সবার আগে, আর একে বাঁধেন অপবাদের সঙ্গে: যে মিথ্যা অভিযোগ তারা করত, তা নিয়ে তারা একে অন্যের বিরুদ্ধে সাক্ষ্য দেবে। বাগাভীও এটি আনেন, 'বলা হয়' কথাটি দিয়ে, আর এর সঙ্গে হাত ও পা-কেও জুড়ে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Each Person's Own Tongue",
+          "bn": "নাকি যার জিহ্বা তারই বিরুদ্ধে"
+        },
+        "p": [
+          {
+            "en": "The other answer keeps each tongue with its owner. Al-Qurtubi records it after the first, with it is said: their tongues will testify against them that Day about what they spoke. The Muyassar explains the verse this way and mentions no other view: their tongues testify to what they uttered. This answer takes the words their tongues as they stand, and so it has to say where the seal of 36:65 fits.",
+            "bn": "অন্য জবাবে যার জিহ্বা, তারই থাকে। প্রথম ব্যাখ্যার পরে কুরতুবী এটি আনেন 'বলা হয়' কথাটি দিয়ে: তাদের জিহ্বা সেদিন তাদের বিরুদ্ধে সাক্ষ্য দেবে, তারা যা বলেছিল তা নিয়ে। মুয়াসসার আয়াতটি এভাবেই বোঝায়, আর কোনো মতের কথা তোলে না: তাদের জিহ্বা সাক্ষ্য দেবে যা উচ্চারণ করেছিল তার। 'তাদের জিহ্বা' কথাটিকে এ জবাব যেমন আছে তেমনই নেয়। তাই ৩৬:৬৫ আয়াতের মোহর কোথায় বসবে, তা তাকে বলতে হয়।"
+          },
+          {
+            "en": "Al-Baghawi settles it by time. The testimony of the tongues, he says, comes before their mouths are sealed; then, as it is narrated, the mouths are sealed and the hands and feet speak of what they did in the world. On this view the verse holds two moments in one sentence: first the tongue, while it can still move, and afterwards the limbs, when it no longer can.",
+            "bn": "বাগাভী মেলান সময় দিয়ে। তাঁর কথায়, জিহ্বার সাক্ষ্য হবে মুখে মোহর পড়ার আগে। এরপর, যেমন বর্ণিত আছে, মুখে মোহর পড়বে, আর হাত-পা বলবে দুনিয়ায় তারা কী করেছিল। এভাবে দেখলে একটি বাক্যে দুটি মুহূর্ত ধরা আছে। আগে জিহ্বা, যখন সে নড়তে পারে। পরে হাত-পা, যখন সে আর পারে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, explaining 24:24 and 24:25 together, says there is no contradiction between 24:24 and 36:65, and it offers two ways to see that. In the first, which the reflection on 36:65 already carries, they lose control of the tongue, so that it says only what is true, against their wish. In the second, mouths and tongues are sealed completely at a certain time, and the tongues are then commanded to speak the truth. It leaves the knowledge of the matter to Allah. So several answers are on record, and this page chooses none of them.",
+            "bn": "মাআরিফুল কুরআন ২৪:২৪ ও ২৪:২৫ একসঙ্গে ব্যাখ্যা করে। সেখানে বলা হয়, ২৪:২৪ আর ৩৬:৬৫ আয়াতের মধ্যে কোনো বিরোধ নেই, আর তা বোঝার দুটি পথ দেখায়। প্রথমটি ৩৬:৬৫ আয়াতের আলোচনায় আগেই এসেছে: জিহ্বার উপর তাদের আর দখল থাকবে না, তাই ইচ্ছার বিরুদ্ধেও সে শুধু সত্যই বলবে। দ্বিতীয়টি হলো, কোনো এক সময়ে মুখ আর জিহ্বা পুরোপুরি মোহর করে দেওয়া হবে, তারপর জিহ্বাকে হুকুম করা হবে সত্য বলতে। আসল জ্ঞান সে ছেড়ে দেয় আল্লাহর কাছে। তাই জবাব আছে কয়েকটি, আর এ পাতা তার কোনোটিকে বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Limb Speaks for Another",
+          "bn": "যে অঙ্গের কাজ, তারই কথা"
+        },
+        "p": [
+          {
+            "en": "Bima kanu ya'malun: about what they used to do. The Muyassar divides the testimony by the deed: the tongues testify to what they uttered, and the hands and feet speak of what they did. As-Sa'di puts it as a rule for the whole body: every limb testifies against them to what it did itself. On that account no witness here reports hearsay. The tongue answers for words, the hand for what the hand did, the foot for what the foot did.",
+            "bn": "বিমা কানূ ইয়া'মালূন: তারা যা করত সে বিষয়ে। মুয়াসসার সাক্ষ্য ভাগ করে কাজ ধরে। জিহ্বা সাক্ষ্য দেবে যা উচ্চারণ করেছে তার, আর হাত-পা বলবে তারা যা করেছে তা। সা'দী একে পুরো শরীরের নিয়ম হিসেবে বলেন: প্রতিটি অঙ্গ তাদের বিরুদ্ধে সাক্ষ্য দেবে নিজে যা করেছে তার। এ হিসাবে এখানকার কোনো সাক্ষী শোনা কথা বলে না। জিহ্বা জবাব দেয় কথার, হাত জবাব দেয় হাতের কাজের, পা জবাব দেয় পায়ের কাজের।"
+          },
+          {
+            "en": "As-Sa'di then says why this ends the argument. He who makes the limb speak is He who made everything speak, words that recall 41:21, and so it is not possible to deny. At-Tabari had set the scene exactly there, at the moment of denial. As for the recitation, al-Qurtubi records that most read tashhadu, with ta, while Hamza, al-Kisa'i and Khalaf read yashhadu, with ya. The difference lies in the form of the verb; the witnesses are the same three.",
+            "bn": "এতে তর্ক কেন শেষ হয়ে যায়, সা'দী তা-ও বলেন। অঙ্গকে কথা বলাবেন তিনিই, যিনি সব কিছুকে কথা বলিয়েছেন। কথাটা ৪১:২১ আয়াতকে মনে করিয়ে দেয়। তাই অস্বীকার করার আর উপায় থাকে না। তাবারীও দৃশ্যটা রেখেছিলেন ঠিক সেখানে, অস্বীকারের মুহূর্তে। পাঠ নিয়ে কুরতুবী জানান, বেশির ভাগ কারি পড়েন তা দিয়ে, তাশহাদু। হামযা, কিসাঈ ও খালাফ পড়েন ইয়া দিয়ে, ইয়াশহাদু। তফাত শুধু ক্রিয়ার রূপে, সাক্ষী সেই তিনটিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fair Even in Its Witnesses",
+          "bn": "সাক্ষী বাছাইয়েও ইনসাফ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes with a short remark on justice. Allah has been just with His servants, he says, in making their witnesses from their own selves. The remark is about fairness before it is about fear. The comparison that follows is ours. A person might complain of a stranger's testimony, that he stood too far off, or bore a grudge, or misunderstood what he saw. It is hard to say any of that about your own hand.",
+            "bn": "সা'দী শেষ করেন ইনসাফ নিয়ে ছোট্ট একটি কথায়। তিনি বলেন, আল্লাহ বান্দাদের সঙ্গে ইনসাফ করেছেন, কারণ তাদের সাক্ষী বানিয়েছেন তাদের নিজেদের ভেতর থেকেই। এ কথায় ভয়ের আগে আসে ইনসাফ। এর পরের তুলনাটা আমাদের নিজেদের। বাইরের কারও সাক্ষ্য নিয়ে মানুষ আপত্তি তুলতে পারে: সে দূরে দাঁড়িয়ে ছিল, তার মনে রাগ ছিল, কিংবা যা দেখেছে তা ভুল বুঝেছে। নিজের হাত সম্পর্কে এর কোনোটাই বলা কঠিন।"
+          },
+          {
+            "en": "Set beside the rest of the passage, the contrast is sharp, and it is our reading. The accusers spoke of what they had not seen: 24:13 asks why they did not bring four witnesses, and 24:15 says their mouths carried what they had no knowledge of. On the Day, the testimony about them comes from witnesses who were present each time. They are not judged the way they judged. No rumour is brought against them, only what their own hands and feet did and, on one reading, what their own tongues said.",
+            "bn": "এ অংশের বাকি আয়াতের পাশে রাখলে বৈপরীত্যটা স্পষ্ট ধরা পড়ে। এ-ও আমাদের নিজেদের পড়া। অপবাদদাতারা বলেছিল না দেখা জিনিসের কথা। ২৪:১৩ আয়াত জিজ্ঞেস করে, তারা চারজন সাক্ষী আনল না কেন। ২৪:১৫ বলে, যে বিষয়ে তাদের জ্ঞান ছিল না তা-ই তাদের মুখে ঘুরছিল। আর সেদিন তাদের সম্পর্কে সাক্ষ্য আসবে এমন সাক্ষীর কাছ থেকে, যারা প্রতিবার হাজির ছিল। তারা যেভাবে বিচার করেছিল, তাদের বিচার সেভাবে হবে না। তাদের বিরুদ্ধে কোনো গুজব আনা হবে না, আনা হবে শুধু তাদের নিজেদের হাত-পায়ের কাজ, আর একটি ব্যাখ্যায় নিজেদের জিহ্বার কথাও।"
+          },
+          {
+            "en": "Ibn Kathir brings here the hadith of the servant who accepts no witness against himself except one from himself, and whose limbs are then told to speak. It is in Sahih Muslim (2969), and its wording is given at 36:65 and 41:20. Qatada's advice about the witnesses in one's own body, which Ibn Kathir also quotes, is at 41:22. At-Tabari and Ibn Kathir relay one more report, raised to the Prophet ﷺ, on the questioning of one who denies; neither grades it, and it is only named here.",
+            "bn": "ইবন কাসীর এখানে আনেন সেই বান্দার হাদীস, যে নিজের ভেতরের সাক্ষী ছাড়া নিজের বিরুদ্ধে আর কোনো সাক্ষী মানে না, আর তখন তার অঙ্গপ্রত্যঙ্গকেই কথা বলতে বলা হয়। এটি সহীহ মুসলিমে (২৯৬৯) আছে, আর এর ভাষ্য দেওয়া আছে ৩৬:৬৫ ও ৪১:২০ আয়াতের আলোচনায়। নিজের শরীরের সাক্ষীদের নিয়ে কাতাদার উপদেশও ইবন কাসীর এখানে আনেন, সেটি আছে ৪১:২২ আয়াতে। তাবারী ও ইবন কাসীর আরও একটি বর্ণনা আনেন নবী ﷺ-এর কথা হিসেবে, অস্বীকারকারীকে জিজ্ঞাসাবাদ নিয়ে। দুজনের কেউই এর মান বলেননি, তাই এখানে শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "There is also the road of admitting. Ma'arif al-Qur'an, on this verse, sets the one who owns his sins, whom Allah pardons and covers from the crowd, against the one who denies and is answered by his own hands and feet. That covering is told in the hadith of the private conversation, Sahih al-Bukhari (2441), read at 2:284 and 69:19, where a believer admits his sins to his Lord and is forgiven. A tongue that is free today can say the truth before anything has to say it for us.",
+            "bn": "স্বীকার করে নেওয়ার পথও খোলা আছে। এ আয়াতে মাআরিফুল কুরআন দুজনকে পাশাপাশি রাখে। একজন নিজের গুনাহ মেনে নেয়, আল্লাহ তাকে মাফ করেন আর ভিড়ের চোখ থেকে তা ঢেকে রাখেন। আরেকজন অস্বীকার করে, আর তার জবাব দেয় তার নিজের হাত-পা। সেই ঢেকে রাখার কথা আছে একান্ত আলাপের হাদীসে, সহীহ বুখারী (২৪৪১), যার আলোচনা ২:২৮৪ ও ৬৯:১৯ আয়াতে। সেখানে এক মু'মিন রবের কাছে নিজের গুনাহ স্বীকার করে, আর মাফ পায়। আজ যে জিহ্বা স্বাধীন, সে নিজেই সত্যটা বলতে পারে, অন্য কিছুকে তার হয়ে বলতে হওয়ার আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Whoever Was Talked About",
+          "bn": "যার নামে মিথ্যা রটেছে"
+        },
+        "p": [
+          {
+            "en": "The women of 24:23 are the wronged side from the first word to the last, and this verse asks nothing of them. They are not told to find a witness, or answer the talk, or prove what never happened. The testimony is drawn from those who spoke. For anyone who has been lied about, that is worth holding on to, and this is our reflection and not a commentator's: the truth about what was said is not lost, even if nobody here ever corrects it. Two verses later, 24:26 declares such people clear of what is said.",
+            "bn": "২৪:২৩ আয়াতের নারীরা শুরু থেকে শেষ পর্যন্ত মজলুম, আর এ আয়াত তাঁদের কাছে কিছুই চায় না। সাক্ষী খুঁজে আনতে, কথার জবাব দিতে, যা কখনো ঘটেনি তা প্রমাণ করতে, কোনোটাই তাঁদের বলা হয়নি। সাক্ষ্য নেওয়া হবে যারা বলেছিল তাদের কাছ থেকেই। যার নামে মিথ্যা রটেছে, এ কথাটা তার আঁকড়ে ধরার মতো। এ আমাদের নিজেদের ভাবনা, কোনো তাফসীরকারের কথা নয়: যা বলা হয়েছিল তার সত্যটা হারায়নি, এখানে কেউ কোনোদিন তা না শোধরালেও। দুই আয়াত পরে ২৪:২৬ জানিয়ে দেয়, লোকে যা বলে এমন মানুষেরা তা থেকে মুক্ত।"
+          },
+          {
+            "en": "The verse describes what it describes: a scene on the Day, for those who threw such a charge and, as at-Tabari reads 24:23, died without repenting. It licenses nothing against any living person or community. No reader may point at another and say, this is one of them, for nobody here knows how another person's life will end. Nor is it a verse for frightening someone who reports a harm done to them; its subject is a false charge against women who knew nothing of it.",
+            "bn": "আয়াতটি একটি দৃশ্যেরই বর্ণনা, সেদিনের দৃশ্য। তা তাদের জন্য, যারা এমন অপবাদ ছুড়েছিল আর, ২৪:২৩ আয়াতে তাবারী যেমন বোঝেন, তওবা না করেই মারা গেছে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। কারও দিকে আঙুল তুলে 'এ তাদের একজন' বলার অধিকার কোনো পাঠকের নেই, কারণ আরেকজনের জীবন কীভাবে শেষ হবে, এখানে কেউ তা জানে না। নিজের উপর হওয়া অন্যায়ের কথা যে জানায়, তাকে ভয় দেখানোর আয়াতও এটি নয়। এর বিষয় মিথ্যা অপবাদ, এমন নারীদের নামে, যারা তার কিছুই জানতেন না।"
+          },
+          {
+            "en": "What is left for the reader is close at hand, since all three witnesses are with us as we read. A tongue about to pass on a story can stop. A hand about to forward it can be put down. Feet can walk away from a gathering where someone's name is being torn. And if the word has already gone out, the tongue that said it can still say that it was wrong, to Allah and to the people who heard it. What would mine say about today?",
+            "bn": "পাঠকের জন্য যা থাকে, তা একেবারে হাতের কাছে। তিনটি সাক্ষীই তো পড়ার সময় আমাদের সঙ্গে আছে। যে জিহ্বা একটা গল্প আরেকজনকে বলতে যাচ্ছে, সে থেমে যেতে পারে। যে হাত তা পাঠাতে যাচ্ছে, তা নামিয়ে রাখা যায়। যে মজলিসে কারও সুনাম ছেঁড়া হচ্ছে, পা সেখান থেকে উঠে আসতে পারে। আর কথাটা যদি বেরিয়েই গিয়ে থাকে, তবে যে জিহ্বা তা বলেছিল, সে-ই এখনো আল্লাহর কাছে আর শ্রোতাদের কাছে বলতে পারে, কথাটা ভুল ছিল। আমার জিহ্বা আজকের দিনটা নিয়ে কী বলত?"
+          }
+        ]
+      }
+    ]
+  },
   "24:26": {
     "sections": [
       {
