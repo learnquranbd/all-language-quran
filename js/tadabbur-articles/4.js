@@ -2575,6 +2575,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Fire, a Promise",
+          "bn": "আগুনের কথার পরে এক ওয়াদা"
+        },
+        "p": [
+          {
+            "en": "The verse just before ends at a Fire: whoever does that, in aggression and injustice, will be made to enter it (4:30). Then comes the turn. In tajtanibu kaba'ira ma tunhawna 'anhu: if you avoid the great sins among what you are forbidden, We will remove your misdeeds from you and admit you by a noble entrance. Twelve Arabic words hold one condition and two gifts. Ma'arif al-Qur'an sees the Qur'an's own manner here: a warning against a sin is generally followed by something that draws people towards obedience.",
+            "bn": "ঠিক আগের আয়াতটি শেষ হয়েছে আগুনে। সীমালঙ্ঘন আর জুলুম করে যে ওই কাজ করবে, তাকে আগুনে ঢোকানো হবে (৪:৩০)। তারপর সুর বদলে যায়। ইন তাজতানিবূ কাবাইরা মা তুনহাওনা আনহু: যেসব কাজে তোমাদের মানা করা হয়েছে, তার বড় গুনাহগুলো থেকে যদি দূরে থাকো, আমি তোমাদের মন্দ কাজগুলো মুছে দেব এবং তোমাদের সম্মানের প্রবেশপথে ঢোকাব। আরবিতে মাত্র ১২টি শব্দ, তাতে একটি শর্ত আর দুটি দান। মাআরিফুল কুরআন এখানে কুরআনের নিজস্ব একটা রীতি দেখে: কোনো গুনাহের ব্যাপারে সাবধান করার পর সাধারণত এমন কিছু আসে, যা মানুষকে আনুগত্যের দিকে টানে।"
+          },
+          {
+            "en": "Al-Qurtubi ties the promise to the surah itself. Allah had forbidden in this surah sins that are major, he says, and now, for keeping away from them, He promises a lightening of the minor ones; so the verse shows that sins are of two kinds. A little earlier Allah said that He wants to lighten your load, and that the human being was created weak (4:28). Read beside that, the promise is spoken to people who will slip; this link is the article's own, not a commentator's.",
+            "bn": "কুরতুবী এই ওয়াদাকে সূরার সঙ্গেই বেঁধে দেন। তিনি বলেন, এ সূরায় আল্লাহ এমন কিছু গুনাহ নিষেধ করেছেন যেগুলো বড়। এখন সেগুলো থেকে দূরে থাকার বিনিময়ে ছোটগুলো হালকা করে দেওয়ার ওয়াদা করছেন। তাই আয়াতটি দেখায়, গুনাহ দুই রকম। একটু আগেই আল্লাহ বলেছেন, তিনি আপনাদের ভার হালকা করতে চান, আর মানুষকে দুর্বল করে সৃষ্টি করা হয়েছে (৪:২৮)। তার পাশে রেখে পড়লে বোঝা যায়, ওয়াদাটা এমন মানুষদের জন্য যাদের পা পিছলাবে। এই যোগসূত্রটি এ লেখার নিজের, কোনো তাফসীরকারের কথা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Distance Asked, Cover Given",
+          "bn": "চাওয়া দূরত্ব, পাওয়া আড়াল"
+        },
+        "p": [
+          {
+            "en": "Al-Muyassar turns the condition into plain words: if you stay far away from the major sins, such as associating partners with Allah, disobeying parents and killing a soul without right. The first gift is nukaffir 'ankum sayyi'atikum, We will remove your misdeeds from you. As-Suddi, in at-Tabari, says these are the small sins, and at-Tabari, Ibn Kathir and al-Muyassar read it so. As-Sa'di writes more broadly that Allah forgives them all their sins and misdeeds.",
+            "bn": "মুয়াসসার শর্তটা সোজা কথায় বলে: যদি বড় গুনাহগুলো থেকে দূরে থাকো, যেমন আল্লাহর সঙ্গে শরিক করা, মা-বাবার অবাধ্য হওয়া, অন্যায়ভাবে মানুষ হত্যা করা। প্রথম দান হলো নুকাফফির আনকুম সাইয়িআতিকুম, আমি তোমাদের মন্দ কাজগুলো মুছে দেব। তাবারীর বর্ণনায় সুদ্দী বলেন, এগুলো ছোট গুনাহ। তাবারী, ইবন কাসীর ও মুয়াসসারও সেভাবেই পড়েন। সা'দীর কথা আরও ব্যাপক: আল্লাহ তাদের সব গুনাহ ও মন্দ কাজ মাফ করে দেন।"
+          },
+          {
+            "en": "Keeping away is not the same as standing still. As-Sa'di and Ma'arif al-Qur'an both say that avoiding the great sins includes doing the obligations, since leaving them is itself a great sin. At-Tabari joins the two: whoever avoids the major sins and performs what Allah made obligatory will find Him fulfilling His promise. As-Sa'di and al-Qurtubi cite a hadith of Muslim (233), that the prayers, Jumu'ah and Ramadan expiate what lies between them when the major sins are avoided. The article on 11:114 gives its wording.",
+            "bn": "দূরে থাকা মানে হাত গুটিয়ে বসে থাকা নয়। সা'দী ও মাআরিফুল কুরআন দুই জায়গাতেই আছে, বড় গুনাহ এড়ানোর ভেতরে ফরজ আদায় করাও পড়ে, কারণ ফরজ ছেড়ে দেওয়া নিজেই বড় গুনাহ। তাবারী দুটিকে এক করেন: যে বড় গুনাহ থেকে দূরে থাকে এবং আল্লাহ যা ফরজ করেছেন তা আদায় করে, সে দেখবে আল্লাহ তাঁর ওয়াদা পূর্ণ করছেন। সা'দী ও কুরতুবী মুসলিমের একটি হাদিস (২৩৩) আনেন: বড় গুনাহ এড়িয়ে চললে নামাজ, জুমা ও রমজান মাঝের গুনাহগুলোর কাফফারা হয়। এর পুরো পাঠ আছে ১১:১১৪ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seven, Nine, or Seven Hundred",
+          "bn": "সাত, নয়, নাকি সাতশো"
+        },
+        "p": [
+          {
+            "en": "Which sins are the great ones? At-Tabari opens with the disagreement and keeps its sides. Ibn Mas'ud (RA), through many chains, says they are what is forbidden from the start of this surah to its thirtieth verse. 'Ali (RA), from the pulpit in the mosque of Kufa, says they are seven: associating partners with Allah, killing, slandering a chaste woman, consuming an orphan's wealth, consuming riba, fleeing on the day of battle, and returning to desert life after the Hijra. 'Ubayd ibn 'Umayr also says seven, each with a verse of Allah's Book about it.",
+            "bn": "বড় গুনাহ কোনগুলো? তাবারী শুরুই করেন মতভেদ দিয়ে, আর সব পক্ষের কথা রেখে দেন। অনেকগুলো সনদে ইবন মাসউদ (রাঃ) বলেন, এ সূরার শুরু থেকে ত্রিশ নম্বর আয়াত পর্যন্ত যা নিষেধ করা হয়েছে, সেগুলোই। কুফার মসজিদের মিম্বর থেকে আলী (রাঃ) বলেন, এগুলো সাতটি: আল্লাহর সঙ্গে শরিক করা, হত্যা, সতী নারীকে অপবাদ দেওয়া, এতিমের সম্পদ খাওয়া, সুদ খাওয়া, যুদ্ধের দিনে পালানো, আর হিজরতের পর আবার মরুজীবনে ফিরে যাওয়া। উবাইদ ইবন উমাইরও সাতটির কথা বলেন, আর প্রতিটির ব্যাপারে আল্লাহর কিতাবে একটি আয়াত আছে।"
+          },
+          {
+            "en": "Even seven is not one list. 'Ata's seven has false witness and disobeying parents, and does not name shirk. Ibn 'Umar (RA) counts nine, among them making one's parents weep through disobedience. Another report from Ibn Mas'ud (RA) names four: associating partners with Allah, despairing of His mercy, losing hope of His relief, and feeling safe from His plan. And when Ibn 'Abbas (RA) was asked whether they are seven, he said they are nearer to seven hundred, except that nothing stays major with seeking forgiveness, and nothing stays minor with persistence.",
+            "bn": "সাতের তালিকাও একটা নয়। আতার সাতটিতে মিথ্যা সাক্ষ্য আর মা-বাবার অবাধ্যতা আছে, অথচ শিরকের নাম নেই। ইবন উমর (রাঃ) গোনেন নয়টি। তার একটি হলো অবাধ্য হয়ে মা-বাবাকে কাঁদানো। ইবন মাসউদ (রাঃ) থেকে আরেক বর্ণনায় আছে চারটি: আল্লাহর সঙ্গে শরিক করা, তাঁর রহমত থেকে নিরাশ হওয়া, তাঁর দেওয়া স্বস্তির আশা ছেড়ে দেওয়া, আর তাঁর কৌশল থেকে নিজেকে নিরাপদ ভাবা। ইবন আব্বাস (রাঃ)-কে জিজ্ঞেস করা হলো, এগুলো কি সাতটি? তিনি বললেন, বরং সাতশোর কাছাকাছি। তবে ক্ষমা চাইতে থাকলে কোনো গুনাহ বড় থাকে না, আর লেগে থাকলে কোনো গুনাহ ছোট থাকে না।"
+          },
+          {
+            "en": "Does naming seven clear the rest? Ibn Kathir says no: a text that calls these seven major does not deny others. Ma'arif al-Qur'an notes that the Prophet ﷺ named them in threes, sixes, sevens or more as the occasion asked, so no number was meant as final. In an-Nasa'i (4009), for example, the answer to a question about the major sins names three, and he gives no grading there. The hadith of the seven is read at 4:10. This article offers no list as complete.",
+            "bn": "সাতটির নাম করলে কি বাকিগুলো ছাড় পেয়ে যায়? ইবন কাসীর বলেন, না। যে পাঠ এই সাতটিকে বড় বলে, তা অন্যগুলোকে অস্বীকার করে না। মাআরিফুল কুরআন লক্ষ্য করে, নবী ﷺ উপলক্ষ বুঝে কখনো তিনটি, কখনো ছয়টি, কখনো সাতটি বা তারও বেশি নাম বলেছেন, তাই কোনো সংখ্যাই শেষ কথা নয়। যেমন নাসাঈতে (৪০০৯) বড় গুনাহ নিয়ে এক প্রশ্নের উত্তরে তিনটির নাম আছে, আর তিনি সেখানে কোনো মান জানাননি। সাতটির হাদিস পড়া হয়েছে ৪:১০ আয়াতের লেখায়। এ লেখা কোনো তালিকাকেই পূর্ণ বলে দাবি করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known by Its Mark",
+          "bn": "চেনা যায় চিহ্ন দেখে"
+        },
+        "p": [
+          {
+            "en": "Others define instead of counting. Ibn 'Abbas (RA), in at-Tabari through 'Ali ibn Abi Talha, says: every sin Allah has sealed with fire, anger, a curse or punishment. Sa'id ibn Jubayr and al-Hasan say that whatever the Qur'an makes a cause of the Fire is major, and ad-Dahhak adds every deed that carries a set penalty. As-Sa'di gives what he considers the best definition: a set penalty in this world, a threat in the next, a denial of faith, a curse or anger. Al-Qurtubi adds a second measure, the sin whose harm in the world is great.",
+            "bn": "কেউ কেউ না গুনে সংজ্ঞা দেন। আলী ইবন আবী তালহার সূত্রে তাবারীতে ইবন আব্বাস (রাঃ) বলেন: যে গুনাহের শেষে আল্লাহ আগুন, ক্রোধ, লানত বা আজাবের কথা বলেছেন, তার প্রতিটিই বড়। সাঈদ ইবন জুবাইর ও হাসান বসরী বলেন, কুরআন যাকে আগুনের কারণ বানিয়েছে তা-ই বড়। দাহহাক এর সঙ্গে জোড়েন এমন প্রতিটি কাজ, যার জন্য নির্ধারিত শাস্তি আছে। সা'দী তাঁর মতে সবচেয়ে ভালো সংজ্ঞাটি দেন: যাতে দুনিয়ায় নির্ধারিত শাস্তি, আখিরাতে শাস্তির হুমকি, ঈমান না থাকার কথা, লানত বা ক্রোধের উল্লেখ আছে। কুরতুবী আরেকটি মাপকাঠি যোগ করেন: দুনিয়ায় যে গুনাহের ক্ষতি বিরাট।"
+          },
+          {
+            "en": "At-Tabari himself prefers what is soundly reported from the Prophet ﷺ over anyone else's word, while granting that each person he quoted had striven hard and had a way of being right. The lists, he shows, meet: a short hadith names shirk, disobeying parents, killing and false speech; that, he says, is the summary, and the hadith of seven is the detail. False speech can take in false witness, slander, the lying oath and sorcery.",
+            "bn": "তাবারী নিজে অন্য সবার কথার আগে রাখেন নবী ﷺ থেকে সহীহভাবে যা এসেছে তাকে। তবে তিনি মানেন, যাঁদের কথা তিনি তুলেছেন তাঁরা প্রত্যেকেই অনেক চেষ্টা করেছেন, আর তাঁদের কথার পক্ষেও যুক্তি আছে। এরপর তিনি দেখান তালিকাগুলো কোথায় মেলে। একটি ছোট হাদিসে আছে শিরক, মা-বাবার অবাধ্যতা, হত্যা ও মিথ্যা কথা। তাঁর মতে সেটা সারসংক্ষেপ, আর সাতটির হাদিস তার বিস্তার। মিথ্যা কথার ভেতরে মিথ্যা সাক্ষ্য, অপবাদ, মিথ্যা কসম ও জাদু পড়তে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Twig of Arak",
+          "bn": "আরাক গাছের একটা ডাল"
+        },
+        "p": [
+          {
+            "en": "One of the short lists that at-Tabari and Ibn Kathir bring here stands in Sahih al-Bukhari (6675). 'Abdullah ibn 'Amr (RA) narrates that the Prophet ﷺ said: \"The biggest sins are: To join others in worship with Allah; to be undutiful to one's parents; to kill somebody unlawfully; and to take an oath Al-Ghamus.\" In its Arabic the list opens with the word of our verse, al-kaba'ir. And in at-Tabari, when ash-Sha'bi is asked what the ghamus oath is, he answers: the one by which a man cuts off a Muslim's property while he is lying in it.",
+            "bn": "তাবারী ও ইবন কাসীর এখানে যে ছোট তালিকাগুলো আনেন, তার একটি আছে সহীহ বুখারীতে (৬৬৭৫)। আবদুল্লাহ ইবন আমর (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: \"বড় গুনাহগুলো হলো: আল্লাহর সঙ্গে শরিক করা, মা-বাবার অবাধ্য হওয়া, মানুষ হত্যা করা এবং গামূস কসম।\" (আমাদের অনুবাদ) আরবিতে তালিকাটা শুরু হয় আমাদের আয়াতেরই শব্দ দিয়ে, আল-কাবাইর। তাবারীতে আছে, শা'বীকে জিজ্ঞেস করা হলো গামূস কসম কী। তিনি বললেন, যে কসম দিয়ে মানুষ মিথ্যা বলে কোনো মুসলিমের সম্পদ কেটে নেয়।"
+          },
+          {
+            "en": "Al-Qurtubi brings a second hadith, cited by scholars who hold that every sin is great. In Sahih Muslim (137), Abu Umama (RA) reports that the Messenger of Allah ﷺ observed: \"He who appropriated the right of a Muslim by (swearing a false) oath, Allah would make Hell-fire necessary for him and would declare Paradise forbidden for him. A person said to him: Messenger of Allah, even if it is something insignificant? He (the Holy Prophet) replied: (Yes) even if it is the twig of the arak tree.\" The severe threat, they argue, came for a little just as it comes for much.",
+            "bn": "কুরতুবী আরেকটি হাদিস আনেন। যেসব আলেম প্রতিটি গুনাহকেই বড় মনে করেন, তাঁরা এটি দিয়ে দলিল দেন। সহীহ মুসলিমে (১৩৭) আবূ উমামা (রাঃ) বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: \"যে ব্যক্তি নিজের কসম দিয়ে কোনো মুসলিমের হক কেটে নেয়, আল্লাহ তার জন্য আগুন অবধারিত করে দেন এবং তার উপর জান্নাত হারাম করে দেন। এক ব্যক্তি তাঁকে বলল: হে আল্লাহর রাসূল, সামান্য কিছু হলেও? তিনি বললেন: আরাক গাছের একটা ডাল হলেও।\" (আমাদের অনুবাদ) তাঁদের যুক্তি, কঠিন হুমকিটা যেমন বেশির জন্য এসেছে, তেমনি অল্পের জন্যও এসেছে।"
+          },
+          {
+            "en": "The thing taken was a twig; what made it heavy was the lie sworn to get it and the right of another person. Both hadiths are general, and no commentator read here says the verse came down about them. The threat in them is Allah's to carry out, not ours to lay on a named person. Al-Baghawi also cites Anas (RA) here, on deeds that look finer than a hair; see 2:12.",
+            "bn": "কেড়ে নেওয়া জিনিসটা ছিল একটা ডাল। একে ভারী করেছে সেটা পাওয়ার জন্য করা মিথ্যা কসম আর অন্যের হক। দুটি হাদিসই সাধারণ। এখানে পড়া কোনো তাফসীরকার বলেননি যে আয়াতটি এগুলো নিয়ে নাজিল হয়েছে। হুমকিটা কার্যকর করা আল্লাহর হাতে, কোনো নির্দিষ্ট মানুষের উপর তা চাপানো আমাদের কাজ নয়। বাগাভী এখানে আনাস (রাঃ)-এর একটি কথাও আনেন, চুলের চেয়েও সূক্ষ্ম মনে হয় এমন কাজ নিয়ে। দেখুন ২:১২।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sure Promise or Strong Hope?",
+          "bn": "নিশ্চিত ওয়াদা, নাকি প্রবল আশা?"
+        },
+        "p": [
+          {
+            "en": "Is the removal certain for whoever keeps the condition? Al-Qurtubi sets out the views. The body of commentators and jurists hold that small sins, a glance or a touch, are certainly removed, by Allah's true promise and not as something He owes, provided the obligations are performed too. The scholars of legal theory answer that this rests on strong likelihood and strong hope, with His will still standing: a small sin sure to be pardoned would be like something permitted.",
+            "bn": "শর্ত যে মানে, তার ছোট গুনাহ কি নিশ্চিতভাবেই মুছে যায়? কুরতুবী মতগুলো সাজিয়ে দেন। তাফসীরকার ও ফকীহদের জামাআত মনে করেন, একটা দৃষ্টি বা স্পর্শের মতো ছোট গুনাহ নিশ্চিতভাবেই মুছে যায়। সেটা আল্লাহর সত্য ওয়াদার কারণে, তাঁর উপর কারও পাওনা আছে বলে নয়। তবে সঙ্গে ফরজগুলোও আদায় করতে হবে। উসূলের আলেমরা জবাব দেন, এর ভিত্তি প্রবল ধারণা আর জোরালো আশা, আল্লাহর ইচ্ছা তখনও বহাল। ছোট গুনাহ মাফ হবেই, এ কথা নিশ্চিত হলে তা অনুমোদিত কাজের মতোই হয়ে যেত।"
+          },
+          {
+            "en": "Others, al-Qushayri among them, say no sin is small in itself, only beside a greater one; the line is left unmarked, he says, so that a servant avoids them all. Al-Qurtubi quotes a saying: do not look at how small the sin is, look at whom you disobeyed. This article settles none of this. Nor does the verse shut out someone who has already fallen into a great sin. Ma'arif al-Qur'an says such sins need repentance. Al-Qurtubi says they are forgiven for whoever leaves them before death, and may be forgiven a Muslim who died on them, citing 4:48.",
+            "bn": "কুশাইরীসহ অন্যরা বলেন, কোনো গুনাহই নিজে ছোট নয়, শুধু বড়টির পাশে রাখলে ছোট দেখায়। কুশাইরীর মতে সীমারেখাটা জানানো হয়নি, যাতে বান্দা সব গুনাহ থেকেই দূরে থাকে। কুরতুবী একটি কথা তুলে দেন: গুনাহটা কত ছোট তা দেখো না, দেখো কার অবাধ্য হলে। এ লেখা এর কোনোটার মীমাংসা করে না। যে ইতিমধ্যে বড় গুনাহে পড়ে গেছে, আয়াতটি তার জন্যও দরজা বন্ধ করে না। মাআরিফুল কুরআন বলে, এমন গুনাহের জন্য তওবা লাগে। কুরতুবী বলেন, মৃত্যুর আগে যে তা ছেড়ে দেয় তাকে মাফ করা হয়। আর যে মুসলিম তার উপরেই মারা গেছে, সেও মাফ পেতে পারে। এখানে তিনি ৪:৪৮ আয়াত আনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Our Lord Already Knew",
+          "bn": "আমাদের রব আগেই জানতেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari and Ibn Kathir carry a report from al-Hasan. Some people in Egypt told 'Abdullah ibn 'Amr (RA) that they saw commands in Allah's Book not acted upon, and he brought them to 'Umar (RA). 'Umar asked the nearest man: have you read the whole Qur'an? Yes. Have you kept all of it in yourself? No. In your sight? In your speech? He went on so to the last of them. Were they asking him, he said, to make people stand upright by the Book of Allah? Our Lord already knew that we would have misdeeds. And he recited this verse.",
+            "bn": "তাবারী ও ইবন কাসীর হাসান বসরী থেকে একটি বর্ণনা আনেন। মিসরে কিছু লোক আবদুল্লাহ ইবন আমর (রাঃ)-কে বলল, আল্লাহর কিতাবে তারা এমন আদেশ দেখে যার উপর আমল হচ্ছে না। তিনি তাদের উমর (রাঃ)-এর কাছে নিয়ে এলেন। উমর সবচেয়ে কাছের লোকটিকে জিজ্ঞেস করলেন: পুরো কুরআন পড়েছ? হ্যাঁ। নিজের ভেতরে তার সবটা ধরে রেখেছ? না। তোমার দৃষ্টিতে? তোমার কথায়? এভাবে তিনি শেষ জন পর্যন্ত গেলেন। তারপর বললেন, তোমরা কি চাও আমি মানুষকে আল্লাহর কিতাবের উপর সোজা দাঁড় করিয়ে দিই? আমাদের রব আগেই জানতেন যে আমাদের কিছু মন্দ কাজ হবে। এরপর তিনি এ আয়াত পড়লেন।"
+          },
+          {
+            "en": "This is a report about 'Umar (RA), not a hadith. It does not make the commands light; it sends the question back to the one asking. Both commentaries carry a gentler scene too. Anas (RA) said that nothing like what has reached us from our Lord was ever seen, and yet we have not left every family and possession for it. After a silence he said that Allah had asked of us something easier than that: He has passed over what is below the major sins, so what have we to do with them? And he recited 4:31.",
+            "bn": "এটি উমর (রাঃ)-এর একটি ঘটনা, হাদিস নয়। এতে আদেশগুলো হালকা হয়ে যায় না, বরং প্রশ্নটা ফিরে যায় প্রশ্নকারীর নিজের দিকে। একই দুই তাফসীরে আরও কোমল একটি দৃশ্য আছে। আনাস (রাঃ) বললেন, আমাদের রবের কাছ থেকে যা এসেছে তার মতো কিছু দেখা যায়নি, অথচ তার জন্য আমরা সব পরিবার আর সম্পদ ছেড়ে বেরিয়ে পড়িনি। কিছুক্ষণ চুপ থাকলেন। তারপর বললেন, আল্লাহ আমাদের কাছে এর চেয়ে সহজ কিছুই চেয়েছেন। বড় গুনাহের নিচে যা আছে, তা তিনি ছেড়ে দিয়েছেন। তাহলে ওগুলোর সঙ্গে আমাদের কী কাজ? এরপর তিনি ৪:৩১ পড়লেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mother and a Frightened Man",
+          "bn": "মা, আর এক ভীত মানুষ"
+        },
+        "p": [
+          {
+            "en": "Taysala ibn Mayyas, in at-Tabari and Ibn Kathir, had done things he could only see as major sins, and took them to Ibn 'Umar (RA), who said that what he named was not among them, and counted out the nine. Then he saw the man's fear. Do you fear entering the Fire? Yes. Would you love to enter Paradise? Yes. Are your parents alive? My mother is with me. By Allah, he said, if you speak gently to her and give her food, you will enter Paradise, as long as you avoid the deeds that make the Fire due.",
+            "bn": "তাবারী ও ইবন কাসীরে আছে, তাইসালা ইবন মাইয়াস এমন কিছু করে ফেলেছিলেন, যা তাঁর চোখে বড় গুনাহ ছাড়া কিছু নয়। তিনি ইবন উমর (রাঃ)-এর কাছে গিয়ে সেগুলো বললেন। যা বললেন, তা শুনে ইবন উমর জানালেন, এটা বড় গুনাহের মধ্যে পড়ে না, আর তাঁকে নয়টি গুনে শোনালেন। তারপর তাঁর ভয়টা চোখে পড়ল। আগুনে ঢোকার ভয় পাও? হ্যাঁ। জান্নাতে যেতে চাও? হ্যাঁ। মা-বাবা বেঁচে আছেন? আমার কাছে মা আছেন। তিনি বললেন, আল্লাহর কসম, তুমি যদি মায়ের সঙ্গে নরম করে কথা বলো আর তাঁকে খাওয়াও, তবে জান্নাতে যাবে, যতদিন আগুন অবধারিত করে এমন কাজ থেকে দূরে থাকবে।"
+          },
+          {
+            "en": "His answer keeps the verse's own condition, and it is a Companion's counsel to one frightened man, not a verdict for us to hand out. Ibn Mas'ud (RA), in at-Tabari, counted this among five verses of the surah dearer to him than the whole world, with 4:40, 4:48, 4:110 and 4:152. Ibn 'Abbas (RA) counted eight as better for this ummah than all the sun rises and sets upon, beginning at 4:26, 4:27 and 4:28.",
+            "bn": "উত্তরটায় আয়াতের শর্তটুকু অটুট আছে। আর এটা একজন ভীত মানুষকে দেওয়া এক সাহাবীর পরামর্শ, অন্যদের উপর আমাদের বসানোর মতো কোনো রায় নয়। তাবারীতে আছে, ইবন মাসউদ (রাঃ) এ সূরার পাঁচটি আয়াতকে গোটা দুনিয়ার চেয়ে প্রিয় বলেছেন। এটি তার একটি, সঙ্গে আছে ৪:৪০, ৪:৪৮, ৪:১১০ ও ৪:১৫২। ইবন আব্বাস (রাঃ) আটটি আয়াতের কথা বলেছেন। সূর্য যা কিছুর উপর ওঠে ও ডোবে, এ উম্মতের জন্য সেগুলো তার চেয়ে ভালো। তাঁর গোনা শুরু ৪:২৬, ৪:২৭ ও ৪:২৮ দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Noble Way In",
+          "bn": "সম্মানের সঙ্গে ভেতরে"
+        },
+        "p": [
+          {
+            "en": "The second gift is mudkhalan karima. Most readers of Kufa and Basra recite mudkhal, a noble admitting; the readers of Madinah recite madkhal, a noble entering or a noble place. At-Tabari prefers the first and al-Baghawi gives both. At-Tabari explains karim as good and beautiful, kept clear of every harm and defect, with worry and grief lifted and nothing to cloud the life of whoever enters. As-Sa'di calls it abundant in good, and names it: Paradise.",
+            "bn": "দ্বিতীয় দান মুদখালান কারীমা। কুফা ও বসরার বেশির ভাগ কারী পড়েন মুদখাল, অর্থাৎ সম্মানের সঙ্গে ঢোকানো। মদীনার কারীরা পড়েন মাদখাল, অর্থাৎ সম্মানের প্রবেশ বা সম্মানের জায়গা। তাবারী প্রথমটিকে এগিয়ে রাখেন, আর বাগাভী দুটিই উল্লেখ করেন। তাবারীর ব্যাখ্যায় কারীম মানে ভালো ও সুন্দর, যা সব ক্ষতি আর খুঁত থেকে মুক্ত। সেখানে দুশ্চিন্তা আর দুঃখ তুলে নেওয়া হয়, আর যে ঢোকে তার জীবন ঘোলা করার মতো কিছু থাকে না। সা'দী বলেন, তা কল্যাণে ভরা, আর নামটাও বলে দেন: জান্নাত।"
+          },
+          {
+            "en": "This needs saying plainly. The verse gives no leave for 'small' sins, and it lets no one sort living people into the forgiven and the doomed. It asks for distance. Leave the lying oath, and also the deal that will need one. Pray and fast on time, since that belongs to the condition. When a small wrong happens, ask forgiveness the same day and give back what is not yours, even a twig. And let others' slips pass: 42:37 describes those who avoid the major sins and, when they are angry, forgive.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি 'ছোট' গুনাহের কোনো ছাড়পত্র দেয় না। জীবিত মানুষদের মাফ পাওয়া আর ধ্বংস হওয়া দুই দলে ভাগ করার অধিকারও কাউকে দেয় না। এটি চায় দূরত্ব। তাই মিথ্যা কসম ছাড়ুন, আর যে লেনদেনে মিথ্যা কসম লাগবে সেটাও ছাড়ুন। নামাজ-রোজা সময়মতো আদায় করুন, কারণ সেটা শর্তেরই অংশ। ছোট কোনো অন্যায় হয়ে গেলে সেদিনই ক্ষমা চান, আর যা আপনার নয় তা ফিরিয়ে দিন, একটা ডাল হলেও। অন্যের ভুলও ছেড়ে দিন। ৪২:৩৭ আয়াতে তাদের কথা আছে, যারা বড় গুনাহ থেকে দূরে থাকে, আর রেগে গেলে মাফ করে দেয়।"
+          }
+        ]
+      }
+    ]
+  },
   "4:32": {
     "sections": [
       {

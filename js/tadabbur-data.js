@@ -59953,6 +59953,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer Allah's call with whatever strength a hard day has left you, do it well and for Him alone, and do not wait to feel whole before you obey.",
     "lessonBn": "কঠিন দিনের পর যেটুকু শক্তি বাকি থাকে, তা নিয়েই আল্লাহর ডাকে সাড়া দিন, সুন্দর করে, শুধু তাঁর জন্য। আনুগত্যের জন্য পুরোপুরি সেরে ওঠার অপেক্ষা করবেন না।"
+  },
+  "4:31": {
+    "reflectionEn": "The verse before this one ended at a Fire. This one opens a way through: keep far from the great wrongs you have been forbidden, and Allah Himself will cover the smaller ones and bring you in with honour. It does not ask me to arrive without a stain. It asks me to stay far from what ruins me, and far is more than simply not falling in. Yet the promise is no price list. A small wrong that I choose calmly, and choose again, does not stay small, because the One I am disobeying is not small. So I can stop despairing over every slip, and stop bargaining over every fault. Which great wrong am I standing nearer to than I admit?",
+    "reflectionBn": "আগের আয়াতটা থেমেছিল আগুনের কাছে। এ আয়াত সেখান থেকে বেরোনোর একটা পথ খুলে দেয়। যে বড় অন্যায়গুলো থেকে আপনাকে মানা করা হয়েছে, সেগুলো থেকে দূরে থাকুন। ছোটগুলো আল্লাহ নিজে ঢেকে দেবেন, আর সম্মানের সঙ্গে আপনাকে ভেতরে নেবেন। একটাও দাগ ছাড়া পৌঁছাতে হবে, এমন দাবি এখানে নেই। দাবি হলো, যা আমাকে ধ্বংস করে তা থেকে দূরে থাকা। আর দূরে থাকা মানে শুধু পড়ে না যাওয়া নয়, তার চেয়ে বেশি কিছু। তবে এই ওয়াদা কোনো দরদামের তালিকাও নয়। যে ছোট অন্যায় আমি ঠান্ডা মাথায় বেছে নিই, তারপর আবার বেছে নিই, তা আর ছোট থাকে না। কারণ যাঁর অবাধ্য হচ্ছি, তিনি ছোট নন। তাই প্রতিটি স্খলনে হতাশ হওয়া ছাড়তে পারি, প্রতিটি দোষ নিয়ে দর কষাও ছাড়তে পারি। কোন বড় অন্যায়ের আমি এতটা কাছে দাঁড়িয়ে আছি, যা নিজের কাছেও স্বীকার করি না?",
+    "pointsEn": [
+      "Which serious wrong have I never committed but keep walking close to, and what would real distance look like this week?",
+      "What do I call small only because I have grown used to it?",
+      "Do I ever let my prayers make me comfortable with a wrong I have no plan to leave?",
+      "When I slip, do I turn to Allah with hope, or act as if one fault has cancelled everything?",
+      "Is something slight that belongs to another person still with me, and when will I give it back?"
+    ],
+    "pointsBn": [
+      "কোন গুরুতর অন্যায় আমি কখনো করিনি, অথচ বারবার তার পাশ দিয়ে হাঁটি? এ সপ্তাহে সত্যিকারের দূরত্ব রাখতে হলে কী করতে হবে?",
+      "কোন কাজটাকে আমি ছোট বলি শুধু এ কারণে যে সেটা আমার অভ্যাস হয়ে গেছে?",
+      "যে অন্যায় ছাড়ার কোনো ইচ্ছাই আমার নেই, নামাজ পড়ি বলে কি সেটা নিয়ে নিশ্চিন্ত হয়ে যাই?",
+      "পা পিছলালে আমি কি আশা নিয়ে আল্লাহর দিকে ফিরি, নাকি ভাবি একটা ভুলেই সব শেষ হয়ে গেছে?",
+      "অন্যের সামান্য কোনো জিনিস কি এখনো আমার কাছে রয়ে গেছে? সেটা কবে ফেরত দেব?"
+    ],
+    "lessonEn": "Keep well away from the great wrongs, give every obligation its due, and bring the small slips back to Allah quickly, hoping in His promise and never making it an excuse.",
+    "lessonBn": "বড় গুনাহ থেকে অনেক দূরে থাকুন, প্রতিটি ফরজ ঠিকমতো আদায় করুন, আর ছোট ভুল হলে দেরি না করে আল্লাহর কাছে ফিরুন। তাঁর ওয়াদায় আশা রাখুন, কিন্তু সেটাকে অজুহাত বানাবেন না।"
   }
 };
 
