@@ -60593,6 +60593,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not make obedience wait until the hard thing has gone; set the obstacle beside Allah's promise, and remember that the strong one is whoever Allah helps.",
     "lessonBn": "কঠিন জিনিসটা সরে যাওয়ার অপেক্ষায় আনুগত্যকে ঝুলিয়ে রাখবেন না। বাধাকে আল্লাহর ওয়াদার পাশে রেখে দেখুন, আর মনে রাখুন, শক্তিশালী সে-ই যাকে আল্লাহ সাহায্য করেন।"
+  },
+  "5:1": {
+    "reflectionEn": "Before this surah says a word about food, pilgrimage or game, it asks one thing of those who believe: keep the contracts. The word means things tied, as a rope is tied to a rope, and most of us walk through a day tied to many people. A price agreed, a wage promised, a marriage, a vow made in a hard hour, and beneath them all the pledge of faith. Then comes a gift: the grazing livestock made lawful, with a few limits set around it. The One who asks me to keep my word has also laid out what I may enjoy. So I look at my own knots. Which have I let go slack because nobody was watching?",
+    "reflectionBn": "খাবার, হজ বা শিকার নিয়ে একটি কথাও বলার আগে এই সূরা মুমিনদের কাছে একটি জিনিস চায়: চুক্তিগুলো পূর্ণ করো। শব্দটির মূলে আছে গিঁট, যেমন রশির সঙ্গে রশি বাঁধা হয়। আমাদের দিনটাও তো কত মানুষের সঙ্গে গিঁটে বাঁধা। ঠিক করা দাম, কথা দেওয়া মজুরি, বিয়ে, কঠিন সময়ে করা মানত, আর সবকিছুর নিচে ঈমানের অঙ্গীকার। এরপর আসে উপহার: গৃহপালিত পশু হালাল, চারপাশে অল্প কয়েকটি সীমা। যিনি আমাকে কথা রাখতে বলেন, আমার উপভোগের জিনিসও তিনিই সাজিয়ে দিয়েছেন। তাই নিজের গিঁটগুলোর দিকে তাকাই। কেউ দেখছে না বলে কোনটা আমি ঢিলে হতে দিয়েছি?",
+    "pointsEn": [
+      "Which agreement am I keeping in its wording while quietly emptying it of its meaning?",
+      "Who is still waiting for something I promised, and on what day will I settle it?",
+      "Before I sign or say yes, do I ask whether the terms are ones Allah allows?",
+      "What did I vow to Allah in a hard hour and let drop once ease returned?",
+      "Do I receive what is lawful as a gift, or do I only notice the few things kept from me?"
+    ],
+    "pointsBn": [
+      "কোন চুক্তির ভাষাটা আমি মানছি, অথচ চুপচাপ তার আসল উদ্দেশ্যটাই খালি করে ফেলছি?",
+      "আমার কথা দেওয়া জিনিসের জন্য কে এখনো অপেক্ষা করছে? কোন দিন আমি তা মিটিয়ে দেব?",
+      "সই করার বা হ্যাঁ বলার আগে আমি কি ভেবে দেখি, শর্তগুলো আল্লাহ অনুমোদন করেন কি না?",
+      "কঠিন সময়ে আল্লাহর কাছে কী মানত করেছিলাম, যা সুখ ফিরতেই ছেড়ে দিয়েছি?",
+      "হালাল জিনিস কি আমি উপহার হিসেবে নিই, নাকি শুধু যে কয়েকটি জিনিস মানা, সেগুলোই চোখে পড়ে?"
+    ],
+    "lessonEn": "Keep every rightful agreement whole, with Allah, with people and with yourself, and enjoy what He has allowed inside the limits He set.",
+    "lessonBn": "আল্লাহর সঙ্গে, মানুষের সঙ্গে আর নিজের সঙ্গে করা প্রতিটি বৈধ চুক্তি পুরোপুরি রাখুন, আর তিনি যা হালাল করেছেন তা উপভোগ করুন তাঁর দেওয়া সীমার ভেতরে।"
   }
 };
 

@@ -11,6 +11,166 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "5:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Rulings in One Breath",
+          "bn": "এক নিঃশ্বাসে পাঁচ বিধান"
+        },
+        "p": [
+          {
+            "en": "Surah al-Ma'idah opens with a verse of twenty-three Arabic words. It calls the believers, gives an order, grants a permission, limits it and closes with a statement about Allah. Al-Qurtubi points to how much meaning sits in so few words, and counts five rulings: contracts are to be fulfilled; the livestock are lawful; what is named afterwards is excepted; game is excepted in ihram; and, by implication, hunting is allowed to whoever is not in ihram.",
+            "bn": "সূরা মায়িদার প্রথম আয়াতে আরবি শব্দ তেইশটি। এইটুকুর মধ্যেই মুমিনদের ডাক, একটি আদেশ, একটি অনুমতি, সেই অনুমতির সীমা, আর শেষে আল্লাহ সম্পর্কে একটি ঘোষণা। এত অল্প শব্দে কত অর্থ জমে আছে, কুরতুবী তা দেখান, আর পাঁচটি বিধান গোনেন। চুক্তি পূর্ণ করতে হবে। গৃহপালিত পশু হালাল। পরে যা বলা হবে তা এর বাইরে। ইহরামে থাকা মানুষের জন্য শিকার বাদ। আর ইঙ্গিতে বোঝা যায়, যে ইহরামে নেই তার জন্য শিকার জায়েয।"
+          },
+          {
+            "en": "He also passes on a story from an-Naqqash, without a chain. Al-Kindi's companions asked him to compose something like this Qur'an. He agreed to attempt a part of it and shut himself away for many days. Then he came out and swore that neither he nor anyone could do it. He had opened the mushaf at this surah and found it commanding loyalty, forbidding betrayal, making lawful in general, excepting and then excepting again, and telling of Allah's power and wisdom, all within two lines.",
+            "bn": "নাক্কাশ থেকে তিনি একটি ঘটনাও আনেন, তবে কোনো সনদ ছাড়া। কিন্দীর সঙ্গীরা তাঁকে অনুরোধ করল, এই কুরআনের মতো কিছু রচনা করে দিন। তিনি এর কিছু অংশের মতো লিখতে রাজি হলেন, আর অনেক দিন নিজেকে আড়ালে রাখলেন। তারপর বেরিয়ে এসে কসম করে বললেন, এ কাজ তাঁর সাধ্যে নেই, অন্য কারও সাধ্যেও নেই। মুসহাফ খুলতেই এই সূরা সামনে পড়েছিল। দেখলেন, মাত্র দুই লাইনে কথা রাখার আদেশ, ভাঙার নিষেধ, ব্যাপক এক অনুমতি, ব্যতিক্রমের পর ব্যতিক্রম, আর আল্লাহর ক্ষমতা ও হিকমতের খবর।"
+          },
+          {
+            "en": "The surah is Madinan by agreement, al-Qurtubi says. Ibn Kathir relays the counsel 'A'isha (RA) gave Jubayr ibn Nufayr, in her own words: treat what you find lawful in this surah as lawful, and what you find forbidden in it as forbidden. Ibn Shihab, in al-Qurtubi, says he read the letter the Prophet ﷺ wrote for 'Amr ibn Hazm when sending him to Najran, and this verse stood at its head.",
+            "bn": "কুরতুবী বলেন, সূরাটি সর্বসম্মতভাবে মাদানী। ইবন কাসীর জুবাইর ইবন নুফাইরকে দেওয়া আয়েশা (রাঃ)-এর একটি উপদেশ আনেন। কথাটি তাঁর নিজের: এ সূরায় যা হালাল পাও তা হালাল জেনো, যা হারাম পাও তা হারাম জেনো। কুরতুবীতে ইবন শিহাব বলেন, আমর ইবন হাযমকে নাজরানে পাঠানোর সময় নবী ﷺ যে চিঠি লিখে দিয়েছিলেন তা তিনি পড়েছেন, আর তার শুরুতেই ছিল এই আয়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rope Tied to Rope",
+          "bn": "রশির সঙ্গে রশি বাঁধা"
+        },
+        "p": [
+          {
+            "en": "Before the order comes the call, O you who believe. As-Sa'di says fulfilment is what faith itself requires. Ibn Mas'ud's (RA) advice on listening to this call is told in the article on 2:104. Then awfu bil-'uqud. 'Uqud is the plural of 'aqd, and at-Tabari gives its root sense: joining a thing to something else, as a rope is tied to a rope and pulled tight. So people tie an 'aqd when they bind themselves to an agreement, and he names protection, support, marriage, sale and partnership.",
+            "bn": "আদেশের আগে আসে ডাক: হে মুমিনগণ। সা'দী বলেন, কথা রাখা ঈমানেরই দাবি। এ ডাক কীভাবে শুনতে হয়, সে বিষয়ে ইবন মাসউদ (রাঃ)-এর উপদেশ আছে ২:১০৪ আয়াতের নিবন্ধে। তারপর আওফূ বিল-উকূদ। উকূদ হলো আকদ-এর বহুবচন। তাবারী এর মূল অর্থ বলেন: এক জিনিসকে আরেক জিনিসের সঙ্গে জুড়ে দেওয়া, যেমন রশির সঙ্গে রশি বেঁধে টেনে শক্ত করা হয়। মানুষ যখন কোনো কথায় নিজেকে বেঁধে ফেলে, তখনও তা আকদ। উদাহরণ হিসেবে তিনি বলেন নিরাপত্তা, সাহায্য, বিয়ে, বেচাকেনা আর অংশীদারির কথা।"
+          },
+          {
+            "en": "He and al-Qurtubi both quote the poet al-Hutay'a on a people who, when they tie a pledge to their neighbour, fasten it and then fasten again above it. At-Tabari explains fulfilling as completing a covenant on the permissible terms on which it was tied; as-Sa'di adds that it is neither broken nor cut short. A knot can fail in either way, then. Someone can cut it, or it can be left to work loose until it holds nothing.",
+            "bn": "তিনি ও কুরতুবী দুজনেই কবি হুতাইআর একটি চরণ আনেন। সেখানে এমন এক গোত্রের কথা, যারা প্রতিবেশীর সঙ্গে অঙ্গীকার বাঁধলে একবার কষে বাঁধে, তার উপর আবার কষে। তাবারীর ব্যাখ্যায় অঙ্গীকার পূর্ণ করা মানে, যে বৈধ শর্তে তা বাঁধা হয়েছিল ঠিক সেই শর্তেই শেষ করা। সা'দী যোগ করেন, তা ভাঙাও যাবে না, তাতে কমতিও করা যাবে না। গিঁট তাহলে দুভাবেই নষ্ট হতে পারে। কেউ কেটে দিতে পারে, আবার ঢিলে হতে হতে একসময় তা আর কিছুই ধরে রাখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Contracts Are Meant?",
+          "bn": "কোন চুক্তিগুলোর কথা বলা হচ্ছে?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reports that all the commentators take 'uqud here as 'uhud, pledges. They differ over which. For Qatada they are the alliances of the Jahiliyya, by which people swore to stand together against whoever wronged them. For Ibn 'Abbas (RA) they are what Allah has made lawful and forbidden, made obligatory and limited throughout the Qur'an: so do not betray and do not break. He then points to the stern words of 13:25. Mujahid speaks in the same way of what Allah has bound on His servants.",
+            "bn": "তাবারী জানান, এখানে উকূদ মানে যে উহূদ, অর্থাৎ অঙ্গীকার, তাতে সব মুফাসসির একমত। মতভেদ হলো কোন অঙ্গীকার তা নিয়ে। কাতাদার মতে এগুলো জাহিলিয়াতের মৈত্রীচুক্তি, যাতে মানুষ শপথ করত, কেউ জুলুম করলে তার বিরুদ্ধে একসঙ্গে দাঁড়াবে। ইবন আব্বাস (রাঃ)-এর মতে এগুলো হলো পুরো কুরআনে আল্লাহ যা হালাল ও হারাম করেছেন, যা ফরয করেছেন আর যেসব সীমা টেনেছেন। অতএব বিশ্বাসঘাতকতা কোরো না, ভেঙো না। এরপর তিনি ১৩:২৫ আয়াতের কড়া কথার দিকে ইশারা করেন। মুজাহিদও একইভাবে বলেন, আল্লাহ বান্দাদের উপর যা বেঁধে দিয়েছেন।"
+          },
+          {
+            "en": "Others read them as the agreements people make among themselves and the ties a person puts on himself. Ibn Zayd, and Zayd ibn Aslam in at-Tabari, count five: marriage, partnership, oath, covenant and alliance. Ibn Kathir's list from Zayd has six, with the covenant of Allah at its head and sale included. Ibn Jurayj hears an order to the People of the Book to act on what had come to them. That speaks of a pledge once taken; it licenses nothing against any living person or community.",
+            "bn": "অন্যরা বলেন, এগুলো মানুষের নিজেদের মধ্যে করা চুক্তি, আর সেই বাঁধন যা মানুষ নিজের উপর নিজে চাপায়। ইবন যায়দ, আর তাবারীর বর্ণনায় যায়দ ইবন আসলাম, পাঁচটি গোনেন: বিয়ে, অংশীদারি, কসম, অঙ্গীকার ও মৈত্রী। ইবন কাসীর যায়দ থেকে যে তালিকা আনেন তাতে ছয়টি, তার মধ্যে বেচাকেনা আছে, আর সবার আগে আল্লাহর অঙ্গীকার। ইবন জুরাইজের মতে এটি আহলে কিতাবকে আদেশ, তাদের কাছে যা এসেছে সে অনুযায়ী আমল করার। তাঁর ব্যাখ্যা অতীতে নেওয়া এক অঙ্গীকারের কথা বলে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে তা কোনো কিছুর অনুমতি দেয় না।"
+          },
+          {
+            "en": "At-Tabari prefers Ibn 'Abbas, because the verse goes straight on to what is lawful and forbidden. Yet he will not shut the rest out: the order covers every contract Allah has permitted, and nothing may be taken out of it without proof. Al-Qurtubi also calls the general reading sound. Ma'arif al-Qur'an sees no real conflict, and follows ar-Raghib in sorting contracts into three kinds: between people and their Creator, between a person and himself, such as a vow, and between people.",
+            "bn": "তাবারী ইবন আব্বাসের মতকে এগিয়ে রাখেন, কারণ আয়াতটি এর পরপরই হালাল-হারামের কথায় যায়। তবু বাকিদের তিনি বাদ দেন না। আল্লাহ যত চুক্তির অনুমতি দিয়েছেন, এ আদেশ তার সবগুলোর জন্য, দলিল ছাড়া কোনোটিকে বাইরে রাখা যাবে না। কুরতুবীও ব্যাপক অর্থটিকেই সঠিক বলেন। মাআরিফুল কুরআন মতগুলোর মধ্যে আসল কোনো বিরোধ দেখে না। রাগিবের অনুসরণে সে চুক্তিকে তিনটি ভাগে সাজায়: স্রষ্টার সঙ্গে মানুষের চুক্তি, নিজের সঙ্গে নিজের চুক্তি, যেমন মানত, আর মানুষে মানুষে চুক্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ties in Every Direction",
+          "bn": "চারদিকে ছড়ানো বন্ধন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di walks outward through the ties this command reaches. With his Lord, a servant is bound to worship and to giving it its full due. With the Messenger ﷺ, to obey and follow him. With parents and relatives, to be good to them and never cut them off. With friends, to keep the rights of friendship in wealth and poverty, in ease and hardship. With people at large come sales, hire and gifts. He adds the brotherhood of 49:10: helping each other to what is right.",
+            "bn": "এ আদেশ কত দিকে পৌঁছায়, সা'দী ভেতর থেকে বাইরের দিকে হেঁটে তা দেখান। রবের সঙ্গে বান্দার বন্ধন হলো ইবাদত, আর সেই ইবাদতের পুরো হক আদায়। রাসূল ﷺ-এর সঙ্গে বন্ধন আনুগত্য ও অনুসরণের। মা-বাবা ও আত্মীয়দের সঙ্গে সদাচরণের, সম্পর্ক না কাটার। বন্ধুদের সঙ্গে বন্ধুত্বের হক রাখার, সচ্ছলতায় ও অভাবে, সুখে ও কষ্টে। আর সব মানুষের সঙ্গে আছে বেচাকেনা, ভাড়া, দান-উপহার। এর সঙ্গে তিনি যোগ করেন ৪৯:১০ আয়াতের ভ্রাতৃত্ব: হকের কাজে একে অন্যকে সাহায্য করা।"
+          },
+          {
+            "en": "Al-Qurtubi passes on a similar list from al-Hasan. It runs from buying, renting and marriage to sharecropping and settling a dispute, so long as nothing in it steps outside the Shari'ah. Beside these stands what a person binds on himself for Allah: hajj, fasting, i'tikaf, night prayer, a vow. Read together, the lists take the verse beyond paperwork. The tenant's rent and the worshipper's vow answer to the same short command.",
+            "bn": "হাসান বসরী থেকে কুরতুবী প্রায় এমনই এক তালিকা আনেন। তাতে কেনাবেচা, ভাড়া ও বিয়ে আছে, আছে বর্গাচাষ আর বিবাদের আপস, যতক্ষণ তার কিছুই শরীয়তের বাইরে না যায়। পাশাপাশি আছে আল্লাহর জন্য মানুষ নিজের উপর যা বেঁধে নেয়: হজ, রোযা, ইতিকাফ, রাতের সালাত, মানত। তালিকাগুলো একসঙ্গে পড়লে আয়াতটি আর শুধু কাগজপত্রের বিষয় থাকে না। ভাড়াটিয়ার ভাড়া আর ইবাদতকারীর মানত, দুটোই একই ছোট্ট আদেশের সামনে জবাবদিহি করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hundred Conditions, One Limit",
+          "bn": "একশো শর্ত, সীমা একটাই"
+        },
+        "p": [
+          {
+            "en": "Does every agreement bind, whatever it says? Al-Qurtubi answers that the contract to be honoured is the kind that agrees with the Book of Allah, meaning His religion. Whatever goes against it is turned back, by the hadith discussed at 24:63. The Muyassar sets the same limit on trusts, sales and the rest: nothing against the Qur'an or the Sunnah. Al-Qurtubi also cites words the Prophet ﷺ spoke over the freeing of a woman named Barira (RA).",
+            "bn": "চুক্তিতে যা-ই লেখা থাক, সবই কি মানতে হবে? কুরতুবীর জবাব, সেই চুক্তিই রাখতে হবে যা আল্লাহর কিতাবের, অর্থাৎ তাঁর দ্বীনের সঙ্গে মেলে। এর বিরুদ্ধে যা যায় তা ফিরিয়ে দেওয়া হবে। এর পক্ষে তিনি যে হাদীস আনেন, তার আলোচনা আছে ২৪:৬৩ আয়াতে। মুয়াসসারও বলে, আমানত, বেচাকেনা ও অন্য সব চুক্তি রাখতে হবে, যতক্ষণ তা কুরআন-সুন্নাহর বিরোধী না হয়। এই সীমা বোঝাতে কুরতুবী নবী ﷺ-এর আরেকটি কথা আনেন, যা তিনি বলেছিলেন বারীরা (রাঃ) নামের এক নারীর মুক্তি প্রসঙ্গে।"
+          },
+          {
+            "en": "Sahih al-Bukhari (2155) records them from 'A'isha (RA): “Narrated `Aisha: Allah's Messenger (ﷺ) came to me and I told him about the slave-girl (Barirah) Allah's Messenger (ﷺ) said, \"Buy and manumit her, for the Wala is for the one who manumits.\" In the evening the Prophet (ﷺ) got up and glorified Allah as He deserved and then said, \"Why do some people impose conditions which are not present in Allah's Book (Laws)? Whoever imposes such a condition as is not in Allah's Laws, then that condition is invalid even if he imposes one hundred conditions, for Allah's conditions are more binding and reliable.\"”",
+            "bn": "কথাটি আছে সহীহ বুখারীর একটি বর্ণনায় (২১৫৫): “আয়েশা (রাঃ) বলেন, আল্লাহর রাসূল ﷺ আমার কাছে এলেন, আমি তাঁকে (বারীরার) কথাটি জানালাম। আল্লাহর রাসূল ﷺ বললেন, \"তাকে কিনে নিয়ে মুক্ত করে দাও, কারণ ওয়ালা তারই, যে মুক্ত করে।\" সন্ধ্যায় নবী ﷺ দাঁড়িয়ে আল্লাহর যথাযোগ্য প্রশংসা করলেন, তারপর বললেন, \"কিছু লোকের কী হলো, তারা এমন শর্ত দেয় যা আল্লাহর কিতাবে নেই? আল্লাহর কিতাবে নেই এমন শর্ত যে দেয়, তার শর্ত বাতিল, একশোটি শর্ত দিলেও। আল্লাহর শর্তই বেশি মানার যোগ্য, বেশি মজবুত।\"” (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The wala' is the bond that a freeing leaves between the freed person and whoever freed them; on 4:7, Ibn Kathir sets it beside kinship and marriage among the ties through which people inherit. In another route (2168), Barira's owners would not accept 'A'isha's offer to pay unless that tie stayed with them. The hadith settles that case; it is not the occasion of this verse. At-Tirmidhi records another (1352), which he grades hasan sahih: its gist is that Muslims are held to their conditions, except a condition that forbids the lawful or permits the forbidden. A buyer's right to withdraw is discussed at 4:29 and 4:30.",
+            "bn": "ওয়ালা হলো মুক্তি থেকে জন্ম নেওয়া সেই বন্ধন, যা মুক্ত মানুষ আর তার মুক্তিদাতার মধ্যে থেকে যায়। ৪:৭ আয়াতে ইবন কাসীর একে আত্মীয়তা ও বিয়ের পাশে রাখেন, যেসব বন্ধনের সূত্রে মানুষ উত্তরাধিকার পায়। আরেক সূত্রে (২১৬৮) আছে, আয়েশা (রাঃ) দাম দিতে চাইলেও বারীরার মালিকেরা রাজি হয়নি, যদি না সেই সম্পর্ক তাদের হাতেই থাকে। হাদীসটি সেই ঘটনার ফয়সালা, এ আয়াত নাযিলের কারণ নয়। তিরমিযী আরেকটি হাদীস আনেন (১৩৫২), যাকে তিনি হাসান সহীহ বলেছেন। তার সারকথা, মুসলমানেরা নিজেদের মেনে নেওয়া শর্তে বাঁধা, তবে যে শর্ত হালালকে হারাম বা হারামকে হালাল করে তা বাদে। ক্রেতা কেনা থেকে সরে আসতে পারে কি না, সে আলোচনা আছে ৪:২৯ ও ৪:৩০ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pact Sworn for the Wronged",
+          "bn": "মজলুমের পাশে দাঁড়ানোর শপথ"
+        },
+        "p": [
+          {
+            "en": "From Ibn Ishaq, al-Qurtubi then tells of a pact older than Islam. Clans of Quraysh met in the house of 'Abdullah ibn Jud'an and swore that whenever they found someone wronged in Makkah, from its own people or from outside, they would stand with him until what was taken from him came back. Quraysh named it Hilf al-Fudul. Al-Qurtubi also relays words of the Prophet ﷺ about it, with no grading, so they are only mentioned here.",
+            "bn": "এরপর কুরতুবী ইবন ইসহাক থেকে এমন এক চুক্তির কথা আনেন, যা ইসলামের আগের। কুরাইশের কয়েকটি গোত্র আবদুল্লাহ ইবন জুদআনের ঘরে জড়ো হয়ে শপথ করল: মক্কায় কাউকে মজলুম পেলে, সে শহরের লোক হোক বা বাইরের, তারা তার পাশে দাঁড়াবে, যতক্ষণ না তার কেড়ে নেওয়া হক ফিরে আসে। কুরাইশ এর নাম দিল হিলফুল ফুযূল। কুরতুবী এ চুক্তি নিয়ে নবী ﷺ-এর কিছু কথাও আনেন। তার সঙ্গে কোনো মান উল্লেখ নেই, তাই এখানে শুধু জানিয়ে রাখা হলো।"
+          },
+          {
+            "en": "This pact, he says, is what is meant in a hadith Muslim records (2530) from Jubayr ibn Mut'im (RA). Its gist is that there is no alliance in Islam, while whatever alliance was made before it Islam only made firmer. Al-Qurtubi gives the reason: the pact agreed with a law that commands justice for the wronged. Pacts sworn for oppression and raiding, he adds, Islam tore down. An old promise, then, is not void because it is old, nor sound because it is old.",
+            "bn": "তিনি বলেন, মুসলিমে (২৫৩০) জুবাইর ইবন মুতইম (রাঃ) থেকে যে হাদীস আছে, তাতে এই চুক্তিই উদ্দেশ্য। হাদীসটির সারকথা: ইসলামে মৈত্রীচুক্তি নেই, তবে আগের যুগে যে চুক্তি হয়েছিল ইসলাম তাকে আরও মজবুতই করেছে। কারণটাও কুরতুবী বলেন। এ চুক্তি শরীয়তের সঙ্গে মেলে, কারণ শরীয়ত মজলুমের হক আদায় করে দিতে বলে। আর জুলুম ও লুটতরাজের জন্য করা চুক্তিগুলো ইসলাম ভেঙে দিয়েছে। তাই পুরোনো বলেই কোনো কথা বাতিল হয় না, আবার পুরোনো বলেই তা সঠিকও হয়ে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Livestock, Unborn and Grown",
+          "bn": "গর্ভের বাচ্চা থেকে পালের পশু"
+        },
+        "p": [
+          {
+            "en": "Uhillat lakum bahimatu l-an'am. After the demand comes a gift; as-Sa'di reads lakum as for your sake, out of mercy to you. Al-Hasan names camels, cattle, sheep and goats, and Qatada and as-Suddi say all the livestock. Al-Kalbi, in al-Baghawi, takes the phrase as the wild kinds, gazelles and wild cattle. Ibn 'Umar and Ibn 'Abbas (RA) use it of the unborn young found in a slaughtered mother. Al-Qurtubi finds that remote, since the verse goes on to make an exception, and among the unborn there is nothing to except.",
+            "bn": "উহিল্লাত লাকুম বাহীমাতুল আনআম। দাবির পরেই আসে উপহার। সা'দী লাকুম শব্দের অর্থ করেন: তোমাদের জন্যই, তোমাদের প্রতি রহমত হিসেবে। হাসান বসরী বলেন উট, গরু ও ছাগল-ভেড়ার কথা, কাতাদা ও সুদ্দী বলেন সব গৃহপালিত পশু। বাগাভীতে কালবীর মত, এগুলো বন্য পশু, যেমন হরিণ ও বুনো গরু। ইবন উমর ও ইবন আব্বাস (রাঃ) কথাটি বলেন যবেহ করা মায়ের পেটে পাওয়া বাচ্চা সম্পর্কে। কুরতুবীর কাছে এ অর্থ দূরের মনে হয়। কারণ আয়াত এরপর ব্যতিক্রমের কথা বলে, অথচ গর্ভের বাচ্চার মধ্যে বাদ দেওয়ার মতো কিছু নেই।"
+          },
+          {
+            "en": "At-Tabari settles on the widest sense, all of the livestock, unborn, young and grown, because Allah singled out no part of it. On the unborn young at-Tirmidhi records a hadith (1476) that he grades hasan sahih, and al-Baghawi notes that jurists differed; the question is theirs. Al-Baghawi and al-Qurtubi also hear an answer to the Arabs of the Jahiliyya, who had placed some of their animals off limits by customs that 5:103 names. What Allah gave, custom had no right to lock away.",
+            "bn": "তাবারী সবচেয়ে ব্যাপক অর্থটিই নেন: সব গৃহপালিত পশু, গর্ভের বাচ্চা, ছোট ও বড়। কারণ আল্লাহ এর কোনো অংশকে আলাদা করেননি। গর্ভের বাচ্চা নিয়ে তিরমিযী একটি হাদীস আনেন (১৪৭৬), যাকে তিনি হাসান সহীহ বলেছেন। বাগাভী জানান, ফকীহদের মধ্যে এতে মতভেদ আছে, আর প্রশ্নটি তাঁদেরই। বাগাভী ও কুরতুবী এখানে জাহিলি যুগের আরবদের একটি জবাবও শোনেন। তারা নিজেদের কিছু পশুকে প্রথার জোরে নিষিদ্ধ করে রেখেছিল, ৫:১০৩ আয়াতে সেগুলোর নাম আছে। আল্লাহ যা দিয়েছেন, তা তালাবন্ধ করার অধিকার প্রথার ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A List Still to Come",
+          "bn": "তালিকা আসবে পরে"
+        },
+        "p": [
+          {
+            "en": "Illa ma yutla 'alaykum: except what is recited to you. Mujahid, Qatada and as-Suddi point to carrion and what is forbidden alongside it. Ad-Dahhak, and one report from Ibn 'Abbas, say pork. At-Tabari prefers the first view: an exception fits best when it comes out of the thing just mentioned, and the pig was never among the livestock. The list is in 5:3, and its article goes through it. Al-Qurtubi allows two senses, what is recited to you now or what will be recited later. If later, the first listeners heard that a limit was coming before they heard what it was.",
+            "bn": "ইল্লা মা ইউতলা আলাইকুম: তবে যা তোমাদের পড়ে শোনানো হবে তা বাদে। মুজাহিদ, কাতাদা ও সুদ্দী বলেন, এটি মৃত পশু আর তার সঙ্গে হারাম করা জিনিস। দাহহাক, আর ইবন আব্বাস থেকে একটি বর্ণনা, বলে শূকরের কথা। তাবারী প্রথম মতটি নেন। তাঁর যুক্তি, একটু আগে যার কথা বলা হলো, ব্যতিক্রম তার ভেতর থেকে হলেই সবচেয়ে মানায়, অথচ শূকর গৃহপালিত আনআমের মধ্যে ছিলই না। তালিকাটি আছে ৫:৩ আয়াতে, তার নিবন্ধে ধরে ধরে আলোচনা আছে। কুরতুবী দুটি অর্থের জায়গা রাখেন: এখন যা শোনানো হচ্ছে, অথবা পরে যা শোনানো হবে। পরের কথা হলে, প্রথম শ্রোতারা আগে জানলেন যে একটি সীমা আসছে, সীমাটা কী তা জানলেন পরে।"
+          },
+          {
+            "en": "Then the second limit: not treating game as lawful while you are in ihram. Al-Qurtubi puts it simply. Game is lawful outside ihram and not within it; what is not game is lawful in both states. At-Tabari joins the clause to the opening order, so that leaving game alone is part of keeping the contract, and adds that the livestock leave the pilgrim room enough to do without it. As-Sa'di calls the ban honour shown to ihram. Its release is in 5:2, and the penalty in 5:95.",
+            "bn": "তারপর দ্বিতীয় সীমা: ইহরামে থাকা অবস্থায় শিকারকে হালাল মনে না করা। কুরতুবী সোজা করে বলেন। যা শিকারের পশু, তা ইহরামের বাইরে হালাল, ভেতরে নয়। আর যা শিকারের পশু নয়, তা দুই অবস্থাতেই হালাল। তাবারী এ অংশকে শুরুর আদেশের সঙ্গে জুড়ে দেন। ফলে শিকার থেকে হাত গুটিয়ে রাখাও চুক্তি রাখারই অংশ। তিনি বলেন, গৃহপালিত পশুতেই হাজীর জন্য যথেষ্ট প্রশস্ততা আছে, শিকারের দরকার পড়ে না। সা'দী এ নিষেধকে বলেন ইহরামের প্রতি সম্মান। নিষেধ ওঠার কথা আছে ৫:২ আয়াতে, আর ভাঙলে কী করতে হবে তা ৫:৯৫ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Decree Above Our Customs",
+          "bn": "আমাদের প্রথার উপরে যাঁর হুকুম"
+        },
+        "p": [
+          {
+            "en": "Inna Allaha yahkumu ma yurid: Allah decrees what He wills. Al-Qurtubi says the words strengthen rulings that ran against what the Arabs were used to, for the Owner of all things legislates as He wills. At-Tabari draws the consequence: He makes lawful and forbids as He wills, so keep what He has bound on you. As-Sa'di shows the wisdom in that will. Contracts are commanded for your good, livestock allowed out of mercy, carrion forbidden to protect you. The Muyassar adds His justice to His wisdom.",
+            "bn": "ইন্নাল্লাহা ইয়াহকুমু মা ইউরীদ: আল্লাহ যা চান, সেই হুকুমই দেন। কুরতুবী বলেন, আরবেরা যে নিয়মে অভ্যস্ত ছিল, এ বিধানগুলো তার উল্টো, আর এ বাক্য সেগুলোকে জোর দেয়। কারণ সবকিছুর মালিক যেমন চান তেমনই বিধান দেন। তাবারী এর ফলটা বলেন: তিনি যা চান হালাল করেন, যা চান হারাম করেন, অতএব তোমাদের উপর যা বেঁধে দিয়েছেন তা রাখো। সা'দী সেই চাওয়ার ভেতরের হিকমত দেখান। চুক্তি রাখার আদেশ তোমাদেরই কল্যাণে, পশু হালাল করা রহমত থেকে, মৃত পশু হারাম করা তোমাদের বাঁচাতে। মুয়াসসার হিকমতের সঙ্গে তাঁর ইনসাফের কথাও বলে।"
+          },
+          {
+            "en": "I can begin with small knots: a debt I said I would clear by Friday, a fee I agreed to and then trimmed, a visit promised to my mother, a vow made in a hospital corridor and forgotten at home. Before my next yes, I can ask whether Allah allows its terms. After it, I can finish on the terms I gave, even where nobody could prove I gave them. O Allah, help us keep whole what we have tied, with You and with Your servants.",
+            "bn": "শুরুটা ছোট গিঁট দিয়ে হতে পারে। যে ধার শুক্রবারের মধ্যে শোধ করব বলেছিলাম। যে পারিশ্রমিকে রাজি হয়ে পরে কেটে কম দিয়েছি। মাকে দেখতে যাওয়ার যে কথা দিয়েছিলাম। হাসপাতালের করিডোরে যে মানত করে বাড়ি ফিরে ভুলে গেছি। পরের বার হ্যাঁ বলার আগে ভেবে নিতে পারি, শর্তগুলো আল্লাহ অনুমোদন করেন কি না। আর হ্যাঁ বলার পর যে শর্তে রাজি হয়েছি সে শর্তেই শেষ করতে পারি, কথাটা যে দিয়েছিলাম তা কেউ প্রমাণ করতে না পারলেও। হে আল্লাহ, আপনার সঙ্গে আর আপনার বান্দাদের সঙ্গে যা বেঁধেছি, তা পুরো রাখতে আমাদের সাহায্য করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "5:2": {
     "sections": [
       {
