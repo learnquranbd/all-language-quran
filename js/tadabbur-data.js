@@ -62093,6 +62093,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take people by what they show, leave what they hide to Allah, and search the only heart you were given to search: your own.",
     "lessonBn": "মানুষকে বিচার করুন সে যা প্রকাশ করে তা দিয়ে, যা লুকায় তা আল্লাহর উপর ছেড়ে দিন, আর খুঁজে দেখুন শুধু সেই অন্তরটি, যা খোঁজার ভার আপনার: নিজের অন্তর।"
+  },
+  "12:49": {
+    "reflectionEn": "The king had asked about cows and ears of grain, and the dream spoke in sevens. Yusuf (AS) explained the good years and the hard ones, and he could have stopped there. He went on: after that will come a year when the people are given rain and when they press their fruit. However he came to know it, the knowledge was Allah's gift, and he added hope. The hard years did not become shorter or milder. They were simply not the end. And he said this from a prison, with his own door still shut. I think of the lean stretch I am in, and of those who bring me their worries. Do they hear from me only the seven hard years, or the rain after them too?",
+    "reflectionBn": "রাজা জানতে চেয়েছিলেন গাভী আর শস্যের শিষের কথা। স্বপ্নটা কথা বলেছিল সাতের হিসাবে। ইউসুফ (আঃ) ভালো বছরগুলোর কথা বললেন, কঠিন বছরগুলোর কথাও বললেন। সেখানেই থেমে যেতে পারতেন। তিনি থামলেন না। বললেন, এরপর আসবে এমন এক বছর, যখন মানুষ বৃষ্টি পাবে আর ফল নিংড়ে রস বের করবে। যেভাবেই তিনি জেনে থাকুন, সে জ্ঞান আল্লাহর দান, আর তিনি যা যোগ করলেন তার নাম আশা। তাতে কঠিন বছরগুলো কমেনি, সহজও হয়নি। শুধু জানা গেল, সেগুলোই শেষ নয়। কথাটা তিনি বলেছিলেন কারাগার থেকে, নিজের দরজা তখনো বন্ধ। আমি ভাবি আমার নিজের টানাটানির দিনগুলোর কথা, আর তাদের কথা যারা দুশ্চিন্তা নিয়ে আমার কাছে আসে। তারা কি আমার মুখে শুধু সাতটি কঠিন বছরের কথাই শোনে, নাকি তার পরের বৃষ্টির কথাও?",
+    "pointsEn": [
+      "Which hard stretch am I treating as the end of the count, when it may only be the middle?",
+      "When someone asks me for help, do I stop at the exact question, or look for the true good thing they did not know to ask about?",
+      "Do I hide the hard part to be kind, or tell it fully and then tell the hope as well?",
+      "When ordinary comforts come back after a shortage, do I notice Who sent them back?",
+      "Whom could I bring honest good news to this week, even while my own door is still closed?"
+    ],
+    "pointsBn": [
+      "কোন কঠিন সময়টাকে আমি হিসাবের শেষ বলে ধরে নিয়েছি, অথচ হতে পারে সেটা মাঝপথ মাত্র?",
+      "কেউ সাহায্য চাইলে আমি কি ঠিক প্রশ্নটুকুর জবাব দিয়েই থেমে যাই, নাকি এমন কোনো সত্যিকারের ভালো কথাও খুঁজি, যা জিজ্ঞেস করার কথা তার মাথায় আসেনি?",
+      "মন রাখতে গিয়ে আমি কি কঠিন কথাটা চেপে যাই, নাকি পুরোটা বলে তারপর আশার কথাটাও বলি?",
+      "অভাবের পর যখন সাধারণ স্বস্তিগুলো ফিরে আসে, আমি কি খেয়াল করি কে সেগুলো ফিরিয়ে দিলেন?",
+      "আমার নিজের দরজা এখনো বন্ধ থাকলেও, এ সপ্তাহে কাকে আমি একটা সত্যিকারের সুসংবাদ দিতে পারি?"
+    ],
+    "lessonEn": "Tell the hard truth in full, but do not stop there: hardship has an end that Allah knows, and you can carry honest hope to others while still waiting for your own relief.",
+    "lessonBn": "কঠিন সত্যটা পুরো বলুন, তবে সেখানেই থামবেন না। কষ্টের শেষ আছে, তার সময় আল্লাহ জানেন। নিজের স্বস্তির অপেক্ষায় থেকেও আপনি অন্যের কাছে সত্যিকারের আশার কথা পৌঁছে দিতে পারেন।"
   }
 };
 

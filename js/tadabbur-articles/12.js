@@ -3967,6 +3967,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:49": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Year the Dream Lacked",
+          "bn": "স্বপ্নে যে বছরটি ছিল না"
+        },
+        "p": [
+          {
+            "en": "Thumma ya'ti min ba'di dhalika 'amun: then, after that, will come a year. Yusuf (AS) is still answering the question carried to his cell. He has told them to sow for seven years and leave the harvest in its ears (12:47), and he has warned of seven hard years that will eat what was stored (12:48). The first five words of that warning now return unchanged, but what they bring is different: a year in which the people are given rain and in which they press.",
+            "bn": "ছুম্মা ইয়া'তী মিন বা'দি যালিকা 'আমুন: তারপর এর পরে আসবে একটি বছর। কারাগারে বয়ে আনা প্রশ্নের জবাব ইউসুফ (আঃ) তখনো দিয়ে চলেছেন। তিনি বলেছেন সাত বছর চাষ করতে, ফসল শিষের ভেতরেই রেখে দিতে (১২:৪৭)। সাবধান করেছেন সাতটি কঠিন বছরের কথা বলে, যেগুলো জমানো সব খেয়ে ফেলবে (১২:৪৮)। সেই সাবধানবাণীর প্রথম পাঁচটি শব্দ এবার হুবহু ফিরে আসে, কিন্তু খবরটা অন্য রকম: এমন এক বছর, যখন মানুষ বৃষ্টি পাবে আর ফল নিংড়াবে।"
+          },
+          {
+            "en": "Set this beside the dream and something stands out. The king had seen seven fat cows and seven lean ones, seven green ears of grain and others that were dry (12:43). The dream spoke in sevens, and no cow or ear in it stood for a year beyond them. At-Tabari says so at once: this is news from Yusuf (AS) to the people about something that was not in their king's dream. Al-Qurtubi opens his comment in nearly the same words, and as-Sa'di remarks that this fertile year is not stated openly in the dream.",
+            "bn": "স্বপ্নের পাশে রাখলে একটা ব্যাপার চোখে পড়ে। রাজা দেখেছিলেন সাতটি মোটা গাভী আর সাতটি শীর্ণ গাভী, সাতটি সবুজ শিষ আর কিছু শুকনো শিষ (১২:৪৩)। স্বপ্নটা কথা বলেছিল সাতের হিসাবে। তার বাইরের কোনো বছরের জন্য আলাদা কোনো গাভী বা শিষ সেখানে ছিল না। তাবারী শুরুতেই কথাটা বলেন: এ হলো লোকদের কাছে ইউসুফ (আঃ)-এর দেওয়া এমন খবর, যা তাদের রাজার স্বপ্নে ছিল না। কুরতুবীও প্রায় একই ভাষায় তাঁর আলোচনা শুরু করেন। আর সা'দী বলেন, এই উর্বর বছরের কথা স্বপ্নে খোলাখুলি আসেনি।"
+          },
+          {
+            "en": "So the count runs seven, seven, and then one. The cows and the ears account for fourteen years, and the question put to him asked for no more than their meaning. He could have stopped at the end of 12:48 and left nothing in the dream unexplained. The fifteenth year is over and above what was asked. That leaves a question the verse does not answer in words, and the commentators take it up: how did he know?",
+            "bn": "হিসাবটা তাহলে দাঁড়ায় এমন: সাতটি বছর, আবার সাতটি, তারপর একটি। গাভী আর শিষে চৌদ্দ বছরের হিসাব মেলে, আর তাঁর কাছে জানতে চাওয়া হয়েছিল সেগুলোরই অর্থ। ১২:৪৮ আয়াতের শেষে থেমে গেলেও স্বপ্নের কিছুই অব্যাখ্যাত থাকত না। পনেরো নম্বর বছরটি প্রশ্নের চেয়ে বাড়তি। এখানে একটা প্রশ্ন থেকে যায়, আয়াত যার জবাব মুখে বলে দেয় না, আর তাফসীরকারেরা তা নিয়ে কথা বলেছেন: তিনি জানলেন কীভাবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Given, or Read From Seven",
+          "bn": "জানানো হলো, নাকি সাত থেকে বোঝা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's answer is that it came from the knowledge of the unseen which Allah gave him, as a pointer to his prophethood and a proof of his truthfulness. Al-Qurtubi also calls it knowledge of the unseen that Allah gave him. The end of that phrase carries its own limit: he knew because he had been given it. Yusuf (AS) had said as much about himself to his two companions in the prison, before he told them what their dreams meant: that is part of what my Lord has taught me (12:37).",
+            "bn": "তাবারীর জবাব, এ ছিল গায়েবের সেই জ্ঞান, যা আল্লাহ তাঁকে দিয়েছিলেন। তাঁর নবুওয়তের ইশারা হিসেবে, তাঁর সত্যবাদিতার দলিল হিসেবে। কুরতুবীও একে বলেন আল্লাহর দেওয়া গায়েবের জ্ঞান। সীমাটা কথার ভেতরেই আছে: তিনি জানতেন, কারণ তাঁকে জানানো হয়েছিল। কারাগারের দুই সঙ্গীকে স্বপ্নের অর্থ বলার আগে ইউসুফ (আঃ) নিজের সম্পর্কে এ কথাই বলেছিলেন: এ আমার রব আমাকে যা শিখিয়েছেন তারই অংশ (১২:৩৭)।"
+          },
+          {
+            "en": "The early reports point the same way. Qatada says that Allah then added for him the knowledge of a year they had not asked him about; in the wording al-Qurtubi gives, this was to show his merit and to make known his standing in knowledge. Ibn Abbas, through Ibn Jurayj, says that he told them of a thing they had not asked him about, and Allah had taught it to him.",
+            "bn": "পূর্বসূরিদের বর্ণনাও একই দিকে যায়। কাতাদা বলেন, আল্লাহ এরপর তাঁকে বাড়তি এমন এক বছরের জ্ঞান দিলেন, যার কথা তারা জিজ্ঞেসই করেনি। কুরতুবীর আনা ভাষ্যে এর কারণও আছে: তাঁর মর্যাদা প্রকাশ করা, জ্ঞানে তাঁর স্থান জানিয়ে দেওয়া। ইবন জুরাইজের সূত্রে ইবন আব্বাস বলেন, তিনি তাদের এমন কিছু জানালেন যা তারা জিজ্ঞেস করেনি, আর আল্লাহ তাঁকে তা শিখিয়েছিলেন।"
+          },
+          {
+            "en": "As-Sa'di looks at the number in the dream, and he puts his explanation forward with a perhaps. Yusuf (AS) may have understood it from the severe years being fixed at seven. If they are seven, the year after them must bring their severity to an end; and a drought that has gone on for seven years in a row, he says, is not ended except by a very fertile year. Otherwise there would have been no use in setting the number. On this account the good year was already folded inside the dream.",
+            "bn": "সা'দী তাকান স্বপ্নের সংখ্যাটার দিকে, আর ব্যাখ্যাটা দেন 'সম্ভবত' বলে। হতে পারে, কঠিন বছরের সংখ্যা সাতে বেঁধে দেওয়া থেকেই ইউসুফ (আঃ) ব্যাপারটা বুঝেছিলেন। কঠিন বছর যদি সাতটিই হয়, তাহলে পরের বছরে সেই কষ্ট কেটে যাওয়ার কথা। আর টানা সাত বছরের খরা, তিনি বলেন, খুব উর্বর একটা বছর ছাড়া কাটে না। তা না হলে সংখ্যা বেঁধে দেওয়ার কোনো ফায়দা থাকত না। এ ব্যাখ্যায় ভালো বছরটি স্বপ্নের ভাঁজেই লুকিয়ে ছিল।"
+          },
+          {
+            "en": "These are two different accounts. In one the year is given to him from outside the dream; in the other he draws it from the dream's own measure. As-Sa'di does not argue against the first, and this reflection does not choose between them. Either way, the king was told more than he knew he had seen. His council had called the dream a muddle and said they had no knowledge of such things (12:44). The man in the prison gave its meaning in full, and then a year besides.",
+            "bn": "ব্যাখ্যা দুটি আলাদা। একটিতে বছরটির খবর আসে স্বপ্নের বাইরে থেকে, তাঁকে তা জানানো হয়। অন্যটিতে তিনি তা বের করেন স্বপ্নের নিজের হিসাব থেকে। সা'দী প্রথম মতটির বিরুদ্ধে কিছু বলেন না, আর এ লেখাও দুটির কোনোটি বেছে নিচ্ছে না। যেভাবেই হোক, রাজা যতটুকু দেখেছেন বলে জানতেন, তার চেয়ে বেশি তাঁকে জানানো হলো। সভাসদেরা স্বপ্নটাকে এলোমেলো বলে সরিয়ে দিয়েছিল, বলেছিল এসবের জ্ঞান তাদের নেই (১২:৪৪)। আর কারাগারের মানুষটি তার পুরো অর্থ বললেন, সঙ্গে আরও একটি বছর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yughathu, Between Two Roots",
+          "bn": "ইউগাসু: দুই ধাতুর মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Fihi yughathu an-nas: in it the people yughathu. At-Tabari explains the verb by rain, and records the same gloss from Ibn Abbas, Mujahid, Qatada and ad-Dahhak. Al-Baghawi puts it first as well: they are given rain, from ghayth, which is rain. As-Sa'di describes how that would look after a long drought. Rains and streams become plentiful in that year, the crops multiply, and they come to more than the people need for food.",
+            "bn": "ফীহি ইউগাসুন নাস: সে বছর মানুষ ইউগাসু হবে। তাবারী ক্রিয়াটির ব্যাখ্যা করেন বৃষ্টি দিয়ে, আর একই ব্যাখ্যা বর্ণনা করেন ইবন আব্বাস, মুজাহিদ, কাতাদা ও দাহহাক থেকে। বাগাভীও এটিই আগে রাখেন: তাদের বৃষ্টি দেওয়া হবে, শব্দটি এসেছে গাইস থেকে, যার অর্থ বৃষ্টি। লম্বা খরার পর দৃশ্যটা কেমন হবে, সা'দী তা বলেন। সে বছর বৃষ্টি আর পানির ঢল বাড়বে, ফসল বাড়বে, এমনকি মানুষের খাবারের প্রয়োজন ছাড়িয়ে যাবে।"
+          },
+          {
+            "en": "Al-Baghawi then adds another explanation, under the words it is said: they are rescued, from the Arabs' saying that I called on so-and-so for help and he came to my aid. Al-Qurtubi sets both families of words side by side. He begins with ighatha and ghawth, the cry of a man who calls out for rescue; then he turns to ghayth, rain, and to land that has been rained on; and he concludes that the meaning of yughathu an-nas is that they are given rain.",
+            "bn": "এরপর বাগাভী 'বলা হয়' কথাটি জুড়ে আরেকটি ব্যাখ্যা আনেন: তাদের উদ্ধার করা হবে। আরবরা বলে, আমি অমুকের কাছে সাহায্য চাইলাম, সে আমার সাহায্যে এগিয়ে এল। শব্দটা সেখান থেকে। কুরতুবী দুই পরিবারের শব্দই পাশাপাশি রাখেন। শুরু করেন ইগাসা আর গাওস দিয়ে, বিপদে পড়া মানুষের উদ্ধারের ডাক। তারপর আসেন গাইসে, অর্থাৎ বৃষ্টিতে, আর বৃষ্টিভেজা জমির কথায়। শেষে সিদ্ধান্ত দেন, ইউগাসুন নাস মানে মানুষকে বৃষ্টি দেওয়া হবে।"
+          },
+          {
+            "en": "On the ground the two are not far apart. For people at the end of seven dry years, rain is the rescue. The Muyassar joins them in one sentence: the people are given rain, and so Allah lifts the hardship from them. It also says who does this. The verb in the verse leaves the giver unnamed, and the Muyassar names Him. How the Arabic word for rain leans towards rescue is told in the reflection on 42:28, so it is only pointed to here.",
+            "bn": "বাস্তবে দুটি অর্থ খুব দূরের নয়। সাতটি শুকনো বছরের শেষে দাঁড়ানো মানুষের কাছে বৃষ্টিই তো উদ্ধার। মুয়াসসার একটিমাত্র বাক্যে দুটিকে মিলিয়ে দেয়: মানুষ বৃষ্টি পাবে, আর এভাবে আল্লাহ তাদের কষ্ট তুলে নেবেন। কে করবেন, সেটাও সেখানে বলা আছে। আয়াতের ক্রিয়ায় দাতার নাম উহ্য, মুয়াসসার তাঁর নাম বলে দেয়। বৃষ্টির আরবি শব্দটি কীভাবে উদ্ধারের অর্থের দিকে ঝোঁকে, সে কথা আছে ৪২:২৮ আয়াতের আলোচনায়। এখানে শুধু সেদিকে ইশারা করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Enough Left Over to Press",
+          "bn": "খেয়েও যা নিংড়ানোর জন্য থাকে"
+        },
+        "p": [
+          {
+            "en": "Wa-fihi ya'sirun: and in it they will press. The verse does not say what. At-Tabari heads the first view as grapes, sesame and what is like them, and most of the early reports he brings name such produce. From Ibn Abbas: grapes and oil; and in another report, rain reaches them, and in that year they press grapes and olive oil and press from every fruit. From Mujahid, their grapes; from as-Suddi, grapes; from ad-Dahhak, olive oil. Qatada names grapes, olives and fruits, and adds the reason: because of the abundance. The Muyassar gives the same cause, so much fertility and growth.",
+            "bn": "ওয়া ফীহি ইয়া'সিরূন: আর সে বছর তারা নিংড়াবে। কী নিংড়াবে, আয়াত তা বলে না। তাবারী প্রথম মতটির শিরোনামে রাখেন আঙুর, তিল আর এ-জাতীয় জিনিস, আর তাঁর আনা বেশির ভাগ পুরোনো বর্ণনায় এমন ফসলের নামই আসে। ইবন আব্বাস থেকে: আঙুর আর তেল। তাঁর আরেক বর্ণনায়, তাদের কাছে বৃষ্টি পৌঁছাবে, আর সে বছর তারা আঙুর নিংড়াবে, যয়তুনের তেল নিংড়াবে, সব রকম ফল থেকেই নিংড়াবে। মুজাহিদ থেকে, তাদের আঙুর। সুদ্দী থেকে, আঙুর। দাহহাক থেকে, যয়তুনের তেল। কাতাদা বলেন আঙুর, যয়তুন আর ফলের কথা, কারণটাও জানান: প্রাচুর্যের জন্য। মুয়াসসারও একই কারণ দেয়, ফলন আর সতেজতার আধিক্য।"
+          },
+          {
+            "en": "Al-Baghawi says that what is meant is the plenty of comfort and good. As-Sa'di shows how pressing comes to mean that: the crops exceed their food, so that they press grapes and the like over and above what they eat. Set this against the two verses before it, where little was to be eaten and a little was to be guarded. To press a fruit is to be past wondering whether there will be a meal. Ibn Kathir's Arabic adds that people will press what they used to press, as was their custom, oil and the like. It is ordinary work, come back.",
+            "bn": "বাগাভী বলেন, এ কথার উদ্দেশ্য স্বাচ্ছন্দ্য আর কল্যাণের প্রাচুর্য। নিংড়ানো কীভাবে প্রাচুর্য বোঝায়, সা'দী তা দেখান: ফসল তাদের খাবারের চেয়ে বেশি হবে, তাই খেয়েও বাড়তি আঙুর আর এ-জাতীয় ফল তারা নিংড়াবে। আগের দুই আয়াতের সঙ্গে মিলিয়ে দেখুন। সেখানে খেতে হতো সামান্য, আগলে রাখতে হতো সামান্য। ফল নিংড়াতে বসা মানে, আজ খাবার জুটবে কি না সে চিন্তা আর নেই। ইবন কাসীরের আরবি তাফসীর যোগ করে, মানুষ অভ্যাসমতো আগে যা নিংড়াত তা-ই নিংড়াবে, তেল আর এ-জাতীয় জিনিস। রোজকার কাজটাই আবার ফিরে এল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Milking, and a Refuge",
+          "bn": "দুধ দোহন, আর আশ্রয়"
+        },
+        "p": [
+          {
+            "en": "Two other explanations are on record. One is that ya'sirun means they milk, which 'Ali ibn Abi Talha relates from Ibn Abbas (touched on at 12:48). Ibn Kathir brings it in as an addition: some even said that milking is included too. Al-Qurtubi places it under it is said, because milk would be so plentiful, which points to how much was growing. At-Tabari does not accept it. He calls it a saying without meaning, since it goes against what is known of the Arabs' speech and what is known of Ibn Abbas's own view.",
+            "bn": "আরও দুটি ব্যাখ্যা বর্ণিত আছে। একটি হলো, ইয়া'সিরূন মানে তারা দুধ দোহন করবে। আলী ইবন আবী তালহা এটি বর্ণনা করেন ইবন আব্বাস থেকে (১২:৪৮ আয়াতের আলোচনায় এর উল্লেখ আছে)। ইবন কাসীর একে আনেন বাড়তি কথা হিসেবে: কেউ কেউ এমনও বলেছেন যে দুধ দোহনও এর মধ্যে পড়ে। কুরতুবী একে রাখেন 'বলা হয়' কথাটির নিচে। দুধ হবে প্রচুর, আর তাতে বোঝা যায় ঘাস-লতা কতটা বেড়েছে। তাবারী এ মত মানেন না। তিনি বলেন, এ কথার কোনো অর্থ হয় না, কারণ তা আরবদের পরিচিত ভাষার বিপরীত, ইবন আব্বাসের পরিচিত মতেরও বিপরীত।"
+          },
+          {
+            "en": "The other takes the verb from 'usra, a place of safety. Al-Baghawi gives it from Abu 'Ubayda: they are saved from distress and drought. Al-Qurtubi records it too, with a line by Abu Zubayd: thirsting, he calls for rescue and is given none, though he had been the refuge of the distressed (our translation). At-Tabari quotes the same line, leaves the holder of the view unnamed, and rejects it. For him it is enough that it goes against what all the people of knowledge among the Companions and the Successors said. Al-Baghawi and al-Qurtubi record it without objection, and the difference is left standing here.",
+            "bn": "অন্যটি ক্রিয়াটিকে ধরে 'উসরা শব্দ থেকে, যার অর্থ নিরাপদ আশ্রয়। বাগাভী এটি আনেন আবু উবাইদা থেকে: তারা কষ্ট আর খরা থেকে রেহাই পাবে। কুরতুবীও এটি উল্লেখ করেন, সঙ্গে আবু যুবাইদের কবিতার চরণ: পিপাসার্ত সে উদ্ধার চেয়ে ডাকে, উদ্ধার পায় না, অথচ সে-ই ছিল বিপন্নের আশ্রয় (আমাদের অনুবাদ)। তাবারী একই চরণ আনেন, মতটি কার তা বলেন না, আর মতটি নাকচ করেন। তাঁর কাছে এটুকুই যথেষ্ট যে তা সাহাবি ও তাবেঈদের মধ্যকার সব আলেমের কথার বিপরীত। বাগাভী আর কুরতুবী আপত্তি ছাড়াই মতটি উল্লেখ করেন। মতভেদটা এখানে মতভেদ হিসেবেই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They Will, or You Will",
+          "bn": "নিংড়াবে তারা, নাকি তোমরা"
+        },
+        "p": [
+          {
+            "en": "This verb has two well-known readings. Al-Baghawi reports that Hamza and al-Kisa'i read ta'sirun, you will press, because the whole speech is addressed to listeners, while the others read ya'sirun, they will press, going back to the people just mentioned. At-Tabari explains the pair in the same way, tying you to those who were told in 12:48 what they would guard. The reader may choose either, he says; both are widespread, and their meaning agrees though the words differ.",
+            "bn": "ক্রিয়াটির দুটি সুপরিচিত পাঠ আছে। বাগাভী জানান, হামযা ও কিসাঈ পড়েছেন তা'সিরূন, তোমরা নিংড়াবে, কারণ পুরো কথাটাই শ্রোতাদের উদ্দেশে বলা। অন্যরা পড়েছেন ইয়া'সিরূন, তারা নিংড়াবে, একটু আগে বলা 'মানুষ' শব্দের দিকে ফিরিয়ে। তাবারীও দুটির ব্যাখ্যা এভাবেই দেন। 'তোমরা' বলতে তারা, ১২:৪৮ আয়াতে যাদের বলা হয়েছিল তারা কী আগলে রাখবে। তিনি বলেন, পাঠক দুটির যেকোনোটি পড়তে পারেন। দুটিই বহুল প্রচলিত, শব্দ আলাদা হলেও অর্থ এক।"
+          },
+          {
+            "en": "His reason is worth keeping. If those addressed were given rain and pressed their fruit, then without doubt the people in their region were given rain and pressed as well; and if the people around them were, so were they. On that reasoning the relief is a shared one. It reaches those who heard the answer, and also those in the fields who may never have known that a king had a dream.",
+            "bn": "তিনি যে কারণ দেখান, তা মনে রাখার মতো। যাদের বলা হচ্ছে তারা যদি বৃষ্টি পায় আর ফল নিংড়ায়, তাহলে নিঃসন্দেহে তাদের এলাকার মানুষও বৃষ্টি পাবে, ফল নিংড়াবে। আবার আশপাশের মানুষ পেলে তারাও পাবে। এ যুক্তিতে স্বস্তিটা সবার। জবাবটা যারা শুনেছিল, তা তাদের কাছে পৌঁছায়। পৌঁছায় মাঠের সেই মানুষদের কাছেও, যারা হয়তো কোনো দিন জানেইনি যে এক রাজা একটা স্বপ্ন দেখেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer That Ends Well",
+          "bn": "যে জবাবের শেষে স্বস্তি"
+        },
+        "p": [
+          {
+            "en": "Look at how the whole answer is ordered: first work, then loss, then relief. Ibn Kathir's Arabic uses the verb of glad tidings for the last step: he gave them the good news that the drought would be followed by a year in which the people are given rain. The middle was not softened to get there. The hard years are still seven and still hard, and the grain must still be stored. But they are not where he stops. His last word is about people pressing their fruit.",
+            "bn": "পুরো জবাবটা কীভাবে সাজানো, দেখুন: আগে কাজ, তারপর ক্ষতি, তারপর স্বস্তি। শেষ ধাপের জন্য ইবন কাসীরের আরবি তাফসীর সুসংবাদ দেওয়ার শব্দটাই ব্যবহার করে: তিনি তাদের সুসংবাদ দিলেন, খরার পরে আসবে এমন এক বছর, যখন মানুষ বৃষ্টি পাবে। সেখানে পৌঁছাতে গিয়ে মাঝের কথাটা নরম করা হয়নি। কঠিন বছর তখনো সাতটিই, তখনো কঠিন, শস্যও জমিয়ে রাখতে হবে। তবে তিনি সেখানে থামেন না। তাঁর শেষ কথা মানুষের ফল নিংড়ানো নিয়ে।"
+          },
+          {
+            "en": "As-Sa'di follows the words back to the palace. When the messenger returned to the king and the people and told them Yusuf's (AS) interpretation, they marvelled at it and rejoiced with the greatest joy. The Qur'an does not narrate that scene; it goes straight to the king's summons in 12:50. None of the commentaries read here attaches a saying of the Prophet ﷺ to this verse or names an occasion for its revelation. For ease set beside hardship in so many words, a reader can turn to 94:5 and 94:6.",
+            "bn": "কথাগুলো রাজদরবারে পৌঁছানোর পর কী হলো, সা'দী তা বলেন। দূত ফিরে গিয়ে রাজা আর লোকজনকে ইউসুফ (আঃ)-এর ব্যাখ্যা জানালে তারা অবাক হলো, ভীষণ খুশি হলো। কুরআন সে দৃশ্যের বর্ণনা দেয় না, সোজা চলে যায় ১২:৫০ আয়াতে রাজার ডেকে পাঠানোর কথায়। এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি, শানে নুযূলও উল্লেখ করেনি। কষ্টের পাশে স্বস্তির কথা সরাসরি পড়তে চাইলে পাঠক দেখতে পারেন ৯৪:৫ ও ৯৪:৬।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good News From a Prisoner",
+          "bn": "বন্দীর মুখে সুসংবাদ"
+        },
+        "p": [
+          {
+            "en": "One thing is easy to pass over. The man who gives this news is still in prison; the king's order to bring him comes only in the next verse. He speaks of rain for a whole people while his own door is shut, and in these three verses he says nothing of his own release. There is a limit to keep in view as well. He could name the year because Allah had given him knowledge. The verse teaches no one to work out from numbers or dreams when a drought, an illness or a debt will end.",
+            "bn": "একটা ব্যাপার সহজেই চোখ এড়িয়ে যায়। যিনি এ সুসংবাদ দিচ্ছেন, তিনি তখনো কারাগারে। তাঁকে নিয়ে আসার হুকুম আসে পরের আয়াতে। নিজের দরজা বন্ধ, অথচ তিনি বলছেন গোটা এক জাতির বৃষ্টির কথা। এই তিনটি আয়াতে নিজের মুক্তির কথা একবারও তোলেন না। একটা সীমাও মনে রাখা দরকার। বছরটির কথা তিনি বলতে পেরেছিলেন, কারণ আল্লাহ তাঁকে জ্ঞান দিয়েছিলেন। কোনো খরা, অসুখ বা ঋণ কবে শেষ হবে, সংখ্যা বা স্বপ্ন থেকে তা হিসাব করে বের করতে এ আয়াত কাউকে শেখায় না।"
+          },
+          {
+            "en": "What can be copied is the manner. When someone brings us a worry, we can answer what they asked, be honest about what will be hard, and then look for the true good thing they did not know to ask about. We cannot promise a date; we can say that Allah is able to send relief, and that the hard years are not outside His knowledge. And when the lean years are our own, we can keep storing, keep asking Him, and not mistake the year we are in for the end.",
+            "bn": "আমরা যা নিতে পারি, তা হলো তাঁর বলার ধরন। কেউ দুশ্চিন্তা নিয়ে এলে তার প্রশ্নের জবাব দেওয়া যায়, কোনটা কঠিন হবে তা সৎভাবে বলা যায়। তারপর খোঁজা যায় এমন কোনো সত্যিকারের ভালো কথা, যা জিজ্ঞেস করার কথা তার মাথায় আসেনি। দিনক্ষণের কথা আমরা দিতে পারি না। তবে বলতে পারি, স্বস্তি পাঠানোর ক্ষমতা আল্লাহর আছে, আর কঠিন বছরগুলো তাঁর জ্ঞানের বাইরে নয়। আর অভাবের বছরগুলো যখন আমাদের নিজেদের, তখন আমরা সঞ্চয় করে যেতে পারি, তাঁর কাছে চেয়ে যেতে পারি। যে বছরের ভেতরে আছি, তাকেই সবকিছুর শেষ ভেবে নেওয়ার দরকার নেই।"
+          }
+        ]
+      }
+    ]
+  },
   "12:50": {
     "sections": [
       {
