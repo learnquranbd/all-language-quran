@@ -6439,6 +6439,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:71": {
+    "sections": [
+      {
+        "h": {
+          "en": "Said Back to the Inviters",
+          "bn": "যারা ডেকেছিল, তাদের জবাব"
+        },
+        "p": [
+          {
+            "en": "Qul, say: the word opens the verse and returns near its end, and each time it puts an answer in the Prophet's ﷺ mouth. At-Tabari calls this Allah's way of alerting His Prophet ﷺ to his argument against the idolaters of his people. Qatada, whom at-Tabari relays, widens the circle: Allah taught these words, down to the Lord of the worlds, to Muhammad ﷺ and his Companions, for arguing with the people of misguidance.",
+            "bn": "কুল, বলো: শব্দটি দিয়ে আয়াত শুরু হয়, শেষের দিকে আবার ফিরে আসে। দুবারই নবী ﷺ-এর মুখে একটা জবাব তুলে দেওয়া হচ্ছে। তাবারী বলেন, নিজ কওমের মূর্তিপূজারীদের সামনে তাঁর যুক্তি কী, আল্লাহ এভাবে তা তাঁর নবী ﷺ-কে ধরিয়ে দিচ্ছেন। তাবারীর আনা বর্ণনায় কাতাদা কথাটা আরও ছড়িয়ে দেন: রাব্বুল আলামীন পর্যন্ত এ কথাগুলো আল্লাহ শিখিয়েছেন মুহাম্মাদ ﷺ ও তাঁর সাহাবিদের, পথভ্রষ্টদের সঙ্গে যুক্তিতর্কের জন্য।"
+          },
+          {
+            "en": "As-Suddi supplies a setting. The idolaters said to the believers: follow our way, and leave the religion of Muhammad ﷺ. The verse answered them. At-Tabari and Ibn Kathir both carry this report, and neither comments here on its strength. The scene does suit the wording, since the sentence sounds like a reply to an invitation: shall we call, besides Allah, on what neither benefits us nor harms us?",
+            "bn": "একটা প্রেক্ষাপট পাওয়া যায় সুদ্দীর কথায়। মুশরিকরা মুমিনদের বলেছিল, আমাদের পথে চলো, মুহাম্মাদ ﷺ-এর দ্বীন ছেড়ে দাও। এ আয়াত তারই জবাব। তাবারী ও ইবন কাসীর দুজনেই বর্ণনাটি এনেছেন, তবে এটি কতটা মজবুত, এখানে কেউ তা বলেননি। আয়াতের ভঙ্গির সঙ্গে দৃশ্যটা অবশ্য মেলে। বাক্যটা শুনতেই কোনো ডাকের জবাবের মতো: আমরা কি আল্লাহকে বাদ দিয়ে এমন কিছুকে ডাকব, যা আমাদের উপকারও করে না, ক্ষতিও করে না?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Worship Follows Hope and Fear",
+          "bn": "আশা-ভয়ের সঙ্গে ইবাদতের সম্পর্ক"
+        },
+        "p": [
+          {
+            "en": "The first question is about the thing called upon: ma la yanfa'una wa la yadurruna, what neither benefits us nor harms us. Al-Baghawi and al-Qurtubi divide the phrase alike: no benefit if we turn to it, no harm if we leave it; idols are meant. At-Tabari names the material: shall we call on a stone or a piece of wood, and leave the worship of Him in whose hand are harm and benefit, life and death?",
+            "bn": "প্রথম প্রশ্নটা যাকে ডাকা হচ্ছে তাকে নিয়ে: মা লা ইয়ানফাউনা ওয়ালা ইয়াদুররুনা, যা আমাদের উপকারও করে না, ক্ষতিও করে না। বাগাভী ও কুরতুবী কথাটাকে একইভাবে ভাগ করেন: তার দিকে গেলে কোনো লাভ নেই, তাকে ছাড়লে কোনো ক্ষতি নেই। দুজনেই বলেন, এখানে উদ্দেশ্য মূর্তি। তাবারী জিনিসটার নামই নেন: আমরা কি পাথর বা কাঠকে ডাকব, আর ছেড়ে দেব তাঁর ইবাদত, যাঁর হাতে ক্ষতি ও উপকার, জীবন ও মৃত্যু?"
+          },
+          {
+            "en": "He then argues from what the listeners already know. To serve what may be hoped for and feared, he says, is more fitting than to serve what brings neither hope nor fear. As-Sa'di notices that the verse simply describes these gods, and for a sensible person the description does the work of a prohibition. He reads it widely: it takes in everything worshipped besides Allah, because none of it benefits or harms or has any say in the matter.",
+            "bn": "এরপর তাবারী যুক্তি দাঁড় করান শ্রোতাদের নিজেদের জানা কথা দিয়ে। যার কাছে আশা করা যায়, যাকে ভয় করা যায়, তার সেবা করাই বেশি মানায়। যার কাছে আশাও নেই, ভয়ও নেই, তার সেবা নয়। সা'দী খেয়াল করেন, আয়াতটি শুধু এসব উপাস্যের পরিচয় দিয়েছে, আর বুদ্ধিমান মানুষের কাছে ওই পরিচয়টুকুই নিষেধের কাজ করে। তাঁর মতে আল্লাহ ছাড়া যা কিছুর ইবাদত করা হয়, সবই এ বর্ণনার মধ্যে পড়ে। কারণ তাদের কেউ উপকার বা ক্ষতি করতে পারে না, কোনো ব্যাপারে তাদের কোনো হাতও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Walking Backward, Hands Empty",
+          "bn": "খালি হাতে উল্টো হাঁটা"
+        },
+        "p": [
+          {
+            "en": "Wa-nuraddu 'ala a'qabina: and be turned back on our heels. At-Tabari pictures the body first: we are sent back toward our rear and walk backward, without having gained what we needed. The Arabs, he says, use the phrase of anyone who seeks a thing and does not get it, and al-Qurtubi gives the same usage from Abu 'Ubayda. Here, at-Tabari adds, it means a return from Islam to disbelief. The heels appear at 3:144 and 3:149 too, and the readings are weighed there.",
+            "bn": "ওয়া নুরাদ্দু আলা আ'কাবিনা: আর আমাদের গোড়ালির উপর ফিরিয়ে দেওয়া হবে। তাবারী আগে শরীরের ছবিটা আঁকেন: আমাদের পেছনের দিকে ফেরানো হলো, আমরা উল্টো হাঁটছি, অথচ যা দরকার ছিল তা পাইনি। তিনি বলেন, কেউ কিছু চেয়ে না পেলে আরবরা তার বেলায় এ কথা বলে। কুরতুবীও আবু উবায়দা থেকে একই ব্যবহার দেখান। তাবারীর মতে এখানে উদ্দেশ্য ইসলাম থেকে কুফরে ফিরে যাওয়া। গোড়ালির কথাটা ৩:১৪৪ ও ৩:১৪৯ আয়াতেও আছে, ব্যাখ্যাগুলোর আলোচনা সেখানেই এসেছে।"
+          },
+          {
+            "en": "What makes the turning heavy is the clause that follows: ba'da idh hadana Allah, after Allah has guided us. The speakers do not claim that they found the way by themselves. At-Tabari explains it: He granted us success in reaching it. So the question is asked from inside a gift already received. As-Sa'di describes the turning as a change of roads, from the path that leads to the gardens of bliss to roads that end in painful punishment, and says that no one of sound judgment would be content with it.",
+            "bn": "ফেরাটা এত ভারী কেন, তা বলে দেয় পরের অংশ: বা'দা ইয হাদানাল্লাহ, আল্লাহ আমাদের পথ দেখানোর পরে। যাঁরা বলছেন, তাঁরা দাবি করছেন না যে পথটা নিজেরাই খুঁজে পেয়েছেন। তাবারী কথাটা খোলেন এভাবে: আল্লাহই আমাদের এর তাওফীক দিয়েছেন। প্রশ্নটা তাই উঠছে হাতে পাওয়া এক দানের ভেতর থেকে। সা'দী ফেরাটাকে দেখেন রাস্তা বদল হিসেবে: নেয়ামতের জান্নাতে পৌঁছানো পথ ছেড়ে এমন সব পথে, যার শেষে যন্ত্রণার শাস্তি। তিনি বলেন, সুবুদ্ধির কোনো মানুষ এতে সন্তুষ্ট থাকতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carried Off, or Charmed",
+          "bn": "টেনে নেওয়া, নাকি মন ভোলানো"
+        },
+        "p": [
+          {
+            "en": "Then the comparison: ka-lladhi stahwat-hu sh-shayatinu fi l-ard, like one whom the devils lured away in the land. The commentators trace the verb in two directions. At-Tabari takes it from hawa ila, to be drawn toward a thing, and compares 14:37, where Ibrahim (AS) prays that the hearts of some people be drawn to his offspring. Qatada gives the plain sense: the devils led him astray in the land.",
+            "bn": "এরপর উপমা: কাল্লাযিস তাহওয়াতহুশ শায়াতীনু ফিল আরদ, সেই একজনের মতো যাকে শয়তানরা জমিনে ভুলিয়ে নিয়ে গেছে। ক্রিয়াটির মূল নিয়ে তাফসীরকারদের কথা দুটি দিকে যায়। তাবারী একে নেন হাওয়া ইলা থেকে, কোনো কিছুর দিকে আকৃষ্ট হওয়া। তুলনা করেন ১৪:৩৭ আয়াতের সঙ্গে, যেখানে ইবরাহীম (আঃ) দোয়া করেন কিছু মানুষের অন্তর যেন তাঁর বংশধরদের দিকে ঝোঁকে। কাতাদা দেন সোজা অর্থটা: শয়তানরা তাকে জমিনে পথহারা করেছে।"
+          },
+          {
+            "en": "Al-Qurtubi records both directions. In one, the verb means to hurry toward something. In the other, which he gives from az-Zajjaj, it comes from hawa, the desire of the self, so that the sense is: the devil made his own desire look beautiful to him. On the first account the man is carried off; on the second he is charmed, and by something he already wanted. Al-Qurtubi's own gloss stands close to the second.",
+            "bn": "কুরতুবী দুটি দিকই উল্লেখ করেন। একটিতে ক্রিয়াটির মানে কোনো কিছুর দিকে ছুটে যাওয়া। অন্যটি তিনি আনেন যাজ্জাজ থেকে: শব্দটি এসেছে হাওয়া থেকে, মানে নফসের খেয়াল। তখন অর্থ দাঁড়ায়, শয়তান তার নিজের খেয়ালটাকেই তার চোখে সুন্দর করে তুলেছে। প্রথম অর্থে লোকটাকে টেনে নেওয়া হচ্ছে। দ্বিতীয় অর্থে তার মন ভুলছে, আর ভুলছে এমন কিছুতে যা সে আগে থেকেই চাইত। কুরতুবীর নিজের শুরুর ব্যাখ্যা দ্বিতীয়টির কাছাকাছি।"
+          },
+          {
+            "en": "The man is left hayran, bewildered. At-Tabari explains it from someone who strays on a road and cannot find the main track. For al-Baghawi he is a person who wavers and finds no way out. Al-Qurtubi says he cannot find the direction of his own affair, and adds an image from the language: standing water with no outlet is called ha'ir, and so is the place where the water turns about. A person can live like that, in motion all day and arriving nowhere.",
+            "bn": "লোকটা এখন হায়রান, দিশাহারা। তাবারী শব্দটা বোঝান সেই মানুষকে দিয়ে, যে পথ হারিয়ে মূল রাস্তাটা আর খুঁজে পায় না। বাগাভীর কথায়, সে দোটানায় পড়া মানুষ, বেরোনোর রাস্তা পায় না। কুরতুবী বলেন, সে নিজের কাজের দিশা পায় না। তারপর ভাষা থেকেই একটা ছবি দেন: যে জমা পানির বেরোনোর পথ নেই, তাকে হাইর বলে, আর যে জায়গায় পানি ঘুরপাক খায়, তাকেও। মানুষও এভাবে বাঁচতে পারে, সারা দিন ছুটছে, কোথাও পৌঁছাচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Traveller Who Would Not Answer",
+          "bn": "যে পথিক সাড়া দিল না"
+        },
+        "p": [
+          {
+            "en": "As-Suddi tells the likeness as a small story. A man was with some people on a road, and he lost it. The devils bewildered him and lured him about the land, while his companions were still on the road. They began calling him: come to us, for we are on the road. He refused to come. Such, as-Suddi says, is whoever follows the idolaters after knowing Muhammad ﷺ. The caller to the road is Muhammad ﷺ, and the road is Islam.",
+            "bn": "সুদ্দী উপমাটা বলেন ছোট এক গল্পের মতো। এক লোক কয়েকজনের সঙ্গে রাস্তায় ছিল, তারপর রাস্তা হারিয়ে ফেলল। শয়তানরা তাকে দিশাহারা করে জমিনে ভুলিয়ে নিয়ে বেড়াল। সঙ্গীরা তখনো রাস্তায়। তারা তাকে ডাকতে লাগল, আমাদের কাছে এসো, আমরা রাস্তাতেই আছি। সে আসতে রাজি হলো না। সুদ্দী বলেন, মুহাম্মাদ ﷺ-কে চেনার পরেও যে মুশরিকদের পিছু নেয়, তার অবস্থা এমনই। রাস্তার দিকে যিনি ডাকছেন তিনি মুহাম্মাদ ﷺ, আর রাস্তাটা ইসলাম।"
+          },
+          {
+            "en": "Ibn 'Abbas (RA), as 'Ali ibn Abi Talha relays from him, hears two calls in the story. It is a likeness, he says, for the false gods and whoever calls to them, and for those who call to Allah. A man has strayed, and a voice calls him by name to the road; his companions call him to it as well. If he follows the first caller, it leads him on into ruin. If he answers the one who calls him to guidance, he finds the road.",
+            "bn": "আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) গল্পটিতে দুটি ডাক শোনেন। তিনি বলেন, এ উপমা একদিকে মিথ্যা উপাস্য ও তাদের দিকে যারা ডাকে তাদের, অন্যদিকে যাঁরা আল্লাহর দিকে ডাকেন তাঁদের। এক লোক পথ হারিয়েছে। একটা কণ্ঠ নাম ধরে তাকে রাস্তার দিকে ডাকছে। তার সঙ্গীরাও তাকে রাস্তার দিকে ডাকছে। প্রথম ডাকের পিছু নিলে তা তাকে ধ্বংসে নিয়ে ফেলবে। আর যে একজন তাকে হেদায়েতের দিকে ডাকছে, তার ডাকে সাড়া দিলে সে রাস্তা পেয়ে যাবে।"
+          },
+          {
+            "en": "He names those first callers as ghilan, ghouls of the open country. They call the man by his name, his father's name and his grandfather's. He follows, thinking he is onto something, and by morning they have cast him to his ruin, or into a waste where he dies of thirst. This is his explanation, and it is given here as his. So it is, he says, with whoever worships such gods: he thinks he has hold of something until death comes, and then meets ruin and regret.",
+            "bn": "প্রথম ডাক যারা দেয়, ইবন আব্বাস (রাঃ) তাদের বলেন গীলান, খোলা প্রান্তরের ঘূল। ওরা লোকটাকে ডাকে তার নাম, বাবার নাম আর দাদার নাম ধরে। সে পিছু নেয়, ভাবে কিছু একটা পেয়ে গেছে। সকাল হতেই দেখা যায়, ওরা তাকে ধ্বংসের মুখে ফেলে দিয়েছে, কিংবা এমন বিরানভূমিতে যেখানে সে পিপাসায় মারা যায়। এ ব্যাখ্যা তাঁর, আর এখানে তাঁর কথা হিসেবেই বলা হলো। তাঁর কথায়, যে এমন উপাস্যের ইবাদত করে তার অবস্থাও এ-ই। মৃত্যু আসা পর্যন্ত সে ভাবে তার হাতে কিছু আছে, তারপর সামনে পায় ধ্বংস আর আফসোস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Friends Were They",
+          "bn": "সঙ্গীরা আসলে কোন দিকের"
+        },
+        "p": [
+          {
+            "en": "Lahu ashabun yad'unahu ila l-huda 'tina: he has companions calling him to guidance, come to us. Who are they? The explanations above take the words at face value: people on the road, calling a lost man to it. Mujahid agrees, and calls it the likeness of whoever strays after being guided. At-Tabari says they are his companions from the days of his Islam, who hold to the true religion and tell him: come to us, and be with us in guidance. He refuses.",
+            "bn": "লাহু আসহাবুন ইয়াদঊনাহু ইলাল হুদা'তিনা: তার সঙ্গীরা আছে, তাকে হেদায়েতের দিকে ডাকছে, আমাদের কাছে এসো। এরা কারা? উপরের ব্যাখ্যাগুলো কথাটাকে সোজা অর্থেই নেয়: যারা রাস্তায় আছে, তারা পথহারা মানুষটাকে ডাকছে। মুজাহিদও একমত। তাঁর কথায়, হেদায়েত পাওয়ার পর যে পথ হারায়, এ তারই উপমা। তাবারী বলেন, মুসলিম থাকার দিনগুলোতে যারা তার সঙ্গী ছিল, এরা তারাই। সত্য দ্বীনে অটল থেকে তারা বলছে, আমাদের কাছে এসো, হেদায়েতে আমাদের সঙ্গে থাকো। সে রাজি হয় না।"
+          },
+          {
+            "en": "Another report goes the other way. Through al-'Awfi, Ibn 'Abbas (RA) says this is a man who does not respond to Allah's guidance, who obeyed the devil and worked disobedience in the land. His companions call him to guidance and claim that what they urge on him is guidance. Allah answers that guidance is Allah's guidance, and misguidance is what the jinn call to. At-Tabari takes this report to mean that the companions were really calling him to error and only naming it guidance.",
+            "bn": "অন্য একটি বর্ণনা উল্টো দিকে যায়। আওফীর সূত্রে ইবন আব্বাস (রাঃ) বলেন, এ হলো সেই লোক, যে আল্লাহর হেদায়েতে সাড়া দেয় না, শয়তানের কথা মেনে জমিনে নাফরমানি করেছে। তার সঙ্গীরা তাকে হেদায়েতের দিকে ডাকে, আর দাবি করে, যা করতে বলছে তা-ই হেদায়েত। আল্লাহ জবাব দেন: হেদায়েত হলো আল্লাহর হেদায়েত, আর জিনেরা যেদিকে ডাকে তা গোমরাহি। তাবারী এ বর্ণনা থেকে বোঝেন, সঙ্গীরা আসলে ডাকছিল গোমরাহির দিকে, শুধু নাম দিয়েছিল হেদায়েত।"
+          },
+          {
+            "en": "At-Tabari grants that this reading would have had some ground if the word guidance had been the companions' own. But the verse does not report them saying, come to guidance. Allah Himself says that they call him to guidance, and Allah does not name misguidance guidance. Ibn Kathir cites the argument and agrees with him. Both readings are traced to Ibn 'Abbas (RA), and both are set down here with their routes.",
+            "bn": "তাবারী মেনে নেন, হেদায়েত শব্দটা সঙ্গীদের নিজেদের মুখের হলে এ ব্যাখ্যার একটা ভিত্তি থাকত। কিন্তু আয়াত বলছে না যে তারা তাকে বলেছিল, হেদায়েতের দিকে এসো। আল্লাহ নিজেই জানাচ্ছেন, তারা তাকে হেদায়েতের দিকে ডাকে। আর আল্লাহ গোমরাহিকে হেদায়েত নাম দেন না। ইবন কাসীর যুক্তিটা উদ্ধৃত করে তাঁর সঙ্গে একমত হন। দুটি ব্যাখ্যাই ইবন আব্বাস (রাঃ) পর্যন্ত যায়, আর দুটিই এখানে সূত্রসহ রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not As You Claimed",
+          "bn": "ব্যাপারটা তোমাদের দাবিমতো নয়"
+        },
+        "p": [
+          {
+            "en": "The second qul gives the reply: inna huda llahi huwa l-huda, the guidance of Allah is the guidance. At-Tabari hears behind it the idolaters' invitation, follow our way, for we are on guidance, which recalls 29:12. He glosses the answer: the matter is not as you claimed. The road Allah has made clear is the guidance about which there is no doubt. As-Sa'di draws the limit: guidance is only the road Allah laid down on the tongue of His Messenger ﷺ.",
+            "bn": "দ্বিতীয় কুল জবাবটা দেয়: ইন্না হুদাল্লাহি হুওয়াল হুদা, আল্লাহর হেদায়েতই হেদায়েত। তাবারী এর পেছনে শোনেন মুশরিকদের সেই ডাক, আমাদের পথে চলো, আমরা হেদায়েতের উপর আছি। কথাটা ২৯:১২ আয়াতের কথা মনে করায়। জবাবটা তিনি খোলেন এভাবে: ব্যাপারটা তোমরা যেমন দাবি করছ তেমন নয়। যে পথ আল্লাহ স্পষ্ট করে দিয়েছেন সেটাই হেদায়েত, তাতে কোনো সন্দেহ নেই। সা'দী সীমাটা টেনে দেন: আল্লাহ তাঁর রাসূল ﷺ-এর মুখে যে পথ বিধান করেছেন, হেদায়েত কেবল সেটাই।"
+          },
+          {
+            "en": "Ibn Kathir returns to the lost man here. The sense, he says, is that the man refuses his companions and does not turn to them, and had Allah willed, He would have guided him and brought him back to the road. Beside this he sets two verses: whomever Allah guides, none can lead astray (39:37), and though you are eager for their guidance, Allah does not guide those He sends astray (16:37). So the sentence also recalls in whose hand guidance lies.",
+            "bn": "এখানে এসে ইবন কাসীর পথহারা লোকটার কাছে ফেরেন। তাঁর মতে কথাটার সারমর্ম হলো, সে সঙ্গীদের ফিরিয়ে দেয়, তাদের দিকে তাকায়ও না। আল্লাহ চাইলে তাকে পথ দেখাতেন, রাস্তায় ফিরিয়ে আনতেন। পাশে তিনি দুটি আয়াত রাখেন: আল্লাহ যাকে পথ দেখান তাকে কেউ পথভ্রষ্ট করতে পারে না (৩৯:৩৭), আর তুমি তাদের হেদায়েতের জন্য যতই আগ্রহী হও, আল্লাহ যাকে পথভ্রষ্ট করেন তাকে হেদায়েত দেন না (১৬:৩৭)। বাক্যটা তাই মনেও করিয়ে দেয়, হেদায়েত কার হাতে।"
+          },
+          {
+            "en": "The reply then turns into a duty: wa-umirna li-nuslima li-rabbi l-'alamin, and we have been commanded to submit to the Lord of the worlds. At-Tabari explains this as bowing to Him in humility, obedience and servitude, and keeping that for Him alone; Ibn Kathir, as making worship sincerely His. As-Sa'di calls it the best favour Allah has given His servants. None of the commentaries read here brings a sound hadith to explain this verse. 6:72 carries the command on, into prayer and taqwa.",
+            "bn": "জবাবটা এরপর দায়িত্ব হয়ে ওঠে: ওয়া উমিরনা লিনুসলিমা লিরাব্বিল আলামীন, আর আমাদের আদেশ দেওয়া হয়েছে রাব্বুল আলামীনের কাছে নিজেদের সঁপে দিতে। তাবারীর ব্যাখ্যায় এর মানে বিনয়, আনুগত্য আর দাসত্ব নিয়ে তাঁর সামনে নত হওয়া, আর তা শুধু তাঁরই জন্য রাখা। ইবন কাসীর বলেন, ইবাদত খাঁটি করে তাঁরই জন্য করা। সা'দীর কথায় বান্দাদের উপর আল্লাহর সবচেয়ে উত্তম নেয়ামত এটাই। এ আয়াতের ব্যাখ্যায় এখানে পড়া তাফসীরগুলোর কোনোটি সহীহ হাদীস আনে না। ৬:৭২ আদেশটাকে এগিয়ে নেয় সালাত আর তাকওয়ায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Everyone Hears Both Calls",
+          "bn": "দুই ডাকই সবার কানে আসে"
+        },
+        "p": [
+          {
+            "en": "For as-Sa'di this bewilderment is the state of all people, except whoever Allah protects: they find within themselves pulls and callers that oppose each other. The message, sound reason and an upright natural disposition call to guidance. The devil, whoever walks his path, and the self that urges to evil call to misguidance. Some people are with the caller to guidance in all or most of their affairs. Some are the reverse. And in some the two callers stand equal.",
+            "bn": "সা'দী বলেন, আল্লাহ যাকে রক্ষা করেন সে ছাড়া সব মানুষই এমন দিশাহারা: নিজের ভেতরেই তারা পায় পরস্পরবিরোধী টান আর ডাক। হেদায়েতের দিকে ডাকে রিসালাত, সুস্থ বুদ্ধি আর সোজা ফিতরাত। গোমরাহির দিকে ডাকে শয়তান, তার পথে যারা চলে তারা, আর মন্দের হুকুম দেওয়া নফস। কেউ সব কাজে বা বেশির ভাগ কাজে হেদায়েতের ডাকের সঙ্গে থাকে। কেউ তার উল্টো। আবার কারও ভেতরে দুই ডাক সমান সমান।"
+          },
+          {
+            "en": "Set Ibn 'Abbas's (RA) telling beside this, and a detail stands out. Both callers there use the same words: come to the road. The false caller even knows the names of the man's father and grandfather. So a voice is not proved true by sounding like guidance, or by knowing us well. The verse puts the test in its own answer: the guidance of Allah is the guidance. What a caller asks of us can be laid beside what Allah has sent down, even an ordinary invitation in an ordinary week.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর গল্পটা এর পাশে রাখলে একটা খুঁটিনাটি চোখে পড়ে। সেখানে দুই পক্ষ একই কথা বলে: রাস্তায় এসো। মিথ্যা ডাকটা তো লোকটার বাবা আর দাদার নামও জানে। তাই হেদায়েতের মতো শোনালেই, বা আমাদের ভালো করে চিনলেই, কোনো ডাক সত্য হয়ে যায় না। যাচাইয়ের মাপকাঠি আয়াত নিজের জবাবেই দিয়ে দেয়: আল্লাহর হেদায়েতই হেদায়েত। কেউ আমাদের কাছে কী চাইছে, আল্লাহ যা নাযিল করেছেন তার পাশে রেখে তা মিলিয়ে দেখা যায়, সাধারণ সপ্তাহের সাধারণ একটা দাওয়াতের বেলাতেও।"
+          },
+          {
+            "en": "This needs saying plainly. The verse draws a likeness for leaving Allah's guidance after receiving it, and its question is one that believers ask about themselves: shall we be turned back? It judges no living person who has doubts or has left, and it licenses nothing against any person or community. If it gives us anything to do for someone who has lost the way, it is what the companions do in at-Tabari's reading: stay on the road, and keep calling, come to us.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। হেদায়েত পাওয়ার পর তা ছেড়ে দেওয়ার একটি উপমা দিচ্ছে আয়াতটি। আর এর প্রশ্নটা মুমিনরা করছেন নিজেদের নিয়েই: আমরা কি পেছনে ফিরে যাব? যার মনে সংশয় আছে বা যে চলে গেছে, এমন কোনো জীবিত মানুষের বিচার এ আয়াত করে না, কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও দেয় না। পথ হারানো কারও জন্য আমাদের যদি কিছু করার থাকে, তবে তা তাবারীর ব্যাখ্যার সেই সঙ্গীদের কাজ: নিজে রাস্তায় থাকা, আর ডেকে যাওয়া, আমাদের কাছে এসো।"
+          }
+        ]
+      }
+    ]
+  },
   "6:73": {
     "sections": [
       {

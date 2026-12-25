@@ -60913,6 +60913,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Receive what Allah has provided with thanks, the great gift and the small, and do not let Satan lead you into forbidding in Allah's name what He made lawful.",
     "lessonBn": "ছোট হোক বা বড়, আল্লাহর দেওয়া রিযিক শোকরের সঙ্গে গ্রহণ করুন। আর তিনি যা হালাল করেছেন, শয়তানের কথায় তাঁরই নামে তা হারাম বানাবেন না।"
+  },
+  "6:71": {
+    "reflectionEn": "Someone invites us back to what we left, and the verse answers with a question: shall we call on what can neither help nor harm us, and be turned back on our heels after Allah has guided us? Then it shows a man off the road. The devils have drawn him away, he is bewildered, and he has companions calling him: come to us. The picture stops there. Nobody drags him back. I know that place between two voices, when each sounds sure of itself. The answer given is steady: the guidance of Allah is the guidance, and we have been told to submit to the Lord of the worlds. Which voice have I been walking toward this week? When a friend calls me to good, do I answer?",
+    "reflectionBn": "যা ছেড়ে এসেছি, কেউ আবার সেদিকে ডাকছে। আয়াত তার জবাব দেয় প্রশ্ন দিয়ে: যা আমাদের উপকারও করতে পারে না, ক্ষতিও করতে পারে না, আমরা কি তাকে ডাকব? আল্লাহ পথ দেখানোর পরেও কি পেছনে ফিরে যাব? তারপর চোখের সামনে আসে পথহারা এক মানুষ। শয়তানরা তাকে সরিয়ে নিয়ে গেছে, সে দিশাহারা, আর তার সঙ্গীরা তাকে ডাকছে: আমাদের কাছে এসো। ছবিটা এখানেই থামে। কেউ তাকে জোর করে টেনে আনে না। দুই ডাকের মাঝখানের এই জায়গাটা আমার চেনা, যেখানে দুটোই নিজের ব্যাপারে নিশ্চিত শোনায়। জবাবটা কিন্তু স্থির: আল্লাহর হেদায়েতই হেদায়েত, আর আমাদের বলা হয়েছে রাব্বুল আলামীনের কাছে নিজেদের সঁপে দিতে। এ সপ্তাহে আমি কোন ডাকের দিকে হাঁটছি? কোনো বন্ধু ভালোর দিকে ডাকলে আমি কি সাড়া দিই?",
+    "pointsEn": [
+      "What have I been leaning on lately that can neither help me nor harm me?",
+      "Which good habit did Allah once open for me that I have been quietly walking backwards from?",
+      "When two voices pull at me, what do I actually use to tell them apart?",
+      "Who are the friends who still call me to what is right, and when did I last answer one of them?",
+      "Is there someone who has lost the way whom I could keep calling gently, without judging them?"
+    ],
+    "pointsBn": [
+      "ইদানীং আমি কিসের উপর ভর করে আছি, যা আমার উপকারও করতে পারে না, ক্ষতিও করতে পারে না?",
+      "আল্লাহ আমার জন্য কোন ভালো অভ্যাসের দরজা খুলে দিয়েছিলেন, যেখান থেকে আমি চুপচাপ পেছনে হাঁটছি?",
+      "দুই দিকের ডাক যখন আমাকে টানে, কোনটা ঠিক তা আমি আসলে কী দিয়ে যাচাই করি?",
+      "কোন বন্ধুরা এখনো আমাকে ভালোর দিকে ডাকে? শেষ কবে তাদের কারও ডাকে সাড়া দিয়েছি?",
+      "পথ হারানো এমন কেউ কি আছে, বিচার না করে যাকে আমি নরম গলায় ডেকে যেতে পারি?"
+    ],
+    "lessonEn": "When voices pull at you, measure them against what Allah has sent, answer the one calling you to His guidance, and do not walk backwards from a gift already given.",
+    "lessonBn": "নানা দিকের ডাক যখন টানে, আল্লাহ যা পাঠিয়েছেন তার সঙ্গে মিলিয়ে দেখুন, যে ডাক তাঁর হেদায়েতের দিকে তাতে সাড়া দিন, আর পাওয়া নেয়ামত ফেলে পেছনে হাঁটবেন না।"
   }
 };
 
