@@ -62273,6 +62273,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When someone comes into your hands, see a person and never a profit; and when others are deciding about you, remember that Allah knows and has not let go.",
     "lessonBn": "কেউ আপনার হাতে এসে পড়লে তাকে মানুষ হিসেবে দেখুন, লাভ হিসেবে কখনো নয়। আর অন্যেরা যখন আপনার ব্যাপারে সিদ্ধান্ত নেয়, মনে রাখুন, আল্লাহ জানেন, তিনি আপনাকে ছেড়ে দেননি।"
+  },
+  "12:85": {
+    "reflectionEn": "His sons swear to him: by Allah, you will not stop remembering Yusuf until you waste away or die. They want the weeping to end, though the loss had come to him through them. The word they choose for what they fear is a person worn thin, still alive with the strength gone. It is their fear. The verse does not say it is what he became, and his very next words are turned to his Lord. I have said something like this to people I love: it has been long enough now. Was I easing their pain, or my own discomfort at seeing it? And when I am the one who cannot forget, can I accept their worry without being ashamed of my love?",
+    "reflectionBn": "ছেলেরা কসম খেয়ে বাবাকে বলছে, আপনি তো ইউসুফকে মনে করেই যাবেন, যতক্ষণ না একেবারে ক্ষয়ে যান বা মারা যান। তারা চায় কান্নাটা থামুক, অথচ এই হারানোর কষ্ট বাবার কাছে এসেছিল তাদের হাত ধরেই। যে ভয়ের কথা তারা বলে, তার শব্দটা এমন মানুষের, যার প্রাণ আছে কিন্তু শক্তি ফুরিয়ে গেছে। এ শুধু তাদের আশঙ্কা। তিনি এমন হয়ে গিয়েছিলেন, আয়াত তা বলে না। তাঁর ঠিক পরের কথাটাই রবের দিকে ফেরানো। আপনজনদের আমিও এমন কথা বলেছি: অনেক দিন তো হলো, এবার থাক। আমি কি তাদের কষ্ট কমাচ্ছিলাম, নাকি সেই কষ্ট দেখার অস্বস্তি থেকে নিজে বাঁচতে চাইছিলাম? আর যখন আমিই ভুলতে পারি না, তখন নিজের ভালোবাসা নিয়ে লজ্জা না পেয়ে অন্যদের উদ্বেগটুকু কি নিতে পারি?",
+    "pointsEn": [
+      "Whose grief have I been quietly wanting to end because it is hard for me to watch?",
+      "When did I last say aloud the name of someone a friend has lost, so that they were not the only one remembering?",
+      "Is there a sorrow near me that I helped to cause, and have I owned that before offering advice about it?",
+      "What could I bring to a grieving person this week that is not a sentence: a meal, an hour, an errand done?",
+      "When people worry over how long I have been sad, do I hear the care in it, and do I let them help me look after my health?"
+    ],
+    "pointsBn": [
+      "কার শোক দেখতে আমার কষ্ট হয় বলে মনে মনে চাইছি, সেটা এবার শেষ হোক?",
+      "বন্ধুর হারানো মানুষটির নাম শেষ কবে আমি মুখে এনেছি, যাতে মনে রাখার ভার তার একার না থাকে?",
+      "আমার কাছের এমন কোনো দুঃখ কি আছে, যার পেছনে আমারও হাত ছিল? উপদেশ দেওয়ার আগে সেটুকু কি স্বীকার করেছি?",
+      "এ সপ্তাহে কোনো শোকার্ত মানুষের কাছে কথা ছাড়া আর কী নিয়ে যেতে পারি: একবেলার খাবার, একটু সময়, নাকি তার কোনো কাজ সেরে দেওয়া?",
+      "আমার দীর্ঘ মন খারাপ দেখে কেউ উদ্বিগ্ন হলে তার ভেতরের মায়াটুকু কি টের পাই? নিজের শরীরের যত্নে তাদের সাহায্য কি নিতে দিই?"
+    ],
+    "lessonEn": "When someone's grief lasts longer than you expected, do not hurry them to forget; stay near, help them keep their strength, and speak gently.",
+    "lessonBn": "কারও শোক আপনার ধারণার চেয়ে লম্বা হলে তাকে ভুলে যাওয়ার তাড়া দেবেন না। পাশে থাকুন, তার শক্তিটুকু ধরে রাখতে সাহায্য করুন, আর কথা বলুন নরম গলায়।"
   }
 };
 

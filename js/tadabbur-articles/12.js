@@ -7411,6 +7411,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:85": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Sons Swore",
+          "bn": "ছেলেরা যে কসম খেল"
+        },
+        "p": [
+          {
+            "en": "Qalu ta-llahi tafta'u tadhkuru Yusuf: they said, by Allah, you will not cease remembering Yusuf. At-Tabari names the speakers and the moment. They are the sons of Ya'qub (AS) who had come back to him from Egypt, and they spoke when he said, O my sorrow for Yusuf. So the verse is an answer to the cry of 12:84. As-Sa'di hears wonder in it: his children were amazed at the state he was in. The oath word itself, ta-llahi, is opened in the reflection on 12:73.",
+            "bn": "কালূ তাল্লাহি তাফতাউ তাযকুরু ইউসুফ: তারা বলল, আল্লাহর কসম, আপনি ইউসুফকে মনে করেই যাবেন। কারা বলল, কখন বলল, তাবারী দুটোই জানিয়ে দেন। এরা ইয়াকুব (আঃ)-এর সেই ছেলেরা, যারা মিসর থেকে তাঁর কাছে ফিরে এসেছিল। আর কথাটা তারা বলেছিল তখন, যখন তাঁর মুখে এল, হায় ইউসুফের জন্য আমার আফসোস। আয়াতটি তাই ১২:৮৪ আয়াতের সেই আর্তির জবাব। সা'দী এখানে বিস্ময় শোনেন: বাবার অবস্থা দেখে সন্তানেরা অবাক হয়ে গিয়েছিল। কসমের 'তাল্লাহি' শব্দটির আলোচনা আছে ১২:৭৩ আয়াতের লেখায়।"
+          },
+          {
+            "en": "In what tone did they say it? Some commentators hear pity and some hear harshness. The reflection on 12:86 and 12:87 sets the two side by side and gives their father's reply, so that is not repeated here. This reflection stays with the sentence itself. Tafta'u says how long he would go on remembering. Harad says what they feared the remembering would do to him. Between the two stands hatta, until, which ties a love to a danger.",
+            "bn": "কথাটা তারা কোন সুরে বলেছিল? কোনো মুফাসসির শোনেন মায়া, কেউ শোনেন রূঢ়তা। ১২:৮৬ ও ১২:৮৭ আয়াতের লেখায় দুটোই পাশাপাশি রাখা আছে, সঙ্গে বাবার জবাবও। তাই এখানে তা আবার বলা হলো না। বাকি থাকে বাক্যটি নিজে। 'তাফতাউ' বলে, তিনি কত দিন মনে করে যাবেন। 'হারাদ' বলে, এই মনে করা তাঁর কী দশা করবে বলে তারা ভয় পাচ্ছিল। দুইয়ের মাঝখানে আছে 'হাত্তা', মানে যতক্ষণ না। ছোট এই শব্দটিই এক ভালোবাসাকে এক আশঙ্কার সঙ্গে বেঁধে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tafta'u: You Do Not Stop",
+          "bn": "তাফতাউ: থামার নাম নেই"
+        },
+        "p": [
+          {
+            "en": "The early glosses of tafta'u are brief and close. Ibn 'Abbas, through 'Ikrima in at-Tabari, says: you do not stop remembering Yusuf. Qatada says the same, and so does one of the reports from Mujahid. Al-Muyassar keeps that sense and adds to it: you go on remembering Yusuf, and your grief over him grows more intense. Al-Qurtubi gives the verb's usage from al-Kisa'i: fata'tu and fati'tu, I went on doing a thing. Both forms are in use, he says, and only ever with a denial beside them.",
+            "bn": "'তাফতাউ' নিয়ে প্রথম যুগের ব্যাখ্যাগুলো ছোট, আর একে অন্যের খুব কাছাকাছি। তাবারীতে ইকরিমার সূত্রে ইবন আব্বাস বলেন: আপনি ইউসুফকে মনে করা থামান না। কাতাদাও তা-ই বলেন, মুজাহিদের একটি বর্ণনাতেও একই কথা। মুয়াসসার এ অর্থ রেখে আরেকটু যোগ করে: আপনি ইউসুফকে মনে করেই চলেছেন, আর তাঁর জন্য আপনার শোক আরও তীব্র হচ্ছে। ক্রিয়াটির ব্যবহার কুরতুবী আনেন কিসাঈ থেকে: ফাতা'তু আর ফাতি'তু, মানে আমি কাজটা করেই গেছি। তাঁর কথায় দুটি রূপই চলে, তবে সব সময় সঙ্গে একটা না-বোধক শব্দ থাকে।"
+          },
+          {
+            "en": "Most of the reports at-Tabari has from Mujahid say something warmer: you do not slacken in your love of him. The report from Ibn 'Abbas carries both wordings, and al-Baghawi joins the two. In that hearing the remembering is the love itself, still at work. As-Sa'di widens the phrase in another direction: you go on remembering Yusuf in all your states. On that reading there was no condition, busy or idle, in which the son was absent from his father's mind.",
+            "bn": "তাবারীতে মুজাহিদের বেশির ভাগ বর্ণনায় কথাটা আরও কোমল: তাঁর প্রতি আপনার ভালোবাসায় ভাটা পড়ে না। ইবন আব্বাসের বর্ণনায় দুই রকম কথাই আছে, আর বাগাভী এক লাইনে দুটোকে মিলিয়ে দেন। এভাবে শুনলে মনে করাটাই ভালোবাসা, যা এখনো থামেনি। সা'দী কথাটাকে ছড়িয়ে দেন অন্য দিকে: আপনি সব অবস্থাতেই ইউসুফকে মনে করেন। এ পাঠে কাজে বা অবসরে এমন কোনো অবস্থা ছিল না, যখন ছেলে বাবার মনে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Not Left Unspoken",
+          "bn": "যে 'না' উহ্য রইল"
+        },
+        "p": [
+          {
+            "en": "Read the Arabic closely and something is missing. The sense is you do not cease, yet no word for not is on the page. At-Tabari explains that the la has been dropped from tafta'u though it is intended. When what follows an oath is affirmed, the lam that answers oaths does not fall away, as in wallahi la-atiyannaka, by Allah I will surely come to you. When it is denied, the oath is met with ma or la. Since its place was known, the la could go, because the listener knew the meaning.",
+            "bn": "আরবিটা খেয়াল করে পড়লে মনে হয়, কী যেন নেই। অর্থ হলো আপনি থামেন না, অথচ 'না' বোঝানোর কোনো শব্দ লেখা নেই। তাবারী বুঝিয়ে দেন, তাফতাউ-এর আগের 'লা' বাদ পড়েছে, তবে অর্থে তা আছে। কসমের পরের কথাটা হ্যাঁ-বোধক হলে কসমের জবাবের লাম কখনো বাদ যায় না, যেমন ওয়াল্লাহি লাআতিয়ান্নাকা, আল্লাহর কসম, আমি অবশ্যই তোমার কাছে আসব। আর না-বোধক হলে কসমের পরে আসে 'মা' অথবা 'লা'। 'লা'-র জায়গা যেহেতু জানা, তাই তা ফেলে দেওয়া চলে, কারণ শ্রোতা অর্থটা বুঝে নেয়।"
+          },
+          {
+            "en": "Al-Qurtubi gathers the grammarians on the same point. Al-Farra' held that a la is understood here, and an-Nahhas called this good and sound. Al-Khalil and Sibawayh held that la may be left unspoken in an oath because nothing is unclear: an affirmed statement would have come with lam and nun. At-Tabari, al-Baghawi and al-Qurtubi all cite one old line of verse for it, which the first two give to Imru' al-Qays. In it a man swears by Allah that he will not leave his place, and the same not is missing.",
+            "bn": "একই প্রসঙ্গে কুরতুবী ব্যাকরণবিদদের কথা জড়ো করেন। ফাররার মতে এখানে একটি 'লা' ধরে নিতে হয়, আর নাহহাস এ কথাকে ভালো ও সঠিক বলেন। খলীল ও সীবাওয়াইহের মতে কসমের মধ্যে 'লা' উহ্য রাখা যায়, কারণ তাতে কোনো অস্পষ্টতা থাকে না। কথাটা হ্যাঁ-বোধক হলে তো লাম আর নূন নিয়েই আসত। তাবারী, বাগাভী ও কুরতুবী তিনজনই এর নজির হিসেবে পুরোনো একটি কবিতার লাইন আনেন, প্রথম দুজনের মতে তা ইমরুউল কায়সের। সেখানে একজন আল্লাহর নামে কসম খেয়ে বলে, সে নিজের জায়গা ছেড়ে নড়বে না, আর সেই একই 'না' সেখানেও অনুপস্থিত।"
+          },
+          {
+            "en": "Why swear to it at all? Al-Qurtubi answers in a clause: they said this to him because they knew for certain that he kept on at it. Nobody listening needed to be told that the father still remembered. Read with that clause, the oath bears witness to his constancy as much as to their worry.",
+            "bn": "এ নিয়ে কসম খাওয়ারই বা কী দরকার ছিল? কুরতুবী এক কথায় জবাব দেন: তারা নিশ্চিত জানত, তিনি এভাবেই মনে করে যাবেন, তাই বলেছিল। বাবা যে এখনো ভোলেননি, সে কথা উপস্থিত কাউকে বুঝিয়ে বলার দরকার ছিল না। কথাটা মাথায় রেখে পড়লে এই কসম তাদের উদ্বেগের যতটা প্রমাণ, তাঁর ভালোবাসার অটলতারও ততটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Harad: Worn Away, Not Dead",
+          "bn": "হারাদ: ক্ষয়ে যাওয়া, মৃত্যু নয়"
+        },
+        "p": [
+          {
+            "en": "Hatta takuna haradan: until you become harad. The early commentators explain the word from several sides. The first is illness. Ibn 'Abbas, in at-Tabari, says it means strained by illness and worn out. Al-Qurtubi has from him and from Mujahid: wasted by sickness, which is what falls short of death. Mujahid's own gloss reaches at-Tabari through many chains with hardly a change, short of death, and al-Baghawi spells out what that means: near to death.",
+            "bn": "হাত্তা তাকূনা হারাদান: যতক্ষণ না আপনি হারাদ হয়ে যান। প্রথম যুগের মুফাসসিররা শব্দটিকে কয়েক দিক থেকে বোঝান। প্রথম দিক অসুখ। তাবারীতে ইবন আব্বাস বলেন, এর মানে অসুখে কাহিল, জীর্ণ। কুরতুবী তাঁর ও মুজাহিদের কাছ থেকে আনেন: রোগে শুকিয়ে যাওয়া, যা মৃত্যুর আগের অবস্থা। মুজাহিদের নিজের ব্যাখ্যা তাবারীর কাছে এসেছে অনেক সূত্রে, প্রায় একই শব্দে: মৃত্যুর চেয়ে কম কিছু। কথাটার মানে বাগাভী খুলে দেন: মৃত্যুর কাছাকাছি।"
+          },
+          {
+            "en": "The second side is age. Qatada says: until you wear away or grow aged, and in another chain simply, until you are aged. Al-Hasan also says aged. The third is wear itself. Ad-Dahhak calls harad the worn-out thing, and in another chain the worn-out, spent thing; as-Suddi too says worn out. Al-Qurtubi adds two pictures: skin dried upon the bone, from ar-Rabi' ibn Anas, and melted away by worry, from al-Mu'arrij.",
+            "bn": "দ্বিতীয় দিক বয়স। কাতাদা বলেন: যতক্ষণ না আপনি জীর্ণ হন বা বুড়িয়ে যান। অন্য সূত্রে তাঁর কথা আরও ছোট: যতক্ষণ না বুড়িয়ে যান। হাসানও বলেন বার্ধক্যের কথা। তৃতীয় দিক ক্ষয়। দাহহাকের কাছে হারাদ হলো জীর্ণ জিনিস, এক সূত্রে জীর্ণ ও নিঃশেষ জিনিস। সুদ্দীও বলেন জীর্ণ। কুরতুবী এর সঙ্গে দুটি ছবি যোগ করেন। রাবী ইবন আনাস থেকে: হাড়ের উপর শুকিয়ে যাওয়া চামড়া। মুআররিজ থেকে: দুশ্চিন্তায় গলে যাওয়া মানুষ।"
+          },
+          {
+            "en": "Ibn Kathir and as-Sa'di put it in terms of strength. Ibn Kathir says weak in body and weak in strength. As-Sa'di says spent, with no movement in you and no power to speak. After a long list of such views, al-Qurtubi adds a short remark of his own: they are all close to one another. Sickness, years and worry reach the same place by different roads, a life still present with its strength gone. He comes back to the word at 8:65, and the reflection there has what he says.",
+            "bn": "ইবন কাসীর ও সা'দী কথাটা বলেন শক্তির হিসাবে। ইবন কাসীর বলেন, শরীর দুর্বল, শক্তিও দুর্বল। সা'দী বলেন, একেবারে নিঃশেষ, নড়াচড়া নেই, কথা বলার ক্ষমতাও নেই। এমন মতের লম্বা তালিকা দিয়ে কুরতুবী নিজে ছোট একটি মন্তব্য করেন: সবগুলোই পরস্পরের কাছাকাছি। অসুখ, বয়স আর দুশ্চিন্তা আলাদা পথ ধরে একই জায়গায় পৌঁছায়। প্রাণ তখনো আছে, শক্তিটুকু ফুরিয়ে গেছে। ৮:৬৫ আয়াতে তিনি আবার শব্দটির কাছে ফেরেন, সেখানকার লেখায় তা আছে।"
+          },
+          {
+            "en": "Harad does not change with the person it describes, as at-Tabari and al-Baghawi both record. One says rajul harad of a man and imra'a harad of a woman, and the same word of two people or of many. Both give the reason: it is a masdar, a verbal noun, which al-Baghawi says stands in the place of the noun. At-Tabari adds that some Arabs say harid of a man and harida of a woman, and that form does take dual, plural and gender. The verse has the unchanging one.",
+            "bn": "যার কথাই বলা হোক, হারাদ শব্দটি বদলায় না। তাবারী ও বাগাভী দুজনেই তা লিখেছেন। পুরুষের বেলায় রাজুলুন হারাদ, নারীর বেলায় ইমরাআতুন হারাদ, দুজন বা অনেকের বেলাতেও সেই একই শব্দ। কারণটা দুজনেই বলেন: এটি মাসদার, মানে ক্রিয়ামূল। বাগাভী যোগ করেন, শব্দটি বসেছে বিশেষ্যের জায়গায়। তাবারী আরও জানান, আরবদের কেউ কেউ পুরুষকে হারিদ আর নারীকে হারিদা বলে। সেই রূপে দ্বিবচন, বহুবচন আর লিঙ্গভেদ সবই চলে। আয়াতে আছে না-বদলানো রূপটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or One of the Dead",
+          "bn": "কিংবা মৃতদের একজন"
+        },
+        "p": [
+          {
+            "en": "Aw takuna mina l-halikin: or become one of those who perish. Here the glosses agree. Mujahid, ad-Dahhak, al-Hasan and as-Suddi say: of the dead. Qatada says: or you die. At-Tabari puts it as one of those who perished by death, and al-Qurtubi calls this the view of everyone. Al-Muyassar reads the two halves as two stages: until you come to the edge of perishing, or actually perish. So the sons name two ends, one just short of death and the other death itself.",
+            "bn": "আও তাকূনা মিনাল হালিকীন: কিংবা যারা ধ্বংস হয়েছে তাদের একজন হয়ে যান। এখানে ব্যাখ্যাগুলো একমত। মুজাহিদ, দাহহাক, হাসান ও সুদ্দী বলেন: মৃতদের একজন। কাতাদা বলেন: কিংবা আপনি মারা যান। তাবারীর ভাষায়, মৃত্যুতে যারা শেষ হয়েছে তাদের একজন। কুরতুবী বলেন, এ মত সবারই। মুয়াসসার দুই অংশকে পড়ে দুটি ধাপ হিসেবে: যতক্ষণ না আপনি ধ্বংসের কিনারায় পৌঁছান, কিংবা সত্যিই ধ্বংস হয়ে যান। ছেলেরা তাই দুটি পরিণতির কথা বলছে। একটি মৃত্যুর ঠিক আগের, অন্যটি মৃত্যু।"
+          },
+          {
+            "en": "What does until do, then? As-Sa'di hears the length of the remembering: you will never leave off remembering him as long as you are able to. Only the loss of strength would end it. Ibn Kathir hears the danger: if this state goes on with you, we fear for you ruin and destruction. The first measures a father's love, the second his children's alarm. The sentence has room for both.",
+            "bn": "তাহলে 'যতক্ষণ না' কথাটা কী বোঝাচ্ছে? সা'দী এখানে শোনেন মনে করার দৈর্ঘ্য: যত দিন মনে করার সামর্থ্য আছে, আপনি কখনোই তাঁকে মনে করা ছাড়বেন না। শক্তি ফুরোলে তবেই তা থামবে। ইবন কাসীর শোনেন বিপদের কথা: আপনার এই অবস্থা চলতে থাকলে আমরা আপনার ধ্বংস আর সর্বনাশের ভয় করি। এক পাঠে মাপা হয় বাবার ভালোবাসা, অন্য পাঠে সন্তানদের আতঙ্ক। বাক্যটিতে দুটোরই জায়গা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fear, Not a Description",
+          "bn": "আশঙ্কা ছিল, বর্ণনা নয়"
+        },
+        "p": [
+          {
+            "en": "One thing needs saying plainly. Harad is what his sons feared for Ya'qub (AS); it is not what the verse says he was. Allah reports their words, and those words look ahead: until you become. The verses on either side show him as he was. In 12:83 he had chosen beautiful patience, hoping that Allah would bring them all to him together. In 12:86 he says that he knows from Allah what they do not know.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। হারাদ হলো ইয়াকুব (আঃ)-কে নিয়ে ছেলেদের আশঙ্কা। তিনি এমন ছিলেন, আয়াত তা বলছে না। আল্লাহ তাদের কথা তুলে ধরেছেন, আর সে কথা সামনের দিকে তাকিয়ে বলা: যতক্ষণ না আপনি হয়ে যান। তিনি কেমন ছিলেন, তা দেখা যায় আগে-পরের আয়াতে। ১২:৮৩ আয়াতে তিনি সুন্দর সবর বেছে নিয়েছিলেন, আশা করেছিলেন আল্লাহ তাদের সবাইকে একসঙ্গে তাঁর কাছে এনে দেবেন। ১২:৮৬ আয়াতে তিনি বলেন, আল্লাহর কাছ থেকে তিনি যা জানেন, তারা তা জানে না।"
+          },
+          {
+            "en": "The rest of the surah bears this out. In that same answer he takes his grief to Allah, and to no one else. In 12:87 he gives them a task and tells them not to despair. In 12:96 his sight returns, and in 12:99 the family enters upon Yusuf. Neither of the two ends they named is what the surah goes on to tell. Nor does it call his remembering a fault.",
+            "bn": "সূরার পরের অংশও তা-ই দেখায়। ওই একই জবাবে তিনি নিজের শোক নিয়ে যান শুধু আল্লাহর কাছে, আর কারও কাছে নয়। ১২:৮৭ আয়াতে ছেলেদের হাতে কাজ তুলে দেন, বলেন নিরাশ না হতে। ১২:৯৬ আয়াতে তাঁর দৃষ্টি ফিরে আসে, ১২:৯৯ আয়াতে গোটা পরিবার ইউসুফের কাছে গিয়ে ওঠে। ছেলেরা যে দুই পরিণতির কথা বলেছিল, সূরা তার কোনোটাই শোনায় না। তাঁর এই মনে করাকে সূরা দোষও বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They Wanted the Weeping to Stop",
+          "bn": "তারা চেয়েছিল কান্নাটা থামুক"
+        },
+        "p": [
+          {
+            "en": "What did they want from him? Al-Qurtubi says their aim was to keep Ya'qub (AS) from weeping and grieving, out of pity for him, even though they were the cause of it. Al-Muyassar closes its paraphrase with the request the verse leaves unsaid: so ease yourself. The people asking him to put down his grief were the people through whom it had come to him.",
+            "bn": "বাবার কাছে তারা কী চাইছিল? কুরতুবী বলেন, তাদের উদ্দেশ্য ছিল মায়া করে ইয়াকুব (আঃ)-কে কান্না আর শোক থেকে ফেরানো, যদিও এর কারণ ছিল তারাই। আয়াতে যে অনুরোধ মুখে আসেনি, মুয়াসসার নিজের ব্যাখ্যার শেষে তা বলে দেয়: কাজেই নিজেকে একটু হালকা করুন। যারা তাঁকে শোক নামিয়ে রাখতে বলছিল, সেই শোক তাঁর কাছে এসেছিল তাদেরই হাত ধরে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an says the sons spoke when they saw their father's extreme suffering and his patience. It then unfolds the thought behind their words: shocks pass, sorrows pass with them, and time teaches people to forget. Yet here was a father whose sorrow was as fresh after all that time as on its first day. Many mourners have met this thought in the mouths of kind people: surely it has been long enough.",
+            "bn": "মাআরিফুল কুরআন বলে, বাবার চরম কষ্ট আর তাঁর সবর দেখেই ছেলেরা কথাটা বলেছিল। এরপর তাদের কথার পেছনের ভাবনাটা খুলে দেয়: ধাক্কা একসময় কেটে যায়, তার সঙ্গে দুঃখও, দিন গেলে মানুষ ভুলতে শেখে। অথচ এখানে এমন এক বাবা, এত দিন পরেও যাঁর শোক প্রথম দিনের মতো তাজা। দরদি মানুষের মুখে অনেক শোকার্তই এ কথা শুনেছেন: অনেক দিন তো হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sitting Beside Someone's Grief",
+          "bn": "কারও শোকের পাশে বসা"
+        },
+        "p": [
+          {
+            "en": "A general narration, not attached to this verse, is in Sahih al-Bukhari (5417): Narrated `Aisha: (the wife of the Prophet) that whenever one of her relatives died, the women assembled and then dispersed (returned to their houses) except her relatives and close friends. She would order that a pot of Talbina be cooked. Then Tharid (a dish prepared from meat and bread) would be prepared and the Talbina would be poured on it. `Aisha would say (to the women),\"Eat of it, for I heard Allah's Messenger (ﷺ) saying, 'The Talbina soothes the heart of the patient and relieves him from some of his sadness.' \"",
+            "bn": "এ আয়াতের সঙ্গে যুক্ত নয়, এমন একটি সাধারণ বর্ণনা আছে সহীহ বুখারীতে (৫৪১৭)। নবী ﷺ-এর স্ত্রী আয়িশা (রাঃ) থেকে বর্ণিত: \"তাঁর পরিবারের কেউ মারা গেলে সে উপলক্ষে নারীরা জড়ো হতেন, তারপর তাঁর পরিবার আর ঘনিষ্ঠজনেরা ছাড়া বাকিরা চলে যেতেন। তখন তিনি এক হাঁড়ি তালবিনা রাঁধতে বলতেন, তা রান্না হতো। এরপর সারীদ তৈরি করে তার উপর তালবিনা ঢেলে দেওয়া হতো। তারপর তিনি বলতেন, তোমরা এ থেকে খাও, কারণ আমি রাসূলুল্লাহ ﷺ-কে বলতে শুনেছি: তালবিনা অসুস্থ মানুষের হৃদয়কে আরাম দেয়, আর কিছুটা দুঃখ দূর করে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The commentaries read here attach no hadith to the verse, and this narration stands beside it only for its subject. The visitors have gone, those closest have stayed, and food is cooked and shared. The patient, in the Arabic, is the sick person. The promise is modest too: the dish takes away some of the sadness, and does not claim to take all of it.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটি এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয় না। বর্ণনাটি এখানে এসেছে শুধু বিষয়ের মিলে। মেহমানেরা চলে গেছেন, কাছের মানুষেরা রয়ে গেছেন, খাবার রান্না হচ্ছে, সবাই মিলে খাওয়া হচ্ছে। আশ্বাসটাও মাপা। এ খাবার কিছুটা দুঃখ দূর করে, সবটা দূর করার কথা তাতে নেই।"
+          },
+          {
+            "en": "So what can be said to someone whose grief has outlasted everyone's patience? Perhaps very little: I remember him too; tell me about her; I have brought you something to eat. Concern for a mourner's health is not foolish, for long sorrow can wear a body down. If someone stops eating or sleeping, or can no longer manage the day, help them reach a doctor or a trained helper, gently and without reproach. Fear for a person is a reason to come closer.",
+            "bn": "যার শোক সবার ধৈর্যের চেয়ে লম্বা হয়ে গেছে, তাকে তাহলে কী বলা যায়? হয়তো খুব অল্প কিছু: আমারও ওকে মনে পড়ে। ওর কথা একটু বলুন, শুনি। আপনার জন্য একটু খাবার এনেছি। শোকার্ত মানুষের শরীর নিয়ে ভয় পাওয়া অমূলক নয়, লম্বা দুঃখ শরীর ভেঙে দিতে পারে। কেউ খাওয়া বা ঘুম ছেড়ে দিলে, দিন চালাতে না পারলে, তাকে ডাক্তার বা প্রশিক্ষিত কারও কাছে নিয়ে যান, নরমভাবে, বকাঝকা না করে। কারও জন্য ভয় হলে তার আরও কাছে যাওয়াই দরকার।"
+          },
+          {
+            "en": "The verse tells of one household, a father and his sons, at one point in their story. It licenses nothing against any living person or family: no verdict on a mourner who still weeps, and none on anyone's brothers or children. The limits of grief are set out in the reflection on 12:84. Within them, a name still spoken with love after a long time is no failure of patience.",
+            "bn": "আয়াতটি একটি পরিবারের কথা বলে, এক বাবা আর তাঁর ছেলেদের, তাদের কাহিনির একটি মুহূর্তে। আজকের কোনো মানুষ বা পরিবারের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। যে শোকার্ত এখনো কাঁদে, তার উপর রায় দেওয়ার অনুমতি নয়, কারও ভাই বা সন্তানের উপরও নয়। শোকের সীমার কথা আছে ১২:৮৪ আয়াতের লেখায়। সেই সীমার ভেতরে থেকে বহু দিন পরেও কারও নাম ভালোবেসে মুখে আনলে সবরের কোনো কমতি হয় না।"
+          }
+        ]
+      }
+    ]
+  },
   "12:86-87": {
     "sections": [
       {
