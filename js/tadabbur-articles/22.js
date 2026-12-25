@@ -6439,6 +6439,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "22:70": {
+    "sections": [
+      {
+        "h": {
+          "en": "Knowledge Placed After the Verdict",
+          "bn": "রায়ের পরে এল জ্ঞানের কথা"
+        },
+        "p": [
+          {
+            "en": "Read alone, 22:70 is a verse about how much Allah knows. Read in its place, it also answers a question that the line before it leaves open. 22:69 has just said that Allah will judge between you on the Day of Resurrection concerning that over which you used to differ. Then comes this: do you not know that Allah knows what is in the heaven and the earth? The verse has eighteen Arabic words, and none of them mentions a dispute or a court. Several of the commentators hear the court in it all the same.",
+            "bn": "আয়াতটা আলাদা করে পড়লে মনে হয়, ২২:৭০ শুধু আল্লাহর জ্ঞান কত বিশাল সে কথাই বলছে। নিজের জায়গায় রেখে পড়লে দেখা যায়, আগের আয়াত যে প্রশ্ন খোলা রেখে গেছে, এখানে তার জবাবও আছে। ২২:৬৯ এইমাত্র বলেছে, তোমরা যা নিয়ে মতভেদ করতে, কিয়ামতের দিন আল্লাহ তার ফয়সালা করবেন। তারপরই এ কথা: তুমি কি জানো না, আসমান আর যমীনে যা আছে আল্লাহ তা জানেন? আয়াতে আরবি শব্দ আঠারোটি। তার একটিতেও ঝগড়া বা আদালতের উল্লেখ নেই। তবু কয়েকজন তাফসীরকার এর ভেতরে সেই আদালতের কথাই শোনেন।"
+          },
+          {
+            "en": "As-Sa'di states the link most plainly. It belongs to the completeness of Allah's judging, he writes, that it should be a judging with knowledge, and for that reason the verse mentions how His knowledge encompasses and how His Book encompasses. At-Tabari folds the same thought into his paraphrase. Allah is judge between His creation on the Day of Resurrection, upon knowledge from Him of all that they did in this world, and so He repays the one who did good for his good and the one who did evil for his evil.",
+            "bn": "যোগসূত্রটা সবচেয়ে সোজা করে বলেন সা'দী। তিনি লেখেন, আল্লাহর বিচার যে পূর্ণাঙ্গ, তারই একটি দিক হলো সে বিচার হয় জ্ঞানের সঙ্গে। এ কারণেই এখানে বলা হলো তাঁর জ্ঞান কীভাবে সব ঘিরে আছে, আর তাঁর কিতাব কীভাবে সব ঘিরে আছে। তাবারীও আয়াতের অর্থ বলতে গিয়ে একই কথা গেঁথে দেন। কিয়ামতের দিন আল্লাহ তাঁর সৃষ্টির মাঝে বিচারক। দুনিয়ায় তারা যা করেছে, সব জেনেই তিনি বিচার করবেন। তাই যে ভালো করেছে তাকে ভালোর বদলা দেবেন, আর যে মন্দ করেছে তাকে মন্দের।"
+          },
+          {
+            "en": "The quarrel itself, over rites and slaughter, is told in the reflections on 22:67 and 22:69. What this verse adds is why the verdict can be left where 22:69 leaves it. A comparison of our own may help. A human judge listens to two accounts and has to choose, and the better speaker may mislead him. Here nothing has to be brought to the Judge. On at-Tabari's reading He already knows everything the two sides did, and the verse says so before anyone has been called to speak.",
+            "bn": "ঝগড়াটা ছিল ইবাদতের নিয়ম আর যবেহ নিয়ে। সে কথা আছে ২২:৬৭ ও ২২:৬৯ আয়াতের আলোচনায়। এ আয়াত যোগ করে অন্য জিনিস: ২২:৬৯ ফয়সালাটা যাঁর হাতে ছেড়ে দিল, তাঁর হাতে তা নিশ্চিন্তে ছাড়া যায় কেন। আমাদের নিজেদের একটা তুলনা দিই। মানুষ বিচারক দুই পক্ষের কথা শোনেন, তারপর একটা বেছে নিতে হয়। যে গুছিয়ে কথা বলে, সে তাঁকে ভুল বোঝাতেও পারে। এখানে বিচারকের কাছে কিছু এনে হাজির করতে হয় না। তাবারীর ব্যাখ্যায় দুই পক্ষ যা করেছে তা আগে থেকেই তাঁর জানা। কাউকে কথা বলতে ডাকার আগেই আয়াত তা জানিয়ে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question to One Already Certain",
+          "bn": "যিনি নিশ্চিত, তাঁকেই প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Alam ta'lam: do you not know? At-Tabari fills in who is addressed, do you not know, O Muhammad, and al-Muyassar has O Messenger. Neither treats the question as a sign that he did not know. Al-Qurtubi's gloss says the opposite. Since you have known this, O Muhammad, and are certain of it, then know that He also knows what you all differ over, and so He judges between you. The question starts from something settled and moves on to the matter that hurts.",
+            "bn": "আলাম তা'লাম: তুমি কি জানো না? কাকে বলা হচ্ছে, তাবারী তা নাম ধরে জানিয়ে দেন: হে মুহাম্মাদ, আপনি কি জানেন না? মুয়াসসার বলে, হে রাসূল। নবী ﷺ জানতেন না, প্রশ্ন থেকে এমন অর্থ এ দুই ব্যাখ্যার কোনোটিই বের করে না। কুরতুবীর ব্যাখ্যা বরং উল্টো দিকে যায়। হে মুহাম্মাদ, এ কথা যখন আপনি জেনেছেন আর নিশ্চিত হয়েছেন, তখন এও জেনে রাখুন, তোমরা যা নিয়ে মতভেদ করছ তাও তিনি জানেন, আর তাই তিনিই তোমাদের মাঝে ফয়সালা করবেন। প্রশ্নটা শুরু হয় জানা জিনিস থেকে, তারপর পৌঁছায় সেই জায়গায় যেখানে কষ্ট।"
+          },
+          {
+            "en": "Al-Qurtubi then records a second view without naming who held it. It has been said, he writes, that this is istifham taqrir lil-ghayr, a question meant to draw an admission from someone other than the person addressed. On that view the words are spoken to the Prophet ﷺ while others are the ones being brought to admit it. He gives the two readings one after the other and does not weigh them.",
+            "bn": "এরপর কুরতুবী আরেকটি মত আনেন, কার মত তা বলেন না। তিনি লেখেন, বলা হয়েছে, এ হলো ইসতিফহামু তাকরীর লিল-গাইর: এমন প্রশ্ন, যা একজনকে করা হয় অন্য কারও মুখ থেকে স্বীকৃতি আদায় করতে। এ মতে কথাটা বলা হচ্ছে নবী ﷺ-কে, কিন্তু তা স্বীকার করানো হচ্ছে অন্যদের দিয়ে। দুটি ব্যাখ্যা তিনি পরপর রেখে দেন, কোনটা বেশি জোরালো তা বলেন না।"
+          },
+          {
+            "en": "The same opening, alam ta'lam anna Allah, stands in three other verses: 2:106, 2:107 and 5:40. In 2:106 what follows is His power over all things, and in 2:107 and 5:40 it is His dominion over the heavens and the earth. Only here is the listener asked about Allah's knowledge. That fits the place, as we read it. After a promise of judgement, the first thing a wronged person needs to hear is less that the Judge is strong than that He knows what happened.",
+            "bn": "আলাম তা'লাম আন্নাল্লাহ, ঠিক এই শুরুটা আরও তিনটি আয়াতে আছে: ২:১০৬, ২:১০৭ ও ৫:৪০। ২:১০৬ আয়াতে এর পরে আসে সবকিছুর উপর তাঁর ক্ষমতার কথা। ২:১০৭ ও ৫:৪০ আয়াতে আসে আসমান ও যমীনে তাঁর রাজত্বের কথা। শুধু এখানেই প্রশ্নটা আল্লাহর জ্ঞান নিয়ে। আমাদের মনে হয়, জায়গাটার সঙ্গে তা মানায়। বিচারের ওয়াদা শোনার পর মজলুম মানুষ সবার আগে শুনতে চায়, কী ঘটেছিল বিচারক তা জানেন। তাঁর ক্ষমতার কথা আসে এর পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Outward, Inward, Early, Late",
+          "bn": "বাইরে-ভেতরে, আগে-পরে"
+        },
+        "p": [
+          {
+            "en": "Ma fi as-sama'i wal-ard: what is in the heaven and the earth. At-Tabari opens the phrase to its full width, all that is in the seven heavens and the seven earths, with nothing of it hidden from Him. Ibn Kathir explains it in words the Qur'an uses elsewhere: not an atom's weight escapes Him in the earth or in the heaven, nor anything smaller than that or larger. Those words have their own place in the reflections on 10:61 and 34:3, and need not be gone through again here.",
+            "bn": "মা ফিস-সামাই ওয়াল আরদ: আসমান আর যমীনে যা কিছু আছে। তাবারী কথাটাকে পুরো মেলে ধরেন: সাতটি আসমান আর সাতটি যমীনে যা আছে তার সবটুকু, কিছুই তাঁর কাছে গোপন নয়। ইবন কাসীর ব্যাখ্যা করেন কুরআনেরই অন্য জায়গার ভাষায়: যমীনে বা আসমানে অণু পরিমাণ জিনিসও তাঁর অগোচরে থাকে না, তার চেয়ে ছোটও না, বড়ও না। সে কথাগুলোর আলোচনা আছে ১০:৬১ ও ৩৪:৩ আয়াতে, এখানে আবার বলার দরকার নেই।"
+          },
+          {
+            "en": "As-Sa'di counts along other lines. Nothing is concealed from Him, he writes, of the outward side of matters or their inward side, the hidden or the plain, the earlier or the later. Put that list beside 22:69 and it reads like an inventory of a quarrel: what was said aloud and what was meant by it, what each side kept back, who began it, and what came of it long afterwards. The list is as-Sa'di's. Laying it over the dispute is offered here only as a reflection.",
+            "bn": "সা'দী গোনেন অন্যভাবে। তিনি লেখেন, কোনো বিষয়ের বাইরের দিক বা ভেতরের দিক, গোপন বা প্রকাশ্য, আগের বা পরের, কিছুই তাঁর কাছে লুকানো নয়। তালিকাটা ২২:৬৯ আয়াতের পাশে রাখলে মনে হয় যেন একটা ঝগড়ারই হিসাব: মুখে কী বলা হয়েছিল আর মনে কী ছিল, কোন পক্ষ কী চেপে গেছে, শুরু করেছিল কে, আর অনেক পরে তার ফল কী দাঁড়াল। তালিকাটা সা'দীর। ঝগড়ার সঙ্গে মিলিয়ে দেখাটা শুধু আমাদের একটা ভাবনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the First Pointer Lands",
+          "bn": "প্রথম 'তা' কোন দিকে ফেরে"
+        },
+        "p": [
+          {
+            "en": "Inna dhalika fi kitab: indeed, that is in a Book. The verse uses the pointing word dhalika, that, two times and explains it neither time, and the commentators divide over both. For the first, at-Tabari answers that it is Allah's knowledge of what is in the heaven and the earth. Al-Muyassar says the same, a complete knowledge that He has set down. Al-Baghawi's gloss is a single word, kulluhu, all of it, and al-Qurtubi has everything that runs its course in the world, written with Allah.",
+            "bn": "ইন্না যালিকা ফী কিতাব: নিশ্চয়ই তা এক কিতাবে আছে। যালিকা, মানে 'তা' বা 'ওটা', শব্দটি আয়াতে দুইবার এসেছে। কোনোবারই বলা হয়নি এর ইশারা কোন দিকে, আর দুবারই তাফসীরকারদের মত আলাদা। প্রথমটির বেলায় তাবারীর জবাব: আসমান আর যমীনে যা আছে, সে সম্পর্কে আল্লাহর জ্ঞান। মুয়াসসারও তাই বলে, পূর্ণ এক জ্ঞান, যা তিনি লিখে রেখেছেন। বাগাভীর ব্যাখ্যা একটিমাত্র শব্দ, কুল্লুহু, অর্থাৎ সবটাই। আর কুরতুবী বলেন, জগতে যা কিছু ঘটে চলে, সব আল্লাহর কাছে লেখা।"
+          },
+          {
+            "en": "Ibn Jurayj, whom at-Tabari quotes, reaches further back. When he came to the words indeed, that is in a Book, he explained them with the sentence of 22:69: Allah will judge between you on the Day of Resurrection concerning that over which you used to differ. On his reading the thing in the Book is the judgement. The first group hears the whole of heaven and earth in that small word, and the quarrel is in the Book because everything is. Ibn Jurayj hears the quarrel's own verdict, named directly.",
+            "bn": "ইবন জুরাইজ তাকান আরও পেছনে। তাঁর কথা তাবারীই উদ্ধৃত করেন। 'নিশ্চয়ই তা এক কিতাবে আছে', এ কথার ব্যাখ্যায় তিনি শুনিয়ে দেন ২২:৬৯ আয়াতের বাক্যটা: তোমরা যা নিয়ে মতভেদ করতে, কিয়ামতের দিন আল্লাহ তার ফয়সালা করবেন। তাঁর মতে কিতাবে যা আছে তা হলো সেই ফয়সালা। প্রথম দলের কাছে ছোট্ট 'তা' শব্দটার ভেতরে গোটা আসমান-যমীন। সবকিছু কিতাবে আছে, তাই ঝগড়াটাও আছে। ইবন জুরাইজের কাছে শব্দটা সরাসরি ঝগড়ার রায়টাকেই বোঝায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Join It to What Is Nearer",
+          "bn": "কাছের কথার সঙ্গেই জোড়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says why he does not follow Ibn Jurayj, and the reason is a rule of reading. The word that, he writes, is nearer to do you not know that Allah knows what is in the heaven and the earth than it is to Allah will judge between you. Joining it to the nearer words is therefore more fitting than joining it to the more distant ones. He does not call Ibn Jurayj's meaning false. He weighs how far apart the words stand and lets the shorter distance decide.",
+            "bn": "ইবন জুরাইজের মত তাবারী কেন নেন না, তা তিনি নিজেই জানান। কারণটা আয়াত পড়ার একটি নিয়ম। তিনি লেখেন, 'আল্লাহ তোমাদের মাঝে ফয়সালা করবেন' কথাটার চেয়ে 'তুমি কি জানো না, আসমান আর যমীনে যা আছে আল্লাহ তা জানেন' কথাটা 'তা' শব্দের বেশি কাছে। তাই দূরের কথার চেয়ে কাছের কথার সঙ্গে জোড়াই বেশি মানানসই। ইবন জুরাইজের অর্থকে তিনি ভুল বলেন না। শুধু মেপে দেখেন কোন কথা কত দূরে, আর কম দূরত্বটাকেই প্রাধান্য দেন।"
+          },
+          {
+            "en": "The rule is modest and useful. A reader who meets a that or a this in the Qur'an can ask first what stands beside it, and look further away only when something requires it. Ibn Jurayj's reading keeps something else in view, the subject of the passage, which is a dispute and its settlement. At-Tabari's preference is reported here as his own, and the other reading stands beside it.",
+            "bn": "নিয়মটা সাদামাটা, কিন্তু কাজের। কুরআনে 'তা' বা 'এটা' সামনে এলে পাঠক প্রথমে দেখতে পারেন, পাশে কোন কথা আছে। দূরে তাকানোর দরকার পড়ে তখনই, যখন তার কোনো কারণ থাকে। ইবন জুরাইজের ব্যাখ্যা চোখ রাখে আরেক জিনিসে, গোটা আলোচনার প্রসঙ্গে, আর সে প্রসঙ্গ হলো এক ঝগড়া আর তার ফয়সালা। তাবারীর পছন্দ তাঁর নিজের বলেই এখানে জানানো হলো, অন্য ব্যাখ্যাটাও তার পাশে রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Judge, to Write, to Know",
+          "bn": "বিচার, লেখা, নাকি জানা"
+        },
+        "p": [
+          {
+            "en": "Inna dhalika 'ala Allahi yasir: indeed, that is easy for Allah. The pointer returns, and now there are three answers. Ibn Jurayj again says the judging, His judgement on the Day of Resurrection, and explains that the words about heaven, earth and Book were said in between. Al-Qurtubi gives this sense first and in his own voice: deciding between those who differ is easy for Allah. On this reading the verse ends where 22:69 began, with the verdict.",
+            "bn": "ইন্না যালিকা আলাল্লাহি ইয়াসীর: নিশ্চয়ই তা আল্লাহর জন্য সহজ। 'তা' আবার ফিরে এল, আর এবার জবাব তিনটি। ইবন জুরাইজ এবারও বলেন, ফয়সালা করা, কিয়ামতের দিন তাঁর বিচার। তাঁর ব্যাখ্যায় আসমান, যমীন আর কিতাবের কথাটা বলা হয়েছে মাঝখানে। কুরতুবী এই অর্থটাই আগে আনেন, নিজের কথা হিসেবে: যারা মতভেদ করে তাদের মাঝে ফয়সালা করা আল্লাহর জন্য সহজ। এভাবে পড়লে আয়াতটা শেষ হয় সেখানেই, যেখান থেকে ২২:৬৯ শুরু হয়েছিল: ফয়সালার কথায়।"
+          },
+          {
+            "en": "Others, at-Tabari reports, say it is the writing: what the Pen was commanded to write in the Preserved Tablet, all that is to be, is easy for Allah, with easy glossed as hayyin, light. He prefers this, by his rule again, since the Book is the neighbouring phrase and the judgement lies far off with a whole clause in the way. Al-Qurtubi gives it second, under it has been said. Al-Baghawi and al-Muyassar take a third road: what is easy for Him is the knowing, His knowledge of all of it.",
+            "bn": "তাবারী জানান, অন্যরা বলেন এ হলো লেখা। লাওহে মাহফূজে যা কিছু হবে তা লিখতে কলমকে হুকুম করা হয়েছিল, সেই লেখা আল্লাহর জন্য সহজ। সহজ শব্দের অর্থ সেখানে বলা হয়েছে হাইয়িন, মানে হালকা। তিনি এ মতটাই বেছে নেন, আবারও সেই নিয়মে: কিতাবের কথাটা একেবারে পাশে, আর ফয়সালার কথা অনেক দূরে, মাঝখানে গোটা একটা বাক্য। কুরতুবী একে আনেন দ্বিতীয় মত হিসেবে, 'বলা হয়েছে' বলে। বাগাভী ও মুয়াসসার যান তৃতীয় পথে: তাঁর জন্য যা সহজ তা হলো জানা, এই সবকিছু সম্পর্কে তাঁর জ্ঞান।"
+          },
+          {
+            "en": "The same sentence, word for word, closes 29:19, 35:11 and 57:22. In 29:19 it follows creation begun and then repeated. In 35:11 and 57:22, as here, a Book has just been mentioned, first with the length of lives and then with calamities. The reflection on 57:22 and 57:23 asks what that means there. In each place the wording is the same, and the listener looks back a few words to learn what is being called easy.",
+            "bn": "হুবহু এই বাক্যটা দিয়ে শেষ হয় ২৯:১৯, ৩৫:১১ ও ৫৭:২২ আয়াতও। ২৯:১৯ আয়াতে এর আগে আছে সৃষ্টির শুরু আর তার পুনরাবৃত্তির কথা। ৩৫:১১ ও ৫৭:২২ আয়াতে, ঠিক এখানকার মতোই, এর একটু আগে এক কিতাবের কথা এসেছে; প্রথমটায় মানুষের আয়ুর সঙ্গে, দ্বিতীয়টায় মুসীবতের সঙ্গে। সেখানে 'তা' বলতে কী বোঝায়, সে আলোচনা আছে ৫৭:২২ ও ৫৭:২৩ আয়াতের পাতায়। সব জায়গায় বাক্য একই। কোন কাজটা আল্লাহর কাছে সহজ, তা জানতে শ্রোতাকে কয়েক শব্দ পেছনে তাকাতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Book That Agrees With Events",
+          "bn": "ঘটনার সঙ্গে মেলে যে কিতাব"
+        },
+        "p": [
+          {
+            "en": "Which Book is it? At-Tabari and al-Qurtubi say the Mother of the Book; Ibn Kathir, al-Baghawi, as-Sa'di and al-Muyassar say the Preserved Tablet. Ibn Kathir supports the verse with two narrations, that the measures of creation were fixed long before the heavens and the earth, and that the Pen was told to write. The first is read at 11:56 in Muslim's wording, the second at 96:4 in Abu Dawud's. He and at-Tabari also relay sayings of early figures on the Tablet and the Pen, without grading them, and nothing is built on those here.",
+            "bn": "কোন কিতাব? তাবারী ও কুরতুবী বলেন উম্মুল কিতাব, মূল কিতাব। ইবন কাসীর, বাগাভী, সা'দী আর মুয়াসসার বলেন লাওহে মাহফূজ, সংরক্ষিত ফলক। আয়াতের সমর্থনে ইবন কাসীর দুটি হাদীস আনেন। একটি বলে, সৃষ্টির সবকিছুর পরিমাণ ঠিক করা হয়েছে আসমান ও যমীনের অনেক আগে। অন্যটি বলে, কলমকে লিখতে বলা হয়েছিল। প্রথমটি মুসলিমের ভাষায় আছে ১১:৫৬ আয়াতের আলোচনায়, দ্বিতীয়টি আবু দাউদের ভাষায় ৯৬:৪ আয়াতের আলোচনায়। লাওহ আর কলম নিয়ে প্রথম যুগের কয়েকজনের কথাও তিনি ও তাবারী আনেন, তবে সেগুলোর মান বলেন না। তাই এখানে সেগুলোর উপর কিছু দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "As-Sa'di ends with a phrase worth stopping at. Allah writes all this in a Book that is mutabiq lil-waqi', in agreement with what actually happens. The contrast that follows is ours. The records people keep drift away from events. A witness forgets, a clerk writes the wrong name, and a family tells a story until the telling replaces the day itself. In the Book as-Sa'di describes, no such gap opens between what took place and what is written.",
+            "bn": "সা'দী শেষে একটা কথা বলেন, যেখানে একটু থামা দরকার। আল্লাহ এই সবকিছু লেখেন এমন এক কিতাবে, যা মুতাবিকুন লিল-ওয়াকি', অর্থাৎ বাস্তবে যা ঘটে তার সঙ্গে মিলে যায়। এর পরের তুলনাটা আমাদের। মানুষের রাখা হিসাব ঘটনা থেকে ধীরে ধীরে সরে যায়। সাক্ষী ভুলে যায়, যে লেখে সে ভুল নাম লিখে ফেলে। পরিবারে একটা গল্প এতবার বলা হয় যে আসল দিনটার জায়গা গল্পটাই নিয়ে নেয়। সা'দী যে কিতাবের কথা বলেন, সেখানে যা ঘটেছে আর যা লেখা আছে তার মাঝে এমন কোনো ফাঁক নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Beyond Picturing, Yet Easy",
+          "bn": "কল্পনায় ধরে না, তবু সহজ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di allows for the difficulty a listener feels, and puts it on our side. Even if you cannot take in the picture of it, he writes, it is easy for Allah to encompass all things in knowledge and to write that in a Book. People measure how hard a thing is by the strain of imagining it. The verse gives a different measure. Al-Muyassar says it briefly: this is an easy matter for Allah, whom nothing renders incapable.",
+            "bn": "কথাটা শ্রোতার কাছে কঠিন লাগতে পারে। সা'দী তা মেনে নেন, আর জানিয়ে দেন, সীমাটা আমাদের। তিনি লেখেন, তোমাদের কল্পনায় তা পুরোটা না ধরলেও, সবকিছুকে জ্ঞানে ঘিরে রাখা আর তা এক কিতাবে লিখে রাখা আল্লাহর জন্য সহজ। কোনো কাজ কত কঠিন, মানুষ তা মাপে ভাবতে গিয়ে কতটা হাঁপিয়ে ওঠে তা দিয়ে। আয়াত দেয় অন্য মাপ। মুয়াসসার সংক্ষেপে বলে, এ আল্লাহর জন্য সহজ ব্যাপার, কোনো কিছুই তাঁকে অক্ষম করতে পারে না।"
+          },
+          {
+            "en": "Most people carry some quarrel whose full story was never told: a division of property, a word repeated wrongly, a kindness nobody acknowledged. The verse does not promise that it will be settled this week. It says that the whole of it is known, and that none of it is hard for the One who will judge. A person can then stop rehearsing the case. The same knowledge covers the part that he himself left out when he told it, and that is worth putting right while there is time.",
+            "bn": "প্রায় সবার জীবনেই এমন একটা ঝগড়া থাকে, যার পুরো কথা কখনো বলা হয়নি: সম্পত্তির ভাগ, ভুলভাবে ছড়ানো একটা কথা, কিংবা কোনো উপকার, যা কেউ স্বীকার করেনি। এ সপ্তাহেই তার মীমাংসা হবে, আয়াত এমন ওয়াদা দেয় না। আয়াত বলে, পুরোটাই জানা আছে, আর যিনি ফয়সালা করবেন তাঁর জন্য এর কিছুই কঠিন নয়। তখন নালিশটা বারবার মনে মনে সাজানো থামানো যায়। তবে নিজে বলার সময় যেটুকু চেপে যাওয়া হয়েছে, সেটুকুও সেই জ্ঞানের ভেতরে। সময় থাকতে তা শুধরে নেওয়াই ভালো।"
+          },
+          {
+            "en": "The people in dispute here were the idolaters who argued with the Prophet ﷺ in his own day, as the reflection on 22:69 sets out. The verse describes what Allah knows and leaves the verdict with Him. It licenses nothing against any living person or community, and it gives no reader leave to announce what is written in that Book about someone else. What it leaves us is a question with its answer already inside it: do you not know that Allah knows?",
+            "bn": "এখানে যাদের সঙ্গে বিরোধ, তারা ছিল নবী ﷺ-এর যুগের মুশরিক, যারা তাঁর সঙ্গে তর্ক করত। ২২:৬৯ আয়াতের আলোচনায় সে কথা আছে। এ আয়াত আল্লাহর জ্ঞানের কথা বলে আর ফয়সালা তাঁর হাতেই রাখে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। সেই কিতাবে অন্য কারও ব্যাপারে কী লেখা আছে, তা ঘোষণা করার অধিকারও কোনো পাঠককে দেয় না। আমাদের হাতে থাকে একটা প্রশ্ন, যার জবাব তার ভেতরেই আছে: তুমি কি জানো না যে আল্লাহ জানেন?"
+          }
+        ]
+      }
+    ]
+  },
   "22:71": {
     "sections": [
       {

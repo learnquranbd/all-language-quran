@@ -63773,6 +63773,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Bring only news you are sure of, say it truthfully and with respect, and when someone smaller than you knows what you do not, hear them out.",
     "lessonBn": "যে খবরে আপনি নিশ্চিত, শুধু সেটাই আনুন, সত্য করে আর আদব রেখে বলুন। আর আপনার চেয়ে ছোট কেউ যদি এমন কিছু জানে যা আপনি জানেন না, তার কথা শেষ পর্যন্ত শুনুন।"
+  },
+  "22:70": {
+    "reflectionEn": "An argument can go on in the head long after the voices have stopped. I should have said this. They never admitted that. Nobody knows what really happened. The verse before this one leaves the quarrel to Allah's judgement, and this verse says why it is safe there. He knows what is in the heaven and the earth, the part that was spoken and the part that was swallowed. It is in a Book, and that is easy for Him. So I can put my case down; it will not be lost if I stop repeating it. But that Book was not written from my side of the story. Whatever I left out when I told it is known as well.",
+    "reflectionBn": "গলার আওয়াজ থেমে যায়, কিন্তু ঝগড়াটা মাথার ভেতরে চলতেই থাকে। এই কথাটা বলা উচিত ছিল। ওরা তো ওটা স্বীকারই করল না। আসলে কী হয়েছিল, কেউ জানে না। এর আগের আয়াত ঝগড়ার ফয়সালা আল্লাহর হাতে তুলে দেয়। আর এ আয়াত বলে, সেখানে তা কেন নিরাপদ। আসমান আর যমীনে যা আছে সব তিনি জানেন; যা মুখে বলা হয়েছে তাও, যা গিলে ফেলা হয়েছে তাও। সব এক কিতাবে আছে, আর তাঁর জন্য তা সহজ। তাই আমার নালিশটা আমি নামিয়ে রাখতে পারি। বারবার না বললেও তা হারিয়ে যাবে না। তবে সেই কিতাব আমার পক্ষ নিয়ে লেখা হয়নি। বলার সময় আমি যেটুকু চেপে গেছি, সেটুকুও তাঁর জানা।",
+    "pointsEn": [
+      "Which old quarrel do I still replay, as if it would be lost the moment I stopped?",
+      "When I tell that story to others, which part do I leave out?",
+      "Is there something I am afraid nobody saw, and does it change anything that Allah knows it?",
+      "Do I want a true judgement between us, or only one that goes my way?",
+      "What would I put right today if I remembered that my own words are known too?"
+    ],
+    "pointsBn": [
+      "কোন পুরোনো ঝগড়া আমি এখনো মনে মনে চালিয়ে যাচ্ছি, যেন থামলেই তা হারিয়ে যাবে?",
+      "অন্যদের কাছে ঘটনাটা বলার সময় কোন অংশটা আমি বাদ দিয়ে যাই?",
+      "এমন কিছু কি আছে, যা কেউ দেখেনি বলে আমার ভয় হয়? আল্লাহ তা জানেন, এতে কি আমার কাছে কিছু বদলায়?",
+      "আমি কি আমাদের মাঝে সত্যিকারের ফয়সালা চাই, নাকি শুধু নিজের পক্ষে রায় চাই?",
+      "আমার নিজের কথাগুলোও তাঁর জানা, এটা মনে থাকলে আজ আমি কোন জিনিসটা শুধরে নিতাম?"
+    ],
+    "lessonEn": "Allah judges with full knowledge, and all of it is in a Book. Put down the quarrel you keep replaying, and be honest about your own part in it.",
+    "lessonBn": "আল্লাহ ফয়সালা করেন সব জেনে, আর সবকিছু এক কিতাবে লেখা আছে। যে ঝগড়া মনে মনে বারবার চালান, তা নামিয়ে রাখুন, আর তাতে নিজের ভাগটুকু সৎভাবে মেনে নিন।"
   }
 };
 
