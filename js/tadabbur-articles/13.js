@@ -627,6 +627,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "13:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "If Anything Should Surprise You",
+          "bn": "অবাক যদি হতেই হয়"
+        },
+        "p": [
+          {
+            "en": "The surah has just led its listener past a spread earth, paired fruits and neighbouring plots that drink one water (13:3 and 13:4), and it closed those verses on people who think and people who reason. Then it turns: wa-in ta'jab fa-'ajabun qawluhum, and if you wonder, then wondrous is their saying. Al-Baghawi notes that the address is to the Messenger of Allah ﷺ, and describes wonder as a change in the self at the sight of what custom holds far-fetched.",
+            "bn": "সূরাটি এইমাত্র শ্রোতাকে ঘুরিয়ে এনেছে বিছানো জমিন, জোড়ায় জোড়ায় ফল আর পাশাপাশি এমন সব ভূখণ্ডের পাশ দিয়ে, যারা একই পানি পান করে (১৩:৩ ও ১৩:৪)। আয়াত দুটি শেষ হয়েছে চিন্তাশীল আর বিবেকবান মানুষের কথায়। এবার সুর বদলায়: ওয়া ইন তা'জাব ফা'আজাবুন কাওলুহুম, আর যদি তুমি অবাক হও, তবে অবাক করার মতো তাদের এই কথা। বাগাভী জানান, সম্বোধনটি আল্লাহর রাসূল ﷺ-এর প্রতি। তাঁর ভাষায় বিস্ময় হলো মনের সেই পরিবর্তন, যা অভ্যাসের হিসাবে দূরের কোনো জিনিস দেখলে ঘটে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an remarks that the verse does not spell out why the saying is so strange, and explains the silence by what came before. The earlier verses have already described the works of Allah's perfect power, He who brought all creation from non-being into being, so the listener holds the evidence before the objection is heard. The Muyassar links evidence and objection in the same way: if you wonder, Messenger, that they do not believe after these proofs, the greater wonder is what they say.",
+            "bn": "মাআরিফুল কুরআন লক্ষ করে, কথাটা কেন এত অদ্ভুত, আয়াত তা খুলে বলেনি। এই নীরবতার কারণ সে খোঁজে আগের আয়াতগুলোতে। সেখানে আল্লাহর পূর্ণ ক্ষমতার কাজগুলো বলা হয়ে গেছে, যিনি গোটা সৃষ্টিকে অস্তিত্বহীনতা থেকে অস্তিত্বে এনেছেন। তাই আপত্তি শোনার আগেই শ্রোতার হাতে প্রমাণ এসে গেছে। মুয়াসসারও প্রমাণ আর আপত্তিকে একইভাবে বাঁধে: হে রাসূল, এসব প্রমাণের পরও তারা ঈমান আনে না দেখে যদি অবাক হন, তবে তার চেয়ে বড় বিস্ময় তাদের এই কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wonder at What, Exactly",
+          "bn": "কিসে এই বিস্ময়"
+        },
+        "p": [
+          {
+            "en": "The commentators do not agree on what the first wonder is. Al-Qurtubi's opening reading is personal: if you wonder, Muhammad, that they deny you after you had been, among them, the truthful and the trustworthy, then more wondrous still is their denial of the raising. At-Tabari looks at their worship: if you wonder at these idolaters, who take as gods things that can neither harm nor benefit. One view in al-Baghawi joins that worship to all they had seen of Allah's power, and Ma'arif brings both strands together, the refused prophet and the lifeless stones.",
+            "bn": "প্রথম বিস্ময়টা কী নিয়ে, তাফসীরকারেরা সে ব্যাপারে একমত নন। কুরতুবীর প্রথম ব্যাখ্যাটি নবীজি ﷺ-এর নিজের জীবন ছুঁয়ে যায়: হে মুহাম্মাদ, তাদের কাছে আপনি ছিলেন সত্যবাদী, বিশ্বস্ত। এরপরও তারা আপনাকে অস্বীকার করে, এতে যদি অবাক হন, তবে তার চেয়েও বিস্ময়কর তাদের পুনরুত্থান অস্বীকার করা। তাবারী তাকান তাদের উপাসনার দিকে: এই মুশরিকরা এমন জিনিসকে উপাস্য বানায়, যা ক্ষতিও করতে পারে না, উপকারও না। বাগাভীর আনা একটি মত এর সঙ্গে জুড়ে দেয় আল্লাহর ক্ষমতার সেসব নিদর্শন, যা তারা দেখেছিল। মাআরিফুল কুরআন দুটি সূত্রই একসঙ্গে আনে: প্রত্যাখ্যাত নবী আর প্রাণহীন পাথর।"
+          },
+          {
+            "en": "Others place the wonder inside the denial itself. For Ibn Kathir it is that they reject the return while they see Allah's signs and admit that He began things when they were nothing. Al-Baghawi's first reading is close to this, and al-Qurtubi records it too: they grant the Maker of the heavens, the earth and the many fruits of one earth, and then refuse the repeat. As-Sa'di allows two senses. You may be wondering at Allah's greatness and the many proofs of His oneness, and then their denial is the real marvel. Or you wonder at their words, and those words deserve it.",
+            "bn": "অন্যরা বিস্ময়টাকে দেখেন অস্বীকারের ভেতরেই। ইবন কাসীরের কাছে অবাক করার বিষয় হলো, তারা আল্লাহর নিদর্শন দেখছে, এ-ও মানছে যে কিছুই যখন ছিল না তখন তিনিই সৃষ্টির সূচনা করেছেন, অথচ ফিরে আসাকে মানছে না। বাগাভীর প্রথম ব্যাখ্যাও এর কাছাকাছি। কুরতুবীও এটি উল্লেখ করেন: আসমান, জমিন আর একই মাটির নানা ফলের স্রষ্টাকে তারা মানে, তারপর দ্বিতীয়বার সৃষ্টির কথা উঠলেই বেঁকে বসে। সা'দী দুটি অর্থের সুযোগ রাখেন। হয়তো আপনি অবাক হচ্ছেন আল্লাহর মহত্ত্বে আর তাঁর একত্বের বহু প্রমাণে, তখন আসল বিস্ময় তাদের অস্বীকার। অথবা আপনি অবাক হচ্ছেন তাদের কথায়, আর সে কথা সত্যিই অবাক হওয়ার মতো।"
+          },
+          {
+            "en": "Al-Qurtubi passes on one more view, under the words it is said: that the verse is about people who deny a Maker altogether. He answers that its arrangement points to the first and second readings, since it goes on to quote a question about being raised from dust. The sides are set down here as theirs, and none is chosen. They do meet in one place. Whichever reading is taken, the sentence quoted next is itself a thing to wonder at.",
+            "bn": "কুরতুবী 'বলা হয়' কথাটি দিয়ে আরও একটি মত আনেন: আয়াতটি তাদের নিয়ে, যারা কোনো স্রষ্টাকেই মানে না। তবে তাঁর মতে আয়াতের বিন্যাস প্রথম ও দ্বিতীয় ব্যাখ্যার দিকেই ইশারা করে, কারণ এরপরই উদ্ধৃত হয়েছে মাটি থেকে আবার ওঠার প্রশ্ন। মতগুলো এখানে যাঁর যাঁর নামে রাখা হলো, কোনোটিকে বেছে নেওয়া হলো না। একটা জায়গায় অবশ্য সবাই মেলেন। যে ব্যাখ্যাই নেওয়া হোক, এর পরে উদ্ধৃত বাক্যটি নিজেই এক বিস্ময়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dust, With No Bones Named",
+          "bn": "শুধু মাটি, হাড়ের কথা নেই"
+        },
+        "p": [
+          {
+            "en": "A-idha kunna turaban a-inna la-fi khalqin jadid: when we are dust, shall we really be in a new creation? At-Tabari fills in what they meant: once we are dust, and have decayed and ceased to be, will our making be renewed, and shall we be returned as a new creation, just as we were before we died? He hears in it a denial of Allah's power and a refusal of reward, punishment and the raising after death. As-Sa'di gives its tone: this is far off, utterly impossible, or so they claimed.",
+            "bn": "আ-ইযা কুন্না তুরাবান আ-ইন্না লাফী খালকিন জাদীদ: আমরা যখন মাটি হয়ে যাব, তখন কি সত্যিই নতুন সৃষ্টিতে আসব? তারা কী বোঝাতে চেয়েছিল, তাবারী তা খুলে বলেন: আমরা মাটি হয়ে, ক্ষয়ে গিয়ে, নিঃশেষ হয়ে যাওয়ার পর কি আমাদের আবার গড়া হবে, মৃত্যুর আগে যেমন ছিলাম ঠিক তেমন নতুন সৃষ্টি হয়ে ফিরব? তিনি এতে শোনেন আল্লাহর ক্ষমতাকে মিথ্যা বলা, আর পুরস্কার, শাস্তি ও মৃত্যুর পরের পুনরুত্থানকে অস্বীকার করা। সা'দী ধরিয়ে দেন কথার সুরটা: এ তো বহু দূরের কথা, একেবারেই অসম্ভব, অন্তত তাদের দাবি তা-ই।"
+          },
+          {
+            "en": "The objection returns across the Qur'an: bones and crumbled fragments in 17:49, dust and bones in 23:82, 37:16 and 56:47. Here only dust is named. The closing words, a new creation, are heard again in 34:7, which Ma'arif al-Qur'an sets beside this verse. There the deniers point in mockery to a man who tells people that, once torn completely to pieces, they will be created anew. In that scene they hold up the promise as the strange thing. This verse calls their own sentence strange.",
+            "bn": "আপত্তিটি কুরআনে বারবার ফিরে আসে: ১৭:৪৯ আয়াতে হাড় আর চূর্ণ টুকরোর কথায়, ২৩:৮২, ৩৭:১৬ ও ৫৬:৪৭ আয়াতে মাটি ও হাড়ের কথায়। এখানে নাম এসেছে শুধু মাটির। শেষের 'নতুন সৃষ্টি' কথাটি আবার শোনা যায় ৩৪:৭ আয়াতে, যেটি মাআরিফুল কুরআন এ আয়াতের পাশে রাখে। সেখানে অস্বীকারকারীরা ঠাট্টা করে এমন এক মানুষের দিকে আঙুল তোলে, যিনি বলেন, পুরোপুরি ছিন্নভিন্ন হয়ে যাওয়ার পরও মানুষকে নতুন করে সৃষ্টি করা হবে। ওই দৃশ্যে তারা ওয়াদাটাকেই আজব বলে তুলে ধরে। আর এখানে আয়াত আজব বলছে তাদের নিজেদের কথাকে।"
+          },
+          {
+            "en": "The question is asked twice, on a-idha and again on a-inna. The grammarians at-Tabari quotes explain this in different ways, but they put the real question on the second: not when we are dust, but shall we be made anew. The reciters differ as well. Al-Baghawi reports that Nafi', al-Kisa'i and Ya'qub ask only at the first word, Abu Ja'far and Ibn 'Amir only at the second, and the rest at both, as the Arabic above has it.",
+            "bn": "প্রশ্নটা করা হয়েছে দুবার, একবার আ-ইযা শব্দে, আবার আ-ইন্না শব্দে। তাবারী যে ব্যাকরণবিদদের কথা আনেন, তাঁরা এর ব্যাখ্যা দেন ভিন্ন ভিন্নভাবে, তবে আসল প্রশ্নটা রাখেন দ্বিতীয় জায়গায়: কখন মাটি হব তা নয়, আবার সৃষ্টি হব কি না। কারীদের পাঠেও ভিন্নতা আছে। বাগাভী জানান, নাফি', কিসাঈ ও ইয়াকূব প্রশ্ন রাখেন শুধু প্রথম শব্দে, আবু জা'ফর ও ইবন আমির শুধু দ্বিতীয় শব্দে, আর বাকিরা দুই জায়গাতেই, উপরের আরবিতে যেমন আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Making Is Harder",
+          "bn": "কোন সৃষ্টিটা কঠিন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir turns their own admission into the argument. They accept that Allah began things that were once nothing worth mentioning, so they have already granted, and seen, something more wondrous than what they reject. Everyone with knowledge and reason knows, he says, that creating the heavens and the earth is greater than creating people, and that for Him who began creation, repeating it is easy. He quotes 46:33, where He who created the heavens and the earth, and did not fail in creating them, is able to give life to the dead. The article on 40:57 takes that comparison further.",
+            "bn": "ইবন কাসীর তাদের স্বীকারোক্তিকেই যুক্তি বানিয়ে দেন। তারা মানে, যা একসময় উল্লেখ করার মতো কিছুই ছিল না, আল্লাহ তার সূচনা করেছেন। তার মানে যেটা তারা অস্বীকার করছে, তার চেয়েও বিস্ময়কর জিনিস তারা আগেই মেনে নিয়েছে, চোখেও দেখেছে। তিনি বলেন, জ্ঞান ও বিবেক আছে এমন প্রত্যেকেই জানে, আসমান-জমিনের সৃষ্টি মানুষ সৃষ্টির চেয়ে বড়, আর যিনি সৃষ্টির সূচনা করেছেন, আবার সৃষ্টি করা তাঁর জন্য সহজ। তিনি ৪৬:৩৩ আয়াত উদ্ধৃত করেন: যিনি আসমান ও জমিন সৃষ্টি করেছেন আর তা সৃষ্টি করতে অপারগ হননি, তিনি মৃতকে জীবন দিতেও সক্ষম। ৪০:৫৭ আয়াতের আলোচনায় এই তুলনাটি আরও বিস্তারে আছে।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, draws the question from their own bodies. They had seen Allah's power and the likenesses He struck for them, and He had shown them the life of the dead in the dead earth. Do they not see that they were created from a drop? Then which is harder, creation from a drop or creation from dust and bones? Al-Baghawi adds that people's hearts are settled on this: repeating is easier than beginning. What easier means when it is said of Allah is explored under 30:27.",
+            "bn": "তাবারীর বর্ণনায় ইবন যায়দ প্রশ্নটা তোলেন তাদের নিজেদের শরীর থেকেই। তারা আল্লাহর ক্ষমতা দেখেছে, তাঁর দেওয়া দৃষ্টান্তও দেখেছে। মৃত জমিনে মৃতের জীবন পাওয়াও আল্লাহ তাদের দেখিয়েছেন। তারা কি দেখে না, তাদের সৃষ্টি করা হয়েছে এক ফোঁটা থেকে? তাহলে কোনটা কঠিন, এক ফোঁটা থেকে সৃষ্টি, নাকি মাটি আর হাড় থেকে? বাগাভী যোগ করেন, মানুষের মনে এ কথা বসে আছে যে শুরু করার চেয়ে আবার করা সহজ। আল্লাহর বেলায় 'সহজ' বলতে কী বোঝায়, সে আলোচনা আছে ৩০:২৭ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Comparison Slipped",
+          "bn": "তুলনাটা যেখানে পিছলে গেল"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di names the fault in the reasoning. In their ignorance they measured the power of the Creator by the power of the created. They saw that no creature could do such a thing, and supposed that it was closed to the Creator too. And they forgot, he adds, that Allah created them the first time when they were nothing. What they spoke as a hard question about Allah was really a report about themselves, about how far their own hands could reach. The articles on 17:49 and 36:78 follow the same false measure in other sayings.",
+            "bn": "যুক্তির ভুলটা সা'দী সোজাসুজি ধরিয়ে দেন। অজ্ঞতার কারণে তারা স্রষ্টার ক্ষমতা মেপেছে সৃষ্টির ক্ষমতা দিয়ে। তারা দেখল, কোনো সৃষ্টিই এমন কাজ করতে পারে না। তাই ধরে নিল, স্রষ্টার পক্ষেও তা অসম্ভব। আর ভুলে গেল, তিনি বলেন, আল্লাহ তাদের প্রথমবার সৃষ্টি করেছিলেন যখন তারা কিছুই ছিল না। কথাটা তারা তুলেছিল আল্লাহ সম্পর্কে কঠিন এক প্রশ্ন হিসেবে। আসলে তা ছিল নিজেদেরই বিবরণ, নিজেদের হাত কতদূর পৌঁছায় তার হিসাব। একই ভুল মাপকাঠি তাদের অন্য কথায় কীভাবে এসেছে, তা আছে ১৭:৪৯ ও ৩৬:৭৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an arrives at the same place: they failed to recognise Allah's power and pictured it on the analogy of their own. It adds a detail about effort. When people make something new, the difficulties come the first time, and making it again is easy. By their own experience, then, the second making should have troubled them less than the first. As for dust scattered far and wide, it points to the living body, which Allah has already put together from many places, a reflection set out in the article on 50:4.",
+            "bn": "মাআরিফুল কুরআনও একই জায়গায় পৌঁছায়: তারা আল্লাহর ক্ষমতা চিনতে পারেনি, তাকে ভেবেছে নিজেদের ক্ষমতার মতো করে। মানুষের পরিশ্রম নিয়েও সে একটা কথা বলে। মানুষ যখন নতুন কিছু বানায়, কষ্টটা হয় প্রথমবারে, আবার বানানো সহজ হয়ে যায়। তাহলে নিজেদের অভিজ্ঞতা থেকেই তো দ্বিতীয় সৃষ্টিটা তাদের কাছে প্রথমটার চেয়ে কম কঠিন লাগার কথা। আর দূর-দূরান্তে ছড়িয়ে পড়া ধুলোর প্রশ্নে সে দেখায় জীবিত দেহটাকেই, যা আল্লাহ নানা জায়গা থেকে এনে আগেই গড়ে দিয়েছেন; এই ভাবনাটি আছে ৫০:৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those, Three Times Over",
+          "bn": "ওরাই, ওরাই, ওরাই"
+        },
+        "p": [
+          {
+            "en": "After the quotation the verse says ula'ika, those, three times: those who disbelieved in their Lord, those with collars on their necks, those who are companions of the Fire. Each adds a step: what they have done, what is on them, where they stay. At-Tabari explains the companions as inhabitants who neither die in the Fire nor leave it. Their question was about dust, yet the verse hears it as a matter between them and their Lord, who made people out of dust to begin with.",
+            "bn": "উদ্ধৃতির পর আয়াত উলাইকা, অর্থাৎ 'ওরাই' কথাটি বলে তিনবার: ওরাই তাদের রবকে অস্বীকার করেছে, ওদেরই গলায় বেড়ি, ওরাই আগুনের অধিবাসী। প্রতিবার কথা এক ধাপ এগোয়: তারা কী করেছে, তাদের উপর কী আছে, তারা কোথায় থাকবে। তাবারী অধিবাসী কথাটির ব্যাখ্যা দেন: তারা আগুনের বাসিন্দা, সেখানে মরবেও না, সেখান থেকে বেরও হবে না। তারা প্রশ্ন করেছিল মাটি নিয়ে, কিন্তু আয়াত সেটিকে দেখছে তাদের আর তাদের রবের মধ্যকার ব্যাপার হিসেবে, যিনি মানুষকে শুরুতে মাটি থেকেই বানিয়েছেন।"
+          },
+          {
+            "en": "What exactly did they deny of their Lord? The commentaries word it differently. At-Tabari: they rejected their Lord's power and called His Messenger a liar. As-Sa'di: they rejected His oneness, the plainest and clearest of things, and so such words from them are no surprise. The Muyassar: they denied the Lord who brought them into being from nothing. Ma'arif goes furthest and says that in reality they deny the very existence of their Lord. Each hears more in the sentence than a puzzle about dust.",
+            "bn": "রবের ঠিক কী তারা অস্বীকার করেছিল? তাফসীরগুলোর ভাষা এখানে আলাদা। তাবারী: তারা রবের ক্ষমতা অস্বীকার করেছে আর তাঁর রাসূলকে মিথ্যা বলেছে। সা'দী: তারা অস্বীকার করেছে তাঁর একত্ব, যা সবচেয়ে প্রকাশ্য ও স্পষ্ট সত্য, তাই এমন কথা তাদের মুখে অপ্রত্যাশিত নয়। মুয়াসসার: তারা অস্বীকার করেছে সেই রবকে, যিনি তাদের অস্তিত্বহীনতা থেকে অস্তিত্বে এনেছেন। মাআরিফুল কুরআন সবচেয়ে দূর পর্যন্ত যায়, বলে, আসলে তারা রবের অস্তিত্বই অস্বীকার করে। প্রত্যেকেই এ বাক্যে মাটি নিয়ে একটা ধাঁধার চেয়ে বেশি কিছু শোনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Collar Then, or Now",
+          "bn": "বেড়ি সেদিনের, নাকি এখনকার"
+        },
+        "p": [
+          {
+            "en": "Al-aghlal is the plural of ghull, which al-Qurtubi defines as a band that ties the hand to the neck. At-Tabari, al-Baghawi and the Muyassar place it on the Day of Resurrection. So does al-Qurtubi, who proves it from 40:71 and 40:72, where the collars are on their necks as they are dragged through scalding water and then burned in the Fire. Ibn Kathir's gloss is close to that: they will be dragged by them in the Fire.",
+            "bn": "আল-আগলাল শব্দটি গুল্ল-এর বহুবচন। কুরতুবী এর সংজ্ঞা দেন: এমন বেড়ি, যা দিয়ে হাতকে গলার সঙ্গে বাঁধা হয়। তাবারী, বাগাভী আর মুয়াসসার একে রাখেন কিয়ামতের দিনে। কুরতুবীও তা-ই বলেন, আর দলিল আনেন ৪০:৭১ ও ৪০:৭২ থেকে, যেখানে গলায় বেড়ি নিয়ে তাদের টেনে নেওয়া হয় ফুটন্ত পানিতে, তারপর পোড়ানো হয় আগুনে। ইবন কাসীরের ব্যাখ্যাও এর কাছাকাছি: এই বেড়ি ধরেই তাদের আগুনে টেনে নেওয়া হবে।"
+          },
+          {
+            "en": "Two other readings bring the collar nearer. Al-Qurtubi passes on, without a name, that the collars are their evil deeds, which cling to them. As-Sa'di reads them as what holds them back from guidance: they were called to faith and did not believe, guidance was offered and they did not take it, and their hearts were turned as a penalty for refusing it the first time. The readings are left side by side. Necks that carry a collar or a record are also the subject of the articles on 36:9 and 17:13.",
+            "bn": "আরও দুটি ব্যাখ্যা বেড়িটাকে কাছে নিয়ে আসে। কুরতুবী কারও নাম না নিয়ে উল্লেখ করেন, বেড়ি হলো তাদের মন্দ আমল, যা তাদের সঙ্গে লেগে থাকে। সা'দী বলেন, এ হলো সেই বাধা যা তাদের হেদায়েত থেকে আটকে রাখে। তাদের ঈমানের দিকে ডাকা হয়েছিল, তারা ঈমান আনেনি। হেদায়েত সামনে রাখা হয়েছিল, তারা নেয়নি। প্রথমবার না মানার শাস্তি হিসেবে তাদের অন্তর উল্টে দেওয়া হয়েছে। ব্যাখ্যাগুলো পাশাপাশিই রাখা হলো। গলায় বেড়ি বা আমলনামার কথা আরও আছে ৩৬:৯ ও ১৭:১৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Verdict on Any Doubter",
+          "bn": "সংশয়ী কারও উপর রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: deniers in the Prophet's ﷺ time, the words they said about the raising, and what Allah says of them. It licenses nothing against any living person or community. A relative who is unsure about life after death, a student who asks how the dead can be raised, a neighbour of another belief: none of them is handed to us here to be judged. The collar and the Fire are in Allah's sentence, not in ours.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতে যাদের কথা আছে, আয়াত শুধু তাদেরই কথা বলে: নবী ﷺ-এর সময়ের অস্বীকারকারীরা, পুনরুত্থান নিয়ে তাদের কথা, আর তাদের সম্পর্কে আল্লাহর কথা। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এ আয়াত দেয় না। যে আত্মীয় মৃত্যুর পরের জীবন নিয়ে নিশ্চিত নন, যে ছাত্র জানতে চায় মৃতকে কীভাবে ওঠানো হবে, যে প্রতিবেশীর বিশ্বাস আলাদা, তাঁদের কাউকেই বিচারের জন্য আমাদের হাতে তুলে দেওয়া হয়নি। বেড়ি আর আগুনের কথা আল্লাহর, আমাদের রায় নয়।"
+          },
+          {
+            "en": "The commentaries read here attach no hadith to this verse, so none is quoted. The article on 16:38 carries a narration from al-Bukhari's Sahih on the claim that Allah cannot create a person again. The surah moves on to the punishment they want hurried in 13:6, and then to Allah's knowledge, of every womb in 13:8 and of all that is unseen in 13:9.",
+            "bn": "এখানে দেখা তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানে কোনো হাদীস উদ্ধৃত হলো না। আল্লাহ মানুষকে আবার সৃষ্টি করতে পারবেন না, এই দাবি নিয়ে বুখারীর সহীহ গ্রন্থের একটি বর্ণনা আছে ১৬:৩৮ আয়াতের আলোচনায়। সূরা এরপর যায় ১৩:৬ আয়াতে, যেখানে তারা শাস্তি তাড়াতাড়ি চায়। তারপর আসে আল্লাহর জ্ঞানের কথা, ১৩:৮ আয়াতে প্রতিটি গর্ভ নিয়ে, আর ১৩:৯ আয়াতে সব অদেখা নিয়ে।"
+          },
+          {
+            "en": "For a believer the mirror is the measuring. I may never say their sentence, and still look at a hardened heart, a broken family or a long-unanswered prayer and decide that nothing new can come of it, because I could not bring it about. The next time the words it cannot happen rise in you, ask whose hands you are picturing. Then look at your own: a drop once, fed from places you cannot name, and alive today by the One who has promised to raise you.",
+            "bn": "মুমিনের জন্য আয়নাটা আছে ওই মাপার জায়গায়। তাদের কথা আমি হয়তো কখনো মুখে আনব না। তবু একটা শক্ত হয়ে যাওয়া অন্তর, একটা ভাঙা পরিবার বা বহুদিন ধরে করা কোনো দোয়ার দিকে তাকিয়ে ধরে নিতে পারি, এখান থেকে নতুন কিছু আর হবে না, কারণ আমি তো পারতাম না। এরপর যখন মনে 'এ হতেই পারে না' কথাটা জাগবে, নিজেকে জিজ্ঞেস করুন, কার হাতের কথা ভাবছি? তারপর নিজের হাত দুটির দিকে তাকান। একদিন এক ফোঁটা ছিল, বেড়ে উঠেছে এমন সব জায়গার খাবারে, যার নামও আপনি জানেন না। আজ তা সচল একমাত্র তাঁরই দেওয়া জীবনে, যিনি আপনাকে আবার ওঠানোর ওয়াদা করেছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "13:6": {
     "sections": [
       {

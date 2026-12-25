@@ -62493,6 +62493,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Lay down pride while you still can, ask Allah for refuge from the Fire, and leave the judgment of every other person to Him.",
     "lessonBn": "সময় থাকতে অহংকার নামিয়ে রাখুন, জাহান্নাম থেকে আল্লাহর কাছে আশ্রয় চান, আর অন্য মানুষের বিচার তাঁর হাতেই ছেড়ে দিন।"
+  },
+  "13:5": {
+    "reflectionEn": "Dust, they said. When we are dust, will we really be made new? The verse tells the Prophet ﷺ that if anything is worth wondering at, it is that sentence. They had walked past fields and fruit that came up from one earth. They knew there was a time when they did not exist. Yet they looked at what their own hands could not do and decided it could not be done. I would never say their words. But I know their measure. I pick it up when I call a person beyond change, a habit beyond breaking, a loss beyond mending. I was nothing once, and here I am, asking. When I say impossible, whom am I picturing: the One who made me, or myself?",
+    "reflectionBn": "মাটি, তারা বলেছিল। আমরা যখন মাটি হয়ে যাব, তখন কি সত্যিই আবার নতুন করে সৃষ্টি হব? আয়াত নবী ﷺ-কে জানায়, অবাক হওয়ার মতো কিছু থাকলে সেটা এই কথাটাই। একই মাটি থেকে ওঠা ক্ষেত আর ফলের পাশ দিয়ে তারা হেঁটে গেছে। তারা জানত, এমন এক সময় ছিল যখন তারা ছিল না। তবু নিজের হাতে যা পারে না, তা দেখে ধরে নিল, এ কাজ হওয়ারই নয়। তাদের কথা আমি কখনো মুখে আনব না। কিন্তু তাদের মাপকাঠিটা আমার চেনা। যখন ভাবি অমুক মানুষ আর বদলাবে না, এই অভ্যাস আর ছাড়া যাবে না, এই ক্ষতি আর পূরণ হবে না, তখন আমি সেই মাপকাঠিই হাতে তুলে নিই। একদিন আমি কিছুই ছিলাম না, অথচ আজ এখানে দাঁড়িয়ে প্রশ্ন করছি। 'অসম্ভব' বলার সময় আমি কার কথা ভাবি: যিনি আমাকে বানিয়েছেন তাঁর, নাকি নিজের?",
+    "pointsEn": [
+      "What have I quietly filed under impossible, and whose strength was I measuring when I did it?",
+      "I did not exist a hundred years ago. What does that do to my doubts about being raised?",
+      "If I am sure I will be made again, what in this week's plans should look different?",
+      "Which ordinary thing, a field, a fruit, a child, could I look at slowly today until it reminds me of the return?",
+      "When someone tells me they struggle to believe in life after death, do I answer with patience or with a label?"
+    ],
+    "pointsBn": [
+      "কোন জিনিসটাকে আমি চুপচাপ 'অসম্ভব' বলে সরিয়ে রেখেছি? তখন কার শক্তি দিয়ে মাপছিলাম?",
+      "একশ বছর আগে আমি ছিলাম না। আবার ওঠানো নিয়ে আমার মনে যে দ্বিধা, এ কথা ভাবলে তার কী হয়?",
+      "আমাকে আবার সৃষ্টি করা হবে, এ ব্যাপারে নিশ্চিত হলে এ সপ্তাহের কোন পরিকল্পনাটা অন্যরকম হওয়া উচিত?",
+      "একটা ক্ষেত, একটা ফল, একটা শিশু: আজ কোন সাধারণ জিনিসের দিকে ধীরে তাকালে ফিরে যাওয়ার কথা মনে পড়বে?",
+      "কেউ যখন বলে মৃত্যুর পরের জীবন মানতে তার কষ্ট হচ্ছে, আমি কি ধৈর্য ধরে জবাব দিই, নাকি একটা তকমা লাগিয়ে দিই?"
+    ],
+    "lessonEn": "When something Allah has promised looks impossible, measure it by the One who made you from nothing, not by what your own hands could do.",
+    "lessonBn": "আল্লাহর কোনো ওয়াদা অসম্ভব মনে হলে তা নিজের হাতের সাধ্য দিয়ে মাপবেন না, মাপুন তাঁকে দিয়ে, যিনি আপনাকে শূন্য থেকে বানিয়েছেন।"
   }
 };
 
