@@ -59793,6 +59793,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give back what was trusted to you, large or small, whoever owns it and whether or not anyone is watching; and never call your own greed Allah's permission.",
     "lessonBn": "আমানত ছোট হোক বা বড়, মালিক যে-ই হোক, কেউ দেখুক বা না দেখুক, ফিরিয়ে দিন। আর নিজের লোভকে কখনো আল্লাহর অনুমতি বলে চালাবেন না।"
+  },
+  "3:91": {
+    "reflectionEn": "Imagine the whole earth, from where the sun rises to where it sets, filled with gold, and one person offering every ounce of it. The verse says that even this would not be accepted from someone who refused faith and died refusing it. The gold is real, but it is offered to the One who made it, and it comes too late. Then the verse adds that no helper will be there either. Money and people are what I reach for whenever I am in trouble. Today both still help, and today something is asked of me that costs no gold at all: to turn to Allah while I am alive. What am I putting off, as though I could settle it later at a price?",
+    "reflectionBn": "ভাবুন, সূর্য ওঠার জায়গা থেকে ডোবার জায়গা পর্যন্ত গোটা পৃথিবী সোনায় ভরা, আর একজন মানুষ তার সবটুকু দিয়ে দিতে চাইছে। আয়াত বলছে, যে ঈমান ফিরিয়ে দিয়েছে আর সেই অবস্থায়ই মারা গেছে, তার কাছ থেকে এটুকুও কবুল হবে না। সোনা তো খাঁটিই। কিন্তু দেওয়া হচ্ছে তাঁকে, যিনি নিজেই তা বানিয়েছেন, আর দেওয়া হচ্ছে বড় দেরিতে। এরপর আয়াত জানায়, পাশে দাঁড়ানোর মতো কেউও থাকবে না। বিপদে পড়লে আমি হাত বাড়াই টাকা আর মানুষের দিকে। আজ দুটোই কাজে লাগে। আর আজই আমার কাছে এমন কিছু চাওয়া হচ্ছে, যাতে এক রত্তি সোনাও লাগে না: বেঁচে থাকতেই আল্লাহর দিকে ফেরা। কোন কাজটা আমি ফেলে রাখছি, যেন পরে দাম দিয়ে মিটিয়ে নেওয়া যাবে?",
+    "pointsEn": [
+      "What do I quietly trust to get me out of trouble: money, contacts, a good name? What would be left if none of them worked?",
+      "Is there something easy that Allah has asked of me, which I keep replacing with something bigger that I would rather do?",
+      "Do I ever give in order to feel excused from an obedience I am avoiding?",
+      "If my life closed tonight, in what state would it find my faith, and what would I want to change first?",
+      "When I read a verse like this, do I ask about my own ending, or do I start guessing at someone else's?"
+    ],
+    "pointsBn": [
+      "বিপদ থেকে বাঁচতে আমি মনে মনে কিসের উপর ভরসা করি: টাকা, চেনাজানা, নাকি সুনাম? এর কোনোটাই কাজে না এলে আমার হাতে কী থাকবে?",
+      "আল্লাহ আমার কাছে সহজ কোনো কিছু চেয়েছেন, আর আমি কি তার জায়গায় নিজের পছন্দের বড় কোনো কাজ বসিয়ে রাখছি?",
+      "যে হুকুম মানতে গড়িমসি করছি, তা থেকে রেহাই পাওয়ার অনুভূতি পেতে আমি কি কখনো দান করি?",
+      "আজ রাতেই জীবন শেষ হলে আমার ঈমান কোন অবস্থায় থাকবে? সবার আগে কোন জিনিসটা বদলাতে চাইতাম?",
+      "এমন আয়াত পড়ে আমি কি নিজের শেষটা নিয়ে ভাবি, নাকি অন্য কারও শেষ নিয়ে আন্দাজ করতে বসি?"
+    ],
+    "lessonEn": "No price can be paid later for what was refused in life, so answer Allah while you are alive, when what He asks is still easy to give.",
+    "lessonBn": "জীবনে যা ফিরিয়ে দেওয়া হয়েছে, পরে কোনো দামেই তা মেটানো যায় না। তাই বেঁচে থাকতেই আল্লাহর ডাকে সাড়া দিন, যখন তিনি যা চান তা দেওয়া সহজ।"
   }
 };
 

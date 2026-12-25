@@ -6599,6 +6599,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:91": {
+    "sections": [
+      {
+        "h": {
+          "en": "Not Accepted, Said Twice",
+          "bn": "কবুল হবে না, পরপর দুবার"
+        },
+        "p": [
+          {
+            "en": "Inna alladhina kafaru wa matu wa hum kuffar: those who disbelieved and died while they were disbelievers. Fa-lan yuqbala min ahadihim mil'u l-ardi dhahaban wa lawi ftada bih: the earth's fill of gold will never be accepted from any one of them, even if he were to ransom himself with it. Two short sentences close the verse: for them is a painful punishment, and they have no helpers. In twenty-four Arabic words it sets out a people, a price, a refusal and a loneliness.",
+            "bn": "ইন্নাল্লাযীনা কাফারূ ওয়া মাতূ ওয়া হুম কুফফার: যারা কুফরি করেছে আর কাফির অবস্থায়ই মারা গেছে। ফালাইঁ ইউকবালা মিন আহাদিহিম মিলউল আরদি যাহাবাওঁ ওয়া লাবিফতাদা বিহ: তাদের একজনের কাছ থেকেও পৃথিবীভরা সোনা কখনো কবুল করা হবে না, সে তা মুক্তিপণ হিসেবে দিলেও না। এরপর ছোট দুটি বাক্যে আয়াত শেষ: তাদের জন্য আছে যন্ত্রণাদায়ক শাস্তি, আর তাদের কোনো সাহায্যকারী নেই। মাত্র ২৪টি আরবি শব্দ। এর মধ্যেই আছে কিছু মানুষ, একটা দাম, এক প্রত্যাখ্যান আর এক নিঃসঙ্গতা।"
+          },
+          {
+            "en": "The verse before it has already used the same verb of accepting. In 3:90, lan tuqbala tawbatuhum, the repentance of those who disbelieved after their belief and then increased in disbelief will never be accepted; who exactly that covers is a question for the commentary on 3:90. Here the verb returns with a new subject: there it was repentance, here it is gold. Before both stands 3:89, the exception for those who repent and set things right. So the passage speaks of a way back first, and of a refused payment last.",
+            "bn": "কবুল করার এই ক্রিয়াটি ঠিক আগের আয়াতেই এসে গেছে। ৩:৯০ আয়াতে আছে লান তুকবালা তাওবাতুহুম: ঈমানের পর যারা কুফরি করল, তারপর কুফরিতে আরও বেড়ে গেল, তাদের তওবা কখনো কবুল হবে না। কথাটা ঠিক কাদের নিয়ে, সে প্রশ্ন ৩:৯০ আয়াতের আলোচনার। এখানে ক্রিয়াটি ফিরে এসেছে অন্য জিনিস নিয়ে। সেখানে ছিল তওবা, এখানে সোনা। আর দুটোরই আগে আছে ৩:৮৯, যেখানে তওবা করে নিজেদের শুধরে নেওয়া মানুষদের আলাদা করে রাখা হয়েছে। তাই এ অংশে ফেরার পথের কথা আসে আগে, ফিরিয়ে দেওয়া দামের কথা সবার শেষে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Described by an Ending",
+          "bn": "শেষ অবস্থাই যাদের পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Who are they? At-Tabari reads kafaru as those who denied the prophethood of Muhammad ﷺ and did not believe in what he brought from Allah, whatever religion they came from, and he glosses the next words: they died upon that denial. The Muyassar words it almost the same way: they denied his prophethood and died on disbelief in Allah and His Messenger. At-Tabari also transmits a line from al-Hasan that names no community at all: huwa kullu kafir, it is every disbeliever.",
+            "bn": "এরা কারা? তাবারীর ব্যাখ্যায় কাফারূ মানে, তারা মুহাম্মাদ ﷺ-এর নবুয়ত অস্বীকার করেছে, আল্লাহর কাছ থেকে তিনি যা এনেছেন তাতে ঈমান আনেনি, তারা যে ধর্মেরই হোক। পরের কথাটির অর্থ তিনি করেন: সেই অস্বীকারের উপরেই তারা মারা গেছে। মুয়াসসারের ভাষাও প্রায় এক: তারা তাঁর নবুয়ত অস্বীকার করেছে, আর আল্লাহ ও তাঁর রাসূলের প্রতি কুফরির উপর মারা গেছে। তাবারী হাসানের ছোট্ট একটি কথাও বর্ণনা করেন, যাতে কোনো সম্প্রদায়ের নাম নেই: হুয়া কুল্লু কাফির, সে হলো প্রত্যেক কাফির।"
+          },
+          {
+            "en": "As-Sa'di keeps closer to the passage. These disbelievers, he writes, if they continue in their disbelief until death, will find that nothing benefits them. His if carries the condition the verse itself sets: wa matu wa hum kuffar, and they died while they were disbelievers. Ibn Kathir shortens the whole description to that condition, whoever dies upon disbelief. The article on 2:161 studies this clause at length, with al-Qurtubi's note on its grammar. What matters for this verse is that the refusal is spoken only after the death.",
+            "bn": "সা'দী থাকেন এই আয়াতগুলোর আরও কাছাকাছি। তিনি লেখেন, এই কাফিররা যদি মৃত্যু পর্যন্ত কুফরিতেই থেকে যায়, তবে কিছুই তাদের উপকারে আসবে না। তাঁর ওই 'যদি'-র ভেতরে আছে আয়াতের নিজের শর্ত: ওয়া মাতূ ওয়া হুম কুফফার, আর তারা কাফির অবস্থায় মারা গেছে। ইবন কাসীর গোটা বর্ণনাটাকে ছোট করে আনেন এই শর্তে: যে কুফরির উপর মারা গেল। ২:১৬১ আয়াতের প্রবন্ধে এ অংশের বিস্তারিত আলোচনা আছে, এর ব্যাকরণ নিয়ে কুরতুবীর কথাও সেখানে। এ আয়াতের জন্য জরুরি কথা এটুকুই: প্রত্যাখ্যানের ঘোষণা আসে মৃত্যুর কথা বলার পরে।"
+          },
+          {
+            "en": "That has a plain consequence. The verse describes people by the state in which their lives closed, and that state is known to Allah. It licenses nothing against any living person or community, and it hands no reader the right to announce who died upon what. A living person, whatever he believes today, stands on the near side of that clause; only two verses ago the passage spoke of those who turned back and set things right. The verse names no one, and neither does this article.",
+            "bn": "এ থেকে একটা কথা সোজাসুজি বেরিয়ে আসে। আয়াতটি মানুষের পরিচয় দিচ্ছে তাদের জীবন কোন অবস্থায় শেষ হলো তা দিয়ে, আর সেই অবস্থা আল্লাহই জানেন। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কে কিসের উপর মারা গেল, সে ঘোষণা দেওয়ার অধিকারও কোনো পাঠকের হাতে তুলে দেয় না। যে মানুষ বেঁচে আছে, আজ তার বিশ্বাস যা-ই হোক, সে ওই মৃত্যুর শর্তের এপারে। মাত্র দুই আয়াত আগেই তো তাদের কথা এসেছে, যারা ফিরে এসে নিজেদের শুধরে নিয়েছে। আয়াত কারও নাম নেয়নি, এ প্রবন্ধও নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighing an Earth of Gold",
+          "bn": "পৃথিবীভরা সোনার ওজন"
+        },
+        "p": [
+          {
+            "en": "Mil'u l-ard is the earth's fill. Al-Qurtubi separates two look-alike nouns: mil', with the vowel i, is the amount that fills a thing, while mal', with the vowel a, is the act of filling it. So the phrase is a measure, as a cupful or a sackful is, except that here the container is the earth. At-Tabari and al-Baghawi stretch it from the earth's east to its west. Ibn Kathir weighs it: gold to the weight of its mountains and hills, its dust and sand, its level ground and rough, its land and its sea.",
+            "bn": "মিলউল আরদ মানে পৃথিবী ভরার পরিমাণ। কুরতুবী কাছাকাছি দুটি শব্দ আলাদা করে দেখান। যের দিয়ে মিল' হলো কোনো কিছু ভরতে যতটা লাগে, আর যবর দিয়ে মাল' হলো ভরার কাজটা। তাই শব্দটা মাপের, যেমন পেয়ালাভরা বা বস্তাভরা, শুধু এখানে পাত্রটা গোটা পৃথিবী। তাবারী ও বাগাভী একে টেনে নেন পৃথিবীর পূর্ব থেকে পশ্চিম পর্যন্ত। ইবন কাসীর মাপেন ওজনে: তার পাহাড় আর টিলা, মাটি আর বালু, সমতল আর উঁচু-নিচু জমি, স্থল আর সমুদ্রের সমান ওজনের সোনা।"
+          },
+          {
+            "en": "A measure alone says how much, but not of what. Dhahaban, in gold, answers. At-Tabari compares it to saying I have a skin's measure of ghee, or a ratl's measure of honey: the last word makes clear what was being measured. Al-Baghawi's example is twenty dirhams. Al-Qurtubi quotes al-Mufaddal on the same point: say twenty, and the number is known while the thing counted is not, until the word dirham explains it. The listener hears the size first, an earth filled to its edges, and only then learns what it is filled with.",
+            "bn": "শুধু মাপ বললে বোঝা যায় কতটা, বোঝা যায় না কিসের। যাহাবান, সোনা, শব্দটা সেই জবাব দেয়। তাবারী তুলনা দেন: আমার কাছে এক মশক পরিমাণ ঘি আছে, বা এক রতল পরিমাণ মধু। শেষ শব্দটাই খুলে বলে কী মাপা হচ্ছিল। বাগাভীর উদাহরণ বিশ দিরহাম। কুরতুবী একই কথায় মুফাদ্দালকে উদ্ধৃত করেন: শুধু বিশ বললে সংখ্যা জানা যায়, কী গোনা হলো তা জানা যায় না, দিরহাম বললে তবেই স্পষ্ট হয়। শ্রোতা তাই আগে শোনে আকারটা, কানায় কানায় ভরা এক পৃথিবী। তারপর জানতে পারে, সেটা কী দিয়ে ভরা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gold Offered to Its Maker",
+          "bn": "সোনার স্রষ্টাকেই সোনা সাধা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari treats the offer as an attempted transaction and lists the names it might go by. From someone in this state, he says, no compensation will be accepted in the Hereafter, no bribe for dropping his punishment, and no fee for pardoning him, even if he owned gold enough to fill the earth from east to west and paid it over. The word fidya, he reminds the reader, means something given in exchange.",
+            "bn": "তাবারী প্রস্তাবটাকে দেখেন লেনদেনের চেষ্টা হিসেবে, আর এর সম্ভাব্য নামগুলো গুনে দেন। তিনি বলেন, এমন অবস্থার মানুষের কাছ থেকে আখিরাতে কোনো বিনিময় কবুল হবে না, শাস্তি থামানোর কোনো ঘুষ না, ক্ষমা পাওয়ার কোনো পারিশ্রমিকও না। তার কাছে পূর্ব থেকে পশ্চিম পর্যন্ত পৃথিবী ভরার মতো সোনা থাকলেও না, আর তা দিয়ে দিলেও না। ফিদইয়া শব্দটার অর্থও তিনি মনে করিয়ে দেন: বদলে দেওয়া জিনিস।"
+          },
+          {
+            "en": "Then comes his reason. Bribes, he writes, are accepted only by someone who needs what he is bribed with. As for Him to whom this world and the next belong, how would He accept a ransom, when He is the Creator of every ransom anyone ever gave for himself or for another? The argument moves the eye from the size of the gold to Him to whom it is offered. An earthful would tempt any human creditor, because every human being lacks something. Allah lacks nothing, and the gold was His already.",
+            "bn": "তারপর আসে তাঁর কারণটা। তিনি লেখেন, ঘুষ নেয় কেবল সে-ই, যার ওই জিনিসটা দরকার। কিন্তু দুনিয়া ও আখিরাত যাঁর, তিনি মুক্তিপণ নেবেন কীভাবে? নিজের জন্য হোক বা অন্যের জন্য, মানুষ যত মুক্তিপণ দিয়েছে, তার প্রতিটির স্রষ্টা তো তিনিই। যুক্তিটা সোনার পরিমাণ থেকে নজর সরিয়ে আনে তাঁর দিকে, যাঁকে সোনা সাধা হচ্ছে। পৃথিবীভরা সোনা দেখলে মানুষের মধ্যে যেকোনো পাওনাদারের মন গলত, কারণ তাদের প্রত্যেকেরই কিছু না কিছুর অভাব আছে। আল্লাহর কোনো অভাব নেই, আর সোনাটাও আগে থেকেই তাঁর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Waw, Several Answers",
+          "bn": "একটি ওয়াও, কয়েকটি জবাব"
+        },
+        "p": [
+          {
+            "en": "Why does the verse say wa lawi ftada bih, with a waw, even if he were to ransom himself with it? Without the waw the line would run: not accepted, if he ransomed himself with it. Al-Baghawi reports, under qila, it has been said, that this is the meaning, and that the waw is an inserted letter. Al-Qurtubi reports the same view, also under qila. Neither says whose it is. Al-Baghawi stops there; al-Qurtubi goes on to an objection.",
+            "bn": "আয়াতে ওয়া লাবিফতাদা বিহ কথাটার শুরুতে ওয়াও কেন: সে তা মুক্তিপণ হিসেবে দিলেও? ওয়াও ছাড়া কথাটা দাঁড়াত: সে মুক্তিপণ দিলে তা কবুল হবে না। বাগাভী কীলা, অর্থাৎ বলা হয়েছে, বলে একটি মত আনেন: অর্থ এটাই, আর ওয়াও এখানে মাঝখানে বসানো অক্ষর। কুরতুবীও কীলা বলেই মতটি উল্লেখ করেন। মতটি কার, দুজনের কেউই বলেন না। বাগাভী এখানেই থামেন। কুরতুবী এগিয়ে যান এর বিরুদ্ধে এক আপত্তিতে।"
+          },
+          {
+            "en": "The objection comes from those al-Qurtubi calls ahl an-nazar, the people of close reasoning, among the grammarians. The waw cannot be an insertion, they say, because it points to a meaning. They read: the earth's fill of gold will not be accepted from any of them as a free gift, even were he to make it his ransom. At-Tabari answers differently. The waw was brought in because of words left unsaid after it, and its presence points to them; without it, he says, the sentence would still be sound, and nothing would have been left out.",
+            "bn": "আপত্তিটা সেই ব্যাকরণবিদদের, কুরতুবী যাঁদের বলেন আহলুন নাযার, অর্থাৎ যাঁরা যুক্তি দিয়ে খুঁটিয়ে দেখেন। তাঁদের কথা, ওয়াও এমনি বসানো হতে পারে না, কারণ এটি একটা অর্থ জানায়। তাঁরা পড়েন এভাবে: তাদের কারও কাছ থেকে পৃথিবীভরা সোনা স্বেচ্ছাদান হিসেবে কবুল হবে না, সে তা মুক্তিপণ হিসেবে দিলেও না। তাবারীর জবাব আলাদা। তাঁর মতে ওয়াও এসেছে, কারণ এর পরে কিছু কথা উহ্য আছে, আর ওয়াও থাকাটাই সেদিকে ইশারা করে। তিনি বলেন, ওয়াও না থাকলেও বাক্যটা শুদ্ধ হতো, তখন উহ্য কিছু থাকত না।"
+          },
+          {
+            "en": "His parallel is 6:75, where Ibrahim (AS) is shown the dominion of the heavens and the earth, wa li-yakuna mina l-muqinin, and so that he would be among the certain. At-Tabari fills in what that waw leaves unspoken: and so that he would be among the certain, We showed him the dominion. The waw in our verse works the same way, he says, though he does not write out its missing words. This article takes no side. On the outcome they do not differ: the gold is not accepted.",
+            "bn": "তাঁর তুলনা ৬:৭৫ আয়াত। সেখানে ইবরাহীম (আঃ)-কে আসমান ও জমিনের রাজত্ব দেখানোর কথা আছে, তারপর ওয়া লিয়াকূনা মিনাল মূকিনীন: আর যাতে সে দৃঢ় বিশ্বাসীদের একজন হয়। ওই ওয়াও যা না বলে রেখে দেয়, তাবারী তা পূরণ করে দেন: আর যাতে সে দৃঢ় বিশ্বাসীদের একজন হয়, সেজন্য আমি তাকে রাজত্ব দেখিয়েছি। তাঁর মতে আমাদের আয়াতের ওয়াও-ও একইভাবে কাজ করে, তবে উহ্য কথাটা এখানে তিনি লিখে দেননি। এ প্রবন্ধ কোনো পক্ষ নিচ্ছে না। ফলাফল নিয়ে তাঁদের দ্বিমত নেই: ওই সোনা কবুল হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First a Gift, Then a Ransom",
+          "bn": "একবার দান, আরেকবার মুক্তিপণ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir builds his reading on that waw. The second clause is joined to the first, he says, which shows that it is something other than the first, and he holds this to be better than calling the waw extra, and Allah knows best. So there are two cases. In one, a person spent the earth's fill of gold on what he saw as a way of drawing near to Allah, and died upon disbelief. In the other, he offers the same amount to buy himself free. Neither is accepted.",
+            "bn": "ইবন কাসীরের ব্যাখ্যা দাঁড়িয়ে আছে ওই ওয়াও-এর উপর। তিনি বলেন, দ্বিতীয় কথাটি প্রথমটির সঙ্গে জুড়ে দেওয়া হয়েছে, এতেই বোঝা যায় দুটো আলাদা জিনিস। তাঁর মতে ওয়াওকে অতিরিক্ত বলার চেয়ে এ ব্যাখ্যা উত্তম, আর আল্লাহই ভালো জানেন। তাহলে অবস্থা দাঁড়ায় দুটি। একটিতে মানুষটি পৃথিবীভরা সোনা এমন কাজে খরচ করেছে, যাকে সে আল্লাহর নৈকট্যের পথ ভেবেছিল, কিন্তু মারা গেছে কুফরির উপর। অন্যটিতে সে ততটা সোনাই দিতে চায় নিজেকে ছাড়িয়ে নিতে। কোনোটিই কবুল হবে না।"
+          },
+          {
+            "en": "For the first case he brings a question put to the Prophet ﷺ about Ibn Jud'an, a man known for feeding people and honouring guests; the article on 3:116 and 3:117 carries that narration. For the second he lists refusals from elsewhere in the Qur'an: 2:123, 2:254, 14:31 and 5:36. As-Sa'di and the Muyassar do not divide the verse this way. As-Sa'di speaks of a single act, spending an earthful to ransom oneself; the Muyassar adds that the refusal holds even if the person actually did it.",
+            "bn": "প্রথম অবস্থার জন্য তিনি আনেন ইবন জুদআন সম্পর্কে নবী ﷺ-কে করা এক প্রশ্ন। মানুষকে খাওয়ানো আর মেহমানদারির জন্য লোকটি পরিচিত ছিল। হাদিসটি আছে ৩:১১৬ ও ৩:১১৭ আয়াতের প্রবন্ধে। দ্বিতীয় অবস্থার জন্য তিনি কুরআনের অন্য জায়গার প্রত্যাখ্যানগুলো আনেন: ২:১২৩, ২:২৫৪, ১৪:৩১ ও ৫:৩৬। সা'দী ও মুয়াসসার আয়াতকে এভাবে ভাগ করেন না। সা'দী বলেন একটাই কাজের কথা: নিজেকে ছাড়াতে পৃথিবীভরা সোনা খরচ করা। মুয়াসসার যোগ করে, সে সত্যি সত্যি তা দিয়ে ফেললেও কবুল হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Friends Who Once Stood Up",
+          "bn": "একদিন যারা পাশে দাঁড়াত"
+        },
+        "p": [
+          {
+            "en": "The verse ends on people. Wa ma lahum min nasirin: and they have no helpers. At-Tabari names who is missing: no relative, no close friend, no companion to help them and rescue them from Allah and His punishment, as they used to help them in this world against anyone who meant them harm. There had been such people once, and in the dangers of this life they had stepped forward. Here no one does.",
+            "bn": "আয়াত শেষ হয় মানুষের কথায়। ওয়া মা লাহুম মিন নাসিরীন: আর তাদের কোনো সাহায্যকারী নেই। কে কে নেই, তাবারী তা খুলে বলেন: কোনো আত্মীয় নেই, অন্তরঙ্গ কেউ নেই, বন্ধু নেই, যে তাদের সাহায্য করে আল্লাহ ও তাঁর শাস্তি থেকে উদ্ধার করবে, যেমন দুনিয়ায় কেউ ক্ষতি করতে এলে তারা সাহায্য করত। এমন মানুষ একদিন ছিল, দুনিয়ার বিপদে তারা এগিয়েও এসেছে। এখানে কেউ আসে না।"
+          },
+          {
+            "en": "The others describe the same absence in their own words. Ibn Kathir: no one to save them from Allah's punishment or shelter them from its pain. The Muyassar: no one to rescue them. As-Sa'di counts four empty places, intercessor, helper, rescuer and protector, and then turns to prayer himself: we seek refuge in Allah from their state. Elsewhere the Qur'an lets people in the Fire say it with their own mouths: so now we have no intercessors, and no close friend (26:100, 26:101). Hamim, the close friend of that verse, is a word at-Tabari uses here.",
+            "bn": "অন্যরা একই শূন্যতার কথা বলেন নিজেদের ভাষায়। ইবন কাসীর: আল্লাহর শাস্তি থেকে বাঁচানোর কেউ নেই, তার যন্ত্রণা থেকে আশ্রয় দেওয়ারও কেউ নেই। মুয়াসসার: উদ্ধার করার কেউ নেই। সা'দী চারটি খালি জায়গা গুনে দেখান: সুপারিশকারী, সাহায্যকারী, উদ্ধারকারী, আশ্রয়দাতা। তারপর নিজেই দোয়ায় ফেরেন: তাদের এ অবস্থা থেকে আল্লাহর কাছে আশ্রয় চাই। অন্য জায়গায় কুরআন জাহান্নামের মানুষদের নিজের মুখেই কথাটা শোনায়: এখন আমাদের কোনো সুপারিশকারী নেই, অন্তরঙ্গ কোনো বন্ধুও নেই (২৬:১০০, ২৬:১০১)। সেখানকার হামীম, অর্থাৎ অন্তরঙ্গ বন্ধু, শব্দটি এখানে তাবারীও ব্যবহার করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Easier Thing Asked",
+          "bn": "চাওয়া হয়েছিল আরও সহজ কিছু"
+        },
+        "p": [
+          {
+            "en": "The commentators tie to this verse a narration that both al-Bukhari and Muslim record. At-Tabari transmits it through Qatada from Anas ibn Malik (RA): on the Day of Resurrection a disbeliever is asked whether he would give the earth's fill of gold for his freedom; he says yes, and is told that something easier had been asked of him. At-Tabari's version then ends by citing this verse. Al-Bukhari's wording (6538) is quoted in the articles on 6:28 and 10:54, so only the gist is given here.",
+            "bn": "তাফসীরকারেরা এ আয়াতের সঙ্গে একটি হাদিস জুড়ে দেন, যা বুখারী ও মুসলিম দুজনেই এনেছেন। তাবারী কাতাদার সূত্রে আনাস ইবন মালিক (রাঃ) থেকে তা বর্ণনা করেন। কিয়ামতের দিন কাফিরকে জিজ্ঞেস করা হবে, পৃথিবীভরা সোনা থাকলে সে কি নিজেকে ছাড়াতে তা দিয়ে দিত? সে বলবে, হ্যাঁ। তাকে জানানো হবে, তার কাছে এর চেয়ে সহজ কিছু চাওয়া হয়েছিল। তাবারীর বর্ণনাটি শেষ হয় এ আয়াতটিই উল্লেখ করে। বুখারীর ভাষ্য (৬৫৩৮) আছে ৬:২৮ ও ১০:৫৪ আয়াতের প্রবন্ধে, তাই এখানে শুধু সারকথা।"
+          },
+          {
+            "en": "What was the easier thing? Al-Baghawi and Ibn Kathir bring another report from Anas that answers: to associate nothing with Allah. It is in al-Bukhari (6557), and the article on 7:172 gives its wording. Ibn Kathir also relays from Ahmad a longer report about a man of Paradise and a man of the Fire; he gives no grading for it, and an-Nasa'i (3160) has only the part about Paradise, so it is mentioned here and nothing rests on it. The two reports in al-Bukhari show the distance: an earth of gold on one side, and on the other something within reach of a person who owned none.",
+            "bn": "সহজ জিনিসটা কী ছিল? বাগাভী ও ইবন কাসীর আনাস (রাঃ) থেকে আরেকটি হাদিস আনেন, জবাব সেখানেই: আল্লাহর সঙ্গে কাউকে শরিক না করা। এটি আছে বুখারীতে (৬৫৫৭), ভাষ্য ৭:১৭২ আয়াতের প্রবন্ধে। ইবন কাসীর আহমাদ থেকে আরও লম্বা একটি বর্ণনাও আনেন, জান্নাতের একজন আর জাহান্নামের একজনকে নিয়ে। এর কোনো মান তিনি বলেননি, আর নাসাঈতে (৩১৬০) আছে শুধু জান্নাতের অংশ। তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না। বুখারীর হাদিস দুটি ফারাকটা দেখিয়ে দেয়: একদিকে পৃথিবীভরা সোনা, অন্যদিকে এমন কিছু, যা এক কণা সোনা না থাকা মানুষেরও নাগালে ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Any Price Is Named",
+          "bn": "দাম হাঁকার আগের সময়টুকু"
+        },
+        "p": [
+          {
+            "en": "Whoever is reading this verse is still alive, and that is where its use lies. Money and people are the first things most of us reach for in trouble, and in this world both often work: a fine is paid, a cousin makes a call. The verse scolds neither. It shows where each stops, so that nobody counts on them there. What is asked in the meantime is the easier thing, faith in Allah alone and a life that answers it, and it is asked now.",
+            "bn": "এ আয়াত যে পড়ছে, সে এখনো বেঁচে আছে। আয়াতটি কাজে লাগানোর জায়গাও এখানেই। বিপদে পড়লে আমরা বেশির ভাগ মানুষ আগে হাত বাড়াই টাকা আর মানুষের দিকে। দুনিয়ায় দুটোই অনেক সময় কাজে দেয়। জরিমানা শোধ হয়ে যায়, চেনা কেউ ফোন করে দেয়। আয়াত এর কোনোটিকেই দোষ দেয় না। শুধু দেখিয়ে দেয় কোনটা কোথায় গিয়ে থেমে যায়, যাতে সেখানে কেউ এসবের ভরসায় না থাকে। ততদিন চাওয়া হচ্ছে সেই সহজ জিনিসটাই: এক আল্লাহর উপর ঈমান, আর সেই ঈমানে সাড়া দেওয়া জীবন। চাওয়া হচ্ছে আজই।"
+          },
+          {
+            "en": "There is also a habit nearer home. The verse is not about it, yet at-Tabari's reasoning reaches it. A believer may offer Allah something large to make up for something small that He asked: a donation in place of a prayer, a gift in place of an apology, a plan for old age in place of a change this week. But a payment tempts only the one who needs it. The next verse, 3:92, turns to giving away what one loves. This one stays with the giver, and with the state in which he will meet his Lord.",
+            "bn": "ঘরের আরও কাছের একটা অভ্যাসও আছে। আয়াতের আলোচ্য বিষয় সেটা নয়, তবু তাবারীর যুক্তি সেখানে পৌঁছায়। আল্লাহ যে ছোট কাজটা চেয়েছেন, মুমিনও কখনো তার বদলে বড় কিছু দিয়ে পুষিয়ে দিতে চায়: নামাজের বদলে দান, মাফ চাওয়ার বদলে উপহার, এ সপ্তাহে বদলানোর বদলে বুড়ো বয়সের পরিকল্পনা। অথচ দাম দিয়ে মন গলানো যায় শুধু তার, যার সেটা দরকার। পরের আয়াত ৩:৯২ বলে প্রিয় জিনিস দিয়ে দেওয়ার কথা। এ আয়াত থেকে যায় দাতার নিজের কাছে, আর কোন অবস্থায় সে রবের সামনে দাঁড়াবে সেই প্রশ্নে।"
+          }
+        ]
+      }
+    ]
+  },
   "3:92": {
     "sections": [
       {
