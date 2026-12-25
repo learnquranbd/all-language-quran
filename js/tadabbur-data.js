@@ -67487,6 +67487,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Long, easy years are a gift to give thanks for, not proof that all is well; let every year you are given bring you nearer to the One who gave it.",
     "lessonBn": "আরামের লম্বা বছর শোকর করার মতো দান, সব ঠিক আছে তার প্রমাণ নয়। যে বছরই পান, তা যেন আপনাকে দাতার আরও কাছে নিয়ে যায়।"
+  },
+  "21:92": {
+    "reflectionEn": "One life after another has gone by in this surah: one in the fire, one in the darknesses, one worn down by harm, an old man asking for a child, a mother and her son. Then a single short sentence gathers them: this umma of yours is one umma, and I am your Lord, so worship Me. They lived through very different things, and they called on the same Lord. My own worship can feel like a small and lonely thing, done in a corner of a busy day. This verse gives it company. The One who raised me, in my faith and in my daily bread, is the One they turned to, and what He asks of me is what He asked of them.",
+    "reflectionBn": "এ সূরায় একের পর এক জীবন পার হয়ে গেছে। কেউ আগুনে, কেউ অন্ধকারের ভেতরে, কেউ কষ্টে জর্জরিত, এক বৃদ্ধ সন্তান চাইছেন, এক মা আর তাঁর পুত্র। তারপর ছোট্ট একটা বাক্য সবাইকে এক জায়গায় আনে: তোমাদের এই উম্মত এক উম্মত, আর আমি তোমাদের রব, অতএব আমারই ইবাদত করো। তাঁদের জীবন ছিল একেবারে আলাদা, অথচ ডেকেছেন একই রবকে। আমার ইবাদতকে কখনো কখনো মনে হয় খুব সামান্য আর একলা, ব্যস্ত দিনের এক কোণে সেরে ফেলা কিছু। এ আয়াত তাকে সঙ্গী এনে দেয়। যিনি আমাকে ঈমানে আর রুজিতে লালন করছেন, তাঁরা তাঁরই দিকে ফিরেছিলেন। তাঁদের কাছে তিনি যা চেয়েছিলেন, আমার কাছেও তা-ই চান।",
+    "pointsEn": [
+      "If the prophets are leaders for me to follow, whom am I actually following this week, and in what?",
+      "What is the aim behind the good I do, and would I still do it if no one but Allah ever knew?",
+      "Which gifts in my religion, and not only in my worldly life, have I never thanked Allah for?",
+      "Is there anyone or anything I lean on in a way that belongs to my Lord alone?",
+      "When I hear that the prophets shared one religion, does it bring me closer to worship, or only make me proud of my side?"
+    ],
+    "pointsBn": [
+      "নবীরা যদি আমার অনুসরণের জন্য ইমাম হন, তবে এ সপ্তাহে আমি আসলে কাকে অনুসরণ করছি, আর কোন কাজে?",
+      "আমার ভালো কাজগুলোর পেছনে লক্ষ্যটা কী? আল্লাহ ছাড়া আর কেউ কোনোদিন না জানলেও কি আমি তা করতাম?",
+      "দুনিয়ার নিয়ামত শুধু নয়, দ্বীনের কোন কোন নিয়ামতের জন্য আমি আজও আল্লাহর শোকর করিনি?",
+      "এমন কেউ বা এমন কিছু কি আছে, যার উপর আমি সেভাবে ভরসা করি, যেভাবে করা যায় শুধু আমার রবের উপর?",
+      "নবীদের দ্বীন এক ছিল শুনে আমি কি ইবাদতের আরও কাছে আসি, নাকি শুধু নিজের পক্ষ নিয়ে গর্ব করি?"
+    ],
+    "lessonEn": "The prophets shared one religion and one Lord. Take them as your leaders, remember who created and raised you, and let your worship be for Him alone.",
+    "lessonBn": "নবীদের দ্বীন এক, রবও এক। তাঁদের ইমাম মেনে চলুন, কে আপনাকে সৃষ্টি করেছেন আর লালন করছেন তা মনে রাখুন, আর ইবাদত রাখুন শুধু তাঁরই জন্য।"
   }
 };
 

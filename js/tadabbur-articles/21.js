@@ -7955,6 +7955,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:92": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Roll Gathered Into One Line",
+          "bn": "এক বাক্যে বাঁধা দীর্ঘ তালিকা"
+        },
+        "p": [
+          {
+            "en": "Inna hadhihi ummatukum ummatan wahidatan wa ana rabbukum fa'budun: this umma of yours is one umma, and I am your Lord, so worship Me. In Arabic it takes eight words. From 21:48 onward the surah has brought one after another before us: Musa and Harun, Ibrahim, Lut, Ishaq and Ya'qub, Nuh, Dawud and Sulayman, Ayyub, Isma'il, Idris and Dhu'l-Kifl, Dhu'n-Nun, Zakariyya and Yahya (AS), and last of all Maryam and her son 'Isa (AS). Here the roll stops, and a single sentence stands at its end.",
+            "bn": "ইন্না হাযিহী উম্মাতুকুম উম্মাতাঁও ওয়াহিদাতাঁও ওয়া আনা রাব্বুকুম ফা'বুদূন: তোমাদের এই উম্মত এক উম্মত, আর আমি তোমাদের রব, অতএব আমারই ইবাদত করো। আরবিতে মাত্র আটটি শব্দ। ২১:৪৮ থেকে সূরাটি একের পর এক মানুষকে সামনে এনেছে: মূসা ও হারূন, ইবরাহীম, লূত, ইসহাক ও ইয়াকূব, নূহ, দাঊদ ও সুলাইমান, আইয়ূব, ইসমাঈল, ইদরীস ও যুল-কিফল, যুন-নূন, যাকারিয়া ও ইয়াহইয়া (আঃ), সবশেষে মারইয়াম ও তাঁর পুত্র ঈসা (আঃ)। এখানে এসে তালিকা থামে। শেষে দাঁড়ায় একটিমাত্র বাক্য।"
+          },
+          {
+            "en": "The commentators enter the verse through that link. Al-Qurtubi says that when Allah had mentioned the prophets, He said: these are all agreed upon tawhid. As-Sa'di begins the same way: having mentioned the prophets, peace be upon them, Allah said this, addressing the people. The Muyassar opens with the words: these prophets, all of them, have one religion. So on their reading the small word hadhihi, this, looks back over the whole roll. What each of them lived through is told in its own place; here the question is what they share.",
+            "bn": "তাফসীরকারেরা এই যোগসূত্র ধরেই আয়াতে ঢোকেন। কুরতুবী বলেন, নবীদের কথা উল্লেখ করার পর আল্লাহ জানালেন: এঁরা সবাই তাওহিদের উপর একমত। সা'দীর শুরুটাও এমন: নবীদের কথা বলার পর আল্লাহ মানুষকে সম্বোধন করে এ কথা বললেন। মুয়াসসারের প্রথম কথা: এই নবীদের সবার দ্বীন এক। তাঁদের ব্যাখ্যায় তাই ছোট্ট শব্দ হাযিহী, মানে 'এই', ফিরে তাকায় গোটা তালিকার দিকে। কার জীবনে কী ঘটেছিল, তা আছে তাঁর নিজের আয়াতে। এখানে প্রশ্ন একটাই: তাঁদের সবার মধ্যে মিল কোথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The First Answer Is Religion",
+          "bn": "প্রথম উত্তর: দ্বীন"
+        },
+        "p": [
+          {
+            "en": "What is this umma? Many readers know the word as a community, but the early voices quoted here explain it as religion. Ibn Kathir names Ibn 'Abbas (RA), Mujahid, Sa'id ibn Jubayr and 'Abd ar-Rahman ibn Zayd ibn Aslam for one wording: your religion is one religion. At-Tabari carries the same words from Ibn 'Abbas and Mujahid through his own chains, and in his own voice he says milla: this milla of yours is one milla. Al-Baghawi sets both words side by side, your milla and your religion.",
+            "bn": "এই উম্মত কী? শব্দটা শুনলে অনেকের মনে আসে একটা জনসমাজের কথা। অথচ এখানে প্রথম যুগের যাঁদের কথা উদ্ধৃত হয়েছে, তাঁরা এর অর্থ করেছেন দ্বীন। ইবন কাসীর একই বক্তব্যের জন্য নাম নেন ইবন আব্বাস (রাঃ), মুজাহিদ, সাঈদ ইবন জুবাইর আর আবদুর রহমান ইবন যায়িদ ইবন আসলামের: তোমাদের দ্বীন এক দ্বীন। তাবারী নিজের সনদে ইবন আব্বাস ও মুজাহিদ থেকে একই কথা আনেন। নিজের ভাষায় তিনি বলেন মিল্লাত: তোমাদের এই মিল্লাত এক মিল্লাত। বাগাভী দুটো শব্দই পাশাপাশি রাখেন, তোমাদের মিল্লাত ও তোমাদের দ্বীন।"
+          },
+          {
+            "en": "Al-Hasan al-Basri chooses another word. In Ibn Kathir's report he says that Allah made clear to them what they should guard against and what they should do, and then said this; it means your sunna, your way, is one way. His wording brings the sentence close to daily life, since a way is made of things done and things left alone. The same word umma is in the idolaters' mouths in 43:22, for what they found their fathers upon, and the article there lists the meanings commentators have given it.",
+            "bn": "হাসান বসরী বেছে নেন অন্য শব্দ। ইবন কাসীরের বর্ণনায় তিনি বলেন, কী থেকে বেঁচে থাকতে হবে আর কী করতে হবে, আল্লাহ তা তাদের কাছে স্পষ্ট করে দিয়েছেন, তারপর এ কথা বলেছেন। অর্থ হলো, তোমাদের সুন্নাহ, মানে তোমাদের পথ, এক পথ। এতে বাক্যটা রোজকার জীবনের কাছে চলে আসে, কারণ পথ তৈরি হয় কিছু কাজ করে আর কিছু কাজ ছেড়ে। একই উম্মত শব্দ ৪৩:২২ আয়াতে মুশরিকদের মুখেও আছে, বাপদাদাকে তারা যার উপর পেয়েছিল তা বোঝাতে। তাফসীরকারেরা শব্দটির কী কী অর্থ করেছেন, সেই আয়াতের লেখায় তার তালিকা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "People Facing One Aim",
+          "bn": "একই লক্ষ্যে চলা মানুষ"
+        },
+        "p": [
+          {
+            "en": "How does a word for a group of people come to mean a religion? Al-Baghawi answers in one line. The root sense of umma, he says, is the group that is upon one aim, maqsad wahid; the law was then called one umma because its people come together upon one aim. The name passes from the people to the thing that gathers them. If that is the root, numbers alone do not make an umma, and neither does standing close to one another. A shared direction does.",
+            "bn": "যে শব্দ মানুষের দল বোঝায়, তা দ্বীন বোঝাতে শুরু করল কীভাবে? বাগাভী একটা লাইনেই উত্তর দেন। তিনি বলেন, উম্মত শব্দের মূল অর্থ এমন দল, যারা এক লক্ষ্যের উপর আছে, মাকসাদ ওয়াহিদ। তারপর শরীয়তকেই এক উম্মত বলা হলো, কারণ এর অনুসারীরা এক লক্ষ্যে এসে মেলে। মানুষের নাম গিয়ে বসল সেই জিনিসের উপর, যা তাদের একত্র করে। মূল অর্থ এটাই হলে শুধু সংখ্যায় বেশি হলে উম্মত হয় না, পাশাপাশি দাঁড়ালেও না। উম্মত হয় সবার মুখ এক দিকে থাকলে।"
+          },
+          {
+            "en": "What, then, is the aim? Al-Baghawi says the one religion is Islam, and the Muyassar, using the same name, explains it: surrender to Allah in obedience, and singling Him out in worship. Al-Qurtubi says the prophets are all agreed upon tawhid. Beside al-Baghawi's root sense, the people and the religion sit close together: those who face one way, and the way they face.",
+            "bn": "তাহলে লক্ষ্যটা কী? বাগাভী বলেন, সেই এক দ্বীন হলো ইসলাম। মুয়াসসারও একই নাম নেয়, আর অর্থটা খুলে দেয়: আনুগত্যের সঙ্গে আল্লাহর কাছে নিজেকে সঁপে দেওয়া, আর ইবাদতে তাঁকে একক রাখা। কুরতুবী বলেন, নবীরা সবাই তাওহিদের উপর একমত। বাগাভীর দেওয়া মূল অর্থের পাশে রাখলে মানুষ আর দ্বীন খুব কাছাকাছি এসে যায়: একদল মানুষ এক দিকে মুখ করে আছে, আর দ্বীন হলো সেই দিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Messengers Are the Umma",
+          "bn": "রাসূলগণই যখন আপনার উম্মত"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the word differently. For him hadhihi means the messengers just mentioned: they are your umma and your leaders, a'imma, whom you follow and by whose guidance you go, all of them upon one religion and one path, and the Lord too is one. Here umma stays with people. The listener is told more than which religion is his; he is told whose company he keeps. In Arabic the line rings with one sound: ummatukum, a'immatukum, ta'tammun, your umma, your leaders, you follow.",
+            "bn": "সা'দী শব্দটা পড়েন অন্যভাবে। তাঁর কাছে হাযিহী মানে একটু আগে যাঁদের কথা এসেছে, সেই রাসূলগণ। তাঁরাই তোমাদের উম্মত আর তোমাদের ইমাম, যাঁদের তোমরা অনুসরণ করো, যাঁদের হিদায়াত ধরে চলো। সবাই এক দ্বীন ও এক পথের উপর, আর রবও এক। এখানে উম্মত শব্দটা মানুষের সঙ্গেই থেকে যায়। শ্রোতা শুধু নিজের দ্বীনের খবর পায় না, জানতে পারে সে কাদের সঙ্গী। আরবিতে কথাগুলো প্রায় একই সুরে বাজে: উম্মাতুকুম, আয়িম্মাতুকুম, তা'তাম্মূন। মানে তোমাদের উম্মত, তোমাদের ইমাম, তোমরা অনুসরণ করো।"
+          },
+          {
+            "en": "The two readings are not the same, and neither has to be pressed into the other. For Ibn 'Abbas and Mujahid the one thing is the religion; for as-Sa'di it is first the messengers who carried it. His reading asks something of a person who has read on from 21:48. If these are leaders to be followed, their stories are no longer only about someone else. Beside each one a reader can stop and ask: how did this person turn to Allah, and how much of that can I follow today?",
+            "bn": "দুই ব্যাখ্যা এক নয়, আর একটাকে টেনে অন্যটার ভেতরে ঢোকানোরও দরকার নেই। ইবন আব্বাস ও মুজাহিদের কাছে যা এক, তা হলো দ্বীন। সা'দীর কাছে আগে আসেন সেই রাসূলগণ, যাঁরা দ্বীনটা বহন করেছেন। ২১:৪৮ থেকে যে পাঠক পড়ে এসেছেন, সা'দীর ব্যাখ্যা তাঁর কাছে কিছু চায়। এঁরা যদি অনুসরণ করার মতো ইমাম হন, তবে তাঁদের কাহিনি আর শুধু অন্য কারও কাহিনি থাকে না। প্রতিটি কাহিনির পাশে থেমে নিজেকে জিজ্ঞেস করা যায়: ইনি কীভাবে আল্লাহর দিকে ফিরেছিলেন, আর তার কতটুকু আমি আজ অনুসরণ করতে পারি?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Come Together Upon Tawhid",
+          "bn": "তাওহিদের উপর একত্র হওয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also passes on a point of grammar from az-Zajjaj, who takes ummatan wahidatan as describing a state: this umma of yours, in the state of its coming together upon the truth, agreed upon tawhid. Read so, the word one does more than count. It also tells what the prophets and those who follow them come together on. Oneness here is something to live by as well as something to know about, and the rest of the verse shows how: there is one Lord, and worship is for Him.",
+            "bn": "কুরতুবী যাজ্জাজের একটি ব্যাকরণের কথাও তুলে ধরেন। যাজ্জাজের মতে উম্মাতাঁও ওয়াহিদা কথাটা একটা অবস্থা বোঝায়: তোমাদের এই উম্মত, সত্যের উপর একত্র হওয়া অবস্থায়, তাওহিদের উপর একমত। এভাবে পড়লে 'এক' শব্দটা শুধু সংখ্যা বোঝায় না। নবীরা ও তাঁদের অনুসারীরা কীসের উপর একত্র হন, তা-ও জানায়। এখানে এক হওয়া শুধু জানার বিষয় নয়, মেনে চলারও বিষয়। কীভাবে, তা আছে আয়াতের বাকি অংশে: রব একজন, আর ইবাদত তাঁরই জন্য।"
+          },
+          {
+            "en": "This point needs care. The agreement az-Zajjaj names is agreement on tawhid, the very thing al-Qurtubi says the prophets share. It is given here for how the sentence is built, and it gives no reader the right to put any Muslim, school or group outside the umma. It is better turned inward: is my own worship for Allah alone? The next verse, 21:93, says that they cut up their affair among themselves, and that all return to Him. That verse names no group. The reckoning is His.",
+            "bn": "এখানে সাবধানতা দরকার। যাজ্জাজ যে একমত হওয়ার কথা বলেন, তা তাওহিদের উপর একমত হওয়া। কুরতুবীর কথায় নবীরা ঠিক এতেই এক। কথাটা এখানে আনা হলো বাক্যের গঠন বোঝাতে। এ দিয়ে কোনো মুসলিম, মাযহাব বা দলকে উম্মতের বাইরে ঠেলে দেওয়ার অধিকার কোনো পাঠক পান না। কথাটা বরং নিজের দিকে ফেরানো ভালো: আমার ইবাদত কি শুধু আল্লাহর জন্য? পরের আয়াত ২১:৯৩ জানায়, তারা নিজেদের ব্যাপারকে নিজেদের মধ্যে টুকরো করেছে, আর সবাই ফিরে আসবে তাঁরই কাছে। সে আয়াত কোনো দলের নাম নেয় না। হিসাব তাঁর হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Speaker Names Himself",
+          "bn": "এবার তিনি নিজের পরিচয় দেন"
+        },
+        "p": [
+          {
+            "en": "Wa ana rabbukum: and I am your Lord. The first half of the verse spoke of an umma; now the One speaking names Himself. Al-Qurtubi explains it as: your God, I alone. The Muyassar says that Allah is the Lord of creation. As-Sa'di unfolds the word rabb from the listener's side: who created you, and who raised you with My favours, in religion and in this world. In his explanation a Lord does more than bring a person into being. He goes on bringing that person up.",
+            "bn": "ওয়া আনা রাব্বুকুম: আর আমি তোমাদের রব। আয়াতের প্রথম ভাগে ছিল উম্মতের কথা। এবার যিনি বলছেন, তিনি নিজের পরিচয় দেন। কুরতুবীর ব্যাখ্যা: তোমাদের ইলাহ, একমাত্র আমি। মুয়াসসার বলে, আল্লাহ সব সৃষ্টির রব। সা'দী রব শব্দটা খুলে দেখান শ্রোতার দিক থেকে: যে আমি তোমাদের সৃষ্টি করেছি, আর আমার নিয়ামত দিয়ে তোমাদের লালন করেছি, দ্বীনেও, দুনিয়াতেও। তাঁর ব্যাখ্যায় রব শুধু অস্তিত্ব দিয়েই থামেন না। মানুষটাকে তিনি গড়ে তুলতেও থাকেন।"
+          },
+          {
+            "en": "In religion and in this world: as-Sa'di names two fields of favour, and the second is easier to see. Food, health, a roof and people who love us are quickly counted. Favours in religion slip by unnoticed: that a prophet's words reached us, that a verse was understood, that we were given one more prayer. If we take as-Sa'di at his word, these too are part of being raised by Him.",
+            "bn": "দ্বীনেও, দুনিয়াতেও: সা'দী নিয়ামতের দুটি ক্ষেত্রের কথা বলেন, আর দ্বিতীয়টা চোখে পড়ে সহজে। খাবার, সুস্থতা, মাথার উপর ছাদ, ভালোবাসার মানুষ, এগুলো আমরা চট করে গুনে ফেলি। দ্বীনের নিয়ামত চোখ এড়িয়ে যায়: কোনো নবীর কথা আমাদের কাছে পৌঁছেছে, একটা আয়াত বুঝতে পেরেছি, আরেক ওয়াক্ত নামাজ পড়ার সুযোগ মিলেছে। সা'দীর কথা ধরলে এগুলোও রবের লালনেরই অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Command Comes Last",
+          "bn": "আদেশটি কেন সবার শেষে"
+        },
+        "p": [
+          {
+            "en": "Fa'budun: so worship Me. As-Sa'di stops at the letter fa, so. Since the Lord is one, the prophet one and the religion one, he writes, and that religion is the worship of Allah alone, without partner, with every kind of worship, your task and your duty is to carry it out. The fa therefore hangs worship on what came before it, as an effect hangs on its cause. The command does not arrive bare. The listener is told what his umma is and who raised him, and only then is one thing asked of him.",
+            "bn": "ফা'বুদূন: অতএব আমারই ইবাদত করো। সা'দী থামেন 'ফা' অক্ষরটায়, যার মানে অতএব। তিনি লেখেন, রব যখন এক, নবী এক, দ্বীনও এক, আর সেই দ্বীন হলো সব ধরনের ইবাদত দিয়ে শরিকহীন এক আল্লাহর ইবাদত, তখন তোমাদের কাজ ও কর্তব্য হলো তা পালন করা। তাই ফা ইবাদতকে আগের কথার সঙ্গে জুড়ে দেয়, যেমন ফল জুড়ে থাকে কারণের সঙ্গে। আদেশটা হঠাৎ এসে পড়ে না। শ্রোতাকে আগে জানানো হয় তার উম্মত কী আর কে তাকে লালন করেছেন, তারপর তার কাছে একটা জিনিস চাওয়া হয়।"
+          },
+          {
+            "en": "Others say what the command shuts out. At-Tabari: worship Me, not the gods and idols and whatever else you worship besides Me. Al-Qurtubi: single Me out for worship. And to whom is it said? At-Tabari adds O people inside his paraphrase, the Muyassar does the same, and as-Sa'di says Allah is addressing the people. The same closing word ends 21:25, where it is revealed to every messenger before Muhammad ﷺ. What the messengers were given there is said here to everyone; 21:25 has an article of its own.",
+            "bn": "আদেশটি কী কী বাদ দেয়, অন্যেরা তা বলেন। তাবারী: আমার ইবাদত করো, উপাস্য ও মূর্তিগুলোর নয়, আমাকে ছাড়া আর যা কিছুর ইবাদত করো তারও নয়। কুরতুবী: ইবাদতে আমাকে একক করো। কথাটা কাকে বলা? তাবারী নিজের ব্যাখ্যার মাঝে জুড়ে দেন 'হে মানুষ', মুয়াসসারও তা-ই করে। সা'দী বলেন, আল্লাহ মানুষকে সম্বোধন করছেন। ২১:২৫ আয়াতও শেষ হয় এই একই শব্দে। সেখানে তা মুহাম্মাদ ﷺ-এর আগের প্রত্যেক রাসূলের কাছে পাঠানো ওহী। সেখানে যা রাসূলদের দেওয়া হয়েছিল, এখানে তা বলা হচ্ছে সবাইকে। ২১:২৫ নিয়ে আলাদা লেখা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nearly the Same Words to Messengers",
+          "bn": "প্রায় একই বাক্য, রাসূলদের প্রতি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir places another pair of verses beside this one, 23:51 and 23:52. There the messengers are addressed. They are told to eat of the good things and do righteous work, and then comes nearly this same sentence: this umma of yours is one umma, and I am your Lord, so fear Me. Fattaqun stands where our verse has fa'budun. The declaration is the same for messengers and for people; the last word differs, worship here and taqwa there. The article on 23:51 takes up that address, and the one on 23:53 what followed.",
+            "bn": "ইবন কাসীর এ আয়াতের পাশে আরেক জোড়া আয়াত রাখেন, ২৩:৫১ ও ২৩:৫২। সেখানে সম্বোধন রাসূলদের। তাঁদের বলা হয় পবিত্র জিনিস খেতে ও নেক কাজ করতে, তারপর আসে প্রায় এই একই বাক্য: তোমাদের এই উম্মত এক উম্মত, আর আমি তোমাদের রব, অতএব আমাকে ভয় করো। আমাদের আয়াতে যেখানে ফা'বুদূন, সেখানে আছে ফাত্তাকূন। রাসূল হোন বা সাধারণ মানুষ, ঘোষণা সবার জন্য একই। আলাদা শুধু শেষ শব্দ: এখানে ইবাদত, ওখানে তাকওয়া। ওই সম্বোধনের কথা আছে ২৩:৫১-এর লেখায়, আর তার পরে কী হলো তা ২৩:৫৩-এর লেখায়।"
+          },
+          {
+            "en": "Does one religion mean one set of laws? Ibn Kathir answers at once. What is meant, he says, is the worship of Allah alone without partner, through laws that varied for His messengers, and he cites 5:48. He also brings a saying of the Prophet ﷺ that likens the prophets to one father's children by different mothers, their religion one. The article on 42:13 quotes it in al-Bukhari's wording, and the one on 5:48 follows the differing laws. None of the commentaries read here reports an occasion of revelation for this verse.",
+            "bn": "দ্বীন এক মানে কি শরীয়তও এক? ইবন কাসীর সঙ্গে সঙ্গেই উত্তর দেন। তিনি বলেন, উদ্দেশ্য হলো শরিকহীন এক আল্লাহর ইবাদত, আর তাঁর রাসূলদের জন্য শরীয়ত ছিল নানা রকম। প্রমাণ হিসেবে আনেন ৫:৪৮। নবী ﷺ-এর একটি হাদীসও তিনি আনেন, যেখানে নবীদের তুলনা এক পিতার ভিন্ন ভিন্ন মায়ের সন্তানদের সঙ্গে, আর তাঁদের দ্বীন এক। ৪২:১৩-এর লেখায় হাদীসটি আছে বুখারীর শব্দে, আর শরীয়তের ভিন্নতার কথা আছে ৫:৪৮-এর লেখায়। এখানে পড়া কোনো তাফসীরই এ আয়াতের শানে নুযূল উল্লেখ করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before You Next Stand to Pray",
+          "bn": "পরের নামাজে দাঁড়ানোর আগে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. Al-Qurtubi remarks that the idolaters went against all of them, meaning the prophets. He is describing people who set partners beside Allah against the call the prophets shared, and the verse says only what its words say: one religion, one Lord, one duty. It licenses nothing against any living person or community: no contempt, no pressure, no harm. Its only command is addressed to the one who hears it, and that command is to worship.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। কুরতুবী মন্তব্য করেন, মুশরিকরা তাঁদের সবার বিরুদ্ধে গেছে, মানে নবীদের। তিনি বলছেন তাদের কথা, যারা নবীদের অভিন্ন ডাকের বিপরীতে আল্লাহর সঙ্গে শরিক করেছিল। আয়াতের শব্দে যা আছে, আয়াত ততটুকুই বলে: এক দ্বীন, এক রব, এক কর্তব্য। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুর অনুমতি দেয় না: তাচ্ছিল্যের নয়, চাপ দেওয়ার নয়, ক্ষতিরও নয়। এর একমাত্র আদেশ তার প্রতি, যে শুনছে। আর সে আদেশ ইবাদতের।"
+          },
+          {
+            "en": "For an ordinary day, then: choose one person from the roll that begins at 21:48, and this week take one thing from how that person turned to Allah. Before a good deed, ask what it is aimed at, since in al-Baghawi's account an aim is what gathers an umma. And before the next prayer, recall as-Sa'di's two words, created you and raised you. The Lord you are about to stand before is the Lord whom everyone in that roll turned to.",
+            "bn": "এবার রোজকার জীবনের কথা। ২১:৪৮ থেকে শুরু হওয়া তালিকার একজনকে বেছে নিন। তিনি যেভাবে আল্লাহর দিকে ফিরেছিলেন, এ সপ্তাহে তার একটা দিক অনুসরণ করুন। কোনো নেক কাজের আগে দেখে নিন লক্ষ্যটা কী, কারণ বাগাভীর কথায় লক্ষ্যই উম্মতকে একত্র করে। পরের নামাজে দাঁড়ানোর আগে সা'দীর দুটি কথা মনে করুন: তিনি সৃষ্টি করেছেন, তিনিই লালন করেছেন। ওই তালিকার সবাই যে রবের দিকে ফিরেছিলেন, আপনি দাঁড়াচ্ছেন সেই রবেরই সামনে।"
+          }
+        ]
+      }
+    ]
+  },
   "21:94": {
     "sections": [
       {
