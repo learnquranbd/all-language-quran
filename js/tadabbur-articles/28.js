@@ -1623,6 +1623,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:23": {
+    "sections": [
+      {
+        "h": {
+          "en": "He Reached the Water",
+          "bn": "পানির ধারে এসে পৌঁছানো"
+        },
+        "p": [
+          {
+            "en": "Wa-lamma warada ma'a Madyan: and when he reached the water of Madyan. Musa (AS) had left Pharaoh's city afraid in 28:21, and in 28:22 he hoped his Lord would guide him to the sound way. This verse is the first scene at the other end of that road, and it opens at a well. Al-Baghawi says the water was a well from which the people used to water their livestock, and Ibn Kathir that shepherds used to come to it.",
+            "bn": "ওয়া লাম্মা ওয়ারাদা মাআ মাদইয়ান: তিনি যখন মাদইয়ানের পানির কাছে পৌঁছলেন। ২৮:২১ আয়াতে মূসা (আঃ) ভয় নিয়ে ফেরাউনের শহর ছেড়েছিলেন। ২৮:২২ আয়াতে আশা করেছিলেন, তাঁর রব তাঁকে সঠিক পথ দেখাবেন। সেই পথের অন্য প্রান্তের প্রথম দৃশ্য এই আয়াত, আর তার শুরু এক কূপের ধারে। বাগাভী বলেন, এই পানি আসলে এক কূপ, যেখান থেকে লোকেরা পশুকে পানি খাওয়াত। ইবন কাসীর বলেন, রাখালেরা সেখানে আসত।"
+          },
+          {
+            "en": "Al-Qurtubi stops at the first verb. Warada can mean entering the thing one comes to, he says, and it can mean reaching it without going in. Here it is the second: Musa (AS) arrived at the water, he did not step into it. Al-Qurtubi supports this with a line of Zuhayr, in which travellers come to blue water and lay down their staffs to camp. The same word carries a much weightier dispute in 19:71, which the reflection on 19:72 sets out. Madyan, he adds, is a known town, though it has also been said to be a tribe descended from Madyan, son of Ibrahim (AS).",
+            "bn": "কুরতুবী থামেন প্রথম ক্রিয়াটিতেই। তাঁর কথায়, ওয়ারাদা মানে কখনো কোনো কিছুর ভেতরে ঢোকা, কখনো ভেতরে না ঢুকে শুধু তার কাছে পৌঁছানো। এখানে দ্বিতীয় অর্থটিই খাটে: মূসা (আঃ) পানির ধারে এসেছিলেন, পানিতে নামেননি। এর সমর্থনে তিনি যুহাইরের একটি কবিতার লাইন আনেন। সেখানে মুসাফিরেরা নীল পানির কাছে এসে লাঠি নামিয়ে রেখে তাঁবু ফেলে। একই শব্দ নিয়ে অনেক গুরুতর এক মতভেদ আছে ১৯:৭১ আয়াতে, ১৯:৭২ আয়াতের আলোচনায় তা এসেছে। কুরতুবী আরও বলেন, মাদইয়ান পরিচিত এক শহর। তবে এমনও বলা হয়েছে যে এটি ইবরাহীম (আঃ)-এর ছেলে মাদইয়ানের বংশের এক গোত্র।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Crowd, and Two Apart",
+          "bn": "একদিকে ভিড়, একপাশে দুজন"
+        },
+        "p": [
+          {
+            "en": "Wajada 'alayhi ummatan mina n-nasi yasqun: he found at it a crowd of people watering. At-Tabari explains umma here as a group, as-Suddi as a great number of people, and al-Qurtubi as a large gathering. What they were watering the verse leaves unsaid; at-Tabari supplies it, their herds and livestock, and Ibn Ishaq calls them owners of camels and sheep. As-Sa'di adds that they were a people with many animals. The picture is of a busy well.",
+            "bn": "ওয়াজাদা আলাইহি উম্মাতাম মিনান নাসি ইয়াসকূন: সেখানে তিনি একদল মানুষকে পেলেন, তারা পানি খাওয়াচ্ছে। তাবারী এখানে উম্মাহর অর্থ করেন একটি দল, সুদ্দী বলেন অনেক মানুষ, আর কুরতুবী বলেন বড় এক জমায়েত। কাকে পানি খাওয়াচ্ছে, আয়াত তা বলে না। তাবারী সেটা পূরণ করে দেন: তাদের গবাদি পশুকে। ইবন ইসহাকের বর্ণনায় তারা ছিল উট আর ভেড়া-ছাগলের মালিক। সা'দী যোগ করেন, তাদের পশু ছিল প্রচুর। সব মিলিয়ে ব্যস্ত এক কূপের ছবি।"
+          },
+          {
+            "en": "Then the same verb comes a second time: wa wajada min dunihimu mra'atayni tadhudan, and he found, apart from them, two women holding back. The crowd gets one finding and the two women another of their own. Al-Baghawi takes min dunihim simply as other than that group, and the Muyassar says the two stood alone, away from the people. Al-Qurtubi reads it as a direction: on the side from which Musa (AS) was coming, so that he reached the two women before he reached the crowd. On that reading, the first people he came to at the well were the ones who were waiting.",
+            "bn": "এরপর একই ক্রিয়া দ্বিতীয়বার আসে: ওয়া ওয়াজাদা মিন দূনিহিমুমরাআতাইনি তাযূদান, আর তাদের থেকে আলাদা তিনি পেলেন দুজন নারীকে, যাঁরা আগলে রাখছেন। ভিড়ের জন্য একবার বলা হলো 'পেলেন', দুই নারীর জন্য আলাদা করে আরেকবার। বাগাভীর কাছে মিন দূনিহিম মানে শুধু সেই দলটি ছাড়া অন্য কেউ। মুয়াসসার বলে, তাঁরা দুজন লোকজন থেকে দূরে একা ছিলেন। কুরতুবী কথাটিকে দিক হিসেবে বোঝেন: মূসা (আঃ) যেদিক থেকে আসছিলেন, সেই দিকে। তাই ভিড়ের কাছে যাওয়ার আগে তিনি পৌঁছান এই দুজনের কাছে। এ অর্থ ধরলে কূপের ধারে তিনি প্রথম যাঁদের পেলেন, তাঁরা অপেক্ষায় থাকা মানুষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Holding Back, but From What?",
+          "bn": "আগলে রাখা, কিন্তু কী থেকে?"
+        },
+        "p": [
+          {
+            "en": "Tadhudan comes from dhada, a word at-Tabari explains from the life of herders: a man does this to his sheep when any of them is about to stray and go off, and he turns it back and holds it. He glosses it here as the two holding their flock, and relays the meaning of holding from Ibn 'Abbas, Sa'id ibn Jubayr and as-Suddi. The verse gives the verb no object, though. It does not say what they held, or from what. Al-Qurtubi's commentary offers two reasons for the silence: to leave the matter open for the listener, or because the listener already knows it.",
+            "bn": "তাযূদান এসেছে যাদা থেকে। তাবারী শব্দটি বোঝান রাখালের জীবন দিয়ে: পালের কোনো পশু যখন ছুটে চলে যেতে চায়, রাখাল তাকে ফিরিয়ে আনে, আটকে রাখে। এই কাজটাই শব্দটির অর্থ। এখানে তিনি মানে করেন, দুজন নিজেদের পাল আটকে রাখছিলেন। আটকে রাখার এই অর্থ তিনি ইবন আব্বাস (রাঃ), সাঈদ ইবন জুবাইর ও সুদ্দী থেকেও আনেন। কিন্তু তাঁরা কাকে আটকাচ্ছিলেন, আর কী থেকে, আয়াত তা খুলে বলে না। কুরতুবীর তাফসীরে এই নীরবতার দুটি কারণ আছে। হয় শ্রোতার জন্য কথাটা অস্পষ্ট রাখা হয়েছে, নয়তো শ্রোতা এমনিতেই তা জানে।"
+          },
+          {
+            "en": "The commentators fill the gap in four ways. The first is that they kept their flock back until the people had finished and the well was clear. Abu Malik says this, Ibn Ishaq says they held it from the water, and Ibn 'Abbas, in al-Qurtubi, adds that they feared the strong men watering there. The second, from Qatada, is that they were keeping the people off their flock. The third is that they kept their animals from mixing with other people's; al-Baghawi has it from al-Hasan and al-Qurtubi from Ibn Sallam. The fourth, which al-Baghawi gives without a name, is that they kept them from straying.",
+            "bn": "ফাঁকটা পূরণ করতে তাফসীরকারদের চারটি মত পাওয়া যায়। প্রথম মত: লোকেরা শেষ করে কূপ খালি না করা পর্যন্ত তাঁরা নিজেদের পাল আটকে রাখছিলেন। আবু মালিক এ কথা বলেন। ইবন ইসহাক বলেন, তাঁরা পাল আটকাচ্ছিলেন পানি থেকে। কুরতুবীতে ইবন আব্বাস (রাঃ) যোগ করেন, শক্তিশালী পানি-তোলা লোকদের তাঁরা ভয় পাচ্ছিলেন। দ্বিতীয় মত কাতাদার: তাঁরা লোকজনকে নিজেদের পাল থেকে দূরে রাখছিলেন। তৃতীয় মত: তাঁদের পশু যেন অন্যদের পশুর সঙ্গে মিশে না যায়। বাগাভী এটি আনেন হাসান থেকে, কুরতুবী আনেন ইবন সাল্লাম থেকে। চতুর্থ মতটি বাগাভী কারও নাম ছাড়াই দেন: পশুগুলো যেন ছুটে হারিয়ে না যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Answer Settles the Verb",
+          "bn": "শব্দের অর্থ মেলে তাঁদের জবাবে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari decides between the first two views by listening to the conversation that follows. Musa (AS) asks the women about their holding back, and they reply that they do not water until the shepherds have driven off. That, he argues, explains why their watering comes late. Had they been keeping people away from the flock, they would surely have explained why they kept people away. Al-Qurtubi relays the same argument from an-Nahhas, and al-Baghawi too calls the first view the soundest because of what comes after it. For these three, the women's own answer settles the disputed word.",
+            "bn": "প্রথম দুই মতের মধ্যে তাবারী ফয়সালা করেন পরের কথোপকথন শুনে। মূসা (আঃ) তাঁদের আটকে রাখার কারণ জানতে চান। তাঁরা বলেন, রাখালেরা না সরা পর্যন্ত আমরা পানি খাওয়াই না। তাবারীর যুক্তি, এ জবাব জানায় তাঁদের পানি খাওয়াতে দেরি হয় কেন। তাঁরা যদি লোকজনকে পাল থেকে দূরে রাখতেন, তাহলে নিশ্চয়ই বলতেন লোকজনকে দূরে রাখছেন কেন। কুরতুবী একই যুক্তি আনেন নাহহাসের কাছ থেকে। বাগাভীও পরের কথার কারণেই প্রথম মতটিকে সবচেয়ে সঠিক বলেন। তাই এই তিনজনের কাছে বিতর্কিত শব্দটির অর্থ ঠিক করে দেয় দুই নারীর নিজেদের জবাব।"
+          },
+          {
+            "en": "At-Tabari also takes up a point of language. Some Kufan scholars of Arabic held that this verb is used only of sheep and camels, never of holding back a person. He answers that the Prophet ﷺ used it of people, in a saying about his Cistern; a report of that saying, close to at-Tabari's wording, is in Sahih Muslim (2301), from Thawban. Al-Qurtubi points to another narration with the same verb, also about the Cistern. It is in Sahih Muslim (249), and the reflections on 9:100 and 59:10 quote its opening. Neither report is about this verse. They are brought only to show how the word is used.",
+            "bn": "তাবারী ভাষার একটি প্রশ্নও তোলেন। কুফার কোনো কোনো আরবি ভাষাবিদ বলতেন, শব্দটি শুধু ভেড়া-ছাগল আর উটের বেলায় চলে, মানুষকে আটকে রাখার বেলায় নয়। তাবারীর জবাব, নবী ﷺ নিজেই শব্দটি মানুষের বেলায় বলেছেন, তাঁর হাওয নিয়ে এক কথায়। তাবারীর শব্দের কাছাকাছি একটি বর্ণনা আছে সহীহ মুসলিমে (২৩০১), সাওবান (রাঃ) থেকে। কুরতুবী একই শব্দের আরেকটি বর্ণনার দিকে ইশারা করেন, সেটিও হাওয নিয়ে। তা আছে সহীহ মুসলিমে (২৪৯), যার শুরুর অংশ ৯:১০০ ও ৫৯:১০ আয়াতের আলোচনায় উদ্ধৃত হয়েছে। কোনোটিই এ আয়াত নিয়ে নয়। শব্দটির ব্যবহার দেখাতেই এগুলো আনা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question for the Burdened",
+          "bn": "কষ্টে থাকা মানুষকে করা প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Qala ma khatbukuma: he said, what is the matter with you two? At-Tabari glosses khatb as affair and concern, and says the Arabs ask a man ma khatbuk when they mean, what is your business and your state? Ibn 'Atiyya, quoted by al-Qurtubi, hears more in it. A question with khatb, he says, is put to someone afflicted or oppressed, or to someone pitied, or to one who does something objectionable; in short, it is as though something is wrong. On his account, the very word Musa (AS) chose shows that he had seen that all was not well with them.",
+            "bn": "কালা মা খাতবুকুমা: তিনি বললেন, আপনাদের দুজনের কী হয়েছে? তাবারী খাতব শব্দের অর্থ করেন ব্যাপার, অবস্থা। তিনি বলেন, আরবরা কাউকে মা খাতবুক বললে জানতে চায়, তোমার ব্যাপার কী, তোমার কী অবস্থা? কুরতুবীর উদ্ধৃতিতে ইবন আতিয়্যা এর ভেতরে আরও কিছু শোনেন। তাঁর মতে, খাতব দিয়ে প্রশ্ন করা হয় বিপদে পড়া বা নির্যাতিত মানুষকে, অথবা যার জন্য মায়া লাগে তাকে, কিংবা যে আপত্তিকর কিছু করে বসেছে তাকে। মোট কথা, কোথাও যেন একটা গোলমাল আছে। এ হিসেবে মূসা (আঃ)-এর বেছে নেওয়া শব্দটিই বলে দেয়, তাঁদের যে কোনো অসুবিধা হচ্ছে তা তিনি দেখতে পেয়েছিলেন।"
+          },
+          {
+            "en": "The commentators describe what moved him to ask. Ibn Ishaq says that he felt mercy for them, and concern came over him, when he saw their weakness and saw the people prevailing over the water to their exclusion. Ibn Kathir says his heart softened and he pitied them, as does the Muyassar. The question itself is practical. Ibn 'Abbas has him ask why they stood apart and did not water with the people, and at-Tabari and Ibn Kathir fill it out in the same way. He did not guess at the reason. He asked, and let them tell it.",
+            "bn": "কী তাঁকে প্রশ্ন করতে টেনে নিল, তাফসীরকারেরা তা বলেন। ইবন ইসহাকের বর্ণনায়, তিনি তাঁদের দুর্বল অবস্থা দেখলেন, আর দেখলেন লোকেরা পানি দখল করে আছে, তাঁরা সুযোগ পাচ্ছেন না। তখন তাঁর মনে দয়া জাগল, তাঁদের নিয়ে একটা দুশ্চিন্তাও ঢুকল। ইবন কাসীর বলেন, তাঁর মন নরম হলো, তাঁদের জন্য মায়া হলো। মুয়াসসারও একই কথা বলে। প্রশ্নটা কিন্তু একেবারে কাজের। ইবন আব্বাস (রাঃ)-এর বর্ণনায় তিনি জানতে চান, তাঁরা আলাদা দাঁড়িয়ে কেন, সবার সঙ্গে পানি খাওয়াচ্ছেন না কেন। তাবারী আর ইবন কাসীরও প্রশ্নটা এভাবেই খুলে দেন। কারণটা তিনি আন্দাজ করে নেননি। জিজ্ঞেস করেছেন, তাঁদেরই বলতে দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Until the Shepherds Turn Away",
+          "bn": "রাখালেরা ফিরে গেলে তবেই"
+        },
+        "p": [
+          {
+            "en": "Qalata la nasqi hatta yusdira r-ri'a': they said, we do not water until the shepherds drive off. The last verb is recited in two ways. Most read yusdira, until the shepherds take their animals away from the water. Abu Ja'far, Abu 'Amr and Ibn 'Amir read yasdura, until the shepherds themselves go back from it. At-Tabari finds the two close in meaning, each recited by learned reciters, and says whoever reads either is right. Al-Qurtubi notes that sadara is the opposite of warada. So a verse that began with one man's arrival at the water now waits for others to leave it.",
+            "bn": "কালাতা লা নাসকী হাত্তা ইউসদিরার রিআ: তাঁরা বললেন, রাখালেরা না সরা পর্যন্ত আমরা পানি খাওয়াই না। শেষের ক্রিয়াটি দুইভাবে পড়া হয়। বেশির ভাগ কারী পড়েন ইউসদিরা, অর্থাৎ রাখালেরা যতক্ষণ না পশুগুলোকে পানি থেকে সরিয়ে নেয়। আবু জাফর, আবু আমর ও ইবন আমির পড়েন ইয়াসদুরা, অর্থাৎ রাখালেরা নিজেরা যতক্ষণ না ফিরে যায়। তাবারীর কাছে দুটির অর্থ কাছাকাছি, দুটিই আলেম কারীদের পড়া, যেটিই কেউ পড়ুক সে ঠিক পড়েছে। কুরতুবী জানান, সাদারা হলো ওয়ারাদার উল্টো। তাই যে আয়াত শুরু হয়েছিল একজনের পানির কাছে আসা দিয়ে, এখানে এসে তা অপেক্ষা করে অন্যদের চলে যাওয়ার।"
+          },
+          {
+            "en": "Several commentators hear a settled habit in this. As-Sa'di words it so: the custom has been that we get no watering until the shepherds take their animals off. Al-Qurtubi says it was the women's way to take their time until the people had left the water and it was clear. What they then had was what others left. Ibn 'Abbas, Ibn Jurayj and al-Baghawi all describe them watering from what remained after the shepherds' herds. Al-Qurtubi relays from a group that when nothing remained in the trough, the women's flock went thirsty.",
+            "bn": "কয়েকজন তাফসীরকার এ কথায় শোনেন রোজকার নিয়ম। সা'দী কথাটা এভাবে সাজান: নিয়মই দাঁড়িয়ে গেছে, রাখালেরা পশু সরিয়ে না নেওয়া পর্যন্ত আমাদের পানি জোটে না। কুরতুবী বলেন, ধীরেসুস্থে অপেক্ষা করাই ছিল তাঁদের অভ্যাস, যতক্ষণ না লোকেরা চলে গিয়ে পানির ধারটা ফাঁকা হয়। তখন তাঁরা পেতেন অন্যদের রেখে যাওয়া পানি। ইবন আব্বাস (রাঃ), ইবন জুরাইজ ও বাগাভী তিনজনই বলেন, রাখালদের পশুর পানি খাওয়া হয়ে গেলে যা বাঁচত, তা থেকেই তাঁরা নিজেদের পশুকে খাওয়াতেন। কুরতুবী একদলের বরাতে জানান, চৌবাচ্চায় কিছু না বাঁচলে তাঁদের পাল পিপাসার্তই থেকে যেত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Sentence About Their Father",
+          "bn": "বাবাকে নিয়ে একটি বাক্য"
+        },
+        "p": [
+          {
+            "en": "Wa abuna shaykhun kabir: and our father is a very old man. Musa (AS) had not asked about their father, yet the sentence belongs to the answer. Ma'arif al-Qur'an explains why: anyone would wonder whether the family had no man to do this work, and they replied to that before anyone raised it. At-Tabari says that age and weakness left him unable to water his animals, and Ibn Ishaq that he could not lay his own hand to it. Ibn Kathir paraphrases what the two women meant: this is the condition that has driven us to what you see.",
+            "bn": "ওয়া আবূনা শাইখুন কাবীর: আর আমাদের বাবা খুবই বৃদ্ধ মানুষ। মূসা (আঃ) তাঁদের বাবার কথা জিজ্ঞেস করেননি, তবু বাক্যটি জবাবেরই অংশ। কেন, তা মাআরিফুল কুরআন বোঝায়: শুনলে যে কারও মনে হবে, এ কাজের জন্য পরিবারে কি কোনো পুরুষ নেই? কেউ প্রশ্নটা তোলার আগেই তাঁরা উত্তর দিয়ে দেন। তাবারী বলেন, বয়স আর দুর্বলতায় তিনি নিজের পশুকে পানি খাওয়াতে পারতেন না। ইবন ইসহাক বলেন, নিজের হাতে এ কাজ ধরার শক্তিও তাঁর ছিল না। ইবন কাসীর দুই নারীর মনের কথাটা খুলে দেন: এই অবস্থাই আমাদের বাধ্য করেছে সেই কাজে, যা আপনি দেখছেন।"
+          },
+          {
+            "en": "As-Sa'di draws out what lies under the few words: their father has no strength for the watering, they have no strength of their own to manage it, and there are no men of theirs to push in among the shepherds. The reply is honest and complete. It names the obstacle and the reason, and the verse records in it no request for help. Who the father was, the verse does not say. The commentators disagree, the question is unsettled, and the reflection on 28:27 sets out their views. Here he is what his daughters call him: an old man, with a flock that still had to drink.",
+            "bn": "অল্প কথার নিচে কী আছে, সা'দী তা তুলে আনেন: পানি খাওয়ানোর শক্তি তাঁদের বাবার নেই, তাঁদের নিজেদেরও সেই জোর নেই, আর রাখালদের ভিড় ঠেলে ঢোকার মতো কোনো পুরুষও তাঁদের নেই। জবাবটা সৎ, আর তাতে কিছু বাদ পড়ে না। বাধা কোথায় আর কারণ কী, দুটোই তাঁরা বলেন। তাঁরা সাহায্য চেয়েছেন, এমন কথা আয়াতে নেই। বাবা কে ছিলেন, আয়াতে তা নেই। তাফসীরকারেরা এ নিয়ে একমত নন, প্রশ্নটির মীমাংসাও হয়নি। ২৮:২৭ আয়াতের আলোচনায় মতগুলো আছে। এখানে তাঁর পরিচয় সেটুকুই, যা মেয়েরা দেন: একজন বৃদ্ধ মানুষ, যাঁর পালের তখনো পানি খাওয়া বাকি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Daughters at Work, Customs Apart",
+          "bn": "মেয়েদের কাজ, নানা সমাজের রীতি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi raises a question that readers still ask: how could a father be content for his two daughters to water livestock? His answer has two parts. It is not forbidden, he says, and religion does not refuse it. As for muru'a, a person's sense of honour, people differ over it and customs vary: the ways of the Arabs are not those of other peoples, and the way of the desert is not the way of the town. This holds all the more, he adds, where there is need. He rests the matter on custom and circumstance.",
+            "bn": "কুরতুবী এমন এক প্রশ্ন তোলেন, যা পাঠক আজও করেন: দুই মেয়ে পশুকে পানি খাওয়াবেন, বাবা তা মেনে নিলেন কীভাবে? তাঁর জবাব দুই ভাগে। প্রথমত, এটি নিষিদ্ধ নয়, দ্বীনও এতে আপত্তি করে না। দ্বিতীয়ত, মুরুআত বা আত্মমর্যাদাবোধের প্রশ্নে মানুষ একমত নয়, রীতিও নানা রকম। আরবদের চালচলন অন্য জাতির মতো নয়, মরুভূমির মানুষের ধারা শহরের মানুষের মতো নয়। তিনি যোগ করেন, অবস্থাটা যখন প্রয়োজনের, তখন কথাটা আরও বেশি খাটে। বিষয়টি তিনি ছেড়ে দেন রীতি আর পরিস্থিতির উপর।"
+          },
+          {
+            "en": "Al-Baghawi hears the circumstance in the reply itself: their father could not water his animals, and that is why the two of them had to water the flock. Ibn Ishaq words the rest of it: we wait for the people, and when they have finished we water and then go. This reflection adds no ruling of its own on women's work, then or now. What the verse shows is narrower and plain. Two daughters carried a duty their father could no longer carry. They waited with patience and dignity, and when a stranger asked, they told him the truth in a few words.",
+            "bn": "সেই পরিস্থিতির কথা বাগাভী শোনেন তাঁদের জবাবেই: বাবা নিজের পশুকে পানি খাওয়াতে পারতেন না, তাই পালকে পানি খাওয়ানোর কাজটা তাঁদের দুজনকেই করতে হয়েছে। জবাবের বাকিটা ইবন ইসহাক সাজান এভাবে: আমরা লোকজনের জন্য অপেক্ষা করি, তারা শেষ করলে পানি খাইয়ে ফিরে যাই। নারীদের কাজ নিয়ে, সেকালের হোক বা একালের, এ আলোচনা নিজে থেকে কোনো বিধান দেয় না। আয়াত যা দেখায় তা আরও ছোট, আর স্পষ্ট। বাবা যে দায়িত্ব আর বইতে পারছিলেন না, দুই মেয়ে তা কাঁধে নিয়েছিলেন। তাঁরা ধৈর্য আর মর্যাদা নিয়ে অপেক্ষা করেছেন। অচেনা একজন জানতে চাইলে অল্প কথায় সত্যটা বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Crowd Left Undone",
+          "bn": "ভিড়ের মানুষ যা করেনি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does find a fault at this well, and he places it on the men. The two women held their flock back, he writes, because they could not push in among the men, and because of the men's miserliness and lack of muru'a in not watering for them. The verse itself says only that people were watering and two were waiting; it does not mention anyone making room. Ma'arif al-Qur'an sets the other conduct beside this. Helping the weak, it says, was the practice of the prophets, and Musa (AS), a newcomer there himself, was the one who asked.",
+            "bn": "সা'দী এ কূপের ধারে একটা দোষ দেখতে পান, আর সেই দোষ তিনি দেন পুরুষদের। তিনি লেখেন, দুই নারী পাল আটকে রেখেছিলেন কারণ পুরুষদের ভিড় ঠেলে তাঁরা এগোতে পারছিলেন না। আরেক কারণ ওই পুরুষদের কৃপণতা আর মুরুআতের অভাব, তারা তাঁদের পশুকে পানি খাইয়ে দেয়নি। আয়াত নিজে শুধু বলে, একদল পানি খাওয়াচ্ছিল আর দুজন অপেক্ষায় ছিলেন। কেউ জায়গা ছেড়ে দিয়েছে, এমন কথা তাতে নেই। মাআরিফুল কুরআন এর পাশে রাখে অন্য আচরণটি: দুর্বলকে সাহায্য করা ছিল নবীদের রীতি। মূসা (আঃ) নিজেও সেখানে নবাগত, তবু তিনিই এগিয়ে জিজ্ঞেস করেছিলেন।"
+          },
+          {
+            "en": "This describes one crowd at one well. It licenses nothing against any living person or community, nor against the people of that land today, and the women's difficulty in a press of men is no verdict on women. None of the commentaries read here attaches a hadith of the Prophet ﷺ to the scene. Some carry reports of how he watered the flock; those belong to the next verse, and the reflection on 28:24 follows them. What 28:23 leaves with us comes before the help itself: noticing who has been left at the edge, and asking them what is wrong.",
+            "bn": "এখানে বর্ণনা আছে একটি কূপের ধারের একটি ভিড়ের। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না, সেই ভূখণ্ডের আজকের মানুষের বিরুদ্ধেও নয়। পুরুষদের ভিড়ে দুই নারীর অসুবিধা হয়েছিল, তা নারীদের সম্পর্কে কোনো রায়ও নয়। এ আলোচনার জন্য পড়া কোনো তাফসীরই এ দৃশ্যের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি। তিনি কীভাবে পানি খাইয়েছিলেন, তা নিয়ে কিছু বর্ণনা আছে। সেগুলো পরের আয়াতের কথা, ২৮:২৪ আয়াতের আলোচনায় এসেছে। ২৮:২৩ আমাদের হাতে দিয়ে যায় সাহায্যেরও আগের কাজটুকু: কে কিনারায় পড়ে আছে তা খেয়াল করা, আর তাকে জিজ্ঞেস করা, কী হয়েছে।"
+          }
+        ]
+      }
+    ]
+  },
   "28:24": {
     "sections": [
       {

@@ -63013,6 +63013,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not save your wonder for the rare and strange. Reflect on all of Allah's signs, the daily ones too, and say 'I do not know' where He has not told you.",
     "lessonBn": "বিস্ময়টুকু শুধু বিরল আর অদ্ভুত কিছুর জন্য তুলে রাখবেন না। আল্লাহর সব নিদর্শন নিয়ে ভাবুন, রোজকারগুলো নিয়েও। আর তিনি যা জানাননি, সেখানে বলুন 'আমি জানি না'।"
+  },
+  "28:23": {
+    "reflectionEn": "He comes to the water at the end of a long flight, with troubles enough of his own. There is a crowd, busy with its animals, and a little apart from it two women holding their flock back. The verse tells us of no one else who turned to them. He does, and he asks: what is the matter? They answer plainly. They wait until the shepherds are gone, and their father is a very old man. I think of the queues I have stood in, and of those who never reach the front. Do I look past the crowd to see who is waiting at its edge? And when I see them, do I guess at their story, or do I ask, and then listen?",
+    "reflectionBn": "দীর্ঘ পলায়নের শেষে তিনি পানির কাছে এসে পৌঁছান। নিজের দুশ্চিন্তাই তাঁর কম নয়। সামনে ভিড়, সবাই নিজের পশু নিয়ে ব্যস্ত। একটু দূরে দুজন নারী তাঁদের পাল আগলে দাঁড়িয়ে আছেন। আর কেউ তাঁদের দিকে ফিরেছিল, এমন কথা আয়াতে নেই। তিনি ফিরলেন, জিজ্ঞেস করলেন: আপনাদের কী হয়েছে? তাঁরা সোজাসুজি বললেন, রাখালেরা চলে গেলে তবেই আমরা পানি খাওয়াই, আর আমাদের বাবা খুবই বৃদ্ধ। আমার মনে পড়ে সেই সব লাইনের কথা, যেখানে আমি দাঁড়িয়েছি। মনে পড়ে তাদের কথাও, যারা কখনো সামনে পৌঁছাতে পারে না। ভিড় পেরিয়ে আমার চোখ কি কিনারায় অপেক্ষা করা মানুষটির দিকে যায়? আর তাকে দেখলে আমি কি নিজেই একটা গল্প ধরে নিই, নাকি জিজ্ঞেস করি, তারপর মন দিয়ে শুনি?",
+    "pointsEn": [
+      "Who is standing at the edge of a crowd I belong to, waiting for everyone else to finish?",
+      "When my own troubles weigh on me, do I still notice someone else's?",
+      "Have I ever been part of a crowd that took its turn and left no room for anyone weaker?",
+      "Do I ask people what is wrong, or decide for them what their trouble must be?",
+      "Whose quiet duty towards an ageing parent could I make lighter this week?"
+    ],
+    "pointsBn": [
+      "আমি যে ভিড়ের একজন, তার কিনারায় কে দাঁড়িয়ে আছে, বাকি সবার কাজ শেষ হওয়ার অপেক্ষায়?",
+      "নিজের দুশ্চিন্তা যখন ভারী হয়ে ওঠে, তখনো কি অন্যের কষ্ট আমার চোখে পড়ে?",
+      "আমি কি কখনো এমন ভিড়ের অংশ ছিলাম, যারা নিজের পালা সেরে নিয়েছে, অথচ দুর্বল কারও জন্য জায়গা ছাড়েনি?",
+      "কারও কী হয়েছে, আমি কি তাকেই জিজ্ঞেস করি, নাকি তার হয়ে নিজেই উত্তর ঠিক করে ফেলি?",
+      "বৃদ্ধ মা-বাবার দায়িত্ব নীরবে বয়ে চলা কোন মানুষটির বোঝা আমি এ সপ্তাহে একটু হালকা করতে পারি?"
+    ],
+    "lessonEn": "Even with troubles of your own, look to the edge of the crowd. Ask the one left waiting what is wrong, and listen to the answer.",
+    "lessonBn": "নিজের কষ্ট থাকলেও ভিড়ের কিনারায় একবার তাকান। যে অপেক্ষায় পড়ে আছে, তাকে জিজ্ঞেস করুন কী হয়েছে, আর তার জবাবটা মন দিয়ে শুনুন।"
   }
 };
 
