@@ -13383,6 +13383,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:178": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Claim Hidden in Survival",
+          "bn": "টিকে থাকার ভেতরে লুকানো দাবি"
+        },
+        "p": [
+          {
+            "en": "Wa-la yahsabanna alladhina kafaru annama numli lahum khayrun li-anfusihim, innama numli lahum li-yazdadu ithma, wa-lahum 'adhabun muhin: let those who disbelieve never think that the time We extend to them is good for them; We extend it to them only so that they increase in sin, and theirs is a humiliating punishment. The verse has seventeen Arabic words, and the verb numli, We extend, comes twice: once inside the thought that is refused, and once in the answer to it.",
+            "bn": "ওয়া লা ইয়াহসাবান্নাল্লাযীনা কাফারূ আন্নামা নুমলী লাহুম খাইরুল লিআনফুসিহিম, ইন্নামা নুমলী লাহুম লিইয়াযদাদূ ইসমা, ওয়া লাহুম আযাবুম মুহীন: যারা কুফরি করেছে তারা যেন কখনো না ভাবে, আমি তাদের যে সময় বাড়িয়ে দিই তা তাদের জন্য ভালো। আমি তো তাদের সময় বাড়িয়ে দিই শুধু এজন্য যে তারা গুনাহ আরও বাড়িয়ে নেবে। আর তাদের জন্য আছে লাঞ্ছনাকর শাস্তি। আয়াতে আরবি শব্দ সতেরোটি। নুমলী, আমি সময় বাড়িয়ে দিই, কথাটি এসেছে দুবার। একবার সেই ভাবনার ভেতরে, যেটাকে ফিরিয়ে দেওয়া হচ্ছে। আরেকবার তার জবাবে।"
+          },
+          {
+            "en": "The two verses before it dealt with harm. 3:176 and 3:177 both say that such people will never harm Allah at all. This verse takes up a different claim, one that needs no words: we are still here, so we must be doing well. 3:179 then turns to the believers and their own trial, and 3:180 opens with the same wa-la yahsabanna, said there of those who withhold their wealth. The articles on 3:177, 3:179 and 3:180 take up those verses. This one stays with the respite.",
+            "bn": "আগের দুটি আয়াতের বিষয় ছিল ক্ষতি। ৩:১৭৬ ও ৩:১৭৭ দুটিতেই বলা হয়েছে, এমন লোকেরা কখনো আল্লাহর কিছুমাত্র ক্ষতি করতে পারবে না। এ আয়াত ধরে আরেকটি দাবি, যা মুখে বলারও দরকার পড়ে না: আমরা তো দিব্যি টিকে আছি, তার মানে আমরা ভালোই আছি। এরপর ৩:১৭৯ ফেরে মুমিনদের দিকে, তাদের নিজেদের পরীক্ষার কথায়। আর ৩:১৮০ শুরু হয় একই ওয়া লা ইয়াহসাবান্না দিয়ে, সেখানে কথাটা তাদের নিয়ে যারা সম্পদ আটকে রাখে। ৩:১৭৭, ৩:১৭৯ ও ৩:১৮০ আয়াতের আলোচনা আছে সেগুলোর নিজের লেখায়। এ লেখা থাকছে অবকাশের কথাটুকু নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Night, Day, and Long Life",
+          "bn": "রাত, দিন আর দীর্ঘ জীবন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains the noun behind the verb. Imla', he says, is lengthening a life and putting off its term. He compares 19:46, where the father of Ibrahim (AS) tells him wa-hjurni maliyya, leave me maliyya, which at-Tabari glosses as a long while. He also brings an Arabic expression about living long whose verb comes from the same root. Al-Baghawi cites 19:46 too, with a similar expression. Before it says anything about wealth or power, then, the word is about time: more of it, and the end moved further off.",
+            "bn": "নুমলী ক্রিয়ার পেছনের শব্দটি ইমলা। তাবারী বলেন, এর অর্থ আয়ু লম্বা করা আর মেয়াদ পিছিয়ে দেওয়া। পাশে তিনি রাখেন ১৯:৪৬ আয়াত। সেখানে ইবরাহীম (আঃ)-এর পিতা তাঁকে বলে ওয়াহজুরনী মালিয়্যা, মালিয়্যা সময়ের জন্য আমাকে ছেড়ে যাও। তাবারী মালিয়্যার অর্থ করেন লম্বা একটা সময়। দীর্ঘ জীবন নিয়ে আরবদের একটি চলতি কথাও তিনি আনেন, যার ক্রিয়াটি একই মূলের। বাগাভীও ১৯:৪৬ আয়াত আর কাছাকাছি একটি কথা আনেন। কাজেই সম্পদ বা ক্ষমতার কথা আসার আগে শব্দটি সময়ের কথা বলে। সময় আরও বাড়ল, শেষটা আরও দূরে সরে গেল।"
+          },
+          {
+            "en": "The same family of words reaches further. Al-mala, at-Tabari adds, is time itself, and al-malawan is the night and the day. He cites a line, which he gives to Tamim ibn Muqbil, in which the malawan have gone on wearing down the dwellings of a tribe. Heard beside those words, numli suggests days and nights that simply keep arriving, one after another. Their arrival says that more has been given. It does not say what the giving means, and that is the point on which the verse corrects its hearers.",
+            "bn": "এই শব্দ-পরিবার আরও দূর পর্যন্ত যায়। তাবারী যোগ করেন, আল-মালা মানে খোদ সময়, আর আল-মালাওয়ান মানে রাত ও দিন। তিনি একটি পঙ্‌ক্তি আনেন, তাঁর ভাষ্যে তা তামীম ইবন মুকবিলের। সেখানে মালাওয়ান, অর্থাৎ রাত আর দিন, এক গোত্রের পুরোনো বসতি ক্ষয় করে চলেছে। এই শব্দগুলোর পাশে রেখে শুনলে নুমলী মনে করিয়ে দেয় সেই দিনরাতের কথা, যা একটার পর একটা আসতেই থাকে। দিনগুলোর আসা জানায় যে আরও সময় দেওয়া হয়েছে। এই দেওয়ার মানে কী, তা জানায় না। আয়াত শ্রোতার ভুল শোধরায় ঠিক এখানেই।"
+          },
+          {
+            "en": "The other commentators shade the word differently. Al-Baghawi glosses it as giving respite and delaying. Al-Qurtubi makes it long life together with ease of living. Al-Muyassar draws the whole picture: their lives are lengthened, they are given the pleasures of this world to enjoy, and they are not taken to task for their disbelief and their sins. On at-Tabari's definition the verse speaks of time. On al-Qurtubi's it speaks of time that is also comfortable, and so easier to mistake for favour.",
+            "bn": "অন্য তাফসীরকারেরা শব্দটিতে একটু ভিন্ন ভিন্ন রং দেন। বাগাভীর কাছে এর অর্থ অবকাশ দেওয়া ও দেরি করা। কুরতুবীর কাছে লম্বা আয়ু, সঙ্গে জীবনের সচ্ছলতা। মুয়াসসার পুরো ছবিটা আঁকে: তাদের আয়ু লম্বা করা হয়েছে, দুনিয়ার ভোগের জিনিস দেওয়া হয়েছে, আর কুফর ও গুনাহের জন্য তাদের পাকড়াও করা হয়নি। তাবারীর সংজ্ঞায় আয়াতটি সময়ের কথা বলে। কুরতুবীর সংজ্ঞায় বলে এমন সময়ের কথা, যা আরামেও কাটে। আর তাই সেটাকে অনুগ্রহ ভেবে ভুল করা আরও সহজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Makka, Madina, or Uhud's Gain",
+          "bn": "মক্কা, মদীনা, নাকি উহুদের জয়"
+        },
+        "p": [
+          {
+            "en": "Whom did the verse first have in view? Al-Baghawi records two answers and does not choose between them. Muqatil said it came down about the idolaters of Makka. 'Ata' said it was about Qurayza and an-Nadir, two Jewish tribes of Madina. Al-Baghawi gives no chain for either saying here, and none of the other commentaries read for this article reports an occasion of revelation. The two names are set down as he sets them down, side by side.",
+            "bn": "আয়াতটি প্রথমে কাদের সামনে রেখে এসেছিল? বাগাভী দুটি উত্তর তুলে দেন, কোনোটিকে বেছে নেন না। মুকাতিল বলেছেন, এটি নাযিল হয়েছে মক্কার মুশরিকদের ব্যাপারে। আতা বলেছেন, মদীনার দুই ইহুদি গোত্র কুরাইযা ও নাযীরের ব্যাপারে। বাগাভী এখানে কোনো কথারই সনদ দেননি। এ লেখার জন্য পড়া অন্য কোনো তাফসীরও নাযিলের কোনো উপলক্ষ জানায় না। তিনি যেভাবে দুটি নাম পাশাপাশি রেখেছেন, এখানেও সেভাবেই রাখা হলো।"
+          },
+          {
+            "en": "Al-Qurtubi ties the verse to its passage instead. Those who must not think this, he says, are the ones who were frightening the Muslims. Allah is able to destroy them, and He lengthens their lives only so that they commit sins, not because it is good for them. 3:175 speaks of that same fear. He then adds a narrower view, under the words it is said: what they were given was the victory they gained on the day of Uhud, and it was no good for their souls, but came only to increase their punishment.",
+            "bn": "কুরতুবী বরং আয়াতটিকে বাঁধেন তার আশপাশের আয়াতের সঙ্গে। তিনি বলেন, যাদের এমন ভাবতে মানা করা হচ্ছে তারা সেই লোক, যারা মুসলমানদের ভয় দেখাচ্ছিল। আল্লাহ তাদের ধ্বংস করতে পুরোপুরি সক্ষম। তিনি তাদের আয়ু লম্বা করছেন শুধু এজন্য যে তারা গুনাহ করবে, তা তাদের জন্য ভালো বলে নয়। সেই ভয়ের কথাই আছে ৩:১৭৫ আয়াতে। এরপর 'বলা হয়' বলে তিনি আরও নির্দিষ্ট একটি মত যোগ করেন। তাদের যা দেওয়া হয়েছিল, তা উহুদের দিনে পাওয়া জয়। সেই জয় তাদের নিজেদের জন্য ভালো ছিল না, এসেছিল কেবল তাদের শাস্তি বাড়াতে।"
+          },
+          {
+            "en": "At-Tabari and as-Sa'di name no tribe. At-Tabari reads the verse of those who disbelieve in Allah, in His Messenger ﷺ and in what he brought from Allah. As-Sa'di describes them by what they did: they disbelieved in their Lord, cast His religion aside and made war on His Messenger ﷺ. All these views stand here together and none is preferred. In each view the people meant are known by a stand they took against the message, and the respite they were given is what they misread.",
+            "bn": "তাবারী ও সা'দী কোনো গোত্রের নাম নেন না। তাবারীর পাঠে আয়াতটি তাদের কথা বলে, যারা আল্লাহকে, তাঁর রাসূল ﷺ-কে আর তিনি আল্লাহর কাছ থেকে যা এনেছেন তা অস্বীকার করে। সা'দী তাদের চেনান তাদের কাজ দিয়ে: তারা রবের সঙ্গে কুফরি করেছে, তাঁর দ্বীন ছুড়ে ফেলেছে, তাঁর রাসূলের ﷺ সঙ্গে যুদ্ধ করেছে। সব কটি মত এখানে একসঙ্গে থাকল, কোনোটিকে এগিয়ে রাখা হলো না। প্রতিটি মতেই এই লোকদের চেনা যায় বার্তার বিরুদ্ধে তাদের অবস্থান দিয়ে। আর যে অবকাশ তারা পেয়েছিল, ভুল বুঝেছিল সেটাকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ya, Ta, and Two Listeners",
+          "bn": "ইয়া, তা আর দুই শ্রোতা"
+        },
+        "p": [
+          {
+            "en": "The opening verb is recited in two ways. Al-Qurtubi reports that Hamza read it with ta, la tahsabanna, while the others read it with ya, la yahsabanna, differing among themselves only over one vowel. With ya, the warning concerns the disbelievers' own thinking: let them not suppose. With ta, as at-Tabari and al-Baghawi explain, the Prophet ﷺ is addressed: do not think, O Muhammad, that the time We give those who disbelieve is good for them. In both, the thought itself is refused.",
+            "bn": "শুরুর ক্রিয়াটি দুইভাবে পড়া হয়। কুরতুবী জানান, হামযা পড়েছেন তা দিয়ে, লা তাহসাবান্না। অন্যরা পড়েছেন ইয়া দিয়ে, লা ইয়াহসাবান্না। তাঁদের নিজেদের মধ্যে তফাত শুধু একটি স্বরচিহ্নে। ইয়া দিয়ে পড়লে সতর্কবাণী কাফিরদের নিজেদের ভাবনা নিয়ে: তারা যেন এমন না ভাবে। তা দিয়ে পড়লে, তাবারী ও বাগাভীর ব্যাখ্যায়, সম্বোধন নবী ﷺ-কে: হে মুহাম্মাদ, কাফিরদের আমি যে সময় দিই তা তাদের জন্য ভালো, এমন ভেবো না। দুই পাঠেই ভাবনাটাকে ফিরিয়ে দেওয়া হচ্ছে।"
+          },
+          {
+            "en": "At-Tabari prefers the ya, with the supposing belonging to the disbelievers and to no one else. His reason is one of grammar: the readers agree on the opening a of annama, and that vowel suits the ya. The ta with the same vowel he allows as possible in Arabic though not its usual way, taking the verb as understood a second time, as in 47:18. Al-Qurtubi reports that some grammarians went further and called Hamza's reading a mistake. That, he answers, amounts to nothing. Az-Zajjaj had explained the grammar by substitution, al-Farra' and al-Kisa'i by repetition, and the reading is sound and established by transmission.",
+            "bn": "তাবারী এগিয়ে রাখেন ইয়া-র পাঠকে, যেখানে ভাবনাটা কেবল কাফিরদেরই, আর কারও নয়। তাঁর যুক্তিটা ব্যাকরণের: আন্নামা-র শুরুর আ স্বরটি নিয়ে কারীরা একমত, আর সেই স্বর ইয়া-র সঙ্গেই মানায়। একই স্বর রেখে তা-র পাঠকে তিনি আরবিতে সম্ভব বলে মানেন, যদিও চেনা রীতি বলেন না। তাঁর ব্যাখ্যায় ক্রিয়াটিকে সেখানে দ্বিতীয়বার ধরে নিতে হয়, যেমন ৪৭:১৮ আয়াতে। কুরতুবী জানান, কিছু ব্যাকরণবিদ আরও এগিয়ে হামযার পাঠকে ভুলই বলেছেন। তাঁর জবাব, এ কথার কোনো মূল্য নেই। যাজ্জাজ এর গঠন ব্যাখ্যা করেছেন এক অংশকে আরেক অংশের বদল ধরে, ফাররা ও কিসাঈ পুনরাবৃত্তি ধরে। আর পাঠটি সহীহ, বর্ণনার সূত্রে প্রমাণিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left Alone Is Not Loved",
+          "bn": "ছেড়ে দেওয়া মানে ভালোবাসা নয়"
+        },
+        "p": [
+          {
+            "en": "What exactly is the wrong thought? The verse calls it khayrun li-anfusihim, good for themselves, and three commentaries draw out three conclusions people take from being spared. Al-Muyassar gives the simplest. Because their lives are long, the world is theirs to enjoy, and they are not taken to task, they suppose that they have won something good for themselves. The absence of a penalty has been counted as a gain.",
+            "bn": "ভুল ভাবনাটা ঠিক কী? আয়াতের ভাষায় তা খাইরুল লিআনফুসিহিম, নিজেদের জন্য ভালো। শাস্তি থেকে ছাড় পেয়ে মানুষ যে তিনটি সিদ্ধান্ত টানে, তিনটি তাফসীরে তা আলাদা আলাদা করে ধরা পড়ে। সবচেয়ে সোজাটা মুয়াসসারের। তাদের আয়ু লম্বা, দুনিয়ার ভোগের জিনিস হাতের কাছে, পাকড়াও করা হচ্ছে না। তাই তারা ধরে নেয়, নিজেদের জন্য ভালো কিছু জুটে গেছে। শাস্তি না আসাকেই তারা লাভের ঘরে বসিয়েছে।"
+          },
+          {
+            "en": "As-Sa'di names a deeper one. They suppose, he says, that Our leaving them in this world, not uprooting them, and giving them respite is good for them, and is love from Us for them. His answer opens with kalla: no, the matter is not as they claimed. What it brings is more punishment added to their punishment. The mistake he describes is about Allah as much as it is about time. Being left alone has been read as being loved.",
+            "bn": "সা'দী ধরেন আরও গভীর একটি ভুল। তিনি বলেন, তারা ভাবে, এ দুনিয়ায় আমি যে তাদের ছেড়ে রেখেছি, সমূলে উপড়ে ফেলিনি আর অবকাশ দিয়েছি, তা তাদের জন্য ভালো, আর তা তাদের প্রতি আমার ভালোবাসা। তাঁর জবাব শুরু হয় কাল্লা দিয়ে: না, ব্যাপারটা তাদের দাবির মতো নয়। এতে তাদের শাস্তির সঙ্গে যোগ হয় আরও শাস্তি। তিনি যে ভুলের কথা বলেন, তা যতটা সময় নিয়ে, ততটাই আল্লাহকে নিয়ে। তাদের ছেড়ে রাখা হয়েছে, আর তারা সেটাকেই ভালোবাসা বলে পড়েছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an turns to the onlooker. Someone may be tempted to think that since Allah has given disbelievers long life, security and comfort, they should be taken as innocent. Far from it, the commentary says, and Muslims should not be upset by a respite that is temporary. Citing 9:55, it calls such comfort an instalment of the punishment itself, though those who hold it do not realise it today. The article on 9:55 weighs that verse at length.",
+            "bn": "মাআরিফুল কুরআন ফেরে দর্শকের দিকে। কারও মনে হতে পারে, আল্লাহ যখন কাফিরদের লম্বা আয়ু, নিরাপত্তা আর আরাম দিয়েছেন, তখন তারা নিশ্চয়ই নির্দোষ। তাফসীরটি বলে, মোটেই তা নয়। এই অবকাশ সাময়িক, এ নিয়ে মুসলমানদের মন খারাপ করারও কিছু নেই। ৯:৫৫ আয়াত এনে তাফসীরটি এমন আরামকে বলে খোদ শাস্তিরই একটা কিস্তি, যদিও যাদের হাতে তা আছে তারা আজ তা টের পায় না। ৯:৫৫ আয়াতের লেখায় সেই আয়াতের আলোচনা বিস্তারিত আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Extra Time Collects",
+          "bn": "বাড়তি সময়ে যা জমে"
+        },
+        "p": [
+          {
+            "en": "Innama numli lahum li-yazdadu ithma: We extend it to them only so that they increase in sin. At-Tabari paraphrases: We put off their terms and lengthen them so that they earn acts of disobedience, and their sins grow and become many. Al-Muyassar says so that they increase in wrongdoing and transgression. Al-Qurtubi goes on from this clause into an argument among theologians. This article does not enter it, and takes the words only as the commentators gloss them.",
+            "bn": "ইন্নামা নুমলী লাহুম লিইয়াযদাদূ ইসমা: আমি তো তাদের সময় বাড়িয়ে দিই শুধু এজন্য যে তারা গুনাহ আরও বাড়িয়ে নেবে। তাবারী কথাটা এভাবে খুলে বলেন: আমি তাদের মেয়াদ পিছিয়ে দিই, লম্বা করি, যাতে তারা নাফরমানি কামাই করে আর তাদের গুনাহ বেড়ে অনেক হয়ে যায়। মুয়াসসার বলে, যাতে তাদের জুলুম আর সীমালঙ্ঘন বাড়ে। এ অংশ থেকে কুরতুবী চলে যান কালামশাস্ত্রবিদদের এক বিতর্কে। এ লেখা সেখানে ঢোকে না। তাফসীরকারেরা শব্দগুলোর যে অর্থ দিয়েছেন, এখানে শুধু সেটুকুই নেওয়া হলো।"
+          },
+          {
+            "en": "As-Sa'di describes how it goes, and he speaks of the wrongdoer in general. Allah gives him respite until his transgression grows and one act of ingratitude follows another, and when He seizes him, it is the seizing of One mighty and able. A hadith in al-Bukhari (4686), from Abu Musa (RA), speaks of the same respite and the same grip. As-Sa'di does not cite it here, and the Prophet ﷺ recited 11:102 with it, not this verse. Its wording is in the article on 22:44.",
+            "bn": "ব্যাপারটা কীভাবে এগোয়, সা'দী তা বর্ণনা করেন, আর কথা বলেন সাধারণভাবে জালিমকে নিয়ে। আল্লাহ তাকে অবকাশ দেন। তার সীমালঙ্ঘন বাড়তে থাকে, একের পর এক অকৃতজ্ঞতা জমতে থাকে। তারপর যখন তাকে ধরেন, সে ধরা পরাক্রমশালী, ক্ষমতাবান সত্তার ধরা। বুখারীতে আবু মূসা (রাঃ) থেকে একটি হাদীস আছে (৪৬৮৬), সেখানেও এই অবকাশ আর এই পাকড়াওয়ের কথা। সা'দী এখানে হাদীসটি আনেননি। নবী ﷺ-ও তার সঙ্গে পড়েছিলেন ১১:১০২ আয়াত, এ আয়াত নয়। হাদীসের কথাগুলো আছে ২২:৪৪ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Ibn Kathir explains the verse by setting others beside it: 23:55 and 23:56, 68:44 and 9:55. The article on 23:55 follows that thread. Here the thread ends on a word of its own, muhin, humiliating. At-Tabari glosses it as a punishment in the Hereafter that disgraces them and brings them low, and al-Muyassar also says that it disgraces and humbles them. Set beside as-Sa'di's picture of people who took respite for love, the word is an answer: the honour they had assumed was never given.",
+            "bn": "ইবন কাসীর আয়াতটি বোঝান আরও কয়েকটি আয়াত পাশে রেখে: ২৩:৫৫ ও ২৩:৫৬, ৬৮:৪৪ এবং ৯:৫৫। ২৩:৫৫ আয়াতের লেখা সেই সূত্র ধরে এগিয়েছে। এখানে সূত্রটি এসে থামে আয়াতের নিজের একটি শব্দে: মুহীন, লাঞ্ছনাকর। তাবারীর ব্যাখ্যায় এ হলো আখিরাতের এমন শাস্তি, যা তাদের অপমানিত করে, নিচু করে দেয়। মুয়াসসারও বলে, এ শাস্তি তাদের অপমানিত ও হেয় করে। সা'দীর আঁকা ছবিতে এই লোকেরা অবকাশকে ভালোবাসা ভেবেছিল। তার পাশে রাখলে শব্দটি নিজেই একটি জবাব। যে সম্মান তারা নিজেদের বলে ধরে নিয়েছিল, তা তাদের কখনো দেওয়াই হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Years, Spent Well",
+          "bn": "একই বছর, ভালো কাজে"
+        },
+        "p": [
+          {
+            "en": "What are added years for anyone else? Al-Baghawi ends his comment on this verse with a narration, through his own chain, in which the Prophet ﷺ is asked who is the best of people and who is the worst. At-Tirmidhi records it (2330) and grades it hasan sahih, and the article on 2:95 gives its wording. At-Tabari closes with 'Abdullah's saying that death is better for every soul, after which he recited this verse. The article on 3:198 explains that saying, which is no call to seek death.",
+            "bn": "তাহলে অন্যদের জন্য বাড়তি বছরগুলো কীসের? এ আয়াতের আলোচনা বাগাভী শেষ করেন নিজের সনদে একটি হাদীস দিয়ে। সেখানে নবী ﷺ-কে জিজ্ঞেস করা হয়, মানুষের মধ্যে সবচেয়ে ভালো কে আর সবচেয়ে মন্দ কে। তিরমিযী এটি বর্ণনা করেছেন (২৩৩০) আর একে হাসান সহীহ বলেছেন। কথাগুলো আছে ২:৯৫ আয়াতের লেখায়। তাবারী শেষ করেন আবদুল্লাহ (রাঃ)-এর একটি কথা দিয়ে: প্রতিটি প্রাণের জন্য মৃত্যুই উত্তম। এরপর তিনি এ আয়াত পড়েন। ৩:১৯৮ আয়াতের লেখায় কথাটির ব্যাখ্যা আছে। তা মৃত্যু চাওয়ার ডাক নয়।"
+          },
+          {
+            "en": "A general narration, which none of these commentaries attaches to this verse, says what longer life is for a believer. Muslim records in his Sahih (2682), from Abu Hurayrah (RA), that the Messenger of Allah ﷺ said: \"None amongst you should make a request for death, and do not call for it before it comes, for when any one of you dies, he ceases (to do good) deeds and the life of a believer is not prolonged but for goodness.\" The same length of days can gather sin or gather good.",
+            "bn": "একটি সাধারণ হাদীস আছে, এসব তাফসীরের কোনোটিই যাকে এ আয়াতের সঙ্গে জোড়েনি। মুমিনের জন্য লম্বা জীবন কীসের, হাদীসটি তা জানায়। মুসলিম তাঁর সহীহ গ্রন্থে (২৬৮২) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"তোমাদের কেউ যেন মৃত্যু কামনা না করে, আর মৃত্যু আসার আগে তার জন্য দোয়াও না করে। তোমাদের কেউ মারা গেলে তার আমল বন্ধ হয়ে যায়। আর মুমিনের আয়ু তার জন্য কেবল কল্যাণই বাড়ায়।\" (আমাদের অনুবাদ) একই লম্বা সময়ে গুনাহ জমতে পারে, নেকিও জমতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No One's Comfort Is Evidence",
+          "bn": "কারও আরাম কোনো প্রমাণ নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes people who refused the message, and some commentators name groups among them who opposed the Prophet ﷺ in his own time. It licenses nothing against any living person or community. Nobody's comfort, wealth or long life proves that Allah is angry with that person, and nobody's hardship proves it either. The very next verse, 3:179, says that Allah would not show you the unseen. Where anyone stands with Him is not ours to announce.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তাদের বর্ণনা দেয়, যারা বার্তা ফিরিয়ে দিয়েছিল। কোনো কোনো তাফসীরকার তাদের মধ্যে এমন দলের নাম নেন, যারা নবী ﷺ-এর নিজের সময়ে তাঁর বিরোধিতা করেছিল। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এ আয়াত দেয় না। কারও আরাম, সম্পদ বা লম্বা আয়ু প্রমাণ করে না যে আল্লাহ তার উপর রাগান্বিত। কারও কষ্টও তা প্রমাণ করে না। ঠিক পরের আয়াত ৩:১৭৯ বলে, আল্লাহ তোমাদের গায়েব দেখাবেন না। আল্লাহর কাছে কার অবস্থান কোথায়, সে ঘোষণা দেওয়ার কাজ আমাদের নয়।"
+          },
+          {
+            "en": "As-Sa'di closes with a warning that reaches any reader: let wrongdoers beware of respite, and let them not think that they will escape the Great, the Most High. His word is wrongdoers. A person who believes and prays can also keep a wrong going for years because nothing has come of it: a debt denied, a relative cut off, money earned in a way best kept hidden. The quiet around it is not an answer.",
+            "bn": "সা'দী শেষ করেন এমন এক সতর্কবাণী দিয়ে, যা যেকোনো পাঠকের গায়ে লাগে: জালিমরা যেন অবকাশ থেকে সাবধান থাকে, আর যেন না ভাবে যে মহান, সর্বোচ্চ সত্তার হাত থেকে তারা ফসকে যাবে। তাঁর শব্দটি জালিম। যে মানুষ ঈমান রাখে, নামাজ পড়ে, সেও বছরের পর বছর কোনো অন্যায় চালিয়ে যেতে পারে, শুধু এজন্য যে তার কোনো ফল ভুগতে হয়নি। অস্বীকার করা কোনো ঋণ, সম্পর্ক কেটে দেওয়া কোনো আত্মীয়, এমন পথে আসা টাকা যা জানাজানি হলে তার লজ্জা হবে। চারপাশের নীরবতা কোনো জবাব নয়।"
+          },
+          {
+            "en": "Time is still the thing in hand. The verse shows it filling with sin, the narration in Muslim shows it filling with good, and what I can act on is how I use it. So at the end of a calm day the question is not whether the calm means I was right. It is what the day went into. What have I put off because the consequence never came? If tomorrow is given to me too, what will I put right in it first?",
+            "bn": "হাতে এখনো আছে সময়টুকুই। আয়াত দেখায় সময় গুনাহে ভরে উঠছে, মুসলিমের হাদীস দেখায় তা ভরে উঠছে নেকিতে। আর আমার হাতে যা আছে, তা হলো সময়টা আমি কীভাবে কাজে লাগাই। তাই শান্ত একটা দিনের শেষে প্রশ্ন এটা নয় যে, এই শান্তি মানে আমি ঠিক ছিলাম কি না। প্রশ্ন হলো, দিনটা কীসে গেল। ফল ভুগতে হয়নি বলে কোন কাজটা আমি ফেলে রেখেছি? কালকের দিনটাও যদি পাই, সবার আগে কোনটা শুধরে নেব?"
+          }
+        ]
+      }
+    ]
+  },
   "3:179": {
     "sections": [
       {

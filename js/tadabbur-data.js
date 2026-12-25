@@ -59873,6 +59873,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When the truth is clear, gather around it; when a question is open, differ without hatred. Never let an argument about religion become a reason to break from one another.",
     "lessonBn": "সত্য স্পষ্ট হলে তার উপর এক হোন, আর প্রশ্ন খোলা থাকলে বিদ্বেষ ছাড়া মতভেদ করুন। দ্বীন নিয়ে তর্ক যেন একে অন্যের থেকে ছিন্ন হওয়ার কারণ না হয়।"
+  },
+  "3:178": {
+    "reflectionEn": "Nothing has gone wrong. The years keep coming, the money holds, and no punishment has fallen. It is easy to read that quiet as approval. This verse takes that reading away from those who disbelieved: the time stretched out for them is not good for them, and what they gather in it is more sin. The warning is theirs, and it gives me no right to measure anyone by their comfort or their long life. But it does make me look at my own quiet. Which wrong have I kept going because nothing happened to me? I was given this morning too. Time is not proof that I am right. It is room, and one day I will meet whatever I put into it.",
+    "reflectionBn": "কোথাও কিছু বিগড়ায়নি। বছরের পর বছর আসছে, টাকাপয়সা ঠিক আছে, কোনো শাস্তিও নেমে আসেনি। এই নীরবতাকে সম্মতি ভেবে নেওয়া খুব সহজ। যারা কুফরি করেছে, এ আয়াত তাদের হাত থেকে সেই ভাবনাটা কেড়ে নেয়। তাদের সময় লম্বা করা হচ্ছে, কিন্তু তা তাদের জন্য ভালো নয়। সেই সময়ে তারা জমাচ্ছে আরও গুনাহ। সতর্কবাণীটা তাদের জন্য। কারও আরাম বা লম্বা আয়ু দেখে তাকে মাপার অধিকার এ আয়াত আমাকে দেয় না। তবে নিজের নীরব দিনগুলোর দিকে তাকাতে বাধ্য করে। আমার কিছু হয়নি বলেই কোন অন্যায়টা আমি চালিয়ে যাচ্ছি? আজকের সকালটা তো আমাকেও দেওয়া হয়েছে। সময় পাওয়া মানে আমি ঠিক পথে আছি, এমন প্রমাণ নয়। সময় হলো ফাঁকা জায়গা। সেখানে যা রাখছি, একদিন তার সামনেই আমাকে দাঁড়াতে হবে।",
+    "pointsEn": [
+      "What wrong have I carried on with because no consequence has come yet?",
+      "When life is easy, do I take it as proof that Allah is pleased with me, or do I check what I am doing with the ease?",
+      "If I were given five more years, what would my present habits fill them with?",
+      "Have I ever judged where someone stands with Allah by their wealth, their health or their long life?",
+      "What could I put right today, while the time is still being given?"
+    ],
+    "pointsBn": [
+      "এখনো কোনো ফল ভুগতে হয়নি বলে কোন অন্যায়টা আমি চালিয়ে যাচ্ছি?",
+      "জীবন যখন সহজ চলে, আমি কি ধরে নিই আল্লাহ আমার উপর খুশি, নাকি দেখি এই আরাম দিয়ে আমি কী করছি?",
+      "আরও পাঁচটা বছর পেলে আমার এখনকার অভ্যাসগুলো সেই বছরগুলো কী দিয়ে ভরবে?",
+      "কারও সম্পদ, স্বাস্থ্য বা লম্বা আয়ু দেখে আমি কি কখনো ঠিক করে ফেলেছি আল্লাহর কাছে তার অবস্থান কোথায়?",
+      "সময় এখনো হাতে আছে। আজ আমি কোন জিনিসটা শুধরে নিতে পারি?"
+    ],
+    "lessonEn": "Do not read an untroubled life as proof that you are in the right; use the time you are given to turn back and do good before it ends.",
+    "lessonBn": "ঝামেলাহীন জীবনকে নিজের ঠিক থাকার প্রমাণ ভাববেন না। যে সময় পেয়েছেন তা ফুরানোর আগেই ফিরে আসুন আর ভালো কাজে লাগান।"
   }
 };
 
