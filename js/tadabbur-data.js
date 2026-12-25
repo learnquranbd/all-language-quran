@@ -63173,6 +63173,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The promise you made to Allah in fear is still owed in safety: remember the rescue, keep your word, and do not let full thanks shrink into a comfortable middle.",
     "lessonBn": "ভয়ের মুহূর্তে আল্লাহকে দেওয়া কথা নিরাপদ দিনেও পাওনা থাকে। উদ্ধারের কথা মনে রাখুন, কথা রাখুন, পূর্ণ শুকরিয়াকে আরামের মাঝামাঝিতে নামতে দেবেন না।"
+  },
+  "21:98": {
+    "reflectionEn": "They are told to their faces: you, and what you worship besides Allah, are fuel for Hell, and you will come to it. The gods they had carved and defended will be no shelter there; they will be in the same fire. The stone did nothing wrong. The wrong was in what people gave it. 'Isa (AS), his mother and the angels, whom some people also worshipped, are not meant here at all. I know how it feels to look to something for a safety it cannot give. This verse is not a stone to throw at anyone else. It asks me, while I can still turn: what am I leaning on, and why?",
+    "reflectionBn": "কথাটা তাদের মুখের উপর বলা হচ্ছে: তোমরা আর আল্লাহকে ছেড়ে যাদের ইবাদত করো, সবই জাহান্নামের জ্বালানি, সেখানে তোমরা যাবেই। যে মূর্তি তারা নিজের হাতে গড়েছে, যার পক্ষে লড়েছে, সেদিন তা কোনো আশ্রয় দেবে না, একই আগুনে থাকবে। পাথরের কোনো দোষ ছিল না। দোষ ছিল মানুষ তাকে যা দিয়েছে, তাতে। ঈসা (আঃ), তাঁর মা আর ফেরেশতাদেরও কিছু মানুষ উপাসনা করেছে, কিন্তু এ আয়াতে তাঁদের কথা একেবারেই বলা হয়নি। যে জিনিস নিরাপত্তা দিতে পারে না, তার কাছে নিরাপত্তা খোঁজার অনুভূতিটা আমার চেনা। এ আয়াত অন্যের দিকে ছুড়ে মারার পাথর নয়। ফেরার সময় থাকতে থাকতে এটি আমাকেই জিজ্ঞেস করে: আমি কীসের উপর ভর দিয়ে আছি, আর কেন?",
+    "pointsEn": [
+      "What do I turn to first when I am afraid, and can it really protect me?",
+      "Which harmless thing in my life have I loaded with more hope than it can carry?",
+      "Do I defend something fiercely because it is true, or because I have given it so many years?",
+      "When I read a hard verse, do I look first for someone else it might fit?",
+      "If I were named in one breath with the thing I rely on most, what would that thing be?"
+    ],
+    "pointsBn": [
+      "ভয় পেলে আমি সবার আগে কীসের কাছে ছুটি? তার কি আসলেই আমাকে বাঁচানোর ক্ষমতা আছে?",
+      "আমার জীবনের কোন নিরীহ জিনিসের উপর আমি এত আশা চাপিয়ে রেখেছি, যা বইবার সাধ্য তার নেই?",
+      "কোনো কিছুর পক্ষে আমি জোর গলায় লড়ি কেন? সেটা সত্য বলে, নাকি তার পেছনে এতগুলো বছর দিয়ে ফেলেছি বলে?",
+      "কঠিন কোনো আয়াত পড়লে আমি কি আগে খুঁজি, কথাটা আর কার সঙ্গে মেলে?",
+      "আমি যার উপর সবচেয়ে বেশি ভরসা করি, এক নিঃশ্বাসে আমার নামের পাশে তার নাম নেওয়া হলে নামটা কী হতো?"
+    ],
+    "lessonEn": "Give your worship and your final hope to Allah alone. What is served beside Him shelters no one; keep this warning for your own heart, never as a verdict on someone else.",
+    "lessonBn": "ইবাদত আর শেষ ভরসা শুধু আল্লাহর জন্য রাখুন। তাঁর পাশে যাকেই বসানো হোক, সে কাউকে আশ্রয় দিতে পারে না। এ সতর্কবাণী নিজের মনের জন্য রাখুন, অন্যের উপর রায় হিসেবে নয়।"
   }
 };
 

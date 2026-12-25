@@ -7503,6 +7503,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:98": {
+    "sections": [
+      {
+        "h": {
+          "en": "Spoken to Their Faces",
+          "bn": "এবার কথা সোজা তাদের সঙ্গে"
+        },
+        "p": [
+          {
+            "en": "Innakum wa-ma ta'buduna min duni Allahi hasabu jahannam, antum laha waridun: you and what you worship besides Allah are the hasab of Hell; you will come to it. The preceding verse, 21:97, watches the deniers from outside: their eyes are fixed, and a cry of woe breaks out of them. Here the speech turns and faces its hearers. In eleven Arabic words a you stands at the head of the verse and another at the head of its last clause, and what they served is named right beside them.",
+            "bn": "ইন্নাকুম ওয়ামা তা'বুদূনা মিন দূনিল্লাহি হাসাবু জাহান্নাম, আনতুম লাহা ওয়ারিদূন: তোমরা আর আল্লাহকে ছেড়ে যা কিছুর ইবাদত করো, সবই জাহান্নামের হাসাব, সেখানে তোমরা আসবেই। আগের আয়াত ২১:৯৭ অস্বীকারকারীদের দেখায় বাইরে থেকে। তাদের চোখ স্থির, মুখ থেকে বেরিয়ে আসছে হায় হায়। এখানে কথা ঘুরে যায় সোজা শ্রোতার দিকে। আরবিতে ১১টি শব্দ। আয়াতের শুরুতে একবার 'তোমরা', শেষ বাক্যাংশের শুরুতে আবার 'তোমরা'। আর তারা যার ইবাদত করত, তার উল্লেখ আসে ঠিক তাদের পাশেই।"
+          },
+          {
+            "en": "Who is this you? At-Tabari paraphrases it as you who associate others with Allah and worship idols besides Him. Ibn Kathir is more exact about the first hearers: the people of Makkah, the idolaters of Quraysh and those who followed their religion. As-Sa'di describes them by the act, those who worship other gods alongside Allah. On the next verse at-Tabari ties them to the opening of the surah: they are the people to whom no new reminder comes from their Lord but they listen to it while they play (21:2).",
+            "bn": "এই 'তোমরা' কারা? তাবারী ভেঙে বলেন: হে আল্লাহর সঙ্গে শরিককারীরা, যারা তাঁকে ছেড়ে মূর্তির পূজা করো। প্রথম শ্রোতা কারা ছিল, ইবন কাসীর তা আরও নির্দিষ্ট করে দেন: মক্কার মানুষ, কুরাইশের মুশরিকরা আর তাদের ধর্মের অনুসারীরা। সা'দী তাদের চেনান কাজ দিয়ে: যারা আল্লাহর সঙ্গে অন্য উপাস্যেরও ইবাদত করে। পরের আয়াতের আলোচনায় তাবারী তাদের জুড়ে দেন সূরার শুরুর সঙ্গে। এরাই তারা, রবের কাছ থেকে নতুন কোনো উপদেশ এলে যারা খেলতে খেলতে তা শোনে (২১:২)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Trees, Firewood, or Things Thrown",
+          "bn": "গাছ, লাকড়ি, নাকি ছুড়ে ফেলা বস্তু"
+        },
+        "p": [
+          {
+            "en": "The verse turns on the word hasab, and at-Tabari sorts what the early authorities heard in it into three groups. The first is fuel: through one chain Ibn 'Abbas (RA) explains hasab as the trees of Hell, through another as its waqud, what it is kindled with. The second is firewood, hatab: so Mujahid, 'Ikrima and Qatada, and Qatada adds that they are flung into it. The third comes from ad-Dahhak: Hell is pelted with them; the word means throwing, and they are thrown into it.",
+            "bn": "আয়াতের ভার গিয়ে পড়েছে হাসাব শব্দটির উপর। প্রথম যুগের ব্যাখ্যাকাররা এতে কী দেখেছেন, তাবারী তা তিনটি ভাগে সাজিয়ে দেন। প্রথম ছবি ইন্ধনের। একটি সূত্রে ইবন আব্বাস (রাঃ) বলেন, হাসাব মানে জাহান্নামের গাছ; আরেক সূত্রে বলেন, তার ওয়াকূদ, অর্থাৎ যা দিয়ে আগুন ধরানো হয়। দ্বিতীয় ছবি লাকড়ির, আরবিতে হাতাব। এ কথা মুজাহিদ, ইকরিমা ও কাতাদার, আর কাতাদা যোগ করেন, তাদের সেখানে ছুড়ে ফেলা হবে। তৃতীয় ছবিটি দাহহাকের। জাহান্নামকে ঢিল মারা হবে তাদের দিয়েই; শব্দটির মানে ছুড়ে মারা, আর তাদের ছুড়ে ফেলা হবে তার ভেতরে।"
+          },
+          {
+            "en": "Fuel and firewood describe a use, something that keeps a fire alive; throwing describes how the thing gets there. Al-Qurtubi cites Abu 'Ubayda for a saying that holds both together: whatever you have cast into a fire, you have pelted the fire with it. As-Sa'di simply joins two words, its fuel and its firewood. Ibn Kathir lists the glosses and closes with a short verdict, wal-jami'u qarib, all of them are close.",
+            "bn": "ইন্ধন আর লাকড়ি বলে জিনিসটার কাজ কী, আগুন জ্বালিয়ে রাখা। ছুড়ে মারা বলে জিনিসটা সেখানে পৌঁছায় কীভাবে। কুরতুবী আবু উবাইদার একটি কথা আনেন, যাতে দুটোই ধরা পড়ে: আগুনে যা-ই ফেললেন, তা দিয়ে আপনি আগুনকেই ঢিল মারলেন। সা'দী দুটি শব্দ পাশাপাশি বসিয়ে দেন, তার জ্বালানি ও তার লাকড়ি। ইবন কাসীর ব্যাখ্যাগুলো একে একে বলে ছোট্ট এক রায়ে থামেন: ওয়াল জামীউ কারীব, সবগুলোই কাছাকাছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pelted, Like Small Pebbles",
+          "bn": "ছোট কঙ্করের মতো ছোড়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave the glosses level. The known sense of hasb among the Arabs, he argues, is throwing: they say hasabtu r-rajul, I pelted the man, and the Qur'an says in 54:34, We sent against them a hasib. So the best explanation, for him, is that they are cast and thrown into Hell. Al-Baghawi gives the same root, explains that hasib as a wind that pelts them with stones, and reports ad-Dahhak's comparison: they are thrown into the Fire as pebbles, hasba', are thrown.",
+            "bn": "তাবারী সব ব্যাখ্যাকে সমান জায়গায় রাখেন না। তাঁর যুক্তি, আরবদের কাছে হাসবের চেনা অর্থ ছুড়ে মারা। তারা বলে হাসাবতুর রাজুল, লোকটাকে আমি ঢিল ছুড়েছি। কুরআনও ৫৪:৩৪ আয়াতে বলে, আমি তাদের উপর পাঠিয়েছি এক হাসিব। তাই তাঁর কাছে সবচেয়ে ভালো ব্যাখ্যা হলো, তাদের জাহান্নামে নিক্ষেপ করা হবে, ছুড়ে ফেলা হবে। বাগাভীও একই মূল অর্থ দেন। তাঁর ভাষায় ওই হাসিব এমন বাতাস, যা তাদের উপর পাথর ছুড়ে মারে। দাহহাকের তুলনাটিও তিনি আনেন: হাসবা, মানে ছোট কঙ্কর, যেভাবে ছোড়া হয়, তাদের আগুনে ছোড়া হবে সেভাবে।"
+          },
+          {
+            "en": "Yet at-Tabari does not shut out the other view. It has been mentioned, he says, that in the speech of the people of Yemen hasab means firewood; if so, that too is a sound reading, while the sense of throwing belongs to the speech of Najd. Other reports look further away. Al-Baghawi passes on a saying that it is firewood in the language of Abyssinia, and Ibn Kathir one that takes the same meaning from the speech of the Zanj. Neither comes with a chain there, so the question of the word's origin is left open here.",
+            "bn": "তবু অন্য মতের দরজা তাবারী বন্ধ করেন না। তিনি বলেন, শোনা যায় ইয়ামানের মানুষের ভাষায় হাসাব মানে লাকড়ি। তা-ই যদি হয়, তবে সেটিও সঠিক এক ব্যাখ্যা, আর ছুড়ে মারার অর্থটি নাজদের ভাষার। কিছু বর্ণনা আরও দূরে তাকায়। বাগাভী একটি কথা আনেন, হাবশার ভাষায় শব্দটির মানে লাকড়ি। ইবন কাসীর আনেন আরেকটি, যেখানে এ অর্থ এসেছে যানজদের ভাষা থেকে। দুটির কোনোটির সঙ্গেই সেখানে সনদ নেই, তাই শব্দের উৎসের প্রশ্নটি এখানে খোলাই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Parties, One Fire",
+          "bn": "দুই পক্ষ, একটাই আগুন"
+        },
+        "p": [
+          {
+            "en": "The verse sets two parties side by side in one sentence: you, and what you worship. At-Tabari relates ad-Dahhak's gloss on the phrase: the gods, and those who worship them. Al-Baghawi identifies the second party in a word, the idols. Al-Qurtubi writes the address out in full, you company of disbelievers and the idols you worship besides Allah. The verse shows, he adds, that the two together, worshippers and idols, are firewood for Hell. There is one word, hasab, and it is said of both.",
+            "bn": "আয়াতটি এক বাক্যে দুই পক্ষকে পাশাপাশি রাখে: তোমরা, আর তোমরা যার ইবাদত করো। কথাটির ব্যাখ্যায় তাবারী দাহহাকের একটি বর্ণনা আনেন: উপাস্যরা, আর যারা তাদের ইবাদত করে। দ্বিতীয় পক্ষটিকে বাগাভী এক শব্দেই চিনিয়ে দেন, মূর্তি। কুরতুবী সম্বোধনটি পুরো খুলে লেখেন: হে কাফিরের দল, তোমরা আর আল্লাহকে ছেড়ে যেসব মূর্তির ইবাদত করো। তিনি যোগ করেন, এ আয়াত থেকে বোঝা যায়, পূজারি আর মূর্তি দুই-ই একসঙ্গে জাহান্নামের লাকড়ি। হাসাব শব্দটি একটাই, বলা হয়েছে দুই পক্ষের জন্যই।"
+          },
+          {
+            "en": "Al-Qurtubi finds the same pair in another verse, 2:24, which warns of the Fire whose fuel is people and stones. Ibn Kathir makes the link as well, through the same words in 66:6. People and stones there, worshippers and idols here: the verses can be read next to each other. They are not simply identical, though. Al-Qurtubi also records the view that the stones meant are stones of sulphur, and the reflection on 66:6 takes up that difference.",
+            "bn": "একই জোড়া কুরতুবী খুঁজে পান আরেক আয়াতে। ২:২৪ সেই আগুনের ব্যাপারে সতর্ক করে, যার জ্বালানি মানুষ আর পাথর। ইবন কাসীরও এই যোগ দেখান, ৬৬:৬ আয়াতের একই কথা দিয়ে। সেখানে মানুষ আর পাথর, এখানে পূজারি আর মূর্তি; আয়াতগুলো পাশাপাশি রেখে পড়া যায়। তবে কথা যে হুবহু এক, তা নয়। পাথর বলতে গন্ধকের পাথর বোঝানো হয়েছে, এমন একটি মতও কুরতুবী উল্লেখ করেন। সেই মতভেদের আলোচনা আছে ৬৬:৬ আয়াতের তাদাব্বুরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Had the Stone Done?",
+          "bn": "পাথরের অপরাধটা কোথায়"
+        },
+        "p": [
+          {
+            "en": "A question sits inside the verse. The worshippers chose their worship; a carved block chose nothing. Why should it go into the Fire? Al-Qurtubi clears the idols first: the Fire is neither torment nor penalty for them, because they committed no sin. As-Sa'di, on the next verse, agrees: they are lifeless, do not reason and bear no sin. So when the verse calls the idol hasab, it is not passing a sentence on the stone. The commentators look for the reason elsewhere, in the people who stood before it.",
+            "bn": "আয়াতের ভেতরে একটা প্রশ্ন লুকিয়ে আছে। পূজারিরা জেনেবুঝে পূজা বেছে নিয়েছে, কিন্তু খোদাই করা পাথর তো কিছুই বেছে নেয়নি। তাহলে সে আগুনে যাবে কেন? কুরতুবী আগে মূর্তিকে দায়মুক্ত করেন: আগুন তাদের জন্য আযাবও নয়, শাস্তিও নয়, কারণ তারা কোনো পাপ করেনি। পরের আয়াতের আলোচনায় সা'দীও একমত। এগুলো জড় বস্তু, এদের বোধ নেই, এদের কোনো গুনাহও নেই। কাজেই আয়াত যখন মূর্তিকে হাসাব বলে, তখন পাথরের বিরুদ্ধে রায় দেওয়া হচ্ছে না। কারণটা তাফসীরকাররা খোঁজেন অন্য জায়গায়, তার সামনে দাঁড়ানো মানুষগুলোর মধ্যে।"
+          },
+          {
+            "en": "Al-Qurtubi sets it out in stages. The idols are a torment to those who worshipped them, first of all through regret; then they are gathered onto the Fire, so that its burning is fiercer than any fire, and the worshippers are punished by them. He adds two more explanations, each introduced with it is said: that the idols are heated and made to cling to those who served them, or that they are put there only to rebuke that worship.",
+            "bn": "কুরতুবী বিষয়টি ধাপে ধাপে বলেন। মূর্তিগুলো আযাব হবে তাদের জন্য, যারা এদের পূজা করত। শুরুটা হবে আফসোস দিয়ে। তারপর সেগুলো আগুনের উপর জড়ো করা হবে, তাতে সে আগুন হবে যেকোনো আগুনের চেয়ে তীব্র, আর তা দিয়েই পূজারিদের শাস্তি দেওয়া হবে। 'বলা হয়' কথাটি দিয়ে তিনি আরও দুটি ব্যাখ্যা আনেন। এক, মূর্তিগুলো তাতিয়ে পূজারিদের গায়ে সেঁটে দেওয়া হবে। দুই, সেগুলো আগুনে রাখা হবে শুধু সেই পূজার জন্য তিরস্কার করতে।"
+          },
+          {
+            "en": "As-Sa'di states the wisdom of it directly. The idols enter the Fire to make plain the lie of those who took them as gods, and so that the punishment of their worshippers increases. That, he says, is why the next verse argues, had these been gods they would not have come to it (21:99), and he sets beside it 16:39, that Allah may make clear to them what they differ over, and that those who disbelieved may know they were liars. The idol is there, on this reading, as evidence. Whether idols will be given life is a separate question, noted in the reflection on 21:100.",
+            "bn": "এর পেছনের হিকমত সা'দী সোজাসুজি বলে দেন। মূর্তিগুলো আগুনে যাবে, যাতে তাদের উপাস্য বানানো লোকদের মিথ্যা ধরা পড়ে, আর পূজারিদের আযাব বাড়ে। তাঁর মতে এ কারণেই পরের আয়াত যুক্তি দেয়: এরা উপাস্য হলে সেখানে আসত না (২১:৯৯)। এর পাশে তিনি রাখেন ১৬:৩৯, যাতে আল্লাহ তাদের মতভেদের বিষয়টি স্পষ্ট করে দেন, আর কাফিররা জানতে পারে যে তারা মিথ্যাবাদী ছিল। এ ব্যাখ্যায় মূর্তি সেখানে আছে সাক্ষ্যপ্রমাণ হয়ে। মূর্তিকে প্রাণ দেওয়া হবে কি না, সেটা আলাদা প্রশ্ন। ২১:১০০ আয়াতের তাদাব্বুরে তার উল্লেখ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Not Meant Here",
+          "bn": "এ কথা যাঁদের নিয়ে নয়"
+        },
+        "p": [
+          {
+            "en": "The verse says ma, what you worship, and not man, who. Al-Qurtubi relays from the scholars that ma is for what is not human, so 'Isa (AS), 'Uzayr and the angels do not enter into it; had they been intended, the verse would have said who. He adds a second reason from az-Zajjaj: those addressed are the idolaters of Makkah and no others.",
+            "bn": "আয়াতে শব্দটি মা, অর্থাৎ 'যা কিছুর' ইবাদত করো। মান, অর্থাৎ 'যাঁদের', বলা হয়নি। আলেমদের কাছ থেকে কুরতুবী জানান, মা আসে মানুষ ছাড়া অন্য কিছুর জন্য। তাই ঈসা (আঃ), উযাইর আর ফেরেশতারা এর ভেতরে পড়েন না। তাঁদের বোঝাতে চাইলে আয়াতে মান থাকত। যাজ্জাজের কাছ থেকে তিনি দ্বিতীয় একটি কারণ যোগ করেন: এখানে সম্বোধন শুধু মক্কার মুশরিকদের, আর কাউকে নয়।"
+          },
+          {
+            "en": "This must be said without any blur. 'Isa (AS), his mother Maryam (AS), 'Uzayr and the angels are not the fuel of Hell, and this verse is not about them. Further on, 21:101 speaks of those who are kept far from the Fire, and at-Tabari and as-Sa'di place such servants there. An objection was once raised in their name. It is told in the reflection on 21:101, together with its answer and the names the early authorities gave; the reflection on 43:57 tells of the scene.",
+            "bn": "কথাটা একটুও ঝাপসা না রেখে বলা দরকার। ঈসা (আঃ), তাঁর মা মারইয়াম (আঃ), উযাইর আর ফেরেশতারা জাহান্নামের জ্বালানি নন, এ আয়াত তাঁদের নিয়ে নয়। একটু পরেই ২১:১০১ বলে তাঁদের কথা, যাঁদের আগুন থেকে দূরে রাখা হবে। তাবারী ও সা'দী এমন বান্দাদের সেখানেই রাখেন। তাঁদের নাম টেনে একসময় একটি আপত্তি তোলা হয়েছিল। সেই আপত্তি, তার জবাব আর প্রথম যুগের ব্যাখ্যাকারদের বলা নামগুলো আছে ২১:১০১ আয়াতের তাদাব্বুরে। ঘটনাটির কথা আছে ৪৩:৫৭ আয়াতের তাদাব্বুরে।"
+          },
+          {
+            "en": "A further kind of object has to be told apart. The Muyassar widens the phrase beyond idols to whoever, among jinn and human beings, was pleased with being worshipped. So three cases separate. The stone did nothing and is not being punished. Whoever welcomed worship shares the fate of those who gave it. The obedient servant of Allah, whom others worshipped and who never accepted it, is kept far from the Fire.",
+            "bn": "আরও এক ধরনের উপাস্যকে আলাদা করে চিনতে হয়। মুয়াসসার কথাটিকে মূর্তির বাইরেও নিয়ে যায়: জিন আর মানুষের মধ্যে যে নিজের উপাসনায় খুশি ছিল, সে-ও এর ভেতরে। তাহলে তিনটি অবস্থা আলাদা হয়ে গেল। পাথর কিছুই করেনি, তার শাস্তিও হচ্ছে না। উপাসনা পেয়ে যে খুশি হয়েছে, তার পরিণতি পূজারিদের সঙ্গেই। আর আল্লাহর যে অনুগত বান্দার উপাসনা মানুষ করেছে, অথচ তিনি কখনো তা মেনে নেননি, তাঁকে রাখা হবে আগুন থেকে বহু দূরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Coming Means Going In",
+          "bn": "আসা মানেই ভেতরে ঢোকা"
+        },
+        "p": [
+          {
+            "en": "The last clause, antum laha waridun, is explained in one voice. At-Tabari allows laha to mean either upon it or to it, and glosses the whole as entering. Ibn Kathir, al-Baghawi, al-Qurtubi and the Muyassar say the same: you are going into it. The same root in 19:71 is another matter: there the commentators differ over entering and passing across, and the reflection on 19:72 sets that out.",
+            "bn": "শেষ বাক্যাংশ আনতুম লাহা ওয়ারিদূন নিয়ে তাফসীরকারদের কথা একটাই। তাবারীর মতে লাহা মানে 'তার উপরে' হতে পারে, 'তার দিকে'ও হতে পারে, আর পুরোটার অর্থ প্রবেশ করা। ইবন কাসীর, বাগাভী, কুরতুবী আর মুয়াসসারও তা-ই বলেন: তোমরা তার ভেতরে ঢুকবে। ১৯:৭১ আয়াতে একই ধাতুর শব্দের বেলায় ব্যাপারটা আলাদা। সেখানে মতভেদ আছে, ভেতরে ঢোকা নাকি উপর দিয়ে পার হওয়া। ১৯:৭২ আয়াতের তাদাব্বুরে তা সাজানো আছে।"
+          },
+          {
+            "en": "To whom is this second you said? Al-Qurtubi gives two possibilities. It may be said to the idolaters, in the sense that you will come to it together with the idols. Or it may be said to the idols and their worshippers alike, because idols, lifeless as they are, can be spoken of with the pronouns used for human beings. As-Sa'di's paraphrase also keeps them together, adding and your idols after the clause. On either reading nobody arrives alone, and 21:99 builds its argument on that shared arrival.",
+            "bn": "এই দ্বিতীয় 'তোমরা' কাকে বলা? কুরতুবী দুটি সম্ভাবনা দেন। এক, কথাটি মুশরিকদের বলা, অর্থাৎ মূর্তিগুলোকে সঙ্গে নিয়ে তোমরা সেখানে আসবে। দুই, কথাটি মূর্তি আর পূজারি উভয়কেই বলা। মূর্তি জড় হলেও কখনো কখনো তার কথা বলা হয় মানুষের বেলায় ব্যবহৃত সর্বনাম দিয়ে। সা'দীর ব্যাখ্যাতেও দুই পক্ষ একসঙ্গে থাকে, বাক্যাংশটির শেষে তিনি জুড়ে দেন 'আর তোমাদের মূর্তিরাও'। যেভাবেই পড়া হোক, কেউ সেখানে একা পৌঁছায় না। একসঙ্গে এই পৌঁছানোর উপরেই ২১:৯৯ তার যুক্তি দাঁড় করায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Ours to Pronounce",
+          "bn": "রায় দেওয়া আমাদের কাজ নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse addresses the idol-worshippers of Makkah to whom it was recited, and it describes where that worship leads. It passes no verdict on any living person or community and licenses nothing against them: no contempt, no harm, no guess about where a particular man or woman will end. The end of every living person is Allah's to decide, and the way back stays open while they live. The you of this verse is not ours to aim at anyone.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটির সম্বোধন মক্কার সেই মূর্তিপূজকদের প্রতি, যাদের সামনে এটি তিলাওয়াত করা হয়েছিল। সেই পূজার গন্তব্য কোথায়, এটি তা-ই জানায়। জীবিত কোনো মানুষ বা সম্প্রদায়ের উপর এটি রায় দেয় না, তাদের বিরুদ্ধে কোনো কিছুর অনুমতিও দেয় না। না ঘৃণার, না ক্ষতির, না অমুকের শেষ ঠিকানা কোথায় তা আন্দাজ করার। প্রত্যেক জীবিত মানুষের পরিণতি আল্লাহর ফয়সালা, আর বেঁচে থাকতে ফেরার পথ খোলা। এ আয়াতের 'তোমরা' কারও দিকে তাক করা আমাদের কাজ নয়।"
+          },
+          {
+            "en": "Nor is it a licence to insult. The Qur'an itself forbids believers to revile those whom others call upon besides Allah, in 6:108, and the reflection there explains why. As for hadith, no commentary read here attaches a graded narration of the Prophet ﷺ to this verse. The reports of how its first hearers answered it belong with 21:101, and nothing said here rests on them.",
+            "bn": "গালি দেওয়ার ছাড়পত্রও এটি নয়। অন্যেরা আল্লাহকে ছেড়ে যাদের ডাকে, তাদের গালি দিতে কুরআন নিজেই মুমিনদের নিষেধ করেছে ৬:১০৮ আয়াতে। কেন, তা আছে সেই আয়াতের তাদাব্বুরে। আর হাদিসের কথা বললে, এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর এমন কোনো হাদিস জুড়ে দেয়নি যার মান বলা আছে। আয়াতটি শুনে প্রথম শ্রোতারা কী জবাব দিয়েছিল, সেসব বর্ণনা ২১:১০১ আয়াতের বিষয়। এখানকার কোনো কথা তার উপর দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Blameless Things, Misplaced Hopes",
+          "bn": "নির্দোষ জিনিস, ভুল ভরসা"
+        },
+        "p": [
+          {
+            "en": "What can a reader carry from here into an ordinary day? The commentators' own distinction is a good place to begin, though the application is ours. The stone did not sin; the wrong lay in what people gave it. Much that fills a life is like that stone, blameless in itself: money, a title, a house, someone's approval. Valuing them is not idolatry, and nobody should be called an idolater over them. The question is smaller and more private: do I look to any of them for what only Allah can give?",
+            "bn": "এখান থেকে একটা সাধারণ দিনের জন্য পাঠক কী নিয়ে যেতে পারেন? শুরু করা যায় তাফসীরকারদের করা পার্থক্যটি দিয়ে, যদিও নিজের জীবনে এনে মেলানোটা আমাদের। পাথর পাপ করেনি, অন্যায় ছিল মানুষ তাকে যা দিয়েছিল তাতে। জীবনে এমন অনেক কিছু থাকে, নিজে নির্দোষ: টাকা, পদ, বাড়ি, কারও বাহবা। এসবের কদর করা মূর্তিপূজা নয়, এ নিয়ে কাউকে মুশরিক বলাও চলে না। প্রশ্নটা আরও ছোট, আরও নিজের: যা শুধু আল্লাহই দিতে পারেন, তা কি আমি এদের কারও কাছে খুঁজছি?"
+          },
+          {
+            "en": "Hasab leaves a second question. Whether it is heard as fuel or as something thrown, the thing that was trusted gives no shelter in the end. So I can ask early: if this were taken from me tomorrow, what would I still have to lean on? A third comes from the shape of the sentence, which names the worshipper and what he worshipped side by side. What am I letting my own name be tied to? These words were recited to people who could still turn back. Whoever hears them today, while still able to turn, hears them in time.",
+            "bn": "হাসাব শব্দটি আরেকটি প্রশ্ন রেখে যায়। জ্বালানি বলি আর ছুড়ে ফেলা বস্তু বলি, যার উপর ভরসা ছিল, শেষে সে আশ্রয় দিতে পারে না। তাই প্রশ্নটা আগেভাগেই করা যায়: কাল এটা আমার হাত থেকে চলে গেলে ভর দেওয়ার মতো আর কী থাকবে? তৃতীয় প্রশ্ন আসে বাক্যের গড়ন থেকে। পূজারি আর তার উপাস্যের কথা সেখানে পাশাপাশি বলা। আমি নিজের নামটা কীসের সঙ্গে জুড়ে যেতে দিচ্ছি? এ আয়াত শোনানো হয়েছিল এমন মানুষকে, যাদের ফেরার সুযোগ তখনো ছিল। আজ যে শুনছে আর ফিরতে পারছে, সে সময় থাকতেই শুনছে।"
+          }
+        ]
+      }
+    ]
+  },
   "21:100": {
     "sections": [
       {
