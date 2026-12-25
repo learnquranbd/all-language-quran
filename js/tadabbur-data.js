@@ -59593,6 +59593,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep your deepest loyalty for Allah and the believers, be kind and fair to everyone who lives in peace with you, and remember to whom you are returning.",
     "lessonBn": "অন্তরের গভীর আনুগত্য রাখুন আল্লাহ ও মুমিনদের জন্য, শান্তিতে থাকা সবার সঙ্গে সদয় ও ন্যায্য থাকুন, আর মনে রাখুন কার কাছে ফিরে যাচ্ছেন।"
+  },
+  "3:46": {
+    "reflectionEn": "Before he is born, his mother is told how her son will speak. He will speak from the cradle, at an age when children cannot, and he will speak as a grown man, at an age when everyone can. Then one line more: he will be among the righteous. The first speech is a wonder. The second looks ordinary, yet it is named in the same breath, and some have heard in it a promise that the child would live to grow up. Most of us will never speak a wonder. We are given the other half: grown years, a tongue, and people who listen. What have my words carried to them so far, and who is better for having heard me?",
+    "reflectionBn": "জন্মের আগেই মাকে জানানো হচ্ছে, তাঁর ছেলে কীভাবে কথা বলবেন। কথা বলবেন দোলনায়, যে বয়সে শিশুরা পারে না। কথা বলবেন পরিণত বয়সেও, যে বয়সে সবাই পারে। তারপর আরও একটি কথা: তিনি হবেন নেককারদের একজন। প্রথম কথা বলাটা বিস্ময়। দ্বিতীয়টা দেখতে সাধারণ, তবু একই সঙ্গে তার নাম এসেছে। কেউ কেউ এর মধ্যে এই আশ্বাসও শুনেছেন যে শিশুটি বেঁচে থাকবেন, বড় হবেন। আমাদের বেশির ভাগের মুখে কোনো দিন বিস্ময়কর কথা ফুটবে না। আমরা পেয়েছি বাকি অংশটুকু: পরিণত বয়স, একটি জবান, আর শোনার মতো কিছু মানুষ। আমার কথা এতদিন তাদের কাছে কী পৌঁছে দিয়েছে? আমার কথা শুনে কার উপকার হয়েছে?",
+    "pointsEn": [
+      "What do the people around me hear from me most often: words that do them good, or words that only fill the silence?",
+      "Allah has let me reach the age I am. What have these years added to my patience and my judgement?",
+      "Whose good name could one honest sentence from me protect this week?",
+      "Which child listens to me, and what have they learned about Allah from the way I speak?",
+      "Who are the righteous people I hope to be counted with, and how much of my time do I really spend near them?"
+    ],
+    "pointsBn": [
+      "আশপাশের মানুষ আমার মুখে কোন কথা বেশি শোনে: যা তাদের উপকারে আসে, নাকি যা শুধু নীরবতা ভরায়?",
+      "আল্লাহ আমাকে আজকের এই বয়স পর্যন্ত এনেছেন। এতগুলো বছরে আমার ধৈর্য আর বিচারবুদ্ধি কতটা বেড়েছে?",
+      "এ সপ্তাহে আমার একটি সত্য কথায় কার সম্মান বাঁচতে পারে?",
+      "কোন শিশু আমার কথা মন দিয়ে শোনে? আমার কথা বলার ধরন থেকে সে আল্লাহ সম্পর্কে কী শিখেছে?",
+      "কোন নেককার মানুষদের সঙ্গে আমার নাম উঠুক বলে আশা করি? আর সত্যি সত্যি কতটা সময় তাদের কাছে কাটাই?"
+    ],
+    "lessonEn": "Whatever your age, let your words do people good and call them to Allah, and keep asking Him to count you among the righteous.",
+    "lessonBn": "বয়স যা-ই হোক, আপনার কথা যেন মানুষের উপকারে আসে, তাদের আল্লাহর দিকে ডাকে। আর নেককারদের মধ্যে গণ্য হওয়ার জন্য তাঁর কাছে চাইতে থাকুন।"
   }
 };
 

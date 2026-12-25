@@ -3183,6 +3183,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:46": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Angels Are Still Speaking",
+          "bn": "ফেরেশতাদের সুসংবাদ তখনো চলছে"
+        },
+        "p": [
+          {
+            "en": "Wa-yukallimu an-nasa fi al-mahdi wa-kahlan wa-mina as-salihin: and he will speak to the people in the cradle and as a grown man, and he will be one of the righteous. In seven Arabic words the angels carry on the good news of 3:45, where the child was named and his standing described. Maryam has not answered yet. Her question comes in 3:47, and the list of what he will be given is taken up again in 3:48. This verse adds three things: speech at an age when children do not speak, speech at an age when everyone does, and a place among the righteous.",
+            "bn": "ওয়া ইউকাল্লিমুন নাসা ফিল মাহদি ওয়া কাহলাওঁ ওয়া মিনাস সালিহীন: তিনি মানুষের সঙ্গে কথা বলবেন দোলনায়, কথা বলবেন পরিণত বয়সেও, আর তিনি হবেন নেককারদের একজন। আরবিতে মাত্র সাতটি শব্দ। ৩:৪৫ আয়াতে শিশুটির নাম আর মর্যাদার কথা দিয়ে ফেরেশতারা যে সুসংবাদ শুরু করেছিলেন, এ তারই পরের অংশ। মারইয়াম তখনো কিছু বলেননি। তাঁর প্রশ্ন আসবে ৩:৪৭ আয়াতে, আর সন্তান কী কী পাবেন সেই তালিকা আবার শুরু হবে ৩:৪৮ আয়াতে। এখানে যোগ হলো তিনটি কথা: যে বয়সে শিশুরা কথা বলে না সে বয়সে কথা বলা, যে বয়সে সবাই বলে সে বয়সে কথা বলা, আর নেককারদের মধ্যে তাঁর জায়গা।"
+          },
+          {
+            "en": "At-Tabari folds the verse into the sentence before it: Allah gives you good news of a word from Him, honoured before Allah and speaking to the people in the cradle. Al-Qurtubi, citing al-Akhfash, likewise joins 'he will speak' to the word 'distinguished' in 3:45, and he joins 'of the righteous' to the same place. So this is no separate announcement. None of the commentaries read here gives the verse an occasion of its own, though at-Tabari hears in it an answer to a delegation that argued with the Prophet ﷺ, as a later section shows.",
+            "bn": "তাবারী এ আয়াতকে আগের বাক্যের ভেতরেই গেঁথে দেন: আল্লাহ তোমাকে তাঁর এক কালিমার সুসংবাদ দিচ্ছেন, যিনি আল্লাহর কাছে মর্যাদাবান এবং দোলনায় মানুষের সঙ্গে কথা বলবেন। কুরতুবীও আখফাশের বরাতে 'কথা বলবেন' অংশটিকে ৩:৪৫ আয়াতের 'সম্মানিত' শব্দের সঙ্গে জুড়ে দেন, 'নেককারদের একজন' কথাটিকেও জোড়েন সেখানেই। তাই এ আলাদা কোনো ঘোষণা নয়। এখানে দেখা তাফসীরগুলোর কোনোটিই আয়াতটির নিজস্ব শানে নুযূল দেয় না। তবে তাবারী এর ভেতরে এক প্রতিনিধিদলের জবাব শুনতে পান, যারা নবী ﷺ-এর সঙ্গে বিতর্ক করেছিল। সে কথা পরে আসছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Bed Made Smooth",
+          "bn": "শিশুর জন্য পাতা বিছানা"
+        },
+        "p": [
+          {
+            "en": "Al-mahd, at-Tabari says, is the child's bed in the time of nursing, and he carries the same words from Ibn 'Abbas (RA) through Ibn Jurayj. Al-Qurtubi gives the same meaning and then opens up the word: mahadtu al-amr means I prepared the matter and made it smooth, and he points to 30:44, where those who do good are preparing, yamhadun, for themselves. The noun returns in 20:53 and 43:10, where Allah has made the earth a mahd for people. Whether the mahd on the day the crowd saw him was a lap or a cradle is discussed at 19:29.",
+            "bn": "তাবারী বলেন, মাহদ হলো দুধ খাওয়ার বয়সে শিশুর শোয়ার জায়গা। ইবন জুরাইজের সূত্রে ইবন আব্বাস (রাঃ) থেকেও তিনি একই কথা এনেছেন। কুরতুবীও এই অর্থ দেন, তারপর শব্দটির ভেতরটা খুলে দেখান: 'মাহাদতুল আমর' মানে কাজটা গুছিয়ে মসৃণ করে রাখলাম। তিনি ৩০:৪৪ আয়াতের কথা তোলেন, যেখানে নেক আমলকারীরা নিজেদের জন্যই জায়গা গুছিয়ে রাখে, ইয়ামহাদূন। শব্দটি ফিরে আসে ২০:৫৩ ও ৪৩:১০ আয়াতে, সেখানে আল্লাহ জমিনকে মানুষের জন্য মাহদ বানিয়েছেন। কওমের লোকেরা যেদিন তাঁকে দেখেছিল, সেদিনের মাহদ কোল ছিল না দোলনা, সে আলোচনা আছে ১৯:২৯ আয়াতের লেখায়।"
+          },
+          {
+            "en": "His words in the cradle are in 19:30 to 19:33, and 19:29 tells how the crowd was turned toward him, so the story is not repeated here. Why was such speech given at all? At-Tabari names two purposes: it showed his mother's innocence of what her slanderers had charged her with, and it was a proof of his own prophethood. As-Sa'di sees the one sign working in three directions. The believers benefit from it; it is proof against the stubborn that he is the messenger of the Lord of the worlds and the servant of Allah; and it is a favour to his mother that clears her name.",
+            "bn": "দোলনায় তিনি কী বলেছিলেন, তা আছে ১৯:৩০ থেকে ১৯:৩৩ আয়াতে। লোকদের কীভাবে তাঁর দিকে ফেরানো হলো, তা আছে ১৯:২৯ আয়াতে। তাই সে কাহিনি এখানে আর বলছি না। কিন্তু এমন কথা বলার ক্ষমতা তাঁকে দেওয়াই বা হলো কেন? তাবারী দুটি উদ্দেশ্য বলেন: অপবাদকারীরা যা রটিয়েছিল তা থেকে মায়ের নির্দোষিতার প্রমাণ, আর তাঁর নিজের নবুয়তের দলিল। সা'দীর চোখে একটি নিদর্শনই তিনটি দিকে কাজ করে। মুমিনেরা এ থেকে উপকার পায়। যারা জেদ ধরে থাকে, তাদের বিপক্ষে দলিল দাঁড়ায় যে তিনি রব্বুল আলামীনের রাসূল এবং আল্লাহর বান্দা। আর মায়ের জন্য এ এক নিয়ামত, যা তাঁর নাম থেকে অপবাদ মুছে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Old Is a Kahl?",
+          "bn": "কাহল বলে কোন বয়সকে?"
+        },
+        "p": [
+          {
+            "en": "The other word is harder to pin down. Kahl appears in the Qur'an only here and in 5:110, both times of 'Isa (AS), and the commentators do not draw its borders in the same place. At-Tabari sets it above boyhood and below old age, a person matured by years. Al-Qurtubi also places it between the two, and adds a picture: the same verb is used of a meadow once blossom covers it. An-Nahhas, whom he quotes, says that for the people of the language the kahl is one who has neared forty. Al-Akhfash counts by stages: hadath up to sixteen, shabb up to thirty-two, kahl from thirty-three.",
+            "bn": "অন্য শব্দটির সীমা ঠিক করা তত সহজ নয়। কুরআনে কাহল এসেছে শুধু এখানে আর ৫:১১০ আয়াতে, দুবারই ঈসা (আঃ)-এর কথায়। তাফসীরকারেরা এর সীমা এক জায়গায় টানেননি। তাবারীর মতে কৈশোরের উপরে, বার্ধক্যের নিচে, বয়সে পেকে ওঠা মানুষ। কুরতুবীও এ দুইয়ের মাঝখানেই রাখেন, সঙ্গে একটা ছবি দেন: ফুলে ফুলে ছেয়ে যাওয়া বাগানের বেলায়ও আরবিতে এই ক্রিয়া চলে। তাঁর উদ্ধৃতিতে নাহহাস বলেন, ভাষাবিদদের কাছে কাহল সে-ই, যার বয়স চল্লিশের কাছে পৌঁছেছে। আখফাশ গোনেন ধাপে ধাপে: ষোলো পর্যন্ত হাদাস, বত্রিশ পর্যন্ত শাব্ব, তেত্রিশ থেকে কাহল।"
+          },
+          {
+            "en": "Mujahid gives a different kind of answer. In at-Tabari's chains he says the kahl is al-halim, a forbearing person, which speaks of temper and not of years. Al-Qurtubi records the report and sets an-Nahhas's objection beside it: this is not known in the language. Al-Baghawi carries Mujahid's gloss too, and then says why the Arabs praise this time of life: it is the middle state, when a person's years have ripened, the mind is firm, and judgement and experience are sound.",
+            "bn": "মুজাহিদের জবাব অন্য ধরনের। তাবারীর সনদগুলোতে তিনি বলেন, কাহল হলো হালীম, মানে সহনশীল মানুষ। কথাটা তখন বয়সের নয়, স্বভাবের। কুরতুবী বর্ণনাটি আনেন, আর পাশেই রাখেন নাহহাসের আপত্তি: আরবি ভাষায় এ অর্থ জানা নেই। মুজাহিদের কথাটি বাগাভীও এনেছেন, তারপর বলেছেন আরবরা কেন এ বয়সের প্রশংসা করে। এ হলো মাঝামাঝি অবস্থা, যখন বয়স পেকেছে, বুদ্ধি মজবুত হয়েছে, মতামত আর অভিজ্ঞতায় ভার এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Announce Ordinary Speech?",
+          "bn": "সবাই যা পারে, তা বলা কেন?"
+        },
+        "p": [
+          {
+            "en": "Every adult speaks. Ma'arif al-Qur'an asks the question openly: speech in the middle of life is something everyone manages, learned or unlettered, Muslim or not, so why announce it? Most of the commentaries read here answer that it is no ordinary talk. Ibn Kathir says he called to the worship of Allah alone while small, as a miracle and a sign, and again in maturity when Allah revealed it to him. Al-Qurtubi: in the cradle as a sign, in maturity with revelation and the message. At-Tabari lists what that later speech carried: Allah's revelation, His command and prohibition, and what came down to him of His Book.",
+            "bn": "বড় হলে তো সবাই কথা বলে। মাআরিফুল কুরআন প্রশ্নটা খোলাখুলি তোলে: মাঝবয়সে কথা বলতে শিক্ষিত-নিরক্ষর, মুসলিম-অমুসলিম সবাই পারে, তাহলে আলাদা করে জানানোর কী আছে? এখানে দেখা বেশির ভাগ তাফসীরের জবাব, পরিণত বয়সের এ কথা মোটেই সাধারণ কথাবার্তা নয়। ইবন কাসীর বলেন, ছোট থাকতে তিনি এক আল্লাহর ইবাদতের দিকে ডেকেছেন, সেটা মুজিযা ও নিদর্শন। পরিণত বয়সে আবার ডেকেছেন, আল্লাহ যখন তাঁকে সে ওহী দিয়েছেন। কুরতুবীর কথায়, দোলনায় নিদর্শন হিসেবে, পরিণত বয়সে ওহী ও রিসালাত নিয়ে। পরের সেই কথায় কী ছিল, তাবারী তা গুনে দেন: আল্লাহর ওহী, তাঁর আদেশ ও নিষেধ, আর তাঁর কিতাব থেকে যা নাযিল হতো।"
+          },
+          {
+            "en": "As-Sa'di puts it most sharply. This is not the usual speaking of people to people. He will say to them what holds their good and their success, and that is the speech of messengers; his being sent, and his calling people to their Lord, are already contained in it. Al-Muyassar pictures the grown 'Isa (AS) with his strength gathered and his youth complete, calling people to Allah by what Allah revealed to him, and names this the speech of prophethood, invitation and guidance. Read this way, the second half of the sentence is not there to fill space. It is where the mission is.",
+            "bn": "সা'দী কথাটা সবচেয়ে ধারালো করে বলেন। মানুষে মানুষে যে রোজকার কথাবার্তা, এ তা নয়। তিনি মানুষকে এমন কথা বলবেন, যাতে তাদের কল্যাণ ও সফলতা আছে, আর এ হলো রাসূলদের কথা। তাঁকে যে রাসূল করে পাঠানো হবে, তিনি যে মানুষকে রবের দিকে ডাকবেন, তা এর ভেতরেই বলা আছে। মুয়াসসার পরিণত ঈসা (আঃ)-এর ছবি আঁকে এভাবে: শক্তি একত্র হয়েছে, যৌবন পূর্ণ হয়েছে, আল্লাহর পাঠানো ওহী দিয়ে তিনি মানুষকে আল্লাহর দিকে ডাকছেন। এর নাম দেয় নবুয়ত, দাওয়াত ও হিদায়াতের কথা। এভাবে পড়লে বাক্যের দ্বিতীয় অংশ শুধু জায়গা ভরাতে আসেনি। আসল দায়িত্বটা সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise That He Would Live",
+          "bn": "তিনি বেঁচে থাকবেন, সে সুসংবাদ"
+        },
+        "p": [
+          {
+            "en": "Another answer listens as a mother would. Al-Qurtubi quotes al-Mahdawi: the verse tells them that 'Isa (AS) would speak to them in the cradle and would live on until he spoke to them as a grown man, since the custom was that one who spoke in the cradle did not live. Al-Baghawi has a view close to it, under 'it is said', with no name: she was told that he would remain until he reached maturity. Heard like this, the half of the sentence that sounds ordinary is the half that comforts. The child will do what children do not do, and he will still grow up.",
+            "bn": "আরেকটি জবাব আয়াতটিকে শোনে মায়ের কান দিয়ে। কুরতুবী মাহদাবীর কথা আনেন: আয়াতটি জানিয়ে দেয় যে ঈসা (আঃ) দোলনায় তাদের সঙ্গে কথা বলবেন, আবার বেঁচেও থাকবেন, পরিণত বয়সে তাদের সঙ্গে কথা বলা পর্যন্ত। কারণ সাধারণত দেখা যেত, দোলনায় যে কথা বলেছে সে আর বাঁচেনি। বাগাভী কাছাকাছি একটি মত আনেন 'বলা হয়' বলে, কারও নাম না নিয়ে: মারইয়ামকে জানানো হলো, তাঁর সন্তান পরিণত বয়স পর্যন্ত থাকবেন। এভাবে শুনলে বাক্যের যে অংশ সাধারণ মনে হয়, সান্ত্বনা সেখানেই। শিশুরা যা পারে না এই শিশু তা করবেন, তারপর বড়ও হবেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an passes on one more answer, from Maulana Ashraf Thanavi's Bayan al-Qur'an. In his view the weight falls on the cradle, and the grown man is mentioned to show what the infant's speech would be like: not baby talk but reasoned, learned and eloquent, the way a grown man speaks. So the grown speech has been heard as the mission itself, as a promise of years, and as the measure of what the infant would say. The commentaries offer these side by side, and this article does not choose between them.",
+            "bn": "মাআরিফুল কুরআন আরও একটি জবাব তুলে ধরে, মাওলানা আশরাফ থানভীর বয়ানুল কুরআন থেকে। তাঁর মতে জোরটা দোলনার কথার উপর। পরিণত বয়সের উল্লেখ এসেছে শিশুর কথাটা কেমন হবে তা বোঝাতে: আধো আধো বুলি নয়, যুক্তিপূর্ণ, জ্ঞানগর্ভ, সাবলীল কথা, পরিণত মানুষ যেমন বলেন। তাহলে পরিণত বয়সের কথাকে কেউ শুনেছেন মূল দায়িত্ব হিসেবে, কেউ আয়ুর প্রতিশ্রুতি হিসেবে, কেউ শিশুর কথার মান বোঝানোর মাপকাঠি হিসেবে। তাফসীরে জবাবগুলো পাশাপাশিই আছে। এ লেখা তার মধ্যে কোনোটিকে বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Raising, or After",
+          "bn": "তুলে নেওয়ার আগে, না পরে?"
+        },
+        "p": [
+          {
+            "en": "When does the grown man speak? Al-Baghawi names two sides. Muqatil: once he has matured, before he is raised to heaven. Al-Husayn ibn al-Fadl: after he comes down from heaven. At-Tabari, after his own explanation, brings the second view from Ibn Zayd: 'Isa (AS) has spoken to them in the cradle and will speak to them when he kills the Dajjal, being a kahl on that day. Al-Qurtubi has it from Abu al-'Abbas: sent down in the form of a man of thirty-three, he will say to them, as he said in the cradle, that he is the servant of Allah; two signs, then, and two proofs.",
+            "bn": "পরিণত বয়সের সেই কথা কখনকার? বাগাভী দুটি মত দুজনের নামে রাখেন। মুকাতিল বলেন, বয়স পূর্ণ হওয়ার পর, আসমানে তুলে নেওয়ার আগে। হুসাইন ইবনুল ফাদল বলেন, আসমান থেকে নেমে আসার পরে। তাবারী আগে নিজের ব্যাখ্যা দেন, তারপর দ্বিতীয় মতটি আনেন ইবন যায়েদের কাছ থেকে: ঈসা (আঃ) দোলনায় তাদের সঙ্গে কথা বলেছেন, আবার বলবেন যখন দাজ্জালকে হত্যা করবেন, সেদিন তিনি কাহল। কুরতুবী মতটি আনেন আবুল আব্বাসের কাছ থেকে: আল্লাহ তাঁকে নামাবেন তেত্রিশ বছরের পুরুষের চেহারায়, আর দোলনায় যেমন বলেছিলেন তেমনি তিনি বলবেন যে তিনি আল্লাহর বান্দা। তাই নিদর্শন দুটি, দলিলও দুটি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an argues for the later time from his age. Narrations, it says without quoting them there, put him at about 30 to 35 when he was raised, which it counts as youth at its best. Middle age, then, is something he did not reach in that life, and speech in it waits for his return, a second miracle beside the first. The argument leans on where kahl begins, and al-Akhfash began it at thirty-three. The raising has its own article at 3:55, and 5:110 touches on the return. Here both readings are left standing.",
+            "bn": "মাআরিফুল কুরআন পরের সময়টির পক্ষে যুক্তি দেয় তাঁর বয়স ধরে। তাদের কথায়, হাদীসের বর্ণনা অনুযায়ী তুলে নেওয়ার সময় তাঁর বয়স ছিল মোটামুটি ৩০ থেকে ৩৫, মানে ভরা যৌবন। তবে বর্ণনাগুলো সেখানে উদ্ধৃত হয়নি। সেই জীবনে তিনি তাহলে মাঝবয়সে পৌঁছাননি, সে বয়সের কথা তোলা রইল তাঁর ফিরে আসার জন্য, আর প্রথম মুজিযার পাশে সেটাও হবে মুজিযা। এ যুক্তি দাঁড়িয়ে আছে কাহলের শুরু কোথায় তার উপর, আর আখফাশ তো শুরু ধরেছিলেন তেত্রিশ থেকে। তুলে নেওয়ার আলোচনা আছে ৩:৫৫ আয়াতের লেখায়, ফিরে আসার কথাও অল্প করে এসেছে ৫:১১০ আয়াতের লেখায়। এখানে দুটি মতই যেমন আছে তেমন রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Growing as Every Child Grows",
+          "bn": "সব শিশুর মতোই বেড়ে ওঠা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari also asks why Allah would tell people something so usual, and his answer looks past Maryam to those who later made claims about her son. He was born, was a child, then a grown man; time passed over him and moved him from small to large, from state to state. Had he been what they said, at-Tabari reasons, such change could not have touched him. In this, he says, Allah answered the delegation of Najran who argued with the Prophet ﷺ, and taught that 'Isa (AS) was like the rest of the children of Adam, except for the honour by which Allah set him apart.",
+            "bn": "এমন চেনা কথা আল্লাহ মানুষকে জানাবেন কেন, সে প্রশ্ন তাবারীও তোলেন। তাঁর জবাব মারইয়ামকে ছাড়িয়ে সেই লোকদের দিকে যায়, যারা পরে তাঁর ছেলেকে নিয়ে নানা দাবি করেছে। তিনি জন্মেছেন, শিশু ছিলেন, তারপর পরিণত মানুষ হয়েছেন। সময় তাঁর উপর দিয়েও গেছে, ছোট থেকে বড় করেছে, এক অবস্থা থেকে আরেক অবস্থায় নিয়েছে। তাবারীর যুক্তি, তারা যা বলত তিনি যদি তা-ই হতেন, তবে এমন বদল তাঁকে ছুঁতে পারত না। তাঁর কথায়, নাজরানের যে প্রতিনিধিদল নবী ﷺ-এর সঙ্গে বিতর্ক করেছিল, আল্লাহ এভাবে তাদের জবাব দিয়েছেন। আর জানিয়েছেন, ঈসা (আঃ) আদমের আর সব সন্তানের মতোই ছিলেন, শুধু যে সম্মান দিয়ে আল্লাহ তাঁকে আলাদা করেছেন সেটুকু ছাড়া।"
+          },
+          {
+            "en": "The report he cites comes through Ibn Ishaq from Muhammad ibn Ja'far ibn az-Zubayr: the verse tells of the states 'Isa (AS) passes through in his life, as the children of Adam pass through theirs, small and grown, except that Allah singled him out with speech in the cradle, a sign of his prophethood that lets people know where Allah's power reaches. 30:54 describes the common course: weakness, then strength, then weakness again and white hair.",
+            "bn": "তিনি যে বর্ণনাটি আনেন, তা ইবন ইসহাকের সূত্রে মুহাম্মাদ ইবন জাফর ইবনুয যুবাইরের কথা: আয়াতটি জানায়, ঈসা (আঃ) জীবনে কোন কোন অবস্থার ভেতর দিয়ে যাবেন, যেমন আদমসন্তানেরা ছোট থেকে বড় হতে হতে যায়। তফাত শুধু এই যে, আল্লাহ তাঁকে দোলনায় কথা বলার বিশেষত্ব দিয়েছেন। তা তাঁর নবুয়তের নিদর্শন, আর মানুষ এতে চিনে নেয় আল্লাহর কুদরত কোথায় কোথায় পৌঁছায়। মানুষের সেই চেনা পথের কথা আছে ৩০:৫৪ আয়াতে: দুর্বলতা, তারপর শক্তি, তারপর আবার দুর্বলতা ও পাকা চুল।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes a child, his speech and his standing with Allah, and at-Tabari recalls an argument with one delegation. Neither licenses contempt or harm toward Christians today, or toward any living person or community. The slander against Maryam was the wrong of those who spoke it, and it passes to no people after them. What a Muslim can carry away is honour for both: to call him what he called himself in 19:30, the servant of Allah, and to speak of his mother as one chosen and purified, as 3:42 does.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি এক শিশুর কথা, তাঁর কথা বলা আর আল্লাহর কাছে তাঁর মর্যাদার বর্ণনা দেয়। তাবারী মনে করিয়ে দেন একটি প্রতিনিধিদলের সঙ্গে বিতর্কের কথা। এর কোনোটিই আজকের খ্রিষ্টানদের, কিংবা জীবিত কোনো মানুষ বা সম্প্রদায়ের প্রতি ঘৃণা বা ক্ষতির অনুমতি দেয় না। মারইয়ামের নামে অপবাদ ছিল যারা তা মুখে এনেছিল তাদেরই অন্যায়, পরের কোনো জাতির ঘাড়ে তা চাপে না। একজন মুসলিম এখান থেকে নিতে পারেন দুজনের প্রতিই সম্মান। ১৯:৩০ আয়াতে তিনি নিজেকে যা বলেছেন, তাঁকে সেই নামেই ডাকা: আল্লাহর বান্দা। আর তাঁর মায়ের কথা বলা ৩:৪২ আয়াতের মতো করে, আল্লাহর বেছে নেওয়া ও পবিত্র করা একজন হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Else Spoke So Young?",
+          "bn": "এত ছোটবেলায় আর কে কথা বলেছে?"
+        },
+        "p": [
+          {
+            "en": "Al-Bukhari (3436) and Muslim (2550) record from Abu Hurayrah (RA) that the Prophet ﷺ counted three who spoke in the cradle, 'Isa (AS) first among them. The gist is at 5:110, and the other two children are described at 12:26. Al-Qurtubi brings the narration here from Muslim, beside longer lists, ad-Dahhak's among them. His commentary finds no conflict: the Prophet ﷺ told what had been revealed to him by that time, and afterwards Allah taught him what He willed of the rest. This article has not checked the longer lists and rests nothing on them.",
+            "bn": "বুখারী (৩৪৩৬) ও মুসলিম (২৫৫০) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ দোলনায় কথা বলা তিনজনের কথা জানিয়েছেন, তাঁদের প্রথমজন ঈসা (আঃ)। হাদীসটির সারকথা আছে ৫:১১০ আয়াতের লেখায়, বাকি দুজন শিশুর পরিচয় ১২:২৬ আয়াতের লেখায়। কুরতুবী মুসলিমের বর্ণনাটি এখানে আনেন, পাশে আনেন আরও লম্বা তালিকাও, দাহহাকের তালিকাটি তার একটি। তাঁর তাফসীর এ দুইয়ে কোনো বিরোধ দেখে না: নবী ﷺ জানিয়েছিলেন সে সময় পর্যন্ত তাঁর কাছে যা ওহী এসেছিল, পরে আল্লাহ বাকিদের মধ্যে যা চেয়েছেন তা তাঁকে জানিয়েছেন। লম্বা তালিকাগুলো এ লেখায় যাচাই করা হয়নি, সেগুলোর উপর কিছু দাঁড় করানোও হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counted Among the Righteous",
+          "bn": "নেককারদের কাতারে তাঁর নাম"
+        },
+        "p": [
+          {
+            "en": "After a miracle, wa-mina as-salihin can sound small. Ibn Kathir explains it as righteous in word and deed, with sound knowledge and righteous work. At-Tabari reads it as being of their number and among their close allies, because the people of righteousness belong to one another in religion and merit. As-Sa'di puts the gift first: Allah bestows righteousness on him and brings him into their company. He adds that the verse holds several glad tidings for Maryam, while it also raises the mention of the Messiah (AS).",
+            "bn": "মুজিযার কথার পর 'নেককারদের একজন' শুনতে ছোট লাগতে পারে। ইবন কাসীর এর মানে করেন কথায় ও কাজে নেককার, যাঁর জ্ঞান সঠিক, আমলও নেক। তাবারীর মতে তিনি তাদেরই দলের, তাদেরই আপনজন, কারণ দ্বীন ও মর্যাদায় নেককারেরা একে অন্যের। সা'দী দানের কথাটা আগে আনেন: আল্লাহ তাঁকে নেকির নিয়ামত দেন, আর নেককারদের দলে শামিল করেন। তিনি আরও বলেন, এ আয়াতে মারইয়ামের জন্য বেশ কয়েকটি সুসংবাদ আছে, সঙ্গে আছে মাসীহ (আঃ)-এর আলোচনাকে উঁচু করে তোলা।"
+          },
+          {
+            "en": "Other verses return to the phrase. 3:39 promised Yahya (AS) as a prophet from among the righteous, and 6:85 names Zakariyya, Yahya, 'Isa and Ilyas (AS) and says that each was of the righteous. Prophets also asked for this place: Ibrahim (AS) in 26:83 and Yusuf (AS) in 12:101 pray, in the same words, wa-alhiqni bis-salihin, and join me with the righteous. Few of us will ever speak a wonder. Grown years, a tongue and people who listen are given to many, and that prayer is open to everyone who has them.",
+            "bn": "কথাটি কুরআনে আরও আছে। ৩:৩৯ আয়াতে ইয়াহইয়া (আঃ)-এর সুসংবাদ এসেছিল নেককারদের মধ্য থেকে এক নবী হিসেবে। ৬:৮৫ আয়াতে যাকারিয়া, ইয়াহইয়া, ঈসা ও ইলিয়াস (আঃ)-এর নাম নিয়ে বলা হয়েছে, তাঁরা প্রত্যেকেই নেককারদের একজন। এই জায়গা নবীরা নিজেরাও চেয়েছেন। ২৬:৮৩ আয়াতে ইবরাহীম (আঃ) আর ১২:১০১ আয়াতে ইউসুফ (আঃ) একই শব্দে দোয়া করেন: ওয়া আলহিকনী বিস সালিহীন, আমাকে নেককারদের সঙ্গে মিলিয়ে দিন। মুজিযার কথা আমাদের কারও মুখে আসবে না হয়তো। কিন্তু পরিণত বয়স, একটি জবান আর শোনার মতো মানুষ অনেকেরই আছে। যাদের আছে, এ দোয়া তাদের সবার জন্য খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "3:48": {
     "sections": [
       {
