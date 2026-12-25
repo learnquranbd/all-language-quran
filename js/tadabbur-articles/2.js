@@ -10575,6 +10575,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:131": {
+    "sections": [
+      {
+        "h": {
+          "en": "When He Was Chosen, and Why",
+          "bn": "কখন বাছাই, আর কেন"
+        },
+        "p": [
+          {
+            "en": "Idh qala lahu rabbuhu aslim, qala aslamtu li-rabbi l-'alamin: when his Lord said to him, submit, he said, I have submitted to the Lord of the worlds. The verse is nine Arabic words, one command and one answer. It opens with idh, when, and at-Tabari asks the question that raises: a time for what? His answer looks back to 2:130. The when belongs to We certainly chose him in this world, so the sense is: We chose him when his Lord said to him, submit, and he said, I have submitted. Al-Qurtubi says the same in one line.",
+            "bn": "ইয কালা লাহু রাব্বুহু আসলিম, কালা আসলামতু লি রাব্বিল আলামীন: তাঁর রব যখন তাঁকে বললেন, আত্মসমর্পণ করো, তিনি বললেন, আমি জগৎসমূহের রবের কাছে আত্মসমর্পণ করলাম। আরবিতে মাত্র নয়টি শব্দ। একটি হুকুম, একটি জবাব। শুরুতেই ইয, মানে যখন। তাবারী প্রশ্নটা নিজেই তোলেন: কিসের সময়? উত্তর পেতে তিনি ফিরে যান ২:১৩০ আয়াতে। এই 'যখন' জুড়ে আছে 'দুনিয়ায় আমি অবশ্যই তাঁকে বেছে নিয়েছি' কথাটির সঙ্গে। অর্থ দাঁড়ায়: আমি তাঁকে বেছে নিয়েছি তখন, যখন তাঁর রব বললেন, আত্মসমর্পণ করো, আর তিনি বললেন, করলাম। কুরতুবীও এক বাক্যে একই কথা বলেন।"
+          },
+          {
+            "en": "The Muyassar goes a step further and makes the verse the reason for the choice. The cause of this selection, it says, was that he hastened to Islam without hesitation when his Lord told him to make himself sincerely Allah's and be led by Him. At-Tabari and al-Qurtubi say when he was chosen; the Muyassar says why. What the choice brought him, in this world and the next, is told under 2:130.",
+            "bn": "মুয়াসসার আরেক ধাপ এগিয়ে যায়। তার কাছে এ আয়াতই বাছাইয়ের কারণ: রব যখন তাঁকে বললেন নিজেকে খাঁটিভাবে আল্লাহর করে দিতে আর তাঁর অনুগত হতে, তিনি কোনো দ্বিধা না করে ইসলামের দিকে ছুটে গেলেন। তাই তাঁকে বেছে নেওয়া হলো। তাবারী ও কুরতুবী বলেন কখন তাঁকে বাছাই করা হলো, মুয়াসসার বলে কেন। এই বাছাই তাঁকে দুনিয়া ও আখিরাতে কী দিল, তা ২:১৩০ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "We Chose, His Lord Said",
+          "bn": "'আমি' থেকে 'তাঁর রব'"
+        },
+        "p": [
+          {
+            "en": "Between the two verses the wording shifts. 2:130 has We chose him; 2:131 has his Lord said to him, not We said to him. At-Tabari stops to explain. Here, he says, Allah is mentioned in the manner of a report about someone absent, although just before He had been mentioned in the manner of a report about Himself. As a parallel he brings a line of the poet Khufaf ibn Nudbah, who tells a man to look well at Khufaf, and then says: I, I am that very one.",
+            "bn": "দুই আয়াতের মাঝখানে কথার ধরন বদলে যায়। ২:১৩০ আয়াতে আছে, আমি তাঁকে বেছে নিয়েছি। আর ২:১৩১ আয়াতে আছে, তাঁর রব তাঁকে বললেন। 'আমি তাঁকে বললাম' বলা হয়নি। তাবারী এখানে থেমে ব্যাখ্যা দেন। তাঁর কথায়, এখানে আল্লাহর উল্লেখ এসেছে এমনভাবে, যেন অনুপস্থিত কারও খবর দেওয়া হচ্ছে। অথচ একটু আগেই তিনি নিজের কথা নিজেই বলছিলেন। নমুনা হিসেবে তাবারী আনেন কবি খুফাফ ইবন নুদবার এক পঙ্‌ক্তি। কবি একজনকে বলছেন, খুফাফকে ভালো করে দেখে নাও। তারপরই বলছেন, আমিই, আমিই সেই লোক।"
+          },
+          {
+            "en": "So the wording moves while the One speaking stays the same. The verse then names Him twice, both times as Rabb. The command comes from his Lord; the answer goes to the Lord of the worlds, which at-Tabari unpacks as the Owner of all creatures and the One who manages them, and no one besides Him. None of the tafsirs fetched for this verse comments on that pairing, so it is only something a reader can notice: a call addressed to one man, and a reply that takes in all creation.",
+            "bn": "কথার ধরন বদলেছে, কথা যাঁর তিনি বদলাননি। এরপর আয়াতটি তাঁকে দুবার ডাকে, দুবারই রব নামে। হুকুম আসে 'তাঁর রব' থেকে, আর জবাব যায় 'জগৎসমূহের রব'-এর কাছে। তাবারী এই শেষ কথাটা খুলে বলেন: সব সৃষ্টির মালিক, সবকিছুর পরিচালক, তিনি ছাড়া আর কেউ নন। এ আয়াতের জন্য সংগ্রহ করা কোনো তাফসীর এই জোড়া নিয়ে কিছু বলেনি। তাই এটুকু কেবল চোখে পড়া একটা কথা হিসেবেই রইল: ডাকটা এসেছে একজন মানুষের কাছে, আর জবাবে জায়গা পেয়েছে গোটা সৃষ্টি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the One Word Asked",
+          "bn": "এক শব্দে যা চাওয়া হলো"
+        },
+        "p": [
+          {
+            "en": "Aslim is a single word, and the commentators open it from several sides. At-Tabari: make worship purely Mine, and humble yourself to Me in obedience. Al-Qurtubi gives, from Ibn Kaysan and al-Kalbi: make your religion sincerely Allah's through tawhid; then, introduced only with it is said: be humble and lowly. Al-Baghawi has al-Kalbi's words in another form, your religion and your worship, and adds 'Ata': submit to Allah, and hand your affairs over to Him. Ibn Kathir names three things together: sincerity to Him, surrender, and letting oneself be led.",
+            "bn": "আসলিম একটিমাত্র শব্দ, আর তাফসীরকারেরা তাকে কয়েক দিক থেকে খোলেন। তাবারী: ইবাদত শুধু আমার জন্য খাঁটি করো, আর আনুগত্যে আমার সামনে বিনীত হও। কুরতুবী ইবন কায়সান ও কালবী থেকে আনেন: তাওহীদের মাধ্যমে তোমার দ্বীনকে আল্লাহর জন্য খাঁটি করো। তারপর শুধু 'বলা হয়' বলে আরেকটি অর্থ দেন: বিনীত হও, নত হও। বাগাভীতে কালবীর কথাটা একটু অন্যভাবে আছে: তোমার দ্বীন আর তোমার ইবাদত। সঙ্গে তিনি আতার কথা যোগ করেন: আল্লাহর কাছে আত্মসমর্পণ করো, আর তোমার সব বিষয় তাঁর হাতে ছেড়ে দাও। ইবন কাসীর তিনটি জিনিস একসঙ্গে বলেন: ইখলাস, আত্মসমর্পণ আর অনুগত হয়ে চলা।"
+          },
+          {
+            "en": "The tafsirs set these side by side and rank none above another. Al-Qurtubi gives the sense of islam in the speech of the Arabs as khudu' and inqiyad, humbling oneself and yielding, and says that here it is meant in its most complete form. Ma'arif al-Qur'an notes that aslim comes from the same root as the word Islam, and that an exact English equivalent is difficult to find; it offers to obey, to submit, to surrender one's will.",
+            "bn": "তাফসীরগুলো এসব অর্থ পাশাপাশি রাখে, কোনোটাকে কোনোটার উপরে বসায় না। কুরতুবী বলেন, আরবদের ভাষায় ইসলাম মানে খুদূ ও ইনকিয়াদ, অর্থাৎ বিনীত হওয়া আর মেনে নেওয়া। তাঁর মতে এখানে শব্দটি এসেছে তার সবচেয়ে পূর্ণ অর্থে। মাআরিফুল কুরআন মনে করিয়ে দেয়, আসলিম আর ইসলাম একই ধাতুর শব্দ। ইংরেজিতে এর ঠিক সমান শব্দ খুঁজে পাওয়া কঠিন। কাছাকাছি যা বলা যায়: মানা, আত্মসমর্পণ করা, নিজের ইচ্ছাকে সঁপে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Was the Word Spoken",
+          "bn": "কথাটি বলা হয়েছিল কবে"
+        },
+        "p": [
+          {
+            "en": "The verse gives no date, and the commentators place it differently. At-Tabari puts the question himself: did Allah call Ibrahim to Islam? Yes, He did. In what circumstance? When he said, in 6:78 and 6:79, O my people, I am free of what you associate; I have turned my face to Him who originated the heavens and the earth. That, he says, is the time when his Lord said to him, submit, after testing him with the stars, the moon and the sun. Al-Qurtubi's own statement agrees: it was when Allah tried him with the star, the moon and the sun.",
+            "bn": "আয়াতে কোনো সময়ের উল্লেখ নেই, আর তাফসীরকারেরা সময়টা এক জায়গায় রাখেন না। তাবারী নিজেই প্রশ্ন তোলেন: আল্লাহ কি ইবরাহীমকে ইসলামের দিকে ডেকেছিলেন? হ্যাঁ, ডেকেছিলেন। কোন অবস্থায়? যখন তিনি বলেছিলেন, ৬:৭৮ ও ৬:৭৯ আয়াতে: হে আমার কওম, তোমরা যা শরিক করো আমি তা থেকে মুক্ত। আমি মুখ ফিরিয়েছি তাঁর দিকে, যিনি আসমান ও জমিন সৃষ্টি করেছেন। তাবারীর মতে এটাই সেই সময়, যখন তারা, চাঁদ আর সূর্য দিয়ে পরীক্ষার পর তাঁর রব তাঁকে বললেন, আত্মসমর্পণ করো। কুরতুবীর নিজের কথাও তা-ই: আল্লাহ যখন তাঁকে তারা, চাঁদ আর সূর্য দিয়ে পরীক্ষা করলেন, তখন এ কথা বলা হয়েছিল।"
+          },
+          {
+            "en": "Ibn 'Abbas (RA) is quoted for another moment, in both al-Qurtubi and al-Baghawi: He said it to him when he came out of the sarab, the underground hollow. Neither gives a chain here, and al-Qurtubi defers the story to Surah al-An'am; its versions, and Ibn Kathir's caution about them, are set out under 6:76 and 21:51. As-Sa'di, the Muyassar and Ibn Kathir's comment on these words name no time at all. The sides are left as they stand, because what the verse preserves is not the hour but the two sentences spoken in it.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর নামে আরেকটি সময়ের কথা আছে, কুরতুবী ও বাগাভী দুজনের কাছেই: তিনি যখন সারাব, অর্থাৎ মাটির নিচের সুড়ঙ্গ থেকে বের হলেন, তখন আল্লাহ তাঁকে এ কথা বলেছিলেন। এখানে কেউই সনদ দেননি। কুরতুবী কাহিনিটা তুলে রাখেন সূরা আনআমের জন্য। তার নানা রূপ আর ইবন কাসীরের সতর্কতা আছে ৬:৭৬ ও ২১:৫১ আয়াতের আলোচনায়। সা'দী, মুয়াসসার আর এ কথাগুলোর ব্যাখ্যায় ইবন কাসীর কোনো সময়ই বলেননি। মতগুলো তাই যেমন আছে তেমনই রইল। আয়াতটি তো সময়টা ধরে রাখেনি, ধরে রেখেছে সেই সময়ে বলা দুটি বাক্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said to One Already Submitted",
+          "bn": "যিনি আগেই মুসলিম, তাঁকেই বলা"
+        },
+        "p": [
+          {
+            "en": "Does an order to submit mean that he had not yet submitted? Al-Baghawi answers in his first line: aslim means be upright upon Islam and stay firm on it, because he was already a Muslim. On this reading the order asks him to remain what he is. Ibn Kathir, commenting on 2:130 to 2:132 together, says it of his whole life: he singled Allah out in worship, called on no one besides Him, and did not commit shirk even for an instant. How the words about star, moon and sun are read is discussed under 6:76.",
+            "bn": "আত্মসমর্পণের হুকুম মানে কি তিনি তখনো আত্মসমর্পণ করেননি? বাগাভী প্রথম বাক্যেই জবাব দেন: আসলিম মানে ইসলামের উপর সোজা থাকো, তাতে অটল থাকো, কারণ তিনি আগে থেকেই মুসলিম ছিলেন। এ পাঠে হুকুমটা তাঁকে বলছে, তুমি যা আছ, তা-ই থাকো। ইবন কাসীর ২:১৩০ থেকে ২:১৩২ আয়াতের আলোচনায় তাঁর গোটা জীবন সম্পর্কেই এ কথা বলেন: তিনি একমাত্র আল্লাহর ইবাদত করেছেন, তাঁকে ছাড়া কাউকে ডাকেননি, এক মুহূর্তের জন্যও শিরক করেননি। তারা, চাঁদ আর সূর্য নিয়ে তাঁর কথাগুলো কীভাবে পড়া হয়, তার আলোচনা ৬:৭৬ আয়াতে।"
+          },
+          {
+            "en": "This page sets two other verses beside that reading. 4:136 addresses those who have believed and tells them: believe. In 2:128 Ibrahim and Isma'il (AS), already submitters, ask to be made submitters; what the tafsirs say about that request is under that verse. A person told to do what he already does is not being accused. He is being asked to go on, and to go deeper. By this page's extension of al-Baghawi's reading, the word reaches a believer not only once, at the door, but again on ordinary days.",
+            "bn": "এই পাঠের পাশে এ পাতা আরও দুটি আয়াত রাখে। ৪:১৩৬ আয়াত ডাকে তাদের, যারা ঈমান এনেছে, আর বলে: ঈমান আনো। ২:১২৮ আয়াতে ইবরাহীম ও ইসমাঈল (আঃ) আগে থেকেই অনুগত, তবু চাইছেন যেন তাঁদের অনুগত বানানো হয়। সেই চাওয়া নিয়ে তাফসীরগুলো কী বলে, তা ওই আয়াতের আলোচনায় আছে। যে কাজ কেউ করছেই, তাকে সেটাই করতে বলা মানে দোষ দেওয়া নয়। তাকে বলা হচ্ছে, চালিয়ে যাও, আরও গভীরে যাও। বাগাভীর পাঠটিকে এ পাতা আরেকটু টেনে বলে: এই ডাক মুমিনের কাছে শুধু একবার, দরজায় দাঁড়িয়ে আসে না। সাধারণ দিনগুলোতেও ফিরে ফিরে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer Wider Than the Order",
+          "bn": "হুকুমের চেয়ে চওড়া জবাব"
+        },
+        "p": [
+          {
+            "en": "The expected reply to submit would be aslamtu laka, I submit to You. Ma'arif al-Qur'an points out that Ibrahim (AS) said something longer: I have submitted to the Lord of the worlds. It finds three things in that form. It carries the respect and awe that the moment called for. It holds praise of Allah, fitting for someone just honoured by being addressed by Him. And it admits that in submitting he was only doing what a servant owes the Master of all, and doing it for his own good.",
+            "bn": "আত্মসমর্পণ করো, এর সহজ জবাব হতে পারত আসলামতু লাকা: আপনার কাছে আত্মসমর্পণ করলাম। মাআরিফুল কুরআন খেয়াল করিয়ে দেয়, ইবরাহীম (আঃ) এর চেয়ে লম্বা কথা বলেছেন: আমি জগৎসমূহের রবের কাছে আত্মসমর্পণ করলাম। এই লম্বা জবাবে তিনটি জিনিস তার চোখে পড়ে। এতে আছে সেই মুহূর্তের উপযুক্ত আদব ও ভয়মেশানো সম্মান। আছে আল্লাহর প্রশংসা, কারণ আল্লাহ এইমাত্র তাঁকে সম্বোধন করে সম্মান দিয়েছেন। আর আছে এই স্বীকৃতি যে, আত্মসমর্পণ করে তিনি কেবল সেটুকুই করছেন, যা সবকিছুর মালিকের কাছে বান্দার কর্তব্য। আর তাতে লাভ তাঁর নিজেরই।"
+          },
+          {
+            "en": "Others fill in what the answer holds. At-Tabari: I have humbled myself in obedience and made worship pure for the Owner and Manager of all creatures, and for no one else. Al-Baghawi: fawwadtu, I have handed over, the same verb 'Ata' used for the command. As-Sa'di says he spoke in compliance with his Lord, out of sincerity, tawhid, love and turning back to Him, so that tawhid became his description; the Muyassar names the same four. Ibn Kathir says he answered shar'an wa-qadaran, in law and in decree, and leaves the phrase unexplained.",
+            "bn": "জবাবটির ভেতরে কী আছে, অন্যরা তা খুলে বলেন। তাবারী: আমি আনুগত্যে বিনীত হলাম, ইবাদত খাঁটি করলাম তাঁর জন্য, যিনি সব সৃষ্টির মালিক ও পরিচালক, আর কারও জন্য নয়। বাগাভী: ফাওওয়াদতু, আমি সঁপে দিলাম। হুকুমটির ব্যাখ্যায় আতাও এই একই ক্রিয়া এনেছিলেন। সা'দী বলেন, তিনি এ কথা বলেছিলেন রবের হুকুম মেনে, ইখলাস, তাওহীদ, ভালোবাসা আর তাঁর দিকে ফিরে আসার মন নিয়ে। তাই তাওহীদই হয়ে গেল তাঁর পরিচয়। মুয়াসসারও এই চারটির নামই নেয়। ইবন কাসীর বলেন, তিনি সাড়া দিয়েছিলেন শারআন ওয়া কাদারান, অর্থাৎ শরীয়তের দিক থেকেও, তাকদীরের দিক থেকেও। কথাটির আর কোনো ব্যাখ্যা তিনি দেননি।"
+          },
+          {
+            "en": "The title, this page adds, stays on his tongue. In 26:77 all that his people worship is an enemy to him, except the Lord of the worlds; in 37:87 he asks them what they think of the Lord of the worlds. And the order he was given comes again to the last Messenger ﷺ, who is told in 40:66 to say: I have been commanded to submit to the Lord of the worlds.",
+            "bn": "এ পাতা যোগ করে, এই নামটি তাঁর মুখে আরও শোনা যায়। ২৬:৭৭ আয়াতে তাঁর কওম যা কিছুর ইবাদত করে সবই তাঁর শত্রু, শুধু জগৎসমূহের রব ছাড়া। ৩৭:৮৭ আয়াতে তিনি তাদের জিজ্ঞেস করেন, জগৎসমূহের রব সম্পর্কে তোমাদের ধারণা কী? আর যে হুকুম তিনি পেয়েছিলেন, তা আবার আসে শেষ রাসূল ﷺ-এর কাছে। ৪০:৬৬ আয়াতে তাঁকে বলতে বলা হয়: আমাকে হুকুম দেওয়া হয়েছে জগৎসমূহের রবের কাছে আত্মসমর্পণ করতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Answer Was Tested",
+          "bn": "মুখের কথার পরীক্ষা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi closes his comment with proof. He quotes Ibn 'Abbas (RA): he made that true, in that he did not seek the help of any of the angels when he was thrown into the fire. No chain is given here, so it stands as a report from Ibn 'Abbas, not as words of the Prophet ﷺ. To this page it suits the gloss just before it, I have handed over: in the fire he left the matter with the One to whom he had given it. What he said there, and what the fire was told, is under 21:69.",
+            "bn": "বাগাভী তাঁর আলোচনা শেষ করেন প্রমাণ দিয়ে। তিনি ইবন আব্বাস (রাঃ)-এর কথা আনেন: ইবরাহীম তাঁর এ কথা সত্য করে দেখিয়েছেন, কারণ আগুনে নিক্ষিপ্ত হওয়ার সময় তিনি কোনো ফেরেশতার সাহায্য চাননি। এখানে কোনো সনদ দেওয়া নেই। তাই এটি ইবন আব্বাসের নামে একটি বর্ণনা, নবী ﷺ-এর কথা নয়। এ পাতার কাছে মনে হয়, ঠিক আগের ব্যাখ্যাটির সঙ্গে এটি মিলে যায়: আমি সঁপে দিলাম। যাঁর হাতে সব সঁপে দিয়েছিলেন, আগুনের মধ্যেও বিষয়টা তাঁর হাতেই রেখে দিলেন। সেখানে তিনি কী বলেছিলেন আর আগুনকে কী বলা হয়েছিল, তা আছে ২১:৬৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The Qur'an uses the same verb at another trial. In 37:103 it says that father and son had both submitted, aslama, and he laid him down on his forehead; there, as this page reads it, the word of this verse has become an act. Ma'arif al-Qur'an ties the trials together: he was taken through all of them to show the world how perfectly he held to this principle, before he reached his high station. The sentence itself is short. What it cost him is spread across the surahs that tell his life.",
+            "bn": "আরেক পরীক্ষার জায়গায় কুরআন এই একই ক্রিয়া ব্যবহার করে। ৩৭:১০৩ আয়াতে বলা হয়েছে, পিতা-পুত্র দুজনেই আত্মসমর্পণ করলেন, আসলামা, আর তিনি তাঁকে কপালের উপর শুইয়ে দিলেন। এ পাতার পাঠে, এ আয়াতের কথাটি সেখানে কাজ হয়ে গেছে। মাআরিফুল কুরআন সব পরীক্ষাকে এক সুতোয় গাঁথে: তাঁর উঁচু মর্যাদায় পৌঁছানোর আগে তাঁকে এসবের ভেতর দিয়ে নেওয়া হয়েছিল, যেন দুনিয়া দেখে এই মূলনীতি তিনি কত নিখুঁতভাবে ধরে আছেন। বাক্যটি ছোট। কিন্তু তার দাম ছড়িয়ে আছে সেই সব সূরায়, যেখানে তাঁর জীবনের কথা এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Islam Means in This Verse",
+          "bn": "এখানে ইসলাম বলতে কী"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi uses the verse to ask how islam and iman relate. In his view every iman is islam, but not every islam is iman, since iman is inward and islam outward; others, he says, held the two to be one, citing 3:19. He brings 49:14 and a hadith in Sahih Muslim (150), where Sa'd ibn Abi Waqqas (RA) called a man a believer and the Prophet ﷺ answered with the other word, Muslim. It is a general narration, not attached to this verse. He adds that each word is sometimes used for the other. This article reports the discussion and takes no side.",
+            "bn": "এ আয়াত ধরে কুরতুবী আলোচনা করেন, ইসলাম আর ঈমানের সম্পর্ক কী। তাঁর মতে প্রত্যেক ঈমানই ইসলাম, কিন্তু প্রত্যেক ইসলাম ঈমান নয়। কারণ ঈমান ভেতরের, ইসলাম বাইরের। তিনি জানান, অন্যরা ৩:১৯ আয়াত ধরে দুই শব্দকে একই বলেছেন। দলিল হিসেবে তিনি আনেন ৪৯:১৪ আয়াত আর সহীহ মুসলিমের (১৫০) একটি হাদীস। সেখানে সা'দ ইবন আবী ওয়াক্কাস (রাঃ) এক লোককে মুমিন বললেন, আর নবী ﷺ জবাবে বললেন অন্য শব্দটি, মুসলিম। হাদীসটি সাধারণ, এ আয়াতের সঙ্গে যুক্ত নয়। তিনি আরও বলেন, কখনো কখনো এক শব্দ অন্যটির অর্থেও আসে। এ লেখা আলোচনাটা শুধু তুলে ধরছে, কোনো পক্ষ নিচ্ছে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an takes another road. Islam, in the sense of wholly submitting to Allah, is the religion shared by all the prophets, from Adam (AS) to the Last Prophet ﷺ; it cites 3:19 and 3:85. What sets Ibrahim (AS) apart, it says, is that he gave his religion the name Islam and his followers the name Muslims, and it cites 2:128 and 22:78. Whose voice gives the name in 22:78 is disputed; that article keeps both views. How he handed the word on to his sons belongs to 2:132 and 2:133.",
+            "bn": "মাআরিফুল কুরআন হাঁটে আরেক পথে। আল্লাহর কাছে পুরোপুরি আত্মসমর্পণ, এই অর্থে ইসলাম সব নবীরই দ্বীন, আদম (আঃ) থেকে শেষ নবী ﷺ পর্যন্ত। সঙ্গে আনে ৩:১৯ ও ৩:৮৫ আয়াত। তার কথায়, ইবরাহীম (আঃ)-এর বিশেষত্ব হলো, তিনি নিজের দ্বীনের নাম দিয়েছেন ইসলাম, আর অনুসারীদের নাম দিয়েছেন মুসলিম। এর জন্য আনে ২:১২৮ ও ২২:৭৮ আয়াত। ২২:৭৮ আয়াতে নামটি কে দিয়েছেন, তা নিয়ে মতভেদ আছে। সেই আয়াতের আলোচনায় দুই মতই রাখা আছে। আর এ কথাটি তিনি কীভাবে সন্তানদের হাতে তুলে দিলেন, তা ২:১৩২ ও ২:১৩৩ আয়াতের বিষয়।"
+          },
+          {
+            "en": "The surah is speaking here to people who each claimed Ibrahim (AS) as their own, and 2:134 will turn every listener back to his own deeds. This verse describes one prophet's answer to his Lord. It licenses no contempt, pressure or harm against any living person or community. None of the tafsirs fetched attaches a sound hadith that explains the verse itself. What it leaves is the answer, and nobody can give that answer on someone else's behalf.",
+            "bn": "সূরাটি এখানে কথা বলছে এমন মানুষদের সঙ্গে, যাদের প্রত্যেকেই ইবরাহীম (আঃ)-কে নিজের বলে দাবি করত। একটু পরেই ২:১৩৪ আয়াত প্রত্যেক শ্রোতাকে ফিরিয়ে দেবে তার নিজের আমলের দিকে। এ আয়াত একজন নবীর জবাবের বর্ণনা, যা তিনি তাঁর রবকে দিয়েছিলেন। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়কে তুচ্ছ করার, চাপ দেওয়ার বা ক্ষতি করার কোনো অনুমতি এতে নেই। সংগ্রহ করা তাফসীরগুলোর কোনোটিই আয়াতটির ব্যাখ্যায় কোনো সহীহ হাদীস আনেনি। যা রইল, তা সেই জবাব। আর সে জবাব একজনের হয়ে আরেকজন দিতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Giving the Answer Without a Pause",
+          "bn": "না থেমে জবাব দেওয়া"
+        },
+        "p": [
+          {
+            "en": "The Muyassar's phrase, without hesitation, is the part many of us find hardest. We usually know what Allah has asked; what we add is the pause. The prayer will be on time from tomorrow, the debt will be repaid when it is convenient, the apology can wait until the other person speaks first. None of these is a refusal, and that is why they last so long. A fair exercise is to choose one thing already known and long delayed, and do it today.",
+            "bn": "মুয়াসসারের 'কোনো দ্বিধা না করে' কথাটাই আমাদের অনেকের কাছে সবচেয়ে কঠিন। আল্লাহ কী চেয়েছেন, তা আমরা সাধারণত জানিই। আমরা শুধু মাঝখানে একটা বিরতি বসিয়ে দিই। কাল থেকে নামায সময়মতো পড়ব। সুবিধা হলে ধারটা শোধ করব। আগে ও কথা বলুক, তারপর মাফ চাইব। এর কোনোটাই সরাসরি 'না' নয়, আর সেজন্যই এগুলো এত দিন টিকে থাকে। একটা কাজ করে দেখা যায়: জানা আছে অথচ বহুদিন ধরে ফেলে রাখা, এমন একটা জিনিস বেছে নিন, আর আজই করে ফেলুন।"
+          },
+          {
+            "en": "Each gloss of aslim can also become a question. Sincerity: for whose eyes do I do the good I do? Humility: which command do I obey only when it suits me? 'Ata's handing over: what have I entrusted to Allah and then taken back by worrying? Al-Baghawi's firmness: what have I let slip since the day I was most sincere? And the closing words give the scale. The One who asks is Lord of all the worlds, and, as Ma'arif al-Qur'an says of Ibrahim, the benefit of answering is my own.",
+            "bn": "আসলিমের প্রতিটি অর্থ থেকে একটা করে প্রশ্নও বের হয়। ইখলাস: আমার ভালো কাজগুলো আমি কার চোখের জন্য করি? বিনয়: কোন হুকুমটা মানি শুধু যখন আমার সুবিধা হয়? আতার সঁপে দেওয়া: আল্লাহর হাতে দিয়েও দুশ্চিন্তা করে করে আবার কী ফিরিয়ে নিয়েছি? বাগাভীর অটল থাকা: যেদিন সবচেয়ে আন্তরিক ছিলাম, তারপর থেকে কী কী ছেড়ে দিয়েছি? আর শেষ শব্দগুলো মনে করিয়ে দেয়, কথাটা কত বড়। যিনি চাইছেন, তিনি জগৎসমূহের রব। আর ইবরাহীম (আঃ) সম্পর্কে মাআরিফুল কুরআন যেমন বলে, জবাব দেওয়ার লাভ আমার নিজেরই।"
+          }
+        ]
+      }
+    ]
+  },
   "2:132-133": {
     "sections": [
       {

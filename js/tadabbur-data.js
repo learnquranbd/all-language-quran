@@ -58953,6 +58953,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take the Book whole and let it correct you: its truth gathers those who follow it, and bending it to your wishes only carries you further away.",
     "lessonBn": "কিতাবকে পুরোটা মেনে নিন, তাকে আপনার ভুল শোধরাতে দিন। তার সত্য অনুসারীদের এক করে, আর নিজের ইচ্ছার দিকে তাকে বাঁকালে দূরত্ব শুধু বাড়ে।"
+  },
+  "2:131": {
+    "reflectionEn": "One word came from his Lord: submit. One sentence went back: I have submitted to the Lord of the worlds. The verse records no delay, no condition, no request for reasons. He did not even say to You; he named the Lord of all that exists, as if to admit that everything belongs there and he was only taking his place in it. He was already devoted to Allah, so the word can also be heard as: stay firm. That same call has reached me many times. My answer usually comes with a later, an if, or a because. What would change if I answered first and arranged my life around the answer afterwards? And which part of me is still waiting to be handed over?",
+    "reflectionBn": "রবের কাছ থেকে এল একটিমাত্র শব্দ: আত্মসমর্পণ করো। ফিরে গেল একটি বাক্য: আমি জগৎসমূহের রবের কাছে আত্মসমর্পণ করলাম। আয়াতে কোনো দেরির কথা নেই, কোনো শর্ত নেই, কারণ জানতে চাওয়াও নেই। তিনি 'আপনার কাছে' বলেননি। নাম নিলেন সবকিছুর রবের, যেন মেনে নিলেন, সবই তো তাঁর, আমি শুধু নিজের জায়গায় এসে দাঁড়ালাম। তিনি আগে থেকেই আল্লাহর অনুগত ছিলেন। তাই ডাকটাকে এভাবেও শোনা যায়: অটল থাকো। একই ডাক আমার কাছেও বহুবার এসেছে। আমার জবাবে প্রায়ই লেগে থাকে একটা 'পরে', একটা 'যদি', একটা 'কারণ'। আগে জবাব দিয়ে তারপর জীবনটাকে সেই জবাব অনুযায়ী সাজালে কী বদলাত? আর আমার কোন অংশটা এখনো তাঁর হাতে তুলে দেওয়া বাকি?",
+    "pointsEn": [
+      "Which command of Allah do I understand perfectly well and still keep putting off?",
+      "When I obey, what conditions do I quietly attach?",
+      "Which worry have I said I leave to Allah, and yet keep taking back into my own hands?",
+      "If I already believe, what would it mean to hear the word submit again today?",
+      "When did my submission last cost me something, and did my words hold?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোন হুকুমটা আমি ভালো করেই বুঝি, তবু বারবার পিছিয়ে দিই?",
+      "আমি যখন মানি, তখন চুপচাপ কোন কোন শর্ত জুড়ে দিই?",
+      "কোন দুশ্চিন্তাটা আল্লাহর হাতে ছেড়ে দিয়েছি বলি, অথচ বারবার নিজের হাতে ফিরিয়ে নিই?",
+      "আমি তো আগে থেকেই ঈমান এনেছি। আজ আবার 'আত্মসমর্পণ করো' শুনলে তার মানে আমার জন্য কী দাঁড়ায়?",
+      "শেষ কবে আত্মসমর্পণের জন্য আমাকে কিছু ছাড়তে হয়েছে? তখন কি মুখের কথাটা টিকেছিল?"
+    ],
+    "lessonEn": "When Allah asks something of you, answer before you bargain; you are only taking your place before the Lord of all the worlds, and the good of it is yours.",
+    "lessonBn": "আল্লাহ কিছু চাইলে দরকষাকষির আগে জবাব দিন। আপনি তো কেবল জগৎসমূহের রবের সামনে নিজের জায়গায় দাঁড়াচ্ছেন, আর এর লাভ আপনারই।"
   }
 };
 
