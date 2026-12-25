@@ -3683,6 +3683,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:44": {
+    "sections": [
+      {
+        "h": {
+          "en": "Not Gods but Good Years",
+          "bn": "দেবতা নয়, সুখের কিছু বছর"
+        },
+        "p": [
+          {
+            "en": "Bal matta'na ha'ula'i wa aba'ahum hatta tala 'alayhimu al-'umur: rather, We gave enjoyment to these and their fathers, until life grew long for them. The verse opens on bal, rather, because 21:43 has just asked whether these people have gods to defend them from Allah. At-Tabari supplies the link. They have no gods to defend them, he says, and no neighbour to shelter them from Our punishment, so that they could lean on that and disobey. What they had was the enjoyment of this world, given to them and to their fathers before them.",
+            "bn": "বাল মাত্তা'না হাউলাই ওয়া আবাআহুম হাত্তা তালা আলাইহিমুল উমুর: বরং আমি এদের আর এদের বাপ-দাদাদের ভোগের সুযোগ দিয়েছি, শেষে তাদের আয়ু লম্বা হয়ে গেছে। আয়াতের শুরু 'বাল' দিয়ে, মানে 'বরং'। কারণ ২১:৪৩ আয়াতে সবে প্রশ্ন উঠেছে, আল্লাহর হাত থেকে বাঁচানোর মতো কোনো উপাস্য কি এদের আছে? যোগসূত্রটা ধরিয়ে দেন তাবারী। তিনি বলেন, এদের বাঁচানোর কোনো উপাস্য নেই, আমার আজাব থেকে আশ্রয় দেওয়ার মতো কোনো প্রতিবেশীও নেই যে তার ভরসায় তারা অবাধ্য হবে। তাদের ছিল শুধু দুনিয়ার ভোগ, যা তারা পেয়েছে, তাদের আগে পেয়েছে তাদের বাপ-দাদারাও।"
+          },
+          {
+            "en": "As-Sa'di puts the same turn as a cause: what made them persist in their disbelief and idolatry is what this verse tells. Their confidence, then, did not rest on an idol that had ever protected them. It rested on years in which nothing had gone wrong. As for who 'these' are, al-Baghawi says the disbelievers, and Ibn 'Abbas (RA), in al-Qurtubi, says the people of Makkah are meant. Al-Muyassar also names the disbelievers of Makkah when it reaches the question at the verse's end.",
+            "bn": "সা'দী এই মোড়টাকেই কারণ হিসেবে দেখান: যে জিনিস তাদের কুফর আর শিরকে অটল রেখেছে, এ আয়াত সেটাই বলছে। তার মানে তাদের ভরসার পেছনে এমন কোনো মূর্তি ছিল না যা কোনোদিন তাদের বাঁচিয়েছে। ছিল এমন কিছু বছর, যখন কোনো বিপদ আসেনি। 'এরা' কারা? বাগাভী বলেন, কাফেররা। কুরতুবীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, উদ্দেশ্য মক্কার লোকেরা। আয়াতের শেষের প্রশ্নে এসে মুয়াসসারও মক্কার কাফেরদের কথাই বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Time Given, or Things Given",
+          "bn": "সময় দেওয়া, নাকি নিয়ামত দেওয়া"
+        },
+        "p": [
+          {
+            "en": "What exactly were they given? Al-Baghawi records two answers for matta'na. The first is time: We gave them respite. The second, which he introduces with 'it is said', is what fills the time: We gave them favour. As-Sa'di holds both together: We supplied them with wealth and sons, and We made their lives long. Al-Muyassar joins them too, saying that they were deceived by the respite because of the wealth, the sons and the long lives they saw. None of them calls the gift a reward.",
+            "bn": "তাদের আসলে কী দেওয়া হয়েছিল? 'মাত্তা'না' শব্দের দুটি অর্থ আনেন বাগাভী। প্রথমটা সময়: আমি তাদের অবকাশ দিয়েছি। দ্বিতীয়টা তিনি আনেন 'বলা হয়' কথাটি দিয়ে, আর সেটা হলো সময়কে যা ভরে রাখে: আমি তাদের নিয়ামত দিয়েছি। সা'দী দুটোকে একসঙ্গে ধরেন: আমি তাদের ধন-সম্পদ আর সন্তান জুগিয়েছি, আয়ুও লম্বা করেছি। মুয়াসসারও দুটোকে জোড়ে। সেখানে আছে, সম্পদ, সন্তান আর লম্বা আয়ু দেখে তারা এই অবকাশে ধোঁকা খেয়েছে। এঁদের কেউই এ দানকে পুরস্কার বলেননি।"
+          },
+          {
+            "en": "The pair 'these and their fathers' is met elsewhere too. In 43:29 the enjoyment runs until the truth and a clear messenger come to them. In 25:18, where the words are 'them and their fathers', it runs until they forgot the reminder. Both have their own reflections. Here it runs until life itself grows long. Al-Qurtubi, explaining the gift to both generations together, says that Allah gave them and their fathers ample room in its comfort.",
+            "bn": "'এরা আর এদের বাপ-দাদা', এই জোড়া অন্য জায়গাতেও আছে। ৪৩:২৯ আয়াতে ভোগ চলেছে তাদের কাছে সত্য আর স্পষ্ট এক রসূল আসা পর্যন্ত। ২৫:১৮ আয়াতে কথাটা 'তাদের আর তাদের বাপ-দাদাদের', সেখানে ভোগ চলেছে উপদেশ ভুলে যাওয়া পর্যন্ত। দুটিরই আলাদা আলোচনা আছে। আর এখানে ভোগ চলেছে আয়ু লম্বা হওয়া পর্যন্ত। দুই প্রজন্মের পাওয়া দানকে একসঙ্গে ধরে কুরতুবী বলেন, আল্লাহ তাদের আর তাদের বাপ-দাদাদের আরাম-আয়েশে অনেক প্রশস্ততা দিয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Years Were Spent In",
+          "bn": "বছরগুলো কাটল কিসের মধ্যে"
+        },
+        "p": [
+          {
+            "en": "Tala 'alayhimu al-'umur: life grew long for them. Al-Baghawi glosses it as time stretching out for them, and adds the result at once: so they were deceived. Al-Qurtubi says their lives grew long in favour. Ibn Kathir says they grew long in the state they were in, which he has just called misguidance, and at-Tabari says that all the while they stayed settled in their disbelief. The years are the same years. What the commentators add is what those years were spent in, or what came of them. Length alone says nothing good or bad about a life.",
+            "bn": "তালা আলাইহিমুল উমুর: তাদের আয়ু লম্বা হয়ে গেল। বাগাভী বলেন, সময় তাদের জন্য লম্বা হতে থাকল, আর সঙ্গে সঙ্গেই ফলটা জানিয়ে দেন: তাই তারা ধোঁকা খেল। কুরতুবী বলেন, আয়ু লম্বা হলো নিয়ামতের মধ্যে। ইবন কাসীর বলেন, তারা যে অবস্থায় ছিল তার মধ্যেই আয়ু লম্বা হলো, আর সেই অবস্থাকে তিনি একটু আগেই গোমরাহি বলেছেন। তাবারী বলেন, পুরোটা সময় তারা নিজেদের কুফরেই জমে ছিল। বছর তো একই। সেই বছর কিসের মধ্যে কেটেছে, কিংবা তার ফল কী হয়েছে, তাফসীরকারেরা সেটাই জুড়ে দেন। শুধু লম্বা হওয়া দিয়ে কোনো জীবনের ভালো-মন্দ বোঝা যায় না।"
+          },
+          {
+            "en": "As-Sa'di describes what the length did to them, and his words lean on another verse: the span grew long for them, so their hearts hardened, their transgression grew and their denial thickened. The opening of that sentence is almost the wording of 57:16, where the believers are told not to be like those given the Book before, over whom the span grew long until their hearts hardened. Read side by side, the two verses show that the danger is not only a denier's. A long stretch with nothing to shake it can harden a heart, and 57:16 gives that warning to people who already believe.",
+            "bn": "এই লম্বা সময় তাদের কী করল, সা'দী তা বলেন আরেক আয়াতের ভাষায় ভর দিয়ে: তাদের উপর দিয়ে দীর্ঘ কাল কেটে গেল, তাই তাদের অন্তর শক্ত হলো, সীমালঙ্ঘন বাড়ল, অস্বীকার আরও গাঢ় হলো। বাক্যের শুরুটা প্রায় হুবহু ৫৭:১৬ আয়াতের ভাষা। সেখানে মুমিনদের বলা হয়েছে, তারা যেন আগের কিতাবধারীদের মতো না হয়, যাদের উপর দিয়ে দীর্ঘ কাল কেটে গিয়েছিল আর অন্তর শক্ত হয়ে গিয়েছিল। দুই আয়াত পাশাপাশি পড়লে বোঝা যায়, বিপদটা শুধু অস্বীকারকারীর নয়। অনেক দিন কোনো নাড়া না খেলে অন্তর শক্ত হয়ে যেতে পারে, আর ৫৭:১৬ সেই সতর্কবার্তা দিচ্ছে তাদের, যারা আগেই ঈমান এনেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Ease Was Misread",
+          "bn": "আরামের ভুল মানে"
+        },
+        "p": [
+          {
+            "en": "What did these people conclude from their good years? Each commentator names a different loss. At-Tabari begins with what did not happen: no admonition in the form of punishment came to them from Allah, and nothing to hold them back from their disbelief. So they forgot Our covenant, he says, were ignorant of the worth of Our favour to them, and did not know where thanks was due. His account runs from an undisturbed life to a lost memory, and from there to thanks that was never given.",
+            "bn": "সুখের বছরগুলো থেকে এরা কী বুঝল? একেক তাফসীরকার একেকটা ক্ষতির কথা বলেন। তাবারী শুরু করেন যা ঘটেনি তা দিয়ে: আল্লাহর পক্ষ থেকে আজাবের আকারে কোনো উপদেশ তাদের কাছে আসেনি, কুফর থেকে থামানোর মতো কোনো ধমকও না। তাই তারা আমার অঙ্গীকার ভুলে গেল, তাদের উপর আমার নিয়ামতের কদর বুঝল না, শোকর কোথায় করতে হয় তা-ও জানল না। তাঁর বর্ণনায় নিরুপদ্রব জীবন থেকে আসে ভুলে যাওয়া, আর সেখান থেকে আসে সেই শোকর, যা কোনোদিন আদায়ই হলো না।"
+          },
+          {
+            "en": "Al-Qurtubi's loss is thought: they supposed the favour would never leave them, so they were deceived and turned away from pondering Allah's proofs. Al-Muyassar's is foresight: they supposed they would not be punished, and were heedless of a way that had already gone before them. As-Sa'di's is purpose: they busied themselves with enjoying what they had, and it distracted them from what they were created for. No commentator here mentions an argument that won them over; comfort was enough.",
+            "bn": "কুরতুবীর কাছে ক্ষতিটা চিন্তার: তারা ভেবেছিল নিয়ামত কখনো যাবে না, তাই ধোঁকায় পড়ে আল্লাহর প্রমাণগুলো নিয়ে ভাবা ছেড়ে দিল। মুয়াসসারের কাছে ক্ষতিটা দূরদৃষ্টির: তারা ভেবেছিল তাদের আজাব হবে না, অথচ আগে থেকেই যে নিয়ম চলে এসেছে তার খেয়ালই রাখেনি। সা'দীর কাছে ক্ষতিটা জীবনের উদ্দেশ্যের: যা পেয়েছিল তার ভোগেই তারা ব্যস্ত রইল, আর যে জন্য তাদের সৃষ্টি তা থেকে মন সরে গেল। কোনো যুক্তি এসে তাদের হারিয়ে দিয়েছে, এমন কথা এঁদের কেউ বলেননি। এঁদের বর্ণনায় আরামই যথেষ্ট ছিল।"
+          },
+          {
+            "en": "Ibn Kathir puts the mistake in its plainest form. They were given enjoyment and comfort, and life grew long for them, so they came to believe that they were on something, 'ala shay'. His abridged English edition has it that they believed they were following something good. The step is easy to miss because nobody says it aloud: we are well, so we must be right. The reflection on 23:55 answers that step where wealth and children are concerned, and the one on 7:182 tells how ease can draw a person on, so neither is retold here.",
+            "bn": "ভুলটাকে সবচেয়ে সোজা কথায় বলেন ইবন কাসীর। তারা ভোগ পেয়েছে, আরাম পেয়েছে, আয়ুও লম্বা হয়েছে, তাই বিশ্বাস করে বসেছে যে তারা একটা কিছুর উপর আছে, 'আলা শাই'। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে আছে, তারা ভেবেছিল তারা ভালো কিছুরই অনুসরণ করছে। ধাপটা সহজে চোখে পড়ে না, কারণ মুখ ফুটে কেউ তা বলে না: আমরা ভালো আছি, তাহলে আমরাই ঠিক। সম্পদ আর সন্তানের বেলায় এ কথার জবাব আছে ২৩:৫৫ আয়াতের আলোচনায়। আরাম কীভাবে মানুষকে ধীরে ধীরে টেনে নেয়, সে কথা আছে ৭:১৮২ আয়াতের আলোচনায়। তাই এখানে আর বলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Look at the Land Around You",
+          "bn": "চারপাশের জমিনের দিকে তাকান"
+        },
+        "p": [
+          {
+            "en": "A-fa-la yarawna anna na'ti al-arda nanqusuha min atrafiha: do they not see that We come to the land, reducing it from its edges? The same words stand in 13:41, and the reflection there lays out five early views of them. At-Tabari, al-Qurtubi and Ibn Kathir each send their readers back to that surah as well, so only what is said under this verse is given here. The question follows the long life for a reason: eyes that had rested on their own comfort are told to look outward.",
+            "bn": "আফালা ইয়ারাওনা আন্না না'তিল আরদা নানকুসুহা মিন আতরাফিহা: তারা কি দেখে না, আমি জমিনের দিকে আসি আর তার কিনারা থেকে তাকে কমিয়ে আনি? ১৩:৪১ আয়াতেও এই একই কথা আছে, আর সেখানকার আলোচনায় প্রথম যুগের পাঁচটি মত সাজানো আছে। তাবারী, কুরতুবী আর ইবন কাসীরও পাঠককে সেই সূরার দিকেই ফেরান। তাই এই আয়াতের অধীনে যা বলা হয়েছে, এখানে শুধু সেটুকুই থাকল। লম্বা আয়ুর পরেই এ প্রশ্ন আসার কারণ আছে। যে চোখ এতদিন নিজের আরামেই আটকে ছিল, তাকে এবার বাইরে তাকাতে বলা হচ্ছে।"
+          },
+          {
+            "en": "Al-Qurtubi, giving the sense from al-Hasan and others, explains it as land after land and town after town around Makkah being opened to the Prophet ﷺ. Al-Baghawi has the idolaters' edges shrinking and the believers' edges growing. Ibn Kathir finds the best explanation in 46:27, where Allah says that He destroyed the towns around them and set out the signs in varied ways, so that they might return. The lesson, he says, is in how Allah helped His friends, ended the nations that denied, and saved His believing servants. At-Tabari says the sight should have made them take heed and be wary of meeting the same.",
+            "bn": "কুরতুবী হাসান ও অন্যদের কথার মর্ম তুলে ধরে বলেন, মক্কার আশপাশের একের পর এক ভূমি, একের পর এক জনপদ নবী ﷺ-এর জন্য খুলে যাচ্ছিল। বাগাভীর কথায়, মুশরিকদের কিনারা কমছিল আর মুমিনদের কিনারা বাড়ছিল। ইবন কাসীরের কাছে সবচেয়ে ভালো ব্যাখ্যা ৪৬:২৭ আয়াত। সেখানে আল্লাহ বলছেন, তিনি তাদের চারপাশের জনপদ ধ্বংস করেছেন আর নানাভাবে নিদর্শন দেখিয়েছেন, যাতে তারা ফিরে আসে। তাঁর মতে শিক্ষাটা এই যে আল্লাহ তাঁর বন্ধুদের সাহায্য করেছেন, অস্বীকারকারী জাতিগুলোকে শেষ করেছেন আর মুমিন বান্দাদের বাঁচিয়েছেন। তাবারী বলেন, এ দৃশ্য দেখে তাদের শিক্ষা নেওয়া উচিত ছিল, একই পরিণতির ভয় করা উচিত ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Voice Announcing a Death",
+          "bn": "মৃত্যুর খবর দেওয়া কণ্ঠ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the phrase another way. The land is reduced by the death of its people and their passing away, little by little, until Allah inherits the earth and whoever is on it. Before he comes to the words, he paints the scene. Had they turned their eyes to those on their right and their left, he says, they would have found only the perished, heard only the voice of one announcing a death, and sensed only generations following each other to their end. Death, he writes, has laid its snares on every road to catch souls.",
+            "bn": "সা'দী কথাটা পড়েন অন্যভাবে। জমিন কমে তার বাসিন্দাদের মৃত্যুতে, তাদের একটু একটু করে ফুরিয়ে যাওয়ায়। এভাবেই চলবে, যতদিন না আল্লাহ জমিন আর তার উপরের সবার ওয়ারিশ হন। এ ব্যাখ্যায় আসার আগে তিনি একটা দৃশ্য আঁকেন। ডানে-বাঁয়ের মানুষগুলোর দিকে চোখ ফেরালে তারা শুধু মৃতদেরই পেত। কানে আসত শুধু মৃত্যুর খবর দেওয়া কণ্ঠ। টের পেত, প্রজন্মের পর প্রজন্ম একে একে শেষ হয়ে যাচ্ছে। তিনি লেখেন, প্রাণ ধরার জন্য মৃত্যু প্রতিটি পথে ফাঁদ পেতে রেখেছে।"
+          },
+          {
+            "en": "It is for this, he says, that the verse asks its question. Had they seen this state of things, they would not have been deceived and would not have gone on as they were. In his reading, then, the look outward answers the long life: they were deceived by lasting so long, and the land shows that no one on it lasts. The surah had said it a little earlier, in 21:34 and 21:35: no human before the Prophet ﷺ was given endless life, and every soul tastes death. The reflection on 21:35 takes that up.",
+            "bn": "তিনি বলেন, এ কারণেই আয়াত প্রশ্নটা করেছে। এ অবস্থা চোখে পড়লে তারা ধোঁকা খেত না, আগের মতো চলতেও থাকত না। তাঁর ব্যাখ্যায় তাই বাইরে তাকানোর কথাটা লম্বা আয়ুরই জবাব: তারা ধোঁকা খেয়েছিল অনেক দিন টিকে থেকে, আর জমিন দেখিয়ে দেয়, তার উপর কেউই টিকে থাকে না। সূরাটি একটু আগেই তা বলে রেখেছে, ২১:৩৪ আর ২১:৩৫ আয়াতে: নবী ﷺ-এর আগে কোনো মানুষকে চিরকালের জীবন দেওয়া হয়নি, আর প্রতিটি প্রাণ মৃত্যুর স্বাদ নেবে। ২১:৩৫ আয়াতের আলোচনায় এ কথা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Overcomes Whom",
+          "bn": "কে কার উপর জয়ী"
+        },
+        "p": [
+          {
+            "en": "A-fa-humu al-ghalibun: is it they, then, who overcome? The commentators all expect the answer no, but they do not all picture the same contest. Several set these people against the Messenger. Qatada, in at-Tabari, says they are not the ones who overcome; the Messenger of Allah ﷺ is. At-Tabari calls the question a rebuke: do they suppose they will overcome Muhammad ﷺ? Al-Qurtubi turns the answer to him: rather, you will overcome them. Al-Baghawi simply finishes the question: or We? Ibn Kathir says that they are the ones overcome.",
+            "bn": "আফাহুমুল গালিবূন: তবে কি এরাই জয়ী হবে? সব তাফসীরকারের কাছেই জবাব হলো 'না', তবে লড়াইটা কার সঙ্গে, সে ছবি সবার এক নয়। কয়েকজনের কাছে এদের বিপরীতে আছেন রসূল। তাবারীর বর্ণনায় কাতাদা বলেন, এরা জয়ী নয়, জয়ী আল্লাহর রসূল ﷺ। তাবারী বলেন, প্রশ্নটা আসলে ধমক: তারা কি ভাবে যে মুহাম্মাদ ﷺ-কে হারিয়ে দেবে? কুরতুবী জবাবটা দেন তাঁকেই উদ্দেশ করে: বরং আপনিই তাদের উপর জয়ী হবেন। বাগাভী শুধু প্রশ্নটা পুরো করে দেন: নাকি আমি? ইবন কাসীর বলেন, আসলে হার তো এদেরই।"
+          },
+          {
+            "en": "As-Sa'di sets them against the decree. Is it in their power to step outside what Allah has decreed? Are they able to hold off death? Does that describe them, that they should be deceived by lasting long? Or is it that when the one their Lord sends comes to take their souls, they give in and are humbled, and not the least resistance is seen from them? Al-Muyassar asks nearly the same: can the disbelievers of Makkah get outside Allah's power, or keep themselves from death?",
+            "bn": "সা'দী এদের দাঁড় করান তাকদীরের সামনে। আল্লাহ যা নির্ধারণ করেছেন তার বাইরে যাওয়ার সাধ্য কি এদের আছে? মৃত্যুকে ঠেকানোর ক্ষমতা আছে? এরা কি সত্যিই এমন যে অনেক দিন টিকে থাকার ধোঁকায় পড়া এদের মানায়? নাকি রবের পাঠানো দূত যখন প্রাণ নিতে আসেন, তখন এরা মেনে নেয়, নত হয়ে যায়, এতটুকু বাধাও দেখা যায় না? মুয়াসসারের প্রশ্নও প্রায় একই: মক্কার কাফেররা কি আল্লাহর ক্ষমতার বাইরে যেতে পারবে, বা মৃত্যু থেকে নিজেদের বাঁচাতে পারবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Long Life Cannot Prove",
+          "bn": "লম্বা আয়ু যা প্রমাণ করে না"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse, and none gives an occasion for its coming down. The narrations in the abridged English Ibn Kathir, which takes 21:44 to 21:47 together, belong to the scales of 21:47. The words of Ibn 'Abbas (RA), al-Hasan and Qatada quoted above are explanations of the verse. They are not reported here as sayings of the Prophet ﷺ.",
+            "bn": "এখানে পড়া কোনো তাফসীরই এ আয়াতের সঙ্গে কোনো হাদিস জোড়েনি, নাযিলের কোনো উপলক্ষও বলেনি। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ২১:৪৪ থেকে ২১:৪৭ একসঙ্গে ধরে। সেখানকার বর্ণনাগুলো ২১:৪৭ আয়াতের দাঁড়িপাল্লার প্রসঙ্গে। উপরে ইবন আব্বাস (রাঃ), হাসান আর কাতাদার যে কথাগুলো এসেছে, সেগুলো আয়াতের ব্যাখ্যা। নবী ﷺ-এর বাণী হিসেবে সেগুলো এখানে আনা হয়নি।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes the idolaters of Makkah who refused the Messenger ﷺ sent to them, and what they made of their good years. It licenses nothing against any living person or community, and nobody's land today is to be read into its edges. Nor is it a way of weighing lives. Long years, wealth or sons prove nothing against whoever has them, and nothing in his favour; a short or hard life proves nothing either. The fault lay in what these people concluded from the years, not in having been given them.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ আয়াত মক্কার সেই মুশরিকদের কথা বলছে, যারা তাদের কাছে পাঠানো রসূল ﷺ-কে মানেনি, আর সুখের বছরগুলোর ভুল মানে করেছিল। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এর 'কিনারা' কথাটার ভেতরে আজকের কারও দেশকে বসানোও চলে না। মানুষের জীবন মাপার পাল্লাও এটা নয়। লম্বা আয়ু, সম্পদ বা সন্তান কারও বিপক্ষে প্রমাণ নয়, পক্ষেও নয়। ছোট বা কষ্টের জীবনও কিছু প্রমাণ করে না। দোষ ছিল ওই বছরগুলো থেকে তারা যা ধরে নিয়েছিল তাতে, বছরগুলো পাওয়ায় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "My Own Undisturbed Years",
+          "bn": "আমার নিজের শান্ত বছরগুলো"
+        },
+        "p": [
+          {
+            "en": "Turned inward, the verse asks about something most of us would call good news: a stretch in which nothing went wrong. At-Tabari's words give one question. Do I know the worth of what I was given, and where the thanks for it is due? Al-Qurtubi's give another. Do I quietly assume that it will never leave me? As-Sa'di's give a third. Has enjoying it kept me from what I was created for? They are best asked on an ordinary evening, when nothing is forcing them.",
+            "bn": "নিজের দিকে ফেরালে আয়াতটা এমন এক জিনিস নিয়ে প্রশ্ন তোলে, যাকে আমরা বেশির ভাগ মানুষ সুখবরই বলব: এমন একটা সময়, যখন কোনো বিপদ আসেনি। তাবারীর কথা থেকে পাই এক প্রশ্ন। যা পেয়েছি তার কদর কি বুঝি, আর শোকর কোথায় করতে হয় তা কি জানি? কুরতুবীর কথা থেকে আরেক প্রশ্ন। মনে মনে কি ধরে নিয়েছি যে এ নিয়ামত কখনো যাবে না? সা'দীর কথা থেকে তৃতীয় প্রশ্ন। যে জন্য আমার সৃষ্টি, এর ভোগ কি আমাকে তা থেকে সরিয়ে রেখেছে? প্রশ্নগুলো করার সবচেয়ে ভালো সময় সাধারণ কোনো সন্ধ্যা, যখন কোনো বিপদ এসে তা করতে বাধ্য করছে না।"
+          },
+          {
+            "en": "None of this asks a person to fear every blessing, or to wish trouble on himself. It asks for the small things a comfortable year pushes aside: thanks said for one particular gift, a prayer no longer put off, an hour with a family in mourning, a page of the Qur'an read for its proofs. Life may still grow long. What it grows long in is being settled now, while the days are quiet.",
+            "bn": "এর মানে এই নয় যে প্রতিটি নিয়ামতকে ভয় করতে হবে, বা নিজের জন্য বিপদ চাইতে হবে। দরকার সেই ছোট ছোট কাজের, আরামের বছরে যেগুলো একপাশে সরে যায়: নির্দিষ্ট একটা নিয়ামতের নাম ধরে শোকর, আর দেরি না করে নামাজ, শোকের বাড়িতে গিয়ে এক ঘণ্টা বসা, প্রমাণগুলো নিয়ে ভাবতে ভাবতে কুরআনের একটা পাতা পড়া। আয়ু হয়তো আরও লম্বা হবে। কিসের মধ্যে লম্বা হবে, সেটা ঠিক হয়ে যাচ্ছে এখনই, এই শান্ত দিনগুলোতে।"
+          }
+        ]
+      }
+    ]
+  },
   "21:45": {
     "sections": [
       {

@@ -67467,6 +67467,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do good to people without waiting for them to pay it back; what your Lord gives is better than anything they could offer, and He is the best of providers.",
     "lessonBn": "মানুষের ভালো করুন, তাদের কাছে প্রতিদানের অপেক্ষায় থাকবেন না। তারা যা দিতে পারে তার চেয়ে আপনার রবের দান উত্তম, আর তিনিই সেরা রিযিকদাতা।"
+  },
+  "21:44": {
+    "reflectionEn": "They had good years, and so did their fathers. Nothing broke, nobody stopped them, and life went on. So they read the quiet as an answer: if we were wrong, surely something would have happened by now. The verse says those years were given to them, and by the very One they were ignoring. Then it asks them to look around, at a land being reduced from its edges while they felt safe in the middle. It ends on a question: are they the ones who will overcome? This is no way to judge another person's long life or comfort. It is a question about mine. What have my quiet years taught me: to give thanks, or to forget?",
+    "reflectionBn": "তাদের বছরগুলো সুখে কেটেছে, তাদের বাপ-দাদাদেরও তাই। কিছু ভাঙেনি, কেউ থামায়নি, জীবন চলেছে নিজের মতো। এই নীরবতাকেই তারা জবাব ধরে নিল: আমরা ভুল হলে এতদিনে নিশ্চয় কিছু একটা হয়ে যেত। আয়াত বলছে, ওই বছরগুলো তো তাদের দেওয়া হয়েছিল, আর দিয়েছিলেন তিনিই, যাঁর কথা তারা কানে তুলছিল না। তারপর তাদের চারপাশে তাকাতে বলা হলো। কিনারা থেকে জমিন কমে আসছে, আর তারা মাঝখানে বসে নিজেদের নিরাপদ ভাবছে। শেষে একটা প্রশ্ন: জিতবে কি তবে এরাই? অন্যের লম্বা আয়ু বা আরাম মাপার জন্য এ আয়াত নয়। প্রশ্নটা আমার নিজের জীবন নিয়ে। আমার শান্ত বছরগুলো আমাকে কী শেখাল, শোকর করতে, নাকি ভুলে যেতে?",
+    "pointsEn": [
+      "Which comfort have I had for so long that I no longer think of it as given?",
+      "When things go well for months, do I pray with more thanks, or simply with less attention?",
+      "Have I ever taken an easy stretch as a sign that a habit of mine must be all right?",
+      "Whose death near me has already slipped from my mind, and what did it ask me to change?",
+      "If my life grows long, what do I want it to have grown long in?"
+    ],
+    "pointsBn": [
+      "কোন আরামটা এত দিন ধরে পাচ্ছি যে সেটা যে কারও দেওয়া, তা আর মনেই পড়ে না?",
+      "মাসের পর মাস সব ভালো চললে আমার নামাজে কি শোকর বাড়ে, নাকি শুধু মনোযোগটা কমে যায়?",
+      "দিন সহজে কাটছে দেখে আমি কি কখনো ধরে নিয়েছি যে আমার কোনো অভ্যাসে তাহলে দোষ নেই?",
+      "কাছের কার মৃত্যুর কথা এর মধ্যেই মন থেকে সরে গেছে? সে মৃত্যু আমাকে কী বদলাতে বলেছিল?",
+      "আমার আয়ু যদি লম্বা হয়, আমি চাই তা কিসের মধ্যে লম্বা হোক?"
+    ],
+    "lessonEn": "Long, easy years are a gift to give thanks for, not proof that all is well; let every year you are given bring you nearer to the One who gave it.",
+    "lessonBn": "আরামের লম্বা বছর শোকর করার মতো দান, সব ঠিক আছে তার প্রমাণ নয়। যে বছরই পান, তা যেন আপনাকে দাতার আরও কাছে নিয়ে যায়।"
   }
 };
 
