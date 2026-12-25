@@ -1467,6 +1467,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "47:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seated Close, Taking Nothing In",
+          "bn": "কাছে বসেও কিছু না নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa minhum man yastami'u ilayka: and among them are those who listen to you. After the two abodes of 47:15, the surah turns to people in the same room as the Prophet ﷺ. Who are the them? Al-Qurtubi reaches back over the passage: among these people who enjoy themselves and eat as livestock eat (47:12), and whose evil deed was made fair to them (47:14), there are some who listen to you. At-Tabari and al-Baghawi also begin from these disbelievers. Then all three say who the listener is: the hypocrite, whose place was inside the gathering and not outside it.",
+            "bn": "ওয়া মিনহুম মান ইয়াসতামি'উ ইলাইকা: আর তাদের মধ্যে এমন লোকও আছে, যারা আপনার কথা শোনে। ৪৭:১৫ আয়াতের দুই ঠিকানার পর সূরা ফিরে তাকায় নবী ﷺ-এর সঙ্গে একই মজলিসে বসা কিছু মানুষের দিকে। 'তাদের' বলতে কারা? কুরতুবী আগের আয়াতগুলোতে ফিরে যান। যারা ভোগে মেতে থাকে আর পশুর মতো খায় (৪৭:১২), যাদের মন্দ কাজ তাদের চোখে সুন্দর করে দেখানো হয়েছে (৪৭:১৪), তাদেরই ভেতরে আছে এমন লোক, যারা আপনার কথা শোনে। তাবারী আর বাগাভীও শুরু করেন এই কাফিরদের দিয়ে। তারপর তিনজনই বলে দেন শ্রোতাটি কে: মুনাফিক, যার জায়গা ছিল মজলিসের ভেতরে, বাইরে নয়।"
+          },
+          {
+            "en": "The others agree. At-Tabari carries it from Qatada and from Ibn Zayd: these are the hypocrites. Ibn Kathir, as-Sa'di and the Muyassar say the same. What sort of listening was it? At-Tabari says that such a man hears what the Prophet ﷺ says but neither retains nor understands it, because he makes light of the Book recited to him and is heedless of the faith he is called to. As-Sa'di puts the fault in the heart: they listened without acceptance or submission, while their hearts had turned away. 6:25 and 10:42 open with nearly the same words, about other listeners.",
+            "bn": "বাকিরাও একমত। তাবারী কাতাদা ও ইবন যায়দ থেকে কথাটা বর্ণনা করেন: এরা মুনাফিক। ইবন কাসীর, সা'দী ও মুয়াসসারও তা-ই বলেন। কেমন ছিল সেই শোনা? তাবারী বলেন, এমন লোক নবী ﷺ-এর কথা শোনে, কিন্তু মনে রাখে না, বোঝেও না। কারণ তার সামনে যে কিতাব তিলাওয়াত করা হয় তাকে সে হালকা করে দেখে, আর যে ঈমানের দিকে ডাকা হয় তা থেকে গাফিল থাকে। সা'দী দোষটা দেখান অন্তরে। তারা শুনত, কিন্তু মেনে নেওয়ার বা অনুগত হওয়ার জন্য নয়, তাদের অন্তর তখন মুখ ফিরিয়ে আছে। ৬:২৫ ও ১০:৪২ প্রায় একই শব্দে শুরু হয়, তবে সেখানে শ্রোতারা অন্য লোক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "With Him, Then Outside",
+          "bn": "তাঁর কাছে, তারপর বাইরে"
+        },
+        "p": [
+          {
+            "en": "Where did this happen? The verse gives only a movement: they listened to the Prophet ﷺ, and then they went out from him. Al-Qurtubi and the Muyassar both explain the going out as leaving his gathering. Al-Qurtubi and al-Baghawi also pass on accounts of where these men used to sit and listen, but neither gives a chain for them. They are mentioned here by their subject only, nothing is built on them, and no occasion of revelation is claimed. What the verse itself says is enough: the listening took place in front of him, and the question came only once they were outside.",
+            "bn": "ঘটনাটা কোথাকার? আয়াত দেয় শুধু একটা চলাচলের ছবি: তারা নবী ﷺ-এর কথা শুনল, তারপর তাঁর কাছ থেকে বেরিয়ে গেল। কুরতুবী ও মুয়াসসার, দুই তাফসীরেই এই বেরোনোর অর্থ তাঁর মজলিস ছেড়ে যাওয়া। এই লোকগুলো কোথায় বসে শুনত, তা নিয়ে কুরতুবী ও বাগাভী কিছু বর্ণনাও আনেন, তবে দুজনের কেউই সেগুলোর সনদ দেননি। তাই এখানে শুধু বিষয়টুকুর উল্লেখ থাকল। এর উপর কিছু দাঁড় করানো হয়নি, কোনো শানে নুযূলও দাবি করা হয়নি। আয়াতের নিজের কথাই যথেষ্ট: শোনাটা হয়েছিল তাঁর সামনে, আর প্রশ্নটা এল কেবল বাইরে আসার পর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question That Wants No Answer",
+          "bn": "যে প্রশ্ন জবাব চায় না"
+        },
+        "p": [
+          {
+            "en": "Madha qala anifan: what did he say just now? The commentators have the same words before them and hear different voices in them. Al-Qurtubi hears mockery, and puts the meaning into the speaker's own mouth: I paid no attention to what he said. The Muyassar also says that they asked by way of mockery, after listening in a careless and dismissive spirit. On this reading the question is not a request at all. It is a way of making what was said look small.",
+            "bn": "মাযা কালা আনিফান: এইমাত্র তিনি কী বললেন? তাফসীরকারদের সামনে একই শব্দ, কিন্তু তাতে তাঁরা শোনেন আলাদা আলাদা সুর। কুরতুবী শোনেন ঠাট্টা। অর্থটা তিনি বক্তার মুখেই বসিয়ে দেন: আমি তো তাঁর কথায় মনই দিইনি। মুয়াসসারও বলে, তারা প্রশ্নটা করেছিল বিদ্রূপ করে, আর তার আগের শোনাটাও ছিল হেলাফেলা আর তুচ্ছতাচ্ছিল্যের। এভাবে পড়লে এটা আদৌ জানতে চাওয়া নয়। যা বলা হলো, তাকে ছোট করে দেখানোর এক কায়দা।"
+          },
+          {
+            "en": "Ibn Kathir does not mention mockery. He speaks of dullness and little understanding: they did not grasp what was said, and they did not care about it. As-Sa'di takes the question as a real one, about words for which they had no desire, and he calls this the utmost blame. Had they been eager for good, he says, they would have lent it their ears, their hearts would have retained it, and their limbs would have yielded to it. Their state was the reverse. In that sentence a word has three places to reach: the ear, the heart and the limbs.",
+            "bn": "ইবন কাসীর ঠাট্টার কথা বলেন না। তিনি বলেন ভোঁতা বুদ্ধি আর কম বোঝার কথা। যা বলা হচ্ছিল তা তারা বুঝত না, তা নিয়ে তাদের মাথাব্যথাও ছিল না। সা'দী প্রশ্নটাকে সত্যিকারের প্রশ্নই ধরেন, তবে এমন কথা নিয়ে, যার প্রতি তাদের কোনো আগ্রহ ছিল না। আর একেই তিনি বলেন চূড়ান্ত নিন্দা। তাঁর কথায়, কল্যাণের প্রতি টান থাকলে তারা কান পেতে দিত, অন্তর তা ধরে রাখত, অঙ্গপ্রত্যঙ্গ তা মেনে চলত। তাদের অবস্থা ছিল ঠিক উল্টো। এই এক বাক্যে একটা কথার পৌঁছানোর জায়গা তিনটি: কান, অন্তর আর অঙ্গপ্রত্যঙ্গ।"
+          },
+          {
+            "en": "At-Tabari gives the question a third turn. He calls it i'lam, an announcement. By asking it they were letting the people of knowledge who had sat in the gathering with them know that they would not lend their ears to his words or his recitation. The sentence has the form of a question and the sense of a refusal. Mockery, indifference, refusal: the commentaries do not settle on one, and this article does not choose between them. None of the three describes a person who wanted the answer.",
+            "bn": "তাবারী প্রশ্নটাকে তৃতীয় একটা দিকে ঘোরান। তিনি একে বলেন ই'লাম, অর্থাৎ জানান দেওয়া। মজলিসে তাদের সঙ্গে যে জ্ঞানীরা বসেছিলেন, এ প্রশ্ন দিয়ে তারা তাঁদের জানিয়ে দিচ্ছিল: তাঁর কথায় বা তিলাওয়াতে আমরা কান দেব না। বাক্যের চেহারা প্রশ্নের, ভেতরটা অস্বীকারের। ঠাট্টা, উদাসীনতা, অস্বীকার: তাফসীরগুলো কোনো একটিতে এসে থামে না, এ প্রবন্ধও কোনোটি বেছে নেয় না। তবে তিনটির কোনোটিতেই এমন মানুষের ছবি নেই, যে সত্যিই জবাবটা চেয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Meadow No One Has Grazed",
+          "bn": "যে মাঠে কেউ পশু চরায়নি"
+        },
+        "p": [
+          {
+            "en": "The last word of the question says when: anifan. Ibn Kathir explains it as this very hour, al-Baghawi as now, as-Sa'di as a short while ago. Al-Qurtubi calls it the hour nearest to you and traces it to ista'nafta, said when you begin a thing. To the same origin he refers a meadow that is unuf, meaning that no one has grazed it, and a cup that is unuf, when nothing has yet been drunk from it. Al-Baghawi also ties the word to beginning, and both of them add that the anf of a thing is its first part.",
+            "bn": "প্রশ্নের শেষ শব্দটা বলে দেয় কখনকার কথা: আনিফান। ইবন কাসীরের ব্যাখ্যায় এই মুহূর্ত, বাগাভীর কাছে এখন, সা'দীর কাছে একটু আগে। কুরতুবী বলেন, আপনার সবচেয়ে কাছের সময়টা। শব্দটাকে তিনি নিয়ে যান ইসতা'নাফতা ক্রিয়ায়, কোনো কিছু নতুন করে শুরু করলে যা বলা হয়। একই উৎস থেকে তিনি আনেন উনুফ মাঠের কথা, অর্থাৎ যেখানে কেউ পশু চরায়নি, আর উনুফ পেয়ালার কথা, যা থেকে এখনো কিছু পান করা হয়নি। বাগাভীও শব্দটাকে শুরুর অর্থের সঙ্গে জোড়েন। আর দুজনেই যোগ করেন, কোনো জিনিসের আনফ মানে তার প্রথম অংশ।"
+          },
+          {
+            "en": "That origin makes the question sadder, though this is the article's own remark and not the commentators'. What they asked about had just been spoken, by the Messenger of Allah ﷺ himself. The word they chose for it carries the sense of something untouched, and so it had stayed with them: fresh speech lay open before them like a meadow, and they walked past it. Forgetting needs time. Here there had been no time, so the loss must have come earlier, while they were still sitting there.",
+            "bn": "এই উৎস প্রশ্নটাকে আরও করুণ করে তোলে। তবে কথাটা এ প্রবন্ধের নিজের, তাফসীরকারদের নয়। যে কথার খোঁজ তারা করছিল, তা এইমাত্র বলা হয়েছে, বলেছেন স্বয়ং আল্লাহর রাসূল ﷺ। যে শব্দ তারা বেছে নিল, তাতেই লেগে আছে অস্পর্শিত থাকার ভাব। তাদের বেলায় হলোও তা-ই। টাটকা কথাগুলো সামনে খোলা মাঠের মতো পড়ে ছিল, তারা পাশ কাটিয়ে চলে গেল। ভুলে যেতে সময় লাগে। এখানে তো সময়ই যায়নি। তাহলে হারানোটা ঘটেছে আরও আগে, তারা যখন সেখানেই বসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those They Turned to Ask",
+          "bn": "যাদের কাছে তারা জানতে চাইল"
+        },
+        "p": [
+          {
+            "en": "They put the question to alladhina utu al-'ilm, those who were given knowledge. Ibn Zayd, Ibn Kathir and al-Baghawi say these are the Companions. Others name one man. 'Ikrima says he was 'Abdullah ibn 'Abbas (RA), and at-Tabari carries Ibn 'Abbas's own words: \"I am one of them, and I was asked among those who were asked\" (our translation). Another report from Ibn 'Abbas names 'Abdullah ibn Mas'ud (RA), and so does 'Abdullah ibn Burayda. Al-Qasim ibn 'Abd ar-Rahman names Abu ad-Darda' (RA). Al-Qurtubi sets most of these side by side and settles on none.",
+            "bn": "প্রশ্নটা তারা করেছিল আল্লাযীনা ঊতুল ইলম, অর্থাৎ যাদের জ্ঞান দেওয়া হয়েছে তাদের। ইবন যায়দ, ইবন কাসীর ও বাগাভী বলেন, এঁরা সাহাবীগণ। কেউ কেউ একজনের নাম বলেন। ইকরিমার মতে তিনি আবদুল্লাহ ইবন আব্বাস (রাঃ)। তাবারী ইবন আব্বাসের নিজের কথাও বর্ণনা করেন: \"আমি তাদেরই একজন, যাদের জিজ্ঞেস করা হয়েছিল তাদের মধ্যে আমাকেও জিজ্ঞেস করা হয়েছিল\" (আমাদের অনুবাদ)। ইবন আব্বাস থেকে আরেক বর্ণনায় আছে আবদুল্লাহ ইবন মাসউদ (রাঃ)-এর নাম। আবদুল্লাহ ইবন বুরায়দাও তাঁর নামই বলেন। কাসিম ইবন আবদুর রহমান বলেন আবুদ দারদা (রাঃ)-এর নাম। কুরতুবী এর বেশির ভাগ পাশাপাশি রাখেন, কোনো একটিতে স্থির হন না।"
+          },
+          {
+            "en": "The names need not compete, since Ibn 'Abbas counts himself as one among several. What the verse itself gives is a description. These people were given knowledge, so what they had was a gift. At-Tabari explains it as knowledge of the Book of Allah, and says that they had been present in the same gathering. Two kinds of listener, then, got up from one sitting. Some had taken in so much that others came to them to ask. Some had taken in nothing, and did the asking.",
+            "bn": "নামগুলোর মধ্যে টানাটানির দরকার নেই, কারণ ইবন আব্বাস নিজেকে কয়েকজনের একজন হিসেবেই গোনেন। আয়াত নিজে দেয় একটা পরিচয়। এই মানুষগুলোকে জ্ঞান দেওয়া হয়েছিল, অর্থাৎ যা তাদের ছিল, তা ছিল দান। তাবারীর ব্যাখ্যায় এ হলো আল্লাহর কিতাবের জ্ঞান, আর তিনি বলেন, এঁরা সেই একই মজলিসে হাজির ছিলেন। তাহলে এক বৈঠক থেকে উঠল দুই ধরনের শ্রোতা। কেউ এতটা নিয়ে উঠল যে অন্যরা তার কাছে জানতে আসে। কেউ কিছুই নিল না, এসে শুধু প্রশ্ন করল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sealed Hearts, Followed Desires",
+          "bn": "অন্তরে মোহর, পেছনে খেয়ালখুশি"
+        },
+        "p": [
+          {
+            "en": "Then the verse turns from what they did to what they are: those are the ones whose hearts Allah has sealed and who followed their desires. At-Tabari explains the first half: people of this description are not guided to the truth with which Allah sent His Messenger ﷺ. On the second he says that they refused Allah's command and followed what their own selves called them to, and that what they hold to goes back to no truth and no proof. Ibn Kathir answers the two halves with two short phrases: no sound understanding, and no sound aim.",
+            "bn": "এরপর আয়াত তাদের কাজ ছেড়ে তাদের পরিচয়ে আসে: এরাই তারা, যাদের অন্তরে আল্লাহ মোহর মেরে দিয়েছেন, আর যারা নিজেদের খেয়ালখুশির পেছনে চলেছে। প্রথম অংশের ব্যাখ্যায় তাবারী বলেন, আল্লাহ যে সত্য দিয়ে তাঁর রাসূল ﷺ-কে পাঠিয়েছেন, এমন লোক তার দিশা পায় না। দ্বিতীয় অংশে তিনি বলেন, তারা আল্লাহর আদেশ ফিরিয়ে দিয়েছে, নিজেদের নফস যেদিকে ডেকেছে সেদিকেই গেছে। তারা যা আঁকড়ে আছে, তার পেছনে কোনো সত্যও নেই, প্রমাণও নেই। ইবন কাসীর দুই অংশের জবাব দেন ছোট দুটি কথায়: সঠিক বুঝও নেই, সঠিক উদ্দেশ্যও নেই।"
+          },
+          {
+            "en": "As-Sa'di joins the halves with a cause: the hearts were sealed, and the doors of good that lead to them were shut, because they followed desires that wanted nothing but falsehood. How the commentators explain a seal upon a heart is told at 2:7. At-Tabari notices something else. The closing words, and followed their desires, already stood at the end of 47:14, about the idolaters. Allah, he says, made the two alike in this, that each parted from His religion by following desire. One stood outside the gathering; the other sat inside it.",
+            "bn": "সা'দী দুই অংশকে কারণ দিয়ে জোড়েন। তাদের অন্তরে মোহর পড়েছে, সেখানে পৌঁছানোর কল্যাণের দরজাগুলো বন্ধ হয়েছে, কারণ তারা চলেছে এমন খেয়ালখুশির পেছনে, যা বাতিল ছাড়া কিছু চায় না। অন্তরের মোহরকে তাফসীরকারেরা কীভাবে বোঝেন, তা ২:৭ আয়াতের আলোচনায় আছে। তাবারী খেয়াল করেন আরেকটা জিনিস। খেয়ালখুশির অনুসরণের এই শেষ কথাটা ৪৭:১৪ আয়াতের শেষেও ছিল, মুশরিকদের বেলায়। তাঁর মতে আল্লাহ এখানে দুই দলকে সমান করে দেখিয়েছেন, দুজনেই তাঁর দ্বীন ছেড়েছে খেয়ালখুশির টানে। একজন দাঁড়িয়ে ছিল মজলিসের বাইরে, অন্যজন বসে ছিল ভেতরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Given More, Not Less",
+          "bn": "যাদের আরও দেওয়া হয়"
+        },
+        "p": [
+          {
+            "en": "The next verse sets the opposite listener beside this one. Those who are guided, says 47:17, He increases them in guidance and gives them their taqwa. The abridged English Ibn Kathir explains that when people seek guidance, Allah makes it easy for them, guides them to it, makes them firm on it and gives them more of it. From the same speech one listener goes home with nothing in his hands, though nothing was held back from him. Another goes home with more than he brought.",
+            "bn": "পরের আয়াত এই শ্রোতার পাশে বসায় তার উল্টো জনকে। ৪৭:১৭ বলে, যারা হিদায়াতের পথে চলে, আল্লাহ তাদের হিদায়াত বাড়িয়ে দেন আর তাদের তাকওয়া দান করেন। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীরে এর ব্যাখ্যা আছে। মানুষ হিদায়াত চাইলে আল্লাহ তা তার জন্য সহজ করে দেন, সেদিকে পথ দেখান, তাতে অটল রাখেন, আর আরও বাড়িয়ে দেন। একই কথা শুনে একজন ঘরে ফেরে খালি হাতে, অথচ তার কাছ থেকে কিছুই লুকানো হয়নি। আরেকজন ফেরে যা নিয়ে এসেছিল তার চেয়ে বেশি নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Label the Prophet Stopped",
+          "bn": "যে তকমা নবী ﷺ থামিয়ে দিলেন"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. One general hadith can guard its reader, though it is not about these listeners. In Sahih al-Bukhari (425), a Companion who fought at Badr tells how the Prophet ﷺ came and prayed in his house. People of the family gathered, one of them asked where a certain man was, and another called the absent man a hypocrite who did not love Allah and His Messenger. The Prophet ﷺ told the speaker not to say that, and pointed to what the man himself had professed: that none but Allah deserves worship, said for Allah's sake alone.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটি এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি। তবে একটি সাধারণ হাদীস এর পাঠককে সামলে রাখতে পারে, যদিও তা এই শ্রোতাদের নিয়ে নয়। সহীহ বুখারীতে (৪২৫) বদরে অংশ নেওয়া এক সাহাবী জানান, নবী ﷺ তাঁর ঘরে এসে নামাজ পড়েছিলেন। পরে ঘরের লোকজন জড়ো হলো। একজন জানতে চাইল, অমুক কোথায়? আরেকজন সেই অনুপস্থিত মানুষটিকে বলল মুনাফিক, যে আল্লাহ ও তাঁর রাসূলকে ভালোবাসে না। নবী ﷺ তাকে এমন কথা বলতে মানা করলেন। দেখিয়ে দিলেন মানুষটির নিজের স্বীকারোক্তি: সে লা ইলাহা ইল্লাল্লাহ বলেছে, আর তা বলেছে শুধু আল্লাহর সন্তুষ্টি চেয়ে।"
+          },
+          {
+            "en": "The speaker had his reasons: they had seen the man's goodwill going to the hypocrites. The Prophet ﷺ answered that Allah has forbidden the Fire to those who say these words for His sake. If people sitting with the Prophet ﷺ were stopped from giving an absent man this name because of what they had seen, nobody today has a better claim to give it. The hypocrisy in 47:16 lay in the heart, and it was Allah who told His Prophet ﷺ of it.",
+            "bn": "যে কথাটা বলেছিল, তার যুক্তিও ছিল: মানুষটির টান তারা মুনাফিকদের দিকেই দেখেছে। নবী ﷺ জবাবে বললেন, আল্লাহর সন্তুষ্টি চেয়ে যে এ কালিমা বলে, আল্লাহ তার উপর জাহান্নাম হারাম করে দিয়েছেন। নবী ﷺ-এর সামনে বসা মানুষদেরও যদি নিজের চোখে দেখা জিনিসের জোরে একজন অনুপস্থিত লোককে এ নাম দিতে মানা করা হয়, তাহলে আজ কারও সে নাম দেওয়ার দাবি এর চেয়ে জোরালো হতে পারে না। ৪৭:১৬ আয়াতের নিফাক ছিল অন্তরের ভেতরে, আর তার খবর নবী ﷺ-কে দিয়েছেন স্বয়ং আল্লাহ।"
+          },
+          {
+            "en": "So, plainly: the verse describes certain people around the Prophet ﷺ whose hearts Allah knew, and it licenses nothing against any living person, group or community. Nobody may be called a hypocrite for missing the point of a sermon or dozing through it. Nor is the verse about a student who asks the teacher to repeat, or a friend who says, I did not catch that, what did he say? The words may be the same. As-Sa'di found the blame in having no desire for good, and an honest question shows that desire.",
+            "bn": "তাই সোজা কথায়, আয়াতটি নবী ﷺ-এর আশপাশের এমন কিছু লোকের বর্ণনা, যাদের অন্তরের খবর আল্লাহ জানতেন। জীবিত কোনো মানুষ, দল বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। খুতবার মূল কথা ধরতে না পারলে বা শুনতে শুনতে ঝিমিয়ে পড়লে কাউকে মুনাফিক বলা চলে না। যে ছাত্র উস্তাদকে আবার বলতে অনুরোধ করে, আয়াতটি তাকে নিয়েও নয়। যে বন্ধু বলে, 'কথাটা ধরতে পারিনি, উনি কী বললেন?', তাকে নিয়েও নয়। শব্দ হয়তো একই। কিন্তু সা'দী দোষ দেখেছেন কল্যাণের প্রতি টান না থাকায়, আর আন্তরিক প্রশ্ন তো সেই টানেরই চিহ্ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which of the Three Hearers",
+          "bn": "তিন শ্রোতার মধ্যে আমি কে"
+        },
+        "p": [
+          {
+            "en": "Qatada, in at-Tabari, sets two men side by side: one who understood what came from Allah and benefited from what he heard, and one who did neither. Then he passes on a saying: \"People are three: a hearer who acts, a hearer who is heedless, and a hearer who abandons\" (our translation). He introduces it with it used to be said, so it is a wise saying handed down and not a hadith. All three in it are hearers. Having heard does not separate them; what they do with it afterwards does.",
+            "bn": "তাবারীর বর্ণনায় কাতাদা দুজন মানুষকে পাশাপাশি দাঁড় করান। একজন আল্লাহর কাছ থেকে আসা কথা বুঝেছে, যা শুনেছে তা থেকে ফায়দা নিয়েছে। অন্যজন বোঝেওনি, ফায়দাও পায়নি। তারপর তিনি একটি প্রবাদ শোনান: \"মানুষ তিন রকম: যে শোনে ও আমল করে, যে শোনে ও গাফিল থাকে, আর যে শোনে ও ছেড়ে দেয়\" (আমাদের অনুবাদ)। কথাটা তিনি আনেন 'বলা হতো' বলে। তাই এটা মুখে মুখে চলে আসা জ্ঞানের কথা, হাদীস নয়। এখানে তিনজনই শ্রোতা। শোনা তাদের আলাদা করে না, আলাদা করে শোনার পরে তারা কী করে, সেটা।"
+          },
+          {
+            "en": "It is a saying to use on oneself. After the next Friday sermon, or the next page of Qur'an, stop at the door and ask this verse's question honestly: what was said just now? Name one thing, and act on it before the day ends. If nothing has stayed, ask someone who listened better, and ask because you want to know. Then ask Allah, who increases the guided in guidance, for an ear that is lent, a heart that keeps and limbs that obey.",
+            "bn": "কথাটা নিজের উপর খাটানোর জন্য। পরের জুমার খুতবা শেষে, বা কুরআনের পরের পৃষ্ঠাটা পড়ে, দরজার কাছে একটু থামুন। এ আয়াতের প্রশ্নটাই নিজেকে করুন, তবে আন্তরিকভাবে: এইমাত্র কী বলা হলো? অন্তত একটা কথা মনে করুন, দিন ফুরানোর আগেই তার উপর আমল করুন। কিছুই যদি মনে না থাকে, যে ভালো করে শুনেছে তাকে জিজ্ঞেস করুন, জানতে চান বলেই জিজ্ঞেস করুন। তারপর আল্লাহর কাছে চান, যিনি হিদায়াতপ্রাপ্তদের হিদায়াত বাড়িয়ে দেন: পেতে দেওয়া কান, ধরে রাখা অন্তর, আর মেনে চলা অঙ্গপ্রত্যঙ্গ।"
+          }
+        ]
+      }
+    ]
+  },
   "47:18": {
     "sections": [
       {

@@ -66207,6 +66207,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The chain is told as a warning, not to be pictured or pinned on anyone; keep your faith living, and urge others to feed the poor while your days are still open.",
     "lessonBn": "শিকলের কথা এসেছে সতর্ক করতে, ছবি আঁকতে বা কারও গায়ে সেঁটে দিতে নয়। ঈমানকে জীবন্ত রাখুন, আর দিন থাকতে মিসকীনকে খাওয়াতে অন্যদের উৎসাহ দিন।"
+  },
+  "47:16": {
+    "reflectionEn": "They sat in the Prophet's own gathering. They heard him with their own ears, close enough to catch every word. Then they walked out and asked those who had been given knowledge: what did he say just now? The words were still fresh, and nothing of them had stayed. Others left the same gathering carrying so much that people came to ask them. The difference was not the speaker or the seat. It was what each heart had come wanting. Allah alone knew those hearts, so this verse gives me nobody to point at, and it finds no fault with an honest question. It asks about me. When I walk out of the door after a reminder, what am I still holding?",
+    "reflectionBn": "তারা বসেছিল স্বয়ং নবী ﷺ-এর মজলিসে। নিজের কানে তাঁর কথা শুনেছে, এত কাছ থেকে যে একটা শব্দও এড়ানোর কথা নয়। তারপর বেরিয়ে এসে জ্ঞানপ্রাপ্তদের জিজ্ঞেস করল, এইমাত্র তিনি কী বললেন? কথাগুলো তখনো টাটকা, অথচ তাদের কাছে কিছুই রয়ে যায়নি। একই মজলিস থেকে অন্যরা এত কিছু নিয়ে উঠল যে লোকে তাদের কাছে জানতে আসে। তফাতটা বক্তার নয়, বসার জায়গারও নয়। কে কী চেয়ে এসেছিল, তফাত সেখানে। সেই অন্তরগুলোর খবর জানতেন কেবল আল্লাহ। তাই এ আয়াত আমাকে আঙুল তোলার মতো কাউকে দেয় না, আর আন্তরিক প্রশ্নেরও দোষ ধরে না। প্রশ্নটা আমাকে নিয়ে। নসিহত শুনে দরজা পেরোনোর সময় আমার হাতে কী রয়ে যায়?",
+    "pointsEn": [
+      "What did the last reminder I heard actually say, and what have I done with it since?",
+      "When a talk comes close to a fault of mine, do I lean in, or does my attention find somewhere else to go?",
+      "Do I ask questions because I want the answer, or to show how little the answer matters to me?",
+      "Have I ever judged someone's faith by how they looked while listening, when only Allah knows their heart?",
+      "Whom do I know who listens well, and what could I learn from the way they carry a lesson home?"
+    ],
+    "pointsBn": [
+      "শেষ যে নসিহত শুনেছি, তাতে আসলে কী বলা হয়েছিল? তারপর থেকে সেটা নিয়ে আমি কী করেছি?",
+      "আলোচনা যখন আমার কোনো দোষের কাছাকাছি আসে, আমি কি আরও মন দিই, নাকি মন অন্য কোথাও পালানোর পথ খোঁজে?",
+      "আমি কি জবাব জানতে চাই বলে প্রশ্ন করি, নাকি জবাবটা আমার কাছে কত তুচ্ছ তা দেখাতে?",
+      "কাউকে শোনার সময় কেমন দেখাচ্ছিল, তা দিয়ে কি কখনো তার ঈমান মেপেছি, অথচ অন্তরের খবর জানেন শুধু আল্লাহ?",
+      "আমার চেনা কে সত্যিই মন দিয়ে শোনে? সে যেভাবে শিক্ষাটা ঘরে নিয়ে যায়, তা থেকে আমি কী শিখতে পারি?"
+    ],
+    "lessonEn": "Come to every reminder wanting to act on it, and carry at least one thing out of the door; good words that only pass the ear have not yet been received.",
+    "lessonBn": "আমল করার নিয়তে প্রতিটি নসিহত শুনুন, আর দরজা পেরোনোর আগে অন্তত একটা কথা সঙ্গে নিন। ভালো কথা শুধু কান ছুঁয়ে গেলে তা এখনো পাওয়া হয়নি।"
   }
 };
 
