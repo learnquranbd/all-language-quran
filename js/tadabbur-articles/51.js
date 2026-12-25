@@ -4339,6 +4339,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "51:58": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Two Denials, a Name",
+          "bn": "দুই 'না'-এর পরে এক নাম"
+        },
+        "p": [
+          {
+            "en": "Inna llaha huwa r-razzaqu dhu l-quwwati l-matin: indeed it is Allah who is the Provider, the Possessor of strength, the Firm. The verse has seven Arabic words, and it completes the one before it. There Allah said twice what He does not want from jinn and humankind: provision, and to be fed. That denial, with the different readings of whose food is meant, belongs to the reflection on 51:57. Here the sentence turns round. After two statements of what is not asked comes a single statement of who gives.",
+            "bn": "ইন্নাল্লাহা হুয়ার রাযযাকু যুল কুওয়াতিল মাতীন: নিশ্চয়ই আল্লাহই রিজিকদাতা, শক্তির অধিকারী, সুদৃঢ়। আরবিতে আয়াতটিতে সাতটি শব্দ, আর আগের আয়াতের কথা এখানে এসে পূর্ণ হয়। সেখানে আল্লাহ দুইবার জানিয়েছেন জিন ও মানুষের কাছে তিনি কী চান না: রিজিক চান না, তাঁকে খাওয়ানো হোক তা-ও চান না। সেই 'না', আর সেখানে কার খাবারের কথা হচ্ছে তা নিয়ে নানা ব্যাখ্যা, ৫১:৫৭ আয়াতের আলোচনায় আছে। এখানে কথা ঘুরে দাঁড়ায়। কী চাওয়া হয়নি তা দুইবার বলার পর এবার একটিমাত্র বাক্যে বলা হয়, দেন কে।"
+          },
+          {
+            "en": "The speaker is the same, but the way He speaks changes. In 51:57 the verbs are in the first person: I do not want. In 51:58 the sentence names Him, Allah, and then gives three descriptions in a row. The Muyassar brings out the force of the opening with one added word, wahdahu: Allah alone is the Provider of His creation. People do feed one another, and 76:8 praises those who do. What this verse keeps for Him alone is being the source. How a human giver differs from the divine Provider is set out in the reflection on 34:39.",
+            "bn": "বক্তা একই, বদলে যায় বলার ধরন। ৫১:৫৭ আয়াতে ক্রিয়াগুলো 'আমি' দিয়ে: আমি চাই না। ৫১:৫৮ আয়াতে আসে তাঁর নাম, আল্লাহ, তারপর পরপর তিনটি বর্ণনা। শুরুর জোরটা মুয়াসসার ধরিয়ে দেয় একটি শব্দ যোগ করে, ওয়াহদাহু: একমাত্র আল্লাহই তাঁর সৃষ্টির রিজিকদাতা। মানুষও তো মানুষকে খাওয়ায়, আর ৭৬:৮ আয়াত এমন মানুষের প্রশংসাই করে। কিন্তু রিজিকের উৎস হওয়াটা এ আয়াত রাখে শুধু তাঁর জন্য। মানুষের দেওয়া আর তাঁর দেওয়ার তফাত ৩৪:৩৯ আয়াতের আলোচনায় খুলে বলা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Food, Undertaken by Him",
+          "bn": "যাঁর জিম্মায় সবার খোরাক"
+        },
+        "p": [
+          {
+            "en": "What does ar-Razzaq mean? At-Tabari answers in two phrases: the Provider of His creation, and al-mutakaffilu bi-aqwatihim, the One who has taken their food upon Himself. The Muyassar gives both phrases in almost the same words. Al-Baghawi is briefer still: for all of His creation. None of the three limits the name to the believers, or even to people. Their word is khalq, creation. So the bird on its branch and the fish in deep water come under this name as much as the person reading the verse.",
+            "bn": "আর-রাযযাক মানে কী? তাবারী দুটি কথায় উত্তর দেন। তিনি তাঁর সৃষ্টির রিজিকদাতা, আর তিনি আল-মুতাকাফফিলু বি-আকওয়াতিহিম, অর্থাৎ তাদের খোরাকের ভার যিনি নিজে নিয়েছেন। মুয়াসসার প্রায় একই শব্দে দুটি কথাই বলে। বাগাভী আরও সংক্ষিপ্ত: তাঁর সমস্ত সৃষ্টির জন্য। এই তিনটি তাফসীরের কোনোটিই নামটিকে শুধু মুমিনদের মধ্যে, এমনকি শুধু মানুষের মধ্যেও আটকে রাখে না। তাদের শব্দটি হলো খালক, সৃষ্টি। তাই ডালের পাখি আর গভীর পানির মাছও এ নামের আওতায় পড়ে, ঠিক যেমন পড়েন এ আয়াতের পাঠক।"
+          },
+          {
+            "en": "As-Sa'di hears abundance in the name: kathir ar-rizq, plentiful in provision. Then he borrows the wording of 11:6. There is no creature on the earth or in the sky whose provision is not upon Allah, and He knows where it settles and where it is deposited. The sky is as-Sa'di's addition; 11:6 itself speaks of the earth. What it means that provision is upon Him, and why creatures still go hungry, is taken up in the reflection on that verse, where none of the commentators turns the words into a promise that no one will ever go short.",
+            "bn": "সা'দী নামটির ভেতরে প্রাচুর্য শোনেন: কাসীরুর রিযক, যিনি অঢেল রিজিক দেন। এরপর তিনি ১১:৬ আয়াতের ভাষা টেনে আনেন। জমিনে বা আসমানে এমন কোনো প্রাণী নেই যার রিজিক আল্লাহর জিম্মায় নয়, আর তিনি জানেন কোথায় তার থাকার জায়গা, কোথায় তার গচ্ছিত থাকার জায়গা। আসমানের কথাটি সা'দীর যোগ করা, ১১:৬ আয়াত নিজে বলে জমিনের কথা। রিজিক আল্লাহর জিম্মায় থাকার অর্থ কী, আর তবু প্রাণী না খেয়ে থাকে কেন, তা সেই আয়াতের আলোচনায় আছে। সেখানে কোনো তাফসীরকারই কথাটিকে এমন প্রতিশ্রুতি বানাননি যে কারও কখনো অভাব হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Strength Without Rival",
+          "bn": "যে শক্তির কোনো প্রতিদ্বন্দ্বী নেই"
+        },
+        "p": [
+          {
+            "en": "Dhu l-quwwa means possessor of strength, and the commentators set no limit to it. The Muyassar says la yuqharu wa-la yughalab, He is not overpowered and none can contend with Him, and all power and all strength are His. Al-Baghawi folds the last two descriptions into one gloss: He is the Strong, the Able, whose strength and power reach the utmost. As-Sa'di's opening words are close to the Muyassar's: to Him belong all strength and all power. The Qur'an says in 2:165 that strength belongs wholly to Allah, and that verse has its own reflection.",
+            "bn": "যুল কুওয়াহ মানে শক্তির অধিকারী, আর তাফসীরকারেরা এ শক্তির কোনো সীমা টানেন না। মুয়াসসার বলে, লা ইউকহারু ওয়ালা ইউগালাব: কেউ তাঁকে দমাতে পারে না, কেউ তাঁর সঙ্গে পাল্লা দিতে পারে না। সব ক্ষমতা আর সব শক্তি তাঁরই। বাগাভী শেষ দুটি বর্ণনাকে একটি ব্যাখ্যায় মেলান: তিনি শক্তিমান, ক্ষমতাবান, শক্তি ও সামর্থ্যে চূড়ান্ত। সা'দীর শুরুর কথাও মুয়াসসারের কাছাকাছি: সব শক্তি, সব ক্ষমতা তাঁর। ২:১৬৫ আয়াতেও আছে, সমস্ত শক্তি আল্লাহর। সে আয়াতের আলাদা আলোচনা আছে।"
+          },
+          {
+            "en": "As-Sa'di then shows that strength at work. By it Allah brought into being the great bodies, those below and those above. By it He directs what is outward and what is inward, and His will is carried out in every creature: what He wills comes to be, and what He does not will does not. No one who flees escapes Him, and no one passes outside His authority.",
+            "bn": "এরপর সা'দী দেখান সেই শক্তি কী করে। এ দিয়েই আল্লাহ অস্তিত্বে এনেছেন বিশাল সব সৃষ্টি, নিচের আর উপরের। এ দিয়েই তিনি প্রকাশ্য ও গোপন সবকিছু পরিচালনা করেন, আর সব সৃষ্টির মধ্যে তাঁর ইচ্ছাই কার্যকর হয়: তিনি যা চান তা হয়, যা চান না তা হয় না। পালিয়ে কেউ তাঁর নাগালের বাইরে যায় না, তাঁর কর্তৃত্ব থেকেও কেউ বেরোতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Matin: Rope and Backbone",
+          "bn": "মাতীন: দড়ি আর পিঠের পেশি"
+        },
+        "p": [
+          {
+            "en": "The last word of the verse is al-matin. At-Tabari relays with a chain the one-word gloss of Ibn 'Abbas (RA): ash-shadid, the intensely strong. At-Tabari takes the word as a description of Allah Himself. Al-Qurtubi likewise explains the closing words as intense and strong. He also passes on from al-Farra' how the word was used of things: something twisted firm and tight, so that people say habl matin, a strong rope.",
+            "bn": "আয়াতের শেষ শব্দ আল-মাতীন। তাবারী সনদসহ ইবন আব্বাস (রাঃ)-এর এক শব্দের ব্যাখ্যা আনেন: আশ-শাদীদ, প্রবল শক্তিধর। তাবারীর কাছে শব্দটি স্বয়ং আল্লাহর বর্ণনা। কুরতুবীও আয়াতের শেষ কথাগুলোর অর্থ করেন প্রবল ও শক্তিমান। জিনিসপত্রের বেলায় শব্দটি কীভাবে চলত, তা-ও তিনি ফাররার সূত্রে জানান। শক্ত করে পাকানো মজবুত জিনিসকে মাতীন বলে, যেমন লোকে বলে হাবলুন মাতীন, মজবুত দড়ি।"
+          },
+          {
+            "en": "On 7:183 al-Qurtubi turns from the rope to the body. The origin of matin, he says, is al-matn, the thick flesh beside the backbone. Set side by side, which is this page's own step, the two pictures hold something that the plain word strong can miss: a firmness that takes the load and does not slacken. They only show how the word lives in human speech. They are no likeness of Allah, for 42:11 says that nothing is like Him.",
+            "bn": "৭:১৮৩ আয়াতে কুরতুবী দড়ি থেকে যান শরীরের দিকে। তিনি বলেন, মাতীন শব্দের মূল আল-মাতন, মেরুদণ্ডের পাশের পুরু মাংস। ছবি দুটি পাশাপাশি রাখা এই লেখার নিজের কাজ। রাখলে এমন কিছু চোখে পড়ে যা শুধু 'শক্তিশালী' বললে ধরা পড়ে না: এমন দৃঢ়তা, যা ভার নেয় কিন্তু ঢিলে হয় না। তবে এসব ছবি শুধু দেখায় মানুষের মুখে শব্দটি কীভাবে চলে। এগুলো আল্লাহর কোনো উপমা নয়, কারণ ৪২:১১ আয়াত বলে, তাঁর মতো কিছুই নেই।"
+          },
+          {
+            "en": "The word stands in only two other places in the Qur'an, and the sentence is the same in both: inna kaydi matin, My plan is firm, in 7:183 and 68:45. Those verses speak of people who denied what Allah sent and were given time. At-Tabari glosses matin in both as strong and severe. So, and this is the page's own observation, the word comes twice in a warning and once, here, beside the name of the One who provides. Those warnings are about the people the verses describe, and give no one a verdict on anyone living.",
+            "bn": "কুরআনে শব্দটি আর মাত্র দুই জায়গায় আছে, আর দুটিতেই বাক্য একই: ইন্না কাইদী মাতীন, নিশ্চয়ই আমার কৌশল মজবুত, ৭:১৮৩ ও ৬৮:৪৫ আয়াতে। সেখানে কথা হচ্ছে তাদের নিয়ে, যারা আল্লাহর পাঠানো বাণী অস্বীকার করেছিল আর যাদের অবকাশ দেওয়া হয়েছিল। তাবারী দুই জায়গাতেই মাতীনের অর্থ করেন শক্তিশালী ও প্রবল। তাই শব্দটি দুবার এসেছে সতর্কবাণীতে, আর একবার, এখানে, রিজিকদাতার নামের পাশে। এ পর্যবেক্ষণ এই লেখার নিজের। ঐ সতর্কবাণী দুটি তাদের নিয়েই, যাদের কথা আয়াতে আছে। জীবিত কারও বিরুদ্ধে রায় দেওয়ার সুযোগ তা কাউকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Strength Stands Beside Bread",
+          "bn": "অন্নের পাশে শক্তির কথা কেন"
+        },
+        "p": [
+          {
+            "en": "Why should a verse about provision speak of strength? As-Sa'di gives the link in one clause. Min quwwatihi, part of His strength, is that He has delivered His provision to the whole world. Read this way, providing is an act of power as well as generosity. To bring food to every creature, wherever it lives, takes a reach that no one else has. So the second description explains the first.",
+            "bn": "রিজিকের আয়াতে শক্তির কথা আসে কেন? সা'দী যোগসূত্রটা ধরিয়ে দেন অল্প কথায়। মিন কুওয়াতিহি, তাঁর শক্তিরই একটি দিক হলো, তিনি তাঁর রিজিক পৌঁছে দিয়েছেন গোটা জগতের কাছে। এভাবে পড়লে রিজিক দেওয়া যেমন উদারতা, তেমনি ক্ষমতারও প্রকাশ। যে প্রাণী যেখানেই থাকুক, তার কাছে খাবার পৌঁছাতে এমন নাগাল লাগে যা আর কারও নেই। তাই দ্বিতীয় বর্ণনাটি প্রথমটিকেই খুলে দেখায়।"
+          },
+          {
+            "en": "Human giving makes this plain. A parent may long to feed a child and have nothing in the house. A friend may want to clear a friend's debt and have empty hands. The wish is there and the means are not. What Allah wills to give is never beyond His power. In 42:19 provision and strength stand together again: He provides for whom He wills, and He is the Strong, the Mighty. The examples of the parent and the friend are offered here only as illustration; the link between strength and provision is as-Sa'di's.",
+            "bn": "মানুষের দেওয়া-নেওয়া দেখলে কথাটা পরিষ্কার হয়। মা কিংবা বাবা সন্তানকে খাওয়াতে ব্যাকুল, অথচ ঘরে কিছু নেই। বন্ধু চায় বন্ধুর ঋণ শোধ করে দিতে, অথচ তার হাত খালি। ইচ্ছা আছে, সামর্থ্য নেই। আল্লাহ যা দিতে চান, তা কখনো তাঁর ক্ষমতার বাইরে থাকে না। ৪২:১৯ আয়াতেও রিজিক আর শক্তি পাশাপাশি: তিনি যাকে চান রিজিক দেন, আর তিনি শক্তিমান, পরাক্রমশালী। মা-বাবা আর বন্ধুর উদাহরণ এখানে শুধু বোঝানোর জন্য, শক্তির সঙ্গে রিজিকের যোগসূত্রটি সা'দীর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dust the Winds Carried Off",
+          "bn": "বাতাসে উড়ে যাওয়া ধুলোর খোঁজ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not stop at food. It is also part of Allah's power and strength, he writes, that He raises the dead after decay has torn them apart, the winds have swept their dust away, and birds and wild beasts have swallowed them, when they lie scattered through empty wastes and the depths of the seas. Not one of them escapes Him. He knows what the earth diminishes of them, as-Sa'di adds, echoing 50:4, which has its own reflection. Then he closes: glory be to the Strong, the Firm.",
+            "bn": "সা'দী খাবারের কথাতেই থামেন না। তিনি লেখেন, আল্লাহর ক্ষমতা ও শক্তির আরেকটি দিক হলো, তিনি মৃতদের আবার জীবিত করেন। ততদিনে পচন তাদের ছিন্নভিন্ন করেছে, বাতাস উড়িয়ে নিয়েছে তাদের মাটি, পাখি আর হিংস্র জন্তু তাদের গিলে ফেলেছে। তারা ছড়িয়ে আছে জনশূন্য প্রান্তরে আর সাগরের অতলে। তবু তাদের একজনও তাঁর হাতছাড়া হয় না। ৫০:৪ আয়াতের সুরে সা'দী যোগ করেন, মাটি তাদের যতটুকু কমিয়ে দেয় তা তিনি জানেন। সে আয়াতের আলাদা আলোচনা আছে। শেষে তিনি বলেন: পবিত্র সেই শক্তিমান, সুদৃঢ় সত্তা।"
+          },
+          {
+            "en": "The surah gives this picture a frame. It opens in 51:1 with an oath by the scattering winds, and what its opening oaths affirm, in 51:5 and 51:6, is that the promise is true and the requital will come. It ends in 51:60 with the Day that is promised. As-Sa'di does not draw this line himself, but his words sit well inside it: winds scatter, and Allah's strength gathers what they scattered. He whose provision finds every living creature does not lose the dead in their dust.",
+            "bn": "সূরাটি এই ছবিকে একটা কাঠামো দেয়। শুরুতে, ৫১:১ আয়াতে, আছে ধুলো ওড়ানো বাতাসের শপথ। শুরুর শপথগুলো যে কথার উপর জোর দেয় তা আছে ৫১:৫ ও ৫১:৬ আয়াতে: প্রতিশ্রুতি সত্য, আর প্রতিদান আসবেই। সূরা শেষ হয় ৫১:৬০ আয়াতে, সেই প্রতিশ্রুত দিনের কথায়। সা'দী নিজে এ যোগসূত্র টানেননি, তবে তাঁর কথা এখানে সুন্দর বসে যায়। বাতাস ছড়িয়ে দেয়, আর আল্লাহর শক্তি সেই ছড়ানো সবকিছু একত্র করে। যাঁর রিজিক প্রতিটি জীবিত প্রাণীকে খুঁজে নেয়, মাটিতে মিশে যাওয়া মৃতও তাঁর কাছে হারায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Bukhari's Chapter on This Verse",
+          "bn": "বুখারীর অধ্যায়ে এই আয়াত"
+        },
+        "p": [
+          {
+            "en": "In the Book of Tawhid of his Sahih, al-Bukhari made this verse the title of a chapter and placed a single hadith under it: number 7378, from Abu Musa al-Ash'ari (RA). Its gist is that no one is more patient than Allah over hurtful words. People ascribe children to Him, and still He keeps them well and provides for them. The wording is given in the reflection on 10:68. Al-Bukhari leaves the placing without comment; what follows is this page's own reading. His provision reaches even those who speak wrongly of Him, so neither a full plate nor an empty one measures how a person stands with Him.",
+            "bn": "বুখারী তাঁর সহীহের তাওহীদ পর্বে এ আয়াতকেই একটি অধ্যায়ের শিরোনাম করেছেন, আর তার নিচে রেখেছেন একটিমাত্র হাদীস: ৭৩৭৮ নম্বর, আবু মূসা আশআরী (রাঃ)-এর বর্ণনা। এর মর্ম হলো, কষ্ট দেওয়া কথা শুনে আল্লাহর চেয়ে বেশি সবর আর কেউ করে না। মানুষ বলে তাঁর সন্তান আছে, তারপরও তিনি তাদের সুস্থ রাখেন, রিজিক দেন। হাদীসের ভাষ্য আছে ১০:৬৮ আয়াতের আলোচনায়। কেন এখানে রাখা, বুখারী তা বলেননি। এরপরের কথাটা এই লেখার নিজের। যারা তাঁর সম্পর্কে অন্যায় কথা বলে, তাঁর রিজিক তাদের কাছেও পৌঁছায়। তাই থালা ভরা হোক বা খালি, তা দিয়ে আল্লাহর কাছে কারও অবস্থান মাপা যায় না।"
+          },
+          {
+            "en": "Ibn Kathir opens his comment on 51:57 and 51:58 with a report from Ibn Mas'ud (RA) that the Prophet ﷺ taught him to recite this verse. At-Tirmidhi (2940) grades it hasan sahih; Abu Dawud (3993) records it too, with no grading beside it. Only its topic is mentioned here, and nothing in this reflection is built on it. The other reports Ibn Kathir brings in the same place are described in the reflection on 51:57.",
+            "bn": "৫১:৫৭ ও ৫১:৫৮ আয়াতের আলোচনা ইবন কাসীর শুরু করেন ইবন মাসউদ (রাঃ)-এর একটি বর্ণনা দিয়ে: নবী ﷺ তাঁকে এ আয়াত পড়িয়েছিলেন। তিরমিযী (২৯৪০) একে হাসান সহীহ বলেছেন। আবু দাউদও (৩৯৯৩) এটি এনেছেন, সেখানে মান নিয়ে কোনো মন্তব্য নেই। এখানে শুধু তার বিষয়টুকু উল্লেখ করা হলো, এ আলোচনার কোনো কথা তার উপর দাঁড় করানো হয়নি। একই জায়গায় ইবন কাসীরের আনা অন্য বর্ণনাগুলোর কথা আছে ৫১:৫৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Whoever Is Short Today",
+          "bn": "আজ যার ঘরে টান"
+        },
+        "p": [
+          {
+            "en": "Someone may come to this verse with an empty kitchen, or with a debt that keeps them awake. None of the commentaries read here, in explaining this verse, takes anyone's need as a sign that their faith has failed. The Prophet ﷺ himself used to seek refuge with Allah from the burden of debt; al-Bukhari's report of it is in the reflection on 3:180, and it is general, not tied to this verse. Being in need is no verdict on anyone. What the verse tells the one in need is whom they are asking: One whose strength nothing can hold back.",
+            "bn": "এ আয়াতের কাছে কেউ আসতে পারেন খালি রান্নাঘর নিয়ে, কিংবা এমন ঋণ নিয়ে যা রাতে ঘুমাতে দেয় না। এখানে পড়া কোনো তাফসীরই এ আয়াতের ব্যাখ্যায় কারও অভাবকে ঈমানের ঘাটতির চিহ্ন বলে ধরেনি। নবী ﷺ নিজেও ঋণের বোঝা থেকে আল্লাহর কাছে আশ্রয় চাইতেন। বুখারীর সেই বর্ণনা আছে ৩:১৮০ আয়াতের আলোচনায়। সেটি সাধারণ বর্ণনা, এ আয়াতের সঙ্গে যুক্ত নয়। অভাবে পড়া কারও বিরুদ্ধে কোনো রায় নয়। অভাবী মানুষকে আয়াতটি জানায়, তিনি কার কাছে চাইছেন: এমন একজনের কাছে, যাঁর শক্তিকে কিছুই ঠেকাতে পারে না।"
+          },
+          {
+            "en": "Nor does the verse tell anyone to stop working, or to leave the hungry to Allah and walk on. In 36:47 people turn a true belief into a refusal: shall we feed someone whom Allah, had He willed, would have fed? Al-Qurtubi's answer there is that the sentence was true and the argument drawn from it false. This same surah says in 51:19 that in the wealth of the people of taqwa there is a right for whoever asks and whoever is deprived. Whoever gives is passing on what first reached him from the Provider.",
+            "bn": "আয়াতটি কাউকে কাজ ছেড়ে দিতে বলে না। ক্ষুধার্তকে আল্লাহর উপর ছেড়ে দিয়ে পাশ কাটিয়ে যেতেও বলে না। ৩৬:৪৭ আয়াতে কিছু লোক সত্য বিশ্বাসকেই না দেওয়ার অজুহাত বানায়: আল্লাহ চাইলে যাকে খাওয়াতেন, আমরা কি তাকে খাওয়াব? সেখানে কুরতুবীর জবাব, কথাটা সত্য, কিন্তু তা থেকে টানা যুক্তিটা মিথ্যা। এই সূরাই ৫১:১৯ আয়াতে জানায়, মুত্তাকীদের সম্পদে হক আছে যে চায় তার, আর যে বঞ্চিত তারও। যে দেয়, সে তো রিজিকদাতার কাছ থেকে আগে নিজে যা পেয়েছে, সেটাই এগিয়ে দেয়।"
+          },
+          {
+            "en": "Whoever is struggling can call on this very name. On 7:180 as-Sa'di says that each request calls on the name that suits it, and one of his examples is: provide for me, O Razzaq. A person can pray that and then look for work, accept help, or ask a creditor for more time. In 2:280 the Qur'an itself tells the creditor to wait until things are easier for a debtor in hardship. None of this is a lack of trust. Whatever hands the help comes through, the One who was asked is ar-Razzaq, firm in strength.",
+            "bn": "যার টানাটানি চলছে, সে এই নাম ধরেই ডাকতে পারে। ৭:১৮০ আয়াতে সা'দী বলেন, প্রতিটি চাওয়ায় মানানসই নামটি ধরে ডাকতে হয়, আর তাঁর একটি উদাহরণ: আমাকে রিজিক দিন, হে রাযযাক। এ দোয়া করে মানুষ কাজ খুঁজতে পারে, সাহায্য নিতে পারে, পাওনাদারের কাছে সময়ও চাইতে পারে। দেনাদার কষ্টে থাকলে অবস্থা সহজ হওয়া পর্যন্ত অপেক্ষা করতে কুরআন নিজেই পাওনাদারকে বলেছে, ২:২৮০ আয়াতে। এর কোনোটিই ভরসার কমতি নয়। সাহায্য যার হাত ধরেই আসুক, যাঁর কাছে চাওয়া হয়েছিল তিনি আর-রাযযাক, সুদৃঢ় শক্তির অধিকারী।"
+          }
+        ]
+      }
+    ]
+  },
   "51:59": {
     "sections": [
       {

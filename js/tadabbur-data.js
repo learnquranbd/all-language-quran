@@ -67705,6 +67705,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take even your heaviest grief over people to your Lord, keep others' good in view, and leave how any living person will end to Him alone.",
     "lessonBn": "মানুষকে নিয়ে সবচেয়ে ভারী কষ্টটাও রবের কাছে নিয়ে যান, অন্যদের ভালোর কথা মাথায় রাখুন, আর জীবিত কারও শেষ পরিণতি কী হবে তা কেবল তাঁর হাতেই ছেড়ে দিন।"
+  },
+  "51:58": {
+    "reflectionEn": "Some nights the sums will not come right: the rent, the debt, the children's food, and money that will not stretch. This verse does not scold anyone for that worry, and it does not name a date when it will lift. It says who the Provider is, and then it says something I might not expect beside food: He is strong, and His strength is firm. People who love me may want to help and have nothing to give. Nothing He wills to give is beyond Him. So I can ask Him plainly, look for work, and accept help without shame. And when my own plate is full, I can remember that it was given to me first, and that someone nearby may be waiting for a share.",
+    "reflectionBn": "কোনো কোনো রাতে হিসাব কিছুতেই মেলে না। বাড়িভাড়া, ঋণ, বাচ্চাদের খাবার, আর টাকায় টান। এ দুশ্চিন্তার জন্য আয়াতটি কাউকে বকে না, কবে তা কাটবে সে তারিখও বলে না। বলে রিজিকদাতা কে। তারপর খাবারের পাশে এমন একটা কথা বলে, যা হয়তো আশা করিনি: তিনি শক্তিমান, আর তাঁর শক্তি অটল। যারা আমাকে ভালোবাসে, তারা হয়তো সাহায্য করতে চায়, কিন্তু দেওয়ার মতো কিছু নেই। আর আল্লাহ যা দিতে চান, তা তাঁর সাধ্যের বাইরে নয়। তাই তাঁর কাছে সোজাসুজি চাইতে পারি, কাজ খুঁজতে পারি, লজ্জা না পেয়ে সাহায্যও নিতে পারি। আর নিজের থালা যখন ভরা, তখন মনে রাখতে পারি, এ আমাকে দেওয়া হয়েছে, আর কাছেই হয়তো কেউ একটু ভাগের অপেক্ষায় আছে।",
+    "pointsEn": [
+      "When money is short, do I tell Allah about it as plainly as I would tell a close friend?",
+      "Which worry about provision am I carrying as though everything hung on my own strength?",
+      "Have I ever read my comfort, or someone else's hunger, as a sign of how Allah sees us?",
+      "Who near me is short of food or weighed down by debt, and what could reach them through my hands this week?",
+      "If someone owes me and is struggling, can I give them more time without making them feel small?"
+    ],
+    "pointsBn": [
+      "টাকায় টান পড়লে আমি কি আল্লাহকে ততটাই খোলাখুলি বলি, যতটা কাছের বন্ধুকে বলতাম?",
+      "রিজিকের কোন চিন্তাটা আমি এমনভাবে বয়ে বেড়াচ্ছি, যেন সবকিছু আমার একার শক্তির উপর ঝুলে আছে?",
+      "নিজের সচ্ছলতা কিংবা অন্যের ক্ষুধা দেখে আমি কি কখনো ধরে নিয়েছি, আল্লাহ আমাদের কোন চোখে দেখেন?",
+      "আমার আশপাশে কার ঘরে খাবারের টান, কে ঋণের ভারে নুয়ে আছে? এ সপ্তাহে আমার হাত দিয়ে তার কাছে কী পৌঁছাতে পারে?",
+      "আমার কাছে যার দেনা আছে সে যদি কষ্টে থাকে, তাকে ছোট না করে আমি কি আরেকটু সময় দিতে পারি?"
+    ],
+    "lessonEn": "Ask the One whose strength never fails for what you need, keep working, accept help without shame, and share what reaches you with whoever is hungry or in debt.",
+    "lessonBn": "যাঁর শক্তি কখনো ফুরায় না, প্রয়োজনের কথা তাঁর কাছেই বলুন। কাজ চালিয়ে যান, সাহায্য নিতে লজ্জা পাবেন না, আর যা হাতে আসে তা থেকে ক্ষুধার্ত ও ঋণগ্রস্তকে ভাগ দিন।"
   }
 };
 
