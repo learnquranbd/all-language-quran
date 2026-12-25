@@ -6383,6 +6383,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:80": {
+    "sections": [
+      {
+        "h": {
+          "en": "Wretched Is What, Four Times",
+          "bn": "চারবারের 'কতই না নিকৃষ্ট'"
+        },
+        "p": [
+          {
+            "en": "Tara kathiran minhum yatawallawna alladhina kafaru: you see many of them becoming allies of those who disbelieved. The passage had been looking back. 5:78 spoke of a curse pronounced long before, and 5:79 of people who used not to stop each other from wrong. Now the opening word is tara, you see, and the scene is in front of the listener. At-Tabari takes it as spoken to Muhammad ﷺ, and the Muyassar writes: you see, O Messenger. A silence told in the past tense is followed by an alliance going on in plain sight.",
+            "bn": "আয়াত শুরু হয় 'তুমি দেখবে' দিয়ে। কাকে? কাসীরাম মিনহুম, তাদের অনেককে, যারা কাফিরদের মিত্র বানাচ্ছে। এতক্ষণ কথা চলছিল পেছনের। ৫:৭৮ বলেছে বহু আগে উচ্চারিত এক অভিশাপের কথা। ৫:৭৯ বলেছে এমন লোকদের কথা, যারা একে অন্যকে মন্দ কাজ থেকে ফেরাত না। এবার দৃশ্যটা শ্রোতার চোখের সামনে। তাবারী বলেন, কথাটা মুহাম্মাদ ﷺ-কে বলা হচ্ছে। মুয়াসসারও সম্বোধন করে 'হে রাসূল' বলে। অতীতের এক নীরবতার কথা শেষ হতেই এসে গেল চোখের সামনে চলতে থাকা এক মিত্রতা।"
+          },
+          {
+            "en": "Then comes the verdict, la-bi'sa ma: how wretched is what. This surah says it four times. In 5:62, 5:63 and 5:79 it closes the verse, and what it blames is something people kept doing: kanu ya'malun, kanu yasna'un, kanu yaf'alun. In 5:80 it stands in the middle, and what it blames is no longer a habit behind them but something gone in front of them, what their souls have sent ahead. At-Tabari hears an oath in the phrase, as though it said: I swear, wretched indeed is that thing.",
+            "bn": "তারপর রায়: লা-বি'সা মা, কতই না নিকৃষ্ট সেই জিনিস। এই সূরায় কথাটা এসেছে চারটি জায়গায়। ৫:৬২, ৫:৬৩ ও ৫:৭৯ আয়াতে তা বসেছে একেবারে শেষে, আর নিন্দা করেছে মানুষের চালিয়ে যাওয়া কাজের: কানূ ইয়া'মালূন, কানূ ইয়াসনাঊন, কানূ ইয়াফ'আলূন। ৫:৮০ আয়াতে কথাটা মাঝখানে। এখানে নিন্দা পেছনের কোনো অভ্যাসের নয়, সামনে চলে যাওয়া কিছুর, তাদের নফস আগেভাগে যা পাঠিয়েছে তার। তাবারী এ কথায় কসম শোনেন, যেন বলা হচ্ছে: আমি কসম করছি, জিনিসটা সত্যিই নিকৃষ্ট।"
+          },
+          {
+            "en": "The passage can be heard as one piece in a narration too. Abu Dawud (4336), with no grading from him on the page read here, relates from Abdullah ibn Mas'ud (RA) that the Prophet ﷺ recited from the curse in 5:78 as far as the word fasiqun, which ends 5:81, so our verse lies inside that recitation. The article on 5:78 and 5:79 tells what he said around it. The commentaries read here attach no sound hadith to 5:80 on its own, and this page adds none.",
+            "bn": "একটি বর্ণনাতেও এই অংশটুকু একসঙ্গে শোনা যায়। আবূ দাঊদ (৪৩৩৬) আবদুল্লাহ ইবনু মাসঊদ (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ ৫:৭৮ আয়াতের অভিশাপের কথা থেকে 'ফাসিকূন' শব্দ পর্যন্ত তিলাওয়াত করেছিলেন। শব্দটি দিয়ে ৫:৮১ শেষ হয়, তাই আমাদের আয়াতও সেই তিলাওয়াতের ভেতরে। এখানে পড়া পাতায় তিনি হাদিসটির মান নিয়ে কিছু বলেননি। তার আগে-পরে নবী ﷺ কী বলেছিলেন, তা আছে ৫:৭৮ ও ৫:৭৯ আয়াতের আলোচনায়। শুধু ৫:৮০ আয়াতের সঙ্গে কোনো সহীহ হাদিস এখানে পড়া তাফসীরগুলো যুক্ত করেনি, এ পাতাও করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Accounts of the Many",
+          "bn": "'অনেকে' কারা, দুই মত"
+        },
+        "p": [
+          {
+            "en": "Who are the many? At-Tabari answers in his own voice: many of the Children of Israel, who allied themselves with the idolaters, the worshippers of idols. The Muyassar says: many of these Jews. Al-Qurtubi says the same, then adds, under the words it is said, a narrower identification: Ka'b ibn al-Ashraf and his companions. Al-Baghawi reports that view too, also as something said, and ties it to a particular event, their going out to the idolaters of Makkah. The article on 4:49 to 4:52 follows the reports of that visit.",
+            "bn": "এই 'অনেকে' কারা? তাবারী নিজের কথায় বলেন, বনী ইসরাঈলের অনেকে, যারা মূর্তিপূজারী মুশরিকদের মিত্র বানিয়েছিল। মুয়াসসার বলে, এই ইয়াহূদিদের অনেকে। কুরতুবীও তা-ই বলেন। এরপর 'বলা হয়' কথাটি দিয়ে আরও নির্দিষ্ট এক পরিচয় দেন: কা'ব ইবনুল আশরাফ ও তার সঙ্গীরা। বাগাভীও মতটি আনেন 'বলা হয়' বলেই, আর একে জুড়ে দেন নির্দিষ্ট এক ঘটনার সঙ্গে, মক্কার মুশরিকদের কাছে তাদের যাওয়া। সেই যাত্রার বর্ণনাগুলো আছে ৪:৪৯ থেকে ৪:৫২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Mujahid gives a different answer: the hypocrites. Ibn Kathir opens with it, al-Qurtubi sets it beside the first, and at-Tabari relates it with his chain on the next verse, after giving his own reading. Al-Baghawi reports it from Ibn 'Abbas (RA) and al-Hasan as well, and in his wording the alliance points the other way: it is the hypocrites who take the Jews as allies. So the commentaries differ over who is allying, and with whom. None of them argues the other view down, and this page does not choose between them.",
+            "bn": "মুজাহিদের জবাব আলাদা: এরা মুনাফিক। ইবন কাসীর এ কথা দিয়েই শুরু করেন। কুরতুবী একে প্রথম মতের পাশে রাখেন। তাবারী পরের আয়াতে নিজের ব্যাখ্যা দেওয়ার পর সনদসহ এটি বর্ণনা করেন। বাগাভী একই কথা ইবন আব্বাস (রাঃ) ও হাসান থেকেও আনেন। তাঁর ভাষায় মিত্রতার মুখটা উল্টো দিকে: মুনাফিকরাই ইয়াহূদিদের মিত্র বানাচ্ছে। তাহলে কে মিত্রতা করছে আর কার সঙ্গে, এ নিয়ে মুফাসসিরদের কথা এক নয়। কেউ অন্য মতটি খণ্ডন করেননি। এ পাতাও কোনো একটিকে বেছে নিচ্ছে না।"
+          },
+          {
+            "en": "What the verse itself says is kathiran minhum, many of them, and 5:81 repeats the two words before it ends. 5:62 had opened the same way: you see many of them. Many is not all, and the Qur'an says as much elsewhere of the People of the Scripture: \"They are not [all] the same\" (3:113). Both readings also keep the scene in the days of the Prophet ﷺ, and in both what the verse condemns is a deed, not a line of descent.",
+            "bn": "আয়াতের নিজের শব্দ কাসীরাম মিনহুম, তাদের অনেকে। ৫:৮১ শেষ হওয়ার আগে শব্দ দুটি আবার আসে। ৫:৬২ আয়াতও এভাবেই শুরু হয়েছিল: তুমি তাদের অনেককে দেখবে। অনেকে মানে সবাই নয়। আহলে কিতাব সম্পর্কে কুরআন অন্য জায়গায় সরাসরিই বলেছে: \"তারা সবাই সমান নয়\" (৩:১১৩)। দুই মতেই দৃশ্যটা নবী ﷺ-এর সময়ের। আর দুই মতেই আয়াত নিন্দা করছে একটা কাজের, কোনো বংশের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Even of Their Religion",
+          "bn": "তারা তো এদের দ্বীনেরও নয়"
+        },
+        "p": [
+          {
+            "en": "What did the alliance consist of? As-Sa'di uses three words: love, loyalty and help. At-Tabari sets two things side by side: they allied themselves with the idolaters, and they were hostile to the friends of Allah and to His messengers. On 5:81 he explains awliya' as companions and helpers taken in place of the believers. In the event al-Baghawi describes, it was more than a feeling, for the view he reports has them going out to the idolaters to raise an army against the Prophet ﷺ. On that account, a side had been taken in a war.",
+            "bn": "এই মিত্রতার ভেতরে কী ছিল? সা'দী তিনটি শব্দ বলেন: ভালোবাসা, আনুগত্য আর সাহায্য। তাবারী দুটি জিনিস পাশাপাশি রাখেন: তারা মুশরিকদের মিত্র বানাত, আর আল্লাহর বন্ধু ও তাঁর রাসূলদের সঙ্গে শত্রুতা করত। ৫:৮১ আয়াতে আওলিয়া শব্দের অর্থ তিনি করেন এমন সঙ্গী ও সাহায্যকারী, যাদের নেওয়া হয়েছে মু'মিনদের বাদ দিয়ে। বাগাভী যে ঘটনার কথা বলেন, সেখানে ব্যাপারটা মনের টানের চেয়ে বেশি কিছু। তাঁর আনা মত অনুযায়ী তারা মুশরিকদের কাছে গিয়েছিল নবী ﷺ-এর বিরুদ্ধে বাহিনী জড়ো করতে। সেই বিবরণ অনুযায়ী, যুদ্ধে পক্ষ নেওয়া হয়ে গিয়েছিল।"
+          },
+          {
+            "en": "Al-Qurtubi adds a short remark about the two parties: wa-laysu 'ala dinihim, and they are not on their religion. Shared belief, then, does not explain the tie. What at-Tabari puts beside it may come closer, since both sides had set themselves against the same Messenger; that is this page's inference, not his statement. Ibn Kathir looks at what was given up in the exchange. He names two things together, their loyalty to the disbelievers and their abandoning of loyalty to the believers, and on 5:81 he adds that the first was done inwardly, out of sight.",
+            "bn": "দুই পক্ষ সম্পর্কে কুরতুবী ছোট্ট একটা কথা জুড়ে দেন: ওয়া লাইসূ 'আলা দীনিহিম, অথচ তারা এদের দ্বীনের লোক নয়। তাহলে এক বিশ্বাস দিয়ে এই টানের ব্যাখ্যা হয় না। তাবারী পাশে যে কথাটা রেখেছেন, তা হয়তো কারণটার কাছাকাছি যায়, কারণ দুই পক্ষই একই রাসূলের বিরুদ্ধে দাঁড়িয়েছিল। তবে এটুকু এ পাতার অনুমান, তাঁর বক্তব্য নয়। এই লেনদেনে কী ছাড়তে হলো, ইবন কাসীর সেদিকে তাকান। তিনি দুটি জিনিস একসঙ্গে বলেন: কাফিরদের প্রতি আনুগত্য, আর মু'মিনদের প্রতি আনুগত্য ছেড়ে দেওয়া। ৫:৮১ আয়াতে যোগ করেন, প্রথমটা চলত ভেতরে ভেতরে, আড়ালে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Self as the Sender",
+          "bn": "নফস যখন প্রেরক"
+        },
+        "p": [
+          {
+            "en": "Ma qaddamat lahum anfusuhum: what their souls have sent ahead for them. The doer in this clause is the soul. At-Tabari reads it as something their souls sent in front of them to the place they return to in the Hereafter, and al-Baghawi says: wretched is the work they sent ahead for their return. The Muyassar names the work, which is the alliance itself. On this reading a deed does not stay behind in the place where it was done. It goes on in front, and its owner will come to it.",
+            "bn": "মা কাদ্দামাত লাহুম আনফুসুহুম: তাদের নফস তাদের জন্য আগে যা পাঠিয়েছে। এই বাক্যে কাজটা করছে নফস। তাবারীর ব্যাখ্যায়, তাদের নফস তাদের আগেই কিছু পাঠিয়ে দিয়েছে আখিরাতের সেই ঠিকানায়, যেখানে তাদের ফিরতে হবে। বাগাভী বলেন, ফেরার দিনের জন্য যে আমল তারা আগে পাঠিয়েছে, তা বড়ই মন্দ। মুয়াসসার আমলটার নামও বলে দেয়: ওই মিত্রতাই। এভাবে পড়লে কাজ যেখানে করা হয়েছিল সেখানে পড়ে থাকে না। সামনে এগিয়ে যায়, আর যে করেছে সে একদিন তার কাছে গিয়ে পৌঁছায়।"
+          },
+          {
+            "en": "Al-Qurtubi's first gloss is different: sawwalat wa-zayyanat, their souls enticed them and made it look fair. The other meaning, how wretched is what they sent ahead for themselves and for their return, he gives second, as something that was said. The first looks at the moment before the deed, when the self argues for it. The second looks at the far end, when the deed is waiting. The article on 47:25 takes up the word sawwala where it is Satan who dresses the thing up. Here, in al-Qurtubi's gloss, the voice is the person's own.",
+            "bn": "কুরতুবীর প্রথম ব্যাখ্যা অন্য রকম: সাওওয়ালাত ওয়া যাইয়ানাত, তাদের নফস তাদের ফুসলিয়েছে আর জিনিসটাকে সুন্দর করে দেখিয়েছে। নিজেদের জন্য আর ফেরার দিনের জন্য তারা যা আগে পাঠিয়েছে তা কতই না মন্দ, এই অর্থটা তিনি দেন পরে, 'বলা হয়েছে' বলে। প্রথম ব্যাখ্যা তাকায় কাজের আগের মুহূর্তে, নফস যখন কাজটার পক্ষে যুক্তি দিচ্ছে। দ্বিতীয়টা তাকায় পথের শেষে, যেখানে কাজটা অপেক্ষায় আছে। ৪৭:২৫ আয়াতের আলোচনায় সাওওয়ালা শব্দটা এসেছে, সেখানে সাজিয়ে দেখায় শয়তান। এখানে কুরতুবীর ব্যাখ্যায় গলাটা নিজেরই।"
+          },
+          {
+            "en": "The same verb, with the soul as its doer, comes back in two other verses. 82:5 says that a soul will know what it has put forth and what it has kept back. 59:18 gives the believers the chance to know it sooner: \"let every soul look to what it has put forth for tomorrow\". Read beside them, 5:80 shows what it is to send something ahead without ever turning to look at it. The article on 59:18 and 59:19 is about that act of looking.",
+            "bn": "একই ক্রিয়া, আর তার কর্তাও নফস, এমন আয়াত আছে আরও দুটি। ৮২:৫ বলে, প্রত্যেকে জেনে যাবে সে আগে কী পাঠিয়েছিল আর পেছনে কী রেখে এসেছিল। ৫৯:১৮ মু'মিনদের সুযোগ দেয় ব্যাপারটা আগেই জেনে নেওয়ার: \"প্রত্যেকেই চিন্তা করে দেখুক, আগামীকালের জন্য সে কী (পুণ্য কাজ) অগ্রিম পাঠিয়েছে\"। এ দুটির পাশে রাখলে ৫:৮০ দেখায়, আগে কিছু পাঠিয়ে দিয়ে একবারও ফিরে না তাকানো কেমন। সেই তাকিয়ে দেখার কথাই আছে ৫৯:১৮ ও ৫৯:১৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Cargo Was Displeasure",
+          "bn": "যা পাঠাল, তা অসন্তোষ"
+        },
+        "p": [
+          {
+            "en": "What exactly was sent? The verse answers in its next words, an sakhita Allahu 'alayhim: that Allah is angry with them. At-Tabari says their souls sent ahead for them the anger of Allah, because of what they did, and he takes the clause as standing in for the word what, naming the thing itself. Al-Qurtubi allows that, and two other ways of parsing it: a sentence whose subject is left unsaid, or a reason, because Allah is angry with them. Ibn Kathir says that with these words Allah explained the thing He had blamed them for.",
+            "bn": "ঠিক কী পাঠানো হয়েছিল? আয়াত পরের কথাতেই জবাব দেয়, আন সাখিতাল্লাহু 'আলাইহিম: আল্লাহ তাদের উপর অসন্তুষ্ট হয়েছেন। তাবারী বলেন, তাদের কাজের কারণে তাদের নফস তাদের জন্য আগে পাঠিয়েছে আল্লাহর অসন্তোষ। তাঁর মতে কথাটা 'যা' শব্দের জায়গা নিয়েছে, অর্থাৎ জিনিসটা কী তা বলে দিচ্ছে। কুরতুবী এ ব্যাখ্যা মানেন, সঙ্গে আরও দুটি পথ দেখান: বাক্যের উদ্দেশ্যটা উহ্য আছে, অথবা কথাটা কারণ বোঝাচ্ছে, যেহেতু আল্লাহ তাদের উপর অসন্তুষ্ট। ইবন কাসীর বলেন, যে জিনিসের জন্য আল্লাহ তাদের নিন্দা করেছেন, এ কথায় তিনি সেটাই খুলে বলেছেন।"
+          },
+          {
+            "en": "The root of sakhita is found in four verses of the Qur'an. In 3:162 a man comes back bearing it; in 47:28 people follow what angers Allah; in 9:58 the anger is people's own, over their share of charity. Only here is it a verb whose doer is Allah. Ibn Kathir gives it a long reach: the alliance left hypocrisy in their hearts as its consequence, he says, and brought on them an anger lasting until the day they return. 9:77 uses very similar words of people who broke a pledge. The verse then ends on khalidun, which at-Tabari explains as a lasting stay in the punishment.",
+            "bn": "সাখিতা শব্দের মূল কুরআনে এসেছে চারটি আয়াতে। ৩:১৬২ আয়াতে একজন তা বয়ে নিয়ে ফেরে। ৪৭:২৮ আয়াতে মানুষ এমন কিছুর পেছনে চলে, যা আল্লাহকে অসন্তুষ্ট করে। ৯:৫৮ আয়াতে ক্ষোভটা মানুষের নিজের, সদাকার ভাগ নিয়ে। শুধু এখানেই এটি এমন ক্রিয়া, যার কর্তা আল্লাহ। ইবন কাসীর দেখান, এর জের কত দূর যায়: ওই মিত্রতা পরিণামে তাদের অন্তরে মুনাফিকি রেখে গেছে, আর তাদের উপর এনেছে এমন অসন্তোষ, যা ফেরার দিন পর্যন্ত থাকবে। ৯:৭৭ আয়াতে ওয়াদা ভাঙা লোকদের সম্পর্কে প্রায় এ রকম কথাই আছে। আয়াত শেষ হয় খালিদূন শব্দে। তাবারী এর অর্থ করেন, শাস্তির মধ্যে স্থায়ীভাবে থাকা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Goods That Will Not Sell",
+          "bn": "যে মাল বিকোয় না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di turns the clause into a scene from the market. What they sent ahead, he says, is al-bida'a al-kasida, goods that do not sell, and as-safqa al-khasira, the losing deal. He then says what it was: the anger of Allah, at whose anger everything is angry, and a lasting stay in a great punishment. The root of his word kasida occurs once in the Qur'an, in 9:24, among the things people may love more than Allah and His Messenger: a trade whose slump they fear. There too the subject is where love and loyalty go.",
+            "bn": "সা'দী কথাটাকে নিয়ে যান বাজারের মাঝখানে। তাঁর ভাষায়, তারা আগে যা পাঠিয়েছে তা আল-বিদা'আতুল কাসিদা, এমন পণ্য যা বিকোয় না, আর আস-সাফকাতুল খাসিরা, লোকসানের কারবার। জিনিসটা কী, তাও তিনি বলেন: আল্লাহর অসন্তোষ, যাঁর অসন্তোষে সবকিছু অসন্তুষ্ট হয়, আর মহাশাস্তির মধ্যে চিরকাল থাকা। তাঁর কাসিদা শব্দের মূল কুরআনে এসেছে একবারই, ৯:২৪ আয়াতে। মানুষ আল্লাহ ও তাঁর রাসূলের চেয়ে যা বেশি ভালোবেসে ফেলতে পারে, সেই তালিকায় আছে এমন ব্যবসা, যার মন্দার ভয় তাদের তাড়া করে। সেখানেও প্রশ্ন একই: ভালোবাসা আর আনুগত্য কোথায় যাচ্ছে।"
+          },
+          {
+            "en": "Then he counts the wrong in both directions. Their souls wronged them, he says, by sending ahead for them this ungenerous welcome. And they wronged their souls, because they made them lose the bliss that lasts. In his picture nobody profits, neither the self that sent nor the person it was sent for. 2:16 says something close about those who bought error with guidance: their trade brought them no profit.",
+            "bn": "এরপর তিনি জুলুমের হিসাব করেন দুই দিক থেকেই। তিনি বলেন, তাদের নফস তাদের উপর জুলুম করেছে, কারণ সে তাদের জন্য আগে পাঠিয়েছে এই অসম্মানের আপ্যায়ন। আর তারাও নিজেদের নফসের উপর জুলুম করেছে, কারণ চিরস্থায়ী নিয়ামত তারা তার হাতছাড়া করিয়েছে। তাঁর এই ছবিতে লাভ কারও হয় না। যে নফস পাঠাল তারও না, যার জন্য পাঠানো হলো তারও না। হিদায়াতের বদলে যারা গোমরাহি কিনেছে, তাদের সম্পর্কে ২:১৬ কাছাকাছি কথা বলে: তাদের ব্যবসায় লাভ হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Had They Believed",
+          "bn": "ঈমান থাকলে যা হতো না"
+        },
+        "p": [
+          {
+            "en": "The next verse, 5:81, names what was missing: had they believed in Allah and the Prophet and what was revealed to him, they would not have taken them as allies. At-Tabari and al-Baghawi take the Prophet here to be Muhammad ﷺ, and what was revealed to be the Qur'an. Ibn Kathir glosses the condition as haqq al-iman, belief as it truly should be. As-Sa'di explains why that would have made the difference: faith requires a servant to give his loyalty to his Lord and to those who are His friends.",
+            "bn": "কোন জিনিসটার অভাব ছিল, পরের আয়াত ৫:৮১ তা বলে দেয়: তারা যদি আল্লাহ, নবী আর তাঁর প্রতি যা নাযিল হয়েছে তাতে ঈমান আনত, তাহলে তাদের মিত্র বানাত না। তাবারী ও বাগাভীর মতে এখানে নবী মানে মুহাম্মাদ ﷺ, আর যা নাযিল হয়েছে মানে কুরআন। ইবন কাসীর শর্তটার ব্যাখ্যা করেন হাক্কাল ঈমান দিয়ে, যেমন ঈমান আনা উচিত ঠিক তেমন ঈমান। তাতে কেন সব বদলে যেত, তা বলেন সা'দী: ঈমানের দাবিই হলো, বান্দা তার আনুগত্য দেবে তার রবকে আর তাঁর বন্ধুদের।"
+          },
+          {
+            "en": "5:81 then calls many of them fasiqun, which at-Tabari and Ibn Kathir explain as people who have left obedience to Allah. As-Sa'di adds that the alliance was itself a part of that fisq. Ma'arif al-Qur'an, commenting on 5:78 to 5:81 together, raises one more thought, and only as a possibility: that the straying of the Children of Israel came from close collaboration with disbelievers, which may have affected their ways. Set beside Ibn Kathir's remark about what the alliance left in the heart, this page hears a warning about influence: whom one backs can slowly shape what one becomes.",
+            "bn": "এরপর ৫:৮১ তাদের অনেককে বলে ফাসিকূন। তাবারী ও ইবন কাসীরের ব্যাখ্যায় এর মানে, যারা আল্লাহর আনুগত্য থেকে বেরিয়ে গেছে। সা'দী যোগ করেন, ওই মিত্রতা নিজেই সেই ফিসকের একটা অংশ। মাআরিফুল কুরআন ৫:৭৮ থেকে ৫:৮১ একসঙ্গে আলোচনা করতে গিয়ে আরেকটা কথা তোলে, তবে শুধু সম্ভাবনা হিসেবে: বনী ইসরাঈলের পথ হারানোর পেছনে হয়তো ছিল কাফিরদের সঙ্গে তাদের ঘনিষ্ঠ সহযোগিতা, যার ছাপ তাদের চালচলনে পড়ে থাকতে পারে। মিত্রতা অন্তরে কী রেখে যায়, ইবন কাসীরের সেই কথার পাশে রেখে এ পাতা এতে প্রভাব নিয়ে একটা সতর্কতা শোনে: যার পক্ষ নিই, সে ধীরে ধীরে আমাকেও গড়ে তুলতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before I Lend My Support",
+          "bn": "কারও পক্ষ নেওয়ার আগে"
+        },
+        "p": [
+          {
+            "en": "One thing must be said plainly. The alliance here is loyalty and help given against the Prophet ﷺ and the believers. Kindness, fairness and good neighbourliness are not that, and the articles on 5:51 and 60:8 show how the Qur'an keeps them open; 5:8 orders justice even where there is hatred. The verse describes what certain people did in the Prophet's ﷺ time, and it licenses nothing against any living person or community, Jewish or any other. No one alive is to be judged by it, and it gives no one the right to call another Muslim a hypocrite.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। এখানকার মিত্রতা মানে নবী ﷺ ও মু'মিনদের বিরুদ্ধে দেওয়া আনুগত্য আর সাহায্য। সদয় আচরণ, ইনসাফ আর ভালো প্রতিবেশী হওয়া সে জিনিস নয়। কুরআন কীভাবে এ পথ খোলা রাখে, তা আছে ৫:৫১ ও ৬০:৮ আয়াতের আলোচনায়। যেখানে বিদ্বেষ আছে সেখানেও ৫:৮ ইনসাফের হুকুম দেয়। আয়াতটি নবী ﷺ-এর সময়ের নির্দিষ্ট কিছু মানুষের কাজের বর্ণনা। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে, ইয়াহূদি হোক বা অন্য কেউ, এটি কোনো কিছুর অনুমতি দেয় না। জীবিত কাউকে এ আয়াত দিয়ে বিচার করা চলে না। কোনো মুসলিমকে মুনাফিক বলার অধিকারও এটি কাউকে দেয় না।"
+          },
+          {
+            "en": "What is left is my own freight. Something goes ahead of me every day: a word passed on, a silence, help lent to one side of a quarrel. In 89:24 a man says too late: \"Oh, I wish I had sent ahead [some good] for my life.\" So before I back anyone, at home, at work or in a group I belong to, I can ask whether they are right, or whether we only dislike the same person. I can ask what my own self has been saying to make it look fair. And if the answer troubles me, tawbah is open, and something better can go ahead today.",
+            "bn": "বাকি থাকে আমার নিজের চালান। প্রতিদিনই আমার আগে আগে কিছু চলে যায়: কারও কাছে পৌঁছে দেওয়া একটা কথা, চুপ করে থাকা, ঝগড়ায় এক পক্ষকে দেওয়া সাহায্য। ৮৯:২৪ আয়াতে একজন বড় দেরিতে বলে: \"হায়! আমার (এখনকার) জীবনের জন্য যদি আমি (সৎকর্ম) আগে পাঠাতাম!\" তাই ঘরে, কাজের জায়গায় বা নিজের কোনো দলে কারও পক্ষ নেওয়ার আগে নিজেকে জিজ্ঞেস করতে পারি, সে কি ঠিক, নাকি আমরা শুধু একই মানুষকে অপছন্দ করি? ব্যাপারটাকে সুন্দর দেখাতে আমার নফস আমাকে কী বলছে? জবাবে মন খচখচ করলে তওবার পথ খোলা আছে, আর আজই এর চেয়ে ভালো কিছু আগে পাঠানো যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "5:82-83": {
     "sections": [
       {

@@ -60273,6 +60273,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Watch what you hurry toward: a wrong repeated becomes a habit that runs by itself, so slow down before what is unlawful and be quick to do good.",
     "lessonBn": "কোন দিকে ছুটছেন, খেয়াল রাখুন। বারবার করা অন্যায় একসময় আপনা থেকে চলা অভ্যাস হয়ে যায়। তাই হারামের সামনে থামুন, আর ভালো কাজে দেরি করবেন না।"
+  },
+  "5:80": {
+    "reflectionEn": "The verse could have stopped at the alliance itself. Instead it looks at what was already travelling because of it. Their own souls had sent something ahead for them, and what was waiting there was the anger of Allah. A deed feels finished when I walk away from it. This verse says it has only gone in front of me. It speaks of certain people in the time of the Prophet ﷺ who gave their loyalty and help to those fighting him, and it gives me no licence against anyone living; kindness and fairness stay owed to all. The question it leaves is for me. When I take a side, whom am I helping, and against whom? Would I want to meet that help again when I arrive?",
+    "reflectionBn": "আয়াতটা মিত্রতার কথা বলেই থেমে যেতে পারত। তা না করে সে দেখায়, ওই মিত্রতার কারণে কী জিনিস আগেই রওনা হয়ে গেছে। তাদের নিজেদের নফসই তাদের জন্য কিছু একটা আগে পাঠিয়ে দিয়েছে, আর সেখানে অপেক্ষা করছিল আল্লাহর অসন্তোষ। কোনো কাজ সেরে চলে এলে মনে হয় ব্যাপারটা চুকে গেল। এ আয়াত বলছে, চুকে যায়নি, আমার আগে আগে চলে গেছে। আয়াতটি নবী ﷺ-এর সময়ের কিছু মানুষের কথা, যারা তাঁর বিরুদ্ধে লড়তে থাকা লোকদের আনুগত্য আর সাহায্য দিয়েছিল। আজকের কোনো মানুষের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। সদয় আচরণ আর ইনসাফ সবারই পাওনা। প্রশ্নটা তাই আমার নিজের জন্য। আমি যখন কোনো পক্ষ নিই, কাকে সাহায্য করি, আর কার বিরুদ্ধে? সেখানে পৌঁছে সেই সাহায্যের সঙ্গে কি আমি আবার দেখা করতে চাইব?",
+    "pointsEn": [
+      "What have I sent ahead this week that I would be glad to find waiting for me?",
+      "Have I ever stood with someone only because we were against the same person?",
+      "What does my own self tell me when it wants a wrong choice to look reasonable?",
+      "Whom did I stop standing beside when I chose the side I am on now?",
+      "Which thing already on its way could I still turn back from today, with tawbah?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে আগেভাগে এমন কী পাঠিয়েছি, যা গিয়ে সামনে পেলে আমার ভালো লাগবে?",
+      "আমি কি কখনো কারও পাশে দাঁড়িয়েছি শুধু এ জন্য যে, আমাদের দুজনের অপছন্দের মানুষটা একই?",
+      "ভুল একটা সিদ্ধান্তকে ঠিক বলে দেখাতে চাইলে আমার নফস আমাকে কী কী বলে?",
+      "এখন যে পক্ষে আছি, তা বেছে নিতে গিয়ে আমি কার পাশ থেকে সরে এসেছি?",
+      "যা রওনা হয়ে গেছে, তার কোনটা থেকে আজও তওবা করে ফিরে আসা যায়?"
+    ],
+    "lessonEn": "The help you give goes ahead of you: give loyalty and support only where you would be glad to find them waiting, and stay fair and kind to everyone.",
+    "lessonBn": "যাকে সাহায্য করেন, সেই সাহায্য আপনার আগেই চলে যায়। তাই আনুগত্য আর সাহায্য দিন এমন জায়গায়, যা গিয়ে সামনে পেলে খুশি হবেন, আর সবার সঙ্গে ইনসাফ ও ভালো আচরণ বজায় রাখুন।"
   }
 };
 
