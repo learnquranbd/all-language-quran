@@ -66287,6 +66287,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah leaves signs behind so that someone will take heed: when one reaches you, do not stop at knowing its story; let it turn you back from a wrong.",
     "lessonBn": "আল্লাহ নিদর্শন রেখে দেন, যেন কেউ উপদেশ নেয়। কোনো নিদর্শন আপনার কাছে পৌঁছালে শুধু তার কাহিনি জেনে থেমে যাবেন না, তাকে একটা ভুল থেকে আপনাকে ফিরিয়ে আনতে দিন।"
+  },
+  "44:49": {
+    "reflectionEn": "Five Arabic words are spoken to a man in the Fire. The first is an order: taste. The other four sound like praise: indeed you, you are the mighty, the noble. It is not praise. These are titles he wore in the world, handed back to him in the one place where they can do nothing for him. If he was mighty, why can he not protect himself now? Then I think of my own titles, the ones people give me and the ones I quietly give myself. Some I may have earned, some I only repeat. None of them will speak for me before Allah. What do I say about myself that I would not want to hear read back to me on that Day?",
+    "reflectionBn": "আগুনের মধ্যে থাকা একজন মানুষকে বলা হচ্ছে পাঁচটি আরবি শব্দ। প্রথমটি হুকুম: স্বাদ নাও। বাকি চারটি শুনতে প্রশংসার মতো: নিশ্চয়ই তুমি, তুমিই তো প্রতাপশালী, সম্মানিত। আসলে তা প্রশংসা নয়। এসব উপাধি সে দুনিয়ায় গায়ে জড়িয়ে চলত। আজ তা ফেরত আসছে এমন জায়গায়, যেখানে এগুলো তার কোনো কাজে লাগে না। এতই যদি প্রতাপ, নিজেকে সে আজ বাঁচাতে পারছে না কেন? তখন নিজের উপাধিগুলোর কথা মনে পড়ে। কিছু অন্যেরা আমাকে দেয়, কিছু আমি মনে মনে নিজেকে দিই। কোনোটা হয়তো অর্জন করেছি, কোনোটা কেবল আওড়াই। আল্লাহর সামনে এর একটাও আমার হয়ে কথা বলবে না। নিজের সম্পর্কে আমি এমন কী বলি, যা সেদিন নিজের কানে আবার শুনতে চাইব না?",
+    "pointsEn": [
+      "Which words do I most like to hear about myself, and what would be left if nobody ever said them again?",
+      "The last time I mentioned my position, family or degree, was it needed, or did I want to be looked up to?",
+      "Is there a warning I brush aside because I feel too important for it to be meant for me?",
+      "When a proud person falls, do I reach for a cutting line, or ask Allah to keep me from the same pride?",
+      "What could I do this week that would count as noble with Allah, even if no one else ever knew of it?"
+    ],
+    "pointsBn": [
+      "নিজের সম্পর্কে কোন কথাগুলো শুনতে আমার সবচেয়ে ভালো লাগে? কেউ আর কোনোদিন সেগুলো না বললে আমার কী বাকি থাকবে?",
+      "শেষবার যখন নিজের পদ, বংশ বা ডিগ্রির কথা তুলেছিলাম, তার কি দরকার ছিল? নাকি চেয়েছিলাম লোকে আমাকে বড় ভাবুক?",
+      "এমন কোনো সতর্কবাণী কি আছে, যা আমি গায়ে মাখি না, কারণ মনে হয় আমার মতো মানুষের জন্য তা নয়?",
+      "কোনো অহংকারী মানুষ যখন পড়ে যায়, আমি কি খোঁচা দেওয়ার মতো কথা খুঁজি, নাকি আল্লাহর কাছে চাই, ওই অহংকার থেকে যেন আমি বাঁচি?",
+      "এ সপ্তাহে এমন কী করতে পারি, যা আর কেউ না জানলেও আল্লাহর কাছে সম্মানের কাজ বলে গণ্য হবে?"
+    ],
+    "lessonEn": "Titles will not protect anyone on the Day of Judgement; hold yours lightly now, and seek to be noble with Allah rather than in your own words.",
+    "lessonBn": "কিয়ামতের দিন কোনো উপাধি কাউকে বাঁচাবে না। তাই নিজের উপাধি নিয়ে এখনই মাতামাতি কমান, আর নিজের মুখে নয়, আল্লাহর কাছে সম্মানিত হতে চেষ্টা করুন।"
   }
 };
 

@@ -3871,6 +3871,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "44:49": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Order, Then Two Titles",
+          "bn": "প্রথমে হুকুম, তারপর দুই উপাধি"
+        },
+        "p": [
+          {
+            "en": "The verse has five Arabic words: dhuq, innaka, anta, al-'aziz, al-karim. The first is a command, taste. The rest is a statement: indeed you, you are the mighty, the noble. Until now things have been done to the sinner of this passage. He is fed, seized and dragged, and scalding water is poured over his head. Here he is spoken to. The reflection on 44:48 deals with the pouring and gives Ibn Kathir's remark that these words are said in ridicule and rebuke. The reflection on 64:5 explains why the Qur'an says taste of a punishment.",
+            "bn": "আয়াতে আরবি শব্দ পাঁচটি: যুক, ইন্নাকা, আনতা, আল-আযীয, আল-কারীম। প্রথমটি হুকুম: স্বাদ নাও। বাকিটা একটা কথা: নিশ্চয়ই তুমি, তুমিই তো প্রতাপশালী, সম্মানিত। এতক্ষণ যা হয়েছে, সবই হয়েছে সেই পাপীর উপর। তাকে খাওয়ানো হয়েছে, ধরা হয়েছে, টেনে নেওয়া হয়েছে, মাথায় ফুটন্ত পানি ঢালা হয়েছে। এবার তার সঙ্গে কথা বলা হচ্ছে। পানি ঢালার আলোচনা আছে ৪৪:৪৮ আয়াতের পাতায়। ইবন কাসীরের মন্তব্যও সেখানে আছে: কথাটা বলা হবে বিদ্রূপ আর তিরস্কারের সুরে। আর শাস্তির বেলায় কুরআন কেন স্বাদ নেওয়ার কথা বলে, তা আছে ৬৪:৫ আয়াতের পাতায়।"
+          },
+          {
+            "en": "Who says it? The verse does not tell us, and the commentaries fill the gap in different ways. Al-Baghawi says the keepers of the Fire say this to him. Ibn Kathir's abridged English also names the keepers of Hell, and his Arabic words the line as an order to more than one: say that to him. Al-Qurtubi has a single speaker: the angel says to him. At-Tabari, the Muyassar and as-Sa'di leave the speaker open and write only that it is said to him.",
+            "bn": "কথাটা বলছে কে? আয়াত তা জানায়নি, তাফসীরকারেরা জায়গাটা নানাভাবে পূরণ করেছেন। বাগাভী বলেন, জাহান্নামের রক্ষীরা তাকে এ কথা বলবে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীরেও জাহান্নামের রক্ষীদের কথা আছে। আর তাঁর আরবিতে বাক্যটা একাধিকজনের প্রতি হুকুম: তাকে এ কথা বলো। কুরতুবীর কথায় বক্তা একজনই: ফেরেশতা তাকে বলবেন। তাবারী, মুয়াসসার আর সা'দী বক্তা কে, তা খোলা রেখেছেন। তাঁরা শুধু লিখেছেন, তাকে বলা হবে।"
+          },
+          {
+            "en": "These answers do not pull against each other. An angel can be one of the keepers, and the bare words it is said leave room for either. Explaining the scene in the Fire, none of them puts the line in the mouth of other people, of his old rivals or of those he once looked down on. Nor does any commentary read here give the speaker a name on this verse, so this page gives none.",
+            "bn": "এসব উত্তরে কোনো বিরোধ নেই। ফেরেশতা রক্ষীদেরই একজন হতে পারেন, আর শুধু ‘বলা হবে’ কথাটায় দুটোরই জায়গা থাকে। তবে আগুনের ওই দৃশ্য বোঝাতে গিয়ে কেউই বলেননি যে কথাটা মানুষ বলবে, তার পুরোনো প্রতিদ্বন্দ্বীরা কিংবা যাদের সে ছোট চোখে দেখত তারা। এখানে পড়া কোনো তাফসীর এ আয়াতে বক্তার নামও জানায়নি। তাই এ পাতাতেও কোনো নাম নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Stops to Ask",
+          "bn": "তাবারী যে প্রশ্নে থামেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari puts the difficulty himself. Suppose someone asks: how can this man be told, you are the mighty, the noble, while he is being humiliated by the punishment Allah has described and abased by being dragged into the midst of the Blaze? The words and the scene contradict each other. Anyone who took the line as a plain statement would have to say that he is being praised by the very ones who punish him. At-Tabari does not step around the question. He writes it down and answers it.",
+            "bn": "জটিলতাটা তাবারী নিজেই তুলে ধরেন। ধরা যাক, কেউ জিজ্ঞেস করল: আল্লাহর বর্ণনা করা আজাবে যে লোক অপমানিত হচ্ছে, জাহান্নামের মাঝখানে টেনে নিয়ে যাকে হেয় করা হচ্ছে, তাকে কীভাবে বলা হয়, তুমি প্রতাপশালী, তুমি সম্মানিত? কথা আর দৃশ্য তো মেলে না। কেউ যদি বাক্যটাকে সাদামাটা বিবরণ ধরে নেয়, তাকে মানতে হবে, যারা শাস্তি দিচ্ছে তারাই লোকটার প্রশংসা করছে। তাবারী প্রশ্নটা এড়িয়ে যান না। আগে তা লেখেন, তারপর জবাব দেন।"
+          },
+          {
+            "en": "His answer is that this is no description at all. The speaker is not crediting the man with might or nobility. He is rebuking him with what he used to say of himself in the world, and at-Tabari names the manner of it: 'ala wajhi l-hikaya, by way of repeating what someone said. In the world the man called himself the mighty, the noble. In the Hereafter, as he is punished, that same sentence is said to him. The words are his own. Only the place where he hears them has changed.",
+            "bn": "তাঁর জবাব, এটা আদৌ কোনো বিবরণ নয়। যে বলছে, সে লোকটাকে প্রতাপ বা সম্মানের অধিকারী মানছে না। দুনিয়ায় লোকটা নিজের সম্পর্কে যা বলত, তা দিয়েই তাকে ধমক দেওয়া হচ্ছে। ধরনটার নামও তাবারী বলে দেন: আলা ওয়াজহিল হিকায়া, অর্থাৎ কারও কথা তাকেই আবার শোনানো। দুনিয়ায় সে নিজেকে বলত প্রতাপশালী, সম্মানিত। আখিরাতে শাস্তির মধ্যে সেই বাক্যই তাকে শোনানো হচ্ছে। কথাগুলো তার নিজেরই। বদলেছে শুধু শোনার জায়গাটা।"
+          },
+          {
+            "en": "Then at-Tabari unfolds what the short sentence carries. Taste this humiliation today, for you used to claim that you were the mighty, the noble, when you are the lowly, the humiliated. Where is the might and nobility you used to speak of and lay claim to? Why do you not hold off the punishment with your might? The last question cuts deepest. Real might protects the one who has it. A might that cannot keep its owner from being dragged away was only ever a word.",
+            "bn": "এরপর ছোট বাক্যটার ভেতরে কী আছে, তাবারী তা খুলে দেখান। আজ এই অপমানের স্বাদ নাও। তুমি তো দাবি করতে তুমি প্রতাপশালী, সম্মানিত, অথচ তুমি হীন, অপমানিত। যে প্রতাপ আর সম্মানের কথা বলতে, যার দাবি করতে, তা কোথায় গেল? নিজের প্রতাপ দিয়ে শাস্তিটা ঠেকাচ্ছ না কেন? শেষ প্রশ্নটাই সবচেয়ে গভীরে লাগে। সত্যিকার প্রতাপ তার মালিককে রক্ষা করে। যে প্রতাপ মালিককে টেনে নেওয়া থেকে বাঁচাতে পারে না, তা চিরকাল একটা শব্দই ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mighty in Whose Eyes?",
+          "bn": "কার চোখে সে প্রতাপশালী?"
+        },
+        "p": [
+          {
+            "en": "In whose eyes had the titles been true? At-Tabari adds a short phrase to each: mighty among your people, noble to them. The Muyassar says the same. On this wording the titles once had something behind them. There were people who treated him as mighty and honoured him, and that standing was theirs to give. It does not reach as far as the place where he now is. Al-Baghawi sets two phrases side by side: with your people, by your claim.",
+            "bn": "উপাধিগুলো কার চোখে সত্য ছিল? তাবারী দুটির সঙ্গেই ছোট একটা কথা জুড়ে দেন: তোমার জাতির মধ্যে প্রতাপশালী, তাদের কাছে সম্মানিত। মুয়াসসারও তাই বলে। এভাবে পড়লে উপাধির পেছনে একসময় কিছু একটা ছিল। কিছু মানুষ তাকে প্রতাপশালী মানত, সম্মান করত। সে মর্যাদা দেওয়ার মালিক ছিল তারাই। কিন্তু আজ সে যেখানে, সে পর্যন্ত ওই মর্যাদা পৌঁছায় না। বাগাভী দুটি কথা পাশাপাশি রাখেন: তোমার জাতির কাছে, তোমার দাবি অনুযায়ী।"
+          },
+          {
+            "en": "By your claim is also the gloss of al-Qurtubi and of as-Sa'di, whose explanation of the two titles is given at 44:48. On this wording they were never more than the man's opinion of himself. The two phrases sit close together, and al-Baghawi joins them in one line, yet each warns of something different. One warns against resting on what others say about us. The other warns against believing what we say about ourselves.",
+            "bn": "‘তোমার দাবি অনুযায়ী’ কথাটা কুরতুবীরও, সা'দীরও। দুই উপাধি নিয়ে সা'দীর ব্যাখ্যা আছে ৪৪:৪৮ আয়াতের পাতায়। এভাবে পড়লে উপাধিগুলো কোনোদিনই লোকটার নিজের ধারণার বেশি কিছু ছিল না। কথা দুটি খুব কাছাকাছি, বাগাভী তো এক লাইনেই জুড়ে দিয়েছেন। তবু দুটির সতর্কতা আলাদা। একটি বলে, লোকে আমাদের যা বলে তার উপর ভর দিয়ে থাকা ঠিক নয়। অন্যটি বলে, নিজের মুখে নিজের যে গুণগান, তা বিশ্বাস করে বসাও ঠিক নয়।"
+          },
+          {
+            "en": "Al-Qurtubi relays a third way from Sa'id ibn Jubayr: the words are said to belittle and rebuke, and they mean the reverse of what they say, you are the lowly, the humiliated. For the manner of speaking he compares 11:87, what the people of Shu'ayb (AS) said to their prophet, as one of its interpretations takes it. The reflection on that verse sets out the others, among them that they meant it sincerely. The comparison concerns a turn of speech only, and puts no likeness between that prophet and this man.",
+            "bn": "কুরতুবী সাঈদ ইবন জুবাইর থেকে তৃতীয় আরেকটি ব্যাখ্যা আনেন। কথাটা বলা হবে তাকে ছোট করতে, ধমক দিতে, আর এর অর্থ হবে শব্দের উল্টো: তুমি হীন, তুমি অপমানিত। বলার এই ধরনের তুলনা তিনি দেন ১১:৮৭ আয়াত দিয়ে, যেখানে শুআইব (আঃ)-এর জাতি তাদের নবীকে একটা কথা বলেছিল। সে কথার কয়েকটি ব্যাখ্যার একটির সঙ্গেই এ তুলনা। বাকিগুলো আছে ওই আয়াতের পাতায়, তার একটি হলো, তারা কথাটা মন থেকেই বলেছিল। তুলনাটা কেবল বলার ভঙ্গির। সেই নবী আর এই লোকের মধ্যে এতে কোনো মিল টানা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Vowel, Two Sentences",
+          "bn": "এক হরকতে দুই রকম বাক্য"
+        },
+        "p": [
+          {
+            "en": "The second word is recited in two ways, and both are established readings. Al-Kisa'i reads annaka, with a fatha; the other reciters read innaka, with a kasra. Al-Qurtubi explains what this does to the recitation. Whoever reads the kasra stops at dhuq, taste, and what follows begins afresh. Whoever reads the fatha does not stop there, because the meaning runs straight on: taste, because you are the mighty, the noble.",
+            "bn": "দ্বিতীয় শব্দটি পড়া হয় দুইভাবে, আর দুটিই প্রতিষ্ঠিত কিরাআত। কিসাঈ পড়েন আন্নাকা, যবর দিয়ে। অন্য কারীরা পড়েন ইন্নাকা, যের দিয়ে। এতে তিলাওয়াতে কী বদলায়, কুরতুবী তা বুঝিয়ে দেন। যিনি যের দিয়ে পড়েন, তিনি যুক শব্দে থামেন, পরের কথা শুরু হয় নতুন করে। যিনি যবর দিয়ে পড়েন, তিনি সেখানে থামেন না। কারণ অর্থটা টানা চলতে থাকে: স্বাদ নাও, কারণ তুমিই তো প্রতাপশালী, সম্মানিত।"
+          },
+          {
+            "en": "In plain words, the first is two sentences: an order, a pause, and then the titles, left standing with nothing to explain them. The second is one sentence with its reason inside it. Al-Baghawi words that reason: because you used to say, I am the mighty. At-Tabari, who himself reads with the kasra, gives the sense of the fatha as: taste this saying that you said in the world. On that wording, what the man is made to taste is his own sentence.",
+            "bn": "সোজা কথায়, প্রথম পাঠে বাক্য দুটি: একটা হুকুম, একটু থামা, তারপর উপাধিগুলো, যার কোনো ব্যাখ্যা দেওয়া হয় না। দ্বিতীয় পাঠে বাক্য একটাই, কারণটা তার ভেতরেই আছে। বাগাভী কারণটা বলেন এভাবে: কেননা তুমি বলতে, আমিই প্রতাপশালী। তাবারী নিজে পড়েন যের দিয়ে। যবরের পাঠের অর্থ তিনি বলেন এ রকম: দুনিয়ায় যে কথা তুমি বলেছিলে, সেই কথার স্বাদ নাও। এভাবে বুঝলে লোকটাকে যার স্বাদ নিতে হচ্ছে, তা তার নিজেরই বলা বাক্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Boast Heard in the Valley",
+          "bn": "উপত্যকায় শোনা এক বড়াই"
+        },
+        "p": [
+          {
+            "en": "The commentaries connect these words with one man, Abu Jahl. At-Tabari opens with it has been mentioned, and relays from Qatada that this verse answered a boast Abu Jahl had made about his own standing. Al-Baghawi also mentions his boasting, over the people of the valley. Al-Qurtubi relays from 'Ikrima, and Ibn Kathir from him through al-Umawi's Maghazi, a report about a meeting between the Prophet ﷺ and Abu Jahl, one that is tied to 75:34 and 75:35 as well. The topic they share is a man speaking of his own might and nobility.",
+            "bn": "তাফসীরকারেরা কথাটাকে একজন লোকের সঙ্গে মেলান, সে আবু জাহল। তাবারী শুরু করেন ‘উল্লেখ করা হয়েছে’ বলে। তারপর কাতাদা থেকে আনেন, নিজের মর্যাদা নিয়ে আবু জাহল যে বড়াই করেছিল, এ আয়াত তারই জবাব। উপত্যকাবাসীদের উপর তার বড়াইয়ের কথা বাগাভীও জানান। কুরতুবী ইকরিমা থেকে আরেকটি বর্ণনা আনেন, ইবন কাসীর সেটি আনেন উমাবীর মাগাযী কিতাবের সূত্রে। তার বিষয় নবী ﷺ ও আবু জাহলের এক সাক্ষাৎ, আর তা ৭৫:৩৪ ও ৭৫:৩৫ আয়াতের সঙ্গেও জড়িত। সবগুলোর বিষয় একই: একজন মানুষ নিজের প্রতাপ আর সম্মানের কথা নিজেই বলছে।"
+          },
+          {
+            "en": "These reports should be given their own weight and no more. None of the commentaries read here grades them, and neither Qatada's nor 'Ikrima's, as given, names a Companion who passed it on. So only their topic is given here, not the exchange itself; the reflection on 75:31 looks at the reports tied to 75:34. As the reflection on 44:43 notes, Ibn Kathir says Abu Jahl is without doubt included in this passage, but that it is not about him alone. The passage's own word is al-athim, the sinner, which is a description and not a name.",
+            "bn": "এসব বর্ণনার ওজন যতটুকু, ততটুকুই ধরা উচিত। এখানে পড়া কোনো তাফসীর এগুলোর মান জানায়নি। কাতাদার বা ইকরিমার বর্ণনা যেভাবে এসেছে, তাতে এমন কোনো সাহাবীর নাম নেই, যিনি কথাটা পৌঁছে দিয়েছেন। তাই এখানে শুধু বিষয়টুকু বলা হলো, কথোপকথনটি নয়। ৭৫:৩৪ নিয়ে যেসব বর্ণনা আছে, তার আলোচনা ৭৫:৩১ আয়াতের পাতায়। আর ৪৪:৪৩ আয়াতের পাতায় যেমন বলা আছে, ইবন কাসীরের মতে আবু জাহল নিঃসন্দেহে এ অংশের মধ্যে পড়ে, তবে কথাটা শুধু তাকে নিয়ে নয়। এ অংশের নিজের শব্দ আল-আসীম, পাপী। এ এক পরিচয়, কারও নাম নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Mighty, Seven Verses Earlier",
+          "bn": "সাত আয়াত আগের আল-আযীয"
+        },
+        "p": [
+          {
+            "en": "The commentaries read here do not remark on it, but the text itself shows an echo. Seven verses earlier, 44:42 ends: innahu huwa l-'azizu r-rahim, indeed He is the Mighty, the Merciful. This verse says: innaka anta l-'azizu l-karim. The two are built alike, with the same opening particle, the pronoun said twice, and a pair of descriptions whose first word is the same. In 44:42 it is said of Allah, and it is simply true. Here it is a man's claim about himself, said back to him.",
+            "bn": "এখানে পড়া তাফসীরগুলো এ নিয়ে কিছু বলেনি, তবে আয়াতের শব্দেই একটা প্রতিধ্বনি শোনা যায়। ঠিক সাতটি আয়াত আগে ৪৪:৪২ শেষ হয়েছে এভাবে: ইন্নাহূ হুওয়াল আযীযুর রহীম, নিশ্চয়ই তিনিই আল-আযীয, পরাক্রমশালী, পরম দয়ালু। আর এ আয়াত বলছে: ইন্নাকা আনতাল আযীযুল কারীম। দুটির গড়ন এক। শুরুতে একই জোর দেওয়ার শব্দ, সর্বনাম দুবার, তারপর দুটি গুণ, যার প্রথমটি হুবহু একই শব্দ। ৪৪:৪২ আয়াতে কথাটা আল্লাহর সম্পর্কে, আর তা নিখাদ সত্য। এখানে তা নিজের সম্পর্কে একজন মানুষের দাবি, যা তাকেই ফেরত শোনানো হচ্ছে।"
+          },
+          {
+            "en": "At-Tabari brings one saying that comes close to this. Through Abu Hurayra (RA) he relays from Ka'b that whoever claims might by anything other than what Allah has made him mighty with is the one to whom it is said: taste, you are the mighty, the noble. These are Ka'b's words and not a hadith, and none of the commentaries read here gives a graded hadith for this verse. The narration in Sahih Muslim on might and majesty belonging to Allah is quoted at 45:37, and 35:10 says that all might is His.",
+            "bn": "এর কাছাকাছি একটা কথা তাবারী এনেছেন। আবু হুরায়রা (রাঃ)-এর সূত্রে তিনি কা'ব থেকে বর্ণনা করেন: আল্লাহ যা দিয়ে কাউকে মর্যাদা দিয়েছেন, তা বাদ দিয়ে অন্য কিছু দিয়ে যে নিজেকে প্রতাপশালী বানায়, তাকেই বলা হবে, স্বাদ নাও, তুমিই তো প্রতাপশালী, সম্মানিত। কথাটা কা'বের, হাদীস নয়। এখানে পড়া কোনো তাফসীর এ আয়াতের জন্য মান উল্লেখ করা কোনো হাদীস আনেনি। প্রতাপ আর বড়ত্ব যে আল্লাহরই, সে বিষয়ে সহীহ মুসলিমের বর্ণনাটি উদ্ধৃত আছে ৪৫:৩৭ আয়াতের পাতায়। আর ৩৫:১০ আয়াত বলে, সব সম্মান ও প্রতাপ তাঁরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rebuke Not Ours to Use",
+          "bn": "এ তিরস্কার আমাদের বলার নয়"
+        },
+        "p": [
+          {
+            "en": "This has to be said plainly. The verse describes what will be said on that Day to the sinner whom this passage describes. It tells us nothing about where any living person will end, and it licenses nothing against any person or community today. Where a report names Abu Jahl, it speaks of that one man. It does not touch his descendants, his kin, or anyone who carries his name. And 44:42, just before the passage opens, keeps an exception: those on whom Allah has mercy.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ অংশে যে পাপীর বর্ণনা, সেদিন তাকে কী বলা হবে, আয়াতটি তা-ই জানায়। জীবিত কোনো মানুষের শেষ কোথায়, সে বিষয়ে এতে কিছু নেই। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার বা বলার অনুমতিও এতে নেই। বর্ণনায় যেখানে আবু জাহলের নাম আছে, সেখানে কথা ওই একজনকে নিয়েই। তার বংশধর, আত্মীয় বা একই নামের কারও উপর তা বর্তায় না। আর এ অংশ শুরুর ঠিক আগে ৪৪:৪২ আয়াতে একটা ব্যতিক্রমও রাখা আছে: আল্লাহ যাদের উপর রহম করেন।"
+          },
+          {
+            "en": "Nor is the sarcasm ours to borrow. It is spoken in the Hereafter, about a life that is finished, when the truth of that life is known. We know neither how another person will end nor the whole of their case. To throw this line at a proud relative, at an official who has lost a post, or at an opponent who has just been shamed is to claim a place in that scene that nobody gave us. It would also be a small pride of our own.",
+            "bn": "বিদ্রূপটাও আমাদের ধার নেওয়ার জিনিস নয়। এ কথা বলা হবে আখিরাতে, এমন এক জীবন নিয়ে যা শেষ হয়ে গেছে, যার সত্যটাও তখন জানা। আরেকজনের শেষ কেমন হবে, আমরা জানি না। তার পুরো অবস্থাও জানি না। কোনো অহংকারী আত্মীয়কে, পদ হারানো কোনো কর্মকর্তাকে, কিংবা সদ্য অপদস্থ কোনো প্রতিপক্ষকে এ আয়াত ছুড়ে মারা মানে ওই দৃশ্যে এমন জায়গা দখল করা, যা কেউ আমাদের দেয়নি। আর সেটা হবে আমাদের নিজেদেরই ছোটখাটো এক অহংকার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Titles Read Back to Us",
+          "bn": "নিজের উপাধি নিজের কানে"
+        },
+        "p": [
+          {
+            "en": "The next verse closes the speech: indeed, this is what you used to doubt. The address widens there from one man to many, since kuntum, you used to, is plural. Ibn Kathir sets 52:13 to 52:15 beside it, where people are brought to the Fire they used to deny. So a doubt lay underneath the titles. Someone who expects to meet Allah has a reason to be careful about what he calls himself. Someone who doubts it can say what he likes, for a while.",
+            "bn": "পরের আয়াতে কথাটা শেষ হয়: এ তো তা-ই, যা নিয়ে তোমরা সন্দেহ করতে। সম্বোধনটা সেখানে একজন থেকে অনেকের দিকে ছড়িয়ে যায়, কারণ কুনতুম, অর্থাৎ তোমরা ছিলে, বহুবচন। এর পাশে ইবন কাসীর রাখেন ৫২:১৩ থেকে ৫২:১৫ আয়াত, যেখানে মানুষকে আনা হয় সেই আগুনের কাছে, যা তারা অস্বীকার করত। তাহলে উপাধিগুলোর নিচে চাপা ছিল একটা সন্দেহ। আল্লাহর সঙ্গে দেখা হবে বলে যে জানে, নিজেকে কী নামে ডাকছে তা নিয়ে সে সাবধান থাকে। যার সন্দেহ আছে, সে যা খুশি বলতে পারে, তবে কিছুদিনের জন্য।"
+          },
+          {
+            "en": "We have titles too. Some are given by others: a post, a degree, a family name, a respectful word before our own on an invitation. Some we give ourselves, aloud or only in thought. They are not all false, and the verse does not ask anyone to deny a skill or refuse a kind word. It asks what we are leaning on. At-Tabari's question, where is what you used to say, is worth putting to ourselves while the answer can still change.",
+            "bn": "উপাধি আমাদেরও আছে। কিছু অন্যদের দেওয়া: পদ, ডিগ্রি, বংশের নাম, দাওয়াতপত্রে নামের আগে বসানো সম্মানের শব্দ। কিছু আমরা নিজেরাই নিজেদের দিই, কখনো মুখে, কখনো মনে মনে। সবগুলো মিথ্যা নয়। নিজের যোগ্যতা অস্বীকার করতে বা কারও ভালো কথা ফিরিয়ে দিতে আয়াতটি বলছে না। প্রশ্ন হলো, আমরা ভর দিয়ে আছি কিসের উপর। তাবারীর সেই প্রশ্ন, যা বলতে তা আজ কোথায়, নিজেকেই করা ভালো, উত্তরটা বদলানোর সময় থাকতে থাকতে।"
+          },
+          {
+            "en": "The Qur'an does say where nobility is found. In 49:13 the noblest of you with Allah is the one with the most taqwa, and akram there comes from the same root as karim here. That nobility cannot be announced, because only He knows who has it. So the lesson is small and daily: say less about our own rank, do some good that no one will hear of, and ask Allah to honour us on a Day when no one can honour himself.",
+            "bn": "সম্মান কোথায় মেলে, কুরআন তা জানিয়েছে। ৪৯:১৩ আয়াত বলে, আল্লাহর কাছে তোমাদের মধ্যে সবচেয়ে সম্মানিত সে-ই, যার তাকওয়া সবচেয়ে বেশি। সেখানকার আকরাম আর এখানকার কারীম একই ধাতুর শব্দ। এ সম্মান ঘোষণা দিয়ে পাওয়া যায় না, কারণ কার তা আছে, জানেন কেবল তিনি। শিক্ষাটা তাই ছোট, আর প্রতিদিনের। নিজের মর্যাদার কথা কম বলি। এমন কিছু ভালো কাজ করি, যা কেউ জানবে না। আর আল্লাহর কাছে চাই, তিনি যেন সেদিন আমাদের সম্মানিত করেন, যেদিন নিজেকে সম্মানিত করার সাধ্য কারও থাকবে না।"
+          }
+        ]
+      }
+    ]
+  },
   "44:51": {
     "sections": [
       {
