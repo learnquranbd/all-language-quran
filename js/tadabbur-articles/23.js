@@ -755,6 +755,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Heirs to the Clay",
+          "bn": "উত্তরাধিকারীদের পরেই মাটির কথা"
+        },
+        "p": [
+          {
+            "en": "Eleven verses have described the believers who succeed, and the last of them leaves those believers in al-Firdaws for ever (23:11). Then the surah starts again from the ground: wa-laqad khalaqna l-insana min sulalatin min tin, and certainly We created man from an extract of clay. Nothing in the sentence is asked of anyone. It is seven Arabic words, by our count, about where a human being came from, set down straight after the words about where a human being may arrive.",
+            "bn": "১১টি আয়াত ধরে সফল মুমিনদের বর্ণনা চলেছে। শেষ আয়াতটি তাদের রেখে এসেছে ফিরদাউসে, চিরদিনের জন্য (২৩:১১)। তারপর সূরা আবার শুরু করে একেবারে মাটি থেকে: ওয়া লাকাদ খালাকনাল ইনসানা মিন সুলালাতিম মিন তীন, আর আমি তো মানুষকে সৃষ্টি করেছি মাটির নির্যাস থেকে। এ বাক্যে কারও কাছে কিছু চাওয়া হয়নি। মানুষ কোথায় পৌঁছাতে পারে, সে কথা শেষ হতেই, আমাদের গণনায়, সাতটি আরবি শব্দ জানিয়ে দেয় সে কোথা থেকে এসেছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains the join. The earlier verses said how success is reached: in worship, in purity, and in giving other people their due. This verse turns to Allah's power as it shows in the making of human beings. Whoever has been given understanding and ponders these verses seriously, it says, must choose the path that leads to that success. As-Sa'di looks forward instead of back. These verses, he writes, set out the stages a human being passes through, from the beginning of his creation to the last thing he comes to.",
+            "bn": "জোড়াটা কোথায়, মাআরিফুল কুরআন তা বুঝিয়ে দেয়। আগের আয়াতগুলো বলেছে সফলতা কোন পথে আসে: ইবাদতে, পবিত্রতায় আর মানুষের হক আদায়ে। এ আয়াত ফেরে আল্লাহর কুদরতের দিকে, মানুষ সৃষ্টির মধ্যে যা ফুটে ওঠে। তাফসীরটির কথা, আল্লাহ যাকে বুঝ দিয়েছেন সে মন দিয়ে এ আয়াতগুলো ভাবলে সেই সফলতার পথ বেছে না নিয়ে পারে না। সা'দীর নজর পেছনে নয়, সামনে। তিনি লেখেন, এ আয়াতগুলোতে আছে মানুষের ধাপগুলো, এক ধাপ থেকে আরেক ধাপে তার যাওয়া, সৃষ্টির শুরু থেকে তার শেষ পরিণতি পর্যন্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hair Drawn From Dough",
+          "bn": "আটার তাল থেকে একটা চুল"
+        },
+        "p": [
+          {
+            "en": "The word that carries the verse is sulala. Al-Qurtubi derives it from sall, which is drawing one thing out of another, and he gives two pictures from ordinary speech: I drew the hair out of the dough, and the sword out of its sheath, and it came away. At-Tabari puts the verb straight into the verse: We drew him out of it. The sulala is then the thing that has been drawn. So before the verse names the clay, it names an act. Something was brought out of something else.",
+            "bn": "আয়াতের ভার যে শব্দটির উপর, তা হলো সুলালা। কুরতুবী বলেন, শব্দটি এসেছে সাল্ল থেকে, যার মানে একটা জিনিসের ভেতর থেকে আরেকটা জিনিস টেনে বের করা। রোজকার কথাবার্তা থেকে তিনি দুটি ছবি দেন: আটার তাল থেকে চুলটা টেনে আনলাম, খাপ থেকে তলোয়ারটা টেনে নিলাম, আর তা বেরিয়ে এল। তাবারী ক্রিয়াটিকে সোজা আয়াতের ভেতরে বসান: আমি তাকে তা থেকে টেনে বের করেছি। যা টেনে বের করা হলো, সেটাই সুলালা। তাই মাটির নাম নেওয়ার আগেই আয়াত বলে দেয় এক কাজের কথা। কোনো কিছুর ভেতর থেকে কিছু বের করে আনা।"
+          },
+          {
+            "en": "Al-Qurtubi also keeps a homelier picture, from al-Kalbi. The sulala is clay when you squeeze it and it slips out between your fingers; what comes out is the sulala. Anyone who has worked wet earth by hand knows the feeling. Al-Baghawi, on the same verse, relays a different explanation from al-Kalbi: a drop drawn from clay, the clay being Adam (AS). The two reports are set side by side here, each with the commentator who passes it on.",
+            "bn": "কালবীর কাছ থেকে কুরতুবী আরেকটা ঘরোয়া ছবিও রেখে দিয়েছেন। মাটি মুঠোয় চাপলে আঙুলের ফাঁক দিয়ে পিছলে বেরোয়। যা বেরিয়ে আসে, তা-ই সুলালা। ভেজা মাটি যিনি কখনো হাতে মেখেছেন, অনুভূতিটা তাঁর চেনা। এই আয়াতেই বাগাভী কালবীর বরাতে আনেন অন্য ব্যাখ্যা: মাটি থেকে টেনে আনা এক ফোঁটা, আর সেই মাটি হলেন আদম (আঃ)। দুটি বর্ণনাই এখানে পাশাপাশি রইল, কোনটি কোন তাফসীরকারের হাত দিয়ে এসেছে সে কথাসহ।"
+          },
+          {
+            "en": "The root is rare in the Qur'an. By our own count it comes only twice besides this verse: in 24:63, of people who slip away while sheltering behind one another, and in 32:8, where Allah made man's offspring from a sulala of weak water. In all three, something leaves the place it was in. None of the commentators read here sets the three verses side by side. They only help the ear to catch the movement inside the word.",
+            "bn": "কুরআনে এই ধাতুর ব্যবহার কম। আমাদের নিজেদের গণনায় এ আয়াতের বাইরে এসেছে আর মাত্র দুবার। ২৪:৬৩ আয়াতে তাদের কথায়, যারা একে অন্যের আড়াল নিয়ে চুপিসারে সরে পড়ে। আর ৩২:৮ আয়াতে, যেখানে আল্লাহ মানুষের বংশধর বানিয়েছেন তুচ্ছ পানির সুলালা থেকে। তিন জায়গাতেই কিছু একটা নিজের জায়গা ছেড়ে বেরিয়ে আসে। এখানে যে তাফসীরকারদের পড়া হয়েছে, তাঁদের কেউ আয়াত তিনটিকে পাশাপাশি রাখেননি। শব্দটার ভেতরে যে নড়াচড়া আছে, এ আয়াতগুলো কানকে শুধু সেটুকু ধরিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Man, Taken From Earth",
+          "bn": "মাটি থেকে নেওয়া একজন মানুষ"
+        },
+        "p": [
+          {
+            "en": "Who is al-insan, the man of this verse? The first answer is Adam (AS). At-Tabari reports it from Qatada in two wordings: Adam was drawn out of the clay, and, in the longer one, his offspring were created from a weak water. Al-Qurtubi gives the same answer from Qatada and others, with the reason beside it: because he was drawn out of the clay. Al-Muyassar simply writes the name into its paraphrase: We created Adam from clay taken from the whole earth.",
+            "bn": "এ আয়াতের আল-ইনসান, মানুষ, কে? প্রথম উত্তর, আদম (আঃ)। তাবারী কাতাদার কাছ থেকে কথাটা আনেন দুটি বর্ণনায়। ছোটটিতে আছে, আদমকে মাটি থেকে টেনে বের করা হয়েছে। লম্বাটিতে সঙ্গে আছে, আর তাঁর বংশধরদের সৃষ্টি তুচ্ছ পানি থেকে। কুরতুবীও কাতাদা ও অন্যদের থেকে একই উত্তর দেন, পাশে কারণটাও বলেন: কেননা মাটি থেকেই তাঁকে টেনে বের করা হয়েছিল। মুয়াসসার তার সহজ ভাষ্যে নামটাই বসিয়ে দেয়: আমি আদমকে সৃষ্টি করেছি সারা পৃথিবী থেকে নেওয়া মাটি দিয়ে।"
+          },
+          {
+            "en": "Ibn Kathir weighs the two answers and prefers this. It is clearer in meaning, he says, and nearer to the context, because Adam (AS) was created from sticky clay, which is the ringing clay of altered mud, and that was created from dust; he cites 30:20 for the dust. As-Sa'di reads it the same way: the verse tells how the creation of Adam, father of humankind, began. The Qur'an's other words for this material have reflections of their own, at 15:26, 37:11 and 38:71, so they are only named here.",
+            "bn": "ইবন কাসীর দুটি উত্তর ওজন করে এটিকেই এগিয়ে রাখেন। তাঁর কথায়, এর অর্থ বেশি স্পষ্ট, আগে-পরের কথার সঙ্গেও বেশি মেলে। কারণ আদম (আঃ)-এর সৃষ্টি আঠালো মাটি থেকে, সেটাই বদলে যাওয়া কাদার ঠনঠনে মাটি, আর তার সৃষ্টি ধুলা থেকে। ধুলার প্রমাণে তিনি আনেন ৩০:২০। সা'দীও এভাবেই পড়েন: মানবজাতির পিতা আদমের সৃষ্টি কীভাবে শুরু হলো, আয়াত তা-ই জানাচ্ছে। এই উপাদানের জন্য কুরআনের অন্য শব্দগুলোর আলোচনা আছে ১৫:২৬, ৩৭:১১ ও ৩৮:৭১ আয়াতে, তাই এখানে শুধু নামটুকু রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Children Drawn From Him",
+          "bn": "তাঁর থেকে আসা সন্তানেরা"
+        },
+        "p": [
+          {
+            "en": "The second answer is that man here means Adam's children. Al-Baghawi opens with it: the children of Adam, since al-insan is a noun for the kind and is used of one or of many. On this reading the sulala is no longer soil. Ibn 'Abbas (RA) calls it safwat al-ma', the purest part of the fluid, and al-Qurtubi explains that as the seed a child comes from. Mujahid, as at-Tabari reports him, says it in three words: from Adam's seed.",
+            "bn": "দ্বিতীয় উত্তর, মানুষ বলতে এখানে আদম-সন্তান। বাগাভী শুরুই করেন এ কথা দিয়ে: আদমের সন্তানেরা, কারণ আল-ইনসান জাতিবাচক শব্দ, একজনকেও বোঝায়, অনেককেও। এভাবে পড়লে সুলালা আর মাটি থাকে না। ইবন আব্বাস (রাঃ) একে বলেন সাফওয়াতুল মা, পানির সবচেয়ে খাঁটি অংশ। কুরতুবীর ব্যাখ্যায় তা হলো শুক্র, যা থেকে সন্তান আসে। তাবারীর বর্ণনায় মুজাহিদ তিনটি শব্দেই কথাটা সেরে দেন: আদমের শুক্র থেকে।"
+          },
+          {
+            "en": "Then what becomes of the clay, which the verse names in the same breath? It becomes a word for the father. At-Tabari judges this reading the more correct of the two and spells it out: We created the son of Adam from the sulala of Adam, and Adam is the clay, because he was created from it. Al-Baghawi likewise says that the clay is Adam's clay. Heard this way, the verse tells every person two things at once. You were drawn from a parent, and the first parent of all was earth.",
+            "bn": "তাহলে একই নিঃশ্বাসে যে মাটির নাম এল, তার কী হবে? সেটা তখন পিতার আরেক নাম। তাবারী দুটির মধ্যে এ মতকেই বেশি সঠিক বলেন এবং খুলে বলেন: আমি আদম-সন্তানকে সৃষ্টি করেছি আদমের সুলালা থেকে, আর আদমই হলেন মাটি, কারণ তাঁর সৃষ্টি মাটি থেকে। বাগাভীও বলেন, এ মাটি আদমের মাটি। এভাবে শুনলে আয়াত প্রত্যেক মানুষকে একসঙ্গে দুটি কথা বলে। আপনি এসেছেন মা-বাবার কাছ থেকে, আর সবার প্রথম পিতা এসেছেন মাটি থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Next Pronoun Means",
+          "bn": "পরের সর্বনামটি কার"
+        },
+        "p": [
+          {
+            "en": "The two sides part over a pronoun in the next verse: then We made him a drop in a firm lodging (23:13). At-Tabari rests his choice on it. It is known, he says, that no one comes to be in that firm lodging until he has first been created in his father's loins. That fits a child of Adam, not Adam (AS) himself. His gloss on 23:13 keeps the thread unbroken: then We made the man whom We had made from an extract of clay a drop in a firm lodging.",
+            "bn": "দুই পক্ষ আলাদা হয় পরের আয়াতের এক সর্বনামে: তারপর আমি তাকে শুক্রবিন্দু বানিয়ে রাখলাম সুরক্ষিত আধারে (২৩:১৩)। তাবারীর পছন্দ দাঁড়িয়ে আছে এরই উপর। তিনি বলেন, এ তো জানা কথা যে আগে পিতার পিঠে সৃষ্টি না হয়ে কেউ সেই সুরক্ষিত আধারে আসে না। কথাটা আদম-সন্তানের বেলায় খাটে, স্বয়ং আদম (আঃ)-এর বেলায় নয়। ২৩:১৩ আয়াতের ব্যাখ্যাতেও তিনি সুতোটা ছিঁড়তে দেন না: তারপর যে মানুষকে আমি মাটির নির্যাস থেকে বানিয়েছি, তাকেই বানালাম সুরক্ষিত আধারে এক শুক্রবিন্দু।"
+          },
+          {
+            "en": "Al-Qurtubi answers for the other side. The man is Adam (AS), and the him of 23:13 turns to the son of Adam. He has not been mentioned, but the matter is well known and the meaning fits no one else. His parallel is 38:32, until it was hidden behind the veil. When he reaches that verse he explains the it as the sun, which is not named there, though he also records a view that the horses are meant. The Arabs, he adds, say it blew cold, and mean the wind.",
+            "bn": "অন্য পক্ষের হয়ে জবাব দেন কুরতুবী। মানুষটি আদম (আঃ), আর ২৩:১৩ আয়াতের 'তাকে' ফিরেছে আদম-সন্তানের দিকে। তার নাম আগে আসেনি, কিন্তু বিষয়টা সবার জানা, আর অর্থটাও আর কারও বেলায় খাটে না। নজির হিসেবে তিনি আনেন ৩৮:৩২, যতক্ষণ না তা পর্দার আড়ালে গেল। সে আয়াতে পৌঁছে তিনি বলেন, এখানে 'তা' মানে সূর্য, যদিও সূর্যের নাম সেখানে নেই। ঘোড়াগুলো উদ্দেশ্য, এমন মতও তিনি সেখানে উল্লেখ করেন। সঙ্গে যোগ করেন, আরবরা বলে 'ঠান্ডা হয়ে বইল', আর বোঝায় বাতাস।"
+          },
+          {
+            "en": "Ibn Kathir reaches the same turn through another passage. The pronoun in 23:13, he says, goes back to humankind, as in 32:7 and 32:8: He began the creation of man from clay, then made his offspring from an extract of weak water. There the two beginnings are told apart in so many words. Yet in 32:8 the word sulala is said of the water, which is how the second reading hears it here. That last remark is an observation on the wording, not an argument any of them makes.",
+            "bn": "ইবন কাসীর একই মোড়ে পৌঁছান আরেক জায়গার আয়াত ধরে। তাঁর মতে ২৩:১৩ আয়াতের সর্বনাম ফিরেছে মানবজাতির দিকে, যেমন ৩২:৭ ও ৩২:৮ আয়াতে: তিনি মানুষের সৃষ্টি শুরু করেছেন মাটি থেকে, তারপর তার বংশধর বানিয়েছেন তুচ্ছ পানির নির্যাস থেকে। সেখানে দুই শুরুকে স্পষ্ট কথায় আলাদা করা আছে। অথচ ৩২:৮ আয়াতে সুলালা শব্দটি বসেছে পানির সঙ্গে, আর দ্বিতীয় মতটি এখানেও শব্দটিকে সেভাবেই শোনে। শেষ কথাটা শব্দের দিকে তাকিয়ে করা মন্তব্য, তাঁদের কারও দেওয়া যুক্তি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Soil From Every Place",
+          "bn": "সব জায়গার মাটি"
+        },
+        "p": [
+          {
+            "en": "From which ground was the clay taken? At-Tabari defines the sulala as what is drawn from every soil, and adds that this is why Adam (AS) was created from soil taken from the surface of the earth. Al-Baghawi passes on the same wording, drawn from every soil, beside the view that man here is Adam. Al-Muyassar has clay taken from the whole earth, and as-Sa'di too says it was drawn and taken from all of it. No region is named by any of them.",
+            "bn": "মাটিটা নেওয়া হয়েছিল কোন জমিন থেকে? তাবারী সুলালার সংজ্ঞা দেন এভাবে: যা প্রতিটি মাটি থেকে টেনে বের করা। তিনি যোগ করেন, এ কারণেই আদম (আঃ)-এর সৃষ্টি জমিনের উপরিভাগ থেকে নেওয়া মাটি দিয়ে। মানুষ বলতে এখানে আদম, এ মতের পাশে বাগাভীও একই কথা আনেন: প্রতিটি মাটি থেকে টেনে আনা। মুয়াসসার বলে সারা পৃথিবী থেকে নেওয়া মাটি। সা'দীর কথাতেও তা টেনে আনা হয়েছে, নেওয়া হয়েছে গোটা জমিন থেকে। কোনো বিশেষ অঞ্চলের নাম তাঁদের কেউ নেন না।"
+          },
+          {
+            "en": "Ibn Kathir attaches a hadith here. He gives it from Ahmad, through Abu Musa (RA), and notes that Abu Dawud and at-Tirmidhi relate it too. At-Tirmidhi's version (2955), which he grades hasan sahih, is quoted whole in the reflection on 15:28. Its gist is that Adam (AS) was created from a handful taken from all the earth, and that his children came out as varied as the earth itself. As-Sa'di's note on this verse closely follows the end of that report, though he does not name it.",
+            "bn": "ইবন কাসীর এখানে একটি হাদীস যুক্ত করেন। তিনি তা এনেছেন আহমাদের সূত্রে, আবু মূসা (রাঃ) থেকে, আর জানান যে আবু দাউদ ও তিরমিযীও এটি বর্ণনা করেছেন। তিরমিযীর বর্ণনাটি (২৯৫৫), যাকে তিনি হাসান সহীহ বলেছেন, ১৫:২৮ আয়াতের আলোচনায় পুরোটা দেওয়া আছে। সারকথা হলো, আদম (আঃ)-কে সৃষ্টি করা হয়েছে সারা জমিন থেকে নেওয়া এক মুঠো মাটি দিয়ে, আর তাঁর সন্তানেরাও হয়েছে জমিনের মতোই নানা রকম। এ আয়াতে সা'দীর কথা সেই বর্ণনার শেষ অংশের খুব কাছাকাছি, যদিও তিনি এর নাম নেন না।"
+          },
+          {
+            "en": "This has to be read as it stands. The handful came from everywhere, and neither the verse nor the report sets any people above another. Nobody may take from it a licence to look down on any living person, community or nation. The commentators differ over whether man here is Adam (AS) or his children. On either reading there is one origin, and everyone who hears the verse shares it.",
+            "bn": "কথাটা যেমন আছে তেমনই পড়তে হবে। মুঠোটা নেওয়া হয়েছিল সব জায়গা থেকে, আর আয়াত বা বর্ণনা, কোনোটাই কোনো জাতিকে অন্যের উপরে বসায় না। তাই জীবিত কোনো মানুষ, সম্প্রদায় বা জাতিকে ছোট করে দেখার কোনো অনুমতি এখানে নেই। মানুষ বলতে আদম (আঃ), নাকি তাঁর সন্তানেরা, এ নিয়ে তাফসীরকারদের মত আলাদা। কিন্তু যেভাবেই পড়ুন, উৎস একটাই, আর আয়াতের প্রত্যেক শ্রোতা তার শরিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pure Clay, Then Clay and Seed",
+          "bn": "খাঁটি মাটি, তারপর মাটি ও শুক্র"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds a line of his own, marked with qultu, I say. From clay means from pure clay, he writes; as for Adam's child, he is from clay and seed, as explained at the beginning of Surah al-An'am. So the phrase belongs to Adam (AS) without any addition, and to the rest of us through him. Just before that line he puts it more briefly: the origin is Adam, and Adam is from clay.",
+            "bn": "কুরতুবী নিজের একটি কথাও যোগ করেন, শুরুতে লেখেন কুলতু, আমি বলি। মাটি থেকে মানে খাঁটি মাটি থেকে। আর আদমের সন্তান মাটি ও শুক্র, দুই-ই থেকে, যেমন তিনি সূরা আনআমের শুরুতে বুঝিয়ে এসেছেন। তাই কথাটা আদম (আঃ)-এর বেলায় খাটে আর কিছু যোগ না করেই, আর আমাদের বেলায় খাটে তাঁর মাধ্যমে। ঠিক এর আগে কথাটা তিনি আরও সংক্ষেপে বলেন: মূল হলেন আদম, আর আদম মাটি থেকে।"
+          },
+          {
+            "en": "The language had already joined the two. At-Tabari says the Arabs call a man's child, and his seed, his salil and his sulala, because both are drawn out of him; al-Baghawi and al-Qurtubi say much the same. So the word this verse uses for what came out of the clay was also a word for somebody's child. The verse asks parent and child together to look further back, to the clay both of them came from.",
+            "bn": "আরবি ভাষা দুটিকে আগেই এক সুতোয় বেঁধে রেখেছিল। তাবারী বলেন, আরবরা কারও সন্তানকে, তার শুক্রকেও, বলে তার সালীল ও সুলালা, কারণ দুটিই তার থেকে বের হয়ে আসা। বাগাভী ও কুরতুবীর কথাও প্রায় একই। তার মানে, মাটি থেকে যা বের হলো তার জন্য আয়াত যে শব্দ বেছেছে, কারও সন্তান বোঝাতেও সেই শব্দ চলত। আয়াত মা-বাবা আর সন্তান, সবাইকে আরও পেছনে তাকাতে বলে, সেই মাটির দিকে যেখান থেকে সবাই এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First in a Count of Seven",
+          "bn": "সাতের গণনায় প্রথম"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an counts seven stages in this passage and puts the extract of clay first. The count is its own; the stages belong to 23:14 and are followed in the reflection there. It also retells, from al-Qurtubi, a conversation in which Ibn 'Abbas (RA) reasons from such a count about the Night of Decree. That report is only mentioned here, and no date is taken from it. Apart from the handful of earth, no other hadith is attached to this verse itself in the commentaries read here, and none of them gives an occasion for its revelation.",
+            "bn": "মাআরিফুল কুরআন এ অংশে সাতটি ধাপ গোনে, আর মাটির নির্যাসকে রাখে সবার আগে। গণনাটা তার নিজের। ধাপগুলোর জায়গা ২৩:১৪ আয়াতে, সেখানকার আলোচনাতেই তা আছে। কুরতুবীর বরাতে সে এক কথোপকথনও শোনায়, যেখানে ইবন আব্বাস (রাঃ) এমন এক গণনা থেকে লাইলাতুল কদর নিয়ে যুক্তি টানেন। বর্ণনাটির শুধু উল্লেখ রইল, তা থেকে কোনো তারিখ নেওয়া হলো না। এক মুঠো মাটির বর্ণনাটি ছাড়া এখানে পড়া তাফসীরগুলোতে এ আয়াতের সঙ্গে আর কোনো হাদীস নেই, নাযিলের কোনো উপলক্ষও কেউ বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Between the Soil and Firdaws",
+          "bn": "মাটি আর ফিরদাউসের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Set the verse back where it stands. Behind it is al-Firdaws, promised to people who are humble in prayer and keep their trusts. Ahead of it are a drop, a death and a raising (23:13 to 23:16). Between them comes this short sentence about clay. It does not shame the reader, for the heirs of 23:11 were made from the same earth. It does take one thing away: the idea that we began with something to boast of. None of us chose the clay, and none of us did the drawing out.",
+            "bn": "আয়াতটাকে তার নিজের জায়গায় ফিরিয়ে রাখুন। পেছনে ফিরদাউস, যার প্রতিশ্রুতি তাদের জন্য যারা নামাযে বিনয়ী আর আমানত রক্ষা করে। সামনে শুক্রবিন্দু, মৃত্যু আর পুনরুত্থান (২৩:১৩ থেকে ২৩:১৬)। মাঝখানে মাটি নিয়ে এই ছোট্ট বাক্য। পাঠককে তা লজ্জা দেয় না, কারণ ২৩:১১ আয়াতের উত্তরাধিকারীরাও এই একই মাটির মানুষ। তবে সে একটা জিনিস কেড়ে নেয়: আমাদের শুরুতে গর্ব করার মতো কিছু ছিল, এই ধারণা। মাটিটা আমরা কেউ বেছে নিইনি, সেখান থেকে নিজেকে কেউ বেরও করে আনিনি।"
+          },
+          {
+            "en": "That can be carried into an ordinary day. When praise makes me feel large, I can remember the clay. When someone looks small to me because of their work, their accent or their family, I can remember that we were drawn from one place. And when I despair of changing, I can remember that the One who brought a living man out of wet earth is not short of power over a heart. The verse says We created. The beginning was His doing, and what I am still to become is in His hands too.",
+            "bn": "কথাটা সাধারণ একটা দিনেও সঙ্গে রাখা যায়। প্রশংসা শুনে নিজেকে যখন বড় মনে হয়, তখন মনে করতে পারি মাটির কথা। কারও পেশা, মুখের ভাষা বা বংশ দেখে তাকে যখন ছোট লাগে, তখন মনে করতে পারি, আমরা এসেছি এক জায়গা থেকেই। আর নিজেকে বদলানোর আশা যখন ফুরিয়ে আসে, তখন মনে করতে পারি, ভেজা মাটি থেকে যিনি জীবন্ত মানুষ বের করে এনেছেন, একটা অন্তর বদলানো তাঁর কুদরতের বাইরে নয়। আয়াত বলছে, আমি সৃষ্টি করেছি। শুরুটা তাঁর হাতে হয়েছে, সামনে আমি যা হব তা-ও তাঁরই হাতে।"
+          }
+        ]
+      }
+    ]
+  },
   "23:14": {
     "sections": [
       {

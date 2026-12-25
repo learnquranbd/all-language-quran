@@ -63613,6 +63613,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let what you have lead you to thank Allah, not to measure a companion against it; no one becomes greater through things that stand outside them.",
     "lessonBn": "যা পেয়েছেন, তা যেন আপনাকে আল্লাহর শোকরের দিকে নেয়, সাথীকে মাপার দিকে নয়। বাইরের জিনিসে কেউ বড় হয়ে যায় না।"
+  },
+  "23:12": {
+    "reflectionEn": "The verses before this one end in the highest Garden. This one begins in the mud. A human being, it says, was drawn out of clay, the way a hair is drawn out of dough or a blade out of its sheath. Some take it as the first man, others as all his children, but both roads lead back to the same earth. I had no say in that beginning. I did not choose the soil, and I did not lift myself out of it. So what am I boasting about when I set my family, my colour or my country above someone else's? And if He could bring a living person out of wet earth, why do I speak as though my own heart were past changing?",
+    "reflectionBn": "আগের আয়াতগুলো শেষ হয়েছে সবচেয়ে উঁচু জান্নাতে। এ আয়াত শুরু হচ্ছে কাদামাটি থেকে। মানুষকে মাটি থেকে টেনে বের করে আনা হয়েছে, যেমন আটার তাল থেকে চুল টেনে আনা হয়, খাপ থেকে তলোয়ার। কেউ বলেন এ কথা প্রথম মানুষটির, কেউ বলেন তাঁর সব সন্তানের। দুই পথই গিয়ে মেশে একই মাটিতে। সেই শুরুতে আমার কোনো হাত ছিল না। মাটিটা আমি বেছে নিইনি, নিজেকে সেখান থেকে তুলেও আনিনি। তাহলে নিজের বংশ, গায়ের রং বা দেশকে অন্যের চেয়ে বড় করে দেখানোর সময় আমি আসলে কী নিয়ে গর্ব করছি? আর ভেজা মাটি থেকে যিনি জীবন্ত মানুষ বের করে আনেন, তাঁর সামনে আমি কেন এমনভাবে কথা বলি, যেন আমার মনটা আর বদলানোর নয়?",
+    "pointsEn": [
+      "What do I most like people to know about my background, and how does it look beside the word clay?",
+      "Whom do I quietly place below me because of their colour, family, work or accent?",
+      "When did I last thank Allah for the simple fact that He made me?",
+      "What in myself have I given up on, as if the One who made a person from earth could not change it?",
+      "When I look at my parents or my children, do I remember that all of us were drawn from one beginning?"
+    ],
+    "pointsBn": [
+      "নিজের বংশপরিচয়ের কোন কথাটা মানুষকে জানাতে আমার সবচেয়ে ভালো লাগে? মাটি শব্দটার পাশে রাখলে সেটা কেমন দেখায়?",
+      "গায়ের রং, বংশ, পেশা বা মুখের ভাষার কারণে কাকে আমি মনে মনে নিজের চেয়ে নিচে রাখি?",
+      "আল্লাহ আমাকে সৃষ্টি করেছেন, শুধু এটুকুর জন্য শেষ কবে তাঁর শোকর আদায় করেছি?",
+      "নিজের কোন দোষটার ব্যাপারে আমি হাল ছেড়ে দিয়েছি, যেন মাটি থেকে যিনি মানুষ বানান তিনি তা বদলাতে পারবেন না?",
+      "মা-বাবা বা সন্তানের দিকে তাকিয়ে আমার কি মনে পড়ে, আমাদের সবার শুরু এক জায়গা থেকে?"
+    ],
+    "lessonEn": "You did not lift yourself out of the clay; Allah drew you out. Meet every person as someone of the same origin, and ask Him to go on shaping your heart.",
+    "lessonBn": "মাটি থেকে আপনি নিজে উঠে আসেননি, আল্লাহই আপনাকে বের করে এনেছেন। প্রত্যেক মানুষকে একই উৎসের মানুষ হিসেবে দেখুন, আর আপনার অন্তরটা গড়ে দেওয়ার জন্য তাঁর কাছেই চান।"
   }
 };
 
