@@ -295,6 +295,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "Taken Out of What?",
+          "bn": "কী থেকে আলাদা করা"
+        },
+        "p": [
+          {
+            "en": "Illa alladhina 'ahadtum mina al-mushrikin: except those of the idolaters with whom you made a treaty. Three verses of declaration have gone by, and the fourth opens with except. What follows is a description and an order. The description has two parts: they then fell short toward you in nothing, and they backed no one against you. The order is short: so complete for them their treaty to its term. Then comes a reason that does not mention treaties at all: indeed Allah loves those who fear Him.",
+            "bn": "ইল্লাল্লাযীনা আহাদতুম মিনাল মুশরিকীন: তবে মুশরিকদের মধ্যে যাদের সঙ্গে তোমরা চুক্তি করেছ, তারা ছাড়া। আগের তিনটি আয়াত জুড়ে ঘোষণা চলেছে, আর চতুর্থ আয়াত শুরুই হলো 'তবে' দিয়ে। এরপর আসে একটা পরিচয় আর একটা হুকুম। পরিচয়ের দুটি দিক: এরপর তারা তোমাদের প্রতি কোনো কিছুতে ঘাটতি রাখেনি, আর তোমাদের বিরুদ্ধে কাউকে মদদ দেয়নি। হুকুমটা ছোট: তাহলে তাদের চুক্তি তাদের মেয়াদ পর্যন্ত পূর্ণ করো। শেষে আসে একটা কারণ, যেখানে চুক্তির নামও নেই: নিশ্চয়ই আল্লাহ মুত্তাকীদের ভালোবাসেন।"
+          },
+          {
+            "en": "An exception has to be taken out of something, and the commentators do not all point to the same place. Al-Baghawi goes back to the first line of the surah: the severance from Allah and His Messenger is declared to those of the idolaters you had treaties with, except for the treaty of these. At-Tabari reads it from the announcement in 9:3: Allah is free of the idolaters, and so is His Messenger, except for the treaty of those you made a treaty with. On both readings it is the severance itself that stops short of this group.",
+            "bn": "ব্যতিক্রম মানেই কিছু একটা থেকে আলাদা করা। কী থেকে, তা নিয়ে তাফসীরকারেরা সবাই এক জায়গা দেখান না। বাগাভী ফিরে যান সূরার প্রথম লাইনে। যে মুশরিকদের সঙ্গে তোমাদের চুক্তি ছিল, তাদের প্রতি আল্লাহ ও তাঁর রসূলের পক্ষ থেকে সম্পর্কচ্ছেদ, তবে এদের চুক্তি তার বাইরে। তাবারী একে পড়েন ৯:৩-এর ঘোষণা থেকে। আল্লাহ মুশরিকদের থেকে মুক্ত, তাঁর রসূলও, তবে যাদের সঙ্গে তোমরা চুক্তি করেছ তাদের চুক্তি ছাড়া। দুই পাঠেই খোদ সম্পর্কচ্ছেদটা এই দলের কাছে এসে থেমে যায়।"
+          },
+          {
+            "en": "Ibn Kathir takes it out of something else, the four months of 9:2. That limit, he says, was for whoever had an open treaty with no date: he was given four months to travel the land and save himself wherever he wished. Whoever had a fixed term is excepted, and his respite is the term that was struck with him. As-Sa'di speaks of a complete, unrestricted severance from all the idolaters, out of which these are taken; the Muyassar says only that they are excepted from the preceding ruling.",
+            "bn": "ইবন কাসীর ব্যতিক্রমটা ধরেন অন্য জায়গা থেকে, ৯:২-এর ৪ মাস থেকে। তাঁর কথায়, এই সীমা ছিল তার জন্য, যার চুক্তি খোলা, কোনো তারিখ বাঁধা নেই। সে ৪ মাস পেল, দেশময় চলাফেরা করে যেখানে খুশি নিজেকে বাঁচানোর জন্য। যার চুক্তির মেয়াদ বাঁধা, সে এর বাইরে। তার সময় সেই মেয়াদ পর্যন্ত, যা তার সঙ্গে ঠিক হয়েছিল। সা'দী বলেন সব মুশরিক থেকে পূর্ণ ও শর্তহীন সম্পর্কচ্ছেদের কথা, যার ভেতর থেকে এদের আলাদা করা হলো। মুয়াসসার শুধু বলে, আগের হুকুম থেকে এরা বাদ।"
+          },
+          {
+            "en": "Al-Qurtubi asks what kind of exception this is. His first answer is an exception tied to what came before it: Allah is free of the idolaters, except those under treaty, for the length of their treaty. Under the words it is said he gives another, an exception cut off from the sentence before it: Allah is free of them, but those with whom you made a treaty, and who then stood firm on it, complete their treaty for them. The command does not change between the two. Either way, the believers owe these people the rest of their term.",
+            "bn": "কুরতুবী প্রশ্ন তোলেন, এটা কোন ধরনের ব্যতিক্রম। প্রথম জবাবে তিনি একে আগের কথার সঙ্গে জোড়া ব্যতিক্রম বলেন: আল্লাহ মুশরিকদের থেকে মুক্ত, তবে চুক্তিবদ্ধরা ছাড়া, তাদের চুক্তির মেয়াদকালে। অন্য জবাবটা আনেন 'বলা হয়েছে' বলে। এটা আগের বাক্য থেকে বিচ্ছিন্ন ব্যতিক্রম: আল্লাহ তাদের থেকে মুক্ত, কিন্তু যাদের সঙ্গে তোমরা চুক্তি করেছ আর তারা সে চুক্তিতে অটল থেকেছে, তাদের চুক্তি পূর্ণ করো। দুই জবাবে হুকুমটা বদলায় না। যেভাবেই পড়া হোক, এই মানুষদের বাকি মেয়াদটুকু মুমিনদের কাছে পাওনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Treaty With a Date",
+          "bn": "তারিখ বাঁধা চুক্তি"
+        },
+        "p": [
+          {
+            "en": "For Ibn Kathir the date comes with a condition. He states the rule for whoever had a treaty with the Messenger of Allah ﷺ: it runs to its term, provided the other party does not break it and does not side with anyone against the Muslims. That, he says, is the party toward whom protection and treaty are honoured up to the term. At-Tabari relays something close from Ibn Ishaq, who explains the words as the particular treaty, up to a named term.",
+            "bn": "ইবন কাসীরের কাছে তারিখের সঙ্গে একটা শর্তও আছে। রসূলুল্লাহ ﷺ-এর সঙ্গে যার চুক্তি ছিল, তার চুক্তি চলবে মেয়াদ পর্যন্ত। শর্ত হলো, অপর পক্ষ চুক্তি ভাঙবে না, মুসলমানদের বিরুদ্ধে কাউকে মদদও দেবে না। তিনি বলেন, এমন পক্ষের সঙ্গেই নিরাপত্তা আর চুক্তির কথা মেয়াদ পর্যন্ত রাখা হয়। তাবারী ইবন ইসহাক থেকে এর কাছাকাছি কথা আনেন। তাঁর ব্যাখ্যায় এটা বিশেষ চুক্তি, নির্দিষ্ট মেয়াদ পর্যন্ত।"
+          },
+          {
+            "en": "At-Tabari also relays from Ibn 'Abbas (RA) a reckoning with a calendar in it. The term of those idolaters who had a treaty before Bara'a came down was four months, from the day it was announced to the tenth of Rabi' al-Akhir. If they broke their treaty and backed an enemy, they had no treaty. If they kept what was between them and the Messenger of Allah ﷺ and backed no enemy against him, he was commanded to render them their treaty and be true to it.",
+            "bn": "তাবারী ইবন আব্বাস (রাঃ) থেকে একটা হিসাবও আনেন, যেখানে দিন-তারিখ আছে। সূরা বারাআত নাজিলের আগে যে মুশরিকদের চুক্তি ছিল, তাদের সময় ৪ মাস, ঘোষণার দিন থেকে রবিউল আখিরের ১০ তারিখ পর্যন্ত। তারা যদি চুক্তি ভাঙে আর কোনো শত্রুকে মদদ দেয়, তাহলে তাদের আর চুক্তি নেই। আর যদি রসূলুল্লাহ ﷺ-এর সঙ্গে নিজেদের চুক্তি রক্ষা করে, তাঁর বিরুদ্ধে কোনো শত্রুকে মদদ না দেয়, তাহলে তাঁর উপর হুকুম হলো তাদের চুক্তি আদায় করা আর তাতে অটল থাকা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nine Months, or Four",
+          "bn": "নয় মাস, নাকি চার"
+        },
+        "p": [
+          {
+            "en": "Were these a particular people? Al-Baghawi names them: Banu Damra, a clan of Kinana. Nine months of their term were still to run, and Allah commanded His Messenger ﷺ to complete it. He gives the cause in the verse's own terms: they had not broken the treaty, and that, he says, is the meaning of they fell short toward you in nothing. Al-Qurtubi mentions the same clan more cautiously, under the words it is said: that this is particular, and Banu Damra alone are meant.",
+            "bn": "এরা কি নির্দিষ্ট কোনো দল? বাগাভী নাম বলেন: বনু দামরা, কিনানার একটা গোত্র। তাদের মেয়াদের তখনো ৯ মাস বাকি, আর আল্লাহ তাঁর রসূল ﷺ-কে হুকুম দিলেন তা শেষ পর্যন্ত পূর্ণ করতে। কারণটাও বাগাভী বলেন আয়াতের কথা ধরেই: তারা চুক্তি ভাঙেনি, আর তোমাদের প্রতি ঘাটতি না রাখার অর্থ এটাই। কুরতুবী একই গোত্রের কথা আনেন একটু সাবধানে, 'বলা হয়' বলে: কথাটা বিশেষ, উদ্দেশ্য কেবল বনু দামরা।"
+          },
+          {
+            "en": "Qatada, in at-Tabari, names others: the idolaters of Quraysh, with whom the Messenger of Allah ﷺ made a treaty at the time of al-Hudaybiyah. Four months of it were left after the Day of Sacrifice, and Allah commanded His Prophet ﷺ to keep it with them to its term. Ibn Kathir names nobody here, and neither does the line at-Tabari relays from Ibn Ishaq. So there are two names and one open description, and the commentaries on this verse do not settle it. The dates that weigh against Quraysh are set out in the reflection on 9:7.",
+            "bn": "তাবারীর বর্ণনায় কাতাদা বলেন অন্য নাম: কুরাইশের মুশরিকরা, হুদায়বিয়ার সময় যাদের সঙ্গে রসূলুল্লাহ ﷺ চুক্তি করেছিলেন। কুরবানির দিনের পর সেই মেয়াদের ৪ মাস বাকি ছিল, আর আল্লাহ তাঁর নবী ﷺ-কে তা মেয়াদ পর্যন্ত রক্ষা করার হুকুম দিলেন। ইবন কাসীর এখানে কারও নাম নেন না। ইবন ইসহাকের যে কথা তাবারী এখানে আনেন, তাতেও নাম নেই। তাহলে পাওয়া গেল দুটি নাম আর একটা খোলা বর্ণনা, এ আয়াতের তাফসীরে যার মীমাংসা হয়নি। কুরাইশের বিপক্ষে তারিখের যুক্তিটা আছে ৯:৭-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Short in Nothing",
+          "bn": "কোনো শর্তে ঘাটতি নেই"
+        },
+        "p": [
+          {
+            "en": "Thumma lam yanqusukum shay'an: then they did not fall short toward you in anything. At-Tabari supplies what the shortfall would be in: anything of the treaty you made with them. Al-Qurtubi says: anything of the treaty's conditions. So the measure is the terms themselves. The clause does not weigh what these people believed, nor ask what they felt about the Muslims. And shay'an, anything, means that even a minor term is not left out of the count.",
+            "bn": "সুম্মা লাম ইয়ানকুসূকুম শাইআন: এরপর তারা তোমাদের প্রতি কোনো কিছুতে ঘাটতি রাখেনি। কীসে ঘাটতি, তাবারী সেটা জুড়ে দেন: তাদের সঙ্গে করা তোমাদের চুক্তির কোনো কিছুতে। কুরতুবী বলেন, চুক্তির শর্তগুলোর কোনোটাতে। তাহলে মাপকাঠি হলো খোদ শর্তগুলো। এই মানুষদের বিশ্বাস কী, এ কথায় তা মাপা হয়নি। মুসলমানদের নিয়ে তাদের মনে কী ছিল, সে প্রশ্নও ওঠেনি। আর শাইআন, অর্থাৎ কোনো কিছু, এ শব্দের কারণে ছোটখাটো শর্তও হিসাব থেকে বাদ পড়ে না।"
+          },
+          {
+            "en": "Al-Qurtubi hears a second group behind these words. They show, he says, that among the people of the treaties were some who betrayed their treaty and some who stood by it faithfully. So Allah gave His Prophet ﷺ leave to end the treaty of those who betrayed, and ordered faithfulness, up to the term, toward those who remained on theirs. Both groups went by the name idolaters. The verse does not deal with them by the name; it deals with each by what it did with its word.",
+            "bn": "এই কথার আড়ালে কুরতুবী আরেকটা দলকেও দেখতে পান। তাঁর মতে, কথাটা থেকে বোঝা যায়, চুক্তিবদ্ধদের মধ্যে কেউ চুক্তির খেয়ানত করেছিল, আর কেউ কথা রেখে অটল ছিল। যারা খেয়ানত করেছে, তাদের চুক্তি শেষ করার অনুমতি আল্লাহ তাঁর নবী ﷺ-কে দিলেন। যারা চুক্তিতে রইল, তাদের সঙ্গে মেয়াদ পর্যন্ত কথা রাখার হুকুম দিলেন। মুশরিক নামটা দুই দলেরই। তবু আয়াত নাম দেখে সবার সঙ্গে এক ব্যবহার করেনি। কে নিজের দেওয়া কথার সঙ্গে কী করেছে, ব্যবহার হয়েছে তা দেখে।"
+          },
+          {
+            "en": "Wa lam yuzahiru 'alaykum ahadan: and they did not back anyone against you. Al-Baghawi and al-Qurtubi both gloss it in a word, they did not help. At-Tabari lists what such help would have been: assisting your enemy with their own persons, or with weapons, horses or men. Ibn Kathir words it as siding with others against the Muslims. The second test closes a gap the first might have left. A party can keep every line of a treaty with its own hands and still arm somebody else, and the verse counts that too.",
+            "bn": "ওয়া লাম ইউযাহিরূ আলাইকুম আহাদান: আর তোমাদের বিরুদ্ধে কাউকে মদদ দেয়নি। বাগাভী আর কুরতুবী দুজনেই এক কথায় বোঝান: সাহায্য করেনি। সেই সাহায্য কেমন হতে পারত, তাবারী তার তালিকা দেন: নিজেরা সশরীরে গিয়ে তোমাদের শত্রুর পাশে দাঁড়ানো, অথবা অস্ত্র, ঘোড়া বা লোক দিয়ে। ইবন কাসীরের ভাষায়, অন্যদের সঙ্গে মিলে মুসলমানদের বিরুদ্ধে যাওয়া। প্রথম শর্তে যে ফাঁক থেকে যেতে পারত, দ্বিতীয়টা তা বন্ধ করে। কেউ নিজের হাতে চুক্তির প্রতিটা লাইন মেনেও অন্যের হাতে অস্ত্র তুলে দিতে পারে। আয়াত সেটাও হিসাবে ধরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To the Last of the Term",
+          "bn": "মেয়াদের শেষ দিন পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "Fa-atimmu ilayhim 'ahdahum ila muddatihim: so complete for them their treaty to their term. At-Tabari explains: be true to them in the treaty you made with them, and set up no war against them until the term between you and them has run out. He relays as-Suddi's gloss of the term as their appointed time, and the Muyassar says to complete it to its fixed end. Nothing new is asked of the other side here.",
+            "bn": "ফা-আতিম্মূ ইলাইহিম আহদাহুম ইলা মুদ্দাতিহিম: তাহলে তাদের চুক্তি তাদের মেয়াদ পর্যন্ত পূর্ণ করো। তাবারী বুঝিয়ে বলেন, তাদের সঙ্গে যে চুক্তি করেছ তা রক্ষা করো, আর দুই পক্ষের মাঝের মেয়াদ না ফুরানো পর্যন্ত তাদের বিরুদ্ধে কোনো যুদ্ধ দাঁড় করিয়ো না। তিনি সুদ্দী থেকে মেয়াদের অর্থ আনেন: তাদের নির্ধারিত সময়। মুয়াসসার বলে, চুক্তিটা তার বেঁধে দেওয়া শেষ সীমা পর্যন্ত পূর্ণ করো। এই হুকুমে অপর পক্ষের কাছে নতুন কিছু চাওয়া হয়নি।"
+          },
+          {
+            "en": "How long could that be? Al-Qurtubi answers briefly: even if it is more than four months. The respite of 9:2, then, is no ceiling on a treaty that was kept. As-Sa'di leaves it open in both directions, whether the term was short or long, and gives the reason: Islam does not command treachery, it commands keeping faith. He says this about a treaty with idolaters, in the middle of a declared severance. His reason is not about who the other party is. It is about what Islam orders from those who follow it.",
+            "bn": "সেই সময় কতটা লম্বা হতে পারে? কুরতুবী সংক্ষেপে জবাব দেন: ৪ মাসের বেশি হলেও। মানে, যে চুক্তি রক্ষা করা হয়েছে, ৯:২-এর ৪ মাস তার সীমা বেঁধে দেয় না। সা'দী দুই দিকই খোলা রাখেন, মেয়াদ কম হোক বা বেশি, আর কারণটাও বলেন: ইসলাম খেয়ানতের হুকুম দেয় না, হুকুম দেয় কথা রাখার। কথাটা তিনি বলছেন মুশরিকদের সঙ্গে চুক্তি নিয়ে, সম্পর্কচ্ছেদের ঘোষণার মাঝখানে। তাঁর দেওয়া কারণ অপর পক্ষের পরিচয় নিয়ে নয়। ইসলাম নিজের অনুসারীদের কী হুকুম দেয়, কারণটা তা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Loved for What They Guard",
+          "bn": "যা বাঁচিয়ে চলেন মুত্তাকীরা"
+        },
+        "p": [
+          {
+            "en": "Inna Allaha yuhibbu al-muttaqin: indeed Allah loves those who fear Him. The commentators differ only in how wide they open the word. Ibn Kathir keeps it to the matter at hand: Allah is urging them to be faithful in this, and those who fear Him are those who keep their treaty. At-Tabari makes it general: Allah loves whoever fears Him by obeying Him, performing His obligations and avoiding disobedience. As-Sa'di and the Muyassar say, in nearly the same words, those who did what they were commanded and guarded against shirk, treachery and other sins.",
+            "bn": "ইন্নাল্লাহা ইউহিব্বুল মুত্তাকীন: নিশ্চয়ই আল্লাহ মুত্তাকীদের ভালোবাসেন। তাফসীরকারদের পার্থক্য শুধু এটুকু, শব্দটা কে কতখানি চওড়া ধরেন। ইবন কাসীর একে হাতের বিষয়েই রাখেন: আল্লাহ এই চুক্তি রক্ষায় উৎসাহ দিচ্ছেন, আর মুত্তাকী মানে যারা নিজেদের চুক্তি পূর্ণ করে। তাবারী কথাটা ব্যাপক রাখেন: আল্লাহ তাকে ভালোবাসেন, যে আনুগত্য দিয়ে তাঁকে ভয় করে, ফরজ আদায় করে আর নাফরমানি থেকে দূরে থাকে। সা'দী আর মুয়াসসার প্রায় একই ভাষায় বলেন: যারা হুকুম পালন করেছে, আর শিরক, খেয়ানত ও অন্য গুনাহ থেকে বেঁচে থেকেছে।"
+          },
+          {
+            "en": "Two links to other verses are this article's own; none of the commentaries read here makes them. 3:76 joins the same two things in a single line: whoever fulfils his pledge and fears Allah, then indeed Allah loves those who fear Him. 8:58 shows the other side; after the order to throw a treaty back openly where treachery is feared, it says that indeed Allah does not love the treacherous. And 9:7 closes on the very words of our verse, after the order to stay straight with those who stay straight.",
+            "bn": "অন্য দুটি আয়াতের সঙ্গে নিচের মিলটা এই লেখার নিজের, এখানে পড়া কোনো তাফসীর তা দেখায়নি। ৩:৭৬ এক লাইনে একই দুটি জিনিস জোড়ে: যে নিজের অঙ্গীকার পূর্ণ করে আর আল্লাহকে ভয় করে, নিশ্চয়ই আল্লাহ মুত্তাকীদের ভালোবাসেন। ৮:৫৮ দেখায় উল্টো দিক। সেখানে খেয়ানতের আশঙ্কা থাকলে চুক্তি খোলাখুলি ফিরিয়ে দেওয়ার হুকুমের পর বলা হয়েছে, নিশ্চয়ই আল্লাহ খেয়ানতকারীদের ভালোবাসেন না। আর ৯:৭ শেষ হয়েছে হুবহু এ আয়াতের কথায়, যারা সোজা থাকে তাদের সঙ্গে সোজা থাকার হুকুমের পর।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an takes from this ending a warning for the believers themselves. They should be as careful as they can in fulfilling a pledge they have given, and never go looking for lame excuses or strained interpretations that would let them out of it. That goes further than a ban on open breach. A treaty can be broken in plain sight, and it can also be broken by reading it cleverly. On this reading taqwa reaches both: it stands guard over how a man reads the words he himself gave.",
+            "bn": "মাআরিফুল কুরআন এই সমাপ্তি থেকে মুমিনদের নিজেদের জন্যই একটা সতর্কবার্তা নেয়। দেওয়া কথা রাখতে তারা যেন যতটা পারে সাবধান থাকে। খোঁড়া অজুহাত আর টেনে আনা ব্যাখ্যা খুঁজে যেন চুক্তি থেকে বেরোনোর পথ না বানায়। শুধু প্রকাশ্যে চুক্তি ভাঙার নিষেধের চেয়ে কথাটা আরও দূর পর্যন্ত যায়। চুক্তি সবার সামনে ভাঙা যায়, আবার চালাকি করে তার অর্থ ঘুরিয়েও ভাঙা যায়। এ পাঠে তাকওয়া দুটোকেই ছোঁয়। নিজের দেওয়া কথাটা মানুষ কীভাবে পড়ে, তাকওয়া সেখানেও পাহারা দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Treaties of the Ninth Year",
+          "bn": "নবম হিজরির সেই চুক্তিগুলো"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse; Ibn Kathir only says that the narrations on it have gone before. One of the four things 'Ali (RA) was sent to announce at that year's pilgrimage was that whoever had a treaty with the Prophet ﷺ, it runs to its term; that narration is in the reflection on 9:3. The Companion who called out for faithfulness in the middle of a march is in the reflection on 9:7.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি। ইবন কাসীর শুধু বলেন, এ নিয়ে হাদীসগুলো আগেই গেছে। সে বছরের হজে আলী (রাঃ)-কে চারটি কথা জানাতে পাঠানো হয়েছিল। তার একটি ছিল, নবী ﷺ-এর সঙ্গে যার চুক্তি আছে, তা মেয়াদ পর্যন্ত চলবে। সেই বর্ণনা আছে ৯:৩-এর আলোচনায়। আর যে সাহাবী এক অভিযানের মাঝখানে কথা রাখার ডাক দিয়েছিলেন, তাঁর বর্ণনা আছে ৯:৭-এর আলোচনায়।"
+          },
+          {
+            "en": "The verse belongs to the ninth year of the Hijra and to the treaties the Prophet ﷺ and his community then held. It describes what the text describes: one group, known by its conduct, kept out of a severance and owed the rest of its term. It licenses nothing against any living person or community, and no treaty of any later day is measured by it here.",
+            "bn": "আয়াতটা হিজরি নবম বছরের, আর নবী ﷺ ও তাঁর উম্মতের সে সময়কার চুক্তিগুলো নিয়ে। পাঠে যা আছে, আয়াত তা-ই বর্ণনা করে: একটা দল, যাদের চেনানো হয়েছে তাদের আচরণ দিয়ে, সম্পর্কচ্ছেদের বাইরে রইল, আর তাদের বাকি মেয়াদটুকু পাওনা রইল। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। পরের কোনো যুগের কোনো চুক্তিকেও এখানে এ আয়াত দিয়ে মাপা হচ্ছে না।"
+          },
+          {
+            "en": "What stays with the reader is the order of things. Before the passage reaches the fighting of 9:5, it stops to protect those who kept their word. The believers were not asked whether they liked these people, and the severance declared all around them did not make this treaty any lighter. They were told to see out the days that remained. And the love named at the end is for those who do so out of fear of Allah.",
+            "bn": "পাঠকের কাছে থেকে যায় কথার এই ক্রমটা। ৯:৫-এ যুদ্ধের কথা আসার আগেই বক্তব্য থেমে যায় তাদের রক্ষা করতে, যারা কথা রেখেছিল। এই মানুষদের ভালো লাগে কি না, মুমিনদের তা জিজ্ঞেস করা হয়নি। চারপাশে সম্পর্কচ্ছেদের ঘোষণা, তাতেও এদের চুক্তি হালকা হয়ে যায়নি। মুমিনদের বলা হয়েছে বাকি দিনগুলো পূর্ণ করতে। আর শেষে যে ভালোবাসার কথা, তা তাদের জন্য, যারা আল্লাহর ভয়ে এ কাজ করে।"
+          }
+        ]
+      }
+    ]
+  },
   "9:5": {
     "sections": [
       {

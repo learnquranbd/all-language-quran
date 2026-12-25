@@ -61493,6 +61493,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Come to Allah's signs ready to be corrected and taught; pride can leave a person looking straight at the truth and gaining nothing from it.",
     "lessonBn": "আল্লাহর নিদর্শনের কাছে আসুন ভুল শোধরাতে আর শিখতে রাজি হয়ে। অহংকার থাকলে মানুষ সত্যের দিকে সোজা তাকিয়েও তা থেকে কিছুই পায় না।"
+  },
+  "9:4": {
+    "reflectionEn": "Three verses declare a severance, and the fourth begins with the word except. Some of those people had a treaty, kept every term of it, and helped no one against the believers. So the order is to complete it, right to its last day. Nothing is said about liking them. What counts is what they did with their word, and what the believers now do with theirs. Then the verse names whom Allah loves: those who fear Him. A promise can be broken openly, and it can also be worn away by clever reading, by finding a gap or an excuse that lets me out. When a promise of mine turns inconvenient, do I count the days it still has, or start looking for the way out?",
+    "reflectionBn": "তিন আয়াত ধরে সম্পর্কচ্ছেদের ঘোষণা, আর চতুর্থটা শুরু হলো 'তবে' দিয়ে। ওই মানুষদের কারও কারও সঙ্গে চুক্তি ছিল। তারা প্রতিটা শর্ত মেনেছে, মুমিনদের বিরুদ্ধে কাউকে মদদ দেয়নি। তাই হুকুম হলো, তাদের চুক্তি শেষ দিন পর্যন্ত পূর্ণ করো। তাদের ভালো লাগে কি না, সে কথা নেই। দেখা হচ্ছে, তারা নিজেদের কথার সঙ্গে কী করেছে, আর মুমিনরা এখন নিজেদের কথার সঙ্গে কী করে। তারপর আয়াত জানায় আল্লাহ কাদের ভালোবাসেন: যারা তাঁকে ভয় করে। কথা ভাঙা যায় প্রকাশ্যে। আবার চালাকি করে অর্থ ঘুরিয়ে, একটা ফাঁক বা অজুহাত খুঁজেও কথা থেকে সরে আসা যায়। আমার দেওয়া কোনো কথা যখন ঝামেলার মনে হয়, আমি কি তার বাকি দিনগুলো গুনি, নাকি বেরোনোর পথ খুঁজতে বসি?",
+    "pointsEn": [
+      "Which promise of mine still has time to run, and am I keeping it to the last day or already easing off?",
+      "When have I searched the wording of an agreement for a way out that I knew was never meant?",
+      "Do I judge people by the group they belong to, or by what they have done with their word?",
+      "Have I ever kept my side of an agreement while quietly helping someone else against the person I made it with?",
+      "When I keep my word, is it because people are watching, or because Allah loves those who fear Him?"
+    ],
+    "pointsBn": [
+      "আমার দেওয়া কোন কথার মেয়াদ এখনো বাকি? আমি কি শেষ দিন পর্যন্ত তা রাখছি, নাকি এখনই ঢিল দিতে শুরু করেছি?",
+      "কখন আমি কোনো চুক্তির ভাষা ঘেঁটে এমন ফাঁক খুঁজেছি, যা কেউ কখনো বোঝাতে চায়নি বলে আমি জানতাম?",
+      "মানুষকে আমি কী দেখে বিচার করি: সে কোন দলের, নাকি সে নিজের কথার সঙ্গে কী করেছে?",
+      "কারও সঙ্গে চুক্তির নিজের অংশ ঠিক রেখেও কি আমি চুপচাপ তারই বিরুদ্ধে অন্য কাউকে সাহায্য করেছি?",
+      "আমি কথা রাখি কেন: লোকে দেখছে বলে, নাকি আল্লাহ মুত্তাকীদের ভালোবাসেন বলে?"
+    ],
+    "lessonEn": "Keep a promise to the last day of its term when the other side has kept theirs, and never hunt for an excuse or a clever reading to slip out of it.",
+    "lessonBn": "অন্য পক্ষ কথা রাখলে আপনিও মেয়াদের শেষ দিন পর্যন্ত কথা রাখুন। অজুহাত বা চালাক ব্যাখ্যা খুঁজে তা থেকে সরে আসার পথ বানাবেন না।"
   }
 };
 
