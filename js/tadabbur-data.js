@@ -59353,6 +59353,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give a grieving person their time, help carry what they cannot, and when the waiting is over, let them choose their life without your judgement.",
     "lessonBn": "শোকাহত মানুষকে তাঁর সময় দিন, যা তিনি একা পারছেন না তাতে হাত লাগান, আর অপেক্ষা শেষ হলে নিজের জীবন তাঁকে নিজে বেছে নিতে দিন, দোষ ধরতে যাবেন না।"
+  },
+  "2:253": {
+    "reflectionEn": "We often think that if the truth were only clearer, people would stop fighting. This verse says otherwise. It begins with messengers, each honoured with gifts of Allah's choosing: He spoke to some, raised some in degrees, and gave 'Isa (AS) clear proofs and the support of the Pure Spirit. Then it turns to the people after them. The proofs had already come, and still they differed, and still they fought. Twice the verse says that had Allah willed, they would not have fought. He does what He intends, and that is His to know. My part is smaller. When something true has already reached me, do I let it settle my heart, or do I carry it into the next quarrel as a weapon?",
+    "reflectionBn": "আমরা ভাবি, সত্যটা আরেকটু স্পষ্ট হলেই মানুষের লড়াই থেমে যেত। এ আয়াত অন্য কথা বলে। শুরুতে আছেন রাসূলগণ, আল্লাহ নিজের পছন্দমতো তাঁদের নানা দানে সম্মানিত করেছেন। কারও সঙ্গে কথা বলেছেন, কাউকে বহু স্তর উঁচু করেছেন, ঈসা (আঃ)-কে দিয়েছেন সুস্পষ্ট প্রমাণ আর পবিত্র রূহের সাহায্য। তারপর আয়াত ফেরে তাঁদের পরের মানুষদের দিকে। প্রমাণ ততদিনে এসে গেছে, তবু তারা মতভেদ করল, তবু লড়ল। আয়াতটি দুবার বলে, আল্লাহ চাইলে তারা লড়ত না। তিনি যা চান তা-ই করেন, সে জ্ঞান তাঁর কাছে। আমার ভাগের কাজ এর চেয়ে ছোট। সত্য যখন আমার কাছে পৌঁছে গেছে, আমি কি তাতে মন শান্ত করি, নাকি সেটাকেই পরের ঝগড়ায় হাতিয়ার বানাই?",
+    "pointsEn": [
+      "What truth is already clear to me, yet I keep arguing about it instead of living by it?",
+      "In my last disagreement with another believer, was I after the truth, or after winning?",
+      "When I hear of a gift Allah gave someone else, do I see His choice in it, or a contest I am losing?",
+      "When I feel a quarrel rising in me, whose help do I ask for?",
+      "What would change in my home if I let one clear teaching of the Qur'an end one old dispute?"
+    ],
+    "pointsBn": [
+      "কোন সত্য আমার কাছে আগেই স্পষ্ট হয়ে গেছে, অথচ সে অনুযায়ী চলার বদলে আমি এখনো তা নিয়ে তর্ক করে যাচ্ছি?",
+      "শেষবার আরেকজন মুমিনের সঙ্গে মতভেদে আমি কী খুঁজছিলাম, সত্য নাকি জয়?",
+      "আল্লাহ অন্য কাউকে কোনো দান দিয়েছেন শুনলে আমি কি তাতে তাঁর পছন্দ দেখি, নাকি এমন এক প্রতিযোগিতা যেখানে আমি হেরে যাচ্ছি?",
+      "মনের ভেতর ঝগড়া মাথা তুললে আমি কার কাছে সাহায্য চাই?",
+      "কুরআনের একটি স্পষ্ট শিক্ষা দিয়ে একটা পুরোনো বিবাদ মিটিয়ে ফেললে আমার ঘরে কী বদলে যেত?"
+    ],
+    "lessonEn": "Knowing the truth is not yet living by it: when clear guidance reaches you, let it bring you closer to others, and ask Allah to keep you from turning it into a quarrel.",
+    "lessonBn": "সত্য জানা আর সত্য মেনে চলা এক কথা নয়। স্পষ্ট পথনির্দেশ পেলে তা দিয়ে মানুষের আরও কাছে আসুন, আর আল্লাহর কাছে চান, তা যেন ঝগড়ার কারণ না হয়।"
   }
 };
 

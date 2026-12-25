@@ -21883,6 +21883,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:253": {
+    "sections": [
+      {
+        "h": {
+          "en": "Pointing Back at the Messengers",
+          "bn": "রাসূলদের দিকে ফিরে ইশারা"
+        },
+        "p": [
+          {
+            "en": "Tilka ar-rusul: those messengers. The verse opens with a pointing word, and at-Tabari says whom it points to: the messengers whose stories Allah has told in this surah, such as Musa, Ibrahim, Isma'il, Ishaq, Ya'qub, Shamwil and Dawud (AS), and the others whose news it gives. The verse before ended, and indeed you are one of the messengers (2:252). Now 2:253 describes that company in fifty-two Arabic words, first by what they were given, then by what people did after them.",
+            "bn": "তিলকার রুসুল: ওই রাসূলগণ। আয়াতের প্রথম শব্দটিই ইশারার। ইশারাটা কাদের দিকে, তাবারী তা বলে দেন: এ সূরায় আল্লাহ যে রাসূলদের কাহিনি শুনিয়েছেন, তাঁদের দিকে। যেমন মূসা, ইবরাহীম, ইসমাঈল, ইসহাক, ইয়াকূব, শামবীল ও দাঊদ (আঃ), আর বাকি যাঁদের খবর এ সূরায় এসেছে। আগের আয়াত শেষ হয়েছিল এ কথায়: আর নিশ্চয়ই আপনি রাসূলদের একজন (২:২৫২)। এবার ২:২৫৩ আয়াত বায়ান্নটি আরবি শব্দে সেই কাফেলার পরিচয় দেয়। প্রথমে তাঁদের কী দেওয়া হয়েছিল, তারপর তাঁদের পরে মানুষ কী করেছিল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the opening as comfort. The deniers refused to accept the Prophet ﷺ although his prophethood had been conclusively proved, and this pained him. So Allah told him of other messengers, of varying rank, none of whose communities believed as a whole: some supported them and some opposed. This too has its wisdom, it adds, which not everyone may see, though its presence is to be believed in general. Read this way, the differing and fighting in the second half of the verse belong to the consolation.",
+            "bn": "মাআরিফুল কুরআন শুরুটাকে সান্ত্বনা হিসেবে পড়ে। নবী ﷺ-এর নবুওয়াত অকাট্যভাবে প্রমাণিত হওয়ার পরও অস্বীকারকারীরা তা মানেনি, আর এতে তিনি কষ্ট পেতেন। তাই আল্লাহ তাঁকে অন্য রাসূলদের কথা শোনালেন। তাঁদের মর্যাদা নানা স্তরের, তবু কারও উম্মতই সবাই মিলে ঈমান আনেনি। কেউ পাশে দাঁড়িয়েছে, কেউ বিরোধিতা করেছে। এরও হিকমত আছে, সবার চোখে তা না-ও পড়তে পারে। তবে হিকমত যে আছে, মোটের ওপর এ বিশ্বাস রাখা চাই। এভাবে পড়লে আয়াতের শেষ দিকের মতভেদ ও লড়াইয়ের কথাও সেই সান্ত্বনারই অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom Allah Spoke To",
+          "bn": "আল্লাহ যাঁদের সঙ্গে কথা বলেছেন"
+        },
+        "p": [
+          {
+            "en": "Faddalna ba'dahum 'ala ba'd: We preferred some of them over others. The first honour listed is speech, minhum man kallama Allah: among them is one to whom Allah spoke. The verse gives no name. At-Tabari, al-Baghawi, as-Sa'di and al-Qurtubi name Musa (AS). Ibn Kathir and al-Muyassar name Musa (AS) and Muhammad ﷺ, and Ibn Kathir adds Adam (AS), pointing to a report in Sahih Ibn Hibban from Abu Dharr (RA). Al-Qurtubi also brings a report about Adam (AS), without a chain. Neither was confirmed for this article, so only the topic is given.",
+            "bn": "ফাদ্দালনা বা'দাহুম 'আলা বা'দ: আমি তাঁদের কতককে কতকের উপর মর্যাদা দিয়েছি। প্রথম যে সম্মানের কথা আসে, তা হলো কথা বলা। মিনহুম মান কাল্লামাল্লাহ: তাঁদের মধ্যে এমনও আছেন যাঁর সঙ্গে আল্লাহ কথা বলেছেন। আয়াতে নাম নেই। তাবারী, বাগাভী, সা'দী ও কুরতুবী বলেন মূসা (আঃ)-এর নাম। ইবন কাসীর ও মুয়াসসার বলেন মূসা (আঃ) ও মুহাম্মাদ ﷺ-এর কথা। ইবন কাসীর আদম (আঃ)-এর নামও যোগ করেন, আর ইঙ্গিত করেন সহীহ ইবন হিব্বানে আবু যার (রাঃ)-এর একটি বর্ণনার দিকে। কুরতুবীও আদম (আঃ)-কে নিয়ে সনদ ছাড়া একটি বর্ণনা আনেন। এ লেখার জন্য কোনোটিই যাচাই করা হয়নি, তাই এখানে শুধু বিষয়টুকু বলা হলো।"
+          },
+          {
+            "en": "Al-Qurtubi passes on a remark of Ibn 'Atiyya: some have read the speech with Adam (AS) as taking place in the Garden, and on that reading the distinction of Musa (AS) remains his own. Ma'arif al-Qur'an answers another question. 42:51 says that Allah speaks to no human being except by revelation, or from behind a veil, or by sending a messenger. The speech with Musa (AS), it explains, may have been without an angel between them, but it was not without a veil, so the two verses do not conflict.",
+            "bn": "কুরতুবী ইবন আতিয়্যার একটি মন্তব্য তুলে দেন। কেউ কেউ বলেছেন, আদম (আঃ)-এর সঙ্গে কথা হয়েছিল জান্নাতে। সে হিসেবে মূসা (আঃ)-এর বিশেষত্ব তাঁরই থাকে। মাআরিফুল কুরআন জবাব দেয় আরেক প্রশ্নের। ৪২:৫১ আয়াত বলছে, আল্লাহ কোনো মানুষের সঙ্গে কথা বলেন কেবল ওহীর মাধ্যমে, কিংবা পর্দার আড়াল থেকে, কিংবা কোনো বার্তাবাহক পাঠিয়ে। মাআরিফের ব্যাখ্যা: মূসা (আঃ)-এর সঙ্গে কথা হয়তো মাঝে কোনো ফেরেশতা ছাড়াই হয়েছে, কিন্তু পর্দা ছাড়া হয়নি। তাই দুই আয়াতে কোনো বিরোধ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raised in Degrees, Left Unnamed",
+          "bn": "নাম না নিয়ে উঁচু মর্যাদা"
+        },
+        "p": [
+          {
+            "en": "Wa rafa'a ba'dahum darajat: and He raised some of them in degrees. At-Tabari glosses this as honour and high standing. Al-Baghawi says Muhammad ﷺ is meant, and al-Qurtubi, through an-Nahhas, traces that reading to Ibn 'Abbas (RA), ash-Sha'bi and Mujahid. At-Tabari gives Mujahid's words with their chain: Allah spoke to Musa, and sent Muhammad ﷺ to all people. As-Sa'di agrees: virtues scattered among others were gathered in him. Al-Muyassar names his universal mission, the sealing of prophethood and the merit of his community.",
+            "bn": "ওয়া রাফা'আ বা'দাহুম দারাজাত: আর তাঁদের কাউকে তিনি বহু স্তর উঁচু করেছেন। তাবারী এর অর্থ করেন সম্মান ও উঁচু অবস্থান। বাগাভী বলেন, এখানে উদ্দেশ্য মুহাম্মাদ ﷺ। নাহহাসের সূত্রে কুরতুবী এ মত নিয়ে যান ইবন আব্বাস (রাঃ), শা'বী ও মুজাহিদ পর্যন্ত। তাবারী সনদসহ মুজাহিদের কথাটি দেন: আল্লাহ মূসার সঙ্গে কথা বলেছেন, আর মুহাম্মাদ ﷺ-কে পাঠিয়েছেন সব মানুষের কাছে। সা'দীও একমত: অন্যদের মধ্যে যেসব গুণ ছড়িয়ে ছিল, তাঁর মধ্যে তা একত্র হয়েছে। মুয়াসসার বলে তাঁর সর্বজনীন রিসালাত, নবুওয়াতের সমাপ্তি আর তাঁর উম্মতের মর্যাদার কথা।"
+          },
+          {
+            "en": "Others leave the phrase wider. Al-Qurtubi records that it may cover him ﷺ and other prophets whose signs were great, the words then strengthening what came before. It may also mean the raising of Idris (AS) to a high place (19:57), and the ranks of the prophets in the heavens in the hadith of the Night Journey. Ibn Kathir takes this last sense: the Prophet ﷺ saw the prophets in the heavens according to their different stations with Allah. The verse gives no names, so the readings are left side by side here.",
+            "bn": "অন্যরা কথাটা আরও খোলা রাখেন। কুরতুবীর বর্ণনায় আছে, এতে নবী ﷺ-এর সঙ্গে অন্য নবীরাও থাকতে পারেন, যাঁদের নিদর্শন ছিল বড়। তখন বাক্যটি আগের কথাকেই জোরালো করে। ইদরীস (আঃ)-কে উঁচু স্থানে তুলে নেওয়াও এর অর্থ হতে পারে (১৯:৫৭), আবার ইসরার হাদীসে আসমানে নবীদের যে স্তর, তাও হতে পারে। ইবন কাসীর এই শেষ অর্থটিই নেন: আল্লাহর কাছে যাঁর যেমন অবস্থান, নবী ﷺ আসমানে নবীদের সেভাবেই দেখেছিলেন। আয়াত কারও নাম নেয়নি, তাই মতগুলো এখানে পাশাপাশিই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Six Gifts in One Hadith",
+          "bn": "এক হাদীসে ছয়টি দান"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi says no prophet was given a sign without our Prophet ﷺ being given its like, and that he was given others besides, the most evident of them the Qur'an. He then brings three narrations, each with his own chain. One is Jabir's hadith of the five gifts (al-Bukhari 335); its full wording is in the article on 34:28. Another, from Abu Hurayra (RA), is on the signs every prophet was given (al-Bukhari 4981); its wording is with 10:40. None of the three is reported as the occasion of this verse.",
+            "bn": "বাগাভী বলেন, কোনো নবীকে এমন নিদর্শন দেওয়া হয়নি যার মতো নিদর্শন আমাদের নবী ﷺ-কে দেওয়া হয়নি। এর বাইরেও তিনি আরও নিদর্শন পেয়েছেন, যার মধ্যে সবচেয়ে সুস্পষ্ট কুরআন। এরপর বাগাভী নিজের সনদে তিনটি হাদীস আনেন। একটি জাবির (রাঃ)-এর পাঁচটি দানের হাদীস (বুখারী ৩৩৫), যার পুরো পাঠ আছে ৩৪:২৮ আয়াতের লেখায়। আরেকটি আবু হুরায়রা (রাঃ) থেকে, প্রত্যেক নবীকে দেওয়া নিদর্শন নিয়ে (বুখারী ৪৯৮১)। এর পাঠ আছে ১০:৪০ আয়াতের লেখায়। তিনটির কোনোটিকেই এ আয়াত নাযিলের উপলক্ষ বলা হয়নি।"
+          },
+          {
+            "en": "The third uses the verse's own verb, fuddiltu, I was preferred. Muslim records it in his Sahih (523) from Abu Hurayra (RA), that the Messenger of Allah ﷺ said: \"I have been given superiority over the other prophets in six respects: I have been given words which are concise but comprehensive in meaning; I have been helped by terror (in the hearts of enemies): spoils have been made lawful to me: the earth has been made for me clean and a place of worship; I have been sent to all mankind and the line of prophets is closed with me.\" The list counts gifts. It names no other prophet.",
+            "bn": "তৃতীয় হাদীসে আছে আয়াতের নিজের ক্রিয়াটিই: ফুদ্দিলতু, আমাকে মর্যাদা দেওয়া হয়েছে। মুসলিম তাঁর সহীহ গ্রন্থে (৫২৩) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"ছয়টি বিষয়ে আমাকে নবীদের উপর মর্যাদা দেওয়া হয়েছে। আমাকে দেওয়া হয়েছে এমন কথা, যা অল্প শব্দে বিপুল অর্থ ধরে। আমাকে সাহায্য করা হয়েছে (শত্রুর মনে) ভয় দিয়ে। আমার জন্য গনীমত হালাল করা হয়েছে। আমার জন্য জমিনকে পবিত্র ও সিজদার জায়গা করা হয়েছে। আমাকে পাঠানো হয়েছে সবার কাছে। আর আমাকে দিয়েই নবীদের ধারা শেষ করা হয়েছে।\" তালিকাটি দানের। এতে আর কোনো নবীর নাম নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Do Not Rank Them: Five Answers",
+          "bn": "তুলনা কেন মানা: পাঁচ জবাব"
+        },
+        "p": [
+          {
+            "en": "Yet the Prophet ﷺ also forbade preferring between the prophets. That hadith, with the quarrel and the slap behind it, is told with 17:55. Because such hadiths are established, al-Qurtubi calls this a difficult verse. Ibn Kathir gives five answers. The prohibition came before he knew of the preference, though Ibn Kathir himself finds this open to question. It was said out of humility. It forbids preferring in such a case, amid dispute and quarrel. It forbids preferring by mere opinion and partisan zeal. And the ranking is not ours but Allah's; our part is to submit to it and believe in it.",
+            "bn": "অথচ নবীদের মধ্যে কাউকে কারও চেয়ে শ্রেষ্ঠ বলতে নবী ﷺ মানাও করেছেন। সে হাদীস, আর তার পেছনের ঝগড়া ও চড়ের ঘটনা আছে ১৭:৫৫ আয়াতের লেখায়। এমন হাদীস প্রমাণিত বলেই কুরতুবী আয়াতটিকে কঠিন বলেন। ইবন কাসীর পাঁচটি জবাব দেন। নিষেধটা ছিল মর্যাদার কথা জানার আগে, যদিও এ জবাব নিয়ে ইবন কাসীর নিজেই প্রশ্ন তোলেন। কথাটা তিনি বলেছিলেন বিনয় থেকে। নিষেধ ওই রকম অবস্থায়, যখন ঝগড়া-বিবাদ চলছে। নিছক নিজের মত আর দলাদলির টানে কাউকে শ্রেষ্ঠ বলা মানা। আর এ বিচার আমাদের নয়, আল্লাহর। আমাদের কাজ তা মেনে নেওয়া, তাতে ঈমান রাখা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an combines two of these. The hadith forbids preferring some prophets over others by our own opinion, without proof, since a high station with Allah cannot be known by guesswork; where the Qur'an and Sunnah give proof, it must be believed. And the sayings about Musa (AS) and Yunus (AS) belong to the time before he was given that knowledge. Al-Qurtubi records others who saw the danger in the discussion itself: it opens the way to argument, argument leads to saying of the prophets what should not be said, and respect for them shrinks.",
+            "bn": "মাআরিফুল কুরআন এর দুটিকে একসঙ্গে আনে। হাদীসের মানা হলো প্রমাণ ছাড়া, নিজের মত থেকে কোনো নবীকে কারও চেয়ে শ্রেষ্ঠ বলা। আল্লাহর কাছে কার কত উঁচু স্থান, তা আন্দাজে জানা যায় না। তবে কুরআন ও সুন্নাহ প্রমাণ দিলে তা মানতেই হবে। আর মূসা (আঃ) ও ইউনুস (আঃ)-কে নিয়ে কথাগুলো সেই সময়ের, যখন তাঁকে এ জ্ঞান দেওয়া হয়নি। কুরতুবী আরেক দলের মত আনেন, যাঁরা বিপদ দেখেছেন আলোচনাটার মধ্যেই। আলোচনা থেকে তর্ক আসে, তর্কে নবীদের নিয়ে এমন কথা উঠে আসে যা বলা উচিত নয়, আর তাঁদের প্রতি সম্মান কমে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Prophethood, Added Gifts",
+          "bn": "নবুওয়াত এক, দান আলাদা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then gives the answer he prefers. Prophethood itself is a single quality with no ranking in it. The difference lies in what is added to it: states, special marks, honours and varied miracles. So some of them are messengers, some are people of firm resolve, some were taken as intimate friends, and to some Allah spoke. He likes this view because it joins the verses and the hadiths without abrogation. And he shows the Qur'an naming such gifts: the Zabur to Dawud (17:55), the criterion to Musa and Harun (21:48), knowledge to Dawud and Sulayman (27:15).",
+            "bn": "এরপর কুরতুবী নিজের পছন্দের জবাবটি দেন। নবুওয়াত নিজে একটিই গুণ, তাতে কম-বেশি নেই। তফাত হয় এর সঙ্গে যোগ হওয়া জিনিসে: নানা অবস্থা, বিশেষ বৈশিষ্ট্য, সম্মান আর ভিন্ন ভিন্ন মুজিযায়। তাই তাঁদের কেউ রাসূল, কেউ দৃঢ় সংকল্পের অধিকারী, কাউকে অন্তরঙ্গ বন্ধু করা হয়েছে, কারও সঙ্গে আল্লাহ কথা বলেছেন। মতটি তাঁর ভালো লাগে, কারণ এতে আয়াত ও হাদীস মিলে যায়, কোনোটিকে রহিত বলতে হয় না। কুরআন নিজেই যে এমন দানের কথা বলে, তিনি তা দেখান: দাঊদকে যাবূর (১৭:৫৫), মূসা ও হারূনকে ফুরকান (২১:৪৮), দাঊদ ও সুলায়মানকে জ্ঞান (২৭:১৫)।"
+          },
+          {
+            "en": "Others are more guarded in the words they allow. Al-Qurtubi's own teacher held that we should not say the Prophet ﷺ is better than all the prophets, or than such-and-such a prophet, because it may suggest a lack in the other. What is forbidden is the expression, not belief in the preference the Qur'an states. Ibn 'Atiyya, whom al-Qurtubi quotes, affirms preference in general without singling out any prophet as the lesser. The answers are reported here, not settled, and this article names no prophet as less than another.",
+            "bn": "অন্যরা মুখের কথায় আরও সতর্ক। কুরতুবীর নিজের উস্তাদ বলতেন, নবী ﷺ সব নবীর চেয়ে বা অমুক নবীর চেয়ে উত্তম, এ কথা মুখে বলা যাবে না। কারণ এতে অন্যজনের মধ্যে কমতি আছে বলে মনে হতে পারে। নিষেধটা মুখে বলায়, কুরআন যে মর্যাদার কথা বলেছে তা বিশ্বাস করায় নয়। কুরতুবী ইবন আতিয়্যার কথাও আনেন: মর্যাদার তারতম্য মোটের ওপর মানতে হবে, তবে কোনো নবীকে কম বলে চিহ্নিত করা যাবে না। জবাবগুলো এখানে শুধু জানানো হলো, মীমাংসা করা হলো না। এ লেখা কোনো নবীকে কারও চেয়ে কম বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "'Isa's Proofs and His Support",
+          "bn": "ঈসা (আঃ)-এর প্রমাণ ও সহায়"
+        },
+        "p": [
+          {
+            "en": "Wa atayna 'Isa ibna Maryama al-bayyinat: and We gave 'Isa son of Maryam the clear proofs. After honours given without names, a messenger is named. At-Tabari counts healing the blind-born and the leper, raising the dead and the like, together with the Injil. Al-Muyassar adds to each healing and raising: by Allah's permission. Ibn Kathir says what the proofs prove: the truth of what he brought the Children of Israel, that he is Allah's servant and His messenger to them. The signs themselves are told with 3:49 and 5:110.",
+            "bn": "ওয়া আতাইনা 'ঈসাবনা মারইয়ামাল বায়্যিনাত: আর মারইয়ামের পুত্র ঈসাকে আমি দিয়েছি সুস্পষ্ট প্রমাণ। এতক্ষণ সম্মানের কথা এসেছে নাম ছাড়া, এবার একজন রাসূলের নাম এল। তাবারী গোনেন জন্মান্ধ ও কুষ্ঠরোগীকে সুস্থ করা, মৃতকে জীবিত করা ও এ ধরনের নিদর্শন, সঙ্গে ইনজীল। সুস্থ করা আর জীবিত করার প্রতিটির সঙ্গে মুয়াসসার জুড়ে দেয়: আল্লাহর অনুমতিতে। প্রমাণগুলো কী প্রমাণ করে, ইবন কাসীর তা বলেন: বনী ইসরাঈলের কাছে তিনি যা এনেছিলেন তার সত্যতা, অর্থাৎ তিনি আল্লাহর বান্দা আর তাদের কাছে তাঁর রাসূল। নিদর্শনগুলোর বিবরণ আছে ৩:৪৯ ও ৫:১১০ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Wa ayyadnahu bi-ruhi al-qudus: and We strengthened him with the Pure Spirit. At-Tabari, Ibn Kathir, al-Qurtubi and al-Muyassar say this is Jibril (AS); at-Tabari notes that he has already set out the scholars' different views earlier and does not repeat them. As-Sa'di puts something else first: Allah supported him with faith and certainty and gave him strength for what he was commanded. Then, under it is said, he adds that Jibril (AS) stayed with him in all his states. The same words stand in 2:87, and 5:110 recalls them as a favour.",
+            "bn": "ওয়া আয়্যাদনাহু বিরূহিল কুদুস: আর তাঁকে শক্তি জুগিয়েছি পবিত্র রূহ দিয়ে। তাবারী, ইবন কাসীর, কুরতুবী ও মুয়াসসার বলেন, ইনি জিবরীল (আঃ)। তাবারী জানান, এ নিয়ে আলেমদের নানা মত তিনি আগেই লিখেছেন, তাই এখানে আর ফিরে বলছেন না। সা'দী আগে আনেন অন্য কথা: আল্লাহ তাঁকে ঈমান ও ইয়াকীন দিয়ে সাহায্য করেছেন, আর যা করতে বলা হয়েছিল তার শক্তি দিয়েছেন। তারপর 'বলা হয়' বলে যোগ করেন, জিবরীল (আঃ) সব অবস্থায় তাঁর সঙ্গে থাকতেন। একই কথা আছে ২:৮৭ আয়াতে, আর ৫:১১০ একে স্মরণ করায় অনুগ্রহ হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After the Proofs, They Fought",
+          "bn": "প্রমাণের পরেও লড়াই"
+        },
+        "p": [
+          {
+            "en": "Then the verse turns to those who came after them. After whom? At-Tabari says after the messengers just described, and after 'Isa (AS). Qatada and ar-Rabi', in his chains, say after Musa and 'Isa (AS). Al-Qurtubi says the sense is after each prophet in turn, and gives a likeness from ordinary speech: you say you bought horses and then sold them, though you bought one and sold it, then another and sold it. So people differed after every prophet, some believing and some disbelieving, out of transgression, envy and greed for the scraps of this world.",
+            "bn": "এবার আয়াত ফেরে তাঁদের পরের মানুষদের দিকে। কাদের পরে? তাবারী বলেন, এতক্ষণ যে রাসূলদের কথা হলো তাঁদের পরে, ঈসা (আঃ)-এরও পরে। তাঁর সনদে কাতাদা ও রাবী' বলেন, মূসা ও ঈসা (আঃ)-এর পরে। কুরতুবী বলেন, এর অর্থ একেক করে প্রত্যেক নবীর পরে। তিনি রোজকার কথা থেকে একটা উদাহরণ দেন। আপনি বলেন, ঘোড়া কিনে বেচে দিয়েছি, অথচ আপনি একটি কিনে বেচেছেন, তারপর আরেকটি কিনে বেচেছেন। তেমনি প্রত্যেক নবীর পরেই মানুষ মতভেদ করেছে। কেউ ঈমান এনেছে, কেউ কুফরী করেছে, সীমালঙ্ঘন, হিংসা আর দুনিয়ার তুচ্ছ সম্পদের লোভে।"
+          },
+          {
+            "en": "The weight falls on min ba'di ma ja'athum al-bayyinat: after the clear proofs had come to them. At-Tabari says those proofs carried a prohibition of fighting and differing, and that the case against them was already established. As-Sa'di says the proofs called for uniting on faith, but the differing brought division, hostility and fighting. 2:213 tells of the same pattern. The verse describes people who differed, disbelieved and fought after the messengers. It licenses nothing against any living person or community. Its warning is for whoever already holds a clear proof.",
+            "bn": "জোরটা পড়ে এ কথায়: মিন বা'দি মা জাআতহুমুল বায়্যিনাত, সুস্পষ্ট প্রমাণ এসে যাওয়ার পরে। তাবারী বলেন, সেই প্রমাণে লড়াই ও মতভেদের নিষেধও ছিল, আর তাদের বিরুদ্ধে দলিল আগেই দাঁড়িয়ে গিয়েছিল। সা'দী বলেন, প্রমাণের দাবি ছিল সবাই ঈমানে এক হবে, কিন্তু মতভেদ ডেকে আনল বিভেদ, শত্রুতা আর লড়াই। একই ধারার কথা আছে ২:২১৩ আয়াতে। আয়াতটি তাদের কথা বলে, যারা রাসূলদের পরে মতভেদ করেছে, কুফরী করেছে, লড়েছে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এর সতর্কবাণী তার জন্য, যার হাতে সুস্পষ্ট প্রমাণ আগেই পৌঁছে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Had Allah Willed, Said Twice",
+          "bn": "আল্লাহ চাইলে: কথাটা দুবার"
+        },
+        "p": [
+          {
+            "en": "Wa law sha'a Allah, had Allah willed, comes before their differing is mentioned and again after it. Al-Baghawi says it is repeated for emphasis. Al-Muyassar places the second after the differing had occurred, the kind that leads to fighting. As-Sa'di reads it so too: even then, had Allah willed, they would not have fought. His will, he concludes, takes effect and overrides every cause, and causes help only where it does not oppose them. At-Tabari says how: had Allah willed to hold them back by His protection and the success He grants, they would not have fought or differed.",
+            "bn": "ওয়া লাও শাআল্লাহ, আর আল্লাহ চাইলে, কথাটা আসে মতভেদের উল্লেখের আগে, আবার আসে পরে। বাগাভী বলেন, এই পুনরাবৃত্তি জোর দেওয়ার জন্য। মুয়াসসার দ্বিতীয়টিকে রাখে মতভেদ ঘটে যাওয়ার পরে, যে মতভেদ লড়াই ডেকে আনে। সা'দীর পাঠও তাই: তখনও আল্লাহ চাইলে তারা লড়ত না। তাঁর সিদ্ধান্ত, আল্লাহর ইচ্ছা কার্যকর, সব কারণের ওপর তা বিজয়ী। কারণ তখনই কাজে আসে, যখন তাঁর ইচ্ছা তার বিপরীতে থাকে না। কীভাবে, তাবারী তা বলেন: আল্লাহ যদি চাইতেন নিজের হেফাজত ও তাওফীক দিয়ে তাদের ঠেকাতে, তাহলে তারা লড়তও না, মতভেদও করত না।"
+          },
+          {
+            "en": "The verse closes, wa lakinna Allaha yaf'alu ma yurid: but Allah does what He intends. At-Tabari, al-Baghawi and al-Muyassar read this through the help He gives: He grants one person success in faith and obedience, and leaves another without it. Al-Baghawi calls the first favour and the second justice. Ibn Kathir says all of it was by Allah's decree, and al-Qurtubi that He alone holds the secret of the wisdom in it. Almost the same words close 22:14. This article adds no ruling of its own.",
+            "bn": "আয়াত শেষ হয় এ কথায়: ওয়ালাকিন্নাল্লাহা ইয়াফ'আলু মা ইউরীদ, কিন্তু আল্লাহ যা চান তা-ই করেন। তাবারী, বাগাভী ও মুয়াসসার একে পড়েন তাঁর দেওয়া সাহায্যের আলোয়। একজনকে তিনি ঈমান ও আনুগত্যের তাওফীক দেন, আরেকজনকে তা ছাড়াই ছেড়ে দেন। বাগাভীর কথায়, প্রথমটি অনুগ্রহ, দ্বিতীয়টি ন্যায়বিচার। ইবন কাসীর বলেন, এর সবই আল্লাহর ফয়সালা ও তাকদীরে। কুরতুবী বলেন, এর হিকমতের রহস্য একা তাঁরই কাছে। প্রায় একই কথায় শেষ হয় ২২:১৪। এ লেখা এখানে নিজের কোনো রায় যোগ করে না।"
+          },
+          {
+            "en": "Al-Baghawi ends with a story he gives without a chain. A man asked 'Ali ibn Abi Talib (RA) about the decree. A dark road, he said, do not walk it. Asked again: a deep sea, do not enter it. Asked again: Allah's secret on the earth, hidden from you, so do not go searching for it. The other half of the verse is open to us, though. Clear proofs have reached us as well. When the truth is plain between me and someone I differ with, do I want it to bring us together, or only to win?",
+            "bn": "বাগাভী শেষ করেন একটি ঘটনা দিয়ে, সনদ ছাড়াই। এক ব্যক্তি আলী ইবন আবী তালিব (রাঃ)-কে তাকদীর নিয়ে জিজ্ঞেস করেছিল। তিনি বললেন, অন্ধকার পথ, এ পথে হেঁটো না। আবার জিজ্ঞেস করলে বললেন, গভীর সাগর, এতে নেমো না। আবার জিজ্ঞেস করলে বললেন, এ জমিনে আল্লাহর এক রহস্য, তোমার কাছে তা গোপন, তাই খুঁজতে যেয়ো না। আয়াতের অন্য অর্ধেকটা অবশ্য আমাদের জন্য খোলা। সুস্পষ্ট প্রমাণ আমাদের কাছেও এসেছে। যার সঙ্গে আমার মতভেদ, তার আর আমার মাঝে সত্যটা যখন স্পষ্ট, আমি কি চাই তা আমাদের মিলিয়ে দিক, নাকি শুধু জিততে চাই?"
+          }
+        ]
+      }
+    ]
+  },
   "2:254": {
     "sections": [
       {
