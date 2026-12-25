@@ -3987,6 +3987,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:46": {
+    "sections": [
+      {
+        "h": {
+          "en": "Answering a Father's Call",
+          "bn": "এক বাবার ডাকের জবাব"
+        },
+        "p": [
+          {
+            "en": "Surah Hud is Makkan, and this verse stands near the end of its long account of Nuh (AS). In 11:44 the water has gone down. In 11:45 a father calls on his Lord: my son is of my family, Your promise is true, and You are the most just of judges. The abridged Ibn Kathir describes that call as an inquiry about what had happened to his son. Our verse is the reply, and none of the commentaries read here reports a separate occasion for it.",
+            "bn": "সূরা হূদ মক্কী। নূহ (আঃ)-এর দীর্ঘ বিবরণ যেখানে শেষ হয়ে আসছে, আয়াতটি সেখানে। ১১:৪৪ আয়াতে পানি নেমে গেছে। ১১:৪৫ আয়াতে এক বাবা রবকে ডেকে বলছেন, আমার ছেলে তো আমার পরিবারেরই, আপনার ওয়াদা সত্য, আর আপনি সব বিচারকের সেরা বিচারক। ইবন কাসীরের সংক্ষিপ্ত তাফসীরের ভাষায় ডাকটা ছিল জানতে চাওয়া, ছেলের কী হলো তা নিয়ে। আমাদের আয়াত তারই জবাব। এর আলাদা কোনো শানে নুযূল এখানে দেখা তাফসীরগুলোর কোনোটিতে নেই।"
+          },
+          {
+            "en": "The verse runs to 23 Arabic words. After the name come four short statements. He is not of your family. He is a deed other than righteous. So do not ask Me for that of which you have no knowledge. I counsel you, lest you be among the ignorant. The sections below take them in that order. What Nuh (AS) said back belongs to 11:47 and is told in the reflection there.",
+            "bn": "আয়াতটি ২৩টি আরবি শব্দের। নাম ধরে ডাকার পর আসে চারটি ছোট কথা। সে তোমার পরিবারের নয়। সে এমন এক আমল, যা নেক নয়। কাজেই যে বিষয়ে তোমার জ্ঞান নেই তা আমার কাছে চেয়ো না। আমি তোমাকে উপদেশ দিচ্ছি, তুমি যেন অজ্ঞদের মধ্যে না পড়। নিচের আলোচনা এই ক্রম ধরেই এগিয়েছে। নূহ (আঃ) এরপর কী বললেন, তা ১১:৪৭ আয়াতের কথা, সেখানকার আলোচনাতেই তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Times, O Nuh",
+          "bn": "চারবার, হে নূহ"
+        },
+        "p": [
+          {
+            "en": "The reply opens with his name: ya Nuh, O Nuh. By our own count, the Qur'an has that address in four verses. In two of them his people are speaking. In 11:32 they tell him he has argued with them long enough and dare him to bring what he threatens, and in 26:116 they threaten him with stoning if he does not stop. In the other two it comes from his Lord: here, and again in 11:48.",
+            "bn": "জবাব শুরু হয় তাঁর নাম দিয়ে: ইয়া নূহ, হে নূহ। আমাদের নিজেদের গণনায় কুরআনে এই সম্বোধন আছে চারটি আয়াতে। তার দুটিতে কথা বলছে তাঁর কওম। ১১:৩২ আয়াতে তারা বলে, তর্ক তো অনেক হলো, এবার যার ভয় দেখাচ্ছ তা নিয়ে এসো। ২৬:১১৬ আয়াতে তারা শাসায়, না থামলে পাথর মেরে শেষ করে দেবে। বাকি দুটিতে ডাকটা আসে তাঁর রবের কাছ থেকে: একবার এখানে, আরেকবার ১১:৪৮ আয়াতে।"
+          },
+          {
+            "en": "Read those last two together; the comparison is this article's own. The next time his Lord calls him by name, the words that follow are peace from Us and blessings upon you, and upon communities from those with him. Between the counsel of our verse and that greeting stands only his own prayer. It is a single conversation, and for him it closes in peace. Our verse belongs inside it, as words to an honoured messenger from the One who sent him.",
+            "bn": "শেষ দুটি পাশাপাশি পড়ে দেখুন; তুলনাটা এ লেখার নিজের। এরপর তাঁর রব যখন আবার নাম ধরে ডাকেন, সঙ্গে আসে আমার পক্ষ থেকে শান্তি, আর বরকত তাঁর উপর ও তাঁর সঙ্গীদের থেকে আসা অনেক উম্মতের উপর। আমাদের আয়াতের উপদেশ আর সেই সালামের মাঝখানে আছে কেবল তাঁর নিজের দোয়া। পুরোটা একই আলাপ, আর তাঁর জন্য তা শেষ হয় শান্তিতে। আমাদের আয়াতের জায়গা এই আলাপের ভেতরেই। কথাগুলো সম্মানিত এক রাসূলকে বলা, আর বলেছেন তিনি, যিনি তাঁকে পাঠিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Promise Covered",
+          "bn": "ওয়াদা ছিল কাদের জন্য"
+        },
+        "p": [
+          {
+            "en": "He was Nuh's son. The Qur'an says so in 11:42, and Ibn 'Abbas (RA), Sa'id ibn Jubayr, at-Tabari, al-Qurtubi and Ibn Kathir all say so with it. What the commentators ask is what laysa min ahlika, he is not of your family, is telling him. One answer looks to the promise: he is not one of those in your family whom I promised to save. At-Tabari relays it from Ibn 'Abbas and prefers it, al-Qurtubi gives it from Sa'id ibn Jubayr, and al-Muyassar explains the verse this way.",
+            "bn": "সে ছিল নূহ (আঃ)-এর ছেলে। কুরআন ১১:৪২ আয়াতে তা-ই বলেছে, আর সঙ্গে একই কথা বলেছেন ইবন আব্বাস (রাঃ), সাঈদ ইবন জুবাইর, তাবারী, কুরতুবী ও ইবন কাসীর। তাফসীরকারদের প্রশ্ন শুধু এটুকু: লাইসা মিন আহলিক, সে তোমার পরিবারের নয়, এ বাক্য তাঁকে কী জানাচ্ছে? এক দলের চোখ ওয়াদার দিকে: তোমার পরিবারের যাদের বাঁচানোর ওয়াদা আমি করেছিলাম, সে তাদের মধ্যে নেই। তাবারী ব্যাখ্যাটি ইবন আব্বাস (রাঃ) থেকে এনেছেন এবং এটিকেই এগিয়ে রেখেছেন। কুরতুবী তা দেন সাঈদ ইবন জুবাইরের নামে, আর মুয়াসসারের ব্যাখ্যাও এটিই।"
+          },
+          {
+            "en": "Ibn Kathir ties this to the wording of the command itself. In 11:40 Nuh (AS) was told to load his family except for those against whom the word had already gone forth. The rescue, Ibn Kathir explains, was promised to those of his family who believed, and this son came under the exception because of his disbelief and his opposition to his father, the prophet of Allah. He also carries Ibn 'Abbas's short summary: the son went against his father in deed and in intention.",
+            "bn": "ইবন কাসীর এ কথার সূত্র খুঁজে পান মূল হুকুমের ভাষাতেই। ১১:৪০ আয়াতে নূহ (আঃ)-কে বলা হয়েছিল পরিবারকে নৌকায় তুলতে, তবে তাদের বাদ দিয়ে যাদের ব্যাপারে ফয়সালা আগেই হয়ে গেছে। ইবন কাসীর বুঝিয়ে দেন, বাঁচানোর ওয়াদা ছিল পরিবারের ঈমানদারদের জন্য। এই ছেলে পড়ে গেল সেই ব্যতিক্রমের ভেতরে, কারণ সে কুফরি করেছিল আর আল্লাহর নবী তার বাবার বিরুদ্ধে গিয়েছিল। ইবন আব্বাস (রাঃ)-এর ছোট্ট সারকথাটিও তিনি এনেছেন: আমলে আর নিয়তে ছেলে চলেছিল বাবার উল্টো পথে।"
+          },
+          {
+            "en": "The other answer looks to faith. Al-Qurtubi reports it from the majority: he is not of the people of your religion, with the word religion left unspoken. Al-Baghawi explains the phrase this way too. Ad-Dahhak gives both answers together, and at-Tabari allows the second beside the first, comparing the unspoken word in 12:82, ask the town. Al-Qurtubi adds that a son is family in language and in law, so a bequest to family includes him.",
+            "bn": "অন্য দলের চোখ ঈমানের দিকে। কুরতুবী একে অধিকাংশের মত বলে জানান: সে তোমার দ্বীনের লোক নয়, দ্বীন শব্দটা এখানে উহ্য। বাগাভীর ব্যাখ্যাও তা-ই। দাহহাক দুটি ব্যাখ্যাই একসঙ্গে দেন। তাবারী প্রথমটির পাশে দ্বিতীয়টিরও জায়গা রাখেন, আর উহ্য শব্দের নজির দেখান ১২:৮২ আয়াত থেকে, যেখানে আছে জনপদকে জিজ্ঞেস করুন। কুরতুবী আরও বলেন, ভাষা ও শরীয়ত দুই হিসেবেই ছেলে পরিবারের অন্তর্ভুক্ত। তাই কেউ পরিবারের জন্য অসিয়ত করলে ছেলেও তার মধ্যে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Deed Becomes a Name",
+          "bn": "আমলই যখন পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Innahu 'amalun ghayru salih says, word for word, that he is a deed not righteous. Al-Qurtubi gives the explanation of az-Zajjaj and others: your son is a man of unrighteous deeds, with man of left out. He sets beside it a line of poetry about a creature who grazes until she remembers, and then is nothing but coming and going, meaning one who comes and goes. Our own note: a life can be given over to a thing so completely that language calls the person by it.",
+            "bn": "ইন্নাহূ আমালুন গাইরু সালিহ, হুবহু অর্থ করলে দাঁড়ায়: সে এমন এক আমল, যা নেক নয়। কুরতুবী এখানে যাজ্জাজ ও অন্যদের ব্যাখ্যা দেন: তোমার ছেলে বদ আমলের মানুষ, শুধু মানুষ কথাটা উহ্য। পাশে তিনি কবিতার একটা চরণ রাখেন। এক প্রাণী চরে বেড়ায়, তারপর মনে পড়ে গেলে সে হয়ে যায় কেবলই আসা আর যাওয়া, মানে শুধু এদিক-ওদিক ছোটে। আমাদের নিজেদের একটা কথা: কোনো কাজে জীবন এমন ডুবে যেতে পারে যে ভাষা মানুষটাকে সেই কাজের নামেই ডাকে।"
+          },
+          {
+            "en": "A second canonical reading says it with a verb. Al-Kisa'i and Ya'qub read innahu 'amila ghayra salih, he did what was not righteous. Al-Qurtubi explains what he did as disbelief and denial, al-Baghawi as associating partners with Allah and denial, and al-Qurtubi finds that this reading and the explanation above come back to one meaning. Al-Muyassar joins the two halves of the verse: he was not among those promised rescue, and the reason was his disbelief and his unrighteous conduct.",
+            "bn": "আরেকটি স্বীকৃত কিরাআতে কথাটা আসে ক্রিয়া দিয়ে। কিসাঈ ও ইয়াকুব পড়েন ইন্নাহূ আমিলা গাইরা সালিহ, সে এমন কাজ করেছে যা নেক নয়। সেই কাজ কী? কুরতুবী বলেন কুফর ও অস্বীকার, বাগাভী বলেন শিরক ও অস্বীকার। কুরতুবীর মতে এই কিরাআত আর উপরের ব্যাখ্যা ঘুরেফিরে একটি অর্থেই পৌঁছায়। মুয়াসসার আয়াতের দুই অংশকে জুড়ে দেয়: যাদের বাঁচানোর ওয়াদা ছিল সে তাদের কেউ নয়, আর তার কারণ তার কুফর ও বদ আমল।"
+          },
+          {
+            "en": "Others take the pronoun to mean the request. Al-Qurtubi gives this from Qatada; at-Tabari relays it from Ibn 'Abbas (RA) and from the early authorities Ibrahim and Mujahid, and prefers it; al-Baghawi and as-Sa'di explain the words so. We would add that on this reading the words describe what was asked, not the prophet who asked it. As for hadith, none of the commentaries read here gives a saying in which the Prophet ﷺ explains the verse.",
+            "bn": "অন্যদের মতে সর্বনামটি বোঝাচ্ছে আবেদনকে। কুরতুবী মতটি দেন কাতাদার নামে। তাবারী তা আনেন ইবন আব্বাস (রাঃ) থেকে, আর প্রথম যুগের আলেম ইবরাহীম ও মুজাহিদ থেকে, এবং এটিকেই এগিয়ে রাখেন। বাগাভী ও সা'দীর ব্যাখ্যাও এমন। এখানে আমরা যোগ করি, এই ব্যাখ্যায় শব্দগুলো বোঝায় কী চাওয়া হয়েছিল তা, যে নবী চেয়েছেন তাঁকে নয়। হাদিসের কথা বললে, এখানে দেখা তাফসীরগুলোর কোনোটিতে এমন বাণী নেই যেখানে নবী ﷺ নিজে আয়াতটির ব্যাখ্যা দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What No Human Is Told",
+          "bn": "যা কোনো মানুষ জানে না"
+        },
+        "p": [
+          {
+            "en": "Ma laysa laka bihi 'ilm: that of which you have no knowledge. At-Tabari takes it as the reasons behind Allah's acts, which He has folded away from Nuh (AS) and from the rest of humankind. Every human being shares that limit. As at-Tabari sets it out, Allah had now told him why his son was lost; the reasons beyond that answer stay with Allah, and he is told not to ask after them.",
+            "bn": "মা লাইসা লাকা বিহী ইলম: যে বিষয়ে তোমার জ্ঞান নেই। তাবারীর মতে এ হলো আল্লাহর কাজের পেছনের কারণ, যা তিনি নূহ (আঃ)-এর কাছ থেকে যেমন, তেমনি বাকি সব মানুষের কাছ থেকেও গুটিয়ে রেখেছেন। সীমাটা তাই সব মানুষের জন্যই সমান। তাবারী যেভাবে সাজিয়েছেন, ছেলে কেন ডুবল আল্লাহ তা এবার তাঁকে জানিয়ে দিলেন। এর ওপারে যে কারণগুলো, সেগুলো আল্লাহর কাছেই থাকে, আর তা নিয়ে প্রশ্ন না করতে তাঁকে বলা হলো।"
+          },
+          {
+            "en": "As-Sa'di brings it closer to daily life. What you do not know, he says, is how the matter will end, and whether it would be good or not good. Any parent, we would add, knows that gap: we can see why we want a thing, and we cannot see what comes after it. The verb has three canonical forms, tas'alni, tas'alanni and tas'alanna, and al-Baghawi lists who reads which; each gives the same instruction not to ask.",
+            "bn": "সা'দী কথাটাকে রোজকার জীবনের কাছে নিয়ে আসেন। তাঁর ব্যাখ্যায় যা তোমার অজানা তা হলো ব্যাপারটার পরিণতি, আর তা ভালো হবে কি হবে না। আমরা যোগ করি, এই ফাঁকটা সব মা-বাবার চেনা। কেন চাই, তা আমরা দেখতে পাই; পাওয়ার পরে কী আছে, তা দেখি না। ক্রিয়াটির স্বীকৃত রূপ তিনটি: তাসআলনি, তাসআলান্নি ও তাসআলান্না। কে কোনটি পড়েন, বাগাভী তা জানিয়ে দেন। তিন রূপেই নির্দেশ এক: চেয়ো না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an turns to what a father could not see. Nuh (AS) did not clearly know his son's true state, it says; he took him for a believer and prayed on that footing. He had been told in 11:37 not to address his Lord about those who had done wrong, and Ma'arif holds it impossible that a prophet would venture against so clear a command. It also relays the explanation that what he wanted for his son was faith.",
+            "bn": "মাআরিফুল কুরআন তাকায় সেদিকে, যা একজন বাবার চোখে পড়ার কথা নয়। তার ভাষ্যে, ছেলের আসল অবস্থা নূহ (আঃ)-এর কাছে পরিষ্কার ছিল না। তিনি তাকে ঈমানদার ভেবেছিলেন, দোয়াও করেছিলেন সেই ধারণা থেকে। ১১:৩৭ আয়াতে তাঁকে বলা হয়েছিল, যারা জুলুম করেছে তাদের ব্যাপারে রবকে কিছু না বলতে। এত স্পষ্ট হুকুমের বিপরীতে কোনো নবী পা বাড়াবেন, মাআরিফুল কুরআনের মতে তা অসম্ভব। তিনি আসলে ছেলের জন্য ঈমানই চেয়েছিলেন, এই ব্যাখ্যাটিও সেখানে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Counsel That Raises Him",
+          "bn": "যে উপদেশ উপরে তোলে"
+        },
+        "p": [
+          {
+            "en": "Inni a'izuka an takuna mina al-jahilin: I counsel you, lest you be among the ignorant. Al-Qurtubi ends his comment on the verse with Ibn al-'Arabi's reading of these words. They are an increase from Allah, he says, a counsel that raises Nuh (AS) above the station of the ignorant and lifts him to that of the scholars and those who know Him. Heard like that, and the image is ours, the sentence is a hand drawing him upward.",
+            "bn": "ইন্নী আইযুকা আন তাকূনা মিনাল জাহিলীন: আমি তোমাকে উপদেশ দিচ্ছি, তুমি যেন অজ্ঞদের মধ্যে না পড়। কুরতুবী আয়াতের আলোচনা শেষ করেন এ কথার উপর ইবনুল আরাবীর ব্যাখ্যা দিয়ে। তাঁর ভাষায় এ হলো আল্লাহর পক্ষ থেকে বাড়তি দান। এমন উপদেশ, যা দিয়ে তিনি নূহ (আঃ)-কে অজ্ঞদের স্তরের উপরে রাখেন, উন্নীত করেন আলেমদের আর তাঁকে যাঁরা চেনেন তাঁদের স্তরে। এভাবে শুনলে বাক্যটা যেন একটা হাত, যা তাঁকে উপরে টেনে নিচ্ছে; উপমাটা আমাদের।"
+          },
+          {
+            "en": "As-Sa'di hears honour in it too: I give you a counsel by which you will be among the complete and be safe from the traits of the ignorant. Ma'arif al-Qur'an calls the words mollifying. Al-Qurtubi first explains the verb as forbidding this question and cautioning, and points to 24:17, where Allah counsels the believers never to return to such a thing. In both places, we note, counsel looks ahead and guards. The reflection on 24:17 looks closely at that sentence.",
+            "bn": "সা'দীও এতে সম্মানের সুর শোনেন: আমি তোমাকে এমন উপদেশ দিচ্ছি, যার বদৌলতে তুমি পূর্ণদের একজন হবে, আর অজ্ঞদের স্বভাব থেকে বেঁচে যাবে। মাআরিফুল কুরআনের মতে কথাগুলো মন নরম করে দেওয়ার, সান্ত্বনার। কুরতুবী ক্রিয়াটি প্রথমে বোঝান এই প্রশ্ন থেকে নিষেধ আর সতর্ক করা অর্থে, আর দেখান ২৪:১৭ আয়াত, যেখানে আল্লাহ মুমিনদের উপদেশ দেন এমন কাজে আর কখনো ফিরে না যেতে। আমরা লক্ষ করি, দুই জায়গাতেই উপদেশ সামনের দিকে তাকায়, আগলে রাখে। বাক্যটি নিয়ে আরও কথা আছে ২৪:১৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The closing words, mina al-jahilin, are also spoken by two prophets elsewhere; the comparison is this article's own. In 2:67 Musa (AS) tells his people that he seeks refuge in Allah from being among the ignorant. In 12:33 Yusuf (AS) asks his Lord to turn a scheme away from him, and names being among the ignorant as what would follow otherwise. Both looked to Allah to be kept from it. Nuh (AS) does the same at once: his answer in 11:47 opens with the words, my Lord, I seek refuge in You.",
+            "bn": "শেষ শব্দ দুটি, মিনাল জাহিলীন, অন্য জায়গায় দুই নবীর মুখেও শোনা যায়; তুলনাটা এ লেখার নিজের। ২:৬৭ আয়াতে মূসা (আঃ) তাঁর কওমকে বলেন, অজ্ঞদের একজন হওয়া থেকে তিনি আল্লাহর আশ্রয় চান। ১২:৩৩ আয়াতে ইউসুফ (আঃ) রবের কাছে চান, চক্রান্ত যেন তাঁর কাছ থেকে সরিয়ে দেওয়া হয়; না হলে তিনি অজ্ঞদের মধ্যে পড়ে যাবেন। এ থেকে বাঁচতে দুজনই তাকিয়েছেন আল্লাহর দিকে। নূহ (আঃ)-ও সঙ্গে সঙ্গে তা-ই করেন: ১১:৪৭ আয়াতে তাঁর জবাব শুরু হয় এই কথায়, হে আমার রব, আমি আপনার আশ্রয় চাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Ties, Each in Place",
+          "bn": "দুই বন্ধন, যার যার জায়গায়"
+        },
+        "p": [
+          {
+            "en": "From the majority's explanation al-Qurtubi draws a principle: the bond of agreement in religion is stronger than the bond of lineage. Ma'arif al-Qur'an develops it. A believer and a disbeliever may be close relatives, but in matters of religion the kinship carries no weight, however noble the descent; what counts is faith, goodness and the fear of Allah. A general hadith in Sahih Muslim (2699), not attached to this verse, says that lineage does not speed a person whose deeds are slow; the reflection on 23:101 quotes it.",
+            "bn": "অধিকাংশের ব্যাখ্যা থেকে কুরতুবী একটা মূলনীতি বের করেন: দ্বীনের মিলের বন্ধন বংশের বন্ধনের চেয়ে মজবুত। মাআরিফুল কুরআন কথাটা আরও খুলে বলে। মুমিন আর কাফির রক্তের আত্মীয় হতে পারে, কিন্তু দ্বীনের ব্যাপারে সেই আত্মীয়তার কোনো ওজন নেই, বংশ যত উঁচুই হোক। সেখানে দেখা হয় ঈমান, নেক আমল আর তাকওয়া। সহীহ মুসলিমের (২৬৯৯) একটি সাধারণ হাদিস এই আয়াতের সঙ্গে যুক্ত নয়, তবে তাতে আছে, আমলে যে পিছিয়ে, বংশ তাকে এগিয়ে দেয় না। হাদিসটির শব্দ আছে ২৩:১০১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ma'arif sets a limit beside this, and the two belong together. The rule is for religious matters. In worldly matters, kindness, good manners and generosity towards those outside the faith are not only allowed but recommended and rewarded, and it points to the many times the Prophet ﷺ and his Companions treated non-Muslims with compassion. We note too that our verse's clause about having no knowledge returns in 31:15, on parents who press their child to shirk: do not obey them in that, and keep them company in this world with kindness.",
+            "bn": "এর পাশেই মাআরিফুল কুরআন একটা সীমা টেনে দেয়, আর কথা দুটি একসঙ্গেই নিতে হবে। নিয়মটা দ্বীনি বিষয়ের। দুনিয়ার ব্যাপারে অমুসলিমের সঙ্গে সদাচরণ, দয়া ও উদারতা শুধু জায়েজ নয়, তা পছন্দনীয় এবং সওয়াবের কাজ। নবী ﷺ ও তাঁর সাহাবীরা কতবার অমুসলিমদের সঙ্গে মমতার আচরণ করেছেন, সে কথাও সেখানে আছে। আমরা আরও লক্ষ করি, যে বিষয়ে তোমার জ্ঞান নেই, আমাদের আয়াতের এই কথাটি ফিরে আসে ৩১:১৫ আয়াতে, সেই মা-বাবার প্রসঙ্গে যাঁরা সন্তানকে শিরকের জন্য চাপ দেন। এতে তাঁদের কথা মানা যাবে না, তবে দুনিয়ায় তাঁদের সঙ্গে থাকতে হবে সদ্ভাবে।"
+          },
+          {
+            "en": "So it needs saying plainly. The verse is Allah's own word about one son, in one story, among a people long gone, and it licenses nothing against any living person or community. Nobody may turn to a relative, a neighbour or a child who has drifted and use this verse to say, you are not of our family. Nor is any father or mother blamed by it. The father here is a prophet, who had called his son with tenderness in 11:42.",
+            "bn": "তাই কথাটা সোজাসুজি বলা দরকার। আয়াতটি বহু আগে বিদায় নেওয়া এক জাতির কাহিনিতে একটি ছেলের ব্যাপারে আল্লাহর নিজের কথা। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার বা বলার অনুমতি এতে নেই। কোনো আত্মীয়, প্রতিবেশী বা দূরে সরে যাওয়া সন্তানকে এই আয়াত শুনিয়ে কেউ বলতে পারে না, তুমি আমাদের পরিবারের নও। কোনো মা-বাবাকেও আয়াতটি দোষ দেয় না। এখানকার বাবা একজন নবী, যিনি ১১:৪২ আয়াতে কত মমতায় ছেলেকে ডেকেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Homes That Grieve",
+          "bn": "যে ঘরে এই কষ্ট আছে"
+        },
+        "p": [
+          {
+            "en": "In this verse, al-Qurtubi writes, there is consolation for people whose children go wrong though they themselves are righteous. He follows it with a story told of Malik ibn Anas, whose son came down from upstairs with a pigeon he had covered. Malik saw that people had noticed, and said: Good conduct is Allah's teaching, not the teaching of fathers and mothers, and good is Allah's good, not the good of fathers and mothers (our translation). Parents still teach; the result was never in their hands.",
+            "bn": "কুরতুবী লেখেন, নিজেরা নেককার হয়েও যাঁদের সন্তান বিগড়ে যায়, এ আয়াতে তাঁদের জন্য সান্ত্বনা আছে। এরপর তিনি মালিক ইবন আনাসের একটা ঘটনা আনেন, যা তাঁর নামে বর্ণিত। তাঁর ছেলে উপর থেকে নেমে এল, সঙ্গে ঢেকে রাখা একটা কবুতর। মালিক টের পেলেন, লোকেরা ব্যাপারটা বুঝে ফেলেছে। তিনি বললেন: আদব তো আল্লাহর শেখানো আদব, বাবা-মায়ের শেখানো আদব নয়; আর কল্যাণ আল্লাহর দেওয়া কল্যাণ, বাবা-মায়ের দেওয়া কল্যাণ নয় (আমাদের অনুবাদ)। মা-বাবা শেখাবেন ঠিকই, কিন্তু ফল কোনোদিনই তাঁদের হাতে ছিল না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an also takes a rule of conduct from the verse for the rest of us: before praying for a thing, find out whether it is lawful. For what we still cannot see, the Prophet ﷺ taught istikhara, which Jabir ibn Abdullah (RA) reports in Sahih al-Bukhari (1166). It is general guidance, not a comment on this verse. The servant admits that Allah knows and he does not, and asks for the matter only if it is good; the reflection on 6:50 gives its opening words.",
+            "bn": "মাআরিফুল কুরআন এ আয়াত থেকে আমাদের জন্য একটা আদবও বের করে: কোনো কিছুর জন্য দোয়া করার আগে জেনে নিন তা হালাল কি না। এরপরও যা আমাদের চোখের আড়ালে থাকে, তার জন্য নবী ﷺ শিখিয়েছেন ইস্তিখারা, জাবির ইবন আবদুল্লাহ (রাঃ)-এর সূত্রে যা আছে সহীহ বুখারীতে (১১৬৬)। এটি সাধারণ শিক্ষা, এই আয়াতের ব্যাখ্যা নয়। বান্দা সেখানে মেনে নেয় যে আল্লাহ জানেন, সে জানে না, আর ব্যাপারটা চায় কেবল তা ভালো হলে। দোয়াটির শুরুর শব্দগুলো আছে ৬:৫০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Some questions to take home. When I last heard counsel I did not like, did I look for what it was lifting me towards? Is there a relative whose different path I have allowed to become coldness, where kindness was still owed? Do I judge a grieving mother or father by their child? And can I go on calling gently, while there is time, the person I cannot bring round, and leave the outcome with Allah?",
+            "bn": "কয়েকটা প্রশ্ন সঙ্গে নিয়ে যাওয়া যাক। শেষবার যে উপদেশ আমার ভালো লাগেনি, তা আমাকে কোন উঁচুতে তুলতে চাইছিল, আমি কি একবারও খুঁজে দেখেছি? কোনো আত্মীয়ের পথ আলাদা বলে কি আমি তার প্রতি ঠান্ডা হয়ে গেছি, অথচ সদাচরণ তার পাওনা ছিল? কষ্টে থাকা মা-বাবাকে কি আমি তাঁদের সন্তান দিয়ে মাপি? আর যাকে কিছুতেই ফেরাতে পারছি না, সময় থাকতে তাকে কি নরম গলায় ডেকে যেতে পারি, আর ফল কী হবে তা আল্লাহর হাতে ছেড়ে দিতে পারি?"
+          }
+        ]
+      }
+    ]
+  },
   "11:47": {
     "sections": [
       {

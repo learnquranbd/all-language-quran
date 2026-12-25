@@ -62233,6 +62233,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When the truth you carry becomes unwelcome, do not drop it and do not panic. Lean on Allah, say so plainly, and leave what others can do to you in His hands.",
     "lessonBn": "আপনার বলা সত্য কথা কারও কাছে অপ্রিয় হয়ে উঠলে তা ছেড়ে দেবেন না, ঘাবড়েও যাবেন না। আল্লাহর উপর ভর দিন, কথাটা সোজাসুজি বলুন, আর মানুষ আপনার কী করতে পারে তা তাঁর হাতে ছেড়ে দিন।"
+  },
+  "11:46": {
+    "reflectionEn": "A father has called on his Lord about his son, and this is the answer. It begins with his name. It tells him that the rescue was promised to those of his family who believed, that his son's deeds were not right, and that some things are kept from every human being. It ends in counsel, and counsel from Allah is an honour: it lifts the one who receives it. Many homes know this ache. You taught, you prayed, you tried to set an example, and someone you love still went another way. The verse lays no blame on the parent. It leaves us asking only for what is right to ask, staying kind, and leaving with Allah the part that was always His.",
+    "reflectionBn": "এক বাবা ছেলের কথা বলে তাঁর রবকে ডেকেছেন, আর এই আয়াত তার জবাব। জবাবের শুরু তাঁর নাম ধরে। তাঁকে জানানো হলো, বাঁচানোর ওয়াদা ছিল পরিবারের তাদের জন্য যারা ঈমান এনেছে; ছেলের আমল ভালো ছিল না; আর কিছু বিষয় এমন, যা কোনো মানুষকেই জানানো হয় না। শেষটা উপদেশ। আল্লাহর উপদেশ তো সম্মান, যে তা পায় তাকে উপরে তুলে নেয়। এই কষ্ট অনেক ঘরেরই চেনা। আপনি শিখিয়েছেন, দোয়া করেছেন, নিজে নমুনা হতে চেয়েছেন, তবু প্রিয় মানুষটা অন্য পথে চলে গেছে। আয়াতটি মা-বাবার ঘাড়ে কোনো দোষ চাপায় না। আমাদের জন্য থাকে এটুকু: যা চাওয়া ঠিক তা-ই চাওয়া, আচরণে মমতা ধরে রাখা, আর যে অংশ বরাবর আল্লাহর হাতে, তা তাঁর হাতেই ছেড়ে দেওয়া।",
+    "pointsEn": [
+      "Which request have I been repeating without once asking whether it is lawful, or whether it would be good for me?",
+      "When good counsel reaches me, do I hear a verdict against me, or a hand lifting me?",
+      "Is there someone in my family whose choices grieve me, and am I still kind to them in the things of this life?",
+      "What guilt am I carrying for another person's path that Allah never laid on me?",
+      "What could I stop demanding to know, if I trusted that Allah already knows how it ends?"
+    ],
+    "pointsBn": [
+      "কোন চাওয়াটা আমি বারবার চেয়ে যাচ্ছি, অথচ একবারও ভেবে দেখিনি তা হালাল কি না, কিংবা আমার জন্য ভালো কি না?",
+      "কেউ ভালো উপদেশ দিলে আমি কি শুনি নিজের বিরুদ্ধে রায়, নাকি টের পাই একটা হাত আমাকে উপরে তুলছে?",
+      "পরিবারে কি এমন কেউ আছে যার পথ দেখে আমি কষ্ট পাই? দুনিয়ার ব্যাপারে তার সঙ্গে আমার আচরণ কি এখনো মমতার?",
+      "অন্যের পথের জন্য কোন অপরাধবোধ আমি বয়ে বেড়াচ্ছি, যা আল্লাহ কখনো আমার উপর চাপাননি?",
+      "শেষটা আল্লাহ জানেন, এ ভরসা থাকলে কোন কথাটা জানার জেদ আমি আজই ছেড়ে দিতে পারতাম?"
+    ],
+    "lessonEn": "Ask Allah for what is lawful, and leave to Him the outcome you cannot see. Faith is a stronger tie than blood, yet kindness to family is still owed.",
+    "lessonBn": "আল্লাহর কাছে হালাল জিনিস চান, আর যে পরিণতি দেখতে পান না তা তাঁর হাতে ছেড়ে দিন। ঈমানের বন্ধন রক্তের বন্ধনের চেয়ে মজবুত, তবু আপনজনের সঙ্গে সদাচরণের দায় থেকেই যায়।"
   }
 };
 
