@@ -3375,6 +3375,138 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:37": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Sentence Already Under Way",
+          "bn": "মাঝপথ থেকে শুরু হওয়া বাক্য"
+        },
+        "p": [
+          {
+            "en": "This verse opens in the middle of a sentence. So that Allah may separate the bad from the good, it says, and the reader has to look back to see what the so that belongs to. In 8:36 men spend their wealth to bar people from Allah's way; the spending becomes a regret, they are overcome, and those who disbelieve are gathered to Hell. Who they were, what they paid for and how the regret reached them are told in the reflection on 8:36. What 8:37 adds is the purpose: what all of this was for.",
+            "bn": "আয়াতটি শুরু হয় একটা বাক্যের মাঝখান থেকে: যাতে আল্লাহ মন্দকে ভালো থেকে আলাদা করেন। এই 'যাতে' কোন কথার সঙ্গে জোড়া, তা জানতে পাঠককে পেছনে তাকাতে হয়। ৮:৩৬ আয়াতে একদল লোক আল্লাহর পথ থেকে মানুষকে আটকাতে সম্পদ খরচ করে। সেই খরচ হয়ে যায় আফসোস, তারা পরাজিত হয়, আর যারা কুফরি করে তাদের জাহান্নামের দিকে একত্র করা হয়। তারা কারা, কিসের পেছনে টাকা ঢেলেছিল, আফসোস তাদের কাছে কীভাবে পৌঁছাল, সে কথা ৮:৩৬ আয়াতের আলোচনায় আছে। ৮:৩৭ যোগ করে উদ্দেশ্যটুকু: এত কিছু ঘটল কিসের জন্য।"
+          },
+          {
+            "en": "The commentators fasten that purpose to different things. At-Tabari joins it to the clause just before: Allah gathers them to Hell in order to part them from the believers, which sets the sorting on the Last Day. As-Suddi, whom he quotes, places it on the Day of Resurrection too. Ibn Kathir explains it through trial in this life, in a reading taken up below. Ma'arif al-Qur'an looks back over the whole chain of events, the spending, the remorse and the disgrace, and calls the separating a benefit that came out of it. The difference is left standing here.",
+            "bn": "এই উদ্দেশ্য কিসের সঙ্গে বাঁধা, তা নিয়ে তাফসীরকারদের কথা এক নয়। তাবারী একে জোড়েন ঠিক আগের বাক্যের সঙ্গে: আল্লাহ তাদের জাহান্নামে একত্র করবেন মুমিনদের থেকে আলাদা করার জন্য। তাতে বাছাইটা হয় শেষ দিনে। সুদ্দীর যে কথা তিনি এনেছেন, সেটাও কিয়ামতের দিনের। ইবন কাসীর বোঝান দুনিয়ার জীবনের পরীক্ষা দিয়ে, সে কথা নিচে আসছে। মাআরিফুল কুরআন তাকায় পুরো ঘটনার ধারাটার দিকে, অর্থাৎ খরচ, অনুতাপ আর লাঞ্ছনা, আর আলাদা হয়ে যাওয়াকে বলে তার একটা সুফল। মতভেদটা এখানে যেমন আছে তেমনই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Names, Then One Followed",
+          "bn": "নাম দুটি, অনুসরণ একটির"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an sets the two words against each other. Al-khabith is what is impure, filthy and forbidden; at-tayyib is what is pure, clean and lawful. The verb yamiza at-Tabari explains as parting one from the other, and as-Sa'di as putting each by itself, in an abode of its own. The same verb and the same two words stand in 3:179, where at-Tabari takes the bad to be the hypocrites at Uhud; the reflection there treats the pair at length. Here the verses around speak of open opponents, men of Quraysh who paid to block the way.",
+            "bn": "মাআরিফুল কুরআন শব্দ দুটিকে মুখোমুখি দাঁড় করায়। খবীস মানে যা অপবিত্র, নোংরা, হারাম। তাইয়্যিব মানে যা পবিত্র, পরিচ্ছন্ন, হালাল। ইয়ামীযা ক্রিয়াটির অর্থ তাবারী করেন একটাকে আরেকটা থেকে আলাদা করা। সা'দী বলেন, প্রত্যেককে আলাদা রাখা, তার নিজের ঠিকানায়। এই একই ক্রিয়া আর একই দুটি শব্দ আছে ৩:১৭৯ আয়াতে। সেখানে তাবারীর মতে খবীস হলো উহুদের মুনাফিকরা, আর ওই আয়াতের আলোচনায় শব্দ দুটি বিস্তারিত এসেছে। এখানে আশপাশের আয়াতগুলো বলছে প্রকাশ্য বিরোধীদের কথা, কুরাইশের সেই লোকদের কথা, যারা পথ আটকাতে টাকা ঢেলেছিল।"
+          },
+          {
+            "en": "Both names are spoken once in the first clause. After that the good is not mentioned again, while the bad is called by its name a second time, and it is the bad that is set part upon part, heaped, and put into Hell. The commentators supply the other half. At-Tabari says that Allah parted them by settling the people of faith in His Gardens and lodging the people of disbelief in His Fire, and al-Baghawi says the same of believer and disbeliever. The verse itself, once the two are apart, stays with the heap.",
+            "bn": "প্রথম বাক্যে দুটি নামই একবার করে আসে। এরপর ভালোর কথা আর আসে না। মন্দের নাম আসে আরেকবার, আর মন্দকেই একটার উপর একটা রাখা হয়, স্তূপ করা হয়, জাহান্নামে দেওয়া হয়। বাকি অর্ধেকটা বলে দেন তাফসীরকারেরা। তাবারী বলেন, আল্লাহ তাদের আলাদা করেছেন এভাবে: ঈমানদারদের ঠাঁই দিয়েছেন তাঁর জান্নাতে, আর কাফিরদের নামিয়েছেন তাঁর আগুনে। মুমিন আর কাফির নিয়ে বাগাভীও একই কথা বলেন। আয়াত নিজে কিন্তু দুটো আলাদা হওয়ার পর স্তূপটার কাছেই থেকে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "People, Deeds, or Money Spent",
+          "bn": "মানুষ, আমল, নাকি খরচ"
+        },
+        "p": [
+          {
+            "en": "What is it that gets separated? The first answer is people. At-Tabari says those who disbelieved and spent to bar the way are the ones called the bad, and the believers in Allah and His Messenger ﷺ are the good. He relays from Ibn 'Abbas (RA) that Allah told the people of happiness apart from the people of misery, and from as-Suddi that it is the believer from the disbeliever. Al-Qurtubi and al-Baghawi give this gloss first, and Ma'arif al-Qur'an says a large number of commentators read the two words this way.",
+            "bn": "আলাদা করা হচ্ছে কাকে? প্রথম উত্তর: মানুষকে। তাবারী বলেন, যারা কুফরি করেছে আর পথ আটকাতে খরচ করেছে, মন্দ বলা হয়েছে তাদেরই। আর ভালো হলো আল্লাহ ও তাঁর রাসূল ﷺ-এর উপর ঈমান আনা মানুষেরা। তিনি ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, আল্লাহ সৌভাগ্যবানদের আলাদা করেছেন দুর্ভাগাদের থেকে। সুদ্দী থেকে আনেন, মুমিনকে কাফির থেকে। কুরতুবী আর বাগাভী এ অর্থটাই আগে দেন। মাআরিফুল কুরআন বলে, বহু তাফসীরকার শব্দ দুটিকে এভাবেই নিয়েছেন।"
+          },
+          {
+            "en": "Other answers look at what people do. Al-Baghawi relays from al-Kalbi that it is the bad deed from the good and righteous one, the good rewarded with the Garden and the bad repaid with the Fire. He adds a view without naming its holder: bad spending in Satan's way from good spending in Allah's way. Al-Qurtubi, also without a name, has a general reading that takes in deeds, spending and other things. As-Sa'di names three together: deeds, wealth and persons. Ma'arif al-Qur'an begins with wealth, the large impure sums spent against the Muslims and the little, lawful wealth the Muslims spent. None is preferred here.",
+            "bn": "অন্য উত্তরগুলো তাকায় মানুষের কাজের দিকে। বাগাভী কালবী থেকে আনেন, মন্দ আমলকে আলাদা করা হবে ভালো ও নেক আমল থেকে। নেক আমলের প্রতিদান জান্নাত, মন্দ আমলের প্রতিফল আগুন। কারও নাম না নিয়ে তিনি আরেকটা মত দেন: শয়তানের পথের মন্দ খরচ থেকে আল্লাহর পথের ভালো খরচ। কুরতুবীও নাম ছাড়াই একটা ব্যাপক অর্থ আনেন, যাতে আমল, খরচ আর অন্য সবই পড়ে। সা'দী একসঙ্গে তিনটির নাম নেন: আমল, সম্পদ আর মানুষ। মাআরিফুল কুরআন শুরু করে সম্পদ দিয়ে। মুসলমানদের বিরুদ্ধে ঢালা বিপুল সম্পদ, তার কথায়, ছিল অপবিত্র, আর মুসলমানদের খরচ করা অল্পটুকু ছিল হালাল। এখানে কোনো মতকেই এগিয়ে রাখা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tried Through Someone Else's Money",
+          "bn": "অন্যের টাকায় নিজের পরীক্ষা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the sorting as something that begins in this life. The bad from the good means, for him, whoever obeys Allah in that fight against His enemies, as against whoever disobeys Him by shrinking from it. He sets three passages of Al 'Imran beside it: 3:166 and 3:167, on the day the two armies met, when the believers and those who were hypocrites were made known; 3:179; and 3:142, which asks whether they expected to enter the Garden before those who strove and those who were patient had been made known. That last verse has a reflection of its own.",
+            "bn": "ইবন কাসীরের কাছে এই বাছাই শুরু হয় দুনিয়ার জীবনেই। মন্দ আর ভালো বলতে তিনি বোঝান, আল্লাহর শত্রুদের বিরুদ্ধে সেই লড়াইয়ে কে তাঁর আনুগত্য করে, আর কে পিছিয়ে গিয়ে নাফরমানি করে। এর পাশে তিনি সূরা আলে ইমরানের তিনটি জায়গা রাখেন। প্রথমটি ৩:১৬৬ ও ৩:১৬৭: দুই দল মুখোমুখি হওয়ার দিনে মুমিনদের চেনা গেল, আর চেনা গেল তাদেরও, যারা মুনাফিকি করেছিল। দ্বিতীয়টি ৩:১৭৯। তৃতীয়টি ৩:১৪২, যেখানে প্রশ্ন করা হয়: কারা জিহাদ করেছে আর কারা ধৈর্যশীল, তা প্রকাশ হওয়ার আগেই কি তোমরা জান্নাতে ঢুকবে ভেবেছিলে? শেষ আয়াতটির আলাদা আলোচনা আছে।"
+          },
+          {
+            "en": "He then gives the meaning in the voice of the verse: We tried you with disbelievers who fight you, and We gave them the power to spend their wealth on it, so that the bad would be told from the good. Read that way, the treasury on the other side looks different. It had seemed to be their strength. It was a power they had been given inside a test, and the ones being tested included the believers. Ibn Kathir is describing that generation and its battles; nothing in his words is a call to fight anyone now.",
+            "bn": "এরপর তিনি অর্থটা বলেন আয়াতেরই জবানিতে: আমি তোমাদের পরীক্ষা করেছি এমন কাফিরদের দিয়ে, যারা তোমাদের বিরুদ্ধে লড়ে। সে কাজে সম্পদ ঢালার সামর্থ্যও তাদের দিয়েছি, যাতে মন্দ আলাদা হয়ে যায় ভালো থেকে। এভাবে পড়লে ওপক্ষের কোষাগারকে অন্যরকম লাগে। মনে হয়েছিল ওটাই তাদের জোর। আসলে ওটা ছিল পরীক্ষার ভেতরে দেওয়া সামর্থ্য, আর সেই পরীক্ষায় মুমিনরাও ছিলেন। ইবন কাসীর বলছেন সেই প্রজন্ম আর তাদের যুদ্ধের কথা। আজ কারও বিরুদ্ধে লড়ার ডাক তাঁর কথায় নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rakama, Piled Until Thick",
+          "bn": "রাকামা: জমতে জমতে ঘন"
+        },
+        "p": [
+          {
+            "en": "Fa-yarkumahu jami'an: and He heaps it all together. Ibn Kathir explains the verb as gathering a thing part upon part. At-Tabari says He makes them a rukam, which is to gather them one to another until they are many. Al-Baghawi links it to as-sahab al-markum, the heaped cloud, gathered and dense. At-Tabari and Ibn Kathir both turn to the cloud of 24:43, which Allah joins together and then makes a rukam. That verse has its own reflection, and the likeness is in the shape only: from that heap rain comes out, and this one is put into Hell.",
+            "bn": "ফাইয়ারকুমাহু জামীআ: তারপর সবটাকে তিনি স্তূপ করেন। ইবন কাসীর ক্রিয়াটি বোঝান এভাবে: কোনো জিনিসকে একটার উপর একটা করে জমানো। তাবারী বলেন, তিনি তাদের রুকাম বানান, অর্থাৎ একজনকে আরেকজনের সঙ্গে জড়ো করতে করতে অনেক করে ফেলেন। বাগাভী এর সঙ্গে মেলান আস-সাহাবুল মারকূম কথাটি, জমে ওঠা ঘন মেঘ। তাবারী আর ইবন কাসীর দুজনেই যান ২৪:৪৩ আয়াতের মেঘের কাছে, যাকে আল্লাহ জোড়া দেন, তারপর রুকাম বানান। ওই আয়াতের আলাদা আলোচনা আছে। মিলটা শুধু গড়নে। ওই স্তূপ থেকে বৃষ্টি বের হয়, আর এই স্তূপ যায় জাহান্নামে।"
+          },
+          {
+            "en": "The picture is built in order. First part is set upon part, then the whole is heaped, then it is put in its place. Jami'an, all of it, leaves nothing out, and at-Tabari relays from Ibn Zayd the same thing in plain words: He gathers it all, part of it upon part. In 8:36 the spending was spread over time, they spend and they will spend. Here it has become one mass. None of the commentaries read here attaches a saying of the Prophet ﷺ to this verse, so none is quoted; the picture stands on the Qur'an's own words.",
+            "bn": "ছবিটা তৈরি হয় ধাপে ধাপে। আগে একটার উপর একটা রাখা, তারপর সবটা মিলিয়ে স্তূপ, তারপর তার জায়গায় ফেলা। জামীআ মানে সবটুকু, কিছুই বাদ থাকে না। তাবারী ইবন যায়েদের সোজা কথাটা আনেন: সবটাকে তিনি জমা করেন, একটার উপর আরেকটা। ৮:৩৬ আয়াতে খরচটা ছড়িয়ে ছিল সময়ের মধ্যে, তারা খরচ করে, আরও করবে। এখানে এসে তা এক জমাট স্তূপ। এখানে পড়া কোনো তাফসীরেই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেওয়া হয়নি, তাই কোনো হাদীস আনা হলো না। ছবিটা দাঁড়িয়ে আছে কুরআনের নিজের কথার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Lies in the Heap",
+          "bn": "স্তূপের ভেতর কী আছে"
+        },
+        "p": [
+          {
+            "en": "What is piled up depends on what was separated. At-Tabari, who reads the bad as people, has the disbelievers loaded one above another. Al-Muyassar says it is the unlawful wealth that was spent to bar people from Allah's religion: Allah sets it part over part, piled and layered, and puts it into the fire of Hell, while the losers at the end are the disbelievers who spent it. Ma'arif al-Qur'an, following its first reading, also has the impure wealth heaped into Hell and its owners left in a terrible loss. As-Sa'di keeps deeds, wealth and persons in the one heap.",
+            "bn": "স্তূপে কী জমছে, তা নির্ভর করে আলাদা করা হয়েছে কী, তার উপর। তাবারীর কাছে মন্দ মানে মানুষ, তাই তাঁর ব্যাখ্যায় কাফিরদের একজনকে চাপানো হয় আরেকজনের উপর। মুয়াসসার বলে, জমছে সেই হারাম সম্পদ, যা আল্লাহর দ্বীন থেকে মানুষকে আটকাতে খরচ হয়েছিল। আল্লাহ তা একটার উপর একটা রেখে স্তরে স্তরে জমিয়ে জাহান্নামের আগুনে দেন। আর শেষের ক্ষতিগ্রস্তরা হলো সেই কাফিররা, যারা তা খরচ করেছিল। মাআরিফুল কুরআনও তার প্রথম ব্যাখ্যা ধরে বলে, অপবিত্র সম্পদ স্তূপ হয়ে জাহান্নামে যাবে, আর তার মালিকেরা পড়বে ভয়াবহ লোকসানে। সা'দী এক স্তূপেই রাখেন আমল, সম্পদ আর মানুষ।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains the heap by a kind of pull. A magnet draws iron and amber draws grass, and the order of the world is held by things drawing one another; deeds and morals, it says, are no different. A bad deed brings another bad deed after it, and a good deed brings another good one. Impure wealth draws more impure wealth, and what gathers leaves effects as impure as itself. The image belongs to that commentary and not to the verse, but it offers one way to see why the end is described as a heap and not as scattered pieces.",
+            "bn": "মাআরিফুল কুরআন স্তূপের কথাটা বোঝায় এক রকম টান দিয়ে। চুম্বক লোহাকে টানে, অ্যাম্বার ঘাস টানে, আর জগতের শৃঙ্খলাও টিকে আছে জিনিসে জিনিসে টানের উপর। আমল আর চরিত্রের ব্যাপারও, তার কথায়, এমনই। একটা মন্দ আমল পেছনে আরেকটা মন্দ আমল নিয়ে আসে, একটা ভালো আমল আনে আরেকটা ভালো আমল। অপবিত্র সম্পদ টানে আরও অপবিত্র সম্পদ, আর যা জমে তার ফলও হয় তেমনই অপবিত্র। উপমাটা ওই তাফসীরের, আয়াতের নয়। তবু শেষটা কেন ছড়ানো টুকরোর বদলে স্তূপ হয়ে আসে, তা বোঝার একটা পথ এতে মেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Heap, Many Losers",
+          "bn": "স্তূপ একটা, ক্ষতিগ্রস্ত অনেকে"
+        },
+        "p": [
+          {
+            "en": "Up to this point the wording has been singular: the bad, part of it upon part, He heaps it, He puts it. Then the last clause turns plural, ula'ika humu al-khasirun, it is those who are the losers. At-Tabari stops over the change. What was said of them had followed al-khabith, which is singular, he explains; then Allah did not say that is the loser but said those, returning to the beginning of the account, to the people who spend their wealth to bar others from His way. Al-Baghawi too traces it back to the opening words of 8:36.",
+            "bn": "এ পর্যন্ত কথা চলছিল একবচনে: মন্দ, তার একটার উপর আরেকটা, তিনি তাকে স্তূপ করেন, তাকে রাখেন। শেষ বাক্যে এসে তা বহুবচন হয়ে যায়: উলাইকা হুমুল খাসিরূন, তারাই ক্ষতিগ্রস্ত। তাবারী এই বদলটার কাছে থামেন। তিনি বোঝান, আগের কথাগুলো চলেছে খবীস শব্দ ধরে, আর শব্দটি একবচন। তারপর আল্লাহ 'সে-ই ক্ষতিগ্রস্ত' না বলে বললেন 'তারাই'। এতে কথা ফিরে গেল একেবারে শুরুতে, সেই লোকদের কাছে, যারা আল্লাহর পথ থেকে মানুষকে আটকাতে সম্পদ খরচ করে। বাগাভীও একে ফেরান ৮:৩৬ আয়াতের শুরুর কথায়।"
+          },
+          {
+            "en": "Losers, for at-Tabari, is a word from the market: people cheated in their deal, whose trade has failed. With their own wealth they bought Allah's punishment in the Hereafter, and by spending it to fight His Prophet ﷺ and the believers they brought disgrace on themselves early. Al-Baghawi says the same about the purchase. Ibn Kathir and al-Muyassar count the loss in this world and the next. As-Sa'di goes further, in words the Qur'an uses at 39:15: they lost themselves and their families on the Day of Resurrection. A failed trade usually costs the goods; this one cost the trader.",
+            "bn": "তাবারীর কাছে ক্ষতিগ্রস্ত কথাটা বাজারের: যারা লেনদেনে ঠকেছে, যাদের ব্যবসা ডুবেছে। নিজেদের সম্পদ দিয়ে তারা কিনেছে আখিরাতে আল্লাহর আযাব। আর তাঁর নবী ﷺ ও মুমিনদের বিরুদ্ধে লড়তে তা খরচ করে লাঞ্ছনাও আগেভাগে ডেকে এনেছে। কেনাবেচার কথাটা বাগাভীও একইভাবে বলেন। ইবন কাসীর আর মুয়াসসারের হিসাবে ক্ষতিটা দুনিয়া আর আখিরাত দুই জায়গাতেই। সা'দী আরও দূরে যান, ৩৯:১৫ আয়াতের শব্দে: কিয়ামতের দিন তারা হারিয়েছে নিজেদের আর নিজেদের পরিবারকে। ব্যবসা ডুবলে সাধারণত মাল যায়। এখানে গেছে ব্যবসায়ী নিজেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Verbs, One Doer",
+          "bn": "কাজ চারটি, কর্তা একজন"
+        },
+        "p": [
+          {
+            "en": "Four verbs carry this verse: He separates, He sets, He heaps, He puts. All four have one doer, and it is Allah. The verse describes those who paid to bar people from His way in the time of the Prophet ﷺ and where that road ends, and it licenses nothing against any living person or community. No reader may place a living person, group or people among the bad or among the good, or count anyone as already in the heap. The very next verse, 8:38, has the Prophet ﷺ tell those who disbelieve that if they stop, what has passed will be forgiven them.",
+            "bn": "এ আয়াতে কাজ চারটি: তিনি আলাদা করেন, একটার উপর একটা রাখেন, স্তূপ করেন, জাহান্নামে দেন। চারটিরই কর্তা একজন, আল্লাহ। আয়াতটি বর্ণনা করছে নবী ﷺ-এর যুগের সেই লোকদের, যারা আল্লাহর পথ থেকে মানুষকে আটকাতে টাকা ঢেলেছিল, আর সেই পথের শেষ কোথায়। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। জীবিত কোনো মানুষ, দল বা জাতিকে মন্দ বা ভালোর দলে বসিয়ে দেওয়ার, কিংবা কাউকে আগেই ওই স্তূপে ধরে নেওয়ার অধিকার কোনো পাঠকের নেই। ঠিক পরের আয়াত ৮:৩৮ নবী ﷺ-কে বলতে বলে, যারা কুফরি করে তারা থেমে গেলে আগে যা হয়ে গেছে তা মাফ করে দেওয়া হবে।"
+          },
+          {
+            "en": "What is left to the reader is a smaller sorting, done on one's own account while things can still be moved. As-Sa'di's three heads make a usable list. Among my deeds, which one keeps bringing others like it? In my wealth, what came in or went out in a way I would not want to find again? And as a person, which of the two words am I growing towards? Nobody else needs to hear the answers. One thing taken out of the pile today, and one good thing begun, is a fair day's work on this verse.",
+            "bn": "পাঠকের জন্য থাকে ছোট এক বাছাই, নিজের হিসাবে, যতক্ষণ জিনিসগুলো সরানো যায়। সা'দীর তিনটি শিরোনাম দিয়ে কাজে লাগার মতো তালিকা হয়। আমার আমলের মধ্যে কোনটা বারবার নিজের মতো আরও কিছু টেনে আনছে? আমার সম্পদে এমন কী ঢুকেছে বা বেরিয়েছে, যা আবার সামনে পেতে চাই না? আর মানুষ হিসেবে আমি দুটি শব্দের কোনটির দিকে এগোচ্ছি? উত্তরগুলো আর কারও শোনার দরকার নেই। আজ স্তূপ থেকে একটা জিনিস সরানো আর একটা ভালো কাজ শুরু করা, এ আয়াত নিয়ে একদিনের জন্য এটুকুই যথেষ্ট।"
+          }
+        ]
+      }
+    ]
+  },
   "8:39": {
     "sections": [
       {

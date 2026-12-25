@@ -66407,6 +66407,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not let the number of people behind you persuade you that you are right; no gathering can stand between you and Allah's call.",
     "lessonBn": "পেছনে কতজন আছে, তা দেখে নিজেকে ঠিক ভাববেন না। আল্লাহর ডাক এলে কোনো আসর মাঝখানে দাঁড়াতে পারে না।"
+  },
+  "8:37": {
+    "reflectionEn": "Things pile up quietly. One careless purchase makes the next easier; a small lie needs a second to hold it up. This verse shows a heap. Allah parts the bad from the good, sets the bad one part upon another, gathers it into one mass and puts it into Hell. It speaks of people who spent their money to keep others from His way, and were cheated in their own bargain. The sorting is His, and nobody has handed it to me; it is not my place to decide who belongs in that heap. What I can look at is my own. What am I laying on what, day after day? While I am still alive, which piece can I take off, and what good can I begin instead?",
+    "reflectionBn": "জিনিস জমে চুপচাপ। একটা বেহিসাবি খরচ পরেরটাকে সহজ করে দেয়। ছোট একটা মিথ্যাকে দাঁড় করিয়ে রাখতে লাগে আরেকটা মিথ্যা। এ আয়াত একটা স্তূপ দেখায়। আল্লাহ মন্দকে ভালো থেকে আলাদা করেন, মন্দের একটার উপর আরেকটা রাখেন, সবটা মিলিয়ে স্তূপ করেন, তারপর জাহান্নামে দেন। কথাটা তাদের নিয়ে, যারা আল্লাহর পথ থেকে মানুষকে আটকাতে টাকা ঢেলেছিল, আর নিজেদের কেনাবেচায় নিজেরাই ঠকেছিল। বাছাইটা তাঁর, আমার হাতে কেউ তা তুলে দেয়নি। ওই স্তূপে কার জায়গা, তা ঠিক করার আমি কেউ নই। আমি দেখতে পারি আমার নিজেরটা। দিনের পর দিন আমি কিসের উপর কী রাখছি? বেঁচে থাকতে থাকতে কোন টুকরোটা সেখান থেকে নামাতে পারি, আর তার বদলে কোন ভালো কাজটা শুরু করতে পারি?",
+    "pointsEn": [
+      "Which small wrong in my week has already made the next one easier, and where did that line begin?",
+      "If everything I spent this year were set out in two piles, the good and the bad, what would I be surprised to find in each?",
+      "What good act could I do today that might bring a second one after it tomorrow?",
+      "Whom have I quietly placed among the bad, and what would it take to hand that judgement back to Allah?",
+      "What do I count as a gain now that could turn out, at the end, to be a bargain I was cheated in?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহের কোন ছোট অন্যায়টা পরেরটাকে সহজ করে দিয়েছে? সারিটা শুরু হয়েছিল কোথা থেকে?",
+      "এ বছর যা কিছু খরচ করেছি, সব যদি ভালো আর মন্দ দুই স্তূপে সাজানো হয়, কোন স্তূপে কী দেখে আমি চমকে উঠব?",
+      "আজ এমন কোন ভালো কাজটা করতে পারি, যা কাল আরেকটা ভালো কাজকে টেনে আনবে?",
+      "মনে মনে কাকে আমি মন্দের দলে বসিয়ে রেখেছি? সে বিচার আল্লাহর হাতে ফিরিয়ে দিতে আমার কী করা দরকার?",
+      "এখন যাকে লাভ বলে গুনছি, তার কোনটা শেষে গিয়ে ঠকে যাওয়া কেনাবেচা হয়ে দাঁড়াতে পারে?"
+    ],
+    "lessonEn": "One deed draws the next: look at what you are piling up while you can still take it apart, and leave the sorting of people to Allah.",
+    "lessonBn": "এক আমল আরেক আমলকে টেনে আনে। কী জমাচ্ছেন, সরানোর সময় থাকতেই দেখে নিন, আর মানুষ বাছাইয়ের ভার আল্লাহর উপর ছেড়ে দিন।"
   }
 };
 
