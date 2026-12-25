@@ -7483,6 +7483,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:79": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eyes Given, Then a Question",
+          "bn": "চোখ দেওয়ার পরেই প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "A-lam yaraw ila at-tayri musakhkharatin fi jawwi as-sama', ma yumsikuhunna illa Allah, inna fi dhalika la-ayatin li-qawmin yu'minun: have they not looked at the birds, made subject in the air of the sky? None holds them but Allah. In that are signs for a people who believe. The verse has eighteen Arabic words. It asks one question, gives one answer, and then says who gains from the sight.",
+            "bn": "আলাম ইয়ারাও ইলাত তাইরি মুসাখখারাতিন ফী জাওয়িস সামা, মা ইউমসিকুহুন্না ইল্লাল্লাহ, ইন্না ফী যালিকা লাআয়াতিল লিকাওমিন ইউমিনূন: তারা কি পাখিদের দিকে তাকায়নি, আকাশের শূন্যে যাদের অনুগত করে রাখা হয়েছে? আল্লাহ ছাড়া কেউ তাদের ধরে রাখে না। যারা ঈমান আনে, তাদের জন্য এতে অনেক নিদর্শন আছে। আরবিতে মোট আঠারোটি শব্দ। তাতে একটি প্রশ্ন, একটি উত্তর, তারপর বলা আছে এই দৃশ্য থেকে লাভ হয় কাদের।"
+          },
+          {
+            "en": "Where it stands gives the question its edge. The verse before it, 16:78, says that Allah brought people out of their mothers' wombs knowing nothing, and gave them hearing, sight and hearts so that they might give thanks. The very next words ask: have they not looked? The commentaries read here do not draw out this link, so it is offered as this article's own remark. The eyes have just been counted among His gifts, and at once their owners are asked what they have done with them.",
+            "bn": "প্রশ্নটা কোথায় বসেছে, সেটা খেয়াল করলে এর ধার টের পাওয়া যায়। ঠিক আগের আয়াত ১৬:৭৮ বলছে, আল্লাহ মানুষকে মায়ের পেট থেকে বের করেছেন, তখন সে কিছুই জানত না। তারপর তাকে দিয়েছেন কান, চোখ আর অন্তর, যাতে সে শোকর করে। এর ঠিক পরের কথাই হলো: তারা কি তাকায়নি? যে তাফসীরগুলো এখানে পড়া হয়েছে, সেগুলোতে এই যোগসূত্রের কথা নেই, তাই এটি এ লেখার নিজের পর্যবেক্ষণ। এইমাত্র চোখকে গোনা হলো তাঁর দানের মধ্যে। সঙ্গে সঙ্গেই চোখের মালিকদের জিজ্ঞেস করা হলো, সে চোখ দিয়ে তারা কী করল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "About Them, or to You",
+          "bn": "তাদের কথা, না তোমাদের ডাক"
+        },
+        "p": [
+          {
+            "en": "The first verb is recited in two ways. Ibn 'Amir, Hamza and Ya'qub read it with ta', a-lam taraw, have you not seen. Al-Qurtubi adds Yahya ibn Waththab and al-A'mash to them, and says that Abu 'Ubayd chose this reading. The rest read it with ya', a-lam yaraw, have they not seen, as in the Arabic text printed here. Al-Qurtubi describes the first as direct address and the second as a report about others.",
+            "bn": "প্রথম ক্রিয়াটি দুইভাবে পড়া হয়। ইবন আমির, হামযা ও ইয়াকূব পড়েন তা দিয়ে, আলাম তারাও: তোমরা কি দেখোনি? কুরতুবী তাঁদের সঙ্গে ইয়াহইয়া ইবন ওয়াসসাব ও আ'মাশের নামও যোগ করেন, আর জানান যে আবু উবাইদ এই পাঠটিই বেছে নিয়েছেন। বাকিরা পড়েন ইয়া দিয়ে, আলাম ইয়ারাও: তারা কি দেখেনি? এখানে ছাপা আরবি পাঠেও তা-ই আছে। কুরতুবীর কথায় প্রথমটি সরাসরি সম্বোধন, আর দ্বিতীয়টি অন্যদের সম্পর্কে খবর।"
+          },
+          {
+            "en": "Al-Baghawi gives a reason for the ya': the words and they worship. Those words open 16:73, which speaks of people who worship, besides Allah, what owns no provision for them. On that reading, six verses later, the talk is still about the same people. At-Tabari does not discuss the two readings here, but he words the meaning as address. Allah says to these idolaters: have you not seen, you who associate others with Allah, the birds made subject in the air of the sky?",
+            "bn": "ইয়া দিয়ে পড়ার কারণ বলেন বাগাভী: আগে আছে 'আর তারা ইবাদত করে' কথাটি। এই কথা দিয়েই ১৬:৭৩ শুরু। সেখানে এমন লোকদের কথা, যারা আল্লাহকে বাদ দিয়ে এমন কিছুর ইবাদত করে যা তাদের রিযিকের মালিক নয়। এই পাঠে ছয়টি আয়াত পরেও সেই একই লোকদের কথা চলছে। তাবারী এখানে দুই পাঠ নিয়ে আলোচনা করেন না, তবে অর্থটা বলেন সরাসরি সম্বোধনের ভাষায়। আল্লাহ এই মুশরিকদের বলছেন: হে আল্লাহর সঙ্গে শরিককারীরা, তোমরা কি আকাশের শূন্যে অনুগত করে রাখা পাখিদের দেখোনি?"
+          },
+          {
+            "en": "The Muyassar also takes the idolaters as the ones asked about, while Ibn Kathir's wording is wider: Allah is alerting His servants to look. The question arose about people of that time who set up partners with Allah. The verse describes them, and it licenses nothing against any living person or community, nor does it let anyone judge how a neighbour looks at the sky. On Ibn Kathir's wording, whoever recites the question may take it as put to himself.",
+            "bn": "মুয়াসসারও ধরে নেয়, প্রশ্নটা মুশরিকদের নিয়ে। ইবন কাসীরের কথা আরও প্রশস্ত: আল্লাহ তাঁর বান্দাদের সজাগ করছেন, তারা যেন তাকায়। প্রশ্নটা উঠেছে সে যুগের সেই লোকদের নিয়ে, যারা আল্লাহর সঙ্গে শরিক করত। আয়াত তাদের অবস্থা বলে, কিন্তু আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি দেয় না। প্রতিবেশী কোন চোখে আকাশ দেখে, সে বিচারের ভারও কাউকে দেয় না। ইবন কাসীরের কথা ধরলে, যে পড়ছে সে প্রশ্নটা নিজের দিকেও ফিরিয়ে নিতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made to Serve, but Whom?",
+          "bn": "কার হুকুমে, কার উপকারে"
+        },
+        "p": [
+          {
+            "en": "The birds are called musakhkharat. Al-Baghawi and al-Qurtubi gloss it with one word, mudhallalat, made submissive. Submissive to what? Al-Qurtubi records two answers. Al-Kalbi said: to the command of Allah. The other, introduced only with it was said, is that they were made to serve your benefits. He does not choose between them. The Muyassar's wording is nearer to the first: birds made submissive for flight in the air, between the sky and the earth, by Allah's command.",
+            "bn": "পাখিদের বলা হয়েছে মুসাখখারাত। বাগাভী ও কুরতুবী একটি শব্দে এর অর্থ দেন: মুযাল্লালাত, অনুগত করে রাখা। কিন্তু কিসের অনুগত? কুরতুবী দুটি উত্তর আনেন। কালবী বলেছেন, আল্লাহর হুকুমের অনুগত। অন্য মতটি তিনি আনেন শুধু 'বলা হয়েছে' বলে: তোমাদের উপকারে নিয়োজিত। দুটির কোনোটিকে তিনি বেছে নেন না। মুয়াসসারের কথা প্রথমটির কাছাকাছি: আসমান ও জমিনের মাঝখানের বাতাসে ওড়ার জন্য পাখিদের অনুগত করা হয়েছে আল্লাহর হুকুমে।"
+          },
+          {
+            "en": "Al-Qurtubi then takes the word a step further. In musakhkharat, he says, there is evidence of One who made them subject, a Manager who enabled them to move about. On his reading the word itself points past the birds to Him. At-Tabari says as much in his own terms: their flight in the air is only by Allah, and by His making them subject to it.",
+            "bn": "কুরতুবী এরপর শব্দটি থেকে আরও এক ধাপ এগোন। তাঁর কথায়, মুসাখখারাত শব্দেই প্রমাণ আছে যে একজন তাদের অনুগত করেছেন, একজন পরিচালক তাদের চলাফেরার ক্ষমতা দিয়েছেন। তাঁর ব্যাখ্যায় শব্দটা নিজেই পাখিদের ছাড়িয়ে তাঁর দিকে ইশারা করে। তাবারীও নিজের ভাষায় একই কথা বলেন: শূন্যে তাদের ওড়া কেবল আল্লাহর মাধ্যমেই, আর তিনি তাদের এ কাজে অনুগত করেছেন বলেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Jaww, Met Nowhere Else",
+          "bn": "যে শব্দ শুধু এখানেই"
+        },
+        "p": [
+          {
+            "en": "Fi jawwi as-sama': in the air of the sky. The word jaww comes nowhere else in the Qur'an. At-Tabari explains it as the air of the sky between it and the earth, and al-Baghawi, al-Qurtubi and the Muyassar likewise place it between the two. At-Tabari also reports from Qatada, through his chain, a shorter gloss: fi kabid as-sama', in the middle of the sky. He brings it as support for his own gloss, and not as a second opinion.",
+            "bn": "ফী জাওয়িস সামা: আকাশের শূন্যে। জাও শব্দটি কুরআনে আর কোথাও আসেনি। তাবারীর ব্যাখ্যায় এ হলো আকাশের সেই বাতাস, যা আকাশ ও জমিনের মাঝখানে। বাগাভী, কুরতুবী ও মুয়াসসারও একে এ দুটির মাঝখানেই রাখেন। তাবারী নিজের সনদে কাতাদার একটি সংক্ষিপ্ত ব্যাখ্যাও আনেন: ফী কাবিদিস সামা, আকাশের মাঝখানে। একে তিনি আলাদা মত হিসেবে আনেন না, আনেন নিজের ব্যাখ্যার সমর্থনে।"
+          },
+          {
+            "en": "If the jaww lies below the sky, why does the verse call it the jaww of the sky? Al-Qurtubi answers in a few words: it is joined to the sky because of its height above the earth. At-Tabari, for his part, supports his gloss with a line of Arabic poetry about a pursuer in the air of the jaww and the one it seeks on the ground. In that line the two places stand against each other, and the jaww is the upper one.",
+            "bn": "জাও যদি আকাশের নিচেই হয়, তবে আয়াতে একে আকাশের জাও বলা হলো কেন? কুরতুবীর উত্তর অল্প কথায়: জমিন থেকে উঁচুতে বলেই একে আকাশের সঙ্গে জোড়া হয়েছে। তাবারী নিজের ব্যাখ্যার পক্ষে আরবি কবিতার একটি পঙ্‌ক্তি আনেন। তাতে যে পিছু নিয়েছে সে আছে জাওয়ের বাতাসে, আর যাকে সে খুঁজছে সে আছে জমিনে। পঙ্‌ক্তিটিতে দুটি জায়গা মুখোমুখি, আর তার মধ্যে জাও হলো উপরেরটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Flight Were Taken Back",
+          "bn": "ওড়া যদি ফিরিয়ে নেওয়া হতো"
+        },
+        "p": [
+          {
+            "en": "Ma yumsikuhunna illa Allah: none holds them but Allah. Ibn Kathir glosses the clause with one added phrase, by His power. Al-Qurtubi applies the holding to every state of the wing: drawing in, spreading, and ranging in line. The twin verse, 67:19, names those wings, and the reflection on it tells what the commentators say of their movement, of the air made ready for the birds, and of the Name that stands there, ar-Rahman. Those points are left to that page.",
+            "bn": "মা ইউমসিকুহুন্না ইল্লাল্লাহ: আল্লাহ ছাড়া কেউ তাদের ধরে রাখে না। এর ব্যাখ্যায় ইবন কাসীর একটি কথা যোগ করেন: তাঁর ক্ষমতায়। কুরতুবী এই ধরে রাখাকে ডানার সব অবস্থার সঙ্গে মেলান: গুটিয়ে নেওয়া, মেলে দেওয়া, সারি বেঁধে রাখা। জোড়া আয়াত ৬৭:১৯ ডানার কথাটা বলেছে। ডানার নড়াচড়া, পাখিদের জন্য তৈরি করা বাতাস, আর সেখানে আসা আর-রহমান নাম নিয়ে তাফসীরকারেরা কী বলেন, তা আছে ওই আয়াতের আলোচনায়। সেসব কথা এখানে আর তোলা হলো না।"
+          },
+          {
+            "en": "At-Tabari turns the clause around. If Allah stripped the birds of the flight He gave them, he says, they would not be able to rise up. His sentence makes flight something given, and so something that can be withdrawn. Two other commentaries use verbs of the same kind. Al-Qurtubi speaks of One who enabled the birds to move about, and the Muyassar says that Allah holds them by what He created for them and by the ability He gave them for it. In all three, the power to fly comes from Him.",
+            "bn": "তাবারী কথাটা উল্টো দিক থেকেও দেখান। তিনি বলেন, আল্লাহ পাখিদের যে ওড়ার ক্ষমতা দিয়েছেন, তা কেড়ে নিলে তারা উপরে উঠতে পারত না। তাঁর এই বাক্যে ওড়া হলো দেওয়া জিনিস, তাই তা ফিরিয়েও নেওয়া যায়। আরও দুটি তাফসীরে একই ধরনের ক্রিয়া আছে। কুরতুবী বলেন এমন একজনের কথা, যিনি পাখিদের চলাফেরার ক্ষমতা দিয়েছেন। মুয়াসসার বলে, আল্লাহ তাদের ধরে রাখেন তাদের জন্য যা সৃষ্টি করেছেন তা দিয়ে, আর তাদের যে সামর্থ্য দিয়েছেন তা দিয়ে। তিনটি তাফসীরেই ওড়ার ক্ষমতা আসে তাঁর কাছ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Share for the Idols",
+          "bn": "মূর্তির কোনো ভাগ নেই"
+        },
+        "p": [
+          {
+            "en": "Inna fi dhalika la-ayat: in that are signs. What does in that point back to? The Muyassar answers: in that making-submissive and that holding. At-Tabari names Allah's making the birds subject and His enabling them to fly in the air of the sky. For the word ayat, signs, at-Tabari puts marks and proofs, and the Muyassar puts proofs. Al-Qurtubi has three words for it, marks, lessons and proofs, and of the commentaries read here only his adds lessons.",
+            "bn": "ইন্না ফী যালিকা লাআয়াত: এতে অনেক নিদর্শন আছে। 'এতে' মানে কিসে? মুয়াসসারের উত্তর: এই অনুগত করা আর এই ধরে রাখায়। তাবারী বলেন আল্লাহর পাখিদের অনুগত করার কথা, আর আকাশের শূন্যে তাদের ওড়ার ক্ষমতা দেওয়ার কথা। আয়াত, অর্থাৎ নিদর্শনসমূহ, শব্দটির জায়গায় তাবারী বলেন আলামত ও প্রমাণ, আর মুয়াসসার বলে প্রমাণ। কুরতুবী বলেন তিনটি শব্দ: আলামত, শিক্ষা ও প্রমাণ। এখানে পড়া তাফসীরগুলোর মধ্যে শিক্ষা কথাটি আছে শুধু তাঁর ব্যাখ্যায়।"
+          },
+          {
+            "en": "Signs of what? At-Tabari answers at length. These marks and proofs show, he says, that there is no god but Allah alone, without partner, and that the idols and images have no share in divinity. Al-Qurtubi says that Allah was showing them how to draw from the birds a lesson about His Oneness. In both, the birds point to one thing: Allah is One, without partner.",
+            "bn": "কিসের নিদর্শন? তাবারী উত্তর দেন খুলে। তাঁর কথায়, এই আলামত ও প্রমাণ দেখিয়ে দেয় যে আল্লাহ ছাড়া কোনো ইলাহ নেই, তিনি এক, তাঁর কোনো শরিক নেই, আর উপাস্য হওয়ায় মূর্তি-প্রতিমার কোনো অংশ নেই। কুরতুবী বলেন, পাখিদের দেখে কীভাবে তাঁর একত্বের শিক্ষা নিতে হয়, আল্লাহ তাদের তা-ই বুঝিয়ে দিচ্ছেন। দুজনের কথাতেই পাখিরা ইশারা করে একটি কথার দিকে: আল্লাহ এক, তাঁর কোনো শরিক নেই।"
+          },
+          {
+            "en": "That conclusion fits the passage. The reflection on 16:73 tells how the verse there denies that the idols own any provision or are able to give it, and 16:74 forbids making likenesses for Allah. The parables of 16:75 and 16:76 each set one who can do nothing beside one who gives or who commands justice. Then comes a creature in the open air and a plain question about who keeps it there. The idols had been shown to give nothing; here they are shown to hold nothing. That link is ours, drawn from the order of the verses.",
+            "bn": "এই সিদ্ধান্ত পুরো অংশটার সঙ্গে মেলে। মূর্তিরা কোনো রিযিকের মালিক নয়, দেওয়ার সামর্থ্যও তাদের নেই, সে কথা আছে ১৬:৭৩ আয়াতের আলোচনায়। ১৬:৭৪ আল্লাহর জন্য উপমা দাঁড় করাতে নিষেধ করে। এরপর ১৬:৭৫ ও ১৬:৭৬ আয়াতের দুই দৃষ্টান্তে একদিকে এমন একজন যে কিছুই পারে না, অন্যদিকে এমন একজন যে দান করে বা ইনসাফের হুকুম দেয়। তারপর আসে খোলা শূন্যের এক প্রাণী আর সোজা একটা প্রশ্ন, কে তাকে ওখানে রাখে? আগে দেখানো হয়েছে, মূর্তিরা কিছু দেয় না। এখানে দেখা গেল, তারা কিছু ধরেও রাখে না। এই যোগসূত্র আমাদের, আয়াতের ক্রম দেখে টানা।"
+          },
+          {
+            "en": "As-Sa'di reads several attributes of Allah in the sight. After saying how the birds were made fit for flight, a point the reflection on 67:19 sets out, he concludes that this is evidence of the perfection of Allah's wisdom, of His vast knowledge, of His lordly care for all His creatures, and of His complete power. The Muyassar names only the last of these. As-Sa'di then ends with praise: blessed is Allah, Lord of the worlds.",
+            "bn": "সা'দী এই দৃশ্যে আল্লাহর একাধিক গুণের পরিচয় দেখেন। পাখিদের কীভাবে ওড়ার উপযোগী করা হয়েছে, আগে তিনি তা বলেন, আর সে কথা আছে ৬৭:১৯ আয়াতের আলোচনায়। তারপর সিদ্ধান্ত টানেন: এ হলো আল্লাহর পরিপূর্ণ হিকমত, তাঁর বিস্তৃত জ্ঞান, সব সৃষ্টির প্রতি রব হিসেবে তাঁর যত্ন, আর তাঁর পূর্ণ ক্ষমতার প্রমাণ। মুয়াসসার এর মধ্যে শুধু শেষেরটির নাম নেয়। সা'দী এরপর শেষ করেন প্রশংসা দিয়ে: বরকতময় আল্লাহ, জগৎসমূহের রব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Believers Are Named",
+          "bn": "মুমিনদের কথা কেন"
+        },
+        "p": [
+          {
+            "en": "Li-qawmin yu'minun: for a people who believe. Why them, when anyone can see a bird? As-Sa'di answers that they are the ones who benefit from Allah's signs and who think about what those signs were made to show. As for others, he says, their looking is a look of play and heedlessness. He puts this answer first in his comment, and only afterwards explains how the birds are a sign.",
+            "bn": "লিকাওমিন ইউমিনূন: যারা ঈমান আনে, তাদের জন্য। পাখি তো যে কেউ দেখতে পায়, তবে শুধু তাদের কথা কেন? সা'দীর উত্তর, আল্লাহর নিদর্শন থেকে উপকার পায় তারাই। যে জিনিস বোঝাতে নিদর্শনটি রাখা হয়েছে, তারা তা নিয়ে ভাবে। আর অন্যদের তাকানো, তাঁর কথায়, খেলা আর গাফিলতির তাকানো। তাঁর আলোচনায় এই উত্তরটাই আসে আগে। পাখিরা কীভাবে নিদর্শন, সে কথা আসে তার পরে।"
+          },
+          {
+            "en": "At-Tabari describes these people by their honesty with their own senses: they acknowledge what their eyes behold and their senses perceive. Al-Qurtubi describes them by their faith: they believe in Allah and in what their messengers brought. The Muyassar's phrase stands between the two: they believe in the evidence they see of Allah's power. The three glosses do not argue with one another, and no commentary read here ranks them. The surah's other closings, for those who give thought, who reason and who take heed, are taken up in the reflection on 16:12.",
+            "bn": "তাবারী এই লোকদের চেনান নিজের ইন্দ্রিয়ের প্রতি সততা দিয়ে: চোখ যা দেখে আর ইন্দ্রিয় যা টের পায়, তারা তা স্বীকার করে। কুরতুবী চেনান ঈমান দিয়ে: তারা আল্লাহর উপর এবং তাদের রাসূলগণ যা এনেছেন তার উপর ঈমান রাখে। মুয়াসসারের কথা এ দুটির মাঝামাঝি: আল্লাহর ক্ষমতার যে প্রমাণ তারা দেখে, তাতে তারা ঈমান আনে। তিনটি ব্যাখ্যার মধ্যে কোনো বিরোধ নেই, আর এখানে পড়া কোনো তাফসীর একটিকে অন্যটির উপরে রাখেনি। সূরার আরও কিছু আয়াত শেষ হয় যারা চিন্তা করে, যারা বুদ্ধি খাটায় আর যারা উপদেশ নেয়, তাদের কথা দিয়ে। সেগুলোর আলোচনা আছে ১৬:১২ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Look That Is Not Play",
+          "bn": "যে তাকানো খেলা নয়"
+        },
+        "p": [
+          {
+            "en": "The Qur'an speaks of birds in other places, each with its own lesson. In 24:41 the birds, wings spread, are named along with all who glorify Allah, and in 6:38 every bird that flies with its two wings belongs to communities like you. The reflections on those verses take them up. This verse asks something else: who keeps the birds where they are, and what the onlooker makes of it. The commentaries read here attach no hadith to it and report no occasion for its revelation.",
+            "bn": "কুরআনে পাখির কথা আরও জায়গায় আছে, একেক জায়গায় একেক শিক্ষা। ২৪:৪১ আয়াতে যারা আল্লাহর তাসবীহ করে, তাদের সঙ্গে ডানা মেলা পাখিদেরও নাম আছে। ৬:৩৮ আয়াতে দুই ডানায় ওড়া প্রতিটি পাখি তোমাদেরই মতো একেকটি উম্মতের অংশ। সেসব কথা ওই আয়াতগুলোর আলোচনায় আছে। এই আয়াতের প্রশ্ন আলাদা: পাখিদের ওখানে কে রাখেন, আর যে দেখছে সে এ থেকে কী বোঝে? এখানে পড়া তাফসীরগুলো এ আয়াতের সঙ্গে কোনো হাদীস আনে না, নাযিলের কোনো বিশেষ ঘটনাও জানায় না।"
+          },
+          {
+            "en": "As-Sa'di's two kinds of looking can be tried on an ordinary day. The next time a bird crosses the sky, keep your eyes on it a little longer than usual. Say to yourself the four things he found there: wisdom, knowledge, care, power. Then thank Allah for the eyes that followed it, since 16:78 counts them among His gifts and names thanks as their purpose. It is a small act, but it turns a glance into an answer to the question this verse asks.",
+            "bn": "সা'দীর বলা দুই রকম তাকানো যেকোনো সাধারণ দিনেই পরখ করা যায়। এরপর যখন কোনো পাখি আকাশ পেরিয়ে যাবে, অন্য দিনের চেয়ে একটু বেশি সময় তার দিকে তাকিয়ে থাকুন। তিনি যে চারটি জিনিস সেখানে পেয়েছেন, মনে মনে বলুন: হিকমত, জ্ঞান, যত্ন, ক্ষমতা। তারপর যে চোখ পাখিটার পিছু নিয়েছিল, তার জন্য আল্লাহর শোকর করুন। কারণ ১৬:৭৮ চোখকে তাঁর দানের মধ্যে গুনেছে, আর বলেছে এ দানের উদ্দেশ্য শোকর। কাজটা ছোট। কিন্তু এতেই এক ঝলক তাকানো হয়ে ওঠে এই আয়াতের প্রশ্নের জবাব।"
+          }
+        ]
+      }
+    ]
+  },
   "16:80": {
     "sections": [
       {

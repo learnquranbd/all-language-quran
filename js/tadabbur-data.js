@@ -67605,6 +67605,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "State your terms before the road begins, and when you ask someone to wait for an answer, be the one who brings it; never demand silence over a wrong.",
     "lessonBn": "পথে নামার আগেই শর্তটা খুলে বলুন। কাউকে জবাবের জন্য অপেক্ষা করতে বললে সেই জবাব নিজেই পৌঁছে দিন। আর কোনো অন্যায় নিয়ে কারও কাছে নীরবতা দাবি করবেন না।"
+  },
+  "16:79": {
+    "reflectionEn": "I was born knowing nothing, and Allah gave me eyes. The next thing He asks is whether they have been used. Look at the birds, made to serve in the open air of the sky, with no one holding them but Him. I have seen thousands of birds, and most of them I only glanced at. A child at play sees as much. The verse does not ask for sharper sight. It asks me to stay with what I see until it tells me something: that this strength was given, that the One who gave it could take it back, and that nothing else I lean on is holding anything up. What would I notice today if I looked as someone who believes?",
+    "reflectionBn": "আমি জন্মেছি কিছুই না জেনে, আর আল্লাহ আমাকে চোখ দিয়েছেন। এরপরই তাঁর প্রশ্ন, সে চোখ কি কাজে লাগানো হয়েছে? পাখিদের দিকে তাকাতে বলছেন তিনি। খোলা আকাশের শূন্যে তারা অনুগত হয়ে আছে, তিনি ছাড়া কেউ তাদের ধরে রাখে না। হাজার হাজার পাখি দেখেছি, বেশির ভাগের দিকে শুধু এক ঝলক তাকিয়েছি। খেলতে খেলতে একটা শিশুও ততটুকু দেখে। আয়াত আরও তীক্ষ্ণ দৃষ্টি চায় না। চায়, যা দেখছি তার সামনে একটু থামি, যতক্ষণ না দৃশ্যটা কিছু বলে। বলে যে এই শক্তি কারও দেওয়া। যিনি দিয়েছেন, তিনি ফিরিয়েও নিতে পারেন। আর যা কিছুর উপর আমি ভর দিই, তার কোনোটাই কিছু ধরে রাখছে না। আজ যদি ঈমানদারের চোখে তাকাই, নতুন কী চোখে পড়বে?",
+    "pointsEn": [
+      "When did I last look at something Allah made without reaching for my phone or hurrying on?",
+      "What have my eyes been given to most this week, and would I call it thanks?",
+      "Which strength of mine do I treat as my own, though it was given and could be taken back?",
+      "Whom or what do I quietly expect to hold my life up, besides Allah?",
+      "If someone asked me what a bird in the sky says about Allah, what would I answer from the heart?"
+    ],
+    "pointsBn": [
+      "শেষ কবে আল্লাহর কোনো সৃষ্টির দিকে তাকিয়েছি, ফোনে হাত না দিয়ে, তাড়াহুড়ো না করে?",
+      "এ সপ্তাহে আমার চোখ সবচেয়ে বেশি কিসে ডুবে ছিল? তাকে কি শোকর বলা যায়?",
+      "নিজের কোন শক্তিকে আমি একান্ত নিজের ভাবি, অথচ তা দেওয়া হয়েছে, আর ফিরিয়েও নেওয়া যায়?",
+      "আল্লাহ ছাড়া আর কার উপর, কিসের উপর আমি মনে মনে ভরসা করি যে আমার জীবনটা সে-ই ধরে রাখবে?",
+      "কেউ যদি জিজ্ঞেস করে, আকাশের একটা পাখি আল্লাহ সম্পর্কে কী বলে, মন থেকে আমি কী জবাব দেব?"
+    ],
+    "lessonEn": "Use the eyes Allah gave you: stay with one ordinary sight, not in play or haste, until it leads you to the One who made it serve and who alone holds it.",
+    "lessonBn": "আল্লাহর দেওয়া চোখ কাজে লাগান। একটা সাধারণ দৃশ্যের সামনে একটু থামুন, খেলাচ্ছলে বা তাড়ায় নয়, যতক্ষণ না মন পৌঁছায় তাঁর কাছে, যিনি একে অনুগত করেছেন আর একাই ধরে রেখেছেন।"
   }
 };
 
