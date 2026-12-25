@@ -66967,6 +66967,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Remember the small beginning you were brought from, give thanks for every means of knowing you were given, and use it today to find the way and keep to it.",
     "lessonBn": "যে সামান্য শুরু থেকে আপনাকে আনা হয়েছে তা মনে রাখুন, জানার যত উপায় পেয়েছেন তার শোকর করুন, আর আজই তা কাজে লাগান পথ চিনতে ও পথে টিকে থাকতে।"
+  },
+  "27:91": {
+    "reflectionEn": "He could have been told to say, I worship the Lord of all the worlds, and that would be true. Instead he is told to point at the ground under his listeners' feet: the Lord of this city, who made it sacred. They lived there in safety while others did not. The gift was close and daily, and the Giver was being left out of the thanks. Then the next words open the view again: and His is everything. The city does not mark where His lordship ends. It marks where their gratitude could begin. And the speaker does not stand above his own words. He too is commanded, to be one of those who submit. What safety am I living in today, whose Lord I have not named?",
+    "reflectionBn": "তাঁকে বলতে বলা যেত: আমি সারা জাহানের রবের ইবাদত করি। সে কথাও সত্য হতো। কিন্তু তাঁকে বলতে বলা হলো শ্রোতাদের পায়ের নিচের মাটির দিকে দেখিয়ে: এই নগরীর রব, যিনি একে সম্মানিত করেছেন। যারা শুনছিল তারা সেখানে নিরাপদে বাস করত, অথচ অন্যরা সে নিরাপত্তা পেত না। নিয়ামতটা ছিল হাতের কাছে, প্রতিদিনের; শুধু শোকরের সময় দাতার কথাটাই বাদ পড়ে যাচ্ছিল। পরের কথাটি দৃষ্টি আবার খুলে দেয়: আর সব কিছু তাঁরই। তাঁর রাজত্ব এই নগরীতে এসে শেষ হয় না, তাদের কৃতজ্ঞতা বরং এখান থেকে শুরু হতে পারত। আর যিনি কথাটি বলছেন, তিনি নিজেকে এর উপরে রাখেন না। তাঁকেও আদেশ দেওয়া হয়েছে আত্মসমর্পণকারীদের একজন হতে। আজ আমি কোন নিরাপত্তার ভেতরে বেঁচে আছি, যার রবের নাম একবারও নিইনি?",
+    "pointsEn": [
+      "Which blessing is so close to me, a safe street or a quiet night, that I no longer connect it with the One who gave it?",
+      "When I love a place, does that love lead me on to its Lord, or does it stop at the place?",
+      "If everything is His, what am I still serving or fearing as though it owned something of its own?",
+      "This city was set apart as a place where no one is to be wronged. In which room of my life are people safe from wrong at my hands, and in which are they not?",
+      "The one who calls others says first that he himself has been commanded. What do I ask of others that I have not yet taken up myself?"
+    ],
+    "pointsBn": [
+      "কোন নিয়ামত আমার এত কাছের, যেমন নিরাপদ একটা রাস্তা বা শান্ত একটা রাত, যে দাতার কথা এখন আর মনেই পড়ে না?",
+      "কোনো জায়গাকে যখন ভালোবাসি, সেই ভালোবাসা কি আমাকে তার রবের কাছে নিয়ে যায়, নাকি জায়গাটিতেই আটকে থাকে?",
+      "সব কিছু যদি তাঁরই হয়, তাহলে কোন জিনিসকে আমি এখনো ভয় করি বা তার মন জুগিয়ে চলি, যেন তার নিজের হাতে কিছু আছে?",
+      "এই নগরীকে আলাদা করা হয়েছে এমন জায়গা হিসেবে, যেখানে কারও উপর জুলুম করা চলবে না। আমার জীবনের কোন ঘরে মানুষ আমার হাতের জুলুম থেকে নিরাপদ, আর কোন ঘরে নয়?",
+      "যিনি অন্যদের ডাকেন, তিনি আগে বলেন যে তিনি নিজেই আদিষ্ট। অন্যের কাছে আমি এমন কী চাই, যা নিজে এখনো ধরিনি?"
+    ],
+    "lessonEn": "Let the blessing nearest to you lead you to its Lord, then remember that everything is His. Worship Him alone, and take your own place among those who submit.",
+    "lessonBn": "সবচেয়ে কাছের নিয়ামতটি ধরে তার রবের কাছে পৌঁছে যান, তারপর মনে রাখুন, সব কিছু তাঁরই। ইবাদত করুন শুধু তাঁর, আর আত্মসমর্পণকারীদের মধ্যে নিজের জায়গাটি নিন।"
   }
 };
 

@@ -7439,6 +7439,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:91": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Say Left Unwritten",
+          "bn": "যে 'বলুন' লেখা নেই"
+        },
+        "p": [
+          {
+            "en": "Innama umirtu an a'buda rabba hadhihi l-baldati lladhi harramaha wa-lahu kullu shay', wa-umirtu an akuna mina l-muslimin: I have only been commanded to worship the Lord of this city, who made it sacred, and His is everything; and I have been commanded to be of the Muslims. The verse before, 27:90, ended on the Day, with a question to those who brought the evil deed. Here the voice changes: a man speaks about himself, and says the same word twice, umirtu, I have been commanded.",
+            "bn": "ইন্নামা উমিরতু আন আ'বুদা রাব্বা হাযিহিল বালদাতিল্লাযী হাররামাহা ওয়া লাহূ কুল্লু শাই, ওয়া উমিরতু আন আকূনা মিনাল মুসলিমীন: আমাকে তো আদেশ দেওয়া হয়েছে শুধু এই নগরীর রবের ইবাদত করতে, যিনি একে সম্মানিত করেছেন, আর সব কিছু তাঁরই; আমাকে আরও আদেশ দেওয়া হয়েছে মুসলিমদের একজন হতে। আগের আয়াত ২৭:৯০ শেষ হয়েছিল সেই দিনের ছবিতে, মন্দ আমল নিয়ে আসা মানুষদের প্রতি এক প্রশ্নে। এখানে কণ্ঠ বদলে যায়। একজন মানুষ নিজের কথা বলছেন, আর একই শব্দ উচ্চারণ করছেন দুবার: উমিরতু, আমাকে আদেশ দেওয়া হয়েছে।"
+          },
+          {
+            "en": "Who tells him to say it? The verse has no qul, no say. Five of the commentaries read here supply the word. At-Tabari has: O Muhammad, say. Al-Baghawi: Allah tells His Messenger ﷺ, say, I have only been commanded. As-Sa'di has say to them, and al-Muyassar say to the people. Ibn Kathir has Allah informing His Messenger ﷺ and commanding him to say this, and sets beside it 10:104, where the say is written out. The commands run on into 27:92, which has its own reflection.",
+            "bn": "কথাটা তাঁকে কে বলতে বলছেন? আয়াতে কোনো 'কুল' নেই, অর্থাৎ 'বলুন' শব্দটি নেই। এখানে পড়া পাঁচটি তাফসীর শব্দটি জুড়ে দেয়। তাবারীতে আছে: হে মুহাম্মাদ, বলুন। বাগাভীতে: আল্লাহ তাঁর রাসূল ﷺ-কে বলছেন, বলুন, আমাকে তো শুধু আদেশ দেওয়া হয়েছে। সা'দীতে আছে তাদের বলুন, মুয়াসসারে মানুষকে বলুন। ইবন কাসীরের কথায়, আল্লাহ তাঁর রাসূল ﷺ-কে জানাচ্ছেন এবং কথাটি বলতে আদেশ করছেন। পাশে তিনি রাখেন ১০:১০৪ আয়াত, যেখানে 'বলুন' লেখাই আছে। আদেশের এই তালিকা গড়িয়ে যায় ২৭:৯২ আয়াতে, যার আলোচনা আলাদা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Only This City Is Named",
+          "bn": "শুধু এই নগরীর কথা কেন"
+        },
+        "p": [
+          {
+            "en": "Which city is meant raises no dispute in these books. At-Tabari says it is Makkah and reports the same from Qatada. Al-Qurtubi, al-Baghawi, al-Muyassar and as-Sa'di agree, and Ma'arif al-Qur'an notes that most commentators take the word this way. What needs explaining is the choice. At-Tabari states the difficulty himself: the verse singles out this city from all others, although He is the Lord of every city. Why, then, point to a single town?",
+            "bn": "কোন নগরী, তা নিয়ে এই তাফসীরগুলোতে কোনো বিবাদ নেই। তাবারী বলেন মক্কা, কাতাদা থেকেও তা-ই জানান। কুরতুবী, বাগাভী, মুয়াসসার ও সা'দীও একই কথা বলেন। মাআরিফুল কুরআন জানায়, বেশির ভাগ তাফসীরকার শব্দটির এ অর্থই নিয়েছেন। ব্যাখ্যা দরকার বরং বাছাইটির। প্রশ্নটা তাবারী নিজেই তোলেন: সব নগরী রেখে আলাদা করে এই নগরীর কথা বলা হলো, অথচ তিনি তো প্রতিটি নগরীরই রব। তাহলে আঙুল শুধু একটা শহরের দিকে কেন?"
+          },
+          {
+            "en": "At-Tabari's answer looks at the people addressed. Allah wanted the idolaters among the Prophet's ﷺ own people, the people of Makkah, to recognise His favour and His kindness to them. He whom they ought to worship is He who made their city sacred and so held other people back from them, while elsewhere people devoured and killed each other; not what had never done them a favour and could bring them neither benefit nor harm. On this reading, Lord of this city is a reminder: you live inside His gift.",
+            "bn": "তাবারীর উত্তর তাকায় শ্রোতাদের দিকে। নবী ﷺ-এর নিজের কওমের মুশরিকরা ছিল মক্কারই বাসিন্দা। আল্লাহ চাইলেন, তাদের উপর তাঁর নিয়ামত আর অনুগ্রহ তারা চিনে নিক। তাদের ইবাদত পাওয়ার কথা তাঁরই, যিনি তাদের নগরীকে হারাম করেছেন আর অন্য মানুষের হাত তাদের থেকে ঠেকিয়ে রেখেছেন, যখন বাকি সব জনপদে মানুষ একে অন্যকে গিলে খাচ্ছিল, একে অন্যকে মারছিল। যা কোনোদিন তাদের কোনো নিয়ামত দেয়নি, যা তাদের লাভ-ক্ষতি কিছুই করতে পারে না, তা ইবাদত পাওয়ার যোগ্য নয়। এ পাঠে 'এই নগরীর রব' কথাটি মনে করিয়ে দেয়: তোমরা তো তাঁরই দানের ভেতরে বাস করছ।"
+          },
+          {
+            "en": "Ibn Kathir and Ma'arif look at the place. For Ibn Kathir, joining the word Lord to the city honours it and shows care for it, like the Lord of this House in 106:3 and 106:4 (see the reflection on 106:3). Ma'arif says the mention shows Makkah's splendour and honour in the sight of Allah. As-Sa'di stands between the two: Allah made the city sacred and favoured its people, so they must answer with thanks and acceptance. The readings do not compete: an honour given to a city is also a debt for those living in it.",
+            "bn": "ইবন কাসীর ও মাআরিফ তাকান জায়গাটির দিকে। ইবন কাসীরের মতে, নগরীর সঙ্গে রব শব্দটি জুড়ে দেওয়ায় নগরীর সম্মান আর তার প্রতি যত্ন প্রকাশ পায়। তিনি মিলিয়ে দেখান ১০৬:৩ ও ১০৬:৪ আয়াতের 'এই ঘরের রব'; ১০৬:৩ আয়াতের আলোচনায় এ মিলের কথা আছে। মাআরিফ বলে, আল্লাহর কাছে মক্কার যে মহিমা ও সম্মান, এই উল্লেখে তা-ই ফুটে ওঠে। সা'দী দাঁড়ান দুইয়ের মাঝখানে: আল্লাহ নগরীটিকে হারাম করেছেন, এর বাসিন্দাদের নিয়ামত দিয়েছেন, তাই তাদের কর্তব্য শোকর করা আর মেনে নেওয়া। পাঠগুলোতে বিরোধ নেই। নগরীকে যে সম্মান দেওয়া হলো, তার বাসিন্দাদের জন্য সেটাই আবার ঋণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Is Held Back There",
+          "bn": "সেখানে যা যা নিষেধ"
+        },
+        "p": [
+          {
+            "en": "Alladhi harramaha: who made it sacred. At-Tabari explains the verb by what it forbids. Allah made the city sacred for His creation, so that they should not shed unlawful blood in it or wrong anyone in it, nor its game be hunted, nor its fresh herbage cut. Al-Muyassar follows him closely, ending with trees. Al-Qurtubi and al-Baghawi begin from safety: Allah made it a secure sanctuary where no blood is shed, no one is wronged and no game is hunted, nor, in al-Qurtubi, any tree felled or, in al-Baghawi, any herbage cut. All four lists put people before animals and plants.",
+            "bn": "আল্লাযী হাররামাহা: যিনি একে হারাম করেছেন, অর্থাৎ সম্মানিত ও সংরক্ষিত। ক্রিয়াটির অর্থ তাবারী খোলেন নিষেধগুলো দিয়ে। আল্লাহ তাঁর সৃষ্টির জন্য নগরীটিকে হারাম করেছেন, যাতে তারা এখানে অবৈধ রক্তপাত না করে, কারও উপর জুলুম না করে, এর শিকার ধরা না হয়, এর তাজা ঘাস কাটা না হয়। মুয়াসসার চলে প্রায় একই পথে, শেষে রাখে গাছ কাটার কথা। কুরতুবী ও বাগাভী শুরু করেন নিরাপত্তা দিয়ে: আল্লাহ একে নিরাপদ হারাম বানিয়েছেন, যেখানে রক্ত ঝরানো হয় না, কারও উপর জুলুম হয় না, শিকার করা হয় না। এরপর কুরতুবী বলেন গাছ না কাটার কথা, বাগাভী ঘাস না কাটার কথা। চারটি তালিকাতেই মানুষের কথা এসেছে পশুপাখি আর গাছপালার আগে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an finds two senses in tahrim, the word behind haram: to prohibit, and to hold in complete respect and veneration. Because of that respect, it says, the special prohibitions of Makkah and the land around it are included in the word. Among its examples is that whoever takes refuge in the Haram is secure, and it points to 3:97, whoever enters it is safe, and to 5:95 on game. How each prohibition applies is for the scholars of law; no ruling is given here.",
+            "bn": "হারাম শব্দের মূলে আছে তাহরীম। মাআরিফুল কুরআন তার দুটি অর্থ বলে: নিষেধ করা, আর পূর্ণ সম্মান ও শ্রদ্ধা দেওয়া। মক্কা ও তার আশপাশের ভূমির বিশেষ নিষেধগুলো সেই সম্মানের কারণেই শব্দটির ভেতরে পড়ে। তাফসীরটির উদাহরণগুলোর মধ্যে আছে, হারামে যে আশ্রয় নেয় সে নিরাপদ। এ জন্য সে দেখায় ৩:৯৭ আয়াত, যে সেখানে প্রবেশ করে সে নিরাপদ, আর শিকারের জন্য ৫:৯৫। কোন নিষেধ কীভাবে খাটে, তা বলবেন ফকীহরা; এ লেখা কোনো ফতোয়া দিচ্ছে না।"
+          },
+          {
+            "en": "Where does the sanctity come from? Ibn Kathir answers that the city became sacred, by decree and by law, only because Allah made it so: qadaran wa-shar'an. Al-Qurtubi's note on the grammar points the same way: alladhi, who, describes the Lord, not the city. Read like this, the verse does not praise Makkah for a holiness of its own; it names the Lord whose act made it holy. For Ibrahim's (AS) prayer for the city's safety, see the reflection on 14:35; for the safety its people enjoyed, 29:67.",
+            "bn": "এই সম্মান এল কোথা থেকে? ইবন কাসীরের জবাব: নগরীটি হারাম হয়েছে কেবল এ কারণে যে আল্লাহ একে হারাম করেছেন, তাঁর ফয়সালায় আর তাঁর শরীয়তে, কাদারান ওয়া শারআন। কুরতুবীর ব্যাকরণের কথাটিও যায় সেদিকে: আল্লাযী, অর্থাৎ 'যিনি', রবের পরিচয় দেয়, নগরীর নয়। এভাবে পড়লে আয়াতটি মক্কার কোনো নিজস্ব পবিত্রতার প্রশংসা করে না, পরিচয় দেয় সেই রবের, যাঁর কাজে নগরীটি পবিত্র হয়েছে। নগরীর নিরাপত্তার জন্য ইবরাহীম (আঃ)-এর দোয়ার কথা আছে ১৪:৩৫ আয়াতের আলোচনায়, আর এর বাসিন্দাদের পাওয়া নিরাপত্তার কথা ২৯:৬৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sacred Since Heaven and Earth",
+          "bn": "আসমান-জমিনের শুরু থেকেই হারাম"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir cites here a narration of Ibn 'Abbas (RA) from the two Sahihs, words spoken by the Prophet ﷺ on the day Makkah was conquered. Al-Bukhari's version (1834) is described in the reflection on 90:1. Only what it says of the city's sanctity is taken up here, in substance and not in its wording: Allah made this place sacred when He created the heavens and the earth, and by the sanctity He gave, it stays sacred until the Day of Resurrection. So the past tense in harramaha, made it sacred, reaches back further than any house built there, and further than any people who lived in it.",
+            "bn": "এখানে ইবন কাসীর দুই সহীহ থেকে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আনেন; মক্কা বিজয়ের দিন নবী ﷺ কথাগুলো বলেছিলেন। বুখারীর বর্ণনাটির (১৮৩৪) কথা আছে ৯০:১ আয়াতের আলোচনায়। এখানে নেওয়া হলো শুধু নগরীর সম্মানের অংশটুকু, হুবহু ভাষায় নয়, সারকথা হিসেবে: আল্লাহ যখন আসমান ও জমিন সৃষ্টি করেন, তখনই জায়গাটিকে হারাম করেছেন, আর তাঁর দেওয়া সম্মানে তা কিয়ামতের দিন পর্যন্ত হারাম থাকবে। কাজেই 'হাররামাহা', অর্থাৎ 'একে হারাম করেছেন', এই অতীত কালের ক্রিয়া পৌঁছে যায় অনেক পেছনে: সেখানে কোনো ঘর ওঠার আগে, কোনো মানুষ বসবাস করার আগে।"
+          },
+          {
+            "en": "The narration also says what that sanctity shelters. Thorny plants there are left uncut and the fresh herbage is left standing. Game is not driven from its place. Something a person has dropped is not to be picked up, except by someone who will make it known. Much of the commentators' lists is here, the game, the herbage and what grows; the lost property is an addition. Even a thing forgotten on the ground is kept, as far as possible, for whoever lost it.",
+            "bn": "সেই সম্মান কী কী আগলে রাখে, বর্ণনাটি তা-ও জানায়। সেখানকার কাঁটাগাছ কাটা হবে না, তাজা ঘাসও না। শিকারের প্রাণীকে তার জায়গা থেকে তাড়ানো হবে না। কারও পড়ে যাওয়া জিনিস তোলা যাবে না; তুলবে শুধু সে, যে তা ঘোষণা করে জানাবে। তাফসীরকারদের তালিকার অনেকটাই এখানে আছে: শিকার, ঘাস, আর যা গজিয়ে ওঠে। পড়ে থাকা জিনিসের কথাটি বাড়তি। মাটিতে ফেলে যাওয়া জিনিসও যতটা সম্ভব রেখে দেওয়া হয় তার জন্য, যে তা হারিয়েছে।"
+          },
+          {
+            "en": "It ends gently. Al-'Abbas (RA) asks for one plant to be left out of the prohibition, idhkhir, because the people needed it for their smiths and their houses, and the Prophet ﷺ grants the exception. A sanctity as old as the heavens and the earth still had room for the needs of a household. That is our remark and not a commentator's, but it suits a verse in which the sacred city and everything else have one and the same Lord.",
+            "bn": "শেষটা কোমল। আব্বাস (রাঃ) একটি উদ্ভিদকে নিষেধের বাইরে রাখার আবেদন করেন: ইযখির। মানুষের তা লাগত কামারের কাজে আর ঘরে। নবী ﷺ সেই ছাড় মঞ্জুর করেন। যে সম্মানের বয়স আসমান ও জমিনের সমান, তার ভেতরেও একটা সংসারের প্রয়োজনের জায়গা রইল। কথাটি আমাদের, কোনো তাফসীরকারের নয়। তবে এ আয়াতের সঙ্গে তা মানায়, কারণ এখানে সম্মানিত নগরী আর বাকি সব কিছুর রব একজনই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not the House Alone",
+          "bn": "শুধু ওই ঘরের রব নন"
+        },
+        "p": [
+          {
+            "en": "After so particular a name the verse adds three words: wa-lahu kullu shay', and His is everything. As-Sa'di explains why. They are there so that no one would imagine His lordship belongs to the House alone; whatever is above or below is His. Ibn Kathir describes the same step as joining the general to the particular: He is the Lord of this city, and the Lord and Owner of all things. The first phrase makes Him known through a town that had tasted His favour; the second lets no one think His lordship stops at its edge.",
+            "bn": "এত নির্দিষ্ট পরিচয়ের পর আয়াত তিনটি শব্দ যোগ করে: ওয়া লাহূ কুল্লু শাই, আর সব কিছু তাঁরই। কেন, তা বুঝিয়ে দেন সা'দী। কথাটি আনা হয়েছে, যাতে কেউ ভেবে না বসে যে তিনি শুধু ওই ঘরটিরই রব; উপরে যা আছে আর নিচে যা আছে, সবই তাঁর। একই ধাপকে ইবন কাসীর বলেন বিশেষ কথার সঙ্গে ব্যাপক কথা জুড়ে দেওয়া: তিনি এই নগরীর রব, আবার সব কিছুর রব ও মালিক। প্রথম কথাটি তাঁকে চেনায় এমন এক শহর দিয়ে, যে শহর তাঁর নিয়ামতের স্বাদ পেয়েছে। দ্বিতীয়টি কাউকে ভাবতে দেয় না যে তাঁর রাজত্ব সে শহরের সীমানায় গিয়ে থেমে যায়।"
+          },
+          {
+            "en": "At-Tabari draws the consequence for worship. All things belong to the Lord of this city, so He is the One I was commanded to worship, not one who owns nothing. Al-Qurtubi and al-Baghawi say in what way everything is His with the same pair of words, khalqan wa-mulkan: by creation and by ownership. This completes the argument of the first half. There at-Tabari spoke of false gods that had never done the Makkans a favour; here we see why they never could. They had nothing of their own to give.",
+            "bn": "ইবাদতের বেলায় এর ফল কী, তা বলেন তাবারী। সব কিছুই এই নগরীর রবের মালিকানায়, তাই আমাকে আদেশ দেওয়া হয়েছে তাঁরই ইবাদত করতে, এমন কারও নয় যে কোনো কিছুরই মালিক নয়। সব কিছু কোন অর্থে তাঁর, কুরতুবী ও বাগাভী তা জানান একই জোড়া শব্দে: খালকান ওয়া মুলকান, সৃষ্টির দিক থেকে আর মালিকানার দিক থেকে। এতে প্রথম অংশের যুক্তিটা পূর্ণ হয়। সেখানে তাবারী বলেছিলেন এমন মিথ্যা উপাস্যের কথা, যারা মক্কাবাসীকে কোনোদিন কোনো নিয়ামত দেয়নি। কেন দিতে পারেনি, তা এখানে পরিষ্কার হয়: দেওয়ার মতো নিজের কিছুই তাদের ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Faith of Their Own Forefather",
+          "bn": "তাদেরই পূর্বপুরুষের দীন"
+        },
+        "p": [
+          {
+            "en": "Wa-umirtu an akuna mina l-muslimin: and I have been commanded to be of the Muslims. At-Tabari spells the command out: my Lord has commanded me to submit my face to Him, hanifan, with undivided devotion, and so to be of the Muslims who followed the religion of His close friend Ibrahim (AS), your forefather, O idolaters. That last phrase changes the tone. The Prophet ﷺ is not bringing the Makkans a stranger's religion. On at-Tabari's reading he stands on the religion of their own ancestor, who prayed for this very city in 14:35.",
+            "bn": "ওয়া উমিরতু আন আকূনা মিনাল মুসলিমীন: আর আমাকে আদেশ দেওয়া হয়েছে মুসলিমদের একজন হতে। তাবারী আদেশটি খুলে বলেন: আমার রব আমাকে আদেশ দিয়েছেন হানীফ হয়ে, একনিষ্ঠভাবে নিজের চেহারা তাঁর কাছে সঁপে দিতে, যাতে আমি সেই মুসলিমদের একজন হই, যারা তাঁর খলীল ইবরাহীম (আঃ)-এর দীন মেনে চলেছে, আর তিনি, হে মুশরিকরা, তোমাদেরই পূর্বপুরুষ। শেষ কথাটিতে সুর বদলে যায়। নবী ﷺ মক্কাবাসীর কাছে অচেনা কোনো দীন আনেননি। তাবারীর এ পাঠে তিনি দাঁড়িয়ে আছেন তাদের নিজেদের পূর্বপুরুষেরই দীনের উপর, যিনি ১৪:৩৫ আয়াতে এই নগরীর জন্যই দোয়া করেছিলেন।"
+          },
+          {
+            "en": "The others describe what such people are like. For Ibn Kathir they hold Him to be One, are sincere, yield to His command and obey Him. For al-Qurtubi they yield to His command and affirm His oneness; al-Muyassar adds that they hurry to obey. Al-Baghawi supplies a single word, lillah: of those who submit to Allah. Together the glosses join what a heart holds, that He is One, to what a person then does.",
+            "bn": "এমন মানুষ কেমন হয়, বাকিরা তা বলেন। ইবন কাসীরের কাছে তারা আল্লাহকে এক বলে মানে, একনিষ্ঠ থাকে, তাঁর আদেশের কাছে নত হয় আর তাঁর আনুগত্য করে। কুরতুবীর কাছে তারা তাঁর আদেশের কাছে নত হয় আর তাঁর একত্ব স্বীকার করে; মুয়াসসার যোগ করে, তাঁর আনুগত্যে তারা দেরি করে না। বাগাভী বসান একটিমাত্র শব্দ, লিল্লাহ: যারা আত্মসমর্পণ করে আল্লাহর কাছে। সব মিলিয়ে পড়লে এক দিকে থাকে অন্তরের বিশ্বাস, তিনি এক; আরেক দিকে সেই বিশ্বাস থেকে আসা আমল।"
+          },
+          {
+            "en": "As-Sa'di gives the command a pace: ubadiru ila l-islam, I hasten to Islam. The Prophet ﷺ did just that, he says, for he was the first of this community in Islam and the greatest of them in submission. The wording here is min, of the Muslims; elsewhere he is told to say the first of them. The reflections on 39:12 and on 6:162 and 6:163 take up that difference. Here the point is smaller: he who calls a city to its Lord places himself under the same command.",
+            "bn": "সা'দী আদেশটিতে গতি আনেন: উবাদিরু ইলাল ইসলাম, আমি ইসলামের দিকে দ্রুত এগিয়ে যাই। তিনি বলেন, নবী ﷺ ঠিক তা-ই করেছেন; এই উম্মতের মধ্যে ইসলামে তিনিই প্রথম, আর আত্মসমর্পণে তিনিই সবার চেয়ে বড়। এখানকার শব্দ 'মিন', মুসলিমদের একজন; অন্য জায়গায় তাঁকে বলতে বলা হয়েছে, তাদের প্রথম। এই তফাত নিয়ে কথা আছে ৩৯:১২ আয়াতের আলোচনায়, আর ৬:১৬২ ও ৬:১৬৩ আয়াতের আলোচনায়। এখানকার কথাটি ছোট: যিনি একটি নগরীকে তার রবের দিকে ডাকছেন, তিনি নিজেকেও রাখছেন সেই একই আদেশের নিচে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Claim for No One Today",
+          "bn": "আজ কারও হাতে দাবি নয়"
+        },
+        "p": [
+          {
+            "en": "One thing should be said plainly. At-Tabari names the people first addressed: the idolaters of Makkah among the Prophet's ﷺ own people, who lived in the city's safety and worshipped idols. What the verse says to them, it says to them. It licenses nothing against any living person or community, there or anywhere else, and neither the verse nor the narration above gives anyone leave to fight or harm another. Nor does it hand anyone a claim over the place: the sanctity is Allah's act, and the city, like everything, is His.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। প্রথমে কাদের বলা হয়েছিল, তাবারী তা জানান: নবী ﷺ-এর নিজের কওমের, মক্কার সেই মুশরিকদের, যারা এ নগরীর নিরাপত্তা ভোগ করত আর মূর্তির ইবাদত করত। আয়াত তাদের যা বলেছে, তাদেরই বলেছে। ওই নগরীতে হোক বা অন্য কোথাও, আজকের কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এতে কোনো কিছুর অনুমতি নেই। এ আয়াত বা উপরের হাদীস কাউকে লড়াই করার কিংবা অন্যের ক্ষতি করার ছাড়পত্র দেয় না। জায়গাটির উপর কারও দাবিও এতে দাঁড়ায় না। সম্মান দিয়েছেন আল্লাহ, আর সব কিছুর মতো নগরীটিও তাঁরই।"
+          },
+          {
+            "en": "None of the commentaries read here gives an occasion of revelation for the verse, and only Ibn Kathir brings a hadith to it, the one above. What all their lists put first is protection: no blood shed, no one wronged. A reader who loves this city can carry that much home, though the thought is ours and not a commentator's: to be someone near whom people are safe.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিতেই এ আয়াতের শানে নুযূল নেই, আর হাদীস এনেছেন একমাত্র ইবন কাসীর, যেটির কথা উপরে বলা হয়েছে। তাঁদের সব তালিকার শুরুতে আছে সুরক্ষা: রক্ত ঝরবে না, কারও উপর জুলুম হবে না। যে পাঠক এই নগরীকে ভালোবাসেন, তিনি অন্তত এটুকু সেখান থেকে ঘরে আনতে পারেন: তাঁর আশপাশের মানুষ যেন তাঁর কাছে নিরাপদ থাকে। কথাটি আমাদের ভাবনা, কোনো তাফসীরকারের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Starting From the Nearest Gift",
+          "bn": "সবচেয়ে কাছের নিয়ামত থেকে শুরু"
+        },
+        "p": [
+          {
+            "en": "The verse also shows a way of speaking about Allah, though this too is our thought. It begins with what the listeners could see, a town safe while other places were not, and names the Lord of that. Then it widens to everything. We often go the other way: we thank Him for everything in general, and the particular gift slips past unnoticed, a quiet night, a door that needs no guard. Name Him once today as the Lord of something near you, and then add the rest: and His is everything.",
+            "bn": "আল্লাহর কথা কীভাবে বলতে হয়, আয়াতটি তার একটা পথও দেখায়; এটিও আমাদেরই ভাবনা। শুরুটা হয় শ্রোতাদের চোখের সামনের জিনিস দিয়ে: তাদের শহর, অন্য জনপদ যখন নিরাপদ নয় তখনও যা নিরাপদ। বলা হয়, এর রব তিনি। তারপর কথাটা ছড়িয়ে যায় সব কিছুতে। আমরা প্রায়ই উল্টোটা করি। সব কিছুর জন্য একসঙ্গে শোকর করি, আর হাতের কাছের নিয়ামতটা চোখ এড়িয়ে যায়: শান্ত একটা রাত, যে দরজায় পাহারা লাগে না। আজ একবার কাছের কোনো কিছুর রব বলে তাঁকে স্মরণ করুন, তারপর বাকিটুকু যোগ করুন: আর সব কিছু তাঁরই।"
+          },
+          {
+            "en": "The speaker ends by saying where he himself stands. He does not say, I have decided, or, I prefer. He says, I have been commanded, both of worship and of belonging. There is rest in that, though the thought is ours and not a commentator's. Whoever worships the Owner of all things need not serve what owns nothing, such as people's opinions or the fear of losing their favour. Nor does he stand alone, for he is one of many who submit. The next command, to recite the Qur'an, comes in 27:92.",
+            "bn": "শেষে বক্তা জানান, তিনি নিজে কোথায় দাঁড়িয়ে। তিনি বলেন না, আমি ঠিক করেছি, কিংবা এটা আমার পছন্দ। বলেন, আমাকে আদেশ দেওয়া হয়েছে; ইবাদতের বেলায়ও, মুসলিমদের একজন হওয়ার বেলায়ও। এতে একটা স্বস্তি আছে; এ ভাবনাও আমাদের, কোনো তাফসীরকারের নয়। সব কিছুর মালিকের ইবাদত যিনি করেন, তাঁকে এমন কিছুর গোলামি করতে হয় না যার নিজের কিছুই নেই, যেমন লোকে কী বলবে সেই চিন্তা, কিংবা কারও সুনজর হারানোর ভয়। তিনি একাও নন, আত্মসমর্পণকারী বহু মানুষের একজন। পরের আদেশ, কুরআন তিলাওয়াত করা, আসে ২৭:৯২ আয়াতে।"
+          }
+        ]
+      }
+    ]
+  },
   "27:92": {
     "sections": [
       {
