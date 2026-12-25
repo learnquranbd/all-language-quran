@@ -66527,6 +66527,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Leave the time and the shape of Allah's help to Him, and tend to what He asks of you: fear of standing before Him that stops a wrong and hurries you to good.",
     "lessonBn": "আল্লাহর সাহায্য কখন আর কী রূপে আসবে, তা তাঁর হাতে ছেড়ে দিন। আপনি খেয়াল রাখুন তাঁর সামনে দাঁড়ানোর ভয়ের দিকে, যে ভয় অন্যায় থেকে থামায় আর ভালোর দিকে ছুটিয়ে নেয়।"
+  },
+  "34:7": {
+    "reflectionEn": "Shall we show you a man, they say to one another, who tells you that when you have been torn to pieces, completely, you will be in a new creation? They knew exactly who he was. They left out his name for the sake of the laugh. Yet the joke carries the whole promise inside it: you will come apart, and you will be made again. The Qur'an kept their sentence, and now it reaches me. I know how a smile can save me from thinking. I have waved away a reminder because of the way someone told it, or because others were laughing. What if I took the laughter out and listened to what is left? It is about my own body, and my own return.",
+    "reflectionBn": "নিজেদের মধ্যে তারা বলাবলি করছে: এমন এক লোকের খোঁজ দেব নাকি, যে বলে তোমরা ছিঁড়ে টুকরো টুকরো হয়ে যাওয়ার পরও আবার নতুন করে সৃষ্টি হবে? তিনি কে, তারা খুব ভালো করেই জানত। নামটা চেপে গেল শুধু হাসির জন্য। অথচ ঠাট্টার ভেতরেই পুরো প্রতিশ্রুতিটা রয়ে গেছে: তুমি ছড়িয়ে যাবে, আবার তোমাকে গড়া হবে। কুরআন তাদের কথাটা রেখে দিয়েছে, আজ তা আমার কাছে এসে পৌঁছেছে। আমি জানি, একটু হাসি দিয়ে কত সহজে ভাবনা এড়ানো যায়। কারও বলার ধরন পছন্দ হয়নি বলে, কিংবা অন্যরা হাসছিল বলে আমিও নসিহত উড়িয়ে দিয়েছি। হাসিটুকু সরিয়ে রেখে বাকি কথাটা যদি শুনি? সে কথা আমারই শরীর নিয়ে, আমারই ফিরে আসা নিয়ে।",
+    "pointsEn": [
+      "When did I last laugh off a reminder about the Hereafter so that I would not have to think about it?",
+      "If I say to myself slowly, 'I will be made again', what in today's plans begins to look different?",
+      "Whom do I know well, yet describe to others by the one thing that gets a laugh?",
+      "When I pass on what someone believes, what tone do I pass on with it?",
+      "When someone asks me honestly how the dead can be raised, do I answer with patience, or take the question as an insult?"
+    ],
+    "pointsBn": [
+      "আখিরাতের কোনো কথা শেষ কবে হেসে উড়িয়ে দিয়েছি, যাতে তা নিয়ে আর ভাবতে না হয়?",
+      "ধীরে ধীরে যদি নিজেকে বলি, 'আমাকে আবার গড়া হবে', তাহলে আজকের কোন পরিকল্পনাটা অন্যরকম লাগতে শুরু করে?",
+      "কাকে আমি ভালো করেই চিনি, অথচ অন্যদের কাছে তার পরিচয় দিই এমন একটা কথা দিয়ে, যা শুনে সবাই হাসে?",
+      "কারও বিশ্বাসের কথা যখন অন্যকে জানাই, সঙ্গে কোন সুরটাও পৌঁছে দিই?",
+      "কেউ যদি সত্যিই জানতে চায় মৃতরা কীভাবে আবার উঠবে, আমি কি ধৈর্য ধরে উত্তর দিই, নাকি প্রশ্নটাকেই অপমান ধরে নিই?"
+    ],
+    "lessonEn": "Do not let a laugh decide for you: the news that you will be made again after your body has come apart is about you, so hear it in earnest.",
+    "lessonBn": "হাসিঠাট্টাকে আপনার হয়ে সিদ্ধান্ত নিতে দেবেন না। শরীর ছড়িয়ে যাওয়ার পর আবার আপনাকে গড়া হবে, এ খবর আপনারই। তাই মন দিয়ে শুনুন।"
   }
 };
 

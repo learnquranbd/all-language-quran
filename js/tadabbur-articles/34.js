@@ -463,6 +463,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "34:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Seers, the Scoffers",
+          "bn": "যারা দেখে, তারপর যারা হাসে"
+        },
+        "p": [
+          {
+            "en": "Wa qala alladhina kafaru: and those who disbelieve said. The verse just before, 34:6, showed people who were given knowledge and who see that what came down to the Prophet ﷺ is the truth. Now the other side speaks. Al-Qurtubi ties the speakers to words already heard in the surah: this is a report, he says, about those who said, 'The Hour will not come to us.' In 34:3 that was a flat denial. Here the same denial has become something to entertain other people with.",
+            "bn": "ওয়া কালাল্লাযীনা কাফারূ: আর যারা কুফরি করেছে তারা বলল। ঠিক আগের আয়াত ৩৪:৬ দেখিয়েছে জ্ঞানপ্রাপ্ত মানুষদের, যারা দেখে যে নবী ﷺ-এর কাছে যা নেমেছে তা সত্য। এবার মুখ খোলে অন্য পক্ষ। এরা কারা, কুরতুবী তা সূরার আগের কথার সঙ্গে মিলিয়ে দেন: যারা বলেছিল 'কিয়ামত আমাদের কাছে আসবে না', এ খবর তাদেরই। ৩৪:৩ আয়াতে সেটা ছিল সোজাসাপ্টা অস্বীকার। এখানে সেই অস্বীকারই হয়ে গেছে অন্যদের আমোদ জোগানোর জিনিস।"
+          },
+          {
+            "en": "At-Tabari has them say it among themselves: shall we point you, people, to a man? Al-Muyassar and as-Sa'di read it the same way. Qatada, in at-Tabari's chain, says who they were: the idolaters of Quraysh, and the idolaters among the people. The man is not addressed, only talked about, and al-Baghawi, al-Muyassar and as-Sa'di each say who is meant: Muhammad ﷺ. Before the message is ever discussed, the verse lets us overhear how it was being passed on.",
+            "bn": "তাবারীর ব্যাখ্যায় কথাটা তারা বলছে একে অন্যকে: ওহে লোকেরা, তোমাদের কি এক ব্যক্তির সন্ধান দেব? মুয়াসসার আর সা'দীও একে তাদের নিজেদের মধ্যকার কথা হিসেবে পড়েন। তারা কারা, তাবারীর সনদে কাতাদা তা বলে দেন: কুরাইশের মুশরিকেরা, আর মানুষের মধ্যে যারা মুশরিক। যাঁর কথা হচ্ছে, তাঁকে কেউ কিছু বলছে না, শুধু তাঁকে নিয়ে বলছে। তিনি যে মুহাম্মাদ ﷺ, বাগাভী, মুয়াসসার ও সা'দী তিনজনই তা জানিয়ে দেন। বার্তাটা নিয়ে কোনো আলোচনা শুরুর আগেই আয়াত আমাদের শুনিয়ে দেয়, লোকের মুখে মুখে সেটা কীভাবে ছড়াচ্ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Line, Several Tones",
+          "bn": "এক বাক্যে কয়েক রকম সুর"
+        },
+        "p": [
+          {
+            "en": "The verse says only that they said it. How they said it the commentators draw out, and each puts the weight somewhere different. At-Tabari hears wonder: they marvelled at his promising them a raising after death. Al-Baghawi has them denying the raising and marvelling at it. Ibn Kathir names two things, that they thought the coming of the Hour far-fetched and that they mocked the Messenger ﷺ for telling of it. Al-Muyassar says it was said in mockery, out of the excess of their denial, and al-Qurtubi too traces it to that excess.",
+            "bn": "আয়াত শুধু এটুকু বলে যে তারা কথাটা বলেছিল। কোন সুরে বলেছিল, সেটা খুলে দেখান তাফসীরকারেরা, আর একেকজন জোর দেন একেক জায়গায়। তাবারী শোনেন বিস্ময়: মৃত্যুর পর তাদের আবার ওঠানো হবে, এ প্রতিশ্রুতি শুনে তারা অবাক হয়েছিল। বাগাভীর কথায় তারা পুনরুত্থান অস্বীকার করছিল, আবার তা নিয়ে অবাকও হচ্ছিল। ইবন কাসীর দুটি জিনিস ধরেন: কিয়ামত আসাকে তারা অসম্ভব ভাবত, আর সে খবর দেওয়ার জন্য রাসূল ﷺ-কে নিয়ে ঠাট্টা করত। মুয়াসসার বলে, কথাটা ছিল বিদ্রূপ, এসেছিল চরম অস্বীকার থেকে। কুরতুবীও এর মূলে সেই চরম অস্বীকারই দেখেন।"
+          },
+          {
+            "en": "As-Sa'di puts three together in one line: they said it by way of denial, of ridicule, and of thinking it far-fetched. Ma'arif al-Qur'an calls it an exercise of mockery, something they used to say, and gives it a voice: 'come, let us identify an unusual person for your benefit'. These are not rival readings of a hard word. They describe one sentence that can carry denial, disbelief and a laugh at once, and none of the commentators sets his own tone against another's.",
+            "bn": "সা'দী এক লাইনেই তিনটিকে একসঙ্গে আনেন: তারা কথাটা বলেছিল অস্বীকার করে, বিদ্রূপ করে, আর ব্যাপারটাকে অসম্ভব ভেবে। মাআরিফুল কুরআন একে বলে বিদ্রূপেরই চর্চা, যা তারা বলে বেড়াত, আর তাদের মুখে কথাটা বসিয়ে দেয় এভাবে: 'এসো, তোমাদের উপকারের জন্য এক আজব মানুষ চিনিয়ে দিই'। এগুলো কোনো কঠিন শব্দের পরস্পরবিরোধী ব্যাখ্যা নয়। বাক্য একটাই, আর তাতে অস্বীকার, অবিশ্বাস আর হাসি একসঙ্গে থাকতে পারে। তাফসীরকারদের কেউ নিজের শোনা সুরকে অন্যের বিপরীতে দাঁড় করান না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Stranger They Knew Well",
+          "bn": "চেনা মানুষ, অচেনার ভান"
+        },
+        "p": [
+          {
+            "en": "The sharpest question about this verse concerns one small word, rajul, a man. Al-Qurtubi passes on how az-Zamakhshari put it. The Messenger of Allah ﷺ was well known, a landmark among Quraysh, and his news of the raising was common talk among them. So why did they speak of him as some man, without saying who, and offer to point him out, the way one points to an unknown person in an unknown matter?",
+            "bn": "এ আয়াত নিয়ে সবচেয়ে ধারালো প্রশ্নটা ছোট্ট একটা শব্দ ঘিরে: রাজুল, এক লোক। যামাখশারী প্রশ্নটা যেভাবে তুলেছেন, কুরতুবী তা উদ্ধৃত করেন। রাসূলুল্লাহ ﷺ কুরাইশের মধ্যে সুপরিচিত ছিলেন, সবার চেনা এক মানুষ। তিনি যে পুনরুত্থানের খবর দেন, সেটাও তাদের মধ্যে ছড়িয়ে ছিল। তাহলে কে তা না বলে তারা কেন বলল 'এক লোক'? কেন এমনভাবে তাঁর সন্ধান দিতে চাইল, যেভাবে অজানা কোনো ব্যাপারে অচেনা কারও সন্ধান দেওয়া হয়?"
+          },
+          {
+            "en": "His answer is that they meant it as jeering, mockery and ridicule. They gave it the shape of the riddles people put to each other for laughter and amusement, pretending not to know him or what he was about. The missing name is the joke. On this reading the word rajul does not show that they lacked information. It shows what they chose to do with the information they had.",
+            "bn": "তাঁর উত্তর হলো, তাদের উদ্দেশ্য ছিল টিটকারি, ঠাট্টা আর উপহাস। হাসি-তামাশার জন্য মানুষ একে অন্যকে যেমন ধাঁধা ধরে, কথাটাকে তারা সেই ছাঁচে ঢেলেছিল। ভান করেছিল, যেন তাঁকেও চেনে না, তাঁর ব্যাপারটাও জানে না। নামটা না বলাই এখানে তামাশা। এভাবে পড়লে রাজুল শব্দটা তাদের না জানার প্রমাণ নয়। যা জানত তা দিয়ে তারা কী করল, শব্দটা সেটাই দেখায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an says much the same: the people deriding him knew him perfectly well, yet spoke as if they knew nothing else about him except that he tells people the dead will rise, and they chose that manner on purpose. As-Sa'di describes what the talk was meant to make of him: a man who had brought something strange, until he became, in their claim, a show to look at and a wonder to laugh at. 'In their claim' is as-Sa'di's own guard, and it matters. The picture belongs to the mockers, not to him.",
+            "bn": "মাআরিফুল কুরআনও প্রায় একই কথা বলে: যারা তাঁকে নিয়ে হাসছিল, তারা তাঁকে খুব ভালো করেই চিনত। তবু এমনভাবে বলল, যেন মৃতরা আবার জীবিত হবে, এ খবর দেওয়া ছাড়া তাঁর সম্পর্কে আর কিছুই জানে না। আর এ ঢঙটা তারা বেছে নিয়েছিল ইচ্ছা করেই। এসব কথায় তারা তাঁকে কী বানাতে চেয়েছিল, সা'দী তা বলেন: এমন এক লোক, যে অদ্ভুত কিছু নিয়ে এসেছে, শেষে তাদের দাবিমতে সে হয়ে গেছে তাকিয়ে দেখার তামাশা আর হাসাহাসির আজব জিনিস। 'তাদের দাবিমতে' কথাটা সা'দীর নিজের দেওয়া বাঁধ, আর সেটা জরুরি। ছবিটা বিদ্রূপকারীদের আঁকা, তাঁর নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Torn With Every Tearing",
+          "bn": "ছিঁড়ে একেবারে ছড়িয়ে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Idha muzziqtum kulla mumazzaq: when you have been torn with every tearing. Al-Qurtubi explains the word from daily life. Mazq is the ripping of things, and a torn garment is called maziq, mamzuq, mutamazziq or mumazzaq. Here he gives the sense as scattering: when you have been scattered with every scattering. Al-Baghawi keeps both ideas, cut up completely and scattered completely, and adds where it ends: you have become dust. Ma'arif al-Qur'an likewise speaks of the body coming apart until all its particles are dispersed separately.",
+            "bn": "ইযা মুযযিকতুম কুল্লা মুমাযযাক: যখন তোমরা ছিঁড়ে সম্পূর্ণ ছিন্নভিন্ন হয়ে যাবে। কুরতুবী শব্দটা বোঝান রোজকার জীবন থেকে। মাযক মানে কোনো কিছু ছিঁড়ে ফেলা। ছেঁড়া কাপড়কে বলা হয় মাযীক, মামযূক, মুতামাযযিক বা মুমাযযাক। এখানে অর্থটা তিনি করেন ছড়িয়ে যাওয়া দিয়ে: যখন তোমরা পুরোপুরি ছড়িয়ে পড়বে। বাগাভী দুটি ভাবই রাখেন, সম্পূর্ণ কেটে টুকরো হওয়া আর সম্পূর্ণ ছড়িয়ে যাওয়া। শেষটা কোথায়, তা-ও বলেন: তোমরা মাটি হয়ে গেছ। মাআরিফুল কুরআনও বলে শরীর এমনভাবে ভেঙে যাওয়ার কথা, যেখানে তার প্রতিটি কণা আলাদা হয়ে ছড়িয়ে পড়ে।"
+          },
+          {
+            "en": "The early voices in at-Tabari describe how a body comes to that state. Qatada: when the earth has consumed you and you have become crumbled remains and bones, and beasts and birds have torn you. Ibn Zayd: when you have worn away and become bones, dust and crumbled remains, and that, he says, is every tearing. Ibn Kathir looks at how far it goes: your bodies have been scattered in the earth and have gone every way in it.",
+            "bn": "শরীর কীভাবে সে অবস্থায় পৌঁছায়, তাবারীর বর্ণনায় আগের যুগের আলেমেরা তা বলেন। কাতাদা: যখন মাটি তোমাদের খেয়ে ফেলবে, তোমরা হয়ে যাবে গুঁড়ো হওয়া অবশেষ আর হাড়, আর হিংস্র প্রাণী ও পাখি তোমাদের ছিঁড়ে ফেলবে। ইবন যায়দ: যখন তোমরা ক্ষয়ে গিয়ে হাড়, মাটি আর গুঁড়ো হয়ে যাবে। তাঁর কথায়, সম্পূর্ণ ছিন্নভিন্ন হওয়া মানে এটাই। ইবন কাসীর দেখেন ব্যাপারটা কত দূর গড়ায়: তোমাদের দেহ জমিনে ছড়িয়ে পড়েছে, আর তার ভেতর নানা দিকে চলে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Back as You Were, Made New",
+          "bn": "আগের মতোই, তবু নতুন সৃষ্টি"
+        },
+        "p": [
+          {
+            "en": "Innakum la-fi khalqin jadid: you will surely be in a new creation. At-Tabari explains: you will come back as you were before death, created anew, so that 'as you were' and 'new' stand side by side. Qatada says simply that you will be given life and raised. Ibn Kathir adds provision to life: you will return alive, provided for, after all that. Al-Muyassar names the place, raised alive from your graves. Ma'arif al-Qur'an has it that you will be reshaped into the form you once were and made to stand up alive.",
+            "bn": "ইন্নাকুম লাফী খালকিন জাদীদ: তোমরা অবশ্যই থাকবে নতুন এক সৃষ্টিতে। তাবারী বোঝান: মৃত্যুর আগে যেমন ছিলে, নতুন সৃষ্টি হয়ে তেমনই ফিরে আসবে। 'আগের মতো' আর 'নতুন', দুটি কথা তিনি পাশাপাশি রাখেন। কাতাদা সোজা কথায় বলেন, তোমাদের জীবন দেওয়া হবে, আবার ওঠানো হবে। ইবন কাসীর জীবনের সঙ্গে রিযিকও যোগ করেন: এত কিছুর পর তোমরা জীবিত হয়ে ফিরবে, রিযিকও পাবে। মুয়াসসার জায়গাটাও বলে দেয়: কবর থেকে জীবিত করে ওঠানো হবে। মাআরিফুল কুরআনের ভাষায়, একদিন যে আকৃতিতে ছিলে, সে আকৃতিতেই আবার গড়ে তোমাদের জীবিত দাঁড় করানো হবে।"
+          },
+          {
+            "en": "Several of them also dwell on the order of events. At-Tabari says 'after' twice: after you have been cut to pieces in the earth, and after you have become crumbled remains in the dust, you will come back. Ibn Kathir explains innakum itself as 'that is, after this condition', and closes with 'after that' once more. Al-Qurtubi puts the whole message briefly: he says to you that you will be raised after decay in the graves. Ma'arif al-Qur'an has the mockers say it too, 'even after all that'. None of them softens the tearing to make the return easier to believe.",
+            "bn": "কোনটার পর কোনটা, সেদিকেও কয়েকজন নজর দেন। তাবারী 'পর' কথাটা দুবার বলেন: জমিনে টুকরো টুকরো হয়ে যাওয়ার পর, আর মাটিতে গুঁড়ো হয়ে যাওয়ার পর তোমরা ফিরে আসবে। ইবন কাসীর ইন্নাকুম শব্দটাই বোঝান 'অর্থাৎ এ অবস্থার পর' বলে, শেষে আবারও বলেন 'এর পর'। কুরতুবী পুরো খবরটা অল্প কথায় বলেন: তিনি তোমাদের বলেন, কবরে পচে যাওয়ার পর তোমাদের আবার ওঠানো হবে। মাআরিফুল কুরআনে বিদ্রূপকারীদের মুখেও সেই কথা, 'এত কিছুর পরও'। ফিরে আসাটা বিশ্বাস করা সহজ হবে, এই ভেবে তাঁদের কেউ ছিন্নভিন্ন হওয়ার কথাটা হালকা করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Promise Inside the Jeer",
+          "bn": "ঠাট্টার ভেতরেই রয়ে গেল প্রতিশ্রুতি"
+        },
+        "p": [
+          {
+            "en": "Idha, when, has to hang on some word in the sentence, and al-Qurtubi goes through the candidates. It cannot be 'he tells you', because he is not telling them at the time they are torn. It cannot be what follows inna, because that does not act on what stands before it. An-Nahhas ties it to the tearing. Al-Mahdawi does not accept that, since the tearing is annexed to idha and so cannot govern it. Some allowed it by taking idha as a conditional, a use al-Qurtubi says is found mostly in poetry. Az-Zajjaj allowed an unspoken verb: when you are torn completely, you will be raised.",
+            "bn": "ইযা, অর্থাৎ 'যখন', শব্দটা বাক্যের কোন কথার সঙ্গে বাঁধা, কুরতুবী তা একে একে খতিয়ে দেখেন। 'তোমাদের খবর দেয়' কথাটার সঙ্গে বাঁধা যায় না, কারণ খবরটা তিনি ছিন্নভিন্ন হওয়ার সময়ে দিচ্ছেন না। ইন্না শব্দের পরের অংশের সঙ্গেও না, কারণ সে অংশ নিজের আগের কথার উপর কাজ করে না। নাহহাস একে বাঁধেন ছিন্নভিন্ন হওয়ার সঙ্গে। মাহদাবী তা মানেন না, কারণ ওই ক্রিয়াটা ইযা শব্দের সঙ্গেই জুড়ে আছে, তাই তার উপর কাজ করতে পারে না। কেউ কেউ ইযাকে শর্তের অর্থে ধরে এর সুযোগ দেন, তবে কুরতুবীর কথায় এমন ব্যবহার বেশির ভাগই কবিতায়। যাজ্জাজ একটা উহ্য ক্রিয়া ধরার সুযোগ রাখেন: যখন তোমরা সম্পূর্ণ ছিন্নভিন্ন হবে, তোমাদের ওঠানো হবে।"
+          },
+          {
+            "en": "At-Tabari takes up a later word, innakum, you will surely be. After 'he tells you' one might expect annakum, with a fatha. The verse has a kasra instead: 'he tells you' is not made to govern it, and the clause begins afresh. His reason is that news is a report and a saying, so the kasra quotes by the sense of 'he tells you' and not by its wording, as though it were said: he says to you, 'You will surely be in a new creation.' Al-Baghawi and al-Qurtubi also gloss the telling as 'he says to you'. So the closing words are heard as the man's own.",
+            "bn": "তাবারী কথা বলেন পরের একটা শব্দ নিয়ে, ইন্নাকুম, অর্থাৎ 'তোমরা অবশ্যই'। 'তোমাদের খবর দেয়' কথাটার পর ফাতহা দিয়ে আন্নাকুম আসবে, এমনটা মনে হতে পারে। আয়াতে এসেছে কাসরা: 'খবর দেয়' কথাটাকে এর উপর কাজ করতে দেওয়া হয়নি, বাক্যাংশটা শুরু হয়েছে নতুন করে। কারণ হিসেবে তিনি বলেন, সংবাদ মানেই খবর আর কথা। তাই কাসরা এখানে উদ্ধৃতি বোঝায় 'খবর দেয়' কথাটার অর্থ ধরে, শব্দ ধরে নয়, যেন বলা হলো: সে তোমাদের বলে, 'তোমরা অবশ্যই নতুন এক সৃষ্টিতে থাকবে।' বাগাভী আর কুরতুবীও খবর দেওয়াকে বোঝান 'তোমাদের বলে' দিয়ে। তাই শেষ কথাগুলো শোনা যায় সেই মানুষটির নিজের কথা হিসেবে।"
+          },
+          {
+            "en": "What the line says, then, was truly his message. Ma'arif al-Qur'an writes that the Prophet ﷺ used to tell people that the Hour will come and the dead will live again, and urged them to put their faith in it. Az-Zamakhshari, as al-Qurtubi quotes him, says his news of the raising was common talk among Quraysh. What the mockers added was the tone. Under it the promise is all there: the body comes apart completely, and after that comes a new creation.",
+            "bn": "তাহলে বাক্যটা যা বলে, তা সত্যিই তাঁর বার্তা। মাআরিফুল কুরআন লেখে, নবী ﷺ মানুষকে বলতেন কিয়ামত আসবে, মৃতরা আবার জীবিত হবে, আর তাতে ঈমান আনার তাগিদ দিতেন। কুরতুবীর উদ্ধৃতিতে যামাখশারীও বলেন, তাঁর দেওয়া পুনরুত্থানের খবর কুরাইশের মধ্যে ছড়িয়ে ছিল। বিদ্রূপকারীরা যোগ করেছে সুরটা। সে সুরের নিচে প্রতিশ্রুতির পুরোটাই আছে: শরীর একেবারে ছড়িয়ে যাবে, তারপর আসবে নতুন সৃষ্টি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Their Sentence Leaves Out",
+          "bn": "তাদের কথায় যা নেই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di observes that the verse also gives the reason the raising seemed far-fetched to them, and he spells it out in their voice: how can he say you will be raised, after decay has torn you apart, your joints have been parted and your limbs have vanished? The word 'after', which the commentators put into the promise, here becomes the objection. Their whole case is about bodies. It looks at what the ground does to people, and it stops there.",
+            "bn": "সা'দী খেয়াল করেন, পুনরুত্থান তাদের কাছে কেন অসম্ভব মনে হয়, আয়াত সে কারণটাও বলে দেয়। তাদের মুখের কথা হিসেবেই তিনি সেটা খুলে বলেন: পচন তোমাদের ছিঁড়ে ফেলেছে, জোড়াগুলো আলাদা হয়ে গেছে, অঙ্গপ্রত্যঙ্গ মিলিয়ে গেছে, এর পরও সে কীভাবে বলে তোমাদের আবার ওঠানো হবে? তাফসীরকারেরা প্রতিশ্রুতির ভেতরে যে 'পর' কথাটা রাখেন, এখানে সেটাই হয়ে যায় আপত্তি। তাদের যুক্তির পুরোটাই শরীর নিয়ে। মাটি মানুষের কী করে, তারা সেটুকু দেখে, দেখে সেখানেই থেমে যায়।"
+          },
+          {
+            "en": "What follows is this article's own reflection, not a commentator's. Their sentence has a man in it, people being told, and bodies in pieces, but at this point it does not mention Allah. Nobody asks who made those bodies the first time, or by whose power they would be made again. The surah does not leave that open: 34:3 has already spoken of the One from whom not a speck is hidden, and 34:9 will point to the sky and the earth. The reflection on 13:5 meets a similar objection.",
+            "bn": "এবারের কথাটুকু কোনো তাফসীরকারের নয়, এ লেখার নিজের ভাবনা। তাদের বাক্যে একজন মানুষ আছে, শ্রোতা আছে, টুকরো টুকরো শরীর আছে। কিন্তু এ পর্যন্ত আল্লাহর কথা নেই। এ শরীর প্রথমবার কে গড়েছিলেন, আবার গড়া হলে কার ক্ষমতায় হবে, সে প্রশ্ন কেউ তোলে না। সূরা তা খোলা রাখেনি। ৩৪:৩ আগেই বলেছে সেই সত্তার কথা, যাঁর কাছ থেকে একটা কণাও লুকানো নেই। ৩৪:৯ দেখাবে আকাশ আর জমিনের দিকে। এমন এক আপত্তির কথা আছে ১৩:৫ আয়াতের আলোচনাতেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taking the Laughter Out",
+          "bn": "হাসিটুকু সরিয়ে রেখে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse, and none tells of a particular incident behind it. What they give is the speakers and their manner. So the verse should be kept to what it describes: people of that day who knew the Messenger ﷺ, had heard his news, and made a riddle of him. It licenses nothing against any living person or community. In az-Zamakhshari's account those speakers were pretending not to know, and an honest question about the Rising is not that. Nor is the verse a tool for shaming someone whose belief is weak or still forming.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদিস যুক্ত করে না, এর পেছনে বিশেষ কোনো ঘটনার কথাও বলে না। তারা জানায় শুধু কারা বলেছিল আর কীভাবে বলেছিল। তাই আয়াত যা বর্ণনা করে, তাকে সেখানেই রাখা দরকার: সেদিনের কিছু মানুষ, যারা রাসূল ﷺ-কে চিনত, তাঁর খবর শুনেছিল, আর তাঁকে নিয়ে ধাঁধা বানিয়েছিল। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। যামাখশারীর বর্ণনায় ওই লোকেরা না জানার ভান করছিল, পুনরুত্থান নিয়ে সৎ প্রশ্ন তেমন কিছু নয়। যার ঈমান দুর্বল বা এখনো গড়ে উঠছে, তাকে লজ্জা দেওয়ার হাতিয়ারও এ আয়াত নয়।"
+          },
+          {
+            "en": "The last word here is our own and not a commentator's. Without the tone, their sentence says that you will come apart completely and that this will not be the end of you. It touches the people we have buried, and it touches the hands we are using now. The mockers offered to point out the man who says so. A believer can take the directions seriously, go to what he brought, and live as someone who will be made again.",
+            "bn": "শেষ কথাটা এ লেখার নিজের, কোনো তাফসীরকারের নয়। সুরটুকু বাদ দিলে তাদের বাক্যটা বলে: তোমরা একেবারে ছড়িয়ে যাবে, আর তাতেও তোমাদের শেষ হবে না। যাদের আমরা কবরে রেখে এসেছি, এ খবর তাদের নিয়ে। যে হাত দিয়ে এখন কাজ করছি, তা নিয়েও। এ কথা যিনি বলেন, বিদ্রূপকারীরা তাঁর সন্ধান দিতে চেয়েছিল। মুমিন সে সন্ধানকে সত্যিই কাজে লাগাতে পারে। তিনি যা এনেছেন তার কাছে যেতে পারে, আর বাঁচতে পারে এমন মানুষ হয়ে, যাকে আবার গড়া হবে।"
+          }
+        ]
+      }
+    ]
+  },
   "34:8": {
     "sections": [
       {
