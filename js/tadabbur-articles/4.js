@@ -10271,6 +10271,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:133": {
+    "sections": [
+      {
+        "h": {
+          "en": "Twelve Words to the People",
+          "bn": "মানুষের উদ্দেশে বারোটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "In yasha' yudhhibkum ayyuha n-nas wa-ya'ti bi-akharin, wa-kana Allahu 'ala dhalika qadira: if He wills, He can take you away, O people, and bring others, and Allah is ever able to do that. The verse has twelve Arabic words. Just before it, 4:131 and 4:132 say three times that whatever is in the heavens and whatever is on the earth belongs to Allah; the article on 4:132 follows that repetition. Here the speech turns from what is owned to the people who live in the middle of it.",
+            "bn": "ইন ইয়াশা' ইউযহিবকুম আইয়ুহান নাসু ওয়া ইয়া'তি বিআখারীন, ওয়া কানাল্লাহু আলা যালিকা কাদীরা: হে মানুষ, তিনি চাইলে তোমাদের সরিয়ে নিয়ে অন্যদের আনতে পারেন, আর আল্লাহ তা করতে সদা সক্ষম। আয়াতটি বারোটি আরবি শব্দের। এর ঠিক আগে ৪:১৩১ ও ৪:১৩২ আয়াতে তিনবার বলা হয়েছে, আসমানে যা আছে আর যমীনে যা আছে সব আল্লাহর। সেই পুনরাবৃত্তির আলোচনা আছে ৪:১৩২ আয়াতের লেখায়। এখানে কথা ঘুরে যায় মানুষের দিকে, যারা আল্লাহর এই মালিকানার ভেতরেই বাস করে।"
+          },
+          {
+            "en": "The sentence moves in three steps. If He wills, He takes you away; He brings others; and He is able to do it. Al-Muyassar hardly adds to this: if Allah wills, He destroys you, O people, and brings another people, not you. The other commentators each stop at a different word. They ask what taking away means, which people are being spoken to, what the newcomers are like, and what the closing words say about His power. This article takes those questions in turn.",
+            "bn": "বাক্যটা এগোয় তিনটি ধাপে। তিনি চাইলে তোমাদের সরিয়ে নেন, অন্যদের নিয়ে আসেন, আর এ কাজে তিনি সক্ষম। মুয়াসসার এর সঙ্গে প্রায় কিছুই যোগ করে না: হে মানুষ, আল্লাহ চাইলে তোমাদের ধ্বংস করে দেন, আর তোমাদের বদলে অন্য এক জাতি নিয়ে আসেন। বাকি তাফসীরকারেরা একেকজন একেক শব্দে থামেন। সরিয়ে নেওয়া মানে কী? কোন মানুষদের বলা হচ্ছে? যারা আসবে তারা কেমন? আর শেষের কথাটা তাঁর ক্ষমতা নিয়ে কী জানায়? এ লেখা একে একে সেই প্রশ্নগুলো ধরেই চলবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Opening in Four Surahs",
+          "bn": "চার সূরায় একই শুরু"
+        },
+        "p": [
+          {
+            "en": "The words in yasha' yudhhibkum, if He wills He can take you away, stand in four places in the Qur'an: here, and in 6:133, 14:19 and 35:16. The endings differ. In 14:19 and 35:16 He brings a new creation. In 6:133 He gives succession after you to whatever He wills, just as He raised you from the descendants of another people. Here He brings others. And only here are the listeners addressed inside the sentence, ayyuha n-nas, O people, between the taking away and the bringing.",
+            "bn": "ইন ইয়াশা' ইউযহিবকুম, তিনি চাইলে তোমাদের সরিয়ে নিতে পারেন। কথাটা কুরআনে আছে চারটি জায়গায়: এখানে, আর ৬:১৩৩, ১৪:১৯ ও ৩৫:১৬ আয়াতে। তবে শেষটা একেক জায়গায় একেক রকম। ১৪:১৯ ও ৩৫:১৬ আয়াতে তিনি আনেন এক নতুন সৃষ্টি। ৬:১৩৩ আয়াতে তোমাদের পরে যাকে চান স্থলাভিষিক্ত করেন, যেমন তোমাদেরও তিনি গড়ে তুলেছেন অন্য এক জাতির বংশ থেকে। আর এখানে তিনি আনেন অন্যদের। শুধু এখানেই বাক্যের মাঝখানে শ্রোতাদের ডাক দেওয়া হয়েছে: আইয়ুহান নাস, হে মানুষ।"
+          },
+          {
+            "en": "What stands before the words is worth noticing. 6:133 opens by calling your Lord the Free of need, the Possessor of mercy. 35:15 has just told mankind that they are the ones in need of Allah, and He is the Free of need. And 4:131, two verses before ours, closes on the same name. In three of the four places the warning comes near a reminder that He lacks nothing. Setting the four side by side is this article's own observation; on this verse alone, as-Sa'di opens with that name, and at-Tabari says Allah has no need of them. The articles on 14:19 and 35:15 take up their own settings.",
+            "bn": "কথাটার আগে কী আছে, সেদিকেও নজর দেওয়া যায়। ৬:১৩৩ আয়াতের শুরুতেই আছে, তোমার রব অভাবমুক্ত, দয়ার মালিক। ৩৫:১৫ আয়াত একটু আগে মানুষকে জানিয়েছে, তোমরাই আল্লাহর মুখাপেক্ষী, আর তিনি অভাবমুক্ত। আমাদের আয়াতের দুই আয়াত আগে ৪:১৩১ আয়াতও শেষ হয় একই নামে। অর্থাৎ চারটি জায়গার তিনটিতেই এ সতর্কবাণীর কাছাকাছি মনে করিয়ে দেওয়া হয়েছে, তাঁর কোনো কিছুর অভাব নেই। চারটি আয়াত পাশাপাশি রেখে দেখা এ মিলটি এ লেখার নিজের। তবে শুধু এ আয়াতের ব্যাখ্যায় সা'দী শুরু করেন এই অভাবমুক্ত নামটি দিয়েই, আর তাবারী বলেন, আল্লাহ তাদের মুখাপেক্ষী নন। ১৪:১৯ ও ৩৫:১৫ আয়াতের নিজ নিজ প্রসঙ্গ তাদের লেখাতেই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Destroyed, or Taken by Death",
+          "bn": "ধ্বংস, নাকি মৃত্যু দিয়ে তুলে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Yudhhibkum: He takes you away. How? At-Tabari answers with two words, by destroying you and bringing you to an end, ihlak and ifna', and a little later he speaks of uprooting, isti'sal. Al-Baghawi has a single word, He destroys you, and al-Muyassar the same. The report at-Tabari gives from Qatada runs the same way: Allah is able to destroy whom He wills of His creation and to bring others after them. On this reading the verse speaks of a people brought to an end.",
+            "bn": "ইউযহিবকুম: তিনি তোমাদের সরিয়ে নেন। কীভাবে? তাবারী জবাব দেন দুটি শব্দে, ইহলাক আর ইফনা: তোমাদের ধ্বংস করে, নিশ্চিহ্ন করে। একটু পরে তিনি বলেন সমূলে উপড়ে ফেলার কথা, ইসতি'সাল। বাগাভীর জবাব এক শব্দে, তিনি তোমাদের ধ্বংস করেন। মুয়াসসারও তাই বলে। কাতাদার যে কথা তাবারী বর্ণনা করেন, তার সুরও এক: আল্লাহ তাঁর সৃষ্টির মধ্যে যাকে চান ধ্বংস করতে পারেন, তারপর তাদের পরে অন্যদের আনতে পারেন। এ পাঠে আয়াত বলছে একটা জাতির শেষ হয়ে যাওয়ার কথা।"
+          },
+          {
+            "en": "Al-Qurtubi explains it with a quieter word: bi-l-mawt, by death. The two glosses lie close together, yet they leave different pictures in the mind. Destruction suggests people swept off at once. Death is how every generation leaves, and it needs no storm. That contrast is drawn here, not by al-Qurtubi, who gives his gloss and moves on. Ibn Kathir does not specify the manner at all; he says only that Allah is able to take you away and put others in your place if you disobey Him. Both glosses are kept here, and neither is preferred.",
+            "bn": "কুরতুবী বোঝান আরও শান্ত একটা শব্দে: বিল মাওত, মৃত্যু দিয়ে। দুই ব্যাখ্যা কাছাকাছি, তবু মনে দুই রকম ছবি আঁকে। ধ্বংস বললে মনে হয়, একসঙ্গে সবাই ভেসে গেল। আর মৃত্যু তো প্রতিটি প্রজন্মেরই বিদায়ের পথ, তার জন্য কোনো ঝড় লাগে না। এ তুলনাটা এই লেখার, কুরতুবীর নয়। তিনি অর্থটুকু বলেই এগিয়ে যান। ইবন কাসীর ধরনটা নির্দিষ্টই করেন না। তিনি শুধু বলেন, তোমরা আল্লাহর নাফরমানি করলে তিনি তোমাদের সরিয়ে অন্যদের বসাতে সক্ষম। দুটি ব্যাখ্যাই এখানে রাখা হলো, কোনোটিকে এগিয়ে রাখা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom Does \"O People\" Reach?",
+          "bn": "\"হে মানুষ\" ডাকটা কাদের জন্য"
+        },
+        "p": [
+          {
+            "en": "The verse says O people and adds no label, and the commentators do not agree on whom it has in view. Al-Baghawi says the disbelievers. Al-Qurtubi first says the idolaters and the hypocrites. Then, with the words it is said, he records a second view: the verse is general, and it means that if you disbelieve, He takes you away and brings a creation more obedient to Allah than you. The condition in that second view, if you disbelieve, is the wording of 4:131, carried forward into this verse.",
+            "bn": "আয়াতে শুধু আছে 'হে মানুষ', সঙ্গে কোনো পরিচয় জুড়ে দেওয়া নেই। কাদের বোঝানো হয়েছে, এ নিয়ে তাফসীরকারেরা একমত নন। বাগাভী বলেন, কাফিরদের। কুরতুবী প্রথমে বলেন, মুশরিক ও মুনাফিকদের। তারপর 'বলা হয়েছে' কথাটি দিয়ে তিনি দ্বিতীয় একটি মত আনেন: আয়াতটি সবার জন্য। অর্থাৎ তোমরা কুফরি করলে তিনি তোমাদের সরিয়ে নেবেন, আর এমন সৃষ্টি আনবেন যারা আল্লাহর আরও বেশি অনুগত। দ্বিতীয় মতের এই শর্ত, 'তোমরা কুফরি করলে', আসলে ৪:১৩১ আয়াতেরই কথা, যা এ আয়াত পর্যন্ত টেনে আনা হয়েছে।"
+          },
+          {
+            "en": "Two others describe the listeners by what they do. As-Sa'di calls the verse a threat to people for staying in their disbelief and turning away from their Lord. Ibn Kathir's condition is wider still: if you disobey Him. The choice changes how the verse is heard. On the narrower readings, a believer overhears a warning meant for someone else. On the general reading, and with Ibn Kathir's condition, he is inside it. This article does not settle the matter; it only notes that the two ways of hearing the verse ask different things of a reader.",
+            "bn": "আরও দুজন শ্রোতাদের চেনান তাদের কাজ দিয়ে। সা'দী বলেন, মানুষ যে কুফরিতে অটল থাকে আর রবের দিক থেকে মুখ ফিরিয়ে রাখে, আয়াতটি তার জন্য হুমকি। ইবন কাসীরের শর্ত আরও চওড়া: যদি তোমরা তাঁর নাফরমানি করো। কোন মত ধরা হলো, তার উপর আয়াত শোনার ধরনও বদলে যায়। সংকীর্ণ পাঠে মুমিন যেন পাশ থেকে অন্যকে দেওয়া সতর্কবাণী শুনছেন। ব্যাপক পাঠে, আর ইবন কাসীরের শর্তে, তিনি নিজেই এর ভেতরে। এ লেখা বিষয়টির মীমাংসা করে না। শুধু এটুকু খেয়াল করিয়ে দেয় যে দুইভাবে শুনলে আয়াত পাঠকের কাছে দুই রকম জিনিস চায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Armour Case, Remembered Here",
+          "bn": "বর্ম চুরির ঘটনার রেশ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the verse inside a longer story. With these verses, he says, Allah rebuked those who betrayed their trust over the coat of armour, the people meant in 4:105, do not be an advocate for the treacherous. The case itself is told in the articles on 4:105 to 4:107 and on 4:110, and is not retold here. What at-Tabari adds at this point is a second audience. Allah was also warning the Companions of Muhammad ﷺ not to become like them, and not to do what one of those men did when he left and joined the idolaters.",
+            "bn": "তাবারী আয়াতটি পড়েন লম্বা একটা ঘটনার ভেতরে রেখে। তাঁর কথায়, এসব আয়াতে আল্লাহ তাদের তিরস্কার করেছেন যারা বর্মের ব্যাপারে খিয়ানত করেছিল। ৪:১০৫ আয়াতে, খিয়ানতকারীদের পক্ষে তর্ক কোরো না, এ কথায় তাদেরই বোঝানো হয়েছে। ঘটনাটা বলা আছে ৪:১০৫ থেকে ৪:১০৭ আয়াতের লেখায় আর ৪:১১০ আয়াতের লেখায়, তাই এখানে আর বলা হলো না। এ জায়গায় তাবারী যোগ করেন দ্বিতীয় এক শ্রোতার কথা। আল্লাহ মুহাম্মাদ ﷺ-এর সাহাবীদেরও সাবধান করছিলেন, তাঁরা যেন ওদের মতো না হন। ওদের একজন দল ছেড়ে মুশরিকদের সঙ্গে গিয়ে মিশেছিল, তাঁরা যেন তেমন কাজ না করেন।"
+          },
+          {
+            "en": "It is a warning given in advance. At-Tabari does not say the Companions did any such thing. He gives the reason too: whoever acts as that man acted harms no one but himself, because he, with everything in the heavens and the earth, needs Allah, and Allah has no need of them. Only then comes the threat, and with it the purpose of the exchange. Others would be brought to help and support His Prophet ﷺ in his religion. So on this reading the religion does not lose its helpers when someone walks away. He loses the honour of being one of them.",
+            "bn": "সাবধানবাণীটা আগাম। সাহাবীরা এমন কিছু করেছিলেন, তাবারী তা বলেন না। কারণটাও তিনি জানান: ওই লোকের মতো কাজ যে করে, সে নিজের ছাড়া আর কারও ক্ষতি করে না। কারণ আসমান ও যমীনের সবকিছুর সঙ্গে সেও আল্লাহর মুখাপেক্ষী, আর আল্লাহ তাদের কারও মুখাপেক্ষী নন। এরপরই আসে হুমকি, সঙ্গে বদলে দেওয়ার উদ্দেশ্যও। অন্যদের আনা হবে তাঁর নবী ﷺ-কে তাঁর দ্বীনের কাজে সাহায্য ও সমর্থন দিতে। এ পাঠে তাই কেউ সরে গেলে দ্বীন তার সাহায্যকারী হারায় না। সাহায্যকারীদের একজন হওয়ার সম্মানটা হারায় সে নিজে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Others, Described but Unnamed",
+          "bn": "অন্যরা, যাদের নাম বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "Bi-akharin, others: the verse says nothing more about them. Al-Muyassar keeps to that, another people, not you. At-Tabari describes them by their task, helping the Prophet ﷺ. Al-Baghawi says better than you and more obedient, and as-Sa'di says more obedient to Allah than you and better than you. Ibn Kathir lets 47:38 speak for them: then they will not be like you. Not one of these glosses mentions a land, a language or a line of descent. What marks the newcomers is what they do with Allah's command.",
+            "bn": "বিআখারীন, অন্যদের: তাদের সম্পর্কে আয়াত আর কিছু বলে না। মুয়াসসারও সেখানেই থাকে: তোমরা নও, অন্য এক জাতি। তাবারী তাদের চেনান কাজ দিয়ে, নবী ﷺ-কে সাহায্য করা। বাগাভী বলেন, তোমাদের চেয়ে উত্তম ও বেশি অনুগত। সা'দী বলেন, আল্লাহর প্রতি তোমাদের চেয়ে বেশি অনুগত, তোমাদের চেয়ে উত্তম। ইবন কাসীর তাদের কথা বলতে দেন ৪৭:৩৮ আয়াতকে: তারপর তারা তোমাদের মতো হবে না। এসব ব্যাখ্যার একটিতেও কোনো দেশ, ভাষা বা বংশের কথা নেই। নতুনদের চেনা যায় আল্লাহর হুকুমের সঙ্গে তাদের আচরণ দিয়ে।"
+          },
+          {
+            "en": "One report goes further and connects the verse with the people of Salman al-Farisi (RA). At-Tabari relays it through a chain that opens with I was told from, without naming who told him, and al-Qurtubi mentions it with no chain. Neither gives it a grading, so it is only mentioned here and nothing is built on it. The article on 47:38 sets out the similar reports and what was said about their chains. Beyond that report, no commentator consulted here attaches a hadith to this verse, and so none is quoted.",
+            "bn": "একটি বর্ণনা আরও এগিয়ে আয়াতটিকে সালমান ফারসী (রাঃ)-এর জাতির সঙ্গে যুক্ত করে। তাবারী সেটি আনেন এমন এক সনদে, যার শুরুতে আছে 'আমাকে বলা হয়েছে', কে বলেছেন তার নাম নেই। কুরতুবী আনেন কোনো সনদ ছাড়াই। দুজনের কেউই এর মান জানাননি। তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না। কাছাকাছি বর্ণনাগুলো আর সেগুলোর সনদ নিয়ে কী বলা হয়েছে, তা আছে ৪৭:৩৮ আয়াতের লেখায়। এ বর্ণনাটি বাদে এখানে দেখা কোনো তাফসীরকার আয়াতটির সঙ্গে কোনো হাদীস জুড়ে দেননি, তাই কোনো হাদীস উদ্ধৃতও করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Whoever Holds a Charge",
+          "bn": "যার হাতেই কোনো দায়িত্ব আছে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then does something the others do not. He turns the verse towards people in positions. In it, he writes, is takhwif wa tanbih, a frightening and a rousing, for everyone who has a charge over others, a command or a leadership, and does not deal justly with those under him; and for one who is a scholar and does not act on his knowledge or give people sincere counsel. The warning is that Allah may take him away and bring someone else.",
+            "bn": "এরপর কুরতুবী এমন একটা কাজ করেন, যা অন্যরা করেননি। তিনি আয়াতটিকে ঘুরিয়ে দেন পদে থাকা মানুষের দিকে। তিনি লেখেন, এতে আছে তাখউইফ ওয়া তানবীহ, ভয় দেখানো আর জাগিয়ে তোলা। কাদের জন্য? অন্যের দায়িত্ব, শাসন বা নেতৃত্ব যার হাতে আছে, অথচ অধীনদের সঙ্গে যে ইনসাফ করে না, তাদের প্রত্যেকের জন্য। আর সেই আলেমের জন্য, যে নিজের ইলম অনুযায়ী আমল করে না, মানুষকে আন্তরিক উপদেশও দেয় না। সাবধানবাণীটা হলো, আল্লাহ তাকে সরিয়ে দিয়ে অন্য কাউকে নিয়ে আসতে পারেন।"
+          },
+          {
+            "en": "Look at which failings he chose. For the one in charge it is a single thing, injustice towards the people in his care. For the scholar it is two: knowledge that never reaches his own conduct, and counsel that never reaches anyone else. He does not mention weak results, or being disliked. In each case something was placed in a person's hands for the good of others, and it stopped there. Authority was meant to arrive as fairness, and knowledge as practice and honest advice. That way of putting it is this article's; the list of failings is his.",
+            "bn": "কোন কোন ত্রুটি তিনি বেছে নিয়েছেন, সেটা খেয়াল করুন। দায়িত্বে থাকা মানুষের বেলায় একটাই: অধীনদের উপর বেইনসাফি। আলেমের বেলায় দুটি: যে ইলম তার নিজের আমল পর্যন্ত পৌঁছায় না, আর যে উপদেশ অন্য কারও কাছে পৌঁছায় না। কাজের ফল দুর্বল হওয়া বা মানুষের অপছন্দের পাত্র হওয়ার কথা তিনি তোলেননি। প্রতিটি ক্ষেত্রে অন্যের ভালোর জন্য একজনের হাতে কিছু দেওয়া হয়েছিল, আর তা তার হাতেই আটকে গেছে। ক্ষমতার পৌঁছানোর কথা ছিল ইনসাফ হয়ে, ইলমের পৌঁছানোর কথা ছিল আমল আর খাঁটি পরামর্শ হয়ে। কথাটা এভাবে সাজানো এ লেখার, তবে ত্রুটির তালিকা তাঁর।"
+          },
+          {
+            "en": "The surah itself soon speaks to the same place. Two verses later, 4:135 tells the believers to stand firm in justice, even against themselves, their parents and their relatives. Al-Qurtubi does not draw that line here, but a reader going on through the passage will meet it. Nor does the point need a throne. A parent with several children, a manager with a small team, a teacher marking papers and an elder whose word settles a quarrel all have people under them. Carrying his warning into homes and shops is again this article's step.",
+            "bn": "একটু পরে সূরা নিজেই এ প্রসঙ্গে কথা বলে। দুই আয়াত পরে ৪:১৩৫ আয়াত মুমিনদের বলে ন্যায়ের উপর অটল থাকতে, নিজের, বাবা-মায়ের বা আত্মীয়দের বিরুদ্ধে গেলেও। কুরতুবী এখানে সেই যোগসূত্র টানেননি, তবে পাঠক পড়তে পড়তে সেখানে পৌঁছে যাবেন। আর এর জন্য সিংহাসন লাগে না। কয়েকটি সন্তানের বাবা বা মা, ছোট একটা দলের ম্যানেজার, খাতা দেখছেন এমন শিক্ষক, যাঁর কথায় ঝগড়া মেটে এমন মুরব্বি, সবার অধীনেই কেউ না কেউ আছে। কুরতুবীর সাবধানবাণী ঘর আর দোকান পর্যন্ত নিয়ে আসাটাও এ লেখারই কাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Able, Without a Beginning",
+          "bn": "যে ক্ষমতার শুরু নেই"
+        },
+        "p": [
+          {
+            "en": "The verse closes on power: wa-kana Allahu 'ala dhalika qadira. At-Tabari explains qadir as One who possesses power over that, and that is destroying you and putting others in your place. As-Sa'di speaks of complete power and of a will that is carried out. Ibn Kathir sets 14:19 and 14:20 beside the verse and explains the last words there: it is not something that can hold out against Him. Al-Qurtubi pauses at kana, a past form. In Allah's attributes, he says, past and future have one meaning, and the past is used so that nobody imagines something new arising in Him.",
+            "bn": "আয়াত শেষ হয় ক্ষমতার কথায়: ওয়া কানাল্লাহু আলা যালিকা কাদীরা। তাবারী কাদীরের অর্থ করেন, যিনি ওই কাজের ক্ষমতা রাখেন। আর ওই কাজ মানে তোমাদের ধ্বংস করা, তোমাদের জায়গায় অন্যদের আনা। সা'দী বলেন পূর্ণ ক্ষমতা আর এমন ইচ্ছার কথা, যা কার্যকর হয়েই থাকে। ইবন কাসীর পাশে রাখেন ১৪:১৯ ও ১৪:২০ আয়াত, আর সেখানকার শেষ কথাটা বুঝিয়ে দেন: এটা এমন কিছু নয় যা তাঁকে ঠেকাতে পারে। কুরতুবী থামেন অতীতকালের শব্দ কানা-তে। তিনি বলেন, আল্লাহর গুণাবলির বেলায় অতীত আর ভবিষ্যতের অর্থ একই। অতীতকাল আনা হয়েছে, যাতে কেউ না ভাবে তাঁর মধ্যে নতুন কিছু দেখা দেয়।"
+          },
+          {
+            "en": "Ibn Kathir also passes on a sentence from one of the early Muslims, whom he does not name: ma ahwana al-'ibad 'ala Allah idha ada'u amrahu, how slight the servants are to Allah when they let His command go to waste! The weight of it sits in the word when. The saying does not call people worthless in themselves; it speaks of what they become once the command is dropped. As-Sa'di says something close to it on 54:20, and the article on 54:22 gives his words. Beside this verse, the saying explains why the exchange would cost Him nothing.",
+            "bn": "ইবন কাসীর সালাফের একজনের একটি কথাও তুলে দেন, নাম না বলে: মা আহওয়ানাল ইবাদা আলাল্লাহি ইযা আদাউ আমরাহু। বান্দারা যখন আল্লাহর হুকুম নষ্ট করে, তখন তাঁর কাছে তারা কতই না তুচ্ছ! কথাটার ভার 'যখন' শব্দে। মানুষ এমনিতেই মূল্যহীন, এ কথা এখানে বলা হচ্ছে না। বলা হচ্ছে, হুকুম ছেড়ে দিলে সে কী হয়ে যায়। ৫৪:২০ আয়াতে সা'দীও কাছাকাছি একটা কথা বলেন, সেটি আছে ৫৪:২২ আয়াতের লেখায়। এ আয়াতের পাশে রাখলে কথাটা বুঝিয়ে দেয়, মানুষ বদলে দিলে আল্লাহর কিছুই কমে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Between Those Before and After",
+          "bn": "আগের আর পরের মানুষের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "One thing must be said plainly. The verse describes what Allah is able to do if He wills, and warns the people it addresses. It licenses nothing against any living person or community. Nobody may use it to announce that a nation, a race, a family or a group has been set aside or soon will be, to present his own side as the better others, or to wish for anyone's ruin. The willing in this verse belongs to Allah alone, and He names no one in it.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আল্লাহ চাইলে কী করতে পারেন, আয়াত তা জানায়, আর যাদের ডাকা হয়েছে তাদের সাবধান করে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। এ আয়াত দেখিয়ে কেউ ঘোষণা করতে পারে না যে অমুক দেশ, জাতি, পরিবার বা দলকে সরিয়ে দেওয়া হয়েছে বা শিগগির হবে। নিজের পক্ষকে 'উত্তম অন্যরা' বলে দাবি করা যায় না, কারও ধ্বংস কামনাও করা যায় না। এ আয়াতে ইচ্ছাটা কেবল আল্লাহর, আর তিনি এখানে কারও নাম নেননি।"
+          },
+          {
+            "en": "What is left is the reader's own place. 6:133 reminded its listeners that they too came from the line of an earlier people. Someone sat at this desk before me, led this family, taught this class, and someone will do it afterwards. Between the two there is a stretch of time that is mine to answer for. Al-Qurtubi's warning gives it three plain questions. Am I fair to those under me? Do I do what I know? Have I kept back advice that someone needed? A person who asks them often may hold his place more lightly, and serve in it better.",
+            "bn": "বাকি থাকে নিজের জায়গাটা। ৬:১৩৩ আয়াত শ্রোতাদের মনে করিয়ে দিয়েছিল, তারাও এসেছে আগের এক জাতির বংশ থেকে। এই চেয়ারে আমার আগে কেউ বসেছেন, এই পরিবার কেউ সামলেছেন, এই ক্লাসে কেউ পড়িয়েছেন। আমার পরেও কেউ করবেন। এ দুইয়ের মাঝখানের সময়টুকুর জবাব আমাকেই দিতে হবে। কুরতুবীর সাবধানবাণী থেকে এ সময়ের জন্য তিনটি সোজা প্রশ্ন পাওয়া যায়। আমার অধীনদের সঙ্গে কি ইনসাফ করছি? যা জানি, তা কি করি? কারও দরকারি কোনো পরামর্শ কি চেপে রেখেছি? যে মানুষ বারবার এ প্রশ্নগুলো করে, সে হয়তো নিজের জায়গা কম আঁকড়ে ধরবে, আর সেখানে থেকে কাজও করবে আরও ভালো।"
+          }
+        ]
+      }
+    ]
+  },
   "4:134": {
     "sections": [
       {

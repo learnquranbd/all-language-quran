@@ -60113,6 +60113,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Set out for Allah with a true intention while you are able: He makes room for those who leave for Him, and never loses the reward of a road you could not finish.",
     "lessonBn": "সামর্থ্য থাকতে খাঁটি নিয়তে আল্লাহর দিকে বেরিয়ে পড়ুন। তাঁর জন্য যে ছাড়ে, তিনি তার জন্য জায়গা করে দেন, আর যে পথ শেষ করা গেল না, তার প্রতিদানও তিনি হারাতে দেন না।"
+  },
+  "4:133": {
+    "reflectionEn": "A place can start to feel like mine by right: the desk, the role, the seat at the head of the table, even the years ahead. This short verse loosens that grip. If Allah wills, He takes people away and brings others, and He has always been able to do so. He is never short of servants. Yet I have been given this place for now, and there are people in it who depend on how I use it. The verse names nobody, so I cannot aim it at anyone else. It asks me quieter things: am I fair to those in my care, do I live by what I already know, and would I hold this place differently if I remembered that it was lent?",
+    "reflectionBn": "একটা জায়গা ধীরে ধীরে নিজের পাওনা বলে মনে হতে থাকে। অফিসের চেয়ারটা, দায়িত্বটা, ঘরের কর্তার আসনটা, এমনকি সামনের বছরগুলোও। ছোট্ট এই আয়াত সেই মুঠো আলগা করে দেয়। আল্লাহ চাইলে মানুষকে সরিয়ে নেন, অন্যদের নিয়ে আসেন, আর এ ক্ষমতা তাঁর সবসময়ই আছে। তাঁর বান্দার কোনো অভাব নেই। তবু আপাতত জায়গাটা আমাকেই দেওয়া হয়েছে, আর আমি একে কীভাবে কাজে লাগাই তার উপর কিছু মানুষ নির্ভর করে আছে। আয়াতে কারও নাম নেই, তাই এটা অন্য কারও দিকে তাক করার সুযোগও নেই। আয়াত বরং নিচু গলায় আমাকেই কিছু কথা জিজ্ঞেস করে। যারা আমার দায়িত্বে, তাদের সঙ্গে আমি কি ইনসাফ করছি? যা জানি, তা কি মেনে চলছি? জায়গাটা যে ধার দেওয়া, এ কথা মনে থাকলে কি আমি একে অন্যভাবে আগলে রাখতাম?",
+    "pointsEn": [
+      "Which place in my life do I treat as if nobody else could ever fill it?",
+      "Who is under my care at home or at work, and would they say that I am fair to them?",
+      "What do I already know to be right that I have not yet begun to do?",
+      "Is there honest advice I owe someone and have been keeping to myself?",
+      "If someone else took over my duties tomorrow, what would I wish I had done with them today?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন জায়গাটাকে আমি এমনভাবে আঁকড়ে আছি, যেন আমি ছাড়া আর কেউ তা কখনো পূরণ করতে পারবে না?",
+      "ঘরে বা কাজে কারা আমার দায়িত্বে আছে? তারা কি বলবে যে আমি তাদের সঙ্গে ইনসাফ করি?",
+      "কোন কাজটা ঠিক বলে আমি আগে থেকেই জানি, অথচ এখনো শুরু করিনি?",
+      "কাউকে কি আমার এমন কোনো খাঁটি পরামর্শ দেওয়ার কথা, যা আমি নিজের ভেতরে চেপে রেখেছি?",
+      "কাল যদি আমার দায়িত্ব অন্য কারও হাতে চলে যায়, তাহলে আজ সেই দায়িত্ব নিয়ে কী করে রাখলে আফসোস থাকত না?"
+    ],
+    "lessonEn": "Your place is lent, not owned: be fair to those in your care and live by what you know, for Allah can always bring someone else.",
+    "lessonBn": "আপনার জায়গাটা ধার দেওয়া, নিজের মালিকানা নয়। যারা আপনার দায়িত্বে, তাদের সঙ্গে ইনসাফ করুন আর যা জানেন তা মেনে চলুন। আল্লাহ যেকোনো সময় অন্য কাউকে নিয়ে আসতে পারেন।"
   }
 };
 
