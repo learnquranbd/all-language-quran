@@ -9515,6 +9515,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:121": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Deeds Added to the Count",
+          "bn": "হিসাবে যোগ হলো আরও দুটি কাজ"
+        },
+        "p": [
+          {
+            "en": "Wa la yunfiquna nafaqatan saghiratan wa la kabiratan: nor do they spend anything, small or large. The sentence is not a new beginning. 9:120 had explained why the people of Madinah and the bedouins around them should not have stayed behind the Messenger ﷺ, and it did so by counting what the marchers meet: thirst, weariness, hunger, ground trodden, a gain from an enemy. At-Tabari reads this verse as the same count going on, under the same words, that is because. The article on 9:120 stays with those hardships. Here two more things join them: money spent and valleys crossed.",
+            "bn": "ওয়ালা ইউনফিকূনা নাফাকাতান সাগীরাতান ওয়ালা কাবীরাহ: আর তারা ছোট বা বড় কোনো খরচই করে না। বাক্যটা নতুন করে শুরু হয়নি। মদীনার লোক আর আশপাশের বেদুইনদের কেন রাসূল ﷺ-কে ছেড়ে পেছনে থাকা মানায়নি, ৯:১২০ তা বুঝিয়েছিল অভিযাত্রীদের সামনে যা যা আসে সেগুলো গুনে: পিপাসা, ক্লান্তি, ক্ষুধা, মাটিতে ফেলা পা, শত্রুর কাছ থেকে কোনো অর্জন। তাবারীর পাঠে এ আয়াত সেই গণনারই বাকি অংশ, 'এটা এ কারণে যে' কথাটার অধীনেই। ওই কষ্টগুলোর কথা আছে ৯:১২০ আয়াতের আলোচনায়। এখানে তার সঙ্গে যোগ হলো আরও দুটি জিনিস: খরচ করা অর্থ আর পার হওয়া উপত্যকা।"
+          },
+          {
+            "en": "The setting is one expedition, Tabuk. Ma'arif al-Qur'an, which comments on 9:120 and 9:121 together, says the two verses admonish those who missed it for no valid reason, and then describe the merit of those who took part and the great reward for everything they did there. So the promise arrives inside a reproach: while others stayed at home in comfort, even a small expense and an ordinary valley were being written down for those who went.",
+            "bn": "প্রেক্ষাপট একটিমাত্র অভিযান, তাবুক। মাআরিফুল কুরআন ৯:১২০ ও ৯:১২১ আয়াতের ব্যাখ্যা একসঙ্গে করে। সেখানে বলা হয়েছে, দুই আয়াতে প্রথমে তিরস্কার করা হয়েছে তাদের, যারা সঙ্গত কারণ ছাড়াই যায়নি। তারপর এসেছে অংশগ্রহণকারীদের মর্যাদা আর সেখানে করা প্রতিটি কাজের বড় প্রতিদানের কথা। অর্থাৎ প্রতিশ্রুতিটা এসেছে তিরস্কারের ভেতর দিয়ে। কেউ কেউ যখন আরামে ঘরে বসে, তখন যারা গিয়েছিল তাদের সামান্য খরচ আর সাধারণ একটা উপত্যকাও লেখা হচ্ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word Left Out Here",
+          "bn": "যে শব্দটি এখানে নেই"
+        },
+        "p": [
+          {
+            "en": "Put the two endings side by side. 9:120 says illa kutiba lahum bihi 'amalun salih, but that a righteous deed is written for them by it. 9:121 says only illa kutiba lahum, but that it is written for them. Ibn Kathir notices that bihi, by it, is missing here, and he gives the reason: these are acts that come from the people themselves. The abridged English of his commentary says the same in its own way, calling them actions that they take and that are under their control. Thirst comes upon a traveller. Spending and crossing are things he does.",
+            "bn": "দুই আয়াতের শেষটুকু পাশাপাশি রাখুন। ৯:১২০ বলে, ইল্লা কুতিবা লাহুম বিহী আমালুন সালিহ: এর বিনিময়ে তাদের জন্য একটি নেক আমল লেখা হয়। ৯:১২১ বলে শুধু ইল্লা কুতিবা লাহুম: তা তাদের জন্য লেখা হয়। ইবন কাসীর লক্ষ করেন, 'বিহী' অর্থাৎ 'এর বিনিময়ে' কথাটা এখানে নেই। কারণও তিনি বলে দেন: এগুলো এমন কাজ, যা মানুষের নিজের কাছ থেকেই আসে। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি রূপেও একই কথা: এসব কাজ তারা নিজেরা করে, এগুলো তাদের আয়ত্তে। পিপাসা পথিকের উপর এসে পড়ে। খরচ করা আর উপত্যকা পার হওয়া সে নিজে করে।"
+          },
+          {
+            "en": "The change is small. What 9:120 lists, Ibn Kathir says there, was not within their power but grew out of their actions, and Allah wrote it as righteous deeds. Here nothing has to be made into a deed, because it is a deed already; it goes in as it stands. Ibn Kathir ties the end of the verse to this very point: since the acts are their own, it says that Allah may reward them for the best of what they used to do. Between them the two verses cover the whole of an honest effort, what a person decides on and what happens to him because he decided.",
+            "bn": "পার্থক্যটা ছোট। ৯:১২০ আয়াতে যা যা গোনা হয়েছে, ইবন কাসীর সেখানে বলেন, তা তাদের সাধ্যের ভেতরে ছিল না, তাদের কাজ থেকেই জন্ম নিয়েছিল। আল্লাহ সেগুলো নেক আমল হিসেবে লিখেছেন। এখানে কোনো কিছুকে আমল বানাতে হয় না, কাজটা আগে থেকেই আমল। যেমন আছে তেমনই লেখা হয়। ইবন কাসীর আয়াতের শেষ অংশকে এই কথার সঙ্গেই জুড়ে দেন: কাজগুলো তাদের নিজেদের, তাই বলা হয়েছে, আল্লাহ যেন তারা যা করত তার সেরাটার প্রতিদান তাদের দেন। দুই আয়াত মিলে আন্তরিক চেষ্টার পুরোটাই ধরা পড়ে, মানুষ যেটুকু নিজে ঠিক করে আর ঠিক করেছিল বলে যেটুকু তার উপর এসে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Down to a Whip's Strap",
+          "bn": "চাবুকের ফিতা পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "How small is small? Ibn Kathir explains the pair simply as a little or a lot. Al-Baghawi reaches for an object: even the strap of a whip. Nobody drawing up the costs of an army would list it. The verse names the small amount before the large one and sets both under a single verb, kutiba, it is written. One comparison is this article's own: the same pair, in the same order, stands in 18:49, where the guilty cry out at a book that leaves out nothing small or great. What frightens them there is a comfort here. The record that misses no wrong misses no whip strap either.",
+            "bn": "ছোট মানে কতটা ছোট? ইবন কাসীর জোড়াটার সরল অর্থ করেন: কম বা বেশি। বাগাভী হাতে তুলে দেন একটা জিনিস: চাবুকের ফিতা হলেও। কোনো বাহিনীর খরচের তালিকায় কেউ এটা লিখবে না। আয়াত বড় খরচের আগে ছোটটার নাম নেয়, আর দুটোকেই রাখে এক ক্রিয়ার নিচে: কুতিবা, লেখা হয়। একটি তুলনা এই লেখার নিজের: একই জোড়া, একই ক্রমে, আছে ১৮:৪৯ আয়াতে। সেখানে অপরাধীরা চিৎকার করে ওঠে এমন এক কিতাব দেখে, যা ছোট-বড় কিছুই বাদ দেয় না। সেখানে যা ভয়ের, এখানে তা-ই সান্ত্বনা। যে আমলনামায় কোনো অন্যায় বাদ পড়ে না, তাতে চাবুকের ফিতাটাও বাদ পড়ে না।"
+          },
+          {
+            "en": "Al-Baghawi then places two reports beside the verse, and both are about how such giving grows. One comes from Khuraym ibn Fatik (RA): what is spent in the way of Allah is written 700 times over. Its wording and at-Tirmidhi's grading are given in the article on 6:160. The other is in Muslim's Sahih (1892), from Abu Mas'ud al-Ansari (RA): a man led in a single haltered she-camel, gave her for the way of Allah, and was promised 700 like her on the Day of Resurrection. That one is quoted under 2:261. He had brought one animal, not a herd.",
+            "bn": "এরপর বাগাভী আয়াতের পাশে দুটি বর্ণনা রাখেন। দুটিরই বিষয়, এমন দান কতটা বাড়ে। একটি খুরাইম ইবন ফাতিক (রাঃ) থেকে: আল্লাহর পথে যা খরচ করা হয়, তা ৭০০ গুণ করে লেখা হয়। এর ভাষ্য আর তিরমিযীর দেওয়া মান আছে ৬:১৬০ আয়াতের আলোচনায়। অন্যটি আছে মুসলিমের সহীহ গ্রন্থে (১৮৯২), আবু মাসঊদ আনসারী (রাঃ) থেকে: এক লোক লাগাম পরানো একটি উটনী নিয়ে এসে আল্লাহর পথে দিয়ে দিলেন, আর কিয়ামতের দিন তার মতো ৭০০ উটনীর প্রতিশ্রুতি পেলেন। সেটি উদ্ধৃত আছে ২:২৬১ আয়াতের আলোচনায়। তিনি এনেছিলেন একটি পশু, পুরো পাল নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Valley Going and Returning",
+          "bn": "যাওয়ার উপত্যকা, ফেরার উপত্যকা"
+        },
+        "p": [
+          {
+            "en": "Wa la yaqta'una wadiyan: nor do they cross a valley. In which direction? Ibn Kathir says in the march towards the enemy, and as-Sa'di says in their going to their enemy. At-Tabari and the Muyassar describe it by the company they kept: with the Messenger of Allah ﷺ on his campaign. Of the commentaries read here, only al-Baghawi names both halves of the road. They pass no valley on their journey, he says, going or returning. On his reading the way home is not empty time after the real work is over. The tired walk back is counted on the same terms as the eager walk out.",
+            "bn": "ওয়ালা ইয়াকতাঊনা ওয়াদিয়ান: আর তারা কোনো উপত্যকা পার হয় না। কোন দিকে যেতে? ইবন কাসীর বলেন, শত্রুর দিকে চলার পথে। সা'দীও বলেন, শত্রুর দিকে তাদের যাওয়ার সময়। তাবারী আর মুয়াসসার কথাটা বলেন সঙ্গ দিয়ে: আল্লাহর রাসূল ﷺ-এর সঙ্গে, তাঁর অভিযানে। এখানে পড়া তাফসীরগুলোর মধ্যে পথের দুই অর্ধেকের কথাই বলেন কেবল বাগাভী। সফরে তারা কোনো উপত্যকাই পার হয় না, যেতে হোক বা ফিরতে। তাঁর পাঠে আসল কাজ শেষ হওয়ার পর ঘরে ফেরার পথটা ফাঁকা সময় নয়। উৎসাহে ভরা যাওয়া যে শর্তে গোনা হয়, ক্লান্ত পায়ে ফেরাও গোনা হয় সেই শর্তেই।"
+          },
+          {
+            "en": "And what exactly is written? Al-Baghawi answers: their tracks and their steps. His word for tracks, athar, is also the word of 36:12, where Allah says that He writes what people sent ahead and the traces they left; setting the two side by side is this article's own step. Qatada's comment, carried by both at-Tabari and Ibn Kathir, turns the distance itself into a measure: no people went further from their families in the way of Allah without coming nearer to Allah. Seen from the house, each valley took them away. Qatada describes it from the other side.",
+            "bn": "ঠিক কী লেখা হয়? বাগাভীর উত্তর: তাদের পায়ের চিহ্ন আর তাদের পদক্ষেপ। চিহ্নের জন্য তাঁর শব্দ 'আসার'। ৩৬:১২ আয়াতেও এই শব্দ, যেখানে আল্লাহ বলেন, মানুষ যা আগে পাঠিয়েছে আর যে চিহ্ন রেখে গেছে, তিনি তা লিখে রাখেন। দুটিকে পাশাপাশি রাখা এই লেখার নিজের কাজ। কাতাদার একটি কথা তাবারী ও ইবন কাসীর দুজনেই এনেছেন, আর তাতে দূরত্বটাই হয়ে ওঠে মাপকাঠি: আল্লাহর পথে কোনো দল পরিবার থেকে যত দূরে গেছে, ততই আল্লাহর কাছে এসেছে। ঘরের দিক থেকে দেখলে প্রতিটি উপত্যকা তাদের দূরে নিয়ে যাচ্ছিল। কাতাদা কথাটা বলেন অন্য পাশ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Share of 'Uthman",
+          "bn": "উসমান (রাঃ)-এর ভাগ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gives the verse a face. The Commander of the Faithful 'Uthman ibn 'Affan (RA), he writes, had from this noble verse an abundant portion and a great share, because in this campaign he spent splendid sums and ample wealth. He supports it with two reports through 'Abd Allah, the son of Imam Ahmad: one from 'Abd ar-Rahman ibn Khabbab (RA) about camels pledged with their gear, one from 'Abd ar-Rahman ibn Samura (RA) about gold coins brought for the army. At-Tirmidhi records versions of both, calling the first gharib (3700) and the second hasan gharib (3701), so they are named here by topic and not quoted.",
+            "bn": "ইবন কাসীর আয়াতটিকে একজন মানুষের মধ্যে দেখিয়ে দেন। তিনি লেখেন, আমীরুল মুমিনীন উসমান ইবন আফফান (রাঃ) এই মহান আয়াত থেকে প্রচুর অংশ আর বিরাট ভাগ পেয়েছিলেন, কারণ এই অভিযানে তিনি বিপুল অর্থ আর অঢেল সম্পদ খরচ করেছিলেন। এর পক্ষে তিনি ইমাম আহমাদের ছেলে আবদুল্লাহর সূত্রে দুটি বর্ণনা আনেন। একটি আবদুর রহমান ইবন খাব্বাব (রাঃ) থেকে, সরঞ্জামসহ উট দেওয়ার অঙ্গীকার নিয়ে। অন্যটি আবদুর রহমান ইবন সামুরা (রাঃ) থেকে, বাহিনীর জন্য আনা স্বর্ণমুদ্রা নিয়ে। তিরমিযীও দুটির কাছাকাছি বর্ণনা এনেছেন। প্রথমটিকে তিনি বলেছেন গরীব (৩৭০০), দ্বিতীয়টিকে হাসান গরীব (৩৭০১)। তাই এখানে শুধু বিষয়টুকু বলা হলো, ভাষ্য উদ্ধৃত করা হলো না।"
+          },
+          {
+            "en": "Set that beside al-Baghawi's example and the width of the verse appears. One commentator thinks of the strap of a whip, the other of a man who helped fit out an army, and both are explaining the same word, nafaqa, spending. The verse does not weigh the two givers against each other. It says of the small gift and of the large one that it is written. That honours 'Uthman (RA) for what he gave, and it leaves the man with very little no reason to stay out of the count.",
+            "bn": "এর পাশে বাগাভীর উদাহরণটা রাখলে আয়াতের বিস্তার চোখে পড়ে। একজন তাফসীরকারের মনে আসে চাবুকের ফিতা, আরেকজনের মনে আসেন এমন এক মানুষ, যিনি একটা বাহিনী সাজাতে সাহায্য করেছিলেন। অথচ দুজনেই ব্যাখ্যা করছেন একই শব্দ: নাফাকা, খরচ। আয়াত দুই দাতাকে পাল্লায় তুলে মাপে না। ছোট দান আর বড় দান, দুটোর বেলাতেই বলে, তা লেখা হয়। এতে উসমান (রাঃ) তাঁর দানের সম্মান পান, আবার যার হাতে সামান্যই আছে তারও হিসাবের বাইরে থাকার অজুহাত থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sharing in Another Man's March",
+          "bn": "অন্যের সফরে নিজের অংশ"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi closes his comment with a hadith whose chain runs through al-Bukhari, who records it in his Sahih (2843). Zayd ibn Khalid (RA) narrated that the Messenger of Allah ﷺ said, \"Whoever equips a fighter in the way of Allah has fought, and whoever takes the place of a fighter in the way of Allah with good has fought\" (our translation). The published English explains the second half as looking after the fighter's dependents properly. The hadith is not reported as the occasion of this verse; al-Baghawi sets it here because it belongs to the same subject.",
+            "bn": "বাগাভী তাঁর আলোচনা শেষ করেন একটি হাদীস দিয়ে, যার সনদ বুখারীর মধ্য দিয়ে গেছে। বুখারী তাঁর সহীহ গ্রন্থে এটি এনেছেন (২৮৪৩)। যায়দ ইবন খালিদ (রাঃ) বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: \"যে আল্লাহর পথের কোনো যোদ্ধাকে সরঞ্জাম দিয়ে প্রস্তুত করে দিল, সে যুদ্ধ করল। আর যে আল্লাহর পথের কোনো যোদ্ধার অনুপস্থিতিতে তার জায়গায় ভালোভাবে দায়িত্ব নিল, সেও যুদ্ধ করল\" (আমাদের অনুবাদ)। প্রকাশিত ইংরেজি অনুবাদে দ্বিতীয় অংশের অর্থ করা হয়েছে যোদ্ধার পরিবার-পরিজনের ঠিকমতো দেখাশোনা। হাদীসটি এ আয়াত নাজিলের উপলক্ষ হিসেবে বর্ণিত নয়। বিষয় এক বলেই বাগাভী এটি এখানে রেখেছেন।"
+          },
+          {
+            "en": "It opens the count to people who never saw the valley. One of them pays for what another will carry. Another makes sure that a house whose provider is away still has what it needs. The hadith says of each, in the same short words, that he has fought. The verse had joined spending and travelling in one sentence, and the hadith lets a person who does only the first have a share in the second. The next verse, 9:122, goes on to say that the believers were not all meant to set out at once.",
+            "bn": "এতে হিসাবের খাতা খুলে যায় এমন মানুষদের জন্যও, যারা সেই উপত্যকা চোখেই দেখেনি। কেউ দাম দেয় সেই জিনিসের, যা অন্য কেউ বয়ে নিয়ে যাবে। কেউ খেয়াল রাখে, যে ঘরের রোজগেরে মানুষ দূরে, সে ঘরে যেন দরকারি জিনিসের অভাব না হয়। হাদীস প্রত্যেকের বেলায় একই ছোট কথাটা বলে: সে যুদ্ধ করল। আয়াত খরচ আর সফরকে এক বাক্যে জুড়েছিল। হাদীস জানাল, যে শুধু প্রথমটা করে, দ্বিতীয়টাতেও তার ভাগ আছে। পরের আয়াত ৯:১২২ বলে, ঈমানদারদের সবার একসঙ্গে বেরিয়ে পড়ার কথাও ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Held Back, and Still Counted",
+          "bn": "আটকে পড়েও হিসাবের ভেতরে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives his whole comment on this verse to people who could not go. He cites Abu Dawud and Muslim on men in Madinah who were with the marchers all along. Abu Dawud's version (2508), from Anas (RA), names the two deeds of this verse together, spending and the crossing of valleys, and says that an excuse held those men back; Muslim's (1911), from Jabir (RA), says illness. Al-Bukhari's wording of the hadith is quoted in the articles on 9:91 and 4:95. Al-Qurtubi concludes that the Prophet ﷺ gave the excused person a reward like that of the strong person who does the work.",
+            "bn": "এ আয়াতের পুরো আলোচনাটাই কুরতুবী রেখেছেন তাদের জন্য, যারা যেতে পারেনি। আবূ দাঊদ ও মুসলিম থেকে তিনি আনেন মদীনার সেই মানুষদের কথা, যারা সারা পথ অভিযাত্রীদের সঙ্গেই ছিল। আনাস (রাঃ) থেকে আবূ দাঊদের বর্ণনায় (২৫০৮) এ আয়াতের দুটি কাজই একসঙ্গে আছে, খরচ করা আর উপত্যকা পার হওয়া। সেখানে বলা হয়েছে, ওজর তাদের আটকে রেখেছিল। জাবির (রাঃ) থেকে মুসলিমের বর্ণনায় (১৯১১) আছে অসুস্থতার কথা। হাদীসটির বুখারীর ভাষ্য উদ্ধৃত আছে ৯:৯১ ও ৪:৯৫ আয়াতের আলোচনায়। কুরতুবীর সিদ্ধান্ত: যার ওজর আছে, নবী ﷺ তাকে দিয়েছেন সক্ষম কর্মীর মতোই সওয়াব।"
+          },
+          {
+            "en": "Is it equal in full? Some said the excused person's reward comes without the multiplying, which is kept for whoever acts. Ibn al-'Arabi answered that this passes judgement on Allah and narrows the breadth of His mercy. Al-Qurtubi's own view is that the apparent sense of the hadiths and verses, 4:100 among them, is equality, because a true intention is the root of deeds. He adds other sayings without naming their collections, so they are not quoted here. The article on 4:95 sets out more of this discussion, and the views are left side by side.",
+            "bn": "সওয়াব কি পুরোপুরি সমান? কেউ কেউ বলেছেন, যার ওজর আছে তার সওয়াব বহুগুণ করা হয় না, বহুগুণ বৃদ্ধি থাকে কেবল যে কাজটা করে তার জন্য। ইবনুল আরাবীর জবাব: এ তো আল্লাহর উপর ফয়সালা চাপানো আর তাঁর প্রশস্ত রহমতকে সংকীর্ণ করে ফেলা। কুরতুবীর নিজের মত, হাদীস ও আয়াতগুলোর বাহ্যিক অর্থ সমান সওয়াবের দিকেই যায়, ৪:১০০ তার মধ্যে আছে। কারণ খাঁটি নিয়তই আমলের মূল। তিনি আরও কিছু বাণী আনেন, কিন্তু কোন কিতাবের তা বলেন না, তাই সেগুলো এখানে উদ্ধৃত হলো না। ৪:৯৫ আয়াতের আলোচনায় এ প্রসঙ্গ আরও বিস্তারিত আছে। মতগুলো এখানে পাশাপাশিই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Word Best Falls",
+          "bn": "সেরা বলতে কোনটা"
+        },
+        "p": [
+          {
+            "en": "Li-yajziyahumu llahu ahsana ma kanu ya'malun: so that Allah may reward them for the best of what they used to do. The commentators place the word best differently. At-Tabari looks back to their life at home. What they spent and crossed is repaid, he says, like the best that He gives them for the best deeds they used to do while they were living in their homes. On this reading the finest deeds of settled life set the rate, and a coin spent on the road is paid at it.",
+            "bn": "লিইয়াজযিয়াহুমুল্লাহু আহসানা মা কানূ ইয়ামালূন: যাতে আল্লাহ তাদের প্রতিদান দেন তারা যা করত তার সেরাটার। 'সেরা' কথাটা কোথায় বসবে, তা নিয়ে তাফসীরকারদের ব্যাখ্যা আলাদা। তাবারী তাকান তাদের ঘরের জীবনের দিকে। তিনি বলেন, তাদের খরচ আর উপত্যকা পার হওয়ার প্রতিদান হবে সেই সেরা প্রতিদানের মতো, যা আল্লাহ তাদের দেন ঘরে থাকার সময়ে করা সবচেয়ে ভালো আমলগুলোর জন্য। এ পাঠে ঘরোয়া জীবনের সবচেয়ে সুন্দর আমলগুলো হার ঠিক করে দেয়। পথে খরচ করা মুদ্রার দামও মেলে সেই হারেই।"
+          },
+          {
+            "en": "The Muyassar attaches the word to the payment: He gives them the best reward that could be given for their righteous deeds. As-Sa'di attaches it to the deeds themselves. These acts, he says, are among the best of what they did, provided they were sincere to Allah in them and carried them out faithfully. So best is a measure, a payment or a description, depending on whom you read, and nothing here requires choosing one. Only as-Sa'di writes the condition out. The article on 16:96 and 16:97 follows a nearly identical phrase through the commentaries.",
+            "bn": "মুয়াসসার কথাটাকে জোড়ে প্রতিদানের সঙ্গে: তাদের নেক আমলের যত ভালো প্রতিদান হতে পারে, আল্লাহ সেটাই দেন। সা'দী জোড়েন আমলের সঙ্গে। তাঁর কথায়, তারা যা করত তার সেরাগুলোর মধ্যে এই কাজগুলোও পড়ে, যদি এতে তারা আল্লাহর জন্য খাঁটি থাকে আর নিষ্ঠার সঙ্গে তা করে। কাজেই কার ব্যাখ্যা পড়ছেন তার উপর নির্ভর করে 'সেরা' কখনো মাপকাঠি, কখনো প্রতিদান, কখনো আমলের পরিচয়। এর মধ্যে একটাকে বেছে নিতেই হবে, এমন কিছু এখানে নেই। শর্তটা খুলে লিখেছেন কেবল সা'দী। প্রায় একই রকম একটি বাক্য নিয়ে তাফসীরকারদের কথা আছে ১৬:৯৬ ও ১৬:৯৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Living With an Exact Record",
+          "bn": "নিখুঁত হিসাবের সামনে জীবন"
+        },
+        "p": [
+          {
+            "en": "The verse speaks of a campaign the Messenger ﷺ led in person, and that campaign is long over. It describes what was written for those who went with him then; it calls no one to arms today and licenses nothing against any living person or community. What stays open to every reader is the principle as-Sa'di draws at the end of his comment: the effects that follow from a servant's deed carry a great reward for him.",
+            "bn": "আয়াতটি বলছে এমন এক অভিযানের কথা, যার নেতৃত্বে ছিলেন রাসূল ﷺ নিজে, আর সে অভিযান বহু আগেই শেষ। তখন যারা তাঁর সঙ্গে গিয়েছিল, তাদের জন্য কী লেখা হয়েছিল, আয়াত তার বর্ণনা দেয়। আজ কাউকে অস্ত্র হাতে নিতে ডাকে না, জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতিও দেয় না। প্রত্যেক পাঠকের জন্য যা খোলা থাকে, তা হলো আলোচনার শেষে সা'দীর বলা নীতিটি: বান্দার আমল থেকে যে ফল গড়ায়, তাতেও তার জন্য বড় সওয়াব আছে।"
+          },
+          {
+            "en": "So begin with the small end of the pair. There is the fare paid to visit a sick relative, the little sum given when more was hoped for, the meal sent to a family whose earner is away. There is the road back, when the good work is finished and only tiredness is left. The verse does not ask anyone to keep the tally or to announce it. It says that the tally is kept. What remains for us is the part as-Sa'di named: to do it sincerely for Allah.",
+            "bn": "তাই শুরু হোক জোড়ার ছোট দিকটা থেকে। অসুস্থ আত্মীয়কে দেখতে যাওয়ার ভাড়া। বেশি দিতে পারলে ভালো হতো, তবু হাতে যা আছে সেই সামান্য দান। যে পরিবারের রোজগেরে মানুষটা দূরে, তাদের ঘরে পাঠানো একবেলার খাবার। আছে ফেরার পথটাও, যখন ভালো কাজ শেষ, পড়ে আছে শুধু ক্লান্তি। আয়াত কাউকে হিসাব রাখতে বলে না, শোনাতেও বলে না। বলে, হিসাব রাখা হচ্ছে। আমাদের ভাগে থাকে সা'দীর বলা কাজটুকু: আল্লাহর জন্য খাঁটি মনে করা।"
+          }
+        ]
+      }
+    ]
+  },
   "9:122": {
     "sections": [
       {

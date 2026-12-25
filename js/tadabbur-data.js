@@ -61713,6 +61713,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Worship Allah well and do good to His servants without keeping count, for He has promised the doers of good the best, and more, and a face no humiliation will touch.",
     "lessonBn": "আল্লাহর ইবাদত সুন্দর করে করুন, তাঁর বান্দাদের উপকার করুন হিসাব না কষে। সৎকর্মশীলদের তিনি কথা দিয়েছেন সবচেয়ে ভালোটার, তার উপর আরও বেশির, আর এমন এক মুখের, যাকে কোনো অপমান ছোঁবে না।"
+  },
+  "9:121": {
+    "reflectionEn": "An army is on the road, and an account is being kept. It is not only for the great gifts. The small coin is named first, and the large one after it. Each valley they cross goes in as well, with no word about how wide it was. The verse before this one counted hardships that befell the travellers without their choosing. This one counts what they chose to do. All of it is written for a purpose: so that Allah may reward them for the best of what they used to do. I keep poor records of my own good. I forget small things, or hold them back because they are small. What would I give today if I believed nothing was too little to be written?",
+    "reflectionBn": "পথে চলেছে এক বাহিনী, আর একটা হিসাব লেখা হচ্ছে। শুধু বড় বড় দানের হিসাব নয়। আয়াত আগে বলে ছোট খরচের কথা, তারপর বড়টার। যে উপত্যকা তারা পার হয়, সেটাও হিসাবে ওঠে, কত চওড়া ছিল সে কথা কেউ তোলে না। আগের আয়াত গুনেছিল সেসব কষ্ট, যা পথিকদের উপর এসে পড়েছিল, তারা বেছে নেয়নি। এ আয়াত গোনে যা তারা নিজেরা বেছে নিয়ে করেছে। সবকিছু লেখা হয় একটাই উদ্দেশ্যে: আল্লাহ যেন তাদের সেরা আমলের প্রতিদান দেন। নিজের ভালো কাজের হিসাব আমি ঠিকমতো রাখি না। ছোটগুলো ভুলে যাই, কিংবা ছোট বলেই হাত গুটিয়ে রাখি। কোনো কিছুই লেখার পক্ষে খুব ছোট নয়, এ কথা সত্যিই বিশ্বাস করলে আজ আমি কী দিতাম?",
+    "pointsEn": [
+      "Which small gift did I hold back lately because it felt too little to matter?",
+      "When I set out to do some good, do I treat the tired journey home as part of it or as time lost?",
+      "What have I spent for Allah that nobody thanked me for, and am I content that it is written?",
+      "Whose good work could I make possible by paying for a part of it or looking after their family?",
+      "If my best deed set the measure for all the rest, which deed would I want it to be?"
+    ],
+    "pointsBn": [
+      "ইদানীং কোন ছোট দানটা আমি আটকে রেখেছি শুধু এই ভেবে যে এতটুকুতে কী আসে যায়?",
+      "কোনো ভালো কাজে বের হলে ক্লান্ত হয়ে ঘরে ফেরার পথটাকে কি আমি সেই কাজেরই অংশ ভাবি, নাকি নষ্ট সময়?",
+      "আল্লাহর জন্য কোন খরচটার জন্য কেউ আমাকে ধন্যবাদ দেয়নি? সেটা লেখা আছে, এতেই কি আমি খুশি?",
+      "কিছু খরচ দিয়ে বা পরিবারের খোঁজ রেখে আমি কার ভালো কাজটা সম্ভব করে তুলতে পারি?",
+      "আমার সেরা আমলটাই যদি বাকি সবকিছুর মাপকাঠি হয়, তবে কোন আমলটাকে সেখানে দেখতে চাই?"
+    ],
+    "lessonEn": "Never hold back a good deed because it is small. What you spend and every step you take for Allah is written, and He repays with the best.",
+    "lessonBn": "ছোট বলে কোনো ভালো কাজ আটকে রাখবেন না। আল্লাহর জন্য আপনার প্রতিটি খরচ আর প্রতিটি পদক্ষেপ লেখা হয়, আর তিনি দেন সর্বোত্তম প্রতিদান।"
   }
 };
 
