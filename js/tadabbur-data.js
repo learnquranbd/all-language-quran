@@ -63573,6 +63573,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask your Lord plainly and leave the shape of the answer to Him; when it comes, count every gift inside it, and never turn one servant's gift into another's blame.",
     "lessonBn": "রবের কাছে সোজাসুজি চান, জবাব কেমন হবে তা তাঁর হাতে ছেড়ে দিন। জবাব এলে তার ভেতরের প্রতিটি দান গুনে দেখুন, আর একজনের পাওয়াকে কখনো আরেকজনের দোষ বানাবেন না।"
+  },
+  "22:13": {
+    "reflectionEn": "The trial came, he turned away from Allah, and now he calls on something else and hopes it will carry him. The verse weighs what he calls on: its harm is nearer than its benefit. Then it gives its verdict twice: how bad a patron, how bad a companion. I have smaller calls of my own: the thing I run to when I am afraid, the person whose approval I lean on before I have asked Allah. A patron should bring some good and keep some harm away, and a companion should be worth living beside. So before I call again, let me ask what this has truly given me, what it has taken, and whether I went to it before I went to Him.",
+    "reflectionBn": "পরীক্ষা এল, সে আল্লাহর দিক থেকে মুখ ফেরাল। এখন সে অন্য কিছুকে ডাকছে, আশা করছে সেটাই তাকে পার করে দেবে। যাকে সে ডাকছে, আয়াতটি তাকে ওজন করে দেখায়: তার উপকারের চেয়ে ক্ষতিই বেশি কাছে। তারপর রায় আসে দুবার: কত মন্দ অভিভাবক, কত মন্দ সঙ্গী। আমারও ছোট ছোট ডাক আছে। ভয় পেলে যেদিকে ছুটে যাই, আল্লাহর কাছে চাওয়ার আগেই যে মানুষের সন্তুষ্টির উপর ভর দিই। অভিভাবকের কাজ কিছু ভালো এনে দেওয়া, কিছু ক্ষতি ঠেকানো। আর সঙ্গী এমন হওয়া চাই, যার পাশে জীবন কাটানো যায়। তাই আবার ডাকার আগে নিজেকে জিজ্ঞেস করি: এ আমাকে সত্যি কী দিয়েছে, কী কেড়ে নিয়েছে, আর তাঁর কাছে যাওয়ার আগেই কি আমি এর কাছে গিয়েছিলাম?",
+    "pointsEn": [
+      "When trouble comes, whom or what do I call on first, and how long is it before I turn to Allah?",
+      "What have I kept leaning on because its benefit always seems just about to arrive?",
+      "Which closeness in my life costs my mind, my body or my faith more than it gives?",
+      "For the people who live beside me, am I a companion who brings some good and keeps some harm away?",
+      "What has Allah already given me that I have been crediting to something else?"
+    ],
+    "pointsBn": [
+      "বিপদ এলে আমি সবার আগে কাকে ডাকি বা কীসের দিকে ছুটি, আর আল্লাহর দিকে ফিরতে কত দেরি হয়?",
+      "কোন জিনিসের উপর আমি ভর দিয়েই চলেছি, শুধু এই ভেবে যে তার উপকার এই এল বলে?",
+      "আমার জীবনে কোন ঘনিষ্ঠতা যা দেয়, তার চেয়ে বেশি কেড়ে নেয় আমার মন, শরীর কিংবা ঈমান থেকে?",
+      "যারা আমার পাশে থাকে, তাদের জন্য আমি কি এমন সঙ্গী, যে কিছু ভালো আনে আর কিছু ক্ষতি ঠেকায়?",
+      "আল্লাহ আমাকে এমন কী দিয়ে রেখেছেন, যার কৃতিত্ব আমি এতদিন অন্য কিছুকে দিয়ে এসেছি?"
+    ],
+    "lessonEn": "Call on Allah, the best of patrons. Before you lean on anything else, ask what good it brings and what harm it keeps away, for some patrons do neither.",
+    "lessonBn": "আল্লাহকেই ডাকুন, তাঁর চেয়ে উত্তম অভিভাবক নেই। অন্য কিছুর উপর ভর দেওয়ার আগে জেনে নিন, সে কোন ভালোটা আনে আর কোন ক্ষতিটা ঠেকায়। কোনো কোনো অভিভাবক এর একটাও পারে না।"
   }
 };
 

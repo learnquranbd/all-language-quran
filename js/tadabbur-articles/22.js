@@ -1067,6 +1067,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "22:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "He Calls a Second Time",
+          "bn": "আবারও সেই ডাক"
+        },
+        "p": [
+          {
+            "en": "Yad'u la-man darruhu aqrabu min naf'ih: he calls on one whose harm is nearer than his benefit. La-bi'sa l-mawla wa la-bi'sa l-'ashir: how bad a patron, and how bad a companion. This is the second verse running to open with yad'u, he calls. At-Tabari takes the caller from 22:11: the man who turned over on his face when a trial struck him now calls on gods. Al-Qurtubi opens the same way. Who that man was is told with 22:11; the question here is what he turned to.",
+            "bn": "ইয়াদ'ঊ লামান দাররুহূ আকরাবু মিন নাফ'ইহ: সে ডাকে এমন কাউকে, যার উপকারের চেয়ে ক্ষতিই বেশি কাছে। লাবি'সাল মাওলা ওয়া লাবি'সাল 'আশীর: কত মন্দ অভিভাবক, আর কত মন্দ সঙ্গী। পরপর দুটি আয়াত শুরু হলো একই শব্দে, ইয়াদ'ঊ, সে ডাকে। কে ডাকছে, তাবারী তা নেন ২২:১১ থেকে। পরীক্ষা আসতেই যে লোক মুখ থুবড়ে ফিরে গিয়েছিল, সে-ই এখন নানা উপাস্যকে ডাকছে। কুরতুবীও শুরু করেন এভাবেই। লোকটি কে ছিল, সে আলোচনা ২২:১১ আয়াতে আছে। এখানে প্রশ্ন হলো, সে ফিরল কার দিকে।"
+          },
+          {
+            "en": "Al-Baghawi pauses before he explains anything. This verse, he says, is one of the mushkilat of the Qur'an, its difficult places, and it raises questions. How does it fit with the verse before it? How can harm be nearer than a benefit that does not exist? And what is the small lam on la-man doing? A reader who has felt the sentence catch is in old company. His three questions are taken in turn here, and after them the two words of blame that close the verse.",
+            "bn": "কোনো ব্যাখ্যায় যাওয়ার আগে বাগাভী একটু থামেন। তিনি বলেন, এ আয়াত কুরআনের মুশকিলাতের একটি, মানে যেসব জায়গা বোঝা কঠিন। এতে কয়েকটি প্রশ্ন ওঠে। আগের আয়াতের সঙ্গে এর মিল হয় কীভাবে? যে উপকারের অস্তিত্বই নেই, ক্ষতি তার চেয়ে কাছে হয় কী করে? আর লামান শব্দের ছোট্ট লামটি কী কাজ করছে? পড়তে গিয়ে যে পাঠক হোঁচট খেয়েছেন, তিনি একা নন, বহু আগের মানুষেরাও খেয়েছেন। এখানে তিনটি প্রশ্ন একে একে আসবে, তারপর আসবে আয়াতের শেষের দুটি নিন্দার শব্দ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Near Harm, Absent Benefit",
+          "bn": "কাছের ক্ষতি, শূন্য উপকার"
+        },
+        "p": [
+          {
+            "en": "Take the first question. 22:12 says he calls on what neither harms him nor benefits him. The very next words speak of its harm, and call that harm near. Al-Baghawi passes on an answer that turns on what the man does. The earlier verse means that leaving its worship does him no harm; this one speaks of the harm of worshipping it. The object is the same in both. What changes is whether he walks away from it or bows to it.",
+            "bn": "প্রথম প্রশ্নটি ধরা যাক। ২২:১২ বলছে, সে এমন কিছুকে ডাকে যা তার ক্ষতিও করে না, উপকারও করে না। ঠিক পরের কথাতেই এল তার ক্ষতির প্রসঙ্গ, তাও আবার কাছের ক্ষতি। বাগাভী এর একটি জবাব এনেছেন, যার ভিত্তি লোকটির নিজের কাজ। আগের আয়াতের অর্থ, এর ইবাদত ছেড়ে দিলে তার কোনো ক্ষতি নেই। আর এ আয়াত বলছে এর ইবাদত করার ক্ষতির কথা। দুই জায়গায় বস্তু একটাই। বদলায় শুধু এটুকু যে, সে তাকে ছেড়ে যাচ্ছে, নাকি তার সামনে মাথা নোয়াচ্ছে।"
+          },
+          {
+            "en": "Al-Muyassar reads 22:12 along the same line: the loser worships what will not harm him if he leaves it and will not benefit him if he worships it. Coming to this verse, it speaks of one whose harm is established and nearer than his benefit. Read so, the thing has no power to punish a man for neglecting it. The harm lies in his own act, in giving it what belongs to Allah.",
+            "bn": "মুয়াসসার ২২:১২ আয়াত পড়ে একই ধারায়। ওই ক্ষতিগ্রস্ত লোক এমন কিছুর ইবাদত করে, যা ছেড়ে দিলে তার ক্ষতি করবে না, ইবাদত করলে উপকারও করবে না। আর এ আয়াতে এসে বলে, তার ক্ষতি নিশ্চিত, আর তা উপকারের চেয়ে কাছে। এভাবে পড়লে বোঝা যায়, অবহেলার শাস্তি দেওয়ার ক্ষমতা ওই বস্তুর নেই। ক্ষতিটা লোকটির নিজের কাজে: আল্লাহর হক সে তুলে দিচ্ছে অন্য কিছুর হাতে।"
+          },
+          {
+            "en": "The second question goes deeper. Nearer than its benefit sounds as if some benefit lay a little way off, yet worshipping an idol brings none at all. The answer al-Baghawi relays appeals to the habit of the Arabs, who say of what will never be that it is far. The example is 50:3, where those who deny the resurrection call it a far return, raj'un ba'id. They do not mean a return after a long delay. They mean no return at all.",
+            "bn": "দ্বিতীয় প্রশ্নটি আরও গভীর। উপকারের চেয়ে কাছে শুনলে মনে হয়, খানিকটা দূরে বুঝি কিছু উপকার আছে। অথচ মূর্তির ইবাদতে উপকার একেবারেই নেই। বাগাভী যে জবাব এনেছেন, তা দাঁড়িয়ে আছে আরবদের কথা বলার অভ্যাসের উপর। যা কখনো হবে না, তাকে তারা বলে দূরের। উদাহরণ ৫০:৩ আয়াত। পুনরুত্থান যারা মানে না, তারা একে বলে দূরের ফেরা, রাজ'উন বা'ঈদ। তারা বোঝাতে চায় না যে ফিরতে অনেক দেরি হবে। তারা বলতে চায়, ফেরা বলে কিছুই নেই।"
+          },
+          {
+            "en": "The idol's benefit is far in just that sense: it is not there. Its harm is called nearer, the answer ends, because the harm is something that does exist. One more link is this article's own: 22:12 has just closed with that same ba'id, in al-dalal al-ba'id, the far error. Heard together, the two verses show a man who has strayed far after a benefit that does not exist.",
+            "bn": "মূর্তির উপকার দূরে ঠিক এই অর্থেই: তা আসলে নেই। আর ক্ষতিকে কাছে বলা হলো, জবাবটির শেষ কথা অনুযায়ী, কারণ ক্ষতিটা সত্যিই আছে। আরও একটি যোগসূত্র এ লেখার নিজের: একটু আগে ২২:১২ শেষ হয়েছে ওই বা'ঈদ শব্দ দিয়েই, আদ-দালালুল বা'ঈদ, দূরের বিভ্রান্তি। আয়াত দুটি একসঙ্গে শুনলে চোখে ভাসে এমন এক মানুষ, যে বহু দূর পথ হারিয়েছে এমন এক উপকারের খোঁজে, যার কোনো অস্তিত্ব নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Harm in Which World",
+          "bn": "ক্ষতি কোন জগতে"
+        },
+        "p": [
+          {
+            "en": "Others answer by asking where the harm falls. Al-Qurtubi places it in the Hereafter: by worshipping it the man entered the Fire, and he saw no benefit from it at all. Why say nearer, then, and not simply that there was none? Al-Qurtubi calls the phrasing tarfi' li-l-kalam, a raising of the speech, and compares 34:24, where the idolaters are told that either we or you are upon guidance or in clear error. The verdict is known; the wording stays courteous. How that works is told with 34:24.",
+            "bn": "অন্যরা জবাব খোঁজেন আরেক দিক থেকে: ক্ষতিটা নামে কোথায়? কুরতুবী বলেন, আখিরাতে। এর ইবাদত করে লোকটি জাহান্নামে ঢুকল, আর উপকার বলতে কিছুই দেখল না। তাহলে সোজা কথায় উপকার নেই না বলে কাছে বলা হলো কেন? কুরতুবী এ ভঙ্গিকে বলেন তারফী' লিল-কালাম, কথাকে উঁচু স্তরে তোলা। তুলনা দেন ৩৪:২৪ আয়াতের সঙ্গে, যেখানে মুশরিকদের বলা হয়েছে, হয় আমরা নয় তোমরা হেদায়েতের উপর আছি, অথবা স্পষ্ট বিভ্রান্তিতে। রায় জানা, তবু কথায় সৌজন্য থাকে। সেই আলোচনা আছে ৩৪:২৪ আয়াতে।"
+          },
+          {
+            "en": "At-Tabari's opening gloss also looks to the Hereafter, and adds speed: gods whose harm there is nearer to him, and quicker to reach him, than their benefit. Ibn Kathir divides the two worlds. In this world, before the next, its harm is nearer than its benefit; in the Hereafter its harm is established and certain. On his reading the comparison belongs to this life. In the next there is nothing left to compare.",
+            "bn": "তাবারীর প্রথম ব্যাখ্যাটিও আখিরাতের দিকে তাকায়, আর তাতে যোগ করে দ্রুততা। এসব উপাস্যের ক্ষতি আখিরাতে উপকারের চেয়ে তার বেশি কাছে, আর তার কাছে পৌঁছায়ও বেশি তাড়াতাড়ি। ইবন কাসীর দুই জগৎকে আলাদা করেন। আখিরাতের আগে এই দুনিয়াতেই এর ক্ষতি উপকারের চেয়ে কাছে, আর আখিরাতে এর ক্ষতি অবধারিত ও নিশ্চিত। তাঁর ব্যাখ্যায় তুলনাটা এই জীবনের। ওপারে তুলনা করার মতো কিছু আর থাকে না।"
+          },
+          {
+            "en": "As-Sa'di counts the places where the harm lands: the mind, the body, this world and the Hereafter. He calls it known. The list is wider than punishment. It takes in what such a call does to a person on the way, to the judgement that made it and the body that serves it, before any reckoning begins.",
+            "bn": "সা'দী গুনে দেখান ক্ষতিটা কোথায় কোথায় লাগে: আকলে, শরীরে, দুনিয়ায় আর আখিরাতে। তাঁর কথায়, এ ক্ষতি জানা জিনিস। তালিকাটি শুধু শাস্তির চেয়ে বড়। এমন ডাক পথ চলতে চলতেই মানুষের কী করে, যে বিবেচনা থেকে ডাকটা এসেছে আর যে শরীর তার পেছনে খাটছে তাদের কী দশা হয়, সেটাও এতে ধরা পড়ে। হিসাবের দিন তো আরও পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Benefit He Imagined",
+          "bn": "যে উপকার তার কল্পনায়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi relays one more answer without naming who gave it. They worship these gods imagining that they will intercede for them tomorrow. On this view the benefit exists only in the worshipper's mind, and the verse speaks to what he was hoping for. Two verses stand as proof. In 10:18 they worship what neither harms nor benefits them, and say: these are our intercessors with Allah. In 39:3 they say: we worship them only so that they may bring us nearer to Allah.",
+            "bn": "কুরতুবী আরও একটি জবাব আনেন, কার কথা তা না বলে। তারা এসব উপাস্যের ইবাদত করে এই কল্পনায় যে, কাল এরা তাদের জন্য সুপারিশ করবে। এ মত অনুযায়ী উপকারটা আছে শুধু ইবাদতকারীর মনে, আর আয়াতটি কথা বলছে তার সেই আশা ধরেই। প্রমাণ হিসেবে আসে দুটি আয়াত। ১০:১৮ আয়াতে তারা এমন কিছুর ইবাদত করে যা তাদের ক্ষতিও করে না, উপকারও করে না, আর বলে: এরা আল্লাহর কাছে আমাদের সুপারিশকারী। ৩৯:৩ আয়াতে তারা বলে: আমরা এদের ইবাদত করি শুধু এজন্য যে, এরা আমাদের আল্লাহর কাছাকাছি এনে দেবে।"
+          },
+          {
+            "en": "Set the last of these beside our verse and two words from one root face each other. The link is this article's own; the commentaries read here do not make it. They hoped the idols would bring them near, li-yuqarribuna. What this verse calls near, aqrab, is the harm. The excuse in 39:3 is dealt with there. The worshipper supposed a benefit, and what stood closest to him was the loss.",
+            "bn": "শেষ আয়াতটি এ আয়াতের পাশে রাখলে একই মূল থেকে আসা দুটি শব্দ মুখোমুখি দাঁড়ায়। যোগসূত্রটি এ লেখার নিজের, এখানে পড়া তাফসীরগুলোতে তা নেই। তাদের আশা ছিল, মূর্তিরা তাদের কাছে এনে দেবে, লিইউকাররিবূনা। আর এ আয়াত যাকে কাছে বলছে, আকরাব, তা হলো ক্ষতি। ৩৯:৩ আয়াতের ওই অজুহাতের আলোচনা সেখানেই আছে। ইবাদতকারী ধরে নিয়েছিল উপকার আছে, অথচ তার সবচেয়ে কাছে দাঁড়িয়ে ছিল লোকসান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Small Lam",
+          "bn": "ছোট্ট লামের প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The third question is about one letter. The verb takes its object directly, yet a lam stands between he calls and one whose. At-Tabari reports that some grammarians of Basra read it as he calls on gods whose harm is nearer, and called the wording irregular, since no one says yad'u la-Zaydan for he calls on Zayd. Some in Kufa said the lam belongs to the word after, to harm, and pointed to a thing heard from the Arabs, where the same lam had moved forward in a sentence.",
+            "bn": "তৃতীয় প্রশ্ন একটিমাত্র হরফ নিয়ে। ডাকা ক্রিয়াটি যাকে ডাকা হচ্ছে তাকে সরাসরি নেয়, অথচ এখানে সে ডাকে আর যার, এ দুইয়ের মাঝে একটি লাম এসে দাঁড়িয়েছে। তাবারী জানান, বসরার কোনো কোনো ব্যাকরণবিদ অর্থ করেছেন: সে এমন উপাস্যদের ডাকে, যাদের ক্ষতি বেশি কাছে। তবে গঠনটিকে তাঁরা বলেছেন নিয়মছাড়া, কারণ যায়দকে ডাকে বোঝাতে কেউ ইয়াদ'ঊ লাযায়দান বলে না। কুফার কেউ কেউ বলেছেন, লামটি আসলে পরের শব্দের, মানে ক্ষতির। প্রমাণ হিসেবে তাঁরা আরবদের মুখে শোনা একটি কথা আনেন, যেখানে এই লাম একইভাবে বাক্যের সামনে সরে এসেছে।"
+          },
+          {
+            "en": "Al-Qurtubi gathers more views, under names. Al-Farra', al-Kisa'i and az-Zajjaj hear an oath, with the lam moved ahead of its place: he calls, by Allah, on one whose harm is nearer than his benefit. An-Nahhas finds this weak, because the lam does not have the freedom to be shifted forward or back. Al-Qurtubi replies that its right is to come first, though it is sometimes put later. Al-Baghawi relays the same sense as emphasis. On this reading the nearness of the harm is sworn to.",
+            "bn": "কুরতুবী আরও কিছু মত জড়ো করেন, নাম ধরে ধরে। ফাররা, কিসাঈ ও যাজ্জাজ এখানে কসম শুনতে পান, লামটি শুধু নিজের জায়গা থেকে এগিয়ে এসেছে: সে ডাকে, আল্লাহর কসম, এমন কাউকে যার উপকারের চেয়ে ক্ষতিই কাছে। নাহহাসের কাছে মতটি দুর্বল। তাঁর যুক্তি, লামকে এভাবে সামনে-পেছনে সরানোর সুযোগ নেই। কুরতুবী জবাব দেন, লামের হক আগে আসা, তবে কখনো তা পরেও আসে। একই অর্থ বাগাভী এনেছেন জোর দেওয়া হিসেবে। এভাবে পড়লে ক্ষতি যে কাছে, সে কথাটাই কসম খেয়ে বলা।"
+          },
+          {
+            "en": "The next view takes yad'u here to mean he says. Al-Akhfash held it, and an-Nahhas calls it the best thing said on the verse. The man says of a thing whose harm is nearer than its benefit: this is my god. But no worshipper says that about his own idol, and al-Qushayri meets the objection. The words about harm are the Muslims' judgement; my god is the disbeliever's. He compares 43:49, where Musa (AS) is addressed by a title that was only other people's word for him.",
+            "bn": "পরের মতে, এখানে ইয়াদ'ঊ মানে সে বলে। মতটি আখফাশের, আর নাহহাস বলেন, এ আয়াত নিয়ে যা বলা হয়েছে তার মধ্যে এটিই সবচেয়ে সুন্দর। অর্থাৎ যার উপকারের চেয়ে ক্ষতিই কাছে, তার সম্পর্কে লোকটি বলে: এ আমার ইলাহ। কিন্তু নিজের মূর্তিকে কেউ তো ক্ষতিকর বলে না। এ আপত্তির জবাব দেন কুশাইরী। ক্ষতির কথাটা মুসলিমদের বিচার, আর আমার ইলাহ কথাটা কাফিরের। তুলনা দেন ৪৩:৪৯ আয়াতের সঙ্গে, যেখানে মূসা (আঃ)-কে ডাকা হয়েছে এমন এক নামে, যা ছিল কেবল অন্যদের মুখের কথা।"
+          },
+          {
+            "en": "A third view moves the full stop. Yad'u closes 22:12, and a new sentence begins: he whose harm is nearer than his benefit, how bad a patron he is. Al-Qurtubi has it from az-Zajjaj. At-Tabari weighs it against the first view he gave. He finds it sounder by the rules of Arabic, and the first, in which the gods are what the man calls on, nearer to the way of the interpreters. The views part over how the words join. None of them makes the harm less real.",
+            "bn": "তৃতীয় মতে বদলে যায় বাক্যের দাঁড়ি। ইয়াদ'ঊ শব্দে শেষ হয় ২২:১২ আয়াতের কথা, তারপর শুরু হয় নতুন বাক্য: যার উপকারের চেয়ে ক্ষতিই কাছে, সে কত মন্দ অভিভাবক। কুরতুবী এটি আনেন যাজ্জাজ থেকে। তাবারী একে নিজের আনা প্রথম মতের সঙ্গে মিলিয়ে দেখেন। আরবি ভাষার নিয়মে এটিই তাঁর কাছে বেশি শুদ্ধ। আর প্রথমটি, যেখানে লোকটি উপাস্যদেরই ডাকছে, মুফাসসিরদের ধারার বেশি কাছাকাছি। মতভেদ শুধু শব্দগুলো কীভাবে জোড়া লাগে তা নিয়ে। ক্ষতিটাকে কেউ হালকা করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is the Bad Patron",
+          "bn": "মন্দ অভিভাবকটি কে"
+        },
+        "p": [
+          {
+            "en": "La-bi'sa l-mawla: how bad a patron. The word of blame comes twice, once for each title, but who bears the titles is disputed. Mujahid said the idol, and Ibn Kathir explains it so: how bad is this thing he called on besides Allah, as a guardian and helper. As-Sa'di says this object of worship, and al-Muyassar likewise finds it ugly as a helper and ugly as a companion. Al-Baghawi closes his comment on the companion with the idol too.",
+            "bn": "লাবি'সাল মাওলা: কত মন্দ অভিভাবক। নিন্দার শব্দটি এসেছে দুবার, দুই পরিচয়ের জন্য একবার করে। কিন্তু পরিচয় দুটি কার, তা নিয়ে মতভেদ আছে। মুজাহিদ বলেন, মূর্তির। ইবন কাসীর এর ব্যাখ্যা দেন: আল্লাহকে ছেড়ে সে যাকে ডাকল, অভিভাবক ও সাহায্যকারী হিসেবে সে কত মন্দ। সা'দীও বলেন, এই উপাস্য। মুয়াসসারের কথাও তা-ই: সাহায্যকারী হিসেবে কুৎসিত, সঙ্গী হিসেবেও কুৎসিত। সঙ্গী শব্দটির আলোচনা বাগাভীও শেষ করেন মূর্তির কথা বলে।"
+          },
+          {
+            "en": "At-Tabari reads it another way. How bad a cousin, he says, is this man who worships Allah on an edge, and how bad a companion to mix with and live beside. Here mawla is a kinsman, 'ashir is a friend, and both titles fall on the man of 22:11 himself. At-Tabari adds that mawla has also been taken to mean the guardian who helps, and he records Mujahid's view, the idol, with its chains, and does not argue against it.",
+            "bn": "তাবারী পড়েন অন্যভাবে। তিনি বলেন, কত মন্দ চাচাতো ভাই এই লোক, যে কিনারায় দাঁড়িয়ে আল্লাহর ইবাদত করে, আর মেলামেশার ও পাশে থাকার সঙ্গী হিসেবেও সে কত মন্দ। এখানে মাওলা মানে আত্মীয়, 'আশীর মানে বন্ধু, আর দুটি পরিচয়ই পড়ছে ২২:১১ আয়াতের লোকটির নিজের উপর। তাবারী এ-ও জানান যে, কেউ কেউ মাওলা বলতে বুঝেছেন সাহায্যকারী অভিভাবক। মুজাহিদের মত, অর্থাৎ মূর্তি, তিনি সনদসহ আনেন, তার বিরুদ্ধে কোনো যুক্তি দেন না।"
+          },
+          {
+            "en": "Ibn Kathir sets the two side by side. He reports at-Tabari's choice, says that Mujahid's view is worthier and closer to the run of the passage, and ends with Allah knows best. So Mujahid's reading judges what the man turned to, and at-Tabari's judges what he himself is to the people around him. Both stand in the commentaries, and this reflection leaves them standing.",
+            "bn": "ইবন কাসীর দুটি মত পাশাপাশি রাখেন। তাবারীর পছন্দ জানিয়ে তিনি বলেন, মুজাহিদের মতই বেশি অগ্রগণ্য, আয়াতের ধারাবাহিকতার সঙ্গেও বেশি মেলে। শেষে বলেন, আল্লাহই ভালো জানেন। তাহলে মুজাহিদের পাঠে রায় পড়ছে তার উপর, যার দিকে লোকটি ফিরেছিল। তাবারীর পাঠে রায় পড়ছে লোকটির নিজের উপর, চারপাশের মানুষের কাছে সে কেমন, তা নিয়ে। তাফসীরে দুটি মতই আছে, এখানেও দুটিকেই থাকতে দেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Someone You Live Beside",
+          "bn": "যার পাশে জীবন কাটে"
+        },
+        "p": [
+          {
+            "en": "'Ashir is the more intimate of the two words. Ibn Kathir explains it as whoever mixes with you and shares your life, and Ibn Zayd, in at-Tabari, as the companion who lives alongside you. Al-Qurtubi adds the close friend, khalil. As-Sa'di describes a companion who never leaves your company. Al-Baghawi notes that the Arabs call a spouse 'ashir because of that mixing. A patron may be called on once, from far off. An 'ashir is there every day.",
+            "bn": "দুটি শব্দের মধ্যে 'আশীর বেশি অন্তরঙ্গ। ইবন কাসীর এর অর্থ বলেন, যে আপনার সঙ্গে মেশে, জীবন ভাগ করে নেয়। তাবারীর বর্ণনায় ইবন যায়দ বলেন, একসঙ্গে থাকা সঙ্গী। কুরতুবী যোগ করেন অন্তরঙ্গ বন্ধু, খলীল। সা'দীর বর্ণনায় সে এমন সাথি, যে সারাক্ষণ সঙ্গে লেগে থাকে। বাগাভী জানান, এই মেলামেশার কারণেই আরবরা জীবনসঙ্গীকে 'আশীর বলে। অভিভাবককে দূর থেকে একবার ডাকা যায়। 'আশীর থাকে প্রতিদিন।"
+          },
+          {
+            "en": "As-Sa'di gives the reason for both verdicts. What is wanted from a patron and a companion, he says, is that benefit comes and harm is kept off; where none of this comes, the thing is blameworthy and blamed. Setting the surah's last verse beside 22:13 is again this article's own step. There Allah is your mawla, fa-ni'ma l-mawla: how excellent a patron (22:78).",
+            "bn": "দুটি রায়েরই কারণ বলে দেন সা'দী। অভিভাবক আর সঙ্গীর কাছে মানুষ চায় উপকার আসুক, ক্ষতি দূর হোক। এর কিছুই যখন মেলে না, তখন সে নিন্দার যোগ্য, নিন্দিতও। ২২:১৩ আয়াতের পাশে সূরার শেষ আয়াতটি রাখাও এ লেখার নিজের কাজ। আল্লাহ সম্পর্কে সেখানে বলা হয়েছে, তিনিই তোমাদের মাওলা, ফানি'মাল মাওলা: কত উত্তম অভিভাবক (২২:৭৮)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Calling Again",
+          "bn": "আবার ডাকার আগে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse, so none is quoted. One thing needs saying plainly. The verse describes someone who turned, after a trial, to something other than Allah, and the commentators speak of idols and those who worshipped them. It describes that and no more. It licenses nothing against any living person or community, and no one may use it to name a neighbour an idolater, a hypocrite or a person of weak faith.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি, তাই কোনো হাদীস আনা হলো না। একটা কথা সোজাসুজি বলা দরকার। আয়াতটি এমন একজনের বর্ণনা দেয়, যে পরীক্ষার পর আল্লাহকে ছেড়ে অন্য কিছুর দিকে ফিরেছে। তাফসীরকারেরা বলেছেন মূর্তি আর মূর্তির ইবাদতকারীদের কথা। আয়াতের বর্ণনা এটুকুই। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। এ আয়াত দেখিয়ে প্রতিবেশীকে মুশরিক, মুনাফিক বা দুর্বল ঈমানের লোক বলার অধিকারও কারও নেই।"
+          },
+          {
+            "en": "What a reader can take from it is the habit of weighing. Before a call goes out again, to whatever one runs to in trouble, as-Sa'di's test is ready to hand. What good has this ever brought me? What harm has it ever kept away? If the honest answer is neither, the verse has already named it. The surah moves on at once, in 22:14, to those who believe and do good, and to the One who admits them to gardens.",
+            "bn": "পাঠক এখান থেকে নিতে পারেন ওজন করে দেখার অভ্যাস। বিপদে মানুষ যার দিকে ছোটে, তাকে আবার ডাকার আগে সা'দীর মাপকাঠি তো হাতের কাছেই আছে। এ আমাকে কোন ভালোটা এনে দিয়েছে? কোন ক্ষতিটা ঠেকিয়েছে? সৎ উত্তর যদি হয় একটাও না, তাহলে আয়াতটি তার নাম আগেই বলে দিয়েছে। সূরা এরপরই, ২২:১৪ আয়াতে, চলে যায় তাদের কাছে যারা ঈমান আনে ও সৎকাজ করে, আর তাঁর কাছে যিনি তাদের জান্নাতে দাখিল করেন।"
+          }
+        ]
+      }
+    ]
+  },
   "22:14": {
     "sections": [
       {
