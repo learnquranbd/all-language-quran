@@ -2427,6 +2427,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:25": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Reply and Its Weight",
+          "bn": "একটা জবাব আর তার ওজন"
+        },
+        "p": [
+          {
+            "en": "Li-yahmilu awzarahum kamilatan yawma l-qiyama: so that they bear their burdens in full on the Day of Resurrection. The sentence does not stand alone. It hangs on the verse before it, where the deniers were asked what their Lord had sent down and answered, legends of the former peoples. That answer, and who might have been asking, are the subject of the reflection on 16:24. This verse turns from what they said to what the saying will weigh.",
+            "bn": "লিইয়াহমিলূ আওযারাহুম কামিলাতান ইয়াওমাল কিয়ামাহ: যাতে কিয়ামতের দিন তারা নিজেদের বোঝা পুরোপুরি বহন করে। বাক্যটি একা দাঁড়ায় না, আগের আয়াতের গায়ে লেগে আছে। সেখানে অস্বীকারকারীদের জিজ্ঞেস করা হয়েছিল, তোমাদের রব কী নাযিল করেছেন? তারা বলেছিল, পূর্ববর্তীদের কল্পকাহিনি। সেই জবাব আর প্রশ্নকারীর পরিচয় নিয়ে কথা হয়েছে ১৬:২৪-এর আলোচনায়। এ আয়াতের বিষয় আলাদা: মুখের সেই কথার ওজন শেষে কত দাঁড়াবে।"
+          },
+          {
+            "en": "At-Tabari paraphrases the two verses as one statement. These idolaters say what they say about the revelation so that their sins should be theirs, the sins in which they persist: denying Allah, and disbelieving in what He sent down to His Messenger ﷺ. With these comes a load from the sins of those they turn away from faith in Allah. None of the commentaries read here gives the verse an occasion of revelation of its own. Its place, directly after 16:24, is its setting.",
+            "bn": "তাবারী দুই আয়াতকে জুড়ে একটি বক্তব্য হিসেবে বোঝান। এই মুশরিকরা ওহী সম্পর্কে যা বলার তা বলে, যাতে তাদের গুনাহ তাদেরই থাকে, যে গুনাহে তারা অনড় হয়ে আছে: আল্লাহকে অস্বীকার করা, আর তাঁর রাসূল ﷺ-এর উপর তিনি যা নাযিল করেছেন তা না মানা। এর সঙ্গে যোগ হয় তাদের গুনাহ থেকেও, যাদের তারা আল্লাহর উপর ঈমান আনা থেকে ফিরিয়ে রাখে। এখানে দেখা কোনো তাফসীর এ আয়াতের আলাদা শানে নুযূল দেয়নি। ১৬:২৪-এর ঠিক পরে এর জায়গা, সেটাই এর প্রেক্ষাপট।"
+          },
+          {
+            "en": "Who are these others? The commentators describe them in different words. For at-Tabari they are people barred from faith. The Muyassar calls them those who were lied to, so as to drive them away from Islam. Ibn Kathir speaks of those who follow the deniers and agree with them, and as-Sa'di of whoever yielded to them. Some of these phrases stress what was done to the listeners, and others stress what the listeners chose. The verse's own word is yudillunahum: they misguide them.",
+            "bn": "এই অন্যরা কারা? তাফসীরকারেরা তাদের কথা বলেন ভিন্ন ভিন্ন শব্দে। তাবারীর কাছে তারা ঈমান থেকে আটকে রাখা মানুষ। মুয়াসসারের ভাষায়, যাদের কাছে মিথ্যা বলা হয়েছিল, যাতে তারা ইসলাম থেকে দূরে সরে যায়। ইবন কাসীর বলেন তাদের কথা, যারা অস্বীকারকারীদের পেছনে চলে আর তাদের সঙ্গে একমত হয়। সা'দী বলেন, যে-ই তাদের বশ মেনেছে। কোনো কথায় জোর পড়ে শ্রোতাদের সঙ্গে কী করা হয়েছে তার উপর, কোনোটায় শ্রোতারা নিজেরা কী বেছে নিয়েছে তার উপর। আয়াতের নিজের শব্দ ইউদিল্লূনাহুম: তারা এদের পথভ্রষ্ট করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What 'So That' Can Mean",
+          "bn": "'যাতে' কথাটার তিন পাঠ"
+        },
+        "p": [
+          {
+            "en": "The verse opens with a single letter, li, and al-Qurtubi records three readings of it, each introduced with it was said. The first is lam kay, the lam of purpose, tied to what comes before: they said it so that they would bear. The second is the lam of outcome, as in 28:8, where Pharaoh's household took in a child who became an enemy and a grief to them. The third is the lam of command, and its sense is a threat: let them bear their burdens, then.",
+            "bn": "আয়াতের শুরুতে একটিমাত্র হরফ, লি। কুরতুবী এর তিনটি পাঠ জানান, প্রতিটির আগে 'বলা হয়' কথাটি রেখে। প্রথমটি লামু কাই, উদ্দেশ্যের লাম, যা আগের কথার সঙ্গে যুক্ত: তারা বলেছে, যাতে তারা বোঝা বয়। দ্বিতীয়টি পরিণতির লাম, যেমন ২৮:৮ আয়াতে, যেখানে ফেরাউনের পরিবার এমন এক শিশুকে তুলে নিয়েছিল, যিনি পরে তাদের শত্রু ও দুঃখের কারণ হন। তৃতীয়টি আদেশের লাম, আর তার অর্থ হুমকি: বেশ, তারা তবে নিজেদের বোঝা বহন করুক।"
+          },
+          {
+            "en": "Al-Qurtubi explains the second in a line: what they said about the Qur'an and the Prophet ﷺ led them to the point of bearing their burdens, that is, their sins. On this reading no one who called the revelation old legends needed to be aiming at a load. The load is simply where the saying ended. The Muyassar's paraphrase runs the same way: their end will be that they bear their sins. The reflection on 28:8 shows this letter at work in the story of Musa (AS).",
+            "bn": "দ্বিতীয় পাঠটি কুরতুবী এক বাক্যে খুলে দেন: কুরআন ও নবী ﷺ সম্পর্কে তারা যা বলেছে, তা-ই তাদের নিয়ে গেছে নিজেদের বোঝা, অর্থাৎ নিজেদের গুনাহ, বহন করার জায়গায়। এ পাঠে ওহীকে পুরোনো কাহিনি বলার সময় কারও মনে বোঝা কুড়ানোর ইচ্ছা থাকা জরুরি নয়। কথাটা গড়াতে গড়াতে গিয়ে ঠেকেছে ওই বোঝায়। মুয়াসসারের ব্যাখ্যাও একই দিকে যায়: তাদের পরিণতি হবে এই যে, তারা নিজেদের গুনাহ বইবে। মূসা (আঃ)-এর কাহিনিতে এই হরফ কীভাবে কাজ করে, তা আছে ২৮:৮-এর আলোচনায়।"
+          },
+          {
+            "en": "Ibn Kathir's gloss begins elsewhere, with Allah's decree: We only decreed that they should say this, so that they would bear their burdens. Al-Qurtubi does not choose among his three, and at-Tabari keeps the so that in his paraphrase without naming its kind. The difference is left as they leave it. What all these readings share is the link itself. A sentence spoken in this world and a weight carried on the Day of Resurrection are joined by one letter.",
+            "bn": "ইবন কাসীরের ব্যাখ্যা শুরু হয় অন্য জায়গা থেকে, আল্লাহর ফয়সালা থেকে: আমি তো তাদের জন্য এ কথা বলা নির্ধারণ করেছি, যাতে তারা নিজেদের বোঝা বহন করে। কুরতুবী তাঁর তিনটি পাঠের কোনোটি বেছে নেন না। তাবারীও নিজের ব্যাখ্যায় 'যাতে' কথাটা রাখেন, তবে লামটা কোন ধরনের তা বলেন না। তাঁরা মতভেদটা যেভাবে রেখেছেন, এখানেও সেভাবেই থাকল। তবে সব পাঠেই সংযোগটা আছে। দুনিয়ায় বলা একটা বাক্য আর কিয়ামতের দিনে বওয়া একটা বোঝা, মাঝখানে শুধু একটি হরফ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In Full, With Nothing Deducted",
+          "bn": "পুরোটাই, কাটছাঁট ছাড়া"
+        },
+        "p": [
+          {
+            "en": "Why say kamilatan, in full? Al-Qurtubi explains that no part of their burdens is dropped on account of a calamity that struck them in this world for their disbelief. Al-Baghawi gives that reason and adds a second. Completeness is mentioned, he says, because the trials that reach them in this world and the good deeds they do wipe nothing away for them. The Muyassar puts the result in a few words: none of it is forgiven them.",
+            "bn": "কামিলাতান, পুরোপুরি, এ কথা বলার দরকার কী ছিল? কুরতুবী বলেন, কুফরির কারণে দুনিয়ায় তাদের উপর যে বিপদ এসেছিল, তার খাতিরে বোঝার কোনো অংশ বাদ যায় না। বাগাভী এই কারণ দেন, সঙ্গে আরও একটি যোগ করেন। তাঁর মতে পূর্ণতার কথা বলা হয়েছে, কারণ দুনিয়ায় তাদের উপর আসা বিপদ-আপদ আর তাদের করা ভালো কাজ, কোনোটাই তাদের গুনাহ একটুও মোছে না। মুয়াসসার ফলটা বলে অল্প কথায়: এর কিছুই তাদের মাফ করা হবে না।"
+          },
+          {
+            "en": "So the word answers a hope that the account was partly settled beforehand, by suffering or by kindness. Al-Baghawi says this of them, the deniers who turned others from faith. On a believer's hardships, which he does not mention here, there is a sound narration, general and not tied to this verse by any commentary read here. In al-Bukhari (5641) the Prophet ﷺ says that a Muslim's tiredness, illness, worry and hurt, down to a thorn's prick, become a means by which Allah wipes away some of his sins. No one's illness may be read from this as a sign of sin. The reflection on 42:30 gives its wording.",
+            "bn": "কারও আশা থাকতে পারে, কষ্ট ভুগে বা ভালো কাজ করে হিসাবের খানিকটা আগেই চুকে গেছে। শব্দটা সেই আশার জবাব। বাগাভী কথাটা বলেছেন তাদের নিয়ে, যারা ওহী অস্বীকার করে অন্যদেরও ঈমান থেকে ফিরিয়েছিল। মুমিনের দুঃখকষ্ট নিয়ে তিনি এখানে কিছু বলেননি। সে বিষয়ে একটি সহীহ বর্ণনা আছে, তবে তা সাধারণ, এখানে দেখা কোনো তাফসীর তা এ আয়াতের সঙ্গে জোড়েনি। বুখারীতে (৫৬৪১) নবী ﷺ জানান, মুসলিমের ক্লান্তি, অসুখ, দুশ্চিন্তা ও কষ্ট, এমনকি কাঁটার একটা খোঁচা দিয়েও আল্লাহ তার কিছু গুনাহ মুছে দেন। তাই বলে কারও অসুখকে তার গুনাহের আলামত ধরে নেওয়া চলে না। হাদীসটির পুরো ভাষ্য আছে ৪২:৩০-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Some of Them, or Their Like",
+          "bn": "কিছু অংশ, নাকি সমপরিমাণ"
+        },
+        "p": [
+          {
+            "en": "The second half adds wa-min awzari lladhina yudillunahum: and of the burdens of those they misguide. How much is of? Some take the small word min as part of. Ma'arif al-Qur'an, commenting on 16:24 to 16:33 together, says the total of their own sins must fall on them in any case, and with it part of the evil consequence of their role in misguiding others. The abridged English of Ibn Kathir likewise has some of the burden of those who followed them.",
+            "bn": "দ্বিতীয় অংশে যোগ হয় ওয়া মিন আওযারিল্লাযীনা ইউদিল্লূনাহুম: আর যাদের তারা পথভ্রষ্ট করে, তাদের বোঝা থেকেও। এই 'থেকে' মানে কতটুকু? ছোট্ট শব্দ মিন-কে কেউ কেউ বোঝেন 'কিছু অংশ' অর্থে। মাআরিফুল কুরআন ১৬:২৪ থেকে ১৬:৩৩ একসঙ্গে আলোচনা করতে গিয়ে বলে, নিজেদের গুনাহের পুরোটা তো তাদের উপর পড়বেই, সঙ্গে পড়বে অন্যদের পথভ্রষ্ট করায় তাদের ভূমিকার মন্দ ফলেরও এক অংশ। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও আছে অনুসারীদের বোঝার কিছু অংশের কথা।"
+          },
+          {
+            "en": "Al-Qurtubi rules that sense out. Min here, he says, names the kind and does not divide it: the callers to misguidance carry the like of the burdens of those who followed them. He writes this directly after a report that speaks of the like of the followers' burdens. A part, or the like of the whole: the two readings stand. The verse gives no figure, and it does not say how many people that one reply reached.",
+            "bn": "কুরতুবী এ অর্থ মানেন না। তাঁর মতে মিন এখানে বোঝার ধরনটা জানায়, তাকে ভাগ করে না। গোমরাহির দিকে যারা ডাকে, তাদের উপর থাকে অনুসারীদের বোঝার সমান বোঝা। কথাটা তিনি লেখেন এমন এক বর্ণনার ঠিক পরে, যেখানে অনুসারীদের সমান বোঝার কথাই আছে। কিছু অংশ, নাকি পুরোটার সমান? দুটি পাঠই থাকল। আয়াত কোনো পরিমাণ বলে দেয় না। ওই একটা জবাব কত মানুষের কানে পৌঁছেছিল, তা-ও বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Follower Keeps His Own",
+          "bn": "অনুসারীর বোঝা তারই থাকে"
+        },
+        "p": [
+          {
+            "en": "Does the follower gain any relief from this? At-Tabari reports Mujahid's answer through several chains: they carry their own sins and the sins of those who obeyed them, and this lightens nothing of the punishment for those who obeyed them. Ibn Kathir closes his comment with the same report, and the Muyassar adds the point to its paraphrase, with nothing taken off their sins. The caller's load grows, and the follower's does not shrink.",
+            "bn": "এতে অনুসারীর ভার কি একটু কমে? তাবারী কয়েকটি সনদে মুজাহিদের জবাব আনেন: তারা নিজেদের গুনাহ বইবে, আর যারা তাদের কথা মেনেছে তাদের গুনাহও, অথচ যারা মেনেছে তাদের আযাব এতে একটুও হালকা হবে না। ইবন কাসীর তাঁর আলোচনা শেষ করেন এই বর্ণনা দিয়েই। মুয়াসসারও নিজের ব্যাখ্যায় কথাটা জুড়ে দেয়: তাদের গুনাহ থেকে কিছু না কমিয়ে। যে ডেকেছে তার ভার বাড়ে, কিন্তু যে সাড়া দিয়েছে তার ভার কমে না।"
+          },
+          {
+            "en": "How can anyone carry this, when no soul bears another's burden? Al-Qurtubi sends his reader back to his discussion of those words at the end of al-An'am, and the reflection on 6:164 takes them up. Ibn Kathir's wording here already points to an answer. What comes upon them, he says, is the sin of their own straying, and the sin of luring others and of those others following their lead. The luring was their own act. He and al-Qurtubi both set 29:13 beside this verse, and its reflection explains how a share comes by causing.",
+            "bn": "কেউ তো অন্যের বোঝা বহন করে না, তাহলে এরা বইবে কীভাবে? কুরতুবী এ প্রশ্নে পাঠককে ফিরিয়ে নেন সূরা আনআমের শেষ দিকে, যেখানে তিনি ওই কথার ব্যাখ্যা করেছেন। ৬:১৬৪-এর আলোচনায়ও তা আছে। ইবন কাসীরের এখানকার কথাতেই জবাবের একটা ইশারা মেলে। তিনি বলেন, তাদের উপর এসে পড়ে নিজেরা পথ হারানোর গুনাহ, আর অন্যদের ফুসলানোর ও সেই অন্যদের তাদের পেছনে চলার গুনাহ। ফুসলানোর কাজটা তাদের নিজেদেরই করা। তিনি ও কুরতুবী দুজনেই এ আয়াতের পাশে রাখেন ২৯:১৩। কারণ হওয়ার সূত্রে ভাগ কীভাবে আসে, তা সেখানকার আলোচনায় আছে।"
+          },
+          {
+            "en": "Ibn Kathir and al-Baghawi attach a narration to this verse, al-Baghawi with his own chain to Abu Hurayra (RA), and Muslim records it in his Sahih (2674). Whoever calls to guidance has a reward like that of those who follow him; whoever calls to misguidance has a sin like theirs; and in neither case do the followers lose any of their own. The reflection on 16:88 quotes it whole. Al-Qurtubi cites a similar wording and says Muslim recorded its meaning. At-Tabari relays a version through ar-Rabi', without a grading, and it is only mentioned here.",
+            "bn": "ইবন কাসীর ও বাগাভী এ আয়াতের সঙ্গে একটি হাদীস আনেন, বাগাভী আনেন আবু হুরাইরা (রাঃ) পর্যন্ত তাঁর নিজের সনদে। মুসলিম তাঁর সহীহ গ্রন্থে (২৬৭৪) তা বর্ণনা করেছেন। হিদায়াতের দিকে যে ডাকে, সে অনুসারীদের মতোই সওয়াব পায়। গোমরাহির দিকে যে ডাকে, তার গুনাহও হয় অনুসারীদের মতোই। কোনো ক্ষেত্রেই অনুসারীদের নিজেদের পাওনা থেকে কিছু কমে না। পুরো হাদীসটি আছে ১৬:৮৮-এর আলোচনায়। কুরতুবী কাছাকাছি একটি ভাষ্য এনে বলেন, মুসলিম এর মর্ম বর্ণনা করেছেন। তাবারী রবী'র সূত্রে একটি ভাষ্য আনেন, কোনো মান উল্লেখ করেন না, তাই এখানে তার শুধু উল্লেখ থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Knowledge Was Missing",
+          "bn": "জ্ঞান ছিল না কার"
+        },
+        "p": [
+          {
+            "en": "Bi-ghayri 'ilm, without knowledge: but whose? Al-Qurtubi says the misleaders'. They mislead people, he writes, out of ignorance of the sins this brings upon them, for had they known, they would not have misled. On this reading the speaker has no idea what he is taking on. The verse does not turn that into an excuse. He did not know the weight, and it still says that he will carry it.",
+            "bn": "বিগাইরি ইলম, জ্ঞান ছাড়া। কিন্তু কার জ্ঞান? কুরতুবীর মতে, যারা পথভ্রষ্ট করে তাদের। তিনি লেখেন, এতে নিজেদের ঘাড়ে কত গুনাহ চাপছে, তা না জেনেই তারা মানুষকে পথভ্রষ্ট করে। জানলে তারা এ কাজ করত না। এ পাঠে বক্তা টেরই পায় না, সে কী কাঁধে তুলছে। তবে আয়াত এটাকে অজুহাত বানায় না। ওজনটা সে জানত না, তবু আয়াত বলছে, বইতে তাকে হবেই।"
+          },
+          {
+            "en": "As-Sa'di says the misled. These are the burdens of the imitators, who have no knowledge except what they were called to, so the callers bear the sin of what they called them to. Those who do know are another matter: each stands alone with his own crime, because he knew what the callers knew. The line he draws runs among the listeners. He does not say here that the imitator goes free, and Mujahid's report, given above, says the punishment of those who obeyed is not lightened.",
+            "bn": "সা'দীর মতে, যাদের পথভ্রষ্ট করা হয় তাদের। এ হলো অনুকরণকারীদের বোঝা, যাদের যেদিকে ডাকা হয়েছে তার বাইরে কোনো জ্ঞান নেই। তাই যেদিকে ডাকা হয়েছে, তার গুনাহ আহ্বানকারীরাই বইবে। যারা জানে, তাদের কথা আলাদা। তারা প্রত্যেকে নিজের অপরাধে নিজেই দায়ী, কারণ আহ্বানকারীরা যা জানত, তারাও তা জানত। তিনি দাগটা টানেন শ্রোতাদের মাঝখানে। তবে অনুকরণকারী ছাড়া পেয়ে যায়, এমন কথা তিনি এখানে বলেন না। আর উপরে মুজাহিদের বর্ণনায় আছে, যারা কথা মেনেছে তাদের আযাব হালকা হবে না।"
+          },
+          {
+            "en": "Al-Baghawi takes the phrase as without proof: they turn people from faith and have no argument to show for it. His gloss looks at the claim itself. At-Tabari repeats the verse's words in his paraphrase and does not say whose ignorance is meant. So three readings stand, and no choice is made between them here. They can also meet in a single scene, where a claim with no proof behind it is made by someone who does not know its cost and believed by someone who cannot test it.",
+            "bn": "বাগাভী কথাটা বোঝেন 'দলিল ছাড়া' অর্থে: তারা মানুষকে ঈমান থেকে ফেরায়, অথচ দেখানোর মতো কোনো প্রমাণ তাদের হাতে নেই। তাঁর নজর দাবিটার উপর। তাবারী নিজের ব্যাখ্যায় আয়াতের শব্দই ফিরিয়ে আনেন, কার অজ্ঞতার কথা তা বলেন না। তাই তিনটি পাঠই থাকল, এখানে কোনোটিকে বেছে নেওয়া হলো না। একই দৃশ্যে তিনটি মিলেও যেতে পারে: দাবির পেছনে কোনো দলিল নেই, যে বলছে সে এর দাম জানে না, আর যে মেনে নিচ্ছে তার যাচাই করার সাধ্য নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Load Stacked by Hand",
+          "bn": "নিজের হাতে তোলা বোঝা"
+        },
+        "p": [
+          {
+            "en": "The verse closes with ala sa'a ma yazirun: how evil is that which they bear. At-Tabari explains it as the sin they commit and the weight they take upon themselves. The Muyassar says: how ugly are the sins they carry. As-Sa'di draws the picture out, a load that weighs down their backs, made of their own burden and the burden of those they misled. The two halves of the verse meet on one back.",
+            "bn": "আয়াত শেষ হয় এভাবে: আলা সাআ মা ইয়াযিরূন, শোনো, কী মন্দ সেই বোঝা যা তারা বয়! তাবারী এর ব্যাখ্যা করেন: যে গুনাহ তারা করে, আর যে ভার তারা নিজেদের উপর নেয়, তা কতই না মন্দ। মুয়াসসার বলে, তারা যে গুনাহ বইছে তা কত কুৎসিত। সা'দী ছবিটা আরও খুলে দেন: পিঠ নুইয়ে দেওয়া এক ভার, যাতে আছে তাদের নিজেদের বোঝা আর যাদের তারা পথভ্রষ্ট করেছে তাদের বোঝা। আয়াতের দুই অংশ এসে মেলে একই পিঠে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an speaks of people piling these sins up on their own shoulders, and calls it a terribly evil burden. In that picture the loading is going on now, and the carrying comes later. At-Tabari also relays from Zayd ibn Aslam something he said had reached him, about a denier's ugly deed that mounts its owner. It is not presented as a saying of the Prophet ﷺ, and the reflection on 6:31 tells a report of that kind.",
+            "bn": "মাআরিফুল কুরআন বলে, মানুষগুলো এসব গুনাহ নিজেদের কাঁধে স্তূপ করে তুলছে, আর এ এক ভয়ানক মন্দ বোঝা। এ ছবিতে বোঝা তোলার কাজটা চলছে এখনই, বওয়ার পালা আসবে পরে। তাবারী যায়দ ইবন আসলামের একটি কথাও আনেন, যা তাঁর কাছে পৌঁছেছিল বলে তিনি জানান: অস্বীকারকারীর কুৎসিত আমল তার মালিকের পিঠে চড়ে বসে। একে নবী ﷺ-এর হাদীস হিসেবে আনা হয়নি। এ ধরনের একটি বর্ণনা আছে ৬:৩১-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before I Pass It On",
+          "bn": "অন্যকে বলার আগে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the deniers of Makka who called the revelation legends of the former peoples and turned others from faith. It licenses nothing against any living person or community. None of the commentaries read here names a living person or group as those who misguide, and this article names none. No one may read the verse over a teacher, a preacher or a community today as if it were a sentence already passed. Whose burden is whose is for Allah to judge.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি মক্কার সেই অস্বীকারকারীদের বর্ণনা দেয়, যারা ওহীকে পূর্ববর্তীদের কল্পকাহিনি বলেছিল আর অন্যদের ঈমান থেকে ফিরিয়েছিল। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এখানে দেখা কোনো তাফসীর জীবিত কোনো ব্যক্তি বা দলের নাম ধরে বলেনি যে এরাই পথভ্রষ্টকারী, এ লেখাও কারও নাম নেয় না। আজকের কোনো শিক্ষক, বক্তা বা সম্প্রদায়কে এ আয়াত শুনিয়ে রায় দিয়ে ফেলার অধিকার কারও নেই। কার বোঝা কার, সে বিচার আল্লাহর।"
+          },
+          {
+            "en": "Turned inward, the three readings of without knowledge become three questions, though it is this article that draws them. Do I know what I am taking on when I speak about Allah's Book? Does the person listening have any way to check me, or only my word? Have I any proof? A verse repeated with the wrong meaning, a saying forwarded as the Prophet's ﷺ because it sounded fine, a confident reply about something I never looked up: each one skips all three.",
+            "bn": "নিজের দিকে ফেরালে 'জ্ঞান ছাড়া' কথাটার তিন পাঠ তিনটি প্রশ্ন হয়ে দাঁড়ায়। প্রশ্নগুলো অবশ্য এ লেখার, তাফসীরকারদের নয়। আল্লাহর কিতাব নিয়ে কথা বলার সময় আমি কি জানি, কী কাঁধে তুলছি? যিনি শুনছেন, তাঁর কি আমাকে যাচাই করার উপায় আছে, নাকি আমার মুখের কথাই তাঁর সম্বল? আমার হাতে কি কোনো দলিল আছে? ভুল অর্থে বলে বেড়ানো একটা আয়াত, শুনতে ভালো লেগেছে বলে নবী ﷺ-এর নামে ফরওয়ার্ড করা একটা কথা, না দেখেই জোর গলায় দেওয়া একটা জবাব: প্রতিটিই এ তিন প্রশ্ন এড়িয়ে যায়।"
+          },
+          {
+            "en": "A thing sent on keeps moving after its sender has forgotten it. What I can do is go back while I am able: tell the people I told that I was wrong, correct the post where it stands, and say I do not know when I do not. The narration's first half remains too, and it is generous. Calling someone to guidance brings a reward like theirs, and takes nothing from them. So the verse is no reason to fall silent about good, only a reason to know first what I am saying.",
+            "bn": "ছড়িয়ে দেওয়া কথা চলতেই থাকে, যে ছড়িয়েছে সে ভুলে যাওয়ার পরেও। আমি যা পারি তা হলো, সময় থাকতে ফিরে যাওয়া: যাদের বলেছিলাম তাদের জানানো যে আমার ভুল হয়েছিল, পোস্টটা যেখানে আছে সেখানেই শুধরে দেওয়া, আর না জানলে 'জানি না' বলা। হাদীসটির প্রথম অর্ধেকও ভোলার নয়, সেখানে আছে বড় সুসংবাদ। কাউকে হিদায়াতের দিকে ডাকলে তার সমান সওয়াব মেলে, অথচ তার ভাগ থেকে কিছু কমে না। তাই ভালো কথা বলা থামিয়ে দিতে এ আয়াত বলে না। শুধু মনে করিয়ে দেয়, কী বলছি তা যেন আগে জেনে নিই।"
+          }
+        ]
+      }
+    ]
+  },
   "16:26": {
     "sections": [
       {

@@ -64953,6 +64953,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Never aim these words at another person. Let a repeated warning reach you instead, and answer it now, while what threatens you is near but has not yet arrived.",
     "lessonBn": "এ কথা কখনো অন্য কারও দিকে ছুড়ে দেবেন না। বারবার আসা সতর্কবাণী নিজের মনে পৌঁছাতে দিন, আর বিপদ কাছে এলেও এসে পড়ার আগেই তার জবাব দিন।"
+  },
+  "16:25": {
+    "reflectionEn": "They said two words about the Qur'an, legends of old, and the talk moved on. The verse follows those words to the Day of Resurrection and shows what they weigh. The ones who said them carry their own burdens, every bit, and with them burdens from the people they turned away. Those people are not let off either. It speaks of the deniers of Makka, and it is not mine to read over anyone I disagree with. What I can do is look at what I hand on. I repeat things about my faith that I never checked, and somebody believes them because I was the one who said so. Do I know what I am picking up when I open my mouth?",
+    "reflectionBn": "কুরআন সম্পর্কে তারা বলেছিল ছোট্ট একটা কথা: আগের লোকদের কল্পকাহিনি। বলেই কথা ঘুরে গেল অন্যদিকে। আয়াতটি সেই কথার পিছু নিয়ে পৌঁছে যায় কিয়ামতের দিনে, আর দেখায় তার ওজন কত। যারা বলেছিল, তারা নিজেদের বোঝা বইবে পুরোটাই, সঙ্গে বইবে তাদের বোঝা থেকেও, যাদের তারা ফিরিয়ে দিয়েছিল। যারা ফিরে গিয়েছিল, তারাও ছাড়া পায় না। কথাটা মক্কার অস্বীকারকারীদের নিয়ে। যার সঙ্গে আমার মতে মেলে না, তাকে এ আয়াত শোনানোর অধিকার আমার নেই। আমি বরং দেখতে পারি, নিজে কী ছড়াচ্ছি। দ্বীনের এমন কত কথা আমি বলে বেড়াই, যা কখনো যাচাই করিনি। কেউ না কেউ তা বিশ্বাস করে শুধু আমি বলেছি বলে। মুখ খোলার সময় কোন বোঝা কাঁধে তুলছি, তা কি আমি জানি?",
+    "pointsEn": [
+      "What have I repeated about the Qur'an or my religion this month without checking where it came from?",
+      "Who takes my word on matters of faith because they have no way to check it, and how careful am I with them?",
+      "Is there something wrong I once passed on that I could still go back and correct with the people who heard it from me?",
+      "When I am asked something I do not know, can I say so, or do I fill the silence with a guess?",
+      "What one true thing could I learn well this week and then share with someone?"
+    ],
+    "pointsBn": [
+      "এ মাসে কুরআন বা দ্বীন নিয়ে এমন কী কী বলেছি, যার উৎস একবারও খুঁজে দেখিনি?",
+      "যাচাই করার উপায় নেই বলে দ্বীনের ব্যাপারে কে কে আমার মুখের কথাই মেনে নেয়? তাদের বেলায় আমি কতটা সাবধান?",
+      "এমন কোনো ভুল কথা কি আছে, যা একসময় ছড়িয়েছি, অথচ যাদের বলেছিলাম তাদের কাছে গিয়ে এখনো শুধরে দেওয়া যায়?",
+      "যা জানি না তা নিয়ে কেউ জিজ্ঞেস করলে কি বলতে পারি 'জানি না', নাকি আন্দাজে কিছু একটা বলে দিই?",
+      "এ সপ্তাহে কোন একটা সত্য কথা ভালো করে শিখে কারও সঙ্গে ভাগ করে নিতে পারি?"
+    ],
+    "lessonEn": "Check before you pass on anything about your religion, because people who trust you may act on it. Correct what you got wrong, and hand on what is true.",
+    "lessonBn": "দ্বীনের কোনো কথা অন্যকে বলার আগে যাচাই করে নিন, কারণ আপনাকে যারা বিশ্বাস করে তারা সেটা ধরেই চলতে পারে। ভুল বলে থাকলে শুধরে দিন, আর যা সত্য তা-ই পৌঁছে দিন।"
   }
 };
 
