@@ -1491,6 +1491,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "44:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words, Then the Reason",
+          "bn": "তিন শব্দে আদেশ, তারপর কারণ"
+        },
+        "p": [
+          {
+            "en": "Wa-truki l-bahra rahwan, innahum jundun mughraqun: and leave the sea in stillness; indeed, they are an army to be drowned. The verse is six Arabic words. The first three are a command to Musa (AS) about the sea, and the last three give the reason, a statement about the men coming behind him. The verse before it told him to set out by night with Allah's servants and warned that they would be pursued (44:23). Here that pursuit is answered. The commentaries read here spend most of their words on a single term, rahwan.",
+            "bn": "ওয়াতরুকিল বাহরা রাহওয়া, ইন্নাহুম জুনদুম মুগরাকূন: আর সমুদ্রকে স্থির অবস্থায় রেখে দাও, নিশ্চয়ই তারা এমন এক বাহিনী যাদের ডুবিয়ে দেওয়া হবে। আয়াতটি আরবিতে ছয়টি শব্দ। প্রথম তিনটি শব্দে সমুদ্র নিয়ে মূসা (আঃ)-এর প্রতি আদেশ। শেষ তিনটি শব্দে তার কারণ, পেছনে ধেয়ে আসা লোকগুলোর পরিণতির কথা। আগের আয়াতে তাঁকে বলা হয়েছিল আল্লাহর বান্দাদের নিয়ে রাতে বেরিয়ে পড়তে, আর জানিয়ে দেওয়া হয়েছিল যে তাদের পিছু নেওয়া হবে (৪৪:২৩)। সেই ধাওয়ার জবাব মেলে এখানে। যে তাফসীরগুলো এখানে দেখা হয়েছে, সেগুলোর বেশির ভাগ কথা একটি শব্দ ঘিরে: রাহওয়ান।"
+          },
+          {
+            "en": "Between the two verses something is left unsaid, and at-Tabari supplies it. If these words were spoken after the crossing, he writes, then the passage has an omission, which he fills like this: Musa set out with My servants by night and crossed the sea with them, and We said to him, after he had crossed it and wished to return it to the form it had before it split, leave it rahwan. A whole crossing lies folded between 44:23 and 44:24. Other surahs give the command for it (20:77) and the parting of the water (26:63), so it is not retold here.",
+            "bn": "দুই আয়াতের মাঝখানে কিছু কথা উহ্য আছে, তাবারী তা ধরিয়ে দেন। তিনি লেখেন, কথাটা যদি সমুদ্র পার হওয়ার পরে বলা হয়ে থাকে, তবে বাক্যের ভেতরে একটা অংশ না বলা রয়ে গেছে। সেই অংশ তিনি বসিয়ে দেন এভাবে: মূসা আমার বান্দাদের নিয়ে রাতে বের হলেন, তাদের নিয়ে সমুদ্র পার হলেন। পার হওয়ার পর তিনি যখন সমুদ্রকে ফেটে যাওয়ার আগের চেহারায় ফিরিয়ে নিতে চাইলেন, তখন আমি তাঁকে বললাম, একে রাহওয়ান অবস্থায় রেখে দাও। অর্থাৎ ৪৪:২৩ আর ৪৪:২৪ আয়াতের ফাঁকে গোটা একটা পারাপার ভাঁজ হয়ে আছে। তার আদেশ এসেছে অন্য সূরায় (২০:৭৭), পানি ভাগ হওয়ার কথাও (২৬:৬৩)। তাই এখানে তা আর বলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turning Back With the Staff",
+          "bn": "লাঠি হাতে ফিরে দাঁড়ানো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari relates the setting from Qatada through two chains. In one, when the last of the Children of Israel had come out, the prophet of Allah wished to strike the sea with his staff so that it would go back as it had been, for fear that Pharaoh's people would reach them. In the other, once he had crossed he turned to strike the sea so that it would close up, fearing that Pharaoh and his troops would follow him. Then came the words of this verse. Al-Baghawi and al-Qurtubi carry the same account from Qatada.",
+            "bn": "ঘটনার পটভূমি তাবারী এনেছেন কাতাদার কাছ থেকে, দুটি সনদে। একটিতে আছে, বনী ইসরাঈলের শেষ মানুষটি উঠে আসার পর আল্লাহর নবী লাঠি দিয়ে সমুদ্রে আঘাত করতে চাইলেন, যাতে তা আগের মতো হয়ে যায়। তাঁর ভয় ছিল, ফেরাউনের লোকেরা তাদের ধরে ফেলবে। অন্যটিতে আছে, পার হয়ে তিনি ঘুরে দাঁড়ালেন সমুদ্রে আঘাত করতে, যাতে পানি আবার জুড়ে যায়। তাঁর আশঙ্কা ছিল, ফেরাউন আর তার সৈন্যরা পিছু পিছু চলে আসবে। তখনই এল এ আয়াতের কথা। বাগাভী আর কুরতুবীও কাতাদা থেকে একই বিবরণ এনেছেন।"
+          },
+          {
+            "en": "Ibn Kathir tells it in his own words and makes the purpose plain: the closed sea would stand as a barrier between them and Pharaoh, so that he could not reach them. Ma'arif al-Qur'an, following him, says that Musa (AS) naturally desired the sea to return to its original state. These are accounts given by the commentators; the verse itself does not mention the staff. They agree, though, about what moved him. He was thinking of the people he had just brought out, and of how to keep them from being caught.",
+            "bn": "ইবন কাসীর ঘটনাটা নিজের ভাষায় বলেন, আর উদ্দেশ্যটা খুলে দেন: সমুদ্র মিলে গেলে তা তাদের আর ফেরাউনের মাঝখানে আড়াল হয়ে দাঁড়াত, সে আর তাদের কাছে পৌঁছাতে পারত না। তাঁর সূত্র ধরে মাআরিফুল কুরআন বলে, মূসা (আঃ) স্বভাবতই চেয়েছিলেন সমুদ্র আগের অবস্থায় ফিরে যাক। এগুলো তাফসীরকারদের দেওয়া বিবরণ, আয়াতে লাঠির কথা নেই। তবে কোন চিন্তা তাঁকে নাড়া দিয়েছিল, সে বিষয়ে তাঁরা একমত। যে মানুষগুলোকে তিনি এইমাত্র বের করে আনলেন, তাঁর ভাবনা ছিল তাদের নিয়েই। কীভাবে তাদের ধরা পড়া থেকে বাঁচানো যায়।"
+          },
+          {
+            "en": "None of these texts treats the wish as a fault, and neither does this reflection. A man answerable for a whole people has reached the far side, and he looks back to secure them with the means Allah had already put in his hand. What he receives is an instruction and a piece of good news. Both halves of the verse meet his concern: the first tells him what to do about the sea, and the second tells him why the sea need not be shut.",
+            "bn": "এই চাওয়াকে কোনো তাফসীরই দোষ হিসেবে দেখেনি, এ লেখাও দেখছে না। গোটা একটা জাতির দায়িত্ব যাঁর কাঁধে, তিনি ওপারে পৌঁছে পেছনে তাকিয়েছেন। আল্লাহ যে উপায় আগেই তাঁর হাতে তুলে দিয়েছেন, তা দিয়েই তিনি তাদের নিরাপদ করতে চান। জবাবে তিনি পেলেন একটি নির্দেশ আর একটি সুসংবাদ। আয়াতের দুই অংশই তাঁর উদ্বেগের উত্তর। প্রথম অংশ বলে দেয় সমুদ্র নিয়ে কী করতে হবে। দ্বিতীয় অংশ বলে দেয় কেন সমুদ্র বন্ধ করার দরকার নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As It Was When Crossed",
+          "bn": "পার হওয়ার সময় যেমন ছিল"
+        },
+        "p": [
+          {
+            "en": "What, then, is rahw? At-Tabari says the people of interpretation differed over it, and he lists their answers. The first is to leave the sea in the form and state it was in. Through one chain Ibn 'Abbas (RA) explains it so: rahw is that it be left as it was, for they will not come out beyond it. In that short gloss the two halves of the verse are already tied together. The sea can stay as it is, because those who enter it are not going to reach the other shore.",
+            "bn": "তাহলে রাহও মানে কী? তাবারী বলেন, এ নিয়ে তাফসীরবিদদের মধ্যে মতভেদ আছে, আর তিনি তাঁদের উত্তরগুলো একে একে সাজান। প্রথম উত্তর: সমুদ্র যে চেহারায়, যে অবস্থায় ছিল, সেভাবেই রেখে দাও। একটি সনদে ইবন আব্বাস (রাঃ) কথাটা বুঝিয়ে দেন এভাবে: রাহও হলো যেমন ছিল তেমনই ছেড়ে দেওয়া, কারণ তারা এর ওপারে বেরিয়ে আসতে পারবে না। ছোট এই ব্যাখ্যাতেই আয়াতের দুই অংশ এক সুতায় গাঁথা হয়ে যায়। সমুদ্র যেমন আছে থাকুক, যারা এতে নামবে তারা তো ওপারে পৌঁছাবেই না।"
+          },
+          {
+            "en": "Others say much the same in their own words. Al-Baghawi: still, in its state and form, after you struck it and entered it; do not order it to go back, leave it until Pharaoh's people enter. The root sense of rahw, he adds, is stillness, and he quotes Muqatil that the sea is called here by the verbal noun itself, meaning a sea that has stillness. The Muyassar says: as it was when you travelled it, still and not in turmoil. As-Sa'di needs one word, bi-halihi, in its state.",
+            "bn": "অন্যরা নিজেদের ভাষায় প্রায় একই কথা বলেন। বাগাভীর ব্যাখ্যা: তুমি আঘাত করে ভেতরে ঢোকার পর সমুদ্র যে অবস্থায় ছিল, সেই অবস্থায় স্থির। তাকে ফিরে যেতে বোলো না, ফেরাউনের লোকেরা ঢোকা পর্যন্ত রেখে দাও। তিনি যোগ করেন, রাহও শব্দের মূল অর্থ স্থিরতা। মুকাতিলের একটা কথাও তিনি আনেন: এখানে সমুদ্রকে ডাকা হয়েছে খোদ ক্রিয়ামূল দিয়ে, মানে স্থিরতাওয়ালা সমুদ্র। মুয়াসসারের ভাষায়: তুমি যখন এ পথে চলেছিলে তখন যেমন ছিল তেমন, শান্ত, উত্তাল নয়। সা'দীর লাগে একটি মাত্র শব্দ, বিহালিহি, অর্থাৎ যে অবস্থায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Called a Path, Level, Dry",
+          "bn": "কেউ বলেন পথ, কেউ শুকনো"
+        },
+        "p": [
+          {
+            "en": "Beside this stand glosses that describe the way through rather than the water. At-Tabari reports that Ibn 'Abbas (RA) asked Ka'b about the word, and Ka'b answered: a path. Al-Qurtubi gives that meaning from Ibn 'Abbas himself, and from al-Hasan too. Another group said easy, level ground; ar-Rabi', ad-Dahhak and Ibn Zayd are named for it. A third group said dry. This comes from 'Ikrima and Mujahid, and al-Qurtubi links 'Ikrima's answer to the dry path of 20:77, which Musa (AS) was told to strike for his people.",
+            "bn": "এর পাশে আরও কিছু ব্যাখ্যা আছে, যেগুলো পানির নয়, পানির ভেতরের রাস্তার বর্ণনা দেয়। তাবারী জানান, ইবন আব্বাস (রাঃ) শব্দটির অর্থ কা'বকে জিজ্ঞেস করেছিলেন, আর কা'ব বলেছিলেন: পথ। কুরতুবী এ অর্থ খোদ ইবন আব্বাস থেকেও এনেছেন, হাসান থেকেও। আরেক দল বলেছেন সহজ, সমতল জায়গা। এ মতে নাম আছে রাবী, দাহহাক আর ইবন যায়দের। তৃতীয় দল বলেছেন শুকনো। কথাটা এসেছে ইকরিমা আর মুজাহিদ থেকে। ইকরিমার উত্তরকে কুরতুবী মেলান ২০:৭৭ আয়াতের শুকনো পথের সঙ্গে, নিজের লোকদের জন্য যে পথ করে নিতে মূসা (আঃ)-কে বলা হয়েছিল।"
+          },
+          {
+            "en": "The lists are less separate than they look. At-Tabari files Ka'b's path under the first answer, leaving the sea in its state. When 'Ikrima says dry, his sentence goes on: in the form it had after he struck it; do not order it to go back, leave it until the last of them enters. Qatada joins both in one phrase, as it is, a dry path. The early voices were largely looking at the same scene. One speaks of the water standing quiet, another of the road between, another of the ground underfoot.",
+            "bn": "তালিকাগুলো দেখতে যত আলাদা, আসলে তত আলাদা নয়। কা'বের 'পথ' কথাটা তাবারী রেখেছেন প্রথম উত্তরের ঘরেই, যেখানে সমুদ্রকে আগের অবস্থায় রেখে দেওয়ার কথা। ইকরিমা যখন বলেন শুকনো, তাঁর বাক্য সেখানে থামে না: তিনি আঘাত করার পর যে চেহারা হয়েছিল সেই চেহারায়, একে ফিরে যেতে বোলো না, তাদের শেষ লোকটি ঢোকা পর্যন্ত রেখে দাও। কাতাদা দুটোকে একটি বাক্যাংশে জুড়ে দেন: যেমন আছে তেমন, শুকনো পথ। আগের যুগের এই মানুষগুলো মোটের উপর একই দৃশ্য দেখছিলেন। কেউ বলছেন থমকে থাকা পানির কথা, কেউ মাঝখানের রাস্তার কথা, কেউ পায়ের নিচের মাটির কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Still and Parted Meet",
+          "bn": "স্থির আর ফাঁকা যেখানে মেলে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari still chooses. The soundest view, he says, is that the sea was to be left in the state it was in when Musa (AS) travelled it, because rahw in the speech of the Arabs is stillness. He brings a line of old poetry in which a mother goes out rahwan to a festival, and explains: in calm. Then he shows that his choice costs the others nothing. If the sea was left still and unstirred, there is no doubt that it was also level and a dry path, because that is how it was when the Children of Israel crossed it.",
+            "bn": "তবু তাবারী একটি মত বেছে নেন। তাঁর কাছে সবচেয়ে সঠিক কথা হলো, মূসা (আঃ) পথ চলার সময় সমুদ্র যে অবস্থায় ছিল, সেভাবেই তাকে রেখে দিতে বলা হয়েছে। কারণ আরবদের ভাষায় রাহও মানে স্থিরতা। তিনি পুরোনো কবিতার একটি চরণ আনেন, যেখানে এক মা রাহওয়ান অবস্থায় উৎসবে বের হন, আর বুঝিয়ে দেন: শান্তভাবে। তারপর দেখান, এ মত নিলে অন্যগুলো বাদ পড়ে না। সমুদ্র যদি স্থির থাকে, তাকে যদি নাড়া দেওয়া না হয়, তবে তা যে সমতল আর শুকনো পথও ছিল, তাতে সন্দেহ নেই। কেননা বনী ইসরাঈল যখন পার হয়েছিল, তখন তা এমনই ছিল।"
+          },
+          {
+            "en": "Al-Qurtubi also calls still the meaning known in the language, and gives an example: the Arabs say that the horses came rahwan, meaning quietly. But he records another gloss as well, munfarijan, parted or opened out, which he gives from Mujahid among others. Some, he notes, denied that rahw comes from stillness at all; for them it is the gap between two things. Here the senses seem to pull apart. One describes water that has stopped moving, the other a space where the water is not.",
+            "bn": "কুরতুবীও বলেন, ভাষায় শব্দটির পরিচিত অর্থ স্থির। উদাহরণও দেন: আরবরা বলে ঘোড়াগুলো রাহওয়ান এল, মানে শান্তভাবে এল। তবে তিনি আরেকটি ব্যাখ্যাও লিখে রাখেন, মুনফারিজান, অর্থাৎ ফাঁক হয়ে যাওয়া, খুলে যাওয়া। মুজাহিদসহ কয়েকজনের কাছ থেকে তিনি এটি এনেছেন। তিনি জানান, কেউ কেউ তো মানতেই চাননি যে রাহও স্থিরতা থেকে এসেছে। তাঁদের কাছে এটি দুই জিনিসের মাঝখানের ফাঁক। এখানে এসে মনে হয় অর্থগুলো দুই দিকে টানছে। একটি বলছে থেমে যাওয়া পানির কথা, অন্যটি বলছে সেই জায়গার কথা যেখানে পানি নেই।"
+          },
+          {
+            "en": "He also quotes a reconciliation from Ibn 'Arafa. The two words differ, but they return to one meaning, because when the sea's flow comes to rest, it opens; and so it was for Musa (AS). The abridged English Ibn Kathir keeps both at once, quiet and divided. A reader need not settle the dictionary question to hear the command. On either account the sea is to stay as it is, with the way through it open.",
+            "bn": "দুটোকে মিলিয়ে দেওয়ার একটি কথাও তিনি আনেন ইবন আরাফার কাছ থেকে। শব্দ দুটি আলাদা, কিন্তু ফিরে যায় একটি অর্থেই। কারণ সমুদ্রের স্রোত যখন থামে, তখনই তা ফাঁক হয়, আর মূসা (আঃ)-এর জন্য তা-ই হয়েছিল। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ দুটো অর্থই একসঙ্গে রাখে: শান্ত ও বিভক্ত। আদেশটা বুঝতে পাঠককে অভিধানের এই প্রশ্নের মীমাংসা করতে হয় না। যে অর্থই ধরা হোক, সমুদ্র যেমন আছে তেমনই থাকবে, আর তার ভেতরের পথ খোলা থাকবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or a Calm in His Step",
+          "bn": "নাকি স্থিরতা তাঁর চলায়"
+        },
+        "p": [
+          {
+            "en": "There is one more possibility, and it moves the word from the sea to the man. Al-Harawi allowed, and al-Qushayri said likewise, that rahwan may describe Musa (AS): go calmly, at your ease. On this reading, al-Qurtubi explains, the stillness belongs to him and his people and not to the sea. Usage has room for it. Al-Qurtubi quotes al-Jawhari that one says do that rahwan, meaning quietly and at your own pace. Beside it he sets the first reading, in which the sea is left still.",
+            "bn": "আরও একটি সম্ভাবনা আছে, আর তাতে শব্দটি সমুদ্র থেকে সরে মানুষটির দিকে চলে আসে। হারাবীর মতে রাহওয়ান মূসা (আঃ)-এর বর্ণনাও হতে পারে, কুশাইরীও তা-ই বলেছেন: শান্তভাবে চলো, ধীরেসুস্থে। কুরতুবী বুঝিয়ে দেন, এভাবে পড়লে স্থিরতা তাঁর ও তাঁর লোকদের, সমুদ্রের নয়। ভাষার ব্যবহারেও এর জায়গা আছে। কুরতুবী জাওহারীর কথা আনেন: কাউকে বলা হয় কাজটা রাহওয়ান করো, মানে শান্তভাবে, নিজের গতিতে। এর পাশেই তিনি রাখেন প্রথম পাঠটি, যেখানে সমুদ্রকেই স্থির রেখে দেওয়া হয়।"
+          },
+          {
+            "en": "This reflection settles nothing between the two readings, but it notices that they send Musa (AS) the same way. A short gloss that Ibn Kathir gives from Ibn 'Abbas (RA) looks in both directions; the English abridgement renders it leave it as it is and keep moving. The sea stays behind in its quiet, and the people walk ahead. Whether the calm is in the water or in the walkers, nothing in the verse asks him to strike again.",
+            "bn": "দুই পাঠের কোনটি ঠিক, এ লেখা সে রায় দিচ্ছে না। শুধু খেয়াল করছে, দুটোই মূসা (আঃ)-কে একই দিকে পাঠায়। ইবন কাসীর ইবন আব্বাস (রাঃ) থেকে ছোট একটি ব্যাখ্যা এনেছেন, যার চোখ দুই দিকেই। সংক্ষিপ্ত ইংরেজি সংস্করণে তার অনুবাদ: যেমন আছে তেমন রেখে দাও, আর চলতে থাকো। সমুদ্র নিজের স্তব্ধতা নিয়ে পেছনে পড়ে থাকে, মানুষগুলো সামনে হাঁটে। স্থিরতা পানিতে হোক বা পথিকের পায়ে, আয়াতের কোথাও তাঁকে আবার আঘাত করতে বলা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "News to Settle a Heart",
+          "bn": "মন শান্ত করার খবর"
+        },
+        "p": [
+          {
+            "en": "The second half of the verse is news. At-Tabari unfolds it so that the doer is named: Pharaoh and his people are an army whom Allah will drown in the sea. Al-Baghawi says Musa (AS) was told this so that his heart would be at rest about leaving the sea as he had crossed it. Al-Qurtubi says it was li-yaskuna qalbuhu, so that his heart would grow still, and he had used the same root to explain the sea. The pairing is our observation, not his: a quiet sea, and a quieted heart.",
+            "bn": "আয়াতের দ্বিতীয় অংশ একটি খবর। তাবারী কথাটা খুলে বলেন এমনভাবে যে কাজটা কার, তা স্পষ্ট হয়ে যায়: ফেরাউন আর তার লোকেরা এমন এক বাহিনী, যাদের আল্লাহ সমুদ্রে ডুবিয়ে দেবেন। বাগাভী বলেন, মূসা (আঃ)-কে এ কথা জানানো হলো, যাতে সমুদ্রকে পার হওয়ার সময়ের মতো রেখে আসতে তাঁর মন নিশ্চিন্ত থাকে। কুরতুবীর ভাষায়, লিইয়াসকুনা কালবুহু, যাতে তাঁর মন স্থির হয়। সমুদ্রের অর্থ বোঝাতেও তিনি এই একই ধাতুর শব্দ ব্যবহার করেছেন। দুটোকে পাশাপাশি রাখা আমাদের পর্যবেক্ষণ, তাঁর কথা নয়: শান্ত সমুদ্র, আর শান্ত হওয়া মন।"
+          },
+          {
+            "en": "Ibn Kathir calls the words good news, and adds that Musa (AS) would neither fear being overtaken nor be afraid, which is the wording of the promise in 20:77. That promise came with the command to set out, and it holds on the far shore too. In 44:23 he was told that they would be pursued. Now he is told how the pursuit ends, and he is told it before it happens.",
+            "bn": "ইবন কাসীর এ কথাকে বলেন সুসংবাদ। তিনি যোগ করেন, মূসা (আঃ)-এর ধরা পড়ার ভয় নেই, অন্য কোনো শঙ্কাও নেই। এ ভাষা ২০:৭৭ আয়াতের ওয়াদার ভাষা। সেই ওয়াদা এসেছিল বেরিয়ে পড়ার আদেশের সঙ্গে, আর ওপারে পৌঁছেও তা বহাল। ৪৪:২৩ আয়াতে তাঁকে বলা হয়েছিল, তাদের পিছু নেওয়া হবে। এবার বলা হচ্ছে সেই ধাওয়া কোথায় গিয়ে শেষ হবে। আর তা বলা হচ্ছে ঘটার আগেই।"
+          },
+          {
+            "en": "As-Sa'di explains what the open way was for. Allah ordered it left in its state so that Pharaoh and his soldiers would take it, and only when Musa's people were all out and Pharaoh's all in did He command the sea to crash over them. The road that seemed to need shutting was the road by which the promise came true. How the water closed is told in 20:78 and 26:66; here the next verse turns straight to what they left behind (44:25).",
+            "bn": "পথটা খোলা রাখা হলো কেন, সা'দী তা বুঝিয়ে দেন। আল্লাহ একে আগের অবস্থায় রাখতে বললেন, যাতে ফেরাউন আর তার সৈন্যরা এ পথে নামে। মূসা (আঃ)-এর সব মানুষ যখন বেরিয়ে এল আর ফেরাউনের সব লোক যখন ভেতরে, কেবল তখনই তিনি সমুদ্রকে তাদের উপর আছড়ে পড়ার আদেশ দিলেন। যে পথ বন্ধ করা দরকার মনে হচ্ছিল, ওয়াদা পূরণ হলো সেই পথ ধরেই। পানি কীভাবে মিলে গেল, সে কথা আছে ২০:৭৮ আর ২৬:৬৬ আয়াতে। এখানে পরের আয়াত সোজা চলে যায় তারা কী ফেলে গেল সেই কথায় (৪৪:২৫)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "About That Army Alone",
+          "bn": "কথাটা শুধু ওই বাহিনীর"
+        },
+        "p": [
+          {
+            "en": "No commentary read here attaches to this verse a hadith that explains it, and none gives an occasion of revelation; its context is its place in the story. The verse speaks of one army, Pharaoh's, which came after a people whom Allah had ordered to leave. Its sentence was Allah's to pass and to carry out. The verse licenses nothing against any person, people or country living today, the people of Egypt included, and it lets no one speak of an opponent as already doomed. That news came to a prophet by revelation.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের ব্যাখ্যায় কোনো হাদীস আনেনি, নাযিলের কোনো বিশেষ উপলক্ষও জানায়নি। কাহিনির ভেতরে এর জায়গাটাই এর প্রেক্ষাপট। আয়াতটি বলছে একটি বাহিনীর কথা, ফেরাউনের বাহিনী। আল্লাহ যাদের বেরিয়ে যেতে বলেছিলেন, তারা তাদের পিছু নিয়েছিল। তাদের ফয়সালা ছিল আল্লাহর, তা কার্যকর করাও ছিল তাঁরই কাজ। আজকের কোনো মানুষ, জাতি বা দেশের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না, মিসরের মানুষের বিরুদ্ধেও না। প্রতিপক্ষকে আগেভাগে ধ্বংসপ্রাপ্ত বলে দেওয়ার অধিকারও কাউকে দেয় না। ওই খবর একজন নবীর কাছে এসেছিল ওহীর মাধ্যমে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Walking On From Open Water",
+          "bn": "খোলা সাগর পেছনে রেখে চলা"
+        },
+        "p": [
+          {
+            "en": "What can someone who is no prophet take from this? Musa (AS) had set out by night, led his people and brought them across, all as he was commanded. What came next was not his to do, and he was told so. Many of us know a smaller version of that shore. The application is sent, the apology is made, the grown child has left home, and we keep turning back to press on the thing once more so that nothing can go wrong.",
+            "bn": "যিনি নবী নন, তিনি এখান থেকে কী নেবেন? মূসা (আঃ) রাতে বের হয়েছেন, মানুষগুলোকে পথ দেখিয়েছেন, পার করে এনেছেন, সবই আদেশ মতো। এরপর যা হওয়ার, তা তাঁর কাজ ছিল না, আর সে কথা তাঁকে জানিয়েও দেওয়া হলো। সেই তীরের ছোট একটা রূপ আমাদের অনেকের চেনা। আবেদন জমা দেওয়া হয়ে গেছে, ক্ষমা চাওয়া হয়ে গেছে, বড় হওয়া সন্তান ঘর ছেড়েছে। তবু আমরা বারবার পেছনে ফিরি, আরেকবার ঠেলে দিই, যেন কোথাও কিছু বিগড়ে না যায়।"
+          },
+          {
+            "en": "This is no praise of carelessness. The command to leave the sea came after the work, not in place of it, and it came from Allah, not from tiredness. But leaving a thing where Allah has left it can itself be obedience, and an open way behind us is not always a danger we have failed to deal with. So, two questions to carry from the shore. What have I finished that I am still striking at? And can I walk on with a quiet heart and leave the sea to its Lord?",
+            "bn": "এতে গা-ছাড়া ভাবের কোনো প্রশংসা নেই। সমুদ্র রেখে দেওয়ার আদেশ এসেছিল কাজের পরে, কাজের বদলে নয়। এসেছিল আল্লাহর কাছ থেকে, ক্লান্তি থেকে নয়। তবে আল্লাহ যেটা যেখানে রেখেছেন, সেটা সেখানে থাকতে দেওয়াও আনুগত্য হতে পারে। পেছনে একটা পথ খোলা রয়ে গেলেই তা সব সময় আমাদের সামলাতে না পারা বিপদ নয়। তীর থেকে তাই দুটি প্রশ্ন সঙ্গে নেওয়া যাক। কোন কাজ শেষ করেও আমি এখনো তাতে আঘাত করে চলেছি? আর আমি কি শান্ত মনে সামনে হেঁটে যেতে পারি, সমুদ্রকে তার রবের হাতে রেখে?"
+          }
+        ]
+      }
+    ]
+  },
   "44:25": {
     "sections": [
       {

@@ -64013,6 +64013,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a gift reaches you, let thanks be your answer and not denial: name Allah before the means, and count the Qur'an among the gifts you thank Him for.",
     "lessonBn": "কোনো নিয়ামত এলে তার জবাব হোক শোকর, অস্বীকার নয়। মাধ্যমের আগে আল্লাহর নাম নিন, আর যেসব নিয়ামতের শোকর করেন, কুরআনকেও তার মধ্যে রাখুন।"
+  },
+  "44:24": {
+    "reflectionEn": "The people are across. Behind them the sea stands open, and an army is coming. The natural thing is to turn round and shut it. Musa is told otherwise: leave the sea at rest, just as it is, for they are an army that will be drowned. He had already done what was asked of him: the night journey, the leading, the crossing. What remained was not his to do, and the way that looked like a danger was the way Allah's promise would come true. I know how hard it is to finish my part and then stop, without going back to check and press once more. Which sea am I still trying to close with my own hand, when I could leave it and go on?",
+    "reflectionBn": "সবাই পার হয়ে এসেছে। পেছনে সমুদ্র তখনো ফাঁক হয়ে আছে, আর একটা বাহিনী ধেয়ে আসছে। এমন সময় যে কারও মন চাইবে ঘুরে দাঁড়িয়ে পথটা বন্ধ করে দিতে। অথচ মূসা (আঃ)-কে বলা হলো অন্য কথা: সমুদ্র যেমন শান্ত আছে তেমনই থাকতে দাও, ওরা এমন এক বাহিনী যারা ডুববে। তাঁকে যা করতে বলা হয়েছিল, তিনি তা করে ফেলেছেন: রাতের যাত্রা, মানুষগুলোকে পথ দেখানো, সমুদ্র পার হওয়া। বাকি কাজটা তাঁর ছিল না। যে পথটাকে বিপদ মনে হচ্ছিল, আল্লাহর ওয়াদা পূরণ হলো সেই পথেই। নিজের কাজটুকু সেরে থেমে যাওয়া যে কত কঠিন, আমি জানি। মন বারবার ফিরে যায়, আরেকবার দেখে নিই, আরেকটু ঠেলে দিই। কোন সমুদ্রটা আমি এখনো নিজের হাতে বন্ধ করতে চাইছি, যেটা রেখে দিয়ে এগিয়ে যাওয়া যেত?",
+    "pointsEn": [
+      "What have I already finished that I keep going back to, as though the result hung on one more push from me?",
+      "When I feel unsafe, do I ask first what Allah wants of me here, or do I grab whatever makes me feel in control?",
+      "Can I tell the difference between laying down a task because it is done and dropping it because I am tired?",
+      "Whose safety is on my shoulders, and have I placed them in Allah's care as well as in my own plans?",
+      "Which open door behind me still frightens me, and could I leave it to Allah today and take the next step?"
+    ],
+    "pointsBn": [
+      "কোন কাজটা আমি শেষ করে ফেলেও বারবার সেখানে ফিরে যাই, যেন আমি আরেকবার না ঠেললে ফল আসবে না?",
+      "ভয় পেলে আমি কি আগে ভাবি আল্লাহ এখানে আমার কাছে কী চান, নাকি যা ধরলে নিজেকে নিরাপদ লাগে সেটাই আঁকড়ে ধরি?",
+      "কাজ শেষ হয়েছে বলে থামা, আর ক্লান্ত হয়ে কাজ ফেলে দেওয়া: এ দুয়ের তফাত কি আমি ধরতে পারি?",
+      "কাদের নিরাপত্তার ভার আমার কাঁধে? তাদের জন্য শুধু পরিকল্পনাই করেছি, নাকি আল্লাহর হাতেও সঁপে দিয়েছি?",
+      "পেছনের কোন খোলা দরজাটা আমাকে আজও ভয় দেখায়? সেটা কি আজ আল্লাহর উপর ছেড়ে দিয়ে সামনে এক পা বাড়াতে পারি?"
+    ],
+    "lessonEn": "Do your part in full, and when it is done, leave the outcome where Allah has placed it and walk on with a quiet heart.",
+    "lessonBn": "নিজের কাজটুকু পুরোপুরি করুন। কাজ শেষ হলে ফলটা আল্লাহ যেখানে রেখেছেন সেখানেই থাকতে দিন, আর শান্ত মনে সামনে এগিয়ে যান।"
   }
 };
 
