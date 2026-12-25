@@ -61853,6 +61853,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you see that a thing is wrong, stop there and seek refuge in Allah; error grows by the next step, and the mindful are those who do not take it.",
     "lessonBn": "কোনো কিছু ভুল বুঝতে পারলে সেখানেই থামুন, আল্লাহর আশ্রয় চান। ভ্রান্তি বাড়ে পরের পা ফেলায়, আর মুত্তাকীরা সেই পা-টা ফেলে না।"
+  },
+  "8:61": {
+    "reflectionEn": "One verse earlier the order was to make ready. Now comes the other case: what if the other side leans toward peace? The answer is given in the same word. They lean, so lean. The verse does not wait until they have come the whole way, and it does not ask for old injuries to be counted first. Then it adds, rely on Allah, because saying yes to peace leaves you open in a way that fighting does not. I know this in small quarrels. Someone sends a short message after weeks of silence, and I notice what it lacks before I notice that it came. What would it cost me to lean back the same distance, and leave the rest to Allah?",
+    "reflectionBn": "আগের আয়াতে আদেশ ছিল প্রস্তুত থাকার। এবার আসছে অন্য অবস্থার কথা: অপর পক্ষ যদি শান্তির দিকে ঝোঁকে? জবাব দেওয়া হয়েছে সেই একই শব্দে। তারা ঝুঁকেছে, তুমিও ঝোঁকো। তারা পুরো পথ আসুক, তারপর দেখা যাবে, আয়াত এমন বলে না। আগে পুরোনো আঘাতের হিসাব মেলাতেও বলে না। তারপর জুড়ে দেয়, আল্লাহর উপর ভরসা করো। কারণ শান্তিতে রাজি হলে মানুষ যতটা অরক্ষিত হয়ে পড়ে, লড়াইয়ে ততটা হয় না। ছোট ছোট মনোমালিন্যে আমি এটা টের পাই। কয়েক সপ্তাহ চুপ থাকার পর কেউ ছোট্ট একটা মেসেজ পাঠায়। মেসেজটা যে এসেছে, তার আগে আমার চোখে পড়ে তাতে কী কী নেই। আমিও যদি ততটুকু ঝুঁকি, আর বাকিটা আল্লাহর উপর ছেড়ে দিই, আমার কী এমন ক্ষতি হবে?",
+    "pointsEn": [
+      "Who has leaned toward me lately, with a message, a greeting or a small kindness, and what did I do with it?",
+      "When someone tries to make up, do I look first at what is missing from the attempt, or at the fact that they tried?",
+      "Do I ask for a full apology before I will move at all, when a small step from me would be enough to begin?",
+      "Is there a quarrel in my home that each of us is waiting for the other to end?",
+      "After I have made peace with someone, what am I still watching for that I could hand over to Allah?"
+    ],
+    "pointsBn": [
+      "ইদানীং কে আমার দিকে একটু ঝুঁকেছে, একটা মেসেজ, একটা সালাম বা ছোট কোনো ভালো ব্যবহার দিয়ে? আমি তার কী জবাব দিয়েছি?",
+      "কেউ মিটমাট করতে এলে আমি আগে কী দেখি: তার চেষ্টায় কী কম আছে, নাকি সে যে চেষ্টা করেছে সেটাই?",
+      "আমার ছোট একটা পা বাড়ানোই যেখানে শুরুর জন্য যথেষ্ট, সেখানে আমি কি পুরো ক্ষমা চাওয়ার আগে একটুও নড়তে রাজি নই?",
+      "আমার ঘরে কি এমন কোনো ঝগড়া আছে, যেটা থামানোর জন্য আমরা দুজনেই অন্যজনের অপেক্ষায় বসে আছি?",
+      "কারও সঙ্গে মিলে যাওয়ার পরও আমি কোন জিনিসটা পাহারা দিয়ে চলেছি, যা আল্লাহর হাতে তুলে দিতে পারতাম?"
+    ],
+    "lessonEn": "When the other side leans toward peace, meet it with a lean of your own; the step can be small, and what follows it rests with Allah.",
+    "lessonBn": "অপর পক্ষ শান্তির দিকে ঝুঁকলে আপনিও সেদিকে ঝুঁকুন। পা-টা ছোট হলেও চলে, এরপর যা হবে তা আল্লাহর হাতে।"
   }
 };
 

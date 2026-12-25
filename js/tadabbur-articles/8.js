@@ -5631,6 +5631,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:61": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Offer After the Order",
+          "bn": "প্রস্তুতির আদেশের পর প্রস্তাব"
+        },
+        "p": [
+          {
+            "en": "Wa-in janahu li-s-salmi fa-jnah laha: and if they incline to peace, then incline to it. The verse before it, 8:60, told the believers to make ready whatever strength they could. This verse follows with the other possibility, that the side they are arming against may want the fighting to stop. The order to prepare is not taken back, but it is not left to decide the answer either. When an offer of peace arrives, a second command is already waiting for it.",
+            "bn": "ওয়া ইন জানাহূ লিস সালমি ফাজনাহ লাহা: আর তারা যদি সন্ধির দিকে ঝোঁকে, তবে তুমিও সেদিকে ঝোঁকো। ঠিক আগের আয়াত ৮:৬০-এ মুমিনদের বলা হয়েছে সাধ্যমতো শক্তি জোগাড় করে রাখতে। এবার আসছে অন্য সম্ভাবনার কথা। যাদের মোকাবিলায় এত প্রস্তুতি, তারাই হয়তো চাইবে লড়াই থামুক। প্রস্তুতির আদেশ তাতে উঠে যায় না। তবে জবাব কী হবে, সেটাও প্রস্তুতি ঠিক করে দেয় না। সন্ধির প্রস্তাব এলে কী করতে হবে, তার জন্য আলাদা আদেশ আগে থেকেই তৈরি।"
+          },
+          {
+            "en": "At-Tabari ties the verse further back, to 8:58. If the Prophet ﷺ fears treachery from a people, he is to throw their treaty back to them openly and give notice of war; and if they incline to peace with him and to leaving war, he is to incline to it. Al-Qurtubi also takes 'they' to be the people whose treaty was thrown back. As-Sa'di says the disbelievers who are at war. So the offer pictured here comes from people with whom things have already broken down, when an offer is hardest to believe.",
+            "bn": "তাবারী আয়াতটিকে জোড়েন আরও পেছনে, ৮:৫৮-এর সঙ্গে। কোনো সম্প্রদায়ের দিক থেকে বিশ্বাসঘাতকতার আশঙ্কা হলে নবী ﷺ তাদের চুক্তি খোলাখুলি ফিরিয়ে দেবেন, যুদ্ধের কথাও জানিয়ে দেবেন। আর তারা যদি তাঁর সঙ্গে সন্ধি করতে ও যুদ্ধ ছাড়তে ঝোঁকে, তবে তিনিও ঝুঁকবেন। কুরতুবীর কাছেও 'তারা' মানে সেই লোকেরা, যাদের চুক্তি ফিরিয়ে দেওয়া হয়েছে। সা'দী বলেন, যুদ্ধরত কাফিররা। অর্থাৎ এখানে প্রস্তাব আসছে এমন লোকদের কাছ থেকে, যাদের সঙ্গে সম্পর্ক আগেই ভেঙে গেছে। এমন সময়েই কোনো প্রস্তাব বিশ্বাস করা সবচেয়ে কঠিন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ribs, Camels and the Night",
+          "bn": "পাঁজর, উট আর রাতের ঝোঁক"
+        },
+        "p": [
+          {
+            "en": "The verb is janaha, to lean. Al-Qurtubi explains it through things his readers could see. A man janaha toward another when he leaned to him. The ribs are called jawanih because they lean over what lies inside the body. Camels do it when their necks bend over as they travel, and the night does it when it comes on and lets its tent-ropes slope down to the earth. The same root gives junah, the word for blame, which the article on 2:158 explains.",
+            "bn": "ক্রিয়াটি জানাহা, মানে ঝোঁকা। কুরতুবী চোখে দেখা জিনিস দিয়ে এর অর্থ বোঝান। একজন মানুষ আরেকজনের দিকে ঝুঁকলে বলা হয় জানাহা। পাঁজরের হাড়কে বলা হয় জাওয়ানিহ, কারণ সেগুলো শরীরের ভেতরের জিনিসের উপর ঝুঁকে থাকে। চলার পথে উটের ঘাড় যখন হেলে পড়ে, তখনও এই ক্রিয়া। রাত যখন নামে আর নিজের তাঁবুর দড়িগুলো মাটির দিকে হেলিয়ে দেয়, তখনও। গুনাহ অর্থে জুনাহ শব্দটিও একই মূলের, তার কথা আছে ২:১৫৮-এর লেখায়।"
+          },
+          {
+            "en": "One verb serves both parties: janahu, they leaned, and fa-jnah, so lean. No other verse of the Qur'an uses this verb. The commentators keep the pair in their own words too; at-Tabari, Ibn Kathir and al-Baghawi all gloss the first as they leaned and the second as lean to it. The other side is not described as having arrived at peace, only as bending toward it, and the answer asked for is a movement of the same kind.",
+            "bn": "দুই পক্ষের জন্য ক্রিয়া একটাই: জানাহূ, তারা ঝুঁকল, আর ফাজনাহ, তবে তুমিও ঝোঁকো। কুরআনের আর কোনো আয়াতে এই ক্রিয়া নেই। তাফসীরকারেরাও নিজেদের ভাষায় জোড়াটা ধরে রাখেন। তাবারী, ইবন কাসীর ও বাগাভী সবাই প্রথমটির অর্থ করেন 'তারা ঝুঁকল', দ্বিতীয়টির 'তুমি সেদিকে ঝোঁকো'। অপর পক্ষ সন্ধিতে পৌঁছে গেছে, আয়াত এমন বলেনি। বলেছে, তারা সেদিকে হেলেছে। আর জবাবে চাওয়া হয়েছে ঠিক তেমনই একটু হেলে যাওয়া।"
+          },
+          {
+            "en": "Then laha, to it. The pronoun is feminine, al-Qurtubi says, because as-salm is a feminine noun, and he allows that it may refer to the act instead. On either account it does not point to the people. What the Prophet ﷺ is told to lean toward is the peace, not the aims or the beliefs of those who offer it. That small word lets a person accept an end to fighting without pretending that every difference has gone.",
+            "bn": "তারপর লাহা, সেটির দিকে। আরবিতে শব্দটি স্ত্রীলিঙ্গ। কুরতুবী কারণ বলেন: সালম শব্দটাই স্ত্রীলিঙ্গ। আবার কাজটিকে বোঝাতেও এমন হতে পারে, এ কথাও তিনি মানেন। যেভাবেই ধরা হোক, ইশারাটা ওই লোকদের দিকে নয়। নবী ﷺ-কে ঝুঁকতে বলা হয়েছে সন্ধির দিকে, প্রস্তাবকারীদের উদ্দেশ্য বা বিশ্বাসের দিকে নয়। ছোট্ট এই শব্দ তাই একটা পথ খুলে দেয়। সব মতভেদ মিটে গেছে, এমন ভান না করেও মানুষ লড়াই থামাতে রাজি হতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Wide Is This Peace?",
+          "bn": "এ সন্ধির পরিধি কতখানি?"
+        },
+        "p": [
+          {
+            "en": "What exactly is being accepted? At-Tabari draws it widest: they may incline to peace and to leaving war by entering Islam, by giving jizya, or by a truce, and by other such means of peace and reconciliation. Ibn Kathir explains the word with three neighbours: living at peace, reconciliation and truce. As-Sa'di says reconciliation and leaving off fighting. The Muyassar speaks of a people who lean toward leaving war and want to be at peace with you.",
+            "bn": "ঠিক কী গ্রহণ করা হবে? তাবারীর সীমানা সবচেয়ে চওড়া: তারা সন্ধি ও যুদ্ধ ছাড়ার দিকে ঝুঁকতে পারে ইসলাম গ্রহণ করে, জিযয়া দিয়ে, যুদ্ধবিরতির চুক্তিতে, কিংবা শান্তি ও মীমাংসার এমন অন্য কোনো পথে। ইবন কাসীর শব্দটি বোঝান কাছাকাছি তিনটি শব্দে: শান্তিতে থাকা, মীমাংসা আর যুদ্ধবিরতি। সা'দী বলেন মীমাংসা ও লড়াই ছেড়ে দেওয়া। মুয়াসসার বলে এমন লোকদের কথা, যারা যুদ্ধ ছাড়ার দিকে ঝুঁকেছে আর তোমাদের সঙ্গে শান্তিতে থাকতে চায়।"
+          },
+          {
+            "en": "Two short reports in at-Tabari show the same spread. Ibn Ishaq hears a call to Islam in it: if they call you to peace, to Islam, then make peace with them on that. As-Suddi's version could hardly be plainer: if they want reconciliation, then want it too. The word is read salm or silm, both in the sense of peace, says Ma'arif al-Qur'an; how readers took it in 2:208, where at-Tabari calls on this verse, is told in the article on 2:208 and 2:209.",
+            "bn": "তাবারীর আনা দুটি ছোট বর্ণনাতেও এই ফারাক দেখা যায়। ইবন ইসহাক এতে ইসলামের দিকে ডাক শোনেন: তারা যদি তোমাকে সন্ধির দিকে, ইসলামের দিকে ডাকে, তবে তার উপরই তাদের সঙ্গে সন্ধি করো। সুদ্দীর কথা একেবারে সোজা: তারা মীমাংসা চাইলে তুমিও তা চাও। মাআরিফুল কুরআন জানায়, শব্দটি সালম ও সিলম দুভাবেই পড়া হয়, দুটিই শান্তি অর্থে। ২:২০৮-এ কারীরা শব্দটি কীভাবে নিয়েছেন, আর তাবারী সেখানে কীভাবে এ আয়াত টেনে আনেন, তা আছে ২:২০৮ ও ২:২০৯-এর লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Order, or a Choice?",
+          "bn": "আদেশ, নাকি এখতিয়ার?"
+        },
+        "p": [
+          {
+            "en": "How binding is fa-jnah? Several read it as something to be done. Ibn Kathir: lean to it, and accept that from them. Al-Baghawi: lean to it and make peace with them. Al-Qurtubi gives the meaning from as-Suddi and Ibn Zayd: if they call you to reconciliation, answer them. At-Tabari adds giving: grant them what they leaned to and asked of you. Ma'arif al-Qur'an hears the imperative differently, as carrying the sense of choice. When the other side inclines to peace, the Prophet ﷺ may make it, if he sees that as best for the Muslims.",
+            "bn": "ফাজনাহ কতটা বাধ্যতামূলক? কয়েকজন একে সোজা আদেশ হিসেবেই পড়েন। ইবন কাসীর: সেদিকে ঝোঁকো, আর তাদের কাছ থেকে তা গ্রহণ করো। বাগাভী: সেদিকে ঝোঁকো, তাদের সঙ্গে সন্ধি করো। কুরতুবী সুদ্দী ও ইবন যায়দ থেকে অর্থ আনেন: তারা মীমাংসার দিকে ডাকলে সাড়া দাও। তাবারী এর সঙ্গে দেওয়ার কথাও জোড়েন: তারা যেদিকে ঝুঁকেছে আর যা চেয়েছে, তা তাদের দাও। মাআরিফুল কুরআন আদেশটিকে বোঝে অন্যভাবে, এখতিয়ার হিসেবে। অপর পক্ষ সন্ধির দিকে ঝুঁকলে নবী ﷺ সন্ধি করতে পারেন, যদি তিনি তাতে মুসলিমদের মঙ্গল দেখেন।"
+          },
+          {
+            "en": "A second question is who may speak first. Ma'arif al-Qur'an takes 'if they incline' as a limit: peace is made when the wish for it comes from the other side, since an unasked offer would look like weakness, though people surrounded with no other way out may begin it. Al-Qurtubi carries the view that where peace would bring the Muslims a benefit or keep a harm from them, there is no objection to their opening it when they need to.",
+            "bn": "আরেকটি প্রশ্ন, আগে কথা তুলতে পারে কে? মাআরিফুল কুরআন 'তারা যদি ঝোঁকে' কথাটিকে সীমা হিসেবে নেয়। সন্ধি হবে যখন ইচ্ছাটা অপর পক্ষ থেকে আসে, কারণ না চাইতেই প্রস্তাব দিলে তা দুর্বলতা বলে মনে হবে। তবে চারদিক থেকে ঘেরাও হয়ে আর কোনো পথ না থাকলে নিজেরাও শুরু করা যায়। কুরতুবী এ মত আনেন যে সন্ধিতে মুসলিমদের কোনো উপকার হলে বা কোনো ক্ষতি ঠেকানো গেলে, দরকারে তারাই আগে কথা তুলতে পারে, তাতে অসুবিধা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Called Repealed, Called Standing",
+          "bn": "কারও মতে রহিত, কারও মতে বহাল"
+        },
+        "p": [
+          {
+            "en": "Is the verse still in force? The scholars differed, and the longer record, with the question of whom the verse first meant, is in the article on 8:62. Qatada, 'Ikrima and al-Hasan are reported as saying that verses of Surah at-Tawbah abrogated it. At-Tabari answers that nothing in the Book, the Sunnah or sound reason shows this, and Ibn Kathir that there is neither contradiction nor abrogation here. Ibn Zayd's name appears on both sides: in at-Tabari he says jihad abrogated it, while al-Qurtubi gives his reading, answer them, and follows it with the words: there is no abrogation in it.",
+            "bn": "আয়াতের বিধান কি এখনো বহাল? আলিমরা একমত নন। আয়াতটি প্রথমে কাদের নিয়ে, সেই প্রশ্নসহ বিস্তারিত বিবরণ আছে ৮:৬২-এর লেখায়। কাতাদা, ইকরিমা ও হাসান থেকে বর্ণিত, সূরা তাওবার আয়াত একে রহিত করেছে। তাবারী জবাব দেন, কিতাব, সুন্নাহ বা সুস্থ বিবেক, কোথাও এর প্রমাণ নেই। ইবন কাসীর বলেন, এখানে বিরোধও নেই, রহিত হওয়াও নেই। ইবন যায়দের নাম আসে দুই দিকেই। তাবারীতে তিনি বলেন, জিহাদ একে রহিত করেছে। আর কুরতুবী তাঁর ব্যাখ্যা আনেন, তাদের ডাকে সাড়া দাও, তারপরই লেখেন, এতে রহিত হওয়ার কিছু নেই।"
+          },
+          {
+            "en": "Al-Qurtubi also sets down what was done later. In the time of 'Umar ibn al-Khattab (RA), and under the leaders after him, the Companions of the Messenger ﷺ made peace with many of the lands of the non-Arabs in return for what they took from them, and left them as they were, though they had the power to uproot them. He places this beside the view that the verse was not abrogated. Jurists went on to build rules for rulers on the verse. This article gives none of those rules and takes no side in the question.",
+            "bn": "পরে কী করা হয়েছিল, কুরতুবী সেটাও লেখেন। উমর ইবনুল খাত্তাব (রাঃ)-এর সময়ে আর তাঁর পরের শাসকদের আমলে রাসূলুল্লাহ ﷺ-এর সাহাবীরা অনারব বহু এলাকার সঙ্গে সন্ধি করেছেন, তাদের কাছ থেকে যা নিয়েছেন তার বিনিময়ে। আর তাদের রেখে দিয়েছেন তাদের অবস্থাতেই, যদিও তাদের উপড়ে ফেলার ক্ষমতা তাঁদের ছিল। রহিত না হওয়ার মতটির পাশেই তিনি এ কথা রাখেন। ফকীহরা পরে এ আয়াতের উপর শাসকদের জন্য নানা বিধান দাঁড় করিয়েছেন। এ লেখায় সেসব বিধান নেই, আর রহিত হওয়ার প্রশ্নে কোনো পক্ষও নেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Treaties From His Own Life",
+          "bn": "তাঁর নিজের জীবনের সন্ধিগুলো"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's proof is the year of al-Hudaybiyah. The idolaters asked for peace and for war to be set aside between them and the Messenger of Allah ﷺ, and he agreed, along with the other conditions they laid down. How long was it to last? The reports differ. Ibn Kathir writes nine years. Al-Qurtubi relays three more figures through Ibn al-Mundhir: ten from Ibn Ishaq, four from 'Urwa, three from Ibn Jurayj. What the terms cost, and what that truce opened, is told in the article on 48:1.",
+            "bn": "ইবন কাসীরের দলিল হুদায়বিয়ার বছর। মুশরিকরা সন্ধি চাইল, চাইল রাসূলুল্লাহ ﷺ-এর সঙ্গে যুদ্ধ বন্ধ থাকুক। তিনি রাজি হলেন, তাদের দেওয়া অন্য শর্তগুলোসহ। কত দিনের জন্য? বর্ণনাগুলো মেলে না। ইবন কাসীর লেখেন ৯ বছর। কুরতুবী ইবনুল মুনযিরের সূত্রে আরও তিনটি হিসাব আনেন: ইবন ইসহাকের মতে ১০ বছর, উরওয়ার মতে ৪, ইবন জুরাইজের মতে ৩। শর্তগুলো কতটা ভারী ছিল, আর সেই সন্ধি কোন দরজা খুলে দিয়েছিল, তা আছে ৪৮:১-এর লেখায়।"
+          },
+          {
+            "en": "On the way there his she-camel had knelt and would not get up. Al-Qurtubi cites the scholar al-Muhallab, who ties the Prophet's acceptance of those terms to that moment, when he said Who had held her back; al-Bukhari's wording is quoted at 48:2. Al-Qurtubi names other peaces too. The people of Khaybar were given back their land after it had been taken, to work it and hand over half. The Prophet ﷺ also made peace with Ukaydir of Duma and with the people of Najran.",
+            "bn": "যাওয়ার পথে তাঁর উটনী বসে পড়েছিল, আর উঠতে চায়নি। কুরতুবী আলিম মুহাল্লাবের কথা আনেন। তাঁর মতে নবী ﷺ ওই শর্তগুলো মেনে নেওয়ার পেছনে ছিল সেই মুহূর্ত, যখন তিনি বলেছিলেন কে উটনীকে আটকে রেখেছেন। বুখারীর শব্দগুলো আছে ৪৮:২-এর লেখায়। কুরতুবী আরও সন্ধির নাম নেন। খায়বার জয়ের পর সেখানকার লোকদের জমি ফিরিয়ে দেওয়া হয়, তারা চাষ করবে আর অর্ধেক ফসল দেবে। দূমার উকাইদির আর নাজরানের লোকদের সঙ্গেও নবী ﷺ সন্ধি করেন।"
+          },
+          {
+            "en": "One peace was discussed and never made. During the siege of the Confederates, al-Qurtubi relates without a chain, the Prophet ﷺ bargained with 'Uyayna ibn Hisn and al-Harith ibn 'Awf: they would take a third of Madinah's fruit and withdraw with Ghatafan. He consulted Sa'd ibn Mu'adh and Sa'd ibn 'Ubada (RA). Ibn Mu'adh answered that these men had never hoped for their fruit except by purchase or as guests, and the proposal was dropped.",
+            "bn": "একটি সন্ধির কথা উঠেছিল, শেষ পর্যন্ত হয়নি। কুরতুবী সনদ ছাড়াই বর্ণনা করেন, আহযাবের অবরোধের সময় নবী ﷺ উয়াইনা ইবন হিসন ও হারিস ইবন আওফের সঙ্গে দরকষাকষি করছিলেন। তারা মদীনার ফলের তিন ভাগের এক ভাগ নেবে আর গাতাফানকে নিয়ে ফিরে যাবে। তিনি পরামর্শ চাইলেন সা'দ ইবন মুআয ও সা'দ ইবন উবাদা (রাঃ)-এর কাছে। ইবন মুআয বললেন, কেনা বা মেহমানদারি ছাড়া এরা কখনো আমাদের ফল পাওয়ার আশাও করেনি। প্রস্তাবটি আর এগোয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Safety Is Always Worth Wanting",
+          "bn": "নিরাপত্তা সব সময়ই চাওয়ার জিনিস"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di gives reasons for saying yes. Answer them in what they ask, he writes, relying on your Lord, for there are many benefits in it. The first is that 'afiya, being kept safe from harm, is something to seek at all times; and when the other side begins it, answering them is more fitting still. He puts this ahead of any gain in strength. Safety is worth wanting for itself.",
+            "bn": "রাজি হওয়ার কারণগুলো সা'দী খুলে বলেন। তারা যা চায় তাতে সাড়া দাও, তোমার রবের উপর ভরসা রেখে, কারণ এতে অনেক উপকার। প্রথম উপকার: আফিয়াত, অর্থাৎ বিপদ থেকে নিরাপদ থাকা, সব সময়ই চাওয়ার জিনিস। আর শুরুটা যদি অপর পক্ষই করে, তবে সাড়া দেওয়া আরও বেশি মানায়। শক্তি বাড়ার কথারও আগে তিনি এ কথা রাখেন। নিরাপত্তা নিজের গুণেই চাওয়ার মতো।"
+          },
+          {
+            "en": "The second is practical: peace rests your strength, and leaves you ready if fighting should be needed at another time. The third concerns what people learn once they stop fearing each other. When both sides are safe, each can come to know what the other has. As-Sa'di is confident about that meeting: whoever has reason and insight and is fair will be drawn to Islam by the good of its commands and by its justice to people, with no wrong in it. The claim asks something of Muslims too, for justice can be seen only where it is practised.",
+            "bn": "দ্বিতীয়টি কাজের কথা: সন্ধি তোমাদের শক্তিকে বিশ্রাম দেয়, আর অন্য সময় লড়াইয়ের দরকার হলে তার জন্য তৈরি রাখে। তৃতীয়টি হলো, ভয় কেটে গেলে মানুষ একে অন্যের সম্পর্কে কী জানতে পারে। দুই পক্ষ নিরাপদ হলে প্রত্যেকে জানার সুযোগ পায় অন্যের কাছে কী আছে। এই চেনাজানা নিয়ে সা'দী আশাবাদী। যার বিবেক ও অন্তর্দৃষ্টি আছে আর যে ইনসাফ করে, ইসলামের আদেশের সৌন্দর্য আর মানুষের প্রতি তার ন্যায়বিচার দেখে সে এদিকে টান অনুভব করবে, কারণ এতে কোনো জুলুম নেই। কথাটা মুসলিমদের কাছেও কিছু দাবি করে। ন্যায়বিচার চোখে পড়ে কেবল সেখানেই, যেখানে তা করা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Reliance Is Asked For",
+          "bn": "ভরসার আদেশ ঠিক কোথায়"
+        },
+        "p": [
+          {
+            "en": "Wa-tawakkal 'ala-llah: and rely on Allah. At-Tabari: hand your affair over to Allah, Muhammad, and ask Him to be enough for you, trusting that He is. Ibn Ishaq, in his report: Allah suffices you. The order of the words matters. Reliance is asked for after the leaning, not in place of it. Someone who agrees to peace has put something down, and it is just then that he needs One to rely on.",
+            "bn": "ওয়া তাওয়াক্কাল আলাল্লাহ: আর আল্লাহর উপর ভরসা করো। তাবারী বলেন: হে মুহাম্মাদ, তোমার বিষয় আল্লাহর হাতে সঁপে দাও, তাঁর কাছেই চাও তিনি যেন তোমার জন্য যথেষ্ট হন, আর আস্থা রাখো যে তিনি যথেষ্ট। ইবন ইসহাকের বর্ণনায়: আল্লাহ তোমার জন্য যথেষ্ট। এখানে আগে-পরেটা খেয়াল করার মতো। ভরসার কথা এসেছে ঝোঁকার পরে, ঝোঁকার বদলে নয়। সন্ধিতে রাজি হওয়া মানে হাত থেকে কিছু একটা নামিয়ে রাখা, আর ঠিক তখনই দরকার হয় এমন একজনের, যাঁর উপর ভরসা করা যায়।"
+          },
+          {
+            "en": "Why do the words come here? An offer made by an enemy may be a trick, says Ma'arif al-Qur'an, so the verse ends by handing that worry to Allah; and it counsels against resting decisions on possibilities that cannot be proved. This is not carelessness: 8:58 has already dealt with a fear of treachery that has grounds. At-Tabari takes the two closing names, the Hearing and the Knowing, to cover what is said when terms are agreed and what each side keeps hidden. The article on 8:62 begins from there.",
+            "bn": "কথাটা ঠিক এখানেই কেন? মাআরিফুল কুরআন বলে, শত্রুর প্রস্তাব ফাঁদও হতে পারে, তাই আয়াতের শেষে সেই দুশ্চিন্তা আল্লাহর হাতে তুলে দেওয়া হয়েছে। সেখানেই আসে এই পরামর্শ: যে আশঙ্কা প্রমাণ করা যায় না, তার উপর সিদ্ধান্ত দাঁড় করাবে না। এটা অসাবধানতা নয়। যে আশঙ্কার ভিত্তি আছে, তার কথা ৮:৫৮ আগেই বলেছে। তাবারীর ব্যাখ্যায় শেষের নাম দুটি, সর্বশ্রোতা ও সর্বজ্ঞ, দুটো জিনিসকে ঘিরে রাখে: শর্ত ঠিক করার সময় মুখে যা বলা হয়, আর প্রত্যেকে মনে যা লুকিয়ে রাখে। ৮:৬২-এর লেখা শুরু হয়েছে সেখান থেকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Quarrel Closer to Home",
+          "bn": "ঘরের কাছের মনোমালিন্য"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks to the Prophet ﷺ about a party at war with him in his own time. It licenses nothing against any living person or community, and this article draws from it no verdict on any treaty or war of today. What an ordinary reader can carry away is smaller and nearer: how to answer when someone who has been against you begins to bend toward peace.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-কে বলছে তাঁর নিজের যুগের এমন এক পক্ষের কথা, যারা তাঁর সঙ্গে যুদ্ধে ছিল। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কোনো চুক্তি বা যুদ্ধ নিয়ে এ লেখা এখান থেকে কোনো রায়ও টানে না। সাধারণ পাঠক যা নিয়ে যেতে পারেন, তা আরও ছোট, আরও কাছের: যে এতদিন আপনার বিপক্ষে ছিল, সে শান্তির দিকে একটু ঝুঁকলে আপনি কী জবাব দেবেন।"
+          },
+          {
+            "en": "A general narration speaks to such quarrels. It is not about this verse, and no commentary read here joins the two. Al-Bukhari records in his Sahih (6077), from Abu Ayyub al-Ansari (RA), that the Messenger of Allah ﷺ said: \"It is not lawful for a man to desert his brother Muslim for more than three nights. (It is unlawful for them that) when they meet, one of them turns his face away from the other, and the other turns his face from the former, and the better of the two will be the one who greets the other first.\"",
+            "bn": "এমন মনোমালিন্য নিয়ে একটি সাধারণ হাদিস আছে। হাদিসটি এ আয়াত নিয়ে নয়, এখানে পড়া কোনো তাফসীরও দুটিকে জোড়েনি। বুখারী তাঁর সহীহতে (৬০৭৭) আবু আইয়ুব আনসারী (রাঃ) থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"কোনো মানুষের জন্য হালাল নয় যে সে তার মুসলিম ভাইকে তিনটি রাতের বেশি ছেড়ে থাকবে। দুজনের দেখা হয়, তখন এ মুখ ফিরিয়ে নেয়, সে-ও মুখ ফিরিয়ে নেয়। আর দুজনের মধ্যে উত্তম সে, যে আগে সালাম দেয়।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The narration stands on its own: of two people who avoid each other, the better one does not wait to be greeted. If a brother sends a short message after months of silence, answer it before weighing its tone. If nobody has moved, say the first salam. Peace does not mean walking back into harm; someone who was hurt may forgive and still keep a safe distance. From the verse itself one thing carries over to any such step: rely on Allah for what the other heart will do with it.",
+            "bn": "হাদিসটির কথা নিজের জায়গাতেই পূর্ণ: মুখ ফিরিয়ে থাকা দুজনের মধ্যে যে উত্তম, সে অপরের সালামের অপেক্ষায় বসে থাকে না। মাসের পর মাস চুপ থাকার পর ভাই যদি ছোট্ট একটা মেসেজ পাঠায়, তার সুর মাপার আগে জবাব দিন। কেউ যদি না-ই এগোয়, প্রথম সালামটা আপনিই দিন। মিলে যাওয়া মানে আবার ক্ষতির মুখে ফিরে যাওয়া নয়। যে আঘাত পেয়েছে, সে মাফ করেও নিরাপদ দূরত্ব রাখতে পারে। আর আয়াত থেকে একটি কথা এমন প্রতিটি পদক্ষেপেই সঙ্গে নেওয়া যায়: আপনার এই পা বাড়ানো নিয়ে অপর মানুষটির মন কী করবে, সে ভার আল্লাহর উপর রাখা।"
+          }
+        ]
+      }
+    ]
+  },
   "8:62": {
     "sections": [
       {
