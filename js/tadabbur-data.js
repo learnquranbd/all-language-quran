@@ -60313,6 +60313,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you are afraid, be honest about what you are really counting on, stay true to those you stand with, and leave the outcome to Allah.",
     "lessonBn": "ভয় পেলে আসলে কিসের উপর ভরসা করছেন, তা নিজের কাছে সৎভাবে স্বীকার করুন। যাদের পাশে আছেন তাদের প্রতি বিশ্বস্ত থাকুন, আর ফলাফল ছেড়ে দিন আল্লাহর উপর।"
+  },
+  "5:58": {
+    "reflectionEn": "The call goes up, and someone laughs. The verse describes no battle and no debate, only people who hear an invitation to pray and turn it into a joke. Then it gives the reason: they are a people who do not reason. That is easy to read about others. But I can treat the call lightly without laughing at all. I let it finish in the background, tell myself there is still time, and arrive at the prayer late and half present. The verse asks nothing hostile of me toward anyone who mocks. It asks what I do with the same sound. When it reaches me today, will I answer as someone who knows what he is being called to, or let it pass like noise?",
+    "reflectionBn": "আযান উঠল, আর কেউ হেসে ফেলল। এ আয়াতে যুদ্ধ নেই, তর্কও নেই। আছে শুধু কিছু মানুষ, যারা নামাযের ডাক শুনে সেটাকে তামাশা বানিয়ে নেয়। তারপর আয়াত কারণটা বলে দেয়: তারা এমন লোক, যারা বোঝে না। অন্যের কথা ভেবে এটুকু পড়া সহজ। কিন্তু না হেসেও তো আমি আযানকে হালকা করে ফেলতে পারি। পেছনে আযান বাজতে থাকে, আমি মনে মনে বলি এখনো সময় আছে, শেষে নামাযে দাঁড়াই দেরিতে, আধখানা মন নিয়ে। যে ঠাট্টা করে, তার প্রতি কোনো শত্রুতা এ আয়াত আমার কাছে চায় না। জানতে চায়, একই আওয়াজ শুনে আমি কী করি। আজ যখন ডাকটা কানে আসবে, আমি কি বুঝেশুনে সাড়া দেব, নাকি আর দশটা শব্দের মতো পার হয়ে যেতে দেব?",
+    "pointsEn": [
+      "What was I doing the last time I heard the call to prayer, and what did I do next?",
+      "Which part of my prayer have I begun to treat as something to get through?",
+      "When someone jokes about my faith, do I answer with anger, or with a patience that leaves them room to change?",
+      "Have I ever laughed along at something sacred so as not to stand out?",
+      "What would change in my day if I quietly repeated the words of the call before doing anything else?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন আযান শুনলাম, তখন কী করছিলাম? আর তারপর কী করলাম?",
+      "আমার নামাযের কোন অংশটা এখন কোনোমতে পার করে দেওয়ার মতো হয়ে গেছে?",
+      "কেউ আমার দ্বীন নিয়ে ঠাট্টা করলে আমি কি রেগে জবাব দিই, নাকি এমন ধৈর্য ধরি যাতে তার বদলে যাওয়ার সুযোগ থাকে?",
+      "সবার থেকে আলাদা দেখাবে বলে কোনো পবিত্র বিষয়ের ঠাট্টায় আমি কি কখনো হেসে তাল মিলিয়েছি?",
+      "আর কিছু করার আগে যদি আযানের কথাগুলো আস্তে আস্তে নিজের মুখে বলতাম, আমার দিনটা কোথায় বদলাত?"
+    ],
+    "lessonEn": "When the call to prayer is met with a joke, keep your fairness and your calm, and let your own prompt, attentive answer to it be your reply.",
+    "lessonBn": "নামাযের ডাক নিয়ে কেউ ঠাট্টা করলে ইনসাফ আর ধৈর্য হাতছাড়া করবেন না। মন দিয়ে, দেরি না করে নিজে সেই ডাকে সাড়া দেওয়াটাই হোক আপনার জবাব।"
   }
 };
 

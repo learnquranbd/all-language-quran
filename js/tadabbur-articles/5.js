@@ -4939,6 +4939,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:58": {
+    "sections": [
+      {
+        "h": {
+          "en": "When Mockery Found Its Moment",
+          "bn": "ঠাট্টা যখন উপলক্ষ পেল"
+        },
+        "p": [
+          {
+            "en": "Wa idha nadaytum ila as-salati: and when you call to the prayer. The verse before this one, 5:57, spoke of people who took the believers' religion as mockery and play, and warned against leaning on them as allies. That article explains the two words, huzuw and la'ib, and the question of alliance. Here the same words return with a narrower target: not the religion as a whole, but one thing the believers do, out loud, every day.",
+            "bn": "ওয়া ইযা নাদাইতুম ইলাস সালাহ: আর যখন তোমরা নামাযের দিকে ডাকো। ঠিক আগের আয়াত, ৫:৫৭, বলেছিল এমন লোকদের কথা, যারা মুমিনদের দ্বীনকে ঠাট্টা আর খেলা বানিয়েছে। তাদের মিত্র বানিয়ে ভর দিতে সেখানে নিষেধ করা হয়েছে। হুযুউ আর লা'ইব, এই দুটি শব্দের অর্থ আর মিত্রতার প্রশ্ন সেখানেই আলোচিত। এখানে সেই শব্দগুলোই ফিরে এসেছে, তবে নিশানা ছোট হয়ে গেছে। গোটা দ্বীন নয়, মুমিনরা রোজ আওয়াজ তুলে যা করে, তেমন একটি কাজ।"
+          },
+          {
+            "en": "The verse has twelve Arabic words, and they give an event and then its reason. The event: ittakhadhuha huzuwan wa la'iban, they take it as mockery and play. The reason: dhalika bi-annahum qawmun la ya'qilun, that is because they are a people who do not reason. Al-Qurtubi pauses on the calling itself: nida', he says, is to call with the voice raised. What was laughed at was meant to be heard by everyone in reach.",
+            "bn": "আয়াতে আরবি শব্দ বারোটি। প্রথমে আসে ঘটনা, তারপর তার কারণ। ঘটনা হলো ইত্তাখাযূহা হুযুওয়ান ওয়া লা'ইবা, তারা একে ঠাট্টা আর খেলা বানিয়ে নেয়। কারণ হলো যালিকা বিআন্নাহুম কাওমুল লা ইয়া'কিলূন, এটা এজন্য যে তারা এমন লোক, যারা বোঝে না। ডাকার শব্দটির কাছে কুরতুবী একটু থামেন। তিনি বলেন, নিদা মানে গলা উঁচু করে ডাকা। যে জিনিস নিয়ে হাসাহাসি হচ্ছিল, তা তোলাই হয়েছিল আশপাশের সবার কানে পৌঁছাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Voice and Its Invitation",
+          "bn": "ডাকটা, নাকি যেদিকে ডাকা"
+        },
+        "p": [
+          {
+            "en": "What exactly did they laugh at? At-Tabari answers: the call. When your muezzin calls to the prayer, he writes, these disbelievers from among the Jews, the Christians and the idolaters scoff at your summons to it and make a game of it. The Muyassar names the same groups and says they ridiculed \"your call to it\" (our translation). On this reading the target is the voice: a man standing up to say come to prayer, and the invitation he carries.",
+            "bn": "তারা ঠিক কী নিয়ে হাসত? তাবারীর উত্তর: ডাকটা নিয়ে। তিনি লেখেন, তোমাদের মুয়াজ্জিন যখন নামাযের আযান দেয়, তখন ইহুদি, খ্রিস্টান ও মুশরিকদের মধ্যকার এই কাফিররা তোমাদের সেই ডাক নিয়ে বিদ্রূপ করে, একে খেলা বানায়। মুয়াসসারও এই দলগুলোর নামই নেয়, আর বলে তারা ঠাট্টা করত \"তোমাদের সেদিকে ডাকা\" নিয়ে (আমাদের অনুবাদ)। এভাবে পড়লে নিশানা হলো কণ্ঠটা। একজন মানুষ দাঁড়িয়ে বলছে নামাযে এসো, আর তার মুখের সেই দাওয়াত।"
+          },
+          {
+            "en": "As-Sa'di looks past the voice to what it calls to. The prayer, he says, is the most visible of the Muslims' rites and the greatest of their acts of worship, and it is this that was taken as mockery and play. Ibn Kathir calls it the best of deeds for anyone who understands. The two readings sit close together, yet they put different questions to a listener: how do I hear that voice, and what do I think of prayer?",
+            "bn": "সা'দী কণ্ঠ পেরিয়ে তাকান সেদিকে, যেদিকে ডাকা হচ্ছে। তাঁর কথায়, নামায মুসলমানদের সবচেয়ে প্রকাশ্য নিদর্শন, তাদের সবচেয়ে বড় ইবাদত। আর এটাকেই ঠাট্টা আর খেলা বানানো হয়েছিল। ইবন কাসীর বলেন, যার বোধ আছে তার কাছে এ সবচেয়ে উত্তম আমল। দুটি ব্যাখ্যা খুব কাছাকাছি, তবু শ্রোতার কাছে দুটির প্রশ্ন আলাদা। ওই কণ্ঠ আমি কীভাবে শুনি? আর নামাযকে আমি কী চোখে দেখি?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Several Reports of the Laughter",
+          "bn": "হাসাহাসির নানা বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "The commentators relay several accounts of the mockery, and none of them gives any of these a grading. Al-Qurtubi and al-Baghawi both carry al-Kalbi's. When the caller called and the Muslims rose to pray, it says, Jews of the time would say: they have stood, may they not stand. Al-Qurtubi adds that they laughed when the Muslims bowed and prostrated. Here the joke follows the whole act of worship, from the call down to the ground.",
+            "bn": "ঠাট্টাটা কেমন ছিল, তা নিয়ে তাফসীরকারেরা কয়েকটি বর্ণনা আনেন। কোনোটিরই মান তাঁরা উল্লেখ করেননি। কালবীর বর্ণনাটি কুরতুবী ও বাগাভী দুজনেই এনেছেন। তাতে আছে, মুয়াজ্জিন ডাক দিলে আর মুসলমানরা নামাযে দাঁড়ালে সে সময়ের ইহুদিরা বলত: ওরা দাঁড়িয়েছে, ওদের দাঁড়ানো না হোক। কুরতুবী যোগ করেন, মুসলমানরা রুকু আর সিজদায় গেলে তারা হাসত। এ বর্ণনায় ঠাট্টাটা পুরো ইবাদতের পিছু নেয়, আযান থেকে মাটিতে কপাল রাখা পর্যন্ত।"
+          },
+          {
+            "en": "Al-Qurtubi records two more under the words it is said. In one, when the call was given they laughed and winked among themselves, to make the people of prayer look foolish and to drive others away from it and from the one calling. In the other, they took the caller himself for a man at play, because they did not know the rank of what he was doing. The first describes a tactic, the second a blindness.",
+            "bn": "আরও দুটি বর্ণনা কুরতুবী আনেন 'বলা হয়' কথাটি দিয়ে। একটিতে আছে, আযান হলে তারা নিজেদের মধ্যে হাসাহাসি আর চোখ টেপাটেপি করত। উদ্দেশ্য ছিল নামাযীদের বোকা বানানো, আর নামায ও আহ্বানকারীর কাছ থেকে অন্যদের দূরে সরানো। অন্যটিতে আছে, তারা মুয়াজ্জিনকেই ভাবত খেলায় মেতে থাকা এক লোক, কারণ তিনি যা করছেন তার মর্যাদা তারা জানত না। প্রথমটি এক কৌশলের কথা বলে, দ্বিতীয়টি এক অন্ধত্বের।"
+          },
+          {
+            "en": "In a further account they object that the call was new, unheard of among earlier nations. Al-Baghawi gives it from others; al-Qurtubi folds it into al-Kalbi's report. Both add that 41:33 came down too; that article weighs the dates. At-Tabari and others also carry as-Suddi's report of a man in Madinah who spoke against the testimony in the call, and whose house later burned with his family. It is only mentioned here: a family's death is a grief, and no rule is drawn from it.",
+            "bn": "আরেকটি বর্ণনায় তাদের আপত্তি ছিল, এ ডাক নতুন জিনিস, আগের কোনো উম্মতে এমন শোনা যায়নি। বাগাভী কথাটি আনেন অন্যদের নামে, আর কুরতুবী একে কালবীর বর্ণনার ভেতরেই রাখেন। দুজনেই বলেন, তখন ৪১:৩৩ আয়াতও নাযিল হয়। সময়কালের হিসাবটা ওই আয়াতের আলোচনায় আছে। তাবারী ও অন্যরা সুদ্দীর একটি বর্ণনাও আনেন। মদীনার এক লোক আযানের সাক্ষ্যবাণীর বিরুদ্ধে কথা বলত, পরে তার ঘর পুড়ে যায়, সঙ্গে তার পরিবারও। এখানে কথাটি শুধু সুদ্দীর বর্ণনা হিসেবেই উল্লেখ করা হলো। একটি পরিবারের মৃত্যু শোকের বিষয়, তা থেকে কোনো বিধান টানা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Failed to Grasp",
+          "bn": "কোন জিনিসটা তারা বোঝেনি"
+        },
+        "p": [
+          {
+            "en": "Then the verse names the cause: la ya'qilun, they do not reason. At-Tabari says they did this out of ignorance of their Lord. They did not grasp what would be theirs if they answered the prayer, nor what stood against them for mocking the call to it. Had they understood the punishment that awaits whoever does this, he writes, they would not have done it. For him the missing thing is a reckoning: something to gain, something to lose, and nobody counting.",
+            "bn": "তারপর আয়াত কারণটা বলে: লা ইয়া'কিলূন, তারা বোঝে না। তাবারী বলেন, রবকে না চেনার কারণেই তারা এমন করত। নামাযের ডাকে সাড়া দিলে তাদের কী লাভ হতো, তারা বোঝেনি। আর সেই ডাক নিয়ে ঠাট্টা করলে তাদের উপর কী এসে পড়ে, তাও বোঝেনি। তিনি লেখেন, যে এমন করে তার জন্য কী শাস্তি আছে তা বুঝলে তারা এ কাজ করত না। তাঁর ব্যাখ্যায় যা নেই তা হলো হিসাব। লাভ সামনে, ক্ষতিও সামনে, অথচ কেউ গুনে দেখছে না।"
+          },
+          {
+            "en": "Others place the gap elsewhere. The Muyassar says they do not understand the reality of worship. Ibn Kathir says they do not understand the meanings of worshipping Allah and of His laws. As-Sa'di writes that, had they possessed minds, they would have humbled themselves to the prayer and known it to be greater than every virtue a soul can have. Someone who sees only bodies bending, with no idea before whom, will find the movement strange.",
+            "bn": "অন্যরা ঘাটতিটা দেখেন আরেক জায়গায়। মুয়াসসার বলে, ইবাদতের আসল রূপটাই তারা বোঝে না। ইবন কাসীর বলেন, আল্লাহর ইবাদত আর তাঁর শরীয়তের অর্থ তারা বোঝে না। সা'দী লেখেন, বোধ থাকলে তারা নামাযের সামনে নত হতো, আর জানত মানুষের মনের যত গুণ আছে, নামায তার সবকটির চেয়ে বড়। কেউ যদি শুধু শরীরের ওঠানামা দেখে, আর কার সামনে এই নত হওয়া তা না জানে, তার চোখে দৃশ্যটা অদ্ভুত লাগবেই।"
+          },
+          {
+            "en": "Al-Qurtubi's gloss is about restraint: they are like one who has no mind to hold him back from ugly acts. Reason, on this account, shows itself in what a person stops himself from doing. Ma'arif al-Qur'an, drawing on Tafsir Mazhari, says Allah calls them devoid of understanding although their intelligence in worldly matters is well known, and it refers the reader to 30:7. So the phrase is no measure of anyone's intelligence. It names a mind left unused in one place.",
+            "bn": "কুরতুবীর ব্যাখ্যা সংযম নিয়ে। তারা এমন লোকের মতো, যার বিবেক তাকে মন্দ কাজ থেকে আটকায় না। এ হিসেবে মানুষের বোধ ধরা পড়ে সে নিজেকে কোথায় থামায়, সেখানে। তাফসীরে মাযহারী থেকে নিয়ে মাআরিফুল কুরআন বলে, দুনিয়ার ব্যাপারে তাদের বুদ্ধির কথা সবার জানা, তবু আল্লাহ তাদের বোধহীন বলেছেন। এ প্রসঙ্গে সেখানে ৩০:৭ আয়াতের কথা আনা হয়েছে। তাই কথাটা কারও বুদ্ধি মাপার জন্য নয়। একটি জায়গায় এসে মাথাটা আর খাটানো হয়নি, কথাটা সেই না-খাটানোর নাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Qur'an Names the Adhan",
+          "bn": "কুরআনে আযানের কথা যেখানে"
+        },
+        "p": [
+          {
+            "en": "Az-Zuhri, in a statement Ibn Kathir relays from Ibn Abi Hatim, pointed to this verse as the place where Allah mentioned the adhan in His Book. Al-Qurtubi says it is mentioned nowhere else, except that al-Jumu'a speaks of the call for that one day; that call is discussed at 62:9. Here the adhan appears neither as a command nor as a set of words, but as something people were laughing at.",
+            "bn": "যুহরীর একটি কথা ইবন কাসীর আনেন ইবন আবী হাতিমের বরাতে। যুহরী এ আয়াত দেখিয়ে বলেছিলেন, আল্লাহ তাঁর কিতাবে আযানের উল্লেখ করেছেন এখানে। কুরতুবী বলেন, আর কোথাও এর উল্লেখ নেই, কেবল সূরা জুমুআয় বিশেষ করে ওই একটি দিনের ডাকের কথা এসেছে। সেই ডাকের আলোচনা আছে ৬২:৯ আয়াতে। আযান এখানে হুকুম হয়ে আসেনি, তার শব্দগুলোও আসেনি। এসেছে এমন এক জিনিস হয়ে, যা নিয়ে লোকে হাসছিল।"
+          },
+          {
+            "en": "Sahih al-Bukhari (604) tells how it began: 'Narrated Ibn `Umar: When the Muslims arrived at Medina, they used to assemble for the prayer, and used to guess the time for it. During those days, the practice of Adhan for the prayers had not been introduced yet. Once they discussed this problem regarding the call for prayer. Some people suggested the use of a bell like the Christians, others proposed a trumpet like the horn used by the Jews, but `Umar was the first to suggest that a man should call (the people) for the prayer; so Allah's Messenger (ﷺ) ordered Bilal to get up and pronounce the Adhan for prayers.'",
+            "bn": "এর শুরুটা কেমন ছিল, সহীহ বুখারী (৬০৪) তা জানায়। ইবন উমর (রাঃ) বলতেন: 'মুসলমানরা মদীনায় এসে একত্র হতেন আর নামাযের সময় আন্দাজ করে নিতেন। নামাযের জন্য কোনো ডাক দেওয়া হতো না। একদিন তাঁরা এ নিয়ে কথা বললেন। কেউ বললেন, খ্রিস্টানদের ঘণ্টার মতো একটা ঘণ্টা নিন। কেউ বললেন, না, ইহুদিদের শিঙার মতো একটা শিঙা। তখন উমর বললেন, আপনারা কি এমন একজনকে পাঠাবেন না, যে নামাযের জন্য ডাক দেবে? তখন আল্লাহর রাসূল ﷺ বললেন, বিলাল, ওঠো, নামাযের জন্য ডাক দাও।' (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "This is history, not a hadith attached to the verse. The dream of 'Abdullah ibn Zayd (RA) is told at 41:33. Notice that the Muslims name their neighbours' instruments without ridicule, and weigh them as models. What they settle on is a human voice. As for its exact form, al-Qurtubi relays that several scholars, among them Ahmad ibn Hanbal and at-Tabari, allowed every version transmitted from the Prophet ﷺ.",
+            "bn": "হাদীসটি এ আয়াতের সঙ্গে যুক্ত নয়, ইতিহাসটা জানার জন্যই এখানে আনা। আবদুল্লাহ ইবন যায়দ (রাঃ)-এর স্বপ্নের কথা আছে ৪১:৩৩ আয়াতের আলোচনায়। খেয়াল করুন, মুসলমানরা প্রতিবেশীদের ঘণ্টা আর শিঙার নাম নিয়েছেন, কিন্তু ঠাট্টার একটা শব্দও বলেননি। বরং নিজেদের জন্য নেওয়া যায় কি না তা ভেবে দেখেছেন। শেষে বেছে নিয়েছেন মানুষের কণ্ঠ। আর আযানের হুবহু রূপ নিয়ে কুরতুবী জানান, আহমাদ ইবন হাম্বল ও তাবারীসহ কয়েকজন আলেম নবী ﷺ থেকে বর্ণিত প্রতিটি রূপকেই জায়েয বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Man Who Mimicked the Call",
+          "bn": "আযান ভেঙিয়েছিল যে কণ্ঠ"
+        },
+        "p": [
+          {
+            "en": "Beside this verse stands the account, in his own words, of a man who once mocked the call. Al-Qurtubi quotes Abu Mahdhurah (RA) in the wording of Sunan Ibn Majah (708); Ibn Majah gives no grading. He was on the road with a group when the Prophet's ﷺ muezzin gave the call: \"We heard the voice of the Mu'adh-dhin, and we were shunning it (the Adhan), so we started yelling, imitating it and mocking it.\" The Messenger ﷺ sent for them and asked whose voice had been so loud. They pointed to him. The others were sent away, and he was kept.",
+            "bn": "এ আয়াতের পাশে আছে এমন একজনের নিজের মুখের বিবরণ, যিনি একসময় আযান নিয়ে ঠাট্টা করেছিলেন। কুরতুবী আবূ মাহযূরা (রাঃ)-এর কথা এনেছেন সুনান ইবন মাজাহর (৭০৮) ভাষ্যে, ইবন মাজাহ সেখানে কোনো মান বলেননি। একটি দলের সঙ্গে তিনি পথে ছিলেন। তখন নবী ﷺ-এর মুয়াজ্জিন আযান দিলেন। \"আমরা মুয়াজ্জিনের আওয়াজ শুনলাম, আর আমরা তা থেকে মুখ ফিরিয়ে ছিলাম। তাই আমরা চিৎকার জুড়ে দিলাম, তা নকল করে ঠাট্টা করতে লাগলাম।\" (আমাদের অনুবাদ) রাসূল ﷺ লোক পাঠিয়ে তাদের আনালেন। জানতে চাইলেন, কার গলা এত উঁচু শোনা গেল? সবাই তাঁকে দেখিয়ে দিল। বাকিদের ছেড়ে দিয়ে তাঁকে রেখে দেওয়া হলো।"
+          },
+          {
+            "en": "He was told to stand and give the call. Nothing, he says, was more hateful to him then than the Messenger ﷺ and this command. The Prophet ﷺ taught him the adhan himself, then gave him a small bag with some silver, passed a hand over his forelock, face and chest, and prayed for blessing on him. \"Then all the hatred I had felt towards the Messenger of Allah disappeared, and was replaced with love for the Messenger of Allah.\" He went on to give the call in Makkah, by the Prophet's ﷺ command.",
+            "bn": "তাঁকে বলা হলো, দাঁড়াও, আযান দাও। তিনি নিজেই বলেন, সে মুহূর্তে রাসূল ﷺ আর তাঁর এই আদেশের চেয়ে অপছন্দের কিছু তাঁর কাছে ছিল না। নবী ﷺ নিজে তাঁকে আযান শেখালেন। তারপর রুপাভরা ছোট একটি থলে দিলেন, তাঁর কপালের চুল, মুখ আর বুকে হাত বুলিয়ে দিলেন, বরকতের দোয়া করলেন। \"তখন রাসূলুল্লাহ ﷺ-এর প্রতি আমার যত বিদ্বেষ ছিল সব চলে গেল, আর তার জায়গায় এল রাসূলুল্লাহ ﷺ-এর প্রতি ভালোবাসা।\" (আমাদের অনুবাদ) এরপর নবী ﷺ-এর আদেশেই তিনি মক্কায় আযান দিতে লাগলেন।"
+          },
+          {
+            "en": "Ibn Kathir tells the story here from Ahmad and adds that Muslim recorded it. Sahih Muslim (379) has the words of the adhan that Abu Mahdhurah was taught, without the scene of mockery; the scene rests on the other collections. Ibn Kathir also relays, ungraded, Ibn Ishaq's report of three men of Makkah who heard Bilal's call at the Ka'ba in the year of the conquest. It ends with two of them testifying that Muhammad ﷺ is Allah's Messenger, and it is only mentioned here.",
+            "bn": "ইবন কাসীর এখানে ঘটনাটি আনেন আহমাদ থেকে, আর যোগ করেন যে মুসলিমও এটি এনেছেন। সহীহ মুসলিমে (৩৭৯) আছে আবূ মাহযূরাকে শেখানো আযানের শব্দগুলো, ঠাট্টার দৃশ্যটি নেই। তাই দৃশ্যটির ভিত্তি অন্য সংকলনগুলো। ইবন কাসীর ইবন ইসহাক থেকে আরেকটি বর্ণনাও আনেন, মান উল্লেখ ছাড়া। মক্কা বিজয়ের বছর কাবার কাছে মক্কার তিনজন লোক বিলাল (রাঃ)-এর আযান শুনেছিলেন, বর্ণনাটি তাঁদের নিয়ে। শেষে তাঁদের দুজন সাক্ষ্য দেন যে মুহাম্মাদ ﷺ আল্লাহর রাসূল। এখানে শুধু উল্লেখটুকুই করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As Far as the Voice Carries",
+          "bn": "যতদূর আওয়াজ পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir places beside the verse a hadith he says al-Bukhari and Muslim agree on: Satan runs from the adhan so as not to hear it, then comes back to distract the one praying. Its wording is quoted at 8:48. Al-Qurtubi recalls the honour promised to muezzins on the Day of Resurrection, quoted at 41:33. What some found laughable is, in these narrations, a sound that matters far beyond the street.",
+            "bn": "ইবন কাসীর এ আয়াতের পাশে একটি হাদীস রাখেন, তাঁর কথায় যা বুখারী ও মুসলিম দুজনেই এনেছেন। আযান শুনলে শয়তান পালায়, যাতে শুনতে না হয়, তারপর ফিরে এসে নামাযীর মন সরাতে থাকে। এর পুরো ভাষ্য আছে ৮:৪৮ আয়াতের আলোচনায়। কিয়ামতের দিন মুয়াজ্জিনদের যে সম্মানের ওয়াদা আছে, কুরতুবী সেটিও মনে করিয়ে দেন। হাদীসটি উদ্ধৃত হয়েছে ৪১:৩৩ আয়াতে। কিছু লোকের কাছে যে আওয়াজ হাসির জিনিস, এসব বর্ণনায় তার গুরুত্ব রাস্তাঘাট ছাড়িয়ে অনেক দূর যায়।"
+          },
+          {
+            "en": "Al-Qurtubi cites another from Malik's Muwatta; Sahih al-Bukhari (609) has it through Malik too: 'Narrated `Abdur-Rahman: Abu Sa`id Al-Khudri told my father, \"I see you liking sheep and the wilderness. So whenever you are with your sheep or in the wilderness and you want to pronounce Adhan for the prayer raise your voice in doing so, for whoever hears the Adhan, whether a human being, a jinn or any other creature, will be a witness for you on the Day of Resurrection.\" Abu Sa`id added, \"I heard it (this narration) from Allah's Messenger (ﷺ).\"'",
+            "bn": "আরেকটি হাদীস কুরতুবী আনেন মালিকের মুয়াত্তা থেকে। সহীহ বুখারীতেও (৬০৯) এটি মালিকের সূত্রেই এসেছে। আবদুর রহমান তাঁর পিতা থেকে জানান, আবূ সাঈদ খুদরী (রাঃ) তাঁকে বলেছিলেন: 'আমি দেখি, আপনি ছাগল-ভেড়া আর খোলা প্রান্তর ভালোবাসেন। তাই যখন নিজের পালের সঙ্গে বা প্রান্তরে থাকবেন আর নামাযের আযান দেবেন, তখন গলা উঁচু করে ডাকবেন। কারণ মুয়াজ্জিনের আওয়াজ যতদূর যায়, ততদূরে জিন, মানুষ বা অন্য যা কিছুই তা শোনে, কিয়ামতের দিন তার পক্ষে সাক্ষ্য দেবে।' আবূ সাঈদ বলেন, 'এ কথা আমি আল্লাহর রাসূল ﷺ-এর কাছে শুনেছি।' (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The advice went to a man alone with his sheep. Raise your voice even there, he was told, because you are heard. The narration is general and says nothing about mockers, so nothing is claimed from it about them. For the one who calls, though, it settles something. The worth of the call does not hang on how it is received in the street.",
+            "bn": "পরামর্শটা দেওয়া হয়েছিল এমন এক লোককে, যিনি পালের সঙ্গে একা। সেখানেও তাঁকে বলা হলো গলা উঁচু করতে, কারণ ডাকটা শোনা হচ্ছে। হাদীসটি সাধারণ, ঠাট্টাকারীদের নিয়ে কিছু বলে না, তাই তাদের সম্পর্কে এ থেকে কোনো দাবি করা চলে না। তবে যিনি ডাকেন, তাঁর জন্য একটা কথা পরিষ্কার হয়ে যায়। রাস্তার লোকে ডাকটাকে কীভাবে নিল, তার উপর ডাকের দাম নির্ভর করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "My Own Answer Comes First",
+          "bn": "আগে আমার নিজের সাড়া"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what certain people did when they heard the call in the Prophet's ﷺ time. It licenses nothing against any living person or community: no hostility toward Jewish, Christian or other neighbours, no suspicion of someone puzzled by the adhan, no cruelty in return for a joke. The same surah commands justice even toward people we dislike (5:8), and the man in the account above, who had mocked the call, was met with teaching, a gift and a prayer.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। নবী ﷺ-এর যুগে কিছু লোক আযান শুনে যা করেছিল, আয়াতটি তারই বর্ণনা দেয়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। ইহুদি, খ্রিস্টান বা অন্য কোনো প্রতিবেশীর সঙ্গে শত্রুতার নয়, আযান শুনে যে অবাক হয় তাকে সন্দেহ করার নয়, ঠাট্টার জবাবে নিষ্ঠুর হওয়ারও নয়। এ সূরাই অপছন্দের লোকের সঙ্গেও ইনসাফ করতে বলে (৫:৮)। আর উপরের ঘটনার মানুষটি আযান নিয়ে ঠাট্টা করেছিলেন, অথচ পেয়েছিলেন শিক্ষা, উপহার আর বরকতের দোয়া।"
+          },
+          {
+            "en": "What remains is my own response. I hear the call, finish the message I am typing, tell myself there is time, and later pray in a hurry. That is not mockery, yet at-Tabari's words come close to it: not grasping what is mine if I answer. Al-Qurtubi says the listener is encouraged to repeat the call, and his verb for it, yahkihi, is the one Abu Mahdhurah used for his mimicry, nahkihi. The sounds can be the same. The heart behind them is not.",
+            "bn": "বাকি থাকে আমার নিজের সাড়া। আযান শুনি, হাতের মেসেজটা লিখে শেষ করি, মনে মনে বলি সময় আছে, পরে তাড়াহুড়ো করে নামায সেরে নিই। একে ঠাট্টা বলা যায় না। তবু তাবারীর কথাটা এর বেশ কাছে চলে আসে: সাড়া দিলে আমার কী লাভ, সেটাই বুঝিনি। কুরতুবী বলেন, শ্রোতার জন্য আযানের কথাগুলো আওড়ানো পছন্দনীয়। এর জন্য তাঁর আরবি শব্দটি ইয়াহকীহি। আবূ মাহযূরা নিজের ভেঙানোর কথা বলতে গিয়ে এই ক্রিয়াই ব্যবহার করেছেন, নাহকীহি। মুখের আওয়াজ হয়তো একই, পেছনের মনটা এক নয়।"
+          },
+          {
+            "en": "So the questions turn inward. When the call reaches me today, will I stop long enough to say its words back? Would someone watching how I pray guess that I think of it as the best of deeds, or as a chore to be got through? And when a person laughs at what I hold sacred, can I remember a man on a road who once mocked it too, and leave a door open?",
+            "bn": "তাই প্রশ্নগুলো নিজের দিকেই ফেরে। আজ আযান কানে এলে আমি কি এতটুকু থামব, যাতে কথাগুলো নিজের মুখে বলা যায়? আমার নামায দেখে কেউ কি বুঝবে যে আমি একে সবচেয়ে উত্তম আমল মনে করি, নাকি ভাববে কোনোমতে সেরে ফেলার কাজ? আর আমার কাছে যা পবিত্র, তা নিয়ে কেউ হাসলে আমি কি মনে রাখতে পারব পথের সেই লোকটির কথা, যিনি নিজেও একদিন ঠাট্টা করেছিলেন? দরজাটা কি খোলা রাখতে পারব?"
+          }
+        ]
+      }
+    ]
+  },
   "5:60": {
     "sections": [
       {
