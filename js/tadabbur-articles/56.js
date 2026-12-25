@@ -6243,6 +6243,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:82": {
+    "sections": [
+      {
+        "h": {
+          "en": "Denial in the Place of Thanks",
+          "bn": "শোকরের জায়গায় অস্বীকার"
+        },
+        "p": [
+          {
+            "en": "Wa-taj'aluna rizqakum annakum tukadhdhibun: and do you make your provision this, that you deny? The line is four words in Arabic, and it carries on the question of 56:81, which asked the listeners whether it was this discourse they were taking lightly. There the matter was how they held the Qur'an; here it is what they give back for what they received. Its verb is taj'aluna, you make, and what they have made of their provision is denial.",
+            "bn": "ওয়া তাজআলূনা রিযকাকুম আন্নাকুম তুকাযযিবূন: আর তোমরা কি তোমাদের রিযিককে এই বানিয়ে নিচ্ছ যে, তোমরা অস্বীকার করছ? আরবিতে চারটি শব্দ। প্রশ্নটা চলে আসছে আগের আয়াত থেকে। ৫৬:৮১ শ্রোতাদের জিজ্ঞেস করেছিল, এই বাণীকেই কি তোমরা হালকা করে দেখছ? সেখানে কথা ছিল কুরআনকে তারা কীভাবে নিচ্ছে তা নিয়ে। এখানে কথা হলো, যা পেয়েছে তার বদলে তারা কী ফিরিয়ে দিচ্ছে। ক্রিয়াটি তাজআলূন, তোমরা বানাও। আর নিজেদের রিযিককে তারা যা বানিয়েছে, তা হলো অস্বীকার।"
+          },
+          {
+            "en": "Read word by word, the line is strange. A provision is something received and a denial is something done, so how is one made into the other? At-Tabari answers with a sentence from ordinary speech. It is, he says, like one man telling another: you made my kindness to you an injury from you to me. What he means is that you made the thanks for my kindness, or the reward for it, an injury. On that pattern the verse says: you make your thanks to Allah, for His providing for you, the act of denying.",
+            "bn": "শব্দ ধরে ধরে পড়লে বাক্যটা অদ্ভুত লাগে। রিযিক মানুষ পায়, আর অস্বীকার মানুষ করে। একটাকে আরেকটা বানানো যায় কীভাবে? তাবারী জবাব দেন রোজকার কথাবার্তার একটা বাক্য দিয়ে। একজন আরেকজনকে বলে: তোমার প্রতি আমার অনুগ্রহকে তুমি বানিয়েছ আমার প্রতি তোমার দুর্ব্যবহার। সে আসলে বলতে চায়, আমার অনুগ্রহের শোকর বা প্রতিদান হিসেবে তুমি দিলে দুর্ব্যবহার। আয়াতের কথাটাও এই ছাঁচের: আল্লাহ তোমাদের রিযিক দিয়েছেন, আর তার শোকর হিসেবে তোমরা দিচ্ছ অস্বীকার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Old Word for Thanks",
+          "bn": "এক গোত্রের মুখে রিযিক"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then adds a note on usage. It has been mentioned from al-Haytham ibn 'Adi, he writes, that in the dialect of Azd Shanu'a the phrase ma razaqa fulan means: so-and-so did not give thanks. Al-Qurtubi, al-Baghawi and Ibn Kathir all carry the same note. Heard with that tribe's ear, rizqakum is already your thanks, and nothing has to be supplied to the verse.",
+            "bn": "এরপর তাবারী ভাষার ব্যবহার নিয়ে একটা কথা যোগ করেন। হাইসাম ইবন আদী থেকে উল্লেখ করা হয়েছে, আযদ শানূআ গোত্রের ভাষায় মা রাযাকা ফুলান মানে: অমুক শোকর করেনি। কুরতুবী, বাগাভী ও ইবন কাসীরও একই কথা এনেছেন। সেই গোত্রের কানে শুনলে রিযকাকুম নিজেই 'তোমাদের শোকর'। আয়াতে বাড়তি কোনো শব্দ ধরে নিতে হয় না।"
+          },
+          {
+            "en": "Al-Baghawi describes a second road to the same place. When rain came these people did not see it as Allah's bounty, he says, and so they were asked: do you make your provision, that is, your thanks for what you were provided, denial? The full phrase would be the thanks for your provision. The word thanks was dropped, and the word that followed it was left standing in its place.",
+            "bn": "বাগাভী একই জায়গায় পৌঁছান আরেক পথে। তিনি বলেন, বৃষ্টি এলে এরা সেটাকে আল্লাহর অনুগ্রহ বলে দেখত না। তাই তাদের বলা হলো: তোমরা কি তোমাদের রিযিককে, মানে যা পেয়েছ তার শোকরকে, অস্বীকার বানিয়ে নিচ্ছ? পুরো কথাটা হতো 'তোমাদের রিযিকের শোকর'। শোকর শব্দটা উহ্য রাখা হয়েছে, আর তার জায়গায় দাঁড়িয়ে আছে পরের শব্দটা।"
+          },
+          {
+            "en": "The meaning has early names behind it. At-Tabari carries the explanation your thanks from 'Ali and from Ibn 'Abbas (RA). Al-Baghawi gives it to a group of the commentators, and the Muyassar writes it straight into its paraphrase: you make your thanks for Allah's blessings upon you that you deny them and are ungrateful. It is an explanation of what the word means here. The word recited in the verse is rizqakum, your provision.",
+            "bn": "এই অর্থের পেছনে শুরুর যুগের মানুষের নাম আছে। তাবারী 'তোমাদের শোকর' ব্যাখ্যাটি আনেন আলী (রাঃ) ও ইবন আব্বাস (রাঃ) থেকে। বাগাভী একে বলেন একদল মুফাসসিরের কথা। আর মুয়াসসার নিজের ভাষ্যেই তা বসিয়ে দেয়: তোমাদের উপর আল্লাহর নিয়ামতের শোকর হিসেবে তোমরা সেগুলোকে অস্বীকার করছ আর অকৃতজ্ঞ হচ্ছ। এটা শব্দটির এখানকার অর্থের ব্যাখ্যা। আয়াতে যে শব্দ তিলাওয়াত করা হয়, তা রিযকাকুম, তোমাদের রিযিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Thanks Is Itself Provision",
+          "bn": "শোকর যখন নিজেই রিযিক"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi asks why the name of provision can stand where thanks is meant. His answer is that giving thanks for a provision calls for increase in it, so that thanks is, in this sense, a provision too. He then spells the verse out: you make the thanks for your provision, which would have come back to you as provision had it been found in you, a denial. The promise of increase for those who give thanks is in 14:7, and the reflection on that verse tells it.",
+            "bn": "শোকরের কথা বলতে গিয়ে রিযিক শব্দটা বসানো গেল কেন, কুরতুবী সেই প্রশ্ন তোলেন। তাঁর জবাব: রিযিকের শোকর করলে রিযিক বাড়ে। এই অর্থে শোকর নিজেই একরকম রিযিক। এরপর তিনি আয়াতটা খুলে বলেন: তোমাদের রিযিকের যে শোকর, যা তোমাদের মধ্যে থাকলে রিযিক হয়ে তোমাদের কাছেই ফিরে আসত, সেই শোকরকে তোমরা বানিয়েছ অস্বীকার। শোকর করলে বাড়িয়ে দেওয়ার ওয়াদা আছে ১৪:৭ আয়াতে, আর সেই আয়াতের আলোচনায় তা বলা হয়েছে।"
+          },
+          {
+            "en": "Beside it he sets 8:35, where the prayer of the idolaters at the House is said to be nothing but whistling and clapping. They were not praying, al-Qurtubi explains; they were whistling and clapping in the place of prayer. The two verses share a shape. A place kept for something owed to Allah is filled with something else: noise where prayer should be, denial where thanks should be.",
+            "bn": "এর পাশে তিনি আরেকটি আয়াত রাখেন। ৮:৩৫ আয়াতে বলা হয়েছে, কাবাঘরের কাছে মুশরিকদের নামাজ ছিল শিস দেওয়া আর হাততালি ছাড়া কিছু নয়। কুরতুবী বুঝিয়ে দেন, তারা আসলে নামাজ পড়ত না, নামাজের জায়গায় শিস দিত আর তালি বাজাত। দুই আয়াতের গড়ন এক। আল্লাহর হকের জন্য রাখা জায়গায় এসে বসেছে অন্য কিছু। এক জায়গায় নামাজের বদলে শোরগোল, আরেক জায়গায় শোকরের বদলে অস্বীকার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Drew From the Book",
+          "bn": "কিতাব থেকে যা জুটল"
+        },
+        "p": [
+          {
+            "en": "A second reading leaves the rain aside altogether. At-Tabari introduces it with the words others said: you make your portion of it denial. It belongs to al-Hasan. Qatadah relays that he used to say: 'How wretched is what a people have taken for themselves! They were provided nothing from the Book of Allah except denial of it' (our translation). By way of Ma'mar at-Tabari has another sentence from him, that a servant is lost whose only share of Allah's Book is to deny it.",
+            "bn": "দ্বিতীয় একটি ব্যাখ্যায় বৃষ্টির কথা একেবারেই নেই। তাবারী একে আনেন 'অন্যরা বলেছেন' বলে: তোমরা এ থেকে নিজেদের অংশ বানিয়েছ অস্বীকার। মতটি হাসানের। কাতাদা জানান, তিনি বলতেন: 'কত মন্দ জিনিসই না একদল মানুষ নিজেদের জন্য নিয়েছে! আল্লাহর কিতাব থেকে তাকে অস্বীকার করা ছাড়া আর কিছুই তাদের রিযিকে জোটেনি' (আমাদের অনুবাদ)। মা'মারের সূত্রে তাবারী তাঁর আরেকটি কথাও আনেন: যে বান্দার ভাগে আল্লাহর কিতাব থেকে শুধু অস্বীকারই জোটে, সে ক্ষতিগ্রস্ত।"
+          },
+          {
+            "en": "Here rizq keeps the plain sense of a portion given, and the thing given is revelation. Al-Baghawi opens his comment with this reading: your share and your portion of the Qur'an. Ibn Kathir explains al-Hasan's words in the same way, and finds the reason in the verse just before. Since 56:81 asks about this discourse, the denial that follows it is denial of the same discourse.",
+            "bn": "এখানে রিযিক মানে সোজা কথায় ভাগে পাওয়া অংশ, আর যা ভাগে পড়েছে তা হলো ওহি। বাগাভী তাঁর আলোচনা শুরুই করেন এই অর্থ দিয়ে: কুরআন থেকে তোমাদের ভাগ, তোমাদের অংশ। ইবন কাসীরও হাসানের কথা এভাবেই বোঝান, আর কারণ খুঁজে পান ঠিক আগের আয়াতে। ৫৬:৮১ জিজ্ঞেস করেছে এই বাণী নিয়ে। তাই এর পরে যে অস্বীকার, তা এই বাণীকেই অস্বীকার।"
+          },
+          {
+            "en": "The books that report the two readings rule neither out. At-Tabari gives the sense of thanks as his own explanation of the verse, then al-Hasan's with its chains, as what others said. Al-Baghawi puts al-Hasan first. The Muyassar paraphrases the verse as thanks, then adds that it rebukes whoever treats the Qur'an as a light matter and does not care about its call. No choice is made between them here. In each, something has been given, and what comes back for it is denial.",
+            "bn": "যেসব কিতাব দুই ব্যাখ্যা এনেছে, সেগুলো কোনোটিকেই বাতিল করেনি। তাবারী শোকরের অর্থটা দেন নিজের ব্যাখ্যা হিসেবে, তারপর অন্যদের কথা হিসেবে হাসানের মতটি আনেন সনদসহ। বাগাভী হাসানকে রাখেন আগে। মুয়াসসার আয়াতের ভাষ্য দেয় শোকরের অর্থে, তারপর যোগ করে, যে কুরআনের ব্যাপারকে হালকা করে দেখে আর তার ডাকের পরোয়া করে না, এতে তাকে তিরস্কার করা হয়েছে। এখানেও কোনো একটিকে বেছে নেওয়া হচ্ছে না। দুই ব্যাখ্যাতেই কিছু একটা দেওয়া হয়েছে, আর তার বদলে ফিরে এসেছে অস্বীকার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Morning After a Downpour",
+          "bn": "বৃষ্টির পরের সকাল"
+        },
+        "p": [
+          {
+            "en": "Most of the reports brought here are about rain. In Muslim's Sahih (73) Ibn 'Abbas (RA) tells of a downpour in the time of the Prophet ﷺ and of what he ﷺ observed after it. The published English reads: \"Some people entered the morning with gratitude and some with ingratitude (to Allah). Those who entered with gratitude said: This is the blessing of Allah, and those who entered with ingratitude said: Such and such asterism was right. It was upon this that the verse was revealed: I swear by the setting of the stars to the end and make your provision that you should disbelieve it.\"",
+            "bn": "এ আয়াতের আলোচনায় বেশির ভাগ বর্ণনাই বৃষ্টি নিয়ে। সহীহ মুসলিমে (৭৩) ইবন আব্বাস (রাঃ) জানান, নবী ﷺ-এর যুগে একবার বৃষ্টি হলো, আর তারপর নবী ﷺ মানুষের অবস্থা নিয়ে কথা বললেন। বর্ণনাটি এমন: \"মানুষের কেউ সকাল করল শোকর নিয়ে, কেউ অকৃতজ্ঞতা নিয়ে। যারা শোকর নিয়ে সকাল করল তারা বলল, এটা আল্লাহর রহমত। আর যারা অকৃতজ্ঞতা নিয়ে সকাল করল তারা বলল, অমুক অমুক তারার কথাই ঠিক হলো। এরই প্রেক্ষিতে আয়াত নাযিল হলো: আমি শপথ করছি তারকারাজির অস্তাচলের, এখান থেকে এ পর্যন্ত: আর তোমরা তোমাদের রিযিককে এই বানিয়ে নিচ্ছ যে, তোমরা অস্বীকার করছ।\""
+          },
+          {
+            "en": "The same rain fell on everyone, and the morning still divided them. Some named it as mercy from Allah. Others said, in the Arabic, laqad sadaqa naw'u kadha wa-kadha: the star-setting of such and such has proved true. Gratitude and ingratitude stand here for shakir and kafir, the thankful and the one who denies a favour, and that pair is the verse's own subject on its first reading.",
+            "bn": "একই বৃষ্টি সবার উপর পড়েছে, তবু সকালে মানুষ দুই ভাগ হয়ে গেল। কেউ বলল, আল্লাহর রহমত। কেউ বলল, আরবিতে যেমন আছে, লাকাদ সাদাকা নাওউ কাযা ওয়া কাযা: অমুক তারার অস্ত যাওয়াটা সত্য প্রমাণিত হলো। হাদীসের মূল শব্দ দুটি শাকির আর কাফির: যে শোকর করে, আর যে অনুগ্রহ অস্বীকার করে। প্রথম ব্যাখ্যা ধরলে আয়াতের নিজের বিষয়ও ঠিক এই জোড়া।"
+          },
+          {
+            "en": "The closing words, on the revelation, are Ibn 'Abbas's own: the passage came down over this, from the oath in 56:75 as far as this verse. Al-Qurtubi quotes the report from Muslim, and al-Baghawi mentions the same addition in Ibn 'Abbas's narration. With that occasion in mind the passage has a single thread. It opens with an oath by the settings of the stars, and it ends by asking people who credited a star what they had done with their thanks.",
+            "bn": "নাযিলের কথা বলা শেষ বাক্যটি ইবন আব্বাসের নিজের: এ ঘটনাতেই অংশটি নাযিল হয়, ৫৬:৭৫ আয়াতের শপথ থেকে এই আয়াত পর্যন্ত। কুরতুবী বর্ণনাটি উদ্ধৃত করেন মুসলিম থেকে, আর বাগাভীও ইবন আব্বাসের বর্ণনার এই বাড়তি অংশের কথা বলেন। প্রেক্ষাপটটা মনে রাখলে পুরো অংশ এক সুতোয় গাঁথা পড়ে। শুরু হয় তারাদের অস্তাচলের শপথ দিয়ে। শেষ হয় এক প্রশ্নে: যারা তারাকে কৃতিত্ব দিল, নিজেদের শোকরটুকু তারা কী করল?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Placed in the Sky, Credited Elsewhere",
+          "bn": "রিযিক আসমানে, কৃতিত্ব অন্যের"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gathers short glosses to the same effect. Ibn 'Abbas (RA) explains your provision as your thanks for the rain and mercy sent down to you, and says that crediting the star was, on their part, a denial of what Allah had blessed them with. Mujahid turns the rebuke into advice: say that it is from Allah, and that it is His provision. Ad-Dahhak sets two places against each other. Allah put your provision in the sky, he says, and you put it in the star-settings.",
+            "bn": "তাবারী একই মর্মের কয়েকটি ছোট ব্যাখ্যা জড়ো করেন। ইবন আব্বাস (রাঃ)-এর কাছে 'তোমাদের রিযিক' মানে নাযিল করা বৃষ্টি আর রহমতের জন্য তোমাদের শোকর। তারাকে কৃতিত্ব দেওয়াটা ছিল, তাঁর ভাষায়, আল্লাহ তাদের যে নিয়ামত দিয়েছেন তা অস্বীকার করা। মুজাহিদ তিরস্কারটাকে উপদেশ বানিয়ে দেন: বলো, এটা আল্লাহর কাছ থেকে, এটা তাঁরই রিযিক। দাহহাক দুটি জায়গা মুখোমুখি রাখেন। আল্লাহ তোমাদের রিযিক রেখেছেন আসমানে, তিনি বলেন, আর তোমরা তা রাখছ তারাদের অস্ত যাওয়ায়।"
+          },
+          {
+            "en": "Two more sound narrations belong to the subject. Muslim (72) has from Abu Hurayrah (RA), from the Prophet ﷺ, that when Allah sends down a blessing from the sky, a group of people wake up denying it and name a star for the rain; al-Baghawi and Ibn Kathir bring it here. The other is from Zayd ibn Khalid (RA), about the dawn prayer at al-Hudaybiyah after a night of rain, which both of them and al-Qurtubi cite. The reflection on 10:21 quotes it whole, and 30:46 returns to it.",
+            "bn": "এ বিষয়ে আরও দুটি সহীহ বর্ণনা আছে। মুসলিমে (৭২) আবু হুরায়রা (রাঃ)-এর সূত্রে নবী ﷺ থেকে এসেছে, আল্লাহ আসমান থেকে কোনো বরকত নাযিল করলে একদল মানুষ সকালে তা অস্বীকার করে, বৃষ্টির জন্য কোনো তারার নাম নেয়। বাগাভী ও ইবন কাসীর এটি এখানে এনেছেন। অন্যটি যায়দ ইবন খালিদ (রাঃ)-এর, রাতের বৃষ্টির পর হুদায়বিয়ায় ফজরের নামাজ নিয়ে। এটি এনেছেন তাঁরা দুজন, সঙ্গে কুরতুবীও। ১০:২১ আয়াতের আলোচনায় এর পুরো উদ্ধৃতি আছে, আর ৩০:৪৬ আয়াতের আলোচনা আবার এর কাছে ফেরে।"
+          },
+          {
+            "en": "Other reports raised to the Prophet ﷺ are only named here, and nothing is built on them. At-Tirmidhi (3295) has one from 'Ali (RA) about this verse, and notes that Sufyan ath-Thawri passed it on without raising it. At-Tabari has one by way of Isma'il ibn Umayyah, about a man who named a star after rain. The meaning already stands on Muslim's narration and on the words of the early commentators.",
+            "bn": "নবী ﷺ পর্যন্ত পৌঁছানো আরও কিছু বর্ণনার শুধু নামটুকু এখানে থাকল, এগুলোর উপর কিছু দাঁড় করানো হয়নি। তিরমিযীতে (৩২৯৫) এই আয়াত নিয়ে আলী (রাঃ) থেকে একটি আছে। তিরমিযী নিজেই জানান, সুফিয়ান সাওরী এটি বর্ণনা করেছেন নবী ﷺ পর্যন্ত না পৌঁছিয়ে। তাবারীতে একটি আছে ইসমাঈল ইবন উমাইয়ার সূত্রে, বৃষ্টির পর তারার নাম নেওয়া এক লোককে নিয়ে। মুসলিমের বর্ণনা আর শুরুর যুগের মুফাসসিরদের কথাতেই অর্থটা পরিষ্কার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Time, Never a Giver",
+          "bn": "তারা সময় জানায়, দেয় না"
+        },
+        "p": [
+          {
+            "en": "What exactly is wrong in saying that a star brought the rain? Al-Qurtubi passes on the answer of Ibn 'Abd al-Barr, who finds two senses in the words, according to what the speaker believes. The first, that the star-setting acts by itself apart from Allah, is a question of creed and is not taken up here. The second is that Allah sends the water by it, as a cause He decreed. This he calls permissible, yet he finds in it ingratitude for Allah's blessing, since Allah sends water when He wills, and many a star-setting passes with no rain at all.",
+            "bn": "তারা বৃষ্টি এনেছে, এ কথায় ভুলটা ঠিক কোথায়? কুরতুবী ইবন আবদুল বারের জবাব তুলে ধরেন। বক্তা কী বিশ্বাস করে, সে হিসেবে তিনি কথাটার দুটি অর্থ পান। প্রথমটি হলো, আল্লাহকে বাদ দিয়ে তারার অস্ত যাওয়া নিজেই কাজ করে। এটা আকীদার প্রশ্ন, এখানে সে আলোচনায় যাওয়া হচ্ছে না। দ্বিতীয়টি হলো, আল্লাহই এর মাধ্যমে পানি নামান, এ তাঁর ঠিক করে দেওয়া একটা কারণ। একে তিনি বৈধ বলেন, তবু এর ভেতরে আল্লাহর নিয়ামতের প্রতি অকৃতজ্ঞতা দেখেন। কারণ আল্লাহ পানি নামান যখন তিনি চান, আর কত তারাই তো অস্ত যায়, এক ফোঁটা বৃষ্টিও হয় না।"
+          },
+          {
+            "en": "Ash-Shafi'i, also in al-Qurtubi, does not like anyone to say \"we were given rain by the naw' of such and such\", although for him the naw' is only a created time that neither harms nor helps, neither gives rain nor holds it back. What he likes to hear is \"we were given rain at such a time\", as one says \"in such a month\". The season may be named, then. His care is for the small word that would turn a time into a giver.",
+            "bn": "কুরতুবী ইমাম শাফেয়ীর কথাও আনেন। 'অমুক তারার কারণে বৃষ্টি পেলাম', কেউ এভাবে বলুক তা তিনি পছন্দ করেন না। অথচ তাঁর কাছেও তারার অস্ত যাওয়া কেবল সৃষ্টি করা একটা সময়। তা ক্ষতিও করে না, উপকারও করে না, বৃষ্টি দেয় না, আটকায়ও না। তিনি শুনতে পছন্দ করেন, 'অমুক সময়ে বৃষ্টি পেলাম', যেমন মানুষ বলে অমুক মাসে। মৌসুমের নাম তাহলে নেওয়া যায়। তাঁর সতর্কতা সেই ছোট্ট শব্দটুকু নিয়ে, যা সময়কে দাতা বানিয়ে ফেলে।"
+          },
+          {
+            "en": "'Umar (RA) shows the difference in practice. Praying for rain, he asked al-'Abbas (RA) how much was left of the naw' of the Pleiades, and before the time al-'Abbas named had run out, rain came. Ibn Kathir takes this as a question about the time when Allah's custom is to send rain, and not as a belief that the star-setting acts by itself. In al-Qurtubi's telling, 'Umar then said: praise be to Allah, this is by Allah's bounty and His mercy.",
+            "bn": "তফাতটা কাজে কেমন দেখায়, তা উমর (রাঃ)-এর ঘটনায় পাওয়া যায়। বৃষ্টির জন্য দোয়া করতে গিয়ে তিনি আব্বাস (রাঃ)-কে জিজ্ঞেস করলেন, সুরাইয়া তারার সময়ের আর কতটা বাকি। আব্বাস (রাঃ) যে সময়ের কথা বললেন, তা পেরোনোর আগেই বৃষ্টি নামল। ইবন কাসীর বলেন, আল্লাহ সাধারণত কোন সময়ে বৃষ্টি পাঠান, প্রশ্নটা ছিল তা নিয়েই। তারা নিজে থেকে কিছু করে, এমন বিশ্বাস থেকে নয়। কুরতুবীর বর্ণনায় উমর এরপর বললেন: আলহামদুলিল্লাহ, এ আল্লাহর অনুগ্রহ ও রহমতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Past the Means to Him",
+          "bn": "মাধ্যম পেরিয়ে তাঁর কাছে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws the lesson out for every kind of good. Whatever reaches people, he writes, they should not see it as coming from the intermediaries that customarily serve as causes. They should see it as coming from Allah, and then meet it with thanks if it is a blessing, or with patience if it is something they dislike, in worship and humility before Him. The causes are not denied; they are only not where the eye should stop.",
+            "bn": "কুরতুবী শিক্ষাটা সব রকম ভালোর জন্যই খুলে দেন। মানুষের কাছে যা-ই পৌঁছাক, তিনি লেখেন, তাকে যেন তারা সেসব মাধ্যমের দান বলে না দেখে, যেগুলো সাধারণত কারণ হয়ে আসে। দেখবে আল্লাহর কাছ থেকে আসা বলে। তারপর নিয়ামত হলে শোকর দিয়ে, অপছন্দের কিছু হলে সবর দিয়ে তাকে গ্রহণ করবে, তাঁর ইবাদত আর তাঁর সামনে বিনয় হিসেবে। তাঁর কথায় কারণগুলো অস্বীকার করা হয়নি। শুধু চোখ যেন সেখানেই থেমে না যায়।"
+          },
+          {
+            "en": "The verse has particular people in view: those who denied the Qur'an as it came down, and those who credited others with Allah's gift. It describes what they did, and it licenses no judgement on any living person or community. Naming a season or repeating a forecast is not what the explanations read here blame, and nobody is to be labelled by this verse for it. What a person believes in the heart about the rain is known to Allah. The question is there for each reader to ask of themselves.",
+            "bn": "আয়াতের সামনে আছে নির্দিষ্ট কিছু মানুষ: কুরআন নাযিলের সময় যারা তা অস্বীকার করেছিল, আর যারা আল্লাহর দানের কৃতিত্ব অন্যকে দিয়েছিল। তারা কী করেছিল, আয়াত সেটাই বলে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিচার করার অনুমতি এ আয়াত দেয় না। মৌসুমের নাম নেওয়া বা আবহাওয়ার পূর্বাভাস বলা, এখানে পড়া ব্যাখ্যাগুলো এসবের দোষ ধরেনি। তাই এ কারণে এই আয়াত দিয়ে কাউকে দাগিয়ে দেওয়া যাবে না। বৃষ্টি নিয়ে কার অন্তরে কী বিশ্বাস, তা আল্লাহ জানেন। প্রশ্নটা প্রত্যেক পাঠকের নিজেকে করার জন্য।"
+          },
+          {
+            "en": "As-Sa'di ends with a question of his own: why did you not thank Allah for His kindness, when He sent it down to you to give you more of His bounty? Denial and ingratitude, he adds, invite the lifting of blessings. So let the first word after rain, a meal or a wage go to Allah, and then thank the people He sent it through. If al-Hasan's reading stays with you, ask what portion you took from the Qur'an today, and what you gave back for it.",
+            "bn": "সা'দী শেষ করেন নিজের একটা প্রশ্ন দিয়ে: তোমরা আল্লাহর অনুগ্রহের শোকর করলে না কেন? তিনি তো তা নাযিল করেছেন তোমাদের আরও বাড়িয়ে দিতে। অস্বীকার আর অকৃতজ্ঞতা, তিনি যোগ করেন, নিয়ামত উঠে যাওয়াকে ডেকে আনে। তাই বৃষ্টির পর, খাওয়ার পর, বেতন হাতে পেয়ে প্রথম কথাটা হোক আল্লাহর জন্য। তারপর ধন্যবাদ তাদের, যাদের হাত দিয়ে তিনি তা পাঠালেন। আর হাসানের ব্যাখ্যাটা যদি মনে গেঁথে থাকে, তবে নিজেকে জিজ্ঞেস করুন, আজ কুরআন থেকে কতটুকু নিলাম, আর বদলে কী ফিরিয়ে দিলাম।"
+          }
+        ]
+      }
+    ]
+  },
   "56:84-85": {
     "sections": [
       {

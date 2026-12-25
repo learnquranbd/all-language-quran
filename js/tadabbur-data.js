@@ -63993,6 +63993,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let the wants you hold back for Allah's sake become hope, not regret: with Him is whatever souls desire and eyes delight in, and no one there has to leave.",
     "lessonBn": "আল্লাহর জন্য যে চাওয়া সামলে রাখেন, তা আফসোস না হয়ে আশা হোক: মন যা চায় আর চোখ যাতে জুড়ায়, সবই তাঁর কাছে আছে, আর সেখান থেকে কাউকে চলে যেতে হয় না।"
+  },
+  "56:82": {
+    "reflectionEn": "Something good arrives: water, food, work, a word of guidance. What do I hand back for it? This verse speaks to people who were given much and answered with denial. Some hear in it the thanks they owed for their provision. Others hear the share of the Qur'an that reached them, from which they took nothing but calling it false. Either way the gift came, and the place where thanks belonged was filled with something else. I know the smaller forms of this in myself. I name the salary, the season, my own planning, and stop before I name Allah. The means are real, and they are His too. Let me trace one gift today all the way back and say whose it was.",
+    "reflectionBn": "ভালো কিছু একটা আসে: পানি, খাবার, কাজ, হেদায়েতের একটা কথা। বদলে আমি কী ফিরিয়ে দিই? এ আয়াত এমন মানুষদের বলছে, যারা অনেক পেয়েছে আর জবাব দিয়েছে অস্বীকার দিয়ে। কেউ এতে শোনেন সেই শোকরের কথা, রিযিকের জন্য যা তাদের দেওয়ার ছিল। কেউ শোনেন কুরআনের সেই অংশের কথা, যা তাদের কাছে পৌঁছেছিল, অথচ মিথ্যা বলা ছাড়া তারা তা থেকে কিছুই নেয়নি। যেভাবেই শুনি, দান এসেছিল, আর শোকরের জায়গাটা ভরে গেছে অন্য কিছু দিয়ে। এর ছোট ছোট রূপ আমি নিজের মধ্যেও চিনি। বেতনের কথা বলি, মৌসুমের কথা বলি, নিজের হিসাব-নিকাশের কথা বলি, আর আল্লাহর নাম নেওয়ার আগেই থেমে যাই। মাধ্যমগুলো সত্যি, তবে সেগুলোও তাঁরই। আজ অন্তত একটা নিয়ামতের পেছনে হেঁটে শেষ পর্যন্ত যাই, আর বলি এটা কার দেওয়া।",
+    "pointsEn": [
+      "When something good reached me this week, whose name did I say first?",
+      "Which means do I lean on so much that I forget who put it within my reach?",
+      "Is there a blessing I speak of only as my own work or good timing?",
+      "What share did I take from the Qur'an today, and what did I give back for it?",
+      "What would thanks look like today if it had to be something I do, and not only something I say?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে ভালো কিছু যখন আমার কাছে পৌঁছাল, সবার আগে কার নাম নিলাম?",
+      "কোন মাধ্যমের উপর আমি এত ভর করি যে, কে তা আমার নাগালে এনে দিলেন সেটাই ভুলে যাই?",
+      "এমন কোনো নিয়ামত কি আছে, যার কথা উঠলে আমি শুধু নিজের পরিশ্রম বা ভালো সময়ের কথাই বলি?",
+      "আজ কুরআন থেকে আমার ভাগে কী জুটল, আর তার বদলে আমি কী ফিরিয়ে দিলাম?",
+      "শোকর যদি শুধু মুখের কথা না হয়ে একটা কাজ হতো, আজ সেটা কেমন দেখাত?"
+    ],
+    "lessonEn": "When a gift reaches you, let thanks be your answer and not denial: name Allah before the means, and count the Qur'an among the gifts you thank Him for.",
+    "lessonBn": "কোনো নিয়ামত এলে তার জবাব হোক শোকর, অস্বীকার নয়। মাধ্যমের আগে আল্লাহর নাম নিন, আর যেসব নিয়ামতের শোকর করেন, কুরআনকেও তার মধ্যে রাখুন।"
   }
 };
 
