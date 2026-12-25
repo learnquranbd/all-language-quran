@@ -62973,6 +62973,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Being patient does not mean being silent. Tell Allah plainly what hurts, then name His mercy, and let that be the last word of your prayer.",
     "lessonBn": "সবর মানে চুপ করে থাকা নয়। কোথায় কষ্ট, আল্লাহকে সোজাসুজি বলুন, তারপর তাঁর রহমতের কথা বলুন, আর দোয়াটা শেষ হোক সেখানেই।"
+  },
+  "22:1": {
+    "reflectionEn": "The surah opens with a call, and I am in it: O people. Before it tells me what is coming, it tells me whose I am. Fear your Lord, the One who fed me, sheltered me and carried me before I knew how to ask. Then the reason: the convulsion of the Hour is a tremendous thing. It gives no date and, here, no picture; only a word for being shaken loose from where I stand. I trust the floor every morning without thinking. One Day it will not hold, and neither will the other things I lean on. So the question is not when. It is whether I am guarding myself now, with the obedience I can manage today.",
+    "reflectionBn": "সূরাটি শুরু হয় ডাক দিয়ে, আর সেই ডাকে আমিও আছি: হে মানুষ। সামনে কী আসছে তা বলার আগে আয়াত বলে দেয় আমি কার। তোমাদের রবকে ভয় করো, যিনি চাইতে শেখার আগেই আমাকে খাইয়েছেন, আশ্রয় দিয়েছেন, আগলে রেখেছেন। তারপর কারণটা: কিয়ামতের কম্পন এক বিশাল ব্যাপার। কোনো তারিখ নেই, এখানে কোনো ছবিও নেই। আছে শুধু এমন এক শব্দ, যার মানে দাঁড়ানোর জায়গা থেকে নড়ে যাওয়া। রোজ সকালে আমি কিছু না ভেবেই মেঝেতে পা রাখি। একদিন সে মেঝে আর ধরে রাখবে না, আর যা কিছুর উপর ভর দিয়ে আছি তা-ও না। তাই প্রশ্নটা কবে নয়। প্রশ্ন হলো, আজ যতটুকু আনুগত্য আমার সাধ্যে আছে, তা দিয়ে আমি নিজেকে বাঁচাচ্ছি কি না।",
+    "pointsEn": [
+      "When I hear \"O people\", do I answer as one of those called, or look around for someone else it must mean?",
+      "Which gifts, open and hidden, has my Lord raised me with, and when did they last move me to obey Him?",
+      "Which command have I been leaving, and which forbidden thing have I been stepping into?",
+      "What am I leaning on as if it could never be shaken?",
+      "When news of an earthquake reaches me, do I start guessing at signs, or do I help and pray for the people it hurt?"
+    ],
+    "pointsBn": [
+      "\"হে মানুষ\" শুনে আমি কি নিজেকে ডাকা হচ্ছে ভেবে সাড়া দিই, নাকি এদিক-ওদিক তাকিয়ে অন্য কাউকে খুঁজি?",
+      "প্রকাশ্য আর গোপন কোন কোন নেয়ামত দিয়ে রব আমাকে লালন করেছেন? শেষ কবে সেসব মনে করে তাঁর কথা মেনেছি?",
+      "কোন আদেশটা আমি ছেড়ে রেখেছি, আর কোন নিষেধে বারবার পা দিচ্ছি?",
+      "কোন জিনিসের উপর আমি এমনভাবে ভর দিয়ে আছি, যেন তা কখনো কাঁপবেই না?",
+      "কোথাও ভূমিকম্পের খবর পেলে আমি কি আলামত মেলাতে বসি, নাকি যারা কষ্টে পড়েছে তাদের সাহায্য করি, দোয়া করি?"
+    ],
+    "lessonEn": "Your Lord raised you with His favours and has told you what is coming. Guard yourself today with the obedience you can manage, and let your fear end in deeds.",
+    "lessonBn": "রব আপনাকে নেয়ামত দিয়ে লালন করেছেন, সামনে কী আসছে তা-ও জানিয়ে দিয়েছেন। তাই আজই সাধ্যমতো আনুগত্য দিয়ে নিজেকে বাঁচান, আর ভয়কে আমলে পৌঁছে দিন।"
   }
 };
 

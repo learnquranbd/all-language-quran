@@ -11,6 +11,162 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "22:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Surah Opens by Calling",
+          "bn": "সূরার শুরুতেই ডাক"
+        },
+        "p": [
+          {
+            "en": "Surat al-Hajj begins by calling out. The verse has nine words: four call people and command them, and five give the reason. Ya ayyuha n-nas, O people: as-Sa'di says Allah is addressing people altogether, all of them. Al-Qurtubi says the ones meant by the call are those who are answerable for what they do. Ibn Kathir says simply that Allah is commanding His servants. Surat an-Nisa opens with the same four words, and the reflection on 4:1 follows where they lead there.",
+            "bn": "সূরা হজ্জ শুরু হয় ডাক দিয়ে। আয়াতে শব্দ নয়টি। চারটি শব্দে ডাক আর আদেশ, বাকি পাঁচটিতে তার কারণ। ইয়া আইয়ুহান নাস, হে মানুষ: সা'দী বলেন, আল্লাহ এখানে সব মানুষকে একসঙ্গে সম্বোধন করছেন। কুরতুবী বলেন, এ ডাকের উদ্দেশ্য মুকাল্লাফ, অর্থাৎ নিজের কাজের জবাব যাদের দিতে হবে। ইবন কাসীরের কথা সোজা: আল্লাহ তাঁর বান্দাদের আদেশ করছেন। সূরা নিসাও শুরু হয়েছে ঠিক এই চার শব্দে। সেখানে কথাটা কোন দিকে গেছে, তা আছে ৪:১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The call keeps returning. The surah addresses people in these words again at 22:5, 22:49 and 22:73, and turns to those who believe at 22:77. This first time it carries a command, and everything after hangs on it: fear your Lord. Then comes inna, indeed, and the news. Ibn Kathir reads the two halves together: Allah commands His servants to fear Him, and tells them what lies ahead of them, the terrors of the Day of Resurrection, its quakes and its changing states.",
+            "bn": "ডাকটা এই সূরায় বারবার ফিরে আসে। ২২:৫, ২২:৪৯ ও ২২:৭৩ আয়াতেও মানুষকে এই শব্দেই ডাকা হয়েছে, আর ২২:৭৭ আয়াতে ডাকা হয়েছে ঈমানদারদের। প্রথমবার ডাকের সঙ্গে এসেছে আদেশ, আর পরের সব কথা তারই উপর দাঁড়িয়ে: তোমাদের রবকে ভয় করো। তারপর ইন্না, নিশ্চয়ই, আর তার পরেই খবরটা। ইবন কাসীর দুই অংশ একসঙ্গে পড়েন। আল্লাহ বান্দাদের তাকওয়ার আদেশ দিচ্ছেন, আর জানিয়ে দিচ্ছেন সামনে কী আছে: কিয়ামতের দিনের বিভীষিকা, তার কম্পন আর তার নানা অবস্থা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sent Down by Night and Day",
+          "bn": "রাতে নাযিল, দিনেও নাযিল"
+        },
+        "p": [
+          {
+            "en": "Where was the surah revealed? The commentaries read here do not agree. Ibn Kathir calls it Makkan. Al-Baghawi says the same, except for the verses from 22:19 to 22:24. Al-Qurtubi gives, from Ibn 'Abbas (RA) and Mujahid, that it is Makkan except three verses beginning at 22:19; and from ad-Dahhak, Qatada and Ibn 'Abbas again, that it is Madinan except four, 22:52 to 22:55. The majority, he says, hold that it is mixed, part Makkan and part Madinan, and he calls that the soundest view.",
+            "bn": "সূরাটি কোথায় নাযিল হয়েছিল? এখানে পড়া তাফসীরগুলো একমত নয়। ইবন কাসীর একে মাক্কী বলেন। বাগাভীও তা-ই বলেন, তবে ২২:১৯ থেকে ২২:২৪ পর্যন্ত আয়াতগুলো বাদে। কুরতুবী ইবন আব্বাস (রাঃ) ও মুজাহিদ থেকে আনেন, ২২:১৯ থেকে তিনটি আয়াত ছাড়া সূরাটি মাক্কী। আবার দাহহাক, কাতাদা এবং ইবন আব্বাস (রাঃ) থেকেই আরেক মত আনেন: সূরাটি মাদানী, শুধু ২২:৫২ থেকে ২২:৫৫ এই চারটি আয়াত ছাড়া। তিনি জানান, অধিকাংশ আলেমের মতে সূরাটি মিশ্র, কিছু অংশ মাক্কী, কিছু মাদানী। তাঁর কাছে এটিই সবচেয়ে সঠিক।"
+          },
+          {
+            "en": "His reason lies in the calls themselves: O people, he says, is Makkan, and O you who believe is Madinan. The surah has both. Then he hands on a line from al-Ghaznawi, who counted it among the wonders of the surahs: it came down by night and by day, in travel and at home, in Makkah and in Madinah, in peace and in war. Its two places of prostration belong to the reflections on 22:18 and 22:78. Its opening verses, as a hadith below tells, were heard on the road.",
+            "bn": "তাঁর যুক্তি ডাকগুলোর ভেতরেই। তিনি বলেন, হে মানুষ বলে ডাক মাক্কী, আর হে ঈমানদারগণ বলে ডাক মাদানী। এ সূরায় দুটোই আছে। এরপর তিনি গাযনাবীর একটি কথা তুলে দেন। গাযনাবীর চোখে এটি বিস্ময়কর সূরাগুলোর একটি: নাযিল হয়েছে রাতে ও দিনে, সফরে ও ঘরে থাকতে, মক্কায় ও মদীনায়, শান্তিতে ও যুদ্ধে। এর দুটি সিজদার কথা আছে ২২:১৮ ও ২২:৭৮ আয়াতের আলোচনায়। আর শুরুর আয়াত দুটি শোনা গিয়েছিল পথ চলতে চলতে, নিচের এক হাদিস সে কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Obedience as a Shield",
+          "bn": "আনুগত্য যখন ঢাল"
+        },
+        "p": [
+          {
+            "en": "Ittaqu rabbakum: fear your Lord. Al-Qurtubi explains ittiqa' as guarding oneself against something hateful, and gives the sense here: by obeying Him, guard yourselves from His punishment. At-Tabari says nearly the same: beware of your Lord's punishment by obeying Him, so obey Him and do not disobey Him, for His punishment of those He punishes on the Day of Resurrection is severe. Al-Baghawi needs only one clause: beware of His punishment through obedience to Him.",
+            "bn": "ইত্তাকূ রব্বাকুম: তোমাদের রবকে ভয় করো। কুরতুবী ইত্তিকা শব্দের মানে বলেন, অপছন্দের কিছু থেকে নিজেকে বাঁচিয়ে চলা। এখানে তাঁর ব্যাখ্যা: আল্লাহর আনুগত্য করে তাঁর শাস্তি থেকে নিজেকে বাঁচাও। তাবারীও প্রায় একই কথা বলেন: আনুগত্য দিয়ে রবের শাস্তি থেকে সাবধান থাকো, তাঁর কথা মানো, নাফরমানি কোরো না। কারণ কিয়ামতের দিন তিনি যাকে শাস্তি দেবেন, তার শাস্তি হবে কঠিন। বাগাভীর এক বাক্যই যথেষ্ট: আনুগত্য করে তাঁর শাস্তি থেকে সতর্ক হও।"
+          },
+          {
+            "en": "What does that look like on an ordinary day? Al-Qurtubi gives two directions: fear Him in His commands, that you should leave them, and in His prohibitions, that you should step into them. The Muyassar names the same pair, carrying out what He commanded and keeping away from what He forbade. Read this way, the command asks for more than a feeling. A person can shiver at the word Hour and change nothing. The guarding is done with the hands, the tongue and the hours of the day.",
+            "bn": "সাধারণ একটা দিনে এর চেহারা কেমন? কুরতুবী দুটি দিক দেখান। আল্লাহর আদেশের বেলায় ভয় করো, যেন তা ছেড়ে না দাও। তাঁর নিষেধের বেলায় ভয় করো, যেন তাতে পা না দাও। মুয়াসসারও এই জোড়া কথাই বলে: তিনি যা আদেশ করেছেন তা পালন করা, যা নিষেধ করেছেন তা থেকে দূরে থাকা। এভাবে পড়লে আদেশটা শুধু মনের কাঁপুনি চায় না। কিয়ামতের নাম শুনে কেউ কেঁপে উঠতে পারে, অথচ জীবনে কিছুই বদলাল না। নিজেকে বাঁচানোর কাজটা হয় হাতে, মুখে, আর দিনের প্রতিটি ঘণ্টায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why He Says Your Lord",
+          "bn": "কেন বলা হলো তোমাদের রব"
+        },
+        "p": [
+          {
+            "en": "The verse does not say fear the Fire, or fear the Day. It says fear your Lord. As-Sa'di hears a reason in the name. He raised them with favours, the open and the hidden, so it is fitting that they fear Him, by leaving the worship of others beside Him, wickedness and disobedience, and by carrying out His commands as far as they are able. There is mercy in that last phrase: what is asked is what a person can do.",
+            "bn": "আয়াত বলেনি আগুনকে ভয় করো, বলেনি সেই দিনকে ভয় করো। বলেছে, তোমাদের রবকে ভয় করো। সা'দী এই নামের ভেতরেই কারণ খুঁজে পান। তিনিই মানুষকে প্রকাশ্য ও গোপন নেয়ামত দিয়ে লালন করেছেন, তাই তাঁকে ভয় করাই মানুষের সাজে। সেই ভয় মানে শিরক, পাপাচার আর নাফরমানি ছেড়ে দেওয়া, আর যতটুকু সাধ্যে কুলায় তাঁর আদেশ মেনে চলা। শেষ কথাটুকুতে দয়া আছে: চাওয়া হয়েছে ততটুকুই, যতটুকু মানুষ পারে।"
+          },
+          {
+            "en": "So the command stands between two reasons. One lies behind us: everything we were given before we asked. The other lies ahead, and the rest of the verse tells it. As-Sa'di explains why it is told at all. After the command, he says, Allah mentioned what helps people toward taqwa and warns them against leaving it, and that is the news of the terrors of the Resurrection. The fright is there to help, to send a person toward the Lord who has already been good to him.",
+            "bn": "আদেশটি তাই দাঁড়িয়ে আছে দুই কারণের মাঝখানে। একটা কারণ আমাদের পেছনে: চাওয়ার আগেই যা কিছু পেয়েছি। অন্যটা সামনে, আয়াতের বাকি অংশ সে কথাই বলে। কেন বলা হলো, সা'দী তা বুঝিয়ে দেন। আদেশের পর আল্লাহ এমন কথা এনেছেন যা মানুষকে তাকওয়ার পথে সাহায্য করে, আর তা ছেড়ে দেওয়া থেকে সাবধান করে। সেই কথাটা হলো কিয়ামতের বিভীষিকার খবর। ভয় দেখানো হয়েছে সাহায্য করতেই, যেন মানুষ ছুটে যায় সেই রবের দিকে, যিনি আগে থেকেই তার প্রতি দয়ালু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shaken Out of Place",
+          "bn": "জায়গা থেকে সরে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Zalzala, says al-Qurtubi, is violent movement. He takes the root from zalla, to slip from a place, to leave it and move, and he gives the phrase zalzala Allahu qadamahu, Allah shook his foot, meaning He made it move. The word, he adds, is used to make a thing sound terrifying. Al-Baghawi has violent movement in a state of terror. The Muyassar pictures the earth itself, moving so hard that all its sides split apart. The ground we stand on without a thought will not hold.",
+            "bn": "কুরতুবী বলেন, যালযালা মানে প্রচণ্ড নড়াচড়া। শব্দটির মূল তিনি ধরেন যাল্লা থেকে, অর্থাৎ নিজের জায়গা থেকে সরে যাওয়া, নড়ে যাওয়া। উদাহরণ দেন যালযালাল্লাহু কাদামাহু: আল্লাহ তার পা কাঁপিয়ে দিলেন, মানে নড়িয়ে দিলেন। তিনি আরও বলেন, কোনো কিছুর ভয়াবহতা বোঝাতেও শব্দটি আসে। বাগাভীর ভাষায় এ হলো ভয়ংকর অবস্থায় প্রচণ্ড নড়াচড়া। মুয়াসসার ছবিটা আঁকে মাটির: এত জোরে নড়বে যে জমিনের সব দিক ফেটে যাবে। যে মাটির উপর আমরা কিছু না ভেবেই দাঁড়াই, সে মাটি আর ধরে রাখবে না।"
+          },
+          {
+            "en": "The Qur'an uses this root in four verses, and in two of them it is people who are shaken: the believers of earlier times in 2:214, which al-Qurtubi cites here, and the believers in 33:11, which Ibn Kathir cites. The other two are 99:1, where the earth is shaken, and this verse, where the shaking is named after the Hour. Ibn Kathir says here that the shaking is the fright and dread that come over souls. Between them, the commentators leave neither the ground nor the heart standing still.",
+            "bn": "কুরআনে এই মূল এসেছে চারটি আয়াতে, আর তার দুটিতে কেঁপে ওঠে মানুষ। ২:২১৪ আয়াতে আগের যুগের ঈমানদাররা, কুরতুবী যার উল্লেখ করেছেন এখানেই। ৩৩:১১ আয়াতে মুমিনরা, যার উল্লেখ করেছেন ইবন কাসীর। বাকি দুটির একটি ৯৯:১, সেখানে কাঁপে জমিন। অন্যটি এই আয়াত, যেখানে কম্পনের নাম জুড়েছে কিয়ামতের সঙ্গে। ইবন কাসীর এখানে বলেন, কম্পন হলো মানুষের প্রাণে নেমে আসা আতঙ্ক আর ভয়। তাফসীরগুলোর কথা মেলালে মাটিও স্থির থাকে না, অন্তরও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Date Is Given",
+          "bn": "দিন-তারিখ বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "When does it come? Some scholars place this convulsion at the end of this world's life, just before the Hour, and others on the Day of Resurrection itself; the reflection on 22:2 sets out both sides with their reasons. Al-Baghawi reports a short answer from Ibn 'Abbas (RA): the convulsion of the Hour is its rising, so it comes together with it. Ma'arif al-Qur'an sees no contradiction between the two views, since verses and hadiths can be brought for either, and ends with: Allah knows best.",
+            "bn": "কম্পনটি কখন আসবে? কোনো কোনো আলেমের মতে দুনিয়ার আয়ুর শেষে, কিয়ামতের ঠিক আগে। অন্যদের মতে কিয়ামতের দিনেই। দুই পক্ষের দলিল সাজানো আছে ২২:২ আয়াতের আলোচনায়। বাগাভী ইবন আব্বাস (রাঃ) থেকে ছোট্ট এক জবাব আনেন: কিয়ামতের কম্পন মানে কিয়ামত কায়েম হওয়া, তাই কম্পন আসবে তার সঙ্গেই। মাআরিফুল কুরআন দুই মতের মধ্যে বিরোধ দেখে না, কারণ আয়াত ও হাদিস থেকে দুটির পক্ষেই দলিল আনা যায়। শেষে বলে, আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "The verse itself gives no date and no sign to count from. When the Hour will come is known to Allah alone, as the reflection on 7:187 tells. Nor does the verse speak of the earthquakes of our own time. A quake that strikes a town today is not the convulsion named here, and no one can read the date of the Hour from it. The verse passes no judgement on the people whose homes it broke. What they are owed from us is help and prayer.",
+            "bn": "আয়াতে কোনো তারিখ নেই, দিন গোনার মতো কোনো আলামতও নেই। কিয়ামত কখন, সে জ্ঞান শুধু আল্লাহর কাছে, ৭:১৮৭ আয়াতের আলোচনায় যেমন এসেছে। আমাদের সময়ের কোনো ভূমিকম্পের কথাও এ আয়াত বলে না। আজ কোনো শহর কেঁপে উঠলে তা এই আয়াতের কম্পন নয়, আর তা দেখে কিয়ামত কবে আসবে, সে কথাও কেউ বলতে পারে না। আর যাদের ঘর ভেঙেছে, তাদের উপর এ আয়াত কোনো রায় দেয় না। আমাদের কাছে তাদের পাওনা সাহায্য আর দোয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Too Large to Measure",
+          "bn": "যার মাপ নেওয়া যায় না"
+        },
+        "p": [
+          {
+            "en": "Shay'un 'azim: a tremendous thing. The verse gives no picture yet; the scene waits for 22:2. As-Sa'di says that its measure cannot be taken and its depth cannot be reached. The Muyassar has almost the same words, and adds that no one knows how it will be except the Lord of the worlds. Ibn Kathir heaps up names for it: a great matter, a weighty affair, a dreadful arrival, an appalling event, a wondrous happening.",
+            "bn": "শাইউন আযীম: বিশাল এক ব্যাপার। আয়াত এখনো কোনো ছবি আঁকেনি, দৃশ্য আসবে ২২:২ আয়াতে। সা'দী বলেন, এর পরিমাণ মাপা যায় না, এর গভীরতায়ও পৌঁছানো যায় না। মুয়াসসারের কথাও প্রায় এক, সঙ্গে যোগ করে: ব্যাপারটা কেমন হবে, রব্বুল আলামীন ছাড়া কেউ জানে না। ইবন কাসীর একের পর এক নাম দিয়ে যান: বড় এক বিষয়, গুরুতর এক ব্যাপার, ভয়ংকর এক আগমন, ভয়াবহ এক ঘটনা, অবাক করা এক সংঘটন।"
+          },
+          {
+            "en": "As-Sa'di then says what will happen. When the Hour falls, the earth trembles and shakes, the mountains crack and are levelled, become a heap of loose sand and then scattered dust, and people divide into three groups. The sky splits, the sun and the moon are rolled up, the stars are scattered. A reader will hear 73:14 and 56:4 to 56:7 behind his lines. Hearts split at those upheavals, he says, and the hair of children turns grey. All of that stands behind one small word: thing.",
+            "bn": "এরপর সা'দী বলেন, সেদিন কী কী ঘটবে। কিয়ামত ঘটলে জমিন কাঁপবে, দুলে উঠবে। পাহাড় ফেটে গুঁড়িয়ে যাবে, হয়ে যাবে ঝুরঝুরে বালির ঢিবি, তারপর উড়ন্ত ধুলা। মানুষ ভাগ হয়ে যাবে তিনটি দলে। আসমান ফাটবে, সূর্য ও চাঁদ গুটিয়ে যাবে, তারা ঝরে পড়বে। তাঁর কথার পেছনে শোনা যায় ৭৩:১৪ আর ৫৬:৪ থেকে ৫৬:৭ আয়াতের সুর। তিনি বলেন, সেই তোলপাড়ে অন্তর ফেটে যাবে, শিশুর চুল পেকে যাবে। এত কিছু দাঁড়িয়ে আছে ছোট্ট একটি শব্দের পেছনে: শাই, এক ব্যাপার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Companions Caught Up",
+          "bn": "পিছিয়ে পড়া সঙ্গীরা ছুটে এলেন"
+        },
+        "p": [
+          {
+            "en": "A hadith shows how these words reached a crowd. At-Tirmidhi (3169) records it and grades it hasan sahih: Narrated 'Imran bin Husain: \"We were with the Prophet (ﷺ) on a journey when some of his Companions fell behind. So the Messenger of Allah (ﷺ) raised his voice reciting these two Ayat: \"O mankind! Have Taqwa of your Lord! Verily the earthquake of the hour is a terrible thing...\" up to His saying: but Allah's torment is severe [22:1 and 22:2].\" When his Companions heard that, they hastened to catch up with him, since they knew that he had something to say.",
+            "bn": "এই কথাগুলো একদল মানুষের কানে কীভাবে পৌঁছেছিল, এক হাদিসে তা দেখা যায়। তিরমিযী (৩১৬৯) তা বর্ণনা করে হাসান সহীহ বলেছেন। ইমরান ইবন হুসাইন (রাঃ) বলেন: \"আমরা এক সফরে নবী ﷺ-এর সঙ্গে ছিলাম। তাঁর কিছু সাহাবি পেছনে পড়ে গিয়েছিলেন। তখন রাসূলুল্লাহ ﷺ উঁচু গলায় এই দুটি আয়াত পড়লেন: \"হে মানুষ, তোমাদের রবকে ভয় করো! নিশ্চয়ই কিয়ামতের কম্পন এক ভয়ংকর ব্যাপার...\" এই কথা পর্যন্ত: কিন্তু আল্লাহর শাস্তি বড় কঠিন [২২:১ ও ২২:২]।\" সাহাবিরা তা শুনে দ্রুত এগিয়ে এসে তাঁর কাছে পৌঁছালেন, কারণ তাঁরা বুঝেছিলেন তাঁর কিছু বলার আছে।"
+          },
+          {
+            "en": "The narration goes on: \"He (ﷺ) said: 'Do you know what Day this is? That is the Day when Adam will be called. His Lord will call him and say: O Adam, send forth those who are to be sent to the Fire. He will say: O Lord! How many are to be sent to the Fire? He will say: From every one-thousand there are nine-hundred and ninety-nine for the Fire and one for Paradise. So the people despaired as if they would not smile again.\"",
+            "bn": "বর্ণনা এগিয়ে চলে: \"তিনি ﷺ বললেন, 'তোমরা কি জানো এটি কোন দিন? এ হলো সেই দিন, যেদিন আদম (আঃ)-কে ডাকা হবে। তাঁর রব তাঁকে ডেকে বলবেন, হে আদম, যাদের জাহান্নামে পাঠানো হবে তাদের পাঠিয়ে দাও। তিনি বলবেন, হে রব, কতজনকে জাহান্নামে পাঠাতে হবে? তিনি বলবেন, প্রতি এক হাজারে নয়শো নিরানব্বই জন জাহান্নামের জন্য, আর একজন জান্নাতের জন্য।' এতে মানুষ এমন হতাশ হয়ে পড়ল, যেন আর কখনো হাসবে না।\""
+          },
+          {
+            "en": "The same narration continues: \"When the Messenger of Allah (ﷺ) saw the state of his Companions, he said: 'Strive hard and receive the good news. By the One in Whose Hand is the soul of Muhammad, you will be counted with two creations who are immense in numbers; Ya'juj and Ma'juj, and those who have died among the progeny of Adam and the progeny of Iblis.'\"",
+            "bn": "একই বর্ণনায় এরপর আছে: \"রাসূলুল্লাহ ﷺ সাহাবিদের এই অবস্থা দেখে বললেন, 'আমল করে যাও, আর সুসংবাদ নাও। যাঁর হাতে মুহাম্মাদের প্রাণ তাঁর কসম, তোমাদের গোনা হবে দুই সৃষ্টির সঙ্গে, যারা সংখ্যায় বিপুল: ইয়াজুজ ও মাজুজ, আর আদমের বংশধর ও ইবলীসের বংশধরদের মধ্যে যারা মারা গেছে।'\""
+          },
+          {
+            "en": "He said: \"So some of the people's grief went away, and he (ﷺ) said: 'Strive hard and receive the good news. By the One in Whose Hand is the soul of Muhammad! Among mankind, you are but like the mole on the flank of a camel, or a mark on the foreleg of a beast.'\" The picture is of a small mark on a very large animal, and the good news comes before it.",
+            "bn": "তিনি বলেন: \"তখন মানুষের দুঃখ কিছুটা কেটে গেল। তিনি ﷺ বললেন, 'আমল করে যাও, আর সুসংবাদ নাও। যাঁর হাতে মুহাম্মাদের প্রাণ তাঁর কসম! মানুষের মধ্যে তোমরা তো উটের পাঁজরের একটি তিলের মতো, কিংবা পশুর সামনের পায়ের একটি দাগের মতো।'\" ছবিটা বিশাল এক প্রাণীর গায়ে ছোট্ট এক দাগের, আর সুসংবাদের কথাটা এসেছে তারও আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Grief Answered with Work",
+          "bn": "দুঃখের জবাবে আমলের ডাক"
+        },
+        "p": [
+          {
+            "en": "The narration beside it in at-Tirmidhi (3168), also from 'Imran (RA), has the Muslims begin to cry at that count, then hear the hope of being a quarter, a third and half of the people of Paradise; the reflection on 22:2 gives that hope in al-Bukhari's wording. Ibn Kathir also sets here the hadith of 'A'isha (RA), that on that Day the matter will be too grave for people to look at each other; its wording is in the reflection on 23:16. The numbers name no living person, and no one may use them to count another among the people of the Fire.",
+            "bn": "তিরমিযীর পাশের বর্ণনাটিও (৩১৬৮) ইমরান (রাঃ) থেকে। সেখানে মুসলিমরা সংখ্যাটা শুনে কাঁদতে শুরু করেন, তারপর শোনেন জান্নাতবাসীর এক-চতুর্থাংশ, এক-তৃতীয়াংশ ও অর্ধেক হওয়ার আশা। বুখারীর ভাষায় সেই আশার কথা আছে ২২:২ আয়াতের আলোচনায়। ইবন কাসীর এখানে আয়েশা (রাঃ)-এর হাদিসও এনেছেন: সেদিনের অবস্থা এত কঠিন হবে যে কেউ কারও দিকে তাকানোর কথা ভাববে না। তার ভাষা আছে ২৩:১৬ আয়াতের আলোচনায়। এসব সংখ্যায় কোনো জীবিত মানুষের নাম নেই, আর তা দিয়ে কাউকে জাহান্নামের লোক বলে গোনার অনুমতিও কারও নেই।"
+          },
+          {
+            "en": "What did he say to people who had stopped smiling? He did not tell them to stop being afraid, or to work out who the one in a thousand was. He said, twice, strive hard and receive the good news. In Arabic it is i'malu wa abshiru, and i'malu asks for deeds. That fits what the commentators found in ittaqu: a fear that turns into obedience. The Companions heard these verses from behind on the road and hurried toward the Prophet ﷺ. The call is still being recited, and it still says O people.",
+            "bn": "যাদের মুখ থেকে হাসি মিলিয়ে গেছে, তাদের তিনি কী বললেন? বললেন না যে ভয় পেয়ো না, হাজারে সেই একজন কে তা খুঁজতেও বললেন না। দুবার বললেন: আমল করে যাও, আর সুসংবাদ নাও। আরবিতে ই'মালূ ওয়া আবশিরূ, আর ই'মালূ চায় আমল। তাফসীরকারেরা ইত্তাকূ শব্দে যা পেয়েছেন, তার সঙ্গে এ কথা মিলে যায়: এমন ভয়, যা আনুগত্যে গিয়ে দাঁড়ায়। সাহাবিরা পথে পেছন থেকে আয়াত দুটি শুনে নবী ﷺ-এর দিকে ছুটে এসেছিলেন। ডাকটা আজও পড়া হচ্ছে, আর আজও তা বলে: হে মানুষ।"
+          }
+        ]
+      }
+    ]
+  },
   "22:2": {
     "sections": [
       {
