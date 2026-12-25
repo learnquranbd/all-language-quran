@@ -61393,6 +61393,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When anger goes quiet, reach first for what matters most: go back to the Book of your Lord, for its guidance and mercy are for those who fear Him.",
     "lessonBn": "রাগ চুপ হলে আগে হাত বাড়ান সবচেয়ে জরুরি জিনিসের দিকে। ফিরে যান আপনার রবের কিতাবের কাছে, কারণ তার পথনির্দেশ ও রহমত তাদেরই জন্য, যারা তাঁকে ভয় করে।"
+  },
+  "8:64": {
+    "reflectionEn": "The verse is eight words, and it opens with the Prophet: Allah is enough for you. Then it reaches past him to whoever follows him among the believers. That second half has been heard in two ways. Allah is enough for them too, as He is for you. Or: Allah is enough for you, and so are the believers who stand with you. Either way I can look for my own place in it. Am I still among those who follow? And could I be someone whose presence leaves another person less alone? When I feel outnumbered, I usually begin by counting who is on my side. This verse names Allah as enough first, and only then mentions the people who follow.",
+    "reflectionBn": "আয়াতটি মাত্র আট শব্দের, শুরু হয় নবী ﷺ-কে ডেকে: আল্লাহই তোমার জন্য যথেষ্ট। তারপর কথাটা তাঁকে ছাড়িয়ে পৌঁছে যায় তাঁর অনুসারী মু'মিনদের কাছে। এই শেষ অংশ দুভাবে শোনা হয়েছে। এক, আল্লাহ যেমন তোমার জন্য যথেষ্ট, তেমনি তাদের জন্যও। দুই, আল্লাহ তোমার জন্য যথেষ্ট, আর যে মু'মিনরা তোমার পাশে আছে তারাও। যেভাবেই শুনি, এর ভেতরে নিজের জায়গাটা খুঁজে দেখা যায়। আমি কি এখনো অনুসারীদের দলে আছি? আমি পাশে থাকলে কি কারও একাকিত্ব একটু কমে? নিজেকে যখন সংখ্যায় কম মনে হয়, আমি সাধারণত আগে গুনতে বসি কে কে আমার পক্ষে। এ আয়াত আগে বলে আল্লাহ যথেষ্ট, অনুসারী মানুষদের কথা আসে তার পরে।",
+    "pointsEn": [
+      "When I feel outnumbered, what do I count first, and how long does it take me to remember Allah?",
+      "In which part of my life do I say that Allah is enough while I have quietly stopped following?",
+      "Is there a worry I hand to Allah only when it is large, though He is enough for the small ones too?",
+      "Who is standing alone in something right, and what would it take for me to stand beside them?",
+      "When help seems slow, do I look honestly at my own obedience, without using the same thought to judge someone else's hardship?"
+    ],
+    "pointsBn": [
+      "নিজেকে সংখ্যায় কম মনে হলে আমি প্রথমে কী গুনি? আল্লাহর কথা মনে পড়তে কতটা সময় লাগে?",
+      "জীবনের কোন জায়গায় মুখে বলি আল্লাহই যথেষ্ট, অথচ চুপচাপ অনুসরণ ছেড়ে দিয়েছি?",
+      "এমন কোনো দুশ্চিন্তা কি আছে, যা বড় হলে তবেই আল্লাহর হাতে তুলে দিই? ছোটগুলোর জন্যও তো তিনিই যথেষ্ট।",
+      "ন্যায্য কোনো কাজে কে একা দাঁড়িয়ে আছে? তার পাশে গিয়ে দাঁড়াতে আমার কী লাগবে?",
+      "সাহায্য আসতে দেরি হচ্ছে মনে হলে আমি কি নিজের আনুগত্যের দিকে সৎভাবে তাকাই? আর সেই একই চিন্তা দিয়ে অন্যের কষ্টের বিচার করা থেকে কি নিজেকে সামলাই?"
+    ],
+    "lessonEn": "Begin with Allah, who is enough, before you count who is with you; then look at what the promise is tied to, and keep following.",
+    "lessonBn": "কে কে পাশে আছে তা গোনার আগে আল্লাহকে দিয়ে শুরু করুন, তিনিই যথেষ্ট। তারপর দেখুন ওয়াদাটা কীসের সঙ্গে বাঁধা, আর অনুসরণে লেগে থাকুন।"
   }
 };
 

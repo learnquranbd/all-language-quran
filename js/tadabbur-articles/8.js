@@ -5167,6 +5167,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:64": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eight Words, One Open Question",
+          "bn": "আট শব্দে একটা খোলা প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Ya ayyuha an-nabiyyu hasbuka Allahu wa mani ittaba'aka mina al-mu'minin: O Prophet, Allah is enough for you, and whoever follows you of the believers. The verse is eight Arabic words long, and it ties together the passages on either side of it. In 8:62 and 8:63 the Prophet ﷺ has just been told that Allah is enough for him if an offer of peace hides a trick, and that it was Allah who joined the believers' hearts. In 8:65 he will be told to urge those same believers on.",
+            "bn": "ইয়া আইয়ুহান নাবিইয়ু হাসবুকাল্লাহু ওয়া মানিত তাবা'আকা মিনাল মু'মিনীন: হে নবী, আল্লাহই তোমার জন্য যথেষ্ট, আর যে মু'মিনরা তোমার অনুসরণ করে। আরবিতে মোটে আটটি শব্দ, আর এটি জুড়ে দেয় দুপাশের দুই অংশকে। ৮:৬২ ও ৮:৬৩ আয়াতে নবী ﷺ সবে শুনেছেন, সন্ধির প্রস্তাবের আড়ালে ফন্দি থাকলেও আল্লাহ তাঁর জন্য যথেষ্ট, আর মু'মিনদের অন্তর জুড়ে দিয়েছেন আল্লাহই। এরপর ৮:৬৫ আয়াতে তাঁকে বলা হবে সেই মু'মিনদেরই উদ্বুদ্ধ করতে।"
+          },
+          {
+            "en": "The first half needs little explaining. Hasbuka Allah was said two verses earlier, and the reflection on 8:62 looks at the word hasb itself. It is the second half that makes the commentators stop. And whoever follows you: are the followers among those for whom Allah is enough, or are they named after Him as also enough for the Prophet ﷺ? Both answers have been given, each with scholars' names behind it. Most of what follows is about that small joint in the sentence.",
+            "bn": "প্রথম অর্ধেক নিয়ে বেশি বলার নেই। হাসবুকাল্লাহ কথাটা দুই আয়াত আগেই এসেছে, আর হাসব শব্দটা নিয়ে আলোচনা আছে ৮:৬২ আয়াতের লেখায়। তাফসীরকারেরা থামেন পরের অর্ধেকে এসে। আর যারা তোমার অনুসরণ করে: আল্লাহ যাদের জন্য যথেষ্ট, অনুসারীরা কি তাদের মধ্যে? নাকি আল্লাহর নামের পরে তাদের কথা এসেছে এই অর্থে যে, নবী ﷺ-এর জন্য তারাও যথেষ্ট? দুটো উত্তরই এসেছে, আর দুটোর পেছনেই আলেমদের নাম আছে। এ লেখার বেশির ভাগটাই বাক্যের ওই ছোট্ট জোড়টুকু নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Enough for You and for Them",
+          "bn": "তোমার জন্য, তোমার অনুসারীদের জন্যও"
+        },
+        "p": [
+          {
+            "en": "On the first reading the promise covers both. At-Tabari paraphrases it so: Allah is enough for you, and enough for whoever follows you of the believers is Allah. He reports it from ash-Sha'bi by three chains, and the wording shifts a little from chain to chain: enough for those who follow you, for those with you, for those who were present with you. From Ibn Zayd he has: what is enough for you, you and them, is Allah. Ibn Kathir cites ash-Sha'bi as well, and says the like was reported from 'Ata' al-Khurasani.",
+            "bn": "প্রথম মতে ওয়াদাটা দুই পক্ষকেই ঘিরে আছে। তাবারী কথাটা এভাবে খুলে বলেন: আল্লাহ তোমার জন্য যথেষ্ট, আর তোমার অনুসারী মু'মিনদের জন্যও যথেষ্ট আল্লাহই। শা'বী থেকে তিনি এ ব্যাখ্যা আনেন তিনটি সনদে, আর একেক সনদে শব্দ একটু একটু বদলায়: যারা তোমার অনুসরণ করে তাদের জন্য, যারা তোমার সঙ্গে আছে তাদের জন্য, যারা তোমার সঙ্গে উপস্থিত ছিল তাদের জন্য। ইবন যায়দ থেকে আনেন: তুমি আর তারা, সবার জন্য যিনি যথেষ্ট তিনি আল্লাহ। ইবন কাসীরও শা'বীর কথা উদ্ধৃত করেন, আর জানান আতা আল-খুরাসানী থেকেও এমনই বর্ণিত আছে।"
+          },
+          {
+            "en": "Others take the verse this way without raising the question. Ibn Kathir's own gloss is in the plural: Allah tells them that He is enough for them, sufficing them, helping them and backing them against their enemy. As-Sa'di explains both halves with the same word, kafi: sufficient for you, and sufficient for your followers among the believers. The Muyassar says that Allah suffices you, and suffices the believers who are with you, against the evil of your enemies. Al-Baghawi, who records both readings, says this is the view of most commentators.",
+            "bn": "অন্যরা প্রশ্নটা না তুলেই আয়াতটি এভাবে পড়েন। ইবন কাসীরের নিজের ব্যাখ্যা বহুবচনে: আল্লাহ তাদের জানাচ্ছেন যে তিনি তাদের জন্য যথেষ্ট, শত্রুর মোকাবিলায় তিনিই তাদের ভার নেন, সাহায্য করেন, শক্তি জোগান। সা'দী দুই অর্ধেকই বোঝান এক শব্দে, কাফী: তোমার জন্য যথেষ্ট, তোমার অনুসারী মু'মিনদের জন্যও যথেষ্ট। মুয়াসসার বলে, শত্রুদের অনিষ্টের মোকাবিলায় আল্লাহ তোমার জন্য যথেষ্ট, তোমার সঙ্গের মু'মিনদের জন্যও। বাগাভী দুটো মতই তুলে ধরেন, আর বলেন এটাই বেশির ভাগ তাফসীরকারের মত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Believers at Your Side",
+          "bn": "তোমার পাশের মু'মিনরা"
+        },
+        "p": [
+          {
+            "en": "The second reading puts the believers on the other side of the sentence. Al-Qurtubi gives it first, under the words it is said: Allah is enough for you, and the Muhajirun and the Ansar are enough for you. He traces it to al-Hasan, and adds that an-Nahhas and others chose it. At-Tabari has it from some of the scholars of Arabic: Allah is enough for you, and so are the believers who follow you in striving against the enemy, not those of them who stay behind. Al-Baghawi records it too, as the view of some.",
+            "bn": "অন্য মতে মু'মিনরা চলে আসেন বাক্যের ওপাশে। কুরতুবী 'বলা হয়েছে' বলে এ মতটাই আগে আনেন: আল্লাহ তোমার জন্য যথেষ্ট, আর মুহাজির ও আনসাররাও তোমার জন্য যথেষ্ট। তিনি জানান এটি হাসান থেকে এসেছে, আর নাহহাস ও আরও কেউ কেউ একেই বেছে নিয়েছেন। তাবারী এ কথা আনেন আরবি ভাষার কয়েকজন পণ্ডিতের বরাতে: আল্লাহ তোমার জন্য যথেষ্ট, আর যে মু'মিনরা শত্রুর মোকাবিলায় তোমার সঙ্গে বেরোয় তারাও। যারা পেছনে বসে থাকে তারা নয়। বাগাভীও একে উল্লেখ করেন কারও কারও মত হিসেবে।"
+          },
+          {
+            "en": "Those scholars, at-Tabari says, found support in the words of the next verse, urge the believers to fight, where the believers appear as the people he is to call on. Something else can be set beside it, and this is the article's own remark, not a commentator's: 8:62 has already said that Allah strengthened him with His help and with the believers. So the passage has once named believers among the things Allah gave the Prophet ﷺ. That settles nothing, but it shows why the reading could seem natural to those who held it.",
+            "bn": "তাবারী জানান, ওই পণ্ডিতরা দলিল নিয়েছেন পরের আয়াতের কথা থেকে: মু'মিনদের লড়াইয়ে উদ্বুদ্ধ করো। সেখানে মু'মিনরাই সেই মানুষ, যাদের তিনি ডাক দেবেন। এর পাশে আরও একটা কথা রাখা যায়, তবে সেটা এ লেখার নিজের পর্যবেক্ষণ, কোনো তাফসীরকারের নয়। ৮:৬২ আয়াতে আগেই বলা হয়েছে, আল্লাহ তাঁকে শক্তিশালী করেছেন নিজের সাহায্য দিয়ে আর মু'মিনদের দিয়ে। মানে নবী ﷺ-কে আল্লাহ যা যা দিয়েছেন, তার মধ্যে মু'মিনদের নাম এ অংশে একবার এসে গেছে। এতে বিতর্ক মেটে না। শুধু বোঝা যায়, মতটা যাঁরা নিয়েছেন তাঁদের কাছে কেন তা স্বাভাবিক লাগতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How the Word Whoever Attaches",
+          "bn": "'যারা' শব্দটা কোথায় জোড়ে"
+        },
+        "p": [
+          {
+            "en": "In plain terms, everything depends on where man, whoever, is attached. Join it to the you in enough for you, and the followers share in what he is promised; al-Baghawi says most commentators join it there. At-Tabari ties it to the sense of that you and not to its form, since the meaning is: Allah suffices you, and suffices whoever follows you. Join it instead to the name of Allah, and the followers are named with Him as enough for the Prophet ﷺ.",
+            "bn": "সোজা কথায়, সবকিছু নির্ভর করে মান, অর্থাৎ 'যারা', শব্দটা কার সঙ্গে জুড়ছে তার উপর। 'তোমার জন্য যথেষ্ট' কথার 'তোমার' সঙ্গে জুড়লে অনুসারীরাও সেই ওয়াদার ভাগ পায়। বাগাভী বলেন, বেশির ভাগ তাফসীরকার একে সেখানেই জোড়েন। তাবারী জোড়েন 'তোমার' শব্দের অর্থের সঙ্গে, তার বাহ্যিক রূপের সঙ্গে নয়। কারণ কথাটার মানে দাঁড়ায়: আল্লাহ তোমার জন্য যথেষ্ট হন, তোমার অনুসারীদের জন্যও যথেষ্ট হন। আর আল্লাহর নামের সঙ্গে জুড়লে অর্থ হয়, নবী ﷺ-এর জন্য যথেষ্ট বলে আল্লাহর নামের সঙ্গে অনুসারীদের কথাও বলা হচ্ছে।"
+          },
+          {
+            "en": "Al-Qurtubi also records, under the words it is said, a third construction, which reaches the first meaning by another road: and whoever follows you of the believers, Allah is enough for them, a new sentence whose ending is left unsaid. Ma'arif al-Qur'an does not present the matter as a choice at all. Sufficient for the Prophet ﷺ, it says, is Allah in the real sense, and the group of believers in the physical sense. On that account the believers are the help that can be seen. This article leaves the two readings side by side.",
+            "bn": "'বলা হয়েছে' বলে কুরতুবী আরও এক গঠনের কথা আনেন, যা ভিন্ন পথে প্রথম অর্থেই পৌঁছায়: আর তোমার অনুসারী মু'মিনরা, আল্লাহ তাদের জন্য যথেষ্ট। অর্থাৎ এখান থেকে নতুন বাক্য, যার শেষটুকু মুখে বলা হয়নি। মাআরিফুল কুরআন ব্যাপারটাকে এটা-না-ওটা হিসেবে দেখেই না। সেখানে বলা হয়েছে, নবী ﷺ-এর জন্য প্রকৃত অর্থে যথেষ্ট আল্লাহ, আর বাহ্যিক অর্থে মু'মিনদের দল। এ হিসেবে মু'মিনরা হলেন চোখে দেখা সাহায্য। এ লেখা দুটি মতকে পাশাপাশিই রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said Again, but Wider",
+          "bn": "আবার বলা, এবার আরও ব্যাপক"
+        },
+        "p": [
+          {
+            "en": "Why say it again, two verses after 8:62? Al-Qurtubi meets the question head on: this is not a repetition. In 8:62 the words answered a condition, if they intend to deceive you, and so that was a particular sufficiency. Here, he says, Allah meant it to be general: Allah is enough for you in every state. The sentence has been lifted out of one worry, about one kind of treaty, and laid over whatever the Prophet ﷺ would meet after it.",
+            "bn": "৮:৬২ আয়াতের দুই আয়াত পরেই আবার একই কথা কেন? কুরতুবী সরাসরি জবাব দেন: এটা পুনরাবৃত্তি নয়। ৮:৬২ আয়াতে কথাটা এসেছিল একটা শর্তের জবাবে, তারা যদি তোমাকে ধোঁকা দিতে চায়। তাই সেটা ছিল বিশেষ এক ক্ষেত্রের জন্য যথেষ্ট হওয়া। আর এখানে, তিনি বলেন, আল্লাহ কথাটাকে ব্যাপক করতে চেয়েছেন: আল্লাহ সব অবস্থায় তোমার জন্য যথেষ্ট। এক ধরনের চুক্তি নিয়ে যে দুশ্চিন্তা, কথাটা সেখান থেকে তুলে এনে বিছিয়ে দেওয়া হলো নবী ﷺ-এর সামনে যা-ই আসুক তার সবকিছুর উপর।"
+          },
+          {
+            "en": "On the first reading it widens in another direction too, from one man to those behind him. In 8:62 the promise is worded to the Prophet ﷺ alone. Here it begins with him, O Prophet, and then makes room. At-Tabari's paraphrase seems to hear this: the verse calls on the Prophet ﷺ, yet he has Allah speaking to them all, Allah is enough for you in their affair, in the plural. In 3:173 believers say the words for themselves, hasbuna Allah. Here, if this reading is right, they are told it.",
+            "bn": "প্রথম মত ধরলে কথাটা আরেক দিকেও ছড়ায়, একজন থেকে তাঁর পেছনের মানুষদের দিকে। ৮:৬২ আয়াতে ওয়াদাটা কেবল নবী ﷺ-কে উদ্দেশ করে। এখানেও শুরু তাঁকে দিয়ে, হে নবী, কিন্তু তারপর অন্যদের জন্যও জায়গা হয়। তাবারীর ব্যাখ্যায় যেন এটাই ধরা পড়ে। আয়াত ডাকছে নবী ﷺ-কে, অথচ তাঁর ব্যাখ্যায় আল্লাহ কথা বলছেন সবার সঙ্গে, বহুবচনে: তাদের ব্যাপারে আল্লাহই তোমাদের জন্য যথেষ্ট। ৩:১৭৩ আয়াতে মু'মিনরা নিজেদের মুখে বলেন হাসবুনাল্লাহ। আর এ মত ঠিক হলে, এখানে কথাটা তাদের শোনানো হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forty in Makkah, or Badr",
+          "bn": "মক্কার চল্লিশজন, নাকি বদর"
+        },
+        "p": [
+          {
+            "en": "When did it come down? Two accounts are given. Al-Baghawi quotes Sa'id ibn Jubayr: thirty-three men and six women had accepted Islam with the Messenger of Allah ﷺ, then 'Umar ibn al-Khattab (RA) accepted it and the forty were complete, and this verse came down. Al-Qurtubi has the same from Ibn 'Abbas (RA), with a note he credits to al-Qushayri: the verse is Makkan, and it was written in a Madinan surah by the command of the Messenger of Allah ﷺ.",
+            "bn": "আয়াতটি কখন নাযিল হলো? দুটি বর্ণনা পাওয়া যায়। বাগাভী সাঈদ ইবন জুবাইরের কথা আনেন: আল্লাহর রাসূল ﷺ-এর সঙ্গে ৩৩ জন পুরুষ ও ৬ জন নারী ইসলাম গ্রহণ করেছিলেন। তারপর উমর ইবনুল খাত্তাব (রাঃ) ইসলাম গ্রহণ করলেন, চল্লিশজন পূর্ণ হলো, আর এ আয়াত নাযিল হলো। কুরতুবী একই কথা আনেন ইবন আব্বাস (রাঃ) থেকে। সঙ্গে কুশাইরীর বরাতে জানান, আয়াতটি মক্কী, তবে আল্লাহর রাসূল ﷺ-এর নির্দেশে লেখা হয়েছে একটি মাদানী সূরায়।"
+          },
+          {
+            "en": "Al-Qurtubi then objects: the sira, the record of the Prophet's life, has it otherwise. 'Umar (RA) accepted Islam after a number of Companions had left for Abyssinia, and Ibn Ishaq counts those who reached it, not counting children, as eighty-three men, if 'Ammar ibn Yasir (RA) was one of them, of which he is unsure. Al-Qurtubi does not himself compare that figure with the forty. That the figures sit uneasily together is this article's own remark, and it does not settle the date. In the same place he cites Ibn Mas'ud (RA) on praying at the Ka'ba after 'Umar (RA) accepted Islam, naming no collection.",
+            "bn": "এরপর কুরতুবী আপত্তি তোলেন: সীরাতের বিবরণ অন্য কথা বলে। উমর (রাঃ) ইসলাম গ্রহণ করেন সাহাবীদের একটা দল আবিসিনিয়ায় চলে যাওয়ার পরে। আর শিশুদের বাদ দিয়ে যাঁরা সেখানে পৌঁছেছিলেন, ইবন ইসহাকের গণনায় তাঁরা তিরাশিজন পুরুষ, যদি আম্মার ইবন ইয়াসির (রাঃ) তাঁদের একজন হয়ে থাকেন। এ নিয়ে ইবন ইসহাক নিজেই নিশ্চিত নন। সংখ্যাটাকে চল্লিশের সঙ্গে কুরতুবী নিজে মিলিয়ে দেখান না। সংখ্যাগুলো যে সহজে মেলে না, সেটা এ লেখার নিজের কথা, আর তাতে নাযিলের সময় নিয়ে প্রশ্ন মেটে না। একই জায়গায় তিনি উমর (রাঃ)-এর ইসলাম গ্রহণের পর কা'বার কাছে নামায পড়া নিয়ে ইবন মাসউদ (রাঃ)-এর একটি কথাও আনেন, কোনো হাদীসগ্রন্থের নাম ছাড়া।"
+          },
+          {
+            "en": "The other account places it at Badr. Al-Kalbi, in al-Qurtubi, says it came down at al-Bayda', on the Badr expedition, before the fighting. Ma'arif al-Qur'an reports commentators as saying it came before the battle began, so that Muslims few in number and almost without equipment should not be overawed by an enemy far stronger in both. The commentaries read here give no chain for either account, so both are set down and neither is preferred. Nor do they attach any sourced hadith of the Prophet ﷺ to this verse.",
+            "bn": "অন্য বর্ণনাটি আয়াতকে নিয়ে যায় বদরে। কুরতুবীর উদ্ধৃতিতে কালবী বলেন, এটি নাযিল হয় বদর অভিযানে, আল-বাইদা নামের জায়গায়, লড়াই শুরুর আগে। মাআরিফুল কুরআনও তাফসীরকারদের বরাতে জানায়, আয়াতটি এসেছিল যুদ্ধ বাধার আগে। উদ্দেশ্য ছিল, সংখ্যায় কম আর প্রায় সরঞ্জামহীন মুসলমানরা যেন দুদিকেই অনেক এগিয়ে থাকা শত্রুকে দেখে ঘাবড়ে না যান। এখানে দেখা তাফসীরগুলো কোনো বর্ণনারই সনদ দেয় না। তাই দুটোই তুলে ধরা হলো, কোনোটিকে এগিয়ে রাখা হলো না। নবী ﷺ-এর কোনো সূত্রসহ হাদীসও তারা এ আয়াতের সঙ্গে যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Condition Inside the Promise",
+          "bn": "ওয়াদার ভেতরের শর্ত"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the verse as a promise, and says what it rests on. It is made to Allah's believing servants who follow His Messenger, and it promises them sufficiency and help against their enemies. When they bring the cause, which is faith and following, He will certainly suffice them in whatever concerns them, in religion and in this world. Then comes the line that carries the most: the sufficiency fails to come only when its condition fails. He does not leave the promise hanging in the air; he shows where it is tied.",
+            "bn": "সা'দী আয়াতটিকে পড়েন ওয়াদা হিসেবে, আর বলে দেন ওয়াদাটা কীসের উপর দাঁড়িয়ে। এ ওয়াদা আল্লাহর সেই মু'মিন বান্দাদের জন্য, যারা তাঁর রাসূলের অনুসরণ করে। তাতে আছে তাদের জন্য যথেষ্ট হওয়া আর শত্রুর বিরুদ্ধে সাহায্য। তারা যখন এর উপায়টা নিয়ে আসে, মানে ঈমান আর অনুসরণ, তখন দ্বীন ও দুনিয়ার যা কিছু তাদের ভাবায়, তিনি অবশ্যই তাতে তাদের জন্য যথেষ্ট হবেন। তারপর আসে সবচেয়ে ভারী কথাটা: এই যথেষ্ট হওয়া তখনই আসে না, যখন তার শর্ত পূরণ হয় না। ওয়াদাটা তিনি শূন্যে ঝুলিয়ে রাখেন না, দেখিয়ে দেন তা কোথায় বাঁধা।"
+          },
+          {
+            "en": "Both parts of that condition are in the verse's own words: ittaba'aka, follows you, and mina al-mu'minin, of the believers. So the comfort in it carries a question, less about how strong the opposition is than about whether I am still following. It is a question to put to oneself. As-Sa'di states a rule about a promise; he does not hand anyone a way to read another person's hardship as proof of weak faith, and nothing here should be used that way.",
+            "bn": "শর্তের দুটো দিকই আয়াতের নিজের শব্দে আছে: ইত্তাবা'আকা, তোমার অনুসরণ করে, আর মিনাল মু'মিনীন, মু'মিনদের মধ্য থেকে। তাই এই সান্ত্বনার ভেতরে একটা প্রশ্নও লুকিয়ে আছে। বিরোধীরা কত শক্তিশালী, প্রশ্নটা তা নিয়ে ততটা নয়, যতটা আমি এখনো অনুসরণে আছি কি না তা নিয়ে। প্রশ্নটা নিজেকে করার। সা'দী বলেছেন একটা ওয়াদার নিয়ম। কারও কষ্ট দেখে তার ঈমান দুর্বল বলে ধরে নেওয়ার হাতিয়ার তিনি কারও হাতে তুলে দেননি, এ লেখার কোনো কথাও সে কাজে লাগানো চলবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counting Without Being Frightened",
+          "bn": "গুনেও ভয় না পাওয়া"
+        },
+        "p": [
+          {
+            "en": "Several commentators hear the verse against a background of numbers. At-Tabari has Allah tell them to stand up to their enemy and not let the other side's many and their own few alarm them, for He supports them with His help. Ibn Kathir says He is enough for them even if the enemy's numbers are great and their reinforcements keep arriving, and even if the believers are few. Ma'arif al-Qur'an says the Prophet ﷺ is comforted here, and need not fear an enemy however big or well equipped. The figures themselves belong to 8:65.",
+            "bn": "কয়েকজন তাফসীরকার আয়াতটি শোনেন সংখ্যার হিসাবের পটভূমিতে। তাবারীর ব্যাখ্যায় আল্লাহ তাদের বলছেন শত্রুর সামনে দাঁড়াতে। ওদের সংখ্যা বেশি আর নিজেদের সংখ্যা কম দেখে তারা যেন ঘাবড়ে না যায়, কারণ আল্লাহ নিজের সাহায্য দিয়ে তাদের শক্তি জোগাচ্ছেন। ইবন কাসীর বলেন, শত্রু সংখ্যায় যত বেশিই হোক, একের পর এক তাদের সাহায্যকারী দল আসতে থাকুক, আর মু'মিনরা যত কমই হোক, আল্লাহ তাদের জন্য যথেষ্ট। মাআরিফুল কুরআন বলে, এখানে নবী ﷺ-কে সান্ত্বনা দেওয়া হচ্ছে। শত্রু যত বড় বা যত সুসজ্জিতই হোক, তাঁর ভয়ের কারণ নেই। সংখ্যার হিসাবটা অবশ্য ৮:৬৫ আয়াতের বিষয়।"
+          },
+          {
+            "en": "This should be said plainly. The verse spoke to the Prophet ﷺ and those who followed him about opponents they faced then, whether in Makkah or on the way to Badr. What it gives is reassurance. It orders no one today to fight, and it licenses no violence or hostility against any living person or community. Nor can a group quote it to claim that Allah must be on its side: the promise is tied to faith and following, and no one can certify those for himself.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ আয়াত কথা বলেছে নবী ﷺ ও তাঁর অনুসারীদের সঙ্গে, তখন তাঁদের সামনে যে প্রতিপক্ষ ছিল তাদের ব্যাপারে, সেটা মক্কায় হোক বা বদরের পথে। আয়াতটি যা দেয় তা হলো আশ্বাস। আজকের কাউকে এটি লড়াইয়ের আদেশ দেয় না, জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে সহিংসতা বা শত্রুতার অনুমতিও দেয় না। কোনো দল এ আয়াত শুনিয়ে দাবি করতে পারে না যে আল্লাহ তাদের পক্ষে আছেনই। ওয়াদাটা ঈমান ও অনুসরণের সঙ্গে বাঁধা, আর নিজের ব্যাপারে সেই সনদ কেউ নিজে দিতে পারে না।"
+          },
+          {
+            "en": "What a reader can carry from it is small and daily. We count who agrees with us, who will come if we call, what is left at the end of the month. The verse does not forbid counting; on the second reading it even counts the believers. It only puts Allah before the count. And each reading leaves something to do. On the first, a follower is someone looked after, so keep following. On the second, a believer is someone who stands beside another, so be that person where you can.",
+            "bn": "পাঠক এখান থেকে যা নিয়ে যেতে পারেন, তা ছোট আর প্রতিদিনের। আমরা গুনি কে আমাদের সঙ্গে একমত, ডাকলে কে আসবে, মাসের শেষে হাতে কত থাকবে। গুনতে আয়াতটি মানা করে না, দ্বিতীয় মতে তো মু'মিনদেরও হিসাবে ধরে। শুধু সব হিসাবের আগে বসায় আল্লাহকে। আর দুটো মতই হাতে কিছু কাজ দিয়ে যায়। প্রথম মতে অনুসারী হলো সেই মানুষ, যার ভার আল্লাহ নেন। তাহলে অনুসরণে লেগে থাকুন। দ্বিতীয় মতে মু'মিন হলো সেই মানুষ, যে আরেকজনের পাশে দাঁড়ায়। তাহলে যেখানে পারেন, সেই মানুষটা হোন।"
+          }
+        ]
+      }
+    ]
+  },
   "8:65": {
     "sections": [
       {
