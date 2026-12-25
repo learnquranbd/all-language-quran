@@ -4067,6 +4067,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:52": {
+    "sections": [
+      {
+        "h": {
+          "en": "Gratitude Drawn as a Limit",
+          "bn": "সীমার রূপে কদর"
+        },
+        "p": [
+          {
+            "en": "La yahillu laka n-nisa'u min ba'd: women are not lawful to you after this, nor may you exchange them for other wives, even if their beauty pleases you, except what your right hand possesses; and Allah is ever, over all things, a Watcher. Verse 33:50 had named the women who were lawful to the Prophet ﷺ, and 33:51 had given him latitude with regard to his wives. This verse closes the passage by drawing a line. In 33:53 the address turns to the believers and their manners at his door.",
+            "bn": "লা ইয়াহিল্লু লাকান নিসাউ মিন বাদ: এরপর আর কোনো নারী তোমার জন্য হালাল নয়, তাঁদের বদলে অন্য স্ত্রী গ্রহণও নয়, অন্যদের সৌন্দর্য তোমাকে মুগ্ধ করলেও নয়। ব্যতিক্রম শুধু তোমার ডান হাত যাদের মালিক। আর আল্লাহ সবকিছুর উপর নজর রাখেন। ৩৩:৫০ আয়াত একে একে বলেছিল নবী ﷺ-এর জন্য কারা হালাল। ৩৩:৫১ স্ত্রীদের ব্যাপারে তাঁকে কিছুটা স্বাধীনতা দিয়েছিল। এ আয়াত সীমা টেনে সেই আলোচনা শেষ করে। এরপর ৩৩:৫৩ আয়াতে কথা ঘুরে যায় মুমিনদের দিকে, তাঁর দরজায় তাদের আদব নিয়ে।"
+          },
+          {
+            "en": "As-Sa'di hears the line as thanks. This, he writes, is gratitude from Allah, who has never ceased to be Shakur, appreciative of good, toward the wives of His Messenger, may Allah be pleased with them. They had chosen Allah, His Messenger and the home of the Hereafter, so He had mercy on them and kept His Messenger to them alone. Al-Muyassar says it in its own words: an honour to them, and thanks for the goodness of what they had done. The choice itself is told in 33:28 and 33:29.",
+            "bn": "সা'দী এই সীমার মধ্যে শোনেন কৃতজ্ঞতা। তিনি লেখেন, এ হলো আল্লাহর পক্ষ থেকে কদর, যিনি চিরকালই শাকূর, বান্দার ভালো কাজের কদর করেন। এ কদর তাঁর রাসূলের স্ত্রীদের জন্য, আল্লাহ তাঁদের উপর সন্তুষ্ট হোন। তাঁরা আল্লাহ, তাঁর রাসূল আর আখিরাতের ঘর বেছে নিয়েছিলেন। তাই আল্লাহ তাঁদের প্রতি রহম করলেন, আর রাসূলকে কেবল তাঁদের মধ্যেই সীমিত রাখলেন। মুয়াসসার নিজের ভাষায় বলে: এ তাঁদের জন্য সম্মান, আর তাঁদের সুন্দর কাজের কদর। সেই বেছে নেওয়ার কথা আছে ৩৩:২৮ ও ৩৩:২৯ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Fears Taken Away",
+          "bn": "দুটি ভয় দূর হলো"
+        },
+        "p": [
+          {
+            "en": "What did the line give them? As-Sa'di counts two securities. They were safe from having another wife brought in beside them, and they were safe from divorce. The ground he gives: Allah had decreed that they are the Prophet's ﷺ wives in this world and in the Hereafter, with no parting between him and them. On this reading, what might have changed in their home on any day was now settled by Allah's own word.",
+            "bn": "এ সীমা তাঁদের কী দিল? সা'দী দুটি নিরাপত্তার কথা বলেন। তাঁদের পাশে আর কোনো স্ত্রী আনা হবে না, এ ব্যাপারে তাঁরা নিশ্চিন্ত হলেন। নিশ্চিন্ত হলেন তালাক থেকেও। কারণটাও তিনি বলেন: আল্লাহ ফয়সালা করে দিয়েছেন, তাঁরা দুনিয়া ও আখিরাতে নবী ﷺ-এরই স্ত্রী, তাঁর আর তাঁদের মধ্যে কোনো বিচ্ছেদ নেই। এ পাঠে, তাঁদের ঘরে যা যেকোনো দিন বদলে যেতে পারত, আল্লাহর কথায় তা এখন স্থির।"
+          },
+          {
+            "en": "At-Tabari reads the opening words differently, yet he reaches a like assurance through the second clause. Allah had made them the Mothers of the Believers and had given them the choice between the life of this world and the home of the Hereafter, and they chose Allah and His Messenger. For that, he says, they became unlawful to any other man, and the Prophet ﷺ was kept from parting with them by divorce. The bond was held from both sides.",
+            "bn": "আয়াতের শুরুর কথাগুলো তাবারী অন্যভাবে পড়েন। তবু দ্বিতীয় বাক্যাংশ থেকে তিনি কাছাকাছি নিশ্চয়তায় পৌঁছান। আল্লাহ তাঁদের বানিয়েছেন মুমিনদের মা। দুনিয়ার জীবন আর আখিরাতের ঘরের মধ্যে বেছে নেওয়ার সুযোগ দিয়েছেন, আর তাঁরা বেছে নিয়েছেন আল্লাহ ও তাঁর রাসূলকে। তাবারী বলেন, এ কারণেই তাঁরা অন্য সবার জন্য হারাম হয়ে গেলেন, আর তালাক দিয়ে তাঁদের ছেড়ে দেওয়া থেকে নবী ﷺ-কেও বিরত রাখা হলো। বন্ধনটা ধরে রাখা হলো দুই দিক থেকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After Whom, or After What?",
+          "bn": "কার পরে, নাকি কীসের পরে?"
+        },
+        "p": [
+          {
+            "en": "The words min ba'd, after this, leave something unsaid: after what? At-Tabari begins by noting that the interpreters differed. One group reads: after the wives you have now, the nine who were given the choice and chose Allah and His Messenger. He relays this from Ibn 'Abbas (RA) and from Qatada; al-Qurtubi gives it from al-Hasan, Ibn Sirin and Abu Bakr ibn 'Abd ar-Rahman. As-Sa'di and al-Muyassar follow it. On this reading the verse limits the number: these wives, and no more.",
+            "bn": "মিন বাদ, অর্থাৎ 'এরপর'। কিন্তু কীসের পর, আয়াত তা খুলে বলে না। তাবারী শুরুতেই জানান, তাফসীরকারেরা এ নিয়ে একমত নন। একটি দলের মতে অর্থ হলো: এখন যাঁরা তোমার স্ত্রী, তাঁদের পর। অর্থাৎ সেই ৯ জন, যাঁদের ইখতিয়ার দেওয়া হলে তাঁরা আল্লাহ ও তাঁর রাসূলকে বেছে নিয়েছিলেন। তাবারী এ মত আনেন ইবন আব্বাস (রাঃ) ও কাতাদা থেকে। কুরতুবী আনেন হাসান, ইবন সীরীন ও আবু বকর ইবন আবদুর রহমান থেকে। সা'দী ও মুয়াসসারও এ পথেই চলেন। এ পাঠে আয়াত সংখ্যার সীমা বেঁধে দেয়: এই স্ত্রীরাই, আর কেউ নন।"
+          },
+          {
+            "en": "A second group reads: after the kinds of women just named in 33:50. Ubayy ibn Ka'b (RA) was asked whether the Prophet ﷺ could have married again had his wives passed away, and he answered: what would have prevented him? Shown this verse, he explained that Allah had made certain kinds of women lawful to him, recited 33:50, and said that only then was he told that women after this were not. 'Ikrima and ad-Dahhak are reported with the same view. At-Tirmidhi (3215) also carries a report from Ibn 'Abbas (RA) on this subject, which he grades hasan and knows only through 'Abd al-Hamid ibn Bahram.",
+            "bn": "দ্বিতীয় দলের মতে অর্থ হলো: ৩৩:৫০ আয়াতে যেসব শ্রেণির নারীর কথা এইমাত্র বলা হলো, তাদের পর। উবাই ইবন কাব (রাঃ)-কে জিজ্ঞেস করা হয়েছিল, নবী ﷺ-এর স্ত্রীরা ইন্তেকাল করলে তিনি কি আবার বিয়ে করতে পারতেন? তিনি বললেন, তাতে বাধা কীসের? তখন এ আয়াতের কথা তোলা হলে তিনি বুঝিয়ে দিলেন, আল্লাহ তাঁর জন্য কয়েক শ্রেণির নারী হালাল করেছিলেন। ৩৩:৫০ পড়ে শোনালেন, তারপর বললেন, এর পরেই তাঁকে বলা হয়েছে: এরপর আর কোনো নারী তোমার জন্য হালাল নয়। ইকরিমা ও দাহহাক থেকেও একই মত বর্ণিত। এ বিষয়ে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা তিরমিযীতেও (৩২১৫) আছে, তিনি সেটিকে হাসান বলেছেন আর জানিয়েছেন, কেবল আবদুল হামীদ ইবন বাহরামের সূত্রেই তা তাঁর জানা।"
+          },
+          {
+            "en": "At-Tabari prefers the second reading, because these words follow directly on We have made lawful to you your wives, and he finds no proof that either verse cancels the other. Ibn Kathir takes at-Tabari's position to cover both the kinds of women named and the nine who were then his wives. He calls it good and thinks many of the early scholars may have meant just that, since many of them are reported with both readings and the two do not conflict. The question is left open here.",
+            "bn": "তাবারী দ্বিতীয় পাঠটি বেছে নেন। তাঁর যুক্তি, কথাটা এসেছে 'আমি তোমার জন্য হালাল করেছি তোমার স্ত্রীদের' এই ঘোষণার ঠিক পরে, আর এক আয়াত অন্যটিকে রহিত করেছে, এমন কোনো প্রমাণ তিনি পান না। ইবন কাসীরের মতে তাবারীর কথায় দুটোই ধরা পড়ে: নাম নেওয়া শ্রেণিগুলো, আর তখন যে ৯ জন তাঁর স্ত্রী ছিলেন তাঁরাও। মতটিকে তিনি ভালো বলেন। তাঁর ধারণা, সালাফের অনেকে হয়তো এটাই বুঝিয়েছেন, কারণ তাঁদের অনেকের কাছ থেকে দুই রকম কথাই বর্ণিত আছে, আর দুটির মধ্যে বিরোধ নেই। প্রশ্নটা এখানে খোলাই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Mujahid and Abu Umama Heard",
+          "bn": "মুজাহিদ ও আবু উমামার পাঠ"
+        },
+        "p": [
+          {
+            "en": "Mujahid is reported with a third reading: after this means outside the circle of Muslim women, so that no woman of another faith would become a Mother of the Believers. At-Tabari does not accept it. The verse before, he argues, never mentions a permission covering all Muslim women, only particular groups, so after this cannot point back to something that was not said. Al-Qurtubi calls the reading remote for the same reason. The dispute is over what a phrase refers to; it passes no judgement on any person or community now.",
+            "bn": "মুজাহিদ থেকে তৃতীয় একটি পাঠ বর্ণিত: 'এরপর' মানে মুসলিম নারীদের বাইরে, যাতে অন্য ধর্মের কোনো নারী মুমিনদের মা না হন। তাবারী এটি মানেন না। তাঁর যুক্তি, আগের আয়াতে সব মুসলিম নারীকে হালাল করার কথা কোথাও নেই, আছে কেবল নির্দিষ্ট কয়েকটি শ্রেণি। যা বলাই হয়নি, 'এরপর' শব্দটা তার দিকে ফিরতে পারে না। কুরতুবীও একই কারণে পাঠটিকে দূরের বলে মনে করেন। বিতর্কটা একটি শব্দের ইঙ্গিত নিয়ে। আজকের কোনো মানুষ বা সম্প্রদায় সম্পর্কে এতে কোনো রায় নেই।"
+          },
+          {
+            "en": "A fourth comes from Abu Umama ibn Sahl ibn Hunayf, in al-Qurtubi: since they were forbidden to marry after him, he was forbidden to marry anyone besides them. Ma'arif al-Qur'an relays a similar balance from Ibn 'Abbas (RA): the wives were kept for the Prophet ﷺ alone, and he was kept for them. The ruling about them comes in the very next verse, 33:53, which forbids marrying them after him. On this reading the two verses answer each other: what was asked of them was asked of him too.",
+            "bn": "চতুর্থ মত আবু উমামা ইবন সাহল ইবন হুনাইফের, কুরতুবী তা এনেছেন: তাঁর পরে অন্য কাউকে বিয়ে করা তাঁদের জন্য হারাম হয়েছিল, তাই তাঁদের ছাড়া অন্য কাউকে বিয়ে করা তাঁর জন্যও হারাম হলো। মাআরিফুল কুরআন ইবন আব্বাস (রাঃ) থেকে প্রায় একই ভারসাম্যের কথা আনে: স্ত্রীরা কেবল নবী ﷺ-এর জন্য, আর তিনিও কেবল তাঁদের জন্য। তাঁদের বিধানটি এসেছে ঠিক পরের আয়াতে, ৩৩:৫৩, যেখানে তাঁর পরে তাঁদের বিয়ে করা নিষিদ্ধ হয়েছে। এ পাঠে আয়াত দুটি একে অন্যের জবাব: তাঁদের কাছে যা চাওয়া হয়েছে, তাঁর কাছেও তা-ই চাওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No One in Their Place",
+          "bn": "তাঁদের জায়গায় আর কেউ নয়"
+        },
+        "p": [
+          {
+            "en": "Wa-la an tabaddala bihinna min azwaj: nor that you exchange them for other wives. At-Tabari again records several readings and prefers this: the Prophet ﷺ may not divorce the wives who chose Allah, His Messenger and the home of the Hereafter and put others in their place. He relays it from ad-Dahhak, and al-Muyassar and as-Sa'di explain the clause in the same way. Al-Baghawi, also from ad-Dahhak, adds the reason met above: Allah had made them the Mothers of the Believers.",
+            "bn": "ওয়া লা আন তাবাদ্দালা বিহিন্না মিন আযওয়াজ: আর তাঁদের বদলে অন্য স্ত্রী গ্রহণও নয়। তাবারী এখানেও কয়েকটি পাঠ আনেন, আর বেছে নেন এটি: যে স্ত্রীরা আল্লাহ, তাঁর রাসূল ও আখিরাতের ঘর বেছে নিয়েছিলেন, তাঁদের তালাক দিয়ে সে জায়গায় অন্য কাউকে আনা নবী ﷺ-এর জন্য বৈধ নয়। এ অর্থ তিনি আনেন দাহহাক থেকে। মুয়াসসার ও সা'দীও কথাটা এভাবেই বোঝান। বাগাভী দাহহাক থেকেই কারণটা যোগ করেন, যা উপরে এসেছে: আল্লাহ তাঁদের মুমিনদের মা বানিয়েছেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an weighs this clause under two readings of after this. If the verse closed all further marriage, he could neither add a wife nor put another in the place of one he had. If the kinds of women named in 33:50 stayed open to him, it was still not lawful to part with a wife in order to replace her. Ibn Kathir reads the words narrowly: they forbid adding to the wives and exchanging any of them, and he takes them no further. On each of these readings, no wife of his was to be replaced.",
+            "bn": "মাআরিফুল কুরআন এ বাক্যাংশটি 'এরপর' কথাটির দুই পাঠের সঙ্গেই মিলিয়ে দেখে। আয়াত যদি পরের সব বিয়ে বন্ধ করে থাকে, তবে তিনি নতুন স্ত্রী আনতে পারতেন না, কারও জায়গায় অন্য কাউকেও নয়। আর ৩৩:৫০ আয়াতে বলা শ্রেণিগুলো যদি তাঁর জন্য খোলা থেকে থাকে, তবু কোনো স্ত্রীকে বিদায় দিয়ে তাঁর জায়গায় অন্য কাউকে আনা বৈধ ছিল না। ইবন কাসীর কথাটা সীমিত অর্থে পড়েন: এতে নিষেধ আছে স্ত্রীদের সংখ্যা বাড়ানোর, আর তাঁদের কারও বদলে অন্য কাউকে আনার। এর বেশি কিছু তিনি এ থেকে নেন না। প্রতিটি পাঠেই একটি কথা এক: তাঁর কোনো স্ত্রীর জায়গায় অন্য কেউ আসবেন না।"
+          },
+          {
+            "en": "Wa-law a'jabaka husnuhunna: even if their beauty were to please you. The beauty meant, as as-Sa'di and al-Muyassar make clear, is that of other women, not of the wives themselves. The clause is a supposition. It takes the case in which people most easily look for an exception and says that the rule holds there too. The words name no event and no person, and they say nothing against the wives. Their place in his house did not hang on comparison with anyone.",
+            "bn": "ওয়া লাও আ'জাবাকা হুসনুহুন্না: তাদের সৌন্দর্য তোমাকে মুগ্ধ করলেও। সা'দী ও মুয়াসসার স্পষ্ট করে দেন, এখানে অন্য নারীদের সৌন্দর্যের কথা বলা হচ্ছে, স্ত্রীদের নয়। কথাটা ধরে নেওয়া এক অবস্থার। যে অবস্থায় মানুষ সবচেয়ে সহজে নিয়মে ছাড় খোঁজে, সেখানেও নিয়ম বহাল, এটুকুই বলা হলো। শব্দগুলোতে কোনো ঘটনার উল্লেখ নেই, কারও নাম নেই, স্ত্রীদের বিরুদ্ধেও কিছু নেই। তাঁর ঘরে তাঁদের জায়গা কারও সঙ্গে তুলনার উপর দাঁড়িয়ে ছিল না।"
+          },
+          {
+            "en": "The opening verb is recited in two ways. Al-Baghawi records that Abu 'Amr and Ya'qub read la tahillu, with a ta', and the others la yahillu, with a ya'. Al-Qurtubi passes on al-Mubarrad's explanation: with the ta' the women are taken as a group, with the ya' as all women together. That the ruling of the verse stays the same under both is this article's own inference, not something quoted from either of them.",
+            "bn": "আয়াতের প্রথম ক্রিয়াটি দুইভাবে তিলাওয়াত হয়। বাগাভী জানান, আবু আমর ও ইয়াকুব পড়েন লা তাহিল্লু, 'তা' দিয়ে। অন্যরা পড়েন লা ইয়াহিল্লু, 'ইয়া' দিয়ে। কুরতুবী মুবাররাদের ব্যাখ্যা উদ্ধৃত করেন: 'তা' দিয়ে পড়লে নারীদের ধরা হয় একটি দল হিসেবে, 'ইয়া' দিয়ে পড়লে সব নারীকে একসঙ্গে। দুই পাঠেই আয়াতের বিধান একই থাকে, এটি এই লেখার নিজের অনুমান, তাঁদের কারও কথা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Did the Restriction Last?",
+          "bn": "নিষেধ কি শেষ পর্যন্ত ছিল?"
+        },
+        "p": [
+          {
+            "en": "Whether the limit stayed in force is a separate question. At-Tirmidhi (3216) records from 'A'isha (RA): \"The Messenger of Allah (ﷺ) did not die until the women had been made lawful for him.\" He grades it hasan sahih. Beside her word al-Baghawi sets that of Anas (RA), that he died with the prohibition still standing. Al-Baghawi notes that they differed over this, gives both answers and chooses neither.",
+            "bn": "সীমাটা বহাল ছিল কি না, সেটা আলাদা প্রশ্ন। তিরমিযী (৩২১৬) আয়িশা (রাঃ) থেকে বর্ণনা করেন: \"নারীদের তাঁর জন্য হালাল করে দেওয়ার আগে আল্লাহর রাসূল ﷺ ইন্তেকাল করেননি।\" হাদীসটিকে তিনি হাসান সহীহ বলেছেন। আয়িশা (রাঃ)-এর কথার পাশে বাগাভী রাখেন আনাস (রাঃ)-এর কথা: নিষেধ বহাল থাকতেই তিনি ইন্তেকাল করেছেন। বাগাভী শুরুতেই বলে নেন, এ নিয়ে মতভেদ আছে। তারপর দুটি জবাবই দেন, কোনোটিকে বেছে নেন না।"
+          },
+          {
+            "en": "If it was lifted, what lifted it? Al-Qurtubi records one view that the Sunna did, as 'A'isha's (RA) report shows, and another that a verse did. For the second he cites Umm Salama (RA), through at-Tahawi and without a grading, who pointed to 33:51. An-Nahhas thought this the most fitting thing said about the verse. Some objected that 33:51 stands before it. Ibn Kathir compares the waiting-period verses of al-Baqarah, 2:234 and 2:240, where the one recited first lifts the one after it.",
+            "bn": "যদি তুলে নেওয়া হয়ে থাকে, তবে কীসে? কুরতুবী একটি মত আনেন যে সুন্নাহ তা তুলে নিয়েছে, যেমনটা আয়িশা (রাঃ)-এর বর্ণনায় দেখা যায়। আরেক মতে তুলে নিয়েছে কুরআনেরই আয়াত। এর পক্ষে তিনি তহাবী থেকে উম্মে সালামা (রাঃ)-এর কথা আনেন, তবে বর্ণনার মান বলেন না। উম্মে সালামা (রাঃ) দেখিয়েছিলেন ৩৩:৫১ আয়াতের দিকে। নাহহাসের কাছে এ আয়াত নিয়ে বলা কথার মধ্যে এটাই সবচেয়ে মানানসই। কেউ কেউ আপত্তি তোলেন, ৩৩:৫১ তো এর আগে। ইবন কাসীর তুলনা টানেন সূরা বাকারার ইদ্দতের দুই আয়াতের সঙ্গে, ২:২৩৪ ও ২:২৪০। সেখানে যেটি আগে পড়া হয়, সেটিই পরেরটিকে রহিত করেছে।"
+          },
+          {
+            "en": "At-Tabari sees no cancelling between 33:50 and this verse. Marriage to others among the women made lawful there, he says, was not closed to the Prophet ﷺ, and he then brings 'A'isha's (RA) report. Ibn Kathir holds that the limit was lifted, and then notices what followed: the Prophet ﷺ was permitted to marry, and no marriage took place after it. This was, he writes, so that the favour toward his wives would be the Messenger's ﷺ own. On his telling, what had first been kept by command went on being kept by choice. The commentators do not agree on the history, and no verdict is offered here.",
+            "bn": "তাবারীর মতে ৩৩:৫০ আর এ আয়াতের কোনোটি অন্যটিকে রহিত করেনি। তিনি বলেন, সেখানে যাঁদের হালাল করা হয়েছে, তাঁদের মধ্য থেকে অন্য কাউকে বিয়ে করা নবী ﷺ-এর জন্য বন্ধ হয়নি। এরপর তিনি আনেন আয়িশা (রাঃ)-এর বর্ণনাটি। ইবন কাসীরের মতে সীমা তুলে নেওয়া হয়েছিল। তারপর কী হলো, সেটাও তিনি লক্ষ করেন: নবী ﷺ বিয়ের অনুমতি পেলেন, অথচ এরপর আর কোনো বিয়ে হলো না। ইবন কাসীর লেখেন, এমনটা হলো যাতে স্ত্রীদের প্রতি অনুগ্রহটা হয় রাসূল ﷺ-এর নিজের। তাঁর বর্ণনায় যা শুরুতে মানা হয়েছিল আদেশে, পরে তা বজায় থাকল নিজের ইচ্ছায়। ইতিহাসটা নিয়ে তাফসীরকারেরা একমত নন, এখানেও কোনো রায় দেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words for One Household",
+          "bn": "একটি ঘরের জন্য বলা কথা"
+        },
+        "p": [
+          {
+            "en": "Illa ma malakat yaminuka, except what your right hand possesses, refers to women held in bondage, a condition that belonged to the law and warfare of that century; the reflection on 33:50 looks at it in its own time. At-Tabari reads the words as an exception from the women mentioned at the start of the verse. The clause speaks of that age, and it gives nobody today a claim over any human being.",
+            "bn": "ইল্লা মা মালাকাত ইয়ামীনুক, তোমার ডান হাত যাদের মালিক তারা ছাড়া। এ কথায় বোঝানো হয়েছে দাসত্বে থাকা নারীদের। সে অবস্থা ছিল ওই শতকের আইন ও যুদ্ধের অংশ। ৩৩:৫০ আয়াতের আলোচনায় বিষয়টি তার নিজের সময়ের ভেতরে রেখে দেখা হয়েছে। তাবারী কথাটিকে পড়েন আয়াতের শুরুতে বলা নারীদের থেকে ব্যতিক্রম হিসেবে। বাক্যটি সেই যুগের কথা বলে। আজ কোনো মানুষের উপর মালিকানার দাবি এ থেকে কেউ পায় না।"
+          },
+          {
+            "en": "The rest of the verse needs the same care. It was addressed to the Prophet ﷺ alone, about his own household, and it is no model for anyone's marriage today; the believers have their own rulings, as 33:50 itself says. It licenses nothing against any woman: no ranking of wives, no talk of replacing them, no threat held over a home. Nor does it license a careless word about the Mothers of the Believers, whom it speaks of as wives to be kept and not exchanged.",
+            "bn": "আয়াতের বাকি অংশও একই যত্ন চায়। কথাটা বলা হয়েছে কেবল নবী ﷺ-কে, তাঁর নিজের ঘর নিয়ে। আজ কারও দাম্পত্যের জন্য এটি নমুনা নয়। মুমিনদের নিজস্ব বিধান আছে, ৩৩:৫০ নিজেই তা বলে। কোনো নারীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না: স্ত্রীদের মধ্যে উঁচু-নিচু করা নয়, বদলে ফেলার কথা তোলা নয়, সংসারের উপর হুমকি ঝুলিয়ে রাখাও নয়। মুমিনদের মায়েদের নিয়ে অসাবধান কথা বলার অনুমতিও দেয় না। আয়াতটি তাঁদের কথা বলে এমন স্ত্রী হিসেবে, যাঁদের ধরে রাখতে হয়, বদলানো যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Keeper Who Never Tires",
+          "bn": "যে রক্ষক ক্লান্ত হন না"
+        },
+        "p": [
+          {
+            "en": "Wa-kana llahu 'ala kulli shay'in raqiba: and Allah is ever, over all things, a Watcher. Al-Hasan and Qatada explained raqib as hafiz, a keeper, and al-Baghawi glosses it in the same way. At-Tabari fills it out: over what He made lawful to you, what He forbade you and all things besides, Allah is a keeper from whom knowledge of none of it slips away, and keeping it all does not weary Him. So the name covers both the permissions of 33:50 and the limit of this verse.",
+            "bn": "ওয়া কানাল্লাহু আলা কুল্লি শাইয়িন রাকীবা: আর আল্লাহ সবকিছুর উপর রাকীব। হাসান ও কাতাদা রাকীবের অর্থ করেছেন হাফীয, যিনি আগলে রাখেন। বাগাভীও একই অর্থ দেন। তাবারী কথাটা আরও খুলে বলেন: তোমার জন্য তিনি যা হালাল করেছেন, যা হারাম করেছেন, আর বাকি সবকিছু, সবই আল্লাহ আগলে রাখেন। তার কোনো কিছুর জ্ঞান তাঁর কাছ থেকে হারায় না, আর এত কিছু আগলে রাখা তাঁকে ক্লান্তও করে না। তাই নামটির আওতায় আছে দুটোই: ৩৩:৫০ আয়াতের অনুমতি, আর এ আয়াতের সীমা।"
+          },
+          {
+            "en": "As-Sa'di adds where things lead. Allah watches over affairs, he says, knows what they will come to, and conducts them in the most complete order and with the most excellent precision. People who choose cannot see the end of what they choose; He sees it. On as-Sa'di's reading, the wives' choice led to this verse and to Allah's own thanks. Anyone who keeps faith at some cost can take heart from that ending. The cost is seen, and so is the place it is going.",
+            "bn": "সা'দী এর সঙ্গে জোড়েন পরিণতির কথা। তিনি বলেন, আল্লাহ সব বিষয়ের উপর নজর রাখেন, কোনটা কোথায় গিয়ে ঠেকবে তা জানেন, আর সবচেয়ে পূর্ণ শৃঙ্খলায়, সবচেয়ে নিখুঁতভাবে তা চালান। মানুষ যা বেছে নেয়, তার শেষ দেখতে পায় না। আল্লাহ দেখেন। সা'দীর পাঠে স্ত্রীদের সেই বেছে নেওয়া গিয়ে পৌঁছেছিল এ আয়াতে, আল্লাহর নিজের কদরে। কিছু হারিয়েও যে মানুষ বিশ্বস্ত থাকে, এ সমাপ্তি থেকে সে সাহস পেতে পারে। তার ত্যাগটুকু আল্লাহ দেখছেন, সে ত্যাগ কোথায় পৌঁছাবে তা-ও।"
+          }
+        ]
+      }
+    ]
+  },
   "33:53": {
     "sections": [
       {

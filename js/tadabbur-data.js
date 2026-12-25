@@ -64413,6 +64413,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep your word when keeping it costs you, for no wall protects a broken promise; and never lay one group's wrong on a whole people.",
     "lessonBn": "দাম দিতে হলেও কথা রাখুন, কারণ ভাঙা ওয়াদাকে কোনো দেয়াল আগলে রাখে না। আর একটি দলের অন্যায় কখনো গোটা জাতির ঘাড়ে চাপাবেন না।"
+  },
+  "33:52": {
+    "reflectionEn": "Most limits feel like something taken away. This one can be read from the other side. The Prophet ﷺ is told that no more women are lawful to him after this, and that he may not part with a wife to bring another in her place. Many who studied the verse heard in it a gift to the women already in his house, who had chosen Allah and His Messenger over the comforts of the world. They would not have to fear being replaced. A limit on one person became peace for others. Then the verse ends with the One who watches over all things. Whose peace rests on a limit I keep? And do I keep it when only Allah is watching?",
+    "reflectionBn": "সীমা বলতে আমরা সাধারণত বুঝি, কিছু একটা কেড়ে নেওয়া হলো। এ আয়াতের সীমাকে অন্য দিক থেকেও দেখা যায়। নবী ﷺ-কে বলা হচ্ছে, এরপর আর কোনো নারী তাঁর জন্য হালাল নয়, আর কোনো স্ত্রীকে বিদায় দিয়ে তাঁর জায়গায় অন্য কাউকে আনাও নয়। যাঁরা আয়াতটি নিয়ে ভেবেছেন, তাঁদের অনেকে এতে শুনেছেন তাঁর ঘরের স্ত্রীদের জন্য এক উপহার। তাঁরা দুনিয়ার আরাম ছেড়ে আল্লাহ ও তাঁর রাসূলকে বেছে নিয়েছিলেন। তাঁদের জায়গায় অন্য কেউ আসবে, সেই ভয় আর রইল না। একজনের উপর টানা সীমা অন্যদের মনে শান্তি এনে দিল। আয়াত শেষ হয় তাঁর কথায়, যিনি সবকিছুর উপর নজর রাখেন। আমার মেনে চলা কোন সীমার উপর কার শান্তি নির্ভর করে? আর যখন শুধু আল্লাহ দেখছেন, তখনো কি আমি তা মানি?",
+    "pointsEn": [
+      "Who lives more peacefully because of a promise I keep, and have I let that promise loosen?",
+      "When someone gives something up for the sake of Allah, or for me, how do I show them that I noticed?",
+      "Where do I keep comparing what I have been given with what only looks better from a distance?",
+      "When a limit is placed on me, do I ask only what I lose by it, or also whom it protects?",
+      "What would I do differently today if I remembered that Allah sees both the act and where it will lead?"
+    ],
+    "pointsBn": [
+      "আমি কথা রাখি বলে কার জীবন একটু শান্তিতে কাটে? সেই কথা কি আমি ঢিলে হতে দিয়েছি?",
+      "কেউ আল্লাহর জন্য বা আমার জন্য কিছু ছেড়ে দিলে, আমি যে তা দেখেছি, সেটা তাকে কীভাবে বোঝাই?",
+      "কোথায় আমি নিজের পাওয়া জিনিসকে বারবার এমন কিছুর সঙ্গে মেলাই, যা শুধু দূর থেকেই বেশি সুন্দর দেখায়?",
+      "আমার উপর কোনো সীমা এলে আমি কি শুধু ভাবি কী হারালাম, নাকি এটাও ভাবি যে সীমাটা কাকে আগলে রাখছে?",
+      "আল্লাহ কাজটাও দেখছেন, তার পরিণতিও জানেন, এ কথা মনে থাকলে আজ আমি কোন কাজটা অন্যভাবে করতাম?"
+    ],
+    "lessonEn": "Stay faithful to the people who have been faithful to you, and treat the limits Allah sets as shelter for them, because He watches over everything.",
+    "lessonBn": "যাঁরা আপনার প্রতি বিশ্বস্ত থেকেছেন, আপনিও তাঁদের প্রতি বিশ্বস্ত থাকুন। আল্লাহর দেওয়া সীমাকে তাঁদের জন্য আশ্রয় মনে করুন, কারণ তিনি সবকিছুর উপর নজর রাখেন।"
   }
 };
 
