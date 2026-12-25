@@ -1027,6 +1027,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "47:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "Spoken to One Man",
+          "bn": "একজনকে বলা কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-ka-ayyin min qaryatin hiya ashaddu quwwatan min qaryatika allati akhrajatka, ahlaknahum fa-la nasira lahum: and how many a town, stronger than your town which drove you out, We destroyed, and there was no helper for them. The verses just before it speak about people: have they not travelled (47:10), the disbelievers have no protector (47:11), they enjoy themselves and eat (47:12). Here the speech turns to one man. The town is yours, and the one driven out is you. At-Tabari writes the name into his paraphrase, how many, O Muhammad, and al-Muyassar writes O Messenger.",
+            "bn": "ওয়া কাআইয়িন মিন কারইয়াতিন হিয়া আশাদ্দু কুওয়াতান মিন কারইয়াতিকাল্লাতী আখরাজাতকা, আহলাকনাহুম ফালা নাসিরা লাহুম: আপনার যে জনপদ আপনাকে বের করে দিয়েছে, তার চেয়ে শক্তিশালী কত জনপদকে আমি ধ্বংস করেছি, আর তাদের কোনো সাহায্যকারী ছিল না। ঠিক আগের আয়াতগুলোতে কথা চলছিল মানুষদের নিয়ে: তারা কি ঘুরে বেড়ায়নি (৪৭:১০), কাফিরদের কোনো অভিভাবক নেই (৪৭:১১), তারা ভোগ করে আর খায় (৪৭:১২)। এখানে এসে কথা ঘুরে যায় একজনের দিকে। জনপদ আপনার, যাঁকে বের করা হলো তিনিও আপনি। তাবারী তাঁর ব্যাখ্যায় নামটাই বসিয়ে দেন: কত জনপদ, হে মুহাম্মাদ। মুয়াসসার লেখে: হে রাসূল।"
+          },
+          {
+            "en": "Al-Qurtubi notes that ka-ayyin here has the sense of kam, how many, and refers the reader to his discussion of it in Al 'Imran. The same opening stands at 22:45, 22:48 and 65:8, and the reflections there take up the word itself. Those verses say what the towns did: they were doing wrong, or they turned in disdain from the command of their Lord. This one says how strong they were, and it measures them against the town its first listener had been driven from. The count is left open, and no town is named.",
+            "bn": "কুরতুবী জানান, এখানে কাআইয়িন মানে কাম, অর্থাৎ কত। শব্দটির আলোচনার জন্য তিনি পাঠককে আলে ইমরানে ফিরে যেতে বলেন। একই শুরু আছে ২২:৪৫, ২২:৪৮ ও ৬৫:৮ আয়াতে, শব্দটির কথাও সেসব আয়াতের আলোচনায় আছে। ওই আয়াতগুলো বলে জনপদগুলো কী করেছিল: তারা জুলুম করছিল, কিংবা রবের আদেশ থেকে উদ্ধত হয়ে মুখ ফিরিয়েছিল। আর এ আয়াত বলে তারা কত শক্তিশালী ছিল। সে শক্তি মাপা হয় এমন এক জনপদের পাশে রেখে, যেখান থেকে এর প্রথম শ্রোতাকেই বের করে দেওয়া হয়েছিল। সংখ্যাটা খোলা থাকে, কোনো জনপদের নামও আসে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Town's Name, Its People's Deed",
+          "bn": "নাম জনপদের, কাজ মানুষের"
+        },
+        "p": [
+          {
+            "en": "The grammar moves from the place to the people, and at-Tabari explains how. The statement is made about the town, he says, and what is meant is its people. So akhrajatka, which drove you out, is feminine, to agree with the word town, while ahlaknahum, We destroyed them, speaks of people. He puts it in one line: the statement follows the wording once and the meaning once. Al-Qurtubi says the same more briefly. For him the opening means how many of the people of a town, and the town that drove you out means that its people drove you out.",
+            "bn": "বাক্যটা জায়গা থেকে মানুষের দিকে সরে যায়, আর কীভাবে সরে তা বুঝিয়ে দেন তাবারী। তিনি বলেন, কথাটা বলা হয়েছে জনপদ নিয়ে, উদ্দেশ্য তার মানুষ। তাই আখরাজাতকা, অর্থাৎ যা আপনাকে বের করে দিয়েছে, এসেছে স্ত্রীলিঙ্গে, কারণ আরবিতে জনপদ শব্দটি স্ত্রীলিঙ্গ। অথচ আহলাকনাহুম, অর্থাৎ আমি তাদের ধ্বংস করেছি, বলছে মানুষের কথা। এক বাক্যে তিনি নিয়মটা বলে দেন: কথা একবার চলেছে শব্দ ধরে, একবার অর্থ ধরে। কুরতুবী একই কথা আরও ছোট করে বলেন। তাঁর কাছে শুরুটার মানে কত জনপদবাসী, আর জনপদ আপনাকে বের করেছে মানে তার বাসিন্দারা আপনাকে বের করেছে।"
+          },
+          {
+            "en": "Al-Baghawi relays a gloss from Ibn 'Abbas (RA): how many men there were who were stronger than the people of Makkah. The sign of this, the note goes on, is in the verse itself, which says We destroyed them and does not say We destroyed it. Ibn Kathir opens the other phrase in the same direction: your town which drove you out means those who drove you out from among them. This matters for how Makkah is heard here. Streets and houses drive no one away. People did, and none of the commentaries read here says a word against the place.",
+            "bn": "বাগাভী ইবন আব্বাস (রাঃ) থেকে একটি ব্যাখ্যা আনেন: কত মানুষ ছিল, যারা মক্কাবাসীর চেয়ে শক্তিশালী। এরপর বলা হয়, এর ইঙ্গিত আয়াতেই আছে। আয়াত বলেছে 'আমি তাদের ধ্বংস করেছি', বলেনি 'আমি সেটাকে ধ্বংস করেছি'। অন্য অংশটিও ইবন কাসীর একই দিকে খোলেন: আপনার জনপদ আপনাকে বের করেছে মানে সেই লোকেরা, যারা নিজেদের মাঝখান থেকে আপনাকে বের করে দিয়েছে। এখানে মক্কার নাম কীভাবে শুনব, তার জন্য কথাটা জরুরি। পথঘাট আর ঘরবাড়ি কাউকে তাড়ায় না। তাড়িয়েছিল মানুষ। এখানে পড়া কোনো তাফসীর জায়গাটির বিরুদ্ধে একটি কথাও বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Force, Numbers, Wealth, Tools",
+          "bn": "শক্তি, সংখ্যা, সম্পদ, সরঞ্জাম"
+        },
+        "p": [
+          {
+            "en": "Stronger in what? At-Tabari unfolds ashaddu quwwatan, greater in strength, into three measures: the people of those towns were mightier in force, larger as a gathering and greater in number than the people of your town. Al-Muyassar keeps the first of these, mightier in force. As-Sa'di's list is longer and closer to daily life. He names wealth, children, helpers, buildings and tools. Between them, the commentators have covered most of what people usually count when they want to know how safe they are.",
+            "bn": "কিসে বেশি শক্তিশালী? আশাদ্দু কুওয়াতান, অর্থাৎ শক্তিতে বেশি, কথাটাকে তাবারী তিনটি মাপে খুলে দেন। ওসব জনপদের মানুষ আপনার জনপদের মানুষের চেয়ে দাপটে বড় ছিল, দলে ভারী ছিল, সংখ্যায়ও বেশি ছিল। মুয়াসসার এর প্রথমটাই রাখে, দাপটে বড়। সা'দীর তালিকা আরও লম্বা, রোজকার জীবনেরও বেশি কাছের। তিনি নাম নেন সম্পদ, সন্তান, সাহায্যকারী, দালানকোঠা আর সরঞ্জামের। মানুষ নিজেকে কতটা নিরাপদ ভাববে, তা বুঝতে সাধারণত যা যা গোনে, তার বেশিরভাগই তাফসীরকারদের এ দুই তালিকায় এসে গেছে।"
+          },
+          {
+            "en": "One word in as-Sa'di's list is worth holding on to: a'wan, helpers. The towns had them, and more of them than Makkah had. Yet the verse ends by saying that there was no nasir, no helper, for them. As-Sa'di does not remark on the two words himself; a reader notices them because they stand so close together in his note. What the towns had was help against other people. What they lacked was help against Allah's punishment, and against that, as-Sa'di says, their strength did nothing for them at all.",
+            "bn": "সা'দীর তালিকার একটি শব্দ ধরে রাখার মতো: আ'ওয়ান, সাহায্যকারীরা। ওসব জনপদের তা ছিল, মক্কার চেয়ে বেশিই ছিল। অথচ আয়াত শেষ হয় এ কথা বলে যে তাদের কোনো নাসির ছিল না, কোনো সাহায্যকারী ছিল না। শব্দ দুটি নিয়ে সা'দী নিজে কিছু বলেন না। তাঁর লেখায় এরা এত কাছাকাছি আছে বলেই পাঠকের চোখে পড়ে। মানুষের বিরুদ্ধে সাহায্য তাদের ছিল। ছিল না আল্লাহর শাস্তির সামনে দাঁড়ানোর মতো কেউ। আর সেখানে, সা'দী বলেন, তাদের শক্তি তাদের এতটুকুও কাজে আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Still Called Your Town",
+          "bn": "তবু আপনারই জনপদ"
+        },
+        "p": [
+          {
+            "en": "Which town is meant by your town? At-Tabari records Qatada's answer through two chains, and both times it is Makkah. Ibn Kathir and al-Muyassar say so too, and no other view is mentioned. The possessive is easy to pass over. In the very clause that says the town drove him out, it is still qaryatika, your town. A reader who has been made to leave a home may find some comfort there. None of the commentaries read here stops at that ending, though as-Sa'di comes near it when he says what its people did: they drove you out of your homeland, 'an watanika.",
+            "bn": "আপনার জনপদ বলতে কোন জনপদ? তাবারী দুই সনদে কাতাদার উত্তর এনেছেন, দুবারই তা মক্কা। ইবন কাসীর ও মুয়াসসারও তা-ই বলেন, অন্য কোনো মতের উল্লেখ নেই। 'আপনার' কথাটা সহজেই চোখ এড়িয়ে যায়। জনপদ তাঁকে বের করে দিয়েছে, এ কথা যে অংশে বলা হচ্ছে, সেখানেও শব্দটা কারইয়াতিকা, আপনার জনপদ। যাঁকে নিজের ঘর ছাড়তে হয়েছে, এমন পাঠক এতে কিছুটা সান্ত্বনা পেতে পারেন। এখানে পড়া কোনো তাফসীর এ নিয়ে থামে না। তবে সেখানকার লোকেরা কী করেছিল তা বলতে গিয়ে সা'দী এর কাছাকাছি আসেন: তারা আপনাকে আপনার স্বদেশ থেকে বের করে দিয়েছে, আন ওয়াতানিকা।"
+          },
+          {
+            "en": "The driving out raises a question the reflection on 17:76 has already taken up: he left by his Lord's command, and still the Qur'an ascribes the expulsion to the town. Al-Qurtubi's explanation is given there, and 17:77 gathers other verses that speak of the event. What 47:13 adds is a comparison. It does not describe the plot, the journey or the people who planned it. It sets the town that did this beside others that had been stronger, and leaves the listener to look at what became of them.",
+            "bn": "বের করে দেওয়ার কথাটা একটা প্রশ্ন তোলে, যা নিয়ে ১৭:৭৬ আয়াতের আলোচনায় কথা হয়েছে: তিনি বেরিয়েছিলেন রবের আদেশে, তবু কুরআন বের করার দায় দেয় জনপদকে। কুরতুবীর ব্যাখ্যা সেখানে আছে। এ ঘটনার কথা বলে এমন আরও আয়াত এক জায়গায় আছে ১৭:৭৭-এর আলোচনায়। ৪৭:১৩ যা যোগ করে, তা হলো তুলনা। চক্রান্ত, সফর কিংবা চক্রান্তকারীদের বর্ণনা এতে নেই। যে জনপদ এ কাজ করেছে, তাকে আয়াত রাখে তার চেয়ে শক্তিশালী জনপদগুলোর পাশে। তাদের কী হয়েছিল, সেদিকে তাকানোর ভার শ্রোতার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Looking Back at Makkah",
+          "bn": "মক্কার দিকে ফিরে তাকানো"
+        },
+        "p": [
+          {
+            "en": "Four of the commentators attach an occasion to the verse. They relay from Ibn 'Abbas (RA) that when the Prophet ﷺ left Makkah for the cave, he turned towards the town and spoke to it, and that this verse was then sent down. At-Tabari gives the report with his chain. Ibn Kathir takes it from Ibn Abi Hatim, by a chain that meets at-Tabari's, and in both a narrator marks his telling with the words I think he said. Al-Baghawi gives it without a chain. Al-Qurtubi has it from ath-Tha'labi, and names Qatada beside Ibn 'Abbas.",
+            "bn": "চারজন তাফসীরকার আয়াতটির সঙ্গে নাজিলের একটি প্রেক্ষাপট জুড়ে দেন। ইবন আব্বাস (রাঃ) থেকে তাঁরা বর্ণনা করেন, নবী ﷺ যখন মক্কা ছেড়ে গুহার দিকে বের হলেন, তখন শহরটির দিকে ফিরে তাকে উদ্দেশ করে কিছু কথা বললেন, আর এরপর এ আয়াত নাজিল হলো। তাবারী বর্ণনাটি আনেন নিজের সনদে। ইবন কাসীর নেন ইবন আবী হাতিম থেকে, যাঁর সনদ তাবারীর সনদের সঙ্গে গিয়ে মেলে। দুই জায়গাতেই একজন বর্ণনাকারী বলে রাখেন, 'আমার মনে হয় তিনি বলেছেন'। বাগাভী কোনো সনদ দেন না। কুরতুবী নেন সা'লাবী থেকে, আর ইবন আব্বাসের পাশে কাতাদার নামও বলেন।"
+          },
+          {
+            "en": "What he said is described here only by its subject: his love for Makkah, and his being made to leave it. The report comes here without a hadith collector's own grading, so its words are not quoted. At-Tirmidhi (3926) has a narration on the same subject, also from Ibn 'Abbas (RA) but by another route. He calls it hasan sahih gharib from that route, and it does not mention this verse. An address to Makkah reported by a different Companion is given in the reflections on 42:7 and 90:1. How the surah as a whole is placed, with this verse excepted by some, is told at 47:1.",
+            "bn": "তিনি কী বলেছিলেন, এখানে শুধু তার বিষয়টুকু বলা হলো: মক্কার প্রতি তাঁর ভালোবাসা, আর মক্কা ছাড়তে বাধ্য হওয়া। বর্ণনাটির সঙ্গে এখানে কোনো হাদীস সংকলকের নিজের দেওয়া মান নেই, তাই এর কথাগুলো উদ্ধৃত করা হলো না। একই বিষয়ে তিরমিযীর (৩৯২৬) একটি বর্ণনা আছে, সেটিও ইবন আব্বাস (রাঃ) থেকে, তবে অন্য সূত্রে। তিরমিযী ওই সূত্রে একে হাসান সহীহ গারীব বলেছেন, আর তাতে এ আয়াতের উল্লেখ নেই। মক্কাকে উদ্দেশ করে বলা কথা আরেক সাহাবীর বর্ণনায় আছে ৪২:৭ ও ৯০:১ আয়াতের আলোচনায়। পুরো সূরা কোথায় নাজিল হয়েছে, আর কেউ কেউ যে এ আয়াতকে আলাদা ধরেন, সে কথা আছে ৪৭:১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "None Then, or None Now",
+          "bn": "তখন ছিল না, নাকি এখনো নেই"
+        },
+        "p": [
+          {
+            "en": "Fa-la nasira lahum: and no helper for them. The Arabic clause carries no verb to fix the time, and at-Tabari sets out two ways of taking it. In the first it looks back: there was no helper for them when the destruction came. The Arabs, he explains, sometimes leave the word for was unspoken in a sentence like this. In the second it speaks of the present: there is no helper for them now, to help them against Allah's punishment. He lists the two side by side and does not choose between them.",
+            "bn": "ফালা নাসিরা লাহুম: তাদের কোনো সাহায্যকারী নেই। আরবি অংশটিতে সময় বেঁধে দেওয়ার মতো কোনো ক্রিয়া নেই, আর তাবারী একে বোঝার দুটি পথ দেখান। প্রথমটিতে কথাটা অতীতের: ধ্বংস যখন এলো, তখন তাদের কোনো সাহায্যকারী ছিল না। তিনি বুঝিয়ে বলেন, এমন বাক্যে আরবরা কখনো কখনো 'ছিল' কথাটা মুখে আনে না, মনে ধরে নেয়। দ্বিতীয়টিতে কথাটা বর্তমানের: এখন তাদের এমন কেউ নেই, যে আল্লাহর শাস্তি থেকে তাদের সাহায্য করবে। দুটিকে তিনি পাশাপাশি রাখেন, কোনো একটি বেছে নেন না।"
+          },
+          {
+            "en": "Al-Muyassar follows the first: they had no one to help them against Allah's punishment. As-Sa'di words the clause as Allah's own speech, We find no helper for them. Held together, the two ways show one people at two moments, without help on the day of their ruin and without help still. The surah has prepared for this. Two verses earlier it said that the disbelievers have no protector (47:11). Ibn Kathir also carries this clause to another place in the Qur'an, the end of Pharaoh and his people, as the reflection on 28:41 records.",
+            "bn": "মুয়াসসার প্রথম পথে চলে: আল্লাহর শাস্তি থেকে তাদের সাহায্য করার মতো কেউ ছিল না। সা'দী অংশটিকে আল্লাহর নিজের কথার মতো করে বলেন: আমি তাদের কোনো সাহায্যকারী পাই না। দুটি পথ একসঙ্গে রাখলে একই মানুষদের দুই সময়ের ছবি পাওয়া যায়। ধ্বংসের দিন তারা ছিল অসহায়, আজও অসহায়। সূরা এ কথার জমিন আগেই তৈরি করে রেখেছে। দুই আয়াত আগে বলা হয়েছে, কাফিরদের কোনো অভিভাবক নেই (৪৭:১১)। ইবন কাসীর এ অংশটিকে কুরআনের আরেক জায়গাতেও নিয়ে যান, ফিরআউন ও তার লোকদের পরিণতির কথায়। তা আছে ২৮:৪১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Could the Weaker Expect?",
+          "bn": "দুর্বলেরা তবে কী আশা করে?"
+        },
+        "p": [
+          {
+            "en": "The comparison is an argument, and two commentators draw it out. Ibn Kathir's version, a warning to the people of Makkah, is told in the reflection on 47:10. As-Sa'di builds his from what each side did. The stronger towns fell, he says, when they denied Our messengers and admonition did them no good. How then is it with these weak ones, the people of your town, when they have driven you out of your homeland, denied you and made an enemy of you, and you are the best of the messengers?",
+            "bn": "এ তুলনা আসলে এক যুক্তি, আর দুজন তাফসীরকার তা খুলে দেখান। ইবন কাসীরের কথাটি মক্কাবাসীর প্রতি এক সতর্কবাণী, যা ৪৭:১০ আয়াতের আলোচনায় আছে। সা'দী তাঁর যুক্তি গড়েন কে কী করেছে তা দিয়ে। তিনি বলেন, শক্তিশালী জনপদগুলো ধ্বংস হয়েছে যখন তারা আমার রাসূলদের অস্বীকার করেছে, আর উপদেশ তাদের কোনো কাজে আসেনি। তাহলে এই দুর্বলদের কী অবস্থা হবে, যারা আপনার জনপদের লোক? তারা আপনাকে স্বদেশ থেকে বের করেছে, আপনাকে অস্বীকার করেছে, আপনার সঙ্গে শত্রুতা করেছে, অথচ আপনি রাসূলদের মধ্যে সর্বশ্রেষ্ঠ।"
+          },
+          {
+            "en": "On this telling, strength is not what ruined those towns. As-Sa'di puts the cause elsewhere, in denial, and in admonition that was heard and did no good. Strength comes into it as the thing that might have been expected to help and did not. The comparison rests on that. If those who had more of it were not protected by it, those who had less could hardly rest on it. As-Sa'di presses the question to its end: are they not more deserving than others of destruction and punishment?",
+            "bn": "এ বর্ণনায় শক্তি ওসব জনপদের ধ্বংসের কারণ নয়। কারণটা সা'দী রাখেন অন্য জায়গায়: অস্বীকারে, আর এমন উপদেশে যা শোনা হয়েছে কিন্তু কাজে লাগেনি। শক্তির কথা আসে এমন এক জিনিস হিসেবে, যা কাজে আসবে বলে আশা করা যেত, অথচ আসেনি। তুলনাটা দাঁড়িয়ে আছে এর ওপরই। যাদের বেশি ছিল, শক্তি যদি তাদেরই না বাঁচায়, তবে যাদের কম, তারা কোন ভরসায় থাকবে? সা'দী প্রশ্নটাকে শেষ পর্যন্ত নিয়ে যান: ধ্বংস আর শাস্তি কি অন্যদের চেয়ে এদেরই বেশি প্রাপ্য ছিল না?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Were It Not for Mercy",
+          "bn": "রহমত না থাকলে কী হতো"
+        },
+        "p": [
+          {
+            "en": "His sentence does not stop there. Lawla, he goes on, were it not that Allah sent His Messenger with mercy, and with patience towards every disbeliever and denier. A question that began with what Makkah deserved ends with why it did not come. Ibn Kathir says something close to it: if punishment in this world was lifted from many of them, that was through the blessing of the presence of the Messenger, the Prophet of mercy. What he adds about the next life, with 11:20, is reported at 47:10.",
+            "bn": "তাঁর বাক্য সেখানে থামে না। তিনি বলে চলেন, লাওলা, অর্থাৎ যদি না আল্লাহ তাঁর রাসূলকে পাঠাতেন রহমত দিয়ে, আর প্রত্যেক কাফির ও অস্বীকারকারীর প্রতি ধৈর্য দিয়ে। যে প্রশ্ন শুরু হয়েছিল মক্কার কী প্রাপ্য ছিল তা দিয়ে, তা শেষ হয় কেন সেই শাস্তি আসেনি তার উত্তরে। ইবন কাসীরও এর কাছাকাছি কথা বলেন: দুনিয়ায় তাদের অনেকের ওপর থেকে শাস্তি যদি তুলে নেওয়া হয়ে থাকে, তবে তা রহমতের নবী, রাসূল ﷺ-এর উপস্থিতির বরকতে। আখিরাত নিয়ে তিনি ১১:২০ আয়াতসহ যা যোগ করেন, তা আছে ৪৭:১০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The verse itself does not say this. It stops at no helper for them, and the mercy comes from the commentators, who are explaining why the warning did not end for Makkah as it had ended for others. In their two notes, it is through the man who was driven out that the town was given time. Elsewhere the Qur'an promises him a return. Ibn 'Abbas (RA), in al-Bukhari's Sahih (4773), explained it as a return to Makkah, and the reflection on 28:85 has his words and the other readings.",
+            "bn": "আয়াত নিজে এ কথা বলে না। আয়াত থেমে যায় 'তাদের কোনো সাহায্যকারী নেই' বলে। রহমতের কথাটা আনেন তাফসীরকারেরা। তাঁরা বোঝাচ্ছেন, সতর্কবাণী অন্যদের বেলায় যেভাবে শেষ হয়েছিল, মক্কার বেলায় কেন সেভাবে হয়নি। তাঁদের দুজনের কথায়, যাঁকে বের করে দেওয়া হলো, তাঁর কারণেই জনপদটি সময় পেল। কুরআনের আরেক জায়গায় তাঁকে ফিরিয়ে নেওয়ার ওয়াদা আছে। বুখারীর সহীহ গ্রন্থে (৪৭৭৩) ইবন আব্বাস (রাঃ) এর ব্যাখ্যা করেছেন মক্কায় ফেরা বলে। তাঁর কথা আর অন্য ব্যাখ্যাগুলো আছে ২৮:৮৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Lists Leave Out",
+          "bn": "তালিকায় যা বাদ পড়ে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: earlier towns that were destroyed, and the idolaters of Quraysh who drove the Prophet ﷺ out of Makkah. It licenses nothing against any living person or community. It names none of the destroyed towns, and neither do the commentaries read here when they explain it. So no ruin may be pointed to as the place it means, and no people's suffering may be called its fulfilment. Nor is it a verdict on Makkah, which the verse goes on calling his town.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি শুধু তা-ই বর্ণনা করে, যা এর ভাষায় আছে: আগের কিছু জনপদ, যাদের ধ্বংস করা হয়েছে, আর কুরাইশের সেই মুশরিকরা, যারা নবী ﷺ-কে মক্কা থেকে বের করে দিয়েছিল। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। ধ্বংস হওয়া কোনো জনপদের নাম এতে নেই, এর ব্যাখ্যায় এখানে পড়া তাফসীরগুলোও কোনো নাম বলে না। তাই কোনো ধ্বংসাবশেষ দেখিয়ে বলা যায় না, এটাই সেই জায়গা। কোনো জনগোষ্ঠীর কষ্টকেও এ আয়াতের বাস্তবায়ন বলা যায় না। মক্কার বিরুদ্ধেও এটি কোনো রায় নয়। আয়াত তো শহরটিকে তাঁরই জনপদ বলে যাচ্ছে।"
+          },
+          {
+            "en": "What is left for a reader is the measuring. Force, numbers, wealth, children, helpers, buildings, tools: the commentators' lists could be anyone's reasons for feeling safe. The verse does not blame a person for having them. It says that they did not help. And if, as as-Sa'di writes, the warned town was met with mercy and patience, then time is something to notice too. Someone who has been warned and not yet taken to account has been given room to turn back. What am I doing with that room, and what am I leaning on meanwhile?",
+            "bn": "পাঠকের জন্য রয়ে যায় মাপার কাজটা। দাপট, সংখ্যা, সম্পদ, সন্তান, সাহায্যকারী, দালানকোঠা, সরঞ্জাম: তাফসীরকারদের এ তালিকা যে কারও নিরাপদ বোধ করার কারণ হতে পারে। এসব থাকার জন্য আয়াত কাউকে দোষ দেয় না। শুধু বলে, এগুলো কাজে আসেনি। আর সা'দী যেমন লেখেন, সতর্ক করা জনপদটি যদি রহমত আর ধৈর্য পেয়ে থাকে, তবে সময়টাও খেয়াল করার জিনিস। যাকে সতর্ক করা হয়েছে, অথচ এখনো পাকড়াও করা হয়নি, সে ফিরে আসার সুযোগ পেয়েছে। সেই সুযোগ দিয়ে আমি কী করছি? আর ততদিন ভর দিয়ে আছি কিসের ওপর?"
+          }
+        ]
+      }
+    ]
+  },
   "47:14": {
     "sections": [
       {

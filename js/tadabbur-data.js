@@ -66127,6 +66127,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When an estate reaches you, ask whose shares are in it before you touch your own. If you were the one left out, the blame is not yours.",
     "lessonBn": "মিরাস হাতে এলে নিজের ভাগে হাত দেওয়ার আগে জেনে নিন, তাতে আর কার কার ভাগ আছে। আর বাদ পড়া মানুষটি যদি আপনি হন, দোষ আপনার নয়।"
+  },
+  "47:13": {
+    "reflectionEn": "These words are spoken to one man: your town, the one that drove you out. Even in the sentence about being driven from it, the town is still called his. Then the scale changes. The people who sent him away had the strength to do it, yet many towns had been stronger than theirs, and when Allah destroyed them no one came to help. The verse names none of those towns and points at no people of today. It leaves the measuring to me. What do I count when I want to feel safe: money, numbers, people who will stand by me? And on the days when I am the stronger one, do I remember that strength has never helped anyone against Allah?",
+    "reflectionBn": "কথাগুলো বলা হচ্ছে একজন মানুষকে: আপনার জনপদ, যা আপনাকে বের করে দিয়েছে। বের করে দেওয়ার কথা যে বাক্যে, সেখানেও জনপদটা তাঁরই রয়ে গেছে। এরপর মাপকাঠি বদলে যায়। যারা তাঁকে বের করে দিয়েছিল, সে শক্তি তাদের ছিল। কিন্তু তাদের চেয়েও শক্তিশালী কত জনপদ ছিল, আর আল্লাহ যখন তাদের ধ্বংস করলেন, কেউ সাহায্যে আসেনি। আয়াত সেসব জনপদের নাম বলে না, আজকের কোনো মানুষের দিকে আঙুলও তোলে না। মাপার কাজটা রেখে দেয় আমার হাতে। নিরাপদ বোধ করতে চাইলে আমি কী গুনি? টাকা, লোকবল, পাশে দাঁড়ানোর মানুষ? আর যেদিন আমিই বেশি শক্তিশালী, সেদিন কি মনে রাখি, আল্লাহর সামনে শক্তি কখনো কারও কাজে আসেনি?",
+    "pointsEn": [
+      "When I feel secure, what am I actually leaning on, and could any of it help me before Allah?",
+      "Have I ever pushed someone out, from a home, a job or a circle of friends, simply because I had the strength to do it?",
+      "When people in a place have hurt me, can I name the wrong without turning against everything and everyone there?",
+      "Which warning have I heard more than once and still treated as meant for somebody else?",
+      "If I have not been taken to task for something, do I read the delay as approval, or as time given to turn back?"
+    ],
+    "pointsBn": [
+      "নিজেকে যখন নিরাপদ মনে হয়, আসলে কিসের ওপর ভর দিয়ে আছি? আল্লাহর সামনে তার কোনটা আমার কাজে আসবে?",
+      "শুধু শক্তি ছিল বলে কি কখনো কাউকে ঘর, চাকরি বা বন্ধুদের আসর থেকে সরিয়ে দিয়েছি?",
+      "কোনো জায়গার কিছু মানুষ আমাকে কষ্ট দিলে, সেখানকার সবকিছু আর সবার ওপর মন বিষিয়ে না তুলে কি অন্যায়টাকে অন্যায় বলতে পারি?",
+      "কোন সতর্কবাণী একাধিকবার শুনেও ভেবেছি, কথাটা অন্য কারও জন্য?",
+      "কোনো কাজের জন্য এখনো পাকড়াও হইনি বলে কি ধরে নিই কাজটা ঠিক ছিল, নাকি একে ফিরে আসার সময় বলে বুঝি?"
+    ],
+    "lessonEn": "Do not measure your safety by strength or numbers, for they helped no one against Allah. If you have been given time, take it as mercy and turn back.",
+    "lessonBn": "শক্তি বা লোকবল দিয়ে নিজের নিরাপত্তা মাপবেন না, আল্লাহর সামনে এসব কারও কাজে আসেনি। সময় পেয়ে থাকলে তাকে রহমত জেনে ফিরে আসুন।"
   }
 };
 
