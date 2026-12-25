@@ -8583,6 +8583,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:115": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Flight, Then a Warning",
+          "bn": "পালিয়ে যাওয়া, তারপর সতর্কবাণী"
+        },
+        "p": [
+          {
+            "en": "Wa-man yushaqiqi r-rasula: and whoever parts ways with the Messenger after guidance has become clear to him, and follows a road other than the believers' road, We will turn him to what he turned to and make him enter Jahannam, and what an evil end that is. Twenty Arabic words carry two acts, one condition and two consequences. Just before, 4:114 promised a great reward to whoever urges charity, right or reconciliation for Allah's pleasure. Read side by side, that verse mends what lies between people, and this one tells of someone tearing himself away.",
+            "bn": "ওয়া মাই ইউশাকিকির রাসূল: আর যে রাসূলের পথ থেকে আলাদা হয়ে যায়, হেদায়েত তার কাছে স্পষ্ট হওয়ার পরও, আর মুমিনদের পথ ছেড়ে অন্য পথ ধরে, আমি তাকে সেদিকেই ফিরিয়ে দেব যেদিকে সে ফিরেছে, আর তাকে জাহান্নামে ঢোকাব। কত মন্দ সেই ঠিকানা! আরবিতে মাত্র বিশটি শব্দ। তার ভেতরে দুটি কাজ, একটি শর্ত আর দুটি পরিণতি। ঠিক আগে ৪:১১৪ মহা পুরস্কারের ওয়াদা দিয়েছে তাকে, যে আল্লাহর সন্তুষ্টি চেয়ে দান, ভালো কাজ বা মীমাংসার কথা বলে। পাশাপাশি পড়লে দেখা যায়, ওই আয়াত মানুষের মাঝখানের ভাঙন জোড়া লাগায়, আর এ আয়াত বলে এমন একজনের কথা যে নিজেকে ছিঁড়ে আলাদা করে নেয়।"
+          },
+          {
+            "en": "Several commentators tie the verse to the end of the theft story told in the articles from 4:105 to 4:112. At-Tabari says it came down about the betrayers of 4:105, when one of them, Tu'mah ibn al-Ubayriq, refused to repent and joined the idol-worshippers of Makkah; a narration covered at 4:110 calls the man Bashir. Al-Qurtubi also carries another occasion from ad-Dahhak: some men of Quraysh came to Madinah, accepted Islam, then left it and went back to Makkah. The tales of how the thief later died differ from one another, and they are left aside here.",
+            "bn": "৪:১০৫ থেকে ৪:১১২ পর্যন্ত প্রবন্ধগুলোতে যে চুরির ঘটনা বলা হয়েছে, কয়েকজন তাফসীরকার এ আয়াতকে তার শেষ অংশের সঙ্গে জোড়েন। তাবারী বলেন, আয়াতটি নেমেছে ৪:১০৫-এর সেই খিয়ানতকারীদের ব্যাপারে, যখন তাদের একজন, তু'মা ইবনুল উবাইরিক, তওবা করতে রাজি হলো না, গিয়ে মিশল মক্কার মূর্তিপূজকদের সঙ্গে। ৪:১১০-এর প্রবন্ধে আসা এক বর্ণনায় লোকটির নাম বাশীর। কুরতুবী দাহহাক থেকে আরেকটি উপলক্ষও আনেন: কুরাইশের কয়েকজন লোক মদীনায় এসে ইসলাম গ্রহণ করে, তারপর ইসলাম ছেড়ে মক্কায় ফিরে যায়। চোর লোকটি পরে কীভাবে মারা গেল, সে কাহিনি একেকজন একেকভাবে বলেছেন। সেগুলো এখানে বাদ রইল।"
+          },
+          {
+            "en": "Al-Qurtubi then settles how far the verse reaches. Even if it came down about the thief of the armour or someone else, he says, it is general, covering everyone who goes against the road of the Muslims. A general verse is addressed to every listener, and that is how this article reads it: as something each of us holds up to ourselves. What it offers no one is a view into another person's chest, where the clearness it speaks of either happened or did not.",
+            "bn": "আয়াতের পরিধি কতটা, কুরতুবী সেটা এরপর বলে দেন। বর্মচোরের ব্যাপারে নামুক বা অন্য কারও ব্যাপারে, আয়াতটি ব্যাপক, মুসলমানদের পথের বিপরীতে যে-ই চলে তাকেই তা ধরে। ব্যাপক আয়াত প্রত্যেক শ্রোতাকে ডাকে, আর এ প্রবন্ধও সেভাবেই পড়ছে: প্রত্যেকে আয়াতটি নিজের সামনে ধরবে। তবে অন্যের বুকের ভেতরটা দেখার সুযোগ এ আয়াত কাউকে দেয় না। হেদায়েত স্পষ্ট হওয়ার যে কথা এখানে আছে, তা সেখানেই ঘটেছে, কিংবা ঘটেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Standing on the Far Side",
+          "bn": "উল্টো পাশে গিয়ে দাঁড়ানো"
+        },
+        "p": [
+          {
+            "en": "The verb yushaqiq belongs with shiqaq, whose root sense of taking a separate side is explained in the articles on 2:135 to 2:138 and 4:35. Ibn Kathir draws the same picture here: such a person travels a road other than the Shari'ah the Messenger ﷺ brought, so that he ends up on one side and the Shari'ah on another. At-Tabari speaks of someone who separates from the Messenger ﷺ as an enemy to him and leaves him in hostility. Al-Qurtubi says it in one word: mushaqqah is enmity.",
+            "bn": "ইউশাকিক ক্রিয়াটি শিকাক শব্দেরই আত্মীয়। শিকাকের মূলে আছে আলাদা পাশে সরে যাওয়া, যার আলোচনা ২:১৩৫ থেকে ২:১৩৮ এবং ৪:৩৫-এর প্রবন্ধে আছে। ইবন কাসীর এখানেও সেই ছবিই আঁকেন: রাসূল ﷺ যে শরীয়ত এনেছেন, লোকটি চলে তার বাইরের পথে। ফলে সে থাকে এক পাশে, শরীয়ত থাকে আরেক পাশে। তাবারী বলেন এমন একজনের কথা যে শত্রু হয়ে রাসূল ﷺ থেকে আলাদা হয়, শত্রুতা নিয়েই তাঁকে ছেড়ে যায়। কুরতুবী এক শব্দে সারেন: মুশাক্কা মানে শত্রুতা।"
+          },
+          {
+            "en": "Others choose milder words. Al-Baghawi and al-Muyassar gloss it as going against him; as-Sa'di has opposing the Messenger ﷺ and stubbornly resisting him in what he brought. On any of these readings the verse is about taking up a position, not about a question asked, a doubt confessed or a weak day. Elsewhere 8:13 and 59:4 speak of those who opposed Allah and His Messenger, and 47:32 repeats almost this whole clause, after guidance had become clear to them.",
+            "bn": "অন্যরা একটু নরম শব্দ বেছে নেন। বাগাভী ও মুয়াসসারের ব্যাখ্যায় এর অর্থ তাঁর বিরোধিতা করা। সা'দী বলেন রাসূল ﷺ-এর বিরোধিতা, আর তিনি যা এনেছেন তার সামনে জেদ ধরে থাকা। যে ব্যাখ্যাই ধরা হোক, এখানে কথা হচ্ছে বিপক্ষে অবস্থান নেওয়া নিয়ে। প্রশ্ন করা, মনের সংশয় খুলে বলা বা কোনো একদিন দুর্বল হয়ে পড়া এক জিনিস নয়। ক্রিয়াটি অন্য জায়গাতেও আছে। ৮:১৩ ও ৫৯:৪ বলে তাদের কথা যারা আল্লাহ ও তাঁর রাসূলের বিরোধিতা করেছিল, আর ৪৭:৩২-এ এ বাক্যাংশ প্রায় হুবহু ফিরে আসে: তাদের কাছে হেদায়েত স্পষ্ট হওয়ার পরও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Once the Truth Was Plain",
+          "bn": "সত্য যখন আর ঝাপসা নেই"
+        },
+        "p": [
+          {
+            "en": "Min ba'di ma tabayyana lahu l-huda: after guidance has become clear to him. The whole warning hangs on this condition. At-Tabari spells out what became clear: that he is the Messenger of Allah, and that what he brought from Allah guides to the truth and to a straight path. Al-Qurtubi explains huda as right direction and clear explanation. Al-Baghawi names its content as the oneness of Allah and the limits He has set. As-Sa'di names the means: the evidences of the Qur'an and the proofs the Prophet ﷺ gave.",
+            "bn": "মিম বা'দি মা তাবাইয়ানা লাহুল হুদা: তার কাছে হেদায়েত স্পষ্ট হওয়ার পর। পুরো সতর্কবাণী দাঁড়িয়ে আছে এই শর্তের উপর। কী স্পষ্ট হয়েছে, তাবারী তা খুলে বলেন: তিনি যে আল্লাহর রাসূল, আর আল্লাহর কাছ থেকে তিনি যা এনেছেন তা যে সত্যের দিকে, সোজা পথের দিকে নিয়ে যায়। কুরতুবীর ব্যাখ্যায় হুদা মানে সঠিক দিশা ও স্পষ্ট বয়ান। বাগাভী বলেন এর বিষয়বস্তু কী: আল্লাহর একত্ব আর তাঁর বেঁধে দেওয়া সীমা। সা'দী বলেন কীসের মাধ্যমে তা স্পষ্ট হলো: কুরআনের দলিল আর নবী ﷺ-এর দেওয়া প্রমাণ।"
+          },
+          {
+            "en": "Ibn Kathir adds that it is done on purpose, 'an 'amd, after the truth has become plain and evident to him. As-Sa'di rests the justice of the outcome on the same point: he saw the truth, knew it and left it. The commentaries read here do not discuss, at this verse, a person to whom guidance has not yet become clear, and this article adds no ruling about them. For the listener the clause turns inward. In some matters I am no longer asking what Allah wants, only whether I will do it.",
+            "bn": "ইবন কাসীর যোগ করেন: কাজটা সে করে জেনেবুঝে, আন আমদ, সত্য তার সামনে একেবারে পরিষ্কার হয়ে যাওয়ার পর। পরিণতি যে ইনসাফ, সা'দী তাও দাঁড় করান এর উপরেই: সে সত্য দেখেছে, চিনেছে, তারপর ছেড়ে দিয়েছে। যার কাছে হেদায়েত এখনো স্পষ্ট হয়নি, তার কথা এখানে পড়া তাফসীরগুলো এ আয়াতে তোলেনি। এ প্রবন্ধও তার ব্যাপারে নিজে থেকে কোনো রায় দিচ্ছে না। শ্রোতার জন্য কথাটা ভেতরের দিকে ঘোরে। কিছু বিষয়ে আল্লাহ কী চান তা আমি আর জানতে চাইছি না। প্রশ্ন শুধু এটুকু, আমি তা করব কি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Road Is the Believers'",
+          "bn": "মুমিনদের পথ কোনটি"
+        },
+        "p": [
+          {
+            "en": "Wa-yattabi' ghayra sabili l-mu'minin: and follows other than the way of the believers. At-Tabari describes it as a road other than the road of the people who affirm the truth, and a course other than theirs; and that, he says, is disbelief in Allah, since disbelief in Allah and His Messenger is not the way of the believers. As-Sa'di explains the road itself: it is the path believers take in their beliefs and in their deeds. Al-Muyassar calls it the believers' path and the truth they are upon.",
+            "bn": "ওয়া ইয়াত্তাবি' গাইরা সাবীলিল মু'মিনীন: আর মুমিনদের পথ ছেড়ে অন্য পথ ধরে। তাবারীর বর্ণনায়, যারা সত্যকে সত্য বলে মেনেছে এ হলো তাদের পথের বাইরের পথ, তাদের চলার ধরনের বাইরের ধরন। তিনি বলেন, এটাই আল্লাহকে অস্বীকার করা, কারণ আল্লাহ ও তাঁর রাসূলকে অস্বীকার করা মুমিনদের পথ নয়। সা'দী পথটারই পরিচয় দেন: আকীদায় আর আমলে মুমিনেরা যে রাস্তায় চলে। মুয়াসসারের ভাষায়, মুমিনদের পথ আর যে হকের উপর তারা আছে।"
+          },
+          {
+            "en": "Ibn Kathir says this description is bound to the first, then opens it in two directions. The opposition may be to a text of the Lawgiver, or to what the community of Muhammad ﷺ has agreed upon, where their agreement is known for certain. So the phrase has been heard as disbelief itself, as leaving a text or an agreement known for certain, and as leaving a whole way of believing and acting. No choice is made here. None of these commentators describes that road by a family, a region or the name of a group.",
+            "bn": "ইবন কাসীর বলেন, এই দ্বিতীয় বর্ণনা প্রথমটির সঙ্গেই লেগে থাকে, আলাদা হয় না। তারপর তিনি একে দুই দিকে খোলেন। বিরোধিতা হতে পারে শরীয়তদাতার কোনো সরাসরি বক্তব্যের। আবার হতে পারে এমন বিষয়ের, যাতে মুহাম্মাদ ﷺ-এর উম্মত একমত হয়েছে, আর সেই ঐকমত্য নিশ্চিতভাবে জানা। তাহলে একই কথা কেউ বুঝেছেন খোদ কুফর হিসেবে, কেউ সরাসরি বক্তব্য বা নিশ্চিত ঐকমত্য ছেড়ে দেওয়া হিসেবে, কেউ বিশ্বাস ও আমলের গোটা পথ ছেড়ে দেওয়া হিসেবে। ব্যাখ্যাগুলো এখানে পাশাপাশি রইল, কোনোটি বেছে নেওয়া হলো না। তবে কোনো বংশ, কোনো এলাকা বা কোনো দলের নাম দিয়ে সেই পথের পরিচয় তাঁদের কেউ দেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Days With the Qur'an",
+          "bn": "এক দলিলের খোঁজে তিন দিন"
+        },
+        "p": [
+          {
+            "en": "This verse also became famous in a question of method: is the settled agreement of the community, ijma', a proof in religion? Ibn Kathir says that ash-Shafi'i, after deliberation and long thought, relied on this noble verse in arguing that it is a proof which may not be opposed. Ma'arif al-Qur'an tells it as a story: asked for evidence from the Qur'an, he gave three full days to reciting it, three completions in each day and night, and came back with this verse, which the scholars he put it to accepted as sufficient.",
+            "bn": "দলিল কীভাবে দাঁড় করাতে হয়, সেই আলোচনাতেও এ আয়াত বিখ্যাত। উম্মতের স্থির ঐকমত্য, অর্থাৎ ইজমা, কি দ্বীনের দলিল? ইবন কাসীর বলেন, শাফিঈ অনেক ভেবেচিন্তে, দীর্ঘ চিন্তার পর এ আয়াতের উপরই ভর করেছিলেন এ কথা বলতে যে ইজমা এমন দলিল যার বিরোধিতা চলে না। মাআরিফুল কুরআন এটা গল্পের মতো করে বলে: তাঁর কাছে কুরআন থেকে প্রমাণ চাওয়া হলো। তিনি পুরো তিন দিন তিলাওয়াতে কাটালেন, প্রতি দিনে-রাতে তিনটি করে খতম দিয়ে। তারপর ফিরলেন এই আয়াত নিয়ে। যে আলেমদের সামনে তা পেশ করলেন, তাঁরা মেনে নিলেন যে এটুকুই যথেষ্ট।"
+          },
+          {
+            "en": "Al-Qurtubi reports the same use from the scholars: the verse holds evidence that holding to ijma' is sound. Ma'arif concludes that following such agreement is as obligatory as following the Qur'an and Sunnah. Ibn Kathir calls the inference among the best and strongest, and in the same breath records that some found it difficult and thought it unlikely that the verse proves this. The dispute is over what one clause can carry as evidence, and it is not settled here.",
+            "bn": "কুরতুবীও আলেমদের কাছ থেকে একই ব্যবহার উল্লেখ করেন: ইজমাকে দলিল মানা যে সঠিক, এ আয়াতে তার প্রমাণ আছে। মাআরিফুল কুরআনের সিদ্ধান্ত, এমন ঐকমত্য মানা কুরআন-সুন্নাহ মানার মতোই আবশ্যক। ইবন কাসীর এই দলিল বের করাকে সবচেয়ে সুন্দর ও শক্তিশালী উদ্ভাবনগুলোর একটি বলেন। আবার সঙ্গে সঙ্গেই জানান, কারও কারও কাছে এটা জটিল ঠেকেছে, আয়াত থেকে এ কথা প্রমাণ হওয়া তাঁদের কাছে দূরের মনে হয়েছে। মতভেদ তাহলে এটুকু নিয়ে: একটি বাক্যাংশ দলিল হিসেবে কতটা ভার বইতে পারে। এখানে তার মীমাংসা করা হলো না।"
+          },
+          {
+            "en": "On hadith, Ibn Kathir points to narrations behind the community's agreement but quotes none of them here. Ma'arif cites one about holding to the community without naming a source; at-Tirmidhi records two on that theme, calling one hasan gharib (2166) and the other gharib (2167), so they are only mentioned. Apart from the occasion narration covered at 4:110, the commentaries read here attach no sourced hadith to this verse, and none is quoted.",
+            "bn": "এবার হাদীসের কথা। উম্মতের ঐকমত্যের পক্ষে বর্ণনা থাকার কথা ইবন কাসীর বলেন, তবে এখানে তিনি একটিও উদ্ধৃত করেননি। মাআরিফুল কুরআন জামাআতের সঙ্গে থাকা নিয়ে একটি বর্ণনা আনে, কিন্তু উৎসের নাম দেয় না। এ বিষয়ে তিরমিযী দুটি বর্ণনা এনেছেন। একটিকে (২১৬৬) তিনি বলেছেন হাসান গরীব, অন্যটিকে (২১৬৭) গরীব। তাই এখানে শুধু উল্লেখটুকু রইল। ৪:১১০-এর প্রবন্ধে আলোচিত নাযিলের উপলক্ষের বর্ণনাটি বাদ দিলে, এখানে পড়া তাফসীরগুলো উৎসসহ কোনো হাদীস এ আয়াতের সঙ্গে জোড়েনি। তাই কোনো হাদীস উদ্ধৃতও করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Handed What He Chose",
+          "bn": "যা বেছেছে, তা-ই হাতে পেল"
+        },
+        "p": [
+          {
+            "en": "Nuwallihi ma tawalla: We will turn him to what he turned to. The answer is built out of the deed. At-Tabari hears it in terms of help: Allah leaves him, for a helper, the idols whose help he sought, and they avail him nothing and keep none of Allah's punishment from him. He supports this from Mujahid, who said: of the false gods. Al-Qurtubi gives Mujahid's sense as We leave him with what he worships, and from Muqatil, We hand him over to idols that neither benefit nor harm.",
+            "bn": "নুওয়াল্লিহি মা তাওয়াল্লা: সে যেদিকে ফিরেছে, আমি তাকে সেদিকেই ফিরিয়ে দেব। কাজটা যেমন, জবাবও গড়া হয়েছে তেমন করে। তাবারী এখানে সাহায্যের কথা শোনেন: যে মূর্তির কাছে সে সাহায্য চেয়েছিল, আল্লাহ তাকেই তার সাহায্যকারী বানিয়ে ছেড়ে দেন। সেগুলো তার কোনো কাজে আসে না, আল্লাহর আযাবের কিছুই ঠেকাতে পারে না। এর পক্ষে তিনি মুজাহিদের কথা আনেন: বাতিল উপাস্যদের থেকে। কুরতুবী মুজাহিদের কথার অর্থ দেন এভাবে: সে যার ইবাদত করে, তার সঙ্গেই তাকে ছেড়ে দিই। আর মুকাতিল থেকে আনেন: তাকে এমন মূর্তির হাতে সঁপে দিই, যা উপকারও করে না, ক্ষতিও করে না।"
+          },
+          {
+            "en": "Al-Baghawi places it later: in the Hereafter We entrust him to what he turned to in this world. Al-Muyassar and as-Sa'di place it in the choice itself: We leave him with what he picked for himself and do not grant him success toward good. Al-Qurtubi notes that 'Asim, Hamzah and Abu 'Amr read nuwallih and nuslih with a still final ha and the rest with a kasra, both being dialect forms. Whether the helper is an idol or his own preference, the penalty begins as a wish granted.",
+            "bn": "বাগাভী একে নিয়ে যান পরকালে: দুনিয়ায় সে যেদিকে ফিরেছিল, আখিরাতে আমি তাকে তার হাতেই সঁপে দেব। মুয়াসসার ও সা'দী একে রাখেন বাছাইয়ের ভেতরেই: সে নিজের জন্য যা বেছেছে তা নিয়েই তাকে থাকতে দিই, ভালোর তাওফীক দিই না। কুরতুবী জানান, আসিম, হামযা ও আবু আমর নুওয়াল্লিহ ও নুসলিহ পড়েন শেষের হা-তে সাকিন দিয়ে, বাকিরা কাসরা দিয়ে। দুটোই আরবদের মুখে চলা রূপ। সেই সাহায্যকারী মূর্তি হোক বা নিজের পছন্দ, শাস্তিটা শুরু হয় ইচ্ছা পূরণ হওয়ার চেহারা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Wrong Looks Lovely",
+          "bn": "ভুল যখন সুন্দর লাগে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir follows the clause into the heart. Whoever takes this road is repaid by Allah making it seem good in his breast and adorning it for him, a drawing on by degrees, istidraj. He sets three verses beside it: 68:44, We will lead them on from where they do not know; 61:5, when they swerved, Allah made their hearts swerve; and 6:110, We leave them wandering blindly in their transgression. The article on 43:36 takes up that order. As-Sa'di describes the result: left bewildered in his straying, he adds straying to straying.",
+            "bn": "ইবন কাসীর বাক্যটির পেছন পেছন অন্তরের ভেতরে ঢোকেন। এ পথে যে চলে তার প্রতিফল হলো, আল্লাহ তার বুকের ভেতর পথটাকে সুন্দর করে তোলেন, তার চোখে সাজিয়ে দেন। এ হলো ধাপে ধাপে টেনে নেওয়া, ইসতিদরাজ। তিনি পাশে রাখেন তিনটি আয়াত। ৬৮:৪৪: আমি তাদের এমনভাবে টেনে নেব যে তারা জানতেও পারবে না। ৬১:৫: তারা যখন বাঁকা হলো, আল্লাহ তাদের অন্তর বাঁকা করে দিলেন। আর ৬:১১০: আমি তাদের অবাধ্যতার ভেতর দিশেহারা ঘুরতে ছেড়ে দিই। আগে নিজে ঘোরা, পরে ঘুরিয়ে দেওয়া, এই ক্রমের আলোচনা ৪৩:৩৬-এর প্রবন্ধে আছে। ফলটা কী দাঁড়ায়, সা'দী তা বলেন: নিজের গোমরাহীতে সে দিশেহারা পড়ে থাকে, গোমরাহীর উপর গোমরাহী বাড়তে থাকে।"
+          },
+          {
+            "en": "Then the end: wa-nuslihi jahannama wa-sa'at masira. At-Tabari glosses it as burning in Jahannam, an evil place for whoever arrives at it. Ibn Kathir explains the link: one who has left guidance has no road on the Day of Resurrection except to the Fire, citing 37:22, 37:23 and 18:53. As-Sa'di adds a measure. The threat has ranks that only Allah can count, according to how small or great the sin is; some of it means abiding in the Fire and some is less, and perhaps the next verse, 4:116, details what is left open here.",
+            "bn": "তারপর শেষ ঠিকানা: ওয়া নুসলিহি জাহান্নামা ওয়া সাআত মাসীরা। তাবারীর ব্যাখ্যায়, তাকে জাহান্নামে পোড়ানো হবে, আর যে সেখানে গিয়ে পৌঁছায় তার জন্য তা বড় মন্দ জায়গা। ইবন কাসীর যোগসূত্রটা দেখান: হেদায়েত ছেড়ে যে বেরিয়ে গেছে, কিয়ামতের দিন আগুন ছাড়া তার আর কোনো পথ থাকে না। তিনি ৩৭:২২, ৩৭:২৩ ও ১৮:৫৩ উল্লেখ করেন। সা'দী এখানে একটা মাপ যোগ করেন। গুনাহ ছোট না বড়, সেই হিসাবে এ হুমকির এত স্তর যে আল্লাহ ছাড়া কেউ তা গুনতে পারে না। কোনোটায় আগুনে চিরকাল থাকা, কোনোটা তার চেয়ে কম। এখানে যা খোলা রাখা হয়েছে, হয়তো পরের আয়াত ৪:১১৬ তারই বিস্তারিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Slip That Is Caught",
+          "bn": "যে হোঁচট তিনি সামলে নেন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di also reads the verse from its other side. What it implies, he says, is that someone who does not break with the Messenger ﷺ and follows the believers' way, whose aim is Allah's face, following His Messenger and keeping to the community of the Muslims, may still commit sins or be drawn toward them, as souls and natures are. Allah does not hand such a person over to himself and his shaytan. He reaches him with His gentleness and guards him from evil.",
+            "bn": "সা'দী আয়াতটিকে উল্টো দিক থেকেও পড়েন। তিনি বলেন, এর ভেতরের ইঙ্গিত হলো: কেউ রাসূল ﷺ-এর বিপক্ষে দাঁড়ায় না, মুমিনদের পথেই চলে, তার উদ্দেশ্য আল্লাহর সন্তুষ্টি, তাঁর রাসূলের অনুসরণ আর মুসলমানদের জামাআতের সঙ্গে থাকা। তারপরও তার গুনাহ হয়ে যেতে পারে, কিংবা মন সেদিকে টানতে পারে, মানুষের নফস ও স্বভাব যেমন। এমন মানুষকে আল্লাহ তার নিজের হাতে আর তার শয়তানের হাতে ছেড়ে দেন না। নিজের কোমল অনুগ্রহ দিয়ে তাকে ধরে ফেলেন, মন্দ থেকে বাঁচিয়ে রাখেন।"
+          },
+          {
+            "en": "His evidence is what 12:24 says of Yusuf (AS): so it was, that We might turn evil and indecency away from him; he was of Our chosen servants. Because of his sincerity, as-Sa'di explains, Allah turned evil away from him, and the same holds for every sincere person, since the reason is given in general terms. That verse speaks of a prophet being protected, and nothing here lays a fault on him. What as-Sa'di takes from it is hope: the one who sets out for Allah is not left alone on the road.",
+            "bn": "তাঁর দলিল ইউসুফ (আঃ)-কে নিয়ে ১২:২৪-এর কথা: এভাবেই হলো, যাতে আমি তার থেকে মন্দ ও অশ্লীলতা সরিয়ে দিই, তিনি ছিলেন আমার বাছাই করা বান্দাদের একজন। সা'দী বুঝিয়ে বলেন, তাঁর ইখলাসের কারণেই আল্লাহ তাঁর থেকে মন্দ সরিয়ে দিয়েছেন। প্রত্যেক মুখলিস মানুষের বেলাতেও তা-ই, কারণ আয়াতে কারণটা বলা হয়েছে ব্যাপক ভাষায়। ওই আয়াত একজন নবীকে হেফাজত করার কথা বলে, আর এখানে তাঁর উপর কোনো দোষ চাপানো হচ্ছে না। সা'দী সেখান থেকে যা নেন, তা আশা: যে আল্লাহর দিকে রওনা হয়েছে, পথে তাকে একা ছেড়ে দেওয়া হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hold It Up to Yourself",
+          "bn": "আয়াতটি নিজের সামনে ধরুন"
+        },
+        "p": [
+          {
+            "en": "This has to be said plainly. The verse describes what its words describe: someone who knows the guidance and sets himself against the Messenger ﷺ. It licenses nothing against any living person or community. It gives nobody the right to declare a Muslim, a family or a group outside the believers' way, to announce what has become clear in another heart, or to harm anyone. The man in the story carries his own deed, as 4:111 says, and neither his clan nor his city carries it. We will turn him, We will make him enter: the judging here is Allah's.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতের শব্দ যার বর্ণনা দেয়, আয়াত তার কথাই বলে: যে হেদায়েত চিনেও রাসূল ﷺ-এর বিপক্ষে দাঁড়ায়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কোনো মুসলিমকে, কোনো পরিবার বা দলকে মুমিনদের পথের বাইরে বলে ঘোষণা করার অধিকার কাউকে দেয় না। অন্যের অন্তরে কী স্পষ্ট হয়েছে তা বলে দেওয়ার অধিকারও না, কারও ক্ষতি করার অধিকারও না। কাহিনির লোকটি নিজের কাজের ভার নিজেই বয়, ৪:১১১ যেমন বলেছে। তার গোত্র বা তার শহর সেই ভার বয় না। আমি ফিরিয়ে দেব, আমি ঢোকাব: এখানে বিচার আল্লাহর।"
+          },
+          {
+            "en": "What is left for me is small and near. Take one thing that has already become clear: a prayer I keep pushing to the edge of its time, money I know is not mine, an apology I owe. Do that before asking for more light. When something wrong starts to feel comfortable, let the comfort itself be the alarm. And ask Allah, in whatever words come, not to hand me over to my own choosing, and to keep my face toward Him even on the days my feet are slow.",
+            "bn": "আমার জন্য যা রইল তা ছোট, আর হাতের কাছেই। এমন একটা বিষয় ধরি যা আগেই স্পষ্ট হয়ে আছে: যে নামায ঠেলতে ঠেলতে ওয়াক্তের শেষে নিয়ে যাই, যে টাকা আমার নয় বলে জানি, যার কাছে মাফ চাওয়া বাকি। আরও আলো চাওয়ার আগে ওটুকু করে ফেলি। কোনো অন্যায় যখন আরামের মনে হতে থাকে, সেই আরামটাকেই বিপদের ঘণ্টা ধরি। আর আল্লাহর কাছে চাই, যে ভাষা মুখে আসে সেই ভাষাতেই: তিনি যেন আমাকে আমার নিজের পছন্দের হাতে ছেড়ে না দেন, আর পা যেদিন ধীর হয়ে আসে সেদিনও মুখটা যেন তাঁর দিকেই রাখেন।"
+          }
+        ]
+      }
+    ]
+  },
   "4:116": {
     "sections": [
       {

@@ -60053,6 +60053,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Return every trust whole and on time to the one it belongs to, and when you decide between people, be just to all of them, for Allah hears and sees.",
     "lessonBn": "প্রতিটি আমানত পুরোপুরি আর সময়মতো তার হকদারের কাছে ফিরিয়ে দিন, আর মানুষের মাঝে ফয়সালা করলে সবার সঙ্গেই ইনসাফ করুন, কারণ আল্লাহ শোনেন, আল্লাহ দেখেন।"
+  },
+  "4:115": {
+    "reflectionEn": "There is a kind of loss that looks like getting my way. Someone sees the right road clearly, turns off it on purpose, and Allah lets him have what he chose. No door slams. The wrong road even begins to feel pleasant. That is what should frighten me: not the sting after a sin, but the day it stops stinging. This verse is not a list for sorting other people; I cannot see what has become clear in anyone's heart. I can see my own. There are things I no longer need explained, only obeyed. And there is hope folded into the warning: whoever keeps facing Allah and stumbles is not the one who is left to himself. So which way am I facing today?",
+    "reflectionBn": "এক ধরনের ক্ষতি আছে, দেখতে যা ইচ্ছাপূরণের মতো। কেউ সঠিক পথ পরিষ্কার চিনল, তারপর জেনেবুঝেই সে পথ ছাড়ল, আর আল্লাহ তাকে তার পছন্দের জিনিসই দিয়ে দিলেন। কোনো দরজা সশব্দে বন্ধ হলো না। ভুল পথটা বরং ভালোই লাগতে শুরু করল। ভয় পাওয়ার জায়গা এটাই। গুনাহের পরে মনের জ্বালা নয়, যেদিন সেই জ্বালা থেমে যায় সেই দিনটা। এ আয়াত অন্য মানুষকে বাছাই করার তালিকা নয়। কার অন্তরে কী স্পষ্ট হয়েছে, আমি তা দেখতে পাই না। নিজেরটা দেখতে পাই। কিছু বিষয় আছে যা আমাকে আর বোঝানোর দরকার নেই, শুধু মানা বাকি। আর এই সতর্কবাণীর ভাঁজে আশাও আছে: যে আল্লাহর দিকে মুখ রেখে চলে আর হোঁচট খায়, তাকে তার নিজের হাতে ছেড়ে দেওয়া হয় না। আজ তাহলে আমার মুখ কোন দিকে?",
+    "pointsEn": [
+      "What has already become clear to me that I am still treating as an open question?",
+      "Is there a wrong that used to trouble me and no longer does, and when did it go quiet?",
+      "If Allah gave me exactly what I am chasing this month, would I be safe with it?",
+      "When I read a warning like this, whose face comes to mind first, someone else's or my own?",
+      "After my last slip, did I turn back to Allah, or did I decide the road was closed to me?"
+    ],
+    "pointsBn": [
+      "কোন বিষয়টা আমার কাছে অনেক আগেই স্পষ্ট হয়ে গেছে, অথচ আমি এখনো ভান করছি যে ভেবে দেখা বাকি?",
+      "এমন কোনো অন্যায় কি আছে যা আগে আমাকে কষ্ট দিত, এখন আর দেয় না? কবে থেকে মন চুপ হয়ে গেল?",
+      "এ মাসে আমি যার পেছনে ছুটছি, আল্লাহ যদি ঠিক সেটাই আমাকে দিয়ে দেন, আমি কি তা নিয়ে নিরাপদ থাকব?",
+      "এমন সতর্কবাণী পড়লে আমার মনে প্রথমে কার মুখ ভেসে ওঠে, অন্য কারও, নাকি আমার নিজের?",
+      "শেষবার হোঁচট খাওয়ার পর আমি কি আল্লাহর দিকে ফিরেছি, নাকি ধরে নিয়েছি যে পথটা আমার জন্য বন্ধ?"
+    ],
+    "lessonEn": "Act on what is already clear to you, and keep your face toward Allah: the danger is not stumbling on His road but being left with a road you chose against it.",
+    "lessonBn": "যা আপনার কাছে স্পষ্ট হয়ে গেছে, তা মেনে চলুন, আর মুখ রাখুন আল্লাহর দিকে। তাঁর পথে হোঁচট খাওয়া আসল বিপদ নয়, আসল বিপদ তাঁর পথের বিপরীতে নিজের বাছা পথে ছাড়া পেয়ে যাওয়া।"
   }
 };
 
