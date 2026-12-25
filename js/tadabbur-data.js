@@ -60493,6 +60493,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The door back is open while you live, even after the worst pretence: repent, mend, hold fast to Allah, and do it for Him alone. Never call it closed on anyone.",
     "lessonBn": "যতদিন বেঁচে আছেন, ফেরার দরজা খোলা, সবচেয়ে খারাপ ভানের পরেও। তওবা করুন, শুধরে নিন, আল্লাহকে আঁকড়ে ধরুন, আর সবটা করুন কেবল তাঁর জন্য। কারও বেলায় সে দরজা বন্ধ বলবেন না।"
+  },
+  "4:136": {
+    "reflectionEn": "You who have believed, believe. The call uses the same word twice, once for what I have already done and once for what is still to be done. It doesn't send me back to the start. It asks me to look at the faith I am carrying: what in it has bent and needs straightening, what is missing and can still be learned, and whether I mean to hold it until I die. Then the verse names what faith holds: Allah, His angels, His Books, His messengers, the Last Day. They come together, and I can't keep the ones I like and leave the rest. So today I say yes again, a little more awake than I was the last time I said it.",
+    "reflectionBn": "হে যারা ঈমান এনেছ, ঈমান আনো। একই শব্দ দুবার, একবার যা করে ফেলেছি তার জন্য, আরেকবার যা এখনো বাকি তার জন্য। আমাকে আবার শুরুতে ফেরত পাঠানো হচ্ছে না। বলা হচ্ছে, যে ঈমান বয়ে চলেছি তার দিকে একবার তাকাতে। এর কোথায় বেঁকে গেছে, সোজা করা দরকার? কী নেই, যা এখনো শেখা যায়? মৃত্যু পর্যন্ত একে ধরে রাখার ইচ্ছা কি আমার আছে? তারপর আয়াত একে একে নাম নেয়: আল্লাহ, তাঁর ফেরেশতারা, তাঁর কিতাবসমূহ, তাঁর রসূলগণ, শেষ দিন। সব আসে একসঙ্গে। পছন্দেরগুলো রেখে বাকিগুলো ছেড়ে দেওয়ার উপায় নেই। তাই আজ আবার হ্যাঁ বলছি, গতবারের চেয়ে একটু বেশি সজাগ হয়ে।",
+    "pointsEn": [
+      "What in my faith needs putting right this week: a deed done to be seen, a half-truth, a repentance I keep putting off?",
+      "Which part of the Qur'an do I recite often and still not understand, and when will I learn it?",
+      "Of all that the verse names, Allah, His angels, His Books, His messengers and the Last Day, which do I affirm but hardly ever think about?",
+      "Is there something Allah has told me that I quietly set aside because the rest is easier to accept?",
+      "When did I last say yes to Allah with my full attention, and not out of habit?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে আমার ঈমানের কোন জায়গাটা ঠিক করা দরকার: লোক দেখানো কোনো আমল, আধা-সত্য কোনো কথা, নাকি বারবার পিছিয়ে দেওয়া কোনো তওবা?",
+      "কুরআনের কোন অংশ প্রায়ই পড়ি অথচ এখনো বুঝি না? সেটা শিখব কবে?",
+      "আল্লাহ, তাঁর ফেরেশতারা, তাঁর কিতাবসমূহ, তাঁর রসূলগণ আর শেষ দিন: এর মধ্যে কোনটার কথা মানি ঠিকই, কিন্তু প্রায় কখনো ভাবি না?",
+      "আল্লাহর এমন কোনো কথা কি আছে, যা আমি চুপচাপ সরিয়ে রাখি, কারণ বাকিগুলো মেনে নেওয়া সহজ?",
+      "শেষ কবে অভ্যাসে নয়, পুরো মন দিয়ে আল্লাহকে হ্যাঁ বলেছি?"
+    ],
+    "lessonEn": "Faith does not end with the first yes: mend what is weak in it, learn what is missing, and hold on to all of it until you die.",
+    "lessonBn": "প্রথমবার হ্যাঁ বলাতেই ঈমানের কাজ শেষ হয় না: যা দুর্বল তা ঠিক করুন, যা নেই তা শিখুন, আর মৃত্যু পর্যন্ত পুরোটাই ধরে রাখুন।"
   }
 };
 

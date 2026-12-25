@@ -11487,6 +11487,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:136": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Same Verb Twice Over",
+          "bn": "একই ক্রিয়া পাশাপাশি দুবার"
+        },
+        "p": [
+          {
+            "en": "Ya ayyuha lladhina amanu, aminu: O you who have believed, believe. The same verb stands twice, first as something done and then as something to do, and nowhere else in the Qur'an do the two stand side by side like this. The verse before it, 4:135, opened with the same call and asked for justice, even against oneself. This one asks for faith. Ma'arif al-Qur'an marks the turn: so far the surah has dealt mostly with particular rulings, and from here faith and disbelief are spoken of in some detail almost to its end.",
+            "bn": "ইয়া আইয়ুহাল্লাযীনা আমানূ, আমিনূ: হে যারা ঈমান এনেছ, ঈমান আনো। একই ক্রিয়া দুবার। প্রথমবার যা হয়ে গেছে তার কথা, দ্বিতীয়বার যা করতে হবে তার হুকুম। কুরআনের আর কোথাও এ দুটি এভাবে পাশাপাশি আসেনি। আগের আয়াত ৪:১৩৫-ও শুরু হয়েছিল এই একই ডাকে। সেখানে চাওয়া হয়েছিল ইনসাফ, নিজের বিরুদ্ধে গেলেও। এখানে চাওয়া হচ্ছে ঈমান। মাআরিফুল কুরআন মোড়টা ধরিয়ে দেয়: এতক্ষণ সূরায় বেশি ছিল শাখাগত বিধান, আর এখান থেকে প্রায় শেষ পর্যন্ত ঈমান ও কুফরের আলোচনা চলে কিছুটা বিস্তারিতভাবে।"
+          },
+          {
+            "en": "The command names four things to believe in: Allah, His Messenger, the Book He sent down upon His Messenger, and the Book He sent down before. The warning after it names five: Allah, His angels, His Books, His messengers and the Last Day. But why would people who already believe need to be told to believe? The reader meets the same question at 57:28, and that article gives the answers offered there. Here as-Sa'di starts further back, with how commands work at all.",
+            "bn": "হুকুমে ঈমান আনতে বলা হয়েছে চারটি বিষয়ে: আল্লাহ, তাঁর রসূল, রসূলের উপর নাযিল করা কিতাব, আর আগে নাযিল করা কিতাব। এরপরের সতর্কবাণীতে আছে পাঁচটি: আল্লাহ, তাঁর ফেরেশতারা, তাঁর কিতাবসমূহ, তাঁর রসূলগণ আর শেষ দিন। কিন্তু যে আগে থেকেই ঈমান এনেছে, তাকে আবার ঈমান আনতে বলা কেন? ৫৭:২৮ আয়াতেও পাঠক একই প্রশ্নের মুখে পড়েন। সেখানকার জবাবগুলো ওই আয়াতের লেখায় আছে। এখানে সা'দী শুরু করেন আরও গোড়া থেকে: আদেশ জিনিসটা কীভাবে কাজ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Commanded From Outside or Within",
+          "bn": "বাইরের লোককে আদেশ, ভেতরের লোককে আদেশ"
+        },
+        "p": [
+          {
+            "en": "A command, as-Sa'di writes, may be addressed to someone who has not entered a thing at all and has no part of it. Then it is an order to enter. His example is 4:47, where those who were given the Scripture are told to believe in what Allah has sent down, confirming what is with them. Or it may be addressed to someone already inside. Then the order is to put right what he has of the thing and to gain what he does not yet have. The command to the believers in this verse, he says, is of the second kind.",
+            "bn": "সা'দী বলেন, আদেশ দুই রকম মানুষের কাছে আসতে পারে। একজন জিনিসটার ভেতরে এখনো ঢোকেইনি, তার কোনো অংশই তার মধ্যে নেই। তার বেলায় আদেশের মানে, ভেতরে এসো। উদাহরণ হিসেবে তিনি আনেন ৪:৪৭, যেখানে কিতাবপ্রাপ্তদের বলা হয়েছে আল্লাহ যা নাযিল করেছেন তার উপর ঈমান আনতে, যা তাদের কাছে থাকা কিতাবকে সত্যায়ন করে। আরেকজন আগে থেকেই ভেতরে আছে। তার বেলায় আদেশের কাজ অন্য: তার যেটুকু আছে তা ঠিক করা, আর যা নেই তা অর্জন করা। তিনি বলেন, এ আয়াতে মুমিনদের দেওয়া আদেশটি এই দ্বিতীয় রকমের।"
+          },
+          {
+            "en": "He then unpacks it. Putting right means the things that make faith sound: sincerity and truthfulness, keeping away from what corrupts it, and repenting of everything that lessens it. Gaining means the knowledge and the deeds of faith that a believer does not yet have. After both comes staying: to continue on this and stand firm on it until death, for which he quotes 3:102, do not die except as Muslims. So one short word, aminu, opens into three pieces of work.",
+            "bn": "তারপর তিনি কথাটা খুলে বলেন। ঠিক করা মানে যা ঈমানকে শুদ্ধ করে: ইখলাস ও সত্যনিষ্ঠা, ঈমান নষ্ট করে এমন সবকিছু থেকে দূরে থাকা, আর যা কিছু ঈমান কমিয়ে দেয় তার সবটা থেকে তওবা। অর্জন করা মানে ঈমানের যে ইলম ও আমল মুমিনের এখনো হয়নি, তা আনা। তারপর আসে টিকে থাকা: মৃত্যু পর্যন্ত এর উপর চলা আর অবিচল থাকা। এ কথায় তিনি ৩:১০২ আয়াত আনেন, মুসলিম না হয়ে মৃত্যুবরণ কোরো না। তাহলে আমিনূ, এই একটি ছোট শব্দের ভেতরে তিনটি কাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Completing What Is Complete",
+          "bn": "পূর্ণকে আরও পূর্ণ করা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir meets the objection head on. Is this asking people to obtain what they already hold? No, he says: it belongs to completing what is complete, confirming it, making it firm and continuing upon it. Allah is telling His believing servants to enter into all the laws of faith, its branches, its pillars and its supports. It is, he adds, like the believer's words in every prayer, guide us to the straight path, by which he means: give us sight in it, increase us in guidance, and keep us firm on it.",
+            "bn": "ইবন কাসীর আপত্তিটার মুখোমুখি দাঁড়ান। যা হাতে আছে, সেটাই কি আবার হাসিল করতে বলা হচ্ছে? তিনি বলেন, না। এ হলো পূর্ণকে আরও পূর্ণ করা, তাকে পাকা করা, মজবুত করা আর তার উপর চলতে থাকার কথা। আল্লাহ তাঁর মুমিন বান্দাদের বলছেন ঈমানের সব বিধান, শাখা, রুকন ও খুঁটির ভেতরে প্রবেশ করতে। তিনি বলেন, ব্যাপারটা ঠিক তেমন, যেমন মুমিন প্রতি নামাযে বলে, আমাদের সরল পথ দেখাও। তার মানে: এ পথে আমাদের চোখ খুলে দাও, হিদায়াত বাড়িয়ে দাও, আর এর উপর অটল রাখো।"
+          },
+          {
+            "en": "Others say it more briefly. Al-Qurtubi puts this reading first: the verse came down about all the believers, and its sense is, you who have affirmed, keep to your affirmation and stand firm on it. The Muyassar words it as a call to continue in the firm affirmation and the obedience they already have. Al-Baghawi gives the same from Abu l-'Aliya and a group with him, and compares it to telling a man on his feet, stand until I come back to you. The article on 1:6 takes up that comparison, and why the guided still ask for guidance.",
+            "bn": "অন্যরা কথাটা বলেন আরও সংক্ষেপে। কুরতুবী এ ব্যাখ্যাটাই আগে আনেন: আয়াতটি নাযিল হয়েছে সব মুমিনের ব্যাপারে, আর অর্থ হলো, হে যারা সত্য বলে মেনেছ, সেই মানার উপর কায়েম থাকো, তাতে অবিচল থাকো। মুয়াসসারের ভাষায়, যে দৃঢ় বিশ্বাস ও আনুগত্যের উপর তোমরা আছ, তা চালিয়ে যাও। বাগাভী একই কথা আনেন আবুল আলিয়া ও আরও একদল থেকে, আর উপমা দেন দাঁড়িয়ে থাকা মানুষকে বলা কথার: আমি ফেরা পর্যন্ত দাঁড়িয়ে থাকো। এই উপমা, আর হিদায়াত পাওয়া মানুষ কেন তবু হিদায়াত চায় সেই প্রশ্ন, ১:৬-এর লেখায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Described, but Not Yet Named",
+          "bn": "বর্ণনা এসেছে, নাম দেওয়া হয়নি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes the audience to be someone else. He raises the same question, why call people to faith when Allah has named them believers, and answers by correcting it. Allah did not name them believers here, he says; He described them as people who 'have believed', and that describes a particular affirmation. On his account they were of two kinds. One held to the Torah and to the one who brought it, and denied the Gospel, the Qur'an, 'Isa (AS) and Muhammad ﷺ. The other held to the Gospel, the Torah and the rest of the Books, and denied Muhammad ﷺ and the Furqan.",
+            "bn": "তাবারীর মতে শ্রোতা অন্য কেউ। তিনিও একই প্রশ্ন তোলেন: আল্লাহ যাদের মুমিন নাম দিয়েছেন, তাদের আবার ঈমানের দিকে ডাকা কেন? তারপর প্রশ্নটাই শুধরে দেন। আল্লাহ এখানে তাদের মুমিন নাম দেননি, বলেছেন তারা 'ঈমান এনেছে'। এতে বোঝায় বিশেষ কিছুকে সত্য বলে মানা। তাঁর বিবরণে তারা ছিল দুই দল। একদল তাওরাত ও তার বাহককে মানত, আর ইনজীল, কুরআন, ঈসা (আঃ) ও মুহাম্মাদ ﷺ-কে অস্বীকার করত। আরেক দল ইনজীল, তাওরাত ও বাকি কিতাবগুলো মানত, আর মুহাম্মাদ ﷺ ও ফুরকানকে অস্বীকার করত।"
+          },
+          {
+            "en": "So the command, as he reads it, asks them to follow their own Book through. That Book, he argues, tells them to affirm Muhammad ﷺ, so they believe in it truly only by following him. Al-Baghawi gives the same address from ad-Dahhak, who named the Jews and the Christians: you who have believed in Musa and 'Isa (AS), believe in Muhammad ﷺ and the Qur'an. Al-Baghawi also relays, through al-Kalbi, a report that ties the verse to 'Abdullah ibn Salam (RA) and other believers from the People of the Book, and to which Books and messengers they accepted. He gives it no grading, and it is only mentioned here.",
+            "bn": "তাই তাঁর ব্যাখ্যায় আদেশটা তাদের নিজেদের কিতাবকেই শেষ পর্যন্ত মেনে চলতে বলে। তাঁর যুক্তি, সেই কিতাবই মুহাম্মাদ ﷺ-কে সত্য বলে মানতে বলে। কাজেই তাঁর অনুসরণ করলে তবেই নিজেদের কিতাবে সত্যিকার ঈমান হয়। বাগাভী দাহহাক থেকে একই শ্রোতার কথা আনেন, ইহুদি ও খ্রিস্টান: হে যারা মূসা ও ঈসা (আঃ)-এর উপর ঈমান এনেছ, মুহাম্মাদ ﷺ ও কুরআনের উপর ঈমান আনো। বাগাভী কালবীর সূত্রে একটি বর্ণনাও আনেন। তা আয়াতটিকে জুড়ে দেয় আবদুল্লাহ ইবন সালাম (রাঃ) ও আহলে কিতাবের আরও কয়েকজন মুমিনের সঙ্গে, আর তাঁরা কোন কোন কিতাব ও রসূলকে মেনেছিলেন সেই কথার সঙ্গে। বাগাভী এর কোনো মান বলেননি, এখানেও শুধু উল্লেখটুকুই করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tongue First, Heart Still Owed",
+          "bn": "মুখে এসেছে, অন্তরে আসেনি"
+        },
+        "p": [
+          {
+            "en": "A third reading comes from Mujahid, in al-Baghawi. The address is to the hypocrites: you who have believed with the tongue, believe with the heart. Al-Qurtubi has it too, under 'it is said', and words the demand as sincerity: you who have believed on the outside, be sincere to Allah. The hypocrites are named two verses later, at 4:138. Both commentators add one more view under 'it is said', that the idolaters are meant, people who had put their faith in al-Lat and al-'Uzza and are now told to believe in Allah.",
+            "bn": "তৃতীয় ব্যাখ্যা মুজাহিদের, এসেছে বাগাভীর তাফসীরে। ডাকটা মুনাফিকদের: হে যারা মুখে ঈমান এনেছ, অন্তরে ঈমান আনো। কুরতুবীও 'বলা হয়' দিয়ে এটা আনেন, তবে দাবিটা বলেন ইখলাসের ভাষায়: হে যারা বাইরে বাইরে ঈমান এনেছ, আল্লাহর জন্য খাঁটি হও। দুই আয়াত পরে, ৪:১৩৮-এ, মুনাফিকদের কথা নাম ধরেই আসে। দুজনেই 'বলা হয়' দিয়ে আরও একটি মত আনেন: কথাটা মুশরিকদের। তারা লাত ও উযযার উপর ঈমান এনেছিল, এখন তাদের বলা হচ্ছে আল্লাহর উপর ঈমান আনতে।"
+          },
+          {
+            "en": "The commentators do not agree on which of these is meant, and this article does not choose. At-Tabari argues for the followers of the two Books. Ibn Kathir, as-Sa'di and the Muyassar explain the verse of the believers. One thing can be noticed across them, offered as a reader's observation and not as anyone's ruling. In every reading the people addressed have already said yes to something, and the yes already given is not treated as the end of the matter.",
+            "bn": "তাহলে কাদের কথা বলা হচ্ছে? তাফসীরকারেরা একমত নন, আর এ লেখা কোনো পক্ষ বেছে নিচ্ছে না। তাবারী যুক্তি দেন দুই কিতাবের অনুসারীদের পক্ষে। ইবন কাসীর, সা'দী ও মুয়াসসার আয়াতটিকে মুমিনদের কথা হিসেবেই ব্যাখ্যা করেন। সবগুলোর মধ্যে একটা মিল চোখে পড়ে। এটা পাঠকের নিজের দেখা, কারও ফয়সালা নয়। প্রতিটি ব্যাখ্যাতেই যাদের ডাকা হচ্ছে তারা আগেই কোনো কিছুকে হ্যাঁ বলেছে, আর আগে বলা সেই হ্যাঁ দিয়েই কথা শেষ হয়ে যাচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far 'Before' Reaches",
+          "bn": "'আগের কিতাব' বলতে কতটুকু"
+        },
+        "p": [
+          {
+            "en": "The word kitab comes twice in the command. The first, sent down upon His Messenger, is the Qur'an. The second, sent down before, is also singular, and the commentators measure its reach differently. At-Tabari names the Torah and the Gospel. Al-Baghawi adds the Psalms and the rest of the Books. Al-Qurtubi says every Book sent down to the prophets. Ibn Kathir explains how one singular word can hold so many: it names a kind, and the kind takes in all the earlier Books. When the warning comes, the word is openly plural: kutubihi, His Books.",
+            "bn": "আদেশের ভেতরে কিতাব শব্দটা দুবার এসেছে। প্রথমটি, রসূলের উপর নাযিল করা কিতাব, হলো কুরআন। দ্বিতীয়টি, আগে নাযিল করা কিতাব, শব্দে একবচন, তবে তার পরিধি একেকজন একেকভাবে মাপেন। তাবারী নাম নেন তাওরাত ও ইনজীলের। বাগাভী যোগ করেন যাবূর ও বাকি সব কিতাব। কুরতুবী বলেন, নবীদের উপর নাযিল হওয়া প্রতিটি কিতাব। এক শব্দে এত কিতাব ধরে কীভাবে, ইবন কাসীর তা বুঝিয়ে দেন: শব্দটা একটা গোটা শ্রেণির নাম, আগের সব কিতাব তার ভেতরে পড়ে। সতর্কবাণীতে এসে শব্দটা সরাসরি বহুবচন: কুতুবিহি, তাঁর কিতাবসমূহ।"
+          },
+          {
+            "en": "The verb shifts as well: nazzala for the Qur'an, anzala for what came before. Ibn Kathir hears in this the difference between portions and a single sending, which the articles on 25:1 and 3:3 explain. The reciters also differ. Al-Qurtubi and al-Baghawi report that Ibn Kathir (the reciter, not the commentator), Abu 'Amr and Ibn 'Amir read nuzzila and unzila, 'was sent down', while the others read nazzala and anzala, which al-Baghawi glosses as: Allah sent down. The Sender is the same either way, and faith in the last Book is asked to reach back to the earlier ones.",
+            "bn": "ক্রিয়াও বদলায়: কুরআনের বেলায় নাযযালা, আগের কিতাবের বেলায় আনযালা। ইবন কাসীরের মতে এতে ধাপে ধাপে নাযিল আর একবারে নাযিলের পার্থক্য ধরা পড়ে। ২৫:১ ও ৩:৩ আয়াতের লেখায় তা খুলে বলা আছে। কিরাআতেও ভিন্নতা আছে। কুরতুবী ও বাগাভী জানান, ইবন কাসীর (ইনি কারী, তাফসীরকার নন), আবু আমর ও ইবন আমির পড়েন নুযযিলা ও উনযিলা, অর্থাৎ 'নাযিল করা হয়েছে'। বাকিরা পড়েন নাযযালা ও আনযালা, বাগাভীর ব্যাখ্যায়: আল্লাহ নাযিল করেছেন। যেভাবেই পড়া হোক, নাযিলকারী একজনই। আর শেষ কিতাবের উপর যে ঈমান, তাকে আগের কিতাবগুলো পর্যন্ত পৌঁছাতে বলা হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In Outline, Then in Detail",
+          "bn": "আগে মোটামুটি, তারপর খুঁটিনাটি"
+        },
+        "p": [
+          {
+            "en": "What does it mean to believe in Books most of us have never read? As-Sa'di answers with a measure. Faith in Allah, His Messenger, the Qur'an and the earlier Books is all required, he says: in outline where the details have not reached a person, and in detail where he has come to know them. Whoever believes in this way has found guidance and succeeded. Nobody is asked to affirm particulars he was never told. But whatever does reach him is no longer mere outline, and he is asked to hold it as he now knows it.",
+            "bn": "যেসব কিতাব আমাদের বেশিরভাগ মানুষ কখনো পড়েননি, সেগুলোর উপর ঈমান আনার মানে কী? সা'দী একটা মাপকাঠি দেন। আল্লাহ, তাঁর রসূল, কুরআন ও আগের কিতাবসমূহ, এ সবের উপর ঈমান ওয়াজিব। যার বিস্তারিত কারও কাছে পৌঁছায়নি, তার উপর মোটামুটি ঈমান। আর যা সে বিস্তারিত জেনেছে, তার উপর বিস্তারিত ঈমান। এভাবে যে ঈমান আনে, সে হিদায়াত পেয়েছে, সফল হয়েছে। যা কাউকে জানানোই হয়নি, তার খুঁটিনাটি মানতে তাকে বলা হচ্ছে না। কিন্তু যা তার কাছে পৌঁছে গেছে, তা আর মোটামুটি থাকে না। যেমন জেনেছে, তেমন করেই তা ধরে রাখতে হয়।"
+          },
+          {
+            "en": "That is why, read his way, the command keeps arriving. Each time a text reaches the believer and he understands its meaning and holds it as true, that is part of the faith commanded here. He says the same of deeds, outward and inward: all of them are of faith, as many texts show, and he reports the early generations of the community as agreed on it. These are his words, given as his. A verse understood this evening, or a duty learned last week, gives the believer something new to say yes to.",
+            "bn": "তাই তাঁর ব্যাখ্যায় আদেশটা বারবার এসে পৌঁছায়। যখনই শরীয়তের কোনো দলিল মুমিনের কাছে পৌঁছায়, সে তার অর্থ বোঝে আর তা সত্য বলে বিশ্বাস করে, তখন সেটাও এখানে আদেশ করা ঈমানের অংশ। আমলের বেলায়ও তিনি একই কথা বলেন, প্রকাশ্য হোক বা অন্তরের: সবই ঈমানের অন্তর্ভুক্ত, বহু দলিল তা দেখায়, আর তিনি জানান উম্মতের সালাফ এতে একমত। কথাগুলো তাঁর, তাঁর নামেই এখানে দেওয়া হলো। আজ সন্ধ্যায় বোঝা একটি আয়াত, বা গত সপ্তাহে শেখা একটি দায়িত্ব, মুমিনকে হ্যাঁ বলার নতুন কিছু এনে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Names That Stand Together",
+          "bn": "একসঙ্গে দাঁড়ানো পাঁচটি নাম"
+        },
+        "p": [
+          {
+            "en": "The angels and the Last Day, not named in the command, stand with the rest in the warning. The Muyassar describes each: angels He has honoured, Books sent to guide His creatures, messengers chosen to deliver His message, and a Last Day when people stand, after their death, to be presented and called to account. At-Tabari explains why the list is so long, though the people he takes it to address affirmed all of it except Muhammad ﷺ and what he brought. To deny one part, he says, has the meaning of denying it all, for no one's faith is sound without believing what Allah commanded him to believe.",
+            "bn": "সতর্কবাণীতে তালিকাটা লম্বা হয়। ফেরেশতা আর শেষ দিনের কথা আদেশে ছিল না। এখন তা এসে দাঁড়ায় বাকিগুলোর পাশে। মুয়াসসার অল্প কথায় পরিচয় দেয়: সম্মানিত ফেরেশতা, সৃষ্টির হিদায়াতের জন্য নাযিল করা কিতাব, রিসালাত পৌঁছে দিতে বেছে নেওয়া রসূল, আর শেষ দিন, যেদিন মৃত্যুর পর মানুষ দাঁড়াবে পেশ হতে ও হিসাব দিতে। তালিকা এত লম্বা কেন, তাবারী তা বোঝান। তাঁর মতে যাদের বলা হচ্ছে, তারা তো মুহাম্মাদ ﷺ ও তাঁর আনা কিতাব ছাড়া বাকি সবই মানত। তিনি বলেন, এর একটি অস্বীকার করা সবগুলো অস্বীকার করারই শামিল। কারণ আল্লাহ যা কিছুর উপর ঈমান আনতে বলেছেন, তা মেনে নিলে তবেই ঈমান ঠিক হয়।"
+          },
+          {
+            "en": "As-Sa'di ends on the same point in his own terms. The things named here are bound to one another, so faith in some of them cannot exist without the rest. The article on 25:37 takes this up for the messengers; here the tie runs through angels, Books and the Last Day too. Whoever disbelieves in them, the verse says, has strayed far. At-Tabari explains: he has left the straight line of the path and swerved off the main road towards places of ruin. The phrase itself is discussed at 4:116.",
+            "bn": "সা'দীও শেষ করেন একই কথায়, নিজের ভাষায়। এখানে যা যা বলা হয়েছে, সব একে অন্যের সঙ্গে বাঁধা। তাই কিছু বাদ দিয়ে বাকিগুলোর উপর ঈমান হতেই পারে না। রসূলদের বেলায় কথাটার আলোচনা আছে ২৫:৩৭-এর লেখায়। এখানে বাঁধনটা ফেরেশতা, কিতাব আর শেষ দিনকেও ধরে। এগুলো যে অস্বীকার করে, আয়াতের ভাষায় সে বহু দূরের পথভ্রষ্টতায় পড়েছে। তাবারী ব্যাখ্যা করেন: সে পথের সোজা রেখা ছেড়ে গেছে, বড় রাস্তা থেকে সরে গেছে ধ্বংসের জায়গাগুলোর দিকে। শব্দবন্ধটির আলোচনা আছে ৪:১১৬-এর লেখায়।"
+          },
+          {
+            "en": "This needs saying plainly. Some commentators hear the followers of the earlier Books in this verse, some the hypocrites, some the idolaters. The verse describes what it describes: a call to believe, and what refusing it leads to. It licenses nothing against any living person or community, Jewish, Christian or any other, and it gives no reader leave to decide whose faith is only on the tongue. Apart from the ungraded report mentioned above, the commentaries read for this article attach no hadith to the verse, so none is quoted.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। কোনো কোনো তাফসীরকারের মতে এ আয়াতে আগের কিতাবের অনুসারীদের কথা, কারও মতে মুনাফিকদের, কারও মতে মুশরিকদের। আয়াত যা বলে, শুধু সেটুকুই বলে: ঈমানের একটি ডাক, আর তা ফিরিয়ে দিলে পরিণতি কী। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে, ইহুদি, খ্রিস্টান বা অন্য কারও বিরুদ্ধে, এটি কোনো কিছুর অনুমতি দেয় না। কার ঈমান শুধু মুখে, সে রায় দেওয়ার অধিকারও কোনো পাঠককে দেয় না। উপরের যে বর্ণনার মান বলা হয়নি সেটি ছাড়া এ লেখার জন্য পড়া তাফসীরগুলো আয়াতের সঙ্গে আর কোনো হাদীস আনেনি। তাই এখানে কোনো হাদীস উদ্ধৃত হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saying Yes Once More",
+          "bn": "আরও একবার হ্যাঁ বলা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's three tasks make a plain list to sit with. What needs mending? He names sincerity, truthfulness and repentance, so I might look for a deed done for people's eyes, or a fault I have stopped being sorry for. What is missing? Perhaps a surah I recite without knowing its meaning, or one name in the warning, such as the angels, that I affirm and never think about. What would help me stay? Perhaps one small habit, kept on ordinary days, that does not depend on my mood.",
+            "bn": "সা'দীর তিনটি কাজ থেকে নিজের জন্য একটা সহজ তালিকা হয়ে যায়। কোনটা মেরামত করা দরকার? তিনি বলেছেন ইখলাস, সত্যনিষ্ঠা আর তওবার কথা। তাহলে খুঁজে দেখতে পারি লোক দেখানো কোনো আমল, বা এমন কোনো গুনাহ যার জন্য এখন আর অনুতাপও হয় না। কোনটা নেই? হয়তো এমন এক সূরা, যা পড়ি কিন্তু অর্থ জানি না। কিংবা সতর্কবাণীর কোনো একটি বিষয়, ধরুন ফেরেশতাদের কথা, যা মানি অথচ কখনো ভাবি না। টিকে থাকতে কী সাহায্য করবে? হয়তো সাধারণ দিনগুলোতেও ধরে রাখা ছোট একটা অভ্যাস, যা মনমেজাজের উপর ভর করে না।"
+          },
+          {
+            "en": "Read as a call to believers, the verse is gentle in its order. It names people by the faith they have, and only then asks for more. So being told to believe is no insult to a believer, and no sign that the first yes was false. Try it after one prayer today: read the verse slowly and answer each name as it comes, Allah, His angels, His Books, His messengers, the Last Day. Then choose one to learn something about before the week is out.",
+            "bn": "মুমিনদের উদ্দেশে বলা কথা হিসেবে পড়লে আয়াতের ক্রমটা বড় কোমল। আগে মানুষকে ডাকা হয় তার ঈমানের পরিচয়ে, তারপর চাওয়া হয় আরও কিছু। তাই ঈমান আনতে বলা মুমিনের জন্য অপমান নয়, তার প্রথম হ্যাঁ মিথ্যা ছিল এমন ইঙ্গিতও নয়। আজ এক ওয়াক্ত নামাযের পরে করে দেখুন। আয়াতটি ধীরে ধীরে পড়ুন, আর প্রতিটি কথায় সাড়া দিন: আল্লাহ, তাঁর ফেরেশতারা, তাঁর কিতাবসমূহ, তাঁর রসূলগণ, শেষ দিন। তারপর একটি বেছে নিন, সপ্তাহ শেষ হওয়ার আগে তা নিয়ে নতুন কিছু শিখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "4:137": {
     "sections": [
       {
