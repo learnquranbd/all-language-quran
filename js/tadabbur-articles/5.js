@@ -9711,6 +9711,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:103": {
+    "sections": [
+      {
+        "h": {
+          "en": "What Allah Did Not Appoint",
+          "bn": "আল্লাহ যা নির্ধারণ করেননি"
+        },
+        "p": [
+          {
+            "en": "The two verses before this one teach restraint. 5:101 tells the believers not to press questions whose answers would distress them, and 5:102 recalls a people who asked such things and ended in disbelief. Ma'arif al-Qur'an reads 5:103 as the second half of one warning. To invite hardship into Allah's rulings by purposeless questions is a crime, it says; to propose things as lawful or unlawful from one's own opinions and desires, without the command of the Law-Giver, is a much more serious one.",
+            "bn": "আগের দুটি আয়াত সংযম শেখায়। ৫:১০১ মুমিনদের বলে, এমন প্রশ্ন নিয়ে চাপাচাপি কোরো না যার জবাব তোমাদের কষ্ট দেবে। ৫:১০২ মনে করিয়ে দেয় এক জাতির কথা, যারা এমন প্রশ্ন করেছিল আর শেষে কুফরিতে গিয়ে পড়েছিল। মাআরিফুল কুরআন ৫:১০৩ আয়াতকে একই সতর্কবাণীর দ্বিতীয় অর্ধেক হিসেবে পড়ে। তাফসীরটি বলে, অকারণ প্রশ্ন তুলে আল্লাহর বিধানে কষ্ট ডেকে আনা অপরাধ। আর বিধানদাতার হুকুম ছাড়া নিজের মত ও খেয়াল থেকে কোনো কিছুকে হালাল বা হারাম বলে বসা তার চেয়ে অনেক গুরুতর অপরাধ।"
+          },
+          {
+            "en": "Ma ja'ala Allahu: Allah has not appointed. Al-Qurtubi reads ja'ala here as naming. Allah did not give these names, did not lay them down as a ruling, and did not make them an act of worship by law. Al-Baghawi says He neither sent this down nor commanded it. Ibn Kathir says He did not legislate these things, nor are they a means of nearness to Him. At-Tabari turns the denial towards the people addressed: Allah slit no bahirah, loosed no sa'ibah, joined no wasilah and protected no ham; it was you who did that, inventing against your Lord.",
+            "bn": "মা জাআলাল্লাহু: আল্লাহ নির্ধারণ করেননি। কুরতুবী এখানে জাআলা শব্দটি পড়েন নাম দেওয়া অর্থে। আল্লাহ এসব নাম দেননি, এগুলোকে বিধান বানাননি, শরীয়তে ইবাদত হিসেবেও রাখেননি। বাগাভী বলেন, আল্লাহ এ কথা নাযিল করেননি, এর আদেশও দেননি। ইবন কাসীর বলেন, তিনি এসবের বিধান দেননি, আর এগুলো তাঁর কাছে নৈকট্যের উপায়ও নয়। তাবারী কথাটা ঘুরিয়ে দেন যাদের উদ্দেশে বলা তাদের দিকে: আল্লাহ কোনো বাহীরাহর কান চেরেননি, কোনো সাইবাহ ছাড়েননি, কোনো ওয়াসীলাহ জোড়েননি, কোনো হামকে রেহাই দেননি। এসব তোমরাই করেছ, নিজেদের রবের নামে মিথ্যা বানিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Slit, Loosed, Joined, Protected",
+          "bn": "চেরা, ছাড়া, জোড়া আর রেহাই"
+        },
+        "p": [
+          {
+            "en": "Each name is a small description. At-Tabari and al-Qurtubi derive bahirah from bahara, to slit: the animal's ear was slit, and al-Qurtubi calls that the sign of her release. Sa'ibah is the one set loose to wander. Wasilah, in at-Tabari's account, goes back to a twin birth of a male and a female, when they would say that the female had joined her brother, since she kept slaughter away from him. The ham, or hami, is the stallion whose back is protected from riding and use because of the young he has sired one after another.",
+            "bn": "প্রতিটি নামই ছোট একটা বর্ণনা। তাবারী ও কুরতুবী বাহীরাহ শব্দটি আনেন বাহারা থেকে, যার অর্থ চেরা। যে পশুর কান চিরে দেওয়া হয়েছে, সে-ই বাহীরাহ। কুরতুবী যোগ করেন, কান চেরাটাই ছিল পশুটিকে ছেড়ে দেওয়ার চিহ্ন। সাইবাহ হলো যাকে ইচ্ছামতো চরে বেড়াতে ছেড়ে দেওয়া হয়েছে। তাবারীর বর্ণনায় ওয়াসীলাহ নামের পেছনে আছে নর ও মাদি যমজ বাচ্চার জন্ম। তখন তারা বলত, বোন তার ভাইয়ের সঙ্গে জুড়ে গেছে, কারণ বোনের জন্যই ভাই জবাই থেকে বেঁচে যেত। হাম বা হামী হলো সেই নর পশু, একের পর এক বাচ্চার জন্ম দেওয়ায় যার পিঠ সওয়ারি ও কাজ থেকে রেহাই পেয়েছে।"
+          },
+          {
+            "en": "On what earned an animal its name, the early reports part ways. For the bahirah, Sa'id ibn al-Musayyib, in al-Bukhari (4623), says her milk was withheld for the idols; Ibn 'Abbas (RA) speaks of a she-camel after her fifth birth; Ibn Ishaq makes her the daughter of a sa'ibah. For the sa'ibah, Sa'id says she was loosed for their gods and carried nothing. Abu 'Ubayd describes a vow: if Allah heals me, or brings my absent relative home, this camel of mine goes free. Ibn Ishaq describes a she-camel that bore ten females in a row.",
+            "bn": "কী কারণে কোন পশু কোন নাম পেত, সে ব্যাপারে প্রথম যুগের বর্ণনাগুলো একমত নয়। বুখারীতে (৪৬২৩) সাঈদ ইবনুল মুসাইয়িব বলেন, বাহীরাহর দুধ প্রতিমার জন্য আটকে রাখা হতো। ইবন আব্বাস (রাঃ) বলেন পাঁচবার বাচ্চা দেওয়া উটনীর কথা। ইবন ইসহাকের মতে সে সাইবাহর মেয়ে। সাইবাহর বেলায় সাঈদ বলেন, তাকে দেবতাদের নামে ছেড়ে দেওয়া হতো, তার পিঠে কিছু বহন করা হতো না। আবু উবাইদ বলেন মানতের কথা: আল্লাহ যদি আমাকে সুস্থ করেন, বা আমার দূরে থাকা আপনজনকে ঘরে ফেরান, তবে আমার এই উটনী ছাড়া পাবে। ইবন ইসহাক বলেন এমন উটনীর কথা, যে পরপর দশটি মাদি বাচ্চা দিয়েছে।"
+          },
+          {
+            "en": "The other two fare no better. The wasilah is a young she-camel whose first two births were both female, says Sa'id; Ibn 'Abbas describes a ewe whose seventh birth was a male and a female together, so that both were kept. The ham is a stallion that had finished a set number of matings, or reached a count of ten, or lived until his young had young of their own; then they said that he had protected his back. Ma'arif al-Qur'an allows that each of these words may have been used for a different situation.",
+            "bn": "বাকি দুটির বেলাতেও মতের মিল নেই। সাঈদ বলেন, ওয়াসীলাহ সেই তরুণ উটনী, যার প্রথম দুই প্রসবেই মাদি বাচ্চা হয়েছে। ইবন আব্বাস বলেন এমন ভেড়ির কথা, যার সপ্তম প্রসবে একসঙ্গে নর ও মাদি বাচ্চা হয়েছে, তাই দুটিকেই বাঁচিয়ে রাখা হতো। হাম সেই নর উট, যে নির্দিষ্ট সংখ্যক প্রজনন শেষ করেছে, বা দশটির হিসাব পূর্ণ করেছে, কিংবা নিজের বাচ্চার ঘরেও বাচ্চা দেখেছে। তখন তারা বলত, সে নিজের পিঠ বাঁচিয়ে নিয়েছে। মাআরিফুল কুরআনের মতে, হতে পারে প্রতিটি শব্দ আলাদা আলাদা পরিস্থিতিতে ব্যবহার করা হতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Not Knowing Does No Harm",
+          "bn": "যা না জানলেও ক্ষতি নেই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets out a long row of these reports, then weighs them. Islam abolished these practices of the Jahiliyyah, he says, and we know of no people who keep them today. They can be known only through reports, and the reports differ. So the names mean what he has explained, but how those people actually did it we do not know. Not knowing does no harm, he adds, once the point is reached: they forbade themselves, out of their own livestock, what Allah had not forbidden, following the footsteps of Shaytan.",
+            "bn": "তাবারী এসব বর্ণনার লম্বা সারি সাজিয়ে দেন, তারপর সেগুলো ওজন করেন। তিনি বলেন, এসব ছিল জাহিলিয়াতের কাজ, ইসলাম তা বাতিল করেছে, আজ কেউ তা করে বলে আমাদের জানা নেই। এগুলো জানার পথ শুধু বর্ণনা, আর বর্ণনাগুলো একে অন্যের সঙ্গে মেলে না। তাই নামগুলোর অর্থ তিনি যা বুঝিয়েছেন তা-ই, কিন্তু তারা ঠিক কীভাবে কাজটা করত, সে জ্ঞান আমাদের নেই। না জানলেও ক্ষতি নেই, যদি আসল কথাটা ধরা যায়: আল্লাহ যা হারাম করেননি, নিজেদের পশুর মধ্য থেকে তারা তা নিজেদের উপর হারাম করত, শয়তানের পদাঙ্ক ধরে।"
+          },
+          {
+            "en": "One report gives a shorter answer. A man named Muslim ibn Subayh asked 'Alqamah about this verse. What will you do with this, 'Alqamah replied; it is only something the people of the Jahiliyyah did. The same man then went to Masruq, who explained all four names to him. At-Tabari preserves both replies. 'Alqamah's keeps a listener from losing the verse among the camels, and Masruq's keeps the words of the verse from going unexplained.",
+            "bn": "তাঁর আনা একটি বর্ণনায় জবাবটা আরও ছোট। মুসলিম ইবন সুবাইহ নামে একজন আলকামার কাছে গিয়ে এ আয়াত সম্পর্কে জিজ্ঞেস করলেন। আলকামা বললেন, এ দিয়ে তুমি কী করবে? এ তো কেবল জাহিলিয়াতের লোকদের একটা কাজ। এরপর সেই মানুষটিই গেলেন মাসরূকের কাছে, আর মাসরূক তাঁকে চারটি নামই বুঝিয়ে দিলেন। তাবারী দুটি জবাবই রেখে দিয়েছেন। আলকামার জবাব শ্রোতাকে উটের হিসাবে আয়াতটা হারিয়ে ফেলতে দেয় না। আর মাসরূকের জবাব আয়াতের শব্দগুলোকে অজানা থেকে যেতে দেয় না।"
+          },
+          {
+            "en": "At-Tabari closes with the rule the verse leaves behind. The unlawful, in anything, is what Allah and His Messenger ﷺ have forbidden, by a text or by an indication, and the lawful is what they have made lawful in the same way. As for those animals, he writes, Allah told the people that all of it was lawful. The practice itself has gone, as Ibn Zayd says in the same pages; the rule stands without it.",
+            "bn": "শেষে তাবারী সেই নিয়মটি বলেন, যা এ আয়াত রেখে যায়। যেকোনো বিষয়ে হারাম তা-ই, যা আল্লাহ ও তাঁর রসূল ﷺ হারাম করেছেন, স্পষ্ট কথায় বা কোনো দলিলের ইঙ্গিতে। আর হালালও তা-ই, যা তাঁরা একইভাবে হালাল করেছেন। ওই পশুগুলোর ব্যাপারে তিনি লেখেন, আল্লাহ তাদের জানিয়ে দিয়েছেন যে এর সবই হালাল। প্রথাটা আর নেই, একই জায়গায় ইবন যায়দ যেমন বলেন। নিয়মটা কিন্তু প্রথা ছাড়াই টিকে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Milk Kept From the Women",
+          "bn": "যে দুধ নারীরা পেত না"
+        },
+        "p": [
+          {
+            "en": "These customs had a cost, and the reports say who bore it. If a camel's fifth calf was male, says Qatadah, it was slaughtered and eaten by the men and not the women; Ibn Kathir relays the same from Ibn 'Abbas. Al-Baghawi carries another account from Ibn 'Abbas, in which men and women both ate the male calf, but if the calf was female, its milk and its uses were forbidden to women and kept for the men. Mujahid says the bahirah's hair, back, meat and milk were forbidden to all but the men.",
+            "bn": "এসব প্রথার দাম কাউকে না কাউকে দিতে হতো, আর কাকে দিতে হতো বর্ণনাগুলো তা বলে দেয়। কাতাদা বলেন, উটনীর পঞ্চম বাচ্চা নর হলে সেটি জবাই করা হতো, খেত পুরুষেরা, নারীরা নয়। ইবন কাসীর একই কথা আনেন ইবন আব্বাস থেকে। বাগাভী ইবন আব্বাস থেকে আনেন আরেক বিবরণ: নর বাচ্চা নারী-পুরুষ সবাই খেত। কিন্তু বাচ্চা মাদি হলে তার দুধ ও অন্য সব উপকার নারীদের জন্য হারাম করা হতো, রাখা হতো শুধু পুরুষদের জন্য। মুজাহিদ বলেন, বাহীরাহর পশম, পিঠ, গোশত ও দুধ পুরুষ ছাড়া সবার জন্য নিষিদ্ধ ছিল।"
+          },
+          {
+            "en": "Some reports open the women's share only when the animal is dead. Mujahid, Qatadah and ad-Dahhak each say, in at-Tabari, that men and women then shared in it. The claim itself is quoted in 6:139, that what is in the bellies of these animals is for our males and forbidden to our wives, and al-Qurtubi cites it here. What 5:103 settles is where it did not come from. A rule in the men's favour had been spoken of as Allah's, and He says He appointed none of it.",
+            "bn": "কিছু বর্ণনায় নারীদের ভাগ খোলে কেবল পশুটি মারা গেলে। তাবারীর বর্ণনায় মুজাহিদ, কাতাদা ও দাহহাক প্রত্যেকেই বলেন, তখন নারী-পুরুষ সবাই তাতে শরিক হতো। তাদের দাবিটা উদ্ধৃত আছে ৬:১৩৯ আয়াতে: এসব পশুর পেটে যা আছে তা আমাদের পুরুষদের জন্য, আমাদের স্ত্রীদের জন্য হারাম। কুরতুবী এখানে আয়াতটি উল্লেখ করেন। ৫:১০৩ জানিয়ে দেয়, দাবিটা কোথা থেকে আসেনি। পুরুষদের সুবিধার একটা নিয়মকে আল্লাহর নিয়ম বলে চালানো হয়েছিল। আল্লাহ বলছেন, এর কিছুই তিনি নির্ধারণ করেননি।"
+          },
+          {
+            "en": "Qatadah calls the whole thing a harshness that Shaytan laid on the people of the Jahiliyyah in their own property. A camel nobody may ride, shear or milk is a loss to the household that raised her. A general narration, not attached to this verse by the commentaries read here, comes close to his words. In a long sermon in Sahih Muslim (2865), reported by 'Iyad ibn Himar (RA), the Prophet ﷺ relays from his Lord that the property He grants a servant is lawful, and that the devils forbade people what He had made lawful for them. The article on 4:119 gives the part on the devils.",
+            "bn": "কাতাদা পুরো ব্যাপারটাকে বলেন এক কড়াকড়ি, যা শয়তান জাহিলিয়াতের লোকদের উপর তাদের নিজেদের সম্পদেই চাপিয়ে দিয়েছিল। যে উটে চড়া যাবে না, যার পশম কাটা বা দুধ দোহানো যাবে না, সে তো তাকে পেলে বড় করা পরিবারের জন্য লোকসান। কাতাদার কথার কাছাকাছি একটি সাধারণ হাদীস আছে, যদিও এখানে পড়া কোনো তাফসীর সেটিকে এ আয়াতের সঙ্গে জোড়েনি। সহীহ মুসলিমে (২৮৬৫) ইয়াদ ইবন হিমার (রাঃ)-এর বর্ণিত দীর্ঘ এক খুতবায় নবী ﷺ তাঁর রবের কথা জানান: বান্দাকে তিনি যে সম্পদ দিয়েছেন তা হালাল, আর তিনি যা হালাল করেছিলেন শয়তানেরা মানুষের উপর তা হারাম করেছে। শয়তানদের অংশটুকু আছে ৪:১১৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen During an Eclipse Prayer",
+          "bn": "সূর্যগ্রহণের নামাজে যা দেখা গেল"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir quotes here a hadith of 'A'ishah (RA) from al-Bukhari (4624): Allah's Messenger (ﷺ) said, \"I saw Hell and its different portions were consuming each other and saw `Amr dragging his intestines (in it), and he was the first person to establish the tradition of letting animals loose (for the idols).\" A longer report from her in al-Bukhari (1212) tells when: he was praying during an eclipse of the sun, and it names the man as 'Amr ibn Luhayy. Abu Hurayrah's report of him is quoted at 5:104.",
+            "bn": "ইবন কাসীর এখানে বুখারী (৪৬২৪) থেকে আয়েশা (রাঃ)-এর একটি হাদীস আনেন। আল্লাহর রসূল ﷺ বলেছেন: \"আমি জাহান্নাম দেখেছি, তার এক অংশ আরেক অংশকে গুঁড়িয়ে দিচ্ছে। আর আমরকে দেখেছি, সে নিজের নাড়িভুঁড়ি টেনে বেড়াচ্ছে। সে-ই প্রথম সাইবাহ পশু ছেড়ে দেওয়ার প্রথা চালু করেছিল\" (আমাদের অনুবাদ)। বুখারীতেই (১২১২) তাঁর আরেকটি দীর্ঘ বর্ণনা জানায় সময়টা কখন। নবী ﷺ তখন সূর্যগ্রহণের নামাজ পড়ছিলেন। সেখানে লোকটির নাম আমর ইবন লুহাই। তার সম্পর্কে আবু হুরায়রা (রাঃ)-এর বর্ণনাটি আছে ৫:১০৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Other reports around this verse are mentioned here and not relied on. At-Tabari and Ibn Kathir relay one about Aktham ibn al-Jawn, who was told he resembled 'Amr; Ibn Kathir notes that its two routes are not in the well-known books. One about a man of Mudlij reaches at-Tabari from Zayd ibn Aslam with no Companion named. One from Malik ibn Nadlah, on slitting camels' ears, is touched on at 10:59. 'Amr is one man of the distant past, and the hadith licenses nothing against any living person, family, tribe or community.",
+            "bn": "এ আয়াতের আশপাশের আরও কিছু বর্ণনার শুধু উল্লেখ থাকল, এগুলোর উপর কিছু দাঁড় করানো হলো না। তাবারী ও ইবন কাসীর আকসাম ইবনুল জাওন সম্পর্কে একটি বর্ণনা আনেন, যাঁকে বলা হয়েছিল তিনি দেখতে আমরের মতো। ইবন কাসীর জানান, এর দুটি সূত্রের কোনোটিই প্রসিদ্ধ কিতাবগুলোতে নেই। মুদলিজ গোত্রের এক লোকের কথা তাবারীতে এসেছে যায়দ ইবন আসলাম থেকে, কোনো সাহাবীর নাম ছাড়া। উটের কান চেরা নিয়ে মালিক ইবন নাদলার বর্ণনাটির কথা আছে ১০:৫৯ আয়াতের আলোচনায়। আর আমর বহু আগের একজন মানুষ। হাদীসটি আজকের কোনো ব্যক্তি, পরিবার, গোত্র বা সম্প্রদায়ের বিরুদ্ধে কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One People or Two",
+          "bn": "একই লোক, নাকি দুই দল"
+        },
+        "p": [
+          {
+            "en": "The verse ends with two descriptions: those who disbelieve invent lies about Allah, and most of them do not reason. Do both describe the same people? Ash-Sha'bi separates them within one community: those who do not reason are the followers, while those who invented understood that they were inventing. Muhammad ibn Abi Musa separates them into two: the ones who invent are the People of the Book, and the ones who do not reason are the worshippers of idols.",
+            "bn": "আয়াতের শেষে দুটি কথা: কাফিররা আল্লাহর নামে মিথ্যা বানায়, আর তাদের বেশির ভাগই বুদ্ধি খাটায় না। দুটি কথা কি একই লোকদের নিয়ে? শা'বী একই সমাজের ভেতরে দুটি দল দেখেন। যারা বুদ্ধি খাটায় না তারা অনুসারী, আর যারা মিথ্যা বানিয়েছিল তারা ভালোই বুঝত যে বানাচ্ছে। মুহাম্মাদ ইবন আবী মূসা দেখেন আলাদা দুটি সমাজ। যারা মিথ্যা বানায় তারা আহলে কিতাব, আর যারা বুদ্ধি খাটায় না তারা মূর্তিপূজারি।"
+          },
+          {
+            "en": "At-Tabari prefers a view like ash-Sha'bi's. The inventors are 'Amr and those like him, who ascribed their own prohibitions to Allah and knew it was a lie. The others are their followers, greater in number, who supposed the men who handed them these customs were telling the truth. He sets the second view aside from the verse itself: its opening rebukes the Arab idolaters, so its close belongs to them too, since nothing in between turns the speech to anyone else.",
+            "bn": "তাবারীর পছন্দ শা'বীর মতের কাছাকাছি। যারা মিথ্যা বানিয়েছে তারা আমর ও তার মতো লোকেরা। নিজেদের বানানো নিষেধ তারা আল্লাহর নামে চালিয়েছে, আর জানত যে কথাটা মিথ্যা। বাকিরা তাদের অনুসারী, সংখ্যায় বেশি। যারা তাদের হাতে এসব প্রথা তুলে দিয়েছিল, তাদের তারা সত্যবাদী ভেবেছিল। দ্বিতীয় মতটি তিনি সরিয়ে রাখেন আয়াতের গঠন দেখেই। আয়াতের শুরুতে তিরস্কার করা হয়েছে আরব মুশরিকদের, তাই শেষটাও তাদের নিয়ে হওয়াই বেশি মানানসই। মাঝখানে এমন কিছু নেই যা কথাটা অন্য কারও দিকে ঘুরিয়ে দেয়।"
+          },
+          {
+            "en": "What was the lie? Their claim, says al-Baghawi, that Allah had commanded this. A passage al-Qurtubi relays from Ibn Ishaq adds that they claimed to be pleasing their Lord by it, while obedience to Allah is known only from His word, and they had no word from Him. Ma'arif al-Qur'an says they acted as if the office of making divine law belonged to them, and took the custom for a way to nearness to Him. As-Sa'di finds nothing underneath it, neither a transmitted text nor reason.",
+            "bn": "মিথ্যাটা কী ছিল? বাগাভী বলেন, তাদের দাবি যে আল্লাহ এর আদেশ দিয়েছেন। কুরতুবী ইবন ইসহাক থেকে যে অংশটি আনেন, তাতে আরও আছে: তাদের দাবি ছিল, রবকে সন্তুষ্ট করতেই তারা এসব করে। অথচ আল্লাহর আনুগত্য কীসে, তা জানা যায় শুধু তাঁর কথা থেকে, আর তাদের কাছে তাঁর কোনো কথা ছিল না। মাআরিফুল কুরআন বলে, তারা এমনভাবে চলত যেন শরীয়তের বিধান বানানোর পদটা তাদেরই। আর প্রথাটাকে তারা ভাবত আল্লাহর নৈকট্যের পথ। সা'দী এর নিচে কোনো ভিত্তিই পান না, না কোনো বর্ণিত দলিল, না কোনো যুক্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Camels Allah Did Appoint",
+          "bn": "যে উট আল্লাহ নির্ধারণ করেছেন"
+        },
+        "p": [
+          {
+            "en": "The verb denied here, ja'ala, is affirmed six verses earlier. In 5:97 Allah has appointed the Ka'bah, the sacred month, the offering animals and their garlands. In 22:36 He says of the sacrificial camels, We have appointed them for you among the symbols of Allah, and then: eat of them, and feed those who do not ask and those who do. The comparison is this article's own reading; no commentary read here draws it. Animals can be set apart for Him, when He appoints it, and their meat ends in people's hands. The bahirah, by Sa'id's account, was milked by nobody.",
+            "bn": "এখানে যে ক্রিয়াটি অস্বীকার করা হয়েছে, সেই জাআলা ছয়টি আয়াত আগেই এসেছে হ্যাঁ-বাচক হয়ে। ৫:৯৭ আয়াতে আল্লাহ নির্ধারণ করেছেন কাবা, পবিত্র মাস, কুরবানির জন্য পাঠানো পশু আর তাদের গলার মালা। ২২:৩৬ আয়াতে কুরবানির উট সম্পর্কে তিনি বলেন, আমি এদের তোমাদের জন্য আল্লাহর নিদর্শনের মধ্যে রেখেছি। তারপর বলেন, এ থেকে খাও, আর যে চায় না তাকে ও যে চায় তাকে খাওয়াও। আয়াতগুলোর এই তুলনা এ লেখার নিজস্ব পাঠ, এখানে পড়া কোনো তাফসীর তা করেনি। আল্লাহর জন্য পশু আলাদা করা যায়, যদি নির্ধারণটা তিনিই করেন। আর সেই পশুর গোশত শেষে মানুষের হাতেই পৌঁছায়। অথচ সাঈদের বর্ণনায় বাহীরাহর দুধ কেউই দোহাত না।"
+          },
+          {
+            "en": "What, then, was blamed? Al-Qurtubi answers: acting on their own minds, with no law directed to them, to cut off a way of benefit and remove the good people had in those camels. As-Sa'di uses the same verb, ja'ala, of the people themselves: by their corrupt opinions they made some of their livestock forbidden. They slit a she-camel's ear and forbade riding her, without evidence or proof. Qatadah adds that Allah's name was not mentioned over the bahirah. In the same comparison, 22:36 first commands mentioning His name over the camels He appointed.",
+            "bn": "তাহলে দোষটা ঠিক কোথায় ছিল? কুরতুবীর জবাব, শরীয়তের কোনো নির্দেশ ছাড়াই তারা নিজেদের বুদ্ধিতে একটা উপকারের পথ কেটে দিয়েছিল, আর ওই উটগুলোতে মানুষের যে কল্যাণ ছিল তা সরিয়ে দিয়েছিল। সা'দী একই ক্রিয়া, জাআলা, ব্যবহার করেন ওই লোকদের বেলায়: নিজেদের ভ্রান্ত মতে তারাই নিজেদের কিছু পশুকে হারাম বানিয়েছিল। তারা উটনীর কান চিরত, তার পিঠে চড়া হারাম করত, অথচ এর পক্ষে কোনো দলিল-প্রমাণ ছিল না। কাতাদা আরও জানান, বাহীরাহর উপর আল্লাহর নাম নেওয়া হতো না। ওই একই তুলনায় দেখা যায়, ২২:৩৬ আয়াতে আল্লাহর নির্ধারণ করা উটের বেলায় প্রথম আদেশটাই তাঁর নাম নেওয়ার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thanks That Reach Someone",
+          "bn": "যে শোকর কারও কাছে পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "As-Suddi's account of the sa'ibah is uncomfortable because it begins so well. A man recovered from an illness, or his wealth grew, and by way of thanks he let one of his animals go; in Ibn Kathir's wording, for the idols. The feeling was gratitude. The address was wrong, and by ad-Dahhak's account no use of any kind was drawn from the animal. When relief comes to me, I can ask two things about my thanks: did Allah ask for this, and whom does it reach?",
+            "bn": "সাইবাহ সম্পর্কে সুদ্দীর বর্ণনা পড়তে অস্বস্তি লাগে, কারণ এর শুরুটা এত ভালো। একজন রোগ থেকে সেরে উঠল, বা তার সম্পদ বাড়ল, আর শোকর হিসেবে সে নিজের একটা পশু ছেড়ে দিল। ইবন কাসীরের ভাষায়, ছেড়ে দিল প্রতিমার জন্য। মনের ভেতরে ছিল কৃতজ্ঞতা, কিন্তু ঠিকানাটা ভুল। আর দাহহাকের বর্ণনায়, সেই পশু থেকে কোনো উপকারই নেওয়া হতো না। আমার উপর থেকে বিপদ কেটে গেলে নিজের শোকর নিয়ে আমি দুটি প্রশ্ন করতে পারি। আল্লাহ কি এটা চেয়েছেন? আর এটা কার কাছে পৌঁছাচ্ছে?"
+          },
+          {
+            "en": "The verse describes a custom of that time. It licenses nothing against any living person or community, and no present-day practice is ruled on here. What it leaves with me is a limit on my tongue: not to call a thing forbidden, holy or required, without knowledge, because it feels devout. 5:87 had already told the believers not to forbid the good things Allah made lawful for them. A supplication in my own words: O Allah, let me not close what You opened, nor speak for You where You have not spoken.",
+            "bn": "আয়াতটি সেই সময়ের একটা প্রথার কথা বলে। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুর অনুমতি দেয় না, আর এখানে বর্তমানের কোনো রীতির উপর রায়ও দেওয়া হচ্ছে না। আমার জন্য এতে আছে নিজের জিহ্বার একটা সীমা। শুনতে দ্বীনি লাগে বলেই না জেনে কোনো কিছুকে হারাম, পবিত্র বা জরুরি বলব না। ৫:৮৭ আয়াত আগেই মুমিনদের বলেছে, আল্লাহ তোমাদের জন্য যেসব ভালো জিনিস হালাল করেছেন, সেগুলো হারাম কোরো না। নিজের ভাষায় একটা দোয়া: হে আল্লাহ, আপনি যা খুলে দিয়েছেন তা যেন আমি বন্ধ না করি, আর যেখানে আপনি কিছু বলেননি সেখানে যেন আপনার নামে কথা না বলি।"
+          }
+        ]
+      }
+    ]
+  },
   "5:104": {
     "sections": [
       {

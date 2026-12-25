@@ -60833,6 +60833,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Thank Allah for every power you have while you have it, worship the One who alone could return it, and do not lean away from the verses that remind you.",
     "lessonBn": "যে শক্তিটুকু আছে, থাকতে থাকতেই তার জন্য আল্লাহর শোকর করুন। যিনি একা তা ফিরিয়ে দিতে পারেন, ইবাদত করুন শুধু তাঁরই, আর যে আয়াতগুলো এ কথা মনে করায়, তা থেকে সরে যাবেন না।"
+  },
+  "5:103": {
+    "reflectionEn": "A man recovers from an illness, or comes home safe, and lets a camel go free for his idols. From that day nobody may ride her, shear her or milk her. A rule has been made, and Allah is named as its author. This verse answers in one line: He appointed none of it. Those who disbelieve invent lies about Allah, it says, and most of them do not reason. I am rarely the one who invents, so the second part troubles me more. How many rules have I passed along only because they sounded devout? What do I call forbidden, or required, on nobody's word but ours? And when relief comes to me, does my thanks go where Allah asked, and does it reach anyone?",
+    "reflectionBn": "কেউ রোগ থেকে সেরে উঠল, বা সফর থেকে নিরাপদে ঘরে ফিরল। খুশিতে সে মূর্তির নামে একটা উট ছেড়ে দিল। সেদিন থেকে কেউ উটটির পিঠে চড়বে না, পশম কাটবে না, দুধ দোহাবে না। এভাবে একটা বিধান তৈরি হলো, আর বলা হলো বিধানটা আল্লাহর। আয়াতটি এক বাক্যে জবাব দেয়: তিনি এর কিছুই নির্ধারণ করেননি। কাফিররা আল্লাহর নামে মিথ্যা বানায়, আর তাদের বেশির ভাগই বুদ্ধি খাটায় না। নিজে বিধান বানানোর লোক আমি সাধারণত নই। তাই দ্বিতীয় কথাটাই আমাকে বেশি ভাবায়। শুনতে দ্বীনি মনে হয়েছে বলেই কত নিয়ম আমি অন্যকে শুনিয়ে দিয়েছি? কোন জিনিসকে হারাম বা জরুরি বলছি শুধু আমাদের নিজেদের কথায়? আর বিপদ কেটে গেলে আমার শোকর কি আল্লাহর বলে দেওয়া পথে যায়? তা কি কারও কাছে পৌঁছায়?",
+    "pointsEn": [
+      "Which rule do I repeat as religion without ever having asked where it came from?",
+      "When something good last came to me, how did I thank Allah, and did anyone else benefit from it?",
+      "Is there something lawful I look down on others for using, only because my own family avoids it?",
+      "Do the customs of my home cost some people in it more than others, and have I ever said so?",
+      "Whom could I ask this week about one matter I have been ruling on by feeling alone?"
+    ],
+    "pointsBn": [
+      "কোন নিয়মটা আমি দ্বীনের কথা বলে শোনাই, অথচ কোথা থেকে এল তা কখনো জিজ্ঞেস করিনি?",
+      "শেষবার যখন ভালো কিছু পেয়েছি, আল্লাহর শোকর কীভাবে করেছি? তাতে আর কারও কি উপকার হয়েছে?",
+      "এমন কোনো হালাল জিনিস কি আছে, যা আমার পরিবার এড়িয়ে চলে বলেই অন্য কেউ ব্যবহার করলে আমি তাকে ছোট চোখে দেখি?",
+      "আমার ঘরের রীতিগুলোর ভার কি কারও উপর বেশি পড়ে, কারও উপর কম? কথাটা কি কখনো মুখে বলেছি?",
+      "কোন বিষয়ে আমি শুধু মনের টানে রায় দিয়ে আসছি? এ সপ্তাহে সে বিষয়ে কাকে জিজ্ঞেস করতে পারি?"
+    ],
+    "lessonEn": "Do not call a thing forbidden or holy on your own word; ask what Allah has said, and let what He gave you reach the people it can help.",
+    "lessonBn": "নিজের কথায় কোনো কিছুকে হারাম বা পবিত্র বানাবেন না। আল্লাহ কী বলেছেন, তা জেনে নিন। আর তাঁর দেওয়া নিয়ামত তাদের কাছে পৌঁছাতে দিন, যাদের তা কাজে লাগে।"
   }
 };
 
