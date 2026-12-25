@@ -63133,6 +63133,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah knows what lay behind a word that slipped out; mend your intention toward your parents, and each time you fall short, return to Him: He forgives those who keep returning.",
     "lessonBn": "মুখ ফসকে বেরোনো কথার পেছনে কী ছিল, আল্লাহ জানেন। মা-বাবার প্রতি নিয়তটা ঠিক করে নিন, আর যতবার ত্রুটি হয় ততবার তাঁর দিকে ফিরুন। যারা বারবার ফিরে আসে, তিনি তাদের মাফ করেন।"
+  },
+  "29:29": {
+    "reflectionEn": "Lut's question to his people does not stop at one deed. They cut the road, so that travellers were no longer safe near them, and they did wrong in the very place where they sat together. A report from the Prophet ﷺ names part of it: they threw pebbles at people and made fun of them. Nobody in the circle said stop. When Lut said it, they laughed at him too, and dared him to bring Allah's punishment. This is one people's story from long ago, and it gives no one leave to harm, mock or expose anybody. Its question comes to my own table. Who pays for our laughter? When a joke turns cruel, do I laugh along, or do I say enough?",
+    "reflectionBn": "লূত (আঃ) তাঁর সম্প্রদায়কে যে প্রশ্ন করেন, তা একটি কাজে এসে থেমে যায় না। তারা পথ কেটে দিত, ফলে তাদের কাছাকাছি এসে মুসাফিররা আর নিরাপদ থাকত না। আর যেখানে সবাই মিলে বসত, মন্দ কাজ করত ঠিক সেখানেই। নবী ﷺ থেকে আসা এক বর্ণনায় তার কিছুটা জানা যায়: তারা মানুষের দিকে কঙ্কর ছুড়ত আর তাদের নিয়ে ঠাট্টা করত। আসরের কেউ বলেনি, থামো। লূত (আঃ) যখন বললেন, তারা তাঁকে নিয়েও হাসল, আর বলল, সত্যবাদী হলে আল্লাহর আযাব নিয়ে এসো। এ বহু আগের এক সম্প্রদায়ের কাহিনি। কারও ক্ষতি করার, কাউকে নিয়ে উপহাস করার বা কাউকে অপদস্থ করার অনুমতি এতে কারও জন্য নেই। প্রশ্নটা এসে দাঁড়ায় আমার নিজের আড্ডায়। আমাদের হাসির দাম কে দেয়? ঠাট্টা যখন নিষ্ঠুর হয়ে ওঠে, আমি কি সবার সঙ্গে হাসি, নাকি বলি, এবার থাক?",
+    "pointsEn": [
+      "Who did my friends and I last laugh at, and would I have said it with that person sitting beside us?",
+      "When something cruel is said in company, do I object, change the subject, or laugh so as not to stand out?",
+      "Do strangers feel safer or less safe when they pass the place where I sit, or the page where I write?",
+      "Is there a wrong I would be ashamed to do alone but find easy in a group?",
+      "When someone corrects me, do I weigh what was said, or make a joke of the one who said it?"
+    ],
+    "pointsBn": [
+      "বন্ধুদের সঙ্গে শেষ কাকে নিয়ে হেসেছি? মানুষটা পাশে বসে থাকলেও কি কথাটা বলতাম?",
+      "আড্ডায় কেউ নিষ্ঠুর কিছু বললে আমি কি আপত্তি করি, প্রসঙ্গ ঘোরাই, নাকি আলাদা হয়ে যাওয়ার ভয়ে হেসে ফেলি?",
+      "আমি যেখানে বসি বা যেখানে লিখি, সেখান দিয়ে যেতে অচেনা মানুষ কি নিশ্চিন্ত বোধ করে, নাকি সংকোচে পড়ে?",
+      "এমন কোনো অন্যায় কি আছে, যা একা করতে লজ্জা পেতাম, অথচ দলের মধ্যে সহজেই করে ফেলি?",
+      "কেউ আমার ভুল ধরিয়ে দিলে আমি কি কথাটা ভেবে দেখি, নাকি যে বলল তাকে নিয়েই ঠাট্টা করি?"
+    ],
+    "lessonEn": "Let no gathering of yours amuse itself by hurting someone; be the one who says enough, and when you are the one corrected, listen instead of mocking.",
+    "lessonBn": "আপনার কোনো আড্ডার আনন্দ যেন কাউকে কষ্ট দিয়ে না হয়; থামতে বলার মানুষটা আপনিই হোন, আর কেউ আপনার ভুল ধরিয়ে দিলে উপহাস না করে শুনুন।"
   }
 };
 

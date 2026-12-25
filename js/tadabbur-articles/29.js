@@ -1951,6 +1951,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "29:29": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the First Charge",
+          "bn": "প্রথম অভিযোগের পরে"
+        },
+        "p": [
+          {
+            "en": "A'innakum la-ta'tuna ar-rijala wa taqta'una as-sabila wa ta'tuna fi nadikumu al-munkar: do you indeed come to men, and cut the road, and commit what is wrong in your gathering? Lut (AS) is still speaking to his people, and his question holds three charges. The first repeats 29:28 in the Qur'an's own plain words. The reflections on 7:80, 27:56 and 29:28 have dealt with it, and nothing is added here. This page stays with the other two, the road and the gathering.",
+            "bn": "আ-ইন্নাকুম লাতা'তূনার রিজালা ওয়া তাকতাঊনাস সাবীলা ওয়া তা'তূনা ফী নাদীকুমুল মুনকার: তোমরা কি পুরুষদের কাছে যাও, পথ কেটে দাও, আর নিজেদের মজলিসে মন্দ কাজ কর? লূত (আঃ) এখনো নিজের সম্প্রদায়ের সঙ্গেই কথা বলছেন। তাঁর প্রশ্নে অভিযোগ তিনটি। প্রথমটি ২৯:২৮ আয়াতের কথাই, কুরআনের নিজের সাদামাটা ভাষায় আবার বলা। ৭:৮০, ২৭:৫৬ ও ২৯:২৮ আয়াতের আলোচনায় সে কথা হয়ে গেছে, এখানে নতুন কিছু যোগ করা হচ্ছে না। এই পাতা থাকবে বাকি দুটি নিয়ে: পথ আর মজলিস।"
+          },
+          {
+            "en": "Both of those charges touch other people in an ordinary place. A road belongs to everyone who has to travel it, and a gathering is where neighbours sit down together. As-Sa'di sums up this people briefly: along with their shirk they had joined the indecency, the cutting of the road, and the spread of wrongs in their gatherings. On his wording, then, the wrong was no rare lapse. It had spread through the very places where they met.",
+            "bn": "এই দুই অভিযোগই অন্য মানুষকে ছুঁয়ে যায়, আর ছুঁয়ে যায় খুব চেনা জায়গায়। পথ তো সবার, যাকেই চলতে হয় তার। আর মজলিসে পাড়াপড়শি একসঙ্গে বসে। সা'দী এক বাক্যে এই সম্প্রদায়ের অবস্থা বলে দেন: শিরকের সঙ্গে তারা জুড়ে নিয়েছিল অশ্লীল কাজ, পথ কাটা, আর মজলিসে মজলিসে মন্দ কাজের ছড়াছড়ি। তাঁর কথা থেকে বোঝা যায়, অন্যায়টা হঠাৎ এক-আধবারের পা পিছলানো ছিল না। যেখানে তারা একসঙ্গে বসত, ঠিক সেখানেই তা ছড়িয়ে পড়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Cutting the Road Meant",
+          "bn": "পথ কাটা মানে কী"
+        },
+        "p": [
+          {
+            "en": "Taqta'una as-sabil is literally you cut the road, and the commentators do not agree on what was cut. Some take it as robbery. Ibn Kathir says they stood in people's way, killed them and took their property. Al-Qurtubi gives the same sense first, that they were highway robbers, and names Ibn Zayd for it. On this reading a traveller set out with his goods and his life, and near this town he could lose both.",
+            "bn": "তাকতাঊনাস সাবীল কথাটার আক্ষরিক অর্থ তোমরা পথ কেটে দাও। কী কাটা হতো, তা নিয়ে তাফসীরকারেরা একমত নন। এক পক্ষ বলেন, এ হলো ডাকাতি। ইবন কাসীরের ভাষায়, তারা মানুষের পথ আগলে দাঁড়াত, তাদের হত্যা করত, মালামাল কেড়ে নিত। কুরতুবীও প্রথমে এই অর্থই দেন: তারা ছিল পথের ডাকাত। কথাটা তিনি ইবন যায়েদের নামে আনেন। এ ব্যাখ্যায় মুসাফির ঘর থেকে বেরোত প্রাণ আর মালপত্র নিয়ে, আর এই জনপদের কাছে এসে দুটোই খোয়াতে পারত।"
+          },
+          {
+            "en": "Others look at how travellers were wronged. At-Tabari explains that they cut off those who travelled past them by their evil conduct, which they practised on strangers who came to their land, and the report he gives from Ibn Zayd carries this sense, not robbery. Al-Baghawi says the same and adds the result: people gave up passing that way. The road could be cut, then, without anyone's purse being taken.",
+            "bn": "আরেক পক্ষের নজর মুসাফিরদের উপর জুলুমের দিকে। তাবারী বলেন, পাশ দিয়ে যাওয়া মুসাফিরদের তারা নিজেদের মন্দ আচরণ দিয়ে আটকে দিত, আর সে আচরণ করত তাদের দেশে আসা অচেনা লোকদের সঙ্গে। ইবন যায়েদের যে বর্ণনা তিনি আনেন, তাতেও এই অর্থ, ডাকাতির কথা নয়। বাগাভীও একই কথা বলেন, সঙ্গে জানান ফল কী হয়েছিল: মানুষ ওই পথে যাওয়াই ছেড়ে দিল। তার মানে, কারও থলেতে হাত না দিয়েও পথ কেটে দেওয়া যেত।"
+          },
+          {
+            "en": "A third reading takes the road as a figure, the road of offspring, cut when men turned away from women. Al-Qurtubi relays it and brings Wahb ibn Munabbih's words for it; al-Baghawi passes it on with only it is said. Al-Qurtubi then declines to choose: perhaps, he says, all of it was found in them. This page leaves it there too. In the first two readings, a road that belonged to every traveller had been spoiled by the people living beside it.",
+            "bn": "তৃতীয় ব্যাখ্যায় পথ কথাটা রূপক। এ হলো বংশধারার পথ, নারীদের দিক থেকে পুরুষেরা মুখ ফিরিয়ে নেওয়ায় যা কাটা পড়ে। কুরতুবী মতটি উল্লেখ করে এর পক্ষে ওয়াহব ইবন মুনাব্বিহের কথা আনেন। বাগাভী শুধু 'বলা হয়' বলে এটি জানান। কুরতুবী এরপর কোনো একটি বেছে নেন না। তিনি বলেন, হয়তো সবগুলোই তাদের মধ্যে ছিল। এই পাতাও কথাটা সেখানেই রেখে দিচ্ছে। প্রথম দুই ব্যাখ্যায় দেখা যায়, যে পথ ছিল সব মুসাফিরের, পথের ধারের বাসিন্দারাই তা নষ্ট করে দিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Place Where They Talked",
+          "bn": "যেখানে বসে কথা হতো"
+        },
+        "p": [
+          {
+            "en": "The third charge has its own location, fi nadikum, in your gathering. Al-Baghawi lists three related words, nadi, nadiyy and muntada, and gives them one meaning: the place where a people sit and talk. At-Tabari carries the same sense from Ibn 'Abbas (RA), in your sittings. The sister word nadiyy appears in 19:73, where the deniers boast of having the finer company, and the reflection there follows the word itself. Here the company is not praised but questioned.",
+            "bn": "তৃতীয় অভিযোগের সঙ্গে জায়গার নামও আছে: ফী নাদীকুম, তোমাদের মজলিসে। বাগাভী কাছাকাছি তিনটি শব্দ পাশাপাশি রাখেন, নাদী, নাদিয়্য ও মুনতাদা। তিনটির অর্থ তাঁর কাছে এক: মানুষ যেখানে বসে আর কথাবার্তা বলে। তাবারী ইবন আব্বাস (রাঃ) থেকেও এই অর্থ আনেন: তোমাদের বৈঠকগুলোতে। একই পরিবারের শব্দ নাদিয়্য এসেছে ১৯:৭৩ আয়াতে। সেখানে অস্বীকারকারীরা বড়াই করে, তাদের আসরটাই নাকি বেশি সুন্দর। শব্দটির আলোচনা সেখানেই আছে। এখানে মজলিসের প্রশংসা নেই, আছে তাকে নিয়ে প্রশ্ন।"
+          },
+          {
+            "en": "Then comes al-munkar, the wrong, and the verse does not say which wrong it was, as Ma'arif al-Qur'an points out. Al-Muyassar keeps the word broad: wrong deeds such as making fun of people, pelting those who pass, and hurting them with words and acts that are not fitting. These are examples, and they close no list. Yet the question of what happened there was put to the Prophet ﷺ himself, by Umm Hani (RA), the daughter of Abu Talib.",
+            "bn": "এরপর আসে আল-মুনকার, মন্দ কাজ। কোন মন্দ কাজ, আয়াত তা বলে না, মাআরিফুল কুরআন সেটা ধরিয়ে দেয়। মুয়াসসারও শব্দটা খোলা রাখে: নানা মন্দ কাজ, যেমন মানুষকে নিয়ে ঠাট্টা করা, পথচারীদের দিকে ঢিল ছোড়া, অশোভন কথায় ও কাজে তাদের কষ্ট দেওয়া। এগুলো উদাহরণ, তালিকা এখানেই শেষ নয়। তবু সেখানে আসলে কী হতো, এ প্রশ্ন স্বয়ং নবী ﷺ-এর কাছে পৌঁছেছিল। প্রশ্নটি করেছিলেন আবু তালিবের মেয়ে উম্মে হানী (রাঃ)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Umm Hani Asked",
+          "bn": "উম্মে হানী যা জানতে চাইলেন"
+        },
+        "p": [
+          {
+            "en": "At-Tirmidhi (3190) records her report about these very words of the verse. The Prophet ﷺ said: \"They would throw pebbles at people of the land and make a mockery of them.\" At-Tirmidhi grades it hasan, and adds that it is known only from Hatim ibn Abi Saghira, from Simak. At-Tabari, al-Baghawi, al-Qurtubi and Ibn Kathir all bring her report to this verse. In al-Baghawi's telling she asked outright what the wrong was that they used to commit.",
+            "bn": "আয়াতের ঠিক এই কথাগুলো নিয়েই উম্মে হানী (রাঃ)-এর বর্ণনা এসেছে তিরমিযীতে (৩১৯০)। নবী ﷺ বললেন: \"তারা জমিনের মানুষের দিকে কঙ্কর ছুড়ত আর তাদের নিয়ে উপহাস করত।\" তিরমিযী হাদীসটিকে হাসান বলেছেন। সঙ্গে জানিয়েছেন, এটি জানা যায় শুধু সিমাক থেকে হাতিম ইবন আবী সাগীরার সূত্রে। তাবারী, বাগাভী, কুরতুবী ও ইবন কাসীর, চারজনই তাঁর বর্ণনাটি এ আয়াতের আলোচনায় এনেছেন। বাগাভীর বর্ণনায় উম্মে হানী সোজাসুজি জিজ্ঞেস করেছিলেন, তারা যে মন্দ কাজটা করত সেটা কী।"
+          },
+          {
+            "en": "The answer is short, and it names two things, pebbles and mockery. One strikes the body and the other strikes a person's honour, and both were aimed at people who were only going by. Early commentators say the same of the stones. 'Ikrima said they used to harm the people of the road, pelting whoever passed them. As-Suddi said they pelted everyone who passed, and that this was the munkar.",
+            "bn": "উত্তরটা ছোট, আর তাতে দুটি জিনিসের নাম আছে: কঙ্কর আর উপহাস। একটা লাগে শরীরে, অন্যটা লাগে মানুষের সম্মানে। আর দুটোই ছোড়া হতো এমন মানুষের দিকে, যারা শুধু পাশ দিয়ে যাচ্ছিল। ঢিলের ব্যাপারে প্রথম যুগের তাফসীরকারদের কথাও একই। ইকরিমা বলেন, তারা পথের মানুষকে কষ্ট দিত, যে-ই পাশ দিয়ে যেত তার দিকে ঢিল ছুড়ত। সুদ্দী বলেন, পাশ দিয়ে যাওয়া প্রত্যেককেই তারা ঢিল মারত, আর এটাই ছিল সেই মুনকার।"
+          },
+          {
+            "en": "At-Tabari weighs the opinions and chooses this one. The view closest to being right, he says, is that the words mean: you pelt those who pass by you in your gatherings, and you make fun of them. His reason is the report from the Messenger of Allah ﷺ which he has just given. So where a reader may brace for something darker, the reading at-Tabari prefers shows people sitting together, pelting a stranger and laughing at him.",
+            "bn": "মতগুলো যাচাই করে তাবারী এটিই বেছে নেন। তাঁর মতে সঠিকের সবচেয়ে কাছাকাছি অর্থ হলো: তোমরা নিজেদের মজলিসে বসে পথচারীদের দিকে ঢিল ছোড় আর তাদের নিয়ে ঠাট্টা কর। কারণ হিসেবে তিনি দেখান রাসূলুল্লাহ ﷺ থেকে আসা সেই বর্ণনা, যা তিনি একটু আগেই এনেছেন। পাঠক হয়তো এখানে আরও অন্ধকার কিছুর জন্য মন শক্ত করে রাখেন। অথচ তাবারীর পছন্দের ব্যাখ্যায় দেখা যায় একদল মানুষ একসঙ্গে বসে অচেনা একজনের দিকে ঢিল ছুড়ছে, আর তাকে নিয়ে হাসছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Answers Beside It",
+          "bn": "পাশে রাখা অন্য উত্তর"
+        },
+        "p": [
+          {
+            "en": "Other early authorities understood the munkar differently, and their view should stand as theirs. Mujahid and Qatada, in at-Tabari, took it to be the indecency itself, committed in their gatherings, and Ibn Kathir and al-Baghawi relay Mujahid too. What this reading adds is the openness: a wrong that people usually hide was done in company. The reflection on 27:54 follows that loss of shame, so it is enough to record that these two heard it in this verse as well.",
+            "bn": "প্রথম যুগের আরও কয়েকজন মুনকার শব্দটি অন্যভাবে বুঝেছেন, আর তাঁদের মত তাঁদের নামেই থাকা উচিত। তাবারীর বর্ণনায় মুজাহিদ ও কাতাদা বলেন, এ হলো সেই অশ্লীল কাজটাই, যা তারা মজলিসে করত। মুজাহিদের কথা ইবন কাসীর ও বাগাভীও এনেছেন। এ ব্যাখ্যায় বাড়তি যা আছে তা হলো প্রকাশ্যতা। মানুষ যে অন্যায় সাধারণত লুকিয়ে রাখে, তা হতো সবার সামনে। লজ্জা হারানোর সেই কথা ২৭:৫৪ আয়াতের আলোচনায় আছে। এখানে এটুকু জানানোই যথেষ্ট যে এ দুজন এই আয়াতেও সে অর্থ পেয়েছেন।"
+          },
+          {
+            "en": "'A'isha (RA) and al-Qasim ibn Muhammad spoke of coarse behaviour in those sittings. Some commentaries add longer lists of habits. They come without any grading, and a reader could easily turn them into a checklist for judging the people around him, so they are left out here. The difference itself stays open. At-Tabari chooses one answer because of the hadith, while Ibn Kathir, after listing several, says that all of it used to come from them.",
+            "bn": "আয়েশা (রাঃ) ও কাসিম ইবন মুহাম্মাদ বলেছেন সেই বৈঠকের অভব্য আচরণের কথা। কোনো কোনো তাফসীরে অভ্যাসের আরও লম্বা তালিকা আছে। সেসবের সঙ্গে কোনো মান বলা নেই। তার উপর, পাঠক সহজেই সেগুলোকে আশপাশের মানুষকে বিচার করার ফর্দ বানিয়ে ফেলতে পারেন। তাই এখানে সেগুলো বাদ রাখা হলো। মতভেদটা অবশ্য খোলাই থাকে। তাবারী হাদীসের কারণে একটি উত্তর বেছে নেন। আর ইবন কাসীর কয়েকটি মত জানিয়ে বলেন, এর সবই তাদের কাছ থেকে ঘটত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When One Voice Objected",
+          "bn": "একজন যখন আপত্তি তুললেন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir adds a detail that widens the charge from the doers to the whole circle. In their gatherings they said and did what was not fitting, la yunkiru ba'duhum 'ala ba'd, none of them objecting to another over any of it. His verb echoes the verse's noun: the munkar was there, and nobody called it munkar. A person could sit in such a circle, throw nothing, and still have said nothing.",
+            "bn": "ইবন কাসীর এমন একটা কথা যোগ করেন, যাতে অভিযোগটা শুধু যারা করত তাদের উপর থাকে না, গোটা আসরের উপর এসে পড়ে। মজলিসে তারা অশোভন কথা বলত, অশোভন কাজ করত, আর লা ইউনকিরু বা'দুহুম আলা বা'দ, এর কোনোটাতেই কেউ কাউকে আপত্তি জানাত না। তাঁর ক্রিয়াটি আয়াতের শব্দেরই প্রতিধ্বনি: মুনকার সামনেই ছিল, অথচ কেউ তাকে মুনকার বলেনি। এমন আসরে বসে কেউ হয়তো নিজে একটা ঢিলও ছোড়েনি, কিন্তু মুখও খোলেনি।"
+          },
+          {
+            "en": "One voice did object. Al-Baghawi uses the same verb of Lut (AS): his people gave their answer when he objected, ankara, to the ugly things they did. As-Sa'di describes how he went about it. He advised them sincerely, and made clear to them how ugly these things were in themselves and what severe punishment they lead to. So he gave them reasons along with the warning. They did not hold back, as-Sa'di says, and they did not take heed.",
+            "bn": "আপত্তি একজন করেছিলেন। লূত (আঃ)-এর বেলায় বাগাভী ঠিক এই ক্রিয়াটিই ব্যবহার করেন: তিনি যখন তাদের কুৎসিত কাজগুলোতে আপত্তি জানালেন, আনকারা, তখনই তারা ওই জবাব দিল। কীভাবে তিনি তা করেছিলেন, সা'দী তার বিবরণ দেন। তিনি তাদের নসিহত করলেন। বুঝিয়ে দিলেন কাজগুলো নিজে থেকেই কত কুৎসিত, আর তার পরিণামে কত কঠিন শাস্তি আসে। অর্থাৎ শুধু ভয় দেখাননি, কারণও বলেছেন। সা'দী বলেন, তারা থামল না, উপদেশও নিল না।"
+          },
+          {
+            "en": "Al-Muyassar draws the lesson, noted also at 29:28: people may not gather upon a wrong that Allah and His Messenger have forbidden. Later the surah returns to the word. In 29:45 the prayer restrains from al-fahsha' and al-munkar, the indecent and the wrong, close to the two names in Lut's charge, al-fahisha in 29:28 and al-munkar here. That link is this page's own observation, not something the commentaries read here say. It suggests where the strength to object can be renewed: in standing before Allah.",
+            "bn": "মুয়াসসার শিক্ষাটা টেনে দেয়, যা ২৯:২৮ আয়াতের আলোচনাতেও এসেছে: আল্লাহ ও তাঁর রাসূল যা নিষেধ করেছেন, এমন মন্দ কাজে মানুষের একজোট হওয়া জায়েয নয়। সূরা পরে আবার এই শব্দে ফিরে আসে। ২৯:৪৫ আয়াতে নামাজ ফিরিয়ে রাখে আল-ফাহশা ও আল-মুনকার থেকে, অশ্লীল ও মন্দ কাজ থেকে। লূত (আঃ)-এর অভিযোগের দুটি শব্দও এর খুব কাছাকাছি: ২৯:২৮ আয়াতে আল-ফাহিশা, আর এখানে আল-মুনকার। এই মিল এ পাতার নিজের পর্যবেক্ষণ, এখানে পড়া তাফসীরগুলোর কথা নয়। আপত্তি করার শক্তি কোথায় নতুন করে পাওয়া যায়, মিলটা তার ইশারা দেয়: আল্লাহর সামনে দাঁড়িয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Daring Him to Bring It",
+          "bn": "নিয়ে এসো দেখি সেই আযাব"
+        },
+        "p": [
+          {
+            "en": "Fa-ma kana jawaba qawmihi illa an qalu: his people's only answer was to say, bring us Allah's punishment, if you are of the truthful. Al-Baghawi says they said it in mockery, istihza'an. Ibn Kathir puts it down to their disbelief, their mockery and their stubbornness. Set beside the hadith, the habit looks the same. A gathering that laughed at strangers now laughs at the man who asked it to stop.",
+            "bn": "ফামা কানা জাওয়াবা কাওমিহী ইল্লা আন কালূ: তাঁর সম্প্রদায়ের জবাব ছিল শুধু এটুকুই, তুমি সত্যবাদী হলে আমাদের উপর আল্লাহর আযাব নিয়ে এসো। বাগাভী বলেন, কথাটা তারা বলেছিল ইসতিহযাআন, উপহাস করে। ইবন কাসীর এর পেছনে দেখেন তাদের কুফর, উপহাস আর একগুঁয়েমি। হাদীসটির পাশে রাখলে অভ্যাসটা একই মনে হয়। যে মজলিস অচেনা পথচারীদের নিয়ে হাসত, এখন তা হাসছে সেই মানুষটিকে নিয়ে, যিনি তাদের থামতে বলেছিলেন।"
+          },
+          {
+            "en": "At-Tabari spells out the dare: bring the punishment you promise us, if you are truthful in what you say and keep what you promise. Al-Qurtubi hears denial in it: that will not happen, and he has no power to do it. He adds that they said this only because they were set on believing him a liar, since a merely stubborn person would not, by nature, say such a thing. Ibn Kathir names stubbornness among the causes; al-Qurtubi looks to a settled disbelief beneath it.",
+            "bn": "তাবারী তাদের কথাটা খুলে বলেন: যে শাস্তির ভয় দেখাচ্ছ তা নিয়ে এসো, যদি তোমার কথা সত্য হয় আর তুমি ওয়াদা পূরণ করার লোক হও। কুরতুবী এতে শোনেন সরাসরি অস্বীকার: এমন কিছু হবে না, আর তা আনার ক্ষমতাও তার নেই। কুরতুবী আরও বলেন, লূত (আঃ)-কে মিথ্যাবাদী ধরে নেওয়ার বিশ্বাসে তারা অটল ছিল বলেই এমন কথা বলেছে। শুধু একগুঁয়ে মানুষ স্বভাবত এমন কথা বলে না। অর্থাৎ ইবন কাসীর কারণগুলোর মধ্যে একগুঁয়েমিও রাখেন, আর কুরতুবী তার নিচে দেখেন পাকাপোক্ত অবিশ্বাস।"
+          },
+          {
+            "en": "The reflection on 27:56 compares the different replies this people gave, and those on 18:55 and 26:202 look at the wider habit of daring a messenger to bring the punishment. What stands out here is what comes next. Lut (AS) does not trade taunts with them or answer the dare. In 29:30 he turns to his Lord and asks for help, and the matter is left with Allah.",
+            "bn": "এই সম্প্রদায় নানা জায়গায় যে নানা জবাব দিয়েছে, ২৭:৫৬ আয়াতের আলোচনায় সেগুলো পাশাপাশি রাখা আছে। আর রাসূলকে আযাব নিয়ে আসতে বলার পুরোনো অভ্যাসের কথা আছে ১৮:৫৫ ও ২৬:২০২ আয়াতের আলোচনায়। এখানে চোখে পড়ে এর পরের মুহূর্তটা। লূত (আঃ) তাদের সঙ্গে পাল্টা বিদ্রূপে নামেন না, চ্যালেঞ্জের জবাবও দেন না। ২৯:৩০ আয়াতে তিনি ফেরেন নিজের রবের দিকে, তাঁর কাছেই সাহায্য চান। বিষয়টা থাকে আল্লাহর হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Leave to Harm Anyone",
+          "bn": "কারও ক্ষতির অনুমতি নেই"
+        },
+        "p": [
+          {
+            "en": "This has to be said plainly. The verse tells what one messenger said to one people in the past, and how they answered him. It gives no one leave to harm, mock, threaten or expose any living person or community, and it hands no one the task of punishing. Mocking people is itself part of the munkar the hadith names here. Whoever uses this story to ridicule or frighten others is doing what that gathering did, and is not standing where Lut (AS) stood.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জানায়, অতীতে একজন রাসূল একটি সম্প্রদায়কে কী বলেছিলেন আর তারা কী জবাব দিয়েছিল। আজ বেঁচে থাকা কোনো মানুষ বা জনগোষ্ঠীর ক্ষতি করার, তাদের নিয়ে উপহাস করার, হুমকি দেওয়ার বা তাদের গোপন কথা ফাঁস করার অনুমতি এ আয়াত কাউকে দেয় না। শাস্তি দেওয়ার ভারও কারও হাতে তুলে দেয় না। মানুষকে নিয়ে উপহাস করাটা তো নিজেই সেই মুনকারের অংশ, হাদীস এখানে যার কথা বলেছে। যে এই কাহিনি দিয়ে অন্যকে বিদ্রূপ করে বা ভয় দেখায়, সে ওই মজলিসের কাজটাই করছে। লূত (আঃ) যেখানে দাঁড়িয়েছিলেন, সে সেখানে দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "His own manner gives the measure, and the reflection on 29:28 follows how he spoke to his people and not about them. The travellers matter here as well. The verse counts what was done to the road as a wrong without a word about who the travellers were. They were owed safety simply because they were passing. The reflection on 49:11 gathers what the Qur'an tells believers about ridicule.",
+            "bn": "মাপকাঠি হলো তাঁর নিজের আচরণ। তিনি কথা বলেছেন সরাসরি তাদের সঙ্গেই, আড়ালে তাদের নিয়ে নয়। ২৯:২৮ আয়াতের আলোচনায় সে কথা আছে। এখানে মুসাফিরদের কথাও ভাবার মতো। পথের উপর যা করা হতো, আয়াত তাকে অন্যায় বলে গুনেছে, অথচ সেই মুসাফিররা কারা ছিল সে বিষয়ে একটা কথাও বলেনি। নিরাপত্তা তাদের পাওনা ছিল শুধু এ কারণে যে তারা পথ দিয়ে যাচ্ছিল। উপহাস নিয়ে কুরআন মুমিনদের কী বলে, তা ৪৯:১১ আয়াতের আলোচনায় একসঙ্গে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Pays for Our Laughter",
+          "bn": "আমাদের হাসির দাম দেয় কে"
+        },
+        "p": [
+          {
+            "en": "Sitting together by a road is not what is condemned. In a report from Abu Sa'id al-Khudri (RA) in al-Bukhari (6229), quoted in the reflection on 24:30, the Prophet ﷺ warned people against sitting on the roads. When they said they had nowhere else to talk, he told them to give the road its right, and that right includes holding back harm and returning greetings. The commentaries read here do not attach it to this verse, yet it shows a gathering set right: whoever passes has a greeting returned, not pebbles thrown.",
+            "bn": "পথের ধারে একসঙ্গে বসাটাই যে দোষের, তা নয়। বুখারীতে (৬২২৯) আবু সাঈদ খুদরী (রাঃ)-এর একটি বর্ণনা আছে, ২৪:৩০ আয়াতের আলোচনায় তার পুরো ভাষ্য দেওয়া আছে। সেখানে নবী ﷺ মানুষকে পথে বসার ব্যাপারে সতর্ক করেন। তারা জানাল, কথাবার্তার জন্য তাদের আর কোনো জায়গা নেই। তখন তিনি পথের হক আদায় করতে বললেন। সেই হকের মধ্যে আছে কাউকে কষ্ট না দেওয়া আর সালামের জবাব দেওয়া। এখানে পড়া তাফসীরগুলো হাদীসটিকে এ আয়াতের সঙ্গে জোড়ে না। তবু এতে দেখা যায় শুধরে নেওয়া এক মজলিসের চেহারা: পথচারী সেখানে সালামের জবাব পায়, ঢিল নয়।"
+          },
+          {
+            "en": "My own gathering may be a tea stall, a lunch table or a group on a phone. People pass through it every day: a new colleague, a boy with another accent, someone whose photo has just been shared. We laugh, and that person pays. Whose name did I laugh at this week, and would I have said it to his face? When a joke turns cruel, can I be the person who says enough? And if someone says it to me, may I listen, and not answer with another laugh.",
+            "bn": "আমার মজলিস হতে পারে চায়ের দোকান, দুপুরের খাবারের টেবিল কিংবা ফোনের কোনো গ্রুপ। প্রতিদিনই সেখান দিয়ে কেউ না কেউ যায়: অফিসে নতুন আসা সহকর্মী, অন্য এলাকার টানে কথা বলা ছেলেটা, এইমাত্র যার ছবি শেয়ার হলো সেই মানুষটা। আমরা হাসি, দাম দেয় সে। এ সপ্তাহে কার নাম নিয়ে আমি হেসেছি? তার সামনে কি কথাটা বলতে পারতাম? ঠাট্টা যখন নিষ্ঠুর হয়ে ওঠে, আমি কি বলতে পারি, এবার থাক? আর কেউ যদি আমাকেই কথাটা বলে, আমি যেন শুনি, আরেক দফা হেসে যেন উড়িয়ে না দিই।"
+          }
+        ]
+      }
+    ]
+  },
   "29:31": {
     "sections": [
       {
