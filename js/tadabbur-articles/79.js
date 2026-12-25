@@ -159,6 +159,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "79:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "Rope Hidden in a Verb",
+          "bn": "ক্রিয়ার ভেতরে দড়ির টান"
+        },
+        "p": [
+          {
+            "en": "Wa-n-nashitati nashta: and by those who loosen, with a gentle loosening. That is the sense several commentators put first. Like the oath before it, the verse is two words, the second from the same root as the first. How the five oaths run together, and what they affirm, is told in the article on 79:1. This one follows a single verb, nashata. In the usage the commentators quote it can mean to tie, to untie, to pull, or to move off briskly, and each answer about who is meant rests on one of those senses.",
+            "bn": "ওয়ান নাশিতাতি নাশতা: শপথ তাদের, যারা আলতো করে বাঁধন খোলে। কয়েকজন তাফসীরকার এই অর্থটাই আগে রেখেছেন। আগের শপথের মতো এ আয়াতও মাত্র দুটি শব্দের, দ্বিতীয়টি এসেছে প্রথমটিরই ধাতু থেকে। পাঁচটি শপথ কীভাবে একসঙ্গে চলে আর কোন কথা পাকা করে, তা আছে ৭৯:১ আয়াতের লেখায়। এই লেখা চলবে একটিমাত্র ক্রিয়া ধরে: নাশাতা। তাফসীরকারেরা যে আরবি ব্যবহার তুলে ধরেন, তাতে এর মানে হতে পারে বাঁধা, খোলা, টানা, আবার চটপট বেরিয়ে পড়াও। এরা কারা, সেই প্রশ্নের একেকটি জবাব দাঁড়িয়ে আছে একেকটি অর্থের উপর।"
+          },
+          {
+            "en": "Al-Farra', whose remark at-Tabari, al-Qurtubi and al-Baghawi all carry, noticed a difficulty. What he had heard from the Arabs for untying was a longer form, unshita, as in their saying, as though loosed from a tether. The shorter verb, the one in this verse, he knew as tying. In the wording at-Tabari and al-Qurtubi give, if you tie the rope on a camel's foreleg you have done nasht, and if you undo it you have done inshat. Heard strictly that way, a nashit is the one who ties the rope, not the one who frees it.",
+            "bn": "ফাররা এখানে একটা খটকা ধরেছিলেন। তাঁর কথাটা তাবারী, কুরতুবী ও বাগাভী তিনজনই এনেছেন। আরবদের মুখে বাঁধন খোলার জন্য তিনি শুনেছেন একটু লম্বা রূপটি, উনশিতা। যেমন তারা বলে, যেন দড়ির বাঁধন থেকে ছাড়া পেল। আর আয়াতের ছোট রূপটি তিনি চিনতেন বাঁধা অর্থে। তাবারী ও কুরতুবীর ভাষ্যে, উটের সামনের পায়ে দড়ি বাঁধলে সেটা নাশত, আর দড়ি খুলে দিলে সেটা ইনশাত। কথাটা হুবহু ধরলে নাশিত সে-ই, যে দড়ি বাঁধে। যে খোলে, সে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Knot Made to Open",
+          "bn": "খোলার জন্যই বাঁধা গেরো"
+        },
+        "p": [
+          {
+            "en": "Abu Zayd heard the pair much as al-Farra' did, but he names the knot. Nashattu al-habl, he says, means I tied the rope with an unshutah, and anshattuhu means I undid it. Al-Qurtubi explains the unshutah as a knot that comes undone easily when it is pulled, like the knot in a drawstring: in English, a slip knot. He connects its name with nasht in the sense of a quick pull. Tying, pulling and undoing therefore meet in one short length of cord, fastened in such a way that a tug will free it.",
+            "bn": "আবু যায়দও জোড়াটা প্রায় একইভাবে শুনেছেন, তবে তিনি গেরোটার নাম বলে দেন। নাশাততুল হাবলা মানে দড়িতে উনশূতা দিয়ে গেরো দিলাম, আর আনশাততুহু মানে সেটা খুলে দিলাম। কুরতুবী বুঝিয়ে দেন, উনশূতা এমন গেরো, যা টান দিলে সহজেই খুলে যায়, যেমন পাজামার ফিতার গেরো। বাংলায় আমরা একে বলি ফসকা গেরো। নামটাকে তিনি মেলান নাশতের সঙ্গে, যার এক অর্থ চট করে টান দেওয়া। তাহলে বাঁধা, টানা আর খোলা, তিনটিই এসে মেলে এক টুকরো দড়িতে। গেরোটা দেওয়াই হয় এমনভাবে, যাতে টান পড়লে খোলে।"
+          },
+          {
+            "en": "That leaves room for the reading of angels who untie. After al-Layth's examples al-Qurtubi relays that, as it is said, nashata is also used in the sense of anshata, two ways of speaking with one meaning. On that basis, he adds, the saying of Ibn Abbas (RA) that he placed first holds good. Al-Baghawi brings al-Khalil, who joins the senses in another way: nasht and inshat are both your drawing a thing towards yourself until it comes loose. On his account the pull is what opens the knot.",
+            "bn": "এতে বাঁধন খোলা ফেরেশতাদের ব্যাখ্যার জন্যও জায়গা থাকে। লাইসের উদাহরণগুলোর পর কুরতুবী জানান, এমনও বলা হয় যে নাশাতা আর আনশাতা একই অর্থে চলে, দুই রকম বলার ধরন মাত্র। তিনি যোগ করেন, এই হিসাবে ইবন আব্বাস (রাঃ)-এর যে কথা তিনি সবার আগে এনেছেন, তা ঠিক দাঁড়ায়। বাগাভী আনেন খলীলের কথা, যিনি অর্থগুলোকে মেলান আরেকভাবে: নাশত আর ইনশাত দুটোই হলো কোনো জিনিস নিজের দিকে টানা, যতক্ষণ না তা খুলে আসে। তাঁর হিসাবে টানটাই গেরো খোলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As a Tether Is Loosed",
+          "bn": "উটের পায়ের দড়ি খোলার মতো"
+        },
+        "p": [
+          {
+            "en": "That saying, in al-Qurtubi's wording, is that the angels loosen the believer's soul and take it, as the tether is loosed from a camel's foreleg when it is undone. At-Tabari gives the same explanation as the view of some, and the chain he brings for it from Ibn Abbas has him say only: the angels. Al-Baghawi dwells on the manner. They undo it with a gentle undoing, he writes, as a tether is undone gently from the camel. Al-Muyassar says that they take the believers' souls with briskness and gentleness.",
+            "bn": "কুরতুবীর ভাষায় সেই কথাটি হলো: ফেরেশতারা মুমিনের রূহের বাঁধন খুলে তা গ্রহণ করেন, যেমন উটের সামনের পা থেকে দড়ি খুলে নেওয়া হয়। তাবারী একই ব্যাখ্যা আনেন একদল তাফসীরকারের মত হিসেবে। এর পক্ষে ইবন আব্বাস (রাঃ) থেকে যে সনদ তিনি দেন, তাতে তাঁর কথা শুধু এটুকু: ফেরেশতারা। বাগাভী জোর দেন ধরনটার উপর। তাঁরা খোলেন কোমলভাবে, উটের পা থেকে দড়ি যেমন আস্তে করে খোলা হয়। মুয়াসসার বলে, তাঁরা মুমিনদের রূহ কবজ করেন তৎপরতা আর কোমলতার সঙ্গে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an chooses another picture for the same act: untying the knot of something that holds water or air, so that it may be released easily. It calls this a metaphor for drawing out the souls of the believers gently. Al-Baghawi also recalls a phrase from the hadith, as if loosed from a tether, and quotes no more than that. Very close words in Sahih al-Bukhari (2276) describe a man, bitten or stung, who got up cured, an event told in the article on 17:82; they are about relief, not about this verse.",
+            "bn": "মাআরিফুল কুরআন একই কাজের জন্য আরেকটা ছবি বেছে নেয়: পানি বা বাতাস ভরা কোনো কিছুর মুখের গেরো খুলে দেওয়া, যাতে ভেতরের জিনিস সহজে বেরিয়ে আসে। সেখানে বলা হয়েছে, মুমিনের রূহ কোমলভাবে বের করে আনার এটা রূপক। বাগাভী হাদিসের একটা টুকরো কথাও মনে করিয়ে দেন, যেন বাঁধন থেকে ছাড়া পেল। এর বেশি তিনি উদ্ধৃত করেননি। সহীহ বুখারীতে (২২৭৬) খুব কাছাকাছি কথা আছে দংশনের শিকার এক মানুষের বেলায়, যে সেরে উঠে দাঁড়িয়েছিল। সেই ঘটনা ১৭:৮২ আয়াতের লেখায় বলা আছে। কথাটা স্বস্তি পাওয়ার, এ আয়াত নিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Soul Eager to Leave",
+          "bn": "বেরোতে উৎসুক এক রূহ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi both carry a second saying from Ibn Abbas, and in it the ones named are not angels at all. They are the souls of the believers, which at the time of death are lively and eager to come out. The reason given is that Paradise is shown to the believer before he dies. Al-Baghawi puts it that the soul is eager because of the honour it sees. The loosening is no longer something done to the soul; the soul itself is ready to go. This article adds nothing to that scene.",
+            "bn": "ইবন আব্বাস (রাঃ) থেকে আরেকটি কথা কুরতুবী ও বাগাভী দুজনেই এনেছেন, আর তাতে ফেরেশতাদের কথাই নেই। এরা মুমিনদের রূহ, মৃত্যুর সময় যারা বেরিয়ে আসতে চনমনে, উৎসুক। কারণ হিসেবে বলা হয়েছে: মৃত্যুর আগে মুমিনকে জান্নাত দেখানো হয়। বাগাভীর ভাষায়, যে সম্মান সে দেখে, তার জন্যই এই ব্যাকুলতা। বাঁধন খোলা তখন আর রূহের উপর করা কোনো কাজ থাকে না, রূহ নিজেই যেতে তৈরি। দৃশ্যটা নিয়ে এই লেখা এর বেশি কিছু যোগ করছে না।"
+          },
+          {
+            "en": "A further saying of Ibn Abbas, in al-Qurtubi, returns to the angels but not to the deathbed. They are called nashitat for their briskness, nashat: they go and come with Allah's command wherever it may be. So one Companion is reported with the loosing of a tether, with a soul glad to leave, and with messengers quick about their errand. Al-Qurtubi sets these down one after another, with the words from him also, and does not say that one of them cancels the rest.",
+            "bn": "কুরতুবীতে ইবন আব্বাস (রাঃ)-এর আরও একটি কথা আবার ফেরেশতাদের কাছে ফেরে, তবে মৃত্যুশয্যার পাশে নয়। তাঁদের নাশিতাত বলা হয়েছে তাঁদের নাশাত, অর্থাৎ তৎপরতার জন্য। আল্লাহর হুকুম যেখানেই হোক, তা নিয়ে তাঁরা যান আর আসেন। তাহলে একই সাহাবীর নামে পাওয়া যায় উটের বাঁধন খোলার ছবি, যেতে উৎসুক এক রূহের ছবি, আবার হুকুম পালনে চটপটে দূতদের ছবিও। কুরতুবী 'তাঁর থেকে আরও বর্ণিত' বলে কথাগুলো পরপর রাখেন। একটি অন্যগুলোকে বাতিল করে, এমন কথা বলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Drawn Up Like a Bucket",
+          "bn": "কুয়ার বালতির মতো টেনে তোলা"
+        },
+        "p": [
+          {
+            "en": "Others heard pulling in the verb, and heard it as hard. It is reported from Ali (RA), in al-Baghawi and al-Qurtubi, and in al-Qurtubi from Ibn Abbas too, that these are angels who draw out the souls of the disbelievers with distress and grief. The usage behind it is the well: nashattu ad-dalw, I drew up the bucket. As-Suddi, in at-Tabari, al-Qurtubi and al-Baghawi, spoke of the soul as it is drawn up from the feet, and he does not say whose soul.",
+            "bn": "অন্যরা ক্রিয়াটিতে শুনেছেন টান, আর সে টান কঠিন। বাগাভী ও কুরতুবীতে আলী (রাঃ) থেকে, আর কুরতুবীতে ইবন আব্বাস (রাঃ) থেকেও বর্ণিত আছে: এরা সেই ফেরেশতা, যাঁরা কাফেরদের রূহ টেনে বের করেন যন্ত্রণা আর বিষাদের মধ্যে। এর পেছনের ব্যবহারটা কুয়ার: নাশাততুদ দালওয়া, বালতি টেনে তুললাম। তাবারী, কুরতুবী ও বাগাভীতে সুদ্দী বলেছেন রূহের কথা, যখন তাকে পায়ের দিক থেকে টেনে তোলা হয়। কার রূহ, তা তিনি বলেননি।"
+          },
+          {
+            "en": "The same root knows an easy pull and a long one. Al-Qurtubi quotes al-Asma'i on wells: a bi'r anshat is a shallow one, whose bucket comes out in a single pull, while a bi'r nashut is one whose bucket does not come out until it has been pulled many times. Set side by side, the two wells suggest that the root alone does not settle how hard the drawing is. A reader has to notice which usage each commentator is leaning on.",
+            "bn": "একই ধাতু সহজ টানও চেনে, লম্বা টানও চেনে। কুয়া নিয়ে কুরতুবী আসমাঈর কথা আনেন। বি'র আনশাত হলো অগভীর কুয়া, যার বালতি এক টানেই উঠে আসে। আর বি'র নাশূত হলো এমন কুয়া, যার বালতি বারবার না টানলে ওঠে না। দুটি কুয়া পাশাপাশি রাখলে মনে হয়, টানটা কত কঠিন, তা শুধু ধাতু দিয়ে ঠিক হয় না। কোন তাফসীরকার কোন ব্যবহারের উপর ভর করছেন, পাঠককে তাই সেটা খেয়াল রাখতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Souls Are Meant",
+          "bn": "কাদের রূহের কথা"
+        },
+        "p": [
+          {
+            "en": "Here the commentators truly part. Al-Qurtubi closes his comment with two views that he leaves unnamed. On the first, 79:1 is for the disbelievers and 79:2 for the believers, because naz' is to pull with force and nasht is to pull with gentleness. On the second, both verses are about the disbelievers, and the two after them are about the believers as they part from this world. Al-Muyassar and Ma'arif al-Qur'an follow the first division, and al-Baghawi opens with it.",
+            "bn": "আসল মতভেদটা এখানে। কুরতুবী আলোচনা শেষ করেন দুটি মত দিয়ে, কার মত তা না বলেই। প্রথম মতে ৭৯:১ কাফেরদের জন্য আর ৭৯:২ মুমিনদের জন্য, কারণ নায মানে জোরে টানা আর নাশত মানে কোমলভাবে টানা। দ্বিতীয় মতে দুটি আয়াতই কাফেরদের নিয়ে, আর দুনিয়া ছেড়ে যাওয়ার সময়ের মুমিনদের কথা আছে তার পরের দুই আয়াতে। মুয়াসসার ও মাআরিফুল কুরআন প্রথম ভাগটিই ধরেছে, বাগাভীও সেটি দিয়েই শুরু করেন।"
+          },
+          {
+            "en": "As-Sa'di leaves two doors open in a single line. These are angels too, who draw the souls out with strength and briskness; or else the pulling of 79:1 is for the souls of the believers and the nasht of this verse for the souls of the disbelievers, the reverse of the first division above. He does not choose, and neither does this article. The difference shows how little the two words themselves say about whose soul is in view: the verse names no group.",
+            "bn": "সা'দী এক বাক্যেই দুটি পথ খোলা রাখেন। এরাও ফেরেশতা, যাঁরা রূহগুলো টেনে নেন শক্তি আর তৎপরতা দিয়ে। অথবা ৭৯:১ আয়াতের টান মুমিনদের রূহের জন্য, আর এ আয়াতের নাশত কাফেরদের রূহের জন্য। উপরের প্রথম ভাগটির এটা ঠিক উল্টো। তিনি কোনো একটি বেছে নেননি, এই লেখাও নিচ্ছে না। মতভেদটা দেখিয়ে দেয়, কার রূহের কথা হচ্ছে সে বিষয়ে শব্দ দুটি নিজে কত কম বলে। আয়াতে কোনো দলের নাম নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stars, Lassos, Restless Worries",
+          "bn": "তারা, ফাঁসদড়ি আর দুশ্চিন্তা"
+        },
+        "p": [
+          {
+            "en": "Some early voices named only death itself, and others looked elsewhere entirely. Mujahid said: death, which looses a person's soul. Qatada said: the stars, going from horizon to horizon, and al-Qurtubi adds al-Hasan and al-Akhfash. Ata and Ikrima said: lassos. Abu Ubayda, and Ata in another report, said: wild animals as they pass from land to land. Al-Baghawi supplies the usage behind several of these: the Arabs say nashata of someone who leaves a town in haste for another.",
+            "bn": "প্রথম যুগের কেউ কেউ শুধু মৃত্যুর নাম করেছেন, কেউ তাকিয়েছেন একেবারে অন্য দিকে। মুজাহিদ বলেছেন: মৃত্যু, যা মানুষের রূহের বাঁধন খোলে। কাতাদা বলেছেন: তারা, যেগুলো এক দিগন্ত থেকে আরেক দিগন্তে যায়। কুরতুবী এ দলে হাসান ও আখফাশের নামও যোগ করেন। আতা ও ইকরিমা বলেছেন: জন্তু ধরার ফাঁসদড়ি। আবু উবাইদা, আর আরেক বর্ণনায় আতাও, বলেছেন: বুনো জন্তু, যখন তারা এক এলাকা থেকে আরেক এলাকায় যায়। এর কয়েকটির পেছনের ব্যবহারটা বাগাভী দেখিয়ে দেন: কেউ তাড়াহুড়া করে এক শহর থেকে আরেক শহরে রওনা দিলে আরবরা বলে নাশাতা।"
+          },
+          {
+            "en": "At-Tabari gathers them under a broader definition: an-nashitat are those that go from place to place. Allah swore by all of them, he says, and singled out none, so angels, death, stars, lassos and wild cattle are all included, unless a proof that must be accepted shows that some are meant and not others. He even brings in worries, which drive a person about, and quotes Himyan ibn Quhafah: 'My worries have come to drive me here and there, now to Sham, now to Wasit' (our translation).",
+            "bn": "তাবারী সবগুলোকে জড়ো করেন আরও চওড়া এক সংজ্ঞার নিচে: নাশিতাত মানে যা এক জায়গা থেকে আরেক জায়গায় যায়। তাঁর কথায়, আল্লাহ এদের সবারই শপথ করেছেন, কাউকে আলাদা করে বেছে নেননি। তাই ফেরেশতা, মৃত্যু, তারা, ফাঁসদড়ি, বুনো গরু সবই এর ভেতরে। ব্যতিক্রম হবে কেবল তখন, যখন মেনে নিতেই হবে এমন কোনো প্রমাণ দেখাবে যে এদের কিছু উদ্দেশ্য, কিছু নয়। তিনি দুশ্চিন্তার কথাও আনেন, যা মানুষকে ছুটিয়ে বেড়ায়। উদ্ধৃত করেন হিমইয়ান ইবন কুহাফার কবিতা: 'আমার দুশ্চিন্তাগুলো আমাকে এদিক-ওদিক ছুটিয়ে মারছে, কখনো শামে, কখনো ওয়াসিতে' (আমাদের অনুবাদ)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Room Cannot See",
+          "bn": "ঘরের মানুষ যা দেখে না"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an adds a remark that many families will need. The smoothness in this verse, it says, is of the spirit and not of the physical experience. Sometimes the death of a righteous believer is delayed, and this should not be suspected to mean that he is suffering, although to the eye it may seem so. What comes before the believer's soul at that time, in its account, is reward, blessing and welcome news. Its remark on the opposite case, the end that only looks easy, is in the article on 79:1.",
+            "bn": "মাআরিফুল কুরআন এখানে এমন একটি কথা যোগ করে, যা অনেক পরিবারের দরকার হবে। এ আয়াতের সহজতা রূহের, দেহের উপর দিয়ে যা যায় তার নয়। কখনো কখনো নেককার মুমিনের মৃত্যু হতে দেরি হয়। চোখে তেমন মনে হলেও তা থেকে সন্দেহ করা ঠিক নয় যে তিনি কষ্ট পাচ্ছেন। সেখানকার বর্ণনায়, সে সময় মুমিনের রূহের সামনে আসে প্রতিদান, নেয়ামত আর সুসংবাদ। উল্টো দিকের কথাটা, অর্থাৎ যে মৃত্যু শুধু দেখতে সহজ, আছে ৭৯:১ আয়াতের লেখায়।"
+          },
+          {
+            "en": "What follows is this article's own reflection, not a commentator's. Anyone who has sat through a long night beside a parent knows how heavy the slowness can feel. On this reading, what was seen from the bedside was the body's part, and the verse speaks of a part that could not be seen. The length of those hours is not evidence against the person who was loved, and nobody needs to carry it as if it were. How it went with any particular soul is still something we are not told. We can ask mercy for them and leave the rest with Allah.",
+            "bn": "এর পরের কথাগুলো এ লেখার নিজস্ব ভাবনা, কোনো তাফসীরকারের নয়। মা বা বাবার শয্যার পাশে যিনি লম্বা রাত জেগেছেন, তিনি জানেন সেই ধীরতা বুকে কত ভারী হয়ে চাপে। এই ব্যাখ্যা ধরলে, পাশে বসে যা দেখা গেছে তা দেহের দিকটা। আয়াত বলছে আরেক দিকের কথা, যা চোখে দেখা যায়নি। ওই সময়টা কত লম্বা ছিল, তা প্রিয় মানুষটির বিপক্ষে কোনো প্রমাণ নয়। প্রমাণ ভেবে সেই বোঝা বয়ে বেড়ানোরও দরকার নেই। তবে নির্দিষ্ট কোনো রূহের সঙ্গে কী হয়েছে, তা আমাদের জানানো হয়নি। আমরা তাঁর জন্য রহমত চাইতে পারি, আর বাকিটা আল্লাহর হাতে ছেড়ে দিতে পারি।"
+          },
+          {
+            "en": "So the verse describes only what its words describe, a loosing or a drawing out that belongs to the unseen, and it licenses nothing against any living person or community. Nobody may read another's end from how he died, whether the death was slow or sudden, quiet or troubled, and nobody may pin any of these readings on a person they dislike. None of the commentaries read here attaches to the verse a hadith of the Prophet ﷺ about the taking of souls, and so none is quoted.",
+            "bn": "আয়াত তাই শুধু সেটুকুই বর্ণনা করে, যা তার শব্দে আছে: বাঁধন খোলা বা টেনে নেওয়া, যা গায়েবের বিষয়। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কে কীভাবে মারা গেলেন তা দেখে তাঁর পরিণতি পড়ে ফেলার অধিকার কারও নেই, মৃত্যুটা ধীরে হোক বা হঠাৎ, শান্ত হোক বা অস্থির। অপছন্দের কারও গায়ে এসব ব্যাখ্যার কোনোটি লাগিয়ে দেওয়ার অধিকারও নেই। এখানে পড়া তাফসীরগুলোর কোনোটিই রূহ কবজ নিয়ে নবী ﷺ-এর কোনো হাদিস এ আয়াতের সঙ্গে জোড়েনি। তাই কোনো হাদিস উদ্ধৃতও হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Firmly Tied, Ready to Open",
+          "bn": "শক্ত বাঁধন, খুলতেও তৈরি"
+        },
+        "p": [
+          {
+            "en": "The slip knot is worth keeping in mind after the grammar is forgotten. It holds all day, and it opens when the right end is pulled, because it was tied that way from the start. A life can be tied like that: love for those close to us, honest work, a home cared for, all held well, and none of it knotted so tightly that leaving would have to tear it. This closing section is the article's own reflection, not a commentator's reading of the verse.",
+            "bn": "শব্দের আলোচনা ভুলে গেলেও ফসকা গেরোর ছবিটা মনে রাখার মতো। সারা দিন সে ধরে রাখে, আবার ঠিক মাথাটায় টান পড়লে খুলে যায়। কারণ শুরু থেকেই সেভাবে বাঁধা। জীবনও এভাবে বাঁধা যায়। আপনজনের জন্য ভালোবাসা, সৎ রোজগার, যত্নে গড়া ঘর, সবই ভালো করে ধরা থাকবে। কিন্তু কোনোটির গেরো এত আঁটসাঁট হবে না যে যাওয়ার সময় ছিঁড়তে হয়। এই শেষ অংশটা এ লেখার নিজস্ব ভাবনা, আয়াতের কোনো তাফসীর নয়।"
+          },
+          {
+            "en": "It is also work for ordinary days rather than for the last one. A debt written down and paid, a trust returned, a quarrel ended, a pardon asked for: each of these loosens something now, by our own hand. The oaths go on from here, to those that swim in 79:3 and, at the end of the series, to those who arrange a matter in 79:5. The reader can stay a little longer with this one and ask which knot to begin with.",
+            "bn": "এ কাজ শেষ দিনের জন্য তুলে রাখার নয়, রোজকার দিনের। দেনা লিখে রেখে শোধ করা, কারও আমানত ফিরিয়ে দেওয়া, একটা ঝগড়া মেটানো, কারও কাছে মাফ চাওয়া। এর প্রতিটিতে নিজের হাতেই একটা করে গেরো আলগা হয়, আজই। শপথগুলো এখান থেকে এগিয়ে যায়। ৭৯:৩ আয়াতে আসে সাঁতারুরা, আর ধারাটির শেষে ৭৯:৫ আয়াতে আসে যারা কাজের ব্যবস্থা করে। পাঠক চাইলে এই শপথটির কাছে আরেকটু থেকে যেতে পারেন, আর নিজেকে জিজ্ঞেস করতে পারেন: কোন গেরোটা দিয়ে শুরু করব?"
+          }
+        ]
+      }
+    ]
+  },
   "79:3": {
     "sections": [
       {

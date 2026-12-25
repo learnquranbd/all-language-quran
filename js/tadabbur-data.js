@@ -64913,6 +64913,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The One God hears every need at once, so bring Him all of yours, and never take a truth for a falsehood only because it sounds strange to you.",
     "lessonBn": "এক আল্লাহ সবার সব প্রয়োজন একসঙ্গে শোনেন, তাই নিজের সবটুকু তাঁর কাছেই নিয়ে যান। আর কোনো সত্য অচেনা শোনায় বলেই তাকে মিথ্যা ভেবে বসবেন না।"
+  },
+  "79:2": {
+    "reflectionEn": "After an oath by a hard pull comes one by a lighter touch. The word in this verse belongs to ropes and knots. The Arabs used it of a slip knot, which holds well and comes open at a tug, and many early readers heard in it the angels loosing a believer's soul gently, as a tether is loosed from a camel's leg. Others heard a soul glad to go, or stars crossing the sky, or whatever moves briskly from place to place. Beside someone who is leaving I can count the breaths, but I cannot see what is being loosed, and I am not asked to read their ending. I am asked about my own knots: what I hold, how I hold it, and whether it will open.",
+    "reflectionBn": "জোরে টানার শপথের পর আসে হালকা ছোঁয়ার এক শপথ। এ আয়াতের শব্দটা দড়ি আর গেরোর জগতের। আরবরা শব্দটা বলত ফসকা গেরোর বেলায়, যে গেরো শক্ত করে ধরে রাখে, আবার এক টানে খুলে যায়। প্রথম যুগের অনেকে এতে দেখেছেন সেই ফেরেশতাদের, যাঁরা মুমিনের রূহের বাঁধন আলতো করে খোলেন, উটের পা থেকে যেমন দড়ি খোলা হয়। কেউ দেখেছেন যেতে উৎসুক এক রূহ, কেউ আকাশ পাড়ি দেওয়া তারা, কেউ এমন সবকিছু যা চটপট এক জায়গা থেকে আরেক জায়গায় যায়। বিদায়ী মানুষের পাশে বসে আমি নিঃশ্বাস গুনতে পারি, কিন্তু কোন বাঁধন খুলছে তা দেখতে পাই না। তাঁর শেষটা পড়ে ফেলার ভারও আমার উপর নেই। আমার কাছে প্রশ্ন আমার নিজের গেরোগুলো নিয়ে: কী ধরে আছি, কীভাবে ধরে আছি, আর সময় হলে তা খুলবে তো?",
+    "pointsEn": [
+      "Which of my attachments is tied like a slip knot, firm but able to open, and which have I knotted so hard that leaving it would tear?",
+      "Have I ever judged how it went with someone from the way they died, and what do I need to take back?",
+      "Is there a long illness or a slow farewell in my family that I still carry as if it were evidence against the one we lost?",
+      "Which debt, trust or quarrel could I loosen with my own hand this week?",
+      "When something is asked of me for Allah's sake, do I set out briskly, or wait until I am dragged?"
+    ],
+    "pointsBn": [
+      "আমার কোন টানগুলো ফসকা গেরোর মতো, শক্ত অথচ খোলা যায়? আর কোনটা এত এঁটে বেঁধেছি যে ছাড়তে গেলে ছিঁড়ে যাবে?",
+      "কেউ কীভাবে মারা গেলেন তা দেখে আমি কি কখনো তাঁর পরিণতি নিয়ে রায় দিয়ে ফেলেছি? কোন কথাটা আমার ফিরিয়ে নেওয়া দরকার?",
+      "আমার পরিবারে কি এমন কোনো লম্বা অসুখ বা ধীর বিদায় আছে, যা আমি আজও হারানো মানুষটির বিপক্ষে প্রমাণের মতো বয়ে বেড়াই?",
+      "কোন দেনা, কোন আমানত বা কোন ঝগড়ার গেরো এ সপ্তাহে আমি নিজের হাতে আলগা করতে পারি?",
+      "আল্লাহর জন্য কোনো কাজের ডাক এলে আমি কি চটপট বেরিয়ে পড়ি, নাকি টেনে না নেওয়া পর্যন্ত বসে থাকি?"
+    ],
+    "lessonEn": "Hold what you love with a knot that can open: settle what you owe while you can, and never judge how it went with someone from the way they died.",
+    "lessonBn": "যা ভালোবাসেন, এমন গেরোয় ধরুন যা সময় হলে খোলে। সাধ্য থাকতে দেনা মিটিয়ে দিন, আর কে কীভাবে মারা গেলেন তা দেখে কখনো তাঁর পরিণতি বিচার করবেন না।"
   }
 };
 
