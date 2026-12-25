@@ -65113,6 +65113,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your soul is noble and was not made to be hidden; do not bury it under low habits and postponed good, and start uncovering it while you can.",
     "lessonBn": "আপনার আত্মা সম্মানের জিনিস, লুকিয়ে রাখার নয়। নিচু অভ্যাস আর ফেলে রাখা ভালো কাজের তলায় তাকে চাপা দেবেন না। সময় থাকতেই তার উপর থেকে মাটি সরাতে শুরু করুন।"
+  },
+  "90:2": {
+    "reflectionEn": "The surah has just sworn by Makkah. Now it turns to one man and says: and you are hill in this city. That short word has been heard in more than one way. It may promise that the city would be opened to him, for part of a single day. It may say that his living there honours the place. It may say he is free of blame in it. Or it may rebuke people who would not cut a tree in Makkah, yet thought it lawful to drive him out. The permission was his alone, and it ended; I cannot borrow it. The rest does reach me. Is a place better because I live in it? Are people as safe from me as the things I call sacred?",
+    "reflectionBn": "সূরাটি এইমাত্র মক্কার শপথ করেছে। এবার একজন মানুষের দিকে ফিরে বলছে: আর তুমি এই নগরে হিল্ল। ছোট এই শব্দের অর্থ একাধিকভাবে বোঝা হয়েছে। হতে পারে এ এক প্রতিশ্রুতি, একদিন নগরটি তাঁর জন্য খুলে দেওয়া হবে, দিনের সামান্য একটু সময়ের জন্য। হতে পারে এর অর্থ, তিনি এখানে থাকেন, আর তাঁর থাকাতেই জায়গাটির সম্মান বাড়ে। হতে পারে, এখানে তাঁর ওপর কোনো দোষ নেই। আবার হতে পারে এ এক তিরস্কার তাদের জন্য, যারা মক্কার একটা গাছও কাটত না, অথচ তাঁকে তাড়িয়ে দেওয়া হালাল ভাবত। অনুমতিটা ছিল শুধু তাঁর, আর তা শেষও হয়ে গেছে। আমি সেটা ধার নিতে পারি না। বাকিটুকু কিন্তু আমার কাছেও পৌঁছায়। আমি থাকি বলে কোনো জায়গা কি একটু ভালো হয়েছে? আর যা কিছুকে আমি পবিত্র বলি, তা আমার হাতে যতটা নিরাপদ, মানুষও কি ততটাই নিরাপদ?",
+    "pointsEn": [
+      "Is my home, street or workplace any better because I am the one who lives or works there?",
+      "Where am I exact about small rules while being careless with a person standing in front of me?",
+      "Have I ever used an exception made for someone else to excuse something I wanted to do?",
+      "When I enter a mosque, what do I hold back from because I know what the place is owed?",
+      "Which promise of Allah do I find hard to trust because nothing around me points to it yet?"
+    ],
+    "pointsBn": [
+      "আমার ঘর, পাড়া বা কাজের জায়গা কি আমি আছি বলে একটু হলেও ভালো?",
+      "কোথায় আমি ছোট ছোট নিয়মে খুব কড়া, অথচ সামনে দাঁড়ানো মানুষটার ব্যাপারে বেখেয়াল?",
+      "অন্য কারও জন্য দেওয়া বিশেষ ছাড়কে আমি কি কখনো নিজের ইচ্ছা পূরণের অজুহাত বানিয়েছি?",
+      "মসজিদে ঢুকলে জায়গাটির হক জানি বলে আমি কোন কোন কাজ থেকে নিজেকে সামলে রাখি?",
+      "আল্লাহর কোন প্রতিশ্রুতিতে ভরসা রাখতে আমার কষ্ট হয়, কারণ চারপাশে এখনো তার কোনো লক্ষণ দেখি না?"
+    ],
+    "lessonEn": "Honour a sacred place by how you live in it and by how safe people are from you, and never claim for yourself a permission Allah gave to His Messenger ﷺ alone.",
+    "lessonBn": "পবিত্র জায়গাকে সম্মান করুন সেখানে আপনার চলাফেরা দিয়ে, আর মানুষকে আপনার হাত থেকে নিরাপদ রেখে। আল্লাহ যে অনুমতি শুধু তাঁর রাসূল ﷺ-কে দিয়েছিলেন, তা কখনো নিজের জন্য দাবি করবেন না।"
   }
 };
 

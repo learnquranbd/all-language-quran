@@ -159,6 +159,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "90:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "The City Named Again",
+          "bn": "আবার সেই নগরের নাম"
+        },
+        "p": [
+          {
+            "en": "Wa-anta hillun bi-hadha al-balad: and you are hill in this city. The verse has four Arabic words, and its last two, bi-hadha al-balad, are the same two that close 90:1. What is new is a person and a description of him. At-Tabari reads the address plainly: Allah says to His Prophet Muhammad ﷺ, and you, O Muhammad, are hill in this city, meaning Makkah. The oath has its own article at 90:1. This one stays with the word whose meaning the commentators could not agree on.",
+            "bn": "ওয়া আনতা হিল্লুম বিহাযাল বালাদ: আর তুমি এই নগরে হিল্ল। আয়াতে আরবি শব্দ চারটি। শেষ দুটি, বিহাযাল বালাদ, হুবহু সেই দুই শব্দ, যা দিয়ে ৯০:১ আয়াত শেষ হয়েছে। নতুন এসেছেন একজন মানুষ, আর তাঁর একটি পরিচয়। তাবারী সম্বোধনটা সোজাভাবেই পড়েন: আল্লাহ তাঁর নবী মুহাম্মাদ ﷺ-কে বলছেন, হে মুহাম্মাদ, তুমি এই নগরে, অর্থাৎ মক্কায়, হিল্ল। শপথটি নিয়ে ৯০:১ আয়াতের আলাদা লেখা আছে। এ লেখা থাকবে সেই শব্দটির কাছে, যার অর্থ নিয়ে তাফসীরকারেরা একমত হতে পারেননি।"
+          },
+          {
+            "en": "The commentaries read here take hill in four ways. Some hear a permission: what you do in this city is lawful to you. Some hear an address: this is where you live. Some hear innocence: you carry no blame in it. And some hear a complaint about his opponents in Makkah: in a city where they will not even hunt, they count harming you as lawful. Ma'arif al-Qur'an ends its comment with al-Mazhari, who cites three possible meanings and says that all three are equally possible. What follows sets the readings side by side and does not pick a winner.",
+            "bn": "এখানে দেখা তাফসীরগুলোতে হিল্ল শব্দের চারটি ব্যাখ্যা মেলে। কেউ এতে শোনেন অনুমতি: এ নগরে তুমি যা করবে, তা তোমার জন্য হালাল। কেউ শোনেন ঠিকানা: তুমি এখানেই থাকো। কেউ শোনেন নির্দোষিতা: এখানে তোমার ওপর কোনো দোষ নেই। আর কেউ শোনেন মক্কার বিরোধীদের বিরুদ্ধে অভিযোগ: যে নগরে তারা শিকার পর্যন্ত করে না, সেখানে তোমার ক্ষতি করাকে তারা হালাল ভাবে। মাআরিফুল কুরআন আলোচনা শেষ করে মাযহারীর কথা দিয়ে। তিনি তিনটি সম্ভাব্য অর্থ এনে বলেন, তিনটিই সমান সম্ভব। নিচে ব্যাখ্যাগুলো পাশাপাশি রাখা হলো, কোনোটিকে জয়ী ঘোষণা করা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word Beside Halal",
+          "bn": "হালালের পাশের শব্দ"
+        },
+        "p": [
+          {
+            "en": "Before the meanings come the forms. At-Tabari lists them in pairs: a person is said to be hill and halal, and on the other side hirm and haram; there is muhill and there is muhrim, with the verbs ahlalna and ahramna. Al-Qurtubi cites the people of language for much the same list. In talk of the sanctuary, haram marks what is closed off and halal what is open. On this footing hill says the same as halal, and al-Baghawi explains it with that single word.",
+            "bn": "অর্থের আগে শব্দের রূপগুলো দেখা যাক। তাবারী সেগুলো জোড়ায় জোড়ায় সাজান। কাউকে বলা হয় হিল্ল, বলা হয় হালাল। উল্টো দিকে আছে হিরম আর হারাম। আছে মুহিল্ল, আছে মুহরিম, সঙ্গে দুটি ক্রিয়া: আহলালনা ও আহরামনা। কুরতুবীও ভাষাবিদদের বরাতে প্রায় একই তালিকা দেন। মক্কার পবিত্র এলাকার আলোচনায় যা বন্ধ তা হারাম, যা খোলা তা হালাল। এই হিসাবে হিল্ল আর হালাল একই কথা। বাগাভী শব্দটির ব্যাখ্যাও দেন ওই একটি শব্দ দিয়েই: হালাল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an sees a fork at the root. Hill may come from hulul, to reside in a place or to alight there, and then it means a dweller. Or it may come from hillah, a thing that is lawful to do, and then it speaks of permission. As-Sa'di does not define the word, yet his one remark on this verse uses the first noun. On 90:1 he had called Makkah the best of lands, and here he adds: especially at the time of the Messenger's ﷺ hulul, his dwelling, in it. By this account the letters allow both, and the verse adds nothing to decide between them.",
+            "bn": "মাআরিফুল কুরআন শব্দের মূলেই দুটি পথ দেখে। হিল্ল আসতে পারে হুলূল থেকে, যার অর্থ কোথাও বাস করা বা এসে নামা। তখন হিল্ল মানে বাসিন্দা। আবার আসতে পারে হিল্লাহ থেকে, অর্থাৎ যে কাজ করা বৈধ। তখন কথাটা অনুমতির। সা'দী শব্দটির সংজ্ঞা দেন না। তবে এ আয়াতে তাঁর একমাত্র মন্তব্যে প্রথম শব্দটিই এসেছে। ৯০:১ আয়াতে মক্কাকে তিনি শ্রেষ্ঠ ভূমি বলেছিলেন, এখানে যোগ করেন: বিশেষ করে যখন সেখানে রাসূল ﷺ-এর হুলূল, মানে বসবাস, ছিল। এই হিসাবে অক্ষরগুলো দুই অর্থই মেনে নেয়, আর কোনটি নিতে হবে আয়াত তা আলাদা করে বলে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Open to Him Alone",
+          "bn": "শুধু তাঁর জন্যই খোলা"
+        },
+        "p": [
+          {
+            "en": "The reading with the most names behind it is permission. At-Tabari explains: in this city you are halal, and what you do in it is left free to you. Mujahid, in one of several reports there, puts it as a matter of account: you will not be taken to task for what you did in it, and you are not bound in it as people are. Al-Baghawi says much the same. Ibn Kathir's English abridgement has Ibn 'Abbas (RA) say that fighting in it was permitted to him, and names Sa'id ibn Jubayr, as-Suddi, Ibn Zayd and others as saying something similar.",
+            "bn": "সবচেয়ে বেশি নাম যে ব্যাখ্যার পেছনে, তা অনুমতি। তাবারী বলেন: এই নগরে তুমি হালাল, এখানে তুমি যা করবে তা তোমার জন্য উন্মুক্ত। সেখানে মুজাহিদের কয়েকটি বর্ণনা আছে, তার একটিতে কথাটা এসেছে হিসাবের ভাষায়: এখানে তুমি যা করেছ তার জন্য তোমাকে ধরা হবে না, আর এখানে মানুষের ওপর যে বাধা, তোমার ওপর তা নেই। বাগাভীর কথাও প্রায় একই। ইবন কাসীরের ইংরেজি সংক্ষিপ্ত সংস্করণে ইবন আব্বাস (রাঃ) বলেন, সেখানে লড়াই তাঁর জন্য বৈধ। কাছাকাছি কথা এসেছে সাঈদ ইবন জুবাইর, সুদ্দী, ইবন যায়দ ও আরও কয়েকজনের নামে।"
+          },
+          {
+            "en": "What stands out in these reports is how narrow the opening is. In at-Tabari, Ibn Zayd says nobody was hill in the city except the Prophet ﷺ; it was not lawful for anyone else there to fight in it. 'Ata' says Allah made Makkah sacred, and it was not made lawful to any prophet but yours, for an hour of a day. The commentaries tie this to the day Makkah was opened, and at-Tabari and al-Baghawi speak plainly of the killing and capture it covered. Those events belong to the history of that day and are not retold here.",
+            "bn": "এসব বর্ণনায় যা চোখে পড়ে, তা হলো দরজাটা কত সরু। তাবারীতে ইবন যায়দ বলেন, নবী ﷺ ছাড়া সেখানে আর কেউ হিল্ল ছিল না। অন্য কারও জন্য সেখানে লড়াই করা হালাল ছিল না। আতা বলেন, আল্লাহ মক্কাকে হারাম করেছেন। তোমাদের নবী ছাড়া আর কোনো নবীর জন্য তা হালাল হয়নি, তাও দিনের অল্প কিছু সময়ের জন্য। তাফসীরগুলো এ কথাকে মক্কা বিজয়ের দিনের সঙ্গে জুড়ে দেয়। সেদিনের হত্যা ও বন্দি করার যে অনুমতি এর আওতায় ছিল, তাবারী ও বাগাভী তা সোজাসুজি বলেন। সেসব ঘটনা ওই দিনের ইতিহাসের অংশ, এখানে তার বর্ণনা দেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Future Told as Present",
+          "bn": "ভবিষ্যতের কথা, বর্তমানের ভাষায়"
+        },
+        "p": [
+          {
+            "en": "There is a difficulty here, and al-Qurtubi meets it directly. The surah is Makkan by agreement and came before the city was opened. How then can it already say, you are hill? He answers that the words speak of the future, like 39:30, innaka mayyitun wa-innahum mayyitun, you are dead and they are dead, which was said of people still living. Arabic does this widely, he says: to someone you are promising honour and a gift, you say, you are honoured, you are given. Taking the words as a description of the present he calls impossible.",
+            "bn": "এখানে একটা খটকা আছে, আর কুরতুবী সরাসরি তার জবাব দেন। সূরাটি সবার ঐকমত্যে মাক্কী, মক্কা বিজয়ের আগের। তাহলে তখনই কীভাবে বলা হলো, তুমি হিল্ল? তাঁর জবাব, কথাটা ভবিষ্যতের। যেমন ৩৯:৩০ আয়াতে আছে ইন্নাকা মাইয়িতুন ওয়া ইন্নাহুম মাইয়িতুন, তুমি মৃত আর তারাও মৃত। অথচ যাদের কথা বলা হচ্ছে, তারা তখনো বেঁচে। তিনি বলেন, আরবিতে এমন বলার চল ব্যাপক। কাউকে সম্মান আর উপহার দেওয়ার কথা দিলে আপনি বলেন, আপনি সম্মানিত, আপনি উপহার পেয়ে গেছেন। এ আয়াতকে বর্তমানের বর্ণনা ধরাকে তিনি অসম্ভব বলেন।"
+          },
+          {
+            "en": "He adds a reason that goes beyond usage: this way of speaking is wide in the words of Allah, because with Him future states are like states that are present and seen. Al-Baghawi arrives at a promise from another side. When Allah swore by Makkah, that showed how great its worth is along with its sanctity, so He promised His Prophet ﷺ that He would make it lawful for him and open it at his hand. Ma'arif al-Qur'an, setting out this reading, says it may be a prophecy and points to the conquest of Makkah.",
+            "bn": "এরপর তিনি এমন একটি কারণ দেন, যা ভাষার চল ছাড়িয়ে যায়। আল্লাহর কথায় এই ভঙ্গি ব্যাপক, কারণ ভবিষ্যতের অবস্থা তাঁর কাছে সামনে উপস্থিত, চোখে দেখা অবস্থার মতোই। বাগাভীও প্রতিশ্রুতির কথাই বলেন, তবে তিনি আসেন আরেক দিক থেকে। আল্লাহ মক্কার শপথ করেছেন, তাতে বোঝা গেল নগরটি যেমন হারাম, তেমনি তার মর্যাদাও বিরাট। তাই তিনি তাঁর নবী ﷺ-কে কথা দিলেন, নগরটি তাঁর জন্য হালাল করবেন আর তাঁর হাতেই তা খুলে দেবেন। এই ব্যাখ্যা বলতে গিয়ে মাআরিফুল কুরআন বলে, এটি ভবিষ্যদ্বাণী হতে পারে, আর দেখায় মক্কা বিজয়ের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Hour, Then Closed Again",
+          "bn": "অল্প সময়, তারপর আবার বন্ধ"
+        },
+        "p": [
+          {
+            "en": "How long did the permission last? Al-Qurtubi relates the answer of Ibn 'Abbas (RA) through Abu Salih: the city was made lawful to him for an hour of a day, then it was closed over and made sacred until the Day of Resurrection, and that was the day Makkah was opened. Al-Hasan al-Basri, in Ibn Kathir, also says Allah made it lawful to him for an hour of a day. Ibn Kathir then points to the hadith that carries this meaning. One narration of it, al-Bukhari 1834, is described at 90:1; another comes from the day after the conquest.",
+            "bn": "অনুমতিটা কতক্ষণ ছিল? কুরতুবী আবু সালিহের সূত্রে ইবন আব্বাস (রাঃ)-এর জবাব আনেন: নগরটি তাঁর জন্য হালাল করা হয়েছিল দিনের অল্প কিছু সময়ের জন্য। তারপর তা আবার বন্ধ করে কিয়ামত পর্যন্ত হারাম করে দেওয়া হলো। দিনটি ছিল মক্কা বিজয়ের দিন। ইবন কাসীরে হাসান বসরীও বলেন, আল্লাহ তা তাঁর জন্য হালাল করেছিলেন দিনের অল্প কিছু সময়ের জন্য। এরপর ইবন কাসীর সেই হাদীসের কথা আনেন, যাতে এই অর্থ আছে। তার একটি বর্ণনা, বুখারী ১৮৩৪, নিয়ে কথা হয়েছে ৯০:১ আয়াতের লেখায়। আরেকটি বর্ণনা বিজয়ের পরদিনের।"
+          },
+          {
+            "en": "Abu Shurayh al-'Adawi (RA) reports the Prophet's ﷺ words from that day, in al-Bukhari, 1832. In substance: it was Allah, and not people, who made Makkah a sanctuary, so no one who believes in Allah and the Last Day may shed blood in it or cut down its trees. Should anyone argue from the Prophet's ﷺ own fighting there that fighting in it is allowed, he is to be told that Allah gave leave to His Messenger and gave him none. Even that leave was for a short part of one day, and the city's sanctity has come back as it was before.",
+            "bn": "সেদিনের নবী ﷺ-এর কথা বর্ণনা করেন আবু শুরাইহ আদাবী (রাঃ), বুখারী ১৮৩২। সারকথা এই: মক্কাকে হারাম করেছেন আল্লাহ, মানুষ নয়। তাই আল্লাহ ও শেষ দিনে যার ঈমান আছে, তার জন্য সেখানে রক্ত ঝরানো বা সেখানকার গাছ কাটা বৈধ নয়। নবী ﷺ নিজে সেখানে লড়াই করেছেন, এই যুক্তিতে কেউ যদি বলে সেখানে লড়াই করা জায়েয, তাকে জানাতে হবে, আল্লাহ অনুমতি দিয়েছিলেন তাঁর রাসূলকে, তাকে দেননি। সেই অনুমতিও ছিল একটি দিনের অল্প কিছু সময়ের জন্য। তারপর নগরের পবিত্রতা আগের মতোই ফিরে এসেছে।"
+          },
+          {
+            "en": "He then told those who were present to inform those who were absent. The hadith does not mention 90:2; it is Ibn Kathir who sets the two together, and he picks out the sentence about who was allowed and who was not. The Prophet ﷺ named the argument people might make, that he himself had fought there, and he supplied the reply. None of the commentaries read here reports a separate occasion on which this verse came down.",
+            "bn": "এরপর তিনি বললেন, যারা উপস্থিত, তারা যেন অনুপস্থিতদের কাছে কথাটা পৌঁছে দেয়। হাদীসে ৯০:২ আয়াতের উল্লেখ নেই। দুটিকে পাশাপাশি রেখেছেন ইবন কাসীর, আর কাকে অনুমতি দেওয়া হয়েছে, কাকে হয়নি, সেই বাক্যটি তিনি আলাদা করে তুলে ধরেছেন। নবী ﷺ নিজে সেখানে লড়েছেন, কেউ এই যুক্তি তুলতে পারে। যুক্তিটা তিনি আগেই বলে দিয়েছেন, তার জবাবটাও দিয়ে গেছেন। এ আয়াত নাযিলের আলাদা কোনো উপলক্ষের কথা এখানে দেখা তাফসীরগুলোর কোনোটিতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One Who Lives There",
+          "bn": "যিনি এই নগরেই থাকেন"
+        },
+        "p": [
+          {
+            "en": "The second reading needs no promise and no conquest: hill means a resident. Al-Qurtubi records it under the words it is said: you are staying in it, and it is your place. Al-Muyassar's comment on 90:1 looks ahead to this verse and speaks of what was made lawful to him; its comment on 90:2 says only, and you, O Prophet, are residing in this sacred city. Read so, the sentence describes the present, with him in the city as the surah came down there.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় প্রতিশ্রুতিও লাগে না, বিজয়ও লাগে না। হিল্ল মানে যিনি বাস করেন। কুরতুবী 'বলা হয়' কথাটি দিয়ে এটি আনেন: তুমি এখানে থাকছ, এটাই তোমার জায়গা। মুয়াসসার ৯০:১ আয়াতের ব্যাখ্যায় এ আয়াতের দিকে এগিয়ে যায়, আর বলে তাঁর জন্য যা হালাল করা হয়েছিল সেই কথা। ৯০:২ আয়াতের ব্যাখ্যায় সে শুধু বলে: আর তুমি, হে নবী, এই সম্মানিত নগরে বাস করছ। এভাবে পড়লে বাক্যটি বর্তমানেরই বর্ণনা। সূরাটি যখন মক্কায় নাযিল হচ্ছে, তিনি তখন সেখানেই।"
+          },
+          {
+            "en": "What does residence add to an oath? For Ma'arif al-Qur'an, a great deal: the city is sacred in itself, and since the Prophet ﷺ is its inhabitant, that adds to its sanctity, honour and glory. The usual order is turned round. We expect a person to gain rank from a holy place; here a holy place gains honour from a person who lives in it. Another saying in al-Qurtubi, also without a name, is warmer still: you do good in it, and I am pleased with you in it.",
+            "bn": "বাস করার কথাটা শপথে কী যোগ করে? মাআরিফুল কুরআনের মতে অনেক কিছু। নগরটি নিজেই সম্মানিত। তার ওপর নবী ﷺ সেখানকার বাসিন্দা, তাতে নগরের পবিত্রতা, সম্মান আর গৌরব আরও বেড়ে যায়। চেনা হিসাবটা এখানে উল্টে যায়। আমরা ভাবি, পবিত্র জায়গায় গিয়ে মানুষের মর্যাদা বাড়ে। এখানে একজন মানুষ থাকেন বলে পবিত্র জায়গার সম্মান বাড়ছে। কুরতুবীতে নাম ছাড়া আরেকটি কথা আছে, তা আরও আন্তরিক: তুমি এখানে ভালো কাজ করছ, আর এখানে আমি তোমার ওপর সন্তুষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Blame on Him There",
+          "bn": "সেখানে তাঁর কোনো দোষ নেই"
+        },
+        "p": [
+          {
+            "en": "The third reading turns from place and permission to the man himself. Qatada, in two reports in at-Tabari, explains hill as clear of constraint and sin, and says: you are hill in it, you are no sinner. The phrase can lean on the first reading, since what is permitted brings no sin, and Ibn Kathir does name Qatada among those who spoke of permission too. It can also stand on its own, as a statement that he is blameless in that city.",
+            "bn": "তৃতীয় ব্যাখ্যা জায়গা আর অনুমতি ছেড়ে তাকায় মানুষটির দিকে। তাবারীর দুটি বর্ণনায় কাতাদা হিল্ল শব্দের অর্থ বলেন সংকট ও গুনাহ থেকে মুক্ত। তিনি বলেন: তুমি এখানে হিল্ল, তুমি গুনাহগার নও। কথাটা প্রথম ব্যাখ্যার গায়ে হেলান দিতে পারে, কারণ যা বৈধ তাতে গুনাহ নেই। ইবন কাসীরও অনুমতির কথা যাঁরা বলেছেন, তাঁদের মধ্যে কাতাদার নাম রেখেছেন। আবার কথাটা একাই দাঁড়াতে পারে: এই নগরে তিনি নির্দোষ।"
+          },
+          {
+            "en": "Al-Qurtubi relates a view that hears it as praise. You do not commit in this city what is unlawful for you to commit, because you know the right of this House, unlike the idolaters, who commit disbelief in Allah in it. He joins it to the oath: I swear by this great House whose sanctity you have known, for you live in it honouring it. On this view the verse is not about an exemption at all. A word that elsewhere means allowed here describes someone who keeps every limit.",
+            "bn": "কুরতুবী এমন একটি মতও আনেন, যাতে কথাটা প্রশংসা। এই নগরে যা করা তোমার জন্য হারাম, তা তুমি করো না, কারণ এই ঘরের হক তুমি জানো। মুশরিকরা তেমন নয়, তারা এখানে বসেই আল্লাহর সঙ্গে কুফরি করে। এরপর তিনি একে শপথের সঙ্গে জোড়েন: আমি শপথ করছি এই মহান ঘরের, যার পবিত্রতা তুমি জেনেছ। তুমি তো এখানে থাকো একে সম্মান করেই। এই মতে আয়াতটি কোনো ছাড়ের কথাই নয়। যে শব্দ অন্য জায়গায় বোঝায় অনুমতি, এখানে তা এমন একজনের পরিচয়, যিনি প্রতিটি সীমা মেনে চলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Careful With Trees, Not Him",
+          "bn": "গাছে সাবধান, তাঁর বেলায় নয়"
+        },
+        "p": [
+          {
+            "en": "The fourth reading hears a rebuke. Shurahbil ibn Sa'd, in al-Qurtubi, takes hill as lawful in the eyes of others: they hold it forbidden to kill game in Makkah or cut down a tree there, and with all this they hold it lawful to drive you out and to kill you. Al-Baghawi has it from him too, with the game alone. Ma'arif al-Qur'an explains it the same way: harming a living creature there was strictly forbidden even by the Makkans' own belief, yet they thought it lawful to harm him, even to kill him.",
+            "bn": "চতুর্থ ব্যাখ্যায় শোনা যায় তিরস্কার। কুরতুবীর বর্ণনায় শুরাহবীল ইবন সা'দ হিল্ল শব্দকে নেন অন্যদের চোখে হালাল অর্থে। মক্কায় শিকার মারা বা গাছ কাটা তারা হারাম মানে, অথচ এত কিছুর পরও তোমাকে বের করে দেওয়া আর হত্যা করাকে হালাল ভাবে। বাগাভীও তাঁর থেকেই কথাটি এনেছেন, সেখানে শুধু শিকারের উল্লেখ। মাআরিফুল কুরআনও একইভাবে বোঝায়: মক্কাবাসীর নিজেদের বিশ্বাসেও সেখানে কোনো প্রাণীর ক্ষতি করা কঠোরভাবে নিষিদ্ধ ছিল, অথচ তাঁর ক্ষতি করা, এমনকি তাঁকে হত্যা করাও তারা হালাল মনে করত।"
+          },
+          {
+            "en": "Killing him and driving him out are both named in 8:30, whose own article tells that story. What this reading adds is the contradiction. The rule was known and kept, down to the trees, while a person living under it was left outside its protection. The verse, read this way, describes certain opponents of the Prophet ﷺ in Makkah in his own time, and licenses nothing against any person or people, then or now. It does leave a question for the one reading: where am I exact about small things and careless about a human being?",
+            "bn": "তাঁকে হত্যা করা আর বের করে দেওয়া, দুটোর কথাই আছে ৮:৩০ আয়াতে, আর সে কাহিনি সেই আয়াতের লেখায় বলা হয়েছে। এই ব্যাখ্যা যা যোগ করে, তা হলো স্ববিরোধ। নিয়মটা তাদের জানা ছিল, গাছের বেলায়ও তা মানা হতো। অথচ সেই নিয়মের ভেতরে বাস করা একজন মানুষ তার আশ্রয় পেলেন না। এভাবে পড়লে আয়াতটি নবী ﷺ-এর সময়ের মক্কার কিছু বিরোধীর বর্ণনা। তখনকার বা আজকের কোনো মানুষ বা জাতির বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। তবে পাঠকের জন্য একটা প্রশ্ন রেখে যায়: আমি কোথায় ছোট জিনিসে খুব কড়া, অথচ মানুষের বেলায় বেখেয়াল?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Exception, Not an Example",
+          "bn": "ব্যতিক্রম, অনুসরণের নমুনা নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. Where the verse is read as permission, that permission had one holder and a limit of hours. Allah gave it to His Prophet ﷺ for part of one day, and then the city's sanctity stood as it had stood before. So the verse gives no one else, then or now, leave to fight or to harm anyone in Makkah or anywhere else, and it lends itself to no cause or quarrel of the present. Whoever argues from the Prophet's ﷺ own fighting there has had his answer since the day after the conquest.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটিকে যেখানে অনুমতি হিসেবে পড়া হয়, সেখানে অনুমতিটা ছিল একজনের, আর তার সীমা ছিল কয়েক ঘণ্টা। আল্লাহ তা দিয়েছিলেন তাঁর নবী ﷺ-কে, একটি দিনের এক অংশের জন্য। তারপর নগরের পবিত্রতা আগের মতোই বহাল হয়ে গেল। তাই এ আয়াত আর কাউকে, তখন হোক বা এখন, মক্কায় বা অন্য কোথাও লড়াই করার বা কারও ক্ষতি করার অনুমতি দেয় না। আজকের কোনো পক্ষ বা বিবাদের কাজেও একে লাগানো যায় না। সেখানে নবী ﷺ-এর নিজের লড়াইয়ের দোহাই যে দেবে, তার জবাব বিজয়ের পরদিনই দেওয়া হয়ে গেছে।"
+          },
+          {
+            "en": "Each reading still leaves something to live by. If hill is a promise, Allah spoke of a day before it came, and it came. If it is residence, a place can be honoured by the way someone lives in it. If it is innocence, knowing what a place is owed shows in what one refuses to do there. If it is a rebuke, reverence for a place is hollow while people in it are not safe from us. The surah then goes on, by way of 90:3, to man created in toil in 90:4.",
+            "bn": "তবু প্রতিটি ব্যাখ্যাই জীবনে কাজে লাগানোর মতো কিছু রেখে যায়। হিল্ল যদি প্রতিশ্রুতি হয়, তবে আল্লাহ একটি দিনের কথা তা আসার আগেই বলেছেন, আর সে দিন এসেছে। যদি এর অর্থ হয় বসবাস, তবে কেউ কীভাবে থাকেন, তা দিয়েও একটি জায়গার সম্মান বাড়ে। যদি হয় নির্দোষিতা, তবে জায়গার হক জানার প্রমাণ মেলে সেখানে মানুষ কী করতে রাজি হয় না, তাতে। আর যদি তিরস্কার হয়, তবে যেখানে মানুষ আমাদের হাত থেকে নিরাপদ নয়, সেখানে জায়গার প্রতি ভক্তি ফাঁপা। এরপর সূরা ৯০:৩ আয়াত হয়ে পৌঁছায় ৯০:৪ আয়াতে, কষ্টের মধ্যে সৃষ্ট মানুষের কথায়।"
+          }
+        ]
+      }
+    ]
+  },
   "90:4": {
     "sections": [
       {
