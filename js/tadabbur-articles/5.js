@@ -1223,6 +1223,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "By the Book Just Named",
+          "bn": "এইমাত্র যে কিতাবের কথা এলো"
+        },
+        "p": [
+          {
+            "en": "Yahdi bihi Allahu: by it Allah guides. The verse opens in the middle of a thought. 5:15 ended on a light and a clear Book, and 5:16 says what that gift does. At-Tabari settles the small word bihi, by it, at once: the pronoun returns to the Book, so the sense is that Allah guides by this clear Book which has come from Him. Al-Muyassar opens its paraphrase the same way. What the light of 5:15 is, and how the commentators differ over it, is told in that verse's own article.",
+            "bn": "ইয়াহদী বিহিল্লাহ: এর মাধ্যমে আল্লাহ পথ দেখান। আয়াতটি শুরু হয় চলতি কথার মাঝখান থেকে। ৫:১৫ শেষ হয়েছিল আলো আর স্পষ্ট কিতাবের কথা দিয়ে, আর ৫:১৬ জানায় সে দান কী কাজ করে। ছোট্ট শব্দ বিহি, অর্থাৎ 'এর মাধ্যমে', কার দিকে ইঙ্গিত করে? তাবারী শুরুতেই তার মীমাংসা করে দেন: সর্বনামটি ফিরেছে কিতাবের দিকে। তাই অর্থ দাঁড়ায়, আল্লাহর কাছ থেকে আসা এই স্পষ্ট কিতাব দিয়েই তিনি পথ দেখান। মুয়াসসারও তার সরল ব্যাখ্যা শুরু করে এভাবেই। ৫:১৫ আয়াতের আলো আসলে কী, তা নিয়ে তাফসীরকারদের মতভেদ সে আয়াতের নিজের প্রবন্ধে আছে।"
+          },
+          {
+            "en": "At-Tabari glosses yahdi with two verbs, yurshidu and yusaddidu: He directs, and He sets right. The Book is the means, and the One who guides is Allah, named in the sentence itself. The count that follows is this article's own, not a commentator's. In its eighteen Arabic words the verse names three actions, all of them His: He guides to the ways of peace, He brings out of the darknesses into the light, and He guides to a straight path. The person is given one verb in the whole verse, ittaba'a, he followed. This article keeps to the verse's own order.",
+            "bn": "ইয়াহদী শব্দটি তাবারী বোঝান দুটি ক্রিয়া দিয়ে: তিনি দিশা দেন, আর সোজা রাখেন। কিতাব হলো মাধ্যম, আর পথ দেখান আল্লাহ, বাক্যের ভেতরেই তাঁর নাম আছে। এরপরের হিসাবটা এ প্রবন্ধের নিজের, কোনো তাফসীরকারের নয়। আঠারোটি আরবি শব্দের এ আয়াতে তিনটি কাজের কথা আসে, তিনটিই তাঁর: তিনি শান্তির পথগুলোতে নিয়ে যান, অন্ধকার থেকে আলোয় বের করে আনেন, আর সরল পথ দেখান। গোটা আয়াতে মানুষের ভাগে পড়েছে একটিমাত্র ক্রিয়া: ইত্তাবাআ, সে অনুসরণ করল। এ প্রবন্ধ আয়াতের ক্রম ধরেই এগোবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One Verb Left to Us",
+          "bn": "মানুষের ভাগে একটিই ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Mani ttaba'a ridwanahu: whoever follows His pleasure. At-Tabari reads it simply as whoever follows the pleasure of Allah, and al-Baghawi replaces ridwanahu with its shorter form, ridahu. Al-Qurtubi's gloss is one a person can act on: ma radiyahu Allah, what Allah is pleased with. On that reading, to follow His pleasure is to follow the things He has approved. The next step is ours, not his: the large word becomes a question to ask of a single act. Is this sentence, this deal, this decision among the things He is pleased with?",
+            "bn": "মানিত্তাবাআ রিদওয়ানাহু: যে তাঁর সন্তুষ্টির অনুসরণ করে। তাবারী কথাটা সোজাসুজি নেন: যে আল্লাহর সন্তুষ্টির পেছনে চলে। বাগাভী রিদওয়ানাহু শব্দের জায়গায় বসান তার ছোট রূপ, রিদাহু। কুরতুবী এমন অর্থ দেন, যা ধরে মানুষ কাজ করতে পারে: আল্লাহ যাতে সন্তুষ্ট। এ ব্যাখ্যায় তাঁর সন্তুষ্টির অনুসরণ মানে তিনি যা যা পছন্দ করেছেন, সেগুলো ধরে চলা। এর পরের কথাটা কুরতুবীর নয়, আমাদের: বড় শব্দটাকে তখন ছোট একটা কাজের সামনে রেখে প্রশ্ন করা যায়। এই কথা, এই লেনদেন, এই সিদ্ধান্ত কি আল্লাহ যাতে সন্তুষ্ট তার মধ্যে পড়ে?"
+          },
+          {
+            "en": "As-Sa'di describes the follower from the inside. He is the one who strove and was eager to reach what pleases Allah, and whose aim became good. Effort and intention are both there. The same phrase, followed the pleasure of Allah, stands in 3:162, where it is set against a person who comes back with His wrath; that comparison is told in its own article. We notice that here no one is placed on the other side. The verse speaks only of the one who follows, and of what Allah does for him.",
+            "bn": "সা'দী এ অনুসারীর ভেতরের ছবিটা আঁকেন। সে এমন মানুষ, যে আল্লাহর সন্তুষ্টি পর্যন্ত পৌঁছাতে চেষ্টা করেছে, তার জন্য আগ্রহী থেকেছে, আর যার উদ্দেশ্য সুন্দর হয়েছে। চেষ্টা আর নিয়ত, দুটির কথাই এখানে আছে। আল্লাহর সন্তুষ্টির অনুসরণের এই একই কথা ৩:১৬২ আয়াতেও আছে। সেখানে তার বিপরীতে রাখা হয়েছে এমন একজনকে, যে আল্লাহর ক্রোধ নিয়ে ফেরে। সে তুলনা ওই আয়াতের প্রবন্ধে আছে। আমরা লক্ষ করি, এখানে উল্টো দিকে কাউকে দাঁড় করানো হয়নি। আয়াতটি বলে শুধু সেই মানুষের কথা যে অনুসরণ করে, আর আল্লাহ তার জন্য কী করেন সেই কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rida, Described in Two Ways",
+          "bn": "রিদা নিয়ে দুটি মত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari pauses here over a question that is easy to pass by. What does rida, being pleased, mean when it is said of Allah? He reports that there was disagreement. Some said that His being pleased with a thing is His accepting it, praising it and commending it. On their account He accepts faith, speaks well of it, praises the believer for it, and describes faith as light and guidance.",
+            "bn": "এখানে তাবারী এমন এক প্রশ্নে থামেন, যা সহজেই চোখ এড়িয়ে যায়। রিদা মানে সন্তুষ্ট হওয়া। কিন্তু কথাটা আল্লাহর বেলায় বলা হলে তার অর্থ কী? তিনি জানান, এ নিয়ে মতভেদ আছে। কেউ কেউ বলেছেন, কোনো কিছুতে তাঁর সন্তুষ্ট হওয়া মানে তা কবুল করা, তার প্রশংসা ও গুণগান করা। তাঁদের মতে, তিনি ঈমান কবুল করেন, ঈমানের ভালো দিক তুলে ধরেন, ঈমানের কারণে মুমিনের প্রশংসা করেন, আর ঈমানকে আলো ও হিদায়াত বলে বর্ণনা করেন।"
+          },
+          {
+            "en": "Others said that rida has a known meaning: it is the opposite of displeasure, and it is one of His attributes, in the sense the word is understood to carry. It is not the same as praise, they said, because praise is speech, and what gets praised is something already approved. At-Tabari sets the two accounts side by side and names no one for either. He gives no verdict of his own at this point, and this article takes no side. As we see it, both groups are trying to understand the pleasure that the verse speaks of following.",
+            "bn": "অন্যরা বলেছেন, রিদার অর্থ জানা কথা: তা অসন্তোষের বিপরীত, আর তা আল্লাহর গুণগুলোর একটি, শব্দটি থেকে যা বোঝা যায় সেই অর্থেই। তাঁদের মতে রিদা আর প্রশংসা এক জিনিস নয়। প্রশংসা হলো কথা, আর প্রশংসা করা হয় এমন কিছুর, যার উপর সন্তুষ্টি আগেই এসে গেছে। তাবারী দুটি মত পাশাপাশি রাখেন, কোনোটির সঙ্গে কারও নাম জোড়েন না, আর এখানে নিজের কোনো রায়ও দেন না। এ প্রবন্ধও কোনো পক্ষ নেয় না। আমাদের চোখে, আয়াত যে সন্তুষ্টির অনুসরণের কথা বলছে, দুই দলই সেই সন্তুষ্টিকেই বুঝতে চাইছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Peace, Which Safety",
+          "bn": "কার শান্তি, কেমন নিরাপত্তা"
+        },
+        "p": [
+          {
+            "en": "Subula as-salam: the ways of peace. The commentators read as-salam here in two ways. In the first, as-Salam is Allah Himself. At-Tabari says so in his own words, al-Qurtubi reports it from al-Hasan and as-Suddi, and al-Baghawi gives it as one of two views. The ways of peace are then the ways of Allah. As-Suddi, through at-Tabari's chain, explains them as the path Allah laid down for His servants, called them to, and sent His messengers with, and that is Islam. In al-Qurtubi this view is backed with 3:19: the religion with Allah is Islam.",
+            "bn": "সুবুলাস সালাম: শান্তির পথগুলো। আস-সালাম শব্দটি তাফসীরকারেরা এখানে দুভাবে পড়েন। প্রথম মতে আস-সালাম স্বয়ং আল্লাহ। তাবারী নিজের কথায় তা বলেন, কুরতুবী মতটি আনেন হাসান ও সুদ্দী থেকে, আর বাগাভী একে রাখেন দুটি মতের একটি হিসেবে। তাহলে শান্তির পথ মানে আল্লাহর পথ। তাবারীর সনদে সুদ্দী এর ব্যাখ্যা দেন: সেই পথ, যা আল্লাহ বান্দাদের জন্য ঠিক করে দিয়েছেন, যার দিকে তাদের ডেকেছেন, যা দিয়ে রাসূলদের পাঠিয়েছেন, আর তা হলো ইসলাম। কুরতুবীর বর্ণনায় এ মতের সমর্থনে আছে ৩:১৯: আল্লাহর কাছে দীন হলো ইসলাম।"
+          },
+          {
+            "en": "In the second, as-salam is salama, safety. Al-Baghawi reports it beside the first and explains the form: salam and salama carry one meaning, as ladhadh and ladhadha do, so what is meant is the roads of safety. Al-Qurtubi opens with this reading: the roads of safety that lead to the Home of Peace, which is clear of every blemish and secure from every fear, and that is Paradise. Al-Muyassar has the roads of security and safety, and Ibn Kathir the roads of rescue and safety and the courses of uprightness.",
+            "bn": "দ্বিতীয় মতে সালাম মানে সালামা, নিরাপত্তা। বাগাভী প্রথমটির পাশেই এ মত আনেন আর শব্দের গঠনটাও বুঝিয়ে দেন: সালাম ও সালামা একই অর্থের, যেমন লাযায ও লাযাযা। তাই কথাটার উদ্দেশ্য নিরাপত্তার পথ। কুরতুবী শুরুই করেন এ ব্যাখ্যা দিয়ে: নিরাপত্তার সেই পথ, যা পৌঁছে দেয় দারুস সালামে, যেখানে কোনো খুঁত নেই, কোনো ভয় নেই, আর তা-ই জান্নাত। মুয়াসসারের ভাষায় নির্ভয় ও নিরাপদ থাকার পথ। আর ইবন কাসীর বলেন মুক্তি ও নিরাপত্তার পথ, সোজা হয়ে চলার রাস্তা।"
+          },
+          {
+            "en": "Al-Baghawi introduces each reading with it is said and chooses neither. Put in this article's words, not theirs, the first says whose road it is, and the second says what the road gives the person on it. On this verse at-Tabari mentions only the first, and al-Muyassar and Ibn Kathir only the second. The same two readings meet again over the Home of Peace in 6:127, whose article sets them out in full. The difference is left standing here, as it is there.",
+            "bn": "বাগাভী দুটি মতই আনেন 'বলা হয়' কথাটি দিয়ে, কোনোটি বেছে নেন না। তফাতটা এ প্রবন্ধের নিজের ভাষায় বললে, প্রথম মত বলে পথটা কার, দ্বিতীয় মত বলে পথ তার পথিককে কী দেয়। এ আয়াতে তাবারী শুধু প্রথমটির কথা বলেন, আর মুয়াসসার ও ইবন কাসীর শুধু দ্বিতীয়টির। ৬:১২৭ আয়াতে দারুস সালাম নিয়েও এই দুই ব্যাখ্যা পাশাপাশি আসে, আর সে প্রবন্ধে দুটিই বিস্তারিত আছে। মতভেদটা সেখানে যেমন খোলা রাখা হয়েছে, এখানেও তেমনি থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many Ways, One Straight Path",
+          "bn": "অনেক পথ, শেষে এক পথ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di says what these ways do and what they consist of. They keep whoever walks them safe from punishment and bring him to the Home of Peace. Their substance, he says, is knowing the truth and acting on it, in outline and in detail. Two remarks of our own. The safety he names is safety from punishment; he does not say that the road is free of hardship. And since he joins knowing and acting in the same sentence, knowledge left unused does not fit his description, nor does effort that never asks what is true.",
+            "bn": "এ পথগুলো কী করে আর কী দিয়ে তৈরি, সা'দী দুটিই বলেন। যে এ পথে চলে, পথ তাকে আজাব থেকে নিরাপদ রাখে আর দারুস সালামে পৌঁছে দেয়। আর এ পথের আসল কথা হলো সত্যকে জানা ও সে অনুযায়ী আমল করা, মোটের উপর এবং খুঁটিনাটিসহ। এখানে আমাদের নিজের দুটি কথা। যে নিরাপত্তার কথা তিনি বলেন, তা আজাব থেকে নিরাপত্তা। পথে কোনো কষ্ট থাকবে না, এমন কথা তিনি বলেন না। আর তাঁর বাক্যে জানা ও মানা একসঙ্গে জোড়া। তাই যে ইলম কাজে লাগে না, তা এ বর্ণনায় পড়ে না। আবার সত্যটা কী তা না জেনে শুধু খেটে যাওয়াও পড়ে না।"
+          },
+          {
+            "en": "The noun is plural: subul, ways. None of the commentaries read here stops to explain the number, though at-Tabari's paraphrase sets another plural beside it: the ways of peace and the laws of His religion. The comparison that follows is this article's own, not a commentator's. In 6:153 the plural as-subul names the other ways, those that scatter people from His path, while His own path is singular. Here the plural belongs to what Allah Himself guides to, and the verse still comes to rest on a single straight path.",
+            "bn": "শব্দটি বহুবচন: সুবুল, অনেক পথ। এখানে পড়া তাফসীরগুলোর কোনোটিই এ বহুবচনের কারণ বলতে থামে না। তবে তাবারীর ব্যাখ্যায় এর পাশে আরেকটি বহুবচন আছে: শান্তির পথগুলো আর তাঁর দীনের বিধানগুলো। এরপরের তুলনাটা এ প্রবন্ধের নিজের, কোনো তাফসীরকারের নয়। ৬:১৫৩ আয়াতে আস-সুবুল বলা হয়েছে অন্য সব পথকে, যেগুলো মানুষকে তাঁর পথ থেকে ছিটকে দেয়। তাঁর নিজের পথ সেখানে একবচন। এখানে বহুবচনটি সেই পথগুলোর, যেদিকে আল্লাহ নিজেই নিয়ে যান, অথচ আয়াত গিয়ে থামে একটিমাত্র সরল পথে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Darknesses, Five Lights",
+          "bn": "পাঁচ অন্ধকার, পাঁচ আলো"
+        },
+        "p": [
+          {
+            "en": "Wa yukhrijuhum mina az-zulumati ila an-nur: and He brings them out of the darknesses into the light. At-Tabari notes that them refers to those just mentioned, the people who followed His pleasure. The darknesses, he says, are those of disbelief and shirk, and the light is the light of Islam and its radiance. Al-Baghawi and al-Muyassar say disbelief and faith. Al-Qurtubi adds a word on each side: out of the darknesses of disbelief and ignorance, into the light of Islam and guidance.",
+            "bn": "ওয়া ইউখরিজুহুম মিনায যুলুমাতি ইলান নূর: আর তিনি তাদের অন্ধকার থেকে আলোয় বের করে আনেন। তাবারী ধরিয়ে দেন, 'তাদের' বলতে একটু আগে যাদের কথা এসেছে তারাই, যারা তাঁর সন্তুষ্টির অনুসরণ করেছে। তাঁর কাছে অন্ধকার হলো কুফর ও শিরকের অন্ধকার, আর আলো হলো ইসলামের আলো ও তার দীপ্তি। বাগাভী ও মুয়াসসার বলেন কুফর ও ঈমান। কুরতুবী দুই দিকেই একটি করে শব্দ বাড়ান: কুফর ও অজ্ঞতার অন্ধকার থেকে ইসলাম ও হিদায়াতের আলোয়।"
+          },
+          {
+            "en": "As-Sa'di gives the longest list, five darknesses and five lights that answer them in order: disbelief and faith, innovation and the Sunnah, disobedience and obedience, ignorance and knowledge, heedlessness and remembrance. From his list we draw a point he does not state: the clause reaches someone who already believes. A person may hold the first light and still need to be brought out of heedlessness. The image of plural darknesses and a single light occurs elsewhere in the Qur'an; the articles on 2:257 and 14:1 discuss it, and it is not repeated here.",
+            "bn": "সবচেয়ে লম্বা তালিকা সা'দীর: পাঁচটি অন্ধকার, আর একই ক্রমে তাদের জবাবে পাঁচটি আলো। কুফরের বিপরীতে ঈমান, বিদআতের বিপরীতে সুন্নাহ, নাফরমানির বিপরীতে আনুগত্য, অজ্ঞতার বিপরীতে ইলম, গাফলতির বিপরীতে জিকির। এ তালিকা থেকে আমরা একটা কথা নিই, যা তিনি নিজে বলেননি: আয়াতের এ অংশ ঈমানদার মানুষকেও ছুঁয়ে যায়। প্রথম আলোটা কারও থাকতে পারে, তবু গাফলতি থেকে তার বের হয়ে আসা বাকি। বহুবচনে অন্ধকার আর একবচনে আলো, এ ছবি কুরআনে আরও আছে। ২:২৫৭ ও ১৪:১ আয়াতের প্রবন্ধে তার আলোচনা আছে, এখানে তা আর বলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Seal Is Lifted",
+          "bn": "অন্তরের মোহর যখন ওঠে"
+        },
+        "p": [
+          {
+            "en": "Bi-idhnihi: by His permission. At-Tabari does not leave the word general. Allah's permission in this place, he says, is that He makes faith dear to the person, by lifting the stamp of disbelief and the seal of shirk from his heart, and that He enables him to see the ways of peace. What we take from his gloss, in our own words: permission here is more than not being prevented; it is something Allah does within a heart. The gloss also ends where the verse began, with the ways of peace. They have to be seen before they can be walked, and the seeing too is His gift.",
+            "bn": "বিইযনিহী: তাঁর অনুমতিক্রমে। তাবারী শব্দটাকে সাধারণ অর্থে ছেড়ে দেন না। তিনি বলেন, এখানে আল্লাহর অনুমতি মানে মানুষটির অন্তর থেকে কুফরের ছাপ আর শিরকের মোহর তুলে নিয়ে ঈমানকে তার কাছে প্রিয় করে তোলা, আর শান্তির পথগুলো দেখতে পাওয়ার তাওফীক দেওয়া। এ ব্যাখ্যা থেকে আমরা যা বুঝি, আমাদের নিজের ভাষায়: এখানে অনুমতি মানে শুধু বাধা না দেওয়া নয়, তা মানুষের অন্তরে আল্লাহর একটি কাজ। আর ব্যাখ্যাটি শেষ হয় আয়াতের শুরুর কথায় ফিরে এসে, শান্তির পথে। সে পথে চলার আগে পথটা চোখে পড়া চাই, আর সেই দেখাটাও তাঁর দান।"
+          },
+          {
+            "en": "The others are briefer. Al-Qurtubi: by His enabling, tawfiq, and His will. Al-Baghawi: by His enabling and His guidance. As-Sa'di applies the word to everything the verse has promised: all this guidance is by the permission of Allah; what He wills comes to be, and what He does not will does not. Yet the same as-Sa'di began his comment with a person who strives. Setting the two ends of his comment side by side is our doing, not his: there effort and permission stand together, and neither cancels the other. The servant follows, and asks Allah to make the following succeed.",
+            "bn": "অন্যরা আরও সংক্ষেপে বলেন। কুরতুবী: তাঁর তাওফীক ও ইচ্ছায়। বাগাভী: তাঁর তাওফীক ও হিদায়াতে। সা'দী শব্দটিকে জুড়ে দেন আয়াতের সবটুকু প্রতিশ্রুতির সঙ্গে: এই সমস্ত হিদায়াতই আল্লাহর অনুমতিতে, তিনি যা চান তা হয়, যা চান না তা হয় না। অথচ এই সা'দীই নিজের ব্যাখ্যা শুরু করেছিলেন এমন মানুষকে দিয়ে, যে চেষ্টা করে। তাঁর ব্যাখ্যার দুই প্রান্ত পাশাপাশি রাখছি আমরা, তিনি নন: সেখানে চেষ্টা আর অনুমতি একসঙ্গে থাকে, একটি অন্যটিকে বাতিল করে না। বান্দা অনুসরণ করে, আর সে অনুসরণ যেন সফল হয়, তা চায় আল্লাহর কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guided, Then Guided Again",
+          "bn": "হিদায়াতের পরে আবার হিদায়াত"
+        },
+        "p": [
+          {
+            "en": "Wa yahdihim ila siratin mustaqim: and He guides them to a straight path. The verb of the opening comes back. At-Tabari explains it with the same pair he used there, He directs them and sets them right, and describes the path as the upright religion of Allah, in which there is no crookedness. Al-Baghawi says it is Islam; al-Muyassar, that He grants them success in reaching His upright religion. None of the commentaries read here says why guidance is mentioned twice, so no reason is offered. What this article notices for itself is only the order: guided, brought out, guided.",
+            "bn": "ওয়া ইয়াহদীহিম ইলা সিরাতিম মুসতাকীম: আর তিনি তাদের সরল পথ দেখান। শুরুর ক্রিয়াটি আবার ফিরে এল। তাবারী একে বোঝান শুরুর সেই দুটি কথা দিয়েই: তিনি তাদের দিশা দেন আর সোজা রাখেন। পথটি তাঁর বর্ণনায় আল্লাহর সুদৃঢ় দীন, যাতে কোনো বক্রতা নেই। বাগাভী বলেন, তা ইসলাম। মুয়াসসারের কথায়, তিনি তাদের নিজের সুদৃঢ় দীনে পৌঁছার তাওফীক দেন। হিদায়াতের কথা দুবার কেন এল, এখানে পড়া তাফসীরগুলোর কোনোটি তা বলে না, তাই এখানেও কোনো কারণ দেওয়া হলো না। এ প্রবন্ধ নিজে থেকে লক্ষ করে শুধু ক্রমটা: পথ দেখানো, বের করে আনা, আবার পথ দেখানো।"
+          },
+          {
+            "en": "Ibn Kathir gathers the last two clauses, the bringing out and the straight path, into a run of pairs. He saves them from the places of ruin and makes plain to them the clearest of courses. He turns away from them what is feared and brings them the best of things. He removes misguidance from them and directs them to the soundest state. The pattern we see in them is ours, not his: something harmful is taken away and something good is given. The link with al-Fatihah is ours too: there we ask for the straight path (1:6), and this verse describes the people whom Allah brings to it.",
+            "bn": "আয়াতের শেষ দুটি কথা, অন্ধকার থেকে বের করে আনা আর সরল পথ দেখানো, ইবন কাসীর জোড়ায় জোড়ায় গুছিয়ে বলেন। আল্লাহ তাদের ধ্বংসের জায়গাগুলো থেকে বাঁচান আর সবচেয়ে স্পষ্ট পথটি খুলে দেখান। যা ভয়ের, তা তাদের কাছ থেকে সরিয়ে দেন, আর সবচেয়ে ভালো জিনিসগুলো এনে দেন। তাদের থেকে গোমরাহী দূর করেন, আর পৌঁছে দেন সবচেয়ে সঠিক অবস্থায়। জোড়াগুলোতে আমরা একটা মিল দেখি, তিনি নিজে তা বলেননি: ক্ষতির কিছু সরে যায়, আর ভালো কিছু হাতে আসে। সূরা ফাতিহার সঙ্গে সম্পর্কটাও আমাদের টানা: সেখানে আমরা সরল পথ চাই (১:৬), আর এ আয়াত জানায়, আল্লাহ সে পথে কাদের নিয়ে যান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Name, Only Whoever",
+          "bn": "কারও নাম নেই, শুধু 'যে'"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith or an occasion of revelation to this verse, so none is given. It follows the call to the People of the Scripture in 5:15, yet we note that its own words name no people, only man, whoever: whoever follows His pleasure. The verse describes what Allah does for such a person. It gives no reader the task of deciding who stands in darkness today, and it licenses no contempt, pressure or hostility towards any living person or community, of another faith or of our own.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদিস বা নাযিলের আলাদা ঘটনা জোড়ে না, তাই এখানেও তেমন কিছু আনা হলো না। আয়াতটি এসেছে আহলে কিতাবের প্রতি ৫:১৫ আয়াতের ডাকের পরে, কিন্তু আমরা লক্ষ করি, এর নিজের শব্দে কোনো জাতির নাম নেই। আছে শুধু মান, যে: যে তাঁর সন্তুষ্টির অনুসরণ করে। এমন মানুষের জন্য আল্লাহ কী করেন, আয়াতটি তারই বর্ণনা। আজ কে অন্ধকারে আছে, সে রায় দেওয়ার ভার এ আয়াত কাউকে দেয় না। নিজের ধর্মের হোক বা অন্য ধর্মের, জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের প্রতি তাচ্ছিল্য, চাপ বা শত্রুতার কোনো অনুমতিও দেয় না।"
+          },
+          {
+            "en": "The closing question is this article's own, to be asked of oneself: what do I follow? A whole day can pass in following habit, other people's approval or a passing mood, without any of it being noticed. The verse ties the ways of peace to a different kind of following, where a person stops before a decision and asks whether Allah is pleased with it. The Book is the place to look for the answer, since it is by the Book that He guides. One decision this week, weighed that way, is a place to begin.",
+            "bn": "শেষের প্রশ্নটা এ প্রবন্ধের, নিজেকে করার জন্য: আমি কিসের পেছনে চলি? অভ্যাস, মানুষের বাহবা কিংবা নিজের মেজাজের পেছনে চলে একটা গোটা দিন পার হয়ে যায়, টেরও পাওয়া যায় না। আয়াতটি শান্তির পথকে বেঁধেছে অন্য এক অনুসরণের সঙ্গে। সেখানে মানুষ সিদ্ধান্তের আগে একটু থামে, জিজ্ঞেস করে, আল্লাহ কি এতে সন্তুষ্ট? উত্তর খোঁজার জায়গা এই কিতাব, কারণ এর মাধ্যমেই তিনি পথ দেখান। এ সপ্তাহের একটা সিদ্ধান্ত এভাবে মেপে দেখা যায়। শুরুটা সেখান থেকেই হতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "5:17": {
     "sections": [
       {

@@ -60413,6 +60413,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take people at the word they offer you, leave their hearts to Allah, and make sure before you act, remembering that you too once stood where they stand.",
     "lessonBn": "মানুষ মুখে যা জানায় তা মেনে নিন, তার মনের খবর আল্লাহর হাতে ছেড়ে দিন, আর কিছু করার আগে নিশ্চিত হয়ে নিন। মনে রাখুন, সে আজ যেখানে, একদিন আপনিও সেখানেই ছিলেন।"
+  },
+  "5:16": {
+    "reflectionEn": "A light and a clear Book have come, and this verse says what the Book does for the one who follows what pleases Allah. By it He guides him to the ways of peace, brings him out of the darknesses into the light, and guides him to a straight path. All three gifts come from Him, and one thing is asked of the person: to follow His pleasure. I often want the peace first and the following later, but here the peace is promised to the one who follows. Even my following does not succeed by my own strength; it is by His permission. So today I can do two things: choose what pleases Him in the matter in front of me, and ask Him to show me the way.",
+    "reflectionBn": "আলো আর স্পষ্ট কিতাব এসে গেছে। যে আল্লাহর সন্তুষ্টির পেছনে চলে, তার জন্য এ কিতাব কী করে, আয়াতটি সে কথাই বলে। এর মাধ্যমে তিনি তাকে শান্তির পথগুলোতে নিয়ে যান, অন্ধকার থেকে আলোয় বের করে আনেন, আর সরল পথ দেখান। তিনটি দানই তাঁর। মানুষের কাছে চাওয়া হয়েছে একটাই জিনিস: তাঁর সন্তুষ্টির অনুসরণ। আমি প্রায়ই শান্তিটা আগে চাই, অনুসরণটা রেখে দিই পরের জন্য। অথচ এখানে শান্তির কথা দেওয়া হয়েছে তাকেই, যে অনুসরণ করে। আর সে অনুসরণও শুধু আমার জোরে সফল হয় না, হয় তাঁর অনুমতিতে। তাই আজ আমার সামনে দুটি কাজ খোলা: হাতের কাজটাতে তিনি যাতে সন্তুষ্ট তা বেছে নেওয়া, আর পথটা দেখিয়ে দিতে তাঁর কাছেই চাওয়া।",
+    "pointsEn": [
+      "In the decision in front of me now, have I asked what pleases Allah, or only what suits me?",
+      "Whose approval did I follow most closely this week, and where did it lead me?",
+      "Which darkness am I still sitting in: something I do not know, a wrong I keep repeating, or plain heedlessness?",
+      "What do I already know to be true but have not yet acted on?",
+      "When did I last ask Allah to make faith dear to me and to show me the way, instead of trusting my own effort?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে যে সিদ্ধান্ত সামনে, তাতে আল্লাহ কিসে সন্তুষ্ট তা কি আমি জিজ্ঞেস করেছি, নাকি শুধু নিজের সুবিধাটা দেখেছি?",
+      "এ সপ্তাহে আমি সবচেয়ে বেশি কার মন জুগিয়ে চলেছি? তা আমাকে কোথায় নিয়ে গেছে?",
+      "কোন অন্ধকারে আমি এখনো বসে আছি: কোনো অজানা বিষয়, বারবার করা কোনো গুনাহ, নাকি নিছক গাফলতি?",
+      "কোন সত্যটা আমি জানি, অথচ এখনো সে অনুযায়ী আমল করিনি?",
+      "শুধু নিজের চেষ্টার উপর ভরসা না করে শেষ কবে আল্লাহর কাছে চেয়েছি, ঈমানকে আমার কাছে প্রিয় করে দিন, পথটা দেখিয়ে দিন?"
+    ],
+    "lessonEn": "Follow what pleases Allah, with His Book as your guide, and ask Him for the light and the straight path; peace is on the ways He shows, and they open by His permission.",
+    "lessonBn": "আল্লাহর কিতাবকে দিশা ধরে তাঁর সন্তুষ্টির পেছনে চলুন, আর আলো ও সরল পথ চান তাঁরই কাছে; শান্তি তাঁর দেখানো পথে, আর সে পথ খোলে তাঁর অনুমতিতে।"
   }
 };
 
