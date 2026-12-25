@@ -5471,6 +5471,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:71": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Table After the Door",
+          "bn": "দরজার পরে দস্তরখান"
+        },
+        "p": [
+          {
+            "en": "The previous verse ends at a doorway: enter the Garden, you and your azwaj, made glad (43:70). Verse 43:71 is already inside. Yutafu 'alayhim bi-sihafin min dhahabin wa akwab: plates of gold and cups are carried round among them. Wa fiha ma tashtahihi l-anfusu wa taladhdhu l-a'yun: and in it is whatever souls desire and eyes delight in. Wa antum fiha khalidun: and you will abide in it. At-Tabari identifies the guests from what came before: those who believed in Allah's signs in this world, once they enter the Garden in the next.",
+            "bn": "আগের আয়াত থেমেছে এক দরজায়: জান্নাতে প্রবেশ করো, তোমরা আর তোমাদের আযওয়াজ, আনন্দিত মনে (৪৩:৭০)। ৪৩:৭১ আয়াতে এসে আমরা ভেতরে। ইউতাফু আলাইহিম বিসিহাফিম মিন যাহাবিওঁ ওয়া আকওয়াব: তাদের মাঝে ঘুরিয়ে আনা হবে সোনার থালা আর পেয়ালা। ওয়া ফীহা মা তাশতাহীহিল আনফুসু ওয়া তালাযযুল আ'ইয়ুন: সেখানে আছে মন যা চায় আর চোখ যাতে জুড়ায়। ওয়া আনতুম ফীহা খালিদূন: তোমরা সেখানে চিরকাল থাকবে। মেহমান কারা, তাবারী তা আগের কথা থেকেই বলে দেন: দুনিয়ায় যারা আল্লাহর আয়াতে ঈমান এনেছিল, আখিরাতে জান্নাতে ঢোকার পর তারাই।"
+          },
+          {
+            "en": "Listen to who is being spoken to. The verse begins with them, 'alayhim, and ends with you, antum, all within fifteen Arabic words. The welcome that began at 43:68 had been saying you. For one clause the guests are described, as if the listener were being shown the room, and then the speech turns back to face them. None of the commentaries read here remarks on the change, so this is only our own reading of the wording. At-Tabari's paraphrase turns even earlier: for you in the Garden, he writes, is what your souls desire, O believers.",
+            "bn": "কথাটা কাকে বলা হচ্ছে, খেয়াল করুন। আয়াতের শুরুতে 'তাদের' (আলাইহিম), শেষে 'তোমরা' (আনতুম), আর এর সবটাই আরবির পনেরোটি শব্দের ভেতরে। ৪৩:৬৮ থেকে যে অভ্যর্থনা চলছে, তাতে সম্বোধন ছিল 'তোমরা'। মাঝখানে একটি বাক্যে মেহমানদের কথা বলা হলো দূর থেকে, যেন শ্রোতাকে ঘরটা একবার দেখিয়ে আনা। তারপর কথা আবার ফিরল তাদেরই মুখের দিকে। এখানে পড়া কোনো তাফসীর এই বদল নিয়ে কিছু বলেনি, তাই এ শুধু শব্দগুলো দেখে আমাদের নিজেদের বোঝা। তাবারীর ব্যাখ্যায় মোড়টা আসে আরও আগে। তিনি লেখেন: হে মুমিনগণ, জান্নাতে তোমাদের জন্য আছে তোমাদের মন যা চায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carried Round, Bearers Unnamed",
+          "bn": "ঘুরিয়ে আনে, নাম নেই"
+        },
+        "p": [
+          {
+            "en": "Yutafu is passive: something is carried round, and the verse does not say by whom. As-Sa'di supplies the bearers. Their servants, he says, the youths made everlasting, go round them with their food and their drink. His phrase comes from elsewhere in the Qur'an, for wildanun mukhalladun are the ones who go round in 56:17 and 76:19, and the reflection on 56:17 weighs what it means. By our own count this passive, yutafu, comes three times in the Qur'an, here and in 37:45 and 76:15. Each time what is carried is named, and the one carrying it is not.",
+            "bn": "ইউতাফু ক্রিয়াটি কর্তার নাম বলে না: কিছু একটা ঘুরিয়ে আনা হচ্ছে, কিন্তু কে আনছে, আয়াতে তা নেই। সেই নামটা জোগান সা'দী। তাঁর কথায়, তাদের সেবকেরা, অর্থাৎ চিরকিশোর বালকেরা, খাবার আর পানীয় নিয়ে তাদের চারপাশে ঘোরে। কথাটা কুরআনেরই অন্য জায়গার। ৫৬:১৭ ও ৭৬:১৯ আয়াতে যারা ঘুরে ঘুরে পরিবেশন করে, তারাই বিলদানুম মুখাল্লাদূন। এর অর্থ নিয়ে আলোচনা আছে ৫৬:১৭ আয়াতের লেখায়। আমাদের নিজেদের গণনায় ইউতাফু শব্দটি কুরআনে এসেছে তিনবার: এখানে, আর ৩৭:৪৫ ও ৭৬:১৫ আয়াতে। প্রতিবারই বলা আছে কী আনা হচ্ছে, কে আনছে তা বলা নেই।"
+          },
+          {
+            "en": "Something else goes unsaid: the food and the drink. Al-Qurtubi notices it and gives the reason. It is understood that going round with plates and cups would mean nothing if there were nothing in them. At-Tabari says the same in his own way. The meaning is food in plates of gold and drink in cups of gold, and naming the vessels made it unnecessary to name what they hold, because the listeners know. The Muyassar simply puts both words back. So the verse sets down the dish and trusts the hearer to fill it.",
+            "bn": "আরও একটা জিনিস মুখে বলা হয়নি: খাবার আর পানীয়। কুরতুবী তা লক্ষ করেন, কারণটাও বলেন। থালা আর পেয়ালায় কিছু না থাকলে তা নিয়ে ঘোরার কোনো মানে হয় না, এ তো জানা কথা। তাবারীও নিজের মতো করে একই কথা বলেন। অর্থ হলো, সোনার থালায় খাবার আর সোনার পেয়ালায় পানীয়। পাত্রের নাম নেওয়াতেই ভেতরের জিনিসের নাম আর নিতে হয়নি, শ্রোতারা এমনিতেই বোঝে। মুয়াসসার শব্দ দুটি সোজা জায়গামতো বসিয়ে দেয়। আয়াত শুধু পাত্রটা সামনে রাখে, ভরে নেওয়ার ভার শ্রোতার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Large Is a Sahfa?",
+          "bn": "সাহফা কত বড় পাত্র"
+        },
+        "p": [
+          {
+            "en": "Sihaf is the plural of sahfa. At-Tabari explains the sahfa as a qas'a, an eating bowl, and reports the same from as-Suddi; he adds that sihaf is the plural used when there are many. Al-Baghawi says a wide qas'a. Ibn Kathir says simply that these are the vessels for food. By our own search this word for dishes appears nowhere else in the Qur'an, so there is no second verse to set beside it, and these short glosses have to carry the picture.",
+            "bn": "সিহাফ হলো সাহফার বহুবচন। তাবারীর ব্যাখ্যায় সাহফা মানে কাস'আ, খাবারের গামলা। সুদ্দী থেকেও তিনি একই কথা আনেন, আর যোগ করেন, সংখ্যায় অনেক বোঝাতে এই বহুবচন। বাগাভী বলেন, চওড়া কাস'আ। ইবন কাসীর শুধু বলেন, এগুলো খাবারের পাত্র। আমাদের নিজেদের খোঁজে থালা অর্থে শব্দটি কুরআনের আর কোথাও পাওয়া যায়নি। তাই পাশে রেখে মিলিয়ে দেখার মতো দ্বিতীয় কোনো আয়াত নেই। ছবিটা দাঁড়িয়ে আছে এই ছোট ছোট ব্যাখ্যার উপরেই।"
+          },
+          {
+            "en": "Al-Qurtubi is the one who gives sizes. He quotes al-Jawhari, that the sahfa is like the qas'a, and then al-Kisa'i, who ranks the vessels by how many they feed. The largest is the jafna. After it comes the qas'a, which satisfies ten, then the sahfa, which satisfies five, then the mi'kala, for two or three, then the sahifa, for one. So the books differ a little: for at-Tabari a sahfa is a qas'a, for al-Kisa'i one size down. Either way it is a dish for company. These are measures from this world, brought to explain a word; al-Qurtubi does not say they measure the plates of the Garden.",
+            "bn": "মাপের কথা আনেন কুরতুবী। প্রথমে জাওহারীর কথা: সাহফা কাস'আর মতোই। তারপর কিসাঈর কথা, যিনি পাত্রগুলো সাজান কয়জনের পেট ভরে সেই হিসাবে। সবচেয়ে বড় জাফনা। এরপর কাস'আ, তাতে দশজনের পেট ভরে। তারপর সাহফা, পাঁচজনের। তারপর মি'কালা, দুই বা তিনজনের। সবশেষে সাহীফা, একজনের। তাহলে বইগুলোর মধ্যে সামান্য ফারাক আছে: তাবারীর কাছে সাহফা মানেই কাস'আ, কিসাঈর কাছে তার এক ধাপ ছোট। দুই হিসাবেই পাত্রটা কয়েকজন মিলে খাওয়ার। এসব মাপ দুনিয়ার দস্তরখানের, আনা হয়েছে শব্দের অর্থ বোঝাতে। জান্নাতের থালার মাপ এটাই, কুরতুবী এমন কথা বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Cup Without a Handle",
+          "bn": "হাতল ছাড়া পেয়ালা"
+        },
+        "p": [
+          {
+            "en": "Akwab is the plural of kub, and here the glosses turn on what the cup does not have. At-Tabari describes a jug with a round top, without ear or spout, and gives as-Suddi's words: those that have no ears. Ibn Kathir calls them drinking vessels with neither spouts nor handles. Al-Baghawi says a round vessel with a rounded top and no handles. Al-Qurtubi adds al-Akhfash, who says jugs without spouts, and Mujahid, who says vessels with round mouths.",
+            "bn": "আকওয়াব হলো কূব শব্দের বহুবচন। এখানে ব্যাখ্যাগুলো ঘোরে পেয়ালায় কী নেই, তা নিয়ে। তাবারী বলেন, গোল মাথার জগ, যার আংটাও নেই, নলও নেই। সুদ্দীর কথাও তিনি আনেন: যেগুলোর আংটা নেই। ইবন কাসীর বলেন, পানীয়ের পাত্র, নল বা হাতল কোনোটাই নেই। বাগাভীর বর্ণনায় গোলাকার পাত্র, মাথাটা গোল, হাতল নেই। কুরতুবী আরও দুজনের কথা যোগ করেন। আখফাশ বলেন নল ছাড়া জগ, আর মুজাহিদ বলেন গোল মুখের পাত্র।"
+          },
+          {
+            "en": "One voice differs. Qatada, in al-Qurtubi, describes the kub as round, with a short neck and a short handle, while the ibriq is long in both. On his account the cup has a handle after all, though a small one. Having listed them, al-Qurtubi concludes that what Mujahid and as-Suddi meant, and what the people of language hold, is a vessel with neither ears nor handles. The difference touches only the shape. No commentary read here says why the cups are made this way, and this page does not guess. The reflection on 88:15 meets the same cups again, already set in place.",
+            "bn": "একজনের কথা আলাদা। কুরতুবীর বর্ণনায় কাতাদা বলেন, কূব গোল, গলা খাটো, হাতলও খাটো। আর ইবরীকের গলা আর হাতল দুটোই লম্বা। তাঁর হিসাবে পেয়ালায় তাহলে হাতল আছে, শুধু ছোট। সবার কথা সাজিয়ে কুরতুবী সিদ্ধান্ত টানেন: মুজাহিদ ও সুদ্দীর কথার অর্থ, আর ভাষাবিদদের মতও, এমন পাত্র যার আংটা বা হাতল কিছুই নেই। ফারাকটা কেবল গড়ন নিয়ে। পেয়ালাগুলো এমন কেন, এখানে পড়া কোনো তাফসীর তা বলে না, এ লেখাও অনুমান করে না। ৮৮:১৫ আয়াতের আলোচনায় এই পেয়ালার দেখা আবার মেলে, সেখানে তা আগে থেকেই সাজিয়ে রাখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gold Said Only Once",
+          "bn": "সোনার কথা একবারই"
+        },
+        "p": [
+          {
+            "en": "The verse says plates of gold and then and cups, with no metal after the cups. Are they gold too? At-Tabari, Ibn Kathir and the Muyassar all say gold. Al-Qurtubi explains how the wording carries it: gold was mentioned with the plates, and that made it unnecessary to repeat it with the cups. His example is 33:35, the men who remember Allah much and the women who remember, where the word much is spoken once and understood for both.",
+            "bn": "আয়াতে আছে সোনার থালা, তারপর শুধু 'আর পেয়ালা'। পেয়ালার পরে কোনো ধাতুর নাম নেই। তাহলে সেগুলোও কি সোনার? তাবারী, ইবন কাসীর আর মুয়াসসার তিনজনেই বলেন, সোনার। শব্দ থেকে অর্থটা কীভাবে আসে, কুরতুবী তা বুঝিয়ে দেন: থালার সঙ্গে সোনার কথা বলা হয়ে গেছে, তাই পেয়ালার বেলায় আর বলতে হয়নি। উদাহরণ দেন ৩৩:৩৫ আয়াত থেকে: আল্লাহকে বেশি বেশি স্মরণকারী পুরুষ আর স্মরণকারী নারী। সেখানে 'বেশি বেশি' বলা হয়েছে একবার, বোঝা যায় দুজনের বেলাতেই।"
+          },
+          {
+            "en": "As-Sa'di hears it otherwise. The plates are gold, but the cups, he says, are among the clearest of vessels, made of silver and clearer than glass. This verse does not give them that metal. His words recall 76:15 and 76:16, where vessels of silver go round with cups of a glass that is silver, and the study of 76:12 to 76:22 looks closely at that glass. Al-Qurtubi also quotes 76:15 when he reaches akwab, though only to show that cups are carried round. Gold understood from the plates, or silver as in Surat al-Insan: both are recorded here, and neither is preferred.",
+            "bn": "সা'দী বোঝেন অন্যভাবে। থালা সোনার, কিন্তু পেয়ালা, তাঁর কথায়, সবচেয়ে স্বচ্ছ পাত্রগুলোর একটি: রুপার তৈরি, অথচ কাচের চেয়েও স্বচ্ছ। এ আয়াতে পেয়ালার সঙ্গে সেই ধাতুর নাম নেই। তাঁর কথা মনে করিয়ে দেয় ৭৬:১৫ ও ৭৬:১৬ আয়াত, যেখানে রুপার পাত্রের সঙ্গে ঘোরে রুপার কাচের পেয়ালা। সেই কাচের আলোচনা আছে ৭৬:১২ থেকে ৭৬:২২ আয়াতের লেখায়। আকওয়াব শব্দে এসে কুরতুবীও ৭৬:১৫ উদ্ধৃত করেন, তবে শুধু এটুকু দেখাতে যে পেয়ালাও ঘুরিয়ে আনা হয়। থালা থেকে বোঝা সোনা, নাকি সূরা আল-ইনসানের মতো রুপা: দুটো মতই এখানে থাকল, কোনোটিকে এগিয়ে রাখা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Withheld Here, Served There",
+          "bn": "এখানে মানা, সেখানে মেহমানদারি"
+        },
+        "p": [
+          {
+            "en": "This surah has already spoken of silver and gold. In 43:33 to 43:35 Allah says that, were it not that people would become one community, those who disbelieve in the Most Merciful would have been given silver roofs, stairways and ornament; yet all that is only the enjoyment of worldly life, and the Hereafter is for the God-fearing. In 43:53 Pharaoh asks why no bracelets of gold were cast upon Musa (AS). Then, in 43:71, gold is on the table of those who believed. Set side by side, which is our own doing, the verses show gold in two abodes, lasting only in the second.",
+            "bn": "সোনা-রুপার কথা এ সূরায় আগেও এসেছে। ৪৩:৩৩ থেকে ৪৩:৩৫ আয়াতে আল্লাহ বলেন, সব মানুষ একই দলের হয়ে যাবে, এমনটা না হলে যারা পরম দয়াময়কে অস্বীকার করে, তাদের তিনি রুপার ছাদ, সিঁড়ি আর সাজসজ্জা দিতেন। অথচ এ সবই দুনিয়ার জীবনের ভোগ মাত্র, আর আখিরাত মুত্তাকীদের জন্য। ৪৩:৫৩ আয়াতে ফিরআউন জিজ্ঞেস করে, মূসা (আঃ)-এর উপর সোনার কাঁকন নামানো হলো না কেন। তারপর ৪৩:৭১ আয়াতে সেই সোনা ঈমানদারদের দস্তরখানে। আয়াতগুলো পাশাপাশি রাখা আমাদের নিজেদের কাজ। রাখলে দেখা যায়, সোনা আছে দুই ঘরেই, টিকে থাকে কেবল দ্বিতীয়টিতে।"
+          },
+          {
+            "en": "Al-Qurtubi sets beside the verse what the Prophet ﷺ said about such vessels in this world. In Sahih Muslim (2065), Umm Salama (RA) reports that he said: \"He who drank in vessels of gold or silver he in fact drank down in his belly the fire of Hell.\" Al-Qurtubi also brings Hudhayfa's report that such vessels are for others in this world and for the believers in the next, which the reflections on 22:23 and 43:33 quote. Of eating and drinking from them he says that this entails prohibition, without dispute. One reason given in his discussion is that using them now hastens what belongs to the Hereafter.",
+            "bn": "দুনিয়ায় এমন পাত্র নিয়ে নবী ﷺ কী বলেছেন, কুরতুবী তা এ আয়াতের পাশে রাখেন। সহীহ মুসলিমে (২০৬৫) উম্মে সালামা (রাঃ) বর্ণনা করেন, তিনি বলেছেন: \"যে সোনা বা রুপার পাত্রে পান করল, সে আসলে নিজের পেটে জাহান্নামের আগুনই ঢালল।\" হুযাইফা (রাঃ)-এর বর্ণনাটিও কুরতুবী আনেন: এসব পাত্র দুনিয়ায় অন্যদের, আর আখিরাতে মুমিনদের। ২২:২৩ ও ৪৩:৩৩ আয়াতের আলোচনায় তার ভাষ্য আছে। এসব পাত্রে খাওয়া আর পান করা নিয়ে তিনি বলেন, এ থেকে হারাম হওয়াই সাব্যস্ত হয়, আর এতে কারও দ্বিমত নেই। তাঁর আলোচনায় একটা কারণও আছে: এতে আখিরাতের জিনিস দুনিয়াতেই আগেভাগে নিয়ে নেওয়া হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Eyes Delight In",
+          "bn": "চোখ জুড়ায় যা দেখে"
+        },
+        "p": [
+          {
+            "en": "Then the verse stops listing. Whatever souls desire is left open, and so is what the eyes delight in. The verb is recited two ways: tashtahihi, with a pronoun closing it, and tashtahi, without one. At-Tabari reports the first from Madina and Syria and the second from Iraq, calls both well known with a single meaning, and says that whichever a reciter uses, he is right. Al-Baghawi adds Hafs to the first group. Ibn Kathir unfolds the promise into three pleasures: good taste, good scent and beauty to look at. Al-Qurtubi says of the eyes: whatever they find delightful, being beautiful to see.",
+            "bn": "এরপর আয়াত আর তালিকা বাড়ায় না। মন যা চায়, কথাটা খোলা রইল, চোখ যাতে জুড়ায় সেটাও। ক্রিয়াটির দুটি পাঠ আছে: শেষে সর্বনামসহ তাশতাহীহি, আর তা ছাড়া তাশতাহী। তাবারীর বর্ণনায় প্রথমটি মদীনা ও শামের পাঠ, দ্বিতীয়টি ইরাকের। তাঁর মতে দুটোই সুপরিচিত, অর্থ একটাই, আর যেভাবেই পড়া হোক, পাঠক সঠিক। বাগাভী প্রথম দলে হাফসের নামও যোগ করেন। ইবন কাসীর এই প্রতিশ্রুতিকে খুলে দেখান তিনটি আনন্দে: ভালো স্বাদ, ভালো ঘ্রাণ আর সুন্দর দৃশ্য। চোখের কথায় কুরতুবী বলেন, চোখ যাতে আনন্দ পায়, অর্থাৎ যা দেখতে সুন্দর।"
+          },
+          {
+            "en": "Al-Qurtubi then records another answer for the eyes. Sa'id ibn Jubayr said that their delight is looking at Allah, mighty and exalted. To support it al-Qurtubi cites words of supplication and names no collection. They stand in an-Nasa'i (1305), among supplications 'Ammar ibn Yasir (RA) says he heard from the Prophet ﷺ: \"I ask You for the delight of looking at Your Face\" (our translation). An-Nasa'i gives no grading there, and the supplication does not mention this verse; al-Qurtubi is the one who joins them. He sets neither answer against the other and, as we read it, a promise worded as whatever has room for both.",
+            "bn": "এরপর চোখের ব্যাপারে কুরতুবী আরেকটি উত্তর আনেন। সাঈদ ইবন জুবাইর বলেছেন, চোখের সেই আনন্দ হলো মহান আল্লাহর দিকে তাকানো। এর সমর্থনে কুরতুবী একটি দোয়ার কথা উদ্ধৃত করেন, কোন কিতাবের তা বলেন না। কথাটা আছে নাসাঈতে (১৩০৫), সেই দোয়াগুলোর মধ্যে যা আম্মার ইবন ইয়াসির (রাঃ) নবী ﷺ-এর কাছে শুনেছেন বলে জানান: \"আমি আপনার কাছে চাই আপনার চেহারার দিকে তাকানোর আনন্দ\" (আমাদের অনুবাদ)। নাসাঈ সেখানে কোনো মান উল্লেখ করেননি। দোয়াটিতে এ আয়াতের কথাও নেই, দুটোকে মিলিয়েছেন কুরতুবী। তিনি এক উত্তরকে আরেকটির বিপরীতে দাঁড় করান না। আর আমাদের বোঝায়, প্রতিশ্রুতি যেখানে 'যা কিছু' বলে, সেখানে দুটোরই জায়গা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Mentioned With Care",
+          "bn": "সাবধানে বলা কয়েকটি বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Several reports gather around this clause, and they need care. Al-Qurtubi brings one from at-Tirmidhi (2543): a man asks whether the Garden has horses, another asks about camels, and the second is answered in words close to this verse. At-Tirmidhi himself adds that the report as it comes from Ibn Sabit, who names no Companion, is sounder than the chain he gave first. At-Tabari and al-Baghawi have it from Ibn Sabit too. So the exchange is mentioned here, and nothing is built on it.",
+            "bn": "এই অংশ ঘিরে কয়েকটি বর্ণনা আছে, আর সেগুলোতে সতর্কতা দরকার। একটি কুরতুবী আনেন তিরমিযী (২৫৪৩) থেকে: একজন জানতে চান জান্নাতে ঘোড়া আছে কি না, আরেকজন জানতে চান উটের কথা, আর দ্বিতীয়জন যে উত্তর পান তার ভাষা এ আয়াতের কাছাকাছি। তিরমিযী নিজেই সেখানে বলে দেন, বর্ণনাটি ইবন সাবিত থেকে যেভাবে এসেছে, যাতে কোনো সাহাবীর নাম নেই, তা তাঁর প্রথমে আনা সনদের চেয়ে বেশি সহীহ। তাবারী ও বাগাভীও এটি আনেন ইবন সাবিত থেকেই। তাই ঘটনাটির কথা শুধু জানিয়ে রাখা হলো, এর উপর কিছু দাঁড় করানো হলো না।"
+          },
+          {
+            "en": "The commentaries also hand down accounts of how much is served. Ibn Kathir has one from 'Ikrima that names no Companion, one from Ahmad, and one through Abu Umama (RA) about a morsel of food; at-Tabari has sayings from Sa'id about dishes and from Abu Umama himself about a bird. None of the commentaries grades them here, so their large numbers are left out. Firmer ground is a report in Muslim (2835), which al-Qurtubi also brings: the people of the Garden eat and drink, free of the burdens that follow eating here. The reflection on 13:35 gives its wording.",
+            "bn": "কত কী পরিবেশন হবে, তা নিয়েও তাফসীরগুলোতে নানা বর্ণনা আছে। ইবন কাসীর একটি আনেন ইকরিমা থেকে, যাতে কোনো সাহাবীর নাম নেই, একটি আহমাদ থেকে, আর একটি আবু উমামা (রাঃ)-এর সূত্রে, এক লোকমা খাবার নিয়ে। তাবারীতে আছে সাঈদের কথা, থালা নিয়ে, আর আবু উমামার নিজের কথা, এক পাখি নিয়ে। কোনো তাফসীর এখানে এগুলোর মান বলেনি, তাই বড় বড় সংখ্যাগুলো বাদ রাখা হলো। এর চেয়ে মজবুত ভিত্তি মুসলিমের একটি হাদীস (২৮৩৫), কুরতুবীও তা আনেন: জান্নাতবাসীরা খাবেন, পান করবেন, কিন্তু এখানে খাওয়ার পর যে ঝামেলা থাকে তা সেখানে নেই। ১৩:৩৫ আয়াতের আলোচনায় এর ভাষ্য আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Wish to Be Elsewhere",
+          "bn": "অন্য কোথাও যেতে মন চায় না"
+        },
+        "p": [
+          {
+            "en": "Wa antum fiha khalidun. At-Tabari: you will stay in it and never leave it. The Muyassar: staying there forever. Ibn Kathir adds the inner side of staying: you will not leave, and you will not seek a change from it, words close to 18:108. Al-Qurtubi says why the promise needs this clause: they remain always, because if it were cut off it would become hateful. Every joy with a known end already carries a little of that end inside it. The reflection on 43:74 sets this khalidun beside its only other use in the surah.",
+            "bn": "ওয়া আনতুম ফীহা খালিদূন। তাবারী বলেন, তোমরা সেখানে থাকবে, কখনো বের হবে না। মুয়াসসার বলে, সেখানে চিরকাল থাকবে। ইবন কাসীর থাকার ভেতরের দিকটাও যোগ করেন: তোমরা বের হবে না, আর তা বদলে অন্য কিছু চাইবেও না। কথাটা ১৮:১০৮ আয়াতের খুব কাছাকাছি। প্রতিশ্রুতিতে এ বাক্যের দরকার কেন, তা বলেন কুরতুবী: তারা থাকবে সবসময়, কারণ এ নিয়ামত ফুরিয়ে গেলে তা অপ্রিয় হয়ে উঠত। যে আনন্দের শেষ জানা, সেই শেষের একটু ছায়া আনন্দের ভেতরেই থেকে যায়। এ সূরায় খালিদূন আরেকবার এসেছে, ৪৩:৭৪ আয়াতের আলোচনা দুটোকে পাশাপাশি রেখেছে।"
+          },
+          {
+            "en": "The verse names no one who sits at this table. It speaks of those described in 43:69, who believed in His signs and submitted, and gives nobody leave to seat himself there or turn another away. What it can change is how I hold my wants now. Here souls desire things that must be refused, and eyes must sometimes be lowered; there the soul is given what it desires. So a want held back for Allah's sake is not lost. Tonight, over an ordinary plate, I can thank Him, serve someone else first, and ask Him for the table that does not end.",
+            "bn": "এই দস্তরখানে কে বসবে, আয়াত তার নাম বলে না। কথা হচ্ছে ৪৩:৬৯ আয়াতের সেই মানুষদের নিয়ে, যারা তাঁর আয়াতে ঈমান এনেছিল আর নিজেদের সঁপে দিয়েছিল। নিজেকে সেখানে বসিয়ে দেওয়ার, কিংবা অন্য কাউকে সেখান থেকে ফিরিয়ে দেওয়ার অনুমতি এ আয়াত কাউকে দেয় না। বদলাতে পারে শুধু নিজের চাওয়াকে আমি কীভাবে ধরে রাখি, সেটা। এখানে মন এমন অনেক কিছু চায় যা ফিরিয়ে দিতে হয়, চোখও কখনো কখনো নামিয়ে রাখতে হয়। সেখানে মন যা চায় তা-ই পায়। তাই আল্লাহর জন্য সামলে রাখা কোনো চাওয়া হারিয়ে যায় না। আজ রাতে সাধারণ একটা থালা সামনে নিয়েও আমি তাঁর শোকর করতে পারি, আগে অন্যের পাতে তুলে দিতে পারি, আর চাইতে পারি সেই দস্তরখান, যা কখনো গুটানো হয় না।"
+          }
+        ]
+      }
+    ]
+  },
   "43:73": {
     "sections": [
       {

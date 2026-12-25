@@ -63973,6 +63973,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give every person their true name, and where a name is missing give them brotherhood; be careful with the truth, and leave honest mistakes to Allah's mercy.",
     "lessonBn": "প্রত্যেক মানুষকে তার সত্য পরিচয়ে ডাকুন, পরিচয় জানা না থাকলে ভাই বলে কাছে টানুন। সত্যের ব্যাপারে যত্নবান থাকুন, আর সৎ ভুল ছেড়ে দিন আল্লাহর রহমতের উপর।"
+  },
+  "43:71": {
+    "reflectionEn": "They have been told to enter, and now the scene is a table. Plates of gold and cups go round among them, and no one has to get up or ask. Then the list stops, because no list could finish it: whatever souls desire, and whatever eyes delight in. And you will stay there. Every joy I know comes with a clock. The meal ends, the guests go home, the view is left behind. Here, much of what I want I must also learn to wait for, or refuse. This verse does not scold me for wanting. It tells me where wanting is finally safe. Which want could I hold back today for His sake, trusting that nothing held back for Him is lost?",
+    "reflectionBn": "তাদের বলা হয়েছিল প্রবেশ করতে, এবার দৃশ্যটা এক দস্তরখানের। সোনার থালা আর পেয়ালা ঘুরে ঘুরে আসছে তাদের কাছে, কাউকে উঠতে হয় না, চাইতেও হয় না। তারপর তালিকাটা থেমে যায়, কারণ কোনো তালিকায় তা ফুরাবে না: মন যা চায়, চোখ যাতে জুড়ায়, সবই সেখানে। আর সেখানেই থেকে যাওয়া। আমার চেনা প্রতিটি আনন্দের সঙ্গে একটা ঘড়ি বাঁধা। খাওয়া শেষ হয়, মেহমান বাড়ি ফেরে, সুন্দর দৃশ্য পেছনে পড়ে থাকে। এখানে আমার অনেক চাওয়ার জন্যই অপেক্ষা শিখতে হয়, অনেক চাওয়াকে ফিরিয়েও দিতে হয়। চাওয়ার জন্য এ আয়াত আমাকে বকে না। বলে দেয়, কোথায় গিয়ে চাওয়া শেষ পর্যন্ত নিরাপদ। আজ তাঁর জন্য কোন চাওয়াটা আমি সামলে রাখতে পারি, এই ভরসায় যে তাঁর জন্য ছেড়ে দেওয়া কিছুই হারায় না?",
+    "pointsEn": [
+      "What do I desire most right now, and would I be glad to ask Allah for it out loud?",
+      "When did a pleasure last feel smaller because I knew it was ending, and what did that teach me to hope for?",
+      "What have I given up or put off only for Allah's sake, and do I still count it as a loss?",
+      "At the next meal I share, whom could I serve before I serve myself?",
+      "When I picture the Garden, do I think of nearness to Allah, or only of what is served there?"
+    ],
+    "pointsBn": [
+      "এ মুহূর্তে আমার সবচেয়ে বড় চাওয়া কোনটা? সেটা কি মুখ ফুটে আল্লাহর কাছে চাইতে আমার ভালো লাগবে?",
+      "শেষ কবে কোনো আনন্দ ফিকে লেগেছে শুধু এই ভেবে যে একটু পরেই তা শেষ? সেখান থেকে আমি কিসের আশা করতে শিখলাম?",
+      "শুধু আল্লাহর জন্য আমি কী ছেড়েছি বা পিছিয়ে দিয়েছি? সেটাকে কি এখনো লোকসান মনে হয়?",
+      "এরপর যখন কারও সঙ্গে খেতে বসব, নিজের আগে কার পাতে তুলে দিতে পারি?",
+      "জান্নাতের কথা ভাবলে কি আল্লাহর নৈকট্যের কথা মনে আসে, নাকি শুধু সেখানকার খাবার-দাবারের কথা?"
+    ],
+    "lessonEn": "Let the wants you hold back for Allah's sake become hope, not regret: with Him is whatever souls desire and eyes delight in, and no one there has to leave.",
+    "lessonBn": "আল্লাহর জন্য যে চাওয়া সামলে রাখেন, তা আফসোস না হয়ে আশা হোক: মন যা চায় আর চোখ যাতে জুড়ায়, সবই তাঁর কাছে আছে, আর সেখান থেকে কাউকে চলে যেতে হয় না।"
   }
 };
 
