@@ -3495,6 +3495,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:37": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Sentence Runs On",
+          "bn": "আগের বাক্যের রেশ ধরে"
+        },
+        "p": [
+          {
+            "en": "4:36 ended on a verdict: Allah does not love whoever is conceited and boastful. 4:37 opens with alladhina, those who, and a listener might expect a new subject. At-Tabari hears the same man still being described. He gives the sense as: Allah does not love the conceited boaster who withholds and orders people to withhold. By grammar, he says, alladhina may be nominative, going back to the pronoun carried inside the word fakhur, or accusative, describing the \"whoever\" of that clause.",
+            "bn": "৪:৩৬ শেষ হয়েছে এক রায় দিয়ে: যে দাম্ভিক আর বড়াই করে, আল্লাহ তাকে ভালোবাসেন না। ৪:৩৭ শুরু হয় আল্লাযীনা দিয়ে, মানে যারা। শুনে মনে হতে পারে, এবার বুঝি নতুন কারও কথা। তাবারী কিন্তু আগের মানুষটিকেই দেখেন। তাঁর ব্যাখ্যায় অর্থ দাঁড়ায়: আল্লাহ সেই দাম্ভিক বড়াইকারীকে ভালোবাসেন না, যে নিজে কৃপণতা করে আর মানুষকেও কৃপণতার আদেশ দেয়। ব্যাকরণের দিক থেকে তিনি দুটি পথ খোলা রাখেন। আল্লাযীনা হয় ফাখূর শব্দের ভেতরের সর্বনামের দিকে ফেরে, নয়তো আগের বাক্যের 'যে' শব্দটির বর্ণনা দেয়।"
+          },
+          {
+            "en": "Al-Qurtubi opens more doors. The phrase may stand in place of that \"whoever\"; it may begin afresh, with its predicate left unsaid or arriving only at 4:40; or it may hang on an unspoken \"I mean\". On this last parsing, he says, the verse is about believers, and he draws out the sense: so do good, you who believe, to those who were named, for Allah does not love anyone who carries the traits that stand in the way of doing good. Three such traits follow: withholding, telling others to withhold, and hiding.",
+            "bn": "কুরতুবী আরও কয়েকটি পথ দেখান। আল্লাযীনা আগের 'যে' শব্দটির বদলে বসতে পারে। নতুন বাক্যও শুরু করতে পারে, যার বাকি অংশ উহ্য, অথবা এসেছে সেই ৪:৪০ আয়াতে। আবার এর আগে 'আমি বোঝাচ্ছি' কথাটি উহ্য ধরা যায়। এই শেষ বিশ্লেষণে, তিনি বলেন, আয়াতটি মুমিনদের নিয়ে। তখন তাঁর কথায় অর্থ হয়: হে মুমিনরা, যাদের নাম এল তাদের সঙ্গে ভালো করো, কারণ ভালো করার পথে বাধা হয় এমন স্বভাব যার আছে, আল্লাহ তাকে ভালোবাসেন না। এরপর আসে তেমন তিনটি স্বভাব: আটকে রাখা, অন্যকে আটকাতে বলা, আর লুকানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Measures of Withholding",
+          "bn": "কৃপণতার দুই মাপকাঠি"
+        },
+        "p": [
+          {
+            "en": "Yabkhaluna comes from bukhl, and the commentators measure it in two ways. In the speech of the Arabs, at-Tabari says, bukhl is a man's refusing the one who asks him when he has something to spare; al-Baghawi says nearly the same. In the law, al-Baghawi adds, it is withholding what is obligatory. Al-Qurtubi keeps to that second measure: the miserliness blamed in the law is refusing to give what Allah has made binding, and he compares 3:180. As-Sa'di too glosses the word as keeping back the obligatory rights a person owes.",
+            "bn": "ইয়াবখালূনা এসেছে বুখল থেকে, আর মুফাসসিররা বুখলকে মাপেন দুইভাবে। তাবারী বলেন, আরবদের ভাষায় বুখল মানে কেউ চাইলে তাকে ফিরিয়ে দেওয়া, অথচ নিজের কাছে বাড়তি আছে। বাগাভীর কথাও প্রায় একই। বাগাভী এরপর যোগ করেন, শরীয়তের পরিভাষায় বুখল হলো ওয়াজিব জিনিস আটকে রাখা। কুরতুবী এই দ্বিতীয় মাপটিই ধরেন: শরীয়ত যে কৃপণতার নিন্দা করে, তা হলো আল্লাহ যা দেওয়া ওয়াজিব করেছেন তা না দেওয়া। তিনি এর সঙ্গে ৩:১৮০ আয়াতের তুলনা করেন। সা'দীও শব্দটির অর্থ করেন, নিজের উপর যেসব ওয়াজিব হক আছে তা আটকে রাখা।"
+          },
+          {
+            "en": "The word itself is recited in two ways. Hamzah and al-Kisa'i read bil-bakhal, al-Baghawi notes, and the others bil-bukhl. At-Tabari calls these two eloquent forms with one meaning, and whichever a reciter uses, he is right. How bukhl differs from shuhh is told at 59:9. As for what was withheld here, Ibn Kathir looks back one verse: these are people who will not spend on the parents, relatives, orphans, neighbours and others it named, and who do not pay Allah's right in their wealth.",
+            "bn": "শব্দটির পাঠও দুটি। বাগাভী জানান, হামযা ও কিসাঈ পড়েছেন বিল-বাখাল, অন্যরা বিল-বুখল। তাবারীর কথায় দুটিই বিশুদ্ধ আরবি, অর্থ একই, আর পাঠক যেটিই পড়ুন, ঠিক পড়েন। বুখল আর শুহহের তফাত কোথায়, সে কথা আছে ৫৯:৯ আয়াতের লেখায়। এখানে কী আটকে রাখা হলো? ইবন কাসীর এক আয়াত পেছনে তাকান। সেখানে বলা বাবা-মা, আত্মীয়, এতিম, প্রতিবেশী আর অন্যদের জন্য এরা খরচ করতে চায় না, নিজের সম্পদে আল্লাহর যে হক আছে তা-ও দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keeping Back What They Knew",
+          "bn": "জানা কথা আটকে রাখা"
+        },
+        "p": [
+          {
+            "en": "Miserly with what? The verse does not say, and the commentators divide. Some answer: with knowledge. At-Tabari lists under this view al-Hadrami, Mujahid, Qatadah and as-Suddi, who take the verse to speak of Jews of Madinah in the Prophet's ﷺ day who found him described in what they had and did not tell people. In as-Suddi's words they were miserly with the name of Muhammad ﷺ and told each other to conceal it. Sa'id ibn Jubayr says it in a line: this is about knowledge; nothing in it is about worldly goods.",
+            "bn": "কৃপণতা কী নিয়ে? আয়াত তা বলেনি, আর মুফাসসিররা এখানে ভাগ হয়ে যান। কারও কারও উত্তর: জ্ঞান নিয়ে। তাবারী এই মতের অধীনে আনেন হাদরামী, মুজাহিদ, কাতাদা ও সুদ্দীর নাম। তাঁদের মতে আয়াতে নবী ﷺ-এর সময়কার মদীনার এমন ইহুদিদের কথা, যারা নিজেদের কাছে তাঁর বিবরণ পেয়েও মানুষকে জানায়নি। সুদ্দীর কথায়, তারা মুহাম্মাদ ﷺ-এর নামটি নিয়ে কৃপণতা করেছিল, আর একে অন্যকে তা গোপন রাখতে বলত। সাঈদ ইবন জুবাইর এক কথায় সারেন: এ হলো জ্ঞানের ব্যাপার, দুনিয়ার কোনো জিনিস এর মধ্যে নেই।"
+          },
+          {
+            "en": "At-Tabari judges this the soundest view, and his reason is an observation about people. We have not heard, he says, of any nation that told others to be miserly as a matter of religion or good character. They find it ugly and blame whoever does it; even those who practise it themselves praise the open hand and urge others towards it. So the miserliness meant here is with knowledge. Then he leaves a door open: unless the sense is that they kept back wealth from Allah's causes and told Muslims to stop spending there. That, he grants, also makes sense.",
+            "bn": "তাবারীর বিচারে এই মতটিই সবচেয়ে সঠিক। তাঁর যুক্তি মানুষের স্বভাব নিয়ে। তিনি বলেন, এমন কোনো জাতির খবর আমরা পাইনি যারা দ্বীন বা সচ্চরিত্র হিসেবে মানুষকে কৃপণ হতে বলে। সবাই একে কুৎসিত মনে করে, কৃপণের নিন্দা করে। নিজেরা কৃপণ হলেও তারা দানশীলতার প্রশংসা করে, অন্যকে তাতে উৎসাহ দেয়। তাই এখানকার কৃপণতা জ্ঞান নিয়ে। এরপর তিনি একটি দরজা খোলা রাখেন। যদি অর্থ হয়, তারা আল্লাহর পথে সম্পদ খরচ করত না আর মুসলমানদেরও সে খরচ বন্ধ করতে বলত, তবে সেটিও বোধগম্য অর্থ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wealth, Both, or Hypocrites",
+          "bn": "সম্পদ, দুটোই, নাকি মুনাফিক"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir grants that the verse can bear the first reading, yet finds that the context points to money. The words before it are about spending on relatives and the weak, and 4:38 turns to people who spend for show. Miserliness with knowledge, he says, is included all the more. The Muyassar reads the line of wealth as well: those who refuse to spend and give from what Allah provided them.",
+            "bn": "ইবন কাসীর মানেন, আয়াতে প্রথম অর্থটির অবকাশ আছে। তবে তাঁর চোখে প্রসঙ্গ সম্পদের দিকেই ইশারা করে। আগের কথাগুলো আত্মীয় আর দুর্বলদের জন্য খরচ নিয়ে, আর ৪:৩৮ বলে তাদের কথা যারা লোক দেখিয়ে খরচ করে। জ্ঞান নিয়ে কৃপণতা, তিনি বলেন, এর মধ্যে আরও বেশি করে পড়ে। মুয়াসসারও কথাটি সম্পদ নিয়েই পড়ে: আল্লাহ যে রিযিক দিয়েছেন তা থেকে যারা খরচ করতে আর দিতে চায় না।"
+          },
+          {
+            "en": "A report from Ibn 'Abbas (RA) joins money and knowledge. At-Tabari narrates it with a chain and no grading, and al-Baghawi relays it. Certain men used to come to some of the Ansar, mix with them and offer advice: do not spend your wealth, for we fear poverty for you, and you do not know what will come. The verse, it says, came down about them. In at-Tabari's version what they hid was the matter of prophethood; al-Baghawi explains it as wealth. This page leaves out the names the report gives.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর একটি বর্ণনায় সম্পদ আর জ্ঞান একসঙ্গে আসে। তাবারী এটি সনদসহ আনেন, মান বলেন না। বাগাভীও এটি উদ্ধৃত করেন। কিছু লোক আনসারদের কয়েকজনের কাছে আসত, মেলামেশা করত আর পরামর্শ দিত: তোমরা সম্পদ খরচ কোরো না, আমাদের ভয় হয় তোমরা অভাবে পড়বে, সামনে কী আছে তোমরা জানো না। বর্ণনাটি বলে, আয়াত নেমেছে তাদের নিয়ে। তাবারীর ভাষ্যে তারা লুকিয়েছিল নবুয়তের কথা, আর বাগাভীর ব্যাখ্যায় সম্পদ। বর্ণনায় তাদের নাম আছে, এ পাতায় তা রাখা হলো না।"
+          },
+          {
+            "en": "Others say both outright. Ibn Zayd: they were miserly with the provision Allah gave them and concealed the Scripture when asked about it. As-Sa'di: they combined miserliness with wealth and miserliness with knowledge, and worked for other people's loss along with their own. Ma'arif al-Qur'an notes that bukhl is generally used of falling short in financial rights, but takes it here in a wide sense covering money and knowledge. And al-Qurtubi records, with the words \"it is said\", that hypocrites are meant, whose spending and faith were only self-protection. This article sets the readings side by side and settles none.",
+            "bn": "অন্যরা সরাসরি বলেন, দুটোই। ইবন যায়দের কথায়, আল্লাহর দেওয়া রিযিক নিয়ে তারা কৃপণতা করত, আর কিতাবের কথা জিজ্ঞেস করলে লুকিয়ে ফেলত। সা'দী বলেন, তারা সম্পদের কৃপণতা আর জ্ঞানের কৃপণতা এক জায়গায় করেছিল। নিজের ক্ষতির সঙ্গে অন্যের ক্ষতির জন্যও তারা খেটেছে। মাআরিফুল কুরআন জানায়, বুখল সাধারণত আর্থিক হক আদায়ে ঘাটতির নাম, তবে এখানে শব্দটি ব্যাপক, অর্থ আর জ্ঞান দুটোই এর ভেতরে। কুরতুবী 'বলা হয়' কথাটি দিয়ে আরেকটি মত আনেন: উদ্দেশ্য মুনাফিকরা, যাদের খরচ আর ঈমান ছিল কেবল নিজেকে বাঁচানোর জন্য। এ লেখা মতগুলো পাশাপাশি রাখে, কোনোটির পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Acts, No Nation Named",
+          "bn": "তিনটি কাজ, কোনো জাতি নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The reports speak of some people in Madinah in the Prophet's ﷺ lifetime and of what those people did. The verse itself names no community; it names three acts. It licenses nothing against any living person or people: no insult, no suspicion, no claim that Jews or anyone else are miserly, or hide the truth, by nature. Whoever uses it to repeat that old slur has gone beyond its words. The Qur'an itself says of the People of the Book that they are not all alike (3:113).",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। বর্ণনাগুলো নবী ﷺ-এর জীবনকালে মদীনার কিছু মানুষ আর তাদের কাজের কথা বলে। আয়াত নিজে কোনো সম্প্রদায়ের নাম নেয়নি, নিয়েছে তিনটি কাজের নাম। আজকের কোনো মানুষ বা জাতির বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। অপমানের নয়, সন্দেহেরও নয়। ইহুদি বা অন্য কেউ স্বভাবেই কৃপণ বা সত্য গোপনকারী, এমন দাবিরও কোনো সুযোগ নেই। সেই পুরোনো অপবাদ ছড়াতে যে এ আয়াত টেনে আনে, সে আয়াতের কথার বাইরে চলে গেছে। কুরআন নিজেই কিতাবধারীদের সম্পর্কে বলে, তারা সবাই এক রকম নয় (৩:১১৩)।"
+          },
+          {
+            "en": "Nor does the verse leave its reader outside. Al-Qurtubi's last parsing reads it of believers, and Ibn Kathir opens his comment with no community at all, only with those who hold back wealth from the people Allah told them to look after. Any of the three acts can happen in any house, a mosque-going house included. This page adds one caution of its own: a person who comes away from 4:37 knowing only other people's faults has kept something back from himself.",
+            "bn": "পাঠককেও আয়াত বাইরে দাঁড় করিয়ে রাখে না। কুরতুবীর শেষ বিশ্লেষণে কথাটি মুমিনদের নিয়ে। ইবন কাসীরও ব্যাখ্যার শুরুতে কোনো সম্প্রদায়ের নাম নেন না। বলেন শুধু তাদের কথা, আল্লাহ যাদের দেখাশোনা করতে বলেছেন তাদের কাছ থেকে যারা সম্পদ আটকে রাখে। তিনটি কাজের যেকোনোটি যেকোনো ঘরে ঘটতে পারে, নিয়মিত মসজিদে যাওয়া মানুষের ঘরেও। এ পাতা নিজের পক্ষ থেকে শুধু একটা সতর্কতা যোগ করে: ৪:৩৭ পড়ে যে কেবল অন্যের দোষ চিনে ফিরল, সে নিজের কাছ থেকেই কিছু একটা আটকে রাখল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Teaching Other Hands to Close",
+          "bn": "অন্যের হাতও গুটিয়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa-ya'muruna an-nasa bil-bukhl: and they tell people to be miserly. How is such an order given? As-Sa'di answers: by their words and by their deeds. Ma'arif al-Qur'an says the same: they persuade others into the habit by word and by deed. So an order need not sound like one. A child who sees every request for help met with a sigh, this page would add, has been taught something, though nobody in the room gave a lesson.",
+            "bn": "ওয়া ইয়ামুরূনান নাসা বিল-বুখল: আর তারা মানুষকে কৃপণতার আদেশ দেয়। এমন আদেশ দেওয়া হয় কীভাবে? সা'দীর উত্তর: কথা দিয়ে, কাজ দিয়েও। মাআরিফুল কুরআনও তা-ই বলে। মুখের কথা আর নিজের কাজ দিয়ে তারা অন্যদেরও এই অভ্যাসে টেনে আনে। আদেশ তাই আদেশের মতো না-ও শোনাতে পারে। এ পাতা যোগ করে, কেউ সাহায্য চাইলেই ঘরে দীর্ঘশ্বাস পড়ে, এমনটা যে শিশু রোজ দেখে, সে কিছু একটা শিখে ফেলেছে। অথচ ঘরের কেউ তাকে কিছু শেখাতে বসেনি।"
+          },
+          {
+            "en": "In the report from Ibn 'Abbas (RA) nobody says \"be miserly\". They say: we fear poverty for you. It is the language of concern. 2:268 gives the promise of poverty to Satan, and sets beside it Allah's promise of forgiveness and bounty. Not every word of caution belongs here, for 17:29 also warns against opening the hand all the way, and helping a friend plan his giving is a kindness. The question this page would ask is simpler: after I have spoken, is he better able to give, or has he only stopped wanting to?",
+            "bn": "ইবন আব্বাস (রাঃ)-এর বর্ণনায় কেউ বলে না, কৃপণ হও। তারা বলে, আমাদের ভয় হয় তোমরা অভাবে পড়বে। শুনতে তো দরদের কথাই। ২:২৬৮ আয়াতে অভাবের ভয় দেখায় শয়তান, আর তার পাশেই আছে আল্লাহর ওয়াদা: ক্ষমা আর অনুগ্রহ। সাবধান করা মানেই অবশ্য এই দোষ নয়। ১৭:২৯ হাত পুরোপুরি মেলে দিতেও নিষেধ করে, আর বন্ধুকে হিসাব করে দান করতে সাহায্য করা উপকারই। এ পাতার প্রশ্নটা আরও সহজ: আমার কথা শোনার পর তার দেওয়ার সামর্থ্য বাড়ল, নাকি শুধু দেওয়ার ইচ্ছেটাই মরে গেল?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Blessing Under a Cover",
+          "bn": "ঢাকনার নিচে নিয়ামত"
+        },
+        "p": [
+          {
+            "en": "Wa-yaktumuna ma atahumu Allahu min fadlihi: and they hide what Allah has given them of His bounty. Ibn Kathir describes how that looks. The miser denies the favour he has received; it does not show on him, not in his food, not in his clothes, not in what he gives. He sets 100:6 to 100:8 beside it, on man's ingratitude to his Lord and his fierce love of wealth. Then he turns to the word kufr. It means veiling and covering, so the miser, who veils Allah's favour, hides it and denies it, is in his phrase kafir to those favours: ungrateful for them.",
+            "bn": "ওয়া ইয়াকতুমূনা মা আতাহুমুল্লাহু মিন ফাদলিহ: আল্লাহ নিজ অনুগ্রহে যা দিয়েছেন, তারা তা লুকায়। দেখতে সেটা কেমন, ইবন কাসীর বলে দেন। কৃপণ তার পাওয়া নিয়ামত অস্বীকার করে। তার উপর সে নিয়ামতের কোনো ছাপ পড়ে না, খাবারে নয়, পোশাকে নয়, দানেও নয়। পাশে তিনি রাখেন ১০০:৬ থেকে ১০০:৮, যেখানে আছে রবের প্রতি মানুষের অকৃতজ্ঞতা আর সম্পদের তীব্র ভালোবাসার কথা। এরপর তিনি কুফর শব্দটি ধরেন। এর অর্থ আড়াল করা, ঢেকে দেওয়া। কৃপণ আল্লাহর নিয়ামত আড়াল করে, লুকায়, অস্বীকার করে। তাই তাঁর ভাষায় সে ওই নিয়ামতের কাফির, মানে নিয়ামতের প্রতি অকৃতজ্ঞ।"
+          },
+          {
+            "en": "As-Sa'di reads the hidden thing as knowledge: what would guide those who are astray and direct those who do not know, kept from them while falsehood is shown to them instead. Either way, something meant to reach others stops with one person. Ibn Kathir also cites a report that Allah likes the effect of His favour to appear on His servant; at-Tirmidhi's wording and grading are at 25:67. That is no call to parade: the next verse, 4:38, blames those who spend to be seen.",
+            "bn": "সা'দীর কাছে লুকানো জিনিসটি জ্ঞান। যে জ্ঞানে পথহারা পথ পেত, না-জানা মানুষ দিশা পেত, তা তাদের কাছ থেকে লুকিয়ে সামনে ধরা হয় বাতিল। যে অর্থই ধরি, অন্যের কাছে পৌঁছানোর জিনিস একজনের কাছেই আটকে যায়। ইবন কাসীর আরেকটি বর্ণনা আনেন: বান্দার উপর তাঁর নিয়ামতের ছাপ দেখা যাক, আল্লাহ তা পছন্দ করেন। তিরমিযীর ভাষ্য আর মান আছে ২৫:৬৭ আয়াতের লেখায়। তবে এটা জাহির করার ডাক নয়। ঠিক পরের আয়াত ৪:৩৮ তো তাদেরই দোষ ধরে, যারা দেখানোর জন্য খরচ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Warnings Kept Apart",
+          "bn": "দুই সতর্কবাণী, দুই ঠিকানা"
+        },
+        "p": [
+          {
+            "en": "Wa-a'tadna lil-kafirina 'adhaban muhina: and We have prepared for the disbelievers a humiliating punishment. At-Tabari identifies them by what they did with a favour: Allah had let them know the prophethood of Muhammad ﷺ, and they denied it after knowing it and hid his description from people. Muhin, he says, is a punishment that abases the one who suffers it. The Muyassar has: for the deniers, a disgracing punishment. As-Sa'di sees the match: they looked down on Allah's servants and withheld His rights, so He humbled them.",
+            "bn": "ওয়া আতাদনা লিল-কাফিরীনা আযাবাম মুহীনা: আর আমি কাফিরদের জন্য লাঞ্ছনাকর শাস্তি প্রস্তুত রেখেছি। এরা কারা, তাবারী তা চেনান একটি নিয়ামতের সঙ্গে তাদের আচরণ দিয়ে। আল্লাহ তাদের মুহাম্মাদ ﷺ-এর নবুয়ত চিনিয়েছিলেন। জানার পরও তারা তা অস্বীকার করল, মানুষের কাছ থেকে তাঁর বিবরণ লুকাল। মুহীন, তিনি বলেন, এমন শাস্তি যা ভোগকারীকে অপদস্থ করে। মুয়াসসার বলে: অস্বীকারকারীদের জন্য অপমানের শাস্তি। সা'দী মিলটা দেখান। তারা আল্লাহর বান্দাদের ছোট করে দেখেছিল, তাঁর হক আটকে রেখেছিল, তাই তিনি তাদের লাঞ্ছিত করেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi then draws a line every reader needs. Allah separated the threat to miserly believers from the threat to disbelievers: for the first it is the absence of His love, for the second a humiliating punishment. So nobody may take this verse and call a tight-fisted Muslim a disbeliever. When Ibn Kathir uses the word of a miser, he ties it to Allah's favours upon him. Yet the milder side is not light. To be miserly and still a believer is, on al-Qurtubi's reading, to stand among those 4:36 says Allah does not love.",
+            "bn": "এরপর কুরতুবী এমন এক রেখা টানেন, যা সব পাঠকেরই দরকার। কৃপণ মুমিনের সতর্কবাণী আর কাফিরের সতর্কবাণীকে আল্লাহ আলাদা রেখেছেন। প্রথমটি তাঁর ভালোবাসা না পাওয়া, দ্বিতীয়টি লাঞ্ছনাকর শাস্তি। তাই এ আয়াত হাতে নিয়ে কোনো কৃপণ মুসলিমকে কাফির বলার অধিকার কারও নেই। কৃপণের বেলায় ইবন কাসীর যখন শব্দটি আনেন, তখন তা জুড়ে দেন তার পাওয়া নিয়ামতগুলোর সঙ্গে। তবে হালকা দিকটাও হালকা নয়। মুমিন হয়েও যে কৃপণ, কুরতুবীর পাঠে সে তাদের মধ্যে দাঁড়ায়, ৪:৩৬ যাদের সম্পর্কে বলে আল্লাহ তাদের ভালোবাসেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Give Without Keeping Count",
+          "bn": "গুনে নয়, দিয়ে যান"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an brings a hadith of Asma' (RA) here. Al-Bukhari records it (2591): \"Narrated Asma: Allah's Messenger (ﷺ) said, 'Give (in charity) and do not give reluctantly lest Allah should give you in a limited amount; and do not withhold your money lest Allah should withhold it from you.'\" It is general advice about giving, not a report about this verse. In the Arabic the first warning is against counting, la tuhsi, as in Muslim's shorter wording, which is quoted at 2:29.",
+            "bn": "মাআরিফুল কুরআন এখানে আসমা (রাঃ)-এর একটি হাদীস আনে। বুখারী তা বর্ণনা করেন (২৫৯১): \"আসমা (রাঃ) থেকে বর্ণিত, আল্লাহর রাসূল ﷺ বললেন, 'দান করো, অনিচ্ছায় দিয়ো না, তাহলে আল্লাহও তোমাকে মেপে মেপে দেবেন। আর তোমার সম্পদ আটকে রেখো না, তাহলে আল্লাহও তা তোমার কাছ থেকে আটকে রাখবেন।'\" (আমাদের অনুবাদ) এটি দান নিয়ে সাধারণ উপদেশ, এ আয়াত প্রসঙ্গে বর্ণিত নয়। আরবিতে প্রথম সতর্কতাটি গোনা নিয়ে, লা তুহসী। মুসলিমের ছোট ভাষ্যেও তা-ই আছে, সেটি উদ্ধৃত হয়েছে ২:২৯ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Ibn Kathir also cites, as the Prophet's ﷺ words, a saying that calls miserliness a disease, with no source or grading. In al-Bukhari (4383) such words are Abu Bakr's (RA). Jabir (RA) had asked him three times for something the Prophet ﷺ had promised, and then said: give it, or be miserly with me. \"There is no worse disease than miserliness,\" Abu Bakr answered, repeating it three times, and explained that each time he refused he had meant to give.",
+            "bn": "ইবন কাসীর নবী ﷺ-এর কথা হিসেবে আরেকটি উক্তি আনেন, যেখানে কৃপণতাকে রোগ বলা হয়েছে। উৎস বা মান তিনি বলেননি। বুখারীতে (৪৩৮৩) এমন কথা আবু বকর (রাঃ)-এর। নবী ﷺ জাবির (রাঃ)-কে কিছু দেওয়ার ওয়াদা করেছিলেন। জাবির তা আবু বকরের কাছে তিনবার চাইলেন, তারপর বললেন, হয় দিন, নয়তো আমার সঙ্গে কৃপণতা করুন। আবু বকর বললেন, \"কৃপণতার চেয়ে খারাপ রোগ আর নেই।\" (আমাদের অনুবাদ) কথাটা তিনি তিনবার বললেন, আর বুঝিয়ে দিলেন, যতবার ফিরিয়েছেন, মনে মনে দেওয়ার ইচ্ছাই ছিল।"
+          },
+          {
+            "en": "The three acts can be turned around one at a time. Pay something that is already owed, before anything extra. When someone near you is about to give, let your word be the one that steadies the hand. And uncover one favour: thank Allah for it by name, or teach the thing you know to a person who needs it. Ibn Kathir also cites here a prayer to be made thankful for Allah's favour; the article on 46:15 says where it is recorded.",
+            "bn": "তিনটি কাজকেই একে একে উল্টে দেওয়া যায়। বাড়তি দানের আগে এমন কিছু শোধ করুন, যা আগে থেকেই পাওনা। কাছের কেউ যখন দিতে যাচ্ছে, আপনার কথাটা যেন তার হাতে সাহস জোগায়। আর একটি নিয়ামতের ঢাকনা সরান। নাম ধরে তার জন্য আল্লাহর শোকর করুন, অথবা যা জানেন তা এমন কাউকে শেখান, যার সেটা দরকার। ইবন কাসীর এখানে একটি দোয়াও আনেন, আল্লাহর নিয়ামতের শোকরকারী হওয়ার দোয়া। সেটি কোথায় বর্ণিত, তা আছে ৪৬:১৫ আয়াতের লেখায়।"
+          }
+        ]
+      }
+    ]
+  },
   "4:38-40": {
     "sections": [
       {

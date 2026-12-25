@@ -60013,6 +60013,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give a woman her dower as a debt you are glad to pay, and enjoy what she returns only when her own heart has freely chosen to return it.",
     "lessonBn": "স্ত্রীর মোহর দিন এমন ঋণের মতো, যা শোধ করে আপনার মন খুশি হয়। আর তার ফিরিয়ে দেওয়া অংশ তখনই ভোগ করুন, যখন সে নিজের মন থেকে স্বাধীনভাবে তা দিয়েছে।"
+  },
+  "4:37": {
+    "reflectionEn": "Someone tells you they are about to give, and the words come easily: are you sure? You never know what is coming. It sounds like care, and sometimes it is. This verse describes a hand that closes, then a voice that teaches other hands to close, then a gift tucked out of sight so that nobody will ask. The gift may be money. It may be something you know that another person is lost without. The verse says where it came from: Allah gave it, out of His bounty. So I need not go looking for a miser. I can open my own cupboard, see what I have covered, and ask who has grown slower to give since listening to me.",
+    "reflectionBn": "কেউ বলল, সে কিছু দান করবে ভাবছে। আমাদের মুখে সহজেই চলে আসে: ভেবে দেখেছ তো? সামনে কী আছে কে জানে! শুনতে দরদের কথা, কখনো কখনো সত্যিই তা-ই। আয়াতটি প্রথমে দেখায় একটি গুটিয়ে যাওয়া হাত। তারপর শোনায় এমন এক কণ্ঠ, যা অন্যের হাতও গুটিয়ে দেয়। শেষে দেখায় আড়ালে সরিয়ে রাখা এক দান, যাতে কেউ চাইতে না আসে। সেটা টাকা হতে পারে। হতে পারে এমন কিছু যা আমি জানি, অথচ না জেনে আরেকজন পথ খুঁজে মরছে। জিনিসটা কোথা থেকে এল, আয়াত তা-ও বলে দেয়: আল্লাহ দিয়েছেন, নিজের অনুগ্রহ থেকে। তাই কৃপণ খুঁজতে আমাকে বাইরে যেতে হয় না। নিজের আলমারি খুলে দেখলেই হয়, কী ঢেকে রেখেছি। আর ভাবলেই হয়, আমার কথা শুনে কার হাত আগের চেয়ে ধীর হয়ে গেছে।",
+    "pointsEn": [
+      "What has Allah given me that I talk about as though it had never come?",
+      "Whose wish to give have I cooled lately with a sensible-sounding warning?",
+      "What do I know that could spare someone a wrong turn, and why have they not heard it from me?",
+      "What does a child in my home learn about giving from my face when someone asks for help?",
+      "When I read about people who withheld, do I look for others in the verse, or for myself?"
+    ],
+    "pointsBn": [
+      "আল্লাহ আমাকে এমন কী দিয়েছেন, যার কথা উঠলে আমি এমনভাবে বলি যেন কখনো পাইনি?",
+      "হিসেবি শোনায় এমন সাবধানবাণী দিয়ে সম্প্রতি কার দেওয়ার ইচ্ছায় আমি পানি ঢেলেছি?",
+      "আমার জানা কোন কথাটা কাউকে ভুল পথ থেকে বাঁচাতে পারত, আর সে তা আমার মুখে শোনেনি কেন?",
+      "কেউ সাহায্য চাইলে আমার মুখের ভাব দেখে ঘরের শিশুটি দান সম্পর্কে কী শেখে?",
+      "যারা আটকে রেখেছিল তাদের কথা পড়ার সময় আমি আয়াতে অন্যদের খুঁজি, নাকি নিজেকে?"
+    ],
+    "lessonEn": "What you hold came to you from Allah's bounty: do not close your hand on it, do not talk others out of giving, and do not hide it as though He gave you nothing.",
+    "lessonBn": "আপনার হাতে যা আছে তা আল্লাহর অনুগ্রহ: তা আঁকড়ে রাখবেন না, অন্যকে দান থেকে ফেরাবেন না, আর এমনভাবে লুকাবেন না যেন তিনি কিছুই দেননি।"
   }
 };
 
