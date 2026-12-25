@@ -61933,6 +61933,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep what is entrusted to you with both honesty and skill, and speak of your own ability only when others need it, for their sake and not for your name.",
     "lessonBn": "যা আপনার জিম্মায় আছে তা সততা আর দক্ষতা দুটো দিয়েই আগলে রাখুন। নিজের যোগ্যতার কথা বলুন কেবল মানুষের প্রয়োজনে, নিজের নামের জন্য নয়।"
+  },
+  "10:2": {
+    "reflectionEn": "The verse opens with a question: was it a wonder to people that revelation came to a man from among them? He was one of their own, and he was given two things to say: a warning for everyone, and good news for those who believe, that they have a footing of truth with their Lord. What came back was neither a question nor an answer but a label: a plain magician. I know that habit. Something true reaches me through an ordinary person, and I look at the person until I no longer hear the words. I stay with the promise. The footing it speaks of is not in people's opinion of me. It is with my Lord. Do I live like someone who has been given that news?",
+    "reflectionBn": "আয়াতের শুরুতেই প্রশ্ন: মানুষের মধ্য থেকেই একজনের কাছে ওহী এসেছে, এতে কি সত্যিই অবাক হওয়ার কিছু ছিল? তিনি তাদেরই একজন। তাঁকে বলতে দেওয়া হয়েছিল দুটি কথা। সবার জন্য সতর্কবাণী, আর যারা ঈমান এনেছে তাদের জন্য সুসংবাদ: রবের কাছে তাদের জন্য আছে সত্যের পদমর্যাদা। বিনিময়ে এল না কোনো প্রশ্ন, না কোনো জবাব। এল শুধু একটা তকমা: স্পষ্ট জাদুকর। এ অভ্যাস আমারও চেনা। সত্য কথা আসে সাধারণ কারও মুখে, আর আমি মানুষটাকেই দেখতে থাকি, কথাটা আর কানে ঢোকে না। তারপর থামি প্রতিশ্রুতিটির কাছে। সেই মর্যাদা মানুষের চোখে নয়, আমার রবের কাছে। এমন সুসংবাদ যে পেয়েছে, আমি কি তার মতো করে বাঁচি?",
+    "pointsEn": [
+      "Whose advice did I brush aside this month because I know the person too well?",
+      "When something true surprises me, do I look into it, or do I reach for a label that ends the conversation?",
+      "What have I sent ahead this week that I would be glad to find waiting with my Lord?",
+      "Do I hear the warning in this Book as meant for me, or only for other people?",
+      "If my standing with people fell tomorrow, would my footing with Allah feel like enough?"
+    ],
+    "pointsBn": [
+      "এ মাসে কার পরামর্শ আমি উড়িয়ে দিয়েছি শুধু এই কারণে যে মানুষটা আমার খুব চেনা?",
+      "কোনো সত্য কথা আমাকে চমকে দিলে আমি কি তা খতিয়ে দেখি, নাকি এমন একটা তকমা খুঁজি যাতে কথাটা ওখানেই শেষ হয়ে যায়?",
+      "এ সপ্তাহে আমি আগে কী পাঠিয়েছি, যা রবের কাছে গিয়ে পেলে খুশি হব?",
+      "এ কিতাবের সতর্কবাণী কি আমি নিজের জন্য শুনি, নাকি শুধু অন্যদের জন্য?",
+      "কাল যদি মানুষের কাছে আমার সম্মান কমে যায়, আল্লাহর কাছে যে মর্যাদা, তা কি আমার কাছে যথেষ্ট মনে হবে?"
+    ],
+    "lessonEn": "Weigh a true word by its truth and not by how ordinary its carrier is, and live for the footing that is kept with your Lord.",
+    "lessonBn": "সত্য কথাকে মাপুন তার সত্যতা দিয়ে, যিনি বললেন তিনি কত সাধারণ তা দিয়ে নয়। আর বাঁচুন সেই মর্যাদার জন্য, যা আপনার রবের কাছে রাখা আছে।"
   }
 };
 

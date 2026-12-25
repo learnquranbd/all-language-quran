@@ -159,6 +159,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "Was It Really a Wonder",
+          "bn": "যে প্রশ্নে তিরস্কার আছে"
+        },
+        "p": [
+          {
+            "en": "A-kana li-n-nasi 'ajaban an awhayna ila rajulin minhum: was it a wonder to people that We revealed to a man from among them? The verse has twenty-six Arabic words and moves in three steps. First comes this question, then the message the man was given: warn people, and give good news to those who believe. Last comes the reply of those who refused: this is plainly a magician. Here the wise Book presented in 10:1 meets its listeners.",
+            "bn": "আকানা লিন্নাসি আজাবান আন আওহাইনা ইলা রাজুলিম মিনহুম: মানুষের কাছে কি এটা বিস্ময়ের ব্যাপার হলো যে, তাদেরই একজনের কাছে আমি ওহী পাঠিয়েছি? আয়াতে আরবি শব্দ ২৬টি, আর কথা এগোয় তিনটি ধাপে। প্রথমে এই প্রশ্ন। তারপর সেই মানুষটিকে দেওয়া বার্তা: মানুষকে সতর্ক করো, আর যারা ঈমান এনেছে তাদের সুসংবাদ দাও। শেষে অস্বীকারকারীদের জবাব: এ তো স্পষ্ট এক জাদুকর। ১০:১ আয়াতে যে প্রজ্ঞাময় কিতাবের পরিচয়, এখানে তা এসে দাঁড়ায় শ্রোতার সামনে।"
+          },
+          {
+            "en": "The question does not ask for information. Al-Qurtubi says its sense is to make them own the fact and to rebuke them, and al-Baghawi says the opening alif is for rebuke. Both take the people here to be the people of Makkah. Al-Baghawi then defines wonder: it is a state that comes over a person on seeing something contrary to what is usual. But what was usual? At-Tabari answers: they wondered as though they did not know that Allah had revealed, before him, to human beings like him.",
+            "bn": "এ প্রশ্ন কিছু জানার জন্য নয়। কুরতুবী বলেন, এর উদ্দেশ্য তাদের দিয়ে সত্যটা স্বীকার করানো আর তিরস্কার করা। বাগাভীও বলেন, শুরুর আলিফটি তিরস্কারের। দুজনের মতেই এখানে মানুষ বলতে মক্কাবাসী। এরপর বাগাভী বিস্ময়ের সংজ্ঞা দেন: স্বাভাবিকের বাইরে কিছু দেখলে মানুষের মনে যে অবস্থা তৈরি হয়, সেটাই। কিন্তু স্বাভাবিকটা কী ছিল? উত্তর মেলে তাবারীর কথায়: তারা এমনভাবে অবাক হলো, যেন জানতই না যে তাঁর আগেও আল্লাহ তাঁর মতো মানুষের কাছেই ওহী পাঠিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Thought Beneath Him",
+          "bn": "যা তাদের কাছে বেমানান ঠেকল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, with his own chain through ad-Dahhak, reports from Ibn 'Abbas (RA) what lay behind the question. When Allah sent Muhammad ﷺ as a messenger, the Arabs denied it, or those of them who denied, and they said: Allah is greater than that His messenger should be a human being like Muhammad. Then Allah sent down this verse, the report says, and He also said, in 12:109, that He had sent none before him but men. Ibn Kathir carries it too, and al-Baghawi gives the occasion without naming anyone for it.",
+            "bn": "এ প্রশ্নের পেছনের ঘটনা তাবারী নিজের সনদে আনেন, দাহহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকে। আল্লাহ যখন মুহাম্মাদ ﷺ-কে রসূল করে পাঠালেন, আরবরা তা অস্বীকার করল, কিংবা তাদের মধ্যে যারা অস্বীকার করার তারা করল। তারা বলল: আল্লাহ এর চেয়ে অনেক বড় যে তাঁর রসূল হবেন মুহাম্মাদের মতো একজন মানুষ। বর্ণনাটি বলে, তখন আল্লাহ এ আয়াত নাযিল করেন। ১২:১০৯ আয়াতেও তিনি জানান, আগে যাঁদের পাঠিয়েছেন তাঁরা পুরুষ মানুষই ছিলেন। ইবন কাসীরও বর্ণনাটি আনেন। বাগাভী একই ঘটনা বলেন, তবে কারও নাম নেন না।"
+          },
+          {
+            "en": "Al-Qurtubi relays it as something narrated from Ibn 'Abbas, and adds a remark that slights the Prophet's ﷺ orphaned childhood; it is only mentioned here. He also records, as something said, that what amazed them was the talk of being raised after death. At-Tabari has another report, from Ibn Jurayj: Quraysh wondered that a man from among them was sent. Beside it Ibn Jurayj sets Hud and Salih (AS), each sent to his own people (7:65, 7:73), and the question of 7:69, do you wonder?",
+            "bn": "কুরতুবী কথাটি আনেন ইবন আব্বাস (রাঃ) থেকে বর্ণিত বলে। সঙ্গে যোগ করেন তাদের আরেকটি মন্তব্য, যাতে নবী ﷺ-এর এতিম শৈশব নিয়ে তাচ্ছিল্য আছে। এখানে সেটার শুধু উল্লেখ থাকল। 'বলা হয়েছে' বলে তিনি আরেকটি মতও আনেন: তারা অবাক হয়েছিল মৃত্যুর পরে আবার ওঠানোর কথায়। তাবারীর কাছে ইবন জুরাইজের একটি বর্ণনাও আছে: কুরাইশ অবাক হয়েছিল তাদেরই একজনকে পাঠানো হলো বলে। এর পাশে ইবন জুরাইজ রাখেন হূদ (আঃ) ও সালিহ (আঃ)-কে, যাঁদের পাঠানো হয়েছিল নিজ নিজ কওমের কাছে (৭:৬৫, ৭:৭৩), আর ৭:৬৯ আয়াতের প্রশ্ন: তোমরা কি অবাক হচ্ছ?"
+          },
+          {
+            "en": "Their sentence sounds like reverence, since it opens with the greatness of Allah. Yet what it does is set a limit on Him: He may not choose a messenger of this kind. That is this reflection's own observation, and the wording of the verse seems to meet it. It says We revealed, and so leaves the choosing with the One who chose. The objection has a long history, followed in the reflections on 17:95, 6:91, 38:4 and 50:2, and 17:94 states it outright.",
+            "bn": "কথাটা শুনতে ভক্তির মতো, শুরুই হয় আল্লাহর বড়ত্ব দিয়ে। অথচ কাজে তা আল্লাহর উপর একটা সীমা বসিয়ে দেয়: এমন রসূল তিনি বেছে নিতে পারেন না। এটুকু এ লেখার নিজের পর্যবেক্ষণ। আয়াতের শব্দেই যেন তার জবাব আছে। সেখানে বলা হয়েছে, আমি ওহী পাঠিয়েছি। বাছাইটা তাই যাঁর, তাঁর হাতেই থাকে। এ আপত্তির ইতিহাস লম্বা। ১৭:৯৫, ৬:৯১, ৩৮:৪ ও ৫০:২ আয়াতের আলোচনায় তা আছে, আর ১৭:৯৪ আয়াতে আপত্তিটা সরাসরি উচ্চারিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Real Cause for Wonder",
+          "bn": "বিস্ময়ের আসল জায়গা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di turns the wonder around. They were amazed, he says, at something that is not to be wondered at or found strange; what deserves wonder is their ignorance, and their not knowing what was good for them. How did they not believe in this noble Messenger, whom Allah raised from among themselves and whom they knew as he ought to be known? Minhum, from among them: they found in that word an objection, and in as-Sa'di's telling it was a reason to believe.",
+            "bn": "সা'দী বিস্ময়ের মুখটাই ঘুরিয়ে দেন। তাঁর কথায়, তারা এমন জিনিসে অবাক হয়েছে, যা অবাক হওয়ার বা অদ্ভুত ভাবার মতো কিছু নয়। অবাক হওয়ার বিষয় বরং তাদের অজ্ঞতা, নিজেদের ভালোটা চিনতে না পারা। আল্লাহ এই সম্মানিত রসূলকে পাঠালেন তাদেরই মধ্য থেকে, তাঁকে তারা যথার্থভাবে চিনত। তবু তারা ঈমান আনল না কীভাবে? মিনহুম, তাদেরই একজন: এ শব্দে তারা পেল আপত্তি, আর সা'দীর বর্ণনায় এটাই ছিল বিশ্বাস করার কারণ।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an comes near the same point by another road. These people had decided that a messenger from Allah should be an angel and not a human being. It recalls the answer given in 17:95, then notes that this verse takes the subject up differently: it sees no reason for surprise at all. Sending a human messenger to human beings is plain good sense, so such wondering is itself something to wonder at.",
+            "bn": "মাআরিফুল কুরআন কাছাকাছি জায়গায় পৌঁছায় অন্য পথে। এরা ধরে নিয়েছিল, আল্লাহর রসূল মানুষ হবেন না, হবেন ফেরেশতা। ১৭:৯৫ আয়াতে এর যে জবাব আছে, তাফসীরটি তা মনে করিয়ে দেয়। তারপর দেখায়, এ আয়াত বিষয়টি ধরে অন্যভাবে: এতে অবাক হওয়ার কোনো কারণই সে দেখে না। মানুষের কাছে মানুষকে রসূল করে পাঠানো সহজ বুদ্ধির কথা। তাই এমন বিস্ময় দেখেই বরং বিস্মিত হতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Warn Everyone, Gladden Believers",
+          "bn": "সতর্কবাণী সবার, সুসংবাদ মুমিনদের"
+        },
+        "p": [
+          {
+            "en": "An andhiri n-nasa wa bashshiri lladhina amanu: warn people, and give good news to those who believe. At-Tabari says the second order is joined to the first, so the two together are what was revealed to him. The warning, in his words, is of Allah's punishment for acts of disobedience to Him. Al-Baghawi explains the order as informing them while putting them in fear. As-Sa'di adds another part to the same task: remind them of the signs of Allah.",
+            "bn": "আন আনযিরিন নাসা ওয়া বাশশিরিল্লাযীনা আমানূ: মানুষকে সতর্ক করো, আর যারা ঈমান এনেছে তাদের সুসংবাদ দাও। তাবারী বলেন, দ্বিতীয় আদেশটি প্রথমটির সঙ্গে জোড়া। মানে দুটি মিলেই তাঁর কাছে পাঠানো ওহী। তাঁর ভাষায়, এ সতর্কবাণী আল্লাহর অবাধ্যতার জন্য আল্লাহর শাস্তি নিয়ে। বাগাভী আদেশটির অর্থ করেন: তাদের জানিয়ে দাও, সঙ্গে ভয়ও দেখাও। সা'দী এ কাজের আরেকটি অংশ যোগ করেন: আল্লাহর আয়াতগুলোর কথা তাদের মনে করিয়ে দাও।"
+          },
+          {
+            "en": "The two orders differ in reach. The warning goes to an-nas, people, the same word the question used for those who were amazed, so the ones who objected are not left outside the message. The good news goes to those who believe. The verse sets no further condition beside it, a point noted in the reflection on 40:60. As-Sa'di describes the belief meant as a sincere one.",
+            "bn": "দুই আদেশের পরিধি এক নয়। সতর্কবাণী যায় আন-নাসের কাছে, অর্থাৎ মানুষের কাছে। যারা অবাক হয়েছিল, প্রশ্নে তাদের জন্যও এসেছে এই একই শব্দ। তাই আপত্তিকারীরাও এ বার্তার বাইরে নয়। সুসংবাদ যায় তাদের কাছে, যারা ঈমান এনেছে। আয়াত এর পাশে আর কোনো শর্ত জুড়ে দেয়নি, ৪০:৬০ আয়াতের আলোচনায় কথাটা এসেছে। সা'দী এ ঈমানকে বলেন সত্যিকারের ঈমান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Foot Means Effort",
+          "bn": "পা যখন চেষ্টার নাম"
+        },
+        "p": [
+          {
+            "en": "The heart of the good news is four Arabic words: qadama sidqin 'inda rabbihim. Qadam is a foot, and also a step. Al-Qurtubi explains how it came to carry more. In reality, he says, it is an indirect way of speaking of effort in righteous work: the foot stands for that effort just as the hand stands for a favour and the tongue for praise. Ma'arif al-Qur'an says something close: a step is how a person makes effort and moves forward, and so a high rank came to be called a qadam.",
+            "bn": "সুসংবাদের মূল কথাটি আরবিতে চারটি শব্দ: কাদামা সিদকিন ইনদা রাব্বিহিম। কাদাম মানে পা, আবার পদক্ষেপও। শব্দটির অর্থ এত দূর গেল কীভাবে, কুরতুবী তা বুঝিয়ে বলেন। আসলে এ হলো নেক আমলে চেষ্টা করার কথাটা ঘুরিয়ে বলা। হাত বললে যেমন অনুগ্রহ বোঝায়, জিহ্বা বললে প্রশংসা, তেমনি পা বললে বোঝায় সেই চেষ্টা। মাআরিফুল কুরআনও কাছাকাছি কথা বলে: পা ফেলেই মানুষ চেষ্টা করে, এগিয়েও যায়। তাই উঁচু মর্যাদাকেও কাদাম বলা হয়।"
+          },
+          {
+            "en": "Al-Baghawi and al-Qurtubi both quote Abu 'Ubayda, al-Qurtubi with al-Kisa'i beside him: whatever goes ahead, in good or in evil, is a qadam with the Arabs. They would say that so-and-so has a qadam in Islam, and also that someone has with me a qadam of truth, or a qadam of evil. At-Tabari reports the same usage. So the foot alone does not tell us whether what went ahead was good. The word after it does.",
+            "bn": "বাগাভী ও কুরতুবী দুজনেই আবূ উবাইদার কথা আনেন, কুরতুবী তাঁর পাশে কিসাঈর নামও রাখেন। আরবদের কাছে ভালো হোক বা মন্দ, আগে যা যায় তা-ই কাদাম। তারা বলত, ইসলামে অমুকের কাদাম আছে। আবার বলত, আমার কাছে তার সত্যের কাদাম আছে, কিংবা মন্দের কাদাম। তাবারীও এ ব্যবহার জানান। তাহলে শুধু পা শব্দটি থেকে বোঝা যায় না, আগে যা গেল তা ভালো ছিল কি না। সেটা বলে দেয় পরের শব্দ।"
+          },
+          {
+            "en": "That word is sidq, truth. Al-Baghawi notes that although the phrase is built as the foot of truth, truth is describing the foot. Ma'arif al-Qur'an hears certainty and permanence in it. No one can be sure of reaching the ranks of this world, and whoever reaches them leaves them behind at death; this rank is real, and it stays. The Qur'an's other phrases built on sidq, an entrance, a tongue and a seat, are set side by side in the reflection on 17:80.",
+            "bn": "সেই শব্দটি সিদক, সত্য। বাগাভী বলেন, কথাটির গড়ন 'সত্যের পা' হলেও সত্য এখানে পায়েরই গুণ। মাআরিফুল কুরআন এতে শোনে নিশ্চয়তা আর স্থায়িত্ব। দুনিয়ার পদমর্যাদা মিলবেই, এমন কথা কেউ দিতে পারে না। মিললেও মৃত্যুর সময় তা পেছনে পড়ে থাকে। এ মর্যাদা সত্যি, আর তা থেকে যায়। সিদক দিয়ে গড়া আরও কয়েকটি কথা কুরআনে আছে: প্রবেশ, জিহ্বা, আসন। ১৭:৮০ আয়াতের আলোচনায় সেগুলো পাশাপাশি রাখা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Paid Back, or Sent Ahead",
+          "bn": "প্রতিদান, নাকি আগে পাঠানো আমল"
+        },
+        "p": [
+          {
+            "en": "What, then, do the believers have with their Lord? At-Tabari, Ibn Kathir and al-Baghawi all report a difference here. One answer is a good reward. Ibn 'Abbas (RA), through al-'Awfi, explains it as a good reward for the deeds they sent ahead. Ad-Dahhak and ar-Rabi' ibn Anas say a reward of truth, and Ibn Zayd says the same, for what they put forward. The Muyassar words it this way, and as-Sa'di speaks of a full recompense stored with their Lord. Ibn Kathir compares the good reward promised to believers in 18:2.",
+            "bn": "তাহলে রবের কাছে মুমিনদের জন্য আসলে কী আছে? তাবারী, ইবন কাসীর ও বাগাভী সবাই জানান, এখানে মতভেদ আছে। একটি মত: উত্তম প্রতিদান। আওফীর সূত্রে ইবন আব্বাস (রাঃ) বলেন, যে আমল তারা আগে পাঠিয়েছে, তার উত্তম প্রতিদান। দাহহাক ও রবী' ইবন আনাস বলেন, সত্যের সওয়াব। ইবন যায়দও তা-ই বলেন, আগে পাঠানো আমলের বিনিময়ে। মুয়াসসারের ভাষা এ রকমই। সা'দী বলেন, রবের কাছে জমা রাখা পূর্ণ প্রতিদান। ইবন কাসীর মিলিয়ে দেখান ১৮:২ আয়াত, যেখানে মুমিনদের উত্তম প্রতিদানের সুসংবাদ আছে।"
+          },
+          {
+            "en": "Another answer is the deeds themselves. Mujahid lists them in a report: their prayer, their fasting, their charity and their tasbih. Al-Baghawi gives al-Hasan a line with movement in it: a righteous deed they sent on ahead, and towards which they are going. At-Tabari chooses this answer, and his reason is Arab usage: people who had put good forward in Islam were called its people of qadam. The choice is his; this reflection takes no side.",
+            "bn": "আরেকটি মত: কাদাম হলো আমলগুলোই। এক বর্ণনায় মুজাহিদ সেগুলোর নাম বলেন: তাদের নামাজ, রোজা, সদকা ও তাসবীহ। বাগাভীতে হাসানের কথাটিতে পথচলার ছবি আছে: এমন নেক আমল, যা তারা আগে পাঠিয়ে দিয়েছে, আর এখন তারই দিকে এগোচ্ছে। তাবারী এ মতই বেছে নেন। তাঁর যুক্তি আরবদের ভাষা: ইসলামে যারা কল্যাণ আগে বাড়িয়ে দিয়েছে, তাদের বলা হতো ইসলামের কাদামওয়ালা মানুষ। পছন্দটা তাঁর, এ লেখা কোনো পক্ষ নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Written First, or Led There",
+          "bn": "আগেই লেখা, নাকি আগে যিনি"
+        },
+        "p": [
+          {
+            "en": "A third answer looks further back. Ibn 'Abbas (RA) again, but through 'Ali ibn Abi Talha: happiness had already gone ahead for them in the first Record. At-Tabari introduces this as happiness set down beforehand in the Preserved Tablet. Al-Qurtubi names Mujahid for it too, and quotes 'Abd al-'Aziz ibn Yahya, who explains the phrase by 21:101, those for whom the best has already gone ahead from Us. On this reading, what went first was not something they did. It was the good He had written for them.",
+            "bn": "তৃতীয় মত তাকায় আরও পেছনে। এবারও ইবন আব্বাস (রাঃ), তবে আলী ইবন আবী তালহার সূত্রে: প্রথম লিপিতেই তাদের জন্য সৌভাগ্য আগে থেকে লেখা হয়ে গেছে। তাবারী মতটির পরিচয় দেন এভাবে: লাওহে মাহফূযে আগে থেকেই লেখা সৌভাগ্য। কুরতুবী এ মতে মুজাহিদের নামও নেন। আর আবদুল আযীয ইবন ইয়াহইয়ার কথা আনেন, যিনি ২১:১০১ আয়াত দিয়ে কথাটির ব্যাখ্যা করেন: যাদের জন্য আমার পক্ষ থেকে আগেই কল্যাণ নির্ধারিত হয়ে আছে। এ পাঠে আগে যা গেছে, তা তাদের কোনো কাজ নয়। তা সেই কল্যাণ, যা তিনি তাদের জন্য লিখে রেখেছেন।"
+          },
+          {
+            "en": "A fourth names a person. Qatada or al-Hasan, for the report leaves open which, says: Muhammad ﷺ is an intercessor for them. Zayd ibn Aslam says it means Muhammad ﷺ; in al-Baghawi, his intercession. Al-Qurtubi explains that he is an intercessor who is heeded, and he goes ahead of them. He supports this with two sayings, on the Pool and on intercession, the latter as a reply to a question. He names no collection or grading for either, so they are only mentioned here. That intercession waits on Allah's permission is told at 10:3.",
+            "bn": "চতুর্থ মত একজন মানুষের নাম নেয়। কাতাদা বা হাসান, কে বলেছেন তা বর্ণনাটি খোলা রাখে, বলেন: মুহাম্মাদ ﷺ তাদের জন্য সুপারিশকারী। যায়দ ইবন আসলামের মতে এখানে উদ্দেশ্য মুহাম্মাদ ﷺ, আর বাগাভীর বর্ণনায় তাঁর শাফাআত। কুরতুবী বুঝিয়ে দেন, তিনি এমন সুপারিশকারী যাঁর কথা রাখা হয়, আর তিনি যান তাদের আগে আগে। এর পক্ষে তিনি দুটি বাণী আনেন, একটি হাউয নিয়ে, অন্যটি শাফাআত নিয়ে, পরেরটি এক প্রশ্নের জবাব হিসেবে। কোনোটির জন্যই তিনি হাদীসগ্রন্থের নাম বা মান জানান না, তাই এখানে শুধু উল্লেখ থাকল। শাফাআত যে আল্লাহর অনুমতির পরে, সে কথা ১০:৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Others speak of rank. Az-Zajjaj, in al-Qurtubi, says a high degree, and 'Ata', in al-Baghawi, a station of truth with no end to it and no misery in it. Al-Qurtubi also relays, naming no one, that Allah brings this community forward at the gathering from the graves and into the Garden. Beside it he sets the hadith of the last and foremost, quoted at 10:47 and 16:124. For the word itself he brings the Prophet's ﷺ name al-Hashir, since people are gathered at his qadam; its wording is at 61:6. Neither hadith mentions this verse, and no commentary read here names a collection for a hadith explaining it.",
+            "bn": "অন্যরা বলেন মর্যাদার কথা। কুরতুবীতে যাজ্জাজ বলেন, উঁচু মর্যাদা। বাগাভীতে আতা বলেন, সত্যের এমন অবস্থান, যার শেষ নেই, যেখানে কোনো কষ্টও নেই। কুরতুবী কারও নাম না নিয়ে আরেকটি মতও জানান: কবর থেকে উঠিয়ে জড়ো করার সময় আর জান্নাতে ঢোকানোর সময় আল্লাহ এই উম্মতকে এগিয়ে দেবেন। এর পাশে তিনি রাখেন সবার শেষে এসেও সবার আগে থাকার হাদীসটি, যা উদ্ধৃত হয়েছে ১০:৪৭ ও ১৬:১২৪ আয়াতের আলোচনায়। আর শব্দটি বোঝাতে আনেন নবী ﷺ-এর হাশির নামটি, কারণ মানুষকে জড়ো করা হবে তাঁর কাদামের কাছে। তার পাঠ আছে ৬১:৬ আয়াতের আলোচনায়। দুটি হাদীসের কোনোটিতেই এ আয়াতের উল্লেখ নেই। আর এ আয়াতের ব্যাখ্যা দেয় এমন কোনো হাদীসের গ্রন্থের নাম এখানে পড়া তাফসীরগুলোতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sorcerer Read, or Sorcery",
+          "bn": "জাদুকর, না জাদু"
+        },
+        "p": [
+          {
+            "en": "Qala l-kafiruna inna hadha la-sahirun mubin: the disbelievers said, this is plainly a magician. At-Tabari points out a step left unsaid before it, since the rest makes it clear: when he gave them the good news and the warning and recited the revelation to them. The word itself is read in two ways. Al-Baghawi lists Ibn Kathir, the reciter and not the commentator, with the people of Kufa for la-sahirun, meaning the man; Nafi' and the people of Basra and Sham read la-sihrun, magic, meaning the Qur'an.",
+            "bn": "কালাল কাফিরূনা ইন্না হাযা লাসাহিরুম মুবীন: কাফিররা বলল, এ তো স্পষ্ট এক জাদুকর। তাবারী দেখান, এর আগে একটা কথা উহ্য আছে, কারণ বাকিটা থেকেই তা বোঝা যায়: তিনি যখন তাদের সুসংবাদ দিলেন, সতর্ক করলেন, আর ওহী পড়ে শোনালেন। শব্দটির পাঠ দুটি। বাগাভী জানান, ইবন কাসীর (ইনি কারী, তাফসীরকার নন) আর কুফার কারীরা পড়েন লাসাহিরুন, উদ্দেশ্য মানুষটি। নাফি' আর বসরা ও শামের কারীরা পড়েন লাসিহরুন, জাদু, উদ্দেশ্য কুরআন।"
+          },
+          {
+            "en": "At-Tabari finds no quarrel between them. To call the man a magician is to call what he brought magic, and the other way round, so the reader may choose either. The Muyassar keeps both. Plain is their own claim: as-Sa'di writes, hidden from no one, as they supposed, and Ibn Kathir says it is they who lie in this. Where the surah turns after the charge is told at 10:3. What this reflection notices is that a label came back, and no reply to the warning or the good news.",
+            "bn": "তাবারী এ দুইয়ে কোনো বিরোধ দেখেন না। মানুষটিকে জাদুকর বললে তাঁর আনা বাণীকেও জাদু বলা হয়, উল্টো দিক থেকেও তা-ই। তাই পাঠক যেটি ইচ্ছা পড়তে পারেন। মুয়াসসার দুটি অর্থই একসঙ্গে রাখে। 'স্পষ্ট' তাদের নিজেদের দাবি: সা'দীর ভাষায়, তাদের ধারণায় জাদুটা কারও কাছে গোপন নয়। আর ইবন কাসীর বলেন, এ কথায় মিথ্যাবাদী তারাই। অপবাদটির পরে সূরা কোন দিকে ফেরে, তা আছে ১০:৩ আয়াতের আলোচনায়। এ লেখার চোখে পড়ে আরেকটা বিষয়: ফিরে এল শুধু একটা তকমা। সতর্কবাণী বা সুসংবাদের কোনো জবাব এল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Has Gone Before You",
+          "bn": "আপনার আগে যা গেছে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports what the deniers in Makkah said about the Prophet ﷺ in his own time. It licenses nothing against any living person or community, and it is no label for someone today who asks, doubts or has not accepted the message. The habit it shows is one to look for in ourselves first: surprise that the truth came through somebody familiar, and then that same surprise used as a reason to refuse it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। মক্কার অস্বীকারকারীরা নবী ﷺ-এর নিজের যুগে তাঁকে নিয়ে যা বলেছিল, আয়াতটি তারই খবর দেয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই। আজ যে প্রশ্ন করে, সন্দেহে থাকে বা এখনো বার্তাটি গ্রহণ করেনি, তার গায়ে লাগানোর তকমাও এটা নয়। আয়াতে যে অভ্যাসটা দেখা যায়, তা আগে খুঁজতে হয় নিজের ভেতরে: পরিচিত একজনের মুখে সত্য শুনে অবাক হওয়া, তারপর সেই বিস্ময়কেই না মানার কারণ বানিয়ে ফেলা।"
+          },
+          {
+            "en": "The believer is left with a picture, a foot that has gone in front. Some commentators, Ma'arif al-Qur'an reports, take from sidq a hint that this rank is reached only through truth and sincerity, and as-Sa'di calls the deeds sent ahead both righteous and truthful. The questions it leaves are small ones. Which deed of mine this week was for Allah and known to nobody else? What am I sending ahead that I would be glad to arrive at? And when someone I know too well tells me the truth, do I weigh the words or the person?",
+            "bn": "মুমিনের হাতে থাকে একটা ছবি: সামনে এগিয়ে যাওয়া এক পা। মাআরিফুল কুরআন জানায়, কোনো কোনো তাফসীরকার সিদক শব্দে একটি ইশারা পান: এ মর্যাদা মেলে কেবল সত্যনিষ্ঠা আর ইখলাসে। সা'দীও আগে পাঠানো আমলের দুটি গুণ বলেন, নেক ও সত্যনিষ্ঠ। যে প্রশ্নগুলো থেকে যায়, সেগুলো ছোট। এ সপ্তাহে আমার কোন কাজটা শুধু আল্লাহর জন্য ছিল, আর কেউ জানেনি? সামনে কী পাঠাচ্ছি, যার কাছে পৌঁছে আমি খুশি হব? খুব চেনা কেউ যখন সত্য কথা বলে, আমি কি কথাটা ওজন করি, নাকি মানুষটাকে?"
+          }
+        ]
+      }
+    ]
+  },
   "10:3": {
     "sections": [
       {
