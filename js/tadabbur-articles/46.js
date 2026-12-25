@@ -2283,6 +2283,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "46:25": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Wind at Its Work",
+          "bn": "কাজে নেমেছে বাতাস"
+        },
+        "p": [
+          {
+            "en": "The previous verse ended on a wind with a painful punishment in it. This verse says what that wind did. Tudammiru kulla shay'in: it destroys every thing. The verb is in the present tense, so the listener meets the ruin while it is still going on, and only then does the past tense arrive, fa-asbahu, and they became. How the cloud was first welcomed is told in the reflection on 46:24, and the cold, the roar and the counted nights in those on 41:16 and 69:7. Here there are only fourteen words: the wind's work, whose command it was, what was left to see, and whom Allah repays.",
+            "bn": "আগের আয়াত শেষ হয়েছিল এমন এক বাতাসের কথায়, যার ভেতরে যন্ত্রণাদায়ক শাস্তি। সেই বাতাস কী করল, তা বলে এই আয়াত। তুদাম্মিরু কুল্লা শাইয়িন: তা সবকিছু ধ্বংস করে দেয়। ক্রিয়াটি বর্তমান কালের, তাই ধ্বংস যখন চলছে, শ্রোতা ঠিক তখনই এসে দাঁড়ান। তারপর আসে অতীত কাল, ফা-আসবাহূ: আর তারা হয়ে গেল। মেঘটা প্রথমে কীভাবে দেখা দিল আর কীভাবে তাকে স্বাগত জানানো হলো, সে কথা আছে ৪৬:২৪ আয়াতের আলোচনায়। ঠান্ডা, গর্জন আর গোনা রাতগুলোর কথা আছে ৪১:১৬ ও ৬৯:৭ আয়াতের আলোচনায়। এখানে শব্দ মাত্র চৌদ্দটি। তাতেই বলা হয়ে যায় বাতাসের কাজ, হুকুমটা কার, শেষে কী চোখে পড়ল, আর আল্লাহ কাদের প্রতিফল দেন।"
+          },
+          {
+            "en": "What does the verb mean? At-Tabari gives it two motions: the wind lays every thing waste, and it throws one part of it upon another and so destroys it. Ibn Kathir keeps to the first of these. Al-Qurtubi gives the plain sense, that tadmir is destruction, and damar is the same. The verb returns in the next surah, at 47:10, and there its subject is Allah Himself: Allah destroyed upon them. Here the wind stands as the doer, but only for three words, because the very next phrase names the One it answers to.",
+            "bn": "ক্রিয়াটির মানে কী? তাবারী এতে দুটি কাজ দেখান: বাতাস সবকিছু বিধ্বস্ত করে, আর একটাকে আরেকটার উপর ছুড়ে ফেলে শেষ করে দেয়। ইবন কাসীর এর প্রথমটুকুতেই থামেন। কুরতুবী সোজা অর্থটা দেন: তাদমীর মানে ধ্বংস, দামারও তা-ই। পরের সূরাতেই, ৪৭:১০ আয়াতে, ক্রিয়াটি আবার আসে। সেখানে কর্তা স্বয়ং আল্লাহ: আল্লাহ তাদের উপর ধ্বংস নামিয়ে দিয়েছেন। এখানে কাজটা বাতাসের নামে, তবে মাত্র তিনটি শব্দ পর্যন্ত। ঠিক তার পরেই বলা হয়, বাতাস কার হুকুমে চলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Every Thing Stops",
+          "bn": "'সবকিছু' কোথায় গিয়ে থামে"
+        },
+        "p": [
+          {
+            "en": "Every thing sounds as though it has no edge. Five of the commentaries read here give it one, and not all in the same place. At-Tabari sets it by purpose: every thing means what the wind was sent to destroy, because it did not destroy Hud (AS) and those who had believed in him. Ibn Kathir sets it by place and by nature: every thing in their land, of the kind that is open to ruin. Al-Baghawi sets it by path: what the wind passed over, of the men of 'Ad and their wealth.",
+            "bn": "'সবকিছু' শুনলে মনে হয় এর কোনো কিনারা নেই। এখানে পড়া তাফসীরগুলোর মধ্যে পাঁচটি একটা কিনারা টেনে দেয়, তবে সবাই এক জায়গায় নয়। তাবারী সীমা টানেন উদ্দেশ্য দিয়ে: সবকিছু মানে, যা ধ্বংস করতে বাতাসকে পাঠানো হয়েছিল। কারণ তা হূদ (আঃ) আর তাঁর উপর যারা ঈমান এনেছিল, তাদের ধ্বংস করেনি। ইবন কাসীর সীমা টানেন জায়গা আর স্বভাব দিয়ে: তাদের দেশের এমন সবকিছু, যা ধ্বংস হওয়ার মতো। বাগাভী সীমা টানেন পথ দিয়ে: 'আদের মানুষ আর তাদের সম্পদের মধ্যে যা কিছুর উপর দিয়ে বাতাস বয়ে গেছে।"
+          },
+          {
+            "en": "As-Sa'di also speaks of what it passed over, and says why nothing on that path held: the wind's severity and the misfortune it carried. Al-Muyassar joins two of these limits in one line: every thing it passed over, of what it was sent to destroy. The limits do not quarrel. One looks at the errand, one at the land, one at the path. All of them keep the reader from imagining a force let loose upon the world without aim.",
+            "bn": "সা'দীও বলেন যা কিছুর উপর দিয়ে তা গেছে তার কথা। সে পথে কিছুই টিকল না কেন, তা-ও বলেন: বাতাসের তীব্রতা আর তার বয়ে আনা অকল্যাণের কারণে। মুয়াসসার দুটি সীমা এক বাক্যে মেলায়: যা কিছুর উপর দিয়ে তা গেছে, আর যা ধ্বংস করতে তাকে পাঠানো হয়েছিল। সীমাগুলোর মধ্যে ঝগড়া নেই। একটা তাকায় দায়িত্বের দিকে, একটা দেশের দিকে, একটা পথের দিকে। লক্ষ্য ছাড়া এক শক্তিকে দুনিয়ার উপর ছেড়ে দেওয়া হয়েছে, পাঠককে এমন ভাবনা থেকে সবগুলোই ফিরিয়ে রাখে।"
+          },
+          {
+            "en": "This makes the verse a small lesson in how the Qur'an uses the word every. Al-Qurtubi reaches for it when he explains 6:101, where every thing means the created world: the wording is general and the meaning particular, he says, just as this wind destroyed every thing and did not destroy the heavens and the earth. The reflections on 6:101, 7:145 and 21:30 all touch this verse for that reason. Another verse about the same wind states its limit aloud, 51:42: it left nothing that it came upon. A word takes its measure from its sentence.",
+            "bn": "কুরআন 'সব' শব্দটা কীভাবে ব্যবহার করে, এ আয়াত তার ছোট্ট এক পাঠ। ৬:১০১ আয়াতের ব্যাখ্যায় কুরতুবী এ আয়াতটাকেই টেনে আনেন। সেখানে সবকিছু মানে সৃষ্টিজগৎ। তিনি বলেন, শব্দটা ব্যাপক, অর্থটা নির্দিষ্ট। যেমন এই বাতাস সবকিছু ধ্বংস করেছে, অথচ আসমান-জমিন ধ্বংস করেনি। ৬:১০১, ৭:১৪৫ ও ২১:৩০ আয়াতের আলোচনায় এ আয়াতের কথা এসেছে এ কারণেই। একই বাতাস নিয়ে আরেকটি আয়াত, ৫১:৪২, সীমাটা মুখেই বলে দেয়: যার উপর দিয়ে তা গেছে, তার কিছুই ছাড়েনি। শব্দের মাপ ঠিক হয় তার বাক্য থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wind That Has a Lord",
+          "bn": "বাতাসেরও রব আছেন"
+        },
+        "p": [
+          {
+            "en": "Bi-amri rabbiha: by the command of its Lord. Ibn Kathir explains the command as leave, by Allah's permission to it in that. Al-Qurtubi says the same, by its Lord's permission, and al-Muyassar writes by the command of its Lord and His will. So the phrase takes back what the first three words might have seemed to hand over. The wind is strong enough to end a people, and yet it is not a power standing by itself. It does what it has been given leave to do.",
+            "bn": "বিআমরি রাব্বিহা: তার রবের হুকুমে। ইবন কাসীর হুকুমকে ব্যাখ্যা করেন অনুমতি দিয়ে: এ কাজে বাতাসকে আল্লাহ অনুমতি দিয়েছেন। কুরতুবীও একই কথা বলেন, তার রবের অনুমতিতে। মুয়াসসার লেখে, তার রবের হুকুমে ও তাঁর ইচ্ছায়। প্রথম তিনটি শব্দে মনে হতে পারত ক্ষমতাটা বাতাসের হাতে। এই কথাটুকু তা ফিরিয়ে নেয়। একটা জাতিকে শেষ করে দেওয়ার মতো জোর বাতাসের আছে, তবু সে নিজে নিজে দাঁড়ানো কোনো শক্তি নয়। যেটুকুর অনুমতি পেয়েছে, সেটুকুই করে।"
+          },
+          {
+            "en": "Ibn Kathir then sets 51:42 beside the phrase: it left nothing that it came upon without making it like ar-ramim, which he explains as the thing that is worn out. The reflection on 51:41 follows that word. What this verse adds is one small ending, the -ha of rabbiha, its. The wind has a Lord. A reader may notice who He is in this passage: the same Lord whose messenger had been told, in 46:22, bring us what you promise us. The wind obeyed Him, and the people it was sent to had not.",
+            "bn": "এরপর ইবন কাসীর পাশে রাখেন ৫১:৪২ আয়াত: যার উপর দিয়ে তা গেছে, তাকেই রামীমের মতো করে ছেড়েছে। রামীমের অর্থ তিনি বলেন জীর্ণ জিনিস। ৫১:৪১ আয়াতের আলোচনায় শব্দটির কথা আছে। এ আয়াত বাড়তি যা দেয়, তা ছোট্ট একটা অংশ: রাব্বিহা শব্দের শেষের 'হা', মানে 'তার'। বাতাসের একজন রব আছেন। এ অংশে তিনি কে, পাঠক তা খেয়াল করতে পারেন। তাঁরই রাসূলকে ৪৬:২২ আয়াতে বলা হয়েছিল, যার ভয় দেখাচ্ছ তা নিয়ে এসো। বাতাস তাঁর কথা মেনেছে। যাদের কাছে বাতাস গেল, তারা মানেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No More Than a Ring",
+          "bn": "একটা আংটির মাপের বেশি নয়"
+        },
+        "p": [
+          {
+            "en": "How much wind was it? At-Tabari relays one report, by a chain that runs through Sa'id ibn Jubayr to Ibn 'Abbas (RA): Allah sent upon 'Ad no more of the wind than the measure of this ring of mine, and he drew off his ring. These are Ibn 'Abbas's words, and at-Tabari passes them on without comment. Ibn Kathir relays, from at-Tabarani, a longer report on the same subject that is raised to the Prophet ﷺ. He gives it no grading here, so it is only mentioned.",
+            "bn": "বাতাস ছিল কতটুকু? তাবারী একটি বর্ণনা আনেন, যার সনদ সাঈদ ইবন জুবাইর হয়ে ইবন আব্বাস (রাঃ) পর্যন্ত পৌঁছায়: আল্লাহ 'আদের উপর আমার এই আংটির মাপের বেশি বাতাস পাঠাননি। বলে তিনি নিজের আংটি খুলে নিলেন। কথাটা ইবন আব্বাসের নিজের, আর তাবারী কোনো মন্তব্য ছাড়াই তা পৌঁছে দেন। একই বিষয়ে তাবারানী থেকে আরও লম্বা এক বর্ণনা আনেন ইবন কাসীর, যা নবী ﷺ পর্যন্ত পৌঁছানো। এখানে তিনি তার কোনো মান বলেননি। তাই শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "Two more accounts stand in the commentaries, and they are passed on here only as accounts. Al-Qurtubi quotes Ibn Ishaq that Hud (AS) and the believers with him withdrew into an enclosure, where nothing of the wind reached them but what was soft on their clothes and pleasant to them. Al-Baghawi tells, naming no source for it, that the people went into their houses and shut their doors, and the wind tore the doors away. The verse mentions neither enclosure nor door. The rescue itself is in the Qur'an, at 11:58: Hud and those who believed with him were saved by a mercy from Allah.",
+            "bn": "তাফসীরে আরও দুটি বিবরণ আছে, এখানে সেগুলো শুধু বিবরণ হিসেবেই বলা হচ্ছে। কুরতুবী ইবন ইসহাকের কথা আনেন: হূদ (আঃ) আর তাঁর সঙ্গের মুমিনরা একটা ঘেরা জায়গায় সরে গিয়েছিলেন। সেখানে বাতাসের যেটুকু পৌঁছাত, তা ছিল কাপড়ে কোমল আর মনে আরামের। বাগাভী কোনো সূত্রের নাম না নিয়ে বলেন, লোকেরা ঘরে ঢুকে দরজা বন্ধ করেছিল, আর বাতাস সে দরজা উপড়ে ফেলেছিল। আয়াতে ঘেরা জায়গার কথাও নেই, দরজার কথাও নেই। তবে উদ্ধারের কথাটা কুরআনেই আছে, ১১:৫৮ আয়াতে: হূদ আর তাঁর সঙ্গে যারা ঈমান এনেছিল, আল্লাহর রহমতে তারা রক্ষা পেয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Is Seen, or You See",
+          "bn": "'দেখা যায়', নাকি 'আপনি দেখেন'"
+        },
+        "p": [
+          {
+            "en": "Then the storm is over, and the verse looks at what is left: fa-asbahu la yura illa masakinuhum, and they became such that nothing was seen but their dwellings. That, al-Baghawi says, is how 'Asim, Hamza and Ya'qub recited it, with yura, is seen. The others recited la tara illa masakinahum, you do not see anything but their dwellings. At-Tabari, al-Qurtubi and al-Baghawi each spell out who is being addressed in that second recitation: you, O Muhammad, would see nothing but their dwellings.",
+            "bn": "ঝড় থেমে গেছে। আয়াত এবার তাকায়, কী পড়ে রইল: ফা-আসবাহূ লা ইউরা ইল্লা মাসাকিনুহুম, তাদের এমন দশা হলো যে বসতি ছাড়া আর কিছু দেখা যায় না। বাগাভী বলেন, এভাবে পড়েছেন আসিম, হামযা ও ইয়াকুব, ইউরা দিয়ে, মানে 'দেখা যায়'। বাকিরা পড়েছেন লা তারা ইল্লা মাসাকিনাহুম: আপনি তাদের বসতি ছাড়া আর কিছু দেখেন না। দ্বিতীয় কিরাআতে কথাটা কাকে বলা হচ্ছে, তাবারী, কুরতুবী ও বাগাভী তিনজনই তা খুলে বলেন: হে মুহাম্মাদ, আপনি তাদের বসতি ছাড়া আর কিছু দেখতেন না।"
+          },
+          {
+            "en": "At-Tabari gives the first to most reciters of Kufa and the second to most of Madinah and Basra, and says that whichever of the two a reciter follows, he is correct. Al-Qurtubi notes that Abu 'Ubayd and Abu Hatim chose the first. He also passes on two explanations that draw the pair together: al-Kisa'i's, that no thing is seen but their dwellings, and Sibawayh's, that you do not see their persons, only their dwellings. The first recitation reports an emptied view. The second stands the Prophet ﷺ before it, as at-Tabari has him stand at 69:7, where the people lie fallen.",
+            "bn": "তাবারীর মতে প্রথমটি কুফার বেশির ভাগ কারীর পাঠ, দ্বিতীয়টি মদীনা ও বসরার বেশির ভাগ কারীর। তিনি বলেন, দুটির যেটাই কেউ পড়ুক, সে ঠিক পড়েছে। কুরতুবী জানান, আবু উবাইদ ও আবু হাতিম বেছে নিয়েছেন প্রথমটি। দুটিকে কাছাকাছি আনে এমন দুটি ব্যাখ্যাও তিনি তুলে ধরেন। কিসাঈ বলেন, তাদের বসতি ছাড়া কোনো কিছুই দেখা যায় না। সীবাওয়াইহ বলেন, আপনি তাদের মানুষগুলোকে দেখেন না, দেখেন শুধু বসতি। প্রথম কিরাআত খালি হয়ে যাওয়া দৃশ্যের খবর দেয়। দ্বিতীয়টি নবী ﷺ-কে সেই দৃশ্যের সামনে দাঁড় করায়, যেমন ৬৯:৭ আয়াতে, তাবারীর ব্যাখ্যায়, তাঁকেই বলা হয় লুটিয়ে পড়া মানুষগুলোর কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Walls Without Anyone Inside",
+          "bn": "দেয়াল আছে, মানুষ নেই"
+        },
+        "p": [
+          {
+            "en": "Why should the houses be all there was to see? Ibn Kathir answers from the people: they had perished to the last of them, and nothing of them remained. Al-Baghawi widens it: the inhabitants and the livestock were gone with the wind, and none was left but Hud (AS) and those who believed with him. As-Sa'di counts three losses, their livestock, their wealth and their lives. At-Tabari writes that nothing was seen in their land but the dwellings they used to dwell in. The words used to carry the whole change.",
+            "bn": "দেখার মতো শুধু ঘরগুলোই রইল কেন? ইবন কাসীর উত্তর দেন মানুষের দিক থেকে: তারা শেষ জন পর্যন্ত ধ্বংস হয়ে গিয়েছিল, তাদের কিছুই আর বাকি ছিল না। বাগাভী কথাটা আরও ছড়িয়ে দেন: বাসিন্দা আর গবাদি পশু বাতাসে শেষ হয়ে গিয়েছিল, রয়ে গিয়েছিলেন কেবল হূদ (আঃ) আর তাঁর সঙ্গে যারা ঈমান এনেছিল। সা'দী গোনেন তিনটি ক্ষতি: তাদের পশু, তাদের সম্পদ, তাদের প্রাণ। তাবারী লেখেন, তাদের দেশে দেখা যাচ্ছিল না কিছুই, শুধু সেই ঘরগুলো ছাড়া যেখানে তারা থাকত। পুরো বদলটা ধরা আছে ওই 'থাকত' শব্দে।"
+          },
+          {
+            "en": "Al-Farra', quoted by al-Qurtubi, gives another answer: the people were not seen because they were under the sand, and their dwellings were seen because they were still standing. Ibn Kathir's words speak of a people gone, al-Farra''s of a people covered, and the two are left side by side here. Ma'arif al-Qur'an, on 46:21 to 46:28 together, says the empty homes remained as a sign for those who might learn a lesson. The Qur'an itself points that way in 29:38, naming 'Ad and Thamud: it has become clear to you from their dwellings.",
+            "bn": "কুরতুবী ফাররার আরেকটি উত্তর তুলে ধরেন: মানুষ দেখা যাচ্ছিল না, কারণ তারা ছিল বালুর নিচে। ঘর দেখা যাচ্ছিল, কারণ সেগুলো তখনো দাঁড়িয়ে। ইবন কাসীরের কথায় মানুষগুলো নিশ্চিহ্ন, ফাররার কথায় তারা চাপা পড়া। দুটি কথাই এখানে পাশাপাশি রাখা হলো। মাআরিফুল কুরআন ৪৬:২১ থেকে ৪৬:২৮ পর্যন্ত অংশের আলোচনায় বলে, খালি ঘরগুলো রয়ে গিয়েছিল নিদর্শন হয়ে, যাতে কেউ চাইলে শিক্ষা নিতে পারে। কুরআনও ২৯:৩৮ আয়াতে 'আদ ও সামূদের নাম নিয়ে সেদিকেই চোখ ফেরায়: তাদের বসতি থেকেই তোমাদের কাছে তা স্পষ্ট হয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thus, and for Whom",
+          "bn": "'এভাবেই', তবে কাদের জন্য"
+        },
+        "p": [
+          {
+            "en": "Kadhalika najzi al-qawma al-mujrimin: thus We recompense the criminal people. Thus points back at what has just been told, and the commentators say where the likeness lies. At-Tabari: as We repaid 'Ad for their disbelief in Allah with a punishment in this nearer life, so We repay those who disbelieve in Allah, when they persist in their error and transgress against their Lord. Ibn Kathir: this is Our ruling on whoever denies Our messengers and goes against Our command.",
+            "bn": "কাযালিকা নাজযিল কাওমাল মুজরিমীন: অপরাধী জাতিকে আমি এভাবেই প্রতিফল দিই। 'এভাবেই' ইশারা করে এইমাত্র বলা কথার দিকে। মিলটা কোথায়, তাফসীরকারেরা তা বলেন। তাবারীর ব্যাখ্যা: আল্লাহর সঙ্গে কুফরির কারণে 'আদকে যেমন এই দুনিয়াতেই শাস্তি দিয়ে প্রতিফল দিয়েছি, তেমনি প্রতিফল দিই তাদের, যারা আল্লাহকে অস্বীকার করে, যখন তারা ভ্রষ্টতায় গোঁ ধরে থাকে আর রবের বিরুদ্ধে সীমা ছাড়ায়। ইবন কাসীরের ব্যাখ্যা: যে আমার রাসূলদের অস্বীকার করে আর আমার হুকুম অমান্য করে, তার ব্যাপারে এটাই আমার ফয়সালা।"
+          },
+          {
+            "en": "As-Sa'di and al-Muyassar give the cause in a phrase: because of their crime and their wrongdoing, says the first, and because of their crime and their tyranny, says the second. Al-Qurtubi says it is the idolaters who are punished with the like of this. None of them makes it a matter of who 'Ad were by descent. The closing words do not even repeat the name 'Ad; they name what was done. And He who repays is the speaker of the verse, We. The recompense is Allah's to give, and nobody else is handed a share in it.",
+            "bn": "সা'দী ও মুয়াসসার কারণটা এক কথায় বলেন। প্রথমজনের ভাষায়, তাদের অপরাধ আর জুলুমের কারণে। দ্বিতীয়টির ভাষায়, তাদের অপরাধ আর সীমালঙ্ঘনের কারণে। কুরতুবী বলেন, এমন শাস্তি দেওয়া হয় মুশরিকদের। 'আদ বংশে কারা ছিল, সেটাকে কেউই কারণ বানাননি। আয়াতের শেষ কথায় 'আদের নামটাও আর আসে না, আসে তারা যা করেছিল তার কথা। আর প্রতিফল যিনি দেন, তিনি এ আয়াতের বক্তা নিজে: 'আমি'। প্রতিফল দেওয়া আল্লাহর কাজ, এতে আর কারও হাতে কোনো ভাগ তুলে দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Would Stop His Work",
+          "bn": "হাতের কাজ থামিয়ে দিতেন তিনি"
+        },
+        "p": [
+          {
+            "en": "Among the reports Ibn Kathir sets beside this passage is one from 'A'ishah (RA), which he takes from Imam Ahmad. Abu Dawud records it as well (5099), and gives no grading of his own, so only its gist is given here. When a cloud began to form in the sky, the Prophet ﷺ would leave what he was doing, even if he was in prayer, and ask Allah for refuge from its evil. If it rained, he would ask that the rain bring good.",
+            "bn": "এ অংশের পাশে ইবন কাসীর যেসব বর্ণনা রাখেন, তার একটি আয়িশা (রাঃ) থেকে, যা তিনি নিয়েছেন ইমাম আহমাদের সূত্রে। আবু দাউদও এটি বর্ণনা করেছেন (৫০৯৯), তবে নিজে কোনো মান বলেননি। তাই এখানে শুধু সারকথাটুকু বলা হলো। আকাশে মেঘ জমতে শুরু করলে নবী ﷺ হাতের কাজ ছেড়ে দিতেন, নামাযে থাকলেও, আর তার অনিষ্ট থেকে আল্লাহর আশ্রয় চাইতেন। বৃষ্টি নামলে চাইতেন, তা যেন কল্যাণ নিয়ে আসে।"
+          },
+          {
+            "en": "The report is about his habit; it does not explain the words of this verse. His ﷺ own answer about a people punished by wind is quoted in the reflection on 46:24, and the short prayer for rain has its place at 6:99. What stands out is the order of things. A cloud forms, he leaves his work, he asks for refuge. Rain falls, and he asks that it do good. He knew from the Qur'an what a wind had once carried, and what he did with that knowledge was to turn to Allah about the cloud over his own head.",
+            "bn": "বর্ণনাটি তাঁর অভ্যাসের কথা বলে, এ আয়াতের শব্দের ব্যাখ্যা দেয় না। বাতাসে শাস্তি পাওয়া এক জাতিকে নিয়ে নবী ﷺ নিজে যা বলেছিলেন, তা উদ্ধৃত আছে ৪৬:২৪ আয়াতের আলোচনায়। বৃষ্টির ছোট্ট দোয়াটির কথা আছে ৬:৯৯ আয়াতের আলোচনায়। এখানে চোখে পড়ে কাজের ধারাটা। মেঘ জমে, তিনি কাজ ছাড়েন, আশ্রয় চান। বৃষ্টি নামে, তিনি চান তা যেন উপকার করে। একদিন এক বাতাস কী বয়ে এনেছিল, কুরআন থেকে তিনি তা জানতেন। সে জানা নিয়ে তিনি যা করতেন তা হলো, নিজের মাথার উপরের মেঘটার জন্য আল্লাহর দিকে ফিরতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Owed Help, Not a Verdict",
+          "bn": "পাওনা সাহায্য, রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the end of 'Ad, a people of the past, and it licenses nothing against any living person or community. No storm, flood or disaster of today is explained by it, and nobody caught in such a thing may be called guilty on the strength of it. We know why this wind was sent only because Allah has told us. Where He has not told us, we do not know. People who have lost their homes are owed help and prayer, not a verdict.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি অতীতের এক জাতি 'আদের পরিণতির বর্ণনা দেয়। আজ বেঁচে থাকা কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার ছাড়পত্র দেয় না। আজকের কোনো ঝড়, বন্যা বা দুর্যোগের ব্যাখ্যা এ আয়াতে নেই, আর এর জোরে দুর্যোগে পড়া কাউকে অপরাধী বলা যায় না। এই বাতাস কেন পাঠানো হয়েছিল আমরা জানি শুধু এ জন্য যে আল্লাহ তা জানিয়েছেন। যেখানে তিনি জানাননি, সেখানে আমরা জানি না। যারা ঘর হারিয়েছে, তাদের পাওনা সাহায্য আর দোয়া, রায় নয়।"
+          },
+          {
+            "en": "What the verse leaves each reader is nearer home. Nothing in it blames the houses; the crime, in the commentators' words, was disbelief held on to and commands defied. But the houses are what remained, and they could say nothing for the people who had lived in them. A wall can outlast its owner and be no use to him. The wind, for its part, did what its Lord commanded. The question left for me is quiet: while I am still here to be found at home, what has He commanded me that I have not yet done?",
+            "bn": "প্রত্যেক পাঠকের জন্য আয়াতটি যা রেখে যায়, তা আরও কাছের। এতে ঘরবাড়ির কোনো দোষ ধরা হয়নি। তাফসীরকারদের কথায় অপরাধ ছিল কুফরিতে গোঁ ধরে থাকা আর হুকুম অমান্য করা। তবু রয়ে গেল ঘরগুলোই, আর সেখানে যারা থাকত তাদের হয়ে সেগুলো কিছুই বলতে পারল না। দেয়াল মালিকের চেয়ে বেশি দিন টিকতে পারে, তাতে মালিকের কোনো লাভ হয় না। বাতাস কিন্তু তার রবের হুকুম পালন করেছে। আমার জন্য প্রশ্নটা তাই নীরব: আমি তো এখনো ঘরেই আছি, তাঁর কোন হুকুমটা আমার এখনো পালন করা হয়নি?"
+          }
+        ]
+      }
+    ]
+  },
   "46:26": {
     "sections": [
       {

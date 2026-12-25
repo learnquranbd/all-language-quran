@@ -67007,6 +67007,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do the deed hoping for Allah's reward, try to make it one of your best, and when it is done, ask for the more that comes only from His bounty.",
     "lessonBn": "আল্লাহর কাছে প্রতিদানের আশা রেখেই আমল করুন, চেষ্টা করুন তা যেন আপনার সেরাগুলোর একটি হয়। আর শেষ হলে সেই বাড়তিটুকু চান, যা আসে কেবল তাঁর অনুগ্রহ থেকে।"
+  },
+  "46:25": {
+    "reflectionEn": "The wind they had greeted as rain does its work, and every thing it was sent against comes down by the command of its Lord. When it is over, one thing is left to look at: their houses. The walls stand, and no one comes to the door. The wind had no quarrel of its own. It was under orders, and it obeyed. The people inside had been warned by one of their own, and had dared the warning to come. This is what Allah tells us about them; it is no key to anyone's storm today. What I can take from it is closer to home. I spend so much care on what will stand after me. How much do I spend on my answer to my Lord?",
+    "reflectionBn": "যে বাতাসকে তারা বৃষ্টি ভেবে স্বাগত জানিয়েছিল, সে এবার কাজে নামে। যা কিছু ধ্বংস করতে তাকে পাঠানো হয়েছে, রবের হুকুমে সব ভেঙে পড়ে। ঝড় থামলে দেখার মতো একটা জিনিসই বাকি থাকে: তাদের ঘরবাড়ি। দেয়াল দাঁড়িয়ে আছে, দরজায় কেউ আসে না। বাতাসের নিজের কোনো শত্রুতা ছিল না। সে ছিল হুকুমের অধীন, আর হুকুম সে মেনেছে। ঘরের মানুষগুলোকে সতর্ক করেছিলেন তাদেরই একজন, আর তারা চ্যালেঞ্জ ছুড়েছিল, আসুক দেখি সেই শাস্তি। এটা তাদের সম্পর্কে আল্লাহর বলা কথা, আজকের কারও ঝড়ের ব্যাখ্যা নয়। আমার জন্য শিক্ষাটা আরও কাছের। আমার পরেও যা দাঁড়িয়ে থাকবে, তার পেছনে আমি কত যত্ন ঢালি! আর রবের কাছে যে জবাব দেব, তার পেছনে কতটুকু?",
+    "pointsEn": [
+      "What am I building that will still be standing when I am gone, and what am I preparing that will go with me?",
+      "The wind obeyed its Lord at once. Which of His commands have I heard and kept waiting?",
+      "When I hear of a disaster, is my first thought for the people in it, or for an explanation of why it struck them?",
+      "Who close to me has been warning me out of care, and have I answered with thanks or with a dare?",
+      "If someone looked only at my house, what would it tell them about what mattered to me?"
+    ],
+    "pointsBn": [
+      "আমি এমন কী গড়ছি যা আমি চলে যাওয়ার পরেও দাঁড়িয়ে থাকবে? আর এমন কী তৈরি করছি যা আমার সঙ্গে যাবে?",
+      "বাতাস রবের হুকুম সঙ্গে সঙ্গে মেনেছে। তাঁর কোন হুকুম আমি শুনেও ফেলে রেখেছি?",
+      "কোনো দুর্যোগের খবর শুনলে আমার মন আগে কোথায় যায়? বিপদে পড়া মানুষগুলোর দিকে, নাকি কেন তাদের উপর এল সেই ব্যাখ্যার দিকে?",
+      "আমার কাছের কে মায়া করে আমাকে সতর্ক করছেন? আমি কি কৃতজ্ঞতা দিয়ে জবাব দিয়েছি, নাকি চ্যালেঞ্জ ছুড়ে?",
+      "কেউ যদি শুধু আমার ঘরটা দেখে, আমার কাছে কোন জিনিসের দাম বেশি ছিল বলে সে বুঝবে?"
+    ],
+    "lessonEn": "Even the wind moves by its Lord's command, so care more for your obedience than for your walls, and when disaster strikes others, bring help and prayer, never a verdict.",
+    "lessonBn": "বাতাসও চলে তার রবের হুকুমে। তাই ঘরের দেয়ালের চেয়ে নিজের আনুগত্যের যত্ন বেশি নিন, আর অন্যের উপর দুর্যোগ এলে সাহায্য ও দোয়া নিয়ে এগিয়ে যান, রায় নিয়ে নয়।"
   }
 };
 
