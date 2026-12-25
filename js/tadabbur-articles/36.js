@@ -3115,6 +3115,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "36:52": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Cry, a Question, a Reply",
+          "bn": "আর্তনাদ, প্রশ্ন, তারপর জবাব"
+        },
+        "p": [
+          {
+            "en": "Qalu ya waylana man ba'athana min marqadina, hadha ma wa'ada ar-Rahmanu wa-sadaqa al-mursalun: they will say, woe to us, who has raised us from our sleeping place? This is what the Most Merciful promised, and the messengers told the truth. In twelve Arabic words the verse holds a cry, a question and a reply. It names neither the one who asks nor the one who answers. The hurrying out of the graves belongs to 36:51, the single blast to 36:53. What happens here is speech.",
+            "bn": "কালূ ইয়া ওয়াইলানা মাম বাআসানা মিম মারকাদিনা, হাযা মা ওয়াআদার রাহমানু ওয়া সাদাকাল মুরসালূন: তারা বলবে, হায় আমাদের দুর্ভোগ! ঘুমের জায়গা থেকে কে আমাদের ওঠাল? এ তো তা-ই, যার ওয়াদা দয়াময় দিয়েছিলেন, আর রাসূলগণ সত্যই বলেছিলেন। আরবি বারোটি শব্দের ভেতরে আছে এক আর্তনাদ, এক প্রশ্ন আর এক জবাব। কে জিজ্ঞেস করছে, কে জবাব দিচ্ছে, আয়াত কারও নাম নেয় না। কবর থেকে ছুটে বেরোনোর কথা আছে ৩৬:৫১ আয়াতে, একটিমাত্র আওয়াজের কথা ৩৬:৫৩ আয়াতে। এখানে আছে শুধু মুখের কথা।"
+          },
+          {
+            "en": "The first voice is the easier to place. At-Tabari has these idolaters say it when the blast of raising is blown and their spirits are returned to their bodies. He relays from Mujahid that the disbelievers say it, and from Qatada that it is the saying of the people of misguidance. The Muyassar makes them the deniers of the raising, speaking in remorse. Ibn Kathir explains the sleeping place as their graves, from which, in the world, they had believed they would never be raised. Now they see what they had called a lie.",
+            "bn": "প্রথম কণ্ঠটা চেনা তুলনায় সহজ। তাবারীর বর্ণনায় কথাটা বলে এই মুশরিকরা, যখন পুনরুত্থানের ফুঁক দেওয়া হয় আর তাদের রূহ দেহে ফিরিয়ে দেওয়া হয়। মুজাহিদ থেকে তিনি আনেন, এ কথা কাফিররা বলে। কাতাদা থেকে আনেন, এ হলো পথভ্রষ্টদের কথা। মুয়াসসারের ভাষায় এরা পুনরুত্থান অস্বীকারকারী, কথাটা বলছে অনুতাপে। ইবন কাসীর ঘুমের জায়গার অর্থ করেন তাদের কবর। দুনিয়ায় তারা বিশ্বাস করত, সেখান থেকে তাদের কখনো ওঠানো হবে না। যাকে তারা মিথ্যা বলত, এখন তা নিজেদের চোখেই দেখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where They Say They Slept",
+          "bn": "যাকে তারা বলল ঘুমের জায়গা"
+        },
+        "p": [
+          {
+            "en": "A marqad is a place of sleep, and as-Sa'di paraphrases the phrase as our sleep in the graves. The root is rare in the Qur'an. Besides this verse it occurs only in 18:18, of the young men of the cave, who seemed awake while they were asleep, ruqud. The verb of the question meets them too: in 18:12 and 18:19 Allah says of their waking, ba'athnahum, We raised them. The commentaries read here do not make this comparison; it is only the Qur'an's wording, set side by side.",
+            "bn": "মারকাদ মানে ঘুমের জায়গা। সা'দী কথাটার ব্যাখ্যা দেন এভাবে: কবরে আমাদের ঘুম থেকে। এ শব্দমূল কুরআনে বিরল। এই আয়াতের বাইরে তা এসেছে কেবল ১৮:১৮ আয়াতে, গুহার যুবকদের প্রসঙ্গে। দেখলে মনে হতো তারা জেগে আছে, অথচ তারা ছিল রুকূদ, ঘুমন্ত। প্রশ্নের ক্রিয়াটিও তাদের বেলায় পাওয়া যায়। ১৮:১২ ও ১৮:১৯ আয়াতে তাদের জাগানো প্রসঙ্গে আল্লাহ বলেন, বাআসনাহুম, আমি তাদের ওঠালাম। এখানে দেখা তাফসীরগুলো এ তুলনা করে না। কুরআনের নিজের শব্দগুলোই শুধু পাশাপাশি রাখা হলো।"
+          },
+          {
+            "en": "At-Tabari takes the question in just that sense: who has woken us from our sleep? He explains the verb from the speech of the Arabs, who use it of a man and his she-camel, when he stirs her and she gets up. Ma'arif al-Qur'an hears a complaint inside the question. They cry out as to why they had to be taken from their graves at all, since it would have been better for them to stay there. On that reading the woe is louder than the question.",
+            "bn": "তাবারী প্রশ্নটাকে ঠিক এই অর্থেই নেন: ঘুম থেকে কে আমাদের জাগাল? ক্রিয়াটির অর্থ তিনি খোলেন আরবদের মুখের কথা দিয়ে। কেউ তার উটনীকে নাড়া দিলে আর উটনী উঠে দাঁড়ালে তারা এই ক্রিয়াই ব্যবহার করে। মাআরিফুল কুরআন প্রশ্নের ভেতরে শোনে এক অভিযোগ। তারা চিৎকার করে বলছে, কবর থেকে আমাদের বের করতেই বা হলো কেন? সেখানে পড়ে থাকাই তো ভালো ছিল। এভাবে পড়লে প্রশ্নের চেয়ে হাহাকারটাই বড় হয়ে ওঠে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Could the Punished Have Slept?",
+          "bn": "আযাবের মধ্যে ঘুম কীভাবে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi states the difficulty openly: how could they say this, when they are among those punished in their graves? That punishment is the subject of the reflection on 40:46. The commentators keep it and explain the sleep, and their explanations go two ways. The first takes the sleep as real. At-Tabari reports from Ubayy ibn Ka'b (RA) that they slept a sleep before the raising. Ibn Kathir gives the same from Ubayy, Mujahid, al-Hasan and Qatada, and adds that Qatada placed it between the two blowings.",
+            "bn": "কুরতুবী সমস্যাটা খোলাখুলি তোলেন: তারা তো কবরে আযাব পাওয়া মানুষ, তাহলে এ কথা বলে কী করে? সেই আযাবের আলোচনা আছে ৪০:৪৬ আয়াতের প্রবন্ধে। তাফসীরকারেরা আযাবের কথা বহাল রেখেই ঘুমের ব্যাখ্যা দেন, আর সে ব্যাখ্যা গেছে দুই দিকে। প্রথমটিতে ঘুম সত্যিকারের ঘুম। তাবারী উবাই ইবন কা'ব (রাঃ) থেকে বর্ণনা করেন, পুনরুত্থানের আগে তারা একবার ঘুমিয়েছিল। ইবন কাসীর একই কথা আনেন উবাই, মুজাহিদ, হাসান ও কাতাদা থেকে। সঙ্গে জানান, কাতাদার মতে সে ঘুম দুই ফুঁকের মাঝখানে।"
+          },
+          {
+            "en": "Others add what would make such a sleep possible. Al-Baghawi reports from Ubayy, Ibn 'Abbas (RA) and Qatada that Allah lifts the punishment from them between the two blowings, so they sleep; when they are raised after the last blowing and see the Resurrection, they cry out in woe. Al-Qurtubi has the same lifting from Abu Salih, and says Ibn 'Abbas and Qatada held it too. Abu Salih counts forty years between the blowings. What a sound narration leaves unsaid about that forty is set out under 36:51.",
+            "bn": "এমন ঘুম কীভাবে সম্ভব হলো, অন্যরা তা-ও বলেন। বাগাভী উবাই, ইবন আব্বাস (রাঃ) ও কাতাদা থেকে আনেন, দুই ফুঁকের মাঝের সময়টায় আল্লাহ তাদের আযাব তুলে নেন, তাই তারা ঘুমিয়ে পড়ে। শেষ ফুঁকের পর উঠে যখন কিয়ামত চোখে দেখে, তখন হাহাকার করে ওঠে। আযাব তুলে নেওয়ার একই কথা কুরতুবী আনেন আবু সালিহ থেকে, আর বলেন, ইবন আব্বাস ও কাতাদাও তা-ই বলেছেন। আবু সালিহ দুই ফুঁকের মাঝে চল্লিশ বছর ধরেন। এই চল্লিশ নিয়ে সহীহ বর্ণনা কোন কথাটা না বলে রেখে দিয়েছে, তা আছে ৩৬:৫১ আয়াতের প্রবন্ধে।"
+          },
+          {
+            "en": "As-Sa'di gives his reason in one clause: it has come in some hadiths that the people of the graves have a sleep shortly before the Horn is blown. He names no collection, so the remark is only mentioned here. None of the commentaries read here attaches to this verse a hadith of the Prophet ﷺ with its source, so none is quoted. In these books the first explanation rests on the word of Companions and of scholars after them.",
+            "bn": "সা'দী কারণটা বলেন এক বাক্যে: কিছু হাদীসে এসেছে, শিঙ্গায় ফুঁক দেওয়ার একটু আগে কবরবাসীদের একটা ঘুম হবে। কোন কিতাবে আছে, তা তিনি বলেন না। তাই কথাটা এখানে শুধু উল্লেখ করা হলো। এখানে দেখা কোনো তাফসীর সূত্রসহ নবী ﷺ-এর কোনো হাদীস এ আয়াতের সঙ্গে জুড়ে দেয়নি, তাই কোনো হাদীস উদ্ধৃতও হলো না। এই কিতাবগুলোতে প্রথম ব্যাখ্যার ভিত্তি সাহাবীদের আর তাঁদের পরের আলিমদের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like Sleep Beside What Follows",
+          "bn": "সামনে যা, তার পাশে ঘুম"
+        },
+        "p": [
+          {
+            "en": "The second explanation finds the sleep in a comparison. Al-Baghawi and al-Qurtubi give it from the scholars of meanings, ahl al-ma'ani: when the disbelievers see Hell and the kinds of punishment in it, what they suffered in the grave becomes, beside it, like sleep. Ibn Kathir says the word does not deny their punishment in their graves, because next to the severity of what comes after, it is like slumber. Ma'arif al-Qur'an reasons the same way.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় ঘুম আসলে এক তুলনা। বাগাভী ও কুরতুবী তা আনেন আহলুল মাআনী, অর্থাৎ অর্থবিশারদ আলিমদের থেকে। কাফিররা যখন জাহান্নাম আর তার নানা রকম আযাব দেখবে, তখন কবরে যা ভোগ করেছিল, তা এর পাশে ঘুমের মতো হয়ে যাবে। ইবন কাসীর বলেন, শব্দটি কবরে তাদের আযাবকে নাকচ করে না। পরে যা আসছে তার কঠোরতার তুলনায় সেটা যেন ঘুম। মাআরিফুল কুরআনও একই যুক্তি দেয়।"
+          },
+          {
+            "en": "Both explanations are left standing here. Ibn Kathir writes the comparison first and the reports of a real sleep after it, and does not set one against the other. Neither, as these books give them, turns the word into a proof that the grave holds no punishment. A related question meets the reader at 30:55, where the guilty swear that they stayed no more than an hour, and the reflection there weighs what their oath shrinks. There a long stay is called an hour. Here, on the second explanation, a grievous one is called sleep.",
+            "bn": "দুটি ব্যাখ্যাই এখানে যেমন আছে তেমন রাখা হলো। ইবন কাসীর আগে তুলনার কথাটা লেখেন, তারপর সত্যিকারের ঘুমের বর্ণনাগুলো আনেন, একটাকে অন্যটার বিপক্ষে দাঁড় করান না। এই কিতাবগুলোতে কোনো ব্যাখ্যাই শব্দটাকে এমন প্রমাণ বানায় না যে কবরে আযাব নেই। কাছাকাছি একটা প্রশ্ন ওঠে ৩০:৫৫ আয়াতে, যেখানে অপরাধীরা কসম করে বলে, তারা এক সাআতের, অর্থাৎ সামান্য একটু সময়ের বেশি থাকেনি। সেই কসম কোন সময়টাকে ছোট করে, তার আলোচনা সেখানে আছে। সেখানে লম্বা থাকাকে বলা হয়েছে এক সাআত। আর এখানে, দ্বিতীয় ব্যাখ্যা ধরলে, কষ্টের থাকাকে বলা হয়েছে ঘুম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Speaks the Reply",
+          "bn": "জবাবটা কার মুখের"
+        },
+        "p": [
+          {
+            "en": "Hadha ma wa'ada ar-Rahman: who says it? The Muyassar and as-Sa'di leave the speaker unnamed and write only that they are answered and it is said to them. Others give a name. Mujahid said the believers, Qatada said the people of guidance, and Ibn Kathir reports the believers' reply from more than one of the early generations. Al-Hasan said that it is the angels who answer them, and al-Qurtubi has the same from al-Farra'. Ma'arif al-Qur'an allows either, the angels or the believers.",
+            "bn": "হাযা মা ওয়াআদার রাহমান: কথাটা কে বলে? মুয়াসসার ও সা'দী বক্তার নাম নেন না। শুধু লেখেন, তাদের জবাব দেওয়া হবে, তাদের বলা হবে। অন্যরা নাম বলেন। মুজাহিদ বলেছেন মুমিনরা, কাতাদা বলেছেন হিদায়াতপ্রাপ্তরা। ইবন কাসীর জানান, মুমিনদের জবাব দেওয়ার কথা সালাফদের একাধিক জন বলেছেন। হাসান বলেছেন, তাদের জবাব দেয় ফেরেশতারাই। কুরতুবী একই কথা আনেন ফাররা থেকে। মাআরিফুল কুরআন দুটোই সম্ভব মনে করে, ফেরেশতা অথবা মুমিন।"
+          },
+          {
+            "en": "Another view gives the whole verse to the same people. Ibn Zayd said that the disbelievers say to one another, this is what the Most Merciful promised and the messengers told the truth, for they used to be told of the raising after death, the reckoning and the repayment. Al-Baghawi and al-Qurtubi pass on a reading like it, and both close it with the same remark: they confessed when confession was no longer of use to them. On this view the askers end by answering themselves.",
+            "bn": "আরেকটি মতে পুরো আয়াতটাই একই লোকদের কথা। ইবন যায়দ বলেছেন, কাফিররা একে অপরকে বলবে, এ তো তা-ই যার ওয়াদা দয়াময় দিয়েছিলেন, আর রাসূলগণ সত্যই বলেছিলেন। কারণ মৃত্যুর পর ওঠানো, হিসাব আর প্রতিদানের কথা তাদের আগেই জানানো হয়েছিল। বাগাভী ও কুরতুবীও এমন একটি পাঠ আনেন, আর দুজনেই শেষ করেন একই মন্তব্যে: তারা স্বীকার করল এমন সময়, যখন স্বীকার করে আর কোনো লাভ নেই। এ মতে যারা প্রশ্ন করে, শেষে নিজেরাই তার জবাব দেয়।"
+          },
+          {
+            "en": "At-Tabari prefers the believers, and he argues from the question. People who ask who raised them show that they do not know, and they could only be seeking certainty from others whose state was not their own. Ibn Kathir also calls this sounder than Ibn Zayd's view and sets two passages beside it: 37:20 and 37:21, where a cry of woe is met with the Day of Decision they used to deny, and 30:55 and 30:56, where the guilty swear and those given knowledge and faith reply.",
+            "bn": "তাবারীর পছন্দ মুমিনদের মতটি, আর তাঁর যুক্তি প্রশ্নটা থেকেই। কে আমাদের ওঠাল, এ কথা যারা জিজ্ঞেস করে, বোঝাই যায় তারা তা জানে না। তাহলে তারা নিশ্চিত হতে চাইছে এমন কারও কাছে, যার অবস্থা তাদের মতো নয়। ইবন কাসীরও ইবন যায়দের মতের তুলনায় এটিকেই বেশি সঠিক বলেন, আর পাশে রাখেন দুটি জায়গা। ৩৭:২০ ও ৩৭:২১ আয়াতে হাহাকারের জবাবে আসে সেই ফয়সালার দিনের কথা, যা তারা অস্বীকার করত। ৩০:৫৫ ও ৩০:৫৬ আয়াতে অপরাধীরা কসম করে, আর জবাব দেয় তারা, যাদের জ্ঞান ও ঈমান দেওয়া হয়েছিল।"
+          },
+          {
+            "en": "Between believers and angels, two scholars find nothing to choose. An-Nahhas, quoted by al-Qurtubi, says these answers agree, because the angels are among the believers and among those whom Allah guided. Ibn Kathir writes that there is no contradiction, since the two can be joined. The weighing in this section belongs to the scholars named; this article adds none of its own. On every reading the sentence itself is true, whoever speaks it.",
+            "bn": "মুমিন আর ফেরেশতার মধ্যে একটাকে বেছে নেওয়ার দরকার দেখেন না দুজন আলিম। কুরতুবীর উদ্ধৃতিতে নাহহাস বলেন, এ জবাবগুলো একই কথায় মেলে, কারণ ফেরেশতারাও মুমিনদের মধ্যে পড়েন, আল্লাহ যাদের হিদায়াত দিয়েছেন তাদের মধ্যেও পড়েন। ইবন কাসীর লেখেন, এতে কোনো বিরোধ নেই, দুটোকে মেলানো সম্ভব। কোন মত বেশি সঠিক, সে বিচার যাঁদের নাম এসেছে তাঁদেরই। এ প্রবন্ধ নিজে থেকে কিছু যোগ করছে না। তবে যে মতই ধরা হোক, আর কথাটা যার মুখেরই হোক, কথাটা সত্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pointing Word Between Two Sentences",
+          "bn": "দুই বাক্যের মাঝে 'হাযা'"
+        },
+        "p": [
+          {
+            "en": "The word hadha, this, stands where the question ends and the reply begins, and it can belong to either. At-Tabari gives both ways. It may point to the promise and open a new sentence: this is what the Most Merciful promised. Or it may describe the sleeping place, this sleeping place of ours, and the reply starts after it: your raising is the promise of the Most Merciful. Al-Qurtubi relates that Hafs used to pause after marqadina and then begin with hadha. Either way, what answers the question is a promise.",
+            "bn": "'হাযা' মানে এ বা এই। শব্দটি দাঁড়িয়ে আছে প্রশ্নের শেষে আর জবাবের শুরুতে, তাই দুদিকেই যেতে পারে। তাবারী দুটি পথই দেখান। এক, শব্দটি ওয়াদার দিকে ইশারা করে নতুন বাক্য খোলে: এ তো তা-ই, যার ওয়াদা দয়াময় দিয়েছিলেন। দুই, শব্দটি ঘুমের জায়গার বর্ণনা: আমাদের এই ঘুমের জায়গা। তখন জবাব শুরু হয় এর পরে, আর অর্থ দাঁড়ায়: তোমাদের ওঠানোটাই দয়াময়ের ওয়াদা। কুরতুবী জানান, হাফস 'মারকাদিনা'-তে থামতেন, তারপর 'হাযা' থেকে শুরু করতেন। যেভাবেই পড়া হোক, প্রশ্নের জবাব একটা ওয়াদা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Most Merciful, Here",
+          "bn": "এখানে কেন দয়াময় নামটি"
+        },
+        "p": [
+          {
+            "en": "The name the reply carries on such a Day is ar-Rahman, the Most Merciful, and two of the commentaries stop at that choice. As-Sa'di tells the reader not to suppose that the name is there merely to report His promise. It is there, he says, to tell that on that tremendous Day they will see of His mercy what crosses no one's mind and enters no one's reckoning. He sets beside it 25:26 and 20:108, two other scenes of that Day that carry the same name.",
+            "bn": "এমন দিনে জবাবে যে নামটি এসেছে, তা আর-রাহমান, দয়াময়। এই বাছাইয়ের সামনে দুটি তাফসীর থেমে দাঁড়ায়। সা'দী পাঠককে বলেন, ভাববেন না যে নামটি এসেছে শুধু তাঁর ওয়াদার খবর দিতে। নামটি জানাতে এসেছে, সেই মহাদিনে তারা তাঁর এমন রহমত দেখবে, যা কারও কল্পনায় আসে না, কারও হিসাবেও ধরা পড়ে না। এর পাশে তিনি রাখেন ২৫:২৬ ও ২০:১০৮, সেই দিনেরই আরও দুটি দৃশ্য, যেখানে একই নাম এসেছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an looks back instead, to the world. In His mercy, it says, Allah had already made elaborate arrangements for people to stay safe from this punishment, and alerting them in advance, through His promise, His Books and His prophets, was itself what His mercy called for. Read this way, the name tells those who wake in dismay that the news they paid no attention to had been a kindness from the day it was sent.",
+            "bn": "মাআরিফুল কুরআন তাকায় পেছনে, দুনিয়ার দিকে। তার কথায়, মানুষ যেন এই আযাব থেকে বেঁচে থাকে, সে জন্য আল্লাহ নিজের রহমতে আগেই বিস্তর ব্যবস্থা করে রেখেছিলেন। ওয়াদা, কিতাব আর নবীদের মাধ্যমে আগেভাগে সতর্ক করা ছিল তাঁর রহমতেরই দাবি। এভাবে পড়লে হতভম্ব হয়ে যারা জেগে উঠল, নামটি তাদের জানিয়ে দেয়, যে খবরে তারা কান দেয়নি, পাঠানোর দিন থেকেই তা ছিল তাদের প্রতি দয়া।"
+          },
+          {
+            "en": "The two explanations sit together easily, the second looking back to the warning and the first ahead to the Day. Neither makes that Day light for those who denied it. The verse as-Sa'di cites, 25:26, gives true sovereignty that Day to the Most Merciful and then calls it a hard Day for the disbelievers. What he hopes for from this name is told more fully in the reflection on 20:108. Here the name stands beside a promise that has just been kept.",
+            "bn": "দুটি ব্যাখ্যা সহজেই পাশাপাশি থাকতে পারে। দ্বিতীয়টি তাকায় পেছনের সতর্কবাণীর দিকে, প্রথমটি সামনের দিনটির দিকে। তবে যারা অস্বীকার করেছিল, কোনোটিই তাদের জন্য দিনটাকে হালকা করে না। সা'দী যে আয়াতের কথা বলেন, সেই ২৫:২৬ জানায়, সেদিন সত্যিকারের রাজত্ব দয়াময়ের, আর তারপরই বলে, দিনটি কাফিরদের জন্য কঠিন। এ নাম থেকে সা'দী যে আশা করেন, তার কথা আরও খুলে বলা আছে ২০:১০৮ আয়াতের প্রবন্ধে। এখানে নামটি আছে সদ্য পূর্ণ হওয়া এক ওয়াদার পাশে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Question Comes Back Answered",
+          "bn": "তাদের প্রশ্নই ফিরে এল জবাবে"
+        },
+        "p": [
+          {
+            "en": "Read from 36:48, the reply sounds like the deniers' own question handed back. There they asked, mata hadha al-wa'du in kuntum sadiqin: when is this promise, if you are truthful? Here the words are hadha ma wa'ada ar-Rahmanu wa-sadaqa al-mursalun. This, promise, truth: the three return in the same order, and the when and the if are gone. The commentaries read here do not point this out; it can be seen in the surah's own wording.",
+            "bn": "৩৬:৪৮ থেকে পড়ে এলে মনে হয়, অস্বীকারকারীদের প্রশ্নটাই তাদের হাতে ফিরিয়ে দেওয়া হলো। সেখানে তারা জিজ্ঞেস করেছিল, মাতা হাযাল ওয়া'দু ইন কুনতুম সাদিকীন: তোমরা যদি সত্যবাদী হও তো বলো, এ ওয়াদা কবে? আর এখানে কথাটা হলো, হাযা মা ওয়াআদার রাহমানু ওয়া সাদাকাল মুরসালূন। এ, ওয়াদা, সত্য: তিনটি কথা একই ক্রমে ফিরে এসেছে, শুধু 'কবে' আর 'যদি' আর নেই। এখানে দেখা তাফসীরগুলো এ দিকটা দেখায় না। সূরার নিজের শব্দেই তা চোখে পড়ে।"
+          },
+          {
+            "en": "The same words seem to answer an earlier scene too. In 36:15 the people of the town told their messengers that the Most Merciful had sent down nothing, and that they were only lying. Here the same name stands beside a promise, and the messengers stand beside the truth. The surah names ar-Rahman at 36:11, 36:15 and 36:23, and here for the last time. This echo too is seen only in the surah's wording; the commentaries read here do not mention it. As-Sa'di says of the reply that what Allah and the messengers had promised has come, and that the messengers' truthfulness has appeared as something seen with the eye.",
+            "bn": "মনে হয়, আরও আগের এক দৃশ্যের জবাবও আছে এই কথায়। ৩৬:১৫ আয়াতে জনপদের লোকেরা তাদের রাসূলদের বলেছিল, দয়াময় কিছুই নাযিল করেননি, তোমরা শুধু মিথ্যা বলছ। এখানে সেই একই নামের পাশে আছে ওয়াদা, আর রাসূলদের পাশে সত্য। সূরাটি আর-রাহমান নামটি নেয় ৩৬:১১, ৩৬:১৫ ও ৩৬:২৩ আয়াতে, আর শেষবার এখানে। এ মিলটাও চোখে পড়ে শুধু সূরার শব্দে, এখানে দেখা তাফসীরগুলো এর উল্লেখ করে না। জবাবটি নিয়ে সা'দী বলেন, আল্লাহ যে ওয়াদা দিয়েছিলেন আর রাসূলগণও যার ওয়াদা শুনিয়েছিলেন, এ তো সেটাই। রাসূলদের সত্যবাদিতা এখন প্রকাশ পেল চোখে দেখা জিনিসের মতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saying It While Still Unseen",
+          "bn": "না দেখেই কথাটা বলা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: the deniers of the raising in this passage, crying out on the Day they had called a lie. It licenses nothing against any living person or community. Nobody may point at another as one who will cry this cry, or use the verse to speak about the state of a particular grave. Who is at rest there and who is not is known to Allah alone.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: এ প্রসঙ্গের পুনরুত্থান অস্বীকারকারীরা সেই দিনে হাহাকার করছে, যে দিনকে তারা মিথ্যা বলেছিল। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কারও দিকে আঙুল তুলে বলা যায় না, সে এই হাহাকারকারীদের একজন হবে। এ আয়াত টেনে নির্দিষ্ট কোনো কবরের অবস্থা নিয়েও কিছু বলা যায় না। সেখানে কে শান্তিতে আছে আর কে নেই, তা একমাত্র আল্লাহ জানেন।"
+          },
+          {
+            "en": "What the verse leaves the reader is its last sentence, heard early. This is what the Most Merciful promised, and the messengers told the truth. On that Day the words will only describe what is in front of everyone. Said today, they are trust in something still unseen, and 36:11 gives good news of forgiveness and a noble reward to whoever fears the Most Merciful unseen. The sentence stays the same between now and then. What changes is how much it can still do for the person saying it.",
+            "bn": "পাঠকের জন্য আয়াত রেখে যায় তার শেষ বাক্যটি, সময়ের আগেই শোনা: এ তো তা-ই, যার ওয়াদা দয়াময় দিয়েছিলেন, আর রাসূলগণ সত্যই বলেছিলেন। সেদিন কথাটা হবে কেবল সবার চোখের সামনের জিনিসের বর্ণনা। আজ বললে তা না-দেখা জিনিসের উপর ভরসা। দয়াময়কে যে না দেখেই ভয় করে, ৩৬:১১ আয়াত তাকে মাগফিরাত আর সম্মানজনক প্রতিদানের সুসংবাদ দেয়। আজ আর সেদিনের মধ্যে বাক্যটা বদলায় না। বদলে যায়, যে বলছে তার জন্য বাক্যটা আর কতটুকু কাজে আসবে।"
+          }
+        ]
+      }
+    ]
+  },
   "36:53": {
     "sections": [
       {

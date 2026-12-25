@@ -63913,6 +63913,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Turn back to Allah while you still choose what you put on, because on that Day every soul is repaid only for what it earned.",
     "lessonBn": "কী গায়ে জড়াবেন তা বেছে নেওয়ার সুযোগ থাকতেই আল্লাহর দিকে ফিরে আসুন। সেদিন প্রত্যেকে শুধু নিজের কামাইয়ের প্রতিদানই পাবে।"
+  },
+  "36:52": {
+    "reflectionEn": "They open their eyes in the place they had taken for the end, and the first words the surah gives them are a cry and a question: who woke us? The answer in the verse does not begin with power or anger. It speaks of a promise, and the name beside that promise is the Most Merciful. The news had been sent long before that morning, carried by people who had been telling the truth all along. I have received the same news. I read it in a quiet room, with time still in my hands. When that sentence is said aloud on the Day itself, I want it to be something I recognise, not something I am only then beginning to believe.",
+    "reflectionBn": "যে জায়গাকে তারা শেষ ঠিকানা ভেবেছিল, সেখানেই তাদের চোখ খুলল। সূরা তাদের মুখে প্রথম যে কথা তুলে দেয়, তা এক আর্তনাদ আর এক প্রশ্ন: কে আমাদের জাগাল? আয়াতের জবাব ক্ষমতা বা রাগের কথা দিয়ে শুরু হয় না। শুরু হয় এক ওয়াদার কথা দিয়ে, আর সেই ওয়াদার পাশে যে নাম, তা দয়াময়। খবরটা পাঠানো হয়েছিল সেই সকালের বহু আগে। যাঁরা এনেছিলেন, তাঁরা বরাবর সত্যই বলছিলেন। একই খবর আমার কাছেও এসেছে। আমি তা পড়ছি শান্ত এক ঘরে বসে, হাতে এখনো সময় আছে। সেই দিন কথাটা যখন জোরে উচ্চারিত হবে, আমি চাই তা আমার চেনা কথা হোক। এমন যেন না হয় যে তখনই প্রথম বিশ্বাস করতে শুরু করেছি।",
+    "pointsEn": [
+      "What have I been told plainly about the Day of Resurrection that I still treat as distant news?",
+      "When a warning reaches me, do I hear mercy in it, or only the threat?",
+      "Is there a truth I am waiting to see with my own eyes before I let it change how I live?",
+      "What do I call rest today that might look very different to me once I am raised?",
+      "If I had to say today that the messengers told the truth, which of my habits would agree with me?"
+    ],
+    "pointsBn": [
+      "কিয়ামতের দিন সম্পর্কে কোন কথাটা আমাকে পরিষ্কার জানানো হয়েছে, অথচ আমি এখনো তাকে দূরের খবর মনে করে চলি?",
+      "কোনো সতর্কবাণী কানে এলে আমি কি তার ভেতরে রহমত শুনতে পাই, নাকি শুধু ভয় দেখানোটাই শুনি?",
+      "এমন কোনো সত্য কি আছে, যা নিজের চোখে না দেখা পর্যন্ত আমি আমার জীবন বদলাতে রাজি নই?",
+      "আজ যাকে আমি আরাম বলছি, কবর থেকে ওঠার পর তার চেহারা কি আমার কাছে একেবারে অন্যরকম লাগবে?",
+      "আজই যদি আমাকে বলতে হয় যে রাসূলগণ সত্য বলেছেন, আমার কোন অভ্যাসগুলো সে কথায় সায় দেবে?"
+    ],
+    "lessonEn": "The Most Merciful sent word of the raising long before it comes. Take that warning as His mercy, and believe the messengers now, while believing can still change how you live.",
+    "lessonBn": "পুনরুত্থানের খবর দয়াময় আল্লাহ অনেক আগেই পাঠিয়ে দিয়েছেন। সেই সতর্কবাণীকে তাঁর রহমত বলে গ্রহণ করুন, আর রাসূলগণের কথা এখনই বিশ্বাস করুন, যখন সেই বিশ্বাস আপনার জীবন বদলে দিতে পারে।"
   }
 };
 
