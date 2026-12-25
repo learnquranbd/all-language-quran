@@ -1215,6 +1215,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "46:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "Described, Not Named",
+          "bn": "নাম নয়, পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Ula'ika alladhina: those are the ones. The verse before, 46:15, described one man: his mother's hardship, his forty years, his prayer to be grateful, and his closing words, I have turned to You in repentance. Its own article tells that prayer and the occasions reported for it. Here the one man gives way to those, a plural. At-Tabari reads it simply: these, whose description is this description. As-Sa'di has almost the same, those whose qualities have been mentioned. The word points at the qualities, and at whoever carries them.",
+            "bn": "উলাইকাল্লাযীনা: ওরাই তারা। আগের আয়াত ৪৬:১৫ বলেছিল একজন মানুষের কথা। তার মায়ের কষ্ট, তার চল্লিশ বছর, শোকরগুজার হওয়ার দোয়া, আর শেষে তার কথা, আমি তোমার দিকে তওবা করে ফিরে এসেছি। সেই দোয়া আর নাযিলের বর্ণিত উপলক্ষগুলোর কথা আছে ওই আয়াতের নিজের লেখায়। এখানে একজনের জায়গায় এলো ওরা, বহুবচন। তাবারী সহজভাবে পড়েন: এরা, যাদের পরিচয় এই। সা'দীও প্রায় একই কথা বলেন, যাদের গুণের কথা বলা হলো। শব্দটির ইশারা গুণগুলোর দিকে, আর যার মধ্যে সেগুলো আছে তার দিকে।"
+          },
+          {
+            "en": "Al-Qurtubi draws a conclusion backwards from this. The verse, he says, shows that the one before it was sent down in general terms, and he names al-Hasan as holding that view. He does not spell out his reason, but the plural is there to be seen. Ma'arif al-Qur'an calls this verse a general rule too. If it was revealed about Abu Bakr (RA), it adds, then he would be the first to be included in its generality.",
+            "bn": "কুরতুবী এখান থেকে পেছনের দিকে একটা সিদ্ধান্ত টানেন। তিনি বলেন, এ আয়াত দেখিয়ে দেয় যে আগের আয়াতটি সাধারণভাবে নাযিল হয়েছে। এ মত যে হাসানের, তাও তিনি জানান। কারণটা তিনি খুলে বলেন না, তবে বহুবচনটা তো চোখের সামনেই। মাআরিফুল কুরআনও আয়াতটিকে সাধারণ নিয়ম বলে। সেখানে যোগ করা হয়েছে, আয়াতটি যদি আবু বকর (রাঃ)-এর ব্যাপারে নাযিল হয়ে থাকে, তবে এই ব্যাপকতার ভেতরে সবার আগে পড়বেন তিনি।"
+          },
+          {
+            "en": "Ibn Kathir says which qualities count here. They are people who repent to Allah and turn back to Him, and who make up what slipped past them through repentance and asking forgiveness. His word is al-mustadrikun, those who go after a thing they missed. So the verse is not a picture of people with nothing to regret. It names their misdeeds in its own words, sayyi'atihim. It describes people who had something to put right, and who went back for it.",
+            "bn": "কোন গুণগুলো এখানে আসল, ইবন কাসীর তা বলে দেন। তারা আল্লাহর কাছে তওবা করে, তাঁর দিকে ফিরে আসে, আর যা হাতছাড়া হয়েছে তা তওবা ও ইস্তিগফার দিয়ে পুষিয়ে নেয়। তাঁর ব্যবহৃত শব্দ আল-মুসতাদরিকূন, অর্থাৎ যারা ছুটে যাওয়া জিনিসের পেছনে গিয়ে তা ধরে আনে। তাই এ আয়াত এমন মানুষের ছবি নয়, যাদের আফসোস করার কিছুই নেই। আয়াত নিজের ভাষাতেই তাদের মন্দ কাজের কথা বলছে, সায়্যিআতিহিম। এরা সেই মানুষ, যাদের শুধরে নেওয়ার মতো কিছু ছিল, আর তারা ফিরে গিয়ে তা শুধরে নিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Enjoined by Him, Accepted by Him",
+          "bn": "যিনি আদেশ দিলেন, কবুলও তাঁরই"
+        },
+        "p": [
+          {
+            "en": "Nataqabbalu 'anhum: We accept from them. The two verbs of the verse are recited in two well-known ways. At-Tabari reports that most reciters of Kufah read We accept and We pass over, while those of Madinah and Basrah, and some of Kufah, read is accepted and is passed over. Al-Baghawi names Hamzah, al-Kisa'i and Hafs for the first and gives the second to the others. At-Tabari calls both known readings, sound in meaning, and says that whichever of them a reciter follows, he is right.",
+            "bn": "নাতাকাব্বালু আনহুম: আমি তাদের কাছ থেকে কবুল করি। আয়াতের ক্রিয়া দুটির দুই রকম কিরাআত সুপরিচিত। তাবারী জানান, কুফার বেশির ভাগ কারী পড়েন, আমি কবুল করি, আমি ক্ষমা করে দিই। মদীনা ও বসরার কারীরা আর কুফার কেউ কেউ পড়েন, কবুল করা হয়, ক্ষমা করা হয়। বাগাভী প্রথম কিরাআতে নাম নেন হামযা, কিসাঈ ও হাফসের, দ্বিতীয়টি দেন বাকিদের। তাবারীর মতে দুটোই পরিচিত কিরাআত, দুটোরই অর্থ সঠিক। কারী যেটাই পড়ুন, তিনি ঠিক পড়ছেন।"
+          },
+          {
+            "en": "On the reading with We he adds a detail worth keeping. In it, he says, Allah is telling about Himself that He does this for them, and the word goes back to 46:15, wa wassayna al-insan, and We enjoined upon man. So the One who gave the charge about parents is the One who receives what was done with it. Al-Qurtubi and the Muyassar add a small gloss on 'anhum: it means minhum, from them.",
+            "bn": "আমি কবুল করি, এই কিরাআত নিয়ে তাবারী মনে রাখার মতো একটা কথা যোগ করেন। এতে আল্লাহ নিজের সম্পর্কে জানাচ্ছেন যে, তিনিই তাদের সঙ্গে এমন করেন। আর কথাটি ফিরে যায় ৪৬:১৫ আয়াতের দিকে, ওয়া ওয়াসসাইনাল ইনসান, আমি মানুষকে নির্দেশ দিয়েছি। বাবা-মায়ের ব্যাপারে আদেশ যিনি দিয়েছেন, সে আদেশ মেনে যা করা হলো তা গ্রহণও করছেন তিনিই। আনহুম শব্দের ছোট একটা ব্যাখ্যা আছে কুরতুবী ও মুয়াসসারে: এর মানে মিনহুম, তাদের কাছ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Best, and What It Covers",
+          "bn": "সেরা বলতে কোনটুকু"
+        },
+        "p": [
+          {
+            "en": "Ahsana ma 'amilu: the best of what they did. Does best leave out the deeds that were only good? Al-Baghawi says it does not. He takes the phrase to mean the righteous deeds they did in the world, and all of them, he says, are good; best here has the sense of good, and Allah rewards them for these. At-Tabari's paraphrase runs the same way: the best of what they did in the world, of righteous deeds, for which He repays and rewards them.",
+            "bn": "আহসানা মা আমিলূ: তারা যা করেছে তার সেরাটা। তবে কি যে আমল শুধু ভালো, সেরা নয়, তা বাদ পড়ে গেল? বাগাভী বলেন, না। তাঁর মতে কথাটির মানে দুনিয়ায় করা তাদের নেক আমলগুলো, আর সেগুলোর সবই ভালো। এখানে সেরা শব্দটি ভালো অর্থেই এসেছে, আর আল্লাহ এসবের সওয়াব দেন। তাবারীর ব্যাখ্যাও একই দিকে যায়: দুনিয়ায় তারা যে নেক আমল করেছে তার সেরাটা, যার প্রতিদান ও সওয়াব তিনি তাদের দেন।"
+          },
+          {
+            "en": "As-Sa'di hears a sorting in the word. The best means the acts of obedience, he says, because these people do other things as well. Al-Qurtubi records a finer form of this, related by Ibn 'Isa: the best is the obedience that calls for reward, while the good that is merely allowed carries neither reward nor punishment. So for al-Baghawi best covers everything righteous, and in these two readings it separates what was done as obedience from the rest of an ordinary day.",
+            "bn": "সা'দী শব্দটিতে একটা বাছাই দেখেন। তিনি বলেন, সেরা মানে আনুগত্যের কাজগুলো, কারণ এ মানুষেরা তো অন্য কাজও করে। কুরতুবী এ কথার আরও সূক্ষ্ম একটি রূপ আনেন, যা ইবন ঈসা বর্ণনা করেছেন: সেরা হলো সেই আনুগত্য, যার জন্য সওয়াব আছে। আর যে ভালো কাজ কেবল জায়েয, তাতে সওয়াবও নেই, শাস্তিও নেই। তাহলে বাগাভীর কাছে সেরা মানে সব নেক আমল, আর এই দুই ব্যাখ্যায় সাধারণ দিনের নানা কাজের মধ্য থেকে আনুগত্যটুকু।"
+          },
+          {
+            "en": "The wording has near relatives in 9:121, 16:97, 29:7 and 39:35, where the best of what people did describes how they will be repaid. The articles on 9:121 and on 16:96 and 16:97 follow that. In 46:16 the phrase does a different job. No wage is mentioned in this clause. The best of what they did is the thing accepted, taken from them by Allah, before a word is said about what He gives in return.",
+            "bn": "কাছাকাছি কথা আছে ৯:১২১, ১৬:৯৭, ২৯:৭ ও ৩৯:৩৫ আয়াতে। সেখানে সেরা আমলের কথা আসে প্রতিদান কেমন হবে তা বোঝাতে। ৯:১২১ আয়াতের লেখায় আর ১৬:৯৬ ও ১৬:৯৭ আয়াতের লেখায় সে আলোচনা আছে। ৪৬:১৬ আয়াতে কথাটির কাজ আলাদা। এ বাক্যাংশে মজুরির উল্লেখ নেই। তাদের সেরা আমলটাই এখানে কবুল হওয়া জিনিস, আল্লাহ তা তাদের কাছ থেকে গ্রহণ করছেন। বিনিময়ে তিনি কী দেবেন, সে কথা তখনো বলা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Passed By Without a Halt",
+          "bn": "না থেমে পেরিয়ে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa natajawazu 'an sayyi'atihim: and We pass over their misdeeds. Al-Qurtubi goes to the origin of the verb. Tajawuz, he says, comes from juztu ash-shay', I went past the thing, said when you did not stop at it. He explains the clause as forgiving the misdeeds and pardoning them. The word keeps a picture inside it: a traveller sees something on the road and does not halt there. The misdeed was real, and it is not made the place where the journey ends.",
+            "bn": "ওয়া নাতাজাওয়াযু আন সায়্যিআতিহিম: আর আমি তাদের মন্দ কাজ পেরিয়ে যাই। কুরতুবী যান ক্রিয়াটির মূলে। তিনি বলেন, তাজাওউয এসেছে জুযতুশ শাই থেকে, আমি জিনিসটা পেরিয়ে গেলাম। কোনো কিছুর কাছে না থামলে এভাবে বলা হয়। বাক্যাংশটির ব্যাখ্যা তিনি করেন মন্দ কাজ মাফ করা ও ছেড়ে দেওয়া দিয়ে। শব্দটির ভেতরে একটা ছবি রয়ে গেছে। পথিক রাস্তায় কিছু একটা দেখল, কিন্তু সেখানে দাঁড়াল না। মন্দ কাজটা সত্যিই ঘটেছিল, তবু সফর সেখানে এসে শেষ হয়ে যায়নি।"
+          },
+          {
+            "en": "At-Tabari and al-Baghawi say what this means for the person who did them. Allah pardons them the bad deeds they did in the world, at-Tabari writes, and does not punish them for these; al-Baghawi has the same in a few words. Ibn Kathir weighs the two halves of the verse against each other. He forgives them much slipping, al-kathir min az-zalal, and accepts from them little work, al-yasir min al-'amal. Much on the side of the faults, little on the side of the deeds, and generosity towards both.",
+            "bn": "যে মানুষ কাজগুলো করেছিল, তার জন্য এর মানে কী, তাবারী ও বাগাভী তা বলেন। তাবারী লেখেন, দুনিয়ায় করা মন্দ কাজগুলো আল্লাহ তাদের মাফ করে দেন, এর জন্য শাস্তি দেন না। বাগাভীও অল্প কথায় তা-ই বলেন। ইবন কাসীর আয়াতের দুই অংশকে পাশাপাশি রেখে ওজন করেন। আল্লাহ তাদের অনেক পদস্খলন মাফ করেন, আল-কাসীর মিনায যালাল। আর কবুল করেন অল্প আমল, আল-ইয়াসীর মিনাল আমাল। ভুলের দিকটা ভারী, আমলের দিকটা হালকা, আর দুদিকেই তিনি উদার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Merchant and His Debtors",
+          "bn": "ব্যবসায়ী ও তাঁর দেনাদারেরা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith from the well-known collections to this verse. One narration in al-Bukhari (2078) does not mention the verse, yet it uses the same verb between people, and al-Bukhari placed it in his Sahih: Narrated Abu Huraira: The Prophet (ﷺ) said, \"There was a merchant who used to lend the people, and whenever his debtor was in straitened circumstances, he would say to his employees, 'Forgive him so that Allah may forgive us.' So, Allah forgave him.\"",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই সুপরিচিত হাদীস সংকলনের কোনো হাদীস এ আয়াতের সঙ্গে জোড়েনি। বুখারীর একটি বর্ণনায় (২০৭৮) আয়াতটির উল্লেখ নেই, তবে মানুষে মানুষে সম্পর্কের কথায় সেখানে একই ক্রিয়া এসেছে। বুখারী এটি তাঁর সহীহ গ্রন্থে রেখেছেন। আবু হুরাইরা (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: এক ব্যবসায়ী মানুষকে ধার দিতেন। দেনাদার অভাবে পড়লে তিনি তাঁর কর্মচারীদের বলতেন, 'ওকে মাফ করে দাও, যাতে আল্লাহ আমাদের মাফ করেন।' তাই আল্লাহ তাঁকে মাফ করে দিলেন।"
+          },
+          {
+            "en": "The published English says forgive. The merchant's Arabic is tajawazu 'anhu, pass over him; his hope is an yatajawaza 'anna, that He pass over us; and the end is fa-tajawaza Allahu 'anhu, so Allah passed over him (our translation). One verb, three times, and it is the verb of 46:16. The narration is about debts and does not explain the verse. It does show what passing over looks like between two people: the claim is real, the debtor cannot meet it, and the creditor chooses not to stop there.",
+            "bn": "প্রকাশিত ইংরেজি অনুবাদে আছে মাফ করার কথা। আরবীতে ব্যবসায়ীর কথাটা হলো তাজাওয়াযূ আনহু, ওকে পেরিয়ে যাও। তাঁর আশা, আন ইয়াতাজাওয়াযা আন্না, আল্লাহ যেন আমাদের পেরিয়ে যান। আর পরিণতি, ফাতাজাওয়াযাল্লাহু আনহু, তাই আল্লাহ তাঁকে পেরিয়ে গেলেন (আমাদের অনুবাদ)। একই ক্রিয়া তিনবার, আর ৪৬:১৬ আয়াতের ক্রিয়াও এটাই। বর্ণনাটি দেনা নিয়ে, আয়াতের ব্যাখ্যা নয়। তবে দুজন মানুষের মাঝে পেরিয়ে যাওয়া কেমন, তা এতে দেখা যায়। পাওনাটা সত্যি, দেনাদারের শোধ করার সাধ্য নেই, আর পাওনাদার ঠিক করলেন এখানে তিনি আটকে থাকবেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Abu Bakr Told 'Umar",
+          "bn": "উমরকে আবু বকরের উপদেশ"
+        },
+        "p": [
+          {
+            "en": "Under this verse at-Tabari sets a counsel that Mujahid relates: Abu Bakr (RA) called 'Umar (RA) and told him he was giving him advice to keep. These are a Companion's words, not a hadith of the Prophet ﷺ, and at-Tabari passes no judgement on the report. The counsel speaks first of duties owed to Allah by night and by day, of the obligatory before the voluntary, and of what makes the scales heavy or light. The article on 101:11 notes a saying of his about the scales, so that part is left there.",
+            "bn": "এ আয়াতের নিচে তাবারী একটি উপদেশ আনেন, যা মুজাহিদ বর্ণনা করেছেন। আবু বকর (রাঃ) উমর (রাঃ)-কে ডেকে বললেন, তোমাকে একটা উপদেশ দিচ্ছি, মনে রেখো। এ একজন সাহাবীর কথা, নবী ﷺ-এর হাদীস নয়। বর্ণনাটির মান নিয়ে তাবারী কিছু বলেন না। উপদেশের শুরুতে আছে রাত ও দিনে আল্লাহর পাওনা হকের কথা, নফলের আগে ফরযের কথা, আর পাল্লা কিসে ভারী বা হালকা হয় সে কথা। পাল্লা নিয়ে তাঁর একটি কথা ১০১:১১ আয়াতের লেখায় এসেছে, তাই ওই অংশ সেখানেই থাক।"
+          },
+          {
+            "en": "Then comes the part that opens our verse. Allah, he says, mentioned the people of Paradise by the best of their deeds, so that a person asks: how could my deeds reach the deeds of these? That is because Allah passed over the worst of what they did and did not bring it into view. He sets the opposite case beside it. The people of the Fire are mentioned by the worst of their deeds, so that a person says: I do better than these. That is because their best deeds were turned back to them.",
+            "bn": "এরপর আসে সেই অংশ, যা আমাদের আয়াতটি খুলে দেয়। তিনি বলেন, আল্লাহ জান্নাতবাসীদের কথা বলেছেন তাদের সেরা আমল দিয়ে। শুনে মানুষ বলে, এদের আমলের কাছে আমার আমল পৌঁছাবে কী করে? এর কারণ, আল্লাহ তাদের সবচেয়ে মন্দ কাজগুলো পেরিয়ে গেছেন, সামনে আনেননি। উল্টো দিকটাও তিনি পাশে রাখেন। জাহান্নামবাসীদের কথা বলা হয়েছে তাদের সবচেয়ে মন্দ কাজ দিয়ে। শুনে মানুষ বলে, আমি তো এদের চেয়ে ভালো। এর কারণ, তাদের সেরা কাজগুলো তাদের দিকেই ফিরিয়ে দেওয়া হয়েছে।"
+          },
+          {
+            "en": "Either thought can mislead: the first pulls towards despair, the second towards self-satisfaction. So, the counsel goes on, Allah sent down the verse of severity beside the verse of ease, and the verse of ease beside the verse of severity. The purpose is that the believer hopes and fears together, neither throwing himself into ruin with his own hand nor wishing from Allah for what is not right. Read this way, the high company of 46:16 is no longer a reason to give up. Its people too had a worst, and it was passed over.",
+            "bn": "দুটো ভাবনাই ভুল পথে নিতে পারে। প্রথমটা টানে নিরাশার দিকে, দ্বিতীয়টা আত্মতুষ্টির দিকে। তাই উপদেশে এরপর বলা হয়, আল্লাহ কঠোরতার আয়াত নাযিল করেছেন সহজতার আয়াতের পাশে, আর সহজতার আয়াত কঠোরতার আয়াতের পাশে। উদ্দেশ্য, মুমিন যেন একসঙ্গে আশাও রাখে, ভয়ও করে। সে যেন নিজের হাতে নিজেকে ধ্বংসে না ফেলে, আবার আল্লাহর কাছে অন্যায্য কিছুর আশাও না করে। এভাবে পড়লে ৪৬:১৬ আয়াতের উঁচু মানুষগুলোকে দেখে হাল ছেড়ে দেওয়ার কারণ থাকে না। সবচেয়ে মন্দ কাজ বলে কিছু তাদেরও ছিল, আর আল্লাহ তা পেরিয়ে গেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counted in Their Company",
+          "bn": "জান্নাতবাসীদের কাতারে"
+        },
+        "p": [
+          {
+            "en": "Fi ashabi l-jannah: among the companions of Paradise. Al-Baghawi and al-Qurtubi read fi as with, and al-Qurtubi offers an everyday sentence: I honour you and do good to you among all the people of the town, meaning along with all of them. Ibn Kathir, as-Sa'di and the Muyassar read it as membership, in the number of the people of Paradise. At-Tabari ties it to the act: We do this with them as We did with the people of Paradise.",
+            "bn": "ফী আসহাবিল জান্নাহ: জান্নাতবাসীদের মধ্যে। বাগাভী ও কুরতুবী ফী শব্দটি পড়েন সঙ্গে অর্থে। কুরতুবী রোজকার একটা বাক্য দিয়ে বোঝান: শহরের সব মানুষের মধ্যে আমি তোমাকে সম্মান করি, তোমার উপকার করি, অর্থাৎ তাদের সবার সঙ্গে তোমাকেও। ইবন কাসীর, সা'দী ও মুয়াসসার একে দেখেন দলভুক্ত হওয়া হিসেবে, তারা জান্নাতবাসীদের দলেরই মানুষ। তাবারী কথাটি জোড়েন কাজের সঙ্গে: জান্নাতবাসীদের সঙ্গে যেমন করেছি, এদের সঙ্গেও তা-ই করি।"
+          },
+          {
+            "en": "Ibn Kathir adds that this is their standing with Allah, as He promised those who repent and turn to Him. As-Sa'di counts what the two halves of the verse have done for them: the good and the beloved has come to them, and the evil and the disliked has left them. The article on 46:18 follows the same small word, fi, into the other company, and the comparison is left there.",
+            "bn": "ইবন কাসীর যোগ করেন, আল্লাহর কাছে এটাই তাদের অবস্থান, যেমন তিনি ওয়াদা করেছেন তাদের জন্য যারা তওবা করে তাঁর দিকে ফেরে। আয়াতের দুই অংশ মিলে তাদের কী দিল, সা'দী তার হিসাব দেন: কল্যাণ আর প্রিয় জিনিস তাদের হাতে এসেছে, অকল্যাণ আর অপ্রিয় জিনিস তাদের কাছ থেকে সরে গেছে। একই ছোট শব্দ ফী অন্য দলটির বেলায় কী বলে, তা ৪৬:১৮ আয়াতের লেখায় আছে। তুলনাটা সেখানেই থাক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "True Before They Saw It",
+          "bn": "দেখার আগেই যা সত্য"
+        },
+        "p": [
+          {
+            "en": "Wa'da s-sidqi alladhi kanu yu'adun: the promise of truth which they used to be promised. At-Tabari explains the wording: accepting and passing over are themselves a promise from Allah, so the sentence goes on to call them that, a true promise which He will fulfil without doubt. As-Sa'di calls it a promise from the truest of speakers, who does not break His promise. Al-Qurtubi hears both kinds of believer in it: Allah accepts from those who do good and passes over those who do wrong.",
+            "bn": "ওয়া'দাস সিদকিল্লাযী কানূ ইউআদূন: সেই সত্য ওয়াদা, যা তাদের দেওয়া হতো। কথাটির গড়ন তাবারী এভাবে বোঝান: কবুল করা আর ক্ষমা করে দেওয়া নিজেই আল্লাহর পক্ষ থেকে ওয়াদা। তাই বাক্যটি এগিয়ে গিয়ে তাকে ওয়াদা বলেই ডাকে, এমন সত্য ওয়াদা যা তিনি পূর্ণ করবেনই, এতে সন্দেহ নেই। সা'দী বলেন, এ ওয়াদা সবচেয়ে সত্যবাদীর, যিনি ওয়াদার খেলাপ করেন না। কুরতুবী এতে দুই রকম মুমিনকেই দেখেন: যে ভালো করে, আল্লাহ তার থেকে কবুল করেন, আর যে মন্দ করে, তাকে ক্ষমা করে দেন।"
+          },
+          {
+            "en": "When were they promised? In the world, says at-Tabari; on the tongues of the messengers, adds al-Qurtubi, and the thing promised is Paradise. Al-Baghawi points to 9:72, where Allah promises the believing men and women gardens beneath which rivers flow. Kanu yu'adun, they used to be promised, looks back over a whole life lived on a word not yet seen. In the next verse, 46:17, another son hears that the promise of Allah is true, and calls it legends.",
+            "bn": "ওয়াদাটা কখন দেওয়া হয়েছিল? তাবারী বলেন, দুনিয়ায়। কুরতুবী যোগ করেন, রাসূলদের মুখে, আর যে জিনিসের ওয়াদা তা হলো জান্নাত। বাগাভী দেখিয়ে দেন ৯:৭২ আয়াত, যেখানে আল্লাহ মুমিন পুরুষ ও মুমিন নারীদের ওয়াদা দিয়েছেন এমন বাগানের, যার নিচ দিয়ে নদী বয়ে যায়। কানূ ইউআদূন, তাদের ওয়াদা দেওয়া হতো। কথাটা পেছন ফিরে দেখে গোটা একটা জীবন, যা কেটেছে না-দেখা এক কথার ভরসায়। পরের আয়াত ৪৬:১৭-তে আরেক ছেলে শোনে আল্লাহর ওয়াদা সত্য, আর তাকে বলে উপকথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Acceptance Is Not Ours to Announce",
+          "bn": "কবুলের ঘোষণা আমাদের হাতে নেই"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir relays, with no judgement on the report, that 'Ali (RA) named 'Uthman (RA) among those this verse speaks of, and swore it of 'Uthman and his companions three times. The wording places him among them; it does not make him the only one meant. Ma'arif al-Qur'an cites the same words to show that the verse is general. So Abu Bakr (RA), named earlier, and 'Uthman and his companions stand inside a description that stays open to others. The article on 21:101 has a similar word from 'Ali about another verse.",
+            "bn": "ইবন কাসীর বর্ণনা করেন, আলী (রাঃ) উসমান (রাঃ)-কে এ আয়াতের মানুষদের একজন বলেছেন, আর উসমান ও তাঁর সঙ্গীদের ব্যাপারে তিনবার কসম করে তা বলেছেন। বর্ণনাটির মান নিয়ে ইবন কাসীর কিছু বলেন না। কথাটা তাঁকে এ দলের একজন বলে, একমাত্র জন বলে না। মাআরিফুল কুরআন একই কথা এনে দেখায় যে আয়াতটির অর্থ সাধারণ। তাহলে আগে যাঁর কথা এসেছে সেই আবু বকর (রাঃ), আর উসমান ও তাঁর সঙ্গীরা এমন এক বর্ণনার ভেতরে পড়েন, যা অন্যদের জন্যও খোলা। অন্য এক আয়াত নিয়ে আলী (রাঃ)-এর কাছাকাছি একটি কথা আছে ২১:১০১ আয়াতের লেখায়।"
+          },
+          {
+            "en": "That was a Companion speaking of a Companion. The verse gives no names, and it licenses no one to say that a living person's deeds are accepted or refused, his own or anyone else's; that knowledge is with Allah. Nor does it give leave to sin, for the pardon is promised to people who turned back. What it leaves us is work: the obedience within reach, however little, repentance for what slipped, and someone who cannot repay us, whom we could pass over in the merchant's hope.",
+            "bn": "সে ছিল এক সাহাবীর ব্যাপারে আরেক সাহাবীর কথা। আয়াতটি কারও নাম নেয় না। জীবিত কোনো মানুষের আমল কবুল হয়েছে বা হয়নি, নিজের হোক বা অন্যের, এমন কথা বলার অনুমতিও কাউকে দেয় না। সে জ্ঞান আল্লাহর কাছে। গুনাহের অনুমতিও এতে নেই, কারণ ক্ষমার ওয়াদা তাদের জন্য, যারা ফিরে এসেছে। আমাদের জন্য থাকে কাজ: নাগালের ভেতরের আনুগত্যটুকু, যত অল্পই হোক। যা পিছলে গেছে তার জন্য তওবা। আর শোধ করতে পারছে না এমন কোনো দেনাদার, সেই ব্যবসায়ীর আশা বুকে নিয়ে যাকে আমরা ছেড়ে দিতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "46:17": {
     "sections": [
       {

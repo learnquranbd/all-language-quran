@@ -64773,6 +64773,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Work with the season you are given and go out for your bread, but count the open road and the safe return as gifts, and let others share what you bring home.",
     "lessonBn": "যে মৌসুম পেয়েছেন তা কাজে লাগান, রুজির খোঁজে বের হোন। তবে খোলা পথ আর নিরাপদে ফেরা, দুটোকেই আল্লাহর দান বলে জানুন, আর যা ঘরে আনেন তাতে অন্যকেও ভাগ দিন।"
+  },
+  "46:16": {
+    "reflectionEn": "When I hear about the people of Paradise, I hear of their best moments, and I measure my ordinary days against them. This verse tells me something about those people that I tend to miss: they had misdeeds too. Allah accepts the best of what they did, and He passes over their wrongs, the way a traveller goes past a thing without stopping at it. So I am not being shown people who never slipped. I am shown people who turned back and were met by a promise that is true. I cannot know whether a deed has been accepted, mine or anyone's, and I may not treat pardon as permission. But I can bring one good thing today, however small, and go back for one thing I left broken.",
+    "reflectionBn": "জান্নাতের মানুষদের কথা শুনলে আমি শুনি তাদের সেরা মুহূর্তগুলোর কথা। তারপর নিজের সাদামাটা দিনগুলো তার পাশে রেখে মাপি। এ আয়াত তাদের সম্পর্কে এমন একটা কথা বলে, যা আমার চোখ এড়িয়ে যায়: মন্দ কাজ তাদেরও ছিল। তারা যা করেছে তার সেরাটা আল্লাহ কবুল করেন, আর তাদের ভুলগুলো পেরিয়ে যান, যেমন পথিক কোনো জিনিসের পাশ দিয়ে না থেমে চলে যায়। তাহলে আমাকে এমন মানুষ দেখানো হচ্ছে না, যারা কখনো পিছলে পড়েনি। দেখানো হচ্ছে তাদের, যারা ফিরে এসেছে, আর পেয়েছে এক সত্য ওয়াদা। আমার হোক বা অন্যের, কোন আমল কবুল হয়েছে তা আমি জানতে পারি না। ক্ষমার কথাকে গুনাহের অনুমতিও বানাতে পারি না। তবে ছোট হলেও আজ একটা ভালো কাজ নিয়ে হাজির হতে পারি, আর যা ভেঙে রেখে এসেছি, তার একটার কাছে ফিরে যেতে পারি।",
+    "pointsEn": [
+      "Whose best deeds do I keep comparing with my whole record, and what does that comparison do to me?",
+      "Which small act of obedience is within my reach today, one I have been dismissing as too little to matter?",
+      "Is there a wrong I am counting on Allah to overlook, though I have not yet turned back from it?",
+      "Who owes me something they cannot repay, and could I pass over it as I hope to be passed over?",
+      "Do I ever speak as if I knew whose deeds are accepted and whose are not?"
+    ],
+    "pointsBn": [
+      "কার সেরা আমলের সঙ্গে আমি নিজের গোটা জীবনের হিসাব মেলাতে থাকি? সেই তুলনা আমাকে কোথায় নিয়ে যায়?",
+      "আজ আমার নাগালে আছে এমন কোন ছোট নেক আমলকে আমি এতটুকুতে কী হবে ভেবে সরিয়ে রাখছি?",
+      "এমন কোনো গুনাহ কি আছে, যা থেকে এখনো ফিরিনি, অথচ ধরে নিয়েছি আল্লাহ তা ছেড়ে দেবেন?",
+      "কে আমার কাছে এমন কিছুর দেনাদার, যা শোধ করার সাধ্য তার নেই? নিজে যেমন ছাড় পাওয়ার আশা করি, তাকেও কি তেমন ছাড় দিতে পারি?",
+      "কার আমল কবুল আর কারটা নয়, আমি কি কখনো এমনভাবে কথা বলি যেন তা আমার জানা?"
+    ],
+    "lessonEn": "Bring Allah the good you can, however small, turn back from what you did wrong, and trust His true promise to accept the best and pass over the misdeeds.",
+    "lessonBn": "যতটুকু ভালো কাজ পারেন, ছোট হলেও আল্লাহর কাছে নিয়ে আসুন, ভুল থেকে ফিরে আসুন, আর ভরসা রাখুন তাঁর সত্য ওয়াদায়: তিনি সেরাটা কবুল করেন, মন্দ কাজ ক্ষমা করে দেন।"
   }
 };
 
