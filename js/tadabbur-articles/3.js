@@ -7471,6 +7471,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:109": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Answer to an Unasked Why",
+          "bn": "না-করা এক প্রশ্নের জবাব"
+        },
+        "p": [
+          {
+            "en": "Wa lillahi ma fi as-samawati wa ma fi al-ard, wa ila Allahi turja'u al-umur: to Allah belongs whatever is in the heavens and whatever is on the earth, and to Allah all matters are returned. Eleven Arabic words make two short sentences. The first says who owns everything; the second says where everything goes. Nobody is commanded and nobody is addressed. Met alone, the verse could pass for a general statement of His greatness. Several commentators, though, read it beside its neighbour, and there it answers something.",
+            "bn": "ওয়া লিল্লাহি মা ফিস সামাওয়াতি ওয়া মা ফিল আরদ, ওয়া ইলাল্লাহি তুরজাউল উমূর: আসমানে যা আছে আর জমিনে যা আছে সব আল্লাহর, আর সব বিষয় আল্লাহর কাছেই ফেরানো হয়। ১১টি আরবি শব্দে ছোট দুটি বাক্য। প্রথমটি বলে সবকিছুর মালিক কে, দ্বিতীয়টি বলে সবকিছু শেষে কোথায় যায়। এখানে কোনো আদেশ নেই, কাউকে ডেকেও কিছু বলা হয়নি। একা পড়লে মনে হতে পারে, এ শুধু আল্লাহর মহিমার সাধারণ বর্ণনা। কিন্তু কয়েকজন মুফাসসির আয়াতটি পড়েন আগের আয়াতের পাশে রেখে। তখন বোঝা যায়, এ আসলে একটা জবাব।"
+          },
+          {
+            "en": "The neighbour is 3:108, which ends: Allah wants no wrong for the worlds. That line closes the scene of whitened and darkened faces, covered in the article on 3:106 and 3:107. Al-Qurtubi explains it as: He does not punish them without sin. As-Sa'di notices that even the wish is denied, let alone the act. No one loses any of his good deeds, nothing is added to the wrong of the wrongdoers, and they are repaid for their deeds only. A listener may still ask why such a wish could never arise. 3:109 comes next.",
+            "bn": "আগের আয়াতটি ৩:১০৮। তার শেষে আছে: আল্লাহ বিশ্বজগতের কারও উপর জুলুম চান না। উজ্জ্বল আর কালো মুখের যে দৃশ্য, এ কথা দিয়েই তা শেষ হয়। সে দৃশ্যের আলোচনা আছে ৩:১০৬ ও ৩:১০৭ আয়াতের আলাদা নিবন্ধে। কুরতুবী কথাটির অর্থ করেন: গুনাহ ছাড়া তিনি তাদের শাস্তি দেন না। সা'দী খেয়াল করেন, জুলুম করা তো দূরের কথা, এখানে জুলুমের ইচ্ছাটুকুও নাকচ হয়ে গেছে। কারও নেকি একটুও কমানো হয় না, জালিমের জুলুমের সঙ্গে বাড়তি কিছু যোগও করা হয় না, বদলা মেলে শুধু নিজের আমলের। তবু মনে প্রশ্ন আসতে পারে, এমন ইচ্ছা কেন জাগতেই পারে না? ঠিক এর পরেই আসে ৩:১০৯।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Wrong Starts With a Lack",
+          "bn": "জুলুমের গোড়ায় থাকে অভাব"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens his comment on 3:109 by gathering up the passage. Allah punishes those who disbelieved after their faith as He said He would, and rewards those who held firm and kept their covenants with lasting life in His gardens, and He wrongs neither party. Then comes the reason, in a few words: li-annahu la hajata bihi ila az-zulm, because He has no need of wrong. With the word need, the discussion turns from the judgement to the motive behind injustice itself.",
+            "bn": "৩:১০৯ আয়াতের ব্যাখ্যায় তাবারী আগে গোটা প্রসঙ্গটা গুছিয়ে নেন। ঈমান আনার পর যারা কুফরী করেছে, আল্লাহ তাদের সেই শাস্তিই দেন যার কথা তিনি জানিয়েছেন। যারা ঈমানে অটল থেকেছে আর অঙ্গীকার পূরণ করেছে, তাদের দেন জান্নাতের স্থায়ী জীবন। দুই দলের কারও উপরই তিনি জুলুম করেন না। এরপর আসে কারণটা, অল্প কথায়: লিআন্নাহু লা হাজাতা বিহি ইলায যুলম, কারণ জুলুমের কোনো প্রয়োজনই তাঁর নেই। এই 'প্রয়োজন' শব্দেই আলোচনা ঘুরে যায়। প্রশ্ন দাঁড়ায়, কেউ আদৌ জুলুম করে কেন?"
+          },
+          {
+            "en": "So he describes the wrongdoer. A person wrongs someone else, he says, only to add might to his might, authority to his authority, or possessions to his possessions. Or else something in his affairs falls short, and he wrongs another to make it complete. Every item on the list begins from a gap. Whoever humiliates wants to stand higher; whoever cheats wants more than he has. The examples are ours, but the pattern is his. Read this way, injustice is less a show of strength than a sign of something missing.",
+            "bn": "জবাবে তিনি জালিমের ছবি আঁকেন। তাঁর কথায়, কেউ অন্যের উপর জুলুম করে নিজের দাপটের সঙ্গে আরও দাপট, ক্ষমতার সঙ্গে আরও ক্ষমতা, কিংবা সম্পত্তির সঙ্গে আরও সম্পত্তি যোগ করতে। নয়তো তার কোথাও ঘাটতি আছে, অন্যের উপর জুলুম করে সে ওই ঘাটতি পূরণ করতে চায়। তালিকার প্রতিটি কথার শুরু কোনো না কোনো অভাব থেকে। যে অপমান করে, সে উঁচু হতে চায়। যে ঠকায়, সে নিজের যা আছে তার চেয়ে বেশি চায়। উদাহরণ দুটি আমাদের, তবে ধরনটা তাবারীর কথাতেই আছে। এভাবে দেখলে জুলুম যতটা না শক্তির প্রকাশ, তার চেয়ে বেশি অভাবের চিহ্ন।"
+          },
+          {
+            "en": "Now set beside that person Him who holds everything between the farthest east and the farthest west, in this world and the next. There would be no meaning, at-Tabari says, in His wronging anyone, because nothing of His is incomplete and waiting to be completed by wronging another. That, he concludes, is why these words come directly after the statement that Allah wants no wrong for the worlds. On his reading, the ownership in 3:109 is the evidence for the justice in 3:108.",
+            "bn": "এবার তাঁর কথা ভাবুন, পূর্ব থেকে পশ্চিমের শেষ সীমা পর্যন্ত যা আছে, দুনিয়া ও আখিরাতে যা আছে, সবই যাঁর। তাবারী বলেন, তাঁর পক্ষে কারও উপর জুলুম করার কোনো অর্থই হয় না। তাঁর কোনো কিছু অপূর্ণ নেই যে অন্যের উপর জুলুম করে তা পূর্ণ করতে হবে। তাবারীর মতে, 'আল্লাহ বিশ্বজগতের কারও উপর জুলুম চান না' কথাটির ঠিক পরে এ আয়াত এসেছে এ কারণেই। তাঁর পাঠে ৩:১০৮ আয়াতের ইনসাফের প্রমাণ হলো ৩:১০৯ আয়াতের মালিকানা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Able to Do All, Knowing All",
+          "bn": "যিনি সব পারেন, সব জানেন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir makes the same join by a shorter road. On 3:108 he calls Allah the just Judge who does no injustice, and gives the reason: He is able to do all things and knows all things, so He has no need to wrong any of His creation. Then he writes wa li-hadha, and for this reason, and quotes 3:109. His gloss on its first sentence is brief: everything is His possession, and all are His servants. At-Tabari argues from ownership; Ibn Kathir begins from power and knowledge and arrives at ownership.",
+            "bn": "ইবন কাসীর একই যোগসূত্র টানেন আরও অল্প কথায়। ৩:১০৮ আয়াতে তিনি আল্লাহকে বলেন ন্যায়পরায়ণ বিচারক, যিনি অবিচার করেন না। কারণ তিনি সবকিছু করতে সক্ষম, সবকিছু জানেন, তাই সৃষ্টির কারও উপর জুলুম করার দরকার তাঁর হয় না। তারপর ইবন কাসীর লেখেন ওয়া লিহাযা, আর এ কারণেই, এবং ৩:১০৯ উদ্ধৃত করেন। প্রথম বাক্যের ব্যাখ্যায় তিনি বলেন, সবকিছু তাঁর মালিকানায়, সবাই তাঁর বান্দা। তাবারী যুক্তি দেন মালিকানা থেকে। ইবন কাসীর শুরু করেন ক্ষমতা ও জ্ঞান দিয়ে, পৌঁছান মালিকানায়।"
+          },
+          {
+            "en": "No tafsir consulted for 3:109 attaches a hadith to it, and none reports an occasion of revelation. One sound narration may be set beside it as a general text. In Sahih Muslim (2577), Abu Dharr (RA) reports the Prophet ﷺ relating from his Lord that He has forbidden wrongdoing for Himself and among His servants, and that all their piety would add nothing to His dominion and all their wickedness would take nothing from it. The articles on 10:44 and 27:40 give the wording.",
+            "bn": "যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই ৩:১০৯ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি, নাযিলের কোনো প্রেক্ষাপটও বলেনি। তবে একটি সহীহ বর্ণনা সাধারণ কথা হিসেবে পাশে রাখা যায়। সহীহ মুসলিমে (২৫৭৭) আবু যার (রাঃ) জানান, নবী ﷺ তাঁর রব থেকে বর্ণনা করেন যে তিনি নিজের জন্য জুলুম হারাম করেছেন, বান্দাদের মধ্যেও হারাম করেছেন। সব বান্দার তাকওয়া মিলেও তাঁর রাজত্বে কিছু বাড়ে না, সবার পাপাচারেও কিছু কমে না। হাদীসের ভাষ্য আছে ১০:৪৪ ও ২৭:৪০ আয়াতের নিবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proof, or a Fresh Beginning?",
+          "bn": "প্রমাণ, না নতুন কথার শুরু?"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records two ways of hearing the verse after 3:108. The first he gives from al-Mahdawi, who explains how it connects. Once the states of the believers and the disbelievers had been mentioned, and that Allah wants no wrong for the worlds, there followed a mention of how vast His power is and how free He is of any need to wrong, since what is in the heavens and on the earth is in His grasp.",
+            "bn": "৩:১০৮ আয়াতের পরে এ আয়াত কীভাবে শুনতে হবে, কুরতুবী তার দুটি মত উল্লেখ করেন। প্রথমটি মাহদাবীর, তিনি যোগসূত্রটা দেখান। মুমিন ও কাফিরদের অবস্থা বলা হয়েছে, বলা হয়েছে আল্লাহ বিশ্বজগতের কারও উপর জুলুম চান না। এরপর এসেছে তাঁর ক্ষমতা কত বিস্তৃত আর জুলুম থেকে তিনি কত অমুখাপেক্ষী সেই কথা, কারণ আসমান-জমিনের সবকিছু তাঁর মুঠোয়।"
+          },
+          {
+            "en": "The second view comes under wa qila, it has been said, without a name. On this view the verse starts a new statement. Allah makes clear to His servants that everything in the heavens and on the earth is His, so that they will ask Him, worship Him, and worship no one besides Him. Al-Qurtubi gives no verdict between the two. The first hears the verse looking back, as the ground of a denial. The second hears it looking forward, as a call to ask and to worship.",
+            "bn": "দ্বিতীয় মতটি এসেছে 'ওয়া কীলা', অর্থাৎ 'বলা হয়েছে' বলে, কারও নাম ছাড়া। এ মতে আয়াতটি নতুন এক কথার শুরু। আসমান-জমিনের সবকিছু যে আল্লাহর, বান্দাদের তিনি তা জানিয়ে দিচ্ছেন, যাতে তারা তাঁর কাছেই চায়, তাঁরই ইবাদত করে, আর কারও ইবাদত না করে। দুই মতের মধ্যে কুরতুবী কোনো রায় দেননি। প্রথম মতে আয়াতটি পেছনে তাকায়, আগের কথার ভিত্তি হয়ে। দ্বিতীয় মতে সামনে তাকায়, চাওয়া আর ইবাদতের ডাক হয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made, Fed, Decreed For, Commanded",
+          "bn": "সৃষ্টি, রিজিক, ফয়সালা আর হুকুম"
+        },
+        "p": [
+          {
+            "en": "What does belonging to Allah include? As-Sa'di answers with a short description. He is the Owner of what is in the heavens and on the earth, the One who created them and provided for them, and who disposes of their affairs through His decree and ordainment, and through His law and command. Al-Muyassar puts it in fewer words: it is all His alone, in creating it and in managing it.",
+            "bn": "আল্লাহর হওয়া মানে কী কী? সা'দী অল্প কথায় জবাব দেন। আসমান-জমিনের সবকিছুর মালিক তিনি। তিনিই তাদের সৃষ্টি করেছেন, রিজিক দিয়েছেন। তাদের সব ব্যাপার তিনি পরিচালনা করেন একদিকে তাঁর তাকদীর ও ফয়সালা দিয়ে, অন্যদিকে তাঁর শরীয়ত ও হুকুম দিয়ে। মুয়াসসার আরও সংক্ষেপে বলে: সৃষ্টি করা আর পরিচালনা করা, দুই দিক থেকেই সবকিছু একমাত্র তাঁর।"
+          },
+          {
+            "en": "As-Sa'di's list sets two kinds of authority side by side. Through decree Allah disposes of what happens to a creature; through law He tells that creature what to do. A human owner usually holds something another hand made, and keeps it going with means he did not create. Here He who commands is He who made and fed whoever is commanded, so His law is no stranger's demand. The comparison is ours, not as-Sa'di's.",
+            "bn": "সা'দীর কথায় দুই রকম কর্তৃত্ব পাশাপাশি আছে। তাকদীরে ঠিক হয় কোনো সৃষ্টির জীবনে কী ঘটবে, আর শরীয়ত বলে দেয় তাকে কী করতে হবে। মানুষ যার মালিক হয়, তা সাধারণত অন্য কারও বানানো, আর তা টিকিয়ে রাখার উপকরণও মানুষের সৃষ্টি নয়। এখানে যিনি হুকুম দেন, তিনিই বানিয়েছেন, তিনিই রিজিক দিয়ে বাঁচিয়ে রেখেছেন। তাই তাঁর শরীয়ত অচেনা কারও দাবি নয়। তুলনাটি আমাদের, সা'দীর নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Name Said a Second Time",
+          "bn": "নামটি দ্বিতীয়বার কেন"
+        },
+        "p": [
+          {
+            "en": "The second sentence could have begun wa ilayhi, and to Him, since the Name had only just been mentioned. Instead it says wa ila Allah, and to Allah. At-Tabari reports that the scholars of Arabic differed over why. Some from Basra compared it to the Arab saying, as for Zayd, Zayd went. The speaker could have said he went, but the name comes again where a pronoun was expected. They cited a line of poetry in support.",
+            "bn": "দ্বিতীয় বাক্যটি শুরু হতে পারত 'ওয়া ইলাইহি' দিয়ে, মানে 'আর তাঁরই কাছে', কারণ আল্লাহর নাম একটু আগেই এসেছে। অথচ আয়াতে আছে 'ওয়া ইলাল্লাহ', আর আল্লাহর কাছে। তাবারী জানান, এর কারণ নিয়ে আরবি ভাষাবিদদের মতভেদ আছে। বসরার কেউ কেউ একে মেলান আরবদের এই কথার সঙ্গে: যায়দের কথা বললে, যায়দ চলে গেছে। 'সে চলে গেছে' বললেই হতো, তবু নামটা আবার আসে। প্রমাণ হিসেবে তাঁরা কবিতার একটি চরণও আনেন।"
+          },
+          {
+            "en": "Some grammarians of Kufa did not accept the comparison. The line of poetry, they said, is a single statement still waiting for its completion, so the name repeated in it does stand in a pronoun's place. The verse is different, because it holds two statements. That whatever is in the heavens and on the earth belongs to Allah is complete in itself. That all matters are returned to Allah is complete too, with a meaning of its own. Neither needs the other.",
+            "bn": "কুফার কয়েকজন ব্যাকরণবিদ এ তুলনা মানেননি। তাঁদের কথা, কবিতার চরণটি একটাই বক্তব্য, শেষ না হওয়া পর্যন্ত তা পূর্ণ হয় না। তাই সেখানে নামটা দ্বিতীয়বার বসেছে সর্বনামের জায়গায়। আয়াতের বেলায় তা নয়, সেখানে আছে আলাদা দুটি বক্তব্য। আসমান-জমিনের সবকিছু আল্লাহর, এ কথা নিজেই পূর্ণ। সব বিষয় আল্লাহর কাছে ফেরানো হয়, এ কথাও নিজেই পূর্ণ, অর্থও আলাদা। একটির জন্য অন্যটির দরকার পড়ে না।"
+          },
+          {
+            "en": "At-Tabari sides with the second group. The meanings of Allah's Book, he says, are not to be turned towards rare usage when eloquent speech and plain meaning already offer a sound way to understand it. If each sentence is whole, each can be carried alone: one for the moment when I hold a thing and call it mine, the other for the moment when something has slipped out of my hands. That use of them is ours, not his.",
+            "bn": "তাবারী দ্বিতীয় মতটিকেই বেশি সঠিক মনে করেন। তাঁর যুক্তি, বিশুদ্ধ ভাষা আর স্পষ্ট অর্থেই যখন সঠিক ব্যাখ্যা পাওয়া যায়, তখন আল্লাহর কিতাবের অর্থকে বিরল ব্যবহারের দিকে টেনে নেওয়া চলে না। দুটি বাক্যই যদি পূর্ণ হয়, তবে দুটিকেই আলাদা করে মনে রাখা যায়। একটি তখনকার জন্য, যখন হাতের জিনিসকে 'আমার' বলি। অন্যটি তখনকার জন্য, যখন কিছু হাতছাড়া হয়ে যায়। এই প্রয়োগ আমাদের, তাবারীর নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Every Affair Comes to Rest",
+          "bn": "সব বিষয় যেখানে গিয়ে থামে"
+        },
+        "p": [
+          {
+            "en": "Of the closing words at-Tabari says: to Allah goes the affair of all His creation, the righteous and the corrupt, the one who does good and the one who does evil, and He repays each in the measure they have earned, without wronging any of them. His comment ends where it began, with no wrong done. Al-Muyassar likewise says that the destination of all creatures is to Him alone, and that He repays each as each deserves.",
+            "bn": "শেষ কথাটির ব্যাখ্যায় তাবারী বলেন, আল্লাহর গোটা সৃষ্টির ব্যাপার শেষে তাঁর কাছেই পৌঁছায়: নেককার ও বদকার, যে ভালো করে আর যে মন্দ করে, সবার। যার যতটুকু পাওনা, তিনি তাকে ততটুকুই বদলা দেন, কারও উপর জুলুম করেন না। জুলুম নেই, এ কথা দিয়ে তাঁর ব্যাখ্যা শুরু হয়েছিল, শেষও হয় একই কথায়। মুয়াসসারেও আছে, সব সৃষ্টির গন্তব্য একমাত্র তাঁরই কাছে, আর তিনি প্রত্যেককে তার প্রাপ্য অনুযায়ী বদলা দেন।"
+          },
+          {
+            "en": "On when this happens, the comments differ in reach. As-Sa'di names the Day: they return to Him on the Day of Resurrection, and He repays them for their deeds, the good and the bad. Ibn Kathir says that He is the Judge who disposes of affairs in this world and the next. As-Sa'di points to the Day of reckoning; Ibn Kathir adds that every affair is under His rule already. The comments complete each other.",
+            "bn": "এ ফেরা কখন? এখানে তাফসীরগুলোর পরিধি এক নয়। সা'দী দিনটির নাম বলেন: কিয়ামতের দিন তারা তাঁর কাছে ফিরবে, আর তিনি ভালো-মন্দ সব আমলের বদলা দেবেন। ইবন কাসীর বলেন, দুনিয়া ও আখিরাতে তিনিই বিচারক, তিনিই সব পরিচালনা করেন। সা'দী দেখান হিসাবের দিনটি, ইবন কাসীর যোগ করেন যে আজও সব ব্যাপার তাঁরই শাসনে। কথা দুটি একে অন্যকে পূর্ণ করে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, in a note covering 3:107 to 3:109, says of the end of 3:108 that whatever reward or punishment there is, is nothing but justice, and an expression of divine wisdom and mercy. The passage describes faces on the Day of Resurrection. It names no living person, and it licenses nothing against any living person or community. If all matters are returned to Allah, then deciding who belongs to which group is returned to Him as well.",
+            "bn": "মাআরিফুল কুরআন ৩:১০৭ থেকে ৩:১০৯ নিয়ে একসঙ্গে লেখা আলোচনায় ৩:১০৮ আয়াতের শেষ কথাটি ধরে বলে, পুরস্কার হোক বা শাস্তি, সবই নিখাদ ইনসাফ, আল্লাহর হিকমত ও রহমতের প্রকাশ। আয়াতগুলো কিয়ামতের দিনের কিছু মুখের বর্ণনা দেয়। জীবিত কোনো মানুষের নাম সেখানে নেই, আর জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতিও এ আয়াত দেয় না। সব বিষয় যখন আল্লাহর কাছে ফেরে, তখন কে কোন দলে, সে ফয়সালাও তাঁরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Both Sentences, Heard Elsewhere",
+          "bn": "অন্য আয়াতেও এই দুই বাক্য"
+        },
+        "p": [
+          {
+            "en": "The first sentence, or nearly the same words, opens other verses too, and each puts it to its own use. 2:284 goes on to what people hide within themselves, 53:31 to recompense, and 4:132 to Allah being enough to rely on; each has its own article. Twenty verses after ours, 3:129 says it again and continues with forgiveness: He forgives whom He wills and punishes whom He wills, and Allah is Forgiving, Merciful.",
+            "bn": "প্রথম বাক্যটি বা তার খুব কাছাকাছি কথা দিয়ে আরও কিছু আয়াত শুরু হয়, আর একেক জায়গায় তার কাজ একেক রকম। ২:২৮৪ আয়াতে এর পরে আসে মানুষ মনের ভেতরে যা লুকিয়ে রাখে তার কথা, ৫৩:৩১ আয়াতে আসে প্রতিদান, আর ৪:১৩২ আয়াতে আসে এ কথা যে ভরসা করার জন্য আল্লাহই যথেষ্ট। সেসব আলোচনা যার যার নিবন্ধে আছে। আমাদের আয়াতের বিশ আয়াত পরে, ৩:১২৯ আয়াতে বাক্যটি আবার আসে, এবার ক্ষমার সঙ্গে: তিনি যাকে চান ক্ষমা করেন, যাকে চান শাস্তি দেন, আর আল্লাহ ক্ষমাশীল, পরম দয়ালু।"
+          },
+          {
+            "en": "The second sentence closes six verses in the same words: 2:210, 3:109, 8:44, 22:76, 35:4 and 57:5. In 8:44 it follows two armies made to look few in each other's eyes; in 35:4 it follows a reminder to the Prophet ﷺ that messengers before him were also denied. The nearest to ours is 57:5, where it comes after the words, His is the dominion of the heavens and the earth. Only in 3:109 do our two sentences stand together in one verse, and here they follow a denial of all wrong.",
+            "bn": "দ্বিতীয় বাক্যটি হুবহু একই শব্দে ছয়টি আয়াতের শেষে আছে: ২:২১০, ৩:১০৯, ৮:৪৪, ২২:৭৬, ৩৫:৪ ও ৫৭:৫। ৮:৪৪ আয়াতে তার আগে আছে দুই বাহিনীর কথা, যাদের একে অন্যের চোখে অল্প করে দেখানো হয়েছিল। ৩৫:৪ আয়াতে তার আগে নবী ﷺ-কে মনে করিয়ে দেওয়া হয়, তাঁর আগের রাসূলদেরও অস্বীকার করা হয়েছিল। আমাদের আয়াতের সবচেয়ে কাছাকাছি ৫৭:৫, সেখানে এর আগে আছে: আসমান ও জমিনের রাজত্ব তাঁরই। তবে এ দুটি বাক্য একই আয়াতে পাশাপাশি এসেছে শুধু ৩:১০৯ আয়াতে, আর এখানে তার ঠিক আগেই জুলুমের কথা পুরোপুরি নাকচ হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before I Press My Advantage",
+          "bn": "নিজের জোর খাটানোর আগে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's list can become a question asked just before a wrong is done. An employer holds back a wage, an older brother silences a younger one, a seller hides a fault. What is each of them short of: money, standing, control? The wrong does not cover the gap for long, and what was taken was never outside Allah's ownership. The gap itself can be brought to Him, as the second view in al-Qurtubi suggests.",
+            "bn": "তাবারীর তালিকাটিকে নিজের জন্য একটা প্রশ্ন বানানো যায়, জুলুমটা করে ফেলার ঠিক আগে। মালিক মজুরি আটকে রাখেন, বড় ভাই ছোট ভাইকে চুপ করিয়ে দেন, দোকানি জিনিসের খুঁত লুকান। তাঁদের কার কীসের অভাব: টাকা, মর্যাদা, নাকি কর্তৃত্ব? জুলুমে সে অভাব বেশিদিন ঢাকা থাকে না। আর যা কেড়ে নেওয়া হলো, তা তো আল্লাহর মালিকানার বাইরে ছিলই না। অভাবটা বরং তাঁর কাছেই বলা যায়। কুরতুবীর আনা দ্বিতীয় মতটি তো এ কথাই বলে, বান্দা যেন তাঁর কাছেই চায়।"
+          },
+          {
+            "en": "For someone who has been wronged, the verse is a reassurance and not an order to keep quiet. The next verse, 3:110, praises a community that commands what is right and forbids what is wrong, so asking for a just settlement belongs here too. What 3:109 adds is that a case is not over when a court, a family or an office closes it. It still goes back to Him who has nothing to gain from an unfair decision.",
+            "bn": "যার উপর জুলুম হয়েছে, তার জন্য এ আয়াত ভরসা, মুখ বুজে থাকার আদেশ নয়। পরের আয়াত ৩:১১০ সেই উম্মতের প্রশংসা করে, যারা সৎ কাজের আদেশ দেয় আর অসৎ কাজে বাধা দেয়। ন্যায্য মীমাংসা চাওয়াও তাই এ প্রসঙ্গেরই অংশ। ৩:১০৯ তার সঙ্গে যোগ করে আরেকটি কথা। আদালত, পরিবার বা অফিস কোনো ব্যাপারে ইতি টানলেই তা শেষ হয়ে যায় না। তা ফিরে যায় তাঁর কাছে, অন্যায় ফয়সালায় যাঁর কোনো লাভ নেই।"
+          },
+          {
+            "en": "A supplication in the verse's own vocabulary, composed here and not narrated, could be: O Allah, whatever is in the heavens and whatever is on the earth is Yours, and to You all matters return. You have no need to wrong anyone; do not let my needs push me into wronging others. Give me from what is Yours whatever I am tempted to take from them. And when I am wronged, let me leave the final judgement to You without giving up what is right.",
+            "bn": "আয়াতের শব্দ ধরে নিজের ভাষায় একটি দোয়া করা যায়। দোয়াটি এখানে সাজানো, বর্ণিত কোনো দোয়া নয়: হে আল্লাহ, আসমানে যা আছে, জমিনে যা আছে, সব আপনার, আর সব বিষয় আপনার কাছেই ফেরে। কারও উপর জুলুম করার প্রয়োজন আপনার নেই। আমার অভাব যেন আমাকে অন্যের উপর জুলুমের দিকে ঠেলে না দেয়। মানুষের কাছ থেকে যা কেড়ে নিতে মন চায়, তা আপনার ভান্ডার থেকে আমাকে দিন। আর আমার উপর জুলুম হলে শেষ বিচার যেন আপনার হাতে ছেড়ে দিতে পারি, তবে হক কথা থেকে যেন সরে না যাই।"
+          }
+        ]
+      }
+    ]
+  },
   "3:110-112": {
     "sections": [
       {

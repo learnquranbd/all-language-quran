@@ -59653,6 +59653,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Honour every truth Allah has sent, take the ease He gives with thanks, and let both lead you to fear Him and follow His messenger.",
     "lessonBn": "আল্লাহ যত সত্য পাঠিয়েছেন তার সম্মান করুন, তাঁর দেওয়া সহজটুকু শোকরের সঙ্গে নিন, আর দুটোই যেন আপনাকে তাঁর ভয় ও তাঁর রসূলের আনুগত্যের দিকে নিয়ে যায়।"
+  },
+  "3:109": {
+    "reflectionEn": "Why do people wrong each other? Usually something is missing. One wants more standing, another more control, another more money, and someone weaker is made to pay for it. The verse before this one says that Allah wants no wrong for anyone in the worlds. This verse shows the ground beneath that promise: everything in the heavens and on the earth is already His, so no wrong could ever add to what He has. Then it says that all matters go back to Him, mine and those of the people I deal with. That steadies me when I am wronged, and it warns me when I am the stronger one. Before I press my advantage, I can ask what I am short of, and bring that to its Owner.",
+    "reflectionBn": "মানুষ মানুষের উপর জুলুম করে কেন? বেশির ভাগ সময় কোথাও একটা অভাব থাকে। কেউ চায় আরও মর্যাদা, কেউ আরও কর্তৃত্ব, কেউ আরও টাকা। তার দাম দিতে হয় দুর্বল কাউকে। আগের আয়াত বলেছে, আল্লাহ বিশ্বজগতের কারও উপর জুলুম চান না। এ আয়াত দেখায় সেই কথার ভিত্তি কোথায়: আসমান-জমিনের সবকিছু তো আগে থেকেই তাঁর, জুলুম করে তাঁর কিছুই বাড়ার নেই। তারপর বলে, সব বিষয় তাঁর কাছেই ফেরে, আমারও, যাদের সঙ্গে আমার লেনদেন তাদেরও। আমার উপর জুলুম হলে এ কথা আমাকে স্থির রাখে, আর আমি যখন বেশি শক্তিশালী তখন আমাকে সাবধান করে। জোর খাটানোর আগে নিজেকে জিজ্ঞেস করতে পারি, আমার আসলে কীসের অভাব? তারপর সে অভাবের কথা বলতে পারি সবকিছুর মালিকের কাছে।",
+    "pointsEn": [
+      "The last time I was unfair to someone, what was I short of: money, respect or control?",
+      "Who is weaker than me at home or at work, and how do I behave when they cannot answer back?",
+      "What do I call mine as if it had never belonged to Allah first?",
+      "Which matter am I still carrying as though it will never go back to Him?",
+      "When I need something, do I ask the Owner of everything first, or only after everyone else has refused?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন কারও সঙ্গে অন্যায় করেছি, আমার কীসের অভাব ছিল: টাকা, সম্মান, নাকি কর্তৃত্ব?",
+      "ঘরে বা কাজের জায়গায় কে আমার চেয়ে দুর্বল? সে যখন জবাব দিতে পারে না, আমি তখন কেমন আচরণ করি?",
+      "কোন জিনিসকে আমি এমনভাবে 'আমার' বলি, যেন তা আগে থেকে আল্লাহর ছিলই না?",
+      "কোন ব্যাপারটা আমি এখনো এমনভাবে বয়ে বেড়াচ্ছি, যেন তা কখনো তাঁর কাছে ফিরবে না?",
+      "কিছু দরকার হলে সবকিছুর মালিকের কাছে কি আগে চাই, নাকি সবাই ফিরিয়ে দেওয়ার পর?"
+    ],
+    "lessonEn": "Allah owns everything and needs to wrong no one; when need tempts you to wrong someone, ask Him instead, and leave the final account to the One to whom all matters return.",
+    "lessonBn": "আল্লাহ সবকিছুর মালিক, কারও উপর জুলুম করার প্রয়োজন তাঁর নেই। অভাব যখন আপনাকে জুলুমের দিকে টানে, তখন তাঁর কাছেই চান, আর শেষ হিসাব ছেড়ে দিন তাঁর হাতে, যাঁর কাছে সব বিষয় ফেরে।"
   }
 };
 
