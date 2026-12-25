@@ -1623,6 +1623,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "67:22": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Walkers, One Question",
+          "bn": "দুই পথিক, এক প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "A-fa-man yamshi mukibban 'ala wajhihi ahda, am-man yamshi sawiyyan 'ala siratin mustaqim: is one who walks fallen on his face better guided, or one who walks upright on a straight path? 67:20 asked who could be an army for the hearers apart from the Most Merciful, and 67:21 asked who could feed them. 67:21 then closed on people pressing on in insolence and aversion. Now a third question puts a scene in front of them.",
+            "bn": "আফামান ইয়ামশী মুকিব্বান আলা ওয়াজহিহী আহদা, আম্মান ইয়ামশী সাওয়িয়্যান আলা সিরাতিম মুসতাকীম: যে উপুড় হয়ে মুখের ভরে চলে সে কি বেশি সঠিক পথে, নাকি যে সোজা হয়ে সরল পথে চলে? ৬৭:২০ জানতে চেয়েছিল, দয়াময় ছাড়া কে শ্রোতাদের সৈন্য হয়ে দাঁড়াবে। ৬৭:২১ জানতে চেয়েছিল, কে তাদের খাওয়াবে। তারপর ৬৭:২১ থেমেছিল এমন লোকদের কথায়, যারা অহমিকা ও অনীহায় গোঁ ধরে আছে। এবার তৃতীয় প্রশ্নটি তাদের চোখের সামনে একটা দৃশ্য রাখে।"
+          },
+          {
+            "en": "Walking has already come up in this surah. 67:15 said that Allah made the earth tame, so walk among its slopes, and 67:19 turned the hearers' eyes up to the birds. Here the verb yamshi, he walks, comes twice in one sentence, and one of the two walkers is not looking anywhere at all. The next verse, 67:23, names hearing, sight and hearts as gifts that receive little thanks. This thread is our own observation.",
+            "bn": "হাঁটার কথা এ সূরায় আগেও এসেছে। ৬৭:১৫ বলেছে, আল্লাহ যমীনকে তোমাদের বশে দিয়েছেন, তাই তার বুকে চলাফেরা করো। ৬৭:১৯ শ্রোতাদের চোখ তুলে দিয়েছে পাখিদের দিকে। আর এখানে ইয়ামশী, সে চলে, এক বাক্যে দুইবার এসেছে, অথচ দুই পথিকের একজন কোনো দিকেই তাকাচ্ছে না। পরের আয়াত ৬৭:২৩ শোনা, দেখা আর অন্তরের কথা বলে, যে দানগুলোর শোকর খুব কমই আদায় হয়। সূরাজুড়ে এই সুতোটা আমাদের নিজেদের চোখে পড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Head Down, Road Unseen",
+          "bn": "মাথা নিচু, পথ অদেখা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi explains mukibban as munakkisan ra'sahu, hanging his head, so that he looks neither ahead of him, nor to his right, nor to his left. Such a man, he says, is never safe from stumbling and falling on his face. At-Tabari has the same directions: he does not see what is in front of him, or what is on his right and his left. The man is moving, and everything that could warn him lies outside his view.",
+            "bn": "কুরতুবী মুকিব্বান শব্দের অর্থ করেন মুনাক্কিসান রা'সাহু, মাথা ঝুঁকিয়ে রাখা। সে সামনে তাকায় না, ডানে তাকায় না, বাঁয়েও না। এমন মানুষ, কুরতুবী বলেন, হোঁচট খাওয়া আর মুখ থুবড়ে পড়া থেকে কখনো নিরাপদ নয়। তাবারীও একই দিকগুলোর কথা বলেন: তার সামনে কী আছে সে দেখে না, ডানে আর বাঁয়ে কী আছে তা-ও না। মানুষটা চলছে, অথচ যা কিছু তাকে সাবধান করতে পারত, সবই তার নজরের বাইরে।"
+          },
+          {
+            "en": "Ibn Kathir describes a man who walks bent over and not level, who does not know where he is heading or how to go: lost, bewildered, astray. Al-Baghawi calls him headlong in misguidance and ignorance. Set the two halves of the verse side by side, and the first lacks something. The second man walks 'ala sirat, on a path. The first walks 'ala wajhihi, on his face, and no road is mentioned for him. That contrast is our own reading.",
+            "bn": "ইবন কাসীরের বর্ণনায় সে চলে কুঁজো হয়ে, সমান হয়ে নয়। কোথায় যাচ্ছে জানে না, কীভাবে যাবে তা-ও জানে না। সে পথহারা, দিশেহারা, বিভ্রান্ত। বাগাভী বলেন, সে গোমরাহি আর অজ্ঞতায় মাথা গুঁজে ছুটছে। আয়াতের দুই অংশ পাশাপাশি রাখলে প্রথমটায় একটা জিনিসের অভাব ধরা পড়ে। দ্বিতীয়জন চলে আলা সিরাত, পথের ওপর। প্রথমজন চলে আলা ওয়াজহিহী, নিজের মুখের ওপর, তার বেলায় কোনো পথের নামই নেই। শব্দের এই তফাতটুকু আমাদের নিজেদের পাঠ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Straight Walker, Straight Road",
+          "bn": "সোজা মানুষ, সোজা রাস্তা"
+        },
+        "p": [
+          {
+            "en": "The other man walks sawiyyan. Ibn Kathir explains it as standing at full height, al-Qurtubi as balanced and looking ahead, to his right and to his left, and the Muyassar adds that he is safe. His road is described too. At-Tabari calls it a road with no crookedness in it, and Ibn Kathir calls it clear and plain. Mujahid, in at-Tabari's chain, explains the words as a truth that is straight, and al-Qurtubi names the straight path outright: it is Islam.",
+            "bn": "অন্যজন চলে সাওয়িয়্যান। ইবন কাসীর বলেন, এর মানে পুরো উচ্চতায় সোজা হয়ে। কুরতুবীর কথায় সে ভারসাম্য রেখে চলে, সামনে, ডানে আর বাঁয়ে তাকিয়ে। মুয়াসসার যোগ করে, সে নিরাপদ। তার রাস্তারও বর্ণনা আছে। তাবারীর ভাষায় সে রাস্তায় কোনো বক্রতা নেই, ইবন কাসীরের ভাষায় তা পরিষ্কার ও স্পষ্ট। তাবারীর সনদে মুজাহিদ কথাটির ব্যাখ্যা করেন সোজা সত্য বলে। আর কুরতুবী সরল পথের নামটাই বলে দেন: তা ইসলাম।"
+          },
+          {
+            "en": "Then Ibn Kathir adds a short remark that holds the whole picture: he is straight in himself, and his road is straight. Two things are needed, then, and either can be missing. A sincere person can follow a road that leads elsewhere. Another can stand on the right road and walk it crookedly, with one eye on people's praise. The examples are ours. In 1:6 we ask for the road, guide us to the straight path, and a person can ask in the same breath to be made straight upon it.",
+            "bn": "এরপর ইবন কাসীর ছোট্ট একটি কথা যোগ করেন, গোটা ছবিটা তাতে ধরা পড়ে: সে নিজেও সোজা, তার রাস্তাও সোজা। তাহলে দরকার দুটি জিনিস, আর যেকোনোটার অভাব হতে পারে। কেউ আন্তরিক, কিন্তু যে রাস্তা ধরেছে তা অন্য কোথাও যায়। আবার কেউ ঠিক রাস্তাতেই আছে, কিন্তু চলছে বাঁকা হয়ে, এক চোখ মানুষের প্রশংসার দিকে রেখে। উদাহরণগুলো আমাদের। ১:৬ আয়াতে আমরা রাস্তাটা চাই, আমাদের সরল পথ দেখান। সেই সঙ্গেই চাওয়া যায়, সে পথে আমাকেও সোজা রাখুন।"
+          },
+          {
+            "en": "The question itself is which of the two is ahda, better guided. At-Tabari opens the word up as firmer in keeping straight on the road, and better guided to it. A man with his face to the ground may cover a great distance and still be unable to say whether it has brought him any nearer to where he needs to be. That last thought is ours.",
+            "bn": "আসল প্রশ্ন হলো, দুজনের মধ্যে কে আহদা, কে বেশি সঠিক পথে। তাবারী শব্দটি খুলে বলেন: কে রাস্তায় বেশি অবিচল, আর কে রাস্তাটা বেশি ভালো করে পেয়েছে। মাটির দিকে মুখ করেও মানুষ অনেক দূর চলে যেতে পারে। কিন্তু যেখানে পৌঁছানো দরকার, এতটা হেঁটে তার একটুও কাছে আসা গেল কি না, সে বলতে পারবে না। শেষের ভাবনাটুকু আমাদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb That Needs No Object",
+          "bn": "যে ক্রিয়ার কর্ম লাগে না"
+        },
+        "p": [
+          {
+            "en": "Mukibban comes from akabba, and both at-Tabari and al-Qurtubi stop at its form. Arabic says akabba fulanun 'ala wajhihi, so-and-so went down on his face, with an added letter at the front and no object after it. When the action falls on someone else, the letter drops away: kabbahu llahu li-wajhihi, Allah threw him on his face. At-Tabari supports the first form with a line of the poet al-A'sha.",
+            "bn": "মুকিব্বান এসেছে আকাব্বা থেকে। তাবারী আর কুরতুবী দুজনেই এর গঠন নিয়ে কথা বলেন। আরবিতে বলা হয় আকাব্বা ফুলানুন আলা ওয়াজহিহী, অমুক মুখের ওপর উপুড় হলো। শুরুতে একটা বাড়তি হরফ থাকে, আর পরে কোনো কর্ম লাগে না। কাজটা অন্যের ওপর গিয়ে পড়লে হরফটা ঝরে যায়: কাব্বাহুল্লাহু লিওয়াজহিহী, আল্লাহ তাকে মুখের ওপর ফেললেন। প্রথম রূপের পক্ষে তাবারী কবি আল-আ'শার একটি পঙ্‌ক্তি আনেন।"
+          },
+          {
+            "en": "The other form appears in 27:90, where faces are flung into the Fire, and the reflection on that verse looks at the pair. Here the man is bent over, and the verse names nobody who bent him. Qatadah uses this same verb to explain the figure: akabba 'ala ma'asi llah, he bent himself over acts of disobedience to Allah in this world. In that sentence the posture is something the man took up. Grammar alone would not prove it, but Qatadah's explanation says it.",
+            "bn": "অন্য রূপটি আছে ২৭:৯০ আয়াতে, যেখানে মুখগুলো আগুনে ছুড়ে ফেলা হয়। সেই আয়াতের আলোচনায় দুই রূপের কথাই আছে। এখানে মানুষটা ঝুঁকে আছে, কিন্তু কে তাকে ঝুঁকিয়ে দিল, আয়াত এমন কারও নাম নেয় না। কাতাদা ছবিটা বোঝাতে এই ক্রিয়াই ব্যবহার করেন: আকাব্বা আলা মাআসিল্লাহ, দুনিয়ায় সে আল্লাহর নাফরমানির ওপর ঝুঁকে পড়েছিল। এ বাক্যে ভঙ্গিটা তার নিজের বেছে নেওয়া। শুধু ব্যাকরণ দিয়ে তা প্রমাণ হয় না, তবে কাতাদার ব্যাখ্যা সে কথাই বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "This World, the Next, or Both",
+          "bn": "এ দুনিয়ার কথা, না আখিরাতের?"
+        },
+        "p": [
+          {
+            "en": "When does this walking happen? At-Tabari records two views. The first, which he gives as agreeing with his own explanation, takes it as a likeness for misguidance and guidance. Ibn 'Abbas (RA) says: is he who walks in misguidance better guided, or he who walks guided? Mujahid reads the face-down walk as being in misguidance, and ad-Dahhak says Allah struck a likeness for the disbeliever and the believer. Al-Qurtubi relays from Ibn 'Abbas (RA) the words: this is in the world. As-Sa'di and the Muyassar explain it along the same line.",
+            "bn": "এই চলা কখনকার? তাবারী দুটি মত উল্লেখ করেন। প্রথমটি তিনি আনেন নিজের ব্যাখ্যার সঙ্গে মিল রেখে: এ হলো গোমরাহি আর হেদায়েতের দৃষ্টান্ত। ইবন আব্বাস (রাঃ) বলেন, যে গোমরাহিতে চলে সে বেশি সঠিক পথে, নাকি যে হেদায়েত পেয়ে চলে সে? মুজাহিদের কাছে মুখের ভরে চলা মানে গোমরাহিতে থাকা। দাহহাক বলেন, আল্লাহ কাফির আর মুমিনের দৃষ্টান্ত দিয়েছেন। কুরতুবী ইবন আব্বাস (রাঃ) থেকে এ কথাটুকু আনেন: এটা দুনিয়ার ব্যাপার। সা'দী আর মুয়াসসারের ব্যাখ্যাও এই ধারায়।"
+          },
+          {
+            "en": "Others, at-Tabari says, took it to mean the Day of Resurrection. This is Qatadah's view: the disbeliever bent over acts of disobedience to Allah in this world, so Allah gathers him on his face on that Day, while the believer worked in obedience to Allah and is gathered upon that obedience. Al-Baghawi relays from him that the believer walks upright on the Day of Resurrection. 25:34 also speaks of people gathered on their faces, and 54:48 of people dragged on them. In Qatadah's reading, the walk seen on that Day was first practised here.",
+            "bn": "তাবারী বলেন, অন্যরা একে ক্বিয়ামতের দিনের কথা ধরেছেন। এটা কাতাদার মত। কাফির দুনিয়ায় আল্লাহর নাফরমানির ওপর ঝুঁকে ছিল, তাই সেদিন আল্লাহ তাকে মুখের ভরে একত্র করবেন। আর মুমিন আল্লাহর আনুগত্যে কাজ করেছে, তাকে একত্র করা হবে সেই আনুগত্যের ওপরেই। বাগাভী তাঁর থেকেই বর্ণনা করেন, ক্বিয়ামতের দিন মুমিন সোজা হয়ে চলবে। মুখের ভরে একত্র করার কথা কুরআন ২৫:৩৪ আয়াতেও বলেছে, আর মুখের ভরে টেনে নেওয়ার কথা ৫৪:৪৮ আয়াতে। কাতাদার ব্যাখ্যায় সেদিনের চলার অভ্যাসটা গড়ে উঠেছিল এখানেই।"
+          },
+          {
+            "en": "Ibn Kathir joins the two views: this is their likeness in the world, and so they will be in the Hereafter. The believer is gathered walking upright on a straight path that opens onto the wide Garden, the disbeliever walking on his face to the Fire; here he quotes 37:22 and 37:23. He also cites the hadith of Anas (RA), found in al-Bukhari (4760) and Muslim (2806), about Allah's power to make people walk on their faces. The reflection on 17:97 gives it in full. These commentaries attach no other hadith to the verse.",
+            "bn": "ইবন কাসীর দুটি মতকে জুড়ে দেন: দুনিয়ায় এ-ই তাদের দৃষ্টান্ত, আখিরাতেও তারা এমনই হবে। মুমিন সোজা হয়ে সরল পথে চলবে, সে পথ গিয়ে মিলবে প্রশস্ত জান্নাতে। আর কাফির মুখের ভরে চলবে আগুনের দিকে। এখানে তিনি ৩৭:২২ ও ৩৭:২৩ উদ্ধৃত করেন। তিনি আনাস (রাঃ)-এর হাদিসও আনেন, যা আছে বুখারী (৪৭৬০) ও মুসলিমে (২৮০৬)। তার বিষয়, মানুষকে মুখের ভরে চালানোর ক্ষমতা আল্লাহর আছে। পুরো হাদিসটি আছে ১৭:৯৭ আয়াতের আলোচনায়। এ তাফসীরগুলো আয়াতটির সঙ্গে আর কোনো হাদিস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Did It Mean Particular Men?",
+          "bn": "নির্দিষ্ট কেউ, নাকি সবাই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also passes on names. Ibn 'Abbas (RA) and al-Kalbi are reported to have said that the one on his face is Abu Jahl and the upright one is the Messenger of Allah ﷺ. Others said the upright one is Abu Bakr (RA), or Hamzah (RA), or 'Ammar ibn Yasir (RA), and 'Ikrimah's name stands beside the last. He then records the view that the verse is general, for any disbeliever and any believer. At-Tabari, as-Sa'di and Ibn Kathir name nobody here, and this page does not settle it.",
+            "bn": "কুরতুবী কয়েকটি নামও উল্লেখ করেন। ইবন আব্বাস (রাঃ) ও কালবী থেকে বর্ণিত, মুখের ভরে চলা লোকটি আবু জাহল, আর সোজা হয়ে চলা মানুষটি আল্লাহর রাসূল ﷺ। কেউ বলেছেন, সোজা মানুষটি আবু বকর (রাঃ), কেউ বলেছেন হামযা (রাঃ), কেউ বলেছেন আম্মার ইবন ইয়াসির (রাঃ)। শেষ নামটির পাশে আছে ইকরিমার নাম। এরপর তিনি এ মতও আনেন যে আয়াতটি সাধারণ, যেকোনো কাফির আর যেকোনো মুমিনের কথা। তাবারী, সা'দী আর ইবন কাসীর এখানে কারও নাম নেননি। এ আলোচনাও কোনো একটিকে বেছে নেয় না।"
+          },
+          {
+            "en": "The general view and as-Sa'di's comment picture the lost man differently from within. In the first, as al-Qurtubi gives it, he does not know whether he is on truth or on falsehood. In as-Sa'di's, his heart has been turned over, so that truth has become falsehood to him, and falsehood truth. The first man is unsure of his road. The other is sure, and wrong. Walking further will not tell either of them. Setting the two side by side is our own step.",
+            "bn": "পথহারা মানুষটার ভেতরের ছবি সাধারণ মতটিতে একরকম, সা'দীর কথায় আরেকরকম। কুরতুবী যেভাবে প্রথমটি আনেন, তাতে সে জানেই না সে হকের ওপর আছে, না বাতিলের ওপর। সা'দীর ব্যাখ্যায় তার অন্তর উল্টে গেছে। হক তার কাছে হয়ে গেছে বাতিল, আর বাতিল হয়ে গেছে হক। একজন নিজের রাস্তা নিয়ে অনিশ্চিত। অন্যজন নিশ্চিত, কিন্তু ভুল। আরও খানিকটা হাঁটলেও দুজনের কেউ তা টের পাবে না। দুটিকে পাশাপাশি রাখার কাজটা আমাদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Settled at a Glance",
+          "bn": "একবার তাকালেই উত্তর মেলে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di begins from the question itself, which of the two men is better guided, and describes the second in three steps: he knows the truth, he prefers it, and he acts on it, walking the straight path in his words, his deeds and all his states. Knowing comes first, yet it is not the walk. Between knowing and doing stands preferring, which we might put as wanting the truth more than whatever it will cost.",
+            "bn": "সা'দী শুরু করেন মূল প্রশ্ন দিয়েই: দুজনের কে বেশি সঠিক পথে? দ্বিতীয়জনের বর্ণনা তিনি দেন তিনটি ধাপে। সে হক জানে, হককে প্রাধান্য দেয়, আর সে অনুযায়ী আমল করে। কথায়, কাজে, সব অবস্থায় সে সরল পথে চলে। জানা আসে সবার আগে, কিন্তু জানা মানেই চলা নয়। জানা আর করার মাঝখানে আছে প্রাধান্য দেওয়া। আমাদের ভাষায় বললে, সত্যের জন্য যা ছাড়তে হবে, তার চেয়ে সত্যকে বেশি চাওয়া।"
+          },
+          {
+            "en": "The verse gives no answer, and as-Sa'di's comment shows why a listener hardly needs one: merely by looking at the state of these two men, the difference between them is known, and who is guided and who astray. Then he adds a sentence that reaches far beyond this verse: states are a greater witness than words. 6:122 puts a like question, about light and darkness, and 39:24 leaves its second half unsaid. Here both halves are spoken, and only the answer is left to us.",
+            "bn": "আয়াত নিজে উত্তর দেয় না। সা'দীর কথা থেকে বোঝা যায়, শ্রোতার তা তেমন দরকারও হয় না। এ দুজনের অবস্থার দিকে শুধু তাকালেই তফাত ধরা পড়ে, কে হেদায়েত পেয়েছে আর কে পথ হারিয়েছে তা-ও জানা হয়ে যায়। এরপর তিনি এমন একটি কথা বলেন, যা এ আয়াত ছাড়িয়ে বহুদূর যায়: মুখের কথার চেয়ে অবস্থাই বড় সাক্ষী। ৬:১২২ আয়াতেও এমন প্রশ্ন আছে, আলো আর অন্ধকার নিয়ে। ৩৯:২৪ আয়াতে প্রশ্নের দ্বিতীয় অর্ধেক উহ্য। এখানে দুই অর্ধেকই বলা হয়েছে, শুধু উত্তরটা আমাদের ওপর ছেড়ে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Verdict on Any Body",
+          "bn": "কারও শরীর নিয়ে রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The picture is about the heart, not about legs or eyes. Upright here is not praise for a healthy body, and the man on his face is not a person who is blind or who cannot walk. The explanations quoted above describe someone who does not look at his road and does not know where it goes. As-Sa'di's three steps, knowing the truth, preferring it and acting on it, ask for no particular body. Someone who has never taken a step can be walking upright on this path, and a strong walker can be far from it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ ছবি অন্তরের, পা বা চোখের নয়। এখানে সোজা হয়ে চলা মানে সুস্থ শরীরের প্রশংসা নয়। আর যে মুখের ভরে চলছে, সে এমন কেউ নয় যিনি চোখে দেখেন না বা হাঁটতে পারেন না। উপরের ব্যাখ্যাগুলোতে সে এমন একজন, যে নিজের রাস্তার দিকে তাকায় না, রাস্তা কোথায় যায় তা-ও জানে না। সা'দীর তিনটি ধাপ, হক জানা, তাকে প্রাধান্য দেওয়া আর সে অনুযায়ী আমল করা, এর জন্য বিশেষ কোনো শরীর লাগে না। যিনি জীবনে এক কদমও হাঁটেননি, তিনিও এ পথে সোজা হয়ে চলতে পারেন। আর যার পায়ে খুব জোর, সে থাকতে পারে এ পথ থেকে অনেক দূরে।"
+          },
+          {
+            "en": "3:191 praises those who remember Allah standing, sitting and on their sides. The link to this verse is ours, but it guards the reading: whoever prays from a chair or a bed is not, for that reason, the man on his face. The reflections on 11:24 and 16:76 say the same about sight, hearing and speech. No one may use this verse to pity, mock or measure a person who moves with a wheelchair, a stick or another's arm. What we owe such a person is respect, and a way in that they can use.",
+            "bn": "৩:১৯১ তাঁদের প্রশংসা করে, যাঁরা দাঁড়িয়ে, বসে আর শুয়ে আল্লাহকে স্মরণ করেন। এ আয়াতের সঙ্গে এই যোগটা আমাদের, তবে এতে ভুল বোঝার পথ বন্ধ হয়। যিনি চেয়ারে বসে বা বিছানায় শুয়ে নামাজ পড়েন, সে কারণে তিনি মুখের ভরে চলা মানুষটি নন। দেখা, শোনা আর কথা বলা নিয়ে একই কথা আছে ১১:২৪ ও ১৬:৭৬ আয়াতের আলোচনায়। যিনি হুইলচেয়ারে, লাঠিতে বা অন্যের হাত ধরে চলেন, এ আয়াত দিয়ে তাঁকে করুণা করা, বিদ্রূপ করা বা মাপার অধিকার কারও নেই। আমাদের কাছে তাঁর পাওনা সম্মান, আর এমন প্রবেশপথ যা তিনি ব্যবহার করতে পারেন।"
+          },
+          {
+            "en": "Nor does the verse license anything against any living person or community. The commentaries read it as a likeness for the disbeliever and the believer, and it hands the listener no list of living names. Nobody alive has reached the end of his road, and whoever is looking down today may lift his head tomorrow. No one is entitled to point at a neighbour, a relative or another people and say: there goes the man on his face. The question is first of all for the person who hears it.",
+            "bn": "জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধেও এ আয়াত কোনো কিছুর অনুমতি দেয় না। তাফসীরগুলো একে কাফির আর মুমিনের দৃষ্টান্ত হিসেবে পড়ে, কিন্তু শ্রোতার হাতে জীবিত মানুষের কোনো তালিকা তুলে দেয় না। যারা বেঁচে আছে, তাদের কারও পথই এখনো শেষ হয়নি। আজ যার মাথা নিচু, কাল সে মাথা তুলতে পারে। কোনো প্রতিবেশী, আত্মীয় বা অন্য জনগোষ্ঠীর দিকে আঙুল তুলে কেউ বলতে পারে না, ওই যাচ্ছে মুখের ভরে চলা লোকটা। প্রশ্নটা সবার আগে তার জন্য, যে তা শোনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lifting My Own Head",
+          "bn": "নিজের মাথাটা তোলা"
+        },
+        "p": [
+          {
+            "en": "So the use of the verse is to ask about my own walk. A day can be full of movement, work, errands, talk and scrolling, without the head being lifted once to ask where it is all going. The man in the picture is walking too, and walking can feel like proof that all is well. The directions al-Qurtubi and at-Tabari name make a simple check. What lies ahead if I carry on like this? What is on my right and my left that I have stopped noticing?",
+            "bn": "তাহলে এ আয়াতের কাজ হলো আমার নিজের চলা নিয়ে প্রশ্ন তোলা। কাজ, দৌড়ঝাঁপ, কথাবার্তা আর মোবাইলে চোখ রেখে গোটা দিন কেটে যেতে পারে, অথচ সব মিলিয়ে কোথায় যাচ্ছি তা দেখতে একবারও মাথা তোলা হয় না। ছবির মানুষটাও কিন্তু চলছে, আর চলতে থাকলেই মনে হয় সব ঠিক আছে। কুরতুবী আর তাবারী যে দিকগুলোর নাম নেন, তা দিয়ে সহজেই নিজেকে যাচাই করা যায়। এভাবে চললে সামনে কী আছে? আমার ডানে আর বাঁয়ে কী আছে, যা আর চোখেই পড়ে না?"
+          },
+          {
+            "en": "Ibn Kathir's remark gives the second check. Is the road straight, meaning is this what Allah has asked for, or only what everyone around me does? And am I straight on it, the same in private as in company? As-Sa'di would look for the answer in my state, not in my claims. Lifting the head can begin with one truth I already know and have not yet preferred, one act this week that follows it, and 1:6 recited slowly, by someone who knows he needs the road.",
+            "bn": "দ্বিতীয় যাচাইটা আসে ইবন কাসীরের কথা থেকে। রাস্তাটা কি সোজা? মানে, এটা কি আল্লাহ চেয়েছেন, নাকি আশপাশের সবাই করে বলেই আমিও করি? আর সে রাস্তায় আমি নিজে কি সোজা, একা থাকলে যেমন, মানুষের সামনেও তেমন? সা'দীর কথা মানলে উত্তর খুঁজতে হবে আমার অবস্থায়, মুখের দাবিতে নয়। মাথা তোলার শুরুটা হতে পারে এমন একটি সত্য দিয়ে, যা জানি কিন্তু এখনো প্রাধান্য দিইনি। এ সপ্তাহে সে অনুযায়ী একটি কাজ। আর ১:৬ আয়াতটি ধীরে ধীরে পড়া, এমন মানুষের মতো যে জানে পথটা তার দরকার।"
+          }
+        ]
+      }
+    ]
+  },
   "67:24": {
     "sections": [
       {

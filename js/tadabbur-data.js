@@ -65073,6 +65073,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Feed the person who has nothing, relative or stranger, and never mistake his place in the dust for his place with Allah.",
     "lessonBn": "যার কিছুই নেই, সে আত্মীয় হোক বা অচেনা, তাকে খাওয়ান। ধুলোয় তার জায়গা দেখে আল্লাহর কাছে তার জায়গা মাপতে যাবেন না।"
+  },
+  "67:22": {
+    "reflectionEn": "Two people are on the move. One goes along with his face bent to the ground, seeing nothing ahead, nothing to the right or the left, never sure that the next step will not bring him down. The other walks upright on a road without a bend. Which of them is better guided? The verse asks and does not answer, because one look is enough. It is a picture of hearts, not of legs or eyes: someone who cannot take a single step may be far along this road, and someone who runs may be lost. So I turn the question on my own days. Do I know where my habits are carrying me, or have I simply not lifted my head to look?",
+    "reflectionBn": "দুজন মানুষ চলছে। একজনের মুখ মাটির দিকে ঝুঁকে আছে। সামনে কী, ডানে-বাঁয়ে কী, কিছুই সে দেখে না। পরের কদমেই হোঁচট খাবে কি না, তা-ও জানে না। অন্যজন সোজা হয়ে চলছে এমন রাস্তায়, যেখানে কোনো বাঁক নেই। কে বেশি সঠিক পথে? আয়াত প্রশ্নটা রাখে, উত্তর দেয় না, কারণ একবার তাকালেই বোঝা যায়। এ ছবি অন্তরের, পা বা চোখের নয়। যিনি এক কদমও হাঁটতে পারেন না, তিনি হয়তো এ পথে অনেক দূর এগিয়ে গেছেন। আর যে দৌড়ায়, সে হয়তো পথই হারিয়েছে। তাই প্রশ্নটা নিজের দিনগুলোর দিকে ফেরাই। আমার অভ্যাসগুলো আমাকে কোথায় নিয়ে যাচ্ছে, আমি কি জানি? নাকি মাথা তুলে দেখাই হয়নি?",
+    "pointsEn": [
+      "If I keep living exactly as I did this week, where will I be in ten years, and before Allah?",
+      "What have I stopped noticing on my right and my left because my head has been down?",
+      "Which truth do I already know but do not yet prefer to what it would cost me?",
+      "Is there somewhere I am on a good road but walking it crookedly, for people's eyes or out of habit?",
+      "Have I ever judged someone's faith or worth by what their body can or cannot do?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে যেভাবে কেটেছে, ঠিক সেভাবেই চললে দশ বছর পরে আমি কোথায় থাকব? আর আল্লাহর সামনে?",
+      "মাথা নিচু করে চলতে চলতে ডানে-বাঁয়ের কোন জিনিসগুলো আর আমার চোখেই পড়ে না?",
+      "কোন সত্যটা আমি জানি, কিন্তু তার জন্য যা ছাড়তে হবে তার চেয়ে সত্যটাকে এখনো বেশি ভালোবাসতে পারিনি?",
+      "এমন কোনো ভালো পথ কি আছে, যেখানে আমি আছি ঠিকই, কিন্তু চলছি বাঁকা হয়ে, মানুষকে দেখাতে বা নিছক অভ্যাসে?",
+      "কারও শরীর কী পারে আর কী পারে না, তা দেখে কি কখনো তার ঈমান বা মর্যাদা মেপেছি?"
+    ],
+    "lessonEn": "Lift your head and check where your life is heading, then walk the straight road honestly, and never read anyone's guidance from their body.",
+    "lessonBn": "মাথা তুলে দেখুন জীবনটা কোন দিকে যাচ্ছে, তারপর সরল পথে সততার সঙ্গে চলুন। আর কারও শরীর দেখে তার হেদায়েত মাপবেন না।"
   }
 };
 
