@@ -61793,6 +61793,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When Allah gives you exactly what you asked for, keep the thanks whole: honour the people who helped, but give no one a share in what He alone gave.",
     "lessonBn": "আল্লাহ যখন ঠিক যা চেয়েছিলেন তা-ই দেন, শুকরিয়াটা অটুট রাখুন। যারা সাহায্য করেছে তাদের সম্মান দিন, কিন্তু যা তিনি একাই দিয়েছেন তাতে কাউকে ভাগ দেবেন না।"
+  },
+  "8:7": {
+    "reflectionEn": "Two parties were on the road that season: a caravan full of goods, lightly guarded, and an army with its weapons. Allah promised the believers that one of them would be theirs. The promise, as the verse words it, does not say which. They hoped for the party without thorns, as people with little in hand would. The verse tells their wish, then sets beside it what Allah willed: to make the truth plain by His words. I know the space between those two. I am given something good to hope for, and I quietly decide what shape it should take. Then it comes in a heavier shape, and I wonder whether it came at all. Can I hold the promise and leave its shape to Him?",
+    "reflectionBn": "সে মৌসুমে পথে ছিল দুটি দল। একটি মালামালে ভরা কাফেলা, পাহারায় অল্প কজন মানুষ। অন্যটি অস্ত্রে সাজানো বাহিনী। আল্লাহ মুমিনদের কথা দিলেন, এর একটি তোমাদের হবে। কোনটি, আয়াতের ভাষায় তা বলা নেই। তাঁরা চাইলেন কাঁটাহীন দলটি। হাতে যাদের সম্বল সামান্য, তারা তো এমনটাই চাইবে। আয়াত তাঁদের সেই চাওয়াটুকু জানায়, তারপর পাশে রাখে আল্লাহ যা চেয়েছিলেন: নিজের বাণী দিয়ে সত্যকে প্রকাশ্য করে দেওয়া। এই দুইয়ের মাঝখানের জায়গাটা আমার চেনা। ভালো কিছুর আশা পাই, আর মনে মনে ঠিক করে ফেলি সেটা দেখতে কেমন হবে। তারপর তা আসে আরও ভারী চেহারায়, আর আমি ভাবি, আদৌ এল কি? প্রতিশ্রুতিটা আঁকড়ে ধরে তার চেহারাটা কি তাঁর হাতে ছেড়ে দিতে পারি?",
+    "pointsEn": [
+      "What good am I hoping for right now, and have I already decided the only shape in which I will accept it?",
+      "Which answer to a prayer did I nearly miss because it came looking harder than what I had asked for?",
+      "When I have little in hand, do I tell Allah my need plainly, or do I act as if I had no wishes at all?",
+      "What did something I would gladly have avoided end up making clear to me?",
+      "Is there a promise already kept in my life that I am walking past while I reach for the next thing?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে আমি কোন কল্যাণের আশায় আছি? সেটা কোন চেহারায় এলে তবেই মেনে নেব, তা কি আগেই ঠিক করে রেখেছি?",
+      "কোন দোয়ার জবাব আমার চোখ এড়িয়ে যাচ্ছিল, কারণ যা চেয়েছিলাম তার চেয়ে কঠিন চেহারায় সেটা এসেছিল?",
+      "হাতে যখন সামান্যই থাকে, আমি কি আল্লাহকে আমার অভাবের কথা সোজাসুজি বলি, নাকি ভান করি যে আমার কোনো চাওয়াই নেই?",
+      "যে জিনিস এড়াতে পারলে খুশি হতাম, তা শেষ পর্যন্ত আমার কাছে কোন সত্যটা পরিষ্কার করে দিয়েছে?",
+      "আমার জীবনে কি এমন কোনো প্রতিশ্রুতি আছে, যা আগেই পূরণ হয়ে গেছে, অথচ পরের জিনিসের দিকে হাত বাড়াতে গিয়ে আমি তা খেয়ালই করছি না?"
+    ],
+    "lessonEn": "Wish for the easier way if you need it, and tell Allah so; then hold on to His promise and leave the shape it takes to Him.",
+    "lessonBn": "প্রয়োজন হলে সহজ পথটাই চান, আল্লাহকে সে কথা বলুনও। তারপর তাঁর প্রতিশ্রুতি আঁকড়ে ধরুন, আর তা কোন চেহারায় আসবে, সেটা তাঁর হাতে ছেড়ে দিন।"
   }
 };
 

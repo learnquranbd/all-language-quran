@@ -455,6 +455,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Wish Beside a Will",
+          "bn": "এক চাওয়ার পাশে আরেক চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa-idh ya'idukumu Allahu ihda t-ta'ifatayni annaha lakum: and when Allah promised you one of the two parties, that it would be yours. At-Tabari supplies the verb that the opening idh, when, leaves unsaid: remember, O people. The Muyassar addresses it to those who had been arguing, so the verse follows straight on from 8:6, where some disputed over the march to Badr. The reflection on 8:6 tells that part of the story. This verse steps back from the argument and recalls what they had been promised.",
+            "bn": "ওয়া ইয ইয়াইদুকুমুল্লাহু ইহদাত তাইফাতাইনি আন্নাহা লাকুম: আর যখন আল্লাহ তোমাদের কথা দিলেন যে দুই দলের একটি তোমাদের হবে। শুরুর 'ইয' মানে যখন। এর আগে যে ক্রিয়াটি মুখে বলা হয়নি, তাবারী তা ধরিয়ে দেন: স্মরণ করো, হে লোকেরা। মুয়াসসারের মতে ডাকটা তাঁদের প্রতি, যাঁরা তর্ক করছিলেন। আয়াতটি তাই ৮:৬ আয়াতেরই পরের কথা, যেখানে বদরের পথে যাওয়া নিয়ে কেউ কেউ তর্ক করেছিলেন। সে অংশের আলোচনা ৮:৬ আয়াতের পাতায় আছে। এ আয়াত তর্ক থেকে এক পা পিছিয়ে মনে করিয়ে দেয়, তাঁদের কী কথা দেওয়া হয়েছিল।"
+          },
+          {
+            "en": "Its 23 Arabic words fall into two halves, and each half has its own verb of wanting. In the first, tawadduna, you wished: the believers hoped that the party without shawka would be theirs. In the second, yuridu, Allah willed: to establish the truth by His words and to cut off the root of the disbelievers. The two stand side by side, joined by a plain and. The verse puts no word of blame on the wish itself. 8:8 goes on to state the purpose of what Allah willed.",
+            "bn": "আরবিতে আয়াতটি ২৩ শব্দের। এর দুটি ভাগ, আর দুই ভাগেই আছে চাওয়ার একটি করে ক্রিয়া। প্রথম ভাগে তাওয়াদ্দূনা, তোমরা চাইছিলে: মুমিনদের আশা ছিল, শাওকাহীন দলটিই যেন তাঁদের হয়। দ্বিতীয় ভাগে ইউরীদু, আল্লাহ চাইলেন: নিজের বাণী দিয়ে সত্যকে প্রতিষ্ঠিত করতে, আর কাফিরদের মূল কেটে দিতে। দুটো কথা পাশাপাশি, মাঝখানে শুধু একটি 'আর'। সেই চাওয়ার উপর আয়াত কোনো দোষ চাপায়নি। আল্লাহ যা চাইলেন তার উদ্দেশ্য কী ছিল, তা বলে পরের আয়াত ৮:৮।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Two Parties Were Meant",
+          "bn": "দুই দল বলতে কারা"
+        },
+        "p": [
+          {
+            "en": "Ta'ifa is a group or party; at-Tabari glosses it with firqa. The commentaries read here agree on who the two were. At-Tabari describes them as the party of Abu Sufyan ibn Harb with the trading caravan, and the party of idolaters who set out from Makkah to protect it. Qatada, whom he quotes, and al-Baghawi put a leader's name to each: Abu Sufyan with the caravan, Abu Jahl with the force from Quraysh. The Muyassar tells them apart by what each held out: the caravan and the provisions it carried, or the fighting force, which meant battle and victory over the enemy.",
+            "bn": "তাইফা মানে দল বা গোষ্ঠী। তাবারী এর অর্থ করেন ফিরকা। দুই দল কারা, এ নিয়ে এখানে দেখা তাফসীরগুলো একমত। তাবারীর বর্ণনায় একটি আবু সুফিয়ান ইবন হারব আর তাঁর বাণিজ্য কাফেলার দল। অন্যটি মুশরিকদের সেই দল, যারা কাফেলা বাঁচাতে মক্কা থেকে বেরিয়েছিল। তাবারীর উদ্ধৃত কাতাদা, আর বাগাভী নিজেও, দুই দলের নেতার নাম বলে দেন: কাফেলার সঙ্গে আবু সুফিয়ান, কুরাইশের বাহিনীর সঙ্গে আবু জাহল। মুয়াসসার দুটিকে আলাদা করে কোনটিতে কী মিলত তা দিয়ে: একদিকে কাফেলা আর তার বয়ে আনা জীবিকা, অন্যদিকে যোদ্ধার দল, অর্থাৎ শত্রুর সঙ্গে লড়াই ও বিজয়।"
+          },
+          {
+            "en": "Al-Baghawi counts forty riders with the caravan, which was carrying a great deal of trade. As-Sa'di puts the force from Makkah at nearly a thousand, with abundant weapons, horses and men. Then annaha lakum, that it is yours, says what the promise was. At-Tabari explains it: what is with them is booty for you. The promise is for one party, and as the verse words it, it does not say which.",
+            "bn": "বাগাভীর হিসাবে কাফেলার সঙ্গে ছিল চল্লিশজন আরোহী, আর তাতে ছিল প্রচুর বাণিজ্যের মাল। সা'দীর হিসাবে মক্কার বাহিনী প্রায় এক হাজারের, সঙ্গে অঢেল অস্ত্র, ঘোড়া আর লোকবল। এরপর আন্নাহা লাকুম, তা তোমাদের, জানিয়ে দেয় কথাটা কী ছিল। তাবারীর ব্যাখ্যায়: তাদের সঙ্গে যা আছে, তা তোমাদের জন্য গনীমত। প্রতিশ্রুতি একটি দলের। কোনটি, আয়াতের ভাষায় তা বলা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Promise Reached Them",
+          "bn": "প্রতিশ্রুতি কখন এসে পৌঁছাল"
+        },
+        "p": [
+          {
+            "en": "When did it come? The accounts differ, and at-Tabari, who carries several of them, does not choose. In al-'Awfi's report from Ibn 'Abbas, Jibril brought this very verse before they left Madinah, when the caravan was nearing Badr. In Ibn Ishaq's, the Prophet ﷺ speaks of the promise on the road, after news came that Quraysh had marched. Ibn Jurayj places it at Badr. Al-Baghawi has it come once the caravan had already got ahead of them. The difference is left as it stands here; all four put the promise before the battle.",
+            "bn": "কখন এসেছিল এ কথা? বর্ণনাগুলো একরকম নয়। তাবারী এর কয়েকটি এনেছেন, কিন্তু কোনোটি বেছে নেননি। ইবন আব্বাস (রাঃ) থেকে আওফীর বর্ণনায় কাফেলা যখন বদরের কাছাকাছি, তখন মদীনা থেকে বেরোনোর আগেই জিবরীল (আঃ) এই আয়াতটি নিয়ে আসেন। ইবন ইসহাকের বর্ণনায় নবী ﷺ এ প্রতিশ্রুতির কথা বলেন পথে, কুরাইশের বেরিয়ে পড়ার খবর আসার পর। ইবন জুরাইজ ঘটনাটি রাখেন বদরে। বাগাভীর বিবরণে তা আসে কাফেলা তাঁদের পেছনে ফেলে এগিয়ে যাওয়ার পর। এ মতভেদ এখানে যেমন আছে তেমনই রাখা হলো। তবে চারটি বর্ণনাতেই প্রতিশ্রুতি এসেছে যুদ্ধের আগে।"
+          },
+          {
+            "en": "What it did to those who heard it is remembered by one of them. At-Tabari carries through two chains, with no grading of his own, the words of Abu Ayyub (RA): when Allah promised us one of the two parties, either the caravan or the army, our hearts were at ease. In his telling the ease comes with the promise, while both possibilities are still open. 8:6 shows a harder moment of the same march; this report keeps another one.",
+            "bn": "কথাটা শুনে মনের অবস্থা কী হয়েছিল, তা বলেছেন তাঁদেরই একজন। তাবারী দুটি সূত্রে আবু আইয়ুব (রাঃ)-এর কথা এনেছেন, নিজে কোনো মান উল্লেখ করেননি: আল্লাহ যখন আমাদের দুই দলের একটির কথা দিলেন, হয় কাফেলা নয়তো বাহিনী, তখন আমাদের মন শান্ত হয়ে গেল। তাঁর বর্ণনায় এ প্রশান্তি আসে প্রতিশ্রুতির সঙ্গেই, যখন দুটো সম্ভাবনাই খোলা। একই পথচলার কঠিনতর একটি মুহূর্ত দেখায় ৮:৬ আয়াত। এ বর্ণনা ধরে রেখেছে আরেকটি মুহূর্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Thorn Inside Shawka",
+          "bn": "শাওকা শব্দের ভেতরের কাঁটা"
+        },
+        "p": [
+          {
+            "en": "Ghayra dhati sh-shawka, the party without shawka, is the most vivid phrase in the verse. At-Tabari says that shawka comes originally from shawk, thorns. Al-Qurtubi fills in the picture: shawk is the plant that has a sharp point, and from it Arabic says rajulun sha'iku s-silah, a man whose weapon is sharp, a phrase also turned round into shaki s-silah. Abu 'Ubayda, whom he quotes, explains the party without shawka as having no hadd, no edge to it.",
+            "bn": "গাইরা যাতিশ শাওকা, যার শাওকা নেই, আয়াতের সবচেয়ে জীবন্ত কথা এটিই। তাবারী বলেন, শাওকা শব্দটির মূলে আছে শাওক, অর্থাৎ কাঁটা। কুরতুবী ছবিটা পুরো করেন: শাওক হলো ধারালো ডগাওয়ালা গাছ। সেখান থেকেই আরবিতে বলা হয় রাজুলুন শাইকুস সিলাহ, যার অস্ত্র ধারালো। কথাটি উল্টে নিয়ে শাকিস সিলাহও বলা হয়। তিনি আবু উবাইদার উদ্ধৃতি দেন, যাঁর মতে শাওকাহীন দল মানে যার কোনো হাদ্দ বা ধার নেই।"
+          },
+          {
+            "en": "From there the glosses spread a little. In al-Qurtubi shawka is weapons, and he takes from az-Zajjaj the sense of the wish: to win the party that has no weapons with it and no war in it. Al-Baghawi says it is severity and strength, then adds that it is also said to mean weapons. Ibn Zayd, in at-Tabari, says it is the fighting itself. At-Tabari joins two of these: no edge, and no fighting. The verse could have said the caravan; it names it by what it lacked, so the wish is told through the thing they hoped to be spared.",
+            "bn": "সেখান থেকে ব্যাখ্যাগুলো একটু একটু করে ছড়িয়ে যায়। কুরতুবীতে শাওকা মানে অস্ত্র। চাওয়াটার অর্থ তিনি নেন যাজ্জাজ থেকে: যে দলের সঙ্গে অস্ত্র নেই, যার মধ্যে যুদ্ধ নেই, সেটি জিতে নেওয়া। বাগাভী বলেন, শাওকা মানে কঠোরতা ও শক্তি। তারপর যোগ করেন, এর অর্থ অস্ত্রও বলা হয়। তাবারীতে ইবন যায়দের মতে শাওকা হলো খোদ লড়াই। তাবারীর নিজের কথায় এর দুটি মিলে যায়: যার ধার নেই, যার মধ্যে লড়াইও নেই। আয়াত সোজাসুজি 'কাফেলা' বলতে পারত। তা না বলে কাফেলার পরিচয় দিয়েছে তাতে কী নেই, তা দিয়ে। ফলে তাঁরা যা থেকে রেহাই চাইছিলেন, সেটার ভেতর দিয়েই তাঁদের চাওয়াটা বলা হয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "People With Little in Hand",
+          "bn": "হাতে যাদের সম্বল সামান্য"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di gives the reason for the wish, and gives it gently. They loved the caravan, he writes, because the Muslims had little in hand, and because it was without shawka. He has just described how little: a little over 310 men, with seventy camels among them, which they rode by turns and on which they carried their belongings. Al-'Awfi's report gives the number as 313. Need, and the hope of being spared a battle: he sets the two side by side and calls neither a fault.",
+            "bn": "এ চাওয়ার কারণ সা'দী বলেছেন কোমল ভাষায়। তিনি লেখেন, তাঁরা কাফেলাটাই পছন্দ করেছিলেন, কারণ মুসলমানদের হাতে সম্বল ছিল সামান্য, আর কাফেলা ছিল শাওকাহীন। কতটা সামান্য, একটু আগেই তিনি তা দেখিয়েছেন: ৩১০ জনের কিছু বেশি মানুষ, সবার মিলে সত্তরটি উট। সেগুলোতে তাঁরা পালা করে চড়তেন, মালপত্রও বইতেন তাতেই। আওফীর বর্ণনায় সংখ্যাটি ৩১৩। একদিকে অভাব, অন্যদিকে যুদ্ধ থেকে রেহাইয়ের আশা। সা'দী দুটি কারণ পাশাপাশি রাখেন, কোনোটিকেই দোষ বলেন না।"
+          },
+          {
+            "en": "Others say it in fewer words. Ad-Dahhak: they would have loved the caravan to be theirs and the fighting to be turned away from them. Ibn Ishaq: the gain without the war. Through 'Ali ibn Abi Talha, Ibn 'Abbas says the caravan was dearer to them, lighter in shawka and readier as gain. 'Urwa explains how things looked at the start: they set out wanting only Abu Sufyan and the riders with him, and did not think there would be much fighting.",
+            "bn": "অন্যরা একই কথা বলেন আরও অল্প কথায়। দাহহাক: তাঁরা চাইতেন কাফেলাটা তাঁদের হোক, আর লড়াইটা তাঁদের উপর থেকে সরে যাক। ইবন ইসহাক: যুদ্ধ ছাড়াই গনীমত। আলী ইবন আবি তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন, কাফেলাই ছিল তাঁদের কাছে বেশি প্রিয়, তাতে শাওকা কম, আর প্রাপ্তিটাও হাতের কাছে। শুরুতে ব্যাপারটা কেমন লাগছিল, তা বোঝান উরওয়া: তাঁরা বেরিয়েছিলেন শুধু আবু সুফিয়ান আর তাঁর সঙ্গের আরোহীদের উদ্দেশ্যে, বড় কোনো লড়াই হবে বলে ভাবেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Captive Recalls the Promise",
+          "bn": "বন্দির মুখে সেই প্রতিশ্রুতি"
+        },
+        "p": [
+          {
+            "en": "After the battle the same promise was recalled from an unexpected side. Ibn Kathir opens his comment on this verse with the report, from Ahmad; at-Tirmidhi (3080) records it too and calls it hasan sahih: Narrated Ibn 'Abbas: \"When the Messenger of Allah (ﷺ) was finished at Badr, it was said to him: 'You have to get the caravan, you can not settle for less than that.' Al-'Abbas called out while he was bound up: 'There is no use.' He said: 'For Allah, Most High, has promised you one of the two parties, and He gave you what He promised you.' He said: 'He has said the truth.'\"",
+            "bn": "যুদ্ধের পর সেই প্রতিশ্রুতির কথাই আবার উঠল এমন এক দিক থেকে, যেখান থেকে কেউ আশা করেনি। ইবন কাসীর এ আয়াতের আলোচনা শুরু করেন আহমাদ থেকে আনা এ বর্ণনা দিয়ে। তিরমিযীও (৩০৮০) এটি বর্ণনা করেছেন, আর বলেছেন হাসান সহীহ। ইবন আব্বাস (রাঃ) বলেন: \"রাসূলুল্লাহ ﷺ যখন বদর শেষ করলেন, তাঁকে বলা হলো: 'এবার কাফেলাটা ধরুন, তার আগে আর কোনো বাধা নেই।' তখন আব্বাস বাঁধা অবস্থায় তাঁকে ডেকে বললেন: 'তা ঠিক হবে না।' তিনি বললেন: 'কারণ আল্লাহ আপনাকে দুই দলের একটির কথা দিয়েছিলেন, আর যা কথা দিয়েছিলেন তা আপনাকে দিয়ে দিয়েছেন।' তিনি বললেন: 'তুমি সত্য বলেছ।'\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "In the Arabic, al-'Abbas says la yasluhu, it would not be right, and the reply he receives is sadaqta, you have spoken the truth (our translation). He had understood ihda t-ta'ifatayn exactly: one of the two, not both. The armed party had been given, so the promise was already kept, and nothing was left of it to claim against the caravan. The man who pointed this out was, in Ibn Kathir's version, a captive in his bonds, and he was told that he was right.",
+            "bn": "আরবিতে আব্বাস (রাঃ)-এর কথাটি হলো লা ইয়াসলুহু, তা ঠিক হবে না। আর জবাবে তিনি শোনেন সাদাকতা, তুমি সত্য বলেছ (আমাদের অনুবাদ)। ইহদাত তাইফাতাইন কথাটি তিনি ঠিকঠাক বুঝেছিলেন: দুইয়ের একটি, দুটিই নয়। সশস্ত্র দলটি দেওয়া হয়ে গেছে, তাই প্রতিশ্রুতিও পূরণ হয়ে গেছে। সেই কথার জোরে কাফেলার উপর আর কোনো দাবি থাকে না। ইবন কাসীরের আনা বর্ণনায় আছে, যিনি কথাটা ধরিয়ে দিলেন তিনি তখন বাঁধন পরা বন্দি। আর তাঁকে জানানো হলো যে তিনি ঠিকই বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truth Is Always Truth",
+          "bn": "সত্য তো সবসময়ই সত্য"
+        },
+        "p": [
+          {
+            "en": "Wa-yuridu Allahu an yuhiqqa l-haqqa bi-kalimatih: and Allah willed to establish the truth by His words. The verb yuhiqqa and its object al-haqq echo each other, as if to say, to make the truth true. How can that be, when it is true already? Al-Qurtubi answers: the truth is always truth, but making it appear is its establishing, since when it does not appear it resembles falsehood. He takes the clause to mean making Islam manifest. Al-Baghawi says He makes it appear and raises it high; at-Tabari and the Muyassar also name Islam here.",
+            "bn": "ওয়া ইউরীদুল্লাহু আন ইউহিক্কাল হাক্কা বিকালিমাতিহি: আর আল্লাহ চাইলেন নিজের বাণী দিয়ে সত্যকে প্রতিষ্ঠিত করতে। ইউহিক্কা ক্রিয়াটি আর তার পরের আল-হাক্ক একে অন্যের প্রতিধ্বনি, যেন বলা হচ্ছে, সত্যকে সত্য করে তোলা। যা এমনিতেই সত্য, তা আবার সত্য হয় কীভাবে? কুরতুবী জবাব দেন: সত্য সবসময়ই সত্য, তবে তাকে প্রকাশ করাই তাকে প্রতিষ্ঠিত করা, কারণ প্রকাশ না পেলে তা দেখতে মিথ্যার মতো লাগে। তাঁর কাছে কথাটির অর্থ ইসলামকে প্রকাশ্য করে তোলা। বাগাভী বলেন, তিনি সত্যকে প্রকাশ করেন, উঁচু করেন। তাবারী ও মুয়াসসারও এখানে ইসলামের নাম নেন।"
+          },
+          {
+            "en": "By which words? Two answers are given. At-Tabari reads them as His command to the believers to fight, and the Muyassar takes the same line. Al-Qurtubi puts His promise first and points to where he hears it: the greatest blow of 44:16, which he takes here to mean Abu Jahl and his companions, and the words found in 9:33, to make it prevail over all religion. The command he adds second, as something that is said. Al-Baghawi has the same two in the opposite order, the command first and then the promises that had gone before.",
+            "bn": "কোন বাণী দিয়ে? জবাব দুটি। তাবারীর মতে এ বাণী হলো মুমিনদের প্রতি তাঁর লড়াইয়ের আদেশ, মুয়াসসারও একই পথে যায়। কুরতুবী আগে রাখেন তাঁর প্রতিশ্রুতিকে, আর কোথায় তা শোনা যায় তা-ও দেখান। একটি ৪৪:১৬ আয়াতের সবচেয়ে বড় পাকড়াও, এখানে যার অর্থ তিনি ধরেন আবু জাহল ও তার সঙ্গীরা। অন্যটি ৯:৩৩ আয়াতের কথা, যেন তিনি একে সব দীনের উপর বিজয়ী করেন। আদেশের অর্থটি তিনি আনেন পরে, 'বলা হয়' বলে। বাগাভীতেও এই দুটিই আছে, তবে উল্টো ক্রমে: আগে আদেশ, পরে আগেকার প্রতিশ্রুতিগুলো।"
+          },
+          {
+            "en": "On the first answer the truth comes into view through something the believers are told to do; on the second, through something Allah had already said He would do. Both stay open. Either way, the clause sits beside the wish and shows its measure. The caravan would have met a need. As-Sa'di writes that Allah loved for them, and willed, a matter higher than what they loved: that they should win against the force in which the chiefs of the idolaters had marched.",
+            "bn": "প্রথম জবাবে সত্য চোখের সামনে আসে মুমিনদের যা করতে বলা হয়েছে তার ভেতর দিয়ে। দ্বিতীয় জবাবে আসে আল্লাহ যা করবেন বলে আগেই জানিয়েছিলেন, তার ভেতর দিয়ে। দুটোই খোলা থাকল। যেভাবেই পড়ুন, বাক্যটি সেই চাওয়ার পাশে বসে তার মাপটা দেখিয়ে দেয়। কাফেলা পেলে একটা অভাব মিটত। সা'দী লেখেন, তাঁরা যা ভালোবেসেছিলেন, আল্লাহ তাঁদের জন্য ভালোবাসলেন ও চাইলেন তার চেয়ে উঁচু কিছু: যে বাহিনীতে মুশরিকদের বড় বড় নেতা বেরিয়েছিল, তার উপর বিজয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Root, and Whose It Was",
+          "bn": "কাদের মূল, কোন দিনের কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-yaqta'a dabira l-kafirin: and to cut off the root of the disbelievers. What dabir means, the last of a people or their root, is explained in the reflections on 6:45 and 15:66. The question here is who is meant. Ibn Ishaq, in at-Tabari, ties the clause to one event, the blow that fell on the chiefs and leaders of Quraysh on the day of Badr. Al-Baghawi says the disbelievers of the Arabs. At-Tabari's own wording is broader, the root of those who deny Allah's oneness. Ibn Zayd takes it of those killed then, and adds: this was better for you than the caravan.",
+            "bn": "ওয়া ইয়াকতাআ দাবিরাল কাফিরীন: আর কাফিরদের মূল কেটে দিতে। দাবির মানে কোনো দলের শেষজন, নাকি তাদের মূল, সে আলোচনা ৬:৪৫ ও ১৫:৬৬ আয়াতের পাতায় আছে। এখানে প্রশ্ন হলো, কারা উদ্দেশ্য। তাবারীতে ইবন ইসহাক কথাটি একটিমাত্র ঘটনার সঙ্গে জোড়েন: বদরের দিন কুরাইশের সর্দার ও নেতাদের উপর যে আঘাত নেমে এসেছিল। বাগাভী বলেন, আরবের কাফিররা। তাবারীর নিজের ভাষা আরও বিস্তৃত: যারা আল্লাহর একত্ব অস্বীকার করে, তাদের মূল। ইবন যায়দ কথাটি ধরেন সেখানে যারা নিহত হয়েছিল তাদের ব্যাপারে, আর যোগ করেন: তোমাদের জন্য এটা কাফেলার চেয়ে উত্তম ছিল।"
+          },
+          {
+            "en": "This needs saying plainly. The verse speaks of one war with Quraysh, and of two parties on one road. The emigrants had by then been expelled from their homes and their properties; that link to 59:8 is this article's own. The verse tells what Allah willed for them then. It licenses no one to attack, rob or threaten any living person or community, whatever they believe, nor to treat anyone's goods, transport or trade as fair to take. The one who establishes and the one who cuts off, in both verbs, is Allah. Nothing here hands that to a reader.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি কুরাইশের সঙ্গে একটি যুদ্ধের কথা বলে, আর একই পথের দুটি দলের কথা। তার আগেই মুহাজিরদের ঘরবাড়ি ও সম্পদ থেকে বের করে দেওয়া হয়েছিল। ৫৯:৮ আয়াতের সঙ্গে এই যোগ এ লেখার নিজের। তখন আল্লাহ তাঁদের জন্য কী চেয়েছিলেন, আয়াত সে কথাই বলে। আজকের কোনো মানুষ বা সম্প্রদায়ের উপর, তাদের বিশ্বাস যা-ই হোক, হামলা, লুট বা হুমকির কোনো অনুমতি এ আয়াত কাউকে দেয় না। কারও মালামাল, পরিবহন বা ব্যবসা কেড়ে নেওয়াকে বৈধ ভাবার অনুমতিও দেয় না। প্রতিষ্ঠিত করা আর কেটে দেওয়া, দুটি ক্রিয়ারই কর্তা আল্লাহ। পাঠকের হাতে এর কিছুই তুলে দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaving the Shape to Him",
+          "bn": "চেহারাটা তাঁর হাতে ছেড়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends on the surprise of it: Allah showed His servants, in the help He gave the truth, something that had not crossed their minds. Ibn Kathir says that He knows best how matters end, and that He arranged their affair with His good planning even where people love something else in what appears to them. Later in the surah, 8:42 says of the same day that had they made an appointment they would have missed it, but Allah was accomplishing a matter already destined. Setting it beside this verse is this article's own step and does not come from the commentaries read here.",
+            "bn": "সা'দী শেষ করেন এর বিস্ময়টুকু দিয়ে: সত্যকে সাহায্য করে আল্লাহ তাঁর বান্দাদের এমন কিছু দেখালেন, যা তাদের মনেও আসেনি। ইবন কাসীর বলেন, কোন কাজের পরিণাম কী, তা তিনিই সবচেয়ে ভালো জানেন। বান্দারা বাইরে থেকে দেখে অন্য কিছু ভালোবাসলেও তিনিই নিজের সুন্দর ব্যবস্থাপনায় তাঁদের বিষয়টি গুছিয়ে দিয়েছেন। সূরার আরেকটু পরে ৮:৪২ আয়াত সেই দিনের কথাই বলে: আগে থেকে সময় ঠিক করলেও তাঁরা তা রাখতে পারতেন না। কিন্তু আল্লাহ এমন এক কাজ পূর্ণ করছিলেন, যা আগেই স্থির হয়ে ছিল। আয়াত দুটি পাশাপাশি রাখা এ লেখার নিজের কাজ, এখানে দেখা তাফসীরগুলোর নয়।"
+          },
+          {
+            "en": "A person in need, then, may hope for the easier way. The Companions did, and the verse records their hope without a harsh word for it. And a promise of Allah can be kept in a form nobody would have chosen. The practice is easy to state: ask Him for what you need, by its name, and then leave the form with Him. If the answer turns out heavier than the request, look for what it is making plain before deciding that nothing came.",
+            "bn": "অভাবী মানুষ তাই সহজ পথের আশা করতেই পারে। সাহাবীরাও করেছিলেন, আর আয়াতটি তাঁদের সে আশার কথা জানায় কোনো কড়া কথা ছাড়াই। আবার আল্লাহর প্রতিশ্রুতি এমন চেহারায় পূরণ হতে পারে, যা কেউ নিজে থেকে বেছে নিত না। অভ্যাসটা মুখে বলা সহজ: যা দরকার, নাম ধরে তাঁর কাছে চান, তারপর সেটা কোন চেহারায় আসবে তা তাঁর উপর ছেড়ে দিন। জবাবটা চাওয়ার চেয়ে ভারী হলে আগে খুঁজে দেখুন তা কোন সত্য পরিষ্কার করছে। কিছুই আসেনি, এ রায় তার আগে দেবেন না।"
+          },
+          {
+            "en": "What am I hoping for so narrowly that I would not recognise it in another form? When something harder came in place of what I asked, did I stop to see what it had made clear, or only count what I had missed? And is there a promise already kept in my life that I need someone to point out to me, as a bound man once did at Badr?",
+            "bn": "কোন জিনিসের আশা আমি এত সরু করে ধরে রেখেছি যে অন্য চেহারায় এলে চিনতেই পারব না? যা চেয়েছিলাম তার জায়গায় যখন কঠিন কিছু এসেছে, তখন কি থেমে দেখেছি তা কী পরিষ্কার করে দিল, নাকি শুধু হিসাব করেছি কী হাতছাড়া হলো? আর আমার জীবনে কি এমন কোনো পূরণ হওয়া প্রতিশ্রুতি আছে, যা কারও ধরিয়ে দেওয়া দরকার, যেমন বদরে একদিন ধরিয়ে দিয়েছিলেন বাঁধন পরা এক মানুষ?"
+          }
+        ]
+      }
+    ]
+  },
   "8:9": {
     "sections": [
       {
