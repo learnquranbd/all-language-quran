@@ -65567,6 +65567,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every skill that keeps people safe is a favour Allah taught; thank Him for the ones that shield you, and let your own skill be a shield for someone else.",
     "lessonBn": "যে দক্ষতা মানুষকে নিরাপদ রাখে, তা আল্লাহরই শেখানো নিয়ামত। যা আপনাকে আগলে রাখে তার জন্য শোকর করুন, আর নিজের দক্ষতাকে করে তুলুন অন্য কারও ঢাল।"
+  },
+  "18:58": {
+    "reflectionEn": "I know what I earned this week, and I know that nothing fell on me for it. It would be easy to read that quiet as a verdict in my favour. This verse reads it for me. My Lord is the Forgiving, the possessor of mercy. Had He taken people at once for what they earned, the punishment would have been hurried to them. So the quiet does not prove me right. It is time, given to me by the One I disobeyed. And the time has an end: an appointment, with no refuge from it. Yet the refuge I would look for on that day is already named in the verse's first words. What keeps me from turning to Him now?",
+    "reflectionBn": "এ সপ্তাহে আমি কী কামাই করেছি, আমি জানি। এ-ও জানি, তার জন্য আমার উপর কিছু এসে পড়েনি। এই নীরবতাকে নিজের পক্ষের রায় ভেবে নেওয়া সহজ। আয়াতটি আমাকে অন্য কথা বলে। আমার রব ক্ষমাশীল, রহমতের অধিকারী। কামাইয়ের জন্য তিনি যদি মানুষকে সঙ্গে সঙ্গে ধরতেন, আযাব তাড়াতাড়িই এসে যেত। তাই কিছু ঘটেনি মানে এই নয় যে আমি ঠিক ছিলাম। এ হলো সময়, যাঁর নাফরমানি করেছি তাঁরই দেওয়া। আর এ সময়ের শেষ আছে: এক নির্ধারিত ক্ষণ, যা থেকে কোনো আশ্রয় নেই। অথচ সেদিন যে আশ্রয় খুঁজব, আয়াতের প্রথম কথাতেই তাঁর নাম বলা আছে। এখনই তাঁর দিকে ফিরতে আমাকে আটকাচ্ছে কী?",
+    "pointsEn": [
+      "What have I lately taken as a sign that Allah is pleased with me, when it may only be time to put something right?",
+      "Which sin have I stopped worrying about simply because nothing happened after it?",
+      "If I knew that this week's calm was given to me for turning back, what would I do first?",
+      "When someone is struck by hardship, do I look for what they did to deserve it, or for what I can do to help?",
+      "Where do I run when I feel guilty: into being busy, into excuses, or to my Lord?"
+    ],
+    "pointsBn": [
+      "ইদানীং কোন জিনিসকে আমি আল্লাহর সন্তুষ্টির চিহ্ন ভেবে নিয়েছি, অথচ তা হয়তো কিছু একটা ঠিক করে নেওয়ার জন্য দেওয়া সময়?",
+      "কোন গুনাহ নিয়ে আমার আর চিন্তা হয় না, শুধু এই কারণে যে তার পরে কিছু ঘটেনি?",
+      "যদি জানতাম এ সপ্তাহের শান্তিটুকু আমাকে দেওয়া হয়েছে ফিরে আসার জন্য, তবে সবার আগে কী করতাম?",
+      "কারও উপর বিপদ এলে আমি কি খুঁজি সে কী দোষ করেছিল, নাকি ভাবি আমি কীভাবে তার পাশে দাঁড়াতে পারি?",
+      "মনে অপরাধবোধ জাগলে আমি কোথায় পালাই: ব্যস্ততায়, অজুহাতে, নাকি আমার রবের কাছে?"
+    ],
+    "lessonEn": "The quiet after a wrong is mercy, not approval. Use the time you have been given to turn back to the Forgiving, before the appointment from which there is no refuge.",
+    "lessonBn": "অন্যায়ের পর কিছু না ঘটা আল্লাহর রহমত, তাঁর সম্মতি নয়। যে সময়টুকু পেয়েছেন তা কাজে লাগিয়ে ক্ষমাশীল রবের দিকে ফিরে আসুন, সেই নির্ধারিত সময়ের আগেই, যা থেকে কোনো আশ্রয় নেই।"
   }
 };
 

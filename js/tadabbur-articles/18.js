@@ -5847,6 +5847,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:58": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Locked Hearts",
+          "bn": "বন্ধ অন্তরের পরেই যে নাম"
+        },
+        "p": [
+          {
+            "en": "Wa-rabbuka al-ghafuru dhu r-rahma: and your Lord is the Forgiving, the possessor of mercy. The preceding verse, 18:57, ends on people who will never be guided, however they are called, and its own reflection tells of their covered hearts. The very next words name the Lord by forgiveness and by mercy. That step, from closed hearts straight to these two names, is this article's own remark. Ibn Kathir hears them as spoken to the Prophet ﷺ: your Lord, O Muhammad, is forgiving, and His mercy is wide.",
+            "bn": "ওয়া রাব্বুকাল গাফূরু যুর রাহমাহ: আর আপনার রব ক্ষমাশীল, রহমতের অধিকারী। আগের আয়াত ১৮:৫৭ শেষ হয়েছে এমন মানুষদের কথায়, যাদের যতই ডাকা হোক, তারা আর হিদায়াত পাবে না। তাদের ঢাকা পড়া অন্তরের কথা সে আয়াতের আলোচনাতেই আছে। ঠিক তার পরের শব্দগুলোতেই রবের পরিচয় এল ক্ষমা আর রহমত দিয়ে। বন্ধ অন্তর থেকে সোজা এ দুটি নামে চলে আসা, এটুকু এই লেখার নিজের পর্যবেক্ষণ। ইবন কাসীর কথাটা শোনেন নবী ﷺ-কে বলা কথা হিসেবে: হে মুহাম্মাদ, আপনার রব ক্ষমাশীল, তাঁর রহমত প্রশস্ত।"
+          },
+          {
+            "en": "The verse moves in four steps. First come the names. Then an if: were He to take them to task for what they earned, He would have hastened the punishment for them. Then a turn, bal: rather, they have an appointment. And at the end a closed door: apart from it they will never find a maw'il, a refuge. Mercy and a limit stand together here, and the verse gives up neither.",
+            "bn": "আয়াতটি এগোয় চারটি ধাপে। প্রথমে আসে দুটি নাম। তারপর একটা 'যদি': তাদের কামাইয়ের জন্য তিনি যদি তাদের পাকড়াও করতেন, তবে আযাব তাড়াতাড়িই পাঠিয়ে দিতেন। তারপর মোড় ঘোরে 'বাল' শব্দে: বরং তাদের জন্য আছে এক নির্ধারিত সময়। আর শেষে এক বন্ধ দরজা: সে সময়কে এড়িয়ে তারা কখনো কোনো মাওইল, কোনো আশ্রয় পাবে না। রহমত আর সীমা এখানে পাশাপাশি দাঁড়িয়ে আছে। আয়াত কোনোটাকেই ছাড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Covers When They Repent",
+          "bn": "তওবা করলে তিনি ঢেকে দেন"
+        },
+        "p": [
+          {
+            "en": "What does the Forgiving mean here? At-Tabari explains it by covering: your Lord, O Muhammad, is the One who covers the sins of His servants, by pardoning them, when they repent of them. Al-Muyassar says the same more briefly: He forgives the sins of His servants if they repent. For as-Sa'di, Allah tells here of the breadth of His forgiveness and mercy. He forgives sins, and He turns to whoever turns back, so that He wraps him in His mercy and surrounds him with His kindness.",
+            "bn": "এখানে গাফূর মানে কী? তাবারী বোঝান ঢেকে দেওয়া দিয়ে: হে মুহাম্মাদ, আপনার রব সেই সত্তা, যিনি বান্দারা গুনাহ থেকে তওবা করলে মাফ করে দিয়ে সেই গুনাহ ঢেকে দেন। মুয়াসসার একই কথা বলে আরও ছোট করে: বান্দারা তওবা করলে তিনি তাদের গুনাহ মাফ করেন। সা'দীর কথায়, আল্লাহ এখানে জানাচ্ছেন তাঁর মাগফিরাত আর রহমত কত প্রশস্ত। তিনি গুনাহ মাফ করেন। যে ফিরে আসে, তিনি তার তওবা কবুল করেন, তাকে রহমতে ঢেকে নেন, নিজের অনুগ্রহে ঘিরে রাখেন।"
+          },
+          {
+            "en": "Al-Qurtubi adds whom it belongs to. The forgiveness of sins, in his reading, is for the people of faith and not for those who disbelieve, and his proof is the statement that Allah does not forgive the joining of partners with Him, which comes in 4:48 and 4:116. As-Sa'di draws no such line at this point. He speaks of whoever turns back, and the end of his comment, taken up below, says what waits for those who do.",
+            "bn": "এই মাগফিরাত কাদের জন্য, কুরতুবী সেটাও বলেন। তাঁর ব্যাখ্যায় গুনাহের এই ক্ষমা ঈমানদারদের জন্য, যারা কুফরি করে তাদের জন্য নয়। দলিল হিসেবে তিনি আনেন এই কথা যে, আল্লাহ তাঁর সঙ্গে শরীক করা মাফ করেন না। কথাটা আছে ৪:৪৮ ও ৪:১১৬ আয়াতে। সা'দী এ জায়গায় এমন কোনো রেখা টানেন না। তিনি বলেন তার কথা, যে ফিরে আসে। যারা ফিরে আসে তাদের জন্য কী আছে, সেটা তাঁর আলোচনার শেষে আছে, একটু পরে সে কথায় আসছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Readings of One Mercy",
+          "bn": "এক রহমতের চার ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "The second name is dhu r-rahma, the possessor of mercy, and al-Qurtubi lists four ways to understand it: the possessor of pardon, of reward, of favour, or of guidance. Al-Baghawi gives only the third, favour. By our count the words dhu r-rahma come in one other verse, 6:133, where your Lord is called the Free of need. The reflection on that verse tells why the longer expression is used there rather than a single word.",
+            "bn": "দ্বিতীয় নাম যুর রাহমাহ, রহমতের অধিকারী। কুরতুবী এর চারটি ব্যাখ্যা দেন: ক্ষমার অধিকারী, সওয়াবের অধিকারী, নিয়ামতের অধিকারী, অথবা হিদায়াতের অধিকারী। বাগাভী বলেন শুধু তৃতীয়টি, নিয়ামত। আমাদের গণনায় যুর রাহমাহ কথাটা আর একটি আয়াতেই আছে, ৬:১৩৩। সেখানে আপনার রবকে বলা হয়েছে অমুখাপেক্ষী। এক শব্দে না বলে সেখানে কেন এই লম্বা রূপটা এসেছে, তা সে আয়াতের আলোচনায় পাবেন।"
+          },
+          {
+            "en": "Al-Qurtubi then says whom each one reaches. If it is pardon or reward, it is for the people of faith alone. If it is favour or guidance, it takes in believer and disbeliever alike. His reason: in this world Allah gives His favours to the disbeliever as He gives them to the believer. And He has made His guidance clear to the one as He made it clear to the other, even though only the believer is guided by it.",
+            "bn": "এরপর কুরতুবী বলেন, কোন রহমত কার কাছে পৌঁছায়। ক্ষমা বা সওয়াব ধরলে তা শুধু ঈমানদারদের জন্য। নিয়ামত বা হিদায়াত ধরলে মুমিন আর কাফির দুজনেই তার ভেতরে পড়ে। কারণটাও তিনি বলে দেন: দুনিয়ায় আল্লাহ কাফিরকেও নিয়ামত দেন, যেমন দেন মুমিনকে। আর নিজের হিদায়াত তিনি একজনের কাছে যেমন স্পষ্ট করেছেন, অন্যজনের কাছেও তেমনি স্পষ্ট করেছেন, যদিও সে হিদায়াতে পথ পায় শুধু মুমিন।"
+          },
+          {
+            "en": "At-Tabari finds the mercy somewhere else, in the punishment that does not come. It is because of His mercy to His creation, he says, that Allah does not do this to them before their appointed times and terms. Set beside al-Qurtubi's last two readings, this leaves a picture, and it is ours: people who turned away from His signs still eat what He provides, still have His guidance laid plainly before them, and still wake to another day.",
+            "bn": "তাবারী রহমত খুঁজে পান অন্য জায়গায়: যে আযাব এসে পড়ছে না, তার ভেতরে। তিনি বলেন, সৃষ্টির প্রতি রহমতের কারণেই আল্লাহ নির্ধারিত সময় আর মেয়াদের আগে তাদের সঙ্গে এমনটা করেন না। কুরতুবীর শেষ দুই ব্যাখ্যার পাশে কথাটা রাখলে একটা ছবি দাঁড়ায়, ছবিটা আমাদের আঁকা: যারা তাঁর আয়াত থেকে মুখ ফিরিয়েছে, তারাও তাঁর দেওয়া রিযিক খাচ্ছে, তাঁর হিদায়াত তাদের সামনেও খোলাখুলি রাখা আছে, আর তারাও জেগে উঠছে আরেকটা দিনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If He Held Them to It",
+          "bn": "কামাইয়ের জন্য তখনই ধরলে"
+        },
+        "p": [
+          {
+            "en": "Law yu'akhidhuhum bima kasabu: if He were to take them to task for what they earned. Al-Baghawi explains the verb as punishing. Who are they? At-Tabari and al-Muyassar point to those who turn away from His signs, the people of 18:57, and al-Baghawi says the disbelievers. As-Sa'di widens it: if He took the servants to task for the sins their hands had sent ahead. What they earned is, for at-Tabari, sins and misdeeds; al-Qurtubi names disbelief and acts of disobedience.",
+            "bn": "লাও ইউআখিযুহুম বিমা কাসাবূ: তাদের কামাইয়ের জন্য তিনি যদি তাদের পাকড়াও করতেন। বাগাভী ক্রিয়াটির মানে করেন শাস্তি দেওয়া। 'তাদের' বলতে কারা? তাবারী আর মুয়াসসার দেখান তাদের দিকে, যারা তাঁর আয়াত থেকে মুখ ফিরিয়ে নেয়, অর্থাৎ ১৮:৫৭ আয়াতের মানুষেরা। বাগাভী বলেন, কাফিররা। সা'দী কথাটা আরও ছড়িয়ে দেন: বান্দাদের হাত আগে যে গুনাহ পাঠিয়েছে, তার জন্য যদি তিনি তাদের ধরতেন। কামাইটা কী? তাবারীর কাছে তা গুনাহ আর মন্দ কাজ, কুরতুবী বলেন কুফর আর নাফরমানি।"
+          },
+          {
+            "en": "La-'ajjala lahumu l-'adhab: He would have hastened the punishment for them, and al-Baghawi adds, in this world. The verse does not say that nothing is due. It says that what is due has not been hurried, and al-Qurtubi fills in the rest: but He gives respite. Ibn Kathir sets beside it 35:45, by which no creature would be left on the earth, and 13:6, where your Lord is forgiving towards people despite their wrongdoing. The reflections on 16:61 and 13:6 follow that forbearance.",
+            "bn": "লাআজ্জালা লাহুমুল আযাব: তবে তিনি তাদের আযাব তাড়াতাড়িই পাঠাতেন। বাগাভী যোগ করেন, দুনিয়াতেই। আয়াত বলছে না যে তাদের কোনো পাওনা নেই। বলছে, যা পাওনা তা নিয়ে তাড়াহুড়া করা হয়নি। বাকিটুকু কুরতুবী বলে দেন: কিন্তু তিনি অবকাশ দেন। ইবন কাসীর এর পাশে রাখেন ৩৫:৪৫, যেখানে বলা হয়েছে তখন জমিনে কোনো প্রাণীই বাকি থাকত না, আর ১৩:৬, যেখানে মানুষের জুলুম সত্ত্বেও আপনার রব তাদের প্রতি ক্ষমাশীল। এই সহনশীলতার কথা আছে ১৬:৬১ আর ১৩:৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Time Given, Nothing Overlooked",
+          "bn": "সময় দেন, কিছুই ভোলেন না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di puts the delay into a phrase that rhymes in Arabic: yumhil wa-la yuhmil, He gives time, but He does not neglect. Allah is forbearing, he says, and does not hurry to punish; al-Muyassar uses nearly the same words. Yet sins must have their effects, as-Sa'di writes, even if those effects are held back for a long while. A quiet year after a wrong does not mean that the matter is closed.",
+            "bn": "এই দেরিকে সা'দী ধরেন এমন এক কথায়, আরবিতে যার দুই মাথায় মিল আছে: ইউমহিলু ওয়ালা ইউহমিল, তিনি সময় দেন, কিন্তু অবহেলা করেন না। তিনি বলেন, আল্লাহ সহনশীল, শাস্তি দিতে তাড়াহুড়া করেন না। মুয়াসসারের কথাও প্রায় একই। তবু গুনাহের ফল ফলবেই, সা'দী লেখেন, লম্বা সময় ধরে তা আটকে থাকলেও। অন্যায়ের পর একটা বছর চুপচাপ কেটে গেল মানে এই নয় যে ব্যাপারটা মিটে গেছে।"
+          },
+          {
+            "en": "What is the time for, then? This is Allah's way with the first peoples and the last, he says: He does not hurry to punish them, but calls them to repent and to return to Him. If they do, He forgives them, has mercy on them and removes the punishment from them. If they go on in their wrongdoing and stubbornness until the time He has set for them arrives, He sends His might down upon them.",
+            "bn": "তাহলে এই সময়টা কীসের জন্য? সা'দী বলেন, আগের ও পরের সব মানুষের সঙ্গে এটাই আল্লাহর নিয়ম: তিনি শাস্তি দিতে তাড়াহুড়া করেন না, বরং তাদের ডাকেন তওবার দিকে, তাঁর কাছে ফিরে আসার দিকে। তারা ফিরে এলে তিনি তাদের মাফ করেন, রহম করেন, তাদের উপর থেকে শাস্তি সরিয়ে নেন। আর যদি তারা জুলুম আর জেদ নিয়েই চলতে থাকে, আর তাঁর ঠিক করা সময়টা এসে যায়, তখন তিনি তাদের উপর নিজের কঠিন পাকড়াও নামিয়ে দেন।"
+          },
+          {
+            "en": "Ibn Kathir leaves room for something better inside that time. Allah tells us, he says, that He forbears, covers and forgives, and that He may guide some of them out of error to the right way. He names no one and gives no number. We draw from this that no onlooker can say who is finished while the time lasts. It is only of those who go on as they are that Ibn Kathir says a Day is waiting for them.",
+            "bn": "সেই সময়ের ভেতরে ইবন কাসীর আরও সুন্দর কিছুর জায়গা রাখেন। তিনি বলেন, আল্লাহ জানাচ্ছেন যে তিনি সহ্য করেন, ঢেকে রাখেন, মাফ করেন, আর হয়তো তাদের কাউকে কাউকে ভুল পথ থেকে সঠিক পথে নিয়ে আসেন। তিনি কারও নাম বলেন না, সংখ্যাও বলেন না। এ থেকে আমরা এটুকু বুঝি: সময় বাকি থাকতে কার পথ শেষ হয়ে গেছে, বাইরে থেকে তা বলার উপায় নেই। যারা আগের মতোই চলতে থাকে, শুধু তাদের বেলাতেই ইবন কাসীর বলেন, এক দিন তাদের অপেক্ষায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Is the Appointment?",
+          "bn": "সেই সময়টা কখন আসবে?"
+        },
+        "p": [
+          {
+            "en": "Bal lahum maw'id: rather, for them is an appointment. At-Tabari explains bal as but: He does not hurry, but they have an appointment. It is the time fixed for their punishment to fall, he says, and he names it: the day of Badr. Al-Baghawi names something else, the raising of the dead and the reckoning. The two differ openly. One looks to a day in this world, the other to the Day that comes after it.",
+            "bn": "বাল লাহুম মাওইদ: বরং তাদের জন্য আছে এক নির্ধারিত সময়। তাবারী 'বাল' শব্দের মানে করেন 'কিন্তু': তিনি তাড়াহুড়া করেন না, কিন্তু তাদের একটা নির্ধারিত সময় আছে। তিনি বলেন, এ হলো তাদের উপর আযাব নেমে আসার ঠিক করা সময়, আর দিনটার নামও বলেন: বদরের দিন। বাগাভী বলেন অন্য কথা: পুনরুত্থান আর হিসাব। দুজনের মত স্পষ্টই আলাদা। একজন তাকান এই দুনিয়ার এক দিনের দিকে, অন্যজন তার পরে যে দিন আসবে তার দিকে।"
+          },
+          {
+            "en": "Al-Qurtubi does not name a day. The appointment is a measured term to which they are deferred, he says, and once it falls due it is not put off any longer, whether in this world or in the next. He likens it to 6:67, every piece of news has its set time, and to 13:38, every term has its writing. Al-Muyassar and as-Sa'di describe it by what happens at it: there they are repaid for their deeds.",
+            "bn": "কুরতুবী কোনো দিনের নাম বলেন না। তাঁর কথায় এ এক মাপা মেয়াদ, সে পর্যন্ত তাদের সময় দেওয়া হয়। মেয়াদ এসে গেলে আর পেছানো হয় না, তা দুনিয়াতেই হোক বা আখিরাতে। তিনি এর তুলনা দেন ৬:৬৭ আয়াতের সঙ্গে, প্রতিটি খবরের একটা ঠিক করা সময় আছে, আর ১৩:৩৮ আয়াতের সঙ্গে, প্রতিটি মেয়াদ লেখা আছে। মুয়াসসার আর সা'দী বলেন সেদিন কী হবে: সেখানে তারা নিজেদের আমলের প্রতিদান পাবে।"
+          },
+          {
+            "en": "Ibn Kathir describes it by its weight: a Day on which the newborn turns grey and every pregnant woman lays down her load. The words recall 73:17 and 22:2. All these answers are left standing here. The word maw'id comes twice more in this surah, in 18:48, where people had claimed that no appointment would be made for them, and in 18:59, about the towns that were destroyed. The reflection on 54:46 tells of the Hour itself as an appointment.",
+            "bn": "ইবন কাসীর বলেন দিনটার ভার কত: এমন এক দিন, যেদিন নবজাতকের চুল পেকে যাবে, আর প্রত্যেক গর্ভবতী তার গর্ভের বোঝা ফেলে দেবে। কথাগুলো ৭৩:১৭ আর ২২:২ আয়াতের কথা মনে করায়। এ সব উত্তরই এখানে যেমন আছে তেমনি রাখা হলো। মাওইদ শব্দটা এ সূরায় আরও দুবার আসে: ১৮:৪৮ আয়াতে, যেখানে মানুষ দাবি করেছিল তাদের জন্য কোনো সময় ঠিক করা হবে না, আর ১৮:৫৯ আয়াতে, ধ্বংস হওয়া জনপদগুলোর কথায়। কিয়ামত নিজেই যে এক নির্ধারিত সময়, সে কথা আছে ৫৪:৪৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Refuge Named Only Once",
+          "bn": "একবারই আসা আশ্রয়ের শব্দ"
+        },
+        "p": [
+          {
+            "en": "The verse ends on a rare word, maw'il. By our count its root is found nowhere else in the Qur'an. Ibn 'Abbas (RA) and Ibn Zayd say it means a refuge. Mujahid says a guarded place. Qatada, as at-Tabari reports him, says they will find neither a protector nor a refuge. Al-Qurtubi adds Abu 'Ubayda, who reads it as a place of escape, and an unnamed view, a way out. Then he closes the list with a short remark: the meaning is one.",
+            "bn": "আয়াত শেষ হয় এক বিরল শব্দে, মাওইল। আমাদের গণনায় এর মূল ধাতু কুরআনে আর কোথাও নেই। ইবন আব্বাস (রাঃ) আর ইবন যায়েদ বলেন, এর মানে আশ্রয়। মুজাহিদ বলেন, সুরক্ষিত জায়গা। তাবারীর বর্ণনায় কাতাদা বলেন, তারা না পাবে কোনো অভিভাবক, না কোনো আশ্রয়। কুরতুবী আরও আনেন আবু উবায়দার মত, বেঁচে যাওয়ার জায়গা, আর নাম না বলে একটা মত, বেরিয়ে যাওয়ার পথ। শেষে ছোট্ট এক কথায় তালিকাটা গুটিয়ে আনেন: অর্থ একই।"
+          },
+          {
+            "en": "The verb behind it is wa'ala. At-Tabari shows how it is used: wa'altu min kadha ila kadha, I took refuge from this in that. The Arabs also had a saying, la wa'alat nafsuhu, may his soul not find safety. At-Tabari and al-Qurtubi both quote a line of the poet al-A'sha, in which a man is on his guard against him and still does not get away. The verse, too, names the refuge only to say that it will never be found.",
+            "bn": "শব্দটার পেছনের ক্রিয়া ওয়াআলা। এর ব্যবহার তাবারী দেখিয়ে দেন: ওয়াআলতু মিন কাযা ইলা কাযা, আমি এটা থেকে ওটার কাছে আশ্রয় নিলাম। আরবদের একটা কথাও ছিল, লা ওয়াআলাত নাফসুহু, তার প্রাণ যেন রক্ষা না পায়। তাবারী আর কুরতুবী দুজনেই কবি আ'শার এক চরণ আনেন। সেখানে একজন তাঁর ব্যাপারে সাবধান হয়েই থাকে, তবু রেহাই পায় না। আয়াতও আশ্রয়ের নাম নেয় শুধু এটুকু জানাতে যে, তা কখনো পাওয়া যাবে না।"
+          },
+          {
+            "en": "Apart from what, though? Min dunihi, apart from it, points in at-Tabari's reading to the appointment. Even if the punishment is not hurried for them in this world, he says, they will find no refuge to flee to apart from that set time, and no stronghold to protect them from Allah's punishment. As-Sa'di says it is bound to reach them, with no refuge from it and no turning aside. Ibn Kathir and al-Muyassar speak in the same way. The delay opens no way past the appointment.",
+            "bn": "কিন্তু কী এড়িয়ে? মিন দূনিহী, 'তা ছাড়া': তাবারীর ব্যাখ্যায় এই 'তা' হলো সেই নির্ধারিত সময়। তিনি বলেন, দুনিয়ায় তাদের আযাব তাড়াতাড়ি না এলেও, সেই ঠিক করা সময়কে এড়িয়ে পালানোর মতো কোনো আশ্রয় তারা পাবে না, আল্লাহর আযাব থেকে বাঁচার মতো কোনো দুর্গও না। সা'দী বলেন, সে সময় তাদের কাছে আসবেই, তা থেকে আশ্রয় নেই, সরে যাওয়ারও উপায় নেই। ইবন কাসীর আর মুয়াসসারও একই ধরনের কথা বলেন। দেরি হচ্ছে বলে সে সময়কে পাশ কাটানোর কোনো পথ খুলে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Appointment It Is Not",
+          "bn": "এ আয়াত কার কথা নয়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse, or an occasion for its coming down. One thing has to be said plainly. The verse describes people of that time who turned away from Allah's signs, and at-Tabari calls them these idolaters. It licenses nothing against any living person or community. No one's illness, loss or disaster today may be called his appointment, and no one's comfort may be read as proof of a punishment on its way.",
+            "bn": "এখানে যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস বা নাযিলের কোনো উপলক্ষ জুড়ে দেয় না। একটা কথা সোজাসুজি বলা দরকার। আয়াতটি বলছে সে সময়ের কিছু মানুষের কথা, যারা আল্লাহর আয়াত থেকে মুখ ফিরিয়েছিল। তাবারী তাদের বলেন এই মুশরিকরা। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজ কারও অসুখ, ক্ষতি বা দুর্যোগকে তার সেই নির্ধারিত সময় বলা যাবে না। আবার কারও আরামকেও ধরা যাবে না সামনে শাস্তি আসার প্রমাণ বলে।"
+          },
+          {
+            "en": "The commentaries themselves teach this caution. Even about the people the verse speaks of, these scholars do not agree on which day was meant, and al-Qurtubi leaves open whether it falls in this world or the next. Nobody, then, can announce the appointment of a neighbour. What we can see of a person in trouble is that he is in trouble, and that he can be helped. The rest is with his Lord, whom the verse names as the Forgiving.",
+            "bn": "এই সাবধানতা তাফসীরগুলো থেকেই শেখা যায়। আয়াত যাদের কথা বলছে, তাদের বেলাতেই কোন দিনের কথা বলা হলো, তা নিয়ে এই আলেমরা একমত নন। সেটা দুনিয়ায় না আখিরাতে, কুরতুবী তা-ও খোলা রাখেন। তাহলে পাশের বাড়ির মানুষটির নির্ধারিত সময় ঘোষণা করার সাধ্য কারও নেই। বিপদে পড়া মানুষের দিকে তাকিয়ে আমরা শুধু দেখি, সে বিপদে আছে, আর তাকে সাহায্য করা যায়। বাকিটা তার রবের কাছে, এ আয়াত যাঁকে ডাকে ক্ষমাশীল নামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Safety in the Opening Words",
+          "bn": "নিরাপত্তা আয়াতের শুরুতেই"
+        },
+        "p": [
+          {
+            "en": "This last part is the article's own reflection. The verse closes on a refuge that will not be found, yet it opened by naming Him with whom refuge can be found now. As-Sa'di hears in those first words that Allah turns to whoever turns back. What is missing at the end, once the appointment has come, is offered at the start, before it comes. Between the two lies the time that has not been hurried, and the reader is standing in it too.",
+            "bn": "শেষের এই অংশ এ লেখার নিজের ভাবনা। আয়াত শেষ হয় এমন এক আশ্রয়ের কথায়, যা পাওয়া যাবে না। অথচ শুরু হয়েছিল তাঁর নাম দিয়ে, যাঁর কাছে আশ্রয় এখনই পাওয়া যায়। প্রথম কথাগুলোতে সা'দী শোনেন, যে ফিরে আসে, আল্লাহ তার তওবা কবুল করেন। নির্ধারিত সময় এসে গেলে শেষে যা আর মিলবে না, সময় আসার আগে শুরুতেই তা দেওয়া হচ্ছে। এ দুইয়ের মাঝখানে আছে সেই সময়, যা নিয়ে তাড়াহুড়া করা হয়নি। পাঠকও এখন সেখানেই দাঁড়িয়ে।"
+          },
+          {
+            "en": "So I can ask what I have made of the quiet. Perhaps something I said, took or hid was followed by nothing at all, and I let the silence tell me it was small. The verse tells me I was given time. A guilty person usually runs somewhere: into work, into excuses, into company that asks no questions. None of these is a maw'il. A sincere istighfar, a debt paid back, an apology made this week: these are what the time is for.",
+            "bn": "তাই নিজেকে জিজ্ঞেস করা যায়, এই চুপচাপ সময়টাকে আমি কী ভেবেছি? হয়তো এমন কিছু বলেছি, নিয়েছি বা লুকিয়েছি, যার পরে কিছুই ঘটেনি। আর সেই নীরবতা দেখে ধরে নিয়েছি, ব্যাপারটা ছোট ছিল। আয়াত বলছে, আমাকে সময় দেওয়া হয়েছিল। দোষী মানুষ সাধারণত কোথাও না কোথাও পালায়: কাজের ভেতরে, অজুহাতে, এমন সঙ্গীদের মাঝে যারা কিছু জিজ্ঞেস করে না। এর কোনোটাই মাওইল নয়। মন থেকে করা ইস্তিগফার, শোধ করে দেওয়া ঋণ, এ সপ্তাহেই চেয়ে নেওয়া মাফ: সময়টা এসবের জন্যই।"
+          }
+        ]
+      }
+    ]
+  },
   "18:60": {
     "sections": [
       {
