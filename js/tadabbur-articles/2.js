@@ -15351,6 +15351,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:185": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Counted Days Get a Name",
+          "bn": "গোনা দিনগুলোর নাম মিলল"
+        },
+        "p": [
+          {
+            "en": "The verse before this one spoke of numbered days without saying which. Shahru ramadan, the month of Ramadan, says which. Ma'arif al-Qur'an calls this verse an extension of the brief one before it: those days are the days of Ramadan. Al-Baghawi hears an unspoken it is before the words: it is the month of Ramadan. At-Tabari allows the same. So the duty announced in 2:183 now has its place in the calendar.",
+            "bn": "আগের আয়াত বলেছিল গোনা কয়েকটি দিনের কথা, কোন দিন তা বলেনি। শাহরু রমাদান, রমজান মাস, কথাটি এসে সেটাই জানিয়ে দেয়। মাআরিফুল কুরআনের ভাষায় এ আয়াত আগের ছোট আয়াতটির বিস্তার: গোনা সেই দিনগুলো রমজানেরই দিন। বাগাভী শুরুতে একটি না-বলা 'সেটি' ধরে নেন, অর্থাৎ সেটি রমজান মাস। তাবারীও এ অর্থ মেনে নেন। ২:১৮৩ আয়াতে ঘোষিত ফরজ এভাবে বছরের ভেতরে নিজের জায়গা পেল।"
+          },
+          {
+            "en": "Both words carry a picture. Shahr, at-Tabari relates, comes from shuhra, being plain to see: a man shahara his sword when he drew it from its sheath, and the month does so when its crescent rises. Ramadan comes from heat. Al-Baghawi names the ramda', heated stones, since people used to fast it in fierce heat. Al-Qurtubi also records the heat of thirst inside the fasting person, and sins burned away by good deeds.",
+            "bn": "দুটি শব্দেই ছবি আছে। তাবারী জানান, শাহর এসেছে শুহরা থেকে, মানে চোখের সামনে স্পষ্ট হওয়া। খাপ থেকে তলোয়ার বের করলে আরবরা এই ক্রিয়াটিই বলত, আর নতুন চাঁদ উঠলে মাসও তেমনি সামনে এসে দাঁড়ায়। রমাদান এসেছে গরম থেকে। বাগাভী বলেন রামদার কথা, মানে তেতে ওঠা পাথর, কারণ মানুষ এ রোজা রাখত প্রচণ্ড গরমে। কুরতুবী আরও আনেন পিপাসায় রোজাদারের ভেতরের তাপের কথা, আর নেক আমলে গুনাহ পুড়ে যাওয়ার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Introduced by What Came Down",
+          "bn": "কুরআন দিয়েই মাসের পরিচয়"
+        },
+        "p": [
+          {
+            "en": "The month is described by what happened in it: alladhi unzila fihi al-Qur'an, in which the Qur'an was sent down. Yet it reached the Prophet ﷺ over many years. Ibn 'Abbas (RA), in at-Tabari, says it came down whole to the lowest heaven, then in portions; Ibn Jurayj, that each year's share came on that year's Night of Decree; the Muyassar, that the sending began then; ash-Sha'bi, in al-Baghawi, that in Ramadan Jibril (AS) went over with him what had been sent. Al-Qurtubi reports a consensus on the first, against a view like Ibn Jurayj's from Muqatil. The articles on 97:1 and 44:3 say more; none is settled here.",
+            "bn": "মাসটির পরিচয় দেওয়া হয় তাতে যা ঘটেছে তা দিয়ে: আল্লাযী উনযিলা ফীহিল কুরআন, যাতে কুরআন নাযিল হয়েছে। অথচ কুরআন তো নবী ﷺ-এর কাছে এসেছে বহু বছর ধরে। তাহলে? তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, পুরোটা একসঙ্গে নিকটতম আসমানে নেমেছে, তারপর ভাগে ভাগে। ইবন জুরাইজ বলেন, প্রতি বছরের অংশ নামত সে বছরের কদরের রাতে। মুয়াসসার বলে, নাযিলের শুরু হয়েছিল তখন। বাগাভীর বর্ণনায় শা'বী বলেন, যা নাযিল হয়েছে তা রমজানে জিবরীল (আঃ) তাঁর সঙ্গে মিলিয়ে নিতেন। কুরতুবী প্রথম মতের উপর ইজমার কথা জানান, আর মুকাতিলের মত, যা ইবন জুরাইজের মতের কাছাকাছি, তার বিপরীতে রাখেন। ৯৭:১ ও ৪৪:৩ আয়াতের আলোচনায় আরও কথা আছে। এখানে কোনোটিকে চূড়ান্ত করা হচ্ছে না।"
+          },
+          {
+            "en": "As-Sa'di draws the link a reader can act on. In this month, he says, Allah's great favour reached you, and that favour is the noble Qur'an. A month with this merit deserved to be a season for His servants with fasting made obligatory in it. Ibn Kathir hears praise: Allah praises the month of fasting among all the months by choosing it for the sending down of the Qur'an. The month is honoured for the Book, and the fast, on this reading, is our answer to that honour.",
+            "bn": "সা'দী সম্পর্কটা এমনভাবে দেখান, যাতে পাঠকের হাতে করার কিছু থাকে। তিনি বলেন, এ মাসেই আল্লাহর মহা অনুগ্রহ আপনাদের কাছে পৌঁছেছে, আর সেই অনুগ্রহ হলো সম্মানিত কুরআন। যে মাসের এমন মর্যাদা, সে মাস বান্দাদের জন্য ইবাদতের মৌসুম হওয়ারই যোগ্য, আর তাতে রোজা ফরজ হওয়ার। ইবন কাসীর এখানে প্রশংসা শোনেন: কুরআন নাযিলের জন্য বেছে নিয়ে আল্লাহ সব মাসের মধ্যে রোজার মাসটির প্রশংসা করছেন। মাসের সম্মান কিতাবের কারণে। এভাবে পড়লে রোজা হলো সেই সম্মানের জবাবে আমাদের সাড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guidance, Proof, and Sifting",
+          "bn": "হিদায়াত, প্রমাণ, তারপর বাছাই"
+        },
+        "p": [
+          {
+            "en": "Three descriptions of the Qur'an follow. Hudan lin-nas: at-Tabari explains it as direction for people to the way of truth. Bayyinatin mina al-huda: clear signs of guidance, by which he means the explanation that points to Allah's limits, His obligations, and what He made lawful and unlawful. Al-furqan: the separation of truth from falsehood. As-Suddi, whom he cites, takes the clear signs as the lawful and the unlawful.",
+            "bn": "এরপর আসে কুরআনের তিনটি পরিচয়। হুদাল লিন্নাস: তাবারী বলেন, মানুষকে সত্যের পথ দেখানো। বাইয়িনাতিম মিনাল হুদা: হিদায়াতের স্পষ্ট নিদর্শন। তাঁর ব্যাখ্যায় এ হলো সেই বর্ণনা, যা আল্লাহর সীমা, তাঁর ফরজ, আর তাঁর হালাল-হারাম চিনিয়ে দেয়। আল-ফুরকান: সত্যকে মিথ্যা থেকে আলাদা করা। তিনি সুদ্দীর কথা আনেন, যাঁর মতে স্পষ্ট নিদর্শন মানে হালাল ও হারাম।"
+          },
+          {
+            "en": "Al-Qurtubi notices an order. The Qur'an in its entirety is guidance, he says, its decisive and its ambiguous verses, the abrogating and the abrogated. Then the clear proofs in it are singled out by name, as an honour: the lawful, the unlawful, the admonitions and the rulings. Ibn Kathir adds whom they serve: they are evident to whoever understands them and reflects on them. In 2:2 the same Book is guidance for the God-conscious; here it is held out to people at large.",
+            "bn": "কুরতুবী এখানে একটা ক্রম দেখেন। তিনি বলেন, গোটা কুরআনই হিদায়াত, তার মুহকাম ও মুতাশাবিহ, নাসিখ ও মানসূখ সব মিলিয়ে। তারপর সম্মান দিয়ে আলাদা করে নাম নেওয়া হয়েছে তার ভেতরের স্পষ্ট প্রমাণগুলোর: হালাল, হারাম, নসিহত আর বিধান। কারা এতে উপকার পায়, ইবন কাসীর সেটা যোগ করেন: যে বোঝে আর ভাবে, তার কাছে এগুলো একেবারে পরিষ্কার। ২:২ আয়াতে এই কিতাবই মুত্তাকীদের জন্য হিদায়াত, আর এখানে তা সব মানুষের সামনে ধরা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Present When the Month Arrives",
+          "bn": "মাস এলে যে হাজির"
+        },
+        "p": [
+          {
+            "en": "Then the command: fa-man shahida minkumu ash-shahra fal-yasumhu. Shahida here means was present, al-Qurtubi says, and Ma'arif al-Qur'an takes it from shuhud, presence. The Muyassar spells the clause out: whoever of you is present in the month, healthy and at home, let him fast its days. As-Sa'di, Ibn Kathir and Ma'arif al-Qur'an say that this verse ended an earlier choice, open to those able to fast, between fasting and feeding a poor person; that choice belongs to 2:184.",
+            "bn": "তারপর হুকুম: ফামান শাহিদা মিনকুমুশ শাহরা ফালইয়াসুমহু। কুরতুবী বলেন, শাহিদা মানে এখানে উপস্থিত থাকা। মাআরিফুল কুরআনও শব্দটিকে শুহূদ থেকে আনে, যার মানে উপস্থিতি। মুয়াসসার কথাটা খুলে বলে: তোমাদের মধ্যে যে সুস্থ, আর সফরে নয়, নিজের এলাকায় থেকে মাসটি পেল, সে যেন এর দিনগুলোতে রোজা রাখে। সা'দী, ইবন কাসীর ও মাআরিফুল কুরআনের মতে, এ আয়াত আগের একটা সুযোগ তুলে নিয়েছে। আগে রোজা রাখতে সক্ষম মানুষ রোজা রাখতে পারত, আবার তার বদলে মিসকীনও খাওয়াতে পারত। সে সুযোগের আলোচনা ২:১৮৪ আয়াতের।"
+          },
+          {
+            "en": "Does being at home when Ramadan begins bind a person for all of it? Some said yes. At-Tabari gives Ibn 'Abbas (RA) saying that he must fast, whether he then stays or travels, with the same from 'Ali (RA), 'Abidah and as-Suddi. Al-Qurtubi counts 'A'ishah (RA) among them. At-Tabari relays that Umm Durrah told her she had just said goodbye to her brother, who was about to set out in Ramadan. Tell him to stay, she said; if Ramadan reached me on the road, I would stop for it.",
+            "bn": "রমজান শুরুর সময় ঘরে থাকলে কি পুরো মাসই রোজা রাখতে হবে? কেউ কেউ বলেছেন, হ্যাঁ। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, এরপর সে থাকুক বা সফরে যাক, রোজা তাকে রাখতেই হবে। আলী (রাঃ), আবীদাহ ও সুদ্দী থেকেও তিনি একই কথা আনেন। কুরতুবী এঁদের মধ্যে আয়েশা (রাঃ)-কেও গোনেন। তাবারী বর্ণনা করেন, উম্মু দুররাহ আয়েশা (রাঃ)-কে জানালেন, তিনি এইমাত্র ভাইকে বিদায় দিয়ে এসেছেন, সে রমজানে সফরে বেরোচ্ছে। আয়েশা (রাঃ) বললেন, তাকে থেকে যেতে বলো। পথে থাকতে রমজান আমাকে পেয়ে গেলে আমি তার জন্য থেমে যেতাম।"
+          },
+          {
+            "en": "Others read: let him fast as much of it as he is present for. At-Tabari has Abu Maysarah setting out in Ramadan and drinking at the bridge, and al-Hasan and Sa'id ibn al-Musayyab leaving the traveller free to break his fast; a report from Ibn 'Abbas (RA) says the same. Al-Qurtubi calls this the view of the great majority, and at-Tabari chooses it, because the Prophet ﷺ left for Makkah in the year of the Conquest after fasting part of Ramadan, then broke his fast. Al-Bukhari records that journey from Ibn 'Abbas (RA) (1944).",
+            "bn": "অন্যরা পড়েন এভাবে: মাসের যতটুকু সে হাজির থাকে, ততটুকু রোজা রাখুক। তাবারী আনেন আবূ মাইসারার কথা, যিনি রমজানে সফরে বেরিয়ে সেতুর কাছে পৌঁছে পানি পান করেন। হাসান ও সাঈদ ইবনুল মুসাইয়িব মুসাফিরকে রোজা ভাঙার স্বাধীনতা দেন, ইবন আব্বাস (রাঃ) থেকেও এমন একটি বর্ণনা আছে। কুরতুবী বলেন, উম্মতের অধিকাংশের মত এটাই। তাবারীও এটি বেছে নেন, কারণ মক্কা বিজয়ের বছর নবী ﷺ রমজানের কিছু রোজা রাখার পর মক্কার পথে বেরিয়ে রোজা ভেঙেছিলেন। বুখারী সেই সফরের কথা ইবন আব্বাস (রাঃ) থেকে এনেছেন (১৯৪৪)।"
+          },
+          {
+            "en": "A third reading, which at-Tabari gives to Abu Hanifah and his companions, takes shahida as meeting the month sane, adult and accountable. On their view a man who loses his reason after it begins makes up those days when he recovers; a man without reason from start to end owes nothing. At-Tabari argues at length that the reading has no sense.",
+            "bn": "তৃতীয় একটি পাঠ তাবারী আবূ হানীফা ও তাঁর সঙ্গীদের নামে আনেন। তাঁদের কাছে শাহিদা মানে সুস্থ মস্তিষ্ক, প্রাপ্তবয়স্ক ও দায়িত্বপ্রাপ্ত অবস্থায় মাসটি পাওয়া। এ মতে মাস শুরু হওয়ার পর কেউ মানসিক ভারসাম্য হারালে সুস্থ হয়ে সে দিনগুলো কাজা করবে। আর শুরু থেকে শেষ পর্যন্ত যে ভারসাম্যহীন ছিল, তার উপর কিছু নেই। তাবারী লম্বা যুক্তি দিয়ে বলেন, এ ব্যাখ্যার কোনো অর্থ হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said Again for the Ill",
+          "bn": "অসুস্থের কথা আবার কেন"
+        },
+        "p": [
+          {
+            "en": "Whoever is ill or on a journey, then a count of other days: 2:184 had said this in nearly the same words. Why again? So that it be known, al-Baghawi answers, that this ruling stands in the replacing verse as it stood in the replaced. As-Sa'di and Ma'arif al-Qur'an explain the worry: once the choice of feeding instead was lifted, someone might think the leave for the ill and the traveller was lifted with it.",
+            "bn": "যে অসুস্থ বা সফরে, সে অন্য দিনে গুনে নেবে: প্রায় এই কথাই ২:১৮৪ আয়াত আগে বলেছে। তাহলে আবার কেন? বাগাভীর জবাব, যাতে জানা থাকে যে রহিত আয়াতে এ বিধান যেমন ছিল, রহিতকারী আয়াতেও তেমনি বহাল আছে। আশঙ্কাটা কোথায়, সা'দী ও মাআরিফুল কুরআন তা খুলে বলেন। রোজার বদলে খাওয়ানোর সুযোগ যখন উঠে গেল, কেউ ভাবতে পারত অসুস্থ আর মুসাফিরের ছাড়ও সঙ্গে উঠে গেছে। তাই কথাটা আবার বলা হলো।"
+          },
+          {
+            "en": "Which illness? The commentators record three answers. Some said any illness that bears the name: al-Baghawi reports Ibn Sirin eating in Ramadan and explaining that this finger of his hurt. Al-Hasan and Ibrahim an-Nakha'i looked for an illness in which a man cannot stand to pray. Most, al-Baghawi says, meant an illness that fasting is feared to worsen beyond bearing. At-Tabari's view is close to that: the leave is for whoever the fast strains beyond endurance, and anyone it does not strain is like the healthy. None of this is a ruling on a reader's own case.",
+            "bn": "কোন অসুখ? তাফসীরকারেরা তিনটি জবাব আনেন। কেউ বলেন, যাকে অসুখ বলা যায় এমন যেকোনো অসুখ। বাগাভীর বর্ণনায় ইবন সীরীন রমজানে খাচ্ছিলেন, আর কারণ হিসেবে বললেন, তাঁর এই আঙুলে ব্যথা হয়েছে। হাসান ও ইবরাহীম নাখাঈর মতে এমন অসুখ, যাতে মানুষ দাঁড়িয়ে নামাজ পড়তে পারে না। বাগাভী বলেন, অধিকাংশের মতে এমন অসুখ, যা রোজা রাখলে অসহনীয়ভাবে বেড়ে যাওয়ার ভয় থাকে। তাবারীর মতও এর কাছাকাছি: রোজা যাকে সহ্যের বাইরে কষ্ট দেয়, ছাড় তার জন্য। যাকে কষ্ট দেয় না, সে সুস্থ মানুষের মতোই। এর কোনোটিই পাঠকের নিজের অবস্থার ফতোয়া নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hamzah Asks About the Road",
+          "bn": "সফর নিয়ে হামযার প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "On travel the sides stood further apart. Some held that breaking the fast on a journey is binding. Ibn 'Abbas (RA), in at-Tabari, called it 'azmah, a firm command, and 'Umar (RA) is reported to have told a man who fasted while travelling to fast again. Ibn 'Umar (RA) asked: if you gave a man charity and he returned it, would you not be angry? This is charity from Allah. Others, whom Ibn Kathir calls the majority, held it a concession: the traveller may choose.",
+            "bn": "সফরের বেলায় মতগুলোর দূরত্ব আরও বেশি। কারও কারও মতে সফরে রোজা ভাঙাই বাধ্যতামূলক। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) একে বলেছেন আযমাহ, মানে দৃঢ় হুকুম। বর্ণিত আছে, সফরে রোজা রাখা এক লোককে উমর (রাঃ) আবার রোজা রাখতে বলেছিলেন। ইবন উমর (রাঃ) পাল্টা প্রশ্ন করেন: আপনি কাউকে দান করলেন আর সে তা ফিরিয়ে দিল, আপনার কি রাগ হবে না? এ তো আল্লাহর দেওয়া দান। অন্যদের মতে এটি ছাড়, মুসাফির যেটা ইচ্ছা বেছে নিতে পারে। ইবন কাসীর একেই অধিকাংশের মত বলেন।"
+          },
+          {
+            "en": "At-Tabari and Ibn Kathir both bring Hamzah al-Aslami's (RA) question here, though no commentary read for this article gives the verse an occasion of revelation. In Sahih al-Bukhari (1943), from 'A'ishah (RA): Hamza bin `Amr Al-Aslami asked the Prophet, \"Should I fast while traveling?\" The Prophet (ﷺ) replied, \"You may fast if you wish, and you may not fast if you wish.\" The Arabic adds that he used to fast much. At-Tabari finds in this answer enough to show that the leave is a concession and not an order.",
+            "bn": "তাবারী ও ইবন কাসীর দুজনেই এখানে হামযা আসলামী (রাঃ)-এর প্রশ্নটি আনেন। তবে এ লেখার জন্য পড়া কোনো তাফসীরই আয়াতটি নাযিলের বিশেষ কোনো ঘটনা বলে না। সহীহ বুখারীতে (১৯৪৩) আয়েশা (রাঃ) থেকে আছে: হামযা ইবন আমর আসলামী, যিনি অনেক রোজা রাখতেন, নবী ﷺ-কে জিজ্ঞেস করলেন, \"আমি কি সফরে রোজা রাখব?\" তিনি বললেন, \"চাইলে রোজা রাখো, আর চাইলে রোজা ভাঙো।\" (আমাদের অনুবাদ) তাবারীর কাছে এ উত্তরই যথেষ্ট প্রমাণ যে সফরের এ সুযোগ একটি ছাড়, আদেশ নয়।"
+          },
+          {
+            "en": "Jabir's (RA) report, also in al-Bukhari (1946), seems to lean the other way: the Prophet ﷺ saw a man being shaded on a journey, was told he was fasting, and said that fasting on a journey is no part of righteousness. At-Tabari takes it as said of someone whom fasting had brought to that state. Which is better, then? Al-Baghawi names those who preferred breaking the fast, as Ibn 'Umar (RA) did, those who preferred fasting, as Anas (RA) did, and those who preferred whichever is easier, as Mujahid, Qatadah and 'Umar ibn 'Abd al-'Aziz did.",
+            "bn": "জাবির (রাঃ)-এর বর্ণনা, সেটিও বুখারীতে (১৯৪৬), যেন উল্টো দিকে ঝোঁকে। সফরে নবী ﷺ দেখলেন এক লোককে ছায়া দেওয়া হচ্ছে। জানলেন সে রোজাদার। তখন বললেন, সফরে রোজা রাখা নেকির কাজ নয়। তাবারীর মতে কথাটা তার জন্য, রোজা যাকে ওই অবস্থায় নিয়ে গেছে। তাহলে কোনটা উত্তম? বাগাভী তিন দলের কথা বলেন। ইবন উমর (রাঃ)-এর মতো কারও কাছে রোজা ভাঙা উত্তম, আনাস (রাঃ)-এর মতো কারও কাছে রোজা রাখা। আর মুজাহিদ, কাতাদাহ ও উমর ইবন আবদুল আযীযের মতে যেটা সহজ, সেটাই উত্তম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ease, Meant and Repeated",
+          "bn": "সহজটাই তিনি চান"
+        },
+        "p": [
+          {
+            "en": "Yuridu Allahu bikumu al-yusra wa-la yuridu bikumu al-'usr: Allah wants ease for you and does not want hardship for you. Mujahid and ad-Dahhak, as al-Qurtubi relays them, take it narrowly: the ease is breaking the fast on a journey, the hardship is fasting on it. He holds that the wording covers every matter of the religion, and sets 22:78 beside it. The second half, he adds, repeats the first for emphasis. Qatadah draws the practical line: want for yourselves what Allah wanted for you.",
+            "bn": "ইউরীদুল্লাহু বিকুমুল ইউসরা ওয়ালা ইউরীদু বিকুমুল উসর: আল্লাহ তোমাদের জন্য সহজটা চান, কঠিনটা চান না। কুরতুবী জানান, মুজাহিদ ও দাহহাক কথাটাকে সীমিত অর্থে নেন: সহজ মানে সফরে রোজা ভাঙা, কঠিন মানে সফরে রোজা রাখা। তাঁর নিজের মতে শব্দগুলো দ্বীনের সব বিষয়কেই জড়িয়ে নেয়। পাশে তিনি রাখেন ২২:৭৮ আয়াত। তিনি আরও বলেন, দ্বিতীয় অংশটি প্রথমটিরই পুনরাবৃত্তি, জোর দেওয়ার জন্য। কাতাদাহ কাজের কথাটা বলেন: আল্লাহ তোমাদের জন্য যা চেয়েছেন, তোমরাও নিজেদের জন্য তা-ই চাও।"
+          },
+          {
+            "en": "As-Sa'di describes how it works. All that Allah commanded is easy at its root, and when something arises that makes it heavy, He eases it again, by dropping it or by lightening it. At-Tabari builds an argument on the clause: if the person whom fasting exhausts were not allowed to break it, he would be charged with hardship and denied ease. Ibn Kathir adds the Prophet's ﷺ instruction, through Anas (RA), to make things easy; its wording is in the article on 16:125. Yet the ease is no exit from the duty, because the sentence goes on.",
+            "bn": "এ সহজতা কীভাবে কাজ করে, সা'দী তা বলেন। আল্লাহর সব হুকুম গোড়া থেকেই সহজ। তারপর কোনো কারণে তা ভারী হয়ে উঠলে তিনি আবার সহজ করেন, হয় হুকুমটি তুলে নিয়ে, নয় হালকা করে। তাবারী এ বাক্যের উপর যুক্তি দাঁড় করান: রোজা যাকে কাহিল করে ফেলে, তাকে যদি রোজা ভাঙতে দেওয়া না হতো, তবে তার উপর কঠিনটা চাপত, সহজটা হাতছাড়া হতো। ইবন কাসীর আনাস (রাঃ) থেকে নবী ﷺ-এর সহজ করার নির্দেশটি আনেন। তার ভাষা আছে ১৬:১২৫ আয়াতের আলোচনায়। তবু এ সহজতা ফরজ থেকে বেরিয়ে যাওয়ার পথ নয়, কারণ বাক্য এখানেই থামে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Until the Count Is Full",
+          "bn": "গণনা যেন পুরো হয়"
+        },
+        "p": [
+          {
+            "en": "Wa-li-tukmilu al-'iddah: and so that you complete the count. Which count? At-Tabari, with ad-Dahhak and Ibn Zayd, says the days that the ill and the traveller missed, made up on other days. Al-Baghawi agrees and sets beside it 'Ata's reading, the number of the month's days. Al-Qurtubi keeps both senses, the second being the month by its crescent, whether 29 days or 30.",
+            "bn": "ওয়ালি তুকমিলুল ইদ্দাহ: আর যাতে তোমরা গণনা পুরো করো। কোন গণনা? তাবারী, সঙ্গে দাহহাক ও ইবন যায়দ বলেন, অসুস্থ ও মুসাফিরের যে রোজাগুলো ছুটে গেছে, অন্য দিনে সেগুলো পুরো করা। বাগাভীও তা-ই বলেন, পাশে রাখেন আতার পাঠ: মাসের দিনের সংখ্যা। কুরতুবী দুই অর্থই রাখেন। দ্বিতীয়টি হলো চাঁদ ধরে মাস, তা ২৯ দিনের হোক বা ৩০ দিনের।"
+          },
+          {
+            "en": "As-Sa'di hears a guard in it: nobody should imagine that fasting part of Ramadan achieves what it is for. Ibn Kathir joins the clauses: Allah allowed you to break the fast because He wanted ease for you, and told you to make it up so that you complete the number of your month. Must the made-up days run without a gap? He records both views and says most early and later scholars held that they may be spread out. The ease moves the days; it does not cancel them.",
+            "bn": "সা'দী এতে একটা সতর্কতা শোনেন: কেউ যেন না ভাবে, রমজানের কিছু রোজা রাখলেই তার উদ্দেশ্য পূরণ হয়ে যায়। ইবন কাসীর দুই বাক্যকে জুড়ে দেন। আল্লাহ সহজ চেয়েছেন বলে রোজা ভাঙার ছাড় দিয়েছেন, আর কাজা করতে বলেছেন যাতে মাসের সংখ্যা পুরো হয়। কাজা রোজা কি একটানা রাখতে হবে? তিনি দুটি মতই জানান। তারপর বলেন, আগের ও পরের যুগের অধিকাংশ আলিমের মতে ভেঙে ভেঙেও রাখা যায়। সহজতা দিনগুলোকে সরিয়ে দেয়, মুছে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Takbir Before the Thanks",
+          "bn": "শোকরের আগে তাকবীর"
+        },
+        "p": [
+          {
+            "en": "The month closes on the tongue: wa-li-tukabbiru Allaha 'ala ma hadakum, that you magnify Allah for having guided you. At-Tabari says a group of commentators took this as the takbir of the day of Fitr. Zayd ibn Aslam timed it from the sighting of the crescent until the imam leaves; Ibn 'Abbas (RA) called it a right upon Muslims from the crescent of Shawwal until they finish their 'Id. Ibn Kathir notes that Dawud ibn 'Ali made it obligatory at that 'Id, Abu Hanifah did not hold it prescribed there, and the rest recommend it.",
+            "bn": "মাস শেষ হয় জিহ্বায়: ওয়ালি তুকাব্বিরুল্লাহা আলা মা হাদাকুম, তোমাদের হিদায়াত দেওয়ার জন্য তোমরা যেন আল্লাহর বড়ত্ব বলো। তাবারী বলেন, তাফসীরকারদের একটি দল একে ঈদুল ফিতরের দিনের তাকবীর বলেছেন। যায়দ ইবন আসলাম সময় ধরেন চাঁদ দেখা থেকে ইমামের ফিরে যাওয়া পর্যন্ত। ইবন আব্বাস (রাঃ) বলেন, শাওয়ালের চাঁদ দেখা থেকে ঈদ শেষ করা পর্যন্ত তাকবীর বলা মুসলিমদের উপর হক। ইবন কাসীর জানান, সে ঈদে দাউদ ইবন আলী তাকবীরকে ওয়াজিব বলেন, আবূ হানীফার মতে সেখানে তা বিধিবদ্ধ নয়, আর বাকিরা একে মুস্তাহাব বলেন।"
+          },
+          {
+            "en": "The last word is thanks: wa-la'allakum tashkurun. At-Tabari reads la'alla here as so that: so that you thank Allah for guiding and helping you, and for making easy what, had He willed, He could have made hard. Ibn Kathir ties thanks to conduct: when you carry out what He commanded, leave what He forbade and keep His limits, perhaps you will be among the thankful. A verse that opened with a Book coming down closes with people looking up in gratitude. Between them lie the days, and whether I finished them.",
+            "bn": "শেষ কথাটি শোকর: ওয়া লাআল্লাকুম তাশকুরূন। তাবারী এখানে লাআল্লা পড়েন 'যাতে' অর্থে: যাতে তোমরা আল্লাহর শোকর করো, কারণ তিনি হিদায়াত ও তাওফীক দিয়েছেন, আর চাইলে যা কঠিন করতে পারতেন তা সহজ করেছেন। ইবন কাসীর শোকরকে আমলের সঙ্গে বাঁধেন: তাঁর হুকুম পালন করলে, তাঁর নিষেধ ছাড়লে, তাঁর সীমা রক্ষা করলে আশা করা যায় তোমরা শোকরকারীদের দলে থাকবে। যে আয়াত শুরু হয়েছিল কিতাব নেমে আসা দিয়ে, তা শেষ হলো কৃতজ্ঞ মানুষের মুখে। মাঝখানে আছে দিনগুলো, আর এই প্রশ্ন: আমি কি সেগুলো পুরো করেছি?"
+          }
+        ]
+      }
+    ]
+  },
   "2:186": {
     "sections": [
       {

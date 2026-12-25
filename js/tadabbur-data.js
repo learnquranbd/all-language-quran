@@ -59053,6 +59053,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let the limits Allah has set stop your hand before harm is done, leave justice to those entrusted with it, and let that first restraint grow into taqwa.",
     "lessonBn": "ক্ষতি হওয়ার আগেই আল্লাহর দেওয়া সীমা যেন আপনার হাত থামায়। বিচার ছেড়ে দিন যাঁদের উপর তার দায়িত্ব, তাঁদের হাতে, আর সেই প্রথম সংযমকে তাকওয়ায় বেড়ে উঠতে দিন।"
+  },
+  "2:185": {
+    "reflectionEn": "Before it asks anyone to fast, the verse tells me what this month is: the month the Qur'an came down. Then comes the command, and in the same breath, room. Whoever is ill or on a journey can count the days later. Allah wants ease for you, it says; He does not want hardship for you. Yet the very next words ask me to complete the count, so the ease is a kindness and not a way to forget. I want to hold both: never to look down on the one who uses the door Allah opened, and never to lean on that door when I do not need it. And when the month closes, I want His greatness on my tongue, and thanks.",
+    "reflectionBn": "কাউকে রোজা রাখতে বলার আগে আয়াতটি আমাকে জানায় এ মাস আসলে কী: এ মাসে কুরআন নাযিল হয়েছে। তারপর আসে হুকুম, আর সেই সঙ্গেই একটু জায়গা। যে অসুস্থ বা সফরে, সে অন্য সময়ে দিনগুলো গুনে নেবে। আল্লাহ তোমাদের জন্য সহজটা চান, কঠিনটা চান না। অথচ ঠিক পরের কথাই আমাকে গণনা পুরো করতে বলে। তাই এই সহজতা দয়া, ভুলে যাওয়ার অজুহাত নয়। আমি দুটোই ধরে রাখতে চাই। আল্লাহ যে দরজা খুলে দিয়েছেন, তা যে ব্যবহার করে তাকে যেন ছোট চোখে না দেখি। আবার দরকার না থাকলে নিজেও যেন সেই দরজায় হেলান না দিই। আর মাস যখন ফুরাবে, মুখে যেন থাকে তাঁর বড়ত্ব আর শোকর।",
+    "pointsEn": [
+      "If this month is known by the Qur'an, how much of my Ramadan actually goes to the Qur'an?",
+      "Do I still owe days from an earlier Ramadan, and when will I begin to make them up?",
+      "When have I judged someone for not fasting without knowing what illness or journey lay behind it?",
+      "Where am I making my worship harder than Allah asked, and where am I calling it ease when it is only neglect?",
+      "On the last evening of Ramadan, what do I usually do first: magnify Allah for guiding me, or turn to my shopping and my plans?"
+    ],
+    "pointsBn": [
+      "এ মাসের পরিচয় যদি কুরআন হয়, তবে আমার রমজানের কতটুকু সময় সত্যিই কুরআনের কাছে যায়?",
+      "আগের কোনো রমজানের রোজা কি আমার বাকি আছে? কবে থেকে সেগুলো কাজা করা শুরু করব?",
+      "কাউকে রোজা না রাখতে দেখে, পেছনের অসুখ বা সফরের খবর না জেনেই কবে আমি মনে মনে রায় দিয়ে ফেলেছি?",
+      "কোথায় আমি নিজের ইবাদতকে আল্লাহর চাওয়ার চেয়ে কঠিন করে তুলছি? আর কোথায় নিছক গাফিলতিকে সহজতা বলে চালাচ্ছি?",
+      "রমজানের শেষ সন্ধ্যায় আমি সাধারণত আগে কী করি: হিদায়াতের জন্য আল্লাহর বড়ত্ব বলি, নাকি কেনাকাটা আর পরিকল্পনায় ডুবে যাই?"
+    ],
+    "lessonEn": "Let Ramadan take you back to the Qur'an, accept Allah's ease when you truly need it, make up what you owe, and close the month with His greatness and your thanks.",
+    "lessonBn": "রমজান আপনাকে কুরআনের কাছে ফিরিয়ে নিক। সত্যিই দরকার হলে আল্লাহর দেওয়া সহজতা গ্রহণ করুন, বাকি রোজা পুরো করুন, আর মাস শেষ করুন তাঁর বড়ত্ব ও শোকর দিয়ে।"
   }
 };
 
