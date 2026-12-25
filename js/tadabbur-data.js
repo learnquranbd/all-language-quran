@@ -62513,6 +62513,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When something Allah has promised looks impossible, measure it by the One who made you from nothing, not by what your own hands could do.",
     "lessonBn": "আল্লাহর কোনো ওয়াদা অসম্ভব মনে হলে তা নিজের হাতের সাধ্য দিয়ে মাপবেন না, মাপুন তাঁকে দিয়ে, যিনি আপনাকে শূন্য থেকে বানিয়েছেন।"
+  },
+  "12:100": {
+    "reflectionEn": "The family is together. He lifts his parents onto the seat beside him, they bow as people greeted in their day, and a boy's dream has come true. Then he speaks, and what he leaves out is striking. He mentions the prison, because Allah took him out of it. He does not mention the well, because the brothers who left him there are listening. He thanks Allah for bringing them to him, as if he were the one helped. The quarrel he lays at Satan's door. He ends with his Lord, who brings about what He wills in ways we miss. I have a story too, and people who hurt me are in it. When I tell it, who is thanked, and who is made to look down?",
+    "reflectionBn": "এতদিন পরে পরিবারের সবাই এক জায়গায়। তিনি বাবা-মাকে নিজের পাশে উঁচু আসনে তুলে বসালেন। সে যুগের অভিবাদনের রীতিতে তাঁরা নত হলেন, আর এক বালকের স্বপ্ন সত্যি হয়ে গেল। এরপর তিনি কথা বললেন। কী কী বললেন না, সেটাই চোখে পড়ে। জেলের কথা তুললেন, কারণ আল্লাহ তাঁকে সেখান থেকে বের করেছেন। কুয়ার কথা তুললেন না, কারণ যে ভাইয়েরা তাঁকে সেখানে ফেলে গিয়েছিল, তারা সব শুনছে। তাঁদের এনে দেওয়ার জন্য আল্লাহর শুকরিয়া করলেন এমনভাবে, যেন উপকারটা তিনি নিজেই পেয়েছেন। ঝগড়ার দায় চাপালেন শয়তানের উপর। আর শেষ করলেন নিজের রবের কথা দিয়ে, যিনি যা চান তা এমন পথে ঘটান যা আমাদের চোখেই পড়ে না। আমারও একটা গল্প আছে, তাতে এমন মানুষও আছে যারা আমাকে কষ্ট দিয়েছে। গল্পটা যখন বলি, তখন শুকরিয়া যায় কার দিকে, আর মাথা নিচু হয় কার?",
+    "pointsEn": [
+      "When I talk about my hard years, do I begin with what people did to me or with what Allah did for me?",
+      "Which old wrong, already admitted and forgiven, do I still slip into conversation so that someone will feel it?",
+      "When I help my family, do I speak as the one who received a kindness, or do I let them feel how much they owe me?",
+      "What did I once dislike that I can now see was a road to something good?",
+      "What place of honour can I give my parents this week, or those who raised me in their place?"
+    ],
+    "pointsBn": [
+      "জীবনের কঠিন বছরগুলোর কথা বলতে গেলে আমি কোথা থেকে শুরু করি? মানুষ আমার সঙ্গে কী করেছে সেখান থেকে, নাকি আল্লাহ আমার জন্য কী করেছেন সেখান থেকে?",
+      "কোন পুরোনো অন্যায়, যা স্বীকারও করা হয়েছে, মাফও করা হয়েছে, আমি এখনো কথার ফাঁকে ঢুকিয়ে দিই যাতে কারও গায়ে লাগে?",
+      "পরিবারের কারও উপকার করলে আমি কি এমনভাবে কথা বলি যেন অনুগ্রহটা আমিই পেয়েছি, নাকি তাদের বুঝিয়ে দিই তারা আমার কাছে কতটা ঋণী?",
+      "একসময় কোন জিনিসটা আমার একেবারেই পছন্দ হয়নি, অথচ এখন দেখি সেটাই ছিল ভালো কিছুর দিকে যাওয়ার পথ?",
+      "এ সপ্তাহে বাবা-মাকে, কিংবা তাঁদের জায়গায় যাঁরা আমাকে বড় করেছেন তাঁদের, সম্মানের কোন জায়গাটা দিতে পারি?"
+    ],
+    "lessonEn": "When Allah brings you through, tell the story as thanks: name His kindness first, honour your parents, and leave out what would shame those you have already forgiven.",
+    "lessonBn": "আল্লাহ যখন কঠিন সময় পার করে দেন, তখন নিজের গল্পটা শুকরিয়া হিসেবে বলুন। আগে তাঁর অনুগ্রহের কথা বলুন, বাবা-মাকে সম্মান দিন, আর যাদের মাফ করে দিয়েছেন তাদের লজ্জা দেয় এমন কথা বাদ দিন।"
   }
 };
 

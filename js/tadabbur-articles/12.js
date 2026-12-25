@@ -8775,6 +8775,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:100": {
+    "sections": [
+      {
+        "h": {
+          "en": "Raised to the Seat Beside Him",
+          "bn": "পাশের আসনে তুলে বসানো"
+        },
+        "p": [
+          {
+            "en": "Wa-rafa'a abawayhi 'ala al-'arsh: and he raised his parents onto the throne. This is the long verse of the reunion, 46 Arabic words, and it moves from an act to a bow and from the bow to a speech. At-Tabari glosses al-'arsh as as-sarir, the raised seat, and carries that from Ibn 'Abbas, Mujahid, ad-Dahhak, Qatada and as-Suddi; Ibn Zayd says it was the place where he sat. Al-Qurtubi notes that the word can also stand for kingship itself.",
+            "bn": "ওয়া রাফাআ আবাওয়াইহি আলাল আরশ: আর তিনি তাঁর পিতা-মাতাকে সিংহাসনে তুলে বসালেন। মিলনের এই আয়াতটি দীর্ঘ, আরবিতে ৪৬টি শব্দ। শুরু একটি কাজ দিয়ে, তারপর নত হওয়া, তারপর একটি ভাষণ। তাবারী আরশের অর্থ করেন সারীর, অর্থাৎ উঁচু আসন। এ অর্থ তিনি আনেন ইবন আব্বাস, মুজাহিদ, দাহহাক, কাতাদা ও সুদ্দী থেকে। ইবন যায়দ বলেন, এ হলো তাঁর বসার জায়গা। কুরতুবী জানান, শব্দটি দিয়ে খোদ রাজত্বও বোঝানো হয়।"
+          },
+          {
+            "en": "The commentators notice nearness as well as height. Al-Baghawi explains raf' as moving something upward: he seated the two of them there. Ibn Kathir says he seated them with him, on his own seat. The Muyassar says it was at his side, and gives the reason: to honour them. As-Sa'di calls it the king's seat, the sitting place of the 'Aziz. Whether abawayhi means father and mother or father and aunt is set out in the reflection on 12:99. On either reading, a man with a high seat uses it to lift his parents up.",
+            "bn": "মুফাসসিরদের চোখে শুধু উচ্চতা নয়, কাছে বসানোটাও ধরা পড়ে। বাগাভী বলেন, রাফ' মানে কোনো কিছুকে উপরের দিকে নেওয়া, অর্থাৎ দুজনকে সেখানে বসালেন। ইবন কাসীরের কথায়, নিজের আসনে নিজের সঙ্গেই তাঁদের বসালেন। মুয়াসসার বলে, বসালেন নিজের পাশে, আর কারণটাও জানায়: তাঁদের সম্মান দিতে। সা'দীর ভাষায় এ ছিল রাজাসন, আযীযের বসার জায়গা। আবাওয়াইহি বলতে বাবা-মা, নাকি বাবা আর খালা, সে আলোচনা আছে ১২:৯৯ আয়াতের লেখায়। যে অর্থই ধরা হোক, উঁচু আসনের মানুষটি সেই আসন কাজে লাগালেন বাবা-মাকে উপরে তুলতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Bow Meant as Greeting",
+          "bn": "অভিবাদনের জন্য নত হওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa-kharru lahu sujjadan: and they fell before him in prostration. The first question is the pronoun, him. At-Tabari reads it of Yusuf (AS), and relates from Ibn 'Abbas that his parents and brothers bowed to him. Al-Baghawi and Ma'arif al-Qur'an relate a different word from Ibn 'Abbas, that the prostration was to Allah. Al-Qurtubi has a view like it, reported from al-Hasan: they bowed in thanks to Allah, with Yusuf like a qibla, the direction they faced. An-Naqqash, quoted there, calls that a mistake, because the dream itself said: I saw them bowing to me (12:4).",
+            "bn": "ওয়া খাররূ লাহূ সুজ্জাদা: আর তাঁরা তাঁর সামনে সিজদায় লুটিয়ে পড়লেন। প্রথম প্রশ্ন: 'তাঁর সামনে' মানে কার সামনে? তাবারীর পাঠে ইউসুফ (আঃ)-এর সামনে। ইবন আব্বাস থেকে তিনি বর্ণনা করেন, বাবা-মা আর ভাইয়েরা তাঁকেই সিজদা করেছিলেন। বাগাভী ও মাআরিফুল কুরআন ইবন আব্বাস থেকেই অন্য কথা আনেন: সিজদাটি ছিল আল্লাহর উদ্দেশে। কুরতুবীতেও কাছাকাছি একটি মত আছে, যা হাসান থেকে বর্ণিত: তাঁরা সিজদা করেছিলেন আল্লাহর শুকরিয়ায়, ইউসুফ (আঃ) ছিলেন কিবলার মতো, যেদিকে তাঁরা মুখ করেছিলেন। সেখানেই উদ্ধৃত নাক্কাশ একে ভুল বলেন, কারণ স্বপ্নেই তো বলা আছে: আমি দেখলাম তারা আমাকে সিজদা করছে (১২:৪)।"
+          },
+          {
+            "en": "The second question is its form, and al-Qurtubi lists three answers. Al-Hasan said it was not a prostration but a custom they had, a nod of the head. Ath-Thawri, ad-Dahhak and others said it was a prostration like that known to us. A third view, given without a name, makes it a bend like the bowing of prayer, without going down to the ground. Al-Baghawi's own ranking of the views is in the reflection on 12:101. This page takes no side on the form.",
+            "bn": "দ্বিতীয় প্রশ্ন, সেই সিজদা দেখতে কেমন ছিল। কুরতুবী তিনটি উত্তর সাজান। হাসান বলেন, তা সিজদা ছিল না, ছিল তাঁদের এক রীতি: মাথা ঝুঁকিয়ে ইশারা করা। সাওরী, দাহহাক ও আরও কেউ কেউ বলেন, আমরা যে সিজদা চিনি, সেটাই ছিল। তৃতীয় মতটি কার, তা বলা নেই। সে মতে এ ছিল রুকুর মতো ঝোঁকা, মাটি পর্যন্ত নামা নয়। বাগাভী কোন মতকে এগিয়ে রাখেন, তা আছে ১২:১০১ আয়াতের লেখায়। ধরনটা নিয়ে এ লেখা কোনো পক্ষ নেয় না।"
+          },
+          {
+            "en": "If the bow was to him, its meaning is not in dispute. Al-Qurtubi reports that the commentators agreed: whatever its form, it was a greeting, not worship. At-Tabari says it belonged to people's manners, and Ibn Zayd that it was for his honour, as the angels bowed to Adam (AS). Ibn Kathir says this was allowed in earlier laws, then forbidden in ours, with prostration kept for Allah alone. Qatada names what was given in its place: salam, the greeting of the people of Paradise. Ibn Kathir's two reports about Companions name no collection, so they are only mentioned; no commentary read here quotes a graded hadith on this verse.",
+            "bn": "সিজদা যদি তাঁর সামনেই হয়ে থাকে, তবে তার অর্থ নিয়ে ভাগাভাগি নেই। কুরতুবী জানান, মুফাসসিরেরা একমত: ধরন যা-ই হোক, তা ছিল অভিবাদন, ইবাদত নয়। তাবারী বলেন, এ ছিল মানুষের আদব-কায়দার অংশ। ইবন যায়দ বলেন, এ ছিল তাঁর মর্যাদার জন্য, যেমন ফেরেশতারা আদম (আঃ)-কে সিজদা করেছিলেন। ইবন কাসীরের ভাষ্য, আগের শরীয়তগুলোতে এর অনুমতি ছিল, পরে এই উম্মতে তা হারাম হয়, আর সিজদা থাকে শুধু আল্লাহর জন্য। এর জায়গায় কী এল, তা বলেন কাতাদা: সালাম, জান্নাতবাসীদের অভিবাদন। এ প্রসঙ্গে ইবন কাসীর সাহাবীদের দুটি বর্ণনাও আনেন, তবে কোনো গ্রন্থের নাম বলেন না। তাই এখানে শুধু উল্লেখটুকু থাকল। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতে মান উল্লেখ করে কোনো হাদীস আনেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Dream Turned Into",
+          "bn": "স্বপ্ন শেষে যা হয়ে দাঁড়াল"
+        },
+        "p": [
+          {
+            "en": "Then he turns to his father: ya abati, hadha ta'wilu ru'yaya min qablu, my father, this is the ta'wil of my dream of before. The word here does not mean an explanation given in speech. At-Tabari paraphrases: this is what my dream has come to, the dream he saw before his brothers did what they did. Ibn Kathir says ta'wil is used for what a matter ends up as, and cites 7:53. As-Sa'di says: this is its taking place, the point it arrived at.",
+            "bn": "এবার তিনি বাবার দিকে ফেরেন: ইয়া আবাতি হাযা তা'বীলু রু'ইয়ায়া মিন কাবল, আব্বা, এ-ই আমার আগের সেই স্বপ্নের তা'বীল। তা'বীল মানে এখানে মুখে বলা ব্যাখ্যা নয়। তাবারী কথাটা খুলে বলেন এভাবে: আমার স্বপ্ন শেষ পর্যন্ত এখানে এসে দাঁড়িয়েছে। সেই স্বপ্ন, যা তিনি দেখেছিলেন ভাইয়েরা যা করার তা করারও আগে। ইবন কাসীর বলেন, কোনো বিষয় শেষে যা হয়ে দাঁড়ায়, তাকেও তা'বীল বলে, আর তিনি ৭:৫৩ আয়াত সামনে আনেন। সা'দী বলেন, এ হলো স্বপ্নটির ঘটে যাওয়া, যেখানে গিয়ে তা পৌঁছাল।"
+          },
+          {
+            "en": "Qad ja'alaha rabbi haqqan: my Lord has made it true. Ibn Kathir explains haqqan as sound and truthful. As-Sa'di says: He did not make it a jumble of dreams, the phrase the king's chiefs use in 12:44. How long did it take? The reports run from 18 years (Ibn Ishaq) to 83 (a report from al-Hasan), with 22, 35, 36, 40 and 80 between them; some count from the dream, others from the parting. The commentaries raise none of these to the Prophet ﷺ, and none is settled here.",
+            "bn": "কাদ জাআলাহা রাব্বী হাক্কা: আমার রব তা সত্য করেছেন। ইবন কাসীরের ব্যাখ্যায় হাক্কান মানে সঠিক ও সত্য। সা'দী বলেন, আল্লাহ একে এলোমেলো স্বপ্ন হতে দেননি। ১২:৪৪ আয়াতে রাজার সভাসদেরা এই এলোমেলো স্বপ্ন কথাটাই বলেছিল। কত বছর লেগেছিল? বর্ণনাগুলো ১৮ বছর (ইবন ইসহাক) থেকে ৮৩ বছর (হাসানের এক বর্ণনা) পর্যন্ত ছড়ানো, মাঝে আছে ২২, ৩৫, ৩৬, ৪০ ও ৮০। কেউ গোনেন স্বপ্ন থেকে, কেউ বিচ্ছেদ থেকে। তাফসীরগুলোতে এর কোনোটিই নবী ﷺ পর্যন্ত পৌঁছায় না, এখানেও কোনোটিকে চূড়ান্ত ধরা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Arrival, His Blessing",
+          "bn": "তাঁদের আসাও তাঁর নিয়ামত"
+        },
+        "p": [
+          {
+            "en": "Now come the thanks: wa-qad ahsana bi, and He was good to me. Al-Baghawi glosses it as He bestowed favour on me, and Ibn Kathir says he is recounting Allah's blessings on him. As-Sa'di stops at the small word bi. Yusuf (AS) names two favours, his release from prison and his family's arrival from the open country. For the second, as-Sa'di points out, he did not say ahsana bikum, He was good to you. He said ahsana bi, and so made their coming a kindness that returned to him.",
+            "bn": "এবার শুকরিয়ার পালা: ওয়া কাদ আহসানা বী, তিনি আমার প্রতি অনুগ্রহ করেছেন। বাগাভী অর্থ করেন, আমাকে নিয়ামত দিয়েছেন। ইবন কাসীর বলেন, তিনি নিজের উপর আল্লাহর নিয়ামতগুলোর কথা বলছেন। সা'দী থামেন ছোট্ট একটি শব্দে: বী, আমার প্রতি। ইউসুফ (আঃ) দুটি অনুগ্রহের নাম নেন, জেল থেকে নিজের মুক্তি আর মরু অঞ্চল থেকে পরিবারের আসা। সা'দী দেখান, দ্বিতীয়টির বেলায় তিনি বলেননি আহসানা বিকুম, তোমাদের প্রতি অনুগ্রহ করেছেন। বললেন আহসানা বী। তাঁদের আসাটাকেও তিনি বানিয়ে দিলেন নিজের পাওয়া অনুগ্রহ।"
+          },
+          {
+            "en": "Wa-ja'a bikum mina al-badw: and He brought you from the open country. Al-Baghawi describes badw as a stretch of land where herding people live with their animals. Ibn Jurayj and Qatada say the family were people of the open country and of flocks. Qatada places them in the land of Kan'an, and Ibn Ishaq relates from some scholars a place in Palestine. Al-Qurtubi also records, from ad-Dahhak from Ibn 'Abbas, that Bada is the name of a place. Ma'arif al-Qur'an hears a hint of blessing here: from a countryside with few comforts to a city and royal honours.",
+            "bn": "ওয়া জাআ বিকুম মিনাল বাদউ: আর তোমাদের নিয়ে এসেছেন মরু অঞ্চল থেকে। বাগাভীর বর্ণনায় বাদউ হলো এমন খোলা ভূমি, যেখানে পশুপালক মানুষ তাদের পশু নিয়ে থাকে। ইবন জুরাইজ ও কাতাদা বলেন, পরিবারটি ছিল খোলা প্রান্তরের পশুপালক। কাতাদার মতে তাঁদের বাস ছিল কানআনের ভূমিতে, আর ইবন ইসহাক কয়েকজন আলেমের বরাতে ফিলিস্তিনের একটি জায়গার কথা বলেন। কুরতুবী আরেকটি মতও লেখেন, দাহহাকের সূত্রে ইবন আব্বাস থেকে: বাদা একটি জায়গার নাম। মাআরিফুল কুরআন এখানে নিয়ামতের ইশারা দেখে: যে গ্রামাঞ্চলে সুযোগ-সুবিধা কম, সেখান থেকে শহরে, রাজকীয় সম্মানের মধ্যে।"
+          },
+          {
+            "en": "As-Sa'di points to something else left unsaid. Yusuf (AS) did not say that Allah brought them out of hunger and toil. Yet in 12:88 his brothers had stood before him and said that hardship had touched them and their family, and had asked for grain and charity. He could have reminded the room who had fed whom. As-Sa'di puts the choice down to his gentleness and the beauty of his address.",
+            "bn": "এর পাশেই সা'দী আরেকটি না-বলা কথা ধরিয়ে দেন। ইউসুফ (আঃ) বলেননি যে আল্লাহ তাঁদের ক্ষুধা আর কষ্ট থেকে তুলে এনেছেন। অথচ ১২:৮৮ আয়াতে এই ভাইয়েরাই তাঁর সামনে দাঁড়িয়ে বলেছিল, আমরা ও আমাদের পরিবার কষ্টে পড়েছি, আর চেয়েছিল শস্য ও সদকা। কে কাকে খাইয়েছে, ঘরভর্তি মানুষকে তিনি তা মনে করিয়ে দিতে পারতেন। সা'দীর মতে, না বলাটা তাঁর কোমলতা আর সুন্দর সম্বোধনের পরিচয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Well Goes Unnamed",
+          "bn": "কুয়ার কথা মুখে এল না"
+        },
+        "p": [
+          {
+            "en": "Idh akhrajani mina as-sijn: when He took me out of the prison. Why name the prison and not the well, when al-Baghawi himself calls the well the harder trial? The answer several commentators give is courtesy. Al-Baghawi: so that his brothers would not be ashamed, after he had told them no reproach on you today (12:92). Al-Qurtubi: so as not to remind them of what they did once he had pardoned them. As-Sa'di: because his pardon was complete, and he does not mention that sin.",
+            "bn": "ইয আখরাজানী মিনাস সিজন: যখন তিনি আমাকে জেল থেকে বের করলেন। বাগাভী নিজেই বলেন, কুয়ার বিপদ ছিল জেলের চেয়ে কঠিন। তাহলে জেলের নাম এল, কুয়ার নাম এল না কেন? কয়েকজন মুফাসসিরের উত্তর হলো সৌজন্য। বাগাভী বলেন, যাতে ভাইয়েরা লজ্জা না পায়, কারণ তিনি তো আগেই তাদের বলেছেন, আজ তোমাদের বিরুদ্ধে কোনো অভিযোগ নেই (১২:৯২)। কুরতুবী বলেন, মাফ করে দেওয়ার পর তাদের কৃতকর্ম যেন আর মনে করিয়ে দেওয়া না হয়। সা'দী বলেন, কারণ তাঁর ক্ষমা ছিল পরিপূর্ণ, সেই গুনাহের কথা তিনি আর তোলেন না।"
+          },
+          {
+            "en": "Al-Baghawi has another answer, drawn from the favour itself. When Yusuf (AS) left the well he passed into slavery; when he left the prison he passed into rule. So the release from prison was the greater blessing. The first answer looks at the brothers and the second at the gift, and al-Baghawi sets both side by side. At-Tabari's paraphrase stays with the gift: Allah was good to me in bringing me out of the prison where I was held.",
+            "bn": "বাগাভীর আরেকটি উত্তর আছে, যা তিনি নেন নিয়ামতটির ভেতর থেকেই। কুয়া থেকে বেরিয়ে ইউসুফ (আঃ) পড়েছিলেন দাসত্বে, আর জেল থেকে বেরিয়ে পৌঁছেছিলেন শাসনক্ষমতায়। তাই জেল থেকে মুক্তিই ছিল বড় নিয়ামত। প্রথম উত্তরের নজর ভাইদের দিকে, দ্বিতীয়টির নজর নিয়ামতের দিকে, আর বাগাভী দুটোই পাশাপাশি রাখেন। তাবারীর ভাষ্যও থাকে নিয়ামতের কথায়: যে জেলে আমি বন্দি ছিলাম, সেখান থেকে বের করে এনে আল্লাহ আমার প্রতি অনুগ্রহ করেছেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the whole speech as a life retold. It counts three stages of hardship: the wrong done by his brothers, the separation from his parents, and the prison. Yusuf (AS) changes their order. He starts with the last, and even there he speaks of the release, not of how he entered or what he suffered. The long separation appears only at its happy end, when his family is brought to him. The first stage comes at the close, and there it is put down to Satan. Prophets, it says, find cause for thanks in every state.",
+            "bn": "মাআরিফুল কুরআন পুরো ভাষণটিকে পড়ে নতুন করে বলা এক জীবনকাহিনি হিসেবে। কষ্টের তিনটি ধাপ সে গোনে: ভাইদের অন্যায়, বাবা-মায়ের কাছ থেকে বিচ্ছেদ, আর জেল। ইউসুফ (আঃ) এই ক্রম উল্টে দেন। শুরু করেন শেষেরটি দিয়ে। সেখানেও বলেন মুক্তির কথা। কীভাবে ঢুকেছিলেন, কী সয়েছিলেন, তা বলেন না। দীর্ঘ বিচ্ছেদের কথা আসে শুধু তার আনন্দের শেষটুকুতে, যখন পরিবারকে তাঁর কাছে আনা হয়। প্রথম ধাপটি আসে সবার শেষে, আর সেখানে দায় যায় শয়তানের উপর। মাআরিফ বলে, নবীরা সব অবস্থাতেই শুকরিয়ার কারণ খুঁজে পান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Rift Put Down to Satan",
+          "bn": "ফাটলের দায় শয়তানের উপর"
+        },
+        "p": [
+          {
+            "en": "Min ba'di an nazagha ash-shaytanu bayni wa-bayna ikhwati: after Satan had stirred up trouble between me and my brothers. At-Tabari glosses nazagha as spoiled, and the Muyassar says he spoiled the bond of brotherhood between them. Al-Baghawi names the means, envy, and al-Qurtubi has the same from Ibn 'Abbas. The verb is studied in the reflection on 7:200, and the one on 12:5 and 12:6 shows how this sentence answers a father's early warning about the same enemy.",
+            "bn": "মিম বা'দি আন নাযাগাশ শাইতানু বাইনী ওয়া বাইনা ইখওয়াতী: শয়তান আমার আর আমার ভাইদের মাঝে বিবাদ বাধানোর পর। তাবারী নাযাগার অর্থ করেন নষ্ট করে দেওয়া। মুয়াসসার বলে, শয়তান তাঁদের ভ্রাতৃত্বের বন্ধনটাই নষ্ট করে দিয়েছিল। কী দিয়ে নষ্ট করল, তা বলেন বাগাভী: হিংসা দিয়ে। কুরতুবীও ইবন আব্বাস থেকে একই কথা আনেন। ক্রিয়াটির আলোচনা আছে ৭:২০০ আয়াতের লেখায়। আর ১২:৫ ও ১২:৬ আয়াতের লেখাটি দেখায়, একই শত্রু নিয়ে বাবার সেই প্রথম সতর্কবাণীর সঙ্গে এ বাক্য কীভাবে মিলে যায়।"
+          },
+          {
+            "en": "In al-Qurtubi's commentary the wording is heard as generosity: he turned their fault over to Satan, out of nobility towards them. As-Sa'di looks at bayni, between me. Yusuf (AS) did not say that Satan incited my brothers; he spoke as if the fault had come from both sides. That is as-Sa'di's praise of his courtesy, not a finding against him. The brothers had already owned the wrong as theirs, in 12:91 and again in 12:97. So naming Satan here does not erase what people did.",
+            "bn": "কুরতুবীর তাফসীরে এ কথাকে উদারতা হিসেবে দেখা হয়েছে: ভাইদের প্রতি মহত্ত্ব দেখিয়ে তিনি তাদের দোষ শয়তানের দিকে ঘুরিয়ে দিলেন। সা'দীর নজর বাইনী শব্দে, আমার মাঝে। ইউসুফ (আঃ) বলেননি যে শয়তান আমার ভাইদের উসকে দিয়েছিল। এমনভাবে বললেন যেন দোষটা দুই দিক থেকেই এসেছিল। সা'দী এভাবে তাঁর সৌজন্যের প্রশংসা করেন, তাঁর উপর কোনো দোষ দেন না। অন্যায় যে নিজেদের, ভাইয়েরা তা আগেই মেনে নিয়েছিল, ১২:৯১ আয়াতে, আবার ১২:৯৭ আয়াতে। তাই এখানে শয়তানের নাম নেওয়ায় মানুষের কাজ মুছে যায় না।"
+          },
+          {
+            "en": "One boundary should be stated plainly. The verse describes one household, a rift inside it, and brothers who admitted their wrong and were forgiven. It licenses nothing against any living person, family or community, and it gives nobody a reason to hold those brothers' deed against anyone today. If the one who was wronged would not name the well in front of them, a reader has even less cause to use the story as a charge.",
+            "bn": "একটি সীমা সোজাসুজি বলে রাখা দরকার। আয়াতটি বলে একটি পরিবারের কথা, তার ভেতরের এক ফাটলের কথা, আর সেই ভাইদের কথা যারা নিজেদের অন্যায় স্বীকার করেছিল এবং মাফও পেয়েছিল। আজকের কোনো মানুষ, পরিবার বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। সেই ভাইদের কাজের জন্য আজ কাউকে দায়ী করার কারণও এতে নেই। যাঁর উপর অন্যায় হয়েছিল, তিনিই যখন তাদের সামনে কুয়ার নাম নিলেন না, তখন এ কাহিনিকে অভিযোগ বানানোর কারণ পাঠকের আরও কম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kindness Along Unwanted Roads",
+          "bn": "অপছন্দের পথ ধরে আসা দয়া"
+        },
+        "p": [
+          {
+            "en": "Inna rabbi latifun lima yasha': my Lord is subtle and kind in what He wills. The name al-Latif is studied in the reflections on 42:19, 22:63, 67:14 and 6:103; here it speaks about this story. Ibn Kathir: when He wills a matter, He appoints causes for it, makes it easy and decrees it. At-Tabari puts the signs of that kindness in Yusuf's (AS) own voice: He took me out of the prison and brought my family to me, after our homes had been far apart and after I had known slavery and captivity.",
+            "bn": "ইন্না রাব্বী লাতীফুল লিমা ইয়াশা: আমার রব যা চান, তা করেন সূক্ষ্মভাবে, দয়ার সঙ্গে। আল-লাতীফ নামটির আলাদা আলোচনা আছে ৪২:১৯, ২২:৬৩, ৬৭:১৪ ও ৬:১০৩ আয়াতের লেখায়। এখানে নামটি কথা বলে এই কাহিনি নিয়ে। ইবন কাসীর বলেন, আল্লাহ যখন কোনো কিছু চান, তার জন্য উপায় ঠিক করে দেন, তা সহজ করেন, নির্ধারণ করেন। তাবারী সেই দয়ার চিহ্নগুলো বলেন ইউসুফ (আঃ)-এর নিজের জবানিতে: তিনি আমাকে জেল থেকে বের করেছেন, আমার পরিবারকে এনে দিয়েছেন, অথচ আমাদের ঘর ছিল কত দূরে, আর আমি দেখেছি দাসত্ব ও বন্দিদশা।"
+          },
+          {
+            "en": "As-Sa'di describes how it feels from below. Allah brings His goodness to a servant from where he does not notice, and brings him to high places through things he dislikes. Al-Khattabi, quoted by al-Qurtubi, says that He arranges their good from where they do not expect it. The verse then closes on al-'Alim, al-Hakim, the pair Ya'qub (AS) had spoken in his grief in 12:83. As-Sa'di explains the second name: He puts things in their places and drives matters to the times decreed for them. The son repeats, with everything fulfilled, what the father said while waiting.",
+            "bn": "বান্দার দিক থেকে ব্যাপারটা কেমন লাগে, সা'দী তা বলেন। আল্লাহ বান্দার কাছে তাঁর অনুগ্রহ পৌঁছান এমন দিক থেকে যা সে টেরই পায় না, আর তাকে উঁচু মর্যাদায় পৌঁছে দেন এমন সব ঘটনার ভেতর দিয়ে যা তার অপছন্দ। কুরতুবীর উদ্ধৃতিতে খাত্তাবী বলেন, আল্লাহ তাদের কল্যাণের ব্যবস্থা করেন এমন জায়গা থেকে যা তারা ভাবতেও পারে না। আয়াত শেষ হয় আল-আলীম ও আল-হাকীম দিয়ে। শোকের ভেতর ইয়াকুব (আঃ) এই জোড়া নামই নিয়েছিলেন ১২:৮৩ আয়াতে। দ্বিতীয় নামটির ব্যাখ্যায় সা'দী বলেন, আল্লাহ প্রতিটি জিনিস তার জায়গায় রাখেন, আর সব বিষয়কে নিয়ে যান তার নির্ধারিত সময়ের দিকে। বাবা যা বলেছিলেন অপেক্ষার মধ্যে, ছেলে তা-ই বললেন সব পূর্ণ হওয়ার পর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Telling It as Thanks",
+          "bn": "নিজের গল্প শুকরিয়ায় বলা"
+        },
+        "p": [
+          {
+            "en": "Most of us carry a version of our life that we tell when family gathers, and the old injuries are often its best-rehearsed part. Yusuf (AS) shows another way to tell the truth. Every word he says is true. He chooses what comes first: his Lord's goodness, then the release, then the family brought home to him, and only then the rift, laid at an enemy's door. This week, take one story you often repeat and tell it once in that order. Leave out the detail that would make someone in the room look down.",
+            "bn": "পরিবারের সবাই জড়ো হলে আমরা প্রায় সবাই নিজের জীবনের একটা গল্প বলি, আর তার সবচেয়ে মুখস্থ অংশটা হয় পুরোনো আঘাতগুলো। ইউসুফ (আঃ) সত্য বলার আরেকটা ধরন দেখান। তাঁর প্রতিটি কথাই সত্য। তিনি শুধু বেছে নেন কোনটা আগে আসবে: প্রথমে রবের অনুগ্রহ, তারপর মুক্তি, তারপর তাঁর কাছে এনে দেওয়া পরিবার, আর সবার শেষে সেই ফাটল, যার দায় গেল শত্রুর ঘাড়ে। এ সপ্তাহে এমন একটা গল্প বেছে নিন যা আপনি বারবার বলেন, আর একবার তা এই ক্রমে বলে দেখুন। যে কথায় ঘরের কারও মাথা নিচু হয়ে যাবে, সেটা বাদ দিন।"
+          },
+          {
+            "en": "A caution belongs beside it. He spoke this way to brothers who had confessed and whom he had already forgiven. The verse does not ask anyone who is being harmed to keep silent, and in 12:50, before he would leave the prison, he asked that the matter of the women be looked into. Silence about a settled wrong is a gift from the person who was wronged; others cannot demand it. Where the matter is settled, though, the gift is within reach: a parent given the better seat, a name left unsaid, and Allah thanked aloud for what He did.",
+            "bn": "এর পাশে একটা সতর্কতাও দরকার। তিনি এভাবে কথা বলেছিলেন সেই ভাইদের সামনে, যারা দোষ স্বীকার করেছিল আর যাদের তিনি আগেই মাফ করেছিলেন। যার উপর এখনো জুলুম চলছে, তাকে চুপ থাকতে বলে না এ আয়াত। ১২:৫০ আয়াতে জেল ছেড়ে বেরোনোর আগে তিনি নিজেই চেয়েছিলেন, সেই নারীদের ব্যাপারটা খতিয়ে দেখা হোক। মিটে যাওয়া অন্যায় নিয়ে চুপ থাকা মজলুমের দেওয়া উপহার, অন্য কেউ তা দাবি করতে পারে না। তবে ব্যাপারটা সত্যিই মিটে গেলে উপহারটা দেওয়া কঠিন নয়: বাবা-মাকে ভালো আসনটা ছেড়ে দেওয়া, একটা নাম মুখে না আনা, আর আল্লাহ যা করেছেন তার জন্য সবার সামনে তাঁর শুকরিয়া করা।"
+          }
+        ]
+      }
+    ]
+  },
   "12:101": {
     "sections": [
       {
