@@ -59373,6 +59373,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Knowing the truth is not yet living by it: when clear guidance reaches you, let it bring you closer to others, and ask Allah to keep you from turning it into a quarrel.",
     "lessonBn": "সত্য জানা আর সত্য মেনে চলা এক কথা নয়। স্পষ্ট পথনির্দেশ পেলে তা দিয়ে মানুষের আরও কাছে আসুন, আর আল্লাহর কাছে চান, তা যেন ঝগড়ার কারণ না হয়।"
+  },
+  "3:7": {
+    "reflectionEn": "It is He who sent down the Book, and He tells us Himself that its verses are not all alike. Some are clear and carry the rest, the mother of the Book. Others can be taken more than one way. Then He shows two ways of meeting them. One goes looking for what can be bent, because the heart already wants something. The other says: we believe in it, all of it is from our Lord. So the verse weighs what I came for as well as what I know. An honest question is not crookedness; it deserves an answer. When a verse puzzles me, do I take it back to what is clear, and to those who know, or do I carry it off to win an argument?",
+    "reflectionBn": "কিতাব নাযিল করেছেন তিনিই, আর তিনি নিজেই জানিয়ে দিচ্ছেন, এর সব আয়াত এক রকম নয়। কিছু আয়াত স্পষ্ট, বাকিগুলোর ভার বয়, এগুলোই কিতাবের মূল। কিছু আয়াতের একাধিক অর্থ হতে পারে। এরপর তিনি দেখান এগুলোর সামনে দাঁড়ানোর দুই ধরন। একদল খোঁজে কোন কথাটা বাঁকানো যায়, কারণ অন্তর আগেই কিছু একটা চেয়ে বসে আছে। আরেক দল বলে: আমরা এতে ঈমান এনেছি, সবই আমাদের রবের কাছ থেকে। আমি কতটুকু জানি, শুধু সেটুকু নয়, আমি কী চাইতে এসেছি, আয়াত সেটাও মাপে। খাঁটি মনে প্রশ্ন করা বক্রতা নয়, সে প্রশ্ন উত্তর পাওয়ার যোগ্য। কোনো আয়াত আমাকে ধাঁধায় ফেললে আমি কি সেটা স্পষ্ট আয়াতের কাছে আর জানা মানুষের কাছে নিয়ে যাই, নাকি তর্কে জেতার জন্য তুলে রাখি?",
+    "pointsEn": [
+      "When I open the Qur'an with a question, do I want the answer, or do I want support for what I have already decided?",
+      "Which clear verse do I already understand well and still not live by?",
+      "Is there a verse that troubles me which I have never taken to anyone who knows?",
+      "Can I say 'I do not know' about something Allah has kept to Himself, and feel no loss of faith in saying it?",
+      "Have I ever used an unclear verse to unsettle someone else, or to win a point?"
+    ],
+    "pointsBn": [
+      "প্রশ্ন নিয়ে কুরআন খুললে আমি কি উত্তরটা চাই, নাকি যা আগেই ঠিক করে রেখেছি তার পক্ষে সমর্থন চাই?",
+      "কোন স্পষ্ট আয়াতটা আমি ভালো করেই বুঝি, অথচ এখনো সেভাবে চলি না?",
+      "এমন কোনো আয়াত কি আছে, যা আমাকে অস্থির করে, অথচ জানেন এমন কারও কাছে কখনো নিয়ে যাইনি?",
+      "আল্লাহ যা নিজের কাছে রেখেছেন, তা নিয়ে 'আমি জানি না' বলতে পারি কি, ঈমান কমে গেল মনে না করেই?",
+      "অস্পষ্ট কোনো আয়াত দিয়ে আমি কি কখনো কারও মন নড়বড়ে করেছি, বা তর্কে জিততে চেয়েছি?"
+    ],
+    "lessonEn": "Live by the verses that are clear, carry the unclear back to them, and say of the whole Book: we believe in it, all of it is from our Lord.",
+    "lessonBn": "স্পষ্ট আয়াত মেনে চলুন, অস্পষ্টকে তার কাছে ফিরিয়ে আনুন, আর পুরো কিতাব নিয়ে বলুন: আমরা এতে ঈমান এনেছি, সবই আমাদের রবের কাছ থেকে।"
   }
 };
 

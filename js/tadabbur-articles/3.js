@@ -455,6 +455,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "Not Every Verse Reads Alike",
+          "bn": "সব আয়াত এক রকম নয়"
+        },
+        "p": [
+          {
+            "en": "Huwa-lladhi anzala 'alayka-l-kitab: it is He who sent down the Book to you. 3:5 has just said that nothing on earth or in heaven is hidden from Allah, and at-Tabari carries that into this verse: He from whom nothing is hidden is He who sent down the Qur'an. Some of its verses are muhkamat, precise, and they are the mother of the Book. Others are mutashabihat, unspecific. The rest of the verse shows two ways of meeting that difference.",
+            "bn": "হুয়াল্লাযী আনযালা আলাইকাল কিতাব: তিনিই তোমার উপর কিতাব নাযিল করেছেন। একটু আগে ৩:৫ আয়াত বলেছে, আসমান-জমিনের কোনো কিছুই আল্লাহর কাছে গোপন নয়। তাবারী সেই কথার সুতো ধরেই এ আয়াতে আসেন: যাঁর কাছে কিছুই গোপন নেই, কুরআন নাযিল করেছেন তিনিই। এই কিতাবের কিছু আয়াত মুহকামাত, অর্থাৎ সুস্পষ্ট। সেগুলোই কিতাবের মা, তার মূল। অন্যগুলো মুতাশাবিহাত, যার অর্থ একনজরে নির্দিষ্ট হয় না। এই পার্থক্যের সামনে মানুষ দুভাবে দাঁড়ায়। আয়াতের বাকি অংশ সেই দুই ছবি দেখায়।"
+          },
+          {
+            "en": "Al-Qurtubi takes muhkam from ihkam, doing a thing soundly. Al-Baghawi says these verses are so named because Allah, as it were, made them firm and kept people from tampering with them, so plain is their meaning. Mutashabihat is built on likeness. At-Tabari explains it as alike in recitation and different in meaning, as the fruits of 2:25 look alike and differ in taste. Al-Qurtubi rests on 2:70, where the cows seemed alike to those asking: open to several possibilities.",
+            "bn": "মুহকাম শব্দটি কুরতুবী নেন ইহকাম থেকে, মানে কোনো কাজ নিখুঁত ও মজবুত করে করা। বাগাভী বলেন, আল্লাহ যেন এ আয়াতগুলোকে এমন মজবুত করে দিয়েছেন যে এগুলোতে কারও হাত চলে না, এতটাই পরিষ্কার এদের অর্থ। মুতাশাবিহাত এসেছে সাদৃশ্য থেকে। তাবারীর ব্যাখ্যায়, তিলাওয়াতে এক রকম, অর্থে আলাদা। যেমন ২:২৫ আয়াতের ফল, দেখতে এক, স্বাদে ভিন্ন। কুরতুবী সামনে আনেন ২:৭০ আয়াত, যেখানে প্রশ্নকারীদের চোখে সব গরু এক রকম লেগেছিল। অর্থাৎ এমন কথা, যার একাধিক অর্থ হতে পারে।"
+          },
+          {
+            "en": "Elsewhere the Qur'an uses both words of the whole Book: its verses are made firm in 11:1, and it is mutashabih in 39:23. Al-Baghawi and as-Sa'di see another sense there. All of it is muhkam, al-Baghawi says, because all of it is truth with nothing idle in it, and all of it is mutashabih because its parts resemble one another in truth and beauty. That sense belongs to the article at 39:23. Here the two words divide the Book.",
+            "bn": "কুরআনের অন্য জায়গায় শব্দ দুটি এসেছে গোটা কিতাবের বেলায়। ১১:১ আয়াতে এর সব আয়াত মুহকাম, সুদৃঢ়। ৩৯:২৩ আয়াতে পুরো কিতাবই মুতাশাবিহ। বাগাভী ও সা'দী বলেন, সেখানে অর্থ আলাদা। বাগাভীর কথায়, সবটাই মুহকাম, কারণ সবটাই সত্য, এতে অনর্থক কিছু নেই। আবার সবটাই মুতাশাবিহ, কারণ সত্যে আর সৌন্দর্যে এর একটি অংশ আরেকটির মতো। সেই অর্থের আলোচনা আছে ৩৯:২৩ আয়াতের লেখায়। এখানে শব্দ দুটি কিতাবের আয়াতগুলোকে দুই ভাগে দেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Answers to One Question",
+          "bn": "এক প্রশ্নের পাঁচ জবাব"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets out five answers to where the line runs. For Ibn 'Abbas (RA), through 'Ali ibn Abi Talha, the precise verses are the abrogating ones, the lawful and the unlawful, the limits and duties, what is believed in and acted on; the mutashabih are the abrogated, the parables, the oaths, what is believed in and not acted on. Qatada, ad-Dahhak and ar-Rabi' also divide the abrogating from the abrogated. For Mujahid the precise are the verses of lawful and unlawful, and the rest is mutashabih in that its parts confirm one another.",
+            "bn": "ভাগের রেখাটা ঠিক কোথায়? তাবারী পাঁচটি জবাব সাজিয়েছেন। আলী ইবন আবি তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন, মুহকাম হলো রহিতকারী আয়াত, হালাল-হারাম, সীমারেখা আর ফরজ, যাতে ঈমানও রাখা হয়, আমলও করা হয়। মুতাশাবিহ হলো রহিত আয়াত, উপমা আর কসম, যাতে ঈমান রাখা হয়, কিন্তু আমল করা হয় না। কাতাদা, দাহহাক আর রাবী'ও রহিতকারী ও রহিত আয়াতের মাঝেই রেখা টানেন। মুজাহিদের কাছে মুহকাম হলো হালাল-হারামের আয়াত। বাকি সব মুতাশাবিহ এই অর্থে যে তার একটি অংশ আরেকটিকে সত্য বলে।"
+          },
+          {
+            "en": "Muhammad ibn Ja'far ibn az-Zubayr puts the line in the wording. A precise verse bears one meaning, and in such verses, he says, are the proof of the Lord and the protection of His servants. A mutashabih verse can be turned several ways, and by it Allah tests His servants, so that they do not turn it to falsehood. Ibn Kathir, who gives the words as Ibn Ishaq's, calls this the best that has been said, and al-Qurtubi records the same from Ibn 'Atiyya. Ibn Zayd hears the words in the prophets' stories, told plainly in one place and repeated elsewhere in varied wording.",
+            "bn": "মুহাম্মাদ ইবন জা'ফর ইবনুয যুবাইর রেখাটা টানেন শব্দের ভেতরে। মুহকাম আয়াতের অর্থ একটিই। তাঁর ভাষায়, এসব আয়াতে আছে রবের দলিল আর বান্দার সুরক্ষা। মুতাশাবিহ আয়াতকে নানা দিকে ঘোরানো যায়। এ দিয়ে আল্লাহ বান্দাকে পরীক্ষা করেন, সে যেন একে বাতিলের দিকে না ঘোরায়। ইবন কাসীর কথাটি আনেন ইবন ইসহাকের নামে। তাঁর মতে এ বিষয়ে এটিই সবচেয়ে সুন্দর কথা। কুরতুবী ইবন আতিয়্যার কাছ থেকেও একই রায় তুলে আনেন। ইবন যায়দ শব্দ দুটি মেলান নবীদের কাহিনির সঙ্গে: এক জায়গায় খোলাখুলি বলা, অন্য জায়গায় ভিন্ন শব্দে আবার বলা।"
+          },
+          {
+            "en": "The fifth answer is reported from Jabir ibn 'Abdullah ibn Ri'ab. The precise is what the scholars know and understand; the mutashabih is what no one has any way to know, because Allah has kept it to Himself, such as when the Hour will come. At-Tabari finds this the closest to the verse, and al-Qurtubi too calls it the best said of the mutashabih. The commentators reached no single answer, so all five stand side by side here.",
+            "bn": "পঞ্চম জবাবটি বর্ণিত হয়েছে জাবির ইবন আবদুল্লাহ ইবন রিআবের কাছ থেকে। আলেমরা যার অর্থ জানেন ও বোঝেন, তা মুহকাম। আর যা জানার কোনো পথ কারও নেই, কারণ আল্লাহ তা নিজের কাছেই রেখেছেন, তা মুতাশাবিহ। যেমন কিয়ামত কখন হবে। তাবারীর কাছে আয়াতের সঙ্গে এ কথাই সবচেয়ে মানানসই। কুরতুবীও বলেন, মুতাশাবিহ নিয়ে যা বলা হয়েছে, তার মধ্যে এটিই সবচেয়ে ভালো। তাফসীরকারেরা এক জবাবে এসে মেলেননি। তাই এ লেখায় পাঁচটিই পাশাপাশি রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verses Called Mother",
+          "bn": "যে আয়াতগুলোর নাম মা"
+        },
+        "p": [
+          {
+            "en": "Hunna ummu-l-kitab: they are the mother of the Book. The Arabs, at-Tabari explains, call whatever gathers the main part of a thing its mother, as the banner that gathers an army is its mother. So the precise verses are the bulk of the Book and the place its people run to in need. The word is singular, he adds, because all of them together are the mother, not each alone; al-Baghawi says they are like a single verse.",
+            "bn": "হুন্না উম্মুল কিতাব: এগুলোই কিতাবের মা। তাবারী বলেন, কোনো কিছুর বড় অংশকে যা এক জায়গায় ধরে রাখে, আরবরা তাকে তার মা বলে। যে পতাকার নিচে সেনাদল জড়ো হয়, সেই পতাকা তাদের মা। মুহকাম আয়াতগুলোও তেমনি কিতাবের বড় অংশ, দরকার পড়লে মানুষ এখানেই ছুটে আসে। তিনি বলেন, শব্দটি একবচন, কারণ সবগুলো মিলে মা, আলাদা করে প্রতিটি নয়। বাগাভীর কথায়, এগুলো যেন একটিই আয়াত।"
+          },
+          {
+            "en": "As-Sa'di draws the working rule: take the unclear back to the clear, and the Book confirms itself with nothing in it colliding. An-Nahhas, in al-Qurtubi, gives an example. 39:53 says that Allah forgives all sins. That is read, he says, with 20:82, where He is forgiving to whoever repents, and with 4:48, where He does not forgive that a partner be set beside Him. Ma'arif al-Qur'an adds the limit: a reading of an unclear verse that goes against the precise ones is to be rejected.",
+            "bn": "সা'দী কাজের নিয়মটা বলে দেন। অস্পষ্টকে স্পষ্টের কাছে ফিরিয়ে আনুন, তাহলে কিতাবের এক অংশ আরেক অংশকে সত্য বলবে, কোথাও ঠোকাঠুকি থাকবে না। কুরতুবীর তাফসীরে নাহহাস এর উদাহরণ দেন। ৩৯:৫৩ বলছে, আল্লাহ সব গুনাহ মাফ করেন। নাহহাস বলেন, কথাটা পড়তে হবে ২০:৮২ আয়াতের সঙ্গে, যেখানে তিনি তওবাকারীর জন্য ক্ষমাশীল। আর ৪:৪৮ আয়াতের সঙ্গে, যেখানে তাঁর সাথে কাউকে শরিক করা তিনি মাফ করেন না। মাআরিফুল কুরআন সীমাটাও টেনে দেয়: অস্পষ্ট আয়াতের যে ব্যাখ্যা সুস্পষ্ট আয়াতের বিরুদ্ধে যায়, তা বাতিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Leaning Heart Seeks",
+          "bn": "হেলে পড়া অন্তর কী খোঁজে"
+        },
+        "p": [
+          {
+            "en": "As for those in whose hearts is zaygh, a leaning away from the truth, they follow what is unclear in it. The verse does not fault anyone for finding a verse hard. It faults a pursuit, and names its two aims: seeking fitna, and seeking its ta'wil. As-Sa'di finds the trouble in the purpose. Their aims have gone bad, so they leave the plain verse for the unclear and load the precise onto the mutashabih, the reverse of the right order.",
+            "bn": "যাদের অন্তরে যাইগ আছে, মানে সত্য থেকে হেলে পড়া, তারা কিতাবের অস্পষ্ট অংশের পেছনে ছোটে। কোনো আয়াত কঠিন লাগা এখানে দোষ নয়। দোষ হলো সেই ছোটা, আর আয়াত তার দুটি উদ্দেশ্য বলে দেয়: ফিতনা খোঁজা আর তাবীল খোঁজা। সা'দী গোলমালটা দেখেন নিয়তে। তাদের উদ্দেশ্যই নষ্ট হয়ে গেছে। তাই স্পষ্ট আয়াত ফেলে তারা অস্পষ্টের কাছে যায়, তারপর মুহকামকে বোঝে মুতাশাবিহ দিয়ে। অথচ হওয়ার কথা ছিল উল্টোটা।"
+          },
+          {
+            "en": "What is the fitna? Ar-Rabi' and as-Suddi said shirk. Mujahid said doubts and Muhammad ibn Ja'far said confusion, and at-Tabari prefers this: a wish to confuse oneself and others. What ta'wil do they want? Ibn Kathir says, to twist it to what they intend. At-Tabari says they wanted the time of something whose time is hidden. He also hands down Qatada's comment: they went after the ta'wil, missed it, and struck fitna instead.",
+            "bn": "ফিতনা বলতে কী? রাবী' ও সুদ্দী বলেন শিরক। মুজাহিদ বলেন সন্দেহ, মুহাম্মাদ ইবন জা'ফর বলেন বিভ্রান্তি। তাবারী এ কথাটাই বেছে নেন: নিজেকে আর অন্যকে ধাঁধায় ফেলার ইচ্ছা। আর কোন তাবীল তারা চায়? ইবন কাসীর বলেন, নিজের মতলবমতো অর্থ ঘুরিয়ে নেওয়া। তাবারী বলেন, তারা এমন কিছুর সময় জানতে চেয়েছিল, যার সময় গোপন রাখা হয়েছে। তিনি কাতাদার মন্তব্যও পৌঁছে দেন: তারা তাবীলের পেছনে গিয়েছিল, তাবীল পায়নি, পেয়েছে ফিতনা।"
+          },
+          {
+            "en": "Who were they? The names differ. Ar-Rabi' said the delegation of Najran, who argued with the Prophet ﷺ about 'Isa (AS). Al-Kalbi named a group who tried to reckon, from the letters that open some surahs, how long this community would last, and at-Tabari finds that the closer fit. Ibn Jurayj said the hypocrites. None of these is given here as an established occasion. At-Tabari and al-Qurtubi both add that the verse covers whoever does the same.",
+            "bn": "এরা কারা ছিল? একেক জন একেক নাম বলেন। রাবী' বলেন নাজরানের প্রতিনিধিদল, যারা ঈসা (আঃ)-কে নিয়ে নবী ﷺ-এর সঙ্গে তর্ক করেছিল। কালবী বলেন এমন এক দলের কথা, যারা কিছু সূরার শুরুর হরফ গুনে এই উম্মতের আয়ু বের করতে চেয়েছিল। তাবারীর কাছে এটিই বেশি মানানসই। ইবন জুরাইজ বলেন মুনাফিকরা। এ লেখা এর কোনোটিকে প্রতিষ্ঠিত শানে নুযূল হিসেবে পেশ করছে না। তাবারী ও কুরতুবী দুজনেই যোগ করেন, এমন কাজ যে-ই করুক, আয়াত তাকেও ধরে।"
+          },
+          {
+            "en": "One thing must be said plainly. The verse describes a condition of the heart and a way of using the Book, and it licenses nothing against any living person or community. It hands no one a list of names and gives no one leave to pronounce on another's heart. Some commentators did attach to it the names of groups they knew; this article leaves those names out. The one heart readers can honestly hold up to this verse is their own.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি অন্তরের এক অবস্থা আর কিতাব ব্যবহারের এক ধরনের বর্ণনা দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। এ আয়াত কারও হাতে নামের তালিকা তুলে দেয় না, অন্যের অন্তর নিয়ে রায় দেওয়ার অধিকারও দেয় না। কোনো কোনো তাফসীরকার নিজেদের চেনা দলের নাম এখানে বসিয়েছেন। এ লেখা সেসব নাম আনেনি। সততার সঙ্গে পাঠক একটিমাত্র অন্তরকেই এ আয়াতের সামনে ধরতে পারেন, সেটা তাঁর নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Warning, and a Question Answered",
+          "bn": "এক সতর্কবাণী, এক প্রশ্নের উত্তর"
+        },
+        "p": [
+          {
+            "en": "Al-Bukhari (4547) records under this verse, and Muslim (2665) also records, from 'A'isha (RA) that the Messenger of Allah ﷺ recited it through to its last words. Then, in al-Bukhari's wording, he said: 'When you see those who follow what is mutashabih of it, those are the ones whom Allah has named, so beware of them' (our translation). He keeps the verse's own verb, follow. He adds no names of his own: they are known by a pursuit.",
+            "bn": "বুখারী (৪৫৪৭) এ আয়াতের অধীনেই, আর মুসলিমও (২৬৬৫), আয়েশা (রাঃ) থেকে বর্ণনা করেন: রাসূলুল্লাহ ﷺ আয়াতটি শেষ পর্যন্ত তিলাওয়াত করলেন। তারপর, বুখারীর শব্দে, বললেন: 'যখন তুমি তাদের দেখবে, যারা এর মুতাশাবিহ অংশের অনুসরণ করে, তারাই সেই লোক, যাদের নাম আল্লাহ নিয়েছেন, কাজেই তাদের থেকে সাবধান থেকো' (আমাদের অনুবাদ)। আয়াতের ক্রিয়াটিই তিনি রাখেন: অনুসরণ করা। নিজে থেকে কোনো নাম যোগ করেন না। তাদের চেনা যায় একটা কাজ দিয়ে।"
+          },
+          {
+            "en": "Asking is another matter. Al-Qurtubi, citing al-Bukhari, tells of a man who told Ibn 'Abbas (RA) that things in the Qur'an seemed to him to differ. In 23:101 people do not ask about one another on that Day; in 37:27 they turn to each other, asking. Ibn 'Abbas did not send him away. The first, he said, is at the first blast of the Trumpet, the second at the last. He ended by telling him not to let the Qur'an seem at odds to him, for all of it is from Allah.",
+            "bn": "প্রশ্ন করা আলাদা ব্যাপার। কুরতুবী বুখারীর বরাতে এক লোকের কথা আনেন। সে ইবন আব্বাস (রাঃ)-কে বলেছিল, কুরআনের কিছু কথা তার কাছে পরস্পরের উল্টো লাগে। ২৩:১০১ আয়াতে সেদিন কেউ কারও খোঁজ নেবে না, অথচ ৩৭:২৭ আয়াতে তারা একজন আরেকজনের দিকে ফিরে প্রশ্ন করবে। ইবন আব্বাস তাকে তাড়িয়ে দেননি। বললেন, প্রথমটি শিঙায় প্রথম ফুঁকের সময়ের কথা, দ্বিতীয়টি শেষ ফুঁকের। শেষে বললেন, কুরআন যেন তোমার কাছে পরস্পরবিরোধী না ঠেকে, এর সবটাই আল্লাহর কাছ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pause Here, or Read On?",
+          "bn": "এখানে থামব, নাকি পড়ে যাব"
+        },
+        "p": [
+          {
+            "en": "Wa ma ya'lamu ta'wilahu illa-llah: none knows its ta'wil except Allah. Many stop there and begin again: and those firm in knowledge say, we believe in it. Al-Baghawi calls this the view of most, naming Ubayy ibn Ka'b (RA), 'A'isha (RA), 'Urwa ibn az-Zubayr, and Ibn 'Abbas (RA) as Tawus reports him. At-Tabari relates it from Malik too, and chooses it. Al-Khattabi, in al-Qurtubi, argues that if the two were joined, the words 'all of it is from our Lord' would add nothing.",
+            "bn": "ওয়া মা ইয়ালামু তাবীলাহূ ইল্লাল্লাহ: আল্লাহ ছাড়া এর তাবীল কেউ জানে না। অনেকে এখানেই থামেন, তারপর নতুন করে শুরু করেন: আর জ্ঞানে সুগভীর লোকেরা বলে, আমরা এতে ঈমান এনেছি। বাগাভী বলেন, এটিই বেশির ভাগের মত। তিনি নাম নেন উবাই ইবন কা'ব (রাঃ), আয়েশা (রাঃ), উরওয়া ইবনুয যুবাইর আর তাউসের বর্ণনায় ইবন আব্বাস (রাঃ)-এর। তাবারী একই মত মালিক থেকেও বর্ণনা করেন, নিজেও এটি বেছে নেন। কুরতুবীর তাফসীরে খাত্তাবীর যুক্তি: দুই অংশ জুড়ে দিলে 'সবই আমাদের রবের কাছ থেকে' কথাটা বাড়তি হয়ে যায়।"
+          },
+          {
+            "en": "Others read on: none knows its ta'wil except Allah and those firm in knowledge, who say, we believe in it. This is the reading of Mujahid and ar-Rabi', and at-Tabari relates from Ibn 'Abbas (RA), through Mujahid, 'I am of those who know its ta'wil', so his name stands on both sides. Al-Qurtubi's teacher, Abu al-'Abbas Ahmad ibn 'Umar, held it to be the sound one. In what are they firm, runs the argument, if they know only what everyone knows?",
+            "bn": "অন্যরা থামেন না, পড়ে যান: এর তাবীল জানেন আল্লাহ আর জ্ঞানে সুগভীর লোকেরা, যারা বলে, আমরা এতে ঈমান এনেছি। মুজাহিদ ও রাবী' এভাবে পড়েন। তাবারী মুজাহিদের সূত্রে ইবন আব্বাস (রাঃ)-এর কথাও আনেন: 'যারা এর তাবীল জানে, আমি তাদের একজন।' তাঁর নাম তাই দুই দিকেই আছে। কুরতুবীর উস্তাদ আবুল আব্বাস আহমাদ ইবন উমর এ মতকেই সঠিক বলতেন। যুক্তিটা এই: সবাই যা জানে, তারাও যদি শুধু তা-ই জানে, তবে তাদের গভীরতা কিসে?"
+          },
+          {
+            "en": "Ibn Kathir reports that some scholars separate two senses of ta'wil. One is the reality a thing comes to, as when Yusuf (AS) says of his dream come true, this is its ta'wil (12:100), and as in 7:53; then the pause falls after 'except Allah'. The other is explanation, as when the prisoners ask him for the ta'wil of what they dreamt (12:36); then the firm in knowledge are joined on. As-Sa'di too allows both. This article leaves the stop open. On either reading, the firm in knowledge say the same words.",
+            "bn": "ইবন কাসীর জানান, কোনো কোনো আলেম তাবীল শব্দের দুই অর্থ আলাদা করেন। একটি হলো কোনো কিছুর শেষ বাস্তব রূপ। স্বপ্ন সত্যি হওয়ার পর ইউসুফ (আঃ) বলেন, এ-ই তার তাবীল (১২:১০০)। ৭:৫৩ আয়াতেও তাই। তখন থামতে হয় 'আল্লাহ ছাড়া' কথার পরে। অন্যটি হলো ব্যাখ্যা। কারাগারের সঙ্গীরা তাঁর কাছে নিজেদের স্বপ্নের তাবীল চেয়েছিল (১২:৩৬)। তখন জ্ঞানে সুগভীর লোকেরাও জানার দলে যুক্ত হয়। সা'দীও দুটোরই সুযোগ রাখেন। এ লেখা থামার জায়গাটা খোলা রাখল। যেভাবেই পড়া হোক, জ্ঞানে সুগভীর লোকদের মুখের কথা একই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Firm as a Planted Mountain",
+          "bn": "পাহাড়ের মতো গেঁথে থাকা"
+        },
+        "p": [
+          {
+            "en": "Rusukh, al-Qurtubi says, is first said of bodies: a mountain or a tree set fast in the earth. At-Tabari describes the rasikhun as scholars who have mastered what they know, so that no doubt or confusion enters it. Yet what the verse lets us hear from them is a declaration of faith. Al-Baghawi reports from Ibn 'Abbas (RA), Mujahid and as-Suddi that Allah named them firm in knowledge for saying it: we believe in it.",
+            "bn": "কুরতুবী বলেন, রুসূখ কথাটা প্রথমে বলা হয় জড় জিনিস নিয়ে: পাহাড় বা গাছ, যা মাটিতে শক্ত হয়ে গেঁথে আছে। তাবারীর চোখে রাসিখ সেই আলেম, যিনি নিজের জ্ঞান এমন পাকা করেছেন যে তাতে সন্দেহ বা গোলমাল ঢোকে না। তবু আয়াত তাঁদের মুখ থেকে যা শোনায়, তা ঈমানের ঘোষণা। বাগাভী বর্ণনা করেন ইবন আব্বাস (রাঃ), মুজাহিদ ও সুদ্দী থেকে: 'আমরা এতে ঈমান এনেছি', এ কথা বলার কারণেই আল্লাহ তাঁদের রাসিখ নাম দিয়েছেন।"
+          },
+          {
+            "en": "Malik, asked about them, said: the scholar who acts on what he knows and follows it. Nafi' ibn Yazid, in Ibn Kathir, passes on that they are humble before Allah and do not look down on those below them. Al-Baghawi passes on four marks: taqwa between a person and Allah, humility between him and people, detachment between him and the world, and striving between him and himself.",
+            "bn": "তাঁদের কথা জিজ্ঞেস করা হলে মালিক বললেন: যে আলেম নিজের জানা কথার উপর আমল করেন, তারই অনুসরণ করেন। ইবন কাসীরে নাফি ইবন ইয়াযীদ জানান, তাঁরা আল্লাহর সামনে বিনয়ী, নিচের কাউকে ছোট চোখে দেখেন না। বাগাভী চারটি চিহ্নের কথা তুলে আনেন। আল্লাহর সঙ্গে সম্পর্কে তাকওয়া, মানুষের সঙ্গে বিনয়, দুনিয়ার সঙ্গে নির্মোহতা, আর নিজের নফসের সঙ্গে মুজাহাদা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Leave Anything Unclear?",
+          "bn": "কিছু অস্পষ্ট রাখা হলো কেন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi asks what many readers wonder. In 16:44 the Reminder is sent down so that it may be made clear to people; why then is some of it unclear? His answer, given with 'and Allah knows best', is that if all of it were plain, the merit of the scholars would not show. At-Tabari starts from need. Nothing was sent down that people have no use for, and nothing they need was left without a way to know it.",
+            "bn": "অনেক পাঠকের মনে যে প্রশ্ন আসে, কুরতুবী সেটাই তোলেন। ১৬:৪৪ আয়াতে যিকির নাযিল হয়েছে মানুষকে স্পষ্ট করে বুঝিয়ে দেওয়ার জন্য। তাহলে এর কিছু অংশ অস্পষ্ট কেন? 'আল্লাহই ভালো জানেন' বলে তিনি উত্তর দেন: সব স্পষ্ট হলে আলেমদের মর্যাদা প্রকাশ পেত না। তাবারী শুরু করেন প্রয়োজন থেকে। মানুষের কাজে লাগে না, এমন কিছু নাযিল হয়নি। আর মানুষের যা দরকার, তা জানার পথ বন্ধ রাখা হয়নি।"
+          },
+          {
+            "en": "His example is 6:158, the day when some of Allah's signs come and belief no longer helps a soul that had not believed before. What people needed was to know that repentance helps only up to a certain time, and that was made clear. What they did not need was the count of years, months and days until then, and that knowledge Allah kept to Himself.",
+            "bn": "তাঁর উদাহরণ ৬:১৫৮, যেদিন আল্লাহর কিছু নিদর্শন এসে যাবে, আর আগে ঈমান না আনা মানুষের ঈমান তখন কাজে আসবে না। মানুষের জানা দরকার ছিল, তওবা কাজে আসে এক নির্দিষ্ট সময় পর্যন্ত। সেটা স্পষ্ট করে দেওয়া হয়েছে। সেই দিন আসতে কত বছর, কত মাস, কত দিন বাকি, এ হিসাব তাদের দরকার ছিল না। সেই জ্ঞান আল্লাহ নিজের কাছেই রেখে দিয়েছেন।"
+          },
+          {
+            "en": "Kullun min 'indi rabbina: all of it is from our Lord. Qatada says what that looked like: they believed in its mutashabih and acted on its precise. None takes heed, the verse ends, except people of understanding, and for Muhammad ibn Ja'far the heed meant here is returning the unclear to what is known from the clear. So act today on a verse already understood, take a verse that puzzles you to someone who knows, and leave the rest with Him who sent it. The prayer of 3:8 follows at once.",
+            "bn": "কুল্লুম মিন ইনদি রাব্বিনা: সবই আমাদের রবের কাছ থেকে। কাজে এর চেহারা কেমন ছিল, কাতাদা তা বলে দেন: তারা এর মুতাশাবিহে ঈমান এনেছে আর মুহকামের উপর আমল করেছে। আয়াত শেষ হয় এই বলে যে, বুদ্ধিমান লোকেরাই কেবল উপদেশ নেয়। মুহাম্মাদ ইবন জা'ফরের মতে এখানে উপদেশ নেওয়া মানে, স্পষ্ট আয়াত থেকে যা জানা গেছে, অস্পষ্টকে তার কাছে ফিরিয়ে আনা। তাই যে আয়াত বোঝা হয়ে গেছে, আজ তার উপর আমল করুন। যেটা ধাঁধায় ফেলে, সেটা নিয়ে যিনি জানেন তাঁর কাছে যান। বাকিটা ছেড়ে দিন তাঁর হাতে, যিনি এ কিতাব পাঠিয়েছেন। এর ঠিক পরেই আসে ৩:৮ আয়াতের দুআ।"
+          }
+        ]
+      }
+    ]
+  },
   "3:8": {
     "sections": [
       {
