@@ -61573,6 +61573,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do your part with a whole hand, then name the Giver before the doer: the throw was yours, but how far it reached was His.",
     "lessonBn": "নিজের কাজটুকু পুরো মন দিয়ে করুন, তারপর নিজের নামের আগে দাতার নাম নিন। ছোঁড়া আপনার, কিন্তু কত দূর পৌঁছাল তা তাঁর দান।"
+  },
+  "9:13": {
+    "reflectionEn": "It is easier to say the time was not right than to say I was afraid of them. This verse was spoken to the believers around the Prophet ﷺ, about people of Makkah who had broken their oaths, tried to drive him out, and been the first to begin. That war ended long ago, and the verse gives nobody a cause against anyone today. But in the middle of it Allah asks a short question: do you fear them? Then He says who has more right to be feared. People can do nothing to me without His leave, and still I let their faces decide what I say and what I leave undone. The question asks me for a name, and for the duty that has been waiting behind it.",
+    "reflectionBn": "'সময়টা ঠিক ছিল না' বলা সহজ, 'আমি ওদের ভয় পেয়েছিলাম' বলা কঠিন। এ আয়াত বলা হয়েছিল নবী ﷺ-এর চারপাশের মুমিনদের, মক্কার এমন কিছু লোকের ব্যাপারে, যারা শপথ ভেঙেছিল, তাঁকে বের করে দিতে চেয়েছিল, আর শুরুটাও করেছিল তারাই। সেই যুদ্ধ বহু আগে শেষ। আজ কারও বিরুদ্ধে দাঁড়ানোর অজুহাত এ আয়াত কাউকে দেয় না। কিন্তু কথার মাঝখানে আল্লাহ ছোট্ট একটা প্রশ্ন করেন: তোমরা কি তাদের ভয় পাও? তারপর বলে দেন, কাকে ভয় করা বেশি উচিত। আল্লাহর অনুমতি ছাড়া মানুষ আমার কিছুই করতে পারে না। তবু আমি কী বলব আর কী ফেলে রাখব, তা ঠিক হয় মানুষের মুখের দিকে তাকিয়ে। প্রশ্নটা আমার কাছে একটা নাম চায়। আর জানতে চায়, সেই নামের আড়ালে কোন দায়িত্বটা পড়ে আছে।",
+    "pointsEn": [
+      "Whom have I been afraid of this week, and have I admitted to myself that it was fear?",
+      "Which duty have I put off because of what someone might say or do?",
+      "What do I call my fear of people so that I do not have to call it fear?",
+      "If this person can do nothing to me without Allah's leave, what would I say or do differently tomorrow?",
+      "If I say that I fear Allah more than people, what in this past week would show it?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে আমি কাকে ভয় পেয়েছি? ওটা যে ভয়ই ছিল, নিজের কাছে কি তা স্বীকার করেছি?",
+      "কেউ কী বলবে বা কী করবে ভেবে কোন দায়িত্বটা আমি পিছিয়ে রেখেছি?",
+      "মানুষের ভয়টাকে আমি কোন সুন্দর নামে ডাকি, যাতে তাকে ভয় বলতে না হয়?",
+      "আল্লাহর অনুমতি ছাড়া এ মানুষটা যদি আমার কিছুই করতে না পারে, তাহলে কাল আমি কোন কথাটা বা কোন কাজটা অন্যভাবে করব?",
+      "আমি যদি বলি মানুষের চেয়ে আল্লাহকেই বেশি ভয় করি, গত এক সপ্তাহের কোন কাজে তা চোখে পড়বে?"
+    ],
+    "lessonEn": "When a duty keeps being put off, name the person you are afraid of; then remember that Allah has more right to be feared, and that nobody can harm you without His leave.",
+    "lessonBn": "কোনো দায়িত্ব বারবার পিছিয়ে গেলে নিজেকে বলুন, আসলে কাকে ভয় পাচ্ছেন। তারপর মনে রাখুন, আল্লাহকেই বেশি ভয় করা উচিত, আর তাঁর অনুমতি ছাড়া কেউ আপনার ক্ষতি করতে পারে না।"
   }
 };
 

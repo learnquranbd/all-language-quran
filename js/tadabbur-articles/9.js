@@ -1027,6 +1027,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Question Meant to Stir",
+          "bn": "নাড়া দেওয়ার প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Ala tuqatiluna qawman: will you not fight a people? 9:12 had already given the command, to fight the leaders of disbelief if they broke their oaths. 9:13 takes up the same matter and puts it to the believers as a question, and most of the commentaries read here begin with its tone. Al-Qurtubi calls it a rebuke that also carries the sense of urging. At-Tabari says Allah is spurring the believers on against their enemies among the idolaters, and al-Baghawi says the same. The Muyassar turns the question into a plain instruction: do not hesitate.",
+            "bn": "আলা তুকাতিলূনা কাওমান: এমন এক কওমের বিরুদ্ধে তোমরা কি লড়বে না? হুকুম আগেই এসে গেছে ৯:১২ আয়াতে: তারা শপথ ভাঙলে কুফরের নেতাদের বিরুদ্ধে লড়ো। ৯:১৩ সেই একই বিষয় তোলে, তবে এবার মুমিনদের সামনে রাখে প্রশ্ন করে। এখানে পড়া বেশির ভাগ তাফসীর শুরুতেই এই সুরটা ধরে। কুরতুবী বলেন, এটা তিরস্কার, যার ভেতরে উৎসাহ দেওয়ার অর্থও আছে। তাবারী বলেন, মুশরিকদের মধ্যে যারা মুমিনদের শত্রু, তাদের বিরুদ্ধে আল্লাহ মুমিনদের উদ্বুদ্ধ করছেন। বাগাভীও তা-ই বলেন। মুয়াসসার প্রশ্নটাকে সোজা নির্দেশ বানিয়ে দেয়: দ্বিধা কোরো না।"
+          },
+          {
+            "en": "Ibn Kathir uses three words for it: rousing, urging and inciting. As-Sa'di explains how the rousing is done. Allah stirs the believers by mentioning the qualities these enemies had shown, the ones that called for fighting them. So the verse gives its reasons. It sets down three deeds, in turn, and only then asks about fear. Al-Qurtubi adds whom it came down about: the disbelievers of Makkah. That is the setting for everything that follows.",
+            "bn": "ইবন কাসীর এর জন্য তিনটি শব্দ আনেন: জাগিয়ে তোলা, উৎসাহ দেওয়া, উদ্দীপ্ত করা। কাজটা কীভাবে হয়, সা'দী তা বুঝিয়ে দেন। এই শত্রুদের কাছ থেকে যেসব আচরণ প্রকাশ পেয়েছে, যেগুলোর কারণে তাদের বিরুদ্ধে লড়াই দরকার হয়েছে, আল্লাহ সেগুলো উল্লেখ করে মুমিনদের জাগিয়ে তোলেন। অর্থাৎ আয়াত কারণ দেখায়। একে একে তিনটি কাজ সামনে রাখে, তারপরই কেবল ভয়ের কথা তোলে। কাদের ব্যাপারে নাযিল হয়েছে, কুরতুবী সেটাও জানান: মক্কার কাফিরদের ব্যাপারে। সামনের সব কথা এই প্রেক্ষাপটেই পড়তে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Deeds Instead of a Name",
+          "bn": "নামের বদলে তিনটি কাজ"
+        },
+        "p": [
+          {
+            "en": "The verse does not say who they are. It says qawman, a people, and lets three deeds describe them: they broke their oaths, they set their minds on expelling the Messenger, and it was they who began against you the first time. At-Tabari fills out the first of these. They broke the covenant between you and them, reviled your religion, and backed your enemies against you. As-Suddi, whom he quotes, keeps it to a phrase: they broke their oaths after the covenant they had made.",
+            "bn": "এরা কারা, আয়াত নাম ধরে বলে না। বলে কাওমান, এক কওম। তারপর তিনটি কাজ দিয়ে তাদের চিনিয়ে দেয়। তারা শপথ ভেঙেছে, রসূলকে বের করে দেওয়ার সংকল্প করেছে, আর প্রথমবার তোমাদের বিরুদ্ধে শুরুটা তারাই করেছে। প্রথম কাজটা তাবারী খুলে বলেন। তোমাদের আর তাদের মধ্যে যে চুক্তি ছিল তা তারা ভেঙেছে, তোমাদের দীনকে গালমন্দ করেছে, আর তোমাদের বিরুদ্ধে তোমাদের শত্রুদের মদদ দিয়েছে। তাঁর উদ্ধৃত সুদ্দী কথাটা সংক্ষেপে সারেন: চুক্তি করার পর তারা শপথ ভেঙেছে।"
+          },
+          {
+            "en": "Al-Baghawi says which covenant it was. These are the people who broke the truce made at al-Hudaybiyah and helped Banu Bakr to fight Khuza'a, the allies of the Messenger of Allah ﷺ. What the verb for breaking an oath pictures is set out in the reflection on 9:11 and 9:12, and how the trouble with Khuza'a began is told in that on 9:14.",
+            "bn": "কোন চুক্তি, বাগাভী তা বলে দেন। এরা সেই লোক, যারা হুদায়বিয়ার সন্ধি ভেঙেছে আর রসূলুল্লাহ ﷺ-এর মিত্র খুযাআর বিরুদ্ধে লড়তে বনু বকরকে সাহায্য করেছে। শপথ ভাঙার ক্রিয়াটি কী ছবি আঁকে, তা আছে ৯:১১ ও ৯:১২ আয়াতের আলোচনায়। খুযাআর সঙ্গে গোলমাল কীভাবে শুরু হলো, তা আছে ৯:১৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hammu: A Plan Pursued",
+          "bn": "হাম্মূ: মতলব থেকে কাজে"
+        },
+        "p": [
+          {
+            "en": "Wa-hammu bi-ikhraji r-rasul: and they set their minds on expelling the Messenger. Several of the commentaries take this of Makkah by name. Al-Baghawi places it at the time they met in Dar an-Nadwa, the council that the reflection on 8:30 describes. Ibn Kathir also says from Makkah, and lets three other verses speak: 8:30, where they plot to confine, kill or expel him; 60:1, where they drive out the Messenger and you; and 17:76, where they had nearly unsettled him from the land so as to drive him out of it.",
+            "bn": "ওয়া হাম্মূ বিইখরাজির রসূল: আর তারা রসূলকে বের করে দেওয়ার সংকল্প করেছিল। কয়েকটি তাফসীর মক্কার নাম নিয়েই কথাটা ব্যাখ্যা করে। বাগাভী বলেন, এটা সেই সময়ের কথা, যখন তারা দারুন নাদওয়ায় জড়ো হয়েছিল। ৮:৩০ আয়াতের আলোচনায় সেই বৈঠকের বিবরণ আছে। ইবন কাসীরও বলেন মক্কা থেকে, আর কথাটা বলতে দেন আরও তিনটি আয়াতকে। ৮:৩০, যেখানে তারা তাঁকে আটকাতে, হত্যা করতে বা বের করে দিতে চক্রান্ত করে। ৬০:১, যেখানে তারা রসূলকে ও তোমাদের বের করে দেয়। আর ১৭:৭৬, যেখানে তারা তাঁকে দেশ থেকে উৎখাত করে বের করে দেওয়ার উপক্রম করেছিল।"
+          },
+          {
+            "en": "The verb names an intention, and some of the commentators do not stop at the intention. As-Suddi says: they meant to expel him, and they did expel him. At-Tabari paraphrases it the same way, from among themselves, and so they drove him out. The Muyassar chooses a verb of action: they worked to expel him from Makkah. As-Sa'di describes the effort, that they meant to banish him from his homeland and strove for it as far as they were able. He also marks whom they did this to: the Messenger, whom it is a duty to respect, honour and revere.",
+            "bn": "ক্রিয়াটি বোঝায় ইচ্ছা। তবে কয়েকজন তাফসীরকার ইচ্ছাতেই থেমে থাকেন না। সুদ্দী বলেন, তারা তাঁকে বের করার সংকল্প করেছিল, আর বের করেও দিয়েছিল। তাবারীর ব্যাখ্যাও তেমন: নিজেদের মাঝ থেকে বের করার সংকল্প, তারপর বের করে দেওয়া। মুয়াসসার বেছে নেয় কাজ বোঝানো ক্রিয়া: মক্কা থেকে তাঁকে বের করার জন্য তারা কাজ করেছে। চেষ্টাটা কত দূর গিয়েছিল, সা'দী তা বলেন। তারা তাঁকে নিজের দেশ থেকে নির্বাসিত করতে চেয়েছিল, আর সে জন্য সাধ্যমতো সবই করেছিল। কার সঙ্গে এই আচরণ, তিনি সেটাও মনে করিয়ে দেন: এমন এক রসূল, যাঁকে সম্মান, মর্যাদা আর শ্রদ্ধা দেওয়া ওয়াজিব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In What Sense They Expelled Him",
+          "bn": "কোন অর্থে তারা বের করল"
+        },
+        "p": [
+          {
+            "en": "If the Prophet ﷺ himself set out from Makkah, how can the expelling be called theirs? Al-Qurtubi's first explanation answers that. The cause of his leaving came from them, and so the expulsion was ascribed to them. He then passes on a different reading from al-Hasan, in which the city is no longer Makkah. They brought the Messenger out of Madinah, to fight the people of Makkah over the breach that had come from them. On that reading the second deed grows directly out of the first.",
+            "bn": "নবী ﷺ তো মক্কা থেকে নিজেই রওনা হয়েছিলেন। তাহলে বের করে দেওয়াটা তাদের কাজ হয় কীভাবে? কুরতুবীর প্রথম ব্যাখ্যায় এর জবাব আছে। তাঁর চলে যাওয়ার কারণ তৈরি হয়েছিল তাদের দিক থেকে, তাই বের করার কাজটাও তাদের নামে বলা হয়েছে। এরপর তিনি হাসান থেকে ভিন্ন এক মত আনেন, যেখানে শহরটা আর মক্কা নয়। তারাই রসূলকে মদীনা থেকে বের করে এনেছে, মক্কাবাসীর বিরুদ্ধে লড়াইয়ের জন্য, কারণ চুক্তি ভেঙেছিল তারা। এই মতে দ্বিতীয় কাজটা সরাসরি প্রথমটা থেকেই জন্ম নেয়।"
+          },
+          {
+            "en": "At the end of his comment al-Qurtubi adds a third explanation, introduced only with it was said: their expelling the Messenger was their keeping him from the hajj, the 'umra and the tawaf, and that was how they began. On this account the second deed and the third become one act. He does not choose among the three. He closes with Allah knows best, and the question is left here where he left it.",
+            "bn": "আলোচনার শেষে কুরতুবী তৃতীয় একটা ব্যাখ্যা যোগ করেন, শুধু 'বলা হয়েছে' কথাটি দিয়ে। রসূলকে তাদের বের করে দেওয়া মানে তাঁকে হজ, উমরা ও তাওয়াফ করতে না দেওয়া, আর এটাই ছিল তাদের শুরু করা। এই ব্যাখ্যায় দ্বিতীয় আর তৃতীয় কাজ এক হয়ে যায়। তিনটির কোনোটিকে তিনি বেছে নেন না। শেষ করেন 'আল্লাহই ভালো জানেন' বলে। প্রশ্নটা তিনি যেখানে রেখেছেন, এখানেও সেখানেই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Beginning Is Meant?",
+          "bn": "কোন শুরুর কথা?"
+        },
+        "p": [
+          {
+            "en": "Wa-hum bada'ukum awwala marra: and it was they who began against you the first time. Here the commentators differ. At-Tabari takes it as fighting, on the day of Badr, and Ibn Kathir mentions Badr first. Quraysh had come out for their caravan, and when they knew it was safe they still pressed on, looking for a fight, out of aggression and pride. Al-Baghawi records what they said at that point: we will not turn back until we root out Muhammad and his companions. The reflection on 8:47 follows that march.",
+            "bn": "ওয়া হুম বাদাঊকুম আওয়ালা মাররাহ: আর প্রথমবার তারাই তোমাদের বিরুদ্ধে শুরু করেছে। কোন শুরু, এ নিয়ে তাফসীরকারদের মতভেদ আছে। তাবারীর মতে এটা লড়াই শুরু করা, বদরের দিনে। ইবন কাসীরও আগে বদরের কথাই বলেন। কুরাইশ বেরিয়েছিল নিজেদের কাফেলার জন্য। কাফেলা নিরাপদ, এ কথা জানার পরও তারা লড়াইয়ের খোঁজে এগিয়ে গেল, সীমালঙ্ঘন আর অহংকারের বশে। তখন তারা কী বলেছিল, বাগাভী তা উল্লেখ করেন: মুহাম্মাদ ও তার সঙ্গীদের নির্মূল না করে আমরা ফিরব না। সেই যাত্রার কথা আছে ৮:৪৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The other reading is Khuza'a. At-Tabari passes it on with the words it was said, and then gives it from Mujahid: Quraysh fighting the allies of Muhammad ﷺ. Al-Baghawi ascribes this to a group of commentators, al-Qurtubi puts it first and Badr second, and as-Sa'di gives it alone, noting that Quraysh were under a treaty when they did it. Ibn Kathir reports it as well, after Badr. The Muyassar is wider than either: they were the first to begin harming you. The readings name different days, yet they agree on the point being made, that the believers did not start it.",
+            "bn": "অন্য মতটি খুযাআর ঘটনা। তাবারী এটি আনেন 'বলা হয়েছে' কথাটি দিয়ে, তারপর মুজাহিদ থেকে বর্ণনা করেন: মুহাম্মাদ ﷺ-এর মিত্রদের বিরুদ্ধে কুরাইশের লড়াই। বাগাভী মতটা একদল তাফসীরকারের বলে জানান। কুরতুবী এটিকে আগে রাখেন, বদরকে পরে। সা'দী শুধু এটাই বলেন, আর জানিয়ে দেন, কুরাইশ তখন চুক্তিতে আবদ্ধ ছিল। ইবন কাসীরও মতটা উল্লেখ করেন, বদরের কথার পরে। মুয়াসসারের কথা দুটোর চেয়েই ব্যাপক: শুরুতে তারাই তোমাদের কষ্ট দিতে আরম্ভ করেছে। মতগুলোতে দিন আলাদা, কিন্তু মূল কথায় সবাই এক: শুরুটা মুমিনেরা করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Then the Question of Fear",
+          "bn": "এবার ভয়ের প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "After the three deeds comes a second question, a single word in Arabic: a-takhshawnahum, do you fear them? The believers are not told that they are afraid; they are asked. At-Tabari opens the question up: are you afraid of them for your own selves, so that you leave off fighting them out of that fear? Al-Baghawi has it in fewer words, do you fear them and so leave fighting them? The Muyassar separates two things a person might dread, the men themselves and the meeting with them in battle.",
+            "bn": "তিনটি কাজের পর আসে দ্বিতীয় প্রশ্ন, আরবীতে একটিমাত্র শব্দ: আতাখশাওনাহুম, তোমরা কি তাদের ভয় পাও? মুমিনদের বলা হয়নি যে তারা ভীত। তাদের জিজ্ঞেস করা হয়েছে। তাবারী প্রশ্নটা খুলে ধরেন: নিজেদের কথা ভেবে কি তোমরা তাদের ভয় করছ, আর সেই ভয়ে তাদের বিরুদ্ধে লড়াই ছেড়ে দিচ্ছ? বাগাভী বলেন আরও অল্প কথায়: তোমরা কি তাদের ভয় পেয়ে লড়াই ছেড়ে দিচ্ছ? মানুষ এখানে দুটি জিনিসকে ভয় পেতে পারে। মুয়াসসার সে দুটি আলাদা করে দেখায়: ওই লোকগুলোকে, আর যুদ্ধের ময়দানে তাদের মুখোমুখি হওয়াকে।"
+          },
+          {
+            "en": "What was there to be afraid of? Al-Qurtubi says it simply: that some harm might reach you in fighting them. None of the commentaries read here says the danger was imaginary. Their concern is with what the fear is allowed to do. In at-Tabari, al-Baghawi and as-Sa'di alike the question is tied to leaving something undone: the fighting, or, in as-Sa'di's closing words, the command of Allah. The fear being questioned is the one that has begun to decide things on a person's behalf.",
+            "bn": "ভয়টা ছিল কীসের? কুরতুবী সহজ করে বলেন: লড়তে গিয়ে তোমাদের কোনো ক্ষতি হয়ে যেতে পারে, এই ভয়। বিপদটা কাল্পনিক ছিল, এখানে পড়া কোনো তাফসীর এমন কথা বলে না। তাদের আলোচনা অন্য জায়গায়: ভয়কে কতটুকু করতে দেওয়া হচ্ছে। তাবারী, বাগাভী ও সা'দী তিনজনের কথাতেই প্রশ্নটা কিছু একটা ছেড়ে দেওয়ার সঙ্গে বাঁধা: লড়াই, কিংবা সা'দীর শেষ কথায়, আল্লাহর হুকুম। যে ভয় মানুষের হয়ে সিদ্ধান্ত নিতে শুরু করেছে, প্রশ্নটা সেই ভয় নিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Fear Against Another",
+          "bn": "এক ভয়ের পাশে আরেক ভয়"
+        },
+        "p": [
+          {
+            "en": "Fallahu ahaqqu an takhshawhu: but Allah has more right that you should fear Him. The same verb stands on both sides, so one fear is weighed against another. Al-Qurtubi states the weighing: fear of His punishment for leaving the fight, against fear that harm may reach you in it. At-Tabari says why the first is heavier. These idolaters hold neither harm nor benefit for you except by Allah's leave. Ma'arif al-Qur'an gives its reason from the other end: no power can make His punishment disappear.",
+            "bn": "ফাল্লাহু আহাক্কু আন তাখশাওহু: অথচ তোমরা ভয় করবে, এর বেশি হকদার আল্লাহ। দুই পাশে একই ক্রিয়া, তাই এক ভয়কে মাপা হচ্ছে আরেক ভয়ের সঙ্গে। দুটো কী কী, কুরতুবী তা বলেন। একদিকে লড়াই ছেড়ে দেওয়ার জন্য আল্লাহর শাস্তির ভয়, অন্যদিকে লড়াইয়ে নেমে ক্ষতি হওয়ার ভয়। প্রথমটা কেন ভারী, তাবারী তার কারণ দেন। আল্লাহর অনুমতি ছাড়া এই মুশরিকদের হাতে তোমাদের কোনো ক্ষতিও নেই, উপকারও নেই। মাআরিফুল কুরআন কারণ দেখায় অন্য দিক থেকে: আল্লাহর শাস্তি সরিয়ে দিতে পারে, এমন কোনো শক্তি নেই।"
+          },
+          {
+            "en": "Ibn Kathir paraphrases the clause as Allah speaking: do not fear them, and fear Me, for it is My might and My punishment that the servants should fear; the matter is in My hand; what I will is, and what I do not will is not. His opening words are close to 2:150 and 5:3, do not fear them, and fear Me. As-Sa'di hears a call to obey: Allah gave you this command and stressed it to the utmost, so carry it out, and do not let fear of them make you leave it. The reflection on 3:175 speaks at length of the fear owed to Allah.",
+            "bn": "ইবন কাসীর বাক্যটির অর্থ বলেন আল্লাহর জবানে: তাদের ভয় কোরো না, আমাকে ভয় করো। আমার প্রতাপ ও শাস্তিকেই বান্দাদের ভয় করা উচিত। সব বিষয় আমার হাতে। আমি যা চাই তা হয়, যা চাই না তা হয় না। তাঁর শুরুর কথাটা ২:১৫০ ও ৫:৩ আয়াতের খুব কাছাকাছি: তাদের ভয় কোরো না, আমাকে ভয় করো। সা'দী এখানে শোনেন আনুগত্যের ডাক। আল্লাহ তোমাদের এই হুকুম দিয়েছেন, পুরো জোর দিয়েই দিয়েছেন। তাই হুকুম মানো, তাদের ভয়ে তা ছেড়ে দিয়ো না। আল্লাহর প্রাপ্য ভয় নিয়ে বিস্তারিত কথা আছে ৩:১৭৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "In kuntum mu'minin: if you are believers. At-Tabari reads it as an acknowledgement: if you accept that fear of Allah comes before fear of these idolaters. The Muyassar adds truly. 9:62 is built the same way, where Allah and His Messenger have more right to be pleased, if they are believers. Ma'arif al-Qur'an ends with a general rule: a true believer does not fear anyone other than Allah in a way that obstructs what Allah has made binding.",
+            "bn": "ইন কুনতুম মুমিনীন: যদি তোমরা মুমিন হও। তাবারী একে নেন স্বীকৃতির অর্থে: যদি তোমরা মেনে থাকো যে এই মুশরিকদের ভয়ের চেয়ে আল্লাহর ভয় আগে। মুয়াসসার যোগ করে 'সত্যিকারের' কথাটি। ৯:৬২ আয়াতের গড়নও এমন। সেখানে আল্লাহ ও তাঁর রসূলই বেশি হকদার যে তারা তাঁকে সন্তুষ্ট করবে, যদি তারা মুমিন হয়। মাআরিফুল কুরআন শেষ করে সাধারণ এক নিয়ম দিয়ে। আল্লাহ ছাড়া অন্য কাউকে এমন ভয় করা, যা আল্লাহর ফরজ করা কাজে বাধা দেয়, সত্যিকারের মুমিনের কাজ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Conflict, Since Ended",
+          "bn": "একটাই সংঘাত, যা শেষ হয়ে গেছে"
+        },
+        "p": [
+          {
+            "en": "The limits of this verse need saying plainly. It describes one people by three deeds of their own: idolaters of Makkah who broke a treaty, moved to expel the Messenger ﷺ, and were the first to begin. It spoke to the community that lived under his command, about a war that ended long ago. It licenses nothing against any living person or community and gives no one a mandate for violence. Nobody today may be cast as a people who broke their oaths, and no reader may take it on themselves to answer this question with force.",
+            "bn": "এ আয়াতের সীমা সোজাসুজি বলে দেওয়া দরকার। আয়াতটি একটি কওমের পরিচয় দেয় তাদের নিজেদের তিনটি কাজ দিয়ে। তারা মক্কার মুশরিক। তারা সন্ধি ভেঙেছিল, রসূল ﷺ-কে বের করে দিতে উদ্যোগী হয়েছিল, আর শুরুটাও করেছিল তারাই। কথাগুলো বলা হয়েছিল সেই উম্মতকে, যারা তাঁর নেতৃত্বে জীবন কাটাচ্ছিল, এমন এক যুদ্ধ নিয়ে, যা বহু আগে শেষ। আজ বেঁচে থাকা কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না, সহিংসতার সনদও কাউকে দেয় না। আজকের কাউকে শপথভাঙা কওম সাজানো চলবে না। জোর খাটিয়ে এ প্রশ্নের জবাব দেওয়ার ভারও কোনো পাঠক নিজের কাঁধে নিতে পারেন না।"
+          },
+          {
+            "en": "The passage sets bounds of its own as well. At-Tabari quotes Ibn Ishaq on where the question belongs: it follows the order about those idolaters who had broken their particular pact, and those under the general pact once their four months had run out. The limits that 9:7, 9:12 and 9:15 add are told in the reflections on 9:11 and 9:12 and on 9:14. None of the commentaries read here attaches a hadith to this verse, so none is quoted.",
+            "bn": "আয়াতগুচ্ছ নিজেও সীমা টেনে দেয়। প্রশ্নটা কোন জায়গার, তাবারী সে বিষয়ে ইবন ইসহাকের কথা উদ্ধৃত করেন। এর আগে হুকুম এসেছে দুই দল মুশরিক নিয়ে। একদল নিজেদের বিশেষ চুক্তি ভেঙেছিল, আরেক দল ছিল সাধারণ চুক্তির আওতায়, যাদের ৪ মাসের মেয়াদ শেষ হয়েছে। প্রশ্নটা আসে তার পরে। ৯:৭, ৯:১২ ও ৯:১৫ যে সীমা যোগ করে, তার কথা আছে ৯:১১ ও ৯:১২ আয়াতের এবং ৯:১৪ আয়াতের আলোচনায়। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানেও কোনো হাদীস আনা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Giving My Fear a Name",
+          "bn": "আমার ভয়টার নাম কী"
+        },
+        "p": [
+          {
+            "en": "The fighting belonged to its own day. What stays with a reader is only the second question, kept to ordinary life: whom, exactly, do you fear? Much of our fear of people never gets named, and so it passes for something better. We call it tact, or bad timing, or not wanting to make trouble. A mistake in the accounts goes unmentioned because of the manager. An apology waits because of what the family will say. A prayer slips past its time because leaving the room would be noticed. Put the question to each of these, and each has a person's name for its answer.",
+            "bn": "লড়াইটা ছিল তার নিজের সময়ের। পাঠকের কাছে থেকে যায় শুধু দ্বিতীয় প্রশ্নটা, তা-ও রোজকার জীবনের সীমায়: ঠিক কাকে ভয় পাচ্ছেন? মানুষের ভয়টাকে আমরা বেশির ভাগ সময় ভয় বলে ডাকি না, তাই সে ভালো কিছুর বেশ ধরে চলে। বলি ভদ্রতা, বলি সময়টা ঠিক নয়, বলি ঝামেলা চাই না। ম্যানেজারের কথা ভেবে হিসাবের ভুলটা আর বলা হয় না। বাড়ির লোকে কী বলবে ভেবে মাফ চাওয়াটা পড়ে থাকে। ঘর ছেড়ে উঠলে সবার চোখে পড়বে, তাই নামাযের ওয়াক্ত চলে যায়। প্রতিটির সামনে প্রশ্নটা রাখুন। দেখবেন, জবাবে কোনো একজন মানুষের নামই আসছে।"
+          },
+          {
+            "en": "So I can ask: whom have I been afraid of this week, and which duty has been waiting because of it? What do I imagine that person can do to me, and could they do it without Allah's leave? If I say that Allah comes first in my fear, where would anyone see it? The answer may be small, one honest sentence said gently, or a debt admitted. And a request drawn from the verse's words, which is not a Sunnah du'a: O Allah, let my fear of You outweigh my fear of people.",
+            "bn": "তাহলে নিজেকে জিজ্ঞেস করি। এ সপ্তাহে আমি কাকে ভয় পেয়েছি, আর সেই ভয়ে কোন দায়িত্বটা পড়ে আছে? মানুষটা আমার কী করতে পারে বলে ভাবছি? আল্লাহর অনুমতি ছাড়া সে কি তা করতে পারবে? আমি যদি বলি আমার ভয়ে আল্লাহই আগে, আমার জীবনের কোথায় তা চোখে পড়বে? জবাবটা ছোটও হতে পারে: নরম গলায় বলা একটা সত্যি কথা, কিংবা একটা দেনা স্বীকার করা। আয়াতের শব্দ থেকে একটা আরজিও করা যায়, তবে এটা সুন্নাহর দোয়া নয়: হে আল্লাহ, মানুষের ভয়ের চেয়ে তোমার ভয়কে আমার কাছে ভারী করে দাও।"
+          }
+        ]
+      }
+    ]
+  },
   "9:14": {
     "sections": [
       {
