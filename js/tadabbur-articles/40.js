@@ -1055,6 +1055,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "40:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Reply From Inside the Fire",
+          "bn": "আগুনের ভেতর থেকে জবাব"
+        },
+        "p": [
+          {
+            "en": "Qalu: they said. In 40:10 those who disbelieved were called out to and told that Allah's hatred of them, when they were invited to faith and refused, was greater than their own hatred of themselves. 40:11 is what they say back. Al-Muyassar names the speakers as the disbelievers. Their answer has three parts. Our Lord, You made us lifeless twice and gave us life twice; we have confessed our sins; so is there any way out?",
+            "bn": "কালূ: তারা বলল। ৪০:১০ আয়াতে কাফিরদের ডেকে বলা হয়েছিল, ঈমানের দাওয়াত পেয়ে তারা যখন ফিরিয়ে দিত, তখন তাদের প্রতি আল্লাহর ক্ষোভ ছিল আজ নিজেদের প্রতি তাদের ক্ষোভের চেয়েও বড়। ৪০:১১ তাদের পাল্টা কথা। মুয়াসসার বক্তাদের পরিচয় দেয় কাফির বলে। তাদের জবাবের তিনটি অংশ। হে আমাদের রব, আপনি আমাদের দুবার মৃত্যু দিয়েছেন, দুবার জীবন দিয়েছেন। আমরা আমাদের গুনাহ স্বীকার করেছি। তাহলে বের হওয়ার কোনো পথ কি আছে?"
+          },
+          {
+            "en": "As-Sa'di hears longing in it: they wished to go back, he writes, and so they said this. Ibn Kathir says the point of the whole passage is that the disbelievers ask to be returned. He sets this plea in a series that grows more desperate at each stage, and the reflection on 23:100 lists those places. What matters here is how this plea differs from the rest. None of the commentaries read here brings a hadith to explain the verse, or an occasion for its revelation.",
+            "bn": "সা'দী কথাটার ভেতরে আকুতি শোনেন। তিনি লেখেন, তারা ফিরে যেতে চাইল, আর তাই এ কথা বলল। ইবন কাসীরের মতে, পুরো আলোচনার আসল কথা হলো, কাফিররা ফেরত যাওয়ার আবেদন করছে। এ আবেদনকে তিনি এমন এক ধারায় রাখেন, যেখানে প্রতি ধাপে আকুতি আরও তীব্র হয়। সেই জায়গাগুলোর তালিকা আছে ২৩:১০০ আয়াতের আলোচনায়। এখানে দেখার বিষয়, এই আবেদনটা অন্যগুলোর চেয়ে আলাদা কোথায়। যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের ব্যাখ্যায় কোনো হাদীস আনে না, নাযিলের কোনো প্রেক্ষাপটও বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two and Two, Counted Out",
+          "bn": "দুই মৃত্যু, দুই জীবনের হিসাব"
+        },
+        "p": [
+          {
+            "en": "Amattana thnatayni wa-ahyaytana thnatayn: which two deaths, and which two lives? At-Tabari brings Qatada's answer through his chain. They were dead in their fathers' loins; then Allah gave them life in this world; then He made them die the death that no one escapes; then He gave them life for the raising on the Day of Resurrection. These, says Qatada, are two lives and two deaths. Al-Baghawi gives the same count from Ibn Abbas, Qatada and ad-Dahhak, and al-Qurtubi adds Ibn Mas'ud's name to theirs.",
+            "bn": "আমাত্তানাস নাতাইনি ওয়া আহইয়াইতানাস নাতাইন: কোন দুই মৃত্যু, আর কোন দুই জীবন? তাবারী নিজের সনদে কাতাদার উত্তর আনেন। তারা বাপদাদার পিঠে মৃত অবস্থায় ছিল। তারপর আল্লাহ দুনিয়ায় তাদের জীবন দিলেন। তারপর দিলেন সেই মৃত্যু, যা থেকে কারও রেহাই নেই। তারপর কিয়ামতের দিন ওঠানোর জন্য আবার জীবন দিলেন। কাতাদা বলেন, এই হলো দুই জীবন আর দুই মৃত্যু। বাগাভী একই হিসাব আনেন ইবন আব্বাস, কাতাদা ও দাহহাক থেকে। কুরতুবী তাঁদের সঙ্গে ইবন মাসউদের নামও যোগ করেন।"
+          },
+          {
+            "en": "The early voices reach this count by way of another verse. Ibn Mas'ud (RA), as Ibn Kathir reports from him, says this verse is like 2:28: you were lifeless and He gave you life, then He will make you die, then He will give you life, then to Him you will be returned. Ibn Abbas (RA) says the same in at-Tabari's report, and ad-Dahhak identifies the two outright. Why that helps is our own observation: in 2:28 the Qur'an itself says amwat, dead, of people who have not yet been given life.",
+            "bn": "প্রথম যুগের ব্যাখ্যাকারেরা এ হিসাবে পৌঁছান আরেকটি আয়াত ধরে। ইবন কাসীরের বর্ণনায় ইবন মাসউদ (রাঃ) বলেন, এ আয়াত ২:২৮ আয়াতের মতো: তোমরা ছিলে মৃত, তিনি তোমাদের জীবন দিলেন, তারপর মৃত্যু দেবেন, তারপর আবার জীবন দেবেন, তারপর তাঁরই কাছে তোমাদের ফিরিয়ে নেওয়া হবে। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ)-ও তা-ই বলেন। দাহহাক সরাসরি দুটিকে এক কথাই বলে দেন। ওই আয়াত কোথায় সাহায্য করে, সে কথাটুকু আমাদের নিজেদের পর্যবেক্ষণ: যারা তখনো জীবন পায়নি, ২:২৮ আয়াতে কুরআন নিজেই তাদের বলেছে আমওয়াত, মৃত।"
+          },
+          {
+            "en": "Where, then, was that first lifelessness? Qatada says in the fathers' loins. Al-Muyassar places it in the mothers' wombs, when we were drops before the spirit was breathed in, and dates the first life to the day of birth. Abu Malik, in one of at-Tabari's two reports from him, goes back further: You created us when we were nothing, then You made us die, then You gave us life. The starting points differ, but the count stays at two and two, with this present life as the first of the lives.",
+            "bn": "তাহলে প্রথম সেই প্রাণহীন অবস্থাটা কোথায় ছিল? কাতাদা বলেন, বাপদাদার পিঠে। মুয়াসসার তা রাখে মায়ের পেটে, রূহ ফুঁকে দেওয়ার আগে মানুষ যখন কেবল নুতফা। আর প্রথম জীবনের শুরু ধরে জন্মের দিন থেকে। তাবারী আবু মালিকের দুটি বর্ণনা আনেন। তার একটিতে তিনি আরও পেছনে যান: আমরা কিছুই ছিলাম না, আপনি আমাদের সৃষ্টি করলেন, তারপর মৃত্যু দিলেন, তারপর জীবন দিলেন। শুরুর জায়গা আলাদা, কিন্তু হিসাব দুইয়ে দুইয়েই থাকে, আর দুই জীবনের প্রথমটি হলো আমাদের এই জীবন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Who Count Differently",
+          "bn": "যে দুজনের হিসাব আলাদা"
+        },
+        "p": [
+          {
+            "en": "As-Suddi starts elsewhere. They were made to die in this world, he says in at-Tabari's report, then given life in their graves and questioned or addressed, then made to die in their graves, then given life in the Hereafter. Al-Qurtubi explains what brought him to this: in common usage the word dead is not applied to a drop of fluid. Al-Muyassar, as we saw, has no such hesitation and counts the drop as the first death. So the two sides part over a word before they part over a sequence.",
+            "bn": "সুদ্দী শুরু করেন অন্য জায়গা থেকে। তাবারীর বর্ণনায় তাঁর কথা এই: দুনিয়ায় তাদের মৃত্যু দেওয়া হলো, তারপর কবরে জীবন দিয়ে প্রশ্ন করা হলো, কিংবা কথা বলা হলো, তারপর কবরেই মৃত্যু, তারপর আখিরাতে জীবন। তিনি কেন এ মতে গেলেন, কুরতুবী তা বুঝিয়ে দেন: প্রচলিত ব্যবহারে নুতফাকে কেউ মৃত বলে না। মুয়াসসারের অবশ্য এ দ্বিধা নেই। আমরা দেখেছি, নুতফার অবস্থাকেই সে প্রথম মৃত্যু ধরে। অর্থাৎ ক্রম নিয়ে আলাদা হওয়ার আগেই দুই পক্ষ আলাদা হয়ে গেছে একটা শব্দ নিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi adds that scholars have drawn from this verse evidence for the questioning in the grave. The belief itself is set out in the reflections on 14:27 and 40:46, and this page does not rebuild it. As for the verse, only as-Suddi's count places that questioning inside the speakers' own words. On the first reading they pass over the grave in silence, and a list that leaves something out has not denied it.",
+            "bn": "কুরতুবী আরও বলেন, আলিমরা এ আয়াত থেকে কবরের প্রশ্নের পক্ষে দলিল নিয়েছেন। সেই বিশ্বাসের আলোচনা আছে ১৪:২৭ ও ৪০:৪৬ আয়াতের লেখায়, এখানে তা আবার করা হচ্ছে না। আর এ আয়াতের বেলায় কথা হলো, কেবল সুদ্দীর হিসাবেই ওই প্রশ্ন বক্তাদের নিজেদের কথার ভেতরে জায়গা পায়। প্রথম মত ধরলে কবরের প্রসঙ্গে তারা চুপ থাকে। তবে তালিকায় কোনো কিছু না থাকা মানেই তা অস্বীকার করা নয়।"
+          },
+          {
+            "en": "Ibn Zayd reaches back to the covenant of 7:172, when Adam's descendants were brought out and asked, am I not your Lord? In at-Tabari's report of him, once the covenant was taken Allah made them die, then created them in the wombs, then made them die, then gave them life on the Day of Resurrection. Al-Qurtubi's version of Ibn Zayd is shorter. They were given life for the covenant, made to die, given life in this world, and made to die. It stops there, at two and two, without naming the raising.",
+            "bn": "ইবন যায়দ ফিরে যান ৭:১৭২ আয়াতের অঙ্গীকারে, যেদিন আদমের বংশধরদের বের করে জিজ্ঞেস করা হয়েছিল, আমি কি তোমাদের রব নই? তাবারীর বর্ণনায় তাঁর হিসাব এমন: অঙ্গীকার নেওয়ার পর আল্লাহ তাদের মৃত্যু দিলেন, তারপর মাতৃগর্ভে সৃষ্টি করলেন, তারপর মৃত্যু দিলেন, তারপর কিয়ামতের দিন জীবন দিলেন। কুরতুবীর কাছে ইবন যায়দের কথাটা আরও ছোট। অঙ্গীকারের জন্য জীবন, তারপর মৃত্যু, দুনিয়ায় জীবন, তারপর মৃত্যু। দুই আর দুই পূর্ণ করে বর্ণনা সেখানেই থামে, পুনরুত্থানের কথা আর আসে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Two Becomes Three",
+          "bn": "দুই যখন তিন হয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir weighs the three and decides. The first, he writes, is the correct view, with no doubt about it. The other two are weak, because what as-Suddi and Ibn Zayd say would commit them to three givings of life, and of death. He does not count them out here, but the lives can be checked against their own words. As-Suddi opens with the death in this world, so the life before that death is left outside his list. Ibn Zayd, as at-Tabari reports him, has life at the covenant, in the womb and at the raising.",
+            "bn": "ইবন কাসীর তিনটি মত ওজন করে রায় দেন। তাঁর ভাষায় প্রথমটিই সঠিক, এতে কোনো সন্দেহ নেই। বাকি দুটি দুর্বল, কারণ সুদ্দী ও ইবন যায়দের কথা মানলে জীবন দেওয়া আর মৃত্যু দেওয়া তিনবার করে মানতে হয়। তিনি এখানে গুনে দেখান না, তবে জীবনগুলো তাঁদের কথার সঙ্গে মিলিয়ে নেওয়া যায়। সুদ্দী শুরু করেন দুনিয়ার মৃত্যু দিয়ে, ফলে তার আগের জীবনটা তাঁর তালিকার বাইরে থেকে যায়। আর তাবারীর বর্ণনায় ইবন যায়দের হিসাবে জীবন আসে অঙ্গীকারের সময়, মাতৃগর্ভে, আবার পুনরুত্থানে।"
+          },
+          {
+            "en": "Not every commentator presses for a verdict. At-Tabari says he has dealt with the matter in Surat al-Baqarah, sets out some of what was said, and states no preference here. As-Sa'di leaves two possibilities standing for the deaths. They mean the first death and what lies between the two blasts of the Horn, as has been said; or they mean sheer non-existence before He brought them into being, and then the death He gave them afterwards. The two lives, for him, are the life of this world and the next.",
+            "bn": "সবাই অবশ্য রায় দিতে চান না। তাবারী বলেন, বিষয়টি তিনি সূরা বাকারায় আলোচনা করেছেন। এখানে তিনি কিছু মত তুলে ধরেন, কোনোটিকে বেছে নেন না। মৃত্যু দুটি নিয়ে সা'দী দুটি সম্ভাবনা খোলা রাখেন। হয় তারা বোঝাচ্ছে প্রথম মৃত্যু আর শিঙ্গার দুই ফুঁৎকারের মাঝের সময়টা, যেমন কেউ কেউ বলেছেন। নয়তো বোঝাচ্ছে সৃষ্টির আগের নিছক অনস্তিত্ব, আর তারপর অস্তিত্ব পাওয়ার পরের মৃত্যু। দুই জীবন তাঁর কাছে দুনিয়ার জীবন আর আখিরাতের জীবন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Preface Before the Plea",
+          "bn": "আবেদনের আগে এক ভূমিকা"
+        },
+        "p": [
+          {
+            "en": "Why recite all this to the One who did it? Ibn Kathir's answer is the most striking line in his comment. In this verse, he says, they were gentle in asking, and set an introduction in front of their words. The counting is that introduction. He unfolds what it means: Your power is great, for You gave us life after we were dead, then made us die, then gave us life, so You are able to do whatever You will.",
+            "bn": "যিনি এসব করেছেন, তাঁকেই আবার এসব শোনানো কেন? ইবন কাসীরের উত্তরটা তাঁর আলোচনার সবচেয়ে নজরকাড়া কথা। তিনি বলেন, এ আয়াতে তারা চাইল নরম সুরে, আর নিজেদের কথার সামনে রাখল একটা ভূমিকা। জীবন-মৃত্যুর হিসাবটাই সেই ভূমিকা। এর অর্থ তিনি খুলে বলেন: আপনার ক্ষমতা বিরাট। আমরা মৃত ছিলাম, আপনি জীবন দিলেন, তারপর মৃত্যু দিলেন, তারপর আবার জীবন দিলেন। তাই আপনি যা চান তা-ই করতে পারেন।"
+          },
+          {
+            "en": "Ibn Kathir does not set the opening words side by side, but a reader can, and the other pleas he cites here begin differently. In 32:12 the speakers begin with themselves: we have seen and heard, so return us. In 6:27 they begin with a wish, and in 35:37 and 23:107 with the request itself, bring us out. Only here does the plea open with what Allah has done. Whichever two and two they mean, the argument is the same: You have given life to the lifeless before, so sending us back is not beyond You. Everything they say about His power is true.",
+            "bn": "শুরুর কথাগুলো ইবন কাসীর পাশাপাশি রেখে দেখান না, তবে পাঠক নিজে তা করতে পারেন। এখানে তিনি আরও যেসব আবেদন আনেন, সেগুলোর শুরু অন্যরকম। ৩২:১২ আয়াতে বক্তারা শুরু করে নিজেদের কথা দিয়ে: আমরা দেখলাম, শুনলাম, তাই আমাদের ফেরত পাঠান। ৬:২৭ আয়াতে শুরু একটা আফসোস দিয়ে, আর ৩৫:৩৭ ও ২৩:১০৭ আয়াতে সরাসরি চাওয়া দিয়ে: আমাদের বের করে দিন। আল্লাহ কী করেছেন, সে কথা দিয়ে আবেদন শুরু হয় কেবল এখানে। দুই মৃত্যু আর দুই জীবন বলতে যা-ই বোঝানো হোক, যুক্তিটা একই: প্রাণহীনকে আপনি আগেও প্রাণ দিয়েছেন, আমাদের ফেরত পাঠানো আপনার সাধ্যের বাইরে নয়। আল্লাহর ক্ষমতা নিয়ে তাদের প্রতিটি কথাই সত্য।"
+          },
+          {
+            "en": "Set beside this a sentence the Qur'an reports elsewhere from people who denied the raising: there is only our first death, and we will not be raised (44:35). They allowed one death and nothing after it. The speakers in the Fire count two deaths and two lives, because the life that sentence ruled out is the one they are now speaking from. The commentaries read here do not draw the comparison; it is offered simply from reading the two verses side by side.",
+            "bn": "এর পাশে রাখুন আরেকটি বাক্য। যারা পুনরুত্থান মানত না, তাদের মুখের কথা হিসেবে কুরআন তা অন্য জায়গায় শুনিয়েছে: আমাদের প্রথম মৃত্যু ছাড়া আর কিছু নেই, আমাদের আর ওঠানো হবে না (৪৪:৩৫)। তাদের হিসাবে মৃত্যু একটাই, তার পরে কিছু নেই। আগুনের ভেতরের বক্তারা গোনে দুই মৃত্যু আর দুই জীবন। যে জীবনকে ওই বাক্য উড়িয়ে দিয়েছিল, এখন তারা কথা বলছে সেই জীবনের ভেতর থেকেই। তাফসীরগুলোতে এ তুলনা নেই। দুটি আয়াত পাশাপাশি পড়লে যা চোখে পড়ে, এখানে শুধু তা-ই বলা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Confessed, With No Time Left",
+          "bn": "স্বীকারোক্তি এলো, সময় ফুরাল"
+        },
+        "p": [
+          {
+            "en": "Fa-'tarafna bi-dhunubina: and we have confessed our sins. At-Tabari glosses it as admitting the sins we did in the world, and al-Muyassar as admitting now our earlier wrongs. Ibn Kathir's paraphrase adds who was harmed: we were wronging ourselves in the abode of the world. The confession is whole. In these words they offer no excuse, and they lay the blame on no leader, no companion and no circumstance.",
+            "bn": "ফা'তারাফনা বিযুনূবিনা: তাই আমরা আমাদের গুনাহ স্বীকার করেছি। তাবারীর ব্যাখ্যায়, দুনিয়ায় যেসব গুনাহ করেছি তা মেনে নিচ্ছি। মুয়াসসারের ভাষায়, আগের ভুলগুলো এখন স্বীকার করছি। ক্ষতিটা কার হয়েছিল, ইবন কাসীর তা-ও যোগ করেন: দুনিয়ার ঘরে আমরা নিজেদের উপরই জুলুম করছিলাম। স্বীকারোক্তিতে কোনো ফাঁক নেই। এ কথায় তারা কোনো অজুহাত দেয় না। কোনো নেতা, কোনো সঙ্গী বা কোনো পরিস্থিতির ঘাড়েও দোষ চাপায় না।"
+          },
+          {
+            "en": "Three of the commentaries say what is wrong with it. They confessed, says al-Qurtubi, where confession does not benefit them, and regretted where regret does not benefit them. Al-Muyassar says it is far from helping them. As-Sa'di says they spoke in anguish and it did them no good, and that they were rebuked for not having done the things that lead to rescue. His point is easy to miss. The rebuke is about means that had once been within reach and were left unused.",
+            "bn": "সমস্যাটা কোথায়, তিনটি তাফসীর তা বলে দেয়। কুরতুবী বলেন, তারা স্বীকার করল এমন জায়গায়, যেখানে স্বীকারে লাভ নেই, অনুতপ্ত হলো এমন জায়গায়, যেখানে অনুতাপে লাভ নেই। মুয়াসসার বলে, এ স্বীকারোক্তি তাদের উপকারে আসা বহু দূরের কথা। সা'দীর ভাষায়, তারা আক্ষেপ করে এ কথা বলল, কিন্তু কোনো ফল হলো না। নাজাতের উপায়গুলো কাজে না লাগানোর জন্য তাদের তিরস্কার করা হলো। তাঁর কথাটা সহজেই চোখ এড়িয়ে যায়। উপায় একসময় হাতের নাগালেই ছিল, তারা তা কাজে লাগায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking for an Exit",
+          "bn": "বের হওয়ার পথের খোঁজে"
+        },
+        "p": [
+          {
+            "en": "Fa-hal ila khurujin min sabil: so is there, to an exit, any way? At-Tabari fills in the rest: out of the Fire, so that we go back to the world and do other than what we used to do there. Qatada hears a request for one more turn in the world. Al-Baghawi and al-Qurtubi name the purpose, to act in obedience to You, and both point to 42:44, where the wrongdoers see the punishment and ask in almost the same words whether there is any way to return.",
+            "bn": "ফাহাল ইলা খুরূজিম মিন সাবীল: তাহলে বের হওয়ার কোনো পথ কি আছে? বাকিটা তাবারী পূরণ করে দেন: আগুন থেকে বের হওয়ার পথ, যাতে দুনিয়ায় ফিরে গিয়ে আগে যা করতাম তার বদলে অন্য কিছু করতে পারি। কাতাদা এতে শোনেন দুনিয়ায় আরেকবার ফেরার আবেদন। উদ্দেশ্যটা বলে দেন বাগাভী ও কুরতুবী: আপনার আনুগত্যে আমল করা। দুজনেই ৪২:৪৪ আয়াতের দিকে ইশারা করেন। সেখানে জালিমরা আযাব দেখে প্রায় একই ভাষায় জানতে চায়, ফেরার কোনো পথ আছে কি না।"
+          },
+          {
+            "en": "The answer, Ibn Kathir says, is that there is no way back to the world, and the next verse gives the reason: when Allah was called upon alone, you disbelieved (40:12). He explains it by what they had become. Their natures do not accept the truth; they reject it. He quotes 6:28 in the same comment, that if they were returned they would go back to what they were forbidden, and the reflection on that verse takes the point up in full.",
+            "bn": "ইবন কাসীর জানান, জবাব হলো দুনিয়ায় ফেরার কোনো পথ নেই। কারণটা বলে দেয় পরের আয়াত: যখন এক আল্লাহকে ডাকা হতো, তোমরা অস্বীকার করতে (৪০:১২)। তিনি একে ব্যাখ্যা করেন তাদের গড়ে ওঠা স্বভাব দিয়ে। সে স্বভাব সত্যকে গ্রহণ করে না, প্রত্যাখ্যান করে। একই আলোচনায় তিনি ৬:২৮ উদ্ধৃত করেন: ফেরত পাঠানো হলেও তারা আবার সেই নিষিদ্ধ কাজেই ফিরে যেত। ওই আয়াতের লেখায় এ প্রসঙ্গ বিস্তারিত আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Two Steps, Earlier",
+          "bn": "একই দুই ধাপ, সময় থাকতে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports what certain speakers will say on that Day. It names no living person or community and licenses nothing against any of them. No one alive may be told that his time is over, that his regret has come too late, or that his confession will be turned away. The lateness in this verse belongs to that Day, and it is not ours to announce to anyone.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। সেই দিন কিছু বক্তা কী বলবে, আয়াতটি তারই বর্ণনা। কোনো জীবিত মানুষ বা জনগোষ্ঠীর নাম এতে নেই, কারও বিরুদ্ধে কোনো কিছুর অনুমতিও নেই। কোনো জীবিত মানুষকে বলা যায় না যে তার সময় শেষ, তার অনুতাপ দেরিতে এসেছে, বা তার স্বীকারোক্তি ফিরিয়ে দেওয়া হবে। এ আয়াতে যে দেরির কথা, তা সেই দিনের। কারও বেলায় সেই ঘোষণা দেওয়ার কাজ আমাদের নয়।"
+          },
+          {
+            "en": "For the living, both steps of this plea are still open. The first is to own His power: You gave me life when I had none, You will make me die, and You will raise me. The second is to own the sin. The commentaries read here do not cite it, but the Qur'an uses the same verb of people in this world, in 9:102: others have confessed their sins, having mixed a good deed with a bad one; perhaps Allah will turn to them in forgiveness. The words are nearly the same as the words here. The hour is different.",
+            "bn": "যারা বেঁচে আছে, তাদের জন্য এ আবেদনের দুটি ধাপই এখনো খোলা। প্রথম ধাপ তাঁর ক্ষমতা মেনে নেওয়া: আমার প্রাণ ছিল না, আপনি দিয়েছেন। আপনিই আমার মৃত্যু দেবেন, আপনিই আবার ওঠাবেন। দ্বিতীয় ধাপ গুনাহ মেনে নেওয়া। এখানে দেখা তাফসীরগুলো আয়াতটি আনে না, তবে এই একই ক্রিয়া কুরআন ব্যবহার করেছে দুনিয়ার কিছু মানুষের বেলায়, ৯:১০২ আয়াতে: আরও কিছু লোক নিজেদের গুনাহ স্বীকার করেছে, তারা একটি ভালো কাজের সঙ্গে আরেকটি মন্দ কাজ মিশিয়ে ফেলেছে, আশা করা যায় আল্লাহ তাদের তওবা কবুল করবেন। কথা প্রায় একই, শুধু সময়টা আলাদা।"
+          },
+          {
+            "en": "The Prophet ﷺ taught a prayer that holds the same two steps. Al-Bukhari (6306) records it from Shaddad ibn Aws (RA), and it is described there as the best way of asking Allah for forgiveness. In it the servant calls on Allah as the Lord who created him, owns the favour he has been given, owns his sin, and asks to be forgiven, since no one else forgives sins. It is a general narration. The commentaries do not attach it to this verse, and setting the two together is our own link. Said tonight, that prayer is still in time.",
+            "bn": "নবী ﷺ এমন এক দোয়া শিখিয়েছেন, যাতে এই দুই ধাপই আছে। শাদ্দাদ ইবন আওস (রাঃ) থেকে বুখারী (৬৩০৬) তা এনেছেন, আর সেখানে একে বলা হয়েছে আল্লাহর কাছে ক্ষমা চাওয়ার সর্বোত্তম পদ্ধতি। এ দোয়ায় বান্দা আল্লাহকে ডাকে সেই রব বলে, যিনি তাকে সৃষ্টি করেছেন। তাঁর দেওয়া নিয়ামত সে মেনে নেয়, নিজের গুনাহও মেনে নেয়, তারপর ক্ষমা চায়, কারণ গুনাহ ক্ষমা করার আর কেউ নেই। এটি সাধারণ বর্ণনা। তাফসীরগুলো একে এ আয়াতের সঙ্গে যুক্ত করে না, দুটিকে পাশাপাশি রাখা আমাদের নিজেদের কাজ। আজ রাতে পড়লে সে দোয়া এখনো সময়মতোই পড়া হবে।"
+          }
+        ]
+      }
+    ]
+  },
   "40:13": {
     "sections": [
       {

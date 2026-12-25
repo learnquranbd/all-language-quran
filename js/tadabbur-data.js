@@ -65349,6 +65349,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Be as loyal to people when they are away as when they are watching, in what you do and in what you say, because a betrayer's scheme has no guidance from Allah.",
     "lessonBn": "মানুষ সামনে থাকলে যেমন, আড়ালে থাকলেও কাজে আর কথায় তেমনই বিশ্বস্ত থাকুন, কারণ খেয়ানতকারীর চক্রান্তকে আল্লাহ পথ দেখান না।"
+  },
+  "40:11": {
+    "reflectionEn": "People in the Fire speak to their Lord, and they begin with the truth. You made us lifeless twice, they say, and gave us life twice. They know now who holds life and death. Then they own up: we have confessed our sins. Only after that do they ask whether there is any way out. The asking is gentle and the confession is complete, and neither helps them any more, because the time for both was earlier. I was lifeless once too, and I was given this life without asking for it. I will die, and I will be raised. So the same words are mine to say while they can still change something: my Lord, my life is from You, and this sin is from me.",
+    "reflectionBn": "জাহান্নামের ভেতর থেকে কিছু মানুষ তাদের রবের সঙ্গে কথা বলছে। শুরুটা তারা করে সত্য কথা দিয়ে। আপনি আমাদের দুবার মৃত্যু দিয়েছেন, দুবার জীবন দিয়েছেন। জীবন আর মৃত্যু কার হাতে, এখন তারা জানে। তারপর দোষ মেনে নেয়: আমরা আমাদের গুনাহ স্বীকার করছি। এত কিছুর পরে তারা জানতে চায়, বের হওয়ার কোনো পথ আছে কি? চাওয়ার ভঙ্গি নরম, স্বীকারোক্তিতেও ফাঁক নেই। তবু কোনোটাই আর কাজে আসে না, কারণ দুটোরই সময় ছিল আগে। আমিও একদিন প্রাণহীন ছিলাম। এ জীবন আমি চেয়ে নিইনি, পেয়েছি। আমার মৃত্যু হবে, আবার আমাকে ওঠানো হবে। তাই এই কথাগুলো এখন আমার বলার, যখন বললে এখনো কিছু বদলাতে পারে: হে আমার রব, আমার জীবন আপনার দান, আর এই গুনাহ আমার নিজের।",
+    "pointsEn": [
+      "Which sin have I been explaining away that I could simply confess to Allah tonight, with no excuse attached?",
+      "When I ask Allah for something, do I begin with what He has already done for me, or go straight to what I want?",
+      "How often do I remember that there was a time when I had no life at all, and that He gave it to me?",
+      "If I could ask to come back for one good deed, which would it be, and what keeps me from doing it today?",
+      "What have I been putting off as though I were promised another chance at it?"
+    ],
+    "pointsBn": [
+      "কোন গুনাহের পক্ষে আমি এতদিন নিজেকে যুক্তি দিয়ে এসেছি, যা আজ রাতেই কোনো অজুহাত ছাড়া আল্লাহর কাছে স্বীকার করে নিতে পারি?",
+      "আল্লাহর কাছে কিছু চাইতে গিয়ে আমি কি আগে তাঁর দেওয়া নিয়ামতের কথা বলি, নাকি সোজা নিজের চাওয়ায় চলে যাই?",
+      "একটা সময় আমার কোনো প্রাণই ছিল না, তিনিই তা দিয়েছেন, এ কথা আমার কতবার মনে পড়ে?",
+      "একটিমাত্র নেক আমলের জন্য যদি ফিরে আসতে চাইতাম, সেটা কোনটা হতো? আর আজই তা করতে আমাকে আটকাচ্ছে কী?",
+      "কোন কাজটা আমি এমনভাবে ফেলে রেখেছি, যেন আরেকটা সুযোগ পাওয়ার কথা আমাকে কেউ দিয়ে রেখেছে?"
+    ],
+    "lessonEn": "Own Allah's power over your life and own your sins before Him today, for the confession that cannot help in the Fire can still bring forgiveness now.",
+    "lessonBn": "আপনার জীবন-মৃত্যু যে আল্লাহর হাতে, তা মেনে নিন, আর আজই তাঁর কাছে নিজের গুনাহ স্বীকার করুন। যে স্বীকারোক্তি জাহান্নামে কাজে আসে না, এখন তা-ই মাগফিরাত এনে দিতে পারে।"
   }
 };
 
