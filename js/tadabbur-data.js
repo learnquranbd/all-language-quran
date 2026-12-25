@@ -60693,6 +60693,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Tell Allah the truth about your sins today and ask Him to forgive them, for on that Day no oath will cover what was done.",
     "lessonBn": "নিজের গুনাহের কথা আজই আল্লাহর কাছে সত্য করে বলুন আর মাফ চান, কারণ সেদিন কোনো কসম দিয়ে কৃতকর্ম ঢাকা যাবে না।"
+  },
+  "6:42": {
+    "reflectionEn": "Nations before us were sent messengers. Between the sending and the seizing, something happened that the verse leaves unsaid: they refused. Then came thin years and sick bodies, and the last words give the reason: so that they might come low and ask. The hardship was a door back. That much Allah told us about them. He has told us nothing of the kind about the neighbour who lost his job or the child in the hospital bed, so I have no right to read their pain as a sentence. Nor am I asked to go looking for pain. The only trouble this verse puts in my hands is my own. When it comes, whom do I call, and how long do I wait before I call Him?",
+    "reflectionBn": "আমাদের আগেও বহু জাতির কাছে রাসূল এসেছিলেন। পাঠানো আর পাকড়াওয়ের মাঝখানে একটা কথা আয়াত মুখে আনেনি: তারা ফিরিয়ে দিয়েছিল। তারপর এল অভাবের দিন, অসুস্থ শরীর। কেন এল, শেষ কথাটুকুতেই তা বলা আছে: যাতে তারা নত হয়, হাত পাতে। সেই কষ্ট ছিল ফিরে আসার দরজা। তাদের ব্যাপারে এটুকু আল্লাহ নিজেই জানিয়েছেন। কিন্তু যে প্রতিবেশীর চাকরি গেছে, যে শিশু হাসপাতালের বিছানায়, তাদের ব্যাপারে এমন কিছু তিনি জানাননি। তাই তাদের কষ্টকে শাস্তির রায় বলে পড়ার অধিকার আমার নেই। নিজে থেকে কষ্ট খুঁজে নিতেও আমাকে বলা হয়নি। এ আয়াত আমার হাতে দেয় শুধু আমার নিজের বিপদটুকু। সেটা যখন আসে, আমি কাকে ডাকি? আর তাঁকে ডাকতে কত দেরি করি?",
+    "pointsEn": [
+      "In my last hard week, whom did I turn to first, and how long was it before I actually asked Allah?",
+      "Whose illness, poverty or loss have I quietly explained as something they deserved, and what do I owe them now?",
+      "Which reminder did I hear and set aside while things were still easy?",
+      "Is there a hardship I am putting on my own body or my family and calling devotion, though Allah never asked it of me?",
+      "What would asking with real lowliness sound like from me tonight, in my own words?"
+    ],
+    "pointsBn": [
+      "শেষ যে সপ্তাহটা কঠিন গেছে, তখন প্রথমে কার কাছে গিয়েছিলাম? আল্লাহর কাছে সত্যি সত্যি চাইতে কতটা সময় লেগেছিল?",
+      "কার অসুখ, অভাব বা ক্ষতিকে আমি মনে মনে তার প্রাপ্য বলে ধরে নিয়েছি? এখন তার প্রতি আমার কী করণীয়?",
+      "সবকিছু যখন সহজ ছিল, তখন কোন উপদেশটা শুনেও পাশে সরিয়ে রেখেছিলাম?",
+      "নিজের শরীর বা পরিবারের উপর এমন কোনো কষ্ট কি চাপাচ্ছি, যাকে ইবাদত বলছি, অথচ আল্লাহ তা কখনো চাননি?",
+      "আজ রাতে সত্যিই নত হয়ে চাইলে, আমার নিজের ভাষায় সেই চাওয়াটা কেমন শোনাবে?"
+    ],
+    "lessonEn": "Let your own hardship bring you low before Allah and asking, never read another person's hardship as His verdict on them, and never invent hardship to please Him.",
+    "lessonBn": "নিজের কষ্ট আপনাকে আল্লাহর সামনে নত করুক, চাইতে শেখাক। অন্যের কষ্টকে তার বিরুদ্ধে আল্লাহর রায় ভাববেন না, আর তাঁকে খুশি করতে নিজে থেকে কষ্ট বানিয়ে নেবেন না।"
   }
 };
 

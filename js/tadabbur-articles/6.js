@@ -3555,6 +3555,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:42": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Clauses Left Unspoken",
+          "bn": "যে দুটি কথা উহ্য রইল"
+        },
+        "p": [
+          {
+            "en": "The two verses before this one put a question: if Allah's punishment came, or the Hour, whom would you call? This verse answers from history. Wa-laqad arsalna ila umamin min qablika: We have sent to nations before you. Fa-akhadhnahum bi-l-ba'sa'i wa-d-darra': then We seized them with poverty and hardship. La'allahum yatadarra'un: that they might humble themselves. None of the commentaries read here gives an occasion of revelation for it, so it is read in its place, as the opening of a short account that runs to 6:45.",
+            "bn": "আগের দুই আয়াত একটা প্রশ্ন রেখেছিল: আল্লাহর আজাব এসে পড়লে, কিংবা কিয়ামত এসে গেলে, তোমরা কাকে ডাকবে? এ আয়াত জবাব দেয় ইতিহাস থেকে। ওয়া লাকাদ আরসালনা ইলা উমামিন মিন কাবলিকা: তোমার আগেও আমি বহু জাতির কাছে পাঠিয়েছি। ফাআখাযনাহুম বিল বা'সাই ওয়াদ দাররা: তারপর অভাব আর দুঃখকষ্ট দিয়ে তাদের পাকড়াও করেছি। লাআল্লাহুম ইয়াতাদাররাঊন: যাতে তারা বিনীত হয়। এখানে পড়া কোনো তাফসীরই এ আয়াতের আলাদা শানে নুযূল দেয়নি। তাই একে পড়তে হয় নিজের জায়গায় রেখে, ৬:৪৫ পর্যন্ত চলা ছোট্ট এক বিবরণের শুরু হিসেবে।"
+          },
+          {
+            "en": "Read slowly, the sentence has gaps. It says We sent, and does not say whom. Then it says We seized, and does not say what came between. Al-Qurtubi marks both. Something is left unsaid here, he notes: We sent messengers to nations before you. And something else is left unsaid, which the visible wording points to: they denied, so We seized them. Al-Muyassar writes both back in: messengers who called them to Allah, and whom they denied. As-Sa'di adds that they rejected Allah's signs as well.",
+            "bn": "ধীরে পড়লে বাক্যটার ফাঁকগুলো ধরা পড়ে। পাঠিয়েছি বলা হলো, কাকে তা বলা হলো না। এরপরই এল পাকড়াওয়ের কথা, মাঝখানে কী ঘটেছিল তা বলা হলো না। কুরতুবী দুটি ফাঁকই দেখিয়ে দেন। এখানে একটা কথা উহ্য, তিনি বলেন: তোমার আগের জাতিগুলোর কাছে আমি রাসূল পাঠিয়েছি। উহ্য আছে আরও একটা কথা, বাক্যের প্রকাশ্য শব্দই যার দিকে ইশারা করে: তারা অস্বীকার করল, তাই তাদের পাকড়াও করলাম। মুয়াসসার দুটি কথাই বাক্যে ফিরিয়ে আনে: রাসূলেরা তাদের আল্লাহর দিকে ডাকতেন, আর তারা তাঁদের মিথ্যাবাদী বলেছিল। সা'দী যোগ করেন, আল্লাহর নিদর্শনও তারা অস্বীকার করেছিল।"
+          },
+          {
+            "en": "At-Tabari explains why the second gap matters. Without it, the words could sound as if the seizing followed from the sending. It did not, he says: the cause of His seizing them was that they denied the messengers and went against His command, not that messengers were sent to them. His paraphrase walks through the steps. We commanded them and forbade them; they denied Our messengers and opposed Our command and prohibition; then We tried them with affliction. The small word fa-, then, rests on a refusal that the listener is left to supply.",
+            "bn": "দ্বিতীয় ফাঁকটা কেন জরুরি, তাবারী তা খুলে বলেন। ওটা খেয়াল না করলে মনে হতে পারে, রাসূল পাঠানোর ফলেই বুঝি পাকড়াও এল। তিনি বলেন, তা নয়। পাকড়াওয়ের কারণ ছিল তারা রাসূলদের অস্বীকার করেছে আর আল্লাহর আদেশের উল্টো চলেছে, তাদের কাছে রাসূল পাঠানো নয়। নিজের ব্যাখ্যায় তিনি ধাপগুলো পরপর সাজান। আমি তাদের আদেশ দিলাম, নিষেধ করলাম। তারা আমার রাসূলদের অস্বীকার করল, আমার আদেশ-নিষেধ অমান্য করল। তখন আমি তাদের বিপদ দিয়ে পরীক্ষা করলাম। আয়াতের ছোট্ট ফা, অর্থাৎ তারপর, দাঁড়িয়ে আছে সেই অস্বীকৃতির উপর। সেটুকু বুঝে নেওয়ার ভার শ্রোতার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told as Threat, Told as Comfort",
+          "bn": "কারও জন্য হুঁশিয়ারি, কারও জন্য সান্ত্বনা"
+        },
+        "p": [
+          {
+            "en": "To whom is this history being told? At-Tabari hears it facing two ways. It threatens those who set up idols as equals to Allah, and warns them that if they persist in their error He may take them down the road of the nations before them, hastening His punishment to them in this world. And it informs His Prophet ﷺ of His way, His sunnah, with those who passed before them on the same course of denying the messengers.",
+            "bn": "এ ইতিহাস কাকে শোনানো হচ্ছে? তাবারী এর মুখ দেখেন দুই দিকে। যারা মূর্তিকে আল্লাহর সমান দাঁড় করায়, তাদের জন্য এটি হুমকি। তাদের সতর্ক করা হচ্ছে, ভ্রষ্টতায় গোঁ ধরে থাকলে আগের জাতিগুলোর পথেই তাদের নেওয়া হতে পারে, শাস্তি এগিয়ে আসতে পারে এই দুনিয়াতেই। আবার নবী ﷺ-এর জন্য এটি একটি সংবাদ। এদের আগে যারা একইভাবে রাসূলদের অস্বীকার করে গেছে, তাদের সঙ্গে আল্লাহর রীতি বা সুন্নাহ কী ছিল, তাঁকে সেটাই জানানো হচ্ছে।"
+          },
+          {
+            "en": "Al-Qurtubi opens with another word. The verse, he says, is tasliya, a consolation, for the Prophet ﷺ. He also ties it to the lines before it: these people, in opposing their prophet, had taken the road earlier peoples took in opposing theirs, and so they stood exposed to the affliction that had come down on those peoples. He does not spell out where the consolation lies. A reader may think of 6:34, which had already told the Prophet ﷺ that messengers before him were denied and were patient. Both readings are kept here.",
+            "bn": "কুরতুবী শুরু করেন অন্য একটা শব্দ দিয়ে। তাঁর কথায় আয়াতটি নবী ﷺ-এর জন্য তাসলিয়া, মানে সান্ত্বনা। আগের আয়াতগুলোর সঙ্গেও তিনি একে জুড়ে দেন। আগের জাতিগুলো তাদের নবীদের বিরোধিতায় যে পথে চলেছিল, এরাও নিজেদের নবীর বিরোধিতায় সেই পথই ধরেছে। ফলে ওদের উপর যে বিপদ নেমেছিল, এরাও তার মুখে দাঁড়িয়ে। সান্ত্বনাটা ঠিক কোথায়, তিনি তা ভেঙে বলেননি। পাঠকের মনে পড়তে পারে ৬:৩৪ আয়াত। সেখানে নবী ﷺ-কে আগেই জানানো হয়েছে, তাঁর আগের রাসূলদেরও অস্বীকার করা হয়েছিল, আর তাঁরা সবর করেছিলেন। দুটি পাঠই এখানে রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thin Purses, Sick Bodies",
+          "bn": "খালি হাত, অসুস্থ শরীর"
+        },
+        "p": [
+          {
+            "en": "The seizing comes with a pair of nouns, al-ba'sa' and ad-darra'. At-Tabari explains the first as severe poverty and a narrow living, and the second as the sicknesses and ailments that come upon bodies. Ibn Kathir divides them the same way: poverty and a straitened life, then diseases, illnesses and pains. Al-Muyassar puts it by where each lands. They were tried in their wealth with hard poverty and a tight living, and in their bodies with illness and pain.",
+            "bn": "পাকড়াওয়ের সঙ্গে এসেছে একজোড়া শব্দ, আল-বা'সা আর আদ-দাররা। তাবারীর ব্যাখ্যায় প্রথমটা কঠিন দারিদ্র্য আর জীবিকার টানাটানি, দ্বিতীয়টা শরীরে দেখা দেওয়া রোগব্যাধি। ইবন কাসীরও এভাবেই ভাগ করেন: একদিকে অভাব আর কষ্টের সংসার, অন্যদিকে অসুখ, রোগ আর ব্যথা। মুয়াসসার দেখায় কোনটা কোথায় গিয়ে লাগে। তাদের সম্পদে পরীক্ষা এসেছিল কঠিন দারিদ্র্য আর টানাটানির জীবিকা দিয়ে, আর শরীরে পরীক্ষা এসেছিল রোগ আর যন্ত্রণা দিয়ে।"
+          },
+          {
+            "en": "Al-Baghawi's pair is a little different: al-ba'sa' is hardship and hunger, ad-darra' is illness and zamana, a lasting disability. Al-Qurtubi gives losses in wealth for the first and harm in bodies for the second, calls that the view of most, and then loosens it: each word may be put in the place of the other. That remark helps at 7:94, where nearly the same words return and Ibn Kathir assigns them the other way round; the article on 7:93 compares the views there. As-Sa'di simply makes a list: poverty, illness, blights and calamities.",
+            "bn": "বাগাভীর জোড়াটা একটু আলাদা। তাঁর কাছে আল-বা'সা হলো কষ্ট আর ক্ষুধা, আদ-দাররা হলো অসুখ আর যামানা, মানে স্থায়ী পঙ্গুত্ব। কুরতুবী প্রথমটাকে ধরেন সম্পদের বিপদ, দ্বিতীয়টাকে শরীরের। বলেন, অধিকাংশের মত এটাই। তারপর বাঁধনটা একটু আলগা করে দেন: একটা শব্দ কখনো অন্যটার জায়গায়ও বসে। কথাটা কাজে লাগে ৭:৯৪ আয়াতে। প্রায় একই শব্দ সেখানে ফিরে আসে, অথচ ইবন কাসীর সেখানে অর্থ দুটি উল্টো করে ধরেন। সেই মতগুলোর তুলনা আছে ৭:৯৩ আয়াতের প্রবন্ধে। সা'দী শুধু একটা তালিকা দেন: অভাব, রোগ, দুর্যোগ আর বিপদ-আপদ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Punishment, Test, or Mercy",
+          "bn": "শাস্তি, পরীক্ষা, নাকি রহমত"
+        },
+        "p": [
+          {
+            "en": "The verse says We seized, and gives the hardship no further name. The commentators supply different ones. At-Tabari writes that Allah tested them with affliction, though the threat he hears in the verse is of punishment hastened in this world. Al-Qurtubi calls it 'uquba, a punishment from Allah for whom He wills among His servants, by which He tests them; Allah disciplines His servants with these two and with whatever He wills, and is not questioned about what He does. As-Sa'di calls it rahmatan minna bihim, a mercy from Us to them.",
+            "bn": "আয়াত বলেছে, আমি পাকড়াও করেছি। কষ্টটার আর কোনো নাম দেয়নি। নাম দিয়েছেন তাফসীরকারেরা, আর তা এক নয়। তাবারী লেখেন, আল্লাহ বিপদ দিয়ে তাদের পরীক্ষা করেছেন, যদিও আয়াতে যে হুমকি তিনি শোনেন তা দুনিয়াতেই এগিয়ে আসা শাস্তির। কুরতুবীর শব্দ উকূবা: বান্দাদের মধ্যে যাকে ইচ্ছা তাকে দেওয়া আল্লাহর শাস্তি, যা দিয়ে তিনি তাদের পরীক্ষা করেন। তিনি বলেন, আল্লাহ বান্দাদের শাসন করেন এ দুটি দিয়ে, আর যা দিয়ে ইচ্ছা তা দিয়ে। তিনি কী করেন, সে প্রশ্ন তাঁকে করা যায় না। আর সা'দী বলেন রাহমাতাম মিন্না বিহিম, তাদের প্রতি আমার রহমত।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, treating 6:42 and 6:43 together, explains how what looks like punishment can be mercy. This world, it says, is a place for doing and not for being repaid; the real reward and punishment wait for the Day of Resurrection. What comes here is a sample, sent as a wake-up call to people who have grown heedless, and so in reality a mercy. It cites 32:21, on a nearer punishment short of the greater, so that they may return. This is not al-Qurtubi's way of putting it, and the difference can stand.",
+            "bn": "মাআরিফুল কুরআন ৬:৪২ আর ৬:৪৩ আয়াত একসঙ্গে আলোচনা করে। যা দেখতে শাস্তি, তা রহমত হয় কীভাবে, সেখানে তার ব্যাখ্যা আছে। দুনিয়া আমলের জায়গা, প্রতিদানের নয়। আসল পুরস্কার আর শাস্তি তোলা আছে কিয়ামতের দিনের জন্য। এখানে যা আসে তা নমুনামাত্র, গাফেল হয়ে পড়া মানুষকে জাগিয়ে দেওয়ার ডাক। তাই আসলে তা রহমত। প্রমাণ হিসেবে আসে ৩২:২১ আয়াত, যেখানে বড় শাস্তির আগে কাছের শাস্তির কথা আছে, যাতে তারা ফিরে আসে। কুরতুবী কথাটা এভাবে বলেননি। পার্থক্যটা পার্থক্য হিসেবেই থাকুক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Hardship Was For",
+          "bn": "কষ্টটা এসেছিল কীসের জন্য"
+        },
+        "p": [
+          {
+            "en": "The closing words give the purpose. At-Tabari turns them into Allah's own address: We did this to them so that they would humble themselves to Me, make their worship purely Mine, and direct their longing to Me and no one else, lowering themselves to Me in obedience and yielding to Me by turning back. Al-Muyassar says it more briefly: in the hope that they would be lowly before their Lord and submit to Him alone in worship.",
+            "bn": "উদ্দেশ্যটা বলা আছে আয়াতের শেষ কথায়। তাবারী সেটাকে আল্লাহর নিজের জবানিতে খুলে দেন: আমি তাদের সঙ্গে এমন করেছি, যাতে তারা আমার সামনে বিনীত হয়, ইবাদত শুধু আমার জন্য খাঁটি করে, আর তাদের সব চাওয়া অন্য কারও দিকে না গিয়ে কেবল আমার দিকেই আসে। তারা যেন আনুগত্যে আমার কাছে নত হয়, তওবা করে আমার কাছে নিজেকে সঁপে দেয়। মুয়াসসার বলে আরও সংক্ষেপে: এই আশায় যে, তারা রবের সামনে নত হবে আর একমাত্র তাঁরই ইবাদতে মাথা নোয়াবে।"
+          },
+          {
+            "en": "Others hear a voice in the word. Ibn Kathir: that they call on Allah, plead with Him and grow reverent. Al-Baghawi: that they repent and submit, tadarru' being to ask with self-abasement. The root is discussed at 6:43. Another detail belongs here. The same verb, akhadhnahum, We seized them, comes back in 6:44, but there it falls suddenly, and what follows it is despair, not a purpose. The seizing in this verse still has a so that attached to it. It leaves the people time, and tells us what the time was for.",
+            "bn": "অন্যরা শব্দটার ভেতরে গলার আওয়াজও শোনেন। ইবন কাসীর বলেন, যাতে তারা আল্লাহকে ডাকে, তাঁর কাছে কাকুতি করে, বিনম্র হয়। বাগাভী বলেন, যাতে তারা তওবা করে আর নত হয়। তাঁর কাছে তাদাররু মানে নিজেকে ছোট করে চাওয়া। শব্দমূলের আলোচনা আছে ৬:৪৩ আয়াতে। আরেকটা জিনিস এখানে লক্ষ করার মতো। আখাযনাহুম, তাদের পাকড়াও করলাম, এই একই ক্রিয়া ফিরে আসে ৬:৪৪ আয়াতে। সেখানে তা আসে হঠাৎ, আর তার পরে কোনো উদ্দেশ্যের কথা নেই, আছে হতাশা। এ আয়াতের পাকড়াওয়ের সঙ্গে কিন্তু একটা যাতে জোড়া আছে। তাতে মানুষগুলোর হাতে সময় থাকে, আর সেই সময় কীসের জন্য, তা-ও জানা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Trial Is Not a Model",
+          "bn": "পরীক্ষা অনুকরণের জিনিস নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's longest comment here is about a misuse. He relates from Ibn 'Atiyya that devout worshippers took this verse as a proof for disciplining themselves: with al-ba'sa', by giving their wealth away, and with ad-darra', by loading their bodies with hunger and want of clothing. Al-Qurtubi's answer is blunt. This, he says, is ignorance on the part of whoever did it and made this verse the basis for it.",
+            "bn": "এখানে কুরতুবীর সবচেয়ে লম্বা কথাটা আয়াতের এক ভুল ব্যবহার নিয়ে। ইবন আতিয়্যার সূত্রে তিনি জানান, কিছু ইবাদতগুজার মানুষ এ আয়াত থেকে নিজেদের শাসন করার দলিল নিয়েছিলেন। আল-বা'সা মানে তাঁদের কাছে ধনসম্পদ বিলিয়ে দেওয়া, আদ-দাররা মানে শরীরের উপর ক্ষুধা আর বস্ত্রহীনতার বোঝা চাপানো। কুরতুবীর জবাব সোজাসাপ্টা। যে এমন করেছে আর এ আয়াতকে তার ভিত্তি বানিয়েছে, এ তার অজ্ঞতা।"
+          },
+          {
+            "en": "His first reason is whose act this is. The verse describes something Allah does, to whom He wills, as a test, and we are not permitted to test ourselves and repay ourselves by analogy with it. His second is what the self is for. It is al-matiyya, the mount on which we reach the Home of honour and come safely through the terrors of the Day of Resurrection. A traveller with a long road ahead does not starve the animal that is carrying him home.",
+            "bn": "তাঁর প্রথম যুক্তি, কাজটা কার। আয়াতে যা আছে তা আল্লাহর কাজ, যাকে ইচ্ছা তাকে তিনি পরীক্ষা করেন। তার সঙ্গে তুলনা টেনে নিজেকে নিজে পরীক্ষায় ফেলা, নিজেকে নিজে প্রতিফল দেওয়া আমাদের জন্য জায়েয নয়। দ্বিতীয় যুক্তি, এই দেহ-প্রাণ কীসের জন্য। কুরতুবীর ভাষায় এ হলো মাতিয়্যা, মানে সওয়ারি। এর পিঠে চড়েই আমরা সম্মানের ঘরে পৌঁছাই, কিয়ামতের দিনের ভয়াবহতা পার হই। যার সামনে লম্বা পথ, সে নিজের বাহনকে না খাইয়ে রাখে না।"
+          },
+          {
+            "en": "Then he brings the Qur'an. Messengers are told to eat of the good things and act rightly, 23:51; believers are told to spend from the good things they earned, 2:267, and to eat of the good things they were given, 2:172. The believers, he notes, were commanded with what the messengers were addressed with. Were the claim right, there would be no great benefit in Allah recounting His gifts of crops, gardens, milk and warm wool. And the Messenger ﷺ and his Companions, he says, ate good food and wore the best of clothes.",
+            "bn": "এরপর তিনি কুরআন থেকে দলিল আনেন। ২৩:৫১ আয়াতে রাসূলদের বলা হয়েছে পবিত্র জিনিস খেতে আর নেক আমল করতে। মুমিনদের বলা হয়েছে নিজেদের ভালো উপার্জন থেকে খরচ করতে, ২:২৬৭ আয়াতে, আর আল্লাহর দেওয়া ভালো জিনিস খেতে, ২:১৭২ আয়াতে। তিনি বলেন, রাসূলদের যা বলে সম্বোধন করা হয়েছে, মুমিনদেরও সেই আদেশই দেওয়া হয়েছে। ওই দাবি ঠিক হলে আল্লাহ যে ফসল, বাগান, দুধ আর গরম পশমের নেয়ামত স্মরণ করিয়ে দেন, তাতে বড় কোনো ফায়দা থাকত না। আর রাসূলুল্লাহ ﷺ ও তাঁর সাহাবীরা, কুরতুবী বলেন, ভালো খাবার খেতেন, সবচেয়ে সুন্দর পোশাক পরতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forbidden Out of Mercy",
+          "bn": "দয়া থেকেই এই নিষেধ"
+        },
+        "p": [
+          {
+            "en": "He closes with a pair of prohibitions. The Prophet ﷺ forbade al-wisal, joining one day's fast to the next without a break, for fear that bodies would weaken; and he forbade wasting wealth, which al-Qurtubi takes as an answer to the ignorant among the rich. A hadith on the second is quoted at 3:102. None of this argues against charity or ordinary fasting, since 2:267, one of his own proofs, commands spending. What he refuses is hurting oneself as a self-made trial. How refusing lawful things goes wrong is told at 5:87, 7:32 and 23:51.",
+            "bn": "শেষে তিনি আনেন দুটি নিষেধ। নবী ﷺ বিসাল করতে মানা করেছেন, মানে মাঝখানে না ভেঙে একদিনের রোযার সঙ্গে পরদিনের রোযা জুড়ে দেওয়া। কুরতুবী কারণ বলেন, শরীর দুর্বল হয়ে পড়ার ভয়। সম্পদ নষ্ট করতেও নবী ﷺ মানা করেছেন। কুরতুবীর চোখে সেটা ধনীদের মধ্যে যারা অজ্ঞ, তাদের জবাব। দ্বিতীয়টি নিয়ে একটি হাদীস উদ্ধৃত আছে ৩:১০২ আয়াতের প্রবন্ধে। এতে দান বা সাধারণ রোযার বিরুদ্ধে কিছু নেই, কারণ তাঁর নিজেরই একটি দলিল ২:২৬৭ আয়াত খরচের আদেশ দেয়। তিনি যা মানেন না, তা হলো নিজের বানানো পরীক্ষায় নিজেকে কষ্ট দেওয়া। হালাল জিনিস ফিরিয়ে দেওয়ার ভুলটা কোথায়, তা আছে ৫:৮৭, ৭:৩২ আর ২৩:৫১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The first is in Sahih al-Bukhari (1964), a general narration that the Prophet ﷺ did not attach to this verse. Aisha (RA) narrates: \"Allah's Messenger (ﷺ) forbade Al-Wisal out of mercy to them. They said to him, 'But you practice Al-Wisal?' He said, 'I am not similar to you, for my Lord gives me food and drink.'\" Al-Bukhari adds that 'Uthman, a narrator he had it from, did not mention the words out of mercy to them. Hardship that Allah sends may be a mercy, as as-Sa'di says of this verse; here the mercy lay in stopping people from adding their own.",
+            "bn": "প্রথম নিষেধটি আছে সহীহ বুখারীতে (১৯৬৪)। হাদীসটি সাধারণ, নবী ﷺ একে এ আয়াতের সঙ্গে জোড়েননি। আয়েশা (রাঃ) বর্ণনা করেন: \"রাসূলুল্লাহ ﷺ তাদের প্রতি দয়া করে বিসাল করতে নিষেধ করলেন। তারা বলল, আপনি তো বিসাল করেন। তিনি বললেন, আমি তোমাদের মতো নই, আমার রব আমাকে খাওয়ান ও পান করান।\" (আমাদের অনুবাদ) বুখারী জানিয়ে দেন, যাঁদের কাছ থেকে তিনি হাদীসটি পেয়েছেন তাঁদের একজন, উসমান, 'তাদের প্রতি দয়া করে' কথাটুকু উল্লেখ করেননি। আল্লাহ যে কষ্ট পাঠান, তা রহমত হতে পারে, এ আয়াতে সা'দী যেমন বলেছেন। আর এখানে দয়াটা ছিল মানুষকে নিজে থেকে কষ্ট বাড়ানো থেকে থামিয়ে দেওয়ায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Suffering Convicts No One",
+          "bn": "কষ্ট কাউকে দোষী প্রমাণ করে না"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: nations who were sent messengers, denied them, and were seized. It licenses nothing against any living person or community. We know why those nations were afflicted because Allah says so; about a flood, a famine or an illness today, no such word has come to anyone. No one may read another person's poverty, sickness or disaster as Allah's punishment, tell them that it is, or hold back help because of it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু সেটুকুই বর্ণনা করে: কিছু জাতির কাছে রাসূল এসেছিলেন, তারা অস্বীকার করেছিল, তাদের পাকড়াও করা হয়েছিল। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এ আয়াত দেয় না। সেই জাতিগুলোর উপর কেন বিপদ এসেছিল, আমরা জানি, কারণ আল্লাহ নিজে জানিয়েছেন। আজকের কোনো বন্যা, দুর্ভিক্ষ বা অসুখ নিয়ে এমন কোনো কথা কারও কাছে আসেনি। তাই কারও অভাব, রোগ বা দুর্যোগকে আল্লাহর শাস্তি বলে ধরে নেওয়া চলে না। তাকে সে কথা শোনানোও চলে না, সেই অজুহাতে সাহায্যের হাত গুটিয়ে নেওয়াও না।"
+          },
+          {
+            "en": "The Qur'an blocks that reading with the very same words. In 2:214 al-ba'sa' and ad-darra' touch those who passed on before, and they are shaken until the messenger and those who believed with him ask when the help of Allah will come. In 2:177 those called true and mindful of Allah are the ones patient in al-ba'sa' and ad-darra'. The pair falls on believers too, and on a messenger's own company. Whoever has seen only someone's poverty or illness has learned nothing yet about guilt.",
+            "bn": "এমন পাঠের পথ কুরআন নিজেই বন্ধ করে দেয়, আর তা ঠিক এই শব্দ দুটি দিয়েই। ২:২১৪ আয়াতে আল-বা'সা আর আদ-দাররা স্পর্শ করে আগে গত হয়ে যাওয়া মানুষদের। তারা এমনভাবে কেঁপে ওঠে যে রাসূল আর তাঁর সঙ্গের মুমিনরা বলে ওঠেন, আল্লাহর সাহায্য কখন আসবে? আর ২:১৭৭ আয়াতে যাদের সত্যবাদী ও মুত্তাকী বলা হয়েছে, তারা আল-বা'সা আর আদ-দাররায় সবর করা মানুষ। তার মানে এই জোড়া মুমিনের উপরও আসে, রাসূলের নিজের সঙ্গীদের উপরও আসে। যে শুধু কারও অভাব বা অসুখটুকু দেখেছে, দোষ-গুনাহের ব্যাপারে সে এখনো কিছুই জানে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Hard Week Is Mine",
+          "bn": "কঠিন সপ্তাহটা যখন আমার"
+        },
+        "p": [
+          {
+            "en": "What the verse does hand its reader is a way to meet his own hard season. Its last words set no puzzle to solve; they name a posture: come low, and ask. So when the money runs short, or the test results come back, begin there. Pray in plain words for what is needed, and turn back from whatever you already know to be wrong. Treatment and the search for work go on alongside. Nothing in al-Qurtubi's reading asks anyone to make a hardship last longer than it must.",
+            "bn": "এ আয়াত পাঠকের হাতে যা দেয়, তা নিজের কঠিন সময়টা পার করার একটা পথ। শেষ কথাটা কোনো ধাঁধা দেয় না, একটা ভঙ্গি শেখায়: নত হও, চাও। তাই মাসের টাকা ফুরিয়ে এলে, কিংবা পরীক্ষার রিপোর্ট হাতে এলে, শুরুটা হোক সেখান থেকে। যা দরকার, সহজ ভাষায় আল্লাহর কাছে চান। আর যেটাকে ভুল বলে আগে থেকেই জানেন, সেখান থেকে ফিরে আসুন। চিকিৎসা চলুক, কাজের খোঁজও চলুক। কষ্ট যতটুকু না হলেই নয়, তার চেয়ে লম্বা করতে কুরতুবীর কথা কাউকে বলে না।"
+          },
+          {
+            "en": "When the hard week belongs to someone else, the verse gives us no verdict to deliver. There is food to carry over, a bedside to sit at, a loan to give without a lecture. Then, alone, there is the question that 6:43 goes on to ask of those nations, turned on oneself: when it came, did I humble myself? The answer need not be impressive. A person who has only just begun to ask is already doing what the hardship in this verse was sent for.",
+            "bn": "আর কঠিন সপ্তাহটা যখন অন্য কারও, তখন শোনানোর মতো কোনো রায় এ আয়াত আমাদের হাতে দেয় না। তখন কাজ হলো খাবার পৌঁছে দেওয়া, রোগীর পাশে গিয়ে বসা, উপদেশ না শুনিয়ে ধার দেওয়া। তারপর একা হলে আছে সেই প্রশ্ন, ৬:৪৩ আয়াত যা ওই জাতিগুলোর ব্যাপারে তোলে। প্রশ্নটা এবার নিজের দিকে ঘুরিয়ে নিন: কষ্ট যখন এল, আমি কি নত হয়েছিলাম? জবাবটা চমকে দেওয়ার মতো হতে হবে না। যে সবে চাইতে শুরু করেছে, এ আয়াতের কষ্ট যে জন্য পাঠানো হয়েছিল, সে তা-ই করছে।"
+          }
+        ]
+      }
+    ]
+  },
   "6:43": {
     "sections": [
       {
