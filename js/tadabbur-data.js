@@ -66427,6 +66427,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "One deed draws the next: look at what you are piling up while you can still take it apart, and leave the sorting of people to Allah.",
     "lessonBn": "এক আমল আরেক আমলকে টেনে আনে। কী জমাচ্ছেন, সরানোর সময় থাকতেই দেখে নিন, আর মানুষ বাছাইয়ের ভার আল্লাহর উপর ছেড়ে দিন।"
+  },
+  "16:70": {
+    "reflectionEn": "Allah made you, and Allah will take you. Between those two points some of us will live so long that what we knew begins to leave: a street, a recipe, the name of a child. The verse says this without scorn. The weakest years are a part of a life, never a measure of the person living them. Then it turns at once to the One who is Knowing and Able. We forget; He does not. Nothing a mother has lost from her memory is lost to Him, and the power that first gave her a mind has not grown less. So how do I sit beside someone who asks me the same thing again? And what am I doing with what I still know today?",
+    "reflectionBn": "আল্লাহ আপনাকে সৃষ্টি করেছেন, আল্লাহই আপনাকে তুলে নেবেন। এই দুইয়ের মাঝখানে আমাদের কেউ কেউ এত লম্বা জীবন পাবেন যে জানা জিনিসগুলো একে একে হারিয়ে যেতে থাকবে: চেনা রাস্তা, রান্নার নিয়ম, নিজের সন্তানের নাম। আয়াতটি কথাটা বলে কোনো তাচ্ছিল্য ছাড়াই। সবচেয়ে দুর্বল বছরগুলো জীবনেরই একটা অংশ, মানুষটির দাম মাপার পাল্লা নয়। তারপর আয়াত ফিরে যায় তাঁর দিকে, যিনি সব জানেন, সব পারেন। আমরা ভুলে যাই, তিনি ভোলেন না। মায়ের স্মৃতি থেকে যা হারিয়ে গেছে, তাঁর কাছে তার কিছুই হারায়নি। যে ক্ষমতা একদিন তাঁকে বোধবুদ্ধি দিয়েছিল, তা একটুও কমেনি। তাহলে একই কথা যিনি বারবার জিজ্ঞেস করেন, তাঁর পাশে আমি কীভাবে বসি? আর আজও যা জানি, তা দিয়ে আমি কী করছি?",
+    "pointsEn": [
+      "When an older person asks me the same question again, what does my face say before my words do?",
+      "Who near me is caring for someone who forgets, and what could I take off their hands this week?",
+      "Do I ever talk about a forgetful elder in front of them, as though they were not in the room?",
+      "What do I already know to be right that I keep putting off, as if my strength and memory were promised to me?",
+      "Which good habit do I want to have built while I am still able to choose it?"
+    ],
+    "pointsBn": [
+      "বয়স্ক কেউ যখন একই প্রশ্ন আবার করেন, মুখ খোলার আগেই আমার চেহারা তাঁকে কী বলে দেয়?",
+      "আমার আশপাশে কে এমন একজন মানুষের দেখাশোনা করছেন, যাঁর কিছু মনে থাকে না? এ সপ্তাহে তাঁর কোন কাজটা আমি নিজের হাতে নিতে পারি?",
+      "ভুলে যাওয়া কোনো মুরুব্বির সামনেই কি আমি তাঁকে নিয়ে এমনভাবে কথা বলি, যেন তিনি ঘরে নেই?",
+      "কোন ভালো কাজটা ঠিক জেনেও আমি ফেলে রাখছি, যেন শক্তি আর স্মৃতি আমার কাছে চিরদিন থাকবে?",
+      "নিজের ইচ্ছায় বেছে নেওয়ার সামর্থ্য থাকতে থাকতে কোন ভালো অভ্যাসটা আমি গড়ে তুলতে চাই?"
+    ],
+    "lessonEn": "Treat those whose memory is fading with patience and honour, use what you know while you still know it, and lean on the One who never forgets.",
+    "lessonBn": "যাঁদের স্মৃতি ফিকে হয়ে আসছে, তাঁদের সঙ্গে ধৈর্য আর সম্মান নিয়ে চলুন। যা জানেন, জানা থাকতেই কাজে লাগান। আর ভরসা রাখুন তাঁর উপর, যিনি কখনো ভোলেন না।"
   }
 };
 

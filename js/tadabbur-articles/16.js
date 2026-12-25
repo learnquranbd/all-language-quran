@@ -6303,6 +6303,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:70": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Bee, You",
+          "bn": "মৌমাছির পর এবার আপনি"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu khalaqakum thumma yatawaffakum: and Allah created you, then He will take you. For five verses the surah has pointed outward: rain on dead ground, milk from the cattle, the fruit of palm and vine, the bee and her honey. Ma'arif al-Qur'an marks the turn. After water, vegetation, cattle and honey bees, it says, people are now invited to ponder the very state they are in. The sign is no longer out in a field or a hive. It is the reader's own life, from before it began to the way it may close.",
+            "bn": "ওয়াল্লাহু খালাকাকুম সুম্মা ইয়াতাওয়াফফাকুম: আল্লাহ তোমাদের সৃষ্টি করেছেন, তারপর তিনিই তোমাদের তুলে নেবেন। টানা পাঁচ আয়াত ধরে সূরাটি চোখ ফিরিয়েছে বাইরের দিকে: মরা মাটিতে বৃষ্টি, গবাদি পশুর দুধ, খেজুর আর আঙুরের ফল, মৌমাছি আর তার মধু। মাআরিফুল কুরআন মোড় ঘোরার জায়গাটা দেখিয়ে দেয়। পানি, গাছপালা, পশু আর মৌমাছির পর এবার মানুষকে ডাকা হচ্ছে নিজের অবস্থা নিয়ে ভাবতে। নিদর্শন এখন আর মাঠে বা মৌচাকে নয়। নিদর্শন পাঠকের নিজের জীবন, শুরুরও আগে থেকে শেষ বেলা পর্যন্ত।"
+          },
+          {
+            "en": "At-Tabari hears a claim upon our worship in the first words. Allah created you, O people, and brought you into being when you were nothing; it was not the gods you worship besides Him who did it, so worship Him who created you, and no other. Ibn Kathir says the verse tells of Allah's free disposal of His servants: He brought them out of non-existence, and afterwards He takes them. As-Sa'di fills in the space between. Allah moves people through stage after stage, and takes them once they have completed their terms.",
+            "bn": "প্রথম কথাগুলোতেই তাবারী শোনেন ইবাদতের দাবি। হে মানুষ, আল্লাহ তোমাদের সৃষ্টি করেছেন, তোমরা যখন কিছুই ছিলে না তখন অস্তিত্ব দিয়েছেন। তাঁকে ছেড়ে যেসব উপাস্যকে তোমরা ডাকো, এ কাজ তাদের নয়। তাই ইবাদত করো শুধু তাঁর, যিনি সৃষ্টি করেছেন। ইবন কাসীর বলেন, বান্দাদের ব্যাপারে আল্লাহর যে পূর্ণ কর্তৃত্ব, আয়াতটি তারই খবর দিচ্ছে: তিনি তাদের শূন্য থেকে এনেছেন, পরে আবার তুলে নেন। মাঝখানের জায়গাটা ভরে দেন সা'দী। আল্লাহ মানুষকে এক ধাপ থেকে আরেক ধাপে নিয়ে যান, আর মেয়াদ পূর্ণ হলে তাকে তুলে নেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Age Is Promised",
+          "bn": "কোন বয়সে, তা বলা নেই"
+        },
+        "p": [
+          {
+            "en": "Yatawaffakum: at-Tabari explains it as yaqbidukum, He takes you back. At what age? Al-Baghawi answers right beside the verb: as children, or as youths, or in middle age. Al-Muyassar says at the end of your lives, and for some that end comes early. So the verb covers everyone, while long life is mentioned only afterwards, as something that happens to some. Nobody is told which of these will be theirs. A person who reaches old age has been given years that many others were not.",
+            "bn": "ইয়াতাওয়াফফাকুম শব্দের অর্থ তাবারী করেন ইয়াকবিদুকুম, তিনি তোমাদের তুলে নেন। কোন বয়সে? বাগাভী ক্রিয়াটির ঠিক পাশেই জবাব দেন: শিশু অবস্থায়, অথবা যৌবনে, অথবা মাঝবয়সে। মুয়াসসার বলে, তোমাদের আয়ুর শেষে। কারও কারও বেলায় সেই শেষটা আসে তাড়াতাড়ি। তাই তুলে নেওয়ার কথাটা সবার জন্য। আর লম্বা জীবনের কথা আসে তার পরে, শুধু কারও কারও বেলায়। কার ভাগে কোনটা, তা কাউকে বলা হয়নি। যিনি বার্ধক্যে পৌঁছেছেন, তিনি এমন অনেকগুলো বছর পেয়েছেন, যা বহু মানুষ পাননি।"
+          },
+          {
+            "en": "Then the verse narrows: wa minkum man yuraddu, and among you is he who is returned. It says some, not all. Ibn Kathir words it gently: among them is he whom Allah leaves until old age reaches him, and old age, he adds, is weakness in the bodily frame. Ma'arif al-Qur'an notices the verb. Carried back hints that the person has known such weakness before, in early childhood, when he lacked understanding and strength and depended on others to eat, to drink, to get up and to sit down.",
+            "bn": "এরপর আয়াত পরিধিটা ছোট করে আনে: ওয়া মিনকুম মান ইউরাদ্দু, আর তোমাদের মধ্যে কাউকে ফিরিয়ে নেওয়া হয়। কারও কারও কথা, সবার নয়। ইবন কাসীর কথাটা বলেন কোমল করে: তাদের মধ্যে এমন মানুষ আছেন, যাঁকে আল্লাহ রেখে দেন, শেষে বার্ধক্য তাঁর নাগাল পায়। আর বার্ধক্য মানে, তিনি বলেন, শরীরের গড়নে দুর্বলতা। মাআরিফুল কুরআন খেয়াল করে ক্রিয়াটির দিকে। 'ফিরিয়ে নেওয়া' কথাটায় ইশারা আছে, এমন দুর্বলতা মানুষটি আগেও পার করে এসেছেন। সেটা ছিল একেবারে ছোটবেলা, যখন বোঝার ক্ষমতা ছিল না, গায়ে জোর ছিল না, আর খাওয়া, পান করা, ওঠা, বসা সবকিছুতে অন্যের হাত লাগত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Years, Not the Person",
+          "bn": "কথাটা বয়সের, মানুষটির নয়"
+        },
+        "p": [
+          {
+            "en": "Ardhal al-'umur is the phrase for these years. At-Tabari and al-Baghawi gloss ardhal as the poorest part of life, al-Qurtubi as the poorest and lowest, and al-Baghawi reports from Muqatil that it means advanced old age. In the verse the word is joined to al-'umur, the span of a life. It describes a stretch of years, the ones in which strength is least. It is not said of the man or woman living through them, and a reader should never move it from the years to the person.",
+            "bn": "এই বছরগুলোর জন্য আয়াতের শব্দ আরযালুল উমুর। তাবারী ও বাগাভীর ব্যাখ্যায় আরযাল মানে জীবনের সবচেয়ে মন্দ অংশ। কুরতুবীর ব্যাখ্যায় সবচেয়ে মন্দ ও সবচেয়ে নিচু অংশ। বাগাভী মুকাতিল থেকে বর্ণনা করেন, এর মানে গভীর বার্ধক্য। আয়াতে শব্দটি জুড়ে আছে আল-উমুর, অর্থাৎ আয়ুষ্কালের সঙ্গে। এতে বলা হচ্ছে কয়েকটা বছরের কথা, যখন শক্তি সবচেয়ে কম থাকে। যে মানুষটি সেই বছরগুলো পার করছেন, শব্দটি তাঁকে নিয়ে বলা হয়নি। বয়সের গা থেকে তুলে শব্দটা মানুষের গায়ে বসানোর অধিকার পাঠকের নেই।"
+          },
+          {
+            "en": "When does it begin? Seventy-five is reported from 'Ali (RA): at-Tabari gives it with a chain, while Ibn Kathir and al-Baghawi say only that it has been narrated from him. Al-Baghawi has ninety from Qatada, and eighty with the words it was said. Ma'arif al-Qur'an lists the same numbers and holds that the definition remains undetermined; weightier, in its view, is the sign the verse itself gives, that a person no longer knows what he knew. No figure is settled here. The verse says some among you, and puts no number beside it.",
+            "bn": "এ বয়স শুরু হয় কবে? আলী (রাঃ) থেকে পঁচাত্তর বছরের কথা বর্ণিত আছে। তাবারী তা এনেছেন সনদসহ, আর ইবন কাসীর ও বাগাভী শুধু বলেছেন, তাঁর থেকে এমন বর্ণনা আছে। বাগাভী কাতাদা থেকে এনেছেন নব্বই, আর 'বলা হয়েছে' বলে আশি। মাআরিফুল কুরআনও এই সংখ্যাগুলো উল্লেখ করে, তারপর বলে, সীমাটা অনির্ধারিতই থেকে যায়। তার মতে বেশি ওজনদার হলো আয়াতের নিজের দেওয়া চিহ্ন: মানুষটি যা জানতেন, তা আর জানেন না। এখানেও কোনো সংখ্যা চূড়ান্ত করা হচ্ছে না। আয়াত বলে তোমাদের মধ্যে কেউ কেউ, পাশে কোনো সংখ্যা রাখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Knowledge Slips Away",
+          "bn": "জানা জিনিস যখন হাতছাড়া"
+        },
+        "p": [
+          {
+            "en": "Li-kay la ya'lama ba'da 'ilmin shay'a: so that, after knowing, he knows nothing. At-Tabari explains that he goes back to not knowing, as he was in his infancy and boyhood; what he had learned in his youth has gone with age, and he has forgotten it. Al-Qurtubi quotes Ibn 'Abbas (RA) likening him to a small child, and al-Muyassar says the same. As-Sa'di describes the powers of body and mind weakening together, until a person forgets what he used to know. Al-Baghawi speaks of the reasoning a person first had, and then no longer has.",
+            "bn": "লিকাই লা ইয়ালামা বা'দা ইলমিন শাইআ: যাতে জানার পর সে আর কিছুই না জানে। তাবারী বুঝিয়ে বলেন, মানুষটি ফিরে যান না-জানার অবস্থায়, যেমন ছিলেন শিশুকালে, ছেলেবেলায়। যৌবনে যা শিখেছিলেন, বয়সের সঙ্গে তা চলে গেছে, তিনি ভুলে গেছেন। কুরতুবী ইবন আব্বাস (রাঃ)-এর কথা এনেছেন, যেখানে তাঁকে ছোট শিশুর সঙ্গে তুলনা করা হয়েছে। মুয়াসসারও তাই বলে। সা'দীর বর্ণনায় শরীর আর মনের শক্তি একসঙ্গে দুর্বল হতে থাকে, শেষে মানুষ জানা কথাও ভুলে যায়। বাগাভী বলেন সেই বোধের কথা, যা মানুষটির আগে ছিল, পরে আর থাকে না।"
+          },
+          {
+            "en": "Al-Qurtubi also records a second reading, with it was said and no name. Here knowing stands in for doing, because doing depends on knowing: so that, after knowing, he no longer does anything. The reason given is that age tells on a person's work more deeply than on his knowledge. On the first reading it is memory that goes. On the second it is the tasks, though much may still be understood. Families who have lived beside this may recognise both, sometimes in the same person and in the same week.",
+            "bn": "কুরতুবী আরেকটি ব্যাখ্যাও লিখে রেখেছেন, 'বলা হয়েছে' বলে, কারও নাম ছাড়া। এখানে 'জানা' শব্দটি দাঁড়িয়েছে 'করা'র জায়গায়, কারণ কাজ করতে গেলে জানা লাগে। অর্থ তখন দাঁড়ায়: যাতে জানার পর সে আর কিছুই না করে। কারণ হিসেবে বলা হয়েছে, বয়সের ছাপ মানুষের জ্ঞানের চেয়ে তার কাজে বেশি গভীর হয়ে পড়ে। প্রথম ব্যাখ্যায় হারায় স্মৃতি। দ্বিতীয়টিতে হারায় কাজের সামর্থ্য, যদিও অনেক কিছু তখনো হয়তো বোঝা যায়। যেসব পরিবার এমন মানুষের পাশে থেকেছে, তারা হয়তো দুটোই চিনবে। কখনো একই মানুষের মধ্যে, একই সপ্তাহে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "We Forget, He Does Not",
+          "bn": "আমরা ভুলি, তিনি ভোলেন না"
+        },
+        "p": [
+          {
+            "en": "Then the close: inna-llaha 'alimun qadir, Allah is Knowing, Able. At-Tabari ties it to what came just before. Allah does not forget, he writes, and His knowledge does not change; He knows all that has been and all that will be, and He is able to do what He wills. Nothing is unknown to Him, and nothing He wants is beyond Him. Set beside a person whose knowledge has left, the words draw a line between two kinds of knowing. Ours was given, and it can be taken back. His was never given to Him by anyone, and age does not touch it.",
+            "bn": "তারপর শেষ কথা: ইন্নাল্লাহা আলীমুন কাদীর, আল্লাহ সব জানেন, সব পারেন। তাবারী একে জুড়ে দেন ঠিক আগের কথার সঙ্গে। তিনি লেখেন, আল্লাহ ভোলেন না, তাঁর জ্ঞান বদলায় না। যা হয়েছে আর যা হবে, সবই তিনি জানেন, আর যা চান তা করতে পারেন। কিছুই তাঁর অজানা নয়, তাঁর চাওয়া কোনো কিছুই তাঁর সাধ্যের বাইরে নয়। যাঁর জানা সব হারিয়ে গেছে, তাঁর পাশে কথাগুলো রাখলে দুই রকম জানার তফাতটা ধরা পড়ে। আমাদের জ্ঞান কারও দেওয়া, তাই তা ফিরিয়েও নেওয়া যায়। তাঁর জ্ঞান কারও দেওয়া নয়, বয়স তাকে ছুঁতে পারে না।"
+          },
+          {
+            "en": "Look too at how the nearby verses end. The signs in 16:65, 16:67 and 16:69 are for people who listen, who reason, who give thought. This verse has just spoken of someone who may be able to do none of these, and it does not close by asking for them. It closes on what Allah knows. That is our own observation from the wording, not one found in the commentaries read here. A daughter whose father no longer says her name may hold on to it: every year he has lost is known, whole, to the One who made him.",
+            "bn": "আশপাশের আয়াতগুলো কীভাবে শেষ হয়, সেটাও দেখুন। ১৬:৬৫, ১৬:৬৭ আর ১৬:৬৯ আয়াতের নিদর্শন তাদের জন্য, যারা শোনে, যারা বোঝে, যারা চিন্তা করে। এ আয়াত এইমাত্র এমন একজনের কথা বলল, যিনি হয়তো এর কোনোটাই আর পারেন না। তাই শেষে এসবের দাবিও নেই। শেষটা দাঁড়ায় আল্লাহ যা জানেন, তার উপর। এটি আয়াতের শব্দ থেকে আমাদের নিজেদের দেখা, এখানে পড়া তাফসীরগুলোর কথা নয়। যে মেয়ের বাবা আর তার নাম ধরে ডাকেন না, সে এ কথাটা আঁকড়ে ধরতে পারে: বাবার হারিয়ে যাওয়া প্রতিটি বছর তাঁর স্রষ্টার কাছে পুরোপুরি জানা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Power That Can Restore",
+          "bn": "যে ক্ষমতা আবার জাগাবে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi says what the verse is meant to prove. It is an argument put to those who deny the raising of the dead: the One who returned a person to this state is able to make him die and then to give him life. Al-Muyassar ends on the same point, that He is able to make him die and then raise him. As-Sa'di says Allah's knowledge and power take in all things, among them the stages through which He moves a human being, one creation after another. A life that visibly turns, from weakness to strength and back, is in a Hand that can turn it again.",
+            "bn": "আয়াতটি কী প্রমাণ করতে চায়, কুরতুবী তা খুলে বলেন। যারা মৃতদের আবার ওঠানো মানে না, যুক্তিটা তাদের সামনে রাখা: যিনি মানুষকে এ অবস্থায় ফিরিয়ে এনেছেন, তিনি তাকে মৃত্যু দিতে পারেন, তারপর জীবনও দিতে পারেন। মুয়াসসারও থামে একই কথায়: তিনি তাকে মৃত্যু দিতে, তারপর আবার ওঠাতে সক্ষম। সা'দী বলেন, আল্লাহর জ্ঞান ও ক্ষমতা সবকিছু ঘিরে আছে। মানুষকে তিনি যে এক গড়ন থেকে আরেক গড়নে, ধাপে ধাপে নিয়ে যান, সেটাও এর মধ্যে। যে জীবন চোখের সামনে দুর্বলতা থেকে শক্তিতে যায়, আবার ফিরে আসে, তা যাঁর হাতে, তিনি তাকে আবারও ফেরাতে পারেন।"
+          },
+          {
+            "en": "Ibn Kathir and as-Sa'di both bring 30:54 here, weakness, then strength, then weakness and grey hair. The reflection on 30:54 follows those stages, and the one on 22:5 meets this same phrase inside a longer argument for the raising. Closer by, as the reflection on 16:76 also notes, 16:78 speaks of the other end of life, when we came from our mothers' wombs knowing nothing and were given hearing, sight and hearts. Whoever watches a mind they love grow dim can take comfort from the argument itself. The power that gave that mind the first time has not weakened.",
+            "bn": "ইবন কাসীর আর সা'দী দুজনেই এখানে ৩০:৫৪ আয়াত আনেন: প্রথমে দুর্বলতা, তারপর শক্তি, তারপর আবার দুর্বলতা আর পাকা চুল। ৩০:৫৪ আয়াতের আলোচনায় সেই ধাপগুলো আছে। ২২:৫ আয়াতের আলোচনায় একই কথা এসেছে মৃতদের ওঠানোর আরও লম্বা এক যুক্তির ভেতরে। আরও কাছে, ১৬:৭৮ বলে জীবনের অন্য প্রান্তের কথা, ১৬:৭৬ আয়াতের আলোচনাতেও যা এসেছে: মায়ের পেট থেকে আমরা এসেছিলাম কিছুই না জেনে, তারপর পেয়েছি শোনা, দেখা আর অন্তর। প্রিয় মানুষের বোধ যিনি চোখের সামনে নিভে আসতে দেখেন, তিনি এই যুক্তি থেকেই সান্ত্বনা নিতে পারেন। যে ক্ষমতা প্রথমবার সেই বোধ দিয়েছিল, তা দুর্বল হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Prayer Placed Beside It",
+          "bn": "আয়াতের পাশে রাখা এক দোয়া"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir notes that al-Bukhari relates a prayer when explaining this very verse, and al-Baghawi brings it here too. In Sahih al-Bukhari (4707), from Anas ibn Malik (RA), the Messenger of Allah ﷺ used to ask for refuge from miserliness and laziness, from the weakest years of life, from the punishment of the grave, from the trial of the Dajjal, and from the trials of life and death. This is the gist, not the exact wording. For the weakest years the Arabic has ardhal al-'umur, the phrase of this verse. Anyone who quietly hopes to be spared those years may ask for the same shelter.",
+            "bn": "ইবন কাসীর জানান, এই আয়াতের ব্যাখ্যাতেই বুখারী একটি দোয়া বর্ণনা করেছেন। বাগাভীও এখানে সেটি এনেছেন। সহীহ বুখারীতে (৪৭০৭) আনাস ইবন মালিক (রাঃ) থেকে বর্ণিত আছে, রাসূলুল্লাহ ﷺ আশ্রয় চাইতেন কৃপণতা ও অলসতা থেকে, জীবনের সবচেয়ে দুর্বল বছরগুলো থেকে, কবরের আযাব থেকে, দাজ্জালের ফিতনা থেকে, আর জীবন ও মৃত্যুর ফিতনা থেকে। এটি হাদীসের মর্ম, শব্দ ধরে অনুবাদ নয়। সবচেয়ে দুর্বল বছরগুলোর জায়গায় আরবিতে আছে আরযালুল উমুর, হুবহু এ আয়াতের শব্দ। ওই বছরগুলো থেকে রেহাই পাওয়ার আশা যিনি মনে মনে করেন, তিনিও একই আশ্রয় চাইতে পারেন।"
+          },
+          {
+            "en": "Al-Qurtubi points as well to the hadith of Sa'd ibn Abi Waqqas (RA), where refuge is sought from being returned to that age, the verse's own verb. In al-Bukhari's report (2822), Sa'd taught the words to his sons as a teacher teaches children to write, and said that the Prophet ﷺ used to seek refuge in these words at the end of every prayer. The reflection on 22:5 mentions it from an-Nasa'i. To ask Allah for shelter from a hardship is no slight to those who are living in it. We ask to be spared illness too, and we still honour the sick.",
+            "bn": "কুরতুবী সা'দ ইবন আবি ওয়াক্কাস (রাঃ)-এর হাদীসের দিকেও ইশারা করেন। সেখানে আশ্রয় চাওয়া হয়েছে ওই বয়সে ফিরিয়ে নেওয়া থেকে, আয়াতের সেই একই ক্রিয়া। বুখারীর বর্ণনায় (২৮২২) আছে, শিক্ষক যেমন ছোটদের লেখা শেখান, সা'দ (রাঃ) তেমন করে নিজের ছেলেদের কথাগুলো শেখাতেন। তিনি বলতেন, নবী ﷺ প্রতি নামাজের শেষে এই কথাগুলো দিয়ে আশ্রয় চাইতেন। ২২:৫ আয়াতের আলোচনায় এটি নাসাঈর সূত্রে এসেছে। কোনো কষ্ট থেকে আল্লাহর আশ্রয় চাওয়া মানে সেই কষ্টে থাকা মানুষকে ছোট করা নয়। অসুখ থেকেও আমরা বাঁচতে চাই, তবু অসুস্থ মানুষকে সম্মান করি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Stays Written for Them",
+          "bn": "তাঁদের জন্য যা লেখা থাকে"
+        },
+        "p": [
+          {
+            "en": "Something more can be said to those who fear for a believing parent. In the reports at-Tabari gathers for the old-age reading of 95:6, Ibn 'Abbas (RA) and others say that the good a believer did while young and strong goes on being written for him when he can no longer do it, and that he is not taken to task for what he does after his understanding has gone. On those reports, a grandmother who loses her place in the prayer has not dropped out of the record. The years she stood in it are still counted for her.",
+            "bn": "ঈমানদার মা-বাবাকে নিয়ে যাঁদের মনে ভয়, তাঁদের আরও একটা কথা বলা যায়। ৯৫:৬ আয়াতের যে ব্যাখ্যায় বার্ধক্যের কথা আছে, তাবারীর আনা তার বর্ণনাগুলোতে ইবন আব্বাস (রাঃ) ও অন্যরা বলেন, যৌবনে, শক্তি থাকতে মুমিন যে নেক আমল করত, সামর্থ্য চলে গেলেও তা তার জন্য লেখা হতে থাকে। আর বোধ চলে যাওয়ার পর সে যা করে, তার জন্য তাকে ধরা হয় না। সেই হিসেবে যে দাদি নামাজে দাঁড়িয়ে খেই হারিয়ে ফেলেন, তাঁর নাম আমলের খাতা থেকে কাটা যায়নি। যত বছর তিনি নামাজে দাঁড়িয়েছেন, তা আজও তাঁর জন্য গোনা হচ্ছে।"
+          },
+          {
+            "en": "Nor is such forgetting a person's own doing. The verse's verb is yuraddu, he is returned, and at-Tabari unfolds its meaning as We return him. Someone who forgets did not choose to, and has nothing in it to be ashamed of. It is a stage that some of us reach, and it rests with the same One who, in the verse's first words, creates and takes back. So this verse licenses nothing against any living person or community: no mockery, no neglect, no word that would make an old man or woman feel like a burden.",
+            "bn": "এই ভুলে যাওয়া মানুষটির নিজের হাতে করা কিছুও নয়। আয়াতের ক্রিয়াটি ইউরাদ্দু, তাকে ফিরিয়ে নেওয়া হয়। তাবারী অর্থটা খুলে বলেন এভাবে: আমি তাকে ফিরিয়ে নিই। যিনি ভুলে যান, তিনি তা বেছে নেননি, এতে তাঁর লজ্জারও কিছু নেই। এটি এমন এক ধাপ, যেখানে আমাদের কেউ কেউ পৌঁছান। আয়াতের প্রথম কথাগুলোতে যিনি সৃষ্টি করেন আর তুলে নেন, এই ধাপও তাঁরই হাতে। তাই কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। বিদ্রূপের নয়, অবহেলার নয়, এমন কোনো কথারও নয়, যা শুনে একজন বয়স্ক মানুষ নিজেকে বোঝা ভাবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked Again, Answered Again",
+          "bn": "আবার প্রশ্ন, আবার উত্তর"
+        },
+        "p": [
+          {
+            "en": "What follows comes from ordinary life, not from the commentaries. A person who has forgotten the answer asks again, and for them it is the first time. It can be answered as the first time. Say who you are before they have to guess. Speak to them, not about them over their head. Keep the old courtesies: the salam, the clean clothes, the seat in the middle of the family. Once, others fed us, lifted us and heard our same question all day long. What is owed to parents for that is in the reflection on 46:15.",
+            "bn": "এবারের কথাগুলো তাফসীরের নয়, রোজকার জীবনের। যিনি উত্তরটা ভুলে গেছেন, তিনি আবার জিজ্ঞেস করেন, আর তাঁর কাছে প্রশ্নটা প্রথমবারের। উত্তরও দেওয়া যায় প্রথমবারের মতো করেই। তাঁকে আন্দাজ করতে না দিয়ে আগেই নিজের নামটা বলুন। তাঁর সঙ্গে কথা বলুন, তাঁকে সামনে রেখে তাঁকে নিয়ে নয়। পুরোনো আদবগুলো ধরে রাখুন: সালাম, পরিষ্কার কাপড়, পরিবারের মাঝখানে বসার জায়গাটা। একদিন অন্যেরা আমাদের খাইয়েছেন, কোলে তুলেছেন, সারা দিন একই প্রশ্ন শুনেছেন। এর জন্য মা-বাবার কী পাওনা, তা আছে ৪৬:১৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "And a word for the one who does the caring. If you are worn out, you have not failed. Being tired is not a lack of love, and asking a brother, a sister or a neighbour to take a turn is not neglect. If such a house is near yours, go and sit there for an hour so that someone can sleep. As for ourselves, we still know what we know this morning. We can act on it, ask for the refuge the Prophet ﷺ asked for, and leave the years ahead with the One whose knowledge does not change.",
+            "bn": "আর যিনি দেখাশোনা করছেন, তাঁর জন্যও একটা কথা। আপনি যদি ক্লান্ত হয়ে পড়েন, তার মানে আপনি হেরে যাননি। ক্লান্তি মানে ভালোবাসার অভাব নয়। ভাই, বোন বা প্রতিবেশীকে কিছুটা সময় পাশে থাকতে বলা অবহেলাও নয়। আপনার বাড়ির কাছে এমন কোনো ঘর থাকলে গিয়ে এক ঘণ্টা বসুন, যাতে সেখানে কেউ একটু ঘুমাতে পারেন। আর আমরা নিজেরা আজ সকালেও যা জানার, তা জানি। সেটুকু কাজে লাগাই, নবী ﷺ যে আশ্রয় চাইতেন তা চাই, আর সামনের বছরগুলো ছেড়ে দিই তাঁর হাতে, যাঁর জ্ঞান বদলায় না।"
+          }
+        ]
+      }
+    ]
+  },
   "16:72": {
     "sections": [
       {
