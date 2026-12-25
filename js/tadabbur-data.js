@@ -67267,6 +67267,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Notice what you hurry toward. Let some of your haste each day be for Allah and His pleasure, and leave those who depend on you in good hands as you go.",
     "lessonBn": "কিসের দিকে ছুটছেন, খেয়াল করুন। প্রতিদিনের তাড়ার কিছুটা থাকুক আল্লাহর জন্য, তাঁর সন্তুষ্টির জন্য। আর যাঁরা আপনার উপর নির্ভর করেন, যাওয়ার আগে তাঁদের ভালো কারও হাতে রেখে যান।"
+  },
+  "21:20": {
+    "reflectionEn": "Take one breath and notice how little it asked of you. You were reading, and it came. You will get up and walk, and it will come again. The commentators use this picture for the angels: they glorify Allah night and day, and no errand pushes it aside, just as no task of yours stops your breathing. My own praise is not like that. It comes in patches, it is forgotten by noon, and I do tire. That is no crime; I was made to need sleep. But the day I call too full for Allah is dotted with small gaps: a red light, a queue, a lift door. What if a few words lived there, and when I forgot them, I simply began again?",
+    "reflectionBn": "একবার শ্বাস নিন, আর খেয়াল করুন এতে আপনাকে কত কম খাটতে হলো। আপনি পড়ছিলেন, শ্বাস এসে গেল। উঠে হাঁটবেন, আবার আসবে। ফেরেশতাদের নিয়ে বলতে গিয়ে তাফসীরকারেরা এ ছবিটাই আনেন: তারা রাত-দিন আল্লাহর তাসবীহ করে, কোনো কাজ এসে তা সরিয়ে দেয় না, যেমন আপনার কোনো কাজ আপনার শ্বাস থামায় না। আমার জিকির এমন নয়। তা আসে থেমে থেমে, দুপুর হতেই ভুলে যাই, আর আমি ক্লান্তও হই। এতে দোষ নেই, ঘুমের দরকার দিয়েই আমাকে বানানো হয়েছে। কিন্তু যে দিনটাকে আমি আল্লাহর জন্য বড্ড ব্যস্ত বলি, তার ভেতরেই ছড়িয়ে আছে ছোট ছোট ফাঁক: লাল বাতি, লম্বা লাইন, লিফটের দরজা। সেখানে যদি কয়েকটা শব্দের জায়গা হতো? আর ভুলে গেলে যদি শুধু আবার শুরু করতাম?",
+    "pointsEn": [
+      "Which part of my day do I call too busy for remembering Allah, and what gaps does it already have?",
+      "When I say subhan Allah, do I mean that He is far above every lack, or has it become only a sound?",
+      "Do I treat worship as one more task competing with the rest, or as what keeps the rest alive?",
+      "After a week of slackening, do I begin again at once, or wait until I can do it perfectly?",
+      "What short remembrance could I tie to something I already do every single day?"
+    ],
+    "pointsBn": [
+      "দিনের কোন অংশটাকে আমি আল্লাহর জিকিরের জন্য বেশি ব্যস্ত বলি, আর তার ভেতরে কোন ফাঁকগুলো আগে থেকেই আছে?",
+      "সুবহানাল্লাহ বলার সময় কি মনে থাকে যে তিনি সব অপূর্ণতার ঊর্ধ্বে, নাকি তা শুধু মুখের আওয়াজ হয়ে গেছে?",
+      "ইবাদতকে কি আমি আর দশটা কাজের পাশে আরেকটা কাজ ভাবি, নাকি এমন কিছু যা বাকি সব কাজে প্রাণ দেয়?",
+      "এক সপ্তাহ ঢিল দেওয়ার পর আমি কি তখনই আবার শুরু করি, নাকি নিখুঁতভাবে পারার দিনের অপেক্ষায় থাকি?",
+      "রোজ এমনিতেই যে কাজটা করি, তার সঙ্গে ছোট কোন জিকিরটা বেঁধে নিতে পারি?"
+    ],
+    "lessonEn": "The angels glorify Allah without a gap; you will tire and forget, so choose a remembrance small enough for an ordinary day, and begin it again each time it slips.",
+    "lessonBn": "ফেরেশতারা বিরামহীন আল্লাহর তাসবীহ করে; আপনি ক্লান্ত হবেন, ভুলেও যাবেন, তাই সাধারণ দিনে চালানোর মতো ছোট একটা জিকির বেছে নিন, আর ছুটে গেলেই আবার শুরু করুন।"
   }
 };
 

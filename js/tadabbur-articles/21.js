@@ -1471,6 +1471,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Denials, Then a Picture",
+          "bn": "দুটি না, তারপর এক ছবি"
+        },
+        "p": [
+          {
+            "en": "Verse 21:19 described the angels near Allah by two things they never do: they are not too proud to worship Him, and they do not tire. The reflection on 21:19 takes up who they are, that pride and that tiredness, and the love as-Sa'di finds behind their constancy, so none of it is repeated here. This verse adds what a denial cannot give. In five Arabic words it says what they are doing, for how long, and how steadily: yusabbihuna l-layla wa-n-nahara la yafturun.",
+            "bn": "২১:১৯ আয়াত আল্লাহর কাছের ফেরেশতাদের চিনিয়েছিল দুটি না দিয়ে: তারা অহংকারে তাঁর ইবাদত থেকে মুখ ফেরায় না, আর ক্লান্তও হয় না। তারা কারা, সেই অহংকার আর ক্লান্তির মানে কী, তাদের অবিচলতার পেছনে সাদী যে ভালোবাসা দেখেন, সবই ২১:১৯ আয়াতের আলোচনায় আছে। এখানে তা আর তোলা হলো না। না দিয়ে যা বলা যায় না, এ আয়াত সেটুকু বলে। মাত্র পাঁচটি আরবি শব্দে জানিয়ে দেয় তারা কী করে, কতক্ষণ করে, আর কতটা অবিচল থেকে করে: ইউসাব্বিহূনাল লাইলা ওয়ান নাহারা লা ইয়াফতুরূন।"
+          },
+          {
+            "en": "At-Tabari keeps the link tight. Those who are with Him, among the angels of their Lord, he writes, glorify Him night and day and do not slacken in that glorifying. The Muyassar is just as brief: they remember Allah and declare Him free of every lack, always; they do not weaken and they do not weary. A close parallel stands in 41:38, where those who are with your Lord glorify Him by night and by day and do not grow weary. Verse 7:206 speaks of them too, and sets prostration beside the tasbih.",
+            "bn": "তাবারী আগের আয়াতের সঙ্গে যোগটা শক্ত করে ধরেন। তিনি লেখেন, রবের ফেরেশতাদের মধ্যে যারা তাঁর কাছে আছে, তারা রাত-দিন তাঁর তাসবীহ করে, আর সেই তাসবীহে কোনো ঢিল দেয় না। মুয়াসসারের কথাও এমনই ছোট: তারা সব সময় আল্লাহকে স্মরণ করে ও তাঁর পবিত্রতা ঘোষণা করে, দুর্বল হয় না, বিরক্তও হয় না। এর খুব কাছাকাছি কথা আছে ৪১:৩৮ আয়াতে: যারা আপনার রবের কাছে আছে, তারা রাতে ও দিনে তাঁর তাসবীহ করে, আর ক্লান্তি বোধ করে না। ৭:২০৬ আয়াতেও তাদের কথা আসে, সেখানে তাসবীহের পাশে আছে সিজদা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Verbs Inside One",
+          "bn": "এক শব্দে তিন কাজ"
+        },
+        "p": [
+          {
+            "en": "What does yusabbihun hold? Al-Qurtubi opens it into three verbs: they pray, they remember Allah, and they declare Him free of every lack. Then he adds da'iman, always. He does not set the three against one another as rival readings; he lays them side by side. The Muyassar keeps the last two. In 37:166 the angels name themselves by a word of the same family, and the reflection there sets out how the commentators weigh prayer beside declaring Him free. Here the three stand together, as if the whole of worship were gathered under a single word.",
+            "bn": "ইউসাব্বিহূন শব্দের ভেতরে কী আছে? কুরতুবী একে খুলে তিনটি কাজ দেখান: তারা সালাত আদায় করে, আল্লাহকে স্মরণ করে, আর তাঁকে সব অপূর্ণতা থেকে পবিত্র ঘোষণা করে। সঙ্গে যোগ করেন দাইমান, অর্থাৎ সব সময়। তিনটিকে তিনি পরস্পরবিরোধী মত হিসেবে দাঁড় করান না, পাশাপাশি রাখেন। মুয়াসসার রাখে শেষের দুটি। ৩৭:১৬৬ আয়াতে ফেরেশতারা নিজেদের পরিচয় দেয় এ পরিবারেরই একটি শব্দে। সালাত আর পবিত্রতা ঘোষণা, এ দুই অর্থকে তাফসীরকারেরা কীভাবে পাশাপাশি রাখেন, তা সেখানকার আলোচনায় আছে। এখানে তিনটি কাজ একসঙ্গে দাঁড়ায়, যেন পুরো ইবাদতটাই এক শব্দে জমা হয়েছে।"
+          },
+          {
+            "en": "The third verb is what a person says in subhan Allah: He is far above any flaw and above anything unworthy of Him. The surah itself is about to say it. Two verses on, 21:22 closes with fa-subhana llah, exalted is Allah, Lord of the Throne, above what they describe. In 21:26, when a son is ascribed to Him, the answer begins subhanahu, exalted is He. A reader who says those words is joining, for a moment, what this verse says the angels never leave off.",
+            "bn": "তৃতীয় কাজটি আমরাও করি, যখন বলি সুবহানাল্লাহ: তিনি সব ত্রুটি থেকে পবিত্র, তাঁর শানের অযোগ্য সবকিছুর বহু ঊর্ধ্বে। সূরাটি নিজেই একটু পরে এ কথা বলবে। দুই আয়াত পরে, ২১:২২ আয়াতের শেষে আসে ফাসুবহানাল্লাহ: তারা যা বলে, আরশের রব আল্লাহ তা থেকে পবিত্র। আবার ২১:২৬ আয়াতে, তাঁর সন্তান আছে এমন কথার জবাব শুরু হয় সুবহানাহু দিয়ে, তিনি পবিত্র। পাঠক যখন শব্দগুলো মুখে আনেন, অল্পক্ষণের জন্য তিনি সেই তাসবীহেই শরিক হন, ফেরেশতারা যা কখনো ছাড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Weaker Nor Weary",
+          "bn": "দুর্বলতা নেই, বিরক্তিও নেই"
+        },
+        "p": [
+          {
+            "en": "Then the verse adds la yafturun, they do not slacken. Al-Qurtubi and al-Baghawi explain it with the same pair of words, la yad'ufun wa la yas'amun: they do not weaken and they do not grow weary. Qatada, in at-Tabari, says that the angels who are with the Most Merciful are not too proud to worship Him and do not weary in it. The pair is worth keeping as a pair. A good habit usually fails because the strength for it runs out, or because the interest does. Neither happens here.",
+            "bn": "এরপর আসে লা ইয়াফতুরূন: তারা ঢিল দেয় না। কুরতুবী ও বাগাভী একই জোড়া শব্দে এর মানে করেন, লা ইয়াদ'উফূন ওয়া লা ইয়াসআমূন: তারা দুর্বল হয় না, বিরক্তও হয় না। তাবারীতে কাতাদার কথা আছে: দয়াময়ের কাছের ফেরেশতারা অহংকারে তাঁর ইবাদত ছাড়ে না, তাতে বিরক্তও হয় না। জোড়াটাকে জোড়া হিসেবেই মনে রাখা ভালো। ভালো অভ্যাস সাধারণত ছুটে যায় হয় শক্তি ফুরিয়ে গেলে, নয়তো মন উঠে গেলে। এখানে কোনোটাই ঘটে না।"
+          },
+          {
+            "en": "As-Sa'di looks at their hours. They are immersed in worship and tasbih at all their times, he says, with no time that is idle and none that is empty of it. Ibn Kathir looks at the manner: they are constant in the work night and day, obedient in intention and in deed, and able to do it. He joins to this the words of 66:6, that they do not disobey Allah in what He commands them; that verse has its own reflection. Intention comes first in his phrase. Worship without a break, as he describes it, is not mere habit. It is still intended.",
+            "bn": "সাদী তাকান তাদের সময়ের দিকে। তিনি বলেন, তারা সব সময় ইবাদত ও তাসবীহে ডুবে থাকে; তাদের কোনো সময় অলস নয়, কোনো সময় তা থেকে খালিও নয়। ইবন কাসীর তাকান ধরনটার দিকে: তারা রাত-দিন আমলে লেগে থাকে, নিয়তে ও কাজে অনুগত, আর তা করার সামর্থ্যও তাদের আছে। এর সঙ্গে তিনি মেলান ৬৬:৬ আয়াতের কথা, আল্লাহ যা আদেশ করেন তাতে তারা নাফরমানি করে না। সে আয়াতের আলাদা আলোচনা আছে। তাঁর বাক্যে নিয়ত আসে আগে। তাই বিরামহীন এ ইবাদত নিছক অভ্যাসের টানে চলে না, এর পেছনে ইচ্ছা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Night and Day, Three Times",
+          "bn": "রাত-দিনের কথা তিনবার"
+        },
+        "p": [
+          {
+            "en": "Night and day come together three times in this surah. Here the pair measures the praise of the angels. In 21:33 the night and the day are among the things Allah created, so the hours the angels fill with tasbih are His as well. In 21:42 people are asked who can guard them by night and by day from the Most Merciful, and those spoken of there are turning away from the remembrance of their Lord. It is the same night and the same day. Some fill it with praise, and over others it passes while they forget Him.",
+            "bn": "রাত আর দিন এ সূরায় একসঙ্গে এসেছে তিনবার। এখানে জোড়াটি ফেরেশতাদের তাসবীহের মাপ। ২১:৩৩ আয়াতে রাত ও দিন আছে আল্লাহর সৃষ্টি করা জিনিসের মধ্যে; কাজেই যে সময় ফেরেশতারা তাসবীহে ভরে রাখে, সে সময়ও তাঁরই। ২১:৪২ আয়াতে মানুষকে জিজ্ঞেস করা হয়, রাতে ও দিনে দয়াময়ের হাত থেকে কে তোমাদের রক্ষা করবে? সেখানে যাদের কথা বলা হচ্ছে, তারা তাদের রবের স্মরণ থেকে মুখ ফিরিয়ে আছে। একই রাত, একই দিন। কেউ তা ভরে রাখে তাসবীহে, আর কারও উপর দিয়ে তা চলে যায় রবকে ভুলে থাকতে থাকতেই।"
+          },
+          {
+            "en": "From people the Qur'an does not ask for all of it. It names times. In 20:130 the Prophet ﷺ is told to glorify his Lord before the sun rises, before it sets and in hours of the night; the reflection there goes through them. Verse 30:17 speaks of the evening and the morning, and 33:42 tells the believers to glorify Him morning and afternoon. Between these come sleep, work and family. The angels' praise in our verse covers the whole stretch of night and day. We are given set times inside it, several each day.",
+            "bn": "মানুষের কাছে কুরআন এই পুরোটা চায় না। মানুষের জন্য সময় বলে দেয়। ২০:১৩০ আয়াতে নবী ﷺ-কে বলা হয় সূর্য ওঠার আগে, ডোবার আগে আর রাতের কিছু প্রহরে তাঁর রবের তাসবীহ করতে; সে সময়গুলোর আলোচনা সেখানেই আছে। ৩০:১৭ আয়াতে আছে সন্ধ্যা ও সকালের কথা, আর ৩৩:৪২ আয়াতে মুমিনদের বলা হয় সকাল-বিকাল তাঁর তাসবীহ করতে। এসবের মাঝখানে থাকে ঘুম, কাজ আর পরিবার। আমাদের আয়াতে ফেরেশতাদের তাসবীহ রাত-দিনের পুরোটা জুড়ে। আমাদের দেওয়া হয়েছে তার ভেতরে নির্দিষ্ট কিছু সময়, প্রতিদিন কয়েকবার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Given as Breath Is Given",
+          "bn": "শ্বাসের মতোই দেওয়া"
+        },
+        "p": [
+          {
+            "en": "How can praise go on without a gap? Al-Qurtubi answers with a comparison in his own comment on the verse: they are inspired with tasbih and with declaring Allah holy, as breath is inspired. His verb is yulhamun, they are inspired. It describes something put into them, not a skill practised until it became easy. Breath is like that for us. We did not learn it, and we do not decide on each one. So the ease of the angels' praise is itself a gift. They did not build it up; it was given to them by the One they glorify.",
+            "bn": "কোনো ফাঁক ছাড়া তাসবীহ চলে কীভাবে? কুরতুবী আয়াতের ব্যাখ্যায় নিজের কথায় একটি তুলনা দেন: শ্বাস যেমন ইলহাম করা হয়, তাদের তেমনি ইলহাম করা হয় তাসবীহ আর আল্লাহর পবিত্রতার বর্ণনা। তাঁর ক্রিয়াটি ইউলহামূন, তাদের ইলহাম করা হয়। শব্দটা এমন কিছু বোঝায় যা ভেতরে দিয়ে দেওয়া হয়েছে, অভ্যাস করে সহজ করে তোলা কোনো দক্ষতা নয়। আমাদের শ্বাসও এমন। আমরা তা শিখিনি, প্রতিবার ভেবেচিন্তে নিইও না। তাই ফেরেশতাদের তাসবীহের এই সহজতা নিজেই এক দান। তারা তা গড়ে তোলেনি; যাঁর তাসবীহ তারা করে, তিনিই তাদের তা দিয়েছেন।"
+          },
+          {
+            "en": "The same verb stands in a hadith about people. In Sahih Muslim (2835), from Jabir (RA), the people of the Garden are inspired with tasbih and with praise of Allah as breath is inspired; the reflection on 13:35 gives the published English wording. The hadith speaks of the Garden, and none of the commentaries read here attaches it to this verse. It also shows where the comparison stops for now. Nothing here promises that a person who tries hard enough in this life will one day remember Allah without effort. Here we praise Him by choosing to, and sometimes by starting again.",
+            "bn": "একই ক্রিয়া আছে মানুষের কথা বলা এক হাদিসেও। সহীহ মুসলিমে (২৮৩৫) জাবির (রাঃ) থেকে এসেছে, জান্নাতবাসীদের তাসবীহ ও আল্লাহর প্রশংসা ইলহাম করা হবে, যেমন শ্বাস ইলহাম করা হয়; পুরো কথাটি আছে ১৩:৩৫ আয়াতের আলোচনায়। হাদিসটি জান্নাতের কথা বলে, আর এখানে পড়া কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়ে না। তুলনাটা আপাতত কোথায় থামে, তাও এতে বোঝা যায়। এ জীবনে যথেষ্ট চেষ্টা করলে একদিন বিনা কষ্টে জিকির হবে, এমন আশ্বাস এখানে নেই। এখানে আমরা তাসবীহ করি বেছে নিয়ে, কখনো আবার নতুন করে শুরু করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Errand Crowds It Out",
+          "bn": "কাজ এসে তাকে সরায় না"
+        },
+        "p": [
+          {
+            "en": "The angels have other work as well. Allah made them messengers (35:1), and He chooses messengers from among them (22:75). Does the praise stop while the work is done? The verse says that they do not slacken, and as-Sa'di says that no time of theirs is empty of it. Ma'arif al-Qur'an explains how they go together. Tasbih comes to the angels just as breathing comes to human beings, it says, and a person's breathing goes on without stopping, whatever else he may be doing.",
+            "bn": "ফেরেশতাদের হাতে অন্য কাজও আছে। আল্লাহ তাদের বার্তাবাহক বানিয়েছেন (৩৫:১), তাদের মধ্য থেকে বার্তাবাহক বেছেও নেন (২২:৭৫)। কাজের সময় কি তাসবীহ থেমে যায়? আয়াত বলছে, তারা ঢিল দেয় না। সাদীর কথায়, তাদের কোনো সময় তা থেকে খালি নয়। কাজ আর তাসবীহ একসঙ্গে কীভাবে চলে, মাআরিফুল কুরআন তা বোঝায় এভাবে: মানুষের কাছে শ্বাস যেমন আসে, ফেরেশতাদের কাছে তাসবীহ তেমনি আসে। আর মানুষ যে কাজই করুক, তার শ্বাস না থেমে চলতে থাকে।"
+          },
+          {
+            "en": "So the work is no rival to the praise. Nobody stops breathing in order to deliver a letter, and nobody writes breathing on a list of tasks. It goes on beneath them all and keeps the worker alive. Many of us arrange remembrance the other way round: the work first, and then a little dhikr if any time is left. This verse does not give us the nature of angels, but it can change that order. Remembrance does not have to win a place on the list. In small pieces, it can go on beneath the rest.",
+            "bn": "তাই কাজ আর তাসবীহের মধ্যে কোনো রেষারেষি নেই। চিঠি পৌঁছে দিতে গিয়ে কেউ শ্বাস বন্ধ করে না, কাজের তালিকায় কেউ শ্বাস নেওয়ার কথা লিখেও রাখে না। সব কাজের নিচে তা চলতে থাকে, যে কাজ করে তাকে বাঁচিয়ে রাখে। জিকিরকে আমরা অনেকে সাজাই উল্টোভাবে: আগে কাজ, তারপর সময় বাঁচলে একটু জিকির। এ আয়াত আমাদের ফেরেশতার স্বভাব দেয় না, তবে এই সাজানোটা বদলে দিতে পারে। জিকিরকে তালিকায় জায়গা জিতে নিতে হয় না। ছোট ছোট টুকরোয় তা বাকি সব কাজের নিচে চলতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "So Many, and All Alike",
+          "bn": "এত জন, সবাই একরকম"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends on something easy to miss: numerous as they are, they are all like this. A single worshipper who never tired would be a wonder, and here it is the whole multitude. In this he sees a showing of Allah's greatness, of the majesty of His authority and the perfection of His knowledge and wisdom, which requires that none but He be worshipped and that no worship be turned to another. The worshippers, in all their number, are telling the reader about the One they worship.",
+            "bn": "সাদী শেষ করেন এমন এক কথায়, যা সহজে চোখ এড়িয়ে যায়: সংখ্যায় এত হয়েও তারা সবাই এমন। কখনো ক্লান্ত হয় না, এমন ইবাদতকারী একজন থাকলেও অবাক হওয়ার মতো হতো, আর এখানে গোটা দলটাই তাই। এতে তিনি দেখেন আল্লাহর মহত্ত্ব, তাঁর কর্তৃত্বের প্রতাপ আর তাঁর জ্ঞান ও হিকমতের পূর্ণতা। এর দাবি হলো, ইবাদত হবে শুধু তাঁরই, অন্য কারও দিকে তা ফেরানো চলবে না। ইবাদতকারীদের এই বিশাল সংখ্যা পাঠককে তাঁরই কথা বলে, যাঁর ইবাদত তারা করে।"
+          },
+          {
+            "en": "The verse gives no number. At-Tirmidhi (2312) has a narration from Abu Dharr (RA) about the angels in the heavens, and he grades it hasan gharib; it is only named here, as it is in the reflection on 37:164, and nothing in this article is built on it. As-Sa'di does not count them either. He says that they are many and that they are all like this, and he goes straight on to what that shows about Allah. His point needs no figure.",
+            "bn": "আয়াতে কোনো সংখ্যা নেই। আসমানের ফেরেশতাদের নিয়ে তিরমিযী (২৩১২) আবু যার (রাঃ) থেকে একটি বর্ণনা এনেছেন এবং তাকে হাসান গরীব বলেছেন। ৩৭:১৬৪ আয়াতের আলোচনার মতো এখানেও তার শুধু নাম নেওয়া হলো, এ লেখার কিছুই এর উপর দাঁড়িয়ে নেই। সাদীও তাদের গোনেন না। তিনি বলেন, তারা সংখ্যায় অনেক, আর তারা সবাই এমন; তারপর সোজা চলে যান সে কথায়, এতে আল্লাহ সম্পর্কে কী বোঝা যায়। তাঁর কথার জন্য কোনো অঙ্ক লাগে না।"
+          },
+          {
+            "en": "As-Sa'di's conclusion leads straight into what follows. Verse 21:21 asks whether they have taken gods from the earth who raise the dead, and 21:22, which has its own reflection, shows why there can be no second god. The question is put to a belief. It describes what the text describes and licenses nothing against any living person or community. Al-Qurtubi notes one further use of our verse, as evidence for those who say the angels are better than the children of Adam. The reflections on 4:172 and 17:70 set out that debate, and no verdict is given here.",
+            "bn": "সাদীর এ সিদ্ধান্ত সোজা নিয়ে যায় পরের কথায়। ২১:২১ আয়াত জিজ্ঞেস করে, তারা কি মাটি থেকে এমন ইলাহ বানিয়ে নিয়েছে যারা মৃতকে জীবিত করে? আর ২১:২২, যার আলাদা আলোচনা আছে, দেখায় কেন দ্বিতীয় কোনো ইলাহ হতে পারে না। প্রশ্নটা করা হয়েছে একটা বিশ্বাসকে। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে; জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুর অনুমতি দেয় না। কুরতুবী আমাদের আয়াতের আরেকটি ব্যবহারের কথা জানান: ফেরেশতারা আদমসন্তানের চেয়ে উত্তম, এ মতের লোকেরা একে দলিল ধরেছেন। সে বিতর্ক আছে ৪:১৭২ ও ১৭:৭০ আয়াতের আলোচনায়; এখানে কোনো রায় দেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Hour and an Hour",
+          "bn": "এক সময় এটা, আরেক সময় ওটা"
+        },
+        "p": [
+          {
+            "en": "Set beside such creatures, a believer may worry about the hours when the heart is elsewhere. Sahih Muslim (2750) keeps a kind answer the Prophet ﷺ gave to people who had noticed this in themselves: in his company they were wide awake, and at home, among family and work, much of it faded. If they always stayed as they were with him and in remembrance, he told them, the angels would shake hands with them in their beds and on their roads. But there is an hour and an hour, he said, and he said it three times.",
+            "bn": "এমন সৃষ্টির পাশে দাঁড়ালে মুমিনের চিন্তা হতে পারে, যে সময়টায় মন অন্যদিকে থাকে তার কী হবে। সহীহ মুসলিমে (২৭৫০) নবী ﷺ-এর এক স্নেহের জবাব আছে। কয়েকজন নিজেদের মধ্যে এটা খেয়াল করেছিলেন: তাঁর কাছে থাকলে মন জেগে থাকে, আর ঘরে পরিবার ও কাজের মধ্যে ফিরলে তার অনেকটাই সরে যায়। তিনি জানালেন, তাঁর কাছে আর জিকিরে তাঁরা যেমন থাকেন, সব সময় তেমন থাকলে ফেরেশতারা তাঁদের বিছানায় আর পথে তাঁদের সঙ্গে হাত মেলাত। তবে এক সময় এটা, আরেক সময় ওটা। কথাটি তিনি তিনবার বললেন।"
+          },
+          {
+            "en": "The Arabic is brief, sa'atan wa sa'ah, and it leaves both hours standing: one when the heart is awake, and one for home and work. This hadith is general, and none of the commentaries read here attaches it to our verse. The same is true of another, from 'A'isha (RA) in Sahih al-Bukhari (6465): the deeds Allah loves most are those kept up, even if they are few. The reflection on 70:22 and 70:23 gives its wording. The angels' praise has no gap in it. Ours can have a habit of return.",
+            "bn": "আরবি কথাটি ছোট, সাআতান ওয়া সাআহ। দুই সময়েরই জায়গা তাতে থাকে: একটায় মন জেগে থাকে, আরেকটা ঘর আর কাজের জন্য। হাদিসটি সাধারণ, এখানে পড়া কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়ে না। সহীহ বুখারীতে (৬৪৬৫) আয়েশা (রাঃ)-এর আরেকটি হাদিসও তেমনি সাধারণ: আল্লাহর কাছে সবচেয়ে প্রিয় আমল সেগুলোই যা নিয়মিত চলে, পরিমাণে অল্প হলেও। তার ভাষ্য আছে ৭০:২২ ও ৭০:২৩ আয়াতের আলোচনায়। ফেরেশতাদের তাসবীহে কোনো ফাঁক নেই। আমাদের তাসবীহে থাকতে পারে ফিরে আসার অভ্যাস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Small Enough to Go On With",
+          "bn": "চালিয়ে যাওয়ার মতো ছোট"
+        },
+        "p": [
+          {
+            "en": "So the verse is no complaint against people who sleep. Human beings tire and lose the thread, and being tired is not a sin. What the verse holds up is a praise that does not wait for the work to be over. People can do a little of that too. The Qur'an speaks of those who remember Allah standing, sitting and lying on their sides (3:191), and most of a day is spent in just these ways. Walking to the door, cooking, waiting for a bus: hardly any of it has to stop for a few words of tasbih.",
+            "bn": "কাজেই যারা ঘুমায়, তাদের বিরুদ্ধে এ আয়াতে কোনো অভিযোগ নেই। মানুষ ক্লান্ত হয়, খেই হারায়, আর ক্লান্ত হওয়া গুনাহ নয়। আয়াত সামনে আনে এমন এক তাসবীহ, যা কাজ শেষ হওয়ার অপেক্ষায় বসে থাকে না। তার একটুখানি মানুষও পারে। কুরআন সেই মানুষদের কথা বলে, যারা দাঁড়িয়ে, বসে ও পাশ ফিরে শুয়ে আল্লাহকে স্মরণ করে (৩:১৯১); দিনের বেশির ভাগ তো এভাবেই কেটে যায়। দরজা পর্যন্ত হেঁটে যাওয়া, রান্না, বাসের জন্য অপেক্ষা: কয়েক শব্দের তাসবীহের জন্য এর প্রায় কোনোটাই থামাতে হয় না।"
+          },
+          {
+            "en": "A beginning can be very small. Tie a short remembrance to something that already happens every day, the stairs, the kettle, the wait at a door, and say subhan Allah there with its meaning in mind: He is far above every lack. It takes about a breath. Some afternoons it will be forgotten. Then the next ordinary thing is a place to start again, without waiting for a better week. To the angels praise comes as breath comes to us. We have to choose it, and we can choose it again today.",
+            "bn": "শুরুটা খুব ছোট হতে পারে। রোজ যা এমনিতেই ঘটে, সিঁড়ি ভাঙা, চায়ের পানি ফোটা, দরজায় দাঁড়িয়ে অপেক্ষা, তার কোনো একটার সঙ্গে ছোট্ট একটা জিকির বেঁধে নিন। সেখানে সুবহানাল্লাহ বলুন অর্থটা মনে রেখে: তিনি সব অপূর্ণতার বহু ঊর্ধ্বে। এক নিঃশ্বাসের মতো সময় লাগে। কোনো কোনো বিকেলে ভুলে যাবেন। তখন সামনে যে সাধারণ কাজটা আসে, সেখান থেকেই আবার শুরু করুন, ভালো কোনো সপ্তাহের অপেক্ষা না করে। আমাদের কাছে শ্বাস যেমন আসে, ফেরেশতাদের কাছে তাসবীহ তেমনি আসে। আমাদের তা বেছে নিতে হয়, আর আজও আবার বেছে নেওয়া যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "21:22": {
     "sections": [
       {
