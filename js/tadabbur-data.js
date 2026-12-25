@@ -64933,6 +64933,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold what you love with a knot that can open: settle what you owe while you can, and never judge how it went with someone from the way they died.",
     "lessonBn": "যা ভালোবাসেন, এমন গেরোয় ধরুন যা সময় হলে খোলে। সাধ্য থাকতে দেনা মিটিয়ে দিন, আর কে কীভাবে মারা গেলেন তা দেখে কখনো তাঁর পরিণতি বিচার করবেন না।"
+  },
+  "75:35": {
+    "reflectionEn": "Until now the surah has spoken about him: he did not affirm, he did not pray, he denied, he turned away. Now it turns and speaks to him. Awla laka fa-awla: woe to you, and woe. Then the same words again, one short word falling four times. Among the meanings heard in it is nearness: what will ruin you has come close. I would rather hear that while it can still be answered. These words are not mine to say over anyone; they belong to a life already read out. But I can let them come near my own careless habits, and ask what has been moving closer to me all this time while I kept looking away.",
+    "reflectionBn": "এতক্ষণ সূরা কথা বলছিল তাকে নিয়ে: সে মানেনি, নামাজ পড়েনি, অস্বীকার করেছে, মুখ ফিরিয়েছে। এবার কথা ঘুরে গেল সোজা তার দিকে। আওলা লাকা ফাআওলা: দুর্ভোগ তোমার, দুর্ভোগ। তারপর আবার সেই একই কথা। ছোট্ট একটা শব্দ চারবার নেমে আসে। শব্দটির যেসব অর্থ করা হয়েছে, তার একটি হলো কাছে আসা: যা তোমাকে ধ্বংস করবে, তা কাছে চলে এসেছে। জবাব দেওয়ার সময় থাকতেই আমি কথাটা শুনতে চাই। কারও উদ্দেশে এ কথা বলার অধিকার আমার নেই, এ এমন এক জীবনের কথা যার হিসাব পড়া হয়ে গেছে। তবে নিজের গাফিল অভ্যাসগুলোর সামনে কথাটা রাখতে পারি। জিজ্ঞেস করতে পারি, আমি যখন চোখ ফিরিয়ে রেখেছি, তখন কোন জিনিসটা একটু একটু করে আমার কাছে চলে এসেছে?",
+    "pointsEn": [
+      "Which warning have I now heard more than once, and what did I do after the first time?",
+      "If the surah stopped describing people and turned to say 'you', which of my habits would I expect it to name?",
+      "What harm have I allowed to come close, a little at a time, because it had not reached me yet?",
+      "Do I hear verses of warning and think at once of someone else?",
+      "Of the things I keep putting off, which could I put right today, while I am alive to do it?"
+    ],
+    "pointsBn": [
+      "কোন সতর্কবাণী আমি একাধিকবার শুনে ফেলেছি? প্রথমবার শোনার পর কী করেছিলাম?",
+      "সূরা যদি অন্যদের বর্ণনা থামিয়ে হঠাৎ 'তুমি' বলে আমার দিকে ফেরে, আমার কোন অভ্যাসটার নাম শোনার আশঙ্কা করব?",
+      "এখনো গায়ে লাগেনি বলে কোন ক্ষতিকে আমি একটু একটু করে কাছে আসতে দিয়েছি?",
+      "সতর্কবাণীর আয়াত শুনলে কি সঙ্গে সঙ্গে আমার অন্য কারও কথা মনে পড়ে?",
+      "যে কাজগুলো বারবার পিছিয়ে দিচ্ছি, তার কোনটা আজই ঠিক করে নিতে পারি, বেঁচে থাকতে থাকতে?"
+    ],
+    "lessonEn": "Never aim these words at another person. Let a repeated warning reach you instead, and answer it now, while what threatens you is near but has not yet arrived.",
+    "lessonBn": "এ কথা কখনো অন্য কারও দিকে ছুড়ে দেবেন না। বারবার আসা সতর্কবাণী নিজের মনে পৌঁছাতে দিন, আর বিপদ কাছে এলেও এসে পড়ার আগেই তার জবাব দিন।"
   }
 };
 

@@ -2211,6 +2211,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "75:35": {
+    "sections": [
+      {
+        "h": {
+          "en": "When He Becomes You",
+          "bn": "'সে' যখন 'তুমি' হয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "Awla laka fa-awla, thumma awla laka fa-awla. Verses 75:34 and 75:35 are one utterance spoken twice: three Arabic words, then four, and the only addition is thumma, then. This reflection takes them together. The portrait before them was drawn from outside: he did not affirm, he denied, he went home (75:31 to 75:33). Here the pronoun changes. Laka means to you. The man who was being described is now being addressed, and the word aimed at him, awla, falls four times in the space of two short verses.",
+            "bn": "আওলা লাকা ফাআওলা, সুম্মা আওলা লাকা ফাআওলা। ৭৫:৩৪ ও ৭৫:৩৫ আসলে একটি কথাই, দুবার বলা। প্রথমবার আরবিতে তিনটি শব্দ, পরেরবার চারটি। বাড়তি শুধু সুম্মা, অর্থাৎ তারপর। এ লেখা তাই দুটি আয়াতকে একসঙ্গে ধরেছে। এর আগের ছবিটা আঁকা হয়েছিল বাইরে থেকে: সে মানেনি, সে অস্বীকার করেছে, সে ঘরে ফিরে গেছে (৭৫:৩১ থেকে ৭৫:৩৩)। এবার সর্বনাম বদলে যায়। লাকা মানে তোমার জন্য। এতক্ষণ যার বর্ণনা চলছিল, এখন কথা হচ্ছে সরাসরি তার সঙ্গে। আর তার দিকে ছোড়া শব্দটি, আওলা, ছোট্ট দুটি আয়াতের ভেতরে চারবার আসে।"
+          },
+          {
+            "en": "The Muyassar gives the plain sense: ruin for you, then ruin; then ruin for you, then ruin. As-Sa'di is as brief. These are words of threat, he says, and Allah repeated them to repeat His threat, before turning to mention man's first creation. The walk that came before is treated on 75:33, and the question that comes after on 75:36. What belongs to these two verses is a single word: what it meant to the Arabs who used it, and why it had to be said four times.",
+            "bn": "মুয়াসসার সোজা অর্থটা দেয়: ধ্বংস তোমার, তারপর ধ্বংস; তারপর আবার ধ্বংস তোমার, তারপর ধ্বংস। সা'দীও অল্প কথায় সারেন। তাঁর ভাষায় এগুলো হুমকির কথা, আল্লাহ তাঁর হুমকি বারবার শোনাতেই কথাটা বারবার বলেছেন। এরপর তিনি মানুষের প্রথম সৃষ্টির প্রসঙ্গে যান। আগের সেই হাঁটার কথা আছে ৭৫:৩৩ আয়াতের আলোচনায়, পরের প্রশ্নটির কথা ৭৫:৩৬ আয়াতের আলোচনায়। এ দুই আয়াতের নিজের সম্পদ একটি শব্দ। আরবরা যখন শব্দটি মুখে আনত, কী বোঝাত? আর দুই আয়াতের চারটি জায়গায় কেনই বা তাকে বসতে হলো?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words Kept for Warning",
+          "bn": "যে কথা হুমকির জন্যই তোলা"
+        },
+        "p": [
+          {
+            "en": "On the force of the phrase the commentaries read here agree. Al-Baghawi calls it an expression set down for threat and warning, and says of the second verse that it is a warning on top of a warning from Allah. At-Tabari uses nearly the same words, and carries them from Qatadah with a small addition: a warning upon a warning, as you hear. Al-Qurtubi opens with threat after threat and warning after warning. Ibn Kathir calls it an emphatic threat and warning from Allah to the one who disbelieved in Him and strutted as he walked.",
+            "bn": "কথাটা যে হুমকি, এ ব্যাপারে এখানে পড়া তাফসীরগুলো একমত। বাগাভী বলেন, এ এমন এক বাক্য যা হুমকি আর সতর্কবাণীর জন্যই ঠিক করা। দ্বিতীয় আয়াত সম্পর্কে তাঁর কথা, এ হলো আল্লাহর পক্ষ থেকে সতর্কবাণীর উপর সতর্কবাণী। তাবারীর কথাও প্রায় একই। কাতাদা থেকেও তিনি তা-ই আনেন, ছোট্ট একটু যোগসহ: সতর্কবাণীর উপর সতর্কবাণী, যেমনটা তোমরা শুনছ। কুরতুবী শুরু করেন হুমকির পর হুমকি, সতর্কবাণীর পর সতর্কবাণী বলে। ইবন কাসীরের ভাষায়, যে আল্লাহকে অস্বীকার করেছে আর দম্ভভরে হেঁটেছে, এ তার প্রতি আল্লাহর কঠিন হুমকি ও সতর্কবাণী।"
+          },
+          {
+            "en": "Qatadah's small addition sends the listener back to the sound of the verse, where the warning is heard before anyone explains it. The explaining does come, though, and here the commentators part. Asked what awla meant before it hardened into a formula, al-Qurtubi and al-Baghawi set several answers side by side. Neither closes the question with a ruling of his own, and this reflection leaves it open as well.",
+            "bn": "কাতাদার ছোট্ট যোগটুকু শ্রোতাকে ফিরিয়ে দেয় আয়াতের ধ্বনির কাছে, যেখানে কেউ ব্যাখ্যা করার আগেই হুমকিটা কানে বাজে। তবে ব্যাখ্যাও এসেছে, আর সেখানেই তাফসীরকারদের পথ আলাদা। বাঁধা বুলি হয়ে ওঠার আগে আওলা শব্দের মানে কী ছিল? কুরতুবী ও বাগাভী কয়েকটি উত্তর পাশাপাশি রাখেন। নিজের রায় দিয়ে কেউই প্রশ্নটা বন্ধ করেন না। এ লেখাও তা খোলাই রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Asma'i Hears Something Approaching",
+          "bn": "আসমাঈর কানে ধ্বংসের পায়ের শব্দ"
+        },
+        "p": [
+          {
+            "en": "The first answer is al-Asma'i's, which al-Qurtubi hands on through Abu al-'Abbas Tha'lab. In the speech of the Arabs, he says, awla means that ruin is close, as though the speaker were saying: you are now next to ruin, you have drawn near to ruin. He takes it back to waly, which is nearness, and 9:123 is cited there only for its verb, yalunakum, those who are close to you. Tha'lab admired this explanation and used to say that nobody explains the way al-Asma'i does.",
+            "bn": "প্রথম উত্তরটি আসমাঈর। কুরতুবী তা এনেছেন আবুল আব্বাস সা'লাবের সূত্রে। আসমাঈ বলেন, আরবদের কথায় আওলা মানে ধ্বংস কাছে এসে যাওয়া। বক্তা যেন বলছে: তুমি এখন ধ্বংসের গা ঘেঁষে, তুমি ধ্বংসের কাছে চলে এসেছ। শব্দটির মূল তিনি দেখান ওয়ালই, যার অর্থ নৈকট্য। সেখানে ৯:১২৩ আয়াত আনা হয়েছে শুধু তার ক্রিয়াটির জন্য, ইয়ালূনাকুম, যারা তোমাদের কাছাকাছি। সা'লাব এই ব্যাখ্যা খুব পছন্দ করতেন। বলতেন, আসমাঈর মতো করে কেউ ব্যাখ্যা করে না।"
+          },
+          {
+            "en": "Al-Baghawi records the same sense without a name: it is said that this is a phrase the Arabs use to someone whom harm has come close to, and that its origin is nearness. He cites the same verse. In al-Qurtubi, al-Asma'i also quotes poetry for it, including a line about a person on the brink of being overcome by grief. The reflection on 47:19 and 47:20 meets this meaning in passing. Heard so, the word reports a position. It says where ruin is standing, and that it is no longer far away.",
+            "bn": "বাগাভী একই অর্থ এনেছেন কারও নাম না করে: বলা হয়, যার কাছে বিপদ এসে গেছে, আরবরা তাকে এ কথা বলে, আর এর মূল হলো নৈকট্য। তিনিও একই আয়াত উদ্ধৃত করেন। কুরতুবীর বর্ণনায় আসমাঈ এর পক্ষে কবিতাও শুনিয়েছেন। তার একটি পঙ্‌ক্তি এমন একজনকে নিয়ে, যে শোকে ভেঙে পড়ার কিনারায় দাঁড়িয়ে। ৪৭:১৯ ও ৪৭:২০ আয়াতের আলোচনাতেও এ অর্থ অল্প কথায় এসেছে। এভাবে শুনলে শব্দটি একটা অবস্থানের খবর দেয়। ধ্বংস এখন কোথায় দাঁড়িয়ে, সেটাই বলে। জানিয়ে দেয়, তা আর দূরে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fitter, Blamed, or Barely Free",
+          "bn": "যোগ্য, নিন্দিত, নাকি অল্পের জন্য রক্ষা"
+        },
+        "p": [
+          {
+            "en": "Others hear a comparison in the word. Al-Baghawi reports from some scholars: you are more deserving of this torment and fitter for it, an expression used of a man struck by some harm that he has earned. Al-Qurtubi lists the same view under the words it is said, though al-Mahdawi, whom he quotes further on, denies that awla here is a comparative at all. A related view, also unnamed, supplies a missing noun: blame suits you better than being spared it. The rest fell away, on that account, because the phrase was so often on people's lips.",
+            "bn": "কেউ কেউ শব্দটিতে তুলনা শোনেন। বাগাভী কিছু আলেমের কথা আনেন: এই আযাবের তুমিই বেশি হকদার, তুমিই এর বেশি যোগ্য। কেউ নিজের দোষে বিপদে পড়লে তাকে এ কথা বলা হয়। কুরতুবীও 'বলা হয়' কথাটি দিয়ে মতটি উল্লেখ করেন। তবে একটু পরে তিনি যে মাহদাবীর কথা আনেন, তাঁর মতে আওলা এখানে তুলনার শব্দই নয়। কাছাকাছি আরেকটি মত আছে, সেটিও নামহীন। তাতে একটি শব্দ উহ্য ধরা হয়: নিন্দা থেকে রেহাই পাওয়ার চেয়ে নিন্দাই তোমাকে বেশি মানায়। কথাটা মানুষের মুখে মুখে এত ঘুরত যে বাকি অংশ ঝরে গেছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an takes awla as wayl, woe, with its letters turned round. Al-Qurtubi knows this view, explains how the weak letter would have moved to the end, and adds that it was judged weak. An-Nahhas hears something different again, a narrow escape: the Arabs say awla laka to mean you all but perished and then slipped free, as though the full phrase were that ruin was nearest to you and fittest for you. So the scholars differ on where the word came from and what it first pictured, and none of these views is chosen here.",
+            "bn": "মাআরিফুল কুরআনের মতে আওলা আসলে ওয়াইল, অর্থাৎ দুর্ভোগ, শুধু হরফগুলো উল্টে গেছে। কুরতুবীও মতটি জানেন। দুর্বল হরফটি কীভাবে শেষে সরে যেতে পারে, তা বুঝিয়ে তিনি যোগ করেন, এ মতকে দুর্বল বলা হয়েছে। নাহহাস শোনেন একেবারে অন্য কিছু: অল্পের জন্য বেঁচে যাওয়া। আরবরা আওলা লাকা বলে বোঝায়, তুমি প্রায় শেষ হয়ে গিয়েছিলে, তারপর ফসকে বেরিয়ে এসেছ। যেন পুরো কথাটা এই: ধ্বংসই ছিল তোমার সবচেয়ে কাছে, তোমার জন্য সবচেয়ে মানানসই। শব্দটি কোথা থেকে এল আর গোড়ায় কোন ছবি বহন করত, তা নিয়ে আলেমরা একমত নন। এ লেখা কোনো মতকে বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Blow for Each Fault",
+          "bn": "প্রতিটি দোষের জন্য একটি করে আঘাত"
+        },
+        "p": [
+          {
+            "en": "Why four times? Al-Qurtubi's first answer is a sum: four warnings for four things. He finds the four in 75:31 and 75:32. Failing to affirm is one trait, denying is another, leaving the prayer is another, and turning away from Allah is another, so the warning came four times to face the four. He closes with the words Allah knows best. On this reading nothing in the record has been bundled together. Every failure that the earlier verses named receives an answer of its own.",
+            "bn": "চারবার কেন? কুরতুবীর প্রথম উত্তরটা একটা হিসাব: চারটি বিষয়ের জবাবে চারটি সতর্কবাণী। বিষয়গুলো তিনি পান ৭৫:৩১ ও ৭৫:৩২ আয়াতে। সত্য বলে না মানা এক দোষ, অস্বীকার করা আরেক দোষ, নামাজ ছেড়ে দেওয়া আরেক দোষ, আল্লাহর দিক থেকে মুখ ফেরানো আরেক দোষ। তাই চার দোষের মুখোমুখি সতর্কবাণীও এসেছে চারবার। শেষে তিনি বলেন, আল্লাহই ভালো জানেন। এভাবে পড়লে হিসাবের খাতায় কিছুই একসঙ্গে গুলিয়ে ফেলা হয়নি। আগের আয়াতগুলো যে কটি ব্যর্থতার নাম নিয়েছে, প্রতিটি তার নিজের জবাব পেয়েছে।"
+          },
+          {
+            "en": "He then meets an objection. Should the swagger of 75:33 not be counted as a fifth? No, he answers: that was the man's habit before he denied and turned away, and the verse is only reporting it. At the close of the passage he returns to the idea with the words it is said: the repetition fastens the threat to you for your first evil deed, then for the second, the third and the fourth. The gait was a sign of the man. The four refusals are what he is made to answer for.",
+            "bn": "এরপর তিনি একটা আপত্তির জবাব দেন। ৭৫:৩৩ আয়াতের দম্ভভরা হাঁটা কি তাহলে পঞ্চম দোষ নয়? তাঁর উত্তর, না। অস্বীকার করা আর মুখ ফেরানোর আগে থেকেই ওটা ছিল লোকটির অভ্যাস, আয়াত শুধু তার খবর দিয়েছে। আলোচনার শেষে তিনি 'বলা হয়' কথাটি দিয়ে একই ভাবনায় ফেরেন: বারবার বলার অর্থ, হুমকিটা তোমার উপর চেপে বসছে তোমার প্রথম মন্দ কাজের জন্য, তারপর দ্বিতীয়, তৃতীয় আর চতুর্থটির জন্য। হাঁটার ভঙ্গি ছিল তার পরিচয়। জবাব তাকে দিতে হচ্ছে ওই চারটি প্রত্যাখ্যানের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Alive, Dead, Raised, Entering",
+          "bn": "জীবনে, মরণে, পুনরুত্থানে, প্রবেশে"
+        },
+        "p": [
+          {
+            "en": "A second answer counts moments instead of faults. Al-Qurtubi words it so: woe to you alive, woe to you dead, woe to you on the Day of raising, and woe to you on the day you enter the Fire. He attaches it to the reading of awla as woe, the one he says was judged weak. Ma'arif al-Qur'an, which holds that reading, also counts four: at the time of death, in the grave, at the Resurrection, and at the entry into Hell. The lists part at their first step. One begins while the man still lives, the other when he dies.",
+            "bn": "দ্বিতীয় উত্তরে গোনা হয় দোষ নয়, সময়। কুরতুবীর ভাষায়: জীবিত অবস্থায় তোমার দুর্ভোগ, মৃত অবস্থায় তোমার দুর্ভোগ, পুনরুত্থানের দিন তোমার দুর্ভোগ, আর যেদিন আগুনে ঢুকবে সেদিনও তোমার দুর্ভোগ। কথাটা তিনি জুড়েছেন আওলাকে দুর্ভোগ অর্থে পড়ার সঙ্গে, যে মতকে দুর্বল বলা হয়েছে বলে তিনি জানান। মাআরিফুল কুরআন ওই অর্থই নেয়, আর সেখানেও সময় চারটি: মৃত্যুর সময়, কবরে, পুনরুত্থানে, আর জাহান্নামে ঢোকার সময়। দুই তালিকা আলাদা হয়ে যায় প্রথম ধাপেই। একটি শুরু হয় মানুষটা বেঁচে থাকতে, অন্যটি তার মৃত্যু থেকে।"
+          },
+          {
+            "en": "The third answer does not count at all. For Qatadah it is warning upon warning, and for as-Sa'di the words are repeated because the warning is. Neither ties each repetition to a deed or an hour. So the commentaries leave a reader with three ways to hear the same four beats: a reply to each refusal, a woe waiting at each stage of the road, or a single threat pressed home until it cannot be missed. Al-Qurtubi carries the first two, noting only that the derivation behind the second was judged weak.",
+            "bn": "তৃতীয় উত্তরে কোনো গোনাগুনতিই নেই। কাতাদার কাছে এ সতর্কবাণীর উপর সতর্কবাণী। সা'দীর কাছে সতর্কবাণী বারবার আসছে বলেই কথাটা বারবার বলা। প্রতিটি পুনরাবৃত্তিকে তাঁরা আলাদা কোনো কাজ বা সময়ের সঙ্গে বাঁধেন না। তাহলে একই চারটি আঘাত শোনার তিনটি পথ পাওয়া গেল। প্রতিটি প্রত্যাখ্যানের একটি করে জবাব। পথের প্রতিটি ধাপে অপেক্ষায় থাকা দুর্ভোগ। কিংবা একটাই হুমকি, যা কান এড়িয়ে যাওয়ার উপায় না থাকা পর্যন্ত বলা হচ্ছে। কুরতুবী প্রথম দুটিই এনেছেন। শুধু জানিয়ে দিয়েছেন, দ্বিতীয়টির পেছনে শব্দমূলের যে যুক্তি, তাকে দুর্বল বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Permission That Is No Permission",
+          "bn": "যে অনুমতি আসলে অনুমতি নয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir hears a tone that no other commentary read here mentions. He takes the words as spoken to the disbeliever who struts, and unfolds them like this: you have every right to walk this way, now that you have disbelieved in your Creator and Maker. Such things are said, he explains, by way of mockery and threat. The right that seems to be granted is no right. The man of 75:33 was pleased with his walk, and on this reading the verse hands the walk back to him as the evidence.",
+            "bn": "ইবন কাসীর এমন একটা সুর শোনেন, যার কথা এখানে পড়া অন্য কোনো তাফসীরে নেই। তাঁর মতে কথাটা বলা হচ্ছে দম্ভভরে হাঁটা সেই কাফিরকে। তিনি তা খুলে বলেন এভাবে: নিজের সৃষ্টিকর্তা আর নির্মাতাকেই যখন অস্বীকার করেছ, তখন এভাবে হাঁটা তো তোমাকেই সাজে। তিনি বুঝিয়ে দেন, এমন কথা বলা হয় বিদ্রূপ আর হুমকির ছলে। যে অধিকার দেওয়া হচ্ছে বলে মনে হয়, তা আদৌ কোনো অধিকার নয়। ৭৫:৩৩ আয়াতের লোকটি নিজের চলনে খুশি ছিল। এভাবে পড়লে আয়াত সেই চলনটাই প্রমাণ হিসেবে তার হাতে ফিরিয়ে দেয়।"
+          },
+          {
+            "en": "He sets beside it 44:49, 77:46, 39:15 and 41:40, and says there are others. In each of them the wording gives something, a title, a meal, a free choice, and the sense takes it away. The reflections on 77:46 and 39:15 work out how a command can carry a warning, so that is not repeated here. What is particular to these two verses is the thing the irony lands on: not food, nor worship, but a way of walking.",
+            "bn": "এর পাশে তিনি রাখেন ৪৪:৪৯, ৭৭:৪৬, ৩৯:১৫ ও ৪১:৪০ আয়াত, আর বলেন, এমন আরও আছে। প্রতিটিতে শব্দ কিছু একটা দেয়: কোথাও উপাধি, কোথাও খাবার, কোথাও ইচ্ছেমতো চলার ছাড়। আর অর্থ তা কেড়ে নেয়। আদেশের ভেতরে হুমকি কীভাবে থাকে, তা ৭৭:৪৬ ও ৩৯:১৫ আয়াতের আলোচনায় আছে, এখানে আর বলা হলো না। এ দুই আয়াতের নিজস্ব দিকটা হলো, বিদ্রূপটা এখানে গিয়ে পড়ে খাওয়া বা ইবাদতের উপর নয়, একজনের হাঁটার ধরনের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said First, or Sent First",
+          "bn": "আগে বলা, নাকি আগে নাজিল"
+        },
+        "p": [
+          {
+            "en": "Reports tie these words to the Prophet ﷺ and Abu Jahl, and they differ on the order of events. In at-Tabari, Sa'id ibn Jubayr is asked whether the Messenger ﷺ said this of his own accord or by Allah's command. He answers that he said it of his own accord, and then Allah sent it down. Ibn Kathir relays the same order from Ibn 'Abbas through an-Nasa'i. In al-Baghawi, Qatadah has it the other way round: the verse came down first, and the meeting with Abu Jahl followed. None of these commentators grades the reports, so only their topic is given here.",
+            "bn": "কিছু বর্ণনায় কথাগুলো নবী ﷺ আর আবু জাহলের সঙ্গে যুক্ত, তবে ঘটনার ক্রম নিয়ে তাতে মিল নেই। তাবারীর বর্ণনায় সাঈদ ইবন জুবাইরকে জিজ্ঞেস করা হয়, রাসূল ﷺ কি কথাটা নিজে থেকে বলেছিলেন, নাকি আল্লাহর হুকুমে? তিনি বলেন, নিজে থেকেই বলেছিলেন, তারপর আল্লাহ তা নাজিল করেন। ইবন কাসীর নাসাঈর সূত্রে ইবন আব্বাস (রাঃ) থেকে একই ক্রম আনেন। বাগাভীর কিতাবে কাতাদার বর্ণনা উল্টো: আগে আয়াত নাজিল হয়, আবু জাহলের সঙ্গে সাক্ষাৎ তার পরে। এই তাফসীরকারদের কেউই বর্ণনাগুলোর মান উল্লেখ করেননি, তাই এখানে শুধু বিষয়টুকুই বলা হলো।"
+          },
+          {
+            "en": "Qatadah's account goes on to Abu Jahl's reply and to his death at Badr, and its details are not repeated here. At-Tabari has Ibn Zayd recite 96:17 to 96:19 in connection with that reply. At-Tabari and al-Baghawi also give the name in their own glosses. Others leave the man unnamed. The Muyassar speaks only of the disbeliever, and so does Ibn Kathir when he explains the words himself. The name comes from the reports, and the reflection on 75:31 weighs it against the reading that takes in every human being.",
+            "bn": "কাতাদার বর্ণনা এরপর যায় আবু জাহলের জবাব আর বদরে তার মৃত্যুর প্রসঙ্গে। সেসবের খুঁটিনাটি এখানে আনা হলো না। তাবারীর কিতাবে ইবন যায়দ সেই জবাবের প্রসঙ্গে ৯৬:১৭ থেকে ৯৬:১৯ তিলাওয়াত করেন। তাবারী আর বাগাভী নিজেদের ব্যাখ্যাতেও নামটি নিয়েছেন। অন্যরা লোকটির নাম নেন না। মুয়াসসার শুধু বলে কাফির, ইবন কাসীরও নিজের ব্যাখ্যায় তা-ই বলেন। নামটা এসেছে বর্ণনা থেকে। কথাটা একজন লোককে নিয়ে, নাকি সব মানুষকে নিয়ে, সে আলোচনা আছে ৭৫:৩১ আয়াতের লেখায়।"
+          },
+          {
+            "en": "This needs saying plainly. The verses describe what the text describes, a man of the past who denied, turned away and was proud of it. They license nothing against any living person, family or community. Nobody today may say these words over someone who is alive, whatever that person believes or does, because the threat is Allah's and only He knows how a life will end. To borrow the phrase for an enemy or a rival is to take a seat that belongs to Him.",
+            "bn": "কথাটা স্পষ্ট করে বলা দরকার। আয়াত দুটি সেটুকুই বলে যা সেখানে আছে: অতীতের এক মানুষ, যে অস্বীকার করেছে, মুখ ফিরিয়েছে আর তা নিয়ে গর্ব করেছে। জীবিত কোনো মানুষ, পরিবার বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজ কেউ কোনো জীবিত মানুষকে এ কথা বলতে পারে না, সে যা-ই বিশ্বাস করুক বা যা-ই করুক। কারণ হুমকিটা আল্লাহর, আর কার জীবন কীভাবে শেষ হবে তা শুধু তিনিই জানেন। শত্রু বা প্রতিপক্ষের জন্য কথাটা ধার করা মানে এমন আসনে বসা, যা একমাত্র তাঁর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turning the Phrase Inward",
+          "bn": "কথাটা নিজের দিকে ফেরানো"
+        },
+        "p": [
+          {
+            "en": "What can a reader do with a threat that is not theirs to aim? Al-Qurtubi, while discussing the sense of woe, quotes a line of al-Khansa' in which she says awla to her own soul, and then says it again. He cites it for the language, not as a model to follow. Still, it shows a direction in which the word was able to travel. The listener does not have to look around the room for the person it fits.",
+            "bn": "যে হুমকি ছোড়ার অধিকার পাঠকের নেই, তা নিয়ে পাঠক কী করবেন? দুর্ভোগ অর্থটি আলোচনা করতে গিয়ে কুরতুবী খানসার একটি পঙ্‌ক্তি আনেন। সেখানে তিনি আওলা শব্দটি বলেন নিজেকেই, পরপর দুবার। কুরতুবী তা এনেছেন ভাষার প্রমাণ হিসেবে, অনুসরণের নমুনা হিসেবে নয়। তবু বোঝা যায়, শব্দটি কোন দিকেও যেতে পারত। কথাটা কার গায়ে লাগে, তা খুঁজতে ঘরভর্তি মানুষের দিকে তাকানোর দরকার পড়ে না।"
+          },
+          {
+            "en": "The commentators' answers then become questions. If the four blows meet four refusals, which truth have I heard and not affirmed, which prayer have I let go, what have I denied, and from what did I turn my face? If they mark four stages, al-Qurtubi's list begins with the living, and that is where I still am. If the word means that ruin has come close, then close is not yet arrived. Between the first warning and the second there is one small word, then. A person who is still breathing is standing inside it, with time to answer.",
+            "bn": "তাফসীরকারদের উত্তরগুলো তখন প্রশ্ন হয়ে ফিরে আসে। চারটি আঘাত যদি চারটি প্রত্যাখ্যানের জবাব হয়, তবে কোন সত্য শুনেও আমি মেনে নিইনি? কোন নামাজ ছেড়ে দিয়েছি? কী অস্বীকার করেছি, আর কিসের দিক থেকে মুখ ফিরিয়েছি? যদি তা চারটি ধাপের কথা হয়, কুরতুবীর তালিকা শুরু হয় জীবিত মানুষকে দিয়ে, আর আমি এখনো সেখানেই আছি। শব্দটির মানে যদি হয় ধ্বংস কাছে এসেছে, তবে কাছে আসা মানে এসে পড়া নয়। প্রথম সতর্কবাণী আর দ্বিতীয়টির মাঝখানে ছোট্ট একটা শব্দ আছে: তারপর। যার শ্বাস এখনো চলছে, সে দাঁড়িয়ে আছে ওই শব্দের ভেতরে। জবাব দেওয়ার সময় তার হাতে আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "75:36": {
     "sections": [
       {
