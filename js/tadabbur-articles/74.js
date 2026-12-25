@@ -1779,6 +1779,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "74:25": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nothing But, a Second Time",
+          "bn": "দ্বিতীয়বার 'ছাড়া কিছু নয়'"
+        },
+        "p": [
+          {
+            "en": "In hadha illa qawlu l-bashar: this is nothing but the word of a human being. The verse is five Arabic words long, and all five are a quotation. At-Tabari introduces them as Allah reporting what the lone man said about the Qur'an, using the word that first marked this man in 74:11, where the question of who he was is taken up. Nobody steps in here to correct him. The sentence is left to be heard as it was spoken, and Allah's answer waits for the next verse, 74:26.",
+            "bn": "'ইন হাযা ইল্লা কাওলুল বাশার': এ তো মানুষের কথা ছাড়া কিছু নয়। আরবিতে আয়াতটি পাঁচ শব্দের, আর পাঁচটিই অন্যের মুখের কথা। তাবারী বলেন, কুরআন সম্পর্কে সেই একাকী লোকটি কী বলেছিল, আল্লাহ এখানে তা জানাচ্ছেন। 'ওয়াহীদ' বা একাকী শব্দটি লোকটির পরিচয় হয়ে প্রথম এসেছে ৭৪:১১ আয়াতে, সে কে ছিল সে আলোচনাও সেখানেই। এখানে কেউ তাকে থামিয়ে শুধরে দেয় না। কথাটা যেমন বলা হয়েছিল তেমনই শোনানো হয়। আল্লাহর জবাব আসে ঠিক পরের আয়াতে, ৭৪:২৬-এ।"
+          },
+          {
+            "en": "It is also the second half of a pair. In 74:24 the man says in hadha illa sihrun yu'thar, this is nothing but magic handed down, and our verse opens with the same three words, in hadha illa. Each sentence shuts out every possibility except one. The first says what kind of thing the Qur'an is, the second whose speech it is, and no joining word stands between them. How he measured his verdict belongs to 74:19, and how he turned away to 74:23. What he finally said is the subject here.",
+            "bn": "আয়াতটি আবার এক জোড়ার দ্বিতীয় অংশ। ৭৪:২৪ আয়াতে লোকটি বলে, 'ইন হাযা ইল্লা সিহরুন ইউ'সার', এ তো চলে আসা জাদু ছাড়া কিছু নয়। আমাদের আয়াতও শুরু হয় ওই তিনটি শব্দেই: 'ইন হাযা ইল্লা'। দুটি বাক্যই একটি বাদে বাকি সব সম্ভাবনার দরজা বন্ধ করে দেয়। প্রথমটি বলে কুরআন কী জিনিস, দ্বিতীয়টি বলে এ কার কথা। মাঝে কোনো সংযোজক শব্দও নেই। সে কীভাবে রায় মেপেছিল তা ৭৪:১৯ আয়াতের বিষয়, কীভাবে মুখ ফিরিয়েছিল তা ৭৪:২৩ আয়াতের। শেষে সে কী বলল, এখানে কথা সেটুকু নিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Magic Passed Through Many Hands",
+          "bn": "হাতে হাতে চলে আসা জাদু"
+        },
+        "p": [
+          {
+            "en": "The first half needs its word explained, because the second leans on it. Al-Qurtubi, on 74:24, connects yu'thar with athartu al-hadith, said when you relate something from someone other than yourself, and with hadith ma'thur, a report that later people carry from earlier ones. At-Tabari glosses the word as he takes it over from another, and relays from Abu Razin, he takes it from someone else. The same word can serve for honest transmission. The insult lies in the noun beside it, magic.",
+            "bn": "প্রথম অংশের শব্দটা আগে বোঝা দরকার, কারণ দ্বিতীয় অংশ তারই উপর ভর করে আছে। ৭৪:২৪ আয়াতে কুরতুবী 'ইউ'সার'-কে মেলান 'আসারতুল হাদীস' কথাটির সঙ্গে। অন্যের কাছ থেকে পাওয়া কথা বর্ণনা করলে আরবরা এভাবে বলে। 'হাদীস মা'সূর'ও এখান থেকেই, মানে যে বর্ণনা পরের লোকেরা আগের লোকদের থেকে বয়ে আনে। তাবারী শব্দটির অর্থ করেন, সে অন্যের থেকে তা নিয়ে বলে। আবু রাযীন থেকেও তিনি আনেন, সে অন্য কারও কাছ থেকে তা নেয়। একই শব্দ সৎ বর্ণনার বেলাতেও চলে। অপমানটা আছে পাশের শব্দে: জাদু।"
+          },
+          {
+            "en": "Who stands at the other end of the handing down? The commentators fill the gap a little differently. Ibn Kathir explains the charge as magic that Muhammad ﷺ carries from others before him and retells from them. Al-Baghawi makes those others the sorcerers. Al-Muyassar says the ancients. Abu Sa'id ad-Darir, whom al-Qurtubi quotes under 74:25, takes yu'thar to mean inherited. As for magic itself, al-Qurtubi defines it as deception, and adds the wording of some: showing what is false in the form of what is true.",
+            "bn": "কার কাছ থেকে চলে আসা? এই ফাঁকটা তাফসীরকারেরা একটু ভিন্ন ভিন্নভাবে ভরেন। ইবন কাসীর অভিযোগটি বোঝান এভাবে: এ এমন জাদু, যা মুহাম্মাদ ﷺ তাঁর আগের লোকদের থেকে বয়ে এনে তাদের কথা হিসেবে শোনান। বাগাভীর মতে সেই লোকেরা জাদুকর। মুয়াসসার বলে, আগের যুগের মানুষ। কুরতুবী ৭৪:২৫ আয়াতের নিচে আবু সাঈদ দারীরের কথা আনেন, যিনি 'ইউ'সার'-এর অর্থ করেন উত্তরাধিকার সূত্রে পাওয়া। আর জাদুর সংজ্ঞায় কুরতুবী বলেন ধোঁকা। কারও কারও ভাষাও তিনি জুড়ে দেন: বাতিলকে হকের চেহারায় দেখানো।"
+          },
+          {
+            "en": "Ibn Kathir copies from at-Tabari a report whose chain ends at 'Ikrima. In it the man is pressed to say something against the Qur'an. He answers that none of them knows poetry better than he does, and that what the Prophet ﷺ says resembles none of it. He asks to be left to think, and when he has thought he says: this is magic that he takes over from another. No grading is given with the report.",
+            "bn": "ইবন কাসীর তাবারী থেকে একটি বর্ণনা নকল করেন, যার সনদ ইকরিমা পর্যন্ত গিয়ে থামে। সেখানে লোকটিকে চাপ দেওয়া হয়, কুরআনের বিরুদ্ধে কিছু একটা বলতেই হবে। সে জবাব দেয়, তোমাদের মধ্যে আমার চেয়ে কবিতা বেশি বোঝে এমন কেউ নেই, আর নবী ﷺ যা বলেন তার সঙ্গে কবিতার কোনো মিল নেই। এরপর সে ভাবার সময় চায়। ভাবা শেষ হলে বলে, এ হলো জাদু, যা সে অন্যের থেকে নিয়ে বলে। বর্ণনাটির মান সম্পর্কে কিছু বলা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Five Words Deny",
+          "bn": "পাঁচ শব্দ যা অস্বীকার করে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses the verse in two steps. What Muhammad ﷺ recites, the man claims, is nothing but the speech of a son of Adam; and then, it is not the speech of Allah. The second step is not in the wording of the verse. At-Tabari draws out what the wording is for: to say that only a human being said this is to say that Allah did not. In this sentence the man gives no opinion on whether the words are fine or poor. He speaks about where they come from.",
+            "bn": "তাবারী আয়াতটির অর্থ খোলেন দুই ধাপে। লোকটির দাবি, মুহাম্মাদ ﷺ যা তিলাওয়াত করেন তা আদম সন্তানের কথা ছাড়া কিছু নয়। এরপর দ্বিতীয় ধাপ: এ আল্লাহর কালাম নয়। দ্বিতীয় কথাটা আয়াতের শব্দে নেই। শব্দগুলো কী উদ্দেশ্যে বলা, তাবারী সেটাই বের করে দেখান। কেবল মানুষই এ কথা বলেছে, এমন দাবির মানেই হলো আল্লাহ এ কথা বলেননি। কথাগুলো সুন্দর না অসুন্দর, এ বাক্যে লোকটি সে নিয়ে কিছু বলে না। তার কথা উৎস নিয়ে, এ কালাম কোথা থেকে এল তা নিয়ে।"
+          },
+          {
+            "en": "Al-Muyassar spells out what this says about the Messenger ﷺ: it is the speech of created beings, which Muhammad ﷺ learned from them and then claimed to be from Allah. So the charge falls on the Book and on the Messenger ﷺ who brought it. Al-Qurtubi also reads created beings, and adds an effect: hearts are deceived by it as they are deceived by magic. If we set this beside his definition of magic as deception, a step he does not take himself, the two halves join. The words are human, the claim runs, and their hold on the heart is a trick.",
+            "bn": "এ কথায় রাসূল ﷺ সম্পর্কে কী বলা হলো, মুয়াসসার তা খুলে লেখে: এ সৃষ্টির কথা, মুহাম্মাদ ﷺ তাদের কাছে শিখেছেন, তারপর দাবি করেছেন এ আল্লাহর কাছ থেকে। অভিযোগটা তাই একসঙ্গে কিতাবের উপরও পড়ে, কিতাব যিনি এনেছেন তাঁর উপরও। কুরতুবীও বলেন সৃষ্টির কথা, সঙ্গে যোগ করেন এর প্রভাব: জাদুতে মন যেমন ধোঁকা খায়, এতেও তেমনি ধোঁকা খায়। তিনি জাদুর সংজ্ঞা দিয়েছিলেন ধোঁকা। দুটো কথা তিনি নিজে মেলান না, আমরা পাশাপাশি রাখছি। তাতে রায়ের দুই অংশ জুড়ে যায়। দাবিটা দাঁড়ায় এমন: কথাগুলো মানুষের, আর মনের উপর এর টান নিছক চাতুরি।"
+          },
+          {
+            "en": "As-Sa'di takes both sentences together and hears the claim sink lower: not the speech of Allah but of human beings, and not of good human beings either, but of the wicked among them, every lying sorcerer. The commentators are explaining the charge here, not sharing it. Their glosses differ in what they bring out. At-Tabari brings out a source denied, al-Muyassar a messenger accused, al-Qurtubi hearts supposedly deceived, and as-Sa'di an insult to whoever the source was meant to be. Setting them side by side is our doing, and the man's two sentences have room for all four.",
+            "bn": "সা'দী দুটি বাক্য একসঙ্গে নেন, আর দেখান দাবিটা আরও নিচে নামছে। এ আল্লাহর কালাম নয়, মানুষের কথা। তা-ও ভালো মানুষের নয়, বরং মন্দ লোকদের, প্রতিটি মিথ্যাবাদী জাদুকরের। তাফসীরকারেরা এখানে অভিযোগটা বুঝিয়ে দিচ্ছেন, তাতে সায় দিচ্ছেন না। একেকজনের ব্যাখ্যায় একেকটা দিক সামনে আসে। তাবারীর ব্যাখ্যায় উৎসের অস্বীকার, মুয়াসসারে রাসূল ﷺ-এর উপর অভিযোগ, কুরতুবীতে মন ধোঁকা খাওয়ার দাবি, আর সা'দীতে সেই কথিত উৎসের প্রতি অপমান। এভাবে পাশাপাশি সাজানোটা আমাদের। লোকটির দুই বাক্যে চারটিরই জায়গা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Names Do Not Agree",
+          "bn": "নামগুলো মেলে না"
+        },
+        "p": [
+          {
+            "en": "If a human being said it, then who? Some commentators hear the word as pointing at someone in particular. As-Suddi, in al-Qurtubi, says they meant Sayyar, a slave of Banu l-Hadrami who used to sit with the Prophet ﷺ, and so they claimed that he had learned it from him. Al-Baghawi hears two people, Yasar and Jabr, and says the charge is that it was taken over from them. His gloss brings back the verb of 74:24, as if the second sentence named the hands which the first had left unnamed.",
+            "bn": "মানুষই যদি বলে থাকে, তবে কোন মানুষ? কোনো কোনো তাফসীরকারের মতে শব্দটি নির্দিষ্ট কারও দিকে ইশারা করে। কুরতুবীর বর্ণনায় সুদ্দী বলেন, তারা বোঝাতে চেয়েছিল বনু হাদরামীর গোলাম সাইয়ারকে। সে নবী ﷺ-এর কাছে বসত, আর তাই তারা দাবি করল, তিনি তার কাছেই এ কথা শিখেছেন। বাগাভীর মতে ইশারাটা দুজনের দিকে, ইয়াসার ও জাবর। অভিযোগ হলো, এ কথা তাদের থেকেই নেওয়া। তাঁর ব্যাখ্যায় ৭৪:২৪ আয়াতের ক্রিয়াটিই ফিরে আসে। প্রথম বাক্য যাদের নাম বলেনি, দ্বিতীয় বাক্য যেন তাদের নাম বলে দেয়।"
+          },
+          {
+            "en": "The rest come under the formula qila, it has been said, with no speaker named. Al-Baghawi and al-Qurtubi both record Musaylima, whom al-Baghawi calls the man of al-Yamama. Al-Qurtubi's list also has the people of Babylon, from whom it was supposedly received; 'Adi al-Hadrami, the soothsayer; and those who had laid claim to prophethood earlier, so that the Prophet ﷺ was accused of weaving on their loom. Al-Qurtubi gives none of these a chain, and he does not choose among them.",
+            "bn": "বাকি নামগুলো আসে 'কীলা' অর্থাৎ 'বলা হয়েছে' কথাটির আড়ালে, কে বলেছেন তার উল্লেখ নেই। বাগাভী আর কুরতুবী দুজনেই মুসাইলিমার নাম লেখেন, বাগাভী তাকে বলেন ইয়ামামার লোক। কুরতুবীর তালিকায় আরও আছে বাবেলের অধিবাসীরা, যাদের কাছ থেকে নাকি এ কথা পাওয়া। আছে গণক আদী হাদরামী। আর আছে তারা, যারা আগে নবুওয়াতের দাবি করেছিল। অভিযোগটা তখন দাঁড়ায়, নবী ﷺ তাদেরই তাঁতে বুনেছেন। কুরতুবী এগুলোর কোনোটির সনদ দেন না, কোনোটিকে বেছেও নেন না।"
+          },
+          {
+            "en": "These answers do not meet. They are reports about what an accusation meant, and none is offered as the place the Qur'an came from. Their disagreement is worth noticing, though the observation is ours and not theirs. The charge says a human being, and those who explain it do not settle on any single name. The same accusation is met at 16:103, where the Qur'an answers from the tongue of the man they pointed to, and at 25:4, where helpers are alleged.",
+            "bn": "এই উত্তরগুলো একটার সঙ্গে আরেকটা মেলে না। এগুলো একটা অভিযোগের অর্থ নিয়ে বর্ণনা। কুরআন সত্যিই এখান থেকে এসেছে, এমন কথা কেউ বলছেন না। তবু এই অমিলটা খেয়াল করার মতো, যদিও কথাটা আমাদের, তাঁদের নয়। অভিযোগ বলে একজন মানুষের কথা, অথচ যাঁরা এর ব্যাখ্যা দেন তাঁরা কোনো একটি নামে এসে থামেন না। একই অভিযোগ আছে ১৬:১০৩ আয়াতে, সেখানে কুরআন জবাব দেয় ইশারা করা লোকটির জবান দিয়েই। আছে ২৫:৪ আয়াতেও, সেখানে দাবি ছিল সাহায্যকারীদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Names for a Man",
+          "bn": "মানুষটির জন্য চার নাম"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes with a report from as-Suddi, introduced with za'ama, he claimed. Quraysh had gathered in Dar an-Nadwa to agree on one thing to say about the Prophet ﷺ before the Arab delegations arrived for the pilgrimage, so as to turn them away from him. Some said a poet, others a sorcerer, others a soothsayer, others a madman. Here 17:48 is cited: see how they strike comparisons for you and have strayed, and cannot find a way. All that while the man was thinking, and then he spoke the two sentences.",
+            "bn": "ইবন কাসীর শেষ করেন সুদ্দীর একটি বর্ণনা দিয়ে, যার শুরুতে আছে 'যাআমা', মানে তিনি দাবি করেছেন। হজের জন্য আরবের প্রতিনিধিদলগুলো আসার আগে কুরাইশ জড়ো হয়েছিল দারুন নাদওয়ায়। উদ্দেশ্য ছিল নবী ﷺ সম্পর্কে সবাই মিলে একটা কথা ঠিক করা, যাতে লোকদের তাঁর কাছ থেকে ফেরানো যায়। কেউ বলল কবি, কেউ জাদুকর, কেউ গণক, কেউ পাগল। এখানে ১৭:৪৮ আয়াতটি আনা হয়েছে: দেখুন, তারা আপনার জন্য কেমন সব উপমা দেয়, ফলে পথ হারিয়েছে, আর পথ খুঁজে পায় না। লোকটি পুরো সময় ভাবছিল, তারপর বলল ওই দুটি বাক্য।"
+          },
+          {
+            "en": "Poet, sorcerer, soothsayer and madman have something in common: each describes a man. The verdict in 74:24 and 74:25 says this, and describes the recitation instead, first as magic and then as a human word. That shift is our own observation on the wording, not something as-Suddi says. A meeting of the same kind is reported at 15:91, and the whispered labels have their place at 17:47. None of the commentaries read here attaches a hadith from the collections to this verse, so none is quoted. The reports above are given as the commentators give them, without a grading.",
+            "bn": "কবি, জাদুকর, গণক, পাগল: চারটি নামের একটা মিল আছে, প্রতিটিই একজন মানুষের বর্ণনা। কিন্তু ৭৪:২৪ ও ৭৪:২৫ আয়াতের রায় শুরু হয় 'এ' দিয়ে। বর্ণনাটা তখন তিলাওয়াত করা কথার, প্রথমে জাদু, তারপর মানুষের কথা। এই বদলটা আয়াতের শব্দ দেখে আমাদের চোখে পড়া, সুদ্দী এ কথা বলেননি। এমন এক বৈঠকের বর্ণনা আছে ১৫:৯১ আয়াতের আলোচনায়, আর ফিসফিস করে দেওয়া তকমাগুলোর কথা ১৭:৪৭ আয়াতে। এখানে দেখা তাফসীরগুলোর কোনোটি এ আয়াতের সঙ্গে হাদীসগ্রন্থের কোনো হাদীস যুক্ত করেনি, তাই কোনো হাদীস উদ্ধৃত হলো না। উপরের বর্ণনাগুলো তাফসীরকারেরা যেভাবে এনেছেন সেভাবেই রাখা হলো, মান উল্লেখ ছাড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Could Any Mind Picture It?",
+          "bn": "মন কি এমন কথা ভাবতে পারে?"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di answers the man with a question. How could it pass through any mind, he asks, or be pictured by any human conscience, that the highest and greatest speech, the speech of the Lord, the Magnificent, the Glorious, the Generous, should resemble the speech of created beings who are poor and lacking? He does not argue here from style. He compares the speakers: the Lord, and people, whom he describes by their need and their shortfall.",
+            "bn": "সা'দী লোকটির জবাব দেন প্রশ্ন দিয়ে। সবচেয়ে উঁচু, সবচেয়ে মহান কালাম হলো মহান, মহিমান্বিত, দানশীল রবের কালাম। তা কিনা অভাবী আর অপূর্ণ সৃষ্টির কথার মতো হবে, এ চিন্তা কোনো মাথায় আসে কী করে? কোনো মানুষের বিবেক এমন ছবি আঁকেই বা কীভাবে? এখানে তিনি ভাষার সৌন্দর্য দিয়ে যুক্তি দেন না। তিনি তুলনা করেন বক্তাদের। একদিকে রব। অন্যদিকে মানুষ, যাদের পরিচয় তিনি দেন তাদের অভাব আর ঘাটতি দিয়ে।"
+          },
+          {
+            "en": "As-Sa'di makes a fuller argument of the same kind at 17:88, and it is followed there. By one report the man had first said otherwise: Ibn Kathir relays, through al-'Awfi from Ibn 'Abbas and with no grading, that he called the Qur'an neither poetry nor magic nor raving, and said that the Prophet's ﷺ words were from the speech of Allah. The story behind it is told with 74:11 and 74:23.",
+            "bn": "সা'দী একই ধরনের যুক্তি আরও বিস্তারে দেন ১৭:৮৮ আয়াতে, সে আলোচনা সেখানেই। একটি বর্ণনায় অবশ্য লোকটি প্রথমে উল্টো কথাই বলেছিল। ইবন কাসীর আওফীর সূত্রে ইবন আব্বাস (রাঃ) থেকে তা আনেন, মান উল্লেখ না করে। সেখানে সে বলে, এ কবিতা নয়, জাদু নয়, পাগলের প্রলাপও নয়, নবী ﷺ-এর কথা আল্লাহর কালাম থেকেই। এর পেছনের কাহিনি আছে ৭৪:১১ ও ৭৪:২৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The Qur'an's own replies stand elsewhere. If a human being could produce this, others could produce its like, and 2:23, 2:24 and 17:88 set that challenge and say that it will not be met. A close counterpart in wording, by our own comparison, is 69:41 to 69:43, where the noun qawl, word, comes back inside a denial: not the word of a poet, nor the word of a soothsayer, but a sending down from the Lord of the worlds. The man's sentence names a human source and stops. Those verses name the source he had shut out.",
+            "bn": "কুরআনের নিজের জবাবগুলো আছে অন্য জায়গায়। কোনো মানুষ যদি এ কথা বানাতে পারত, তবে অন্যরাও এর মতো কিছু আনতে পারত। ২:২৩, ২:২৪ ও ১৭:৮৮ আয়াত সেই চ্যালেঞ্জ দেয়, আর জানিয়ে দেয় তা কেউ পারবে না। শব্দের দিক থেকে কাছাকাছি একটি জবাব আছে ৬৯:৪১ থেকে ৬৯:৪৩ আয়াতে, মিলটা আমাদের নিজেদের দেখা। 'কাওল' বা কথা শব্দটি সেখানে ফিরে আসে অস্বীকারের ভেতরে: এ কোনো কবির কথা নয়, কোনো গণকের কথাও নয়, এ বিশ্বজগতের রবের কাছ থেকে নাযিল হওয়া। লোকটির বাক্য মানুষের নাম নিয়েই থেমে যায়। যে উৎসকে সে বাদ দিয়েছিল, ওই আয়াতগুলো তাঁর নামই বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Verdict and No One Else's",
+          "bn": "রায়টি তার, আর কারও নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse quotes one man's verdict on the Qur'an, given in the Prophet's ﷺ own time, and 74:26 is Allah's answer to that man. It describes what the text describes, and it licenses nothing against any living person or community. Nobody today who doubts, criticises or studies the Qur'an is he, and no reader may hand them his sentence. Where anyone will end is not ours to name. Sayyar, Yasar and Jabr deserve the same care: in these lines an accuser points at them, and nothing is said against them.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর যুগের একজন লোকের রায় শোনায়, আর ৭৪:২৬ সেই লোকটিকেই দেওয়া আল্লাহর জবাব। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। আজ যিনি কুরআন নিয়ে সন্দেহ করেন, সমালোচনা করেন বা গবেষণা করেন, তিনি সেই লোক নন। সেই লোকের শাস্তির কথা তাঁর উপর চাপানোর অধিকার কোনো পাঠকের নেই। কার শেষ কোথায়, তা বলা আমাদের কাজ নয়। সাইয়ার, ইয়াসার ও জাবরের বেলাতেও একই সতর্কতা চাই। এসব বর্ণনায় অভিযোগকারী কেবল তাদের দিকে আঙুল তুলেছে, তাদের বিরুদ্ধে কোনো কথা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Heart Is Moved",
+          "bn": "মন যখন নড়ে ওঠে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's gloss leaves something for the reader. As we read his words, the charge does not deny that the Qur'an takes hold of hearts. It only gives that hold a low cause. A listener can do a quieter version of the same. A verse moves us, and we put it down to the reciter's voice, the hour, or the mood we were in, and by morning nothing has changed. The feeling has simply been given a smaller explanation. It would be better to ask what the verse was asking for, while the heart is still soft.",
+            "bn": "কুরতুবীর ব্যাখ্যায় পাঠকের জন্যও কিছু আছে। তাঁর কথা আমরা যেভাবে পড়ি, তাতে অভিযোগটা এ কথা অস্বীকার করে না যে এই কালাম মন টেনে নেয়। শুধু সেই টানের একটা নিচু কারণ দেখায়। শ্রোতাও নীরবে এমন কাজ করতে পারেন। একটা আয়াত আমাদের নাড়া দেয়। আমরা ভাবি কারির গলা, রাতের সময় বা মনের অবস্থার কথা, আর সকাল হতে হতে কিছুই বদলায় না। অনুভূতিটার ছোট একটা ব্যাখ্যা দাঁড় করিয়েই আমরা থেমে যাই। তার চেয়ে ভালো হয় মন নরম থাকতেই জিজ্ঞেস করা, আয়াতটি আমার কাছে কী চাইছিল।"
+          },
+          {
+            "en": "As-Sa'di's two adjectives can help, turned towards ourselves. He calls created beings poor and lacking to show that their speech cannot be like their Lord's. The listener is one of those beings. So a recited verse does not arrive as talk among equals. It is the speech of the Lord reaching someone who needs it. That can be carried into the next recitation in a simple way: before weighing what the verse says, remember who is speaking, and then let one thing it asks be done the same day.",
+            "bn": "সা'দীর দুটি বিশেষণ এখানে কাজে লাগে, যদি তা নিজের দিকে ফেরাই। তিনি সৃষ্টিকে অভাবী ও অপূর্ণ বলেছেন এটা দেখাতে যে, তাদের কথা কখনো রবের কালামের মতো হতে পারে না। শ্রোতাও সেই সৃষ্টিরই একজন। তাই তিলাওয়াত করা আয়াত সমানে সমানে আলাপ হয়ে আসে না। এ রবের কালাম, পৌঁছেছে এমন একজনের কাছে, যার এটা দরকার। পরের তিলাওয়াতে এ কথাটা সহজেই মনে রাখা যায়। আয়াতের কথা মেপে দেখার আগে একবার মনে করুন কে বলছেন। তারপর আয়াতটি যা চায়, তার অন্তত একটা কাজ সেদিনই করে ফেলুন।"
+          }
+        ]
+      }
+    ]
+  },
   "74:26": {
     "sections": [
       {

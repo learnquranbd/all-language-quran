@@ -67625,6 +67625,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Use the eyes Allah gave you: stay with one ordinary sight, not in play or haste, until it leads you to the One who made it serve and who alone holds it.",
     "lessonBn": "আল্লাহর দেওয়া চোখ কাজে লাগান। একটা সাধারণ দৃশ্যের সামনে একটু থামুন, খেলাচ্ছলে বা তাড়ায় নয়, যতক্ষণ না মন পৌঁছায় তাঁর কাছে, যিনি একে অনুগত করেছেন আর একাই ধরে রেখেছেন।"
+  },
+  "74:25": {
+    "reflectionEn": "His verdict had something to account for. The words he had heard take hold of hearts, and he gives that hold a small cause: magic, passed down from others, and then, nothing but the word of a human being. In one short sentence Allah is left out. I would never say that sentence. But I know its quiet cousin. A verse moves me, and I put it down to the voice, the late hour, the mood I was in, and by morning nothing in me has changed. People speak out of need and with little knowledge. The Lord has no need and no lack. When a verse next softens my heart, will I ask what it wants of me before the feeling fades?",
+    "reflectionBn": "তার রায়কে একটা জিনিসের কারণ দেখাতে হতো। যে কথা সে শুনেছে, তা মানুষের মন টেনে নেয়। সে এই টানের ছোট একটা কারণ দাঁড় করায়: অন্যদের থেকে চলে আসা জাদু, তারপর, মানুষের কথা ছাড়া কিছু নয়। ছোট্ট এক বাক্যে আল্লাহকেই বাদ দেওয়া হলো। আমি কখনো এ কথা মুখে আনব না। কিন্তু এর এক নীরব আত্মীয়কে আমি চিনি। কোনো আয়াত আমাকে নাড়া দেয়, আর আমি ভাবি, গলাটা সুন্দর ছিল, রাত গভীর ছিল, মনটা নরম ছিল। সকাল হতে হতে আমার ভেতরে কিছুই বদলায় না। মানুষ কথা বলে অভাব নিয়ে, অল্প জেনে। রবের কোনো অভাব নেই, কোনো ঘাটতিও নেই। এরপর যখন কোনো আয়াতে মন নরম হবে, আমি কি অনুভূতিটা মিলিয়ে যাওয়ার আগেই জিজ্ঞেস করব, এ আয়াত আমার কাছে কী চায়?",
+    "pointsEn": [
+      "When a recitation last moved me, what did I do the next morning that I would not have done otherwise?",
+      "What do I usually credit when a verse touches me: the reciter, the occasion, or the One who is speaking?",
+      "Do I have an \"it is only\" of my own, a phrase that makes something true feel smaller than it is?",
+      "Have I ever passed on a claim about where something came from without knowing whether it was so?",
+      "Do I come to the Qur'an as someone in need, or as someone checking whether I agree?"
+    ],
+    "pointsBn": [
+      "শেষবার কোনো তিলাওয়াত যখন আমার মন ছুঁয়েছিল, পরদিন সকালে আমি এমন কী করেছি, যা নইলে করতাম না?",
+      "কোনো আয়াত মনে লাগলে আমি সাধারণত কৃতিত্ব দিই কাকে: তিলাওয়াতকারীকে, পরিবেশকে, নাকি যিনি কথা বলছেন তাঁকে?",
+      "আমারও কি নিজের কোনো 'এ তো শুধু' আছে, যা বলে সত্যি কোনো কথাকে ছোট করে ফেলি?",
+      "কোনো কথা কোথা থেকে এসেছে, তা না জেনেই কি কখনো অন্যের কাছে সে নিয়ে দাবি করেছি?",
+      "আমি কি কুরআনের কাছে আসি অভাবী মানুষ হয়ে, নাকি একমত হওয়া যায় কি না তা যাচাই করতে?"
+    ],
+    "lessonEn": "When a verse moves your heart, do not explain the feeling away: it is the speech of your Lord reaching someone in need, so act on it while the heart is still soft.",
+    "lessonBn": "কোনো আয়াত মন নাড়া দিলে অনুভূতিটাকে অন্য কারণ দেখিয়ে সরিয়ে দেবেন না। এ আপনার রবের কালাম, এসেছে অভাবী এক বান্দার কাছে। মন নরম থাকতে থাকতেই সে অনুযায়ী কিছু করুন।"
   }
 };
 
