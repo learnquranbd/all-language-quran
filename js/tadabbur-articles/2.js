@@ -19147,6 +19147,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:224": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Alibi in His Name",
+          "bn": "তাঁর নামে অজুহাত"
+        },
+        "p": [
+          {
+            "en": "Wa la taj'alu Allaha 'urdatan li-aymanikum: and do not make Allah an 'urda for your oaths. After that opening the verse names three goods an oath might block: an tabarru, that you do good; wa tattaqu, that you be mindful of Him; wa tuslihu bayna an-nas, that you mend what is between people. It closes with two names, Hearing and Knowing. The whole verse has fourteen words, and the hardest of them is 'urda, which the commentators explain differently.",
+            "bn": "ওয়া লা তাজ'আলুল্লাহা উরদাতান লি-আইমানিকুম: তোমাদের কসমের জন্য আল্লাহকে উরদা বানিয়ো না। এরপর আয়াতটি তিনটি ভালো কাজের নাম করে, কসম যেগুলোর পথ আটকে দিতে পারে। আন তাবাররূ, ভালো কাজ করা। ওয়া তাত্তাকূ, আল্লাহকে ভয় করে চলা। ওয়া তুসলিহূ বাইনান নাস, মানুষের মধ্যে মিলমিশ করে দেওয়া। শেষে আসে দুটি নাম: সর্বশ্রোতা, সর্বজ্ঞ। পুরো আয়াতে শব্দ মাত্র ১৪টি। সবচেয়ে কঠিন শব্দটি উরদা, আর তাফসীরকারেরা এর ব্যাখ্যা দেন একাধিকভাবে।"
+          },
+          {
+            "en": "Al-Qurtubi, citing the scholars, ties it to what came before. Allah had commanded spending, and good companionship with orphans and wives; now He says, do not hold back from any noble deed on the plea that we have sworn not to do it. Spending is in 2:219, orphans in 2:220, wives in 2:222 and 2:223. Al-Muyassar keeps the scene simple: you are called to some good, and you argue that you swore by Allah not to do it. Ma'arif al-Qur'an calls this using the name of Allah as a barrier against good deeds, a severe violation of its sanctity.",
+            "bn": "কুরতুবী আলেমদের কথা এনে আগের আয়াতগুলোর সঙ্গে এর যোগ দেখান। আল্লাহ খরচ করতে বলেছেন, এতিম ও স্ত্রীদের সঙ্গে সুন্দরভাবে চলতে বলেছেন। এবার বলছেন, 'আমরা তো কসম খেয়েছি, করব না', এই ছুতোয় কোনো মহৎ কাজ থেকে সরে থেকো না। খরচের কথা আছে ২:২১৯ আয়াতে, এতিমের কথা ২:২২০ আয়াতে, স্ত্রীদের কথা ২:২২২ ও ২:২২৩ আয়াতে। মুয়াসসারের ছবিটা সোজা: কোনো ভালো কাজে ডাক এল, আর জবাবে যুক্তি এল, আল্লাহর নামে কসম খেয়েছি, এটা করব না। মাআরিফুল কুরআনের ভাষায় এ হলো আল্লাহর নামকে ভালো কাজের সামনে বাধা বানানো, আর সে নামের পবিত্রতার গুরুতর লঙ্ঘন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Ways of Saying No",
+          "bn": "না বলার দুই ধরন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sorts the early explanations into two groups. For the first, the sense is: do not make Him a pretext for your oaths. Someone is asked for a good deed, or to settle a quarrel, and answers, 'I am under an oath by Allah not to do that.' At-Tabari lists Tawus, Qatada, Sa'id ibn Jubayr, 'Ata', ad-Dahhak and as-Suddi here. Tawus says that doing good is better for him than going on with what is not right. As-Suddi pictures a man who tries to reconcile two people, is disobeyed by them, and swears not to reconcile them.",
+            "bn": "প্রাচীন ব্যাখ্যাগুলো তাবারী দুই দলে সাজান। প্রথম দলের কাছে অর্থ: আল্লাহকে তোমাদের কসমের অজুহাত বানিয়ো না। কাউকে ভালো কোনো কাজ করতে বা ঝগড়া মেটাতে বলা হলো, সে জবাব দিল, 'আমার উপর আল্লাহর নামে কসম আছে, এ কাজ করব না।' এ দলে তাবারী রাখেন তাউস, কাতাদা, সাঈদ ইবন জুবাইর, আতা, দাহহাক ও সুদ্দীকে। তাউস বলেন, যা ঠিক নয় তাতে অটল থাকার চেয়ে ভালো কাজ করাই তার জন্য উত্তম। সুদ্দী এক লোকের ছবি আঁকেন: সে দুজনকে মেলাতে যায়, তারা তার কথা মানে না, আর সে কসম খায়, ওদের মেলাবে না।"
+          },
+          {
+            "en": "Qatada's words, in at-Tabari, are the most pointed. Do not use Allah as your pretext, he says, with someone claiming to have sworn not to keep a family tie, nor work to put things right, nor give from his wealth. Gently, gently, may Allah bless you: this Qur'an came only so that Satan's command would be abandoned, so do not obey him, and do not carry out anything for him in your vows or your oaths.",
+            "bn": "তাবারীতে কাতাদার কথাগুলো সবচেয়ে সোজাসাপ্টা। তিনি বলেন, আল্লাহকে অজুহাত বানিয়ো না, যেন কেউ এমন না বলে যে সে কসম খেয়েছে আত্মীয়তার সম্পর্ক রাখবে না, মীমাংসার চেষ্টা করবে না, নিজের সম্পদ থেকে দান করবে না। আস্তে, আস্তে, আল্লাহ তোমাদের বরকত দিন। এই কুরআন তো এসেছে শয়তানের হুকুম ছাড়ানোর জন্যই। তাই তার কথা মেনো না, তোমাদের মানতে বা কসমে তার কোনো হুকুম পূরণ করে দিয়ো না।"
+          },
+          {
+            "en": "The second group reads: do not bring oaths by Allah into your talk with each other and then make them your argument for leaving good. At-Tabari places Ibn 'Abbas (RA) here, through 'Ali ibn Abi Talha, with Mujahid, ar-Rabi', Makhul and others. The line between the groups is thin; Ibn 'Abbas, Sa'id ibn Jubayr and Ibrahim an-Nakha'i are reported in both. At-Tabari prefers this sense: do not make swearing by Allah your argument for abandoning good, whether between you and Allah or between you and people.",
+            "bn": "দ্বিতীয় দলের পাঠ: নিজেদের কথাবার্তার মাঝে আল্লাহর নামে কসম এনে তারপর সেটাকেই ভালো কাজ ছাড়ার যুক্তি বানিয়ো না। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-কে তাবারী এখানে রাখেন, সঙ্গে মুজাহিদ, রাবী, মাকহূল ও আরও কয়েকজনকে। দুই দলের মাঝের রেখাটা সরু। ইবন আব্বাস (রাঃ), সাঈদ ইবন জুবাইর ও ইবরাহীম নাখঈর কথা দুই দলেই আছে। তাবারী নিজে এই অর্থ বেছে নেন: আল্লাহর নামে কসমকে ভালো কাজ ছাড়ার যুক্তি বানিয়ো না, তা তোমাদের ও আল্লাহর মাঝে হোক, কিংবা তোমাদের ও মানুষের মাঝে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Should One Swear at All?",
+          "bn": "কসম কি আদৌ খাব?"
+        },
+        "p": [
+          {
+            "en": "Some readings carry the verse further. At-Tabari relates from 'A'isha (RA): do not swear by Allah, even if you keep the oath. Al-Qurtubi relays from some interpreters that the warning is against swearing falsely by Allah when you want goodness, mindfulness and peace. A report from Ibn 'Abbas in at-Tabari adds a similar thought, as something said: you swear by Me while you are lying, so that people will believe you and you can mend things between them. Even a good aim, on this reading, does not make a false oath good.",
+            "bn": "কোনো কোনো পাঠ আয়াতটিকে আরও দূরে নিয়ে যায়। তাবারী আয়িশা (রাঃ) থেকে বর্ণনা করেন: আল্লাহর নামে কসম খেয়ো না, কসম রক্ষা করলেও না। কুরতুবী কয়েকজন ব্যাখ্যাকারের কথা আনেন: সতর্কতাটা মিথ্যা কসমের বিরুদ্ধে, এমনকি আপনি যদি ভালো কাজ, তাকওয়া আর মিলমিশই চান। তাবারীতে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনায় 'বলা হয়' বলে একই রকম কথা আছে: তোমরা আমার নামে মিথ্যা কসম খাও, যাতে লোকে তোমাদের বিশ্বাস করে আর তোমরা তাদের মধ্যে মিটমাট করাতে পারো। এ পাঠে উদ্দেশ্য ভালো হলেও মিথ্যা কসম ভালো হয়ে যায় না।"
+          },
+          {
+            "en": "Al-Qurtubi also gives: do not swear often, for that keeps hearts in greater awe. He cites guard your oaths (5:89) and the blame of the constant swearer (68:10), and says the Arabs used to praise a person of few oaths. Malik says it reached him that the verse means swearing by Allah over everything. Az-Zajjaj describes someone who pleads an oath he never swore. Al-Qurtubi calls the few-oaths reading a good one, and says the same of al-Qutabi's: if you swore against good, expiate the oath.",
+            "bn": "কুরতুবী আরও একটি অর্থ দেন: বেশি কসম খেয়ো না, এতে অন্তরে ভয়-ভক্তি বেশি থাকে। দলিল হিসেবে আনেন তোমাদের কসম রক্ষা করো (৫:৮৯), আর কথায় কথায় কসম খাওয়া লোকের নিন্দা (৬৮:১০)। তিনি বলেন, আরবরা কম কসম খাওয়া মানুষের প্রশংসা করত। মালিক বলেন, তাঁর কাছে পৌঁছেছে যে এর অর্থ সব কিছুতেই আল্লাহর নামে কসম খাওয়া। যাজ্জাজ এমন লোকের কথা বলেন, যে কসমের দোহাই দেয় অথচ কসমই খায়নি। কম কসমের পাঠকে কুরতুবী সুন্দর ব্যাখ্যা বলেন। কুতাবীর পাঠ নিয়েও তাঁর একই মন্তব্য: ভালোর বিরুদ্ধে কসম খেলে তার কাফফারা দাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strength, Barrier, or Something Set Up",
+          "bn": "উরদা মানে শক্তি, না বাধা?"
+        },
+        "p": [
+          {
+            "en": "What is an 'urda? At-Tabari begins from strength and toughness. Arabs say a matter is 'urda for you, meaning a strength for what you are pursuing, and in a line by Ka'b ibn Zuhayr describing she-camels he takes the word as their strength and hardness. So he reads the verse as: do not make Allah a strength for your oaths, that you will not do good, nor be mindful, nor mend between people. Instead, he says, whoever sees something better than what they swore should break the oath, do the good and expiate.",
+            "bn": "উরদা কী? তাবারী শুরু করেন শক্তি ও দৃঢ়তা দিয়ে। আরবরা বলে, এ জিনিস তোমার উরদা, অর্থাৎ তুমি যা চাইছ তার জন্য এ তোমার শক্তি। কা'ব ইবন যুহাইরের একটি পঙ্‌ক্তিতে উটনীর বর্ণনায় শব্দটিকে তিনি ধরেন তাদের শক্তি ও দৃঢ়তা অর্থে। তাই আয়াতটি তাঁর কাছে এরকম: আল্লাহকে তোমাদের কসমের শক্তি বানিয়ো না, যে ভালো কাজ করবে না, তাকওয়া রাখবে না, মানুষকে মেলাবে না। তিনি বলেন, বরং কসমের চেয়ে ভালো কিছু সামনে এলে কসম ভাঙবে, ভালোটাই করবে, আর কাফফারা দেবে।"
+          },
+          {
+            "en": "Al-Baghawi starts from the same root sense, the mount called 'urda because it is strong enough for a journey, then adds another: anything that comes across and bars the way to a thing. So he explains: do not make swearing by Allah a cause that keeps you from goodness and mindfulness. As-Sa'di gives this sense alone, a barrier standing in between. Al-Jawhari, in al-Qurtubi, explains the word as something set up, and al-Qurtubi notes that a person whom people never stop attacking is called an 'urda for them.",
+            "bn": "বাগাভীও শুরু করেন একই মূল অর্থ দিয়ে: সফরের বাহনকে উরদা বলা হয়, কারণ সফরের শক্তি তার আছে। তারপর আরেকটি অর্থ যোগ করেন: যা সামনে এসে কোনো কিছুর পথ আটকে দেয়। তাই তাঁর ব্যাখ্যা: আল্লাহর নামে কসমকে এমন কারণ বানিয়ো না, যা তোমাদের ভালো কাজ আর তাকওয়া থেকে আটকে রাখে। সা'দী শুধু এ অর্থটিই দেন: মাঝখানে দাঁড়ানো বাধা। কুরতুবীতে জাওহারীর ব্যাখ্যা: সামনে খাড়া করে রাখা কিছু। কুরতুবী আরও জানান, লোকে যার পেছনে সারাক্ষণ লেগে থাকে, তাকেও মানুষের উরদা বলা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Not That Goes Unspoken",
+          "bn": "যে 'না' মুখে আসেনি"
+        },
+        "p": [
+          {
+            "en": "Taken word for word, an tabarru is only 'that you do good'. Where is the refusal? At-Tabari hears an unspoken la, not: that you will not do good. The word is dropped, he says, because the sentence already points to it, and he quotes Imru' al-Qays, whose oath says 'I leave' and means 'I will not leave'. Al-Baghawi points to 4:176, where Allah makes things clear an tadillu, 'that you go astray', meaning so that you do not go astray.",
+            "bn": "শব্দ ধরে পড়লে আন তাবাররূ মানে শুধু 'যে তোমরা ভালো কাজ করবে'। তাহলে অস্বীকারটা কোথায়? তাবারী এখানে একটি উহ্য 'লা', মানে 'না' শোনেন: যে তোমরা ভালো কাজ করবে না। তাঁর কথায়, বাক্যই সেটা বুঝিয়ে দেয়, তাই শব্দটি বাদ পড়েছে। প্রমাণে তিনি ইমরুল কায়সের পঙ্‌ক্তি আনেন, যেখানে কসম করে 'সরে যাব' বলা হলেও অর্থ 'সরব না'। বাগাভী দেখান ৪:১৭৬ আয়াত। সেখানে আল্লাহ স্পষ্ট করে দেন আন তাদিল্লূ, শব্দে 'যে তোমরা পথ হারাবে', অর্থে যাতে তোমরা পথ না হারাও।"
+          },
+          {
+            "en": "Others build the sentence differently. Al-Qurtubi reports from az-Zajjaj and an-Nahhas that the verbs are a subject whose predicate is left out: doing good, being mindful and making peace are worthier and better. He compares it to obedience and a good word (47:21). He lists other analyses too; in az-Zajjaj's second, the oath by Allah should not hold you back from these goods. The grammar shifts, yet each of these turns the listener towards the goods and away from the excuse.",
+            "bn": "অন্যরা বাক্যটা সাজান অন্যভাবে। কুরতুবী যাজ্জাজ ও নাহহাস থেকে জানান, এই কাজগুলো দিয়ে নতুন কথা শুরু, আর শেষটুকু উহ্য: ভালো কাজ, তাকওয়া আর মিলমিশই বেশি যোগ্য, বেশি উত্তম। তুলনা দেন আনুগত্য আর ভালো কথা (৪৭:২১) দিয়ে। আরও কয়েকটি বিশ্লেষণ তিনি তুলে ধরেন। যাজ্জাজের দ্বিতীয় মতে, আল্লাহর নামে কসম যেন তোমাদের এসব ভালো কাজ থেকে আটকে না রাখে। ব্যাকরণ বদলায়, কিন্তু এর প্রতিটিতেই শ্রোতাকে ফেরানো হয় ভালো কাজ, তাকওয়া আর মিলমিশের দিকে, অজুহাতের দিক থেকে সরিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far Birr Reaches",
+          "bn": "বিরর কত দূর যায়"
+        },
+        "p": [
+          {
+            "en": "Which good must the oath not block? At-Tabari records two answers: birr is every good deed, or it is kindness to one's relatives. He judges the first correct, because all good acts are part of birr and Allah did not single out any of its meanings here; kindness to kin is among them. Of tattaqu he says: that you fear your Lord, and beware of Him and His punishment, over what He has made obligatory and the limits He has set, so that you neither neglect the first nor cross the second.",
+            "bn": "কোন ভালো কাজের পথ কসম আটকাতে পারবে না? তাবারী দুটি জবাব লেখেন: বিরর মানে সব ভালো কাজ, অথবা নিজের আত্মীয়দের সঙ্গে সদ্ব্যবহার। তাঁর বিচারে প্রথমটাই ঠিক। কারণ সব ভালো কাজই বিররের অংশ, আর এখানে আল্লাহ এর কোনো একটি অর্থকে আলাদা করে দেননি। আত্মীয়ের সঙ্গে সদ্ব্যবহার সেই বহু অর্থেরই একটি। তাত্তাকূর ব্যাখ্যায় তিনি বলেন: তোমরা রবকে ভয় করবে, তাঁর ও তাঁর শাস্তির ব্যাপারে সাবধান থাকবে, তাঁর ফরজ আর তাঁর সীমার বেলায়, যাতে ফরজ নষ্ট না হয়, সীমাও পার না হয়।"
+          },
+          {
+            "en": "The third good reaches past the self: and mend between people. At-Tabari marks its limits: putting things right between them in a fair way, where there is no sin, and in what Allah loves, not in what He dislikes. So this is not peace at any price. As-Sa'di sums up the three: that they do good, or guard against evil, or mend between people. The reports at-Tabari gathers keep returning to everyday scenes: a relative no longer spoken to, charity stopped, two people left unreconciled.",
+            "bn": "তৃতীয় কাজটি নিজের গণ্ডি ছাড়িয়ে যায়: আর মানুষের মধ্যে মিলমিশ করে দাও। এর সীমা তাবারী বলে দেন: ন্যায়সঙ্গতভাবে তাদের মধ্যে মীমাংসা করা, যেখানে গুনাহ নেই, আর যা আল্লাহ ভালোবাসেন তাতে, যা অপছন্দ করেন তাতে নয়। তাই যেকোনো মূল্যে আপস এর অর্থ নয়। সা'দী তিনটি কাজ সংক্ষেপে বলেন: ভালো করা, মন্দ থেকে বাঁচা, মানুষকে মেলানো। তাবারীর জড়ো করা বর্ণনাগুলো ঘুরেফিরে রোজকার দৃশ্যেই ফেরে: আত্মীয়ের সঙ্গে কথা বন্ধ, দান বন্ধ, দুজন মানুষ অমীমাংসিত রেখে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Keeping It Is Worse",
+          "bn": "কসম আঁকড়ে থাকার গুনাহ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir says that persisting in such an oath is more sinful than leaving it by expiation, and brings a hadith for it. In al-Bukhari (6625) the Messenger of Allah ﷺ said: \"By Allah, if anyone of you insists on fulfilling an oath by which he may harm his family, he commits a greater sin in Allah's sight than that of dissolving his oath and making expiation for it.\" It comes through Abu Hurayra (RA), and Muslim has it too (1655). Ibn Kathir cites it to explain the verse, not as the reason it came down.",
+            "bn": "ইবন কাসীর বলেন, এমন কসমে অটল থাকা কাফফারা দিয়ে তা ছেড়ে দেওয়ার চেয়ে বড় গুনাহ। এর পক্ষে তিনি একটি হাদীস আনেন। বুখারীতে (৬৬২৫) রাসূলুল্লাহ ﷺ বলেন: \"আল্লাহর কসম, তোমাদের কেউ যদি এমন কসম পূর্ণ করার জেদ ধরে যাতে তার পরিবারের ক্ষতি হতে পারে, তবে আল্লাহর কাছে তা কসম ভেঙে কাফফারা দেওয়ার চেয়ে বড় গুনাহ।\" বর্ণনাটি আবু হুরায়রা (রাঃ)-এর সূত্রে, মুসলিমেও আছে (১৬৫৫)। ইবন কাসীর আয়াতটি বোঝাতে এটি আনেন, নাযিলের কারণ হিসেবে নয়।"
+          },
+          {
+            "en": "Ibn Kathir gives Ibn 'Abbas's (RA) gloss of the verse, expiate your oath and do the good, and names many who said the same, from Masruq to as-Suddi. He calls them the majority and supports them from both Sahihs: the Prophet's ﷺ counsel to 'Abd ar-Rahman ibn Samura (RA), to do the better thing and expiate (al-Bukhari 6622), and Abu Musa's (RA) report of him saying he would do the same with his own oaths (al-Bukhari 6623). A similar wording in Muslim is quoted at 2:226.",
+            "bn": "আয়াতটির ব্যাখ্যায় ইবন কাসীর ইবন আব্বাস (রাঃ)-এর কথা আনেন: কসমের কাফফারা দাও, আর ভালো কাজটা করো। মাসরূক থেকে সুদ্দী পর্যন্ত আরও অনেকের নাম করেন, যাঁরা একই কথা বলেছেন। তাঁদের তিনি জুমহুর বলেন, আর দুই সহীহ থেকে তাঁদের পক্ষে দলিল আনেন। একটি আবদুর রহমান ইবন সামুরা (রাঃ)-কে দেওয়া নবী ﷺ-এর উপদেশ, ভালোটা করো আর কাফফারা দাও (বুখারী ৬৬২২)। অন্যটি আবু মূসা (রাঃ)-এর বর্ণনা: নিজের কসমের বেলায়ও নবী ﷺ তা-ই করবেন বলেছেন (বুখারী ৬৬২৩)। মুসলিমের কাছাকাছি একটি শব্দরূপ উদ্ধৃত আছে ২:২২৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "As-Sa'di explains the exception. An oath honours Him by whom it is sworn, and Allah commanded that oaths be guarded, but He excepted the case where keeping it means leaving what is dearer to Him. So he says breaking it is required if it was sworn against a duty or for something forbidden, and recommended if against something recommended or for something disliked; in what is merely allowed, it should be kept. When goods compete, he adds, the weightier goes first. This is his scale, reported and not a ruling; a real oath belongs with a scholar.",
+            "bn": "ব্যতিক্রমটা কেন, সা'দী তা বোঝান। যাঁর নামে কসম, কসম তাঁকেই সম্মান করে, আর আল্লাহ কসম রক্ষা করতে বলেছেন। তবে কসম রাখতে গিয়ে যদি আল্লাহর কাছে আরও প্রিয় কিছু ছাড়তে হয়, সে ক্ষেত্র তিনি আলাদা রেখেছেন। তাই সা'দীর মতে, ফরজ ছাড়ার বা হারাম করার কসম ভাঙা জরুরি। মুস্তাহাব ছাড়ার বা মাকরূহ করার কসম ভাঙা মুস্তাহাব। আর শুধু বৈধ কাজের বেলায় কসম রক্ষা করাই উচিত। তিনি আরও বলেন, কল্যাণে কল্যাণে টানাটানি হলে গুরুত্বপূর্ণটাই আগে। এ তাঁর মাপকাঠি, ফতোয়া নয়। বাস্তব কোনো কসমের মাসআলা আলেমের কাছেই নিতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When, and About Whom?",
+          "bn": "কখন নাযিল, কাকে নিয়ে?"
+        },
+        "p": [
+          {
+            "en": "As-Suddi says this was before the expiations were sent down. At-Tabari answers that nothing in the Book or the Sunna shows it, and that a report about the past can only be known true through a truthful report. It is not impossible, he says, that the verse came after Surat al-Ma'idah had explained the expiation, and left it out because those addressed already knew it. The expiation is in 5:89: feeding or clothing ten needy people, or freeing a slave, and for whoever cannot, a fast of three days.",
+            "bn": "সুদ্দী বলেন, এটা কাফফারার বিধান নাযিলের আগের কথা। তাবারীর জবাব: কিতাব বা সুন্নাহর কিছুই তা দেখায় না, আর অতীতের কোনো খবর সত্য কি না, তা জানা যায় কেবল সত্যবাদী বর্ণনায়। তিনি বলেন, এমনও হতে পারে যে সূরা মায়িদা কাফফারা বুঝিয়ে দেওয়ার পরই আয়াতটি এসেছে, আর যাদের উদ্দেশে বলা তারা তা জানত বলেই এখানে আবার বলা হয়নি। কাফফারা আছে ৫:৮৯ আয়াতে: দশজন মিসকিনকে খাওয়ানো বা কাপড় দেওয়া, কিংবা একজন দাস মুক্ত করা। যে পারবে না, তার জন্য ৩ দিন রোজা।"
+          },
+          {
+            "en": "The commentators also relay stories of its occasion, none with a grading. Ibn Jurayj says he was told it concerned Abu Bakr (RA) and Mistah (RA), whose story is told at 24:22. Al-Qurtubi relays, as something said, that Abu Bakr had sworn not to eat with his guests. Al-Baghawi and al-Qurtubi also name 'Abd Allah ibn Rawaha (RA) and his sister's husband, Bashir ibn an-Nu'man (RA), to whom he swore he would not speak. Al-Qurtubi ends with 'Allah knows best', and nothing in this article rests on these reports.",
+            "bn": "নাযিলের উপলক্ষ নিয়ে তাফসীরকারেরা কয়েকটি ঘটনাও বলেন, কোনোটির মান জানান না। ইবন জুরাইজ বলেন, তাঁকে জানানো হয়েছে, আয়াতটি আবু বকর (রাঃ) ও মিসতাহ (রাঃ)-কে নিয়ে। সে ঘটনা আছে ২৪:২২ আয়াতের আলোচনায়। কুরতুবী 'বলা হয়' বলে আনেন, আবু বকর (রাঃ) মেহমানদের সঙ্গে না খাওয়ার কসম খেয়েছিলেন। বাগাভী ও কুরতুবী আরও নাম করেন আবদুল্লাহ ইবন রাওয়াহা (রাঃ) ও তাঁর বোনের স্বামী বাশীর ইবন নু'মান (রাঃ)-এর, যাঁর সঙ্গে তিনি কথা না বলার কসম খেয়েছিলেন। কুরতুবী শেষ করেন 'আল্লাহই ভালো জানেন' বলে। এ লেখার কিছুই এসব বর্ণনার উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Swearer Really Meant",
+          "bn": "কসমের আড়ালের নিয়ত"
+        },
+        "p": [
+          {
+            "en": "Wa Allahu sami'un 'alim. At-Tabari applies both names to the oath. Allah hears the swearer say, by Allah, I will not do good, nor be mindful, nor mend between people, and He knows what is aimed at by it, whether good or something else. At-Tabari takes this ending as a warning, since nothing spoken or hidden escapes Him. As-Sa'di finds the same caution in it: your deeds and intentions are already known with Him. Al-Qurtubi is brief: He hears what His servants say and knows their intentions.",
+            "bn": "ওয়াল্লাহু সামীউন আলীম। দুটি নামকেই তাবারী কসমের সঙ্গে মেলান। কসমকারী বলে, আল্লাহর কসম, ভালো কাজ করব না, তাকওয়া রাখব না, মানুষকে মেলাব না। আল্লাহ তা শোনেন। আর এর পেছনে সে কী চায়, ভালো না অন্য কিছু, তা-ও জানেন। তাবারীর কাছে এ সমাপ্তি সতর্কবাণী, কারণ বলা বা লুকানো কিছুই আল্লাহর অজানা থাকে না। সা'দীও এতে একই সতর্কতা দেখেন: তোমাদের আমল আর নিয়তের খবর তাঁর কাছে আগে থেকেই আছে। কুরতুবী বলেন অল্প কথায়: বান্দারা যা বলে তিনি শোনেন, যা নিয়ত করে তা জানেন।"
+          },
+          {
+            "en": "The next verse, 2:225, turns to the unmeant oath, and 2:227 closes on these same names. In daily life the excuse often comes without a formal oath: I said I would never call him, I promised to stay out of it. The verse asks that His name never stand between a person and a kindness, a duty or a peace that could be made. It speaks to believers about their own oaths. It gives no leave to treat promises lightly, and it is not a charge to press against someone else.",
+            "bn": "পরের আয়াত ২:২২৫ ফেরে অনিচ্ছায় মুখে আসা কসমের দিকে, আর ২:২২৭ শেষ হয় এই একই দুই নামে। রোজকার জীবনে অজুহাতটা অনেক সময় আসে আনুষ্ঠানিক কসম ছাড়াই: বলেছি ওকে আর ফোন করব না, কথা দিয়েছি এসবে জড়াব না। আয়াতটি চায়, আল্লাহর নাম যেন কোনো দয়া, দায়িত্ব বা সম্ভাব্য মিলমিশের পথে না দাঁড়ায়। কথাটা মুমিনদের উদ্দেশে, তাদের নিজেদের কসম নিয়ে। ওয়াদাকে হালকা করে দেখার অনুমতি এতে নেই, আর অন্য কারও বিরুদ্ধে তোলার অভিযোগও এটি নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "2:226": {
     "sections": [
       {

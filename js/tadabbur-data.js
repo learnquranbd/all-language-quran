@@ -59253,6 +59253,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When danger presses, pray in whatever way is open to you; when it passes, return to the full prayer and thank Allah for teaching you both.",
     "lessonBn": "বিপদ চেপে ধরলে যেভাবে পারেন সেভাবেই সালাত পড়ুন; বিপদ কেটে গেলে পূর্ণ সালাতে ফিরে আসুন, আর দুটোই শেখানোর জন্য আল্লাহর শুকরিয়া করুন।"
+  },
+  "2:224": {
+    "reflectionEn": "In a hot moment you swore you would never help him again, never step into that quarrel again. Weeks later the chance comes, and the answer is ready: I can't, I swore by Allah. It sounds pious. The verse takes that sentence apart. Allah's name was never meant to stand between you and a good deed, or between two people who need someone to mend things. When the oath and the good pull in different directions, He turns you towards the good, and elsewhere the Qur'an gives a way to expiate the oath. He hears the words I say, and He knows what I was protecting when I said them. Was it His name, or my pride?",
+    "reflectionBn": "রাগের মাথায় কসম খেয়ে বসলেন: ওকে আর কোনোদিন সাহায্য করব না, ওদের ঝগড়ায় আর কখনো ঢুকব না। কয়েক সপ্তাহ পর সুযোগটা এল, আর জবাবও তৈরি: পারব না, আল্লাহর নামে কসম খেয়েছি। শুনতে বেশ পরহেজগারির মতো লাগে। আয়াতটি ঠিক এই কথাটাই খুলে দেখায়। আল্লাহর নাম কখনো আপনার আর ভালো কাজের মাঝখানে দেয়াল হওয়ার জন্য নয়, এমন দুজন মানুষের মাঝখানেও নয়, যাদের মিলিয়ে দেওয়ার জন্য কাউকে দরকার। কসম একদিকে টানলে আর ভালো কাজ অন্যদিকে টানলে তিনি আপনাকে ভালোর দিকেই ফেরান, আর কসমের কাফফারার পথ কুরআন অন্য জায়গায় বলে দিয়েছে। আমার মুখের কথা তিনি শোনেন, আর কথাটা বলার সময় আমি আসলে কী বাঁচাতে চাইছিলাম তা-ও জানেন। সেটা কি তাঁর নাম ছিল, নাকি আমার অহংকার?",
+    "pointsEn": [
+      "What good have I closed off by saying I would never do it again, and is it time to open it?",
+      "When I refuse someone, do I ever lean on religious words so that nobody can argue with me?",
+      "Which two people near me are waiting for someone to help them make peace, and what have I told myself to stay out of it?",
+      "How often do I say 'by Allah' in an ordinary day, and does His name still carry weight on my tongue?",
+      "If what I truly meant by my last angry vow were laid bare, what would it show?"
+    ],
+    "pointsBn": [
+      "'আর কখনো করব না' বলে কোন ভালো কাজের দরজা আমি নিজেই বন্ধ করে রেখেছি? সেটা খোলার সময় কি হয়েছে?",
+      "কাউকে ফিরিয়ে দেওয়ার সময় আমি কি কখনো ধর্মের কথার আড়াল নিই, যাতে কেউ আর তর্ক করতে না পারে?",
+      "আমার কাছের কোন দুজন মানুষ অপেক্ষায় আছে, কেউ এসে তাদের মিলিয়ে দেবে? দূরে থাকার জন্য আমি নিজেকে কী বুঝিয়ে রেখেছি?",
+      "সাধারণ একটা দিনে আমি কতবার 'আল্লাহর কসম' বলি? আমার মুখে তাঁর নামের ওজন কি এখনো আছে?",
+      "রাগের মাথায় করা আমার শেষ প্রতিজ্ঞার আসল উদ্দেশ্যটা যদি সামনে খুলে ধরা হতো, কী দেখা যেত?"
+    ],
+    "lessonEn": "Never let an oath or a grudge keep you from good or from making peace; if you have sworn against good, the Prophet ﷺ taught to do the better thing and expiate the oath.",
+    "lessonBn": "কোনো কসম বা রাগ যেন আপনাকে ভালো কাজ আর মিলমিশ থেকে আটকে না রাখে। ভালোর বিরুদ্ধে কসম খেয়ে থাকলে নবী ﷺ শিখিয়েছেন ভালোটাই করতে, আর কসমের কাফফারা দিতে।"
   }
 };
 
