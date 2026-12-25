@@ -64033,6 +64033,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do your part in full, and when it is done, leave the outcome where Allah has placed it and walk on with a quiet heart.",
     "lessonBn": "নিজের কাজটুকু পুরোপুরি করুন। কাজ শেষ হলে ফলটা আল্লাহ যেখানে রেখেছেন সেখানেই থাকতে দিন, আর শান্ত মনে সামনে এগিয়ে যান।"
+  },
+  "15:18": {
+    "reflectionEn": "The sky is guarded, and still something creeps up to listen. It is not after gold. It wants a word, one scrap of talk that was never meant for it, and a bright flame goes after it. Why would anyone risk burning for a single word? Because one true word is worth a great deal to a liar. Wrap a hundred inventions around it, wait for the one thing to come true, and people will believe all the rest. The word itself was not false. It was stolen, and then it was used. I look at my own talk in that light. How much of what I repeat was only overheard? And when I say one thing that is plainly true, what am I carrying in behind it?",
+    "reflectionBn": "আকাশে পাহারা, তবু কেউ একজন চুপিচুপি উঠে আসে কান পাততে। সোনাদানা তার চাই না। সে চায় একটা কথা, এমন আলাপের এক টুকরো যা তার জন্য ছিলই না। আর উজ্জ্বল এক শিখা তার পিছু নেয়। একটা কথার জন্য কেউ পুড়ে যাওয়ার ঝুঁকি নেয় কেন? কারণ মিথ্যুকের কাছে একটা সত্য কথার দাম অনেক। তার চারপাশে একশোটা বানানো কথা জড়িয়ে দাও, সত্যটুকু ফলে যাওয়ার অপেক্ষা করো, বাকি সবটাও লোকে বিশ্বাস করে নেবে। কথাটা নিজে মিথ্যা ছিল না। তাকে চুরি করা হয়েছে, তারপর কাজে লাগানো হয়েছে। এই আলোয় নিজের কথাবার্তার দিকে তাকাই। যা বলে বেড়াই, তার কতটুকু শুধু কানে এসেছিল? আর যখন একটা খাঁটি সত্য বলি, তার আড়ালে আর কী পার করে দিই?",
+    "pointsEn": [
+      "What did I repeat this week that I had only overheard, and was it mine to pass on?",
+      "When did I last use one true detail to make a guess or an exaggeration sound certain?",
+      "Whom do I believe about everything because they were once right about something?",
+      "What am I trying to find out about my future that I could simply leave with Allah?",
+      "When something alarming spreads, do I stop and look carefully, or do I run with the crowd?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে এমন কী বলে বেড়িয়েছি যা শুধু কানে এসেছিল? কথাটা কি আমার বলার ছিল?",
+      "শেষ কবে একটা সত্য তথ্যের জোরে নিজের অনুমান বা বাড়াবাড়িকে নিশ্চিত কথা বলে চালিয়েছি?",
+      "কোনো একটা ব্যাপারে একবার ঠিক বলেছিল বলে কার সব কথাই আমি বিশ্বাস করি?",
+      "নিজের ভবিষ্যৎ নিয়ে এমন কী জানতে চাইছি, যা আল্লাহর হাতে ছেড়ে দিলেই চলে?",
+      "ভয়ের কোনো খবর ছড়ালে আমি কি থেমে ভালো করে দেখি, নাকি ভিড়ের সঙ্গে ছুটি?"
+    ],
+    "lessonEn": "One true word does not vouch for the words around it: do not repeat what you only overheard, weigh the whole of what you are told, and leave the hidden with Allah.",
+    "lessonBn": "একটা কথা সত্য হলেই তার আশপাশের সব কথা সত্য হয়ে যায় না। শুধু কানে আসা কথা বলে বেড়াবেন না, যা শোনেন তার পুরোটা যাচাই করুন, আর গায়েবের বিষয় আল্লাহর কাছেই থাকতে দিন।"
   }
 };
 

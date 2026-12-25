@@ -1315,6 +1315,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Guarded Sky",
+          "bn": "পাহারা দেওয়া আকাশের পরে"
+        },
+        "p": [
+          {
+            "en": "Illa mani-staraqa as-sam'a fa-atba'ahu shihabun mubin: except whoever steals a hearing, and a clear flame follows him. The seven Arabic words lean on the verses before them. In 15:16 Allah set great stars in the sky and adorned it for those who look. In 15:17 He guarded it from every outcast devil. This verse names what the guard is up against: a thief who comes for words.",
+            "bn": "ইল্লা মানিসতারাকাস সাম'আ ফাআতবাআহু শিহাবুম মুবীন: তবে কেউ চুরি করে শুনলে উজ্জ্বল এক শিখা তার পিছু নেয়। আরবি সাতটি শব্দ, দাঁড়িয়ে আছে আগের আয়াতগুলোর উপর। ১৫:১৬ আয়াতে আল্লাহ আকাশে বড় বড় তারা বসিয়েছেন, যারা তাকায় তাদের জন্য তা সাজিয়েছেন। ১৫:১৭ আয়াতে প্রত্যেক বিতাড়িত শয়তান থেকে তাকে রক্ষা করেছেন। আর এ আয়াত বলে, পাহারাটা কার বিরুদ্ধে: এমন এক চোর, যে আসে কথা চুরি করতে।"
+          },
+          {
+            "en": "The first word, illa, is read in two ways. At-Tabari, al-Baghawi and al-Qurtubi, in the gloss he gives first, take it as but: a new statement after the guarding, not a piece cut out of it. Al-Qurtubi then adds, with it is said, that it is a true exception: the sky is guarded from them, except that a thief may catch some news of it other than revelation. Of revelation they hear nothing, he says, because of 26:212. The reflection on 37:10 sets out a similar pair for its own verse.",
+            "bn": "প্রথম শব্দ ইল্লা, আর তা পড়া হয়েছে দুইভাবে। তাবারী, বাগাভী আর প্রথম ব্যাখ্যায় কুরতুবী একে ধরেন 'কিন্তু' অর্থে: পাহারার কথার পর এ এক নতুন কথা, তার ভেতর থেকে কেটে নেওয়া অংশ নয়। এরপর কুরতুবী 'বলা হয়' দিয়ে আরেকটি মত আনেন। সে মতে এ সত্যিকারের ব্যতিক্রম: আকাশ তাদের থেকে সুরক্ষিত, তবে কোনো চোর ওহি ছাড়া আকাশের অন্য কিছু খবর ধরে ফেলতে পারে। ওহির কিছুই তারা শোনে না, দলিল হিসেবে তিনি আনেন ২৬:২১২। ৩৭:১০ আয়াতের আলোচনায় সেখানকার জন্য এমনই দুটি মত আছে।"
+          },
+          {
+            "en": "At-Tabari stays with the small word a little longer. Some grammarians of Basra, he reports, called this an exception from outside, like the saying I complain of nothing but good, which means: but I do mention something good. Others objected that illa in the sense of but does the work of but by itself and needs no unspoken verb supplied. He does not say here which side he prefers. Both hear but in the word, and so does his own gloss: but some of the devils may steal a hearing of what takes place in the sky.",
+            "bn": "ছোট শব্দটি নিয়ে তাবারী আরেকটু থামেন। তিনি জানান, বসরার কয়েকজন ব্যাকরণবিদ একে বলতেন বাইরে থেকে আনা ব্যতিক্রম। উদাহরণ দিতেন এই কথা: ভালো ছাড়া আমার কোনো অভিযোগ নেই, মানে, তবে ভালো কিছুর কথা বলি। অন্যরা আপত্তি করতেন: ইল্লা যখন 'কিন্তু' অর্থে আসে, তখন নিজেই 'কিন্তু'-র কাজ করে, আলাদা কোনো উহ্য ক্রিয়া বসাতে হয় না। কোন পক্ষ ঠিক, তাবারী এখানে তা বলেন না। দুই পক্ষই ইল্লায় 'কিন্তু' শোনেন। তাবারীর নিজের ব্যাখ্যাও তা-ই: কিন্তু আসমানে যা ঘটে, কিছু শয়তান তার কথা চুরি করে শুনে ফেলতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taken in Secret, at Speed",
+          "bn": "চুপিচুপি, চোখের পলকে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di explains the stealing by its manner. At some times, he says, some of the devils may steal a hearing bi-khufya wa-khtilas, in secret and by snatching. Al-Muyassar speaks the same way: whoever snatches a hearing, at some times, from the speech of the highest assembly. Al-Qurtubi measures what is taken and calls it al-khatfa al-yasira, the slight snatch. The three glosses keep the thief small. He gets a scrap, now and then, of a conversation that was never addressed to him.",
+            "bn": "চুরিটা কেমন, সা'দী তা বোঝান তার ধরন দিয়ে। তিনি বলেন, কোনো কোনো সময় কিছু শয়তান শোনা কথা চুরি করতে পারে বিখুফইয়া ওয়াখতিলাস, গোপনে আর ছোঁ মেরে। মুয়াসসারের কথাও তেমন: কোনো কোনো সময় যে ঊর্ধ্বজগতের ফেরেশতাদের কথা থেকে কিছু ছোঁ মেরে শুনে নেয়। কতটুকু নেয়, কুরতুবী তার মাপ দেন: আল-খাতফা আল-ইয়াসিরা, সামান্য এক ছোঁ। তিনটি ব্যাখ্যাতেই চোরটা ছোট হয়ে যায়। যে আলাপ তাকে উদ্দেশ করে ছিলই না, মাঝেমধ্যে তার এক টুকরো সে পায়।"
+          },
+          {
+            "en": "At-Tabari lets earlier voices explain the phrase through its twin in 37:10. Qatada and ad-Dahhak each say it is like the words there, except one who snatches the snatch, and a report from Ibn 'Abbas (RA) says the devil wanted to grab the hearing. So the theft is quick as well as hidden. Al-Qurtubi, mentioning al-Hasan and Ibn 'Abbas, adds how fast the goods move: when devils hear something that is not revelation, they throw it to the soothsayers in less than the blink of an eye, and then the flames come after them.",
+            "bn": "তাবারী আগের যুগের মানুষদের কথা আনেন, যাঁরা বাক্যটি বোঝান ৩৭:১০ আয়াতের জোড়া বাক্য দিয়ে। কাতাদা আর দাহহাক দুজনেই বলেন, এ সেই কথারই মতো: তবে যে ছোঁ মেরে কিছু নেয়। ইবন আব্বাস (রাঃ)-এর একটি বর্ণনায় আছে, শয়তান শোনা কথাটা ছিনিয়ে নিতে চেয়েছিল। চুরিটা তাহলে শুধু গোপন নয়, দ্রুতও। হাসান আর ইবন আব্বাসের নাম করে কুরতুবী জানান মাল কত তাড়াতাড়ি হাতবদল হয়: ওহি নয় এমন কিছু শুনলে শয়তানেরা চোখের পলক পড়ার আগেই তা গণকদের দিকে ছুড়ে দেয়, তারপর শিখা তাদের পিছু নেয়।"
+          },
+          {
+            "en": "From where does he listen? Ma'arif al-Qur'an says the first thing these verses prove is that the devils have no access to the heavens. They could still hear a little by stealth, it explains, but from outside, sitting in ambush like thieves; the fuller case, with the clouds, is at 72:9. Ibn Kathir says why the watch was set. The flames guard the sky against rebellious devils, so that they do not listen to the highest assembly. If any of them pushes forward to steal a hearing, a clear flame comes to him and destroys him.",
+            "bn": "চোর শোনে কোথা থেকে? মাআরিফুল কুরআন বলে, এ আয়াতগুলো থেকে প্রথম যে কথাটা প্রমাণ হয় তা হলো, আসমানে শয়তানদের ঢোকার পথ নেই। তবু তারা চুপিচুপি একটু-আধটু শুনতে পারত, তবে বাইরে থেকে, চোরের মতো ওত পেতে। মেঘের প্রসঙ্গসহ বিস্তারিত কথা আছে ৭২:৯ আয়াতে। পাহারা কেন বসানো হলো, তা বলেন ইবন কাসীর। শিখাগুলো অবাধ্য শয়তানদের থেকে আসমানকে পাহারা দেয়, যাতে তারা ঊর্ধ্বজগতের ফেরেশতাদের কথা শুনতে না পারে। তাদের কেউ কথা চুরি করতে এগিয়ে এলে স্পষ্ট এক শিখা এসে তাকে ধ্বংস করে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clear Itself, or Clearly Marking",
+          "bn": "নিজে উজ্জ্বল, নাকি দাগে স্পষ্ট"
+        },
+        "p": [
+          {
+            "en": "Fa-atba'ahu, al-Qurtubi says, means that it reached him and caught up with him. What catches him is a shihab. Al-Baghawi defines the word as a blaze of fire. Al-Qurtubi gives a shining star, says it was called a shihab because its gleam resembles fire, and cites a line of Dhu ar-Rumma that pictures a star on the trail of a rebel devil in the black of night. This reflection draws no claim from these glosses about what falling stars are or why they fall.",
+            "bn": "কুরতুবী বলেন, ফাআতবাআহু মানে শিখাটি তার নাগাল পেয়ে তাকে ধরে ফেলল। যা তাকে ধরে, তার নাম শিহাব। বাগাভীর সংজ্ঞায় শিহাব আগুনের শিখা। কুরতুবী বলেন দীপ্তিমান তারা, আর তার ঝলক আগুনের মতো বলেই এ নাম। তিনি যুর রুম্মাহর একটি চরণও আনেন, যেখানে রাতের অন্ধকারে এক তারা অবাধ্য শয়তানের পিছু নিয়েছে। ছুটন্ত তারা আসলে কী, কেন ছোটে, এসব ব্যাখ্যা থেকে এ লেখা তেমন কোনো দাবি টানে না।"
+          },
+          {
+            "en": "Then comes mubin, clear, and two commentators look at it from different ends. For as-Sa'di the flame is clear in itself, bayyin munir, plain and giving light. For at-Tabari it is clear by what it leaves behind: yabinu atharuhu fihi, its mark shows on him, either by crippling and ruining him or by burning him. One looks at the flame, the other at the thief. Does it also kill? In al-Qurtubi, Ibn 'Abbas says it wounds, burns and cripples but does not kill, while al-Hasan and a group say it kills. More on that is at 37:10.",
+            "bn": "এরপর মুবীন, স্পষ্ট। দুজন তাফসীরকার শব্দটিকে দেখেন দুই দিক থেকে। সা'দীর কাছে শিখাটি নিজেই স্পষ্ট, বাইয়িন মুনীর, পরিষ্কার আর আলো-ছড়ানো। তাবারীর কাছে তা স্পষ্ট তার রেখে যাওয়া চিহ্নে: ইয়াবীনু আসারুহু ফীহি, চোরের গায়ে তার দাগ ফুটে ওঠে, হয় তাকে পঙ্গু আর অকেজো করে, নয়তো পুড়িয়ে। একজন তাকান শিখার দিকে, অন্যজন চোরের দিকে। শিখা কি মেরেও ফেলে? কুরতুবীর বর্ণনায় ইবন আব্বাস বলেন, তা জখম করে, পোড়ায়, পঙ্গু করে, কিন্তু মারে না। হাসান ও একদল বলেন, মারে। এ নিয়ে আরও কথা আছে ৩৭:১০ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wings Above, Thieves Below",
+          "bn": "উপরে ডানা, নিচে চোর"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir points out that al-Bukhari gave a hadith in explaining this very verse: Sahih al-Bukhari 4701, from Abu Hurayra (RA). In summary, when Allah decrees a matter in heaven the angels beat their wings in submission, and when their fear lifts they say that what their Lord said is the truth. Thieves of hearing, one above another, catch it and pass it down until it reaches a sorcerer, and a flame may burn one of them before he hands it on, or reach him only after. The sorcerer tells a hundred lies with it, and people believe him because of the one word heard from the sky.",
+            "bn": "ইবন কাসীর ধরিয়ে দেন, ঠিক এই আয়াতের তাফসীরেই বুখারী একটি হাদীস এনেছেন: সহীহ বুখারী ৪৭০১, আবু হুরায়রা (রাঃ) থেকে। সংক্ষেপে কথাটা এই: আল্লাহ আসমানে কোনো বিষয়ের ফয়সালা করলে ফেরেশতারা নত হয়ে ডানা ঝাপটান, আর ভয় কেটে গেলে বলেন, তাঁদের রব যা বলেছেন তা সত্য। একজনের উপর আরেকজন থাকা চোরেরা তা শুনে ফেলে, আর নিচে নামাতে নামাতে পৌঁছে দেয় এক জাদুকরের কাছে; শিখা কখনো তাদের একজনকে পোড়ায় কথাটা হাতবদলের আগেই, কখনো তার নাগাল পায় পরে। জাদুকর তার সঙ্গে একশো মিথ্যা বলে, আর আসমান থেকে শোনা ওই একটি কথার কারণে লোকে তাকে বিশ্বাস করে।"
+          },
+          {
+            "en": "Read slowly, the report sets two kinds of listener side by side. Above are angels whose hearts are seized by fear when their Lord speaks, and who, when it lifts, call His word the truth. Just beneath are listeners who heard the same matter and felt only its price. That contrast is our own reading. Al-Baghawi also brings the narration of 'A'isha (RA) about angels speaking in the clouds, which is at 72:9, and what the Prophet ﷺ said of the soothsayers themselves is at 26:222.",
+            "bn": "ধীরে পড়লে দেখা যায়, বর্ণনাটি দুই রকম শ্রোতাকে পাশাপাশি দাঁড় করায়। উপরে ফেরেশতারা। রব কথা বললে তাঁদের অন্তর ভয়ে ভরে যায়, আর ভয় কাটলে তাঁরা সে কথাকে বলেন সত্য। ঠিক নিচেই আরেক দল, একই বিষয় শুনে যারা টের পায় শুধু তার বাজারদর। এই তুলনা আমাদের নিজেদের পাঠ। মেঘে ফেরেশতাদের আলাপ নিয়ে আয়েশা (রাঃ)-এর বর্ণনাও বাগাভী এখানে আনেন, সেটি আছে ৭২:৯ আয়াতে। আর গণকদের নিয়ে নবী ﷺ যা বলেছেন, তা আছে ২৬:২২২ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Comes Back Still Blazing",
+          "bn": "জ্বলতে জ্বলতেই ফিরে আসে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari carries a report from Ibn 'Abbas (RA), through al-A'mash and Sa'id ibn Jubayr. The devils climb in bands to steal a hearing. One rebel breaks away and rises above the rest, and the flame is thrown at him. It strikes his forehead, or his side, or wherever Allah wills, and he catches fire. He comes back to his companions still blazing and tells them: the matter was such and such. They carry it off to their brothers among the soothsayers.",
+            "bn": "তাবারী ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আনেন, আ'মাশ ও সাঈদ ইবন জুবাইরের সূত্রে। শয়তানেরা দল বেঁধে উপরে ওঠে, কথা চুরি করতে। তাদের মধ্যে এক অবাধ্য শয়তান দল ছেড়ে আরও উপরে উঠে যায়, তখন তার দিকে শিখা ছোড়া হয়। তা লাগে তার কপালে, কিংবা পাঁজরে, কিংবা আল্লাহ যেখানে চান। সে জ্বলে ওঠে। জ্বলতে জ্বলতেই সঙ্গীদের কাছে ফিরে এসে বলে: ব্যাপারটা ছিল এই, এই। তারা তা নিয়ে ছোটে তাদের ভাই গণকদের কাছে।"
+          },
+          {
+            "en": "Then the word is padded. In at-Tabari's wording they add to it many times as much in lies. In al-Qurtubi's they add nine, and the sum is spelled out: the word is true and the nine are false. When people see one thing they said come about, they believe them in every lie that came with it. This is a Companion's account, and neither commentary grades it. Its nine is not the hundred of the hadith, but the proportion is alike: a little truth, with a great deal leaning on it.",
+            "bn": "এরপর কথাটাকে ফাঁপানো হয়। তাবারীর বর্ণনায় তারা তাতে বহুগুণ মিথ্যা জুড়ে দেয়। কুরতুবীর বর্ণনায় জোড়ে নয়টি, আর হিসাবটাও খুলে বলা আছে: কথাটি সত্য, নয়টি মিথ্যা। তাদের বলা একটা কিছু ঘটতে দেখলেই লোকে সঙ্গের সব মিথ্যাও বিশ্বাস করে বসে। এ একজন সাহাবীর বক্তব্য, আর দুই তাফসীরের কোনোটিই এর মান বলে না। এখানকার নয় আর হাদীসের একশো এক নয়, তবে অনুপাতটা একই রকম: সামান্য সত্য, আর তার গায়ে হেলান দেওয়া একগাদা মিথ্যা।"
+          },
+          {
+            "en": "Al-Baghawi's own description can stand beside this. The devils mount one on another up to the nearest heaven, he says, and steal a hearing from the angels. Then they are pelted, and what is thrown at them never misses. Some of them it kills. Some it burns on the face, the side, the hand, or wherever Allah wills, and some it cripples. His list, then, has room both for the thief who comes back burning and for the one who does not come back at all.",
+            "bn": "এর পাশে রাখা যায় বাগাভীর নিজের বর্ণনা। তিনি বলেন, শয়তানেরা একজনের উপর আরেকজন চড়ে নিকটতম আসমান পর্যন্ত ওঠে, আর ফেরেশতাদের কাছ থেকে কথা চুরি করে শোনে। তখন তাদের দিকে ছোড়া হয়, আর যা ছোড়া হয় তা কখনো লক্ষ্য ফসকায় না। কাউকে তা মেরে ফেলে। কাউকে পোড়ায় মুখে, পাঁজরে, হাতে, কিংবা আল্লাহ যেখানে চান। আর কাউকে পঙ্গু করে দেয়। তাঁর তালিকায় তাহলে দুজনেরই জায়গা আছে: যে চোর জ্বলতে জ্বলতে ফিরে আসে, আর যে আর ফেরেই না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Struck Before Telling, or After",
+          "bn": "বলার আগে, নাকি বলার পরে"
+        },
+        "p": [
+          {
+            "en": "If the flame kills, does it kill before the word is handed on, or after? Al-Qurtubi gives two answers and credits al-Mawardi. On the first, the devils are killed before they can pass on what they stole. Then no news of the sky reaches anyone but the prophets, and that is why soothsaying was cut off. On the second, they are killed after passing it to others of the jinn, and that is why they go back to stealing: if nothing ever got through, the theft would have stopped, and the burning with it.",
+            "bn": "শিখা যদি মেরেই ফেলে, তবে কখন? কথাটা হাতবদল হওয়ার আগে, নাকি পরে? কুরতুবী দুটি উত্তর দেন, মাওয়ার্দীর বরাতে। প্রথম মতে, চুরি করা কথা অন্যকে দেওয়ার আগেই শয়তানেরা মারা পড়ে। তাহলে নবীগণ ছাড়া আর কারও কাছে আসমানের খবর পৌঁছায় না, আর এ কারণেই গণকদের কারবার বন্ধ হয়ে যায়। দ্বিতীয় মতে, তারা মারা পড়ে অন্য জ্বিনদের কথাটা দিয়ে দেওয়ার পর। এ কারণেই তারা বারবার চুরি করতে ফেরে। কিছুই যদি না পৌঁছাত, তবে চুরিও থেমে যেত, পোড়াও থেমে যেত।"
+          },
+          {
+            "en": "Al-Qurtubi calls the first answer the sounder. The hadith summed up above, which does not say that the thief dies, allows both moments: the flame may burn him before he conveys the news, or may not overtake him till he has conveyed it. Ibn Kathir and al-Muyassar mention the word that gets through; as-Sa'di names both, and says that when the thief is caught first, the news of the sky is cut off from the earth. The question is left here as they left it.",
+            "bn": "কুরতুবী প্রথম উত্তরটিকে বেশি সঠিক বলেন। উপরের হাদীসে চোরের মৃত্যুর কথা নেই, তবে দুই সময়ই সেখানে আছে: কখনো খবর দেওয়ার আগেই শিখা তাকে পোড়ায়, কখনো ধরার আগেই সে খবরটা দিয়ে ফেলে। যে কথা পার হয়ে যায়, ইবন কাসীর আর মুয়াসসার তার উল্লেখ করেন। সা'দী বলেন দুটোই, আর জানান, চোর আগে ধরা পড়লে আসমানের খবর জমিনে আর আসে না। প্রশ্নটা তাঁরা যেখানে রেখেছেন, এখানেও সেখানেই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Look First, He Told Them",
+          "bn": "তিনি বললেন, আগে তাকাও"
+        },
+        "p": [
+          {
+            "en": "Two commentators pass on a story of how people below took it. Al-Baghawi has it from Ya'qub ibn 'Utba and al-Qurtubi from ash-Sha'bi, and the man consulted has a different name in each. The outline is the same: people took fright at the throwing of stars and went to a man of Thaqif, who told them to look first. If these were the stars they knew, it was the end of the world; if not, something new was under way. Neither commentary grades its report, so it is told here only as a memory of that time.",
+            "bn": "নিচের মানুষ ব্যাপারটা কীভাবে নিয়েছিল, দুজন তাফসীরকার তার একটা কাহিনি শোনান। বাগাভী আনেন ইয়াকুব ইবন উতবা থেকে, কুরতুবী শা'বী থেকে। যাঁর কাছে পরামর্শ চাওয়া হয়েছিল, দুই জায়গায় তাঁর নাম দুই রকম। মূল কথা একই: আকাশে তারা ছোড়া হচ্ছে দেখে মানুষ ভয় পায়, আর যায় সাকীফ গোত্রের এক লোকের কাছে। তিনি বলেন, আগে তাকিয়ে দেখো। এগুলো চেনা তারা হলে দুনিয়ার শেষ, না হলে নতুন কিছু ঘটছে। কোনো তাফসীরই নিজের বর্ণনার মান বলে না, তাই এখানে তা বলা হলো শুধু সেই সময়ের স্মৃতি হিসেবে।"
+          },
+          {
+            "en": "Al-Qurtubi also quotes az-Zajjaj, who counts this pelting among the signs of the Prophet ﷺ that appeared after his birth, and argues from verse: the old poets never spoke of it, nor likened a swift thing to it as they did to lightning and to a flood. Al-Baghawi too says no Arab poet mentioned it before the Prophet's time. That is one side of a dispute. Al-Qurtubi says here that most hold there was pelting before the mission, and 72:8 sets out both sides.",
+            "bn": "কুরতুবী যাজ্জাজের কথাও আনেন। তাঁর মতে এই শিখা ছোড়া নবী ﷺ-এর সেসব নিদর্শনের একটি, যা তাঁর জন্মের পর দেখা দেয়। যুক্তিটা তিনি টানেন কবিতা থেকে: পুরোনো কবিরা এর কথা কখনো বলেননি, দ্রুত কিছুকে বিদ্যুৎ বা ঢলের সঙ্গে তুলনা করলেও এর সঙ্গে করেননি। বাগাভীও বলেন, নবী ﷺ-এর যুগের আগে কোনো আরব কবি এর উল্লেখ করেননি। এ হলো মতভেদের এক পক্ষ। কুরতুবী এখানেই জানান, বেশির ভাগের মতে নবুয়তের আগেও শিখা ছোড়া হতো। দুই পক্ষের কথা আছে ৭২:৮ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What One True Word Buys",
+          "bn": "একটা সত্য কথার বাজারদর"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes his note on what the stolen word is used for. The devil's ally takes it up, tells a hundred lies along with it, and points to that one word heard from the sky as his proof. The word was not invented, and that is exactly its use. In the hadith the people do the rest. They check one thing, find it right, and ask, didn't he tell us? Nobody asks what else he told them, or how much of it came to nothing.",
+            "bn": "চুরি করা কথাটা কী কাজে লাগে, সা'দী তাঁর আলোচনা শেষ করেন সেখানে। শয়তানের দোসর কথাটা তুলে নেয়, তার সঙ্গে একশো মিথ্যা বলে, আর প্রমাণ হিসেবে দেখায় আসমান থেকে শোনা ওই একটি কথা। কথাটা বানানো নয়, আর ঠিক সেখানেই তার দাম। হাদীসে বাকি কাজটা করে মানুষ নিজেরাই। তারা একটা জিনিস মিলিয়ে দেখে, ঠিক পায়, আর বলে: সে কি আমাদের বলেনি? সে আর কী কী বলেছিল, তার কতটা ফলেনি, সে কথা কেউ তোলে না।"
+          },
+          {
+            "en": "I know a small version of this trade. I open with a fact nobody can deny and let my guess walk in behind it. I hear half a sentence through a door, and by evening it is a story I tell with confidence. The man of Thaqif, as al-Qurtubi has the story, offers a better habit to a frightened crowd: do not rush, look. Weigh each claim by itself, and leave alone what was never said to me.",
+            "bn": "এ কারবারের ছোট একটা রূপ আমারও চেনা। এমন একটা তথ্য দিয়ে শুরু করি যা কেউ অস্বীকার করবে না, আর তার পেছন পেছন নিজের অনুমানটা ঢুকিয়ে দিই। দরজার ওপাশ থেকে আধখানা বাক্য কানে আসে, সন্ধ্যা নাগাদ তা হয়ে যায় জোর গলায় বলা এক গল্প। কুরতুবীর বর্ণনায় সাকীফ গোত্রের সেই মানুষটি ভীত লোকদের ভালো একটা অভ্যাস শেখান: তাড়াহুড়া নয়, তাকিয়ে দেখো। প্রতিটি দাবি আলাদা করে যাচাই করি, আর যে কথা আমাকে বলা হয়নি, তাতে হাত না দিই।"
+          },
+          {
+            "en": "One thing must be said plainly. The verse speaks of devils, in the unseen. It licenses nothing against any living person or community, and nobody may be accused of sorcery or of dealings with jinn on the strength of it. Nor is a falling star a message about anyone: the hadith at 72:9 says it is not thrown for a death or a birth. What the verse leaves me is rest. My future is not on sale anywhere, so I can stop looking for someone to buy it from.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি গায়েবের জগতের শয়তানদের কথা বলে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। এর জোরে কাউকে জাদু করার বা জ্বিনের সঙ্গে কারবারের অপবাদ দেওয়া চলে না। ছুটন্ত তারাও কারও ব্যাপারে কোনো বার্তা নয়: ৭২:৯ আয়াতে উদ্ধৃত হাদীস বলে, কারও মৃত্যু বা জন্মের জন্য তা ছোড়া হয় না। আয়াতটি আমাকে দেয় স্বস্তি। আমার ভবিষ্যৎ কোথাও বিক্রি হয় না। তাই তা কিনতে কারও দরজায় ঘোরা আমি বন্ধ করতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "15:19": {
     "sections": [
       {
