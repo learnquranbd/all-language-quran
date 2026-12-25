@@ -443,6 +443,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "63:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "Pleasing to Eye and Ear",
+          "bn": "চোখ আর কান দুটোই মুগ্ধ"
+        },
+        "p": [
+          {
+            "en": "Wa idha ra'aytahum tu'jibuka ajsamuhum: and when you see them, their forms please you. After their testimony in 63:1, their oaths in 63:2 and their sealed hearts in 63:3, the surah turns to how the hypocrites around the Prophet ﷺ looked and sounded. At-Tabari explains the first clause by their even build and handsome appearance. Al-Qurtubi and al-Muyassar gloss bodies as their bearing and their look. In 22 Arabic words the verse moves from that outside to what stood behind it.",
+            "bn": "ওয়া ইযা রাআইতাহুম তু'জিবুকা আজসামুহুম: তুমি যখন তাদের দেখো, তাদের গড়ন তোমাকে মুগ্ধ করে। ৬৩:১ আয়াতে এসেছে তাদের সাক্ষ্য, ৬৩:২ আয়াতে তাদের কসম, ৬৩:৩ আয়াতে তাদের মোহর পড়া অন্তর। এবার সূরা বলছে, নবী ﷺ-এর চারপাশের সেই মুনাফিকদের দেখতে আর শুনতে কেমন লাগত। তাবারী প্রথম অংশের ব্যাখ্যা করেন তাদের সুঠাম গড়ন আর সুন্দর চেহারা দিয়ে। কুরতুবী আর মুয়াসসার 'দেহ' বলতে বোঝেন তাদের হাবভাব ও বাহ্যিক রূপ। আরবিতে ২২টি শব্দ, আর তাতেই আয়াতটি বাইরের এই রূপ থেকে চলে যায় তার পেছনে যা ছিল সেদিকে।"
+          },
+          {
+            "en": "Then the ear: wa in yaqulu tasma' li-qawlihim, and if they speak, you listen to what they say. Ibn Kathir says they had eloquence and ready tongues, so whoever heard them would lend an ear. Al-Baghawi adds what the listener then supposes: that it is true. As-Sa'di grants that their bodies and their words were both pleasing, and finds the fault elsewhere. Behind them there was nothing of noble character or sound guidance. Good looks and fluent speech are not what the verse blames; it goes on to show what was missing.",
+            "bn": "তারপর কানের পালা। ওয়া ইন ইয়াকূলূ তাসমা' লিকাওলিহিম: তারা কথা বললে তুমি তাদের কথা শোনো। ইবন কাসীর বলেন, তারা ছিল বাকপটু, মুখে কথা লেগেই থাকত, তাই যে শুনত সে-ই কান পাতত। শ্রোতা তখন কী ভেবে বসে, সেটা জুড়ে দেন বাগাভী: ভাবে, কথাটা সত্যি। সা'দী মেনে নেন যে তাদের দেহ আর কথা দুটোই মনকাড়া ছিল। ঘাটতিটা তিনি দেখান অন্য জায়গায়: এসবের পেছনে উন্নত চরিত্র বা সঠিক হেদায়েতের কিছুই ছিল না। সুন্দর চেহারা বা সাবলীল কথাকে আয়াত দোষ দিচ্ছে না। কী ছিল না, এরপর সেটাই সে দেখাচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Zayd Remembered",
+          "bn": "যায়দ (রাঃ)-এর মনে থাকা কথা"
+        },
+        "p": [
+          {
+            "en": "Whom does the verse have in view? Al-Qurtubi and al-Baghawi both relay from Ibn 'Abbas (RA) that 'Abdullah ibn Ubayy was well built and fluent of tongue, and that when he spoke the Prophet ﷺ listened to him. Al-Kalbi, in al-Qurtubi, counts two more men of that time along with him. At-Tabari names no one here, and relays from Ibn Zayd only the words: these are the hypocrites. Every answer stays inside the same group in the Prophet's ﷺ own day.",
+            "bn": "আয়াতে কাদের কথা বলা হচ্ছে? কুরতুবী আর বাগাভী দুজনেই ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, আবদুল্লাহ ইবন উবাই ছিল সুগঠিত দেহের আর সাবলীল ভাষার মানুষ, সে কথা বললে নবী ﷺ তার কথা শুনতেন। কুরতুবীর বর্ণনায় কালবী তার সঙ্গে সে সময়ের আরও দুজনকে ধরেন। তাবারী এখানে কারও নাম নেন না। ইবন যায়দ থেকে শুধু এটুকু আনেন: এরা সেই মুনাফিকরা। প্রতিটি উত্তরই নবী ﷺ-এর যুগের ওই দলটির ভেতরেই থেকে যায়।"
+          },
+          {
+            "en": "One sound report speaks to the wording itself. Zayd ibn Arqam (RA) tells the story of a hard journey in Sahih al-Bukhari 4903, and the narration closes on the phrase about propped timber with a short remark that these were very good-looking men. Sahih Muslim 2772 closes the same way, and al-Qurtubi brings it from Muslim. The published English of al-Bukhari gives the remark to Zayd; it is not a saying of the Prophet ﷺ. So the likeness to wood was not about poor looks. The story itself is told at 63:7, and the turned heads at 63:5, where another line of this report is quoted.",
+            "bn": "আয়াতের শব্দটি নিয়েই একটি সহীহ বর্ণনা আছে। সহীহ বুখারী ৪৯০৩-এ যায়দ ইবন আরকাম (রাঃ) এক কষ্টের সফরের ঘটনা বলেন। বর্ণনাটি শেষ হয় হেলানো কাঠের কথাটিতে এসে, ছোট একটি মন্তব্যে: মানুষগুলো দেখতে ছিল খুব সুন্দর। সহীহ মুসলিম ২৭৭২-ও শেষ হয় একইভাবে, আর কুরতুবী মুসলিম থেকেই তা এনেছেন। বুখারীর প্রকাশিত ইংরেজি অনুবাদে মন্তব্যটি যায়দের বলে উল্লেখ আছে, এটি নবী ﷺ-এর বাণী নয়। তাহলে কাঠের সঙ্গে তুলনাটা খারাপ চেহারার কারণে ছিল না। মূল ঘটনা আছে ৬৩:৭ আয়াতের আলোচনায়। মাথা ঘুরিয়ে নেওয়ার কথা আছে ৬৩:৫ আয়াতে, সেখানে এই বর্ণনার আরেকটি বাক্য উদ্ধৃত হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Timber Against a Wall",
+          "bn": "দেয়ালে হেলানো কাঠ"
+        },
+        "p": [
+          {
+            "en": "Ka'annahum khushubun musannadah: as if they were timbers propped up. Al-Baghawi takes musannadah from the everyday verb asnadtu, I leaned a thing, said when you tilt it against something, here a wall. Then he says what the image leaves out. These are not trees that bear fruit; they are timbers leaned on a wall. The word is recited khushub and also khushb. At-Tabari calls both well-known readings and both eloquent, and says that whichever of them a reciter reads, he is right.",
+            "bn": "কাআন্নাহুম খুশুবুম মুসান্নাদাহ: তারা যেন হেলান দিয়ে রাখা কাঠ। বাগাভী 'মুসান্নাদাহ' শব্দটি ধরেন রোজকার ক্রিয়া 'আসনাদতু' থেকে। কোনো জিনিস কিছুর গায়ে কাত করে রাখলে এ কথা বলা হয়, এখানে সেই কিছুটা হলো দেয়াল। এরপর তিনি বলেন, ছবিটাতে কী নেই। এগুলো ফল দেওয়া গাছ নয়, দেয়ালে ঠেস দেওয়া কাঠ। শব্দটি 'খুশুব' পড়া হয়, আবার 'খুশব'ও পড়া হয়। তাবারীর মতে দুটোই পরিচিত কিরাআত, দুটোই বিশুদ্ধ আরবি, আর কারী যেটিই পড়ুন, ঠিকই পড়েন।"
+          },
+          {
+            "en": "Why timber? Most of the commentaries read here answer: because there is no life or mind in it. At-Tabari says there was no good in them, no understanding and no knowledge; they were images without sense, figures without minds. Al-Qurtubi and al-Baghawi share a line, shapes without spirits and bodies without minds, and al-Qurtubi adds that they neither hear nor grasp. Al-Muyassar names what was absent: faith from their hearts, and understanding and useful knowledge from their minds. Ibn Kathir, after speaking of their fear, calls them forms without meaning.",
+            "bn": "কাঠ কেন? এখানে দেখা বেশির ভাগ তাফসীরের উত্তর: কারণ তাতে প্রাণও নেই, বোধও নেই। তাবারী বলেন, তাদের মধ্যে কোনো কল্যাণ ছিল না, বুঝ ছিল না, জ্ঞানও ছিল না। তারা ছিল বোধহীন ছবি, বুদ্ধিহীন অবয়ব। কুরতুবী আর বাগাভীর কথাটা এক: রূহ ছাড়া আকৃতি, বুদ্ধি ছাড়া দেহ। কুরতুবী যোগ করেন, তারা শোনেও না, বোঝেও না। কী ছিল না, মুয়াসসার তা নাম ধরে বলে: অন্তরে ঈমান ছিল না, মাথায় ছিল না বুঝ আর উপকারী জ্ঞান। তাদের ভয়ের কথা বলার পর ইবন কাসীর তাদের বলেন অর্থহীন আকৃতি।"
+          },
+          {
+            "en": "Al-Qurtubi records a second answer under the words it is said. The timbers meant are ones that have been eaten away, so they are propped up by something else, and nobody knows what is inside them. The first answer looks at wood that is dead; this one looks at wood that is hollow and still passes for sound. It fits a surah that opened, in 63:1, with a true sentence spoken by people who did not mean it.",
+            "bn": "কুরতুবী 'বলা হয়' কথাটি দিয়ে দ্বিতীয় একটি উত্তরও আনেন। এখানে সেই কাঠের কথা বলা হচ্ছে, যা ভেতরে ক্ষয়ে গেছে। তাই তাকে অন্য কিছুর গায়ে ঠেস দিয়ে রাখতে হয়, আর তার ভেতরে কী আছে কেউ জানে না। প্রথম উত্তরের কাঠ মরা। দ্বিতীয় উত্তরের কাঠ ফাঁপা, অথচ দেখে মনে হয় মজবুত। এই সূরার সঙ্গে ছবিটা মানায়। ৬৩:১ আয়াতে সূরা শুরুই হয়েছিল এমন এক সত্য বাক্য দিয়ে, যা বলেছিল এমন লোকেরা, যাদের মনে কথাটা ছিল না।"
+          },
+          {
+            "en": "As-Sa'di hears a third thing, uselessness: there is no benefit in such wood, and all that comes from it is harm. Al-Qurtubi also gives the leaning a sense of its own. They leaned, he says, on their oaths, to keep their lives safe. On that reading the wall is the oath of 63:2, and the people are what rests against it. Dead, hollow, useless, leaning on a word they did not mean: the readings differ in what they stress, and none of them rules out another.",
+            "bn": "সা'দী শোনেন তৃতীয় একটা কথা: অকেজো হওয়া। এমন কাঠে কোনো উপকার নেই, তা থেকে মেলে শুধু ক্ষতি। হেলান দেওয়ার কথাটারও কুরতুবী আলাদা একটা অর্থ দেন। তাঁর ব্যাখ্যায় তারা ঠেস দিয়েছিল নিজেদের কসমের গায়ে, প্রাণ বাঁচানোর জন্য। এভাবে পড়লে দেয়ালটা হলো ৬৩:২ আয়াতের সেই কসম, আর তাতে ভর দিয়ে আছে মানুষগুলো। প্রাণহীন, ফাঁপা, অকেজো, কিংবা মন থেকে না বলা কথায় ঠেস দেওয়া: একেক ব্যাখ্যার জোর একেক জায়গায়, তবে একটি আরেকটিকে বাতিল করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Loose Animal in the Camp",
+          "bn": "শিবিরে ছুটে যাওয়া এক পশু"
+        },
+        "p": [
+          {
+            "en": "Yahsabuna kulla sayhatin 'alayhim: they think every cry is against them. Now the verse goes behind the composed faces. Muqatil and as-Suddi, in al-Qurtubi, give the scene. Someone in the camp calls out that an animal has got loose, or a lost thing is announced, and they suppose they are the ones being sought, because of the fright in their hearts. Ibn Kathir widens it to any event or alarm, and sets beside it 33:19, where fear makes their eyes roll and safety makes their tongues sharp.",
+            "bn": "ইয়াহসাবূনা কুল্লা সাইহাতিন আলাইহিম: প্রতিটি আওয়াজকেই তারা নিজেদের বিরুদ্ধে মনে করে। আয়াত এবার শান্ত মুখগুলোর আড়ালে চলে যায়। দৃশ্যটা কুরতুবী এনেছেন মুকাতিল আর সুদ্দী থেকে। শিবিরে কেউ ডেকে বলল, একটা পশু ছুটে গেছে, কিংবা হারানো কোনো জিনিসের ঘোষণা দিল। অমনি তারা ভাবে, তাদেরই খোঁজা হচ্ছে, কারণ মনে তাদের ভয় ঢুকে আছে। ইবন কাসীর কথাটাকে যেকোনো ঘটনা বা আতঙ্ক পর্যন্ত ছড়িয়ে দেন। পাশে রাখেন ৩৩:১৯ আয়াত, যেখানে ভয় এলে তাদের চোখ উল্টে যায়, আর ভয় কেটে গেলে জিভ হয়ে ওঠে ধারালো।"
+          },
+          {
+            "en": "What was there to fear? At-Tabari points to revelation. They dreaded that Allah would send down something about them that would tear away their cover and expose them, so whenever revelation came to His Messenger ﷺ they supposed it had come for their ruin. Al-Qurtubi records a version set in the mosque, where they took each cry they heard as aimed at them. As-Sa'di speaks of the doubt in their hearts, which they were afraid would be discovered. That dread of being exposed by a surah has its own verse, 9:64.",
+            "bn": "ভয়টা কীসের? তাবারী দেখান ওহির দিকে। তাদের আতঙ্ক ছিল, আল্লাহ তাদের নিয়ে এমন কিছু নাযিল করবেন, যাতে আড়ালটা ছিঁড়ে যাবে আর তারা ধরা পড়ে যাবে। তাই রাসূল ﷺ-এর কাছে যখনই ওহি আসত, তারা ভাবত, এ এসেছে তাদের সর্বনাশের জন্য। কুরতুবী মসজিদের ভেতরের একটি বিবরণও আনেন: সেখানে যে আওয়াজই কানে আসত, তারা ধরে নিত সেটা তাদের উদ্দেশেই। সা'দী বলেন তাদের অন্তরের সন্দেহের কথা, যা ফাঁস হয়ে যাওয়ার ভয় তারা করত। সূরা নাযিল হয়ে সব প্রকাশ করে দেবে, এই ভয় নিয়ে আলাদা আয়াতই আছে: ৯:৬৪।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Enemy Is Whose",
+          "bn": "কে কাকে শত্রু বলছে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi shows two ways to join the next words, hum al-'aduww, they are the enemy. Read straight on, they finish the hypocrites' own thought: everyone behind a cry is, to them, the enemy. Or the thought ends at 'alayhim, against them. They suppose at every cry that they have been noticed and their hypocrisy is known, because, he says, suspicion brings fear. Then Allah begins anew and tells His Prophet ﷺ: they are the enemy. Al-Qurtubi says this is the sense of ad-Dahhak's view.",
+            "bn": "পরের কথাটি 'হুমুল আদুউ', তারাই শত্রু। আগের অংশের সঙ্গে একে জোড়ার দুটি পথ দেখান কুরতুবী। একটানা পড়লে এটি মুনাফিকদেরই ভাবনার শেষাংশ: আওয়াজ যারাই তোলে, তারাই তাদের চোখে শত্রু। অথবা ভাবনাটা শেষ হয়ে যায় 'আলাইহিম' শব্দেই। প্রতিটি আওয়াজে তারা মনে করে, এই বুঝি ধরা পড়লাম, এই বুঝি নিফাক জানাজানি হয়ে গেল। কারণ, কুরতুবীর ভাষায়, সন্দেহ থেকেই ভয় আসে। এরপর আল্লাহ নতুন করে শুরু করেন, তাঁর নবী ﷺ-কে বলেন: তারাই শত্রু। কুরতুবী জানান, দাহহাকের কথার অর্থও এটাই।"
+          },
+          {
+            "en": "One word changes hands between the two. In the first reading, enemy is what frightened people call everyone else. In the second, it is what Allah calls them. Al-Baghawi takes the second, treating they are the enemy as a sentence with its own beginning, and at-Tabari and as-Sa'di likewise explain it as said about them. Al-Qurtubi leaves both standing. Side by side they describe people who saw an enemy in every voice and did not see what they had become themselves.",
+            "bn": "দুই পাঠের মাঝখানে একটা শব্দের মালিক বদলে যায়। প্রথম পাঠে 'শত্রু' হলো ভীত মানুষদের মুখের কথা, বাকি সবাইকে তারা যা ভাবে। দ্বিতীয় পাঠে এটি আল্লাহর কথা, তাদেরই সম্পর্কে। বাগাভী দ্বিতীয়টি নেন, তাঁর কাছে 'তারাই শত্রু' আলাদা একটি নতুন বাক্য। তাবারী আর সা'দীও কথাটির ব্যাখ্যা করেন তাদের সম্পর্কে বলা হিসেবেই। কুরতুবী দুটিকেই রেখে দেন। পাশাপাশি রাখলে এমন মানুষের ছবি ফোটে, যারা প্রতিটি আওয়াজে শত্রু দেখত, অথচ নিজেরা কী হয়ে গেছে তা দেখত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Enemy No One Notices",
+          "bn": "যে শত্রুকে চেনা যায় না"
+        },
+        "p": [
+          {
+            "en": "Fa-hdharhum: so beware of them. As-Sa'di explains why the warning is needed. An enemy who stands out in the open is a lighter matter than an enemy who goes unnoticed, who deceives and schemes while claiming to be a friend. At-Tabari describes the split in them: when they meet you their tongues are with you, while their hearts are against you, on the side of your enemies, so they act as those enemies' eye upon you. Al-Baghawi puts it briefly: do not feel safe from them.",
+            "bn": "ফাহযারহুম: তাই তাদের থেকে সাবধান থাকো। সাবধান করার দরকারটা কোথায়, সা'দী তা বুঝিয়ে দেন। যে শত্রু সামনে দাঁড়িয়ে আছে, তাকে সামলানো তুলনায় সহজ। কঠিন সেই শত্রু, যাকে টের পাওয়া যায় না, যে বন্ধু সেজে ধোঁকা দেয় আর ফন্দি আঁটে। তাবারী দেখান তাদের ভেতরের ফাটলটা: দেখা হলে জিভ থাকে তোমার পক্ষে, অথচ অন্তর তোমার বিরুদ্ধে, তোমার শত্রুদের সঙ্গে। তাই তারা তোমার উপর শত্রুদের চোখ হয়ে কাজ করে। বাগাভী বলেন ছোট করে: তাদের থেকে নিজেকে নিরাপদ ভেবো না।"
+          },
+          {
+            "en": "Al-Qurtubi gives the warning two sides. The first is to beware of trusting what they say or leaning towards their talk. The second is to beware of their siding with your enemies and weakening the resolve of your Companions. At-Tabari says plainly to whom this was spoken: Allah says it to His Prophet ﷺ. He who gives the warning had already told him, in the verses just before, what those hearts held. The command rests on that knowledge, and no reader of the verse has been given it.",
+            "bn": "কুরতুবীর মতে এই সাবধানবাণীর দুটি দিক। প্রথমটি, তাদের কথায় ভরসা করা বা তাদের আলাপে ঝুঁকে পড়া থেকে সাবধান। দ্বিতীয়টি, তারা যে তোমার শত্রুদের দিকে ভেড়ে আর তোমার সাহাবীদের মনোবল ভেঙে দেয়, তা থেকে সাবধান। কথাটা কাকে বলা, তাবারী তা স্পষ্ট করে দেন: আল্লাহ বলছেন তাঁর নবী ﷺ-কে। যিনি সাবধান করছেন, তিনি ঠিক আগের আয়াতগুলোতেই জানিয়ে দিয়েছেন ওই অন্তরগুলোতে কী আছে। আদেশটা দাঁড়িয়ে আছে সেই জ্ঞানের উপর। এ আয়াতের কোনো পাঠককে সে জ্ঞান দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words That Belong to Allah",
+          "bn": "এ কথা আল্লাহর, আমাদের নয়"
+        },
+        "p": [
+          {
+            "en": "Qatalahumu Allah: may Allah destroy them. In al-Qurtubi, Ibn 'Abbas (RA) and Abu Malik explain it as: Allah has cursed them. At-Tabari has: may Allah disgrace them. Al-Qurtubi calls it a phrase of blame and rebuke, and notes that the Arabs may also say it in wonder, as in qatalahu Allah, what a poet he is! Whichever shade is heard, the phrase here is Allah's own, about people whose hearts He knew. The verse reports it to us; it does not hand it to us to say of anyone.",
+            "bn": "কাতালাহুমুল্লাহ: আল্লাহ তাদের ধ্বংস করুন। কুরতুবীর তাফসীরে ইবন আব্বাস (রাঃ) আর আবু মালিক এর অর্থ করেন: আল্লাহ তাদের লা'নত করেছেন। তাবারীর ব্যাখ্যা: আল্লাহ তাদের লাঞ্ছিত করুন। কুরতুবীর মতে এটি নিন্দা আর ভর্ৎসনার কথা। তিনি এও জানান, আরবরা কখনো বিস্ময়েও এমন বলে, যেমন: কাতালাহুল্লাহ, কী দারুণ কবি সে! যে সুরেই শোনা হোক, কথাটা এখানে আল্লাহর নিজের, আর এমন লোকদের নিয়ে, যাদের অন্তর তিনি জানতেন। আয়াত আমাদের তা জানাচ্ছে। কারও সম্পর্কে বলার জন্য আমাদের হাতে তুলে দিচ্ছে না।"
+          },
+          {
+            "en": "Anna yu'fakun: how are they turned away? Al-Qurtubi gives three glosses with their names. Ibn 'Abbas (RA) reads the verb as they lie, Qatadah as they swerve from the truth, and al-Hasan as they are turned from right guidance. At-Tabari hears a question of direction: towards what are they being turned, away from the truth? As-Sa'di stresses the timing, since it came after the proofs of the religion had become clear and its landmarks plain. A verse that began with how these people looked ends, as at-Tabari hears it, by asking where they were heading.",
+            "bn": "আন্না ইউ'ফাকূন: কীভাবে তাদের ফিরিয়ে নেওয়া হচ্ছে? কুরতুবী নামসহ তিনটি ব্যাখ্যা দেন। ইবন আব্বাস (রাঃ)-এর কাছে ক্রিয়াটির অর্থ তারা মিথ্যা বলে, কাতাদার কাছে তারা সত্য থেকে সরে যায়, আর হাসানের কাছে সঠিক পথ থেকে তাদের ফিরিয়ে দেওয়া হয়। তাবারী এতে শোনেন দিকের প্রশ্ন: সত্য ছেড়ে তাদের ফেরানো হচ্ছে কোন দিকে? সা'দীর জোর সময়টার উপর। দ্বীনের প্রমাণ স্পষ্ট হয়ে যাওয়ার পরে, তার নিশানাগুলো পরিষ্কার হওয়ার পরেই তো এমনটা ঘটল। যে আয়াত শুরু হয়েছিল তাদের দেখতে কেমন তা দিয়ে, তাবারীর পাঠে তা শেষ হয় এই প্রশ্নে: তারা যাচ্ছে কোথায়?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Verdict From Appearances",
+          "bn": "চেহারা দেখে রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes one group in the Prophet's ﷺ lifetime, whose hearts Allah disclosed to him. It licenses nothing against any living person or community. A pleasing face, a gift for speaking, a nervous start at a raised voice: none of these says anything about a person's faith, and no one today has been told by revelation what another heart holds. Whoever uses this verse to call someone a hypocrite is claiming the very knowledge that made it Allah's to say.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর জীবদ্দশার একটি দলের বর্ণনা দেয়, যাদের অন্তরের খবর আল্লাহ তাঁকে জানিয়ে দিয়েছিলেন। আজকের কোনো জীবিত মানুষ বা কোনো জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। সুন্দর চেহারা, গুছিয়ে কথা বলার গুণ, জোরে আওয়াজ শুনে চমকে ওঠা, এসবের কোনোটিই কারও ঈমান সম্পর্কে কিছু বলে না। অন্যের অন্তরে কী আছে, আজ কাউকে ওহি দিয়ে তা জানানো হয় না। এ আয়াত দেখিয়ে কাউকে মুনাফিক বলা মানে সেই জ্ঞানের দাবি করা, যে জ্ঞানের কারণে কথাটা কেবল আল্লাহরই বলার।"
+          },
+          {
+            "en": "A sound general narration, not attached to this verse, says where Allah looks: not to people's faces and wealth, but to their hearts and their deeds. It is Sahih Muslim 2564, and its wording is given at 34:37. Another wording under the same number mentions bodies as well, the very thing this verse begins with. The verse shows what pleases a human eye and ear; the narration names what they cannot reach. Set side by side, they give a believer good reason to be slow in judging others, for better or for worse, by how they look and speak.",
+            "bn": "একটি সহীহ সাধারণ বর্ণনা আছে, যা এ আয়াতের সঙ্গে যুক্ত নয়। সেখানে বলা হয়েছে আল্লাহ কোথায় তাকান: মানুষের চেহারা আর সম্পদের দিকে নয়, তাদের অন্তর আর আমলের দিকে। এটি সহীহ মুসলিম ২৫৬৪, এর ভাষ্য আছে ৩৪:৩৭ আয়াতের আলোচনায়। একই নম্বরের আরেকটি পাঠে দেহের কথাও আছে, আর এ আয়াত শুরুই হয়েছে দেহের কথা দিয়ে। মানুষের চোখ আর কান কীসে মুগ্ধ হয়, এ আয়াত তা দেখায়। আর ওই বর্ণনা জানায়, চোখ-কান কোথায় পৌঁছাতে পারে না। দুটো পাশাপাশি রাখলে বোঝা যায়, দেখা আর শোনার ভিত্তিতে কাউকে ভালো বা মন্দ বলে দিতে মুমিনের তাড়াহুড়া করা কেন ঠিক নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Living Tree, Not a Plank",
+          "bn": "জীবন্ত গাছ, না শুকনো তক্তা"
+        },
+        "p": [
+          {
+            "en": "What is left for the reader is their own inside and outside. What do I lean on to stay upright: a reputation, a way of talking, a promise I made too easily? Is there something I keep hidden that makes an ordinary remark sound like an accusation? Being easily startled proves nothing, and many honest people live with fear. Al-Qurtubi's line concerns the fear that comes from having something to conceal, and that kind can be eased by putting the hidden thing right with Allah.",
+            "bn": "পাঠকের জন্য থাকে নিজের ভেতর আর বাইরের হিসাব। আমি কীসে ঠেস দিয়ে দাঁড়িয়ে আছি: সুনামে, কথার ভঙ্গিতে, নাকি সহজে দিয়ে ফেলা কোনো কথায়? এমন কিছু কি লুকিয়ে রেখেছি, যার কারণে সাধারণ একটা মন্তব্যও অভিযোগের মতো শোনায়? সহজে চমকে ওঠা কোনো কিছুর প্রমাণ নয়, অনেক সৎ মানুষও ভয় নিয়ে বাঁচেন। কুরতুবীর কথাটি সেই ভয় নিয়ে, যা আসে কিছু লুকানোর থাকলে। সে ভয় কমানোর পথ আছে: লুকানো ব্যাপারটা আল্লাহর সঙ্গে ঠিক করে নেওয়া।"
+          },
+          {
+            "en": "Al-Baghawi's contrast offers something to hope for. He set the propped timber against trees that bear fruit. Nothing in the verse asks a believer to speak badly. It asks what the fine words are attached to. A person can take care over their words and also over the prayer nobody sees, the debt nobody knows of, the apology still owed. Then what people hear and admire has something living behind it, and it is of use to someone.",
+            "bn": "বাগাভীর তুলনাটায় আশা করার মতো কিছু আছে। হেলানো কাঠের উল্টো দিকে তিনি রেখেছিলেন ফল দেওয়া গাছ। বাজেভাবে কথা বলতে এ আয়াত কোনো মুমিনকে বলে না। প্রশ্নটা হলো, ওই সুন্দর কথার সঙ্গে ভেতরের কী জুড়ে আছে। মানুষ নিজের কথার যত্ন নিতে পারে। সেই সঙ্গে যত্ন নিতে পারে সেই নামাজের যা কেউ দেখে না, সেই ঋণের যার খবর কেউ রাখে না, সেই ক্ষমা চাওয়ার যা এখনো বাকি। তখন মানুষ যা শুনে মুগ্ধ হয়, তার পেছনে প্রাণ থাকে, আর তা কারও না কারও কাজে আসে।"
+          }
+        ]
+      }
+    ]
+  },
   "63:5": {
     "sections": [
       {

@@ -65169,6 +65169,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take the warning while it is still only words: set right today what you have been calling a small matter, and hold to the prayer with which the surah opens its exception.",
     "lessonBn": "সতর্কবাণী যতক্ষণ শুধু কথা, ততক্ষণেই তা কাজে লাগান। যাকে ছোটখাটো ব্যাপার বলে এসেছেন তা আজই শুধরে নিন, আর আঁকড়ে ধরুন সেই নামায, যা দিয়ে সূরাটি ব্যতিক্রমের কথা শুরু করে।"
+  },
+  "63:4": {
+    "reflectionEn": "They look well and they speak well, and people stop to listen. Then the verse gives one picture that changes the whole scene: timber propped against a wall. It has size and shape, and it stands only because something else holds it up. The next words show how that felt from within: every cry sounded as if it were meant for them. Allah said this to His Prophet ﷺ about people whose hearts He knew. It is no measure for anyone's face, voice or nerves today. The question it leaves is for me. If the polish came off, what would be left standing? What am I leaning on, and is anything alive behind it?",
+    "reflectionBn": "দেখতে সুন্দর, কথাও সুন্দর, মানুষ দাঁড়িয়ে শোনে। তারপর আয়াত একটা ছবি আঁকে, আর পুরো দৃশ্যটাই বদলে যায়: দেয়ালে হেলান দিয়ে রাখা কাঠ। আকার আছে, গড়ন আছে, কিন্তু দাঁড়িয়ে আছে শুধু অন্য কিছু তাকে ধরে রেখেছে বলে। ভেতর থেকে ব্যাপারটা কেমন লাগত, পরের কথাতেই তা বোঝা যায়: যে আওয়াজই উঠুক, মনে হতো তাদের উদ্দেশেই। আল্লাহ এ কথা তাঁর নবী ﷺ-কে বলেছিলেন এমন লোকদের সম্পর্কে, যাদের অন্তর তিনি জানতেন। আজ কারও চেহারা, কণ্ঠ বা ভয় পাওয়ার স্বভাব মাপার জন্য এ আয়াত নয়। যে প্রশ্নটা থেকে যায়, তা আমার নিজের জন্য। উপরের চাকচিক্য খসে পড়লে কী দাঁড়িয়ে থাকবে? আমি কীসে ঠেস দিয়ে আছি, আর তার পেছনে জীবন্ত কিছু আছে কি?",
+    "pointsEn": [
+      "Which part of me do people praise, and what have I done lately for the part they cannot see?",
+      "What do I lean on to feel secure, and how would I stand if it were taken away?",
+      "Is there something I am hiding that makes ordinary words sound like an accusation?",
+      "Do I trust or distrust people too quickly because of how they look or how well they speak?",
+      "Who has been helped this week by what I know and say so well?"
+    ],
+    "pointsBn": [
+      "মানুষ আমার কোন দিকটার প্রশংসা করে? আর যে দিকটা তারা দেখতে পায় না, তার জন্য ইদানীং আমি কী করেছি?",
+      "নিশ্চিন্ত থাকার জন্য আমি কীসের উপর ভর দিয়ে আছি? সেটা সরে গেলে আমি কীভাবে দাঁড়াব?",
+      "আমি কি এমন কিছু লুকিয়ে রেখেছি, যার কারণে সাধারণ কথাও অভিযোগের মতো শোনায়?",
+      "কারও চেহারা বা সুন্দর কথা দেখেই কি আমি খুব তাড়াতাড়ি তাকে বিশ্বাস বা অবিশ্বাস করে ফেলি?",
+      "আমি যা জানি আর এত সুন্দর করে বলি, এ সপ্তাহে তা কার কাজে লেগেছে?"
+    ],
+    "lessonEn": "Tend what is inside you as carefully as what people see and hear, and leave the judging of other hearts to Allah, who alone knows them.",
+    "lessonBn": "মানুষ আপনার যা দেখে আর শোনে, তার যেমন যত্ন নেন, ভেতরটারও তেমনি যত্ন নিন। আর অন্যের অন্তরের বিচার ছেড়ে দিন আল্লাহর হাতে, অন্তরের খবর কেবল তিনিই জানেন।"
   }
 };
 
