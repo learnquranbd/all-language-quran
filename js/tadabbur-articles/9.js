@@ -1331,6 +1331,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Question in Mid-Speech",
+          "bn": "চলতি কথার ভেতরে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "9:13 asked the believers why they would not fight a people who had broken their oaths. 9:14 gave the order, and 9:15 spoke of Allah turning in forgiveness to whom He wills. Now comes another question, opening with am, or. At-Tabari notes that Allah did not say a-hasibtum, did you think, with the ordinary particle. This question, he explains, breaks in while the speech is already running, so am was brought in to tell it apart from a question that opens something new. Al-Qurtubi calls it a passing out of a subject into another.",
+            "bn": "৯:১৩ আয়াতে মুমিনদের জিজ্ঞেস করা হয়েছিল, শপথ ভেঙেছে এমন এক সম্প্রদায়ের বিরুদ্ধে তাঁরা লড়বেন না কেন। ৯:১৪ আদেশ দিল, আর ৯:১৫ জানাল, আল্লাহ যাকে চান তওবার তাওফীক দেন। এবার এল আরেকটি প্রশ্ন, শুরু হলো আম দিয়ে, মানে 'নাকি'। তাবারী খেয়াল করেন, আল্লাহ সাধারণ প্রশ্নের মতো আ-হাসিবতুম বলেননি। তাঁর ব্যাখ্যা, প্রশ্নটা এসেছে চলতে থাকা কথার মাঝখানে। যে প্রশ্ন দিয়ে নতুন কথা শুরু হয়, তা থেকে একে আলাদা রাখতেই 'আম' আনা হয়েছে। কুরতুবীর ভাষায়, এ হলো এক প্রসঙ্গ থেকে আরেক প্রসঙ্গে যাওয়া।"
+          },
+          {
+            "en": "Who is being asked? Al-Baghawi passes on two answers, each introduced only with it is said: the hypocrites, or the believers who found the fighting hard. At-Tabari reports no such split. For him Allah is addressing the believers He had just commanded to fight the idolaters who broke their covenant, and is urging them on. Ibn Kathir and the Muyassar supply the address themselves, O believers, and as-Sa'di says Allah speaks here to His believing servants after commanding them to strive. On this reading, the question reaches people who have already believed.",
+            "bn": "প্রশ্নটা কাকে? বাগাভী দুটি উত্তর জানান, দুটির আগেই শুধু 'বলা হয়': মুনাফিকদের, অথবা সেই মুমিনদের যাঁদের কাছে লড়াই কঠিন লেগেছিল। তাবারী এমন কোনো মতভেদের কথা তোলেন না। তাঁর মতে আল্লাহ কথা বলছেন সেই মুমিনদের সঙ্গে, যাঁদের এইমাত্র চুক্তিভঙ্গকারী মুশরিকদের বিরুদ্ধে লড়তে বলেছেন, আর তাঁদের উৎসাহ দিচ্ছেন। ইবন কাসীর ও মুয়াসসার সম্বোধনটা নিজেরাই জুড়ে দেন, হে মুমিনগণ। সা'দী বলেন, জিহাদের আদেশ দেওয়ার পর আল্লাহ এখানে তাঁর মুমিন বান্দাদের বলছেন। এ ব্যাখ্যায় প্রশ্নটা পৌঁছায় এমন মানুষের কাছে, যাঁরা আগেই ঈমান এনেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never Left Untended",
+          "bn": "অযত্নে ফেলে রাখা হয় না"
+        },
+        "p": [
+          {
+            "en": "The verb is an tutraku, that you would be left. Left by whom, and left how? At-Tabari names the one who would do the leaving: did you think Allah would leave you without a trial to try you, without a test that marks out whoever is true in his religion from whoever is lying in it? Ibn Kathir adds a word that sharpens the picture, muhmalin, neglected, left with nobody attending to you. Al-Baghawi spells out the supposition: that you would be left, not commanded to strive and not tried, when it is trial that shows the truthful from the liar.",
+            "bn": "ক্রিয়াটি হলো আন তুতরাকূ: তোমাদের ছেড়ে দেওয়া হবে। কে ছাড়বে, আর কেমন করে ছাড়বে? প্রথমটার জবাব তাবারী খুলে বলেন। তোমরা কি ভেবেছ আল্লাহ তোমাদের ছেড়ে দেবেন কোনো পরীক্ষা ছাড়াই, এমন কোনো যাচাই ছাড়াই যাতে দ্বীনের ব্যাপারে কে সত্যবাদী আর কে মিথ্যাবাদী তা আলাদা হয়ে যায়? ইবন কাসীর একটা শব্দ যোগ করেন, তাতে ছবিটা আরও স্পষ্ট হয়: মুহমালীন, অবহেলায় পড়ে থাকা, যার খোঁজ রাখার কেউ নেই। বাগাভী ধারণাটাকে ভেঙে দেখান: তোমাদের ছেড়ে দেওয়া হবে, জিহাদের আদেশও আসবে না, পরীক্ষাও হবে না। অথচ সত্যবাদী আর মিথ্যাবাদী চেনা যায় তো পরীক্ষাতেই।"
+          },
+          {
+            "en": "The Muyassar turns the question into a statement: trial belongs to the sunna of Allah, His settled way, so do not suppose that He will leave you untested. Ibn Zayd, in at-Tabari's report, puts the refusal on Allah's side: He refused to leave them without sifting. He hears the same refusal in 3:142, in 2:214 and at the opening of Surah al-'Ankabut, 29:1 to 29:3. Ibn Kathir adds 3:179, where Allah will not leave the believers as they are until He separates the bad from the good.",
+            "bn": "মুয়াসসার প্রশ্নটাকে সোজা কথায় বলে দেয়: পরীক্ষা আল্লাহর সুন্নাহ, তাঁর স্থায়ী নিয়ম। তাই ভেবো না যে তিনি তোমাদের পরীক্ষা ছাড়া ছেড়ে দেবেন। তাবারীর বর্ণনায় ইবন যাইদ অস্বীকৃতিটা আনেন আল্লাহর দিক থেকে: ছেঁকে নেওয়া ছাড়া তাদের ছেড়ে দিতে তিনি রাজি হননি। একই কথা তিনি শোনেন ৩:১৪২ আয়াতে, ২:২১৪ আয়াতে, আর সূরা আনকাবূতের শুরুতে, ২৯:১ থেকে ২৯:৩ পর্যন্ত। ইবন কাসীর যোগ করেন ৩:১৭৯: মুমিনরা যে অবস্থায় আছে, মন্দকে ভালো থেকে আলাদা না করা পর্যন্ত আল্লাহ তাদের সে অবস্থায় ছেড়ে দেবেন না।"
+          },
+          {
+            "en": "The next words are wa-lamma ya'lami-llah, while Allah has not yet known. The Muyassar and as-Sa'di explain the phrase as knowledge that comes out into the open, and as-Sa'di gives the purpose, that reward and punishment may follow on it. Al-Baghawi glosses knowing here as seeing. Near the end of his comment Ibn Kathir says that Allah knows a thing before it exists and, when it exists, just as it is. The reflections on 3:142 and 47:31 follow this wording at length.",
+            "bn": "এর পরের কথা ওয়া লাম্মা ইয়া'লামিল্লাহু, অর্থাৎ আল্লাহ এখনো জেনে নেননি। মুয়াসসার ও সা'দীর ব্যাখ্যায় এ হলো সেই জানা, যা প্রকাশ্যে বেরিয়ে আসে। উদ্দেশ্যটাও সা'দী বলেন: যাতে তার উপর সওয়াব ও শাস্তি আসতে পারে। বাগাভী এখানে জানার অর্থ করেন দেখা। আলোচনার শেষ দিকে ইবন কাসীর বলেন, কোনো কিছু হওয়ার আগেই আল্লাহ তা জানেন, আর হওয়ার পর যেমন আছে তেমনই জানেন। ৩:১৪২ ও ৪৭:৩১ নিয়ে আলোচনায় কথাটির বিস্তারিত আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Thing Inside Another",
+          "bn": "যেখানকার নয়, সেখানে ঢোকা"
+        },
+        "p": [
+          {
+            "en": "The verse ends its description on a rare word. Walija stands nowhere else in the Qur'an. It comes from wuluj, which al-Qurtubi explains as entering. At-Tabari defines it as a thing that goes into another thing different from itself. Abu 'Ubayda, quoted by al-Baghawi and al-Qurtubi, puts it most plainly: whatever you have put into something it is not part of is a walija, and a man who is among a people without being of them is a walija. The word holds closeness and mismatch together.",
+            "bn": "বর্ণনার শেষে আয়াত একটা বিরল শব্দ আনে। ওয়ালীজা কুরআনে আর কোথাও নেই। শব্দটি এসেছে উলূজ থেকে, কুরতুবী যার অর্থ বলেন প্রবেশ করা। তাবারীর সংজ্ঞায়, যে জিনিস নিজের থেকে আলাদা কোনো জিনিসের ভেতরে ঢোকে, সেটাই ওয়ালীজা। সবচেয়ে সোজা করে বলেছেন আবূ উবাইদা, বাগাভী ও কুরতুবী দুজনেই তাঁর কথা আনেন: যা কিছু আপনি এমন জিনিসের ভেতরে ঢোকান যার সে অংশ নয়, তা-ই ওয়ালীজা। কোনো দলের মধ্যে থেকেও যে লোক তাদের নয়, সেও ওয়ালীজা। শব্দটিতে কাছে থাকা আর গরমিল, দুটোই একসঙ্গে আছে।"
+          },
+          {
+            "en": "Al-Qurtubi adds a picture from the wild. The covert that animals slip into is called tawlaj, from the same root. Then the word settles on people. A man's walija, both al-Baghawi and al-Qurtubi explain, is whoever he singles out, apart from everyone else, to share the inside of his affairs, and the form does not change with number: he is my walija, they are my walija.",
+            "bn": "কুরতুবী বন থেকে একটা ছবি আনেন। বুনো প্রাণী যে ঝোপের আড়ালে ঢুকে পড়ে, তার নাম তাওলাজ, একই মূল থেকে। তারপর শব্দটা মানুষের দিকে আসে। বাগাভী ও কুরতুবী দুজনেই বোঝান, কারও ওয়ালীজা হলো সেই লোক, যাকে সে সবাইকে বাদ দিয়ে নিজের ভেতরের খবরের জন্য বেছে নেয়। একজন হোক বা অনেকে, শব্দের রূপ বদলায় না: সে আমার ওয়ালীজা, তারা আমার ওয়ালীজা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Kind of Insider",
+          "bn": "কেমন সেই ভেতরের লোক"
+        },
+        "p": [
+          {
+            "en": "When the commentators turn from the word to the verse, most of them say bitana, an inner circle. At-Tabari makes it specific: an inner circle drawn from the idolaters. Allah forbade the believers, he says, to take allies from among their idolater enemies and disclose their secrets to them. Al-Farra', in al-Qurtubi, says the same and adds that they let this circle know their affairs. Al-Baghawi has intimates and allies to whom secrets are disclosed, and Ibn Kathir has bitana and dakhila, someone let inside.",
+            "bn": "শব্দ থেকে আয়াতে এসে তাফসীরকারদের বেশির ভাগ বলেন বিতানা, মানে অন্তরঙ্গ মহল। তাবারী একে নির্দিষ্ট করেন: মুশরিকদের মধ্য থেকে নেওয়া অন্তরঙ্গ মহল। তিনি বলেন, আল্লাহ মুমিনদের নিষেধ করেছেন তাদের শত্রু মুশরিকদের মধ্য থেকে বন্ধু বানিয়ে তাদের কাছে নিজেদের গোপন কথা ফাঁস করতে। কুরতুবীর উদ্ধৃতিতে ফাররাও একই কথা বলেন, সঙ্গে যোগ করেন যে তারা এ মহলকে নিজেদের খবরাখবরও জানায়। বাগাভী বলেন এমন অন্তরঙ্গ ও বন্ধু, যাদের কাছে গোপন কথা ফাঁস করা হয়। ইবন কাসীর বলেন বিতানা ও দাখীলা, যাকে ভেতরে ঢুকতে দেওয়া হয়েছে।"
+          },
+          {
+            "en": "Earlier voices give shorter glosses, and they do not all name the same thing. 'Ata' says allies. Qatada says betrayal, and ad-Dahhak says deceit. Ar-Rabi' says dakhal, something slipped in. The same word stands in 16:92 and 16:94, of oaths sworn to deceive; that link is ours, not his. As-Suddi says a man slips into it out of alliance with the idolaters. Al-Hasan says it is disbelief and hypocrisy, or he named one of the two; whoever passed on his words was unsure which, and at-Tabari lets the doubt stand.",
+            "bn": "আগের যুগের আলিমদের ব্যাখ্যা আরও ছোট, আর সবাই একই জিনিসের নাম নেন না। আতা বলেন, বন্ধু ও মিত্র। কাতাদা বলেন খিয়ানত, দাহহাক বলেন ধোঁকা। রবী' বলেন দাখাল, চুপিসারে ঢুকিয়ে দেওয়া কিছু। ১৬:৯২ ও ১৬:৯৪ আয়াতেও এ শব্দ আছে, ধোঁকা দেওয়ার কসম প্রসঙ্গে। এই মিলটা আমাদের দেখানো, রবী'র কথা নয়। সুদ্দী বলেন, মুশরিকদের সঙ্গে মিত্রতার টানে মানুষ এর ভেতরে ঢুকে পড়ে। হাসান বলেন, এ হলো কুফর ও নিফাক, অথবা তিনি দুটির একটির কথা বলেছিলেন। তাঁর কথা যিনি বর্ণনা করেছেন, তিনি নিশ্চিত ছিলেন না কোনটা। তাবারী সেই সংশয়টুকু সংশয় হিসেবেই রেখে দেন।"
+          },
+          {
+            "en": "Some of these name a person, some an act, some the state of a heart; none is chosen over the others here. Al-Qurtubi, passing on the gloss bitana after dakhila, says the meaning is the same, and points to 3:118 and its warning about intimates. The images still differ, though this comparison is ours, not his. The reflection on 3:118 starts from cloth, the layer that lies against the skin. Walija starts from entry, something that was outside and has been let in. The first picture shows how close a person sits; the second makes me ask how they came to be there.",
+            "bn": "এর কোনোটা মানুষের নাম, কোনোটা কাজের, কোনোটা মনের অবস্থার। এখানে কোনো ব্যাখ্যাকে অন্যটার উপর বেছে নেওয়া হচ্ছে না। কুরতুবী দাখীলার পর বিতানা ব্যাখ্যাটিও আনেন, আর বলেন, অর্থ একই। সঙ্গে দেখান ৩:১১৮, যেখানে অন্তরঙ্গ বানানো নিয়ে সতর্কবাণী আছে। ছবি তবু আলাদা, তবে এ তুলনা আমাদের, কুরতুবীর নয়। ৩:১১৮ নিয়ে আলোচনা শুরু হয় কাপড় থেকে, যে পরত গায়ের চামড়ার সঙ্গে লেগে থাকে। ওয়ালীজার শুরু প্রবেশ থেকে: যা বাইরে ছিল, তাকে ভেতরে আসতে দেওয়া হয়েছে। প্রথম ছবি দেখায় কেউ কত কাছে বসে আছে। দ্বিতীয়টা আমাকে ভাবায়, সে ওখানে এল কী করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Besides These Names",
+          "bn": "এই নামগুলোকে বাদ দিয়ে নয়"
+        },
+        "p": [
+          {
+            "en": "Before walija come the names it must not displace: min duni-llahi wa-la rasulihi wa-la l-mu'minin. At-Tabari writes the phrase out in full: not besides Allah, and not besides His Messenger, and not besides the believers. As-Sa'di gives the other side: they take no ally from the disbelievers, but take Allah, His Messenger and the believers as their allies. 5:55 sets the same names together, a parallel of our own: your ally is none but Allah, and His Messenger, and those who have believed. So the verse does not ask anyone to live without close friends; the believers are named within the circle.",
+            "bn": "ওয়ালীজার আগে আসে সেই নামগুলো, যাদের জায়গা অন্য কেউ নিতে পারে না: মিন দূনিল্লাহি ওয়া লা রাসূলিহী ওয়া লাল মু'মিনীন। তাবারী বাক্যটা পুরো খুলে লেখেন: আল্লাহকে বাদ দিয়ে নয়, তাঁর রসূলকে বাদ দিয়ে নয়, মুমিনদের বাদ দিয়েও নয়। সা'দী কথাটার অন্য দিকও বলে দেন: তারা কাফিরদের মধ্য থেকে বন্ধু নেয় না, বরং বন্ধু বানায় আল্লাহকে, তাঁর রসূলকে আর মুমিনদের। ৫:৫৫ আয়াতেও এই নামগুলোই পাশাপাশি। এ মিল আমাদের নিজেদের দেখানো: তোমাদের বন্ধু কেবল আল্লাহ, তাঁর রসূল ও মুমিনগণ। তাই আয়াত কাউকে আপনজন ছাড়া বাঁচতে বলছে না। মুমিনদের নাম তো সেই বৃত্তের ভেতরেই আছে।"
+          },
+          {
+            "en": "Read with at-Tabari's gloss, what is ruled out is specific. It is an inner circle drawn from an enemy's ranks, and secrets carried to it, at a time when that enemy had broken its covenant. Ordinary kindness is another matter, and here we add a verse ourselves: 60:8 keeps righteousness and justice open towards those who have not fought the believers over religion or driven them from their homes. The reflection on 9:23 follows the same line through a family.",
+            "bn": "তাবারীর ব্যাখ্যা ধরে পড়লে নিষেধটা সুনির্দিষ্ট: শত্রুর দল থেকে ঘনিষ্ঠ মহল বানানো, আর তার কাছে গোপন কথা পৌঁছে দেওয়া, এমন সময়ে যখন সেই শত্রু চুক্তি ভেঙেছে। সাধারণ সদয় ব্যবহার আলাদা বিষয়। এখানে একটি আয়াত আমরা নিজেরা যোগ করছি। যারা দ্বীনের কারণে মুমিনদের সঙ্গে লড়েনি, ঘরবাড়ি থেকেও তাদের বের করে দেয়নি, তাদের প্রতি সদাচার ও ন্যায়ের পথ ৬০:৮ খোলা রেখেছে। ৯:২৩ নিয়ে আলোচনা এই একই রেখা টেনে নিয়ে যায় পরিবারের ভেতরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Half Left Unsaid",
+          "bn": "যে অর্ধেক না বলাই রইল"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir notices that the sentence gives only half of a picture. It describes those who strove and took no walija, and says nothing of whoever did otherwise. Naming one of the two groups, he says, was enough to do without the other, and he supports it with a poet's line: I do not know, when I set out for a land seeking good, which of the two will come to me (our translation). The poet has mentioned only the good, yet he says which of the two, and the listener supplies the harm.",
+            "bn": "ইবন কাসীর লক্ষ করেন, বাক্যটা ছবির অর্ধেকটা দেয়। যারা জিহাদ করেছে আর কোনো ওয়ালীজা রাখেনি, তাদের কথা আছে। যারা উল্টোটা করেছে, তাদের কথা নেই। তিনি বলেন, দুটি দলের একটির নাম নেওয়াই অন্যটির জন্য যথেষ্ট হয়েছে। প্রমাণ হিসেবে আনেন এক কবির চরণ: কল্যাণের খোঁজে যখন কোনো দেশের দিকে রওনা হই, জানি না দুটির কোনটি আমার কাছে আসবে (আমাদের অনুবাদ)। কবি নাম নিয়েছেন শুধু কল্যাণের, অথচ বলছেন 'দুটির কোনটি'। অকল্যাণের কথাটা শ্রোতা নিজেই বুঝে নেয়।"
+          },
+          {
+            "en": "The half that is said, Ibn Kathir puts in a phrase: outwardly and inwardly they are sincere towards Allah and His Messenger. The Muyassar speaks of those who were sincere in their striving. For as-Sa'di this parting is the very aim: striving was prescribed so that the truthful, who side with nothing but the religion of Allah, stand apart from the liars, who claim faith while keeping such circles and allies besides Allah, His Messenger and the believers. Al-Qurtubi says trial brings the believer and the hypocrite into view, in the way by which reward and punishment are deserved.",
+            "bn": "যে অর্ধেক বলা হয়েছে, ইবন কাসীর তাকে ধরেন অল্প কথায়: বাইরে ও ভেতরে তারা আল্লাহ ও তাঁর রসূলের প্রতি আন্তরিক। মুয়াসসার বলে তাদের কথা, যারা জিহাদে ইখলাস রেখেছে। সা'দীর কাছে এই আলাদা হওয়াটাই আসল উদ্দেশ্য। জিহাদের বিধান এসেছে যাতে সত্যবাদীরা আলাদা হয়ে যায়, যারা আল্লাহর দ্বীন ছাড়া আর কোনো পক্ষ নেয় না। অন্যদিকে থাকে মিথ্যাবাদীরা, যারা ঈমানের দাবি করে অথচ আল্লাহ, তাঁর রসূল ও মুমিনদের বাদ দিয়ে এমন মহল ও বন্ধু রাখে। কুরতুবী বলেন, পরীক্ষায় মুমিন আর মুনাফিক এমনভাবে প্রকাশ পায়, যাতে সওয়াব ও শাস্তি প্রাপ্য হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Goes On in Private",
+          "bn": "আড়ালের খবর যাঁর জানা"
+        },
+        "p": [
+          {
+            "en": "Striving can be seen. Whom a person confides in usually cannot, and that is where the verse ends: wa-llahu khabirun bima ta'malun, and Allah is aware of what you do. At-Tabari applies the ending to the walija first. Allah is well informed, he says, of your taking allies and intimates besides Him, His Messenger and the believers after He had forbidden you that. It is not hidden from Him, nor is any other deed of yours, and He will repay you for it, good for good and evil for evil.",
+            "bn": "চেষ্টা চোখে দেখা যায়। মানুষ মনের কথা কাকে বলে, তা সাধারণত দেখা যায় না। আয়াত শেষ হয় ঠিক সেখানেই: ওয়াল্লাহু খাবীরুম বিমা তা'মালূন, তোমরা যা করো আল্লাহ তার খবর রাখেন। তাবারী কথাটা সবার আগে লাগান ওয়ালীজার উপর। তিনি বলেন, নিষেধ করার পরও আল্লাহকে, তাঁর রসূলকে ও মুমিনদের বাদ দিয়ে তোমরা যে বন্ধু ও অন্তরঙ্গ বানাও, তার পুরো খবর আল্লাহর কাছে আছে। তা তাঁর কাছে গোপন নয়, তোমাদের আর কোনো আমলও নয়। এর প্রতিদান তিনি দেবেন, ভালোর বদলে ভালো, মন্দের বদলে মন্দ।"
+          },
+          {
+            "en": "As-Sa'di ties the ending back to the beginning. Allah knows what comes of you and what comes from you, so He tries you with what brings out the truth of where you stand, and He repays your deeds, the good and the bad. Read this way, the last words answer the first. Did you think you would be left? He who asks is never unaware of us.",
+            "bn": "সা'দী শেষটাকে শুরুর সঙ্গে গেঁথে দেন। তোমাদের কী হয় আর তোমাদের কাছ থেকে কী আসে, আল্লাহ তা জানেন। তাই তিনি এমন কিছু দিয়ে পরীক্ষা করেন, যাতে তোমাদের আসল অবস্থান বেরিয়ে আসে, আর তোমাদের ভালো-মন্দ সব আমলের প্রতিদান দেন। এভাবে পড়লে আয়াতের শেষ কথা প্রথম কথার জবাব হয়ে দাঁড়ায়। তোমরা কি ভেবেছ তোমাদের ছেড়ে দেওয়া হবে? যিনি প্রশ্ন করছেন, আমাদের কোনো খবর তাঁর অজানা নয়।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse or reports a separate occasion for it. Its setting is its own: believers of the Prophet's time ﷺ, just commanded to fight a people who had broken their covenant. It describes what it describes, and it licenses nothing against any living person or community. Who keeps a hidden loyalty is known to Allah alone. The verse names nobody, and no reader may use it to call another person a hypocrite or a traitor. No present-day rule about fighting is drawn from it here.",
+            "bn": "এখানে যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস জোড়ে না, আলাদা কোনো শানে নুযূলও বলে না। আয়াতের প্রেক্ষাপট তার নিজের: নবী ﷺ-এর যুগের মুমিনগণ, যাঁদের এইমাত্র চুক্তিভঙ্গকারী এক সম্প্রদায়ের বিরুদ্ধে লড়তে বলা হয়েছে। আয়াত যা বর্ণনা করার তা-ই করেছে। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কে মনে গোপন আনুগত্য পুষে রাখে, তা জানেন শুধু আল্লাহ। আয়াত কারও নাম নেয়নি, তাই এ আয়াত দেখিয়ে কাউকে মুনাফিক বা বিশ্বাসঘাতক বলার অধিকার কোনো পাঠকের নেই। লড়াই নিয়ে আজকের দিনের কোনো বিধানও এখানে টানা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What I Have Let In",
+          "bn": "আমি ভেতরে কাকে ঢুকিয়েছি"
+        },
+        "p": [
+          {
+            "en": "What follows is reflection, not commentary. Turned on myself, the word walija becomes a question about what has got into me that does not belong there. Loyalty seldom breaks all at once. Something is let in: a wish to be liked by people who mock what I believe, a gain I would rather nobody asked about, a version of me that only certain friends ever meet. None of these announces itself as a rival. It sits quietly inside, and after a while it has a say in what I do.",
+            "bn": "এবারের কথাগুলো তাফসীর নয়, নিজের ভাবনা। ওয়ালীজা শব্দটা নিজের দিকে ঘোরালে প্রশ্ন দাঁড়ায়: আমার ভেতরে এমন কী ঢুকেছে, যার জায়গা সেখানে নয়? আনুগত্য সাধারণত একদিনে ভাঙে না। আগে কিছু একটা ভেতরে ঢোকে। যারা আমার ঈমান নিয়ে হাসে, তাদের কাছে প্রিয় হওয়ার ইচ্ছা। এমন লাভ, যা নিয়ে কেউ প্রশ্ন না করলেই বাঁচি। নিজের এমন চেহারা, যা শুধু বিশেষ কিছু বন্ধু দেখে। এদের কেউ এসে বলে না, আমি তোমার ঈমানের প্রতিদ্বন্দ্বী। চুপচাপ ভেতরে বসে থাকে। কিছুদিন পর দেখা যায়, আমার কাজে তারও মত চলছে।"
+          },
+          {
+            "en": "Ibn Kathir's phrase, sincere outwardly and inwardly, can be tried in small things this week: a promise kept when nobody would notice it broken, a confidence guarded when telling it would win me a friend, a good deed that stays unmentioned. And when a trial comes, his other word helps. If being left means being neglected, then the difficulty that shows me what I am made of is not proof that I was forgotten. It may be a mercy to see it while there is still time to mend.",
+            "bn": "বাইরে ও ভেতরে আন্তরিক, ইবন কাসীরের এ কথাটা এ সপ্তাহেই ছোট ছোট কাজে পরখ করা যায়। এমন কথা রাখা, যা ভাঙলেও কেউ টের পেত না। এমন গোপন কথা আগলে রাখা, যা বলে দিলে কারও মন পাওয়া যেত। এমন নেক কাজ, যার কথা কাউকে বলা হলো না। আর পরীক্ষা এলে কাজে লাগে তাঁর অন্য শব্দটা। ছেড়ে দেওয়া মানে যদি অবহেলায় ফেলে রাখা হয়, তবে যে কষ্ট আমাকে আমার আসল চেহারা দেখায়, তা ভুলে যাওয়ার প্রমাণ নয়। শোধরানোর সময় থাকতে তা দেখতে পাওয়া হয়তো একটা রহমত।"
+          },
+          {
+            "en": "With the verse in mind, a reader can ask: O Allah, You are aware of what I do; make what I hide as sincere as what I show, and take out of my heart whatever does not belong there. This is a request in our own words, not a Sunnah du'a. Some questions stay behind it. Who hears my secrets, and does their company bring me nearer to Allah and His Messenger ﷺ or further away? And when I suspect someone else's heart, do I remember that the verse left that knowledge with Allah, and turned the question to me?",
+            "bn": "আয়াতটি মনে রেখে পাঠক চাইতে পারেন: হে আল্লাহ, আমি যা করি আপনি তার খবর রাখেন। আমি যা লুকাই, তাকে আমার বাইরের মতোই খাঁটি করে দিন, আর যার জায়গা আমার অন্তরে নয়, তাকে বের করে দিন। এ চাওয়া আমাদের নিজের ভাষায়, সুন্নাহর দোয়া নয়। এর পেছনে কিছু প্রশ্ন থেকে যায়। আমার গোপন কথা কে শোনে? তার সঙ্গ কি আমাকে আল্লাহ ও তাঁর রসূল ﷺ-এর কাছে আনে, নাকি দূরে সরায়? আর যখন অন্যের মন নিয়ে সন্দেহ জাগে, তখন কি মনে থাকে যে সেই জ্ঞান আয়াত আল্লাহর কাছেই রেখেছে, আর প্রশ্নটা ঘুরিয়েছে আমার দিকে?"
+          }
+        ]
+      }
+    ]
+  },
   "9:17": {
     "sections": [
       {

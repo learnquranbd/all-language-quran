@@ -61633,6 +61633,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Trouble also grows out of what good people leave undone: do the part that was given to you, stand by those who count on you, and keep your word while you do it.",
     "lessonBn": "ভালো মানুষেরা যা ফেলে রাখে, তা থেকেও বিপর্যয় জন্মায়। আপনার ভাগের কাজটুকু করুন, যারা আপনার উপর ভরসা করে তাদের পাশে দাঁড়ান, আর তা করতে গিয়ে নিজের দেওয়া কথাও রাখুন।"
+  },
+  "9:16": {
+    "reflectionEn": "Striving can be seen. Whom I confide in usually cannot. This verse was spoken to believers who had just been told to face a people who broke their oaths, and it asks them something quieter than whether they will go. Did you think you would simply be left, before it is shown who strives, and who keeps no hidden circle besides Allah, His Messenger and the believers? The word for that circle comes from entering: a thing let inside that does not belong there. The verse names nobody, and only Allah knows what sits in another person's heart, so it gives me no one to accuse. It gives me myself. What have I let in? And am I in private the person I show in public?",
+    "reflectionBn": "চেষ্টা চোখে দেখা যায়। কিন্তু মনের কথা কাকে বলি, তা সাধারণত কেউ দেখে না। আয়াতটি বলা হয়েছিল সেই মুমিনদের, যাঁদের একটু আগেই শপথভঙ্গকারী এক সম্প্রদায়ের মুখোমুখি হতে বলা হয়েছে। তাঁরা যাবেন কি না, আয়াত তার চেয়েও নীরব একটা প্রশ্ন তোলে। কে চেষ্টা করে, আর কে আল্লাহ, তাঁর রসূল ও মুমিনদের বাদ দিয়ে গোপন কোনো ঘনিষ্ঠ মহল রাখে না, তা প্রকাশ হওয়ার আগেই কি তোমরা ভেবেছ তোমাদের এমনি ছেড়ে দেওয়া হবে? সেই মহলের জন্য আয়াতের শব্দটি এসেছে 'ঢোকা' থেকে: এমন কিছু, যাকে ভেতরে ঢুকতে দেওয়া হয়েছে অথচ সেখানে তার জায়গা নয়। আয়াত কারও নাম নেয় না। অন্যের মনে কী আছে, তা জানেন শুধু আল্লাহ। তাই এ আয়াত আমার হাতে দোষ দেওয়ার মতো কাউকে তুলে দেয় না, তুলে দেয় আমাকেই। আমি ভেতরে কী ঢুকতে দিয়েছি? মানুষের সামনে আমি যেমন, আড়ালেও কি তেমন?",
+    "pointsEn": [
+      "Whose approval has quietly gained a say in my obedience to Allah, without my ever deciding to give it one?",
+      "What would the people closest to me be surprised to learn about where my loyalty really lies?",
+      "When a hard season came, did I take it as being forgotten, or as a sign that I had not been left alone?",
+      "Whose confidence am I holding now, and have I kept it when telling it would have won me something?",
+      "Have I ever judged someone's hidden loyalty, when only Allah could know it?"
+    ],
+    "pointsBn": [
+      "কার খুশি-অখুশি চুপচাপ আমার আল্লাহর আনুগত্যে কথা বলার জায়গা পেয়ে গেছে, অথচ সে জায়গা আমি কখনো ভেবেচিন্তে দিইনি?",
+      "আমার মন আসলে কার দিকে, তা জানলে আমার সবচেয়ে কাছের মানুষেরা কোথায় অবাক হতেন?",
+      "কঠিন সময় এলে আমি কি ভেবেছি আল্লাহ আমাকে ভুলে গেছেন, নাকি বুঝেছি যে আমাকে একা ছেড়ে দেওয়া হয়নি?",
+      "এখন কার গোপন কথা আমার কাছে আমানত আছে? বলে দিলে আমার লাভ হতো, এমন সময়েও কি তা আগলে রেখেছি?",
+      "কারও মনের ভেতরের আনুগত্য নিয়ে আমি কি কখনো রায় দিয়েছি, যা আল্লাহ ছাড়া কারও জানার উপায় নেই?"
+    ],
+    "lessonEn": "Being tried is not being forgotten; let no hidden loyalty settle inside you against Allah and His Messenger, and leave other people's hearts to the One who is aware of them.",
+    "lessonBn": "পরীক্ষায় পড়া মানে আল্লাহ ভুলে গেছেন, তা নয়। আল্লাহ ও তাঁর রসূলের বিপরীতে কোনো গোপন আনুগত্যকে মনে বাসা বাঁধতে দেবেন না, আর অন্যের মনের খবর ছেড়ে দিন তাঁর হাতে, যিনি সব জানেন।"
   }
 };
 
