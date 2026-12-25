@@ -60173,6 +60173,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When someone weak depends on you, give them what Allah has written for them, seek their good before your own, and trust that He knows every bit of it.",
     "lessonBn": "দুর্বল কেউ যখন আপনার ওপর নির্ভর করে, আল্লাহ তার জন্য যা লিখে দিয়েছেন তা তাকে দিন, নিজের আগে তার ভালোটা খুঁজুন, আর ভরসা রাখুন, আল্লাহ এর সবটুকুই জানেন।"
+  },
+  "4:139": {
+    "reflectionEn": "Some people in this passage said they believed, yet kept their real loyalty with a side that was hostile to the believers around them. The verse does not repeat their punishment. It asks what they were after. Were they looking for might over there? Then it says where might is: with Allah, all of it. This speaks of a hostile moment in that time and gives no one leave to suspect or mistreat anybody. But I can turn the question on myself. Where do I go when I feel small? Whose approval do I count as safety? I notice money, numbers, a confident voice, and my eyes stop there. Can I look past them, to the One who holds them all, and ask Him first?",
+    "reflectionBn": "এখানে এমন কিছু মানুষের কথা, যারা মুখে বলত ঈমান এনেছি, অথচ আসল আনুগত্য জমা রেখেছিল এমন এক পক্ষের কাছে, যারা মুমিনদের প্রতি শত্রুভাবাপন্ন। আয়াতটি তাদের শাস্তির কথা আবার বলে না। জিজ্ঞেস করে, তারা কী চাইছিল। ওখানে কি শক্তি আর সম্মান খুঁজছিল? তারপর জানিয়ে দেয় তা কোথায়: আল্লাহর কাছে, পুরোটাই। কথাটা সেই সময়ের এক শত্রুতার পরিস্থিতির। কাউকে সন্দেহ করার বা কারও সঙ্গে খারাপ আচরণ করার অনুমতি এতে নেই। তবে প্রশ্নটা আমি নিজের দিকে ঘোরাতে পারি। নিজেকে ছোট মনে হলে আমি কোথায় যাই? কার বাহবাকে নিরাপত্তা ভাবি? টাকা, দলবল, জোরালো গলা চোখে পড়ে, আর চোখ সেখানেই আটকে যায়। এসব যাঁর হাতে, আমি কি তাঁর দিকে তাকাতে পারি, আর আগে তাঁর কাছেই চাইতে পারি?",
+    "pointsEn": [
+      "When I feel weak or overlooked, whose side do I hurry to stand on, and what do I hope to get from it?",
+      "Is there something I say in one company that I would be ashamed for another company to hear?",
+      "Which visible strength, money, numbers or a title, do I lean on more than I lean on Allah's help?",
+      "Have I hidden something I believe so that someone would think more highly of me?",
+      "When I read this verse, do I look at my own loyalties, or do I start listing other people?"
+    ],
+    "pointsBn": [
+      "নিজেকে দুর্বল বা উপেক্ষিত মনে হলে আমি কার পাশে গিয়ে দাঁড়াতে ছুটি, আর সেখানে কী পাওয়ার আশা করি?",
+      "এমন কোনো কথা কি এক আসরে বলি, যা অন্য আসরের মানুষ শুনে ফেললে লজ্জায় পড়ব?",
+      "টাকা, দলবল বা পদ, চোখে দেখা কোন শক্তির উপর আমি আল্লাহর সাহায্যের চেয়েও বেশি ভর করি?",
+      "কেউ আমাকে বড় ভাবুক, এই আশায় কি নিজের বিশ্বাসের কোনো কথা কখনো লুকিয়েছি?",
+      "এ আয়াত পড়ার সময় আমি কি নিজের আনুগত্যের দিকে তাকাই, নাকি অন্যদের তালিকা করতে বসি?"
+    ],
+    "lessonEn": "Might and honour belong wholly to Allah: ask Him for them, keep your loyalty honest, and let this verse question your own heart instead of your neighbour's.",
+    "lessonBn": "শক্তি ও সম্মান পুরোটাই আল্লাহর। তাঁর কাছেই তা চান, নিজের আনুগত্য খাঁটি রাখুন, আর এ আয়াত দিয়ে প্রতিবেশীর নয়, নিজের মনকে প্রশ্ন করুন।"
   }
 };
 

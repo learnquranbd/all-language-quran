@@ -11171,6 +11171,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:139": {
+    "sections": [
+      {
+        "h": {
+          "en": "Tidings, Then a Description",
+          "bn": "খবরের পর পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Alladhina yattakhidhuna l-kafirina awliya'a min duni l-mu'minin: those who take the disbelievers as allies instead of the believers. The sentence does not name its people, because 4:138 has just done so, telling the Prophet ﷺ to give the hypocrites tidings of a painful punishment. This verse goes on to say what they are like. Al-Qurtubi calls the opening word a description of the hypocrites. At-Tabari says the same and joins the two verses into one address: Muhammad, give those tidings to the hypocrites who take the people of disbelief as allies.",
+            "bn": "আল্লাযীনা ইয়াত্তাখিযূনাল কাফিরীনা আওলিয়াআ মিন দূনিল মুমিনীন: যারা মুমিনদের ছেড়ে কাফিরদের মিত্র বানায়। এই 'যারা' কারা, বাক্যটি আলাদা করে বলে না। দরকারও নেই, কারণ ঠিক আগের আয়াত ৪:১৩৮ নবী ﷺ-কে বলেছে মুনাফিকদের যন্ত্রণাদায়ক শাস্তির খবর দিতে। এ আয়াত সেই কথার রেশ ধরে তাদের চিনিয়ে দেয়। কুরতুবীর মতে 'যারা' দিয়ে মুনাফিকদেরই বর্ণনা চলছে। তাবারীও তা-ই বলেন, আর দুই আয়াতকে একটি সম্বোধনে মিলিয়ে দেন: হে মুহাম্মাদ, যে মুনাফিকরা কুফরের লোকদের মিত্র বানায়, তাদের এই খবর শুনিয়ে দিন।"
+          },
+          {
+            "en": "In fourteen Arabic words the verse names what they did, asks what they wanted from it, and answers its own question. Its neighbours have their own articles: 4:137 on people who kept turning back from faith, 4:140 on sitting where Allah's verses are mocked. Later, 4:144 brings back the same phrase, allies instead of the believers, as a prohibition spoken to the believers. Here it is still a description. It shows a choice that some people around the Prophet ﷺ had already made, and sets a question beside it.",
+            "bn": "চৌদ্দটি আরবি শব্দে আয়াতটি বলে দেয় তারা কী করেছে, প্রশ্ন করে তা থেকে তারা কী চেয়েছিল, তারপর নিজেই জবাব দেয়। আশপাশের আয়াতের আলাদা প্রবন্ধ আছে: ৪:১৩৭ নিয়ে, যেখানে কিছু মানুষ বারবার ঈমান থেকে ফিরে যায়, আর ৪:১৪০ নিয়ে, যেখানে আল্লাহর আয়াতকে ঠাট্টা করার আসরে বসার কথা। পরে ৪:১৪৪ আয়াতে একই কথা ফিরে আসে, মুমিনদের ছেড়ে কাফিরদের মিত্র বানানো। সেখানে তা সরাসরি মুমিনদের প্রতি নিষেধ। এখানে এখনও বর্ণনা চলছে। নবী ﷺ-এর চারপাশের কিছু মানুষ যে পথ আগেই বেছে নিয়েছিল, আয়াত সেটা দেখায়, আর পাশে রাখে একটা প্রশ্ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hand Given, a Hand Withdrawn",
+          "bn": "এক হাত বাড়ানো, এক হাত গুটানো"
+        },
+        "p": [
+          {
+            "en": "What did it mean to take them as awliya'? At-Tabari glosses the word as helpers and close friends. Al-Baghawi says allies and helpers, or bitana, an inner circle of confidants. The Muyassar shows the other half of the picture: they made the disbelievers their supporters, abandoned alliance with the believers, and had no wish for the believers' affection. At-Tabari takes min dun here in its plain sense, other than the believers. So the conduct described has two sides to it: a hand given to the disbelievers, and a hand withdrawn from the believers.",
+            "bn": "কাউকে আওলিয়া বানানো মানে কী? তাবারীর ব্যাখ্যায় সাহায্যকারী আর অন্তরঙ্গ বন্ধু। বাগাভী বলেন মিত্র ও সাহায্যকারী, অথবা বিতানা, মানে মনের কথা জানে এমন ভেতরের লোক। মুয়াসসার ছবির অন্য দিকটাও দেখায়: তারা কাফিরদের সহায় বানাল, মুমিনদের মিত্রতা ছেড়ে দিল, মুমিনদের ভালোবাসা পাওয়ার কোনো আগ্রহও রাখল না। মিন দূন কথাটিকে তাবারী এখানে সোজা অর্থে নেন: মুমিনদের বাইরে অন্য কাউকে। তাই যে আচরণের কথা হচ্ছে, তার দুটি দিক। একদিকে হাত বাড়ানো, অন্যদিকে হাত গুটিয়ে নেওয়া।"
+          },
+          {
+            "en": "Ibn Kathir describes how it worked. In reality, he writes, they were with the disbelievers: they gave them their loyalty, passed them affection in secret, and told them when alone that they were only with them and were only mocking. The ones mocked, he explains, were the believers, to whom they made a show of agreement. This is close to what 2:14 reports of such people. In his account, then, the alliance is also a concealment. One company was being told one thing, and the other company the opposite.",
+            "bn": "ব্যাপারটা কীভাবে চলত, ইবন কাসীর তা খুলে বলেন। তাঁর কথায়, আসলে তারা ছিল কাফিরদেরই সঙ্গে। তাদের প্রতি আনুগত্য রাখত, গোপনে ভালোবাসা পৌঁছে দিত, আর একান্তে পেলে বলত: আমরা তো তোমাদেরই সঙ্গে, আমরা শুধু ঠাট্টা করছি। ইবন কাসীর জানান, এই ঠাট্টার নিশানা ছিলেন মুমিনরা, যাঁদের সামনে তারা একমত হওয়ার ভান করত। ২:১৪ আয়াতে এমন লোকদের মুখে প্রায় এই কথাই আছে। তাই তাঁর বর্ণনায় এই মিত্রতা একই সঙ্গে লুকোচুরিও। এক দলকে বলা হচ্ছে এক কথা, আরেক দলকে ঠিক তার উল্টো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names That Belong to Then",
+          "bn": "নামগুলো সেই সময়ের"
+        },
+        "p": [
+          {
+            "en": "Some commentators attach particular people to the scene. Al-Baghawi reads the disbelievers here as the Jews, and says that what was sought with them was help and the upper hand over Muhammad ﷺ and his Companions. Al-Qurtubi relays something narrower from Ibn 'Abbas (RA): the words about seeking with them mean Banu Qaynuqa', because Ibn Ubayy used to ally himself with them. Al-Qurtubi gives no chain for this here, so it stands simply as he relays it. At-Tabari, the Muyassar and as-Sa'di name no tribe and speak of disbelievers in general.",
+            "bn": "কোনো কোনো তাফসীরকার দৃশ্যটাকে নির্দিষ্ট মানুষের সঙ্গে মেলান। বাগাভী এখানে কাফির বলতে বোঝেন ইহুদিদের। তাঁর ব্যাখ্যায়, তাদের কাছে চাওয়া হচ্ছিল সাহায্য, আর মুহাম্মাদ ﷺ ও তাঁর সাহাবীদের উপর জয়। কুরতুবী ইবন আব্বাস (রাঃ) থেকে আরও নির্দিষ্ট কথা আনেন: 'তাদের কাছে চায়' বলতে বনু কাইনুকা উদ্দেশ্য, কারণ ইবন উবাই তাদের সঙ্গে মিত্রতা রাখত। কুরতুবী এখানে এর কোনো সনদ দেননি, তাই কথাটা তাঁর বর্ণনা হিসেবেই রইল। তাবারী, মুয়াসসার ও সা'দী কোনো গোত্রের নাম নেন না, তাঁরা সাধারণভাবে কাফিরদের কথা বলেন।"
+          },
+          {
+            "en": "The setting these reports draw is open hostility: people who claimed to stand with the believers were looking elsewhere for the upper hand over the Prophet ﷺ. This needs saying plainly. The verse describes those people in that conflict, and it licenses nothing against any living person or community. It is no ground for hostility toward Jews or the followers of any religion, for suspecting a neighbour, or for calling anyone a hypocrite. The names belong to that time and stay there. Of those who do not fight the believers over religion, the Qur'an speaks in 60:8, in terms of kindness and justice.",
+            "bn": "এসব বর্ণনায় পটভূমিটা খোলাখুলি শত্রুতার। মুখে যারা নিজেদের মুমিনদের দলের বলত, তারাই নবী ﷺ-এর উপর জয় পেতে তাকিয়ে ছিল অন্যদের দিকে। কথাটা তাই সোজাসুজি বলা দরকার। আয়াতটি সেই সংঘাতের সেই মানুষগুলোর বর্ণনা দেয়। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই। ইহুদি বা অন্য কোনো ধর্মের মানুষের প্রতি শত্রুতা, প্রতিবেশীকে সন্দেহ করা, কাউকে মুনাফিক বলা, এর কোনোটার ভিত্তি এ আয়াত নয়। নামগুলো সেই সময়ের, সেখানেই থাকবে। যারা দ্বীনের কারণে মুমিনদের সঙ্গে লড়ে না, তাদের বেলায় কুরআন ৬০:৮ আয়াতে সদাচার ও ইনসাফের কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Were They After?",
+          "bn": "কী চাইছিল তারা?"
+        },
+        "p": [
+          {
+            "en": "A-yabtaghuna 'indahumu l-'izzah: do they seek might with them? The question is not asked to find something out. Ibn Kathir says Allah spoke it in rebuke of the path they had taken. The glosses of what they wanted run close together. At-Tabari: protection and strength, through taking them as allies. The Muyassar: help and protection. Al-Baghawi: aid, and the upper hand over the Prophet ﷺ and his Companions; under 'it is said' he adds a second view, power and dominance. In these glosses 'izza is more than a sense of dignity. It is the hope of being safe beside whoever looks strong.",
+            "bn": "আ-ইয়াবতাগূনা 'ইনদাহুমুল 'ইযযাহ: তারা কি ওদের কাছে ইযযাহ খোঁজে? প্রশ্নটা কিছু জানার জন্য নয়। ইবন কাসীর বলেন, তাদের বেছে নেওয়া পথের নিন্দা করেই আল্লাহ এ কথা বলেছেন। তারা কী চাইছিল, সে ব্যাখ্যাগুলো কাছাকাছি। তাবারী: ওদের মিত্র বানিয়ে সুরক্ষা ও শক্তি। মুয়াসসার: সাহায্য ও সুরক্ষা। বাগাভী: সহায়তা, আর নবী ﷺ ও তাঁর সাহাবীদের উপর জয়। 'বলা হয়' বলে তিনি আরেকটি মতও দেন: শক্তি ও প্রাধান্য। এসব ব্যাখ্যায় ইযযাহ শুধু মান-মর্যাদার অনুভূতি নয়। যাকে শক্তিশালী দেখায়, তার পাশে দাঁড়িয়ে নিরাপদ থাকার আশা।"
+          },
+          {
+            "en": "As-Sa'di asks what carried them to this, and says the verse's question states the real condition of the hypocrites. They thought ill of Allah. Their certainty that He would help His believing servants was weak. They noticed some of the means the disbelievers had, and their sight fell short of what lay beyond. So they took them as allies, to gain might and help through them. Ma'arif al-Qur'an describes a similar assumption: that visible influence, power and collective strength could pass honour on to those who kept close. The article on 5:51 follows the fear behind such hedging through 5:52.",
+            "bn": "কী তাদের এ পথে টেনে আনল, সা'দী এ প্রশ্ন তোলেন। তাঁর মতে আয়াতের প্রশ্নটাই মুনাফিকদের আসল অবস্থা বলে দেয়। আল্লাহ সম্পর্কে তাদের ধারণা ছিল মন্দ। তিনি মুমিন বান্দাদের সাহায্য করবেন, এ ইয়াকীন ছিল দুর্বল। কাফিরদের হাতে থাকা কিছু উপকরণ তাদের চোখে পড়েছিল, কিন্তু তার ওপারে দৃষ্টি পৌঁছায়নি। তাই ওদের মিত্র বানিয়ে তারা ক্ষমতা আর সাহায্য পেতে চেয়েছিল। মাআরিফুল কুরআনও এমন এক ধারণার কথা বলে: চোখে দেখা প্রভাব, ক্ষমতা আর সম্মিলিত শক্তি কাছের লোকদেরও সম্মান এনে দেবে। এমন দুই দিক সামলানোর পেছনে যে ভয়, ৫:৫১ আয়াতের প্রবন্ধে ৫:৫২ আয়াতের কথা ধরে তা বলা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hard Ground, Heavy Illness",
+          "bn": "শক্ত মাটি, কঠিন অসুখ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari pauses over the word itself. The root of 'izza, he says, is shidda, hardness or severity, and he shows it from ordinary Arabic. Firm, hard ground is called 'azaz. When a sick person's illness grows severe, the Arabs say ustu'izza 'ala l-marid. Meat that has become firm is said to ta'azzaza. And a person says 'azza 'alayya, it is hard on me, that such a thing should happen. In all of these something is tight, heavy or unyielding, and might and honour carry that sense with them.",
+            "bn": "তাবারী শব্দটার উপর একটু থামেন। তাঁর মতে ইযযাহর মূলে আছে শিদ্দাহ, মানে কঠিনতা বা তীব্রতা। রোজকার আরবি থেকে তিনি তা দেখান। শক্ত, কঠিন জমিকে বলে 'আযায। রোগীর অসুখ তীব্র হলে বলা হয় উসতু'ইযযা 'আলাল মারীদ। মাংস শক্ত হয়ে গেলে বলা হয় তা'আযযাযা। আর কোনো কিছু মনে ভারী লাগলে মানুষ বলে 'আযযা 'আলাইয়া, এমন হওয়াটা আমার জন্য কঠিন। সবগুলোতেই কিছু না কিছু আঁটসাঁট, ভারী বা অনড়। ক্ষমতা ও সম্মান অর্থেও শব্দটা সেই রেশ বয়ে আনে।"
+          },
+          {
+            "en": "Al-Qurtubi comes to it from another side. 'Izza is ghalaba, prevailing, and he gives the verb: 'azzahu, he overcame him. In explaining the verse's answer al-Baghawi uses three words, dominance, strength and capacity, and Ma'arif al-Qur'an says might and mastery. Set beside at-Tabari's examples, the picture is of a strength that does not give way. This is what these people hoped to borrow. The verse does not say that wanting it was foolish. It says they had gone to people who did not own it.",
+            "bn": "কুরতুবী আসেন অন্য দিক থেকে। ইযযাহ মানে গালাবা, জয়ী হওয়া। ক্রিয়াটাও তিনি দেন: 'আযযাহু, সে তাকে হারিয়ে দিল। আয়াতের জবাবটা বোঝাতে বাগাভী তিনটি শব্দ আনেন: প্রাধান্য, শক্তি ও সামর্থ্য। মাআরিফুল কুরআন বলে ক্ষমতা ও কর্তৃত্ব। তাবারীর উদাহরণগুলোর পাশে রাখলে যে ছবি দাঁড়ায়, তা এমন শক্তির, যা নুয়ে পড়ে না। এই জিনিসটাই তারা ধার নিতে চেয়েছিল। চাওয়াটাই বোকামি ছিল, আয়াত এমন কথা বলে না। বলে, তারা এমন লোকের কাছে গেছে যারা এর মালিক নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Whole of It Is His",
+          "bn": "পুরোটাই তাঁর"
+        },
+        "p": [
+          {
+            "en": "Fa-inna l-'izzata lillahi jami'an: might belongs to Allah, all of it. At-Tabari turns this answer back on the alliance. The very people they took as allies in hope of might, he says, are themselves the lowly and the few. Why did they not take their allies from the believers, and seek might, protection and help from Allah, to whom these belong, who raises whom He wills and humbles whom He wills? His words weigh that alliance in that conflict and judge no people living now. The Muyassar puts it briefly: those they turned to do not possess it.",
+            "bn": "ফা-ইন্নাল 'ইযযাতা লিল্লাহি জামী'আ: ইযযাহ তো আল্লাহরই, সবটুকু। তাবারী এ জবাবকে ফিরিয়ে আনেন সেই মিত্রতার দিকেই। তাঁর কথায়, ক্ষমতার আশায় যাদের তারা মিত্র বানিয়েছে, তারা নিজেরাই হীন ও সংখ্যায় অল্প। তারা মুমিনদের মধ্য থেকে মিত্র নিল না কেন? তাহলে তো ইযযাহ, সুরক্ষা ও সাহায্য চাইতে পারত আল্লাহর কাছে, যিনি এসবের মালিক, যাকে চান সম্মান দেন আর যাকে চান অপমানিত করেন। তাবারীর এ কথা সেই সংঘাতের সেই মিত্রতার মাপ, জীবিত কোনো জনগোষ্ঠীর বিচার নয়। মুয়াসসার অল্প কথায় বলে: যাদের কাছে তারা গেছে, এসব তাদের হাতে নেই।"
+          },
+          {
+            "en": "As-Sa'di gives the reason: the forelocks of the servants are in His hand, and His will takes effect in them. He adds that Allah has guaranteed help to His religion and His believing servants, though some trial may come in between. Ibn Kathir says that all might is Allah's alone, with no partner, and belongs to whoever He gives it to. What is intended, he says, is to stir people to seek might from Allah, to take refuge in being His servants, and to join the ranks of His believing servants. The rebuke becomes an invitation to everyone who hears it.",
+            "bn": "কারণটা সা'দী বলে দেন: বান্দাদের কপালের চুল তাঁর হাতে, তাদের মধ্যে তাঁর ইচ্ছাই কার্যকর। তিনি আরও বলেন, আল্লাহ তাঁর দ্বীন ও মুমিন বান্দাদের সাহায্যের দায়িত্ব নিয়েছেন, মাঝখানে কিছু পরীক্ষা এলেও। ইবন কাসীরের কথায়, সব ইযযাহ একমাত্র আল্লাহর, এতে তাঁর কোনো শরীক নেই, আর তা সে-ই পায় যাকে তিনি দেন। তাঁর মতে এ কথার উদ্দেশ্য মানুষকে উদ্বুদ্ধ করা: তারা আল্লাহর কাছেই ইযযাহ খুঁজুক, তাঁর বন্দেগিতে আশ্রয় নিক, তাঁর মুমিন বান্দাদের কাতারে শামিল হোক। তিরস্কারটা এভাবে সব শ্রোতার জন্য দাওয়াত হয়ে যায়।"
+          },
+          {
+            "en": "The same truth is stated in 10:65, in 35:10, and in 63:8, which names His Messenger and the believers after Him. The article on 35:10 works through that clause, so it is not retold here. What belongs to 4:139 is the direction it comes from. 35:10 opens with anyone who wants honour and tells him where it is. This verse opens with people who have already gone elsewhere for it, and asks what they went there to find. Its last word, jami'an, returns at the end of 4:140, where the hypocrites and the disbelievers are gathered in Hell all together.",
+            "bn": "একই সত্য আছে ১০:৬৫ ও ৩৫:১০ আয়াতে, আর ৬৩:৮ আয়াতে, যেখানে আল্লাহর পরে তাঁর রসূল ও মুমিনদের কথাও এসেছে। ৩৫:১০ আয়াতের প্রবন্ধে কথাটার বিস্তারিত আলোচনা আছে, তাই এখানে আর বলা হলো না। ৪:১৩৯ আয়াতের নিজের বৈশিষ্ট্য হলো, কথাটা কোন দিক থেকে আসছে। ৩৫:১০ শুরু হয় এমন যে কাউকে নিয়ে, যে সম্মান চায়, আর বলে দেয় তা কোথায়। এ আয়াত শুরু হয় তাদের নিয়ে, যারা এর খোঁজে আগেই অন্য কোথাও চলে গেছে, আর জিজ্ঞেস করে, সেখানে তারা কী খুঁজতে গেল। শেষ শব্দ জামী'আ আবার ফিরে আসে ৪:১৪০ আয়াতের শেষে, যেখানে মুনাফিক ও কাফির সবাইকে একসঙ্গে জাহান্নামে জড়ো করার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sin Is Not Hypocrisy",
+          "bn": "গুনাহ মানেই মুনাফিকি নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws a limit from the opening clause. Since it describes the hypocrites, he says, it is evidence that someone who affirms Allah's oneness and commits a sin is not a hypocrite, for he does not take the disbelievers as allies. A believer who slips is not the person in this verse. Only Allah sees what lies under a claim of faith, and this article calls no one a hypocrite.",
+            "bn": "শুরুর অংশ থেকে কুরতুবী একটা সীমা টানেন। এটি মুনাফিকদের বর্ণনা, তাই তাঁর মতে এতে প্রমাণ আছে যে তাওহীদে বিশ্বাসী কেউ গুনাহ করলেই মুনাফিক হয়ে যায় না, কারণ সে কাফিরদের মিত্র বানায় না। পা পিছলে যাওয়া মুমিন এ আয়াতের মানুষটি নয়। ঈমানের দাবির নিচে কী আছে, তা দেখেন শুধু আল্লাহ। এ প্রবন্ধ কাউকে মুনাফিক বলছে না।"
+          },
+          {
+            "en": "He adds that the verse contains a prohibition on allying with the disbeliever, and on taking them as helpers in works tied to the religion. In support he cites a report from 'A'isha (RA), saying only that it is in the Sahih, and gives it in a single sentence. Muslim records the full account (1817), and its ending matters as much as the refusal al-Qurtubi quotes. She says:",
+            "bn": "তিনি আরও বলেন, কাফিরের সঙ্গে মিত্রতা করা, আর দ্বীনের সঙ্গে জড়িত কাজে তাদের সহায় বানানো, দুটোরই নিষেধ এ আয়াতের মধ্যে আছে। সমর্থনে আনেন আয়েশা (রাঃ)-এর একটি বর্ণনা। শুধু জানান যে তা সহীহ গ্রন্থে আছে, আর ঘটনাটা দেন এক বাক্যে। পুরো বিবরণ আছে মুসলিমে (১৮১৭)। কুরতুবীর উদ্ধৃত ফিরিয়ে দেওয়ার কথাটি যতটা জরুরি, ঘটনার শেষটাও ততটাই। আয়েশা (রাঃ) বলেন:"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Twice Sent Back, Then Welcomed",
+          "bn": "দুবার ফেরত, তারপর ডাক"
+        },
+        "p": [
+          {
+            "en": "\"The Messenger of Allah ﷺ set out towards Badr. When he was at Harrat al-Wabara, a man caught up with him who was known for daring and courage, and the Companions of the Messenger of Allah ﷺ were glad when they saw him. When he caught up with him, he said to the Messenger of Allah ﷺ: I have come to follow you and take a share with you. The Messenger of Allah ﷺ said to him: Do you believe in Allah and His Messenger? He said: No. He said: Then go back, for I will not seek help from an idolater.\" (our translation)",
+            "bn": "\"রসূলুল্লাহ ﷺ বদরের দিকে বের হলেন। তিনি যখন হাররাতুল ওয়াবারায়, তখন এক লোক তাঁর নাগাল পেল, সাহস ও বীরত্বের জন্য যার নামডাক ছিল। তাকে দেখে রসূলুল্লাহ ﷺ-এর সাহাবীরা খুশি হলেন। নাগাল পেয়ে সে রসূলুল্লাহ ﷺ-কে বলল: আমি এসেছি আপনার অনুসরণ করতে আর আপনার সঙ্গে ভাগ পেতে। রসূলুল্লাহ ﷺ তাকে বললেন: তুমি কি আল্লাহ ও তাঁর রসূলের উপর ঈমান রাখো? সে বলল: না। তিনি বললেন: তাহলে ফিরে যাও, আমি কোনো মুশরিকের সাহায্য চাইব না।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "It continues: \"She said: Then he went on, until, when we were at ash-Shajara, the man caught up with him and said to him as he had said the first time, and the Prophet ﷺ said to him as he had said the first time. He said: Then go back, for I will not seek help from an idolater. He [the narrator] said: Then he went back, and caught up with him at al-Bayda', and he said to him as he had said the first time: Do you believe in Allah and His Messenger? He said: Yes. The Messenger of Allah ﷺ said to him: Then set out.\" (our translation)",
+            "bn": "বর্ণনা এখানেই থামে না: \"[আয়েশা (রাঃ)] বললেন: তারপর তিনি এগিয়ে চললেন। আমরা যখন শাজারায়, লোকটি তাঁর নাগাল পেল এবং প্রথমবার যা বলেছিল তা-ই বলল। নবী ﷺ-ও প্রথমবার যা বলেছিলেন তা-ই বললেন। বললেন: তাহলে ফিরে যাও, আমি কোনো মুশরিকের সাহায্য চাইব না। [বর্ণনাকারী] বললেন: তারপর সে ফিরে গেল, এরপর বাইদায় তাঁর নাগাল পেল। তিনি তাকে প্রথমবারের মতোই বললেন: তুমি কি আল্লাহ ও তাঁর রসূলের উপর ঈমান রাখো? সে বলল: হ্যাঁ। তখন রসূলুল্লাহ ﷺ তাকে বললেন: তাহলে চলো।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Twice his own answer turned him back, and when it changed he was told to set out. Al-Qurtubi brings the line for help in works of religion. He does not say the verse came down about it, and no commentary read here names a hadith as its occasion. This article draws no ruling from it and applies it to no one today. Two other texts are only named, since no grading comes with them: a narration Ibn Kathir takes from Ahmad, through Abu Rayhana, on pride in forefathers, and sayings of 'Umar (RA) on seeking honour, in Ma'arif al-Qur'an.",
+            "bn": "দুবার নিজের জবাবই তাকে ফিরিয়ে দিল, আর জবাব বদলাতেই তাকে বলা হলো: চলো। কুরতুবী বাক্যটি এনেছেন দ্বীনের কাজে সাহায্য নেওয়া প্রসঙ্গে। আয়াতটি এ ঘটনায় নাযিল হয়েছে, এমন কথা তিনি বলেন না। এখানে পড়া কোনো তাফসীরও কোনো হাদীসকে এ আয়াত নাযিলের উপলক্ষ বলে না। এ প্রবন্ধ এ থেকে কোনো হুকুম বের করছে না, আজকের কারও উপর তা প্রয়োগও করছে না। আরও দুটি বিষয়ের শুধু নাম নেওয়া হলো, কারণ সঙ্গে কোনো মান উল্লেখ নেই: পূর্বপুরুষ নিয়ে গর্ব প্রসঙ্গে আবু রায়হানার সূত্রে আহমাদের এক বর্ণনা, যা ইবন কাসীর এনেছেন, আর সম্মান খোঁজা নিয়ে উমর (রাঃ)-এর কিছু উক্তি, যা মাআরিফুল কুরআনে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When I Feel Small",
+          "bn": "নিজেকে ছোট মনে হলে"
+        },
+        "p": [
+          {
+            "en": "Read for oneself, the verse asks where a person goes for strength. As-Sa'di's account gives the mirror its shape: sight that stops at visible means and does not reach Him who holds them. It can happen quietly. Someone with a title or a confident voice enters the room, and I agree with what I do not believe, or hide what I should be glad of. What did I hope he would give me? Whoever asks the Owner of might needs no second face. When I next feel small, will I ask Allah first?",
+            "bn": "নিজের জন্য পড়লে আয়াতটির প্রশ্ন হলো, শক্তির খোঁজে মানুষ কোথায় যায়। সা'দীর বর্ণনাতেই আয়নাটা তৈরি আছে: চোখ আটকে যায় সামনের উপকরণে, সেসব যাঁর হাতে তাঁর পর্যন্ত পৌঁছায় না। এমনটা ঘটে চুপচাপ। বড় পদ বা জোরালো গলার কেউ ঘরে ঢোকে, আর আমি এমন কথায় সায় দিই যা বিশ্বাস করি না, কিংবা যা নিয়ে খুশি থাকার কথা তা লুকিয়ে ফেলি। সে আমাকে কী দেবে ভেবেছিলাম? ইযযাহর আসল মালিকের কাছে যে চায়, তার দ্বিতীয় কোনো চেহারা লাগে না। পরেরবার নিজেকে ছোট মনে হলে আমি কি আগে আল্লাহর কাছে চাইব?"
+          }
+        ]
+      }
+    ]
+  },
   "4:140": {
     "sections": [
       {
