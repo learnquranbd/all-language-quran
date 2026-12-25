@@ -10399,6 +10399,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:115": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Statement About the Book",
+          "bn": "কিতাব সম্পর্কে এক ঘোষণা"
+        },
+        "p": [
+          {
+            "en": "Wa-tammat kalimatu rabbika sidqan wa-'adlan: and the word of your Lord is complete in truth and justice. The sentence comes straight after a question and a Book. In 6:114 the Prophet ﷺ was told to ask whether he should seek any judge but Allah, who sent down the Book set out in detail. Before that, in 6:109, people had sworn that a sign would make them believe. Ma'arif al-Qur'an reads 6:115 as adding two more qualities of that Book, enough to show whose word it is: it is perfect in truth and justice, and no one can change it.",
+            "bn": "ওয়া তাম্মাত কালিমাতু রাব্বিকা সিদকান ওয়া আদলা: সত্যে ও ন্যায়ে তোমার রবের বাণী পূর্ণ। কথাটি আসে একটি প্রশ্ন আর একটি কিতাবের ঠিক পরে। ৬:১১৪ আয়াতে নবী ﷺ-কে এই প্রশ্ন রাখতে বলা হয়েছিল: আমি কি আল্লাহ ছাড়া অন্য কাউকে বিচারক খুঁজব, যখন তিনিই বিশদ করে কিতাব নাযিল করেছেন? তার আগে ৬:১০৯ আয়াতে কিছু মানুষ কসম খেয়েছিল, নিদর্শন এলে তারা ঈমান আনবেই। মাআরিফুল কুরআনের পাঠে ৬:১১৫ আয়াত সেই কিতাবের আরও দুটি গুণ জানায়, আর এ বাণী কার, তা বোঝাতে এ দুটিই যথেষ্ট। সত্যে ও ন্যায়ে এটি পরিপূর্ণ, আর একে কেউ বদলাতে পারে না।"
+          },
+          {
+            "en": "The verse makes three statements. The word is complete; none can alter His words; He is the Hearing, the Knowing. The reflection on 6:116 explains the first briefly, because that verse leans on it, and gives Qatada's pairing there: true in what He said, just in what He ruled. None of the commentaries read here attaches a hadith or an occasion of revelation to this verse, so what follows rests on its wording and on their explanations.",
+            "bn": "আয়াতটিতে তিনটি ঘোষণা আছে। বাণী পূর্ণ; তাঁর বাণী বদলানোর কেউ নেই; তিনি সর্বশ্রোতা, সর্বজ্ঞ। প্রথমটির কথা ৬:১১৬ আয়াতের আলোচনায় সংক্ষেপে এসেছে, কারণ সে আয়াত এর ওপর ভর করেই দাঁড়ায়। কাতাদার জোড়া কথাটাও সেখানে আছে: যা বলেছেন তাতে সত্য, যা ফয়সালা করেছেন তাতে ন্যায়। যে তাফসীরগুলো এখানে দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস বা নাযিলের কোনো উপলক্ষ জুড়ে দেয়নি। তাই সামনের কথাগুলো দাঁড়িয়ে আছে আয়াতের শব্দ আর মুফাসসিরদের ব্যাখ্যার ওপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Promise, Command, or Whole Book",
+          "bn": "ওয়াদা, আদেশ, নাকি পুরো কিতাব"
+        },
+        "p": [
+          {
+            "en": "Which word is meant? At-Tabari and the Muyassar answer: the Qur'an. Al-Qurtubi reports two answers. Ibn 'Abbas (RA) said it means the promises of your Lord, which no one can change. Qatada said the words are the Qur'an, which no one can alter. Al-Baghawi spreads the meaning across what the words do: His command and His prohibition, His promise and His threat. He too records the Qur'an as a meaning, at the end of his note, under the words it is said.",
+            "bn": "কোন বাণীর কথা বলা হচ্ছে? তাবারী ও মুয়াসসারের উত্তর: কুরআন। কুরতুবী দুটি উত্তর আনেন। ইবন আব্বাস (রাঃ) বলেছেন, এর মানে তোমার রবের ওয়াদাগুলো, যা কেউ পাল্টাতে পারে না। কাতাদা বলেছেন, বাণী মানে কুরআন, যা বদলানোর কেউ নেই। বাগাভী অর্থটা ছড়িয়ে দেন বাণীর কাজের ওপর: তাঁর আদেশ ও নিষেধ, তাঁর ওয়াদা ও শাস্তির হুঁশিয়ারি। কুরআন অর্থটা তিনিও আনেন, তবে আলোচনার শেষে, 'বলা হয়েছে' কথাটি দিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi adds a remark that shows how such answers can stand side by side. The words, he says, may refer to the expressions themselves, or to what the expressions are about, such as promise and threat. One answer looks at the text; the other looks at what the text tells us to expect. He does not choose between Ibn 'Abbas (RA) and Qatada, and this reflection does not either.",
+            "bn": "কুরতুবীর একটি মন্তব্য থেকে বোঝা যায়, এমন উত্তরগুলো কীভাবে পাশাপাশি থাকতে পারে। তিনি বলেন, বাণী বলতে মুখের কথাগুলোকেও বোঝানো যায়, আবার কথাগুলো যে বিষয় নিয়ে, যেমন ওয়াদা আর শাস্তির হুঁশিয়ারি, তাকেও বোঝানো যায়। এক উত্তরের নজর কিতাবের পাঠে, অন্য উত্তরের নজর সেই পাঠ আমাদের কীসের অপেক্ষায় থাকতে বলে তার দিকে। ইবন আব্বাস (রাঃ) আর কাতাদার মধ্যে তিনি কাউকে বেছে নেন না, এ আলোচনাও নেয় না।"
+          },
+          {
+            "en": "There is also a difference in how the word is recited. Al-Baghawi reports that the readers of Kufa and Ya'qub read kalima, a single word, while the others read kalimat, words. Al-Qurtubi gives the same division, naming only the people of Kufa for the singular. The Arabic text shown with this verse has the singular here and, in the next clause, the plural: none can alter His words. Neither commentator draws a difference of meaning from the two readings.",
+            "bn": "শব্দটি পড়ার ধরনেও একটি পার্থক্য আছে। বাগাভী জানান, কুফার কারীরা আর ইয়াকুব পড়েছেন কালিমা, একবচনে, একটি বাণী। বাকিরা পড়েছেন কালিমাত, বহুবচনে, অনেক বাণী। কুরতুবীও একই ভাগ দেখান, তবে একবচনের জন্য শুধু কুফাবাসীদের নাম নেন। এ আয়াতের সঙ্গে যে আরবি পাঠ দেখানো হয়, তাতে এখানে একবচন, আর পরের বাক্যেই বহুবচন: তাঁর বাণীসমূহ বদলানোর কেউ নেই। দুই পাঠ থেকে অর্থের কোনো ফারাক এ দুই মুফাসসিরের কেউই বের করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Complete in What Respect",
+          "bn": "কোন দিক দিয়ে পূর্ণ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains how truth and justice attach to the word. Both nouns stand in the accusative as an explanation of it, he says, as in the sentence: I have twenty dirhams. The number alone leaves a question, twenty of what, and the noun answers it. Here complete leaves a similar question, and the two nouns answer: complete in truth, complete in justice. So the verse is speaking of how true the word is, and how just.",
+            "bn": "সত্য আর ন্যায় শব্দ দুটি বাণীর সঙ্গে কীভাবে জুড়েছে, তাবারী তা বুঝিয়ে বলেন। তাঁর মতে দুটি শব্দই এসেছে বাণীর ব্যাখ্যা হিসেবে, যেমন কেউ বলে: আমার কাছে বিশ দিরহাম আছে। শুধু সংখ্যা বললে প্রশ্ন থেকে যায়, বিশটা কী? পরের শব্দটা তার জবাব দেয়। এখানেও পূর্ণ বললে তেমনই একটা প্রশ্ন ওঠে, আর দুটি শব্দ তার জবাব দেয়: সত্যে পূর্ণ, ন্যায়ে পূর্ণ। তাই আয়াতের কথাটা হলো, এ বাণী কতটা সত্য আর কতটা ন্যায্য।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an rests on the verb. By bringing in tammat, it says, the verse shows that the Qur'an does not merely have the qualities of truth and justice; it is perfect and complete in them in every respect. It then measures how far that reaches: rulings that keep justice and balance for all peoples, for every generation to come and for every changed condition, which it says can only come from Allah. On this reading nothing has to be added later to make the word true, or corrected later to make it just.",
+            "bn": "মাআরিফুল কুরআন জোর দেয় ক্রিয়াটির ওপর। তার কথায়, তাম্মাত শব্দ এনে আয়াত বুঝিয়ে দিচ্ছে, কুরআনে সত্য ও ন্যায়ের গুণ শুধু আছে তা নয়, এ দুই গুণে কুরআন সব দিক থেকে পরিপূর্ণ। তারপর সে দেখায়, এ পূর্ণতা কত দূর পৌঁছায়: এমন বিধান, যা সব জাতির জন্য, আগামী প্রতিটি প্রজন্মের জন্য, বদলে যাওয়া প্রতিটি অবস্থার জন্য ন্যায় ও ভারসাম্য ধরে রাখে। তার মতে এমন বিধান কেবল আল্লাহর কাছ থেকেই আসতে পারে। এ পাঠে বাণীকে সত্য বানাতে পরে কিছু জুড়তে হয় না, ন্যায্য বানাতে পরে কিছু শুধরাতেও হয় না।"
+          },
+          {
+            "en": "The same opening, the word of your Lord is complete, stands in two other verses, and there each names a particular word. In 7:137 it is the good word fulfilled for the Children of Israel because they were patient: a promise kept. In 11:119 it is a warning, that Hell will be filled with jinn and people. Set beside 6:115, the two show both sides of what al-Baghawi lists, promise and threat. This comparison is the article's own; the commentaries read here do not make it.",
+            "bn": "একই শুরু, তোমার রবের বাণী পূর্ণ হলো, আরও দুটি আয়াতে আছে, আর সেখানে নির্দিষ্ট একটি বাণীর কথা বলা হয়েছে। ৭:১৩৭ আয়াতে তা বনী ইসরাঈলের জন্য কল্যাণের বাণী, যা তাদের সবরের কারণে পূর্ণ হয়েছে: রক্ষা করা এক ওয়াদা। ১১:১১৯ আয়াতে তা এক হুঁশিয়ারি, জাহান্নাম ভরা হবে জিন ও মানুষ দিয়ে। ৬:১১৫ আয়াতের পাশে রাখলে এ দুটিতে বাগাভীর তালিকার দুটি দিকই দেখা যায়, ওয়াদা আর শাস্তির হুঁশিয়ারি। এ তুলনা এ আলোচনার নিজের; এখানে দেখা তাফসীরগুলো তা করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truth About What Has Not Happened",
+          "bn": "যা ঘটেনি তার সত্যতা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an sorts all the subjects of the Qur'an into two kinds. The first tells: the events and conditions of world history that carry a lesson, the reward for good deeds and the warning of punishment for evil ones. The second instructs: the rulings laid down for human good. Truth, it says, belongs to the first. The events, conditions, promises and warnings that the Qur'an mentions are all true and correct, with no possibility of fault, defect or error in them.",
+            "bn": "মাআরিফুল কুরআন কুরআনের সব বিষয়কে দুই ভাগে সাজায়। প্রথম ভাগ খবর দেয়: পৃথিবীর ইতিহাসের শিক্ষণীয় ঘটনা ও অবস্থা, নেক আমলের পুরস্কার আর মন্দ আমলের শাস্তির হুঁশিয়ারি। দ্বিতীয় ভাগ পথ বাতলায়: মানুষের কল্যাণের জন্য দেওয়া বিধান। তার মতে সত্য কথাটি প্রথম ভাগের সঙ্গে যুক্ত। কুরআন যত ঘটনা, অবস্থা, ওয়াদা ও হুঁশিয়ারির কথা বলে, সবই সত্য ও সঠিক। তাতে দোষ, ত্রুটি বা ভুলের কোনো সম্ভাবনাই নেই।"
+          },
+          {
+            "en": "Al-Baghawi puts the weight on what has not happened yet. Truth here, he says, is truth in the promise and the threat, and he quotes Qatada and Muqatil: truthful in what He promised, just in what He ruled. A promise speaks about tomorrow, so it is trusted on the word of the One who gave it. As-Sa'di says that nothing is truer than the reports Allah has placed in this Book. They do not cite 4:122 here, but it turns the same thought into a question, straight after the promise of Gardens: who is truer in speech than Allah?",
+            "bn": "বাগাভী জোর দেন এমন বিষয়ের ওপর, যা এখনো ঘটেনি। তাঁর মতে এখানে সত্য মানে ওয়াদায় ও শাস্তির হুঁশিয়ারিতে সত্য। কাতাদা ও মুকাতিলের কথাও তিনি আনেন: যা ওয়াদা করেছেন তাতে সত্যবাদী, যা ফয়সালা করেছেন তাতে ন্যায়পরায়ণ। ওয়াদা বলে আগামীকালের কথা, তাই যিনি দিয়েছেন তাঁর কথার ওপর ভরসা করেই তা মানতে হয়। সা'দী বলেন, আল্লাহ এ কিতাবে যে খবর রেখেছেন, তার চেয়ে সত্য কোনো খবর নেই। তাঁরা এখানে ৪:১২২ আয়াত আনেননি, তবে সে আয়াত জান্নাতের ওয়াদার ঠিক পরেই একই ভাবনাকে প্রশ্ন বানিয়ে দেয়: কথায় আল্লাহর চেয়ে বেশি সত্যবাদী কে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Justice a Person Can Carry",
+          "bn": "যে ন্যায় মানুষ বইতে পারে"
+        },
+        "p": [
+          {
+            "en": "Justice, on the same division, belongs to the rulings, and Ma'arif al-Qur'an gives the word two senses. The first is that no one is wronged by them and no one's right is cut down or seized. The second is balance, i'tidal: the rulings do not simply follow what the human self desires, nor do they lay on people what human feeling and nature cannot bear. It supports this with 2:286, that Allah does not charge a soul beyond its capacity. A ruling can then be just to others and also bearable for the one who keeps it.",
+            "bn": "একই ভাগ অনুযায়ী ন্যায় কথাটি বিধানের সঙ্গে যুক্ত, আর মাআরিফুল কুরআন এর দুটি অর্থ দেয়। প্রথম অর্থ, এসব বিধানে কারও ওপর জুলুম হয় না, কারও হক খাটো করা বা কেড়ে নেওয়া হয় না। দ্বিতীয় অর্থ ভারসাম্য, ই'তিদাল: বিধানগুলো নফসের খেয়াল মেনে চলে না, আবার মানুষের স্বভাব ও অনুভূতি যা সইতে পারে না, তাও চাপিয়ে দেয় না। এর পক্ষে সে আনে ২:২৮৬ আয়াত: আল্লাহ কারও ওপর তার সাধ্যের বাইরে কিছু চাপান না। তাহলে একটি বিধান অন্যের প্রতি ন্যায্য হতে পারে, আবার যে মানছে তার জন্য বহনযোগ্যও হতে পারে।"
+          },
+          {
+            "en": "Ibn Kathir comes at justice from the side of prohibition. All that Allah commanded is justice, he says, and all that He forbade is false, because He forbids only what leads to harm. He supports it with 7:157, where the Prophet ﷺ commands people to what is right, forbids them what is wrong, makes good things lawful for them and foul things unlawful. As-Sa'di agrees: nothing is more just than His commands and His prohibitions.",
+            "bn": "ইবন কাসীর ন্যায়ের কথায় আসেন নিষেধের দিক থেকে। তিনি বলেন, আল্লাহ যা আদেশ করেছেন তার সবই ন্যায়, আর যা নিষেধ করেছেন তার সবই বাতিল, কারণ তিনি কেবল তা-ই নিষেধ করেন যা ক্ষতি ডেকে আনে। প্রমাণে তিনি আনেন ৭:১৫৭ আয়াত। সেখানে নবী ﷺ মানুষকে সৎকাজের আদেশ দেন, অসৎকাজ থেকে নিষেধ করেন, তাদের জন্য ভালো জিনিস হালাল করেন আর নোংরা জিনিস হারাম করেন। সা'দীও বলেন, তাঁর আদেশ ও নিষেধের চেয়ে ন্যায্য কিছু নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Could Alter It, and How",
+          "bn": "কে বদলাবে, কীভাবে বদলাবে"
+        },
+        "p": [
+          {
+            "en": "La mubaddila li-kalimatihi: none can alter His words. What altering means depends on which word is meant. If it is the Qur'an, the clause says that forgers can neither add to it nor take from it; al-Qurtubi gives this from Qatada, and al-Baghawi under the words it is said. If it is decree and promise, it says what al-Baghawi reports from Ibn 'Abbas (RA): none can turn back His decree or change His ruling, and His promise is never broken. The reflection on 6:116 gives two further readings.",
+            "bn": "লা মুবাদ্দিলা লিকালিমাতিহি: তাঁর বাণী বদলানোর কেউ নেই। বদলানো বলতে কী বোঝায়, তা নির্ভর করে কোন বাণীর কথা হচ্ছে তার ওপর। বাণী যদি কুরআন হয়, তাহলে কথাটার মানে, মিথ্যা রচনাকারীরা এতে কিছু বাড়াতেও পারে না, কমাতেও পারে না। কুরতুবী এটি আনেন কাতাদা থেকে, আর বাগাভী আনেন 'বলা হয়েছে' কথাটি দিয়ে। আর বাণী যদি ফয়সালা ও ওয়াদা হয়, তাহলে মানেটা হলো বাগাভী যা ইবন আব্বাস (রাঃ) থেকে আনেন: তাঁর ফয়সালা কেউ ফেরাতে পারে না, তাঁর হুকুম কেউ পাল্টাতে পারে না, তাঁর ওয়াদার কোনো খেলাফ হয় না। ৬:১১৬ আয়াতের আলোচনায় আরও দুটি পাঠ আছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an asks how such a change could come about at all. Someone might prove a mistake in the text, so that it had to be corrected, or an enemy might change it by force. It answers both with the promise of 15:9, where Allah says that He sent down the Reminder and that He guards it. A third way would be abrogation by Allah Himself. On that it relays a statement of Ibn 'Abbas (RA) about the last Prophet and the last Book, naming no collection for it, so it is only mentioned here.",
+            "bn": "মাআরিফুল কুরআন প্রশ্ন তোলে, এমন বদল আদৌ আসতে পারে কোন পথে। কেউ হয়তো কিতাবে কোনো ভুল প্রমাণ করে দেখাল, ফলে তা শুধরাতে হলো। কিংবা কোনো শত্রু জোর করে তা পাল্টে দিল। দুটির জবাবে সে আনে ১৫:৯ আয়াতের ওয়াদা, যেখানে আল্লাহ বলেন, এ উপদেশবাণী তিনিই নাযিল করেছেন আর তিনিই এর হেফাজত করেন। তৃতীয় পথ হতে পারত আল্লাহর নিজের পক্ষ থেকে রহিত করা। এ প্রসঙ্গে সে শেষ নবী ও শেষ কিতাব নিয়ে ইবন আব্বাস (রাঃ)-এর একটি কথা আনে, তবে কোনো হাদীসগ্রন্থের নাম দেয় না। তাই এখানে শুধু উল্লেখটুকুই থাকল।"
+          },
+          {
+            "en": "At-Tabari and al-Qurtubi both square this clause with the changing of earlier scriptures: for at-Tabari, what was altered there is other than what Allah says here that none can alter, and for al-Qurtubi, relaying Qatada, a change of wording counts for nothing against what He has ruled. They are explaining a clause about Allah's word. The verse describes that word, and it licenses nothing against Jews, Christians or any other living person or community, neither insult nor suspicion nor harm.",
+            "bn": "আগের কিতাবগুলোয় যে রদবদল হয়েছে, তার সঙ্গে এ বাক্যকে তাবারী ও কুরতুবী দুজনেই মিলিয়ে দেখান: তাবারীর মতে, সেখানে যা বদলানো হয়েছে তা সেই জিনিস নয়, যা কেউ বদলাতে পারে না বলে আল্লাহ এখানে জানাচ্ছেন; আর কাতাদার বরাতে কুরতুবীর কথা, তিনি যা ফয়সালা করেছেন তার সামনে শব্দের রদবদলের কোনো মূল্য নেই। তাঁরা আল্লাহর বাণী নিয়ে একটি বাক্যের ব্যাখ্যা দিচ্ছেন। আয়াতটি সেই বাণীরই বর্ণনা দেয়। ইহুদি, খ্রিষ্টান বা জীবিত অন্য কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না, অপমানেরও না, সন্দেহেরও না, ক্ষতিরও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Duty Drawn From It",
+          "bn": "এখান থেকে যে দায়িত্ব আসে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws a duty from the clause. The verse shows, he says, that what the Qur'an points to must be followed, because it is truth that cannot be replaced by something that contradicts it. And he gives the reason: it comes from One who is Wise, from whom nothing of any matter is hidden. The argument does not begin with whether the reader approves. It begins with where the word comes from.",
+            "bn": "কুরতুবী এ বাক্য থেকে একটি দায়িত্ব বের করেন। তিনি বলেন, আয়াতটি দেখায় যে কুরআন যেদিকে পথ দেখায়, তা মেনে চলা ওয়াজিব। কারণ এটি এমন সত্য, যার জায়গায় তার বিরোধী কিছু বসানো যায় না। এর পেছনের কারণটাও তিনি জানান: এটি এসেছে এমন প্রজ্ঞাময়ের কাছ থেকে, যাঁর কাছে কোনো বিষয়ের কিছুই গোপন নয়। পাঠকের পছন্দ হলো কি না, যুক্তির শুরু সেখান থেকে নয়। শুরু বাণীটি কোথা থেকে এসেছে সেখান থেকে।"
+          },
+          {
+            "en": "The same clause does different work elsewhere. In 6:34 it steadies the Prophet ﷺ by recalling messengers who were denied before him: they were patient until help reached them, and none can alter the words of Allah. In 18:27 it follows the order to recite what has been revealed to him of the Book of his Lord. In 6:115 it stands beside the question of who should judge. A grieved heart, a reciting tongue and a dispute are each given the same support, a word that will not change. Setting these verses side by side is this article's own step, not a commentator's.",
+            "bn": "একই বাক্য অন্য জায়গায় অন্য কাজ করে। ৬:৩৪ আয়াতে তা নবী ﷺ-কে দৃঢ় রাখে, আগের সেই রাসূলদের কথা মনে করিয়ে, যাঁদের অস্বীকার করা হয়েছিল: সাহায্য আসা পর্যন্ত তাঁরা সবর করেছিলেন, আর আল্লাহর বাণী বদলানোর কেউ নেই। ১৮:২৭ আয়াতে তা আসে এক আদেশের পরে, রবের কিতাব থেকে তাঁর কাছে যা ওহী করা হয়েছে তা তিলাওয়াত করার আদেশ। ৬:১১৫ আয়াতে তা দাঁড়ায় বিচারক কে হবেন, সেই প্রশ্নের পাশে। ব্যথিত হৃদয়, তিলাওয়াতরত জিহ্বা আর একটি বিবাদ, সবাই পায় একই ভরসা: এমন বাণী, যা বদলাবে না। আয়াতগুলোকে পাশাপাশি রাখা এ আলোচনার নিজের কাজ, কোনো তাফসীরকারের কথা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Heard What They Swore",
+          "bn": "তাদের কসম তিনি শুনেছেন"
+        },
+        "p": [
+          {
+            "en": "Wa-huwa as-Sami'u al-'Alim: and He is the Hearing, the Knowing. At-Tabari ties both names to the people of this passage. Allah hears what is said by those who set up equals to Him, who swore by Allah their strongest oaths that they would believe if a sign came to them (6:109), and He hears the rest of what His creation says. He knows what their oaths will come to, whether kept and true or false and broken, and He knows the other affairs of His servants.",
+            "bn": "ওয়া হুওয়াস সামীউল আলীম: আর তিনি সর্বশ্রোতা, সর্বজ্ঞ। তাবারী দুটি নামকেই এ অংশের মানুষগুলোর সঙ্গে জোড়েন। যারা আল্লাহর সমকক্ষ দাঁড় করায়, যারা আল্লাহর নামে সবচেয়ে কঠিন কসম খেয়ে বলেছিল নিদর্শন এলে তারা ঈমান আনবেই (৬:১০৯), তাদের কথা তিনি শোনেন। তাঁর সৃষ্টির বাকি সব কথাও শোনেন। তিনি জানেন তাদের কসমের পরিণতি কী হবে, তা রক্ষা হবে ও সত্য হবে, নাকি মিথ্যা হবে ও ভাঙবে। বান্দাদের অন্য সব বিষয়ও তিনি জানেন।"
+          },
+          {
+            "en": "Others open the names wider. As-Sa'di explains the Hearing as hearing all voices, in their different languages and for their many needs, and the Knowing as having knowledge that takes in the outward and the inward, the past and the future. Ibn Kathir has Him hear what His servants say and know when they move and when they are still. Both Ibn Kathir and Ma'arif al-Qur'an end on the outcome: He repays each person for what that person did.",
+            "bn": "অন্যরা নাম দুটির পরিধি আরও বড় করে দেখান। সা'দীর ব্যাখ্যায় সর্বশ্রোতা মানে তিনি সব আওয়াজ শোনেন, নানা ভাষায়, নানা রকম প্রয়োজনের কথায়। আর সর্বজ্ঞ মানে যাঁর জ্ঞান ঘিরে আছে প্রকাশ্য ও গোপন, অতীত ও ভবিষ্যৎ। ইবন কাসীরের কথায়, তিনি বান্দাদের কথা শোনেন, আর জানেন তারা কখন নড়ে, কখন স্থির থাকে। ইবন কাসীর আর মাআরিফুল কুরআন, দুই জায়গাতেই কথা শেষ হয় পরিণামে: যে যা করেছে, তিনি তাকে তার প্রতিদান দেবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When My Own Words Change",
+          "bn": "যখন আমার কথাই বদলে যায়"
+        },
+        "p": [
+          {
+            "en": "Our own words are another matter. We promise and forget, repeat what we half know, and judge after hearing half the story. The people of 6:109 swore their strongest oaths, and the same verse warned that a sign might not bring them to faith. That is a reason to look at our own promises, not to go looking for such people around us. A promise made and left hanging can be picked up again today, before Him who heard it.",
+            "bn": "আমাদের নিজেদের কথার ব্যাপারটা আলাদা। আমরা কথা দিয়ে ভুলে যাই, আধা-জানা কথা অন্যকে শোনাই, এক পক্ষের কথা শুনেই রায় দিয়ে বসি। ৬:১০৯ আয়াতের মানুষগুলো সবচেয়ে কঠিন কসম খেয়েছিল, আর সেই আয়াতই সতর্ক করেছিল, নিদর্শন এলেও হয়তো তারা ঈমান আনবে না। এর মানে এই নয় যে চারপাশে এমন মানুষ খুঁজে বেড়াতে হবে। বরং এ সুযোগে নিজের দেওয়া কথাগুলোর দিকে তাকানো যায়। যে কথা দিয়ে ঝুলিয়ে রাখা হয়েছে, তা আজই আবার হাতে নেওয়া যায়, যিনি তা শুনেছেন তাঁর সামনে।"
+          },
+          {
+            "en": "The two nouns can then be carried separately. Truth is for the day when something He promised seems slow: if His truth covers what is still to come, delay is not evidence against it. Justice is for the day when something He commanded feels heavy: the ruling wrongs no one and was not set beyond human strength, even when the harm it keeps away is out of sight. Where a ruling is unclear, or a real hardship stands in the way, asking someone of knowledge is part of taking the word seriously.",
+            "bn": "শব্দ দুটি তাহলে আলাদা আলাদা করেও সঙ্গে রাখা যায়। সত্য কথাটি সেদিনের জন্য, যেদিন তাঁর কোনো ওয়াদা আসতে দেরি হচ্ছে বলে মনে হয়। তাঁর সত্য যদি এখনো না-আসা বিষয়কেও ঘিরে থাকে, তাহলে দেরি তার বিরুদ্ধে কোনো প্রমাণ নয়। ন্যায় কথাটি সেদিনের জন্য, যেদিন তাঁর কোনো আদেশ ভারী লাগে। সে বিধান কারও ওপর জুলুম করে না, মানুষের শক্তির বাইরেও তা রাখা হয়নি, যে ক্ষতি তা ঠেকিয়ে রাখে সেটা চোখে না পড়লেও। কোনো বিধান অস্পষ্ট লাগলে, বা সত্যিকারের কোনো কষ্ট পথ আটকালে, জানেন এমন কাউকে জিজ্ঞেস করাও এ বাণীকে গুরুত্ব দেওয়ারই অংশ।"
+          }
+        ]
+      }
+    ]
+  },
   "6:116": {
     "sections": [
       {

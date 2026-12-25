@@ -61013,6 +61013,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Live as someone both guarded and recorded: trust the One who set keepers over you, and take care with the deeds they keep, because His messengers will come exactly on time.",
     "lessonBn": "এমনভাবে বাঁচুন যেন আপনি পাহারাতেও আছেন, হিসাবেও আছেন: যিনি রক্ষক পাঠিয়েছেন তাঁর উপর ভরসা রাখুন, আর যে আমল জমা হচ্ছে তাতে যত্ন নিন, কারণ তাঁর প্রেরিতরা ঠিক সময়েই আসবেন।"
+  },
+  "6:115": {
+    "reflectionEn": "Someone promises to call and never does. A price changes after the handshake. I say never again, and next month I say it again. Most of the words I live among can be bent, mine included. Then I read that the word of my Lord is complete, in truth and in justice, and that no one can alter it. What He says will come is coming. What He asks of me wrongs no one, and it is within what I can carry. The verse ends with two names: the Hearing, the Knowing. He heard the grand oaths of people who wanted one more sign before they would believe, and He hears mine. So which of His words have I been treating as open to bargaining?",
+    "reflectionBn": "কেউ ফোন করবে বলে কথা দেয়, আর করে না। হাত মেলানোর পরেও দাম বদলে যায়। আমি বলি আর কখনো না, পরের মাসে আবার সেই একই কথা বলি। যেসব কথার মধ্যে আমার দিন কাটে, তার বেশির ভাগই নড়চড় হয়, আমার নিজের কথাও। তারপর পড়ি, আমার রবের বাণী সত্যে ও ন্যায়ে পূর্ণ, আর তা বদলানোর কেউ নেই। তিনি যা আসবে বলেছেন, তা আসছেই। তিনি আমার কাছে যা চান, তাতে কারও ওপর জুলুম নেই, আর তা আমার সাধ্যের ভেতরেই। আয়াত শেষ হয় দুটি নামে: সর্বশ্রোতা, সর্বজ্ঞ। যারা ঈমান আনার আগে আরেকটা নিদর্শন চাইত, তাদের বড় বড় কসম তিনি শুনেছেন। আমার কথাও তিনি শোনেন। তাহলে তাঁর কোন কথাটা নিয়ে আমি এতদিন দর-কষাকষি করে আসছি?",
+    "pointsEn": [
+      "Which promise of Allah have I quietly stopped expecting because it seems to be taking long?",
+      "Which command of His do I treat as something to bargain over, and what do I tell myself to make that sound reasonable?",
+      "When did I last go back on my word after someone had relied on it, and have I put that right?",
+      "Am I waiting for one more sign before doing what I already know is right?",
+      "He heard everything I said today. Which sentence would I want to take back?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোন ওয়াদা আসতে দেরি হচ্ছে ভেবে আমি চুপচাপ তার আশা ছেড়ে দিয়েছি?",
+      "তাঁর কোন আদেশ নিয়ে আমি দর-কষাকষি করি? আর সেটাকে যুক্তিসঙ্গত শোনাতে নিজেকে কী বোঝাই?",
+      "কেউ আমার কথার ওপর ভরসা করার পর শেষ কবে আমি কথা ঘুরিয়েছি? সেটা কি ঠিক করে নিয়েছি?",
+      "যা ঠিক বলে আগেই জানি, তা করার জন্য আমি কি আরেকটা নিদর্শনের অপেক্ষায় বসে আছি?",
+      "আজ আমি যা যা বলেছি, সবই তিনি শুনেছেন। কোন কথাটা ফিরিয়ে নিতে পারলে ভালো হতো?"
+    ],
+    "lessonEn": "Lean on Allah's word as already complete: trust what it tells you, keep what it asks of you, and let your own promises be words that hold.",
+    "lessonBn": "আল্লাহর বাণীকে পূর্ণ জেনে তার ওপর ভর করুন: যা জানায় তা বিশ্বাস করুন, যা চায় তা মেনে চলুন, আর নিজের দেওয়া কথাও এমন রাখুন যা নড়ে না।"
   }
 };
 
