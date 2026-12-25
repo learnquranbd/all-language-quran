@@ -62413,6 +62413,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Be the one who brings relief, above all where you once brought hurt, and when what you waited for arrives, speak of Allah's favour before anything else.",
     "lessonBn": "মানুষের কাছে স্বস্তি নিয়ে যান, বিশেষ করে যেখানে একদিন কষ্ট দিয়েছিলেন। আর যার অপেক্ষায় ছিলেন তা এসে গেলে সবার আগে আল্লাহর নিয়ামতের কথা বলুন।"
+  },
+  "13:2": {
+    "reflectionEn": "Go outside and look up. Nothing you can see is holding the sky, yet it has stayed above you every day of your life. The sun and the moon keep at their work, each running to an end that was named for it. Then the verse comes nearer: the One who raised all this also arranges the matter, every matter, including the one that kept you awake last night. He sets out His signs clearly, and He says why: so that you may be certain of meeting your Lord. That is where the whole sky has been pointing. I plan my days as if I were the one holding them up. What would I stop fearing, and what would I stop putting off, if I were sure of that meeting?",
+    "reflectionBn": "বাইরে গিয়ে একবার উপরে তাকান। আকাশকে ধরে রেখেছে এমন কিছুই চোখে পড়ে না, অথচ জীবনের প্রতিটি দিন সে আপনার মাথার উপর থেকে গেছে। সূর্য আর চাঁদ নিজের কাজ করে যাচ্ছে, প্রত্যেকে ছুটছে তার জন্য ঠিক করা এক শেষের দিকে। তারপর আয়াত আরও কাছে আসে। যিনি এসব উঁচু করেছেন, সব বিষয় তিনিই পরিচালনা করেন, গত রাতে যে চিন্তায় আপনার ঘুম আসেনি সেটাও। তিনি নিদর্শনগুলো খুলে খুলে বলেন, আর কেন বলেন তা-ও জানিয়ে দেন: যাতে রবের সঙ্গে সাক্ষাতের ব্যাপারে আপনার মনে একিন আসে। গোটা আকাশ এতক্ষণ সেদিকেই ইশারা করছিল। আমি এমনভাবে দিনের পরিকল্পনা করি, যেন দিনগুলো আমিই ধরে রেখেছি। ওই সাক্ষাতের ব্যাপারে নিশ্চিত হলে আমি কোন ভয়টা ছেড়ে দিতাম, আর কোন কাজটা আর ফেলে রাখতাম না?",
+    "pointsEn": [
+      "When did I last look at the sky long enough to ask who keeps it there?",
+      "Which matter am I carrying this week as though its outcome depended on me alone?",
+      "Who and what had to come together, without my arranging it, for something I am proud of having done?",
+      "Do I treat the meeting with my Lord as a certainty I plan around, or as an idea I agree with?",
+      "If my own term, like the sun's, is already named, what do I want to have finished before it comes?"
+    ],
+    "pointsBn": [
+      "আকাশের দিকে শেষ কবে এতটা সময় নিয়ে তাকিয়েছি যে মনে প্রশ্ন জেগেছে, কে একে ধরে রেখেছেন?",
+      "এ সপ্তাহে কোন বিষয়টা আমি এমনভাবে বয়ে বেড়াচ্ছি, যেন তার ফল শুধু আমার উপরেই নির্ভর করে?",
+      "যে কাজ নিয়ে আমি গর্ব করি, তার পেছনে কত মানুষ আর কত জিনিস এক জায়গায় এসেছিল, যা আমি জোগাড় করিনি?",
+      "রবের সঙ্গে সাক্ষাৎকে কি আমি নিশ্চিত ধরে নিয়ে জীবন সাজাই, নাকি শুধু মুখে মেনে নিই?",
+      "সূর্যের মতো আমার মেয়াদও যদি ঠিক হয়ে থাকে, তা আসার আগে কোন কাজটা শেষ করে যেতে চাই?"
+    ],
+    "lessonEn": "Hand what you cannot control to the One who raised the sky and arranges every matter, and live today as someone certain of meeting Him.",
+    "lessonBn": "যা আপনার হাতে নেই, তা সঁপে দিন তাঁর কাছে, যিনি আকাশ উঁচু করেছেন আর সব বিষয় পরিচালনা করেন। আজকের দিনটা কাটান এমন মানুষের মতো, যে তাঁর সঙ্গে সাক্ষাতের ব্যাপারে নিশ্চিত।"
   }
 };
 

@@ -167,6 +167,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "13:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "Who Stands Behind the Book",
+          "bn": "এই কিতাব যাঁর কাছ থেকে"
+        },
+        "p": [
+          {
+            "en": "Surat ar-Ra'd has just said that what was sent down to the Prophet ﷺ is the truth, and that most people do not believe it (13:1). The very next word is the name Allah. Al-Qurtubi explains the join: once He had made clear that the Qur'an is true, He made clear that its Sender has perfect power, so look at what He has made and you will know how complete that power is. The claim was about a Book. The evidence brought for it is the sky.",
+            "bn": "সূরা রা'দ এইমাত্র বলেছে, নবী ﷺ-এর কাছে যা নাজিল হয়েছে তা সত্য, অথচ বেশিরভাগ মানুষ তা মানে না (১৩:১)। ঠিক পরের শব্দটিই আল্লাহর নাম। কুরতুবী এই যোগসূত্র বুঝিয়ে দেন। কুরআন যে সত্য, তা স্পষ্ট করার পর আল্লাহ স্পষ্ট করলেন, যিনি তা নাজিল করেছেন তাঁর ক্ষমতা নিখুঁত। তাই তাঁর সৃষ্টির দিকে তাকাও, তাহলেই বুঝবে সে ক্ষমতা কত পূর্ণ। দাবি ছিল কিতাব নিয়ে, আর তার প্রমাণ হিসেবে সামনে আনা হলো আকাশ।"
+          },
+          {
+            "en": "The verse's 26 words fall into two halves. The first says what He did: He raised the heavens, rose over the Throne, and put the sun and the moon to service. The second says what He does, and why: He arranges the matter, He details the signs, so that you may be certain of meeting your Lord. As-Sa'di hears creation and command joined in that second half, and he takes the whole verse as showing that He alone creates and arranges, and so worship belongs to Him alone.",
+            "bn": "আয়াতের ২৬টি শব্দ দুই ভাগে পড়া যায়। প্রথম ভাগে আছে তিনি কী করেছেন: আকাশ উঁচু করেছেন, আরশের উপর সমুন্নত হয়েছেন, সূর্য আর চাঁদকে কাজে লাগিয়েছেন। দ্বিতীয় ভাগে আছে তিনি কী করেন, আর কেন করেন: সব বিষয় পরিচালনা করেন, নিদর্শনগুলো খুলে বলেন, যাতে রবের সঙ্গে সাক্ষাতের ব্যাপারে তোমাদের একিন হয়। সা'দী এই দ্বিতীয় ভাগে সৃষ্টি আর হুকুমকে একসঙ্গে পান। তাঁর কাছে গোটা আয়াতের কথা হলো, সৃষ্টি ও পরিচালনা যাঁর একার, ইবাদতও শুধু তাঁরই প্রাপ্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Further Than the Words",
+          "bn": "আয়াত যতটুকু বলেছে, ততটুকুই"
+        },
+        "p": [
+          {
+            "en": "Bi-ghayri 'amadin tarawnaha: without pillars that you see. At-Tabari explains 'amad as columns, what a building is propped on. Whether there are no pillars at all, or pillars nobody sees, is a real disagreement, and its grammar and its names are set out in the reflection on 31:10. At this verse Ibn Kathir settles for none at all, as what suits the context. He points to 22:65, where Allah holds back the sky from falling on the earth except by His leave, and calls it the more complete display of power. Al-Baghawi also calls it the sounder view: no prop beneath the heavens, no hanger above them.",
+            "bn": "বিগাইরি আমাদিন তারাওনাহা: তোমরা দেখতে পাও এমন খুঁটি ছাড়া। তাবারী বলেন, আমাদ মানে থাম, যার উপর ভর দিয়ে দালান দাঁড়ায়। একেবারেই কোনো খুঁটি নেই, নাকি আছে কিন্তু কেউ দেখে না, এ নিয়ে সত্যিকারের মতভেদ আছে। তার ব্যাকরণ আর দুই পক্ষের নাম ৩১:১০ আয়াতের আলোচনায় দেওয়া আছে। এই আয়াতে এসে ইবন কাসীর রায় দেন, কোনো খুঁটিই নেই। প্রসঙ্গের সঙ্গে এটিই মানায় বলে তিনি মনে করেন। তিনি ২২:৬৫ আয়াত দেখান, যেখানে আল্লাহ আকাশকে ধরে রাখেন, যাতে তাঁর অনুমতি ছাড়া তা জমিনে না পড়ে। তাঁর মতে, এতেই কুদরতের প্রকাশ বেশি পূর্ণ। বাগাভীও এই মতকে বেশি সঠিক বলেন: আকাশের নিচে কোনো ঠেকনা নেই, উপরে কোনো ঝুলনও নেই।"
+          },
+          {
+            "en": "At-Tabari lists both views with their reports, then declines to go past the wording. The soundest thing to say, he writes, is what Allah said: they are raised without pillars that we see. No report says otherwise, and there is no proof for any other statement that we would be bound to accept. Al-Qurtubi relates from az-Zajjaj a way to put the other view: if there are pillars, it can be said that they are His power, by which He holds the heavens and the earth, and which we do not see. Nothing is settled between them here.",
+            "bn": "তাবারী দুই মতই বর্ণনাসহ তুলে ধরেন, তারপর আয়াতের শব্দের বাইরে এক পা-ও যেতে রাজি হন না। তাঁর ভাষায়, সবচেয়ে সঠিক হলো আল্লাহ যা বলেছেন তা-ই বলা: আকাশ উঁচু করা হয়েছে এমন খুঁটি ছাড়া, যা আমরা দেখি। এর বাইরে কোনো বর্ণনা নেই, মেনে নিতেই হবে এমন কোনো দলিলও নেই। অন্য মতটি কীভাবে বলা যায়, কুরতুবী তা আনেন যাজ্জাজ থেকে: খুঁটি যদি থাকেই, তবে বলা যায়, সে খুঁটি আল্লাহর কুদরত। তা দিয়েই তিনি আকাশ ও জমিন ধরে রাখেন, আর তা আমাদের চোখে পড়ে না। এখানে কোনো মতের পক্ষে রায় দেওয়া হচ্ছে না।"
+          },
+          {
+            "en": "Thumma stawa 'ala l-'arsh: then He rose over the Throne. At-Tabari says that He rose above it; the Muyassar and as-Sa'di say, in a way that befits His majesty; and Ibn Kathir says the words are passed on as they came. The same clause stands in 7:54 and 10:3, and what the commentators say about it is gathered in the reflections on those two verses. Nothing is added to it here.",
+            "bn": "সুম্মাসতাওয়া আলাল আরশ: তারপর তিনি আরশের উপর সমুন্নত হলেন। তাবারী বলেন, তিনি এর উপর সমুন্নত হলেন। মুয়াসসার ও সা'দী বলেন, এমনভাবে, যা তাঁর মহিমার উপযুক্ত। ইবন কাসীর বলেন, কথাটি যেভাবে এসেছে সেভাবেই বর্ণনা করা হয়। একই বাক্য আছে ৭:৫৪ ও ১০:৩ আয়াতে, আর তাফসীরকারেরা এ নিয়ে যা বলেছেন তা ওই দুই আয়াতের আলোচনায় একসঙ্গে রাখা আছে। এখানে নতুন কিছু যোগ করা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Harnessed for Our Good",
+          "bn": "আমাদের উপকারে নিয়োজিত"
+        },
+        "p": [
+          {
+            "en": "Wa sakhkhara sh-shamsa wa-l-qamar: and He subjected the sun and the moon. At-Tabari keeps the purpose in view. He made them run in the sky and put them to service for the good of His creatures, so that by their running people would know the number of the years and the reckoning, and would tell night from day. As-Sa'di widens the circle of those who gain: it is for the good of the servants, and of their livestock and their fruits.",
+            "bn": "ওয়া সাখখারাশ শামসা ওয়াল কামার: আর তিনি সূর্য ও চাঁদকে কাজে নিয়োজিত করেছেন। তাবারী উদ্দেশ্যটা সামনে রাখেন। আল্লাহ এ দুটিকে আকাশে চালিয়েছেন, সৃষ্টির কল্যাণে নিয়োজিত করেছেন, যাতে এদের চলা দেখে মানুষ বছরের সংখ্যা আর হিসাব জানতে পারে, রাত থেকে দিনকে আলাদা করতে পারে। উপকার কারা পায়, সা'দী সেই গণ্ডি আরও বড় করেন: বান্দারা তো বটেই, তাদের গবাদি পশু আর ফলফসলও।"
+          },
+          {
+            "en": "Al-Baghawi draws out the other side of the same verb: the two are maqhuran, mastered, and they run as Allah wills. Al-Qurtubi makes it a rule: every created thing is subject to the Creator. Ibn Kathir explains why these two are named. They are the most visible of the moving lights, so if they are in service, the others are all the more so. He cites 41:37, which forbids prostrating to the sun or the moon and commands prostrating to Allah, who created them.",
+            "bn": "একই ক্রিয়ার আরেকটা দিক ধরিয়ে দেন বাগাভী: এ দুটি মাকহূর, অর্থাৎ বশীভূত, আল্লাহ যেমন চান তেমনই চলে। কুরতুবী একে সাধারণ নিয়ম বানিয়ে বলেন, প্রতিটি সৃষ্টিই স্রষ্টার অধীন। বিশেষ করে এ দুটির নাম কেন এল, ইবন কাসীর তা বোঝান। চলমান আলোগুলোর মধ্যে এ দুটিই সবচেয়ে বেশি চোখে পড়ে। এরাই যখন কাজে নিয়োজিত, বাকিরা তো আরও বেশি। তিনি ৪১:৩৭ আয়াত আনেন, যেখানে সূর্য বা চাঁদকে সিজদা করতে নিষেধ করা হয়েছে, আর সিজদা করতে বলা হয়েছে আল্লাহকে, যিনি এদের সৃষ্টি করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Answers to Until When",
+          "bn": "কত দিন চলবে: তিন উত্তর"
+        },
+        "p": [
+          {
+            "en": "Kullun yajri li-ajalin musamma: each runs to a named term. Most of the commentaries consulted here take the term as the end of this world. At-Tabari says it is a known time, lasting until this world passes away and the Resurrection stands, when the sun is folded up. Mujahid's whole answer is one word, ad-dunya, this world. Al-Baghawi and al-Qurtubi say the same. As-Sa'di describes the run itself, an ordered course with no slackening and no fatigue, until Allah folds up this world and moves its people to the next, the home that lasts.",
+            "bn": "কুল্লুই ইয়াজরী লি-আজালিম মুসাম্মা: প্রত্যেকে চলছে এক নির্ধারিত মেয়াদের দিকে। এখানে দেখা বেশিরভাগ তাফসীর এই মেয়াদ বলতে দুনিয়ার শেষ বোঝে। তাবারী বলেন, এ এক জানা সময়। দুনিয়া শেষ হয়ে কিয়ামত কায়েম হওয়া পর্যন্ত তা চলবে, আর তখন সূর্যকে গুটিয়ে নেওয়া হবে। মুজাহিদের পুরো উত্তর এক শব্দের: আদ-দুনিয়া, এই দুনিয়া। বাগাভী আর কুরতুবীও একই কথা বলেন। সা'দী চলাটারও বর্ণনা দেন: সুশৃঙ্খল গতি, তাতে ঢিলেমি নেই, ক্লান্তিও নেই। এভাবেই চলবে, যতক্ষণ না আল্লাহ এই জগৎ গুটিয়ে মানুষকে নিয়ে যান আখিরাতে, যে ঘর স্থায়ী।"
+          },
+          {
+            "en": "A second answer al-Qurtubi gives from Ibn 'Abbas, and al-Baghawi carries it too: the term means their degrees and stations, which they reach and do not pass beyond. A third, which al-Qurtubi gives without a name, is that the moon crosses its course in a month and the sun in a year. Ma'arif al-Qur'an sets this beside the end of the world and allows either. Ibn Kathir also relates a view about their resting place, taken up at 36:38. The running is described there, at 39:5 and at 55:5. No answer is preferred here. The three above agree on this: the limit was named for the runners, not by them.",
+            "bn": "দ্বিতীয় উত্তরটি কুরতুবী আনেন ইবন আব্বাস থেকে, বাগাভীর তাফসীরেও তা আছে: মেয়াদ মানে এদের স্তর আর মনজিল, যে পর্যন্ত এরা পৌঁছায় কিন্তু পেরিয়ে যায় না। তৃতীয় উত্তর কুরতুবী আনেন কারও নাম না নিয়ে: চাঁদ তার পথ পাড়ি দেয় এক মাসে, সূর্য এক বছরে। মাআরিফুল কুরআন একে দুনিয়ার শেষ হওয়ার মতটির পাশে রাখে আর দুটোরই অবকাশ দেয়। ইবন কাসীর এদের থামার জায়গা নিয়েও একটি মত উল্লেখ করেন, সে কথা আছে ৩৬:৩৮ আয়াতের আলোচনায়। চলার বর্ণনা আছে সেখানে, আর ৩৯:৫ ও ৫৫:৫ আয়াতের আলোচনায়। এখানে কোনো উত্তরকে এগিয়ে রাখা হচ্ছে না। তবে উপরের তিনটি উত্তরই এক জায়গায় মেলে: সীমাটা এদের জন্য ঠিক করে দেওয়া হয়েছে। এরা নিজেরা তা ঠিক করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lifting Stumbles, Easing Distress",
+          "bn": "হোঁচট থেকে তোলা, কষ্ট সরানো"
+        },
+        "p": [
+          {
+            "en": "Yudabbiru l-amr: He arranges the matter. Mujahid's short gloss on this is set out at 10:3, and the command's descent from heaven to earth at 32:5. At-Tabari dwells on who does the arranging: He who raised the heavens without pillars that you see decides the affairs of this world and the next, all of them, and arranges all of it alone, with no partner, no backer and no helper. Al-Qurtubi puts it briefly: He turns the matter as He wills.",
+            "bn": "ইউদাব্বিরুল আমর: তিনি সব বিষয় পরিচালনা করেন। এ নিয়ে মুজাহিদের ছোট্ট ব্যাখ্যাটি আছে ১০:৩ আয়াতের আলোচনায়, আর আসমান থেকে জমিনে হুকুম নেমে আসার কথা ৩২:৫ আয়াতে। কে পরিচালনা করছেন, তাবারী এখানে সেদিকেই তাকান। যিনি দৃশ্যমান খুঁটি ছাড়া আকাশ উঁচু করেছেন, দুনিয়া ও আখিরাতের সব বিষয়ের ফয়সালা তিনিই করেন। পরিচালনাও করেন একা। তাঁর কোনো শরিক নেই, পৃষ্ঠপোষক নেই, সাহায্যকারীও নেই। কুরতুবী অল্প কথায় বলেন: তিনি যেভাবে চান, সেভাবেই তা ঘুরিয়ে চালান।"
+          },
+          {
+            "en": "As-Sa'di fills the word matter with things a person can recognise. He creates and provides, makes rich and makes poor, raises some peoples and lowers others, gives honour and takes it away. He lifts people up from their stumbles and relieves their distress. The list starts with the running of the upper world and the lower, and arrives at one person's fall and one person's grief.",
+            "bn": "বিষয় শব্দটিকে সা'দী ভরে দেন এমন সব জিনিস দিয়ে, যা মানুষ নিজের জীবনে চেনে। তিনি সৃষ্টি করেন, রিযিক দেন। কাউকে ধনী করেন, কাউকে অভাবী। কোনো জাতিকে ওঠান, কোনো জাতিকে নামান। সম্মান দেন, আবার কেড়েও নেন। হোঁচট খাওয়া মানুষকে তিনি টেনে তোলেন, বিপদগ্রস্তের কষ্ট দূর করেন। তালিকার শুরু ঊর্ধ্বজগৎ আর নিম্নজগতের পরিচালনা দিয়ে, আর তা এসে পৌঁছায় একজন মানুষের পড়ে যাওয়া আর একজন মানুষের দুঃখ পর্যন্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Else Built Your House",
+          "bn": "আপনার ঘর আর কে কে বানাল"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an turns the clause toward the person proud of good planning. You need to build a house. The architect, the builder and the finisher answer your call, hundreds of people offering their trade. The materials already lie stacked in stores and shops. Was it within your power, it asks, by the force of your money or your measures, to gather all these things and to commission all these people into your service? Not even the mightiest government, it adds, could set up such a system by force of law.",
+            "bn": "নিজের পরিকল্পনা নিয়ে যে গর্ব করে, মাআরিফুল কুরআন এই বাক্যটি ঘুরিয়ে ধরে তার দিকে। ধরুন, আপনি বাড়ি বানাবেন। স্থপতি, রাজমিস্ত্রি আর শেষ কাজের কারিগর আপনার ডাকে হাজির, শত শত মানুষ নিজের পেশা নিয়ে তৈরি। মালপত্রও আগে থেকেই দোকানে আর গুদামে সাজানো। তাফসীরটি প্রশ্ন করে, টাকার জোরে বা নিজের ব্যবস্থাপনায় এত কিছু এক জায়গায় আনা আর এত মানুষকে নিজের কাজে লাগানো কি আপনার সাধ্যে ছিল? তার কথায়, সবচেয়ে শক্তিশালী সরকারও আইনের জোরে এমন ব্যবস্থা দাঁড় করাতে পারে না।"
+          },
+          {
+            "en": "Its conclusion is measured. Human plans do not create anything in the real sense, it says; what they amount to is learning how to make the best use of what Allah has created. That leaves planning its place and takes away only the boast. The same question can be put to a loaf of bread. It has passed through a field, rain, a mill, a driver and a shopkeeper, and whoever bought it arranged almost none of that. Plan the work well, then say whose arranging carried it.",
+            "bn": "তার সিদ্ধান্তটা মাপা। মানুষের পরিকল্পনা প্রকৃত অর্থে কিছুই সৃষ্টি করে না। আল্লাহ যা সৃষ্টি করেছেন, তা সবচেয়ে ভালোভাবে কাজে লাগাতে শেখা, পরিকল্পনার দৌড় এটুকুই। তাতে পরিকল্পনার জায়গা থেকে যায়, যায় শুধু বড়াইটুকু। একটা রুটি নিয়েও একই প্রশ্ন করা যায়। সেটা পেরিয়ে এসেছে খেত, বৃষ্টি, আটার কল, গাড়িচালক আর দোকানদারের হাত। যে কিনেছে, এর প্রায় কিছুই সে জোগাড় করেনি। কাজের পরিকল্পনা ভালো করেই করুন, তারপর মুখে বলুন, কার ব্যবস্থাপনায় তা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Signs Recited, Signs Seen",
+          "bn": "পড়ার আয়াত, দেখার আয়াত"
+        },
+        "p": [
+          {
+            "en": "Yufassilu l-ayat: He details the signs. Which signs? At-Tabari takes them as the verses of the Book: your Lord sets out the verses of His Book for you and makes them clear, as an argument put before you. Ibn Kathir takes them as the signs and indications which show that there is no god but He, and that He will repeat creation when He wills as He began it. The Muyassar is close to him, the signs that point to His power and His oneness, and al-Baghawi says simply that He makes the proofs plain.",
+            "bn": "ইউফাসসিলুল আয়াত: তিনি আয়াতগুলো খুলে খুলে বলেন। কোন আয়াত? তাবারী বোঝেন কিতাবের আয়াত: তোমাদের রব তাঁর কিতাবের আয়াতগুলো তোমাদের জন্য খুলে বলেন, স্পষ্ট করেন, তোমাদের সামনে যুক্তি হিসেবে তুলে ধরেন। ইবন কাসীর বোঝেন সেই নিদর্শন আর প্রমাণ, যা দেখায় তিনি ছাড়া কোনো ইলাহ নেই, আর তিনি চাইলে সৃষ্টিকে আবার ফিরিয়ে আনবেন, যেভাবে শুরু করেছিলেন। মুয়াসসার তাঁর কাছাকাছি: তাঁর কুদরত আর একত্বের দিকে ইশারা করা নিদর্শন। বাগাভী শুধু বলেন, তিনি প্রমাণগুলো স্পষ্ট করেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an allows both: the verses sent down in detail and explained through the Prophet ﷺ, and the signs spread through the heavens, the earth and human beings themselves. As-Sa'di holds the two together, naming the signs of the horizons and the verses of the Qur'an side by side. He describes the detailing as well: Books sent down to the messengers, and the laws, commands and prohibitions people need laid out, explained and told apart. A listener who heard 13:1 and then looked up has already met both kinds.",
+            "bn": "মাআরিফুল কুরআন দুটোরই অবকাশ রাখে: একদিকে বিস্তারিত নাজিল হওয়া আয়াত, যা নবী ﷺ-এর মাধ্যমে ব্যাখ্যা করা হয়েছে, অন্যদিকে আকাশে, জমিনে আর মানুষের নিজের ভেতরে ছড়িয়ে থাকা নিদর্শন। সা'দী দুটোকে একসঙ্গেই ধরেন, দিগন্তের নিদর্শন আর কুরআনের আয়াতের নাম নেন পাশাপাশি। খুলে বলাটা কেমন, তা-ও তিনি বর্ণনা করেন: রাসূলদের কাছে কিতাব নাজিল করা, আর মানুষের যে বিধান, আদেশ ও নিষেধ দরকার, সেগুলো বুঝিয়ে আলাদা আলাদা করে দেওয়া। যে ১৩:১ শুনে তারপর উপরে তাকিয়েছে, দুই ধরনের আয়াতের সঙ্গেই তার দেখা হয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Whole Verse Leads",
+          "bn": "গোটা আয়াত যেখানে নিয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "La'allakum bi-liqa'i rabbikum tuqinun: so that you may be certain of meeting your Lord. Al-Qurtubi gives the step from sky to meeting in one line: whoever has power over these things has power to bring back, and that is why He said this. Ma'arif al-Qur'an adds a second step. Once a person sees that raising the dead is within His power, and hears of it from one who never in his life said anything but the truth, no room for doubt is left. The people who still object are heard from at 13:5.",
+            "bn": "লা'আল্লাকুম বিলিকায়ি রাব্বিকুম তূকিনূন: যাতে তোমাদের রবের সঙ্গে সাক্ষাতের ব্যাপারে তোমরা নিশ্চিত হতে পারো। আকাশ থেকে এই সাক্ষাৎ পর্যন্ত পথটা কুরতুবী এক লাইনে দেখিয়ে দেন: এসবের ক্ষমতা যাঁর আছে, ফিরিয়ে আনার ক্ষমতাও তাঁর আছে, এ কারণেই তিনি কথাটি বলেছেন। মাআরিফুল কুরআন আরেকটা ধাপ যোগ করে। মানুষ যখন বোঝে মৃতকে জীবিত করা আল্লাহর ক্ষমতার ভেতরে, আর সেই খবর পায় এমন একজনের কাছে, যিনি সারা জীবনে সত্য ছাড়া কিছু বলেননি, তখন সন্দেহের আর জায়গা থাকে না। তবু যারা আপত্তি তোলে, তাদের কথা আসবে ১৩:৫ আয়াতে।"
+          },
+          {
+            "en": "As-Sa'di gives two reasons why certainty should follow. Many proofs, clear and plainly set out, are among the causes of certainty in all matters of faith, and above all in the great ones, such as rising from the graves. And Allah is wise. He does not create people for nothing or leave them without purpose. Just as He sent His messengers and His Books to command and forbid, so He must bring people to a home where His recompense is given, the best of rewards for those who did good, and for those who did evil, what their evil earned.",
+            "bn": "একিন কেন আসা উচিত, সা'দী তার দুটি কারণ দেন। প্রথমত, প্রমাণ যখন অনেক আর স্পষ্ট, তখন তা ঈমানের সব বিষয়েই একিন জন্মানোর এক কারণ হয়ে দাঁড়ায়। বিশেষ করে বড় বিষয়গুলোতে, যেমন কবর থেকে ওঠা। দ্বিতীয়ত, আল্লাহ হিকমতওয়ালা। তিনি মানুষকে অকারণে সৃষ্টি করেন না, উদ্দেশ্যহীন ছেড়েও দেন না। আদেশ-নিষেধ দিতে তিনি যেমন রাসূল আর কিতাব পাঠিয়েছেন, তেমনি মানুষকে অবশ্যই এমন এক ঘরে নেবেন, যেখানে তাঁর প্রতিদান মিলবে। যারা ভালো করেছে তাদের জন্য সবচেয়ে সুন্দর পুরস্কার, আর যারা মন্দ করেছে তাদের জন্য সেই মন্দেরই ফল।"
+          },
+          {
+            "en": "Qatada, in at-Tabari, joins the Book to the same aim: Allah sent down His Book and sent His messengers only so that we would believe in His promise and be certain of meeting Him. At-Tabari himself says what this certainty does in a person. They accept His promise and His warning as true, they turn away from worshipping idols, and they make their worship purely His. So certainty shows in what a person stops doing, and in whom they do the rest for.",
+            "bn": "তাবারীর বর্ণনায় কাতাদা কিতাবকেও এই একই লক্ষ্যের সঙ্গে জুড়ে দেন: আল্লাহ তাঁর কিতাব নাজিল করেছেন আর রাসূলদের পাঠিয়েছেন শুধু এ জন্য যে আমরা তাঁর ওয়াদায় ঈমান আনব আর তাঁর সঙ্গে সাক্ষাতের ব্যাপারে নিশ্চিত হব। এই একিন মানুষের ভেতরে কী করে, তাবারী নিজেই তা বলেন। মানুষ তাঁর ওয়াদা আর সতর্কবাণীকে সত্য বলে মেনে নেয়, মূর্তিপূজা থেকে সরে আসে, আর ইবাদতকে শুধু তাঁর জন্য খাঁটি করে। একিন তাই ধরা পড়ে মানুষ কী ছেড়ে দিল তাতে, আর বাকিটা কার জন্য করে তাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Living Toward an Appointment",
+          "bn": "এক সাক্ষাতের দিকে জীবন"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries consulted here attaches a hadith with its grading to this verse, so none is quoted. The verse's own order is practice enough for an evening. Look up and say what is there: raised, and no pillar in sight. Notice which light is leaving and which is arriving, and remember that each has a term. Then name one matter of your own that you cannot arrange, and ask the One who arranges the matter for it, in your own words.",
+            "bn": "এখানে দেখা কোনো তাফসীরই এই আয়াতের সঙ্গে মান উল্লেখ করে কোনো হাদিস আনেনি, তাই কোনো হাদিস উদ্ধৃত করা হলো না। এক সন্ধ্যার আমলের জন্য আয়াতের নিজের ক্রমটুকুই যথেষ্ট। উপরে তাকিয়ে যা দেখছেন তা বলুন: উঁচু করা আকাশ, খুঁটি চোখে পড়ে না। খেয়াল করুন কোন আলো বিদায় নিচ্ছে, কোনটা আসছে, আর মনে রাখুন, প্রত্যেকেরই মেয়াদ আছে। তারপর নিজের এমন একটা বিষয়ের নাম নিন, যা সামলানো আপনার সাধ্যে নেই। যিনি সব বিষয় পরিচালনা করেন, তাঁর কাছে নিজের ভাষায় তা চান।"
+          },
+          {
+            "en": "Then stay with the last clause. The sun's term is named, and so is a person's, and what waits at the end of a person's is a meeting. The verse says with whom: rabbikum, your Lord, who has been providing for you and relieving you all along. If I were certain of that, which apology would I make today, which debt would I settle, which prayer would I stop delaying? The verse laid out its reasons for certainty before it asked for any.",
+            "bn": "এরপর শেষ বাক্যটার সঙ্গে একটু থাকুন। সূর্যের মেয়াদ ঠিক করা, মানুষের মেয়াদও। আর মানুষের মেয়াদের শেষে অপেক্ষা করছে এক সাক্ষাৎ। কার সঙ্গে, আয়াত তা-ও বলে: রাব্বিকুম, তোমাদের রব, যিনি এত দিন ধরে রিযিক দিয়ে আসছেন, কষ্ট দূর করে আসছেন। এ ব্যাপারে নিশ্চিত হলে আজ আমি কার কাছে মাফ চাইতাম, কোন ঋণ শোধ করতাম, কোন নামাজে আর দেরি করতাম না? একিন চাওয়ার আগেই আয়াত তার কারণগুলো সামনে রেখেছে।"
+          }
+        ]
+      }
+    ]
+  },
   "13:3": {
     "sections": [
       {
