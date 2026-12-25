@@ -65013,6 +65013,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask Allah to open your breast to Islam, stay close to His Book, and search for hardness in your own heart, never in someone else's.",
     "lessonBn": "ইসলামের জন্য বুক খুলে দিতে আল্লাহর কাছে চান, তাঁর কিতাবের কাছাকাছি থাকুন, আর কঠোরতা খুঁজুন নিজের অন্তরে, কখনো অন্যের অন্তরে নয়।"
+  },
+  "86:7": {
+    "reflectionEn": "The answer to 'what was he created from?' closes with a place: from between the backbone and the ribs. The first word is plain enough, the back. The second sent careful readers searching: the spot where a necklace rests, the chest, the bones below the throat, the ribs. Asked about it, one early teacher simply laid a hand on his own chest. They differed, too, over whose back and whose chest are meant, and one who leaned towards an answer still wrote, 'and Allah knows best'. I did not witness my own beginning. He who made me knows it, and He tells me of it. Can I trust what He says, and be honest about where my own knowledge stops?",
+    "reflectionBn": "'কী থেকে তাকে সৃষ্টি করা হলো?' এই প্রশ্নের জবাব শেষ হয় একটা জায়গার কথা বলে: শিরদাঁড়া ও পাঁজরের মাঝখান থেকে। প্রথম শব্দটা সহজ, পিঠ। দ্বিতীয়টা নিয়ে মনোযোগী পাঠকদের অনেক খুঁজতে হয়েছে। কেউ বলেছেন গলার হার যেখানে থাকে সেই জায়গা, কেউ বুক, কেউ গলার নিচের হাড়, কেউ পাঁজর। প্রথম যুগের এক শিক্ষককে জিজ্ঞেস করা হলে তিনি শুধু নিজের বুকে হাত রেখেছিলেন। কার পিঠ আর কার বুক, তা নিয়েও মত এক হয়নি। একটা জবাবের দিকে ঝুঁকেও একজন শেষে লিখেছেন, 'আর আল্লাহই ভালো জানেন'। নিজের শুরুটা আমি দেখিনি। যিনি আমাকে বানিয়েছেন তিনি তা জানেন, আর তিনিই আমাকে সে খবর দেন। তাঁর কথায় কি আমি ভরসা রাখতে পারি? আর আমার জানা কোথায় শেষ, তা কি সৎভাবে মানতে পারি?",
+    "pointsEn": [
+      "When I am asked about something I only half know, do I say so, or do I fill the gap with a confident guess?",
+      "Do I say 'Allah knows best' as an honest limit, or as a way to escape a question I could have looked into?",
+      "How much of what I know about my own beginning did I have to take on someone else's word?",
+      "When I explain something delicate to a child, can I be as plain and as brief as a hand laid on the chest?",
+      "Whom do I still speak well of after we have read the same words and reached different answers?"
+    ],
+    "pointsBn": [
+      "আধা-জানা কোনো বিষয়ে প্রশ্ন এলে আমি কি সেটা স্বীকার করি, নাকি আন্দাজকে নিশ্চিত কথার মতো করে বলে দিই?",
+      "'আল্লাহই ভালো জানেন' কথাটা কি আমি নিজের জানার সীমা মেনে বলি, নাকি যে প্রশ্ন একটু খুঁজে দেখা যেত তা এড়াতে বলি?",
+      "নিজের শুরু নিয়ে আমি যা জানি, তার কতটুকু অন্যের মুখের কথায় মেনে নিতে হয়েছে?",
+      "ছোট কাউকে স্পর্শকাতর কিছু বোঝাতে গিয়ে আমি কি বুকে হাত রেখে দেখানোর মতোই সহজ আর সংক্ষিপ্ত হতে পারি?",
+      "একই কথা পড়ে যাঁদের সঙ্গে আমার মত মেলেনি, তাঁদের মধ্যে কার সম্পর্কে আমি এখনো ভালো কথা বলি?"
+    ],
+    "lessonEn": "You did not see your own beginning, but the One who made you knows it; trust what He says of it, and say 'Allah knows best' where your knowledge ends.",
+    "lessonBn": "নিজের শুরু আপনি দেখেননি, কিন্তু যিনি আপনাকে বানিয়েছেন তিনি জানেন। তাঁর কথায় ভরসা রাখুন, আর নিজের জানা যেখানে শেষ সেখানে বলুন, 'আল্লাহই ভালো জানেন'।"
   }
 };
 

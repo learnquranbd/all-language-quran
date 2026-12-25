@@ -627,6 +627,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "86:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Between, Meaning From Both",
+          "bn": "মাঝখান থেকে, মানে দুটি থেকেই"
+        },
+        "p": [
+          {
+            "en": "Yakhruju min bayni s-sulbi wa-t-tara'ib: it comes out from between the backbone and the ribs. Five Arabic words finish the answer that 86:6 began. The commentators spend little time on what as-sulb means; al-Qurtubi gives it one ordinary word, az-zahr, the back. The noun beside it is another matter. At-Tabari says openly that the interpreters differed over what at-tara'ib means and where it is, and most of what the commentaries read here say about this verse is an attempt to place that one word.",
+            "bn": "ইয়াখরুজু মিম বাইনিস সুলবি ওয়াত তারাইব: যা বের হয় শিরদাঁড়া ও পাঁজরের মাঝখান থেকে। ৮৬:৬ আয়াতে যে জবাব শুরু হয়েছিল, পাঁচটি আরবি শব্দে তা এখানে পূর্ণ হয়। আস-সুলবের অর্থ নিয়ে মুফাসসিররা বেশি সময় নেন না। কুরতুবী চেনা একটা শব্দেই তা বলে দেন: আয-যাহর, অর্থাৎ পিঠ। পাশের শব্দটার বেলায় ব্যাপার আলাদা। তাবারী খোলাখুলি বলেন, আত-তারাইব মানে কী আর তা কোথায়, এ নিয়ে ব্যাখ্যাকারদের মতভেদ হয়েছে। এ আয়াত নিয়ে এখানে পড়া তাফসীরগুলোর বেশির ভাগ কথাই ওই একটি শব্দের জায়গা খোঁজা।"
+          },
+          {
+            "en": "First, though, a small phrase. 'From between' can sound like a gap with something on either side. At-Tabari does not take it that way. The sense, he says, is minhuma, from the two of them, just as people say that much good will come out from between these two things and mean that it will come from both. Al-Qurtubi relays from al-Farra' that the like of this is heard from the Arabs, so that 'from between the backbone' comes to mean 'from the backbone'. On this explanation the verse is naming two sources, not the space that separates them.",
+            "bn": "তার আগে একটা ছোট কথা। 'মাঝখান থেকে' শুনলে মনে হতে পারে দুই জিনিসের মধ্যে একটা ফাঁকা জায়গা। তাবারী কথাটা সেভাবে নেন না। তাঁর মতে অর্থ হলো মিনহুমা, ওই দুটি থেকেই। মানুষ যেমন বলে, এই দুই জিনিসের মাঝখান থেকে অনেক ভালো কিছু বেরোবে, আর বোঝায় দুটি থেকেই বেরোবে। কুরতুবী ফাররা থেকে জানান, আরবদের মুখে এমন কথা শোনা যায়। তখন 'সুলবের মাঝখান থেকে' মানে দাঁড়ায় সুলব থেকে। এ ব্যাখ্যায় আয়াত দুটি উৎসের নাম বলছে, তাদের মাঝের ফাঁকের নয়।"
+          },
+          {
+            "en": "Both nouns are rare in the Qur'an. Sulb comes once more, in the plural, in 4:23, where it is used of a man's own sons. Tara'ib comes nowhere else at all. A reader who wants its meaning cannot set this verse beside another that uses the word. That may help explain why the commentaries turn to two other witnesses: what the early teachers said about it, and how the Arabs used it in their speech and their poetry.",
+            "bn": "কুরআনে শব্দ দুটি খুব কম এসেছে। সুলব আর একবার আছে, বহুবচনে, ৪:২৩ আয়াতে, যেখানে কথা হচ্ছে মানুষের নিজের ঔরসের ছেলেদের নিয়ে। তারাইব আর কোথাও নেই। তাই শব্দটার মানে জানতে চাইলে পাশে রেখে মেলানোর মতো দ্বিতীয় কোনো আয়াত পাওয়া যায় না। তাফসীরগুলো কেন অন্য দুই সাক্ষীর কাছে যায়, এ থেকে হয়তো তা খানিকটা বোঝা যায়। এক, প্রথম যুগের শিক্ষকেরা কী বলেছেন। দুই, আরবরা নিজেদের কথায় আর কবিতায় শব্দটা কীভাবে ব্যবহার করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where a Necklace Rests",
+          "bn": "গলার হার যেখানে থাকে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari lists first the view that at-tara'ib is the place of the necklace on a woman's chest. He reports it from Ibn 'Abbas (RA) through 'Atiyyah al-'Awfi: the tara'ib, the place of the necklace. Al-Baghawi and al-Qurtubi have the same gloss from Ibn 'Abbas, and Ibn Kathir adds that 'Ikrimah and Sa'id ibn Jubayr said it as well. It is a definition anyone can follow. It does not describe the body; it finds the spot by naming what people wear there.",
+            "bn": "তাবারী সবার আগে আনেন এই মত যে আত-তারাইব হলো নারীর বুকে হার থাকার জায়গা। আতিয়্যাহ আল-আওফীর সূত্রে ইবন আব্বাস (রাঃ) থেকে তাঁর বর্ণনা: তারাইব, হারের জায়গা। বাগাভী ও কুরতুবী ইবন আব্বাস থেকে একই ব্যাখ্যা দেন। ইবন কাসীর যোগ করেন, ইকরিমা আর সাঈদ ইবন জুবাইরও এ কথা বলেছেন। ব্যাখ্যাটা যে কেউ বুঝতে পারে। এতে শরীরের বর্ণনা নেই। মানুষ সেখানে যা পরে, তার নাম নিয়েই জায়গাটা চিনিয়ে দেওয়া হয়েছে।"
+          },
+          {
+            "en": "The singular, al-Qurtubi and al-Baghawi both note, is taribah. Al-Baghawi says the tara'ib are the bones of the chest and of an-nahr, the base of the throat. Al-Qurtubi explains the word as the chest, and the taribah as the place on it where the necklace lies. One speaks of bones and the other of an ornament, yet the two descriptions meet in the same region: the upper front of the body, just under the throat.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই জানান, একবচনে শব্দটা তারীবাহ। বাগাভীর কথায় তারাইব হলো বুকের হাড় আর আন-নাহর, অর্থাৎ গলার গোড়ার হাড়। কুরতুবী তারাইবের অর্থ করেন বুক, আর তারীবাহকে বলেন বুকের সেই জায়গা যেখানে হার থাকে। একজন বলছেন হাড়ের কথা, আরেকজন অলংকারের। তবু দুটি বর্ণনা এসে মেলে একই জায়গায়: শরীরের সামনের উপরের অংশ, গলার ঠিক নিচে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answered With a Hand",
+          "bn": "বুকে হাত রেখে জবাব"
+        },
+        "p": [
+          {
+            "en": "Some early teachers showed the word instead of defining it. 'Ikrimah was asked about the tara'ib, at-Tabari reports through Abu Raja', and he said, 'This', and laid his hand on his chest. Ibn Kathir carries a report from Ibn Abi Hatim in which al-Hakam relates from Ibn 'Abbas (RA), 'These are the tara'ib', again with a hand placed on the chest. Ibn Zayd did the like for the other noun. The tara'ib are the chest, he said, and this is the sulb; and he pointed to his back.",
+            "bn": "প্রথম যুগের কয়েকজন শিক্ষক শব্দটার সংজ্ঞা দেননি, দেখিয়ে দিয়েছেন। আবু রাজার সূত্রে তাবারী বর্ণনা করেন, ইকরিমাকে তারাইব নিয়ে জিজ্ঞেস করা হলে তিনি বললেন, 'এটা', আর নিজের বুকে হাত রাখলেন। ইবন কাসীর ইবন আবী হাতিম থেকে আরেকটি বর্ণনা আনেন। সেখানে হাকাম ইবন আব্বাস (রাঃ) থেকে জানান, 'এগুলোই তারাইব', আর এখানেও হাত রাখা হয়েছে বুকে। অন্য শব্দটার বেলায় একই কাজ করেন ইবন যায়দ। তিনি বলেন, তারাইব হলো বুক, আর সুলব হলো এটা। বলে নিজের পিঠের দিকে ইশারা করেন।"
+          },
+          {
+            "en": "Others gave the answer in a single word. At-Tabari has as-sadr, the chest, from Sa'id ibn Jubayr and from Abu 'Iyad. The manner is worth noticing along with the meaning. A question comes up about where a human being begins, and it is met with a hand and a word, neither coarse nor embarrassed. The teacher touches his own chest, and nothing more is said. A parent or teacher who has to explain such a verse to the young has a good pattern here.",
+            "bn": "অন্যরা জবাব দিয়েছেন এক শব্দে। সাঈদ ইবন জুবাইর আর আবু ইয়াদ থেকে তাবারী আনেন আস-সদর, মানে বুক। অর্থের পাশাপাশি বলার ধরনটাও খেয়াল করার মতো। মানুষের শুরু কোথায়, এই প্রশ্নের জবাব এসেছে হাতের একটা ইশারায় আর একটা শব্দে। তাতে অশালীনতা নেই, জড়তাও নেই। শিক্ষক নিজের বুক ছুঁয়ে দেখালেন, এর বেশি কিছু বললেন না। ছোটদের এমন আয়াত বোঝাতে হলে মা-বাবা বা শিক্ষক এখানে ভালো একটা নমুনা পাবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Collarbones, Throat and Ribs",
+          "bn": "কণ্ঠার হাড়, গলা আর পাঁজর"
+        },
+        "p": [
+          {
+            "en": "Within that region the reports move a little up or down. At-Tabari quotes Mujahid twice, once for what lies between the shoulders and the chest and once for what is below the collarbones. Al-Qurtubi adds two more from him, the chest and the collarbones themselves. From Sufyan at-Tabari has the upper part of the chest. Al-Baghawi reports an-nahr, the base of the throat, from Qatadah, and al-Qurtubi reports al-jid, the neck, from Sa'id ibn Jubayr.",
+            "bn": "ওই একই অংশের ভেতরে বর্ণনাগুলো একটু উপরে-নিচে সরে। তাবারী মুজাহিদের কথা আনেন দুভাবে। একবার কাঁধ দুটি আর বুকের মাঝের অংশ, আরেকবার কণ্ঠার হাড়ের নিচের জায়গা। কুরতুবী তাঁর থেকে আরও দুটি কথা যোগ করেন: বুক, আর খোদ কণ্ঠার হাড়। সুফিয়ান থেকে তাবারী আনেন বুকের উপরের অংশ। কাতাদা থেকে বাগাভীর বর্ণনায় আছে আন-নাহর, গলার গোড়া। সাঈদ ইবন জুবাইর থেকে কুরতুবীর বর্ণনায় আছে আল-জীদ, মানে গলা।"
+          },
+          {
+            "en": "Others speak of ribs. Al-Qurtubi relays from az-Zajjaj that the tara'ib are four ribs on the right of the chest and four on the left. Ibn Kathir has from Sa'id ibn Jubayr four ribs on this lower side, and at-Tabari lists separately a report from Sa'id that they are the ribs below the backbone. So the name of Sa'id ibn Jubayr stands beside the necklace, the chest, the neck and the ribs, depending on the book and the report. The commentators leave these side by side, and this article does the same.",
+            "bn": "কেউ কেউ বলেন পাঁজরের হাড়ের কথা। কুরতুবী যাজ্জাজ থেকে জানান, তারাইব হলো বুকের ডান দিকের চারটি আর বাঁ দিকের চারটি পাঁজর। ইবন কাসীর সাঈদ ইবন জুবাইর থেকে আনেন এই নিচের দিকের চারটি পাঁজর। তাবারী সাঈদ থেকে আলাদা করে একটি বর্ণনা রাখেন: শিরদাঁড়ার নিচের পাঁজরগুলো। ফলে কিতাব আর বর্ণনা বদলালে সাঈদ ইবন জুবাইরের নাম পাওয়া যায় হারের জায়গা, বুক, গলা আর পাঁজর, সবগুলোর পাশেই। মুফাসসিররা এগুলো পাশাপাশি রেখেছেন, এ লেখাও তা-ই রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Readings Beyond the Chest Bones",
+          "bn": "বুকের হাড়ের বাইরে দুটি মত"
+        },
+        "p": [
+          {
+            "en": "Two explanations leave the bones of the chest behind. At-Tabari reports from ad-Dahhak that the tara'ib are the hands and the feet, and in another report the eyes, the hands and the feet. Through one of his chains from Ibn 'Abbas (RA) he has nearly the same: the extremities of a man, his hands, feet and eyes. So even the name of Ibn 'Abbas is attached to more than one meaning. A reader who meets 'Ibn 'Abbas said' in a short book does well to remember that it is one report among several.",
+            "bn": "দুটি ব্যাখ্যা বুকের হাড় ছেড়ে অন্যদিকে যায়। দাহহাক থেকে তাবারী বর্ণনা করেন, তারাইব হলো দুই হাত আর দুই পা। আরেক বর্ণনায় আছে চোখ, হাত আর পা। ইবন আব্বাস (রাঃ) থেকে তাঁর একটি সনদেও প্রায় একই কথা আসে: পুরুষের শরীরের প্রান্তগুলো, তার হাত, পা আর চোখ। অর্থাৎ ইবন আব্বাসের নামের সঙ্গেও জুড়ে আছে একাধিক অর্থ। ছোট কোনো বইয়ে 'ইবন আব্বাস বলেছেন' পড়লে মনে রাখা ভালো, সেটা কয়েকটি বর্ণনার একটি।"
+          },
+          {
+            "en": "The other comes with its distance marked. Ma'mar ibn Abi Habibah of Madinah says that it reached him, about these words, that this is 'usarat al-qalb, the pressing of the heart. He does not say from whom it reached him. At-Tabari records the report with that phrase, and Ibn Kathir keeps the phrase when he gives it. Neither drops the saying, and neither argues from it. They leave it on the page with its label, and a careful reader keeps the label on when passing it along.",
+            "bn": "অন্যটি এসেছে দূরত্বের চিহ্ন গায়ে নিয়ে। মদীনার মা'মার ইবন আবী হাবীবাহ বলেন, এ আয়াতের ব্যাপারে তাঁর কাছে পৌঁছেছে যে এটা উসারাতুল কালব, হৃদয়ের নির্যাস। কার কাছ থেকে পৌঁছেছে, তা তিনি বলেন না। 'পৌঁছেছে' কথাটা তাবারী রেখে দেন, ইবন কাসীরও মতটা আনার সময় সেটা বাদ দেন না। দুজনের কেউ মতটা ফেলে দেননি, আবার তার উপর কোনো যুক্তিও দাঁড় করাননি। চিহ্নসহ রেখে দিয়েছেন। অন্যকে বলার সময় সতর্ক পাঠকও চিহ্নটা সঙ্গে রাখবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Settled by Speech and Poetry",
+          "bn": "ফয়সালা আরবদের ভাষায়"
+        },
+        "p": [
+          {
+            "en": "After listing them all, at-Tabari judges. The correct view, for him, is that of those who said the place of the necklace on a woman, where it falls on her chest. The reason he gives is language: that is what is known in the speech of the Arabs, and their poems came with it. He then quotes two lines of verse in support, one of them by al-Muthaqqib al-'Abdi. He does not deny that the other explanations were given; he has just recorded them himself. He says which sense the word is known to carry.",
+            "bn": "সব মত সাজিয়ে তাবারী নিজের রায় দেন। তাঁর কাছে সঠিক কথা তাঁদেরই, যাঁরা বলেছেন নারীর বুকের সেই জায়গা যেখানে হার এসে পড়ে। কারণ হিসেবে তিনি দেখান ভাষা: আরবদের কথায় এটাই পরিচিত, তাদের কবিতাতেও এভাবেই এসেছে। সমর্থনে তিনি দুটি কবিতার চরণ আনেন, তার একটি মুসাক্কিব আল-আবদীর। অন্য ব্যাখ্যাগুলো যে দেওয়া হয়েছে, তা তিনি অস্বীকার করেন না। সেগুলো তো একটু আগে তিনিই লিখেছেন। তিনি শুধু বলেন, শব্দটা কোন অর্থে পরিচিত।"
+          },
+          {
+            "en": "Al-Qurtubi stands on the same ground and words the result a little more broadly: the well-known sense in the speech of the Arabs is the bones of the chest and the nahr. Among the lines he quotes is a threat to an enemy by Durayd ibn as-Simmah: 'If you turn away, we take you in your backs, and if you come forward, we take you in the tara'ib' (our translation). He adds no comment. The line sets backs and tara'ib opposite each other, behind and in front, and it uses the word of opponents in a fight.",
+            "bn": "কুরতুবীও দাঁড়ান একই ভিত্তিতে, তবে কথাটা বলেন একটু চওড়া করে: আরবদের কথায় তারাইবের প্রসিদ্ধ অর্থ বুক আর নাহর-এর হাড়। তিনি যেসব চরণ আনেন, তার একটিতে আছে শত্রুকে দেওয়া হুমকি, দুরাইদ ইবনুস সিম্মাহর: 'তোমরা পিঠ ফেরালে আমরা তোমাদের ধরব পিঠে, আর সামনে এগোলে ধরব তারাইবে' (আমাদের অনুবাদ)। কুরতুবী কোনো মন্তব্য করেন না। চরণটা পিঠ আর তারাইবকে মুখোমুখি রাখে, একটা পেছনে, একটা সামনে। আর এখানে শব্দটা এসেছে লড়াইয়ের প্রতিপক্ষকে নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Back, Whose Chest",
+          "bn": "কার পিঠ, কার বুক"
+        },
+        "p": [
+          {
+            "en": "The verse names two places and no owner. The reading these books carry most often is the man's back and the woman's chest. Ibn Kathir has it from Ibn 'Abbas (RA) by way of 'Ikrimah, and says that Sa'id ibn Jubayr, 'Ikrimah, Qatadah, as-Suddi and others said the same. Al-Baghawi and al-Muyassar give it as their own explanation. The reflection on 86:5 has already set this reading out, together with the remark in Ma'arif al-Qur'an that the two places may stand for front and back, so here it is only named.",
+            "bn": "আয়াত দুটি জায়গার নাম বলে, কার তা বলে না। এই কিতাবগুলোতে সবচেয়ে বেশি যে ব্যাখ্যা পাওয়া যায়, তা হলো পুরুষের পিঠ আর নারীর বুক। ইবন কাসীর এটা আনেন ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) থেকে। তিনি জানান, সাঈদ ইবন জুবাইর, ইকরিমা, কাতাদা, সুদ্দী ও অন্যরাও একই কথা বলেছেন। বাগাভী ও মুয়াসসার এটাকেই নিজেদের ব্যাখ্যা হিসেবে দেন। ৮৬:৫ আয়াতের লেখায় এই ব্যাখ্যা তুলে ধরা হয়েছে। দুটি জায়গা দিয়ে শরীরের সামনে-পেছনে দুই দিকই বোঝানো হতে পারে, মাআরিফুল কুরআনের সেই কথাও সেখানে আছে। তাই এখানে শুধু নামটুকু নেওয়া হলো।"
+          },
+          {
+            "en": "Al-Hasan gives both places to both parents: from the man's back and the man's chest, and from the woman's back and the woman's chest. Al-Qurtubi reports that from him. A third reading keeps both in the man. At-Tabari lists it as a view of its own, from Qatadah: between the man's back and his nahr. Ibn Kathir ends his comment with a like report from Qatadah, though he had counted him a few lines earlier among those who said the man and the woman. Qatadah's name, too, stands on two sides.",
+            "bn": "হাসান দুটি জায়গাই দেন দুজনকে: পুরুষের পিঠ ও পুরুষের বুক থেকে, আর নারীর পিঠ ও নারীর বুক থেকে। কুরতুবী তাঁর এই কথা বর্ণনা করেন। তৃতীয় এক ব্যাখ্যায় দুটিই পুরুষের। তাবারী এটাকে আলাদা মত হিসেবে আনেন কাতাদা থেকে: পুরুষের পিঠ আর তার নাহর-এর মাঝখান থেকে। ইবন কাসীর তাঁর আলোচনা শেষ করেন কাতাদার প্রায় একই কথা দিয়ে। অথচ কয়েক লাইন আগে তিনি কাতাদাকে গুনেছিলেন তাঁদের মধ্যে, যাঁরা পুরুষ ও নারী দুজনের কথা বলেছেন। কাতাদার নামও তাই দুই দিকেই আছে।"
+          },
+          {
+            "en": "The answer changes the grammar as well. Yakhruju, it comes out, does not say what comes out. Al-Qurtubi himself reads it as this water. But he also reports from al-Mahdawi that the pronoun follows the reading. Whoever takes both places to be the man's makes it the water that comes out; whoever takes the back to be the man's and the chest the woman's makes it the human being. On that second reading the verse is saying that a person comes from two people, a father and a mother.",
+            "bn": "জবাব বদলালে ব্যাকরণও বদলায়। ইয়াখরুজু মানে বের হয়, কিন্তু কী বের হয় তা শব্দে বলা নেই। কুরতুবী নিজে ধরেন, এই পানি। আবার মাহদাভী থেকে তিনি জানান, সর্বনামটা কার দিকে ফিরবে তা নির্ভর করে ব্যাখ্যার উপর। যাঁরা দুটি জায়গাই পুরুষের ধরেন, তাঁদের মতে বের হয় পানি। যাঁরা পিঠ পুরুষের আর বুক নারীর ধরেন, তাঁদের মতে বের হয় মানুষ। এই দ্বিতীয় ব্যাখ্যায় আয়াতের কথা দাঁড়ায়, মানুষ আসে দুজনের কাছ থেকে, বাবা আর মা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Perhaps, and Allah Knows Best",
+          "bn": "হয়তো, আর আল্লাহই ভালো জানেন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di treats the question as open and reasons through it. It may be, he writes, that the man's back and the woman's chest are meant. It may also be that both places are the man's, and perhaps this is the more fitting. He gives two grounds. Allah was describing a gushing water, and the water that is felt and seen to gush is the man's. And tara'ib is a word used of men too; had the woman been meant, he would expect a different word. Then he closes: and Allah knows best.",
+            "bn": "সা'দী প্রশ্নটা খোলা রেখে যুক্তি সাজান। তিনি লেখেন, হতে পারে পুরুষের পিঠ আর নারীর বুক বোঝানো হয়েছে। আবার হতে পারে দুটি জায়গাই পুরুষের, আর হয়তো এটাই বেশি মানানসই। তাঁর যুক্তি দুটি। আল্লাহ বর্ণনা দিচ্ছিলেন সবেগে বের হওয়া পানির, আর যে পানির বেগ টের পাওয়া যায়, দেখা যায়, তা পুরুষের। তা ছাড়া তারাইব শব্দটা পুরুষের বেলাতেও ব্যবহৃত হয়। নারীকে বোঝানো হলে অন্য শব্দ আসত বলে তাঁর ধারণা। তারপর তিনি শেষ করেন: আর আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "This does not agree with at-Tabari, who hears in the same word the place of a woman's necklace. Both argue from how Arabic is used, and they come out in different places. This article chooses neither. What can be taken from both is the way they carry their opinions. At-Tabari records every view he has before naming his own. As-Sa'di writes 'it may be' and 'perhaps', so that his reader knows how sure he is, and no one need mistake his leaning for the verse itself.",
+            "bn": "এ কথা তাবারীর সঙ্গে মেলে না। একই শব্দে তিনি পান নারীর হারের জায়গা। দুজনেই যুক্তি দেন আরবি ভাষার ব্যবহার থেকে, অথচ পৌঁছান দুই জায়গায়। এ লেখা কোনোটা বেছে নেয় না। তবে মত কীভাবে বহন করতে হয়, সেটা দুজনের কাছ থেকেই নেওয়া যায়। তাবারী নিজের মত বলার আগে তাঁর কাছে থাকা সব মত লিখে রাখেন। সা'দী লেখেন 'হতে পারে' আর 'হয়তো'। ফলে পাঠক জানেন তিনি কতটা নিশ্চিত, আর তাঁর ঝোঁককে আয়াতের কথা বলে ভুল করার দরকার পড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Beginning We Did Not Witness",
+          "bn": "যে শুরু আমরা দেখিনি"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here quotes a hadith of the Prophet ﷺ under this verse, or gives an occasion of revelation. Al-Qurtubi only notes, in passing, that a report raised to the Prophet ﷺ stands earlier in his book, at the start of Al 'Imran. What these books hold is one word traced with patience, inside a passage that has a purpose. Al-Muyassar opens its comment on 86:5 to 86:8 with the person who denies being raised, and the passage answers that denial with an argument. It describes a claim and replies to it. It licenses nothing against any living person or community.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটি এ আয়াতের নিচে নবী ﷺ-এর কোনো হাদীস উদ্ধৃত করেনি, নাযিলের কোনো প্রেক্ষাপটও দেয়নি। কুরতুবী শুধু প্রসঙ্গক্রমে জানান, নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনা তাঁর কিতাবে আগে এসেছে, আলে ইমরানের শুরুতে। এসব তাফসীরে আছে ধৈর্য ধরে খোঁজা একটি শব্দ, আর সেই শব্দ এসেছে এমন এক অংশে যার একটা উদ্দেশ্য আছে। মুয়াসসার ৮৬:৫ থেকে ৮৬:৮ আয়াতের ব্যাখ্যা শুরু করে পুনরুত্থান অস্বীকারকারী মানুষকে দিয়ে, আর আয়াতগুলো সেই অস্বীকারের জবাব দেয় যুক্তি দিয়ে। এখানে একটা দাবির বর্ণনা আছে, তার উত্তর আছে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই।"
+          },
+          {
+            "en": "Nobody remembers his own beginning. A person learns of it from others, and here he hears of it from the One who made him, who names the place in two nouns. A scholar who weighed those nouns with care could still write that Allah knows best, and lose nothing by it. A believer can hold the verse in the same way: certain that it is true, honest about how far his own knowledge reaches, and ready for 86:8, which says that He is able to bring him back.",
+            "bn": "নিজের শুরু কারও মনে থাকে না। মানুষ তা জানে অন্যের মুখে। আর এখানে সে শুনছে তাঁর কাছ থেকে, যিনি তাকে বানিয়েছেন, যিনি দুটি শব্দে জায়গাটার নাম বলে দেন। যত্ন করে শব্দ দুটি মেপে দেখার পরও একজন আলিম লিখতে পেরেছেন, আল্লাহই ভালো জানেন। তাতে তাঁর কিছু কমেনি। মুমিনও আয়াতটাকে এভাবেই ধরে রাখতে পারে। এর সত্যতায় সে নিশ্চিত, নিজের জানা কতদূর সে ব্যাপারে সৎ, আর ৮৬:৮ শোনার জন্য তৈরি, যেখানে বলা হয়েছে, তিনি তাকে ফিরিয়ে আনতে সক্ষম।"
+          }
+        ]
+      }
+    ]
+  },
   "86:8": {
     "sections": [
       {
