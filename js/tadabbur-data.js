@@ -64133,6 +64133,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No strength, wealth or name makes anyone an exception; leave the wrong that ruined those before you instead of trusting that you are better than they were.",
     "lessonBn": "শক্তি, সম্পদ বা নামডাক কাউকে আলাদা ছাড় দেয় না। আগের লোকদের চেয়ে নিজেকে ভালো ভেবে নিশ্চিন্ত না থেকে, যে অন্যায় তাদের শেষ করেছে তা ছেড়ে দিন।"
+  },
+  "17:52": {
+    "reflectionEn": "They had asked when it would be. They were given no date, only the Day itself. He calls, and nobody stays lying where they were. Everyone answers, and His praise is in the answer. Then they look back, and a whole life, so long while it was being lived, seems only a little while. I read this and think about how I use my own breath. On that Day no one will need persuading that praise belongs to Him, and no one will be able to put off His call. Today I still can, and that is what gives my answer its worth. What would it be like to get up when He calls me now, and to praise Him while nothing is forcing me to?",
+    "reflectionBn": "তারা জিজ্ঞেস করেছিল, সেটা কবে? তারিখ তারা পেল না, পেল সেই দিনটারই ছবি। তিনি ডাকবেন, আর কেউ শুয়ে থাকবে না। সবাই সাড়া দেবে, আর সেই সাড়ায় থাকবে তাঁর প্রশংসা। তারপর তারা পেছনে তাকাবে। যে জীবন কাটানোর সময় এত লম্বা লেগেছিল, তাকে মনে হবে অল্প একটু সময়। এটা পড়ে নিজের কথা ভাবি, আমার নিঃশ্বাসগুলো যাচ্ছে কোথায়? সেদিন কাউকে বোঝাতে হবে না যে প্রশংসা তাঁরই। তাঁর ডাক কেউ পিছিয়েও দিতে পারবে না। আজ আমি চাইলে পিছিয়ে দিতে পারি, আর সেজন্যই আজকের সাড়ার দাম আছে। এখন যখন তিনি ডাকেন, তখনই যদি উঠে দাঁড়াই? কেউ বাধ্য করছে না, তবু যদি তাঁর প্রশংসা করি?",
+    "pointsEn": [
+      "When did I last say al-hamdu lillah slowly, meaning it, with no good news to prompt me?",
+      "When Allah calls me now, to prayer, to honesty, to forgiving someone, how long do I stay where I am?",
+      "If my whole life will one day look like a little while, which of today's worries am I giving too much of it?",
+      "Do I ask when the Last Day will be, or do I ask what I have ready for it?",
+      "What am I doing this week that will still matter when the years behind me look short?"
+    ],
+    "pointsBn": [
+      "শেষ কবে ধীরে ধীরে, মন থেকে আলহামদু লিল্লাহ বলেছি, যখন সামনে কোনো সুখবর ছিল না?",
+      "আল্লাহ এখন যখন ডাকেন, নামাজের দিকে, সততার দিকে, কাউকে মাফ করে দেওয়ার দিকে, আমি কতক্ষণ যেখানে আছি সেখানেই পড়ে থাকি?",
+      "গোটা জীবনটাই যদি একদিন অল্প একটু সময় মনে হয়, তাহলে আজকের কোন দুশ্চিন্তাকে আমি তার বেশি ভাগ দিয়ে দিচ্ছি?",
+      "আমি কি জানতে চাই কিয়ামত কবে, নাকি নিজেকে জিজ্ঞেস করি তার জন্য কী তৈরি রেখেছি?",
+      "এ সপ্তাহে এমন কী করছি, পেছনের বছরগুলো ছোট হয়ে গেলেও যার দাম থাকবে?"
+    ],
+    "lessonEn": "Answer Allah's call and speak His praise now, by choice; a Day is coming when everyone will answer, and the life behind them will seem only a little while.",
+    "lessonBn": "আল্লাহর ডাকে এখনই নিজের ইচ্ছায় সাড়া দিন, এখনই তাঁর প্রশংসা করুন। এমন দিন আসছে যেদিন সবাই সাড়া দেবে, আর পেছনে ফেলে আসা জীবনকে মনে হবে অল্প একটু সময়।"
   }
 };
 

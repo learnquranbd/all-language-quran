@@ -4431,6 +4431,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:52": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Scene, Not a Date",
+          "bn": "তারিখ নয়, একটি দৃশ্য"
+        },
+        "p": [
+          {
+            "en": "Yawma yad'ukum fa-tastajibuna bi-hamdihi wa-tazunnuna in labithtum illa qalilan: on the Day He calls you, and you answer with His praise, and you think that you stayed only a little. The verse has nine Arabic words, and it takes up exactly where 17:51 stopped. There the deniers asked when, and were told that perhaps it is near. At-Tabari reads the two together: say, perhaps your raising is near, you idolaters; that is the Day your Lord calls you to come out of your graves to the standing place of the resurrection.",
+            "bn": "ইয়াওমা ইয়াদঊকুম ফাতাসতাজীবূনা বিহামদিহী ওয়া তাযুন্নূনা ইল লাবিসতুম ইল্লা কালীলা: যেদিন তিনি তোমাদের ডাকবেন, তোমরা তাঁর প্রশংসার সঙ্গে সাড়া দেবে, আর ভাববে, তোমরা অল্পই ছিলে। আরবিতে শব্দ মাত্র নয়টি। ১৭:৫১ যেখানে থেমেছিল, আয়াতটি ঠিক সেখান থেকেই শুরু। সেখানে অস্বীকারকারীরা জিজ্ঞেস করেছিল, কবে? জবাব এসেছিল, হয়তো তা কাছেই। তাবারী দুটিকে একসঙ্গে পড়েন: বলো, হে মুশরিকরা, হয়তো তোমাদের পুনরুত্থান কাছেই। সেটা সেই দিন, যেদিন তোমাদের রব তোমাদের ডাকবেন কবর থেকে বেরিয়ে কিয়ামতের ময়দানে আসতে।"
+          },
+          {
+            "en": "So the question gets a scene instead of a date, in three parts: a call, an answer, and a look backwards. Ma'arif al-Qur'an says that the wording seems to take in everyone, believer and disbeliever, while the real addressees here are the disbelievers who had been asking. The reflections on 17:49 and 17:51 follow the argument over bones and dust. This verse leaves the argument there and shows the Day it was about.",
+            "bn": "প্রশ্নের জবাবে তাই তারিখ আসে না, আসে একটি দৃশ্য। তার তিনটি অংশ: ডাক, সাড়া, আর পেছন ফিরে তাকানো। মাআরিফুল কুরআন বলে, শব্দগুলো বাইরে থেকে মুমিন-কাফির সবাইকে ধরে, তবে এখানে আসল সম্বোধন সেই কাফিরদের প্রতি, যারা প্রশ্নটা করেছিল। হাড় আর ধুলো নিয়ে তর্কের কথা আছে ১৭:৪৯ আর ১৭:৫১-এর আলোচনায়। এ আয়াত তর্কটাকে সেখানেই রেখে দেয়, আর দেখায় সেই দিনটা, যাকে নিয়ে এত তর্ক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Call Brings Them Out",
+          "bn": "কার ডাকে বেরিয়ে আসা"
+        },
+        "p": [
+          {
+            "en": "What kind of call is this? Al-Qurtubi first takes the word at its plainest: a summons to the place of gathering, in speech that all creatures hear, by which Allah calls them to come out. Then, under the words it is said, he gives another view, that He calls them by the shout they hear, and the shout is itself the summons. Ma'arif al-Qur'an says the calling will be through the angel Israfil, when he sounds the second trumpet, and allows that a call may also go out once they are alive. The reflection on 36:53 goes further into that cry.",
+            "bn": "ডাকটা কেমন? কুরতুবী আগে শব্দটির সবচেয়ে সরল অর্থ নেন: হাশরের ময়দানে আসার আহ্বান, এমন কথায় যা সব সৃষ্টি শুনতে পাবে। সেই কথায় আল্লাহ তাদের বেরিয়ে আসতে ডাকবেন। তারপর 'বলা হয়' দিয়ে তিনি আরেকটি মত আনেন: তিনি ডাকবেন সেই বিকট আওয়াজ দিয়ে, যা তারা শুনবে, আর ওই আওয়াজটাই আহ্বান। মাআরিফুল কুরআন বলে, এ ডাক পৌঁছাবে ফেরেশতা ইসরাফীলের মাধ্যমে, যখন তিনি দ্বিতীয়বার শিঙায় ফুঁ দেবেন। তারা জীবন পাওয়ার পরও আলাদা একটা ডাক যেতে পারে, এ সুযোগও সে রাখে। সেই আওয়াজ নিয়ে আরও কথা আছে ৩৬:৫৩-এর আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi then relays a judgement from those he calls our scholars. The blowing of the Horn, they say, is only a cause for the people of the graves to come out; in reality creation comes out by the call of the True One. However the sound is pictured, then, the verse has already said whose call it is. One link here is this reflection's own: in 17:51 the deniers had asked who would bring them back, and yad'ukum, He calls you, reads like the answer in action.",
+            "bn": "এরপর কুরতুবী একটি সিদ্ধান্ত আনেন, যাঁদের তিনি বলেন 'আমাদের আলেমগণ', তাঁদের থেকে। শিঙার ফুঁ কবরবাসীদের বেরিয়ে আসার একটা উপলক্ষ মাত্র। আসলে সৃষ্টি বেরিয়ে আসবে মহাসত্য আল্লাহর ডাকে। আওয়াজটা তাই যেমনই হোক, ডাকটা কার, আয়াত তা আগেই বলে দিয়েছে। একটা মিল এই আলোচনার নিজের দেখা: ১৭:৫১ আয়াতে অস্বীকারকারীরা জিজ্ঞেস করেছিল, কে তাদের ফিরিয়ে আনবে? ইয়াদঊকুম, তিনি তোমাদের ডাকবেন, পড়লে মনে হয় সেই প্রশ্নেরই জবাব, এবার ঘটতে দেখা যাচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer Nobody Can Withhold",
+          "bn": "যে সাড়া কেউ আটকাতে পারে না"
+        },
+        "p": [
+          {
+            "en": "Fa-tastajibuna: and you answer. Ma'arif al-Qur'an explains istijaba as responding to a call and coming to be present before the caller, so the answer is given with the whole person and not only with the voice. As-Sa'di says: you yield to His command and do not resist it. Al-Muyassar has nearly the same. Ibn Kathir says: you stand up, all of you, in answer to His command and in obedience to His will.",
+            "bn": "ফাতাসতাজীবূনা: আর তোমরা সাড়া দেবে। মাআরিফুল কুরআনের ব্যাখ্যায় ইসতিজাবা মানে ডাক শুনে সাড়া দেওয়া আর যিনি ডেকেছেন তাঁর সামনে হাজির হওয়া। সাড়াটা তাই শুধু গলার নয়, গোটা মানুষটার। সা'দী বলেন, তোমরা তাঁর হুকুমের সামনে নত হবে, অবাধ্য হবে না। মুয়াসসারের কথাও প্রায় একই। ইবন কাসীর বলেন, তোমরা সবাই উঠে দাঁড়াবে তাঁর হুকুমের জবাবে, তাঁর ইচ্ছা মেনে।"
+          },
+          {
+            "en": "Ibn Kathir also says why refusal is impossible. When Allah commands them to come out of the earth, nothing opposes Him and nothing holds back. He gathers other verses around this one: the one call of 30:25, the single command of 54:50, like a glance of the eye, the word Be in 16:40, and the one shout of 79:13 and 79:14. It is one stern command, he says, and people have come out from inside the earth to its surface.",
+            "bn": "কেন কেউ না করতে পারবে না, ইবন কাসীর সেটাও বলেন। আল্লাহ যখন জমিন থেকে বেরিয়ে আসতে হুকুম করবেন, কিছুই তাঁর বিরোধিতা করবে না, কিছুই বাধা দেবে না। এ আয়াতের পাশে তিনি আরও কিছু আয়াত জড়ো করেন: ৩০:২৫-এর একটিমাত্র ডাক, ৫৪:৫০-এর একবারের হুকুম, যা চোখের পলকের মতো, ১৬:৪০-এর হও শব্দটি, আর ৭৯:১৩ ও ৭৯:১৪-এর একটি ধমক। তিনি বলেন, এ একটিমাত্র কঠোর হুকুম, আর মানুষ জমিনের ভেতর থেকে উপরে উঠে এসেছে।"
+          },
+          {
+            "en": "Set this beside the verse before it; the comparison is this reflection's own. In 17:51 they toss their heads at the Prophet ﷺ and ask their questions. In 17:52 the same people are called once and are on their feet. What has changed between the two verses is not the truth of the matter but the room to turn away from it. An answer that cannot be withheld is different from an answer that is offered, and only in this life can it be offered.",
+            "bn": "আগের আয়াতের পাশে রেখে দেখুন, তুলনাটা এই আলোচনার নিজের। ১৭:৫১ আয়াতে তারা নবী ﷺ-এর সামনে মাথা নাড়ে আর প্রশ্ন ছোড়ে। ১৭:৫২ আয়াতে সেই একই মানুষগুলোকে একবার ডাকা হয়, আর তারা উঠে দাঁড়ায়। দুই আয়াতের মাঝে সত্যটা বদলায়নি। বদলেছে মুখ ফিরিয়ে নেওয়ার সুযোগ। যে সাড়া না দিয়ে উপায় নেই, আর যে সাড়া মানুষ নিজে থেকে দেয়, দুটো এক জিনিস নয়। নিজে থেকে দেওয়ার সুযোগ কেবল এই জীবনেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reading the Word Bi-hamdihi",
+          "bn": "বিহামদিহী শব্দটির মানে কী"
+        },
+        "p": [
+          {
+            "en": "Bi-hamdihi is where the commentators stop longest. At-Tabari records two early explanations with their chains. Ibn 'Abbas (RA) and Ibn Jurayj said it means bi-amrihi, by His command. Qatada said it means by knowing Him and obeying Him. In the first, the word names what brings them to their feet. In the second, it describes how they stand up. Al-Qurtubi repeats both, and adds a gloss to the words of Ibn 'Abbas: that is, you acknowledge that He is your Creator.",
+            "bn": "মুফাসসিরেরা সবচেয়ে বেশি থামেন বিহামদিহী শব্দে এসে। তাবারী সনদসহ প্রথম যুগের দুটি ব্যাখ্যা আনেন। ইবন আব্বাস (রাঃ) ও ইবন জুরাইজ বলেছেন, এর মানে বিআমরিহী, তাঁর হুকুমে। কাতাদা বলেছেন, এর মানে তাঁকে চিনে আর তাঁর আনুগত্য করে। প্রথম ব্যাখ্যায় শব্দটি বলে, কীসে তারা উঠে দাঁড়াবে। দ্বিতীয়টিতে বলে, কোন অবস্থায় দাঁড়াবে। কুরতুবীও দুটিই উল্লেখ করেন, আর ইবন আব্বাস (রাঃ)-এর কথার সঙ্গে একটু ব্যাখ্যা জুড়ে দেন: অর্থাৎ তোমরা স্বীকার করবে যে তিনিই তোমাদের স্রষ্টা।"
+          },
+          {
+            "en": "At-Tabari then gives the view he holds most correct. You will answer Allah from your graves by His power and by His calling you, and to Allah belongs the praise in every state. He hears in it an ordinary turn of speech, as when someone says, I did that bi-hamdi llah, meaning praise be to Allah for all that I did, and he supports it with a line of verse. Al-Qurtubi has the same explanation and the same line from Abu Sahl, and al-Muyassar follows it.",
+            "bn": "এরপর তাবারী জানান কোন মতটি তাঁর কাছে সবচেয়ে সঠিক। তোমরা কবর থেকে আল্লাহর ডাকে সাড়া দেবে তাঁরই কুদরতে, তিনি ডাকবেন বলে, আর সব অবস্থায় প্রশংসা আল্লাহরই। তিনি এতে মানুষের মুখের চেনা একটা কথা শোনেন। কেউ যেমন বলে, কাজটা আমি করেছি বিহামদিল্লাহ, মানে যা কিছু করেছি তার জন্য প্রশংসা আল্লাহর। প্রমাণ হিসেবে তিনি কবিতার একটি পঙক্তিও আনেন। কুরতুবী একই ব্যাখ্যা আর একই পঙক্তি আনেন আবু সাহল থেকে। মুয়াসসারও এ পথেই যায়।"
+          },
+          {
+            "en": "Others say what the praise is for. Al-Qurtubi's own opening gloss is that they answer by His deserving praise for giving life. As-Sa'di says that He is praised for what He does, and that He repays His servants when He gathers them. Al-Qurtubi goes on to list more, each under it is said: by His power, by His calling you, which he reports our scholars judged correct, and praising Allah with your tongues. The judgements differ, and they are left side by side here.",
+            "bn": "কেউ কেউ বলেন, প্রশংসাটা কীসের জন্য। কুরতুবীর নিজের প্রথম ব্যাখ্যা হলো, জীবন ফিরিয়ে দেওয়ার জন্য তিনি প্রশংসার হকদার, সেই হকেই তারা সাড়া দেবে। সা'দী বলেন, তিনি যা করেন তার জন্য তিনি প্রশংসিত, আর বান্দাদের একত্র করে তিনি প্রতিদান দেবেন। কুরতুবী 'বলা হয়' দিয়ে আরও কয়েকটি মত আনেন: তাঁর কুদরতে; তিনি তোমাদের ডাকবেন বলে, তাঁর ভাষায় 'আমাদের আলেমগণ' যেটিকে সঠিক বলেছেন; আর মুখে আল্লাহর প্রশংসা করতে করতে। সিদ্ধান্ত একেকজনের একেক রকম। এখানে সেগুলো পাশাপাশিই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Will Be Praising",
+          "bn": "সেদিন প্রশংসা করবে কারা"
+        },
+        "p": [
+          {
+            "en": "If the praise is spoken aloud, who speaks it? Sa'id ibn Jubayr, in al-Qurtubi, says the disbelievers will come out of their graves saying subhanaka wa bi-hamdik, glory be to You, and with Your praise; but acknowledging it on that Day will not help them. Al-Baghawi records a view close to this, under the words it is said: they will affirm that He is their Creator and the One who raised them, and they will praise Him at a time when praise no longer benefits them.",
+            "bn": "প্রশংসাটা যদি মুখে উচ্চারিত হয়, তবে কার মুখে? কুরতুবীর বর্ণনায় সাঈদ ইবন জুবাইর বলেন, কাফিররা কবর থেকে বেরোবে এই বলতে বলতে: সুবহানাকা ওয়া বিহামদিক, আপনি পবিত্র, প্রশংসা আপনারই। কিন্তু সেদিনের সেই স্বীকারোক্তি তাদের কোনো কাজে আসবে না। বাগাভী এর কাছাকাছি একটি মত আনেন 'বলা হয়' দিয়ে: তারা মেনে নেবে যে তিনিই তাদের স্রষ্টা, তিনিই তাদের আবার উঠিয়েছেন। তারা তাঁর প্রশংসা করবে এমন সময়ে, যখন প্রশংসায় আর লাভ নেই।"
+          },
+          {
+            "en": "Al-Baghawi then records a second view: these words are addressed to the believers, because they are the ones who will be raised praising. Ma'arif al-Qur'an sets out the argument behind it. When the Qur'an lets the deniers speak at the rising, it gives them other words: the cry of woe in 36:52, and in 39:56 the grief of a soul over what it neglected towards Allah.",
+            "bn": "এরপর বাগাভী দ্বিতীয় একটি মত আনেন: এ কথা বলা হচ্ছে মুমিনদের, কারণ প্রশংসা করতে করতে উঠবে তারাই। এর পেছনের যুক্তিটা মাআরিফুল কুরআন তুলে ধরে। ওঠার সময় অস্বীকারকারীদের মুখে কুরআন অন্য কথা দিয়েছে। ৩৬:৫২ আয়াতে আছে তাদের হায়-হায় আর্তনাদ। ৩৯:৫৬ আয়াতে আছে সেই মানুষের আফসোস, যে আল্লাহর ব্যাপারে অবহেলা করেছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an itself sees no conflict. All may rise with praise at first, it says, and those cries may come later, once the disbelievers have been told to stand apart, as in 36:59, since people's states differ from station to station on that Day. The deniers' praise, in its account, is a word that escapes them when they see life after death, not a deed that earns a reward. Al-Baghawi simply leaves his two views next to each other.",
+            "bn": "মাআরিফুল কুরআন নিজে এখানে কোনো বিরোধ দেখে না। তার মতে শুরুতে সবাই হয়তো প্রশংসা করতে করতেই উঠবে। আর্তনাদগুলো হয়তো আসবে পরে, যখন ৩৬:৫৯ আয়াতের মতো কাফিরদের আলাদা হয়ে যেতে বলা হবে। কারণ সেদিনের একেক জায়গায় মানুষের অবস্থা একেক রকম। তার ব্যাখ্যায় অস্বীকারকারীদের ওই প্রশংসা মৃত্যুর পরের জীবন দেখে মুখ ফসকে বেরিয়ে আসা কথা, সওয়াব পাওয়ার মতো আমল নয়। বাগাভী তাঁর দুটি মত পাশাপাশি রেখেই থেমে যান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Day's First Word and Last",
+          "bn": "সেদিনের প্রথম কথা, শেষ কথা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's commentary carries one more thought on this phrase. They will stand up saying subhanaka llahumma wa bi-hamdik, glory be to You, O Allah, and with Your praise; and so the Day of Resurrection begins with praise and is sealed with it. The beginning is this verse. The end is 39:75: judgement is given between them in truth, and it is said, praise belongs to Allah, Lord of the worlds. Ma'arif al-Qur'an repeats the point and credits it to him.",
+            "bn": "এ অংশ নিয়ে কুরতুবীর তাফসীরে আরও একটি কথা আছে। তারা উঠে দাঁড়াবে এই বলে: সুবহানাকা আল্লাহুম্মা ওয়া বিহামদিক, হে আল্লাহ, আপনি পবিত্র, প্রশংসা আপনারই। কিয়ামতের দিন তাই শুরু হয় প্রশংসা দিয়ে, শেষও হয় প্রশংসা দিয়ে। শুরুটা এই আয়াতে। শেষটা ৩৯:৭৫ আয়াতে: তাদের মাঝে সত্যের সঙ্গে ফয়সালা করা হলো, আর বলা হলো, সব প্রশংসা আল্লাহর, যিনি সারা জগতের রব। মাআরিফুল কুরআনও কথাটি আনে, কুরতুবীর নাম নিয়ে।"
+          },
+          {
+            "en": "Between those two praises lies everything people fear about that Day. The reflection on 39:75 takes up the closing praise. What this verse holds is the other end, the first moment. Before a single deed has been weighed, the Qur'an has already spoken of His praise. The raising is itself an act of His that deserves it, whatever each person then finds waiting in the record.",
+            "bn": "এই দুই প্রশংসার মাঝখানেই আছে সেদিনের সব ভয়ের জিনিস। শেষের প্রশংসাটি নিয়ে কথা আছে ৩৯:৭৫-এর আলোচনায়। এই আয়াতের হাতে আছে অন্য প্রান্তটা, একেবারে প্রথম মুহূর্ত। তখনো একটি আমলও মাপা হয়নি, অথচ কুরআন তাঁর প্রশংসার কথা বলে ফেলেছে। আমলনামায় যার জন্য যা-ই থাকুক, মৃতকে জীবন দেওয়ার কাজটাই তাঁর প্রশংসার যোগ্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Little Is a Little",
+          "bn": "কত অল্প সেই অল্প"
+        },
+        "p": [
+          {
+            "en": "Wa-tazunnuna in labithtum illa qalilan: and you think that you stayed only a little. Stayed where, and why does it seem so short? Most of the answers say in this world. Qatada, in at-Tabari, says the world became small and slight in their own eyes when they saw the Day of Resurrection, and at-Tabari puts it down to the terror of what they see there. Al-Hasan, in al-Qurtubi, gives another reason: it seems little because the stay in the Hereafter is so long. Al-Muyassar joins the two reasons in one sentence.",
+            "bn": "ওয়া তাযুন্নূনা ইল লাবিসতুম ইল্লা কালীলা: আর তোমরা ভাববে, অল্পই ছিলে। কোথায় ছিলে? আর এত অল্পই বা মনে হবে কেন? বেশির ভাগ উত্তরে জায়গাটা এই দুনিয়া। তাবারীর বর্ণনায় কাতাদা বলেন, কিয়ামতের দিন চোখে দেখার পর দুনিয়া তাদের নিজেদের কাছেই তুচ্ছ আর সামান্য হয়ে যাবে। তাবারীর মতে কারণ সেখানকার ভয়াবহ দৃশ্য। কুরতুবীর বর্ণনায় হাসান অন্য কারণ দেখান: আখিরাতে থাকা এত লম্বা যে তার পাশে দুনিয়ার থাকাটা অল্প মনে হয়। মুয়াসসার দুটি কারণকে একটি বাক্যেই মিলিয়ে দেয়।"
+          },
+          {
+            "en": "Al-Baghawi counts the grave as well. If a person stayed thousands of years in the world and in the grave, he says, he would reckon it little beside the length of the resurrection and of living for ever. Al-Qurtubi opens with something quite different: the stay is the time between the two blasts, when punishment is held back and those being punished sleep, so the words concern disbelievers only. He puts it at forty years; on that number, see the reflection on 36:51.",
+            "bn": "বাগাভী কবরের সময়টাও হিসাবে ধরেন। তিনি বলেন, কোনো মানুষ যদি দুনিয়ায় আর কবরে হাজার হাজার বছরও থাকে, কিয়ামতের দৈর্ঘ্য আর অনন্ত জীবনের পাশে সেটাকে সে অল্পই ধরবে। কুরতুবী শুরু করেন একেবারে আলাদা কথা দিয়ে। এ থাকা মানে দুই ফুঁয়ের মাঝের সময়। তখন আযাব থামিয়ে রাখা হবে, আর যারা আযাব পাচ্ছিল তারা ঘুমাবে। কথাটা তাই শুধু কাফিরদের নিয়ে। তিনি সময়টা বলেন চল্লিশ বছর। সংখ্যাটি নিয়ে কথা আছে ৩৬:৫১-এর আলোচনায়।"
+          },
+          {
+            "en": "As-Sa'di hears speed in the words. The Day falls so quickly that the comfort they had passed through is as if it had never been. Ibn Kathir sets beside this verse others that give the same shrinking a measure, among them 23:113, 30:55 and 79:46, each with its own reflection. Here no measure is given. The word is only qalil, little, and the verb is tazunnuna, you think. This is how long years will look to the very people who lived through them.",
+            "bn": "সা'দী কথাটার মধ্যে দ্রুততা শোনেন। দিনটা এত তাড়াতাড়ি এসে পড়বে যে, যে আরাম-আয়েশ তারা পার করে এসেছে, তা যেন কোনোদিন ছিলই না। ইবন কাসীর এ আয়াতের পাশে আরও কিছু আয়াত রাখেন, যেখানে সময়ের এই ছোট হয়ে আসার একটা মাপও আছে, যেমন ২৩:১১৩, ৩০:৫৫ আর ৭৯:৪৬। প্রতিটির আলাদা আলোচনা আছে। এখানে কোনো মাপ নেই। শব্দটি শুধু কালীল, অল্প, আর ক্রিয়াটি তাযুন্নূনা, তোমরা ভাববে। লম্বা বছরগুলো যারা নিজেরা কাটিয়েছে, তাদের চোখেই সেগুলো এমন দেখাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praise While It Is Still Ours",
+          "bn": "প্রশংসা যখন এখনো নিজের হাতে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes with the question that began the passage. This is the Day about which the deniers say, when is it? They will regret it deeply when it arrives, and be told that this is what they used to deny. The verse speaks of people who refused the resurrection to the Prophet's ﷺ face. It describes them and licenses nothing against any living person or community, and no reader can tell from it who will rise glad and who will rise grieving.",
+            "bn": "সা'দী শেষ করেন সেই প্রশ্নে ফিরে গিয়ে, যা দিয়ে কথাটা শুরু হয়েছিল। এ সেই দিন, যাকে নিয়ে অস্বীকারকারীরা বলে, সেটা কবে? দিনটা যখন এসে পড়বে, তারা চরম আফসোস করবে। তাদের বলা হবে, এটাই তো তোমরা মিথ্যা বলতে। আয়াতটি সেই লোকদের কথা বলে, যারা নবী ﷺ-এর মুখের উপর পুনরুত্থান অস্বীকার করেছিল। এটি ওদেরই বর্ণনা, আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। কে সেদিন খুশি হয়ে উঠবে আর কে দুঃখ নিয়ে, আয়াত পড়ে কোনো পাঠক তা বলতে পারে না।"
+          },
+          {
+            "en": "For the reader it comes down to timing. In Sa'id ibn Jubayr's account the words spoken at the graves are the right words, said when they can no longer help. They are open to us today. Al-Bukhari records (6406) the Prophet ﷺ naming two phrases that are easy on the tongue and heavy in the balance, and one of them is subhan Allah wa bi-hamdihi; the reflection on 21:47 gives the narration. It is general; no commentary read here attaches a graded hadith to this verse.",
+            "bn": "পাঠকের জন্য আসল কথাটা সময়ের। সাঈদ ইবন জুবাইরের বর্ণনায় কবর থেকে উঠে তারা যা বলবে, কথাটা ঠিকই, শুধু তখন আর তা কাজে আসবে না। আজ আমাদের জন্য সেই কথা বলার পথ খোলা। বুখারী বর্ণনা করেছেন (৬৪০৬), নবী ﷺ দুটি বাক্যের কথা বলেছেন, যা মুখে সহজ অথচ পাল্লায় ভারী। তার একটি হলো সুবহানাল্লাহি ওয়া বিহামদিহী। বর্ণনাটি আছে ২১:৪৭-এর আলোচনায়। এটি সাধারণ বর্ণনা। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে মান উল্লেখ করা কোনো হাদীস যুক্ত করেনি।"
+          },
+          {
+            "en": "The same is true of the call and of the years. He calls now as well, to prayer, to honesty, to mercy towards others, and this call can still be put off, which is why getting up for it means something. The life that will one day look like a little while is still being handed to us, a day at a time. To answer when He calls, and to praise Him without being made to, is to prepare for the Day this verse shows.",
+            "bn": "ডাক আর বছরগুলোর বেলায়ও কথাটা একই। তিনি এখনো ডাকেন, নামাজের দিকে, সততার দিকে, মানুষের প্রতি দয়ার দিকে। এ ডাক এখনো পিছিয়ে দেওয়া যায়, তাই এতে উঠে দাঁড়ানোর দাম আছে। যে জীবনকে একদিন অল্প একটু সময় মনে হবে, তা এখনো আমাদের হাতে আসছে, দিনের পর দিন। তিনি ডাকলে সাড়া দেওয়া, আর কেউ বাধ্য না করলেও তাঁর প্রশংসা করা: আয়াতটি যে দিন দেখায়, তার প্রস্তুতি এটাই।"
+          }
+        ]
+      }
+    ]
+  },
   "17:53": {
     "sections": [
       {
