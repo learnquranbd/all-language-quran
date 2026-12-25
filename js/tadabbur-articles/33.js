@@ -1219,6 +1219,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Scene That Never Happened",
+          "bn": "যে দৃশ্য কখনো ঘটেনি"
+        },
+        "p": [
+          {
+            "en": "Verse 33:13 ended with men who asked for leave because, they said, their houses lay exposed, and with the judgement that they wanted only to flee. The reflection on 33:13 tells that request. Verse 33:14 leaves the excuse behind and builds a scene in fourteen Arabic words. Wa-law dukhilat 'alayhim: if it had been entered upon them from all its sides, and they had then been asked for al-fitna, they would have given it, and would not have stayed over it but a little.",
+            "bn": "৩৩:১৩ আয়াত শেষ হয়েছিল একদল লোকের কথায়। তারা বলেছিল, তাদের ঘরবাড়ি অরক্ষিত, তাই ছুটি চাই। আর আল্লাহ জানিয়ে দিয়েছিলেন, তারা শুধু পালাতে চায়। সেই ছুটি চাওয়ার কথা আছে ৩৩:১৩ আয়াতের লেখায়। ৩৩:১৪ আয়াত অজুহাতটা পেছনে ফেলে চৌদ্দটি আরবি শব্দে একটি দৃশ্য আঁকে। ওয়ালাও দুখিলাত আলাইহিম: যদি চারদিক থেকে তাদের উপর ঢুকে পড়া হতো, তারপর তাদের কাছে ফিতনা চাওয়া হতো, তবে তারা তা দিয়ে দিত, আর তাতে সামান্যই দেরি করত।"
+          },
+          {
+            "en": "None of this took place. As-Sa'di marks the point with an aside in the middle of his own sentence: if the disbelievers had come in from its sides and taken control of it, and may that not be, then this is what would have followed. Later the surah closes the account of the siege by saying that Allah turned the disbelievers back in their rage (33:25). So the verse reports what one group would have done, in an event Allah did not let happen.",
+            "bn": "এর কিছুই ঘটেনি। সা'দী নিজের বাক্যের মাঝখানে ছোট্ট একটা কথা ঢুকিয়ে সেটা মনে করিয়ে দেন: কাফিররা যদি চারদিক থেকে ঢুকে শহর দখল করে নিত, আর তা যেন না হয়, তবে এই হতো। পরে সূরাটি অবরোধের কথা শেষ করে এ কথা বলে যে, আল্লাহ কাফিরদের তাদের রাগসহ ফিরিয়ে দিয়েছেন (৩৩:২৫)। আয়াত তাই জানাচ্ছে একদল লোক কী করত, এমন এক ঘটনায় যা আল্লাহ ঘটতেই দেননি।"
+          },
+          {
+            "en": "At-Tabari and Ibn Kathir keep the subject where 33:13 left it: these are the same people who said that their houses lay exposed. Ibn Kathir calls the verse blame of them to the utmost degree, and a reader can see for themselves the step up from the last verse. There, they were ready to leave a post. Here, on the meaning most commentators give to al-fitna, they were ready to leave the religion.",
+            "bn": "কথাটা কাদের নিয়ে? তাবারী আর ইবন কাসীর দুজনেই বলেন, ৩৩:১৩ আয়াতে যারা ঘরবাড়ি অরক্ষিত বলেছিল, এরা তারাই। ইবন কাসীরের ভাষায় এ আয়াতে তাদের চূড়ান্ত নিন্দা করা হয়েছে। আগের আয়াতের চেয়ে কথাটা কতটা এগিয়ে গেল, পাঠক নিজেই তা দেখতে পান। সেখানে তারা পাহারার জায়গা ছাড়তে তৈরি ছিল। এখানে, ফিতনার যে অর্থ বেশির ভাগ তাফসীরকার করেন সে হিসেবে, তারা দ্বীন ছাড়তেই তৈরি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Side Open at Once",
+          "bn": "একসঙ্গে সব দিক খোলা"
+        },
+        "p": [
+          {
+            "en": "The verse says that it was entered, and does not name what. At-Tabari, al-Baghawi and as-Sa'di all supply the city: if Madinah had been entered upon these men. Al-Qurtubi allows two answers, the houses or Madinah. None of them draws the link, but the first answer would tie the scene closely to the excuse in 33:13, since the houses were the very thing they had said they feared for.",
+            "bn": "কোথায় ঢুকে পড়া হতো, আয়াত তা নাম ধরে বলে না। তাবারী, বাগাভী আর সা'দী তিনজনই বলেন শহরের কথা: যদি এই লোকদের উপর মদীনায় ঢুকে পড়া হতো। কুরতুবী দুটি উত্তরের জায়গা রাখেন, ঘরবাড়ি অথবা মদীনা। যোগসূত্রটা তাঁরা কেউ টানেননি, তবে প্রথম উত্তরটি ধরলে দৃশ্যটা ৩৩:১৩ আয়াতের অজুহাতের সঙ্গে একেবারে জুড়ে যায়, কারণ ঘরবাড়ি নিয়েই তো তারা ভয়ের কথা বলেছিল।"
+          },
+          {
+            "en": "Who comes in? Al-Baghawi says the armies who wanted to fight them, that is, the Confederates, and al-Muyassar also names the army of the Confederates. Ibn Kathir speaks more widely of enemies entering from every side of Madinah. Min aqtariha, from its sides: at-Tabari explains the word as its flanks and regions. The singular is qutr, and he records a second form of it with the light letter ta in place of the heavy one. The same plural is used of the heavens and the earth in 55:33.",
+            "bn": "কারা ঢুকত? বাগাভী বলেন, যে বাহিনীগুলো তাদের সঙ্গে লড়তে এসেছিল, অর্থাৎ আহযাব বা সম্মিলিত বাহিনী। মুয়াসসারও আহযাবের বাহিনীর কথাই বলে। ইবন কাসীরের কথা আরও ব্যাপক: মদীনার সব দিক থেকে শত্রুরা ঢুকে পড়ত। মিন আকতারিহা, তার চারপাশ থেকে: তাবারীর ব্যাখ্যায় এর অর্থ তার সব পাশ আর সব এলাকা। একবচনে শব্দটি কুতর। তাবারী এর আরেকটি রূপও জানান, যেখানে ভারী তোয়া হরফের জায়গায় আসে হালকা তা। এই একই বহুবচন ৫৫:৩৩ আয়াতে এসেছে আসমান ও জমিনের বেলায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Demand Was For",
+          "bn": "দাবিটা ছিল কীসের"
+        },
+        "p": [
+          {
+            "en": "Then they are asked for al-fitna. Most of the commentators read here take the word as shirk or disbelief. At-Tabari explains it as going back from faith to shirk, and relays shirk from Qatada. Al-Qurtubi relays the same from al-Hasan, who adds that they would have answered quickly. Al-Baghawi says shirk, Ibn Kathir says entering into disbelief, and al-Muyassar joins the two halves: associating others with Allah, and turning back from Islam.",
+            "bn": "তারপর তাদের কাছে চাওয়া হয় আল-ফিতনা। এখানে পড়া তাফসীরকারদের বেশির ভাগ শব্দটির অর্থ করেন শিরক বা কুফর। তাবারীর ব্যাখ্যায় এর মানে ঈমান ছেড়ে শিরকে ফিরে যাওয়া, আর কাতাদা থেকেও তিনি শিরক অর্থটি আনেন। কুরতুবী একই কথা আনেন হাসান থেকে, যিনি সঙ্গে বলেন, তারা তাড়াতাড়িই সাড়া দিত। বাগাভী বলেন শিরক। ইবন কাসীর বলেন কুফরে ঢুকে পড়া। মুয়াসসার দুই দিক একসঙ্গে বলে: আল্লাহর সঙ্গে শরিক করা, আর ইসলাম থেকে ফিরে যাওয়া।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, says disbelief, and supports it with the words of 2:191, that fitna is graver than killing; the reflection on 2:190 to 2:193 takes that verse up. He also says what would have moved them: fear of the armies, together with the foulness of the hypocrisy they were already in. As-Sa'di describes a change of sides. They would have turned from their religion and gone over to the religion of whoever had taken control and won.",
+            "bn": "তাবারীর বর্ণনায় ইবন যায়দ বলেন, ফিতনা মানে কুফর। দলিল হিসেবে তিনি আনেন ২:১৯১ আয়াতের কথা, ফিতনা হত্যার চেয়েও গুরুতর। সে আয়াতের আলোচনা আছে ২:১৯০ থেকে ২:১৯৩ আয়াতের লেখায়। কীসের টানে তারা এমন করত, ইবন যায়দ তাও বলেন: বাহিনীগুলোর ভয়, আর তার সঙ্গে আগে থেকেই ভেতরে থাকা নিফাকের নোংরামি। সা'দীর বর্ণনায় এ হলো পক্ষ বদল। নিজেদের দ্বীন থেকে ঘুরে তারা চলে যেত তাদের দ্বীনে, যারা দখল নিয়েছে আর জিতেছে।"
+          },
+          {
+            "en": "Al-Qurtubi records another view beside this. Ad-Dahhak said that what they were asked for was fighting out of 'asabiyya, partisanship for a person's own group, and that they would have hurried to it. His words stop there. Read that way, the sting seems to lie elsewhere: the men who pleaded to be let off the line would have run to join a different fight, once the cause was their own side's pride. Al-Qurtubi lists both views and sets neither aside.",
+            "bn": "এর পাশে কুরতুবী আরেকটি মতও আনেন। দাহহাক বলেছেন, তাদের কাছে চাওয়া হতো আসাবিয়্যার লড়াই, মানে নিজের দলের টানে লড়া, আর তারা সেদিকে ছুটে যেত। তাঁর কথা এটুকুই। এই অর্থ ধরলে মনে হয় খোঁচাটা অন্য জায়গায়: কাতার থেকে ছুটি পেতে যারা অনুনয় করছিল, নিজের দলের অহংকারের প্রশ্ন উঠলে তারাই দৌড়ে গিয়ে অন্য লড়াইয়ে নামত। কুরতুবী দুটি মতই রাখেন, কোনোটি সরিয়ে দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They Came to It, or Gave",
+          "bn": "কাছে গেল, নাকি দিয়ে দিল"
+        },
+        "p": [
+          {
+            "en": "The next word is recited in two ways, and a long vowel makes the difference. With a short vowel, la-atawha, it means they would have come to it; with the long, la-aatawha, they would have given it. Al-Qurtubi names Nafi' and Ibn Kathir for the short form, this Ibn Kathir being the reciter and not the commentator, and says the rest read the long. At-Tabari sorts them by city: most of Madinah and some of Makkah on one side, some of Makkah with most of Kufa and Basra on the other.",
+            "bn": "পরের শব্দ লাআতাওহা পড়ার দুই রীতি আছে, তফাত শুধু আলিফের টানে। টান ছাড়া পড়লে অর্থ দাঁড়ায়, তারা তার কাছে চলে আসত। টেনে পড়লে অর্থ, তারা তা দিয়ে দিত। কুরতুবী টান ছাড়া পড়ার জন্য নাম নেন নাফি ও ইবন কাসীরের। এই ইবন কাসীর একজন কারী, তাফসীরকার ইবন কাসীর নন। বাকিরা টেনে পড়েছেন। তাবারী ভাগ করেন শহর ধরে: একদিকে মদীনার বেশির ভাগ কারী আর মক্কার কেউ কেউ, অন্যদিকে মক্কার কেউ কেউ আর কুফা ও বসরার বেশির ভাগ কারী।"
+          },
+          {
+            "en": "At-Tabari likes the long form better, for the reason its readers gave: where there is asking there is giving, and the verse has just said that they were asked. He adds that the other is allowed. Al-Qurtubi finds a support for each. For giving, he points to a hadith taken up below; for coming, to the next verse, with its pledge not to turn their backs. The two readings meet: they walk towards what is demanded, or they hand it over.",
+            "bn": "তাবারীর বেশি পছন্দ টেনে পড়া। কারণটা সেই কারীদেরই দেওয়া: যেখানে চাওয়া আছে, সেখানে দেওয়াও থাকে, আর আয়াত তো এইমাত্র বলেছে তাদের কাছে চাওয়া হতো। অন্য পাঠটিও চলে, এ কথাও তিনি বলেন। কুরতুবী দুটির পক্ষেই দলিল দেখান। দেওয়ার পক্ষে একটি হাদীস, যার কথা নিচে আসছে। কাছে আসার পক্ষে পরের আয়াত, যেখানে পিঠ না দেখানোর অঙ্গীকারের কথা আছে। দুই পাঠ এসে মেলে একই জায়গায়: তারা দাবির দিকে হেঁটে যায়, কিংবা তা হাতে তুলে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Moment's Pause, or Short-Lived Safety",
+          "bn": "ক্ষণিক থামা, নাকি ক্ষণিক নিরাপত্তা"
+        },
+        "p": [
+          {
+            "en": "Wa-ma talabbathu biha illa yasira: and they would not have stayed in it but a little. In what? Most commentators, as al-Baghawi and al-Qurtubi both note, take the clause of the shirk asked of them: they would have held back only for a moment. At-Tabari says that they would have hurried to it. Qatada, relayed in at-Tabari's book, describes the mood of that surrender. They would have given it with their own hearts content, keeping nothing back.",
+            "bn": "ওয়ামা তালাব্বাসূ বিহা ইল্লা ইয়াসীরা: আর তাতে তারা থাকত না, সামান্য ছাড়া। কীসে থাকত না? বাগাভী ও কুরতুবী দুজনেই জানান, বেশির ভাগ তাফসীরকারের মতে কথাটি তাদের কাছে চাওয়া সেই শিরক নিয়ে: তারা থামত কেবল এক মুহূর্ত। তাবারী বলেন, তারা সেদিকে তাড়াহুড়ো করেই যেত। এই আত্মসমর্পণের সময় মনের অবস্থা কেমন হতো, তাবারীর গ্রন্থে কাতাদা তা বলেন: তারা দিত খুশি মনে, কিছুই আটকে না রেখে।"
+          },
+          {
+            "en": "Al-Qurtubi relays a second reading from as-Suddi, al-Qutabi, al-Hasan and al-Farra'. In it means in Madinah: after giving the disbelief asked of them, they would have stayed in the city only a little before they perished. Al-Hasan is thus cited on both questions, shirk for what was asked and this for how long. Al-Qurtubi adds no comment, but read this way the surrender buys nothing. The faith is gone, and the safety it was traded for is soon gone too. The next verses speak of how little flight gains, and the reflection on 33:15 and 33:16 takes that up.",
+            "bn": "কুরতুবী আরেকটি ব্যাখ্যা আনেন সুদ্দী, কুতাবী, হাসান আর ফাররা থেকে। এ মতে 'তাতে' মানে মদীনায়: চাওয়া কুফরটুকু দিয়ে দেওয়ার পর তারা শহরে অল্পদিনই থাকত, তারপর ধ্বংস হয়ে যেত। হাসানের কথা তাহলে দুই প্রশ্নেই এসেছে: কী চাওয়া হতো, তার উত্তরে শিরক, আর কতদিন টিকত, তার উত্তরে এই কথা। কুরতুবী আর কিছু যোগ করেন না, তবে এভাবে পড়লে আত্মসমর্পণে কোনো লাভ নেই। ঈমান গেছে, আর যে নিরাপত্তার জন্য তা দেওয়া, সেটাও দেখতে দেখতে গেছে। পালিয়ে কত সামান্য পাওয়া যায়, পরের আয়াতগুলো তা বলে। সে আলোচনা আছে ৩৩:১৫ ও ৩৩:১৬ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Words Wrung From Pain",
+          "bn": "যন্ত্রণায় আদায় করা কথা নয়"
+        },
+        "p": [
+          {
+            "en": "A reader may think here of believers who were tortured until they said what their tormentors wanted. Al-Qurtubi mentions a hadith about Companions tormented for the sake of Allah, but names no collection for it and gives no grading, so it is only mentioned here. He uses it for one point of language, the verb of giving in the long recitation, and does not liken those Companions to the people of this verse. The commentaries read here bring no other hadith on it.",
+            "bn": "এখানে কারও মনে পড়তে পারে সেই মু'মিনদের কথা, নির্যাতন করে যাদের মুখ থেকে কথা আদায় করা হয়েছিল। আল্লাহর জন্য নির্যাতিত সাহাবীদের নিয়ে একটি হাদীসের কথা কুরতুবী তোলেন। তবে কোন গ্রন্থের তা বলেন না, মানও জানান না। তাই এখানে শুধু উল্লেখটুকুই থাকল। হাদীসটি তিনি আনেন ভাষার একটি প্রশ্নে, টেনে পড়ার পাঠে দেওয়া ক্রিয়াটির পক্ষে। সেই সাহাবীদের তিনি এ আয়াতের লোকদের সঙ্গে তুলনা করেন না। এখানে পড়া তাফসীরগুলোতে এ আয়াতে আর কোনো হাদীস নেই।"
+          },
+          {
+            "en": "The two cases have to be kept apart. Verse 16:106 excuses whoever is forced while his heart is at rest in faith, and its reflection tells of 'Ammar and Bilal (RA). There the tongue may give way while the heart holds. Here, from what the commentators say, it seems the heart itself lets go: Ibn Kathir says these people do not guard their faith or hold on to it at the least fear and alarm. The verse blames faith given up at the first fright, not words forced out by torture. Whoever was forced like that will find their case in 16:106, not here.",
+            "bn": "দুটি ব্যাপার আলাদা রাখতে হবে। ১৬:১০৬ আয়াত তাকে ছাড় দেয়, যাকে বাধ্য করা হয়েছে অথচ যার অন্তর ঈমানে স্থির। আম্মার (রাঃ) আর বিলাল (রাঃ)-এর কথা আছে সে আয়াতের লেখায়। সেখানে মুখ হার মানতে পারে, অন্তর মানে না। এখানে তাফসীরকারদের কথা থেকে মনে হয়, অন্তরই হাত ছেড়ে দেয়। ইবন কাসীর বলেন, সামান্য ভয় আর আতঙ্কেই এরা ঈমান আগলে রাখে না, আঁকড়েও থাকে না। আয়াত দোষ দেয় প্রথম ধাক্কাতেই ঈমান ছেড়ে দেওয়াকে, নির্যাতন করে আদায় করা কথাকে নয়। যাঁকে এভাবে বাধ্য করা হয়েছে, তিনি নিজের কথা পাবেন ১৬:১০৬ আয়াতে, এখানে নয়।"
+          },
+          {
+            "en": "As-Sa'di puts the lack in two words: they have no power to resist, and no firmness in the religion. As soon as the turn of power passes to the enemy, they give what is wanted and go along with them in their disbelief. Al-Qurtubi's account names weak intentions and deep hypocrisy, and says that had the Confederates mingled with them, they would have shown their disbelief. On that account, the armies would only have brought out what was already there.",
+            "bn": "ঘাটতিটা কোথায়, সা'দী তা দুই কথায় বলেন: তাদের বাধা দেওয়ার জোর নেই, দ্বীনের উপর দৃঢ়তাও নেই। ক্ষমতার পালা শত্রুর হাতে গেলেই তারা যা চাওয়া হয় দিয়ে দেয়, আর কুফরেও তাদের সঙ্গে সায় দেয়। কুরতুবীর বর্ণনায় আসে দুর্বল নিয়ত আর গভীর নিফাকের কথা। সেখানে আরও আছে, আহযাব তাদের সঙ্গে মিশে গেলে তারা নিজেদের কুফর প্রকাশ করে দিত। এই বর্ণনা ধরলে, ভেতরে যা আগে থেকেই ছিল, বাহিনীগুলো এসে শুধু সেটাই বের করে আনত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What No Reader Can Say",
+          "bn": "পাঠক যা বলতে পারে না"
+        },
+        "p": [
+          {
+            "en": "The whole verse stands on knowledge that no human being has. It says what people would have done on a day that never came. Allah can say that, because He knows what a heart holds before anything draws it out. No reader can say it of anyone. If this had happened to them, they would have sold their faith: that sentence belongs to Allah alone, and it is not ours to finish with the name of a relative, a rival or a stranger.",
+            "bn": "গোটা আয়াত দাঁড়িয়ে আছে এমন এক জ্ঞানের উপর, যা কোনো মানুষের নেই। যে দিন কখনো আসেনি, সে দিন কিছু লোক কী করত, আয়াত তা বলছে। আল্লাহ তা বলতে পারেন, কারণ কিছু ঘটার আগেই তিনি জানেন অন্তরে কী আছে। কোনো পাঠক কারও সম্পর্কে এমন কথা বলতে পারে না। ওদের উপর এমন বিপদ এলে ওরা ঈমান বেচে দিত: এ বাক্য কেবল আল্লাহর। কোনো আত্মীয়, প্রতিপক্ষ বা অচেনা মানুষের নাম বসিয়ে তা পূরণ করার অধিকার আমাদের নেই।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes one party in one siege, men who had asked for leave with a false excuse. It names nobody, and this reflection names no clan and no Companion under it. It licenses nothing against any living person or community: not calling anyone a hypocrite, not testing people's loyalty, not guessing at hidden disbelief. Nor is fear itself the mark of these men, for 33:10 and 33:11 show the believers in the same siege with their hearts in their throats, severely shaken.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি এক অবরোধের সময় একটি দলের কথা বলে, যারা মিথ্যা অজুহাতে ছুটি চেয়েছিল। কারও নাম সে নেয় না, এ লেখাও এর নিচে কোনো গোত্র বা সাহাবীর নাম বসায় না। আজকের কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কাউকে মুনাফিক বলার নয়, কারও আনুগত্যের পরীক্ষা নেওয়ার নয়, গোপন কুফর আন্দাজ করারও নয়। ভয় পাওয়াটাও এই লোকদের চিহ্ন নয়। ৩৩:১০ ও ৩৩:১১ আয়াতে একই অবরোধে মু'মিনদেরও প্রাণ কণ্ঠে উঠে এসেছিল, তাঁরাও ভীষণভাবে কেঁপে উঠেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Firm Before Anyone Asks",
+          "bn": "কেউ চাওয়ার আগেই দৃঢ় হওয়া"
+        },
+        "p": [
+          {
+            "en": "What is left for the reader is a question to turn inward. Faith that has never been asked for anything can feel very firm. The firmness as-Sa'di speaks of shows itself only when someone does ask, and in this verse its absence looks like a quick yes. Most of us will meet smaller demands than an army's: to laugh along, to hide a prayer, to approve of a wrong because the room expects it. How long do I hold before I hand it over?",
+            "bn": "পাঠকের জন্য থেকে যায় নিজেকে করার মতো একটা প্রশ্ন। যে ঈমানের কাছে কেউ কখনো কিছু চায়নি, তাকে খুব মজবুত মনে হতে পারে। সা'দী যে দৃঢ়তার কথা বলেন, তার খবর মেলে কেউ যখন সত্যিই চেয়ে বসে। আর এ আয়াতে সেই দৃঢ়তা না থাকার চেহারা হলো চট করে হ্যাঁ বলা। আমাদের বেশির ভাগের সামনে কোনো বাহিনী আসবে না, আসবে ছোট ছোট দাবি: একটু হেসে সায় দাও, নামাজটা লুকাও, সবাই চাইছে তাই অন্যায়টাকে ভালো বলো। দিয়ে দেওয়ার আগে আমি কতক্ষণ ধরে রাখি?"
+          },
+          {
+            "en": "The other side of the picture comes in 33:23, with believers who were true to what they had pledged to Allah and did not alter; its own reflection tells of them. No one can promise in advance to stand where they stood. What a person can do is ask. In 3:8 the believers pray that Allah not let their hearts deviate after He has guided them. That is a prayer for quiet days, long before anything is at the gate.",
+            "bn": "ছবির অন্য পিঠ আসে ৩৩:২৩ আয়াতে। সেখানে আছেন সেই মু'মিনরা, যাঁরা আল্লাহর সঙ্গে করা অঙ্গীকারে সত্য থেকেছেন, কিছুই বদলাননি। তাঁদের কথা আছে সে আয়াতের লেখায়। আগে থেকে কেউ কথা দিতে পারে না যে সেও তাঁদের জায়গায় দাঁড়াতে পারত। মানুষ যা পারে তা হলো চাওয়া। ৩:৮ আয়াতে মু'মিনরা দোয়া করেন, হিদায়াত দেওয়ার পর আল্লাহ যেন তাঁদের অন্তর বাঁকা হতে না দেন। এ দোয়া শান্ত দিনের, দরজায় কিছু এসে দাঁড়ানোর অনেক আগের।"
+          }
+        ]
+      }
+    ]
+  },
   "33:15-16": {
     "sections": [
       {

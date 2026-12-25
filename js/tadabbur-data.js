@@ -65707,6 +65707,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The verses are still being recited to you; hear them as spoken to you, believe them, and let one of them change something you do today.",
     "lessonBn": "আয়াতগুলো আপনার সামনে এখনো তিলাওয়াত হচ্ছে। নিজেকে বলা কথা হিসেবে শুনুন, বিশ্বাস করুন, আর অন্তত একটি আয়াতকে আজকের কোনো একটা কাজ বদলাতে দিন।"
+  },
+  "33:14": {
+    "reflectionEn": "Picture the city entered from every side, and one demand: give up your faith. The verse says of one group, men who had just asked to go home, that they would have handed it over and hardly paused. It never happened. Only Allah could say what they would have done. So I cannot turn this verse on other people. I do not know what another heart would give up; I barely know my own. What I can see are smaller moments: a room where praying feels awkward, a joke I laugh along with, a wrong I nod at because everyone has nodded. How quickly do I agree? Faith that has never been tested can feel very firm. Better to ask for steadiness now, while nothing is at the gate.",
+    "reflectionBn": "ভাবুন, শহরে চারদিক থেকে শত্রু ঢুকে পড়েছে, আর একটাই দাবি শোনা যাচ্ছে: ঈমান ছেড়ে দাও। একদল লোক একটু আগেই ঘরে ফেরার ছুটি চেয়েছিল। আয়াত বলছে, তারা চাওয়ামাত্র ঈমান দিয়ে দিত, থামতও না বললেই চলে। ঘটনাটা কিন্তু ঘটেনি। ঘটলে তারা কী করত, সে কথা বলতে পারেন কেবল আল্লাহ। তাই এ আয়াত আমি অন্যের দিকে তাক করতে পারি না। কার অন্তর কী ছেড়ে দেবে আমি জানি না, নিজেরটাই তো ভালো করে জানি না। আমার চোখে পড়ে ছোট ছোট মুহূর্ত: যে ঘরে নামাজ পড়তে সংকোচ লাগে, যে ঠাট্টায় আমিও হেসে ফেলি, যে অন্যায়ে সবাই মাথা নেড়েছে বলে আমিও নাড়ি। রাজি হতে আমার কতক্ষণ লাগে? যে ঈমান কখনো পরীক্ষায় পড়েনি, তাকে খুব মজবুত মনে হতেই পারে। দরজায় যখন কেউ নেই, অবিচলতা চেয়ে নেওয়ার সময় তো এখনই।",
+    "pointsEn": [
+      "Where do I give way fastest, and what am I afraid of losing there?",
+      "When did I last agree with something I knew was wrong only because the whole room had agreed?",
+      "Which act of worship have I kept up even when it was awkward, and how can I protect it?",
+      "Do I ever decide in my mind what someone else would have done under pressure, when only Allah knows that?",
+      "What do I ask Allah for while life is calm, so that fear does not find me unprepared?"
+    ],
+    "pointsBn": [
+      "কোন জায়গায় আমি সবচেয়ে তাড়াতাড়ি হার মানি? সেখানে কী হারানোর ভয় আমাকে পেয়ে বসে?",
+      "শেষ কবে এমন কিছুতে সায় দিয়েছি, যা ভুল বলে জানতাম, শুধু ঘরের সবাই সায় দিয়েছিল বলে?",
+      "সংকোচ লাগলেও কোন ইবাদতটা আমি ছাড়িনি? সেটাকে আগলে রাখব কীভাবে?",
+      "চাপে পড়লে অমুক কী করত, সে রায় কি আমি মনে মনে দিয়ে ফেলি, অথচ তা জানেন কেবল আল্লাহ?",
+      "জীবন যখন শান্ত, তখন আল্লাহর কাছে আমি কী চাই, যাতে ভয় এসে আমাকে অপ্রস্তুত না পায়?"
+    ],
+    "lessonEn": "Make your faith firm while life is calm, and ask Allah to keep it firm; what other hearts would do under fear is for Him alone to know.",
+    "lessonBn": "জীবন শান্ত থাকতেই ঈমান মজবুত করুন, আর তা মজবুত রাখার জন্য আল্লাহর কাছে চান। ভয়ের মুখে অন্যের অন্তর কী করত, তা জানেন শুধু তিনি।"
   }
 };
 
