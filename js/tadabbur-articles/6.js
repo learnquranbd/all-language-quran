@@ -11467,6 +11467,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:125": {
+    "sections": [
+      {
+        "h": {
+          "en": "After What the Chiefs Demanded",
+          "bn": "নেতাদের দাবির ঠিক পরে"
+        },
+        "p": [
+          {
+            "en": "Just before this, the leading men of a town meet a sign with a condition: they will not believe until they are given what Allah's messengers were given. The answer is that Allah knows best where He places His message (6:124). This verse opens with so, and it moves from what those men said to the place where a message is taken in or kept out, the human breast. Then 6:126 names the straight path of your Lord, and 6:127 the home at its end.",
+            "bn": "ঠিক আগের আয়াতে এক জনপদের নেতারা নিদর্শন দেখে শর্ত জুড়ে দেয়: আল্লাহর রাসূলদের যা দেওয়া হয়েছে, তাদেরও তা না দিলে তারা ঈমান আনবে না। জবাব আসে, আল্লাহ ভালো জানেন তাঁর বার্তা কোথায় রাখবেন (৬:১২৪)। এ আয়াত শুরু হচ্ছে 'অতএব' দিয়ে। নেতারা মুখে কী বলল, কথা সেখান থেকে সরে আসে মানুষের বুকের দিকে, যেখানে বার্তা হয় জায়গা পায়, নয় বাইরে থেকে যায়। এরপর ৬:১২৬ আয়াতে আসে তোমার রবের সোজা পথের কথা, আর ৬:১২৭ আয়াতে সে পথের শেষের ঘরের কথা।"
+          },
+          {
+            "en": "Its 28 Arabic words set two people side by side. Whoever Allah wants to guide, He opens his breast to Islam. Whoever He wants to send astray, He makes his breast tight and constricted, as though he were climbing into the sky. As-Sa'di reads the pair as two signs that Allah makes clear to His servants: the sign of a servant's happiness and guidance, and the sign of his misery and straying. None of the commentaries read here names an event behind the verse, so its place in the surah is its setting.",
+            "bn": "২৮টি আরবি শব্দে আয়াতটি দুজন মানুষকে পাশাপাশি দাঁড় করায়। আল্লাহ যাকে হেদায়েত দিতে চান, ইসলামের জন্য তার বুক খুলে দেন। যাকে পথহারা করতে চান, তার বুক করে দেন সংকীর্ণ, রুদ্ধ, যেন সে আকাশে উঠছে। সা'দী এখানে দুটি আলামত দেখেন, যা আল্লাহ বান্দাদের জানিয়ে দিচ্ছেন: একটি বান্দার সৌভাগ্য ও হেদায়েতের, অন্যটি তার দুর্ভাগ্য ও গোমরাহির। এখানে যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই আয়াতটির পেছনে নির্দিষ্ট কোনো ঘটনার নাম নেয় না। তাই সূরার ভেতরে এর জায়গাটাই এর প্রেক্ষাপট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sharh: Widened and Made Clear",
+          "bn": "শারহ: প্রশস্ত আর পরিষ্কার করা"
+        },
+        "p": [
+          {
+            "en": "Yashrah sadrahu lil-islam: He opens his breast to Islam. At-Tabari explains that Allah makes room in his chest for it and makes it light and easy for him, by His kindness and help, until Islam gives light in his heart and shines for him, and his chest widens to accept it. Ibn Kathir's gloss is close: He makes it easy for him and gives him energy for it, and this is a sign of good. He quotes Ibn 'Abbas (RA): He widens his heart for tawhid and for faith in Him.",
+            "bn": "ইয়াশরাহ সাদরাহু লিল-ইসলাম: তিনি ইসলামের জন্য তার বুক খুলে দেন। তাবারী বুঝিয়ে বলেন, আল্লাহ নিজের দয়া ও সাহায্যে তার বুকে এর জন্য জায়গা করে দেন, একে তার জন্য হালকা ও সহজ করেন। শেষে ইসলাম তার অন্তরে আলো ছড়ায়, আর বুক প্রশস্ত হয়ে তা কবুল করে নেয়। ইবন কাসীরের কথাও কাছাকাছি: আল্লাহ তার জন্য এটা সহজ করেন, এতে তাকে উদ্যম দেন, আর এটা কল্যাণের আলামত। তিনি ইবন আব্বাস (রাঃ)-এর কথা আনেন: আল্লাহ তার অন্তরকে তাওহীদ ও তাঁর প্রতি ঈমানের জন্য প্রশস্ত করেন।"
+          },
+          {
+            "en": "Al-Qurtubi starts from the verb. Sharaha is used for cutting a thing open, he notes, and its root sense is to make wide; a person who explains something hard to grasp is also said to sharh it, to lay it bare. So he reads the clause as Allah widening the chest by making things clear to it, granting success, and making the reward of Islam look beautiful. Ibn Jurayj, in at-Tabari, names what is let in: la ilaha illa Allah, for which Allah makes a wide place. The opened breast of the Prophet ﷺ himself is the subject of the reflection on 94:1.",
+            "bn": "কুরতুবী শুরু করেন ক্রিয়াটি থেকে। তিনি জানান, শারাহা বলা হয় কোনো কিছু চিরে খোলার বেলায়, আর এর মূল অর্থ প্রশস্ত করা। কঠিন কথা যে খুলে বুঝিয়ে দেয়, তার কাজকেও শারহ বলে। তাই তাঁর পাঠে আল্লাহ বুক প্রশস্ত করেন বিষয়টা পরিষ্কার করে দিয়ে, তাওফীক দিয়ে, আর ইসলামের সওয়াব তার চোখে সুন্দর করে তুলে। বুকে কী ঢুকতে দেওয়া হয়, তাবারীর বর্ণনায় ইবন জুরাইজ তার নাম বলেন: লা ইলাহা ইল্লাল্লাহ। এর জন্যই আল্লাহ সেখানে প্রশস্ত জায়গা রাখেন। নবী ﷺ-এর নিজের বক্ষ প্রশস্ত হওয়ার কথা আছে ৯৪:১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Good Becomes a Pleasure",
+          "bn": "ভালো কাজ যখন ভালো লাগে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di describes the open chest from the inside. It has grown wide and roomy, lit by the light of faith and alive with the brightness of certainty. The soul comes to rest in that. It loves what is good and is willing to do it, taking pleasure in it and not finding it a burden. This, he says, is a sign that Allah has guided the person and favoured him with success.",
+            "bn": "খোলা বুকের ভেতরটা কেমন, সা'দী তার ছবি আঁকেন। সে বুক প্রশস্ত, ঈমানের নূরে আলোকিত, ইয়াকীনের আলোয় জীবন্ত। মন তাতে শান্তি পায়, ভালোকে ভালোবাসে। ভালো কাজে সে নিজে থেকেই রাজি হয়, তাতে স্বাদ পায়, ভার মনে করে না। তিনি বলেন, এটাই আলামত যে আল্লাহ তাকে হেদায়েত দিয়েছেন, তাওফীক দিয়ে তার উপর অনুগ্রহ করেছেন।"
+          },
+          {
+            "en": "Ibn Kathir sets two verses beside this one. In 39:22 a person whose breast Allah has opened to Islam stands on a light from his Lord. In 49:7 Allah has made faith dear to the believers and made it beautiful in their hearts. Al-Qurtubi adds a parallel from the Sunnah, the hadith that when Allah wants good for someone He gives him understanding of the religion (al-Bukhari 71; its wording is in the reflection on 9:122). That understanding, he says, comes only when the chest is opened and given light. It is a general hadith, not a comment on this verse.",
+            "bn": "ইবন কাসীর এ আয়াতের পাশে দুটি আয়াত রাখেন। ৩৯:২২ আয়াতে আল্লাহ যার বুক ইসলামের জন্য খুলে দিয়েছেন, সে আছে তার রবের দেওয়া আলোর উপর। ৪৯:৭ আয়াতে আল্লাহ মুমিনদের কাছে ঈমানকে প্রিয় করেছেন, তাদের অন্তরে তা সুন্দর করে তুলেছেন। কুরতুবী সুন্নাহ থেকে এর একটি নজির আনেন: আল্লাহ যার কল্যাণ চান তাকে দ্বীনের বুঝ দেন, এই হাদীস (বুখারী ৭১; পুরো কথাটি আছে ৯:১২২ আয়াতের আলোচনায়)। তিনি বলেন, সেই বুঝ আসে কেবল বুক খুলে গেলে আর তাতে আলো পড়লে। হাদীসটি সাধারণ, এ আয়াতের ব্যাখ্যা হিসেবে বলা নয়।"
+          },
+          {
+            "en": "There is also a report, raised to the Prophet ﷺ, in which he is asked how a breast is opened and by what sign it can be known. At-Tabari gives it through several chains, Ibn Kathir gathers them and discusses their routes, al-Baghawi and al-Qurtubi relay it without a chain, and Ma'arif al-Qur'an names al-Hakim and al-Bayhaqi for it. None of them traces it to one of the six well-known collections, and no collector's grading of it is given in these books. So it is mentioned here and not quoted, and nothing in this article rests on it.",
+            "bn": "নবী ﷺ-এর নামে একটি বর্ণনাও আছে। সেখানে তাঁকে জিজ্ঞেস করা হয়, বুক কীভাবে খোলে আর কোন আলামতে তা চেনা যায়। তাবারী তা আনেন কয়েকটি সনদে। ইবন কাসীর সেগুলো একত্র করে সূত্রগুলো নিয়ে আলোচনা করেন। বাগাভী ও কুরতুবী আনেন সনদ ছাড়া, আর মাআরিফুল কুরআন এর জন্য হাকিম ও বায়হাকীর নাম নেয়। হাদীসের পরিচিত ছয়টি কিতাবের কোনোটির বরাত তাঁরা কেউ দেননি, কোনো সংকলকের দেওয়া মানও এসব কিতাবে নেই। তাই বর্ণনাটির কথা শুধু জানানো হলো, উদ্ধৃত করা হলো না। এ লেখার কোনো কথাও এর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Thicket No Flock Enters",
+          "bn": "যে ঝোপে পশুও ঢোকে না"
+        },
+        "p": [
+          {
+            "en": "Then the other chest: dayyiqan harajan, tight and haraj. At-Tabari reports, with a chain, that 'Umar ibn al-Khattab (RA) recited this verse and then said: find me a man of Kinana, a herdsman, and let him be of Mudlij. They brought a young man, and 'Umar asked him what a haraja is. Among us, he said, it is a tree that stands among other trees, which no grazing flock, no wild animal, nothing at all can reach. 'Umar said: such is the heart of the hypocrite; nothing of good reaches it. (our translation)",
+            "bn": "এরপর অন্য বুকটির কথা: দাইয়িকান হারাজান, সংকীর্ণ ও হারাজ। তাবারী সনদসহ বর্ণনা করেন, উমর ইবনুল খাত্তাব (রাঃ) এ আয়াত পড়ে বললেন, আমার জন্য কিনানার একজন লোক খুঁজে আনো, সে যেন রাখাল হয়, আর মুদলিজের লোক হয়। তারা এক যুবককে নিয়ে এল। উমর জানতে চাইলেন, হারাজা কী? সে বলল, আমাদের কাছে হারাজা হলো অন্য গাছের ভিড়ে দাঁড়ানো এমন গাছ, যার কাছে চরে বেড়ানো পশু, বুনো জন্তু, কিছুই পৌঁছাতে পারে না। উমর বললেন, মুনাফিকের অন্তরও এমন, কোনো কল্যাণ সেখানে পৌঁছায় না। (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Al-Baghawi and Ibn Kathir retell the exchange, and al-Qurtubi gives the same picture from Ibn 'Abbas (RA): wisdom does not reach such a heart, just as a flock does not reach the place where the trees have closed in. At-Tabari brings the report in support of his own definition. Haraj is the severest tightness, which nothing passes through, and here it is a chest that no admonition reaches and no light of faith enters.",
+            "bn": "বাগাভী ও ইবন কাসীরও এ কথোপকথন আনেন। কুরতুবী একই ছবি দেন ইবন আব্বাস (রাঃ) থেকে: গাছ যেখানে জড়িয়ে গিয়ে পথ বন্ধ করে দিয়েছে, পশুর পাল সেখানে যেতে পারে না, হিকমতও তেমনি এ অন্তরে পৌঁছায় না। তাবারী বর্ণনাটি আনেন তাঁর নিজের সংজ্ঞার সমর্থনে। হারাজ হলো সবচেয়ে কঠিন সংকীর্ণতা, যা ভেদ করে কিছুই যায় না। এখানে তা এমন বুক, যেখানে কোনো নসিহত পৌঁছায় না, ঈমানের আলোও ঢোকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Doubting, Confused, or Closed Off",
+          "bn": "সন্দেহ, বিভ্রান্তি, নাকি বন্ধ পথ"
+        },
+        "p": [
+          {
+            "en": "What does the tightness consist of? At-Tabari records a difference. Mujahid and as-Suddi say doubting. Qatada says confused, a chest where things are tangled together. Others say it is so tight that faith does not reach it: Sa'id ibn Jubayr says it finds no way through except upward, 'Ata' al-Khurasani that good has no opening into it, Ibn Jurayj that la ilaha illa Allah finds no passage there. At-Tabari's own explanation, given before the list, is of this last kind. Ibn 'Abbas says Allah makes Islam tight for such a person, though Islam is wide, and cites 22:78.",
+            "bn": "এই সংকীর্ণতা আসলে কী? তাবারী এখানে মতভেদ তুলে ধরেন। মুজাহিদ ও সুদ্দী বলেন, সন্দেহে ভরা। কাতাদা বলেন বিভ্রান্ত, যে বুকে সব তালগোল পাকিয়ে আছে। অন্যরা বলেন, এতই সংকীর্ণ যে ঈমান সেখানে পৌঁছায় না। সাঈদ ইবন জুবাইরের কথায়, উপরের দিক ছাড়া সে কোনো পথ পায় না। আতা খুরাসানী বলেন, কল্যাণের জন্য তাতে কোনো ফাঁক নেই। ইবন জুরাইজ বলেন, লা ইলাহা ইল্লাল্লাহ সেখানে ঢোকার জায়গা পায় না। তালিকার আগেই তাবারী নিজে যে ব্যাখ্যা দেন, তা এই শেষ ধরনের। ইবন আব্বাস বলেন, ইসলাম প্রশস্ত, অথচ আল্লাহ এমন মানুষের জন্য তা সংকীর্ণ করে দেন। তিনি ২২:৭৮ আয়াতটি সামনে আনেন।"
+          },
+          {
+            "en": "The word is also recited in two ways. Abu Bakr from 'Asim and the reciters of Madinah read harijan, and the others harajan. Al-Qurtubi says the first also means tight, so the meaning is repeated, and beautifully, because the word has changed. Some who read harijan took it as sinful. At-Tabari's judgement is that both are well-known readings with one meaning, and whoever recites either is right. The same root stands in 4:65, about accepting a verdict, and in 7:2, about carrying the Book; each has its own reflection.",
+            "bn": "শব্দটি দুভাবে পড়া হয়। আসিম থেকে আবু বকর আর মদীনার কারীরা পড়েন হারিজান, অন্যরা হারাজান। কুরতুবী বলেন, প্রথমটির অর্থও সংকীর্ণ। অর্থ দুবার এসেছে, তবু সুন্দর লাগে, কারণ শব্দ বদলে গেছে। হারিজান যাঁরা পড়েন, তাঁদের কেউ কেউ একে গুনাহগার অর্থে নিয়েছেন। তাবারীর সিদ্ধান্ত, দুটিই সুপরিচিত কিরাআত, অর্থ একটাই, যে যেটাই পড়ুক সে ঠিক পড়ছে। একই ধাতু আছে ৪:৬৫ আয়াতে, ফয়সালা মেনে নেওয়ার প্রসঙ্গে, আর ৭:২ আয়াতে, কিতাবের দায়িত্ব বহনের প্রসঙ্গে। দুটিরই আলাদা আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As Though Climbing the Sky",
+          "bn": "যেন আকাশ বেয়ে ওঠা"
+        },
+        "p": [
+          {
+            "en": "Ka-annama yassa''adu fi as-sama': as though he were climbing into the sky. At-Tabari calls this an example Allah has struck for that heart. Faith is as far from reaching it as the man is from going up into the sky, because that is not in his power. 'Ikrima passes on the words of Ibn 'Abbas (RA), quoted by Ibn Kathir: just as a son of Adam cannot reach the sky, so tawhid and faith cannot enter his heart until Allah brings them into it. The sentence ends on until, not on cannot.",
+            "bn": "কাআন্নামা ইয়াসসা'আদু ফিস-সামা: যেন সে আকাশে উঠছে। তাবারী বলেন, এটি সেই অন্তরের জন্য আল্লাহর দেওয়া উপমা। আকাশে ওঠা যেমন মানুষটির সাধ্যে নেই, ঈমানও তেমনি তার অন্তর পর্যন্ত পৌঁছায় না। ইবন আব্বাস (রাঃ)-এর কথা ইকরিমা পৌঁছে দেন, ইবন কাসীর তা উদ্ধৃত করেন: আদম সন্তান যেমন আকাশে পৌঁছাতে পারে না, তাওহীদ ও ঈমানও তেমনি তার অন্তরে ঢুকতে পারে না, যতক্ষণ না আল্লাহ তা ঢুকিয়ে দেন। কথাটা 'পারে না' বলে থেমে যায়নি, শেষ হয়েছে 'যতক্ষণ না' দিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi hears effort in the verb. The person who recoils from faith and finds it heavy is like someone who has taken on what he cannot bear, and the doubled form adds that he does so bit by bit. He also relays, under the words it is said, that such a heart all but climbs to the sky to get away from Islam. The reciter Ibn Kathir read a lighter form, yas'adu, and Abu Bakr from 'Asim yassa'adu with a long a; at-Tabari finds the readings close in meaning and prefers what most reciters use. Al-Baghawi traces climbing to hardship and cites 74:17.",
+            "bn": "কুরতুবী ক্রিয়াটির ভেতরে কষ্টের চেষ্টা শোনেন। ঈমান থেকে যে সরে যায় আর একে ভারী মনে করে, সে যেন এমন কাজ কাঁধে নিয়েছে যা তার সাধ্যের বাইরে। দ্বিত্ব রূপটি জানায়, সে তা করছে একটু একটু করে। 'বলা হয়' কথাটি জুড়ে তিনি আরেকটি অর্থও আনেন: ইসলাম থেকে দূরে সরতে গিয়ে সেই অন্তর প্রায় আকাশেই উঠে যায়। কারী ইবন কাসীর পড়েছেন হালকা রূপে, ইয়াসআদু; আসিম থেকে আবু বকর লম্বা আ দিয়ে, ইয়াসসাআদু। তাবারীর কাছে কিরাআতগুলোর অর্থ কাছাকাছি, তবে বেশির ভাগ কারী যেটি পড়েন তিনি সেটিই বেছে নেন। বাগাভীর মতে ওপরে ওঠার মূলে আছে কষ্ট, আর তিনি ৭৪:১৭ আয়াতের কথা বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Answers About Rijs",
+          "bn": "রিজস নিয়ে পাঁচ উত্তর"
+        },
+        "p": [
+          {
+            "en": "The verse closes: thus Allah places the rijs on those who do not believe. Ibn 'Abbas (RA) says rijs is Satan, and at-Tabari agrees: as Allah tightens such a chest, so He lets Satan loose on the one who refused faith, to bar him from the truth. He also takes rijs and najis, filth, as one word. Mujahid says it is whatever has no good in it. Ibn Zayd and 'Ata' say punishment, as the Muyassar does. Az-Zajjaj says curse in this world and punishment in the next, and al-Kalbi says sin. The phrase returns in 10:100, with its own reflection.",
+            "bn": "আয়াতটি শেষ হয় এভাবে: যারা ঈমান আনে না, আল্লাহ তাদের উপর এভাবেই রিজস চাপিয়ে দেন। ইবন আব্বাস (রাঃ) বলেন, রিজস হলো শয়তান। তাবারীও তাঁর সঙ্গে একমত: আল্লাহ যেমন এমন বুক সংকীর্ণ করেন, তেমনি ঈমান প্রত্যাখ্যানকারীর উপর শয়তানকে ছেড়ে দেন, যে তাকে সত্য থেকে আটকে রাখে। রিজস ও নাজিসকে (অপবিত্র) তিনি একই শব্দ বলেও মানেন। মুজাহিদ বলেন, যাতে কোনো কল্যাণ নেই তা-ই রিজস। ইবন যায়দ ও আতা বলেন আযাব, মুয়াসসারও তা-ই বলে। যাজ্জাজ বলেন, দুনিয়ায় লানত আর আখিরাতে আযাব। কালবী বলেন গুনাহ। বাক্যাংশটি আবার এসেছে ১০:১০০ আয়াতে, তার আলাদা আলোচনা আছে।"
+          },
+          {
+            "en": "Two commentators speak of where all this comes from, and each is given here as he stands. At-Tabari says that the opening and the tightening are both from Allah and in His hand, and that what brings a person to faith is not what brings another to disbelief. As-Sa'di says the cause is their own lack of faith: they shut the door of mercy and kindness on themselves, and that is why the rijs was placed on them. He sets 92:5 to 92:10 beside it, ease for the giver who believes, hardship for the miser who denies. Both are reported here, and neither is argued for.",
+            "bn": "এসব কোথা থেকে আসে, তা নিয়ে দুজন মুফাসসির কথা বলেন। দুজনের কথাই এখানে যেমন আছে তেমন রাখা হলো। তাবারী বলেন, বুক খোলা আর সংকীর্ণ করা দুটিই আল্লাহর পক্ষ থেকে, তাঁরই হাতে। যা একজনকে ঈমানে পৌঁছায়, অন্যজনকে তা কুফরে পৌঁছায় না। সা'দী বলেন, কারণ তাদের নিজেদের ঈমান না আনা। রহমত ও অনুগ্রহের দরজা তারা নিজেরাই নিজেদের উপর বন্ধ করেছে, তাই তাদের উপর রিজস এসেছে। পাশে তিনি রাখেন ৯২:৫ থেকে ৯২:১০: যে দেয় ও বিশ্বাস করে তার জন্য সহজ পথ, যে কৃপণতা করে ও অস্বীকার করে তার জন্য কঠিন পথ। এ লেখা দুটি কথাই জানায়, কোনোটির পক্ষে তর্ক করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Grief Is Not This Tightness",
+          "bn": "দুঃখে ভারী বুক এটা নয়"
+        },
+        "p": [
+          {
+            "en": "This section speaks in the article's own words, not a commentator's. The tightness in this verse is tightness towards Islam, a chest that admonition does not reach. A chest that is tight from grief, illness, fear or worry is something else. In 15:97 Allah Himself tells the Prophet ﷺ that He knows his breast is constrained by what people say, and the next verse turns him to praise and prostration. A believer who prays through a dark season should not go looking for himself in the second half of 6:125. If the weight stays, asking for help from those able to give it is no failure of faith.",
+            "bn": "এ অংশের কথাগুলো এ লেখার নিজের, কোনো তাফসীরকারের নয়। এ আয়াতের সংকীর্ণতা ইসলামের প্রতি সংকীর্ণতা, এমন বুক যেখানে নসিহত পৌঁছায় না। শোক, অসুখ, ভয় বা দুশ্চিন্তায় যে বুক চেপে আসে, তা আলাদা জিনিস। ১৫:৯৭ আয়াতে আল্লাহ নিজেই নবী ﷺ-কে বলেন, মানুষের কথায় তাঁর বুক সংকুচিত হয়ে আসে তা তিনি জানেন। পরের আয়াত তাঁকে নিয়ে যায় তাসবীহ আর সিজদার দিকে। কাজেই যে মুমিন অন্ধকার সময়ের ভেতরেও নামাজ পড়ে যাচ্ছেন, ৬:১২৫ আয়াতের দ্বিতীয় অংশে তিনি যেন নিজেকে খুঁজতে না যান। ভার যদি না নামে, যাঁরা সাহায্য করতে পারেন তাঁদের কাছে যাওয়া ঈমানের কোনো ব্যর্থতা নয়।"
+          },
+          {
+            "en": "Nor may anyone read another person's heart by this verse. It describes what Allah does with breasts that He alone sees into, and it licenses nothing against any living person or community. 'Umar's remark about the hypocrite's heart named nobody. Someone who finds Islam hard today may have his chest opened to it tomorrow, since in the words of Ibn 'Abbas faith is shut out until Allah brings it in. Only a few verses earlier, 6:122 spoke of a person who was dead, whom Allah brought to life and gave a light.",
+            "bn": "এ আয়াত দিয়ে অন্যের অন্তর মাপার অধিকারও কারও নেই। আয়াতটি বলছে আল্লাহ মানুষের বুকের সঙ্গে কী করেন, আর সে বুকের ভেতরটা দেখেন কেবল তিনিই। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। মুনাফিকের অন্তর নিয়ে উমর (রাঃ) যা বলেছিলেন, তাতে তিনি কারও নাম নেননি। আজ যার কাছে ইসলাম কঠিন লাগছে, কাল তার বুক খুলে যেতে পারে। ইবন আব্বাসের কথায় তো ঈমান বাইরে থাকে আল্লাহ তা ঢুকিয়ে দেওয়া পর্যন্তই। মাত্র কয়েক আয়াত আগে ৬:১২২ এমন একজনের কথা বলেছে, যে মৃত ছিল, আল্লাহ তাকে জীবন দিলেন, আলো দিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking for Room Within",
+          "bn": "ভেতরে জায়গা চেয়ে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "What is left for the reader is his own chest. As-Sa'di's sign can be used as a mirror: which good deeds do I do with some pleasure, and which only as a load? Al-Qurtubi's remark that a chest is widened by making things clear suggests a next step. What I find hard in the religion may be something I have never sat down to learn. And if good words have circled me for years like a flock around that thicket, I can ask what has grown up around my heart, and start clearing it with repentance.",
+            "bn": "পাঠকের সামনে থেকে যায় তাঁর নিজের বুক। সা'দীর বলা আলামতটা আয়নার মতো ধরা যায়: কোন ভালো কাজ আমি আনন্দ নিয়ে করি, আর কোনটা শুধু বোঝা ভেবে? কুরতুবী বলেছেন, বিষয় পরিষ্কার হলে বুক প্রশস্ত হয়। সেখান থেকে পরের কাজটা পাওয়া যায়। দ্বীনের যে জিনিস আমার কঠিন লাগে, হয়তো তা কখনো বসে শেখাই হয়নি। আর ভালো কথা যদি বছরের পর বছর আমার চারপাশে ঘুরে ফিরে যায়, যেমন সেই ঝোপের পাশে পশুর পাল, তাহলে নিজেকে জিজ্ঞেস করতে পারি, আমার অন্তর ঘিরে কী গজিয়ে উঠেছে। তারপর তওবা দিয়ে তা সাফ করা শুরু করতে পারি।"
+          },
+          {
+            "en": "The opening is Allah's act in this verse, so it is something to ask Him for. Musa (AS) asked for it in 20:25: my Lord, open my breast for me. A supplication can be made from the words of 6:125, offered as that and not as a transmitted du'a. O Allah, open my breast to Islam and let its light settle there. Make what You love easy for me and dear to me. Do not leave my heart a place that no good can reach. And open the breasts of those I love who still find the way steep.",
+            "bn": "এ আয়াতে বুক খুলে দেওয়া আল্লাহর কাজ, তাই তা তাঁর কাছেই চাইতে হয়। মূসা (আঃ) ২০:২৫ আয়াতে তা-ই চেয়েছিলেন: হে আমার রব, আমার বুক খুলে দাও। ৬:১২৫ আয়াতের শব্দ থেকেও একটি দোয়া গড়ে নেওয়া যায়। এটা সেভাবেই দেওয়া হলো, বর্ণিত কোনো দোয়া হিসেবে নয়। হে আল্লাহ, ইসলামের জন্য আমার বুক খুলে দাও, এর আলো সেখানে স্থির করে দাও। তুমি যা ভালোবাসো, তা আমার জন্য সহজ করো, প্রিয় করো। আমার অন্তরকে এমন জায়গা বানিয়ে রেখো না, যেখানে কোনো কল্যাণ পৌঁছায় না। আর আমার প্রিয় যেসব মানুষের কাছে পথটা এখনো খাড়া মনে হয়, তাদের বুকও খুলে দাও।"
+          }
+        ]
+      }
+    ]
+  },
   "6:127": {
     "sections": [
       {

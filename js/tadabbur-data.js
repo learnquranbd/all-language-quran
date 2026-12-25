@@ -61053,6 +61053,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give the last word to the One who created you and everything you fear, and say about Allah only what He has taught, never what you have guessed.",
     "lessonBn": "শেষ কথাটা রাখুন তাঁর জন্য, যিনি আপনাকে আর আপনার ভয়ের সবকিছুকে সৃষ্টি করেছেন। আর আল্লাহ সম্পর্কে শুধু তা-ই বলুন যা তিনি শিখিয়েছেন, নিজের অনুমান নয়।"
+  },
+  "6:125": {
+    "reflectionEn": "Two people hear the same call. In one of them something opens: the chest grows wide, and doing good begins to feel like something wanted. In the other the call finds no way in, and faith looks as far off as the sky does to someone with nothing to climb. The verse says the opening is Allah's doing, so it is a thing to ask for, not a thing to boast of. It is not speaking of a chest made heavy by grief, illness or worry, and it gives me no way of reading anyone else's heart. It leaves me with my own. Where does obedience still feel like a load? What have I kept shut, and have I asked the One who opens chests to open mine?",
+    "reflectionBn": "দুজন মানুষ একই ডাক শোনে। একজনের ভেতরে কিছু একটা খুলে যায়। বুকটা বড় হয়ে ওঠে, ভালো কাজ তখন মন থেকেই করতে ইচ্ছে করে। অন্যজনের ভেতরে সেই ডাক ঢোকার পথ পায় না। যার হাতে বেয়ে ওঠার কিছু নেই তার কাছে আকাশ যত দূরে, ঈমানও তার কাছে তত দূরের মনে হয়। আয়াতটি বলছে, বুক খুলে দেন আল্লাহ। তাই এটা চেয়ে নেওয়ার জিনিস, গর্ব করার জিনিস নয়। দুঃখ, অসুখ বা দুশ্চিন্তায় ভারী হয়ে থাকা বুকের কথা এখানে বলা হচ্ছে না। অন্যের অন্তর পড়ে ফেলার কোনো উপায়ও আয়াতটি আমার হাতে দেয় না। আমার সামনে রেখে যায় শুধু আমার নিজের অন্তর। কোন আনুগত্য এখনো আমার কাছে বোঝা মনে হয়? কোন দরজাটা আমি বন্ধ করে রেখেছি? যিনি বুক খুলে দেন, তাঁর কাছে কি নিজের বুকটা খুলে দেওয়ার কথা বলেছি?",
+    "pointsEn": [
+      "Which act of worship do I look forward to, and which one do I only get through?",
+      "What good advice have I heard many times that still finds no way into me, and what is standing in front of it?",
+      "When did I last ask Allah to open my chest, instead of only asking Him to change my circumstances?",
+      "Whom have I decided will never change, as though I could see what Allah sees in them?",
+      "When my chest is tight from sadness or worry, do I count myself as lost, or do I bring that weight to Allah and to people who can help?"
+    ],
+    "pointsBn": [
+      "কোন ইবাদতের জন্য আমি মনে মনে অপেক্ষা করি, আর কোনটা শুধু কোনোমতে শেষ করি?",
+      "কোন ভালো কথাটা বহুবার শুনেও আমার ভেতরে ঢোকেনি? তার সামনে কী দাঁড়িয়ে আছে?",
+      "শুধু অবস্থা বদলানোর দোয়া না করে, শেষ কবে আল্লাহর কাছে নিজের বুকটা খুলে দেওয়ার দোয়া করেছি?",
+      "কার ব্যাপারে ধরে নিয়েছি যে সে আর বদলাবে না, যেন আল্লাহ তার ভেতরে যা দেখেন আমিও তা দেখতে পাই?",
+      "দুঃখে বা দুশ্চিন্তায় বুক চেপে এলে আমি কি নিজেকে পথহারা ভেবে বসি, নাকি সেই ভার নিয়ে আল্লাহর কাছে যাই, আর যাঁরা সাহায্য করতে পারেন তাঁদের কাছেও যাই?"
+    ],
+    "lessonEn": "An open chest is Allah's gift, so ask Him for it, keep welcoming what is good until it grows dear to you, and never pass judgement on another person's heart.",
+    "lessonBn": "খোলা বুক আল্লাহর দান, তাই তাঁর কাছেই তা চান। ভালো কাজকে আপন করতে থাকুন যতক্ষণ না তা প্রিয় হয়ে ওঠে, আর অন্যের অন্তর নিয়ে কখনো রায় দেবেন না।"
   }
 };
 
