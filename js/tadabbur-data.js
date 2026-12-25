@@ -65787,6 +65787,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Call on the One who never dies, keep your asking and your worship for Him alone, and let praise follow at once, before you have seen the answer.",
     "lessonBn": "যাঁর মৃত্যু নেই তাঁকেই ডাকুন, চাওয়া আর ইবাদত শুধু তাঁর জন্যই রাখুন। আর জবাব চোখে দেখার আগেই তাঁর প্রশংসা করুন।"
+  },
+  "27:28": {
+    "reflectionEn": "The hoopoe has made a large claim, and the answer it gets is a task. Take this letter, cast it to them, step aside, and see what they return. There is a good deal of respect in those few orders. The letter is for a whole people, not only the woman on the throne. The bird is not to hover over them while they read, and it is not to come back without an answer either. I think of the hard things I have had to say, and how often I stood over someone, waiting for the reply I wanted. Other times I said it and fled. Can I say what is true, step back, and stay near enough to listen?",
+    "reflectionBn": "হুদহুদ বড় এক দাবি করেছে, আর জবাবে পেয়েছে একটা কাজ। এই চিঠি নিয়ে যাও, তাদের কাছে ফেলে দাও, একপাশে সরে যাও, তারপর দেখো তারা কী ফেরায়। এই কয়েকটা হুকুমের ভেতরে অনেকখানি সম্মান আছে। চিঠিটা গোটা এক জাতির জন্য, শুধু সিংহাসনে বসা নারীর জন্য নয়। তারা যখন পড়বে, পাখি তাদের মাথার উপর ঝুলে থাকবে না। আবার জবাব না নিয়ে ফিরেও আসবে না। আমার মনে পড়ে সেই কঠিন কথাগুলো, যা আমাকে বলতে হয়েছে। কতবার কথাটা বলে সামনে দাঁড়িয়ে থেকেছি, যে জবাব চাই সেটা শোনার জন্য। আবার কখনো বলেই পালিয়েছি। আমি কি সত্য কথাটা বলে একটু সরে দাঁড়াতে পারি, আর শোনার মতো কাছে থাকতে পারি?",
+    "pointsEn": [
+      "What have I told someone lately, and then repeated before they had time to answer?",
+      "Is there a hard thing I said and then walked away from, without ever hearing the reply?",
+      "When someone's word is in doubt, do I look for a fair way to check it, or do I decide at once?",
+      "Do I keep my good manners with people whose beliefs or choices I think are wrong?",
+      "When a matter concerns a whole family or group, do I speak to all of them, or only to the most important person in the room?"
+    ],
+    "pointsBn": [
+      "সম্প্রতি কাকে এমন কিছু বলেছি, যা সে জবাব দেওয়ার সময় পাওয়ার আগেই আবার বলেছি?",
+      "এমন কোনো কঠিন কথা কি আছে, যা বলেই আমি চলে এসেছি, জবাবটা আর কখনো শুনিনি?",
+      "কারও কথায় সন্দেহ হলে আমি কি যাচাইয়ের ন্যায্য কোনো পথ খুঁজি, নাকি সঙ্গে সঙ্গে রায় দিয়ে ফেলি?",
+      "যাদের বিশ্বাস বা সিদ্ধান্ত আমার কাছে ভুল মনে হয়, তাদের সঙ্গেও কি আমার আদব ঠিক থাকে?",
+      "বিষয়টা যখন গোটা পরিবার বা দলের, আমি কি সবার সঙ্গে কথা বলি, নাকি শুধু ঘরের সবচেয়ে গুরুত্বপূর্ণ মানুষটির সঙ্গে?"
+    ],
+    "lessonEn": "Say what you have to say clearly and courteously, then step back: give people room to think and answer, and stay near enough to hear them.",
+    "lessonBn": "যা বলার, স্পষ্ট করে আর আদবের সঙ্গে বলুন, তারপর একটু সরে দাঁড়ান। মানুষকে ভাবার আর জবাব দেওয়ার সুযোগ দিন, আর তাদের কথা শোনার মতো কাছে থাকুন।"
   }
 };
 

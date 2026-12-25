@@ -2371,6 +2371,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Errand to Settle a Claim",
+          "bn": "দাবি যাচাইয়ের এক সফর"
+        },
+        "p": [
+          {
+            "en": "The hoopoe has reported a queen, her throne and a people bowing to the sun, and in 27:27 Sulayman (AS) answers that he will see whether it has told the truth or is lying. Our verse is how he means to see. In al-Muyassar the two run on as one speech: we will consider the news you have brought us, whether you were truthful in it or a liar; take this letter of mine to the people of Saba'. The claim is checked by an errand, and the errand is given to the one who made the claim.",
+            "bn": "হুদহুদ এক রানির খবর এনেছে, তাঁর সিংহাসনের খবর এনেছে, আর এনেছে এমন এক জাতির খবর যারা সূর্যকে সেজদা করে। ২৭:২৭ আয়াতে সুলাইমান (আঃ) বলেন, তিনি দেখবেন সে সত্য বলেছে না মিথ্যা। কীভাবে দেখবেন, সেটাই আমাদের আয়াত। মুয়াসসারে দুই আয়াত মিলে একটানা এক কথা: তুমি যে খবর এনেছ তা আমরা ভেবে দেখব, তাতে তুমি সত্যবাদী না মিথ্যাবাদী; আমার এই চিঠি সাবার লোকদের কাছে নিয়ে যাও। দাবির যাচাই হচ্ছে একটা কাজ দিয়ে, আর কাজটা পড়ল তারই কাঁধে, যে দাবিটা করেছে।"
+          },
+          {
+            "en": "Four orders follow in eleven Arabic words: go with this letter of mine, cast it to them, turn away from them, and see what they return. What the letter says is not told yet; as-Sa'di remarks that its text is still to come, and it is read out in 27:30 and 27:31. Here everything is about the delivery. Who is it for? How does it get there? What should the bird do once the letter is gone, and what is it to bring back? The commentators answer each of these, and over what the bird was to do they part ways.",
+            "bn": "আরবিতে ১১টি শব্দ, তার ভেতরে চারটি হুকুম: আমার এই চিঠি নিয়ে যাও, তাদের কাছে ফেলে দাও, তাদের কাছ থেকে সরে যাও, আর দেখো তারা কী ফেরায়। চিঠিতে কী আছে, তা এখনো বলা হয়নি। সা'দী জানান, সে লেখা সামনে আসছে, আর তা পড়া হয় ২৭:৩০ ও ২৭:৩১ আয়াতে। এখানে সব কথা পৌঁছানো নিয়ে। চিঠি কার জন্য? যাবে কীভাবে? চিঠি ছেড়ে দেওয়ার পর পাখি কী করবে, আর কী নিয়ে ফিরবে? তাফসীরকারেরা একে একে এসবের জবাব দেন, আর পাখি কী করবে, সে প্রশ্নে এসে তাঁদের মত ভাগ হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Them, Not Only Her",
+          "bn": "শুধু তাঁকে নয়, তাঁদের"
+        },
+        "p": [
+          {
+            "en": "The hoopoe had said, I found a woman ruling them. Yet the order is fa-alqih ilayhim, cast it to them, not to her. Al-Qurtubi stops at the plural and answers from the bird's own words in 27:24, I found her and her people prostrating to the sun. It is as though Sulayman (AS) said: cast it to those whose religion this is. The reason, al-Qurtubi says, was his concern for the matter of religion, which occupied him to the exclusion of anything else. The throne and the wealth, we may add, had been reported too (27:23), and the order makes no mention of them.",
+            "bn": "হুদহুদ বলেছিল, এক নারীকে দেখলাম তাদের উপর রাজত্ব করছে। অথচ হুকুম এল ফাআলকিহ ইলাইহিম, তাদের কাছে ফেলো; 'তার কাছে' বলা হলো না। কুরতুবী এই বহুবচনে থামেন, আর জবাব খুঁজে পান ২৭:২৪ আয়াতে পাখিরই কথায়: তাকে আর তার জাতিকে দেখলাম সূর্যকে সেজদা করছে। সুলাইমান (আঃ) যেন বললেন, এই ধর্ম যাদের, চিঠিটা তাদের কাছে ফেলো। কুরতুবীর মতে এর কারণ দ্বীনের ব্যাপারে তাঁর ভাবনা। দ্বীন নিয়েই তিনি ব্যস্ত ছিলেন, অন্য কিছু নিয়ে নয়। আমরা এর সঙ্গে যোগ করতে পারি, সিংহাসন আর ধনসম্পদের খবরও তো এসেছিল (২৭:২৩), কিন্তু হুকুমে সেসবের উল্লেখ নেই।"
+          },
+          {
+            "en": "The plural carries on into the letter. For the same reason, al-Qurtubi adds, its wording also speaks to a group; do not rise above me, in 27:31, is said to many. Ibn Kathir too says that Sulayman (AS) wrote to Bilqis and her people. The reciters differ only over the sound of fa-alqih: al-Baghawi lists Abu 'Amr, 'Asim and Hamza with a still ha at its end, Abu Ja'far, Ya'qub and Qalun with a light, shortened kasra, and the rest with a full one. No commentary read here draws a different meaning from this.",
+            "bn": "এই বহুবচন চিঠির ভেতরেও চলে গেছে। কুরতুবী যোগ করেন, একই কারণে চিঠির সম্বোধনও একদল মানুষের প্রতি; ২৭:৩১ আয়াতে 'আমার উপর বড় হতে চেয়ো না' কথাটি অনেকজনকে বলা। ইবন কাসীরও বলেন, সুলাইমান (আঃ) লিখেছিলেন বিলকিস ও তাঁর জাতির কাছে। কারীদের পার্থক্য কেবল ফাআলকিহ শব্দের উচ্চারণে। বাগাভীর তালিকায় আবু আমর, আসিম ও হামযা শেষের হা সাকিন পড়েন; আবু জাফর, ইয়াকুব ও কালূন পড়েন হালকা, সংক্ষিপ্ত যের দিয়ে; বাকিরা যেরটা পুরো টেনে। এখানে পড়া কোনো তাফসীর এই পার্থক্য থেকে আলাদা অর্থ বের করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Over Her Head, Into Her Lap",
+          "bn": "মাথার উপর থেকে কোলে"
+        },
+        "p": [
+          {
+            "en": "How did the letter travel? The verse does not say. Ibn Kathir passes on two answers, each introduced with it is said: on its wing, as is the custom of birds, or in its beak. Muqatil, in al-Baghawi and al-Qurtubi, has the beak, and a scene to go with it. The bird came to a stop over the queen's head, with her commanders and soldiers around her. It fluttered there for a while as the people looked at it, until she raised her head, and then it dropped the letter into her lap.",
+            "bn": "চিঠিটা গেল কীভাবে? আয়াত তা বলে না। ইবন কাসীর 'বলা হয়' বলে দুটি উত্তর জানান: ডানায়, পাখিদের যেমন অভ্যাস, অথবা ঠোঁটে। বাগাভী ও কুরতুবীতে মুকাতিল বলেন ঠোঁটে, আর সঙ্গে আঁকেন গোটা একটা দৃশ্য। পাখি এসে থামল রানির মাথার উপরে, চারপাশে তখন তাঁর সেনাপতি আর সৈন্যরা। কিছুক্ষণ সে ডানা ঝাপটাল, লোকেরা তাকিয়ে রইল তার দিকে। শেষে রানি মাথা তুললেন, আর চিঠিটা সে ফেলে দিল তাঁর কোলে।"
+          },
+          {
+            "en": "Other reports set it in private, behind locked doors or at the window where she watched for the sun; the reflection on 27:29 tells those. In Muqatil's telling a whole court watches the letter arrive; in these it reaches her in her own rooms. They cannot all be how it happened, and the commentaries read here trace none of them to the Prophet ﷺ. The verse has no wing, no beak, no lap and no window, only the four orders.",
+            "bn": "অন্য বর্ণনায় ঘটনাটা নিরিবিলিতে: বন্ধ দরজার ভেতরে, কিংবা যে জানালায় রানি সূর্যের অপেক্ষা করতেন সেখানে। সেগুলো আছে ২৭:২৯ আয়াতের আলোচনায়। মুকাতিলের দৃশ্যে পুরো দরবার চিঠি আসতে দেখে, আর ওই বর্ণনাগুলোতে চিঠি পৌঁছায় রানির নিজের ঘরে। সবগুলো একসঙ্গে সত্য হতে পারে না। এখানে পড়া তাফসীরগুলো এর কোনোটিকে নবী ﷺ পর্যন্ত পৌঁছায় না। আয়াতেও এসব নেই: ডানা নেই, ঠোঁট নেই, কোল নেই, জানালা নেই। আছে শুধু চারটি হুকুম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Is the Last Order First?",
+          "bn": "শেষ হুকুমটাই কি আগে?"
+        },
+        "p": [
+          {
+            "en": "The third and fourth orders make a puzzle. Turn away from them, then see what they return: how does one watch people after turning from them? At-Tabari opens by saying that the interpreters differed here. One side moves the words. In meaning, they say, the last phrase comes earlier: take this letter of mine, cast it to them, see what they return, and then turn away from them, coming back to me. It is a phrase placed late whose sense is early. At-Tabari reports this from Ibn Zayd, and al-Baghawi and al-Qurtubi give it in his name too.",
+            "bn": "তৃতীয় আর চতুর্থ হুকুম মিলে একটা ধাঁধা তৈরি করে। তাদের কাছ থেকে সরে যাও, তারপর দেখো তারা কী ফেরায়। সরে গেলে আবার দেখা যায় কীভাবে? তাবারী শুরুতেই জানান, ব্যাখ্যাকারীরা এখানে একমত নন। এক পক্ষ কথার ক্রম বদলে নেন। তাঁদের মতে শেষের কথাটা অর্থের দিক থেকে আগের: আমার এই চিঠি নিয়ে যাও, তাদের কাছে ফেলো, দেখো তারা কী ফেরায়, তারপর তাদের ছেড়ে আমার কাছে ফিরে এসো। বলা হয়েছে পরে, অর্থে আগে। তাবারী এ মত বর্ণনা করেন ইবন যায়দ থেকে। বাগাভী আর কুরতুবীও তাঁর নামেই এটি এনেছেন।"
+          },
+          {
+            "en": "On this reading turning away means going home. At-Tabari spells out what follows from Ibn Zayd's words: the hoopoe went back to Sulayman (AS) once it had cast the letter, and its looking at the woman, to see what she would return and do, came before the casting. The weighing that follows is our own. Nobody then has to explain how a bird that has turned away can still be looking. But the words must be understood in a different order from the order of their recitation.",
+            "bn": "এ মতে সরে যাওয়া মানে ফিরে আসা। ইবন যায়দের কথা থেকে কী দাঁড়ায়, তাবারী তা খুলে বলেন: চিঠি ফেলার পর হুদহুদ সুলাইমান (আঃ)-এর কাছে ফিরে গেছে, আর রানি কী জবাব দেন ও কী করেন, সেদিকে তার নজর ছিল চিঠি ফেলার আগে। এর পরের বিবেচনাটুকু আমাদের নিজেদের। সরে যাওয়া পাখি কীভাবে দেখে, সে প্রশ্ন তাহলে আর থাকে না। তবে তিলাওয়াতে কথাগুলো যে ক্রমে আসে, অর্থ নিতে হয় সেই ক্রমের বাইরে গিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Aside, but Within Earshot",
+          "bn": "সরে, তবু শোনার দূরত্বে"
+        },
+        "p": [
+          {
+            "en": "The other side leaves the words where they stand: turn away from them, but be near them, and see what they return. At-Tabari reports this from Wahb ibn Munabbih, whose gloss is two words, kun qariban, be near. Those who hold it say the hoopoe did just that, and heard the queen going over the matter with the people of her kingdom. At-Tabari calls this view closer to the meaning of the verse. Her talk with her people came after the letter was cast to her, he says, and the bird would not have left before doing what Sulayman (AS) had told it to do.",
+            "bn": "অন্য পক্ষ কথাগুলোকে যেখানে আছে সেখানেই রাখেন: তাদের কাছ থেকে সরে যাও, তবে কাছেই থাকো, আর দেখো তারা কী ফেরায়। তাবারী এটি বর্ণনা করেন ওয়াহব ইবন মুনাব্বিহ থেকে, যাঁর ব্যাখ্যা মাত্র দুই শব্দের: কুন কারীবান, কাছে থাকো। এ মতের লোকেরা বলেন, হুদহুদ ঠিক তা-ই করেছিল, আর রাজ্যের লোকদের সঙ্গে রানির কথাবার্তা শুনেছিল। তাবারীর কাছে আয়াতের অর্থের সঙ্গে এ মতটাই বেশি মেলে। তাঁর যুক্তি, রানির সেই আলাপ হয়েছে তাঁর কাছে চিঠি ফেলার পরে। আর সুলাইমান (আঃ) যা করতে বলেছেন, তা না করে পাখি চলে যেত না।"
+          },
+          {
+            "en": "Al-Qurtubi sets out both and finds the words clearer in the order in which they run: cast it, then turn away, and in the midst of that, look, which is to say, wait. Al-Baghawi first explains the phrase as draw aside from them and be near them, and then gives Ibn Zayd's view. As-Sa'di says: draw back, not far. Al-Muyassar gives the reason for the distance: near them, so that you hear what they say. So turning away is either a short distance or, for Ibn Zayd, the whole road home.",
+            "bn": "কুরতুবী দুই মতই তুলে ধরেন। কথাগুলো যে ক্রমে সাজানো, তাঁর কাছে সেটাই বেশি স্পষ্ট: ফেলো, তারপর সরে যাও, আর এর মধ্যেই দেখো, মানে অপেক্ষা করো। বাগাভী আগে ব্যাখ্যা দেন, তাদের কাছ থেকে একটু সরে কাছেই থাকো; তারপর আনেন ইবন যায়দের মত। সা'দী বলেন: পিছিয়ে যাও, তবে দূরে নয়। দূরত্বটা কেন এতটুকু, তা বলে মুয়াসসার: কাছেই থাকো, যেন তাদের কথা শুনতে পাও। সরে যাওয়া মানে তাহলে হয় অল্প একটু দূরত্ব, নয়তো ইবন যায়দের মতে বাড়ি ফেরার পুরো পথ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As One Does Before Kings",
+          "bn": "বাদশাহদের সামনে যেমন"
+        },
+        "p": [
+          {
+            "en": "Why turn away at all, if the bird is to stay near? Al-Qurtubi answers that it was ordered to do so as good manners, to step aside in the way people behave with kings. Ibn Kathir describes the moment itself: the letter is thrown down before her, and the bird draws aside out of courtesy. The queen did not share the faith of the prophet who was writing to her, and the bird had just reported what her people bowed to. None of that cancelled the courtesy.",
+            "bn": "কাছেই যদি থাকবে, তবে সরতে বলা কেন? কুরতুবী জবাব দেন: এ হুকুম সুন্দর আদবের, বাদশাহদের সঙ্গে মানুষ যেমন আদব রেখে চলে, তেমনি একপাশে সরে দাঁড়ানো। ইবন কাসীর মুহূর্তটার বর্ণনা দেন: চিঠি পড়ল রানির সামনে, আর পাখি আদব রক্ষা করে একদিকে সরে গেল। যে নবী চিঠি লিখছেন, রানি তখনো তাঁর দ্বীনে আসেননি। তাঁর জাতি কাকে সেজদা করে, সে খবর তো পাখি নিজেই এনেছে। তবু আদবে ছাড় দেওয়া হয়নি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws a lesson from this. When Sulayman (AS) used the hoopoe as a courier, it says, he also taught it the etiquette of the task: having delivered the letter, it should move out of the queen's court, as was the norm in royal courts. From this it takes a general rule, that good manners and decent conduct are to be observed in any gathering, whoever is in it. As we read it, the manners lie in the withdrawing. A messenger who stands over the reader presses for an answer by being there. One who steps back has handed over the words and left the reader alone with them.",
+            "bn": "মাআরিফুল কুরআন এখান থেকে একটা শিক্ষা নেয়। তার কথায়, হুদহুদকে দূত বানানোর সময় সুলাইমান (আঃ) তাকে এ কাজের আদবও শিখিয়ে দিয়েছেন: চিঠি দেওয়া হয়ে গেলে রানির দরবার থেকে সরে যাবে, রাজদরবারের নিয়ম এটাই। এ থেকে সে একটা সাধারণ নীতি পায়: মজলিসে যারাই থাকুক, আদব আর ভালো আচরণ মেনে চলতে হয়। আমাদের নিজেদের পাঠে, আদবটা ওই সরে যাওয়ার মধ্যেই। যে দূত পাঠকের মাথার উপর দাঁড়িয়ে থাকে, সে দাঁড়িয়ে থেকেই জবাবের জন্য চাপ দেয়। যে সরে যায়, সে কথাটা পৌঁছে দিয়ে পাঠককে তার সঙ্গে একা থাকতে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Senses of Return",
+          "bn": "ফেরানোর দুই অর্থ"
+        },
+        "p": [
+          {
+            "en": "The last order has two words to weigh. Fa-nzur is look, but the commentators hear more in it than eyes. Al-Qurtubi explains it as wait, and he records another view, know, as in 78:40, the day when a person looks at what his hands have sent ahead. Al-Muyassar has: consider the talk that passes between them. So the bird is asked for something more patient than a glance: to wait until there is something to learn.",
+            "bn": "শেষ হুকুমে ওজন করার মতো শব্দ দুটি। ফানযুর মানে দেখো, তবে তাফসীরকারেরা এতে চোখের দেখার চেয়ে বেশি কিছু শোনেন। কুরতুবী এর অর্থ করেন অপেক্ষা করো। আরেকটি মতও তিনি আনেন: জেনে নাও, যেমন ৭৮:৪০ আয়াতে আছে সেই দিনের কথা, যেদিন মানুষ দেখবে তার হাত আগে কী পাঠিয়েছে। মুয়াসসারে আছে: তাদের মধ্যে যে কথা চলে, তা ভেবে দেখো। তাই পাখির কাছে এক ঝলক তাকানোর চেয়ে বেশি ধৈর্য চাওয়া হয়েছে। জানার মতো কিছু না আসা পর্যন্ত সে অপেক্ষা করবে।"
+          },
+          {
+            "en": "Then madha yarji'un, what they return. It can be the answer they send back: al-Baghawi says the reply they give, and al-Qurtubi, what they answer and what words they return. Or it can be the talk they turn over among themselves, which al-Qurtubi gives as another view and al-Muyassar takes as the meaning. As-Sa'di holds the two together: what they return to you, and what they say back and forth about it. The surah, as we read it, goes on to show both, the talk in council from 27:29 to 27:33, and a reply, in the form of a gift, in 27:35.",
+            "bn": "এরপর মাযা ইয়ারজিঊন, তারা কী ফেরায়। এর অর্থ হতে পারে তাদের পাঠানো জবাব। বাগাভী বলেন, যে উত্তর তারা দেয়; কুরতুবী বলেন, তারা কী জবাব দেয় আর কী কথা ফেরত পাঠায়। আবার হতে পারে নিজেদের মধ্যে তাদের কথা চালাচালি। কুরতুবী এটি আনেন আরেক মত হিসেবে, আর মুয়াসসার এই অর্থই নেয়। সা'দী দুটিকেই একসঙ্গে ধরেন: তারা তোমাকে যা ফেরত দেয়, আর এ নিয়ে নিজেরা যা বলাবলি করে। আমাদের নিজেদের পাঠে, সূরায় পরে দুটিই দেখা যায়: ২৭:২৯ থেকে ২৭:৩৩ পর্যন্ত সভার আলাপ, আর ২৭:৩৫ আয়াতে উপহারের আকারে জবাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Ink Carries the Call",
+          "bn": "কাগজে লেখা দাওয়াত"
+        },
+        "p": [
+          {
+            "en": "Is a letter enough? Ma'arif al-Qur'an says that Sulayman (AS) counted it sufficient, for fulfilling his duty of inviting the queen to faith, to write to her, and that in normal circumstances a written message is therefore acceptable proof. It also takes from the verse that one may write to those who do not believe in order to invite them. Al-Qurtubi draws the same: here is evidence for sending letters to those who worship others beside Allah, conveying the call to them and inviting them to Islam.",
+            "bn": "একটা চিঠিই কি যথেষ্ট? মাআরিফুল কুরআন বলে, রানিকে ঈমানের দাওয়াত দেওয়ার দায়িত্ব পালনে সুলাইমান (আঃ) চিঠি লেখাকেই যথেষ্ট মনে করেছেন। তাই সাধারণ অবস্থায় লিখিত বার্তা গ্রহণযোগ্য দলিল। আয়াত থেকে সে আরও নেয় যে, যারা ঈমান আনেনি, দাওয়াত দিতে তাদের কাছে চিঠি লেখা জায়েজ। কুরতুবীও একই কথা বলেন: যারা আল্লাহর সঙ্গে শরিক করে, তাদের কাছে চিঠি পাঠানো, দাওয়াত পৌঁছানো আর ইসলামের দিকে ডাকার দলিল আছে এ আয়াতে।"
+          },
+          {
+            "en": "He adds that the Prophet ﷺ wrote to Chosroes, to Caesar and to every powerful ruler. For this he refers back to surah Al 'Imran and names no collection here. One such letter, to Heraclius, is in al-Bukhari (7), and its wording is given with 27:31 and 3:64; the ring the Prophet ﷺ had made for sealing letters (al-Bukhari 65) is told at 27:29. These are general reports; no commentary read here quotes a hadith on this verse itself.",
+            "bn": "কুরতুবী যোগ করেন, নবী ﷺ কিসরা, কায়সার আর প্রত্যেক পরাক্রমশালী শাসকের কাছে চিঠি লিখেছেন। এ কথায় তিনি সূরা আলে ইমরানের আলোচনার দিকে ফেরান, এখানে কোনো হাদীসগ্রন্থের নাম নেন না। এমন একটি চিঠি, হিরাক্লিয়াসের কাছে লেখা, আছে বুখারীতে (৭); তার কথাগুলো এসেছে ২৭:৩১ ও ৩:৬৪ আয়াতের আলোচনায়। চিঠিতে মোহর দেওয়ার জন্য নবী ﷺ যে আংটি বানিয়েছিলেন (বুখারী ৬৫), তার কথা আছে ২৭:২৯ আয়াতের সঙ্গে। এগুলো সাধারণ বর্ণনা। এখানে পড়া কোনো তাফসীর খোদ এই আয়াত নিয়ে কোনো হাদীস উদ্ধৃত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Room to Answer",
+          "bn": "জবাবের জন্য জায়গা"
+        },
+        "p": [
+          {
+            "en": "One thing must be said plainly. The verse tells of one prophet, one letter and the people of Saba' as they were then, and their queen's story ends in her own surrender to Allah (27:44). It licenses nothing against any living person or community, and it gives no ruler, state or group today a pattern for summoning others. Nor is the bird's listening a permission to eavesdrop. On the reading that keeps it near, it was there on a prophet's order, to bring back an answer. And, in a link of our own, 49:12 tells believers not to spy on one another.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি বলছে একজন নবীর কথা, একটি চিঠির কথা, আর সে সময়কার সাবার মানুষদের কথা। তাদের রানির কাহিনি শেষ হয় আল্লাহর কাছে তাঁর নিজের আত্মসমর্পণে (২৭:৪৪)। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। আজকের কোনো শাসক, রাষ্ট্র বা দল এখানে অন্যদের তলব করার নমুনাও পাবে না। পাখির শোনাটা আড়ি পাতার অনুমতি নয়। যে ব্যাখ্যায় সে কাছেই ছিল, সেখানেও সে ছিল একজন নবীর হুকুমে, জবাব নিয়ে ফেরার জন্য। আর ৪৯:১২ আয়াত মুমিনদের একে অন্যের পেছনে গোয়েন্দাগিরি করতে নিষেধ করে; আয়াত দুটিকে পাশাপাশি রাখা আমাদের নিজেদের।"
+          },
+          {
+            "en": "What is left for us is the shape of the errand. There are things we have to say to people: an apology, a correction, a reminder about prayer, a request that may be refused. We tend to go wrong in two ways. Either we say it and stand over them, asking again, reading their face, sending a second message before the first has been read. Or we say it and vanish, and never learn what they answered. On the reading of those who keep the hoopoe close by, it was told to do neither. Deliver it, step aside, stay near, and see what comes back.",
+            "bn": "আমাদের জন্য থাকে কাজটার ধরন। মানুষকে আমাদের কত কথা বলতে হয়: ক্ষমা চাওয়া, ভুল ধরিয়ে দেওয়া, নামাজের কথা মনে করানো, এমন কিছু চাওয়া যা না-ও মিলতে পারে। আমরা সাধারণত দুইভাবে ভুল করি। হয় কথাটা বলে মাথার উপর দাঁড়িয়ে থাকি, বারবার জিজ্ঞেস করি, মুখ দেখে মন পড়ি, প্রথম বার্তা পড়ার আগেই দ্বিতীয়টা পাঠাই। নয়তো বলেই উধাও হয়ে যাই, জবাবটা আর শোনা হয় না। যাঁরা হুদহুদকে কাছেই রাখেন, তাঁদের ব্যাখ্যায় তাকে এর কোনোটাই করতে বলা হয়নি। পৌঁছে দিন, একটু সরে দাঁড়ান, কাছে থাকুন, আর দেখুন কী ফেরে।"
+          }
+        ]
+      }
+    ]
+  },
   "27:29": {
     "sections": [
       {
