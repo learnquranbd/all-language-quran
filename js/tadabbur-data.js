@@ -67507,6 +67507,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The prophets shared one religion and one Lord. Take them as your leaders, remember who created and raised you, and let your worship be for Him alone.",
     "lessonBn": "নবীদের দ্বীন এক, রবও এক। তাঁদের ইমাম মেনে চলুন, কে আপনাকে সৃষ্টি করেছেন আর লালন করছেন তা মনে রাখুন, আর ইবাদত রাখুন শুধু তাঁরই জন্য।"
+  },
+  "17:34": {
+    "reflectionEn": "Some people cannot check up on me. One is a child who has lost a father and does not know what was left behind. Another is anyone who simply took my word. The verse sets the two side by side: do not go near the orphan's property except in the way that is best, and keep your covenant. Then it says of the covenant that it will be asked about. A promise can feel weightless once the conversation is over. The other person may forget it, or be too shy to bring it up, or have nothing in writing. None of that cancels it. What have I said yes to that someone is still waiting for? And how would I answer if I were asked about it today?",
+    "reflectionBn": "কিছু মানুষ আছে, যারা আমার হিসাব নিতে পারে না। একজন সেই শিশু, যার বাবা নেই, আর বাবা কী রেখে গেছেন তা-ও সে জানে না। আরেকজন সেই মানুষ, যে শুধু আমার মুখের কথায় ভরসা করেছে। আয়াতটি এ দুজনকে পাশাপাশি রাখে: সবচেয়ে ভালো পন্থা ছাড়া এতিমের সম্পদের কাছেও যেয়ো না, আর অঙ্গীকার পূর্ণ করো। তারপর অঙ্গীকার নিয়ে বলে, এর সম্পর্কে জিজ্ঞাসা হবে। আলাপ ফুরালে ওয়াদাকে খুব হালকা মনে হয়। যাকে কথা দিয়েছি সে হয়তো ভুলে যাবে, হয়তো লজ্জায় তুলবে না, হয়তো তার হাতে লেখা কিছু নেই। তাতে ওয়াদা বাতিল হয়ে যায় না। আমি কোন কাজে হ্যাঁ বলেছি, যার অপেক্ষায় কেউ এখনো বসে আছে? আজই জিজ্ঞেস করা হলে আমি কী জবাব দেব?",
+    "pointsEn": [
+      "What did I agree to in the last month that someone is still quietly waiting for?",
+      "Is there money, property or information in my hands whose owner cannot check what I do with it?",
+      "Do I keep a promise made to a child as carefully as one made to someone who has power over me?",
+      "What did I once promise Allah, and where does that promise stand today?",
+      "Which promise can I no longer keep, and whom should I tell this week before they have to ask?"
+    ],
+    "pointsBn": [
+      "গত এক মাসে আমি কোন কথায় রাজি হয়েছি, যার জন্য কেউ এখনো চুপচাপ অপেক্ষা করছে?",
+      "আমার হাতে কি এমন কারও টাকা, সম্পদ বা তথ্য আছে, যে দেখতে পায় না আমি তা দিয়ে কী করি?",
+      "ক্ষমতাবান কাউকে দেওয়া কথা যতটা যত্নে রাখি, শিশুকে দেওয়া কথাও কি ততটা যত্নে রাখি?",
+      "আল্লাহকে একদিন কী কথা দিয়েছিলাম? আজ সেই কথার কী অবস্থা?",
+      "কোন ওয়াদা আর রাখতে পারছি না? জিজ্ঞেস করার আগেই এ সপ্তাহে কাকে তা জানানো দরকার?"
+    ],
+    "lessonEn": "Treat your word as something you will be asked about, and look after whatever belongs to someone who cannot check on you, an orphan above all, in the best way you can.",
+    "lessonBn": "দেওয়া কথাকে এমন জিনিস ভাবুন, যা নিয়ে একদিন জিজ্ঞাসা হবে। আর যে আপনার হিসাব নিতে পারে না, বিশেষ করে এতিম, তার জিনিস আগলে রাখুন সবচেয়ে ভালোভাবে।"
   }
 };
 

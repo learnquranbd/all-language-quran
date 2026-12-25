@@ -3115,6 +3115,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:34": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Orphan and a Given Word",
+          "bn": "এতিম আর দেওয়া কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-la taqrabu mala l-yatimi illa bi-llati hiya ahsan: and do not approach the property of an orphan except in the way that is best, until he reaches maturity. Then wa-awfu bil-'ahd, inna l-'ahda kana mas'ula: and fulfil the covenant; the covenant is ever asked about. The verse holds a prohibition and a command. At-Tabari ties it back to 17:23, where your Lord has decreed, and begins his paraphrase here with the same verb: and He also decreed that you do not approach the orphan's property.",
+            "bn": "ওয়ালা তাকরাবূ মালাল ইয়াতীমি ইল্লা বিল্লাতী হিয়া আহসান: সবচেয়ে ভালো পন্থা ছাড়া এতিমের সম্পদের কাছেও যেয়ো না, যতদিন না সে পরিণত বয়সে পৌঁছায়। তারপর ওয়া আওফূ বিল আহদ, ইন্নাল আহদা কানা মাসঊলা: আর অঙ্গীকার পূর্ণ করো, অঙ্গীকার সম্পর্কে জিজ্ঞাসা হবেই। আয়াতে আছে এক নিষেধ আর এক আদেশ। ১৭:২৩ আয়াতে বলা হয়েছিল, তোমার রব ফয়সালা দিয়েছেন। তাবারী এ আয়াতকে সেখানেই জুড়ে দেন। তাঁর ব্যাখ্যা শুরু হয় সেই একই ক্রিয়া দিয়ে: তিনি আরও ফয়সালা দিয়েছেন, তোমরা এতিমের সম্পদের কাছে যাবে না।"
+          },
+          {
+            "en": "The first half stands in the same words in 6:152, and the reflection there takes them up. Testing the orphan, handing the property over and the guardian's own due are at 4:5 and 4:6, and the threat against devouring orphans' wealth is at 4:10. So the orphan is met only briefly here. What 17:34 has of its own is the covenant, commanded in a short phrase and then given a whole sentence of its own.",
+            "bn": "প্রথম অংশটি হুবহু একই শব্দে আছে ৬:১৫২ আয়াতে, আর সেখানকার আলোচনায় তা খুলে বলা হয়েছে। এতিমকে যাচাই করা, সম্পদ বুঝিয়ে দেওয়া আর অভিভাবকের নিজের প্রাপ্যের কথা আছে ৪:৫ ও ৪:৬ আয়াতে। এতিমের সম্পদ গ্রাস করার হুঁশিয়ারি আছে ৪:১০ আয়াতে। তাই এখানে এতিমের কথা আসবে অল্প করে। ১৭:৩৪-এর একান্ত নিজের বিষয় হলো অঙ্গীকার। ছোট্ট এক কথায় তার আদেশ, তারপর শুধু তাকে নিয়েই গোটা এক বাক্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Command Weighed Heavily",
+          "bn": "আদেশ যখন ভারী ঠেকল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not read the verse as telling a guardian to keep his hands off. Do not approach the property by eating it up, he explains, wastefully and in haste before the orphans grow up. But do approach it with the deed that is best: handle it for the orphan's sake, making it grow, setting it right and guarding it. Every touch, then, has to be for the child.",
+            "bn": "অভিভাবক হাত গুটিয়ে বসে থাকবে, তাবারী আয়াতের অর্থ এমন করেন না। তাঁর ব্যাখ্যায়, এতিমেরা বড় হয়ে যাবে এই তাড়ায় অপচয় করে সম্পদ খেয়ে ফেলার জন্য তার কাছে যেয়ো না। তবে সবচেয়ে ভালো কাজটি নিয়ে অবশ্যই কাছে যাও: এতিমের জন্যই সম্পদ সামলাও, তা বাড়াও, গুছিয়ে রাখো আর পাহারা দাও। সম্পদে হাত পড়বে ঠিকই, কিন্তু প্রতিবার সেই শিশুরই জন্য।"
+          },
+          {
+            "en": "He then reports what Qatada used to say. When this verse came down it was hard on the Companions of the Prophet ﷺ, and they would not mix with orphans in food or in anything else; in a second chain, not in wealth, food or riding animals. Then Allah sent down the words of 2:220, that if you mix with them they are your brothers, and that He knows who spoils and who sets right. For them, Qatada says, this was an easing. The account is his, and he names no Companion as its source.",
+            "bn": "এরপর তাবারী আনেন কাতাদার কথা। এ আয়াত নাযিল হলে নবী ﷺ-এর সাহাবীদের কাছে তা কঠিন মনে হলো। খাবারে বা অন্য কিছুতে তাঁরা এতিমদের সঙ্গে আর মেলামেশা করতেন না। আরেক সনদে আছে, সম্পদে, খাবারে বা বাহনেও না। তখন আল্লাহ নাযিল করলেন ২:২২০ আয়াতের কথা: তাদের সঙ্গে মিলেমিশে থাকলে তারা তোমাদের ভাই, আর কে নষ্ট করে, কে ঠিক করে, আল্লাহ তা জানেন। কাতাদা বলেন, এটা ছিল তাঁদের জন্য ছাড়। বর্ণনাটি কাতাদার নিজের, সূত্র হিসেবে কোনো সাহাবীর নাম তিনি বলেননি।"
+          },
+          {
+            "en": "What the report shows is how much they cared. These were people so wary of taking a crumb that belonged to a child that they kept even their meals apart. The easing left that care in place and removed the distance. The orphan could sit at the family's table again, and the word 2:220 uses for him is brother.",
+            "bn": "এ বর্ণনায় ধরা পড়ে তাঁদের যত্ন। শিশুর হকের এক দানাও যেন নিজেদের পেটে না যায়, সেই ভয়ে তাঁরা খাবার পর্যন্ত আলাদা করে ফেলেছিলেন। ছাড় এসে সেই যত্ন কমায়নি, শুধু দূরত্বটা সরিয়ে দিয়েছে। এতিম আবার পরিবারের সঙ্গে এক দস্তরখানে বসতে পেরেছে। আর ২:২২০ আয়াতে তার জন্য যে শব্দটি এসেছে, তা হলো ভাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Owner Who Cannot Ask",
+          "bn": "যে মালিক হিসাব চাইতে পারে না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di hears gentleness in the command. It comes, he says, from Allah's kindness and mercy towards the orphan, who lost his father while he was small, does not know his own good and cannot see to it. So Allah told those in charge of him to look after him and his property, to trade with it, to keep it from risk and to be eager for its growth. Ma'arif al-Qur'an asks why the orphan is singled out, when no one's property may be taken wrongly. He cannot call anyone to account, it answers, and where no one is there to demand a right, Allah's own demand grows stronger.",
+            "bn": "সা'দী এ আদেশে মমতার সুর শোনেন। তাঁর কথায়, এটি এতিমের প্রতি আল্লাহর দয়া আর রহমত। ছোট থাকতেই সে বাবাকে হারিয়েছে, নিজের ভালো কীসে তা সে বোঝে না, নিজে তা সামলাতেও পারে না। তাই আল্লাহ তার অভিভাবকদের বলেছেন তাকে আর তার সম্পদকে দেখে রাখতে, তা দিয়ে ব্যবসা করতে, ঝুঁকি থেকে বাঁচাতে আর বাড়ানোর ব্যাপারে আগ্রহী থাকতে। কারও সম্পদই তো অন্যায়ভাবে নেওয়া যায় না, তাহলে আলাদা করে এতিমের কথা কেন? মাআরিফুল কুরআনের জবাব: সে কারও কাছে হিসাব চাইতে পারে না। আর হক দাবি করার মতো কেউ যেখানে নেই, সেখানে আল্লাহর দাবি আরও জোরালো হয়।"
+          },
+          {
+            "en": "The limit is hatta yablugha ashuddah, until he reaches his full strength. At-Tabari explains it as the time when he is strong in mind, in managing his property and in the soundness of his religion. As-Sa'di names puberty, reason and good judgement. Then the guardianship ends, the orphan becomes his own guardian, and his property is handed to him, as 4:6 says. Neither gives a number of years here, and judging a particular case is a matter for scholars, not for this page.",
+            "bn": "সীমা হলো হাত্তা ইয়াবলুগা আশুদ্দাহ, যতদিন না সে নিজের পূর্ণ শক্তিতে পৌঁছায়। তাবারীর ব্যাখ্যায় এটি সেই সময়, যখন তার বুদ্ধি পাকা হয়, সম্পদ সামলানোর ক্ষমতা আসে আর দ্বীনের দিক থেকেও সে ঠিকঠাক থাকে। সা'দী বলেন বালেগ হওয়া, আকল আর ভালো-মন্দের বুঝের কথা। তখন অভিভাবকত্ব শেষ। এতিম নিজেই নিজের অভিভাবক, আর তার সম্পদ তার হাতে তুলে দেওয়া হয়, যেমন ৪:৬ আয়াতে আছে। বছরের কোনো সংখ্যা এখানে দুজনের কেউই দেন না। নির্দিষ্ট কারও বেলায় ফয়সালা দেবেন আলেমরা, এ পাতা নয়।"
+          },
+          {
+            "en": "Ibn Kathir adds a hadith of Abu Dharr (RA) from Sahih Muslim (1826); its wording is in the reflection on 4:5 and 4:6. The gist is that the Prophet ﷺ told him he liked for him what he liked for himself, and advised him not to take command even over two people, nor charge of an orphan's property. It is advice given out of love, and it takes nothing from Abu Dharr's honour. It also lets us feel how heavy that charge is.",
+            "bn": "ইবন কাসীর এখানে সহীহ মুসলিম (১৮২৬) থেকে আবু যার (রাঃ)-এর একটি হাদীস আনেন। তার পুরো কথা আছে ৪:৫ ও ৪:৬ আয়াতের আলোচনায়। সারকথা হলো, নবী ﷺ তাঁকে জানিয়েছিলেন যে নিজের জন্য যা পছন্দ করেন, তাঁর জন্যও তা-ই পছন্দ করেন, আর দুজন মানুষেরও নেতা না হতে এবং এতিমের সম্পদের দায়িত্ব না নিতে পরামর্শ দিয়েছিলেন। এ ভালোবাসার পরামর্শ। এতে আবু যারের মর্যাদা একটুও কমে না। এতিমের দায়িত্ব কতটা ভারী, সেটাও এখান থেকে টের পাওয়া যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far the Word 'Ahd Reaches",
+          "bn": "'আহদ' কতদূর পর্যন্ত যায়"
+        },
+        "p": [
+          {
+            "en": "Now the second half. Awfu, fulfil, is the verb that 17:35 uses for giving full measure, and what must be given in full here is al-'ahd, the covenant. Some begin from what Allah has asked. Al-Qurtubi passes on from az-Zajjaj that everything Allah has commanded and everything He has forbidden belongs to the covenant. Al-Baghawi puts the same meaning first: doing what Allah commanded and stopping at what He forbade. He then adds, without a name, that it has been said to mean whatever a person binds on himself.",
+            "bn": "এবার দ্বিতীয় অংশ। আওফূ মানে পুরোপুরি দাও, পূর্ণ করো। ১৭:৩৫ আয়াতে পুরো মাপ দেওয়ার আদেশও এই ক্রিয়াতেই। এখানে যা পুরোপুরি দিতে হবে তা হলো আল-আহদ, অঙ্গীকার। কেউ কেউ শুরু করেন আল্লাহ যা চেয়েছেন তা দিয়ে। কুরতুবী যাজ্জাজ থেকে আনেন, আল্লাহ যা কিছু আদেশ করেছেন আর যা কিছু নিষেধ করেছেন, সবই অঙ্গীকারের অন্তর্ভুক্ত। বাগাভীও এ অর্থটাই আগে রাখেন: আল্লাহর আদেশ পালন করা, আর তাঁর নিষেধে থেমে যাওয়া। এরপর তিনি নাম না নিয়ে আরেকটি মত জানান: মানুষ নিজের উপর যা কিছু বাধ্যতামূলক করে নেয়, এখানে তা-ই উদ্দেশ্য।"
+          },
+          {
+            "en": "Others look first at what passes between people. Ibn Kathir speaks of the covenants you make with people and the contracts by which you deal with them. At-Tabari names a peace agreed between Muslims and those at war with them, and contracts among yourselves too: sales, hire and the rest. As-Sa'di holds both directions in one line, what you pledged to Allah and what you pledged to people, and al-Muyassar says every covenant you have bound yourselves to. These readings do not shut each other out. They differ over where to begin.",
+            "bn": "অন্যদের চোখ আগে যায় মানুষে মানুষে দেওয়া কথার দিকে। ইবন কাসীর বলেন সেই অঙ্গীকারের কথা, যা তোমরা মানুষের সঙ্গে করো, আর সেই চুক্তির কথা, যা দিয়ে তোমরা তাদের সঙ্গে লেনদেন করো। তাবারী বলেন মুসলিম আর তাদের সঙ্গে যুদ্ধরত পক্ষের মধ্যে করা সন্ধির কথা, আবার তোমাদের নিজেদের মধ্যকার চুক্তির কথাও: বেচাকেনা, ইজারা আর বাকি সব। সা'দী এক বাক্যেই দুই দিক ধরেন: আল্লাহকে যে কথা দিয়েছ, আর মানুষকে যে কথা দিয়েছ। মুয়াসসারের ভাষায়, নিজেদের উপর নেওয়া প্রতিটি অঙ্গীকার। এসব ব্যাখ্যার একটি আরেকটিকে বাতিল করে না। তফাত শুধু শুরুটা কোথা থেকে, তা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Only One Side Promised",
+          "bn": "কথা যখন দেয় শুধু একজন"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an sorts covenants into two forms. In the first they are between Allah and His servant: every human being accepted in eternity that Allah is their Lord, and a believer makes another with the words la ilaha illa Allah. The second is between people, in agreements, pledges and contracts of every kind. These too must be kept, it says, as long as they do not go against the law of Allah, a limit discussed at 5:1.",
+            "bn": "মাআরিফুল কুরআন অঙ্গীকারকে দুই ভাগে সাজায়। প্রথম ভাগ আল্লাহ আর তাঁর বান্দার মধ্যে। প্রতিটি মানুষ অনাদিকালে স্বীকার করেছিল, আল্লাহই তাদের রব। আর মুমিন আরও এক অঙ্গীকার করে লা ইলাহা ইল্লাল্লাহ বলে। দ্বিতীয় ভাগ মানুষে মানুষে, সব ধরনের সমঝোতা, প্রতিশ্রুতি আর চুক্তিতে। এগুলোও রাখতে হবে, যতক্ষণ তা আল্লাহর বিধানের বিরুদ্ধে না যায়। এই সীমার আলোচনা আছে ৫:১ আয়াতে।"
+          },
+          {
+            "en": "Then it comes down to something smaller. Someone tells another person that he will give him a thing, meet him at a certain time or see to a task for him. No contract has been made; only one side has spoken. Ma'arif calls keeping such a word a duty too, and warns against going back on it without a valid excuse. Some commentators, it adds, count it within the covenant of this verse, though with a slight difference from a contract between two parties. How far a particular promise binds is a question for scholars; no ruling is given here.",
+            "bn": "এরপর কথা নেমে আসে আরও ছোট জায়গায়। একজন আরেকজনকে বলল, তোমাকে অমুক জিনিসটা দেব, অমুক সময়ে দেখা করব, বা তোমার কাজটা করে দেব। এখানে কোনো চুক্তি হয়নি, কথা দিয়েছে শুধু একজন। মাআরিফ এমন কথা রাখাকেও দায়িত্ব বলে, আর গ্রহণযোগ্য ওজর ছাড়া তা থেকে সরে যাওয়ার ব্যাপারে সতর্ক করে। সে আরও বলে, কিছু তাফসীরকার একেও এ আয়াতের অঙ্গীকারের মধ্যে ধরেন, তবে দুই পক্ষের চুক্তির সঙ্গে সামান্য তফাত রেখে। কোন ওয়াদা কতটা বাধ্য করে, সে প্রশ্ন আলেমদের কাছে করার। এখানে কোনো ফয়সালা দেওয়া হচ্ছে না।"
+          },
+          {
+            "en": "Here the two halves of the verse seem to meet, though the link is this reflection's own. The orphan cannot call his guardian to account. The person who was told 'I will be there this evening' has no paper to hold up. Both are owed something and have no way to press for it. What Ma'arif said of the orphan could be said of the promise as well: when no one can demand the right, Allah's demand is still there.",
+            "bn": "এখানে এসে আয়াতের দুই অংশ যেন মিলে যায়, তবে এই যোগসূত্র আমাদের নিজেদের টানা। এতিম তার অভিভাবকের কাছে হিসাব চাইতে পারে না। আর যাকে বলা হয়েছিল, আজ সন্ধ্যায় আসব, তার হাতেও দেখানোর মতো কোনো কাগজ নেই। দুজনেরই কিছু পাওনা আছে, কিন্তু চাপ দেওয়ার উপায় নেই। মাআরিফ এতিমের বেলায় যা বলেছিল, ওয়াদার বেলায়ও তা বলা যায়: হক দাবি করার কেউ না থাকলেও আল্লাহর দাবি থেকে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked About, or Claimed Back",
+          "bn": "জিজ্ঞাসা, নাকি পাওনা আদায়"
+        },
+        "p": [
+          {
+            "en": "Inna l-'ahda kana mas'ula. Word for word, the Arabic says that the covenant is asked, and the commentators explain this in more than one way. Al-Qurtubi's first explanation is that a small word has been left out, 'anhu, about it, as something is left out in 'they do what they are commanded', words found in 16:50. On this reading a person is asked about his covenant. Ibn Kathir says so of every covenant and contract; as-Sa'di says you will answer for keeping it or not keeping it.",
+            "bn": "ইন্নাল আহদা কানা মাসঊলা। আরবি শব্দ ধরে ধরে বললে দাঁড়ায়, অঙ্গীকারকে জিজ্ঞাসা করা হবে। তাফসীরকারেরা এর ব্যাখ্যা দেন একাধিক রকমে। কুরতুবীর প্রথম ব্যাখ্যা, এখানে ছোট্ট একটা শব্দ উহ্য আছে: আনহু, অর্থাৎ তার সম্পর্কে। যেমন উহ্য থাকে 'তাদের যা আদেশ করা হয় তারা তা-ই করে' কথাটিতে, যে শব্দগুলো ১৬:৫০ আয়াতে আছে। এ ব্যাখ্যায় মানুষকেই জিজ্ঞেস করা হবে তার অঙ্গীকার সম্পর্কে। ইবন কাসীর প্রতিটি অঙ্গীকার আর চুক্তির বেলায় এ কথাই বলেন। সা'দী বলেন, রেখেছ কি রাখোনি, তার জবাব তোমাদের দিতে হবে।"
+          },
+          {
+            "en": "At-Tabari begins in the same place: Allah will ask the one who broke a covenant about breaking it, so do not betray someone to whom you gave your word. But when he explains the word itself, he says it means the covenant was matlub, something claimed. People say, he notes, that so-and-so will surely be asked for so-and-so's covenant. Al-Baghawi gives the same single word from as-Suddi. Heard this way, a promise resembles a debt: it is asked for because it is owed.",
+            "bn": "তাবারীও শুরু করেন একই জায়গা থেকে: যে অঙ্গীকার ভেঙেছে, আল্লাহ তাকে সেই ভাঙা নিয়ে জিজ্ঞেস করবেন। তাই যাকে কথা দিয়েছ, তার সঙ্গে বিশ্বাসঘাতকতা কোরো না। কিন্তু শব্দটির অর্থ বলতে গিয়ে তিনি বলেন, অঙ্গীকার হলো মাতলূব, অর্থাৎ যা দাবি করা হয়। তিনি জানান, লোকে কথায় বলে: অমুকের কাছে অমুকের অঙ্গীকার চাওয়া হবেই। বাগাভী সুদ্দী থেকে ঠিক এই একটি শব্দই আনেন। এভাবে শুনলে ওয়াদা অনেকটা ঋণের মতো। পাওনা আছে বলেই তা চাওয়া হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Covenant Itself Were Asked",
+          "bn": "প্রশ্ন যদি হয় অঙ্গীকারকেই"
+        },
+        "p": [
+          {
+            "en": "A third explanation takes the words just as they stand. Al-Qurtubi and al-Baghawi both relay it under the words 'it is said', naming nobody. The covenant itself is questioned. In al-Qurtubi this is done to shame whoever broke it; in al-Baghawi it is asked about its owner: for what were you broken? Both compare the girl buried alive, who is asked too, and al-Qurtubi adds that the shaming there is for the person who buried her. That scene has its own place, at 81:8 and 81:9.",
+            "bn": "তৃতীয় ব্যাখ্যাটি শব্দগুলোকে যেমন আছে তেমনই নেয়। কুরতুবী ও বাগাভী দুজনেই তা আনেন 'বলা হয়' বলে, কারও নাম না নিয়ে। প্রশ্ন করা হবে খোদ অঙ্গীকারকে। কুরতুবীর কথায়, যে তাকে ভেঙেছে তাকে লজ্জা দিতেই এ প্রশ্ন। বাগাভীর ভাষায় অঙ্গীকারকে তার মালিক সম্পর্কে বলা হবে: কোন কারণে তোমাকে ভাঙা হলো? দুজনেই তুলনা টানেন জীবন্ত পুঁতে ফেলা মেয়েটির সঙ্গে, তাকেও প্রশ্ন করা হয়। কুরতুবী যোগ করেন, সেখানে লজ্জা দেওয়া হয় তাকে, যে মেয়েটিকে পুঁতেছিল। সে দৃশ্যের নিজের জায়গা ৮১:৮ ও ৮১:৯ আয়াত।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi set their readings side by side without a preference, and nothing is preferred here. Whether the person is questioned, or the promise is claimed, or the promise is made to speak, a word once given has not disappeared. We tend to treat a promise as breath, gone when the conversation ends. All of these readings treat it as something that lasts and comes back to whoever made it.",
+            "bn": "কুরতুবী আর বাগাভী ব্যাখ্যাগুলো পাশাপাশি রাখেন, কোনোটিকে এগিয়ে দেন না। এখানেও কোনোটিকে বেছে নেওয়া হলো না। তবে মানুষকে প্রশ্ন করা হোক, ওয়াদাটা ফেরত চাওয়া হোক, কিংবা ওয়াদাকেই কথা বলানো হোক, দেওয়া কথা হারিয়ে যায়নি। আমরা ওয়াদাকে ভাবি মুখের হাওয়া, আলাপ শেষ তো সেটাও শেষ। এসব ব্যাখ্যায় তা টিকে থাকে, আর যে দিয়েছিল তার কাছেই ফিরে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Follows Is Left Unsaid",
+          "bn": "এরপর কী হবে, বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "The verse says the covenant is asked about, and stops there. Ma'arif al-Qur'an notices the silence. On the Day of Resurrection, it says, people will be asked about their mutual contracts just as they are asked about the duties Allah laid on them. What happens after the asking has been left untold, and perhaps, it suggests, that points to how great the danger is.",
+            "bn": "অঙ্গীকার সম্পর্কে জিজ্ঞাসা হবে, এটুকু বলেই আয়াত থেমে যায়। এই নীরবতা মাআরিফুল কুরআনের চোখে পড়ে। তার কথায়, আল্লাহর ফরজ করা বিধান নিয়ে কিয়ামতের দিন যেমন জিজ্ঞাসা হবে, মানুষের পারস্পরিক চুক্তি নিয়েও তেমনি হবে। কিন্তু জিজ্ঞাসার পরে কী ঘটবে, তা বলা হয়নি। মাআরিফের ধারণা, বিপদ কত বড়, হয়তো সেদিকেই এ ইশারা।"
+          },
+          {
+            "en": "Other commentators name both outcomes, the good along with the bad. Allah will ask the owner of the covenant about it, al-Muyassar says, and reward him if he completed it, or punish him if he betrayed it. As-Sa'di promises abundant reward for keeping it and warns of grave sin for failing it. So the question is not only a threat. Someone may have kept a costly promise that nobody else remembers. For that person, being asked is good news.",
+            "bn": "অন্য তাফসীরকারেরা দুই পরিণামের কথাই বলেন, ভালোটাও, মন্দটাও। মুয়াসসারের ভাষায়, আল্লাহ অঙ্গীকারকারীকে তা নিয়ে জিজ্ঞেস করবেন। পূর্ণ করে থাকলে সওয়াব দেবেন, খিয়ানত করে থাকলে শাস্তি দেবেন। সা'দী রাখার জন্য বিপুল প্রতিদানের কথা বলেন, আর না রাখলে বড় গুনাহের হুঁশিয়ারি দেন। তাই এ জিজ্ঞাসা শুধু ভয়ের নয়। কেউ হয়তো অনেক কষ্টে এমন এক কথা রেখেছে, যা আর কারও মনে নেই। তার জন্য জিজ্ঞাসাটাই সুখবর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Promises Still Open Today",
+          "bn": "যেসব কথা এখনো রাখা বাকি"
+        },
+        "p": [
+          {
+            "en": "In the commentaries read here, no sound hadith with a named source is attached to the covenant half, and none is supplied. This needs saying plainly. The verse lays a duty on whoever hears it. It describes what the text describes and licenses nothing against any living person or community; at-Tabari's mention of a peace is no charge against any state or group today, and nothing here casts suspicion on guardians. A real dispute over a contract or an orphan's estate belongs with a scholar.",
+            "bn": "এখানে দেখা তাফসীরগুলোতে অঙ্গীকারের অংশের সঙ্গে সূত্রের নামসহ কোনো সহীহ হাদীস জোড়া হয়নি, তাই এখানেও কিছু জুড়ে দেওয়া হলো না। কথাটা সোজাসুজি বলা দরকার। আয়াতটি দায়িত্ব চাপায় যে শুনছে তার নিজের উপর। এতে যা বলা আছে তা-ই বলা আছে, জীবিত কোনো মানুষ বা গোষ্ঠীর বিরুদ্ধে কোনো কিছুর অনুমতি এ দেয় না। তাবারীর সন্ধির কথাটা আজকের কোনো রাষ্ট্র বা দলের বিরুদ্ধে অভিযোগ নয়, অভিভাবকদের সন্দেহ করার কারণও এখানে নেই। চুক্তি বা এতিমের সম্পত্তি নিয়ে সত্যিকারের বিরোধ থাকলে তা নিয়ে আলেমের কাছে যান।"
+          },
+          {
+            "en": "The rest can begin today. Write down the promises that are still open: the call you said you would return, the sum you said you would repay, the visit your mother is expecting, the prayer you told Allah you would keep. Keep at least the nearest of them this week. Where you cannot, say so before the other person has to ask. And if something belonging to a child is in your hands, handle it as though he could already read the accounts. He may never ask you. That is not the same as never being asked.",
+            "bn": "বাকিটা আজই শুরু করা যায়। কোন কোন কথা দেওয়া আছে কিন্তু পূরণ হয়নি, লিখে ফেলুন: যাকে ফোন করবেন বলেছিলেন, যে টাকা ফেরত দেবেন বলেছিলেন, যেদিন আসবেন বলে মা পথ চেয়ে আছেন, যে নামায ধরে রাখবেন বলে আল্লাহকে কথা দিয়েছিলেন। অন্তত সবচেয়ে কাছেরটা এ সপ্তাহেই রাখুন। যেটা পারবেন না, মানুষটি মুখ খুলে চাওয়ার আগেই তাকে জানিয়ে দিন। আর কোনো শিশুর কিছু আপনার হাতে থাকলে এমনভাবে সামলান, যেন সে এখনই হিসাবের খাতা পড়তে পারে। সে হয়তো কোনোদিন আপনাকে জিজ্ঞেস করবে না। তার মানে এই নয় যে কেউই করবে না।"
+          }
+        ]
+      }
+    ]
+  },
   "17:35": {
     "sections": [
       {
