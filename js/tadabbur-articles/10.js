@@ -8867,6 +8867,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:101": {
+    "sections": [
+      {
+        "h": {
+          "en": "Asked for Signs, Told to Look",
+          "bn": "চাইল নিদর্শন, জবাব এল দেখো"
+        },
+        "p": [
+          {
+            "en": "Quli-nzuru madha fi s-samawati wa l-ard: say, look at what is in the heavens and the earth. The sentence is a reply. At-Tabari has the Prophet ﷺ told to say it to those idolaters of his people who were asking him for signs that his call to the oneness of Allah was true. Al-Baghawi puts it in one line: say to the idolaters who ask you for signs, look. They had asked to be shown something, and the answer sent them to what was already above them and under their feet.",
+            "bn": "কুলিনযুরূ মাযা ফিস সামাওয়াতি ওয়াল আরদ: বলো, আসমান ও যমীনে কী আছে চেয়ে দেখো। বাক্যটা আসলে জবাব। তাবারীর ব্যাখ্যায় নবী ﷺ-কে কথাটা বলতে বলা হচ্ছে তাঁর কওমের সেই মুশরিকদের, যারা তাঁর দাওয়াত যে সত্য তার নিদর্শন চাইছিল। সে দাওয়াত আল্লাহর একত্বের দিকে। বাগাভী একটা বাক্যেই সারেন: যে মুশরিকরা আপনার কাছে নিদর্শন চায়, তাদের বলুন, দেখো। তারা কিছু একটা দেখতে চেয়েছিল। জবাব তাদের পাঠাল মাথার উপরে আর পায়ের নিচে আগে থেকেই যা আছে, তার কাছে।"
+          },
+          {
+            "en": "The surah has reported such a demand before. In 10:20 they ask why no sign is sent down to him from his Lord, and the reply, taken up in the reflection there, is that the unseen belongs only to Allah, so wait. Here the reply is to look. By this article's own reading, the surah had been naming these things all along: the sun and moon in 10:5, night and day in 10:6, ships at sea in 10:22, rain and what grows from it in 10:24.",
+            "bn": "এমন দাবির কথা সূরাটি আগেও জানিয়েছে। ১০:২০ আয়াতে তারা বলে, তাঁর রবের কাছ থেকে তাঁর উপর কোনো নিদর্শন নামে না কেন? সেখানকার জবাব: গায়েব শুধু আল্লাহরই, তাহলে অপেক্ষা করো। সে কথা আছে ১০:২০ আয়াতের আলোচনায়। এখানে জবাব হলো, দেখো। এই লেখার নিজের পাঠে, এসব জিনিসের নাম সূরাটি আগে থেকেই বলে আসছিল: ১০:৫ আয়াতে সূর্য ও চাঁদ, ১০:৬ আয়াতে রাত ও দিন, ১০:২২ আয়াতে সাগরের নৌযান, ১০:২৪ আয়াতে বৃষ্টি আর তা থেকে যা গজায়।"
+          },
+          {
+            "en": "The verse has fourteen Arabic words in two parts. The first six give the command. The last eight turn from the signs to the people looking: wa ma tughni l-ayatu wa n-nudhuru 'an qawmin la yu'minun, signs and warners do not avail a people who do not believe. The two parts pull against each other. If signs do nothing for such people, why tell them to look? The commentaries read here do not put the question that way, but what they say about each half helps to answer it.",
+            "bn": "আয়াতটিতে চৌদ্দটি আরবি শব্দ, দুটি ভাগে। প্রথম ছয়টি শব্দে আদেশ। শেষ আটটি শব্দ নিদর্শন থেকে চোখ ফেরায় দর্শকের দিকে: ওয়া মা তুগনিল আয়াতু ওয়ান নুযুরু আন কাওমিল লা ইউমিনূন, যারা ঈমান আনে না, নিদর্শন আর সতর্ককারী তাদের কোনো কাজে আসে না। দুই ভাগের মধ্যে একটা টান আছে। নিদর্শন যদি এমন লোকদের কাজেই না আসে, তাহলে তাদের দেখতে বলা কেন? এখানে পড়া তাফসীরগুলো প্রশ্নটা ঠিক এভাবে তোলে না। তবে দুই ভাগ নিয়ে তারা যা বলে, তাতে উত্তরের অনেকখানি মিলে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Overheard, or Addressed",
+          "bn": "আদেশটা কার কানে গেল"
+        },
+        "p": [
+          {
+            "en": "The commentators do not all have the same listener in view. For at-Tabari and al-Baghawi the order goes to the idolaters who were asking for signs. At-Tabari words it as an open address: look, O people, at the signs in the heavens that show the truth of what I call you to, the oneness of Allah. Al-Qurtubi calls it a command to the disbelievers to take a lesson. The Muyassar has: say, O Messenger, to your people.",
+            "bn": "কাকে দেখতে বলা হচ্ছে, তা নিয়ে সব তাফসীরকারের কথা এক নয়। তাবারী ও বাগাভীর মতে আদেশটা সেই মুশরিকদের জন্য, যারা নিদর্শন চাইছিল। তাবারী সম্বোধনটাও খুলে বলেন: হে লোকেরা, আসমানের সেই নিদর্শনগুলো দেখো, যেগুলো জানিয়ে দেয় আমি তোমাদের যেদিকে ডাকছি তা সত্য, অর্থাৎ আল্লাহর একত্ব। কুরতুবী বলেন, এটা কাফিরদের প্রতি শিক্ষা নেওয়ার আদেশ। মুয়াসসারের ভাষায়: হে রাসূল, আপনার কওমকে বলুন।"
+          },
+          {
+            "en": "Two open it wider. Ibn Kathir says that Allah guides His servants to reflect on His blessings and on what He has created; as-Sa'di, that He calls His servants to look at what is in the heavens and the earth. On the first reading the words answer people who had asked for proof; on the second they are a call to Allah's servants at large. None of these commentators argues against another here, and this article does not choose.",
+            "bn": "দুজন পরিধিটা আরও বড় করেন। ইবন কাসীর বলেন, আল্লাহ তাঁর বান্দাদের পথ দেখাচ্ছেন, যেন তারা তাঁর নিয়ামত আর তাঁর সৃষ্টি নিয়ে চিন্তা করে। সা'দী বলেন, আসমান ও যমীনে যা আছে তা দেখতে তিনি তাঁর বান্দাদের ডাকছেন। প্রথম ব্যাখ্যায় কথাটা প্রমাণ চাওয়া কিছু লোকের জবাব। দ্বিতীয়টিতে তা আল্লাহর বান্দাদের প্রতি সাধারণ ডাক। এখানে কেউ কারও কথা খণ্ডন করেন না, এই লেখাও কোনো একটা বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Enough to Need No Other",
+          "bn": "আর কিছু না চাইলেও চলে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari lists what they are to look at. In the heavens: the sun and the moon, the alternation of night and day, and the rain coming down from its clouds with people's provision. In the earth: its mountains, its splitting open with plants, the food of those who live on it, and the rest of its wonders. In all this, he says, there is for you, if you use your reason and ponder, an admonition and a lesson, and proof that it is the work of One who can have no partner in His dominion and no helper in managing and preserving it.",
+            "bn": "কী কী দেখতে হবে, তাবারী তার তালিকা দেন। আসমানে আছে সূর্য ও চাঁদ, রাত ও দিনের পালাবদল, আর মেঘ থেকে মানুষের রিযিক নিয়ে নেমে আসা বৃষ্টি। যমীনে আছে পাহাড়, গাছপালা বেরোনোর সময় মাটির ফেটে যাওয়া, যমীনবাসীর খাবার, আর বাকি সব বিস্ময়। তিনি বলেন, তোমরা যদি বুদ্ধি খাটাও আর গভীরভাবে ভাবো, তবে এসবে তোমাদের জন্য উপদেশ ও শিক্ষা আছে। আরও আছে এ কথার প্রমাণ যে এ কাজ এমন একজনের, যাঁর রাজত্বে কোনো শরিক থাকতে পারে না, পরিচালনা আর রক্ষণাবেক্ষণে কোনো সাহায্যকারীও নয়।"
+          },
+          {
+            "en": "Then comes the phrase his reading rests on: yughnikum 'amma siwahu mina l-ayat, it spares you the need of any other sign. They were asking for signs, and he answers that what they have is enough, provided they reason and ponder. His verb is also the verse's. He says that these things suffice, yughni; the verse says that signs do not avail, ma tughni, a people who do not believe. That pairing is this article's remark, not his. What is enough for one person is of no use to another.",
+            "bn": "এরপর আসে সেই কথাটা, যার উপর তাঁর ব্যাখ্যা দাঁড়িয়ে: ইউগনীকুম আম্মা সিওয়াহু মিনাল আয়াত, এর বাইরে অন্য কোনো নিদর্শনের দরকার তোমাদের আর থাকে না। তারা নিদর্শন চাইছিল। তাঁর জবাব, যা আছে তা-ই যথেষ্ট, যদি তারা বুদ্ধি খাটায় আর ভাবে। তাঁর ক্রিয়াটি আয়াতেরও ক্রিয়া। তিনি বলেন এগুলো যথেষ্ট হয়, ইউগনী। আয়াত বলে, যারা ঈমান আনে না, নিদর্শন তাদের কাজে আসে না, মা তুগনী। মিলটা এই লেখার চোখে পড়েছে, তাবারী নিজে তা বলেননি। একজনের জন্য যা যথেষ্ট, আরেকজনের তা কোনো কাজেই লাগে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Look That Thinks",
+          "bn": "যে দেখা ভাবতে শেখায়"
+        },
+        "p": [
+          {
+            "en": "What kind of looking is asked for? As-Sa'di answers directly: what is meant is the look of thought, of taking a lesson, of pondering what the heavens and the earth contain, and of seeking insight. The Muyassar does not even use the word look: reflect, it says, and take a lesson from Allah's clear signs there. Al-Qurtubi names where the look should arrive: at the things that have been made, which point to their Maker, whose power is perfect.",
+            "bn": "কেমন দেখা চাওয়া হচ্ছে? সা'দী সোজা উত্তর দেন: এখানে দেখা মানে চিন্তার দেখা, শিক্ষা নেওয়া, আসমান-যমীনে আর তার ভেতরে যা আছে তা নিয়ে গভীরভাবে ভাবা, আর অন্তর্দৃষ্টি খোঁজা। মুয়াসসার তো 'দেখো' শব্দটাই বলে না। বলে, আসমান ও যমীনে আল্লাহর যেসব স্পষ্ট নিদর্শন আছে, তা নিয়ে চিন্তা করো, তা থেকে শিক্ষা নাও। দেখাটা কোথায় গিয়ে পৌঁছাবে, কুরতুবী তা বলে দেন: সৃষ্ট জিনিসগুলোর কাছে, যেগুলো চিনিয়ে দেয় তাদের নির্মাতাকে, যাঁর ক্ষমতা পরিপূর্ণ।"
+          },
+          {
+            "en": "Ibn Kathir too speaks of reflection, tafakkur, where the verse says look. He names what to reflect on: Allah's blessings, and the signs He has created in the heavens and the earth, which he calls dazzling to people of understanding, dhawi l-albab. Al-Baghawi says in three words what there is to find: signs, proofs and lessons. The commentators may differ over who is told to look, but those who describe the looking describe it in much the same way, as thought and the taking of a lesson.",
+            "bn": "আয়াত যেখানে বলছে দেখো, ইবন কাসীরও সেখানে বলেন তাফাক্কুর, অর্থাৎ চিন্তার কথা। কী নিয়ে চিন্তা, তা-ও তিনি বলেন: আল্লাহর নিয়ামত, আর আসমান ও যমীনে তাঁর সৃষ্টি করা নিদর্শন। তাঁর ভাষায়, যাবিল আলবাব অর্থাৎ বোধসম্পন্ন মানুষের কাছে সেসব নিদর্শন চোখ ধাঁধানো। সেখানে কী খুঁজে পাওয়ার আছে, বাগাভী তা তিনটি শব্দে বলেন: নিদর্শন, প্রমাণ ও শিক্ষা। কাকে দেখতে বলা হচ্ছে, তা নিয়ে তাফসীরকারদের কথা আলাদা হতে পারে। কিন্তু দেখাটা কেমন, তা যাঁরা বলেন, তাঁদের কথা প্রায় এক: চিন্তা করা আর শিক্ষা নেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn Kathir's List, Sky to Sea",
+          "bn": "আকাশ থেকে সাগর, লম্বা এক তালিকা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's list is the longest of those read here. In the sky: the bright stars, the sun and the moon, night and day, each passing into the other until this one grows long and that one short, then the other way round; the height of the sky, its breadth, its beauty and its adornment; the rain by which Allah gives life to the earth after its death. On the earth: fruits, crops and flowers of many kinds, animals that differ in shape, colour and use, mountains, plains and deserts, places where people live and places in ruins.",
+            "bn": "এখানে পড়া তালিকাগুলোর মধ্যে ইবন কাসীরেরটাই সবচেয়ে লম্বা। আসমানে আছে উজ্জ্বল তারা, সূর্য ও চাঁদ, আর রাত ও দিন। একটি আরেকটির ভেতরে ঢুকে যায়, কখনো এটা লম্বা হয় ওটা ছোট, কখনো উল্টোটা। আছে আকাশের উচ্চতা, বিস্তার, সৌন্দর্য আর সাজ। আছে বৃষ্টি, যা দিয়ে আল্লাহ মরা যমীনকে জীবন দেন। যমীনে আছে নানা জাতের ফল, ফসল আর ফুল। আছে প্রাণী, যাদের গড়ন, রং আর উপকার আলাদা আলাদা। আছে পাহাড়, সমতল আর মরুভূমি, মানুষের বসতি আর বিরান হয়ে যাওয়া জায়গা।"
+          },
+          {
+            "en": "Last comes the sea, with its wonders and its waves. For all that, he says, it has been made tame for those who travel on it; it carries their ships and runs along with them gently, because the All-Powerful has put it at their service. There the list turns into worship: no god but He, and no lord besides Him. Al-Baghawi's list is shorter: sun, moon and stars above, mountains, seas, rivers and trees below, with 'and others' added to each half.",
+            "bn": "সবশেষে সাগর, তার বিস্ময় আর ঢেউ নিয়ে। তবু, তিনি বলেন, যাত্রীদের জন্য সাগরকে বশ মানানো হয়েছে। সে তাদের জাহাজ বয়ে নেয়, তাদের নিয়ে আলতো করে চলে, কারণ সর্বশক্তিমান তাকে তাদের কাজে লাগিয়ে দিয়েছেন। এখানে এসে তালিকাটা ইবাদতের কথায় গিয়ে মেশে: তিনি ছাড়া কোনো ইলাহ নেই, তিনি ছাড়া কোনো রব নেই। বাগাভীর তালিকা ছোট: উপরে সূর্য, চাঁদ ও তারা, নিচে পাহাড়, সাগর, নদী ও গাছ। দুই ভাগের শেষেই তিনি জুড়ে দেন 'এবং অন্যান্য'।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Denial or Question in Ma Tughni",
+          "bn": "মা তুগনী: অস্বীকৃতি, নাকি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The second half can be heard in two tones. Al-Qurtubi first takes ma as a denial: they will not avail. Then, after 'it is said', he gives the other, a question: what thing do they avail? The Muyassar keeps the denial. Ibn Kathir words it as the question: what do the signs of heaven and earth avail, and the messengers with their signs, arguments and proofs, a people who do not believe? One tone closes the matter. The other leaves the listener to supply the answer.",
+            "bn": "দ্বিতীয় ভাগটা দুই সুরে শোনা যায়। কুরতুবী প্রথমে 'মা' শব্দটাকে না-বাচক ধরেন: কাজে আসবে না। তারপর 'বলা হয়' বলে অন্যটাও আনেন, সেটা প্রশ্ন: কী কাজে আসে? মুয়াসসার না-এর সুরটাই রাখে। ইবন কাসীরের ভাষ্যে আছে প্রশ্ন: আসমান ও যমীনের নিদর্শন, আর রাসূলগণ তাঁদের নিদর্শন, যুক্তি ও প্রমাণ নিয়ে, ঈমান না আনা লোকদের কী কাজে আসে? একটা সুর কথাটা শেষ করে দেয়। অন্যটা উত্তর দেওয়ার ভার ছেড়ে দেয় শ্রোতার উপর।"
+          },
+          {
+            "en": "Two things are said not to avail. The ayat, the signs, are for al-Qurtubi the indications, and for at-Tabari the proofs and lessons. An-nudhur al-Qurtubi explains as the messengers; it is the plural of nadhir, and that, he adds, is the Messenger ﷺ. At-Tabari and the Muyassar say the messengers who warn Allah's servants of His punishment; al-Baghawi says simply the messengers. 54:5 joins the same verb to an-nudhur again.",
+            "bn": "কাজে না আসার কথা বলা হয়েছে দুটি জিনিস নিয়ে। একটি আয়াত, মানে নিদর্শন। কুরতুবীর কাছে তা পথ চেনানো ইঙ্গিত, তাবারীর কাছে প্রমাণ ও শিক্ষা। অন্যটি আন-নুযুর। কুরতুবী বলেন এর মানে রাসূলগণ, শব্দটি নাযীর-এর বহুবচন, আর তিনি হলেন রাসূল ﷺ। তাবারী ও মুয়াসসার বলেন সেই রাসূলগণ, যাঁরা আল্লাহর বান্দাদের তাঁর শাস্তি নিয়ে সতর্ক করেন। বাগাভী শুধু বলেন, রাসূলগণ। ৫৪:৫ আয়াতেও আন-নুযুর এই একই ক্রিয়ার সঙ্গে এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known, Decreed, or Turned Away",
+          "bn": "আগে থেকে জানা, নাকি মুখ ফেরানো"
+        },
+        "p": [
+          {
+            "en": "Who are the people who do not believe? Some of the commentators look to what Allah already knew or decreed. Al-Qurtubi: those of whom it was already in Allah's knowledge that they would not believe. Al-Baghawi: this is about a people whom Allah knew would not believe. At-Tabari: those for whom wretchedness from Allah had gone before, and for whom He had decreed in the Mother of the Book that they are people of the Fire. Others look to what the people did. As-Sa'di and the Muyassar give the same cause: their turning away and their stubbornness.",
+            "bn": "যারা ঈমান আনে না, তারা কারা? কয়েকজন তাফসীরকার তাকান আল্লাহর আগে থেকে জানা বা ফয়সালার দিকে। কুরতুবী: যাদের ব্যাপারে আল্লাহর জ্ঞানে আগেই ছিল যে তারা ঈমান আনবে না। বাগাভী: এটা এমন লোকদের কথা, যাদের ব্যাপারে আল্লাহ জানতেন যে তারা ঈমান আনবে না। তাবারী: যাদের জন্য আল্লাহর পক্ষ থেকে দুর্ভাগ্য আগেই স্থির হয়েছে, আর উম্মুল কিতাবে তিনি ফয়সালা করেছেন যে তারা জাহান্নামী। অন্যরা তাকান লোকগুলোর নিজের আচরণের দিকে। সা'দী ও মুয়াসসার একই কারণ বলেন: তাদের মুখ ফিরিয়ে নেওয়া আর একগুঁয়েমি।"
+          },
+          {
+            "en": "Ibn Kathir explains the verse by another passage, 10:96 and 10:97: those against whom the word of your Lord has become due will not believe, even if every sign should come to them. He adds nothing more here on who they are. The reflection on 10:97 takes up how refusal and the sealing of hearts stand to one another, and this article settles nothing about it. One thing can be said of every comment read here: none of them says that the signs were too few or too weak.",
+            "bn": "ইবন কাসীর আয়াতটি বোঝান আরেক জায়গার আয়াত দিয়ে, ১০:৯৬ ও ১০:৯৭: যাদের ব্যাপারে আপনার রবের কথা অবধারিত হয়ে গেছে, তাদের কাছে প্রত্যেকটি নিদর্শন এলেও তারা ঈমান আনবে না। তারা কারা, তা নিয়ে এখানে তিনি আর কিছু যোগ করেন না। অস্বীকার আর অন্তরে মোহর, এ দুইয়ের সম্পর্ক নিয়ে কথা আছে ১০:৯৭ আয়াতের আলোচনায়। এই লেখা সে প্রশ্নের কোনো মীমাংসা করে না। তবে এখানে পড়া সব তাফসীর নিয়ে একটা কথা বলা যায়: নিদর্শন কম ছিল বা দুর্বল ছিল, এমন কথা কেউ বলেননি।"
+          },
+          {
+            "en": "As-Sa'di also names a different people. In the heavens and the earth there are, he says, signs for a people who believe and lessons for a people who are certain, showing that Allah alone is the One to be worshipped, the Praised, the Lord of majesty and honour. His words li-qawmin yu'minun, for a people who believe, are the verse's own ending without its la, its 'not'; that echo is this article's observation. One sky stands over both peoples. So the command to look is not wasted: there are people whom looking does benefit.",
+            "bn": "সা'দী আরেক দল লোকের কথাও বলেন। তাঁর ভাষায়, আসমান ও যমীনে নিদর্শন আছে ঈমান আনা লোকদের জন্য, শিক্ষা আছে দৃঢ় বিশ্বাসীদের জন্য। এগুলো দেখায় যে একমাত্র আল্লাহই ইবাদতের যোগ্য, প্রশংসিত, মহিমা ও সম্মানের মালিক। তাঁর শব্দ লি-কাওমিন ইউমিনূন, ঈমান আনা লোকদের জন্য, আয়াতের শেষটুকুরই প্রতিধ্বনি, শুধু 'লা' অর্থাৎ 'না' শব্দটা নেই। মিলটা এই লেখার নিজের পর্যবেক্ষণ। একই আকাশ দুই দলের মাথার উপরে। তাই দেখার আদেশ বৃথা নয়। এমন মানুষ আছে, দেখা যাদের কাজে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nobody Is Told Not to Look",
+          "bn": "দেখতে মানা কাউকেই নয়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse, so none is added. The verse speaks of a people who do not believe, and at-Tabari has in view the idolaters of the Prophet's ﷺ own people who were asking for signs. It licenses nothing against any living person or community. No reader knows who 'will not believe'. A relative who doubts, a neighbour of another faith, a friend who no longer prays: the verse does not tell us how their story will end, and gives no permission to call any of them hopeless.",
+            "bn": "এখানে পড়া কোনো তাফসীরই এ আয়াতের সঙ্গে হাদীস জোড়ে না, তাই এখানেও যোগ করা হলো না। আয়াতটি বলছে এমন লোকদের কথা, যারা ঈমান আনে না। তাবারীর সামনে আছে নবী ﷺ-এর নিজের কওমের সেই মুশরিকরা, যারা নিদর্শন চাইছিল। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। কে 'ঈমান আনবে না', কোনো পাঠক তা জানে না। সন্দেহে থাকা আত্মীয়, অন্য ধর্মের প্রতিবেশী, নামাজ ছেড়ে দেওয়া বন্ধু: তাঁদের গল্প কোথায় শেষ হবে, আয়াত তা আমাদের বলে না। তাঁদের কাউকে আশাহীন বলার অনুমতিও দেয় না।"
+          },
+          {
+            "en": "What the Prophet ﷺ was and was not asked to carry is taken up in the reflections on 10:99 and 10:100: he is asked whether he would compel people until they believe, and told that no soul believes except by Allah's leave. Here he is given something to say, and on at-Tabari's reading it is said to the very idolaters who were asking for signs. For someone far from faith our own task can be as modest: point, without contempt, to what Allah has made, and leave the opening of hearts to Him.",
+            "bn": "নবী ﷺ-এর উপর কোন ভার ছিল আর কোনটা ছিল না, সে কথা আছে ১০:৯৯ ও ১০:১০০ আয়াতের আলোচনায়। সেখানে তাঁকে জিজ্ঞেস করা হয়, মুমিন না হওয়া পর্যন্ত আপনি কি মানুষের উপর জোর করবেন? আর জানানো হয়, আল্লাহর অনুমতি ছাড়া কেউ ঈমান আনতে পারে না। এখানে তাঁকে দেওয়া হলো বলার মতো একটা কথা। তাবারীর ব্যাখ্যায় তা বলা হচ্ছে ঠিক সেই মুশরিকদেরই, যারা নিদর্শন চাইছিল। ঈমান থেকে দূরে থাকা কারও জন্য আমাদের কাজটাও এমন ছোট হতে পারে: তুচ্ছ না করে আল্লাহর সৃষ্টির দিকে তাকাতে বলা, আর অন্তর খোলার ভার তাঁর হাতে ছেড়ে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Thing, a Few Minutes",
+          "bn": "একটা জিনিস, কয়েকটা মিনিট"
+        },
+        "p": [
+          {
+            "en": "It is easy to wait for a proof of our own. If only something unmistakable happened, then I would be steady. The verse turns us back to the signs already given. 12:105 speaks of how many signs in the heavens and the earth people pass by, turning away from them. Once today, stand outside without the phone, choose one thing from the lists above, the rain, a tree, the coming night, and stay until the look becomes a thought about the One who made it.",
+            "bn": "নিজের জন্য আলাদা প্রমাণের অপেক্ষায় বসে থাকা সহজ। পরিষ্কার কিছু একটা যদি ঘটত, তাহলেই আমি শক্ত হয়ে দাঁড়াতাম। আয়াতটি আমাদের ফেরায় আগে থেকেই দেওয়া নিদর্শনগুলোর দিকে। ১২:১০৫ আয়াত বলছে, আসমান ও যমীনে কত নিদর্শন, মানুষ মুখ ফিরিয়ে তার পাশ দিয়ে চলে যায়। আজ একবার ফোন রেখে বাইরে দাঁড়ান। উপরের তালিকাগুলো থেকে একটা জিনিস বেছে নিন: বৃষ্টি, কোনো গাছ, কিংবা নেমে আসা রাত। ততক্ষণ থাকুন, যতক্ষণ না দেখাটা তার স্রষ্টাকে নিয়ে ভাবনা হয়ে ওঠে।"
+          },
+          {
+            "en": "A prayer in our own words, not a transmitted one: O Allah, do not let Your signs go to waste on me. Give me eyes that think and a heart that answers, and make me one of the people whom Your signs benefit. Then the questions to carry away. What proof am I still waiting for, and what have I already been shown? When did something Allah made last change what I did next? Whom have I stopped inviting because I decided it was no use?",
+            "bn": "নিজেদের ভাষায় একটা দোয়া, হাদীসে বর্ণিত নয়: হে আল্লাহ, আপনার নিদর্শন আমার বেলায় বৃথা যেতে দেবেন না। আমাকে এমন চোখ দিন যা ভাবে, এমন অন্তর দিন যা সাড়া দেয়। আপনার নিদর্শন যাদের কাজে আসে, আমাকে তাদের একজন করুন। তারপর সঙ্গে নেওয়ার প্রশ্ন। আমি এখনো কোন প্রমাণের অপেক্ষায়, আর কী কী আমাকে আগেই দেখানো হয়েছে? আল্লাহর সৃষ্টির কোনো কিছু দেখে শেষ কবে আমার পরের কাজটা বদলেছে? 'লাভ নেই' ধরে নিয়ে কাকে আমি ডাকা ছেড়ে দিয়েছি?"
+          }
+        ]
+      }
+    ]
+  },
   "10:102": {
     "sections": [
       {

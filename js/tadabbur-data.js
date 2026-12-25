@@ -67567,6 +67567,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Get something ready for the good you intend, and when a good deed grows heavy, ask Allah for help; leave other people's excuses to Him.",
     "lessonBn": "যে ভালো কাজের নিয়ত করেছেন, তার জন্য কিছু একটা গুছিয়ে রাখুন। কাজটা ভারী লাগলে আল্লাহর সাহায্য চান, আর অন্যের ওজরের হিসাব তাঁর হাতে ছেড়ে দিন।"
+  },
+  "10:101": {
+    "reflectionEn": "They wanted a sign, and the answer was: look. Look at what is in the heavens and the earth. They were sent back to the sun, the rain and the mountains, to the night that had covered them all their lives. Then the verse adds something sobering: signs and warners are of no use to a people who do not believe. So the trouble was never a shortage of signs. I know something of that habit. I ask for one more reason, one more reassurance, before I do what I already know is right. Today I can step outside, choose one thing Allah has made, and stay with it until looking turns into thinking, and thinking into an answer.",
+    "reflectionBn": "তারা নিদর্শন চেয়েছিল, আর জবাব এল: দেখো। আসমান ও যমীনে কী আছে, চেয়ে দেখো। তাদের ফেরত পাঠানো হলো সূর্য, বৃষ্টি আর পাহাড়ের কাছে, সেই রাতের কাছে যা সারা জীবন তাদের ঢেকে এসেছে। তারপর আয়াতটি এমন কথা বলে, যা মনকে থমকে দেয়: যারা ঈমান আনে না, নিদর্শন আর সতর্ককারী তাদের কোনো কাজে আসে না। তাহলে নিদর্শনের অভাব কখনোই আসল সমস্যা ছিল না। এই অভ্যাস আমারও কিছুটা চেনা। যা ঠিক বলে আগেই জানি, তা করার আগে আমি আরেকটা কারণ চাই, আরেকটু ভরসা চাই। আজ আমি বাইরে গিয়ে দাঁড়াতে পারি। আল্লাহর বানানো একটা জিনিস বেছে নিয়ে ততক্ষণ তাকিয়ে থাকতে পারি, যতক্ষণ না দেখা থেকে ভাবনা আসে, আর ভাবনা থেকে সাড়া।",
+    "pointsEn": [
+      "What proof am I still waiting for before I obey Allah in something I already know?",
+      "Which of His signs have I walked past this week without giving it a single thought?",
+      "When did I last look at the sky, the rain or a growing thing long enough for it to change my mood or my next act?",
+      "Is there someone I have stopped inviting to good because I decided that nothing would ever reach them?"
+    ],
+    "pointsBn": [
+      "যা আমি আগেই জানি, তাতে আল্লাহর কথা মানার আগে আমি এখনো কোন প্রমাণের অপেক্ষায় আছি?",
+      "এ সপ্তাহে তাঁর কোন নিদর্শনের পাশ দিয়ে আমি একবারও না ভেবে হেঁটে চলে গেছি?",
+      "শেষ কবে আমি আকাশ, বৃষ্টি বা বেড়ে ওঠা কোনো কিছুর দিকে এতক্ষণ তাকিয়েছি যে আমার মন বা পরের কাজটা বদলে গেছে?",
+      "এমন কেউ কি আছে, যাকে আমি ভালোর দিকে ডাকা ছেড়ে দিয়েছি, কারণ ধরে নিয়েছি কোনো কথাই তার কাছে পৌঁছাবে না?"
+    ],
+    "lessonEn": "You do not need one more sign before you answer Allah. Look, with thought, at what He has already placed above you and around you, and let it move you.",
+    "lessonBn": "আল্লাহর ডাকে সাড়া দিতে আরেকটা নিদর্শনের দরকার নেই। আপনার মাথার উপরে আর চারপাশে তিনি যা রেখেছেন, ভেবে দেখুন, আর তা যেন আপনাকে নাড়া দেয়।"
   }
 };
 
