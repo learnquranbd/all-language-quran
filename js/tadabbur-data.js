@@ -65587,6 +65587,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The quiet after a wrong is mercy, not approval. Use the time you have been given to turn back to the Forgiving, before the appointment from which there is no refuge.",
     "lessonBn": "অন্যায়ের পর কিছু না ঘটা আল্লাহর রহমত, তাঁর সম্মতি নয়। যে সময়টুকু পেয়েছেন তা কাজে লাগিয়ে ক্ষমাশীল রবের দিকে ফিরে আসুন, সেই নির্ধারিত সময়ের আগেই, যা থেকে কোনো আশ্রয় নেই।"
+  },
+  "11:101": {
+    "reflectionEn": "They had gods they called on, and what they asked of them was to keep harm away. Then the command of their Lord came, and not one of those gods turned anything back. The verse goes further: the gods did add something to them, and it was ruin. An idol does not have to move to do that. It only has to be trusted in the place that belongs to Allah. And before any of this, Allah says that He did them no wrong. The wrong was theirs, done to their own souls. So I look at my own running. When trouble comes, who hears from me first? And what have I been doing to my own soul without ever calling it a wrong?",
+    "reflectionBn": "তাদের কিছু উপাস্য ছিল, বিপদ ঠেকানোর জন্য তারা তাদের ডাকত। তারপর রবের হুকুম এসে গেল, আর সেই উপাস্যদের একজনও কিছু ফেরাতে পারল না। আয়াত এখানেই থামে না। উপাস্যরা তাদের একটা জিনিস বাড়িয়ে দিয়েছিল, আর তা হলো ধ্বংস। এর জন্য মূর্তির নড়াচড়া লাগে না। আল্লাহর জন্য যে ভরসা, সেটা তার হাতে তুলে দিলেই যথেষ্ট। আর এসব বলার আগেই আল্লাহ জানিয়ে দেন, তিনি তাদের উপর কোনো জুলুম করেননি। জুলুমটা ছিল তাদেরই, নিজেদের উপর। তাই আমি নিজের ছুটে যাওয়ার দিকটা দেখি। বিপদ এলে আমার কথা প্রথমে কে শোনে? আর নিজের উপর কী করে চলেছি, যাকে আজও জুলুম বলে ডাকিনি?",
+    "pointsEn": [
+      "When bad news arrives, whom or what does my heart run to before I have said a word to Allah?",
+      "What am I leaning on today that could turn nothing away if my Lord's command came?",
+      "Where has something I hoped would help me been quietly costing me instead?",
+      "Which habit of mine is a wrong against my own soul, though I only ever call it a weakness?",
+      "When a people is struck by disaster today, do I offer help and prayer, or a verdict that is not mine to give?"
+    ],
+    "pointsBn": [
+      "খারাপ খবর এলে আল্লাহকে কিছু বলার আগেই আমার মন কার কাছে, কিসের কাছে ছুটে যায়?",
+      "আজ আমি এমন কিসের উপর ভর দিয়ে আছি, রবের হুকুম এলে যা কিছুই ঠেকাতে পারবে না?",
+      "যেটা আমার উপকারে আসবে ভেবেছিলাম, সেটা কি চুপচাপ আমারই ক্ষতি করে চলেছে?",
+      "আমার কোন অভ্যাসটা আসলে নিজের উপর জুলুম, অথচ আমি তাকে শুধু দুর্বলতা বলে পাশ কাটাই?",
+      "আজ কোনো জনগোষ্ঠী দুর্যোগে পড়লে আমি কি সাহায্য আর দোয়া নিয়ে দাঁড়াই, নাকি এমন রায় দিই যা দেওয়ার হক আমার নেই?"
+    ],
+    "lessonEn": "Allah wrongs no one. Whatever we trust in His place cannot turn harm away, and the trusting itself adds to our loss. Run to Him first, and stop wronging your own soul.",
+    "lessonBn": "আল্লাহ কারও উপর জুলুম করেন না। তাঁর জায়গায় যার উপরই ভরসা করি, সে বিপদ ঠেকাতে পারে না, উল্টো সেই ভরসাই ক্ষতি বাড়ায়। আগে তাঁর কাছে ছুটুন, আর নিজের উপর জুলুম থামান।"
   }
 };
 

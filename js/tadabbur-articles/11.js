@@ -9127,6 +9127,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:101": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Clauses, Each Saying Not",
+          "bn": "এক আয়াতে তিনটি না"
+        },
+        "p": [
+          {
+            "en": "11:100 has just called the surah's stories the news of the towns, some of them standing and some mown down. This verse says why they ended so. It has twenty-four Arabic words, and two recitation pauses divide it into parts of five, fifteen and four. Each part is built on ma, not. We did not wrong them. Their gods did not avail them. And they did not increase them, except in ruin. The first denial clears Allah of any wrong, the second empties the gods of help, and the third leaves those gods a single effect.",
+            "bn": "১১:১০০ আয়াত সূরার কাহিনিগুলোকে বলেছে জনপদের খবর, যার কিছু এখনো দাঁড়িয়ে, কিছু কাটা ফসলের মতো। এ আয়াত বলছে, শেষটা কেন এমন হলো। আরবিতে শব্দ চব্বিশটি। দুটি থামার চিহ্ন আয়াতটিকে তিন ভাগ করেছে: পাঁচ, পনেরো আর চারটি শব্দে। প্রতিটি ভাগের গোড়ায় আছে মা, অর্থাৎ না। আমি তাদের উপর জুলুম করিনি। তাদের উপাস্যরা তাদের কাজে আসেনি। আর ধ্বংস ছাড়া তারা তাদের কিছুই বাড়ায়নি। প্রথম না জানায়, আল্লাহর দিক থেকে কোনো জুলুম হয়নি। দ্বিতীয়টি জানায়, উপাস্যদের হাতে কোনো সাহায্য ছিল না। তৃতীয়টির পরে সেই উপাস্যদের একটাই ফল বাকি থাকে।"
+          },
+          {
+            "en": "At-Tabari says who is spoken of: the people of these towns, whose news the Prophet ﷺ has just been told. None of the commentaries read here reports an occasion for the verse or attaches a hadith of the Prophet ﷺ to it, so this page quotes none. How the verse sits in the surah's closing summary is told in the reflections on 11:100 and 11:103.",
+            "bn": "কাদের কথা হচ্ছে, তাবারী তা বলে দেন: এই জনপদগুলোর বাসিন্দাদের, যাদের খবর নবী ﷺ-কে এইমাত্র শোনানো হলো। এখানে পড়া কোনো তাফসীরই আয়াতটির শানে নুযূল জানায় না, এর সঙ্গে নবী ﷺ-এর কোনো হাদিসও জোড়ে না। তাই এ পাতায় হাদিস উদ্ধৃত হলো না। সূরার উপসংহারে আয়াতটির জায়গা কোথায়, তা বলা আছে ১১:১০০ আর ১১:১০৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Punishment Not Misplaced",
+          "bn": "শাস্তি বেঠিক জায়গায় পড়েনি"
+        },
+        "p": [
+          {
+            "en": "Wa ma zalamnahum: and We did not wrong them. Al-Qurtubi goes back to the language: the root sense of zulm is putting a thing out of its place. At-Tabari's gloss rests on the same idea. Had Allah punished these people without their deserving it, he writes, He would have put His punishment in other than its place, and that is what the verse denies. It does not say that nothing terrible happened to the towns, only that what happened to them was not misplaced.",
+            "bn": "ওয়া মা যালামনাহুম: আর আমি তাদের উপর জুলুম করিনি। কুরতুবী ফিরে যান ভাষার গোড়ায়: জুলুমের মূল অর্থ কোনো জিনিসকে তার জায়গা ছেড়ে অন্য জায়গায় রাখা। তাবারীর ব্যাখ্যাও দাঁড়িয়ে আছে এই ভাবনার উপর। তিনি লেখেন, প্রাপ্য না হওয়া সত্ত্বেও এদের শাস্তি দিলে আল্লাহর শাস্তি পড়ত এমন জায়গায়, যা তার জায়গা নয়। আয়াত ঠিক এটাই নাকচ করছে। জনপদগুলোর উপর ভয়ংকর কিছু ঘটেনি, আয়াত তা বলে না। বলে, যা ঘটেছে তা বেঠিক জায়গায় পড়েনি।"
+          },
+          {
+            "en": "Then wa lakin zalamu anfusahum: but they wronged themselves. At-Tabari's explanation takes an unexpected turn. By disobeying Allah and disbelieving in Him they made His punishment due, and so, he says, they brought down on themselves what they had no right to bring down on them, and made binding on them what they had no right to make binding. A reader may draw the thought out: my own self is not mine to ruin, and harming it is an injustice like any other.",
+            "bn": "তারপর ওয়ালাকিন যালামূ আনফুসাহুম: বরং তারাই নিজেদের উপর জুলুম করেছে। তাবারীর ব্যাখ্যা এখানে অপ্রত্যাশিত দিকে মোড় নেয়। আল্লাহর নাফরমানি আর কুফর করে তারা তাঁর শাস্তি নিজেদের জন্য অবধারিত করে নিল। এভাবে, তিনি বলেন, তারা নিজেদের উপর এমন জিনিস নামাল যা নামানোর হক তাদের ছিল না, এমন জিনিস অবধারিত করল যা করার হকও ছিল না। পাঠক ভাবনাটা আরেকটু এগিয়ে নিতে পারেন: নিজেকে ধ্বংস করার হক আমার নেই, আর নিজের ক্ষতি করাও আর দশটা জুলুমের মতোই জুলুম।"
+          },
+          {
+            "en": "What was the wrong, by name? Ibn Kathir says denying Allah's messengers and disbelieving in them. Al-Baghawi and al-Qurtubi say disbelief and sin. As-Sa'di lists shirk, disbelief and obstinacy, and al-Muyassar shirk and spreading corruption in the land. The lists overlap more than they differ, though al-Muyassar's second item reaches beyond the soul to the land around it. The verse's opening words return in 43:76, and the reflection there counts their places in the Qur'an.",
+            "bn": "জুলুমটা কী ছিল, নাম ধরে? ইবন কাসীর বলেন, আল্লাহর রাসূলদের মিথ্যাবাদী বলা আর তাঁদের অস্বীকার করা। বাগাভী ও কুরতুবী বলেন, কুফর আর গুনাহ। সাদী বলেন শিরক, কুফর আর একগুঁয়েমি। মুয়াসসার বলে শিরক আর জমিনে ফাসাদ ছড়ানো। তালিকাগুলোর মিল অমিলের চেয়ে বেশি। তবে মুয়াসসারের দ্বিতীয় কথাটি নিজেকে ছাড়িয়ে চারপাশের জমিন পর্যন্ত পৌঁছায়। আয়াতের শুরুর কথাগুলো ৪৩:৭৬ আয়াতে আবার আসে। কুরআনে এগুলো কতবার এসেছে, সেখানকার আলোচনায় তা গোনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gods Who Warded Off Nothing",
+          "bn": "যে উপাস্যরা কিছুই ঠেকায়নি"
+        },
+        "p": [
+          {
+            "en": "Fa-ma aghnat 'anhum alihatuhum: so their gods did not avail them. At-Tabari and al-Qurtubi both explain aghnat as dafa'at, warded off. At-Tabari fills in the rest: when their Lord brought His punishment down on them, the gods kept none of it away and sent none of it back. Ibn Kathir says these gods were the idols and images they used to worship and call on, and that they neither benefited them nor rescued them.",
+            "bn": "ফামা আগনাত আনহুম আলিহাতুহুম: তাদের উপাস্যরা তাদের কাজে আসেনি। তাবারী ও কুরতুবী দুজনেই আগনাত শব্দের অর্থ করেন দাফাআত, ঠেকিয়ে দেওয়া। বাকিটা তাবারী খুলে বলেন: রব যখন তাদের উপর শাস্তি নামালেন, উপাস্যরা তার কিছুই আটকায়নি, কিছুই ফিরিয়েও দেয়নি। ইবন কাসীর বলেন, এরা ছিল তাদের মূর্তি আর প্রতিমা, যাদের তারা ইবাদত করত আর ডাকত। এরা তাদের কোনো উপকার করেনি, উদ্ধারও করেনি।"
+          },
+          {
+            "en": "What had these people been doing with their gods? The verse says yad'una, they call on them. Al-Qurtubi finds something left out here and supplies it: the gods they used to worship, that is, call on. Al-Muyassar makes the request concrete: they used to call on them and ask them to ward off harm. That gloss shows the failure at its sharpest. The one thing they had been asked for, to keep harm away, is the very thing that did not happen.",
+            "bn": "এই উপাস্যদের সঙ্গে তাদের সম্পর্কটা কেমন ছিল? আয়াতের শব্দ ইয়াদঊনা, তারা ডাকে। কুরতুবী মনে করেন, এখানে কিছু কথা উহ্য আছে, আর তিনি তা বসিয়ে দেন: যাদের তারা ইবাদত করত, অর্থাৎ ডাকত। চাওয়াটা কী ছিল, মুয়াসসার তা স্পষ্ট করে: তারা এদের ডাকত আর চাইত যেন এরা ক্ষতি ঠেকিয়ে দেয়। এই ব্যাখ্যায় ব্যর্থতাটা সবচেয়ে তীব্র হয়ে ধরা পড়ে। যে একটি জিনিস তাদের কাছে চাওয়া হতো, ক্ষতি দূরে রাখা, ঠিক সেটিই ঘটল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shelter Tested by the Command",
+          "bn": "হুকুম এলে আশ্রয়ের পরীক্ষা"
+        },
+        "p": [
+          {
+            "en": "Lamma ja'a amru rabbika: when the command of your Lord came. At-Tabari reads the command as His decree that they be punished; it came, the penalty became due, and His anger descended on them. Al-Baghawi says simply, the punishment of your Lord. Ibn Kathir has the command that they be destroyed, and al-Muyassar the command that they be punished. The phrase runs through the surah's stories, and the reflection on 11:76 traces where.",
+            "bn": "লাম্মা জাআ আমরু রাব্বিক: যখন তোমার রবের হুকুম এসে গেল। তাবারীর মতে হুকুম মানে তাদের শাস্তির ফয়সালা। তা এল, শাস্তি তাদের প্রাপ্য হয়ে গেল, তাঁর গজব নেমে এল। বাগাভী এক কথায় বলেন, তোমার রবের শাস্তি। ইবন কাসীরের কথায় এ হলো তাদের ধ্বংসের হুকুম, মুয়াসসারের কথায় তাদের শাস্তির হুকুম। সূরার কাহিনিগুলোতে কথাটি বারবার এসেছে, আর কোথায় কোথায় এসেছে, ১১:৭৬ আয়াতের আলোচনা তা দেখায়।"
+          },
+          {
+            "en": "As-Sa'di hears a general rule in the clause. And so it is, he writes, with everyone who takes refuge in other than Allah: that does not benefit him when hardships descend. His verb is iltaja'a, to take refuge, and it moves the eye from what people worshipped to where they looked for shelter. In easy days a false shelter may never be tested. The verse puts the test at the hour when the command came.",
+            "bn": "সাদী এই বাক্যে এক সাধারণ নিয়ম শোনেন। তিনি লেখেন, আল্লাহ ছাড়া অন্যের কাছে যে-ই আশ্রয় নেয়, তার অবস্থা এমনই: কঠিন সময় নেমে এলে সে আশ্রয় তার উপকারে আসে না। তাঁর ক্রিয়াটি ইলতাজাআ, আশ্রয় নেওয়া। তাতে নজর সরে যায়, মানুষ কার ইবাদত করত সেখান থেকে, কোথায় আশ্রয় খুঁজত সেদিকে। সুখের দিনে মিথ্যা আশ্রয়ের হয়তো পরীক্ষাই হয় না। আয়াত সেই পরীক্ষাটা রাখে ঠিক ওই মুহূর্তে, যখন হুকুম এসে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Idle Gods Add Ruin",
+          "bn": "অক্ষম উপাস্য কীভাবে ধ্বংস বাড়ায়"
+        },
+        "p": [
+          {
+            "en": "Wa ma zaduhum ghayra tatbib: and they did not increase them in anything but ruin. Read straight after the last clause, this is a puzzle. The gods have just been shown to do nothing at all. How can what does nothing add to anyone's loss? At-Tabari and al-Muyassar keep the gods as the subject: their gods increased them only in loss and destruction. Ibn Zayd, in at-Tabari's report, says the same of those they used to worship. None of the three stops to explain how. Others come closer to an answer.",
+            "bn": "ওয়া মা যাদূহুম গাইরা তাতবীব: আর ধ্বংস ছাড়া তারা তাদের কিছুই বাড়ায়নি। আগের কথাটির ঠিক পরে পড়লে এ এক ধাঁধা। এইমাত্র দেখা গেল, উপাস্যরা কিছুই করতে পারে না। যে কিছুই করে না, সে কারও ক্ষতি বাড়ায় কীভাবে? তাবারী ও মুয়াসসার কাজটা উপাস্যদের নামেই রাখেন: উপাস্যরা তাদের শুধু ক্ষতি আর বিনাশই বাড়িয়েছে। তাবারীর আনা বর্ণনায় ইবন যায়দও একই কথা বলেন, যাদের তারা ইবাদত করত তাদের সম্পর্কে। কীভাবে, তা এ তিনজনের কেউ থেমে বোঝান না। অন্যরা উত্তরের আরও কাছে আসেন।"
+          },
+          {
+            "en": "Ibn Kathir answers by cause. The reason for their destruction and ruin, he writes, was only that they followed those gods and worshipped them; through this there struck them what struck them, and by them they lost in this world and the Hereafter. The idols did not need to act. Being followed was enough. Al-Qurtubi answers through the wording. A word is left unsaid, he says: what increased them only in loss was the worship of the idols, and that worship had cost them the reward of the Hereafter.",
+            "bn": "ইবন কাসীর উত্তর দেন কারণ দেখিয়ে। তিনি লেখেন, তাদের ধ্বংস আর বিনাশের কারণ ছিল এটাই যে তারা ওই উপাস্যদের পেছনে চলেছিল, তাদের ইবাদত করেছিল। এতেই তাদের উপর যা আসার তা এসেছে, আর এদের কারণে তারা দুনিয়া ও আখিরাত দুটোই খুইয়েছে। মূর্তির কিছু করার দরকার পড়েনি। তার পেছনে চলাটাই যথেষ্ট ছিল। কুরতুবী উত্তর দেন বাক্যের গড়ন থেকে। তাঁর মতে এখানে একটা শব্দ উহ্য আছে: যা তাদের শুধু ক্ষতিই বাড়িয়েছে, তা হলো মূর্তির ইবাদত। সেই ইবাদতই তাদের আখিরাতের সওয়াব খুইয়ে দিয়েছে।"
+          },
+          {
+            "en": "As-Sa'di looks at it from the side of hope. What came of those gods was loss and ruin, he writes, the opposite of what had crossed their minds. None of these readings argues against another. What such hope sounds like, the Qur'an says elsewhere, and the link is this article's own: people took gods so that they might be helped (36:74), or as a source of honour (19:81). The reflection on 36:74 sets those two side by side and follows the hope to the question asked in 46:28.",
+            "bn": "সাদী দেখেন আশার দিক থেকে। তিনি লেখেন, ওই উপাস্যদের কাছ থেকে এল ক্ষতি আর বিনাশ, তাদের মনে যা এসেছিল তার ঠিক উল্টো। এই পাঠগুলোর কোনোটি অন্যটির বিরুদ্ধে যুক্তি দেয় না। এমন আশা শুনতে কেমন, কুরআন তা অন্যত্র বলে, আর এই যোগসূত্র এ লেখার নিজের: মানুষ উপাস্য ধরেছিল সাহায্য পাওয়ার আশায় (৩৬:৭৪), কিংবা সম্মানের উৎস হিসেবে (১৯:৮১)। ৩৬:৭৪ আয়াতের আলোচনা এ দুটিকে পাশাপাশি রাখে, তারপর সেই আশার পিছু নিয়ে পৌঁছায় ৪৬:২৮ আয়াতের প্রশ্নে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tatbib, and a Poet's Line",
+          "bn": "তাতবীব আর কবির পঙক্তি"
+        },
+        "p": [
+          {
+            "en": "What does tatbib mean? Mujahid and Qatada gloss it as takhsir, bringing to loss, in reports at-Tabari carries with their chains, and Ibn Kathir and al-Qurtubi name the same two men for it. Al-Baghawi gives loss first, then adds with \"it is said\" a second gloss, tadmir, destruction. At-Tabari in his own words joins them, loss, destruction and ruin together, and as-Sa'di pairs loss with ruin.",
+            "bn": "তাতবীব মানে কী? মুজাহিদ ও কাতাদাহ বলেন তাখসীর, ক্ষতিতে ফেলা। তাবারী কথাটি তাঁদের থেকে সনদসহ আনেন, আর ইবন কাসীর ও কুরতুবীও এর জন্য এই দুজনেরই নাম নেন। বাগাভী আগে বলেন ক্ষতি, তারপর 'বলা হয়' কথাটি জুড়ে দ্বিতীয় অর্থ আনেন, তাদমীর, ধ্বংস করা। তাবারী নিজের কথায় সব একসঙ্গে রাখেন: ক্ষতি, ধ্বংস আর বিনাশ। সাদী ক্ষতির পাশে রাখেন বিনাশ।"
+          },
+          {
+            "en": "Al-Qurtubi brings a line from the poet Labid: \"I have worn out, and every possessor of newness returns to wearing out, and that is tatbib\" (our translation). In the line the word belongs to the slow wearing of all that was once new. In the verse it falls on whole towns when the command comes. Al-Qurtubi then glosses the related noun, tabab, as perishing and loss. How it ties to 111:1 and 11:63 is set out in the reflection on 40:37.",
+            "bn": "কুরতুবী কবি লাবীদের একটি পঙক্তি আনেন: \"আমি জীর্ণ হয়ে গেছি, আর নতুনত্বের প্রত্যেক অধিকারীই ফিরে যায় জীর্ণতার দিকে, আর সেটাই তাতবীব\" (আমাদের অনুবাদ)। পঙক্তিতে শব্দটি একদিন যা নতুন ছিল তার ধীরে ধীরে ক্ষয়ে যাওয়ার কথা বলে। আয়াতে তা নেমে আসে গোটা জনপদের উপর, হুকুম আসার সময়। এরপর কুরতুবী একই পরিবারের শব্দ তাবাব-এর অর্থ দেন ধ্বংস আর ক্ষতি। ১১১:১ আর ১১:৬৩ আয়াতের সঙ্গে এর যোগ কোথায়, তা বলা আছে ৪০:৩৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Then the Warning Faces Us",
+          "bn": "সতর্কবাণী এবার আমাদের দিকে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave the verse in the past. It is a report about nations gone before us, he says, yet it is also a warning from Allah to us, this Ummah: if we take the road of those nations in opposing Him and His Messenger, He will take us along their road in punishment. And it is a notice that He wrongs none of His creatures, and that it is the servants who wrong themselves. The \"us\" is at-Tabari's own: he stands among those being warned.",
+            "bn": "তাবারী আয়াতটিকে অতীতে ফেলে রাখেন না। তিনি বলেন, এ আমাদের আগের জাতিগুলোর খবর বটে, তবে আমাদের জন্য, এই উম্মতের জন্য, আল্লাহর পক্ষ থেকে সতর্কবাণীও। তাঁর ও তাঁর রাসূলের বিরোধিতায় আমরা যদি ওই জাতিগুলোর পথে চলি, শাস্তিতেও তিনি আমাদের তাদের পথে নেবেন। সঙ্গে এই ঘোষণাও আছে যে তিনি সৃষ্টির কারও উপর জুলুম করেন না, বান্দারাই নিজেদের উপর জুলুম করে। 'আমাদের' কথাটি তাবারীর নিজের। যাদের সতর্ক করা হচ্ছে, তিনি দাঁড়ান তাদেরই মাঝে।"
+          },
+          {
+            "en": "In support he carries a saying of Ibn Zayd: our Lord gave His creation the reason, i'tadhara ila khalqihi, when He said that He had not wronged them; and Ibn Zayd recites on to the verse's last word. This is not a ruler answering to his subjects. The article itself sets 21:23 beside it: He is not questioned about what He does, while they will be questioned. No one could demand the reason from Him, and He gave it.",
+            "bn": "এর সমর্থনে তিনি ইবন যায়দের একটি কথা আনেন: আমাদের রব তাঁর সৃষ্টিকে কারণটা জানিয়ে দিয়েছেন, ই'তাযারা ইলা খালকিহ, যখন বললেন তিনি তাদের উপর জুলুম করেননি। এরপর ইবন যায়দ আয়াতের শেষ শব্দ পর্যন্ত পড়ে যান। এ কোনো শাসকের প্রজার কাছে জবাবদিহি নয়। এর পাশে এ লেখা নিজে থেকে রাখে ২১:২৩ আয়াত: তিনি যা করেন সে বিষয়ে তাঁকে প্রশ্ন করা হয় না, প্রশ্ন করা হবে তাদেরই। তাঁর কাছে কারণ দাবি করার কেউ নেই, তবু তিনি তা জানিয়েছেন।"
+          },
+          {
+            "en": "The verse describes the people of the ruined towns whose stories the surah has just told, and it licenses nothing against any living person or community. Nor does it let anyone say of a people struck by flood, earthquake or war today that they wronged themselves. The guilt of those towns is known because Allah declared it. About a disaster in our time we have no such word. What we owe the afflicted is help and prayer, and the warning we keep for ourselves.",
+            "bn": "সূরা এইমাত্র যেসব ধ্বংস হওয়া জনপদের কাহিনি বলেছে, আয়াতটি তাদেরই বর্ণনা। জীবিত কোনো মানুষ বা সমাজের বিরুদ্ধে কিছু করার বা বলার অনুমতি এতে নেই। আজ যারা বন্যা, ভূমিকম্প বা যুদ্ধের শিকার, তারা নিজেদের উপর জুলুম করেছে, এমন কথা বলার সুযোগও আয়াত কাউকে দেয় না। ওই জনপদগুলোর অপরাধ জানা যায়, কারণ আল্লাহ নিজে তা জানিয়েছেন। আমাদের সময়ের কোনো দুর্যোগ নিয়ে এমন কোনো কথা আমাদের কাছে নেই। বিপন্ন মানুষের পাওনা আমাদের সাহায্য আর দোয়া। সতর্কবাণীটা থাকুক নিজেদের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Direction of My First Run",
+          "bn": "আমি প্রথমে কোন দিকে ছুটি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's sentence about shelter is worth carrying home. When bad news comes, the heart runs somewhere before the tongue has spoken: to a person with influence, to savings, to a plan. Using such means is not what this verse condemns; it speaks of gods called on besides Allah. But the direction of that first run is worth watching. A means that fails leaves me where I began, in need of Allah. A refuge given His place leaves me further from Him than when I started.",
+            "bn": "আশ্রয় নিয়ে সাদীর কথাটাই সঙ্গে করে নেওয়ার মতো। খারাপ খবর এলে মুখ খোলার আগেই মন কোথাও না কোথাও ছুটে যায়: প্রভাবশালী কারও কাছে, জমানো টাকার কাছে, কোনো পরিকল্পনার কাছে। এসব উপায় কাজে লাগানোকে এ আয়াত দোষ দেয় না। আয়াতের কথা আল্লাহকে বাদ দিয়ে ডাকা উপাস্যদের নিয়ে। তবু প্রথম ছুটটা কোন দিকে, তা খেয়াল রাখার মতো। কোনো উপায় ব্যর্থ হলে আমি আগের জায়গাতেই থাকি, আল্লাহর মুখাপেক্ষী। কিন্তু যে আশ্রয়কে তাঁর জায়গায় বসিয়েছি, তা আমাকে তাঁর কাছ থেকে আগের চেয়েও দূরে সরিয়ে দেয়।"
+          },
+          {
+            "en": "This link too is the article's own: the words of blame here are also words of return. Zalamu anfusahum, they wronged themselves, comes again in 3:135, where it is said of people who, when they wrong themselves, remember Allah, seek forgiveness for their sins and do not knowingly persist. 4:110 makes it a promise: whoever wrongs himself and then seeks Allah's forgiveness will find Him forgiving and merciful. For the towns the words are a verdict, after the command. For a living reader they can still be a confession, before it.",
+            "bn": "এই যোগসূত্রও এ লেখার নিজের: এখানে যা দোষের কথা, তা-ই আবার ফিরে আসার কথা। যালামূ আনফুসাহুম, তারা নিজেদের উপর জুলুম করেছে, কথাটি আবার আসে ৩:১৩৫ আয়াতে। সেখানে এমন মানুষের কথা, যারা নিজেদের উপর জুলুম করে ফেললে আল্লাহকে স্মরণ করে, গুনাহের জন্য মাফ চায়, আর জেনেশুনে তাতে লেগে থাকে না। ৪:১১০ আয়াতে এটি ওয়াদা: যে নিজের উপর জুলুম করে, তারপর আল্লাহর কাছে মাফ চায়, সে তাঁকে ক্ষমাশীল, দয়ালু পাবে। জনপদগুলোর বেলায় কথাটি এসেছে রায় হয়ে, হুকুমের পরে। জীবিত পাঠকের মুখে তা এখনো হতে পারে স্বীকারোক্তি, হুকুমের আগে।"
+          },
+          {
+            "en": "A short prayer in our own words, not a transmitted du'a: O Allah, You wrong no one. Keep us from wronging ourselves, let our first call be to You, and do not leave us leaning on what can turn nothing away. And two questions to keep. What am I counting on this month that could not hold if my Lord's command came? And which wrong against my own soul have I stopped calling by its name?",
+            "bn": "নিজেদের ভাষায় ছোট্ট এক দোয়া, হাদিসে বর্ণিত দোয়া নয়: হে আল্লাহ, আপনি কারও উপর জুলুম করেন না। আমাদের নিজেদের উপর জুলুম করা থেকে বাঁচান। আমাদের প্রথম ডাকটা যেন আপনার কাছেই যায়। যা কিছুই ঠেকাতে পারে না, তার উপর ভর দিয়ে আমাদের ছেড়ে রাখবেন না। আর দুটি প্রশ্ন সঙ্গে থাকুক। এ মাসে আমি এমন কিসের ভরসায় আছি, রবের হুকুম এলে যা টিকবে না? আর নিজের উপর করা কোন জুলুমকে আমি তার আসল নামে ডাকা ছেড়ে দিয়েছি?"
+          }
+        ]
+      }
+    ]
+  },
   "11:103": {
     "sections": [
       {
