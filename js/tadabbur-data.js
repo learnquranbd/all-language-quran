@@ -67207,6 +67207,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Treat every line you write as something that will be read back to you, and use the gift of writing for what is true and useful.",
     "lessonBn": "যা-ই লিখুন, মনে রাখুন একদিন তা আপনাকেই পড়ে শোনানো হতে পারে। লেখার নিয়ামত খরচ করুন সত্য আর উপকারী কথায়।"
+  },
+  "41:26": {
+    "reflectionEn": "A crowd agrees on a plan: do not listen to this Qur'an, make noise over it, and you may win. Look at what the plan gives away. It offers no better word and no reply to what was recited. It rests on one hope, that nobody hears. Had they been sure the recitation was empty, they could have let it run and fade by itself. So their noise was a kind of admission. I am not asked to hunt for their likeness in the people around me. I can ask about my own hearing instead. Which verse do I hurry past? What sound do I reach for when a true word comes close? And if I gave it ten quiet minutes, what might it say to me?",
+    "reflectionBn": "একদল লোক মিলে পরিকল্পনা করছে: এ কুরআন শুনো না, এর উপর শোরগোল তোলো, তাহলে হয়তো জিতে যাবে। পরিকল্পনাটা নিজেই কী ফাঁস করে দেয়, একবার দেখুন। এতে এর চেয়ে ভালো কোনো কথা নেই, যা পড়া হলো তার কোনো জবাবও নেই। ভরসা শুধু একটাই, কেউ যেন না শোনে। তিলাওয়াতটা ফাঁকা, এ বিশ্বাস তাদের থাকলে তারা চলতে দিত, আপনিই মিলিয়ে যেত। তাই তাদের শোরগোলও এক রকম স্বীকারোক্তি। আশপাশের মানুষের মধ্যে তাদের মতো কাউকে খোঁজা আমার কাজ নয়। আমি বরং প্রশ্ন করতে পারি নিজের কানকে। কোন আয়াতটা আমি তাড়াহুড়ো করে পার হয়ে যাই? কোনো সত্য কথা কাছে এলে আমি কোন আওয়াজের দিকে হাত বাড়াই? আর দশটা মিনিট চুপ করে শুনলে সে আমাকে কী বলত?",
+    "pointsEn": [
+      "Is there a verse I know I avoid, and what am I afraid it would ask of me?",
+      "When a true word unsettles me, do I think it through, or change the subject and fill the silence?",
+      "Have I ever made up my mind about someone's words before letting them finish?",
+      "When I disagree with a person, am I trying to answer them, or only to be louder?",
+      "What could I switch off this week so that one recitation gets my whole attention?"
+    ],
+    "pointsBn": [
+      "এমন কোনো আয়াত কি আছে, যা আমি জেনেশুনে এড়িয়ে চলি? সেটি আমার কাছে কী চেয়ে বসবে বলে আমার ভয়?",
+      "সত্য কোনো কথা আমাকে অস্বস্তিতে ফেললে আমি কি তা নিয়ে ভাবি, নাকি প্রসঙ্গ পাল্টে নীরবতাটা ভরে ফেলি?",
+      "কারও কথা শেষ হওয়ার আগেই কি কখনো তার কথা নিয়ে মন ঠিক করে ফেলেছি?",
+      "কারও সঙ্গে দ্বিমত হলে আমি কি তাকে জবাব দিতে চাই, নাকি শুধু গলাটা তার চেয়ে উঁচু করতে চাই?",
+      "এ সপ্তাহে কোন জিনিসটা বন্ধ রাখলে অন্তত একবারের তিলাওয়াত আমার পুরো মনোযোগ পাবে?"
+    ],
+    "lessonEn": "Those who planned to win by noise admitted how strong the Qur'an is once it is heard; give it a full, quiet hearing before anything else in your day speaks over it.",
+    "lessonBn": "শোরগোল করে যারা জিততে চেয়েছিল, তারা মেনেই নিয়েছিল যে কুরআন শোনা হলে তার জোর কত। তাই দিনের অন্য আওয়াজ এসে চাপা দেওয়ার আগে চুপ করে, পুরো মন দিয়ে কুরআন শুনুন।"
   }
 };
 

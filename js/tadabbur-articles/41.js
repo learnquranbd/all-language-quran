@@ -2203,6 +2203,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "41:26": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Plan in Eleven Words",
+          "bn": "এগারো শব্দের পরিকল্পনা"
+        },
+        "p": [
+          {
+            "en": "Wa qala-lladhina kafaru la tasma'u li-hadha-l-Qur'ani wa-lghaw fihi la'allakum taghlibun: and those who disbelieve said, do not listen to this Qur'an, and make noise over it, so that you may overcome. In eleven Arabic words the verse reports a whole plan: two instructions, a refusal and an action, and then the hope that both serve. It adds no comment of its own. The speakers state their strategy themselves, and the answer waits until 41:27.",
+            "bn": "ওয়া কালাল্লাযীনা কাফারূ লা তাসমাঊ লিহাযাল কুরআনি ওয়ালগাও ফীহি লাআল্লাকুম তাগলিবূন: কাফিররা বলল, এ কুরআন শুনো না, এর উপর শোরগোল তোলো, তাহলে হয়তো তোমরা জিতে যাবে। ১১টি আরবি শব্দে ধরা পড়েছে গোটা এক পরিকল্পনা। নির্দেশ দুটি, একটি না শোনার, অন্যটি কিছু করার। তারপর আসে সেই আশা, যার জন্য দুটোই। আয়াতটি নিজের কোনো মন্তব্য জোড়ে না। বক্তারা নিজেদের কৌশল নিজেদের মুখেই বলে দেয়, আর জবাব আসে ৪১:২৭ আয়াতে।"
+          },
+          {
+            "en": "Al-Qurtubi explains how the surah arrives here. After telling of the disbelief of the people of Hud (AS), Salih (AS) and others, Allah tells of the idolaters of Quraysh, that they called the Qur'an a lie and said: do not listen. The verse just before, 41:25, spoke of companions who made wrong look fair. In 41:5 the deniers had said that their ears were heavy and that a screen stood between them and the Prophet ﷺ. Here nobody pleads heavy ears. They tell each other to keep their ears shut.",
+            "bn": "সূরা কীভাবে এখানে এসে পৌঁছাল, কুরতুবী তা বুঝিয়ে দেন। হূদ (আঃ) ও সালিহ (আঃ)-এর কওম এবং অন্যদের কুফরির কথা জানানোর পর আল্লাহ এবার কুরাইশের মুশরিকদের কথা জানাচ্ছেন। তারা কুরআনকে মিথ্যা বলেছে, আর বলেছে: শুনো না। ঠিক আগের আয়াত ৪১:২৫ বলেছিল সেই সঙ্গীদের কথা, যারা মন্দকে সুন্দর করে দেখায়। ৪১:৫ আয়াতে অস্বীকারকারীরা বলেছিল যে তাদের কান ভারী, আর নবী ﷺ ও তাদের মাঝে পর্দা আছে। এখানে কান ভারী হওয়ার অজুহাত কেউ দেয় না। তারা একে অপরকে কান বন্ধ রাখতে বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Gave the Order",
+          "bn": "নির্দেশটা কার মুখে"
+        },
+        "p": [
+          {
+            "en": "Who says this, and to whom? At-Tabari takes the speakers to be the idolaters of Quraysh who disbelieved in Allah and His Messenger, and the listeners to be their allies among the idolaters, who obeyed them. Ibn Kathir and the Muyassar hear something more level: the disbelievers charge each other. Al-Baghawi also names the idolaters of Quraysh, and says that some of them used to instruct others. Qatada, in at-Tabari, speaks more widely: this is the saying of the idolaters of the Arabs.",
+            "bn": "কথাটা কে বলছে, কাকে বলছে? তাবারীর মতে বক্তারা কুরাইশের সেই মুশরিক, যারা আল্লাহ ও তাঁর রাসূলকে অস্বীকার করেছে। আর শ্রোতা তাদের মুশরিক মিত্ররা, যারা তাদের কথা মেনে চলত। ইবন কাসীর ও মুয়াসসারের ব্যাখ্যায় সম্পর্কটা সমানে সমান: কাফিররা একে অপরকে তাগিদ দিচ্ছে। বাগাভীও কুরাইশের মুশরিকদের নাম করেন, আর বলেন, তাদের কেউ কেউ অন্যদের শিখিয়ে দিত। তাবারীর আনা কাতাদার কথাটি আরও ব্যাপক: এ হলো আরবের মুশরিকদের কথা।"
+          },
+          {
+            "en": "When did they turn to this? Al-Qurtubi records a view, without naming who held it, that they did so when the Qur'an had left them unable to answer it. Ma'arif al-Qur'an says something close: when all their efforts to confront the Qur'an had failed, they took to the mischief this verse mentions. On both accounts the noise comes late, once argument has run out. None of the commentaries read here names a particular occasion on which the verse came down.",
+            "bn": "তারা এ পথ ধরল কখন? কুরতুবী কারও নাম না করে একটি মত আনেন: কুরআনের সামনে যখন তারা নিরুত্তর হয়ে গেল, তখন। মাআরিফুল কুরআন কাছাকাছি কথাই বলে: কুরআনের মোকাবিলায় তাদের সব চেষ্টা যখন ব্যর্থ হলো, তখন তারা এ আয়াতে বলা উপদ্রব শুরু করল। দুই ভাষ্যেই শোরগোল আসে শেষে, যুক্তি ফুরিয়ে যাওয়ার পর। এখানে পড়া তাফসীরগুলোর কোনোটিই আয়াতটি নাযিল হওয়ার বিশেষ কোনো উপলক্ষের কথা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Hearing, or Not Obeying",
+          "bn": "না শোনা, নাকি না মানা"
+        },
+        "p": [
+          {
+            "en": "La tasma'u, do not listen. At-Tabari begins with the ear and goes further: do not listen to whoever recites this Qur'an, do not lend him your ears, and do not follow what is in it so as to act on it. As-Sa'di begins with the ears too: turn them away from it, and beware of turning or listening to it, or to him who brought it. In his explanation the ban covers the messenger as well as the message.",
+            "bn": "লা তাসমাঊ, শুনো না। তাবারী শুরু করেন কান দিয়ে, তারপর আরও এগিয়ে যান: কেউ যখন এ কুরআন পড়ে, তার পড়া শুনো না, তার দিকে কান পেতো না, আর এতে যা আছে তার অনুসরণ করে আমল কোরো না। সা'দীও শুরু করেন কান দিয়ে: এ থেকে কান ফিরিয়ে নাও। খবরদার, এর দিকে ফিরো না, এতে কান দিয়ো না, আর যিনি এটি নিয়ে এসেছেন তাঁর কথাতেও না। তাঁর ব্যাখ্যায় নিষেধটা শুধু বাণীর বেলায় নয়, যিনি বাণী এনেছেন তাঁর বেলায়ও।"
+          },
+          {
+            "en": "Others take the verb as obedience. Al-Qurtubi records a view that do not listen means do not obey, supported from Arabic speech: people say sami'tu laka, I heard you, meaning I obeyed you. Ibn Kathir explains it this way, as a charge not to obey the Qur'an or submit to its commands, and he places the refusal to listen in the second phrase, wa-lghaw fihi: when it is recited, do not listen to it.",
+            "bn": "অন্যেরা শোনার কথাটাকে নেন মেনে চলার অর্থে। কুরতুবী একটি মত আনেন যে শুনো না মানে মেনো না। এর সমর্থন আসে আরবি কথাবার্তা থেকে: সামি'তু লাকা, তোমার কথা শুনলাম, বলে বোঝানো হয় তোমার কথা মানলাম। ইবন কাসীর এভাবেই ব্যাখ্যা করেন: তারা একে অপরকে তাগিদ দিল কুরআনের আনুগত্য না করতে, এর হুকুমের সামনে নত না হতে। এরপর না শোনার কথাটা তিনি বসান পরের অংশে, ওয়ালগাও ফীহি-র ব্যাখ্যায়: যখন পড়া হয়, তখন শুনো না।"
+          },
+          {
+            "en": "Ibn 'Abbas (RA), in a report at-Tabari cites, gives the idolaters' words in much this sense: do not follow this Qur'an, and keep your minds turned away from it. The Muyassar keeps both senses together: do not listen to it, do not obey it, do not submit to its commands. The two do meet. Someone whom a command never reaches is never brought to the question of whether to obey it.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর যে বর্ণনা তাবারী এনেছেন, তাতে মুশরিকদের কথাটা আসে অনেকটা এ অর্থেই: এ কুরআনের অনুসরণ কোরো না, মনকে এর থেকে সরিয়ে রাখো। মুয়াসসার দুটি অর্থই একসঙ্গে রাখে: এ কুরআন শুনো না, এর আনুগত্য কোরো না, এর হুকুমের সামনে নত হয়ো না। দুটি অর্থ এক জায়গায় এসে মেলেও। হুকুম যার কানেই পৌঁছায়নি, মানবে কি মানবে না, সে প্রশ্নের সামনে তাকে দাঁড়াতেই হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Noise Was Made Of",
+          "bn": "কী দিয়ে তোলা শোরগোল"
+        },
+        "p": [
+          {
+            "en": "Wa-lghaw fihi, and make noise over it, is where the commentators give the most detail. Mujahid describes what was done: whistling, and jumbled talk directed at the Messenger of Allah ﷺ when he recited. In al-Qurtubi's wording of his report, clapping stands beside the whistling, and the aim is stated: until it becomes laghw, empty noise. In at-Tabari and Ibn Kathir he adds that Quraysh used to do this. The reflection on 41:40 mentions 8:35, which speaks of whistling and clapping at the House.",
+            "bn": "ওয়ালগাও ফীহি, এর উপর শোরগোল তোলো: তাফসীরকারেরা সবচেয়ে বেশি খুঁটিনাটি দেন এখানেই। কী করা হতো, মুজাহিদ তার বর্ণনা দেন: শিস দেওয়া, আর রাসূলুল্লাহ ﷺ কুরআন পড়লে তাঁর দিকে এলোমেলো কথা ছুড়ে দেওয়া। কুরতুবীর আনা ভাষ্যে শিসের পাশে হাততালিও আছে, সঙ্গে উদ্দেশ্যটাও: যাতে সব মিলে লাগও, মানে অর্থহীন শোরগোল হয়ে যায়। তাবারী ও ইবন কাসীরের ভাষ্যে তিনি যোগ করেন, কুরাইশ এমনটা করত। ৪১:৪০ আয়াতের আলোচনায় ৮:৩৫ আয়াতের উল্লেখ আছে, যেখানে বায়তুল্লাহর কাছে শিস আর হাততালির কথা এসেছে।"
+          },
+          {
+            "en": "Al-Qurtubi and Ma'arif al-Qur'an each relay from Ibn 'Abbas (RA) a report about one named man's part in this noise. Neither gives a chain or a grading for it, so it is mentioned here by its topic only, and nothing is built on it. The meaning of the phrase does not hang on it. As-Suddi, in al-Baghawi, explains it directly: shout in his face. The Muyassar gathers the sounds into one line: raise your voices with shouting, whistling and jumbled noise against Muhammad ﷺ when he recites the Qur'an.",
+            "bn": "এই শোরগোলে নির্দিষ্ট একজনের ভূমিকা নিয়ে কুরতুবী ও মাআরিফুল কুরআন দুটিই ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা আনে। কোনোটিতেই এর সনদ বা মান বলা নেই। তাই এখানে শুধু বিষয়টুকু জানানো হলো, এর উপর কিছু দাঁড় করানো হলো না। কথাটার অর্থ বুঝতে ওই বর্ণনা লাগেও না। বাগাভীর আনা সুদ্দীর ব্যাখ্যা সরাসরি: তাঁর মুখের উপর চিৎকার করো। মুয়াসসার আওয়াজগুলো এক বাক্যে জড়ো করে: মুহাম্মদ ﷺ কুরআন পড়লে তাঁর বিরুদ্ধে চিৎকার, শিস আর এলোমেলো শোরগোলে গলা চড়াও।"
+          },
+          {
+            "en": "Others name other kinds of sound. Ad-Dahhak says: talk a great deal, so that what he is saying gets mixed up for him. Al-Baghawi says that some of them would instruct others: when you see Muhammad reciting, oppose him with rajaz verse, poetry and idle talk. In the same commentary Ibn 'Abbas (RA) says simply: raise a clamour over it. What is reported is the plan and the practice. None of these lines says that it ever silenced him.",
+            "bn": "অন্যেরা অন্য রকম আওয়াজের কথা বলেন। দাহহাক বলেন: অনেক কথা বলো, যাতে তিনি যা বলছেন তা তাঁর কাছে গুলিয়ে যায়। বাগাভী বলেন, তাদের কেউ কেউ অন্যদের শিখিয়ে দিত: মুহাম্মদকে পড়তে দেখলে রাজায ছন্দের পদ, কবিতা আর বাজে কথা দিয়ে তাঁর মোকাবিলা করো। একই তাফসীরে ইবন আব্বাস (রাঃ)-এর কথা সংক্ষিপ্ত: এর উপর হইচই তোলো। এসব বর্ণনায় আছে পরিকল্পনা আর তার চর্চার কথা। এতে যে তাঁকে কখনো থামানো গিয়েছিল, তা এর কোনোটিই বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Noise Is Words",
+          "bn": "শোরগোল যখন কথার"
+        },
+        "p": [
+          {
+            "en": "A second group of readings hears an attack more than a din. Al-Qurtubi gives from Abu al-'Aliya, and from Ibn 'Abbas (RA) as well: speak ill of it and find fault with it. Ibn Kathir has find fault with it, again from Ibn 'Abbas, through ad-Dahhak. Qatada says: deny it, disown it and be hostile to it. On this reading their noise needed no raised voice; it was talk meant to lower the Qur'an in people's eyes.",
+            "bn": "আরেক দল ব্যাখ্যায় কথাটা হইচইয়ের চেয়ে বেশি আক্রমণের। কুরতুবী আবুল আলিয়া থেকে, আবার ইবন আব্বাস (রাঃ) থেকেও আনেন: এর বদনাম করো, এর খুঁত ধরো। ইবন কাসীরও দাহহাকের সূত্রে ইবন আব্বাস থেকে আনেন: এর খুঁত ধরো। কাতাদা বলেন: একে অস্বীকার করো, অগ্রাহ্য করো, এর সঙ্গে শত্রুতা করো। এ পাঠে তাদের শোরগোলের জন্য গলা চড়ানোর দরকার ছিল না। তা ছিল মানুষের চোখে কুরআনকে খাটো করার কথা।"
+          },
+          {
+            "en": "Al-Qurtubi also quotes al-Harawi, who passes on a further reading as something said: oppose it with speech that cannot be understood. Then he recalls the meaning of laghw he had given under Surat al-Baqarah: what has no known truth to it and yields nothing. As-Sa'di goes a step further: speech with no benefit in it, but rather harm. The readings differ, yet none of them describes a reply to what the Qur'an says.",
+            "bn": "কুরতুবী আল-হারাভীর কাছ থেকে আরেকটি পাঠ আনেন, যা হারাভী নিজেও আনেন বলা হয়েছে বলে: এমন কথা দিয়ে এর মোকাবিলা করো যা বোঝা যায় না। তারপর কুরতুবী মনে করিয়ে দেন লাগও শব্দের অর্থ, যা তিনি সূরা আল-বাকারার আলোচনায় দিয়েছিলেন: যার কোনো সত্যতা জানা নেই, যা থেকে কিছু পাওয়াও যায় না। সা'দী যান আরও এক ধাপ এগিয়ে: এমন কথা যাতে কোনো উপকার নেই, বরং ক্ষতি আছে। পাঠগুলো আলাদা, কিন্তু কুরআন যা বলছে তার জবাব দেওয়ার কথা এর কোনোটিতেই নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Sets of Ears",
+          "bn": "নিশানায় তিন দলের কান"
+        },
+        "p": [
+          {
+            "en": "Put side by side, these glosses aim the noise at three different hearers. The first is the noise-maker himself. At-Tabari paraphrases: raise a clamour of false talk when you hear its reciter, so that you do not hear it and do not understand what is in it. Ma'mar, in the same commentary, passes on from some he does not name: talk and shout, so that you do not hear it. The shouting works like a hand over the shouter's own ear. The reflection on 71:7 tells of an older people who used their fingers.",
+            "bn": "পাশাপাশি রাখলে দেখা যায়, শোরগোলের নিশানা তিনটি, শ্রোতাও তিন রকম। প্রথম জন শোরগোলকারী নিজেই। তাবারী কথাটা এভাবে বুঝিয়ে দেন: কাউকে এ কুরআন পড়তে শুনলে বাতিল কথায় হইচই তোলো, যাতে তা শুনতে না পাও, এতে কী আছে তা বুঝতেও না পারো। একই তাফসীরে মা'মার নাম না করে কারও কারও কথা আনেন: কথা বলো আর চিৎকার করো, যাতে শুনতে না পাও। এখানে চিৎকার কাজ করে নিজের কানে হাত চাপা দেওয়ার মতো। ৭১:৭ আয়াতের আলোচনায় আছে আরও পুরোনো এক কওমের কথা, যারা কানে দিয়েছিল আঙুল।"
+          },
+          {
+            "en": "The second hearer is the reciter: in ad-Dahhak's gloss, the noise is meant to confuse him in his own recitation. The third is everyone else nearby. At-Tabari, explaining the end of the verse, says that this may turn away whoever wanted to listen. As-Sa'di adds that, as far as they were able, they were to let nobody hold the floor with talk of the Qur'an or recite its words and meanings. He also shows an order in the plan: first avoid it, and if you happen to hear it, talk over it.",
+            "bn": "দ্বিতীয় শ্রোতা তিলাওয়াতকারী নিজে: দাহহাকের ব্যাখ্যায় শোরগোলের উদ্দেশ্য তাঁর পড়া তাঁর কাছেই গুলিয়ে দেওয়া। তৃতীয় দলে আশপাশের বাকি সবাই। তাবারী তাদের কথায় আসেন আয়াতের শেষ অংশ বোঝাতে গিয়ে: এভাবে হয়তো তোমরা ফিরিয়ে দেবে তাকে, যে শুনতে চেয়েছিল। সা'দী যোগ করেন, সাধ্যে কুলালে তারা কাউকে এ কুরআন নিয়ে কথা বলার, এর শব্দ ও অর্থ পড়ে শোনানোর সুযোগ দেবে না। পরিকল্পনার একটা ক্রমও তিনি দেখান: আগে এড়িয়ে চলো, আর ঘটনাক্রমে কানে এসে গেলে তার উপর দিয়ে কথা বলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Winning Meant to Them",
+          "bn": "তাদের কাছে জেতার মানে"
+        },
+        "p": [
+          {
+            "en": "La'allakum taghlibun, so that you may overcome. Overcome whom, and how? At-Tabari reasons step by step. The noise would turn away the person who wanted to listen; not having heard or understood it, he would not follow it; and in that way they would overcome Muhammad ﷺ. This victory happens entirely on the hearer's side. It leaves untouched the question of whether the Qur'an is true, and only keeps people from the place where they could judge.",
+            "bn": "লাআল্লাকুম তাগলিবূন, যাতে তোমরা জিততে পারো। কার উপর জেতা, কীভাবে? তাবারী যুক্তিটা ধাপে ধাপে খুলে দেন। যে শুনতে চেয়েছিল, শোরগোল তাকে ফিরিয়ে দেবে, ফলে সে শুনবে না। না শুনলে, না বুঝলে সে অনুসরণও করবে না। এভাবেই তারা মুহাম্মদ ﷺ-এর উপর জিতে যাবে। তাঁর বর্ণনার এ জয় পুরোটাই ঘটে শ্রোতার দিকে। কুরআন সত্য কি না, সে প্রশ্ন এতে ছোঁয়াই হয় না। মানুষ যেন বিচার করার জায়গা পর্যন্ত না পৌঁছায়, শুধু সেই ব্যবস্থা।"
+          },
+          {
+            "en": "Al-Baghawi puts it briefly: they would overcome Muhammad ﷺ in his recitation. Al-Qurtubi says the same and adds what they wanted to prevent, that it should come into the open and win hearts over. The Muyassar looks to the reciter: they would overcome him, so that he gave up reciting and they triumphed over him. Every version depends on the Qur'an going unheard.",
+            "bn": "বাগাভী বলেন সংক্ষেপে: তারা মুহাম্মদ ﷺ-এর তিলাওয়াতের উপর জিতে যাবে। কুরতুবীও তা-ই বলেন, সঙ্গে জানান তারা কী ঠেকাতে চেয়েছিল: কুরআন যেন প্রকাশ্যে না আসে, মানুষের মন টেনে না নেয়। মুয়াসসারের চোখ তিলাওয়াতকারীর দিকে: তারা তাঁর উপর জিতবে, তিনি পড়া ছেড়ে দেবেন, আর বিজয় হবে তাদের। সব ভাষ্যের ভরসা এক জায়গায়: কুরআন যেন শোনা না হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Testimony From the Other Side",
+          "bn": "প্রতিপক্ষের মুখের সাক্ষ্য"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di stops at this last phrase and turns it round. This, he says, is testimony from the enemies, and the clearest truth is the one to which enemies have testified. They did not judge that they could overcome the one who brought the truth except in one condition: when people turn away from it and urge each other to do so.",
+            "bn": "সা'দী থামেন এই শেষ অংশে, আর কথাটাকে উল্টে ধরেন। তিনি বলেন, এ হলো শত্রুর মুখের সাক্ষ্য, আর সবচেয়ে স্পষ্ট সত্য সেটাই, যার সাক্ষ্য শত্রুরাও দেয়। সত্য নিয়ে যিনি এসেছেন তাঁর উপর জেতার একটাই অবস্থা তারা দেখেছে: মানুষ যখন সত্য থেকে মুখ ফিরিয়ে নেয়, আর একে অপরকে সে তাগিদ দেয়।"
+          },
+          {
+            "en": "He then spells out what their words imply. If they did not make noise over it, but listened to it and gave it their minds, they would not overcome. His reason is short: the truth prevails and is not prevailed over, and this is known to the people of truth and to its enemies alike. So a sentence meant as a plan of battle carries an admission inside it.",
+            "bn": "তাদের কথার ভেতরের অর্থ এরপর তিনি খুলে বলেন। তারা যদি শোরগোল না করত, বরং শুনত, মন ঢেলে দিত, তাহলে জিততে পারত না। কারণটা তিনি দেন ছোট্ট কথায়: সত্য বিজয়ী, তাকে হারানো যায় না। সত্যের পক্ষের লোক তা জানে, সত্যের শত্রুরাও জানে। তাই যে কথা বলা হয়েছিল লড়াইয়ের কৌশল হিসেবে, তার ভেতরেই রয়ে গেছে এক স্বীকারোক্তি।"
+          },
+          {
+            "en": "This sits well with the view al-Qurtubi records, that they did this when the Qur'an had left them without an answer. People rarely organise against a sound they believe to be empty; they let it finish and forget it. And there is a test here open to every reader. The way to weigh this Book is the very thing its opponents warned against: to listen to it with the mind present.",
+            "bn": "কুরতুবীর আনা একটি মত ছিল, কুরআনের সামনে নিরুত্তর হয়েই তারা এ পথ ধরেছিল। সা'দীর কথা তার সঙ্গে মিলে যায়। যে আওয়াজকে মানুষ ফাঁকা ভাবে, তার বিরুদ্ধে সাধারণত দল বাঁধে না। শেষ হতে দেয়, তারপর ভুলে যায়। আর প্রত্যেক পাঠকের জন্য এখানে আছে যাচাইয়ের একটা পথ। এ কিতাবকে ওজন করার উপায় ঠিক সেটাই, যা থেকে এর বিরোধীরা মানুষকে সাবধান করেছিল: মন হাজির রেখে শোনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Giving It a Full Hearing",
+          "bn": "পুরোটা মন দিয়ে শোনা"
+        },
+        "p": [
+          {
+            "en": "The speakers in this verse are the idolaters of that time, and the noise it reports was made on purpose, to drown a recitation out. The verse describes them and licenses nothing against any living person or community. Nobody may pin it on someone whose mind wanders, who talks while a recitation is playing, or who asks hard questions about the Qur'an. A question is no part of this noise, because it waits for an answer. The answer to these speakers is Allah's own, in 41:27 and 41:28.",
+            "bn": "এ আয়াতের বক্তারা সে যুগের মুশরিক, আর যে শোরগোলের কথা এখানে আছে, তা তোলা হয়েছিল ইচ্ছা করে, তিলাওয়াত চাপা দিতে। আয়াতটি তাদেরই বর্ণনা দেয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। যার মন অন্য দিকে চলে যায়, তিলাওয়াত চলার সময় যে কথা বলে, কিংবা কুরআন নিয়ে যে কঠিন প্রশ্ন করে, তার গায়ে এ আয়াত সেঁটে দেওয়ার অধিকার কারও নেই। প্রশ্ন এ শোরগোলের অংশ নয়, কারণ প্রশ্ন জবাবের অপেক্ষা করে। এই বক্তাদের জবাব আল্লাহ নিজেই দেন, ৪১:২৭ ও ৪১:২৮ আয়াতে।"
+          },
+          {
+            "en": "Ibn Kathir sets beside their plan what Allah commanded the believers, in 7:204: when the Qur'an is recited, listen to it and be silent, so that you may be shown mercy. Read together, the two verses answer each other clause by clause, though this comparison is the article's own. They said do not listen; the believers are told to listen. They said make noise; the believers are told to be silent. They hoped to overcome, la'allakum taghlibun; the believers hope for mercy, la'allakum turhamun. The reflection on 41:28 takes up the duty of listening.",
+            "bn": "ইবন কাসীর তাদের পরিকল্পনার পাশে রাখেন মুমিনদের প্রতি আল্লাহর হুকুম, ৭:২০৪ আয়াত: কুরআন পড়া হলে মন দিয়ে শোনো, চুপ থাকো, যাতে তোমাদের উপর রহম করা হয়। দুটি আয়াত পাশাপাশি পড়লে দেখা যায়, একটির প্রতিটি অংশের জবাব আছে অন্যটিতে। তুলনাটি অবশ্য এ লেখার নিজের। তারা বলেছিল শুনো না, মুমিনদের বলা হলো শোনো। তারা বলেছিল শোরগোল তোলো, মুমিনদের বলা হলো চুপ থাকো। তাদের আশা ছিল জেতার, লাআল্লাকুম তাগলিবূন। মুমিনদের আশা রহমতের, লাআল্লাকুম তুরহামূন। শোনার দায়িত্বের কথা আছে ৪১:২৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse, so none is quoted. What it leaves a reader is practical. Choose a short passage and a quiet quarter of an hour, put away whatever usually talks over it, and hear it to the end with the meaning in front of you. In 25:30 the Messenger ﷺ complains that his people have taken this Qur'an as a thing abandoned, and the reflection on 25:31 speaks of that complaint. Listening with the mind present is a small answer to it, open to anyone today.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস জোড়ে না, তাই কোনো হাদীস আনা হলো না। পাঠকের জন্য আয়াতটি রেখে যায় হাতে-কলমে করার মতো একটা কাজ। ছোট একটা অংশ আর নিরিবিলি পনেরো মিনিট বেছে নিন। যা সাধারণত এর উপর দিয়ে কথা বলে, তা সরিয়ে রাখুন। তারপর অর্থ সামনে রেখে শেষ পর্যন্ত শুনুন। ২৫:৩০ আয়াতে রাসূল ﷺ অভিযোগ করেন, তাঁর কওম এ কুরআনকে পরিত্যক্ত জিনিস বানিয়ে রেখেছে। সে অভিযোগের কথা আছে ২৫:৩১ আয়াতের আলোচনায়। মন হাজির রেখে শোনা তার ছোট্ট এক জবাব, আর তা আজই যে কেউ দিতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "41:28": {
     "sections": [
       {
