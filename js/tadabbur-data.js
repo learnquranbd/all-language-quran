@@ -65409,6 +65409,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Receive what reaches you as sent by Allah's command, ask Him for it and not the carriers, and when something is yours to divide, give each person their full share.",
     "lessonBn": "যা আপনার কাছে আসে, তা আল্লাহর হুকুমে পাঠানো বলে গ্রহণ করুন। চাইবেন তাঁরই কাছে, বাহকের কাছে নয়। আর ভাগ করার দায়িত্ব আপনার হাতে এলে প্রত্যেককে তার পুরো পাওনা দিন।"
+  },
+  "17:100": {
+    "reflectionEn": "If you owned the treasuries of my Lord's mercy, you would still hold back, afraid of spending. I would like to think otherwise. When there is more, I tell myself, I will give more. This verse puts everything in my hands, stores that never empty, and finds my fingers closed as before. The fear was never about the amount; it came with me. Only Allah gives without needing any of it Himself and without any dread of its running out. So I can stop waiting for plenty to make me generous. What is in my hand today, small as it is? Who could use a part of it? And what am I really afraid would happen if I let it go?",
+    "reflectionBn": "আমার রবের রহমতের ভান্ডার তোমাদের হাতে থাকলেও তোমরা খরচের ভয়ে তা আটকে রাখতে। আমার ভাবতে ভালো লাগে, আমি অন্যরকম হতাম। নিজেকে বলি, হাতে আরও এলে আরও দেব। এ আয়াত আমার হাতে সবকিছুই তুলে দেয়, এমন ভান্ডার যা কখনো খালি হয় না। তারপর দেখায়, মুঠো আগের মতোই বন্ধ। ভয়টা তাহলে পরিমাণ নিয়ে ছিল না, ভয়টা আমার সঙ্গেই এসেছে। কেবল আল্লাহই এমনভাবে দেন যে তাতে তাঁর নিজের কোনো প্রয়োজন নেই, ফুরিয়ে যাওয়ার ভয়ও নেই। তাই প্রাচুর্য এসে আমাকে দানশীল বানাবে, এ অপেক্ষা এবার থাক। আজ আমার হাতে কী আছে, যত অল্পই হোক? তার একটু অংশ কার কাজে লাগত? আর ছেড়ে দিলে ঠিক কী হয়ে যাবে বলে আমি ভয় পাচ্ছি?",
+    "pointsEn": [
+      "What have I promised to give once I have more, and could I give a small part of it this week?",
+      "When I hold something back, is it for a real need at home, or out of a fear that no amount would settle?",
+      "What besides money do I guard as though it would run out: my time, my knowledge, a word of praise?",
+      "When did I last call someone tight-fisted without knowing what they were keeping it for?",
+      "What would change in my giving if I truly believed that Allah's stores never empty?"
+    ],
+    "pointsBn": [
+      "হাতে আরও এলে দেব বলে কী কথা দিয়ে রেখেছি? তার ছোট একটা অংশ কি এ সপ্তাহেই দিতে পারি?",
+      "কিছু আটকে রাখলে তা কি ঘরের সত্যিকার প্রয়োজনে, নাকি এমন এক ভয়ে যা কোনো পরিমাণেই কাটবে না?",
+      "টাকা ছাড়া আর কী আমি এমনভাবে আগলে রাখি যেন ফুরিয়ে যাবে: আমার সময়, আমার জানা কথা, একটু প্রশংসা?",
+      "শেষ কবে কাউকে কৃপণ বলেছি, অথচ জানতাম না সে কীসের জন্য তা রেখে দিচ্ছে?",
+      "আল্লাহর ভান্ডার কখনো খালি হয় না, এ কথা মন থেকে বিশ্বাস করলে আমার দেওয়ার ধরনে কী বদলাত?"
+    ],
+    "lessonEn": "The fear that closes a hand would outlive even endless treasure. Open yours now, with the little you hold, and ask the One whose stores never run out.",
+    "lessonBn": "যে ভয়ে মুঠো বন্ধ হয়, অফুরন্ত ভান্ডার পেলেও সে ভয় কাটত না। তাই হাতে যা অল্প আছে তা থেকেই এখন দিন, আর চান তাঁর কাছে যাঁর ভান্ডার কখনো ফুরায় না।"
   }
 };
 

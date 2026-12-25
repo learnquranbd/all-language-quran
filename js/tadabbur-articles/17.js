@@ -8939,6 +8939,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:100": {
+    "sections": [
+      {
+        "h": {
+          "en": "Suppose the Stores Were Yours",
+          "bn": "ধরুন, ভান্ডার আপনাদেরই"
+        },
+        "p": [
+          {
+            "en": "Qul law antum tamlikuna khaza'ina rahmati rabbi: say, if you owned the treasuries of my Lord's mercy, you would then hold back for fear of spending; and man is ever tight-fisted. The verse is fourteen words long in Arabic. It grants its listeners something they do not have, stores wider than any fortune, and then tells them what they would do with it. No theft is charged here, and no lie. The verse looks at a hand and says that filling it would not open it.",
+            "bn": "কুল লাও আনতুম তামলিকূনা খাযাইনা রাহমাতি রাব্বী: বলুন, আমার রবের রহমতের ভান্ডারের মালিক যদি তোমরা হতে, তবু খরচের ভয়ে তোমরা তা আটকে রাখতে; মানুষ তো বড়ই হাত-চাপা। আরবিতে আয়াতটি চৌদ্দ শব্দের। শ্রোতাদের হাতে যা নেই, আয়াতটি তা-ই ধরে নিতে বলে: যেকোনো সম্পদের চেয়ে বড় এক ভান্ডার। তারপর জানিয়ে দেয়, পেলে তারা কী করত। এখানে চুরির অভিযোগ নেই, মিথ্যারও নেই। আয়াতটি একটি হাতের দিকে তাকায় আর বলে, ভরে দিলেও এ হাত খুলত না।"
+          },
+          {
+            "en": "Who is listening? At-Tabari and al-Muyassar have the Prophet ﷺ say this to the idolaters, though at-Tabari's paraphrase still calls them ayyuha an-nas, O people, and Ibn Kathir's does the same. The line comes late in a long exchange in Makkah: the demands that begin at 17:90, the doubt in 17:98 about being raised again, and the reply in 17:99 that the Maker of the heavens and the earth can create their like. After it, 17:101 turns to Musa (AS). None of the commentaries read here attaches a separate report of its occasion.",
+            "bn": "কথাটা কাদের বলা হচ্ছে? তাবারী ও মুয়াসসারের ব্যাখ্যায় নবী ﷺ এ কথা বলছেন মুশরিকদের। তবে তাবারীর ব্যাখ্যাতেও সম্বোধনটা আইয়ুহান নাস, হে মানুষ; ইবন কাসীরের ব্যাখ্যাতেও তা-ই। আয়াতটি এসেছে মক্কার এক দীর্ঘ কথোপকথনের শেষ দিকে। আগে আছে ১৭:৯০ থেকে শুরু হওয়া দাবিগুলো, ১৭:৯৮ আয়াতে আবার জীবিত হওয়া নিয়ে সন্দেহ, আর ১৭:৯৯ আয়াতের জবাব: যিনি আসমান ও জমিন বানিয়েছেন, তিনি তাদের মতো আবারও সৃষ্টি করতে পারেন। এরপর ১৭:১০১ চলে যায় মূসা (আঃ)-এর কথায়। এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের আলাদা কোনো শানে নুযূল আনেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Stores Contain",
+          "bn": "ভান্ডারে কী আছে"
+        },
+        "p": [
+          {
+            "en": "What is the mercy that is stored? At-Tabari answers that rahma in this place means wealth, and reads the phrase as the treasuries of my Lord's possessions. Al-Qurtubi has the treasuries of provision, then reports a second view, the treasuries of blessings, and remarks that this is wider. Al-Baghawi gives the same two in the other order: my Lord's blessing, or, it is said, my Lord's provision. Ma'arif al-Qur'an says commentators generally take it as wealth. As-Sa'di and al-Muyassar describe the stores instead: they neither run out nor perish.",
+            "bn": "ভান্ডারে জমা এই রহমত আসলে কী? তাবারী বলেন, এ জায়গায় রহমত মানে সম্পদ; কথাটাকে তিনি পড়েন আমার রবের মালিকানার ভান্ডার হিসেবে। কুরতুবী বলেন রিজিকের ভান্ডার। তারপর আরেকটি মত আনেন, নেয়ামতের ভান্ডার, আর মন্তব্য করেন যে এ অর্থ আরও ব্যাপক। বাগাভী একই দুটি অর্থ আনেন উল্টো ক্রমে: আমার রবের নেয়ামত, আর বলা হয়, আমার রবের রিজিক। মাআরিফুল কুরআন বলে, তাফসীরকারেরা সাধারণভাবে একে সম্পদ অর্থেই নেন। সা'দী ও মুয়াসসার বরং ভান্ডারের পরিচয় দেন: তা ফুরায় না, শেষও হয় না।"
+          },
+          {
+            "en": "Ma'arif also passes on another reading, from Ashraf Ali Thanawi's Bayan al-Qur'an: the mercy is prophethood, a sense it compares with 43:32, where the deniers are asked whether it is they who share out their Lord's mercy. On that reading the verse tells them that if the office were theirs to award, they would never give it to anyone. The reflections on 38:9 and 43:32 set out these two senses, bounty and prophethood, at length. Here most of the commentaries stay with wealth and provision, and they explain the fear of spending in those terms.",
+            "bn": "মাআরিফ আরেকটি ব্যাখ্যাও তুলে ধরে, আশরাফ আলী থানভীর বায়ানুল কুরআন থেকে: এ রহমত হলো নবুয়ত। মাআরিফ এ অর্থকে মেলায় ৪৩:৩২ আয়াতের সঙ্গে, যেখানে অস্বীকারকারীদের জিজ্ঞেস করা হয়, তাদের রবের রহমত কি তারাই ভাগ করে দেয়? এ ব্যাখ্যায় আয়াতটি তাদের বলছে, নবুয়ত দেওয়ার ভার তোমাদের হাতে থাকলে তোমরা কাউকেই তা দিতে না। অনুগ্রহ আর নবুয়ত, এই দুই অর্থের বিস্তারিত আলোচনা আছে ৩৮:৯ ও ৪৩:৩২ আয়াতের লেখায়। এ আয়াতে বেশির ভাগ তাফসীর সম্পদ ও রিজিকের অর্থেই থাকে, আর খরচের ভয়কেও সেভাবেই বোঝায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fear of Want, or of Emptying",
+          "bn": "অভাবের ভয়, না ফুরানোর ভয়"
+        },
+        "p": [
+          {
+            "en": "Khashyat al-infaq looks simple, fear of spending, yet the early readers heard something further along in it. Ibn 'Abbas says poverty, and Qatada says fear of want; at-Tabari carries both. Al-Qurtubi gives the language behind this: the Arabs use anfaqa, like asrama, a'dama and aqtara, of a man whose wealth has dwindled. Al-Baghawi says the same of anfaqa and glosses it with amlaqa, from the root of imlaq, the want that parents dreaded in 17:31. On this reading the verse names what the miser sees at the end of the road: himself, with nothing.",
+            "bn": "খাশইয়াতাল ইনফাক, শুনতে সোজা: খরচের ভয়। কিন্তু প্রথম যুগের ব্যাখ্যাকারেরা এর মধ্যে আরও দূরের একটা জিনিস শুনেছেন। ইবন আব্বাস বলেন দারিদ্র্য, কাতাদা বলেন অভাবের ভয়; দুটি কথাই তাবারী এনেছেন। কুরতুবী এর পেছনের ভাষাটা দেখান: যার সম্পদ কমে গেছে তার বেলায় আরবরা বলে আনফাকা, যেমন বলে আসরামা, আ'দামা ও আকতারা। বাগাভীও আনফাকার এ অর্থ দেন আর প্রতিশব্দ হিসেবে আনেন আমলাকা। ১৭:৩১ আয়াতে বাবা-মায়েরা যে ইমলাকের, মানে অভাবের, ভয় করত, এটি সেই একই মূলের শব্দ। এ ব্যাখ্যায় কৃপণ পথের শেষে যা দেখে, আয়াতটি তারই নাম বলে: সে নিজে, একেবারে খালি হাতে।"
+          },
+          {
+            "en": "Al-Baghawi reports two more readings. One is fear of the store running out, since nafaqa is said of a thing that is gone. The other keeps infaq as spending: you would hold back from spending, for fear of poverty. As-Sa'di takes the running out. Al-Muyassar joins the two, fear that the stores would be used up and leave you poor, and Ibn Kathir explains the poverty named by Ibn 'Abbas and Qatada in much the same way. The readings differ over which word carries the dread. None of them doubts that the dread is there.",
+            "bn": "বাগাভী আরও দুটি ব্যাখ্যা আনেন। একটি হলো ভান্ডার ফুরিয়ে যাওয়ার ভয়, কারণ কোনো জিনিস শেষ হয়ে গেলে বলা হয় নাফাকা। অন্যটিতে ইনফাক মানে খরচই থাকে: দারিদ্র্যের ভয়ে তোমরা খরচ করা থেকে হাত গুটিয়ে রাখতে। সা'দী নেন ফুরিয়ে যাওয়ার অর্থ। মুয়াসসার দুটিকে মিলিয়ে দেয়: ভান্ডার শেষ হয়ে তোমরা গরিব হয়ে পড়বে, এই ভয়। ইবন আব্বাস ও কাতাদার বলা দারিদ্র্যকে ইবন কাসীরও প্রায় এভাবেই বোঝান। কোন শব্দটি ভয়ের কথা বইছে, তা নিয়ে ব্যাখ্যাগুলো আলাদা। ভয়টা যে আছে, তা নিয়ে কারও সন্দেহ নেই।"
+          },
+          {
+            "en": "The strange part is what they would be afraid for. Ordinary worry about money has some sense in it, because ordinary money does end. Ibn Kathir points out that these treasuries never empty and never run out, and the fear would be there all the same. As-Sa'di puts it more strongly: it is impossible for Allah's treasuries to be exhausted, but man is stamped with shuhh and bukhl, greed and miserliness. So the fear does not come from counting the store. The owner would bring it in with him.",
+            "bn": "অবাক করার বিষয় হলো, ভয়টা কীসের জন্য। টাকাপয়সা নিয়ে সাধারণ দুশ্চিন্তার একটা যুক্তি আছে, কারণ সাধারণ টাকাপয়সা একদিন ফুরায়। ইবন কাসীর ধরিয়ে দেন, এ ভান্ডার কখনো খালি হয় না, কখনো শেষ হয় না, তবু ভয়টা থাকত। সা'দী আরও জোর দিয়ে বলেন: আল্লাহর ভান্ডার ফুরিয়ে যাওয়া অসম্ভব, কিন্তু মানুষের স্বভাবেই গেঁথে আছে শুহ্হ ও বুখল, লোভ আর কৃপণতা। তার মানে ভান্ডার গুনে গুনে এ ভয় জন্মায় না। মালিক নিজেই তা সঙ্গে করে নিয়ে ঢুকত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Spring Had Come",
+          "bn": "ঝরনা যদি সত্যিই বইত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi hears the verse as a reply. In 17:90 the deniers of Makkah had said they would not believe until a spring burst from the ground for them, and he supplies the thought behind it: so that we may live in plenty. The answer, as he words it, is that if you did have plenty, you would be miserly still. The demand itself, and why such signs were held back, belong to the reflection on 17:90. What this verse adds is a look past the miracle, at the day after it.",
+            "bn": "কুরতুবীর মতে আয়াতটি একটি জবাব। ১৭:৯০ আয়াতে মক্কার অস্বীকারকারীরা বলেছিল, মাটি ফুঁড়ে আমাদের জন্য ঝরনা না বইয়ে দিলে আমরা ঈমান আনব না। এর পেছনের ভাবনাটা কুরতুবী জুড়ে দেন: যাতে আমরা সচ্ছল জীবন কাটাতে পারি। আর জবাবটা তাঁর কথায় এ রকম: সচ্ছলতা পেলেও তোমরা কৃপণই থাকতে। দাবিটির কথা, আর এমন নিদর্শন কেন পাঠানো হয়নি, সে আলোচনা আছে ১৭:৯০ আয়াতের লেখায়। এ আয়াত যা যোগ করে তা হলো মুজিযার পরের দিনটার দিকে একবার তাকানো।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an follows that day through. If they asked in order to test his truthfulness, the Qur'an was already proof enough. If they asked for the good of their town, the treasure would not have reached the townspeople. Whoever got hold of it would have sat on it, afraid of its leaving his hands, and a few rich men of Makkah would have grown richer while everyone else gained nothing. Ma'arif says most commentators take the verse in this sense. It speaks of that town and those demands, and this reflection leaves it there.",
+            "bn": "মাআরিফুল কুরআন সেই পরের দিনটার হিসাব করে দেখায়। তারা যদি তাঁর সত্যতা যাচাই করতে চেয়ে থাকে, তবে কুরআনই যথেষ্ট প্রমাণ ছিল। আর যদি নিজেদের শহরের ভালোর জন্য চেয়ে থাকে, তবে সেই ধন শহরের মানুষের কাছে পৌঁছাত না। যার হাতে পড়ত, সে হাতছাড়া হওয়ার ভয়ে তার উপর চেপে বসে থাকত। মক্কার গুটিকয় ধনী আরও ধনী হতো, বাকিরা কিছুই পেত না। মাআরিফ বলে, বেশির ভাগ তাফসীরকার আয়াতটিকে এ অর্থেই নিয়েছেন। কথাটা সেই শহর আর সেই দাবিগুলো নিয়ে, আর এ লেখাও সেখানেই থামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two States Allah Is Above",
+          "bn": "যে দুই অবস্থার ঊর্ধ্বে আল্লাহ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then relays another way to read the line, and it moves from the deniers to every creature. If any created being owned Allah's treasuries, he would not be as generous with them as Allah is, for two reasons. First, he would have to keep some back for his own upkeep and for whatever serves his benefit. Second, he would fear poverty and dread having nothing. Allah, in His generosity, is exalted above both of these states.",
+            "bn": "এরপর কুরতুবী আয়াতটি পড়ার আরেকটি পথ দেখান, যেখানে কথাটা অস্বীকারকারীদের ছাড়িয়ে সব সৃষ্টির উপর গিয়ে পড়ে। কোনো সৃষ্টি যদি আল্লাহর ভান্ডারের মালিক হতো, সে আল্লাহর মতো উদার হাতে তা দিত না, আর তার কারণ দুটি। এক, নিজের খরচ আর নিজের উপকারে যা লাগে, তার জন্য কিছু তাকে রেখে দিতেই হতো। দুই, সে দারিদ্র্যকে ভয় পেত, নিঃস্ব হওয়ার আশঙ্কায় থাকত। আল্লাহ তাঁর দানশীলতায় এ দুই অবস্থারই অনেক ঊর্ধ্বে।"
+          },
+          {
+            "en": "The two reasons are not alike, and this remark is ours, not al-Qurtubi's. The second is the fear this verse names. The first is plain need: the most open-handed person still has to eat, and 17:29 itself tells the giver not to stretch out his hand all the way. So on this reading the distance between a creature's giving and Allah's is more than a matter of character. A human being gives as someone who needs. Allah gives needing nothing, and nothing He gives brings Him any closer to want.",
+            "bn": "কারণ দুটি এক রকম নয়; এ কথাটা আমাদের, কুরতুবীর নয়। দ্বিতীয়টি সেই ভয়, যার কথা এ আয়াত বলছে। প্রথমটি নিছক প্রয়োজন: সবচেয়ে উদার মানুষটিকেও খেতে হয়, আর ১৭:২৯ আয়াত নিজেই দাতাকে হাত পুরোপুরি মেলে দিতে মানা করে। তাই এ ব্যাখ্যায় সৃষ্টির দান আর আল্লাহর দানের দূরত্ব শুধু স্বভাবের ভালো-মন্দের দূরত্ব নয়। মানুষ দেয় নিজে অভাবী থেকে। আল্লাহ দেন কোনো কিছুর মুখাপেক্ষী না হয়ে, আর যত দেন, তাতে অভাব তাঁর একটুও কাছে আসে না।"
+          },
+          {
+            "en": "Ibn Kathir ends in the same place. The verse, he says, points to Allah's generosity and kindness, and beside it he sets a hadith from the two Sahihs. Its gist is that Allah's Hand is full, that giving through night and day does not lessen it, and that all He has spent since creating the heavens and the earth has not decreased what is in His Hand. The reflection on 5:64 takes the hadith up (al-Bukhari 4684 and 7411, Muslim 993). The hadith itself does not mention this verse.",
+            "bn": "ইবন কাসীরও শেষে এখানেই পৌঁছান। তিনি বলেন, আয়াতটি আল্লাহর দানশীলতা ও অনুগ্রহের দিকে ইশারা করে। পাশে তিনি রাখেন দুই সহীহ গ্রন্থের একটি হাদীস। তার সারকথা: আল্লাহর হাত পরিপূর্ণ, রাত-দিনের দানে তা কমে না, আর আসমান ও জমিন সৃষ্টির পর থেকে তিনি যত খরচ করেছেন, তাতে তাঁর হাতে যা আছে তা কমেনি। হাদীসটির আলোচনা আছে ৫:৬৪ আয়াতের লেখায় (বুখারী ৪৬৮৪ ও ৭৪১১, মুসলিম ৯৯৩)। হাদীসটিতে এ আয়াতের উল্লেখ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qatur and Its Verbs",
+          "bn": "কাতূর ও তার ক্রিয়াগুলো"
+        },
+        "p": [
+          {
+            "en": "The verse ends wa kana al-insanu qatura, and man is ever qatur. In at-Tabari's reports Ibn 'Abbas explains it in one word, miserly, and Qatada in two, miserly and holding back; at-Tabari's own gloss uses the same two. Al-Qurtubi adds the idea of tightening: one says qatara of a man who keeps his household short in what he spends on them. At-Tabari counts four forms of the verb among the Arabs, al-Qurtubi three. The verb for the tight side of spending in 25:67, lam yaqturu, comes from the same root.",
+            "bn": "আয়াতের শেষ কথা: ওয়া কানাল ইনসানু কাতূরা, মানুষ তো বড়ই কাতূর। তাবারীর আনা বর্ণনায় ইবন আব্বাস এক শব্দে বোঝান: কৃপণ। কাতাদা দুই শব্দে: কৃপণ, আর যে আটকে রাখে। তাবারীর নিজের ব্যাখ্যাতেও এ দুটি শব্দই আছে। কুরতুবী এতে যোগ করেন চেপে ধরার অর্থ: যে লোক পরিবারের খরচে টানাটানি করে, তার বেলায় বলা হয় কাতারা। তাবারী আরবদের ভাষায় ক্রিয়াটির চারটি রূপ গোনেন, কুরতুবী তিনটি। ২৫:৬৭ আয়াতে খরচে টানাটানির জন্য যে ক্রিয়া এসেছে, লাম ইয়াকতুরূ, সেটিও একই মূলের।"
+          },
+          {
+            "en": "The same root can also speak of being short of money. Al-Qurtubi lists aqtara among the verbs for a man whose wealth has dwindled, and at-Tabari quotes a line of the poet Abu Duwad: 'I do not count scant means as destitution; the loss of one I am bereaved of, that is destitution' (our translation). One family of words, then, covers the man who has little and the man who behaves as if he had little. The pairing is our own remark, not the commentators', but it suits a verse in which the owners of everything act like people about to lose it.",
+            "bn": "একই মূল হাতের টানাটানিও বোঝাতে পারে। যার সম্পদ কমে গেছে তার জন্য ব্যবহৃত ক্রিয়াগুলোর মধ্যে কুরতুবী আকতারাও রাখেন। আর তাবারী আনেন কবি আবু দুওয়াদের একটি চরণ: 'অল্প সম্বলকে আমি নিঃস্বতা গণি না; যাকে হারিয়ে আমি শোকাহত, তাকে হারানোই নিঃস্বতা' (আমাদের অনুবাদ)। তাহলে যার অল্প আছে, আর যে এমনভাবে চলে যেন তার অল্পই আছে, একই শব্দ-পরিবার দুজনকেই ধরে। এ মিলটা আমাদের নিজেদের কথা, তাফসীরকারদের নয়। তবে যে আয়াতে সবকিছুর মালিক এমন আচরণ করে যেন এখনই সব হারাবে, সেখানে মিলটা মানিয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Them Alone, or Everyone",
+          "bn": "শুধু তারা, নাকি সবাই"
+        },
+        "p": [
+          {
+            "en": "Does al-insan here mean everyone? Al-Qurtubi records two positions: al-Hasan said the verse came down about the idolaters in particular, while the majority held that it is general; al-Mawardi mentions this too. Al-Muyassar holds the two together, with the idolaters addressed in the first half and the human being described in the second. Ibn Kathir tells the listeners that holding back is part of their own nature, and he sets beside the verse 4:53, about people who, given a share of the dominion, would not part with a speck of it.",
+            "bn": "এখানে ইনসান মানে কি সবাই? কুরতুবী দুটি মত লিখে রাখেন। হাসান বলেন, আয়াতটি নাযিল হয়েছে বিশেষভাবে মুশরিকদের ব্যাপারে। আর অধিকাংশের মত, এটি সবার জন্য; মাওয়ার্দীও এর উল্লেখ করেছেন। মুয়াসসারে দুটি দিকই পাশাপাশি আছে: প্রথম অংশে সম্বোধন মুশরিকদের, দ্বিতীয় অংশে বর্ণনা মানুষের। ইবন কাসীর শ্রোতাদের বলেন, আটকে রাখা তোমাদের স্বভাবেরই অংশ। আর আয়াতটির পাশে তিনি রাখেন ৪:৫৩, যেখানে এমন লোকদের কথা আছে, যারা রাজত্বের ভাগ পেলেও মানুষকে তার কণাটুকু দিত না।"
+          },
+          {
+            "en": "Neither Ibn Kathir nor al-Muyassar leaves it without an exception. Allah is describing man as he is in himself, Ibn Kathir says, except for whoever Allah grants success and guides, and he recalls 70:19 to 70:22, where man withholds when good reaches him, except those who pray. Al-Muyassar's version is: except whoever Allah protects through faith. How a trait can be inborn and still be answered for is taken up at 70:19. The point here is simpler. The tightness is common, and it need not be the last word on anyone.",
+            "bn": "ইবন কাসীর বা মুয়াসসার কেউই কথাটা ব্যতিক্রম ছাড়া রেখে দেন না। ইবন কাসীর বলেন, আল্লাহ মানুষের বর্ণনা দিচ্ছেন সে নিজে যেমন, তবে আল্লাহ যাকে তাওফীক দেন ও পথ দেখান, সে আলাদা। তিনি মনে করিয়ে দেন ৭০:১৯ থেকে ৭০:২২, যেখানে কল্যাণ হাতে এলে মানুষ আটকে রাখে, তবে নামাযীরা ছাড়া। মুয়াসসারের কথায়: আল্লাহ যাকে ঈমান দিয়ে রক্ষা করেন, সে ছাড়া। জন্মগত একটা স্বভাবের জন্য মানুষ কীভাবে দায়ী হয়, সে আলোচনা আছে ৭০:১৯ আয়াতের লেখায়। এখানে কথাটা আরও সোজা। এই হাত-চাপা ভাব অনেকেরই আছে, কিন্তু কারও বেলাতেই একে শেষ কথা হতে হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Giving Before the Fear Leaves",
+          "bn": "ভয় কাটার আগেই দেওয়া"
+        },
+        "p": [
+          {
+            "en": "One thing should be said plainly. The first listeners were particular opponents of the Prophet ﷺ in Makkah, and the closing words describe a human tendency. The verse names no people, class or trade as the misers, and it licenses nothing against any living person or community. Nor does it let one reader audit another's purse. Someone who gives little may be keeping back what the children will eat, and al-Qurtubi's first reason leaves room for that. The hand to examine with this verse is one's own.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। প্রথম শ্রোতারা ছিল মক্কায় নবী ﷺ-এর নির্দিষ্ট কিছু বিরোধী, আর শেষ কথাটি মানুষের এক সাধারণ ঝোঁকের বর্ণনা। আয়াতটি কোনো জাতি, শ্রেণি বা পেশার নাম ধরে তাদের কৃপণ বলে না, আর জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুর অনুমতিও দেয় না। অন্যের পকেটের হিসাব নেওয়ার সুযোগও এতে নেই। যে অল্প দেয়, সে হয়তো সন্তানের খাবারটুকু রেখে দিচ্ছে; কুরতুবীর প্রথম কারণটিতে তার জায়গা আছে। এ আয়াত দিয়ে যে হাতটি পরখ করার, তা নিজের হাত।"
+          },
+          {
+            "en": "People often put their tightness down to their means: when there is more, I will give more. The verse grants the more, without limit, and finds the hand as it was. So waiting for the fear to pass is waiting for something that plenty does not bring. The time to give is now, from what is there and within the measure of 17:29, while asking Allah, whose stores do not end, to guard the heart from its own greed. That protection is what 59:9 calls success.",
+            "bn": "নিজের হাত-চাপা ভাবের দায় মানুষ প্রায়ই সামর্থ্যের উপর চাপায়: আরও এলে আরও দেব। আয়াতটি সেই আরও দিয়ে দেয়, একেবারে সীমা ছাড়া, আর দেখে হাতটা আগের মতোই আছে। তাই ভয় কেটে যাওয়ার অপেক্ষা মানে এমন কিছুর অপেক্ষা, যা প্রাচুর্য এনে দেয় না। দেওয়ার সময় এখনই, যা আছে তা থেকে, ১৭:২৯ আয়াতের মাপ রেখে। সঙ্গে চাইতে হবে আল্লাহর কাছে, যাঁর ভান্ডার শেষ হয় না: তিনি যেন অন্তরকে তার নিজের লোভ থেকে বাঁচান। এ রক্ষা যারা পায়, ৫৯:৯ তাদেরই সফল বলেছে।"
+          }
+        ]
+      }
+    ]
+  },
   "17:101": {
     "sections": [
       {
