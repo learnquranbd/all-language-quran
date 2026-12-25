@@ -919,6 +919,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "84:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "Night, and Everything Inside It",
+          "bn": "রাত, আর তার ভেতরের সবকিছু"
+        },
+        "p": [
+          {
+            "en": "Wa-l-layli wa-ma wasaq: and by the night and what it envelops. Three Arabic words hold two oaths. Ma'arif al-Qur'an counts them separately: the night itself is the second of four things sworn by in this passage, and what the night envelops is the third. The glow of 84:16 stands before them and the full moon of 84:18 after. The articles on those verses cover the glow, the way the oaths open, the root this verb shares with the moon's, and the rule that people swear only by Allah. This one stays with the verb: what does the night do to the things it reaches?",
+            "bn": "ওয়াল লাইলি ওয়ামা ওয়াসাক: শপথ রাতের, আর রাত যা কিছু ঢেকে নেয় তার। আরবিতে শব্দ তিনটি, শপথ দুটি। মাআরিফুল কুরআন দুটিকে আলাদা করে গোনে। এই অংশে শপথ এসেছে চারটি জিনিসের। তার দ্বিতীয়টি রাত নিজে, আর তৃতীয়টি রাত যা ঢেকে নেয়। আগে আছে ৮৪:১৬ আয়াতের লালিমা, পরে ৮৪:১৮ আয়াতের পূর্ণ চাঁদ। লালিমার কথা, শপথের শুরুর ধরন, চাঁদের শব্দের সঙ্গে এ ক্রিয়ার একই ধাতু, আর মানুষ যে কেবল আল্লাহর নামেই শপথ করে, এসব ওই আয়াতগুলোর প্রবন্ধে বলা হয়েছে। এখানে আলোচনা শুধু ক্রিয়াটি নিয়ে: রাত যা কিছুর নাগাল পায়, তার সঙ্গে সে কী করে?"
+          },
+          {
+            "en": "In several other oaths the Qur'an swears by the night at a certain moment: when it covers (91:4 and 92:1), when it passes (89:4), when it departs (74:33). Here no moment follows. The oath goes on to a second object, ma wasaq, and leaves it without a list. The verb is rare as well: its root appears in the Qur'an only here and in the next verse. Ibn 'Abbas explained it with a line of Arab poetry, and the early generation did not all explain it in the same way.",
+            "bn": "আরও কয়েকটি শপথে কুরআন রাতের একটা বিশেষ মুহূর্তের কথা বলে: যখন সে ঢেকে দেয় (৯১:৪ ও ৯২:১), যখন সে পার হতে থাকে (৮৯:৪), যখন সে বিদায় নেয় (৭৪:৩৩)। এখানে তেমন কোনো মুহূর্ত নেই। শপথ এগিয়ে যায় দ্বিতীয় এক জিনিসের দিকে, মা ওয়াসাক, আর তার কোনো তালিকা দেয় না। শব্দটিও বিরল। গোটা কুরআনে এ ধাতু এসেছে শুধু এখানে আর পরের আয়াতে। ইবন আব্বাস (রাঃ) এর অর্থ বোঝাতে আরবি কবিতার চরণ শুনিয়েছেন। আর প্রথম যুগের সবাই শব্দটির ব্যাখ্যা একভাবে দেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Night Draws In",
+          "bn": "রাত যা কাছে টেনে নেয়"
+        },
+        "p": [
+          {
+            "en": "Most of the early reports in at-Tabari say one thing: wa-ma jama'a, and what it gathered. He carries this from Ibn 'Abbas, al-Hasan, Qatadah, Sa'id ibn Jubayr and Ibn Zayd, and it is his own reading too. From Mujahid he has a whole set of phrasings: what it sheltered of creatures, what it wrapped, what it was wrapped around, what it grew dark over, what entered it. In one phrase the night is a shelter, in another a cloth, in another a room.",
+            "bn": "তাবারীতে প্রথম যুগের বেশির ভাগ বর্ণনার কথা একটাই: ওয়ামা জামাআ, রাত যা জড়ো করেছে। তিনি এ কথা আনেন ইবন আব্বাস (রাঃ), হাসান, কাতাদা, সাঈদ ইবন জুবাইর ও ইবন যায়দ থেকে। তাঁর নিজের ব্যাখ্যাও এটিই। মুজাহিদ থেকে আসে একগুচ্ছ ভাষা: রাত যে প্রাণীদের আশ্রয় দিয়েছে, যা সে মুড়িয়ে নিয়েছে, যাকে ঘিরে সে জড়িয়ে আছে, যার উপর সে আঁধার নামিয়েছে, যা তার ভেতরে ঢুকেছে। কোথাও রাত আশ্রয়, কোথাও কাপড়, কোথাও ঘর।"
+          },
+          {
+            "en": "What, then, is gathered? Qatadah names two kinds, star or creature, so the list reaches from the ground to the sky. Ibn Zayd divides it another way: the things Allah gathers that take shelter in the night, and things that are in the night and are not in the day. On his account the night does not only receive what the day sends home; it has company of its own. As-Sa'di keeps his answer short and wide: what it contains of animals and other things. The Muyassar names animals, insects, crawling creatures and more besides.",
+            "bn": "তাহলে জড়ো হয় কী কী? কাতাদা নাম নেন দুই ধরনের, তারা অথবা প্রাণী। তালিকা তাই মাটি থেকে আকাশ পর্যন্ত গড়ায়। ইবন যায়দ ভাগ করেন অন্যভাবে। এক দল হলো সেসব জিনিস, যা আল্লাহ জড়ো করেন আর যা রাতের কোলে আশ্রয় নেয়। আরেক দল এমন জিনিস, যা রাতে থাকে, দিনে থাকে না। তাঁর কথা ধরলে, দিন যাদের ঘরে পাঠায় রাত শুধু তাদেরই বরণ করে না, তার নিজের সঙ্গীও আছে। সা'দীর উত্তর ছোট, কিন্তু চওড়া: প্রাণী ও অন্য যা কিছু রাত নিজের মধ্যে ধারণ করে। মুয়াসসার নাম নেয় জীবজন্তু, পোকামাকড়, বুকে হাঁটা প্রাণী আর এমন আরও অনেক কিছুর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Herded Home by the Dark",
+          "bn": "অন্ধকারের তাড়ায় ঘরে ফেরা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then opens a second heading: others said, the meaning is wa-ma saqa, and what it drove. 'Ikrimah is the main voice. Asked about the verse, he answered: what it drove of darkness, and when it is night, everything goes to its shelter. Another chain has him say that when night comes it drives everything to its shelter. Ad-Dahhak says it is the darkness the night drives along with it as it comes on. One chain from Ibn 'Abbas also has the word drove, though the other chains from him in at-Tabari say gathered.",
+            "bn": "এরপর তাবারী দ্বিতীয় মতটি তোলেন। অন্যরা বলেছেন, অর্থ হলো ওয়ামা সাকা, রাত যা হাঁকিয়ে নিয়েছে। এ মতের প্রধান কণ্ঠ ইকরিমা। আয়াতটি নিয়ে প্রশ্ন করা হলে তিনি বলেন, রাত যে অন্ধকার হাঁকিয়ে আনে; রাত হলে সবকিছু নিজের আশ্রয়ে চলে যায়। আরেক সনদে তাঁর কথা: রাত এলে সে সবকিছুকে তার আশ্রয়ের দিকে হাঁকিয়ে নেয়। দাহহাক বলেন, এ হলো সেই অন্ধকার, রাত আসার সময় যা সঙ্গে হাঁকিয়ে আনে। ইবন আব্বাস (রাঃ) থেকেও একটি সনদে ‘হাঁকানো’ শব্দটি এসেছে। তবে তাবারীতে তাঁর অন্য সনদগুলো বলছে ‘জড়ো করা’।"
+          },
+          {
+            "en": "Al-Qurtubi gives 'Ikrimah's view as what it drove of anything to where it shelters, and explains it from usage. Wasq here has the sense of driving off, and from it a driven herd of camels, sheep or donkeys is called wasiqah. He quotes a poet on a tracker following the marks of such a herd. The picture is of the night as a herdsman, walking behind while the animals go ahead of it to their rest. At-Tabari does not argue against this reading, and 'Ikrimah himself is reported under the first heading too, since another chain has him say: what it took into its keeping when night comes.",
+            "bn": "কুরতুবী ইকরিমার কথা আনেন এভাবে: রাত যা কিছুকে তার আশ্রয়ের দিকে হাঁকিয়ে নেয়। তারপর আরবদের ব্যবহার দিয়ে কথাটা বোঝান। এখানে ওয়াসক মানে তাড়িয়ে নেওয়া। উট, ভেড়া বা গাধার যে পালকে তাড়িয়ে নেওয়া হয়, তাকে এ থেকেই বলে ওয়াসীকা। এমন পালের পায়ের ছাপ ধরে এগোনো এক অনুসন্ধানীর কথা তিনি কবিতা থেকে শোনান। এ পাঠে রাত যেন এক রাখাল। সে হাঁটছে পেছনে, আর পাল আগে আগে চলেছে বিশ্রামের দিকে। তাবারী এ মতের বিরুদ্ধে কোনো যুক্তি তোলেন না। আর ইকরিমার নাম প্রথম মতের নিচেও আছে, কারণ আরেক সনদে তিনি বলেছেন: রাত এলে সে যা নিজের দখলে নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Veiled, or Carried Like a Load",
+          "bn": "আড়াল করা, না বয়ে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds two further readings, both from Ibn 'Abbas. One is wa-ma janna wa-satara, what it veiled and covered. The other is wa-ma hamala, what it carried, and for this he brings a row of everyday uses. Whatever you have carried, the verb fits it. The Arabs say: I will not do it as long as my eye carries water. A she-camel carrying young is wasiq. A camel given its load, and a palm with a heavy crop, are spoken of with the same root.",
+            "bn": "কুরতুবী আরও দুটি অর্থ আনেন, দুটিই ইবন আব্বাস (রাঃ) থেকে। একটি ওয়ামা জান্না ওয়া সাতারা: রাত যা আড়াল করেছে, ঢেকে দিয়েছে। অন্যটি ওয়ামা হামালা: রাত যা বহন করেছে। এই অর্থের পক্ষে তিনি রোজকার কথাবার্তা থেকে একের পর এক নমুনা দেন। আপনি যা-ই বহন করেন, তার বেলায় এ ক্রিয়া চলে। আরবরা বলে, আমার চোখ যতদিন পানি বহন করবে, ততদিন এ কাজ করব না। গর্ভবতী উটনীকে বলে ওয়াসিক। বোঝা চাপানো উট আর ফলে ভরা খেজুরগাছের বেলায়ও আসে একই ধাতুর শব্দ।"
+          },
+          {
+            "en": "What does the night carry? Here again there is more than one answer. Al-Qurtubi relays from Yaman, ad-Dahhak and Muqatil ibn Sulayman that it is darkness, and from Muqatil a further possibility, stars. Al-Baghawi has a near wording from another Muqatil, Ibn Hayyan: what came on of darkness or star. Then al-Qushayri, quoted by al-Qurtubi, brings carrying back to the first meaning. To carry, he says, is to draw together and gather, and once the night has draped things in its darkness it has gathered them. Explained his way, the readings move closer together.",
+            "bn": "কিন্তু রাত বহন করে কী? এখানেও উত্তর একাধিক। কুরতুবী ইয়ামান, দাহহাক ও মুকাতিল ইবন সুলাইমান থেকে আনেন: অন্ধকার। মুকাতিল আরেকটি সম্ভাবনার কথাও বলেন: তারা। বাগাভী কাছাকাছি একটি কথা আনেন আরেক মুকাতিল থেকে, তিনি ইবন হাইয়ান: অন্ধকার বা তারা, যা কিছু এগিয়ে আসে। এরপর কুরতুবী কুশাইরীর ব্যাখ্যা শোনান, যা বহন করাকে ফিরিয়ে আনে প্রথম অর্থের কাছে। কুশাইরী বলেন, এখানে বহন করা মানে একসঙ্গে টেনে জড়ো করা। রাত নিজের আঁধারে সবকিছু ঢেকে দেয়, আর ঢেকে দিলেই তার জড়ো করা হয়ে যায়। এ ব্যাখ্যায় অর্থগুলো কাছাকাছি চলে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Grain Sacks and Waiting Camels",
+          "bn": "শস্যের বস্তা আর অপেক্ষার উট"
+        },
+        "p": [
+          {
+            "en": "The word has a working life outside this verse. At-Tabari says food is called mawsuq when it is packed together in sacks or a container, and that a wasq is a large amount of food gathered, the kind that is measured or weighed. It is said to be sixty sa', he adds, and the report from the Messenger of Allah ﷺ came with it; he names no collection. Al-Qurtubi gives the same measure.",
+            "bn": "এ আয়াতের বাইরে শব্দটি খুব সাদামাটা কাজের শব্দ। তাবারী বলেন, বস্তা বা পাত্রে একসঙ্গে ভরা খাদ্যকে বলে মাওসূক। আর ওয়াসক হলো জড়ো করা অনেক খাদ্য, যা মাপা হয় বা ওজন করা হয়। তিনি জানান, বলা হয় এর পরিমাণ ষাট সা', আর আল্লাহর রাসূল ﷺ থেকে বর্ণিত খবরেও এটি এসেছে। কোন হাদীসগ্রন্থে, তা তিনি বলেননি। কুরতুবীও একই পরিমাণ দেন।"
+          },
+          {
+            "en": "One such hadith is well known. Abu Sa'id al-Khudri narrates that the Prophet ﷺ set five wasqs as the amount below which no zakah is due (Sahih al-Bukhari 1405 and Sahih Muslim 979). It is given here in summary, only as a witness that the wasq was a measure. It concerns produce, not the night, and none of the commentaries read here quotes it at this verse. Nor do they attach any sound hadith to the verse itself. Its explanation rests on the early generation and on the language.",
+            "bn": "এমন একটি হাদীস সুপরিচিত। আবু সাঈদ খুদরী (রাঃ) বর্ণনা করেন, নবী ﷺ পাঁচ ওয়াসককে সীমা ধরে দিয়েছেন, এর কমে যাকাত নেই (সহীহ বুখারী ১৪০৫ ও সহীহ মুসলিম ৯৭৯)। ওয়াসক যে একটি মাপের নাম, তার সাক্ষী হিসেবে এখানে হাদীসটির শুধু সারকথা দেওয়া হলো। হাদীসটি ফসল নিয়ে, রাত নিয়ে নয়, আর এখানে পড়া কোনো তাফসীর এ আয়াতে এটি উদ্ধৃত করেনি। আয়াতটির সঙ্গে কোনো সহীহ হাদীসও তারা যুক্ত করেনি। এর ব্যাখ্যা দাঁড়িয়ে আছে প্রথম যুগের মানুষদের কথা আর আরবি ভাষার উপর।"
+          },
+          {
+            "en": "In one report in at-Tabari, Ibn 'Abbas gives the meaning, what it gathered, and then asks: have you not heard the poet's words, mustawsiqatin law yajidna sa'iqa, gathered close, if only they could find a driver (our translation)? The line is about camels. Al-Qurtubi quotes the half before it, which speaks of young she-camels, and al-Baghawi notes that camels are said to istawsaqat when they come together and close up. One short line holds a gathered herd and the driver it lacks, the two pictures the early readings share out between them.",
+            "bn": "তাবারীর এক বর্ণনায় ইবন আব্বাস (রাঃ) প্রথমে অর্থ বলেন, রাত যা জড়ো করেছে। তারপর প্রশ্ন করেন: কবির কথা কি শোনোনি, মুসতাওসিকাতিন লাও ইয়াজিদনা সাইকা? অর্থাৎ তারা জড়ো হয়ে আছে, শুধু একজন চালক যদি পেত (আমাদের অনুবাদ)। চরণটি উট নিয়ে। কুরতুবী এর আগের অংশও আনেন, সেখানে আছে কমবয়সী উটনীদের কথা। বাগাভী জানান, উটেরা একত্র হয়ে গায়ে গায়ে মিশে গেলে বলা হয় ইসতাওসাকাত। এক চরণেই পাশাপাশি এসে গেছে জড়ো হওয়া পাল, আর যে তাকে হাঁকিয়ে নেবে তার অভাব। প্রথম যুগের ব্যাখ্যাগুলোও এই দুই ছবিতেই ভাগ হয়ে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Oath Over All Creation",
+          "bn": "সব সৃষ্টি জুড়ে এক শপথ"
+        },
+        "p": [
+          {
+            "en": "How far does the list go? Al-Qurtubi says that when the night drapes the mountains, trees, seas and earth, and they are gathered to it, it has taken them all in. In the passage that quotes al-Qushayri a wide conclusion follows: this becomes an oath by all created things, since the night encloses them, like the words of Allah, I swear by what you see and what you do not see (69:38 and 69:39). Two small words, ma wasaq, then stand for everything the dark can cover.",
+            "bn": "তালিকাটা কতদূর যায়? কুরতুবী বলেন, রাত যখন পাহাড়, গাছ, সাগর আর জমিনকে ঢেকে ফেলে আর সেসব তার কাছে জড়ো হয়, তখন সে সবকিছুকেই নিজের মধ্যে নিয়ে নিল। কুশাইরীর উদ্ধৃতির জায়গাতেই আসে বড় একটি সিদ্ধান্ত: এ শপথ তাহলে সব সৃষ্টির শপথ, কারণ রাত সবাইকে ঘিরে নেয়। একে মেলানো হয় আল্লাহর এ কথার সঙ্গে: আমি শপথ করছি তোমরা যা দেখো তার, আর যা দেখো না তার (৬৯:৩৮ ও ৬৯:৩৯)। ছোট্ট দুটি শব্দ, মা ওয়াসাক। অন্ধকার যা কিছু ঢাকতে পারে, সবই তখন এর মধ্যে এসে যায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reaches the same breadth from the word's basic sense, which it gives as piling and gathering. Taken generally, it says, the word embraces every member of the universe that the darkness covers: animals, plants, minerals, mountains, oceans. Then it comes down to what anyone can watch. Things that scatter by daylight go back to their places at night: people to their homes, animals to their habitats, birds to their nests, and traders' goods are piled up in one place.",
+            "bn": "মাআরিফুল কুরআন একই বিস্তারে পৌঁছায় শব্দের মূল অর্থ ধরে। তার মতে সে অর্থ হলো স্তূপ করা, জড়ো করা। ব্যাপক অর্থে শব্দটির মধ্যে পড়ে মহাবিশ্বের এমন সবকিছু, যা রাতের আঁধার ঢেকে নেয়: প্রাণী, গাছপালা, খনিজ, পাহাড়, সমুদ্র। তারপর সে নেমে আসে চোখে দেখা দৃশ্যে। দিনের আলোয় যা ছড়িয়ে পড়ে, রাতে তা নিজের জায়গায় ফেরে। মানুষ ফেরে ঘরে, জীবজন্তু তাদের ডেরায়, পাখি বাসায়। ব্যবসার মালপত্রও এক জায়গায় গুছিয়ে রাখা হয়।"
+          },
+          {
+            "en": "The night also has a partner in the oath before it. Mujahid took the glow of 84:16 to mean the day, and Ibn Kathir says what led him to it was the pairing with this verse, as though Allah swore by the light and the darkness. Al-Qurtubi ties the gathering to a mercy named elsewhere, the night for rest and the day for seeking Allah's bounty (28:73). What was spread abroad by day in its comings and goings, he says, the night gathers and draws in. The reflections on 28:72 and 28:73, and on 25:47, follow that mercy further.",
+            "bn": "আগের শপথের সঙ্গেও রাতের একটা জোড়া আছে। মুজাহিদ ৮৪:১৬ আয়াতের শাফাকের অর্থ করেছিলেন দিন। ইবন কাসীর বলেন, এ আয়াতের সঙ্গে জোড়া দেখেই তিনি সে অর্থে গেছেন, যেন আল্লাহ আলো আর অন্ধকার দুটিরই শপথ করেছেন। কুরতুবী এই জড়ো করাকে মেলান অন্য এক আয়াতে বলা রহমতের সঙ্গে: রাত বিশ্রামের জন্য, দিন আল্লাহর অনুগ্রহ খোঁজার জন্য (২৮:৭৩)। তিনি বলেন, দিনের চলাফেরায় যা ছড়িয়ে ছিল, রাত তা জড়ো করে, কাছে টেনে নেয়। সেই রহমতের কথা আরও আছে ২৮:৭২ ও ২৮:৭৩ আয়াতের আর ২৫:৪৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Deeds a Night Holds",
+          "bn": "রাত যেসব আমল ধরে রাখে"
+        },
+        "p": [
+          {
+            "en": "One reading changes the question. Al-Baghawi and al-Qurtubi both carry from Sa'id ibn Jubayr: wa-ma 'umila fihi, and what is done in it. Here the night holds deeds as well as creatures. Al-Qurtubi explains which deeds are meant: tahajjud, the night prayer, and asking forgiveness before dawn. He supports it with a line of poetry in which al-wasiq is, he says, the one who works. At-Tabari, for his part, carries from Sa'id the more common answer, what it gathered, so two answers stand under his name.",
+            "bn": "একটি ব্যাখ্যায় প্রশ্নটাই বদলে যায়। বাগাভী ও কুরতুবী দুজনেই সাঈদ ইবন জুবাইর থেকে আনেন: ওয়ামা উমিলা ফীহি, রাতে যা করা হয়। এখানে রাত প্রাণীদের সঙ্গে আমলও ধরে রাখে। কোন আমল, কুরতুবী তা বলে দেন: তাহাজ্জুদ, আর শেষরাতের ইস্তিগফার। এর পক্ষে তিনি এক কবির চরণ আনেন, যেখানে ওয়াসিক মানে, তাঁর ভাষায়, যে কাজ করে। তাবারী অবশ্য সাঈদ থেকে বেশি প্রচলিত উত্তরটিই আনেন: রাত যা জড়ো করেছে। তাই তাঁর নামে দুটি উত্তর পাওয়া যায়।"
+          },
+          {
+            "en": "The reflections on 73:1 to 73:6 and on 73:20 speak of praying by night, and the one on 51:18 of those who ask forgiveness before dawn. The rest of this paragraph is a reader's inference from Sa'id's words, not something the commentators say. If his reading is taken, a person who stands in prayer while the house sleeps comes under this oath along with the birds and the hills. Such hours leave no trace in the morning, and often nobody knows of them. Yet the night took them in, and the verse swears by what the night took in.",
+            "bn": "রাতের নামাজের কথা আছে ৭৩:১ থেকে ৭৩:৬ আর ৭৩:২০ আয়াতের আলোচনায়। শেষরাতে যাঁরা ক্ষমা চান, তাঁদের কথা আছে ৫১:১৮ আয়াতের আলোচনায়। এ অনুচ্ছেদের বাকি কথাগুলো সাঈদের কথা থেকে একজন পাঠকের অনুমান, তাফসীরকারেরা তা বলেননি। তাঁর ব্যাখ্যা ধরলে, ঘরের সবাই যখন ঘুমিয়ে, তখন যে নামাজে দাঁড়িয়ে আছে, সেও পাখি আর পাহাড়ের সঙ্গে এ শপথের ভেতরে পড়ে। এমন সময়গুলোর কোনো চিহ্ন সকালে থাকে না, অনেক সময় কেউ জানেও না। তবু রাত সেগুলো নিজের মধ্যে নিয়েছে, আর এ আয়াতের শপথ রাত যা নিয়েছে তারই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Evening Finds Me",
+          "bn": "সন্ধ্যা আমাকে যেখানে পায়"
+        },
+        "p": [
+          {
+            "en": "What follows is a reader's reflection, not a commentator's claim. Side by side, the early readings look like one evening seen through several windows. Things are gathered, herded home, covered, carried, and deeds are done while it lasts. This article has not chosen between them. Much of it can be watched from a doorway tonight: the street emptying, the birds falling quiet, the first stars showing. None of it waits for our order. And we are on the list ourselves, drawn in with the rest.",
+            "bn": "এখান থেকে যা বলা হচ্ছে, তা একজন পাঠকের ভাবনা, কোনো তাফসীরকারের কথা নয়। ব্যাখ্যাগুলো পাশাপাশি রাখলে মনে হয়, একই সন্ধ্যাকে কয়েকটা জানালা দিয়ে দেখা হচ্ছে। কোথাও সব জড়ো হচ্ছে, কোথাও ঘরের দিকে হাঁকিয়ে নেওয়া হচ্ছে, কোথাও ঢাকা পড়ছে, কোথাও বয়ে নেওয়া হচ্ছে, আর তারই মধ্যে মানুষের আমল চলছে। এ প্রবন্ধ এর কোনোটিকে বেছে নেয়নি। এর অনেকটাই আজ সন্ধ্যায় দরজায় দাঁড়িয়ে দেখা যায়: রাস্তা ফাঁকা হচ্ছে, পাখিরা চুপ করছে, প্রথম তারাগুলো ফুটছে। কোনোটাই আমাদের হুকুমের অপেক্ষায় থাকে না। আর তালিকায় আমরাও আছি, সবার সঙ্গে আমাদেরও টেনে নেওয়া হয়।"
+          },
+          {
+            "en": "The oaths move on to their answer in 84:19, that people will pass from state to state, and the article on 84:18 follows them there. Tonight a smaller question is enough. The day scattered me among errands, messages and worries. When the dark draws me in, what comes in with me? It could be thanks for a roof and the people under it, or an apology I can still make before I sleep, or a few minutes kept for the hour before dawn. The night will take in something of mine. I would like it to be these.",
+            "bn": "শপথগুলো এগিয়ে যায় ৮৪:১৯ আয়াতের জবাবের দিকে: মানুষ এক অবস্থা থেকে আরেক অবস্থায় পার হবে। সে পথের কথা আছে ৮৪:১৮ আয়াতের প্রবন্ধে। আজ রাতের জন্য ছোট একটা প্রশ্নই যথেষ্ট। সারাদিন আমি ছড়িয়ে ছিলাম কাজে, ফোনের বার্তায়, দুশ্চিন্তায়। আঁধার যখন আমাকে ভেতরে টেনে নেয়, আমার সঙ্গে কী আসে? আসতে পারে শুকরিয়া, মাথার উপর ছাদ আর তার নিচের মানুষগুলোর জন্য। আসতে পারে ঘুমের আগে চেয়ে নেওয়া একটা মাফ। আসতে পারে ফজরের আগের জন্য তুলে রাখা কয়েকটা মিনিট। রাত আমার কিছু না কিছু নেবেই। আমি চাই, সে যেন এগুলোই পায়।"
+          }
+        ]
+      }
+    ]
+  },
   "84:18": {
     "sections": [
       {

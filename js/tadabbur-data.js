@@ -67107,6 +67107,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep clean what people see and what they do not: the clothes you stand in, the word you gave, the earnings you live on, and the heart you bring to Allah.",
     "lessonBn": "মানুষ যা দেখে আর যা দেখে না, দুটোই পরিষ্কার রাখুন: পরনের কাপড়, দেওয়া কথা, জীবিকার উপার্জন, আর যে অন্তর নিয়ে আল্লাহর সামনে দাঁড়ান।"
+  },
+  "84:17": {
+    "reflectionEn": "The glow has gone from the sky, and the oath moves on to the night and all that the night takes in. No list is given. It could be the bird in its nest, the animal in its den, the traveller at the door, the hills and seas under the dark, the stars that show only now, or what someone does quietly before dawn. All day these were scattered, each on its own errand. Then evening comes and they are drawn in, without waiting for my order. I am on that list too, folded in with the rest, along with whatever I carried through the day. When the night gathers me in tonight, what will it find me holding?",
+    "reflectionBn": "আকাশ থেকে লালিমা মিলিয়ে গেছে। শপথ এবার এগিয়ে গেল রাতের দিকে, আর রাত যা কিছু নিজের মধ্যে টেনে নেয় তার দিকে। কোনো তালিকা দেওয়া হয়নি। হতে পারে বাসায় ফেরা পাখি, গর্তে ঢোকা প্রাণী, দরজায় পৌঁছানো মুসাফির, আঁধারে ঢাকা পাহাড় আর সাগর, এতক্ষণে ফোটা তারা, কিংবা ফজরের আগে কারও নীরবে করা কোনো আমল। সারাদিন এরা ছড়িয়ে ছিল, যে যার কাজে। তারপর সন্ধ্যা নামে, সবাই গুটিয়ে আসে, আমার হুকুমের অপেক্ষা করে না। সেই তালিকায় আমিও আছি। সারাদিন যা বয়ে বেড়িয়েছি, তা নিয়েই আমিও সবার সঙ্গে রাতের ভেতরে ঢুকে পড়ি। আজ রাত যখন আমাকে টেনে নেবে, আমার হাতে সে কী পাবে?",
+    "pointsEn": [
+      "When evening brings me home safe, do I thank the One who brought me back, or only notice that the day is over?",
+      "What have I been carrying since morning that I could set down before my Lord tonight?",
+      "If what I do after dark is part of what the night holds, which habit of mine would I be glad to have found there?",
+      "Who around me needs drawing in this evening: a child, a parent, a friend who has gone quiet?",
+      "Could I keep a few minutes before dawn this week to ask for forgiveness, while everything else is still?"
+    ],
+    "pointsBn": [
+      "সন্ধ্যায় যখন নিরাপদে ঘরে ফিরি, যিনি ফিরিয়ে আনলেন তাঁর শুকরিয়া আদায় করি কি? নাকি শুধু খেয়াল করি যে দিনটা শেষ হলো?",
+      "সকাল থেকে কোন বোঝাটা বয়ে বেড়াচ্ছি, যা আজ রাতে রবের সামনে নামিয়ে রাখতে পারি?",
+      "আঁধার নামার পর আমি যা করি, তাও যদি রাতের জমানো জিনিসের মধ্যে থাকে, তাহলে আমার কোন অভ্যাসটা সেখানে পাওয়া গেলে আমি খুশি হব?",
+      "আজ সন্ধ্যায় আমার আশপাশে কাকে কাছে টেনে নেওয়া দরকার? কোনো সন্তান, মা-বাবা, নাকি চুপ হয়ে যাওয়া কোনো বন্ধু?",
+      "এ সপ্তাহে ফজরের আগের কয়েকটা মিনিট কি ক্ষমা চাওয়ার জন্য রাখতে পারি, চারদিক যখন নিস্তব্ধ?"
+    ],
+    "lessonEn": "When night gathers you in with everything else, let it find you holding something worth keeping: thanks for your shelter, and a little prayer before dawn.",
+    "lessonBn": "রাত যখন সবকিছুর সঙ্গে আপনাকেও টেনে নেয়, তখন আপনার হাতে যেন রাখার মতো কিছু থাকে: আশ্রয়ের জন্য শুকরিয়া, আর ফজরের আগে একটু ইবাদত।"
   }
 };
 
