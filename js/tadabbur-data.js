@@ -66907,6 +66907,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you give, look to Allah for the answer, not to the one you helped; and when you are the one helped, be the first to give thanks.",
     "lessonBn": "যখন দেন, জবাবের আশা রাখুন আল্লাহর কাছে, যাকে সাহায্য করলেন তার কাছে নয়। আর যখন আপনি সাহায্য পান, তখন সবার আগে আপনিই কৃতজ্ঞতা জানান।"
+  },
+  "72:17": {
+    "reflectionEn": "The verse before this one speaks of abundant water, and this one gives the reason: so that We might test them in it. We expect a test to look like loss, a bill that cannot be paid or a field gone dry. Here the rain itself is the examination. What does plenty ask? Whether I thank Allah and mean it, and whether I still have ears for the Qur'an when nothing is pressing me to open it. Then comes the warning to whoever turns away from his Lord's remembrance, and turning away is easiest when all is well. None of this tells me how to read my neighbour's wealth or another people's drought. It asks about my own comfortable days, and where they are taking me.",
+    "reflectionBn": "আগের আয়াতে প্রচুর পানির কথা, আর এ আয়াতে তার কারণ: যেন আমি তা দিয়ে তাদের পরীক্ষা করি। পরীক্ষা বলতে আমরা বুঝি হারানো। শোধ করা যাচ্ছে না এমন বিল, শুকিয়ে যাওয়া খেত। এখানে বৃষ্টি নিজেই পরীক্ষা। প্রাচুর্য আমার কাছে কী চায়? আমি মন থেকে আল্লাহর শোকর করি কি না। আর কুরআন খোলার কোনো তাড়া যখন নেই, তখনো তা শোনার কান আমার আছে কি না। এরপরই আসে সেই মানুষের জন্য সতর্কতা, যে তার রবের স্মরণ থেকে মুখ ফিরিয়ে নেয়। সব যখন ঠিকঠাক চলে, মুখ ফেরানো তখনই সবচেয়ে সহজ। প্রতিবেশীর সম্পদ বা অন্য কোনো জনপদের খরার অর্থ কী, এ আয়াত আমাকে তা বলে দেয় না। সে জিজ্ঞেস করে আমার নিজের আরামের দিনগুলোর কথা: এগুলো আমাকে কোন দিকে নিয়ে যাচ্ছে?",
+    "pointsEn": [
+      "In an easy week, do I open the Qur'an as often as I did in the last hard one?",
+      "What did I use today without once thanking Allah for it?",
+      "If I say I am grateful, what in my spending or my time would show it?",
+      "When a verse asks something of me, do I listen to the end, or drift away at the part that costs?",
+      "Whose comfort or hardship have I been explaining to others, as if I knew what Allah meant by it?"
+    ],
+    "pointsBn": [
+      "যে সপ্তাহ ভালো কাটে, সে সপ্তাহে কি আমি ততবার কুরআন খুলি, যতবার খুলেছিলাম শেষ কঠিন সপ্তাহটায়?",
+      "আজ কোন নিয়ামত ব্যবহার করেছি, অথচ একবারও আল্লাহর শোকর করিনি?",
+      "মুখে বলি আমি কৃতজ্ঞ। আমার খরচে বা সময়ে তার কোন চিহ্নটা দেখা যাবে?",
+      "কোনো আয়াত যখন আমার কাছে কিছু চায়, আমি কি শেষ পর্যন্ত শুনি, নাকি যেখানে কষ্ট আছে সেখানেই মন সরে যায়?",
+      "কার আরাম বা কষ্টের ব্যাখ্যা আমি অন্যদের কাছে দিয়ে চলেছি, যেন আল্লাহ এতে কী চেয়েছেন তা আমার জানা?"
+    ],
+    "lessonEn": "Ease asks something of you: meet it with thanks, keep listening to your Lord's reminder and acting on it, and never read another's plenty or drought as Allah's verdict on them.",
+    "lessonBn": "সচ্ছলতাও আপনার কাছে কিছু চায়: শোকর করুন, রবের উপদেশ শুনতে থাকুন আর তা মেনে চলুন, এবং অন্যের প্রাচুর্য বা খরাকে কখনো তার উপর আল্লাহর রায় ভাববেন না।"
   }
 };
 

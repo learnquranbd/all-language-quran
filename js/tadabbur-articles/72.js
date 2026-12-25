@@ -1175,6 +1175,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "72:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Reason Behind the Water",
+          "bn": "পানি দেওয়ার কারণ"
+        },
+        "p": [
+          {
+            "en": "Li-naftinahum fihi: so that We might test them in it. The verse opens in the middle of a sentence. Its first half is 72:16: and had they stood straight on the way, We would have given them abundant water to drink. Al-Qurtubi notes that this is Allah's own speech, part of what was revealed to the Prophet ﷺ, and so no longer the jinn's report. The promise comes in 72:16 and its purpose here, and few listeners would expect this purpose from a promise of rain.",
+            "bn": "লিনাফতিনাহুম ফীহি: যেন আমি তা দিয়ে তাদের পরীক্ষা করি। আয়াতটি শুরু হয়েছে বাক্যের মাঝখান থেকে। প্রথম অর্ধেক আছে ৭২:১৬ আয়াতে: তারা যদি পথের উপর সোজা থাকত, আমি তাদের প্রচুর পানি পান করাতাম। কুরতুবী বলেন, এটি আল্লাহর নিজের কথা, নবী ﷺ-এর কাছে যা ওহী করা হয়েছে তারই অংশ। অর্থাৎ জিনদের বর্ণনা আর চলছে না। প্রতিশ্রুতি এল ৭২:১৬ আয়াতে, আর উদ্দেশ্যটা এখানে। বৃষ্টির প্রতিশ্রুতি শুনে কম মানুষই এমন উদ্দেশ্যের কথা ভাবে।"
+          },
+          {
+            "en": "Who would have been tested? At-Tabari takes them to be the qasitun, the swervers of 72:14 and 72:15. Al-Baghawi says the passage has gone back to the disbelievers of Makkah. Al-Muyassar reads the disbelievers of humankind and jinn together, and al-Qurtubi, after speaking of these disbelievers, adds under it is said that all creation is meant. Then the second half of 72:17 leaves every particular group behind: wa man yu'rid, and whoever turns away. The verse begins with some people and ends with anyone.",
+            "bn": "কাদের পরীক্ষা করার কথা? তাবারীর মতে তারা সেই কাসিতূন, ৭২:১৪ ও ৭২:১৫ আয়াতে যাদের সত্য থেকে সরে যাওয়ার কথা এসেছে। বাগাভী বলেন, কথা এখানে মক্কার কাফিরদের দিকে ফিরে গেছে। মুয়াসসার মানুষ ও জিন দুই দলের কাফিরদের একসঙ্গে ধরে। কুরতুবী প্রথমে এই কাফিরদের কথাই বলেন, তারপর 'বলা হয়' বলে যোগ করেন যে এখানে গোটা সৃষ্টি উদ্দেশ্য। এরপর ৭২:১৭ আয়াতের দ্বিতীয় অর্ধেক আর কোনো নির্দিষ্ট দলের কথা বলে না: ওয়া মান ইউ'রিদ, আর যে কেউ মুখ ফিরিয়ে নেয়। আয়াতের শুরু কিছু মানুষকে নিয়ে, শেষ যে কাউকে নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Roads Called the Way",
+          "bn": "এক শব্দ, দুই পথ"
+        },
+        "p": [
+          {
+            "en": "Which way is at-tariqa? The commentators keep two answers. The first is the way of truth: had they kept to it, provision would have been made wide for them, as a test. Ibn Kathir lists for it Ibn 'Abbas (RA), who read standing straight as obedience; Mujahid, who said Islam, and also the way of truth; then Sa'id ibn Jubayr, Sa'id ibn al-Musayyib, 'Ata', as-Suddi, Muhammad ibn Ka'b al-Qurazi, Qatada and ad-Dahhak. Qatada's words are: if they had all believed, We would have made this world wide for them. Al-Muyassar takes the same side.",
+            "bn": "আত-তরীকা বলতে কোন পথ? তাফসীরকারেরা দুটি উত্তর রেখে গেছেন। প্রথমটি সত্যের পথ: তারা সে পথে অটল থাকলে তাদের রিযিক প্রশস্ত করা হতো, পরীক্ষা হিসেবে। এ মতে ইবন কাসীর নাম নেন ইবন আব্বাস (রাঃ)-এর, যিনি সোজা থাকার অর্থ করেছেন আনুগত্য। মুজাহিদ বলেছেন ইসলাম, আবার বলেছেন সত্যের পথ। এরপর আছেন সাঈদ ইবন জুবাইর, সাঈদ ইবনুল মুসাইয়িব, আতা, সুদ্দী, মুহাম্মাদ ইবন কা'ব আল-কুরাযী, কাতাদা ও দাহহাক। কাতাদার কথা হলো: তারা সবাই ঈমান আনলে আমি দুনিয়াটা তাদের জন্য প্রশস্ত করে দিতাম। মুয়াসসারও এই দিকে।"
+          },
+          {
+            "en": "The second answer is the way of misguidance. At-Tabari, whose own gloss is the way of truth, reports it from others: had they stayed on misguidance, We would have given them ample provision, to draw them on by it; and he names Abu Mijlaz for it. Al-Baghawi names ar-Rabi' ibn Anas, Zayd ibn Aslam, al-Kalbi and Ibn Kaysan. Ibn Kathir sets 6:44 and 23:55 to 23:56 beside it, and al-Qurtubi says its holders argued from 6:44 and 43:33. How gifts can draw a people on is told in the reflections on 23:55 and 23:56.",
+            "bn": "দ্বিতীয় উত্তর গোমরাহির পথ। তাবারীর নিজের ব্যাখ্যা সত্যের পথ, তবে অন্যদের এ মতটিও তিনি আনেন: তারা গোমরাহির উপর থেকে গেলে আমি তাদের রিযিকে প্রাচুর্য দিতাম, যেন তা দিয়ে তাদের ধাপে ধাপে টেনে নিই। এ মতে তিনি আবু মিজলাযের নাম নেন। বাগাভী নাম নেন রাবী ইবন আনাস, যায়দ ইবন আসলাম, কালবী ও ইবন কায়সানের। ইবন কাসীর এর পাশে রাখেন ৬:৪৪ আর ২৩:৫৫ ও ২৩:৫৬। কুরতুবী জানান, এ মতের লোকেরা দলিল দিয়েছেন ৬:৪৪ ও ৪৩:৩৩ থেকে। নিয়ামত দিয়ে কীভাবে কাউকে টেনে নেওয়া হয়, সে আলোচনা আছে ২৩:৫৫ ও ২৩:৫৬ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Both sides have their reasons. Al-Qurtubi finds the first more fitting: the way carries the definite article, so it ought to be the way of guidance, and standing straight happens only with guidance. Ibn Kathir says the second has a point, and that the words to test them in it support it. The early names do not divide neatly either. Zayd ibn Aslam is listed for the second, yet Ibn Kathir has a gloss of his, through Malik, under the first: to test who goes on upon guidance and who turns back to error. No choice is made here.",
+            "bn": "দুই পক্ষেরই যুক্তি আছে। কুরতুবীর কাছে প্রথমটি বেশি মানানসই। তরীকা শব্দটি এসেছে নির্দিষ্ট করে, তাই তা হিদায়াতের পথ হওয়াই উচিত। আর হিদায়াত ছাড়া তো সোজা থাকা হয় না। ইবন কাসীর বলেন, দ্বিতীয় মতেরও ভিত্তি আছে, আর 'যেন তা দিয়ে তাদের পরীক্ষা করি' কথাটি তাকে জোর দেয়। আগের যুগের নামগুলোও পরিষ্কার দুই ভাগে পড়ে না। যায়দ ইবন আসলামের নাম দ্বিতীয় মতের তালিকায়, অথচ মালিকের সূত্রে তাঁর এক ব্যাখ্যা ইবন কাসীর এনেছেন প্রথম মতের অধীনে: কে হিদায়াতে টিকে থাকে আর কে গোমরাহিতে ফিরে যায়, তা পরখ করতে। এ লেখায় কোনো একটিকে বেছে নেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Water Standing for Provision",
+          "bn": "পানি যেখানে রিযিকের উপমা"
+        },
+        "p": [
+          {
+            "en": "Most of the comments read here hear more than water in the water. Al-Qurtubi explains the promise as We would have made this world wide for them, and says abundant water was struck as a likeness for that, since good and provision all come by rain. Al-Baghawi says much the same under 72:16. In at-Tabari, Mujahid and Sa'id ibn Jubayr gloss it as much wealth. Ad-Dahhak also calls it a likeness, and he compares 5:66 and 7:96, where plenty from the sky and the earth is promised for faith and for upholding what Allah sent down.",
+            "bn": "এখানে পড়া বেশির ভাগ ব্যাখ্যায় পানি মানে শুধু পানি নয়। কুরতুবী প্রতিশ্রুতিটির অর্থ করেন: আমি তাদের জন্য দুনিয়া প্রশস্ত করে দিতাম। তিনি বলেন, প্রচুর পানি এখানে তারই উপমা। কারণ কল্যাণ আর রিযিক সবই আসে বৃষ্টির মাধ্যমে। বাগাভীও ৭২:১৬ আয়াতে প্রায় একই কথা বলেন। তাবারীর কিতাবে মুজাহিদ ও সাঈদ ইবন জুবাইর এর অর্থ করেছেন অনেক সম্পদ। দাহহাকও একে উপমা বলেন। তিনি মিলিয়ে দেখান ৫:৬৬ ও ৭:৯৬, যেখানে ঈমান আর আল্লাহর নাযিল করা কিতাব কায়েম রাখার জন্য আসমান ও যমীনের প্রাচুর্যের ওয়াদা আছে।"
+          },
+          {
+            "en": "Some reports also place a real dry spell behind the image. Ibn Kathir quotes Muqatil that the words came down about the disbelievers of Quraysh when they were kept from rain for seven years, and al-Baghawi has him place them after those years. Al-Qurtubi mentions the seven years without naming him. None of them gives a chain, so this stands as Muqatil's word and nothing is built on it. A similar report about Makkah is discussed in the reflection on 42:28.",
+            "bn": "কিছু বর্ণনায় এই উপমার পেছনে সত্যিকারের খরার কথাও আছে। ইবন কাসীর মুকাতিলের কথা এনেছেন: কুরাইশের কাফিররা যখন সাতটি বছর বৃষ্টি থেকে বঞ্চিত ছিল, তখন তাদের নিয়েই কথাগুলো নাযিল হয়। বাগাভীর বর্ণনায় মুকাতিল বলেন, এটি তাদের থেকে সাত বছর বৃষ্টি তুলে নেওয়ার পরের কথা। কুরতুবী সাত বছরের উল্লেখ করেন, তবে কারও নাম নেন না। কেউই কোনো সনদ দেননি। তাই এটি মুকাতিলের কথা হিসেবেই জানানো হলো, এর উপর কিছু দাঁড় করানো হচ্ছে না। মক্কা নিয়ে এমন আরেকটি বর্ণনার আলোচনা আছে ৪২:২৮ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Plenty Would Show",
+          "bn": "প্রাচুর্যে যা ধরা পড়ে"
+        },
+        "p": [
+          {
+            "en": "The verb comes from fitna, and the commentators gloss it here with two plain words, ikhtibar and ibtila', trying and testing. At-Tabari and al-Qurtubi carry a saying of 'Umar (RA) on these verses: \"Wherever there is water there is wealth, and wherever there is wealth there is trial\" (our translation). His sentence follows the order of the verses, from water to wealth to trial. Read beside it, the small word fihi, in it, sets the test inside the gift itself and not somewhere after it.",
+            "bn": "ক্রিয়াটি এসেছে ফিতনা থেকে। তাফসীরকারেরা এখানে তার অর্থ করেন দুটি সহজ শব্দে: ইখতিবার ও ইবতিলা, যাচাই করা আর পরীক্ষা করা। এ আয়াতগুলো প্রসঙ্গে তাবারী ও কুরতুবী উমর (রাঃ)-এর একটি কথা এনেছেন: \"যেখানে পানি, সেখানে সম্পদ। আর যেখানে সম্পদ, সেখানে পরীক্ষা\" (আমাদের অনুবাদ)। তাঁর কথাটা আয়াতের ক্রম ধরেই এগোয়, পানি থেকে সম্পদ, সম্পদ থেকে পরীক্ষা। এর পাশে রাখলে ছোট শব্দ ফীহি, অর্থাৎ তার মধ্যে, পরীক্ষাকে বসিয়ে দেয় নিয়ামতের ভেতরেই, তার পরে কোথাও নয়।"
+          },
+          {
+            "en": "What would the test bring out? Al-Qurtubi says: how they give thanks for those blessings. Al-Baghawi says the same of what they had been granted, and gives this view from Sa'id ibn al-Musayyib, 'Ata', ad-Dahhak, Qatada, Muqatil and al-Hasan. Al-Muyassar asks the same. As-Sa'di's answer is different: so that the truthful may be told from the liar. Zayd ibn Aslam's was who stays upon guidance. Thanks, truthfulness and staying are three things that ease can bring to light as surely as hardship does.",
+            "bn": "এ পরীক্ষায় কী বেরিয়ে আসবে? কুরতুবী বলেন, ওই নিয়ামতগুলোর শোকর তারা কেমন করে। বাগাভীও বলেন, যা তাদের দেওয়া হয়েছে তার শোকর তারা কেমন করে। এ মত তিনি এনেছেন সাঈদ ইবনুল মুসাইয়িব, আতা, দাহহাক, কাতাদা, মুকাতিল ও হাসান থেকে। মুয়াসসারেরও একই প্রশ্ন: আল্লাহর নিয়ামতের শোকর তারা কীভাবে করে। সা'দীর উত্তর আলাদা: যেন সত্যবাদী আর মিথ্যাবাদী আলাদা হয়ে যায়। যায়দ ইবন আসলামের উত্তর ছিল, কে হিদায়াতে টিকে থাকে। শোকর, সততা আর টিকে থাকা, এই তিনটি কষ্টের দিনে যেমন ধরা পড়ে, সচ্ছলতার দিনেও তেমনি।"
+          },
+          {
+            "en": "On the second reading the same words are darker. Al-Baghawi paraphrases them: We would have given them much wealth, as a punishment for them and a drawing on, until they were tempted by it and We punished them. Yet the trial still runs through the thing given. On one reading plenty would come to people on the right way and ask for their thanks; on the other it would come to people who had left it. On neither does the plenty itself settle where a person stands with Allah.",
+            "bn": "দ্বিতীয় মতে একই কথা অনেক ভারী হয়ে ওঠে। বাগাভী তার অর্থ করেন: আমি তাদের অনেক সম্পদ দিতাম, তাদের শাস্তি হিসেবে আর ধাপে ধাপে টেনে নিতে, যতক্ষণ না তারা তাতে মজে যায় আর আমি তাদের শাস্তি দিই। তবু পরীক্ষাটা চলে সেই দেওয়া জিনিসের ভেতর দিয়েই। এক মতে প্রাচুর্য আসত সঠিক পথের মানুষের কাছে, আর তাদের কাছে শোকর চাইত। অন্য মতে আসত তাদের কাছে, যারা সে পথ ছেড়ে গেছে। আল্লাহর কাছে কে কোথায় দাঁড়িয়ে আছে, কোনো মতেই শুধু প্রাচুর্য দেখে তার ফয়সালা হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fear Greater Than Poverty",
+          "bn": "অভাবের চেয়ে বড় ভয়"
+        },
+        "p": [
+          {
+            "en": "After weighing the two readings, al-Qurtubi sets two sayings of the Prophet ﷺ beside the verse. Neither of them mentions it, so they stand here as general teaching. One is in al-Bukhari's Sahih (4015), from 'Amr ibn 'Awf (RA). Abu 'Ubayda had come back from Bahrain with money, and the Ansar, hearing of it, prayed the dawn prayer with the Prophet ﷺ and then came before him. He smiled when he saw them, and said he thought they had heard that Abu 'Ubayda had brought something. They said they had.",
+            "bn": "দুই মত মিলিয়ে দেখার পর কুরতুবী আয়াতের পাশে নবী ﷺ-এর দুটি হাদীস রাখেন। কোনোটিতেই এ আয়াতের উল্লেখ নেই, তাই এখানে এগুলো সাধারণ শিক্ষা হিসেবেই আসছে। একটি আছে সহীহ বুখারীতে (৪০১৫), আমর ইবন আওফ (রাঃ) থেকে। আবু উবায়দা (রাঃ) বাহরাইন থেকে অর্থ নিয়ে ফিরেছেন। খবর শুনে আনসাররা নবী ﷺ-এর সঙ্গে ফজরের নামায পড়লেন, তারপর তাঁর সামনে এসে দাঁড়ালেন। তাঁদের দেখে তিনি মুচকি হাসলেন। বললেন, তাঁর মনে হয় আবু উবায়দা কিছু একটা এনেছেন, সে খবর তাঁরা পেয়েছেন। তাঁরা বললেন, হ্যাঁ।"
+          },
+          {
+            "en": "Then he said: \"Be happy, and hope for what will please you. By Allah, I am not afraid that you will be poor, but I fear that worldly wealth will be bestowed upon you as it was bestowed upon those who lived before you. So you will compete amongst yourselves for it, as they competed for it and it will destroy you as it did them.\" He does not scold them for coming, and the good news is not taken back. The fear is for what may follow it, the competing.",
+            "bn": "এরপর তিনি বললেন: \"সুসংবাদ নাও, আর যা তোমাদের খুশি করবে তার আশা রাখো। আল্লাহর কসম, তোমাদের অভাব নিয়ে আমার ভয় নেই। আমার ভয়, তোমাদের জন্য দুনিয়া প্রশস্ত করে দেওয়া হবে, যেমন দেওয়া হয়েছিল তোমাদের আগের লোকদের। তখন তোমরা তা নিয়ে পাল্লা দেবে, যেমন তারা দিয়েছিল। আর তা তোমাদের ধ্বংস করবে, যেমন তাদের করেছিল।\" আসার জন্য তিনি তাঁদের বকেননি, সুসংবাদটাও ফিরিয়ে নেননি। ভয়টা তার পরের ধাপ নিয়ে, পাল্লা দেওয়া নিয়ে।"
+          },
+          {
+            "en": "The other is from Abu Sa'id al-Khudri (RA), in Sahih Muslim (1052), with a like report in al-Bukhari (6427). Al-Qurtubi quotes only its opening, that what the Prophet ﷺ feared most for them was the splendour of this world which Allah would bring out for them. In the full report someone asks whether good can bring evil. He answers that good brings only good, and that wealth taken rightly and spent rightly is a fine help, while whoever takes it wrongly is like one who eats and is never filled.",
+            "bn": "অন্যটি আবু সাঈদ খুদরী (রাঃ) থেকে, সহীহ মুসলিমে (১০৫২)। এমন বর্ণনা বুখারীতেও আছে (৬৪২৭)। কুরতুবী এনেছেন শুধু শুরুর অংশ: তাঁদের জন্য নবী ﷺ সবচেয়ে বেশি ভয় করতেন দুনিয়ার সেই জৌলুসকে, যা আল্লাহ তাঁদের জন্য বের করে দেবেন। পুরো বর্ণনায় একজন জিজ্ঞেস করেন, ভালো কি মন্দ নিয়ে আসতে পারে? তিনি জবাব দেন, ভালো থেকে ভালোই আসে। হক পথে নেওয়া আর হক জায়গায় খরচ করা সম্পদ চমৎকার সহায়। আর যে তা না-হকভাবে নেয়, সে ওই লোকের মতো, যে খেয়েই চলে অথচ তার পেট ভরে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turning From the Reminder",
+          "bn": "উপদেশ থেকে মুখ ফেরানো"
+        },
+        "p": [
+          {
+            "en": "Wa man yu'rid 'an dhikri rabbihi: and whoever turns away from the remembrance of his Lord. At-Tabari explains dhikr as the reminder his Lord gave him, which is this Qur'an, and turning away as leaving off listening to it and putting it to use. Al-Qurtubi gives the Qur'an too, from Ibn Zayd. As-Sa'di says it is Allah's Book, which the person did not follow or yield to, but was heedless of and distracted from. Al-Muyassar lists what is turned from: obeying his Lord, and hearing the Qur'an, pondering it and acting on it.",
+            "bn": "ওয়া মান ইউ'রিদ আন যিকরি রাব্বিহী: আর যে কেউ তার রবের যিকির থেকে মুখ ফিরিয়ে নেয়। তাবারীর ব্যাখ্যায় যিকির হলো সেই উপদেশ, যা তার রব তাকে দিয়েছেন, আর তা এই কুরআন। মুখ ফেরানো মানে তা শোনা আর কাজে লাগানো ছেড়ে দেওয়া। কুরতুবীও ইবন যায়দ থেকে কুরআনের কথাই এনেছেন। সা'দী বলেন, এ হলো আল্লাহর কিতাব, লোকটি যা অনুসরণ করেনি, মেনে নেয়নি, বরং গাফেল থেকে অন্য কিছুতে মেতে ছিল। কী থেকে মুখ ফেরানো, মুয়াসসার তার তালিকা দেয়: রবের আনুগত্য, আর কুরআন শোনা, তা নিয়ে ভাবা ও সে অনুযায়ী আমল করা।"
+          },
+          {
+            "en": "Al-Qurtubi then separates two kinds of turning. If the words concern disbelievers, it is turning from accepting the Qur'an; if they concern believers, it is turning from acting on it. So his entry leaves room for someone who accepts every verse and leaves it undone. He adds a further sense under it is said: he did not give thanks for his Lord's blessings. Taken that way, the two halves of 72:17 meet. Plenty is given to see how people thank, and the one warned is the one who did not.",
+            "bn": "কুরতুবী এরপর দুটি মুখ ফেরানোকে আলাদা করেন। কথাটা কাফিরদের নিয়ে হলে এর মানে কুরআন কবুল না করা। আর মুমিনদের নিয়ে হলে এর মানে কুরআন অনুযায়ী আমল না করা। তাঁর এ ব্যাখ্যায় তাই এমন মানুষের কথাও আসে, যে প্রতিটি আয়াত মানে, কিন্তু আমলে আনে না। 'বলা হয়' বলে তিনি আরও একটি অর্থ যোগ করেন: সে তার রবের নিয়ামতের শোকর করেনি। এভাবে ধরলে ৭২:১৭ আয়াতের দুই অর্ধেক এক জায়গায় এসে মেলে। প্রাচুর্য দেওয়া হয় মানুষ কেমন শোকর করে তা দেখতে, আর সতর্ক করা হয় তাকে, যে শোকর করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Uphill, With No Rest",
+          "bn": "বিরামহীন চড়াই"
+        },
+        "p": [
+          {
+            "en": "The reciters differ between yasluk-hu, He will make him enter, which at-Tabari refers back to the man's Lord, and nasluk-hu, We will make him enter, which he links to We might test them. What he enters is 'adhaban sa'ada. At-Tabari glosses it as a severe, hard punishment. Ibn 'Abbas (RA) calls it a hardship of punishment in which he climbs, and Qatada a punishment with no rest in it. Al-Baghawi adds Muqatil, that there is no joy in it, and al-Hasan, that it only grows more severe.",
+            "bn": "এখানে দুটি কিরাআত আছে। একটি ইয়াসলুকহু, তিনি তাকে প্রবেশ করাবেন। তাবারীর মতে এ কথা ফেরে লোকটির রবের দিকে। অন্যটি নাসলুকহু, আমি তাকে প্রবেশ করাব। তাবারী একে মেলান 'যেন আমি তাদের পরীক্ষা করি' কথার সঙ্গে। সে যেখানে প্রবেশ করবে, তা আযাবান সা'আদা। তাবারী এর অর্থ করেন কঠিন, কষ্টকর আযাব। ইবন আব্বাস (রাঃ) বলেন, আযাবের এমন কষ্ট, যাতে সে চড়তে থাকবে। কাতাদা বলেন, এমন আযাব যাতে কোনো বিরাম নেই। বাগাভী যোগ করেন মুকাতিলের কথা, তাতে কোনো আনন্দ নেই, আর হাসানের কথা, তা শুধু আরও কঠিন হতে থাকে।"
+          },
+          {
+            "en": "Everyday Arabic helps with the word. Al-Qurtubi says a matter climbs on a person when it is hard on him, and quotes 'Umar (RA) as saying that nothing was ever as hard on him as the sermon at a marriage. The punishment, he says, is described with climbing because it rises over the one punished and overpowers him until he cannot bear it. Al-Baghawi traces the word to the plain fact that going uphill is hard.",
+            "bn": "রোজকার আরবি ব্যবহার থেকে শব্দটা বোঝা সহজ হয়। কুরতুবী বলেন, কোনো বিষয় কারও জন্য কঠিন হলে আরবরা বলে, বিষয়টা তার উপর চড়ে বসেছে। তিনি উমর (রাঃ)-এর কথা আনেন: বিয়ের খুতবার মতো কঠিন তাঁর কাছে আর কিছু ছিল না। তাঁর মতে আযাবকে চড়ার শব্দে বর্ণনা করা হয়েছে, কারণ তা আযাবে পড়া মানুষটির উপর চেপে বসে, তাকে কাবু করে ফেলে, শেষে সে আর সইতে পারে না। বাগাভী শব্দটির মূল খোঁজেন একটা সহজ কথায়: চড়াই বেয়ে ওঠা কষ্টের।"
+          },
+          {
+            "en": "Others hear the name of a place. 'Ikrima relays from Ibn 'Abbas (RA) that it is a mountain in Hell, so his name stands with both explanations, and Ibn Kathir reports from Sa'id ibn Jubayr that it is a well there. Al-Qurtubi also relays accounts of a smooth rock that must be climbed, which al-Kalbi ties to 74:17; that climb has its own reflection there. None of the commentaries read here traces the mountain or the well back to the Prophet ﷺ in its entry on this verse.",
+            "bn": "অন্যরা একে একটা জায়গার নাম হিসেবে শোনেন। ইকরিমা ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, এটি জাহান্নামের একটি পাহাড়। তাই দুই ব্যাখ্যাতেই তাঁর নাম আছে। ইবন কাসীর সাঈদ ইবন জুবাইর থেকে জানান, এটি সেখানকার একটি কূপ। কুরতুবী এমন এক মসৃণ পাথরের বর্ণনাও আনেন, যা বেয়ে উঠতে হবে। কালবী তাকে মেলান ৭৪:১৭ আয়াতের সঙ্গে। সে চড়াইয়ের আলোচনা ওই আয়াতের লেখায় আছে। এখানে পড়া তাফসীরকারদের কেউই এ আয়াতের আলোচনায় পাহাড় বা কূপের কথাকে নবী ﷺ পর্যন্ত পৌঁছাননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rain and Drought Convict No One",
+          "bn": "বৃষ্টি বা খরা কারও রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse says why Allah would have given that water, and what awaits whoever turns from His reminder. It describes what the text describes and licenses nothing against any living person or community. No living person's wealth may be read from it as a test set for them or a punishment prepared for them, and no people's drought or flood as a sign of their faith. The commentators differed over which way this plenty belonged to; a guess about a neighbour's has far less to stand on.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আল্লাহ সেই পানি কেন দিতেন, আর যে তাঁর উপদেশ থেকে মুখ ফেরায় তার জন্য কী অপেক্ষা করছে, আয়াতটি তা-ই বলে। আয়াত যা বর্ণনা করে তা-ই বর্ণনা করে, জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছুর অনুমতি দেয় না। এ আয়াত দেখিয়ে জীবিত কারও সম্পদকে তার পরীক্ষা বা তার জন্য তৈরি শাস্তি বলা যাবে না। কোনো জনপদের খরা বা বন্যাকেও তাদের ঈমানের আলামত বলা যাবে না। এই প্রাচুর্য কোন পথের, তা নিয়েই তাফসীরকারদের মতভেদ আছে। প্রতিবেশীর প্রাচুর্য নিয়ে আন্দাজের ভিত্তি তো আরও অনেক দুর্বল।"
+          },
+          {
+            "en": "What is left is a use turned inward. A comfortable week can be asked the verse's two questions. Did thanks go with the meal, the wage, the rain on the roof? And was the Qur'an heard in that week as closely as in an anxious one, with one thing from it put to use? Both can begin today: thank Allah for one blessing by name, read a few verses slowly, and act on one of them before the week is out.",
+            "bn": "বাকি থাকে নিজের দিকে তাকানো। আরামে কাটা একটা সপ্তাহকে আয়াতের দুটি প্রশ্ন করা যায়। খাবার, বেতন, ছাদে পড়া বৃষ্টি, এসবের সঙ্গে কি শোকর ছিল? আর দুশ্চিন্তার সপ্তাহে কুরআন যত মন দিয়ে শুনি, এ সপ্তাহেও কি ততটা শুনেছি, আর তার অন্তত একটা কথা কাজে লাগিয়েছি? দুটোই আজ শুরু করা যায়। একটা নিয়ামতের নাম নিয়ে আল্লাহর শোকর করুন, কয়েকটি আয়াত ধীরে পড়ুন, আর সপ্তাহ শেষ হওয়ার আগে তার একটির উপর আমল করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "72:18": {
     "sections": [
       {
