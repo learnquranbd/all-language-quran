@@ -2727,6 +2727,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "45:29": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Summons, a Voice",
+          "bn": "ডাকের পর কিতাবের কথা"
+        },
+        "p": [
+          {
+            "en": "Hadha kitabuna yantiqu 'alaykum bil-haqq, inna kunna nastansikhu ma kuntum ta'malun: this is Our book, it speaks about you in truth; We used to have copied whatever you were doing. In Arabic it is eleven words. The scene was set in 45:28, and the reflection on that verse describes the nations on their knees and asks whether the book each is called to means its deeds or its scripture. There the book belonged to the nation: its book. One verse later the same word has another owner: Our book.",
+            "bn": "হাযা কিতাবুনা ইয়ানতিকু আলাইকুম বিল হাক্ক, ইন্না কুন্না নাসতানসিখু মা কুনতুম তা'মালূন: এই আমার কিতাব, তোমাদের ব্যাপারে সত্য কথা বলছে। তোমরা যা করতে, আমি তা লিপিবদ্ধ করাতাম। আরবিতে শব্দ ১১টি। দৃশ্যটা সাজানো হয়েছে ৪৫:২৮ আয়াতেই। জাতিগুলো কীভাবে নতজানু, আর যে কিতাবের দিকে তাদের ডাক পড়ে তা আমলনামা নাকি নাযিল হওয়া কিতাব, সে আলোচনা ওই আয়াতের লেখায় আছে। সেখানে কিতাবটি ছিল জাতির নিজের: তার কিতাব। এক আয়াত পরে একই শব্দের মালিক বদলে গেল: আমার কিতাব।"
+          },
+          {
+            "en": "Who says Our? Al-Qurtubi records two answers, each introduced only by it is said: these are Allah's words to them, or they are the words of the angels. He prefers neither. At-Tabari and as-Sa'di both explain the sentence in Allah's own voice, speaking of Our keepers and of what We sent down. Al-Qurtubi also allows more than one way to join the words: this is Our book, speaking about you, or, this book of Ours speaks about you. The sense hardly moves between them.",
+            "bn": "'আমার' কথাটা কার মুখের? কুরতুবী দুটি উত্তর আনেন, দুটোই শুধু 'বলা হয়' বলে: এ তাদের উদ্দেশে আল্লাহর কথা, অথবা এ ফেরেশতাদের কথা। কোনোটিকে তিনি এগিয়ে রাখেন না। তাবারী আর সা'দী দুজনেই বাক্যটির ব্যাখ্যা দেন আল্লাহর নিজের জবানিতে। একজনের ভাষ্যে আসে আমার পাহারাদার ফেরেশতাদের কথা, অন্যজনের ভাষ্যে আমি যা নাযিল করেছি তার কথা। শব্দগুলো জোড়া দেওয়ার একাধিক পথও কুরতুবী খোলা রাখেন: এই আমার কিতাব, তোমাদের ব্যাপারে কথা বলছে; কিংবা, আমার এই কিতাব তোমাদের ব্যাপারে কথা বলে। দুই পথে অর্থ প্রায় একই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Pages Are These",
+          "bn": "এ কোন কিতাবের পাতা"
+        },
+        "p": [
+          {
+            "en": "Most of the commentaries read here take the book as the record written by the recording angels. Al-Baghawi opens with diwan al-hafaza, the register of the keepers. Ibn Kathir and the Muyassar explain it by the deeds those keepers were ordered to write. At-Tabari calls it the book that each nation dictated to its keepers in this world. His verb, amlat, she dictated, deserves a pause. The angels hold the pen, but on this wording the content comes from the people whose book it is.",
+            "bn": "এখানে দেখা তাফসীরগুলোর বেশিরভাগের কাছে এ হলো আমল-লেখক ফেরেশতাদের লেখা খাতা। বাগাভী শুরুই করেন 'দীওয়ানুল হাফাযাহ' দিয়ে, অর্থাৎ পাহারাদার ফেরেশতাদের নথি। ইবন কাসীর আর মুয়াসসার কিতাবটিকে বোঝান সেই আমল দিয়ে, যা লিখতে ওই ফেরেশতাদের আদেশ দেওয়া হয়েছিল। তাবারীর ভাষায়, এ সেই কিতাব যা প্রত্যেক জাতি দুনিয়ায় নিজের পাহারাদার ফেরেশতাদের দিয়ে লিখিয়েছে। তাঁর ক্রিয়াটি 'আমলাত', মানে সে মুখে বলে লিখিয়েছে। শব্দটার সামনে একটু থামতে হয়। কলম ফেরেশতাদের হাতে, কিন্তু এই ভাষ্যে লেখার বিষয়বস্তু আসে যাদের কিতাব তাদেরই কাছ থেকে।"
+          },
+          {
+            "en": "A second answer looks higher. Al-Baghawi reports, as something said, that the book is the Preserved Tablet. At-Tabari carries two short reports from Ibn 'Abbas (RA). In one the book is the Mother of the Book, in which are the deeds of the children of Adam. In the other it is adh-dhikr, the Reminder, and the report explains the word no further. What the Mother of the Book is has its own discussion in the reflection on 13:39, and it is not repeated here.",
+            "bn": "দ্বিতীয় উত্তরের দৃষ্টি আরও উপরে। বাগাভী 'বলা হয়' বলে জানান, কিতাবটি হলো লাওহে মাহফুজ। তাবারী ইবন আব্বাস (রাঃ) থেকে দুটি ছোট বর্ণনা আনেন। একটিতে কিতাব মানে উম্মুল কিতাব, যাতে আদম সন্তানের আমল রয়েছে। অন্যটিতে কিতাব মানে যিকর, আর শব্দটি সেখানে আর খুলে বলা হয় না। উম্মুল কিতাব কী, সে আলোচনা ১৩:৩৯ আয়াতের লেখায় আছে, এখানে আর তোলা হলো না।"
+          },
+          {
+            "en": "As-Sa'di hears a third thing in the opening words: this is Our book which We sent down to you, and it decides between you with the truth, which is justice. That is revealed scripture. When he reaches the second half of the verse he writes: and this is the book of deeds. So his two short lines seem to find two books in one verse, one sent down to people and one written about them. The three answers are set side by side here, and none is ranked.",
+            "bn": "সা'দী আয়াতের শুরুতে তৃতীয় এক অর্থ শোনেন: এ আমার সেই কিতাব যা আমি তোমাদের উপর নাযিল করেছি, তা তোমাদের মধ্যে ফয়সালা করে হক দিয়ে, যে হক হলো ইনসাফ। এ তো নাযিল হওয়া কিতাব। আয়াতের দ্বিতীয় অংশে এসে তিনি লেখেন: আর এ হলো আমলের কিতাব। তাঁর ছোট্ট দুই লাইনে তাই মনে হয় এক আয়াতেই দুই কিতাবের দেখা মেলে। একটি মানুষের কাছে নাযিল হয়েছে, অন্যটি মানুষকে নিয়ে লেখা হয়েছে। তিনটি উত্তর এখানে পাশাপাশি রাখা হলো, কোনোটিকে উপরে-নিচে বসানো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Figure, or a Reading Aloud",
+          "bn": "রূপক, নাকি পড়ে মনে পড়া"
+        },
+        "p": [
+          {
+            "en": "Yantiqu: it speaks. Al-Qurtubi glosses this as yashhadu, it testifies, and calls the word a borrowed expression: people say a book spoke of such a thing when it made that thing clear. Al-Baghawi says it testifies about you with a clear, sufficing explanation, so that it is as if it were speaking. On this account no sound is needed. The writing is so plain that it does the work of a voice, and whoever sees it has been told.",
+            "bn": "ইয়ানতিকু: তা কথা বলে। কুরতুবী এর অর্থ করেন ইয়াশহাদু, তা সাক্ষ্য দেয়, আর শব্দটিকে বলেন রূপক। কোনো কিতাব যখন একটা বিষয় খুলে জানিয়ে দেয়, লোকে বলে কিতাবটি এ কথা বলেছে। বাগাভী বলেন, তা তোমাদের ব্যাপারে স্পষ্ট ও পরিপূর্ণ বয়ানে সাক্ষ্য দেয়, যেন সে নিজেই কথা বলছে। এ ব্যাখ্যায় আওয়াজের দরকার পড়ে না। লেখাটা এত স্পষ্ট যে কণ্ঠের কাজ সে-ই করে দেয়। যে দেখল, তাকে যেন বলেই দেওয়া হলো।"
+          },
+          {
+            "en": "The second explanation in al-Qurtubi turns to the people holding the page. They read it, the book reminds them of what they did, and so it is as though it spoke to them. His evidence is the cry in 18:49 over a book that leaves out nothing small or great, and next to it he places 23:62, where a book with Allah speaks the truth. Each of those verses has its own reflection. Here one point is enough: people who had forgotten will be reminded by reading.",
+            "bn": "কুরতুবীর দ্বিতীয় ব্যাখ্যা তাকায় যাদের হাতে পাতাটা, তাদের দিকে। তারা পড়ে, কিতাব তাদের মনে করিয়ে দেয় তারা কী করেছিল, আর তাই মনে হয় কিতাবই যেন কথা বলছে। তাঁর দলিল ১৮:৪৯ আয়াতের সেই আর্তনাদ, যেখানে কিতাবটি ছোট-বড় কিছুই ছাড়ে না। পাশে তিনি রাখেন ২৩:৬২, যেখানে আল্লাহর কাছে থাকা এক কিতাব সত্য কথা বলে। দুটি আয়াতেরই নিজস্ব লেখা আছে। এখানে একটা কথাই যথেষ্ট: যারা ভুলে গিয়েছিল, পড়তে গিয়েই তাদের মনে পড়বে।"
+          },
+          {
+            "en": "At-Tabari gives the speaking an occasion. He words the address this way: do not be distressed that We repay you for it, for the book speaks about you in truth if you deny it, so read it. In his account, then, the book answers a denial. A person may have forgotten, or may insist that he never did such a thing. The page does not quarrel with him. It is simply opened, and he is told to read. The reflection on 7:7 returns to this verse when it asks how the account will be told.",
+            "bn": "কথা বলার উপলক্ষটা জানান তাবারী। তিনি সম্বোধনটা সাজান এভাবে: এর প্রতিদান দিচ্ছি বলে অস্থির হয়ো না। তোমরা অস্বীকার করলে কিতাব তোমাদের ব্যাপারে সত্য কথাই বলবে, কাজেই পড়ে দেখো। তাঁর ব্যাখ্যায় কিতাব তাহলে অস্বীকারের জবাব। মানুষ হয়তো ভুলে গেছে, কিংবা জোর দিয়ে বলছে, এমন কাজ সে কখনো করেনি। পাতা তার সঙ্গে ঝগড়া করে না। শুধু খুলে ধরা হয়, আর তাকে বলা হয় পড়তে। হিসাব কীভাবে শোনানো হবে, সে প্রশ্নে ৭:৭ আয়াতের লেখাটিও এ আয়াতের কাছে ফিরে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Padded Nor Trimmed",
+          "bn": "বাড়তিও নেই, কমতিও নেই"
+        },
+        "p": [
+          {
+            "en": "Bil-haqq: in truth. Ibn Kathir spells out what that means for a record. It brings all your deeds before you, min ghayri ziyadatin wa la naqs, with nothing added and nothing missing. The Muyassar says the same in nearly the same words. Ibn Kathir then quotes 18:49 to its end, where people find what they did present before them and your Lord wrongs no one. So this truth faces two ways. The book will hold no deed that was never done, and it will lack none that was.",
+            "bn": "বিল হাক্ক: সত্যের সঙ্গে। একটা খাতার বেলায় এর মানে কী, ইবন কাসীর তা খুলে বলেন। কিতাবটি তোমাদের সব আমল সামনে এনে হাজির করে, মিন গাইরি যিয়াদাতিন ওয়া লা নাকস, কিছু না বাড়িয়ে, কিছু না কমিয়ে। মুয়াসসারও প্রায় একই শব্দে একই কথা বলে। এরপর ইবন কাসীর ১৮:৪৯ আয়াত শেষ পর্যন্ত আনেন, যেখানে মানুষ নিজের কাজ সামনে হাজির পায়, আর আপনার রব কারও উপর জুলুম করেন না। এ সত্যের তাই দুই দিক। যে কাজ হয়নি তা কিতাবে থাকবে না, আর যা হয়েছে তা বাদও পড়বে না।"
+          },
+          {
+            "en": "We rarely meet an account like that. A friend softens the story when he tells it, someone we have hurt sharpens it, and we do the heaviest editing ourselves. The book in this verse does none of this. For a person blamed for something he never did, that is a comfort. For a person praised for something he never did, it is a warning. And for a person whose good was seen by nobody, it is a promise that being unseen by people did not leave it unwritten.",
+            "bn": "এমন বিবরণ আমরা কমই পাই। বন্ধু গল্পটা বলে একটু নরম করে, যাকে কষ্ট দিয়েছি সে বলে ধার দিয়ে, আর সবচেয়ে বেশি কাটছাঁট করি আমরা নিজেরাই। এ আয়াতের কিতাব এর কোনোটাই করে না। না করা কাজের দোষ যার ঘাড়ে চেপেছে, তার জন্য এ সান্ত্বনা। না করা কাজের প্রশংসা যে কুড়িয়েছে, তার জন্য এ সাবধানবাণী। আর যার ভালো কাজ কেউ দেখেনি, তার জন্য এ এক প্রতিশ্রুতি: মানুষের চোখ এড়িয়েছে বলে লেখা থেকে তা বাদ যায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fixed, Written, Kept",
+          "bn": "বসানো, লেখা, ধরে রাখা"
+        },
+        "p": [
+          {
+            "en": "Then comes the reason the book can speak: inna kunna nastansikhu ma kuntum ta'malun. Most of the commentaries read here hear an order to write. At-Tabari: We used to have Our keepers write your deeds, so they fix them in the books. Ibn Kathir and the Muyassar: We used to command the keepers to write your deeds. Al-Baghawi agrees, and he also collects three early glosses for the verb, each a single word: ad-Dahhak says We fix, as-Suddi says We write, and al-Hasan says We keep.",
+            "bn": "কিতাব কেন কথা বলতে পারে, এবার তার কারণ আসে: ইন্না কুন্না নাসতানসিখু মা কুনতুম তা'মালূন। এখানে দেখা তাফসীরগুলোর বেশিরভাগ এতে লেখার আদেশ শোনে। তাবারী: আমি আমার পাহারাদার ফেরেশতাদের দিয়ে তোমাদের আমল লেখাতাম, তারা কিতাবে তা বসিয়ে দিত। ইবন কাসীর আর মুয়াসসার: আমি পাহারাদার ফেরেশতাদের আদেশ দিতাম তোমাদের আমল লিখতে। বাগাভীও একমত। সেই সঙ্গে তিনি ক্রিয়াটির তিনটি পুরোনো অর্থ জড়ো করেন, প্রতিটি এক শব্দের। দাহহাক বলেন, আমি বসিয়ে রাখি। সুদ্দী বলেন, আমি লিখি। হাসান বলেন, আমি সংরক্ষণ করি।"
+          },
+          {
+            "en": "Yet the verb shares its root with nuskha, a copy, a word explained in the reflection on 7:154, and some of the early voices kept that sense. Al-Qurtubi gives al-Hasan's view more fully: We copy what the keepers wrote about the children of Adam, because the keepers raise the sheets of deeds to the treasurers. Here the angels' page is the original, and a second writing is made from it. Al-Baghawi and al-Qurtubi also pass on, only as it is said, that idle or neutral things are left out of the lasting record; a sifting of this kind is described at 50:18.",
+            "bn": "তবে ক্রিয়াটির মূল আর নুসখা, অর্থাৎ অনুলিপি, একই ধাতু থেকে। শব্দটার ব্যাখ্যা আছে ৭:১৫৪ আয়াতের লেখায়। পূর্বসূরিদের কেউ কেউ সেই অর্থটাই ধরে রেখেছেন। হাসানের মতটা কুরতুবী আরেকটু বিস্তারে আনেন: পাহারাদার ফেরেশতারা আদম সন্তানের যা লিখেছেন, আমি তা অনুলিপি করাই, কারণ তাঁরা আমলের পাতাগুলো ভাণ্ডাররক্ষী ফেরেশতাদের কাছে তুলে দেন। এখানে মূল হলো ফেরেশতাদের পাতা, আর তা থেকে তৈরি হয় দ্বিতীয় লেখা। বাগাভী আর কুরতুবী শুধু 'বলা হয়' বলে আরও জানান, মামুলি কথা, যাতে সওয়াবও নেই, গুনাহও নেই, তা স্থায়ী লেখায় থাকে না। এমন বাছাইয়ের বর্ণনা আছে ৫০:১৮ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Copy Without an Original",
+          "bn": "মূল ছাড়া অনুলিপি হয় না"
+        },
+        "p": [
+          {
+            "en": "Copied from what? Al-Baghawi passes on, only as it is said, a view in which the angels copy each year from the Preserved Tablet what the children of Adam will do. The reason that comes with it is about language: copying is only ever from an original, so one book is copied from another. Al-Qurtubi relays the same point from Ibn 'Abbas (RA) as a question: \"And is copying ever done except from a book?\" (our translation). On this view the word itself sends the reader looking for an earlier page.",
+            "bn": "কিসের অনুলিপি? বাগাভী শুধু 'বলা হয়' বলে একটি মত আনেন: আদম সন্তান যা করবে, ফেরেশতারা প্রতি বছর লাওহে মাহফুজ থেকে তা নকল করেন। সঙ্গে যে যুক্তি আসে, তা ভাষার: মূল ছাড়া অনুলিপি হয় না, তাই এক কিতাব থেকে আরেক কিতাব নকল হয়। একই কথা কুরতুবী আনেন ইবন আব্বাস (রাঃ) থেকে, প্রশ্নের আকারে: \"কোনো কিতাব থেকে ছাড়া কি নকল হয়?\" (আমাদের অনুবাদ)। এ মতে শব্দটাই পাঠককে আগের একটা পাতা খুঁজতে পাঠায়।"
+          },
+          {
+            "en": "At-Tabari also carries a long report from Ibn 'Abbas (RA) under this verse. It is a Companion's account, not raised to the Prophet ﷺ, and at-Tabari does not grade it. So only its topics are named here: the Pen and what it was told to write, and the angels set over people and over the book. The Pen has its own discussion in the reflection on 57:22 and 57:23. Nothing in this article rests on that report; the point about copying was given above from al-Baghawi and al-Qurtubi.",
+            "bn": "তাবারী এ আয়াতে ইবন আব্বাস (রাঃ) থেকে একটি দীর্ঘ বর্ণনাও আনেন। এটি একজন সাহাবীর কথা, নবী ﷺ-এর কথা হিসেবে আনা নয়, আর তাবারী এর কোনো মান উল্লেখ করেন না। তাই এখানে শুধু এর বিষয়গুলোর নাম থাকল: কলম ও তাকে যা লিখতে বলা হয়েছিল, আর মানুষের উপর ও কিতাবের উপর নিযুক্ত ফেরেশতারা। কলমের আলোচনা আছে ৫৭:২২ ও ৫৭:২৩ আয়াতের লেখায়। এ লেখার কোনো কথা ওই বর্ণনার উপর দাঁড়িয়ে নেই। অনুলিপির কথাটা উপরে এসেছে বাগাভী আর কুরতুবী থেকে।"
+          },
+          {
+            "en": "Ibn Kathir, from Ibn 'Abbas and others, describes two sets of angels comparing their books. Those who wrote the deeds go up with them, and what they carry is set against what was brought out from the Preserved Tablet on each Laylat al-Qadr; not a letter is over and not a letter is short. In al-Qurtubi's version the copy is made in Ramadan and compared every Thursday. 'Ali (RA), in at-Tabari and al-Qurtubi, speaks of angels who come down every day with something in which they write these deeds. The timings differ, and none of these commentaries joins them into one calendar.",
+            "bn": "ইবন কাসীর ইবন আব্বাস ও অন্যদের থেকে আনেন দুই দল ফেরেশতার কিতাব মেলানোর কথা। যাঁরা আমল লিখেছেন তাঁরা তা নিয়ে উপরে ওঠেন। প্রতি লাইলাতুল কদরে লাওহে মাহফুজ থেকে যা বের করে দেওয়া হয়েছে, তার সঙ্গে সেটা মেলানো হয়। একটি অক্ষরও বেশি হয় না, একটি অক্ষরও কম পড়ে না। কুরতুবীর বর্ণনায় নকলটা হয় রমযানে, আর মেলানো হয় প্রতি বৃহস্পতিবার। আলী (রাঃ)-এর যে কথা তাবারী ও কুরতুবী আনেন, তাতে ফেরেশতারা প্রতিদিন কিছু একটা নিয়ে নেমে আসেন, আর তাতে এসব আমল লেখেন। সময়ের হিসাব একেক বর্ণনায় একেক রকম, আর এ তাফসীরগুলোর কোনোটিই সেগুলো জুড়ে এক পঞ্জিকা বানায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Reports Leave Open",
+          "bn": "যেখানে বর্ণনা আর এগোয় না"
+        },
+        "p": [
+          {
+            "en": "In the accounts Ibn Kathir and al-Qurtubi give, there is a writing before the deed and a writing after it, and they agree. A reader may feel an old question stir: if it was written first, how is it mine? The commentaries read here do not take that question up under this verse, and it is not argued here. The verse's own closing words stay with the people addressed: what you used to do. Why Allah should have anything written, when He forgets nothing, is a question at-Tabari raises himself; his answers are at 6:59 and 7:8.",
+            "bn": "ইবন কাসীর ও কুরতুবীর আনা বর্ণনায় একটা লেখা আমলের আগের, আরেকটা পরের, আর দুটো মিলে যায়। পাঠকের মনে পুরোনো এক প্রশ্ন নড়ে উঠতে পারে: আগেই যদি লেখা থাকে, তবে কাজটা আমার হলো কী করে? এখানে দেখা তাফসীরগুলো এ আয়াতে সে প্রশ্ন তোলে না, এ লেখাও তর্কে যায় না। আয়াতের শেষ কথাটা থেকে যায় যাদের বলা হচ্ছে তাদের সঙ্গেই: তোমরা যা করতে। আল্লাহ কিছুই ভোলেন না, তবু লেখান কেন, এ প্রশ্ন তাবারী নিজেই তোলেন। তাঁর উত্তর আছে ৬:৫৯ ও ৭:৮ আয়াতের লেখায়।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse, and none is brought in. The accounts above are the words of Companions and of early Muslims after them. They speak of matters no one can go and check, so they are passed on under their names, with nothing added to the picture. The sentence they all explain does not depend on their details. What people did was put in writing at Allah's command, and the writing will tell the truth about them.",
+            "bn": "এখানে দেখা কোনো তাফসীরই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জোড়ে না, তাই এ লেখাতেও আনা হলো না। উপরের বর্ণনাগুলো সাহাবীদের আর তাঁদের পরের যুগের মুসলিমদের কথা। এসব এমন বিষয়, যা কেউ গিয়ে মিলিয়ে দেখতে পারে না। তাই যাঁর কথা তাঁর নামেই থাকল, ছবিতে বাড়তি কোনো রং চড়ানো হলো না। যে বাক্যটির ব্যাখ্যা তাঁরা সবাই দিচ্ছেন, তা এসব খুঁটিনাটির উপর দাঁড়িয়ে নেই। মানুষ যা করেছে, আল্লাহর আদেশে তা লেখা হয়েছে, আর সেই লেখা তাদের ব্যাপারে সত্যই বলবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Telling the Day Truthfully",
+          "bn": "দিনের কথা সত্যি করে বলা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes a book that Allah opens on the Day, before those who are called to it. It describes that, and it licenses nothing against any living person or community. No reader knows what stands in another person's record, or what in it has been repented of and forgiven, and no one is asked to keep a second copy on a neighbour. At-Tabari has the words said to every nation that is called, and each reader belongs to one of them.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি এমন এক কিতাবের বর্ণনা দেয়, যা আল্লাহ সেদিন খুলবেন, যাদের ডাকা হয়েছে তাদের সামনে। বর্ণনা এটুকুই। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার বা বলার অনুমতি এ আয়াত দেয় না। অন্যের আমলনামায় কী আছে, তার কতটুকু তওবায় মাফ হয়ে গেছে, কোনো পাঠক তা জানে না। প্রতিবেশীর নামে আরেকটা খাতা খুলতেও কাউকে বলা হয়নি। তাবারীর ভাষ্যে কথাগুলো বলা হবে ডাক পাওয়া প্রত্যেক জাতিকে, আর প্রত্যেক পাঠক তারই কোনো একটির মানুষ।"
+          },
+          {
+            "en": "At-Tabari's phrase, if you deny it, suggests a practice for this side of the Day: deny less now. In the evening I can go over the day the way the book would tell it, dropping the version in which I was patient and everyone else was rude, and putting back the sentence I skipped when I told the story at dinner. Where the honest version has a wrong in it, there is still time to apologise, to return what is owed, and to ask Allah's forgiveness.",
+            "bn": "তাবারীর কথাটা, 'তোমরা অস্বীকার করলে', সেদিনের আগেই একটা অভ্যাসের কথা মনে করিয়ে দেয়: অস্বীকার করা এখনই কমাই। সন্ধ্যায় দিনটা একবার ফিরে দেখি, কিতাব যেভাবে বলবে সেভাবে। যে গল্পে শুধু আমিই ধৈর্য ধরেছি আর বাকি সবাই অভদ্র, সেটা সরিয়ে রাখি। রাতের খাবারে গল্পটা বলার সময় যে বাক্যটা চেপে গিয়েছিলাম, সেটা জায়গামতো ফিরিয়ে আনি। সত্যি ভাষ্যে যদি কোনো অন্যায় ধরা পড়ে, এখনো সময় আছে মাফ চাওয়ার, পাওনা ফেরত দেওয়ার, আল্লাহর কাছে ইস্তিগফার করার।"
+          },
+          {
+            "en": "His other word, dictated, carries hope. Someone who is dictating can still choose the next line. A gentle answer to a tired parent, a debt paid on the day it was due, a prayer that no one saw: a book that misses nothing does not miss these either. So there is no need to announce them, and no need to worry that they are lost. What the verse asks of an ordinary evening is small and exact: let tomorrow's line be one I could bear to hear read out.",
+            "bn": "তাঁর অন্য শব্দটায়, 'বলে লেখানো'য়, আশাও আছে। যে বলে লেখাচ্ছে, পরের লাইনটা সে এখনো বেছে নিতে পারে। ক্লান্ত মা-বাবাকে নরম গলায় একটা জবাব, সময়মতো শোধ করা ঋণ, কারও চোখে না পড়া এক ওয়াক্ত নামায: যে কিতাব কিছুই বাদ দেয় না, সে এগুলোও বাদ দেয় না। তাই এসব বলে বেড়ানোর দরকার নেই, হারিয়ে যাওয়ার ভয়ও নেই। সাধারণ এক সন্ধ্যার কাছে আয়াতটির চাওয়া ছোট, কিন্তু মাপা: আগামীকালের লাইনটা এমন হোক, যা পড়ে শোনানো হলে আমি শুনতে পারব।"
+          }
+        ]
+      }
+    ]
+  },
   "45:31": {
     "sections": [
       {

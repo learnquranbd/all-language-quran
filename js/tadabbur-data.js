@@ -66347,6 +66347,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hear the Qur'an through to the end, recite it as you were taught, and then let what you heard decide what you do next.",
     "lessonBn": "কুরআন শেষ পর্যন্ত মন দিয়ে শুনুন, যেমন শিখেছেন তেমন করে পড়ুন, তারপর যা শুনলেন তা-ই ঠিক করুক আপনার পরের কাজ।"
+  },
+  "45:29": {
+    "reflectionEn": "A book is opened, and it speaks. This is Our record, the verse says, speaking about you in truth; whatever you used to do was being copied down. I know how I tell my own story. I leave out the sharp answer I gave and dwell on the one I was given. I round up my patience and round down my delay. The book does neither. It adds nothing to make me look worse and drops nothing to make me look better. That is frightening where I have been hiding something, and a relief where my good went unnoticed. The page for today is still open. If I told this day exactly as the book would tell it, which line would I hurry to put right before tonight?",
+    "reflectionBn": "এক কিতাব খোলা হবে, আর সে কথা বলবে। আয়াতটি বলছে, এই আমার কিতাব, তোমাদের ব্যাপারে সত্য কথাই বলছে; তোমরা যা করতে, সব লিপিবদ্ধ হচ্ছিল। নিজের গল্প আমি কীভাবে বলি, তা আমার জানা। যে কড়া জবাবটা আমি দিয়েছিলাম সেটা চেপে যাই, যেটা শুনেছিলাম সেটা নিয়ে পড়ে থাকি। নিজের সবর বাড়িয়ে বলি, গড়িমসি কমিয়ে বলি। ওই কিতাব এর কোনোটাই করে না। আমাকে খারাপ দেখাতে কিছু যোগ করে না, ভালো দেখাতে কিছু বাদও দেয় না। যেখানে কিছু লুকিয়ে রেখেছি সেখানে এ কথা ভয়ের, আর যে ভালো কাজ কেউ খেয়াল করেনি সেখানে স্বস্তির। আজকের পাতা এখনো খোলা। ওই কিতাব যেভাবে বলবে, দিনটা যদি ঠিক সেভাবে বলি, তাহলে রাত নামার আগে কোন লাইনটা শুধরে নিতে আমি ছুটব?",
+    "pointsEn": [
+      "When I retell a quarrel, which part do I always leave out, and why?",
+      "What good have I done that nobody noticed, and can I be content that it was written?",
+      "Is there something I have denied so often that I now half believe my own version?",
+      "Which wrong from this week can I still put right with an apology, a repayment or sincere tawbah?",
+      "What would I like today's page to say by the time I sleep?"
+    ],
+    "pointsBn": [
+      "কোনো ঝগড়ার কথা বলতে গেলে কোন অংশটা আমি বারবার বাদ দিই, আর কেন?",
+      "আমার কোন ভালো কাজ কারও চোখে পড়েনি? তা লেখা হয়েছে, এটুকু জেনেই কি আমি খুশি থাকতে পারি?",
+      "এমন কিছু কি আছে, যা এতবার অস্বীকার করেছি যে নিজের বানানো কথা এখন নিজেরই আধা বিশ্বাস হয়?",
+      "এ সপ্তাহের কোন ভুলটা এখনো শোধরাতে পারি, মাফ চেয়ে, পাওনা ফিরিয়ে দিয়ে, কিংবা খাঁটি তওবা করে?",
+      "ঘুমাতে যাওয়ার আগে আজকের পাতায় কী লেখা দেখতে চাই?"
+    ],
+    "lessonEn": "Tell your own day as truthfully as the record will, adding nothing and leaving nothing out, and put right tonight what you would not want to hear it say.",
+    "lessonBn": "কিতাব যেমন সত্য বলবে, নিজের দিনের হিসাবও তেমনি সত্য করে নিন, কিছু না বাড়িয়ে, কিছু না কমিয়ে। যা সেদিন শুনতে চাইবেন না, তা আজ রাতেই শুধরে নিন।"
   }
 };
 
