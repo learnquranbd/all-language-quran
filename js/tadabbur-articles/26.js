@@ -10455,6 +10455,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:149": {
+    "sections": [
+      {
+        "h": {
+          "en": "Gardens First, Then Their Hands",
+          "bn": "আগে বাগান, তারপর নিজেদের হাত"
+        },
+        "p": [
+          {
+            "en": "Wa-tanhituna mina l-jibali buyutan fārihīn: and you carve homes out of the mountains, fārihīn. The verse is five Arabic words. Salih (AS) has been listing what Thamud live among, and until now the list held things that grew or flowed: gardens and springs in 26:147, crops and palms in 26:148. Here he turns to something they made themselves. The verb is theirs, you carve, and so is the last word. The question he opened with, whether they will be left secure in all this, is taken up in the reflection on 26:146.",
+            "bn": "ওয়া তানহিতূনা মিনাল জিবালি বুয়ূতান ফা-রিহীন: আর তোমরা পাহাড় কেটে ঘর বানাও, ফা-রিহীন অবস্থায়। আরবিতে আয়াতটি পাঁচ শব্দের। সামূদ কীসের মধ্যে বাস করে, সালিহ (আঃ) তার হিসাব দিচ্ছিলেন। এতক্ষণ তালিকায় ছিল এমন সব জিনিস যা জন্মায় বা বয়ে চলে: ২৬:১৪৭ আয়াতে বাগান আর ঝরনা, ২৬:১৪৮ আয়াতে ফসল আর খেজুরগাছ। এবার এল তাদের নিজেদের বানানো জিনিস। কাজটা তাদের, তোমরা কাটো। শেষ শব্দটাও তাদেরই নিয়ে। এসবের মধ্যে তাদের কি নিরাপদে রেখে দেওয়া হবে, শুরুর সেই প্রশ্নের আলোচনা আছে ২৬:১৪৬ আয়াতের লেখায়।"
+          },
+          {
+            "en": "That last word is what this reflection stays with. Al-Qurtubi notes that it stands as a hal, a description of someone's state while an act is going on. So fārihīn does not describe the houses. It describes the people carving them, at the time of the carving. He also defines the verb briefly, as cutting and paring down, and points to 37:95, where the same verb is used of idols; the reflection there follows the verb itself. What remains here is the harder question: what kind of people does this one word say they were?",
+            "bn": "এ লেখা দাঁড়িয়ে আছে ওই শেষ শব্দটির উপর। কুরতুবী জানান, শব্দটি এখানে হাল, মানে কাজ চলার সময় মানুষটি কেমন ছিল তার বর্ণনা। তাহলে ফা-রিহীন ঘরগুলোর পরিচয় নয়। যারা ঘর কাটছে, কাটার সময় তারা কেমন ছিল, সেটাই এ শব্দ জানায়। ক্রিয়াটির অর্থও তিনি অল্প কথায় দেন, কাটা আর চেঁছে ফেলা। সঙ্গে মনে করিয়ে দেন ৩৭:৯৫, যেখানে একই ক্রিয়া এসেছে মূর্তির বেলায়। ক্রিয়াটি নিয়ে কথা সেখানেই আছে। এখানে বাকি থাকে কঠিন প্রশ্নটা: এই একটি শব্দ তাদের কেমন মানুষ বলছে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Cut Into a Mountain",
+          "bn": "পাহাড় কাটার দরকার কী ছিল"
+        },
+        "p": [
+          {
+            "en": "Why cut a home out of rock at all? Al-Qurtubi's comment on this verse has a practical answer. They took to carving in the mountains, he says, when their lives grew long and the clay they had built with fell down. The long lives, and what they did to this people's trust in the world, belong to the reflection on 26:146. What his comment here adds is the material. Clay came first, and clay did not hold. The mountain came second. On this account the rock was a solution before it was anything else.",
+            "bn": "পাথর কেটে ঘর বানাতে হবে কেন? এ আয়াতের আলোচনায় কুরতুবীর জবাবটা বাস্তব প্রয়োজনের। তিনি বলেন, তাদের আয়ু হয়ে গিয়েছিল দীর্ঘ, আর কাদামাটির ঘর ভেঙে পড়েছিল, তাই তারা পাহাড় কেটে ঘর বানাতে শুরু করে। দীর্ঘ আয়ুর কথা, আর তাতে দুনিয়ার উপর তাদের ভরসা কোথায় গিয়ে ঠেকেছিল, সেসব আছে ২৬:১৪৬ আয়াতের লেখায়। এখানে তাঁর কথায় নতুন যা আছে তা উপকরণ নিয়ে। আগে ছিল মাটি, মাটি টিকল না। তারপর এল পাহাড়। এ বর্ণনায় পাথর আর কিছু হওয়ার আগে একটা সমাধান।"
+          },
+          {
+            "en": "Ibn Kathir does not grant them that need; his view and his reasons are in the reflection on 26:146. The verse itself takes no side. At-Tabari's paraphrase of it is just as bare: and you take houses for yourselves out of the mountains. Where the verse says carve, he says take, and as-Sa'di uses the same verb in his comment. Neither of them stops to say why these people did it. What the verse gives is the act, and after it a single word for the state of those who were doing it. That word is where the commentators spend their effort.",
+            "bn": "ইবন কাসীর এমন প্রয়োজন ছিল বলে মানেন না। তাঁর মত আর তার কারণ আছে ২৬:১৪৬ আয়াতের লেখায়। আয়াত নিজে কোনো পক্ষ নেয় না। তাবারী যখন নিজের ভাষায় আয়াতটি বলেন, সেটাও এমনই সাদামাটা: আর তোমরা পাহাড় থেকে নিজেদের জন্য ঘর করে নাও। আয়াতে আছে কাটার ক্রিয়া, তিনি বসান নেওয়ার ক্রিয়া, সা'দীও তাঁর কথায় সেই একই ক্রিয়া আনেন। এরা কেন এমন করত, তা বলতে দুজনের কেউ থামেন না। আয়াত জানায় কাজটা, আর তারপর একটিমাত্র শব্দে জানায় যারা করছিল তাদের অবস্থা। তাফসীরকারদের আসল পরিশ্রম ওই শব্দটি নিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "With the Alif and Without",
+          "bn": "আলিফ থাকলে, আলিফ না থাকলে"
+        },
+        "p": [
+          {
+            "en": "The word is recited in two ways. Al-Qurtubi names the reciters: Ibn Kathir (the reciter, not the commentator), Abu 'Amr and Nafi' read it without an alif, farihīn, with a short first vowel, and the rest read it with the alif, fārihīn, with a long one. At-Tabari sorts them by city: the reciters of Kufa in general have the alif, and those of Madinah and Basra in general do not. The whole difference is one letter and the length of one vowel.",
+            "bn": "শব্দটি পড়া হয় দুইভাবে। কুরতুবী কারীদের নাম বলে দেন। ইবন কাসীর (ইনি কারী, তাফসীরকার নন), আবু আমর আর নাফি পড়েন আলিফ ছাড়া, ফারিহীন, প্রথম স্বর হ্রস্ব। বাকিরা পড়েন আলিফসহ, ফা-রিহীন, প্রথম স্বর দীর্ঘ। তাবারী ভাগ করেন শহর ধরে: কুফার কারীরা সাধারণত আলিফ দিয়ে পড়েন, মদিনা আর বসরার কারীরা সাধারণত আলিফ ছাড়া। সব মিলিয়ে তফাত একটি অক্ষরের, আর একটি স্বর কতটা টানা হবে তার।"
+          },
+          {
+            "en": "Does the letter change the meaning? Here the scholars part. Abu 'Ubayda and others, al-Qurtubi reports, held that the two forms mean one thing, like nakhira and nākhira, two forms of the word for the decayed bones of 79:11; and he says Qutrub related this too. Others separated them: with the alif, skilled at the carving; without it, insolent and reckless. Al-Baghawi records both positions as well, the single meaning first and then the split. So before anyone asks whether the word praises or blames, there is an earlier question, whether it is one word or two.",
+            "bn": "অক্ষরটি কি অর্থ বদলে দেয়? এখানে আলেমরা দুই দিকে যান। কুরতুবী জানান, আবু উবাইদা ও আরও কেউ কেউ বলেন, দুই রূপের মানে একই। যেমন ৭৯:১১ আয়াতে জীর্ণ হাড়ের শব্দটি নাখিরা আর না-খিরা, এই দুই রূপে আসে। কুতরুবও এ কথা বর্ণনা করেছেন বলে তিনি জানান। অন্যরা আলাদা করেছেন: আলিফ থাকলে খোদাইয়ে দক্ষ, না থাকলে উদ্ধত আর বেপরোয়া। বাগাভীও দুটো মত রেখেছেন, আগে এক অর্থের মত, পরে আলাদা অর্থের। তাই শব্দটি প্রশংসা না নিন্দা, সে প্রশ্নের আগে আরেকটা প্রশ্ন আছে: শব্দ এখানে একটি, নাকি দুটি?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shrewd Hands, Chosen Rock",
+          "bn": "পাকা হাত, বাছাই করা পাথর"
+        },
+        "p": [
+          {
+            "en": "One family of meanings is about ability. At-Tabari reports from Ibn 'Abbas (RA) that fārihīn means skilled, and from Abu Salih, skilled at carving them. Ad-Dahhak's word is kayyisin, shrewd or clever. When at-Tabari states the sense of the reading with the alif in his own words, he joins these and adds a detail: skilled at the carving, choosing the places where they would carve, clever. That middle phrase is the craftsman's part of it. Before the first cut comes the judgement about where to cut, and a wrong choice of rock cannot be undone afterwards.",
+            "bn": "অর্থগুলোর একটি দল সামর্থ্যের। তাবারী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, ফা-রিহীন মানে দক্ষ। আবু সালিহ থেকে আনেন, ঘর খোদাইয়ে দক্ষ। দাহহাকের শব্দ কাইয়িসীন, মানে চৌকস, বুদ্ধিমান। আলিফসহ পাঠের অর্থ তাবারী যখন নিজের ভাষায় বলেন, তখন এগুলো এক করে আরেকটু যোগ করেন: খোদাইয়ে দক্ষ, কোথায় খোদাই করবে সেই জায়গা বেছে নেয়, চৌকস। মাঝের কথাটাতেই কারিগরের আসল পরিচয়। প্রথম কোপের আগে ঠিক করতে হয় কোপটা কোথায় পড়বে, আর ভুল পাথর বেছে নিলে পরে তা শোধরানোর উপায় থাকে না।"
+          },
+          {
+            "en": "As-Sa'di's note on the verse is one sentence, and it goes the same way. Your skill and mastery, he has the verse say, reached the point that you took houses out of mountains that are solid and hard. He uses two adjectives for the mountains where one would have done, and their weight falls on the skill: the harder the material, the surer the hand that shaped it. Taken alone, his line sounds close to admiration. Nothing in it calls the carving a fault. It simply measures how far these people had come.",
+            "bn": "এ আয়াতে সা'দীর কথা এক বাক্যের, আর সেটাও এই দিকেই যায়। তাঁর ভাষায় আয়াতটি যেন বলছে, তোমাদের দক্ষতা আর নৈপুণ্য এত দূর পৌঁছেছে যে নিরেট শক্ত পাহাড় থেকে তোমরা ঘর বের করে নিয়েছ। পাহাড়ের জন্য একটা বিশেষণেই চলত, তিনি দিয়েছেন দুটি। তাতে জোরটা গিয়ে পড়ে দক্ষতার উপর: জিনিস যত শক্ত, তাকে গড়ে তোলা হাত তত পাকা। শুধু এই বাক্যটা পড়লে প্রশংসার মতোই শোনায়। খোদাই করাকে তিনি এখানে দোষ বলেননি। তারা কত দূর এগিয়েছিল, শুধু সেটুকু মেপে দেখিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Teachers, Two Verdicts",
+          "bn": "দুই শিক্ষকের দুই রায়"
+        },
+        "p": [
+          {
+            "en": "The other family is about pride, and at-Tabari has a report in which the two families stand side by side. Isma'il ibn Abi Khalid relates the word from two men, Abu Salih and 'Abdullah ibn Shaddad, and says that one of them explained it as skilled and the other as behaving like tyrants. Further reports in the same passage show who said which: skill was Abu Salih's answer, tyranny Ibn Shaddad's. One narrator thus carried away two judgements on the same people, from the same word, and passed on both.",
+            "bn": "আরেক দল অর্থ অহংকারের। তাবারীর এক বর্ণনায় দুই দলই পাশাপাশি দাঁড়িয়ে আছে। ইসমাঈল ইবন আবি খালিদ শব্দটির ব্যাখ্যা এনেছেন দুজনের কাছ থেকে, আবু সালিহ আর আবদুল্লাহ ইবন শাদ্দাদ। তিনি জানান, একজন বলেছেন দক্ষ, অন্যজন বলেছেন তারা দাপট দেখাত, জালিমের মতো চলত। কার কথা কোনটা, একই আলোচনার অন্য বর্ণনায় তা খুলে যায়: দক্ষতার কথা আবু সালিহের, দাপটের কথা ইবন শাদ্দাদের। একই শব্দ থেকে একই মানুষদের নিয়ে দুই রকম রায়, আর এক বর্ণনাকারী দুটোই পৌঁছে দিয়েছেন।"
+          },
+          {
+            "en": "Others stand near Ibn Shaddad. By another route at-Tabari has Ibn 'Abbas (RA) himself say ashirin, insolent, so the same Companion's name is found on both sides. Mujahid said sharihin, greedy. Ibn Zayd stands a little apart: for him the form without the alif means strong. Qatada said pleased with your own handiwork, which is the quietest gloss of them all and perhaps the easiest to recognise. It needs no cruelty and no crowd. A person can finish a piece of work, step back, and be so taken with it that the One who gave the hands is not thought of at all.",
+            "bn": "ইবন শাদ্দাদের কাছাকাছি আরও কয়েকজন আছেন। অন্য এক সূত্রে তাবারী ইবন আব্বাস (রাঃ) থেকেই আনেন আশিরীন, মানে উদ্ধত। ফলে একই সাহাবীর নাম পাওয়া যায় দুই দিকেই। মুজাহিদ বলেন শারিহীন, লোভী। ইবন যাইদ একটু আলাদা, তাঁর কাছে আলিফ ছাড়া রূপটির মানে শক্তিশালী। কাতাদা বলেন, নিজেদের কারুকাজে নিজেরাই মুগ্ধ। সব ব্যাখ্যার মধ্যে এটাই সবচেয়ে নিচু গলার, আর হয়তো সবচেয়ে চেনা। এর জন্য জুলুম লাগে না, দর্শকও লাগে না। কাজ শেষ করে মানুষ এক পা পিছিয়ে দাঁড়ায়, আর নিজের কাজে এমন মজে যায় যে হাত দুটো যিনি দিয়েছেন তাঁর কথা মনেই পড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Comfort Enters the Word",
+          "bn": "শব্দে যখন আরাম এসে মেশে"
+        },
+        "p": [
+          {
+            "en": "A third group hears neither skill nor swagger but comfort. Al-Baghawi gives 'Ikrima's gloss, na'imin, living in ease, and al-Qurtubi gives al-Hasan's, aminin, safe. Salih (AS) has just used that last word in his question in 26:146, and 15:82 uses it of these same carvers. The commentaries read here do not draw the line between them, but a reader may notice it. The houses were cut from a material that seems never to move, and people inside such walls could easily come to feel that nothing would reach them.",
+            "bn": "তৃতীয় দল এ শব্দে দক্ষতাও শোনেন না, দাপটও না। শোনেন আরাম। বাগাভী আনেন ইকরিমার ব্যাখ্যা, না'ইমীন, মানে সুখে-আয়েশে থাকা। কুরতুবী আনেন হাসানের ব্যাখ্যা, আমিনীন, মানে নিরাপদ। সালিহ (আঃ) একটু আগেই ২৬:১৪৬ আয়াতের প্রশ্নে এই শব্দটিই বলেছেন, আর ১৫:৮২ আয়াতেও এই খোদাইকারীদের বেলায় শব্দটি এসেছে। এখানে পড়া তাফসীরগুলো দুটোকে মেলায় না, তবে পাঠকের চোখে পড়তে পারে। ঘরগুলো কাটা এমন জিনিস থেকে, যা কখনো নড়ে বলে মনে হয় না। তেমন দেয়ালের ভেতরে থাকলে সহজেই মনে হতে পারে, আমার গায়ে কিছুই লাগবে না।"
+          },
+          {
+            "en": "Then there is joy. Al-Akhfash explained the form without the alif by a near twin, farihīn spelled with the other Arabic h, people who are glad. Both al-Qurtubi and al-Baghawi explain how that can be: the Arabs let the two h-sounds trade places, as in the verb for I praised him, which they say with either. Al-Qurtubi then adds that gladness in the sense of strutting is blamed, and cites the words of 17:37 and 28:76. So it is joy of one kind that he calls blameworthy, the kind that struts, and not joy as such.",
+            "bn": "এরপর আনন্দ। আলিফ ছাড়া রূপটিকে আখফাশ বুঝিয়েছেন তার এক যমজ শব্দ দিয়ে। সেটিও ফারিহীন, তবে আরবির অন্য হ দিয়ে লেখা, মানে যারা খুশি। এটা কীভাবে হয়, কুরতুবী আর বাগাভী দুজনেই তা বলে দেন: আরবরা দুই রকম হ একটার জায়গায় আরেকটা বসায়, যেমন 'আমি তার প্রশংসা করেছি' কথাটির ক্রিয়া তারা দুই হ দিয়েই বলে। কুরতুবী এরপর যোগ করেন, যে খুশির মানে দম্ভভরে চলা, তা নিন্দিত। প্রমাণ হিসেবে আনেন ১৭:৩৭ আর ২৮:৭৬ আয়াতের কথা। তিনি তাহলে দোষ দেন এক বিশেষ রকমের খুশিকে, যা দেমাগ দেখায়। খুশি হওয়াটাকেই নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whoever Reads Either Is Right",
+          "bn": "দুই পাঠই তাবারীর কাছে ঠিক"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not pick a winner between the recitations. Both, he says, are well known and widespread among the scholars of recitation, and whoever reads either one is right. He gives each its own sense, skill for the form with the alif and exultant insolence for the form without. Then he allows that the two may share one meaning after all, two shapes of a single word. He even brings a line of old poetry in which the form with the alif itself means exultant: the poet says he does not give way when hardship bites, and will not be seen exulting when things go well.",
+            "bn": "দুই পাঠের কোনটা জিতল, তাবারী সে রায় দেন না। তিনি বলেন, দুটোই সুপরিচিত, কিরাআতের আলেমদের মধ্যে ব্যাপকভাবে চালু। যে যেটাই পড়ুক, ঠিক পড়েছে। প্রতিটির আলাদা অর্থও দেন: আলিফ থাকলে দক্ষতা, না থাকলে উল্লসিত ঔদ্ধত্য। তারপর এ সম্ভাবনাও খোলা রাখেন যে দুটোর অর্থ আসলে একই, এক শব্দের দুই চেহারা। এমনকি পুরোনো কবিতার একটি চরণও আনেন, যেখানে আলিফওয়ালা রূপটিরই মানে উল্লাসে মত্ত। কবি সেখানে বলেন, কঠিন দিন কামড় বসালে তিনি নুয়ে পড়েন না, আর সুদিনেও কেউ তাঁকে উল্লাসে মাততে দেখবে না।"
+          },
+          {
+            "en": "How could two shapes share one meaning? At-Tabari compares an everyday pair: someone good at something is hādhiq, skilled, and also hadhiq, with the vowel short. Al-Qurtubi brings something close from Qutrub, a verb that yields both farih and fārih, said of someone nashit, lively and full of energy. Others let the two senses stand together. The Muyassar has them skilled at the carving and insolent in one line, and why Ibn Kathir sees no contradiction is told in the reflection on 26:146. The disagreement is real and is left standing here. Still, a person can be very good at something and be spoiled by being good at it.",
+            "bn": "দুই চেহারার এক অর্থ হয় কীভাবে? তাবারী চেনা একটা জোড়ার উদাহরণ দেন: কোনো কাজে দক্ষ মানুষকে বলা হয় হা-যিক, আবার স্বর হ্রস্ব করে হাযিক। কাছাকাছি একটা কথা কুরতুবী আনেন কুতরুব থেকে। একটি ক্রিয়া আছে, যা থেকে ফারিহ আর ফা-রিহ দুই রূপই আসে, আর তা বলা হয় এমন মানুষকে যে নাশীত, মানে চনমনে, উদ্যমে ভরা। অন্যরা দুই অর্থকে একসঙ্গেই রাখেন। মুয়াসসারে এক লাইনেই তারা খোদাইয়ে দক্ষ, আবার উদ্ধত। ইবন কাসীর কেন এতে কোনো বিরোধ দেখেন না, তা আছে ২৬:১৪৬ আয়াতের লেখায়। মতভেদটা সত্যিকারের, এখানে তা মতভেদ হিসেবেই থাকল। তবু মানুষ কোনো কাজে সত্যিই খুব ভালো হতে পারে, আবার সেই ভালো হওয়াটাই তাকে নষ্ট করতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Skill Was Also Given",
+          "bn": "দক্ষতাও তো দেওয়া জিনিস"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an sets out both meanings, arrogant from Ibn 'Abbas (RA) and expert from Abu Salih and ar-Raghib, and builds its lesson on the second. Allah favoured these people, it says, by teaching them a skill with which they could make houses by cutting hills; so they should remember His favours and not spread mischief on the earth. The skill itself is the gift. That is easy to miss. We readily count a garden or a spring as something given, because we did not make it. The work of our own hands we tend to count as ours.",
+            "bn": "মাআরিফুল কুরআন দুটো অর্থই সামনে রাখে: ইবন আব্বাস (রাঃ) থেকে অহংকারী, আর আবু সালিহ ও রাগিব থেকে পারদর্শী। শিক্ষাটা টানে দ্বিতীয় অর্থ থেকে। সেখানে বলা হয়েছে, আল্লাহ তাদের এমন বিদ্যা শিখিয়ে অনুগ্রহ করেছিলেন, যা দিয়ে পাহাড় কেটে ঘর বানানো যায়। তাই তাদের উচিত ছিল আল্লাহর নিয়ামত মনে রাখা, জমিনে ফাসাদ না ছড়ানো। মানে দক্ষতাটাই নিয়ামত। কথাটা সহজেই চোখ এড়ায়। বাগান বা ঝরনাকে আমরা অনায়াসে দান বলে মানি, কারণ ওগুলো আমরা বানাইনি। কিন্তু নিজের হাতের কাজকে মনে হয় একান্তই নিজের।"
+          },
+          {
+            "en": "From this it draws a wider point: useful crafts are a grace from Allah, and drawing benefit from them is lawful. Two things spoil that, in its telling. One is putting the craft to a sinful or unlawful use. The other is sinking into it further than there is any need. It then recalls what the earlier verses had to say about tall buildings raised without need, a subject the reflection on 26:128 takes up. None of this is a ruling here on anyone's house, trade or hours of work. It is a question that people who hold a skill can put to themselves.",
+            "bn": "এখান থেকে মাআরিফ আরও বড় একটা কথায় যায়: উপকারী পেশা আল্লাহর অনুগ্রহ, তা থেকে ফায়দা নেওয়া হালাল। তাদের কথায়, দুটো জিনিস এই নিয়ামতকে নষ্ট করে। এক, বিদ্যাটাকে গুনাহ বা হারাম কাজে লাগানো। দুই, কোনো দরকার ছাড়াই তাতে অতিরিক্ত ডুবে যাওয়া। এরপর তারা মনে করিয়ে দেয় আগের আয়াতগুলোর কথা, বিনা দরকারে উঁচু দালান তোলা নিয়ে। সে প্রসঙ্গ আছে ২৬:১২৮ আয়াতের লেখায়। কারও ঘর, পেশা বা কাজের সময় নিয়ে এখানে কোনো ফতোয়া দেওয়া হচ্ছে না। যাঁর হাতে কোনো দক্ষতা আছে, এ প্রশ্ন তিনি নিজেকেই করতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Stonecutter Stands Accused",
+          "bn": "কোনো কারিগর এখানে আসামি নন"
+        },
+        "p": [
+          {
+            "en": "The verse describes what the text describes: Thamud, a people of the past, addressed by their own messenger about their own homes. It licenses nothing against any living person or community, and nothing against anyone who cuts stone, builds houses or lives well in them. The commentaries read here attach no hadith to this verse, so none is quoted. What the Prophet ﷺ told his companions when they passed the dwellings of al-Hijr is told in the reflections on 26:142 and 7:74.",
+            "bn": "আয়াতটি যাদের কথা বলছে, শুধু তাদের কথাই বলছে: অতীতের এক জাতি সামূদ, যাদের সঙ্গে তাদেরই রাসূল তাদের নিজেদের ঘরবাড়ি নিয়ে কথা বলছেন। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। যাঁরা পাথর কাটেন, ঘর বানান বা ভালো ঘরে থাকেন, তাঁদের বিরুদ্ধেও না। এখানে পড়া তাফসীরগুলো এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি, তাই কোনো হাদীস আনা হলো না। হিজরের বসতির পাশ দিয়ে যাওয়ার সময় নবী ﷺ সাহাবীদের যা বলেছিলেন, তা আছে ২৬:১৪২ আর ৭:৭৪ আয়াতের লেখায়।"
+          },
+          {
+            "en": "What stays is one word that could mean gifted or could mean full of oneself, with a single letter between its two readings. Most of us have something we do well. It may be a trade, a language, a way with numbers or with people. The same ability can be carried as a thing given or worn as a thing achieved, and from outside the two can look alike for a long time. In the next verse Salih (AS) says what he wants from these carvers: fear Allah, and obey me. Which of the two meanings would fit me while I am at my work?",
+            "bn": "শেষে হাতে থাকে একটি শব্দ, যার মানে হতে পারে গুণী, আবার হতে পারে নিজেকে নিয়ে মত্ত। দুই পাঠের মাঝখানে তফাত মাত্র একটি অক্ষরের। আমাদের প্রায় সবারই এমন কিছু আছে, যা আমরা ভালো পারি। কারও হাতের কাজ, কারও ভাষা, কারও হিসাবের মাথা, কারও মানুষের সঙ্গে মেশার গুণ। একই গুণ কেউ বয়ে বেড়ায় আমানত ভেবে, কেউ গায়ে জড়ায় নিজের অর্জন ভেবে। বাইরে থেকে অনেক দিন পর্যন্ত দুটোকে একই রকম দেখায়। পরের আয়াতেই সালিহ (আঃ) এই খোদাইকারীদের বলেন তিনি কী চান: আল্লাহকে ভয় করো, আর আমার কথা মানো। আমি যখন কাজে ব্যস্ত, তখন দুই অর্থের কোনটা আমার সঙ্গে মেলে?"
+          }
+        ]
+      }
+    ]
+  },
   "26:151": {
     "sections": [
       {

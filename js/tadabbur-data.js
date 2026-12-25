@@ -63653,6 +63653,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah left people a mark for the day and a mark for the night. Thank Him for every sign that brought you home, and leave a clear one for whoever comes after you.",
     "lessonBn": "আল্লাহ মানুষের জন্য দিনের চিহ্নও রেখেছেন, রাতের চিহ্নও। যে চিহ্ন দেখে আপনি ঘরে ফিরেছেন তার জন্য তাঁর শোকর করুন, আর আপনার পরে যে আসবে তার জন্য স্পষ্ট একটা চিহ্ন রেখে যান।"
+  },
+  "26:149": {
+    "reflectionEn": "Salih has been counting what his people were given: gardens, springs, crops, palms. Now he names something they made. They cut homes out of mountains, and one word describes them as they work. It is recited in two ways, and early commentators heard different things in it: skilled, clever, sure of the rock; or insolent, greedy, pleased with their own work. Some said both were true at once. That thought is uncomfortable, because skill is where pride hides best. My training, my steady hands, my quick mind: I did not give them to myself, yet they feel more like mine than any garden could. Can I be good at something and still remember that I was taught?",
+    "reflectionBn": "সালিহ (আঃ) এতক্ষণ গুনে শোনাচ্ছিলেন তাঁর কওম কী কী পেয়েছে: বাগান, ঝরনা, ফসল, খেজুরগাছ। এবার বললেন এমন কিছুর কথা, যা তারা নিজের হাতে গড়েছে। তারা পাহাড় কেটে ঘর বানাত, আর কাজে মগ্ন সেই মানুষগুলোর পরিচয় দেয় একটিমাত্র শব্দ। শব্দটি দুইভাবে পড়া হয়, আর প্রথম যুগের ব্যাখ্যাকারেরা এতে শুনেছেন ভিন্ন ভিন্ন অর্থ: দক্ষ, বুদ্ধিমান, পাথর চেনা হাত; অথবা উদ্ধত, লোভী, নিজের কাজে নিজেই মুগ্ধ। কেউ কেউ বলেছেন, দুটোই একসঙ্গে সত্য। কথাটা অস্বস্তির, কারণ অহংকার সবচেয়ে ভালো লুকায় দক্ষতার আড়ালে। আমার শেখা বিদ্যা, আমার পাকা হাত, আমার চটপটে মাথা, এর কোনোটাই আমি নিজেকে দিইনি। তবু বাগানের চেয়ে এগুলোকেই বেশি নিজের মনে হয়। কোনো কাজে ভালো হয়েও কি আমি মনে রাখতে পারি যে আমাকে শেখানো হয়েছে?",
+    "pointsEn": [
+      "What am I good at, and when did I last thank Allah for the skill itself rather than for what it earned me?",
+      "When someone praises my work, where does the praise stop: with me, or with the One who taught me?",
+      "Is there a skill I have begun to use for show, beyond anything I or anyone else needs?",
+      "What has my work taken from me lately because I sank into it further than it required?",
+      "Who taught me what I know, and have I ever thanked them for it?"
+    ],
+    "pointsBn": [
+      "আমি কোন কাজটা ভালো পারি? তা থেকে কী পেলাম সেজন্য নয়, খোদ দক্ষতাটার জন্য আল্লাহর শুকরিয়া শেষ কবে আদায় করেছি?",
+      "কেউ আমার কাজের প্রশংসা করলে সেই প্রশংসা কোথায় গিয়ে থামে? আমার কাছে, নাকি যিনি শিখিয়েছেন তাঁর কাছে?",
+      "আমার এমন কোনো দক্ষতা কি আছে, যা এখন কারও প্রয়োজনে নয়, শুধু দেখানোর জন্য খাটাচ্ছি?",
+      "কাজে দরকারের চেয়ে বেশি ডুবে গিয়ে ইদানীং আমি কী কী হারিয়েছি?",
+      "যা জানি তা আমাকে কে শিখিয়েছেন? তাঁকে কি কখনো ধন্যবাদ দিয়েছি?"
+    ],
+    "lessonEn": "Skill is a gift like any garden. Do your work well, thank the One who taught your hands, and notice when being good at it turns into being pleased with yourself.",
+    "lessonBn": "দক্ষতাও বাগানের মতোই নিয়ামত। কাজটা ভালো করে করুন, যিনি আপনার হাতকে শিখিয়েছেন তাঁর শুকরিয়া করুন, আর খেয়াল রাখুন কখন কাজের দক্ষতা নিজেকে নিয়ে মুগ্ধতায় বদলে যাচ্ছে।"
   }
 };
 
