@@ -771,6 +771,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "29:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "Not Force This Time, an Offer",
+          "bn": "এবার জোর নয়, একটা প্রস্তাব"
+        },
+        "p": [
+          {
+            "en": "Earlier in this passage the surah has shown faith under pressure: parents who press a child towards shirk in 29:8, and people's harm mistaken for Allah's punishment in 29:10. Here the pressure changes its face. Those who disbelieve say to those who believe: follow our way, and let us carry your sins. Nothing in these words strikes or threatens. They sound like a favour. In eighteen Arabic words the verse holds the whole exchange, from the invitation and the promise to the reply that they will carry nothing and the verdict that they are liars.",
+            "bn": "এ অংশের আগের আয়াতগুলোতে সূরাটি চাপের মুখে ঈমানের ছবি দেখিয়েছে। ২৯:৮ আয়াতে মা-বাবা সন্তানকে শিরকের দিকে ঠেলছেন, আর ২৯:১০ আয়াতে মানুষের দেওয়া কষ্টকে আল্লাহর শাস্তির সমান ভেবে নেওয়া হচ্ছে। এখানে চাপের চেহারা পাল্টে গেল। কাফিররা মুমিনদের বলছে: আমাদের পথ ধরো, তোমাদের গুনাহ আমরাই বহন করি। কথাটায় মারধর নেই, হুমকিও নেই। শুনতে বরং উপকারের মতো লাগে। আরবিতে ১৮টি শব্দের মধ্যে পুরো কথোপকথনটা ধরা আছে: ডাক, প্রতিশ্রুতি, 'তারা কিছুই বইবে না' এই জবাব, আর 'তারা মিথ্যাবাদী' এই রায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, which comments on this verse and the next together, places it among the devices tried in order to turn the Muslims back. Sometimes, it says, there was a show of power and wealth, and at other times an effort to put doubts in their minds; this verse records one such move. As-Sa'di calls the offer a fabrication and a call to the deniers' own religion. He also finds a warning folded inside the report: the believers are not to be taken in by it, nor to fall into the scheme behind it.",
+            "bn": "মাআরিফুল কুরআন এ আয়াত আর পরের আয়াতের ব্যাখ্যা একসঙ্গে করে। মুসলিমদের ফিরিয়ে নিতে যেসব কৌশল খাটানো হয়েছিল, এ প্রস্তাবকে সেখানে তারই একটি বলা হয়েছে। কখনো দেখানো হতো শক্তি আর সম্পদ, কখনো মনে সন্দেহ ঢোকানোর চেষ্টা চলত। সা'দী প্রস্তাবটিকে বলেন মনগড়া মিথ্যা, আর নিজেদের ধর্মের দিকে কাফিরদের ডাক। এ সংবাদের ভেতরে তিনি একটি সতর্কতাও দেখেন: মুমিনরা যেন এতে না ভোলে, এর পেছনের চক্রান্তে যেন পা না দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Put It to Them",
+          "bn": "প্রস্তাবটা রাখল কারা"
+        },
+        "p": [
+          {
+            "en": "Who said it? At-Tabari answers that the speakers were those of Quraysh who disbelieved, addressing those of Quraysh who believed, and he brings the same from Mujahid, who places the words in Makkah. Ibn Kathir and al-Muyassar also name Quraysh. Ad-Dahhak, in at-Tabari's report, is narrower. The speakers were the leaders among the disbelievers, he says, talking to those of the followers who had believed: leave the religion of Muhammad and follow our religion. At-Tabari sets both reports under his own reading and prefers neither.",
+            "bn": "কথাটা কারা বলেছিল? তাবারীর উত্তর, কুরাইশের যারা কুফর করেছিল তারা বলেছিল কুরাইশেরই ঈমান আনা লোকদের। মুজাহিদ থেকেও তিনি একই কথা আনেন, আর মুজাহিদ ঘটনাটি রাখেন মক্কায়। ইবন কাসীর ও মুয়াসসারও কুরাইশের নাম নেন। তাবারীর আনা দাহহাকের বর্ণনা আরেকটু নির্দিষ্ট। তাঁর মতে বক্তারা ছিল কাফিরদের নেতা, আর শ্রোতারা ঈমান আনা অনুসারী: মুহাম্মাদের দ্বীন ছাড়ো, আমাদের দ্বীন ধরো। তাবারী দুটি বর্ণনাই নিজের ব্যাখ্যার নিচে রাখেন, কোনোটিকে এগিয়ে দেন না।"
+          },
+          {
+            "en": "Some reports go a little further and give the words to some of the leaders of Quraysh. Al-Baghawi relays one such report from al-Kalbi and Muqatil, and al-Qurtubi brings another under the words, it is narrated. No chain is given here for either, the two do not agree, and nothing in this article rests on them. The reports gathered at 6:164 have the disbelievers making the same kind of offer to the Prophet ﷺ himself. This verse keeps to the plural, those who disbelieve, and holds our attention on what was said.",
+            "bn": "কিছু বর্ণনা আরেকটু এগিয়ে কথাটা কুরাইশের কয়েকজন নেতার মুখে রাখে। বাগাভী এমন একটি বর্ণনা আনেন কালবী ও মুকাতিল থেকে, আর কুরতুবী আরেকটি আনেন 'বর্ণিত আছে' বলে। কোনোটিরই সনদ এখানে দেওয়া হয়নি, দুটি একে অন্যের সঙ্গে মেলেও না, আর এ লেখার কোনো কথা এগুলোর উপর দাঁড়িয়ে নেই। ৬:১৬৪ আয়াতের প্রবন্ধে আনা বর্ণনায় আছে, কাফিররা নবী ﷺ-কেও এ ধরনের প্রস্তাব দিয়েছিল। এ আয়াত বহুবচনেই থাকে, 'যারা কুফর করেছে', আর আমাদের নজর ধরে রাখে কথাটার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leave It, or Some of It",
+          "bn": "পুরোটা ছাড়ো, নয়তো খানিকটা"
+        },
+        "p": [
+          {
+            "en": "Ittabi'u sabilana: follow our way. Al-Qurtubi explains the way as our religion. Al-Baghawi has our religion and the creed of our fathers, which adds the pull of family to the call. At-Tabari is the most exact. Be as we are, he has them say, in denying the raising after death and in rejecting reward and punishment for deeds. On his reading, then, the road they point to is a road where nobody is ever asked about anything he has done.",
+            "bn": "ইত্তাবিঊ সাবীলানা: আমাদের পথ অনুসরণ করো। কুরতুবীর ব্যাখ্যায় পথ মানে আমাদের দ্বীন। বাগাভী বলেন, আমাদের দ্বীন আর আমাদের বাপ-দাদার ধর্ম। তাতে ডাকটার সঙ্গে পরিবারের টানও জুড়ে যায়। সবচেয়ে নির্দিষ্ট করে বলেন তাবারী। তাঁর ব্যাখ্যায় তারা বলছে: মৃত্যুর পর আবার ওঠানোকে আমরা যেমন অস্বীকার করি, আমলের পুরস্কার ও শাস্তিকে যেমন মানি না, তোমরাও তেমন হয়ে যাও। তাঁর এই পাঠে তারা এমন এক পথ দেখাচ্ছে, যেখানে কাউকে কখনো তার কাজের জন্য কিছু জিজ্ঞেস করা হয় না।"
+          },
+          {
+            "en": "As-Sa'di words the call in a way that widens it: leave your religion, or some of it, and follow us in ours, for we guarantee the matter for you. Or some of it: those words mean the bargain never needed a person to walk out of faith in a single day. A part laid down would do, and the same promise would cover the part. A reader may recognise how such requests tend to arrive: one piece at a time, each with an assurance that no harm will come of it.",
+            "bn": "সা'দীর ভাষায় ডাকটা আরও চওড়া হয়ে যায়: তোমাদের দ্বীন ছাড়ো, কিংবা তার কিছুটা, আর আমাদের দ্বীনে আমাদের পিছু নাও, ব্যাপারটার জামিন আমরা। 'কিংবা তার কিছুটা' কথাটার মানে, একদিনে ঈমান ছেড়ে বেরিয়ে আসতে হবে, এমন শর্ত ছিল না। একটা অংশ নামিয়ে রাখলেও চলত, আর একই প্রতিশ্রুতি সেই অংশের জন্যও খাটত। এমন অনুরোধ সাধারণত কীভাবে আসে, পাঠক হয়তো চেনেন: একবারে একটু করে, আর প্রতিবার সঙ্গে থাকে আশ্বাস যে এতে কোনো ক্ষতি নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Insuring Against a Denied Day",
+          "bn": "অস্বীকার করা দিনের জামানত"
+        },
+        "p": [
+          {
+            "en": "Mujahid's report, which at-Tabari and al-Qurtubi both carry, gives the offer in full. Neither we nor you will be raised, they said; so follow us, and if there is anything against you, it is on us. Two claims are folded together there. The first says there is no Day at all. The second says that if it does come, they will answer for it. At-Tabari's paraphrase keeps both: if you follow our way, and are raised after death and repaid for your deeds, then we will take on the guilt of your sins.",
+            "bn": "মুজাহিদের বর্ণনা তাবারী ও কুরতুবী দুজনেই এনেছেন, আর তাতে প্রস্তাবটা পুরো পাওয়া যায়। তারা বলেছিল: আমাদেরও ওঠানো হবে না, তোমাদেরও না। তাই আমাদের অনুসরণ করো, তোমাদের উপর কিছু এসে পড়লে তা আমাদের উপর। এখানে দুটি দাবি একসঙ্গে ভাঁজ করা। প্রথমটি বলে, এমন কোনো দিনই নেই। দ্বিতীয়টি বলে, থাকলে জবাব দেব আমরা। তাবারীর ব্যাখ্যায় দুটোই আছে: তোমরা যদি আমাদের পথ ধরো, তারপর মৃত্যুর পরে তোমাদের ওঠানো হয় আর আমলের বদলা দেওয়া হয়, তখন তোমাদের গুনাহের দায় আমরা নেব।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an describes the same double talk: no need to fear torment in the Hereafter, since no such thing would happen, and if it did, they would bear it in the Muslims' place. Put the halves side by side and the offer empties itself. A guarantee is worth no more than the guarantor's belief in the debt, and these men were signing for something they were sure would never fall due.",
+            "bn": "মাআরিফুল কুরআনেও এই দুমুখো কথার বিবরণ আছে: আখিরাতের আযাবের ভয় পাওয়ার দরকার নেই, কারণ তেমন কিছু ঘটবে না। আর ঘটলেও মুসলিমদের হয়ে তা তারাই ভোগ করবে। দুই অংশ পাশাপাশি রাখলে প্রস্তাবটা নিজেই ফাঁকা হয়ে যায়। জামিনদার যদি বিশ্বাসই না করে যে দেনাটা আছে, তার জামানতের দাম কতটুকু? এই লোকেরা এমন কিছুর জন্য সই করছিল, যা কোনোদিন দিতে হবে না বলেই তারা নিশ্চিত ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Order That Hides a Condition",
+          "bn": "আদেশের আড়ালে একটা শর্ত"
+        },
+        "p": [
+          {
+            "en": "Wal-nahmil khatayakum is, word for word, and let us carry your sins. Al-Qurtubi notes that the verb stands in the form of a command, and he reports from al-Farra' and az-Zajjaj that its sense is a condition with its result: if you follow our way, we will carry your sins. At-Tabari says the same in his own words: though it came out as a command, it is to be understood as a consequence. Both quote a poet's line, call and let me call, which means, if you call, I will call.",
+            "bn": "ওয়াল নাহমিল খাতায়াকুম কথাটার শব্দে শব্দে মানে, আর আমরা যেন তোমাদের গুনাহ বহন করি। কুরতুবী জানান, ক্রিয়াটি আছে আদেশের রূপে। ফাররা ও যাজ্জাজ থেকে তিনি আনেন, এর অর্থ আসলে শর্ত আর তার ফল: তোমরা আমাদের পথ ধরলে আমরা তোমাদের গুনাহ বইব। তাবারী নিজের ভাষায় একই কথা বলেন: মুখে আদেশ হয়ে বেরোলেও একে বুঝতে হবে ফলাফল হিসেবে। দুজনেই এক কবির চরণ আনেন, 'তুমি ডাকো, আমিও ডাকি', যার মানে, তুমি ডাকলে আমি ডাকব।"
+          },
+          {
+            "en": "Al-Baghawi, also from al-Farra', sets 20:39 beside it, where the infant Musa (AS) is to be placed in the river and the words are, let the river cast him on the shore: again the form of a command, and the sense of a result. He then adds another view under the words it is said. It is a plain command, as if they were ordering themselves to do it. On either view, such words can be spoken with great confidence by a person who has no power to carry them out.",
+            "bn": "বাগাভীও ফাররা থেকেই নেন, আর পাশে রাখেন ২০:৩৯ আয়াত। সেখানে শিশু মূসা (আঃ)-কে নদীতে ভাসিয়ে দেওয়ার কথা, আর বাক্যটি হলো, নদী যেন তাকে তীরে ঠেলে দেয়। সেখানেও রূপ আদেশের, অর্থ ফলাফলের। তারপর 'বলা হয়েছে' বলে তিনি আরেকটি মত যোগ করেন: এটি সোজা আদেশই, যেন তারা নিজেরাই নিজেদের হুকুম দিচ্ছে। দুই মতের যেটাই ধরা হোক, যার হাতে কোনো ক্ষমতা নেই সেও এমন কথা খুব জোর গলায় বলতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Standing Surety, Not Lifting",
+          "bn": "পিঠে তোলা নয়, জামিন হওয়া"
+        },
+        "p": [
+          {
+            "en": "What did they mean by carry? Al-Qurtubi sets the literal picture aside: carrying here has the sense of taking on what another is liable for, not of a load on the back. He explains Mujahid's report in the same way, we will carry for you whatever becomes binding on you. Al-Baghawi has them say it outright: we are the guarantors for every consequence from Allah that reaches you. So the word belongs to debts and sureties. The speakers are asking to be billed in someone else's place.",
+            "bn": "'বহন করা' বলতে তারা কী বুঝিয়েছিল? কুরতুবী আক্ষরিক ছবিটা সরিয়ে রাখেন। তাঁর মতে এখানে বহন মানে অন্যের দায় নিজের উপর নেওয়া, পিঠে বোঝা তোলা নয়। মুজাহিদের বর্ণনাও তিনি এভাবেই বোঝান: তোমাদের উপর যা কিছু বর্তাবে, তোমাদের হয়ে আমরা তা বইব। বাগাভীর ভাষ্যে কথাটা তারা সোজাসুজিই বলে: আল্লাহর পক্ষ থেকে তোমাদের উপর যে পরিণামই আসুক, আমরা তার জামিনদার। শব্দটা তাহলে দেনা আর জামানতের জগতের। তারা চাইছে, অন্যের দেনা তাদের নামে লেখা হোক।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an recalls a similar guarantee under this verse, the one behind 53:33 and 53:34. That story is told at 53:36, and 53:38 shows its guarantor with nothing in his hands. In that account money changed hands, and a man paid for the promise until he stopped. Here no price is mentioned, and that may be what makes the offer sound kind. The price is in the opening words all the same: follow our way. What the believers were asked to hand over was the very thing that would help them on that Day.",
+            "bn": "এ আয়াতের নিচে মাআরিফুল কুরআন এমনই আরেকটি জামানতের কথা মনে করিয়ে দেয়, ৫৩:৩৩ ও ৫৩:৩৪ আয়াতের পেছনের ঘটনা। সে কাহিনি বলা আছে ৫৩:৩৬ আয়াতের প্রবন্ধে, আর তার জামিনদারের হাত যে খালি, তা দেখানো হয়েছে ৫৩:৩৮ আয়াতে। সেখানে টাকার লেনদেন হয়েছিল, একজন প্রতিশ্রুতির দাম দিচ্ছিল, পরে থেমে যায়। এখানে কোনো দামের কথা নেই, হয়তো সে জন্যই প্রস্তাবটা এত দরদি শোনায়। দাম অবশ্য শুরুর কথাতেই আছে: আমাদের পথ ধরো। যে জিনিস সেদিন মুমিনদের কাজে লাগত, ঠিক সেটাই তাদের হাতছাড়া করতে বলা হচ্ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither a Little Nor a Lot",
+          "bn": "সামান্য অংশও বইবে না"
+        },
+        "p": [
+          {
+            "en": "Wa ma hum bi-hamilina min khatayahum min shay': and they will not carry anything of their sins. The reply picks up the offer's own verb and denies it. As-Sa'di explains anything as not little and not much, and gives the reason first: this matter is not in their hands. Ibn Kathir says that nobody carries another's load, and he cites 35:18, where even a near relative takes nothing of it, and 70:10 and 70:11, where no close friend asks after a close friend, though each is made to see the other.",
+            "bn": "ওয়া মা হুম বিহামিলীনা মিন খাতায়াহুম মিন শাই: অথচ তারা এদের গুনাহের কিছুই বহন করবে না। জবাবটা প্রস্তাবেরই ক্রিয়া তুলে নিয়ে তা নাকচ করে। 'কিছুই'-এর ব্যাখ্যায় সা'দী বলেন, অল্পও নয়, বেশিও নয়। কারণটা তিনি আগেই বলে দেন: ব্যাপারটা তাদের হাতে নেই। ইবন কাসীর বলেন, কেউ কারও বোঝা বয় না। তিনি আনেন ৩৫:১৮ আয়াত, যেখানে নিকটাত্মীয়ও বোঝার কিছুই নেয় না। আরও আনেন ৭০:১০ ও ৭০:১১ আয়াত, যেখানে এক অন্তরঙ্গ বন্ধু আরেক বন্ধুর খোঁজ নেয় না, অথচ তাদের একে অন্যকে দেখানো হবে।"
+          },
+          {
+            "en": "Then as-Sa'di takes up a harder case. Suppose the person who takes the load on were truly content with it. Even so, he says, it would be of no use at all, because the right belongs to Allah, and Allah has not given any servant power to deal with His right except by His command and His judgement. And His judgement is that no bearer of burdens bears the burden of another. So the promise does not fail only because the men who made it were insincere. They were giving away something that had never been theirs.",
+            "bn": "এরপর সা'দী আরও কঠিন একটা অবস্থা ধরেন। ধরা যাক, বোঝাটা যে নিচ্ছে সে সত্যিই খুশি মনে নিতে রাজি। তবু তাতে কোনো লাভ হবে না, বলেন তিনি। কারণ হকটা আল্লাহর। আর নিজের হকের ব্যাপারে আল্লাহ কোনো বান্দাকে হাত দেওয়ার ক্ষমতা দেননি, তাঁর আদেশ ও ফয়সালা ছাড়া। তাঁর ফয়সালা হলো, কোনো বোঝা বহনকারী অন্যের বোঝা বইবে না। তাই প্রতিশ্রুতিটা শুধু এ জন্য ভেঙে পড়ে না যে বক্তাদের মনে সততা ছিল না। তারা এমন জিনিস বিলিয়ে দিচ্ছিল, যা কোনোদিন তাদের ছিলই না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How a Promise Counts as Lying",
+          "bn": "প্রতিশ্রুতি কেমন করে মিথ্যা হয়"
+        },
+        "p": [
+          {
+            "en": "Innahum la-kadhibun: indeed, they are liars. An order states nothing, so how can people who said let us carry be called liars? Al-Qurtubi quotes al-Mahdawi's answer. The denial rests on the meaning, which is, if you follow our way, we will carry your sins; and since the command comes back in meaning to a statement, it can be called false as a statement can. At-Tabari says where the lie lay: in what they told the believers and promised them, that they would bear their sins. What these speakers will carry after all is the subject of 29:13.",
+            "bn": "ইন্নাহুম লাকাযিবূন: তারা নিশ্চয়ই মিথ্যাবাদী। আদেশ তো কোনো খবর দেয় না। তাহলে যারা বলল 'আমরা যেন বহন করি', তাদের মিথ্যাবাদী বলা হলো কীভাবে? কুরতুবী মাহদাবীর উত্তর আনেন। মিথ্যা বলা হয়েছে অর্থের দিকে তাকিয়ে, আর অর্থটা হলো, তোমরা আমাদের পথ ধরলে আমরা তোমাদের গুনাহ বইব। আদেশটা অর্থের দিক থেকে খবরে ফিরে আসে, তাই খবরের মতোই তাকে মিথ্যা বলা যায়। মিথ্যাটা কোথায়, তাবারী তা বলে দেন: মুমিনদের তারা যা বলেছিল আর যে কথা দিয়েছিল, অর্থাৎ তাদের গুনাহ বহন করার কথায়। এই বক্তারা শেষমেশ কী বইবে, সে আলোচনা ২৯:১৩ আয়াতের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before I Say It's on Me",
+          "bn": "'দায় আমার' বলার আগে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse on its own. Ma'arif al-Qur'an and the English Ibn Kathir treat it with the next verse, and the narrations they bring, such as those on callers to guidance and to misguidance, belong to 29:13. One thing needs saying plainly. The verse describes what its text describes: those men, and that offer, made to the believers of their day. It licenses nothing against any living person or community, and no reader may name a group today as the heirs of the people who spoke.",
+            "bn": "এখানে দেখা তাফসীরগুলোর কোনোটিই শুধু এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয় না। মাআরিফুল কুরআন আর ইবন কাসীরের ইংরেজি সংস্করণ এ আয়াতকে পরের আয়াতের সঙ্গে মিলিয়ে ব্যাখ্যা করে। সেখানে যেসব বর্ণনা আসে, যেমন হেদায়েত বা গোমরাহির দিকে ডাকা নিয়ে, সেগুলো ২৯:১৩ আয়াতের। একটা কথা সোজাসুজি বলা দরকার। আয়াতটি যা বলে, শুধু তারই বর্ণনা দেয়: সেই লোকেরা, আর সে সময়ের মুমিনদের দেওয়া তাদের সেই প্রস্তাব। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কোনো দলকে সেই বক্তাদের উত্তরসূরি বলে দাগ দেওয়ার অধিকারও কোনো পাঠকের নেই।"
+          },
+          {
+            "en": "What stays with us is a sentence. Ibn Kathir compares the offer to a person saying, do this, and your sin is on my neck. Friends still say something like it, and often kindly. The first place to listen for it is my own mouth. When I tell someone, go on, it's on me, I am promising what I cannot deliver, about a right that is not mine. The other person may feel lighter and go ahead, and nothing will have moved off them. If I am the one who hears it, I can thank the friend for the warmth and still decline the offer.",
+            "bn": "আমাদের কাছে থেকে যায় একটা বাক্য। ইবন কাসীর প্রস্তাবটার তুলনা দেন এমন কথার সঙ্গে: এটা করো, তোমার গুনাহ আমার ঘাড়ে। বন্ধুরা আজও এমন কথা বলে, অনেক সময় ভালোবেসেই। কথাটা সবার আগে শোনা দরকার নিজের মুখে। কাউকে যখন বলি, 'করে ফেলো, দায় আমার', তখন এমন কথা দিচ্ছি যা রাখার সাধ্য আমার নেই, এমন হকের ব্যাপারে যা আমার নয়। শুনে মানুষটার মন হয়তো হালকা হবে, কাজটাও সে করে ফেলবে, কিন্তু তার উপর থেকে কিছুই সরবে না। আর কথাটা যদি আমাকেই শোনানো হয়, বন্ধুর আন্তরিকতার জন্য ধন্যবাদ দেব, প্রস্তাবটা তবু ফিরিয়ে দেব।"
+          },
+          {
+            "en": "And if I have already been that voice, and someone went ahead because of me? The warning is real, and 29:13 spells it out, but it does not close the way back. Five verses earlier, the surah says of those who believe and do righteous deeds that Allah will surely remove their misdeeds from them (29:7). And 39:53 tells those who went to excess against themselves not to despair of His mercy. So I can turn back to Him, and if that person can still be reached, I can go and say plainly that my promise was empty and the choice was wrong.",
+            "bn": "আর সেই কণ্ঠ যদি আগেই আমার হয়ে থাকে, আমার কথায় কেউ যদি এগিয়ে গিয়ে থাকে? সতর্কতাটা সত্যি, ২৯:১৩ আয়াত তা খুলে বলে। তবে তাতে ফেরার পথ বন্ধ হয় না। এ আয়াতের পাঁচ আয়াত আগে সূরাটি বলেছে, যারা ঈমান আনে আর সৎকাজ করে, আল্লাহ অবশ্যই তাদের মন্দ কাজগুলো মুছে দেবেন (২৯:৭)। আর যারা নিজেদের উপর বাড়াবাড়ি করেছে, ৩৯:৫৩ আয়াত তাদের বলে তাঁর রহমত থেকে নিরাশ না হতে। তাই আমি তাঁর দিকে ফিরতে পারি। মানুষটার কাছে এখনো পৌঁছানো গেলে তাকে গিয়ে সোজাসুজি বলতে পারি, আমার কথাটা ফাঁকা ছিল, আর কাজটা ভুল ছিল।"
+          }
+        ]
+      }
+    ]
+  },
   "29:13": {
     "sections": [
       {

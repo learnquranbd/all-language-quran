@@ -65489,6 +65489,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask honestly until the truth is clear, and once it is clear, stop arguing and answer it, for an argument counts only if it stands before your Lord.",
     "lessonBn": "সত্য স্পষ্ট না হওয়া পর্যন্ত সৎভাবে প্রশ্ন করুন। স্পষ্ট হলে তর্ক থামিয়ে সাড়া দিন, কারণ যুক্তির দাম তখনই, যখন তা আপনার রবের সামনে টেকে।"
+  },
+  "29:12": {
+    "reflectionEn": "The offer sounds generous. Come our way, they told the believers, and if there is any sin in it, let us carry it. It takes their faith today and pays them back later, on a Day the speakers did not even believe in. Allah answers in one line: they will carry nothing of it, and they are lying. Nobody was ever handed another soul's account to sign for. Most of us will never hear the offer in those words. We hear a smaller one, from people who like us: go on, do it, it's on me. And sometimes the voice is mine. Before I lean on such a promise, or make one, I can ask a plain question: when I am asked about this, who will really be answering?",
+    "reflectionBn": "শুনতে প্রস্তাবটা বেশ উদার। মুমিনদের তারা বলল, আমাদের পথে চলে এসো, এতে কোনো গুনাহ হলে সেটা আমরাই বয়ে নেব। তারা ঈমানটা চাইল আজই। আর বদলে যা দেবে বলল, তা এমন এক দিনের জন্য তোলা, যে দিনকে তারা নিজেরাই মানত না। আল্লাহ এক বাক্যে জবাব দিলেন: এর কিছুই তারা বইবে না, তারা মিথ্যা বলছে। অন্যের হিসাবে সই করার ক্ষমতা কাউকে কখনো দেওয়া হয়নি। হুবহু এই ভাষায় প্রস্তাবটা হয়তো আমরা কেউ শুনব না। আমরা শুনি এর ছোট একটা রূপ, আপন মানুষদের মুখে: আরে করে ফেলো, দায় আমার। কখনো কথাটা বলি আমি নিজেই। এমন কথায় ভরসা করার আগে, কিংবা কাউকে এমন কথা দেওয়ার আগে, নিজেকে সোজা একটা প্রশ্ন করা যায়: এ নিয়ে যখন আমাকে ধরা হবে, জবাবটা আসলে দেবে কে?",
+    "pointsEn": [
+      "Whose \"don't worry, it's on me\" have I leaned on to do something I already knew was wrong?",
+      "When did I last offer to take the blame, only to get someone past their own conscience, and can I still go back and put it right?",
+      "Is there a piece of my religion I am being asked, very kindly, to put down, and what have I been promised in return?",
+      "If I pictured myself answering alone for what I plan to do this week, would I still do it?"
+    ],
+    "pointsBn": [
+      "ভুল জেনেও কোন কাজটা করেছি শুধু এই ভরসায় যে কেউ একজন বলেছিল, 'চিন্তা কোরো না, দায় আমার'?",
+      "শেষ কবে কারও বিবেকের বাধা সরিয়ে দিতে আমি বলেছি, 'দোষ হলে আমার হবে'? ফিরে গিয়ে সেটা শুধরে নেওয়ার সুযোগ কি এখনো আছে?",
+      "আমার দ্বীনের কোনো একটা অংশ কি কেউ খুব নরম গলায় ছেড়ে দিতে বলছে? বদলে আমাকে কী কথা দেওয়া হচ্ছে?",
+      "এ সপ্তাহে যা করার কথা ভাবছি, তার জবাব আমাকে একাই দিতে হবে, এটা মনে রাখলে কাজটা কি তবু করতাম?"
+    ],
+    "lessonEn": "When someone tells you the sin is on them, remember that the promise is empty; choose as the one who will answer for it, and never make that offer to anyone else.",
+    "lessonBn": "কেউ যদি বলে 'গুনাহ আমার ঘাড়ে', মনে রাখুন কথাটা ফাঁকা। সিদ্ধান্ত নিন এটা জেনে যে জবাব আপনাকেই দিতে হবে, আর এমন প্রস্তাব নিজে কাউকে কখনো দেবেন না।"
   }
 };
 
