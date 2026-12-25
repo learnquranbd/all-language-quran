@@ -66927,6 +66927,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ease asks something of you: meet it with thanks, keep listening to your Lord's reminder and acting on it, and never read another's plenty or drought as Allah's verdict on them.",
     "lessonBn": "সচ্ছলতাও আপনার কাছে কিছু চায়: শোকর করুন, রবের উপদেশ শুনতে থাকুন আর তা মেনে চলুন, এবং অন্যের প্রাচুর্য বা খরাকে কখনো তার উপর আল্লাহর রায় ভাববেন না।"
+  },
+  "43:4": {
+    "reflectionEn": "Most things I value seem to rise and fall with what people say about them. This verse speaks of a Book that does not. It is with Allah, in the Mother of the Book, high and full of wisdom. That was said in a city where many were pushing it away, and their refusal did not bring it down. So how high the Book stands is not the open question. The open question is what I do with something so high, now that it has been sent as far down as my own hands. Do I open it expecting wisdom, even where it asks something hard of me? Or do I honour it with a clean shelf and leave it closed?",
+    "reflectionBn": "যেসব জিনিসের দাম দিই, তার বেশির ভাগের কদর ওঠে-নামে মানুষের কথায়। এ আয়াত এমন এক কিতাবের কথা বলে, যার বেলায় তা হয় না। আল্লাহর কাছে, উম্মুল কিতাবে, তা সুউচ্চ আর হিকমতে ভরা। কথাটা বলা হয়েছিল এমন এক শহরে, যেখানে অনেকেই তাকে ঠেলে সরিয়ে দিচ্ছিল। তাদের অস্বীকারে সে কিতাব নিচে নামেনি। তাই কিতাবটি কত উঁচু, প্রশ্ন সেটা নয়। প্রশ্ন হলো, এত উঁচু জিনিস যখন নেমে এসে আমার হাতে পৌঁছেছে, আমি তা দিয়ে কী করছি? কঠিন কিছু চাইলেও কি এতে হিকমত আছে জেনে তা খুলি? নাকি পরিষ্কার তাকে সাজিয়ে রেখে সম্মান দেখাই, আর বন্ধই রেখে দিই?",
+    "pointsEn": [
+      "When did the way people talk about the Qur'an last change how eagerly I opened it?",
+      "Which command or prohibition do I still approach with suspicion, and have I ever asked a person of knowledge about the wisdom in it?",
+      "How much of my respect for the Qur'an is in how I keep it, and how much is in what I obey?",
+      "When someone speaks of the Qur'an with contempt, can I answer calmly, knowing that its honour is safe with Allah?",
+      "What one passage will I return to this week, reading slowly for the wisdom I have been passing over?"
+    ],
+    "pointsBn": [
+      "মানুষ কুরআন নিয়ে কী বলছে, তা শুনে তিলাওয়াতে আমার আগ্রহ শেষ কবে বেড়েছে বা কমেছে?",
+      "কোন আদেশ বা নিষেধের সামনে আমার মনে এখনো খটকা থাকে? তার হিকমত কী, কোনো আলিমকে কি কখনো জিজ্ঞেস করেছি?",
+      "কুরআনের প্রতি আমার সম্মানের কতটা তাকে যত্নে রাখায়, আর কতটা তার কথা মানায়?",
+      "কেউ কুরআন নিয়ে তাচ্ছিল্য করলে আমি কি শান্ত থেকে জবাব দিতে পারি, এ কথা জেনে যে তার সম্মান আল্লাহর কাছে নিরাপদ?",
+      "এ সপ্তাহে কোন অংশটিতে ফিরে গিয়ে ধীরে ধীরে পড়ব, যে হিকমত এতদিন চোখ এড়িয়ে গেছে তা খুঁজতে?"
+    ],
+    "lessonEn": "The Qur'an's rank is settled with Allah and does not wait for our approval; honour it by opening it, trusting its wisdom and yielding to what it asks.",
+    "lessonBn": "কুরআনের মর্যাদা আল্লাহর কাছেই ঠিক হয়ে আছে, আমাদের স্বীকৃতির অপেক্ষায় নেই। তাকে সম্মান করুন তা খুলে পড়ে, তার হিকমতে ভরসা রেখে, আর তার কথা মেনে।"
   }
 };
 

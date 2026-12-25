@@ -291,6 +291,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Pronoun Holds",
+          "bn": "'তা' বলতে কোন জিনিস"
+        },
+        "p": [
+          {
+            "en": "Wa-innahu fi ummi l-kitabi ladayna la-'aliyyun hakim: and indeed it is, in the Mother of the Book with Us, exalted and full of wisdom. The seven Arabic words open with and, so they lean on the verse before. 43:3 spoke of the Book as it came to people, made an Arabic Qur'an so that they might understand. This verse turns the other way, to how it stands with Allah. A place is named first, then a presence, with Us, and only then come the two words of description, high and hakim.",
+            "bn": "ওয়া ইন্নাহূ ফী উম্মিল কিতাবি লাদাইনা লা'আলিয়্যুন হাকীম: আর নিশ্চয়ই তা উম্মুল কিতাবে, আমার কাছে, সুউচ্চ ও হিকমতে পূর্ণ। আরবিতে সাতটি শব্দ, শুরু 'আর' দিয়ে, তাই আগের আয়াতের সঙ্গে জোড়া। ৪৩:৩ বলেছিল মানুষের কাছে আসা কিতাবের কথা: আরবী কুরআন, যাতে তারা বুঝতে পারে। এ আয়াত মুখ ফেরায় অন্য দিকে, আল্লাহর কাছে তার অবস্থান কেমন সেদিকে। প্রথমে আসে জায়গার কথা, তারপর 'আমার কাছে', আর সবশেষে দুটি গুণ: আলী, সুউচ্চ, আর হাকীম।"
+          },
+          {
+            "en": "What is the it in wa-innahu? Nearly all the commentaries read here give one answer, the Qur'an. Ibn Kathir, al-Qurtubi and al-Baghawi each write that word beside the pronoun; at-Tabari and as-Sa'di say this Book; the Muyassar carries the subject over from 43:3, the Qur'an sent down to Muhammad ﷺ in the language of the Arabs. On this reading the two verses describe one Book from two sides. The Book that people hear, and can follow in their own speech, is the Book that is high with Allah.",
+            "bn": "ওয়া ইন্নাহূ, এই 'তা' কী? এখানে পড়া তাফসীরগুলোর প্রায় সবার উত্তর এক: কুরআন। ইবন কাসীর, কুরতুবী ও বাগাভী সর্বনামের পাশেই শব্দটা লিখে দেন। তাবারী ও সা'দী বলেন, এই কিতাব। মুয়াসসার ৪৩:৩ থেকেই প্রসঙ্গ টেনে আনে: আরবদের ভাষায় মুহাম্মাদ ﷺ-এর উপর নাযিল হওয়া কুরআন। এভাবে পড়লে দুই আয়াতে একই কিতাবের দুই দিক দেখা যায়। যে কিতাব মানুষ কানে শোনে, নিজের ভাষায় বুঝতে পারে, আল্লাহর কাছে সেই কিতাবই সুউচ্চ।"
+          },
+          {
+            "en": "Al-Qurtubi records another answer. Ibn Jurayj takes the pronoun to mean the deeds of creation: faith and disbelief, obedience and disobedience. The two closing words then shift with it. High means raised beyond being reached and altered, and hakim means guarded from loss or change. What the Mother of the Book holds, on his view, is a record nobody can get at. Al-Qurtubi sets this down after his own explanation and does not argue with it. Both answers are kept here under their names. The sections below mostly follow the first, because the other commentators' remarks rest on it.",
+            "bn": "কুরতুবী আরেকটি উত্তরও লিখে রাখেন। ইবন জুরাইজের মতে 'তা' মানে সৃষ্টির আমল: ঈমান ও কুফর, আনুগত্য ও নাফরমানি। তখন শেষের শব্দ দুটির অর্থও বদলে যায়। সুউচ্চ মানে এত উঁচুতে যে কেউ নাগাল পেয়ে তা বদলাতে পারে না। হাকীম মানে কমতি বা পরিবর্তন থেকে সুরক্ষিত। তাঁর মতে উম্মুল কিতাবে আছে এমন এক হিসাব, যাতে কারও হাত পৌঁছায় না। কুরতুবী নিজের ব্যাখ্যার পরে কথাটা আনেন, কোনো আপত্তি তোলেন না। দুটি মতই এখানে যার যার নামে রইল। তবে নিচের আলোচনা বেশির ভাগ প্রথমটি ধরে এগোয়, কারণ অন্য তাফসীরকারদের কথা তার উপরই দাঁড়িয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mother Is an Origin",
+          "bn": "উম্ম মানে যেখান থেকে শুরু"
+        },
+        "p": [
+          {
+            "en": "Where is it held? Ibn Kathir reports from Ibn 'Abbas (RA) and Mujahid that the Mother of the Book is al-Lawh al-Mahfuz, the Preserved Tablet. Al-Qurtubi, al-Baghawi and the Muyassar say the same in their own voice. For support, al-Qurtubi and al-Baghawi both turn to the close of Surah al-Buruj, 85:21 and 85:22: rather, it is a glorious Qur'an, in a Preserved Tablet. Al-Qurtubi sets 56:77 and 56:78 beside it, a noble Qur'an, in a guarded Book. In both passages the Qur'an is praised and its keeping is named in the same breath.",
+            "bn": "তা কোথায় আছে? ইবন কাসীর ইবন আব্বাস (রাঃ) ও মুজাহিদ থেকে জানান, উম্মুল কিতাব মানে লাওহে মাহফুজ, সংরক্ষিত ফলক। কুরতুবী, বাগাভী ও মুয়াসসার নিজেদের ভাষায় একই কথা বলেন। কুরতুবী ও বাগাভী দুজনেই প্রমাণ আনেন সূরা বুরূজের শেষ থেকে, ৮৫:২১ ও ৮৫:২২: বরং তা মহিমান্বিত কুরআন, লাওহে মাহফুজে। কুরতুবী তার পাশে রাখেন ৫৬:৭৭ ও ৫৬:৭৮: সম্মানিত কুরআন, সুরক্ষিত কিতাবে। দুই জায়গাতেই কুরআনের প্রশংসা আর তার সংরক্ষণের কথা এসেছে একসঙ্গে।"
+          },
+          {
+            "en": "Qatada explains the phrase from the word umm. The mother of anything, al-Baghawi has him say, is its origin, so the Mother of the Book is the origin of the Book; in at-Tabari's two chains he adds that it is the whole of the Book, its jumla. At-Tabari's own sentence runs the same way: the origin of the Book, from which this Book was copied. 'Atiyya ibn Sa'd says that the Qur'an is in the Mother of the Book that is with Allah, and was copied from it. As-Suddi says: in the Book that is with Allah, in the origin.",
+            "bn": "কাতাদা ব্যাখ্যা শুরু করেন উম্ম, অর্থাৎ মা, শব্দটি থেকে। বাগাভীর বর্ণনায় তিনি বলেন, যেকোনো জিনিসের উম্ম হলো তার মূল, তাই উম্মুল কিতাব মানে কিতাবের মূল। তাবারীর দুটি সনদে তিনি আরও বলেন, এ হলো গোটা কিতাব, তার জুমলা। তাবারীর নিজের কথাও একই পথে চলে: কিতাবের মূল, যেখান থেকে এই কিতাবের অনুলিপি হয়েছে। আতিয়্যা ইবন সা'দ বলেন, কুরআন আছে আল্লাহর কাছে থাকা উম্মুল কিতাবে, সেখান থেকেই তার অনুলিপি। সুদ্দী বলেন, আল্লাহর কাছে যে কিতাব, তাতে, মূলে।"
+          },
+          {
+            "en": "'Ikrima's answer is the shortest and goes elsewhere: the Mother of the Book, he says, is the Qur'an. At-Tabari records it among the others and passes no comment. So the phrase comes down with several explanations, and al-Baghawi is at ease giving two of them together, the Tablet and the origin. Hamza and al-Kisa'i, al-Qurtubi notes, recite its first word as imm, and the other readers as umm. The same phrase closes 13:39, where the reflection gathers further views, and in 3:7 it is the name given to the precise verses of the Qur'an.",
+            "bn": "ইকরিমার উত্তর সবচেয়ে ছোট, আর দিকটাও আলাদা: উম্মুল কিতাব মানে কুরআন। তাবারী অন্যদের পাশে কথাটা রাখেন, কোনো মন্তব্য করেন না। অর্থাৎ শব্দদুটির কয়েকটি ব্যাখ্যা আমাদের কাছে এসেছে, আর বাগাভী তার দুটিকে সহজেই পাশাপাশি রাখেন: ফলক আর মূল। কুরতুবী জানান, হামযা ও কিসাঈ প্রথম শব্দটি পড়েন ইম্ম, বাকি কারীরা উম্ম। একই শব্দদুটি দিয়ে শেষ হয় ১৩:৩৯, সেখানকার আলোচনায় আরও মত আছে। আর ৩:৭ আয়াতে এ নাম পেয়েছে কুরআনের সুস্পষ্ট আয়াতগুলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Recited After Naming the Pen",
+          "bn": "কলমের কথা, তারপর এই তিলাওয়াত"
+        },
+        "p": [
+          {
+            "en": "One early voice shows the verse in use. At-Tabari brings it with his chain through 'Urwa ibn 'Amir, who heard Ibn 'Abbas (RA) say it; al-Qurtubi and al-Baghawi give it without a chain. Ibn 'Abbas said that the first thing Allah created was the Pen, that He commanded it to write what He willed to create, and that the Book is with Him. Then he recited this verse. These are a Companion's words. A narration about the Pen that is raised to the Prophet ﷺ is given, with its source, in the reflection on 96:4.",
+            "bn": "আয়াতটি প্রথম যুগের একজনের মুখে কীভাবে এসেছে, একটি বর্ণনায় তা দেখা যায়। তাবারী তা আনেন নিজের সনদে, উরওয়া ইবন আমিরের মাধ্যমে, যিনি ইবন আব্বাস (রাঃ)-কে বলতে শুনেছেন। কুরতুবী ও বাগাভী আনেন সনদ ছাড়া। ইবন আব্বাস বলেন, আল্লাহ সবার আগে সৃষ্টি করেছেন কলম, যা সৃষ্টি করতে চান তা লেখার আদেশ দিয়েছেন তাকে, আর কিতাব তাঁর কাছেই আছে। এরপর তিনি এ আয়াত পড়েন। এগুলো একজন সাহাবীর কথা। কলম নিয়ে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনা উৎসসহ আছে ৯৬:৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "What joins his words to the verse is ladayna. The Book is with Him, he says, and the verse says with Us. Qatada and others, in Ibn Kathir, gloss the word simply as 'indana, in Our presence. As-Sa'di explains it by rank: in the highest assembly, in the highest and best of ranks. Al-Baghawi says the Qur'an is established with Allah in the Preserved Tablet. None of them goes on to describe how this is, and nothing is added here. Nor does any of them name an occasion for the verse, or a hadith of the Prophet ﷺ that explains it.",
+            "bn": "তাঁর কথা আর আয়াতের মধ্যে সেতু হলো লাদাইনা। তিনি বলেন, কিতাব তাঁর কাছে। আয়াত বলে, আমার কাছে। ইবন কাসীরের বর্ণনায় কাতাদা ও অন্যরা শব্দটির সোজা অর্থ করেন ইনদানা, আমার কাছে। সা'দী বোঝান মর্যাদা দিয়ে: ঊর্ধ্বজগতে, সবচেয়ে উঁচু ও সেরা মর্যাদায়। বাগাভী বলেন, কুরআন আল্লাহর কাছে লাওহে মাহফুজে সাব্যস্ত আছে। তা কেমন করে, সে বর্ণনায় তাঁরা কেউ যান না, এখানেও কিছু যোগ করা হলো না। আয়াতটি নাযিল হওয়ার কোনো উপলক্ষ, কিংবা এর ব্যাখ্যায় নবী ﷺ-এর কোনো হাদীসের কথাও তাঁরা কেউ বলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "High, Then Hakim",
+          "bn": "আগে সুউচ্চ, তারপর হাকীম"
+        },
+        "p": [
+          {
+            "en": "La-'aliyyun: high indeed. The commentators hear rank in it. At-Tabari says it has highness and elevation, and reports from Qatada that the words tell of its station, its merit and its honour. Ibn Kathir, who credits the sense to Qatada, writes: of great standing, honour and merit. Al-Qurtubi's word is rafi', raised. The Muyassar says high in its worth and its honour. As-Sa'di names three things where the Muyassar names two: its worth, its honour and its place. That third word ties the adjective back to the phrase before it, in the Mother of the Book with Us.",
+            "bn": "লা'আলিয়্যুন: অবশ্যই সুউচ্চ। তাফসীরকারেরা এতে শোনেন মর্যাদার কথা। তাবারী বলেন, তা উচ্চতা ও উন্নত মর্যাদার অধিকারী। কাতাদা থেকে তিনি জানান, এ কথায় কুরআনের অবস্থান, ফযীলত ও সম্মানের খবর দেওয়া হচ্ছে। ইবন কাসীর অর্থটা কাতাদার নামেই লেখেন: বিরাট অবস্থান, সম্মান ও ফযীলতের অধিকারী। কুরতুবীর শব্দ রফী', সমুন্নত। মুয়াসসার বলে, কদর ও সম্মানে উঁচু। মুয়াসসার যেখানে দুটি বলে, সা'দী বলেন তিনটি: কদর, সম্মান আর স্থান। এই তৃতীয় শব্দ গুণটিকে আগের অংশের সঙ্গে জুড়ে দেয়: উম্মুল কিতাবে, আমার কাছে।"
+          },
+          {
+            "en": "The second word, hakim, draws more answers. At-Tabari explains it with the wording of 11:1: its verses were made firm, then set out in detail, so it is a Book that possesses wisdom. He moves from the firmness of the verses to what they hold; the reflection on 11:1 takes up that pair of verbs. Ibn Kathir's word is muhkam, firm and sound, and he explains it as being free of confusion and of swerving. On that gloss nothing in it is muddled, and nothing in it leans away from the truth.",
+            "bn": "দ্বিতীয় শব্দ হাকীম নিয়ে ব্যাখ্যা আরও বেশি। তাবারী বোঝান ১১:১ আয়াতের শব্দ দিয়ে: এর আয়াতগুলো সুদৃঢ় করা হয়েছে, তারপর বিশদ করা হয়েছে, তাই এ কিতাব হিকমতের অধিকারী। আয়াতের দৃঢ়তা থেকে তিনি চলে যান আয়াতে কী আছে সেই কথায়। ক্রিয়াদুটির আলোচনা আছে ১১:১ আয়াতের পাতায়। ইবন কাসীরের শব্দ মুহকাম, সুদৃঢ় ও নিখুঁত। তার মানে তিনি বলেন, অস্পষ্টতা ও বক্রতা থেকে মুক্ত। এ অর্থে এর কোনো কথা জট পাকানো নয়, সত্য থেকে হেলে পড়াও নয়।"
+          },
+          {
+            "en": "Al-Qurtubi and the Muyassar use the same word, muhkam, and explain it by what is absent: there is no difference in it and no contradiction. Al-Baghawi's phrase is muhkam against falsehood. These glosses all describe a Book that holds together, and each guards a different side of it. One shuts out what confuses and what bends away, another shuts out one part being at odds with the next, and another shuts out what is untrue. Laid side by side they cover more than any one of them says alone.",
+            "bn": "কুরতুবী ও মুয়াসসারও বলেন মুহকাম, আর বোঝান কী নেই তা দিয়ে: এতে কোনো অমিল নেই, কোনো স্ববিরোধ নেই। বাগাভীর কথায়, বাতিলের বিরুদ্ধে মজবুত। সবগুলো ব্যাখ্যাই এমন কিতাবের কথা বলে, যা আগাগোড়া সুসংহত। তবে একেকটি পাহারা দেয় একেক দিক। কোনোটি আটকায় অস্পষ্টতা আর বক্রতা, কোনোটি আটকায় এক অংশের সঙ্গে আরেক অংশের বিরোধ, কোনোটি আটকায় মিথ্যা। পাশাপাশি রাখলে যতটা জানা যায়, আলাদা করে কোনো একটিতে ততটা নেই।"
+          },
+          {
+            "en": "As-Sa'di reads hakim from the side of content. The Book is wise in the commands, prohibitions and reports it contains, so there is no ruling in it that goes against wisdom, justice and balance. Where the others speak of how firm the Book is, he speaks of what it asks and what it tells. His three headings also show a reader where to look for that wisdom: in what the Book says to do, in what it says to leave, and in what it lets us know.",
+            "bn": "সা'দী হাকীম শব্দটি পড়েন কিতাবের বিষয়বস্তুর দিক থেকে। এর আদেশ, নিষেধ ও খবর, সবই হিকমতে ভরা। তাই এতে এমন কোনো বিধান নেই, যা হিকমত, ইনসাফ ও ভারসাম্যের বিপরীতে যায়। অন্যরা বলেন কিতাবটি কত মজবুত, তিনি বলেন কিতাবটি কী চায় আর কী জানায়। তাঁর এই তিনটি ভাগ পাঠককে দেখিয়েও দেয় হিকমত কোথায় খুঁজতে হবে: যা করতে বলা হয়েছে তাতে, যা ছাড়তে বলা হয়েছে তাতে, আর যা জানানো হয়েছে তাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If You Deny It, Makkah",
+          "bn": "মক্কাবাসী, তোমরা না মানলেও"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi hears an audience behind the sentence. After Qatada's remark that Allah is telling of the Qur'an's station and honour, he spells out the sense: if you deny the Qur'an, O people of Makkah, then with Us it is high, raised, honoured, firm against falsehood. Read so, the verse is an answer. The Book was being refused in its own city, by people whose language it spoke, and the reply does not plead for their good opinion. It tells them how the Book stands with Allah while they refuse it.",
+            "bn": "বাগাভী এ কথার পেছনে শ্রোতাদের দেখতে পান। কাতাদা বলেছেন, আল্লাহ এখানে কুরআনের অবস্থান ও সম্মানের খবর দিচ্ছেন। এরপর বাগাভী অর্থটা খুলে লেখেন: হে মক্কাবাসী, তোমরা যদি কুরআনকে অস্বীকার করো, তবু আমার কাছে তা সুউচ্চ, সমুন্নত, সম্মানিত, বাতিলের বিরুদ্ধে মজবুত। এভাবে পড়লে আয়াতটি একটি জবাব। নিজের শহরেই কিতাবটি প্রত্যাখ্যাত হচ্ছিল, তা-ও এমন মানুষের হাতে, যাদের ভাষায় সে কথা বলে। জবাবে তাদের সুনজর চাওয়া হয়নি। শুধু জানানো হয়েছে, তারা যখন ফিরিয়ে দিচ্ছে, তখনো আল্লাহর কাছে এ কিতাবের মর্যাদা কী।"
+          },
+          {
+            "en": "This needs care in two directions. The words answer a denial made then, in Makkah, and they license nothing against any living person or community. Nor are they a reason for the Qur'an's readers to think highly of themselves, since the height belongs to the Book. What they can give is steadiness. When the Qur'an is mocked or passed over, its honour has not been lost, and it does not have to be won back in anger. With Allah its rank is untouched.",
+            "bn": "এখানে দুই দিকে সতর্ক থাকা দরকার। কথাগুলো সেই সময়ের মক্কার অস্বীকারের জবাব। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। আবার কুরআনের পাঠক এ থেকে নিজেকে বড় ভাবার সুযোগও পান না, কারণ উচ্চতা কিতাবের, পাঠকের নয়। যা পাওয়া যায় তা হলো মনের স্থিরতা। কুরআন নিয়ে কেউ ঠাট্টা করলে বা মুখ ফিরিয়ে নিলে তার সম্মান হারিয়ে যায় না, রেগে গিয়ে তা উদ্ধারও করতে হয় না। আল্লাহর কাছে তার মর্যাদা যেমন ছিল, তেমনই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those It Speaks To Owe More",
+          "bn": "যাদের বলা হলো, দায় তাদেরই বেশি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir says what the news of this rank is for: that the people of the earth should honour the Book, revere it and obey it, a point the reflection on 43:3 touches. He then argues from heaven down. The angels revere the pages that hold the Qur'an in the highest assembly. The people of the earth are more bound to do so, because it was sent down to them and its address is turned to them. Beside this verse he sets 56:77 to 56:80 and 80:11 to 80:16.",
+            "bn": "এই মর্যাদার খবর কেন দেওয়া হলো, ইবন কাসীর তা বলেন: পৃথিবীর মানুষ যেন কিতাবটিকে সম্মান করে, বড় জানে আর মেনে চলে। ৪৩:৩ আয়াতের আলোচনায় কথাটা ছুঁয়ে যাওয়া হয়েছে। এরপর তিনি আসমান থেকে যমীনের দিকে যুক্তি টানেন। কুরআন ধারণ করা সহীফাগুলোকে ঊর্ধ্বজগতে ফেরেশতারা সম্মান করেন। পৃথিবীর মানুষের জন্য তা আরও বেশি জরুরি, কারণ কুরআন নেমেছে তাদেরই কাছে, কথা বলছে তাদেরই সঙ্গে। এ আয়াতের পাশে তিনি রাখেন ৫৬:৭৭ থেকে ৫৬:৮০ আর ৮০:১১ থেকে ৮০:১৬।"
+          },
+          {
+            "en": "His reason may surprise. A reader might suppose that the most honour is owed by those nearest to the Book above, but he places the greater duty on those it speaks to. He also says what the honouring consists of: meeting it with respect and reverence, and yielding to it with acceptance and surrender. The question of touching the mushaf belongs to 56:79, and the reflection there takes it up.",
+            "bn": "তাঁর যুক্তিটা একটু চমকে দেয়। মনে হতে পারে, উপরে যাঁরা কিতাবের সবচেয়ে কাছে, সম্মান করার দায় তাঁদেরই বেশি। কিন্তু তিনি বড় দায়টা দেন তাদের, যাদের সঙ্গে কিতাব কথা বলছে। সম্মান কীসে, তা-ও তিনি বলে দেন: শ্রদ্ধা ও ভক্তির সঙ্গে একে গ্রহণ করা, আর মেনে নিয়ে, সঁপে দিয়ে এর অনুগত হওয়া। মুসহাফ ছোঁয়ার প্রশ্নটি ৫৬:৭৯ আয়াতের, তার আলোচনাও আছে সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From That Height to Us",
+          "bn": "অত উঁচু থেকে আমাদের হাতে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends his comment on this verse by opening the next. Allah then tells us, he says, that His wisdom and favour call for His servants not to be left neglected, with no messenger sent to them and no book sent down, even if they are wrongdoers who go to excess. In his comment, then, the wisdom in the Book is followed at once by the wisdom of Allah, who sent it. 43:5 then asks whether the Reminder would be turned away from such a people, and its own reflection follows that question.",
+            "bn": "সা'দী এ আয়াতের ব্যাখ্যা শেষ করেন পরের আয়াতের দরজা খুলে দিয়ে। তিনি বলেন, এরপর আল্লাহ জানান, তাঁর হিকমত ও অনুগ্রহের দাবি হলো, বান্দাদের তিনি এমনি ফেলে রাখবেন না। তাদের কাছে রাসূল আসবেন, কিতাব নামবে, তারা যালিম ও সীমালঙ্ঘনকারী হলেও। তাঁর ব্যাখ্যায় এভাবে কিতাবের হিকমতের ঠিক পরেই আসে কিতাব যিনি পাঠিয়েছেন তাঁর হিকমতের কথা। এরপর ৪৩:৫ প্রশ্ন করে, এমন মানুষের কাছ থেকে কি উপদেশ ফিরিয়ে নেওয়া হবে? সেই প্রশ্নের আলোচনা তার নিজের পাতায়।"
+          },
+          {
+            "en": "Read whole, the verse asks something of the person holding the mushaf. The Book was not lowered by the weeks I left it closed, and it will not be raised by my finishing it. What can still change is my own standing. Ibn Kathir's description of honour gives a test in two parts: respect and reverence, then acceptance and surrender. The first is easy to show, in how the pages are held and where they are kept. The second is found out only when a verse asks for something I would rather not give.",
+            "bn": "পুরোটা একসঙ্গে পড়লে আয়াতটি মুসহাফ হাতে নেওয়া মানুষটির কাছেও কিছু চায়। যে কয় সপ্তাহ আমি তা বন্ধ রেখেছি, তাতে এ কিতাব নিচে নামেনি। আমি খতম করলেও তা উপরে উঠবে না। যার অবস্থান এখনো বদলাতে পারে, সে আমি। সম্মানের যে বর্ণনা ইবন কাসীর দেন, তাতে পরীক্ষা দুই ভাগে: আগে শ্রদ্ধা ও ভক্তি, তারপর মেনে নেওয়া ও সঁপে দেওয়া। প্রথমটা দেখানো সহজ, পাতা ধরার যত্নে, রাখার জায়গায়। দ্বিতীয়টা ধরা পড়ে তখন, যখন কোনো আয়াত এমন কিছু চায় যা দিতে আমার মন চায় না।"
+          },
+          {
+            "en": "As-Sa'di's three headings make that practical. At a command, I can begin by trusting that there is wisdom in it and then ask what it is. At a prohibition, I can question my own reluctance before I question the ruling. At a report, I can ask what I am being told it for. And if the pronoun is read as Ibn Jurayj read it, something else lies high and out of reach today: what I have done with these hours, kept as it is, with nothing lost and nothing altered.",
+            "bn": "সা'দীর তিনটি ভাগ কাজটাকে হাতের নাগালে আনে। আদেশের সামনে আমি আগে ভরসা রাখতে পারি যে এতে হিকমত আছে, তারপর জানতে চাইতে পারি সেটা কী। নিষেধের সামনে বিধানকে প্রশ্ন করার আগে নিজের অনিচ্ছাকে প্রশ্ন করতে পারি। কোনো খবরের সামনে ভাবতে পারি, আমাকে এ কথা কেন শোনানো হচ্ছে। আর ইবন জুরাইজ যেভাবে পড়েছেন সেভাবে পড়লে আজ আরেকটা জিনিসও সুউচ্চ, নাগালের বাইরে: এই কয়েক ঘণ্টায় আমি যা করেছি। তা যেমন, তেমনই রাখা আছে, কিছু হারায়নি, কিছু বদলায়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "43:5": {
     "sections": [
       {
