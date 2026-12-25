@@ -59993,6 +59993,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Trust the word of the One who gains nothing by it: the gathering is certain, so let your unseen hours be ready for it.",
     "lessonBn": "যাঁর কথায় তাঁর নিজের কোনো লাভ নেই, তাঁর কথায় ভরসা রাখুন: একত্র হওয়ার দিনটি আসবেই, তাই যে সময়টা কেউ দেখে না, সেটাকেও তার জন্য তৈরি রাখুন।"
+  },
+  "4:4": {
+    "reflectionEn": "At the wedding the sum is read out, written down and witnessed, and everyone smiles. Then the guests go home. Weeks pass, then years, and the money is still only a line on paper. This verse steps into that silence: give the women their dower, and give it the way a gift is given, not the way a fine is paid. It belongs to her. If she then chooses to hand some of it back, gladly, it may be enjoyed with an easy heart. But a yes drawn out of her by sulking, by hints or by fear is not the gladness the verse describes. What have I promised someone, in front of others, that has quietly gone unpaid?",
+    "reflectionBn": "বিয়ের আসরে মোহরের অঙ্কটা সবার সামনে পড়ে শোনানো হয়, লেখা হয়, সাক্ষী থাকে, সবার মুখে হাসি। তারপর মেহমানরা বাড়ি ফিরে যান। সপ্তাহ যায়, বছর যায়, টাকাটা কাগজের এক লাইন হয়েই পড়ে থাকে। সেই চুপচাপ জায়গাটাতেই এ আয়াত কথা বলে: নারীদের তাদের মোহর দিয়ে দাও। দাও উপহারের মতো করে, জরিমানার মতো নয়। এ সম্পদ তার। এরপর সে যদি খুশি হয়ে কিছু ফিরিয়ে দেয়, তা নিশ্চিন্ত মনে ভোগ করা যায়। কিন্তু মুখ ভার করে, আকারে-ইঙ্গিতে বা ভয় দেখিয়ে আদায় করা 'হ্যাঁ' আয়াতে বলা সেই খুশি নয়। মানুষের সামনে কাউকে আমি কী কথা দিয়েছিলাম, যা আজও নীরবে বাকি পড়ে আছে?",
+    "pointsEn": [
+      "Is there a dower, a loan or a promise of mine that was spoken before witnesses and is still unpaid?",
+      "When I give what I owe, is my hand open, or does my face make the other person feel they have taken something from me?",
+      "Has anyone told me \"keep it\" because refusing felt too hard, and did I accept that as a gift?",
+      "Do the women of my family know what is theirs, and do they feel free to decide about it?",
+      "What could I hand over this week, in full, before anyone has to ask me for it?"
+    ],
+    "pointsBn": [
+      "আমার কোনো মোহর, ঋণ বা কথা কি আছে, যা সাক্ষীর সামনে বলা হয়েছিল অথচ আজও শোধ হয়নি?",
+      "পাওনা যখন দিই, মন খুলে দিই তো? নাকি আমার মুখ দেখে অন্যজনের মনে হয়, সে যেন আমার কিছু কেড়ে নিল?",
+      "না বলা কঠিন ছিল বলে কেউ কি আমাকে বলেছে 'থাক, রেখে দাও', আর আমি সেটাকে উপহার ভেবে নিয়েছি?",
+      "আমার পরিবারের নারীরা কি জানেন কোনটা তাঁদের নিজের? সেটা নিয়ে সিদ্ধান্ত নিতে তাঁরা কি নিজেকে স্বাধীন মনে করেন?",
+      "কেউ চাওয়ার আগেই এ সপ্তাহে আমি কোন পাওনাটা পুরোপুরি বুঝিয়ে দিতে পারি?"
+    ],
+    "lessonEn": "Give a woman her dower as a debt you are glad to pay, and enjoy what she returns only when her own heart has freely chosen to return it.",
+    "lessonBn": "স্ত্রীর মোহর দিন এমন ঋণের মতো, যা শোধ করে আপনার মন খুশি হয়। আর তার ফিরিয়ে দেওয়া অংশ তখনই ভোগ করুন, যখন সে নিজের মন থেকে স্বাধীনভাবে তা দিয়েছে।"
   }
 };
 

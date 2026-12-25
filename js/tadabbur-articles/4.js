@@ -327,6 +327,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "Owed, and Easily Put Off",
+          "bn": "পাওনা, অথচ সহজেই ঝুলে থাকে"
+        },
+        "p": [
+          {
+            "en": "Wa-atu an-nisa'a saduqatihinna nihlatan: and give the women their dowers, as nihla. A verse of fourteen words opens with a command, give. At-Tabari puts it this way: give women their dowers as a gift that is due and a binding obligation. Saduqat is the plural of saduqa, one of the Arabic names for the dower. Ma'arif al-Qur'an passes on a remark of Mulla 'Ali al-Qari: the name comes from sidq, truth, because the dower shows how true a man's inclination towards his wife is.",
+            "bn": "ওয়া আতুন নিসাআ সাদুকাতিহিন্না নিহলাহ: আর নারীদের তাদের মোহর দিয়ে দাও, নিহলা হিসেবে। চৌদ্দ শব্দের আয়াতটি শুরুই হয় এক হুকুম দিয়ে: দাও। তাবারী কথাটা খুলে বলেন এভাবে: নারীদের মোহর দাও এমন দান হিসেবে, যা দেওয়া ওয়াজিব, এমন ফরয হিসেবে, যা না দিয়ে উপায় নেই। সাদুকাত শব্দটি সাদুকার বহুবচন, আরবিতে মোহরের এক নাম। মাআরিফুল কুরআন মোল্লা আলী কারীর একটি কথা তুলে আনে: নামটির মূলে আছে সিদক, মানে সত্য। স্ত্রীর প্রতি স্বামীর টান কতটা সত্যি, মোহরেই তা প্রকাশ পায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the verse beside the one before it. 4:3 dealt with the wrong done to women through taking many wives; this verse takes up one particular right of theirs and removes the wrong done around it. As-Sa'di explains why it needed saying. Many people wrong women and eat into their rights, the dower above all, since it can be a large sum, due all at once, and hard to pay over to a wife. Do not put them off, he writes, and do not cut anything from it.",
+            "bn": "মাআরিফুল কুরআন আয়াতটিকে আগের আয়াতের পাশে রেখে পড়ে। একাধিক বিয়ের পথে নারীর উপর যে জুলুম হতো, ৪:৩ আয়াত তা ধরেছিল। এ আয়াত ধরে নারীর একটি নির্দিষ্ট হক, আর সেই হক ঘিরে চলা জুলুম দূর করে। কথাটা কেন আলাদা করে বলতে হলো, সা'দী তা বুঝিয়ে দেন। অনেক মানুষ নারীদের উপর জুলুম করে, তাদের হক মেরে দেয়, বিশেষ করে মোহর। অঙ্কটা বড় হতে পারে, একবারে দিতে হয়, আর স্ত্রীর হাতে তুলে দিতে কষ্ট লাগে। সা'দী লেখেন: টালবাহানা কোরো না, আর তা থেকে কিছু কমিয়েও দিয়ো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Husbands, Guardians, or Both?",
+          "bn": "স্বামী, অভিভাবক, নাকি দুজনেই?"
+        },
+        "p": [
+          {
+            "en": "The verse does not name the people it commands, and the early commentators differed. Al-Qurtubi lists Ibn 'Abbas (RA), Qatada, Ibn Zayd and Ibn Jurayj for the view that it speaks to husbands. Abu Salih, in at-Tabari, took it as speaking to guardians: a man who married off a woman in his charge would take her dower in her place, and Allah forbade it. Al-Baghawi has the same from al-Kalbi and Mujahid, with a picture. A bride who married within the clan received none of her dower, little or much; one who married an outsider was carried to him on a camel and given nothing else.",
+            "bn": "হুকুমটা কাদের, আয়াতে তাদের নাম বলা নেই, আর প্রথম যুগের মুফাসসিরদের মধ্যে এ নিয়ে মতভেদ হয়েছে। কথাটা স্বামীদের বলা, এ মতে কুরতুবী নাম করেন ইবন আব্বাস (রাঃ), কাতাদা, ইবন যায়দ ও ইবন জুরাইজের। তাবারীতে আবু সালিহ একে অভিভাবকদের প্রতি কথা বলে বোঝেন: তত্ত্বাবধানে থাকা নারীকে বিয়ে দিয়ে লোকে তার মোহর নিজেই নিয়ে নিত, আল্লাহ তা নিষেধ করলেন। বাগাভী একই কথা আনেন কালবী ও মুজাহিদ থেকে, একটা ছবিসহ। মেয়ের বিয়ে নিজের গোত্রে হলে সে মোহরের কমবেশি কিছুই পেত না। বাইরের কারও সঙ্গে হলে তাকে উটে চড়িয়ে পাঠিয়ে দেওয়া হতো, ওই উটটুকু ছাড়া আর কিছুই সে পেত না।"
+          },
+          {
+            "en": "At-Tabari prefers the husbands. The passage begins with men who marry, forbids them to wrong women, and gives no sign that the address has turned to anyone else; those told in 4:3 to marry are those now told to give. That verse says marry, he notes, not give in marriage. Al-Qurtubi argues from the pronouns, which run on as one from the first to the last, and al-Baghawi calls this view the sounder. Ma'arif al-Qur'an keeps both in sight. Husbands are to hand the dower to their wives and not to others, and a guardian who happens to receive it must pass it straight to her.",
+            "bn": "তাবারী স্বামীদের মতটিই বেছে নেন। কথা শুরু হয়েছে বিয়ে করতে যাওয়া পুরুষদের দিয়ে, নারীদের উপর জুলুম করতে তাদেরই নিষেধ করা হয়েছে, আর কথা অন্য কারও দিকে ঘুরেছে, এমন কোনো ইশারা নেই। ৪:৩ আয়াতে যাদের বিয়ে করতে বলা হয়েছে, এখানে দিতে বলা হচ্ছে তাদেরই। তিনি খেয়াল করিয়ে দেন, ওই আয়াতে আছে 'বিয়ে কর', 'বিয়ে দাও' নয়। কুরতুবীর যুক্তি সর্বনামে: প্রথম থেকে শেষ পর্যন্ত সেগুলো একই লোকদের বোঝায়। বাগাভীও এ মতকে বেশি সঠিক বলেন। মাআরিফুল কুরআন দুই পক্ষকেই সামনে রাখে। স্বামী মোহর দেবে স্ত্রীর হাতেই, অন্য কারও হাতে নয়। আর কোনোভাবে অভিভাবকের হাতে এসে পড়লে সে তা সোজা মেয়েটিকে পৌঁছে দেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sister for a Sister",
+          "bn": "বোনের বদলে বোন"
+        },
+        "p": [
+          {
+            "en": "A third reading looks at a trade. Al-Hadrami, in at-Tabari, said that a man would give his sister to another and take that man's sister, without much of a dower on either side, and that the verse answered them. In al-Baghawi's version there was no dower between them at all, so they were forbidden it and told to name the dower in the contract. In such an exchange each man came away with a wife, while the brides came away with little or nothing of their own.",
+            "bn": "তৃতীয় ব্যাখ্যার চোখ এক অদলবদলের দিকে। তাবারীতে হাদরামী বলেন, লোকে নিজের বোনকে আরেকজনের কাছে বিয়ে দিত আর তার বোনকে নিজে নিত, কোনো পক্ষেই তেমন মোহর থাকত না। আয়াতটি তাদেরই জবাব। বাগাভীর বর্ণনায় দুজনের মাঝে কোনো মোহরই থাকত না। তাই তাদের এ কাজ নিষেধ করা হলো, আর চুক্তিতে মোহর উল্লেখ করতে বলা হলো। এমন অদলবদলে দুই পুরুষই ঘরে বউ তুলত, অথচ কনেদের হাতে নিজের বলে থাকত সামান্যই, কিংবা কিছুই না।"
+          },
+          {
+            "en": "Beside this reading al-Baghawi sets a hadith, and the wording in Sahih al-Bukhari, Bukhari 5112, is: “Narrated Ibn `Umar: Allah's Messenger (ﷺ) forbade Ash-Shighar, which means that somebody marries his daughter to somebody else, and the latter marries his daughter to the former without paying Mahr.” Muslim (1415) records it as well, by the same route from Malik through Nafi'. It is a general prohibition: the hadith does not mention this verse.",
+            "bn": "এ ব্যাখ্যার পাশে বাগাভী একটি হাদীস রাখেন। সহীহ বুখারীতে, বুখারী ৫১১২, তার পাঠ এই: “ইবন উমর (রাঃ) থেকে বর্ণিত, আল্লাহর রাসূল ﷺ শিগার নিষেধ করেছেন। শিগার হলো, একজন নিজের মেয়েকে আরেকজনের কাছে বিয়ে দেবে এই কথায় যে সেও তার মেয়েকে এর কাছে বিয়ে দেবে, আর তাদের মাঝে কোনো মোহর থাকবে না।” (আমাদের অনুবাদ) মুসলিমও (১৪১৫) এটি বর্ণনা করেন একই পথে, মালিক থেকে, নাফি'র সূত্রে। নিষেধটি সাধারণ, হাদীসে এ আয়াতের কথা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word, Several Meanings",
+          "bn": "এক শব্দ, কয়েকটি অর্থ"
+        },
+        "p": [
+          {
+            "en": "What is nihla? One group hears duty in it. Ibn 'Abbas (RA) glossed it simply as the dower. 'A'isha (RA), in Ibn Kathir, called it an obligation, and so did Muqatil and Qatada; Ibn Jurayj added a word, a named obligation. Ibn Zayd said that in the speech of the Arabs the word means what is due. A man should marry a woman only with something owed to her, he said, and the naming of a dower should not be a falsehood.",
+            "bn": "নিহলা মানে কী? একদল এতে শোনেন দায়িত্বের কথা। ইবন আব্বাস (রাঃ) সোজা অর্থ করেন মোহর। ইবন কাসীরে আয়েশা (রাঃ) একে বলেন ফরয, মুকাতিল ও কাতাদাও তা-ই বলেন। ইবন জুরাইজ একটি শব্দ যোগ করেন: নির্ধারিত ফরয। ইবন যায়দ বলেন, আরবদের ভাষায় শব্দটির মানে যা দেওয়া ওয়াজিব। নারীর জন্য ওয়াজিব কিছু না রেখে কেউ যেন তাকে বিয়ে না করে। আর মোহর ঠিক করার কথাটাও যেন মিথ্যা না হয়।"
+          },
+          {
+            "en": "Others hear generosity. Al-Kalbi, in al-Baghawi, said a gift and a grant, and Abu 'Ubayda, given with a willing heart. Al-Qurtubi goes back to the root, nahaltu, I gave him something, and concludes that the dower is a gift from Allah Most High to the woman. Az-Zajjaj took it as given in obedience to religion, since nihla is also a word for a person's creed. Al-Qurtubi finds this suits the guardians who used to keep the dower for themselves.",
+            "bn": "অন্যরা শোনেন উদারতার কথা। বাগাভীতে কালবী বলেন, দান ও উপহার। আবু উবাইদা বলেন, মনের খুশিতে দেওয়া। কুরতুবী ফিরে যান মূল শব্দে, নাহালতু, আমি তাকে কিছু দিলাম। সেখান থেকে তাঁর কথা: মোহর হলো নারীর জন্য আল্লাহ তাআলার দেওয়া উপহার। যাজ্জাজ অর্থ করেন দ্বীন মেনে দেওয়া, কারণ নিহলা মানুষের ধর্মবিশ্বাসেরও এক নাম। কুরতুবীর মতে এ অর্থ মানায় সেই অভিভাবকদের বেলায়, যারা মোহর নিজেরা রেখে দিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Binding, Yet Given Gladly",
+          "bn": "ফরয, তবু খুশিমনে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gathers these sayings into one sense. A man must pay the dower to the woman without fail, and he must be content in himself as he does it, just as someone who makes a present is content in giving it. The Muyassar joins the same two halves: a due gift and a binding obligation, from a willing heart on your part. So the readings that looked like rivals, a debt or a present, settle on one act. The debt says it must be paid. The present says with what face.",
+            "bn": "ইবন কাসীর এ সব কথাকে এক অর্থে গেঁথে দেন। নারীকে মোহর দেওয়া পুরুষের উপর অবশ্যকর্তব্য, আর দেওয়ার সময় তার মনও খুশি থাকতে হবে, যেমন উপহার দেওয়ার সময় মানুষের মন খুশি থাকে। মুয়াসসারও সেই দুই দিককে একসঙ্গে রাখে: ওয়াজিব দান আর বাধ্যতামূলক ফরয, তোমাদের মনের খুশি থেকে। ঋণ না উপহার, এ নিয়ে যে অর্থগুলোকে পরস্পরের বিপরীত মনে হচ্ছিল, সেগুলো একই কাজে এসে মেলে। ঋণ বলে দেয়, দিতেই হবে। উপহার বলে দেয়, কেমন মুখে দিতে হবে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an shows why the manner needed a word of its own. A second injustice lay in the giver's attitude: a man who saw no way out would pay sourly, as though he were paying a penalty. Nihla, which it explains as giving cheerfully, removed that. Al-Baghawi brings another hadith here, from 'Uqba ibn 'Amir, on which conditions most deserve to be honoured; its wording is in the article on 28:29.",
+            "bn": "দেওয়ার ভঙ্গির জন্য আলাদা একটি শব্দ কেন লাগল, মাআরিফুল কুরআন তা দেখায়। দ্বিতীয় জুলুমটা ছিল দাতার মনোভাবে। আর উপায় নেই দেখে লোকে মোহর দিত মুখ কালো করে, যেন জরিমানা গুনছে। নিহলা, সেখানে যার অর্থ হাসিমুখে দেওয়া, সেই মনোভাব সরিয়ে দিল। বাগাভী এখানে উকবা ইবন আমির (রাঃ) থেকে আরেকটি হাদীস আনেন, কোন শর্ত পূরণের হক সবচেয়ে বেশি তা নিয়ে। তার পাঠ আছে ২৮:২৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi takes from the verse that the dower is due to the woman, and reports agreement on it apart from one exception, which he names and rejects. Scholars also agree, he says, that it has no upper limit, and differ over the least amount. He sets beside it the words of 4:25, give them their dues in a fitting way. At-Tabari narrows the command to wives whose marriage has been consummated and whose dower was named; the woman divorced before either is outside it, and her case is told at 2:236.",
+            "bn": "কুরতুবী আয়াতটি থেকে নেন যে মোহর নারীর প্রাপ্য। এ নিয়ে তিনি ঐকমত্যের কথা জানান, শুধু একটি ব্যতিক্রম বাদে, যা উল্লেখ করে তিনি নিজেই নাকচ করেন। তিনি বলেন, মোহরের সর্বোচ্চ কোনো সীমা নেই, এতেও আলেমরা একমত, মতভেদ শুধু সর্বনিম্ন পরিমাণ নিয়ে। পাশে তিনি রাখেন ৪:২৫ আয়াতের কথা: তাদের প্রাপ্য দাও ন্যায়সঙ্গতভাবে। তাবারীর মতে হুকুমটা সেই স্ত্রীদের নিয়ে, যাদের সঙ্গে সহবাস হয়েছে আর যাদের মোহর ঠিক করা ছিল। এ দুটোর কোনোটিই হওয়ার আগে যাকে তালাক দেওয়া হয়েছে, সে এর বাইরে; তার কথা আছে ২:২৩৬ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If She Gives Some Back",
+          "bn": "সে যদি কিছু ফিরিয়ে দেয়"
+        },
+        "p": [
+          {
+            "en": "Fa-in tibna lakum 'an shay'in minhu nafsan: but if they are pleased, in their own selves, to let you have any of it. The Arabic makes the women the subject of the pleasure and then adds nafsan, in self. At-Tabari says the Arabs often move a feeling from the soul to its owner this way, as when they say I was tight of arm over a matter, and al-Baghawi cites 11:77 and 19:26. Ma'arif al-Qur'an, relaying Ashraf 'Ali Thanawi, draws the point out: the text asks for the willingness of the whole self, not simply the happiness of the heart.",
+            "bn": "ফাইন তিবনা লাকুম আন শাইইন মিনহু নাফসা: তবে তারা যদি নিজেদের মন থেকে খুশি হয়ে তার কিছু তোমাদের ছেড়ে দেয়। আরবিতে খুশিটা সরাসরি নারীদের সঙ্গে জোড়া, তারপর আসে নাফসান, নিজের মন থেকে। তাবারী বলেন, আরবরা প্রায়ই মনের অনুভূতিকে এভাবে মানুষটির সঙ্গে জুড়ে দেয়, যেমন তারা বলে, এ ব্যাপারে আমি বাহুতে সংকীর্ণ হয়ে গেলাম। বাগাভী উদাহরণ দেন ১১:৭৭ ও ১৯:২৬ আয়াত থেকে। আশরাফ আলী থানভীর বরাতে মাআরিফুল কুরআন কথাটা আরও খুলে দেয়: আয়াত চায় গোটা মানুষটার সম্মতি, শুধু মনের খুশিটুকু নয়।"
+          },
+          {
+            "en": "The early reports set the test. Ibn 'Abbas (RA), in at-Tabari: when there is no harm and no trickery in it, it is wholesome, as Allah said. Qatada: what she gives gladly, without compulsion or humiliation. As-Sa'di describes a woman who, by consent and choice, drops part of it, lets it wait, or takes something in exchange. Abu Salih read this half too as addressed to guardians, and al-Qurtubi reports that from al-Farra'; at-Tabari and al-Qurtubi hold to the husbands.",
+            "bn": "মাপকাঠি ঠিক করে দেয় প্রথম যুগের বর্ণনাগুলো। তাবারীতে ইবন আব্বাস (রাঃ) বলেন: এতে যদি কষ্ট দেওয়া আর ধোঁকা না থাকে, তবে তা তৃপ্তির ও কল্যাণের, যেমন আল্লাহ বলেছেন। কাতাদা বলেন: জবরদস্তি বা অপমান ছাড়া সে মনের খুশিতে যা দেয়। সা'দী এমন নারীর কথা বলেন, যে নিজের সম্মতি ও পছন্দে মোহরের কিছু ছেড়ে দেয়, সময় দেয়, কিংবা বদলে অন্য কিছু নেয়। আবু সালিহ এ অংশকেও অভিভাবকদের প্রতি কথা বলে পড়েন, আর কুরতুবী তা আনেন ফাররা থেকে। তাবারী ও কুরতুবী নিজেরা স্বামীদের মতেই থাকেন।"
+          },
+          {
+            "en": "Al-Hadrami, in at-Tabari, adds a setting: some people felt it a sin to take back anything they had handed to their wives, and these words came. Al-Qurtubi mentions the same as something reported. At-Tabari's chain stops at al-Hadrami, so we pass it on as his account and no more. Read that way, the permission eased men who were afraid to accept even a free gift. It was not an opening for men looking for a way to ask.",
+            "bn": "তাবারীতে হাদরামী একটি পটভূমি যোগ করেন। স্ত্রীকে যা দেওয়া হয়ে গেছে, তার কিছু ফিরে নেওয়াকে কেউ কেউ গুনাহ মনে করত, তখন এ কথাগুলো আসে। কুরতুবীও একে 'বলা হয়' হিসেবে উল্লেখ করেন। তাবারীর সনদ হাদরামী পর্যন্ত গিয়েই থামে, তাই আমরা একে তাঁর বর্ণনা হিসেবেই তুলে দিলাম, তার বেশি নয়। এভাবে পড়লে অনুমতিটা ছিল সেই মানুষদের জন্য স্বস্তি, যারা খুশিমনে দেওয়া উপহার নিতেও ভয় পেত। চাওয়ার ছুতো খোঁজা মানুষের জন্য এ কোনো ফাঁক ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Yes Is Not Willing",
+          "bn": "মুখের হ্যাঁ, মনের না"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an names a third injustice from pre-Islamic Arabia. Many husbands used a wife's powerlessness to press her into giving up her dower, then went about as if the debt were gone. Pressure, it says, forgives nothing. It rests this on a narration in Mishkat about consent in matters of property; we have not confirmed its wording, so we only mention it. The verse on wealth and mutual consent, 4:29, has its own article.",
+            "bn": "মাআরিফুল কুরআন ইসলামপূর্ব আরবের তৃতীয় একটি জুলুমের কথা বলে। স্ত্রীর অসহায়ত্বের সুযোগ নিয়ে অনেক স্বামী চাপ দিয়ে তাকে মোহর ছাড়াত, তারপর এমনভাবে চলত যেন ঋণটাই আর নেই। সেখানে বলা হয়েছে, চাপ দিয়ে মাফ আদায় করলে কিছুই মাফ হয় না। এর ভিত্তি হিসেবে মিশকাতের একটি বর্ণনা আনা হয়েছে, সম্পদে সম্মতির বিষয়ে। এর পাঠ আমরা মিলিয়ে দেখতে পারিনি, তাই শুধু উল্লেখটুকুই করলাম। সম্পদ ও পরস্পরের সম্মতির আয়াত ৪:২৯ নিয়ে আলাদা আলোচনা আছে।"
+          },
+          {
+            "en": "Then comes a test, from the author's teacher, Thanawi. First put the whole sum in her hands as its owner; if she then gives it to her husband with no one pressing her, that is giving gladly. Some women, the work adds, doubt they will ever be paid and think that asking will please no one, so they let it go, and such forgiveness cannot be relied on. It applies the same measure to sisters who waive an inheritance they never expected to receive.",
+            "bn": "এরপর আসে একটি পরীক্ষা, লেখকের উস্তাদ থানভীর কাছ থেকে। আগে পুরো টাকাটা মালিক হিসেবে স্ত্রীর হাতে তুলে দিন। তারপর কারও চাপ ছাড়া সে যদি তা স্বামীকে দেয়, তবে সেটাই খুশিমনে দেওয়া। সেখানে আরও বলা হয়েছে, কিছু নারীর মনে সন্দেহ থাকে মোহর আদৌ পাবেন কি না। তাঁরা ভাবেন, চাইলে কেউ খুশি হবে না, তাই ছেড়ে দেন। এমন মাফের উপর ভরসা করা যায় না। যে বোনেরা মিরাস পাওয়ার আশাই করেননি বলে তা ছেড়ে দেন, তাঁদের বেলাতেও একই মাপকাঠি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eaten With an Easy Heart",
+          "bn": "নিশ্চিন্ত মনে ভোগ"
+        },
+        "p": [
+          {
+            "en": "Fa-kuluhu hani'an mari'an: then consume it in satisfaction and ease. Al-Qurtubi says eating here stands for every lawful use, as eating is the fullest way of enjoying wealth, and he points to 4:10, where the same verb carries a threat. Al-Baghawi passes on a gloss of hani' as pleasant, with nothing to spoil it, and of mari' as ending well and doing no harm. At-Tabari traces hani'an to the tar that heals a mangy camel: a remedy that cures. No claim to fear in this world, al-Qurtubi adds, and no consequence in the next.",
+            "bn": "ফাকুলূহু হানীআন মারীআ: তবে তা খাও তৃপ্তি আর স্বস্তির সঙ্গে। কুরতুবী বলেন, খাওয়া এখানে যেকোনো হালাল ব্যবহারের কথা, কারণ সম্পদ ভোগের সবচেয়ে পূর্ণ রূপ হলো খাওয়া। তিনি ৪:১০ আয়াতের দিকে ইশারা করেন, যেখানে এই একই ক্রিয়া আসে হুমকি হয়ে। বাগাভী একটি ব্যাখ্যা তুলে দেন: হানী মানে সুস্বাদু, যার স্বাদ কিছুতে নষ্ট হয় না, আর মারী মানে যার পরিণাম ভালো, যা ক্ষতি করে না। তাবারী হানীআন শব্দটিকে নিয়ে যান সেই আলকাতরার কাছে, যা দিয়ে উটের চর্মরোগ সারানো হয়: এমন ওষুধ, যা আরোগ্য দেয়। কুরতুবী যোগ করেন, দুনিয়ায় কোনো দাবির ভয় নেই, আখিরাতে কোনো জবাবদিহিও নেই।"
+          },
+          {
+            "en": "The words were used at table too. At-Tabari reports that a man came in while 'Alqama was eating something his wife had given him, from her dower or otherwise, and was told to come close and eat of the hani' and the mari'. Ibn Kathir and al-Qurtubi also relate from 'Ali (RA) a remedy bought with a wife's gift, and al-Qurtubi a report raised to the Prophet ﷺ on this part of the verse. No grading comes with either, so both are only mentioned.",
+            "bn": "কথাটা খাওয়ার আসরেও মুখে মুখে এসেছে। তাবারী বর্ণনা করেন, আলকামা তাঁর স্ত্রীর দেওয়া কিছু খাচ্ছিলেন, তা মোহর থেকেই হোক বা অন্য কিছু থেকে। এমন সময় একজন ঘরে ঢুকলে তিনি তাকে কাছে এসে হানী আর মারী থেকে খেতে বললেন। ইবন কাসীর ও কুরতুবী আলী (রাঃ) থেকে স্ত্রীর দেওয়া টাকায় কেনা এক ওষুধের কথাও আনেন। কুরতুবী আয়াতের এ অংশ নিয়ে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনাও আনেন। দুটোর কোনোটির সঙ্গেই মান বলা নেই, তাই শুধু উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hers to Keep, Hers to Give",
+          "bn": "রাখাও তার, দেওয়াও তার"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws the conclusions about ownership. The verse says their dowers, and that possessive makes them hers: she owns the dower by the contract, and it is paid to her once she is of responsible age. A woman of sound judgement may dispose of her wealth, even by giving it away, and her guardian has no share in the dower except what she is pleased to let him have.",
+            "bn": "মালিকানার সিদ্ধান্তগুলো সা'দী সাজিয়ে দেন। আয়াত বলছে 'তাদের মোহর', আর এই 'তাদের' শব্দই তাকে মালিক বানায়। বিয়ের চুক্তিতেই সে মোহরের মালিক হয়, আর দায়িত্ব নেওয়ার বয়সে পৌঁছালে তা দিতে হয় তারই হাতে। বুঝদার নারী নিজের সম্পদ নিয়ে সিদ্ধান্ত নিতে পারে, দান করে দিলেও। মোহরে তার অভিভাবকের কোনো অংশ নেই, শুধু সে খুশি হয়ে যা দেয় তা ছাড়া।"
+          },
+          {
+            "en": "Jurists differ at the edges, and al-Qurtubi records them. Most allow a wife to give her dower to her husband whether or not she was married before; Malik barred the virgin's gift and left that to her guardian, though the ownership is hers. Once a woman in charge of her own affairs has given it, al-Qurtubi says, scholars agree it cannot be reclaimed, except that Shurayh allowed it, since a woman who asks for it back is not truly willing; Ibn al-'Arabi rejected that. We report these views and rule on none.",
+            "bn": "খুঁটিনাটিতে ফকীহদের মতভেদ আছে, কুরতুবী তা লিখে রাখেন। অধিকাংশের মতে স্ত্রী তার মোহর স্বামীকে দিতে পারে, আগে তার বিয়ে হয়ে থাকুক বা না থাকুক। মালিক কুমারীর এমন দান মানেননি, বিষয়টি তার অভিভাবকের হাতে রেখেছেন, যদিও মালিকানা মেয়েটিরই। কুরতুবী বলেন, নিজের ব্যাপারে সিদ্ধান্ত যার নিজের হাতে, এমন নারী একবার দিয়ে দিলে তা আর ফেরত চাওয়া যায় না, এতে আলেমরা একমত। শুধু শুরাইহ ফেরত চাওয়ার সুযোগ দেন, কারণ যে ফেরত চায় সে তো মন থেকে রাজি নয়। ইবনুল আরাবী এ কথা নাকচ করেন। আমরা মতগুলো শুধু তুলে ধরলাম, কোনো ফয়সালা দিলাম না।"
+          },
+          {
+            "en": "This needs saying plainly. The verse gives women a right. No husband, family or custom may use it to press a wife, and no blame falls on a woman who keeps her whole dower, for the sentence about giving back begins with if. The guardians and husbands in these reports are described as the reports describe them, and nothing here licenses suspicion of any living family or community. For the rest of us the first word is enough to begin with: give.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নারীকে একটি হক দেয়। একে হাতিয়ার বানিয়ে স্ত্রীকে চাপ দেওয়ার অধিকার কোনো স্বামী, পরিবার বা রেওয়াজের নেই। যে নারী নিজের পুরো মোহর রেখে দেয়, তারও কোনো দোষ নেই, কারণ ফিরিয়ে দেওয়ার কথাটা শুরুই হয়েছে 'যদি' দিয়ে। এসব বর্ণনার অভিভাবক ও স্বামীদের ছবি ততটুকুই, যতটুকু বর্ণনায় আছে। আজকের কোনো পরিবার বা সম্প্রদায়কে সন্দেহ করার অনুমতি এখানে নেই। আমাদের বাকি সবার জন্য শুরু করতে প্রথম শব্দটাই যথেষ্ট: দাও।"
+          }
+        ]
+      }
+    ]
+  },
   "4:5-6": {
     "sections": [
       {
