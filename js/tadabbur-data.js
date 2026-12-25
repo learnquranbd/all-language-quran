@@ -61153,6 +61153,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not swear to a faith that starts later; what Allah has already shown you is enough to begin on now, and what comes next is His to send.",
     "lessonBn": "পরে শুরু হবে এমন ঈমানের কসম খাবেন না। আল্লাহ যা দেখিয়ে দিয়েছেন, এখনই শুরু করার জন্য তা যথেষ্ট। এরপর কী আসবে, তা পাঠানো তাঁর হাতে।"
+  },
+  "6:139": {
+    "reflectionEn": "Some men point at a herd and announce a rule. What is in the bellies of these animals is for our males alone, and forbidden to our wives. Then comes the exception: if it is dead, everyone may share it. Look at who gains. The ones who made the rule are the ones it feeds, and the women are let in only when the thing is dead. The verse does not argue with them. It calls the whole matter their description, words of theirs laid over what Allah created, and says He will repay them for it. He is Wise, and He knows. So I look at my own rules. When I say this is mine, or that is not for you, did Allah say so, or did I?",
+    "reflectionBn": "কিছু লোক নিজেদের পশুপালের দিকে আঙুল তুলে একটা নিয়ম শোনায়। এসব পশুর পেটে যা আছে তা শুধু আমাদের পুরুষদের, আমাদের স্ত্রীদের জন্য হারাম। তারপর একটা ছাড়: মরা হলে সবাই ভাগ পাবে। লাভটা কার, খেয়াল করুন। নিয়ম যারা বানিয়েছে, পেট ভরে তাদেরই। আর নারীদের ডাক পড়ে কেবল যখন জিনিসটা মরা। আয়াত তাদের সঙ্গে তর্কে যায় না। গোটা ব্যাপারটাকে বলে তাদের বর্ণনা, আল্লাহর সৃষ্টির উপর তাদের চাপানো কথা, আর জানিয়ে দেয় যে এর প্রতিফল তিনি দেবেন। তিনি প্রজ্ঞাময়, সব জানেন। তাই নিজের নিয়মগুলোর দিকে তাকাই। যখন বলি এটা আমার, কিংবা ওটা তোমার জন্য নয়, সে কথা কি আল্লাহ বলেছেন, নাকি আমি?",
+    "pointsEn": [
+      "Which rule in my home happens to leave me with the better share, and who made it?",
+      "When did I last tell someone that a thing was not for them, and could I show that Allah said so?",
+      "Do I share what is good while it is good, or only what I no longer want?",
+      "Have I ever called something forbidden because the ban was convenient for me?",
+      "Allah knew what they said about Him and still fed them. What has He given me time to put right?"
+    ],
+    "pointsBn": [
+      "আমার ঘরের কোন নিয়মে ভালো ভাগটা আমার দিকেই থেকে যায়, আর নিয়মটা বানিয়েছে কে?",
+      "শেষ কবে কাউকে বলেছি, এটা তোমার জন্য নয়? আল্লাহ যে তা বলেছেন, সেটা কি দেখাতে পারতাম?",
+      "জিনিস ভালো থাকতেই কি আমি তার ভাগ দিই, নাকি যখন আমার আর লাগে না তখন?",
+      "কোনো কিছুকে কি কখনো হারাম বলেছি শুধু এজন্য যে নিষেধটা আমার সুবিধায় লাগে?",
+      "তারা আল্লাহর নামে কী বলছে তা তিনি জানতেন, তবু তাদের রিযিক দিয়েছেন। কোন ভুল শুধরে নেওয়ার জন্য তিনি আমাকে সময় দিয়ে রেখেছেন?"
+    ],
+    "lessonEn": "When a rule of yours keeps the good for you and leaves others the remains, ask whether Allah ever said it, and never pass off your own preference in His name.",
+    "lessonBn": "আপনার কোনো নিয়মে ভালোটা আপনার ভাগে আর পড়ে থাকা অংশ অন্যের ভাগে গেলে জিজ্ঞেস করুন, আল্লাহ কি এ কথা বলেছেন? নিজের পছন্দ কখনো তাঁর নামে চালাবেন না।"
   }
 };
 

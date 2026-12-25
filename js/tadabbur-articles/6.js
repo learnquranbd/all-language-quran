@@ -12959,6 +12959,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:139": {
+    "sections": [
+      {
+        "h": {
+          "en": "Another Saying Quoted",
+          "bn": "উদ্ধৃত আরেকটি কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-qalu, and they said. The word opened 6:138, where certain cattle and crops were declared off limits, and it opens this verse too, because the surah is still quoting the same people. Al-Qurtubi introduces the saying as another kind of their ignorance. As-Sa'di counts it among their flimsy opinions: they would pick out certain livestock and make what was in the belly forbidden to the females and not to the males. Which animals were set apart is told in the reflection on 6:138.",
+            "bn": "ওয়া কালূ, আর তারা বলল। ৬:১৩৮ শুরু হয়েছিল এ কথা দিয়ে, সেখানে কিছু পশু আর ফসলকে নিষিদ্ধ বলে আলাদা করা হয়েছিল। এ আয়াতের শুরুও তা-ই, কারণ সূরা এখনো সেই লোকদের কথাই শোনাচ্ছে। কুরতুবী কথাটির পরিচয় দেন তাদের অজ্ঞতার আরেক ধরন বলে। সা'দী একে গোনেন তাদের হালকা মতামতের মধ্যে: তারা কিছু পশু বেছে নিত, তারপর সেগুলোর পেটে যা আছে তা পুরুষদের জন্য খোলা রেখে নারীদের জন্য হারাম করে দিত। কোন কোন পশু আলাদা করা হতো, তা আছে ৬:১৩৮-এর আলোচনায়।"
+          },
+          {
+            "en": "The saying is given whole, in two parts. First: what is in the bellies of these animals is exclusively for our males and forbidden to our wives. Then: but if it is dead, they are partners in it. There the quotation ends and Allah speaks: He will repay them for their description; He is Wise, Knowing. The commentaries read here attach no hadith to the verse and report no occasion for it.",
+            "bn": "কথাটা আয়াতে পুরোই আছে, দুই ভাগে। প্রথমে: এসব পশুর পেটে যা আছে তা শুধু আমাদের পুরুষদের জন্য, আমাদের স্ত্রীদের জন্য হারাম। তারপর: তবে মরা হলে তাতে সবাই শরিক। তাদের কথা এখানেই শেষ, এরপর আল্লাহর কথা: তিনি তাদের এ বর্ণনার প্রতিফল দেবেন, তিনি প্রজ্ঞাময়, সর্বজ্ঞ। এ আলোচনার জন্য যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই আয়াতের সঙ্গে কোনো হাদীস জোড়েনি, নাযিলের কোনো ঘটনাও বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Milk, or the Unborn Young",
+          "bn": "দুধ, নাকি পেটের বাচ্চা"
+        },
+        "p": [
+          {
+            "en": "What did they mean by what is in the bellies? At-Tabari brings two answers from the early commentators. The first is milk. Ibn 'Abbas (RA) explains the phrase with that one word. Qatadah says it of the bahirahs, whose milk went to the men and not to the women. Ash-Sha'bi, in Ibn Kathir, puts it in a line: only men took of the bahirah's milk, and if any of them died, men and women ate it. One definition of the bahirah, from Sa'id ibn al-Musayyab, is given in the reflection on 6:143.",
+            "bn": "পেটে যা আছে বলতে তারা কী বোঝাত? তাবারী প্রথম যুগের মুফাসসিরদের কাছ থেকে দুটি জবাব আনেন। প্রথমটি দুধ। ইবন আব্বাস (রাঃ) ওই একটি শব্দেই কথাটার ব্যাখ্যা দেন। কাতাদা একই কথা বলেন বাহীরার বেলায়: তার দুধ ছিল পুরুষদের, নারীদের নয়। ইবন কাসীরের বর্ণনায় শা'বী কথাটা এক বাক্যে বলেন: বাহীরার দুধ পুরুষ ছাড়া কেউ খেত না, আর তার কোনোটা মারা গেলে নারী-পুরুষ সবাই খেত। বাহীরার একটি সংজ্ঞা, সাঈদ ইবনুল মুসাইয়াবের দেওয়া, আছে ৬:১৪৩-এর আলোচনায়।"
+          },
+          {
+            "en": "The second answer is the unborn young. As-Suddi says that whatever these cattle bore alive was purely for the men, and whatever was born dead was eaten by men and women. Al-Muyassar and as-Sa'di read the verse this way. Al-Baghawi gives this answer, the young of the bahirahs and sa'ibahs, from Ibn 'Abbas (RA), Qatadah and ash-Sha'bi, so both readings are reported from the same three. Another report from Ibn 'Abbas in at-Tabari touches both: it is milk, which their males drank and their females were denied, and when a sheep bore a male they slaughtered it for the men. Mujahid names only the animals, the sa'ibah and the bahirah.",
+            "bn": "দ্বিতীয় জবাব পেটের বাচ্চা। সুদ্দী বলেন, এসব পশুর যে বাচ্চা জীবিত জন্মাত তা ছিল একান্তই পুরুষদের, আর যেটা মরা জন্মাত তা খেত নারী-পুরুষ সবাই। মুয়াসসার আর সা'দীও আয়াতটি এভাবেই পড়েন। বাগাভী এ জবাবই, অর্থাৎ বাহীরা আর সাইবার পেটের বাচ্চা, আনেন ইবন আব্বাস (রাঃ), কাতাদা ও শা'বী থেকে। তাই দুটি মতই একই তিনজন থেকে বর্ণিত। তাবারীতে ইবন আব্বাসের আরেক বর্ণনা দুটিকেই ছোঁয়: জিনিসটা দুধ, পুরুষেরা পান করত আর নারীদের জন্য হারাম রাখত; আবার ভেড়া নর বাচ্চা দিলে তারা সেটা জবাই করত পুরুষদের জন্য। মুজাহিদ বলেন শুধু পশুর নাম, সাইবা আর বাহীরা।"
+          },
+          {
+            "en": "At-Tabari will not choose one against the other. Milk is in their bellies, he reasons, and so are their young, and Allah did not report them as saying that some of this was forbidden to the women and some was not. So the saying covers both: milk and young were lawful to their males and withheld from their females, and in this they favoured their men, except that a dead one was shared by all. Ma'arif al-Qur'an, commenting on 6:137 to 6:141 together, likewise lists a custom about the calf and another about milk.",
+            "bn": "তাবারী একটিকে বাদ দিয়ে অন্যটি বেছে নেন না। তাঁর যুক্তি, দুধ তো পেটেই থাকে, বাচ্চাও থাকে। আর আল্লাহ তাদের কথা এভাবে জানাননি যে এর কিছু নারীদের জন্য হারাম, কিছু নয়। তাই কথাটা দুটিকেই ধরে। দুধ আর বাচ্চা তাদের পুরুষদের জন্য হালাল, নারীদের জন্য নয়, আর এভাবে তারা পুরুষদেরই এগিয়ে রাখত। শুধু মরা হলে সবাই মিলে খেত। মাআরিফুল কুরআন ৬:১৩৭ থেকে ৬:১৪১ একসঙ্গে আলোচনা করতে গিয়ে দুটি রীতির কথাই লেখে, একটি বাছুর নিয়ে, আরেকটি দুধ নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Khalisa, Muharram and Azwaj",
+          "bn": "খালিসা, মুহাররাম আর আযওয়াজ"
+        },
+        "p": [
+          {
+            "en": "Khalisatun, exclusively theirs, is feminine; muharramun, forbidden, is masculine; and both describe the same thing. Al-Kisa'i and al-Akhfash, in al-Qurtubi, take the ending as emphasis, as in 'allama, a man of vast learning. Al-Farra' ties it to the feminine an'am: what is in the bellies of cattle is cattle like them. Some call that a mistake, since the contents are not part of the animal, and al-Qurtubi replies that the objection does not hold. At-Tabari prefers emphasis, and muharram is his proof: had the gender come from the cattle, it would have been feminine too.",
+            "bn": "খালিসাতুন, অর্থাৎ একান্ত, শব্দটি স্ত্রীলিঙ্গ। মুহাররামুন, অর্থাৎ হারাম, পুংলিঙ্গ। অথচ দুটিই একই জিনিসের কথা বলছে। কুরতুবীর বর্ণনায় কিসাঈ ও আখফাশ মনে করেন, শেষের তা এসেছে জোর দিতে, যেমন মহাজ্ঞানীকে বলে আল্লামা। ফাররা একে জোড়েন স্ত্রীলিঙ্গ আনআমের সঙ্গে: পশুর পেটে যা আছে, তাও পশু। কেউ কেউ একে ভুল বলেন, কারণ পেটের জিনিস পশুর অংশ নয়। কুরতুবীর জবাব, এ আপত্তি খাটে না। তাবারী নেন জোর দেওয়ার মতটাই, আর তাঁর প্রমাণ মুহাররাম শব্দটি: পশুর কারণে স্ত্রীলিঙ্গ হলে এটিও স্ত্রীলিঙ্গ হতো।"
+          },
+          {
+            "en": "Then azwajina. Mujahid says it means the women, and al-Baghawi, as-Sa'di and al-Muyassar gloss it as our women. Ibn Zayd says the azwaj here are the daughters, and that the men said the daughters have nothing of it. At-Tabari does not choose between wife and daughter. In their speech, he says, the azwaj are their women, and those women are without doubt daughters of the men who fathered them and wives of the men who married them. So the rule met a woman wherever she stood in the family.",
+            "bn": "এরপর আযওয়াজিনা। মুজাহিদ বলেন, অর্থ নারীরা। বাগাভী, সা'দী আর মুয়াসসার শব্দটির অর্থ করেন 'আমাদের নারীরা'। ইবন যায়দের মতে এখানে আযওয়াজ মানে কন্যারা; পুরুষেরা বলত, এতে মেয়েদের কিছুই নেই। তাবারী স্ত্রী আর কন্যার মধ্যে বাছাই করেন না। তাঁর কথায়, তাদের ভাষায় আযওয়াজ হলো তাদের নারীরা। আর সেই নারীরা নিঃসন্দেহে যাদের সন্তান তাদের কন্যা, যাদের সঙ্গে বিয়ে হয়েছে তাদের স্ত্রী। তাই পরিবারের যেখানেই থাকুক, নারী এ নিয়মের আওতায় পড়ে যেত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Share Left for Women",
+          "bn": "মরা হলে তবেই নারীর ভাগ"
+        },
+        "p": [
+          {
+            "en": "Wa-in yakun maytatan fa-hum fihi shuraka': and if it is dead, they are partners in it. At-Tabari explains that the men and their wives share in eating it, and they forbid it to none of them. The readers recite yakun or takun, maytatan or maytatun, as al-Baghawi lists by name, and the sense stays the same. This was the single case in which the rule opened to women. While the thing was alive, it was the men's alone.",
+            "bn": "ওয়া ইন ইয়াকুন মাইতাতান ফাহুম ফীহি শুরাকা: আর যদি তা মরা হয়, তবে তারা তাতে শরিক। তাবারী বলেন, পুরুষ আর তাদের স্ত্রীরা মিলেই তা খেত, কারও জন্যই তা হারাম করত না। কিরাআতে ইয়াকুন ও তাকুন, মাইতাতান ও মাইতাতুন, সব রকমই আছে। কোন কারী কীভাবে পড়েছেন, বাগাভী নাম ধরে তা জানান। অর্থ তাতে বদলায় না। নারীদের জন্য নিয়মটা খুলত কেবল এ অবস্থাতেই। যতক্ষণ জীবিত, ততক্ষণ তা শুধু পুরুষদের।"
+          },
+          {
+            "en": "Ibn Zayd adds a condition. The women ate with the men if what came out was dead, he says, but the men would say: if we wish, we give the daughters a share in it, and if we wish, we do not. At-Tabari replies that the plain wording runs against this. They said that if it is dead all are partners in it, with no condition of their wishing. The two differ, then, over whether even this share was settled or left to the men's pleasure.",
+            "bn": "ইবন যায়দ একটি শর্ত যোগ করেন। পেট থেকে মরা বের হলে নারীরা পুরুষদের সঙ্গে খেত ঠিকই, কিন্তু পুরুষেরা বলত: ইচ্ছা হলে এতে মেয়েদের ভাগ দেব, ইচ্ছা না হলে দেব না। তাবারীর জবাব, আয়াতের সোজা পাঠ এর বিপরীত। তারা বলেছে, মরা হলে সবাই এতে শরিক; নিজেদের ইচ্ছার কোনো শর্ত কথাটার মধ্যে নেই। দুজনের মতভেদ তাই এ নিয়ে: এই ভাগটুকুও কি পাকা ছিল, নাকি পুরুষদের মর্জির উপর ঝুলে থাকত।"
+          },
+          {
+            "en": "The word for partners has been heard already. In 6:136 the partners are the gods to whom they gave a share of crops and cattle; none of it, the verse says, reached Allah, while His share reached them. Here the shuraka' are the men and women of a household, eating the same meat. A single word serves for the share given to idols and for the share allowed to a wife. The idols' share was protected. Hers came only with a dead animal.",
+            "bn": "শরিক শব্দটি আগেও এসেছে। ৬:১৩৬-এ শরিক মানে সেই দেবতারা, যাদের তারা ফসল আর পশুর ভাগ দিত। আয়াতটি জানায়, সে ভাগের কিছুই আল্লাহর কাছে পৌঁছাত না, অথচ আল্লাহর ভাগ তাদের কাছে চলে যেত। এখানে শরিক একই ঘরের নারী-পুরুষ, একই গোশতের সামনে। মূর্তিকে দেওয়া ভাগ আর স্ত্রীকে দেওয়া ভাগ, দুইয়ের জন্য একই শব্দ। মূর্তির ভাগ ছিল সুরক্ষিত। স্ত্রীর ভাগ আসত কেবল পশু মরা হলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Own Words as Wages",
+          "bn": "নিজেদের কথাই যখন পাওনা"
+        },
+        "p": [
+          {
+            "en": "Sa-yajzihim wasfahum: He will repay them their description. At-Tabari explains that Allah will recompense those who forged a lie against Him: they forbade what He did not forbid, made lawful what He did not make lawful, and attributed that lie to Him. Their description, he says, means this lying against Allah, and he records the same sense from Mujahid, Qatadah and Abu al-'Aliyah: their lie.",
+            "bn": "সাইয়াজযীহিম ওয়াসফাহুম: তিনি তাদের এ বর্ণনার প্রতিফল দেবেন। তাবারীর ব্যাখ্যায়, আল্লাহর নামে যারা মিথ্যা বানিয়েছে, তিনি তাদের বদলা দেবেন। তিনি যা হারাম করেননি তারা তা হারাম করেছে, যা হালাল করেননি তা হালাল করেছে, তারপর সে মিথ্যা তাঁরই নামে চালিয়েছে। তাদের ওয়াসফ বা বর্ণনা মানে আল্লাহর উপর এই মিথ্যাই। মুজাহিদ, কাতাদা ও আবুল আলিয়া থেকেও তিনি একই অর্থ আনেন: তাদের মিথ্যা কথা।"
+          },
+          {
+            "en": "Why is a lie called a description? At-Tabari quotes 16:62, where the same verb is used: their tongues describe the lie. Ibn Kathir turns to 16:116: do not say of what your tongues falsely describe, this is lawful and this is forbidden, forging a lie against Allah. That verse has its own reflection. Here the description has its details: which animals, which people, alive or dead. They spoke about something Allah had created as if He had told them whose it was.",
+            "bn": "মিথ্যাকে বর্ণনা বলা হলো কেন? তাবারী ১৬:৬২ উদ্ধৃত করেন, সেখানে একই ক্রিয়া: তাদের জিহ্বা মিথ্যা বর্ণনা করে। ইবন কাসীর আনেন ১৬:১১৬: তোমাদের জিহ্বা যে মিথ্যা বর্ণনা করে, তার ভরসায় আল্লাহর নামে মিথ্যা বানিয়ে বোলো না যে এটা হালাল আর এটা হারাম। ওই আয়াতের আলোচনা আলাদা আছে। এখানে বর্ণনাটার খুঁটিনাটি সামনে: কোন পশু, কোন মানুষ, জীবিত না মরা। আল্লাহর সৃষ্টি করা জিনিস নিয়ে তারা এমনভাবে কথা বলেছে, যেন কোনটা কার, তা তিনিই তাদের বলে দিয়েছেন।"
+          },
+          {
+            "en": "As-Sa'di shows the lie running in two directions. They described what Allah had made lawful as forbidden, and the forbidden as lawful, so they went against His law, and then attributed that to Him. He does not say which forbidden thing he means, and no guess is made here. What Allah did forbid people to eat is listed six verses later, in 6:145, once the questions of 6:143 and 6:144 have been put to them. Rulings on cattle and their young are a matter for the books of law; this verse is about who may speak for Him.",
+            "bn": "সা'দী দেখান, মিথ্যাটা চলেছিল দুই দিকে। আল্লাহ যা হালাল করেছেন তাকে তারা বলেছে হারাম, আর হারামকে বলেছে হালাল। এভাবে তারা তাঁর শরীয়তের উল্টো পথে গেছে, তারপর সেটা চাপিয়েছে তাঁরই নামে। কোন হারাম জিনিসের কথা তিনি বলছেন, তা খুলে বলেননি, এখানেও তা অনুমান করা হচ্ছে না। আল্লাহ মানুষের জন্য যেসব খাবার সত্যিই হারাম করেছেন, তার তালিকা আছে ছয়টি আয়াত পরে, ৬:১৪৫-এ, ৬:১৪৩ ও ৬:১৪৪-এর প্রশ্নগুলো তাদের সামনে রাখার পর। পশু আর তার বাচ্চার হুকুম ফিকহের কিতাবের বিষয়। এ আয়াতের বিষয় হলো, আল্লাহর নামে কথা বলার অধিকার কার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept Well While They Lied",
+          "bn": "মিথ্যার মধ্যেও রিযিক থামেনি"
+        },
+        "p": [
+          {
+            "en": "Innahu hakimun 'alim: indeed, He is Wise, Knowing. Ibn Kathir explains that Allah is Wise in His actions, His words, His law and His decree, and Knowing of the deeds of His servants, good and evil, for which He will repay them in full. At-Tabari ties the names to what comes before: Allah is wise in repaying their lie, as in the rest of how He manages His creation, and He knows what is good for them and all else about them.",
+            "bn": "ইন্নাহু হাকীমুন আলীম: তিনি প্রজ্ঞাময়, সর্বজ্ঞ। ইবন কাসীরের ব্যাখ্যায় আল্লাহ প্রজ্ঞাময় তাঁর কাজে, কথায়, শরীয়তে ও তাকদীরে; আর বান্দার ভালো-মন্দ সব আমল তিনি জানেন, তার পুরো প্রতিফলও দেবেন। তাবারী নাম দুটিকে আগের কথার সঙ্গে মিলিয়ে পড়েন: তাদের মিথ্যার বদলা দেওয়ায় আল্লাহ প্রজ্ঞাময়, সৃষ্টির বাকি সব ব্যবস্থাপনাতেও তাই। আর কিসে তাদের ভালো তা তিনি জানেন, তাদের বাকি সব বিষয়ও জানেন।"
+          },
+          {
+            "en": "As-Sa'di hears something further in the two names. Allah is wise in giving these people time and leaving them able to go on in their misguidance. He is knowing, and nothing about them is hidden from Him: He knows what they said and forged about Him, and still He keeps them well and provides for them. The delay, then, is not consent. Someone who has spoken about Allah without knowledge and seen no harm come of it has been given time, and the time is for turning back.",
+            "bn": "সা'দী এ দুই নামে আরও একটা কথা শোনেন। আল্লাহ প্রজ্ঞাময়, কারণ তিনি এদের সময় দিয়েছেন, নিজেদের গোমরাহিতে চলার সুযোগও রেখেছেন। আর তিনি সর্বজ্ঞ, এদের কিছুই তাঁর কাছে লুকানো নেই। তাঁর নামে তারা কী বলেছে, কী বানিয়েছে, সবই তিনি জানেন; তবু তাদের সুস্থ রাখেন, রিযিক দেন। তাহলে এই দেরি মানে সম্মতি নয়। আল্লাহর ব্যাপারে না জেনে কথা বলার পর যে কোনো ক্ষতি হতে দেখেনি, সে আসলে সময় পেয়েছে। সময়টা ফিরে আসার জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Khalis in Another Verse",
+          "bn": "আরেক আয়াতের খালিস"
+        },
+        "p": [
+          {
+            "en": "Another verse speaks of what is in the bellies of cattle, in nearly the same words. In 16:66 Allah says that from what is in their bellies, from between waste and blood, He gives us pure milk to drink, pleasant to those who drink it. Pure there is khalis, from the same root as khalisa here. No commentary read here draws this comparison, so take it only as two verses set side by side. In their saying, what is in the bellies is purely for the males. In His, it is the milk that is pure, and it is pleasant to whoever drinks it.",
+            "bn": "পশুর পেটে যা আছে, তা নিয়ে কুরআনের আরেক আয়াতও কথা বলে, প্রায় একই শব্দে। ১৬:৬৬-এ আল্লাহ বলেন, তাদের পেটে যা আছে, গোবর আর রক্তের মাঝখান থেকে, তিনি আমাদের পান করান খাঁটি দুধ, পানকারীদের কাছে যা সুস্বাদু। সেখানে খাঁটি শব্দটি খালিস, এখানকার খালিসার একই ধাতু থেকে। এ আয়াতের যেসব তাফসীর পড়া হয়েছে, সেগুলো এ তুলনা করেনি। তাই একে শুধু দুটি আয়াত পাশাপাশি রাখা হিসেবেই নিন। তাদের কথায় পেটের জিনিস একান্তই পুরুষদের। আল্লাহর কথায় খাঁটি হলো দুধটাই, আর যে পান করে তার কাছেই তা সুস্বাদু।"
+          },
+          {
+            "en": "The surah answers their saying in 6:143 and 6:144, asking whether Allah forbade the males, the females or what the wombs hold. One thing needs saying plainly here. This verse describes what the idolaters of that time said about certain animals of theirs. It licenses nothing against any living person or community. The rule cheated the women of those homes, and Allah's word for it, wasf, means here a lie. The verse passes no sentence on anyone's family today.",
+            "bn": "তাদের এ কথার জবাব সূরা দেয় ৬:১৪৩ ও ৬:১৪৪-এ। প্রশ্ন সেখানে, আল্লাহ কি নর পশু হারাম করেছেন, না মাদী পশু, নাকি গর্ভে যা আছে তা। একটা কথা এখানে সোজাসুজি বলা দরকার। সেই সময়ের মুশরিকরা নিজেদের কিছু পশু নিয়ে কী বলত, আয়াত তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। নিয়মটি সেসব ঘরের নারীদের ঠকিয়েছিল, আর আল্লাহ একে যে ওয়াসফ বলেছেন, এখানে তার মানে মিথ্যা। আজকের কারও পরিবারের উপর আয়াত কোনো রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Learning What Opponents Say",
+          "bn": "বিরোধীর কথাও জেনে রাখা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi closes his comment with a rule for scholars, drawn from the fact that this saying was quoted at all. The verse, he says, is evidence that a scholar should learn the view of those who differ with him, even if he does not take it, so that he knows what is wrong with it and how to answer it. His reason is that Allah told the Prophet ﷺ and his Companions what the people of their time who opposed them said, so that they would know it was unsound.",
+            "bn": "কুরতুবী আলোচনা শেষ করেন আলেমদের জন্য একটি নিয়ম দিয়ে। এমন কথা যে আয়াতে আদৌ উদ্ধৃত হলো, নিয়মটা তিনি সেখান থেকেই নেন। তাঁর কথায়, আয়াতটি প্রমাণ করে, আলেমের উচিত ভিন্নমতের লোকদের মতটাও শেখা, নিজে তা গ্রহণ না করলেও। তাহলে তিনি জানবেন মতটার ভুল কোথায়, আর কীভাবে তার জবাব দিতে হয়। কারণ হিসেবে তিনি বলেন, আল্লাহ নবী ﷺ ও তাঁর সাহাবীদের জানিয়ে দিয়েছেন তাঁদের সময়ের বিরোধীরা কী বলত, যেন তাঁরা সে কথার অসারতা চিনতে পারেন।"
+          },
+          {
+            "en": "The verse itself shows how fairly this can be done. The saying is reported with its condition and its exception, and the judgement comes only afterwards. Anyone who has to answer a mistaken view can borrow that order: state the view so that whoever holds it would recognise it, then answer what was said. On 6:136 al-Qurtubi gives a different reason why such customs are recorded, told in the reflection there.",
+            "bn": "কাজটা কতটা ইনসাফের সঙ্গে করা যায়, আয়াত নিজেই তা দেখায়। তাদের কথাটা এসেছে শর্ত আর ব্যতিক্রম সমেত। রায় এসেছে তার পরে। ভুল মতের জবাব যাকে দিতে হয়, সে এই ধারাটা নিতে পারে: আগে মতটা এমনভাবে বলা, যাতে যার মত সে নিজের কথা বলে চিনতে পারে, তারপর যা বলা হয়েছে তার জবাব দেওয়া। এমন রীতির কথা কেন লেখা রইল, তার আরেকটি কারণ কুরতুবী বলেন ৬:১৩৬-এ, সেখানকার আলোচনায় তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before I Call It Ours",
+          "bn": "'আমাদের' বলার আগে"
+        },
+        "p": [
+          {
+            "en": "The saying leans on a small word, our: our males, our wives. Most of what a family divides is a matter of arrangement, not of religion. The trouble starts when an arrangement that suits me is spoken in Allah's name. One test is to look at who gains. If every strict rule I repeat falls on someone else, and the exemptions keep falling to me, I should go back and ask where each of them came from.",
+            "bn": "কথাটা ভর দিয়ে আছে ছোট একটা শব্দের উপর, আমাদের: আমাদের পুরুষ, আমাদের স্ত্রী। পরিবারে আমরা যা ভাগ করি, তার বেশির ভাগই বন্দোবস্তের ব্যাপার, দ্বীনের হুকুম নয়। গোলমাল বাধে তখন, যখন আমার সুবিধার বন্দোবস্ত আল্লাহর নামে বলা হয়। একটা পরীক্ষা হলো, লাভ কার হচ্ছে তা দেখা। আমার মুখের সব কড়া নিয়ম যদি অন্যের ঘাড়ে পড়ে আর ছাড়গুলো বারবার আমার ভাগে আসে, তবে ফিরে গিয়ে খোঁজ নেওয়া দরকার, কোনটা এল কোথা থেকে।"
+          },
+          {
+            "en": "Another test is what I share. They made the women partners only in what was dead. Do the people who eat with me get a good portion, or what I no longer want? A prayer in our own words, not a transmitted one: O Allah, forgive what I have said about You without knowledge. Keep my tongue from ruling in Your name, and make me fair to those who share my table.",
+            "bn": "আরেকটা পরীক্ষা, আমি কী ভাগ করি। নারীদের তারা শরিক করেছিল শুধু মরাটুকুতে। আমার সঙ্গে যারা খায়, তারা কি ভালো অংশটা পায়, নাকি যা আমার আর লাগবে না সেটা? নিজেদের ভাষায় একটি দুআ, হাদীসে বর্ণিত নয়: হে আল্লাহ, না জেনে আপনার সম্পর্কে যা বলেছি, মাফ করে দিন। আপনার নামে রায় দেওয়া থেকে আমার জিহ্বাকে বাঁচান, আর আমার দস্তরখানে যারা বসে, তাদের প্রতি আমাকে ইনসাফকারী বানান।"
+          }
+        ]
+      }
+    ]
+  },
   "6:141": {
     "sections": [
       {
