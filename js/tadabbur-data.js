@@ -59853,6 +59853,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Share plainly what you truly know of Allah's guidance, admit what you do not know, and never let comfort, money or approval buy your silence.",
     "lessonBn": "আল্লাহর হেদায়েতের যতটুকু সত্যিই জানেন তা স্পষ্ট করে বলুন, না জানলে স্বীকার করুন, আর আরাম, টাকা বা বাহবার দামে কখনো নিজের মুখ বন্ধ রাখবেন না।"
+  },
+  "3:105": {
+    "reflectionEn": "Clear proofs are supposed to bring people together. This verse remembers some for whom they did not. They had been shown the truth, they knew it, and after that they split. The warning is not aimed at someone who is still searching, nor at two people who read an open question differently and stay brothers. It is aimed at knowing and parting anyway. So before I repeat this verse about anyone else, I let it question me. When I argue about religion, do I want the truth to be clear, or do I want to be the one who was right? If the proof I ask for were placed in my hand tonight, would it end the quarrel, or would I find another reason to keep my distance?",
+    "reflectionBn": "স্পষ্ট প্রমাণ তো মানুষকে এক করার কথা। এ আয়াত এমন কিছু লোকের কথা মনে করায়, যাদের বেলায় তা হয়নি। সত্য তাদের দেখানো হয়েছিল, তারা তা জানতও, তারপরই ভাগ হয়ে গেল। যে এখনো খুঁজছে, সতর্কবাণীটা তার জন্য নয়। খোলা কোনো প্রশ্ন দুজন দুভাবে বুঝেও যদি ভাই হয়ে থাকে, তাদের জন্যও নয়। এ সতর্কবাণী জেনেবুঝেও আলাদা হয়ে যাওয়ার বিরুদ্ধে। তাই অন্য কারও ব্যাপারে আয়াতটা বলার আগে আমি নিজেকেই এর সামনে দাঁড় করাই। দ্বীন নিয়ে তর্ক করার সময় আমি কি চাই সত্যটা স্পষ্ট হোক, নাকি চাই আমার কথাটাই ঠিক প্রমাণিত হোক? যে প্রমাণ আমি চাইছি, আজ রাতেই তা হাতে পেলে কি ঝগড়া থামবে, নাকি দূরে থাকার আরেকটা কারণ আমি খুঁজে নেব?",
+    "pointsEn": [
+      "Which truth do I already know well, yet keep arguing about because accepting it would cost me something?",
+      "Whom did I stop greeting or visiting after a disagreement, and was the matter worth that distance?",
+      "When I hear this verse, whose face comes to mind first, and why is it not my own?",
+      "Can I say to someone who differs from me on an open question, I may be wrong, and mean it?",
+      "What could I say or do this week that would bring two divided people a step closer?"
+    ],
+    "pointsBn": [
+      "কোন সত্যটা আমি ভালো করেই জানি, তবু তর্ক করে যাচ্ছি, কারণ মেনে নিলে আমাকে কিছু ছাড়তে হবে?",
+      "মতের অমিলের পর কাকে সালাম দেওয়া বা দেখতে যাওয়া বন্ধ করেছি? বিষয়টা কি এতটা দূরত্বের যোগ্য ছিল?",
+      "এ আয়াত শুনলে প্রথমে কার মুখ মনে আসে? সেটা আমার নিজের মুখ নয় কেন?",
+      "খোলা কোনো প্রশ্নে যে আমার সঙ্গে একমত নয়, তাকে কি মন থেকে বলতে পারি, আমার ভুলও হতে পারে?",
+      "এ সপ্তাহে কোন কথা বা কোন কাজ দিয়ে দূরে সরে যাওয়া দুজন মানুষকে এক কদম কাছে আনতে পারি?"
+    ],
+    "lessonEn": "When the truth is clear, gather around it; when a question is open, differ without hatred. Never let an argument about religion become a reason to break from one another.",
+    "lessonBn": "সত্য স্পষ্ট হলে তার উপর এক হোন, আর প্রশ্ন খোলা থাকলে বিদ্বেষ ছাড়া মতভেদ করুন। দ্বীন নিয়ে তর্ক যেন একে অন্যের থেকে ছিন্ন হওয়ার কারণ না হয়।"
   }
 };
 

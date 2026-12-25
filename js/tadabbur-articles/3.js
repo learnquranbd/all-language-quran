@@ -7647,6 +7647,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:105": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Likeness to Refuse",
+          "bn": "যাদের মতো হওয়া যাবে না"
+        },
+        "p": [
+          {
+            "en": "The verse opens on a prohibition: wa la takunu kalladhina tafarraqu, and do not be like those who divided. At-Tabari hears the address as, O company of those who believe. The verse before it, 3:104, asked for a community that calls to good and ended on a promise, wa ula'ika humu al-muflihun, it is they who are the successful. This one closes with the same opening word, wa ula'ika, and says the reverse: for those there is a great punishment. Two groups are pointed out in turn, and it is plain which the reader is meant to join.",
+            "bn": "আয়াতটি শুরু হয় নিষেধ দিয়ে। ওয়া লা তাকূনূ কাল্লাযীনা তাফাররাকূ: আর তাদের মতো হয়ো না, যারা ভাগ হয়ে গেছে। তাবারীর মতে ডাকটা মুমিনদের প্রতি: হে ঈমানদারদের দল। আগের আয়াত ৩:১০৪ এমন এক উম্মত চেয়েছিল, যারা কল্যাণের দিকে ডাকবে। সে আয়াত শেষ হয়েছিল সুসংবাদে: ওয়া উলাইকা হুমুল মুফলিহূন, তারাই সফল। এ আয়াতের শেষ কথাটিও শুরু হয় একই শব্দে, ওয়া উলাইকা। কিন্তু খবরটা এবার উল্টো: তাদের জন্য রয়েছে মহা শাস্তি। পরপর দুই দল মানুষকে দেখিয়ে দেওয়া হলো। পাঠককে কোন দলে থাকতে বলা হচ্ছে, তা বুঝতে কষ্ট হয় না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the verse as completing 3:103. There the believers were told to hold the rope of Allah together and not be divided; then came the work of calling to good, which feeds that unity; then this warning, which asks them to learn from the communities before them. Ibn Kathir ties it to 3:104 as well. Allah forbids this community, he writes, to be like the past nations in dividing, in differing, and in leaving the commanding of right and forbidding of wrong, though the proof stood against them. The article on 3:102 and 3:103 explains the rope.",
+            "bn": "মাআরিফুল কুরআন এ আয়াতকে ৩:১০৩ আয়াতের পরিপূরক হিসেবে পড়ে। সেখানে মুমিনদের বলা হয়েছিল একসঙ্গে আল্লাহর রশি ধরতে, বিচ্ছিন্ন না হতে। তারপর এল কল্যাণের দিকে ডাকার কাজ, যা সেই ঐক্যকে পুষ্ট করে। তারপর এই সতর্কবাণী, যা আগের উম্মতদের দেখে শিক্ষা নিতে বলে। ইবন কাসীর আয়াতটিকে ৩:১০৪ আয়াতের সঙ্গেও জোড়েন। তিনি লেখেন, আল্লাহ এ উম্মতকে আগের জাতিগুলোর মতো হতে নিষেধ করছেন: তাদের বিভক্তিতে, তাদের মতভেদে, আর দলিল কায়েম থাকার পরও সৎকাজের আদেশ ও অসৎকাজে নিষেধ ছেড়ে দেওয়ায়। রশির ব্যাখ্যা আছে ৩:১০২ ও ৩:১০৩ আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Parted, and at Odds",
+          "bn": "মানুষে ভাঙন, দ্বীনে বিরোধ"
+        },
+        "p": [
+          {
+            "en": "Two verbs carry the charge: tafarraqu, they divided, and ikhtalafu, they differed. Al-Muyassar gives each its own content. Enmity and hatred fell among them, so they split into factions and parties; and they differed over the foundations of their religion, after the truth had become clear to them. At-Tabari fills in the second verb: they differed over Allah's religion, over His command and His prohibition. On these glosses one verb speaks of distance between people, the other of conflict over the religion.",
+            "bn": "অভিযোগটা দাঁড়িয়ে আছে দুটি ক্রিয়ার উপর: তাফাররাকূ, তারা ভাগ হয়ে গেল; আর ইখতালাফূ, তারা মতভেদ করল। মুয়াসসার দুটির আলাদা আলাদা বিষয় বলে দেয়। তাদের মধ্যে শত্রুতা আর বিদ্বেষ দেখা দিল, তাই তারা দলে দলে ভাগ হয়ে গেল। আর সত্য স্পষ্ট হওয়ার পরও তারা মতভেদ করল নিজেদের দ্বীনের মূল বিষয়গুলোতে। তাবারী দ্বিতীয় ক্রিয়াটি খুলে বলেন: তারা মতভেদ করেছিল আল্লাহর দ্বীনে, তাঁর আদেশে ও তাঁর নিষেধে। এ ব্যাখ্যাগুলো ধরলে একটি ক্রিয়া বলে মানুষে মানুষে দূরত্বের কথা, অন্যটি বলে খোদ দ্বীন নিয়ে বিরোধের কথা।"
+          },
+          {
+            "en": "Al-Muyassar's order is worth a second look. It names enmity and hatred first, and the parties after them. It does not say that a question of belief came up and that dislike followed. No commentary read here builds a rule on that order, but it leaves the reader something to watch for: a quarrel may start with ill feeling, and only afterwards find a religious reason to stand on.",
+            "bn": "মুয়াসসারের ক্রমটা আরেকবার দেখার মতো। সে আগে নেয় শত্রুতা ও বিদ্বেষের নাম, দলে দলে ভাগ হওয়ার কথা আসে তার পরে। এমন বলে না যে আকীদার কোনো প্রশ্ন উঠল, আর তার পেছনে এল বিরাগ। এখানে দেখা কোনো তাফসীর এই ক্রম থেকে কোনো নিয়ম বানায়নি। তবু পাঠকের খেয়াল রাখার মতো একটা কথা এতে আছে। ঝগড়ার শুরু হতে পারে মনের তিক্ততা থেকে, দ্বীনি যুক্তিটা হয়তো খুঁজে নেওয়া হয় পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Example Is Held Up",
+          "bn": "কাদের উদাহরণ সামনে আনা হলো"
+        },
+        "p": [
+          {
+            "en": "Who were they? Most commentators, al-Baghawi and al-Qurtubi both say, take them to be the Jews and the Christians. At-Tabari carries this from al-Hasan. He also carries ar-Rabi', who says they are the People of the Scripture: Allah forbade the people of Islam to divide and differ as the People of the Scripture divided and differed. Al-Qurtubi gives the first answer from Jabir ibn 'Abdullah (RA) too. Ibn Kathir's own wording is wider and names no one: the past nations.",
+            "bn": "তারা কারা? বাগাভী ও কুরতুবী দুজনেই বলেন, অধিকাংশ মুফাসসিরের মতে তারা ইহুদি ও খ্রিস্টান। তাবারী এ কথা বর্ণনা করেন হাসান থেকে। তিনি রবী'র কথাও আনেন: তারা কিতাবধারী। কিতাবধারীরা যেভাবে বিভক্ত হয়েছে ও মতভেদ করেছে, আল্লাহ ইসলামের অনুসারীদের সেভাবে বিভক্ত হতে ও মতভেদ করতে নিষেধ করেছেন। প্রথম উত্তরটি কুরতুবী জাবির ইবন আবদুল্লাহ (রাঃ) থেকেও আনেন। ইবন কাসীরের নিজের ভাষা আরও বিস্তৃত, সেখানে কারও নাম নেই: আগের জাতিগুলো।"
+          },
+          {
+            "en": "Others said that the verse means innovators within this community. Al-Baghawi and al-Qurtubi record both answers, giving the first as the view of the majority. The difference changes who is in the picture, not who is being addressed. On the first reading the believers are told not to repeat what others did; on the second they are shown that it can happen among themselves. The same question arises at 6:159 and 30:32, and the articles there set out the answers.",
+            "bn": "অন্য কেউ কেউ বলেছেন, আয়াতে এই উম্মতের ভেতরের বিদআতিদের কথা বলা হয়েছে। বাগাভী ও কুরতুবী দুটি উত্তরই রেখেছেন, প্রথমটিকে অধিকাংশের মত বলে। পার্থক্যটা ছবিতে কে আছে তা নিয়ে, কথাটা কাকে বলা হচ্ছে তা নিয়ে নয়। প্রথম ব্যাখ্যায় মুমিনদের বলা হচ্ছে, অন্যরা যা করেছে তোমরা তা কোরো না। দ্বিতীয় ব্যাখ্যায় দেখানো হচ্ছে, কাজটা নিজেদের ভেতরেও ঘটতে পারে। ৬:১৫৯ আর ৩০:৩২ আয়াতেও একই প্রশ্ন ওঠে, উত্তরগুলো আছে সেসব আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proofs That Should Have Joined Them",
+          "bn": "যে প্রমাণের জোড়া লাগানোর কথা ছিল"
+        },
+        "p": [
+          {
+            "en": "Min ba'di ma ja'ahumu al-bayyinat: after the clear proofs had come to them. At-Tabari calls these Allah's proofs concerning the very things they differed over. They knew the truth in the matter and deliberately went against it. He names what that amounted to: they opposed Allah's command and broke His covenant and pledge, out of boldness against Him. In his reading the clause leaves no plea of not knowing: the dividing came after the knowledge, and in spite of it.",
+            "bn": "মিম বা'দি মা জাআহুমুল বাইয়িনাত: তাদের কাছে সুস্পষ্ট প্রমাণ আসার পর। তাবারীর মতে এগুলো আল্লাহর দলিল, ঠিক সেসব বিষয়ে যা নিয়ে তারা মতভেদ করেছিল। সে বিষয়ে সত্যটা তারা জানত, তবু ইচ্ছা করেই তার উল্টো পথে গেল। কাজটা কী দাঁড়াল, তাও তিনি বলে দেন: তারা আল্লাহর আদেশ অমান্য করল, তাঁর অঙ্গীকার ও চুক্তি ভাঙল, আল্লাহর সামনে দুঃসাহস দেখিয়ে। তাঁর ব্যাখ্যায় তাই না জানার অজুহাত আর টেকে না। বিভক্তি এসেছে জানার পরে, জানা সত্ত্বেও।"
+          },
+          {
+            "en": "As-Sa'di stops here in wonder. It is a strange thing, he says, that their differing came after the clear proofs, since such proofs require that there be no dividing and no differing. They had more reason than others to hold fast to the religion. They turned the matter upside down, knowing that they were going against Allah's command. What ought to have gathered them became the point after which they came apart.",
+            "bn": "সা'দী এখানে এসে বিস্মিত হন। তিনি বলেন, আশ্চর্যের ব্যাপার হলো, তাদের মতভেদ এসেছে সুস্পষ্ট প্রমাণের পরে, অথচ এমন প্রমাণের দাবিই হলো কেউ বিভক্ত হবে না, মতভেদ করবে না। দ্বীনকে আঁকড়ে ধরার কথা ছিল অন্যদের চেয়ে তাদেরই বেশি। তারা ব্যাপারটা উল্টে দিল, আর তা এ কথা জেনেই যে তারা আল্লাহর আদেশের বিরুদ্ধে যাচ্ছে। যা তাদের এক করার কথা ছিল, তা আসার পরেই তারা ভেঙে আলাদা হয়ে গেল।"
+          },
+          {
+            "en": "The Qur'an keeps this order elsewhere. 42:14 says they did not divide until after knowledge had come to them, out of rivalry among themselves, and 98:4 says that those given the Scripture did not divide until after the clear proof had come. The articles on 2:213 and 45:17 explain that rivalry, baghy. 3:105 itself names no motive. Ma'arif al-Qur'an supplies it: after Allah's clear injunctions had reached them, they divided because they preferred to follow their own desires.",
+            "bn": "কুরআন অন্য জায়গাতেও এই ক্রমটাই রাখে। ৪২:১৪ আয়াতে আছে, জ্ঞান আসার পরেই কেবল তারা বিভক্ত হয়েছে, নিজেদের মধ্যকার রেষারেষির কারণে। ৯৮:৪ আয়াতে আছে, কিতাবধারীরা বিভক্ত হয়েছে সুস্পষ্ট প্রমাণ আসার পরেই। এই রেষারেষি, অর্থাৎ বাগয়ি, নিয়ে আলোচনা আছে ২:২১৩ আর ৪৫:১৭ আয়াতের প্রবন্ধে। ৩:১০৫ নিজে কোনো উদ্দেশ্যের নাম নেয় না। মাআরিফুল কুরআন সেটা বলে দেয়: আল্লাহর স্পষ্ট বিধান পৌঁছে যাওয়ার পরও তারা ভাগ হয়েছিল, কারণ নিজেদের খেয়ালখুশি মেনে চলাই তারা বেছে নিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Disagreement Stands Accused",
+          "bn": "কোন মতভেদ নিন্দার পাত্র"
+        },
+        "p": [
+          {
+            "en": "Is every difference of view condemned here? Ma'arif al-Qur'an answers from the wording. The division blamed is the kind that rises out of arrogant self-assertion, whether in the foundations of the religion or in its branches, and the phrase after the clear proofs had come points to that. All the foundations are clear, it says, and some of the branches are clear enough to leave no room for dispute unless a selfish motive lies behind it.",
+            "bn": "তবে কি যেকোনো মতপার্থক্যই এখানে নিন্দিত? মাআরিফুল কুরআন উত্তর দেয় আয়াতের শব্দ থেকেই। যে বিভক্তির নিন্দা করা হয়েছে, তার জন্ম অহংকার আর নিজেকে জাহির করার ইচ্ছা থেকে, তা দ্বীনের মূল বিষয়ে হোক বা শাখাগত বিষয়ে। সুস্পষ্ট প্রমাণ আসার পর, এই কথাটাই সেদিকে ইশারা করে। তার মতে দ্বীনের মূল বিষয় সবই স্পষ্ট। শাখাগত কিছু বিষয়ও এত স্পষ্ট যে সেখানে বিরোধের জায়গা থাকে না, যদি না পেছনে নিজের কোনো স্বার্থ কাজ করে।"
+          },
+          {
+            "en": "Other questions are open. There may be no clear text on them, so that scholars reason by analogy, or the text they rest on may be read in different ways. The difference that results, Ma'arif says, is not included in this verse. It argues from the hadith, which it gives from al-Bukhari and Muslim, of the judge rewarded for his effort even when he is mistaken; the article on 21:79 quotes it. How, it asks, could something like that be blameworthy?",
+            "bn": "অন্য কিছু প্রশ্ন খোলা। সেগুলোতে হয়তো স্পষ্ট কোনো নস নেই, আলেমরা কিয়াস করে সিদ্ধান্তে পৌঁছান। অথবা যে নসের উপর সেগুলো দাঁড়িয়ে, তার একাধিক অর্থ হতে পারে। মাআরিফের মতে এ থেকে যে মতপার্থক্য হয়, তা এ আয়াতের আওতায় পড়ে না। দলিল হিসেবে সে বুখারী ও মুসলিম থেকে সেই হাদীস আনে, যেখানে সাধ্যমতো চেষ্টা করা বিচারক ভুল করলেও সওয়াব পান। হাদীসটির পাঠ আছে ২১:৭৯ আয়াতের প্রবন্ধে। তার প্রশ্ন, এমন জিনিস নিন্দনীয় হয় কীভাবে?"
+          },
+          {
+            "en": "The allowance has an edge. Ma'arif keeps it for questions on which the Qur'an and Sunnah give no decisive ruling, and for people with the learning to weigh them. Within that edge it reports from al-Qasim ibn Muhammad and 'Umar ibn 'Abd al-'Aziz that the differing of the Companions was a source of mercy and ease for people. Al-Qurtubi draws a similar limit at 3:103, and the article there sets it out.",
+            "bn": "এই ছাড়ের একটা সীমা আছে। মাআরিফ একে রাখে শুধু সেসব প্রশ্নের জন্য, যেগুলোতে কুরআন ও সুন্নাহর চূড়ান্ত ফয়সালা নেই, আর শুধু তাঁদের জন্য, যাঁদের তা বিচার করার ইলম আছে। এই সীমার ভেতরে সে কাসিম ইবন মুহাম্মাদ ও উমার ইবন আবদুল আযীযের কথা উল্লেখ করে: সাহাবীদের মতপার্থক্য ছিল মানুষের জন্য রহমত ও সহজতার উৎস। কুরতুবীও ৩:১০৩ আয়াতের ব্যাখ্যায় এমন একটি সীমা টানেন, ওই আয়াতের প্রবন্ধে তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Called the Other Ruined",
+          "bn": "কেউ কাউকে ধ্বংসপ্রাপ্ত ভাবেননি"
+        },
+        "p": [
+          {
+            "en": "Ma'arif then quotes a line on how early scholars carried such differences. Ibn 'Abd al-Barr records it from Yahya ibn Sa'id: 'The people of fatwa have never ceased giving fatwa, and this one permits and this one forbids; and the one who forbids does not hold that the one who permits is ruined for his permitting, nor does the one who permits hold that the one who forbids is ruined for his forbidding' (our translation). They were as far apart as lawful and unlawful, and still did not count each other lost.",
+            "bn": "এমন মতপার্থক্য আগের আলেমরা কীভাবে বহন করতেন, তা বোঝাতে মাআরিফ একটি কথা উদ্ধৃত করে। ইবন আবদুল বার তা বর্ণনা করেন ইয়াহইয়া ইবন সাঈদ থেকে: 'ফতোয়ার লোকেরা বরাবরই ফতোয়া দিয়ে আসছেন। একজন হালাল বলেন, আরেকজন হারাম বলেন। যিনি হারাম বলেন, তিনি মনে করেন না যে হালাল বলার কারণে অপরজন ধ্বংস হয়ে গেছেন। আর যিনি হালাল বলেন, তিনিও মনে করেন না যে হারাম বলার কারণে অপরজন ধ্বংস হয়ে গেছেন' (আমাদের অনুবাদ)। দূরত্বটা ছিল হালাল আর হারামের সমান, তবু কেউ কাউকে বরবাদ ভাবেননি।"
+          },
+          {
+            "en": "Ma'arif also describes the manner of speaking on such questions. A scholar may say that his view is right as far as he can see, though it may be mistaken, and that the other view seems mistaken, though it may be right. Which is right in truth is for Allah to judge. Ma'arif's example is reciting al-Fatihah behind an imam. Great imams ruled on it in opposite ways, and it knows of no report that anyone therefore called the other side deserters of the prayer. That is mentioned here for its manners, not as a ruling.",
+            "bn": "এমন প্রশ্নে কথা বলার আদবও মাআরিফ বলে দেয়। একজন আলেম বলতে পারেন, তাঁর বুঝ অনুযায়ী তাঁর মত সঠিক, তবে ভুলও হতে পারে; আর অন্য মতটি তাঁর কাছে ভুল মনে হয়, তবে সঠিকও হতে পারে। আসলে কোনটি সঠিক, সে ফয়সালা আল্লাহর। মাআরিফের একটি উদাহরণ ইমামের পেছনে সূরা ফাতিহা পড়া। এ নিয়ে মহান ইমামদের মত ছিল পরস্পরের বিপরীত। তার ভাষ্যে, এ কারণে কেউ অন্য পক্ষকে নামাজ ত্যাগকারী বলেছেন, এমন কোনো বর্ণনা নেই। কথাটি এখানে আনা হলো আদবের জন্য, মাসআলা দেওয়ার জন্য নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Quarrels Over Allah's Religion",
+          "bn": "আল্লাহর দ্বীন নিয়ে ঝগড়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari carries, through 'Ali ibn Abi Talhah, the words of Ibn 'Abbas (RA) on this verse and others like it in the Qur'an. Allah commanded the believers to keep together, forbade them differing and division, and told them that those before them perished only by argument and quarrels over Allah's religion. The same saying appears in the article on 6:153. His two nouns are al-mira' and al-khusumat. For perished he says halaka, the very word the people of fatwa would not apply to each other.",
+            "bn": "তাবারী আলী ইবন আবি তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর কথা আনেন, এ আয়াত আর কুরআনের এমন আরও আয়াত সম্পর্কে। আল্লাহ মুমিনদের একসঙ্গে থাকতে আদেশ করেছেন, মতভেদ ও বিচ্ছিন্নতা থেকে নিষেধ করেছেন, আর জানিয়ে দিয়েছেন যে তাদের আগের লোকেরা ধ্বংস হয়েছে কেবল আল্লাহর দ্বীন নিয়ে তর্ক আর ঝগড়ার কারণে। ৬:১৫৩ আয়াতের প্রবন্ধেও কথাটি এসেছে। তাঁর শব্দ দুটি হলো আল-মিরা ও আল-খুসূমাত। আর ধ্বংস হওয়া বোঝাতে তিনি বলেছেন হালাকা, ঠিক যে শব্দটি ফতোয়ার লোকেরা একে অন্যের বেলায় খাটাতেন না।"
+          },
+          {
+            "en": "A general narration, not attached to this verse, uses the first of those nouns. Abu Dawud (4800) records it from Abu Umamah (RA) and gives no grading. The Prophet (ﷺ) said: 'I guarantee a house in the surroundings of Paradise for a man who avoids quarrelling even if he were in the right, a house in the middle of Paradise for a man who avoids lying even if he were joking, and a house in the upper part of Paradise for a man who made his character good.' Quarrelling here is al-mira', and the promise covers even the man who was right.",
+            "bn": "এ আয়াতের সঙ্গে সম্পৃক্ত নয় এমন একটি সাধারণ হাদীসে শব্দ দুটির প্রথমটি আছে। আবু দাউদ (৪৮০০) এটি বর্ণনা করেন আবু উমামা (রাঃ) থেকে, কোনো মান উল্লেখ করেননি। নবী ﷺ বলেছেন: 'আমি জান্নাতের আশপাশে একটি ঘরের জিম্মাদার সেই ব্যক্তির জন্য, যে হকের উপর থেকেও ঝগড়া এড়িয়ে চলে; জান্নাতের মাঝখানে একটি ঘরের, যে ঠাট্টার ছলেও মিথ্যা এড়িয়ে চলে; আর জান্নাতের উপরের অংশে একটি ঘরের, যে নিজের চরিত্র সুন্দর করেছে।' এখানে ঝগড়ার আরবি শব্দটি আল-মিরা। আর সেই ওয়াদার ভেতরে এমন মানুষও আছে, যার কথাই ছিল ঠিক।"
+          },
+          {
+            "en": "Two other narrations from the Prophet ﷺ come up in the commentaries on 3:105, and only their topics are given here. Al-Baghawi brings one from 'Umar (RA) on keeping to the community. At-Tirmidhi has a version of it (2165) within a longer sermon of 'Umar's and grades it hasan sahih gharib. Ibn Kathir brings one from Ahmad and Abu Dawud on the splitting of communities, a subject taken up in the articles on 10:93, 11:118, 23:53 and 30:32. It gives no reader leave to sort the Muslims around him.",
+            "bn": "৩:১০৫ আয়াতের তাফসীরে নবী ﷺ থেকে আরও দুটি বর্ণনা এসেছে, এখানে শুধু সেগুলোর বিষয়টুকু বলা হলো। বাগাভী এনেছেন উমার (রাঃ)-এর একটি বর্ণনা, বিষয় জামাআতের সঙ্গে থাকা। এর একটি রূপ তিরমিযীতে (২১৬৫) আছে উমার (রাঃ)-এর দীর্ঘ এক খুতবার ভেতরে। তিরমিযী একে হাসান সহীহ গরীব বলেছেন। ইবন কাসীর আহমাদ ও আবু দাউদ থেকে এনেছেন উম্মতগুলোর বিভক্ত হওয়ার বর্ণনা। বিষয়টির আলোচনা আছে ১০:৯৩, ১১:১১৮, ২৩:৫৩ ও ৩০:৩২ আয়াতের প্রবন্ধে। আশপাশের মুসলিমদের ভাগ ভাগ করে দেখার অনুমতি এ বর্ণনা কোনো পাঠককে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Deed, the Same End",
+          "bn": "একই কাজ, একই পরিণাম"
+        },
+        "p": [
+          {
+            "en": "Wa ula'ika lahum 'adhabun 'azim. At-Tabari turns the closing words towards the listener. Do not divide in your religion, O believers, as these divided in theirs, do not do what they did, and do not take up their way, or you will have of Allah's great punishment the like of what they have. As-Sa'di gives the ground: they reversed the matter knowingly, and so deserved it. Al-Muyassar adds that it is painful. Then 3:106 opens with yawma, on the Day.",
+            "bn": "ওয়া উলাইকা লাহুম আযাবুন আযীম। শেষ কথাটাকে তাবারী ঘুরিয়ে আনেন শ্রোতার দিকে। হে মুমিনের দল, এরা যেভাবে নিজেদের দ্বীনে বিভক্ত হয়েছে, তোমরা তোমাদের দ্বীনে সেভাবে বিভক্ত হয়ো না। তারা যা করেছে তা কোরো না, তাদের রীতি ধোরো না। নইলে আল্লাহর যে মহা শাস্তি তাদের জন্য, তেমন শাস্তি তোমাদেরও হবে। সা'দী কারণ বলেন: তারা জেনেশুনে ব্যাপারটা উল্টে দিয়েছিল, তাই এর যোগ্য হয়েছে। মুয়াসসার যোগ করে, সে শাস্তি যন্ত্রণাদায়ক। এরপর ৩:১০৬ শুরু হয় ইয়াওমা শব্দে, অর্থাৎ সেই দিন।"
+          },
+          {
+            "en": "The limits of the verse should be stated plainly. It speaks of people in the past who divided after proof had reached them, and it condemns a deed, dividing knowingly. It licenses nothing against any Jewish or Christian person or community living today; 3:113 says of the People of the Scripture that they are not all alike. Nor does the reading about innovators give anyone a right to fix the verse on a Muslim group. Thrown at others as a label, the verse would serve the division it forbids.",
+            "bn": "আয়াতটির সীমা সোজাসুজি বলে দেওয়া দরকার। এখানে অতীতের এমন কিছু মানুষের কথা আছে, যারা প্রমাণ পৌঁছার পর বিভক্ত হয়েছিল। নিন্দাটা একটা কাজের, জেনেশুনে বিভক্ত হওয়ার। আজ বেঁচে থাকা কোনো ইহুদি বা খ্রিস্টান মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। ৩:১১৩ আয়াত কিতাবধারীদের সম্পর্কেই বলছে, তারা সবাই এক রকম নয়। আর যে ব্যাখ্যায় বিদআতিদের কথা এসেছে, তাও কাউকে কোনো মুসলিম দলের গায়ে এ আয়াত সেঁটে দেওয়ার অধিকার দেয় না। আয়াতটাকে অন্যের দিকে ছুড়ে মারার তকমা বানালে তা সেই বিভক্তিরই কাজে লাগবে, যা সে নিষেধ করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before I Press My Point",
+          "bn": "নিজের কথা চাপানোর আগে"
+        },
+        "p": [
+          {
+            "en": "Three questions can be drawn from the commentators before an argument about religion begins. Is the matter already clear, as at-Tabari describes? Then my part is to accept it, not to keep the dispute alive. Is it one of the open questions Ma'arif speaks of? Then I can follow what I learned from people of knowledge, grant that it may be mistaken, and not think the other person ruined. Or is it only the quarrelling Ibn 'Abbas (RA) warned of? Then I can stop, even if I am right.",
+            "bn": "দ্বীন নিয়ে তর্কে নামার আগে মুফাসসিরদের কথা থেকে তিনটি প্রশ্ন নেওয়া যায়। বিষয়টা কি আগেই স্পষ্ট হয়ে গেছে, যেমন তাবারী বলেছেন? তাহলে আমার কাজ মেনে নেওয়া, তর্ক জিইয়ে রাখা নয়। নাকি এটি মাআরিফের বলা সেই খোলা প্রশ্নগুলোর একটি? তাহলে আলেমদের কাছ থেকে শেখা মতটা আমি মেনে চলতে পারি, মনে রাখতে পারি যে তা ভুলও হতে পারে, আর অন্যজনকে ধ্বংসপ্রাপ্ত ভাবা থেকে বিরত থাকতে পারি। নাকি এটা শুধুই ঝগড়া, যার ব্যাপারে ইবন আব্বাস (রাঃ) সতর্ক করেছেন? তাহলে আমার কথা ঠিক হলেও আমি থেমে যেতে পারি।"
+          },
+          {
+            "en": "When I last disputed about the religion, was I defending the truth or defending myself? Which clear teaching do I know perfectly well, and still treat as an open question because it is hard to keep? Has someone's view on an open question made me think less of his faith? And has a difference of mine turned quietly into distance: a greeting withheld, a gathering avoided, a name I no longer mention with kindness? The unity of 3:103 is kept or lost in small places like these, and I can begin with any of them.",
+            "bn": "শেষবার যখন দ্বীন নিয়ে তর্ক করেছি, আমি কি সত্যকে বাঁচাচ্ছিলাম, নাকি নিজেকে? কোন স্পষ্ট শিক্ষা আমি ভালো করেই জানি, তবু মানা কঠিন বলে সেটাকে খোলা প্রশ্ন বানিয়ে রেখেছি? খোলা কোনো প্রশ্নে কারও ভিন্ন মতের কারণে কি তাঁর ঈমানকে আমি ছোট করে দেখেছি? আমার কোনো মতভেদ কি চুপচাপ দূরত্ব হয়ে গেছে: সালাম না দেওয়া, কোনো মজলিস এড়িয়ে চলা, কারও নাম আর মমতা নিয়ে না নেওয়া? ৩:১০৩ আয়াতের ঐক্য টেকে বা হারায় এমন ছোট ছোট জায়গাতেই। এর যেকোনো একটা থেকে আমি শুরু করতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "3:106-107": {
     "sections": [
       {
