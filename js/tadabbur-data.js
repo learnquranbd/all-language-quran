@@ -65667,6 +65667,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let every favour Allah gives you become a reason to do good, and never lend your name, your skill or your silence to anyone's wrong.",
     "lessonBn": "আল্লাহর প্রতিটি অনুগ্রহকে ভালো কাজের কারণ বানিয়ে নিন। নিজের নাম, দক্ষতা কিংবা নীরবতা কারও অন্যায়ের কাজে ধার দেবেন না।"
+  },
+  "36:19": {
+    "reflectionEn": "They have just been promised stones. The three messengers answer with a statement, a question and a plain word, and no threat at all. Your omen is with you: the trouble did not walk in with us. Is it because you were reminded? The sentence stops there and leaves the town to finish it. Rather, you are a people who have gone too far. This was said to one town that had threatened its messengers, so it is no line for me to use on anyone who is suffering. I can only put it to myself. When a reminder stings, what hurts: the voice, or the thing I already knew? And if I am threatened for speaking, can I answer with the truth and nothing worse?",
+    "reflectionBn": "একটু আগেই তাঁদের পাথর মারার কথা বলা হয়েছে। তিন রসূল জবাব দেন একটি কথা, একটি প্রশ্ন আর একটি সোজা রায় দিয়ে। কোনো হুমকি নেই। তোমাদের অশুভ তোমাদের সঙ্গেই, আমরা তা বয়ে আনিনি। তোমাদের উপদেশ দেওয়া হয়েছে বলেই কি? বাক্যটা এখানেই থামে, শেষ করার ভার জনপদের ওপর। বরং তোমরা সীমা ছাড়িয়ে যাওয়া এক জাতি। কথাটা বলা হয়েছিল এমন এক জনপদকে, যারা নিজেদের রসূলদের হুমকি দিয়েছিল। তাই কষ্টে থাকা কোনো মানুষকে এ কথা শোনানো আমার কাজ নয়। আমি শুধু নিজেকেই জিজ্ঞেস করতে পারি। কোনো উপদেশ যখন গায়ে লাগে, আসলে কী বেঁধে: মানুষটার গলা, নাকি যে কথা আমি আগে থেকেই জানতাম? আর সত্য বলার জন্য কেউ আমাকে হুমকি দিলে আমি কি শুধু সত্যটুকু দিয়েই জবাব দিতে পারি?",
+    "pointsEn": [
+      "The last time advice made me angry, was it wrong, or was I angry only because I had been reminded?",
+      "What do I carry with me from place to place while I blame the places and the people?",
+      "When someone insults or threatens me, can I reply with one true sentence and leave the threat out?",
+      "Where have I gone past the limit so often that it no longer feels like excess?",
+      "Have I ever let a person in trouble feel that they had brought it on themselves, and what could I say to them now instead?"
+    ],
+    "pointsBn": [
+      "শেষবার কারও উপদেশে যখন রেগে গিয়েছিলাম, কথাটা কি ভুল ছিল, নাকি শুধু মনে করিয়ে দেওয়া হয়েছে বলেই রাগ হয়েছিল?",
+      "কোন জিনিসটা আমি এক জায়গা থেকে আরেক জায়গায় নিজেই বয়ে বেড়াই, আর দোষ দিই জায়গার আর মানুষের?",
+      "কেউ অপমান করলে বা হুমকি দিলে আমি কি একটি সত্য কথায় জবাব দিয়ে থামতে পারি, পাল্টা হুমকি ছাড়া?",
+      "কোথায় আমি এতবার সীমা ছাড়িয়েছি যে এখন আর সেটাকে বাড়াবাড়ি বলে মনেই হয় না?",
+      "বিপদে পড়া কাউকে কি কখনো বুঝতে দিয়েছি যে দোষটা তারই? এখন তাকে এর বদলে কী বলতে পারি?"
+    ],
+    "lessonEn": "Before you blame what is around you, look honestly at what you carry yourself; and when you are threatened for telling the truth, answer with the truth and never with a threat.",
+    "lessonBn": "চারপাশকে দোষ দেওয়ার আগে নিজের ভেতরে কী বয়ে চলেছেন, সৎভাবে সেটা দেখুন। আর সত্য বলার জন্য হুমকি পেলে সত্য দিয়েই জবাব দিন, পাল্টা হুমকি দিয়ে নয়।"
   }
 };
 

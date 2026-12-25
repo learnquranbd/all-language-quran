@@ -1051,6 +1051,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "36:19": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nine Words and No Threat",
+          "bn": "নয় শব্দের জবাব, হুমকি ছাড়া"
+        },
+        "p": [
+          {
+            "en": "The town has just finished its threat. In 36:18 it called the messengers a bad omen and vowed to stone them unless they stopped. The answer comes in nine Arabic words, and they make three moves. First a statement: ta'irukum ma'akum, your omen is with you. Then a question: a'in dhukkirtum, is it because you were reminded? Then a verdict: bal antum qawmun musrifun, rather, you are a people who go beyond the bounds.",
+            "bn": "জনপদের হুমকি সবে শেষ হয়েছে। ৩৬:১৮ আয়াতে তারা রসূলদের অশুভ লক্ষণ বলেছে, আর জোর দিয়ে জানিয়েছে, না থামলে পাথর মারবে। জবাব আসে আরবি নয়টি শব্দে, তিনটি ধাপে। প্রথমে একটি কথা: তায়িরুকুম মাআকুম, তোমাদের অশুভ তোমাদের সঙ্গেই। তারপর একটি প্রশ্ন: আইন যুক্কিরতুম, তোমাদের উপদেশ দেওয়া হয়েছে বলেই কি? শেষে একটি রায়: বাল আনতুম কাওমুম মুসরিফূন, বরং তোমরা সীমা ছাড়িয়ে যাওয়া এক জাতি।"
+          },
+          {
+            "en": "Look first at what the nine words leave out. Stoning has been promised, and a painful punishment with it, yet the messengers promise nothing in return. They call down no ruin on the town, and they do not plead for their own safety either. This is an observation from the wording of the verse, not a commentator's point. In 36:17 they had said that clear delivery was all that was laid on them, and under threat they are still delivering.",
+            "bn": "জবাবের নয়টি শব্দে কী নেই, আগে সেটা দেখুন। রসূলদের পাথর মারার কথা বলা হয়েছে, সঙ্গে যন্ত্রণাদায়ক শাস্তির কথাও। অথচ বিনিময়ে তাঁরা কোনো হুমকি দেন না। জনপদের ধ্বংস চেয়ে বসেন না, নিজেদের প্রাণভিক্ষাও করেন না। এটি আয়াতের শব্দ থেকে পাঠকের পর্যবেক্ষণ, কোনো তাফসীরকারের কথা নয়। ৩৬:১৭ আয়াতে তাঁরা বলেছিলেন, স্পষ্টভাবে পৌঁছে দেওয়া ছাড়া তাঁদের আর কোনো দায় নেই। হুমকির মুখেও তাঁরা সেই কাজটাই করছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Already Among Them",
+          "bn": "আগে থেকেই তাদের সঙ্গে"
+        },
+        "p": [
+          {
+            "en": "What is the ta'ir that is with them? How a word for birds came to mean an omen, and then a person's lot, is told in the reflection on 17:13. On this verse the early answers run close together. Qatada says: your deeds are with you, and at-Tabari carries the same words through Ibn Ishaq, from what reached him from Ibn 'Abbas (RA), Ka'b and Wahb. Ad-Dahhak, in al-Qurtubi, gives the sense as your share of good and evil, fastened to your necks and not come from our ill luck. Al-Farra' says: your provision and your deeds.",
+            "bn": "তাদের সঙ্গে থাকা এই তায়ির আসলে কী? পাখির একটি শব্দ কীভাবে অশুভ লক্ষণের নাম হলো, তারপর মানুষের ভাগের নাম হলো, সে কথা ১৭:১৩ আয়াতের আলোচনায় বলা আছে। এই আয়াতে প্রথম যুগের উত্তরগুলো পরস্পরের কাছাকাছি। কাতাদা বলেন, তোমাদের আমল তোমাদের সঙ্গে। তাবারী একই কথা ইবন ইসহাকের সূত্রেও আনেন, ইবন আব্বাস (রাঃ), কা'ব ও ওয়াহব থেকে তাঁর কাছে যা পৌঁছেছিল সেই হিসেবে। কুরতুবীর উদ্ধৃতিতে দাহহাক ভাবটা বলেন এভাবে: ভালো-মন্দে তোমাদের যে ভাগ, তা তোমাদের গলায় লেগে আছে, আমাদের কোনো অশুভ থেকে আসেনি। ফাররার কথা: তোমাদের রিযিক আর তোমাদের আমল।"
+          },
+          {
+            "en": "Three wordings are credited to Ibn 'Abbas (RA) in these books. Beside your deeds, in at-Tabari, al-Baghawi reports from him and from ad-Dahhak your share of good and evil, while al-Qurtubi has him say that it means the provisions and decrees that follow you. At-Tabari folds the answers into one sentence in the messengers' voice: your deeds, your provisions and your share of good and evil are with you, all of that is on your necks. And al-Qurtubi's list closes with the remark that the meaning is one.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর নামে এসব কিতাবে তিনটি ভাষ্য পাওয়া যায়। তাবারীতে আছে, তোমাদের আমল। বাগাভী তাঁর ও দাহহাকের কথা হিসেবে আনেন: ভালো-মন্দে তোমাদের ভাগ। আর কুরতুবীর উদ্ধৃতিতে তিনি বলেন, এর মানে রিযিক আর তাকদির, যা তোমাদের পিছু পিছু চলে। তাবারী উত্তরগুলোকে রসূলদের মুখে এক বাক্যে গেঁথে দেন: তোমাদের আমল, তোমাদের রিযিক আর ভালো-মন্দে তোমাদের ভাগ তোমাদের সঙ্গেই, সবই তোমাদের গলায়। আর কুরতুবীর তালিকা শেষ হয় এই মন্তব্যে: অর্থ একটাই।"
+          },
+          {
+            "en": "Others hear the darker side of the word. Al-Baghawi: your ill luck is with you through your disbelief and denial, so it struck you from your own side. Al-Muyassar: your ill luck and your deeds of shirk and evil are with you and turned back upon you. As-Sa'di names the shirk and evil that were with them, which call for what is hated to come down and what is loved to be lifted. Ma'arif al-Qur'an notes that ta'ir can mean a bad omen or its effect, wretchedness, and takes it here as the effect.",
+            "bn": "অন্যরা শব্দটির অন্ধকার দিকটাই শোনেন। বাগাভী বলেন, তোমাদের কুফরি আর অস্বীকারের কারণে তোমাদের অশুভ তোমাদের সঙ্গে, অর্থাৎ তা এসেছে তোমাদের নিজেদের দিক থেকেই। মুয়াসসারের ভাষ্য: তোমাদের অশুভ, আর তোমাদের শিরক ও মন্দ আমল, তোমাদের সঙ্গেই আছে এবং তোমাদের দিকেই ফেরানো। সা'দী বলেন সেই শিরক ও মন্দের কথা, যা তাদের সঙ্গে ছিল, যার দাবিই হলো অপ্রিয় জিনিস নেমে আসা আর প্রিয় জিনিস উঠে যাওয়া। মাআরিফুল কুরআন জানায়, তায়ির মানে অশুভ লক্ষণও হয়, আবার তার ফল অর্থাৎ দুর্দশাও হয়। এখানে সে ধরে ফলের অর্থটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "With You, Not From Us",
+          "bn": "তোমাদের সঙ্গে, আমাদের থেকে নয়"
+        },
+        "p": [
+          {
+            "en": "The statement also denies something. The town had said the trouble came from the messengers. At-Tabari has them answer: it is not from any ill luck of ours if harm befalls you, in what was written for you and went before for you from Allah. Al-Qurtubi has the same denial in fewer words, that it is not from our ill luck. So one word, ma'akum, with you, takes the cause off the visitors and sets it down among the very people who had been pointing at them.",
+            "bn": "কথাটা একটা জিনিস নাকচও করে। জনপদ বলেছিল, অমঙ্গল এসেছে রসূলদের কাছ থেকে। তাবারী তাঁদের মুখে জবাবটা দেন এভাবে: তোমাদের জন্য যা লেখা হয়েছে, আল্লাহর কাছ থেকে যা আগেই স্থির হয়ে আছে, তাতে যদি তোমাদের কোনো অনিষ্ট হয়, তা আমাদের কোনো অশুভের ফল নয়। কুরতুবীতেও একই নাকচ, আরও কম কথায়: এ আমাদের অশুভ থেকে নয়। মাআকুম, তোমাদের সঙ্গে: এই একটি শব্দ কারণটাকে আগন্তুকদের ঘাড় থেকে নামিয়ে রাখে তাদেরই মাঝে, যারা এতক্ষণ আঙুল তুলছিল।"
+          },
+          {
+            "en": "Two other peoples brought the same charge against the prophets sent to them, and there the reply is worded differently. In 27:47 Salih (AS) says that their omen is with Allah, and 7:131 says the same of Pharaoh's people. Here the omen is with yourselves. Ibn Kathir sets the three verses side by side with no hint of a clash, and at-Tabari's sentence shows how they agree: what is on their necks is also what Allah had written. The comparison of the wording is a reader's, not his.",
+            "bn": "আরও দুই জাতি তাদের কাছে পাঠানো নবীর বিরুদ্ধে একই অভিযোগ তুলেছিল, আর সেখানে জবাবের শব্দ আলাদা। ২৭:৪৭ আয়াতে সালিহ (আঃ) বলেন, তোমাদের অশুভ আল্লাহর কাছে। ফিরআউনের লোকদের ব্যাপারে ৭:১৩১ আয়াতেও একই কথা। এখানে বলা হলো, তোমাদের সঙ্গে। ইবন কাসীর তিনটি আয়াত পাশাপাশি রাখেন, কোনো বিরোধের ইঙ্গিত দেন না। কথাগুলো কীভাবে মেলে, তাবারীর বাক্য থেকে তা বোঝা যায়: তাদের গলায় যা আছে, তা আল্লাহর লিখে রাখা বিষয়ও বটে। শব্দের তুলনাটুকু পাঠকের, ইবন কাসীরের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Town Must Finish the Sentence",
+          "bn": "বাক্যটা শেষ করবে জনপদ নিজে"
+        },
+        "p": [
+          {
+            "en": "A'in dhukkirtum: is it because you were reminded? The sentence stops there, and the listener has to finish it. Al-Baghawi names the form, a question whose answer has been left out, and then supplies the missing part: if you are reminded and admonished about Allah, you take us as an omen. Qatada completes it the same way. So does al-Qurtubi, who counts it as a new sentence, separate from the words about the omen.",
+            "bn": "আইন যুক্কিরতুম: তোমাদের উপদেশ দেওয়া হয়েছে বলেই কি? বাক্যটা এখানেই থেমে যায়, শেষ করার ভার পড়ে শ্রোতার ওপর। বাগাভী এর ধরনটা বলে দেন: এ এমন প্রশ্ন, যার জবাব উহ্য। তারপর উহ্য অংশটুকু নিজেই বসিয়ে দেন: তোমাদের আল্লাহর কথা স্মরণ করিয়ে উপদেশ দেওয়া হলে তোমরা আমাদের অশুভ ভাবো। কাতাদাও প্রশ্নটা এভাবেই পূর্ণ করেন। কুরতুবীও তা-ই, আর তাঁর মতে এটি নতুন একটি বাক্য, অশুভের কথা থেকে আলাদা।"
+          },
+          {
+            "en": "Others fill the gap with what the town had said and planned. As-Sa'di: because we reminded you of what holds your well-being and your good fortune, you said to us what you said. Al-Muyassar adds the threat: when you were admonished with what is good for you, did you see an evil omen and threaten us with stoning and torture? Each paraphrase sets a kindness beside its repayment. The messengers' own words are barer still. They say only you were reminded, and do not mention who did the reminding.",
+            "bn": "অন্যরা ফাঁকটা ভরেন জনপদ কী বলেছিল আর কী করতে চেয়েছিল তা দিয়ে। সা'দী বলেন, তোমাদের কল্যাণ আর সৌভাগ্য যাতে, আমরা তা স্মরণ করিয়ে দিয়েছি বলেই তোমরা আমাদের যা বলার বলেছ। মুয়াসসার হুমকিটাও যোগ করেন: যাতে তোমাদের ভালো, সেই উপদেশ পেয়ে তোমরা কি অশুভ লক্ষণ ধরলে, আর আমাদের পাথর মারার ও শাস্তি দেওয়ার ভয় দেখালে? দুটি ভাষ্যেই উপকারের পাশে রাখা আছে তার প্রতিদান। আয়াতে রসূলদের নিজেদের কথা আরও সংক্ষিপ্ত। তাঁরা শুধু বলেন, তোমাদের উপদেশ দেওয়া হয়েছে। কে দিয়েছে, তা বলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the If Belongs",
+          "bn": "'যদি' শব্দটা বসবে কোথায়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari stops to ask how the question is built, and he sets two schools of grammarians next to each other. Some in Basra said that the sense is a condition, if we remind you then your omen is with you, and that the particle of asking was then placed on top of the if. Some in Kufa said that the omen clause is meant to be repeated in the mind: your omen is with you; if you are reminded, your omen is with you. The second half was dropped because the words already point to it.",
+            "bn": "প্রশ্নটা কীভাবে গড়া, তাবারী থেমে সেটা দেখেন, আর ব্যাকরণবিদদের দুই ধারা পাশাপাশি রাখেন। বসরার কেউ কেউ বলেন, মূল ভাবটা শর্তের: আমরা যদি তোমাদের উপদেশ দিই, তবে তোমাদের অশুভ তোমাদের সঙ্গেই। তারপর 'যদি' অর্থের শব্দটির মাথায় প্রশ্নের আলিফ বসানো হয়েছে। কুফার কেউ কেউ বলেন, অশুভের কথাটা মনে মনে আবার বলে নিতে হবে: তোমাদের অশুভ তোমাদের সঙ্গে; তোমাদের উপদেশ দেওয়া হলে তোমাদের অশুভ তোমাদের সঙ্গে। দ্বিতীয়বারের অংশটুকু বাদ গেছে, কারণ আগের কথাই সেদিকে ইশারা করে।"
+          },
+          {
+            "en": "The objection to the first view, as he reports it, is that the particle of asking stands between the condition and its result, so the if cannot govern what came before it. He records the argument and does not rule on it. For Qatada and al-Baghawi the missing words are you took us as an omen. For the grammarians at-Tabari quotes, the result is your omen is with you. The first completion names what the town did, the second what it still carries.",
+            "bn": "প্রথম মতে আপত্তিটা কোথায়, তাবারী তাও জানান: প্রশ্নের আলিফ শর্ত আর তার ফলের মাঝখানে এসে গেছে, তাই আগের কথাকে এই শর্তের ফল ধরা যায় না। যুক্তিটা তিনি লিখে রাখেন, নিজে রায় দেন না। কাতাদা ও বাগাভীর কাছে উহ্য কথাটা হলো, তোমরা আমাদের অশুভ ভেবেছ। তাবারীর উদ্ধৃত ব্যাকরণবিদদের কাছে শর্তের ফল হলো, তোমাদের অশুভ তোমাদের সঙ্গে। প্রথমটি বলে জনপদ কী করেছে, দ্বিতীয়টি বলে জনপদ এখনো কী বয়ে চলেছে।"
+          },
+          {
+            "en": "The reciters differ over the sound of the phrase too. At-Tabari gives the reading of the general body of reciters in the cities: the if with a kasra, and the particle of asking, with a fatha, before it. Al-Qurtubi, who counts nine ways of reading it, says the people of Kufa pronounce both hamzas fully and the people of Madinah lighten the second. Al-Baghawi reports that Abu Ja'far read an, with a fatha on the softened hamza, and dhukirtum with a single kaf. Al-Qurtubi records the single kaf as well.",
+            "bn": "শব্দগুলোর উচ্চারণেও ক্বারীদের ভিন্নতা আছে। তাবারী জানান, বিভিন্ন শহরের ক্বারীদের সাধারণ পাঠে 'যদি' অর্থের শব্দটি যের দিয়ে, আর তার আগে যবর দিয়ে প্রশ্নের আলিফ। কুরতুবী মোট নয়টি পাঠ গোনেন। তিনি জানান, কুফার লোকেরা দুটি হামযাই পুরো উচ্চারণ করেন, আর মদীনার লোকেরা দ্বিতীয়টি হালকা করেন। বাগাভী বর্ণনা করেন, আবু জা'ফর পড়েছেন 'আন', হালকা করা হামযায় যবর দিয়ে, আর যুকিরতুম পড়েছেন কাফে তাশদীদ ছাড়া। কাফে তাশদীদ ছাড়া পাঠটি কুরতুবীও উল্লেখ করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Overstepped",
+          "bn": "সীমা ছাড়াল কোন জায়গায়"
+        },
+        "p": [
+          {
+            "en": "Then comes bal, rather, and the talk of omens is set aside. At-Tabari gives the turn in the messengers' voice: what is wrong with you is not that you see an omen in us; you are a people of disobedience to Allah and of sins, and sins have overcome you. On his reading, then, the omen was not the root of the matter. The root was what they had been doing, until it had the better of them.",
+            "bn": "তারপর আসে বাল, বরং, আর অশুভের প্রসঙ্গ একপাশে সরে যায়। তাবারী মোড়টা বোঝান রসূলদের ভাষায়: আমাদের অশুভ ভাবাটা তোমাদের আসল সমস্যা নয়। তোমরা আল্লাহর নাফরমানি আর গুনাহে লিপ্ত এক জাতি, গুনাহ তোমাদের কাবু করে ফেলেছে। অর্থাৎ তাঁর ব্যাখ্যায় অশুভ লক্ষণ গোড়ার কথা নয়। গোড়ার কথা হলো তারা যা করে আসছিল, আর যা শেষে তাদেরই ওপর চেপে বসেছে।"
+          },
+          {
+            "en": "Musrifun means people who go past the limit. In what, the verse does not spell out, and the commentators answer differently. Qatada: in your taking of omens. Yahya ibn Sallam: in your disbelief. Ibn Bahr takes the excess here to be corruption, so that the sense is a people who spread corruption. Al-Baghawi says idolaters who pass the bound. Al-Qurtubi reports the same view without a name and gives its reason: excess is crossing the limit, and whoever sets up partners with Allah crosses it.",
+            "bn": "মুসরিফূন মানে যারা সীমা ছাড়িয়ে যায়। কিসে ছাড়িয়েছিল, আয়াত তা খুলে বলে না, আর তাফসীরকারেরা উত্তর দেন ভিন্ন ভিন্ন। কাতাদা বলেন, অশুভ লক্ষণ ধরায়। ইয়াহইয়া ইবন সাল্লাম বলেন, কুফরিতে। ইবন বাহরের মতে এখানে ইসরাফ মানে ফাসাদ, তাই অর্থ দাঁড়ায়: তোমরা ফাসাদ সৃষ্টিকারী এক জাতি। বাগাভী বলেন, সীমা ছাড়িয়ে যাওয়া মুশরিক। কুরতুবী একই মত আনেন কারও নাম ছাড়া, আর কারণটাও দেন: ইসরাফ হলো সীমা পার হওয়া, আর যে আল্লাহর সঙ্গে শরিক করে সে সীমা পার হয়ে যায়।"
+          },
+          {
+            "en": "As-Sa'di hears it in their talk: they went past the limit in what they said. Al-Muyassar makes it a habit: a people used to excess in disobedience and denial. None of the commentaries read here argues against another's answer. In 43:5 this word and the Reminder meet again, where the Qur'an asks whether the Reminder should be turned away from a people because they are musrifin. That question is taken up at its own verse.",
+            "bn": "সা'দী বাড়াবাড়িটা দেখেন তাদের কথায়: মুখে যা বলেছে, তাতেই তারা সীমা ছাড়িয়েছে। মুয়াসসারের কাছে এটা অভ্যাস: নাফরমানি আর অস্বীকারে বাড়াবাড়ি করতে অভ্যস্ত এক জাতি। এখানে দেখা তাফসীরগুলোর কোনোটিই অন্যটির উত্তর খণ্ডন করে না। ৪৩:৫ আয়াতেও উপদেশ আর এই শব্দটি আবার পাশাপাশি আসে। সেখানে কুরআন প্রশ্ন করে, একটি জাতি মুসরিফ বলেই কি তাদের থেকে উপদেশ ফিরিয়ে নেওয়া হবে? সে প্রশ্নের আলোচনা আছে ওই আয়াতেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Had Heard of Prophets",
+          "bn": "আগের নবীদের খবর তারা শুনেছিল"
+        },
+        "p": [
+          {
+            "en": "Why reach for an omen at all? The reports of withheld rain are set out in the reflection on 36:18. On this verse al-Qurtubi passes on another reason, under the words it is said and with no name attached: they took the messengers as an omen because word had reached them that whenever a prophet called his people and they did not answer him, their end was ruin. If that was so, they had noticed a pattern and misread it. In the very news they had heard, ruin followed the refusal, not the visitor. That last step is a reader's inference, not al-Qurtubi's.",
+            "bn": "অশুভ লক্ষণের কথা তাদের মাথায় এল কেন? বৃষ্টি বন্ধ থাকার বর্ণনাগুলো ৩৬:১৮ আয়াতের আলোচনায় আছে। এই আয়াতে কুরতুবী আরেকটি কারণ আনেন, শুধু 'বলা হয়' দিয়ে, কারও নাম ছাড়া: তাদের কাছে খবর পৌঁছেছিল যে কোনো নবী যখনই নিজের জাতিকে ডেকেছেন আর তারা সাড়া দেয়নি, তাদের পরিণতি হয়েছে ধ্বংস। তাই তারা রসূলদের অশুভ ভেবেছিল। ব্যাপারটা তা-ই হয়ে থাকলে তারা একটা ধারা খেয়াল করেছিল ঠিকই, কিন্তু বুঝেছিল উল্টো। যে খবর তারা শুনেছিল, তাতেই ধ্বংস এসেছে প্রত্যাখ্যানের পরে, আগন্তুকের কারণে নয়। শেষ কথাটুকু পাঠকের সিদ্ধান্ত, কুরতুবীর নয়।"
+          },
+          {
+            "en": "As-Sa'di closes with what came of it all: it increased them in nothing but aversion and arrogance. None of the commentaries read here attaches a hadith to this verse. Two general narrations in Sahih al-Bukhari, both from Abu Hurayrah (RA), have the Prophet ﷺ deny that there is any evil omen. They do not mention this town. Their wording is given in the reflections on 17:13 (number 5757) and 4:78 (number 5754), and the second also praises the good word.",
+            "bn": "এত কিছুর ফল কী হলো, সা'দী শেষে তা বলেন: তাদের বেড়েছে শুধু বিমুখতা আর অহংকার। এখানে দেখা তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি। সহীহ বুখারীতে আবু হুরায়রা (রাঃ) থেকে দুটি সাধারণ বর্ণনা আছে, যেখানে নবী ﷺ জানান, কুলক্ষণ বলে কিছু নেই। এই জনপদের কথা সেগুলোতে নেই। পুরো শব্দগুলো আছে ১৭:১৩ আয়াতের আলোচনায় (৫৭৫৭ নম্বর) ও ৪:৭৮ আয়াতের আলোচনায় (৫৭৫৪ নম্বর)। দ্বিতীয়টিতে ভালো কথার প্রশংসাও আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never a Line for the Suffering",
+          "bn": "কষ্টে থাকা মানুষকে বলার কথা নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports what one town was told, then, by the messengers sent to it, after it had denied them and threatened to stone them. The Qur'an does not name the town. These words license nothing against any living person or community, they mark no one today as musrif, and they make no present hardship a punishment. The words your omen is with you are not ours to say to someone who is ill, bereaved or poor. We are not sent as those messengers were, and we do not know why a trouble came.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জানায়, একটি জনপদকে সেদিন তাদের কাছে পাঠানো রসূলরা কী বলেছিলেন। তার আগেই জনপদ তাঁদের মিথ্যাবাদী বলেছে, পাথর মারার হুমকিও দিয়েছে। কুরআন জনপদটির নাম বলে না। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ কথা কোনো কিছুর অনুমতি দেয় না, আজ কাউকে মুসরিফ বলে চিহ্নিত করে না, আজকের কোনো কষ্টকে শাস্তিও বানায় না। কেউ অসুস্থ, শোকার্ত বা অভাবী হলে 'তোমার অশুভ তোমারই সঙ্গে' তাকে বলার কথা নয়। আমরা ওই রসূলদের মতো প্রেরিত নই, আর কার কষ্ট কেন এসেছে তা আমরা জানি না।"
+          },
+          {
+            "en": "Turned towards oneself, the verse asks a useful question. The reflection on 36:18 ends on counsel that gets blamed for a hard day. The reply here goes one step further: is it because you were reminded? If the honest answer is yes, then the person who spoke is not the problem, and sending them away would change nothing. What they reminded me of would still be with me when they had gone. And the verse is no stick to use on someone who is afraid of bad luck. That fear calls for kindness, not scorn.",
+            "bn": "নিজের দিকে ফেরালে আয়াতটি কাজের একটা প্রশ্ন তোলে। ৩৬:১৮ আয়াতের আলোচনা শেষ হয় সেই উপদেশের কথায়, কঠিন দিনের দোষ যার ঘাড়ে চাপানো হয়। এখানে রসূলদের জবাব আরও এক ধাপ এগোয়: উপদেশ দেওয়া হয়েছে বলেই কি? সৎ উত্তর যদি হ্যাঁ হয়, তবে সমস্যা ওই মানুষটি নন। তাঁকে সরিয়ে দিলেও কিছু বদলাবে না। তিনি চলে গেলেও, যে কথা মনে করিয়ে দিয়েছেন তা আমার সঙ্গেই থেকে যাবে। আর কেউ অশুভ লক্ষণের ভয়ে থাকলে এ আয়াত তাকে আঘাত করার জন্য নয়। সে ভয়ের জবাব মমতা, উপহাস নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "36:20": {
     "sections": [
       {
