@@ -61913,6 +61913,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Feed your faith with good deeds and ask your Lord for guidance every day, for by that faith He guides you in this life and brings you to the Garden.",
     "lessonBn": "নেক আমল দিয়ে ঈমানকে তাজা রাখুন, আর প্রতিদিন রবের কাছে হেদায়েত চান। এই ঈমানের কারণেই তিনি দুনিয়ায় পথ দেখান, আর জান্নাতে পৌঁছে দেন।"
+  },
+  "12:55": {
+    "reflectionEn": "He has only just come out of prison. The king has called him secure and trusted, and he could ask for almost anything. Yusuf (AS) asks for work: put me over the storehouses of the land. Hard years are coming, people will go hungry, and someone has to keep the grain. He gives two reasons and stops: I guard, and I know. One is about honesty, the other about skill, and hungry people need both. He does not boast, and he does not hide what he can do. I often miss on both sides, staying quiet when I could help, or talking myself up when nobody needs to hear it. What has been put in my hands, and is it safe there?",
+    "reflectionBn": "সবে জেল থেকে বেরিয়েছেন। রাজা তাঁকে মর্যাদাবান আর বিশ্বস্ত বলেছে, এখন প্রায় যা খুশি চাওয়া যায়। ইউসুফ (আঃ) চাইলেন কাজ: আমাকে দেশের ভান্ডারগুলোর দায়িত্ব দিন। সামনে কঠিন কয়েকটা বছর, মানুষ না খেয়ে থাকবে, শস্যটা কাউকে তো আগলে রাখতে হবে। কারণ বললেন দুটি, তারপর থামলেন: আমি আগলে রাখি, আর আমি জানি। একটা সততার কথা, অন্যটা দক্ষতার। ক্ষুধার্ত মানুষের দুটোই দরকার। তিনি বড়াই করেননি, আবার যা পারেন তা লুকিয়েও রাখেননি। আমার ভুল হয় দুদিকেই। যেখানে সাহায্য করতে পারতাম সেখানে চুপ থাকি, আবার কারও শোনার দরকার নেই এমন জায়গায় নিজের গুণ গাই। আমার হাতে কী তুলে দেওয়া হয়েছে, আর তা কি আমার কাছে নিরাপদ?",
+    "pointsEn": [
+      "What is in my care right now that really belongs to other people, and would they be at ease if they saw how I keep it?",
+      "Which do I lack more in my work, the honesty to guard it or the knowledge to do it well, and what will I do about that this month?",
+      "Is there a need near me that I could meet, while I stay silent and call my silence modesty?",
+      "When I last spoke of my own abilities, was it because someone needed to know, or because I wanted to be admired?",
+      "If I want a position, whom do I picture when I think of it: the people it would serve, or myself holding it?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে আমার জিম্মায় এমন কী আছে যা আসলে অন্যের? আমি কীভাবে তা রাখছি দেখলে তারা কি নিশ্চিন্ত হতো?",
+      "আমার কাজে কোনটার ঘাটতি বেশি, আগলে রাখার সততা, নাকি ভালোভাবে করার জ্ঞান? এ মাসে সেই ঘাটতি পূরণে আমি কী করব?",
+      "আশেপাশে এমন কোনো প্রয়োজন কি আছে যা আমি মেটাতে পারি, অথচ চুপ করে আছি আর সেই চুপ থাকাকে বিনয় বলছি?",
+      "শেষবার যখন নিজের যোগ্যতার কথা বলেছি, তখন কারও তা জানা দরকার ছিল, নাকি আমি বাহবা চেয়েছিলাম?",
+      "কোনো পদ চাইলে মনে কার ছবি ভাসে? যাদের কাজে লাগব তাদের, নাকি সেই পদে বসা আমার নিজের?"
+    ],
+    "lessonEn": "Keep what is entrusted to you with both honesty and skill, and speak of your own ability only when others need it, for their sake and not for your name.",
+    "lessonBn": "যা আপনার জিম্মায় আছে তা সততা আর দক্ষতা দুটো দিয়েই আগলে রাখুন। নিজের যোগ্যতার কথা বলুন কেবল মানুষের প্রয়োজনে, নিজের নামের জন্য নয়।"
   }
 };
 

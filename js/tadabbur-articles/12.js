@@ -4431,6 +4431,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:55": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Request, One Reason",
+          "bn": "একটি অনুরোধ, একটি কারণ"
+        },
+        "p": [
+          {
+            "en": "Qala j'alni 'ala khaza'ini l-ard, inni hafizun 'alim: he said, set me over the storehouses of the land; I am one who guards and knows. In 12:54 the king had just told Yusuf (AS) that from that day he was established and trusted among them. A man fresh from prison might have asked for safety, for a house, or for the punishment of those who had wronged him. The verse records none of that. It records eight Arabic words: a task asked for, and then the reason he could be trusted with it.",
+            "bn": "কালাজ'আলনী 'আলা খাযাইনিল আরদ, ইন্নী হাফীযুন 'আলীম: তিনি বললেন, আমাকে দেশের ভান্ডারগুলোর দায়িত্ব দিন; আমি আগলে রাখি, আর আমি জানি। একটু আগেই ১২:৫৪ আয়াতে রাজা ইউসুফ (আঃ)-কে জানিয়েছে, আজ থেকে তিনি তাদের কাছে মর্যাদাবান ও বিশ্বস্ত। সদ্য জেল থেকে বেরোনো মানুষ চাইতে পারতেন নিরাপত্তা, থাকার ঘর, কিংবা যারা জুলুম করেছে তাদের শাস্তি। আয়াতে সেসবের কিছুই নেই। আছে আটটি আরবি শব্দ। সেখানে তিনি একটা কাজ চাইলেন, তারপর বললেন কেন সে কাজে তাঁর উপর ভরসা করা যায়।"
+          },
+          {
+            "en": "What moved him? The commentators look past the post to its purpose. Al-Muyassar opens with the aim: Yusuf wished to benefit people and to establish justice among them. As-Sa'di says he spoke seeking the common good. Ibn Kathir gives two reasons, that he knew he was able to do the work, and that it held real benefits for the people. None of them describes a man reaching for rank, and as-Sa'di denies it outright; the reflection on 12:56 carries his answer.",
+            "bn": "কী তাঁকে এ কথা বলাল? তাফসীরকারেরা পদের দিকে নয়, উদ্দেশ্যের দিকে তাকান। মুয়াসসার শুরুই করে লক্ষ্যটা দিয়ে: ইউসুফ (আঃ) মানুষের উপকার করতে আর তাদের মধ্যে ইনসাফ কায়েম করতে চেয়েছিলেন। সা'দী বলেন, তিনি কথাটা বলেছিলেন সবার কল্যাণ চেয়ে। ইবন কাসীর দুটি কারণ দেন: তিনি জানতেন কাজটা তিনি পারবেন, আর তাতে মানুষের সত্যিকার উপকার ছিল। পদমর্যাদার দিকে হাত বাড়ানো কোনো মানুষের ছবি এঁদের কারও লেখায় নেই। সা'দী তো কথাটা সরাসরি অস্বীকার করেন; তাঁর জবাব আছে ১২:৫৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The verse stops there, without the king's reply. At-Tabari says the king did as he was asked, and adds a careful phrase, as has reached me. Al-Baghawi has the king answer with a question: and who has more right to it than you? The reports about the post itself are gathered at 12:56. The Qur'an's own next words, thus We established Yusuf, pass over the king and name Allah as the one who gave.",
+            "bn": "আয়াত এখানেই থামে, রাজার উত্তর শোনায় না। তাবারী বলেন, রাজা তাঁর কথা রেখেছিল, তবে সঙ্গে সাবধানী একটা কথা জুড়ে দেন: আমার কাছে যতটুকু পৌঁছেছে। বাগাভীর বর্ণনায় রাজা পাল্টা প্রশ্ন করে: আপনার চেয়ে এর বেশি হকদার আর কে? পদটা নিয়ে যেসব বর্ণনা আছে, সেগুলো ১২:৫৬ আয়াতের আলোচনায় জড়ো করা। কুরআনের ঠিক পরের কথাটা হলো, এভাবেই আমি ইউসুফকে প্রতিষ্ঠিত করলাম। সেখানে রাজার নাম আসে না; দেওয়ার কাজটা আল্লাহর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Storehouses Held",
+          "bn": "ভান্ডারে কী ছিল"
+        },
+        "p": [
+          {
+            "en": "Khaza'in is the plural of khizana, a store, as at-Tabari and al-Baghawi both note. And which land? At-Tabari explains that the definite article in al-ard stands in place of a possessive, so the phrase means the storehouses of your land, and he supports this with a line of poetry. Al-Baghawi says the same and names the land: Egypt. The request does not reach over the whole earth. It names one country and one part of its affairs.",
+            "bn": "খাযাইন শব্দটি খিযানা, অর্থাৎ ভান্ডারের বহুবচন। তাবারী আর বাগাভী দুজনেই তা বলেন। কোন দেশের ভান্ডার? তাবারী বুঝিয়ে দেন, আল-আরদ শব্দের শুরুর আল এখানে 'আপনার' কথাটার জায়গা নিয়েছে। তাই দেশের ভান্ডার মানে আপনার দেশের ভান্ডার। প্রমাণ হিসেবে তিনি কবিতার একটা চরণও আনেন। বাগাভীর কথাও তা-ই, দেশের নামটাও তিনি বলে দেন: মিসর। গোটা দুনিয়ার উপর কোনো দাবি এখানে নেই। আছে একটি দেশ, আর সে দেশের কাজকর্মের একটা অংশ।"
+          },
+          {
+            "en": "What lay in them? The answers run from grain to the whole treasury. Shayba ad-Dabbi, in at-Tabari, says the request meant guarding the food. At-Tabari himself names the country's food and its kharaj, its revenue; ar-Rabi' ibn Anas, in al-Baghawi, says Egypt's revenue and income. As-Sa'di speaks of what was collected from the land and what it grew. Ibn Zayd says the king, whom he calls Pharaoh, had many stores besides food.",
+            "bn": "ভান্ডারগুলোতে কী ছিল? কেউ বলেন শস্য, কেউ বলেন পুরো কোষাগার। তাবারীর আনা বর্ণনায় শাইবা আদ-দাব্বী বলেন, চাওয়া হয়েছিল খাদ্য আগলে রাখার দায়িত্ব। তাবারী নিজে বলেন দেশের খাদ্য আর তার খারাজ, অর্থাৎ রাজস্বের কথা। বাগাভীর তাফসীরে রবী ইবন আনাস বলেন মিসরের রাজস্ব ও আয়। সা'দী বলেন জমি থেকে যা আদায় হতো আর যা ফলত, দুটোর কথাই। ইবন যায়দ রাজাকে ফিরআউন নামে ডাকেন। তিনি বলেন, খাদ্য ছাড়াও তার বহু ভান্ডার ছিল।"
+          },
+          {
+            "en": "Al-Qurtubi opens with a remark that Sa'id ibn Mansur heard from Malik ibn Anas: Egypt is the storehouse of the earth; have you not heard his words, set me over the storehouses of the land? That is Malik's way of hearing the phrase, and it is given here as his. Al-Qurtubi then supplies a word left unsaid: over the storehouses means over the guarding of them. The addition is small, but it matters. What Yusuf (AS) asks for is the keeping of the stores, not the owning of them.",
+            "bn": "কুরতুবী শুরু করেন মালিক ইবন আনাসের একটা কথা দিয়ে, সাঈদ ইবন মানসূর যা তাঁর মুখে শুনেছিলেন: মিসর হলো পৃথিবীর ভান্ডার; তুমি কি তাঁর কথা শোনোনি, আমাকে দেশের ভান্ডারগুলোর দায়িত্ব দিন? মালিক কথাটাকে এভাবে শুনেছেন, এখানেও তা তাঁর কথা হিসেবেই রইল। এরপর কুরতুবী একটা অনুক্ত শব্দ বসিয়ে দেন: ভান্ডারের উপর মানে ভান্ডার আগলে রাখার উপর। যোগটুকু ছোট, কিন্তু দামি। ইউসুফ (আঃ) চাইছেন ভান্ডার দেখে রাখার ভার, ভান্ডারের মালিকানা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hafiz and 'Alim, Two Readings",
+          "bn": "হাফীয ও আলীম: দুই ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari records a disagreement over the two words of the reason. The first reading ties them to the post. Ibn Ishaq: I guard what you entrust to me, and I know what you put me over. Qatada says nearly the same. Shayba keeps the guarding and gives the knowledge a subject of its own, the years of hunger. Ibn Kathir passes on Shayba's words as well, and in his own gloss Yusuf (AS) is a trustworthy storekeeper with knowledge and insight into what he takes charge of.",
+            "bn": "কারণ হিসেবে বলা শব্দ দুটির ব্যাখ্যায় মতভেদ আছে, তাবারী তা তুলে ধরেন। প্রথম ব্যাখ্যা শব্দ দুটিকে কাজের সঙ্গে জোড়ে। ইবন ইসহাক বলেন: আপনি আমার কাছে যা আমানত রাখবেন তা আমি আগলে রাখব, আর যে কাজে বসাবেন তা আমি জানি। কাতাদার কথাও প্রায় তা-ই। শাইবা আগলে রাখার অর্থটা রেখে জ্ঞানের বিষয়টা আলাদা করে বলেন: দুর্ভিক্ষের বছরগুলোর জ্ঞান। শাইবার কথা ইবন কাসীরও এনেছেন। তাঁর নিজের ব্যাখ্যায় ইউসুফ (আঃ) বিশ্বস্ত ভান্ডাররক্ষক, যে কাজ হাতে নেন তার জ্ঞান ও বোধ দুটোই যাঁর আছে।"
+          },
+          {
+            "en": "The second reading is al-Ashja'i's: guarding the accounts, knowing languages. Al-Baghawi carries it too and spells out the reason: I know the language of everyone who comes to me. He also gives writer and reckoner, and al-Qurtubi has the same pair. These readings picture a man at the door of the storehouse, where whoever comes must be understood and whatever goes out must be counted and written down.",
+            "bn": "দ্বিতীয় ব্যাখ্যা আশজাঈর: তিনি হিসাব আগলে রাখেন, আর নানা ভাষা জানেন। বাগাভীও কথাটা এনেছেন, কারণটা খুলে বলেছেন: আমার কাছে যে-ই আসুক, তার ভাষা আমি জানি। লেখক ও হিসাবরক্ষক, এই অর্থও তিনি দেন; কুরতুবীতেও এই জোড়া আছে। এসব ব্যাখ্যায় চোখে ভাসে ভান্ডারের দরজায় দাঁড়ানো এক মানুষ। যে আসে তার কথা বুঝতে হয়, আর যা বেরিয়ে যায় তা গুনে লিখে রাখতে হয়।"
+          },
+          {
+            "en": "At-Tabari prefers the first, and his reason is the order of the words. The sentence follows straight on set me over the storehouses of the land. Yusuf (AS) was asking the king to leave those storehouses to him, so telling him that he had experience in this and could be relied on for it fits better than telling him about accounts and languages. Al-Baghawi sets several readings side by side without arguing between them. On all of them, the two words speak of fitness for a task.",
+            "bn": "তাবারী প্রথমটি বেছে নেন। তাঁর যুক্তি কথার ক্রম থেকে। বাক্যটি এসেছে 'আমাকে দেশের ভান্ডারগুলোর দায়িত্ব দিন' কথাটার ঠিক পরেই। ইউসুফ (আঃ) রাজাকে বলছিলেন ভান্ডারগুলো তাঁর হাতে ছেড়ে দিতে। তাই এ কাজে তাঁর অভিজ্ঞতা আছে, তাঁর উপর নির্ভর করা চলে, এমন কথাই সেখানে বেশি মানায়; হিসাব আর ভাষা জানার খবর ততটা নয়। বাগাভী কয়েকটি ব্যাখ্যা পাশাপাশি রাখেন, কোনোটির পক্ষে তর্ক করেন না। যে ব্যাখ্যাই ধরুন, শব্দ দুটি একটা কাজের যোগ্যতার কথাই বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Words, Two Safeguards",
+          "bn": "দুই শব্দ, দুই পাহারা"
+        },
+        "p": [
+          {
+            "en": "Why both words? Ma'arif al-Qur'an answers that whoever is in charge of a public treasury has two things to do. The first is to let nothing be wasted: to gather and preserve what belongs there, and to keep it from people with no claim on it and from false heads of expense. The second is not to fall short where spending is due, and not to spend more than the need. Hafiz, it says, is the guarantee of the first, and 'alim of the second.",
+            "bn": "দুটি শব্দই কেন লাগল? মাআরিফুল কুরআনের উত্তর: সবার সম্পদ যার জিম্মায়, তার কাজ দুটি। প্রথম কাজ, কিছুই নষ্ট হতে না দেওয়া। যা জমা হওয়ার কথা তা জমা করা, বাঁচিয়ে রাখা, আর যার হক নেই তার হাতে বা ভুয়া খাতে যেতে না দেওয়া। দ্বিতীয় কাজ, যেখানে খরচ করা দরকার সেখানে কম না করা, আবার প্রয়োজনের বেশিও না করা। মাআরিফ বলে, হাফীয শব্দটি প্রথম কাজের জামিন, আর আলীম দ্বিতীয়টির।"
+          },
+          {
+            "en": "As-Sa'di works along the same line. Hafiz means that nothing in his charge is lost by going where it should not, and that he keeps firm control of what comes in and what goes out. 'Alim means that he knows how to manage, how to give and how to withhold. Giving stands beside withholding in that list. A store can be emptied by carelessness, but it can also stay full while people outside it go hungry. A keeper needs honesty against the first danger and understanding against the second.",
+            "bn": "সা'দীও এই পথেই হাঁটেন। তাঁর ব্যাখ্যায় হাফীয মানে, তাঁর জিম্মার কোনো জিনিস ভুল জায়গায় গিয়ে নষ্ট হয় না, আর কী ঢুকল কী বেরোল তার উপর তাঁর শক্ত নিয়ন্ত্রণ থাকে। আলীম মানে, তিনি জানেন কীভাবে সামলাতে হয়, কীভাবে দিতে হয়, কীভাবে আটকে রাখতে হয়। লক্ষ করুন, আটকে রাখার পাশে দেওয়ার কথাও আছে। বেখেয়ালে ভান্ডার খালি হয়ে যেতে পারে। আবার বাইরে মানুষ না খেয়ে থাকলেও ভান্ডার ভরা পড়ে থাকতে পারে। প্রথম বিপদ ঠেকাতে রক্ষকের চাই সততা, দ্বিতীয়টি ঠেকাতে চাই বুঝ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Hunger He Had Foretold",
+          "bn": "যে দুর্ভিক্ষের খবর আগেই দিয়েছিলেন"
+        },
+        "p": [
+          {
+            "en": "The request grows out of what he had already said from prison. In 12:47 and 12:48 he foretold seven years of sowing and seven hard years, and told them how to keep the grain. Ibn Kathir ties the two together: Yusuf (AS) asked for the stores where harvests are gathered because of those coming years, so that he could act for the people in the most careful, most beneficial and best guided way. Al-Kalbi, in al-Baghawi, hears the famine inside the two words: hafiz is his measuring out in the fertile years, and 'alim is knowing the time of hunger when it comes.",
+            "bn": "অনুরোধটির শিকড় জেলখানায় বলা তাঁর আগের কথায়। ১২:৪৭ আর ১২:৪৮ আয়াতে তিনি সাত বছরের চাষ আর সাতটি কঠিন বছরের খবর দিয়েছিলেন, শস্য কীভাবে রাখতে হবে তা-ও বলেছিলেন। ইবন কাসীর দুটোকে জুড়ে দেন। ইউসুফ (আঃ) ফসল জমা রাখার ভান্ডারগুলো চেয়েছিলেন সামনের সেই বছরগুলোর জন্যই, যাতে মানুষের পক্ষে সবচেয়ে সতর্ক, সবচেয়ে কল্যাণকর আর সবচেয়ে সঠিক পথে কাজ করতে পারেন। বাগাভীর আনা কালবীর কথায় দুর্ভিক্ষ ঢুকে পড়েছে শব্দ দুটির ভেতরেই: হাফীয মানে ফলনের বছরগুলোতে মেপে হিসাব করে চলা, আলীম মানে ক্ষুধার সময় কখন আসছে তা জানা।"
+          },
+          {
+            "en": "The root of hafiz also has a history in this surah. In 12:12 his brothers asked for the boy Yusuf and promised their father, we will be his guardians, and in 12:63 they say the same words about another brother. Between those two promises stands Yusuf's (AS) own inni hafiz, from the one who had not been guarded. Their father's answer, that Allah is the best guardian, is told at 12:64. None of the commentaries read here for 12:55 draws this link; it is only what the wording lets a reader notice.",
+            "bn": "হাফীয শব্দের মূল ধাতুটির এ সূরায় একটা ইতিহাসও আছে। ১২:১২ আয়াতে ভাইয়েরা বালক ইউসুফকে সঙ্গে নিতে চেয়ে বাবাকে কথা দিয়েছিল, আমরা তাকে আগলে রাখব। ১২:৬৩ আয়াতে আরেক ভাইয়ের বেলায়ও তারা হুবহু একই কথা বলে। দুই প্রতিশ্রুতির মাঝখানে দাঁড়িয়ে আছে ইউসুফ (আঃ)-এর নিজের কথা, ইন্নী হাফীয। বলছেন তিনি, যাঁকে কেউ আগলে রাখেনি। বাবার জবাব, আল্লাহই সবচেয়ে ভালো রক্ষক, আছে ১২:৬৪ আয়াতের আলোচনায়। ১২:৫৫ আয়াতের যে তাফসীরগুলো এখানে পড়া হয়েছে, তার কোনোটিই এই মিলের কথা তোলেনি। আয়াতের শব্দগুলো পাঠকের চোখে যা ধরিয়ে দেয়, এ শুধু ততটুকুই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Speaking Well of Oneself",
+          "bn": "নিজের গুণের কথা নিজে বলা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir says plainly that Yusuf (AS) praised himself here, and that a man may do so when his worth is not known and there is need. Al-Qurtubi also takes the verse to show that a person may describe the knowledge and merit he has. Yet 53:32 says, do not claim purity for yourselves. Al-Qurtubi quotes those words and answers that Yusuf (AS) was speaking before people who did not know him and wanted to make himself known, so his case is an exception. The reflection on 53:32 takes up the prohibition itself.",
+            "bn": "ইবন কাসীর সোজাসুজি বলেন, ইউসুফ (আঃ) এখানে নিজের প্রশংসা করেছেন, আর কারও যোগ্যতা যখন অজানা থাকে এবং প্রয়োজন দেখা দেয়, তখন তা জায়েয। কুরতুবীও এ আয়াত থেকে বোঝেন, মানুষ নিজের জ্ঞান ও গুণের কথা বলতে পারে। অথচ ৫৩:৩২ আয়াতে আছে, নিজেদের পবিত্র বলে দাবি কোরো না। কুরতুবী কথাটা উদ্ধৃত করেন, জবাবও দেন: ইউসুফ (আঃ) কথা বলছিলেন এমন লোকদের সামনে যারা তাঁকে চিনত না, তিনি নিজের পরিচয় দিতে চেয়েছিলেন। তাই তাঁর ব্যাপারটা ব্যতিক্রম। নিষেধটা নিয়ে কথা আছে ৫৩:৩২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi then lets al-Mawardi narrow the permission. It does not cover every quality without limit, al-Mawardi says, but only what is tied to some link or to a plain means of earning; beyond that it is barred, as self-praise and showing off. Holding back suits a person of merit better, and Yusuf (AS) spoke because necessity called him to it. Ma'arif agrees that naming an ability when there is need is not the self-praise the Qur'an forbids, provided pride does not prompt it. Hafiz and 'alim tell the king what he needs to know, and compare Yusuf (AS) with no one.",
+            "bn": "এরপর কুরতুবী মাওয়ারদীর কথা এনে অনুমতিটাকে সীমিত করেন। মাওয়ারদী বলেন, সব গুণের বেলায় ঢালাওভাবে এ অনুমতি নেই। আছে কেবল সেখানে, যেখানে গুণটা কোনো সম্পর্ক বা প্রকাশ্য জীবিকার সঙ্গে জড়িত। এর বাইরে তা মানা, কারণ তখন তা আত্মপ্রশংসা আর লোকদেখানো হয়ে যায়। এ থেকে দূরে থাকাটাই গুণী মানুষকে বেশি মানায়; ইউসুফ (আঃ) বলেছিলেন, কারণ প্রয়োজন তাঁকে ডেকেছিল। মাআরিফও একমত: দরকারের সময় নিজের যোগ্যতার কথা বলা কুরআনের নিষেধ করা আত্মপ্রশংসা নয়, যদি তার পেছনে অহংকার না থাকে। হাফীয আর আলীম রাজাকে শুধু জানায় যা তার জানা দরকার, কারও সঙ্গে ইউসুফ (আঃ)-এর তুলনা টানে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked For, or Given Unasked",
+          "bn": "চেয়ে নেওয়া, না চাইতে পাওয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and Ma'arif both set a hadith beside this verse, citing it from Muslim. In al-Bukhari's wording (7146) it reads: \"Narrated 'Abdur-Rahman bin Samura: The Prophet (ﷺ) said, 'O 'Abdur-Rahman! Do not seek to be a ruler, for if you are given authority on your demand then you will be held responsible for it, but if you are given it without asking (for it), then you will be helped (by Allah) in it. If you ever take an oath to do something and later on you find that something else is better, then you should expiate your oath and do what is better.'\"",
+            "bn": "কুরতুবী আর মাআরিফ দুজনেই এ আয়াতের পাশে একটি হাদীস রাখেন, মুসলিমের বরাতে। বুখারীর ভাষায় (৭১৪৬) হাদীসটি এই: আবদুর রহমান ইবন সামুরা (রাঃ) বলেন, নবী ﷺ বলেছেন: \"হে আবদুর রহমান, নেতৃত্ব চেয়ো না। চাওয়ার পর তা পেলে তোমাকে তার হাতেই ছেড়ে দেওয়া হবে, আর না চাইতে পেলে তাতে তোমাকে সাহায্য করা হবে। কোনো কসম করার পর যদি দেখো অন্য কিছু তার চেয়ে ভালো, তবে তোমার কসমের কাফফারা দাও, আর যা ভালো তা-ই করো।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The half about oaths is taken up at 2:224. On the first half, al-Qurtubi explains who is left to the burden and who is helped. Whoever craves authority while knowing how many harms come with it shows that he wants it for himself, and his own self may soon overcome him. Whoever flees it, fearing he will fall short of its rights, and is then tried with it, may be hoped to come through safely. That, he says, is the meaning of being helped.",
+            "bn": "কসমের অংশটা নিয়ে কথা আছে ২:২২৪ আয়াতের আলোচনায়। প্রথম অংশে কাকে দায়িত্বের হাতে ছেড়ে দেওয়া হয় আর কাকে সাহায্য করা হয়, কুরতুবী তা বুঝিয়ে বলেন। নেতৃত্বের সঙ্গে কত বিপদ আসে তা জেনেও যে তার জন্য লালায়িত, সে আসলে তা নিজের জন্যই চায়। এমন মানুষকে তার নফস অচিরেই কাবু করে ফেলতে পারে। আর যে এর হক আদায়ে কমতি হওয়ার ভয়ে দূরে থাকে, তারপরও এই পরীক্ষায় পড়ে, তার নিরাপদে বেরিয়ে আসার আশা করা যায়। কুরতুবীর মতে সাহায্য পাওয়ার অর্থ এটাই।"
+          },
+          {
+            "en": "How, then, could a prophet ask? The reflection on 12:56 has the related hadith of Abu Musa (RA), al-Qurtubi's answers and Ma'arif's conditions. In short, both hold that Yusuf (AS) saw no one else there who would bring people their rights, and asked for their sake. Both also record that scholars differed over holding a post under a ruler who is unjust or does not believe, and the question is left with them here. All of this is their account of one prophet's request, and nothing in this article is a verdict on any office or government of our time.",
+            "bn": "তাহলে একজন নবী চাইলেন কীভাবে? ১২:৫৬ আয়াতের আলোচনায় আবূ মূসা (রাঃ)-এর বর্ণিত কাছাকাছি অর্থের হাদীস, কুরতুবীর জবাব আর মাআরিফের শর্তগুলো আছে। সংক্ষেপে দুজনের কথা এই: ইউসুফ (আঃ) দেখেছিলেন, মানুষের হক মানুষের কাছে পৌঁছে দেওয়ার মতো আর কেউ সেখানে নেই, তাই তাদের জন্যই চেয়েছিলেন। জালিম বা ঈমানহীন শাসকের অধীনে পদ নেওয়া নিয়ে আলেমদের মতভেদের কথাও দুজনেই লিখেছেন, প্রশ্নটা এখানে তাঁদের হাতেই রইল। এ সবই একজন নবীর অনুরোধ নিয়ে তাঁদের ব্যাখ্যা। আমাদের সময়ের কোনো পদ বা সরকার নিয়ে এ লেখায় কোনো রায় নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Keeper Counted Among the Givers",
+          "bn": "যে রক্ষক দাতাদের একজন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's gloss for hafiz is khazin amin, a trustworthy storekeeper, and al-Muyassar uses the same phrase. As-Sa'di describes the post Yusuf (AS) asked for in three words: an agent, a keeper and a manager. Together they describe someone who looks after a store, not someone who owns it. A general hadith in Sahih al-Bukhari (1438), which none of the commentaries read here attaches to this verse, has Abu Musa (RA) relate from the Prophet ﷺ that an honest Muslim storekeeper who gladly hands over, in full, what he was told to give is one of the two givers of charity.",
+            "bn": "হাফীয শব্দের ব্যাখ্যায় ইবন কাসীর লেখেন খাযিন আমীন, অর্থাৎ বিশ্বস্ত ভান্ডাররক্ষক। মুয়াসসারও ঠিক এই কথাই ব্যবহার করে। ইউসুফ (আঃ) যে দায়িত্ব চেয়েছিলেন, সা'দী তা বোঝান তিনটি শব্দে: প্রতিনিধি, রক্ষক ও ব্যবস্থাপক। তিনটি মিলে এমন একজনের কথা বলে যিনি ভান্ডার দেখে রাখেন, ভান্ডারের মালিক নন। সহীহ বুখারীর একটি সাধারণ হাদীস (১৪৩৮) আছে, যা এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে জোড়েনি। সেখানে আবূ মূসা (রাঃ) নবী ﷺ থেকে বর্ণনা করেন, যে বিশ্বস্ত মুসলিম ভান্ডাররক্ষক তাকে যা দিতে বলা হয়েছে তা পুরোপুরি আর খুশি মনে তুলে দেয়, সে দুই সদকাকারীর একজন।"
+          },
+          {
+            "en": "The keeper in that hadith gives away what is not his own, and is still counted among the givers. Few of us will ever stand over a country's grain, but most of us hold something that belongs to others: a family's savings, a key, a list of who needs help, hours that are paid for. Is it safe with me, and do I know how to use it well? In 63:7 the same word returns without limit: to Allah belong the storehouses of the heavens and the earth. Whoever keeps a small store for a while can ask its Owner for help.",
+            "bn": "হাদীসের এই রক্ষক যা দিচ্ছেন তা তাঁর নিজের নয়, তবু তিনি দাতাদের একজন। গোটা দেশের শস্যের দায়িত্ব আমাদের খুব কম মানুষই পাবে। কিন্তু অন্যের কিছু না কিছু প্রায় সবার হাতেই আছে: পরিবারের জমানো টাকা, একটা চাবি, কার সাহায্য দরকার তার তালিকা, বেতন নিয়ে দেওয়া কাজের সময়। আমার কাছে তা কি নিরাপদ? ঠিকভাবে কাজে লাগাতে জানি তো? ৬৩:৭ আয়াতে একই শব্দ ফিরে আসে, এবার কোনো সীমা ছাড়া: আসমান ও জমিনের ভান্ডারগুলো আল্লাহরই। ছোট একটা ভান্ডার যে কিছুদিনের জন্য আগলে রাখে, সে তার মালিকের কাছেই সাহায্য চাইতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "12:56": {
     "sections": [
       {
