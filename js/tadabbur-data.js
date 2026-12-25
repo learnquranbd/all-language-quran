@@ -62993,6 +62993,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your Lord raised you with His favours and has told you what is coming. Guard yourself today with the obedience you can manage, and let your fear end in deeds.",
     "lessonBn": "রব আপনাকে নেয়ামত দিয়ে লালন করেছেন, সামনে কী আসছে তা-ও জানিয়ে দিয়েছেন। তাই আজই সাধ্যমতো আনুগত্য দিয়ে নিজেকে বাঁচান, আর ভয়কে আমলে পৌঁছে দিন।"
+  },
+  "18:9": {
+    "reflectionEn": "A story is about to begin: young men, a cave, a sleep that lasts for years. Before any of it is told, Allah asks whether they are such a wonder among His signs. The story is a wonder. But the sky I walked under this morning without looking up is His sign too, and so is the night that will cover it soon. I can be hungry for the strange and blind to the daily. Even the word beside the cave, ar-Raqim, has been heard as a writing, a valley, a town, and people of deep knowledge could say: I do not know. So let me come to this story amazed at all that He makes, and at peace with what He has not told me.",
+    "reflectionBn": "একটা কাহিনি শুরু হতে যাচ্ছে: কয়েকজন যুবক, একটা গুহা, বছরের পর বছর লম্বা এক ঘুম। তার কিছুই বলার আগে আল্লাহ জিজ্ঞেস করেন, তাঁর নিদর্শনগুলোর মধ্যে এরাই কি এত বড় বিস্ময়? কাহিনিটা সত্যিই বিস্ময়ের। কিন্তু আজ সকালে যে আকাশের নিচ দিয়ে হেঁটে এলাম, একবার চোখ তুলেও দেখলাম না, সেও তো তাঁর নিদর্শন। একটু পরে যে রাত নামবে, সেও। অদ্ভুত কিছুর জন্য আমার মন ছটফট করে, অথচ রোজকার জিনিস চোখেই পড়ে না। গুহার পাশের শব্দটা, রাকীম, কেউ বুঝেছেন লেখা, কেউ উপত্যকা, কেউ জনপদ। গভীর জ্ঞানের মানুষও বলতে পেরেছেন: আমি জানি না। এ কাহিনির কাছে আমি তাই আসতে চাই তাঁর সব সৃষ্টিতে মুগ্ধ হয়ে, আর তিনি যা জানাননি তা নিয়ে শান্ত মনে।",
+    "pointsEn": [
+      "Which sign of Allah do I pass every day that I have stopped seeing?",
+      "Do I read the Qur'an's stories for what they ask of me, or mostly for the strange parts?",
+      "When did I last say 'I do not know' about religion, plainly and without feeling small?",
+      "Is there a detail Allah has left unsaid that I spend more energy on than what He has made clear?",
+      "If I gave ten quiet minutes tonight to one ordinary sign, the sky, my own hand, a sleeping child, what might I notice?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোন নিদর্শনের পাশ দিয়ে আমি রোজ যাই, অথচ এখন আর দেখি না?",
+      "কুরআনের কাহিনি আমি কেন পড়ি? আমার কাছে তা কী চায় সেটা জানতে, নাকি বেশির ভাগ সময় অদ্ভুত অংশটুকুর টানে?",
+      "দ্বীনের কোনো বিষয়ে শেষ কবে সোজাসুজি বলেছি 'আমি জানি না', নিজেকে ছোট না ভেবে?",
+      "আল্লাহ যা খুলে বলেননি, এমন কোনো খুঁটিনাটি নিয়ে কি আমি তাঁর পরিষ্কার কথার চেয়ে বেশি সময় দিচ্ছি?",
+      "আজ রাতে যদি চুপচাপ দশটা মিনিট দিই একেবারে সাধারণ কোনো নিদর্শনকে, আকাশ, নিজের হাত, ঘুমন্ত কোনো শিশু, তাহলে কী চোখে পড়তে পারে?"
+    ],
+    "lessonEn": "Do not save your wonder for the rare and strange. Reflect on all of Allah's signs, the daily ones too, and say 'I do not know' where He has not told you.",
+    "lessonBn": "বিস্ময়টুকু শুধু বিরল আর অদ্ভুত কিছুর জন্য তুলে রাখবেন না। আল্লাহর সব নিদর্শন নিয়ে ভাবুন, রোজকারগুলো নিয়েও। আর তিনি যা জানাননি, সেখানে বলুন 'আমি জানি না'।"
   }
 };
 

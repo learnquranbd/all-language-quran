@@ -763,6 +763,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "Ten Words Before the Story",
+          "bn": "কাহিনির আগে দশটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Am hasibta anna ashab al-kahfi war-raqimi kanu min ayatina 'ajaba: or have you thought that the companions of the cave and ar-Raqim were, among Our signs, a wonder? The two verses before it spoke of the earth, adorned in 18:7 and laid bare in 18:8. Now, in ten Arabic words, the surah turns to the youths of the cave. Allah, says Ibn Kathir, first tells of them in brief, and afterwards opens the account out. So this verse stands at the door of the story and asks how its people should be wondered at.",
+            "bn": "আম হাসিবতা আন্না আসহাবাল কাহফি ওয়ার রাকীমি কানূ মিন আয়াতিনা আজাবা: আপনি কি মনে করেছেন, গুহা ও রাকীমের অধিবাসীরা আমার নিদর্শনগুলোর মধ্যে এক বিস্ময় ছিল? ঠিক আগের দুই আয়াতে ছিল পৃথিবীর কথা: ১৮:৭ আয়াতে তার সাজ, ১৮:৮ আয়াতে তার উজাড় হয়ে যাওয়া। এবার আরবি দশটি শব্দে সূরা ফেরে গুহার যুবকদের দিকে। ইবন কাসীর বলেন, আল্লাহ প্রথমে তাদের কথা জানান সংক্ষেপে, পরে তা খুলে বলেন। আয়াতটি তাই দাঁড়িয়ে আছে কাহিনির দরজায়, আর জিজ্ঞেস করে, এই মানুষগুলোকে নিয়ে বিস্ময়টা কেমন হওয়া উচিত।"
+          },
+          {
+            "en": "The opening word is small, and the grammarians discuss it. Al-Qurtubi reports from Sibawayh that am, when no question particle comes before it, carries the sense of 'rather' together with a question. Others join it to the sense of question in la'allaka, the word that opens 18:6, or take it as a question that conveys denial. Kahf, say Ibn Kathir and as-Sa'di, is the cave in the mountain.",
+            "bn": "প্রথম শব্দটি ছোট, তবু ব্যাকরণবিদেরা তা নিয়ে আলোচনা করেছেন। কুরতুবী সীবাওয়াইহের মত জানান: আগে কোনো প্রশ্নবোধক শব্দ না থাকলে 'আম' একসঙ্গে দুটি ভাব আনে, 'বরং' আর প্রশ্ন। ১৮:৬ আয়াতের শুরুর লাআল্লাকা শব্দে যে প্রশ্নের ভাব আছে, কেউ কেউ একে তার সঙ্গে জুড়ে দেন। কারও মতে এটি এমন প্রশ্ন, যা আসলে অস্বীকৃতি বোঝায়। আর কাহফ, ইবন কাসীর ও সা'দীর কথায়, পাহাড়ের গুহা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Greater Wonders All Around",
+          "bn": "চারপাশে আরও বড় বিস্ময়"
+        },
+        "p": [
+          {
+            "en": "For at-Tabari, Ibn Kathir and the Muyassar, the question means that the youths are not the most wondrous of Allah's signs. At-Tabari paraphrases: what I created of the heavens and the earth, and the wonders in them, is more wondrous than the affair of the companions of the cave, and by all of that My argument stands firm against the idolaters of your people and others among My servants. Ibn Kathir gives examples: the creation of the heavens and the earth, the turn of night and day, sun, moon and stars held in service.",
+            "bn": "তাবারী, ইবন কাসীর ও মুয়াসসারের ব্যাখ্যায় প্রশ্নটার অর্থ হলো, এই যুবকেরা আল্লাহর সবচেয়ে বিস্ময়কর নিদর্শন নয়। তাবারী কথাটা সাজান এভাবে: আমি আসমান ও জমিনে যা সৃষ্টি করেছি, আর তাতে যত বিস্ময় রেখেছি, তা গুহাবাসীদের ব্যাপারের চেয়েও বিস্ময়কর। এ সবকিছু দিয়ে আপনার কওমের মুশরিকদের ও আমার অন্য বান্দাদের সামনে আমার প্রমাণ প্রতিষ্ঠিত। ইবন কাসীর উদাহরণও দেন: আসমান ও জমিনের সৃষ্টি, রাত আর দিনের পালাবদল, আর সেবায় নিয়োজিত সূর্য, চাঁদ ও তারা।"
+          },
+          {
+            "en": "Early voices stand behind this. Mujahid is reported as saying: they are not the most wondrous of Our signs. Qatada: among Our signs there have been things more wondrous than that. Ibn Ishaq, as Ibn Kathir words it: the proofs I have made plain to My servants are more wondrous than the affair of the companions of the cave and ar-Raqim. Ibn Kathir draws out the reason: nothing is beyond Allah's power. A long sleep in a cave is being measured here against a sky.",
+            "bn": "এ ব্যাখ্যার পেছনে আছে প্রথম যুগের কয়েকজনের কথা। মুজাহিদ থেকে বর্ণিত, তারা আমার সবচেয়ে বিস্ময়কর নিদর্শন নয়। কাতাদা বলেন, আমার নিদর্শনগুলোর মধ্যে এর চেয়েও বিস্ময়কর কিছু ছিল। ইবন কাসীরের উদ্ধৃতিতে ইবন ইসহাকের কথা: বান্দাদের সামনে আমি যেসব প্রমাণ প্রকাশ করেছি, তা গুহা ও রাকীমের অধিবাসীদের ব্যাপারের চেয়ে বেশি বিস্ময়কর। কারণটা ইবন কাসীর বলে দেন: কোনো কিছুই আল্লাহর সাধ্যের বাইরে নয়। গুহার দীর্ঘ ঘুমকে এখানে মাপা হচ্ছে গোটা আকাশের পাশে রেখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better Than Their Story",
+          "bn": "তাদের কাহিনির চেয়ে উত্তম"
+        },
+        "p": [
+          {
+            "en": "A second reading measures the story against something else. Through al-'Awfi, at-Tabari and Ibn Kathir report from Ibn 'Abbas: what I have given you of knowledge, the Sunnah and the Book is better than the affair of the companions of the cave and ar-Raqim. Al-Qurtubi relays two sayings that lean the same way. Ad-Dahhak: what I have shown you of the unseen is more wondrous. Al-Junayd: your own affair in the Night Journey is more wondrous.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় কাহিনিটির পাশে রাখা হয় অন্য কিছু। আওফীর সূত্রে তাবারী ও ইবন কাসীর ইবন আব্বাস (রাঃ)-এর কথা আনেন: আমি আপনাকে যে জ্ঞান, সুন্নাহ ও কিতাব দিয়েছি, তা গুহা ও রাকীমের অধিবাসীদের ব্যাপারের চেয়ে উত্তম। কুরতুবী কাছাকাছি আরও দুটি কথা আনেন। দাহহাক বলেন, গায়েবের যে খবর আমি আপনাকে জানিয়েছি, তা আরও বিস্ময়কর। জুনায়দ বলেন, ইসরার রাতে আপনার নিজের ব্যাপারটাই আরও বিস্ময়কর।"
+          },
+          {
+            "en": "At-Tabari sets out both readings and prefers the first. Allah sent down this story, he says, as an argument against the idolaters of the Prophet's ﷺ people, who had asked him about it to test whether he was truthful. To answer them with a proof that binds them more firmly than the thing they asked about fits that setting better, in his view, than a mention of the favours granted to His Messenger ﷺ. The report of their questions is told in the reflection on 18:23 and 18:24.",
+            "bn": "তাবারী দুটি ব্যাখ্যাই সামনে রাখেন, তারপর প্রথমটিকে এগিয়ে রাখেন। তাঁর মতে আল্লাহ এ কাহিনি নাযিল করেছেন নবী ﷺ-এর কওমের মুশরিকদের সামনে প্রমাণ হিসেবে। তিনি সত্যবাদী কি না, তা যাচাই করতে তারাই তাঁকে এ বিষয়ে জিজ্ঞেস করেছিল। তারা যা জানতে চেয়েছে, তার চেয়েও মজবুত প্রমাণ তাদের সামনে তুলে ধরা এখানে বেশি মানায়। রাসূল ﷺ-কে দেওয়া নেয়ামতের উল্লেখ ততটা মানায় না। প্রশ্নগুলোর বর্ণনা আছে ১৮:২৩ ও ১৮:২৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Those questioners are known here only as the report describes them: some idolaters among his own people, setting a test at a given moment. The verse does not name them, and it licenses nothing against any living person or community. The story that was asked about is told in the verses that follow. What changes is the size of the frame around it.",
+            "bn": "ওই প্রশ্নকারীদের আমরা এখানে চিনি শুধু বর্ণনার ভাষায়: তাঁর নিজের কওমের কিছু মুশরিক, বিশেষ এক মুহূর্তে পরীক্ষা নিচ্ছে। আয়াতে তাদের নাম নেই। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতিও এ আয়াত দেয় না। যে কাহিনি জানতে চাওয়া হয়েছিল, পরের আয়াতগুলোতে তা শোনানো হয়। বদলে যায় শুধু তার চারপাশের ফ্রেমটা, সেটা অনেক বড় হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wonder, but One of Many",
+          "bn": "বিস্ময়, তবে অনেকের একটি"
+        },
+        "p": [
+          {
+            "en": "Not everyone hears the question as making the story smaller. Al-Baghawi's first gloss is affirmative: did you think so, meaning they are a wonder among Our signs. Only after that does he add, with 'it is said', the view given above. Al-Qurtubi relays from Abu Sahl that the question affirms: did you suppose that? They are indeed a wonder. So the same ten words have been heard in two ways: as a question that sets the story beside greater signs, and as one that grants how wondrous it is.",
+            "bn": "সবাই প্রশ্নটাকে এভাবে শোনেন না যে কাহিনিটা ছোট হয়ে যাচ্ছে। বাগাভীর প্রথম ব্যাখ্যা ইতিবাচক: আপনি কি এমন ভেবেছেন? অর্থাৎ তারা আমার নিদর্শনগুলোর মধ্যে এক বিস্ময়। এর পরেই কেবল 'বলা হয়েছে' বলে তিনি উপরের মতটি আনেন। কুরতুবী আবু সাহলের কথা আনেন, যাঁর মতে প্রশ্নটি কথাটাকে স্বীকার করে নেয়: আপনি কি তা-ই ভেবেছেন? তারা তো আসলেই বিস্ময়। একই দশটি শব্দ তাই দুইভাবে শোনা হয়েছে: কারও কানে প্রশ্নটা কাহিনিকে আরও বড় নিদর্শনের পাশে রাখে, কারও কানে তার বিস্ময়টুকু মেনে নেয়।"
+          },
+          {
+            "en": "Why put the question to the Prophet ﷺ? As-Sa'di says its sense is negation and prohibition: do not suppose that their story is strange among Allah's signs and without a parallel. Al-Mawardi, quoted by al-Qurtubi, takes it as a negation: you would not have supposed it, had We not told you. Nothing in these wordings asks us to imagine a mistaken idea in the mind of the Prophet ﷺ. The question is a way of teaching.",
+            "bn": "তাহলে নবী ﷺ-কে এ প্রশ্ন কেন? সা'দী বলেন, প্রশ্নের আড়ালে এখানে আছে 'না' আর নিষেধ: মনে করবেন না যে তাদের কাহিনি আল্লাহর নিদর্শনের মধ্যে অচেনা কিছু, যার কোনো তুলনা নেই। কুরতুবীর উদ্ধৃতিতে মাওয়ার্দী বাক্যটিকে ধরেন 'না' অর্থে: আমি না জানালে আপনি এমনটা ভাবতেন না। এসব ব্যাখ্যায় নবী ﷺ-এর মনে কোনো ভুল ধারণা ছিল, এমন কিছু ধরে নিতে হয় না। প্রশ্নটা এখানে শেখানোর একটা ধরন।"
+          },
+          {
+            "en": "As-Sa'di then holds the two sides together. The denial, he writes, does not mean that the story of the cave is no wonder; it is among Allah's wondrous signs. What is meant is that its kind is very many, for Allah never ceases to show His servants signs, on the horizons and in themselves. To stop at this story alone in amazement falls short, he says, in knowledge and reason. The believer's task is to reflect on all the signs Allah has called us to reflect on.",
+            "bn": "সা'দী এরপর দুই দিককে একসঙ্গে ধরেন। তাঁর মতে এই 'না' মানে এমন নয় যে গুহাবাসীদের কাহিনিতে বিস্ময়ের কিছু নেই। তা আল্লাহর বিস্ময়কর নিদর্শনগুলোর মধ্যেই পড়ে। আসল কথা হলো, এমন নিদর্শন প্রচুর। আল্লাহ তাঁর বান্দাদের সব সময় নিদর্শন দেখিয়ে চলেছেন, দিগন্তে আর তাদের নিজেদের ভেতরে। তিনি বলেন, শুধু এই কাহিনিতে মুগ্ধ হয়ে থেমে গেলে জ্ঞান ও বুদ্ধির ঘাটতি থেকে যায়। মুমিনের কাজ হলো আল্লাহ যত নিদর্শন নিয়ে ভাবতে ডেকেছেন, তার সবগুলো নিয়ে ভাবা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raqim, From Writing",
+          "bn": "লেখার ধাতু থেকে রাকীম"
+        },
+        "p": [
+          {
+            "en": "The second name is harder. At-Tabari explains the form of the word: raqim has the sense of marqum, inscribed, just as a wounded man is called jarih and a slain man qatil. The verb raqamtu means I wrote. The raqm on a garment is the mark by which its price is known, and a snake is called arqam for the markings on it. Al-Qurtubi points to the same root in kitab marqum, an inscribed book. The reflection on 83:9 follows that phrase.",
+            "bn": "দ্বিতীয় নামটি কঠিন। তাবারী শব্দের গড়নটা বুঝিয়ে দেন: রাকীম মানে মারকূম, অর্থাৎ যাতে লেখা হয়েছে। আরবিতে যেমন আহত মানুষকে বলে জারীহ, নিহতকে বলে কাতীল। 'রাকামতু' মানে আমি লিখলাম। কাপড়ের গায়ের রাকম হলো সেই দাগ, যা দেখে তার দাম চেনা যায়। গায়ে দাগ থাকে বলে সাপকেও বলা হয় আরকাম। একই ধাতুর আরেকটি ব্যবহার কুরতুবী দেখিয়ে দেন: কিতাব মারকূম, লিখিত এক কিতাব। ওই শব্দ দুটি নিয়ে কথা আছে ৮৩:৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "On this reading ar-Raqim is something written. 'Ali ibn Abi Talha reports from Ibn 'Abbas one word: the writing. Sa'id ibn Jubayr describes a tablet of stone on which the stories of the companions of the cave were written. Ibn Zayd says that it is a writing and that it has a story, but that Allah has not told us about it. In al-Qurtubi's version of his words, Allah has kept its matter hidden from us and has not explained its story. In at-Tabari's, he then recites the verses on the inscribed book in Surah al-Mutaffifin.",
+            "bn": "এই অর্থে রাকীম হলো লেখা কোনো কিছু। আলী ইবন আবী তালহা ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন একটিমাত্র শব্দ: কিতাব, অর্থাৎ লেখা। সাঈদ ইবন জুবায়র বলেন, এটি পাথরের একটি ফলক, যাতে গুহাবাসীদের কাহিনি লেখা হয়েছিল। ইবন যায়দ বলেন, এটি একটি লেখা, আর তার একটা খবর আছে, তবে আল্লাহ সে লেখার কথা আমাদের জানাননি। কুরতুবীর বর্ণনায় তাঁর কথাটি এমন: আল্লাহ এর ব্যাপারটি আমাদের কাছে আড়ালে রেখেছেন, এর কাহিনি খুলে বলেননি। তাবারীর বর্ণনায় এরপর তিনি সূরা মুতাফফিফীন থেকে লিখিত কিতাবের আয়াতগুলো পড়েন।"
+          },
+          {
+            "en": "Most of the commentaries read here prefer this. At-Tabari calls it the soundest view: a tablet, a stone, or some thing with writing on it. Ibn Kathir says it is what appears from the verse, and al-Baghawi calls it the clearest of the sayings. The Muyassar and as-Sa'di give it without mentioning another. As-Sa'di adds why the youths are called after the cave and the writing: they stayed with it for a long age.",
+            "bn": "এখানে দেখা তাফসীরগুলোর বেশির ভাগ এই অর্থকেই এগিয়ে রাখে। তাবারীর মতে সবচেয়ে সঠিক কথা হলো, রাকীম মানে ফলক, পাথর, বা এমন কিছু যাতে লেখা ছিল। ইবন কাসীর বলেন, আয়াত থেকে এটাই বোঝা যায়। বাগাভীর কাছে মতগুলোর মধ্যে এটাই সবচেয়ে পরিষ্কার। মুয়াসসার ও সা'দী অন্য কোনো মতের উল্লেখই করেন না। যুবকদের পরিচয় গুহা আর এই লেখার নামে কেন, সা'দী সেটাও বলেন: দীর্ঘকাল তারা এর সঙ্গে ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ar-Raqim as a Place",
+          "bn": "রাকীম যখন জায়গার নাম"
+        },
+        "p": [
+          {
+            "en": "Others hear a place in the word. Qatada says: we used to be told that ar-Raqim is the valley in which the companions of the cave were. 'Atiyya too says a valley. For ad-Dahhak, al-Kahf is the valley's cave and ar-Raqim the valley's name. Through al-'Awfi, the valley is reported from Ibn 'Abbas as well. At-Tabari suggests where this comes from: the Arabs speak of the raqma of a valley, the part where the water is, and he supposes that those who said valley had this in mind.",
+            "bn": "অন্যরা শব্দটিতে একটি জায়গার নাম শোনেন। কাতাদা বলেন, আমাদের বলা হতো, রাকীম হলো সেই উপত্যকা যেখানে গুহাবাসীরা ছিল। আতিয়্যাও বলেন, এটি একটি উপত্যকা। দাহহাকের কথায়, কাহফ হলো উপত্যকার গুহা, আর রাকীম সেই উপত্যকার নাম। আওফীর সূত্রে ইবন আব্বাস (রাঃ) থেকেও উপত্যকার কথা বর্ণিত আছে। এ মত কোথা থেকে এল, তাবারী তা অনুমান করেন। উপত্যকার যে অংশে পানি থাকে, আরবরা তাকে বলে রাকমা। তাঁর ধারণা, যাঁরা উপত্যকা বলেছেন, তাঁদের মাথায় এ শব্দটাই ছিল।"
+          },
+          {
+            "en": "Ibn 'Abbas relays that Ka'b held ar-Raqim to be the town, and al-Baghawi reports from Ka'b that it was the town they had left. Through Ibn Jurayj, Ibn 'Abbas is reported as saying that it is the mountain of the cave. Al-Qurtubi's list runs further: the rock over the cave, their dog, their coins, an inkwell. So under the name of Ibn 'Abbas alone we find a writing, a valley and a mountain.",
+            "bn": "ইবন আব্বাস (রাঃ) জানান, কা'বের মতে রাকীম হলো জনপদটি। বাগাভীর বর্ণনায় কা'ব বলেন, যে জনপদ থেকে তারা বেরিয়ে এসেছিল, এটি তারই নাম। ইবন জুরায়জের সূত্রে ইবন আব্বাস (রাঃ) থেকে বর্ণিত, রাকীম সেই পাহাড় যেখানে গুহাটি। কুরতুবীর তালিকা আরও লম্বা: গুহার উপরের পাথর, তাদের কুকুর, তাদের মুদ্রা, এমনকি দোয়াত। শুধু ইবন আব্বাস (রাঃ)-এর নামেই তাহলে তিন রকম কথা পাওয়া যায়: লেখা, উপত্যকা ও পাহাড়।"
+          },
+          {
+            "en": "The commentaries also carry names for the mountain, the cave and the dog, accounts of where a tablet was kept, and travellers' reports of caves. None of them is traced in these texts to the Prophet ﷺ, and nothing here is built on them. The reflection on 18:11 takes up the question of the cave's address, and 18:10 gives the early rule: leave vague what Allah has left vague.",
+            "bn": "তাফসীরের কিতাবে এর বাইরেও অনেক কিছু আছে: পাহাড়, গুহা আর কুকুরের নাম, ফলকটি কোথায় রাখা ছিল তার বিবরণ, নানা গুহা নিয়ে ভ্রমণকারীদের কথা। এই পাঠগুলোতে এর কোনোটিরই সূত্র নবী ﷺ পর্যন্ত পৌঁছায় না, আর এ লেখায় এসবের উপর কিছু দাঁড় করানো হয়নি। গুহাটি কোথায়, সে প্রশ্ন এসেছে ১৮:১১ আয়াতের আলোচনায়। আর আল্লাহ যা অস্পষ্ট রেখেছেন তা অস্পষ্টই রাখার পুরোনো নীতিটি আছে ১৮:১০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Company, or Two?",
+          "bn": "এক দল, না দুই দল?"
+        },
+        "p": [
+          {
+            "en": "Is ar-Raqim the name of a second group? Ma'arif al-Qur'an explains why this is asked. A well-known hadith tells of three men shut inside a cave, and from the way al-Bukhari arranges his chapters Ma'arif gathers that he took them to be the people of ar-Raqim. Al-Qurtubi also reports the view that ar-Raqim means those three, and says al-Bukhari leaned towards it. Others, he relays, said that Allah told us nothing about the companions of ar-Raqim.",
+            "bn": "রাকীমের অধিবাসী কি তাহলে আলাদা আরেক দল মানুষ? প্রশ্নটা কেন ওঠে, মাআরিফুল কুরআন তা বুঝিয়ে দেয়। গুহায় আটকে পড়া তিনজনের কথা আছে এক প্রসিদ্ধ হাদীসে। বুখারী যেভাবে অধ্যায় সাজিয়েছেন, তা থেকে মাআরিফ বুঝেছে, তাঁর মতে ওই তিনজনই রাকীমের অধিবাসী। কুরতুবীও এমন একটি মতের কথা জানান যে রাকীম বলতে ওই তিনজনকে বোঝায়, আর বলেন বুখারীর ঝোঁক সেদিকেই। আবার অন্যদের কথা তিনি আনেন এভাবে: রাকীমবাসীদের ব্যাপারে আল্লাহ আমাদের কিছুই জানাননি।"
+          },
+          {
+            "en": "The hadith is in Sahih al-Bukhari (3465), from Ibn 'Umar. It is long, so only its gist is given here. Three men of an earlier time sheltered from rain in a cave, and its mouth closed on them. Each asked Allah by a deed he had done sincerely. One had handed a labourer everything his unclaimed wage had grown into. One had waited until dawn with milk for his sleeping parents. One had turned back from a wrong when a woman told him to fear Allah. The rock shifted, and shifted again, until they came out.",
+            "bn": "হাদীসটি সহীহ বুখারীতে আছে (৩৪৬৫), ইবন উমর (রাঃ) থেকে। বেশ লম্বা বলে এখানে শুধু সারকথা দেওয়া হলো। আগের যুগের তিনজন মানুষ বৃষ্টি থেকে বাঁচতে এক গুহায় ঢোকেন, আর গুহার মুখ বন্ধ হয়ে যায়। প্রত্যেকে নিজের একটি খাঁটি আমলের কথা তুলে আল্লাহর কাছে সাহায্য চান। একজন মজুরের না-নেওয়া মজুরি বেড়ে যা হয়েছিল, তার সবটাই তাকে দিয়ে দিয়েছিলেন। একজন ঘুমন্ত মা-বাবার জন্য দুধ নিয়ে ভোর পর্যন্ত অপেক্ষা করেছিলেন। একজন এক নারীর মুখে আল্লাহকে ভয় করার কথা শুনে গুনাহ থেকে ফিরে এসেছিলেন। পাথর একটু সরে, আবার সরে, শেষে তাঁরা বেরিয়ে আসেন।"
+          },
+          {
+            "en": "That narration is a general one and does not explain our word: ar-Raqim does not occur in it, and it says nothing about this verse. Ma'arif relays from Ibn Hajar that there is no clear proof that the three men bore that name, and that the story's own context shows one group under both names. Most commentators and hadith scholars, it adds, agree. Had the Prophet ﷺ fixed the meaning, Ma'arif reasons, the Companions and those after them would not have differed over it. No hadith in these commentaries settles the word.",
+            "bn": "এটি একটি সাধারণ বর্ণনা, আমাদের শব্দটির ব্যাখ্যা নয়। এতে রাকীম শব্দটাই নেই, এ আয়াত নিয়েও কিছু বলা নেই। মাআরিফুল কুরআন ইবন হাজারের কথা আনে: ওই তিনজনের এই নাম ছিল, এর পরিষ্কার কোনো প্রমাণ নেই, আর কাহিনির প্রসঙ্গ থেকেই বোঝা যায় দুই নামে দল আসলে একটি। তার ভাষ্যে, বেশির ভাগ মুফাসসির ও মুহাদ্দিসেরও এই মত। মাআরিফের যুক্তি হলো, নবী ﷺ নিজে অর্থটা ঠিক করে দিলে সাহাবীরা আর তাঁদের পরের লোকেরা এ নিয়ে ভিন্ন ভিন্ন কথা বলতেন না। এই তাফসীরগুলোতে এমন কোনো হাদীস নেই যা শব্দটির মীমাংসা করে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Ibn 'Abbas Did Not Know",
+          "bn": "ইবন আব্বাস (রাঃ) বললেন, জানি না"
+        },
+        "p": [
+          {
+            "en": "'Ikrima relays that Ibn 'Abbas said: I do not know what ar-Raqim is, a writing or a building? In another report he says that he knows all of the Qur'an except hanan, al-awwah and ar-Raqim; al-Qurtubi's version adds ghislin. Yet several of the answers above came under this Companion's name. Al-Qurtubi sees no contradiction. What he said about the town he had only heard from Ka'b, and he may have come to know the meaning of ar-Raqim afterwards.",
+            "bn": "ইকরিমা ইবন আব্বাস (রাঃ)-এর কথা বর্ণনা করেন: রাকীম কী, আমি জানি না, লেখা নাকি দালান? আরেক বর্ণনায় তিনি বলেন, গোটা কুরআন তিনি জানেন, শুধু হানান, আওওয়াহ আর রাকীম ছাড়া। কুরতুবীর বর্ণনায় এর সঙ্গে গিসলীনও আছে। অথচ উপরের কয়েকটি উত্তর এই সাহাবীর নামেই এসেছে। কুরতুবী এতে কোনো বিরোধ দেখেন না। জনপদের কথাটা তিনি শুধু কা'বের কাছে শুনেছিলেন, আর রাকীমের অর্থ হয়তো পরে জেনেছেন।"
+          },
+          {
+            "en": "So the reader holds a word whose root is known, for which most of these commentators prefer one sense, and whose exact reference the early Muslims openly disputed. This article sets the views side by side and chooses none. Tablet or valley, the youths, their prayer and their Lord's care for them are told in the verses that follow, from 18:10 on.",
+            "bn": "পাঠকের হাতে তাহলে থাকে এমন একটি শব্দ, যার ধাতু জানা, যার একটি অর্থকে এখানকার বেশির ভাগ মুফাসসির এগিয়ে রাখেন। অথচ ঠিক কোন জিনিসটি বোঝানো হয়েছে, তা নিয়ে প্রথম যুগের মানুষেরা খোলাখুলি ভিন্ন ভিন্ন কথা বলেছেন। এ লেখা মতগুলো পাশাপাশি রাখে, কোনো একটির পক্ষ নেয় না। ফলক হোক বা উপত্যকা, যুবকদের কথা, তাদের দোয়া আর তাদের রবের যত্নের কথা পরের আয়াতগুলোতে ঠিকই আছে, শুরু ১৮:১০ থেকে।"
+          },
+          {
+            "en": "The verse teaches us not to lock wonder inside one story. As-Sa'di calls reflection on Allah's signs the key to faith and the road to knowledge and certainty. Before reading on, step outside tonight and look again at what your eyes have grown used to. Then open the story. It will still be a wonder, one among many. And when someone asks for a detail that Allah has not told us, answer as Ibn 'Abbas did, without embarrassment: I do not know.",
+            "bn": "আয়াতটি শেখায়, বিস্ময়কে একটি কাহিনিতে আটকে রাখতে নেই। সা'দী আল্লাহর নিদর্শন নিয়ে চিন্তাকে বলেন ঈমানের চাবি, জ্ঞান ও ইয়াকীনের পথ। সামনে পড়ার আগে আজ রাতে একবার বাইরে দাঁড়ান, আর যা দেখতে দেখতে চোখ সয়ে গেছে তা আবার দেখুন। তারপর কাহিনিটা খুলুন। তখনও তা বিস্ময়ই থাকবে, অনেক বিস্ময়ের একটি হয়ে। আর আল্লাহ যা জানাননি, তেমন কিছু কেউ জিজ্ঞেস করলে ইবন আব্বাস (রাঃ)-এর মতো সংকোচ ছাড়াই বলুন: আমি জানি না।"
+          }
+        ]
+      }
+    ]
+  },
   "18:10": {
     "sections": [
       {
