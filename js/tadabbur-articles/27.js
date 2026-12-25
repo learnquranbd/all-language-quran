@@ -2959,6 +2959,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:36": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Present at the Court",
+          "bn": "দরবারে এল উপঢৌকন"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma ja'a Sulaymana: when he came to Sulayman. The queen of Sheba had told her council that she would send a gift and wait to see what the messengers brought back (27:35); why she chose to test him first is told at 27:34. Now the test arrives. The verse is sixteen words long in Arabic, and it spends none of them on the road, the hall or the parcels. After the arrival it is all one man's reply, in three moves: a question, a comparison, and a sentence that turns the gift back towards those who sent it.",
+            "bn": "ফালাম্মা জাআ সুলাইমান: যখন সে সুলাইমানের কাছে এল। সাবার রানি সভাসদদের বলেছিলেন, তিনি উপঢৌকন পাঠাবেন, তারপর দেখবেন দূতেরা কী নিয়ে ফেরে (২৭:৩৫)। আগে যাচাই করার পথ তিনি কেন বেছে নিলেন, সে কথা আছে ২৭:৩৪-এ। এবার সেই যাচাই এসে পৌঁছাল। আরবিতে আয়াতটি ষোলোটি শব্দের। পথের কথা, দরবারের কথা, মোড়কের ভেতরে কী ছিল সে কথা, এর কোনোটিতে একটি শব্দও খরচ হয়নি। পৌঁছানোর খবরটুকুর পর পুরোটাই একজন মানুষের জবাব। সে জবাব এগোয় তিনটি ধাপে: প্রথমে প্রশ্ন, তারপর তুলনা, শেষে এমন এক বাক্য যা উপহারটাকে প্রেরকদের দিকেই ঘুরিয়ে দেয়।"
+          },
+          {
+            "en": "One small thing happens at the door. In 27:35 the messengers were many; here the verb is singular, he came. At-Tabari raises the question himself and gives two answers. The Arabs may speak of one man's act as if a group had done it, when they do not mean to point at a particular person. Or, as some said, the envoy really was one man, and the command go back in 27:37 supports them. The reply, though, is plural throughout: it answers everyone who stood behind the gift.",
+            "bn": "দরজাতেই ছোট একটা ব্যাপার চোখে পড়ে। ২৭:৩৫-এ দূত ছিল অনেকজন, অথচ এখানে বলা হচ্ছে একজনের কথা: সে এল। তাবারী নিজেই প্রশ্নটি তোলেন এবং দুটি জবাব দেন। নির্দিষ্ট কোনো ব্যক্তিকে দেখানো উদ্দেশ্য না হলে আরবরা একজনের কাজকেও দলের কাজ হিসেবে বলতে পারে। অথবা, কেউ কেউ যেমন বলেছেন, দূত আসলে একজনই ছিল। ২৭:৩৭-এর 'ফিরে যাও' আদেশটি তাঁদের পক্ষে যায়। তবে সুলাইমান (আঃ)-এর জবাব শুরু থেকে শেষ পর্যন্ত অনেকজনকে উদ্দেশ করে। উপহারের পেছনে যারা ছিল, সবাই এর শ্রোতা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Are You Adding to Me?",
+          "bn": "আমার সম্পদ বাড়াতে চাও?"
+        },
+        "p": [
+          {
+            "en": "A-tumidduna-ni bi-mal: do you supply me with wealth? Three commentators hear the question a little differently. Al-Qurtubi: are you adding wealth for me to the wealth of mine that you can see? Al-Muyassar: are you supplying me with wealth to please me? Ibn Kathir: are you courting me with wealth, so that I will leave you to your shirk and your kingdom? The first hears something needless, the second something meant to please, the third a bargain. That last sense, the gift as a price, is followed through at 27:37. Reciters also differ over the ending of the word, and at-Tabari calls all those readings sound.",
+            "bn": "আতুমিদ্দূনানি বিমাল: তোমরা কি আমাকে সম্পদ দিয়ে সাহায্য করছ? প্রশ্নটি তিনজন তাফসীরকারের কানে একটু আলাদা সুরে বাজে। কুরতুবী: আমার যে সম্পদ তোমরা চোখের সামনে দেখছ, তার উপর কি আরও সম্পদ যোগ করছ? মুয়াসসার: আমাকে খুশি করতে কি সম্পদ দিচ্ছ? ইবন কাসীর: সম্পদ দিয়ে কি আমার মন জোগাচ্ছ, যাতে আমি তোমাদের শিরক আর রাজত্ব নিয়ে তোমাদের ছেড়ে দিই? প্রথমজন দেখেন অপ্রয়োজনীয় জিনিস, দ্বিতীয়জন খুশি করার চেষ্টা, তৃতীয়জন দরকষাকষি। শেষ অর্থটি, অর্থাৎ উপহার যখন দাম, তার বিস্তারিত আলোচনা আছে ২৭:৩৭-এ। শব্দটির শেষাংশ কারীরা কয়েকভাবে পড়েছেন, তাবারীর মতে সবগুলোই সঠিক।"
+          },
+          {
+            "en": "The tone is a reproof; Ibn Kathir, as-Sa'di and al-Muyassar all say so. As-Sa'di adds the reason: Sulayman (AS) was angered that they had not answered. His letter had asked them not to hold themselves above him and to come in submission (27:31). What came back was neither a yes nor a no. It was something valuable, set down where an answer should have been. So the anger, as as-Sa'di tells it, is over a call left unanswered. Al-Muyassar hears one more thing in the same words: he was speaking of Allah's favours upon him.",
+            "bn": "কথার সুরটা আপত্তির। ইবন কাসীর, সা'দী ও মুয়াসসার তিনজনই তা বলেন। সা'দী কারণটাও জানান: তারা ডাকে সাড়া দেয়নি বলে সুলাইমান (আঃ) রাগ করেছিলেন। চিঠিতে তিনি বলেছিলেন, আমার উপর বড়াই করো না, অনুগত হয়ে আমার কাছে এসো (২৭:৩১)। উত্তরে হ্যাঁ-ও এল না, না-ও এল না। যেখানে জবাব থাকার কথা, সেখানে রাখা হলো দামি কিছু জিনিস। সা'দীর বর্ণনায় রাগটা তাই ডাকে সাড়া না পাওয়ার জন্য। একই কথার ভেতরে মুয়াসসার আরও একটি জিনিস শোনেন: তিনি নিজের উপর আল্লাহর নিয়ামতের কথাও বলছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Verse Leaves Unlisted",
+          "bn": "যে তালিকা আয়াতে নেই"
+        },
+        "p": [
+          {
+            "en": "The verse calls the present mal, wealth, and hadiyya, a gift, and lists nothing. The commentaries try to fill the gap. Ibn Kathir relays from several commentators, early scholars among them, that it was a great gift of gold and jewels, and himself judges the report of golden vessels to be correct. Around this grew stories of disguises and riddles, sent to find out whether he was a prophet. They are named here only as a topic, and nothing is built on them, because of what Ibn Kathir says next.",
+            "bn": "আয়াত উপহারটাকে বলে মাল, মানে সম্পদ, আর হাদিয়্যা, মানে উপঢৌকন। কোনো তালিকা দেয় না। তাফসীরগুলো সেই ফাঁক ভরতে চেয়েছে। ইবন কাসীর একাধিক তাফসীরকার থেকে জানান, যাঁদের মধ্যে পূর্বসূরিরাও আছেন, তা ছিল সোনা আর মণিমুক্তার বিরাট উপহার। তিনি নিজে সোনার পাত্রের বর্ণনাটিকেই সঠিক মনে করেন। এর চারপাশে গড়ে উঠেছে ছদ্মবেশ আর ধাঁধার নানা গল্প। সেগুলো নাকি পাঠানো হয়েছিল তিনি নবী কি না তা পরখ করতে। এখানে গল্পগুলোর শুধু বিষয়টুকু বলা হলো, এগুলোর উপর কিছুই দাঁড় করানো হয়নি। কেন, তা ইবন কাসীরের পরের কথাতেই আছে।"
+          },
+          {
+            "en": "He says: Allah knows best whether that happened or not, and most of it is taken from the Isra'iliyyat, reports traced to the Children of Israel. Then he gives what seems to him most apparent: Sulayman (AS) did not look at what they had brought at all, paid it no attention, and turned away from it. That is Ibn Kathir's reading, not a statement of the verse. As-Sa'di puts a near thought in the king's own voice: it has no place with me, and I am not glad of it.",
+            "bn": "তিনি বলেন, এসব ঘটেছিল কি না আল্লাহই ভালো জানেন, আর এর বেশির ভাগই ইসরাঈলিয়্যাত থেকে নেওয়া, অর্থাৎ বনী ইসরাঈলের সূত্রে আসা বর্ণনা। এরপর যা তাঁর কাছে বেশি স্পষ্ট মনে হয়, তা জানান: তারা যা এনেছিল, সুলাইমান (আঃ) সেদিকে তাকানইনি, গুরুত্বও দেননি, মুখ ফিরিয়ে নিয়েছেন। এ হলো ইবন কাসীরের ব্যাখ্যা, আয়াতের নিজের বক্তব্য নয়। সা'দী কাছাকাছি কথাই রাখেন সুলাইমান (আঃ)-এর মুখে: আমার কাছে এর কোনো কদর নেই, এতে আমি খুশিও নই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Gift Goes on the Scale",
+          "bn": "পাল্লায় উঠল কোন দান"
+        },
+        "p": [
+          {
+            "en": "Fa-ma ataniya Llahu khayrun mimma atakum: what Allah has given me is better than what He has given you. The verse does not say what that is, and the commentators do not name the same things. At-Tabari: of wealth and the world, He has given me more than He gave you, and better. Ibn Kathir: kingship, wealth and hosts. Al-Muyassar: prophethood, kingship and abundant wealth. Al-Qurtubi: Islam, kingship and prophethood. Al-Baghawi: prophethood, religion, wisdom and kingship.",
+            "bn": "ফামা আতানিয়াল্লাহু খাইরুম মিম্মা আতাকুম: আল্লাহ আমাকে যা দিয়েছেন, তা তোমাদের যা দিয়েছেন তার চেয়ে উত্তম। সেই জিনিসটা কী, আয়াত তা বলে না। তাফসীরকারেরাও সবাই একই জিনিসের নাম নেন না। তাবারী: সম্পদ ও দুনিয়ার যা কিছু তিনি আমাকে দিয়েছেন, তা তোমাদের দেওয়া জিনিসের চেয়ে বেশি এবং ভালো। ইবন কাসীর: রাজত্ব, সম্পদ ও সেনাদল। মুয়াসসার: নবুওয়াত, রাজত্ব ও প্রচুর সম্পদ। কুরতুবী: ইসলাম, রাজত্ব ও নবুওয়াত। বাগাভী: নবুওয়াত, দ্বীন, হিকমত ও রাজত্ব।"
+          },
+          {
+            "en": "Set side by side, the lists seem to us to do two different things. In at-Tabari's reading, and largely in Ibn Kathir's, the comparison stays on the ground the envoys chose. They had offered riches, and he answers that he has more of that very thing. The gift is simply not needed. In al-Qurtubi's list and al-Baghawi's, kingship stays but wealth is not named at all. Something of another kind goes on the scale, faith and prophethood, and against that no quantity of gold has any weight.",
+            "bn": "তালিকাগুলো পাশাপাশি রাখলে আমাদের মনে হয়, এগুলো দুই রকম কাজ করছে। তাবারীর ব্যাখ্যায়, আর অনেকটা ইবন কাসীরের ব্যাখ্যাতেও, তুলনাটা হয় দূতদের বেছে নেওয়া মাঠেই। তারা এনেছিল সম্পদ, আর তিনি বলছেন সে জিনিস তাঁর কাছে আরও বেশি আছে। উপহারটার তাই কোনো দরকারই নেই। কুরতুবী আর বাগাভীর তালিকায় রাজত্ব আছে, কিন্তু সম্পদের নামই নেই। সেখানে পাল্লায় ওঠে অন্য জাতের জিনিস, দ্বীন ও নবুওয়াত। তার বিপরীতে যত সোনাই রাখা হোক, কোনো ওজন হয় না।"
+          },
+          {
+            "en": "Al-Muyassar keeps both kinds together, and al-Baghawi, explaining the end of the verse, does so too: Allah has established me in this world and given me of it what He gave no one else, and with that has honoured me with religion and prophethood. There is no need to choose between them here. On the first reading the offer has nothing to add to him; on the second it has nothing he would take in exchange. A reader with no kingdom can still use the second. Whoever has been given faith already holds something that presents do not increase.",
+            "bn": "মুয়াসসার দুই রকম জিনিসকে একসঙ্গেই রাখেন। আয়াতের শেষাংশ বোঝাতে গিয়ে বাগাভীও তা-ই করেন: আল্লাহ আমাকে দুনিয়ায় প্রতিষ্ঠা দিয়েছেন, এর এমন কিছু দিয়েছেন যা আর কাউকে দেননি, তার উপর দ্বীন ও নবুওয়াত দিয়ে সম্মানিত করেছেন। এখানে কোনো একটিকে বেছে নেওয়ার দরকার নেই। প্রথম ব্যাখ্যায় এ উপহার তাঁর কিছুই বাড়াতে পারে না। দ্বিতীয় ব্যাখ্যায় এতে এমন কিছু নেই, যা তিনি বদলে নেবেন। যে পাঠকের কোনো রাজ্য নেই, দ্বিতীয়টি তাঁরও কাজে লাগে। যাঁকে ঈমান দেওয়া হয়েছে, তাঁর হাতে এমন কিছু আছে যা উপহারে বাড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Giver, Two Receivers",
+          "bn": "দাতা এক, গ্রহীতা দুই"
+        },
+        "p": [
+          {
+            "en": "He does not say that what he owns is better than what they own. The clause has one Giver and one verb, used twice: He gave me, and He gave you. At-Tabari's paraphrase keeps it so: Allah has given me more than He gave you of it, and better. So the riches of Sheba, the present in the envoys' hands included, are traced to Allah in the same breath as his own kingdom. This is an acknowledgement and no boast, in keeping with al-Muyassar's remark that he was speaking of Allah's favours, and it leaves the other side their share in it.",
+            "bn": "তিনি বলছেন না যে আমার যা আছে তা তোমাদের জিনিসের চেয়ে ভালো। বাক্যে দাতা একজনই, আর দেওয়ার কথাটা এসেছে দুবার: তিনি আমাকে দিয়েছেন, তিনি তোমাদের দিয়েছেন। তাবারীর ব্যাখ্যাতেও তা-ই থাকে: আল্লাহ তোমাদের যতটা দিয়েছেন, আমাকে দিয়েছেন তার চেয়ে বেশি এবং ভালো। ফলে সাবার ধনদৌলত, এমনকি দূতদের হাতের উপহারটুকুও, আল্লাহর দান বলেই ধরা হলো, ঠিক তাঁর নিজের রাজ্যের মতো। এ অহংকার নয়, স্বীকৃতি। তিনি আল্লাহর নিয়ামতের কথা বলছিলেন, মুয়াসসারের এ মন্তব্যের সঙ্গেও তা মেলে। সে স্বীকৃতিতে অপর পক্ষের প্রাপ্তিটুকুও বাদ পড়েনি।"
+          },
+          {
+            "en": "The surah has been using this Arabic verb for some time. We gave Dawud and Sulayman knowledge, says 27:15. We have been given of everything, says Sulayman (AS) in 27:16. She has been given of everything, says the hoopoe of the queen in 27:23. Here the two givings meet face to face. He will trace the next wonder the same way in 27:40: this is from the favour of my Lord. Qarun, in 28:78, uses the verb and bends it towards himself: I was given it only because of knowledge I have. These links lie in the Qur'an's own wording; the commentaries read here do not draw them.",
+            "bn": "দেওয়ার এই আরবি ক্রিয়াটি সূরায় আগে থেকেই ঘুরেফিরে আসছে। ২৭:১৫ বলে, আমি দাউদ ও সুলাইমানকে জ্ঞান দিয়েছি। ২৭:১৬-তে সুলাইমান (আঃ) বলেন, আমাদের সব কিছু থেকে দেওয়া হয়েছে। ২৭:২৩-এ রানি সম্পর্কে হুদহুদ বলে, তাকে সব কিছু থেকে দেওয়া হয়েছে। এখানে এসে দুই পাওয়া মুখোমুখি দাঁড়ায়। ২৭:৪০-এ পরের বিস্ময়টিকেও তিনি একইভাবে দেখবেন: এ আমার রবের অনুগ্রহ। ২৮:৭৮-এ কারুনও এই ক্রিয়াটি বলে, কিন্তু ঘুরিয়ে নেয় নিজের দিকে: আমার জ্ঞানের কারণেই তো এসব আমাকে দেওয়া হয়েছে। এই যোগসূত্রগুলো কুরআনের নিজের শব্দে আছে, এখানে পড়া তাফসীরগুলো তা টানেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Gladness Is This?",
+          "bn": "খুশিটা আসলে কার"
+        },
+        "p": [
+          {
+            "en": "Bal antum bi-hadiyyatikum tafrahun: rather, it is you who rejoice in your gift. A gift has a giver and a receiver, so on which side is the gladness? At-Tabari and al-Muyassar: you are glad of the gifts that are given to you. Al-Baghawi: you are glad to give gifts to one another. Ibn Kathir turns from gladness to what it does: you are the ones who yield to gifts and presents. The first pictures the pleasure of receiving, the second a circle of exchange, the third a weakness, since whoever yields to gifts can be led by them.",
+            "bn": "বাল আনতুম বিহাদিয়্যাতিকুম তাফরাহূন: বরং তোমরাই তোমাদের উপঢৌকন নিয়ে খুশি হও। উপহারে দুই পক্ষ থাকে, একজন দেয়, একজন নেয়। খুশিটা তাহলে কোন পক্ষের? তাবারী ও মুয়াসসার: তোমাদের যে উপহার দেওয়া হয়, তাতে তোমরা খুশি হও। বাগাভী: একে অন্যকে উপহার দিয়ে তোমরা খুশি হও। ইবন কাসীর দেখেন সেই খুশির ফল: উপহার আর দামি জিনিসের কাছে তোমরাই নত হয়ে যাও। প্রথম ছবিটি পাওয়ার আনন্দের, দ্বিতীয়টি দেওয়া-নেওয়ার চক্রের, তৃতীয়টি দুর্বলতার। কারণ উপহারে যে নত হয়, উপহার দিয়েই তাকে চালানো যায়।"
+          },
+          {
+            "en": "On the cause the commentators stand closer together. At-Tabari, al-Qurtubi, al-Baghawi and al-Muyassar all say that they were people of mufakhara and mukathara in this world: of boasting, and of competing to have more. As-Sa'di gives two causes: their love of the world, and how little they held beside what Allah had given him. The sentence speaks of a people and their way with wealth. Why the queen chose to send a gift is another matter, a careful test, told at 27:34. If we may add a reading of our own, his answer returns the present and, with it, the habit of measuring by wealth.",
+            "bn": "কারণ নিয়ে তাফসীরকারেরা অনেকটা কাছাকাছি। তাবারী, কুরতুবী, বাগাভী ও মুয়াসসার চারজনই বলেন, তারা ছিল দুনিয়ার ব্যাপারে মুফাখারা আর মুকাসারার মানুষ। মানে, বড়াই করা আর কার বেশি আছে তা নিয়ে পাল্লা দেওয়া। সা'দী দুটি কারণ দেন: দুনিয়ার প্রতি তাদের ভালোবাসা, আর আল্লাহ সুলাইমান (আঃ)-কে যা দিয়েছেন তার তুলনায় তাদের হাতে কত অল্প ছিল। বাক্যটি বলছে একটা জাতির কথা, সম্পদকে তারা কীভাবে দেখত সেই কথা। রানি কেন উপহার পাঠানোর পথ বেছে নিলেন, সেটা আলাদা কথা। তা ছিল সাবধানে যাচাই করা, আর সে আলোচনা আছে ২৭:৩৪-এ। আমাদের নিজেদের একটা ভাবনা যোগ করা যায়: তাঁর জবাব উপহারটা ফিরিয়ে দেয়, আর তার সঙ্গে ফিরিয়ে দেয় সম্পদ দিয়ে সবকিছু মাপার অভ্যাসটাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Did Make Him Glad",
+          "bn": "তিনি খুশি হলেন কীসে"
+        },
+        "p": [
+          {
+            "en": "Why was he not glad? The commentators let him explain, and each explanation comes back to Allah. This world and its wealth are not what I need, at-Tabari has him say, for Allah has established me in it and given me what He gave to no one. Al-Qurtubi is shorter: so I do not rejoice in wealth. As-Sa'di: Allah has made me free of need of it and multiplied His favours on me. This is not the coldness of a man who looks down on things. His hands were already full, and he knew who had filled them.",
+            "bn": "তিনি খুশি হলেন না কেন? তাফসীরকারেরা জবাবটা তাঁর মুখেই দেন, আর প্রতিটি জবাব ফিরে যায় আল্লাহর দিকে। তাবারীর ভাষায় তিনি বলেন, দুনিয়া আর তার সম্পদ আমার প্রয়োজন নয়। আল্লাহ আমাকে এতে প্রতিষ্ঠা দিয়েছেন, এমন কিছুর মালিক করেছেন যা আর কাউকে করেননি। কুরতুবী আরও সংক্ষেপে: তাই আমি সম্পদে খুশি হই না। সা'দী: আল্লাহ আমাকে এর মুখাপেক্ষী রাখেননি, আমার উপর নিয়ামত বাড়িয়ে দিয়েছেন। এ কোনো তাচ্ছিল্য করা মানুষের শীতলতা নয়। তাঁর হাত আগে থেকেই ভরা ছিল, আর কে তা ভরে দিয়েছেন, তিনি জানতেন।"
+          },
+          {
+            "en": "Gladness itself is not the fault. The Qur'an blames it in 28:76 and promises it to the believers in 30:4. The reflection on 28:76 sets out the difference, and the one on 30:5 says what that promised joy rests on. What is added here is a likeness of wording, and the link is ours. In 57:23 people are told not to exult in ma atakum, what He has given you, words this verse has too. In 10:58 they are told to rejoice in Allah's bounty and mercy, for that is better than what they gather. Better and rejoice are the two words on which this reply turns.",
+            "bn": "খুশি হওয়াটাই দোষের নয়। ২৮:৭৬-এ কুরআন এক ধরনের খুশির নিন্দা করে, আবার ৩০:৪-এ মুমিনদের খুশির সুসংবাদ দেয়। পার্থক্যটা কোথায়, ২৮:৭৬-এর আলোচনায় তা আছে। আর সেই সুসংবাদের খুশি কীসের উপর দাঁড়িয়ে, তা আছে ৩০:৫-এর আলোচনায়। এখানে যোগ করার আছে শুধু শব্দের একটা মিল, আর মিলটা আমাদেরই টানা। ৫৭:২৩-এ মানুষকে বলা হয়েছে মা আতাকুম, অর্থাৎ তিনি তোমাদের যা দিয়েছেন, তা নিয়ে উল্লাস না করতে। এ আয়াতেও সেই শব্দ আছে। আর ১০:৫৮-তে বলা হয়েছে আল্লাহর অনুগ্রহ ও রহমত নিয়ে খুশি হতে, কারণ মানুষ যা জমা করে তার চেয়ে তা উত্তম। 'উত্তম' আর 'খুশি', এ দুটি শব্দের উপরেই সুলাইমান (আঃ)-এর জবাব দাঁড়িয়ে আছে।"
+          },
+          {
+            "en": "And he was not a man without gladness. Ibn Kathir, continuing the story under 27:37, says that when Sulayman (AS) was certain that they were coming to him, he rejoiced. The king who took no pleasure in their treasure was happy at the news of their journey. If we set the two moments side by side, as a reflection of our own, the refusal reads differently. It keeps the place open for what his letter had asked of them.",
+            "bn": "তিনি খুশি হতে জানতেন না, এমন নয়। ২৭:৩৭-এর আলোচনায় কাহিনিটি এগিয়ে নিতে গিয়ে ইবন কাসীর বলেন, তারা তাঁর কাছে আসছে, এ কথা নিশ্চিত জেনে সুলাইমান (আঃ) আনন্দিত হয়েছিলেন। তাদের ধনরত্নে যিনি কোনো আনন্দ পাননি, তাদের আসার খবরে তিনিই খুশি হলেন। দুটি মুহূর্তকে পাশাপাশি রাখাটা আমাদের নিজেদের ভাবনা। তখন প্রত্যাখ্যানটাকে অন্য রকম লাগে। চিঠিতে তিনি তাদের কাছে যা চেয়েছিলেন, এ যেন তারই জায়গা খালি রাখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Lesson in Contempt",
+          "bn": "এ শিক্ষা তাচ্ছিল্যের নয়"
+        },
+        "p": [
+          {
+            "en": "None of this teaches scorn for presents. The commentaries read here attach no sound hadith to the words of this verse; the reports Ma'arif al-Qur'an brings about accepting gifts from non-Muslims are taken up at 27:37. A general narration, not attached to this verse, is in Sahih al-Bukhari (2585) from 'A'isha (RA): the Prophet ﷺ accepted gifts and gave something in return. Its wording is given in the reflection on 12:62. What went back to Sheba, as as-Sa'di's words suggest, had come in the place of an answer, not as a simple kindness between people.",
+            "bn": "এর কোনোটিই উপহারকে তাচ্ছিল্য করতে শেখায় না। এখানে পড়া তাফসীরগুলো এ আয়াতের শব্দের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। অমুসলিমদের উপহার নেওয়া নিয়ে মাআরিফুল কুরআন যেসব বর্ণনা আনে, তার আলোচনা আছে ২৭:৩৭-এ। এ আয়াতের সঙ্গে যুক্ত নয়, এমন একটি সাধারণ বর্ণনা আছে সহীহ বুখারীতে (২৫৮৫), আয়েশা (রাঃ) থেকে: নবী ﷺ হাদিয়া নিতেন এবং বিনিময়ে কিছু দিতেন। মূল ভাষ্যটি ১২:৬২-এর আলোচনায় দেওয়া আছে। সা'দীর কথা থেকে বোঝা যায়, সাবায় যা ফেরত গেল তা এসেছিল জবাবের জায়গায়, মানুষে মানুষে সাধারণ আন্তরিকতার উপহার হিসেবে নয়।"
+          },
+          {
+            "en": "Nor does it hand anyone a verdict on other people. The verse reports what one prophet said to the envoys of one queen, about her people as they stood at that moment, and the same story ends with the queen's own words of surrender to Allah (27:44). It describes what the text describes and licenses nothing against any living person, people or community. It is no warrant for sneering at someone who has less, or at someone made happy by a small present.",
+            "bn": "অন্য মানুষের উপর রায় দেওয়ার অধিকারও এ আয়াত কাউকে দেয় না। একজন নবী এক রানির দূতদের কী বলেছিলেন, আয়াতটি শুধু তা-ই জানায়। কথাটা ছিল সেই মুহূর্তের সাবাবাসীকে নিয়ে। আর একই কাহিনি শেষ হয় রানির নিজের মুখে, আল্লাহর কাছে আত্মসমর্পণের কথায় (২৭:৪৪)। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। আজকের কোনো ব্যক্তি, জাতি বা সম্প্রদায়ের বিরুদ্ধে কিছুর অনুমতি দেয় না। যার কম আছে তাকে, কিংবা ছোট উপহারে যে খুশি হয় তাকে বিদ্রূপ করার দলিলও এটি নয়।"
+          },
+          {
+            "en": "What it leaves with a reader is a pair of questions for the moment something attractive is held out. What is this meant to stand in for? And what has Allah already given me that it cannot improve? An offer, a favour or a word of praise may be perfectly clean, and then it can be taken with thanks. But when it comes in exchange for silence, or for leaving a duty undone, this verse shows where to begin: name the Giver first, and then see how much the offer still weighs.",
+            "bn": "পাঠকের জন্য এখানে রয়ে যায় দুটি প্রশ্ন, লোভনীয় কিছু সামনে এলে যা মনে করার মতো। এটা কীসের বদলে দেওয়া হচ্ছে? আর আল্লাহ আমাকে আগেই এমন কী দিয়েছেন, যা এতে আর বাড়বে না? কোনো প্রস্তাব, সুবিধা বা প্রশংসা একেবারে নির্দোষ হতে পারে। তখন শুকরিয়া জানিয়ে তা নেওয়া যায়। কিন্তু তা যদি আসে চুপ থাকার বিনিময়ে, কিংবা কোনো দায়িত্ব ফেলে রাখার দাম হিসেবে, তবে কোথা থেকে শুরু করতে হয় আয়াতটি তা দেখিয়ে দেয়। আগে দাতার নাম নিন। তারপর দেখুন, প্রস্তাবটার আর কতটুকু ওজন থাকে।"
+          }
+        ]
+      }
+    ]
+  },
   "27:37": {
     "sections": [
       {

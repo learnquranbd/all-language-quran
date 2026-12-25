@@ -63793,6 +63793,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah judges with full knowledge, and all of it is in a Book. Put down the quarrel you keep replaying, and be honest about your own part in it.",
     "lessonBn": "আল্লাহ ফয়সালা করেন সব জেনে, আর সবকিছু এক কিতাবে লেখা আছে। যে ঝগড়া মনে মনে বারবার চালান, তা নামিয়ে রাখুন, আর তাতে নিজের ভাগটুকু সৎভাবে মেনে নিন।"
+  },
+  "27:36": {
+    "reflectionEn": "The envoys arrive with wealth, and Sulayman (AS) answers them with a question: do you supply me with wealth? What Allah has given me is better than what He has given you. He does not haggle over what the gift is worth. He remembers who gave him everything he has, and in the same breath he names the Giver of theirs. The present had been sent in place of an answer, and he will not be glad of it. I know the pull of such moments: a favour, a compliment, an offer that arrives just when I ought to say something true. What would I lose if I said no? And what have I already been given that no parcel could improve?",
+    "reflectionBn": "দূতেরা এল ধনসম্পদ নিয়ে। সুলাইমান (আঃ) জবাব দিলেন প্রশ্ন দিয়ে: তোমরা কি আমাকে সম্পদ দিয়ে সাহায্য করছ? আল্লাহ আমাকে যা দিয়েছেন, তা তোমাদের যা দিয়েছেন তার চেয়ে উত্তম। উপহারের দাম নিয়ে তিনি দরকষাকষি করেন না। তাঁর মনে আছে, নিজের যা কিছু আছে তা কে দিয়েছেন। একই নিঃশ্বাসে তিনি বলে দেন, তাদের সম্পদের দাতাও তিনিই। যেখানে একটা জবাব আসার কথা ছিল, সেখানে এসেছে উপহার, তাই তিনি তাতে খুশি হন না। এমন মুহূর্তের টান আমি চিনি। ঠিক যখন একটা সত্য কথা বলা দরকার, তখনই এসে হাজির হয় কোনো সুবিধা, প্রশংসা বা প্রস্তাব। না বললে আমার কী হারাবে? আর এমন কী আমি আগেই পেয়ে গেছি, যা কোনো উপহারে আর বাড়ে না?",
+    "pointsEn": [
+      "The last time something attractive was offered to me, did I ask what it was meant to stand in for?",
+      "When I speak of what I have, do I say that Allah gave it, or only that it is mine?",
+      "What kind of gift makes me happiest, and what does that tell me about what I love?",
+      "Do I owe someone an honest answer while I keep sending them something pleasant instead?",
+      "What has Allah given me that I would not trade for any sum, and when did I last thank Him for it?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন লোভনীয় কিছু আমার সামনে এল, আমি কি ভেবেছিলাম এটা কীসের বদলে দেওয়া হচ্ছে?",
+      "নিজের যা আছে তার কথা বলার সময় আমি কি বলি আল্লাহ দিয়েছেন, নাকি শুধু বলি এটা আমার?",
+      "কোন ধরনের উপহারে আমি সবচেয়ে খুশি হই? আমি আসলে কী ভালোবাসি, তা কি সেখান থেকে ধরা পড়ে?",
+      "কারও কি আমার কাছে একটা সৎ জবাব পাওনা রয়ে গেছে, অথচ জবাবের বদলে আমি তাকে মন-ভোলানো কিছু পাঠিয়ে যাচ্ছি?",
+      "আল্লাহ আমাকে এমন কী দিয়েছেন, যা আমি কোনো অঙ্কের টাকাতেই বদলাব না? তার জন্য শেষ কবে তাঁর শোকর করেছি?"
+    ],
+    "lessonEn": "Before you are won over by what people offer, remember what Allah has already given you, and let no present stand in for a true answer.",
+    "lessonBn": "মানুষের দেওয়া কিছুতে মন গলে যাওয়ার আগে মনে করুন আল্লাহ আপনাকে আগেই কী দিয়েছেন, আর সত্য জবাবের জায়গায় কোনো উপহারকে বসতে দেবেন না।"
   }
 };
 
