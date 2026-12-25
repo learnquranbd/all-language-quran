@@ -6911,6 +6911,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:67": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Order Between Two Rebukes",
+          "bn": "দুই ভর্ৎসনার মাঝে এক আদেশ"
+        },
+        "p": [
+          {
+            "en": "Ya ayyuha r-rasulu balligh ma unzila ilayka min rabbik: O Messenger, convey what has been sent down to you from your Lord. The verse has 24 Arabic words and four parts: a command, a condition, a promise and a closing sentence about guidance. Before it, 5:66 tells what the People of the Book would have received had they upheld what was sent down to them. After it, 5:68 gives the Messenger ﷺ the next sentence he must say to them. That page reads the sentence; this one stays with the order to speak.",
+            "bn": "ইয়া আইয়ুহার রাসূলু বাল্লিগ মা উনযিলা ইলাইকা মির রাব্বিক: হে রাসূল, তোমার রবের কাছ থেকে তোমার প্রতি যা নাযিল হয়েছে, তা পৌঁছে দাও। আয়াতটিতে ২৪টি আরবি শব্দ আর চারটি অংশ: একটি আদেশ, একটি শর্ত, একটি ওয়াদা, আর শেষে হিদায়াত নিয়ে একটি বাক্য। এর আগে ৫:৬৬ বলেছে, আহলে কিতাব তাদের প্রতি নাযিল হওয়া কিতাব কায়েম করলে কী পেত। এর পরে ৫:৬৮ রাসূল ﷺ-এর মুখে তুলে দেয় তাদের উদ্দেশে বলার পরের কথাটি। সেই কথা পড়া হয়েছে ওই পাতায়। এ পাতা থাকছে বলার আদেশটুকু নিয়ে।"
+          },
+          {
+            "en": "Ibn Kathir begins with the form of address: Allah speaks to His servant and Messenger Muhammad ﷺ by the name of messengership, and orders him to convey all that He sent him with. The other verse that calls him by this title is 5:41, and its page reads the address there. As-Sa'di calls this the greatest and most exalted of commands. Ma'arif al-Qur'an adds that whether someone likes the message or dislikes it, accepts it or rejects it, he is to deliver all of it without hesitation.",
+            "bn": "ইবন কাসীর শুরু করেন সম্বোধন দিয়ে। আল্লাহ তাঁর বান্দা ও রাসূল মুহাম্মাদ ﷺ-কে ডাকছেন রিসালাতের নামে, আর আদেশ দিচ্ছেন যা কিছু দিয়ে তাঁকে পাঠিয়েছেন তার সবটুকু পৌঁছে দিতে। এই নামে ডাকা অন্য আয়াতটি ৫:৪১, ডাকটির কথা সেখানকার পাতায় আছে। সা'দীর ভাষায়, এ হলো সবচেয়ে বড় ও সবচেয়ে মহান আদেশ। মাআরিফুল কুরআন যোগ করে, কারও ভালো লাগুক বা না লাগুক, কেউ মানুক বা না মানুক, কোনো দ্বিধা ছাড়া সবটাই তাঁকে পৌঁছে দিতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Everything, or One Matter Named",
+          "bn": "সবকিছু, নাকি বিশেষ একটি বিষয়"
+        },
+        "p": [
+          {
+            "en": "What exactly is he to convey? The widest answer is that of Ibn 'Abbas (RA), as al-Qurtubi gives it: convey all of what was sent down to you from your Lord. Al-Qurtubi lists narrower views and then says that the general sense is the sound view. As-Sa'di shows how much it covers: everything the community received from the Prophet ﷺ, beliefs, deeds, sayings, the rulings of the Shari'ah and what Allah asks of His servants. On this reading the order is as wide as the mission itself.",
+            "bn": "ঠিক কী পৌঁছে দিতে হবে? সবচেয়ে ব্যাপক উত্তরটি ইবন আব্বাস (রাঃ)-এর, কুরতুবী যেমন এনেছেন: তোমার রবের কাছ থেকে তোমার প্রতি যা নাযিল হয়েছে, তার সবটুকু পৌঁছে দাও। কুরতুবী কয়েকটি সংকীর্ণ মতও উল্লেখ করেন, তারপর বলেন, ব্যাপক অর্থটিই সঠিক। এর ভেতরে কতটা ধরে, সা'দী তা দেখান: উম্মত নবী ﷺ-এর কাছ থেকে যা কিছু পেয়েছে, আকীদা, আমল, কথা, শরীআতের বিধান, আর বান্দার কাছে আল্লাহ যা চান। এভাবে পড়লে আদেশটি গোটা রিসালাতের মতোই বিস্তৃত।"
+          },
+          {
+            "en": "At-Tabari reads the command by its neighbours. The Prophet ﷺ is to deliver to the Jews and Christians whose accounts this surah has told, and to the idolaters besides them, what was sent down about them and what Allah commanded and forbade them. He is not to guard himself against anyone where Allah is concerned, because Allah suffices him against all His creatures. So read, the words must reach the very people they are about.",
+            "bn": "তাবারী আদেশটি পড়েন আশপাশের আয়াতের আলোয়। এ সূরায় যেসব ইহুদি ও খ্রিস্টানের বৃত্তান্ত এসেছে তাদের কাছে, আর তাদের বাইরের মুশরিকদের কাছে নবী ﷺ-কে পৌঁছে দিতে হবে তাদের ব্যাপারে যা নাযিল হয়েছে, আর আল্লাহ তাদের যা আদেশ ও নিষেধ করেছেন। আল্লাহর ব্যাপারে তিনি কারও কাছ থেকে নিজেকে বাঁচিয়ে চলবেন না, কারণ সৃষ্টির প্রত্যেকের বিপরীতে আল্লাহই তাঁর জন্য যথেষ্ট। এভাবে পড়লে কথাগুলো যাদের নিয়ে, পৌঁছাতে হবে তাদেরই কাছে।"
+          },
+          {
+            "en": "Other views come in al-Qurtubi and al-Baghawi under the words 'it is said'. One puts the weight on manner: make the conveying open. Al-Baghawi sets beside it 15:94, proclaim what you are commanded. Another names a subject: convey what came about Zaynab bint Jahsh (RA), the matter told in 33:37. A third, which al-Baghawi adds, is the rulings on stoning and retaliation. He chooses none of them. Each names something that already lies inside the general sense.",
+            "bn": "কুরতুবী ও বাগাভী আরও কিছু মত আনেন 'বলা হয়' কথাটি দিয়ে। একটি মত জোর দেয় ধরনের উপর: পৌঁছানোর কাজটা প্রকাশ্যে করো। বাগাভী এর পাশে রাখেন ১৫:৯৪: তোমাকে যা আদেশ করা হয়েছে, তা প্রকাশ্যে ঘোষণা করো। আরেকটি মত একটি বিষয়ের নাম নেয়: যায়নাব বিনতে জাহশ (রাঃ)-এর ব্যাপারে যা এসেছে তা পৌঁছে দাও, যে ঘটনা ৩৩:৩৭ আয়াতে আছে। তৃতীয় একটি মত বাগাভী যোগ করেন: রজম ও কিসাসের বিধান। এর কোনোটিকে তিনি বেছে নেন না। প্রতিটি যা বলছে, তা ব্যাপক অর্থটির ভেতরেই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Even One Verse Were Hidden",
+          "bn": "একটি আয়াতও যদি গোপন থাকত"
+        },
+        "p": [
+          {
+            "en": "Wa in lam taf'al fa-ma ballaghta risalatah: and if you do not, you have not conveyed His message. At-Tabari carries the explanation of Ibn 'Abbas (RA), through 'Ali ibn Abi Talha: if you conceal one verse of what was sent down to you from your Lord, you have not conveyed My messages. In his own words at-Tabari says that leaving out anything, however little, would be as grave as conveying nothing at all. Al-Baghawi agrees: the fault of leaving part undelivered is like the fault of leaving the whole.",
+            "bn": "ওয়া ইল্লাম তাফআল ফামা বাল্লাগতা রিসালাতাহ: আর যদি তা না করো, তবে তুমি তাঁর বার্তা পৌঁছালে না। আলী ইবন আবী তালহার সূত্রে তাবারী ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা আনেন: তোমার রবের কাছ থেকে নাযিল হওয়া একটি আয়াতও যদি গোপন করো, তবে তুমি আমার বার্তাগুলো পৌঁছালে না। তাবারী নিজের ভাষায় বলেন, যত সামান্যই হোক, কিছু বাদ রাখা কিছুই না পৌঁছানোর মতোই গুরুতর হতো। বাগাভীও একমত: এক অংশ না পৌঁছানোর দোষ পুরোটা না পৌঁছানোর দোষের মতোই।"
+          },
+          {
+            "en": "Why should a part weigh as much as the whole? Al-Baghawi answers from 4:150 and 4:151, about people who say, we believe in some and disbelieve in some, and want a path in between. The part they reject, he explains, undoes the part they accept. In this light revelation is one trust, and a trust handed over with a piece removed has not been handed over.",
+            "bn": "অংশের ওজন পুরোটার সমান হবে কেন? বাগাভী উত্তর দেন ৪:১৫০ ও ৪:১৫১ থেকে। সেখানে এমন লোকের কথা আছে, যারা বলে, আমরা কিছু মানি আর কিছু মানি না, আর এর মাঝামাঝি একটা পথ ধরতে চায়। তিনি বুঝিয়ে দেন, যে অংশ তারা অস্বীকার করে, তা তাদের মেনে নেওয়া অংশটাকেও নষ্ট করে দেয়। এ আলোয় ওহী একটাই আমানত। একটা টুকরো সরিয়ে রেখে আমানত বুঝিয়ে দিলে তা আর বুঝিয়ে দেওয়া হয় না।"
+          },
+          {
+            "en": "The last word is recited in two ways. The reciters of Madinah read it in the plural, His messages; others read the singular, His message. Al-Qurtubi quotes an-Nahhas: both readings are good, and the plural is clearer, because revelation came down to the Messenger ﷺ bit by bit and he would then make it plain. The singular can carry abundance too, he says, as the single word favour does in 'if you count the favour of Allah, you could not number it', the wording of 14:34 and 16:18.",
+            "bn": "শেষ শব্দটি দুভাবে পড়া হয়। মদীনার কারীরা পড়েন বহুবচনে, তাঁর বার্তাগুলো। অন্যরা পড়েন একবচনে, তাঁর বার্তা। কুরতুবী নাহহাসের কথা উদ্ধৃত করেন: দুই পাঠই সুন্দর, তবে বহুবচনটি বেশি স্পষ্ট। কারণ রাসূল ﷺ-এর উপর ওহী নামত অল্প অল্প করে, তারপর তিনি তা খুলে বুঝিয়ে দিতেন। তাঁর মতে একবচনেও প্রাচুর্যের অর্থ থাকে। যেমন 'আল্লাহর নিয়ামত গুনতে গেলে গুনে শেষ করতে পারবে না' কথাটিতে নিয়ামত শব্দটি একবচন, যা ১৪:৩৪ ও ১৬:১৮ আয়াতের ভাষা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Conveyed It Whole",
+          "bn": "তিনি পুরোটাই পৌঁছে দিয়েছেন"
+        },
+        "p": [
+          {
+            "en": "'If you do not' is a condition, not a report that anything was left undone. The commentators turn at once to what happened. Ibn Kathir: he complied with the command and carried it out in the most complete way. Al-Muyassar: he conveyed his Lord's message in full. Al-Qurtubi: Allah knew of His Prophet ﷺ that he conceals nothing of His revelation. As-Sa'di names the means: he conveyed by word, by deed, by his letters and by his envoys, and taught the unlettered until they became scholars devoted to their Lord.",
+            "bn": "'যদি তা না করো' কথাটি একটা শর্ত, কিছু বাদ পড়েছিল এমন খবর নয়। আসলে কী হয়েছিল, তাফসীরকারেরা সঙ্গে সঙ্গেই তা বলেন। ইবন কাসীর: তিনি আদেশ মেনেছেন এবং সবচেয়ে পূর্ণভাবে তা পালন করেছেন। মুয়াসসার: তিনি রবের বার্তা পুরোপুরি পৌঁছে দিয়েছেন। কুরতুবী: আল্লাহ তো জানেনই, তাঁর নবী ﷺ ওহীর কিছুই গোপন করেন না। কোন কোন পথে পৌঁছিয়েছেন, সা'দী তা বলে দেন: কথায়, কাজে, চিঠিতে আর দূত পাঠিয়ে। যারা পড়তে জানত না তাদেরও তিনি শিখিয়েছেন, শেষে তারাই হয়ে উঠেছে আল্লাহওয়ালা আলেম।"
+          },
+          {
+            "en": "Under this verse al-Bukhari records (4612) 'A'isha (RA) citing it as proof that the Prophet ﷺ concealed nothing of what was revealed to him; her words are on the page for 11:12. Ibn Kathir adds the witness of the Companions at the Farewell Pilgrimage, quoted from Muslim on the page for 7:61. He also passes on from al-Bukhari a saying of az-Zuhri: \"From Allah is the message, upon the Messenger is the conveying, and upon us is the submission\" (our translation). Of those three shares, the last is still open, and it is ours.",
+            "bn": "এ আয়াতের অধীনে বুখারী (৪৬১২) এনেছেন, আয়েশা (রাঃ) আয়াতটিকে দলিল হিসেবে পেশ করেন যে নবী ﷺ তাঁর প্রতি নাযিল হওয়া কিছুই গোপন করেননি। তাঁর কথাগুলো আছে ১১:১২-এর পাতায়। ইবন কাসীর যোগ করেন বিদায় হজে সাহাবীদের সাক্ষ্য, যা মুসলিম থেকে ৭:৬১-এর পাতায় উদ্ধৃত হয়েছে। বুখারীর বরাতে তিনি যুহরীর একটি কথাও আনেন: \"বার্তা আল্লাহর পক্ষ থেকে, পৌঁছানো রাসূলের দায়িত্ব, আর মেনে নেওয়া আমাদের দায়িত্ব\" (আমাদের অনুবাদ)। তিনটি ভাগের মধ্যে শেষটি এখনো খোলা, আর সেটা আমাদেরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Cord Around a Waterskin",
+          "bn": "মশকের মুখ বাঁধার রশি"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu ya'simuka mina n-nas: and Allah will protect you from the people. At-Tabari explains the verb as keeping them from reaching you with harm, and traces it to the 'isam of a waterskin, the strap or cord with which it is tied shut. Al-Muyassar puts the promise plainly: Allah is your keeper and your helper against your enemies, so nothing is upon you but to convey.",
+            "bn": "ওয়াল্লাহু ইয়া'সিমুকা মিনান নাস: আর আল্লাহ তোমাকে মানুষের হাত থেকে রক্ষা করবেন। তাবারী ক্রিয়াটির অর্থ করেন, তারা যেন কোনো অনিষ্ট নিয়ে তোমার নাগাল না পায়, আল্লাহ সেভাবে তোমাকে আগলে রাখবেন। শব্দটির মূল তিনি খুঁজে পান মশকের ইসামে, অর্থাৎ যে ফিতা বা রশি দিয়ে মশকের মুখ বাঁধা হয়। মুয়াসসার ওয়াদাটি সহজ কথায় বলে: আল্লাহ তোমার হেফাজতকারী, শত্রুদের বিপরীতে তোমার সাহায্যকারী, তাই তোমার দায়িত্ব শুধু পৌঁছে দেওয়া।"
+          },
+          {
+            "en": "Al-Baghawi raises the question a careful reader will ask. Was his head not wounded, a tooth of his not broken, and was he not hurt in other ways? He gives three answers, each under 'it is said'. The promise is protection from being killed. Or the verse came down after that wound, since Surah al-Ma'idah is among the last of the Qur'an to be revealed. Or Allah singles him out with protection from among the people. He leaves the three side by side. Ma'arif al-Qur'an says only that a casual injury in battle is not contrary to the promise.",
+            "bn": "মনোযোগী পাঠকের মনে যে প্রশ্ন জাগে, বাগাভী সেটাই তোলেন। তাঁর মাথা কি জখম হয়নি, দাঁত কি ভাঙেনি, আরও নানাভাবে কি তিনি কষ্ট পাননি? তিনি তিনটি উত্তর দেন, প্রতিটিই 'বলা হয়' কথাটি দিয়ে। এক, ওয়াদাটি হত্যা থেকে রক্ষার। দুই, আয়াতটি নাযিল হয়েছে ওই জখমের পরে, কারণ সূরা মায়িদা কুরআনের শেষদিকে নাযিল হওয়া অংশের একটি। তিন, মানুষের মধ্য থেকে আল্লাহ তাঁকেই সুরক্ষার জন্য বেছে নিয়েছেন। তিনটিকেই তিনি পাশাপাশি রেখে দেন। মাআরিফুল কুরআন শুধু বলে, যুদ্ধে হঠাৎ পাওয়া আঘাত এ ওয়াদার বিরোধী নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Night Sa'd Came to Guard",
+          "bn": "যে রাতে সা'দ পাহারায় এলেন"
+        },
+        "p": [
+          {
+            "en": "Before the promise there were guards. At-Tabari carries reports from 'Abdullah ibn Shaqiq and Muhammad ibn Ka'b al-Qurazi that the Companions used to guard the Prophet ﷺ until this verse came down. At-Tirmidhi records (3046) a report through 'A'isha (RA) about the end of that guard; he calls it gharib and notes that some transmit it without her name, so only its topic is given here.",
+            "bn": "ওয়াদার আগে পাহারা ছিল। তাবারী আবদুল্লাহ ইবন শাকীক ও মুহাম্মাদ ইবন কা'ব কুরাযী থেকে বর্ণনা আনেন, এ আয়াত নাযিল হওয়া পর্যন্ত সাহাবীরা নবী ﷺ-কে পাহারা দিতেন। সেই পাহারা শেষ হওয়া নিয়ে তিরমিযী (৩০৪৬) আয়েশা (রাঃ)-এর সূত্রে একটি বর্ণনা আনেন। তিনি একে গরীব বলেন, আর জানান যে কেউ কেউ এটি তাঁর নাম ছাড়াই বর্ণনা করেছেন। তাই এখানে শুধু বিষয়টুকু বলা হলো।"
+          },
+          {
+            "en": "Sahih al-Bukhari (2885) shows one such night, from 'A'isha (RA): The Prophet (ﷺ) was vigilant one night and when he reached Medina, he said, \"Would that a pious man from my companions guard me tonight!\" Suddenly we heard the clatter of arms. He said, \"Who is that?\" He (The new comer) replied, \"I am Sa`d bin Abi Waqqas and have come to guard you.\" So, the Prophet (ﷺ) slept (that night). The hadith does not mention this verse, though several commentators bring it here.",
+            "bn": "সহীহ বুখারীতে (২৮৮৫) আয়েশা (রাঃ) থেকে তেমন একটি রাতের কথা আছে: নবী ﷺ এক রাতে জেগে ছিলেন। মদীনায় পৌঁছে তিনি বললেন, \"আমার সাহাবীদের মধ্য থেকে কোনো নেককার মানুষ যদি আজ রাতে আমাকে পাহারা দিত!\" হঠাৎ আমরা অস্ত্রের ঝনঝনানি শুনলাম। তিনি বললেন, \"কে ওখানে?\" আগন্তুক জবাব দিলেন, \"আমি সা'দ ইবন আবী ওয়াক্কাস, আপনাকে পাহারা দিতে এসেছি।\" তখন নবী ﷺ (সে রাতে) ঘুমালেন। হাদীসটিতে এ আয়াতের কথা নেই, তবে কয়েকজন তাফসীরকার একে এখানে এনেছেন।"
+          },
+          {
+            "en": "The guard also bears on the date. Some reports have his uncle Abu Talib sending men to watch over him, which would place the verse in Makkah. Ibn Kathir faults them on this very point and holds the verse Madinan, among the last revealed there; al-Qurtubi too holds it Madinan and cites Sa'd's night as evidence. Ibn Kathir adds that Allah protected him through means He created: at first his uncle's standing among Quraysh, later the Ansar.",
+            "bn": "আয়াত কবে নাযিল হলো, পাহারার বিবরণ সে প্রশ্নেও কাজে লাগে। কিছু বর্ণনায় আছে, চাচা আবু তালিব তাঁকে পাহারা দিতে লোক পাঠাতেন। তা মানলে আয়াতটি মক্কার হয়ে যায়। ইবন কাসীর ঠিক এ কারণেই এগুলোতে আপত্তি তোলেন। তাঁর মতে আয়াতটি মাদানী, সেখানে শেষদিকে নাযিল হওয়া আয়াতগুলোর একটি। কুরতুবীও একে মাদানী বলেন, আর প্রমাণ হিসেবে আনেন সা'দ (রাঃ)-এর সেই রাত। ইবন কাসীর যোগ করেন, আল্লাহ তাঁকে রক্ষা করেছেন নিজেরই সৃষ্টি করা উপায় দিয়ে: শুরুতে কুরাইশের মাঝে তাঁর চাচার মর্যাদা, পরে আনসার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sword Drawn, a Man Unpunished",
+          "bn": "খোলা তলোয়ার, তবু শাস্তি নয়"
+        },
+        "p": [
+          {
+            "en": "What prompted the verse? At-Tabari says the interpreters differed. Some said it came down because of a bedouin who meant to kill the Prophet ﷺ, and Allah kept him from it; this he carries from Muhammad ibn Ka'b al-Qurazi and others. Others connect it with Quraysh, from whom he was now made secure; this he carries from Ibn Jurayj. Al-Qurtubi gives the bedouin's story as the cause, and al-Baghawi lists other accounts. At-Tabari prefers neither, and the question is left open here.",
+            "bn": "আয়াতটি নাযিলের কারণ কী? তাবারী বলেন, এ নিয়ে ব্যাখ্যাকারদের মতভেদ আছে। একদল বলেন, এটি নাযিল হয়েছে এক বেদুইনকে নিয়ে, যে নবী ﷺ-কে হত্যা করতে চেয়েছিল আর আল্লাহ তাকে ঠেকিয়ে দেন। এ বর্ণনা তিনি আনেন মুহাম্মাদ ইবন কা'ব কুরাযী ও অন্যদের থেকে। অন্য দল একে জোড়েন কুরাইশের সঙ্গে, এ আয়াতে তাঁকে তাদের থেকে নিরাপত্তা দেওয়া হলো। এটি তিনি আনেন ইবন জুরাইজ থেকে। কুরতুবী বেদুইনের ঘটনাটিকেই কারণ হিসেবে আনেন, বাগাভী আরও কিছু বিবরণ দেন। তাবারী কোনো পক্ষকে প্রাধান্য দেন না, প্রশ্নটা এখানেও খোলা রইল।"
+          },
+          {
+            "en": "The sword also appears in Sahih al-Bukhari, from Jabir ibn 'Abdullah (2910 and 4135), with no mention of this verse. On the way back from Najd the Prophet ﷺ slept under a tree, his sword hung on it, and woke to find a bedouin holding it drawn and asking who would save him now. He answered: Allah. The man was left unpunished, sitting beside him. Another narration (4136) names him Ghawrath ibn al-Harith. Al-Qurazi's report gives the man a violent end that al-Bukhari's does not have, and the two should not be joined.",
+            "bn": "তলোয়ারের ঘটনাটি সহীহ বুখারীতেও আছে, জাবির ইবন আবদুল্লাহ (রাঃ) থেকে (২৯১০ ও ৪১৩৫), তবে সেখানে এ আয়াতের কথা নেই। নজদ থেকে ফেরার পথে নবী ﷺ একটি গাছে তলোয়ার ঝুলিয়ে তার নিচে ঘুমিয়েছিলেন। জেগে দেখেন, এক বেদুইন খোলা তলোয়ার হাতে জিজ্ঞেস করছে, এখন কে তাঁকে বাঁচাবে। তিনি উত্তর দিলেন: আল্লাহ। লোকটিকে কোনো শাস্তি দেওয়া হয়নি, সে তাঁর পাশেই বসে ছিল। আরেক বর্ণনায় (৪১৩৬) তার নাম গাওরাস ইবনুল হারিস। কুরাযীর বর্ণনায় লোকটির যে ভয়াবহ পরিণতি আছে, বুখারীর বর্ণনায় তা নেই। দুটিকে জোড়া লাগানো ঠিক নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Delivery Is His, Guidance Is Not",
+          "bn": "পৌঁছানো তাঁর কাজ, হিদায়াত আল্লাহর"
+        },
+        "p": [
+          {
+            "en": "Inna llaha la yahdi l-qawma l-kafirin: Allah does not guide the disbelieving people. Ibn Kathir explains: you convey, and it is Allah who guides whom He wills and leaves astray whom He wills. He cites 2:272, their guidance is not upon you, and 13:40, upon you is only the conveying and upon Us the reckoning. Al-Qurtubi records something close under 'it is said': convey, for guidance is Ours, like 5:99. The verse that makes the delivery total takes the outcome out of his hands.",
+            "bn": "ইন্নাল্লাহা লা ইয়াহদিল কাওমাল কাফিরীন: আল্লাহ কাফির সম্প্রদায়কে হিদায়াত দেন না। ইবন কাসীর ব্যাখ্যা করেন: তুমি পৌঁছে দাও, আর আল্লাহই যাকে চান হিদায়াত দেন, যাকে চান পথহারা থাকতে দেন। তিনি আনেন ২:২৭২, তাদের হিদায়াতের দায়িত্ব তোমার নয়, আর ১৩:৪০, তোমার দায়িত্ব শুধু পৌঁছে দেওয়া, হিসাব নেওয়া আমার। কুরতুবীও 'বলা হয়' কথাটি দিয়ে কাছাকাছি একটি মত আনেন: তুমি পৌঁছে দাও, হিদায়াত আমার হাতে, যেমনটা আছে ৫:৯৯ আয়াতে। যে আয়াত পুরোটা পৌঁছানোর দায়িত্ব দিল, সে আয়াতই ফলাফলের ভার তাঁর হাত থেকে তুলে নিল।"
+          },
+          {
+            "en": "Whom does the sentence describe? At-Tabari: whoever turned from the path of truth and denied what you brought him from Allah. As-Sa'di: those whose only aim is to follow their desires. It names a refusal, not a birth or a nation. So this needs saying plainly: the clause licenses nothing against any living person or community, no contempt, no harm, no verdict on how a neighbour's life will end. Two verses earlier, 5:65 holds out to the People of the Book forgiveness and the Gardens, if they believe and are mindful of Allah.",
+            "bn": "বাক্যটি কাদের কথা বলছে? তাবারী: যে সত্যের পথ থেকে সরে গেছে, আর আল্লাহর কাছ থেকে তুমি যা এনেছ তা অস্বীকার করেছে। সা'দী: যাদের একমাত্র লক্ষ্য নিজের খেয়ালখুশির পেছনে চলা। এখানে প্রত্যাখ্যানের কথা বলা হয়েছে, কারও জন্ম বা জাতির কথা নয়। তাই কথাটা সোজাসুজি বলা দরকার: আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ বাক্য কিছুরই অনুমতি দেয় না, না অবজ্ঞার, না ক্ষতির, না প্রতিবেশীর শেষ পরিণতি নিয়ে রায় দেওয়ার। দুই আয়াত আগেই ৫:৬৫ আহলে কিতাবকে শোনায় মাগফিরাত আর জান্নাতের কথা, যদি তারা ঈমান আনে আর আল্লাহকে ভয় করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Passing It On Without Cuts",
+          "bn": "কাটছাঁট না করে পৌঁছানো"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi hears a second audience in the verse: it teaches those of his community who carry knowledge not to hide anything of his Shari'ah. Ma'arif al-Qur'an gives an example. When Mu'adh (RA) wished to announce a hadith, the Prophet ﷺ said people would then rely on it alone; al-Bukhari records (128) that Mu'adh told it at his death, fearing the sin of withholding it. He waited, but he did not take it with him.",
+            "bn": "কুরতুবী এ আয়াতে দ্বিতীয় এক শ্রোতাকেও শোনেন: উম্মতের যাঁরা ইলম বহন করেন, আয়াতটি তাঁদের শেখায় শরীআতের কিছুই গোপন না করতে। মাআরিফুল কুরআন একটি উদাহরণ দেয়। মুআয (রাঃ) একটি হাদীস মানুষকে জানাতে চাইলে নবী ﷺ বলেছিলেন, লোকেরা তখন শুধু এর উপরই ভরসা করে বসবে। বুখারী (১২৮) বর্ণনা করেন, গোপন রাখার গুনাহের ভয়ে মুআয (রাঃ) মৃত্যুর সময় তা জানিয়ে যান। তিনি অপেক্ষা করেছেন, কিন্তু কথাটা সঙ্গে নিয়ে চলে যাননি।"
+          },
+          {
+            "en": "The promise of protection was his, a point the page for 8:62 takes up from Ma'arif. But as-Sa'di's counsel here, to be eager to teach and to let no fear of creatures stand in the way, reaches further. Our temptation is seldom to lie. It is to skip the part that might cost us. Choosing a gentle hour and a kind tone is care; pretending the hard part does not exist is not. Which part do I always skip, and whose displeasure am I avoiding? When I quote a verse to others, do I include the part that speaks to me?",
+            "bn": "সুরক্ষার ওয়াদা করা হয়েছে তাঁকেই। এ নিয়ে মাআরিফের মত আছে ৮:৬২-এর পাতায়। তবে সা'দীর উপদেশটি আরও দূরে পৌঁছায়: শেখানোর আগ্রহ থাকুক, আর সৃষ্টির ভয় যেন তাতে বাধা না হয়। মিথ্যা বলার লোভ আমাদের কমই হয়। লোভ হয় সেই অংশটা এড়িয়ে যাওয়ার, যা বললে কিছু ক্ষতি হতে পারে। নরম সময় আর কোমল ভাষা বেছে নেওয়া যত্ন। কঠিন অংশটা নেই বলে ভান করা যত্ন নয়। কোন অংশটা আমি সব সময় এড়িয়ে যাই, আর তাতে কার অসন্তোষ থেকে বাঁচতে চাই? অন্যকে আয়াত শোনানোর সময় যে অংশ আমাকে নিয়ে, সেটাও কি শোনাই?"
+          }
+        ]
+      }
+    ]
+  },
   "5:68": {
     "sections": [
       {

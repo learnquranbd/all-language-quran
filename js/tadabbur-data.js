@@ -60733,6 +60733,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You belong to Allah asleep and awake, so hold what you have as a trust and bring your unspoken needs to the One who already hears and knows them.",
     "lessonBn": "ঘুমে ও জাগরণে আপনি আল্লাহরই। তাই যা আছে তা আমানত ভেবে রাখুন, আর না-বলা প্রয়োজনগুলো তাঁর কাছেই নিয়ে যান, যিনি আগে থেকেই তা শোনেন ও জানেন।"
+  },
+  "5:67": {
+    "reflectionEn": "A messenger is told to deliver everything he was given, and told what leaving any of it out would mean: not a smaller delivery, but none at all. A letter with one page missing is no longer the letter that was sent. In the same breath comes a promise: Allah will protect you from the people. The order to speak and the safety to speak arrive together. He delivered it whole, and that is how it reached us. The last words lift a weight: guidance belongs to Allah, and the one who conveys does not own the result. So I look at my own small share. Which part of what I know do I soften, delay or leave out, because someone might not like it?",
+    "reflectionBn": "একজন রাসূলকে বলা হচ্ছে, তোমাকে যা দেওয়া হয়েছে তার সবটাই পৌঁছে দাও। কিছু বাদ রাখলে কী হবে, তা-ও বলে দেওয়া হচ্ছে: পৌঁছানো একটু কম হবে না, পৌঁছানোই হবে না। এক পৃষ্ঠা সরিয়ে রাখা চিঠি আর সেই পাঠানো চিঠি থাকে না। একই নিঃশ্বাসে আসে ওয়াদা: মানুষের হাত থেকে আল্লাহ তোমাকে রক্ষা করবেন। বলার আদেশ আর বলার নিরাপত্তা আসে একসঙ্গে। তিনি পুরোটাই পৌঁছে দিয়েছেন, তাই তা আমাদের কাছে এসেছে। শেষ কথাগুলো একটা ভার নামিয়ে দেয়: হিদায়াত আল্লাহর হাতে, যে পৌঁছায় ফলাফল তার নয়। তাই নিজের ছোট্ট ভাগটার দিকে তাকাই। যা জানি, তার কোন অংশটা আমি নরম করে ফেলি, পিছিয়ে দিই বা বাদ দিই, শুধু কারও ভালো না লাগতে পারে বলে?",
+    "pointsEn": [
+      "Which truth have I been meaning to tell someone for months, and what exactly am I waiting for?",
+      "When I share something from the religion, do I also mention the part that corrects me?",
+      "Whose displeasure weighs most with me when I decide what to leave unsaid?",
+      "Am I choosing a kinder moment to say it, or only a reason never to say it?",
+      "If someone I spoke to did not change, do I treat that as my failure, or leave the heart to Allah?"
+    ],
+    "pointsBn": [
+      "কোন সত্য কথাটা কয়েক মাস ধরে কাউকে বলব বলে ভাবছি, আর ঠিক কীসের অপেক্ষা করছি?",
+      "দ্বীনের কোনো কথা অন্যকে বলার সময় যে অংশটা আমাকেই শুধরে দেয়, সেটাও কি বলি?",
+      "কী না বলে রেখে দেব, তা ঠিক করার সময় কার অসন্তোষ আমার কাছে সবচেয়ে ভারী হয়ে ওঠে?",
+      "আমি কি বলার জন্য কোমল একটা সময় খুঁজছি, নাকি কখনো না বলার একটা অজুহাত?",
+      "যাকে বললাম সে না বদলালে আমি কি তা নিজের ব্যর্থতা ভাবি, নাকি অন্তরের ভার আল্লাহর হাতে ছেড়ে দিই?"
+    ],
+    "lessonEn": "Pass on what Allah sent down whole, without quietly dropping the part that may displease someone, and leave people's hearts in Allah's hand.",
+    "lessonBn": "আল্লাহ যা নাযিল করেছেন তা পুরোটাই পৌঁছে দিন, কারও ভালো না লাগতে পারে ভেবে কোনো অংশ চুপচাপ বাদ দেবেন না, আর মানুষের অন্তর ছেড়ে দিন আল্লাহর হাতে।"
   }
 };
 
