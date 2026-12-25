@@ -7843,6 +7843,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:101": {
+    "sections": [
+      {
+        "h": {
+          "en": "This Time a Messenger Came",
+          "bn": "এবার এলেন একজন রাসূল"
+        },
+        "p": [
+          {
+            "en": "Wa-lamma ja'ahum rasulun min 'indi llahi musaddiqun li-ma ma'ahum: and when a messenger from Allah came to them, confirming what was with them. A reader of this surah has met the sentence before. At 2:89 it opened in the same words, except that there a Book came, and here a messenger comes. Both arrive from Allah, both confirm what these people already hold, and both are refused. What is new is the damage. At 2:89 they disbelieved in what came to them; here the refusal reaches the Book they already had.",
+            "bn": "ওয়ালাম্মা জাআহুম রাসূলুম মিন ইনদিল্লাহি মুসাদ্দিকুল লিমা মাআহুম: আর যখন তাদের কাছে আল্লাহর পক্ষ থেকে একজন রাসূল এলেন, তাদের কাছে যা আছে তার সমর্থক হয়ে। এ সূরার পাঠক বাক্যটি আগেও পেয়েছেন। ২:৮৯ আয়াত শুরু হয়েছিল একই শব্দে, শুধু সেখানে এসেছিল কিতাব, আর এখানে আসছেন রাসূল। কিতাব আর রাসূল, দুই-ই আল্লাহর পক্ষ থেকে, দুই-ই তাদের কাছে যা আছে তাকে সত্য বলেন, আর দুইয়ের বেলাতেই জবাব আসে প্রত্যাখ্যান। নতুন হলো ক্ষতিটা। ২:৮৯ আয়াতে তারা অস্বীকার করেছিল যা এল তাকে। এখানে সেই অস্বীকার গিয়ে লাগে তাদের আগে থেকে থাকা কিতাবের গায়ে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an sets the verse against its neighbour. The one before, 2:100, told how breaking pledges had become a habit; this one gives the latest instance, and the one most relevant to the context. The Torah had given good tidings of the Prophet ﷺ, he came with the signs it had indicated, and a large number refused him. Al-Qurtubi's grammar marks the hinge: nabadha fariqun, a party threw, is the answer to lamma, when. The sentence runs straight from his coming to their throwing.",
+            "bn": "মাআরিফুল কুরআন আয়াতটিকে তার আগের আয়াতের পাশে রেখে পড়ে। ২:১০০ বলেছিল, অঙ্গীকার ভাঙা কীভাবে অভ্যাসে দাঁড়িয়েছিল। এ আয়াত দেয় তার সবচেয়ে সাম্প্রতিক নমুনা, প্রসঙ্গের সঙ্গে যার যোগ সবচেয়ে বেশি। তাওরাত নবী ﷺ-এর সুসংবাদ দিয়েছিল। তাওরাতে বলা নিদর্শনগুলো নিয়েই তিনি এলেন, আর তাদের বড় একটি অংশ তাঁকে মানল না। কুরতুবীর ব্যাকরণ জোড়ের জায়গাটা দেখিয়ে দেয়: নাবাযা ফারীকুন, অর্থাৎ একদল ছুড়ে ফেলল, এ হলো লাম্মা বা ‘যখন’-এর জবাব। বাক্যটি তাঁর আসা থেকে সোজা চলে যায় তাদের ছুড়ে ফেলায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Witnesses for Each Other",
+          "bn": "একে অন্যের সাক্ষী"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes them to be the rabbis and scholars of the Jews among the Children of Israel, and the messenger to be Muhammad ﷺ, for which he brings a report from as-Suddi; al-Baghawi and the Muyassar name him too. On musaddiq, confirming, at-Tabari makes the witness run both ways: Muhammad ﷺ confirms the Torah, and the Torah confirms him, in that he is a prophet of Allah sent to His creation. The Muyassar adds what he brought: the Qur'an, agreeing with the Torah they had.",
+            "bn": "তাবারীর মতে ‘তাদের’ বলতে বনী ইসরাঈলের ইহুদি পণ্ডিত ও আলেমরা, আর রাসূল হলেন মুহাম্মাদ ﷺ। এর পক্ষে তিনি সুদ্দীর একটি বর্ণনা আনেন। বাগাভী ও মুয়াসসারও তাঁর নামই নেন। মুসাদ্দিক, অর্থাৎ সত্যায়নকারী, শব্দটিতে তাবারী সাক্ষ্যকে দুই দিকেই চলতে দেখেন। মুহাম্মাদ ﷺ তাওরাতকে সত্য বলেন, আর তাওরাত তাঁকে সত্য বলে যে তিনি আল্লাহর নবী, তাঁর সৃষ্টির কাছে প্রেরিত। মুয়াসসার যোগ করে, তিনি কী নিয়ে এসেছিলেন: কুরআন, যা তাদের কাছে থাকা তাওরাতের সঙ্গে মেলে।"
+          },
+          {
+            "en": "That is what makes the scene so strange. As-Sa'di notes that they used to claim they were holding fast to their own Book, and the messenger who came agreed with it. So the choice before them was never their Book or this messenger. He stood on the same side as what they held, and to push him away was to loosen their grip on it. The argument from that agreement is told at 2:91. This verse shows the result.",
+            "bn": "দৃশ্যটা এ কারণেই এত অদ্ভুত। সা'দী মনে করিয়ে দেন, তারা দাবি করত যে নিজেদের কিতাব তারা আঁকড়ে ধরে আছে। আর যিনি এলেন, তিনি সেই কিতাবের সঙ্গেই একমত। কাজেই তাদের সামনে প্রশ্নটা কখনোই এমন ছিল না যে নিজেদের কিতাব রাখব, না এই রাসূলকে মানব। তাদের হাতে যা ছিল, তিনি দাঁড়িয়েছিলেন তারই পাশে। তাঁকে ঠেলে সরানো মানে নিজের কিতাবের ওপর মুঠি আলগা করা। এই মিল থেকে যে যুক্তি আসে, তা ২:৯১ আয়াতের আলোচনায় আছে। এ আয়াত দেখায় তার ফল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Out of Sight Behind Them",
+          "bn": "চোখের আড়ালে, পিঠের পেছনে"
+        },
+        "p": [
+          {
+            "en": "Nabadha, to throw, and what the Arabs meant by it are explained at 2:100, where the thing thrown is a covenant. Here it is a Book, and a place is added: wara'a zuhurihim, behind their backs. At-Tabari calls this a figure of speech, said of anyone who rejects a matter he once had in mind: so-and-so has put this matter behind his back, meaning he has turned from it and left it. As-Sa'di says they cast it off out of aversion to it, and that behind their backs makes the turning away more emphatic.",
+            "bn": "নাবাযা মানে ছুড়ে ফেলা। আরবরা এ দিয়ে কী বোঝাত, তা আছে ২:১০০ আয়াতের আলোচনায়, যেখানে ছুড়ে ফেলা হয়েছিল অঙ্গীকার। এখানে ছুড়ে ফেলা হচ্ছে কিতাব, সঙ্গে জায়গাটাও বলা আছে: ওয়ারাআ যুহূরিহিম, তাদের পিঠের পেছনে। তাবারী বলেন, এটি একটি উপমা। যে বিষয় একসময় কারও খেয়ালে ছিল, সে তা প্রত্যাখ্যান করলে বলা হয়, অমুক এ বিষয়টা পিঠের পেছনে ফেলেছে। অর্থাৎ সে তা থেকে মুখ ফিরিয়েছে, ছেড়ে দিয়েছে। সা'দী বলেন, তারা অনীহা থেকেই তা ছুড়ে ফেলেছে, আর ‘পিঠের পেছনে’ কথাটা মুখ ফেরানোকে আরও জোরালো করে।"
+          },
+          {
+            "en": "Beneath the picture at-Tabari puts plain acts. They denied the Messenger and rejected him after they had acknowledged him, out of envy and transgression against him, and they broke Allah's covenant by leaving off what they had pledged to act on. Qatadah, whom he cites, glosses the throwing simply as breaking. What a person puts behind him is still his and still near. He has only arranged not to see it, and a Book is of little use to someone facing the other way.",
+            "bn": "ছবিটার নিচে তাবারী রাখেন সোজাসাপটা কিছু কাজ। রাসূলকে মেনে নেওয়ার পরও তারা হিংসা ও সীমালঙ্ঘনের বশে তাঁকে অস্বীকার করেছে, ফিরিয়ে দিয়েছে। যার ওপর আমল করার ওয়াদা দিয়েছিল, তা ছেড়ে দিয়ে আল্লাহর অঙ্গীকার ভেঙেছে। তাবারী কাতাদার ব্যাখ্যাও আনেন, তিনি ছুড়ে ফেলার অর্থ করেন এক কথায়: ভেঙে ফেলা। মানুষ যা পেছনে রাখে, তা তারই থাকে, কাছেই থাকে। সে শুধু না দেখার ব্যবস্থা করে নিয়েছে। আর যে উল্টো দিকে মুখ করে আছে, কিতাব তার কতটুকুই বা কাজে লাগে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Views on Kitab Allah",
+          "bn": "কোন কিতাব, দুটি মত"
+        },
+        "p": [
+          {
+            "en": "The commentators do not all name the same Book. At-Tabari says kitab Allah here is the Torah. Al-Qurtubi says the Torah is meant, and Ibn Kathir describes it as the Book of Allah in their hands, with the good tidings of Muhammad ﷺ in it. Then al-Qurtubi adds, under it is said, that the Qur'an may be meant, and al-Baghawi, who also gives the Torah first, records the Qur'an with the same it is said. Neither names who held the second view, and this article leaves the two side by side.",
+            "bn": "কিতাবটি কোনটি, তা নিয়ে তাফসীরকারেরা সবাই এক কথা বলেন না। তাবারী বলেন, কিতাবাল্লাহ মানে এখানে তাওরাত। কুরতুবীও বলেন, উদ্দেশ্য তাওরাত। ইবন কাসীরের ভাষায় এ হলো তাদের হাতে থাকা আল্লাহর কিতাব, যার ভেতরে মুহাম্মাদ ﷺ-এর সুসংবাদ আছে। এরপর কুরতুবী ‘বলা হয়’ বলে যোগ করেন, এর অর্থ কুরআনও হতে পারে। বাগাভীও আগে তাওরাতের কথা বলেন, তারপর একই ‘বলা হয়’ দিয়ে কুরআনের কথা আনেন। দ্বিতীয় মতটি কার, দুজনের কেউ তা বলেননি। এ প্রবন্ধও মত দুটিকে পাশাপাশি রেখে দেয়।"
+          },
+          {
+            "en": "If it is the Torah, how could people throw away a Book they still possessed? Al-Qurtubi answers that their disbelief in the Prophet ﷺ and their denial of him is itself a throwing away of it, and Ma'arif al-Qur'an says that in refusing him they were denying the Torah. As-Sa'di follows this to its end: nothing was left in the hands of this party. Notice the verse's own wording too. The people are named as those who were given the Book; what they throw is called the Book of Allah. It had been given to them, and it was never only theirs.",
+            "bn": "যদি তাওরাতই হয়, তাহলে যে কিতাব তাদের কাছেই ছিল তা তারা ছুড়ে ফেলল কীভাবে? কুরতুবীর জবাব, নবী ﷺ-কে অস্বীকার করা আর মিথ্যাবাদী বলাটাই তাওরাতকে ছুড়ে ফেলা। মাআরিফুল কুরআনও বলে, তাঁকে না মেনে তারা আসলে তাওরাতকেই অস্বীকার করছিল। সা'দী কথাটার শেষ পর্যন্ত যান: এই দলের হাতে আর কিছুই রইল না। আয়াতের নিজের শব্দগুলোও দেখুন। মানুষগুলোর পরিচয়, যাদের কিতাব দেওয়া হয়েছিল। আর যা তারা ছুড়ে ফেলল তার নাম আল্লাহর কিতাব। সেটা তাদের দেওয়া হয়েছিল, কিন্তু কখনোই শুধু তাদের ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Silk, Brocade and Gold",
+          "bn": "রেশম, কিংখাব আর সোনা"
+        },
+        "p": [
+          {
+            "en": "Two early voices explain the throwing without anyone letting go of a page. In al-Baghawi, ash-Sha'bi says they used to read the Torah and not act on it. In al-Qurtubi his words are that it is before them and they read it, but they threw away acting on it. At 3:187, where the same phrase returns, at-Tabari reports the same explanation from him. Al-Qurtubi places the saying straight after the view that the Qur'an is meant, while al-Baghawi words it about the Torah.",
+            "bn": "প্রথম যুগের দুজন মানুষ এই ছুড়ে ফেলার এমন ব্যাখ্যা দেন, যাতে কারও হাত থেকে একটি পাতাও পড়ে না। বাগাভীতে শা'বী বলেন, তারা তাওরাত পড়ত, কিন্তু তার ওপর আমল করত না। কুরতুবীতে তাঁর কথাটা এ রকম: কিতাব তাদের সামনেই আছে, তারা তা পড়ে, তবে ছুড়ে ফেলেছে তার ওপর আমল করা। ৩:১৮৭ আয়াতে একই কথাগুচ্ছ আবার আসে, সেখানে তাবারীও শা'বী থেকে একই ব্যাখ্যা আনেন। কুরতুবী উক্তিটি রাখেন ‘উদ্দেশ্য কুরআন’ মতটির ঠিক পরে, আর বাগাভীর ভাষায় কথাটা তাওরাত নিয়ে।"
+          },
+          {
+            "en": "Sufyan ibn 'Uyaynah is sharper. They wrapped it in silk and brocade, he says in both commentaries, and adorned it with gold and silver. Then, in al-Baghawi's wording, they did not act on it; in al-Qurtubi's, they did not treat its lawful as lawful or its unlawful as unlawful. That, he says, was the throwing. Nothing in his words blames the silk. He describes honour standing in for obedience: a Book finely dressed, carefully kept, and behind their backs all the same. A guest in the house would never have noticed it.",
+            "bn": "সুফিয়ান ইবন উয়াইনার কথা আরও ধারালো। দুই তাফসীরেই তিনি বলেন, তারা কিতাবকে রেশম আর কিংখাবে জড়িয়েছে, সোনা-রুপা দিয়ে সাজিয়েছে। তারপর বাগাভীর ভাষায়, তার ওপর আমল করেনি। কুরতুবীর ভাষায়, তার হালালকে হালাল মানেনি, হারামকে হারাম মানেনি। সুফিয়ান বলেন, এটাই সেই ছুড়ে ফেলা। রেশমের দোষ তিনি কোথাও দেননি। তিনি দেখান, আনুগত্যের জায়গাটা কীভাবে দখল করে নেয় বাইরের সম্মান। কিতাব সুন্দর কাপড়ে মোড়া, যত্নে রাখা, অথচ সেই পিঠের পেছনেই। বাড়িতে মেহমান এলেও ব্যাপারটা টের পেত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowing, Yet As If Not",
+          "bn": "জেনেও যেন না জানা"
+        },
+        "p": [
+          {
+            "en": "Ka'annahum la ya'lamun: as if they did not know. The weight falls on as if. Al-Qurtubi calls it a likening to someone who does not know, since they did what an ignorant person does, and so the wording yields that they disbelieved knowingly. At-Tabari says it is as if these scholars did not know the Torah's command to follow Muhammad ﷺ and affirm him, and that Allah is telling us they denied the truth while knowing it. Qatadah, in at-Tabari, says the people did know, but they ruined their knowledge, denied, disbelieved and concealed.",
+            "bn": "কাআন্নাহুম লা ইয়া'লামূন: যেন তারা জানে না। সব ভার ওই ‘যেন’ শব্দে। কুরতুবী বলেন, এখানে তাদের তুলনা করা হয়েছে এমন লোকের সঙ্গে যে জানে না, কারণ তারা করেছে অজ্ঞ লোকের কাজ। কথাটার ভেতর থেকেই তাই বেরিয়ে আসে, তারা জেনেশুনে কুফরি করেছে। তাবারীর ব্যাখ্যা, এই আলেমরা যেন জানেই না যে তাওরাতে মুহাম্মাদ ﷺ-কে অনুসরণ করতে ও সত্য বলে মানতে হুকুম আছে। আল্লাহ জানিয়ে দিচ্ছেন, তারা সত্যকে চিনেই অস্বীকার করেছে। তাবারীতে কাতাদা বলেন, লোকগুলো জানত, কিন্তু নিজেদের ইলম নষ্ট করেছে, অস্বীকার করেছে, কুফরি করেছে, আর তা লুকিয়েছে।"
+          },
+          {
+            "en": "The Muyassar words it differently: their case was that of the ignorant, who do not know its reality. As-Sa'di holds two notes at once. In this act they were like the ignorant, while knowing that he was truthful and that what he brought was true; yet their disbelief in him became disbelief in their own Book without their perceiving it. They knew who he was. What the refusal was doing to their own hold on scripture, on his reading, they did not see. Knowledge can be sound, and its owner still blind to what ignoring it costs.",
+            "bn": "মুয়াসসারের ভাষা একটু আলাদা: তাদের অবস্থা সেই অজ্ঞদের মতো, যারা এর হাকীকত জানে না। সা'দী দুটি কথা একসঙ্গে ধরে রাখেন। এ কাজে তারা অজ্ঞদের মতো, অথচ তিনি যে সত্যবাদী আর তাঁর আনা বাণী যে সত্য, তা তারা জানত। আবার তাঁকে অস্বীকার করাটাই তাদের নিজেদের কিতাবকে অস্বীকার করায় গিয়ে দাঁড়াল, আর তা তারা টেরও পেল না। তিনি কে, তারা জানত। সা'দীর পাঠে, এই অস্বীকার তাদের কিতাবের সঙ্গে সম্পর্কের কী হাল করছে, সেটাই তারা দেখেনি। জানা ঠিক থাকতে পারে, তবু সেই জানাকে উপেক্ষা করার দাম কত, মানুষ তা না-ও দেখতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Proof Changed Sides",
+          "bn": "দলিল যখন অন্য পক্ষে গেল"
+        },
+        "p": [
+          {
+            "en": "As-Suddi, in at-Tabari and Ibn Kathir, tells how it came about. When Muhammad ﷺ came to them, they set the Torah against him and disputed with him by it. But the Torah and the Qur'an agreed, so they threw the Torah away and took up other writings instead. What those were belongs to the next verse, and 2:102 has its own article. What belongs here is the order of events. The Book was brought out to win an argument, and it was put away when its testimony went to the other side.",
+            "bn": "ঘটনাটা কীভাবে ঘটল, তাবারী ও ইবন কাসীরে সুদ্দী তা বলেন। মুহাম্মাদ ﷺ তাদের কাছে এলে তারা তাঁর বিরুদ্ধে তাওরাতকে দাঁড় করাল, তাওরাত দিয়েই তাঁর সঙ্গে তর্ক করল। কিন্তু তাওরাত আর কুরআন মিলে গেল। তখন তারা তাওরাত ছুড়ে ফেলে অন্য কিছু লেখা হাতে তুলে নিল। সেগুলো কী, তা পরের আয়াতের বিষয়, আর ২:১০২ আয়াতের আলাদা প্রবন্ধ আছে। এখানে দেখার বিষয় হলো ঘটনার ক্রম। কিতাব বের করা হয়েছিল তর্কে জেতার জন্য। তার সাক্ষ্য যখন অন্য পক্ষে গেল, তখন সেটা সরিয়ে রাখা হলো।"
+          },
+          {
+            "en": "Any reader can fall into using scripture this way. A verse is quoted when it serves my case and passed over when it serves someone else's; the Book is asked for support, never for a ruling. A sister verse shows what such a trade brings in. In 3:187 those given the Book were bound to make it clear to people and not hide it, and they threw it behind their backs and bought with it a small price. Al-Baghawi explains there: they cast it off, wasted it and left acting on it. At 62:5 the back carries books instead, and still gains nothing.",
+            "bn": "কিতাবকে এভাবে ব্যবহার করার ভুল যে কোনো পাঠকেরই হতে পারে। আয়াত আমার পক্ষে গেলে শোনাই, অন্যের পক্ষে গেলে এড়িয়ে যাই। কিতাবের কাছে সমর্থন চাই, ফয়সালা চাই না। এমন লেনদেনে কী জোটে, তা দেখায় আরেকটি আয়াত। ৩:১৮৭ আয়াতে কিতাব পাওয়া লোকদের কাছ থেকে অঙ্গীকার নেওয়া হয়েছিল, তারা তা মানুষের কাছে স্পষ্ট করে বলবে, লুকাবে না। তারা তা পিঠের পেছনে ছুড়ে ফেলল, বদলে কিনল সামান্য মূল্য। সেখানে বাগাভী বলেন, তারা তা ফেলে দিয়েছে, নষ্ট করেছে, তার ওপর আমল ছেড়ে দিয়েছে। আর ৬২:৫ আয়াতে পিঠ কিতাব বয়ে বেড়ায়, তবু কিছুই পায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Party, and No Further",
+          "bn": "একটি দলের কথা, এটুকুই"
+        },
+        "p": [
+          {
+            "en": "The verse says fariqun, a party, as 2:100 does before it. At-Tabari narrows the wider group too: those given the Book are, for him here, the scholars of the Jews to whom Allah gave knowledge of the Torah and what is in it. Elsewhere the Qur'an says outright of the People of the Book that they are not all alike (3:113). So the verse describes what the text describes: what one party did when the Messenger ﷺ came to them. It licenses nothing against any Jewish person or community, or against anyone else, living today.",
+            "bn": "আয়াত বলছে ফারীকুন, একটি দল, যেমন বলেছিল আগের আয়াত ২:১০০। বড় দলটাকেও তাবারী ছোট করে আনেন। তাঁর মতে এখানে ‘যাদের কিতাব দেওয়া হয়েছিল’ মানে ইহুদিদের সেই আলেমরা, যাদের আল্লাহ তাওরাত ও তার ভেতরের বিষয়ের জ্ঞান দিয়েছিলেন। অন্যত্র কুরআন আহলে কিতাব সম্পর্কে সোজাসুজি বলে, তারা সবাই সমান নয় (৩:১১৩)। তাই আয়াত যা বর্ণনা করে, কেবল তা-ই বর্ণনা করে: রাসূল ﷺ তাদের কাছে আসার পর একটি দল কী করেছিল। আজ বেঁচে থাকা কোনো ইহুদি ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে, কিংবা অন্য কারও বিরুদ্ধে, এ আয়াত কিছুরই অনুমতি দেয় না।"
+          },
+          {
+            "en": "The commentators do not leave the gesture with its first owners. At 3:187, where behind their backs comes again, al-Qurtubi says the verse rebukes those people and is, along with that, a general report about them and others. He cites al-Hasan and Qatadah: it concerns everyone who has been given knowledge of anything of the Book. Ibn Kathir finds there a warning to scholars not to walk the same path. They wrote this about 3:187, not about our verse, but the act named is the same, and it sends a reader to look over his own shoulder.",
+            "bn": "তাফসীরকারেরা ভঙ্গিটাকে কেবল প্রথম সেই লোকদের ঘাড়ে রেখে দেন না। ৩:১৮৭ আয়াতে ‘পিঠের পেছনে’ কথাটা আবার আসে। সেখানে কুরতুবী বলেন, আয়াতটি তাদের জন্য ভর্ৎসনা, আবার একই সঙ্গে তাদের ও অন্যদের সবার জন্য সাধারণ খবর। তিনি হাসান ও কাতাদার কথা আনেন: কিতাবের কোনো কিছুর জ্ঞান যাকেই দেওয়া হয়েছে, আয়াতটি তার সম্পর্কে। ইবন কাসীর সেখানে আলেমদের জন্য সতর্কবার্তা পান, তাঁরা যেন একই পথে না হাঁটেন। কথাগুলো তাঁরা লিখেছেন ৩:১৮৭ নিয়ে, আমাদের আয়াত নিয়ে নয়। তবে কাজটা একই, আর তা পাঠককে নিজের পেছনে একবার ফিরে তাকাতে বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Scent, Taste and My Shelf",
+          "bn": "ঘ্রাণ, স্বাদ আর আমার তাক"
+        },
+        "p": [
+          {
+            "en": "One thing about hadith should be said exactly. At this verse Ibn Kathir points ahead to a narration of 'Aishah (RA) in the two Sahihs on the subject of sorcery; that subject goes with 2:102, not with this verse. No tafsir read here attaches a sound hadith to the throwing itself. A general narration, not tied to this verse, does set side by side the two things ash-Sha'bi saw come apart, reciting and acting. Sahih al-Bukhari (5059) has it from Abu Musa (RA), from the Prophet ﷺ.",
+            "bn": "হাদীস নিয়ে একটা কথা ঠিকঠাক বলে রাখা দরকার। এ আয়াতে ইবন কাসীর সামনের আলোচনার দিকে ইশারা করে দুই সহীহ গ্রন্থে থাকা আয়িশা (রাঃ)-এর একটি বর্ণনার কথা বলেন, যার বিষয় জাদু। সে বিষয় ২:১০২ আয়াতের আলোচনার, এ আয়াতের নয়। কিতাব ছুড়ে ফেলার সঙ্গে কোনো সহীহ হাদীস এখানে পড়া কোনো তাফসীর যুক্ত করেনি। তবে একটি সাধারণ হাদীস আছে, এ আয়াতের সঙ্গে বাঁধা নয়। শা'বী যে দুটি জিনিসকে আলাদা হয়ে যেতে দেখেছিলেন, সেই তিলাওয়াত আর আমলকে হাদীসটি পাশাপাশি রাখে। সহীহ বুখারীতে (৫০৫৯) এটি আবু মূসা (রাঃ) থেকে, নবী ﷺ-এর বাণী।"
+          },
+          {
+            "en": "\"The believer who recites the Qur'an and acts on it is like a citron: its taste is good and its scent is good. The believer who does not recite the Qur'an but acts on it is like a date: its taste is good and it has no scent. The hypocrite who recites the Qur'an is like sweet basil: its scent is good and its taste is bitter. The hypocrite who does not recite the Qur'an is like colocynth: its taste is bitter, or foul, and its scent is bitter\" (our translation). In both believers the good taste comes with acting.",
+            "bn": "“যে মুমিন কুরআন পড়ে ও তার ওপর আমল করে, সে উতরুজ্জা লেবুর মতো: স্বাদ ভালো, ঘ্রাণও ভালো। যে মুমিন কুরআন পড়ে না, তবে তার ওপর আমল করে, সে খেজুরের মতো: স্বাদ ভালো, কোনো ঘ্রাণ নেই। যে মুনাফিক কুরআন পড়ে, সে রায়হানার মতো: ঘ্রাণ ভালো, স্বাদ তেতো। আর যে মুনাফিক কুরআন পড়ে না, সে হানযালা বা মাকাল ফলের মতো: স্বাদ তেতো, অথবা বিশ্রী, ঘ্রাণও তেতো।” (আমাদের অনুবাদ) দুই মুমিনের বেলাতেই ভালো স্বাদটা এসেছে আমলের সঙ্গে।"
+          },
+          {
+            "en": "The comparison is for weighing myself, not for calling anyone else a hypocrite. So I ask what Sufyan's silk looks like in my own house: a fine copy on a high shelf, a beautiful recitation playing in the car, a framed verse on the wall, and in it a command I have walked past for years. The way back is short, because what lies behind me was never far away. I can turn round, take one verse I already know, read it as if it had reached me this morning, and do today what it says.",
+            "bn": "এ তুলনা নিজেকে মেপে দেখার জন্য, অন্য কাউকে মুনাফিক বলার জন্য নয়। তাই নিজেকেই জিজ্ঞেস করি, সুফিয়ানের সেই রেশম আমার ঘরে দেখতে কেমন? উঁচু তাকে রাখা সুন্দর একটা মুসহাফ, গাড়িতে বাজতে থাকা মিষ্টি তিলাওয়াত, দেয়ালে বাঁধানো একটি আয়াত, আর সেই আয়াতেরই একটা হুকুম, যার পাশ দিয়ে বছরের পর বছর হেঁটে গেছি। ফেরার পথ লম্বা নয়, কারণ পেছনে যা পড়ে আছে তা কখনো দূরে যায়নি। ঘুরে দাঁড়াই, জানা একটি আয়াত হাতে নিই, এমনভাবে পড়ি যেন আজ সকালেই আমার কাছে এসেছে, আর তাতে যা আছে আজই তা করি।"
+          }
+        ]
+      }
+    ]
+  },
   "2:102": {
     "sections": [
       {

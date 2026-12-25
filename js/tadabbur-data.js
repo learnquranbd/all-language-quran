@@ -58753,6 +58753,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah knows the private word as fully as the public one, so let what you say behind a closed door be something you would not need to hide.",
     "lessonBn": "সবার সামনে বলা কথা আর আড়ালে বলা কথা, আল্লাহ দুটোই সমান জানেন। তাই বন্ধ দরজার ওপাশেও এমন কথাই বলুন, যা লুকানোর দরকার হয় না।"
+  },
+  "2:101": {
+    "reflectionEn": "A messenger stands before them, sent by Allah, and what he brings agrees with the Book already in their hands. A party of them answers by throwing that Book behind their backs, as if they did not know. A thing behind your back is not destroyed. It is still within reach, only no longer in view. The verse speaks of one party at that time and is no verdict on anyone living now. But I know the gesture. A copy can be kissed, wrapped and shelved while the line I needed today goes unfollowed. When a verse I already know stands between me and something I want, do I turn towards it, or act as if I had never heard it?",
+    "reflectionBn": "তাদের সামনে এসে দাঁড়িয়েছেন আল্লাহর পাঠানো একজন রাসূল। তিনি যা এনেছেন, তা তাদের হাতের কিতাবের সঙ্গেই মেলে। অথচ তাদের একদল সেই কিতাবটাই পিঠের পেছনে ছুড়ে ফেলল, যেন কিছুই জানে না। পিঠের পেছনের জিনিস নষ্ট হয়ে যায় না। হাত বাড়ালে পাওয়া যায়, শুধু চোখের সামনে থাকে না। আয়াতটি সেই সময়ের একটি দলের কথা বলে, আজ বেঁচে থাকা কারও বিরুদ্ধে এ কোনো রায় নয়। তবে ভঙ্গিটা আমার চেনা। মুসহাফে চুমু খাই, কাপড়ে জড়াই, তাকে তুলে রাখি, অথচ আজ যে কথাটা আমার দরকার ছিল তা মানা হয় না। আমার জানা কোনো আয়াত যখন আমার আর আমার চাওয়ার মাঝখানে এসে দাঁড়ায়, আমি কি তার দিকে ফিরি, নাকি এমন ভাব করি যেন কখনো শুনিইনি?",
+    "pointsEn": [
+      "Which verse do I know well and am living this week as if I had never heard it?",
+      "Do I open the Book to be told, or only to find support for what I have already decided?",
+      "When someone I dislike shows me something true from the Book, do I accept it or look for a way around it?",
+      "Where is my copy kept, and when did something I read in it last change what I did that day?",
+      "What have I put in front of me in the hours when the Book has been behind me?"
+    ],
+    "pointsBn": [
+      "কোন আয়াতটা আমি ভালো করেই জানি, অথচ এ সপ্তাহে এমনভাবে চলছি যেন কখনো শুনিনি?",
+      "আমি কি কিতাব খুলি তার কথা শুনতে, নাকি যা আগেই ঠিক করে ফেলেছি তার পক্ষে সমর্থন খুঁজতে?",
+      "যাকে আমার পছন্দ নয়, সে যখন কিতাব থেকে সত্য কিছু দেখায়, আমি কি তা মেনে নিই, নাকি পাশ কাটানোর পথ খুঁজি?",
+      "আমার মুসহাফটা কোথায় রাখা থাকে? সেখানে পড়া কোনো কথা শেষ কবে আমার সেদিনের কাজ বদলে দিয়েছে?",
+      "যে সময়টায় কিতাব আমার পেছনে পড়ে থাকে, তখন আমি সামনে কী এনে রাখি?"
+    ],
+    "lessonEn": "The Book can be thrown away by someone who still reads it; take one verse you already know, bring it back in front of you, and act on it.",
+    "lessonBn": "যে এখনো কিতাব পড়ে, সেও কিতাব ছুড়ে ফেলতে পারে। আপনার জানা একটি আয়াত আবার চোখের সামনে আনুন, আর তার ওপর আমল করুন।"
   }
 };
 
