@@ -59473,6 +59473,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Help the person in need without making their change the price; guidance is Allah's to give, and the good you spend for His sake comes back to you in full.",
     "lessonBn": "অভাবী মানুষকে সাহায্য করুন, তার বদলে যাওয়াকে শর্ত বানাবেন না। হিদায়াত দেওয়া আল্লাহর কাজ, আর তাঁর জন্য যা খরচ করেন তা পুরোটাই আপনার কাছে ফিরে আসবে।"
+  },
+  "2:276": {
+    "reflectionEn": "Two movements cross in this verse. One kind of wealth looks as if it is growing, and Allah is taking it away. The other looks as if it is shrinking, each time a hand opens, and Allah is making it grow. My eyes follow the figures: the balance that rises, the coin that leaves. The verse asks me to trust another account, kept by the Lord who gives increase and removes it. Then it turns to the heart behind the money: Allah does not love the one who stays in denial and deep in sin. So the question is wider than how much I have. What does my money do to the people it touches, and do I still thank the One who gave it?",
+    "reflectionBn": "এ আয়াতে দুটি উল্টো স্রোত পাশাপাশি বয়ে যায়। এক সম্পদ দেখতে বাড়ছে, অথচ আল্লাহ তা সরিয়ে দিচ্ছেন। আরেক সম্পদ দেখতে কমছে, হাত খুললেই কিছু বেরিয়ে যায়, অথচ আল্লাহ তাকেই বাড়িয়ে তুলছেন। আমার চোখ আটকে থাকে অঙ্কে: জমা কতটা বাড়ল, হাত থেকে কতটা গেল। আয়াত আমাকে ভরসা করতে বলে অন্য এক হিসাবে, যে হিসাব রাখেন আমার রব। তিনিই বাড়ান, তিনিই সরিয়ে নেন। তারপর আয়াত তাকায় টাকার পেছনের মনটার দিকে। যে অস্বীকারে অটল থাকে, গুনাহে ডুবে থাকে, আল্লাহ তাকে ভালোবাসেন না। প্রশ্নটা তাই শুধু কত আছে তা নিয়ে নয়। আমার টাকা যাদের জীবন ছুঁয়ে যায়, তাদের কী করে? আর যিনি দিয়েছেন, আমি কি এখনো তাঁর শোকর করি?",
+    "pointsEn": [
+      "When a growing balance makes me feel safe, what exactly am I trusting?",
+      "Does any part of what I earn feed on someone else's need, and what would it take for me to leave it?",
+      "Which small gift from clean earnings have I put off because it seemed too little to count?",
+      "Have I ever had plenty and found neither peace nor use in it? What did that show me?",
+      "Which blessing have I stopped thanking Allah for because it has become ordinary?"
+    ],
+    "pointsBn": [
+      "জমা টাকা বাড়তে দেখে যখন নিজেকে নিরাপদ লাগে, তখন আমি আসলে ভরসা করছি কীসের উপর?",
+      "আমার আয়ের কোনো অংশ কি অন্যের অভাবের উপর দাঁড়িয়ে আছে? তা ছেড়ে আসতে আমার কী করতে হবে?",
+      "পবিত্র উপার্জন থেকে কোন ছোট দানটা আমি ফেলে রেখেছি, এত সামান্য দিয়ে কী হবে ভেবে?",
+      "কখনো কি এমন হয়েছে যে অনেক ছিল, অথচ তাতে শান্তিও পাইনি, কাজেও লাগেনি? সে সময়টা আমাকে কী দেখিয়েছে?",
+      "কোন নিয়ামতটা এতই অভ্যাস হয়ে গেছে যে তার জন্য আল্লাহর শোকর করা ভুলে গেছি?"
+    ],
+    "lessonEn": "Do not judge wealth by its size: Allah can empty a gain He has forbidden, and He can make a small gift from clean earnings grow beyond anything you kept.",
+    "lessonBn": "সম্পদকে অঙ্ক দিয়ে মাপবেন না। যে লাভ আল্লাহ হারাম করেছেন, তিনি তা শূন্য করে দিতে পারেন, আর পবিত্র উপার্জনের ছোট্ট দানকে বাড়িয়ে তুলতে পারেন আপনার জমানো সবকিছুর চেয়ে বেশি।"
   }
 };
 

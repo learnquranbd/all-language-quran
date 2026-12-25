@@ -24307,6 +24307,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:276": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Verbs Under One Name",
+          "bn": "একদিকে মোছা, অন্যদিকে বাড়ানো"
+        },
+        "p": [
+          {
+            "en": "Yamhaqu llahu r-riba wa yurbi s-sadaqat: Allah wipes out riba and makes charities grow. The whole verse is eleven Arabic words, and its first half gives two opposite verbs to one Doer. Before it, 2:275 quoted the claim that trade is only like riba, and answered that Allah has permitted the one and forbidden the other. This verse takes up what becomes of the money afterwards. It says what Allah does with each kind of wealth, the kind taken from people and the kind given to them.",
+            "bn": "ইয়ামহাকুল্লাহুর রিবা ওয়া ইউরবিস সাদাকাত: আল্লাহ সুদ মুছে দেন আর দান-সদকা বাড়িয়ে তোলেন। আরবিতে পুরো আয়াতটি ১১টি শব্দের। এর প্রথম অর্ধেকে দুটি বিপরীত কাজ, আর দুটিই করছেন একজন, আল্লাহ। আগের আয়াত ২:২৭৫ এই দাবিটা তুলে ধরেছিল যে ব্যবসা তো সুদের মতোই। তারপর জবাব দিয়েছিল: একটিকে আল্লাহ হালাল করেছেন, অন্যটিকে হারাম। এবারের আয়াত দেখায়, এরপর টাকাটার কী হয়। মানুষের কাছ থেকে নেওয়া সম্পদ আর মানুষকে দেওয়া সম্পদ, দুটোর সঙ্গে আল্লাহ কী করেন, আয়াত বলছে সেটাই।"
+          },
+          {
+            "en": "That riba and yurbi grow from one root is told in the article on 2:275. Ma'arif al-Qur'an adds that charity was brought in beside riba because the two are opposites: in their nature, in the intentions of those who practise them, and in what comes of them. The commentaries read for this page attach no occasion of revelation to the verse. They spend their words on four questions: what the wiping out is, where it happens, how charity grows, and whom the closing line describes.",
+            "bn": "রিবা আর ইউরবি যে একই ধাতু থেকে, সে কথা ২:২৭৫-এর লেখায় বলা হয়েছে। সুদের পাশে দানের কথা কেন এল, মাআরিফুল কুরআন তার একটা কারণ দেখায়: দুটি একে অন্যের উল্টো। স্বভাবে উল্টো, যারা করে তাদের নিয়তে উল্টো, ফলাফলেও উল্টো। এ লেখার জন্য পড়া তাফসীরগুলোর কোনোটিতে আয়াতটি নাজিল হওয়ার কোনো প্রেক্ষাপট বলা নেই। সেগুলো ব্যস্ত চারটি প্রশ্ন নিয়ে: মুছে দেওয়া মানে কী, তা কোথায় ঘটে, দান কীভাবে বাড়ে, আর শেষ কথাটা কাদের নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like the Moon's Waning",
+          "bn": "চাঁদের ক্ষয়ের মতো"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi defines mahq as decrease and passing away, and gives an example anyone can look up and see: from it comes the muhaq of the moon, its waning. The moon is full, then thinner night after night, and no one can point to the moment the light was taken. That last thought is this page's and not his, but it suits his example. A loss of this kind does not need a fire or a thief.",
+            "bn": "কুরতুবীর ভাষায় মাহক মানে কমে যাওয়া, চলে যাওয়া। উদাহরণ দেন এমন কিছু দিয়ে, যা আকাশে তাকালেই দেখা যায়: এ শব্দ থেকেই চাঁদের মুহাক, অর্থাৎ তার ক্ষয়। পূর্ণ চাঁদ রাতের পর রাত একটু একটু করে সরু হয়, অথচ আলোটা ঠিক কখন গেল, কেউ আঙুল তুলে দেখাতে পারে না। শেষ কথাটা এ লেখার নিজের, কুরতুবীর নয়, তবে তাঁর উদাহরণের সঙ্গে মেলে। এমন ক্ষতির জন্য আগুনও লাগে না, চোরও লাগে না।"
+          },
+          {
+            "en": "At-Tabari takes the verb in two steps: Allah decreases riba, and so makes it pass away. For the first step he relays Ibn 'Abbas (RA), whose comment is a single word, yanqusu, He decreases. Al-Baghawi sets three verbs together: He decreases it, destroys it and takes away its blessing. Ibn Kathir and al-Muyassar begin at the strong end, with Allah taking it away entirely, and then add a second sense. So the verb stretches from a slow thinning to complete removal.",
+            "bn": "তাবারী ক্রিয়াটাকে দুই ধাপে বোঝান: আল্লাহ সুদ কমিয়ে দেন, আর এভাবেই তা নিঃশেষ করেন। প্রথম ধাপের পক্ষে তিনি আনেন ইবন আব্বাস (রাঃ)-এর কথা। সে ব্যাখ্যা মাত্র এক শব্দের, ইয়ানকুসু, কমিয়ে দেন। বাগাভী তিনটি কথা পাশাপাশি রাখেন: আল্লাহ তা কমান, ধ্বংস করেন আর তার বরকত তুলে নেন। ইবন কাসীর ও মুয়াসসার শুরু করেন সবচেয়ে জোরালো অর্থ দিয়ে, আল্লাহ তা পুরোপুরি সরিয়ে দেন, তারপর যোগ করেন দ্বিতীয় একটি অর্থ। শব্দটির বিস্তার তাই ধীরে ধীরে ক্ষয় থেকে একেবারে মুছে যাওয়া পর্যন্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gone, or Kept Without Benefit",
+          "bn": "হাতছাড়া, নাকি বরকতহীন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir divides the wiping out in two. Either Allah takes the wealth completely from its owner's hand, or He denies him its blessing, so that he gets no benefit from it; rather, Allah punishes him through it in this world and for it on the Day of Resurrection. Al-Muyassar offers a similar pair. As-Sa'di joins the two instead of choosing: Allah takes away the riba and its blessing, so that it becomes a cause of calamities falling on the wealth.",
+            "bn": "ইবন কাসীর মুছে দেওয়াকে দুই ভাগে দেখেন। হয় আল্লাহ সম্পদটা মালিকের হাত থেকে পুরোপুরি সরিয়ে নেন, নয়তো তাকে সেই সম্পদের বরকত থেকে বঞ্চিত করেন, ফলে তা তার কোনো উপকারে আসে না। বরং আল্লাহ দুনিয়ায় এ সম্পদ দিয়েই তাকে শাস্তি দেন, আর কিয়ামতের দিন শাস্তি দেন এর জন্য। মুয়াসসারও কাছাকাছি দুটি অর্থ দেয়। সা'দী একটা বেছে না নিয়ে দুটোকে মিলিয়ে দেন: আল্লাহ সুদও সরিয়ে দেন, তার বরকতও। ফলে সম্পদের উপর নানা বিপদ নেমে আসার কারণ হয়ে দাঁড়ায় এই সুদ।"
+          },
+          {
+            "en": "Ibn Kathir then lets other verses speak. 5:100 says the bad and the good are not equal, even if the abundance of the bad pleases you. 8:37 has the bad heaped together, part upon part, and put into Hell. 30:39, which has its own article, says that riba given to grow within people's wealth does not grow with Allah. Read together, they warn the eye that counts. A large amount is no evidence of a good one.",
+            "bn": "এরপর ইবন কাসীর অন্য আয়াতকে কথা বলতে দেন। ৫:১০০ বলছে, মন্দ আর ভালো সমান নয়, মন্দের প্রাচুর্য যতই ভালো লাগুক। ৮:৩৭ আয়াতে মন্দকে একটার উপর আরেকটা রেখে স্তূপ করা হয়, তারপর রাখা হয় জাহান্নামে। ৩০:৩৯ নিয়ে আলাদা লেখা আছে। সেখানে বলা হয়েছে, মানুষের সম্পদের ভেতরে বাড়বে বলে যে রিবা দেওয়া হয়, আল্লাহর কাছে তা বাড়ে না। তিনটি আয়াত একসঙ্গে পড়লে সাবধান হয় সেই চোখ, যে শুধু অঙ্ক গোনে। পরিমাণ বেশি হওয়া মানেই জিনিসটা ভালো, তা নয়।"
+          },
+          {
+            "en": "How can a sum be large and still be less? Ma'arif al-Qur'an answers by asking what money is for. Gold and silver cannot remove hunger or thirst, and cannot serve as clothes; people want them as a means to comfort and self-respect. Whoever gains those benefits has been increased, even if the figure fell. Whoever loses them has been decreased, even if it rose. Its image for the second case is a swelling: the body is bigger, and no sane person wants that growth.",
+            "bn": "অঙ্কে বড়, অথচ আসলে কম, তা কী করে হয়? মাআরিফুল কুরআন জবাব খোঁজে আরেকটা প্রশ্নে: টাকা আসলে কীসের জন্য? সোনা-রুপা ক্ষুধা মেটায় না, তৃষ্ণা মেটায় না, কাপড়ের কাজও করে না। মানুষ এগুলো চায় আরাম আর সম্মানের জীবন পাওয়ার উপায় হিসেবে। সেই উপকার যে পেল, অঙ্ক কমলেও তার সম্পদ বেড়েছে। যে তা হারাল, অঙ্ক বাড়লেও তার সম্পদ কমেছে। দ্বিতীয় অবস্থার উপমা সেখানে শরীর ফুলে যাওয়া। শরীর বড় হয় ঠিকই, কিন্তু সুস্থ বুদ্ধির কেউ এমন বাড়া চায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In This World, or the Next",
+          "bn": "মুছে যাওয়াটা ঘটে কোথায়"
+        },
+        "p": [
+          {
+            "en": "Where does this happen? Al-Qurtubi places it first in this world: the blessing of riba goes, even if the amount is large. Then, under the words \"it was said\", he records another reading, that Allah wipes it out in the Hereafter. He goes on to cite Ibn 'Abbas (RA), whose words al-Baghawi relays through ad-Dahhak: no charity, hajj, jihad or keeping of family ties is accepted from it. The loss then reaches the good deeds a person hoped to do with such money.",
+            "bn": "কুরতুবী প্রথমে বলেন দুনিয়ার কথা: পরিমাণে যত বেশিই হোক, সুদের বরকত চলে যায়। তারপর 'বলা হয়েছে' কথাটি জুড়ে আরেকটি মত আনেন, আল্লাহ তা মুছে দেবেন আখিরাতে। এর পরেই তিনি ইবন আব্বাস (রাঃ)-এর কথা উদ্ধৃত করেন, বাগাভী যা এনেছেন যাহহাকের সূত্রে: এ থেকে কোনো সদকা, হজ, জিহাদ বা আত্মীয়তার হক আদায় কবুল হয় না। তাহলে এমন টাকা দিয়ে মানুষ যে নেক আমলের আশা করেছিল, ক্ষতি গিয়ে পৌঁছায় সেখানেও।"
+          },
+          {
+            "en": "As-Sa'di says something close: if the owner spends from it he is not rewarded, and it becomes his provision towards the Fire. Ma'arif al-Qur'an reports that some commentators tie the verse to the Hereafter, and calls that obvious. Then it gives what it describes as the consensus of the commentators: the wiping out and the growth certainly belong to the Hereafter, and some of their traces are seen in this world as well. The two places need not exclude each other.",
+            "bn": "সা'দীর কথাও এর কাছাকাছি। মালিক এ থেকে খরচ করলে সওয়াব পায় না, বরং তা হয়ে যায় জাহান্নামের পথে তার পাথেয়। মাআরিফুল কুরআন জানায়, কোনো কোনো মুফাসসির আয়াতটিকে আখিরাতের সঙ্গে জুড়েছেন, আর এ অর্থ একেবারেই স্পষ্ট। তারপর মুফাসসিরদের ঐকমত্য হিসেবে সেখানে বলা হয়েছে: মুছে যাওয়া আর বেড়ে ওঠা নিশ্চিতভাবেই আখিরাতের, তবে এর কিছু চিহ্ন এ দুনিয়াতেও দেখা যায়। দুই জায়গার একটি মানলে অন্যটি বাদ দিতে হয় না।"
+          },
+          {
+            "en": "Several commentators, at-Tabari, al-Qurtubi and Ibn Kathir among them, also set beside this verse a report from Ibn Mas'ud (RA), raised to the Prophet ﷺ, about how riba wealth ends. Ibn Majah records a wording of it (2279), and the page fetched here shows no grading from him. It is therefore named and not quoted, and nothing in this article rests on it.",
+            "bn": "সুদের সম্পদের শেষ পরিণতি নিয়ে ইবন মাসউদ (রাঃ) থেকে নবী ﷺ-এর কথা হিসেবে একটি বর্ণনাও আছে। তাবারী, কুরতুবী, ইবন কাসীরসহ কয়েকজন মুফাসসির এ আয়াতের পাশে সেটি রাখেন। ইবন মাজাহ এর একটি রূপ এনেছেন (২২৭৯), কিন্তু এ লেখার জন্য দেখা পাতায় বর্ণনাটির মান নিয়ে তাঁর কোনো কথা নেই। তাই এখানে শুধু উল্লেখ থাকল, উদ্ধৃতি দেওয়া হলো না। এ লেখার কোনো কথাও এর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reared Like a Foal",
+          "bn": "ঘোড়ার বাচ্চার মতো লালন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari puts the question directly: how does Allah make charities grow? By multiplying the reward for the giver, he answers, and he points to 2:261, the grain that becomes seven ears, and 2:245, the goodly loan multiplied many times over. Al-Baghawi and al-Qurtubi name two places for the growth: blessing in this world and multiplied reward in the next. As-Sa'di says that Allah sends blessing down on the wealth the charity came out of, and makes the giver's reward grow.",
+            "bn": "তাবারী সোজা প্রশ্ন তোলেন: আল্লাহ দান বাড়ান কীভাবে? নিজেই জবাব দেন, দাতার সওয়াব বহুগুণ করে। প্রমাণ হিসেবে আনেন দুটি আয়াত: ২:২৬১, যেখানে একটি দানা থেকে সাতটি শিষ হয়, আর ২:২৪৫, যেখানে উত্তম ঋণ বহুগুণ বাড়িয়ে দেওয়া হয়। বাগাভী ও কুরতুবী বাড়ার দুটি জায়গার কথা বলেন: দুনিয়ায় বরকত, আর আখিরাতে বহুগুণ সওয়াব। সা'দী বলেন, যে সম্পদ থেকে দান বেরোল আল্লাহ তাতে বরকত নামান, আর দাতার সওয়াবও বাড়িয়ে তোলেন।"
+          },
+          {
+            "en": "What does yurbi itself say? Ibn Kathir explains it plainly: He makes a thing more and causes it to grow. Al-Baghawi hears fruit in the word: Allah makes charities bear fruit. Al-Muyassar says that He makes them many, multiplies the reward of those who give, and blesses them in their wealth. Ibn Kathir then brings a hadith from al-Bukhari's book of Zakah. There the growth is pictured as rearing: a gift is looked after the way a person raises a young animal of his own.",
+            "bn": "ইউরবি শব্দটা আসলে কী বলে? ইবন কাসীরের ব্যাখ্যা সোজা: তিনি জিনিসটা বেশি করেন, বাড়িয়ে তোলেন। বাগাভী শব্দটিতে ফলের কথা শোনেন: আল্লাহ দানকে ফলবান করেন। মুয়াসসার বলে, তিনি দানকে বহু করেন, দাতাদের সওয়াব বহুগুণ করেন, আর তাদের সম্পদে বরকত দেন। এরপর ইবন কাসীর বুখারীর যাকাত অধ্যায় থেকে একটি হাদীস আনেন। সেখানে এই বেড়ে ওঠার ছবিটা লালন-পালনের: মানুষ যেমন নিজের পশুর বাচ্চাকে যত্ন করে বড় করে, দানেরও তেমনি যত্ন নেওয়া হয়।"
+          },
+          {
+            "en": "Al-Bukhari records it (1410) from Abu Hurayrah (RA): \"Whoever gives in charity the worth of a date from wholesome earnings, and Allah accepts only the wholesome, Allah accepts it with His right hand, then rears it for its owner as one of you rears his foal, until it is like the mountain\" (our translation). Muslim's wording is quoted under 30:39. At-Tirmidhi has another narration from Abu Hurayrah (662), graded hasan sahih by him, which cites this verse as confirmation from the Book of Allah.",
+            "bn": "বুখারী (১৪১০) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন: \"যে পবিত্র উপার্জন থেকে একটি খেজুরের সমমূল্য দান করে, আর আল্লাহ পবিত্র ছাড়া কিছু কবুল করেন না, আল্লাহ তা তাঁর ডান হাতে কবুল করেন। তারপর দাতার জন্য তা লালন করেন, যেমন তোমাদের কেউ নিজের ঘোড়ার বাচ্চাকে লালন করে, শেষে তা পাহাড়ের মতো হয়ে যায়\" (আমাদের অনুবাদ)। মুসলিমের ভাষ্য উদ্ধৃত আছে ৩০:৩৯-এর লেখায়। তিরমিযী আবু হুরায়রা (রাঃ) থেকে আরেকটি বর্ণনা এনেছেন (৬৬২), নিজে যাকে বলেছেন হাসান সহীহ। সেখানে আল্লাহর কিতাব থেকে সমর্থন হিসেবে এ আয়াতেরও উল্লেখ আছে।"
+          },
+          {
+            "en": "Two details of the hadith speak back to the first half of the verse. The gift is worth a single date, so the growth does not come from its size. And it must come from wholesome earnings, which meets what as-Sa'di said above: spending from riba earns no reward. What a repentant person should do with riba already taken is a separate matter, treated under 2:279.",
+            "bn": "হাদীসের দুটি কথা আয়াতের প্রথম অর্ধেকের দিকে ফিরে তাকায়। দানটা মাত্র একটা খেজুরের সমান, তাই বেড়ে ওঠাটা পরিমাণের জোরে নয়। আর দান আসতে হবে পবিত্র উপার্জন থেকে। উপরে সা'দীর কথাও এর সঙ্গে মেলে: সুদ থেকে খরচ করলে সওয়াব নেই। তওবা করা মানুষ আগে নেওয়া সুদ নিয়ে কী করবে, সে আলাদা প্রসঙ্গ, তার আলোচনা আছে ২:২৭৯-এর লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Repaid With the Opposite",
+          "bn": "উদ্দেশ্যের ঠিক উল্টো ফল"
+        },
+        "p": [
+          {
+            "en": "Why these outcomes for these acts? As-Sa'di gives a principle: the recompense is of the same kind as the deed. The one who takes riba has wronged people and taken their wealth in an unlawful way, so he is requited with the loss of his own. The one who does people good, in whatever form, has a Lord more generous than he is, who is good to him as he was good to His servants.",
+            "bn": "এই কাজের এই ফল কেন? সা'দী একটি নীতি মনে করিয়ে দেন: প্রতিদান হয় কাজেরই ধরনে। যে সুদ নেয়, সে মানুষের উপর জুলুম করেছে, শরীয়তের বাইরের পথে তাদের সম্পদ নিয়েছে। তাই তার প্রতিদান নিজের সম্পদ হারানো। আর যে নানাভাবে মানুষের উপকার করে, তার রব তার চেয়েও উদার। সে যেমন আল্লাহর বান্দাদের সঙ্গে ভালো ব্যবহার করেছে, আল্লাহও তার সঙ্গে তেমন ভালো করেন।"
+          },
+          {
+            "en": "Ibn Kathir describes the end of riba as being dealt with by the opposite of what one intended. Ma'arif al-Qur'an spells out the contrast. The giver of charity hands over what is his and takes nothing in return; the taker of riba takes what is another's and gives nothing in return. One accepts having less for the sake of Allah's pleasure, and finds his wealth blessed. The other is eager for more, and does not reach what he was chasing.",
+            "bn": "সুদের পরিণতিকে ইবন কাসীর দেখেন উদ্দেশ্যের উল্টো ফল হিসেবে: মানুষটা যা চেয়েছিল, তার সঙ্গে করা হয় ঠিক তার বিপরীত। মাআরিফুল কুরআন তফাতটা খুলে দেখায়। দাতা নিজের জিনিস অন্যকে দেয়, বদলে কিছু নেয় না। সুদগ্রহীতা অন্যের জিনিস নেয়, বদলে কিছু দেয় না। একজন আল্লাহর সন্তুষ্টির জন্য নিজের কমে যাওয়া মেনে নেয়, আর দেখে সম্পদে বরকত এসেছে। অন্যজন আরও বেশির নেশায় ছোটে, কিন্তু যার পেছনে ছোটে তার নাগাল পায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kaffar, and Then Athim",
+          "bn": "কাফফার, তারপর আছীম"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu la yuhibbu kulla kaffarin athim: and Allah does not love anyone who is kaffar and athim. Whom do the words describe? At-Tabari: everyone who persists in disbelief in his Lord and holds consuming riba lawful, and who goes on in sin without heeding his Lord's admonition. Al-Muyassar follows the same line. Al-Baghawi ties both words to the ruling: kaffar, by denying that riba is forbidden, and athim, a wrongdoer by consuming it.",
+            "bn": "ওয়াল্লাহু লা ইউহিব্বু কুল্লা কাফফারিন আছীম: আর আল্লাহ এমন কাউকে ভালোবাসেন না, যে কাফফার ও আছীম। শব্দ দুটি কাদের কথা বলে? তাবারীর মতে, যে নিজের রবের প্রতি কুফরে অটল থাকে, সুদ খাওয়াকে হালাল মনে করে, আর রবের উপদেশে কান না দিয়ে গুনাহে ডুবে থাকে। মুয়াসসারও একই পথে চলে। বাগাভী দুটো শব্দকেই জোড়েন বিধানের সঙ্গে: কাফফার, কারণ সে সুদ হারাম হওয়াকেই অস্বীকার করে, আর আছীম, কারণ সুদ খেয়ে সে পাপাচারী হয়।"
+          },
+          {
+            "en": "As-Sa'di hears ingratitude: kaffar towards Allah's blessings, a person who does not pay the charity due from him and from whose harm people are not safe. Ibn Kathir reads a heart that is kafur, and sin in word and deed, then asks why the verse should end this way. The taker of riba, he answers, is not content with the lawful share Allah gave him nor with permitted ways of earning. He denies the blessing he has, and wrongs people by consuming their wealth.",
+            "bn": "সা'দী এখানে শোনেন অকৃতজ্ঞতার কথা। এ মানুষ আল্লাহর নিয়ামতের শোকর করে না, তার উপর যে সদকা ওয়াজিব তা আদায় করে না, আর তার অনিষ্ট থেকে মানুষ নিরাপদ থাকে না। ইবন কাসীরের ব্যাখ্যায় তার অন্তর কাফূর, আর কথায় ও কাজে সে গুনাহগার। তারপর তিনি প্রশ্ন করেন, আয়াত এই কথায় শেষ হলো কেন? জবাব দেন: সুদগ্রহীতা আল্লাহর দেওয়া হালাল ভাগে সন্তুষ্ট নয়, উপার্জনের বৈধ পথেও তার মন ভরে না। সে পাওয়া নিয়ামতকে অস্বীকার করে, আর অন্যায়ভাবে মানুষের সম্পদ খেয়ে জুলুম করে।"
+          },
+          {
+            "en": "Why two words? Al-Qurtubi gives two answers. Athim is added for emphasis, since the words differ in form; or, as Ibn Furak said, it removes an ambiguity, because kaffar can also be said of the farmer who covers seed in the earth. This page leaves all these readings side by side. It passes no judgement on the faith of any Muslim who has taken riba.",
+            "bn": "দুটি শব্দ কেন? কুরতুবী দুটি উত্তর দেন। এক, জোর বাড়াতে আছীম যোগ হয়েছে, কারণ শব্দ দুটি আলাদা। দুই, ইবন ফুরাকের কথা: এতে অর্থের একটা অস্পষ্টতা কেটে যায়। মাটিতে বীজ ঢেকে দেয় যে চাষি, তাকেও কাফফার বলা যায়, আর আছীম সে অর্থ সরিয়ে দেয়। এ লেখা সব ব্যাখ্যা পাশাপাশি রেখে দিচ্ছে। সুদ নিয়েছে এমন কোনো মুসলিমের ঈমান নিয়ে এখানে কোনো ফয়সালা দেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reading Your Own Ledger",
+          "bn": "নিজের খাতাটাই পড়ুন"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes two kinds of wealth and a kind of person Allah does not love. It names no tribe, trade or nation, and it licenses nothing against any living person or community. Nor is it a tool for reading other people's fortunes: Ma'arif al-Qur'an itself grants that business free of riba also meets losses. This article rules on no modern contract or institution; those questions belong to qualified scholars.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি দুই রকম সম্পদের কথা বলে, আর এমন এক ধরনের মানুষের কথা, যাকে আল্লাহ ভালোবাসেন না। কোনো গোত্র, পেশা বা জাতির নাম এখানে নেই। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না। অন্যের ভাগ্য বিচার করার হাতিয়ারও এটি নয়। মাআরিফুল কুরআন নিজেই মেনে নেয়, সুদমুক্ত ব্যবসাতেও লোকসান হয়। আধুনিক কোনো চুক্তি বা প্রতিষ্ঠান নিয়ে এ লেখা কোনো রায় দেয় না। সে প্রশ্ন যোগ্য আলেমদের কাছে।"
+          },
+          {
+            "en": "The next verse, 2:277, turns to those who believe, do righteous deeds, establish prayer and give zakah: their reward is with their Lord, with no fear and no grief. Ibn Kathir's English abridgment, which treats the two verses together, describes them as people who thank Allah and are kind to His creation. Set beside kaffar and athim, that shows the way out: thanks where there was denial, and giving where there was taking.",
+            "bn": "পরের আয়াত ২:২৭৭ মুখ ফেরায় অন্য মানুষদের দিকে। তারা ঈমান আনে, সৎকাজ করে, নামাজ কায়েম করে, যাকাত দেয়। তাদের প্রতিদান তাদের রবের কাছে, কোনো ভয় নেই, তারা চিন্তিতও হবে না। ইবন কাসীরের ইংরেজি সংক্ষেপে দুই আয়াতের আলোচনা একসঙ্গে। সেখানে তাদের পরিচয়: তারা আল্লাহর শোকর করে, তাঁর সৃষ্টির প্রতি সদয় হয়। কাফফার আর আছীমের পাশে রাখলে বেরোনোর পথটা দেখা যায়: অস্বীকারের জায়গায় শোকর, নেওয়ার জায়গায় দেওয়া।"
+          },
+          {
+            "en": "Some questions to carry. When I say my money has grown, do I mean the figure, or the good that comes of it? Is there a small gift from clean earnings that I have held back because it looked too small to matter? A short prayer, composed for this page and not transmitted: O Allah, make what I earn wholesome, bless what stays with me, and rear for me what I give for Your sake.",
+            "bn": "কয়েকটি প্রশ্ন সঙ্গে নেওয়ার মতো। আমি যখন বলি আমার টাকা বেড়েছে, তখন কি অঙ্কটা বোঝাই, নাকি তা থেকে আসা কল্যাণ? পবিত্র উপার্জন থেকে ছোট কোনো দান কি আটকে রেখেছি, এত সামান্য যে দেওয়ার মতো মনে হয়নি? ছোট একটি দোয়া, এ লেখার জন্য রচিত, বর্ণিত নয়: হে আল্লাহ, আমার উপার্জন পবিত্র করুন, যা আমার কাছে থাকে তাতে বরকত দিন, আর আপনার সন্তুষ্টির জন্য যা দিই তা আমার জন্য লালন করে বড় করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "2:278": {
     "sections": [
       {
