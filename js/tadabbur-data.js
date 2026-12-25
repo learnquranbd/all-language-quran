@@ -62613,6 +62613,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Thank Allah for whatever takes the weight off you, and never load a person or an animal in your care beyond what they can bear.",
     "lessonBn": "যা কিছু আপনার ভার হালকা করে, তার জন্য আল্লাহর শুকরিয়া আদায় করুন। আর আপনার দায়িত্বে থাকা কোনো মানুষ বা পশুর উপর সাধ্যের বেশি বোঝা চাপাবেন না।"
+  },
+  "13:39": {
+    "reflectionEn": "Two verbs carry this short verse: He erases, He confirms. I read them and think of the parts of my life I have already closed. This illness will not lift. That quarrel will not mend. I am simply this kind of person. The verse does not tell me what is written beside my name, and no one can read it for me, or read it off anyone else. It tells me in whose hand the writing is. One of the closest Companions circled the Ka'ba in tears, asking that any misery written against him be wiped out. He did not sit and guess at his page. He asked the One who keeps it. What have I stopped asking for, because I decided it was already settled?",
+    "reflectionBn": "ছোট এই আয়াত দাঁড়িয়ে আছে দুটি ক্রিয়ার উপর: তিনি মুছে দেন, তিনি বহাল রাখেন। পড়তে পড়তে মনে পড়ে জীবনের সেই অধ্যায়গুলোর কথা, যেগুলো আমি নিজেই বন্ধ করে দিয়েছি। এই অসুখ আর সারবে না। ওই মনোমালিন্য আর মিটবে না। আমি মানুষটাই এমন। আমার নামের পাশে কী লেখা আছে, আয়াত তা বলে না। আমার হয়ে কেউ তা পড়ে দিতে পারে না, অন্য কারও বেলায়ও না। আয়াত শুধু জানায়, লেখাটা কার হাতে। ঘনিষ্ঠতম সাহাবীদের একজন কাঁদতে কাঁদতে কাবা তাওয়াফ করছিলেন আর চাইছিলেন, তাঁর নামে কোনো দুর্ভাগ্য লেখা থাকলে তা যেন মুছে দেওয়া হয়। নিজের পাতায় কী আছে, বসে বসে সে আন্দাজ তিনি করেননি। পাতাটা যাঁর কাছে, তাঁর কাছেই চেয়েছেন। সব ঠিক হয়ে গেছে ধরে নিয়ে আমি কোন চাওয়াটা চাওয়াই ছেড়ে দিয়েছি?",
+    "pointsEn": [
+      "Which du'a did I drop because I decided the answer was already no, and could I make it again tonight?",
+      "Whom have I written off as someone who will never change, as if I had seen what is written for them?",
+      "Which relative have I let drift, and what is one small step towards them this week?",
+      "What sin do I keep calling part of my nature, when I could ask for it to be erased?",
+      "When a plan of mine is wiped out, do I remember whose hand holds the writing?"
+    ],
+    "pointsBn": [
+      "উত্তর 'না' ধরে নিয়ে কোন দোয়াটা ছেড়ে দিয়েছি? আজ রাতে কি সেটা আবার করতে পারি?",
+      "কার ব্যাপারে ধরে নিয়েছি যে সে আর কখনো বদলাবে না, যেন তার জন্য কী লেখা আছে তা আমি দেখে ফেলেছি?",
+      "কোন আত্মীয়ের সঙ্গে দূরত্ব বাড়তে দিয়েছি? এ সপ্তাহে তার দিকে ছোট একটা পা কীভাবে বাড়াতে পারি?",
+      "কোন গুনাহকে নিজের স্বভাব বলে চালিয়ে যাচ্ছি, অথচ তা মুছে দেওয়ার জন্য আল্লাহর কাছে চাইতে পারতাম?",
+      "আমার কোনো পরিকল্পনা মুছে গেলে কি মনে থাকে, লেখাটা কার হাতে?"
+    ],
+    "lessonEn": "You cannot read what is written about you or anyone else, so keep asking the One who erases and confirms, and do today the good He has put within your reach.",
+    "lessonBn": "নিজের বা অন্যের জন্য কী লেখা আছে, তা আপনি পড়তে পারেন না। তাই যিনি মুছে দেন আর বহাল রাখেন, তাঁর কাছে চাইতে থাকুন, আর তিনি যে ভালো কাজ হাতের নাগালে রেখেছেন, তা আজই করুন।"
   }
 };
 

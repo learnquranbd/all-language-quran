@@ -3603,6 +3603,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "13:39": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Answer About Who Decides",
+          "bn": "ফয়সালা কার, সেই জবাব"
+        },
+        "p": [
+          {
+            "en": "Yamhu Allahu ma yasha'u wa yuthbit, wa 'indahu umm al-kitab: Allah erases what He wills and confirms, and with Him is the Mother of the Book. The verse has eight Arabic words, and it follows directly on a line about time. 13:38 told those who wanted signs on demand that no messenger could bring one except by Allah's permission, and that every term has its writing. Now the subject is the writing itself: what is wiped out, what stands, and where its source lies.",
+            "bn": "ইয়ামহুল্লাহু মা ইয়াশাউ ওয়া ইউসবিত, ওয়া ইনদাহু উম্মুল কিতাব: আল্লাহ যা চান মুছে দেন, যা চান বহাল রাখেন, আর উম্মুল কিতাব তাঁরই কাছে। আরবিতে শব্দ মাত্র আটটি। ঠিক আগের কথাটা ছিল সময় নিয়ে। যারা ইচ্ছেমতো নিদর্শন চাইত, ১৩:৩৮ আয়াত তাদের বলেছিল, আল্লাহর অনুমতি ছাড়া কোনো রাসূল নিদর্শন আনতে পারেন না, আর প্রতিটি মেয়াদের একটা লিখন আছে। এবার কথা সেই লিখন নিয়েই: তাতে কী মুছে যায়, কী থেকে যায়, আর তার উৎস কোথায়।"
+          },
+          {
+            "en": "At-Tabari and Ibn Kathir both record from Mujahid how the words were first heard. When the line about signs and permission came down, Quraysh said: we do not see, Muhammad, that you have power over anything, and the matter is already finished. This verse then came as a warning to them: if We will, We bring about for him what We will of Our command, and every Ramadan We erase and confirm what We will of people's provisions and misfortunes. It is given as Mujahid's own word, with no chain going back to the Prophet ﷺ.",
+            "bn": "কথাটা প্রথমে কোন পরিবেশে এসেছিল, মুজাহিদের সূত্রে তাবারী ও ইবন কাসীর দুজনেই তা লিখেছেন। নিদর্শন আর অনুমতির কথাটা নাযিল হলে কুরাইশ বলল: মুহাম্মদ, আমরা তো দেখছি তোমার হাতে কিছুই নেই, সব ফয়সালা আগেই হয়ে গেছে। তখন তাদের সতর্ক করতে এ আয়াত এল: আমরা চাইলে তার জন্য আমাদের হুকুম থেকে যা চাই ঘটাই। আর প্রতি রমজানে মানুষের রিযিক ও বিপদ থেকে যা চাই মুছি, যা চাই বহাল রাখি। কথাটা মুজাহিদের নিজের বলেই বর্ণিত, নবী ﷺ পর্যন্ত এর কোনো সনদ দেওয়া হয়নি।"
+          },
+          {
+            "en": "The first verb belongs to writing. Al-Qurtubi explains mahawtu al-kitab as: I removed its trace. He takes the verse to mean that Allah erases from that book what He wills by bringing it upon its people, and confirms what He wills by deferring it to its time. The second verb is recited two ways, light yuthbitu and doubled yuthabbitu, as al-Baghawi notes, and at-Tabari says the two are close in meaning. Where the commentators part is over what is being erased.",
+            "bn": "প্রথম ক্রিয়াটি লেখালেখির জগতের। কুরতুবী মাহাওতুল কিতাব কথাটার অর্থ করেন: লেখার চিহ্ন তুলে ফেললাম। তাঁর ব্যাখ্যায়, আল্লাহ সেই লিখন থেকে যা চান তা মানুষের উপর ঘটিয়ে দিয়ে মুছে ফেলেন, আর যা চান তা তার সময় পর্যন্ত পিছিয়ে বহাল রাখেন। দ্বিতীয় ক্রিয়াটির দুই কিরাআত আছে, হালকা ইউসবিতু আর জোর দিয়ে ইউসাব্বিতু। বাগাভী তা জানান, আর তাবারী বলেন দুটোর অর্থ কাছাকাছি। তাফসীরকারদের মতভেদ অন্য জায়গায়: মুছে দেওয়া হয় কী?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Matters Held Back",
+          "bn": "চারটি বিষয় বাদে"
+        },
+        "p": [
+          {
+            "en": "The first view sets limits. At-Tabari reports from Ibn 'Abbas (RA), through Sa'id ibn Jubayr, that Allah erases what He wills and confirms, except misery and happiness, life and death. Another wording says everything except happiness and misery, for those two are finished. Mujahid names the same four and says they do not change. The lists vary even under one name: al-Baghawi has Ibn 'Abbas leave out provision, lifespan, happiness and misery, and al-Qurtubi's version adds a person's creation and character.",
+            "bn": "প্রথম মত একটা সীমা টেনে দেয়। সাঈদ ইবন জুবাইরের সূত্রে তাবারী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: আল্লাহ যা চান মুছে দেন আর বহাল রাখেন, শুধু দুর্ভাগ্য ও সৌভাগ্য, জীবন ও মৃত্যু বাদে। আরেক বর্ণনায় আছে, সৌভাগ্য আর দুর্ভাগ্য বাদে সবকিছু, কারণ এ দুটির ফয়সালা হয়ে গেছে। মুজাহিদও এই চারটির নাম নেন, বলেন এগুলো বদলায় না। একই নামের অধীনেও তালিকা কিন্তু এক থাকে না। বাগাভীর বর্ণনায় ইবন আব্বাস বাদ রাখেন রিযিক, আয়ু, সৌভাগ্য আর দুর্ভাগ্য। কুরতুবীর বর্ণনায় তার সঙ্গে যোগ হয় মানুষের গড়ন আর স্বভাব।"
+          },
+          {
+            "en": "Al-Qurtubi also relays a short report raised to the Prophet ﷺ, from Ibn 'Umar, on this same question, with no grading and one condition: such a matter is not reached by opinion, so if the report is sound it must be held to, and if not, the verse stays general. Al-Baghawi places beside this view the hadith of Hudhayfa ibn Asid on what an angel writes for a child in the womb, which Muslim records (2644). Both are only mentioned here.",
+            "bn": "এ প্রশ্নেই কুরতুবী ইবন উমারের সূত্রে নবী ﷺ-এর দিকে সম্পৃক্ত একটি ছোট বর্ণনাও আনেন। তার কোনো মান তিনি জানান না, বরং একটা শর্ত জুড়ে দেন: এমন বিষয় নিজের মতামত দিয়ে জানা যায় না। বর্ণনাটি সহীহ হলে তা মানতেই হবে, আর না হলে আয়াতের অর্থ সাধারণই থাকবে। বাগাভী এ মতের পাশে রাখেন হুযায়ফা ইবন আসীদের হাদীস, মায়ের পেটে শিশুর জন্য ফেরেশতা কী লেখেন তা নিয়ে, যা মুসলিম বর্ণনা করেছেন (২৬৪৪)। এখানে দুটিরই শুধু উল্লেখ রইল।"
+          },
+          {
+            "en": "A second view, which 'Ikrima relays from Ibn 'Abbas, draws the line between two records rather than two lists of things. There is one book from which Allah erases what He wills and confirms, and there is the Mother of the Book, from which, in al-Baghawi's wording, nothing is changed. So two different answers reach us under the name of one Companion, and at-Tabari records both.",
+            "bn": "দ্বিতীয় মতটি ইকরিমা বর্ণনা করেন ইবন আব্বাস থেকেই। এখানে সীমারেখা দুই তালিকার মধ্যে নয়, দুই লিখনের মধ্যে। এক কিতাব থেকে আল্লাহ যা চান মুছে দেন, যা চান বহাল রাখেন। আর আছে উম্মুল কিতাব, বাগাভীর ভাষায় যার কিছুই বদলানো হয় না। অর্থাৎ একজন সাহাবীর নামেই দুটি আলাদা উত্তর আমাদের কাছে পৌঁছেছে, আর তাবারী দুটোই লিখে রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In Tears Around the House",
+          "bn": "কাবার চারপাশে কান্নাভেজা দোয়া"
+        },
+        "p": [
+          {
+            "en": "Others left nothing out. At-Tabari heads their view plainly: He erases all that He wills and confirms all that He wants. Much of what he brings for it is prayer. Abu 'Uthman an-Nahdi reports that 'Umar ibn al-Khattab (RA) said, while circling the House and weeping: \"O Allah, if You have written against me misery or a sin, then erase it, for You erase what You will and confirm, and with You is the Mother of the Book, so make it happiness and forgiveness\" (our translation).",
+            "bn": "অন্যরা কিছুই বাদ রাখেননি। তাবারী তাঁদের মতের শিরোনাম দেন সোজা কথায়: তিনি যা চান সবই মুছে দেন, যা ইচ্ছা করেন সবই বহাল রাখেন। এর পক্ষে তিনি যা আনেন, তার অনেকটাই দোয়া। আবু উসমান নাহদী বর্ণনা করেন, উমার ইবনুল খাত্তাব (রাঃ) কাঁদতে কাঁদতে বাইতুল্লাহ তাওয়াফ করছিলেন আর বলছিলেন: \"হে আল্লাহ, আপনি যদি আমার উপর কোনো দুর্ভাগ্য বা গুনাহ লিখে থাকেন, তবে তা মুছে দিন। আপনি তো যা চান মুছে দেন আর বহাল রাখেন, আর উম্মুল কিতাব আপনারই কাছে। তাই একে সৌভাগ্য আর মাগফিরাত করে দিন\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "He hands the verse's own words back to Allah as the ground of his request. Al-Qurtubi gives a version with both halves: if You wrote me among the people of happiness, confirm me there, and if among the people of misery and sin, erase me and confirm me among the people of happiness and forgiveness. He relates a like prayer from Ibn Mas'ud (RA), and says Abu Wa'il used to pray in these terms often. Al-Baghawi reports from 'Umar and Ibn Mas'ud that He erases happiness and misery as well, and provision and lifespan.",
+            "bn": "আয়াতের কথাগুলোই তিনি আল্লাহর সামনে তুলে ধরেন, আর তার ভরসায় নিজের চাওয়াটা চান। কুরতুবীর বর্ণনায় দোয়াটির দুটি দিকই আছে: আমাকে সৌভাগ্যবানদের মধ্যে লিখে থাকলে সেখানেই বহাল রাখুন, আর দুর্ভাগা ও গুনাহগারদের মধ্যে লিখে থাকলে সেখান থেকে মুছে সৌভাগ্য ও মাগফিরাতের অধিকারীদের মধ্যে বহাল করুন। ইবন মাসউদ (রাঃ) থেকেও তিনি এমন দোয়া আনেন, আর বলেন আবু ওয়াইল প্রায়ই এভাবে দোয়া করতেন। বাগাভী উমার ও ইবন মাসউদ থেকে বর্ণনা করেন, আল্লাহ সৌভাগ্য-দুর্ভাগ্যও মুছে দেন, রিযিক আর আয়ুও।"
+          },
+          {
+            "en": "Al-Qurtubi calls this general sense the more apparent one, while at-Tabari goes on to prefer another reading. The reflection on 44:4 tells how Mujahid, asked twice about such a prayer, first called it good and later said that the book of misery and happiness is fixed. 'Umar's words are a Companion's supplication, not a saying of the Prophet ﷺ. What the scene shows is how 'Umar used the verse. He did not treat it as a riddle about himself to be solved. He read it as a reason to ask, and he asked in tears, on his feet, at the House.",
+            "bn": "কুরতুবীর মতে এই সাধারণ অর্থটাই বেশি স্পষ্ট। তাবারী অবশ্য পরে অন্য এক ব্যাখ্যাকে এগিয়ে রাখেন। ৪৪:৪ আয়াতের আলোচনায় আছে, এমন এক দোয়া নিয়ে মুজাহিদকে দুবার জিজ্ঞেস করা হলে তিনি প্রথমে একে ভালো বলেন, আর পরে বলেন দুর্ভাগ্য ও সৌভাগ্যের লিখন স্থির। উমারের কথাগুলো একজন সাহাবীর দোয়া, নবী ﷺ-এর বাণী নয়। দৃশ্যটা দেখায়, উমার আয়াতটিকে কীভাবে কাজে লাগিয়েছিলেন। নিজেকে নিয়ে কোনো ধাঁধা মেলাতে তিনি বসেননি। আয়াতটি তাঁর কাছে ছিল চাওয়ার কারণ। আর তিনি চেয়েছেন চোখভরা পানি নিয়ে, হাঁটতে হাঁটতে, বাইতুল্লাহর পাশে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rulings, Lifespans and Sins",
+          "bn": "বিধান, আয়ু আর গুনাহ"
+        },
+        "p": [
+          {
+            "en": "Other readings look elsewhere. For Ibn 'Abbas, as 'Ali ibn Abi Talha relays him, the subject is the Qur'an's rulings: Allah replaces what He wills and abrogates it, and confirms what He wills and does not replace it. Qatada and Ibn Zayd read it the same way, and Qatada compares 2:106, whose own reflection takes up abrogation. Ma'arif al-Qur'an, setting out this view, compares a physician who prescribes for today's condition and already knows the medicine will later be changed.",
+            "bn": "অন্য ব্যাখ্যাগুলো তাকায় ভিন্ন দিকে। আলী ইবন আবি তালহার বর্ণনায় ইবন আব্বাস বলেন, এখানে কথা কুরআনের বিধান নিয়ে: আল্লাহ যা চান বদলে দিয়ে রহিত করেন, আর যা চান বহাল রাখেন, বদলান না। কাতাদা ও ইবন যায়দের ব্যাখ্যাও একই, আর কাতাদা একে মেলান ২:১০৬ আয়াতের সঙ্গে। বিধান রহিত হওয়ার আলোচনা আছে সে আয়াতের লেখায়। এ মত বোঝাতে মাআরিফুল কুরআন এক চিকিৎসকের উদাহরণ দেয়। তিনি রোগীর আজকের অবস্থা দেখে ওষুধ দেন, আর আগে থেকেই জানেন পরে ওষুধ বদলাতে হবে।"
+          },
+          {
+            "en": "Al-Hasan reads it of lives: Allah erases the one whose term has come, and confirms the one still alive, running on to his term. At-Tabari prefers this, together with Mujahid's report about Quraysh, because of the setting. The idolaters had asked for signs, and 13:38 told them that what is decreed for them has a term fixed in a book. When it comes, he says, Allah brings what He wills on those whose time is near: provision cut off, ruin, a fall from high standing, wealth lost. That is His erasing. Those with term and provision left He leaves as they are.",
+            "bn": "হাসান আয়াতটি পড়েন মানুষের জীবন নিয়ে: যার মেয়াদ এসে গেছে, আল্লাহ তাকে মুছে দেন। আর বহাল রাখেন তাকে, যে এখনো বেঁচে আছে, নিজের মেয়াদের দিকে এগোচ্ছে। কুরাইশ নিয়ে মুজাহিদের বর্ণনার সঙ্গে মিলিয়ে তাবারী এ ব্যাখ্যাই বেছে নেন, কারণ আগের কথার সঙ্গে এটি মেলে। মুশরিকরা নিদর্শন চেয়েছিল, আর ১৩:৩৮ আয়াত তাদের জানিয়েছিল, তাদের ব্যাপারে ফয়সালার একটা মেয়াদ কিতাবে স্থির আছে। তিনি বলেন, সে সময় এলে যাদের মেয়াদ ফুরিয়ে এসেছে, আল্লাহ তাদের উপর যা চান তা-ই আনেন: রিযিক বন্ধ হওয়া, ধ্বংস, উঁচু মর্যাদা থেকে পতন, সম্পদ হারানো। এটাই তাঁর মুছে দেওয়া। আর যার মেয়াদ ও রিযিক বাকি, তাকে তিনি যেমন আছে তেমনই রাখেন।"
+          },
+          {
+            "en": "Others hear forgiveness in it. Sa'id ibn Jubayr says Allah forgives what He wills of His servants' sins and leaves what He wills unforgiven, and Ibn Kathir relates from him that the verse has the sense of 2:284: He forgives whom He wills and punishes whom He wills. 'Ikrima says He erases sins through repentance and confirms good deeds in their place, and al-Baghawi and al-Qurtubi cite 25:70 with his words.",
+            "bn": "অন্যরা এখানে শোনেন মাগফিরাতের কথা। সাঈদ ইবন জুবাইর বলেন, আল্লাহ বান্দাদের গুনাহ থেকে যা চান মাফ করেন, আর যা চান মাফ না করে রেখে দেন। ইবন কাসীর তাঁর থেকে বর্ণনা করেন, এ আয়াতের অর্থ ২:২৮৪ আয়াতের মতো: তিনি যাকে চান মাফ করেন, যাকে চান শাস্তি দেন। ইকরিমা বলেন, তওবার মাধ্যমে তিনি গুনাহ মুছে দেন আর তার জায়গায় নেকি বসান। তাঁর এ কথার সঙ্গে বাগাভী ও কুরতুবী ২৫:৭০ আয়াত আনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Readings That Bring a Verse",
+          "bn": "যেসব ব্যাখ্যা আয়াত সঙ্গে আনে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi gather smaller readings as well, and some come with a verse of their own. As-Suddi says that what is erased is the moon and what is confirmed is the sun, and he points to 17:12, where the same verb is used: the sign of the night is erased, and the sign of the day made to give sight. Ar-Rabi' ibn Anas reads it of souls taken in sleep. Allah holds back the one whose death He wills and returns the one He wills to remain, and for this he cites 39:42.",
+            "bn": "কুরতুবী ও বাগাভী আরও কিছু ছোট ব্যাখ্যা জড়ো করেন, তার কয়েকটি নিজের একটি আয়াত সঙ্গে নিয়ে আসে। সুদ্দী বলেন, যা মুছে দেওয়া হয় তা চাঁদ, আর যা বহাল থাকে তা সূর্য। তিনি দেখান ১৭:১২ আয়াত, যেখানে একই ক্রিয়া এসেছে: রাতের নিদর্শন মুছে দেওয়া হলো, আর দিনের নিদর্শনকে করা হলো আলোকময়। রাবী ইবন আনাস কথাটি পড়েন ঘুমের মধ্যে তুলে নেওয়া রূহ নিয়ে। আল্লাহ যার মৃত্যু চান তার রূহ রেখে দেন, আর যাকে বাঁচিয়ে রাখতে চান তার রূহ ফিরিয়ে দেন। এর জন্য রাবী আনেন ৩৯:৪২ আয়াত।"
+          },
+          {
+            "en": "Al-Qurtubi gives another, with no chain, from 'Ali ibn Abi Talib (RA): Allah erases what He wills of the generations, as in 36:31, how many generations We destroyed before them, and confirms what He wills of them, as in 23:31, then We brought forth after them another generation. Ad-Dahhak thinks of the recorders' book, from which whatever carries neither reward nor punishment is dropped; the reflection on 50:18 describes that sifting. These are the words of those named, not sayings of the Prophet ﷺ.",
+            "bn": "কুরতুবী সনদ ছাড়াই আরেকটি ব্যাখ্যা আনেন আলী ইবন আবী তালিব (রাঃ) থেকে: আল্লাহ প্রজন্মগুলোর মধ্যে যা চান মুছে দেন, যেমন ৩৬:৩১ আয়াতে আছে, তাদের আগে কত প্রজন্মকে আমরা ধ্বংস করেছি। আর যা চান বহাল রাখেন, যেমন ২৩:৩১ আয়াতে আছে, তারপর তাদের পরে আমরা অন্য এক প্রজন্ম সৃষ্টি করলাম। দাহহাকের কাছে কথাটা লেখক ফেরেশতাদের খাতা নিয়ে, যেখান থেকে সওয়াব বা শাস্তি কিছুই নেই এমন সব বাদ পড়ে। এই বাছাইয়ের বর্ণনা আছে ৫০:১৮ আয়াতের আলোচনায়। এগুলো যাঁদের নাম বলা হলো তাঁদেরই কথা, নবী ﷺ-এর বাণী নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Book Behind the Books",
+          "bn": "সব লিখনের মূল যেখানে"
+        },
+        "p": [
+          {
+            "en": "The verse closes with wa 'indahu umm al-kitab, and here too the early voices differ. Malik ibn Dinar asked al-Hasan what the Mother of the Book was. The lawful and the unlawful, he said. Then what is al-hamdu lillahi rabb al-'alamin? That, he answered, is the Mother of the Qur'an. Ibn 'Abbas is reported to have said that it is the Reminder. When Ibn 'Abbas himself asked Ka'b, the reply was that it is Allah's knowledge of what He would create and of what His creation would do.",
+            "bn": "আয়াত শেষ হয় ওয়া ইনদাহু উম্মুল কিতাব দিয়ে, আর এখানেও পূর্বসূরিরা একমত নন। মালিক ইবন দীনার হাসানকে জিজ্ঞেস করলেন, উম্মুল কিতাব কী? তিনি বললেন, হালাল আর হারাম। তাহলে আলহামদু লিল্লাহি রাব্বিল আলামীন? তিনি জবাব দিলেন, ওটা উম্মুল কুরআন। ইবন আব্বাস থেকে বর্ণিত আছে, এটি হলো যিকর। আবার ইবন আব্বাস নিজে যখন কা'বকে জিজ্ঞেস করেন, জবাব আসে: এটি আল্লাহর ইলম, তিনি কী সৃষ্টি করবেন আর তাঁর সৃষ্টি কী করবে, সেই জ্ঞান।"
+          },
+          {
+            "en": "Qatada explains it as the whole of the Book and its origin. At-Tabari chooses this, because the words come straight after erasing and confirming: with Him is the origin of what is confirmed and what is erased, all of it gathered in a book that is with Him. Al-Baghawi, al-Muyassar, as-Sa'di and Ma'arif al-Qur'an identify it as the Preserved Tablet, and al-Baghawi adds that it is neither replaced nor altered. Mother, on this reading, means source: al-Baghawi glosses the phrase as asl al-kitab, the root of the Book.",
+            "bn": "কাতাদার ব্যাখ্যায় এটি পুরো কিতাব আর তার মূল। তাবারী এটাই বেছে নেন, কারণ কথাটা এসেছে মুছে দেওয়া আর বহাল রাখার ঠিক পরে। তাই অর্থ দাঁড়ায়: যা বহাল থাকে আর যা মুছে যায়, সবকিছুর মূল তাঁর কাছে, পুরোটাই তাঁর কাছে থাকা এক কিতাবে। বাগাভী, মুয়াসসার, সা'দী আর মাআরিফুল কুরআন একে বলেন লাওহে মাহফুজ। বাগাভী যোগ করেন, তা বদলানো হয় না, পাল্টানোও হয় না। এ ব্যাখ্যায় উম্ম মানে উৎস। বাগাভী কথাটার অর্থ করেন আসলুল কিতাব, অর্থাৎ কিতাবের মূল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Branches, and What Holds Them",
+          "bn": "ডালপালা আর তার শিকড়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di carries that image on. The Tablet is the root to which all things go back, and they are its branches. Change, he says, happens in the branches, such as the deeds of day and night that the angels write, and Allah has set causes for their being confirmed and causes for their being erased. Those causes never go beyond what is inscribed in the Tablet, and nothing changes in what Allah already knew and His Pen wrote. Ma'arif al-Qur'an says much the same: the record in the angels' hands shifts, the original Book does not.",
+            "bn": "সা'দী এই ছবিটাকেই এগিয়ে নেন। লাওহে মাহফুজ হলো শিকড়, সবকিছু তার দিকেই ফেরে, আর সবকিছু তারই ডালপালা। তিনি বলেন, বদল ঘটে ডালপালায়, যেমন ফেরেশতারা দিন-রাতের যে আমল লেখেন তাতে। সেগুলো বহাল থাকার কারণ আল্লাহ ঠিক করে দিয়েছেন, মুছে যাওয়ার কারণও। সেসব কারণ লাওহে মাহফুজে যা লেখা আছে তার বাইরে যায় না। আল্লাহ আগে থেকে যা জানেন আর তাঁর কলম যা লিখেছে, তাতে কোনো বদল নেই। মাআরিফুল কুরআনের কথাও প্রায় একই: বদলায় ফেরেশতাদের হাতে থাকা লিখন, মূল কিতাব বদলায় না।"
+          },
+          {
+            "en": "This reflection goes no further than that. It has set the views side by side under their names and ranked none of them, because the verse does not list what is erased; it says only what He wills. The reflection on 71:4 leaves a neighbouring question open in the same way. What the verse does state is plain enough to live by. The erasing is His, the confirming is His, and the Mother of the Book is with Him.",
+            "bn": "এ লেখা এর বেশি এগোয় না। মতগুলো যাঁর যাঁর নামে পাশাপাশি রাখা হলো, কোনোটিকে উপরে-নিচে বসানো হলো না। কারণ কী মুছে যায়, আয়াত তার তালিকা দেয় না, শুধু বলে: যা তিনি চান। ৭১:৪ আয়াতের আলোচনাও কাছাকাছি একটি প্রশ্ন এভাবেই খোলা রেখেছে। তবে আয়াত যা স্পষ্ট বলে, তা দিয়েই পথ চলা যায়। মুছে দেন তিনি, বহাল রাখেন তিনি, আর উম্মুল কিতাব তাঁরই কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Causes We Are Told to Take",
+          "bn": "যে কাজ আমাদের হাতে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's examples of causes are things people actually do. Allah has made goodness, keeping family ties and kindness causes of long life and wide provision, he says, and sins a cause of the blessing being wiped from both. Al-Qurtubi brings to this verse the hadith that al-Bukhari (5986) and Muslim (2557) record from Anas ibn Malik (RA), where the Prophet ﷺ ties wider provision and longer life to the bonds of kin. The reflection on 17:26 quotes it.",
+            "bn": "সা'দী কারণের যে উদাহরণগুলো দেন, সেগুলো মানুষ সত্যিই করে এমন কাজ। তিনি বলেন, সদাচরণ, আত্মীয়তা রক্ষা আর ভালো ব্যবহারকে আল্লাহ দীর্ঘ আয়ু ও প্রশস্ত রিযিকের কারণ করেছেন, আর গুনাহকে করেছেন এ দুইয়ের বরকত মুছে যাওয়ার কারণ। কুরতুবী এ আয়াতে সেই হাদীস আনেন, যা বুখারী (৫৯৮৬) ও মুসলিম (২৫৫৭) আনাস ইবন মালিক (রাঃ) থেকে বর্ণনা করেছেন। তাতে নবী ﷺ প্রশস্ত রিযিক আর দীর্ঘ আয়ুকে জুড়ে দেন আত্মীয়তার বন্ধনের সঙ্গে। ১৭:২৬ আয়াতের আলোচনায় হাদীসটি উদ্ধৃত আছে।"
+          },
+          {
+            "en": "Ibn Kathir brings another narration, from Thawban, which Ibn Majah records (4022). It speaks of supplication and the decree, of goodness and lifespan, and of sin and lost provision. The reflection on 14:7 gives its wording and notes that no grading is shown with it. Ibn Kathir says only that it may lend some support to the view that Allah cancels what He wills of what is decreed.",
+            "bn": "ইবন কাসীর আরেকটি বর্ণনা আনেন, সাওবান (রাঃ) থেকে, যা ইবন মাজাহ লিপিবদ্ধ করেছেন (৪০২২)। তাতে আছে দোয়া আর তাকদীরের কথা, নেক আচরণ আর আয়ুর কথা, গুনাহ আর রিযিক হারানোর কথা। ১৪:৭ আয়াতের আলোচনায় এর ভাষা আছে, আর সেখানে বলা আছে যে এর সঙ্গে কোনো মান দেখানো হয়নি। ইবন কাসীর শুধু এটুকু বলেন যে এতে এ মতের কিছুটা সমর্থন মিলতে পারে: নির্ধারিত বিষয় থেকে আল্লাহ যা চান রহিত করেন।"
+          },
+          {
+            "en": "No one learns from this verse who is written as what. It gives nobody the right to call another person doomed, and its warning to those who once demanded signs licenses nothing against any living person or community. Nor does it let me settle the matter against myself and stop asking; 'Umar did not. What it asks for is small and daily: a call to the relative I have let drift, a sin left and repented of, a du'a made again for something I had filed as finished, and the rest left with the One who has the Book.",
+            "bn": "কার নামে কী লেখা আছে, এ আয়াত থেকে কেউ তা জানতে পারে না। কাউকে ধ্বংসপ্রাপ্ত বলে দেওয়ার অধিকার এ আয়াত কাউকে দেয় না। একসময় যারা নিদর্শন দাবি করেছিল, সতর্কবাণী ছিল তাদের জন্য। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে তা কোনো কিছুর অনুমতি দেয় না। আবার নিজের বিরুদ্ধে নিজেই ফয়সালা দিয়ে চাওয়া বন্ধ করার সুযোগও এতে নেই। উমার তা করেননি। আয়াত যা চায় তা ছোট, রোজকার: দূরে সরে যাওয়া আত্মীয়কে একটা ফোন, একটা গুনাহ ছেড়ে তওবা, শেষ হয়ে গেছে ভেবে রাখা কোনো চাওয়া নিয়ে আবার দোয়া। আর বাকিটা তাঁর হাতে, কিতাব যাঁর কাছে।"
+          }
+        ]
+      }
+    ]
+  },
   "13:41": {
     "sections": [
       {
