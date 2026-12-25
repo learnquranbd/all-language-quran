@@ -58733,6 +58733,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A name on a list is not the condition: believe in Allah and the Last Day, do what is right, and stay with it until you meet your Lord.",
     "lessonBn": "তালিকায় নাম থাকাই শর্ত নয়। আল্লাহ ও শেষ দিনে ঈমান রাখুন, নেক আমল করুন, আর রবের সঙ্গে দেখা হওয়া পর্যন্ত এর উপর অটল থাকুন।"
+  },
+  "2:77": {
+    "reflectionEn": "They had met the believers and said, we believe. Then, alone, some of them scolded the others: why tell them what Allah has opened to you, so that they can argue against you with it before your Lord? One question answers the whole whisper: do they not know that Allah knows what they conceal and what they declare? They wanted a truth kept from the people it would help, as if the One who judges could only learn of it from them. I know that habit. I lower my voice, change the wording, leave out the part that counts against me. People may never find out. But nothing is missing from what He knows. What would I say differently if I remembered that?",
+    "reflectionBn": "মুমিনদের সামনে তারা বলে এসেছিল, আমরা ঈমান এনেছি। তারপর নিজেরা একা হতেই কয়েকজন বাকিদের বকতে লাগল: আল্লাহ তোমাদের কাছে যা খুলে দিয়েছেন, তা ওদের বলতে গেলে কেন? ওরা তো তোমাদের রবের সামনে তা দিয়েই তোমাদের বিরুদ্ধে যুক্তি দাঁড় করাবে! গোটা ফিসফিসের জবাব এল একটিমাত্র প্রশ্নে: তারা কি জানে না, তারা যা গোপন করে আর যা প্রকাশ করে, আল্লাহ সবই জানেন? একটা সত্য যাদের কাজে লাগত, তাদের কাছ থেকেই তা সরিয়ে রাখা হচ্ছিল। যেন বিচার যিনি করবেন, তিনি কেবল ওদের মুখেই খবরটা পাবেন। এ অভ্যাস আমার অচেনা নয়। গলা নামাই, কথাটা একটু ঘুরিয়ে বলি, যেটুকু আমার বিরুদ্ধে যায় সেটুকু বাদ দিই। মানুষ হয়তো কোনো দিন জানবে না। কিন্তু তাঁর জানায় কোনো ফাঁক নেই। এ কথা মনে থাকলে আমি কোন কথাটা অন্যভাবে বলতাম?",
+    "pointsEn": [
+      "What have I lately asked someone to keep quiet, and was it to protect a person or to protect my own position?",
+      "When a fact would help the other side of an argument, do I bring it forward or hope nobody notices it?",
+      "Is there something I say in company and take back once the door is closed?",
+      "Whose finding out do I fear more than the fact that Allah already knows?",
+      "What good have I done that only Allah knows about, and is it enough for me that He knows?"
+    ],
+    "pointsBn": [
+      "সম্প্রতি কাকে কোন কথা চেপে যেতে বলেছি? সেটা কি কোনো মানুষকে বাঁচাতে, নাকি নিজের অবস্থান বাঁচাতে?",
+      "তর্কে কোনো তথ্য অন্য পক্ষের কাজে লাগবে জানলে আমি কি তা নিজেই সামনে আনি, নাকি মনে মনে চাই কারও চোখে না পড়ুক?",
+      "এমন কোনো কথা কি আছে, যা সবার সামনে বলি আর দরজা বন্ধ হলেই ফিরিয়ে নিই?",
+      "আল্লাহ তো আগেই জানেন। তবু কার জেনে ফেলাকে আমি তার চেয়ে বেশি ভয় পাই?",
+      "আমার কোন নেক কাজের কথা আল্লাহ ছাড়া কেউ জানে না? তিনি জানেন, এটুকুই কি আমার জন্য যথেষ্ট?"
+    ],
+    "lessonEn": "Allah knows the private word as fully as the public one, so let what you say behind a closed door be something you would not need to hide.",
+    "lessonBn": "সবার সামনে বলা কথা আর আড়ালে বলা কথা, আল্লাহ দুটোই সমান জানেন। তাই বন্ধ দরজার ওপাশেও এমন কথাই বলুন, যা লুকানোর দরকার হয় না।"
   }
 };
 

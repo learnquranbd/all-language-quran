@@ -5651,6 +5651,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:77": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Question After the Whisper",
+          "bn": "ফিসফিসের পরে এক প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "A-wa-la ya'lamuna anna Allaha ya'lamu ma yusirruna wa ma yu'linun: do they not know that Allah knows what they conceal and what they declare? The question follows a scene. In 2:76 a group meets the believers and says, 'We believe.' When they are alone with one another, some of them scold the others: do you talk to them about what Allah has opened to you, so that they can argue with you about it before your Lord? This verse is Allah's answer to that private sentence.",
+            "bn": "আওয়ালা ইয়ালামূনা আন্নাল্লাহা ইয়ালামু মা ইউসিররূনা ওয়া মা ইউলিনূন: তারা কি জানে না, তারা যা গোপন করে আর যা প্রকাশ করে, আল্লাহ সবই জানেন? প্রশ্নটা এসেছে একটা দৃশ্যের পিঠে। ২:৭৬ আয়াতে একদল লোক মুমিনদের সঙ্গে দেখা হলে বলে, ‘আমরা ঈমান এনেছি।’ তারপর নিজেরা একা হলে তাদের কেউ কেউ বাকিদের বকে: আল্লাহ তোমাদের কাছে যা খুলে দিয়েছেন, তা কি ওদের বলে দিচ্ছ, যাতে তোমাদের রবের সামনে ওরা তা দিয়ে তোমাদের বিরুদ্ধে যুক্তি দেয়? আড়ালে বলা সেই কথার জবাব এ আয়াত, আর জবাবটা আল্লাহর।"
+          },
+          {
+            "en": "What had been told? At-Tabari, on 2:76, lists several views. Abu al-'Aliya and Qatada say it was the description of Muhammad ﷺ that Allah had sent down in their Book. As-Suddi says it was the punishment that had come upon them. At-Tabari prefers to read it as Allah's sending of Muhammad ﷺ, because the verse opens with their telling the Prophet ﷺ and his Companions that they believed in what he brought, and its end should match its beginning.",
+            "bn": "কী বলে দেওয়া হয়েছিল? ২:৭৬ আয়াতের আলোচনায় তাবারী কয়েকটি মত আনেন। আবুল আলিয়া ও কাতাদা বলেন, তা ছিল মুহাম্মাদ ﷺ-এর বর্ণনা, যা আল্লাহ তাদের কিতাবে নাযিল করেছিলেন। সুদ্দী বলেন, তা ছিল তাদের উপর নেমে আসা শাস্তির কথা। তাবারীর পছন্দ, এর অর্থ মুহাম্মাদ ﷺ-কে আল্লাহর পাঠানো। কারণ আয়াতের শুরুতে তারা নবী ﷺ ও তাঁর সাহাবীদের বলেছিল, তিনি যা এনেছেন তাতে তারা ঈমান এনেছে। তাই শেষটাও শুরুর সঙ্গে মেলা উচিত।"
+          },
+          {
+            "en": "Who, then, is being asked? At-Tabari takes the question as aimed at the ones who did the blaming: those who reproached their brothers for saying 'we believe', and for telling the believers what their books held about the Messenger's ﷺ description and his being sent. Ma'arif al-Qur'an, commenting on 2:77 to 2:79 together, lets it reach both sides: the hypocrites who hid their disbelief from the Muslims, and the other group, who told them not to disclose the verses of the Torah that speak of him ﷺ.",
+            "bn": "তাহলে প্রশ্নটা কাদের করা হচ্ছে? তাবারীর মতে, যারা দোষ দিচ্ছিল তাদের। তাদের ভাইয়েরা মুমিনদের বলেছিল ‘আমরা ঈমান এনেছি’, আর রাসূল ﷺ-এর বর্ণনা ও তাঁর আগমনের কথা নিজেদের কিতাবে যা আছে তা জানিয়েছিল। এ জন্যই তারা ভাইদের তিরস্কার করছিল। মাআরিফুল কুরআন ২:৭৭ থেকে ২:৭৯ আয়াতের আলোচনা একসঙ্গে করে, আর প্রশ্নটাকে দুই পক্ষের দিকেই নিয়ে যায়। এক পক্ষ সেই মুনাফিকেরা, যারা মুসলিমদের কাছ থেকে নিজেদের কুফর লুকাত। অন্য পক্ষ তাদের সেই সঙ্গীরা, যারা বলত তাওরাতের যেসব আয়াতে নবী ﷺ-এর কথা আছে তা ফাঁস কোরো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rebuke Shaped as a Question",
+          "bn": "প্রশ্নের ভাষায় তিরস্কার"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi names what kind of question this is. Allah, he says, rebuked them with a rebuke that is recited, and 'do they not know' is a question whose meaning is reproof and reproach. The Muyassar lets that tone be heard in its paraphrase: do they do all these crimes, and not know that Allah knows everything they hide and everything they show? The question sets what they were doing beside a fact that the doing had ignored.",
+            "bn": "এ কেমন প্রশ্ন, কুরতুবী তা বলে দেন। তাঁর কথায়, আল্লাহ তাদের এমন এক তিরস্কার করেছেন যা তিলাওয়াত করা হয়। ‘তারা কি জানে না’ প্রশ্নের আদলে আসলে ধমক ও ভর্ৎসনা। মুয়াসসারের ভাবার্থেও সেই সুর শোনা যায়: এত সব অপরাধ তারা করছে, অথচ জানে না যে তারা যা কিছু লুকায় আর যা কিছু দেখায়, আল্লাহ সবই জানেন? তারা যা করছিল, প্রশ্নটা তার পাশে এমন এক সত্য এনে রাখে, যা তারা কাজের সময় হিসাবেই ধরেনি।"
+          },
+          {
+            "en": "Al-Baghawi has 'they hide' for yusirrun and 'they show' for yu'linun. At-Tabari gives each verb its place. What they conceal is what they hide from the believers when they are alone; what they declare is what they show to Muhammad ﷺ and his believing Companions when they meet them. The pair therefore follows the two halves of 2:76, the meeting and the withdrawal. The people in front of them changed; Allah's knowledge did not.",
+            "bn": "বাগাভীর কাছে ইউসিররূন মানে তারা লুকায়, আর ইউলিনূন মানে তারা প্রকাশ করে। তাবারী প্রতিটি ক্রিয়াকে তার জায়গা দেখিয়ে দেন। নিজেরা একা থাকলে মুমিনদের কাছ থেকে যা লুকায়, তা-ই তাদের গোপন কথা। আর মুহাম্মাদ ﷺ ও তাঁর মুমিন সাহাবীদের সঙ্গে দেখা হলে যা দেখায়, তা-ই তাদের প্রকাশ্য কথা। ২:৭৬ আয়াতেও ঠিক এ দুটি ভাগ আছে: আগে সাক্ষাৎ, পরে আড়ালে সরে যাওয়া। তাদের সামনের মানুষ বদলেছে, আল্লাহর জানা বদলায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Exactly Was Kept Back",
+          "bn": "ঠিক কোন কথা চাপা ছিল"
+        },
+        "p": [
+          {
+            "en": "On what they concealed, two early answers stand in the sources. Abu al-'Aliya says it was their disbelief in Muhammad ﷺ and their denial of him, while they found him written in what they had. Qatada says the same in at-Tabari's report: their disbelief, and their denial of Muhammad ﷺ when they were alone with one another. Al-Qurtubi's short gloss agrees: what they concealed was their disbelief. On this answer the secret is a refusal.",
+            "bn": "তারা কী গোপন করত, এ নিয়ে প্রথম যুগের দুটি উত্তর পাওয়া যায়। আবুল আলিয়া বলেন, তা ছিল মুহাম্মাদ ﷺ-কে অবিশ্বাস ও অস্বীকার করা, অথচ নিজেদের কাছে তারা তাঁর কথা লেখা পেত। তাবারীর বর্ণনায় কাতাদাও একই কথা বলেন: তাদের কুফর, আর নিজেরা একা হলে মুহাম্মাদ ﷺ-কে অস্বীকার করা। কুরতুবীর ছোট ব্যাখ্যাও এর সঙ্গে মেলে: তারা যা গোপন করত তা তাদের কুফর। এ উত্তরে গোপন জিনিসটা হলো প্রত্যাখ্যান।"
+          },
+          {
+            "en": "Al-Hasan, as Ibn Kathir relays him, describes an act instead. When they turned away from the Companions of Muhammad ﷺ and were alone with one another, they forbade each other to tell any of the Companions what Allah had opened to them in their Book, fearing that the Companions would argue against them, with what was in their own Book, before their Lord. On this answer the secret is an agreement: a truth they all knew was not to leave the room.",
+            "bn": "ইবন কাসীর হাসানের যে কথা আনেন, তাতে উত্তরটা একটা কাজের বিবরণ। মুহাম্মাদ ﷺ-এর সাহাবীদের কাছ থেকে ফিরে এসে নিজেরা একা হলে তারা একে অন্যকে নিষেধ করত: তাদের কিতাবে আল্লাহ যা খুলে দিয়েছেন, তা যেন কোনো সাহাবীকে বলা না হয়। তাদের ভয় ছিল, তাদেরই কিতাবের কথা দিয়ে সাহাবীরা রবের সামনে তাদের বিরুদ্ধে যুক্তি দেবেন। এ উত্তরে গোপন জিনিসটা হলো একটা বোঝাপড়া। সত্যটা তাদের সবার জানা, তবে তা ঘরের বাইরে যাওয়া চলবে না।"
+          },
+          {
+            "en": "Ibn Kathir sets the two side by side and does not choose. At-Tabari's own paraphrase carries both together. What they hid from the believers, he writes, was their disbelief, their blaming each other for having openly acknowledged Muhammad ﷺ and for having said 'we believe', and their forbidding each other to tell the believers what their books had settled about his prophethood, his description and his being sent. Read that way, the refusal was the thing hidden, and the agreement was the means of hiding it.",
+            "bn": "ইবন কাসীর দুটি উত্তর পাশাপাশি রাখেন, কোনোটি বেছে নেন না। তাবারীর নিজের ব্যাখ্যায় দুটোই একসঙ্গে আছে। তিনি লেখেন, মুমিনদের কাছ থেকে তারা লুকাত নিজেদের কুফর। লুকাত একে অন্যকে দেওয়া দোষ, কেন মুহাম্মাদ ﷺ-কে প্রকাশ্যে মেনে নেওয়ার কথা বললে, কেন বললে ‘আমরা ঈমান এনেছি’। আর লুকাত পরস্পরকে করা নিষেধ, তাঁর নবুয়ত, বর্ণনা ও আগমন নিয়ে তাদের কিতাবে যা স্থির হয়ে আছে তা যেন মুমিনদের বলা না হয়। এভাবে পড়লে প্রত্যাখ্যানটাই ছিল লুকানোর জিনিস, আর বোঝাপড়াটা ছিল লুকানোর উপায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Said Out Loud",
+          "bn": "যে কথা তারা জোরে বলত"
+        },
+        "p": [
+          {
+            "en": "On what they declared, the early voices mostly point to one sentence. Abu al-'Aliya, ar-Rabi' and Qatada, all named by Ibn Kathir, take it as their saying to the Companions of Muhammad ﷺ, 'We believe.' In at-Tabari's report Qatada adds the motive: they said it to please them by it. At-Tabari himself calls the declaration hypocrisy, and deceit towards Allah, His Messenger ﷺ and the believers. On this reading the public half of the verse is a yes that was not meant.",
+            "bn": "তারা কী প্রকাশ করত, এ প্রশ্নে প্রথম যুগের বেশির ভাগ ব্যাখ্যাকার একটা বাক্যই দেখান। ইবন কাসীর তিনজনের নাম নেন: আবুল আলিয়া, রবী ও কাতাদা। তাঁদের মতে, তা ছিল মুহাম্মাদ ﷺ-এর সাহাবীদের বলা কথা, ‘আমরা ঈমান এনেছি।’ তাবারীর বর্ণনায় কাতাদা উদ্দেশ্যটাও জানান: এ কথা দিয়ে তারা সাহাবীদের খুশি করতে চাইত। তাবারী নিজে এ ঘোষণাকে বলেন মুনাফেকি, আর আল্লাহ, তাঁর রাসূল ﷺ ও মুমিনদের সঙ্গে ধোঁকাবাজি। এ পাঠে আয়াতের প্রকাশ্য অংশটা এমন এক ‘হ্যাঁ’, যা মন থেকে বলা হয়নি।"
+          },
+          {
+            "en": "Al-Qurtubi reads it the other way. What they concealed was their disbelief, he says, and what they declared was denial (al-jahd bihi). He does not expand on the line. If it is followed, the public half of the verse is a no, and the hidden and the open say the same thing; if the others are followed, the two contradict each other. The sources hold both readings. The verse's own sentence stands under either: whatever they said, and whatever they meant, Allah knew it.",
+            "bn": "কুরতুবীর পাঠ উল্টো দিকে যায়। তিনি বলেন, তারা গোপন করত কুফর, আর প্রকাশ করত অস্বীকার (আল-জাহদু বিহি)। এর বেশি ব্যাখ্যা তিনি দেন না। তাঁর কথা ধরলে আয়াতের প্রকাশ্য অংশটা একটা ‘না’, আর তখন গোপন ও প্রকাশ্য দুটোই এক কথা বলে। অন্যদের কথা ধরলে দুটো একে অন্যের উল্টো। উৎসগুলোতে দুই পাঠই আছে। যেটাই ধরা হোক, আয়াতের নিজের কথা অটল থাকে: তারা মুখে যা বলেছে আর মনে যা রেখেছে, আল্লাহ সবই জানতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Evidence Hidden From the Judge",
+          "bn": "বিচারকের কাছে প্রমাণ লুকানো"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di explains where their reasoning failed. They kept what they believed a secret among themselves, and supposed that by keeping it secret they left the believers no argument that could reach them. This, he says, is a mistake on their part and great ignorance, because Allah knows both their secret and what they make open. His criticism goes past the hiding to the calculation underneath it: that a thing the believers never heard could never count against those who hid it.",
+            "bn": "তাদের হিসাবটা কোথায় ভুল ছিল, সা'দী তা বুঝিয়ে দেন। নিজেদের বিশ্বাসটা তারা নিজেদের মধ্যেই চেপে রাখত। ভাবত, চেপে রাখলে মুমিনদের হাতে তাদের বিরুদ্ধে কোনো যুক্তি আসবে না। সা'দীর কথায়, এটা তাদের ভুল, আর বড় রকমের মূর্খতা। কারণ আল্লাহ তাদের গোপন কথাও জানেন, প্রকাশ্য কথাও জানেন। তিনি শুধু লুকানোর দোষ ধরেন না, লুকানোর পেছনের হিসাবটারও দোষ ধরেন। সেই হিসাব বলত, মুমিনরা যা কোনো দিন শোনেনি, তা কোনো দিন তাদের বিরুদ্ধেও যাবে না।"
+          },
+          {
+            "en": "The calculation comes apart on their own words. They feared an argument 'inda rabbikum, before your Lord, and the Muyassar on 2:76 says when that would be: on the Day of Resurrection. Al-Qurtubi records other readings, such as 'when your Lord is mentioned', but lists the Hereafter first. If that is the hearing they had in mind, then what they kept from the believers was already known to the Judge. A witness can be talked into silence; this Judge was never waiting to be told.",
+            "bn": "তাদের নিজেদের কথাতেই এ হিসাব ভেঙে পড়ে। তাদের ভয় ছিল ইনদা রাব্বিকুম, অর্থাৎ তোমাদের রবের সামনে, যুক্তিতে হেরে যাওয়ার। সেটা কখন, ২:৭৬ আয়াতের ব্যাখ্যায় মুয়াসসার তা বলে দেয়: কিয়ামতের দিন। কুরতুবী অন্য অর্থও আনেন, যেমন ‘তোমাদের রবের কথা উঠলে’, তবে তালিকায় সবার আগে রাখেন আখিরাতের কথা। তারা যদি সেই বিচারের কথাই ভেবে থাকে, তাহলে মুমিনদের কাছ থেকে যা লুকাচ্ছিল, বিচার যিনি করবেন তিনি তা আগে থেকেই জানেন। সাক্ষীকে বুঝিয়ে চুপ করানো যায়। কিন্তু এ বিচারক কারও মুখে শোনার অপেক্ষায় ছিলেন না।"
+          },
+          {
+            "en": "One question also answers another here. 2:76 ends with afa-la ta'qilun, will you not reason? At-Tabari takes it as the scolders' words to their fellows: do you not grasp that telling the believers gives them an argument against you? Al-Qurtubi records that view, and beside it another, that Allah is addressing the believers. On at-Tabari's reading, the scolders have just asked their fellows whether they have any sense, and Allah asks about the scolders something plainer still: do they not know?",
+            "bn": "এখানে একটা প্রশ্নের জবাবে আরেকটা প্রশ্ন আসে। ২:৭৬ আয়াত শেষ হয় আফালা তাকিলূন দিয়ে: তোমরা কি বোঝ না? তাবারীর মতে, কথাটা তিরস্কারকারীরাই বলছে নিজেদের সঙ্গীদের: মুমিনদের বলে দিলে তোমাদের বিরুদ্ধেই যে যুক্তি তৈরি হয়, তা কি বোঝ না? কুরতুবীও মতটা আনেন, পাশে রাখেন আরেকটা মত: এখানে আল্লাহ মুমিনদের সম্বোধন করছেন। তাবারীর পাঠ ধরলে, তিরস্কারকারীরা এইমাত্র সঙ্গীদের জিজ্ঞেস করেছে তাদের বুদ্ধি আছে কি না। আর আল্লাহ সেই তিরস্কারকারীদের নিয়েই প্রশ্ন রাখছেন আরও সোজা কথায়: তারা কি জানে না?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Secret Was Recited Anyway",
+          "bn": "গোপন কথাটাই আজ তিলাওয়াত হয়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an points to what became of the plan. It would make no difference at all, it says, whether one group hid its disbelief or the other withheld the verses about the Prophet ﷺ, because Allah Himself, on different occasions, informed the Muslims in the Qur'an of the hypocrisy of certain Jews and of the testimony of the Torah. As-Sa'di ends on the same note: He makes plain to His servants what you are upon. Words spoken where no believer could hear them are now recited by believers in prayer.",
+            "bn": "সেই পরিকল্পনার শেষ পর্যন্ত কী হলো, মাআরিফুল কুরআন তা দেখিয়ে দেয়। এক দল নিজেদের কুফর লুকাক, কিংবা অন্য দল নবী ﷺ-এর কথা থাকা আয়াতগুলো চেপে যাক, তাতে কিছুই আসে যায় না। কারণ আল্লাহ নিজেই কুরআনে নানা সময়ে মুসলিমদের জানিয়ে দিয়েছেন কিছু ইহুদির মুনাফেকির কথা, আর তাওরাতের সাক্ষ্যের কথাও। সা'দীও শেষ করেন একই কথায়: তোমরা কিসের উপর আছ, তিনি তা বান্দাদের সামনে প্রকাশ করে দেন। যে কথা বলা হয়েছিল এমন জায়গায়, যেখানে কোনো মুমিনের কান পৌঁছাত না, মুমিনরা আজ তা নামাজে তিলাওয়াত করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Pair, Other Listeners",
+          "bn": "একই জোড়া শব্দ, ভিন্ন শ্রোতা"
+        },
+        "p": [
+          {
+            "en": "The words ma yusirruna wa ma yu'linun return in 11:5, 16:23 and 36:76. In 11:5 people fold their chests to hide, and cover themselves with their clothes. At-Tabari lists several explanations and prefers to say that they did it out of ignorance of Allah, supposing that what they held in themselves or whispered among themselves was hidden from Him. To Him, he says, the secrets of His servants and their open affairs are alike. Qatada adds that a person is never more hidden than this, and Allah still sees what is in their souls.",
+            "bn": "মা ইউসিররূনা ওয়া মা ইউলিনূন, এই কথাগুলো ফিরে আসে ১১:৫, ১৬:২৩ ও ৩৬:৭৬ আয়াতে। ১১:৫ আয়াতে কিছু লোক আড়াল হতে বুক ভাঁজ করে, কাপড়ে নিজেদের ঢাকে। তাবারী এর কয়েকটি ব্যাখ্যা আনেন, আর পছন্দ করেন এই কথা: তারা এমন করত আল্লাহকে না চেনার কারণে। ভাবত, মনে যা রেখেছে বা নিজেদের মধ্যে যা ফিসফিস করেছে, তা তাঁর কাছে গোপন থেকে যাবে। তাবারীর কথায়, বান্দার গোপন আর প্রকাশ্য, তাঁর কাছে দুটোই সমান। কাতাদা যোগ করেন, মানুষ এর চেয়ে বেশি আড়ালে যেতে পারে না। তবু আল্লাহ তাদের মনের কথা দেখেন।"
+          },
+          {
+            "en": "In 36:76 the same words console. Do not let their speech grieve you, the Prophet ﷺ is told; We know what they conceal and what they declare. At-Tabari says that what those deniers concealed was their knowledge that what he called them to was true, and what they declared was denial with their tongues. And 9:78 puts a question very like this one to the hypocrites: do they not know that Allah knows their secret and their private talk? Al-Qurtubi comments: this is a rebuke, and since He knows, He will requite them.",
+            "bn": "৩৬:৭৬ আয়াতে একই কথা সান্ত্বনা হয়ে আসে। নবী ﷺ-কে বলা হয়, তাদের কথা যেন আপনাকে দুঃখ না দেয়। তারা যা গোপন করে আর যা প্রকাশ করে, আমি তা জানি। তাবারী বলেন, সেই অস্বীকারকারীরা জানত তিনি যেদিকে ডাকছেন তা সত্য, আর এ জানাটাই তারা গোপন করত। প্রকাশ করত মুখের অস্বীকার। ৯:৭৮ আয়াতে মুনাফিকদের কাছেও প্রায় একই প্রশ্ন রাখা হয়: তারা কি জানে না, আল্লাহ তাদের গোপন কথা ও গোপন পরামর্শ জানেন? সেখানে কুরতুবীর মন্তব্য: এ হলো তিরস্কার, আর তিনি যেহেতু জানেন, তাই তাদের প্রতিফলও দেবেন।"
+          },
+          {
+            "en": "Then 64:4 turns the pair on everyone: He knows what you conceal and what you declare. At-Tabari hears a warning in it: beware of keeping secret something other than what you declare, for nothing of it is hidden from your Lord. As-Sa'di draws the practical end. Since Allah knows what the breasts hold, good secrets and foul ones, sound intentions and corrupt aims, a person of sense should strive to guard his inner self from low character and to adorn it with beautiful character.",
+            "bn": "এরপর ৬৪:৪ আয়াত জোড়াটা ঘুরিয়ে দেয় সবার দিকে: তোমরা যা গোপন কর আর যা প্রকাশ কর, তিনি তা জানেন। তাবারী এতে সতর্কবাণী শোনেন: যা প্রকাশ কর, তার চেয়ে আলাদা কিছু গোপনে রাখা থেকে সাবধান। কারণ এর কিছুই তোমাদের রবের কাছে গোপন নয়। সা'দী টেনে আনেন কাজের শিক্ষাটা। বুকের ভেতরে ভালো গোপন কথা থাকে, নোংরা কথাও থাকে। সৎ নিয়ত থাকে, খারাপ মতলবও থাকে। আল্লাহ যেহেতু সবই জানেন, তাই বুদ্ধিমান মানুষের উচিত ভেতরটাকে নিচু স্বভাব থেকে বাঁচাতে আর সুন্দর চরিত্রে সাজাতে চেষ্টা করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Group, Not Every Neighbour",
+          "bn": "একটি দল, সব প্রতিবেশী নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what one group in the Prophet's ﷺ Madinah did and hid. It licenses nothing against any Jew, or against any other person or community, living today: no contempt, no accusation, and no claim to know what someone secretly believes. The knowledge in this verse is Allah's, and it reached the believers by revelation, not by guessing. What the Prophet ﷺ said about searching hearts is told in the article on 5:61. None of the commentaries fetched for this verse attaches a hadith of the Prophet ﷺ to it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। নবী ﷺ-এর মদীনায় একটি দল যা করেছিল আর যা লুকিয়েছিল, এ আয়াত তারই বর্ণনা দেয়। আজকের কোনো ইহুদির বিরুদ্ধে, কিংবা অন্য কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। ঘৃণার অনুমতি নেই, অভিযোগের অনুমতি নেই, কে মনে মনে কী বিশ্বাস করে তা জানার দাবি করার অনুমতিও নেই। এ আয়াতে যে জানার কথা, তা আল্লাহর জানা। মুমিনদের কাছে তা পৌঁছেছে ওহির মাধ্যমে, আন্দাজে নয়। মানুষের অন্তর খোঁজা নিয়ে নবী ﷺ কী বলেছেন, তা আছে ৫:৬১ আয়াতের প্রবন্ধে। এ আয়াতের জন্য যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এর সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Both Halves Laid Before Him",
+          "bn": "তাঁর সামনে দুটো দিকই"
+        },
+        "p": [
+          {
+            "en": "A narration not attached to this verse uses both verbs. Muslim (2719) records from Abu Musa al-Ash'ari (RA) that the Prophet ﷺ used to pray: 'O Allah, forgive me my mistake, my ignorance, my excess in my affair, and what You know better than I do. O Allah, forgive me my earnest and my jest, my slips and my intent; all of that is with me. O Allah, forgive me what I sent ahead and what I put back, what I concealed and what I declared, and what You know better than I do. You bring forward and You put back, and You have power over all things' (our translation).",
+            "bn": "আয়াতের এই দুটি ক্রিয়া একটি হাদীসেও আছে, যদিও হাদীসটি এ আয়াতের সঙ্গে যুক্ত নয়। মুসলিম (২৭১৯) আবু মূসা আশআরী (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ এই দোয়া করতেন: ‘হে আল্লাহ, আমার ভুল, আমার অজ্ঞতা, আমার কাজে আমার বাড়াবাড়ি, আর যা আপনি আমার চেয়ে ভালো জানেন, সব ক্ষমা করুন। হে আল্লাহ, আমি যা গুরুত্ব দিয়ে করেছি ও যা হাসিচ্ছলে করেছি, যা ভুলে করেছি ও যা ইচ্ছা করে করেছি, তা ক্ষমা করুন; এর সবই আমার মধ্যে আছে। হে আল্লাহ, আমি যা আগে পাঠিয়েছি ও যা পিছিয়ে রেখেছি, যা গোপন করেছি ও যা প্রকাশ করেছি, আর যা আপনি আমার চেয়ে ভালো জানেন, সব ক্ষমা করুন। আপনিই এগিয়ে দেন, আপনিই পিছিয়ে দেন, আর আপনি সব কিছুর উপর ক্ষমতাবান’ (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "Ma asrartu wa ma a'lantu, what I concealed and what I declared. The group in 2:76 wanted one half of that pair kept out of the hearing. The supplication brings both halves to Allah unasked, and adds what the one praying cannot even list: what You know better than I do. Nothing is being managed, because the One addressed already knows, and what is asked of Him is forgiveness. The knowledge that rebukes in 2:77 becomes, in this prayer, the reason to speak openly.",
+            "bn": "মা আসরারতু ওয়া মা আলানতু: যা আমি গোপন করেছি আর যা প্রকাশ করেছি। ২:৭৬ আয়াতের দলটি চেয়েছিল, এ জোড়ার একটা দিক যেন বিচারের সামনে না আসে। এ দোয়া কেউ জিজ্ঞেস করার আগেই দুটো দিক আল্লাহর সামনে রাখে। তার সঙ্গে রাখে এমন জিনিসও, দোয়াকারী যার হিসাব দিতে পারে না: যা আপনি আমার চেয়ে ভালো জানেন। এখানে কিছু সামলানোর নেই। যাঁকে বলা হচ্ছে তিনি আগেই জানেন, আর তাঁর কাছে চাওয়া হচ্ছে মাগফিরাত। ২:৭৭ আয়াতে যে জানা তিরস্কার হয়ে আসে, এ দোয়ায় সেই জানাই মন খুলে বলার কারণ।"
+          },
+          {
+            "en": "So the verse can be carried into ordinary days. Before asking someone to keep a matter quiet, ask what the silence protects: another person's dignity, or my own position, which is what the scolders were guarding. In a dispute, put forward the fact that helps the other side. When something said in company is about to be taken back in private, stop and decide which is true. And at night, say the supplication slowly, with something concealed in mind.",
+            "bn": "তাই এ আয়াত রোজকার জীবনেও সঙ্গে রাখা যায়। কাউকে কোনো কথা চেপে যেতে বলার আগে নিজেকে জিজ্ঞেস করুন, এই চুপ থাকা কী বাঁচাচ্ছে? অন্য কারও সম্মান, নাকি আমার নিজের অবস্থান? সেই তিরস্কারকারীরা কিন্তু নিজেদের অবস্থানই পাহারা দিচ্ছিল। ঝগড়ার সময় যে তথ্য অন্য পক্ষের কাজে লাগে, সেটাও নিজে থেকে সামনে রাখুন। সবার সামনে বলা কথা যখন আড়ালে ফিরিয়ে নিতে যাচ্ছেন, থামুন, আর ঠিক করুন কোন কথাটা সত্য। আর রাতে দোয়াটা ধীরে ধীরে পড়ুন, লুকানো কোনো বিষয় মনে রেখে।"
+          }
+        ]
+      }
+    ]
+  },
   "2:78-79": {
     "sections": [
       {
