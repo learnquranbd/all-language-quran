@@ -67367,6 +67367,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Fill the day with good work, keep a quiet part of the night for Allah, and when the night slips away from you, let the daylight give you another chance.",
     "lessonBn": "দিনটা ভালো কাজে ভরে রাখুন, রাতের একটা নিরিবিলি অংশ আল্লাহর জন্য রাখুন, আর রাত ফসকে গেলে দিনের আলোকে আরেকটা সুযোগ হতে দিন।"
+  },
+  "47:8": {
+    "reflectionEn": "Someone trips on the road. In old Arabic there were two things to call out to him: one word if you did not want him back on his feet, another if you did. This verse uses the first word, the word of the fall, about those who disbelieve, and then says their deeds were sent astray: effort spent, with no road under it. The word is Allah's. It is not handed to me to throw at anyone, for I cannot see how any living person's story will end. What I can do is look at my own feet. Whom are my busiest hours really serving? And when someone near me stumbles, what do I feel first: a quiet satisfaction, or the wish to see him rise?",
+    "reflectionBn": "রাস্তায় কেউ হোঁচট খেল। পুরোনো আরবিতে তাকে ডেকে বলার মতো দুটি কথা ছিল। সে আর উঠে না দাঁড়াক, এমন চাইলে একটি শব্দ, আর উঠে দাঁড়াক চাইলে অন্যটি। এ আয়াতে এসেছে প্রথম শব্দটি, পড়ে যাওয়ার শব্দ, যারা কুফরি করে তাদের সম্পর্কে। তারপর বলা হয়েছে, তাদের আমল পথ হারিয়েছে: খাটুনি আছে, কিন্তু পায়ের নিচে রাস্তা নেই। কথাটা আল্লাহর। কারও দিকে ছুড়ে মারার জন্য এটা আমার হাতে দেওয়া হয়নি, কারণ জীবিত কোনো মানুষের শেষটা কেমন হবে আমি জানি না। আমি পারি নিজের পায়ের দিকে তাকাতে। আমার সবচেয়ে ব্যস্ত সময়টা আসলে কার জন্য যাচ্ছে? আর কাছের কেউ হোঁচট খেলে আমার মনে আগে কী আসে, চাপা একটা তৃপ্তি, নাকি তাকে আবার দাঁড়াতে দেখার ইচ্ছা?",
+    "pointsEn": [
+      "Which of my efforts keeps me busy but has lost its direction, so that I can no longer say for whom I am doing it?",
+      "When someone I dislike stumbles, what is my first feeling, and what would it take for me to wish them back on their feet?",
+      "Have I ever turned a verse like this one against a person, when only Allah knows how that person's life will end?",
+      "What am I so pleased to receive, and so sour to miss, that it sets my mood for the whole day?",
+      "Where have I fallen lately, and have I asked Allah to raise me up again?"
+    ],
+    "pointsBn": [
+      "আমার কোন ব্যস্ততা দিক হারিয়ে ফেলেছে, যেটা কার জন্য করছি তা এখন আর নিজেই বলতে পারি না?",
+      "যাকে আমার ভালো লাগে না, সে হোঁচট খেলে মনে প্রথমে কী আসে? সে আবার উঠে দাঁড়াক, মন থেকে এটা চাইতে আমার কী লাগবে?",
+      "এমন কোনো আয়াত কি আমি কখনো কোনো মানুষের বিরুদ্ধে ব্যবহার করেছি, অথচ তার শেষ কেমন হবে তা শুধু আল্লাহই জানেন?",
+      "কোন জিনিসটা পেলে আমি এত খুশি আর না পেলে এত বিরক্ত হই যে সারাদিনের মেজাজ সেটাই ঠিক করে দেয়?",
+      "সম্প্রতি আমি কোথায় পড়ে গেছি? আমাকে আবার তুলে দাঁড় করাতে আল্লাহর কাছে চেয়েছি কি?"
+    ],
+    "lessonEn": "Leave the verdict in this verse to Allah; ask whom your own deeds are really for, and when someone stumbles, want to see them back on their feet.",
+    "lessonBn": "এ আয়াতের ফয়সালা আল্লাহর হাতেই ছেড়ে দিন। নিজের আমল আসলে কার জন্য, সেটা যাচাই করুন, আর কেউ হোঁচট খেলে মন থেকে চান সে আবার উঠে দাঁড়াক।"
   }
 };
 

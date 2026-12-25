@@ -739,6 +739,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "47:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Promise of Firm Feet",
+          "bn": "পা দৃঢ় করার প্রতিশ্রুতির পরে"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhina kafaru fa-ta'san lahum wa adalla a'malahum: and those who disbelieve, a fall for them, and He sent their deeds astray (47:8). These six Arabic words follow straight on from 47:7, where Allah promises to make firm the feet of those who help Him. Ibn Kathir reads the fall as the reverse of that firm footing, a contrast the article on 47:7 already notes. This one stays with the verse's own two halves: a word for falling, and deeds that lose their way.",
+            "bn": "ওয়াল্লাযীনা কাফারূ ফাতা'সাল লাহুম ওয়া আদাল্লা আ'মালাহুম: আর যারা কুফরি করে, তাদের জন্য পতন, আর তিনি তাদের আমলকে পথহারা করে দিয়েছেন (৪৭:৮)। আরবিতে মাত্র ছয়টি শব্দ, এসেছে ৪৭:৭ আয়াতের ঠিক পরেই। সেখানে আল্লাহ তাঁর সাহায্যকারীদের পা দৃঢ় করার প্রতিশ্রুতি দেন। ইবন কাসীরের মতে এখানকার পতন সেই দৃঢ় পায়ের উল্টো পিঠ, ৪৭:৭ আয়াতের আলোচনায় এ কথা আগেই এসেছে। এখানে আমরা থাকব এ আয়াতের নিজের দুটি অংশ নিয়ে: পড়ে যাওয়ার একটি শব্দ, আর পথ হারানো আমল।"
+          },
+          {
+            "en": "One thing has to be said before the word is opened. It is a hard word, and it is Allah's. At-Tabari explains the people it falls on as those who disbelieved in Allah and denied His oneness. The verdict comes from the One who knows every heart and every ending. The verse does not hand the reader a curse to repeat over a person or a people, and nothing below should be read as if it did.",
+            "bn": "শব্দটির ভেতরে ঢোকার আগে একটা কথা বলে নেওয়া দরকার। শব্দটি কঠিন, আর কথাটি আল্লাহর। যাদের উপর এটি পড়েছে, তাবারী তাদের পরিচয় দেন এভাবে: তারা আল্লাহকে অবিশ্বাস করেছে আর তাঁর একত্ব অস্বীকার করেছে। ফয়সালাটা এসেছে তাঁর কাছ থেকে, যিনি প্রতিটি মনের খবর আর প্রতিটি মানুষের শেষ জানেন। কোনো মানুষ বা জাতির উপর আওড়ানোর জন্য আয়াতটি পাঠকের হাতে অভিশাপ তুলে দেয় না। নিচের কোনো কথাও সেভাবে পড়া ঠিক হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "On the Face, on the Head",
+          "bn": "মুখ থুবড়ে, মাথা উল্টে"
+        },
+        "p": [
+          {
+            "en": "Ta's is a word about the body before it is a word about anyone's fate. Al-Qurtubi passes on, as something said, that it means sinking down and stumbling. Then he quotes the lexicographer Ibn as-Sikkit, who separates two kinds of fall: ta's is when a person goes down on his face, and naks is when he goes down on his head. Ibn as-Sikkit adds that ta's also means ruin. So the sense of destruction stands beside the picture of someone falling, and he keeps them both.",
+            "bn": "তা'স শব্দটি কারও পরিণতির কথা বলার আগে শরীরের কথা বলে। কুরতুবী 'বলা হয়' কথাটি দিয়ে জানান, এর অর্থ নিচে নেমে যাওয়া আর হোঁচট খাওয়া। তারপর তিনি ভাষাবিদ ইবনুস সিক্কীতের কথা আনেন, যিনি দুই রকম পতনকে আলাদা করেন। কেউ মুখ থুবড়ে পড়লে সেটা তা'স, আর মাথার উপর পড়লে সেটা নাকস। ইবনুস সিক্কীত আরও বলেন, তা'স মানে ধ্বংসও। তাই ধ্বংসের অর্থ আর একজন মানুষের পড়ে যাওয়ার ছবি পাশাপাশি থাকে, তিনি দুটোই রেখে দেন।"
+          },
+          {
+            "en": "Al-Jawhari, also in al-Qurtubi, goes back to its origin: al-kabb, being thrown down on the face. Its opposite, he says, is inti'ash, being raised up again. That opposite deserves a pause. People trip and get up every day, and a stumble by itself finishes no one. Set against its opposite, ta's is the going down without the getting up. The word appears nowhere else in the Qur'an, and for its sense the commentators turn to the speech of the Arabs.",
+            "bn": "কুরতুবীর উদ্ধৃতিতে জাওহারীও আছেন, তিনি যান শব্দটির গোড়ায়: কাব্ব, অর্থাৎ উপুড় করে ফেলে দেওয়া। তাঁর কথায় এর বিপরীত হলো ইনতি'আশ, পড়ে যাওয়ার পর আবার উঠে দাঁড়ানো। এই বিপরীত শব্দটির কাছে একটু থামা যাক। মানুষ রোজই হোঁচট খায়, আবার উঠেও দাঁড়ায়। শুধু হোঁচট খেয়ে কেউ শেষ হয়ে যায় না। বিপরীতের পাশে রাখলে বোঝা যায়, তা'স হলো এমন পড়া, যার পরে ওঠা নেই। কুরআনের আর কোথাও শব্দটি আসেনি, তাই অর্থ খুঁজতে তাফসীরকারেরা যান আরবদের মুখের ভাষার কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Calls to One Who Trips",
+          "bn": "হোঁচট খাওয়া মানুষকে দুই ডাক"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi records how the word lived in everyday speech. When someone stumbled, people would say ta'san to him if they did not want him to get up. If they did want him up, they said its opposite, la'an. Al-Qurtubi notes the same pair, making ta'san lahu the contrary of la'an lahu. So two people could watch the very same stumble, and the single word each of them called out would show what they were hoping to see next.",
+            "bn": "রোজকার কথায় শব্দটি কীভাবে চলত, বাগাভী তা জানিয়েছেন। কেউ হোঁচট খেলে, সে উঠে দাঁড়াক এমন না চাইলে লোকে বলত তা'সান। আর উঠে দাঁড়াক চাইলে বলত এর উল্টোটা, লা'আন। কুরতুবীও এই জোড়ার কথা বলেন: তা'সান লাহু হলো লা'আন লাহু-র বিপরীত। একই হোঁচট তাহলে দুজন মানুষ দেখতে পারে, আর তাদের মুখের একটিমাত্র শব্দই বলে দেবে, এরপর কে কী দেখতে চাইছে।"
+          },
+          {
+            "en": "Al-Baghawi also passes on a reading, without naming whose it is, that stretches the fall across two worlds. In this world it is the stumble; in the next it is the plunge into the Fire. This article hears that beside 39:53, where Allah tells those who have wronged their own souls not to despair of His mercy. In this life a fall can still be followed by standing up, and the way back is open to whoever turns to Him.",
+            "bn": "কার কথা তা না জানিয়ে বাগাভী আরেকটি ব্যাখ্যা আনেন, যেখানে এই পতন দুই জগৎ জুড়ে ছড়ানো। দুনিয়ায় এটি হোঁচট, আর আখিরাতে আগুনে গিয়ে পড়া। এ লেখা কথাটি ৩৯:৫৩ আয়াতের পাশে রেখে শুনছে। সেখানে যারা নিজেদের উপর জুলুম করেছে, আল্লাহ তাদের বলছেন তাঁর রহমত থেকে নিরাশ না হতে। দুনিয়ায় পড়ে যাওয়ার পরও উঠে দাঁড়ানো যায়, যে তাঁর দিকে ফেরে তার জন্য পথ খোলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ten Sayings on One Word",
+          "bn": "এক শব্দে দশ মত"
+        },
+        "p": [
+          {
+            "en": "What, then, does the word carry in this verse? Al-Qurtubi counts ten sayings. From Ibn 'Abbas (RA) and Ibn Jurayj he gives bu'dan, distance: may they be far removed. From as-Suddi he gives grief, from Ibn Zayd misery, and from Tha'lab ruin. From ad-Dahhak he has two, disappointment and abasement. The others on his list run the same way. He sets the ten down one after another and does not say that any of them is the right one or that any is mistaken.",
+            "bn": "এ আয়াতে শব্দটি তাহলে কী অর্থ বহন করে? কুরতুবী গুনে গুনে দশটি মত দেন। ইবন আব্বাস (রাঃ) ও ইবন জুরাইজ থেকে এনেছেন বু'দান, দূরত্ব: তারা দূরে সরে যাক। সুদ্দী থেকে দুঃখ, ইবন যাইদ থেকে দুর্দশা, সা'লাব থেকে ধ্বংস। দাহহাক থেকে এনেছেন দুটি, হতাশা আর লাঞ্ছনা। তালিকার বাকিগুলোও একই ধারার। তিনি দশটি মত একটির পর একটি বসিয়ে যান। কোনটি সঠিক আর কোনটি ভুল, সে কথা বলেন না।"
+          },
+          {
+            "en": "The other commentators are briefer. At-Tabari puts three words together, disgrace, misery and affliction, and brings his chain to Ibn Zayd for misery. The Muyassar says ruin. Al-Baghawi keeps four of the early sayings, and one of them stays closest to the body: from Abu l-'Aliya he relates suqutan lahum, a fall for them. As-Sa'di says they are in ta's and explains it as intikas, a turning upside down of their affairs, and khidhlan, being left without help.",
+            "bn": "অন্যরা আরও সংক্ষেপে বলেন। তাবারী তিনটি শব্দ একসঙ্গে রাখেন: অপমান, দুর্দশা আর বিপদ। দুর্দশার অর্থটি তিনি নিজের সনদে ইবন যাইদ পর্যন্ত পৌঁছান। মুয়াসসার বলে ধ্বংস। বাগাভী প্রথম যুগের চারটি মত রেখেছেন, তার একটি শরীরের ছবির সবচেয়ে কাছে। আবুল আলিয়া থেকে তিনি আনেন সুকূতান লাহুম, তাদের জন্য পতন। সা'দী বলেন, তারা আছে তা'সের মধ্যে। তাঁর ব্যাখ্যায় এর মানে ইনতিকাস, অর্থাৎ তাদের সব ব্যাপার উল্টে যাওয়া, আর খিযলান, অর্থাৎ সাহায্যহীন পড়ে থাকা।"
+          },
+          {
+            "en": "As-Sa'di's last word sits well with the verse before. He describes these people as having helped falsehood, nasaru l-batil, and that is the verb of 47:7: if you help Allah, He will help you. He does not make the link himself; it is this article's observation. There, help given to Allah's religion is answered with help. Here, help given to what is false leaves the helpers with nobody to hold them up.",
+            "bn": "সা'দীর শেষ শব্দটি আগের আয়াতের সঙ্গে সুন্দর মেলে। এদের সম্পর্কে তিনি বলেন নাসারুল বাতিল, তারা বাতিলকে সাহায্য করেছে। ৪৭:৭ আয়াতেও এই একই ক্রিয়া: তোমরা আল্লাহকে সাহায্য করলে তিনি তোমাদের সাহায্য করবেন। যোগসূত্রটা তিনি নিজে টানেননি, এ আমাদের নজরে পড়া মিল। ওখানে আল্লাহর দীনকে দেওয়া সাহায্যের জবাবে সাহায্য আসে। এখানে মিথ্যাকে সাহায্য করে সাহায্যকারীরা পড়ে থাকে, ধরে তোলার কেউ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Noun With a Verb Inside",
+          "bn": "বিশেষ্যের ভেতরে লুকানো ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "The grammar explains why the phrase sounds as it does. Al-Qurtubi and al-Baghawi both cite al-Farra': ta'san is a verbal noun, put in the accusative by way of supplication. Al-Qurtubi sets beside it the Arabs' saqyan lahu wa ra'yan, a wish for someone's watering and tending. The mould itself, then, is not harsh, and it can hold a blessing just as easily. What fills it in this verse is the fall, and the speaker is Allah.",
+            "bn": "বাক্যটি কেন এমন শোনায়, ব্যাকরণ তা বুঝিয়ে দেয়। কুরতুবী ও বাগাভী দুজনেই ফাররার কথা আনেন: তা'সান হলো ক্রিয়া থেকে গড়া বিশেষ্য (মাসদার), আর এতে যবর এসেছে দোয়ার ঢঙে বলা হয়েছে বলে। কুরতুবী এর পাশে রাখেন আরবদের আরেকটি কথা, সাকইয়ান লাহু ওয়া রা'ইয়ান, যেখানে কারও জন্য পানি আর যত্ন চাওয়া হয়। ছাঁচটা তাহলে নিজে কঠোর নয়, এতে শুভকামনাও সমান সহজে ধরে। এ আয়াতে সেই ছাঁচে আছে পতন, আর বলছেন আল্লাহ।"
+          },
+          {
+            "en": "At-Tabari asks how a past-tense verb, He sent astray, can be joined to a noun. Because ta's, he answers, though a noun, has the sense of a verb, since it holds the sense of supplication; it amounts to at'asahumu Allah, with Allah as the One who makes them fall. Al-Bukhari's own note after hadith 2887 explains the word in almost the same way: as if it said, fa-at'asahumu Allah. The noun by itself leaves the doer unnamed. Both men supply Him.",
+            "bn": "তাবারীর প্রশ্ন, 'তিনি পথহারা করেছেন' তো অতীতকালের ক্রিয়া, একে বিশেষ্যের সঙ্গে জোড়া হলো কীভাবে? তাঁর জবাব, তা'স বিশেষ্য হলেও এতে ক্রিয়ার অর্থ আছে, কারণ এর ভেতরে দোয়ার অর্থ রয়েছে। কথাটা দাঁড়ায় আত'আসাহুমুল্লাহ, অর্থাৎ তাদের পতন ঘটান আল্লাহ। ২৮৮৭ নম্বর হাদিসের শেষে বুখারীর নিজের একটি মন্তব্য আছে, সেখানেও শব্দটির ব্যাখ্যা প্রায় একই: যেন বলা হচ্ছে, ফাআত'আসাহুমুল্লাহ। শুধু বিশেষ্যটুকু দেখলে কাজটা কার, তা বলা থাকে না। দুজনেই সেখানে আল্লাহর নাম বসিয়ে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Work Done Without a Road",
+          "bn": "পথ ছাড়া পথচলা"
+        },
+        "p": [
+          {
+            "en": "The second half is wa adalla a'malahum, He sent their deeds astray. The surah opened on this verdict, and the article on 47:1 takes up which deeds are meant, plots or kindnesses. Here the commentators dwell on the cause. At-Tabari says He made their deeds things worked without guidance and without uprightness, because they were done in obedience to Shaytan and not in obedience to the Merciful. Al-Qurtubi and al-Baghawi give the same cause in a single clause.",
+            "bn": "দ্বিতীয় অংশ ওয়া আদাল্লা আ'মালাহুম, তিনি তাদের আমলকে পথহারা করে দিয়েছেন। সূরার শুরুতেই এই ফয়সালা এসেছে। কোন আমলের কথা, চক্রান্ত নাকি সৌজন্যের কাজ, ৪৭:১ আয়াতের আলোচনায় তা আছে। এখানে তাফসীরকারেরা কারণটা ধরেন। তাবারী বলেন, আল্লাহ তাদের আমলকে এমন কাজ বানিয়ে দিয়েছেন যাতে হেদায়েত নেই, সোজা পথও নেই। কারণ সেসব করা হয়েছিল শয়তানের আনুগত্যে, দয়াময়ের আনুগত্যে নয়। কুরতুবী ও বাগাভী এক কথায় একই কারণ দেন।"
+          },
+          {
+            "en": "What becomes of the deeds is put in several ways. Ibn Kathir says He made them void and null. The Muyassar says Allah took away their reward. At-Tabari also relays Ibn Zayd on the straying itself: Allah did not guide them as He guided the others. That is reported here as Ibn Zayd's saying, and this article builds no argument on it. The next verse gives a reason in the surah's own words: they disliked what Allah sent down (47:9).",
+            "bn": "আমলগুলোর কী হলো, তা একেকজন একেকভাবে বলেন। ইবন কাসীর বলেন, আল্লাহ সেগুলো নিষ্ফল ও বাতিল করে দিয়েছেন। মুয়াসসার বলে, তিনি সেগুলোর সওয়াব সরিয়ে নিয়েছেন। পথ হারানো নিয়ে তাবারী ইবন যাইদের কথাও আনেন: অন্যদের যেমন হেদায়েত দিয়েছেন, আল্লাহ এদের তেমন দেননি। এটি ইবন যাইদের কথা হিসেবেই এখানে রইল, এর উপর আমরা কোনো যুক্তি দাঁড় করাচ্ছি না। কারণটা পরের আয়াত সূরার নিজের ভাষায় জানায়: আল্লাহ যা নাযিল করেছেন, তারা তা অপছন্দ করেছে (৪৭:৯)।"
+          },
+          {
+            "en": "As-Sa'di looks at two sorts of work. The deeds with which they schemed against the truth came to nothing, and the scheme turned back on the schemers. The deeds they claimed to be doing for the face of Allah came to nothing as well. He is speaking of the people of this verse, not of believers. Still, his word is yaz'umun, they claim, and a reader may quietly ask how much of what he himself calls 'for Allah' would survive a close look.",
+            "bn": "সা'দী দুই ধরনের কাজের কথা বলেন। যেসব কাজ দিয়ে তারা সত্যের বিরুদ্ধে চক্রান্ত করত, সেগুলো ব্যর্থ হয়েছে, চক্রান্ত ফিরে এসেছে চক্রান্তকারীদের দিকেই। আর যেসব কাজ আল্লাহর সন্তুষ্টির জন্য করছে বলে তারা দাবি করত, সেগুলোও বাতিল হয়ে গেছে। তিনি বলছেন এ আয়াতের লোকদের কথা, মুমিনদের কথা নয়। তবু তাঁর শব্দটি হলো ইয়ায'উমূন, তারা দাবি করে। পাঠক চুপচাপ নিজেকে জিজ্ঞেস করতে পারেন, আমি যাকে 'আল্লাহর জন্য' বলি, কাছ থেকে দেখলে তার কতটুকু টিকবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Coin Holds the Rope",
+          "bn": "রশি যখন টাকার হাতে"
+        },
+        "p": [
+          {
+            "en": "The same verb comes nearer home in a hadith that Ibn Kathir brings at this verse and for which al-Qurtubi names al-Bukhari. The Prophet ﷺ used ta'isa of the slave of the dinar and the dirham, the man who is content when he is given and discontented when he is not. The article on 36:60 quotes the wording of Bukhari 2886. The two commentators bring it for its word, and neither says that the verse came down about such a man.",
+            "bn": "এই একই ক্রিয়া এক হাদিসে আমাদের অনেক কাছে চলে আসে। ইবন কাসীর এ আয়াতে হাদিসটি এনেছেন, আর কুরতুবী এর সূত্র হিসেবে বুখারীর নাম নিয়েছেন। নবী ﷺ তা'ইসা শব্দটি বলেছেন দিনার আর দিরহামের গোলাম সম্পর্কে, যে পেলে খুশি আর না পেলে নাখোশ। বুখারী ২৮৮৬-এর ভাষ্য ৩৬:৬০ আয়াতের আলোচনায় আছে। দুই তাফসীরকার হাদিসটি এনেছেন শব্দটির জন্য। আয়াতটি এমন কোনো লোককে নিয়ে নাযিল হয়েছে, দুজনের কেউ তা বলেননি।"
+          },
+          {
+            "en": "Other wordings, in Bukhari 2887 and in Ibn Majah 4136, add a small picture: if a thorn pricks this man, may none draw it out. Ibn Kathir takes the clause to mean that Allah should not heal him. The words are the hadith's, about a heart owned by money, and are not ours to say over anyone who is ill or hurt. A thorn is about the smallest hurt there is, and most people have it out in a moment. Set beside 47:8, as this article sees it, the picture suits the word: a man brought down by something small, with nobody bending to help him.",
+            "bn": "বুখারী ২৮৮৭ ও ইবন মাজাহ ৪১৩৬-এর বর্ণনায় ছোট্ট একটি ছবি যোগ হয়েছে: এই লোকের গায়ে কাঁটা বিঁধলে কেউ যেন তা তুলে না দেয়। ইবন কাসীর এর অর্থ করেন, আল্লাহ যেন তাকে আরোগ্য না দেন। কথাটা হাদিসের, টাকার হাতে বাঁধা পড়া মন নিয়ে। অসুস্থ বা আহত কোনো মানুষকে শোনানোর কথা এটি নয়। কাঁটা ফোটা তো সবচেয়ে ছোট কষ্টগুলোর একটা, বেশিরভাগ মানুষ মুহূর্তেই তা তুলে ফেলে। ৪৭:৮ আয়াতের পাশে রাখলে আমাদের চোখে ছবিটা শব্দটির সঙ্গে মিলে যায়: সামান্য জিনিসে কাবু হয়ে পড়ে আছে একজন মানুষ, আর তার দিকে কেউ ঝুঁকছে না।"
+          },
+          {
+            "en": "Here the word reaches the reader's own heart. The man in the hadith is known by what pleases him and what upsets him. Someone may pray every day and still find that his whole mood was decided by what came in this month and what did not. The hadith does not turn such a person into one of those 47:8 speaks of, and nobody may say so of another. It leaves each of us with a private question: who is holding my rope?",
+            "bn": "শব্দটি এখানে পাঠকের নিজের মনে এসে লাগে। হাদিসের লোকটিকে চেনা যায় কীসে সে খুশি হয় আর কীসে নারাজ হয়, তা দিয়ে। কেউ হয়তো রোজ নামাজ পড়ে, তবু তার মন ভালো থাকবে কি না তা ঠিক করে দেয় এ মাসে কত এলো আর কত এলো না। হাদিসটি তাকে ৪৭:৮ আয়াতের লোকদের একজন বানিয়ে দেয় না, অন্যের সম্পর্কে এমন কথা বলার অধিকারও কারও নেই। প্রত্যেকের জন্য সে রেখে যায় একান্ত নিজের একটি প্রশ্ন: আমার রশিটা কার হাতে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Allah's Words, Not Our Curse",
+          "bn": "কথা আল্লাহর, আমাদের অভিশাপ নয়"
+        },
+        "p": [
+          {
+            "en": "So the limit needs stating firmly. 47:8 describes what its text describes, people who disbelieved as this surah portrays them, and what is said of them is said by Allah. The verse licenses nothing against any living person or community. It is not a prayer to say against a neighbour, a relative, an opponent, or the people of another faith or country, and it is no caption for anyone's illness, loss or disaster. How a living person's road will end is known to Allah alone.",
+            "bn": "সীমাটা তাই জোর দিয়ে বলা দরকার। ৪৭:৮ আয়াত তা-ই বর্ণনা করে, যা এর ভাষায় আছে: এমন লোক, যারা কুফরি করেছে, যেভাবে এ সূরা তাদের ছবি এঁকেছে। তাদের সম্পর্কে যা বলা হয়েছে, তা বলেছেন আল্লাহ। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। প্রতিবেশী, আত্মীয়, প্রতিপক্ষ, অন্য ধর্ম বা অন্য দেশের মানুষের বিরুদ্ধে পড়ার দোয়া এটি নয়। কারও অসুখ, ক্ষতি বা দুর্যোগের গায়ে সেঁটে দেওয়ার কথাও নয়। জীবিত মানুষের পথ কোথায় গিয়ে শেষ হবে, তা জানেন শুধু আল্লাহ।"
+          },
+          {
+            "en": "What the reader can carry away is smaller and closer. Part of it is a question of direction: whose obedience stands behind the work that fills my day? The rest comes from the old pair of calls, as a reflection on the word and not a ruling drawn from the verse. When somebody trips, in faith, in work or in good name, I can want him up. And for my own feet I can ask what 47:7 promises: that Allah make them firm.",
+            "bn": "পাঠক যা সঙ্গে নিয়ে যেতে পারেন, তা আরও ছোট, আরও কাছের। তার একটা অংশ দিকের প্রশ্ন: যে কাজে আমার দিন ভরে থাকে, তার পেছনে কার আনুগত্য? বাকিটা আসে সেই পুরোনো দুই ডাক থেকে। এটি শব্দটি নিয়ে একটি ভাবনা, আয়াত থেকে বের করা কোনো বিধান নয়। কেউ যখন হোঁচট খায়, ঈমানে, কাজে বা সুনামে, তখন সে উঠে দাঁড়াক, আমি তা চাইতে পারি। আর নিজের পায়ের জন্য চাইতে পারি ৪৭:৭ আয়াতের প্রতিশ্রুত জিনিসটাই: আল্লাহ যেন আমার পা দৃঢ় রাখেন।"
+          }
+        ]
+      }
+    ]
+  },
   "47:10": {
     "sections": [
       {
