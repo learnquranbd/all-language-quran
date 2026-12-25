@@ -66467,6 +66467,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give your reasons first, then say plainly and kindly that you believe in Allah, who is the Lord of the one listening too, and leave the hearing to them.",
     "lessonBn": "আগে যুক্তিটা বুঝিয়ে বলুন, তারপর স্পষ্ট করে, নরম গলায় জানান যে আপনি আল্লাহর উপর ঈমান রাখেন, যিনি শ্রোতারও রব। শোনা না শোনা তার উপর ছেড়ে দিন।"
+  },
+  "30:40": {
+    "reflectionEn": "There was a time when you were not anything. Then you were here, small and crying and empty-handed, and before you could ask for a single thing, something was given to you. The verse counts it in four steps: He created you, then provided for you, then He will cause you to die, then He will give you life. Two of these are already behind you. Two are on their way. Then comes a plain question: of all that people have worshipped beside Him, does any of it do even one of these? If your hands are nearly empty today, this verse does not scold you for being worried. It reminds you who was providing before you knew the word for need.",
+    "reflectionBn": "একটা সময় ছিল যখন আপনি কিছুই ছিলেন না। তারপর একদিন এলেন, ছোট্ট, কাঁদছেন, হাত দুটো খালি। কিছু চাওয়ার ভাষা শেখার আগেই আপনাকে দেওয়া শুরু হয়ে গেল। আয়াতটি চার ধাপে হিসাব দেয়: তিনি সৃষ্টি করেছেন, তারপর রিযিক দিয়েছেন, তারপর মৃত্যু দেবেন, তারপর আবার জীবন দেবেন। দুটো ধাপ পেছনে ফেলে এসেছেন, দুটো এখনো সামনে। এরপর সোজা একটা প্রশ্ন: তাঁকে ছেড়ে মানুষ যাদের ইবাদত করেছে, তাদের কেউ কি এর একটা কাজও করে? আজ আপনার হাত প্রায় খালি থাকলে এ আয়াত দুশ্চিন্তার জন্য আপনাকে বকে না। শুধু মনে করিয়ে দেয়, অভাব শব্দটা শেখার আগে থেকেই কে আপনাকে দিয়ে আসছেন।",
+    "pointsEn": [
+      "What was already mine before I ever earned anything, and have I thanked Allah for it this week?",
+      "When money is short, can I tell Allah my worry plainly, without deciding that the worry makes me a bad believer?",
+      "What do I quietly treat as the real source of my provision, so that losing it would feel like losing everything?",
+      "Two of the four acts are still ahead of me. What would I do differently this month if I kept them in view?",
+      "Who near me has too little right now, and what could I carry to them out of what was given to me?"
+    ],
+    "pointsBn": [
+      "নিজে কিছু রোজগার করার আগেই কী কী আমার ছিল? এ সপ্তাহে কি তার জন্য আল্লাহর শোকর করেছি?",
+      "টানাটানির দিনে আমি কি দুশ্চিন্তার কথাটা আল্লাহকে সোজাসুজি বলতে পারি, নাকি দুশ্চিন্তা হচ্ছে বলেই নিজেকে খারাপ মুমিন ভেবে বসি?",
+      "মনে মনে কোন জিনিসটাকে আমি রিযিকের আসল উৎস ধরে নিয়েছি, যা হারালে মনে হবে সব হারিয়ে গেল?",
+      "চারটি কাজের দুটি এখনো আমার সামনে। সে দুটি চোখের সামনে রাখলে এ মাসে আমি কোন কাজটা অন্যভাবে করতাম?",
+      "আমার আশপাশে এই মুহূর্তে কার ঘরে টানাটানি চলছে? আমাকে যা দেওয়া হয়েছে, তা থেকে কী নিয়ে তার কাছে যেতে পারি?"
+    ],
+    "lessonEn": "The One who made you from nothing and fed you when you owned nothing also holds your death and your rising; worship Him alone, and turn to Him with what you need.",
+    "lessonBn": "আপনি যখন কিছুই ছিলেন না তখন যিনি সৃষ্টি করেছেন, যখন কিছুরই মালিক ছিলেন না তখন যিনি খাইয়েছেন, আপনার মৃত্যু আর পুনরুত্থানও তাঁরই হাতে। ইবাদত করুন শুধু তাঁর, আর প্রয়োজন নিয়ে তাঁরই কাছে ফিরুন।"
   }
 };
 

@@ -3275,6 +3275,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "30:40": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Name, Four Verbs",
+          "bn": "এক নাম, চার কাজ"
+        },
+        "p": [
+          {
+            "en": "Allahu alladhi khalaqakum thumma razaqakum thumma yumitukum thumma yuhyikum: Allah is He who created you, then provided for you, then will cause you to die, then will give you life. The sentence opens on the Name. Al-Qurtubi notes its build, a subject and then what is said of it, and says that the speech returns here to making the case against those who set up partners: He is the Creator and the Provider, who gives death and gives life.",
+            "bn": "আল্লাহুল্লাযী খালাকাকুম সুম্মা রাযাকাকুম সুম্মা ইউমীতুকুম সুম্মা ইউহয়ীকুম: আল্লাহই তোমাদের সৃষ্টি করেছেন, তারপর রিযিক দিয়েছেন, তারপর তোমাদের মৃত্যু দেবেন, তারপর জীবন দেবেন। বাক্যের শুরুতেই তাঁর নাম। কুরতুবী বাক্যের গড়নটা ধরিয়ে দেন: আগে যাঁর কথা, তারপর তাঁর সম্পর্কে যা বলা হচ্ছে। তিনি বলেন, কথা এখানে আবার ফিরে এসেছে মুশরিকদের বিরুদ্ধে দলিলে: আল্লাহই স্রষ্টা, রিযিকদাতা, তিনিই মৃত্যু দেন, তিনিই জীবন দেন।"
+          },
+          {
+            "en": "At-Tabari hears the opening as an address: Allah, O people, the One for whom alone worship is fitting and for whom none else should have it, He is the one who did this. The words are spoken to the idolaters, he says, to let them see the ugliness of what they were doing. Al-Muyassar widens the call to O people. Between each act and the next stands thumma, then. A whole human story, from before birth to after the grave, is told in four steps, and one Name carries all of them.",
+            "bn": "তাবারী শুরুটাকে শোনেন সম্বোধন হিসেবে: হে লোকেরা, আল্লাহ, ইবাদত শুধু যাঁর জন্যই মানায়, অন্য কারও জন্য যা হওয়া উচিত নয়, এসব তিনিই করেছেন। তাঁর মতে কথাগুলো মুশরিকদের বলা, যাতে তারা নিজেদের কাজের কদর্যতা চিনতে পারে। মুয়াসসার ডাকটাকে ছড়িয়ে দেয়: হে মানুষ। এক কাজ থেকে আরেক কাজের মাঝখানে বসেছে সুম্মা, তারপর। জন্মের আগে থেকে কবরের পর পর্যন্ত মানুষের পুরো কাহিনি চারটি ধাপে বলা হয়ে গেল, আর সব কটি ধাপ বহন করছে একটিই নাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before You Owned a Thing",
+          "bn": "যখন আপনার কিছুই ছিল না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives each of the first two acts its before. He created you, wa lam takunu shay'an, when you were not anything. Then He provided for you and bestowed on you, wa lam takunu tamlikuna qabla dhalik, when before that you had owned nothing. Each gift is measured against the emptiness it came into. Existence was given to what did not exist, and belongings to those who had nothing to call their own.",
+            "bn": "প্রথম দুটি কাজের আগে কী ছিল, তাবারী তা বলে দেন। তিনি তোমাদের সৃষ্টি করেছেন, ওয়া লাম তাকূনূ শাইআন, যখন তোমরা কিছুই ছিলে না। তারপর রিযিক দিয়েছেন, সম্পদ হাতে তুলে দিয়েছেন, ওয়া লাম তাকূনূ তামলিকূনা কাবলা যালিক, অথচ এর আগে তোমরা কোনো কিছুর মালিক ছিলে না। প্রতিটি দানের মাপ সেই শূন্যতা দিয়ে, যেখানে তা এসে পৌঁছেছে। যার অস্তিত্বই ছিল না সে অস্তিত্ব পেল, আর যার নিজের বলতে কিছু ছিল না সে পেল সম্পদ।"
+          },
+          {
+            "en": "This changes how a possession looks. We usually start from what we have and notice what is missing. At-Tabari's two short clauses start from the other end, from the time when there was no one there to have anything. Al-Muyassar places the providing fi hadhihi l-hayah, in this life, so it takes in everything a person has lived on since. As-Sa'di puts the point in one word, al-munfarid: in creating you, providing for you, giving you death and giving you life, He stands alone.",
+            "bn": "এতে নিজের জিনিসপত্রের দিকে তাকানোর চোখটাই বদলে যায়। আমরা সাধারণত হিসাব শুরু করি যা আছে তা থেকে, তারপর চোখে পড়ে কী নেই। তাবারীর ছোট দুটি বাক্য শুরু করে উল্টো দিক থেকে, সেই সময় থেকে যখন কিছু পাওয়ার মতো কেউই ছিল না। মুয়াসসার রিযিক দেওয়াকে রাখে ফী হাযিহিল হায়াহ, এই জীবনে। অর্থাৎ জন্মের পর থেকে মানুষ যা কিছুর উপর বেঁচে আছে, সবই এর ভেতরে। সা'দী একটি শব্দে বলেন, আল-মুনফারিদ: সৃষ্টি, রিযিক, মৃত্যু আর জীবন দেওয়ায় তিনি একা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowledge, Sight, Strength, Then Wealth",
+          "bn": "আগে জ্ঞান-দৃষ্টি-শক্তি, পরে সম্পদ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir fills the word provided with a scene every family has watched. He brings the human being out of his mother's belly naked, with no knowledge, no hearing, no sight and no strength. Afterwards He provides him with all of that, and with furnishings, clothing, wealth, possessions and earnings. The list is wider than food and wider than money. Knowledge, hearing, sight and strength come first in it; wealth and earnings come at the end.",
+            "bn": "রিযিক দেওয়ার কথাটাকে ইবন কাসীর এমন এক দৃশ্যে ভরে তোলেন, যা প্রতিটি পরিবার দেখেছে। আল্লাহ মানুষকে মায়ের পেট থেকে বের করেন উলঙ্গ অবস্থায়। তার না আছে জ্ঞান, না শ্রবণ, না দৃষ্টি, না শক্তি। পরে তিনি তাকে এর সবই দেন, সঙ্গে দেন আসবাব, পোশাক, টাকাপয়সা, সহায়সম্পত্তি আর রোজগার। তালিকাটা খাবারের চেয়ে বড়, টাকার চেয়েও বড়। জ্ঞান, শ্রবণ, দৃষ্টি আর শক্তি সেখানে সবার আগে, সম্পদ আর রোজগার আসে শেষে।"
+          },
+          {
+            "en": "Another verse, 16:78, says nearly the same: Allah brought you out of your mothers' bellies not knowing a thing, and gave you hearing, sight and hearts, so that you might give thanks. Set beside it, Ibn Kathir's list means that nobody's provision began with a wage. Someone who owns very little has still been provided for, in whatever he has of sight, hearing, understanding and strength. That does not make need less real or hunger lighter. It means the giving started long before the counting did.",
+            "bn": "১৬:৭৮ আয়াতেও প্রায় একই কথা: আল্লাহ তোমাদের মায়ের পেট থেকে বের করেছেন, তখন তোমরা কিছুই জানতে না, আর তোমাদের দিয়েছেন শ্রবণ, দৃষ্টি ও অন্তর, যাতে তোমরা শোকর করো। এর পাশে রাখলে ইবন কাসীরের তালিকা থেকে বোঝা যায়, কারও রিযিকই বেতন দিয়ে শুরু হয়নি। যার হাতে সম্পদ খুব সামান্য, তাকেও দেওয়া হয়েছে, দৃষ্টি, শ্রবণ, বোধ আর শক্তির যতটুকু তার আছে ততটুকুর ভেতরেই। এতে অভাব মিথ্যা হয়ে যায় না, ক্ষুধাও হালকা হয় না। কথাটা শুধু এই: আমরা গুনতে শেখার অনেক আগে থেকেই দেওয়া চলছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Earnings Are on the List",
+          "bn": "রোজগারও সেই তালিকায়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's list closes with al-makasib, earnings. What a person works for is counted among the things given, beside the sight and strength he works with. At-Tabari sets a second verb beside the providing, khawwalakum, He bestowed on you. Neither of them says how much anyone will receive, and neither calls a small share a sign of weak faith. So the verse should never be turned into a rebuke for someone lying awake over rent, medicine or the next meal. Worry about provision is not a verdict on anyone's faith.",
+            "bn": "ইবন কাসীরের তালিকা শেষ হয় আল-মাকাসিব দিয়ে, মানে রোজগার। মানুষ খেটে যা পায়, সেটাও এখানে দেওয়া জিনিসের মধ্যে গোনা, যে দৃষ্টি আর শক্তি দিয়ে সে খাটে তার পাশেই। তাবারী রিযিক দেওয়ার পাশে আরেকটি শব্দ বসান, খাওওয়ালাকুম, তিনি তোমাদের হাতে তুলে দিয়েছেন। কে কতটুকু পাবে, দুজনের কেউ তা বলেন না। কম পাওয়াকে দুর্বল ঈমানের চিহ্নও কেউ বলেন না। তাই ঘরভাড়া, ওষুধ বা পরের বেলার খাবারের চিন্তায় যার রাতে ঘুম আসে না, তাকে বকার জন্য এ আয়াত কখনো টেনে আনা চলে না। রিযিক নিয়ে দুশ্চিন্তা কারও ঈমানের রায় নয়।"
+          },
+          {
+            "en": "Ibn Kathir also brings a report here from Imam Ahmad, by way of two brothers, Habba and Sawa', the sons of Khalid (RA). Its topic is hope in Allah's provision. Ibn Majah records it too (4165). Ibn Kathir does not grade it, and no grading stands beside it in the text of Ibn Majah read here. So it is only mentioned, as in the reflection on 51:57, and nothing is built on it. The other commentaries read here attach no narration from the Prophet ﷺ to this verse, and its meaning does not depend on this report.",
+            "bn": "ইবন কাসীর এখানে ইমাম আহমাদ থেকে একটি বর্ণনাও আনেন, খালিদের দুই ছেলে হাব্বা ও সাওয়া (রাঃ)-এর সূত্রে। এর বিষয় আল্লাহর রিযিকের আশা। ইবন মাজাহও এটি বর্ণনা করেছেন (৪১৬৫)। ইবন কাসীর এর মান বলেননি। ইবন মাজাহর যে পাঠ এখানে দেখা হয়েছে, সেখানেও এর পাশে কোনো মান লেখা নেই। তাই ৫১:৫৭ আয়াতের আলোচনার মতো এখানেও শুধু উল্লেখ রইল, এর উপর কিছু দাঁড় করানো হয়নি। এখানে দেখা অন্য তাফসীরগুলো আয়াতটির সঙ্গে নবী ﷺ-এর কোনো বর্ণনা যুক্ত করে না, আর আয়াতের অর্থও এই বর্ণনার উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Two Acts Still Ahead",
+          "bn": "যে দুটি কাজ এখনো বাকি"
+        },
+        "p": [
+          {
+            "en": "The first two acts lie behind whoever hears the verse, and the next two lie ahead. Thumma yumitukum: at-Tabari says, He causes you to die after having created you alive; Ibn Kathir, after this life; al-Muyassar, when your appointed terms run out. Thumma yuhyikum: at-Tabari says, He gives you life after your death for the raising of the Resurrection, and he brings the same from Qatada, for the raising after death. Al-Muyassar adds what it is for: He raises you from the graves alive, for the reckoning and the recompense.",
+            "bn": "আয়াতটি যে শুনছে, প্রথম দুটি কাজ তার পেছনে, পরের দুটি সামনে। সুম্মা ইউমীতুকুম: তাবারী বলেন, জীবিত সৃষ্টি করার পর তিনি তোমাদের মৃত্যু দেন। ইবন কাসীর বলেন, এই জীবনের পর। মুয়াসসার বলে, তোমাদের নির্ধারিত আয়ু ফুরালে। সুম্মা ইউহয়ীকুম: তাবারী বলেন, মৃত্যুর পর কিয়ামতের পুনরুত্থানের জন্য তিনি তোমাদের জীবন দেবেন। কাতাদা থেকেও তিনি একই কথা আনেন: মৃত্যুর পর পুনরুত্থানের জন্য। মুয়াসসার উদ্দেশ্যটাও বলে দেয়: তিনি তোমাদের কবর থেকে জীবিত ওঠাবেন, হিসাব আর প্রতিদানের জন্য।"
+          },
+          {
+            "en": "On these four acts the commentators read here do not differ. What the order does is let the known stand beside the unseen. Whoever heard this verse knew that he was alive, that he had been fed, and that people die. The fourth act is the one this surah shows people denying (30:16), and it comes in the same sentence, from the same Name, in the same even tone as the first. The verse does not stop to argue for it. It simply goes on counting.",
+            "bn": "এই চারটি কাজ নিয়ে এখানে দেখা তাফসীরকারদের মধ্যে কোনো মতভেদ নেই। ক্রমটা যা করে তা হলো, জানা জিনিসকে অদেখা জিনিসের পাশে দাঁড় করায়। যে এ আয়াত শুনেছে, সে জানত যে সে বেঁচে আছে, খেতে পেয়েছে, আর মানুষ একদিন মারা যায়। চতুর্থ কাজটিই সেই কাজ, যা মানুষ অস্বীকার করছিল বলে এ সূরা জানায় (৩০:১৬)। অথচ সেটাও আসে একই বাক্যে, একই নামের সঙ্গে, প্রথমটির মতোই শান্ত সুরে। আয়াত এর জন্য আলাদা করে তর্কে থামে না। শুধু গুনে যেতে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Does Any of Them Do Any?",
+          "bn": "কেউ কি এর একটাও করে?"
+        },
+        "p": [
+          {
+            "en": "Then the verse turns and asks: hal min shuraka'ikum man yaf'alu min dhalikum min shay', is there among your partners anyone who does anything of that? At-Tabari spells it out: is there among your gods and idols any that does this, so that it creates, or provides, or gives death, or raises the dead? He calls it taqri', a rebuke. Al-Qurtubi says it comes in the form of a question, and supplies the answer: he does not. Qatada answers with an oath: la wallah, no, by Allah.",
+            "bn": "এরপর আয়াত ঘুরে দাঁড়িয়ে প্রশ্ন করে: হাল মিন শুরাকাইকুম মান ইয়াফআলু মিন যালিকুম মিন শাই, তোমাদের শরীকদের মধ্যে কি এমন কেউ আছে, যে এর কোনো কিছু করে? তাবারী খুলে বলেন: তোমাদের উপাস্য আর মূর্তিগুলোর মধ্যে কি কেউ এর কিছু করে, যে সৃষ্টি করবে, বা রিযিক দেবে, বা মৃত্যু দেবে, বা মৃতকে ওঠাবে? তিনি একে বলেন তাকরী', তিরস্কার। কুরতুবী বলেন, কথাটা এসেছে প্রশ্নের ভঙ্গিতে, আর উত্তরটা নিজেই জুড়ে দেন: সে করে না। কাতাদার উত্তর কসম খেয়ে: লা ওয়াল্লাহ, না, আল্লাহর কসম।"
+          },
+          {
+            "en": "The question asks for very little. It does not ask who does all four, only who does min shay', any of it at all. Ibn Kathir: not one of them is able to do any of that; Allah alone is independent in creating and providing, in giving life and giving death. As-Sa'di says the ones they call upon have no hand in these things bi-wajhin mina l-wujuh, in any way whatever. Where 30:28 argued by a likeness drawn from the hearers' own households, this verse uses no likeness, only a list of deeds.",
+            "bn": "প্রশ্নটা চায় খুব সামান্য। চারটি কাজই কে করে, তা জিজ্ঞেস করে না। জিজ্ঞেস করে মিন শাই, এর কোনো একটা কিছুও কে করে। ইবন কাসীর: তাদের কেউই এর কিছু করতে পারে না। সৃষ্টি আর রিযিকে, জীবন আর মৃত্যু দেওয়ায় আল্লাহ একাই স্বয়ংসম্পূর্ণ। সা'দী বলেন, যাদের তারা ডাকে, এসব ব্যাপারে তাদের কোনো হাত নেই বিওয়াজহিম মিনাল উজূহ, কোনো দিক থেকেই না। ৩০:২৮ আয়াত শ্রোতাদের নিজেদের ঘর থেকে উপমা টেনে যুক্তি দিয়েছিল। এখানে কোনো উপমা নেই, আছে শুধু কাজের তালিকা।"
+          },
+          {
+            "en": "At-Tabari then says what the question is for. Its meaning is that their partners do none of this, so how can one who does none of it be worshipped besides Allah? As-Sa'di asks the same in his own words: how do they join to the One who is alone in these acts those who have no part in them? The argument runs from deed to worship. Whoever made you, feeds you, and holds your death and your return is the One to whom your worship belongs.",
+            "bn": "প্রশ্নটা কিসের জন্য, তাবারী এরপর সেটা বলেন। এর অর্থ হলো, তাদের শরীকেরা এর কিছুই করে না। তাহলে যে এর কিছুই করে না, আল্লাহকে ছেড়ে তার ইবাদত হয় কী করে? সা'দীও নিজের ভাষায় একই প্রশ্ন তোলেন: এসব কাজে যিনি একা, তাঁর সঙ্গে তারা এমন কাউকে কীভাবে শরীক করে, এসবে যার কোনো অংশই নেই? যুক্তিটা চলে কাজ থেকে ইবাদতের দিকে। যিনি আপনাকে বানিয়েছেন, খাওয়াচ্ছেন, আপনার মৃত্যু আর ফিরে ওঠা যাঁর হাতে, আপনার ইবাদতও তাঁরই পাওনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Partners of Their Own Naming",
+          "bn": "তাদেরই দেওয়া নামের শরীক"
+        },
+        "p": [
+          {
+            "en": "The verse says shuraka'ikum, your partners. It does not call them His. Al-Qurtubi gives the reason they are ascribed to the people: they used to name them gods and partners, and set aside for them some of their wealth. Ibn Kathir glosses them as those whom you worship besides Allah, and at-Tabari as the gods and idols you make partners to Him in your worship. In all three the partnership lives in one place only, in what people said and what people did.",
+            "bn": "আয়াত বলে শুরাকাইকুম, তোমাদের শরীকেরা। তাঁর শরীক বলে না। এদের কেন মানুষের দিকে সম্বন্ধ করা হলো, কুরতুবী তার কারণ দেন: তারাই এদের উপাস্য ও শরীক নাম দিত, আর নিজেদের সম্পদ থেকে এদের জন্য ভাগ রাখত। ইবন কাসীরের ব্যাখ্যায় এরা হলো আল্লাহকে ছেড়ে তোমরা যাদের ইবাদত করো। তাবারীর ব্যাখ্যায়, যেসব উপাস্য আর মূর্তিকে তোমরা ইবাদতে তাঁর শরীক বানাও। তিনজনের কথাতেই এই শরিকানা থাকে শুধু একটা জায়গায়, মানুষের মুখের কথায় আর মানুষের কাজে।"
+          },
+          {
+            "en": "The second half of al-Qurtubi's reason sits close to the verse's second act. The wealth they set aside was itself provision: He provided for you, the verse has just said, and out of that a portion went to those who had provided nothing. The custom is told in the reflection on 6:136. Joining it to this verse's razaqakum is our own observation, not his. Yet it leaves anyone a fair question: when something good reaches me, whom do I thank for it, and where does it go from my hand?",
+            "bn": "কুরতুবীর বলা কারণের দ্বিতীয় অংশটা আয়াতের দ্বিতীয় কাজের একেবারে গা ঘেঁষে আছে। যে সম্পদ তারা আলাদা করে রাখত, সেটাও তো রিযিক। আয়াত এইমাত্র বলল, তিনি তোমাদের রিযিক দিয়েছেন। আর সেখান থেকেই ভাগ চলে যেত তাদের কাছে, যারা কিছুই দেয়নি। সেই প্রথার কথা আছে ৬:১৩৬ আয়াতের আলোচনায়। এ আয়াতের রাযাকাকুম শব্দের সঙ্গে তাকে মেলানোটা আমাদের নিজেদের লক্ষ করা, কুরতুবীর কথা নয়। তবু প্রশ্নটা যে কারও জন্য খাটে: ভালো কিছু হাতে এলে আমি কাকে ধন্যবাদ দিই, আর আমার হাত থেকে তা কোথায় যায়?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Clears His Own Name",
+          "bn": "নিজের পবিত্রতা নিজেই ঘোষণা"
+        },
+        "p": [
+          {
+            "en": "The verse does not wait for the listeners to reply. Subhanahu wa ta'ala 'amma yushrikun: glory be to Him, and high is He above what they associate. At-Tabari says Allah here cleared Himself of the falsehood they had invented about Him by claiming that their gods were His partners; subhanahu declares Him free of it, and ta'ala sets Him high above it. He then brings Qatada's short comment: yusabbihu nafsahu idh qila 'alayhi l-buhtan, He glorifies Himself when slander is spoken of Him.",
+            "bn": "আয়াত শ্রোতাদের জবাবের জন্য বসে থাকে না। সুবহানাহু ওয়া তাআলা আম্মা ইউশরিকূন: তিনি পবিত্র, আর তারা যা শরীক করে তিনি তার অনেক ঊর্ধ্বে। তাবারী বলেন, তাদের উপাস্যরা আল্লাহর শরীক, এই দাবি করে তারা তাঁর নামে যে মিথ্যা বানিয়েছিল, আল্লাহ এখানে নিজেকে তা থেকে মুক্ত ঘোষণা করলেন। সুবহানাহু বলে, তিনি এসব থেকে পবিত্র। তাআলা বলে, তিনি এসবের বহু ওপরে। এরপর তিনি কাতাদার ছোট্ট মন্তব্যটা আনেন: ইউসাব্বিহু নাফসাহু ইয কীলা আলাইহিল বুহতান, তাঁর নামে অপবাদ দেওয়া হলে তিনি নিজের পবিত্রতা ঘোষণা করেন।"
+          },
+          {
+            "en": "What is He cleared of? Al-Qurtubi lists rivals, opposites, a consort and children. Ibn Kathir lists a partner, a peer, an equal, a child or a parent. He is al-Ahad, al-Fard, as-Samad, Ibn Kathir writes, the Single, the Unique, the Self-Sufficient, and he closes in the words of Surah al-Ikhlas: He did not beget and was not begotten, and no one was ever equal to Him. As-Sa'di says where the harm falls: their associating does not harm Him at all, and its evil outcome is on them alone. Being denied takes nothing from Him who provides.",
+            "bn": "কী থেকে তিনি পবিত্র? কুরতুবী বলেন সমকক্ষ, প্রতিপক্ষ, সঙ্গিনী ও সন্তান থেকে। ইবন কাসীর বলেন শরীক, সমতুল্য, সমান, সন্তান বা পিতা থেকে। তিনি লেখেন, আল্লাহ আল-আহাদ, আল-ফারদ, আস-সামাদ: এক, একক, কারও মুখাপেক্ষী নন। শেষ করেন সূরা ইখলাসের কথায়: তিনি কাউকে জন্ম দেননি, জন্ম নেনওনি, আর কেউ কখনো তাঁর সমান ছিল না। ক্ষতিটা কার ঘাড়ে পড়ে, সা'দী সেটা বলেন: তাদের শিরক আল্লাহর কোনো ক্ষতি করে না, এর মন্দ পরিণাম শুধু তাদেরই। যিনি রিযিক দেন, অস্বীকার করলে তাঁর কিছুই কমে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said Back With Little in Hand",
+          "bn": "অল্প হাতে নিয়েও বলা যায়"
+        },
+        "p": [
+          {
+            "en": "The people addressed, at-Tabari says, were the idolaters. The verse describes their worship and answers it; it names no one living today and licenses nothing against any person or community. Nor does it let anyone read a full table as Allah's approval, or an empty table as His anger. Three verses earlier, 30:37 has said that He widens provision for whom He wills and narrows it, and 30:38 follows with a command: give the relative, the needy and the traveller what is due to them.",
+            "bn": "তাবারী বলেন, কথাগুলো বলা হয়েছিল মুশরিকদের। আয়াতটি তাদের ইবাদতের কথা বলে আর তার জবাব দেয়। আজকের কোনো জীবিত মানুষের নাম এখানে নেই, আর কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না। ভরা থালাকে আল্লাহর সন্তুষ্টি আর খালি থালাকে তাঁর রাগ বলে পড়ার সুযোগও এতে নেই। তিনটি আয়াত আগে ৩০:৩৭ বলেছে, তিনি যার জন্য চান রিযিক বাড়ান, আবার কমান। আর ঠিক পরেই ৩০:৩৮ আয়াতে আসে আদেশ: আত্মীয়, অভাবী আর মুসাফিরকে তাদের পাওনা দিয়ে দাও।"
+          },
+          {
+            "en": "For a believer the four verbs can be said back to Allah. You made me when I was not anything. You provided for me when I owned nothing. My death is with You, and so is my rising. Someone with little can say this as truly as someone with much, since not one of the four was ever bought. Saying it does not replace looking for work, or asking for help, or taking help when it is offered. It gives the heart somewhere to stand while the hands do all of that.",
+            "bn": "মুমিন এই চারটি কথা আল্লাহকেই ফিরিয়ে বলতে পারে। আমি যখন কিছুই ছিলাম না, আপনি আমাকে বানিয়েছেন। যখন আমার কিছুই ছিল না, আপনি আমাকে রিযিক দিয়েছেন। আমার মৃত্যু আপনার হাতে, আবার ওঠাও আপনার হাতে। যার অনেক আছে সে যতটা সত্যি করে এ কথা বলতে পারে, যার অল্প আছে সে-ও ততটাই পারে, কারণ চারটির একটিও কেউ কোনোদিন কিনে নেয়নি। এ কথা বললে কাজ খোঁজা, সাহায্য চাওয়া বা কেউ সাহায্য দিলে তা নেওয়ার দরকার ফুরায় না। শুধু হাত যখন এসব করে, অন্তর তখন দাঁড়ানোর একটা জায়গা পায়।"
+          }
+        ]
+      }
+    ]
+  },
   "30:41": {
     "sections": [
       {
