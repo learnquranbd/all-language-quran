@@ -60213,6 +60213,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Turn back while you are still free to hide, give people what you owe them, and meet whoever returns with good, leaving hearts to Allah.",
     "lessonBn": "লুকিয়ে থাকার সুযোগ থাকতেই ফিরে আসুন, মানুষের পাওনা মিটিয়ে দিন। আর যে ফিরে আসে তার সঙ্গে ভালো আচরণ করুন, মনের খবর আল্লাহর উপর ছেড়ে দিন।"
+  },
+  "5:43": {
+    "reflectionEn": "They had a Book in their hands and said it came from Allah. Yet they carried their question past it, to a Prophet ﷺ they did not believe in, and then, the verse says, they turned away. It asks one thing: how? It speaks of some men of that time, and it is not a stick for me to pick up against anyone. It asks about my own shelf. There are matters on which I already know what Allah wants, and still I keep asking, as if the trouble were that nobody had told me. Perhaps I do not lack an answer. Perhaps I have one I have not yet agreed to. What would change this week if I began there?",
+    "reflectionBn": "তাদের হাতে কিতাব ছিল, আর তারা মুখেও বলত এটা আল্লাহর কাছ থেকে এসেছে। তবু সেই কিতাব পাশে রেখে তারা প্রশ্ন নিয়ে গেল এমন এক নবী ﷺ-এর কাছে, যাঁকে তারা নবী বলেই মানত না। তারপর, আয়াত বলছে, তারা মুখ ফিরিয়ে নিল। আয়াতের জিজ্ঞাসা একটাই: এটা কীভাবে হয়? কথাটা সে সময়ের কিছু মানুষকে নিয়ে, কারও বিরুদ্ধে হাতে তুলে নেওয়ার লাঠি এটা নয়। প্রশ্নটা আসলে আমার নিজের তাক নিয়ে। কিছু ব্যাপারে আল্লাহ কী চান তা আমি ভালো করেই জানি, তবু জিজ্ঞেস করেই চলি, যেন কেউ আমাকে বলেনি বলেই যত সমস্যা। হয়তো জবাবের অভাব আমার নেই। হয়তো জবাব একটা আছে, শুধু তাতে এখনো রাজি হইনি। এ সপ্তাহে সেখান থেকে শুরু করলে কী বদলাত?",
+    "pointsEn": [
+      "What do I already know Allah asks of me in the matter I keep asking others about?",
+      "Have I ever taken a question to someone whose answer I had no intention of respecting?",
+      "Is the Qur'an in my home something I consult, or something I only own?",
+      "When a second person gives me the same answer as the first, do I accept it or go to a third?",
+      "Which truth that I freely admit has changed nothing yet in what I do?"
+    ],
+    "pointsBn": [
+      "যে ব্যাপারে আমি বারবার অন্যদের জিজ্ঞেস করছি, তাতে আল্লাহ আমার কাছে কী চান, তার কতটুকু আমি আগে থেকেই জানি?",
+      "এমন কারও কাছে কি কখনো প্রশ্ন নিয়ে গেছি, যাঁর জবাব মানার কোনো ইচ্ছাই আমার ছিল না?",
+      "ঘরের কুরআনটার কাছে কি আমি পরামর্শ নিতে যাই, নাকি ওটা শুধু ঘরে আছে?",
+      "দ্বিতীয়জন যখন প্রথমজনের মতোই জবাব দেন, আমি কি তা মেনে নিই, নাকি তৃতীয় কারও কাছে যাই?",
+      "কোন সত্যটা আমি অনায়াসে স্বীকার করি, অথচ আমার কাজে তার কোনো ছাপ এখনো পড়েনি?"
+    ],
+    "lessonEn": "Act first on what you already know is from Allah; a person who sets that aside is rarely settled by one more answer.",
+    "lessonBn": "আল্লাহর পক্ষ থেকে যা এসেছে বলে আপনি জানেন, আগে তার উপর আমল করুন; সেটা সরিয়ে রাখলে আরেকটা জবাবেও মন সাধারণত থিতু হয় না।"
   }
 };
 

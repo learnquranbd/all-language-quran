@@ -3311,6 +3311,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:43": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Question Behind the Visit",
+          "bn": "তাদের আসা নিয়ে যে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Fifteen Arabic words carry one question and one verdict. The verse before had left the Prophet ﷺ free to judge between those who came to him or to turn them away. This one looks at the visitors themselves. Wa kayfa yuhakkimunaka: and how do they make you their judge? At-Tabari fills in the sense: how do they have you judge between them and accept you as arbiter, when the Torah is with them? The case they brought is told in the article on 5:41, and a second one at 5:44. This article stays with the wording.",
+            "bn": "পনেরোটি আরবি শব্দে আছে একটি প্রশ্ন আর একটি সিদ্ধান্ত। আগের আয়াতে নবী ﷺ-কে এখতিয়ার দেওয়া হয়েছিল: যারা তাঁর কাছে আসে, চাইলে তাদের মধ্যে ফয়সালা করবেন, চাইলে ফিরিয়ে দেবেন। এ আয়াত তাকায় আগন্তুকদের দিকেই। ওয়া কাইফা ইউহাক্কিমূনাকা: তারা আপনাকে বিচারক বানায় কীভাবে? তাবারী অর্থটা ভরে দেন: তাওরাত তো তাদের কাছেই, তাহলে নিজেদের বিবাদে তারা আপনাকে দিয়ে ফয়সালা করায় কীভাবে, আপনাকে সালিস মানেই বা কীভাবে? তারা যে মামলা এনেছিল, তা বলা আছে ৫:৪১-এর প্রবন্ধে, আরেকটি ৫:৪৪-এ। এ প্রবন্ধ থাকছে আয়াতের শব্দ নিয়ে।"
+          },
+          {
+            "en": "Al-Baghawi notes that the sentence is compressed. Spelled out, he says, it asks: how do they appoint you judge between them and accept your judgement, when they have the Torah? The strangeness lies in the pairing. People with no book might need to go looking for a ruling. These men had a Book with them, and at-Tabari adds what they themselves affirmed about it: that it was true, that it was Allah's Book sent down to His prophet, and that whatever ruling it held was His. They knew this, he writes, and neither denied it nor pushed it away.",
+            "bn": "বাগাভী ধরিয়ে দেন, বাক্যটিতে কথা সংক্ষেপে বলা হয়েছে। খুলে বললে দাঁড়ায়: তাওরাত তাদের কাছে থাকতে তারা আপনাকে নিজেদের বিচারক বানায় আর আপনার রায়ে রাজি হয় কীভাবে? অবাক করার ব্যাপারটা এই দুই কথা পাশাপাশি রাখায়। যার কাছে কোনো কিতাব নেই, তাকে হয়তো বিধানের খোঁজে বেরোতে হয়। এদের কাছে কিতাব ছিল। সে কিতাব সম্পর্কে তারা নিজেরা কী মানত, তাবারী তা-ও বলেন: এটি সত্য, এটি আল্লাহর কিতাব, তাঁর নবীর উপর নাযিল হয়েছে, আর এতে যে বিধানই আছে তা তাঁরই বিধান। তারা এটা জানত, তিনি লেখেন, অস্বীকারও করত না, ঠেলে সরিয়েও দিত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wonder, or Rebuke?",
+          "bn": "বিস্ময়, না তিরস্কার?"
+        },
+        "p": [
+          {
+            "en": "Whom is the question for? Al-Baghawi hears it as meant to make the Prophet ﷺ wonder at them. The Muyassar opens on the same note: what these men do is strange, for they seek your judgement while believing neither in you nor in your Book. As-Sa'di too hears wonder in it. On this reading the verse stands beside the Prophet ﷺ and shows him something odd about his visitors: they had come to a judge they did not believe in, past a Book in which they did.",
+            "bn": "প্রশ্নটা কার উদ্দেশে? বাগাভীর মতে এর উদ্দেশ্য নবী ﷺ-কে তাদের আচরণে বিস্মিত করা। মুয়াসসারও শুরু করে একই সুরে: এদের কাণ্ড অদ্ভুত, তারা আপনার কাছে বিচার চায়, অথচ আপনাকেও মানে না, আপনার কিতাবকেও না। সা'দীও এতে বিস্ময়ের সুর শোনেন। এভাবে পড়লে আয়াতটি যেন নবী ﷺ-এর পাশে দাঁড়িয়ে আগন্তুকদের একটা অসংগতি দেখিয়ে দেয়। যে কিতাব তারা মানে, তা পেরিয়ে তারা এসেছে এমন বিচারকের কাছে, যাঁকে তারা মানে না।"
+          },
+          {
+            "en": "At-Tabari hears something sharper. The words are addressed to the Prophet ﷺ, he says, yet they are a rebuke from Allah to those about whom the verse came down. As-Suddi, in the report at-Tabari carries, says their Lord is reproaching them, and Ibn Kathir also introduces the verse as censure of their reasoning and their aims. None of these commentators argues against the other hearing. They place the listener differently: either the Prophet ﷺ is being shown the contradiction, or its owners are being made to face it.",
+            "bn": "তাবারী শোনেন আরও কড়া সুর। তিনি বলেন, সম্বোধন নবী ﷺ-কে, কিন্তু কথাটা আসলে আল্লাহর পক্ষ থেকে তাদেরই প্রতি তিরস্কার, যাদের ব্যাপারে আয়াতটি নাযিল হয়েছে। তাবারীর আনা বর্ণনায় সুদ্দীও বলেন, তাদের রব এখানে তাদের লজ্জা দিচ্ছেন। ইবন কাসীরও আয়াতটির ভূমিকা দেন তাদের চিন্তা আর উদ্দেশ্যের নিন্দা দিয়ে। তবে এঁদের কেউ অন্য পাঠটির বিরুদ্ধে যুক্তি দেন না। ফারাকটা শ্রোতার জায়গায়: এক পাঠে অসংগতিটা দেখানো হচ্ছে নবী ﷺ-কে, অন্য পাঠে তাদেরই সেটার মুখোমুখি দাঁড় করানো হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Admitted Is Abandoned",
+          "bn": "মানা কথাই যখন ছেড়ে দেয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then puts the rebuke into words, as an argument. How do you accept the judgement of My Prophet Muhammad ﷺ while you deny that he is a prophet, when you are abandoning a ruling of Mine that you admit is true and binding on you, brought to you by Musa (AS)? If you leave the ruling that came through the prophet you acknowledge, you are likelier still to leave one that comes through the prophet you deny. The reasoning is simple. What people's own conviction could not make them keep, a verdict they never believed in will hardly make them keep.",
+            "bn": "এরপর তাবারী তিরস্কারটিকে যুক্তির আকারে সাজান। তোমরা আমার নবী মুহাম্মাদ ﷺ-এর ফয়সালা মানছ কীভাবে, যখন তাঁর নবুওয়াতই অস্বীকার করছ? অথচ আমার যে বিধান মূসা (আঃ) তোমাদের কাছে এনেছেন, যাকে তোমরা নিজেরাই সত্য ও অবশ্যপালনীয় বলে মানো, সেটাই তোমরা ছেড়ে দিচ্ছ। যাঁকে নবী বলে স্বীকার করো, তাঁর আনা বিধানই যদি ছাড়তে পারো, তবে যাঁকে অস্বীকার করো, তাঁর মুখে শোনা বিধান তো আরও সহজে ছাড়বে। যুক্তিটা সোজা। নিজের বিশ্বাস যাকে একটা বিধানে ধরে রাখতে পারেনি, যে রায়ে তার বিশ্বাসই নেই, তা তাকে ধরে রাখবে কী করে?"
+          },
+          {
+            "en": "Ibn Kathir looks at the same step from the other end. They left what they held to be sound in the Book in their hands, the Book they said they were commanded to hold to for ever, and turned to something else which, in their own belief, was false and not binding on them. So the visit was no sign of trust. As-Sa'di names what drew them: they hoped to find with the Prophet ﷺ something that agreed with their desires. The Muyassar counts two faults joined together: disbelief in their own law, and turning away from his verdict.",
+            "bn": "ইবন কাসীর একই ব্যাপার দেখেন উল্টো দিক থেকে। তাদের হাতের কিতাবের যে কথা তারা সঠিক বলে বিশ্বাস করত, যে কিতাব চিরকাল আঁকড়ে ধরার হুকুম তাদের আছে বলে দাবি করত, তা ছেড়ে তারা গেল অন্য কিছুর দিকে। অথচ তাদের নিজেদের বিশ্বাসেই সেটা ছিল বাতিল, তাদের উপর বাধ্যতামূলকও নয়। কাজেই এই আসা আস্থার লক্ষণ ছিল না। কিসের টানে এসেছিল, সা'দী তা বলেন: তারা আশা করেছিল, নবী ﷺ-এর কাছে নিজেদের খেয়ালখুশির সঙ্গে মেলে এমন কিছু পাবে। মুয়াসসার দেখায়, এখানে দুটি দোষ এক হয়েছে: নিজেদের শরীয়ত অস্বীকার করা, আর তাঁর রায় থেকে মুখ ফেরানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Cushion Beneath the Torah",
+          "bn": "তাওরাতের নিচে রাখা গদি"
+        },
+        "p": [
+          {
+            "en": "How did the Prophet ﷺ himself treat the Book they had passed over? Commenting on 5:41 to 5:44 together, Ibn Kathir brings a report of Ibn 'Umar (RA) from Abu Dawud (4449). A group of Jews invited the Prophet ﷺ to a place called Quff, and he went to them in their house of study, where they put their case to him. What is quoted next is only the middle of the report, not the whole. The full report opens with their case and ends with the ruling, and that matter is told at 5:41.",
+            "bn": "যে কিতাব তারা পাশ কাটিয়ে এসেছিল, নবী ﷺ নিজে তার সঙ্গে কেমন আচরণ করেছিলেন? ৫:৪১ থেকে ৫:৪৪ একসঙ্গে ব্যাখ্যা করতে গিয়ে ইবন কাসীর আবূ দাঊদ (৪৪৪৯) থেকে ইবন উমর (রাঃ)-এর একটি বর্ণনা আনেন। একদল ইহুদি নবী ﷺ-কে কুফ্ফ নামের এক জায়গায় দাওয়াত দেয়। তিনি তাদের পাঠশালায় যান, আর সেখানে তারা তাঁর সামনে নিজেদের মামলা রাখে। এরপর যা উদ্ধৃত হলো, তা বর্ণনাটির শুধু মাঝের অংশ, পুরোটা নয়। এর শুরুতে আছে তাদের মামলা, শেষে আছে রায়। সে ঘটনা বলা আছে ৫:৪১-এর প্রবন্ধে।"
+          },
+          {
+            "en": "\"They placed a cushion for the Messenger of Allah (ﷺ) who sat on it and said: Bring the Torah. It was then brought. He then withdrew the cushion from beneath him and placed the Torah on it saying: I believed in thee and in Him Who revealed thee.\" Abu Dawud gives no grading for it, and the report does not say that this verse came down about that sitting. What it shows is a gesture. The seat they had offered him became the seat of the Book, and his first words to it were words of faith.",
+            "bn": "\"তারা আল্লাহর রাসূল ﷺ-এর জন্য একটি গদি পেতে দিল। তিনি তাতে বসলেন এবং বললেন: তাওরাত নিয়ে এসো। তা আনা হলো। তখন তিনি নিজের নিচ থেকে গদিটি টেনে বের করলেন এবং তার উপর তাওরাত রেখে বললেন: আমি তোমার উপর ঈমান এনেছি, আর তাঁর উপর, যিনি তোমাকে নাযিল করেছেন।\" আবূ দাঊদ এর কোনো মান উল্লেখ করেননি। এ আয়াত ওই বৈঠক নিয়ে নাযিল হয়েছে, এমন কথাও বর্ণনাটিতে নেই। এতে আছে একটি আচরণের ছবি। তাঁকে যে আসন দেওয়া হয়েছিল, তা হয়ে গেল কিতাবের আসন, আর কিতাবকে বলা তাঁর প্রথম কথাই ছিল ঈমানের কথা।"
+          },
+          {
+            "en": "Ibn Kathir guards this from being misread. When the Prophet ﷺ ruled in agreement with the Torah, he says, it was not to honour what those men believed, for they were commanded to follow the law of Muhammad ﷺ. He did it because Allah commanded him to, and he asked them about their Book's ruling so that they would admit what they had worked together to hide. The Book was honoured as something Allah had sent down, and what had been hidden of it was brought into the open.",
+            "bn": "এ থেকে কেউ যেন ভুল না বোঝে, ইবন কাসীর সেদিকে খেয়াল রাখেন। তিনি বলেন, নবী ﷺ যখন তাওরাতের সঙ্গে মিলিয়ে রায় দিলেন, তা ওই লোকদের বিশ্বাসকে সম্মান দেখাতে নয়, কারণ তাদের উপরও হুকুম ছিল মুহাম্মাদ ﷺ-এর শরীয়ত মেনে চলার। তিনি তা করেছিলেন আল্লাহর হুকুমে। আর তাদের কিতাবের বিধান জিজ্ঞেস করেছিলেন, যাতে তারা মিলেমিশে যা লুকিয়ে রেখেছিল তা নিজের মুখে স্বীকার করে। কিতাব সম্মান পেল আল্লাহর নাযিল করা কিতাব হিসেবে, আর তার যে কথা লুকানো হয়েছিল, তা সামনে চলে এল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Ruling, and Does It Stand?",
+          "bn": "কোন বিধান, তা কি বহাল?"
+        },
+        "p": [
+          {
+            "en": "Fiha hukmullah: in it is Allah's ruling. Which ruling? Al-Hasan in al-Qurtubi, as-Suddi in at-Tabari, and al-Baghawi take it as the Torah's ruling in the case told at 5:41, and at-Tabari's own explanation runs the same way. Qatadah takes it as Allah's clear word on what they were disputing in the matter of their slain, the case told at 5:44. Ibn Abbas (RA), through Ali ibn Abi Talha, puts it more broadly: Allah's set limits, so that Allah is telling of His judgement in the Torah. This article leaves the readings side by side.",
+            "bn": "ফীহা হুকমুল্লাহ: তাতে আছে আল্লাহর বিধান। কোন বিধান? কুরতুবীতে হাসান, তাবারীতে সুদ্দী, আর বাগাভী নিজে বোঝেন ৫:৪১-এ বলা মামলায় তাওরাতের বিধান। তাবারীর নিজের ব্যাখ্যাও এদিকেই। কাতাদা বোঝেন, নিজেদের নিহত লোকের ব্যাপারে তারা যা নিয়ে ঝগড়া করছিল, সে বিষয়ে আল্লাহর স্পষ্ট বয়ান, অর্থাৎ ৫:৪৪-এ বলা মামলা। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) কথাটা আরও ব্যাপক রাখেন: আল্লাহর বেঁধে দেওয়া সীমা, তাওরাতে নিজের সেই বিধানের কথাই আল্লাহ জানিয়ে দিচ্ছেন। এ প্রবন্ধ মতগুলো পাশাপাশিই রেখে দেয়।"
+          },
+          {
+            "en": "Al-Qurtubi then raises a question: does calling it Allah's ruling show that it was not abrogated? He gives the answer of Abu Ali, who says yes. Had it been abrogated, it would not be called Allah's ruling after that, just as nobody says that Allah's ruling is to permit wine or to uphold the Sabbath prohibition. Al-Qurtubi adds no verdict of his own at this place. How far the laws of earlier communities bind this one is a wider question, and the article on 3:23 reports what he says about it there.",
+            "bn": "এরপর কুরতুবী একটি প্রশ্ন তোলেন: একে 'আল্লাহর বিধান' বলা থেকে কি বোঝা যায় যে এটি রহিত হয়নি? জবাবে তিনি আবূ আলীর কথা আনেন, যিনি বলেন, হ্যাঁ। রহিত হয়ে গেলে এর পর একে আর আল্লাহর বিধান বলা হতো না, যেমন এখন কেউ বলে না যে মদ হালাল করা কিংবা শনিবারের নিষেধাজ্ঞা আল্লাহর বিধান। এ জায়গায় কুরতুবী নিজের কোনো সিদ্ধান্ত যোগ করেন না। আগের উম্মতদের শরীয়ত এ উম্মতের উপর কতটা খাটে, সে আলোচনা আরও বড়। এ নিয়ে তিনি যা বলেন, তা আছে ৩:২৩-এর প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After That: After Which Moment?",
+          "bn": "'এর পরেও': কিসের পরে?"
+        },
+        "p": [
+          {
+            "en": "Thumma yatawallawna min ba'di dhalik: then they turn away after that. To turn away from a thing, at-Tabari explains, is at root to leave it and go. On his reading they turn from the Torah: they abandon judging by it after knowing Allah's ruling in it, out of boldness against Him and disobedience. Abdullah ibn Kathir, an early authority he cites and not the later commentator, says it in a few words: their turning away is what they left of Allah's Book. Read so, the turning concerns the Book they already had.",
+            "bn": "সুম্মা ইয়াতাওয়াল্লাওনা মিম বা'দি যালিক: এর পরেও তারা মুখ ফিরিয়ে নেয়। তাবারী বলেন, কোনো কিছু থেকে মুখ ফেরানোর মূল অর্থ তা ছেড়ে চলে যাওয়া। তাঁর পাঠে তারা মুখ ফেরায় তাওরাত থেকে: তাতে আল্লাহর বিধান কী, তা জেনেও সে অনুযায়ী ফয়সালা ছেড়ে দেয়, আল্লাহর সামনে দুঃসাহস দেখিয়ে, তাঁর নাফরমানি করে। তাবারী আবদুল্লাহ ইবন কাসীরের কথাও আনেন। ইনি আগের যুগের একজন, পরের তাফসীরকার ইবন কাসীর নন। তিনি অল্প কথায় বলেন: তাদের মুখ ফেরানো মানে আল্লাহর কিতাবের যা তারা ছেড়ে দিয়েছে। এভাবে পড়লে মুখ ফেরানোটা সেই কিতাব থেকেই, যা আগে থেকে তাদের কাছে ছিল।"
+          },
+          {
+            "en": "As-Sa'di and the Muyassar place it later. When the Prophet ﷺ judged between them by Allah's ruling, as-Sa'di writes, a ruling that also agreed with what they had, they were not content with it and turned from it too. The Muyassar adds a condition: they turn away after your judgement if it does not please them. On this reading they had now met the same answer twice, once in their own Book and once from the Prophet ﷺ, and the second meeting changed nothing. Both readings are kept here.",
+            "bn": "সা'দী ও মুয়াসসার মুহূর্তটাকে রাখেন আরও পরে। সা'দী লেখেন, নবী ﷺ যখন আল্লাহর বিধান দিয়েই তাদের মধ্যে ফয়সালা করলেন, আর সে বিধান তাদের কাছে যা ছিল তার সঙ্গেও মিলে গেল, তখনও তারা খুশি হলো না, সেটা থেকেও মুখ ফেরাল। মুয়াসসার একটা শর্ত যোগ করে: আপনার রায় তাদের মনমতো না হলে তারা মুখ ফিরিয়ে নেয়। এ পাঠে একই জবাব তারা পেল দুবার, একবার নিজেদের কিতাবে, আরেকবার নবী ﷺ-এর কাছে। দ্বিতীয়বার পেয়েও কিছু বদলাল না। এখানে দুটি পাঠই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Believers Do Not Do",
+          "bn": "মুমিনের কাজ এমন নয়"
+        },
+        "p": [
+          {
+            "en": "Wa ma ula'ika bil-mu'minin: and those are not believers. Not believers in what? Al-Baghawi: they do not hold you truthful. Al-Qurtubi: they do not believe that your judgement is from Allah. The Muyassar gathers it up: in Allah, in you, and in what you judge. At-Tabari's reason is the deed itself, since turning away from Allah's ruling is not something the people of faith do. As-Sa'di likewise says this is not the habit of believers, for these men had made the rulings of faith follow their desires.",
+            "bn": "ওয়া মা উলাইকা বিল মু'মিনীন: আর তারা মুমিন নয়। কিসে তাদের ঈমান নেই? বাগাভী বলেন, তারা আপনাকে সত্যবাদী মানে না। কুরতুবী বলেন, আপনার ফয়সালা যে আল্লাহর কাছ থেকে, তা তারা বিশ্বাস করে না। মুয়াসসার সব এক করে বলে: আল্লাহতে, আপনাতে, আর আপনি যে ফয়সালা দেন তাতে। তাবারী কারণ দেখান কাজটাকেই: আল্লাহর বিধান থেকে মুখ ফেরানো ঈমানদারদের কাজ নয়। সা'দীও বলেন, এটা মুমিনদের অভ্যাস নয়, কারণ এই লোকেরা ঈমানের বিধানকে বানিয়ে ফেলেছিল নিজেদের খেয়ালখুশির অনুসারী।"
+          },
+          {
+            "en": "Those words are about the men the verse describes, some of those who came to the Prophet ﷺ in his lifetime. They license nothing against any Jew living today, nor against any other person or community, and they are no verdict on a present-day court or state. Nor do they hand the reader a word to pin on a Muslim who falls short; what the scholars said on that question is set out in the article on 5:44. What the verse leaves with its reader is a habit to look for within.",
+            "bn": "কথাটা আয়াতে বর্ণিত লোকদের নিয়ে, নবী ﷺ-এর জীবদ্দশায় তাঁর কাছে আসা কিছু মানুষ। আজকের কোনো ইহুদির বিরুদ্ধে, কিংবা অন্য কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। এটা আজকের কোনো আদালত বা রাষ্ট্রের উপর রায়ও নয়। যে মুসলিমের আমলে ঘাটতি আছে, তার গায়ে সেঁটে দেওয়ার মতো কোনো শব্দও পাঠকের হাতে তুলে দেওয়া হয়নি। সে প্রশ্নে আলেমরা যা বলেছেন, তা আছে ৫:৪৪-এর প্রবন্ধে। পাঠকের জন্য আয়াতটি রেখে যায় একটা অভ্যাসের কথা, যা খুঁজতে হবে নিজের ভেতরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Answer Already With Me",
+          "bn": "জবাব তো আমার কাছেই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's argument reaches an ordinary life because it begins with what a person already admits. Most of us carry a few answers we do not doubt: a debt to be repaid, an apology that is due, a prayer that keeps slipping. When we ask about them once more, it is seldom for lack of knowledge. So before putting a question to someone, it helps to ask what I already know on the matter, and whether I have acted on it. If what I am sure of has not moved me, one more opinion is unlikely to.",
+            "bn": "তাবারীর যুক্তিটা সাধারণ জীবনেও এসে লাগে, কারণ তা শুরু হয় মানুষ যা আগেই মানে সেখান থেকে। আমাদের বেশিরভাগের কাছেই এমন কিছু জবাব আছে, যাতে কোনো সন্দেহ নেই: একটা ঋণ শোধ করতে হবে, কারও কাছে মাফ চাওয়া বাকি, একটা নামায বারবার ছুটে যাচ্ছে। এসব নিয়ে আবার যখন জিজ্ঞেস করি, তা জানি না বলে নয়। তাই কাউকে প্রশ্ন করার আগে নিজেকে জিজ্ঞেস করা ভালো: এ ব্যাপারে আমি কী জানি, আর তার উপর আমল করেছি কি? যা নিয়ে আমি নিশ্চিত, তা-ই যদি আমাকে না নড়ায়, আরেকজনের মত নড়াবে বলে মনে হয় না।"
+          },
+          {
+            "en": "The cushion gives the other half. The Prophet ﷺ gave up his own seat to the Book before anything was read from it. A reader can do something like that with the Qur'an at home: open it on the matter that troubles me before I have decided what it should say, and let its answer sit above my preference. What is with me that I have stopped consulting? And when I last went looking for another answer, was I after the truth, or after a way past the answer I had?",
+            "bn": "বাকি অর্ধেক শেখায় সেই গদি। কিতাব থেকে কিছু পড়ার আগেই নবী ﷺ নিজের আসন তাকে ছেড়ে দিয়েছিলেন। ঘরের কুরআনটার সঙ্গেও আমরা তেমন কিছু করতে পারি। যে ব্যাপারটা আমাকে ভোগাচ্ছে, কুরআন কী বলবে তা নিজে ঠিক করে ফেলার আগেই তা খুলে বসি, আর তার জবাবকে রাখি নিজের পছন্দের উপরে। আমার কাছেই আছে, অথচ যার কাছে জানতে চাওয়া ছেড়ে দিয়েছি, এমন কী আছে? শেষবার যখন অন্য জবাব খুঁজতে বেরিয়েছিলাম, তখন কি সত্যটা চেয়েছিলাম, নাকি হাতের জবাবটা এড়িয়ে যাওয়ার পথ?"
+          }
+        ]
+      }
+    ]
+  },
   "5:44": {
     "sections": [
       {
