@@ -66807,6 +66807,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold whatever authority you have as a favour to thank Allah for, count yourself among those you warn, and never call your own interest the right way.",
     "lessonBn": "হাতে যেটুকু কর্তৃত্ব আছে, তাকে আল্লাহর নিয়ামত জেনে শুকরিয়া করুন। যাদের সাবধান করছেন, নিজেকেও তাদের একজন ভাবুন। আর নিজের স্বার্থকে কখনো সঠিক পথ বলে চালাবেন না।"
+  },
+  "49:1": {
+    "reflectionEn": "Before this surah says a word about raised voices, gossip or mockery, it asks for something quieter: do not step in front. I know that hurry in myself. I make up my mind first, then go looking for a verse that agrees with me. I say what the religion surely wants before I have asked what it says. It is rarely defiance; mostly I am just quick. So the verse slows me down with two Names. He is Hearing: He heard the sentence I was so sure of. He is Knowing: He knows why I wanted it to be true. To walk behind is no humiliation. It is how a traveller goes who trusts the guide, and who has stopped pretending to know the road.",
+    "reflectionBn": "উঁচু গলা, গীবত বা ঠাট্টা নিয়ে একটি কথাও বলার আগে এ সূরা চায় আরও নীরব একটা জিনিস: সামনে গিয়ে দাঁড়িয়ো না। এ তাড়াহুড়ো আমি নিজের মধ্যে চিনি। আগে মন স্থির করে ফেলি, তারপর খুঁজতে বসি এমন আয়াত যা আমার সঙ্গে একমত। দ্বীন কী বলে তা জিজ্ঞেস করার আগেই বলে দিই, দ্বীন নিশ্চয়ই এটাই চায়। এর পেছনে অবাধ্যতা কমই থাকে, বেশির ভাগ সময় আমি শুধু তাড়ায় থাকি। আয়াতটি তাই দুটি নাম দিয়ে আমাকে থামায়। তিনি সব শোনেন: যে কথাটা এত নিশ্চিত হয়ে বলেছি, তা তিনি শুনেছেন। তিনি সব জানেন: কথাটা সত্য হোক, এটা আমি কেন চেয়েছিলাম, তাও তিনি জানেন। পেছনে হাঁটায় কোনো অপমান নেই। যে মুসাফির পথপ্রদর্শককে বিশ্বাস করে, আর পথ চেনার ভান ছেড়ে দিয়েছে, সে এভাবেই চলে।",
+    "pointsEn": [
+      "On which question had I already made up my mind before I looked at what Allah and His Messenger ﷺ said about it?",
+      "The last time I quoted a verse or a hadith, was I looking for guidance or for support?",
+      "Is there an act of worship whose time or form I keep bending to suit my own schedule?",
+      "When a clear teaching goes against my habit, which of the two do I expect to move?",
+      "Do I hold this verse up to my own words, or mostly to other people's?"
+    ],
+    "pointsBn": [
+      "কোন প্রশ্নে আল্লাহ ও তাঁর রাসূল ﷺ কী বলেছেন তা দেখার আগেই আমি মন স্থির করে ফেলেছিলাম?",
+      "শেষবার যখন কোনো আয়াত বা হাদীস শুনিয়েছি, আমি কি পথ খুঁজছিলাম, নাকি নিজের কথার পক্ষে সমর্থন?",
+      "এমন কোনো ইবাদত কি আছে, যার সময় বা নিয়ম আমি বারবার নিজের সুবিধামতো বাঁকিয়ে নিই?",
+      "স্পষ্ট কোনো শিক্ষা যখন আমার অভ্যাসের বিরুদ্ধে যায়, আমি কোনটার সরে যাওয়ার অপেক্ষায় থাকি?",
+      "এ আয়াত আমি নিজের কথার সামনে ধরি, নাকি বেশির ভাগ সময় অন্যদের কথার সামনে?"
+    ],
+    "lessonEn": "Before you decide, speak or act in matters of faith, first ask what Allah and His Messenger ﷺ have said, and let your own opinion walk behind it.",
+    "lessonBn": "দ্বীনের ব্যাপারে সিদ্ধান্ত নেওয়া, কথা বলা বা কাজ করার আগে জেনে নিন আল্লাহ ও তাঁর রাসূল ﷺ কী বলেছেন, আর নিজের মতকে তার পেছনে চলতে দিন।"
   }
 };
 

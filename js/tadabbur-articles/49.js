@@ -11,6 +11,146 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "49:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "Manners at the Threshold",
+          "bn": "আদবের প্রথম চৌকাঠ"
+        },
+        "p": [
+          {
+            "en": "Surah al-Hujurat opens by calling people by their faith and asking something of them at once: ya ayyuha lladhina amanu la tuqaddimu bayna yadayi llahi wa rasulih, O you who have believed, do not put yourselves forward before Allah and His Messenger. Al-Qurtubi says the surah is about commanding noble character and keeping good manners. Ibn Kathir reads its opening as courtesies by which Allah trained His believing servants in how to deal with the Messenger ﷺ: with dignity, respect, reverence and honour.",
+            "bn": "সূরা হুজুরাত শুরু হয় ঈমানের পরিচয়ে ডাক দিয়ে, আর ডাকের সঙ্গে সঙ্গেই আসে একটা দাবি: ইয়া আইয়ুহাল্লাযীনা আমানূ লা তুকাদ্দিমূ বাইনা ইয়াদাইল্লাহি ওয়া রাসূলিহ, হে মুমিনগণ, আল্লাহ ও তাঁর রাসূলের আগে বেড়ে যেয়ো না। কুরতুবী বলেন, সূরাটি উত্তম চরিত্র আর আদব রক্ষার আদেশ নিয়ে। ইবন কাসীর এর শুরুটাকে দেখেন কিছু আদব হিসেবে, যা দিয়ে আল্লাহ তাঁর মুমিন বান্দাদের গড়ে তুলেছেন। রাসূল ﷺ-এর সঙ্গে তাদের আচরণে থাকবে মর্যাদা, সম্মান, শ্রদ্ধা আর ভক্তি।"
+          },
+          {
+            "en": "The verse has three short parts: a prohibition, a command to fear Allah, and a reason made of two Names. As-Sa'di hears in it what faith itself requires. Believers carry out Allah's commands, keep away from what He forbids, and follow the Sunnah of His Messenger ﷺ in all their affairs. The voice raised in the Prophet's presence, and the people who lowered theirs, come next, in 49:2 and 49:3, and have their own reflections. This first verse comes before any question of sound. It is about who goes first.",
+            "bn": "আয়াতটির ছোট ছোট তিনটি অংশ: একটি নিষেধ, আল্লাহকে ভয় করার আদেশ, আর দুটি নাম দিয়ে গড়া একটি কারণ। সা'দীর কাছে এ হলো ঈমানেরই দাবি। মুমিনরা আল্লাহর আদেশ মানবে, তাঁর নিষেধ থেকে দূরে থাকবে, আর সব ব্যাপারে তাঁর রাসূল ﷺ-এর সুন্নাহ মেনে চলবে। নবী ﷺ-এর সামনে উঁচু হওয়া গলা, আর যারা গলা নামিয়েছিল তাদের কথা আসে এর পরেই, ৪৯:২ ও ৪৯:৩ আয়াতে। সেগুলোর আলোচনা আলাদা। এই প্রথম আয়াত গলার আওয়াজের প্রশ্নেরও আগের কথা। এখানে প্রশ্ন হলো, কে আগে যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Space Between Two Hands",
+          "bn": "দুই হাতের মাঝের জায়গাটুকু"
+        },
+        "p": [
+          {
+            "en": "Bayna yadayi means, word for word, between the two hands of. Ma'arif al-Qur'an explains that Arabic uses it for in front of or ahead of, and al-Baghawi says the same: what lies between the hands is what lies in front. He cites how the Arabs spoke: do not go ahead before the imam, or before the father, meaning do not rush to command and forbid without him. At-Tabari reports the same usage about a man and his imam. The picture is of someone who steps out in front of the very person he ought to follow.",
+            "bn": "বাইনা ইয়াদাই কথাটার শাব্দিক অর্থ দুই হাতের মাঝখানে। মাআরিফুল কুরআন বুঝিয়ে দেয়, আরবিতে এর ব্যবহার হয় সামনে বা আগে অর্থে। বাগাভীও তা-ই বলেন: দুই হাতের মাঝখানে যা, সেটাই সামনে। আরবরা কীভাবে বলত, তা তিনি তুলে ধরেন: ইমামের সামনে বা বাবার সামনে আগে বেড়ো না। মানে, তাঁকে বাদ দিয়ে আদেশ-নিষেধ করতে তাড়াহুড়ো কোরো না। একজন মানুষ আর তার ইমামকে নিয়ে একই ব্যবহার তাবারীও জানান। ছবিটা এমন একজনের, যাঁর পেছনে চলার কথা, তাঁরই সামনে গিয়ে যে পা বাড়ায়।"
+          },
+          {
+            "en": "The verb is recited in two ways. Most reciters read tuqaddimu, from putting something forward. Ya'qub read taqaddamu, from going forward oneself. Al-Baghawi says the first carries the sense of the second here, and al-Qurtubi says the meaning of both is plain: do not put any word or deed ahead of Allah, or ahead of the word and deed of His Messenger, in whatever you are meant to take from him, in religion or in worldly affairs. One reading watches what a person pushes to the front; the other watches the person. They arrive at the same place.",
+            "bn": "ক্রিয়াটি পড়া হয় দুই কিরাআতে। বেশির ভাগ কারী পড়েছেন তুকাদ্দিমূ, যার মূলে আছে কোনো কিছুকে সামনে বাড়ানো। ইয়াকুব পড়েছেন তাকাদ্দামূ, যার মূলে আছে নিজে সামনে বাড়া। বাগাভীর মতে প্রথমটিও এখানে দ্বিতীয়টির অর্থই দেয়। কুরতুবী বলেন, দুটির অর্থই পরিষ্কার: দ্বীন বা দুনিয়ার যে বিষয় রাসূলের কাছ থেকে নেওয়ার কথা, তাতে আল্লাহর আগে, কিংবা তাঁর রাসূলের কথা ও কাজের আগে নিজের কোনো কথা বা কাজ বাড়িয়ে দিয়ো না। এক কিরাআত নজর রাখে মানুষ কী সামনে ঠেলে দিচ্ছে তার উপর, অন্যটি নজর রাখে মানুষটার উপর। দুটো গিয়ে মেলে একই জায়গায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ahead in What, Exactly?",
+          "bn": "কোন ব্যাপারে আগে বাড়া?"
+        },
+        "p": [
+          {
+            "en": "Put what ahead? The verse does not say, and Ma'arif al-Qur'an points this out: the Qur'an does not name the matter, so the prohibition appears general, covering word and deed. Sufyan ath-Thawri, in Ibn Kathir, says just that: neither by word nor by deed. At-Tabari names two fields, your wars and your religion. Do not hurry to settle a matter in them, he writes, before Allah and His Messenger have settled it for you, or you will settle it against their command.",
+            "bn": "কী আগে বাড়ানো নিষেধ? আয়াতে তা বলা নেই, আর মাআরিফুল কুরআন সেটাই ধরিয়ে দেয়: কুরআন বিষয়টির নাম নেয়নি, তাই নিষেধটা ব্যাপক বলেই মনে হয়, কথা আর কাজ দুটোই এর মধ্যে পড়ে। ইবন কাসীরের আনা বর্ণনায় সুফিয়ান সাওরীও ঠিক এটাই বলেন: কথায়ও নয়, কাজেও নয়। তাবারী দুটি ক্ষেত্রের নাম নেন, তোমাদের যুদ্ধ আর তোমাদের দ্বীন। তিনি লেখেন, এসবের কোনো বিষয়ে আল্লাহ ও তাঁর রাসূল ফয়সালা দেওয়ার আগে তাড়াহুড়ো করে ফয়সালা কোরো না, করলে তোমাদের ফয়সালা যাবে তাঁদের আদেশের বিপরীতে।"
+          },
+          {
+            "en": "Two answers come from Ibn 'Abbas (RA), by two routes in at-Tabari. In one: do not say what goes against the Book and the Sunnah. In the other: they were forbidden to speak ahead of his speech. The first is about what is said, the second about when. Mujahid is broader: do not take anything into your own hands ahead of the Messenger of Allah ﷺ until Allah decides it on his tongue. Ad-Dahhak, as al-Baghawi gives him, means fighting and the laws of religion: settle no matter without Allah and His Messenger. Ibn Zayd says much the same.",
+            "bn": "ইবন আব্বাস (রাঃ) থেকে তাবারীতে দুই সূত্রে দুটি উত্তর এসেছে। একটিতে: কিতাব ও সুন্নাহর বিপরীত কথা বোলো না। অন্যটিতে: তাঁর কথার আগে কথা বলতে তাদের নিষেধ করা হয়েছিল। প্রথমটি কী বলা হচ্ছে তা নিয়ে, দ্বিতীয়টি কখন বলা হচ্ছে তা নিয়ে। মুজাহিদের কথা আরও ব্যাপক: আল্লাহ তাঁর রাসূল ﷺ-এর মুখে ফয়সালা না দেওয়া পর্যন্ত তাঁকে ডিঙিয়ে কোনো কিছু নিজের হাতে তুলে নিয়ো না। বাগাভীর বর্ণনায় দাহহাক বোঝান লড়াই আর দ্বীনের বিধান: আল্লাহ ও তাঁর রাসূলকে ছাড়া কোনো বিষয়ের ফয়সালা কোরো না। ইবন যায়েদের কথাও প্রায় একই।"
+          },
+          {
+            "en": "Qatadah remembers a habit of speech. It was mentioned to us, he says, that some people used to say: if only something were sent down about such and such; and Allah disliked that. Nobody in this report breaks a command. They wish aloud for what the next revelation should be, and that too is counted as going ahead. At-Tabari sets these answers side by side and says that the early commentators' wordings differ while they explain the meaning he gave. The reader need not pick one and discard the rest.",
+            "bn": "কাতাদা মনে করিয়ে দেন কথার একটা অভ্যাস। তিনি বলেন, আমাদের বলা হয়েছে, কিছু লোক বলত: অমুক ব্যাপারে যদি কিছু নাযিল হতো! আল্লাহ তা অপছন্দ করলেন। এ বর্ণনায় কেউ কোনো আদেশ ভাঙেনি। এরপর কী ওহী আসা উচিত, তারা মুখে সেই ইচ্ছাটা জানাত, আর সেটাও আগে বাড়ার মধ্যে গোনা হলো। তাবারী উত্তরগুলো পাশাপাশি রেখে বলেন, আগের তাফসীরকারদের শব্দ আলাদা হলেও তাঁরা ব্যাখ্যা করছেন তাঁর বলা অর্থটাই। একটা বেছে নিয়ে বাকিগুলো ফেলে দেওয়ার দরকার পাঠকের নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Meat, but Not a Sacrifice",
+          "bn": "গোশত হলো, কুরবানি হলো না"
+        },
+        "p": [
+          {
+            "en": "Some early voices tie the verse to worship done too soon. Al-Hasan, in at-Tabari, says that some Muslims slaughtered on the Day of Sacrifice before the Messenger of Allah ﷺ had prayed, and he told them to slaughter again. Al-Baghawi gives the same view from Jabir (RA), through ash-Sha'bi: do not slaughter before the Prophet ﷺ slaughters. Nothing in these reports suggests ill will. The day was right and the deed was a good one. What went wrong was the order.",
+            "bn": "আগের যুগের কেউ কেউ আয়াতটিকে মেলান সময়ের আগে করে ফেলা ইবাদতের সঙ্গে। তাবারীতে হাসান বসরী বলেন, কুরবানির দিন কিছু মুসলিম রাসূলুল্লাহ ﷺ নামাজ পড়ার আগেই জবাই করে ফেলেছিল, আর তিনি তাদের আবার জবাই করতে বলেন। শা'বীর সূত্রে জাবির (রাঃ) থেকে বাগাভী একই মত আনেন: নবী ﷺ জবাই করার আগে তোমরা জবাই কোরো না। এসব বর্ণনায় কোনো খারাপ ইচ্ছার ইঙ্গিত নেই। দিনটা ঠিক ছিল, কাজটাও ছিল ভালো। গোলমাল হয়েছিল আগে-পরের হিসাবে।"
+          },
+          {
+            "en": "Al-Baghawi then brings a hadith on that order, which is in al-Bukhari (968). Its gist is this. In a sermon on the Day of Sacrifice the Prophet ﷺ taught that the day's work begins with the prayer, and that the slaughter comes after it. Whoever does it in that order has kept to his Sunnah. An animal slaughtered before the prayer gives a family meat, but it does not count as a sacrifice. Nothing is said against the animal itself; only its place in the day was wrong.",
+            "bn": "এই আগে-পরে নিয়েই বাগাভী এরপর একটি হাদীস আনেন, যেটি আছে বুখারীতে (৯৬৮)। এর সারকথা এই: কুরবানির দিনের খুতবায় নবী ﷺ শেখালেন, এ দিনের কাজ শুরু হয় নামাজ দিয়ে, জবাই আসে তার পরে। যে এই ক্রমে করল, সে তাঁর সুন্নাহ মেনেই চলল। নামাজের আগে জবাই করা পশু থেকে পরিবার গোশত পায়, কিন্তু তা কুরবানি হিসেবে গণ্য হয় না। পশুটা নিয়ে কোনো আপত্তির কথা নেই, ভুল ছিল শুধু দিনের মধ্যে তার জায়গাটা।"
+          },
+          {
+            "en": "The hadith does not mention 49:1; it is al-Baghawi who sets it beside the verse. Through Masruq he also relates that 'A'isha (RA) took the verse to forbid fasting on the day of doubt: do not fast before your Prophet fasts. Ibn Jurayj, in al-Qurtubi, states it as a rule: do not bring acts of obedience ahead of the time Allah and His Messenger set for them. The Qadi Ibn al-'Arabi agrees for worship that has a fixed time, such as prayer, fasting and hajj. On zakat he notes that scholars differ, and this reflection gives no ruling.",
+            "bn": "হাদীসটিতে ৪৯:১ আয়াতের উল্লেখ নেই, আয়াতের পাশে একে বসিয়েছেন বাগাভী। মাসরুকের সূত্রে তিনি আরও আনেন যে আয়েশা (রাঃ) আয়াতটিকে নিয়েছেন সন্দেহের দিনে রোজা রাখার নিষেধ হিসেবে: তোমাদের নবী রোজা রাখার আগে তোমরা রোজা রেখো না। কুরতুবীতে ইবন জুরাইজ একে নিয়ম হিসেবে বলেন: আল্লাহ ও তাঁর রাসূল ইবাদতের যে সময় ঠিক করেছেন, তার আগে তা এগিয়ে এনো না। যেসব ইবাদতের সময় বাঁধা, যেমন নামাজ, রোজা ও হজ, সেগুলোর বেলায় কাযী ইবনুল আরাবী এতে একমত। যাকাত নিয়ে আলেমদের মতভেদের কথা তিনি জানান। এ আলোচনা তাতে কোনো ফয়সালা দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Six Occasions, or Perhaps None",
+          "bn": "ছয়টি প্রেক্ষাপট, হয়তো একটিও নয়"
+        },
+        "p": [
+          {
+            "en": "What event did the verse answer? Al-Qurtubi counts six accounts. One is in al-Bukhari (4847): two of those closest to the Prophet ﷺ differed over who should lead a visiting delegation, and voices rose. That narration names 49:1, while another in al-Bukhari names 49:2, and the reflection on 49:3 takes up the story. The early sacrifice and the people who wished for verses are among the other accounts. Not every one is retold here, since the verse can be understood without knowing whose case it was.",
+            "bn": "কোন ঘটনার জবাবে আয়াতটি নেমেছিল? কুরতুবী ছয়টি বর্ণনা গোনেন। একটি আছে বুখারীতে (৪৮৪৭): আগত এক প্রতিনিধিদলের নেতা কে হবেন, তা নিয়ে নবী ﷺ-এর সবচেয়ে কাছের দুজনের মত মেলেনি, আর গলা চড়ে যায়। ওই বর্ণনায় ৪৯:১ আয়াতের নাম আছে, বুখারীরই আরেকটি বর্ণনায় আছে ৪৯:২। কাহিনিটা এসেছে ৪৯:৩ আয়াতের আলোচনায়। আগেভাগে কুরবানি করা আর আয়াত নামার ইচ্ছা জানানো লোকদের কথাও বাকি বর্ণনাগুলোর মধ্যে আছে। সব কটি এখানে বলা হলো না। ঘটনাটা কার ছিল তা না জেনেও আয়াতটি বোঝা যায়।"
+          },
+          {
+            "en": "Al-Qurtubi says that the Qadi Abu Bakr Ibn al-'Arabi listed the last five of them, and quotes his verdict. All are sound, the Qadi says, and fall under the general wording; Allah knows best which one prompted the verse, and perhaps it came down with no occasion at all. Ma'arif al-Qur'an reports his approval as covering all six. This matters to a reader today. A verse tied to one quarrel in one room could be left in that room. These words are wider than any one story told about them.",
+            "bn": "কুরতুবী জানান, কাযী আবু বকর ইবনুল আরাবী এর শেষ পাঁচটি উল্লেখ করেছেন, আর তাঁর রায়টাও তিনি উদ্ধৃত করেন। কাযী বলেন, সবগুলোই সঠিক, সবই আয়াতের ব্যাপক কথার মধ্যে পড়ে। কোনটি আয়াত নামার কারণ, তা আল্লাহই ভালো জানেন, হয়তো কোনো কারণ ছাড়াই এটি নেমেছে। মাআরিফুল কুরআন তাঁর এই সমর্থনকে ছয়টি বর্ণনার সবগুলোর জন্যই জানায়। আজকের পাঠকের জন্য কথাটা জরুরি। এক ঘরের এক তর্কের সঙ্গে বাঁধা আয়াতকে সেই ঘরেই রেখে আসা যেত। কিন্তু এর কথাগুলো একে ঘিরে বলা যেকোনো একটি কাহিনির চেয়ে বড়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Word Walks First",
+          "bn": "কার কথা আগে চলবে"
+        },
+        "p": [
+          {
+            "en": "Why are Allah and His Messenger named together, as though there were one place to stand behind? Al-Qurtubi answers in a sentence: whoever puts his word or his deed ahead of the Messenger ﷺ has put it ahead of Allah, because the Messenger commands only by the command of Allah. He also calls these words a foundation for not setting oneself against the Prophet's sayings, and for the duty of following him and taking him as a model.",
+            "bn": "আল্লাহ আর তাঁর রাসূলের নাম একসঙ্গে কেন, যেন পেছনে দাঁড়ানোর জায়গা একটাই? কুরতুবী এক বাক্যে জবাব দেন: যে নিজের কথা বা কাজকে রাসূল ﷺ-এর আগে বাড়াল, সে তা আল্লাহর আগেই বাড়াল, কারণ রাসূল আদেশ দেন কেবল আল্লাহর আদেশেই। এ কথাগুলোকে তিনি একটি মূলনীতিও বলেন: নবী ﷺ-এর কথার বিরুদ্ধে দাঁড়ানো চলবে না, তাঁর অনুসরণ করা আর তাঁকে আদর্শ মানা কর্তব্য।"
+          },
+          {
+            "en": "As-Sa'di turns the picture into a way of walking. Believers walk behind Allah's commands; they do not speak until the Messenger ﷺ speaks, and give no order until he gives one. This, he says, is the reality of the courtesy owed to Allah and His Messenger, and the mark of a servant's happiness and success. He finds here a prohibition on putting anyone else's word before his: when his Sunnah becomes clear, it must be followed and placed ahead of everything else, whatever that may be. The heart's side of such acceptance belongs to 4:65, and answering his call to 24:63.",
+            "bn": "সা'দী ছবিটাকে বানিয়ে দেন পথ চলার ধরন। মুমিনরা হাঁটে আল্লাহর আদেশের পেছনে। রাসূল ﷺ না বলা পর্যন্ত তারা বলে না, তিনি আদেশ না দেওয়া পর্যন্ত আদেশও দেয় না। তাঁর ভাষায়, আল্লাহ ও তাঁর রাসূলের প্রতি যে আদব ওয়াজিব, এটাই তার আসল রূপ, আর এটাই বান্দার সৌভাগ্য ও সফলতার চিহ্ন। তিনি এখানে পান একটা নিষেধ: তাঁর কথার আগে আর কারও কথা রাখা যাবে না। তাঁর সুন্নাহ স্পষ্ট হয়ে গেলে তা মানতেই হবে, আর সবকিছুর আগে রাখতে হবে, সে যা-ই হোক। এমন মেনে নেওয়ায় অন্তরের দিকটা ৪:৬৫ আয়াতের কথা, আর তাঁর ডাকে সাড়া দেওয়া ২৪:৬৩ আয়াতের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Sound, Every Intention",
+          "bn": "প্রতিটি আওয়াজ, প্রতিটি নিয়ত"
+        },
+        "p": [
+          {
+            "en": "Wa-ttaqu llah: and fear Allah. After one prohibition, as-Sa'di says, comes the command of taqwa in general; the definition he quotes for it, from Talq ibn Habib, is given in the reflection on 33:1. At-Tabari ties the words closely to speech: fear Allah in what you say, lest you say what neither Allah nor His Messenger has permitted you, and in your other affairs too, and be watchful of Him. Al-Baghawi understands it of neglecting what is due to Allah and going against His command.",
+            "bn": "ওয়াত্তাকুল্লাহ: আর আল্লাহকে ভয় করো। সা'দী বলেন, একটি নিষেধের পরে এসেছে তাকওয়ার ব্যাপক আদেশ। তাকওয়ার যে সংজ্ঞা তিনি তালক ইবন হাবীব থেকে আনেন, তা আছে ৩৩:১ আয়াতের আলোচনায়। তাবারী কথাটাকে জুড়ে দেন মুখের কথার সঙ্গে: তোমাদের কথায় আল্লাহকে ভয় করো, এমন কিছু বোলো না যার অনুমতি আল্লাহও দেননি, তাঁর রাসূলও দেননি। অন্য সব ব্যাপারেও তাঁকে ভয় করো, তাঁর দিকে খেয়াল রেখে চলো। বাগাভী এতে বোঝেন আল্লাহর হক নষ্ট করা আর তাঁর আদেশের বিরুদ্ধে যাওয়ার ব্যাপারে ভয়।"
+          },
+          {
+            "en": "Inna llaha sami'un 'alim: Allah is Hearing, Knowing. Ibn Kathir shares the two Names between the outside and the inside: He hears your words and knows your intentions. At-Tabari says He hears what you say and knows what you mean by it when you say it, and nothing in your hearts is hidden from Him. Al-Qurtubi and al-Baghawi speak of your words and your deeds. For as-Sa'di He hears every sound at every time, in the most hidden places. The pair, he adds, urges people towards these fine manners and warns them against leaving them.",
+            "bn": "ইন্নাল্লাহা সামীউন আলীম: আল্লাহ সব শোনেন, সব জানেন। ইবন কাসীর নাম দুটিকে ভাগ করে দেন বাইরে আর ভেতরে: তিনি তোমাদের কথা শোনেন, আর তোমাদের নিয়ত জানেন। তাবারী বলেন, তোমরা যা বলো তা তিনি শোনেন, আর বলার সময় তা দিয়ে কী চাও তাও জানেন। তোমাদের অন্তরের কিছুই তাঁর কাছে গোপন নয়। কুরতুবী ও বাগাভী বলেন তোমাদের কথা আর তোমাদের কাজের কথা। সা'দীর কাছে তিনি শোনেন সব সময়ের সব আওয়াজ, সবচেয়ে গোপন জায়গারও। তিনি যোগ করেন, নাম দুটি এই সুন্দর আদবের দিকে উৎসাহ দেয়, আর তা ছেড়ে দেওয়ার ব্যাপারে সতর্ক করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Courtesy, Not a Stick",
+          "bn": "এ আদব, লাঠি নয়"
+        },
+        "p": [
+          {
+            "en": "A verse this direct is easily turned on others. Al-Muyassar hears in it a warning to believers against innovating in the religion or making law that Allah did not permit, and each of us can begin that check at home. The verse teaches believers a courtesy. It names no group, then or now. It is not a stick for people who differ with us in an opinion, and it licenses nothing against any living person or community.",
+            "bn": "এত সোজাসুজি একটা আয়াত সহজেই অন্যের দিকে ঘুরিয়ে ধরা যায়। মুয়াসসার এতে শোনে মুমিনদের জন্য সতর্কবাণী: দ্বীনে বিদআত কোরো না, আল্লাহ যার অনুমতি দেননি এমন বিধান বানিয়ো না। সেই যাচাই আমরা প্রত্যেকে নিজের ঘর থেকেই শুরু করতে পারি। আয়াতটি মুমিনদের একটা আদব শেখায়। তখনকার বা এখনকার কোনো দলের নাম এতে নেই। মতের অমিল হলেই কাউকে মারার লাঠি এটা নয়, আর কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কোনো কিছুর অনুমতিও এ দেয় না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an adds that some scholars extend this courtesy to teachers of the religion, a point the reflection on 49:3 takes up. In daily life the verse asks for small things. Before saying what Islam surely wants, find out what it says. Before moving an act of worship to suit the day, ask when its time is. Before wishing a verse said something else, stay a while with what it says. None of this asks anyone to stop thinking. It asks thought to begin from what Allah and His Messenger ﷺ have said, and to walk behind it.",
+            "bn": "মাআরিফুল কুরআন যোগ করে, কোনো কোনো আলেম এই আদব দ্বীনের শিক্ষকদের বেলায়ও প্রযোজ্য বলেছেন। সে কথা এসেছে ৪৯:৩ আয়াতের আলোচনায়। রোজকার জীবনে আয়াতটি চায় ছোট ছোট কিছু জিনিস। ইসলাম নিশ্চয়ই এটা চায়, এমন কথা বলার আগে জেনে নিন ইসলাম কী বলে। দিনের সুবিধায় কোনো ইবাদত সরানোর আগে জেনে নিন তার সময় কখন। কোনো আয়াত অন্য কিছু বললে ভালো হতো, এমন ভাবার আগে সে যা বলছে তার সঙ্গে একটু থাকুন। এর কোনোটিই ভাবনা থামাতে বলে না। বলে, ভাবনা শুরু হোক আল্লাহ ও তাঁর রাসূল ﷺ যা বলেছেন সেখান থেকে, আর চলুক তার পেছনে।"
+          }
+        ]
+      }
+    ]
+  },
   "49:2": {
     "sections": [
       {
