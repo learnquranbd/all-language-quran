@@ -64173,6 +64173,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Stop living on other people's faith and seek a light of your own from Allah today, while it is still possible to go back for it.",
     "lessonBn": "অন্যের ঈমানের ভরসায় দিন কাটানো ছেড়ে আজই আল্লাহর কাছে নিজের আলো খুঁজুন, যতক্ষণ ফিরে গিয়ে খোঁজার সুযোগ আছে।"
+  },
+  "65:1": {
+    "reflectionEn": "A marriage is ending, and the first thing Allah does is slow everyone down. Choose the time with care. Keep count of the days. Fear your Lord. And do not put her out: the verse still speaks of her house as hers, even now, when he may wish she were gone. Anger likes speed. It wants the door shut tonight. These limits stand between that anger and a woman's dignity for as long as the waiting lasts. Then comes a line for anyone who is certain that it is over: you do not know; perhaps Allah will bring about something new after this. I cannot see what He may yet place in a heart. When I am hurt, do I leave room for that?",
+    "reflectionBn": "একটা সংসার ভাঙছে, আর আল্লাহ সবার আগে সবাইকে একটু থামতে বলছেন। বুঝেশুনে সময় বেছে নাও। দিন গুনে রাখো। তোমার রবকে ভয় করো। আর তাকে ঘর থেকে বের করে দিয়ো না। স্বামী হয়তো এখন চাইছে সে চলে যাক, তবু যে ঘরে সে থাকে, আয়াত সেটাকে এখনো তারই ঘর বলছে। রাগ তাড়াহুড়ো ভালোবাসে, আজ রাতেই দরজা বন্ধ করতে চায়। যতদিন ইদ্দত চলে, এই সীমাগুলো সেই রাগ আর একজন নারীর সম্মানের মাঝখানে দাঁড়িয়ে থাকে। তারপর একটি কথা আসে তাদের জন্য, যারা নিশ্চিত যে সব শেষ: তুমি জানো না, হয়তো এরপর আল্লাহ নতুন কিছু ঘটাবেন। কার অন্তরে তিনি কী ঢেলে দেবেন, আমি তা দেখতে পাই না। কষ্ট পেলে আমি কি সেটুকু জায়গা খোলা রাখি?",
+    "pointsEn": [
+      "Which decision am I about to make in anger that could wait until my heart is calmer?",
+      "Does anyone live under my roof or on my support whom I have made to feel that it is a favour?",
+      "Where have I said \"it is finished\" as though I knew what Allah may still bring about?",
+      "When a couple I know is parting, do my words guard the dignity of both, or feed the quarrel?",
+      "If I ever stood in this situation, would I ask a qualified scholar before acting, or only afterwards?"
+    ],
+    "pointsBn": [
+      "রাগের মাথায় কোন সিদ্ধান্তটা আমি নিতে যাচ্ছি, যা মন শান্ত হওয়া পর্যন্ত অপেক্ষা করতে পারত?",
+      "আমার ছাদের নিচে বা আমার খরচে কি এমন কেউ থাকে, যাকে আমি বুঝিয়ে দিয়েছি যে এটা আমার দয়া?",
+      "কোথায় আমি বলে ফেলেছি \"সব শেষ\", যেন আল্লাহ এরপর কী ঘটাবেন তা আমার জানা?",
+      "পরিচিত কোনো দম্পতির ছাড়াছাড়ির সময় আমার কথা কি দুজনের সম্মান বাঁচায়, নাকি ঝগড়ায় ইন্ধন দেয়?",
+      "নিজে কখনো এ অবস্থায় পড়লে আমি কি কিছু করার আগে যোগ্য আলেমের কাছে যাব, নাকি সব ঘটে যাওয়ার পরে?"
+    ],
+    "lessonEn": "When a bond is breaking, stay inside Allah's limits: take your time, guard the other person's home and dignity, and leave room for what He may still bring about.",
+    "lessonBn": "সম্পর্ক ভাঙার মুহূর্তেও আল্লাহর সীমার ভেতরে থাকুন: তাড়াহুড়ো করবেন না, অন্যজনের ঘর ও সম্মান রক্ষা করুন, আর আল্লাহ এরপর যা ঘটাতে পারেন তার জন্য জায়গা রাখুন।"
   }
 };
 

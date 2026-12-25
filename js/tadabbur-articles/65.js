@@ -11,6 +11,162 @@
 var TADABBUR_ARTICLES = window.TADABBUR_ARTICLES = (window.TADABBUR_ARTICLES || {});
 
 Object.assign(TADABBUR_ARTICLES, {
+  "65:1": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Man Called, All Addressed",
+          "bn": "ডাক একজনকে, কথা সবার সঙ্গে"
+        },
+        "p": [
+          {
+            "en": "Ya ayyuha n-nabiyyu idha tallaqtumu n-nisa': O Prophet, when you divorce women. One man is called, and then the verb turns plural. Ibn Kathir explains the order as honour: the Prophet ﷺ is addressed first to dignify him, and his community is addressed after him. Al-Baghawi says much the same, that he is the leader placed in front, so the address to everyone goes with him, and he adds a second reading: O Prophet, say to your community, when you divorce. Al-Qurtubi also records that the plural itself may be a way of honouring him.",
+            "bn": "ইয়া আইয়ুহান নাবিয়্যু ইযা তাল্লাকতুমুন নিসা: হে নবী, তোমরা যখন স্ত্রীদের তালাক দাও। ডাকা হলো একজনকে, অথচ ক্রিয়াটা এল বহুবচনে। ইবন কাসীর এর মধ্যে সম্মান দেখেন। নবী ﷺ-কে আগে সম্বোধন করা হয়েছে তাঁর মর্যাদার কারণে, তারপর তাঁর উম্মতকে। বাগাভীর কথাও কাছাকাছি: তিনি সবার সামনে থাকা নেতা, তাই সবাইকে বলা কথা তাঁর সঙ্গেই যায়। তিনি আরেকটি পাঠও দেন: হে নবী, আপনার উম্মতকে বলুন, তোমরা যখন তালাক দাও। কুরতুবী এ কথাও আনেন যে বহুবচনটাই হয়তো তাঁকে সম্মান জানানোর জন্য।"
+          },
+          {
+            "en": "For al-Baghawi, when you divorce means when you intend to, just as when you recite the Qur'an in 16:98 means when you are about to recite. So the verse steps in before the word has been spoken. As-Sa'di draws out the counsel: look for the lawful way of doing it, and do not hurry to divorce the moment a reason appears, with no regard for Allah's command. The surah does not open by asking who was right in the quarrel. It opens by slowing the hand that is about to end a marriage.",
+            "bn": "বাগাভীর মতে 'যখন তালাক দাও' মানে যখন তালাক দিতে চাও। ১৬:৯৮ আয়াতেও 'যখন কুরআন পড়ো' মানে যখন পড়তে যাচ্ছ। অর্থাৎ মুখ থেকে শব্দটা বেরোনোর আগেই আয়াত এসে সামনে দাঁড়ায়। সা'দী ভেতরের উপদেশটা খুলে বলেন: তালাকের শরিয়তসম্মত পথটা খোঁজো, আর কোনো কারণ দেখা দেওয়ামাত্র আল্লাহর হুকুমের পরোয়া না করে তালাক দিতে ছুটো না। ঝগড়ায় কে ঠিক ছিল, সে প্রশ্ন দিয়ে সূরা শুরু হয়নি। যে হাত একটা সংসার শেষ করতে যাচ্ছে, সূরা প্রথমে সেই হাতটাকে থামায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Household Came First?",
+          "bn": "কার ঘর দিয়ে শুরু?"
+        },
+        "p": [
+          {
+            "en": "Did the verse come down over one particular divorce? Several commentators relay reports that it did, and the reports do not agree: they point to different households among the first Muslims. The verse itself names nobody, and this page leaves the names out too, since a family's private trouble is not its lesson. Al-Qurtubi quotes Ibn al-'Arabi, who does not rest the verse on any of these accounts. For him the soundest view is that it sets out a law newly given.",
+            "bn": "আয়াতটি কি কোনো একটি নির্দিষ্ট তালাকের ঘটনায় নাযিল হয়েছিল? কয়েকজন তাফসীরকার এমন বর্ণনা আনেন, তবে বর্ণনাগুলো এক কথা বলে না। প্রথম যুগের মুসলিমদের একেক ঘরের দিকে একেকটি ইঙ্গিত করে। আয়াত নিজে কারও নাম নেয় না, এ লেখাতেও নামগুলো রাখা হলো না, কারণ কোনো পরিবারের একান্ত কষ্ট এর শিক্ষা নয়। কুরতুবী ইবনুল আরাবীর কথা তুলে ধরেন। তিনি আয়াতটিকে এসব বর্ণনার কোনোটির উপর দাঁড় করান না। তাঁর কাছে সবচেয়ে সঠিক মত হলো, আয়াতটি নতুন দেওয়া একটি বিধান জানাচ্ছে।"
+          },
+          {
+            "en": "The way the sentence is built fits this. Al-Qurtubi relays the view that the Prophet ﷺ is the one addressed and his community is meant, and that such a change of address midway is eloquent Arabic. His example is 10:22, which starts with you, on board the ships, and goes on to speak of them. The Muyassar likewise hears the command as given to him and the believers together. So nobody has to settle whose case came first. The verse speaks to every household in which a divorce is being weighed.",
+            "bn": "বাক্যের গড়নও এর সঙ্গে মেলে। কুরতুবী একটি মত আনেন: সম্বোধন নবী ﷺ-কে, উদ্দেশ্য তাঁর উম্মত, আর কথার মাঝখানে সম্বোধন এভাবে বদলে যাওয়া সাবলীল আরবি। তাঁর উদাহরণ ১০:২২ আয়াত। সেখানে কথা শুরু হয় নৌকায় থাকা 'তোমাদের' নিয়ে, তারপর বলা হয় 'তাদের' কথা। মুয়াসসারও একে নবী ﷺ ও মুমিনদের একসঙ্গে দেওয়া হুকুম হিসেবে পড়ে। তাই কার ঘটনা আগের, তা মীমাংসা করার দরকার পড়ে না। যে ঘরেই তালাকের কথা ভাবা হচ্ছে, আয়াতের কথা সেই ঘরের সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Date Chosen for Her Sake",
+          "bn": "সময় বাছাই তারই স্বার্থে"
+        },
+        "p": [
+          {
+            "en": "Fa-talliquhunna li-'iddatihinna: divorce them for their waiting period. Ma'arif al-Qur'an notes that 'iddah carries the sense of counting, and names the term a divorced woman waits before she may marry again. At-Tabari explains the phrase as the purity she will count from, with no intimacy in it, and carries this from 'Abdullah, Ibn 'Abbas and Mujahid; from al-Hasan and Ibn Sirin he adds a clear pregnancy. Ibn 'Umar (RA) narrates the Prophet's ﷺ own explanation of the timing in al-Bukhari (4908) and Muslim (1471). The reflection on 2:228 gives one narration of it.",
+            "bn": "ফাতাল্লিকূহুন্না লিইদ্দাতিহিন্না: তাদের তালাক দাও ইদ্দতের দিকে খেয়াল রেখে। মাআরিফুল কুরআন জানায়, ইদ্দত শব্দে গোনার অর্থ আছে। তালাকপ্রাপ্তা নারী আবার বিয়ে করার আগে যে সময়টুকু অপেক্ষা করেন, এ তারই নাম। তাবারীর ব্যাখ্যায় এর মানে সেই পবিত্রতার সময়, যেখান থেকে সে গোনা শুরু করবে, আর যার মধ্যে সহবাস হয়নি। এ কথা তিনি আনেন আবদুল্লাহ, ইবন আব্বাস ও মুজাহিদ থেকে। হাসান ও ইবন সীরীন থেকে যোগ করেন স্পষ্ট গর্ভাবস্থার কথা। সময়টির ব্যাখ্যা স্বয়ং নবী ﷺ দিয়েছেন, ইবন উমর (রাঃ)-এর বর্ণনায়, বুখারী (৪৯০৮) ও মুসলিমে (১৪৭১)। এর একটি বর্ণনা আছে ২:২২৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Why should the date matter so much? As-Sa'di answers from her side. If she is divorced during menstruation, that menstruation is not counted, and her waiting grows longer because of it. If the couple have been intimate in that purity, she may be pregnant, and it is not clear which waiting she must keep. Ma'arif al-Qur'an says the same: the rule stops her term from being stretched needlessly and causing her hardship, and it keeps divorce from becoming an outlet for anger or revenge. The husband is asked to look at the calendar through her eyes.",
+            "bn": "তারিখ নিয়ে এত কথা কেন? সা'দী উত্তর দেন স্ত্রীর দিক থেকে। মাসিকের সময় তালাক দিলে সেই মাসিক গোনায় আসে না, ফলে তার অপেক্ষা লম্বা হয়ে যায়। আর যে পবিত্রতার সময়ে সহবাস হয়েছে, তখন তালাক দিলে সে গর্ভবতী হতে পারে, তাই কোন ইদ্দত তাকে পালন করতে হবে তা স্পষ্ট থাকে না। মাআরিফুল কুরআনও একই কথা বলে: এ নিয়মের কারণে তার ইদ্দত অকারণে লম্বা হয় না, তাকে কষ্টে পড়তে হয় না, আর তালাকও রাগ মেটানো বা প্রতিশোধ নেওয়ার উপায় হয়ে ওঠে না। স্বামীকে বলা হচ্ছে, দিনপঞ্জিটা একবার স্ত্রীর চোখ দিয়ে দেখো।"
+          },
+          {
+            "en": "The jurists differ over what follows when this is ignored. Al-Baghawi holds that a divorce given on purpose during menstruation is a sin and still counts, while al-Qurtubi also records from Sa'id ibn al-Musayyib that it does not take effect. On three divorces given together, al-Baghawi reports that ash-Shafi'i and Ahmad do not call it an innovation, and that Malik and the jurists of opinion do. This page settles neither question. Anyone living through such a case needs a qualified scholar who can hear all of it, not an article.",
+            "bn": "এ নিয়ম না মানলে কী হবে, তা নিয়ে ফকীহদের মধ্যে মতভেদ আছে। বাগাভীর মতে মাসিকের সময় ইচ্ছা করে তালাক দেওয়া গুনাহ, তবে তালাক পড়ে যায়। আর কুরতুবী সাঈদ ইবনুল মুসাইয়িব থেকে এ কথাও আনেন যে তা কার্যকর হয় না। একসঙ্গে তিনটি তালাকের ব্যাপারে বাগাভী জানান, শাফিঈ ও আহমাদ একে বিদআত বলেন না, কিন্তু মালিক ও আহলুর রায় ফকীহরা বলেন। এ দুই প্রশ্নের কোনোটির ফয়সালা এই লেখা দিচ্ছে না। কেউ বাস্তবে এমন অবস্থায় পড়লে তার দরকার একজন যোগ্য আলেম, যিনি পুরো ঘটনা শুনবেন। কোনো প্রবন্ধ সে কাজ করতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keep an Honest Count",
+          "bn": "দিন গোনায় সততা"
+        },
+        "p": [
+          {
+            "en": "Wa-ahsu l-'iddah: and keep count of the waiting period. Ibn Kathir says why: know its beginning and its end, so that the waiting is not drawn out for the woman and she is not held back from marrying. Al-Baghawi adds other uses of the count, knowing how much time remains for the husband to take her back, and minding her maintenance and housing. For as-Sa'di it pays what is due to Allah, to the husband, and to whoever may marry her afterwards.",
+            "bn": "ওয়া আহসুল ইদ্দাহ: আর ইদ্দত গুনে রাখো। কেন, তা বলেন ইবন কাসীর: এর শুরু আর শেষ জেনে রাখো, যাতে নারীর অপেক্ষা লম্বা না হয়ে যায় আর তার বিয়ের পথ আটকে না থাকে। বাগাভী গোনার আরও উপকার দেখান। স্ত্রীকে ফিরিয়ে নেওয়ার আর কত সময় বাকি, তা জানা যায়, আর তার খরচ ও থাকার ব্যবস্থার দিকেও খেয়াল রাখা যায়। সা'দীর কাছে এ গোনার মধ্য দিয়ে হক আদায় হয়: আল্লাহর হক, স্বামীর হক, আর পরে যিনি তাকে বিয়ে করবেন তাঁর হক।"
+          },
+          {
+            "en": "Who is told to count? Al-Qurtubi records three answers: the husbands, the wives, or the Muslims as a whole. Ibn al-'Arabi, whom he quotes, prefers the husbands, since you divorce, keep count and do not turn them out all run on one pattern, though the wives are included with them. Straight after the count comes wa-ttaqu llaha rabbakum, and fear Allah, your Lord, which as-Sa'di applies to the rights of the divorced wives. A date can be bent in front of people. It cannot be bent before Him.",
+            "bn": "গুনবে কে? কুরতুবী তিনটি উত্তর আনেন: স্বামীরা, স্ত্রীরা, অথবা সব মুসলমান। তাঁর উদ্ধৃতিতে ইবনুল আরাবী স্বামীদের পক্ষে মত দেন, কারণ তালাক দাও, গুনে রাখো, বের করে দিয়ো না, সব কথা একই ধারায় তাদেরই বলা হচ্ছে। তবে স্ত্রীরাও এর মধ্যে শামিল। গোনার কথার ঠিক পরেই আসে ওয়াত্তাকুল্লাহা রাব্বাকুম: তোমাদের রব আল্লাহকে ভয় করো। সা'দী একে তালাকপ্রাপ্তা স্ত্রীদের হকের সঙ্গে মিলিয়ে পড়েন। মানুষের সামনে তারিখ এদিক-ওদিক করা যায়, আল্লাহর সামনে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verse Says Their Houses",
+          "bn": "আয়াত বলছে, তাদের ঘর"
+        },
+        "p": [
+          {
+            "en": "La tukhrijuhunna min buyutihinna: do not turn them out of their houses. Al-Qurtubi explains their as a word of residence and not of ownership, as with your houses in 33:33 and 33:34. At-Tabari says these are the homes where the husbands had lodged them before the divorce, and that they stay until the term is over. Ma'arif al-Qur'an adds that letting her live there is no favour to her. It is one of a wife's basic rights, and it does not end with the divorce but runs until the waiting is complete.",
+            "bn": "লা তুখরিজূহুন্না মিম বুয়ূতিহিন্না: তাদের ঘর থেকে তাদের বের করে দিয়ো না। কুরতুবী বলেন, 'তাদের ঘর' কথাটা বসবাসের অর্থে, মালিকানার অর্থে নয়, যেমন ৩৩:৩৩ ও ৩৩:৩৪ আয়াতে 'তোমাদের ঘর'। তাবারীর ব্যাখ্যায় এ হলো সেই ঘর, যেখানে তালাকের আগে স্বামী তাদের রেখেছিল। ইদ্দত শেষ না হওয়া পর্যন্ত তারা সেখানেই থাকবে। মাআরিফুল কুরআন যোগ করে, তাকে সেখানে থাকতে দেওয়া কোনো দয়া নয়। এ স্ত্রীর মৌলিক হকের একটি। তালাকেই এ হক ফুরিয়ে যায় না, ইদ্দত পূর্ণ হওয়া পর্যন্ত চলে।"
+          },
+          {
+            "en": "Then the clause turns to her: wa-la yakhrujna, nor should they leave. Al-Qurtubi makes an exception for evident necessity, and al-Baghawi gives examples: if she fears that the house will collapse or flood, she may move to another. On leaving with the husband's consent, the early voices in at-Tabari differ. Ad-Dahhak says she does not go out except with his permission. 'Ata' says that if he allows her to spend the term with her own family, he shares with her in the sin.",
+            "bn": "এরপর কথা ফেরে স্ত্রীর দিকে: ওয়া লা ইয়াখরুজনা, তারাও যেন বেরিয়ে না যায়। স্পষ্ট প্রয়োজনের ক্ষেত্রে কুরতুবী ছাড়ের কথা বলেন। বাগাভী উদাহরণ দেন: ঘর ধসে পড়ার বা পানিতে ডুবে যাওয়ার ভয় থাকলে সে অন্য ঘরে চলে যেতে পারে। স্বামীর সম্মতি নিয়ে বেরোনোর ব্যাপারে তাবারীর আনা প্রাচীন মতগুলো এক নয়। দাহহাক বলেন, স্বামীর অনুমতি ছাড়া সে বের হবে না। আতা বলেন, স্বামী যদি তাকে বাপের বাড়িতে ইদ্দত কাটানোর অনুমতি দেয়, তবে সেও ওই গুনাহে তার শরিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Aunt Among Her Palms",
+          "bn": "খেজুরবাগানে এক খালা"
+        },
+        "p": [
+          {
+            "en": "Beside this clause al-Qurtubi sets a hadith from Sahih Muslim (1483). Jabir ibn 'Abdullah (RA) said: \"My maternal aunt was divorced, and she wanted to cut the fruit of her palms. A man rebuked her for going out, so she came to the Prophet ﷺ, and he said: Yes, cut the fruit of your palms, for perhaps you will give charity or do some good.\" (our translation) She had property, work and a question, and she carried the question to him herself. His answer looked ahead to the good that her harvest might do.",
+            "bn": "এ কথার পাশে কুরতুবী সহীহ মুসলিমের (১৪৮৩) একটি হাদীস রাখেন। জাবির ইবন আবদুল্লাহ (রাঃ) বলেন: \"আমার খালাকে তালাক দেওয়া হলো। তিনি নিজের খেজুর গাছের ফল কাটতে চাইলেন। বাইরে বেরোনোয় এক লোক তাঁকে ধমক দিল। তিনি নবী ﷺ-এর কাছে এলেন। নবী ﷺ বললেন: হ্যাঁ, তোমার গাছের ফল কাটো, হয়তো তুমি সদকা করবে কিংবা কোনো ভালো কাজ করবে।\" (আমাদের অনুবাদ) তাঁর সম্পদ ছিল, কাজ ছিল, একটি প্রশ্নও ছিল, আর সে প্রশ্ন নিয়ে তিনি নিজেই নবী ﷺ-এর কাছে গেলেন। উত্তরে নবী ﷺ-এর নজর ছিল সেই ফসল থেকে যে ভালোটুকু হতে পারে তার দিকে।"
+          },
+          {
+            "en": "The jurists draw the line in different places, as al-Qurtubi reports. Malik, ash-Shafi'i, Ibn Hanbal and al-Layth take the hadith as proof that a woman in her waiting period goes out by day for her needs and keeps to her home at night. Ash-Shafi'i limits this to the woman finally divorced. Abu Hanifah allows it to the widow and not to the divorced woman, and al-Qurtubi thinks the hadith answers him. What this means for a job, a journey or a class today is a question for a scholar.",
+            "bn": "কুরতুবী জানান, ফকীহরা সীমাটা টানেন ভিন্ন ভিন্ন জায়গায়। মালিক, শাফিঈ, ইবন হাম্বল ও লাইস এ হাদীসকে দলিল ধরে বলেন, ইদ্দতে থাকা নারী প্রয়োজনে দিনে বের হতে পারেন, রাতে থাকবেন নিজের ঘরে। শাফিঈ এ সুযোগ রাখেন শুধু সেই নারীর জন্য, যার তালাক চূড়ান্ত হয়ে গেছে। আবু হানিফার মতে এ অনুমতি বিধবার, তালাকপ্রাপ্তার নয়। কুরতুবী মনে করেন, হাদীসটিই তাঁর কথার জবাব। আজকের চাকরি, সফর বা ক্লাসের বেলায় এর মানে কী দাঁড়ায়, সে প্রশ্ন আলেমের কাছে নিয়ে যাওয়ার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Exception Kept Narrow",
+          "bn": "ব্যতিক্রমের দরজা সরু"
+        },
+        "p": [
+          {
+            "en": "Illa an ya'tina bi-fahishatin mubayyinah: unless they commit a clear immorality. At-Tabari lists the early readings: unlawful relations, abusive speech towards the husband's family, any disobedience to Allah, nushuz towards the husband (Qatadah), or leaving the house itself (Ibn 'Umar and as-Suddi). He prefers the widest, any ugly act that oversteps its bound. Ibn al-'Arabi, in al-Qurtubi, objects that sins such as backbiting do not permit putting her out, and he accepts the reading of leaving without right. As-Sa'di looks for words or acts that harm the household if she stays.",
+            "bn": "ইল্লা আন ইয়া'তীনা বিফাহিশাতিম মুবাইয়্যিনাহ: তবে তারা স্পষ্ট অশ্লীল কাজ করলে ভিন্ন কথা। তাবারী প্রাচীন মতগুলো সাজিয়ে দেন: অবৈধ সম্পর্ক, স্বামীর পরিবারের সঙ্গে কটু ভাষা, আল্লাহর যেকোনো নাফরমানি, স্বামীর প্রতি নুশূয (কাতাদা), অথবা ঘর ছেড়ে বেরিয়ে যাওয়াটাই (ইবন উমর ও সুদ্দী)। তিনি নিজে নেন সবচেয়ে ব্যাপক অর্থ: সীমা ছাড়ানো যেকোনো মন্দ কাজ। কুরতুবীর উদ্ধৃতিতে ইবনুল আরাবী আপত্তি তোলেন, গীবতের মতো গুনাহের কারণে তাকে বের করা বৈধ হয় না। তিনি মেনে নেন অন্যায়ভাবে বেরিয়ে যাওয়ার অর্থটি। সা'দী দেখেন এমন কথা বা কাজ, যার কারণে সে থাকলে ঘরের লোকের ক্ষতি হয়।"
+          },
+          {
+            "en": "The word mubayyinah, clear, narrows the matter. At-Tabari explains it as an act that is plainly immoral to whoever saw it or came to know of it. Suspicion does not fit that description, and neither does rumour. The commentaries read here do not cite 24:4 at this point; as our own comparison, it demands four witnesses from anyone who accuses a chaste woman. So the clause gives nobody a licence to accuse a wife, or to put her out on his own word. Where such a claim is made, it belongs with people qualified to judge it, and her name is to be guarded.",
+            "bn": "মুবাইয়্যিনাহ, মানে স্পষ্ট, শব্দটি বিষয়টাকে সরু করে আনে। তাবারীর ব্যাখ্যায় কাজটি এমন, যে দেখেছে বা জেনেছে তার কাছে এর অশ্লীলতা পরিষ্কার। সন্দেহ এ বর্ণনায় পড়ে না, কানাঘুষাও না। এখানে পড়া তাফসীরগুলোর কোনোটি এ জায়গায় ২৪:৪ আয়াত আনে না, তবে আমাদের নিজেদের তুলনা হিসেবে আয়াতটি পাশে রাখা যায়: সতী নারীর বিরুদ্ধে যে অভিযোগ তোলে, তার কাছে সেখানে চারজন সাক্ষী চাওয়া হয়েছে। তাই এ কথা কাউকে স্ত্রীর নামে অভিযোগ তোলার অনুমতি দেয় না, শুধু নিজের মুখের কথায় তাকে ঘর থেকে বের করার অনুমতিও দেয় না। এমন দাবি উঠলে তার বিচার করবেন যোগ্য লোকেরা, আর তার সম্মান রক্ষা করতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One He Really Wrongs",
+          "bn": "জুলুম ফেরে নিজের দিকেই"
+        },
+        "p": [
+          {
+            "en": "Wa-tilka hududu llah: and those are the limits of Allah. At-Tabari gathers what the words cover here: divorcing for the waiting period, counting it, fearing Allah, and not putting the divorced wife out unless there is a clear immorality. Then comes the cost: whoever oversteps the limits of Allah has wronged himself. At-Tabari says he has earned himself a burden of sin. As-Sa'di says he has cheated himself of his share in keeping limits that are the good of this world and the next.",
+            "bn": "ওয়া তিলকা হুদূদুল্লাহ: এগুলো আল্লাহর সীমা। এর ভেতরে কী কী পড়ে, তাবারী তা এক জায়গায় আনেন: ইদ্দতের দিকে খেয়াল রেখে তালাক, ইদ্দত গোনা, আল্লাহকে ভয় করা, আর স্পষ্ট অশ্লীল কাজ ছাড়া তালাকপ্রাপ্তা স্ত্রীকে ঘর থেকে বের না করা। তারপর আসে পরিণাম: যে আল্লাহর সীমা ডিঙায়, সে নিজের উপরই জুলুম করে। তাবারী বলেন, সে নিজের জন্য গুনাহের বোঝা কামিয়েছে। সা'দী বলেন, এসব সীমা মানার মধ্যে দুনিয়া ও আখিরাতের কল্যাণ, আর সে নিজেই নিজেকে তার ভাগ থেকে ঠকিয়েছে।"
+          },
+          {
+            "en": "When a wife is put out, it is she who is left standing outside, yet the verse tells the man to look at what he has done to himself. Her hurt is not passed over. Ma'arif al-Qur'an says that a husband who divorces in order to harm his wife is answerable twice, for breaking Allah's limits and for his cruelty to her. It adds that whoever ignores these rules often pays in this world too, in bitter regret, above all when there are children.",
+            "bn": "ঘর থেকে বের করে দিলে বাইরে দাঁড়িয়ে থাকে স্ত্রী, অথচ আয়াত স্বামীকে বলছে নিজের কী ক্ষতি করলে সেটা দেখো। স্ত্রীর কষ্টও এখানে চাপা পড়ে না। মাআরিফুল কুরআন বলে, যে স্বামী স্ত্রীকে কষ্ট দেওয়ার জন্য তালাক দেয়, তার জবাবদিহি দুই দিক থেকে: আল্লাহর সীমা ভাঙার জন্য, আর স্ত্রীর উপর নিষ্ঠুরতার জন্য। আরও বলে, এসব নিয়ম যে মানে না, দুনিয়াতেও তাকে প্রায়ই দাম দিতে হয় তীব্র অনুশোচনায়, বিশেষ করে সন্তান থাকলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Room Left for a Perhaps",
+          "bn": "একটি 'হয়তো'র জন্য জায়গা"
+        },
+        "p": [
+          {
+            "en": "La tadri la'alla llaha yuhdithu ba'da dhalika amra: you do not know; perhaps Allah will bring about something new after that. The Muyassar hears it said to the man who divorced. Al-Qurtubi describes the new thing: Allah turns his heart from disliking her to loving her, and from resolve to regret, and he takes her back. Ibn Kathir reports that meaning, the return, from ash-Sha'bi, 'Ata', Qatadah and ad-Dahhak. As-Sa'di adds that the cause of the divorce may itself pass away during the waiting.",
+            "bn": "লা তাদরী লাআল্লাল্লাহা ইউহদিসু বা'দা যালিকা আমরা: তুমি জানো না, হয়তো এরপর আল্লাহ নতুন কিছু ঘটাবেন। মুয়াসসারের মতে কথাটা বলা হচ্ছে তালাকদাতা স্বামীকে। নতুন কিছুটা কী, কুরতুবী তার ছবি আঁকেন: আল্লাহ তার মন অপছন্দ থেকে ভালোবাসার দিকে, তালাকের সংকল্প থেকে অনুতাপের দিকে ঘুরিয়ে দেন, আর সে স্ত্রীকে ফিরিয়ে নেয়। ইবন কাসীর শা'বী, আতা, কাতাদা ও দাহহাক থেকে এ অর্থই আনেন: ফিরিয়ে নেওয়া। সা'দী যোগ করেন, যে কারণে তালাক হয়েছিল, ইদ্দতের মধ্যে সে কারণটাই হয়তো দূর হয়ে যাবে।"
+          },
+          {
+            "en": "So the house and the calendar both serve this perhaps. Ibn Kathir says she is kept in the husband's home during the term so that he may come to regret, and Allah may place the wish to return in his heart, which is then easier to act on. Fatimah bint Qays (RA) argued from these very words, as at-Tabari and al-Qurtubi relay: what new thing could come about after three divorces? The jurists' answers about housing after a final divorce are told at 65:6.",
+            "bn": "ঘর আর দিন গোনা, দুটোই তাহলে এই 'হয়তো'র জন্য। ইবন কাসীর বলেন, ইদ্দতের সময় তাকে স্বামীর ঘরে রাখা হয় যাতে স্বামীর মনে অনুতাপ আসে, আল্লাহ তার অন্তরে ফিরিয়ে নেওয়ার ইচ্ছা জাগান, আর কাজটা তখন সহজ হয়। ফাতিমা বিনতে কায়স (রাঃ) ঠিক এ কথা থেকেই যুক্তি দিয়েছিলেন, তাবারী ও কুরতুবী তা আনেন: তিনটি তালাকের পর নতুন আর কী ঘটবে? চূড়ান্ত তালাকের পর থাকার জায়গা নিয়ে ফকীহদের উত্তর আছে ৬৫:৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "One thing has to be said plainly. This verse sets limits on the one who divorces. It is no tool for trapping a wife, shaming her or driving her out, and it licenses nothing against any woman. The perhaps is not a threat held over her either: 2:228 ties taking her back to wanting reconciliation. It asks the man to leave room for what Allah may do, and to carry even an ending with taqwa. Whoever is in this situation should take the whole of it to a qualified scholar.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। এ আয়াত সীমা টানে তার জন্য, যে তালাক দেয়। স্ত্রীকে আটকে রাখা, অপমান করা বা তাড়িয়ে দেওয়ার হাতিয়ার এটি নয়, কোনো নারীর বিরুদ্ধে কিছু করার অনুমতিও এতে নেই। 'হয়তো' কথাটাও তার মাথার উপর ঝোলানো হুমকি নয়, কারণ ২:২২৮ আয়াত ফিরিয়ে নেওয়াকে বেঁধে দিয়েছে মিটমাটের ইচ্ছার সঙ্গে। আয়াত স্বামীকে বলছে, আল্লাহ যা ঘটাতে পারেন তার জন্য জায়গা রাখো, আর বিদায়টুকুও তাকওয়ার সঙ্গে পার করো। কেউ এ অবস্থায় থাকলে পুরো বিষয়টা নিয়ে একজন যোগ্য আলেমের কাছে যাবেন।"
+          }
+        ]
+      }
+    ]
+  },
   "65:2-3": {
     "sections": [
       {
