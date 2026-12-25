@@ -61193,6 +61193,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The enemy has promised to wait on the straight path itself, so expect his questions at the start of a good deed, refuse them, and keep walking.",
     "lessonBn": "শত্রু সরল পথের উপরেই বসে থাকার কথা দিয়েছে। তাই ভালো কাজের শুরুতে তার প্রশ্ন আসবে জেনে রাখুন, সে প্রশ্নে কান না দিয়ে হাঁটতে থাকুন।"
+  },
+  "6:145": {
+    "reflectionEn": "The Prophet ﷺ does not answer them from himself. He is told to say where the answer comes from: in what has been revealed to me, I find nothing forbidden except this. Then comes a short list, and even the list is careful. It is not all blood, only blood poured out, and whoever is driven to it by hunger hears of a Lord who forgives. The people in front of him had fenced off animals by their own wishes and called the fences Allah's. How many of my own fences are like that? When I tell a child, a friend or a guest that something is not allowed, have I looked for it where he was told to look, or am I only repeating what I heard?",
+    "reflectionBn": "নবী ﷺ নিজের পক্ষ থেকে জবাব দেন না। জবাবটা কোথা থেকে আসছে, তাঁকে সেটাই বলতে বলা হয়: আমার কাছে যে ওহী এসেছে, তাতে এই কটা জিনিস ছাড়া কিছু হারাম পাই না। তারপর ছোট্ট এক তালিকা, আর সে তালিকাও কত মেপে বলা। সব রক্ত নয়, শুধু বয়ে যাওয়া রক্ত। আর ক্ষুধার জ্বালায় যে নিরুপায়, সে শোনে এমন এক রবের কথা, যিনি ক্ষমা করেন। তাঁর সামনের লোকগুলো নিজেদের খেয়ালে পশুর চারপাশে বেড়া তুলেছিল, আর সেই বেড়াকে বলত আল্লাহর দেওয়া। আমার নিজের তোলা কয়টা বেড়া এমন? সন্তান, বন্ধু বা মেহমানকে যখন বলি এটা জায়েজ নয়, তখন কি আমি সেখানেই খুঁজেছি যেখানে তাঁকে খুঁজতে বলা হয়েছিল, নাকি শোনা কথাই আবার শোনাচ্ছি?",
+    "pointsEn": [
+      "The last time I said that something is not allowed in Islam, had I looked for it, or had I only heard it said?",
+      "When I dislike a food or a custom, do I say that I dislike it, or do I make my dislike sound like religion?",
+      "Which part of what Allah has provided do I eat with suspicion instead of thanks?",
+      "When people who follow another school eat what I avoid, or avoid what I eat, do I stay courteous?",
+      "If need once pushed me past a limit, did I step back behind it when the need was over?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন বলেছি ইসলামে এটা জায়েজ নয়, আমি কি সেটা খুঁজে দেখেছিলাম, নাকি শুধু কারও মুখে শুনেছিলাম?",
+      "কোনো খাবার বা রীতি ভালো না লাগলে আমি কি বলি যে আমার ভালো লাগে না, নাকি সেই অপছন্দকে দ্বীনের কথার মতো শোনাই?",
+      "আল্লাহর দেওয়া রিযিকের কোন অংশটা আমি শুকরিয়ার বদলে সন্দেহ নিয়ে খাই?",
+      "অন্য মাযহাবের কেউ যখন আমার এড়িয়ে চলা জিনিস খায়, কিংবা আমার খাওয়া জিনিস এড়িয়ে চলে, আমি কি তখনও ভদ্র থাকি?",
+      "অভাব যদি কখনো আমাকে কোনো সীমা পার করিয়ে থাকে, অভাব কাটার পর আমি কি আবার সীমার ভেতরে ফিরে এসেছি?"
+    ],
+    "lessonEn": "Before you call something forbidden, look for it in what Allah sent down and His Messenger ﷺ taught; leave what you find there, and do not fence off the rest yourself.",
+    "lessonBn": "কোনো কিছুকে হারাম বলার আগে খুঁজে দেখুন আল্লাহ যা নাযিল করেছেন আর তাঁর রাসূল ﷺ যা শিখিয়েছেন তাতে। সেখানে যা পান তা ছেড়ে দিন, বাকিটার চারপাশে নিজে বেড়া তুলবেন না।"
   }
 };
 

@@ -13739,6 +13739,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:145": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Question Gets Its Answer",
+          "bn": "প্রশ্নের জবাব এবার এল"
+        },
+        "p": [
+          {
+            "en": "6:143 and 6:144 asked the idolaters of Makkah where their bans on cattle had come from and left them no honest answer. Now the Prophet ﷺ is given his. At-Tabari lists whom it addresses: those who set aside a share of crops and herds for their idols, called some animals and fields off limits, forbade the riding of others, and barred their women from what was in certain wombs. The surah described these customs in 6:136, 6:138 and 6:139.",
+            "bn": "৬:১৪৩ ও ৬:১৪৪ আয়াত মক্কার মুশরিকদের জিজ্ঞেস করেছিল, গবাদি পশুর উপর তাদের এসব নিষেধ এল কোথা থেকে। সৎ কোনো জবাব দেওয়ার পথ তাদের ছিল না। এবার নবী ﷺ-কে শিখিয়ে দেওয়া হয় তাঁর জবাব। কাদের উদ্দেশে এ কথা, তাবারী তার ফিরিস্তি দেন। তারা ফসল আর পশুর একটা ভাগ তুলে রাখত দেবতাদের জন্য। কোনো কোনো পশু আর খেতকে বলত নিষিদ্ধ, আবার কোনো পশুর পিঠে চড়া হারাম করে রেখেছিল। কোনো কোনো পশুর পেটের বাচ্চা তারা নিজেদের নারীদের জন্য হারাম বলত। এসব রীতির কথা সূরা একটু আগেই বলে এসেছে, ৬:১৩৬, ৬:১৩৮ আর ৬:১৩৯ আয়াতে।"
+          },
+          {
+            "en": "Ibn Kathir states the aim. The verse answers people who had invented bans out of their own corrupt opinions, the bahirah, sa'ibah, wasilah and ham among them, and the Prophet ﷺ is told to inform them that he finds no such ban in what Allah revealed to him. At-Tabari adds that they had also argued with him and his Companions about carrion. So they had it the wrong way round: what they argued over is what Allah forbade, and what they said Allah had forbidden, He made lawful.",
+            "bn": "আয়াতের উদ্দেশ্য ইবন কাসীর পরিষ্কার করে বলেন। যারা নিজেদের ভ্রান্ত মতের জোরে নিজেদের উপর নানা জিনিস হারাম করেছিল, এ কথা তাদের জবাব। বাহীরা, সায়িবা, ওয়াসীলা, হাম, সবই ছিল তাদের বানানো নিষেধ। নবী ﷺ-কে জানিয়ে দিতে বলা হয়, আল্লাহ তাঁর কাছে যা ওহী করেছেন তাতে এমন কোনো নিষেধ তিনি পান না। তাবারী আরেকটা দিক যোগ করেন। এই লোকেরাই মৃত পশু নিয়ে নবী ﷺ ও সাহাবীদের সঙ্গে তর্ক করত। আয়াত জানিয়ে দেয়, তারা ব্যাপারটা উল্টো বুঝেছে। যা নিয়ে তাদের তর্ক, আল্লাহ সেটাই হারাম করেছেন। আর যাকে তারা আল্লাহর হারাম বলত, তিনি সেটা হালাল করেছেন।"
+          },
+          {
+            "en": "The commentaries read here establish no occasion for the verse. Al-Baghawi mentions, with the words it has been related and no chain, that they asked what, then, was forbidden, and this came down. Nothing is built on that here. The order of the surah is enough: first invented rules, then the demand for their source, now a reply that names its source before it names a single food.",
+            "bn": "এখানে যেসব তাফসীর দেখা হয়েছে, তাতে আয়াতটি নাযিলের কোনো প্রতিষ্ঠিত উপলক্ষ নেই। বাগাভী 'বর্ণিত আছে' বলে, কোনো সনদ ছাড়াই, উল্লেখ করেন যে তারা জানতে চেয়েছিল তাহলে হারাম কোনটা, আর তার জবাবে এ আয়াত নামে। সে বর্ণনার উপর এখানে কিছু দাঁড় করানো হচ্ছে না। সূরার বিন্যাসই আয়াতটি বোঝার জন্য যথেষ্ট। প্রথমে এসেছে মানুষের বানানো নিয়ম, তারপর সেসবের উৎস দেখানোর দাবি। আর এখন এমন এক জবাব, যা কোনো খাবারের নাম নেওয়ার আগেই নিজের উৎসের নাম নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Speaking Only From Revelation",
+          "bn": "কথা শুধু ওহী থেকেই"
+        },
+        "p": [
+          {
+            "en": "That source stands at the front: la ajidu fi ma uhiya ilayya, I do not find in what has been revealed to me. The Prophet ﷺ is not told to offer an opinion about meat. He is told to report what revelation holds and what it does not. Al-Baghawi opens with the principle that forbidding and permitting come through revelation and what is sent down. At-Tabari explains what was revealed as Allah's Book and the verses He sent down.",
+            "bn": "বাক্যের শুরুতেই আছে সেই উৎস: লা আজিদু ফী মা ঊহিয়া ইলাইয়া, আমার কাছে যা ওহী করা হয়েছে তাতে আমি পাই না। গোশত নিয়ে নিজের মত জানাতে নবী ﷺ-কে বলা হয়নি। বলা হয়েছে ওহীতে কী আছে আর কী নেই, সেটা জানিয়ে দিতে। বাগাভী তাঁর আলোচনা শুরুই করেন এই মূলনীতি দিয়ে: হারাম আর হালাল সাব্যস্ত হয় ওহী আর নাযিল হওয়া বাণী দিয়ে। তাবারীর ব্যাখ্যায় এই ওহী মানে আল্লাহর কিতাব আর তাঁর নাযিল করা আয়াত।"
+          },
+          {
+            "en": "What exactly does he not find? Ibn Kathir records two ways of taking the words. In one, the sense is: of the things you banned, I find none forbidden except these. In the other: among animals, I find nothing forbidden except these. Al-Qurtubi paraphrases: I find nothing forbidden but these things, not what you forbid by your own desires. Whether the verse answers their list or describes the whole field seems a small difference, yet much of the discussion below turns on it.",
+            "bn": "তিনি ঠিক কী পান না? ইবন কাসীর কথাটা বোঝার দুটি ধরন উল্লেখ করেন। একটি অর্থ এমন: তোমরা যা যা হারাম করেছ, তার মধ্যে এগুলো ছাড়া কিছুই আমি হারাম পাই না। আরেক অর্থে: পশুদের মধ্যে এগুলো ছাড়া কিছুই আমি হারাম পাই না। কুরতুবী কথাটা খুলে বলেন এভাবে: এই জিনিসগুলো ছাড়া কিছু হারাম পাই না, তোমরা নিজেদের খেয়ালখুশিতে যা হারাম করো তা নয়। আয়াত কি তাদের তালিকার জবাব দিচ্ছে, নাকি গোটা বিষয়টাই ধরছে? এখানে তফাতটা ছোট মনে হয়, তবে নিচের আলোচনার অনেকটাই ঘোরে এর চারপাশে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Blood That Runs, Blood That Stays",
+          "bn": "বয়ে যাওয়া রক্ত, রয়ে যাওয়া রক্ত"
+        },
+        "p": [
+          {
+            "en": "Carrion comes first, which at-Tabari defines as what died without being slaughtered. Al-Baghawi lists three readings of this clause, all coming to unless it be carrion, and at-Tabari preferred the one the rest of the reciters follow. Then blood, and here, unlike 2:173, 5:3 and 16:115, it carries a condition: masfuh, made to flow, poured out, as at-Tabari explains, quoting an old line in which women pour their tears. As-Sa'di describes it as the blood that leaves the animal at slaughter.",
+            "bn": "প্রথমে মৃত পশু। তাবারীর সংজ্ঞায়, যা জবাই ছাড়া মারা গেছে। বাগাভী এই অংশের তিনটি পাঠ উল্লেখ করেন, সবগুলোরই মোট কথা একটা: যদি না তা মৃত হয়। তাবারীর পছন্দ সেই পাঠ, যা বাকি কারীরা পড়েন। এরপর রক্ত। ২:১৭৩, ৫:৩ ও ১৬:১১৫ আয়াতে রক্তের সঙ্গে কোনো শর্ত নেই, এখানে আছে: মাসফূহ। তাবারী বলেন, এর মানে যা বইয়ে দেওয়া হয়েছে, ঢেলে ফেলা হয়েছে। তিনি পুরোনো এক কবিতার চরণও আনেন, যেখানে নারীদের অশ্রু ঝরানোর কথা এসেছে এই শব্দেই। সা'দীর বর্ণনায়, জবাইয়ের সময় পশুর শরীর থেকে যে রক্ত বেরিয়ে যায়, সেটাই।"
+          },
+          {
+            "en": "At-Tabari draws the consequence: since Allah attached that condition, it is clear proof that blood which is not poured out is lawful and not impure. The reports he gathers come from kitchens. 'Imran ibn Hudayr asked Abu Mijlaz about a pot with redness showing in it, and was told that Allah forbade only blood poured out. Qatadah saw no harm in meat with blood mixed through it. 'A'ishah (RA) saw no harm in the redness and blood on top of a pot, and recited this verse.",
+            "bn": "এ থেকে তাবারী সিদ্ধান্ত টানেন। আল্লাহ রক্ত হারাম করেছেন বয়ে যাওয়ার শর্তে। তাঁর কাছে এটাই স্পষ্ট প্রমাণ যে বয়ে না যাওয়া রক্ত হালাল, নাপাক নয়। এ নিয়ে তিনি যেসব বর্ণনা জড়ো করেন, সেগুলো যেন রান্নাঘরের কথা। ইমরান ইবন হুদাইর আবু মিজলাযকে জিজ্ঞেস করেন এমন হাঁড়ির কথা, যাতে লালচে ভাব দেখা যায়। জবাব আসে, আল্লাহ শুধু বয়ে যাওয়া রক্তই নিষেধ করেছেন। গোশতের সঙ্গে রক্ত মিশে থাকলে কাতাদা তাতে দোষ দেখেন না। আয়েশা (রাঃ) হাঁড়ির উপরে ভেসে ওঠা লালচে ভাব আর রক্তে কোনো দোষ দেখতেন না, এ আয়াত তিলাওয়াত করতেন।"
+          },
+          {
+            "en": "Al-Baghawi adds that liver and spleen do not come under the ban, since they are solid and the law has allowed them, and neither does blood mixed into meat, since it does not flow. Al-Qurtubi relays from al-Mawardi two views on blood that stays with the meat: that it is forbidden as part of the poured-out blood, or that it is not, because the ban was tied to what is poured out. Al-Qurtubi calls the second view the sound one.",
+            "bn": "বাগাভী যোগ করেন, কলিজা আর প্লীহা এই নিষেধের মধ্যে পড়ে না। এগুলো জমাট, আর শরীয়ত এগুলোর অনুমতি দিয়েছে। গোশতের ভেতরে মিশে থাকা রক্তও পড়ে না, কারণ তা বয়ে যায় না। গোশতের সঙ্গে থেকে যাওয়া রক্ত নিয়ে কুরতুবী মাওয়ার্দী থেকে দুটি মত তুলে ধরেন। একটি মতে তা হারাম, কারণ সেটাও বয়ে যাওয়া রক্তের অংশ। অন্য মতে হারাম নয়, কারণ নিষেধটা বাঁধা হয়েছে বয়ে যাওয়ার শর্তে। কুরতুবী দ্বিতীয় মতকে সঠিক বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Filth, and a Step Outside",
+          "bn": "নাপাকি, আর আনুগত্যের বাইরে পা"
+        },
+        "p": [
+          {
+            "en": "After the flesh of swine comes a reason: fa-innahu rijs, for it is rijs. At-Tabari recalls his earlier explanation of the word: what is impure and rotten, and what Allah is disobeyed by. How much does the reason cover? The Muyassar attaches it to the swine alone. As-Sa'di explains it as covering the three things just named, all foul, impure and harmful, forbidden by Allah out of kindness and to keep you clear of filth. Further on he leaves room for it to describe only the last.",
+            "bn": "শূকরের গোশতের কথার পরেই আসে কারণ: ফাইন্নাহু রিজস, কেননা তা রিজস। তাবারী শব্দটার আগের ব্যাখ্যা মনে করিয়ে দেন: যা নাপাক ও দুর্গন্ধময়, আর যা দিয়ে আল্লাহর নাফরমানি হয়। কারণটা কতটুকু জুড়ে? মুয়াসসার একে জোড়ে শুধু শূকরের সঙ্গে। সা'দীর ব্যাখ্যায় তা সদ্য বলা তিনটি জিনিসকেই ধরে। সবই নোংরা, নাপাক, ক্ষতিকর। আল্লাহ এসব হারাম করেছেন দয়া করে, নোংরা জিনিস থেকে তোমাদের দূরে রাখতে। পরে অবশ্য তিনি এ সম্ভাবনাও খোলা রাখেন যে কথাটা শুধু শেষটার জন্যই বলা।"
+          },
+          {
+            "en": "As-Sa'di then reports a reading in which this reason carries much further. Some scholars hold that the verse takes in all the forbidden things, some in plain words and others through its meaning and the general reach of its cause. For it is rijs describes every forbidden thing, since all are foulness that Allah forbade to guard His servants and honour them. Which things count as that filth is learned from the Sunnah, because it explains the Qur'an and makes clear what it intends.",
+            "bn": "এরপর সা'দী এমন এক ব্যাখ্যা আনেন, যাতে এই কারণের পরিধি অনেক বড়। কিছু আলিমের মতে আয়াতটি সব হারাম জিনিসকেই ধারণ করে, কিছু সরাসরি কথায়, আর কিছু অর্থ ও কারণের ব্যাপকতা দিয়ে। 'কেননা তা রিজস' কথাটা প্রতিটি হারামের বেলায় খাটে, কারণ হারাম সবই নোংরা। বান্দাদের হেফাজত আর সম্মানের জন্যই আল্লাহ তা নিষেধ করেছেন। কোন কোন জিনিস এই নোংরার মধ্যে পড়ে, তার বিস্তারিত জানা যায় সুন্নাহ থেকে। কেননা সুন্নাহ কুরআনের ব্যাখ্যা করে, তার উদ্দেশ্য পরিষ্কার করে দেয়।"
+          },
+          {
+            "en": "The last item is named by the act: aw fisqan uhilla li-ghayri Allahi bih. At-Tabari explains it as an animal slaughtered by an idol-worshipper for his idol, with the idol's name spoken over it, and calls that slaughter the fisq. As-Sa'di defines fisq as leaving obedience to Allah for disobeying Him. The verse describes what the idolaters of that time did. It licenses nothing against any living person or community, and no ruling is given here on anyone's food today.",
+            "bn": "শেষ জিনিসটার নাম এসেছে কাজ দিয়ে: আও ফিসকান উহিল্লা লিগাইরিল্লাহি বিহি। তাবারীর ব্যাখ্যায়, মূর্তিপূজারি তার মূর্তির জন্য যে পশু জবাই করে আর জবাইয়ের সময় সেই মূর্তির নাম নেয়। এই জবাইকেই তিনি ফিসক বলেন। সা'দীর সংজ্ঞায়, ফিসক মানে আল্লাহর আনুগত্য ছেড়ে তাঁর নাফরমানির দিকে বেরিয়ে যাওয়া। সে যুগের মুশরিকরা যা করত, আয়াত তারই বর্ণনা দেয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটা কোনো কিছুর অনুমতি দেয় না। আর আজ কারও খাবার নিয়ে এখানে কোনো হুকুমও দেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Is Anything Else Forbidden",
+          "bn": "এর বাইরে কি কিছু হারাম"
+        },
+        "p": [
+          {
+            "en": "The Qur'an and the Sunnah forbid other foods too, so how can the Prophet ﷺ find only these? The reflection on 2:172 and 2:173 meets the same question in the word innama. Al-Qurtubi's first answer, which he gives to most people of knowledge, is time. The verse is Makkan, and nothing else had yet been forbidden. Then al-Ma'idah came down in Madinah with strangled and beaten animals, wine and more, and every later ban is joined to this verse as an addition from Allah. He later calls this the sound view.",
+            "bn": "কুরআন ও সুন্নাহয় আরও খাবার হারাম হয়েছে। তাহলে নবী ﷺ কীভাবে বলেন, শুধু এগুলোই পান? ২:১৭২ ও ২:১৭৩ আয়াতের আলোচনায় ইন্নামা শব্দ নিয়ে এই প্রশ্নই উঠেছে। কুরতুবীর প্রথম জবাব সময়ের হিসাব, আর তাঁর ভাষায় অধিকাংশ আলিমের মত এটাই। আয়াতটি মক্কী, তখনো অন্য কিছু হারাম হয়নি। পরে মদীনায় সূরা মায়িদা নামে, সঙ্গে আসে শ্বাসরোধে বা আঘাতে মরা পশু, মদ আর আরও কিছু জিনিসের নিষেধ। পরের প্রতিটি নিষেধ এই আয়াতের সঙ্গে যুক্ত হয় আল্লাহর পক্ষ থেকে বাড়তি বিধান হিসেবে। আলোচনার পরের দিকে কুরতুবী একেই সঠিক মত বলেন।"
+          },
+          {
+            "en": "Is such an addition abrogation? On the wider of his two readings, Ibn Kathir says, the later texts lift what this verse had implied; some call this naskh, but most later scholars do not, because all it lifts is an original permission. Al-Qurtubi also records, as something said, that the verse was abrogated by the hadith on fanged beasts of prey. A third answer takes the verse as standing, with nothing forbidden beyond what it names. That is reported from Ibn 'Abbas, Ibn 'Umar and 'A'ishah (RA), he says, and so is the opposite.",
+            "bn": "এই বাড়তি বিধানকে কি নাসখ, মানে রহিত করা বলা হবে? ইবন কাসীর বলেন, দুটি অর্থের মধ্যে ব্যাপকটা ধরলে, আয়াত থেকে যা বোঝা যাচ্ছিল, পরের দলিলগুলো তা তুলে নেয়। কেউ কেউ একে নাসখ বলেন, তবে পরবর্তী যুগের অধিকাংশ আলিম বলেন না, কারণ এতে কেবল মূল অনুমতিটুকু উঠে যায়। কুরতুবী 'বলা হয়েছে' শব্দে আরেকটা মতও আনেন: শিকারি দাঁতওয়ালা হিংস্র পশুর হাদীস দিয়ে আয়াতটি মানসূখ। তৃতীয় জবাব হলো, আয়াতটি বহাল, এতে যা আছে তার বাইরে কিছুই হারাম নয়। কুরতুবী জানান, এ মত ইবন আব্বাস, ইবন উমর ও আয়েশা (রাঃ) থেকে বর্ণিত, আবার তাঁদের থেকে এর উল্টোটাও বর্ণিত।"
+          },
+          {
+            "en": "Ibn al-'Arabi leaned to that third answer. Al-Qurtubi reports that he took the verse to be Madinan, sent down on the day of today I have perfected your religion for you (5:3), with nothing after it to abrogate it. Against this al-Qurtubi sets Ibn 'Abd al-Barr, who reports a consensus that the surah is Makkan except 6:151, 6:152 and 6:153. In another book, he adds, Ibn al-'Arabi pointed towards the first answer.",
+            "bn": "ইবনুল আরাবী ঝুঁকেছিলেন এই তৃতীয় জবাবের দিকে। কুরতুবী জানান, তিনি আয়াতটিকে মাদানী মনে করতেন। তাঁর মতে এটি নেমেছিল সেই দিন, যেদিন নামে 'আজ আমি তোমাদের জন্য তোমাদের দ্বীন পূর্ণ করে দিলাম' (৫:৩), আর এর পরে একে রহিত করার মতো কিছু নামেনি। এর বিপরীতে কুরতুবী রাখেন ইবন আবদুল বারের কথা। তিনি ইজমা বর্ণনা করেন যে ৬:১৫১, ৬:১৫২ ও ৬:১৫৩ ছাড়া গোটা সূরাটি মক্কী। কুরতুবী আরও দেখান, ইবনুল আরাবী নিজেই আরেক বইয়ে প্রথম জবাবের দিকে ইশারা করেছেন।"
+          },
+          {
+            "en": "The fourth answer narrows the question. Al-Qurtubi gives it as ash-Shafi'i's position: the verse replies to people who asked about particular things, as he relates from Sa'id ibn Jubayr. At-Tabari reads it along these lines, as speaking of the animals they claimed Allah had forbidden, and quotes Tawus and Mujahid tying it to what people ate and banned before Islam. The fifth looks at the moment: I do not find it now, though later revelation may forbid more. As-Sa'di reports that too. No choice is made here between the five.",
+            "bn": "চতুর্থ জবাব প্রশ্নটাকেই ছোট করে আনে। কুরতুবী একে শাফিঈর মত হিসেবে তুলে ধরেন: কিছু লোক নির্দিষ্ট কিছু জিনিস নিয়ে জানতে চেয়েছিল, আয়াত তাদের জবাব। শাফিঈ এটা বর্ণনা করেন সাঈদ ইবন জুবাইর থেকে। তাবারীর ব্যাখ্যাও এ ধারার। তাঁর কাছে কথাটা সেই পশুদের নিয়ে, যেগুলোকে তারা আল্লাহর হারাম বলে দাবি করত। তিনি তাউস ও মুজাহিদের কথাও আনেন, যাঁরা একে জুড়েছেন ইসলামের আগে মানুষ যা খেত আর যা হারাম বলত তার সঙ্গে। পঞ্চম জবাব তাকায় সময়ের দিকে: ওহী নামার এই মুহূর্তে আমি পাচ্ছি না, পরে ওহী এসে আরও কিছু হারাম করতে পারে। সা'দীও এমন কথা জানিয়েছেন। পাঁচটি জবাবই এখানে পাশাপাশি রইল, কোনোটা বেছে নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sunnah Beside the List",
+          "bn": "তালিকার পাশে সুন্নাহর কথা"
+        },
+        "p": [
+          {
+            "en": "Most scholars, al-Baghawi writes, do not confine prohibition to these things; the Sunnah has forbidden others that must be accepted. His first example comes through Muslim's chain, and Muslim's text reads: “Ibn 'Abbas reported that Allah's Messenger (ﷺ) prohibited the eating of all fanged beasts of prey, and all the birds having talons.” (Muslim 1934). The Muyassar likewise names these, domestic donkeys and dogs as forbidden later by the Sunnah. The hadith does not mention this verse; the commentators set the two together.",
+            "bn": "বাগাভী লেখেন, অধিকাংশ আলিম হারামকে এই কটা জিনিসে আটকে রাখেন না। সুন্নাহ আরও কিছু জিনিস হারাম করেছে, আর তা মেনে নেওয়া জরুরি। তাঁর প্রথম উদাহরণ এসেছে মুসলিমের সনদে। মুসলিমের বর্ণনাটি এই: “ইবন আব্বাস থেকে বর্ণিত, রাসূলুল্লাহ (ﷺ) শিকারি দাঁতওয়ালা সব হিংস্র পশু আর নখরওয়ালা সব পাখি খেতে নিষেধ করেছেন।” (মুসলিম ১৯৩৪)। মুয়াসসারও বলে, পরে সুন্নাহ দিয়ে হারাম সাব্যস্ত হয়েছে শিকারি দাঁতওয়ালা পশু, নখরওয়ালা পাখি, গৃহপালিত গাধা আর কুকুর। হাদীসে এ আয়াতের উল্লেখ নেই, দুটিকে পাশাপাশি এনেছেন তাফসীরকারেরাই।"
+          },
+          {
+            "en": "Ibn 'Abbas (RA) appears on the other side too. In al-Bukhari, 'Amr ibn Dinar asks about the claim that the Prophet ﷺ forbade donkey meat; Jabir ibn Zayd answers that al-Hakam ibn 'Amr used to say so in Basra, but Ibn 'Abbas did not accept it and recited this verse (Bukhari 5529). At-Tabari's report of 'A'ishah (RA) and the pot also has her see no harm in the meat of beasts of prey. Al-Qurtubi traces the dispute to this: a limit that looks plain, and hadith that came later.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর নাম অন্য দিকেও আসে। বুখারীতে আছে, আমর ইবন দীনার জানতে চান, লোকে তো বলে নবী ﷺ গাধার গোশত নিষেধ করেছেন। জাবির ইবন যায়দ জবাব দেন, বসরায় হাকাম ইবন আমর এমনটাই বলতেন, কিন্তু ইবন আব্বাস তা মেনে নেননি, তিনি এ আয়াত তিলাওয়াত করেন (বুখারী ৫৫২৯)। হাঁড়ির রক্ত নিয়ে আয়েশা (রাঃ)-এর যে বর্ণনা তাবারী এনেছেন, তাতে এও আছে যে হিংস্র পশুর গোশতে তিনি দোষ দেখতেন না। কুরতুবীর চোখে মতভেদের গোড়া এখানেই: আয়াতের সীমাটা স্পষ্ট মনে হয়, আর হাদীসগুলো এসেছে তার পরে।"
+          },
+          {
+            "en": "Abu Dawud records Ibn 'Abbas (RA) in his own words, not the Prophet's ﷺ: before Islam people ate some things and left others out of distaste; then Allah sent His Prophet and His Book, and what He allowed is lawful, what He forbade is forbidden, and what He was silent about is pardoned. Then he recited this verse (Abu Dawud 3800). Abu Dawud gives no grading there. How the texts apply to particular animals is where the schools differ; that question belongs with a qualified scholar.",
+            "bn": "আবু দাউদে ইবন আব্বাস (রাঃ)-এর আরেকটি কথা আছে। এটা তাঁর নিজের কথা, নবী ﷺ-এর নয়। তিনি বলেন, ইসলামের আগে মানুষ কিছু জিনিস খেত, আর কিছু জিনিস অরুচির কারণে ছেড়ে দিত। তারপর আল্লাহ তাঁর নবীকে পাঠালেন, কিতাব নাযিল করলেন। এখন তিনি যা হালাল করেছেন তা হালাল, যা হারাম করেছেন তা হারাম, আর যে বিষয়ে চুপ থেকেছেন তা মাফ। এই বলে তিনি আয়াতটি তিলাওয়াত করেন (আবু দাউদ ৩৮০০)। আবু দাউদ সেখানে কোনো মান উল্লেখ করেননি। নির্দিষ্ট কোনো পশুর বেলায় এসব দলিল কীভাবে খাটবে, তা নিয়ে মাযহাবগুলোর মত আলাদা। সে প্রশ্ন নিয়ে যোগ্য আলিমের কাছেই যাওয়া উচিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hunger Without Appetite",
+          "bn": "লোভে নয়, ক্ষুধার দায়ে"
+        },
+        "p": [
+          {
+            "en": "Then comes room for whoever is forced, ghayra baghin wa la 'adin. At-Tabari gives his sense of it: he eats from the necessity of hunger, not for enjoyment, and takes no more than keeps away the fear of death. Your Lord is Ghafur, covering the act by not punishing it, and Rahim, allowing it in need, though He could have withheld it. The older dispute over the wording is in the reflection on 2:172 and 2:173.",
+            "bn": "তারপর জায়গা রাখা হয় নিরুপায় মানুষের জন্য: গাইরা বাগিন ওয়ালা আদিন। তাবারী তাঁর কাছে এর যে অর্থ, তা বলে দেন। সে খায় ক্ষুধার দায়ে, মজা পেতে নয়। আর ততটুকুই খায়, যতটুকুতে প্রাণ হারানোর ভয় কাটে। আপনার রব গাফূর: শাস্তি না দিয়ে তিনি কাজটা ঢেকে দেন। তিনি রাহীম: দরকারের সময় এ অনুমতি দিয়েছেন, অথচ চাইলে আটকে রাখতে পারতেন। কথাটা নিয়ে পুরোনো মতভেদের বিবরণ আছে ২:১৭২ ও ২:১৭৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The same four foods stand in 2:173, 5:3 and 16:115. Right after the last comes a warning that fits the people of this surah: do not say, with the lies your tongues describe, this is lawful and this is forbidden (16:116). And in 10:15 the Prophet ﷺ is told to say that he follows only what is revealed to him. I do not find is spoken in that same voice.",
+            "bn": "এই চারটি খাবারের কথা ২:১৭৩, ৫:৩ ও ১৬:১১৫ আয়াতেও আছে। শেষেরটির ঠিক পরেই আসে এমন এক সতর্কবাণী, যা এ সূরার লোকদের সঙ্গে মিলে যায়: তোমাদের জিহ্বা যে মিথ্যা বলে বেড়ায়, তার জোরে বোলো না, এটা হালাল আর এটা হারাম (১৬:১১৬)। আর ১০:১৫ আয়াতে নবী ﷺ-কে বলতে বলা হয়, তাঁর কাছে যা ওহী করা হয় তিনি শুধু সেটারই অনুসরণ করেন। 'আমি পাই না' কথাটায় সেই কণ্ঠই শোনা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Looking Before Forbidding",
+          "bn": "নিষেধের আগে একটু খোঁজা"
+        },
+        "p": [
+          {
+            "en": "On what is forbidden, the Messenger of Allah ﷺ points to what reached him. We speak far more loosely: a dish is called haram because an aunt said so, a cup refused over something half remembered. Before the word leaves my mouth, have I found it, or only heard it? The scholars who differed over this list argued from verses and hadith. The rest of us can at least say whose view we are passing on.",
+            "bn": "কী হারাম, এ প্রশ্নে রাসূলুল্লাহ ﷺ দেখিয়ে দেন তাঁর কাছে কী এসেছে। আমরা অনেক ঢিলেঢালা কথা বলি। খালা বলেছিলেন, তাই কোনো তরকারি হারাম। আধো মনে থাকা কোনো কথার জোরে কেউ কাপটা ফিরিয়ে দেয়। শব্দটা মুখ থেকে বের হওয়ার আগে ভাবি, আমি কি এটা কোথাও পেয়েছি, নাকি শুধু শুনেছি? এই তালিকা নিয়ে যে আলিমরা ভিন্নমত করেছেন, তাঁরা আয়াত আর হাদীস থেকেই যুক্তি দিয়েছেন। আমরা বাকিরা অন্তত বলতে পারি কার মত শোনাচ্ছি।"
+          },
+          {
+            "en": "A supplication in the verse's own vocabulary, composed here and not narrated: O Allah, let me forbid only what You forbade, and never call Your gifts unclean out of my own taste. Keep what is foul far from me, and when need presses, keep me from wanting more than need. And a question: when the answer I want is not in the sources, can I say I do not find it, as he ﷺ was told to say?",
+            "bn": "আয়াতের শব্দ থেকেই একটা দুআ, এটা বর্ণিত নয়, এখানেই সাজানো: হে আল্লাহ, আপনি যা হারাম করেছেন আমি যেন শুধু তা-ই হারাম বলি, নিজের রুচির জোরে আপনার দানকে যেন কখনো নাপাক না বলি। নোংরা জিনিস থেকে আমাকে দূরে রাখুন। অভাব যখন চেপে ধরে, প্রয়োজনের বেশি চাওয়া থেকে আমাকে বাঁচান। আর একটা প্রশ্ন: যে জবাব চাইছি, দলিলে তা না থাকলে আমি কি বলতে পারি 'আমি পাই না', যেমনটা বলতে নবী ﷺ-কে শেখানো হয়েছিল?"
+          }
+        ]
+      }
+    ]
+  },
   "6:146": {
     "sections": [
       {
