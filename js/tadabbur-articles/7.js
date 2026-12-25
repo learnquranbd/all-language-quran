@@ -7051,6 +7051,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:73": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Shared Sentence",
+          "bn": "অভিন্ন বাক্যের পরে"
+        },
+        "p": [
+          {
+            "en": "Wa ila Thamuda akhahum Salihan: and to Thamud, their brother Salih. The first thirteen of the verse's thirty-four Arabic words match the opening of 7:65 except for the names: a people, their brother, and the call to worship Allah alone. The article on 7:65 reads that shared sentence and the word brother. As-Sa'di says here that Salih's call was of the same kind as the call of his brothers among the messengers: the command to worship Allah, and the statement that His servants have no god but Him.",
+            "bn": "ওয়া ইলা সামূদা আখাহুম সালিহা: আর সামূদের কাছে তাদের ভাই সালিহকে। আয়াতটিতে চৌত্রিশটি আরবি শব্দ। প্রথম তেরোটি ৭:৬৫ আয়াতের শুরুর সঙ্গে হুবহু মেলে, বদলেছে শুধু নাম। সেই একই ধারা: এক জাতি, তাদের ভাই, আর এক আল্লাহর ইবাদতের ডাক। এই অভিন্ন বাক্য আর 'ভাই' শব্দটির আলোচনা আছে ৭:৬৫ আয়াতের লেখায়। সা'দী এখানে বলেন, সালিহ (আঃ)-এর দাওয়াত ছিল তাঁর রাসূল ভাইদের দাওয়াতেরই মতো: আল্লাহর ইবাদতের আদেশ, আর এ কথা জানানো যে আল্লাহ ছাড়া বান্দাদের কোনো ইলাহ নেই।"
+          },
+          {
+            "en": "The other twenty-one words turn to Thamud's own case: a clear proof has come to you from your Lord, this is the she-camel of Allah, leave her, do not harm her. In this surah's openings the word for proof, bayyina, is absent from the words of Nuh (AS) in 7:59 and Hud (AS) in 7:65. Shu'ayb (AS) repeats the announcement in 7:85, but that verse names no particular sign. The commands about the camel return in 11:64 and are read there. Here the question is who these people were, how long they were called, and how they met their proof.",
+            "bn": "বাকি একুশটি শব্দ সামূদের নিজেদের ব্যাপার নিয়ে: তোমাদের রবের কাছ থেকে সুস্পষ্ট প্রমাণ এসেছে, এ আল্লাহর উটনী, তাকে ছেড়ে দাও, তার ক্ষতি কোরো না। এই সূরায় ৭:৫৯ আয়াতে নূহ (আঃ)-এর আর ৭:৬৫ আয়াতে হূদ (আঃ)-এর প্রথম কথায় প্রমাণ বোঝানো বাইয়্যিনা শব্দটি নেই। ৭:৮৫ আয়াতে শুআইব (আঃ) একই ঘোষণা আবার দেন, তবে সেখানে নির্দিষ্ট কোনো নিদর্শনের নাম নেই। উটনী নিয়ে নির্দেশগুলো ১১:৬৪ আয়াতে ফিরে এসেছে, আলোচনাও সেখানে। এই লেখার প্রশ্ন তার আগের অংশ নিয়ে: এরা কারা ছিল, কত দিন ধরে তাদের ডাকা হয়েছে, আর হাতে আসা প্রমাণকে তারা কীভাবে নিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name From Scanty Water",
+          "bn": "অল্প পানি থেকে নাম"
+        },
+        "p": [
+          {
+            "en": "The commentators treat Thamud as a man's name that became his tribe's. Al-Baghawi says the tribe is meant here, and quotes Abu 'Amr ibn al-'Ala': they were called Thamud for the scarcity of their water, thamad being a little water. Al-Qurtubi gives the same reason, and records a dispute. Abu Hatim said the name takes no tanwin because it is foreign. An-Nahhas called that a mistake, since the word is derived from thamad. At-Tabari explains the missing tanwin by the tribe: Thamud is the name of a tribe, as Bakr and Tamim are.",
+            "bn": "তাফসীরকারদের কাছে সামূদ মূলত একজন মানুষের নাম, পরে তা তাঁর গোত্রের নাম হয়ে গেছে। বাগাভী বলেন, এখানে গোত্রটাই উদ্দেশ্য। তিনি আবু আমর ইবনুল আলার কথা আনেন: পানি কম ছিল বলেই তাদের নাম সামূদ, কারণ আরবি ثَمَد (সামাদ) মানে অল্প পানি। কুরতুবীও একই কারণ দেন, আর একটা মতভেদও তুলে রাখেন। আবু হাতিম বলেছিলেন, নামটিতে তানবীন হয় না কারণ এটি অনারব শব্দ। নাহহাস একে ভুল বলেছেন, কারণ শব্দটি এসেছে ওই ثَمَد থেকেই। তাবারী তানবীন না থাকার কারণ দেখান গোত্র দিয়ে: বকর আর তামীম যেমন গোত্রের নাম, সামূদও তেমনি।"
+          },
+          {
+            "en": "How the reciters treat the name in other verses is taken up in the article on 41:17. Here something else deserves a pause, and it is a reader's remark, not a point made in the commentaries read here. If the name does come from scarce water, then a people named for how little water they had were tested through water. In 26:155 Salih tells them that the she-camel has her share of water and they have theirs, each on a known day. The test came through the very thing that, on this account, had given them their name.",
+            "bn": "অন্য আয়াতে কারীরা নামটি কীভাবে পড়েন, সে আলোচনা আছে ৪১:১৭ আয়াতের লেখায়। এখানে আরেকটা জিনিস একটু থেমে দেখার মতো। এটা পাঠকের নিজের ভাবনা, এখানে পড়া তাফসীরগুলোর কোনোটির কথা নয়। নামটা যদি সত্যিই পানির অভাব থেকে এসে থাকে, তবে অল্প পানির জন্য যাদের এই নাম, তাদের পরীক্ষাও এল পানি দিয়ে। ২৬:১৫৫ আয়াতে সালিহ (আঃ) তাদের বলেন, পানিতে উটনীর একটা পালা আছে, তাদেরও আছে, নির্ধারিত দিনে। এ হিসাবে যে জিনিস থেকে তাদের নাম, পরীক্ষাটাও এল সেই জিনিসের ভেতর দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forefathers in the Books",
+          "bn": "বইয়ে লেখা বংশধারা"
+        },
+        "p": [
+          {
+            "en": "On the man himself the books differ. At-Tabari makes Thamud a brother of Jadis, both of them sons of Ghathir son of Iram son of Sam son of Nuh (AS). Ibn Kathir, from the scholars of tafsir and genealogy, writes the father's name 'Athir, and al-Baghawi 'Abir. Al-Qurtubi also calls him the brother of Jadis, yet makes him a son of 'Ad son of Iram. Ma'arif al-Qur'an says only that 'Ad and Thamud were two men descended from the same grandfather. None of them cites the Prophet ﷺ for any of this, and nothing in the verse depends on it.",
+            "bn": "মানুষটিকে নিয়ে বইগুলোর কথা এক নয়। তাবারীর মতে সামূদ ছিলেন জাদীসের ভাই। দুজনেই গাসিরের ছেলে, গাসির ইরামের, ইরাম সামের, আর সাম নূহ (আঃ)-এর ছেলে। তাফসীর ও বংশবিদ্যার আলিমদের বরাতে ইবন কাসীর একই ধারা দেন, তবে বাবার নাম লেখেন আসির। বাগাভী লেখেন আবির। কুরতুবীও তাঁকে জাদীসের ভাই বলেন, কিন্তু বাবা হিসেবে দেখান আদকে, যিনি ইরামের ছেলে। মাআরিফুল কুরআন শুধু বলে, আদ ও সামূদ ছিলেন একই দাদার বংশের দুজন মানুষ। এসবের পক্ষে কেউই নবী ﷺ-এর কোনো বর্ণনা আনেননি, আর আয়াতের কোনো কথাও এর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "What they share is firmer. Every line goes back to Sam son of Nuh. Ibn Kathir counts them among the ancient Arabs who lived before Ibrahim (AS). Their homes were at al-Hijr, between the Hijaz and Sham, as far as Wadi al-Qura. Al-Qurtubi and al-Baghawi also carry Salih's own descent back to Thamud, with five names in between, some of them spelled differently in the two books. On that account he is their brother in the plainest sense: he and the people he is warning come from the same forefather.",
+            "bn": "যেখানে তাঁরা একমত, সে জায়গাটা বেশি শক্ত। সব ধারাই গিয়ে মেলে নূহ (আঃ)-এর ছেলে সামের কাছে। ইবন কাসীর তাদের গোনেন প্রাচীন আরবদের মধ্যে, ইবরাহীম (আঃ)-এরও আগের যুগের। তাদের বাস ছিল হিজরে, হিজায ও শামের মাঝখানে, ওয়াদিল কুরা পর্যন্ত। কুরতুবী ও বাগাভী সালিহ (আঃ)-এর নিজের বংশও সামূদ পর্যন্ত টেনে নেন। মাঝে আছে পাঁচটি নাম, যার কয়েকটির বানান দুই বইয়ে দুই রকম। সে হিসাবে তিনি একেবারে সোজা অর্থেই তাদের ভাই। যাদের তিনি সতর্ক করছেন, তারা আর তিনি একই পূর্বপুরুষের সন্তান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After 'Ad, Before Their Prophet",
+          "bn": "আদের পরে, নবীর আগে"
+        },
+        "p": [
+          {
+            "en": "How did they come to need a prophet? Ibn Ishaq, in at-Tabari, tells it in order. When Allah had destroyed 'Ad and their affair was over, Thamud lived on after them, were made successors in the land, settled in it and spread. Then they rebelled against Allah. When their corruption showed and they worshipped others besides Him, He sent Salih to them. Al-Qurtubi adds the condition they were in: they had ample means of living, and still they went against Allah's command, worshipped other than Him and spread corruption in the land.",
+            "bn": "তাদের কাছে নবী পাঠানোর দরকার হলো কেন? তাবারীর কিতাবে ইবন ইসহাক ঘটনাটা ধাপে ধাপে বলেন। আল্লাহ আদ জাতিকে ধ্বংস করলেন, তাদের পর্ব শেষ হলো। এরপর সামূদ বেঁচে থাকল, যমীনে তাদের উত্তরসূরি হলো, বসতি গড়ল, ছড়িয়ে পড়ল। তারপর তারা আল্লাহর অবাধ্য হলো। যখন তাদের ফাসাদ প্রকাশ পেল আর তারা আল্লাহকে ছেড়ে অন্যের ইবাদত শুরু করল, তখন তিনি সালিহ (আঃ)-কে পাঠালেন। কুরতুবী তাদের অবস্থাটাও জানান: রুজির কোনো অভাব ছিল না, তবু তারা আল্লাহর আদেশ অমান্য করল, অন্যের ইবাদত করল, যমীনে ফাসাদ ছড়াল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an dwells on the ground itself. Thamud, it says, inherited the mansions and lands of 'Ad, built their houses of luxury where their brethren had met destruction, and took up the same deeds. The end of 'Ad was recent history to them, but wealth and power, it remarks, have a pull of their own. That is Ma'arif's telling; 46:21 places 'Ad at al-Ahqaf, and the article on 69:4 gives both homelands. Salih's own reminder that they succeeded 'Ad is read at 7:74.",
+            "bn": "মাআরিফুল কুরআন থামে জায়গাটার উপরে। তার ভাষ্যে সামূদ পেয়েছিল আদ জাতির প্রাসাদ ও জমি। যেখানে তাদের জ্ঞাতিরা ধ্বংস হয়েছিল, সেখানেই তারা নিজেদের বিলাসের ঘর তুলল, আর ধরল সেই পুরোনো কাজগুলোই। আদের পরিণতি তাদের কাছে ছিল টাটকা ইতিহাস। কিন্তু সম্পদ আর ক্ষমতার নিজের একটা টান আছে, মন্তব্য করে মাআরিফ। এটা মাআরিফের বর্ণনা। ৪৬:২১ আয়াতে আদের জায়গা আল-আহকাফ, আর দুই জাতির বাসভূমির কথা আছে ৬৯:৪ আয়াতের লেখায়। তারা যে আদের উত্তরসূরি, সালিহ (আঃ)-এর মুখে সে কথার আলোচনা আছে ৭:৭৪ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Youth to Grey Hair",
+          "bn": "তরুণ বয়স থেকে পাকা চুল"
+        },
+        "p": [
+          {
+            "en": "Allah sent them a young man. Ibn Ishaq says so in at-Tabari, ghulaman shabban, and counts Salih among the best of them in lineage and standing. He called them to Allah hatta shamita wa kabira, until his hair turned grey and he grew old. Al-Qurtubi also has him calling until he greyed, and both give the result in the same few words: only a small number followed him, people held to be weak. Ma'arif al-Qur'an adds that even with the marks of old age on him he did not seem to give up.",
+            "bn": "আল্লাহ তাদের কাছে পাঠালেন এক তরুণকে। তাবারীর কিতাবে ইবন ইসহাকের শব্দ গুলামান শাব্বান, মানে অল্পবয়সী এক যুবক। বংশে ও মর্যাদায় তিনি ছিলেন তাদের সেরাদের একজন। তিনি তাদের আল্লাহর দিকে ডাকতে থাকলেন হাত্তা শামিতা ওয়া কাবিরা, যতদিন না চুলে পাক ধরল আর তিনি বুড়ো হলেন। কুরতুবীও বলেন, চুল পেকে যাওয়া পর্যন্ত তিনি ডেকে গেছেন। ফল দুজনেই বলেন প্রায় একই কথায়: অল্প কজন ছাড়া কেউ তাঁকে অনুসরণ করেনি, আর তারাও ছিল দুর্বল বলে গণ্য মানুষ। মাআরিফুল কুরআন যোগ করে, শরীরে বার্ধক্যের ছাপ পড়ার পরেও তাঁর মধ্যে হাল ছাড়ার লক্ষণ ছিল না।"
+          },
+          {
+            "en": "The verse gives his call a single sentence; the reports put a lifetime behind it. The detail stays a report, but its shape is familiar. In a general narration, not attached to this verse, the nations were shown to the Prophet ﷺ, and prophets passed by with one man, with two, with a small group, or with nobody at all (Sahih al-Bukhari 5752). The article on 56:40 tells it. A small following is no measure of the man who calls, nor of the truth he calls to.",
+            "bn": "আয়াত তাঁর দাওয়াতকে দিয়েছে একটি মাত্র বাক্য, আর বর্ণনাগুলো তার পেছনে রেখেছে গোটা একটা জীবন। খুঁটিনাটিটুকু বর্ণনা হিসেবেই থাকুক, তবে ছবিটা চেনা। একটি সাধারণ হাদীসে, যা এ আয়াতের সঙ্গে যুক্ত নয়, নবী ﷺ-এর সামনে উম্মতগুলোকে পেশ করা হয়েছিল। কোনো নবী যাচ্ছিলেন একজনকে নিয়ে, কেউ দুজনকে, কেউ ছোট একটি দল নিয়ে, আর কারও সঙ্গে কেউই ছিল না (সহীহ বুখারী ৫৭৫২)। হাদীসটির কথা আছে ৫৬:৪০ আয়াতের লেখায়। অনুসারী কম হলে যিনি ডাকছেন তাঁর মান কমে না, যে সত্যের দিকে ডাকছেন তারও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Proof Proved",
+          "bn": "প্রমাণটা কিসের প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "Why a she-camel? Because they had asked for her, says at-Tabari, as the account reached him. On their motive the tellings lean different ways. In Ibn Ishaq's, Salih had pressed them with his call and warnings, and they wanted a sign to confirm what he said. In Ma'arif's, they had lost patience and chose a demand they thought he could never meet, so that they would win. How she came out of the rock is told at 11:64 and 26:155.",
+            "bn": "উটনী কেন? তাবারীর কাছে যে বর্ণনা পৌঁছেছে, সে অনুযায়ী তারাই উটনী চেয়েছিল বলে। কেন চেয়েছিল, সে প্রশ্নে বর্ণনাগুলোর ঝোঁক আলাদা। ইবন ইসহাকের বর্ণনায় সালিহ (আঃ) বারবার ডেকে, বারবার সতর্ক করে তাদের চেপে ধরেছিলেন। তখন তারা এমন এক নিদর্শন চাইল, যা তাঁর কথার সত্যতা দেখাবে। মাআরিফের বর্ণনায় তারা ধৈর্য হারিয়ে এমন এক দাবি বেছে নিল, যা তাদের ধারণায় তিনি কখনো পূরণ করতে পারবেন না, আর জিত হবে তাদেরই। পাথর থেকে উটনী বেরিয়ে আসার কথা আছে ১১:৬৪ ও ২৬:১৫৫ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Al-Baghawi explains bayyina as an argument from your Lord for my truthfulness. At-Tabari has Salih say that his proof is this she-camel, which Allah brought out of the hill, and then add: you know that this is among the miracles whose like none can do except Allah. As-Sa'di calls it something that breaks the ordinary course of things, a heavenly sign beyond people's power, and says the next words, this is the she-camel of Allah, explain what the proof was.",
+            "bn": "বাগাভী বাইয়্যিনার অর্থ করেন এভাবে: আমি যে সত্যবাদী, তার পক্ষে তোমাদের রবের দেওয়া দলীল। তাবারীর ব্যাখ্যায় সালিহ (আঃ) বলছেন, আমার প্রমাণ এই উটনী, যাকে আল্লাহ এই টিলা থেকে বের করে এনেছেন। তোমরা তো জানো, এ এমন মুজিযা, যার মতো কিছু আল্লাহ ছাড়া কেউ করতে পারে না। সা'দী একে বলেন স্বাভাবিক নিয়ম ভাঙা ঘটনা, এক আসমানী নিদর্শন, যা মানুষের সাধ্যের বাইরে। তাঁর মতে পরের কথাটা, এ আল্লাহর উটনী, আসলে প্রমাণটা কী ছিল তারই ব্যাখ্যা।"
+          },
+          {
+            "en": "What was it proof of? At-Tabari names two things: that worship belongs to Allah alone, and that Salih is His messenger. The order of the verse keeps this in view. The call comes first, and the camel follows as evidence for a sentence already spoken. Nor does Salih claim her for himself. The proof is from your Lord, and in the Muyassar's paraphrase he says: I called on Allah in front of you, and He brought out for you from the rock a great she-camel, as you asked.",
+            "bn": "প্রমাণটা কিসের? তাবারী দুটি জিনিসের নাম নেন: ইবাদত শুধু আল্লাহর পাওনা, আর সালিহ (আঃ) তাঁর রাসূল। আয়াতের ক্রমটাও সে কথাই মনে রাখায়। আগে ডাক, তারপর উটনী, যেন আগে বলা কথাটার পক্ষে সাক্ষ্য। সালিহ (আঃ) উটনীকে নিজের কৃতিত্ব বলেও দাবি করেন না। প্রমাণ এসেছে তোমাদের রবের কাছ থেকে। মুয়াসসারের ভাষ্যে তিনি বলছেন: তোমাদের সামনেই আমি আল্লাহকে ডেকেছি, আর তোমরা যেমন চেয়েছিলে, তিনি পাথর থেকে তোমাদের জন্য বের করে দিয়েছেন বিরাট এক উটনী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Nobles Who Almost Believed",
+          "bn": "প্রায় ঈমান আনা নেতারা"
+        },
+        "p": [
+          {
+            "en": "This part is a report, not the Qur'an's words: Ibn Ishaq's, in at-Tabari, retold by Ibn Kathir. When the she-camel stood before them, Jundu' ibn 'Amr, the chief of Thamud, believed, with those who were with him. The other nobles wanted to believe as well, but three of their own held them back, one of them the man who kept their idols. Jundu' had a cousin, Shihab ibn Khalifa, himself among the best of their nobles. He too meant to accept. They forbade him, and he obeyed them.",
+            "bn": "এবার যা আসছে তা একটি বর্ণনা, কুরআনের কথা নয়। তাবারীর কিতাবে এটি এনেছেন ইবন ইসহাক, ইবন কাসীরও তা আবার বলেছেন। উটনী যখন সামনে এসে দাঁড়াল, সামূদের প্রধান জুন্দু ইবন আমর ঈমান আনলেন, সঙ্গে তাঁর লোকেরাও। বাকি নেতারাও ঈমান আনতে চেয়েছিল। কিন্তু নিজেদেরই তিনজন তাদের ঠেকিয়ে দিল, যাদের একজন ছিল তাদের মূর্তির রক্ষক। জুন্দুর এক চাচাতো ভাই ছিলেন, শিহাব ইবন খালীফা, নেতাদের মধ্যে সেরাদের একজন। তিনিও ঈমান আনতে চেয়েছিলেন। ওরা তাঁকে নিষেধ করল, আর তিনি ওদের কথাই মেনে নিলেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an tells it in much the same way: some believed at once, the rest were ready to, and a few chiefs, the real promoters of idol worship, talked them out of it. As-Suddi, in at-Tabari, tells the response differently. They all acknowledged the she-camel, he says, but in hypocrisy and to protect themselves, and he links it to 41:17, where Thamud preferred blindness to guidance. In one telling nobles are turned back at the door; in the other a whole people says yes without meaning it. None of these accounts is traced to the Prophet ﷺ in the commentaries read here.",
+            "bn": "মাআরিফুল কুরআনও ঘটনাটা অনেকটা এভাবেই বলে: কেউ কেউ সঙ্গে সঙ্গে ঈমান আনল, বাকিরাও আনতে যাচ্ছিল, কিন্তু মূর্তিপূজার আসল পৃষ্ঠপোষক কয়েকজন সর্দার তাদের বুঝিয়ে ফিরিয়ে দিল। তাবারীর কিতাবে সুদ্দীর বর্ণনা অন্য রকম। তাঁর মতে উটনীকে সবাই স্বীকার করেছিল, তবে সেটা ছিল মুনাফিকি, নিজেদের বাঁচানোর জন্য। তিনি একে মেলান ৪১:১৭ আয়াতের সঙ্গে, যেখানে সামূদ হিদায়াতের চেয়ে অন্ধত্বকেই পছন্দ করল। একটি বর্ণনায় নেতারা দরজা থেকে ফিরে যায়। অন্যটিতে গোটা জাতি মুখে হ্যাঁ বলে, মনে নয়। এখানে পড়া তাফসীরগুলোতে এসব বর্ণনার কোনোটিই নবী ﷺ পর্যন্ত পৌঁছানো নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Warning Spoken From Worry",
+          "bn": "উদ্বেগ থেকে বলা সতর্কবাণী"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an sets the command about the camel after that refusal. Thamud had pledged to believe if their demand was met, and then broke the pledge. Salih, it says, was concerned that punishment might fall on them for it, and out of feeling for them he told them not to harm her, so that they might stay safe. Read this way, do not touch her with harm is less a threat than a fence, put up by a man who still wanted to save them.",
+            "bn": "মাআরিফুল কুরআনের বর্ণনায় উটনী নিয়ে নির্দেশটা আসে ওই প্রত্যাখ্যানের পরে। সামূদ কথা দিয়েছিল, দাবি পূরণ হলে ঈমান আনবে। তারপর সে কথা ভাঙল। মাআরিফ বলে, সালিহ (আঃ)-এর ভয় হলো, এর জন্য তাদের উপর আযাব আসতে পারে। তাদের প্রতি মমতা থেকেই তিনি বললেন উটনীর ক্ষতি না করতে, যেন তারা নিরাপদ থাকে। এভাবে পড়লে 'মন্দ উদ্দেশ্যে তাকে স্পর্শ কোরো না' কথাটা যত না হুমকি, তার চেয়ে বেশি একটা বেড়া। তখনো তাদের বাঁচাতে চেয়েই তিনি সেটা তুলে দিলেন।"
+          },
+          {
+            "en": "Nor did the fence ask much of them. Al-Qurtubi and as-Sa'di say on this verse that her upkeep was no burden on them, a point read more fully at 11:64. Ma'arif al-Qur'an finds the reason in the words fi ardi llah, in Allah's earth. What she would eat and drink was not owned by them, it says: the earth belongs to Allah, and He made what grows on it, so she was to be left free in its natural pastures. The turns at the water are told at 26:155. The warning did not ask for their property. It asked them to leave Allah's alone.",
+            "bn": "এই বেড়া তাদের কাছে খুব বেশি কিছু চায়ওনি। এ আয়াতের ব্যাখ্যায় কুরতুবী ও সা'দী বলেন, উটনীর ভরণপোষণের ভার তাদের উপর ছিল না। কথাটার আরও আলোচনা আছে ১১:৬৪ আয়াতের লেখায়। মাআরিফুল কুরআন কারণটা দেখে ফী আরদিল্লাহ কথাটিতে, মানে আল্লাহর যমীনে। মাআরিফের কথায়, উটনী যা খাবে আর যা পান করবে, তার মালিক তারা ছিল না। যমীন আল্লাহর, তাতে যা জন্মায় তারও স্রষ্টা তিনি। তাই খোলা চারণভূমিতে তাকে নিজের মতো চরতে দিতে হবে। পানির পালার কথা আছে ২৬:১৫৫ আয়াতের লেখায়। এ সতর্কবাণী তাদের সম্পদ চায়নি। চেয়েছে শুধু এটুকু, আল্লাহর জিনিসে যেন তারা হাত না দেয়।"
+          },
+          {
+            "en": "No commentary read here attaches a sound hadith to this verse's words. Ibn Kathir gathers narrations about the march past al-Hijr, covered at 7:74 and 11:67. He relays another from Ahmad, through Abu Kabsha al-Anmari, about travellers who marvelled at the people of those ruins, and says none of the Sunan compilers recorded it; it is only mentioned here. The verse describes a people of the past. It puts no curse on any living community or place, and licenses nothing against anyone alive today.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের শব্দের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। ইবন কাসীর হিজরের পাশ দিয়ে যাওয়ার বর্ণনাগুলো জড়ো করেছেন, সেগুলো আছে ৭:৭৪ ও ১১:৬৭ আয়াতের লেখায়। আহমাদ থেকে আবু কাবশা আনমারীর সূত্রে তিনি আরেকটি বর্ণনা আনেন, সেই ধ্বংসস্তূপের বাসিন্দাদের কথা ভেবে অবাক হওয়া মুসাফিরদের প্রসঙ্গে। তিনি নিজেই জানান, সুনান সংকলকদের কেউ তা আনেননি। তাই এখানে শুধু উল্লেখটুকু থাকল। আয়াতটি বলছে অতীতের এক জাতির কথা। জীবিত কোনো সম্প্রদায় বা কোনো জায়গার উপর এতে অভিশাপ নেই, আজকের কারও বিরুদ্ধে কিছু করার অনুমতিও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Others Answer for You",
+          "bn": "অন্যের মুখে জবাব দেওয়ার আগে"
+        },
+        "p": [
+          {
+            "en": "If it happened as told, Shihab's story is very ordinary. He was not short of evidence. The sign was in front of him and the yes was nearly out, and then others forbade it. Many good decisions end there. I mean to start praying again, to return what is not mine, to make peace with my brother, and someone whose regard I value raises an eyebrow. A clear proof has come to you, says the verse. Nobody else can do the answering.",
+            "bn": "ঘটনা যদি বর্ণনার মতোই হয়ে থাকে, তবে শিহাবের গল্পটা খুবই চেনা এক গল্প। তাঁর প্রমাণের অভাব ছিল না। নিদর্শন চোখের সামনে, হ্যাঁ কথাটা প্রায় মুখে এসে গেছে। ঠিক তখনই অন্যরা নিষেধ করল। কত ভালো সিদ্ধান্ত এখানেই থেমে যায়। ভাবি আবার নামাজ ধরব, যা আমার নয় তা ফিরিয়ে দেব, ভাইয়ের সঙ্গে মিটমাট করব। তারপর যার চোখে ভালো থাকতে চাই, সে একটু ভ্রু কুঁচকায়। আয়াত বলছে, তোমাদের কাছে সুস্পষ্ট প্রমাণ এসে গেছে। সে প্রমাণের জবাব আমার হয়ে আর কেউ দিতে পারে না।"
+          },
+          {
+            "en": "If you have spent years calling someone to good, a child, a friend, a whole family, the report of Salih's grey hair is company. The sentence he carried did not change, and at the end he still cared enough to warn. A supplication in this verse's own vocabulary, not a wording from the Sunnah: O Allah, when Your proof has come to me, do not let me hand my answer to others, and let me call with patience and warn with love.",
+            "bn": "আপনি যদি বছরের পর বছর কাউকে ভালোর দিকে ডেকে থাকেন, সন্তানকে, বন্ধুকে, গোটা পরিবারকে, তবে সালিহ (আঃ)-এর চুল পাকার বর্ণনাটা আপনার সঙ্গী হতে পারে। তাঁর মুখের বাক্যটা বদলায়নি, আর শেষেও সতর্ক করার মতো মমতা তাঁর ছিল। এ আয়াতের শব্দ থেকেই একটা দু'আ, সুন্নাহর কোনো বর্ণিত দু'আ নয়: হে আল্লাহ, আপনার প্রমাণ যখন আমার কাছে এসে যায়, আমার জবাবটা যেন অন্যের হাতে তুলে না দিই। আমাকে ধৈর্য নিয়ে ডাকার আর ভালোবাসা নিয়ে সতর্ক করার তাওফীক দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "7:74": {
     "sections": [
       {

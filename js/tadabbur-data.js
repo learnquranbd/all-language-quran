@@ -61293,6 +61293,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Deception lowers you gently, with a show of goodwill; test every kind-sounding offer against what Allah has already told you, and answer quickly when He reminds you.",
     "lessonBn": "ধোঁকা মানুষকে নামায় আস্তে আস্তে, শুভকামনার মুখোশ পরে। তাই মিষ্টি শোনানো প্রতিটি প্রস্তাব আল্লাহর বলা কথার সঙ্গে মিলিয়ে দেখুন, আর তিনি মনে করিয়ে দিলে দ্রুত সাড়া দিন।"
+  },
+  "7:73": {
+    "reflectionEn": "Look at the order in which Salih (AS) speaks. First the call: worship Allah, you have no deity other than Him. Then the proof: clear evidence has come to you from your Lord. Then the danger, named before any harm is done. The she-camel is not the message. She is there so that the message can be believed, and the warning is there so that nobody walks into ruin unawares. I often want it the other way round, to be amazed first and obedient later, and I hear a warning as an insult. Yet the call was true before the sign came, and whoever shows me where the edge is has done me a kindness. What has been clear to me for years and is still waiting for my answer?",
+    "reflectionBn": "সালিহ (আঃ) কোন কথার পর কোন কথা বলছেন, খেয়াল করুন। প্রথমে ডাক: আল্লাহর ইবাদত করো, তিনি ছাড়া তোমাদের কোনো ইলাহ নেই। তারপর প্রমাণ: তোমাদের রবের কাছ থেকে তোমাদের কাছে সুস্পষ্ট প্রমাণ এসে গেছে। তারপর বিপদের কথা, কেউ কোনো ক্ষতি করার আগেই। উটনীটি নিজে মূল বার্তা নয়। সে এসেছে যেন বার্তাটা বিশ্বাস করা যায়, আর সতর্কবাণী এসেছে যেন না জেনে কেউ ধ্বংসের দিকে পা না বাড়ায়। আমি অনেক সময় উল্টোটা চাই। আগে অবাক হব, পরে মানব। আর সতর্ক করলে মনে করি অপমান করা হলো। অথচ নিদর্শন আসার আগেও ডাকটা সত্যই ছিল। আর খাদের কিনারা কোথায়, যে দেখিয়ে দেয় সে তো আমার উপকারই করে। বছরের পর বছর ধরে কোন কথাটা আমার কাছে পরিষ্কার, অথচ এখনো আমার জবাবের অপেক্ষায়?",
+    "pointsEn": [
+      "Which truth has been plain to me for a long time, and what exactly am I still waiting for before I act on it?",
+      "Do I look for things that amaze me in religion more than I look for what they are meant to lead me to?",
+      "Who warned me about something this year, and did I hear care in it or only criticism?",
+      "When I warn someone I love, do I speak before the harm is done, or only afterwards to say that I was right?",
+      "If the people whose approval I value turned away from something true, would I still say yes to it?"
+    ],
+    "pointsBn": [
+      "কোন সত্যটা বহুদিন ধরে আমার কাছে পরিষ্কার? সেটা মেনে চলার আগে আমি ঠিক কিসের অপেক্ষা করছি?",
+      "দ্বীনের ভেতরে আমি কি শুধু অবাক হওয়ার মতো জিনিস খুঁজি, নাকি সেগুলো আমাকে যেদিকে নিতে চায় সেদিকেও তাকাই?",
+      "এ বছর কে আমাকে কোনো ব্যাপারে সতর্ক করেছে? তার কথায় আমি কি মমতা শুনেছি, নাকি শুধু সমালোচনা?",
+      "ভালোবাসার মানুষকে আমি কি ক্ষতি হওয়ার আগে সাবধান করি, নাকি ক্ষতি হয়ে গেলে বলি, আমি তো বলেছিলাম?",
+      "যাদের চোখে ভালো থাকতে চাই, তারা যদি কোনো সত্য থেকে মুখ ফিরিয়ে নেয়, আমি কি তবু তাতে হ্যাঁ বলব?"
+    ],
+    "lessonEn": "A proof is given to bring you to the One it points to, and a warning is given to keep you from harm; answer both while there is still time.",
+    "lessonBn": "প্রমাণ আসে আপনাকে তাঁর কাছে নিয়ে যেতে, যাঁর দিকে সে ইশারা করে। আর সতর্কবাণী আসে আপনাকে ক্ষতি থেকে বাঁচাতে। সময় থাকতেই দুটোর জবাব দিন।"
   }
 };
 
