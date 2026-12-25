@@ -66847,6 +66847,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before asking for a new sign, answer the one already given: open the Qur'an that has reached you, and act on what you have understood of it.",
     "lessonBn": "নতুন নিদর্শন চাওয়ার আগে যা এসে গেছে তাতে সাড়া দিন: যে কুরআন আপনার কাছে পৌঁছেছে তা খুলুন, আর যতটুকু বুঝেছেন সে অনুযায়ী আমল করুন।"
+  },
+  "20:58": {
+    "reflectionEn": "He has just called a sign from Allah magic, and now he promises magic like it. Yet listen to the terms he offers: set a meeting between us, one that neither we nor you will break, in a place that is even for both. A man who had already made up his mind still spoke of even ground and a kept word. The fairness did not make his claim true, and it did the truth no harm. I take two things from that. I owe fair terms even to someone I am sure is wrong: an equal distance, an open view, a promise I will not bend. And I can arrange everything fairly and still be wrong, if I named the thing before I looked at it.",
+    "reflectionBn": "একটু আগেই সে আল্লাহর নিদর্শনকে যাদু বলেছে, এখন বলছে তার মতোই যাদু আনবে। অথচ শর্তগুলো শুনুন: আমাদের মাঝে একটা সাক্ষাৎ ঠিক করো, যা আমরাও ভাঙব না, তুমিও না, আর জায়গাটা হোক দুই পক্ষের জন্য সমান। যে লোক মন আগেই ঠিক করে ফেলেছে, সেও সমান মাটি আর কথা রাখার কথা বলল। তাতে তার দাবি সত্য হয়ে যায়নি, সত্যেরও কোনো ক্ষতি হয়নি। এখান থেকে আমি দুটো কথা নিই। যাকে ভুল বলে আমি নিশ্চিত, তার সঙ্গেও ন্যায্য শর্তে বসা আমার দায়িত্ব: সমান দূরত্ব, খোলা চোখে দেখার সুযোগ, আর এমন কথা যা আমি বাঁকাব না। আবার সব আয়োজন ন্যায্য করেও আমি ভুল হতে পারি, যদি দেখার আগেই জিনিসটার নাম দিয়ে ফেলি।",
+    "pointsEn": [
+      "What have I given a name to lately before I had looked at it properly?",
+      "When I suggest where and when to settle a disagreement, whose road is longer, mine or the other person's?",
+      "Is there a promise I treat as lighter because I made it to someone I do not like?",
+      "In my last dispute, could both of us see the same facts, or did I keep something back?",
+      "If fair terms led to an answer I did not want, would I accept it?"
+    ],
+    "pointsBn": [
+      "ইদানীং কোন জিনিসকে আমি ভালো করে দেখার আগেই একটা নাম দিয়ে ফেলেছি?",
+      "কোনো বিরোধ মেটাতে কোথায় আর কখন বসব, তা যখন আমি ঠিক করি, পথটা কার জন্য লম্বা হয়: আমার, নাকি অন্যজনের?",
+      "এমন কোনো ওয়াদা কি আছে, যাকে আমি হালকা করে দেখি শুধু এ জন্য যে তা অপছন্দের কাউকে দিয়েছিলাম?",
+      "শেষ যে বিরোধে জড়িয়েছি, সেখানে দুজনেই কি একই তথ্য দেখতে পাচ্ছিলাম, নাকি কিছু একটা আমি চেপে রেখেছিলাম?",
+      "ন্যায্য শর্তে বসে যদি এমন উত্তর আসে যা আমি চাইনি, আমি কি তা মেনে নেব?"
+    ],
+    "lessonEn": "Offer fair terms and keep your word even with those you oppose, but never mistake a fair arrangement for a true claim; look honestly at a thing before you name it.",
+    "lessonBn": "যার সঙ্গে বিরোধ, তার সঙ্গেও ন্যায্য শর্তে বসুন আর কথা রাখুন। তবে আয়োজন ন্যায্য হলেই দাবি সত্য হয় না, তাই নাম দেওয়ার আগে জিনিসটাকে সৎ চোখে দেখুন।"
   }
 };
 

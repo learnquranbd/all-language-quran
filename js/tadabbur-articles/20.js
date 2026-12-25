@@ -4415,6 +4415,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:58": {
+    "sections": [
+      {
+        "h": {
+          "en": "Magic Promised in Return",
+          "bn": "পাল্টা যাদুর প্রতিশ্রুতি"
+        },
+        "p": [
+          {
+            "en": "Fa-la-na'tiyannaka bi-sihrin mithlihi: then we will surely bring you magic like it. The speaker is still Pharaoh, and he is still speaking to Musa (AS). In 20:57 he asked whether Musa had come to drive them out of their land with his magic. In 20:58 the question has hardened into a plan. He makes a promise, asks for a meeting, adds a condition that binds both sides, and describes the place he wants. The whole verse is his speech, fourteen words in Arabic, and the Qur'an reports it here without comment.",
+            "bn": "ফালানা'তিয়ান্নাকা বিসিহরিম মিসলিহি: তাহলে আমরাও তোমার সামনে এর মতোই যাদু আনব, অবশ্যই আনব। কথা বলছে এখনো ফেরাউন, আর শুনছেন মূসা (আঃ)। ২০:৫৭ আয়াতে সে জিজ্ঞেস করেছিল, মূসা কি তাঁর যাদু দিয়ে তাদের দেশছাড়া করতে এসেছেন। ২০:৫৮ আয়াতে প্রশ্নটা শক্ত হয়ে পরিকল্পনায় দাঁড়াল। সে প্রতিশ্রুতি দিল, সাক্ষাৎ চাইল, এমন শর্ত জুড়ল যা দুই পক্ষকেই বাঁধে, আর কেমন জায়গা চায় সেটাও বলে দিল। গোটা আয়াতটাই তার কথা, আরবিতে চৌদ্দটি শব্দ, আর কুরআন এখানে তা তুলে ধরেছে কোনো মন্তব্য ছাড়াই।"
+          },
+          {
+            "en": "The reflection on 20:56 looks at how a sign shown by Allah came to be called magic, and the reflections on 7:111 and 26:36 follow the counsel of the chiefs, so neither is retold here. This verse has ground of its own. Here the terms are laid down: what will be brought, who will be bound, and where the two sides will stand. The commentaries spend most of their words on the last of these, and above all on one short word at the very end, suwan.",
+            "bn": "আল্লাহর দেখানো নিদর্শন কীভাবে যাদু নাম পেল, সে কথা আছে ২০:৫৬-এর আলোচনায়। আর ৭:১১১ ও ২৬:৩৬-এর আলোচনায় আছে সভাসদদের পরামর্শের কথা। তাই এখানে সেগুলো আবার বলা হলো না। এ আয়াতের নিজের একটা জায়গা আছে। শর্তগুলো ঠিক হচ্ছে এখানেই: কী আনা হবে, কে কে কথায় বাঁধা থাকবে, আর দুই পক্ষ দাঁড়াবে কোথায়। তাফসীরগুলো সবচেয়ে বেশি কথা খরচ করেছে শেষেরটি নিয়ে, বিশেষ করে একেবারে শেষের ছোট্ট একটি শব্দ নিয়ে: সুওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Likeness Was Meant to Do",
+          "bn": "একই রকম যাদু, কী উদ্দেশ্যে"
+        },
+        "p": [
+          {
+            "en": "Why bring something like it? The commentators hear different aims in his words. Al-Qurtubi paraphrases: we will oppose you with the like of what you have brought, so that it becomes clear to people that what you came with is not from Allah. On that reading the onlookers matter more than Musa (AS). If the act can be matched, the claim behind it falls, or so the king reckons. Ibn Kathir hears a warning to Musa himself: we have magic like your magic, so do not let what you are in deceive you.",
+            "bn": "একই রকম কিছু আনতে হবে কেন? তাফসীরকারেরা তার কথায় আলাদা আলাদা উদ্দেশ্য শুনেছেন। কুরতুবী কথাটা খুলে বলেন এভাবে: তুমি যা এনেছ, আমরা তারই মতো কিছু দিয়ে তোমার মোকাবিলা করব, যাতে মানুষের কাছে পরিষ্কার হয়ে যায়, তোমার আনা জিনিস আল্লাহর কাছ থেকে নয়। এ পাঠে মূসা (আঃ)-এর চেয়ে দর্শকই বড়। কাজটার জোড়া দেখানো গেলে তার পেছনের দাবিও পড়ে যাবে, রাজার হিসাব এমনই। ইবন কাসীর শোনেন খোদ মূসাকে দেওয়া হুঁশিয়ারি: তোমার যাদুর মতো যাদু আমাদের কাছেও আছে, কাজেই তুমি যে অবস্থায় আছ তা যেন তোমাকে ধোঁকায় না ফেলে।"
+          },
+          {
+            "en": "At-Tabari hears a contest: let us bring magic like what you brought, and see which of us overcomes the other. Al-Muyassar keeps to the bare sense, magic like your magic. These aims can stand together, and no commentator sets his own against the others. One word runs through them all: mithlihi, like it. Pharaoh gives no reason in this verse for calling the sign magic; he simply says that it has an equal. The equal is promised, not shown. What came of it is told from 20:66 to 20:70, and the reflections there take it up.",
+            "bn": "তাবারী শোনেন প্রতিযোগিতার ডাক: তুমি যেমন যাদু এনেছ আমরাও তেমন আনি, তারপর দেখি কে কার উপর জয়ী হয়। মুয়াসসার শুধু সরল অর্থটুকু দেয়, তোমার যাদুর মতো যাদু। উদ্দেশ্যগুলো পাশাপাশি থাকতে পারে, কোনো তাফসীরকার নিজেরটাকে অন্যটার বিপক্ষে দাঁড় করাননি। সবার পাঠেই একটা শব্দ রয়ে গেছে: মিসলিহি, এর মতো। নিদর্শনকে যাদু কেন বলছে, ফেরাউন এ আয়াতে তার কোনো কারণ দেয় না। সে শুধু বলে, এর জোড়া আছে। জোড়াটা তখনো প্রতিশ্রুতি, দেখানো জিনিস নয়। তার পরিণতি কী হলো, তা আছে ২০:৬৬ থেকে ২০:৭০ আয়াতে, আলোচনাও সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Promise, Place or Time",
+          "bn": "ওয়াদা, জায়গা, নাকি সময়"
+        },
+        "p": [
+          {
+            "en": "Fa-j'al baynana wa baynaka maw'idan: so make between us and you an appointment. What exactly is he asking for? Al-Qurtubi sets out three answers. Maw'id may be the promise itself. Or it may name the place that is promised, as in 15:43, where Hell is the promised place for all who follow Iblis. Or it may name the time that is promised, as in 11:81, where the appointed time of the people of Lut (AS) is the morning. So the sense, he writes, is: set for us a known day, or a known place.",
+            "bn": "ফাজ'আল বাইনানা ওয়া বাইনাকা মাও'ইদান: কাজেই আমাদের ও তোমার মাঝে একটা মাও'ইদ ঠিক করো। সে আসলে চাইছে কী? কুরতুবী তিনটি উত্তর সাজিয়ে দেন। মাও'ইদ হতে পারে ওয়াদাটাই। হতে পারে ওয়াদা করা জায়গার নাম, যেমন ১৫:৪৩ আয়াতে, যেখানে ইবলীসের অনুসারী সবার জন্য জাহান্নাম হলো প্রতিশ্রুত জায়গা। আবার হতে পারে ওয়াদার সময়ের নাম, যেমন ১১:৮১ আয়াতে, যেখানে লূত (আঃ)-এর কওমের নির্ধারিত সময় হলো সকাল। তাই তিনি লেখেন, অর্থ দাঁড়ায়: আমাদের জন্য একটা জানা দিন, কিংবা একটা চেনা জায়গা ঠিক করো।"
+          },
+          {
+            "en": "Al-Qurtubi quotes al-Qushayri, who finds the first more apparent, because the verse goes on to say we will not break it, and to break is to promise a thing and not carry it out. Al-Baghawi reads a term and a fixed time. Ibn Kathir reads a day on which both sides meet, in a set place and at a set time. Al-Qurtubi also cites al-Jawhari, who allows the word all three senses. The question is left here where they leave it. On any reading, something definite was being fixed, and both sides would have to keep it.",
+            "bn": "কুরতুবী এখানে কুশাইরীর কথা আনেন। তাঁর কাছে প্রথম অর্থটাই বেশি স্পষ্ট, কারণ আয়াতে এর পরেই আছে, আমরা তা ভাঙব না। আর ভাঙা মানে কোনো কিছুর ওয়াদা করে তা পূরণ না করা। বাগাভী বোঝেন একটা মেয়াদ আর বাঁধা সময়। ইবন কাসীর বোঝেন এমন এক দিন, যেদিন দুই পক্ষ মিলিত হবে নির্দিষ্ট জায়গায়, নির্দিষ্ট সময়ে। কুরতুবী জাওহারীর কথাও আনেন, যাঁর মতে শব্দটি তিনটি অর্থেই চলে। তাঁরা প্রশ্নটা যেখানে রেখেছেন, এখানেও তা সেখানেই রইল। তবে যে অর্থই নিন, নির্দিষ্ট কিছু একটা ঠিক হচ্ছিল, আর দুই পক্ষকেই তা রাখতে হতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither We Nor You",
+          "bn": "আমরাও না, তুমিও না"
+        },
+        "p": [
+          {
+            "en": "La nukhlifuhu nahnu wa la anta: which we will not fail to keep, nor will you. The pledge runs in both directions, and Pharaoh names his own side first. Al-Muyassar repeats the balance: a set appointment that we will not break and you will not break. At-Tabari has him speak of an appointment we will not overstep, set so that the magic can be brought and the winner seen. As-Sa'di hears a request for time as well: give us respite, he has Pharaoh say, and set an appointment for us. What he did with that respite belongs to 20:60.",
+            "bn": "লা নুখলিফুহু নাহনু ওয়া লা আনতা: যা আমরা ভাঙব না, তুমিও না। অঙ্গীকারটা দুদিকেই চলে, আর ফেরাউন আগে বলে নিজের পক্ষের কথা। মুয়াসসার এই সমতা ধরে রাখে: নির্দিষ্ট এক সাক্ষাৎ, যা আমরাও ভাঙব না, তুমিও ভাঙবে না। তাবারীর ভাষ্যে সে বলে এমন এক ওয়াদার কথা, যার সীমা আমরা পার হব না, যাতে সেই যাদু আনা যায় আর দেখা যায় কে জেতে। সা'দী এর মধ্যে সময় চাওয়াও শোনেন। তাঁর ভাষ্যে ফেরাউন বলে, আমাদের অবকাশ দাও, আর আমাদের জন্য একটা সাক্ষাৎ ঠিক করো। সে অবকাশে সে কী করল, তা ২০:৬০ আয়াতের কথা।"
+          },
+          {
+            "en": "A reader may expect a hadith here about keeping one's word. None of the commentaries read for this verse attaches one to it, and none gives an occasion of revelation, so none is brought in. Al-Qurtubi cites a single report in passing, and only for the meaning of a word: it concerns the middle nation of 2:143, as evidence that what is in the middle can be called just. The reflection on 2:143 and 2:144 treats that verse. Here the text itself is enough. A promise was named, and both sides were put under it.",
+            "bn": "ওয়াদা রাখা নিয়ে এখানে একটা হাদীস আশা করা স্বাভাবিক। তবে এ আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এর সঙ্গে হাদীস জুড়ে দেয়নি, নাযিলের কোনো প্রেক্ষাপটও বলেনি। তাই এখানেও কিছু আনা হলো না। কুরতুবী কথার ফাঁকে একটিমাত্র বর্ণনা উল্লেখ করেন, তাও শুধু একটা শব্দের অর্থ বোঝাতে। সেটি ২:১৪৩ আয়াতের মধ্যপন্থী উম্মাহ নিয়ে, এ কথার প্রমাণ হিসেবে যে মাঝখানের জিনিসকে ন্যায্যও বলা যায়। সে আয়াতের কথা আছে ২:১৪৩ ও ২:১৪৪-এর আলোচনায়। এখানে আয়াতের শব্দই যথেষ্ট। একটা ওয়াদার নাম নেওয়া হলো, আর দুই পক্ষই তার অধীনে এল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Equal Distance for Both",
+          "bn": "দুই পক্ষের সমান দূরত্ব"
+        },
+        "p": [
+          {
+            "en": "Makanan suwan: here the commentators slow down. At-Tabari's own explanation is a place that is just and even between us and you. He carries the same sense, with chains, from three early authorities: Mujahid, equitable between them; Qatada, just between us and you, and in another report halfway; as-Suddi, just. Al-Baghawi reports halfway from Ibn Abbas and explains it by the road: the distance of the two parties to it is equal. Neither side would have to travel further than the other to be there.",
+            "bn": "মাকানান সুওয়া: এখানে এসে তাফসীরকারেরা ধীরে চলেন। তাবারীর নিজের ব্যাখ্যা: এমন জায়গা, যা আমাদের ও তোমার মাঝে ন্যায্য আর সমান। একই অর্থ তিনি সনদসহ আনেন আগের যুগের তিনজনের কাছ থেকে। মুজাহিদ বলেন, তাদের মাঝে ইনসাফের জায়গা। কাতাদা বলেন, আমাদের ও তোমার মাঝে ন্যায্য, আরেক বর্ণনায় মাঝামাঝি। সুদ্দী বলেন, ন্যায্য। বাগাভী ইবন আব্বাস থেকে আনেন মাঝামাঝি কথাটি, আর তা বোঝান পথের হিসাবে: দুই পক্ষের সেখানে পৌঁছানোর দূরত্ব সমান। কাউকে অন্যের চেয়ে বেশি পথ পেরোতে হবে না।"
+          },
+          {
+            "en": "Al-Qurtubi quotes an-Nahhas: the people of tafsir hold that suwan means halfway and just, and he calls that a good view. The passage goes on to show how the two ideas meet. To sit in the sawa' of a house is to sit in its middle, and the middle of anything is its most balanced part. Ma'arif al-Qur'an makes the fairness practical: the place should be, as far as possible, within easy access of the Egyptians, of Musa (AS) and of the Bani Isra'il. At-Tabari sets the word beside the call in 3:64, which has a reflection of its own.",
+            "bn": "কুরতুবী নাহহাসের কথা আনেন: তাফসীরবিদদের মতে সুওয়া মানে মাঝামাঝি ও ন্যায্য, আর নাহহাস এ মতকে সুন্দর বলেন। এরপর দেখানো হয়, দুটি ভাব মিলল কীভাবে। কেউ ঘরের সাওয়া-তে বসল মানে ঘরের মাঝখানে বসল, আর যেকোনো জিনিসের মাঝখানটাই তার সবচেয়ে ভারসাম্যপূর্ণ অংশ। মাআরিফুল কুরআন ন্যায্যতাকে কাজের কথায় নামিয়ে আনে: জায়গাটা যথাসম্ভব এমন হোক, যেখানে মিসরীয়রা, মূসা (আঃ) আর বনী ইসরাঈল সহজেই পৌঁছাতে পারে। তাবারী শব্দটির পাশে রাখেন ৩:৬৪ আয়াতের ডাক, যার আলোচনা আলাদাভাবে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ground Where Nothing Is Hidden",
+          "bn": "যে মাঠে কিছুই আড়ালে নেই"
+        },
+        "p": [
+          {
+            "en": "Another reading looks at the surface of the place and not at the distance. At-Tabari also carries the words of Ibn Zayd: a level place where what is in it is clear to people, with no slope or anything else that would hide part of it from some of them. As-Sa'di offers two senses. The first is a place equally known to us and to you. The second is a level, balanced place, so that what is in it can be seen. Al-Muyassar joins the two concerns: level, and even between us and you.",
+            "bn": "আরেকটি পাঠের নজর দূরত্বে নয়, জায়গাটার উপরিভাগে। তাবারী ইবন যায়দের কথাও আনেন: সমতল জায়গা, যেখানে যা আছে তা মানুষের কাছে পরিষ্কার থাকে, এমন কোনো ঢাল বা অন্য কিছু নেই যা তার কোনো অংশ কারও কাছ থেকে আড়াল করে। সা'দী দুটি অর্থ দেন। প্রথমটি: এমন জায়গা, যা আমরা ও তুমি সমানভাবে চিনি। দ্বিতীয়টি: সমতল, ভারসাম্যপূর্ণ জায়গা, যাতে সেখানে যা আছে তা দেখা যায়। মুয়াসসার দুটো ভাবনাকেই এক করে: সমতল, আর আমাদের ও তোমার মাঝে সমান।"
+          },
+          {
+            "en": "A further view, from al-Kalbi, is different in kind: a place other than this one. Al-Qurtubi also cites al-Akhfash, who says the word can carry the sense of other than. Both al-Qurtubi and al-Baghawi record al-Kalbi's view without calling it wrong. So one word has been read in at least four ways: equal in distance, level to the eye, equally known to both, or simply elsewhere. The disagreement is real, and no side is taken here. The names are kept with the views so that a reader knows whose words are whose.",
+            "bn": "আরও একটি মত কালবীর, আর তার ধরনই আলাদা: এ জায়গা ছাড়া অন্য কোনো জায়গা। কুরতুবী আখফাশের কথাও আনেন, যিনি বলেন শব্দটি 'ছাড়া' অর্থও বহন করতে পারে। কুরতুবী ও বাগাভী দুজনেই কালবীর মত লিখে রাখেন, ভুল বলেন না। তাহলে একটা শব্দের অন্তত চারটি পাঠ পাওয়া গেল: দূরত্বে সমান, চোখের সামনে সমতল, দুই পক্ষের সমান চেনা, কিংবা শুধু অন্য কোথাও। মতভেদটা সত্যিকারের, আর এখানে কোনো পক্ষ নেওয়া হলো না। মতের সঙ্গে নামও রাখা হলো, যাতে পাঠক জানেন কোন কথা কার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Vowels, One Fair Place",
+          "bn": "দুই কিরাআত, একই ন্যায্য জায়গা"
+        },
+        "p": [
+          {
+            "en": "The word is recited in two ways. Ibn Amir, Asim and Hamza read it with u, suwan, and al-Baghawi adds Ya'qub to them; the rest read it with i, siwan. At-Tabari says that both are well-known forms among the Arabs, that learned reciters have read each of them, and that their meanings agree, so whichever of the two a reader recites, he is right. Al-Qurtubi notes that Abu Ubayd and Abu Hatim preferred the i, and that an-Nahhas found it the better known. That is a preference about language. The place asked for is the same in both.",
+            "bn": "শব্দটি দুভাবে পড়া হয়। ইবন আমির, আসিম ও হামযা পড়েন পেশ দিয়ে, সুওয়া; বাগাভী তাঁদের সঙ্গে ইয়াকুবের নামও যোগ করেন। বাকিরা পড়েন যের দিয়ে, সিওয়া। তাবারী বলেন, দুটোই আরবদের মধ্যে প্রসিদ্ধ রূপ, জ্ঞানী কারীরা দুটোই পড়েছেন, আর দুটোর অর্থও এক। তাই যে যেটিই পড়ুক, সে ঠিক। কুরতুবী জানান, আবু উবাইদ ও আবু হাতিম যের দিয়ে পড়া বেশি পছন্দ করেছেন, আর নাহহাসের মতে যেরটাই বেশি পরিচিত। সে পছন্দ ভাষার দিক থেকে। যে জায়গা চাওয়া হয়েছে, দুই কিরাআতেই তা এক।"
+          },
+          {
+            "en": "Set beside each other, the first three meanings do something in common that can be noticed without choosing between them; the observation is ours. Each takes away an advantage. With the distance equal, no one arrives more tired than the other. With the ground level, no one sees less. With the place known to both, no one is a stranger there. Al-Kalbi's reading leaves the question open. How Musa (AS) took up the offer, and why he asked for the festival and the forenoon, is told in the reflection on 20:59.",
+            "bn": "প্রথম তিনটি অর্থ পাশাপাশি রাখলে একটা মিল চোখে পড়ে, আর তা দেখতে কোনো একটিকে বেছে নিতে হয় না। কথাটা আমাদের নিজেদের পর্যবেক্ষণ। প্রতিটি অর্থ কারও না কারও বাড়তি সুবিধা সরিয়ে দেয়। দূরত্ব সমান হলে কেউ অন্যের চেয়ে বেশি ক্লান্ত হয়ে পৌঁছায় না। মাটি সমতল হলে কেউ কম দেখে না। জায়গা দুই পক্ষের চেনা হলে কেউ সেখানে আগন্তুক নয়। কালবীর পাঠে প্রশ্নটা খোলাই থাকে। মূসা (আঃ) প্রস্তাবটা কীভাবে নিলেন, আর কেন উৎসবের দিন ও দুপুরের আগের সময় চাইলেন, তা আছে ২০:৫৯-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fair Terms, Untrue Claim",
+          "bn": "শর্ত ন্যায্য, দাবি অসত্য"
+        },
+        "p": [
+          {
+            "en": "None of this is praise of Pharaoh. The same breath that asks for a just place calls a sign of Allah magic and promises to equal it. The commentators explain what his words mean; none of those read here calls him just for saying them. On al-Qurtubi's reading, the point of the display was that people should conclude that what Musa (AS) brought was not from Allah. A fair arrangement can serve an unfair purpose. The ground may be level while the claim made on it is false, and the verse lets the reader see both at once.",
+            "bn": "এসবের কোনোটাই ফেরাউনের প্রশংসা নয়। যে নিঃশ্বাসে সে ন্যায্য জায়গা চায়, সেই নিঃশ্বাসেই আল্লাহর নিদর্শনকে যাদু বলে আর তার জোড়া আনার কথা দেয়। তাফসীরকারেরা তার কথার অর্থ বুঝিয়েছেন, কিন্তু এখানে দেখা কোনো তাফসীরই এ কথার জন্য তাকে ন্যায়পরায়ণ বলেনি। কুরতুবীর পাঠে পাল্টা যাদু দেখানোর উদ্দেশ্যই ছিল, মানুষ যেন ধরে নেয় মূসা (আঃ) যা এনেছেন তা আল্লাহর কাছ থেকে নয়। ন্যায্য আয়োজন অন্যায় উদ্দেশ্যেও কাজে লাগতে পারে। মাটি সমতল, অথচ তার উপর দাঁড়িয়ে করা দাবিটা মিথ্যা। আয়াতটি পাঠককে দুটোই একসঙ্গে দেখতে দেয়।"
+          },
+          {
+            "en": "It is also worth saying what the verse does not do. It reports one ruler's proposal in one story. It licenses nothing against any living person or community, says nothing against the people of any land, and gives nobody the right to call an opponent Pharaoh. What can be taken from it is smaller and safer. Even he put forward an even place and a promise binding on both sides, and the truth lost nothing by being met on those terms. In 20:59 Musa (AS) does not dispute them; he answers by naming the day.",
+            "bn": "এ আয়াত কী করে না, সেটাও বলা দরকার। এটি এক কাহিনিতে এক শাসকের একটা প্রস্তাবের খবর দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না, কোনো দেশের মানুষের বিরুদ্ধেও কিছু বলে না, প্রতিপক্ষকে ফেরাউন ডাকার অধিকারও কাউকে দেয় না। এখান থেকে যা নেওয়া যায়, তা আরও ছোট, আরও নিরাপদ। সে-ও সমান জায়গার কথা তুলেছিল, দুই পক্ষকে বাঁধে এমন ওয়াদার কথা তুলেছিল। সেই শর্তে মুখোমুখি হয়ে সত্যের কিছুই খোয়া যায়নি। ২০:৫৯ আয়াতে মূসা (আঃ) শর্ত নিয়ে আপত্তি তোলেন না, জবাবে দিনটা বলে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Meeting Someone on Even Ground",
+          "bn": "সমান মাটিতে মুখোমুখি হওয়া"
+        },
+        "p": [
+          {
+            "en": "Most readers will never call a contest like this one, but everyone has to settle something with someone: a share of an inheritance, a quarrel between relatives, a complaint at work. The meanings given to one word then become a useful list. Is the place as easy for the other person to reach as it is for me? Can both of us see everything, or have I kept a paper back? Do we both know the matter equally well? And before that comes the pledge: will I keep the time I agreed, even with someone I have no wish to meet?",
+            "bn": "বেশির ভাগ পাঠককে কখনো এমন প্রতিযোগিতা ডাকতে হবে না। কিন্তু কারও না কারও সঙ্গে কিছু একটা মেটাতে হয় সবাইকে: মীরাসের ভাগ, আত্মীয়দের ঝগড়া, কাজের জায়গার কোনো অভিযোগ। একটা শব্দের এতগুলো অর্থ তখন কাজের তালিকা হয়ে ওঠে। জায়গাটায় পৌঁছানো আমার জন্য যত সহজ, অন্যজনের জন্যও কি ততটাই? দুজনেই কি সবটা দেখতে পাচ্ছি, নাকি কোনো কাগজ আমি আড়ালে রেখেছি? বিষয়টা কি দুজনেরই সমান জানা? তার আগে আছে অঙ্গীকারের প্রশ্ন: যার মুখ দেখতে ইচ্ছে করে না, তার সঙ্গে ঠিক করা সময়টাও কি আমি রাখব?"
+          },
+          {
+            "en": "The verse also shows the limit of such fairness. Pharaoh's terms were even, yet he had settled on a name for the sign before the meeting was arranged. Fair procedure is owed to everyone, and it can bring the truth into view, but it cannot do the work of an honest look. So in your own disputes offer the even place, keep the appointment, and come to it willing to be shown wrong. If the only outcome you could accept is your own victory, the ground is level but you are not standing straight on it.",
+            "bn": "এমন ন্যায্যতার সীমা কোথায়, আয়াতটি সেটাও দেখায়। ফেরাউনের শর্ত সমান ছিল, অথচ সাক্ষাৎ ঠিক হওয়ার আগেই নিদর্শনের নাম সে ঠিক করে ফেলেছিল। ন্যায্য নিয়ম সবার হক। তা সত্যকে সামনে আনতে পারে, কিন্তু সৎ চোখে দেখার কাজটা করে দিতে পারে না। তাই নিজের বিরোধগুলোতে সমান জায়গার প্রস্তাব দিন, কথা দেওয়া সময় রাখুন, আর নিজের ভুল মেনে নেওয়ার মন নিয়ে আসুন। নিজের জয় ছাড়া আর কোনো ফল যদি মানতে না পারেন, তাহলে মাটি সমান হলেও আপনি তার উপর সোজা হয়ে দাঁড়াননি।"
+          }
+        ]
+      }
+    ]
+  },
   "20:59": {
     "sections": [
       {
