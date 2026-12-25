@@ -65469,6 +65469,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your words be clear and good, never harsh; and if someone's courtesy stirs a wrong hope in you, know that the sickness is in your own heart and ask Allah to heal it.",
     "lessonBn": "আপনার কথা হোক স্পষ্ট ও সুন্দর, কখনো রূঢ় নয়। আর কারও ভদ্রতায় মনে ভুল আশা জাগলে জানুন, রোগটা আপনার নিজের অন্তরে, আল্লাহর কাছে তার শিফা চান।"
+  },
+  "42:16": {
+    "reflectionEn": "Some arguments go on after the question has been answered. The call was given, its signs were shown, people nearby had weighed it and said yes, and still a few kept disputing about Allah. The verse does not count their points or praise their skill. It says the argument has no footing with their Lord. That is a hard place to lose, and no audience is mentioned there. This gives me no licence to call another person's doubt rebellion, for an honest question is not a quarrel. It is a question for me. When I argue about my faith, am I looking for the truth, or guarding something I do not want to give up? And if I already know the answer, what am I still waiting for?",
+    "reflectionBn": "কিছু তর্ক জবাব পাওয়ার পরও চলতে থাকে। ডাক এসেছে, নিদর্শন দেখানো হয়েছে, আশপাশের মানুষ ভেবেচিন্তে হ্যাঁ বলেছে। তবু কয়েকজন আল্লাহকে নিয়ে তর্ক চালিয়েই গেল। আয়াত তাদের যুক্তি গোনে না, কথার দক্ষতারও তারিফ করে না। শুধু বলে, তাদের রবের কাছে এ যুক্তির পায়ের নিচে মাটি নেই। হারার জন্য বড় কঠিন জায়গা, আর সেখানে কোনো দর্শকের কথাও নেই। অন্যের সংশয়কে অবাধ্যতা বলার অনুমতি এতে নেই, কারণ সৎ প্রশ্ন ঝগড়া নয়। প্রশ্নটা বরং আমার জন্য। দ্বীন নিয়ে যখন তর্ক করি, আমি কি সত্য খুঁজি, নাকি এমন কিছু আগলে রাখি যা ছাড়তে চাই না? আর উত্তর যদি জানাই থাকে, আমি আর কিসের অপেক্ষায় আছি?",
+    "pointsEn": [
+      "Which command of Allah do I keep debating, though I understood it long ago?",
+      "In my last argument about religion, did I want to learn something or only to win?",
+      "What from my life before I knew better do I still hope to get back?",
+      "Do I treat a sincere questioner as an opponent, or do I give them time and a gentle answer?",
+      "If no one were listening except my Lord, which of my arguments would I still make?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোন হুকুম অনেক আগেই বুঝেছি, অথচ এখনো তা নিয়ে তর্ক করে যাচ্ছি?",
+      "দ্বীন নিয়ে শেষ তর্কটায় আমি কি কিছু শিখতে চেয়েছিলাম, নাকি শুধু জিততে?",
+      "না জানার দিনগুলোর কোন জিনিসটা আমি এখনো ফিরে পেতে চাই?",
+      "কেউ আন্তরিকভাবে প্রশ্ন করলে আমি কি তাকে প্রতিপক্ষ ভাবি, নাকি সময় দিয়ে নরম ভাষায় জবাব দিই?",
+      "আমার রব ছাড়া আর কেউ যদি না শুনত, আমার কোন যুক্তিগুলো আমি তখনও দিতাম?"
+    ],
+    "lessonEn": "Ask honestly until the truth is clear, and once it is clear, stop arguing and answer it, for an argument counts only if it stands before your Lord.",
+    "lessonBn": "সত্য স্পষ্ট না হওয়া পর্যন্ত সৎভাবে প্রশ্ন করুন। স্পষ্ট হলে তর্ক থামিয়ে সাড়া দিন, কারণ যুক্তির দাম তখনই, যখন তা আপনার রবের সামনে টেকে।"
   }
 };
 

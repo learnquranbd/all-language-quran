@@ -1211,6 +1211,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "42:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Argument Goes On",
+          "bn": "তর্ক তবু থামে না"
+        },
+        "p": [
+          {
+            "en": "Walladhina yuhajjuna fi-llahi min ba'di ma-stujiba lahu hujjatuhum dahidatun 'inda rabbihim: and those who argue about Allah after He has been answered, their argument is void with their Lord. In the verse before, the Prophet ﷺ was told to say that there is no argument between us and you. As-Sa'di says this verse confirms that clause. The word hujja, argument, stands in both: 42:15 calls the argument off, and 42:16 turns to those who will not.",
+            "bn": "ওয়াল্লাযীনা ইউহাজ্জূনা ফিল্লাহি মিম বা'দি মাসতুজীবা লাহূ হুজ্জাতুহুম দাহিদাতুন ইনদা রাব্বিহিম: আল্লাহর ডাকে সাড়া দেওয়া হয়ে গেছে, তারপরও যারা তাঁকে নিয়ে তর্ক করে, তাদের যুক্তি তাদের রবের কাছে বাতিল। ঠিক আগের আয়াতে নবী ﷺ-কে বলতে বলা হয়েছিল, আমাদের আর তোমাদের মাঝে কোনো বিতর্ক নেই। সা'দী বলেন, এ আয়াত সেই কথাটিকেই পাকা করে। হুজ্জা শব্দটা দুই আয়াতেই আছে। ৪২:১৫ বিতর্কের ইতি টানে, আর ৪২:১৬ বলে তাদের কথা, যারা থামতে রাজি নয়।"
+          },
+          {
+            "en": "What does it mean to argue about Allah? At-Tabari reads it as disputing about the religion of Allah with which He sent His Prophet Muhammad ﷺ. The Muyassar gives the same sense, and al-Baghawi adds whom they dispute with: His Prophet ﷺ. Ibn Kathir puts the believers there instead, people who have answered Allah and His Messenger. So the quarrel, as these commentaries hear it, is not so much a riddle about Allah Himself as a challenge to a message already delivered, and to the people already living by it.",
+            "bn": "আল্লাহকে নিয়ে তর্ক মানে কী? তাবারীর ব্যাখ্যায়, আল্লাহ তাঁর নবী মুহাম্মাদ ﷺ-কে যে দ্বীন দিয়ে পাঠিয়েছেন, সেই দ্বীন নিয়ে ঝগড়া। মুয়াসসারও এ অর্থই দেয়। বাগাভী বলে দেন ঝগড়াটা কার সঙ্গে: আল্লাহর নবী ﷺ-এর সঙ্গে। ইবন কাসীর সেখানে রাখেন মুমিনদের, যারা আল্লাহ ও তাঁর রাসূলের ডাকে সাড়া দিয়েছে। এই তাফসীরগুলোর চোখে বিবাদটা তাই আল্লাহর সত্তা নিয়ে ধাঁধা ততটা নয়। এ বরং পৌঁছে যাওয়া এক বার্তাকে, আর সে বার্তা মেনে চলা মানুষদের চ্যালেঞ্জ করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Several Names for the Arguers",
+          "bn": "কারা এই তর্ককারী"
+        },
+        "p": [
+          {
+            "en": "The verse does not name them, and the commentators do not agree. Al-Qurtubi first refers the words back to the idolaters. He recalls their taunt, the one in 19:73, asking which of the two parties is better in station and finer in assembly. Ma'arif al-Qur'an says that some narrations put the argument in the mouths of the disbelievers of Quraysh, who called themselves followers of the religion of Ibrahim (AS).",
+            "bn": "আয়াতে কারও নাম নেই, তাফসীরকারেরাও একমত নন। কুরতুবী প্রথমে বলেন, কথাটা মুশরিকদের দিকে ফেরে। তাদের একটা খোঁচা তিনি মনে করিয়ে দেন, যা ১৯:৭৩ আয়াতে আছে: দুই দলের মধ্যে কার মর্যাদা উঁচু, কার মজলিস জমকালো? মাআরিফুল কুরআন জানায়, কিছু বর্ণনায় তর্কটা কুরাইশের কাফিরদের মুখে, যারা নিজেদের ইবরাহীম (আঃ)-এর দ্বীনের অনুসারী বলত।"
+          },
+          {
+            "en": "Other reports speak of some of the People of the Book of that time. At-Tabari transmits this from Ibn 'Abbas (RA) and from Qatada, and Ibn Kathir and al-Qurtubi relay Qatada's view as well. In Qatada's telling they said that their Book and their prophet had come first, a claim met in the reflection on 22:19. Ma'arif al-Qur'an sets these narrations beside the ones about Quraysh and does not choose between them. What the reports describe is a claim made in one dispute, in one period. They do not describe a faith, or those who hold it today.",
+            "bn": "অন্য কিছু বর্ণনায় আসে সে সময়ের কিছু আহলে কিতাবের কথা। তাবারী এটি বর্ণনা করেন ইবন আব্বাস (রাঃ) ও কাতাদা থেকে। কাতাদার মতটি ইবন কাসীর আর কুরতুবীও আনেন। কাতাদার বর্ণনায় তারা বলেছিল, তাদের কিতাব আর তাদের নবী আগে এসেছেন। এ দাবির কথা ২২:১৯ আয়াতের আলোচনায় আছে। মাআরিফুল কুরআন এসব বর্ণনা আর কুরাইশের বর্ণনা পাশাপাশি রাখে, কোনোটা বেছে নেয় না। বর্ণনাগুলো এক যুগের এক বিবাদের একটা দাবির কথা বলে। কোনো ধর্মের পরিচয় এতে নেই, আজ যারা সে ধর্ম মানেন তাঁদের পরিচয়ও নয়।"
+          },
+          {
+            "en": "Two commentators also describe the arguers by what they do. For Ibn Kathir they are those who dispute with believers in order to bar them from the path of guidance they have taken. As-Sa'di ends his comment with the widest line of all: this is the punishment of everyone who argues against the truth with falsehood. The disagreement is left here as it stands. But that last reading closes a comfortable exit, because on it the verse is no longer only about somebody else.",
+            "bn": "দুজন মুফাসসির তর্ককারীদের চেনান তাদের কাজ দিয়েও। ইবন কাসীরের কাছে এরা সেই লোক, যারা মুমিনদের সঙ্গে তর্ক করে তাদের হেদায়েতের পথ থেকে ফেরাতে। সা'দীর শেষ কথাটা সবচেয়ে ব্যাপক: মিথ্যা দিয়ে সত্যের বিরুদ্ধে যে-ই তর্ক করে, এ শাস্তি তারই। মতভেদটা এখানে যেমন আছে তেমনই থাকল। তবে শেষ ব্যাখ্যাটি সহজে পার পাওয়ার রাস্তা বন্ধ করে দেয়। এভাবে পড়লে আয়াতটা আর শুধু অন্য কারও কথা থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hoping the Old Days Return",
+          "bn": "পুরোনো দিন ফেরার আশা"
+        },
+        "p": [
+          {
+            "en": "Mujahid hears a hope behind the arguing. In a report at-Tabari transmits, his comment is a single short sentence: some men hoped that the days of ignorance, the jahiliyya, would come back. Al-Qurtubi relays him saying that they imagined it would return. Ibn Kathir gives the view to Ibn 'Abbas (RA) and Mujahid together: they argued with the believers after these had answered Allah and His Messenger, to turn them away from guidance, and they hoped that the jahiliyya would return.",
+            "bn": "তর্কের পেছনে মুজাহিদ একটা আশা দেখতে পান। তাবারীর আনা এক বর্ণনায় তাঁর মন্তব্য ছোট এক বাক্য: কিছু লোক আশা করেছিল, জাহেলিয়াত আবার ফিরে আসবে। কুরতুবীর বর্ণনায় মুজাহিদ বলেন, তারা ধরে নিয়েছিল সেই যুগ ফিরবে। ইবন কাসীর মতটা আনেন ইবন আব্বাস (রাঃ) ও মুজাহিদ দুজনের নামে: মুমিনরা আল্লাহ ও তাঁর রাসূলের ডাকে সাড়া দেওয়ার পরও তারা তর্ক করেছে, যেন তাদের হেদায়েত থেকে ফেরানো যায়। আর তারা আশায় ছিল, জাহেলিয়াত ফিরে আসবে।"
+          },
+          {
+            "en": "That hope explains the timing. People had already entered Islam, and those who argued were not weighing it for the first time; on this reading they wanted the clock turned back. An argument like that has its conclusion before it has its reasons. Many of us know the smaller version: debating a duty we have already understood, because we miss the days before we knew it.",
+            "bn": "এই আশা থেকে বোঝা যায়, তর্কটা ঠিক তখন কেন। মানুষ তত দিনে ইসলামে ঢুকে গেছে। তর্ককারীরাও প্রথমবারের মতো যাচাই করতে বসেনি। এ ব্যাখ্যায় তারা চেয়েছিল সময়টা পেছনে ফিরুক। এমন তর্কে সিদ্ধান্ত আগে ঠিক হয়, যুক্তি আসে পরে। এর ছোট রূপটা আমাদের অনেকেরই চেনা। যে হুকুম বুঝে ফেলেছি, তা নিয়েও তর্ক করি, কারণ না জানার দিনগুলোর জন্য মন কেমন করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answered: Whom, and by Whom",
+          "bn": "সাড়া কার ডাকে, দিল কারা"
+        },
+        "p": [
+          {
+            "en": "The centre of the verse is a small phrase, min ba'di ma-stujiba lah, after He, or he, has been answered. The verb names nobody who answers, and the pronoun can point two ways. Al-Qurtubi allows both. It may refer to Allah: after people affirmed His oneness and bore witness to it. Or it may refer to the Prophet ﷺ: after his call was answered by the people of Badr, and Allah helped the believers. He sets the two side by side and prefers neither.",
+            "bn": "আয়াতের কেন্দ্রে ছোট একটা কথা: মিম বা'দি মাসতুজীবা লাহূ, তাঁর ডাকে সাড়া দেওয়া হয়ে যাওয়ার পর। কে সাড়া দিল, আয়াত তা বলে না। আর 'তাঁর' কথাটা দুই দিকে ফিরতে পারে। কুরতুবী দুটিই সম্ভব মনে করেন। হতে পারে আল্লাহর ডাক: মানুষ তাঁর একত্ব মেনে নিয়ে তার সাক্ষ্য দেওয়ার পর। হতে পারে নবী ﷺ-এর ডাক: বদরের লোকেরা তাঁর দাওয়াতে সাড়া দেওয়ার পর, আর আল্লাহ মুমিনদের সাহায্য করার পর। দুটি অর্থ তিনি পাশাপাশি রাখেন, কোনোটিকে এগিয়ে দেন না।"
+          },
+          {
+            "en": "Who did the answering? At-Tabari says that people answered and entered the religion. Mujahid has the same: after people had come into Islam. As-Sa'di describes them by a quality, people of understanding and sound mind, who answered Allah because the signs He showed them were decisive and the proofs bright. Al-Baghawi gives the reason as the Prophet's ﷺ miracle, which had become plain. Ma'arif al-Qur'an has the verse tell the arguers that sensible and fair-minded people from among themselves had already accepted.",
+            "bn": "সাড়া দিল কারা? তাবারী বলেন, মানুষ সাড়া দিয়ে দ্বীনে ঢুকেছে। মুজাহিদের কথাও তাই: মানুষ ইসলামে আসার পর। সা'দী তাদের চেনান গুণ দিয়ে: বুদ্ধি আর বিবেচনার অধিকারী মানুষ। আল্লাহ তাদের যে নিদর্শন দেখিয়েছেন তা ছিল অকাট্য, প্রমাণ ছিল উজ্জ্বল, তাই তারা সাড়া দিয়েছে। বাগাভীর কাছে কারণ নবী ﷺ-এর মুজিযা, যা স্পষ্ট হয়ে গিয়েছিল। মাআরিফুল কুরআনের ভাষ্যে আয়াত তর্ককারীদের জানিয়ে দেয়, তোমাদের নিজেদের বুঝদার ও ন্যায়পরায়ণ লোকেরাই তো মেনে নিয়েছে।"
+          },
+          {
+            "en": "So the word after carries weight. As-Sa'di speaks of those who dispute the truth once it has become clear. That is a different thing from hesitating at the start, when everything is new. The verse does not say that numbers make a thing true. On as-Sa'di's reading the evidence was already in front of the arguers, and so were the people it had convinced, and the arguing still went on.",
+            "bn": "'পর' শব্দটার ওজন তাই কম নয়। সা'দীর কথায়, এরা সত্য নিয়ে তর্ক করছে সত্য স্পষ্ট হয়ে যাওয়ার পর। শুরুতে, সবকিছু যখন নতুন, তখনকার দ্বিধা এক জিনিস। এটা আরেক জিনিস। অনেকে মানলেই কিছু সত্য হয়ে যায়, আয়াত এমন কথা বলছে না। সা'দীর ব্যাখ্যায় প্রমাণ তর্ককারীদের সামনেই ছিল। সে প্রমাণে যাদের মন ভরেছে, তারাও সামনেই ছিল। তর্ক তবু থামেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like the Sun Leaving Noon",
+          "bn": "মাঝ আকাশ থেকে হেলে পড়া সূর্য"
+        },
+        "p": [
+          {
+            "en": "Hujjatuhum dahida: their argument is dahida. At-Tabari glosses the word with a pair, void and gone, and takes hujja here as their quarrel, the contention they press. The Muyassar repeats the pair. Ibn Kathir says simply void. As-Sa'di says void and pushed back, and supplies the reason: their argument contains a rejection of the truth, and whatever goes against the truth is false.",
+            "bn": "হুজ্জাতুহুম দাহিদা: তাদের যুক্তি দাহিদা। তাবারী শব্দটির অর্থ দেন জোড়া কথায়: বাতিল, বিলীন। হুজ্জা বলতে তিনি এখানে বোঝেন তাদের ঝগড়া, যে বিবাদ তারা চালিয়ে যাচ্ছে। মুয়াসসারও একই জোড়া ব্যবহার করে। ইবন কাসীর শুধু বলেন, বাতিল। সা'দী বলেন, বাতিল ও প্রত্যাখ্যাত। কারণটাও জানান: তাদের যুক্তির ভেতরে আছে সত্যকে ফিরিয়ে দেওয়া, আর যা সত্যের উল্টো তা-ই বাতিল।"
+          },
+          {
+            "en": "Al-Qurtubi goes to the pictures inside the word. Such an argument has no firmness, like a thing that slides out of its place. The same root serves for a slippery spot and for a foot that slips. The reflection on 40:5 follows that picture, where people argue with falsehood to make the truth slip. Here he adds one more: the root is also used of the sun, when it moves away from the middle of the sky.",
+            "bn": "শব্দটার ভেতরের ছবিগুলো খুলে দেখান কুরতুবী। এমন যুক্তির কোনো স্থিরতা নেই, যেমন কোনো জিনিস নিজের জায়গা থেকে পিছলে যায়। একই ধাতু থেকে আসে পিচ্ছিল জায়গার নাম, পা পিছলানোর কথাও। ৪০:৫ আয়াতের আলোচনায় সেই ছবি আছে, যেখানে মিথ্যা দিয়ে তর্ক করে সত্যকে পিছলে ফেলার চেষ্টা চলে। এখানে তিনি আরেকটি ছবি যোগ করেন। সূর্য যখন মাঝ আকাশ থেকে সরে যায়, তখনও এই ধাতুর শব্দ বলা হয়।"
+          },
+          {
+            "en": "The sun is a useful picture to keep. At midday it seems fixed overhead, and soon it has begun to go down, though nobody pushed it. An argument can have its noon too: the clever line, the laughing audience, the opponent with nothing to say. The lesson is ours and not al-Qurtubi's, but it follows his gloss. What has no firmness does not stay where it was, however high it stood.",
+            "bn": "সূর্যের ছবিটা মনে রাখার মতো। দুপুরে মনে হয় সে মাথার উপর স্থির। একটু পরেই সে হেলতে শুরু করে, অথচ কেউ তাকে ঠেলেনি। তর্কেরও এমন দুপুর আসে: চোখা একটা কথা, শ্রোতাদের হাসি, সামনের মানুষটার মুখে জবাব নেই। এ শিক্ষা কুরতুবীর নয়, আমাদের। তবে তাঁর ব্যাখ্যার সঙ্গে মেলে। যার স্থিরতা নেই, সে যত উঁচুতেই থাকুক, সেখানে টেকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Void Where It Counts",
+          "bn": "আসল বিচার যেখানে"
+        },
+        "p": [
+          {
+            "en": "'Inda rabbihim, with their Lord: the phrase says where the argument is void. Ibn Kathir glosses it as void with Allah. An argument which is void there may still do well here. It may win a room, gather followers or silence someone slower of speech. The verse does not deny any of that, and it does not appoint the listener as judge. It says their Lord, the Lord of the very people arguing, and in 42:15 the Prophet ﷺ was told to say that Allah is our Lord and your Lord.",
+            "bn": "ইনদা রাব্বিহিম: তাদের রবের কাছে। যুক্তিটা কোথায় বাতিল, কথাটা তা-ই জানায়। ইবন কাসীরের ব্যাখ্যা, আল্লাহর কাছে বাতিল। সেখানে যা বাতিল, এখানে তা বেশ চলতেও পারে। আসর জিততে পারে, অনুসারী জোটাতে পারে, কথায় কাঁচা কাউকে চুপ করিয়ে দিতে পারে। আয়াত এসব অস্বীকার করে না, আবার শ্রোতাকে বিচারকের আসনেও বসায় না। আয়াত বলছে 'তাদের রব', অর্থাৎ যারা তর্ক করছে তাদেরও রব তিনি। ৪২:১৫ আয়াতেও নবী ﷺ-কে বলতে বলা হয়েছে, আল্লাহ আমাদের রব, তোমাদেরও রব।"
+          },
+          {
+            "en": "Then comes the outcome: wa-'alayhim ghadabun wa-lahum 'adhabun shadid, upon them is wrath, and for them is a severe punishment. Al-Qurtubi places the wrath in this world and a lasting punishment in the next, and the Muyassar divides them the same way. At-Tabari names the punishment as that of the Fire. As-Sa'di links the two. The wrath is for their disobedience, and for turning away from Allah's proofs and denying them; the punishment is the effect of that wrath.",
+            "bn": "এরপর পরিণতি: ওয়া আলাইহিম গাদাবুন ওয়া লাহুম আযাবুন শাদীদ, তাদের উপর গযব, আর তাদের জন্য কঠিন শাস্তি। কুরতুবীর মতে গযব এই দুনিয়ায়, আর আখিরাতে স্থায়ী শাস্তি। মুয়াসসারও এভাবেই ভাগ করে। তাবারী বলে দেন, শাস্তিটা আগুনের। দুটিকে জুড়ে দেন সা'দী। গযব তাদের নাফরমানির কারণে, আর আল্লাহর দলিল-প্রমাণ থেকে মুখ ফিরিয়ে সেগুলোকে মিথ্যা বলার কারণে। শাস্তি সেই গযবেরই ফল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Commentators Say Quarrel",
+          "bn": "মুফাসসিরদের শব্দ ঝগড়া"
+        },
+        "p": [
+          {
+            "en": "Two verbs run through the comments on this verse. At-Tabari and al-Baghawi both explain the arguing with the verb khasama, to quarrel, and both turn hujja, the argument, into khusuma, the quarrel. Ibn Kathir and the Muyassar use jadala, to dispute. As-Sa'di describes what the arguers bring to it: void arguments, and doubts that contradict one another. None of these phrases describes a person who asks in order to understand. What is void with their Lord, in these glosses, is a quarrel kept up against something already made clear.",
+            "bn": "এ আয়াতের তাফসীরগুলোতে দুটি ক্রিয়াপদ বারবার ফিরে আসে। তর্ক করা বোঝাতে তাবারী ও বাগাভী দুজনেই বলেন খাসামা, মানে ঝগড়া করা। হুজ্জা বা যুক্তিকেও দুজনে বলেন খুসুমা, মানে ঝগড়া। ইবন কাসীর আর মুয়াসসারের শব্দ জাদালা, মানে বিতর্ক করা। তর্ককারীরা কী নিয়ে আসে, সা'দী তা বলে দেন: বাতিল যুক্তি, আর এমন সব সংশয় যা একটা আরেকটার উল্টো। যে মানুষ বোঝার জন্য প্রশ্ন করে, এসব কথার কোনোটিই তার বর্ণনা নয়। এই ব্যাখ্যাগুলোতে তাদের রবের কাছে যা বাতিল, তা হলো স্পষ্ট হয়ে যাওয়া বিষয়ের বিরুদ্ধে চালিয়ে যাওয়া ঝগড়া।"
+          },
+          {
+            "en": "So the verse is no ban on asking or explaining. The reflection on 42:15 has as-Sa'di's point that the People of the Book may still be engaged, in the best way, and the reflection on 40:5 has the line Ma'arif al-Qur'an draws between an honest enquiry and the disputing the Qur'an condemns. As for hadith, none of the commentaries read here attaches a report from the Prophet ﷺ to this verse, so none is quoted.",
+            "bn": "প্রশ্ন করা বা বুঝিয়ে বলা তাই এ আয়াতে নিষেধ নয়। আহলে কিতাবের সঙ্গে উত্তম পন্থায় আলোচনা চলতে পারে, সা'দীর এ কথা আছে ৪২:১৫ আয়াতের আলোচনায়। সৎ জিজ্ঞাসা আর কুরআন যে বিতর্কের নিন্দা করে, এ দুইয়ের মাঝে মাআরিফুল কুরআন যে রেখা টানে, তা আছে ৪০:৫ আয়াতের আলোচনায়। আর হাদীস? এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো বর্ণনা জোড়েনি। তাই কোনো হাদীস উদ্ধৃত হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Charge Against Any People",
+          "bn": "কোনো জাতির বিরুদ্ধে অভিযোগ নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes people who kept disputing the truth after it had been made clear, and the reports that name groups speak of disputes in the Prophet's ﷺ own time. It licenses nothing against Jews, Christians or any other people, and nothing against any living person: no contempt, no hostility, no harm. Nor may a reader point at someone who disagrees, or who is still asking, and announce that Allah's wrath is on them. The verdict and the wrath in this verse are His alone.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি সেই লোকদের কথা বলে, সত্য স্পষ্ট হওয়ার পরও যারা তা নিয়ে বিবাদ চালিয়ে গেছে। যেসব বর্ণনা কোনো দলের নাম নেয়, সেগুলো নবী ﷺ-এর যুগের বিবাদের কথা। ইহুদি, খ্রিস্টান বা অন্য কোনো জাতির বিরুদ্ধে, কিংবা জীবিত কোনো মানুষের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না: অবজ্ঞা নয়, শত্রুতা নয়, ক্ষতিও নয়। কেউ ভিন্নমত পোষণ করলে বা এখনো প্রশ্ন করতে থাকলে তার দিকে আঙুল তুলে বলা যাবে না, এর উপর আল্লাহর গযব। এ আয়াতের রায় আর গযব, দুটোই একমাত্র তাঁর।"
+          },
+          {
+            "en": "What it leaves the reader is a check on our own arguing. Before we argue again over something Allah has asked of us, three questions can be taken from the verse. Has this already been answered, and have I understood the answer? Am I trying to find out, or hoping to get back something I had before? And would my case still stand with my Lord, where no audience is clapping? If the honest reply to the last is no, the way back is short: stop defending the point, and answer the call.",
+            "bn": "পাঠকের জন্য থাকে নিজের তর্ক যাচাই করার উপায়। আল্লাহর কোনো হুকুম নিয়ে আবার তর্ক তোলার আগে এ আয়াত থেকে তিনটি প্রশ্ন নেওয়া যায়। এর জবাব কি আগেই দেওয়া হয়েছে, আর আমি কি তা বুঝেছি? আমি কি জানতে চাইছি, নাকি ফেলে আসা কিছু ফিরে পেতে চাইছি? আমার রবের সামনে, যেখানে হাততালি দেওয়ার কেউ নেই, আমার যুক্তি কি টিকবে? শেষ প্রশ্নের সৎ উত্তর যদি 'না' হয়, ফেরার পথটা ছোট: যুক্তি আগলে রাখা ছেড়ে ডাকে সাড়া দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "42:17": {
     "sections": [
       {
