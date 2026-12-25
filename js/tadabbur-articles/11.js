@@ -1243,6 +1243,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Sign Already in Hand",
+          "bn": "নিদর্শন তো হাতেই আছে"
+        },
+        "p": [
+          {
+            "en": "Am yaquluna iftarah: or do they say, he invented it? In 11:12 the demand was for a treasure sent down or an angel at the Prophet's ﷺ side, and the reflection on that verse follows how it pressed on him. Here, in eighteen Arabic words, another complaint is named and answered. As we read the two verses together, the complaint has moved from what he lacks to what he brings. The answer produces neither treasure nor angel. It turns to the accusers with a request: bring ten surahs like it.",
+            "bn": "আম ইয়াকূলূনাফতারাহ: নাকি তারা বলে, সে এটা বানিয়েছে? ১১:১২ আয়াতে দাবি ছিল, নবী ﷺ-এর কাছে ধনভান্ডার নামুক, নয়তো সঙ্গে একজন ফেরেশতা আসুক। সে দাবি তাঁর মনে কেমন চাপ ফেলেছিল, তার আলোচনা ওই আয়াতের পাতায় আছে। এখানে আঠারোটি আরবি শব্দে আরেকটি আপত্তির নাম নেওয়া হলো, জবাবও দেওয়া হলো। দুই আয়াত পাশাপাশি পড়ে আমরা যা বুঝি: তাঁর কাছে কী নেই, সে কথা ছেড়ে আপত্তি এবার এসেছে তিনি কী এনেছেন তা নিয়ে। জবাবে ধনভান্ডারও আসে না, ফেরেশতাও না। উল্টো অভিযোগকারীদেরই বলা হয়, এর মতো দশটি সূরা নিয়ে এসো।"
+          },
+          {
+            "en": "At-Tabari opens with Allah speaking to His Prophet ﷺ: as proof that what you brought them is true, and as evidence that your prophethood is sound, this Qur'an is enough for you, without any other sign. He explains why. Signs show that whoever was given them is truthful, because all creation is unable to bring their like, and all creation is unable to bring the like of this Qur'an. If they then say, you invented it, at-Tabari continues, the Prophet ﷺ is told what to say back to them.",
+            "bn": "তাবারী শুরু করেন নবী ﷺ-এর প্রতি আল্লাহর কথা দিয়ে: তুমি তাদের কাছে যা এনেছ তা যে সত্য, তোমার নবুওয়ত যে খাঁটি, তার প্রমাণ হিসেবে এই কুরআনই তোমার জন্য যথেষ্ট, আর কোনো নিদর্শন লাগে না। কারণটাও তিনি বলেন। নিদর্শন যাঁকে দেওয়া হয়, তা তাঁর সত্যবাদিতা দেখিয়ে দেয়, কেননা গোটা সৃষ্টি তার মতো কিছু আনতে অক্ষম। আর এই কুরআনের মতো কিছু আনতেও গোটা সৃষ্টি অক্ষম। তখন তারা যদি বলে, তুমি এটা বানিয়েছ, তবে কী জবাব দিতে হবে, তাবারীর ব্যাখ্যায় নবী ﷺ-কে তাও বলে দেওয়া হয়।"
+          },
+          {
+            "en": "The treasure and the angel come back in at-Tabari's paraphrase. If what I brought you is invented, the Prophet ﷺ is to say, and not a miraculous sign like the others I was asked for, then bring ten surahs like it. At-Tabari adds that it was not for them to pick the signs over their Lord, when a proof equal to what they wanted had already come. Ma'arif al-Qur'an draws a line between two kinds of asking. If they asked honestly, their demand was already met. If they asked out of hostility, showing those signs would have served no purpose.",
+            "bn": "ধনভান্ডার আর ফেরেশতার কথা তাবারীর ব্যাখ্যায় আবার ফিরে আসে। তাঁর ভাষায় নবী ﷺ-কে বলতে বলা হচ্ছে: আমি যা এনেছি তা যদি বানানো হয়, আমার কাছে চাওয়া অন্য নিদর্শনগুলোর মতো মু'জিযা না হয়, তবে এর মতো দশটি সূরা আনো। তাবারী আরও বলেন, রবের কাছে পছন্দমতো নিদর্শন বেছে চাওয়ার অধিকার তাদের ছিল না। যে প্রমাণ তারা চাইছিল, তার সমান প্রমাণ তো এসেই গেছে। মাআরিফুল কুরআন দুই রকম চাওয়াকে আলাদা করে। সৎ মনে চেয়ে থাকলে তাদের দাবি আগেই পূরণ হয়ে গেছে। আর শত্রুতা থেকে চেয়ে থাকলে সেসব নিদর্শন দেখিয়েও কোনো লাভ হতো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Accusers Said",
+          "bn": "অভিযোগকারীদের মুখের কথা"
+        },
+        "p": [
+          {
+            "en": "The verse begins with a small word, am. At-Tabari takes it as a question: do they say, he invented it? Al-Qurtubi says that am here means bal, rather, and al-Baghawi paraphrases it the same way: rather, they say he made it up. The Muyassar keeps the turn and the question together, and names the speakers: these idolaters of the people of Makkah. Ibn Jurayj, in at-Tabari, leaves only a brief comment on the clause: they did say it.",
+            "bn": "আয়াতের শুরু ছোট্ট একটি শব্দে: আম। তাবারী একে প্রশ্ন হিসেবে নেন: তারা কি বলে, সে এটা বানিয়েছে? কুরতুবীর মতে এখানে 'আম' মানে 'বাল', অর্থাৎ বরং। বাগাভীও সেভাবেই বলেন: বরং তারা বলে, সে এটা মনগড়া বানিয়েছে। মুয়াসসারে 'বরং' আর প্রশ্ন দুটোই আছে, সঙ্গে বক্তাদের পরিচয়ও: মক্কার এই মুশরিকরা। তাবারীতে ইবন জুরাইজের ছোট্ট একটি মন্তব্য আছে কথাটার উপর: তারা সত্যিই এ কথা বলেছিল।"
+          },
+          {
+            "en": "The verb is iftara. At-Tabari explains it with two others: you made it up, and you forged it as a lie. Al-Qurtubi and al-Baghawi give the first of the two. The verse itself says only he and it, and two of the commentaries supply the names. As-Sa'di words the charge as a question: did Muhammad ﷺ invent this Qur'an? The Muyassar fills in the same two names. Ma'arif al-Qur'an adds what the charge comes to: they say he made up the Qur'an himself, and that it is no book of Allah.",
+            "bn": "ক্রিয়াটি হলো ইফতারা। তাবারী এর অর্থ বোঝান আরও দুটি ক্রিয়া দিয়ে: তুমি এটা মনগড়া বানিয়েছ, আর মিথ্যা করে সাজিয়েছ। কুরতুবী ও বাগাভী দেন প্রথম অর্থটি। আয়াতে আছে শুধু 'সে' আর 'এটা'। কে আর কী, দুটি তাফসীর তা নাম ধরে বলে। সা'দী অভিযোগটা রাখেন প্রশ্নের আকারে: মুহাম্মাদ ﷺ কি এই কুরআন বানিয়েছেন? মুয়াসসারেও ওই দুটি নামই আছে। অভিযোগটা কী দাঁড়ায়, মাআরিফুল কুরআন তা যোগ করে: তারা বলছে, তিনি নিজেই কুরআন বানিয়েছেন, এটা আল্লাহর কিতাব নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ten Invented Ones, Then",
+          "bn": "তবে বানানোই হোক দশটি"
+        },
+        "p": [
+          {
+            "en": "The verse asks for ten surahs like the Qur'an and calls them muftarayat, invented ones, a word from the same root as the accusation. At-Tabari glosses it as fabricated and made up, and hangs it on a condition: if what I brought you of this Qur'an is invented. Al-Qurtubi puts it in a phrase: let them bring its like, invented, by their claim. The Muyassar agrees: if the matter is as you allege, then bring ten.",
+            "bn": "আয়াত কুরআনের মতো দশটি সূরা চায়, আর সেগুলোকে বলে মুফতারায়াত, মানে বানানো। অভিযোগের শব্দটাও এই একই মূল থেকে এসেছে। তাবারী এর অর্থ করেন কল্পিত ও মনগড়া, আর একে বাঁধেন একটা শর্তের সঙ্গে: এই কুরআনের যা আমি তোমাদের কাছে এনেছি, তা যদি বানানো হয়ে থাকে। কুরতুবী বলেন অল্প কথায়: তারা এর মতো কিছু নিয়ে আসুক, তাদের দাবি অনুযায়ী বানানো। মুয়াসসারও একমত: ব্যাপারটা যদি তোমাদের দাবির মতোই হয়, তবে দশটি আনো।"
+          },
+          {
+            "en": "As we read these glosses, the charge is not accepted. It is only borrowed, to see where it leads. The same turn appears in 46:8, say, if I have invented it, and the reflection on that verse follows it there. What the word does here is also our own observation: it makes the task lighter. The accusers are not asked to receive revelation, or even to say anything true. They may make up every line. Only one thing is asked, that what they make up be like it. If invention explains this Book, invention should be able to repeat it.",
+            "bn": "এসব ব্যাখ্যা পড়ে আমরা যা বুঝি: অভিযোগটা মেনে নেওয়া হয়নি। শুধু একটু ধার নেওয়া হয়েছে, কোথায় গিয়ে ঠেকে তা দেখার জন্য। ৪৬:৮ আয়াতেও কথার এই মোড় আছে: বলো, আমি যদি এটা বানিয়ে থাকি। সে আলোচনা ওই আয়াতের পাতায়। শব্দটা এখানে কী করছে, সে বিষয়েও আমাদের নিজেদের একটা কথা: এতে কাজটা হালকা হয়ে যায়। অভিযোগকারীদের ওহী পেতে বলা হয়নি, এমনকি সত্য কিছু বলতেও নয়। প্রতিটি লাইন তারা বানিয়ে নিতে পারে। চাওয়া শুধু একটাই, বানানো জিনিসটা যেন এর মতো হয়। মানুষের বানানো বলেই যদি এ কিতাবের ব্যাখ্যা হয়ে যায়, তবে বানিয়ে আরেকবার তা করে দেখানোও সম্ভব হওয়ার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Dirham and the Ten",
+          "bn": "এক দিরহাম, তারপর দশ"
+        },
+        "p": [
+          {
+            "en": "Surah Yunus asks for less. In 10:38 the same accusation is met with a call for one surah like it. Al-Baghawi sees a difficulty here and states it openly. They had already failed to bring one, so how can they now be told to bring ten? He compares it to a man who says to another, give me a dirham, and when the other cannot, says, give me ten. As we understand the comparison, asking for more is an odd reply to someone who could not manage the smaller amount.",
+            "bn": "সূরা ইউনুসে চাওয়া হয়েছে আরও কম। ১০:৩৮ আয়াতে একই অভিযোগের জবাবে এর মতো একটিমাত্র সূরা আনতে বলা হয়েছে। বাগাভী এখানে একটা খটকা দেখেন, আর সেটা খোলাখুলি তোলেন। একটি সূরাই তারা আনতে পারেনি, তাহলে এখন দশটি আনতে বলা কেন? তিনি তুলনা দেন এমন এক লোকের সঙ্গে, যে কাউকে বলে, আমাকে এক দিরহাম দাও। সে দিতে না পারলে বলে, তবে দশটা দাও। তুলনাটা আমরা এভাবে বুঝি: অল্পটুকুই যে দিতে পারল না, তার কাছে আরও বেশি চাওয়া অদ্ভুত শোনায়।"
+          },
+          {
+            "en": "He then gives two answers. The first has no name attached: it has been said that Surah Hud was revealed first. If so, as we understand it, the difficulty goes away, because the demand comes down, from ten surahs in Hud to one in Yunus. The second is al-Mubarrad's, and it begins by rejecting the first. Surah Yunus, he says, was the one revealed first. The difference between the two verses lies elsewhere, in what the words like it are asking for in each place.",
+            "bn": "এরপর তিনি দুটি জবাব দেন। প্রথমটির সঙ্গে কারও নাম নেই: বলা হয়েছে, সূরা হূদ আগে নাযিল হয়েছে। আমরা যা বুঝি, তা হলে খটকা আর থাকে না। কারণ দাবি তখন নিচের দিকে নামে, হূদের দশটি সূরা থেকে ইউনুসের একটিতে। দ্বিতীয় জবাব মুবাররাদের, আর তার শুরুই প্রথমটিকে অস্বীকার করে। তিনি বলেন, আগে নাযিল হয়েছে সূরা ইউনুসই। দুই আয়াতের তফাত অন্য জায়গায়: 'এর মতো' কথাটা কোথায় কী চাইছে, সেখানে।"
+          },
+          {
+            "en": "In Yunus, on al-Mubarrad's account, like it means like it in telling of the unseen, in rulings, in promise and in threat. That they could not do. So in Hud they are told: if you are unable to bring one surah like it in those things, bring ten like it with no news, no promise and no threat, a matter of eloquence alone. On this answer, as we read it, the number goes up while the demand narrows. Al-Baghawi sets down both answers without saying which he prefers, and we leave it there too.",
+            "bn": "মুবাররাদের কথা অনুযায়ী ইউনুসে 'এর মতো' মানে গায়েবের খবরে, বিধানে, পুরস্কারের ওয়াদায় আর শাস্তির হুঁশিয়ারিতে এর মতো। তারা তা পারেনি। তাই হূদে তাদের বলা হলো: ওসব দিক থেকে এর মতো একটি সূরা আনতে না পারলে এর মতো দশটি আনো, যাতে খবর নেই, ওয়াদা নেই, হুঁশিয়ারিও নেই, আছে শুধু ভাষার উৎকর্ষ। আমরা যেভাবে পড়ি, এ জবাবে সংখ্যা বাড়ে, কিন্তু দাবি ছোট হয়ে আসে। বাগাভী দুটি জবাবই লিখে রাখেন, কোনটি তাঁর পছন্দ তা বলেন না। আমরাও কথাটা সেখানেই রেখে দিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Man, Their Own Tongue",
+          "bn": "একজন মানুষ, তাদেরই ভাষা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then lets the Prophet ﷺ reason with them as one of their own. You are my people, you speak my language, and I am one man from among you. It is impossible, the argument runs, that I could make up a hundred and fourteen surahs alone while all of you together cannot invent ten like them, above all when you may seek help from anyone you wish in creation. As we picture it, one man stands on one side of the comparison and a whole people on the other.",
+            "bn": "এরপর তাবারীর ভাষায় নবী ﷺ তাদের সঙ্গে যুক্তি করেন তাদেরই একজন হয়ে। তোমরা আমার কওম, আমার ভাষাতেই কথা বলো, আর আমি তোমাদেরই একজন মানুষ। আমি একা একশ চৌদ্দটি সূরা বানিয়ে ফেলব, অথচ তোমরা সবাই মিলে এর মতো দশটি বানাতে পারবে না, এ তো অসম্ভব। বিশেষ করে যখন সৃষ্টির যাকে খুশি তার সাহায্য নেওয়ার সুযোগ তোমাদের আছে। আমরা ছবিটা এভাবে দেখি: তুলনার একপাশে একজন মানুষ, অন্যপাশে আস্ত এক কওম।"
+          },
+          {
+            "en": "As-Sa'di makes the same comparison in fewer words. There is no difference between you and him in eloquence, he explains, and you are the real enemies, eager by every means you have to defeat his call. So if you are truthful, bring ten surahs like it, invented. Ma'arif al-Qur'an states it as an inference: if you really think Muhammad ﷺ could make a Qur'an like this by himself, then you should come up with only ten such surahs. As-Sa'di's fuller argument, from their skill and their silence, is followed in the reflection on 17:88.",
+            "bn": "সা'দী একই তুলনা টানেন আরও কম কথায়। তাঁর ব্যাখ্যায়, ভাষার দখলে তোমাদের আর তাঁর মধ্যে কোনো তফাত নেই, আর তোমরাই আসল শত্রু, তাঁর দাওয়াত ব্যর্থ করতে সাধ্যমতো সবকিছু করতে উদগ্রীব। তাহলে সত্যবাদী হলে এর মতো বানানো দশটি সূরা আনো। মাআরিফুল কুরআন কথাটা বলে সোজা হিসাবে: তোমরা যদি সত্যিই মনে করো মুহাম্মাদ ﷺ একা এমন কুরআন বানাতে পারেন, তবে তোমরাও এমন মাত্র দশটি সূরা বানিয়ে আনো। তাদের দক্ষতা আর নীরবতা থেকে সা'দী যে লম্বা যুক্তি দেন, তা ১৭:৮৮ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whoever You Can Reach",
+          "bn": "যাকে পারো ডেকে নাও"
+        },
+        "p": [
+          {
+            "en": "Wa-d'u mani stata'tum min duni llah: and call whomever you can besides Allah. The commentators name different helpers. At-Tabari has the gods and the rivals they set up beside Allah. Al-Qurtubi has the soothsayers and the helpers. The Muyassar opens the call to anyone in all of Allah's creation, to help them produce these ten surahs. Al-Baghawi says only, seek the help of whomever you can. The verse itself gives no list, so, as we read it, accepting one of these does not rule out the others.",
+            "bn": "ওয়াদঊ মানিসতাতা'তুম মিন দূনিল্লাহ: আর আল্লাহকে ছাড়া যাকে পারো ডেকে নাও। কাকে ডাকা হবে, তাফসীরকারেরা তা নানাভাবে বলেন। তাবারী বলেন সেই উপাস্য ও শরীকদের কথা, যাদের তারা আল্লাহর পাশে দাঁড় করিয়েছিল। কুরতুবী বলেন গণক আর সহযোগীদের কথা। মুয়াসসারে ডাকটা আল্লাহর গোটা সৃষ্টির যে কারও জন্য খোলা, যাতে তারা এই দশটি সূরা আনতে সাহায্য করে। বাগাভী শুধু বলেন, যার সাহায্য নিতে পারো নাও। আয়াত নিজে কোনো তালিকা দেয়নি। তাই আমরা যেভাবে পড়ি, এসব ব্যাখ্যার একটি নিলে অন্যগুলো বাদ দিতে হয় না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws out what this allows. The ten surahs need not be the work of any one person; let everyone in the world join forces and bring them. At-Tabari explains min duni llah as other than Allah. How far this permission reaches, and who is left out of it, is told in the reflection on 2:23 and 2:24. At-Tabari also shows how the call sits in the sentence. The closing words, if you are truthful, go with the demand for ten surahs, he says, so in his wording they come straight after that demand, and the call for helpers comes last.",
+            "bn": "এতে কতটা সুযোগ দেওয়া হলো, মাআরিফুল কুরআন তা খুলে বলে। দশটি সূরা একজনকেই লিখতে হবে, এমন কোনো কথা নেই। দুনিয়ার সবাই একজোট হয়ে নিয়ে আসুক। তাবারী 'মিন দূনিল্লাহ' কথাটির অর্থ করেন আল্লাহ ছাড়া অন্য কেউ। এ অনুমতি কত দূর যায়, আর কে এর বাইরে থাকেন, সে কথা আছে ২:২৩ ও ২:২৪ আয়াতের আলোচনায়। বাক্যে এই ডাকের জায়গা কোথায়, তাবারী তাও দেখান। তাঁর মতে শেষের কথাটি, যদি তোমরা সত্যবাদী হও, দশটি সূরা আনার দাবির সঙ্গে যুক্ত। তাই তাঁর ভাষায় সেটি আসে ওই দাবির ঠিক পরেই, আর সাহায্যকারী ডাকার কথা আসে সবার শেষে।"
+          },
+          {
+            "en": "At-Tabari also passes on a report from Ibn Jurayj in which the challenge is followed by other words, and call your witnesses, with the comment that they testify that it is like it. Those words belong to 2:23, not to this verse, and at-Tabari notes that this is how al-Qasim, who told him the report, said it. As we read the comment, the people called in are not extra authors but judges, who would have to say that the attempt matches. The reflection on 2:23 and 2:24 takes up those witnesses.",
+            "bn": "তাবারী ইবন জুরাইজের একটি বর্ণনাও আনেন। সেখানে চ্যালেঞ্জের পরে আসে অন্য একটি কথা, 'তোমাদের সাক্ষীদের ডাকো', সঙ্গে এই ব্যাখ্যা: তারা সাক্ষ্য দেবে যে জিনিসটা এর মতোই। কথাটা আসলে ২:২৩ আয়াতের, এ আয়াতের নয়। তাবারী জানিয়ে রাখেন, যাঁর মুখে তিনি বর্ণনাটি শুনেছেন, সেই কাসিম এভাবেই বলেছিলেন। আমরা ব্যাখ্যাটা এভাবে বুঝি: যাদের ডাকা হচ্ছে তারা বাড়তি লেখক নয়, বিচারক। চেষ্টাটা কুরআনের মতো হলো কি না, সে কথা তাদেরই বলতে হবে। ওই সাক্ষীদের কথা আছে ২:২৩ ও ২:২৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truthful About What?",
+          "bn": "কোন কথায় সত্যবাদী?"
+        },
+        "p": [
+          {
+            "en": "In kuntum sadiqin: if you are truthful. At-Tabari completes the sentence: truthful in saying that Muhammad invented this Qur'an. As-Sa'di completes it the same way, and the Muyassar says, in your claim. At-Tabari follows the condition to its end. If you are unable to invent ten surahs like it, it has become clear to you that you lied when you said he invented it, and that what I brought you is truly from Allah. 11:14 goes on to say what follows if no answer comes: know that it was sent down with Allah's knowledge.",
+            "bn": "ইন কুনতুম সাদিকীন: যদি তোমরা সত্যবাদী হও। বাক্যটা তাবারী পুরো করে দেন: মুহাম্মাদ এই কুরআন বানিয়েছেন, এ কথায় যদি সত্যবাদী হও। সা'দীও একইভাবে পুরো করেন, আর মুয়াসসার বলে, তোমাদের দাবিতে। তাবারী শর্তটার শেষ পর্যন্ত যান। এর মতো দশটি সূরা বানাতে না পারলে তোমাদের কাছেই পরিষ্কার হয়ে গেল, 'সে এটা বানিয়েছে' বলে তোমরা মিথ্যা বলেছিলে, আর আমি যা এনেছি তা সত্যিই আল্লাহর কাছ থেকে। সাড়া না এলে কী বুঝতে হবে, ১১:১৪ তা বলে দেয়: জেনে রাখো, এটি নাযিল হয়েছে আল্লাহর জ্ঞান অনুসারে।"
+          },
+          {
+            "en": "Why could it not be done? The reason Ibn Kathir gives here, that the speech of the Lord is not like the speech of created beings, just as His attributes are not like theirs, is followed at more length in the reflection on 17:88. None of the commentaries read here attaches a saying of the Prophet ﷺ to this verse, and none reports an occasion for its revelation. The narration that every prophet was given signs is quoted in the reflection on 2:23 and 2:24.",
+            "bn": "কাজটা কেন সম্ভব হলো না? ইবন কাসীর এখানে কারণ বলেন, রবের কালাম সৃষ্টির কথার মতো নয়, যেমন তাঁর গুণাবলিও সৃষ্টির গুণের মতো নয়। এ কথার বিস্তারিত আলোচনা আছে ১৭:৮৮ আয়াতের পাতায়। এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি, নাযিল হওয়ার কোনো উপলক্ষও জানায়নি। প্রত্যেক নবীকে নিদর্শন দেওয়া হয়েছিল, এই মর্মের হাদীসটি আছে ২:২৩ ও ২:২৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The accusers in this verse are, in the Muyassar's words, the idolaters of Makkah. The verse describes what they said and how the Prophet ﷺ was told to answer. It licenses nothing against any living person or community, and it is not a label for someone who has questions about the Qur'an today. As we read it, the answer itself carries no insult. It takes the charge seriously enough to give it a test, and it leaves the testing to the people who made the charge.",
+            "bn": "এ আয়াতের অভিযোগকারীরা মুয়াসসারের ভাষায় মক্কার মুশরিক। তারা কী বলেছিল আর নবী ﷺ-কে কী জবাব দিতে বলা হয়েছিল, আয়াত তারই বর্ণনা দেয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজ কারও মনে কুরআন নিয়ে প্রশ্ন থাকলে তার গায়ে সেঁটে দেওয়ার তকমাও এটা নয়। আমরা যেভাবে পড়ি, জবাবটার ভেতরে কোনো গালি নেই। অভিযোগটাকে যথেষ্ট গুরুত্ব দিয়ে যাচাইয়ের একটা উপায় দেওয়া হয়েছে, আর যাচাইয়ের ভার থেকেছে অভিযোগ যারা তুলেছে তাদেরই হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before You Repeat a Charge",
+          "bn": "অভিযোগ মুখে আনার আগে"
+        },
+        "p": [
+          {
+            "en": "What follows is our own reflection, not a commentator's. The verse takes a claim and asks what else would have to be true if it were. If one man made this up, others could do it too. Much of what we repeat about people never meets that question. He only did it for the money. She must have had help. Before passing such a sentence on, we can stop and ask what it would require, and whether we, or the person who told us, ever looked.",
+            "bn": "এবারের কথাগুলো আমাদের নিজেদের ভাবনা, কোনো তাফসীরকারের নয়। আয়াত একটা দাবি নেয়, তারপর জিজ্ঞেস করে, এটা সত্য হলে আর কী কী সত্য হতে হয়। একজন মানুষ যদি এটা বানিয়ে থাকে, তবে অন্যরাও পারবে। মানুষকে নিয়ে আমরা যা বলে বেড়াই, তার বেশির ভাগ কখনো এই প্রশ্নের মুখে পড়ে না। ও তো টাকার জন্যই করেছে। নিশ্চয়ই কেউ ওকে সাহায্য করেছে। এমন কথা আরেকজনের কানে তোলার আগে একটু থামা যায়। কথাটা সত্য হতে হলে কী কী লাগে? আমি, কিংবা যে আমাকে বলেছে, কেউ কি কখনো খোঁজ নিয়ে দেখেছি?"
+          },
+          {
+            "en": "At-Tabari's opening words, that this Qur'an is enough, were about the proof of a prophet. A reader can keep a smaller version of them. When faith feels thin, it is easy to wait for something striking, a dream or a coincidence, to settle the matter from outside. The verse points back to what has already been given. The next time you catch yourself waiting for a sign, open the Book at the place where you last stopped, and read on from there.",
+            "bn": "এই কুরআনই যথেষ্ট, তাবারীর শুরুর এই কথা ছিল একজন নবীর প্রমাণ নিয়ে। পাঠক তার ছোট একটা রূপ নিজের কাছে রাখতে পারেন। ঈমান দুর্বল লাগলে মন সহজেই চমকে দেওয়ার মতো কিছুর অপেক্ষায় থাকে। কোনো স্বপ্ন, কোনো কাকতালীয় ঘটনা, যা বাইরে থেকে এসে সব মিটিয়ে দেবে। আয়াত আমাদের ফিরিয়ে নেয় সেখানে, যা আগেই দেওয়া হয়ে গেছে। এরপর যখন টের পাবেন যে আপনি কোনো নিদর্শনের অপেক্ষায় বসে আছেন, কিতাবটা খুলুন। শেষবার যেখানে থেমেছিলেন, সেখান থেকেই পড়তে শুরু করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "11:15": {
     "sections": [
       {

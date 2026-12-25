@@ -66607,6 +66607,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The earth is where you began and where you will be laid, but not where you end; grieve with hope, and do upon it what you would be glad to meet again.",
     "lessonBn": "মাটি থেকে আপনার শুরু, মাটিতেই আপনাকে রাখা হবে, কিন্তু সেখানেই শেষ নয়। তাই আশা নিয়ে শোক করুন, আর এই মাটির উপর এমন আমল করুন, যার সঙ্গে আবার দেখা হলে খুশি হবেন।"
+  },
+  "11:13": {
+    "reflectionEn": "They say he made it up. The answer does not shout the charge down. It takes the accusers at their word: if this was invented, then invent ten surahs like it, and call anyone you can besides Allah to help. One man, from their own people and speaking their own language, stands against all of them together. If the charge were true, the task should have been easy. I think of how quickly I repeat what I have never weighed, about a person, or about why the Qur'an can wait. The verse ends on a condition: if you are truthful. If what I say were true, what else would follow? And if the proof is already in my hands, what am I still waiting for?",
+    "reflectionBn": "তারা বলে, সে এটা বানিয়েছে। জবাবে কোনো ধমক নেই। অভিযোগকারীদের কথাটাই ধরে নিয়ে বলা হচ্ছে: বানানো জিনিসই যদি হয়, তবে এর মতো দশটি সূরা তোমরাও বানিয়ে আনো, আর আল্লাহকে ছাড়া যাকে পারো সাহায্যের জন্য ডেকে নাও। একদিকে একজন মানুষ, তাদেরই লোক, তাদেরই ভাষায় কথা বলেন। অন্যদিকে তারা সবাই মিলে। অভিযোগ সত্য হলে কাজটা তো সহজ হওয়ার কথা। ভাবি, কত কথা আমি না মেপেই বলে ফেলি। কখনো কোনো মানুষকে নিয়ে, কখনো কুরআন পড়া কেন পরে হলেও চলবে তা নিয়ে। আয়াত শেষ হয় একটা শর্তে: যদি তোমরা সত্যবাদী হও। আমার কথা সত্য হলে তার সঙ্গে আর কী কী সত্য হতে হয়? আর প্রমাণ যদি আমার হাতেই থাকে, তবে আমি এখনো কিসের অপেক্ষায়?",
+    "pointsEn": [
+      "What did I last repeat about someone without asking what else would have to be true if it were so?",
+      "When I ask for more proof before I obey, am I looking for the truth or for more time?",
+      "What sign am I waiting for, while the Qur'an is already open to me?",
+      "When someone accuses me unfairly, can I answer with something they can check, instead of with anger?",
+      "Which surah that I know by heart have I stopped really listening to?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কারও সম্পর্কে এমন কথা বলেছি, যা সত্য হলে আর কী কী সত্য হতে হয় তা একবারও ভাবিনি?",
+      "মানার আগে যখন আরও প্রমাণ চাই, তখন কি সত্যটা খুঁজি, নাকি একটু সময় কিনি?",
+      "কুরআন তো আমার সামনে খোলাই আছে। তবু কোন নিদর্শনের অপেক্ষায় বসে আছি?",
+      "কেউ অন্যায়ভাবে দোষ দিলে আমি কি রাগ না করে এমন জবাব দিতে পারি, যা সে নিজেই যাচাই করে দেখতে পারে?",
+      "মুখস্থ কোন সূরাটা এখন শুধু পড়ে যাই, মন দিয়ে আর শুনি না?"
+    ],
+    "lessonEn": "Test a claim before you repeat it, and do not wait for another sign when the Qur'an is already in your hands.",
+    "lessonBn": "কোনো কথা ছড়ানোর আগে যাচাই করে নিন, আর কুরআন হাতে থাকতে অন্য কোনো নিদর্শনের অপেক্ষায় বসে থাকবেন না।"
   }
 };
 
