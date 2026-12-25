@@ -5063,6 +5063,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:62": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seen in the Open",
+          "bn": "যা চোখের সামনেই ঘটে"
+        },
+        "p": [
+          {
+            "en": "Wa tara kathiran minhum: and you see many of them. The address is to one person; at-Tabari fills in the name, O Muhammad, and al-Muyassar writes, O Messenger ﷺ. The verse before, 5:61, ended on what its visitors were concealing, which Allah knows best. This one starts from the other side. Nothing here has to be guessed at or uncovered. It is done in the open, often enough and fast enough for an onlooker to see: people hurrying into sin, into aggression, and into eating what is unlawful.",
+            "bn": "ওয়া তারা কাসীরাম মিনহুম: আর আপনি তাদের অনেককে দেখবেন। কথাটা একজনকে বলা। তাবারী নামটা বসিয়ে দেন, হে মুহাম্মাদ। আর মুয়াসসার লেখে, হে রাসূল ﷺ। আগের আয়াত ৫:৬১ শেষ হয়েছিল আগন্তুকদের লুকানো কথায়, যা আল্লাহই সবচেয়ে ভালো জানেন। এ আয়াত শুরু হয় উল্টো দিক থেকে। এখানে আন্দাজ করার বা খুঁড়ে বের করার কিছু নেই। সব ঘটছে প্রকাশ্যে, এত ঘন ঘন আর এত দ্রুত যে পাশে দাঁড়ানো মানুষও দেখতে পায়: লোকে ছুটছে গুনাহের দিকে, সীমালঙ্ঘনের দিকে, হারাম খাওয়ার দিকে।"
+          },
+          {
+            "en": "As-Sa'di gives the verse its place in the passage. Some had found fault with Allah's believing servants, a resentment quoted in 5:59, and here Allah goes on listing the faults of the fault-finders, in defence of those they had criticised. None of the commentaries read here reports an incident behind the verse, so no occasion is given for it. In Arabic it is thirteen words long: a sight, three things hurried into, and a verdict, la-bi'sa ma kanu ya'malun, wretched indeed is what they used to do.",
+            "bn": "পুরো আলোচনার মধ্যে আয়াতটির জায়গা কোথায়, সা'দী তা বলে দেন। কিছু লোক আল্লাহর মুমিন বান্দাদের দোষ ধরেছিল, সেই ক্ষোভের কথা আছে ৫:৫৯ আয়াতে। এখানে আল্লাহ সেই দোষ-ধরা লোকদেরই দোষ একে একে বলে চলেছেন, যাদের নিন্দা করা হয়েছিল তাদের পক্ষ নিয়ে। যে তাফসীরগুলো এখানে পড়া হয়েছে, তার কোনোটিতে এ আয়াতের পেছনের কোনো ঘটনা নেই, তাই নাযিলের কোনো উপলক্ষও এখানে বলা হলো না। আরবিতে আয়াতটি তেরো শব্দের: একটা দৃশ্য, তিনটি জিনিসের দিকে দৌড়, আর একটা রায়, লাবি'সা মা কানূ ইয়া'মালূন, তারা যা করত তা কতই না নিকৃষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many, With Some Left Out",
+          "bn": "অনেকে, কিন্তু সবাই নয়"
+        },
+        "p": [
+          {
+            "en": "Who are the many? The commentators read them from the passage. At-Tabari, al-Qurtubi, al-Baghawi, as-Sa'di and al-Muyassar all say, of the Jews, and at-Tabari adds that these are the ones whose story has just been told. Qatada, in at-Tabari, narrows it further: this was among the judges of the Jews who were there before you. His reading sits well with the last of the three charges, since at-Tabari explains the unlawful gain as money taken for a verdict.",
+            "bn": "এই অনেকে কারা? তাফসীরকারেরা উত্তরটা নেন আগের আলোচনা থেকেই। তাবারী, কুরতুবী, বাগাভী, সা'দী আর মুয়াসসার সবাই বলেন, ইহুদিদের মধ্য থেকে। তাবারী যোগ করেন, এরা তারাই যাদের কথা এইমাত্র বলা হলো। তাবারীতে কাতাদা আরও নির্দিষ্ট করে বলেন, এ ছিল আপনাদের সামনে থাকা ইহুদি বিচারকদের মধ্যে। তিনটি অভিযোগের শেষটির সঙ্গে তাঁর কথা ভালোই মেলে, কারণ সেখানকার হারাম উপার্জনকে তাবারী ব্যাখ্যা করেন রায়ের বিনিময়ে নেওয়া টাকা বলে।"
+          },
+          {
+            "en": "The word kathiran, many, also draws a line around the charge. Ma'arif al-Qur'an says the Qur'an used it to leave out the good people who were among them. The surah does the same four verses later, where 5:66 names a moderate community among them before it says of many that what they do is evil. The verse never says all, and whoever hears all has added a word to it. Ma'arif also says why such conduct is described: so that those who learn of it take the lesson, and keep away from the deeds and from whatever leads to them.",
+            "bn": "কাসীরান, মানে অনেকে, শব্দটা অভিযোগের চারপাশে একটা সীমাও টেনে দেয়। মাআরিফুল কুরআন বলে, তাদের মধ্যে যে ভালো মানুষেরা ছিলেন, তাঁদের বাইরে রাখতেই কুরআন এ শব্দ এনেছে। চারটি আয়াত পরেই সূরাটি আবার তা-ই করে। ৫:৬৬ আয়াত আগে তাদের মধ্যকার এক মধ্যপন্থী দলের কথা বলে, তারপর অনেকের কাজকে মন্দ বলে। আয়াত কোথাও সবাই বলেনি। যে সবাই শোনে, সে নিজের থেকে একটা শব্দ জুড়ে দিয়েছে। এমন আচরণের বর্ণনা কেন, মাআরিফ তা-ও বলে: যারা জানবে তারা যেন শিক্ষা নেয়, আর এসব কাজ থেকে ও এর দিকে নিয়ে যাওয়া সব কারণ থেকে দূরে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verb Is About Speed",
+          "bn": "ক্রিয়াটি গতির কথা বলে"
+        },
+        "p": [
+          {
+            "en": "The verse could have said that they commit sins. It says yusari'una, they race. At-Tabari explains it as hastening to fall into sin, Ibn Kathir as rushing to it, al-Qurtubi as racing each other in disobedience and wrong. As-Sa'di adds eagerness to the haste and draws attention to the wording: Allah did not stop at telling that they do this, but told that they race into it. So the charge is more than the deed. It is the appetite for the deed, and the pause that should have come before it and did not.",
+            "bn": "আয়াত বলতে পারত, তারা গুনাহ করে। বলেছে ইউসারিঊনা, তারা দৌড়ায়। তাবারীর ব্যাখ্যায় এর মানে গুনাহে পড়তে তাড়াহুড়া করা, ইবন কাসীরের কথায় সেদিকে ছুটে যাওয়া, আর কুরতুবীর কথায় নাফরমানি আর জুলুমে একে অন্যের সঙ্গে পাল্লা দেওয়া। সা'দী তাড়ার সঙ্গে আগ্রহের কথাও যোগ করেন, আর শব্দ বাছাইয়ের দিকে নজর ফেরান: তারা এ কাজ করে, আল্লাহ শুধু এটুকু জানিয়ে থামেননি, জানিয়েছেন যে তারা এর দিকে দৌড়ায়। অভিযোগ তাই কাজটুকুর চেয়ে বড়। অভিযোগ কাজটার প্রতি লোভের, আর কাজের আগে যে একটু থামা দরকার ছিল, সেই না-থামার।"
+          },
+          {
+            "en": "The same verb runs through this surah and beyond it. In 5:41 people race into disbelief, and that scene is told there. In 5:52, which also opens with seeing, the ones who hurry are those with a sickness in their hearts. Yet 3:114, 21:90 and 23:61 use the very same words, yusari'una fi, for people who race into good deeds. Speed, then, is not what is blamed. The verb takes its colour from what comes after it, and it leaves the reader asking not whether he hurries but where.",
+            "bn": "একই ক্রিয়া এ সূরায় বারবার আসে, সূরার বাইরেও আসে। ৫:৪১ আয়াতে লোকে দৌড়ায় কুফরের দিকে, সে দৃশ্যের কথা সেখানেই বলা আছে। ৫:৫২ আয়াতও শুরু হয় দেখা দিয়ে, আর সেখানে যারা ছোটে তাদের অন্তরে রোগ। অথচ ৩:১১৪, ২১:৯০ আর ২৩:৬১ আয়াতে হুবহু এই শব্দ, ইউসারিঊনা ফী, এসেছে তাদের জন্য যারা ভালো কাজে দৌড়ায়। দোষ তাহলে গতির নয়। ক্রিয়াটির রং ঠিক হয় তার পরের শব্দে। পাঠকের জন্য প্রশ্নটা তাই এই নয় যে আমি ছুটছি কি না। প্রশ্ন হলো, ছুটছি কোন দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Deed Runs by Itself",
+          "bn": "কাজ যখন আপনা থেকেই চলে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an, citing Ruh al-Ma'ani, hears something more in the racing. These traits had become chronic, and the deeds had become habits so ingrained that people moved toward them by themselves, even without intending it. Ma'arif draws a general rule: a good or bad deed done again and again becomes part of a person's inmost being, and after that it takes no effort and meets no hesitation. Anyone can test this on himself. The first time costs a struggle; much later there is nothing left to struggle with.",
+            "bn": "রূহুল মাআনীর বরাতে মাআরিফুল কুরআন এই দৌড়ের মধ্যে আরও কিছু শুনতে পায়। স্বভাবগুলো তাদের মধ্যে পুরোনো রোগের মতো বসে গিয়েছিল। কাজগুলো এমন পাকা অভ্যাস হয়ে গিয়েছিল যে ইচ্ছা না করলেও তারা আপনা থেকেই সেদিকে চলত। এখান থেকে মাআরিফ একটা সাধারণ নিয়ম টানে: ভালো হোক বা মন্দ, কোনো কাজ বারবার করলে তা মানুষের ভেতরের অংশ হয়ে যায়, তারপর তা করতে কষ্ট লাগে না, দ্বিধাও জাগে না। যে কেউ নিজের জীবনে এটা মিলিয়ে দেখতে পারেন। প্রথমবার মনের সঙ্গে লড়তে হয়। অনেক দিন পরে লড়ার মতো কিছুই আর বাকি থাকে না।"
+          },
+          {
+            "en": "The rule has a hopeful half, and Ma'arif gives it in the same place. The same thing holds for the prophets and the people of Allah in their good traits, and 3:114 describes the good with the same expression. On 5:63 it adds how the spiritual teachers used this. They did not chase each wrong act separately but treated the trait beneath it. Greed is its example: from greed come bribes, income from interest, and even theft. Set the trait right, it says, and the deeds that issue from it begin to come right too.",
+            "bn": "নিয়মটার একটা আশার দিকও আছে, মাআরিফ একই জায়গায় তা বলে দেয়। নবীগণ আর আল্লাহওয়ালাদের ভালো স্বভাবের বেলায়ও কথাটা খাটে, আর ৩:১১৪ আয়াত ভালোদের বর্ণনা দেয় এই একই শব্দে। ৫:৬৩ আয়াতের আলোচনায় মাআরিফ বলে, আত্মশুদ্ধির শিক্ষকেরা এটা কীভাবে কাজে লাগাতেন। তাঁরা প্রতিটি মন্দ কাজের পেছনে আলাদা করে ছুটতেন না, তার নিচের স্বভাবটার চিকিৎসা করতেন। উদাহরণ হলো লোভ। লোভ থেকেই আসে ঘুষ, সুদের আয়, এমনকি চুরিও। মাআরিফের কথা, স্বভাব ঠিক হলে তা থেকে বেরোনো কাজগুলোও ঠিক হতে শুরু করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Words for Wrong",
+          "bn": "গুনাহ আর সীমা পেরোনো"
+        },
+        "p": [
+          {
+            "en": "What is al-ithm, the sin they race into? As-Suddi, in at-Tabari, says it is disbelief. At-Tabari grants that this may be sound, then prefers the wider sense: they race into every kind of disobedience to Allah and hold back from none of it, disbelief or anything else. His reason is the wording, since Allah spoke of sin in general and did not single out one sin over another. Al-Muyassar gives lying and false speech as its examples. Al-Baghawi records two views: acts of disobedience, or what they concealed of the Torah.",
+            "bn": "যে ইসমের দিকে তারা দৌড়ায়, তা কী? তাবারীতে সুদ্দী বলেন, কুফর। তাবারী মানেন যে কথাটা সঠিক হতে পারে, তবে তিনি বেছে নেন ব্যাপক অর্থ: আল্লাহর সব রকম নাফরমানির দিকেই তারা ছোটে, কুফর হোক বা অন্য কিছু, কোনোটা থেকেই হাত গুটায় না। তাঁর যুক্তি শব্দের মধ্যেই। আল্লাহ সাধারণভাবে গুনাহের কথা বলেছেন, কোনো একটিকে আলাদা করেননি। মুয়াসসার উদাহরণ দেয় মিথ্যা আর বানানো কথার। বাগাভী দুটি মত আনেন: নাফরমানির কাজ, অথবা তাওরাতের যা তারা লুকিয়েছিল।"
+          },
+          {
+            "en": "Al-'udwan spreads in the same way. For at-Tabari it is going past the limit Allah set for them, in everything He set. In al-Baghawi's first view it is wrongdoing, zulm; in the second it is what they added to the Torah, as ithm was what they hid of it. Ibn Kathir speaks of aggression against people. As-Sa'di separates the pair by asking who is wronged: ithm is the disobedience that touches the Creator's right, 'udwan the aggression against His creatures. These readings are left side by side here.",
+            "bn": "উদওয়ান শব্দের অর্থও এভাবেই ছড়িয়ে যায়। তাবারীর কাছে এর মানে আল্লাহ তাদের জন্য যেখানে যে সীমা টেনেছেন, তা পেরিয়ে যাওয়া। বাগাভীর প্রথম মতে এটা জুলুম। দ্বিতীয় মতে এটা তাওরাতে তাদের বাড়ানো অংশ, যেমন ইসম ছিল তাদের লুকানো অংশ। ইবন কাসীর বলেন মানুষের উপর বাড়াবাড়ির কথা। সা'দী শব্দ দুটিকে আলাদা করেন একটা প্রশ্ন দিয়ে, কার হক নষ্ট হলো? ইসম সেই নাফরমানি যা স্রষ্টার হকের সঙ্গে জড়িত, আর উদওয়ান সৃষ্টির উপর বাড়াবাড়ি। মতগুলো এখানে পাশাপাশি রাখা হলো।"
+          },
+          {
+            "en": "The pair is not reserved for other people. Near the start of this same surah, 5:2 tells the believers not to cooperate in al-ithm wal-'udwan, sin and aggression, and 58:9 tells them not to confer about these two in private. The words that describe the racers here had already been set before Muslims as something they could fall into, and help each other into. It is hard to hear 5:62 as news about somebody else when the surah began by warning its own reader off the same two things.",
+            "bn": "শব্দের এই জোড়া শুধু অন্যদের জন্য তুলে রাখা নয়। এ সূরারই শুরুর দিকে ৫:২ আয়াত মুমিনদের বলে, ইসম আর উদওয়ানে একে অন্যকে সাহায্য কোরো না। ৫৮:৯ আয়াত বলে, এ দুটি নিয়ে গোপনে পরামর্শও কোরো না। এখানে যে শব্দে ছুটে চলা লোকদের কথা বলা হলো, সে শব্দ আগেই মুসলিমদের সামনে রাখা হয়েছে এমন জিনিস হিসেবে, যাতে তারাও পড়তে পারে, একে অন্যকে ঠেলেও দিতে পারে। যে সূরা শুরুতেই নিজের পাঠককে এ দুটি থেকে সাবধান করেছে, তার ৫:৬২ আয়াতকে অন্যের খবর ভেবে শোনা কঠিন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fed and Still Hungry",
+          "bn": "খেয়েও যার খিদে মেটে না"
+        },
+        "p": [
+          {
+            "en": "The third thing is aklihimu s-suht, their eating of suht. At-Tabari explains it as the bribe they took from people for judging against Allah's ruling, and al-Baghawi simply as bribes. As-Sa'di takes it as the unlawful in general. Ibn Kathir words it as eating people's wealth by falsehood, and his abridged English version names bribes and riba. These run from the narrow end of one meaning to the wide end: income a person has no right to, whatever name it goes by.",
+            "bn": "তৃতীয় জিনিসটি আকলিহিমুস সুহত, তাদের সুহত খাওয়া। তাবারীর ব্যাখ্যায় এটা সেই ঘুষ, যা তারা আল্লাহর হুকুমের উল্টো রায় দিতে মানুষের কাছ থেকে নিত। বাগাভী এক শব্দে বলেন, ঘুষ। সা'দীর কাছে এটা যেকোনো হারাম। ইবন কাসীর বলেন অন্যায়ভাবে মানুষের মাল খাওয়ার কথা, আর তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে নাম আসে ঘুষ আর সুদের। একই অর্থের সরু মাথা থেকে চওড়া মাথা পর্যন্ত এগুলো ছড়ানো: যে আয়ে মানুষের কোনো হক নেই, তাকে যে নামেই ডাকা হোক।"
+          },
+          {
+            "en": "Why such a word? In the Qur'an the noun comes only in this surah, in 5:42, 5:62 and 5:63, and the commentators explain it at the first. At-Tabari traces it to ravenous hunger: a man whose stomach is called mashut eats much and is never found anything but hungry, and the bribe-taker's greed resembles his. Al-Qurtubi and al-Baghawi trace it to destruction, citing 20:61, where Musa (AS) warns of a punishment that wipes people out. Unlawful wealth is called suht, al-Qurtubi says, because it wipes away acts of obedience.",
+            "bn": "এমন শব্দ কেন? কুরআনে এই বিশেষ্যটি এসেছে শুধু এ সূরায়, ৫:৪২, ৫:৬২ আর ৫:৬৩ আয়াতে, আর তাফসীরকারেরা এর ব্যাখ্যা দেন প্রথম জায়গাটিতে। তাবারী এর গোড়া খুঁজে পান প্রচণ্ড ক্ষুধায়। যার পেটকে মাসহূত বলা হয়, সে প্রচুর খায়, তবু তাকে সব সময় ক্ষুধার্তই পাওয়া যায়। ঘুষখোরের লোভও তেমনি। কুরতুবী আর বাগাভী এর গোড়া দেখেন ধ্বংসে, আর আনেন ২০:৬১ আয়াত, যেখানে মূসা (আঃ) এমন আযাবের ভয় দেখান যা মানুষকে নিশ্চিহ্ন করে দেয়। কুরতুবী বলেন, হারাম মালকে সুহত বলা হয় কারণ তা নেক আমল মুছে দেয়।"
+          },
+          {
+            "en": "If aggression and unlawful eating are both sins, why name them after sin? Ma'arif al-Qur'an, citing al-Bahr al-Muhit, answers that they are singled out to stress the ruin these two bring on one and all. A sold verdict shows it. The person who lost is wronged, the person who paid learns that money wins, and everyone who comes to that court afterwards has less reason to trust it. The verse passes from the general word to two sins whose damage does not stay with the one who commits them.",
+            "bn": "বাড়াবাড়ি আর হারাম খাওয়া দুটোই যদি গুনাহ হয়, তবে গুনাহের পরে আলাদা করে এদের নাম কেন? আল-বাহরুল মুহীতের বরাতে মাআরিফুল কুরআন উত্তর দেয়, এ দুটি সবার উপর যে সর্বনাশ আনে, তার উপর জোর দিতেই আলাদা উল্লেখ। বিক্রি হওয়া একটা রায়ের কথা ভাবুন। যে হারল, তার উপর জুলুম হলো। যে টাকা দিল, সে শিখল টাকাতেই জেতা যায়। আর এরপর যারা সেই আদালতে আসবে, তাদের ভরসার কারণ কমে গেল। আয়াত তাই সাধারণ শব্দ থেকে এগিয়ে যায় এমন দুই গুনাহের দিকে, যার ক্ষতি শুধু গুনাহগারের কাছে আটকে থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Did, Those Who Watched",
+          "bn": "যারা করল, যারা দেখল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari hears an oath in the ending: I swear, wretched is the work they used to do. Then 5:63 asks why their rabbis and scholars did not forbid them, and closes almost word for word, la-bi'sa ma kanu yasna'un. Only the last verb changes. Ibn Zayd, in at-Tabari, says the two verbs are one: those who did not forbid were told what those who did it were told. Ma'arif al-Qur'an reports a distinction instead: 'amal is done with intention, while sun' is done with intention and repeatedly, as a settled practice. Both explanations are left standing.",
+            "bn": "শেষ কথাটায় তাবারী শপথ শুনতে পান: কসম, তারা যা করত তা কতই না নিকৃষ্ট কাজ। এরপর ৫:৬৩ আয়াত জিজ্ঞেস করে, তাদের রব্বানী আর আলেমরা তাদের নিষেধ করল না কেন? সে আয়াতও শেষ হয় প্রায় একই কথায়, লাবি'সা মা কানূ ইয়াসনাঊন। বদলায় শুধু শেষ ক্রিয়াটি। তাবারীতে ইবন যায়দ বলেন, ক্রিয়া দুটি আসলে এক: যারা নিষেধ করেনি তাদেরও তা-ই বলা হলো, যা বলা হলো যারা করেছে তাদের। মাআরিফুল কুরআন বরং একটা পার্থক্যের কথা আনে: আমল হলো ইচ্ছা করে করা কাজ, আর সুন' হলো ইচ্ছা করে, বারবার, পাকা অভ্যাস হিসেবে করা কাজ। দুটি ব্যাখ্যাই এখানে রইল।"
+          },
+          {
+            "en": "No commentary read here attaches a hadith to 5:62. On 5:63 Ibn Kathir brings Jarir's report about people able to stop a wrong. Ibn Majah (4009) has it from 'Ubaydullah ibn Jarir, from his father, with no grading there: \"There is no people among whom sins are committed when they are stronger and of a higher status (i.e. they have the power and ability to stop the sinners) and they do not change them, but Allah will send His punishment upon them all.\" The bracket is the translator's. It belongs to the next verse, and to those who have the power.",
+            "bn": "এখানে পড়া কোনো তাফসীর ৫:৬২ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি। ৫:৬৩ আয়াতে ইবন কাসীর আনেন জারীরের বর্ণনা, অন্যায় থামাতে পারে এমন লোকদের নিয়ে। ইবন মাজাহ (৪০০৯) তা এনেছেন উবায়দুল্লাহ ইবন জারীর থেকে, তিনি তাঁর পিতা থেকে, আর সেখানে কোনো মান বলেননি: \"যে জাতির মধ্যে গুনাহের কাজ হয়, অথচ তারা গুনাহগারদের চেয়ে শক্তিশালী ও মর্যাদায় উপরে (অর্থাৎ থামানোর ক্ষমতা ও সামর্থ্য তাদের আছে), তবু তারা তা বদলায় না, আল্লাহ তাদের সবার উপরই তাঁর শাস্তি পাঠাবেন।\" বন্ধনীর কথাটুকু অনুবাদকের। হাদীসটি পরের আয়াতের, আর তাদের জন্য যাদের হাতে ক্ষমতা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Deed Is Called Wretched",
+          "bn": "নিকৃষ্ট বলা হলো কাজকে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: certain people, in the time and place this surah speaks to, and what they were seen doing. It licenses nothing against any living person or community. It is no verdict on Jews today, no reason to think less of a neighbour or a colleague because of the people he comes from, and no support for any slur, old or new, against a people. The verse said many, not all, and its last clause calls what they did wretched.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যাদের বর্ণনা দেয় তাদেরই বর্ণনা দেয়: এ সূরা যে সময় আর যে জায়গার কথা বলছে, সেখানকার কিছু মানুষ, আর তাদের যা করতে দেখা যেত। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। এটা আজকের ইহুদিদের নিয়ে কোনো রায় নয়। কোনো প্রতিবেশী বা সহকর্মী কোন জাতির মানুষ, তা দেখে তাকে ছোট করে দেখার কারণও নয়। কোনো জাতিকে নিয়ে পুরোনো বা নতুন কোনো গালির পক্ষেও এখানে কিছু নেই। আয়াত বলেছে অনেকে, সবাই নয়, আর তার শেষ কথা নিকৃষ্ট বলেছে তাদের কাজকে।"
+          },
+          {
+            "en": "The same measure falls on us. A Muslim judge who takes a bribe, an official who sells his signature, a trader who hurries to a gain he knows is not his: each is doing what this verse names, and the name he carries does not change the deed. The believers are given the same prohibition in 2:188, where eating one another's wealth and carrying it to the judges is told in full.",
+            "bn": "একই মাপকাঠি আমাদের উপরও পড়ে। যে মুসলিম বিচারক ঘুষ নেন, যে কর্মকর্তা নিজের সই বিক্রি করেন, যে ব্যবসায়ী জেনেশুনে অন্যের হকের লাভের দিকে ছোটেন, তাঁরা প্রত্যেকে সেই কাজই করছেন যার নাম এ আয়াত নিয়েছে। নিজের পরিচয় দিয়ে কাজটা বদলে যায় না। মুমিনদের একই নিষেধ দেওয়া হয়েছে ২:১৮৮ আয়াতে, একে অন্যের মাল খাওয়া আর তা বিচারকের কাছে নিয়ে যাওয়ার কথা সেখানে বিস্তারিত আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where My Feet Are Quick",
+          "bn": "আমার পা কোন দিকে দ্রুত"
+        },
+        "p": [
+          {
+            "en": "So the verse can be held up to an ordinary week. What do I do without having to decide? A hand passes on a rumour before the mind has asked whether it is true. A tongue is ready with a lie that saves a small embarrassment. The first false expense claim costs a night's sleep, and later ones are filled in over tea. The sign to look for is the missing hesitation. Where I no longer pause over something I know is wrong, the racing has already begun.",
+            "bn": "আয়াতটি তাই একটা সাধারণ সপ্তাহের সামনে ধরা যায়। কোন কাজগুলো করতে আমাকে আর ভাবতেই হয় না? কথাটা সত্যি কি না মন তা জিজ্ঞেস করার আগেই হাত গুজব পাঠিয়ে দেয়। একটু লজ্জা বাঁচাতে জিভের ডগায় মিথ্যা তৈরি থাকে। খরচের প্রথম ভুয়া বিলটা এক রাতের ঘুম কেড়ে নেয়, পরেরগুলো চা খেতে খেতেই লেখা হয়ে যায়। যে লক্ষণটা খুঁজতে হবে তা হলো হারিয়ে যাওয়া দ্বিধা। অন্যায় জেনেও যেখানে আমি আর থামি না, দৌড় সেখানে শুরু হয়ে গেছে।"
+          },
+          {
+            "en": "The cure is in the same verb. 3:133 calls the believers to hasten to forgiveness from their Lord and to a Garden as wide as the heavens and the earth. Repetition, which hardened the bad habit, can build the good one: the prayer caught early in its time, the debt paid on the day it is due, the sum that was not mine returned before evening. The first few times each will cost something. Done often enough, it becomes what my feet do by themselves.",
+            "bn": "চিকিৎসাও আছে একই ক্রিয়ার ভেতরে। ৩:১৩৩ আয়াত মুমিনদের ডাকে রবের মাগফিরাতের দিকে দৌড়াতে, আর সেই জান্নাতের দিকে যা আসমান ও যমীনের মতো প্রশস্ত। যে বারবার করা মন্দ অভ্যাসকে শক্ত করেছিল, সেই বারবার করাই ভালো অভ্যাস গড়তে পারে: ওয়াক্তের শুরুতেই নামায ধরা, যেদিন দেওয়ার কথা সেদিনই ঋণ শোধ করা, যে টাকা আমার নয় তা সন্ধ্যার আগেই ফিরিয়ে দেওয়া। প্রথম কয়েকবার প্রতিটিতে কিছু না কিছু কষ্ট হবে। বারবার করতে করতে একদিন আমার পা নিজে থেকেই সেদিকে চলবে।"
+          }
+        ]
+      }
+    ]
+  },
   "5:64": {
     "sections": [
       {

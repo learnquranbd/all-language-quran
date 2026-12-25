@@ -60253,6 +60253,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Read a verse with what stands above it before you apply it to anyone, and walk out of what is wrong today, while leaving is still in your hands.",
     "lessonBn": "কোনো আয়াত কারও উপর খাটানোর আগে তার উপরেরটুকু পড়ুন, আর অন্যায় থেকে আজই বেরিয়ে আসুন, বেরোনো যখন এখনো আপনার হাতে।"
+  },
+  "5:62": {
+    "reflectionEn": "The verse could have said that they sin. It says they race into it. There is a difference between a person who slips and a person whose feet already know the way. The first time we do something wrong, something in us resists. If we go back often enough, the resistance falls quiet and the deed runs by itself. That is the sight here: sin, aggression against others, and wealth eaten without right, all at a run. It speaks of many, not of all, and it blames what they did; it hands us no verdict on any people living now. What it hands us is a question about our own speed. What do I hurry toward, and what do I keep putting off until tomorrow?",
+    "reflectionBn": "আয়াত বলতে পারত, তারা গুনাহ করে। বলেছে, তারা গুনাহের দিকে দৌড়ায়। যার পা একবার পিছলে যায়, আর যার পা পথটা মুখস্থ করে ফেলেছে, দুজন এক নয়। প্রথমবার কোনো অন্যায় করতে গেলে ভেতর থেকে কিছু একটা বাধা দেয়। বারবার গেলে সেই বাধা চুপ হয়ে যায়, কাজটা তখন আপনা থেকেই চলে। এখানে সেই দৃশ্যই দেখানো হচ্ছে: গুনাহ, অন্যের উপর বাড়াবাড়ি, হক ছাড়া মাল খাওয়া, সবই দৌড়ের উপর। আয়াত বলছে অনেকের কথা, সবার নয়, আর দোষ দিচ্ছে তাদের কাজকে। আজকের কোনো জাতির বিরুদ্ধে কোনো রায় সে আমাদের হাতে দেয় না। দেয় নিজের গতি নিয়ে একটা প্রশ্ন। আমি কোন দিকে ছুটি, আর কোন কাজটা রোজ কালকের জন্য ফেলে রাখি?",
+    "pointsEn": [
+      "Which wrong thing do I now do without the hesitation I felt the first time?",
+      "Is there money in my hands this month that I would not want to explain to the person it came from?",
+      "When a good deed and a doubtful gain call me at the same moment, which one do I get up for faster?",
+      "Has a wrong of mine spread past me, so that someone else paid for it or learned it from me?",
+      "Do I say many when I mean many, or do I let it slide into all when I speak about other people?"
+    ],
+    "pointsBn": [
+      "কোন অন্যায়টা আমি এখন অনায়াসে করি, অথচ প্রথমবার করতে গিয়ে থমকে গিয়েছিলাম?",
+      "এ মাসে আমার হাতে কি এমন কোনো টাকা আছে, যার হিসাব সেই টাকার মালিককে দিতে আমার অস্বস্তি হবে?",
+      "ভালো একটা কাজ আর সন্দেহের একটা লাভ যখন একসঙ্গে ডাকে, কোনটার জন্য আমি তাড়াতাড়ি উঠি?",
+      "আমার কোনো অন্যায় কি আমাকে ছাড়িয়ে গেছে, যার দাম অন্য কেউ দিয়েছে বা যা অন্য কেউ আমার কাছে শিখেছে?",
+      "অন্যদের কথা বলার সময় অনেকে বোঝাতে কি অনেকেই বলি, নাকি কথাটা গড়িয়ে সবাই হয়ে যায়?"
+    ],
+    "lessonEn": "Watch what you hurry toward: a wrong repeated becomes a habit that runs by itself, so slow down before what is unlawful and be quick to do good.",
+    "lessonBn": "কোন দিকে ছুটছেন, খেয়াল রাখুন। বারবার করা অন্যায় একসময় আপনা থেকে চলা অভ্যাস হয়ে যায়। তাই হারামের সামনে থামুন, আর ভালো কাজে দেরি করবেন না।"
   }
 };
 
