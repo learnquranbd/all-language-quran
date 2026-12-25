@@ -59413,6 +59413,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "If you cannot give without hurting, give a kind word and cover the person's need; if you can give, let nothing painful follow it.",
     "lessonBn": "কষ্ট না দিয়ে দিতে না পারলে ভালো কথা বলুন আর মানুষটির অভাব ঢেকে রাখুন; আর দিতে পারলে তার পেছনে কোনো কষ্ট জুড়ে দেবেন না।"
+  },
+  "2:260": {
+    "reflectionEn": "A man who already believes asks his Lord to show him how the dead are given life. He is asked, have you not believed? He says yes, and then gives his reason: so that my heart may be at rest. The answer comes as a task for his own hands: four birds, a part of them on every hill, then a call, and they come to him in haste. Most of us will never be shown anything like it; we are asked to trust without seeing. Still, the verse teaches me how to bring a question to Allah. He begins with my Lord, he says yes before he explains, and what he seeks is rest, not an excuse. Do I ask like that?",
+    "reflectionBn": "যিনি আগেই ঈমান এনেছেন, তিনি রবের কাছে চাইছেন, মৃতকে কীভাবে জীবিত করা হয় তা তাঁকে দেখানো হোক। তাঁকে জিজ্ঞেস করা হলো, তুমি কি ঈমান আনোনি? তিনি বললেন, অবশ্যই এনেছি। তারপর কারণটা জানালেন: আমার অন্তর যেন প্রশান্ত হয়। জবাব এল এমন এক কাজ হয়ে, যা তাঁকে নিজের হাতে করতে হবে। চারটি পাখি, প্রতিটি পাহাড়ে তাদের একেক অংশ, তারপর একটা ডাক, আর তারা ছুটে চলে এল তাঁর কাছে। আমাদের বেশির ভাগ মানুষকে এমন কিছু কখনো দেখানো হবে না। আমাদের বলা হয়েছে না দেখেই ভরসা রাখতে। তবু আল্লাহর কাছে প্রশ্ন নিয়ে কীভাবে যেতে হয়, এ আয়াত আমাকে তা শেখায়। তিনি শুরু করেন 'হে আমার রব' বলে, ব্যাখ্যা দেওয়ার আগে বলেন 'অবশ্যই', আর তিনি খোঁজেন প্রশান্তি, অজুহাত নয়। আমিও কি এভাবে চাই?",
+    "pointsEn": [
+      "What question about the unseen have I been carrying in silence, and have I ever taken it to Allah in du'a?",
+      "When I ask how or why, am I looking for rest inside my faith, or for a reason to put off obeying?",
+      "Could I say yes to Allah first, and only then tell Him what my heart still longs for?",
+      "Which signs of life returning after death stand around me every year without my stopping to look?",
+      "When someone close to me asks a hard question about faith, do I answer with patience, or treat the asking itself as a fault?"
+    ],
+    "pointsBn": [
+      "গায়েবের কোন প্রশ্নটা আমি চুপচাপ মনে বয়ে বেড়াচ্ছি? দোয়ায় কখনো কি সেটা আল্লাহর কাছে নিয়ে গেছি?",
+      "আমি যখন জিজ্ঞেস করি 'কীভাবে' বা 'কেন', তখন কি ঈমানের ভেতরে থেকেই প্রশান্তি খুঁজি, নাকি হুকুম মানা পিছিয়ে দেওয়ার একটা কারণ খুঁজি?",
+      "আমি কি আগে আল্লাহকে 'অবশ্যই' বলতে পারি, তারপর তাঁকে জানাতে পারি আমার অন্তর এখনো কী চায়?",
+      "মৃত্যুর পর জীবন ফিরে আসার কোন নিদর্শনগুলো প্রতি বছর আমার চারপাশে ঘটে, অথচ আমি থেমে তাকাই না?",
+      "কাছের কেউ যখন ঈমান নিয়ে কঠিন কোনো প্রশ্ন করে, আমি কি ধৈর্য ধরে জবাব দিই, নাকি প্রশ্ন করাটাকেই দোষ মনে করি?"
+    ],
+    "lessonEn": "Bring your questions to Allah from inside your faith: say yes to Him first, then ask Him to rest your heart, and trust His power even where you are not shown.",
+    "lessonBn": "ঈমানের ভেতরে থেকেই প্রশ্ন নিয়ে আল্লাহর কাছে যান: আগে তাঁকে 'অবশ্যই' বলুন, তারপর অন্তরের প্রশান্তি চান, আর যা আপনাকে দেখানো হয়নি সেখানেও তাঁর কুদরতের ওপর ভরসা রাখুন।"
   }
 };
 

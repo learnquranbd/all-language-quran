@@ -22663,6 +22663,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:260": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Third Story of Revival",
+          "bn": "জীবন ফেরানোর তৃতীয় কাহিনি"
+        },
+        "p": [
+          {
+            "en": "Wa-idh qala Ibrahimu rabbi arini: and when Ibrahim said, my Lord, show me. At-Tabari reads the verse as joined to what came before it, the man who argued with Ibrahim (AS) in 2:258 and the man who passed a ruined town in 2:259. Have you not seen, he explains, does not mean seeing with the eyes. It means seeing with the heart: have you not known, so that you call it to mind? Al-Muyassar opens with a command to the Messenger to mention Ibrahim's request to his Lord.",
+            "bn": "ওয়া ইয কালা ইবরাহীমু রাব্বি আরিনী: আর যখন ইবরাহীম বললেন, হে আমার রব, আমাকে দেখান। তাবারী আয়াতটিকে আগের কথার সঙ্গে জুড়ে পড়েন। আগে ছিল ২:২৫৮ আয়াতে ইবরাহীম (আঃ)-এর সঙ্গে তর্ক করা লোকটির কথা, আর ২:২৫৯ আয়াতে বিধ্বস্ত জনপদের পাশ দিয়ে যাওয়া লোকটির কথা। তিনি বোঝান, 'আপনি কি দেখেননি' বলতে চোখের দেখা নয়, অন্তরের দেখা। মানে, আপনি কি জানেন না, যাতে কথাটা মনে পড়ে? মুয়াসসার শুরু করে রাসূলকে দেওয়া হুকুম দিয়ে: উল্লেখ করুন রবের কাছে ইবরাহীমের সেই আবেদনের কথা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an counts this as the third story in the passage. In 2:259 the sign was worked on the traveller himself, and that article tells it. Here the asker is Ibrahim (AS), the khalil, the close friend of Allah, and the sign is placed in his own hands. As-Sa'di finds in it the greatest proof to the senses that Allah has the power to give life to the dead for the resurrection and the recompense. Ibrahim (AS), he says, was already certain of this from what Allah had told him.",
+            "bn": "মাআরিফুল কুরআনের হিসাবে এ অংশের এটা তৃতীয় কাহিনি। ২:২৫৯ আয়াতে নিদর্শন ঘটেছিল পথিকের নিজের ওপরেই, সে কথা আছে ওই আয়াতের লেখায়। এখানে আবেদন করছেন আল্লাহর খলীল, তাঁর অন্তরঙ্গ বন্ধু ইবরাহীম (আঃ), আর নিদর্শনটা তুলে দেওয়া হলো তাঁর নিজের হাতে। সা'দী এতে দেখেন সবচেয়ে বড় এক প্রমাণ, যা ইন্দ্রিয় দিয়ে ধরা যায়: পুনরুত্থান আর প্রতিদানের জন্য মৃতকে জীবিত করার ক্ষমতা আল্লাহর আছে। তিনি বলেন, আল্লাহর জানানোর কারণে ইবরাহীম (আঃ) আগেই এতে নিশ্চিত ছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Stirred the Request",
+          "bn": "কী থেকে এ আবেদন"
+        },
+        "p": [
+          {
+            "en": "What made him ask? At-Tabari lists several answers. In the first, Ibrahim (AS) came upon a dead animal. Qatada says that beasts had shared it out among them. Ad-Dahhak says that winds and predators had divided it, and that he knew Allah was able to revive it. Ibn Jurayj says it was the carcass of a donkey, and that he said: my Lord, I know that You will gather it from the bellies of these beasts and birds. Al-Baghawi, who adds al-Hasan's name, describes creatures of sea, land and air each taking a share.",
+            "bn": "কী দেখে তিনি এ আবেদন করলেন? তাবারী কয়েকটি জবাব আনেন। প্রথমটিতে ইবরাহীম (আঃ) এক মরা জন্তুর পাশ দিয়ে যাচ্ছিলেন। কাতাদা বলেন, পশুরা সেটা নিজেদের মধ্যে ভাগ করে নিয়েছিল। দাহহাক বলেন, বাতাস আর হিংস্র জন্তু সেটা ছড়িয়ে ফেলেছিল, আর তিনি জানতেন যে আল্লাহ তা জীবিত করতে সক্ষম। ইবন জুরাইজ বলেন, সেটা ছিল গাধার মৃতদেহ, আর তিনি বলেছিলেন: হে আমার রব, আমি জানি, এই জন্তু আর পাখিদের পেট থেকে আপনি একে একত্র করবেনই। বাগাভী এঁদের সঙ্গে হাসানের নামও যোগ করেন। তাঁর বর্ণনায় সাগর, স্থল আর আকাশের প্রাণীরা যে যার ভাগ নিচ্ছিল।"
+          },
+          {
+            "en": "Ibn Ishaq ties the request to the debate with Nimrod in 2:258. He asked, says Ibn Ishaq, with no doubt in Allah or in His power; he loved to know it, and his heart longed for it. At-Tabari finds these two answers close in meaning, since in both he wished to see what he already knew by report. As-Suddi and Sa'id ibn Jubayr link it instead to the news that Allah had taken him as khalil. In the tafsirs read here, none of these accounts is traced back to the Prophet ﷺ.",
+            "bn": "ইবন ইসহাক আবেদনটাকে জোড়েন ২:২৫৮ আয়াতে নমরূদের সঙ্গে বিতর্কের সঙ্গে। তাঁর কথায়, আল্লাহ বা তাঁর কুদরত নিয়ে কোনো সন্দেহ থেকে তিনি চাননি। তিনি বিষয়টা জানতে ভালোবাসতেন, তাঁর অন্তর এর জন্য ব্যাকুল ছিল। তাবারীর চোখে এ দুটি জবাব অর্থে কাছাকাছি, কারণ দুটোতেই তিনি যা খবরের মাধ্যমে জানতেন তা চোখে দেখতে চেয়েছিলেন। সুদ্দী আর সাঈদ ইবন জুবাইর একে জোড়েন অন্য এক উপলক্ষের সঙ্গে: আল্লাহ তাঁকে খলীল বানিয়েছেন, এ সুসংবাদ। এখানে পড়া তাফসীরগুলোতে এসব বর্ণনার কোনোটির সূত্র নবী ﷺ পর্যন্ত পৌঁছায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking How, Not Whether",
+          "bn": "প্রশ্নটা কীভাবে, সত্যি কি না নয়"
+        },
+        "p": [
+          {
+            "en": "Arini kayfa tuhyi l-mawta: show me how You give life to the dead. Did the words come from doubt? Al-Qurtubi puts the answer of the majority first. Ibrahim (AS) never doubted that Allah gives life to the dead, not at any time; he asked only to see it, because souls look out for the sight of what they have been told. Al-Akhfash, in al-Qurtubi, adds that he meant the seeing of the eye, not of the heart. As-Sa'di calls what he sought the rank of the eye of certainty.",
+            "bn": "আরিনী কাইফা তুহয়িল মাওতা: আমাকে দেখান, আপনি মৃতকে কীভাবে জীবিত করেন। কথাটা কি সন্দেহ থেকে এসেছিল? কুরতুবী সবার আগে রাখেন অধিকাংশ আলিমের জবাব। আল্লাহ মৃতকে জীবিত করেন, এতে ইবরাহীম (আঃ) কখনোই সন্দেহ করেননি, কোনো সময়েই না। তিনি শুধু চোখে দেখতে চেয়েছিলেন, কারণ মানুষের মন যা শুনেছে তা দেখার জন্য উৎসুক থাকে। কুরতুবীর উদ্ধৃতিতে আখফাশ যোগ করেন, তিনি চেয়েছিলেন চোখের দেখা, অন্তরের দেখা নয়। সা'দী বলেন, তিনি চেয়েছিলেন আইনুল ইয়াকীন, নিজের চোখে দেখে পাওয়া নিশ্চয়তার স্তর।"
+          },
+          {
+            "en": "Then there is the word itself. Al-Qurtubi quotes Ibn 'Atiyya: kayfa, how, asks about the state of a thing that exists and is settled both for the asker and for the asked, as in, how was the garment woven? Here it asks about the form that giving life takes, while the giving of life is itself settled. Al-Qurtubi also records, citing al-Mawardi, a claim that he asked to be shown how hearts are given life. It is dismissed as void, refuted by the explanation that follows in the verse.",
+            "bn": "এরপর শব্দটার দিকে তাকানো যাক। কুরতুবী ইবন আতিয়্যাকে উদ্ধৃত করেন: 'কাইফা' বা 'কীভাবে' দিয়ে এমন জিনিসের অবস্থা জানতে চাওয়া হয়, যা আছে এবং যা প্রশ্নকারী আর যাঁকে প্রশ্ন করা হচ্ছে দুজনের কাছেই স্থির। যেমন কেউ জিজ্ঞেস করে, কাপড়টা কীভাবে বোনা হলো? এখানে প্রশ্ন জীবনদানের ধরন নিয়ে, আর জীবনদান নিজে তো স্থির কথা। কুরতুবী মাওয়ার্দীর সূত্রে আরেকটা দাবিও আনেন যে তিনি দেখতে চেয়েছিলেন অন্তর কীভাবে জীবিত হয়। দাবিটা সেখানে বাতিল বলে নাকচ হয়েছে, কারণ আয়াতের পরের বর্ণনাই তা খণ্ডন করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A View Ibn 'Atiyya Refused",
+          "bn": "যে মত ইবন আতিয়্যা মানেননি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari also relates, and leans to, the view that a passing thought prompted the question. Ibn 'Atiyya, quoted by al-Qurtubi, rejects it. The saying of 'Ata' brought in its support, he answers, is about wanting to see. Whoever weighs the request and the rest of the verse finds that its words yield no doubt. Ibrahim (AS), he adds, knew this well, as his own words show: my Lord is He who gives life and causes death (2:258). Doubt is far from anyone whose foot is firm in faith; how much further, then, from the rank of a prophet and a khalil.",
+            "bn": "তাবারী এ মতটিও আনেন, আর সেদিকেই ঝোঁকেন, যে মনে আসা ক্ষণিকের এক ভাবনা থেকে প্রশ্নটি এসেছিল। কুরতুবীর উদ্ধৃতিতে ইবন আতিয়্যা তা নাকচ করেন। এর পক্ষে আতার যে উক্তি আনা হয়, তাঁর জবাবে সেটি চোখে দেখতে চাওয়ার কথা। আবেদনটা আর আয়াতের বাকি শব্দগুলো নিয়ে যে ভাববে, সে দেখবে এসব শব্দ থেকে কোনো সন্দেহ বের হয় না। তিনি যোগ করেন, ইবরাহীম (আঃ) এ কথা ভালো করেই জানতেন, তাঁর নিজের কথাতেই তা আছে: আমার রব তিনিই, যিনি জীবন দেন ও মৃত্যু ঘটান (২:২৫৮)। ঈমানে যার পা দৃঢ়, সন্দেহ তার থেকেই দূরে থাকে। তাহলে যিনি নবী ও খলীল, তাঁর মর্যাদা থেকে তা আরও কত দূরে।"
+          },
+          {
+            "en": "Al-Qurtubi approves this answer and adds his own. Such doubt, he says, may not be ascribed to the prophets, who all agree in believing in the resurrection. What Ibrahim (AS) asked was to witness how the parts of the dead are gathered after they have been scattered, and how sinews and skins are joined after they have been torn. The words show me how, he concludes, are a request to see the manner of it. This article's own voice stops where the verse does: Ibrahim (AS) was asked, and he said yes.",
+            "bn": "কুরতুবী এ জবাব সমর্থন করেন, তারপর নিজের কথাও যোগ করেন। তিনি বলেন, এমন সন্দেহ নবীদের ওপর আরোপ করা চলে না, পুনরুত্থানে ঈমানের ব্যাপারে তাঁরা সবাই এক। ইবরাহীম (আঃ) দেখতে চেয়েছিলেন, মৃতের ছড়িয়ে যাওয়া অংশগুলো কীভাবে একত্র হয়, আর ছিঁড়ে যাওয়া রগ ও চামড়া কীভাবে জোড়া লাগে। তাঁর সিদ্ধান্ত, 'আমাকে দেখান, কীভাবে' কথাটা ধরনটা চোখে দেখার আবেদন। এ লেখার নিজের কথা থামে ঠিক সেখানে, যেখানে আয়াত থামে: ইবরাহীম (আঃ)-কে জিজ্ঞেস করা হয়েছিল, আর তিনি বলেছিলেন, অবশ্যই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Humility in a Prophet's Sentence",
+          "bn": "নবীর এক বাক্যে বিনয়"
+        },
+        "p": [
+          {
+            "en": "Al-Bukhari, as Ibn Kathir notes, relates a hadith at this very verse. In his Sahih, number 4537, Abu Hurayrah (RA) narrates that the Messenger of Allah ﷺ spoke of doubt as belonging to us more than to Ibrahim (AS), and then gave the words of this verse: the request, the question and the answer. Muslim carries it too, at 151, with further clauses about Lut and Yusuf (AS). The full wording, in the longer form al-Bukhari has at 4694, is quoted in the article on 12:50; see also 11:81.",
+            "bn": "ইবন কাসীর জানান, বুখারী ঠিক এ আয়াতের জায়গাতেই একটি হাদিস এনেছেন। তাঁর সহীহ গ্রন্থের ৪৫৩৭ নম্বরে আবু হুরায়রা (রাঃ) বর্ণনা করেন, রাসূলুল্লাহ ﷺ জানিয়েছেন, সন্দেহের ব্যাপারে ইবরাহীম (আঃ)-এর চেয়ে আমাদের হকই বেশি। এরপর তিনি এ আয়াতের কথাগুলো বলেন: আবেদন, প্রশ্ন আর জবাব। মুসলিমও হাদিসটি এনেছেন ১৫১ নম্বরে, সেখানে লূত ও ইউসুফ (আঃ)-কে নিয়ে আরও কথা আছে। বুখারীর ৪৬৯৪ নম্বরের দীর্ঘ রূপে হাদিসটির পুরো পাঠ আছে ১২:৫০ আয়াতের লেখায়; আরও দেখুন ১১:৮১।"
+          },
+          {
+            "en": "Read in haste, the sentence can mislead. Ibn Kathir says that, without dispute, doubt here is not what a person without knowledge might take it to be. Al-Khattabi, in al-Baghawi, explains that it admits doubt neither for himself nor for Ibrahim (AS) but denies it of both: if I do not doubt, Ibrahim is worthier not to doubt. He said it, al-Khattabi adds, in humility. Al-Muzani, also in al-Baghawi, holds that neither doubted Allah's power to raise the dead; what they did not know was whether He would grant their request.",
+            "bn": "তাড়াহুড়া করে পড়লে বাক্যটা ভুল বোঝাতে পারে। ইবন কাসীর বলেন, যার জ্ঞান নেই সে এখানে সন্দেহ বলতে যা বুঝতে পারে, তা যে উদ্দেশ্য নয়, এতে কোনো মতভেদ নেই। বাগাভীর উদ্ধৃতিতে খাত্তাবী বোঝান, এ কথায় নবী ﷺ নিজের বা ইবরাহীম (আঃ)-এর কোনো সন্দেহ স্বীকার করছেন না, বরং দুজনের বেলাতেই তা অস্বীকার করছেন। মানে, আমি যদি সন্দেহ না করি, তবে সন্দেহ না করার ব্যাপারে ইবরাহীম আরও এগিয়ে। খাত্তাবীর মতে, কথাটা তিনি বলেছেন বিনয় থেকে। বাগাভীতেই মুযানীর মত আছে: আল্লাহ মৃতকে জীবিত করতে সক্ষম, এতে দুজনের কেউ সন্দেহ করেননি। আবেদন কবুল হবে কি না, শুধু সেটাই তাঁদের জানা ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Have You Not Believed? Yes",
+          "bn": "ঈমান আনোনি? অবশ্যই এনেছি"
+        },
+        "p": [
+          {
+            "en": "Awa lam tu'min: have you not believed? Al-Baghawi hears a testimony in it: you have believed, so why do you ask? Al-Qurtubi says the opening alif does not inquire but affirms, as in a line of Jarir's. Ma'arif al-Qur'an explains why it was said at all. Show me how can also be a challenge, the way we tell a man who we are sure cannot lift a load, let us see how you lift it. So Allah let Ibrahim (AS) answer bala, yes, and be clear of any such reading.",
+            "bn": "আওয়া লাম তু'মিন: তুমি কি ঈমান আনোনি? বাগাভী এতে শোনেন এক সাক্ষ্য: তুমি তো ঈমান এনেছই, তাহলে চাইছ কেন? কুরতুবী বলেন, শুরুর আলিফটা জানতে চাওয়ার নয়, স্বীকৃতি আদায়ের, যেমন জারীরের এক কবিতার পঙ্‌ক্তিতে আছে। কথাটা আদৌ কেন বলা হলো, মাআরিফুল কুরআন তা বোঝায়। 'দেখাও তো কীভাবে' কথাটা চ্যালেঞ্জও হতে পারে। যে লোক বোঝাটা তুলতে পারবে না বলে আমরা নিশ্চিত, তাকে যেমন বলি, দেখি তো কীভাবে তোলো। তাই আল্লাহ ইবরাহীম (আঃ)-কে 'বালা', অর্থাৎ 'অবশ্যই' বলার সুযোগ দিলেন, যাতে এমন কোনো অর্থ তাঁর কথায় কেউ না বসায়।"
+          },
+          {
+            "en": "Wa-lakin li-yatma'inna qalbi: but so that my heart may be at rest. The early glosses in at-Tabari differ. Qatada, ad-Dahhak and ar-Rabi': to grow in certainty. Mujahid: to add faith to my faith. Sa'id ibn Jubayr is reported with both of these, and also with rest in being Allah's khalil. Ibn 'Abbas: to know that You answer me when I call on You and give to me when I ask. At-Tabari himself explains the rest as the heart settling and growing calm in the certainty it holds.",
+            "bn": "ওয়ালাকিন লিইয়াতমাইন্না কালবী: তবে আমার অন্তর যাতে প্রশান্ত হয়। তাবারীতে আসা প্রথম যুগের ব্যাখ্যাগুলো এক নয়। কাতাদা, দাহহাক আর রাবী' বলেন, ইয়াকীন যাতে বাড়ে। মুজাহিদ বলেন, আমার ঈমানের সঙ্গে যাতে আরও ঈমান যোগ হয়। সাঈদ ইবন জুবাইর থেকে এ দুই কথাই এসেছে, আবার এসেছে আল্লাহর খলীল হওয়ার প্রশান্তির কথাও। ইবন আব্বাস (রাঃ) বলেন, যাতে জানতে পারি যে আমি ডাকলে আপনি সাড়া দেন, চাইলে আপনি দেন। তাবারীর নিজের ব্যাখ্যায় প্রশান্তি মানে, অন্তর যে ইয়াকীন ধরে আছে তাতেই থিতু আর শান্ত হওয়া।"
+          },
+          {
+            "en": "Ibn 'Atiyya, in al-Qurtubi, allows no increase here except the quieting of thought, since certainty, he says, does not come in portions. Ma'arif al-Qur'an separates two things: iman, certainty about the unseen held on a messenger's word, and itmi'nan, peace of heart, which may be missing while the form of a thing is unknown. It then warns against saying that Ibrahim (AS) had no such peace. Peace has grades; he had the grade of the prophets, and was asking for the highest, which comes with sight.",
+            "bn": "কুরতুবীর উদ্ধৃতিতে ইবন আতিয়্যা এখানে শুধু এক ধরনের বৃদ্ধিই মানেন: চিন্তার থিতিয়ে আসা। কারণ তাঁর মতে ইয়াকীন ভাগে ভাগে আসে না। মাআরিফুল কুরআন দুটি জিনিস আলাদা করে। ঈমান হলো রাসূলের কথায় ভরসা করে গায়েবের ব্যাপারে নিশ্চিত হওয়া। আর ইতমিনান হলো অন্তরের প্রশান্তি, কোনো কিছুর ধরন অজানা থাকলে যার অভাব থাকতে পারে। এরপর সেখানে সতর্ক করা হয়েছে, ইবরাহীম (আঃ)-এর এ প্রশান্তি ছিল না, এমন কথা বলা ঠিক নয়। প্রশান্তির স্তর আছে। নবীদের স্তর তাঁর ছিলই, তিনি চাইছিলেন সবচেয়ে উঁচুটা, যা আসে চোখে দেখার সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Birds, Cut or Gathered",
+          "bn": "চার পাখি: কাটা, না কাছে টানা"
+        },
+        "p": [
+          {
+            "en": "Fa-khudh arba'atan mina t-tayr: then take four birds. Which birds? Mujahid, Ibn Jurayj and Ibn Zayd, in at-Tabari, name the rooster, the peacock, the crow and the pigeon. Other lists come from Ibn 'Abbas, with a crane, a goose or a young ostrich among them. Ibn Kathir reports several, but says there is no use in fixing the names, for had it mattered the Qur'an would have stated it.",
+            "bn": "ফাখুয আরবাআতাম মিনাত তাইর: তাহলে চারটি পাখি নাও। কোন পাখি? তাবারীতে মুজাহিদ, ইবন জুরাইজ আর ইবন যায়দ নাম বলেন মোরগ, ময়ূর, কাক আর কবুতরের। ইবন আব্বাস (রাঃ) থেকে অন্য তালিকাও এসেছে, সেগুলোতে সারস, রাজহাঁস বা উটপাখির ছানার নাম আছে। ইবন কাসীর কয়েকটি তালিকা আনেন, তবে বলেন, নাম ঠিক করায় কোনো ফায়দা নেই। এতে জরুরি কিছু থাকলে কুরআনই তা বলে দিত।"
+          },
+          {
+            "en": "Fa-surhunna ilayka is recited with u and with i. Ibn 'Abbas, Mujahid, as-Suddi and many more take it as cut them up. 'Ata', Ibn Zayd and as-Sa'di take it as gather them to you, and those who read it so understand an unspoken then cut them. As-Sa'di gives the reason: that it should happen before your eyes and at your own hands. At-Tabari holds that u and i are forms from two dialects with a single sense here, cutting. Al-Baghawi reports both meanings.",
+            "bn": "ফাসুরহুন্না ইলাইকা শব্দটি পেশ দিয়েও পড়া হয়, যের দিয়েও। ইবন আব্বাস (রাঃ), মুজাহিদ, সুদ্দী আর আরও অনেকে এর মানে করেন, ওদের কেটে টুকরো করো। আতা, ইবন যায়দ আর সা'দী মানে করেন, ওদের নিজের কাছে টেনে নাও। যাঁরা এভাবে পড়েন, তাঁরা ধরে নেন এর পরে 'তারপর কাটো' কথাটা উহ্য আছে। সা'দী কারণটা বলেন: ঘটনাটা যেন তোমার চোখের সামনে, তোমার নিজের হাতেই ঘটে। তাবারীর মতে পেশ আর যের দুটি উপভাষার রূপ, এখানে দুটোর অর্থ একটাই: কাটা। বাগাভী দুই অর্থই আনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Hill, Then the Call",
+          "bn": "প্রতিটি পাহাড়, তারপর এক ডাক"
+        },
+        "p": [
+          {
+            "en": "Thumma j'al 'ala kulli jabalin minhunna juz'an: then put on every hill a part of them. Qatada and ar-Rabi' speak of four hills, Ibn Jurayj and as-Suddi of seven, and Mujahid simply of every hill. At-Tabari sides with Mujahid: kull, every, takes in the whole, so it means all the hills Ibrahim (AS) could reach, and for four or for seven he finds no proof. As-Sa'di says the hills near him. The aim, says at-Tabari, was to show him scattered parts brought together again from many places.",
+            "bn": "সুম্মাজআল আলা কুল্লি জাবালিম মিনহুন্না জুযআ: তারপর প্রতিটি পাহাড়ে ওদের একেক অংশ রাখো। কাতাদা আর রাবী' বলেন চারটি পাহাড়ের কথা, ইবন জুরাইজ আর সুদ্দী সাতটি, আর মুজাহিদ শুধু বলেন, প্রতিটি পাহাড়। তাবারী মুজাহিদের পক্ষে। 'কুল্ল' বা 'প্রতিটি' শব্দ সবটাকে ঘিরে নেয়, তাই অর্থ হলো ইবরাহীম (আঃ) যত পাহাড়ে পৌঁছাতে পারতেন তার সব। চার বা সাতের পক্ষে তিনি কোনো প্রমাণ পান না। সা'দী বলেন, তাঁর কাছাকাছি পাহাড়গুলো। তাবারীর কথায় উদ্দেশ্য ছিল তাঁকে দেখানো, নানা জায়গায় ছড়ানো টুকরোগুলো কীভাবে আবার একত্র হয়।"
+          },
+          {
+            "en": "Thumma d'uhunna: then call them. How can dead pieces be called? At-Tabari answers that this was a command of creation, not a command of worship, which would need someone there to obey it. Reports fill in the scene. Qatada says bone went to bone and feather to feather before his eyes. Ibn Kathir relates that he held the heads in his hand, and that each bird came for its own and refused any other. The verse itself tells none of this, so it stays with those who report it.",
+            "bn": "সুম্মাদউহুন্না: তারপর ওদের ডাকো। মরা টুকরোকে ডাকা যায় কীভাবে? তাবারীর জবাব, এ ছিল সৃষ্টির হুকুম, ইবাদতের হুকুম নয়। ইবাদতের হুকুমের জন্য আগে থেকেই হুকুম মানার মতো কেউ থাকা লাগে। বাকি দৃশ্যটা ভরাট করে নানা বর্ণনা। কাতাদা বলেন, তাঁর চোখের সামনেই হাড় ছুটল হাড়ের দিকে, পালক পালকের দিকে। ইবন কাসীরের বর্ণনায় মাথাগুলো ছিল তাঁর হাতে। প্রতিটি পাখি নিজের মাথার জন্যই এল, অন্যেরটা নিল না। আয়াত নিজে এসবের কিছুই বলে না, তাই কথাগুলো বর্ণনাকারীদের নামেই থাকল।"
+          },
+          {
+            "en": "Ya'tinaka sa'yan: they will come to you in haste. Al-Baghawi lists the senses of sa'y: hurrying at a run, walking rather than flying, or flying. For walking he offers a reason. Had they flown, someone might imagine that these were different birds, or that their legs were not sound. Ma'arif al-Qur'an argues in the same way. An-Nahhas, in al-Qurtubi, says the word is used of a bird in flight only as a figure of speech. As-Sa'di does speak of flight: full life, and coming with strength and speed on the wing.",
+            "bn": "ইয়া'তীনাকা সা'ইয়া: ওরা তোমার কাছে ছুটে আসবে। বাগাভী সা'ঈর কয়েকটি অর্থ দেন: দৌড়ে আসা, না উড়ে হেঁটে আসা, কিংবা উড়ে আসা। হেঁটে আসার পক্ষে তিনি কারণও দেন। উড়ে এলে কেউ ভাবতে পারত, এরা অন্য পাখি, অথবা এদের পা ঠিক নেই। মাআরিফুল কুরআনের যুক্তিও এ রকম। কুরতুবীর উদ্ধৃতিতে নাহহাস বলেন, উড়ন্ত পাখির বেলায় শব্দটা কেবল রূপক হিসেবেই চলে। তবে সা'দী ওড়ার কথাই বলেন: ওরা পাবে পূর্ণ জীবন, আর আসবে সেই শক্তি আর ওড়ার দ্রুততা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Such Sight Is Rare",
+          "bn": "এমন দেখা সবার জোটে না কেন"
+        },
+        "p": [
+          {
+            "en": "Wa'lam anna llaha 'azizun hakim: and know that Allah is Mighty, Wise. Ibn Kathir explains that nothing overcomes Him or holds out against Him, and that He is wise in His words, His acts, His law and His decree. As-Sa'di adds that He does nothing in vain. Ma'arif al-Qur'an hears in the name Wise the reason why such sight is not given to everybody. Allah could easily show it to every person, but then the special worth of believing without seeing would be lost.",
+            "bn": "ওয়া'লাম আন্নাল্লাহা আযীযুন হাকীম: আর জেনে রাখো, আল্লাহ মহাপরাক্রমশালী, প্রজ্ঞাময়। ইবন কাসীর বোঝান, কিছুই তাঁকে হারাতে পারে না, কিছুই তাঁর সামনে বাধা হয়ে দাঁড়াতে পারে না। আর তিনি প্রজ্ঞাময় তাঁর কথায়, কাজে, শরীয়তে আর তাকদীরে। সা'দী যোগ করেন, তিনি অর্থহীন কিছুই করেন না। এমন দৃশ্য সবাইকে কেন দেখানো হয় না, তার কারণ মাআরিফুল কুরআন খুঁজে পায় 'প্রজ্ঞাময়' নামটিতে। প্রতিটি মানুষকে তা দেখানো আল্লাহর জন্য মোটেও কঠিন নয়। কিন্তু তাহলে না দেখে ঈমান আনার বিশেষ মর্যাদাটা আর থাকত না।"
+          },
+          {
+            "en": "For everyone else there is the comparison. As these birds were raised from these hills, say Qatada and ar-Rabi' in at-Tabari, so Allah will raise people on the Day of Resurrection from every quarter of the earth. At-Tabari also relates that when 'Abdullah ibn 'Amr named 39:53 as the most hopeful verse, Ibn 'Abbas named this. Ibn 'Atiyya offers a reason: have you not believed shows that faith is enough, without endless digging. Whoever carries a question can bring it as Ibrahim (AS) did, saying my Lord first, then yes, then asking for rest.",
+            "bn": "বাকি সবার জন্য রইল তুলনাটা। তাবারীতে কাতাদা আর রাবী' বলেন, এ পাখিগুলোকে যেমন এসব পাহাড় থেকে ওঠানো হলো, কিয়ামতের দিন আল্লাহ মানুষকেও তেমনি ওঠাবেন পৃথিবীর সব প্রান্ত থেকে। তাবারী আরও বর্ণনা করেন, আবদুল্লাহ ইবন আমর (রাঃ) যখন সবচেয়ে আশা জাগানো আয়াত হিসেবে ৩৯:৫৩ আয়াতের নাম নিলেন, ইবন আব্বাস (রাঃ) নিলেন এ আয়াতের নাম। ইবন আতিয়্যা একটা কারণ দেখান: 'তুমি কি ঈমান আনোনি' কথাটা বুঝিয়ে দেয়, ঈমানই যথেষ্ট, অন্তহীন খোঁড়াখুঁড়ির দরকার নেই। যার মনে প্রশ্ন আছে, সে ইবরাহীম (আঃ)-এর মতো করেই তা আনতে পারে: আগে 'হে আমার রব', তারপর 'অবশ্যই', তারপর প্রশান্তির আবেদন।"
+          }
+        ]
+      }
+    ]
+  },
   "2:261": {
     "sections": [
       {
