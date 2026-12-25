@@ -62073,6 +62073,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Pray over every brother or sister in faith who dies and stand a while at the grave without weighing hearts, and spend your own life bringing your inside into line with what people see.",
     "lessonBn": "যে মুসলিমই মারা যান, তাঁর অন্তর মাপতে না বসে জানাযা পড়ুন, কবরের পাশে একটু দাঁড়ান। আর নিজের জীবনটা কাটান ভেতরকে বাইরের সঙ্গে মেলানোর কাজে।"
+  },
+  "9:73": {
+    "reflectionEn": "The Prophet ﷺ is told to strive against the disbelievers and the hypocrites of his time and to be stern with them. Some of the hypocrites he knew, because Allah had shown him. Yet they went on living among his Companions. When one of them denied what he had said and professed Islam, the word of his tongue was accepted, and what lay behind it was left to Allah. If he, who had been told, did not judge by what was hidden, what of me, who has been told nothing? This verse hands me no list of names. It sends me back to the only heart I can search, and asks whether what I say and what I carry there are the same.",
+    "reflectionBn": "নবী ﷺ-কে বলা হলো তাঁর সময়ের কাফির ও মুনাফিকদের বিরুদ্ধে জিহাদ করতে, তাদের প্রতি কঠোর হতে। মুনাফিকদের কারও কারও কথা তিনি জানতেন, কারণ আল্লাহ তাঁকে জানিয়ে দিয়েছিলেন। তবু তারা তাঁর সাহাবীদের মাঝেই থেকে গেল। তাদের কেউ যখন নিজের বলা কথা অস্বীকার করে নিজেকে মুসলিম বলত, তার মুখের কথাই মেনে নেওয়া হতো, পেছনে যা আছে তা ছেড়ে দেওয়া হতো আল্লাহর উপর। যাঁকে জানানো হয়েছিল, তিনিই যদি লুকানো বিষয় ধরে ফয়সালা না করেন, তবে আমি কে, যাকে কিছুই জানানো হয়নি? এ আয়াত আমার হাতে কোনো নামের তালিকা দেয় না। আমাকে ফিরিয়ে দেয় সেই একটিমাত্র অন্তরের কাছে, যেখানে আমি খুঁজে দেখতে পারি। আর জিজ্ঞেস করে, মুখে যা বলি আর ভেতরে যা বয়ে বেড়াই, দুটো কি এক?",
+    "pointsEn": [
+      "Whom have I quietly decided is insincere, and what do I actually know beyond what they said and did in front of me?",
+      "When I have to be stern, does it stay with the matter itself, or does it spill into my words?",
+      "If someone takes back a hurtful word, do I let them, or do I go on holding the first word against them?",
+      "Where is the gap between my tongue and my heart widest today, and what would close it?",
+      "Have I ever treated a sin I could see as proof of a belief I could not?"
+    ],
+    "pointsBn": [
+      "কাকে আমি মনে মনে কপট ধরে নিয়েছি? আমার সামনে তার বলা কথা আর করা কাজের বাইরে তার সম্পর্কে আসলে কী জানি?",
+      "যখন আমাকে কঠোর হতেই হয়, কঠোরতা কি বিষয়টাতেই থাকে, নাকি আমার কথায় গড়িয়ে পড়ে?",
+      "কেউ কষ্ট দেওয়া কথা ফিরিয়ে নিলে আমি কি তা মেনে নিই, নাকি প্রথম কথাটাই ধরে বসে থাকি?",
+      "আজ আমার মুখ আর অন্তরের ফারাক কোথায় সবচেয়ে বেশি, আর কী করলে তা ঘুচবে?",
+      "চোখে দেখা কোনো গুনাহকে আমি কি কখনো চোখে না-দেখা বিশ্বাসের প্রমাণ ধরে নিয়েছি?"
+    ],
+    "lessonEn": "Take people by what they show, leave what they hide to Allah, and search the only heart you were given to search: your own.",
+    "lessonBn": "মানুষকে বিচার করুন সে যা প্রকাশ করে তা দিয়ে, যা লুকায় তা আল্লাহর উপর ছেড়ে দিন, আর খুঁজে দেখুন শুধু সেই অন্তরটি, যা খোঁজার ভার আপনার: নিজের অন্তর।"
   }
 };
 

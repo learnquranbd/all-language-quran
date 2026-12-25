@@ -6563,6 +6563,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:73": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eleven Words, Two Commands",
+          "bn": "এগারো শব্দে দুই আদেশ"
+        },
+        "p": [
+          {
+            "en": "Ya ayyuha an-nabiyyu jahidi al-kuffara wal-munafiqina wa-ghluz 'alayhim: O Prophet, strive against the disbelievers and the hypocrites, and be harsh with them. After the portraits of the hypocrites in 9:67 and the believers in 9:71, the surah turns to the Prophet ﷺ himself. Eleven Arabic words carry two commands and a sentence about the end: their refuge is Hell, and what a wretched destination. Ibn Kathir sets the command beside another given to the same person, to lower his wing to the believers who follow him, as 26:215 has it.",
+            "bn": "ইয়া আইয়ুহান নাবিয়্যু জাহিদিল কুফফারা ওয়াল মুনাফিকীনা ওয়াগলুয আলাইহিম: হে নবী, কাফির ও মুনাফিকদের বিরুদ্ধে জিহাদ করুন, আর তাদের প্রতি কঠোর হোন। ৯:৬৭ আয়াতে মুনাফিকদের আর ৯:৭১ আয়াতে মুমিনদের ছবি আঁকার পর সূরাটি এবার ফিরল খোদ নবী ﷺ-এর দিকে। ১১টি আরবি শব্দে আছে দুটি আদেশ, আর শেষে পরিণতির কথা: তাদের ঠিকানা জাহান্নাম, কত মন্দ সে গন্তব্য। ইবন কাসীর এ আদেশকে রাখেন তাঁকেই দেওয়া আরেকটি আদেশের পাশে: যে মুমিনরা তাঁর অনুসরণ করে, তাদের জন্য ডানা নামিয়ে দেওয়া, যেমন আছে ২৬:২১৫ আয়াতে।"
+          },
+          {
+            "en": "Both commands are given to the Prophet ﷺ, and the second falls on the same two groups as the first: be stern, the Muyassar says, with both parties. They were people of his own time. Some met him with open war, and some lived among his Companions while professing Islam. The verse licenses nothing against any living person or community, and it gives no one leave to call a neighbour, a relative or a fellow worshipper a hypocrite. At-Tabari, whose words fill the middle of this reflection, says while explaining this very verse that judging hidden beliefs was never handed to people at all.",
+            "bn": "দুটি আদেশই নবী ﷺ-কে দেওয়া। প্রথম আদেশে যে দুই দলের নাম আছে, দ্বিতীয়টিও তাদের ব্যাপারেই: মুয়াসসার বলে, উভয় দলের প্রতি কঠোর হোন। তারা ছিল তাঁর নিজের সময়ের মানুষ। তাদের কেউ কেউ খোলাখুলি যুদ্ধে নেমেছিল, আর কেউ কেউ মুখে ইসলাম স্বীকার করে তাঁর সাহাবীদের মাঝেই থাকত। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। প্রতিবেশী, আত্মীয় বা পাশে দাঁড়ানো নামাজিকে মুনাফিক বলার সুযোগও কাউকে দেয় না। এ লেখার মাঝের অংশ জুড়ে আছে তাবারীর কথা। এই আয়াতের ব্যাখ্যাতেই তিনি বলেন, লুকানো বিশ্বাসের বিচার মানুষের হাতে কখনো দেওয়াই হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Met in War, or Under Covenant",
+          "bn": "যুদ্ধে নামা, নাকি চুক্তিতে থাকা"
+        },
+        "p": [
+          {
+            "en": "On the first group the commentaries are brief. At-Tabari, al-Baghawi and the Muyassar take the striving against the disbelievers to be with the sword, and at-Tabari relates the same from Ibn 'Abbas (RA), ad-Dahhak, al-Hasan and Qatada. The surah around the verse speaks of campaigns, from the day of Hunayn in 9:25 to the call to go out in 9:38, and Ma'arif al-Qur'an says whom it has in view: disbelievers at war.",
+            "bn": "প্রথম দলটি নিয়ে তাফসীরগুলো বেশি কথা বলে না। তাবারী, বাগাভী ও মুয়াসসারের মতে কাফিরদের বিরুদ্ধে এ জিহাদ তলোয়ার দিয়ে। ইবন আব্বাস (রাঃ), দাহহাক, হাসান ও কাতাদার কাছ থেকেও তাবারী একই কথা বর্ণনা করেন। আয়াতের চারপাশে সূরাটি যুদ্ধযাত্রার কথাই বলছে, ৯:২৫ আয়াতে হুনাইনের দিন থেকে শুরু করে ৯:৩৮ আয়াতে বেরিয়ে পড়ার ডাক পর্যন্ত। এখানে কাদের কথা হচ্ছে, মাআরিফুল কুরআন তা বলে দেয়: যেসব কাফির যুদ্ধে লিপ্ত।"
+          },
+          {
+            "en": "As-Sa'di reads the command as going to the full in striving and harshness where the situation calls for harshness, and says this striving takes in the hand as well as proof and the tongue. Whoever came out in war is met with hand and tongue, sword and explanation. Whoever has yielded to Islam's authority through protection or a covenant is met with argument and proof: the beauties of Islam are made clear to him, and the faults of idolatry and disbelief.",
+            "bn": "সা'দীর মতে আদেশটির মানে, পরিস্থিতি যেখানে কঠোরতা চায়, সেখানে জিহাদে আর কঠোরতায় পুরো চেষ্টা ঢেলে দেওয়া। এ জিহাদের মধ্যে হাত যেমন আছে, তেমনি আছে দলিল আর মুখের কথাও। যে যুদ্ধ করতে বেরিয়ে আসে, তার জবাব হাতে ও মুখে, তলোয়ারে ও বয়ানে। আর যে নিরাপত্তা-চুক্তি বা অঙ্গীকারের মাধ্যমে ইসলামের কর্তৃত্ব মেনে নিয়েছে, তার সঙ্গে জিহাদ যুক্তি আর প্রমাণ দিয়ে: তার সামনে ইসলামের সৌন্দর্য তুলে ধরা হবে, আর শিরক ও কুফরের মন্দ দিকগুলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Striving Meant Here",
+          "bn": "এখানে জিহাদ বলতে কী"
+        },
+        "p": [
+          {
+            "en": "The people of the second group called themselves Muslims, and at-Tabari says the interpreters differed over what striving against them was to be. The first answer he gives is from Ibn Mas'ud (RA), and it goes down step by step: with his hand; if he cannot, with his tongue; if he cannot, with his heart; and if he cannot, let him meet the man with a stern, frowning face. Al-Baghawi relates the last step from him as a separate saying: do not meet the hypocrites except with a frowning face.",
+            "bn": "দ্বিতীয় দলের মানুষ নিজেদের মুসলিম বলত। তাবারী জানান, এদের বিরুদ্ধে জিহাদটা কেমন হবে, তা নিয়ে তাফসীরকারেরা একমত হননি। তিনি প্রথমে আনেন ইবন মাসউদ (রাঃ)-এর জবাব, যা ধাপে ধাপে নিচে নামে: হাত দিয়ে। না পারলে মুখ দিয়ে। তা-ও না পারলে অন্তর দিয়ে। আর তা-ও না পারলে যেন কঠিন, ভ্রুকুটি-করা মুখে তার সামনে দাঁড়ায়। বাগাভী শেষ ধাপটি আনেন তাঁর আলাদা একটি কথা হিসেবে: ভ্রুকুটি-করা মুখ ছাড়া মুনাফিকদের সঙ্গে দেখা কোরো না।"
+          },
+          {
+            "en": "The second answer is the tongue. Ibn 'Abbas says Allah commanded the Prophet ﷺ to strive against the hypocrites with the tongue, and took gentleness with them away. Ad-Dahhak says harsh words were themselves the striving, and Ibn Kathir reports the like from Muqatil and ar-Rabi'. The third, from al-Hasan and Qatada, is applying the set penalties to them. Close to the second, the Muyassar says with the tongue and proof, and Ma'arif al-Qur'an, reasoning from the Prophet's ﷺ own conduct, a spoken striving that leads them to grasp the truth of Islam and become sincere.",
+            "bn": "দ্বিতীয় জবাব হলো মুখের কথা। ইবন আব্বাস বলেন, আল্লাহ নবী ﷺ-কে মুনাফিকদের বিরুদ্ধে মুখ দিয়ে জিহাদ করতে বলেছেন, আর তাদের প্রতি কোমলতা তুলে নিয়েছেন। দাহহাকের মতে কড়া কথাই ছিল তাদের বিরুদ্ধে জিহাদ। ইবন কাসীর জানান, মুকাতিল ও রাবী থেকেও এমন কথা এসেছে। তৃতীয় জবাব হাসান ও কাতাদার: তাদের উপর হদ, মানে নির্ধারিত শাস্তি, কায়েম করা। দ্বিতীয় মতের কাছাকাছি থেকে মুয়াসসার বলে, মুখ আর দলিল দিয়ে। মাআরিফুল কুরআন নবী ﷺ-এর নিজের আচরণ থেকে যুক্তি টেনে বলে, এ জিহাদ মুখের, যাতে তারা ইসলামের সত্যতা বোঝে আর মন থেকে মুসলিম হয়।"
+          },
+          {
+            "en": "Ibn Kathir relates most of these, then writes that it may be said there is no conflict between them: they would be taken to task now by this means and now by that, according to circumstances, and Allah knows best. The views are left side by side here too, each under its own name, since the verse says strive and does not say how.",
+            "bn": "এগুলোর বেশির ভাগ উল্লেখ করে ইবন কাসীর লেখেন, বলা যেতে পারে মতগুলোর মধ্যে কোনো বিরোধ নেই। অবস্থা বুঝে একবার এভাবে, আরেকবার ওভাবে তাদের ধরা হতো, আর আল্লাহই ভালো জানেন। এখানেও মতগুলো পাশাপাশি রইল, প্রতিটি নিজ নিজ নামে। কারণ আয়াত বলেছে জিহাদ করুন, কীভাবে তা বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sinner Is Not a Hypocrite",
+          "bn": "গুনাহগার মানেই মুনাফিক নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Hasan's view came with a reason, and al-Qurtubi keeps both. Strive against the hypocrites, he relates from him, by applying the penalties to them and with the tongue; and they were the people who incurred those penalties most. Then he brings Ibn al-'Arabi's reply. Establishing the case against them with the tongue went on constantly. But to say it was by the penalties, because they incurred them most, is da'wa la burhana 'alayha: a claim with no proof for it.",
+            "bn": "হাসানের মতের পেছনে একটা কারণও ছিল, কুরতুবী দুটোই আনেন। তাঁর বর্ণনায় হাসান বলেন, মুনাফিকদের বিরুদ্ধে জিহাদ করুন তাদের উপর হদ কায়েম করে, আর মুখ দিয়ে। কারণটা হলো, হদের শাস্তি সবচেয়ে বেশি তাদের উপরই আসত। এরপর কুরতুবী আনেন ইবনুল আরাবীর জবাব। তিনি বলেন, মুখে দলিল পেশ করার কাজ তো সব সময়ই চলছিল। কিন্তু হদ তাদের উপর বেশি আসত বলে জিহাদটা ছিল হদ দিয়ে, এ কথা দা'ওয়া লা বুরহানা আলাইহা: এমন দাবি, যার কোনো প্রমাণ নেই।"
+          },
+          {
+            "en": "His reasons are worth keeping. Whoever sins is not by that a hypocrite, he says; a man is a hypocrite by the hypocrisy lying hidden in his heart, not by what his limbs are openly involved in. And the reports about those who were punished, he adds, show by their own context that they were not hypocrites. A sin that can be seen shows a sin. On his reasoning, it does not show an onlooker what its doer believes.",
+            "bn": "তাঁর যুক্তিগুলো মনে রাখার মতো। গুনাহ করলেই কেউ মুনাফিক হয় না, তিনি বলেন। মানুষ মুনাফিক হয় অন্তরে লুকিয়ে থাকা নিফাকের কারণে, হাত-পা প্রকাশ্যে যাতে জড়ায় তার কারণে নয়। তিনি আরও বলেন, যাদের উপর হদ কায়েম হয়েছিল, তাদের ঘটনার বর্ণনাই বলে দেয় যে তারা মুনাফিক ছিল না। চোখে দেখা গুনাহ গুনাহটুকুই দেখায়। যে তা করল তার অন্তরে কী বিশ্বাস আছে, তাঁর যুক্তিতে দর্শক তা ওখান থেকে জানতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why, Then, Were They Left?",
+          "bn": "তবে তাদের থাকতে দেওয়া হলো কেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari prefers Ibn Mas'ud's answer: Allah commanded His Prophet ﷺ, in striving against the hypocrites, something like what He commanded him in striving against the idolaters. Then he raises the objection a reader is already forming. If someone says: how, then, did he ﷺ leave them living among his Companions, when he knew about them? These were not strangers at a distance, and by at-Tabari's account Allah had shown him what was in their consciences and what their breasts believed.",
+            "bn": "তাবারীর পছন্দ ইবন মাসউদের জবাব: মুশরিকদের বিরুদ্ধে জিহাদে আল্লাহ তাঁর নবী ﷺ-কে যেমন আদেশ দিয়েছেন, মুনাফিকদের বিরুদ্ধেও দিয়েছেন অনেকটা তেমনই। এরপর পাঠকের মনে যে আপত্তি জাগছে, তিনি নিজেই সেটা তোলেন। কেউ যদি বলে: তাহলে তিনি ﷺ তাদের কথা জেনেও সাহাবীদের মাঝে তাদের থাকতে দিলেন কীভাবে? এরা দূরের অচেনা কেউ ছিল না। আর তাবারীর ভাষ্যে, তাদের মনের কথা আর বুকের বিশ্বাস আল্লাহ তাঁকে জানিয়ে দিয়েছিলেন।"
+          },
+          {
+            "en": "His answer draws the line at what is shown. Fighting was commanded, he says, only against those of them who displayed the word of disbelief and then kept on displaying it. But suppose a man was called to account for such a word, denied it, went back on it and said, I am a Muslim. Allah's ruling for everyone who professes Islam with his tongue is that his blood and property are protected by it, even if he believes otherwise. 9:74, the next verse, shows such a denial made under oath.",
+            "bn": "তাঁর জবাব রেখা টানে প্রকাশ্য কথার উপর। তিনি বলেন, লড়াইয়ের আদেশ ছিল কেবল তাদের বিরুদ্ধে, যারা কুফরের কথা প্রকাশ করেছে আর তারপরও তা প্রকাশ করেই গেছে। কিন্তু ধরুন, এমন কথার জন্য কাউকে জবাবদিহি করতে বলা হলো, আর সে অস্বীকার করল, কথা ফিরিয়ে নিল, বলল: আমি মুসলিম। যে-ই মুখে ইসলাম প্রকাশ করে, তার ব্যাপারে আল্লাহর বিধান হলো, এতেই তার রক্ত ও সম্পদ নিরাপদ, মনে সে অন্য কিছু বিশ্বাস করলেও। ঠিক পরের আয়াত ৯:৭৪ এমনই এক অস্বীকার দেখায়, কসম খেয়ে করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Allah Took Charge of Secrets",
+          "bn": "গোপন কথার ভার আল্লাহর"
+        },
+        "p": [
+          {
+            "en": "The rest of at-Tabari's answer is about who deals with what stays hidden. Allah, he writes, took charge of their secrets Himself, wa-lam yaj'al lil-khalqi al-bahtha 'ani as-sara'ir: and He did not give creation the task of searching out secrets. That is why the Prophet ﷺ, though he knew about them, let them stay among the Companions, and did not take with them the road he took with those who had set up war against him over associating partners with Allah.",
+            "bn": "যা লুকানো রয়ে গেল, তার হিসাব কে নেবে, তাবারীর জবাবের বাকি অংশ তা নিয়ে। তিনি লেখেন, তাদের গোপন বিষয়ের ভার আল্লাহ নিজে নিয়েছেন, ওয়া লাম ইয়াজ'আল লিল খালকিল বাহছা আনিস সারাইর: আর গোপন বিষয় খুঁজে দেখার কাজ তিনি সৃষ্টিকে দেননি। এজন্যই তাদের কথা জেনেও নবী ﷺ তাদের সাহাবীদের মাঝে থাকতে দিয়েছেন। আল্লাহর সঙ্গে শিরকের উপর যারা তাঁর বিরুদ্ধে যুদ্ধ দাঁড় করিয়েছিল, তাদের সঙ্গে যে পথ নিয়েছিলেন, এদের সঙ্গে সে পথ নেননি।"
+          },
+          {
+            "en": "Then he makes the limit exact. The Prophet ﷺ would take such a man only by what he showed him in words, when he stood before him and the matter was about to be judged. He did not take him by earlier words, nor by the belief in his conscience, which Allah has not allowed anyone to act on in judgment and has kept for Himself. So even where revelation had disclosed the heart, the ruling did not rest on it. A general narration in al-Bukhari (4351), quoted at 5:61 and not tied to this verse, has the Prophet ﷺ say he was not commanded to search people's hearts.",
+            "bn": "এরপর তিনি সীমাটা একেবারে নির্দিষ্ট করে দেন। এমন লোক সামনে হাজির হলে আর ফয়সালার সময় এলে নবী ﷺ তাকে ধরতেন কেবল সেই কথায়, যা সে তখন তাঁর সামনে মুখে প্রকাশ করত। আগে কখনো বলা কথা দিয়ে নয়, মনের বিশ্বাস দিয়েও নয়। কারণ মনের বিশ্বাস ধরে ফয়সালা করার অনুমতি আল্লাহ কাউকে দেননি। সে হিসাব তিনি সৃষ্টিকে বাদ দিয়ে নিজের হাতে রেখেছেন। তাই ওহি যেখানে অন্তরের খবর জানিয়ে দিয়েছিল, সেখানেও ফয়সালা অন্তরের উপর দাঁড়ায়নি। বুখারীর একটি সাধারণ বর্ণনায় (৪৩৫১) নবী ﷺ বলেন, মানুষের অন্তর খুঁজে দেখার আদেশ তাঁকে দেওয়া হয়নি। বর্ণনাটি এ আয়াতের সঙ্গে জোড়া নয়, উদ্ধৃত আছে ৫:৬১-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Is Harshness in the Tongue?",
+          "bn": "কঠোরতা কি মুখের কথায়"
+        },
+        "p": [
+          {
+            "en": "Wa-ghluz 'alayhim: and be harsh with them. At-Tabari glosses it as pressing hard on them with striving, fighting and fear. Al-Qurtubi defines ghilaz as the opposite of ra'fa, tenderness: a hardness of heart in letting the command fall on the person it concerns. Wa-laysa dhalika fi al-lisan, he adds: and that is not in the tongue. His proof is a hadith in which the Prophet ﷺ has a legal penalty carried out and forbids adding reproach to it (Sahih Muslim 1703, quoted at 12:92).",
+            "bn": "ওয়াগলুয আলাইহিম: আর তাদের প্রতি কঠোর হোন। তাবারীর ব্যাখ্যায় এর মানে জিহাদ, লড়াই আর ভীতি দিয়ে তাদের উপর শক্ত হওয়া। কুরতুবী বলেন, গিলায হলো রা'ফা বা মমতার উল্টো: যার উপর যে বিধান আসে, তা তার উপর কার্যকর করতে মন শক্ত রাখা। তারপর যোগ করেন, ওয়া লাইসা যালিকা ফিল লিসান: আর তা মুখের কথায় নয়। তাঁর দলিল এমন একটি হাদীস, যেখানে নবী ﷺ নির্ধারিত শাস্তি কার্যকর করতে বলেন, কিন্তু সঙ্গে খোঁটা দিতে নিষেধ করেন। সহীহ মুসলিমে হাদীসটির নম্বর ১৭০৩, আর তা উদ্ধৃত আছে ১২:৯২-এর আলোচনায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an follows him. Strictness means granting no concession in what the person's case requires, and has nothing to do with harsh speech, which goes against the practice of the prophets, who neither curse nor swear. It sets 3:159 beside the verse: had he been rough and hard of heart, people would have scattered from around him. It finds no evidence that the Prophet ﷺ was ever harsh in addressing even disbelievers and hypocrites, and closes with regret that Muslims now use such harshness against each other.",
+            "bn": "মাআরিফুল কুরআন তাঁর কথাই অনুসরণ করে। কঠোরতার মানে, কারও ব্যাপারে যা করণীয় তাতে কোনো ছাড় না দেওয়া। কটু কথার সঙ্গে এর সম্পর্ক নেই। কটু কথা নবীদের রীতির বিপরীত, তাঁরা অভিশাপও দেন না, গালিও দেন না। পাশে রাখা হয়েছে ৩:১৫৯ আয়াত: তিনি রূঢ় ও কঠিন হৃদয়ের হলে মানুষ তাঁর চারপাশ থেকে সরে যেত। কাফির বা মুনাফিকদের সঙ্গে কথাতেও নবী ﷺ কখনো রূঢ় হয়েছেন, এমন প্রমাণ মাআরিফ পায় না। শেষে আছে আফসোস: এমন রূঢ়তা মুসলিমরা এখন ব্যবহার করে একে অন্যের বিরুদ্ধে।"
+          },
+          {
+            "en": "The older reports do not all speak this way. Ibn 'Abbas, through Ibn Jurayj in at-Tabari, says the hypocrites were to be met with harshness in speech; ad-Dahhak says, be harsh with the hypocrites in words. For al-Qurtubi and Ma'arif the harshness is in the resolve, while the tongue stays free of reproach. Al-Qurtubi himself relays Ibn 'Abbas's view, with the tongue and stern rebuke, a few lines earlier, and does not remark on the distance.",
+            "bn": "পুরোনো বর্ণনাগুলো সব এমন কথা বলে না। তাবারীতে ইবন জুরাইজের সূত্রে ইবন আব্বাস বলেন, মুনাফিকদের সঙ্গে কঠোর হতে হবে কথায়। দাহহাকও বলেন, মুনাফিকদের প্রতি কথায় কঠোর হোন। কুরতুবী ও মাআরিফের মতে কঠোরতা সংকল্পে, মুখ থাকবে খোঁটামুক্ত। কয়েক লাইন আগে কুরতুবী নিজেই ইবন আব্বাসের মত এনেছেন: মুখ দিয়ে, আর কড়া ধমকে। দুই কথার মাঝের এই ফারাক নিয়ে তিনি কিছু বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Ending No Reader Pronounces",
+          "bn": "শেষ রায় পাঠকের নয়"
+        },
+        "p": [
+          {
+            "en": "Did this command end the earlier ones to pardon? 'Ata', in al-Baghawi, says the verse abrogated everything of pardon and forbearance, and al-Qurtubi says the same in his own voice, adding reconciliation. The other commentaries read here make no such statement on this verse. Similar claims are discussed at 4:81 and 88:23, and this reflection settles nothing between them. The command itself is given twice: 66:9 has the same eleven words.",
+            "bn": "আগে যেসব আয়াতে মাফ করার আদেশ ছিল, এ আদেশ কি তা শেষ করে দিল? বাগাভীতে আতা বলেন, এ আয়াত মাফ আর উপেক্ষার সবকিছু রহিত করেছে। কুরতুবী নিজের ভাষায় একই কথা বলেন, সঙ্গে যোগ করেন সন্ধির কথাও। এখানে দেখা অন্য তাফসীরগুলো এ আয়াতে এমন কিছু বলেনি। একই ধরনের দাবির আলোচনা আছে ৪:৮১ ও ৮৮:২৩-এ, এ লেখা তার কোনো মীমাংসা করে না। আদেশটি কুরআনে দুবার এসেছে: ৬৬:৯ আয়াতেও হুবহু এই ১১টি শব্দ।"
+          },
+          {
+            "en": "The closing sentence commands no one. Wa-ma'wahum jahannamu wa-bi'sa al-masir: their dwelling is Hell, says at-Tabari, and how bad a place to arrive at. Ibn Kathir and al-Baghawi place it in the Hereafter, and as-Sa'di calls it a settled abode they do not leave. It is Allah's sentence, on people whose hearts He knew. Yet 9:74 still leaves a door open to the very people it accuses: if they repent, it is better for them.",
+            "bn": "শেষ বাক্যে কাউকে কোনো আদেশ নেই। ওয়া মা'ওয়াহুম জাহান্নামু ওয়া বি'সাল মাসীর: তাবারী বলেন, তাদের বাসস্থান জাহান্নাম, পৌঁছানোর জন্য কত মন্দ জায়গা সেটা। ইবন কাসীর ও বাগাভী বলেন, এ আখিরাতের কথা। সা'দী বলেন, এ এমন ঠিকানা, যেখান থেকে তারা বেরোবে না। এ রায় আল্লাহর, এমন মানুষদের ব্যাপারে যাদের অন্তর তিনি জানতেন। তবু ৯:৭৪ আয়াত যাদের দোষ ধরে, তাদের জন্যই দরজা খোলা রাখে: তারা তওবা করলে সেটা তাদের জন্য ভালো।"
+          },
+          {
+            "en": "What is left for a reader is at-Tabari's line, turned inward. Take people by what they show, let them take back a bad word when they take it back, and leave what they hide with Allah, who took charge of it. Then ask what nobody else can ask for me. My words are enough for people; is there a heart behind them? That search is open to me, and only in my own case.",
+            "bn": "পাঠকের জন্য থেকে যায় তাবারীর টানা রেখাটা, নিজের দিকে ফিরিয়ে। মানুষকে ধরব সে যা প্রকাশ করে তা দিয়ে। কেউ মন্দ কথা ফিরিয়ে নিলে তাকে ফিরিয়ে নিতে দেব। আর সে যা লুকায়, তার ভার যিনি নিয়েছেন সেই আল্লাহর হাতেই ছেড়ে দেব। তারপর সেই প্রশ্ন, যা আমার হয়ে আর কেউ করতে পারে না। মানুষের জন্য আমার মুখের কথাই যথেষ্ট, কিন্তু তার পেছনে অন্তর আছে তো? এই খোঁজ আমি করতে পারি, তবে শুধু নিজের বেলায়।"
+          }
+        ]
+      }
+    ]
+  },
   "9:74": {
     "sections": [
       {
