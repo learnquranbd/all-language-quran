@@ -61033,6 +61033,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Lean on Allah's word as already complete: trust what it tells you, keep what it asks of you, and let your own promises be words that hold.",
     "lessonBn": "আল্লাহর বাণীকে পূর্ণ জেনে তার ওপর ভর করুন: যা জানায় তা বিশ্বাস করুন, যা চায় তা মেনে চলুন, আর নিজের দেওয়া কথাও এমন রাখুন যা নড়ে না।"
+  },
+  "6:100": {
+    "reflectionEn": "They had just been shown a seed splitting, a dawn breaking, stars to steer by and fruit turning ripe. Then the verse turns and shows what some people did with it all. They gave the jinn a share in what belongs to Allah, though He made them, and they invented sons and daughters for Him without knowing what they were saying. A short reply undoes it: He created them. Whatever I fear, obey or pin my hopes on was made, and so was I. The verse answers a claim, not my neighbour, so I bring it home. Whose word settles the matter when it pulls against His? And how much of what I say about Allah did I learn from Him, and how much did I guess?",
+    "reflectionBn": "এইমাত্র তাদের দেখানো হলো বীজ ফেটে চারা বেরোনো, ভোরের আলো ফোটা, পথ চেনার তারা আর গাছে পাকতে থাকা ফল। তারপর আয়াত মোড় নিয়ে দেখায়, কিছু মানুষ এসব দেখে কী করল। যা কেবল আল্লাহর, তাতে তারা জিনকে ভাগ দিল, অথচ জিনকে তিনিই বানিয়েছেন। কী বলছে তা না জেনেই তাঁর জন্য পুত্র-কন্যাও বানিয়ে নিল। ছোট্ট একটা জবাবেই সব ভেঙে পড়ে: তিনিই তাদের সৃষ্টি করেছেন। আমি যাকে ভয় করি, যার কথা মানি, যার উপর আশা বেঁধে রাখি, সবই তাঁর সৃষ্টি। আমিও তাই। আয়াতটি জবাব দিচ্ছে একটা দাবির, আমার প্রতিবেশীর নয়। তাই কথাটা আমি নিজের ঘরেই নিয়ে আসি। কারও কথা যখন আল্লাহর কথার উল্টো দিকে টানে, শেষ কথা কার হয়? আর আল্লাহ সম্পর্কে আমি যা বলি, তার কতটা তাঁর কাছ থেকে শেখা, আর কতটা আমার অনুমান?",
+    "pointsEn": [
+      "When someone's order pulls against what Allah has asked of me, whose word do I end up following?",
+      "What created thing do I quietly treat as though it could help or harm me on its own?",
+      "Which sentence about Allah have I repeated without ever asking where it came from?",
+      "When I am asked something about my religion that I do not know, how hard is it for me to say so?",
+      "When I hear something false said about Allah, can I answer the claim without insulting the person?"
+    ],
+    "pointsBn": [
+      "কারও হুকুম যখন আল্লাহর চাওয়ার উল্টো দিকে টানে, শেষ পর্যন্ত আমি কার কথা মানি?",
+      "কোন সৃষ্ট জিনিসকে আমি মনে মনে এমনভাবে দেখি, যেন সে নিজের জোরেই আমার উপকার বা ক্ষতি করতে পারে?",
+      "আল্লাহ সম্পর্কে কোন কথাটা আমি বারবার বলেছি, অথচ কখনো জানতে চাইনি তা এল কোথা থেকে?",
+      "দ্বীনের কোনো প্রশ্নের উত্তর জানা না থাকলে 'জানি না' বলতে আমার কতটা কষ্ট হয়?",
+      "আল্লাহ সম্পর্কে মিথ্যা কিছু শুনলে মানুষটাকে অপমান না করে আমি কি শুধু কথাটার জবাব দিতে পারি?"
+    ],
+    "lessonEn": "Give the last word to the One who created you and everything you fear, and say about Allah only what He has taught, never what you have guessed.",
+    "lessonBn": "শেষ কথাটা রাখুন তাঁর জন্য, যিনি আপনাকে আর আপনার ভয়ের সবকিছুকে সৃষ্টি করেছেন। আর আল্লাহ সম্পর্কে শুধু তা-ই বলুন যা তিনি শিখিয়েছেন, নিজের অনুমান নয়।"
   }
 };
 

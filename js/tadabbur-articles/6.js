@@ -9183,6 +9183,174 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:100": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Turn From the Orchard",
+          "bn": "বাগান ছেড়ে হঠাৎ অন্য কথা"
+        },
+        "p": [
+          {
+            "en": "The signs that run from 6:95 to 6:99 end on ripening fruit. Then, with no pause: wa-ja'alu li-llahi shuraka'a l-jinna wa-khalaqahum, and they made the jinn partners of Allah, though He created them. Wa-kharaqu lahu banina wa-banatin bi-ghayri 'ilm: and they invented sons and daughters for Him without knowledge. The close is praise: subhanahu wa-ta'ala 'amma yasifun, glory be to Him, and high is He above what they describe.",
+            "bn": "৬:৯৫ থেকে ৬:৯৯ পর্যন্ত একের পর এক নিদর্শন আসে, আর শেষ হয় গাছে পাকতে থাকা ফলের কথায়। তারপর কোনো বিরতি ছাড়াই: ওয়া জাআলূ লিল্লাহি শুরাকাআল জিন্না ওয়া খালাকাহুম, তারা জিনকে আল্লাহর শরিক বানাল, অথচ তিনিই তাদের সৃষ্টি করেছেন। ওয়া খারাকূ লাহু বানীনা ওয়া বানাতিম বিগাইরি ইলম: আর না জেনে তাঁর জন্য পুত্র-কন্যা বানিয়ে নিল। শেষটা আল্লাহর মহিমা ঘোষণায়: সুবহানাহু ওয়া তাআলা আম্মা ইয়াসিফূন, তিনি পবিত্র, তারা যে বর্ণনা দেয় তিনি তার বহু ঊর্ধ্বে।"
+          },
+          {
+            "en": "As-Sa'di hears the link with what came before. Allah had been good to His servants and had made Himself known to them through clear signs and plain arguments. Even so, the polytheists, from Quraysh and others, gave Him partners whom they called on and worshipped, from the jinn and the angels. These are His creatures, with nothing in them of lordship or divinity, set beside Him who owns creation and command, gives every blessing and turns away every harm.",
+            "bn": "আগের আয়াতগুলোর সঙ্গে যোগসূত্রটা ধরিয়ে দেন সা'দী। আল্লাহ বান্দাদের উপর অনুগ্রহ করেছেন, পরিষ্কার নিদর্শন আর স্পষ্ট দলিল দিয়ে নিজের পরিচয় দিয়েছেন। তবু যারা তাঁর সঙ্গে শরিক করত, কুরাইশের লোক আর অন্যরা, তারা জিন ও ফেরেশতাদের তাঁর শরিক বানিয়ে ডাকত, তাদের ইবাদত করত। অথচ এরা তাঁরই সৃষ্টি। রব বা ইলাহ হওয়ার কোনো গুণ এদের মধ্যে নেই। আর এদের বসানো হলো তাঁর পাশে, সৃষ্টি ও হুকুম যাঁর, যিনি সব নেয়ামত দেন আর সব বিপদ সরিয়ে দেন।"
+          },
+          {
+            "en": "Al-Qurtubi calls this the mention of another kind of their ignorance and says the verse came down about the polytheists of the Arabs. He also explains the word order, in which partners comes before jinn. From an-Nahhas he takes the sense to be: they made the jinn partners for Allah. At-Tabari allows that, and also allows the jinn to stand as the explanation of who the partners are.",
+            "bn": "কুরতুবীর ভাষায় এটা তাদের আরেক রকম অজ্ঞতার বর্ণনা, আর আয়াতটি নাজিল হয়েছে আরবের মুশরিকদের ব্যাপারে। আরবি বাক্যে শরিক কথাটা এসেছে জিনের আগে। কুরতুবী তা বুঝিয়ে দেন নাহহাসের বরাতে: অর্থ হলো, তারা জিনকে আল্লাহর শরিক বানিয়েছে। তাবারীর কাছে এ অর্থও চলে, আবার জিন শব্দটিকে শরিকদের পরিচয় হিসেবেও পড়া চলে, মানে শরিক কারা, তা-ই জানানো হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Were Jinn Worshipped?",
+          "bn": "জিনের ইবাদত হলো কীভাবে?"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir stops to put the question a reader is bound to ask. How were the jinn worshipped, when these people worshipped idols? His answer is that they worshipped the idols only out of obedience to the jinn, who ordered them to do it. The idol stood in front of them; the order had come from somewhere else. On this answer the verse looks past the carved figure and names the voice being obeyed.",
+            "bn": "পাঠকের মনে যে প্রশ্ন জাগবেই, ইবন কাসীর থেমে সেটাই তোলেন। এরা তো মূর্তির পূজা করত, তাহলে জিনের ইবাদত হলো কীভাবে? তাঁর উত্তর: মূর্তির পূজা তারা করত জিনের কথা মেনেই, জিনই তাদের এ কাজের হুকুম দিত। চোখের সামনে ছিল মূর্তি, কিন্তু হুকুমটা এসেছিল অন্য জায়গা থেকে। এ উত্তর ধরে পড়লে আয়াতের দৃষ্টি খোদাই করা মূর্তিতে আটকে থাকে না। কার কথা মানা হচ্ছিল, আয়াত তার নামটাই বলে দেয়।"
+          },
+          {
+            "en": "He supports this with several verses. In 4:117 those who call on others besides Allah are said to call on none but a rebellious Satan. In 34:41 the angels answer on the Day of Resurrection: glory be to You, You are our Protector, not they; rather, they used to worship the jinn, and most of them believed in them. Ibn Kathir also cites 36:60, where the children of Adam are told not to worship Satan; the reflection on that verse explains how obedience can become worship.",
+            "bn": "এর পক্ষে তিনি কয়েকটি আয়াত আনেন। ৪:১১৭ বলে, আল্লাহকে ছেড়ে যারা অন্যদের ডাকে, তারা আসলে ডাকে কেবল এক অবাধ্য শয়তানকে। ৩৪:৪১ আয়াতে কিয়ামতের দিন ফেরেশতারা জবাব দেবেন: আপনি পবিত্র, আপনিই আমাদের অভিভাবক, তারা নয়। বরং তারা জিনের ইবাদত করত, তাদের বেশিরভাগ ওদের উপরই বিশ্বাস রাখত। ইবন কাসীর ৩৬:৬০ আয়াতও আনেন, যেখানে আদম সন্তানকে শয়তানের ইবাদত করতে নিষেধ করা হয়েছে। কথা মানা কীভাবে ইবাদত হয়ে যায়, তার ব্যাখ্যা আছে ওই আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Two more explanations stand beside his. Al-Qurtubi relays from al-Hasan and others that making the jinn partners means they obeyed them as Allah is obeyed. The Muyassar looks at what was in the heart: the polytheists made the jinn partners of Allah in worship, believing that they could bring benefit or do harm. The first speaks of whose command was followed, the second of whose power was trusted. Neither text sets itself against the other.",
+            "bn": "তাঁর ব্যাখ্যার পাশে আরও দুটি কথা আছে। কুরতুবী হাসান ও অন্যদের থেকে বর্ণনা করেন, জিনকে শরিক করার মানে হলো, আল্লাহর আনুগত্য যেভাবে করা হয়, তারা জিনের আনুগত্য সেভাবেই করেছিল। মুয়াসসার তাকায় মনের বিশ্বাসের দিকে: মুশরিকরা ইবাদতে জিনকে আল্লাহর শরিক বানিয়েছিল এই বিশ্বাসে যে, তারা উপকার বা ক্ষতি করতে পারে। প্রথম কথাটা কার হুকুম মানা হলো তা নিয়ে, পরেরটা কার ক্ষমতায় ভরসা রাখা হলো তা নিয়ে। কোনো কথাই অন্যটির বিরুদ্ধে দাঁড়ায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who the Word Jinn Covers",
+          "bn": "জিন বলতে এখানে কারা"
+        },
+        "p": [
+          {
+            "en": "The commentators do not agree on whom the word points to here. By some accounts it takes in the angels. Al-Qurtubi relays from Qatada and as-Suddi that the people meant are those who said the angels are daughters of Allah. A little further on he explains the name: the polytheists claimed daughters for Allah, meaning the angels, and called them jinn because they are hidden from sight. As-Sa'di names the jinn and the angels side by side as the beings who were called upon.",
+            "bn": "শব্দটি এখানে কাদের বোঝাচ্ছে, তা নিয়ে তাফসীরকারেরা একমত নন। কারও কারও বর্ণনায় ফেরেশতারাও এর মধ্যে পড়েন। কুরতুবী কাতাদা ও সুদ্দী থেকে বর্ণনা করেন, এখানে তাদের কথা বলা হচ্ছে যারা ফেরেশতাদের আল্লাহর কন্যা বলত। একটু পরে তিনি নামটার কারণও জানান: মুশরিকরা আল্লাহর কন্যা আছে বলে দাবি করত, মানে ফেরেশতারা, আর চোখের আড়ালে থাকেন বলে তাঁদের জিন নামে ডাকত। সা'দী জিন আর ফেরেশতা দুইয়ের নামই পাশাপাশি নেন, এদেরই ডাকা হতো।"
+          },
+          {
+            "en": "By another account it points to Iblis. Al-Kalbi, quoted by al-Baghawi and al-Qurtubi, says the verse came down about a group he calls the zanadiqa, who gave Iblis a share in creating. In at-Tabari, Ibn Jurayj's remark on the clause is only that this is what the zanadiqa said. Al-Baghawi sets 37:158 beside it, they have made a kinship between Him and the jinn, and adds that Iblis is of the jinn. What that kinship meant is discussed in the reflection on 37:158.",
+            "bn": "আরেক মতে ইশারাটা ইবলীসের দিকে। বাগাভী ও কুরতুবী কালবীর কথা আনেন: আয়াতটি নাজিল হয়েছে এমন এক দলের ব্যাপারে, যাদের তিনি যিন্দীক বলেন। তারা সৃষ্টির কাজে ইবলীসকে অংশীদার ধরেছিল। তাবারীতে ইবন জুরাইজের মন্তব্য এতটুকুই যে, এটা যিন্দীকদের কথা। বাগাভী এর পাশে রাখেন ৩৭:১৫৮ আয়াত, তারা তাঁর ও জিনদের মাঝে আত্মীয়তা বানিয়ে নিয়েছে, আর যোগ করেন যে ইবলীস জিনদেরই একজন। সেই আত্মীয়তার মানে কী ছিল, তার আলোচনা আছে ৩৭:১৫৮ আয়াতের লেখায়।"
+          },
+          {
+            "en": "At-Tabari's own summary keeps to the wording: they made the jinn partners of Allah in their worship of Him, while He alone created them, with no partner, helper or supporter. Al-Qurtubi sets the reports down without ranking them, and the question is left open here too. What they share is plain: a created being, out of human sight, is lifted to a place that belongs to Allah alone.",
+            "bn": "তাবারী নিজের সারকথায় আয়াতের শব্দেই থাকেন: তারা আল্লাহর ইবাদতে জিনকে তাঁর শরিক বানিয়েছে, অথচ তাদের সৃষ্টি করেছেন তিনি একাই, কোনো শরিক, সাহায্যকারী বা পৃষ্ঠপোষক ছাড়া। কুরতুবী বর্ণনাগুলো পরপর রাখেন, কোনোটিকে এগিয়ে দেন না। এ লেখাতেও প্রশ্নটা খোলা থাকল। তবে মতগুলোর মিলটা পরিষ্কার। প্রতিটিতেই মানুষের চোখের আড়ালে থাকা কোনো সৃষ্টিকে এমন জায়গায় তোলা হয়েছে, যা শুধু আল্লাহর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reply Inside the Charge",
+          "bn": "অভিযোগের ভেতরেই জবাব"
+        },
+        "p": [
+          {
+            "en": "The verse replies before it has finished listing what they said: wa-khalaqahum, while He created them. Created whom? For al-Baghawi, the jinn. At-Tabari says that Allah created them, alone in creating them. Al-Qurtubi first gives another sense: He created the very people who made partners for Him. Then he adds, as something also said, that it means the jinn. The Muyassar includes both: Allah created them, and what they worship, out of nothing.",
+            "bn": "তারা কী কী বলেছিল, সে তালিকা শেষ হওয়ার আগেই আয়াত জবাব দিয়ে দেয়: ওয়া খালাকাহুম, অথচ তিনিই তাদের সৃষ্টি করেছেন। কিন্তু 'তাদের' মানে কাদের? বাগাভীর কাছে জিনদের। তাবারী বলেন, আল্লাহ তাদের সৃষ্টি করেছেন, আর সে সৃষ্টিতে তিনি একা। কুরতুবী আগে আনেন অন্য অর্থ: যারা তাঁর শরিক বানাল, খোদ তাদেরই তিনি সৃষ্টি করেছেন। তারপর বলেন, এমনও বলা হয় যে কথাটা জিনদের নিয়ে। মুয়াসসার দুটোকেই জায়গা দেয়: আল্লাহ তাদের আর তাদের উপাস্যদের অস্তিত্বহীন অবস্থা থেকে সৃষ্টি করেছেন।"
+          },
+          {
+            "en": "Each sense presses on the claim from its own side. If the jinn are meant, then the supposed partner is something made, and what is made cannot hold rank with its Maker. If the worshippers are meant, they were dividing between Allah and others a worship they owed, whole, to Him who gave them life. The comparison is drawn here, not by the commentators.",
+            "bn": "দুই অর্থ দাবিটাকে চেপে ধরে দুই দিক থেকে। জিনদের কথা হলে, যাকে শরিক বলা হচ্ছে সে নিজেই সৃষ্ট, আর সৃষ্ট জিনিস স্রষ্টার সমান আসনে বসতে পারে না। আর ইবাদতকারীদের কথা হলে, যিনি তাদের জীবন দিলেন, পুরো ইবাদত ছিল একা তাঁর পাওনা, অথচ তারা তা ভাগ করছিল তাঁর আর অন্যদের মধ্যে। তুলনাটা এ লেখার, তাফসীরকারদের নয়।"
+          },
+          {
+            "en": "Ibn Kathir draws the conclusion. Allah is the only Creator and has no partner, so how can anyone be worshipped along with Him? He places here the words of Ibrahim (AS) to his people in 37:95 and 37:96: do you worship what you carve, when Allah created you and what you make? Then he states the verse's meaning: Allah alone creates, and so worship must be given to Him alone. 6:102 will say it outright: Creator of all things, so worship Him.",
+            "bn": "সিদ্ধান্তটা টানেন ইবন কাসীর। আল্লাহই একমাত্র স্রষ্টা, তাঁর কোনো শরিক নেই। তাহলে তাঁর সঙ্গে অন্যের ইবাদত হয় কী করে? এখানে তিনি আনেন নিজের জাতিকে বলা ইবরাহীম (আঃ)-এর কথা, ৩৭:৯৫ ও ৩৭:৯৬ আয়াত থেকে: তোমরা নিজেরা যা খোদাই করো তারই ইবাদত করো, অথচ তোমাদের আর তোমরা যা বানাও তা আল্লাহই সৃষ্টি করেছেন? তারপর তিনি আয়াতের অর্থ জানান: সৃষ্টি করেন আল্লাহ একাই, তাই ইবাদতও হতে হবে একা তাঁরই। ৬:১০২ সেটা সরাসরি বলবে: তিনি সবকিছুর স্রষ্টা, কাজেই তাঁর ইবাদত করো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Said of a Liar",
+          "bn": "মজলিসে মিথ্যা ধরা পড়লে"
+        },
+        "p": [
+          {
+            "en": "The verb for what they did next is kharaqu, and at-Tabari glosses it as ikhtalaqu, they made it up. In usage, he notes, ikhtalaqa and ikhtaraqa are both said of a man who forges a lie against another. The early authorities he quotes choose different words: Ibn 'Abbas (RA) and Qatada, that they spoke by guesswork; Mujahid, that they lied; as-Suddi, that they cut out sons and daughters for Him. This is a single sense in several wordings, not a dispute.",
+            "bn": "এরপর তারা যা করল তার ক্রিয়া হলো খারাকূ। তাবারী এর অর্থ করেন ইখতালাকূ, তারা বানিয়ে বলেছে। তিনি জানান, কেউ কারও নামে মিথ্যা রচনা করলে ইখতালাকা যেমন বলা চলে, তেমনি ইখতারাকাও। আগের যুগের যাঁদের কথা তিনি আনেন, তাঁদের শব্দ আলাদা আলাদা। ইবন আব্বাস (রাঃ) ও কাতাদা বলেন, তারা আন্দাজে বলেছে। মুজাহিদ বলেন, মিথ্যা বলেছে। সুদ্দী বলেন, তাঁর জন্য পুত্র-কন্যা কেটে বানিয়েছে। এটা মতভেদ নয়, একই অর্থের কয়েক রকম প্রকাশ।"
+          },
+          {
+            "en": "Al-Qurtubi keeps a scene that al-Hasan al-Basri gave when he was asked what the word means. It is an Arabic word, he said: when a man told a lie in the gathering, people would say, he has made it up, by the Lord of the Ka'bah! The verb there is kharaqa. So the word comes from ordinary company, where listeners who knew a tale was forged said so aloud. The Qur'an uses it for what was said about Allah.",
+            "bn": "শব্দটার মানে জানতে চাইলে হাসান বসরী একটা দৃশ্য তুলে ধরেছিলেন, কুরতুবী তা রেখে দিয়েছেন। তিনি বলেন, এটা আরবদেরই শব্দ। মজলিসে বসে কেউ মিথ্যা বললে লোকে বলে উঠত: কাবার রবের কসম, এ তো ওর বানানো কথা! সেখানে ক্রিয়াটা ছিল খারাকা। তার মানে শব্দটা এসেছে মানুষের রোজকার আসর থেকে। কথাটা বানানো বুঝলে শ্রোতারা মুখের উপর বলে দিত। আল্লাহকে নিয়ে যা বলা হয়েছিল, কুরআন তার জন্য এ শব্দটাই এনেছে।"
+          },
+          {
+            "en": "Nafi' reads kharraqu, with the r doubled, and al-Baghawi calls this the reading of the people of Madinah; the rest read kharaqu. Both commentators explain the doubling as a sign of quantity, and al-Qurtubi gives the reason: the claim of a child for Allah was made by more than one group, about more than one figure, so the verb was strengthened to match. The charge is the same in both, and the doubled form adds how often it was made.",
+            "bn": "নাফি পড়েন খাররাকূ, র হরফে তাশদীদ দিয়ে। বাগাভী একে বলেন মদীনাবাসীর পাঠ। বাকিরা পড়েন খারাকূ। দুই তাফসীরকারই বলেন, তাশদীদ এখানে আধিক্য বোঝায়। কারণটা জানান কুরতুবী: আল্লাহর সন্তান থাকার দাবি একটি দল করেনি, একজনকে নিয়েও করা হয়নি। কথাটা এভাবে বেড়ে গিয়েছিল বলেই ক্রিয়াতেও জোর এসেছে। দুই পাঠে অভিযোগ একই। তাশদীদের পাঠ বাড়তি জানিয়ে দেয়, কথাটা কতবার বলা হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Claim From Several Mouths",
+          "bn": "নানা মুখে একই দাবি"
+        },
+        "p": [
+          {
+            "en": "The commentators name the claimants, and once is enough. Ibn Kathir mentions those among the Jews who said it of 'Uzayr, those among the Christians who said it of the Messiah, and the Arab polytheists who said the angels were daughters of Allah. Al-Baghawi lists the same sayings, and at-Tabari relays them from as-Suddi. The verse itself names nobody. It gives the claim in two nouns, sons and daughters, and passes straight on to how the claim was made.",
+            "bn": "দাবিটা কারা করেছিল, তাফসীরকারেরা তাদের নাম নেন। একবার বলাই যথেষ্ট। ইবন কাসীর বলেন ইহুদিদের মধ্যে তাদের কথা, যারা উযাইরকে নিয়ে এ দাবি করেছিল, খ্রিস্টানদের মধ্যে তাদের কথা, যারা মাসীহকে নিয়ে করেছিল, আর আরবের মুশরিকদের কথা, যারা ফেরেশতাদের আল্লাহর কন্যা বলত। বাগাভীও একই কথাগুলো আনেন, আর তাবারী তা বর্ণনা করেন সুদ্দী থেকে। আয়াত নিজে কারও নাম নেয় না। দুটি শব্দে দাবিটা জানায়, পুত্র আর কন্যা। তারপর সোজা চলে যায় দাবিটা কীভাবে করা হয়েছিল সে কথায়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes a claim that some people of the past made about Allah, and it answers that claim. It licenses nothing against any living person or community: no insult, no contempt, no harm, and no verdict on a Jew, a Christian or anyone else alive today. In the same passage, 6:108 forbids the believers to revile what others call upon besides Allah. How the next verse meets the claim, with a question put to reason, is told in the reflection on 6:101.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। অতীতের কিছু মানুষ আল্লাহকে নিয়ে যে দাবি করেছিল, আয়াতটি তার বর্ণনা দেয়, আর জবাব দেয় সেই দাবিরই। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। অপমান নয়, অবজ্ঞা নয়, ক্ষতি নয়। আজকের কোনো ইহুদি, খ্রিস্টান বা অন্য কারও উপর রায় দেওয়ারও অনুমতি নয়। একই অংশে ৬:১০৮ মুমিনদের নিষেধ করে, আল্লাহকে ছেড়ে অন্যরা যাদের ডাকে তাদের গালি দিতে। পরের আয়াত যুক্তির প্রশ্ন দিয়ে দাবিটার মোকাবিলা কীভাবে করে, তা আছে ৬:১০১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said Without Knowing Him",
+          "bn": "তাঁকে না চিনেই বলা কথা"
+        },
+        "p": [
+          {
+            "en": "Bi-ghayri 'ilm, without knowledge, is where the verse puts its finger. At-Tabari explains it as having no knowledge of the reality of what they were saying, but speaking out of ignorance of Allah and His greatness. They did not see that sons, daughters or a consort do not befit One who is God, nor that any partner should share in His creating. The Muyassar says the same more briefly: they were ignorant of the attributes of perfection that are His due.",
+            "bn": "আয়াত আঙুল রাখে বিগাইরি ইলম কথাটায়: জ্ঞান ছাড়া। তাবারী এর ব্যাখ্যায় বলেন, তারা যা বলছিল তার আসল রূপ তারা জানত না, বলেছে আল্লাহ ও তাঁর মহত্ত্ব সম্পর্কে অজ্ঞ থেকে। যিনি ইলাহ, পুত্র, কন্যা বা সঙ্গিনী তাঁর শানে মানায় না, তাঁর সৃষ্টির কাজে কেউ শরিক হবে তা-ও না, এ কথাটাই তারা বোঝেনি। মুয়াসসার একই কথা আরও সংক্ষেপে বলে: পূর্ণতার যেসব গুণ আল্লাহর প্রাপ্য, সে সম্পর্কে তারা ছিল অজ্ঞ।"
+          },
+          {
+            "en": "So what they did not know was the very Lord they were talking about. As-Sa'di adds that they forged the claim from their own selves, and he asks who does greater wrong than a person who speaks about Allah without knowledge and lays on Him the ugliest of deficiencies, from which He must be held clear. His question recalls 6:93, whose own reflection weighs how grave it is to invent a lie against Allah.",
+            "bn": "তার মানে, যে রবকে নিয়ে তারা কথা বলছিল, চিনত না তাঁকেই। সা'দী যোগ করেন, দাবিটা তারা রচনা করেছে নিজেদের মন থেকে। তিনি প্রশ্ন করেন, যে না জেনে আল্লাহ সম্পর্কে কথা বলে আর তাঁর উপর জঘন্যতম ত্রুটি চাপায়, যা থেকে তাঁকে পবিত্র মানতেই হবে, তার চেয়ে বড় জালিম আর কে? প্রশ্নটা ৬:৯৩ আয়াতের কথা মনে করিয়ে দেয়। আল্লাহর নামে মিথ্যা রচনা কত গুরুতর, তা ওই আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Higher Than Their Describing",
+          "bn": "তাদের বর্ণনার বহু ঊর্ধ্বে"
+        },
+        "p": [
+          {
+            "en": "The verse ends by turning from the claim to Allah Himself. At-Tabari reads subhanahu wa-ta'ala as saying that He is clear of, and high above, what these ignorant ones among His creatures describe Him with, when they claim partners for Him from the jinn and invent sons and daughters. Ta'ala, he notes, is built from 'uluww, height. Ibn Kathir spells out what is being denied: children, rivals, equals and partners.",
+            "bn": "আয়াত শেষ হয় দাবি থেকে মুখ ফিরিয়ে খোদ আল্লাহর কথায়। তাবারী সুবহানাহু ওয়া তাআলা কথাটা পড়েন এভাবে: তাঁর সৃষ্টির মধ্যে এই অজ্ঞ লোকেরা জিনকে তাঁর শরিক দাবি করে, পুত্র-কন্যা বানিয়ে তাঁর যে বর্ণনা দেয়, তিনি তা থেকে পবিত্র, তার অনেক উপরে। তিনি জানান, তাআলা শব্দটি এসেছে উলুও থেকে, যার অর্থ উচ্চতা। কী কী অস্বীকার করা হচ্ছে, ইবন কাসীর তা খুলে বলেন: সন্তান, প্রতিদ্বন্দ্বী, সমকক্ষ আর শরিক।"
+          },
+          {
+            "en": "The last word is yasifun, they describe. Qatada explained the phrase as what they lie, and at-Tabari takes care with that: he supposes Qatada meant that they lie in describing Allah as they did, not that describing itself means lying. It is their description that is rejected. As-Sa'di gives the true description: Allah is described with every perfection and is clear of every lack, flaw and defect. The word comes back in 6:139, He will repay them for their describing, about rules they had made up over cattle.",
+            "bn": "শেষ শব্দ ইয়াসিফূন: তারা বর্ণনা দেয়। কাতাদা কথাটার ব্যাখ্যা করেছিলেন, তারা যে মিথ্যা বলে। তাবারী এখানে সতর্ক। তাঁর ধারণা, কাতাদা বোঝাতে চেয়েছেন, তারা আল্লাহর যে বর্ণনা দিত তাতে মিথ্যা বলত। বর্ণনা শব্দটার মানেই মিথ্যা, তা নয়। বাতিল হচ্ছে তাদের দেওয়া বর্ণনাটা। সঠিক বর্ণনা দেন সা'দী: আল্লাহ সব পূর্ণতার গুণে গুণান্বিত, আর সব কমতি, খুঁত ও দোষ থেকে মুক্ত। শব্দটি আবার আসে ৬:১৩৯ আয়াতে, গবাদি পশু নিয়ে তাদের বানানো নিয়মের প্রসঙ্গে: তিনি তাদের এই বর্ণনার প্রতিফল দেবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Checks to Carry Home",
+          "bn": "নিজেকে করার দুটি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse, so none is quoted. The verse leaves a reader with two checks, to be turned on oneself and not on others. The first concerns obedience. When an order, a custom or a fear pulls against what Allah has asked, whose word settles it? And from whom do I really expect benefit and harm? Whatever the answer names, if it is not Allah, the verse has already spoken of it: He created it.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি, তাই এখানেও কোনো হাদীস আনা হলো না। আয়াত পাঠকের হাতে দুটি প্রশ্ন দিয়ে যায়। দুটোই নিজেকে করার জন্য, অন্যের গায়ে তকমা লাগানোর জন্য নয়। প্রথমটা আনুগত্য নিয়ে। কোনো হুকুম, রেওয়াজ বা ভয় যখন আল্লাহর চাওয়ার উল্টো দিকে টানে, তখন শেষ কথা কার? উপকার আর ক্ষতির আশা-আশঙ্কা আমি আসলে কার কাছে রাখি? উত্তরে আল্লাহ ছাড়া যার নামই আসুক, আয়াত তার কথা আগেই বলে দিয়েছে: তাকে তিনিই সৃষ্টি করেছেন।"
+          },
+          {
+            "en": "The second concerns speech. These people had seed, dawn, stars and fruit before them, and still described their Maker by guesswork. So say of Allah what He has said of Himself, and where you do not know, say that you do not know. That small sentence keeps the tongue away from the word the old gatherings used for a liar. And when something false about Him reaches your ears, the verse has given you words to answer with: glory be to Him, and high is He above it.",
+            "bn": "পরেরটা জবান নিয়ে। এই মানুষগুলোর সামনে ছিল বীজ, ভোর, তারা আর ফল, তবু তারা নিজেদের স্রষ্টার বর্ণনা দিল আন্দাজে। তাই আল্লাহ নিজের সম্পর্কে যা বলেছেন, আপনি তা-ই বলুন। আর যেখানে জানা নেই, সেখানে বলুন 'জানি না'। ছোট্ট এ কথাটাই জবানকে সেই শব্দ থেকে দূরে রাখে, যা পুরোনো মজলিসে মিথ্যাবাদীর জন্য তোলা থাকত। আর তাঁর সম্পর্কে মিথ্যা কিছু কানে এলে কী বলবেন, আয়াত তা শিখিয়ে দিয়েছে: তিনি পবিত্র, এসবের বহু ঊর্ধ্বে।"
+          }
+        ]
+      }
+    ]
+  },
   "6:101": {
     "sections": [
       {
