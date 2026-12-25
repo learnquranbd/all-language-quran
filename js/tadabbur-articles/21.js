@@ -7355,6 +7355,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:95": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words Called Difficult",
+          "bn": "সাত শব্দের কঠিন আয়াত"
+        },
+        "p": [
+          {
+            "en": "Wa haramun 'ala qaryatin ahlaknaha annahum la yarji'un: and it is haram for a town We destroyed that they do not return. Put so literally, the seven Arabic words seem to trip over themselves. If returning is what is forbidden, why is there a not? An-Nahhas, quoted by al-Qurtubi, says openly that the verse is mushkila, difficult. Most of what the commentators say turns on two short words, haram and la.",
+            "bn": "ওয়া হারামুন 'আলা কারইয়াতিন আহলাকনাহা আন্নাহুম লা ইয়ারজি'ঊন: যে জনপদকে আমি ধ্বংস করেছি, তার জন্য হারাম যে তারা ফিরবে না। শব্দে শব্দে রাখলে আরবি সাতটি শব্দ যেন নিজেদের মধ্যেই আটকে যায়। নিষেধ যদি ফিরে আসার উপর হয়, তাহলে সঙ্গে আবার 'না' কেন? কুরতুবীর উদ্ধৃতিতে নাহহাস খোলাখুলি বলেন, আয়াতটি মুশকিলা, অর্থাৎ কঠিন। তাফসীরকারদের আলোচনার বেশির ভাগই ঘোরে ছোট দুটি শব্দ ঘিরে, 'হারাম' আর 'লা'।"
+          },
+          {
+            "en": "Another question waits behind those two words. Return to what? The verse does not say. The commentaries read here divide over it: back to this world, or back to Allah in repentance. The next verse, 21:96, opens with until and has its own reflection. No side is chosen below, because the scholars who passed on these reports did not all choose the same one.",
+            "bn": "শব্দ দুটির পেছনে আরেকটি প্রশ্ন দাঁড়িয়ে আছে। ফিরবে কোথায়? আয়াত তা বলে না। এখানে পড়া তাফসীরগুলো এ নিয়ে দুই দিকে যায়: এই দুনিয়ায় ফেরা, নাকি তওবা করে আল্লাহর দিকে ফেরা। পরের আয়াত ২১:৯৬ শুরু হয় 'যতক্ষণ না' দিয়ে, তার আলোচনা আলাদা লেখায় আছে। নিচে কোনো পক্ষ বেছে নেওয়া হয়নি, কারণ যেসব আলেম এ বর্ণনাগুলো পৌঁছে দিয়েছেন, তাঁরাও সবাই একই মত বেছে নেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Haram, and Hirm Beside It",
+          "bn": "হারাম, পাশে হিরম"
+        },
+        "p": [
+          {
+            "en": "The first word is recited in two ways. Al-Baghawi says that Hamza, al-Kisa'i and the reciter Abu Bakr read hirm, with a kasra and no alif, and that the rest read haram; both are forms of one word, like hill and halal. At-Tabari gives them by region, hirm from most of the reciters of Kufa, haram from most of those of Madina and Basra. He calls both readings well known and one in meaning, and a reciter correct with either.",
+            "bn": "প্রথম শব্দটি দুইভাবে তিলাওয়াত করা হয়। বাগাভী জানান, হামযা, কিসাঈ ও কারী আবু বকর পড়েছেন 'হিরম', হা-তে যের দিয়ে, আলিফ ছাড়া। বাকিরা পড়েছেন 'হারাম'। দুটি একই শব্দের দুই রূপ, যেমন হিল্ল ও হালাল। তাবারী ভাগ করেন অঞ্চল ধরে: কুফার বেশির ভাগ কারীর পাঠ হিরম, মদীনা ও বসরার বেশির ভাগ কারীর পাঠ হারাম। তাঁর মতে দুটি পাঠই সুপরিচিত, অর্থেও এক। কারী যেটিই পড়ুন, তিনি ঠিক পড়েছেন।"
+          },
+          {
+            "en": "At-Tabari also reports how Ibn 'Abbas (RA) understood the word. He recited hirm, and when Sa'id ibn Jubayr, who carried this from him, was asked what it meant, he answered with one verb: 'azama, He resolved it. Ibn Kathir gives Ibn 'Abbas's gloss as wajaba, it became binding, and explains it as a decree already set. Most of us know haram from talk of what may not be eaten or done. Here these scholars hear something firmer in it, a matter Allah has settled.",
+            "bn": "ইবন আব্বাস (রাঃ) শব্দটি কীভাবে বুঝতেন, তাবারী তাও আনেন। তিনি পড়তেন হিরম। তাঁর থেকে এ পাঠ বর্ণনা করেছেন সাঈদ ইবন জুবাইর। সাঈদকে শব্দটির অর্থ জিজ্ঞেস করা হলে তিনি একটি ক্রিয়ায় জবাব দেন: 'আযামা, অর্থাৎ তিনি চূড়ান্ত সিদ্ধান্ত করেছেন। ইবন কাসীর ইবন আব্বাসের ব্যাখ্যা দেন 'ওয়াজাবা' শব্দে, অর্থাৎ অবধারিত হয়ে গেছে। তিনি বুঝিয়ে দেন, এ এক নির্ধারিত তাকদীর। হারাম শব্দটি আমরা সাধারণত শুনি কী খাওয়া যাবে না, কী করা যাবে না, সেই প্রসঙ্গে। এই আলেমেরা এখানে আরও দৃঢ় কিছু শোনেন: আল্লাহর স্থির করে দেওয়া এক বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Does the Not Deny Anything",
+          "bn": "'না' কি সত্যিই নাকচ করে"
+        },
+        "p": [
+          {
+            "en": "Now la, not. One view makes it sila, a particle added to the sentence without denying anything. Al-Qurtubi reports this from Ibn 'Abbas (RA) and says Abu 'Ubayd chose it, and al-Baghawi cites Ibn 'Abbas for the same sense: it is forbidden for the people of a town We destroyed to return after the destruction. Read this way, haram keeps its everyday meaning and the sentence is simple.",
+            "bn": "এবার 'লা', অর্থাৎ 'না'। এক মতে এটি 'সিলা', বাক্যে বাড়তি আসা এক ছোট শব্দ, যা কিছু নাকচ করে না। কুরতুবী এ মত ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন আর বলেন, আবু উবাইদ এটিই বেছে নিয়েছেন। বাগাভীও ইবন আব্বাস থেকে একই অর্থ আনেন: যে জনপদের লোকদের আমি ধ্বংস করেছি, ধ্বংসের পর তাদের ফিরে আসা হারাম। এভাবে পড়লে হারাম শব্দের চেনা অর্থই থাকে, বাক্যও সহজ হয়।"
+          },
+          {
+            "en": "The other view keeps la as a true negation and moves the weight to haram, which then means wajib, binding: it is binding on a town We destroyed that they do not return. Al-Qurtubi supports this with a line by al-Khansa', mourning her brother Sakhr: wa inna haraman la ara d-dahra bakiyan 'ala shajwihi illa bakaytu 'ala Sakhr, it is binding that I never see anyone weeping over his grief but I weep for Sakhr (our translation). Taken so, her haram is something she cannot help doing.",
+            "bn": "অন্য মতে 'লা' সত্যিই নাকচ করে, আর বদলায় হারামের অর্থ। তখন হারাম মানে ওয়াজিব, অবধারিত: যে জনপদকে আমি ধ্বংস করেছি, তারা যে ফিরবে না তা অবধারিত। এর পক্ষে কুরতুবী আনেন খানসার একটি চরণ, ভাই সাখরের শোকে লেখা: ওয়া ইন্না হারামান লা আরাদ-দাহরা বাকিয়ান 'আলা শাজউইহি ইল্লা বাকাইতু 'আলা সাখর। আমার জন্য অবধারিত, যখনই কাউকে নিজের দুঃখে কাঁদতে দেখি, আমি সাখরের জন্য কাঁদি (আমাদের অনুবাদ)। এভাবে নিলে তাঁর 'হারাম' এমন এক কাজ, যা তিনি না করে পারেন না।"
+          },
+          {
+            "en": "An-Nahhas explains how the word can carry both senses. To make a thing haram is to bar it. When haram means binding, the way out of the matter has been narrowed and barred, so it too comes under what is forbidden. He then answers Abu 'Ubayda, who called the la extra: a number of scholars rejected this, since la is not added in a place like this, nor where it would confuse. At-Tabari is as firm. The early interpreters he has cited, he says, knew the meaning better than whoever made that claim.",
+            "bn": "শব্দটি দুই অর্থই কীভাবে ধরে, নাহহাস তা বুঝিয়ে দেন। কোনো কিছু হারাম করা মানে তাতে বাধা দেওয়া। হারাম মানে যখন অবধারিত, তখন তা থেকে বেরোনোর পথ সরু হয়ে গেছে, আটকে গেছে। ফলে সেটিও নিষিদ্ধের মধ্যেই পড়ে। এরপর তিনি আবু উবাইদার জবাব দেন, যিনি 'লা'-কে বাড়তি বলেছেন। একদল আলেম এ কথা প্রত্যাখ্যান করেছেন, কারণ এমন জায়গায় 'লা' বাড়তি আসে না, যেখানে বিভ্রান্তি হয় সেখানেও না। তাবারীও সমান দৃঢ়। তিনি বলেন, আগের যুগের যেসব তাফসীরকারের কথা তিনি এনেছেন, তাঁরা এ দাবিদারের চেয়ে অর্থটা ভালো জানতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Road Back to Life",
+          "bn": "জীবনে ফেরার পথ"
+        },
+        "p": [
+          {
+            "en": "So which road is closed? Many hear the road back to this life. Ibn Kathir says that Ibn 'Abbas (RA), Abu Ja'far al-Baqir, Qatada and others said plainly that the people of every destroyed town do not return to the world before the Day of Resurrection, and he calls this the more apparent of the two readings. At-Tabari records that Abu Ja'far was once asked about 'the return' and answered by reciting this verse. The claim that the dead come back to this world is discussed at 36:31.",
+            "bn": "তাহলে বন্ধ হলো কোন পথ? অনেকে বোঝেন এই জীবনে ফেরার পথ। ইবন কাসীর বলেন, ইবন আব্বাস (রাঃ), আবু জা'ফর আল-বাকির, কাতাদা ও আরও অনেকে স্পষ্ট বলেছেন: ধ্বংস হওয়া প্রতিটি জনপদের লোকেরা কিয়ামতের আগে দুনিয়ায় ফিরবে না। দুই ব্যাখ্যার মধ্যে এটিকেই তিনি বেশি স্পষ্ট বলেন। তাবারী বর্ণনা করেন, আবু জা'ফরকে একবার 'ফিরে আসা' নিয়ে জিজ্ঞেস করা হলে তিনি জবাবে এ আয়াত পড়েন। মৃতরা এই দুনিয়ায় ফিরে আসে, এমন দাবি নিয়ে আলোচনা আছে ৩৬:৩১-এর লেখায়।"
+          },
+          {
+            "en": "Al-Muyassar and as-Sa'di say what such a return would have been for, in nearly the same words: to make up for what they neglected. Ma'arif al-Qur'an draws the point out. After death the door of repentance is closed, and no one can come back to this world to atone for his sins with good deeds. The Qur'an gives that wish a voice in 23:99, where a dying man says, my Lord, send me back, using the same verb. The answer he receives is treated at 23:100.",
+            "bn": "এমন ফেরা দিয়ে কী হতো, মুয়াসসার ও সা'দী তা প্রায় একই শব্দে বলেন: যা অবহেলা করেছে তা পুষিয়ে নেওয়া। মাআরিফুল কুরআন কথাটা আরও খুলে বলে। মৃত্যুর পর তওবার দরজা বন্ধ। নেক আমল করে গুনাহের কাফফারা দিতে দুনিয়ায় ফিরে আসার সুযোগ কারও নেই। কুরআনে এই আকাঙ্ক্ষা ভাষা পেয়েছে ২৩:৯৯ আয়াতে। সেখানে মৃত্যুর মুখে একজন বলে, হে আমার রব, আমাকে ফেরত পাঠান। ক্রিয়াটি একই, ফেরার। তাকে কী জবাব দেওয়া হলো, তা আছে ২৩:১০০-এর লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Returning Means Repenting",
+          "bn": "ফেরা মানে যখন তওবা"
+        },
+        "p": [
+          {
+            "en": "Others hear a different road. An-Nahhas says that one of the best and weightiest things said on this verse comes through seven narrators from Dawud ibn Abi Hind, from 'Ikrima, from Ibn 'Abbas (RA): it is binding that they do not return, meaning they do not repent. Ibn Kathir mentions this report too, though he leans to the other reading. So the same Companion is cited on both sides, and in one report in at-Tabari the two stand together: no one of them returns, and no one of them repents.",
+            "bn": "অন্যরা এখানে আরেক পথের কথা শোনেন। নাহহাস বলেন, এ আয়াত নিয়ে বলা সবচেয়ে সুন্দর ও ওজনদার কথাগুলোর একটি এসেছে সাতজন বর্ণনাকারীর মাধ্যমে, দাউদ ইবন আবী হিন্দ থেকে, তিনি ইকরিমা থেকে, তিনি ইবন আব্বাস (রাঃ) থেকে: অবধারিত যে তারা ফিরবে না, অর্থাৎ তওবা করবে না। ইবন কাসীরও এ বর্ণনার উল্লেখ করেন, যদিও তাঁর ঝোঁক অন্য ব্যাখ্যাটির দিকে। একই সাহাবীর কথা তাই দুই পক্ষেই আসে। তাবারীর এক বর্ণনায় দুটি কথা পাশাপাশিই আছে: তাদের কেউ ফেরে না, তাদের কেউ তওবাও করে না।"
+          },
+          {
+            "en": "At-Tabari prefers this sense, which he takes from 'Ikrima, and he argues from the order of the passage. 21:93 speaks of people who divided up their religion. 21:94 tells how Allah deals with those who answered His messengers with faith and obedience. It is most fitting, he says, that 21:95 should then tell how He deals with those who refused them, so that the state of the other town is made clear. On this view the verse is not about the dead coming back to life. It is about people who do not come back to faith.",
+            "bn": "তাবারী এ অর্থকেই অগ্রাধিকার দেন, নেন ইকরিমার কথা থেকে। তাঁর যুক্তি আয়াতগুলোর ক্রম। ২১:৯৩ বলে সেই মানুষদের কথা, যারা নিজেদের দ্বীনকে ভাগ করে ফেলেছিল। ২১:৯৪ বলে, যারা ঈমান ও আনুগত্য দিয়ে রাসূলদের ডাকে সাড়া দিয়েছে, তাদের সঙ্গে আল্লাহর আচরণ কেমন। তাবারীর মতে, এরপর ২১:৯৫-এ তাদের কথা আসাই সবচেয়ে মানানসই, যারা সে ডাক ফিরিয়ে দিয়েছে। তাহলে অন্য জনপদটির অবস্থাও পরিষ্কার হয়। এ মতে আয়াতটি মৃতদের আবার বেঁচে ওঠা নিয়ে নয়, ঈমানে না ফেরা মানুষদের নিয়ে।"
+          },
+          {
+            "en": "That leaves the words We destroyed, and at-Tabari fills them in. The ruin he names is of the heart. Allah set a seal on their hearts, their hearing and their sight, when they turned from His path and disbelieved in His signs, and what is barred to them is to repent and come back to faith and obedience. He puts their own turning away in the same sentence as the seal. The sealing of hearts is discussed at 2:7, and this reflection takes no side in what theologians have argued over it.",
+            "bn": "বাকি রইল 'আমি ধ্বংস করেছি' কথাটি। তাবারী সেটিও খুলে বলেন। তাঁর বলা ধ্বংস অন্তরের। তারা যখন আল্লাহর পথ থেকে মুখ ফেরাল আর তাঁর নিদর্শন অস্বীকার করল, আল্লাহ তাদের অন্তর, কান ও চোখে মোহর মেরে দিলেন। তওবা করা, ঈমান ও আনুগত্যে ফিরে আসা তাদের জন্য রুদ্ধ হলো। তাদের নিজেদের মুখ ফেরানোর কথা তিনি মোহরের সঙ্গে একই বাক্যে রাখেন। অন্তরে মোহর পড়ার আলোচনা ২:৭-এ আছে। এ নিয়ে আকীদার আলেমদের যে বিতর্ক, এ লেখা তাতে কোনো পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Is Repentance Ever Forbidden",
+          "bn": "তওবা কি কখনো নিষিদ্ধ"
+        },
+        "p": [
+          {
+            "en": "An-Nahhas puts a dilemma to those who call la extra. If the verse only says that destroyed people are forbidden to return to the world, nothing is gained by saying it. If it says that repentance is forbidden them, that cannot stand either, because repentance is not a thing made forbidden. He himself reads the verse as they do not repent, yet he will not have it say that repentance was prohibited. What the verse reports, on his reading, is a settled fact: they do not do it.",
+            "bn": "যাঁরা 'লা'-কে বাড়তি বলেন, নাহহাস তাঁদের উভয়সংকটে ফেলেন। আয়াত যদি শুধু বলে যে ধ্বংস হওয়া মানুষদের দুনিয়ায় ফেরা নিষিদ্ধ, তবে এ কথা বলায় কোনো লাভ নেই। আর যদি বলে তাদের জন্য তওবা নিষিদ্ধ, তাও টেকে না, কারণ তওবা হারাম করা হয় না। তিনি নিজে আয়াতটি পড়েন 'তারা তওবা করে না' অর্থে। তবু আয়াত তওবাকে নিষেধ করেছে, এ কথা তিনি মানেন না। তাঁর পাঠে আয়াত একটা স্থির হয়ে যাওয়া কথা জানায়: তারা তা করে না।"
+          },
+          {
+            "en": "His first point meets a kind of answer in other commentaries, though none of them names him. As-Sa'di reads the verse as speaking of the return to this world and finds its use at once: it is a warning to those still being addressed. Ma'arif al-Qur'an finds it in the closing of repentance at death. A thing everyone knows may still need saying to a person who lives as if it were not so. That last remark is ours, not a verdict on his objection.",
+            "bn": "তাঁর প্রথম আপত্তির এক রকম জবাব অন্য তাফসীরে মেলে, যদিও সেখানে কেউ তাঁর নাম নেননি। সা'দী আয়াতটিকে দুনিয়ায় ফেরার অর্থেই পড়েন, আর সঙ্গে সঙ্গে এর উপকারও খুঁজে পান: যাদের এখনো বলা হচ্ছে, তাদের জন্য এটি সতর্কবাণী। মাআরিফুল কুরআন উপকারটা দেখে মৃত্যুর সঙ্গে তওবার দরজা বন্ধ হওয়ায়। সবার জানা কথাও এমন মানুষকে বলার দরকার হয়, যে জীবন কাটায় যেন তা সত্য নয়। শেষ কথাটি আমাদের নিজেদের, নাহহাসের আপত্তির উপর কোনো রায় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Town Beside the Believer",
+          "bn": "মুমিনের পাশে সেই জনপদ"
+        },
+        "p": [
+          {
+            "en": "Az-Zajjaj looks back to the verse before, and both al-Baghawi and al-Qurtubi carry his reading. He takes something to be left unsaid: it is forbidden, for the people of a town whose destruction We have decreed, that their deeds be accepted, because they do not return, that is, they do not repent. Now la keeps its ordinary work of denying, and the last clause becomes the reason. Al-Qurtubi names Abu 'Ali beside him and says this is the meaning of what Ibn 'Abbas (RA) said.",
+            "bn": "যাজ্জাজ ফিরে তাকান আগের আয়াতের দিকে। বাগাভী ও কুরতুবী দুজনেই তাঁর ব্যাখ্যা এনেছেন। তাঁর মতে বাক্যে একটা কথা উহ্য আছে: যে জনপদের ধ্বংসের ফয়সালা আমি করেছি, তার লোকদের আমল কবুল হওয়া হারাম, কারণ তারা ফেরে না, অর্থাৎ তওবা করে না। এভাবে পড়লে 'লা' তার নিজের কাজই করে, নাকচ করে। আর শেষ অংশটি হয়ে যায় কারণ। কুরতুবী তাঁর সঙ্গে আবু আলীর নামও নেন, আর বলেন, ইবন আব্বাস (রাঃ)-এর কথার অর্থ এটাই।"
+          },
+          {
+            "en": "His proof, as al-Baghawi reports it, is the neighbouring verse. 21:94 says of whoever does righteous deeds as a believer that his effort is not denied, meaning his work is accepted. This verse comes straight after it and makes clear that a disbeliever's work is not accepted. What 21:94 promises the believer is told in its own reflection. What this reading finds missing in the town is repentance, the turn that was never made.",
+            "bn": "বাগাভীর বর্ণনায় তাঁর দলিল পাশের আয়াত। ২১:৯৪ বলে, যে মুমিন অবস্থায় নেক আমল করে, তার চেষ্টা অস্বীকার করা হবে না, অর্থাৎ তার আমল কবুল হবে। ঠিক তার পরেই এ আয়াত এসে জানিয়ে দেয়, যে কুফরি করে তার আমল কবুল হয় না। মুমিনকে দেওয়া ২১:৯৪-এর অঙ্গীকারের কথা তার নিজের লেখায় আছে। এই পাঠে জনপদটিতে যা নেই, তা হলো তওবা, সেই ফেরা যা কখনো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verb Through the Surah",
+          "bn": "সূরাজুড়ে একটি ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here follows the verb itself through the surah, so what comes next is our own observation. Two verses earlier, 21:93 ends: all of them to Us are returning. Here, they do not return. The first return is everyone's, and nobody can decline it. The second can be missed. Earlier, in 21:13, people fleeing as the blow reaches them are told to return to their comforts and their homes. And 21:6 has already used the words a town We destroyed, of those who did not believe.",
+            "bn": "এখানে পড়া কোনো তাফসীর ক্রিয়াটিকে গোটা সূরায় অনুসরণ করেনি। তাই পরের কথাগুলো আমাদের নিজেদের লক্ষ করা। দুই আয়াত আগে ২১:৯৩ শেষ হয় এভাবে: সবাই আমার কাছেই ফিরবে। আর এখানে: তারা ফিরবে না। প্রথম ফেরা সবার, কেউ তা এড়াতে পারে না। দ্বিতীয়টি এমন ফেরা, যা মানুষের হাতছাড়া হতে পারে। আরও আগে, ২১:১৩-তে, আঘাত এসে পড়ার সময় পালাতে থাকা মানুষদের বলা হয় নিজেদের ভোগ-বিলাস আর ঘরবাড়িতে ফিরতে। আর ২১:৬ আগেই বলেছে 'যে জনপদ আমি ধ্বংস করেছি' কথাটি, এমন লোকদের নিয়ে যারা ঈমান আনেনি।"
+          },
+          {
+            "en": "The closing words, la yarji'un, also appear elsewhere, once near each sense. 2:18 says of people called deaf, dumb and blind that they do not return, a little after 2:16 has said they bought error at the price of guidance. 36:31 says the generations destroyed before do not return to those who came later, and there the commentators speak of a return to this world. Neither verse settles this one. They only show how careful readers could hear the same words and think of two roads, one out of the grave and one out of unbelief.",
+            "bn": "শেষের কথাটি, লা ইয়ারজি'ঊন, অন্য জায়গায়ও আসে, একেকবার একেক অর্থের কাছাকাছি। ২:১৮ বধির, বোবা ও অন্ধ বলা একদল মানুষ সম্পর্কে বলে, তারা ফিরবে না। তার একটু আগে ২:১৬ বলেছে, তারা হেদায়েতের বদলে গোমরাহি কিনেছে। ৩৬:৩১ বলে, আগে ধ্বংস হওয়া প্রজন্মগুলো পরের লোকদের কাছে ফিরবে না। সেখানে তাফসীরকারেরা এই দুনিয়ায় ফেরার কথা বলেন। কোনোটিই আমাদের আয়াতের ফয়সালা করে দেয় না। শুধু বোঝা যায়, একই কথা শুনে সতর্ক পাঠকেরা কেন দুই পথের কথা ভেবেছেন: একটি কবর থেকে বেরোনোর, অন্যটি কুফর থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While Stopping Is Still Possible",
+          "bn": "থামার সুযোগ থাকতেই"
+        },
+        "p": [
+          {
+            "en": "This must be said plainly. The verse describes towns that Allah destroyed, for their disbelief and wrongdoing in al-Muyassar's words, and it licenses nothing against any living person or community. It names no town, and no reader may supply one. No flood, earthquake or war may be called this verse falling on its victims, and no one alive may be declared past returning. That knowledge belongs to Allah alone.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি এমন জনপদের বর্ণনা দেয়, যাদের আল্লাহ ধ্বংস করেছেন, মুয়াসসারের ভাষায় তাদের কুফর ও জুলুমের কারণে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে আয়াতটি কোনো কিছুর অনুমতি দেয় না। আয়াত কোনো জনপদের নাম নেয় না, কোনো পাঠকও সেখানে নাম বসাতে পারে না। কোনো বন্যা, ভূমিকম্প বা যুদ্ধকে ক্ষতিগ্রস্ত মানুষের উপর এ আয়াতের শাস্তি বলা যায় না। জীবিত কারও সম্পর্কে বলা যায় না যে তার ফেরার পথ শেষ। সে জ্ঞান একমাত্র আল্লাহর।"
+          },
+          {
+            "en": "No commentary read here attaches a hadith to this verse, or an occasion of revelation, so none is given. The long narrations that the abridged English Ibn Kathir prints alongside it belong to 21:96. As-Sa'di offers a direct appeal instead. Let those who are addressed beware of persisting in what brings destruction, for it may fall on them and then cannot be lifted, and let them leave it off while that is still possible and within reach.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস বা শানে নুযূল যুক্ত করেনি, তাই এখানেও কোনোটি আনা হয়নি। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে এর সঙ্গে যে দীর্ঘ বর্ণনাগুলো ছাপা আছে, সেগুলো ২১:৯৬-এর। এর বদলে সা'দী সরাসরি ডাক দেন। যাদের বলা হচ্ছে, তারা যেন ধ্বংস ডেকে আনে এমন কাজে লেগে না থাকে। নইলে তা তাদের উপর এসে পড়তে পারে, তখন আর সরানো যাবে না। সম্ভব থাকতে, নাগালে থাকতেই তারা যেন তা ছেড়ে দেয়।"
+          },
+          {
+            "en": "Here both readings reach the reader. Whether the closed road leads back to this world or back to faith, whoever hears the verse today still has the time those towns no longer have. 39:54 puts it as a command, with another verb of turning back: turn to your Lord and submit to Him before the punishment comes to you. So the verse asks for something small and for today. Return what is owed, make the apology, take up the prayer that was let go, and repent now.",
+            "bn": "এখানে এসে দুই ব্যাখ্যাই পাঠককে ছোঁয়। বন্ধ পথটি দুনিয়ায় ফেরার হোক বা ঈমানে ফেরার, আজ যিনি আয়াতটি শুনছেন তাঁর হাতে এখনো সেই সময় আছে, যা ওই জনপদগুলোর আর নেই। ৩৯:৫৪ কথাটা বলে আদেশের সুরে, ফেরার আরেকটি ক্রিয়া দিয়ে: তোমাদের কাছে আযাব আসার আগেই তোমাদের রবের দিকে ফেরো, তাঁর কাছে আত্মসমর্পণ করো। তাই আয়াতটি যা চায় তা ছোট, আর তা আজকের কাজ। পাওনা ফেরত দিন, মাফ চেয়ে নিন, ছেড়ে দেওয়া নামাজ আবার ধরুন, আর তওবা করুন এখনই।"
+          }
+        ]
+      }
+    ]
+  },
   "21:96": {
     "sections": [
       {

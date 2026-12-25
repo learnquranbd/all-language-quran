@@ -64473,6 +64473,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Join, every day, the praise that Allah and His angels already give the Prophet ﷺ: send blessings and peace on him slowly, in sound words, with your heart present.",
     "lessonBn": "আল্লাহ ও তাঁর ফেরেশতারা নবী ﷺ-এর যে প্রশংসা আগে থেকেই করছেন, প্রতিদিন তাতে শরিক হোন। সহীহ শব্দে, ধীরে, মন হাজির রেখে তাঁর উপর দরুদ ও সালাম পাঠান।"
+  },
+  "21:95": {
+    "reflectionEn": "A town is mentioned, and then a road that is closed. Allah has just said that no believer's effort will be denied, and now He speaks of people He destroyed: they do not return. Some hear in this that no one comes back to this life to mend what was left undone. Others hear that people can refuse until they no longer turn back to faith. Either way, the word that stays with me is return, and today it is still mine. I can go back to a prayer I dropped, to a person I wronged, to the Lord I have been avoiding. The verse names no town, so I do not look around for one. I look at the time I still have.",
+    "reflectionBn": "একটি জনপদের কথা এল, তারপর এক বন্ধ পথের কথা। একটু আগেই আল্লাহ বলেছেন, কোনো মুমিনের চেষ্টা অস্বীকার করা হবে না। এবার তিনি বলছেন যাদের ধ্বংস করেছেন তাদের কথা: তারা ফিরবে না। কেউ এ থেকে বোঝেন, ফেলে যাওয়া কাজ শুধরে নিতে কেউ আর এই জীবনে ফেরে না। কেউ বোঝেন, মানুষ মুখ ফেরাতে ফেরাতে একসময় আর ঈমানের দিকে ফেরে না। যেভাবেই পড়ি, আমার মনে থেকে যায় 'ফেরা' শব্দটি, আর আজও সেই সুযোগ আমার আছে। ছেড়ে দেওয়া নামাজে ফিরতে পারি, যার উপর অন্যায় করেছি তার কাছে ফিরতে পারি, যে রবকে এড়িয়ে চলছি তাঁর কাছে ফিরতে পারি। আয়াত কোনো জনপদের নাম বলেনি, তাই আমিও চারপাশে তাকিয়ে নাম খুঁজি না। তাকাই নিজের হাতে থাকা সময়টুকুর দিকে।",
+    "pointsEn": [
+      "What have I been meaning to go back and put right, as though I could always return to it later?",
+      "Is there a refusal in me that has become a habit, one I no longer even argue with?",
+      "If I could never come back to this week, what in it would I want to have finished?",
+      "When I hear of people destroyed long ago, do I take the warning for myself, or look for someone else to pin it on?",
+      "What one step of return can I take before tonight?"
+    ],
+    "pointsBn": [
+      "কোন কাজটা শুধরে নেব বলে ফেলে রেখেছি, যেন পরে যেকোনো সময় ফিরে এসে তা করা যাবে?",
+      "আমার ভেতরে কি এমন কোনো 'না' আছে, যা অভ্যাস হয়ে গেছে, যা নিয়ে এখন আর নিজের সঙ্গে তর্কও করি না?",
+      "এই সপ্তাহে যদি আর কখনো ফিরে আসতে না পারি, তবে কোন কাজটা শেষ করে যেতে চাইতাম?",
+      "বহু আগে ধ্বংস হওয়া মানুষদের কথা শুনে আমি কি সতর্কবাণীটা নিজের জন্য নিই, নাকি অন্য কারও ঘাড়ে চাপানোর লোক খুঁজি?",
+      "আজ রাতের আগে ফেরার কোন একটি পদক্ষেপ আমি নিতে পারি?"
+    ],
+    "lessonEn": "Return while returning is still possible: repent, mend what you broke and do the good now, because a time comes when no one goes back to make up what was missed.",
+    "lessonBn": "ফেরার সুযোগ থাকতেই ফিরুন: তওবা করুন, যা ভেঙেছেন তা জোড়া লাগান, নেক আমল এখনই করুন। এমন সময় আসবে, যখন ছুটে যাওয়া কিছু পুষিয়ে নিতে কেউ আর ফিরতে পারবে না।"
   }
 };
 
