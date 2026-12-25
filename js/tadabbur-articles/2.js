@@ -16103,6 +16103,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:194": {
+    "sections": [
+      {
+        "h": {
+          "en": "Dhu al-Qa'dah for Dhu al-Qa'dah",
+          "bn": "যুলকা'দার বদলে যুলকা'দা"
+        },
+        "p": [
+          {
+            "en": "Ash-shahru al-haramu bi-sh-shahri al-haram: the sacred month for the sacred month. A month is set against a month, and the reader has to ask which two are meant. At-Tabari answers that both are Dhu al-Qa'dah, a year apart. In the sixth year after the Hijrah the Prophet ﷺ came in that month for 'umrah, and Quraysh turned him back from the House. In the seventh he returned in the same month, completed his 'umrah and stayed in Makkah three days.",
+            "bn": "আশশাহরুল হারামু বিশশাহরিল হারাম: পবিত্র মাসের বদলে পবিত্র মাস। এক মাসকে বসানো হয়েছে আরেক মাসের সামনে, পাঠককে খুঁজে নিতে হয় কোন দুটি মাসের কথা। তাবারী বলেন, দুটিই যুলকা'দা, মাঝখানে এক বছরের ফারাক। হিজরতের ষষ্ঠ বছরে নবী ﷺ এ মাসে উমরা করতে এসেছিলেন, আর কুরাইশ তাঁকে বাইতুল্লাহর পথ থেকে ফিরিয়ে দিয়েছিল। সপ্তম বছরে তিনি সেই মাসেই ফিরে এলেন, উমরা পূর্ণ করলেন, মক্কায় তিনটি দিন কাটালেন।"
+          },
+          {
+            "en": "At-Tabari carries this from Ibn Abbas, Mujahid, Qatadah, as-Suddi and others. Mujahid says Quraysh took pride in turning the Prophet ﷺ back from the sacred land while he was in ihram; then Allah brought him into Makkah in the same month of the next year and gave him his requital for having been barred. Al-Qurtubi calls this reading the better known, with most scholars behind it. As-Sa'di hears comfort in it for the Companions, whose rite was completed after all. The truce itself is told with 2:190 to 2:193.",
+            "bn": "এ ব্যাখ্যা তাবারী আনেন ইবন আব্বাস (রাঃ), মুজাহিদ, কাতাদা, সুদ্দী ও আরও কয়েকজনের কাছ থেকে। মুজাহিদ জানান, ইহরাম অবস্থায় নবী ﷺ-কে পবিত্র ভূমি থেকে ফিরিয়ে দিতে পেরে কুরাইশ গর্ব করেছিল। পরের বছর ঠিক ওই মাসেই আল্লাহ তাঁকে মক্কায় প্রবেশ করালেন, আর সেই বাধার বদলা তাঁকে দিয়ে দিলেন। কুরতুবীর মতে এ ব্যাখ্যাই বেশি প্রসিদ্ধ, অধিকাংশ আলিম এর পক্ষে। সা'দী এতে সাহাবীদের জন্য সান্ত্বনা খুঁজে পান, কারণ তাঁদের ইবাদত শেষ পর্যন্ত পূর্ণ হয়েছিল। সন্ধির ঘটনাটি আছে ২:১৯০ থেকে ২:১৯৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If They Fight You in It",
+          "bn": "তারা যদি এ মাসেই লড়ে"
+        },
+        "p": [
+          {
+            "en": "A second reading hears a rule about fighting. Al-Qurtubi relays from al-Hasan, without a grading, that the polytheists learned fighting in the sacred month was barred to the Muslims and meant to attack them in it, and the verse came down. Its sense is then that if the other side treats the month as open, the believers may defend themselves. Al-Muyassar explains the words this way: your fighting them in this month is a return for their fighting you in it. Al-Baghawi adds the same sense under 'it is said', after giving the first.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় কথাটি লড়াইয়ের বিধান। কুরতুবী হাসান থেকে একটি বর্ণনা আনেন, তবে তার মান বলেন না। মুশরিকরা জানতে পারল, পবিত্র মাসে মুসলিমদের জন্য লড়াই নিষেধ। তখন তারা এ মাসেই হামলা করতে চাইল, আর আয়াতটি নাযিল হলো। তাহলে অর্থ দাঁড়ায়: ওপক্ষ যদি মাসটির মর্যাদা না মানে, মুমিনরা নিজেদের রক্ষা করতে পারবে। মুয়াসসারের ব্যাখ্যাও এই: এ মাসে তোমাদের লড়াই হলো এ মাসে তাদের লড়াইয়ের বদলা। বাগাভী প্রথম ব্যাখ্যাটি দেওয়ার পর 'বলা হয়' কথাটি দিয়ে এ অর্থও যোগ করেন।"
+          },
+          {
+            "en": "As-Sa'di sets both readings down as possible and does not choose. On the second, he says, the others are the aggressors and the believers carry no blame. Both agree on who moved first. In one, Quraysh close a road to worshippers; in the other, they bring war into a month of peace. Whether the ban on fighting in these months still stands is weighed in the article on 2:217.",
+            "bn": "সা'দী দুটি ব্যাখ্যাকেই সম্ভব বলে রাখেন, কোনোটি বেছে নেন না। দ্বিতীয়টি ধরলে, তিনি বলেন, সীমালঙ্ঘনকারী তারাই, তাই মুমিনদের কোনো দোষ নেই। আগে কে হাত বাড়িয়েছিল, সে ব্যাপারে দুই ব্যাখ্যা একমত। একটিতে কুরাইশ ইবাদতকারীদের পথ আটকায়, অন্যটিতে তারা শান্তির মাসে যুদ্ধ টেনে আনে। এসব মাসে যুদ্ধের নিষেধ এখনো বহাল কি না, সে আলোচনা আছে ২:২১৭ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Sanctities in One Word",
+          "bn": "এক শব্দে তিনটি মর্যাদা"
+        },
+        "p": [
+          {
+            "en": "Wa-l-hurumatu qisas: and sanctities are matters of equal requital. Hurumat is the plural of hurmah, which al-Qurtubi defines as what you are barred from violating. Why a plural, when the subject was one month? At-Tabari, al-Qurtubi and al-Baghawi give the same answer: three are meant, the sacred month, the sacred land and the sanctity of ihram. At-Tabari then puts the clause into the believers' ears: your entering the sanctuary, in this ihram, in this sacred month, is requital for what you were kept from last year.",
+            "bn": "ওয়াল হুরুমাতু কিসাস: আর মর্যাদার বিষয়গুলোতে আছে সমান বদলা। হুরুমাত শব্দটি হুরমাহ-এর বহুবচন। কুরতুবীর সংজ্ঞায় হুরমাহ হলো তা, যা লঙ্ঘন করা আপনার জন্য নিষেধ। কথা তো হচ্ছিল একটি মাস নিয়ে, তাহলে বহুবচন কেন? তাবারী, কুরতুবী ও বাগাভী একই উত্তর দেন: এখানে তিনটি মর্যাদা উদ্দেশ্য। পবিত্র মাস, পবিত্র ভূমি আর ইহরামের মর্যাদা। তাবারী এরপর কথাটি মুমিনদের উদ্দেশে খুলে বলেন: এই ইহরামে, এই পবিত্র মাসে তোমাদের হারামে প্রবেশ হলো গত বছর যা থেকে তোমাদের আটকানো হয়েছিল, তারই বদলা।"
+          },
+          {
+            "en": "Qisas, for al-Qurtubi and al-Baghawi, is evenness; al-Baghawi spells it out as doing to the doer the like of what he did. At-Tabari says it can be by deed, by word or on the body, and that here it is by deed. On his reading, that deed is an act of worship: the Prophet ﷺ was let in, finished his 'umrah and left. As-Sa'di, explaining the second reading, widens hurumat to everything the law orders people to respect, so that life, body and property come under the same word.",
+            "bn": "কুরতুবী ও বাগাভীর কাছে কিসাস মানে সমতা। বাগাভী খুলে বলেন: যে যা করেছে, তার সঙ্গে ঠিক তেমনটাই করা। তাবারী বলেন, কিসাস হতে পারে কাজে, কথায় বা শরীরে, আর এখানে তা কাজে। তাঁর ব্যাখ্যায় সেই কাজটি একটি ইবাদত: নবী ﷺ-কে ঢুকতে দেওয়া হলো, তিনি উমরা শেষ করলেন, তারপর চলে গেলেন। দ্বিতীয় ব্যাখ্যার আলোচনায় সা'দী হুরুমাতের অর্থ আরও ছড়িয়ে দেন। শরীয়ত যা কিছুকে সম্মান করতে বলেছে, সবই এর ভেতরে পড়ে। তাই প্রাণ, শরীর আর সম্পদও এ শব্দের আওতায় আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Was the Permission Given?",
+          "bn": "অনুমতিটা এসেছিল কখন?"
+        },
+        "p": [
+          {
+            "en": "Fa-man i'tada 'alaykum fa-'tadu 'alayhi bi-mithli ma i'tada 'alaykum: whoever transgresses against you, transgress against him in the like of what he did. At-Tabari says the commentators differed over its setting. Through 'Ali ibn Abi Talhah he relays from Ibn Abbas that this and words like it came in Makkah, when the Muslims were few, had no power over the polytheists, and met insult and injury. Whoever repaid was to repay the like, or be patient, or pardon, which is better. After the Hijrah they were told to take their grievances to their ruler.",
+            "bn": "ফামানি'তাদা আলাইকুম ফা'তাদূ আলাইহি বিমিসলি মা'তাদা আলাইকুম: যে তোমাদের উপর সীমালঙ্ঘন করে, সে যেমন করেছে তোমরাও তার উপর তেমনই করো। তাবারী বলেন, কথাটির প্রেক্ষাপট নিয়ে তাফসীরবিদরা একমত নন। আলী ইবন আবি তালহার সূত্রে তিনি ইবন আব্বাস (রাঃ) থেকে আনেন, এটি আর এ রকম আরও কথা নাযিল হয় মক্কায়। মুসলিমরা তখন সংখ্যায় অল্প, মুশরিকদের উপর তাঁদের কোনো জোর নেই, গালি আর কষ্ট সইতে হয়। যিনি বদলা নেবেন, তিনি সমান বদলা নেবেন। নয়তো সবর করবেন বা মাফ করবেন, আর সেটাই উত্তম। হিজরতের পর তাঁদের বলা হলো, অন্যায়ের নালিশ নিয়ে যেতে হবে শাসকের কাছে।"
+          },
+          {
+            "en": "Others placed it in Madinah, after the 'umrah of the seventh year. At-Tabari reports Mujahid: fight them in it as they fought you. He finds this closer to the plain sense, since the verses before it speak of fighting those who fight the believers, and fighting was made binding only after the Hijrah. The first side hears a word to people without power, the second a word to people who now had some. Either way, the answer is tied to the size of the offence.",
+            "bn": "অন্যরা একে রাখেন মদীনায়, সপ্তম বছরের উমরার পরে। তাবারী মুজাহিদের কথা আনেন: এ মাসে তারা যেমন তোমাদের সঙ্গে লড়েছে, তোমরাও তেমনি লড়ো। আয়াতের বাহ্যিক অর্থের সঙ্গে তাবারী এ মতকেই বেশি কাছের মনে করেন। কারণ আগের আয়াতগুলো তাদের সঙ্গে লড়াইয়ের কথা বলে, যারা মুমিনদের সঙ্গে লড়ে, আর লড়াই ফরজ হয়েছে হিজরতের পরেই। প্রথম পক্ষ এখানে শোনে ক্ষমতাহীন মানুষকে বলা কথা, দ্বিতীয় পক্ষ শোনে সদ্য শক্তি পাওয়া মানুষকে বলা কথা। যেভাবেই শোনা হোক, জবাব বাঁধা থাকে অপরাধের মাপে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Remains of the Rule",
+          "bn": "বিধানের কতটুকু রইল"
+        },
+        "p": [
+          {
+            "en": "Is the rule still in force? At-Tabari relays from Ibn Zayd that the whole verse was abrogated when the command to fight the polytheists came, and Ibn Zayd recited 9:36. At-Tabari himself calls the verse abrogated, by the leave to fight the people of the sanctuary there without waiting for them to begin, and by the same 9:36. Al-Qurtubi reports from Ibn Abbas too that 9:36 lifted it. He adds an unnamed view: it was lifted by handing requital to the ruler, so that no one takes it without the ruler's leave.",
+            "bn": "বিধানটি কি এখনো বহাল? তাবারী ইবন যায়দ থেকে আনেন, মুশরিকদের সঙ্গে লড়াইয়ের আদেশ আসার পর পুরো আয়াতটিই মানসুখ হয়ে গেছে। প্রমাণ হিসেবে ইবন যায়দ ৯:৩৬ তিলাওয়াত করেন। তাবারী নিজেও আয়াতটিকে মানসুখ বলেন। তাঁর মতে, হারামের লোকেরা শুরু করার অপেক্ষা না করেই সেখানে তাদের সঙ্গে লড়াইয়ের অনুমতি একে রহিত করেছে, আর করেছে ওই ৯:৩৬। কুরতুবী ইবন আব্বাস (রাঃ) থেকেও বর্ণনা করেন যে ৯:৩৬ একে রহিত করেছে। এরপর তিনি নাম না করে আরেকটি মত যোগ করেন: বদলার ভার শাসকের হাতে তুলে দেওয়ার মাধ্যমে এটি রহিত হয়েছে, তাই শাসকের অনুমতি ছাড়া কেউ তা নিতে পারে না।"
+          },
+          {
+            "en": "Al-Qurtubi also records a group who divide the question. What the verse covers of wrongs and injuries within the Prophet's ﷺ own community, they say, was never abrogated. He himself writes that scholars do not differ over the verse being a basis for likeness in retaliation. As-Sa'di and al-Muyassar explain it as a rule and say nothing of abrogation. This reflection settles nothing between them. But no one quoted here finds in the words any leave to go beyond the like.",
+            "bn": "কুরতুবী আরেক দলের কথাও লেখেন, যাঁরা প্রশ্নটাকে ভাগ করে দেখেন। তাঁদের মতে, নবী ﷺ-এর উম্মতের নিজেদের মধ্যে যে অন্যায় আর আঘাত ঘটে, আয়াতের সেই অংশ কখনো রহিত হয়নি। কুরতুবী নিজে লেখেন, কিসাসে সমতার ভিত্তি যে এ আয়াত, তা নিয়ে আলিমদের মধ্যে মতভেদ নেই। সা'দী ও মুয়াসসার আয়াতটিকে বিধান হিসেবেই ব্যাখ্যা করেন, রহিত হওয়ার কথা তোলেন না। কোন মত ঠিক, এ লেখা সে রায় দেয় না। তবে এখানে যাঁদের কথা এল, তাঁদের কেউই এ আয়াতে সমান মাপের বেশি যাওয়ার অনুমতি খুঁজে পাননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Transgression Named Twice",
+          "bn": "একই শব্দ দুই কাজে"
+        },
+        "p": [
+          {
+            "en": "The verse uses one verb for the wrong and for the answer to it. Al-Baghawi says the requital borrows the name of the act that began it, words paired with words, as in 42:40; the articles on 42:40 and on 2:14 to 2:16 follow that point further. At-Tabari offers another sense: the verb may come from 'adw, a rush and a leap, as when a lion springs on its prey. The clause then says: whoever rushes at you with wrong, rush at him in requital for what he did, not in wrong.",
+            "bn": "অন্যায় আর তার জবাব, দুটোর জন্য আয়াতে একই ক্রিয়া এসেছে। বাগাভী বলেন, বদলা এখানে নাম ধার করেছে সেই কাজের, যা দিয়ে শুরু হয়েছিল। কথার সঙ্গে কথা মেলানো হয়েছে, যেমন ৪২:৪০-এ। ৪২:৪০ আর ২:১৪ থেকে ২:১৬ আয়াতের লেখায় এ আলোচনা আরও এগিয়েছে। তাবারী আরেকটি অর্থ দেন। ক্রিয়াটি 'আদও' থেকে আসতে পারে, যার মানে ছুটে গিয়ে ঝাঁপিয়ে পড়া, সিংহ যেমন শিকারের উপর ঝাঁপায়। তখন কথাটি দাঁড়ায়: যে অন্যায়ভাবে তোমাদের উপর ঝাঁপিয়ে পড়ে, তার দিকে তোমরাও ছুটে যাও। তবে তা হবে তার কাজের বদলা, জুলুম নয়।"
+          },
+          {
+            "en": "Then the measure: bi-mithli, in the like. Ibn Kathir calls the sentence a command of justice even towards the polytheists, and sets 16:126 and 42:40 beside it. Al-Muyassar carries it past the battlefield: whoever transgresses against you, by fighting or otherwise, may be given a penalty equal to his offence, and you must not go beyond equality. Al-Qurtubi defines i'tida' as overstepping. That leaves me a question. If the first wrong was a step past the limit, what do I call my own reply once it passes the like?",
+            "bn": "এরপর মাপ: বিমিসলি, সমান করে। ইবন কাসীর বলেন, বাক্যটি মুশরিকদের বেলায়ও ইনসাফের আদেশ। এর পাশে তিনি রাখেন ১৬:১২৬ আর ৪২:৪০। মুয়াসসার কথাটিকে যুদ্ধের ময়দানের বাইরেও নিয়ে যায়: লড়াই করে হোক বা অন্যভাবে, যে তোমাদের উপর সীমালঙ্ঘন করে, তাকে তার অপরাধের সমান শাস্তি দেওয়া যায়, কিন্তু সমতা পেরোনো যায় না। কুরতুবীর ব্যাখ্যায় ই'তিদা মানে সীমা পেরোনো। তাহলে আমার জন্য একটা প্রশ্ন থেকে যায়। প্রথম অন্যায়টা যদি সীমা পেরোনো হয়, তবে আমার জবাব সমান মাপ ছাড়িয়ে গেলে তাকে আমি কী নামে ডাকব?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Bowl for Another",
+          "bn": "এক বাটির বদলে আরেক বাটি"
+        },
+        "p": [
+          {
+            "en": "Likeness reaches property too. Al-Qurtubi asks: if someone ruins another's animal or goods, what does he owe? Ash-Shafi'i, Abu Hanifah and others say a like item, and its price only where no like exists; they cite this clause and 16:126. Malik and his companions say the value, for animals and for goods not sold by measure or weight. Over food and drink, al-Qurtubi notes, there is no dispute: the like is owed. For the first view he brings a report from Abu Dawud about a broken bowl.",
+            "bn": "সমতার কথা সম্পদ পর্যন্ত পৌঁছায়। কুরতুবী প্রশ্ন তোলেন: কেউ অন্যের পশু বা মালপত্র নষ্ট করলে তার উপর কী পাওনা হয়? শাফিঈ, আবু হানীফা ও আরও অনেকে বলেন, একই রকম জিনিস দিতে হবে। তেমন জিনিস না থাকলে তবেই দাম। তাঁদের দলিল এ আয়াতের এই অংশ আর ১৬:১২৬। মালিক ও তাঁর সঙ্গীরা বলেন, পশু আর যেসব মাল মেপে বা ওজন করে বিক্রি হয় না, সেগুলোর বেলায় দিতে হবে দাম। কুরতুবী জানান, খাবার ও পানীয় নিয়ে কোনো বিরোধ নেই, সেখানে সমান জিনিসই পাওনা। প্রথম মতের পক্ষে তিনি আবু দাউদ থেকে একটি ভাঙা বাটির বর্ণনা আনেন।"
+          },
+          {
+            "en": "Al-Bukhari records the incident too, from Anas (RA) (Sahih al-Bukhari 2481): 'The Prophet ﷺ was with one of his wives when one of the mothers of the believers sent a servant with a bowl of food in it. She struck with her hand and broke the bowl. He put it together, placed the food in it, and said: Eat. He kept back the messenger and the bowl until they had finished, then handed over the sound bowl and kept the broken one' (our translation). This wording names neither wife and leaves open who struck, and so does this article.",
+            "bn": "ঘটনাটি বুখারীও বর্ণনা করেন আনাস (রাঃ) থেকে (সহীহ বুখারী ২৪৮১): 'নবী ﷺ তাঁর এক স্ত্রীর কাছে ছিলেন। তখন মুমিন জননীদের একজন খাদেমকে দিয়ে একটি বাটি পাঠালেন, তাতে খাবার ছিল। তিনি হাত দিয়ে আঘাত করে বাটিটি ভেঙে ফেললেন। নবী ﷺ সেটি জোড়া দিলেন, তাতে খাবার রাখলেন আর বললেন: খাও। খাওয়া শেষ না হওয়া পর্যন্ত তিনি বাহক ও বাটি আটকে রাখলেন। তারপর ভালো বাটিটি দিয়ে দিলেন আর ভাঙাটি রেখে দিলেন' (আমাদের অনুবাদ)। এ বর্ণনার শব্দে দুই স্ত্রীর কারও নাম নেই, কে আঘাত করেছিলেন তা-ও খোলা রাখা হয়েছে। এ লেখাও তা-ই রাখে।"
+          },
+          {
+            "en": "Abu Dawud adds a second, shorter report (3568) and gives no grading. Asked what makes up for a broken vessel and its food, the Prophet ﷺ answers that a vessel like it is owed, and food like it; the Arabic word is this verse's own, mithl. Al-Qurtubi brings the bowl for the principle, not as the verse's occasion. In al-Bukhari's telling the food is gathered, the meal goes on, and the loss is made good before the messenger goes back.",
+            "bn": "আবু দাউদ আরেকটি ছোট বর্ণনা যোগ করেন (৩৫৬৮), কোনো মান উল্লেখ করেন না। ভাঙা পাত্র আর তার খাবারের ক্ষতিপূরণ কী, এ প্রশ্নের উত্তরে নবী ﷺ বলেন, পাত্রের মতো পাত্র আর খাবারের মতো খাবার দিতে হবে। আরবিতে সেখানে এ আয়াতের শব্দটিই আছে, মিসল। কুরতুবী বাটির ঘটনা আনেন মূলনীতি বোঝাতে, আয়াত নাযিলের কারণ হিসেবে নয়। বুখারীর বর্ণনায় খাবার কুড়িয়ে নেওয়া হয়, খাওয়া চলতে থাকে, আর বাহক ফেরার আগেই ক্ষতি পুষিয়ে দেওয়া হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taking Back What Is Yours",
+          "bn": "নিজের হক নিজে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "May a wronged person recover his right himself, without a judge? Al-Qurtubi sets out the dispute here. Ash-Shafi'i and others allow it, and so does one narration in Malik's school. A group of Malik's companions refuse: retaliation waits on the judges, and what is held in trust must be handed back. Al-Qurtubi calls this the well-known position of that school and gives it also to Abu Hanifah and 'Ata' al-Khurasani. They cite 4:58 and a report from ad-Daraqutni on returning trusts, not checked here and so only mentioned.",
+            "bn": "যার হক মারা গেছে, সে কি বিচারক ছাড়া নিজেই তা আদায় করতে পারে? কুরতুবী বিতর্কটি এখানেই তুলে ধরেন। শাফিঈ ও আরও কেউ কেউ এর অনুমতি দেন, মালিকের মাযহাবের একটি বর্ণনাও তা-ই। মালিকের সঙ্গীদের একদল অনুমতি দেন না। তাঁদের কথা, কিসাসের বিষয় বিচারকদের হাতে, আর আমানত ফিরিয়ে দিতেই হবে। কুরতুবীর মতে এটিই ওই মাযহাবের প্রসিদ্ধ মত। একই মত তিনি আবু হানীফা ও আতা আল-খুরাসানীরও বলে জানান। তাঁদের দলিল ৪:৫৮, আর আমানত ফেরত দেওয়া নিয়ে দারাকুতনী থেকে আনা একটি বর্ণনা। সেটি এখানে যাচাই করা হয়নি, তাই শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "Al-Qurtubi himself leans to permission, so long as the man does not become a thief by it. He relies partly on Hind's case, quoted in full in the article on 60:12. As-Sa'di draws the line by how open the claim is. Where its cause is plain, as with a wife or relative denied maintenance or a guest not hosted, it is allowed. Where it is hidden, as with a denied debt or a betrayed deposit, it is not. These are positions to know, not a ruling; a real case belongs with a qualified scholar or a court.",
+            "bn": "কুরতুবী নিজে অনুমতির দিকে ঝোঁকেন, তবে শর্ত হলো, তাতে লোকটি যেন চোর না হয়ে যায়। তাঁর দলিলগুলোর একটি হিন্দ (রাঃ)-এর ঘটনা, যা ৬০:১২ আয়াতের লেখায় পুরো উদ্ধৃত আছে। সা'দী সীমা টানেন দাবিটি কতটা প্রকাশ্য, তা দেখে। কারণ যেখানে সবার চোখের সামনে, যেমন খরচ না পাওয়া স্ত্রী বা আত্মীয়, কিংবা আপ্যায়ন না পাওয়া মেহমান, সেখানে পাওনা নেওয়া জায়েয। কারণ যেখানে গোপন, যেমন অস্বীকার করা ঋণ বা খেয়ানত করা আমানত, সেখানে জায়েয নয়। এগুলো জেনে রাখার মতো মত, আমল করার ফতোয়া নয়। বাস্তব সমস্যা নিয়ে যেতে হবে যোগ্য আলিম বা আদালতের কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Anger Meets a Limit",
+          "bn": "রাগের সামনে এক সীমা"
+        },
+        "p": [
+          {
+            "en": "Wa-ttaqu Allah: and fear Allah. Why here? As-Sa'di explains that souls given leave to punish mostly do not stop at their limit, because they are after satisfaction, so Allah commands taqwa, which is halting at His bounds. At-Tabari reads it with the verse's own words: fear Allah in His hurumat, lest you transgress in them. Al-Qurtubi makes it concrete. Take your right by the measure of the wrong. Do not pass on to the man's parents, son or relatives. Do not lie about him though he lied about you, for sin is not answered with sin.",
+            "bn": "ওয়াত্তাকুল্লাহ: আর আল্লাহকে ভয় করো। কথাটা ঠিক এখানে কেন? সা'দী বলেন, শাস্তি দেওয়ার অনুমতি পেলে মানুষের মন বেশির ভাগ সময় সীমায় থামে না, কারণ সে চায় মনের ঝাল মেটাতে। তাই আল্লাহ তাকওয়ার আদেশ দেন, আর তাকওয়া মানে তাঁর সীমায় এসে থেমে যাওয়া। তাবারী কথাটি পড়েন এ আয়াতেরই শব্দ দিয়ে: আল্লাহর হুরুমাতের ব্যাপারে তাঁকে ভয় করো, যেন সেখানে সীমালঙ্ঘন না করো। কুরতুবী কথাটিকে হাতে-কলমে দেখান। জুলুম যতটুকু, হক নাও ততটুকু। লোকটির মা-বাবা, ছেলে বা আত্মীয়ের দিকে হাত বাড়িয়ো না। সে তোমার নামে মিথ্যা বললেও তুমি তার নামে মিথ্যা বোলো না, কারণ গুনাহের জবাব গুনাহ দিয়ে হয় না।"
+          },
+          {
+            "en": "This must be said plainly. The verse speaks of the Quraysh who barred the believers from the House, or of those who would attack them in the sacred month, and of wrongs answered by their like. It licenses nothing against any living person or community, nor any private revenge. Requital belongs to legitimate authority. What reaches the rest of us is the limit: in an argument, a message or a family quarrel, a reply that stops where the wrong stopped, or the pardon Ibn Abbas called better.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলছে সেই কুরাইশের কথা, যারা মুমিনদের বাইতুল্লাহর পথ আটকেছিল, কিংবা তাদের কথা, যারা পবিত্র মাসে হামলা করতে চায়। আর বলছে অন্যায়ের সমান জবাবের কথা। আজকের কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না, ব্যক্তিগত প্রতিশোধের ছাড়পত্রও এটি নয়। আইনের বদলা বৈধ কর্তৃপক্ষের এখতিয়ার। আমাদের বাকিদের কাছে পৌঁছায় সীমাটুকু। তর্কে, মেসেজে বা পারিবারিক ঝগড়ায় জবাব থামবে সেখানেই, যেখানে অন্যায়টা থেমেছে। নয়তো থাকবে সেই ক্ষমা, যাকে ইবন আব্বাস (রাঃ) উত্তম বলেছেন।"
+          },
+          {
+            "en": "Wa-'lamu anna Allaha ma'a al-muttaqin: and know that Allah is with those who fear Him. Ibn Kathir explains the with as help and support in this world and the next, and as-Sa'di says much the same. At-Tabari glosses it as love: Allah loves those who fear Him by doing what He made binding and leaving what He forbade. A wronged person often suspects that stopping at the limit means losing. The verse answers by saying whom Allah is with, and it names them by their taqwa.",
+            "bn": "ওয়া'লামূ আন্নাল্লাহা মাআল মুত্তাকীন: আর জেনে রাখো, আল্লাহ মুত্তাকীদের সঙ্গে আছেন। ইবন কাসীরের ব্যাখ্যায় এই 'সঙ্গে' মানে দুনিয়া ও আখিরাতে সাহায্য আর সমর্থন। সা'দীও প্রায় একই কথা বলেন। তাবারী একে বোঝেন ভালোবাসা দিয়ে: যারা ফরজ আদায় করে আর হারাম ছেড়ে তাঁকে ভয় করে, আল্লাহ তাদের ভালোবাসেন। যার উপর জুলুম হয়েছে, তার প্রায়ই মনে হয়, সীমায় থেমে যাওয়া মানেই হেরে যাওয়া। আয়াতটি সেই ভয়ের জবাব দেয় আল্লাহ কাদের সঙ্গে আছেন তা জানিয়ে, আর তাদের চেনায় তাকওয়া দিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "2:196": {
     "sections": [
       {

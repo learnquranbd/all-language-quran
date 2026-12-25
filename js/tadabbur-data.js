@@ -59073,6 +59073,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let Ramadan take you back to the Qur'an, accept Allah's ease when you truly need it, make up what you owe, and close the month with His greatness and your thanks.",
     "lessonBn": "রমজান আপনাকে কুরআনের কাছে ফিরিয়ে নিক। সত্যিই দরকার হলে আল্লাহর দেওয়া সহজতা গ্রহণ করুন, বাকি রোজা পুরো করুন, আর মাস শেষ করুন তাঁর বড়ত্ব ও শোকর দিয়ে।"
+  },
+  "2:194": {
+    "reflectionEn": "I have been wronged, and this verse does not ask me to pretend otherwise. It lets the wronged person answer. Then it hands over a measure: the like of what was done, and no more. That is the hard part. From the inside my own hurt always looks heavier than it was, and my reply always looks lighter. So the permission does not get the last word. Fear Allah comes straight after it, because the moment I am allowed to answer is a dangerous one for me. Then a promise: Allah is with those who keep His limits. If He is with me, I can leave out the extra word, the extra blow, the relative who did nothing. I can take my right through the proper door and stop there.",
+    "reflectionBn": "আমার উপর অন্যায় হয়েছে। এ আয়াত আমাকে তা অস্বীকার করতে বলে না, জবাব দেওয়ার পথও বন্ধ করে না। শুধু হাতে একটা মাপ তুলে দেয়: যতটুকু হয়েছে ঠিক ততটুকু, তার বেশি নয়। কঠিন জায়গাটা এখানেই। নিজের কষ্ট নিজের কাছে সব সময় আসলের চেয়ে ভারী লাগে, আর নিজের জবাবটা লাগে হালকা। তাই অনুমতি দিয়েই কথা শেষ হয় না। সঙ্গে সঙ্গে আসে: আল্লাহকে ভয় করো। কারণ জবাব দেওয়ার অনুমতি পাওয়ার মুহূর্তটাই আমার জন্য বিপদের। তারপর একটি ওয়াদা: যারা তাঁর সীমা মেনে চলে, আল্লাহ তাদের সঙ্গে আছেন। তিনি সঙ্গে থাকলে বাড়তি কথাটা, বাড়তি আঘাতটা আমি ছেড়ে দিতে পারি। যে আত্মীয় কিছুই করেনি, তাকেও রেহাই দিতে পারি। নিজের হক সঠিক দরজা দিয়ে নিয়ে সেখানেই থামতে পারি।",
+    "pointsEn": [
+      "When I was last wronged, did my answer match the wrong, or did it outgrow it?",
+      "Whom have I made pay for something a member of their family or a friend of theirs did to me?",
+      "Has someone lied about me, and have I let that become a reason to bend the truth about them?",
+      "Which right of mine am I trying to take by my own hand, when it should go before someone fit to judge it?",
+      "In the quarrel I am in now, where exactly do I mean to stop, and what will help me stop there?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন আমার উপর অন্যায় হয়েছিল, আমার জবাব কি অন্যায়টার সমান ছিল, নাকি তাকে ছাড়িয়ে গিয়েছিল?",
+      "একজনের দোষের দাম আমি কি তার পরিবারের কারও বা কোনো বন্ধুর কাছ থেকে উশুল করেছি?",
+      "কেউ আমার নামে মিথ্যা বলেছে, আর সেটাকে অজুহাত বানিয়ে আমিও কি তার ব্যাপারে সত্যকে একটু বাঁকিয়ে বলেছি?",
+      "আমার কোন হকটা আমি নিজের হাতে আদায় করতে চাইছি, অথচ তা যাওয়া উচিত বিচার করার যোগ্য কারও কাছে?",
+      "এখন যে ঝগড়ায় আছি, তাতে ঠিক কোথায় গিয়ে থামব? আর সেখানে থামতে কী আমাকে সাহায্য করবে?"
+    ],
+    "lessonEn": "When you are wronged, keep your answer within the measure of the wrong and within the law, and let the fear of Allah stop you where anger would not.",
+    "lessonBn": "আপনার উপর অন্যায় হলে জবাবটা রাখুন অন্যায়ের মাপে আর আইনের ভেতরে। রাগ যেখানে থামতে চায় না, সেখানে আল্লাহর ভয় যেন আপনাকে থামায়।"
   }
 };
 
