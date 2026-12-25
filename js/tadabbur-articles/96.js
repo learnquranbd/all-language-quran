@@ -1059,6 +1059,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "96:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "Go and Fetch Them",
+          "bn": "যারা আছে, ডেকে আনুক"
+        },
+        "p": [
+          {
+            "en": "Fa-l-yad'u nadiyah: then let him call his gathering. Since 96:9 the surah has been speaking of one who forbids a servant when he prays. In 96:15 he is told what follows if he does not stop, and 96:16 describes the forelock he would be seized by. Then, for two words, the speech turns to the people around him. He is not argued with, and he is not described any further. He is told to go and fetch whoever he has.",
+            "bn": "ফাল-ইয়াদউ নাদিয়াহ: তাহলে সে তার আসরের লোকদের ডাকুক। ৯৬:৯ থেকে সূরাটি এমন একজনের কথা বলছে, যে এক বান্দাকে নামাজ পড়তে বাধা দেয়। সে না থামলে কী হবে, ৯৬:১৫ তা জানিয়ে দেয়। যে কপালের চুল ধরে তাকে টানা হবে, ৯৬:১৬ তার পরিচয় দেয়। এরপর দুটি শব্দের জন্য কথা ঘুরে যায় তার চারপাশের মানুষের দিকে। তার সঙ্গে আর তর্ক নেই, তার আর কোনো বর্ণনাও নেই। শুধু বলা হলো, যারা তার আছে, গিয়ে তাদের ডেকে আনুক।"
+          },
+          {
+            "en": "In al-Baghawi's commentary the verse arrives as a reply. He sets down the man's boast first and then writes: Allah said, then let him call his nadi. So there are three things to follow here: the boast these words answer, the noun they turn on, and the odd kind of command they give. The wider scene, with the threat to tread on the Prophet's ﷺ neck, is told in the reflections on 96:11, 96:12 and 96:15 and is not retold.",
+            "bn": "বাগাভীর তাফসীরে আয়াতটি আসে জবাব হয়ে। তিনি আগে লোকটির বড়াই তুলে ধরেন, তারপর লেখেন: আল্লাহ বললেন, তাহলে সে তার নাদী ডাকুক। তাই এখানে দেখার বিষয় তিনটি। কোন বড়াইয়ের জবাবে কথাটা এল, নাদী বলতে কাদের বোঝায়, আর এ আদেশ আসলে কেমন আদেশ। পেছনের বড় ঘটনাটা, নবী ﷺ-এর ঘাড় মাড়ানোর হুমকিসহ, ৯৬:১১ ও ৯৬:১২ আর ৯৬:১৫ আয়াতের আলোচনায় বলা আছে। এখানে তা আর বলা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Largest Gathering in the Valley",
+          "bn": "উপত্যকার সবচেয়ে বড় আসর"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says why the words were spoken, and marks it as something that has reached him. Abu Jahl had forbidden the Prophet ﷺ to pray at the Maqam. The Messenger of Allah ﷺ rebuked him and spoke sternly to him. Abu Jahl then asked on what strength Muhammad was threatening him, when he had the largest nadi of all the people of the valley. So, at-Tabari continues, Allah spoke the warning about the forelock, and after it: let him then call that nadi of his.",
+            "bn": "কথাটা কেন বলা হলো, তাবারী তা জানান, আর বলে রাখেন যে এটা তাঁর কাছে এভাবে পৌঁছেছে। আবু জাহল নবী ﷺ-কে মাকামের কাছে নামাজ পড়তে নিষেধ করেছিল। রাসূলুল্লাহ ﷺ তাকে ধমক দিলেন, কড়া কথা শোনালেন। তখন আবু জাহল জানতে চাইল, মুহাম্মাদ কিসের জোরে তাকে হুমকি দিচ্ছেন, এ উপত্যকার মানুষের মধ্যে তার নাদীই তো সবচেয়ে বড়। তাবারী বলেন, এরপর আল্লাহ কপালের চুল ধরার সেই সতর্কবাণী শোনালেন, আর তারপর বললেন: তাহলে সে এবার তার সেই নাদী ডাকুক।"
+          },
+          {
+            "en": "Read in that setting, the verse picks up the man's own word. He had put his nadi forward as the reason nobody could threaten him, and the reply hands the same word back. The stern answer at the Maqam is told here as at-Tabari tells it. It was given to someone who was trying to stop a prayer, and nothing in his account finds any fault in it. The fault in the scene lies with the one who forbade.",
+            "bn": "এ পটভূমিতে পড়লে দেখা যায়, আয়াতটি লোকটির নিজের শব্দই তুলে নিয়েছে। কেউ তাকে হুমকি দিতে পারে না, এর প্রমাণ হিসেবে সে হাজির করেছিল তার নাদী। জবাবে সেই শব্দটাই তাকে ফিরিয়ে দেওয়া হলো। মাকামের কাছে দেওয়া কড়া জবাবটা এখানে তাবারী যেভাবে বলেছেন সেভাবেই বলা হলো। তা ছিল এমন একজনের জন্য, যে নামাজ বন্ধ করতে চাইছিল। তাবারীর বর্ণনায় এতে কোনো দোষের ইঙ্গিত নেই। দোষ ছিল তার, যে নিষেধ করেছিল।"
+          },
+          {
+            "en": "Al-Baghawi, on the verse before this one, relays the boast from Ibn 'Abbas (RA) in a louder form, without giving a chain there. Told off for forbidding the prayer, Abu Jahl asks whether he is really being rebuked, and swears to fill the valley with horses and young men. In both tellings he says nothing in defence of what he did. He counts who would come.",
+            "bn": "আগের আয়াতের ব্যাখ্যায় বাগাভী ইবন আব্বাস (রাঃ) থেকে এ বড়াই আনেন আরও চড়া সুরে, সেখানে কোনো সনদ তিনি দেননি। নামাজে বাধা দেওয়ায় ধমক খেয়ে আবু জাহল বলে ওঠে, আমাকে ধমক দেওয়া হচ্ছে? তারপর কসম খেয়ে বলে, ঘোড়া আর জোয়ান ছেলে দিয়ে সে গোটা উপত্যকা ভরে ফেলবে। দুই বর্ণনার কোনোটিতেই সে নিজের কাজের পক্ষে একটা যুক্তিও দেয় না। সে শুধু গোনে, কতজন আসবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Line the Narrator Lost",
+          "bn": "বর্ণনাকারীর হারানো একটি কথা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then brings the reports he is leaning on. Two of them run through Dawud ibn Abi Hind from 'Ikrima to Ibn 'Abbas (RA), and they do not tell it in the same order. In the first, the man passes by the Maqam, words are exchanged, and this verse and the next come down. In the second, 96:9 to 96:16 come down first, because he had forbidden the prayer. Only then does he boast of his nadi, and 96:17 and 96:18 come down in reply.",
+            "bn": "এরপর তাবারী সেই বর্ণনাগুলো আনেন, যার উপর তিনি ভর করেছেন। এর দুটি এসেছে দাউদ ইবন আবী হিন্দ থেকে, তিনি ইকরিমা থেকে, তিনি ইবন আব্বাস (রাঃ) থেকে। দুটিতে ঘটনার ক্রম এক নয়। প্রথমটিতে লোকটি মাকামের পাশ দিয়ে যায়, কথা কাটাকাটি হয়, তারপর এ আয়াত আর পরের আয়াত নাযিল হয়। দ্বিতীয়টিতে নামাজে বাধা দেওয়ার কারণে আগে নাযিল হয় ৯৬:৯ থেকে ৯৬:১৬। এরপর সে তার নাদী নিয়ে বড়াই করে, আর তার জবাবে নাযিল হয় ৯৬:১৭ ও ৯৬:১৮।"
+          },
+          {
+            "en": "The second version has a small, honest gap. After the boast the Prophet ﷺ said something, and Dawud, who passes the report on, adds: I did not retain it. He does not guess at the words, and at-Tabari leaves the gap where it is. So does this page. Nor does at-Tabari comment on the difference in order, whether 96:17 came in the same breath as the verses before it or followed them as a separate answer. He sets the reports side by side.",
+            "bn": "দ্বিতীয় বর্ণনায় ছোট্ট একটা ফাঁক আছে, আর তা সততার ফাঁক। বড়াইটা শুনে নবী ﷺ কিছু একটা বলেছিলেন। বর্ণনাকারী দাউদ সেখানে জানিয়ে দেন: কথাটা আমি মনে রাখতে পারিনি। তিনি আন্দাজে কিছু বসাননি, তাবারীও ফাঁকটা যেমন ছিল তেমনই রেখেছেন। এ পাতাও তা-ই করছে। ক্রমের পার্থক্য নিয়েও তাবারী কিছু বলেন না। ৯৬:১৭ কি আগের আয়াতগুলোর সঙ্গে একই সময়ে এসেছিল, নাকি পরে আলাদা জবাব হয়ে, সে প্রশ্ন তিনি তোলেননি। বর্ণনাগুলো তিনি পাশাপাশি রেখে দেন।"
+          },
+          {
+            "en": "At-Tirmidhi (3349) also records a report of Ibn 'Abbas (RA) through the same Dawud, naming this verse and the next as what was revealed. His own grading is hasan gharib sahih. Because the collector himself includes the word gharib, his report is only mentioned and its wording is not quoted. What is told above is at-Tabari's account, from his own prose and from the two reports he relays, and he sets no grading beside them.",
+            "bn": "তিরমিযীও (৩৩৪৯) একই দাউদের সূত্রে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা এনেছেন, আর তাতে নাযিল হওয়া আয়াত হিসেবে এ আয়াত ও পরেরটির কথাই আছে। তাঁর নিজের দেওয়া মান হাসান গরীব সহীহ। সংকলক নিজেই গরীব শব্দটি রেখেছেন, তাই তাঁর বর্ণনার শুধু উল্লেখ করা হলো, ভাষা উদ্ধৃত করা হলো না। উপরে যা বলা হয়েছে, তা তাবারীর বিবরণ, তাঁর নিজের কথা আর তাঁর আনা দুটি বর্ণনা থেকে। সেগুলোর পাশে তিনি কোনো মান উল্লেখ করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Room and Its People",
+          "bn": "আসর, নাকি আসরের মানুষ"
+        },
+        "p": [
+          {
+            "en": "What is a nadi? At-Tabari answers in one line: the nadi is the majlis, the sitting. Al-Qurtubi, on the next verse, says that in the speech of the Arabs it is the sitting where people gather, and that what is meant here is the people of the nadi. He brings a line of Zuhayr about gatherings visited by word and by deed. A room cannot come when it is called, so the word stands for those who fill it.",
+            "bn": "নাদী কী? তাবারী এক কথায় জবাব দেন: নাদী হলো মজলিস, বসার আসর। পরের আয়াতের ব্যাখ্যায় কুরতুবী বলেন, আরবদের ভাষায় নাদী সেই মজলিস, যেখানে লোকজন এসে জড়ো হয়। আর এখানে উদ্দেশ্য সেই আসরের মানুষ। তিনি যুহায়রের একটি চরণ আনেন, এমন সব আসর নিয়ে যেখানে কথা আর কাজ দুটোরই আনাগোনা। ঘরকে ডাকলে ঘর তো আর হেঁটে আসে না। তাই শব্দটি দাঁড়িয়েছে তাদের জায়গায়, যারা ঘরটা ভরে রাখে।"
+          },
+          {
+            "en": "On who those people are, the commentators draw the circle in different sizes. At-Tabari: the people of his sitting and his helpers, from his clan and his people. Al-Qurtubi: the people of his sitting and his clan. Al-Baghawi and Ibn Kathir leave the sitting out and say his people and his clan. As-Sa'di leaves the clan out and says the people of his sitting, his companions and those around him. The Muyassar, summarising 96:14 to 96:19, knows them by their use: the people of his nadi whose help he seeks.",
+            "bn": "এ মানুষগুলো কারা, তা বলতে গিয়ে তাফসীরকারেরা বৃত্তটা একেকজন একেক মাপে আঁকেন। তাবারী: তার আসরের লোক আর তার সাহায্যকারীরা, তার গোত্র ও কওমের মধ্য থেকে। কুরতুবী: তার আসরের লোক ও তার গোত্র। বাগাভী ও ইবন কাসীর আসরের কথা না এনে বলেন, তার কওম ও তার গোত্র। সা'দী গোত্রের কথা না এনে বলেন, তার আসরের লোক, তার সঙ্গীসাথি আর তার চারপাশের মানুষ। মুয়াসসার ৯৬:১৪ থেকে ৯৬:১৯ পর্যন্ত এক সারসংক্ষেপে তাদের চেনায় কাজ দিয়ে: তার নাদীর সেই লোকেরা, যাদের কাছে সে সাহায্য চায়।"
+          },
+          {
+            "en": "The shortest gloss closes at-Tabari's discussion, and it comes from Ibn 'Abbas (RA): then let him call his helper. The sitting and the clan have both dropped out, and only the job he wants done is left. The sister word nadiyy, with the boast of a finer gathering and the note that it lasts only while people are in it, is followed at 19:73. The nadi where a people did wrong together is at 29:29.",
+            "bn": "সবচেয়ে ছোট ব্যাখ্যাটি আসে তাবারীর আলোচনার একেবারে শেষে, ইবন আব্বাস (রাঃ) থেকে: তাহলে সে তার সাহায্যকারীকে ডাকুক। এখানে আসরও নেই, গোত্রও নেই। আছে শুধু সেই কাজটা, যার জন্য তাদের দরকার। এর কাছাকাছি শব্দ নাদিয়্য, কার আসর বেশি জমকালো তা নিয়ে বড়াই, আর মানুষ উঠে গেলে আসর যে আর আসর থাকে না, এসব কথা আছে ১৯:৭৩ আয়াতের আলোচনায়। যে নাদীতে বসে একটা কওম একসঙ্গে মন্দ কাজ করত, তার কথা আছে ২৯:২৯ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Order That Permits Nothing",
+          "bn": "যে আদেশে অনুমতি নেই"
+        },
+        "p": [
+          {
+            "en": "Let him call sounds like leave to do something. The commentators explain it as a call for help. Al-Baghawi and al-Qurtubi explain it with the same short phrase: let him seek help from them. Ibn Kathir has it too: let him call them, looking to them for support. As-Sa'di says who is being spoken of, this man on whom punishment has come due, and what the help would be for: to aid him against what has come down on him. The Muyassar writes: let this transgressor bring the people of his nadi.",
+            "bn": "সে ডাকুক, কথাটা শুনতে অনুমতির মতো। তাফসীরকারেরা এর ব্যাখ্যা করেন সাহায্যের জন্য ডাকা হিসেবে। বাগাভী ও কুরতুবী একই ছোট্ট কথায় ব্যাখ্যা করেন: সে তাদের কাছে সাহায্য চাক। ইবন কাসীরেও তা-ই আছে: সে তাদের ডাকুক, তাদের সহায়তা নিক। কার কথা হচ্ছে, সা'দী তা বলে দেন: এই লোক, যার উপর শাস্তি অবধারিত হয়ে গেছে। সাহায্যটা কিসের জন্য, তাও বলেন: তার উপর যা নেমে এসেছে, তার বিরুদ্ধে তারা যেন তার পাশে দাঁড়ায়। মুয়াসসার লেখে: এই সীমালঙ্ঘনকারী তার নাদীর লোকদের হাজির করুক।"
+          },
+          {
+            "en": "Why tell him to do it at all? Ibn Kathir gives the purpose on the next verse: so that he may know who will win, Our party or his. As-Sa'di ends the same place in much the same way: let him look, which of the two sides is stronger and more able? On these readings the command is a trial of strength, put to a man who had already announced how strong he was. He is told to try the thing he boasted of, and told beforehand what would answer it.",
+            "bn": "তাহলে তাকে ডাকতে বলা কেন? পরের আয়াতের ব্যাখ্যায় ইবন কাসীর উদ্দেশ্যটা জানান: যাতে সে জানতে পারে কে জেতে, আমার দল না তার দল। একই জায়গায় সা'দীর শেষ কথাও প্রায় একই রকম: সে দেখুক, দুই পক্ষের মধ্যে কার শক্তি বেশি, কার ক্ষমতা বেশি। এভাবে পড়লে আদেশটা আসলে শক্তির পরীক্ষা। আর তা দেওয়া হলো এমন একজনকে, যে নিজের শক্তির কথা আগেই জোর গলায় শুনিয়ে রেখেছে। যা নিয়ে তার বড়াই, তা-ই সে করে দেখাক। জবাবে কী আসবে, সেটাও আগেভাগে জানিয়ে দেওয়া হলো।"
+          },
+          {
+            "en": "So the words are not approval of what he wanted. The passage has just warned him against not stopping, in 96:15, and it will end by telling the Prophet ﷺ not to obey him, in 96:19. Between those two, let him call cannot mean that he may carry on. It is closer to what is said to someone who keeps naming the people he will bring: go on, then, bring them.",
+            "bn": "কাজেই সে যা চাইছিল, এ কথায় তার অনুমোদন নেই। একটু আগেই ৯৬:১৫ তাকে সতর্ক করেছে, না থামলে কী হবে। আর শেষে ৯৬:১৯ নবী ﷺ-কে বলবে, তার কথা মানবেন না। এই দুইয়ের মাঝখানে 'সে ডাকুক' কথার মানে এটা হতে পারে না যে সে নিজের কাজ চালিয়ে যাক। কেউ যখন বারবার শোনায় কাকে কাকে ডেকে আনবে, তখন তাকে যেমন বলা হয়: বেশ তো, আনো দেখি। কথাটা অনেকটা সে রকম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Call and Allah's",
+          "bn": "তার ডাক, আর আল্লাহর ডাক"
+        },
+        "p": [
+          {
+            "en": "The thought is not finished at the end of 96:17. The next verse takes up the same verb, again in two words: sa-nad'u z-zabaniya, We shall call the zabaniya. At-Tabari joins the two into one condition: if he calls his nadi, We call the zabaniya. One verb, then, and two calls. On one side is a man who would have to shout for his clan and hope they came. On the other is Allah, and those He calls are, in the Muyassar's words, the angels of punishment.",
+            "bn": "৯৬:১৭ শেষ হলেও কথাটা শেষ হয় না। পরের আয়াত একই ক্রিয়া আবার তুলে নেয়, এবারও দুটি শব্দে: সানাদউয যাবানিয়াহ, আমিও যাবানিয়াকে ডাকব। তাবারী দুটোকে এক শর্তে বাঁধেন: সে যদি তার নাদী ডাকে, আমি ডাকব যাবানিয়াকে। ক্রিয়া একটাই, কিন্তু ডাক দুটি। একদিকে এক মানুষ, যাকে গলা ছেড়ে নিজের গোত্রকে ডাকতে হবে, তারপর আশায় থাকতে হবে তারা আসে কি না। অন্যদিকে আল্লাহ। তিনি যাদের ডাকবেন, মুয়াসসারের ভাষায় তারা আযাবের ফেরেশতা।"
+          },
+          {
+            "en": "Who the zabaniya are and why they carry that name belongs to 96:18, and much of it is told already at 66:6 and 74:30. For this verse only the balance matters. The man had measured himself against the other men of the valley, and nobody in the reports disputes his count. What the two verses change is the other side of the scale. His gathering was large beside other gatherings, and it was now being set beside something else.",
+            "bn": "যাবানিয়া কারা, এ নামই বা কেন, তা ৯৬:১৮ আয়াতের বিষয়। এর অনেকটা ৬৬:৬ ও ৭৪:৩০ আয়াতের আলোচনায় আগেই বলা আছে। এ আয়াতের জন্য দরকার শুধু পাল্লার হিসাবটা। লোকটি নিজেকে মেপেছিল উপত্যকার আর দশজনের সঙ্গে, আর তার গোনা যে ভুল, বর্ণনাগুলোতে সে কথা কেউ বলেনি। আয়াত দুটি বদলে দেয় পাল্লার অন্য দিকটা। অন্যদের আসরের পাশে তার আসর বড়ই ছিল। কিন্তু এবার তা রাখা হলো একেবারে অন্য কিছুর পাশে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Had He Called Them",
+          "bn": "সে যদি তাদের ডাকত"
+        },
+        "p": [
+          {
+            "en": "Did he call them? Two of at-Tabari's reports end with a sentence of Ibn 'Abbas (RA) himself. In the first: had he called his nadi, the zabaniya of punishment would have seized him that very hour. In the second, with an oath: had he done it, the angels would have seized him from where he stood. Both speak of what would have happened. That he did not call is this article's own inference from that wording. Neither report says it outright, or tells what he did next, and nothing is added here to fill that in.",
+            "bn": "সে কি তাদের ডেকেছিল? তাবারীর দুটি বর্ণনা শেষ হয় ইবন আব্বাস (রাঃ)-এর নিজের একটি কথায়। প্রথমটিতে আছে: সে যদি তার নাদী ডাকত, আযাবের যাবানিয়া সেই মুহূর্তেই তাকে ধরে ফেলত। দ্বিতীয়টিতে কসমসহ: সে যদি তা করত, ফেরেশতারা তাকে তার জায়গা থেকেই ধরে ফেলত। দুটো কথাই 'করলে কী হতো' ধরনের। সে যে ডাকেনি, তা কথার এই ধরন থেকে এ লেখার নিজের অনুমান। কোনো বর্ণনাই তা সরাসরি বলে না, এরপর সে কী করেছিল তাও জানায় না। এখানেও কিছু বানিয়ে সেই ফাঁক ভরা হচ্ছে না।"
+          },
+          {
+            "en": "These are a Companion's own words about the verse. Other reports beside them tell of the threat to tread on the Prophet's ﷺ neck and of what stopped the man. Al-Bukhari's wording (4958) is given at 96:11 and 96:12, and Muslim's (2797) at 96:15; one of Muslim's narrators glosses the nadi of our verse as his people. At-Tabari has a further report, about ranks standing between the man and the Prophet ﷺ, with no grading beside it, so it is only mentioned.",
+            "bn": "এগুলো আয়াতটি নিয়ে একজন সাহাবীর নিজের কথা। এর পাশের অন্য বর্ণনাগুলোতে আছে নবী ﷺ-এর ঘাড় মাড়ানোর হুমকি, আর লোকটিকে কী থামিয়েছিল সেই কথা। বুখারীর বর্ণনা (৪৯৫৮) আছে ৯৬:১১ ও ৯৬:১২ আয়াতের আলোচনায়, মুসলিমেরটি (২৭৯৭) ৯৬:১৫ আয়াতে। মুসলিমের একজন বর্ণনাকারী আমাদের আয়াতের নাদীর অর্থ করেছেন তার কওম। লোকটি আর নবী ﷺ-এর মাঝখানে সারি সারি বাহিনী নিয়ে আরেকটি বর্ণনা তাবারী এনেছেন। তার পাশে কোনো মান বলা নেই, তাই শুধু উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Man, One Valley",
+          "bn": "এক উপত্যকার একজন মানুষ"
+        },
+        "p": [
+          {
+            "en": "This has to be said plainly. The verse speaks of one man in Makkah who tried to stop a prayer, and the reports name him. It licenses nothing against any living person or community. Nobody alive is to be cast as him: not a relative who scoffs, not a rival, not a group one happens to dislike. Nor is the next verse handed to the reader for use. We shall call is Allah's to say, and the words give no one leave to call the guards of Hell down on another human being.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি মক্কার একজন মানুষকে নিয়ে, যে একজনের নামাজ বন্ধ করতে চেয়েছিল। বর্ণনাগুলো তার নামও বলে। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। আজকের কাউকে সেই লোকের জায়গায় বসানো চলবে না। বিদ্রূপ করা আত্মীয়কে নয়, প্রতিপক্ষকে নয়, অপছন্দের কোনো দলকেও নয়। পরের আয়াতটিও পাঠকের হাতে তুলে দেওয়া হয়নি। 'আমি ডাকব' বলার অধিকার শুধু আল্লাহর। অন্য কোনো মানুষের উপর জাহান্নামের প্রহরী ডাকার অনুমতি এ কথা কাউকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counting My Own Side",
+          "bn": "নিজের পক্ষের মাথা গোনা"
+        },
+        "p": [
+          {
+            "en": "What is left for the reader is the habit the verse lays bare, and it is very common. Before saying something unfair, we look round to see who will back it. A family that will nod along, a group chat that will laugh, an office where most people agree: each is a small nadi. None of them is wrong in itself. The trouble starts when the number of filled seats is offered in place of a reason, or used to make somebody else's prayer harder.",
+            "bn": "পাঠকের জন্য থেকে যায় সেই অভ্যাসটা, যা আয়াতটি খুলে দেখায়। অভ্যাসটা খুবই চেনা। অন্যায় কিছু বলার আগে আমরা চারপাশে তাকিয়ে নিই, কে কে সায় দেবে। পরিবার মাথা নাড়বে, গ্রুপ চ্যাটে হাসির রোল উঠবে, অফিসের বেশির ভাগ লোক একমত হবে। এর প্রতিটিই ছোটখাটো এক নাদী। এগুলোর কোনোটিই এমনিতে মন্দ নয়। গোলমাল শুরু হয় তখন, যখন যুক্তির জায়গায় দেখানো হয় ভরা আসনের সংখ্যা। অথবা সেই সংখ্যা দিয়ে কঠিন করে তোলা হয় অন্য কারও নামাজ।"
+          },
+          {
+            "en": "There is comfort here as well, for whoever stands on the other side. He who prays is called only a servant, in 96:10, and no gathering of his is mentioned. The surah does not tell him to raise a larger crowd. Its last verse tells him to prostrate and draw near. So two questions are worth keeping. When I feel sure of myself, is it because of what is true, or because of who is with me? And when I am alone in something right, do I still know whom to call?",
+            "bn": "যে মানুষটি উল্টো দিকে দাঁড়িয়ে, তার জন্য এখানে সান্ত্বনাও আছে। নামাজ পড়ছিলেন যিনি, ৯৬:১০ তাঁকে বলেছে শুধু এক বান্দা। তাঁর কোনো আসরের কথা আসেনি। সূরাটি তাঁকে আরও বড় দল গড়তেও বলে না। শেষ আয়াত তাঁকে বলে সিজদা করতে আর কাছে আসতে। তাই দুটি প্রশ্ন মনে রাখার মতো। নিজেকে যখন ঠিক মনে হয়, তা কি কথাটা সত্য বলে, নাকি কারা আমার সঙ্গে আছে তা দেখে? আর ঠিক কাজে যখন আমি একা, তখন কাকে ডাকতে হয়, তা কি আমার মনে থাকে?"
+          }
+        ]
+      }
+    ]
+  },
   "96:19": {
     "sections": [
       {

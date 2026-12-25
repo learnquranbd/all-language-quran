@@ -66387,6 +66387,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Begin by turning back to Allah, as often as you need to; then guard that return with mindfulness, keep it alive with prayer, and let nothing share the heart that turns.",
     "lessonBn": "শুরু করুন আল্লাহর দিকে ফিরে, যতবার দরকার ততবার। তারপর তাকওয়া দিয়ে সেই ফেরাকে পাহারা দিন, নামায দিয়ে তাকে বাঁচিয়ে রাখুন, আর ফেরা মনটাতে কাউকে ভাগ বসাতে দেবেন না।"
+  },
+  "96:17": {
+    "reflectionEn": "Someone in this surah tries to stop a servant from praying, and he has been warned. Now come two words: then let him call his gathering, the people who fill the seats around him and would get up if he shouted. It is not permission. It asks everything he leans on to step forward and be measured, because the next verse holds another call, and no one he knows can answer that one. The verse is about him, and I have no right to aim it at anybody else. But I do know how a full room behind me starts to feel like proof that I am right. If everyone who takes my side were called today, what could they carry for me before Allah?",
+    "reflectionBn": "এ সূরায় একজন এক বান্দাকে নামাজ থেকে আটকাতে চায়, আর তাকে সতর্ক করা হয়ে গেছে। এবার এল মাত্র দুটি শব্দ: তাহলে সে তার আসরের লোকদের ডাকুক। মানে তাদের, যারা তার চারপাশের আসনগুলো ভরে রাখে আর হাঁক দিলেই উঠে দাঁড়াবে। এ কোনো অনুমতি নয়। যা কিছুর উপর তার ভরসা, সব এবার সামনে এসে নিজের ওজন দেখাক। কারণ পরের আয়াতে আছে আরেক ডাক, যার সামনে তার চেনা কেউ দাঁড়াতে পারবে না। আয়াতটি তাকে নিয়ে, অন্য কারও দিকে তা তাক করার অধিকার আমার নেই। তবে একটা অনুভূতি আমার চেনা। পেছনে ঘরভর্তি মানুষ থাকলে মনে হতে থাকে, আমিই ঠিক। আজ যদি আমার পক্ষের সবাইকে ডাকা হয়, আল্লাহর সামনে তারা আমার কতটুকু ভার বইতে পারবে?",
+    "pointsEn": [
+      "Whose support do I count in my head before I say something I already know is unfair?",
+      "When did I last win an argument because more people stood with me, and not because I was right?",
+      "Has a group I belong to, by its laughter or its silence, made it harder for someone to pray?",
+      "If none of the people I rely on could come, whom would I still be able to call?",
+      "When I am alone in doing something right, do I need a crowd to agree before I carry on?"
+    ],
+    "pointsBn": [
+      "যে কথা অন্যায় বলে নিজেই জানি, তা বলার আগে মনে মনে কার কার সমর্থন গুনে নিই?",
+      "শেষ কবে তর্কে জিতেছি দলে ভারী ছিলাম বলে, কথাটা ঠিক ছিল বলে নয়?",
+      "আমি যে দলে ওঠাবসা করি, তার হাসাহাসি বা চুপ থাকা কি কারও নামাজ পড়া কঠিন করে দিয়েছে?",
+      "যাদের উপর ভরসা করি, তাদের কেউই যদি আসতে না পারে, তখনো আমি কাকে ডাকতে পারব?",
+      "ঠিক কাজে যখন আমি একা, তখন কি এগিয়ে যাওয়ার আগে আরও দশজনের সায় খুঁজি?"
+    ],
+    "lessonEn": "Do not let the number of people behind you persuade you that you are right; no gathering can stand between you and Allah's call.",
+    "lessonBn": "পেছনে কতজন আছে, তা দেখে নিজেকে ঠিক ভাববেন না। আল্লাহর ডাক এলে কোনো আসর মাঝখানে দাঁড়াতে পারে না।"
   }
 };
 
