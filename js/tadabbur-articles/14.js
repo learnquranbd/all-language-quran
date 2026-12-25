@@ -1511,6 +1511,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "14:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Sentence Carried Over",
+          "bn": "আগের আয়াত থেকে টানা কথা"
+        },
+        "p": [
+          {
+            "en": "Yatajarra'uhu wa la yakadu yusighuh: he gulps it and can hardly swallow it. Wa ya'tihi al-mawtu min kulli makanin wa ma huwa bi-mayyit: and death comes to him from every place, yet he is not dead. Wa min wara'ihi 'adhabun ghaliz: and ahead of him is a harsh punishment. The verse begins in mid-sentence. Its \"it\" looks back to 14:16, where the drink is named and Hell is set before him, and its \"he\" looks back further still, to the obstinate tyrant of 14:15.",
+            "bn": "ইয়াতাজাররাউহু ওয়া লা ইয়াকাদু ইউসীগুহ: সে তা ঢোক ঢোক করে গিলতে থাকে, অথচ গলা দিয়ে নামাতে পারে না বললেই চলে। ওয়া ইয়াতীহিল মাওতু মিন কুল্লি মাকানিন ওয়া মা হুয়া বিমাইয়িত: সব জায়গা থেকে মৃত্যু তার কাছে আসে, অথচ সে মৃত নয়। ওয়া মিন ওয়ারাইহী আযাবুন গালীয: আর তার সামনে আছে কঠিন আযাব। আয়াত শুরু হয়েছে কথার মাঝখান থেকে। 'তা' বলতে ১৪:১৬ আয়াতের সেই পানীয়, যেখানে জাহান্নামকেও তার সামনে রাখা হয়েছে। আর 'সে' বলতে আরও পেছনের, ১৪:১৫ আয়াতের উদ্ধত জালিম।"
+          },
+          {
+            "en": "As-Sa'di says so when he reaches the last clause: he means the obstinate tyrant. The Muyassar calls him the arrogant man. What those words mean, and why no reader may pin them on anyone, belongs to the reflection on 14:15. Some commentators add further torments here, some of them drawn from other verses. Those lists are left where they are, since the words of this verse are enough to weigh.",
+            "bn": "শেষ অংশে পৌঁছে সা'দী কথাটা খুলেই বলেন: এখানে উদ্দেশ্য সেই জালিম, সেই হঠকারী। মুয়াসসার তাকে বলে অহংকারী। শব্দগুলোর মানে কী, আর কোনো পাঠক কেন তা কারও গায়ে সেঁটে দিতে পারে না, সে আলোচনা ১৪:১৫ আয়াতের। কয়েকজন তাফসীরকার এখানে আরও নানা শাস্তির কথা যোগ করেছেন, তার কিছু অন্য আয়াত থেকে নেওয়া। সেই তালিকা এখানে তোলা হলো না। ভাবার জন্য এ আয়াতের নিজের কথাই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mouthful by Mouthful",
+          "bn": "এক ঢোক, তারপর আরেক ঢোক"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi explains the first verb as sipping in gulps and not all at once, because of the drink's bitterness and heat. Al-Baghawi says the same: not in a single go, but gulp by gulp. At-Tabari gives only the gloss the other two also use, yatahassahu, he sips it. The picture they share is of a drink that cannot be got over quickly.",
+            "bn": "প্রথম ক্রিয়াটির ব্যাখ্যায় কুরতুবী বলেন, সে তা একবারে নয়, ঢোক ঢোক করে পান করে, কারণ পানীয়টা তিতা আর গরম। বাগাভীর কথাও তাই: এক দমে নয়, এক ঢোক এক ঢোক করে। তাবারী শুধু ইয়াতাহাসসাহু শব্দটি দেন, অর্থাৎ সে তাতে চুমুক দেয়। বাকি দুজনের ব্যাখ্যাতেও শব্দটি আছে। সবার কথা মিলে যে ছবি দাঁড়ায়, তা এমন পানীয়ের, যা তাড়াতাড়ি শেষ করে ফেলার উপায় নেই।"
+          },
+          {
+            "en": "Why drink it at all? Two answers stand side by side. As-Sa'di names severe thirst, and at-Tabari too will speak of thirst in the next clause. Ibn Kathir names compulsion: he chokes on it and loathes it, and he drinks it by force and against his will. The answers do not exclude each other, and neither leaves any comfort in the cup.",
+            "bn": "তাহলে সে তা পান করে কেন? দুটি জবাব পাশাপাশি আছে। সা'দী বলেন, তীব্র পিপাসায়। পরের অংশে তাবারীও পিপাসার কথাই বলবেন। ইবন কাসীর বলেন জবরদস্তির কথা: পানীয়টা তার গলায় আটকায়, সে তা ঘৃণা করে, তবু নিজের ইচ্ছার বিরুদ্ধে বাধ্য হয়ে পান করে। জবাব দুটি একে অন্যকে বাতিল করে না, আর কোনোটাতেই সেই পেয়ালায় একফোঁটা আরাম থাকে না।"
+          },
+          {
+            "en": "The second verb, yusighuhu, is clearest by contrast. Al-Qurtubi explains that a drink is said to do this in the throat when it is smooth and easy. The same root describes milk in 16:66, pure and sa'igh, going down gently for those who drink it, and the reflection on that verse tells how. A swallow that goes down without effort is an ordinary mercy, and it is seldom noticed.",
+            "bn": "দ্বিতীয় ক্রিয়া ইউসীগুহু সবচেয়ে ভালো বোঝা যায় উল্টো দিক থেকে। কুরতুবী বলেন, পানীয় মসৃণভাবে সহজে গলা দিয়ে নামলে তার বেলায় এ শব্দ বলা হয়। একই ধাতু ১৬:৬৬ আয়াতে এসেছে দুধের বর্ণনায়: খাঁটি আর সাইগ, পানকারীর গলায় যা আরামে নামে। সে কথা ওই আয়াতের আলোচনাতেই আছে। বিনা কষ্টে গলা দিয়ে নেমে যাওয়া এক ঢোক পানি রোজকার রহমত, অথচ তা আমাদের চোখেই পড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hardly, or Not at All",
+          "bn": "কষ্টে নামে, নাকি নামেই না"
+        },
+        "p": [
+          {
+            "en": "La yakadu yusighuh: he hardly swallows it. So does he swallow it or not? At-Tabari says he does. He can scarcely get it down for sheer loathing, yet he swallows it out of severe thirst. The Arabs, he explains, say la yakadu both of what was done and of what was not. This verse is the first kind, because Allah made that a drink for them. His example of the second is 24:40, the hand held out in darkness, which its owner does not see.",
+            "bn": "লা ইয়াকাদু ইউসীগুহ: তা গলা দিয়ে নামতেই চায় না। তাহলে শেষ পর্যন্ত সে তা গিলতে পারে, নাকি পারে না? তাবারী বলেন, পারে। প্রচণ্ড ঘৃণায় তা নামানো প্রায় অসম্ভব, তবু তীব্র পিপাসায় সে গিলে ফেলে। তিনি বুঝিয়ে দেন, আরবরা লা ইয়াকাদু বলে দুই জায়গাতেই, যা ঘটেছে তার বেলায়ও, যা ঘটেনি তার বেলায়ও। এ আয়াত প্রথম ধরনের, কারণ আল্লাহ ওটাকেই তাদের পানীয় বানিয়েছেন। দ্বিতীয় ধরনের উদাহরণ তিনি দেন ২৪:৪০ থেকে: অন্ধকারে বাড়িয়ে দেওয়া হাত, যা মানুষটি নিজেই দেখতে পায় না।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi both treat yakadu as a connecting word with no added sense, and from the same remark they arrive at opposite ends. For al-Qurtubi he does swallow it, after a delay, just as the people of 2:71 hardly did what they were told and yet did it. He takes 22:20 as a further sign that the drink goes down. For al-Baghawi he does not swallow it, and the likeness he cites is 24:40, the very verse at-Tabari had used for the contrast.",
+            "bn": "কুরতুবী আর বাগাভী দুজনেই ইয়াকাদু শব্দটিকে ধরেন জোড়া দেওয়ার শব্দ হিসেবে, যা আলাদা কোনো অর্থ যোগ করে না। অথচ একই কথা থেকে তাঁরা পৌঁছান উল্টো দুই জায়গায়। কুরতুবীর মতে সে তা গিলে ফেলে, তবে দেরিতে। যেমন ২:৭১ আয়াতের লোকেরা হুকুম মানতেই চাইছিল না, তবু শেষে মেনেছিল। পানীয় যে ভেতরে নামে, তার আরেক ইশারা তিনি পান ২২:২০ আয়াতে। বাগাভীর মতে তা গলা দিয়ে নামেই না। আর তিনি মিল দেখান ২৪:৪০ আয়াতের সঙ্গে, ঠিক যে আয়াত তাবারী এনেছিলেন তফাত বোঝাতে।"
+          },
+          {
+            "en": "The Muyassar also says that he tries, time after time, and cannot. Al-Baghawi supports his view with Ibn 'Abbas (RA): he does not let it pass. In al-Qurtubi's text, though, a saying from Ibn 'Abbas opens without the word not, so the report cannot settle the matter. Al-Baghawi adds a further view without naming its owner: he all but fails to swallow it, and yet he does. The commentators divide over it, so the question stays open here. On none of these readings does the cup bring him ease.",
+            "bn": "মুয়াসসারও বলে, সে বারবার চেষ্টা করে, কিন্তু পারে না। নিজের মতের পক্ষে বাগাভী ইবন আব্বাস (রাঃ)-এর কথা আনেন: সে তা নামতে দেয় না। কিন্তু কুরতুবীর লেখায় ইবন আব্বাসের কথাটি শুরু হয় ওই 'না' ছাড়াই। তাই এ বর্ণনা দিয়ে প্রশ্নের মীমাংসা হয় না। বাগাভী কারও নাম না বলে আরেকটি মতও জানান: সে তা প্রায় গিলতেই পারে না, তবু শেষে গিলে ফেলে। তাফসীরকারেরা নিজেরাই এখানে একমত নন, তাই প্রশ্নটা খোলাই থাকল। কোনো ব্যাখ্যাতেই এই পেয়ালা তাকে স্বস্তি দেয় না।"
+          },
+          {
+            "en": "At-Tabari supports his reading with a narration about this very drink, from Abu Umama (RA) and raised to the Prophet ﷺ; al-Baghawi brings it with a chain of his own. At-Tirmidhi records it (2583), calls it gharib, and says he knows one of its narrators only through this hadith. So it is mentioned here and its words are not given. The Qur'an itself speaks of such a drink in 47:15 and 18:29. The commentaries consulted here attach no other narration from the Prophet ﷺ to 14:17.",
+            "bn": "নিজের ব্যাখ্যার পক্ষে তাবারী এই পানীয় নিয়েই একটি বর্ণনা আনেন, যা আবু উমামা (রাঃ) নবী ﷺ পর্যন্ত পৌঁছে দেন। বাগাভীও তা আনেন নিজের সনদে। তিরমিযী এটি সংকলন করেছেন (২৫৮৩), একে গারীব বলেছেন, আর জানিয়েছেন যে এর একজন বর্ণনাকারীকে তিনি শুধু এই হাদিস থেকেই চেনেন। তাই এখানে শুধু উল্লেখ করা হলো, কথাগুলো তুলে দেওয়া হলো না। এমন পানীয়ের কথা কুরআন নিজেই বলেছে ৪৭:১৫ ও ১৮:২৯ আয়াতে। যে তাফসীরগুলো দেখা হয়েছে, সেগুলো ১৪:১৭ আয়াতের সঙ্গে নবী ﷺ থেকে আর কোনো বর্ণনা যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Around Him, or Within Him",
+          "bn": "চারপাশে, নাকি নিজের দেহে"
+        },
+        "p": [
+          {
+            "en": "Min kulli makan, from every place: which places are meant? One answer looks outward. Al-Qurtubi relays from Ibn 'Abbas that the causes of death come to him from every direction, from his right and his left, above and below, before and behind, and he sets beside it 39:16, with its layers of fire above them and beneath them. Al-Baghawi records this reading too, without naming anyone for it. On this answer the verse describes someone with no side left to turn to.",
+            "bn": "মিন কুল্লি মাকান, সব জায়গা থেকে। কোন জায়গা? একটি জবাব তাকায় বাইরের দিকে। কুরতুবী ইবন আব্বাস থেকে জানান, মৃত্যুর কারণগুলো তার কাছে আসে সব দিক থেকে: ডান আর বাম, উপর আর নিচ, সামনে আর পেছনে। পাশে তিনি রাখেন ৩৯:১৬ আয়াত, যেখানে তাদের উপরেও আগুনের স্তর, নিচেও আগুনের স্তর। বাগাভীও এ ব্যাখ্যা উল্লেখ করেন, তবে কারও নাম বলেন না। এই জবাবে আয়াত এমন একজনের কথা বলে, যার মুখ ফেরানোর মতো কোনো দিক আর বাকি নেই।"
+          },
+          {
+            "en": "The other answer looks inward. Ibrahim at-Taymi, in at-Tabari's report, says: from under every hair in his body. Al-Baghawi and al-Qurtubi relay the like from him. Ibn Kathir's own gloss is that his whole body, with all its limbs, feels the pain of it. Al-Baghawi words it as the distress of death and its pain, found in every part of him. At-Tabari joins the two answers in a single sentence: from before him and behind him, from his right and his left, and from every place in the limbs of his body.",
+            "bn": "অন্য জবাবটি তাকায় ভেতরের দিকে। তাবারীর আনা বর্ণনায় ইবরাহীম আত-তাইমী বলেন: তার দেহের প্রতিটি চুলের নিচ থেকে। বাগাভী ও কুরতুবীও তাঁর কাছ থেকে প্রায় একই কথা আনেন। ইবন কাসীরের নিজের ব্যাখ্যা, সব অঙ্গপ্রত্যঙ্গ নিয়ে তার গোটা দেহ এর যন্ত্রণা টের পায়। বাগাভীর ভাষায়, মৃত্যুর দুশ্চিন্তা আর যন্ত্রণা সে পায় নিজের প্রতিটি অঙ্গে। তাবারী দুটি জবাবকে একটি বাক্যেই মিলিয়ে দেন: তার সামনে থেকে আর পেছন থেকে, ডান থেকে আর বাম থেকে, আর তার দেহের অঙ্গপ্রত্যঙ্গের প্রতিটি জায়গা থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Is Called Death Here",
+          "bn": "কাকে বলা হলো মৃত্যু"
+        },
+        "p": [
+          {
+            "en": "Then what is this death that comes? Ibn Kathir gives the answer of Ibn 'Abbas through ad-Dahhak: the kinds of punishment in the Fire, each of which would bring him death, if he could die. As-Sa'di says much the same in his own words: each kind is severe enough to reach the point of death, but Allah has decreed that they do not die.",
+            "bn": "তাহলে এই যে মৃত্যু আসে, এটা কী? ইবন কাসীর দাহহাকের সূত্রে ইবন আব্বাসের জবাব আনেন: জাহান্নামের নানা রকম শাস্তি, যার প্রতিটিতেই তার মৃত্যু আসত, যদি সে মরতে পারত। সা'দী নিজের ভাষায় প্রায় একই কথা বলেন: প্রতিটি শাস্তির তীব্রতা মৃত্যু পর্যন্ত পৌঁছে যায়, কিন্তু আল্লাহর ফায়সালা হলো, তারা মরবে না।"
+          },
+          {
+            "en": "Al-Qurtubi relays a different answer from al-Akhfash: what is meant is the afflictions that strike the disbeliever in the Fire, and they themselves have been called death. On this view death is a name given to the trials, rather than something each of them would cause. Al-Qurtubi also passes on, without a name, that pains are created in the body, each like the pain of death. These answers stand close together, and none of them is preferred here over the others.",
+            "bn": "কুরতুবী আখফাশের কাছ থেকে আনেন আরেক রকম জবাব: এখানে উদ্দেশ্য সেই বিপদগুলো, যা জাহান্নামে কাফিরের উপর নেমে আসে। খোদ সেগুলোকেই মৃত্যু নাম দেওয়া হয়েছে। এ মতে মৃত্যু হলো কষ্টগুলোরই নাম, কষ্ট থেকে ঘটতে পারত এমন কিছু নয়। কারও নাম না বলে কুরতুবী আরও জানান, দেহের ভেতরে এমন সব যন্ত্রণা সৃষ্টি করা হয়, যার প্রতিটি মৃত্যুযন্ত্রণার মতো। জবাবগুলো পরস্পরের খুব কাছাকাছি। এখানে কোনোটাকে অন্যটার উপরে রাখা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Dead, and Not Released",
+          "bn": "মৃত নয়, রেহাইও নেই"
+        },
+        "p": [
+          {
+            "en": "Wa ma huwa bi-mayyit: yet he is not dead. Ad-Dahhak, in al-Qurtubi, explains it briefly: he does not die and so find rest. At-Tabari, al-Baghawi and the Muyassar tie the words to rest in the same way. At-Tabari also records from Mujahid the picture of a soul held between leaving and returning; the reflection on 20:74 dwells on it. Al-Qurtubi and al-Baghawi give that picture from Ibn Jurayj, and both set beside it the words he neither dies there nor lives, found in 20:74 and 87:13.",
+            "bn": "ওয়া মা হুয়া বিমাইয়িত: অথচ সে মৃত নয়। কুরতুবীর আনা বর্ণনায় দাহহাক অল্প কথায় বলেন: সে মরে না যে বিশ্রাম পাবে। তাবারী, বাগাভী আর মুয়াসসারও কথাটাকে এভাবেই বিশ্রামের সঙ্গে জোড়েন। মুজাহিদ থেকে তাবারী এমন এক প্রাণের ছবিও আনেন, যা বেরিয়ে যাওয়া আর ফিরে আসার মাঝখানে আটকে আছে। সে ছবির কথা ২০:৭৪ আয়াতের আলোচনায় বিস্তারিত আছে। কুরতুবী আর বাগাভী ছবিটি আনেন ইবন জুরাইজ থেকে। দুজনেই পাশে রাখেন এই কথা: সেখানে সে মরবেও না, বাঁচবেও না, যা আছে ২০:৭৪ ও ৮৭:১৩ আয়াতে।"
+          },
+          {
+            "en": "Could it mean that he does die? Al-Qurtubi reports an unnamed view that ties the words to death's hardships being drawn out over him. From this, he remarks, it would appear that he dies, and he answers: it is not so. His proof is 35:36: it is not decreed for them that they should die, nor is its punishment lightened for them. Ibn Kathir's report from Ibn 'Abbas and as-Sa'di's comment rest on the same verse. Al-Qurtubi closes with the words, and Allah knows best.",
+            "bn": "এর মানে কি এই যে সে সত্যিই মরে যায়? কুরতুবী নাম না বলে একটি মত জানান, যা কথাটাকে জোড়ে তার উপর মৃত্যুর কষ্ট দীর্ঘ হওয়ার সঙ্গে। তিনি মন্তব্য করেন, এ থেকে মনে হতে পারে সে মারা যায়। তারপর নিজেই জবাব দেন: ব্যাপারটা তা নয়। তাঁর দলিল ৩৫:৩৬: তাদের জন্য মৃত্যুর ফায়সালা হবে না যে তারা মরে যাবে, আর তাদের আযাবও হালকা করা হবে না। ইবন কাসীরের আনা ইবন আব্বাসের বর্ণনা আর সা'দীর কথাও এই আয়াতের উপরেই দাঁড়িয়ে। কুরতুবী শেষ করেন এই বলে: আল্লাহই ভালো জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ahead of Him, Harsher Still",
+          "bn": "সামনে আরও কঠিন"
+        },
+        "p": [
+          {
+            "en": "Wa min wara'ihi 'adhabun ghaliz. Wara' usually means behind, yet at-Tabari, al-Baghawi and al-Qurtubi all take it here as in front: ahead of him. The reflections on 45:10 and 23:100 weigh the word itself. Ibn Kathir reads the clause by time instead: after this state there is another punishment for him, harsher than what came before it, and the Muyassar likewise speaks of another after this. So the clause sets the punishment either before his face or next in order. Both leave it still to come.",
+            "bn": "ওয়া মিন ওয়ারাইহী আযাবুন গালীয। ওয়ারা শব্দের সাধারণ অর্থ পেছন। তবু তাবারী, বাগাভী আর কুরতুবী তিনজনেই এখানে এর অর্থ ধরেন সামনে: তার সামনে আছে। শব্দটি নিয়ে আলোচনা আছে ৪৫:১০ ও ২৩:১০০ আয়াতে। ইবন কাসীর বাক্যটি পড়েন সময়ের হিসাবে: এই অবস্থার পরে তার জন্য আছে আরেক আযাব, আগেরটার চেয়েও কঠিন। মুয়াসসারও এরপর আরেক আযাবের কথা বলে। বাক্যটি তাই আযাবকে রাখে হয় তার চোখের সামনে, নয়তো এর ঠিক পরে। দুই অর্থেই তা এখনো আসা বাকি।"
+          },
+          {
+            "en": "What makes it ghaliz, harsh? Al-Qurtubi says severe, its pains joined together without slackening. Al-Baghawi reports an unnamed view that it means remaining in the Fire for ever. Al-Fudayl ibn 'Iyad, in al-Qurtubi, says: the holding back of breaths. As-Sa'di stops short of any description. It is strong and severe, he writes, and none knows its description or its severity except Allah. That sets a limit for the reader too. What Allah alone knows is not ours to fill in with pictures.",
+            "bn": "এ আযাব গালীয, অর্থাৎ কঠিন, কোন দিক থেকে? কুরতুবী বলেন, তা তীব্র, তার যন্ত্রণা একটানা, কোথাও ঢিল পড়ে না। বাগাভী কারও নাম না বলে একটি মত জানান: এর অর্থ চিরকাল জাহান্নামে থাকা। কুরতুবীর আনা বর্ণনায় ফুদাইল ইবন ইয়াদ বলেন: নিঃশ্বাস আটকে রাখা। সা'দী কোনো বর্ণনায় যানই না। তিনি লেখেন, তা শক্ত ও তীব্র, আর তার রূপ ও তীব্রতা আল্লাহ ছাড়া কেউ জানে না। পাঠকের জন্যও এখানে একটা সীমা টানা হয়ে যায়। যা শুধু আল্লাহ জানেন, কল্পনার ছবি দিয়ে তা ভরে দেওয়া আমাদের কাজ নয়।"
+          },
+          {
+            "en": "Ibn Kathir brings his comment to rest on justice. All of this, he says, is a fitting recompense, and he ends with the words of 41:46: your Lord is not unjust to His servants. That sentence keeps the verse from being heard as cruelty without cause. The passage itself bears this out. In 14:10 the peoples are called to forgiveness and offered time, in 14:12 the messengers meet harm with patience, and only afterwards does 14:15 bring the decision.",
+            "bn": "ইবন কাসীর তাঁর আলোচনা থামান ইনসাফের কথায়। তিনি বলেন, এ সবই উপযুক্ত প্রতিফল। আর শেষ করেন ৪১:৪৬ আয়াতের কথা দিয়ে: আপনার রব বান্দাদের উপর জুলুম করেন না। এই বাক্যের পর আয়াতটিকে অকারণ নিষ্ঠুরতা বলে শোনার উপায় থাকে না। আগের আয়াতগুলোও সে কথাই বলে। ১৪:১০ আয়াতে জাতিগুলোকে মাগফিরাতের দিকে ডাকা হয়, সময় দেওয়া হয়। ১৪:১২ আয়াতে রসূলগণ কষ্টের জবাব দেন ধৈর্য দিয়ে। ১৪:১৫ আয়াতে ফায়সালা আসে তারও পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Refuge, While There Is Time",
+          "bn": "সময় থাকতে আশ্রয় চাওয়া"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the end of the person it describes, and it licenses nothing against any living person or community. No one may threaten another with these words, take pleasure in anyone's suffering, or name a neighbour, a ruler or a people as the figure in this verse. No one may treat a human being harshly as though carrying it out. Judgment is Allah's alone, and He alone knows how each life will close. Nor is this a verse for frightening children or people already in distress.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যার বর্ণনা দেয়, তার পরিণতিরই বর্ণনা দেয়। বেঁচে থাকা কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই। এ কথা দিয়ে কেউ কাউকে হুমকি দিতে পারে না, কারও কষ্টে আনন্দ পেতে পারে না। প্রতিবেশী, শাসক বা কোনো জাতিকে এ আয়াতের মানুষ বলে চিহ্নিত করতেও পারে না। আয়াত কার্যকর করার নামে কারও সঙ্গে কঠোর আচরণও করা যায় না। বিচার শুধু আল্লাহর, আর কার জীবন কীভাবে শেষ হবে তা শুধু তিনিই জানেন। শিশুদের বা আগে থেকেই কষ্টে থাকা মানুষকে ভয় দেখানোর আয়াতও এটি নয়।"
+          },
+          {
+            "en": "What it asks for is a turning of one's own. The promise in 14:14 is for whoever fears standing before Allah and fears His warning, so the fear this verse wakes is meant to lead somewhere. In 14:10 the messengers had already said where: Allah calls people so that He may forgive them their sins, and He gives them time. A little further on, 14:23 shows another arrival, gardens and a greeting of peace. Until death comes, pride can be laid down and a wrong can be put right.",
+            "bn": "আয়াতটি চায়, মানুষ নিজে ফিরে আসুক। ১৪:১৪ আয়াতের ওয়াদা তার জন্য, যে আল্লাহর সামনে দাঁড়ানোকে ভয় করে আর তাঁর সতর্কবাণীকে ভয় করে। তাই এ আয়াত যে ভয় জাগায়, তার একটা গন্তব্য আছে। গন্তব্যটা রসূলগণ আগেই বলে দিয়েছিলেন ১৪:১০ আয়াতে: আল্লাহ মানুষকে ডাকেন তাদের গুনাহ মাফ করে দেওয়ার জন্য, আর তাদের সময় দেন। একটু পরে ১৪:২৩ আয়াতে দেখা যায় আরেক রকম পৌঁছানো: জান্নাত আর সালামের সম্ভাষণ। মৃত্যু আসার আগ পর্যন্ত অহংকার নামিয়ে রাখা যায়, অন্যায় শুধরে নেওয়া যায়।"
+          },
+          {
+            "en": "In the middle of his comment Ibn Kathir stops to seek refuge with Allah from all this, and that is the simplest part of it to copy. There is no need to imagine the drink in order to ask for safety from it. It is enough to say, in any language, O Allah, keep me from the Fire and from the pride that leads to it, and then to mend something today. And when the next mouthful of water goes down easily, al-hamdu lillah is a good answer to this verse.",
+            "bn": "আলোচনার মাঝখানে ইবন কাসীর একবার থেমে এ সবকিছু থেকে আল্লাহর কাছে আশ্রয় চান। তাঁর আলোচনার এই অংশটুকু অনুসরণ করাই সবচেয়ে সহজ। নিরাপত্তা চাইতে গেলে পানীয়টার ছবি মনে আঁকতে হয় না। যেকোনো ভাষায় এটুকু বলাই যথেষ্ট: হে আল্লাহ, আমাকে জাহান্নাম থেকে বাঁচাও, আর যে অহংকার সেদিকে নিয়ে যায় তা থেকেও বাঁচাও। তারপর আজই কোনো একটা ভুল শুধরে নেওয়া। আর এরপর যখন এক ঢোক পানি সহজে গলা দিয়ে নেমে যাবে, তখন আলহামদুলিল্লাহ বলাটাই এ আয়াতের সুন্দর জবাব।"
+          }
+        ]
+      }
+    ]
+  },
   "14:18": {
     "sections": [
       {

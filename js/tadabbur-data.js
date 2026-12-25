@@ -62473,6 +62473,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take your need to Allah first, for the true call belongs to Him; use the means He gives you, and do not expect from them what only He can give.",
     "lessonBn": "নিজের প্রয়োজন সবার আগে আল্লাহর কাছে তুলে ধরুন, কারণ সত্যের ডাক তাঁরই। তিনি যে উপায় দিয়েছেন তা কাজে লাগান, কিন্তু যা শুধু তিনিই দিতে পারেন, উপায়ের কাছে তা আশা করবেন না।"
+  },
+  "14:17": {
+    "reflectionEn": "A drink that will not go down. Death on every side, and yet no dying. And something harsher still ahead. In sixteen Arabic words the verse follows the obstinate tyrant of 14:15 to a place where nothing he reaches for helps him any more. It does not ask me to picture the scene, or to guess whose name belongs in it; I may put no one alive there. It asks what I am doing with the ease I have now: the water that goes down without a thought, the breath that comes back, the day on which I can still say I was wrong. Pride hardens slowly, refusal by refusal. While there is time I can lay it down, and ask Allah for refuge.",
+    "reflectionBn": "পানীয়, যা গলা দিয়ে নামে না। চারদিক থেকে মৃত্যু, অথচ মরণ নেই। আর সামনে আরও কঠিন কিছু। ষোলোটি আরবি শব্দে আয়াতটি ১৪:১৫ আয়াতের সেই উদ্ধত জালিমের পিছু পিছু যায় এমন এক জায়গায়, যেখানে সে যা-ই ধরতে চায়, কিছুই আর কাজে আসে না। দৃশ্যটা মনে মনে আঁকতে আমাকে বলা হয়নি। কার নাম সেখানে বসবে, তা আন্দাজ করতেও বলা হয়নি। বেঁচে থাকা কাউকেই আমি সেখানে বসাতে পারি না। প্রশ্নটা আমাকে নিয়ে: এখন যে আরামটুকু পাচ্ছি, তা দিয়ে আমি কী করছি? যে পানি না ভেবেই গিলে ফেলি, যে নিঃশ্বাস আবার ফিরে আসে, যে দিনটায় এখনো বলতে পারি, ভুলটা আমার ছিল। অহংকার একদিনে শক্ত হয় না, একেকটা অস্বীকারে একটু একটু করে জমে। সময় থাকতে আমি তা নামিয়ে রাখতে পারি, আর আল্লাহর কাছে আশ্রয় চাইতে পারি।",
+    "pointsEn": [
+      "Which truth have I been refusing lately, not because it is unclear but because of who brought it to me?",
+      "When did I last thank Allah for something as small as a drink that went down easily?",
+      "Do I use verses of warning to frighten or condemn other people, instead of hearing them myself?",
+      "What would I put right today if I remembered that the time for putting things right comes to an end?",
+      "When I ask Allah for refuge from the Fire, do I mean the words, or only repeat them?"
+    ],
+    "pointsBn": [
+      "ইদানীং কোন সত্যটা আমি মানতে চাইছি না, অস্পষ্ট বলে নয়, বরং কার মুখ থেকে এসেছে তা দেখে?",
+      "সহজে গলা দিয়ে নেমে যাওয়া এক ঢোক পানির মতো ছোট জিনিসের জন্য শেষ কবে আল্লাহর শোকর করেছি?",
+      "সতর্কতার আয়াত কি আমি নিজে শুনি, নাকি অন্যকে ভয় দেখাতে আর দোষী বানাতে কাজে লাগাই?",
+      "শুধরে নেওয়ার সময়টা যে একদিন ফুরাবে, সে কথা মনে থাকলে আজ আমি কোন জিনিসটা ঠিক করে নিতাম?",
+      "জাহান্নাম থেকে আল্লাহর কাছে আশ্রয় চাওয়ার সময় আমি কি কথাগুলো মন থেকে বলি, নাকি শুধু মুখে আওড়াই?"
+    ],
+    "lessonEn": "Lay down pride while you still can, ask Allah for refuge from the Fire, and leave the judgment of every other person to Him.",
+    "lessonBn": "সময় থাকতে অহংকার নামিয়ে রাখুন, জাহান্নাম থেকে আল্লাহর কাছে আশ্রয় চান, আর অন্য মানুষের বিচার তাঁর হাতেই ছেড়ে দিন।"
   }
 };
 
