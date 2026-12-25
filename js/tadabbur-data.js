@@ -59813,6 +59813,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No price can be paid later for what was refused in life, so answer Allah while you are alive, when what He asks is still easy to give.",
     "lessonBn": "জীবনে যা ফিরিয়ে দেওয়া হয়েছে, পরে কোনো দামেই তা মেটানো যায় না। তাই বেঁচে থাকতেই আল্লাহর ডাকে সাড়া দিন, যখন তিনি যা চান তা দেওয়া সহজ।"
+  },
+  "3:163": {
+    "reflectionEn": "We usually speak of a rank as something a person has, like a title that can be given and later taken back. The verse says it more closely: they are degrees with Allah. It leaves no word between the person and the step he stands on. What I did this morning, and what I let pass, is not only behind me; it is turning into the place where I stand. And the One measuring is not a crowd that sees a little and guesses the rest. He sees whatever they do, so the kindness no one thanked me for is not lost, and no fault is added that was never mine. People may place me too high or too low. With Him, where am I standing today?",
+    "reflectionBn": "মর্যাদা বলতে আমরা সাধারণত এমন কিছু বুঝি যা মানুষের কাছে থাকে, পদবির মতো, দেওয়া যায় আবার কেড়েও নেওয়া যায়। আয়াতটি কথাটা আরও কাছ থেকে বলে: আল্লাহর কাছে তারাই একেকটি স্তর। মানুষ আর তার দাঁড়ানোর ধাপের মাঝখানে কোনো শব্দ রাখে না। আজ সকালে যা করেছি, যা এড়িয়ে গেছি, তা শুধু পেছনে পড়ে নেই; তা-ই হয়ে উঠছে আমার দাঁড়ানোর জায়গা। আর যিনি মাপছেন, তিনি সেই ভিড়ের মতো নন যারা একটু দেখে বাকিটা আন্দাজ করে। তারা যা করে সবই তিনি দেখেন। তাই যে ভালো কাজের জন্য কেউ ধন্যবাদ দেয়নি তা হারায় না, আর যে দোষ আমার নয় তা আমার ঘাড়ে চাপে না। মানুষ আমাকে বেশি উঁচুতে বসাতে পারে, বেশি নিচেও নামাতে পারে। তাঁর কাছে আজ আমি কোথায় দাঁড়িয়ে?",
+    "pointsEn": [
+      "If my place with Allah were read from this week's deeds alone, what would it say about me?",
+      "Whose opinion of my standing do I work hardest to improve, and what would change if I cared that much about my standing with Allah?",
+      "Which good deed of mine went unnoticed, and can I be content that He saw it?",
+      "Do I quietly rank other people as close to Allah or far from Him, on the little I can see of them?",
+      "What is one step upward I could take today that no one but Allah would know about?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কাছে আমার জায়গাটা যদি শুধু এ সপ্তাহের আমল দেখে পড়া হতো, তাতে আমার সম্পর্কে কী লেখা থাকত?",
+      "কার চোখে নিজের মান বাড়াতে আমি সবচেয়ে বেশি খাটি? আল্লাহর কাছে আমার অবস্থান নিয়ে ততটা ভাবলে কী বদলাত?",
+      "আমার কোন ভালো কাজটা কারও চোখে পড়েনি? তিনি দেখেছেন, এটুকুতে কি আমি খুশি থাকতে পারি?",
+      "সামান্য যেটুকু দেখি তার ভরসায় আমি কি মনে মনে মানুষকে আল্লাহর কাছের বা দূরের বলে সাজিয়ে ফেলি?",
+      "আজ উপরের দিকে কোন একটা ধাপ আমি উঠতে পারি, যার কথা আল্লাহ ছাড়া কেউ জানবে না?"
+    ],
+    "lessonEn": "Care more about where you stand with Allah than where people place you: He sees every deed, so add a good one today and leave other people's ranks to Him.",
+    "lessonBn": "মানুষ আপনাকে কোথায় বসায় তার চেয়ে আল্লাহর কাছে আপনি কোথায় দাঁড়িয়ে, সেটাই বড় করে দেখুন। তিনি প্রতিটি আমল দেখেন। তাই আজ একটা ভালো কাজ যোগ করুন, আর অন্যের মর্যাদার হিসাব তাঁর হাতে ছেড়ে দিন।"
   }
 };
 

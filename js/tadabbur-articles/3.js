@@ -12159,6 +12159,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:163": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Answer in Eight Words",
+          "bn": "আট শব্দের এক জবাব"
+        },
+        "p": [
+          {
+            "en": "Hum darajatun 'inda Allah, wa-Allahu basirun bima ya'malun: they are degrees with Allah, and Allah sees what they do. The verse has eight Arabic words and makes two statements, one about where people stand and one about who is watching. It follows a question. 3:162 asked whether the one who follows Allah's pleasure is like the one who comes back with His wrath, and left the answer to the listener. Al-Qurtubi opens his comment here by saying that answer aloud: the one is not like the other.",
+            "bn": "হুম দারাজাতুন ইনদাল্লাহ, ওয়াল্লাহু বাসীরুম বিমা ইয়া'মালূন: আল্লাহর কাছে তারা বিভিন্ন স্তরের, আর তারা যা করে আল্লাহ তা দেখেন। আয়াতটিতে আটটি আরবি শব্দ, আর কথা দুটি। একটি মানুষ কোথায় দাঁড়িয়ে তা নিয়ে, অন্যটি কে দেখছেন তা নিয়ে। এর ঠিক আগে ছিল একটি প্রশ্ন। ৩:১৬২ জানতে চেয়েছিল, যে আল্লাহর সন্তুষ্টির অনুসরণ করে সে কি তার মতো, যে আল্লাহর ক্রোধ নিয়ে ফেরে? উত্তরটা ছেড়ে দিয়েছিল শ্রোতার উপর। কুরতুবী এখানে তাঁর আলোচনা শুরু করেন সেই উত্তরটা মুখে বলে: এ লোক ও লোকের মতো নয়।"
+          },
+          {
+            "en": "The verse also picks up a promise made a little earlier. 3:161 ended by saying that every soul will be paid in full for what it earned, and that none will be wronged. At-Tabari, explaining the last words of 3:163, comes back to that same language: the deeds of both groups are counted until every soul among them is paid the recompense of what it earned, good or evil. So these words stand between a payment and a gift, for 3:164 goes on to the favour of the Messenger ﷺ.",
+            "bn": "একটু আগে দেওয়া একটা কথাও আয়াতটি আবার তুলে নেয়। ৩:১৬১ শেষ হয়েছিল এই বলে যে প্রত্যেককে তার উপার্জনের পুরো পাওনা দেওয়া হবে, কারও উপর জুলুম হবে না। ৩:১৬৩ আয়াতের শেষ কথাগুলো বোঝাতে গিয়ে তাবারী সেই ভাষাতেই ফিরে আসেন: দুই দলের আমলই গুনে রাখা হয়, যতক্ষণ না তাদের প্রত্যেকে নিজের উপার্জনের প্রতিদান পেয়ে যায়, ভালো হোক বা মন্দ। তাই এ কথাগুলো দাঁড়িয়ে আছে এক পাওনা আর এক দানের মাঝখানে। কারণ এর পরেই ৩:১৬৪ রাসূল ﷺ-কে পাঠানোর অনুগ্রহের কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Pronoun, Both Companies",
+          "bn": "এক সর্বনামে দুই দলই"
+        },
+        "p": [
+          {
+            "en": "The first word is hum, they. Who are they? At-Tabari answers in his own voice: the one who followed Allah's pleasure and the one who came back with His wrath have different stations with Allah. For the first there is honour and abundant reward; for the second, humiliation and painful punishment. Al-Qurtubi relays nearly the same sentence as a view that has been held. Al-Baghawi gives its substance as the word of Ibn 'Abbas (RA), though he mentions no chain for it.",
+            "bn": "প্রথম শব্দটি হুম, অর্থাৎ তারা। এই তারা কারা? তাবারী নিজের ভাষায় জবাব দেন: যে আল্লাহর সন্তুষ্টির অনুসরণ করেছে আর যে তাঁর ক্রোধ নিয়ে ফিরেছে, আল্লাহর কাছে তাদের অবস্থান আলাদা। প্রথম জনের জন্য সম্মান আর বিপুল সওয়াব, দ্বিতীয় জনের জন্য অপমান আর যন্ত্রণাদায়ক শাস্তি। কুরতুবী প্রায় একই বাক্য আনেন একটি প্রচলিত মত হিসেবে। বাগাভী এর মূল কথাটা ইবন আব্বাস (রাঃ)-এর উক্তি হিসেবে দেন, তবে কোনো সনদ উল্লেখ করেন না।"
+          },
+          {
+            "en": "Others read it the same way. Ibn Ishaq, in at-Tabari's report, says that each has degrees from what they did, in Paradise and in the Fire. Ibn Kathir names al-Hasan al-Basri beside Ibn Ishaq for the explanation that the people of good and the people of evil are degrees. Al-Muyassar spells out both halves: the people of Paradise differ in their degrees, the people of the Fire differ in their descending levels, and they are not equal.",
+            "bn": "আরও কয়েকজন এভাবেই পড়েছেন। তাবারীর বর্ণনায় ইবন ইসহাক বলেন, প্রত্যেকের জন্য তার আমল থেকে স্তর আছে, জান্নাতেও, আগুনেও। ইবন কাসীর ইবন ইসহাকের পাশে হাসান বসরীর নামও নেন এই ব্যাখ্যায় যে, নেককার আর বদকার উভয়েই নানা স্তরের। মুয়াসসার দুই দিকই খুলে বলে: জান্নাতবাসীরা উঁচু মর্যাদায় একে অন্যের থেকে আলাদা, জাহান্নামবাসীরা নিচের স্তরগুলোতে আলাদা, আর তারা সমান নয়।"
+          },
+          {
+            "en": "At-Tabari does carry a chain to Ibn 'Abbas (RA), but for a shorter comment, a single word in Arabic: bi-a'malihim, by their deeds. He sets it under this first explanation. The word does not say who they are; it says what the degrees are made of. No family name is offered as the measure, and no wealth. It is also the part of the verse a reader can act on today.",
+            "bn": "তাবারী ইবন আব্বাস (রাঃ) পর্যন্ত একটি সনদ আনেন ঠিকই, তবে সেটি আরও ছোট এক মন্তব্যের জন্য। আরবিতে তা একটিমাত্র শব্দ: বিআ'মালিহিম, তাদের আমল দিয়ে। তিনি এটি রাখেন এই প্রথম ব্যাখ্যার অধীনে। তারা কারা, সে কথা শব্দটিতে নেই। স্তরগুলো কী দিয়ে গড়া, সেটাই আছে। মাপকাঠি হিসেবে বংশের নাম আসেনি, সম্পদেরও না। আর আয়াতের এই অংশটুকু নিয়ে পাঠক আজই কাজে নামতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Only Those Who Followed",
+          "bn": "নাকি শুধু অনুসরণকারীরা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then records a second explanation from others: the meaning is lahum darajatun 'inda Allah, they have degrees with Allah, and the ones who have them are those who followed His pleasure. The degrees are then noble stations, kept for the followers alone. He reports this from Mujahid, who said the phrase is like saying they have degrees with Allah, and from as-Suddi, who explained it with the same few words.",
+            "bn": "এরপর তাবারী অন্যদের কাছ থেকে দ্বিতীয় এক ব্যাখ্যা আনেন: এর অর্থ লাহুম দারাজাতুন ইনদাল্লাহ, আল্লাহর কাছে তাদের জন্য মর্যাদা আছে। আর সে মর্যাদা তাদেরই, যারা তাঁর সন্তুষ্টির অনুসরণ করেছে। তখন দারাজাত মানে সম্মানের আসন, যা কেবল সেই অনুসরণকারীদের জন্য রাখা। মুজাহিদ থেকে তিনি এটি বর্ণনা করেন, যাঁর কথায় বাক্যটি 'আল্লাহর কাছে তাদের জন্য মর্যাদা আছে' বলারই মতো। সুদ্দী থেকেও বর্ণনা করেন, তিনিও এই ক'টি শব্দেই ব্যাখ্যা দিয়েছেন।"
+          },
+          {
+            "en": "The difference is small in letters and wide in reach. On the first explanation, degrees covers everyone in the previous verse, those raised and those brought low, and the verse says how finely both are measured. On the second it is a word of honour, and the verse turns to look only at those who sought what pleases Allah. At-Tabari gives the first as his own paraphrase and the second as what others said, without a word of argument against it. Both are kept here, and this article chooses neither.",
+            "bn": "অক্ষরে তফাতটা সামান্য, কিন্তু ব্যাপ্তিতে অনেক। প্রথম ব্যাখ্যায় দারাজাত আগের আয়াতের সবাইকে ধরে, যারা উঠেছে তাদেরও, যারা নেমেছে তাদেরও। আয়াত তখন জানায়, দুই দলকেই কত সূক্ষ্মভাবে মাপা হয়। দ্বিতীয় ব্যাখ্যায় এটি সম্মানের শব্দ, আয়াতের দৃষ্টি তখন শুধু তাদের দিকে যারা আল্লাহর সন্তুষ্টি খুঁজেছে। তাবারী প্রথমটি দেন নিজের ভাষায়, দ্বিতীয়টি দেন অন্যদের কথা হিসেবে, তবে এর বিরুদ্ধে কোনো যুক্তি তোলেন না। দুটোই এখানে রাখা হলো, কোনোটিকে বেছে নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Small Word Left Out",
+          "bn": "যে ছোট শব্দটি উহ্য"
+        },
+        "p": [
+          {
+            "en": "Read word for word, the phrase says something unusual: not that they have degrees, but that they are degrees. The commentators hear something left unsaid and supply it. Al-Qurtubi offers four ways to do so: people who own degrees, dhawu darajat; people on degrees; people in degrees; or people to whom degrees belong. Al-Baghawi gives the first of these alone. Each of them puts a small word back between the person and the step.",
+            "bn": "শব্দ ধরে ধরে পড়লে বাক্যটা একটু অন্যরকম শোনায়। তাদের স্তর আছে, এমন কথা এখানে নেই; আছে, তারাই স্তর। তাফসীরকারেরা এখানে একটা না-বলা শব্দ শুনতে পান, আর সেটা বসিয়ে দেন। কুরতুবী তার চারটি উপায় দেখান: যাউ দারাজাত, অর্থাৎ স্তরের অধিকারী; স্তরের উপরে থাকা মানুষ; স্তরের ভেতরে থাকা মানুষ; অথবা যাদের জন্য স্তর আছে। বাগাভী শুধু প্রথমটিই দেন। প্রতিটি উপায়ই মানুষ আর ধাপের মাঝখানে ছোট একটা শব্দ ফিরিয়ে আনে।"
+          },
+          {
+            "en": "At-Tabari also passes on a way of leaving the wording as it stands. It has been said, he writes, that they are degrees is like someone saying they are layers, hum tabaqat, and he sets a line of verse by Ibn Harma beside it. Ibn Kathir relays from Abu 'Ubayda and al-Kisa'i the word manazil, stations, and explains it: people differ in their stations, in their degrees in Paradise and in their descending levels in the Fire.",
+            "bn": "শব্দগুলো যেমন আছে তেমনই রেখে দেওয়ার একটা পথও তাবারী তুলে ধরেন। তিনি লেখেন, বলা হয়েছে যে 'তারাই স্তর' কথাটা কারও 'তারা নানা তবকা', হুম তাবাকাত, বলার মতো। এর পাশে তিনি ইবন হারমার কবিতার একটি চরণ রাখেন। ইবন কাসীর আবু উবায়দা ও কিসাঈ থেকে মানাযিল শব্দটি আনেন, অর্থাৎ অবস্থানস্থল। তারপর বুঝিয়ে দেন, মানুষ নিজ নিজ অবস্থানে আলাদা, জান্নাতে উঁচু মর্যাদায়, আর আগুনে নিচের দিকের স্তরে।"
+          },
+          {
+            "en": "What follows is a reflection, not a reported reading. A rank in this world is usually something a person holds, like a title or a chair, and it can be handed over or taken away. The bare Arabic lets the person and the step stand side by side with nothing between them. Put that next to the gloss from Ibn 'Abbas (RA), by their deeds, and it seems to say that what you do each day is slowly becoming the place where you stand.",
+            "bn": "এবার যা বলছি তা একটি ভাবনা, কারও থেকে বর্ণিত ব্যাখ্যা নয়। দুনিয়ার মর্যাদা সাধারণত মানুষের হাতে থাকা একটা জিনিস, পদবি বা চেয়ারের মতো। তা অন্যকে দেওয়া যায়, কেড়েও নেওয়া যায়। আরবি বাক্যটি মানুষ আর ধাপকে পাশাপাশি দাঁড় করায়, মাঝখানে কিছু রাখে না। এর সঙ্গে ইবন আব্বাস (রাঃ)-এর কথাটা মিলিয়ে নিন, তাদের আমল দিয়ে। তখন মনে হয় আয়াত যেন বলছে, আপনি প্রতিদিন যা করছেন, ধীরে ধীরে সেটাই হয়ে উঠছে আপনার দাঁড়ানোর জায়গা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unequal Within Each Side",
+          "bn": "প্রতিটি দলের ভেতরেও তফাত"
+        },
+        "p": [
+          {
+            "en": "Daraja, al-Qurtubi says, means rank, and he ties to it the word daraj, so called because it is folded up one rank after another. For the stations of Hell, he adds, the better-known word is darakat, levels that go down, and he quotes 4:145 for it. That pair of words, one climbing and one descending, is explained at 4:145, 6:132 and 17:21, and need not be retold here.",
+            "bn": "কুরতুবীর কথায় দারাজা মানে পদমর্যাদা। এর সঙ্গে তিনি দারাজ শব্দটি মেলান, এমন নাম কারণ তা একের পর এক ধাপে গুটিয়ে আসে। তিনি যোগ করেন, জাহান্নামের অবস্থানগুলোর জন্য বেশি পরিচিত শব্দ দারাকাত, যে স্তর নিচের দিকে নামে, আর এর জন্য তিনি ৪:১৪৫ উদ্ধৃত করেন। একটি শব্দ উপরে ওঠে, অন্যটি নিচে নামে, এই জোড়ার ব্যাখ্যা আছে ৪:১৪৫, ৬:১৩২ ও ১৭:২১ আয়াতের আলোচনায়। এখানে তা আবার বলার দরকার নেই।"
+          },
+          {
+            "en": "What he draws from it belongs to this verse. The believer and the disbeliever, he says, are not equal in degree. Then the believers also differ among themselves, some of them higher in degree than others, and so do the disbelievers. So there are two inequalities here, not one. 3:162 drew the line between two roads. This verse, read his way, looks along each road and finds that the people on it are not all standing in one place.",
+            "bn": "এখান থেকে তিনি যা বের করেন, সেটা এ আয়াতেরই কথা। তিনি বলেন, মুমিন আর কাফির মর্যাদায় সমান নয়। আবার মুমিনরাও নিজেদের মধ্যে আলাদা, কারও মর্যাদা কারও চেয়ে উঁচু। কাফিরদের বেলায়ও তাই। তাহলে অসমতা এখানে একটা নয়, দুটো। ৩:১৬২ দাগ টেনেছিল দুই পথের মাঝখানে। কুরতুবীর মতো করে পড়লে এ আয়াত প্রতিটি পথ ধরে তাকায়, আর দেখে, একই পথের মানুষও সবাই এক জায়গায় দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word, Two Directions",
+          "bn": "এক শব্দ, দুই দিক"
+        },
+        "p": [
+          {
+            "en": "After his four ways of filling the gap, al-Qurtubi adds a line about the other side: the people of the Fire, too, are people of degrees. So on his account the word is not kept for honour alone; it covers those who sank as well as those who rose. He supports this with a short narration whose source he does not name. It does not speak of 3:163, so it is only mentioned here. No commentary read here attaches a hadith to this verse itself.",
+            "bn": "চারটি উপায়ে না-বলা শব্দটি বসানোর পর কুরতুবী অন্য দিকটা নিয়েও একটি কথা যোগ করেন: আগুনের অধিবাসীরাও স্তরের অধিকারী। তাই তাঁর হিসাবে শব্দটা শুধু সম্মানের জন্য তোলা নয়। যারা উঠেছে তাদের বেলায় যেমন খাটে, যারা নেমে গেছে তাদের বেলায়ও খাটে। কথাটার পক্ষে তিনি ছোট একটি বর্ণনা আনেন, তবে তার কোনো উৎস বলেন না। বর্ণনাটিতে ৩:১৬৩ আয়াতের কথা নেই, তাই এখানে শুধু উল্লেখ করা হলো। এখানে পড়া কোনো তাফসীরই খোদ এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি।"
+          },
+          {
+            "en": "Two other verses show why both explanations come so easily; the comparison is this article's own. In 8:4 the small word is written out, lahum darajatun 'inda rabbihim, they have degrees with their Lord, and it is said of believers, beside forgiveness and a noble provision. The second explanation hears 3:163 in that tone. In 6:132, which Ibn Kathir quotes here, the words are wa-li-kullin darajatun mimma 'amilu, for each there are degrees from what they did. The first explanation stands closer to this. The article on 6:132 discusses whom each covers there.",
+            "bn": "দুটি ব্যাখ্যাই কেন এত সহজে মনে আসে, অন্য দুটি আয়াত পাশে রাখলে তা বোঝা যায়। তুলনাটা এ লেখার নিজের। ৮:৪ আয়াতে ছোট শব্দটি বলাই আছে: লাহুম দারাজাতুন ইনদা রাব্বিহিম, তাদের রবের কাছে তাদের জন্য মর্যাদা আছে। কথাটা মুমিনদের নিয়ে, পাশে আছে ক্ষমা আর সম্মানজনক রিযিক। দ্বিতীয় ব্যাখ্যা ৩:১৬৩ আয়াতকে এই সুরেই শোনে। আর ৬:১৩২ আয়াতে, যেটি ইবন কাসীর এখানে উদ্ধৃত করেন, কথাটা হলো ওয়া লিকুল্লিন দারাজাতুম মিম্মা আমিলূ, প্রত্যেকের জন্য তার আমল থেকে স্তর আছে। প্রথম ব্যাখ্যা এর বেশি কাছে। সেখানে 'প্রত্যেক' বলতে কাদের বোঝায়, সে আলোচনা আছে ৬:১৩২ আয়াতের লেখায়।"
+          },
+          {
+            "en": "By itself the word does not say which way a person is moving. A stair is the same stair whether the foot is climbing or going down. The direction comes from the verse before: one follows Allah's pleasure, the other comes back with His wrath. As-Sa'di, commenting on 3:163, describes both sides as striving, the first towards the high degrees and the second downwards; the article on 3:162 gives his words. Read with him, nobody in this verse is standing still. The question is not only how high I am, but which way I am going.",
+            "bn": "শব্দটা একা বলে দেয় না কে কোন দিকে যাচ্ছে। পা উপরে উঠুক বা নিচে নামুক, সিঁড়ি তো একই সিঁড়ি। দিকটা জানা যায় আগের আয়াত থেকে: একজন আল্লাহর সন্তুষ্টির অনুসরণ করে, অন্যজন ফেরে তাঁর ক্রোধ নিয়ে। ৩:১৬৩ আয়াতের ব্যাখ্যায় সা'দী দেখান, দুই দলই ছুটছে, প্রথমটি উঁচু মর্যাদার দিকে, দ্বিতীয়টি নিচের দিকে। তাঁর কথাগুলো আছে ৩:১৬২ আয়াতের লেখায়। তাঁর সঙ্গে মিলিয়ে পড়লে এ আয়াতে কেউ থেমে নেই। তাই প্রশ্ন শুধু এটুকু নয় যে আমি কত উঁচুতে আছি। আমি কোন দিকে যাচ্ছি, প্রশ্ন সেটাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen in Full, Paid in Full",
+          "bn": "পুরো দেখা, পুরো পাওনা"
+        },
+        "p": [
+          {
+            "en": "Then comes the second statement: wa-Allahu basirun bima ya'malun. At-Tabari explains it as knowledge: Allah knows what those who obey Him and those who disobey Him do, and nothing of their deeds is hidden from Him. He keeps count of the deeds of both groups together, until each soul is repaid. Ibn Ishaq puts it briefly: it is not hidden from Allah who are the people of obedience to Him and who are the people of disobedience.",
+            "bn": "এরপর দ্বিতীয় কথা: ওয়াল্লাহু বাসীরুম বিমা ইয়া'মালূন। তাবারী একে জ্ঞান দিয়ে বোঝান। যারা আল্লাহর আনুগত্য করে আর যারা নাফরমানি করে, তারা কী করছে তা তিনি জানেন, তাদের কোনো আমলই তাঁর কাছে গোপন নয়। দুই দলের আমলই তিনি একসঙ্গে গুনে রাখেন, যতক্ষণ না প্রত্যেকে তার প্রতিদান পায়। ইবন ইসহাক কথাটা ছোট করে বলেন: কারা আল্লাহর অনুগত আর কারা তাঁর নাফরমান, তা তাঁর কাছে গোপন থাকে না।"
+          },
+          {
+            "en": "Ibn Kathir joins the two halves of the verse. He quotes 6:132, for each are degrees from what they did, and then writes: that is why He said, and Allah sees what they do. It means that He will give them those degrees in full. He will not wrong them of any good, nor add to them any evil, but will repay each one by his deed. A ranking made by people always rests on part of the evidence. This one leaves nothing out.",
+            "bn": "আয়াতের দুই অংশকে ইবন কাসীর জুড়ে দেন। তিনি ৬:১৩২ উদ্ধৃত করেন, প্রত্যেকের জন্য তার আমল থেকে স্তর আছে। তারপর লেখেন, এ কারণেই তিনি বলেছেন, আর তারা যা করে আল্লাহ তা দেখেন। অর্থাৎ তিনি তাদের সেই স্তর পুরোপুরি বুঝিয়ে দেবেন। কারও কোনো ভালো কমিয়ে জুলুম করবেন না, কারও মন্দও বাড়িয়ে দেবেন না, প্রত্যেককে তার আমল অনুযায়ী প্রতিদান দেবেন। মানুষ যখন কাউকে মাপে, তখন তার হাতে থাকে সাক্ষ্যের একটা অংশ। এই মাপে কিছুই বাদ পড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where This Meets the Spoils",
+          "bn": "গনীমতের কথায় ফেরা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also brings the verse back to the matter that opened this passage in 3:161, ghulul, taking secretly from the spoils. For the one who did not take there are degrees in Paradise, he says, and for the one who did there are descending levels in the Fire. That sits beside the reading of 3:162 which at-Tabari prefers. There al-Qurtubi also left a way back open, for whoever repents or is pardoned by Allah.",
+            "bn": "এ অংশ যে প্রসঙ্গ দিয়ে শুরু হয়েছিল, ৩:১৬১ আয়াতের সেই গুলূল, অর্থাৎ গনীমত থেকে গোপনে নেওয়া, কুরতুবী এ আয়াতকে সেখানেও ফিরিয়ে নেন। তিনি বলেন, যে নেয়নি তার জন্য জান্নাতে উঁচু মর্যাদা, আর যে নিয়েছে তার জন্য আগুনে নিচের দিকের স্তর। ৩:১৬২ আয়াতের যে ব্যাখ্যা তাবারী পছন্দ করেন, এটি তার পাশেই বসে। সেখানে কুরতুবী ফেরার একটা পথও খোলা রেখেছেন, যে তওবা করে বা আল্লাহ যাকে ক্ষমা করেন তার জন্য।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, commenting on 3:161 to 3:163 together, carries the warning into ordinary life. The same rule, it says, applies to mosques, religious schools, endowments and the public treasury, since so many people have a share in them. It also says why such wealth is so easily lost: no single owner stands over it, the caretakers grow negligent, and the openings for theft are many. It accuses nobody by name. But where no owner is watching, the last words of this verse still hold.",
+            "bn": "মাআরিফুল কুরআন ৩:১৬১ থেকে ৩:১৬৩ একসঙ্গে আলোচনা করে, আর সতর্কবার্তাটা নিয়ে আসে রোজকার জীবনে। এর কথায়, মসজিদ, মাদরাসা, ওয়াকফ আর সরকারি কোষাগারের বেলায়ও একই নিয়ম, কারণ এসবে বহু মানুষের অংশ আছে। এমন সম্পদ কেন এত সহজে খোয়া যায়, তাও সে বলে: এর উপর কোনো একজন মালিক দাঁড়িয়ে নেই, দেখভালের লোকেরা গাফেল হয়ে পড়ে, আর চুরির ফাঁক থাকে অনেক। সে কারও নাম ধরে দোষ দেয় না। তবে যেখানে কোনো মালিক তাকিয়ে নেই, সেখানেও আয়াতের শেষ কথাটা খাটে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ranks That Are Not Ours",
+          "bn": "এ মাপ আমাদের হাতে নয়"
+        },
+        "p": [
+          {
+            "en": "One limit needs stating plainly. These degrees are 'inda Allah, with Allah. The verse says that He ranks people by what they did and that He sees all of it. It does not say who stands where. It describes what the text describes, and it licenses nothing against any living person or community. No one may use it to place a neighbour, a relative or a whole people on some level of Paradise or of the Fire. We see a few of one another's deeds, and none of the ending.",
+            "bn": "একটা সীমা সোজাসুজি বলে নেওয়া দরকার। এ স্তরগুলো ইনদাল্লাহ, আল্লাহর কাছে। আয়াত বলছে, মানুষ যা করেছে তা দিয়ে তিনিই তাদের স্তর ঠিক করেন, আর তিনি সবটাই দেখেন। কে কোথায় দাঁড়িয়ে, সে কথা আয়াত বলে না। আয়াত যা বর্ণনা করার তা-ই বর্ণনা করে, কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছুর অনুমতি দেয় না। প্রতিবেশী, আত্মীয় বা গোটা কোনো জাতিকে জান্নাত বা আগুনের কোনো স্তরে বসিয়ে দিতে এ আয়াত কেউ ব্যবহার করতে পারে না। আমরা একে অন্যের সামান্য কিছু আমল দেখি, আর শেষটা দেখি না কিছুই।"
+          },
+          {
+            "en": "What the verse does give is a way of reading one's own day. If stations differ by deeds, then the good side is not a single room where everyone who enters has finished; there is always a further step to ask for. If no good is cut short, the kindness nobody thanked you for has not been lost. And both explanations lead to the same work. Whether the degrees belong to both groups or only to those who followed, the way up is to follow what pleases Him.",
+            "bn": "আয়াত যা দেয়, তা হলো নিজের দিনটাকে পড়ার একটা উপায়। স্তর যদি আমল দিয়েই আলাদা হয়, তাহলে ভালোর দিকটা এমন একটা ঘর নয় যেখানে ঢুকলেই সবার কাজ শেষ। চাওয়ার মতো আরেকটা ধাপ সব সময় থাকে। কোনো ভালোই যদি কমানো না হয়, তাহলে যে উপকারের জন্য কেউ ধন্যবাদ দেয়নি, সেটাও হারায়নি। আর দুই ব্যাখ্যা শেষে একই কাজে এসে মেলে। স্তর দুই দলেরই হোক বা শুধু অনুসরণকারীদের, উপরে ওঠার পথ একটাই, তিনি যাতে সন্তুষ্ট তার অনুসরণ।"
+          },
+          {
+            "en": "So the verse can be carried into small moments. Before a choice that no one else will ever know about, remember who sees it. When someone overlooks what you did, leave it where it is counted. And when you catch yourself measuring how near another person is to Allah, turn the question round: what did I do today with what was in my own hands, and is that where I would want to be standing?",
+            "bn": "তাই ছোট ছোট মুহূর্তেও আয়াতটি সঙ্গে রাখা যায়। এমন কোনো সিদ্ধান্তের আগে, যার কথা আর কেউ কোনোদিন জানবে না, মনে করুন কে দেখছেন। আপনার কাজ কারও চোখ এড়িয়ে গেলে সেটা সেখানেই রেখে দিন যেখানে তার হিসাব আছে। আর যখন টের পান যে অন্য কেউ আল্লাহর কতটা কাছে তা মাপতে বসেছেন, প্রশ্নটা নিজের দিকে ঘুরিয়ে দিন: আমার হাতে যা ছিল তা দিয়ে আজ কী করলাম, আর আমি কি সেখানেই দাঁড়াতে চাই?"
+          }
+        ]
+      }
+    ]
+  },
   "3:164": {
     "sections": [
       {
