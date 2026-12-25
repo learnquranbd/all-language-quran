@@ -2575,6 +2575,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Third Thing He Wants",
+          "bn": "তৃতীয় যে চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Yuridu Allahu an yukhaffifa 'ankum, wa-khuliqa al-insanu da'ifa: Allah wants to lighten things for you, and the human being was created weak. The verse has eight Arabic words and makes two statements, the first about Him and the second about us. It closes a run of verses that follow the marriage rulings and say what Allah wants: to make things clear and guide you in 4:26, to turn towards you in 4:27, and here to lighten. 4:27 has its own article; this page stays with the lightening.",
+            "bn": "ইউরীদুল্লাহু আন ইউখাফফিফা আনকুম, ওয়া খুলিকাল ইনসানু দা'ঈফা: আল্লাহ তোমাদের ভার হালকা করতে চান, আর মানুষকে সৃষ্টি করা হয়েছে দুর্বল করে। আরবিতে আটটি শব্দ, কথা দুটি। প্রথমটি আল্লাহকে নিয়ে, দ্বিতীয়টি আমাদের নিয়ে। বিয়ের বিধানগুলোর পর কয়েকটি আয়াত জুড়ে বলা হচ্ছে আল্লাহ কী চান। ৪:২৬ আয়াতে তিনি চান সব খুলে বলতে ও পথ দেখাতে, ৪:২৭ আয়াতে চান তোমাদের দিকে ফিরে তাকাতে, আর এখানে এসে চান ভার হালকা করতে। ৪:২৭ আয়াতের আলাদা প্রবন্ধ আছে। এ লেখা থাকছে ভার হালকা করার কথাটি নিয়ে।"
+          },
+          {
+            "en": "At-Tabari and al-Qurtubi relay, under 4:31, that Ibn 'Abbas counted this verse among eight in the surah that are better for this community than all that the sun has risen and set upon. None of the commentaries read here gives an occasion of revelation, so the verse is taken by its place and its words. It joins its two statements with a simple wa, and. The commentators supply the link. The Muyassar writes: because you were created weak. Ibn Kathir says that lightening suited the human being on account of his weakness.",
+            "bn": "৪:৩১ আয়াতের আলোচনায় তাবারী ও কুরতুবী ইবন আব্বাসের একটি কথা আনেন। এ সূরার আটটি আয়াত, তিনি বলেন, এ উম্মতের জন্য সেই সবকিছুর চেয়ে উত্তম যার উপর সূর্য উঠেছে আর ডুবেছে। এ আয়াতটিও সেই আটটির মধ্যে। এখানে যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিতে শানে নুযূল নেই। তাই আয়াতটি বোঝা হচ্ছে তার জায়গা আর তার শব্দ ধরে। আয়াত নিজের দুটি কথাকে জুড়েছে শুধু 'ওয়া' দিয়ে, মানে 'আর'। যোগসূত্রটা ধরিয়ে দেন তাফসীরকারেরা। মুয়াসসার লেখে: কারণ তোমাদের দুর্বল করে সৃষ্টি করা হয়েছে। ইবন কাসীর বলেন, মানুষ দুর্বল, তাই ভার হালকা করাই তার জন্য মানানসই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made Light, Not Made Strict",
+          "bn": "কঠিন নয়, হালকা"
+        },
+        "p": [
+          {
+            "en": "Yukhaffifa shares its root with khafif, the ordinary Arabic word for light. At-Tabari glosses it as yuyassira, to make easy for you. Al-Baghawi says: He makes things easy for you in the rulings of the law, and He has indeed made them easy. The Muyassar gives the meaning from both sides: by what He has legislated, Allah wants ease for you and not harshness against you.",
+            "bn": "ইউখাফফিফা শব্দটির মূল আর 'খাফীফ' শব্দের মূল একই। খাফীফ আরবিতে হালকা জিনিসের সাধারণ নাম। তাবারী এর অর্থ করেন ইউয়াসসিরা, তোমাদের জন্য সহজ করে দেওয়া। বাগাভী বলেন, শরিয়তের বিধানে তিনি তোমাদের জন্য সহজ করেন, আর তিনি সহজ করেছেনও। মুয়াসসার অর্থটা দুদিক থেকেই বলে: আল্লাহ যে বিধান দিয়েছেন, তা দিয়ে তিনি তোমাদের জন্য সহজতা চান, কড়াকড়ি চান না।"
+          },
+          {
+            "en": "In the second statement khuliqa, was created, is passive, and the Maker is not named in it, though 30:54 names Him: Allah is the One who created you from weakness. Al-Qurtubi adds a note of grammar. Da'ifan, weak, stands as a hal, telling us the state in which the human being was created. So the weakness is not presented as a fault picked up along the way. People begin in it, and it is said of al-insan, the human being, leaving nobody out.",
+            "bn": "দ্বিতীয় কথাটিতে 'খুলিকা' মানে সৃষ্টি করা হয়েছে। কে সৃষ্টি করেছেন, এখানে তাঁর নাম নেই। ৩০:৫৪ আয়াতে নামটি আছে: আল্লাহই তিনি, যিনি তোমাদের সৃষ্টি করেছেন দুর্বলতা থেকে। কুরতুবী ব্যাকরণের একটি কথা যোগ করেন: দা'ঈফান শব্দটি এখানে 'হাল', মানে কোন অবস্থায় মানুষকে সৃষ্টি করা হয়েছে তা-ই জানায়। তাই এ দুর্বলতা পথে কুড়িয়ে নেওয়া কোনো দোষ হিসেবে আসেনি। মানুষের শুরুটাই এ অবস্থায়। আর কথাটা বলা হয়েছে 'আল-ইনসান' নিয়ে, মানে মানুষ, কাউকে বাদ না দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Permission or the Whole Law?",
+          "bn": "এক অনুমতি, না গোটা শরিয়ত?"
+        },
+        "p": [
+          {
+            "en": "What exactly is lightened? Many commentators tie the verse to the permission in 4:25, and differ over how far beyond it the words reach. That verse spoke to a society in which slavery existed, and let a man without means marry a believing bondwoman; its article gives the history and the conditions. Ibn Zayd keeps to this case: He gave you leave to marry these women when people were driven to it. At-Tabari explains the clause the same way: Allah wants to make things easy for you by that leave.",
+            "bn": "ঠিক কোন ভারটা হালকা করা হলো? অনেক তাফসীরকার আয়াতটিকে ৪:২৫ আয়াতের অনুমতির সঙ্গে জুড়েছেন। তার বাইরে কথাটা কত দূর যায়, মতভেদ সেখানে। ৪:২৫ এমন সমাজকে সম্বোধন করেছিল যেখানে দাসপ্রথা চালু ছিল। যার সামর্থ্য নেই, সেই পুরুষকে আয়াতটি মুমিন দাসীকে বিয়ে করার অনুমতি দেয়। সেই ইতিহাস আর শর্তগুলো আছে ওই আয়াতের প্রবন্ধে। ইবন যায়েদ এ ঘটনাতেই থাকেন: মানুষ যখন নিরুপায় হয়ে পড়ল, তখন তিনি তোমাদের এ নারীদের বিয়ে করার ছাড় দিলেন। তাবারীও কথাটির ব্যাখ্যা করেন এভাবেই: এ অনুমতি দিয়ে আল্লাহ তোমাদের জন্য সহজ করতে চান।"
+          },
+          {
+            "en": "Mujahid, in at-Tabari, holds the case and the wider sense together: in this marriage, and in everything in which there is ease. Ibn Kathir begins from the wide end. The lightening is in Allah's laws, His commands, His prohibitions and what He decrees for you, and the permission in 4:25 follows from that. Al-Baghawi speaks of the rulings of the law and compares 7:157, where the Prophet ﷺ relieves people of their heavy burden. He also relays a saying about an easy and upright religion without naming a collection; it is only noted here.",
+            "bn": "তাবারীর বর্ণনায় মুজাহিদ ওই ঘটনা আর ব্যাপক অর্থ, দুটোই একসঙ্গে ধরেন: এ বিয়েতে, আর যা কিছুতে সহজতা আছে তার সবটাতে। ইবন কাসীর শুরু করেন ব্যাপক দিক থেকে। ভার হালকা করা হয়েছে আল্লাহর শরিয়তে, তাঁর আদেশে, তাঁর নিষেধে, আর তোমাদের জন্য তিনি যা নির্ধারণ করেন তাতে। ৪:২৫ আয়াতের অনুমতি এসেছে তারই ফল হিসেবে। বাগাভী বলেন শরিয়তের বিধানের কথা, আর পাশে রাখেন ৭:১৫৭, যেখানে নবী ﷺ মানুষের উপর থেকে ভারী বোঝা নামিয়ে দেন। সহজ ও সরল দ্বীন নিয়ে একটি বাণীও তিনি আনেন, তবে কোনো গ্রন্থের নাম বলেন না। এখানে সেটি শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "As-Sa'di describes the easing in two layers. What Allah commanded and forbade is easy to begin with. Then, where some rulings still bring hardship, He permitted what need calls for, such as carrion and blood for a person who is compelled, and the marriage in 4:25. Ma'arif al-Qur'an says that Allah prescribes injunctions which everyone bound by them can carry out, and adds an example from marriage: the parties may settle the dower by mutual consent. The narrow and the wide readings are both left standing here.",
+            "bn": "সা'দী এই সহজতার দুটি স্তর দেখান। আল্লাহ যা আদেশ করেছেন আর যা নিষেধ করেছেন, তা গোড়া থেকেই সহজ। তারপরও কোনো কোনো বিধানে কষ্ট এসে পড়লে প্রয়োজন যতটুকু চায় ততটুকু তিনি বৈধ করেছেন। যেমন নিরুপায় মানুষের জন্য মৃত জন্তু ও রক্ত, আর ৪:২৫ আয়াতের বিয়ে। মাআরিফুল কুরআন বলে, আল্লাহ এমন বিধানই দেন, যার উপর তা বর্তায় সে তা পালন করতে পারে। বিয়ে থেকেই সেখানে আরেকটি উদাহরণ আছে: মোহরের ব্যাপারটা দুপক্ষ নিজেদের সম্মতিতে মিটিয়ে নিতে পারে। সংকীর্ণ আর ব্যাপক, দুটি অর্থই এখানে রেখে দেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weak in Which Way?",
+          "bn": "দুর্বল কোন দিক থেকে?"
+        },
+        "p": [
+          {
+            "en": "The second statement divides them as well. Tawus says: in the matter of women. In another of at-Tabari's chains he adds that the human being is in nothing weaker than he is in this. Al-Baghawi gives the same view from Tawus, al-Kalbi and others, explaining that a man cannot hold out from them. At-Tabari reads the clause this way himself: you were created weak, with little patience for abstaining, so He gave you leave when you feared falling into sin. Read like this, the weakness explains 4:25 directly.",
+            "bn": "দ্বিতীয় কথাটি নিয়েও মতভেদ আছে। তাউস বলেন: নারীর ব্যাপারে। তাবারীর আরেক সনদে তিনি যোগ করেন, মানুষ এ ব্যাপারে যত দুর্বল, আর কিছুতে তত নয়। বাগাভী তাউস, কালবী ও অন্যদের থেকে একই মত আনেন, আর বুঝিয়ে দেন: পুরুষ তাদের থেকে ধৈর্য ধরে থাকতে পারে না। তাবারী নিজেও কথাটি এভাবে পড়েন: তোমাদের সৃষ্টি করা হয়েছে দুর্বল করে, নিজেকে সামলে রাখার ধৈর্য তোমাদের কম। তাই গুনাহে পড়ার ভয় হলে তিনি তোমাদের অনুমতি দিয়েছেন। এভাবে পড়লে এ দুর্বলতা সরাসরি ৪:২৫ আয়াতের কারণ হয়ে দাঁড়ায়।"
+          },
+          {
+            "en": "Others look past that subject. Al-Qurtubi first gives this meaning: a person's desire sways him, and his appetite and anger unsettle him. That, he says, is the severest weakness, so he needed the lightening. Only then does he report Tawus's view, as limited to the matter of women. Ibn Kaysan, in al-Baghawi, also speaks of desire and appetite swaying him. Al-Hasan turns from conduct to origin: the human being was created from a humble fluid. He explains the verse by 30:54, whose article follows the stages of weakness and strength.",
+            "bn": "অন্যরা তাকান আরও দূরে। কুরতুবী প্রথমে যে অর্থ দেন তা এই: মানুষকে তার খেয়াল টেনে নেয়, আর তার কামনা ও রাগ তাকে টলিয়ে দেয়। তাঁর কথায়, এটাই সবচেয়ে বড় দুর্বলতা, তাই মানুষের ভার হালকা হওয়া দরকার ছিল। এর পরে তিনি তাউসের মতটি আনেন, শুধু নারীর ব্যাপারে সীমিত একটি মত হিসেবে। বাগাভীর বর্ণনায় ইবন কায়সানও বলেন, খেয়াল আর কামনা মানুষকে টেনে নেয়। হাসান আচরণ ছেড়ে যান উৎসের দিকে: মানুষ সৃষ্টি হয়েছে তুচ্ছ পানি থেকে। আয়াতটির ব্যাখ্যা তিনি করেন ৩০:৫৪ দিয়ে। দুর্বলতা আর শক্তির পর্বগুলো সে আয়াতের প্রবন্ধে আছে।"
+          },
+          {
+            "en": "As-Sa'di takes the weakness in every respect and names five: weakness of body, of will, of resolve, of faith and of patience. It was fitting, he says, that Allah should lighten for him what his faith, patience and strength cannot bear. Ibn Kathir is close to this: weak in himself, and weak in his resolve and his drive. So the readings run from a particular temptation, to desire and anger, to the origin of the body, to the whole person. No choice is made between them here.",
+            "bn": "সা'দী দুর্বলতাকে ধরেন সব দিক থেকে, আর পাঁচটি দিকের নাম করেন: শরীরের দুর্বলতা, ইচ্ছার দুর্বলতা, সংকল্পের দুর্বলতা, ঈমানের দুর্বলতা, সবরের দুর্বলতা। তিনি বলেন, যা তার ঈমান, সবর ও শক্তিতে কুলায় না, আল্লাহ তা হালকা করবেন, মানুষের জন্য এটাই মানানসই। ইবন কাসীরের কথাও এর কাছাকাছি: মানুষ নিজে দুর্বল, তার সংকল্প আর উদ্যমও দুর্বল। তাহলে ব্যাখ্যাগুলো একটি বিশেষ প্রলোভন থেকে কামনা ও রাগে, সেখান থেকে শরীরের উৎসে, শেষে গোটা মানুষে গিয়ে পৌঁছায়। এ লেখা এর কোনোটিকে বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Weakness No Woman Caused",
+          "bn": "এ দুর্বলতার দায় নারীর নয়"
+        },
+        "p": [
+          {
+            "en": "The reading about women needs care. Tawus and those with him describe where a man's patience runs short. That weakness sits in the person who desires, not in the woman he looks at, and the word in the verse is al-insan, the human being, which covers women and men alike. So the verse lays no blame on women. It gives no ground to suspect them, and no excuse to anyone who harasses or harms them. Whoever quotes it that way has taken a statement about himself and turned it into a charge against someone else.",
+            "bn": "নারীর প্রসঙ্গে যে ব্যাখ্যা, তা সাবধানে পড়া দরকার। তাউস ও তাঁর সঙ্গে যাঁরা একমত, তাঁরা বলছেন পুরুষের ধৈর্য কোথায় ফুরিয়ে যায় সে কথা। সেই দুর্বলতা আছে কামনা যার মনে, তার ভেতরে। যে নারীর দিকে সে তাকাচ্ছে, তাঁর ভেতরে নয়। আর আয়াতের শব্দ 'আল-ইনসান', মানুষ, যার মধ্যে নারী পুরুষ দুজনেই আছেন। তাই আয়াতটি নারীর উপর কোনো দোষ চাপায় না। তাঁদের সন্দেহ করার সুযোগ দেয় না, আর যে তাঁদের হয়রানি বা ক্ষতি করে তাকে কোনো অজুহাতও দেয় না। কেউ যদি আয়াতটি সেভাবে টেনে আনে, তবে যে কথা তার নিজের সম্পর্কে বলা, সেটাকেই সে অন্যের বিরুদ্ধে অভিযোগ বানিয়ে ফেলল।"
+          },
+          {
+            "en": "The early Muslims al-Qurtubi quotes here were speaking of themselves. Ibn al-Musayyib said that eighty years had come upon him, that he had lost the sight of an eye and saw only dimly with the other, and that he still feared this trial. Al-Qurtubi reports something similar from 'Ubada ibn as-Samit (RA). He could no longer stand without help, yet he would not be glad to be alone with a woman who was not lawful to him, even in exchange for all that the sun rises upon, for fear of Satan.",
+            "bn": "এ জায়গায় কুরতুবী প্রথম যুগের যে মুসলিমদের কথা আনেন, তাঁরা বলছিলেন নিজেদের কথা। ইবনুল মুসাইয়িব বলেছিলেন, তাঁর বয়স আশি হয়ে গেছে, এক চোখের দৃষ্টি চলে গেছে, অন্য চোখেও দেখেন ঝাপসা, তবু এই পরীক্ষাকে তিনি এখনো ভয় পান। কুরতুবী প্রায় একই রকম কথা আনেন উবাদা ইবনুস সামিত (রাঃ) থেকে। কারও সাহায্য ছাড়া তিনি তখন আর দাঁড়াতে পারতেন না। তবু যে নারী তাঁর জন্য হালাল নন, তাঁর সঙ্গে একান্তে থাকা তিনি পছন্দ করতেন না, বিনিময়ে সূর্য যা কিছুর উপর ওঠে তার সব দেওয়া হলেও না। কারণ তিনি শয়তানকে ভয় পেতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fifty Prayers Become Five",
+          "bn": "পঞ্চাশ ওয়াক্ত থেকে পাঁচ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir, in his comment on this verse, recalls a conversation from the night of the Isra'. The Prophet ﷺ had been given fifty prayers for each day and night, and Musa (AS) told him to go back and ask for lightening, because his community would not be able to bear it. Al-Bukhari records the exchange (7517) within a long report from Anas ibn Malik; only the part that touches our subject is taken here. The narration does not mention this verse. It is Ibn Kathir who sets the two together.",
+            "bn": "এ আয়াতের আলোচনায় ইবন কাসীর ইসরার রাতের একটি কথোপকথন মনে করিয়ে দেন। নবী ﷺ-কে দিনে ও রাতে পঞ্চাশ ওয়াক্ত নামাজ দেওয়া হয়েছিল। মূসা (আঃ) তাঁকে বললেন ফিরে গিয়ে ভার হালকা করার আবেদন করতে, কারণ তাঁর উম্মত এতটা পেরে উঠবে না। বুখারী (৭৫১৭) ঘটনাটি এনেছেন আনাস ইবন মালিকের এক দীর্ঘ বর্ণনার ভেতরে। আমাদের প্রসঙ্গে যেটুকু লাগে, এখানে শুধু সেটুকুই নেওয়া হলো। বর্ণনাটিতে এ আয়াতের উল্লেখ নেই। দুটিকে পাশাপাশি রেখেছেন ইবন কাসীর।"
+          },
+          {
+            "en": "In that report Allah first takes away ten prayers, and Musa (AS) keeps sending the Prophet ﷺ back until five remain. Even then he asks him to return. He had tried his own people with less, he says, and they could not keep it up. Then come the words closest to our verse: \"However, your followers are weaker in body, heart, sight and hearing, so return to your Lord so that He may lighten your burden.\" The Prophet ﷺ goes back and pleads that his community is weak. In the Arabic both roots of 4:28 are heard, the lightening and the weakness.",
+            "bn": "সে বর্ণনায় আল্লাহ প্রথমে দশটি নামাজ কমিয়ে দেন। মূসা (আঃ) নবী ﷺ-কে বারবার ফেরত পাঠাতে থাকেন, শেষে থাকে পাঁচটি। তখনও তিনি আবার যেতে বলেন। তিনি বলেন, নিজের কওমকে তিনি এর চেয়ে কম দিয়েও চেষ্টা করে দেখেছেন, তারা তা ধরে রাখতে পারেনি। তারপর আসে এ আয়াতের সবচেয়ে কাছের কথাটি: \"আর আপনার উম্মত শরীরে, অন্তরে, দৃষ্টিতে ও শ্রবণে আরও দুর্বল। তাই আপনার রবের কাছে ফিরে যান, তিনি যেন আপনার ভার হালকা করে দেন।\" (আমাদের অনুবাদ) নবী ﷺ ফিরে গিয়ে মিনতি করেন, তাঁর উম্মত দুর্বল। আরবিতে সেখানে ৪:২৮ আয়াতের দুটি মূলই শোনা যায়, হালকা করা আর দুর্বলতা।"
+          },
+          {
+            "en": "The five stay. Allah tells the Prophet ﷺ that His word does not change, and that the five count as fifty in the Mother of the Book, since every good deed is rewarded tenfold. When Musa (AS) asks what happened, the Prophet ﷺ answers: \"He has lightened our burden: He has given us for every good deed a tenfold reward.\" The number came down and the reward did not. In this report, then, to lighten is not to give less: a weak community is asked for what it can carry, and rewarded as if it had carried more.",
+            "bn": "পাঁচই থেকে যায়। আল্লাহ নবী ﷺ-কে জানান, তাঁর কথা বদলায় না। উম্মুল কিতাবে এই পাঁচ গোনা হবে পঞ্চাশ হিসেবে, কারণ প্রতিটি নেকির প্রতিদান দশ গুণ। কী হলো, মূসা (আঃ) জানতে চাইলে নবী ﷺ বলেন: \"তিনি আমাদের ভার হালকা করে দিয়েছেন। প্রতিটি নেকির বদলে আমাদের দিয়েছেন দশ গুণ প্রতিদান।\" (আমাদের অনুবাদ) সংখ্যা কমল, প্রতিদান কমল না। এ বর্ণনায় তাহলে ভার হালকা করার মানে কম দেওয়া নয়। দুর্বল এক উম্মতের কাছে চাওয়া হলো যতটা সে বইতে পারে, আর প্রতিদান দেওয়া হলো যেন সে আরও বেশি বয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lightened Elsewhere for the Weak",
+          "bn": "দুর্বলের ভার হালকা, আরও আয়াতে"
+        },
+        "p": [
+          {
+            "en": "The Qur'an brings the same pair of ideas together in 8:66, on a very different subject: now Allah has lightened it for you, and He knows that there is weakness in you. There a number set for the battlefield is reduced, and the article on 8:65 follows that change. In 2:178 the noun takhfif appears, a lightening from your Lord and a mercy, said of the way left open to pardon and settlement after a killing.",
+            "bn": "একই দুটি ভাব কুরআন পাশাপাশি এনেছে ৮:৬৬ আয়াতেও, একেবারে ভিন্ন প্রসঙ্গে: এখন আল্লাহ তোমাদের ভার হালকা করলেন, তিনি জানেন তোমাদের মধ্যে দুর্বলতা আছে। সেখানে যুদ্ধের ময়দানের জন্য ঠিক করা সংখ্যা কমানো হয়। সেই বদলের কথা আছে ৮:৬৫ আয়াতের প্রবন্ধে। ২:১৭৮ আয়াতে এসেছে 'তাখফীফ' শব্দটি: তোমাদের রবের পক্ষ থেকে ভার লাঘব ও রহমত। হত্যার পরও ক্ষমা আর মীমাংসার যে পথ খোলা রাখা হয়েছে, কথাটা তা নিয়ে।"
+          },
+          {
+            "en": "Other verses share the verb yuridu, wants. In the middle of the rulings on fasting, 2:185 says that Allah wants ease for you and does not want hardship for you. After wudu, and the dry ablution allowed when no water is found, 5:6 says that Allah does not want to place you in difficulty, but wants to purify you. And in 2:286 the believers ask not to be loaded with what they have no strength to bear. What they ask for there is close to what 4:28 says Allah already wants.",
+            "bn": "'ইউরীদু', তিনি চান, এ ক্রিয়াটি আরও কয়েকটি আয়াতে আছে। রোজার বিধানের মাঝখানে ২:১৮৫ বলে, আল্লাহ তোমাদের জন্য সহজতা চান, কষ্ট চান না। অজুর কথা আর পানি না পেলে তায়াম্মুমের অনুমতির পর ৫:৬ বলে, আল্লাহ তোমাদের কোনো অসুবিধায় ফেলতে চান না, তিনি চান তোমাদের পবিত্র করতে। আর ২:২৮৬ আয়াতে মুমিনেরা মিনতি করেন, যা বইবার শক্তি তাঁদের নেই এমন বোঝা যেন চাপানো না হয়। সেখানে তাঁরা যা চাইছেন, ৪:২৮ আয়াতের ভাষায় আল্লাহ তার কাছাকাছি জিনিসই তাঁদের জন্য চান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eased, Yet Still Answerable",
+          "bn": "সহজ হলো, জবাবদিহি রইল"
+        },
+        "p": [
+          {
+            "en": "None of this turns ease into an excuse for sin. At-Tabari states the purpose of the permission in so many words: so that you would not commit fornication. The way was opened to keep people inside obedience, not to let them out of it. To say I was created weak after wronging somebody is to use the words against their purpose. Why people answer for what they do with the nature they were given is taken up in the article on 70:19.",
+            "bn": "এসবের কোনো কিছুই সহজতাকে গুনাহের অজুহাত বানায় না। অনুমতিটা কেন, তাবারী তা সোজাসুজি বলেন: যাতে তোমরা ব্যভিচারে না পড়ো। পথ খোলা হয়েছে মানুষকে আনুগত্যের ভেতরে রাখতে, বাইরে বের করে দিতে নয়। কারও উপর অন্যায় করে 'আমাকে তো দুর্বল করেই সৃষ্টি করা হয়েছে' বলা মানে কথাটাকে তার উদ্দেশ্যের উল্টো কাজে লাগানো। যে স্বভাব নিয়ে মানুষ এসেছে, তা দিয়ে সে যা করে তার জবাব কেন দিতে হবে, সে আলোচনা আছে ৭০:১৯ আয়াতের প্রবন্ধে।"
+          },
+          {
+            "en": "Used rightly, the verse changes how a day is planned. If your will gives way late at night, you do not keep the temptation within reach and trust yourself to win. If your anger runs ahead of you, you leave the room before you answer. If you are ill or travelling, you take the concession the law gives without feeling a lesser believer, and you ask a qualified scholar where its limits lie. And since everyone you deal with was created with the same weakness, pass some lightening on: fewer demands, a gentler word.",
+            "bn": "ঠিকভাবে নিলে আয়াতটি দিনের পরিকল্পনাই বদলে দেয়। রাত গভীর হলে মনের জোর কমে যায়, এটা জানা থাকলে আপনি প্রলোভন হাতের কাছে রেখে জেতার ভরসায় বসে থাকবেন না। রাগ যদি আপনার আগে আগে ছোটে, তবে জবাব দেওয়ার আগে ঘর থেকে বেরিয়ে যাবেন। অসুস্থ হলে বা সফরে থাকলে শরিয়ত যে ছাড় দিয়েছে তা নেবেন, নিজেকে খাটো মুমিন ভাববেন না। সে ছাড়ের সীমা কোথায়, তা জেনে নেবেন যোগ্য আলেমের কাছে। আর যাদের সঙ্গে আপনার ওঠাবসা, তারাও তো একই দুর্বলতা নিয়ে সৃষ্ট। তাই তাদের ভারও একটু হালকা করুন: দাবি কমান, নরম করে কথা বলুন।"
+          },
+          {
+            "en": "A short supplication in the verse's own words, offered as such and not as a narration: O Allah, You want to lighten things for us, and You created us weak; lighten what we cannot carry, strengthen us for what You have asked, and do not leave us to our own resolve. Then some questions to keep. Where do I give way so often that I have stopped noticing? Which ease from Allah have I refused out of pride, and which have I stretched past its limit? Whose load could I make lighter before this week ends?",
+            "bn": "আয়াতের শব্দ ধরেই ছোট একটি দোয়া। এটি কোনো বর্ণনা নয়, নিজের ভাষার মিনতি: হে আল্লাহ, আপনি আমাদের ভার হালকা করতে চান, আর আপনিই আমাদের দুর্বল করে সৃষ্টি করেছেন। যা আমরা বইতে পারি না তা হালকা করে দিন, যা আপনি চেয়েছেন তার জন্য শক্তি দিন, আর আমাদের নিজেদের সংকল্পের উপর ছেড়ে দেবেন না। তারপর কয়েকটি প্রশ্ন সঙ্গে রাখুন। কোথায় আমি এতবার হার মানি যে এখন আর টেরও পাই না? আল্লাহর দেওয়া কোন সহজতা আমি অহংকারে ফিরিয়ে দিয়েছি, আর কোনটাকে টেনে সীমার বাইরে নিয়ে গেছি? এ সপ্তাহ ফুরানোর আগে কার বোঝা আমি একটু হালকা করতে পারি?"
+          }
+        ]
+      }
+    ]
+  },
   "4:29-30": {
     "sections": [
       {

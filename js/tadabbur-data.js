@@ -60133,6 +60133,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your place is lent, not owned: be fair to those in your care and live by what you know, for Allah can always bring someone else.",
     "lessonBn": "আপনার জায়গাটা ধার দেওয়া, নিজের মালিকানা নয়। যারা আপনার দায়িত্বে, তাদের সঙ্গে ইনসাফ করুন আর যা জানেন তা মেনে চলুন। আল্লাহ যেকোনো সময় অন্য কাউকে নিয়ে আসতে পারেন।"
+  },
+  "4:28": {
+    "reflectionEn": "After a page of rulings, Allah says what He wants with them: to make things lighter for you. Beside it He sets a quiet sentence: the human being was created weak. It is not said to shame me. It comes from the One who made me, and who sets the load knowing my strength. I tend to do the opposite. I hide the places where I am weak, or I use them to excuse what I should not have done. This verse leaves room for neither. It lets me admit where I give way, accept the ease He has allowed, and stay inside the limits that ease was meant to protect. Where am I still pretending to be stronger than I am?",
+    "reflectionBn": "অনেকগুলো বিধান দেওয়ার পর আল্লাহ বলছেন, এসব দিয়ে তিনি কী চান: তোমাদের ভার হালকা করতে। পাশেই ছোট্ট আরেকটি কথা: মানুষকে সৃষ্টি করা হয়েছে দুর্বল করে। আমাকে লজ্জা দিতে এ কথা বলা হয়নি। বলছেন তিনি, যিনি আমাকে বানিয়েছেন, আমার শক্তি কতটুকু তা জেনেই যিনি ভার ঠিক করেন। আমি করি উল্টোটা। কোথায় আমি দুর্বল, তা লুকাই। নয়তো সেই দুর্বলতাকেই অজুহাত বানাই এমন কাজের, যা করা উচিত হয়নি। এ আয়াতে দুটোর কোনোটিরই জায়গা নেই। কোথায় আমি হার মানি তা স্বীকার করতে শেখায়, আল্লাহর দেওয়া সহজটুকু নিতে বলে, আর যে সীমা রক্ষার জন্য এই সহজতা, তার ভেতরে থাকতে বলে। কোথায় আমি এখনো নিজেকে যতটা শক্ত দেখাই, ততটা শক্ত নই?",
+    "pointsEn": [
+      "Where do I already know that I give way, and what have I done to keep my distance from it?",
+      "Is there an ease Allah has allowed me that I refuse because accepting it would mean admitting I am weak?",
+      "Have I ever said that I am only human to excuse something I could have left alone?",
+      "Do I make room for the weakness of the people at home, or do I load them as if they had none?",
+      "Which worship have I made so heavy for myself that I am close to dropping it?"
+    ],
+    "pointsBn": [
+      "কোন জায়গায় আমি হার মানি তা তো জানাই আছে। সেখান থেকে দূরে থাকতে কী করেছি?",
+      "আল্লাহ সহজ করে দিয়েছেন, অথচ নিলে নিজেকে দুর্বল মানতে হয় বলে আমি নিচ্ছি না, এমন কিছু কি আছে?",
+      "যে কাজ ছেড়ে দেওয়া আমার সাধ্যেই ছিল, 'আমিও তো মানুষ' বলে কি কখনো তার সাফাই গেয়েছি?",
+      "ঘরের মানুষের দুর্বলতার জন্য কি আমি জায়গা রাখি, নাকি এমনভাবে ভার চাপাই যেন তাদের কোনো দুর্বলতাই নেই?",
+      "কোন ইবাদত নিজের জন্য এত ভারী করে ফেলেছি যে এখন ছেড়ে দেওয়ার উপক্রম?"
+    ],
+    "lessonEn": "Allah made you and knows where you are weak, so take the ease He has allowed, guard the places where you give way, and never turn weakness into an excuse for sin.",
+    "lessonBn": "আল্লাহ আপনাকে বানিয়েছেন, আপনার দুর্বলতা তিনি জানেন। তাঁর দেওয়া সহজটুকু নিন, যেখানে হার মানেন সেখানে সতর্ক থাকুন, আর দুর্বলতাকে গুনাহের অজুহাত বানাবেন না।"
   }
 };
 
