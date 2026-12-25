@@ -2207,6 +2207,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "69:32": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Last of the Commands",
+          "bn": "শেষ নির্দেশ, একটি শিকল"
+        },
+        "p": [
+          {
+            "en": "Thumma fi silsilatin dhar'uha sab'una dhira'an fa-slukuhu: then into a chain whose length is seventy cubits, insert him. The verse is seven words in the Arabic, and it ends the run of commands that began at 69:30. Seize him and shackle him, said that verse; drive him into the Blaze, said 69:31; and now comes the fourth verb, uslukuhu. The Muyassar, which explains 69:30 to 69:34 together, says that the keepers of Jahannam are the ones addressed: then, into a chain of iron seventy cubits long, put him.",
+            "bn": "সুম্মা ফী সিলসিলাতিন যারউহা সাবঊনা যিরাআন ফাসলুকূহ: তারপর এমন এক শিকলে তাকে ঢোকাও, যার দৈর্ঘ্য সত্তর হাত। আরবিতে আয়াতটি সাতটি শব্দের। ৬৯:৩০ আয়াতে যে নির্দেশের ধারা শুরু হয়েছিল, তা এখানে এসে শেষ হয়। সে আয়াত বলেছিল, ধরো ওকে, বেড়ি পরাও। ৬৯:৩১ বলেছিল, জাহীমে পোড়াও। এবার এল চতুর্থ ক্রিয়াটি, উসলুকূহু। মুয়াসসার ৬৯:৩০ থেকে ৬৯:৩৪ পর্যন্ত একসঙ্গে ব্যাখ্যা করে। তার কথায়, নির্দেশটা জাহান্নামের প্রহরীদের প্রতি: তারপর সত্তর হাত লম্বা লোহার এক শিকলে ওকে ঢোকাও।"
+          },
+          {
+            "en": "What leads up to this is told elsewhere: the man's wish and his lament in the reflections on 69:25, 69:28 and 69:29, and the command just before this one in the reflection on 69:31. What is new here is an object and a number. The commentaries read here spend their words on two questions: how long is that length, and what exactly does the verb ask for?",
+            "bn": "এর আগের কথাগুলো অন্য লেখায় আছে। লোকটার আফসোস আর বিলাপ পাবেন ৬৯:২৫, ৬৯:২৮ ও ৬৯:২৯ আয়াতের লেখায়, ঠিক আগের নির্দেশটি ৬৯:৩১ আয়াতের লেখায়। এখানে নতুন এসেছে একটি বস্তু আর একটি সংখ্যা। এখানে পড়া তাফসীরগুলো মূলত দুটি প্রশ্ন নিয়ে কথা বলে: মাপটা আসলে কত লম্বা, আর ক্রিয়াটি ঠিক কী করতে বলছে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seventy, but Whose Cubit?",
+          "bn": "সত্তর হাত, কিন্তু কার হাত?"
+        },
+        "p": [
+          {
+            "en": "The verse says dhar'uha, its measure, and then dhira'an, cubits, two words from one root. A cubit depends on somebody's arm, so a question came up early: whose arm is this? Two voices leave it unanswered. Al-Hasan, as al-Qurtubi and al-Baghawi both relay him, says: Allah knows best which cubit it is. At-Tabari does the same inside his own paraphrase of the verse. Thread him, he writes, into a chain whose measure is seventy cubits, by a cubit, Allah knows best how long it is.",
+            "bn": "আয়াতে আছে যারউহা, তার মাপ, আর তারপর যিরাআন, হাত। দুটি শব্দের ধাতু একই। হাতের মাপ নির্ভর করে কার হাত তার উপর, তাই প্রশ্নটা শুরুতেই উঠেছে: এ কার হাত? দুজন এর জবাব না দিয়েই থেমে গেছেন। কুরতুবী ও বাগাভী দুজনেই হাসানের কথা এনেছেন: এটা কোন হাত, আল্লাহই ভালো জানেন। তাবারীও আয়াতটি নিজের ভাষায় বলতে গিয়ে একই পথ ধরেন। তিনি লেখেন, তাকে এমন শিকলে গেঁথে দাও যার মাপ সত্তর হাত; সে হাত কত লম্বা, আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "Others do answer. Ibn 'Abbas (RA) says that it is the angel's cubit; at-Tabari, al-Qurtubi, al-Baghawi and Ibn Kathir all carry this from him, and the English Ibn Kathir gives the same view to Ibn Jurayj. Sufyan, in al-Baghawi, says that each cubit is seventy cubits. Nawf al-Bikali says that each cubit is seventy fathoms, and that each fathom is farther than the distance between you and Makkah. These are sayings of early Muslims about the number. None of the commentators presents them as words of the Prophet ﷺ.",
+            "bn": "অন্যরা জবাব দিয়েছেন। ইবন আব্বাস (রাঃ) বলেন, এ হলো ফেরেশতার হাত। তাবারী, কুরতুবী, বাগাভী ও ইবন কাসীর সবাই তাঁর এই কথা এনেছেন, আর ইবন কাসীরের ইংরেজি সংস্করণে ইবন জুরাইজেরও একই মত। বাগাভীর বর্ণনায় সুফিয়ান বলেন, এর প্রতিটি হাত আবার সত্তর হাত। নাওফ আল-বিকালী বলেন, প্রতিটি হাত সত্তর বাঁও, আর প্রতিটি বাঁও তোমার আর মক্কার মাঝের দূরত্বের চেয়েও বেশি। এগুলো সংখ্যাটি নিয়ে প্রথম যুগের মুসলিমদের কথা। কোনো তাফসীরকার এগুলোকে নবী ﷺ-এর কথা বলে পেশ করেননি।"
+          },
+          {
+            "en": "Nawf's answer comes with a place. Al-Qurtubi and al-Baghawi note that he was in the open square of Kufa, and one of at-Tabari's chains dates it to the time when Mus'ab ibn az-Zubayr was governor. So his \"you\" was spoken to people in Kufa: he took a distance they could name and said that a single fathom goes beyond it. The sides stay as they stand: the angel's cubit, a cubit many times multiplied, or a cubit known to Allah alone.",
+            "bn": "নাওফের জবাবের সঙ্গে একটি জায়গার নামও আছে। কুরতুবী ও বাগাভী জানান, তিনি তখন কুফার খোলা চত্বরে। তাবারীর একটি সনদ সময়টাও বলে দেয়: তখন মুসআব ইবনুয যুবাইরের শাসনকাল। তাই তাঁর কথার 'তোমার' বলা হয়েছিল কুফার মানুষকে। যে দূরত্বের নাম তারা জানে, সেটাই তিনি নিলেন, তারপর বললেন, এ শিকলের একটি বাঁও তাকেও ছাড়িয়ে যায়। মতগুলো যেমন আছে তেমনই থাক: ফেরেশতার হাত, বহুগুণ বড় কোনো হাত, অথবা এমন হাত যার মাপ শুধু আল্লাহ জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Weight of a Single Ring",
+          "bn": "একটিমাত্র কড়ার ওজন"
+        },
+        "p": [
+          {
+            "en": "Two more sayings turn from the length of the chain to one of its rings. Ka'b, in Ibn Kathir and al-Qurtubi, puts a single ring on a level with all the iron of this world, and in al-Baghawi's wording all that iron, gathered together, would not weigh as much as one ring. Muqatil, in al-Qurtubi, says that if one ring were set on the top of a mountain, the mountain would melt as lead melts.",
+            "bn": "আরও দুটি কথা শিকলের দৈর্ঘ্য ছেড়ে তার একটি কড়ার দিকে তাকায়। ইবন কাসীর ও কুরতুবীর বর্ণনায় কা'ব একটিমাত্র কড়াকে দুনিয়ার সমস্ত লোহার সমান বলেন, আর বাগাভীর ভাষ্যে, দুনিয়ার সব লোহা এক জায়গায় করলেও ওজনে তার একটি কড়ার সমান হবে না। কুরতুবীর বর্ণনায় মুকাতিল বলেন, এর একটি কড়া কোনো পাহাড়ের চূড়ায় রাখলে পাহাড়টা সিসার মতো গলে যেত।"
+          },
+          {
+            "en": "The commentators pass these on here without a chain of narration, as the words of Ka'b and Muqatil and not as a hadith, so nothing in this article is built on them. They do share a point with the answers about the cubit: nothing we have handled gives us the scale of this. Al-Hasan says it quietly, by leaving the matter to Allah; these two say it with iron and a mountain.",
+            "bn": "তাফসীরকারেরা এখানে এগুলো এনেছেন সনদ ছাড়া, কা'ব আর মুকাতিলের নিজের কথা হিসেবে, হাদীস হিসেবে নয়। তাই এ লেখার কোনো কিছু এগুলোর উপর দাঁড়িয়ে নেই। তবে হাতের মাপ নিয়ে দেওয়া জবাবগুলোর সঙ্গে এদের একটা মিল আছে: আমাদের হাতে ধরা কোনো জিনিস দিয়ে এর আন্দাজ মেলে না। হাসান সেটা বলেন শান্তভাবে, বিষয়টা আল্লাহর উপর ছেড়ে দিয়ে। এই দুজন বলেন লোহা আর পাহাড়ের কথা তুলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forty Years From the Top",
+          "bn": "শিকলের মাথা থেকে চল্লিশ বছর"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, al-Baghawi and Ibn Kathir bring one hadith here, from 'Abdullah ibn 'Amr (RA). In at-Tirmidhi's collection (2588) the Messenger of Allah ﷺ says: \"If a pellet like this one, and he pointed to one like Al-jumjumah were to be dropped from the heavens to the earth – and it is the distance of traveling five hundred years it would reach the earth before the night-fall. But if it were dropped from the top of the chain it would travel for forty years, day and night, before it would reach its foundation or bottom.\"",
+            "bn": "তাবারী, বাগাভী ও ইবন কাসীর এখানে একটি হাদীস এনেছেন, আবদুল্লাহ ইবন আমর (রাঃ) থেকে। তিরমিযীর সংকলনে (২৫৮৮) আল্লাহর রাসূল ﷺ বলেন: \"এর মতো একটি সিসার গোলা, এ কথা বলে তিনি মাথার খুলির মতো একটি জিনিসের দিকে ইশারা করলেন, যদি আসমান থেকে জমিনের দিকে ছেড়ে দেওয়া হতো, আর সে পথ পাঁচশ বছরের, তবে রাত নামার আগেই তা জমিনে পৌঁছে যেত। কিন্তু সেটি যদি শিকলের মাথা থেকে ছাড়া হতো, তবে তার গোড়ায় বা তলায় পৌঁছানোর আগে চল্লিশ বছর ধরে দিনরাত চলতে থাকত।\""
+          },
+          {
+            "en": "At-Tirmidhi's own note, in the Arabic text printed with the hadith, says that its chain is hasan sahih. The pellet is rusasa in the Arabic, a piece of lead, and al-jumjumah is the skull, as the English Ibn Kathir has it. The forty years are forty kharif, which that English renders as forty fall seasons. So the picture is of a lump of lead about the size of a skull, let go from the top of the chain and falling for forty autumns, night and day.",
+            "bn": "হাদীসের সঙ্গে ছাপা আরবি পাঠে তিরমিযীর নিজের মন্তব্য হলো, এর সনদ হাসান সহীহ। যাকে গোলা বলা হয়েছে, আরবিতে তা রুসাসা, এক টুকরো সিসা। আল-জুমজুমা মানে মাথার খুলি, ইবন কাসীরের ইংরেজি সংস্করণেও তা-ই আছে। চল্লিশ বছরের জায়গায় আরবিতে আছে চল্লিশ খারীফ, ওই ইংরেজি সংস্করণে যার অনুবাদ চল্লিশটি শরৎ। তাহলে ছবিটা এই: মাথার খুলির মতো বড় একখণ্ড সিসা শিকলের মাথা থেকে ছেড়ে দেওয়া হলো, আর চল্লিশ শরৎ ধরে দিনরাত তা পড়তেই থাকল।"
+          },
+          {
+            "en": "The hadith speaks of the chain without quoting 69:32 and without mentioning seventy; it is the commentators who set it under this verse. What it brings is another way of measuring. The verse gives a length in cubits, and the hadith gives a length in time. None of the commentaries read here turns the one into the other or uses the hadith to settle whose cubit is meant, and this article does not try.",
+            "bn": "হাদীসটি শিকলের কথা বলে, তবে ৬৯:৩২ আয়াত উদ্ধৃত করে না, সত্তরের কথাও তোলে না। একে এই আয়াতের নিচে বসিয়েছেন তাফসীরকারেরা। এতে পাওয়া যায় মাপার আরেকটি ধরন। আয়াত দৈর্ঘ্য বলে হাতের হিসাবে, হাদীস বলে সময়ের হিসাবে। এখানে পড়া কোনো তাফসীর একটিকে অন্যটিতে বদলে হিসাব মেলায়নি, কার হাত বোঝানো হয়েছে সে প্রশ্নও এই হাদীস দিয়ে মেটায়নি। এ লেখাও সে চেষ্টা করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Uslukuhu: Thread Him In",
+          "bn": "উসলুকূহু: তাকে গেঁথে দাও"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi and the Muyassar explain the verb simply: put him into it. As-Sa'di chooses something more particular: string him on it. Ma'arif al-Qur'an, citing Mazhari, sets two ways of hearing the phrase next to each other. It could be a figure of speech, meaning bind him in a chain. Or it could be meant in its primary sense, with the chain passed through him as a string is passed through a pearl or the bead of a rosary. Ma'arif adds that the narrations seem to support the primary sense.",
+            "bn": "বাগাভী ও মুয়াসসার ক্রিয়াটির অর্থ বলেন সহজ কথায়: তাকে এর ভেতরে ঢোকাও। সা'দী আরেকটু নির্দিষ্ট একটি শব্দ বেছে নেন: তাকে এতে গেঁথে দাও। মাআরিফুল কুরআন মাযহারীর বরাতে কথাটি বোঝার দুটি পথ পাশাপাশি রাখে। এটি রূপক হতে পারে, অর্থাৎ তাকে শিকলে বেঁধে ফেলো। আবার মূল অর্থেও হতে পারে, যেমন মুক্তা বা তাসবীহর দানার ভেতর দিয়ে সুতো যায়, তেমনি শিকলটি তার ভেতর দিয়ে যাবে। মাআরিফ যোগ করে, বর্ণনাগুলো মূল অর্থটিকেই সমর্থন করে বলে মনে হয়।"
+          },
+          {
+            "en": "At-Tabari notices a turn in the wording. The verse says to put the man into the chain, yet on the explanation he is giving, it is the chain that goes into the man. The Arabs speak this way, he answers. They say, I put my head into the cap, when it is the cap that is put onto the head; and he adds a half-line of al-A'sha in which the mirage wraps itself in the hills, when it is the hills that are wrapped in the mirage. People talk like this, he says, because their listeners know what is meant.",
+            "bn": "তাবারী কথাটির গড়নে একটা উল্টো মোড় লক্ষ করেন। আয়াত বলছে লোকটিকে শিকলে ঢোকাতে, অথচ তিনি যে ব্যাখ্যা দিচ্ছেন তাতে শিকলই ঢোকে লোকটির ভেতরে। তাঁর জবাব, আরবরা এভাবেই কথা বলে। তারা বলে, আমি টুপিতে মাথা ঢোকালাম, যদিও আসলে টুপিটাই মাথায় পরানো হয়। সঙ্গে তিনি আ'শার কবিতার আধখানা চরণ আনেন, যেখানে মরীচিকা পাহাড়কে চাদর করে গায়ে জড়ায়, যদিও আসলে পাহাড়ই মরীচিকায় ঢাকা পড়ে। তাবারী বলেন, এভাবে বলা চলে, কারণ শ্রোতা জানে কী বোঝানো হচ্ছে।"
+          },
+          {
+            "en": "Al-Qurtubi states the sense in the order at-Tabari has in mind: then run a chain through him. After that he gives another view, introduced with \"it is said\": the man's neck is put into the chain and he is dragged along by it. A reader may notice that this second view leaves the words of the verse in the order they stand, since here the man does go into the chain. No commentary read here argues from that.",
+            "bn": "কুরতুবী অর্থটা বলেন তাবারীর বোঝানো ক্রমেই: তারপর তার ভেতর দিয়ে একটি শিকল চালিয়ে দাও। এরপর তিনি 'বলা হয়' কথাটি দিয়ে আরেকটি মত আনেন: লোকটির গলা শিকলের ভেতরে ঢুকিয়ে তাকে টেনে নেওয়া হবে। পাঠক খেয়াল করতে পারেন, এ মতে আয়াতের শব্দ যে ক্রমে আছে সেভাবেই থাকে, কারণ এখানে সত্যিই মানুষটি শিকলে ঢুকছে। তবে এখানে পড়া কোনো তাফসীর এ থেকে যুক্তি টানেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Picture Left Undrawn",
+          "bn": "যে ছবি আঁকা হলো না"
+        },
+        "p": [
+          {
+            "en": "Several of the commentaries go on to say where the chain enters and where it leaves, from Ibn 'Abbas (RA), ad-Dahhak and Sufyan, and as-Sa'di writes in the same vein. The reports differ over the direction, and they share the point that the chain passes through him. This article goes no further than that clause. The verse itself names no part of the body. Its one verb is enough to frighten whoever hears it, and a fuller picture would not make the warning any more true.",
+            "bn": "কয়েকটি তাফসীর এরপর জানায়, শিকলটি কোন দিক দিয়ে ঢুকবে আর কোন দিক দিয়ে বেরোবে। কথাগুলো ইবন আব্বাস (রাঃ), দাহহাক ও সুফিয়ান থেকে, আর সা'দীও একই ধারায় লেখেন। কোন দিক থেকে, তা নিয়ে বর্ণনাগুলোয় অমিল আছে; তবে শিকল যে তার ভেতর দিয়ে যাবে, এ কথায় মিল। এ লেখা এর বেশি আর এগোবে না। আয়াত নিজে শরীরের কোনো অঙ্গের নাম নেয়নি। তার একটিমাত্র ক্রিয়াই শ্রোতাকে কাঁপিয়ে দেওয়ার জন্য যথেষ্ট। ছবিটা আরও খুঁটিয়ে আঁকলে সতর্কবাণী বেশি সত্য হয়ে উঠবে না।"
+          },
+          {
+            "en": "Al-Qurtubi relays one more report, without saying who told it or where it comes from. Its subject is the man and his companions, who do not recognise him when he calls out to them. Since it comes with no source, only its subject is given here. Al-Qurtubi calls this explanation the soundest of what has been said about the verse, and he takes his evidence from 17:71, the Day when every people will be called with their imam.",
+            "bn": "কুরতুবী আরও একটি বর্ণনা আনেন, তবে কে বলেছেন বা কোথা থেকে এসেছে তা জানান না। এর বিষয় সেই লোক আর তার সঙ্গীরা: সে তাদের ডাকে, কিন্তু তারা তাকে চিনতে পারে না। উৎস জানা নেই বলে এখানে শুধু বিষয়টুকুই বলা হলো। কুরতুবীর মতে, আয়াতটি নিয়ে যত কথা বলা হয়েছে, তার মধ্যে এই ব্যাখ্যাই সবচেয়ে সঠিক। দলীল হিসেবে তিনি আনেন ১৭:৭১ আয়াত, যেদিন প্রতিটি দলকে তাদের ইমামসহ ডাকা হবে।"
+          },
+          {
+            "en": "He adds that at-Tirmidhi has a hadith from Abu Hurayra (RA) in the same sense. That hadith (3136) is told about 17:71 and makes no mention of a chain, and at-Tirmidhi grades it hasan gharib, so it is only named here; the reflection on 17:71 takes it up in its own place. None of the commentaries read here gives an occasion on which 69:32 was revealed.",
+            "bn": "তিনি আরও বলেন, একই অর্থে আবু হুরায়রা (রাঃ) থেকে তিরমিযীর একটি হাদীস আছে। সে হাদীস (৩১৩৬) ১৭:৭১ আয়াত নিয়ে, তাতে কোনো শিকলের উল্লেখ নেই, আর তিরমিযী তার মান বলেছেন হাসান গরীব। তাই এখানে শুধু নামটুকু নেওয়া হলো; আলোচনা আছে ১৭:৭১ আয়াতের লেখায়, তার নিজের জায়গায়। ৬৯:৩২ কোন ঘটনায় নাযিল হয়েছিল, এখানে পড়া কোনো তাফসীর তা জানায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Root, Asked in Saqar",
+          "bn": "সাকারের প্রশ্নে সেই ধাতু"
+        },
+        "p": [
+          {
+            "en": "The root of uslukuhu is heard again in another scene of the Fire. In 74:42 the criminals are asked, ma salakakum fi saqar, what put you into Saqar? The reflection on 74:42 looks at that verb. Two of the answers will sound familiar to a reader of this surah: we were not of those who prayed (74:43), and we did not feed the poor (74:44). Here too the verb is followed by two reasons. He did not believe in Allah, the Most Great (69:33), and he did not urge the feeding of the poor (69:34).",
+            "bn": "উসলুকূহু শব্দের ধাতুটি আগুনের আরেক দৃশ্যে আবার শোনা যায়। ৭৪:৪২ আয়াতে অপরাধীদের জিজ্ঞেস করা হয়, মা সালাকাকুম ফী সাকার, কিসে তোমাদের সাকারে ঢোকাল? ক্রিয়াটি নিয়ে কথা আছে ৭৪:৪২ আয়াতের লেখায়। তাদের জবাবের দুটি কথা এই সূরার পাঠকের চেনা লাগবে: আমরা নামাজিদের মধ্যে ছিলাম না (৭৪:৪৩), আর মিসকীনকে খাওয়াতাম না (৭৪:৪৪)। এখানেও ক্রিয়াটির পরে আসে দুটি কারণ। সে মহান আল্লাহর উপর ঈমান আনত না (৬৯:৩৩), আর মিসকীনকে খাওয়াতে উৎসাহ দিত না (৬৯:৩৪)।"
+          },
+          {
+            "en": "No commentary read here draws a line between the two passages, so it is offered only as something the wording lets a reader hear. The Muyassar does tie the chain to its reasons, running straight on from the one to the other: he did not affirm that Allah alone is the true God, he did not act on His guidance, and he did not urge people in this world to feed those in need. The first reason has its own reflection at 69:33.",
+            "bn": "এখানে পড়া কোনো তাফসীর দুই জায়গার মধ্যে এই যোগসূত্র টানেনি। তাই কথাটা রাখা হলো শুধু এমন কিছু হিসেবে, যা শব্দের মিলে পাঠকের কানে ধরা পড়ে। তবে শিকলের সঙ্গে তার কারণের যোগ মুয়াসসার নিজেই দেখায়। শিকলের কথা শেষ করেই সে বলে যায়: লোকটি একমাত্র আল্লাহকে সত্য ইলাহ বলে মানত না, তাঁর হেদায়েত অনুযায়ী চলত না, আর দুনিয়ায় অভাবীদের খাওয়াতে মানুষকে উৎসাহ দিত না। প্রথম কারণটি নিয়ে আলাদা লেখা আছে ৬৯:৩৩ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reasons Within Our Reach",
+          "bn": "যে দুটি কারণ আমাদের নাগালে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes one man on that Day, already judged by Allah, and a command given to the keepers of the Fire. It licenses nothing against any living person or community. It is no model for how anyone may treat a prisoner or an opponent, and it gives nobody the right to say of a neighbour or a people that this chain is waiting for them. Nobody living is named here as its man, and the command is not addressed to us.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি সেই দিনের একজন মানুষের কথা বলে, যার বিচার আল্লাহ করে ফেলেছেন, আর বলে জাহান্নামের প্রহরীদের দেওয়া এক নির্দেশের কথা। জীবিত কোনো মানুষ বা গোষ্ঠীর বিরুদ্ধে এ কোনো কিছুর অনুমতি দেয় না। বন্দী বা প্রতিপক্ষের সঙ্গে কেমন আচরণ করা যায়, এ তার নমুনা নয়। কোনো প্রতিবেশী বা জাতিকে দেখিয়ে 'এ শিকল ওদের জন্য' বলার অধিকারও এ কাউকে দেয় না। জীবিত কারও নাম এখানে নেই, আর নির্দেশটাও আমাদের দেওয়া হয়নি।"
+          },
+          {
+            "en": "What does reach us is the warning, with hope beside it, for our own record is still open. The verse gives a length we cannot measure, and the next two verses give reasons we can. Is my belief in Allah, the Most Great, alive enough to show in how I pray and how I deal with people? Have I urged anyone, this week, to feed someone who is hungry? That second duty is open even to a person with little to give, because the verse speaks of urging. Al-Hasan left the cubit with Allah. The reasons have been left with us.",
+            "bn": "আমাদের কাছে যা পৌঁছায় তা সতর্কবাণী, আর তার পাশে আশাও আছে, কারণ আমাদের আমলনামা এখনো খোলা। এ আয়াত এমন এক দৈর্ঘ্যের কথা বলে যা আমরা মাপতে পারি না। পরের দুই আয়াত এমন কারণ জানায় যা দিয়ে নিজেকে মাপা যায়। মহান আল্লাহর উপর আমার ঈমান কি এতটা জীবন্ত যে আমার নামাজে, মানুষের সঙ্গে আমার আচরণে তা টের পাওয়া যায়? এ সপ্তাহে কি কাউকে বলেছি, ক্ষুধার্ত একজনকে খাওয়ান? দেওয়ার মতো সামান্যই যার আছে, এ কাজ তারও সাধ্যে, কারণ আয়াত বলছে উৎসাহ দেওয়ার কথা। হাতের মাপটা হাসান আল্লাহর উপর ছেড়ে দিয়েছিলেন। কারণ দুটি রয়ে গেছে আমাদের হাতে।"
+          }
+        ]
+      }
+    ]
+  },
   "69:33": {
     "sections": [
       {

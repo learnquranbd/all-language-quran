@@ -66187,6 +66187,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When your reasons keep changing, go back to the truth you put aside; following it steadies your affairs and lets your deeds bear out your words.",
     "lessonBn": "অজুহাত বারবার বদলাতে থাকলে সরিয়ে রাখা সত্যটার কাছে ফিরে যান; সত্যের পথে চললে জীবন স্থির হয়, আর কাজ মুখের কথাকে সত্য প্রমাণ করে।"
+  },
+  "69:32": {
+    "reflectionEn": "Three verses of command come one after another, and this is the last. A man has been seized, shackled and sent into the Fire, and now a chain is named, with its length: seventy cubits. The number is given. Whose arm measures it is not, and I can leave that with Allah. So I do not try to picture the chain. I ask why I was told of it at all. The next two verses answer: he did not believe in Allah, the Most Great, and he did not urge the feeding of the poor. Nobody living is named here, and I have no right to name anyone. But those two reasons reach into my own day and my own kitchen, and there I can still do something about them.",
+    "reflectionBn": "পরপর তিন আয়াতে নির্দেশ, আর এটিই তার শেষ। একজনকে ধরা হয়েছে, বেড়ি পরানো হয়েছে, আগুনে পাঠানো হয়েছে। এবার এল এক শিকলের কথা, সঙ্গে তার মাপ: সত্তর হাত। সংখ্যাটা বলা আছে। কার হাতের মাপে সত্তর, তা বলা নেই; সেটুকু আমি আল্লাহর ইলমের উপর ছেড়ে দিতে পারি। তাই শিকলটার ছবি আঁকার চেষ্টা করি না। বরং ভাবি, এ কথা আমাকে শোনানো হলো কেন? জবাব দেয় পরের দুই আয়াত: সে মহান আল্লাহর উপর ঈমান আনত না, আর মিসকীনকে খাওয়াতে উৎসাহ দিত না। জীবিত কারও নাম এখানে নেই, কারও নাম বসানোর অধিকারও আমার নেই। কিন্তু ওই দুটি কারণ আমার আজকের দিনে, আমার রান্নাঘর পর্যন্ত এসে পৌঁছায়। আর সেখানে আমার এখনো কিছু করার আছে।",
+    "pointsEn": [
+      "When a verse leaves something unsaid, can I say that Allah knows best and stop there, or do I chase the detail and miss the warning?",
+      "Do I read about this chain with someone else in mind, and what changes when I read it for myself?",
+      "What in my week would show another person that I believe in Allah, the Most Great?",
+      "Whom could I encourage, today, to help feed a person who has little?",
+      "If I have no food or money to spare, have I at least used my voice for someone who is hungry?"
+    ],
+    "pointsBn": [
+      "কোনো আয়াত যখন কিছু না বলে রেখে দেয়, আমি কি 'আল্লাহই ভালো জানেন' বলে থামতে পারি, নাকি খুঁটিনাটির পেছনে ছুটে সতর্কবাণীটাই হারিয়ে ফেলি?",
+      "এই শিকলের কথা পড়ার সময় আমার মনে কি অন্য কারও মুখ ভাসে? নিজের জন্য পড়লে কী বদলায়?",
+      "আমার গত এক সপ্তাহের কোন কাজ দেখে কেউ বুঝবে যে আমি মহান আল্লাহর উপর ঈমান রাখি?",
+      "অভাবী একজন মানুষকে খাওয়ানোর কাজে আজ আমি কাকে উৎসাহ দিতে পারি?",
+      "দেওয়ার মতো খাবার বা টাকা আমার না থাকলে, ক্ষুধার্ত মানুষটির জন্য অন্তত মুখ খুলেছি কি?"
+    ],
+    "lessonEn": "The chain is told as a warning, not to be pictured or pinned on anyone; keep your faith living, and urge others to feed the poor while your days are still open.",
+    "lessonBn": "শিকলের কথা এসেছে সতর্ক করতে, ছবি আঁকতে বা কারও গায়ে সেঁটে দিতে নয়। ঈমানকে জীবন্ত রাখুন, আর দিন থাকতে মিসকীনকে খাওয়াতে অন্যদের উৎসাহ দিন।"
   }
 };
 
