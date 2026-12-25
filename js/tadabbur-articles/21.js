@@ -7347,6 +7347,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:101": {
+    "sections": [
+      {
+        "h": {
+          "en": "Far From All of That",
+          "bn": "এসব থেকে বহু দূরে"
+        },
+        "p": [
+          {
+            "en": "Inna alladhina sabaqat lahum minna al-husna, ula'ika 'anha mub'adun: those for whom the best has gone ahead from Us, they are kept far from it. The verse is nine Arabic words, and the 'it' is the Fire. The three verses before have dwelt on it: its fuel in 21:98, the false gods who enter it in 21:99, the groaning and the deafness in 21:100. Now the subject changes. The people spoken of here are not inside, and 21:102 and 21:103 go on to describe their peace.",
+            "bn": "ইন্নাল্লাযীনা সাবাকাত লাহুম মিন্নাল হুসনা, উলাইকা আনহা মুবআদূন: আমার পক্ষ থেকে যাদের জন্য আগেই কল্যাণ নির্ধারিত হয়ে আছে, তাদের তা থেকে দূরে রাখা হবে। আয়াতে আরবি শব্দ নয়টি, আর 'তা' মানে আগুন। আগের তিনটি আয়াত জুড়ে ছিল এই আগুনের কথাই: ২১:৯৮ আয়াতে তার ইন্ধন, ২১:৯৯ আয়াতে তাতে ঢোকা মিথ্যা উপাস্যরা, ২১:১০০ আয়াতে গোঙানি আর বধিরতা। এবার কথা ঘোরে অন্যদের দিকে। এ আয়াতের মানুষগুলো আগুনের ভেতরে নেই। ২১:১০২ ও ২১:১০৩ আয়াত এরপর তাদের শান্তির কথাই বলতে থাকে।"
+          },
+          {
+            "en": "Two commentators explain the turn from two starting points. Ibn Kathir sees a pairing: when Allah had mentioned the people of the Fire and their punishment for setting partners beside Him, He followed it with the fortunate, those who believed in Allah and His messengers. As-Sa'di begins from particular names. The Messiah, 'Uzayr, the angels and others close to Allah who were worshipped are not punished there, he writes, and they come under this verse. Between these two openings lies the main question of the verse: whom does it mean?",
+            "bn": "কথার এই মোড় দুজন মুফাসসির দুই জায়গা থেকে ব্যাখ্যা করেন। ইবন কাসীর দেখেন জোড়া বর্ণনা: আল্লাহ জাহান্নামিদের কথা আর শিরকের কারণে তাদের শাস্তির কথা বলার পর আনলেন সৌভাগ্যবানদের কথা, যারা আল্লাহ ও তাঁর রাসূলদের উপর ঈমান এনেছে। সা'দী শুরু করেন নির্দিষ্ট কিছু নাম দিয়ে। তিনি লেখেন, মাসীহ, উযাইর, ফেরেশতা আর আল্লাহর যেসব প্রিয় বান্দার ইবাদত করা হয়েছে, তাঁরা সেখানে শাস্তি পাবেন না, তাঁরা এ আয়াতের মধ্যেই পড়েন। এই দুই শুরুর মাঝখানেই আয়াতের মূল প্রশ্ন: এখানে কাদের কথা বলা হচ্ছে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Objection Raised in Makkah",
+          "bn": "মক্কায় ওঠা এক আপত্তি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari relates from Ibn 'Abbas (RA) what set the question off. When 21:98 came down, telling the idolaters that they and what they worshipped were fuel for Hell, they said: 'Isa is worshipped, and 'Uzayr, and the sun and the moon. Then Allah sent down this verse, about 'Isa (AS) and others. At-Tabari gives no grading for the report. Longer tellings put the objection in the mouth of 'Abdullah ibn az-Ziba'ra, who spoke of what Jews and Christians worshipped; that was his argument, and it is passed on here only as his. The scene is told in the reflection on 43:57.",
+            "bn": "প্রশ্নটা উঠল কীভাবে, তাবারী তা বর্ণনা করেন ইবন আব্বাস (রাঃ) থেকে। ২১:৯৮ আয়াত নাযিল হয়ে মুশরিকদের জানাল, তারা আর তাদের উপাস্যরা জাহান্নামের ইন্ধন। তারা বলল, ঈসার তো ইবাদত হয়, উযাইরেরও, সূর্য আর চাঁদেরও। তখন আল্লাহ এ আয়াত নাযিল করলেন, ঈসা (আঃ) ও অন্যদের ব্যাপারে। বর্ণনাটির কোনো মান তাবারী উল্লেখ করেননি। দীর্ঘ বর্ণনাগুলোতে আপত্তিটি তোলেন আবদুল্লাহ ইবনুয যিবা'রা। ইহুদি ও খ্রিস্টানরা কার ইবাদত করে, সে কথাও তিনি টেনে আনেন। সেটা তাঁর নিজের যুক্তি, এখানে তাঁর কথা হিসেবেই বলা হলো। পুরো দৃশ্যটি আছে ৪৩:৫৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn Kathir calls what he said a great mistake. The verse was addressed to the people of Makkah about their worship of idols, lifeless things that do not reason, to rebuke those who worshipped them. How, he asks, could the Messiah and 'Uzayr be brought up against it, who had righteous deeds and were not pleased with the worship of those who worshipped them? Then he adds the end of the story. Ibn az-Ziba'ra later accepted Islam. He was a well-known poet who used to trade satire with the Muslims, and afterwards he composed lines of apology addressed to the Messenger ﷺ.",
+            "bn": "ইবন কাসীরের ভাষায় ইবনুয যিবা'রার এ কথা মস্ত ভুল। আয়াতটি মক্কার লোকদের উদ্দেশে, তাদের মূর্তিপূজা নিয়ে। মূর্তি প্রাণহীন, তার বোধ নেই। যারা তার পূজা করে, আয়াত তাদেরই তিরস্কার করছে। তাহলে মাসীহ আর উযাইরের কথা এর বিপরীতে আসে কী করে? তাঁদের তো নেক আমল ছিল, আর যারা তাঁদের ইবাদত করেছে, সে ইবাদতে তাঁরা রাজি ছিলেন না। ইবন কাসীর এরপর কাহিনির শেষটুকুও জানান। ইবনুয যিবা'রা পরে ইসলাম গ্রহণ করেন। তিনি ছিলেন নামকরা কবি, একসময় মুসলিমদের সঙ্গে ব্যঙ্গ-কবিতার লড়াই করতেন। পরে রাসূল ﷺ-কে সম্বোধন করে ক্ষমা চেয়ে কবিতা বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Everyone, or These Few",
+          "bn": "সবাই, নাকি বিশেষ কয়েকজন"
+        },
+        "p": [
+          {
+            "en": "The first answer leaves the words as wide as they sound: everyone in creation for whom happiness went ahead from Allah is kept far from the Fire. At-Tabari lists this view first, and under it he relates from Muhammad ibn Hatib that he heard 'Ali (RA) recite the verse in a sermon and say that 'Uthman (RA) is one of them. Al-Baghawi records the general reading as well. Ibn Kathir explains the verse this way in his own voice, and the Muyassar speaks simply of those whom Allah knew to be people of Paradise.",
+            "bn": "প্রথম উত্তর আয়াতের কথাকে খোলা রাখে, যতটা খোলা শোনায়: সৃষ্টির মধ্যে যার জন্যই আল্লাহর পক্ষ থেকে সৌভাগ্য আগে নির্ধারিত হয়েছে, তাকে আগুন থেকে দূরে রাখা হবে। তাবারী এ মতটি সবার আগে আনেন। এর অধীনে মুহাম্মাদ ইবন হাতিবের বর্ণনা: তিনি আলী (রাঃ)-কে খুতবায় আয়াতটি পড়তে শুনেছেন, আর বলতে শুনেছেন যে উসমান (রাঃ) তাদের একজন। বাগাভীও এই সাধারণ অর্থের কথা লেখেন। ইবন কাসীর নিজের ভাষায় আয়াতটি এভাবেই বোঝান। মুয়াসসার সোজা কথায় বলে, এরা তারা, যাদের আল্লাহ জান্নাতের অধিবাসী বলে জানতেন।"
+          },
+          {
+            "en": "The second answer is narrower. It means those who were worshipped besides Allah while they obeyed Him and disliked being worshipped. Mujahid names 'Isa (AS), 'Uzayr and the angels. 'Ikrima and al-Hasan al-Basri mention the same names, and Abu Salih adds the mother of 'Isa (AS). Al-Baghawi ascribes this reading to most commentators. Ad-Dahhak knew of people who took the verse to cover all mankind, and he answered that it is not so: it means those who were worshipped while obedient to Allah, like 'Isa, his mother, 'Uzayr and the angels.",
+            "bn": "দ্বিতীয় উত্তরের পরিধি ছোট। এখানে তাঁদের কথা, আল্লাহকে ছেড়ে যাঁদের ইবাদত করা হয়েছে, অথচ তাঁরা ছিলেন আল্লাহর অনুগত, আর এই ইবাদত অপছন্দ করতেন। মুজাহিদ নাম নেন ঈসা (আঃ), উযাইর ও ফেরেশতাদের। ইকরিমা ও হাসান আল-বাসরীও এই নামগুলোই বলেন। আবু সালিহ যোগ করেন ঈসা (আঃ)-এর মায়ের নাম। বাগাভী জানান, অধিকাংশ মুফাসসিরের মত এটাই। দাহহাক জানতেন, কেউ কেউ আয়াতটিকে সব মানুষের জন্য ধরে। তিনি বলেন, তা নয়। এখানে উদ্দেশ্য তাঁরা, যাঁদের ইবাদত করা হয়েছে অথচ যাঁরা আল্লাহর অনুগত, যেমন ঈসা, তাঁর মা, উযাইর ও ফেরেশতারা।"
+          },
+          {
+            "en": "At-Tabari chooses the second. The verse opens, he says, by confirming something that some people were denying, as in the report from Ibn 'Abbas (RA), so it speaks of those the objection was about. Ibn Kathir keeps the wider sense, and says that another report from Ibn 'Abbas (RA), about the crossing of the Sirat, agrees with it. He gives that report no grading, so only its topic is named here. As-Sa'di's wording leaves room for both, since he says such servants come under the verse and does not say that it is theirs alone.",
+            "bn": "তাবারী দ্বিতীয় উত্তরটি বেছে নেন। তাঁর কথা, আয়াতের শুরুতেই এমন বিষয় জোর দিয়ে বলা হচ্ছে, যা কিছু লোক অস্বীকার করছিল, যেমনটা ইবন আব্বাস (রাঃ)-এর বর্ণনায় এসেছে। তাই আপত্তি যাঁদের নিয়ে, কথাও তাঁদের নিয়ে। ইবন কাসীর ব্যাপক অর্থটাই রাখেন, আর বলেন, ইবন আব্বাস (রাঃ)-এর আরেকটি বর্ণনা এর সঙ্গে মেলে, যার বিষয় সিরাত পার হওয়া। বর্ণনাটির কোনো মান তিনি উল্লেখ করেননি, তাই এখানে শুধু বিষয়টুকু বলা হলো। সা'দীর কথায় দুটোরই জায়গা থাকে। তিনি বলেন, এমন বান্দারা এ আয়াতের মধ্যে পড়েন। আয়াত শুধু তাঁদেরই, এমন কথা তিনি বলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Exception, or a Reply",
+          "bn": "ব্যতিক্রম, নাকি জবাব"
+        },
+        "p": [
+          {
+            "en": "How the verse joins 21:98 is also disputed. 'Ikrima, al-Hasan and Ibn Jurayj describe it with the words: then He made an exception. Some scholars, cited by al-Qurtubi and al-Baghawi, go further and say that inna, indeed, has the sense of illa, except, in this place. Al-Qurtubi agrees that the meaning is an exception. Under 21:98 he argues that its 'what' must have been general: Ibn az-Ziba'ra took it to cover everything worshipped, and Quraysh, who were masters of Arabic, agreed with him. Had it not been general, he says, nothing could rightly have been excepted from it.",
+            "bn": "২১:৯৮ আয়াতের সঙ্গে এ আয়াতের জোড়টা কেমন, তা নিয়েও মতভেদ আছে। ইকরিমা, হাসান ও ইবন জুরাইজের ভাষায়: এরপর আল্লাহ ব্যতিক্রম করলেন। কুরতুবী ও বাগাভী কিছু আলিমের কথা আনেন, যাঁরা আরও এগিয়ে বলেন, এখানে ইন্না, নিশ্চয়ই, এসেছে ইল্লা অর্থে, মানে 'তবে তারা ছাড়া'। কুরতুবীও মানেন, অর্থটা ব্যতিক্রমের। ২১:৯৮ আয়াতের ব্যাখ্যায় তাঁর যুক্তি, সেখানকার 'যা কিছু' কথাটা নিশ্চয়ই ব্যাপক ছিল। ইবনুয যিবা'রা তা থেকে সব উপাস্যকেই বুঝেছিলেন, আর কুরাইশ, আরবি ভাষায় যাদের দখল ছিল পাকা, তাঁর সঙ্গে একমত হয়েছিল। কথাটা ব্যাপক না হলে তা থেকে কাউকে ব্যতিক্রম করা ঠিক হতো না।"
+          },
+          {
+            "en": "At-Tabari will not have it. To call this an exception, he says, is a statement without meaning, because an exception takes out something that was inside. Those for whom the best went ahead are angels, humans or jinn, and the Arabs mostly refer to these with man, who, not with ma, what. But 21:98 says ma: it meant the idols and the gods of stone and wood. So this verse is a new sentence, an answer to the people who objected. Al-Qurtubi also quotes scholars who read the ma of 21:98 in the same way. Either way, 'Isa (AS), 'Uzayr and the angels are not fuel for the Fire.",
+            "bn": "তাবারী এটা মানেন না। তাঁর ভাষায়, একে ব্যতিক্রম বলা অর্থহীন কথা। কারণ ব্যতিক্রম মানে ভেতরে থাকা কাউকে বের করে আনা। যাঁদের জন্য কল্যাণ আগেই নির্ধারিত, তাঁরা হয় ফেরেশতা, নয় মানুষ, নয় জিন। আরবরা তাঁদের কথা বলতে বেশির ভাগ সময় 'মান' বলে, মানে 'যে', 'মা' বা 'যা' বলে না। অথচ ২১:৯৮ আয়াতে আছে 'মা', কারণ সেখানে উদ্দেশ্য মূর্তি, পাথর আর কাঠের উপাস্য। তাই এ আয়াত নতুন বাক্য, আপত্তিকারীদের জবাব। ২১:৯৮ আয়াতের 'মা' নিয়ে একই কথা বলা আলিমদের উদ্ধৃতি কুরতুবীও দেন। যে পথেই যাওয়া হোক, ঈসা (আঃ), উযাইর আর ফেরেশতারা আগুনের ইন্ধন নন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Good With Several Names",
+          "bn": "এক কল্যাণ, কয়েকটি নাম"
+        },
+        "p": [
+          {
+            "en": "What is al-husna, the best? At-Tabari derives it from husn, goodness or beauty, and takes it as the happiness that went ahead for them from Allah; he cites Ibn Zayd, who said the same. 'Ikrima said: mercy. Al-Qurtubi says: Paradise. Al-Baghawi puts two senses together, happiness and the fair promise of Paradise. The glosses hardly pull against each other. Some name what was given, others where it leads. The same word returns in 10:26 as the reward of those who did good, and the reflection on that verse follows it there.",
+            "bn": "আল-হুসনা, সেই কল্যাণ, আসলে কী? তাবারী শব্দটিকে আনেন হুসন থেকে, যার অর্থ সৌন্দর্য, ভালো হওয়া। তাঁর মতে এটি সেই সৌভাগ্য, যা আল্লাহর পক্ষ থেকে তাদের জন্য আগেই নির্ধারিত হয়েছে। ইবন যাইদের একই কথা তিনি উদ্ধৃত করেন। ইকরিমা বলেছেন, রহমত। কুরতুবী বলেন, জান্নাত। বাগাভী দুটি অর্থ মিলিয়ে দেন: সৌভাগ্য, আর জান্নাতের সুন্দর ওয়াদা। ব্যাখ্যাগুলোর মধ্যে তেমন টানাটানি নেই। কেউ বলছেন কী দেওয়া হলো, কেউ বলছেন তা কোথায় নিয়ে যায়। শব্দটি আবার আসে ১০:২৬ আয়াতে, সৎকর্মশীলদের প্রতিদান হিসেবে। সেখানকার কথা ওই আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "Ibn Kathir brings 10:26 into his comment here, for those who did good is the best, and more, and beside it 55:60, is the reward of good anything but good? Happiness went ahead for these people from Allah, he writes, and they had sent righteous deeds ahead in this world. As they made their work good, Allah made their end and their reward good; He saved them from the punishment and gave them in abundance. In his comment what Allah gave and what they did stand side by side.",
+            "bn": "ইবন কাসীর এ আয়াতের ব্যাখ্যায় ১০:২৬ আয়াতটি আনেন: যারা ভালো কাজ করেছে, তাদের জন্য সবচেয়ে ভালোটা, আর তারও বেশি। পাশে রাখেন ৫৫:৬০: ভালোর প্রতিদান কি ভালো ছাড়া আর কিছু? তিনি লেখেন, আল্লাহর পক্ষ থেকে এদের জন্য সৌভাগ্য আগেই নির্ধারিত ছিল, আর এরাও দুনিয়ায় নেক আমল আগে পাঠিয়ে রেখেছিল। তারা যেমন আমল সুন্দর করেছে, আল্লাহও তেমনি তাদের পরিণতি আর সওয়াব সুন্দর করেছেন। শাস্তি থেকে বাঁচিয়েছেন, দিয়েছেন অঢেল। তাঁর ব্যাখ্যায় আল্লাহর দান আর বান্দার আমল পাশাপাশি থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gone Ahead, Yet Work Goes On",
+          "bn": "আগে চলে গেছে, তবু আমল চলবে"
+        },
+        "p": [
+          {
+            "en": "Sabaqat means it went ahead. As-Sa'di names three places where it did: in the knowledge of Allah, in the Preserved Tablet, and in the way these people were eased, in this world, toward what is easy and toward righteous deeds. The first two places are closed to us. The third touches ordinary life, the day on which a prayer or an honest word comes a little more easily, though no one can read a verdict from it. That last remark is ours, not as-Sa'di's.",
+            "bn": "সাবাকাত মানে আগে চলে গেছে। কোথায় কোথায় গেছে, সা'দী তার তিনটি জায়গার নাম নেন: আল্লাহর ইলমে, লাওহে মাহফূযে, আর দুনিয়ায় এদের জন্য সহজ পথ ও নেক আমল সহজ করে দেওয়ার মধ্যে। প্রথম দুটি জায়গা আমাদের জন্য বন্ধ। তৃতীয়টি রোজকার জীবনকে ছুঁয়ে যায়, যেমন কোনোদিন নামাজ বা একটা সত্য কথা একটু সহজ হয়ে আসে। তবে তা দেখে কেউ কারও পরিণতির রায় পড়ে নিতে পারে না। শেষ মন্তব্যটুকু আমাদের, সা'দীর নয়।"
+          },
+          {
+            "en": "How what is written and what a person chooses belong together is not a question this verse opens, and it is left alone here. The practical worry, though, is old. The Companions asked the Prophet ﷺ whether they should rely on what had been written and leave off deeds, and he told them to keep working, for each person is eased toward his end. The narration is 'Ali's (RA), in Sahih al-Bukhari (4946); its wording is at 92:7. The commentaries read here do not attach it to this verse. It is mentioned because the verse could be misheard as a reason to stop.",
+            "bn": "যা লেখা হয়ে আছে আর মানুষ যা বেছে নেয়, দুটো কীভাবে মেলে, সে প্রশ্ন এ আয়াত তোলে না, এখানেও তা তোলা হলো না। তবে কাজের দুশ্চিন্তাটা পুরোনো। সাহাবিরা নবী ﷺ-কে জিজ্ঞেস করেছিলেন, যা লেখা হয়ে আছে তার উপর ভরসা করে তাঁরা আমল ছেড়ে দেবেন কি না। তিনি বললেন আমল করে যেতে, কারণ প্রত্যেকের জন্য তার গন্তব্যের পথ সহজ করে দেওয়া হয়। বর্ণনাটি আলী (রাঃ)-এর, আছে সহীহ বুখারীতে (৪৯৪৬)। পুরো ভাষ্য রয়েছে ৯২:৭ আয়াতের আলোচনায়। এখানে দেখা তাফসীরগুলো একে এ আয়াতের সঙ্গে জোড়েনি। উল্লেখ করা হলো এ জন্য যে, আয়াতটি ভুল শুনে কেউ থেমে যেতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Distance Is an Honour",
+          "bn": "দূরত্ব যখন সম্মান"
+        },
+        "p": [
+          {
+            "en": "The verse ends on mub'adun, kept far away. The Muyassar spells out two things in it: they do not enter the Fire, and they are not near it. As-Sa'di says the same and calls it the farthest distance. How this stands beside 19:71, there is none of you but will come to it, is taken up under 21:102, where Ibn 'Abbas (RA) answers a questioner with that very verse; 19:72 goes on to say that Allah will save those who feared Him.",
+            "bn": "আয়াত শেষ হয় মুবআদূন শব্দে: যাদের দূরে রাখা হয়েছে। মুয়াসসার এর ভেতর থেকে দুটি কথা খুলে দেয়। তারা আগুনে ঢুকবে না, তার কাছাকাছিও থাকবে না। সা'দীও তাই বলেন, আর একে বলেন চূড়ান্ত দূরত্ব। ১৯:৭১ আয়াত বলে, তোমাদের প্রত্যেকেই তার কাছে আসবে। দুটো কথা মেলে কীভাবে, সে আলোচনা আছে ২১:১০২ আয়াতে, যেখানে ইবন আব্বাস (রাঃ) এক প্রশ্নকারীকে ওই আয়াত দিয়েই জবাব দেন। ১৯:৭২ আয়াত এরপর জানায়, যারা তাকওয়া অবলম্বন করেছে আল্লাহ তাদের উদ্ধার করবেন।"
+          },
+          {
+            "en": "On the narrower reading the distance also clears names. 'Isa (AS), his mother, 'Uzayr and the angels never asked for the worship offered to them. Ibn Ishaq, passing on something that had reached him, counts with them the scholars and monks who lived in obedience to Allah and were taken as lords by people who came after them. His account also carries a reply from the Prophet ﷺ on this matter; it comes without a chain or a grading, so it is only mentioned. A servant is not made guilty by a devotion he disliked and never called for.",
+            "bn": "দ্বিতীয় উত্তর ধরলে এই দূরত্ব কয়েকটি নামকে অপবাদ থেকেও মুক্ত করে। ঈসা (আঃ), তাঁর মা, উযাইর বা ফেরেশতারা কখনো নিজেদের ইবাদত চাননি। ইবন ইসহাক তাঁর কাছে পৌঁছানো এক বর্ণনায় এঁদের সঙ্গে সেই আলিম ও সন্ন্যাসীদেরও ধরেন, যাঁরা আল্লাহর আনুগত্যে জীবন কাটিয়েছেন, পরে আসা লোকেরা যাঁদের রব বানিয়ে নিয়েছে। তাঁর বর্ণনায় এ বিষয়ে নবী ﷺ-এর একটি জবাবও আছে। তার সনদ নেই, মানও বলা নেই, তাই এখানে শুধু উল্লেখ করা হলো। যে ইবাদত বান্দা অপছন্দ করেছেন, কখনো চাননি, তার দায় তাঁর উপর পড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names We Cannot Fill In",
+          "bn": "যে নাম আমরা বসাতে পারি না"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes a people by what Allah gave them, and it names no living person. It licenses no one to say that he himself, or anyone else, is among them or shut out from them. What 'Ali (RA) said in that sermon was a Companion speaking of a Companion; none of us has that knowledge. Nor is the passage a weapon against any community. Its argument was with certain men of Makkah, and the man remembered for the objection ended among the Muslims.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আল্লাহ কী দিয়েছেন, আয়াত একদল মানুষের পরিচয় দেয় সেটুকু দিয়ে। কোনো জীবিত মানুষের নাম নেয় না। নিজেকে বা অন্য কাউকে এই দলের ভেতরে বা বাইরে বসানোর অনুমতি এ আয়াত কাউকে দেয় না। আলী (রাঃ) সেই খুতবায় যা বলেছেন, তা এক সাহাবির মুখে আরেক সাহাবির কথা। সেই জ্ঞান আমাদের কারও নেই। কোনো সম্প্রদায়ের বিরুদ্ধেও এ অংশ অস্ত্র নয়। এর তর্ক ছিল মক্কার নির্দিষ্ট কিছু লোকের সঙ্গে। আর আপত্তিটির জন্য যাঁর নাম মনে রাখা হয়েছে, তিনি শেষে মুসলিমদের একজন হয়েছিলেন।"
+          },
+          {
+            "en": "The reports ask for the same care. No commentary read here attaches a sound hadith to this verse. Ibn Kathir passes on a narration through Abu Hurayra (RA), raised to the Prophet ﷺ, on who these people are, and himself calls it very gharib, that is, strange and little known; nothing here rests on it. What remains is the verse itself and the explanations of Companions and Successors. They differed over whom it means, and none of them is quoted as doubting what it promises.",
+            "bn": "বর্ণনার বেলায়ও একই সতর্কতা চাই। এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। এরা কারা, সে বিষয়ে ইবন কাসীর আবু হুরায়রা (রাঃ)-এর সূত্রে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনা আনেন, আর নিজেই তাকে বলেন খুবই গরীব, মানে অচেনা ও বিরল। এর উপর এখানে কিছু দাঁড় করানো হয়নি। হাতে থাকে আয়াতের নিজের কথা, আর সাহাবি ও তাবেঈদের ব্যাখ্যা। আয়াত কাদের কথা বলছে, তা নিয়ে তাঁদের মত আলাদা। কিন্তু ওয়াদাটা নিয়ে তাঁদের কারও সন্দেহের কথা কোথাও আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Today Lets Me See",
+          "bn": "আজ যেটুকু আমার চোখের সামনে"
+        },
+        "p": [
+          {
+            "en": "The servants of the narrower reading had something done to them that most people would enjoy: they were raised too high. They disliked it, and went on obeying Allah. Our own versions are small. Someone praises us past the truth, or leans on us for what only Allah can give, and it is pleasant to let it stand. Their example points the other way: bring the praise back down to what is true, and send the person back to Allah.",
+            "bn": "দ্বিতীয় উত্তরের বান্দাদের সঙ্গে যা করা হয়েছিল, বেশির ভাগ মানুষ তাতে খুশিই হতো: তাঁদের বেশি উঁচুতে তোলা হয়েছিল। তাঁরা তা অপছন্দ করেছেন, আর আল্লাহর আনুগত্যেই থেকেছেন। আমাদের জীবনে ব্যাপারটা ঘটে ছোট মাপে। কেউ সত্যের চেয়ে বাড়িয়ে প্রশংসা করে, কিংবা যা শুধু আল্লাহই দিতে পারেন, তার জন্য আমাদের উপর ভরসা করে বসে। চুপ করে থাকতে তখন ভালোই লাগে। এই বান্দাদের পথ উল্টো দিকে: প্রশংসাটা সত্যের মাপে নামিয়ে আনা, আর মানুষটিকে আল্লাহর দিকে ফিরিয়ে দেওয়া।"
+          },
+          {
+            "en": "The wider reading leaves a hope that cannot be inspected. Nobody can look up what has gone ahead for him. What he can see is today: a prayer whose time has come, money he owes, someone he could treat well. Ibn Kathir set the gift beside righteous work, and as-Sa'di found a trace of it in being eased toward good. So a reader may ask Allah for that ease, and then begin. The question the verse leaves is not whether my name is there. It is whether I am living like someone who wants to be kept far from the Fire.",
+            "bn": "প্রথম উত্তর রেখে যায় এমন এক আশা, যা খুলে দেখার উপায় নেই। নিজের জন্য আগে কী নির্ধারিত হয়েছে, কেউ তা খুঁজে বের করতে পারে না। দেখা যায় শুধু আজকের দিনটা: ওয়াক্ত হয়ে যাওয়া নামাজ, শোধ না করা দেনা, ভালো ব্যবহার পেতে পারে এমন কোনো মানুষ। ইবন কাসীর দানের পাশে নেক আমলকে রেখেছেন। সা'দী সেই দানের ছাপ দেখেছেন নেক কাজ সহজ হয়ে আসায়। তাই আল্লাহর কাছে এই সহজ হওয়াটুকু চাওয়া যায়, তারপর কাজ শুরু করা যায়। আমার নাম সেখানে আছে কি না, আয়াত সে প্রশ্ন রেখে যায় না। প্রশ্ন হলো, যে আগুন থেকে দূরে থাকতে চায়, আমি কি তার মতো করে বাঁচছি?"
+          }
+        ]
+      }
+    ]
+  },
   "21:102": {
     "sections": [
       {

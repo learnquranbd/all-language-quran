@@ -62873,6 +62873,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Call on Allah alone now, while calling still helps, and build your ties around Him: a bond that leads away from Him can feel like support today and prove to be ruin.",
     "lessonBn": "ডাকলে কাজ হয়, এমন সময় এখনো আছে, তাই শুধু আল্লাহকেই ডাকুন আর সম্পর্কগুলো গড়ুন তাঁকে ঘিরে। যে বন্ধন তাঁর কাছ থেকে দূরে নিয়ে যায়, আজ তা ভরসা মনে হলেও শেষে তা ধ্বংস হয়ে দেখা দিতে পারে।"
+  },
+  "21:101": {
+    "reflectionEn": "Three verses describe the Fire, and then the passage turns to people who are kept far from it, because something good went ahead for them from Allah. Among them, many have said, are servants whom others worshipped and who never wanted it. People lifted them above their place, and they stayed servants. I am far smaller, yet I know the pull of being praised past the truth, and how quietly I let it stand. The verse also holds a hope I cannot inspect. I do not know what has gone ahead for me, or for anyone else. What I can see is today: a prayer, a debt, a person I could treat well. Will I spend the day guessing at my place, or doing the work in front of me?",
+    "reflectionBn": "তিনটি আয়াত জুড়ে আগুনের বর্ণনা। তারপর কথা ঘুরে যায় এমন মানুষদের দিকে, যাদের সেখান থেকে বহু দূরে রাখা হবে, কারণ আল্লাহর পক্ষ থেকে তাদের জন্য কল্যাণ আগেই নির্ধারিত হয়ে আছে। অনেকে বলেছেন, তাদের মধ্যে আছেন এমন বান্দারাও, লোকে যাঁদের ইবাদত করেছে অথচ তাঁরা কখনো তা চাননি। মানুষ তাঁদের নিজের জায়গা থেকে উপরে তুলেছে, তাঁরা বান্দাই থেকেছেন। আমি তো অনেক ছোট মানুষ। তবু সত্যের চেয়ে বাড়ানো প্রশংসার টান আমিও চিনি, আর জানি কত চুপচাপ তা মেনে নিই। আয়াতে এমন এক আশাও আছে, যা খুলে দেখার উপায় নেই। আমার জন্য বা অন্য কারও জন্য আগে কী নির্ধারিত হয়েছে, আমি জানি না। দেখতে পাই শুধু আজকের দিনটা: নামাজ, কারও পাওনা, ভালো ব্যবহার পেতে পারে এমন কেউ। দিনটা কি নিজের জায়গা আন্দাজ করে কাটাব, নাকি সামনের কাজটুকু করব?",
+    "pointsEn": [
+      "When did someone last praise me beyond what was true, and did I correct it or simply enjoy it?",
+      "Is there a person I admire so much that I have begun to expect from them what only Allah can give?",
+      "Which good deed has become easier for me lately, and have I thanked Allah for that ease?",
+      "Have I ever decided in my heart that a certain person is bound for the Fire, or safe from it?",
+      "When I raise a hard question about faith, am I ready to be changed by the answer?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কেউ আমার প্রশংসা সত্যের চেয়ে বাড়িয়ে করেছে? আমি কি তা শুধরে দিয়েছি, নাকি চুপচাপ উপভোগ করেছি?",
+      "এমন কেউ কি আছেন, যাঁকে এত ভক্তি করি যে তাঁর কাছে এমন কিছু আশা করতে শুরু করেছি, যা শুধু আল্লাহই দিতে পারেন?",
+      "কোন নেক কাজটা ইদানীং আমার জন্য সহজ হয়ে এসেছে? এই সহজ হওয়ার জন্য কি আল্লাহর শোকর করেছি?",
+      "আমি কি কখনো মনে মনে ঠিক করে ফেলেছি, অমুক মানুষটা জাহান্নামি, বা অমুক তো নিরাপদ?",
+      "দ্বীন নিয়ে কঠিন প্রশ্ন তোলার সময় আমি কি জবাব শুনে নিজেকে বদলাতে রাজি থাকি?"
+    ],
+    "lessonEn": "Turn down any honour that belongs to Allah alone, and meet the hope in this verse with good work today, not with claims about where you or anyone else will end up.",
+    "lessonBn": "যে সম্মান শুধু আল্লাহর, তা নিজের জন্য নেবেন না। আর এ আয়াতের আশার জবাব দিন আজকের নেক কাজ দিয়ে, নিজের বা অন্য কারও পরিণতি নিয়ে দাবি করে নয়।"
   }
 };
 
