@@ -8443,6 +8443,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:107": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Second Question, Straight After",
+          "bn": "পরপর দ্বিতীয় প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Alam ta'lam anna Allaha lahu mulku as-samawati wa-l-ard: do you not know that to Allah belongs the dominion of the heavens and the earth? The verse before ended on a question with the same opening, about His power over all things. That verse, on a ruling replaced by something better or equal, has its own article at 2:106. What 2:107 adds is the ground beneath it: whose realm this is, and who looks after the people living in it.",
+            "bn": "আলাম তা'লাম আন্নাল্লাহা লাহু মুলকুস সামাওয়াতি ওয়াল আরদ: তুমি কি জান না যে আসমান ও জমিনের রাজত্ব আল্লাহরই? আগের আয়াতও শেষ হয়েছিল একই ঢঙের প্রশ্নে, সেখানে কথা ছিল সব কিছুর উপর তাঁর ক্ষমতা নিয়ে। ওই আয়াতে ছিল এক বিধানের জায়গায় তার চেয়ে ভালো বা সমান কিছু আসার কথা। সেই আলোচনা আছে ২:১০৬-এর পাতায়। ২:১০৭ দেখায় সেই আলোচনার নিচের মাটিটুকু: এ রাজ্য কার, আর এ রাজ্যের বাসিন্দাদের দেখভাল করেন কে।"
+          },
+          {
+            "en": "Both halves of the verse return elsewhere. The opening question comes again in 5:40, where it leads to punishing and forgiving as He wills. The closing words, wa ma lakum min duni Allahi min waliyyin wa la nasir, come again in 9:116, 29:22 and 42:31. Nearest is 9:116, which has both the dominion and the closing line in a plain statement, with giving life and causing death between them. Here the two halves stand side by side, and the first is asked, not told.",
+            "bn": "আয়াতটির দুই অংশই কুরআনের অন্য জায়গায় ফিরে এসেছে। শুরুর প্রশ্নটি আবার এসেছে ৫:৪০ আয়াতে, সেখানে তার পরেই আছে যাকে ইচ্ছা শাস্তি দেওয়া আর যাকে ইচ্ছা ক্ষমা করার কথা। শেষের কথাটি, ওয়া মা লাকুম মিন দূনিল্লাহি মিন ওয়ালিয়্যিন ওয়ালা নাসীর, আবার এসেছে ৯:১১৬, ২৯:২২ ও ৪২:৩১ আয়াতে। সবচেয়ে কাছের হলো ৯:১১৬। সেখানে রাজত্ব আর শেষের কথা দুটোই আছে, তবে সোজা বিবৃতি হিসেবে, আর মাঝখানে আছে জীবন দেওয়া ও মৃত্যু ঘটানোর কথা। এখানে দুই অংশ একেবারে পাশাপাশি, আর প্রথমটি জানানো হয়নি, জিজ্ঞেস করা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Did the Messenger Not Know?",
+          "bn": "রাসূল কি জানতেন না?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari begins with an objection a reader might raise. Did the Messenger of Allah ﷺ not already know that Allah has power over everything and that the dominion of the heavens and the earth is His, that he should be asked this? He answers at once: certainly he knew. Some, he reports, explained it as a statement that Muhammad ﷺ did know, put as a question to draw out agreement, as Arabs say to each other: did I not honour you? They mean: you know that I did.",
+            "bn": "তাবারী শুরু করেন পাঠকের মনে আসতে পারে এমন এক আপত্তি দিয়ে। আল্লাহর রাসূল ﷺ কি আগে থেকেই জানতেন না যে আল্লাহ সব কিছুর উপর ক্ষমতাবান, আর আসমান ও জমিনের রাজত্ব তাঁরই? তবে তাঁকে এ প্রশ্ন কেন? তাবারী সঙ্গে সঙ্গেই জবাব দেন: অবশ্যই জানতেন। এরপর তিনি কারও কারও ব্যাখ্যা তুলে ধরেন। তাঁদের মতে এ বাক্য আসলে খবর দিচ্ছে যে মুহাম্মাদ ﷺ এ কথা জানেন। শুধু বলা হয়েছে প্রশ্নের ভঙ্গিতে, যাতে শ্রোতার কাছ থেকে সায় মেলে। আরবরা নিজেদের মধ্যে এভাবেই বলে: আমি কি তোমাকে সম্মান করিনি? মানে, তুমি তো জানোই যে করেছি।"
+          },
+          {
+            "en": "At-Tabari sees no basis for this. The words, he says, can only mean have you not known, and a question particle enters speech to seek confirmation or to deny; using it to affirm is not known among the Arabs, least of all in front of a negative. Al-Baghawi, on the matching question in 2:106, holds the very view he turned down: the wording is a question, the sense is affirmation, that is, you do know. Neither says that the Prophet ﷺ was unaware.",
+            "bn": "তাবারীর কাছে এ ব্যাখ্যার কোনো ভিত্তি নেই। তাঁর কথায়, শব্দগুলোর মানে একটাই: তুমি কি জানোনি? আর প্রশ্নের অব্যয় বাক্যে আসে হয় নিশ্চিত হতে চাওয়ার জন্য, নয়তো অস্বীকার বোঝাতে। হ্যাঁ বোঝাতে তার ব্যবহার আরবদের ভাষায় পরিচিত নয়, বিশেষ করে তার পরে যখন না-বোধক শব্দ থাকে। অথচ ২:১০৬-এর একই রকম প্রশ্নে বাগাভী ঠিক সেই মতটিই নেন, যা তাবারী ফিরিয়ে দিয়েছেন: শব্দে প্রশ্ন, অর্থে স্বীকৃতি, অর্থাৎ তুমি তো জানোই। নবী ﷺ জানতেন না, এমন কথা দুজনের কেউই বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked of Him, Meant for Them",
+          "bn": "প্রশ্ন তাঁকে, উদ্দেশ্য তাঁরা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own answer is that the address looks as if it is to the Prophet ﷺ while the people meant are his Companions, those told in 2:104 not to say ra'ina but to say unzurna and listen. He finds the proof inside the verse. Ta'lam, you know, is singular; lakum, for you, is plural. The speech opened with the Messenger ﷺ and came back at its end to all of them, because they were the ones intended from the start.",
+            "bn": "তাবারীর নিজের জবাব হলো, সম্বোধনটা দেখতে নবী ﷺ-এর প্রতি, কিন্তু উদ্দেশ্য তাঁর সাহাবীরা। এঁদেরই ২:১০৪ আয়াতে বলা হয়েছিল, রাইনা বোলো না, বলো উনযুরনা, আর শোনো। প্রমাণটা তিনি খুঁজে পান আয়াতের ভেতরেই। তা'লাম, অর্থাৎ তুমি জানো, কথাটা একজনকে বলা। আর লাকুম, অর্থাৎ তোমাদের জন্য, কথাটা অনেককে বলা। কথা শুরু হয়েছিল রাসূল ﷺ-কে দিয়ে, শেষে এসে তা সবার দিকে ফিরেছে, কারণ শুরু থেকেই উদ্দেশ্য ছিলেন তাঁরা।"
+          },
+          {
+            "en": "This, he says, is common and eloquent in Arabic: a speaker turns his words to someone and means someone else, or speaks to a single person and means a group. His example from the Qur'an is 33:1 and 33:2, which begin, O Prophet, fear Allah, and end with what you do, in the plural. He adds lines of Arabic poetry that do the same.",
+            "bn": "তাবারী বলেন, আরবি ভাষায় এ রীতি বহুল প্রচলিত ও প্রাঞ্জল: বক্তা কারও দিকে মুখ করে বলেন, অথচ বোঝান অন্য কাউকে, কিংবা একজনকে বলে বোঝান একটি দলকে। কুরআন থেকে তাঁর উদাহরণ ৩৩:১ ও ৩৩:২। শুরুতে আছে, হে নবী, আল্লাহকে ভয় করো। আর শেষে আছে, তোমরা যা করো, অর্থাৎ অনেককে বলা। একই রীতির কিছু আরবি কবিতার চরণও তিনি আনেন।"
+          },
+          {
+            "en": "Al-Qurtubi reaches the same place by the same evidence: the address is to the Prophet ﷺ and his community is meant, because of the words wa ma lakum. He also relays another view, under it has been said, that the sense is: say to them, Muhammad, do you not know that the authority over the heavens and the earth is Allah's? The Muyassar folds both hearers into its first line: have you not known, O Prophet, you and your community?",
+            "bn": "কুরতুবী একই প্রমাণ ধরে একই জায়গায় পৌঁছান: সম্বোধন নবী ﷺ-এর প্রতি, উদ্দেশ্য তাঁর উম্মত, কারণ পরেই আছে ওয়া মা লাকুম। 'বলা হয়েছে' বলে তিনি আরেকটি মতও আনেন। সেই মতে অর্থ দাঁড়ায়: হে মুহাম্মাদ, তাদের বলুন, তোমরা কি জানো না যে আসমান ও জমিনের কর্তৃত্ব আল্লাহর? মুয়াসসার প্রথম বাক্যেই দুই শ্রোতাকে একসঙ্গে ধরে: হে নবী, আপনি ও আপনার উম্মত কি জানেননি?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Realm, Not a Possession",
+          "bn": "সম্পত্তি নয়, রাজত্ব"
+        },
+        "p": [
+          {
+            "en": "Then at-Tabari stops at the noun. What is meant by mulk, he says, is the mulk of authority and kingdom, not milk, the ownership of a thing. Arabic uses the verb malaka for both and lets the noun after it tell them apart. When the Arabs speak of a kingdom under a ruler's authority they say, malaka Allahu al-khalqa mulkan, Allah rules creation as a kingdom. Of property they say, malaka fulanun hadha ash-shay', so-and-so owns this thing, and the noun becomes milk.",
+            "bn": "এরপর তাবারী থামেন শব্দটির কাছে। তাঁর মতে মুলক বলতে এখানে কর্তৃত্ব ও রাজ্যের মুলক, মিলক নয়। মিলক হলো কোনো জিনিসের মালিকানা। আরবিতে দুটোর জন্যই ক্রিয়া একটি, মালাকা। তার পরের শব্দটিই বলে দেয় কোনটি বোঝানো হচ্ছে। শাসকের অধীন রাজ্যের কথা হলে আরবরা বলে, মালাকাল্লাহুল খালকা মুলকান, অর্থাৎ আল্লাহ সৃষ্টির উপর রাজত্ব করেন। আর সম্পত্তির কথা হলে বলে, মালাকা ফুলানুন হাযাশ শাই, অমুক এ জিনিসের মালিক। তখন শব্দটি হয়ে যায় মিলক।"
+          },
+          {
+            "en": "Al-Qurtubi says what that kingdom rests on: al-ijad wa al-ikhtira', bringing into being and originating, then dominion and authority, and the carrying out of command and will. A human king, this page adds, inherits or seizes a land that was there before him, and his orders stop at its border. This realm has no such past and no such border, for its King made it. The word is weighed from another side in the article on 57:2.",
+            "bn": "সেই রাজত্ব কিসের উপর দাঁড়িয়ে, কুরতুবী তা বলেন: আল-ইজাদ ওয়াল ইখতিরা, অস্তিত্ব দেওয়া ও নতুন করে সৃষ্টি করা। সঙ্গে আছে রাজত্ব ও কর্তৃত্ব, আর আদেশ ও ইচ্ছা কার্যকর হওয়া। এ পাতা যোগ করে, মানুষের রাজা যে দেশ উত্তরাধিকারে পায় বা দখল করে, সে দেশ তার আগে থেকেই ছিল, আর তার হুকুম সীমান্তে গিয়ে থেমে যায়। এ রাজ্যের তেমন কোনো অতীত নেই, তেমন কোনো সীমান্তও নেই, কারণ এর বাদশাহই একে বানিয়েছেন। শব্দটি আরেক দিক থেকে আলোচিত হয়েছে ৫৭:২-এর পাতায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Maker Gives the Law",
+          "bn": "যাঁর সৃষ্টি, বিধানও তাঁর"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir draws the consequence. By this verse, he says, Allah shows that He disposes of His creation as He wills. He gives happiness or misery, health or sickness, success or its loss to whom He wills. In the same way He judges among His servants as He wills, allowing and forbidding. Then he sums up: as the dominion is His with no rival to dispute it, so the judgement is His, and he cites 7:54, His is the creation and the command.",
+            "bn": "ইবন কাসীর এখান থেকে ফলটা বের করেন। তাঁর কথায়, এ আয়াতে আল্লাহ ধরিয়ে দিচ্ছেন যে নিজের সৃষ্টির ব্যাপারে তিনি যেমন চান তেমনই করেন। সুখ বা দুর্ভাগ্য, সুস্থতা বা অসুখ, তাওফিক বা তা থেকে বঞ্চনা, যাকে যা চান তিনিই দেন। তেমনি বান্দাদের মধ্যে ফয়সালাও করেন যেমন চান, হালাল করেন, হারাম করেন। তারপর এক বাক্যে বলেন: রাজত্ব যেমন তাঁর, তাতে কোনো প্রতিদ্বন্দ্বী নেই, তেমনি ফয়সালাও তাঁর। দলিল হিসেবে আনেন ৭:৫৪: সৃষ্টি তাঁর, হুকুমও তাঁর।"
+          },
+          {
+            "en": "For those who live in the realm this becomes a duty. At-Tabari calls creation the people of His kingdom, on whom lie hearing and obeying. Ibn Kathir adds that Allah tests His servants and their obedience to His messengers: He commands a thing for a benefit He knows, then forbids it for a reason He knows. All of obedience, he says, is to carry out His command and follow His messengers, by believing what they report, doing what they order and leaving what they forbid.",
+            "bn": "এ রাজ্যে যারা বাস করে, তাদের জন্য কথাটা দায়িত্ব হয়ে দাঁড়ায়। তাবারী সৃষ্টিকে বলেন তাঁর রাজ্যের লোক, যাদের কাজ শোনা ও মানা। ইবন কাসীর যোগ করেন, আল্লাহ তাঁর বান্দাদের আর রাসূলদের প্রতি তাদের আনুগত্যকে পরীক্ষা করেন। কোনো কাজের আদেশ দেন এমন কল্যাণের জন্য যা তিনি জানেন, পরে তা নিষেধ করেন এমন কারণে যা তিনি জানেন। তাঁর কথায়, পুরো আনুগত্যই হলো তাঁর আদেশ পালন করা আর তাঁর রাসূলদের অনুসরণ করা: তাঁরা যে খবর দেন তা সত্য বলে মানা, যা আদেশ করেন তা করা, যা থেকে বারণ করেন তা ছেড়ে দেওয়া।"
+          },
+          {
+            "en": "Both also say that the verse answers the Jews of that time who denied that a ruling of the Torah could be changed; the wider dispute belongs to the article on 2:106. That was an argument with particular people over a particular claim. The verse describes what the text describes, and it licenses nothing against any living person or community, Jewish or otherwise. The principle it rests on, that the Owner of the realm gives its law, is put, on at-Tabari's reading, first of all to the believers themselves.",
+            "bn": "দুজনেই আরও বলেন, সে সময়ের যে ইহুদিরা মানত না যে তাওরাতের কোনো বিধান বদলাতে পারে, এ আয়াত তাদেরও জবাব। সেই বড় বিতর্কের জায়গা ২:১০৬-এর পাতা। সেটা ছিল নির্দিষ্ট কিছু মানুষের সঙ্গে নির্দিষ্ট এক দাবি নিয়ে তর্ক। আয়াত যা বর্ণনা করে, তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে, ইহুদি হোক বা অন্য কেউ, এ আয়াত কোনো কিছুর অনুমতি দেয় না। আয়াতটি যে নীতির উপর দাঁড়িয়ে, অর্থাৎ রাজ্য যাঁর বিধানও তাঁর, তাবারীর পাঠে তা সবার আগে শোনানো হচ্ছে মুমিনদের নিজেদেরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Takes Charge, Who Strengthens",
+          "bn": "ভার নেন কে, শক্তি জোগান কে"
+        },
+        "p": [
+          {
+            "en": "Wa ma lakum min duni Allahi min waliyyin wa la nasir. At-Tabari derives both nouns from daily speech. Wali comes from walitu amra fulan, I took charge of so-and-so's affair; whoever does so is his wali and his qayyim, his caretaker. Hence wali 'ahd al-muslimin, for a man who undertakes the affairs of the Muslims entrusted to him. Al-Qurtubi gives the same derivation. Nasir comes from nasartuka, I helped you, and means a supporter who backs and strengthens.",
+            "bn": "ওয়া মা লাকুম মিন দূনিল্লাহি মিন ওয়ালিয়্যিন ওয়ালা নাসীর। তাবারী দুটি শব্দই বের করেন দৈনন্দিন কথাবার্তা থেকে। ওয়ালী এসেছে ওয়ালীতু আমরা ফুলান থেকে, অর্থাৎ অমুকের কাজের ভার আমি নিলাম। যে এ ভার নেয়, সে তার ওয়ালী, তার কাইয়্যিম, তার দেখভালকারী। এ কারণেই কাউকে বলা হয় ওয়ালিয়্যু আহদিল মুসলিমীন: মুসলিমদের যে কাজ তার হাতে সঁপে দেওয়া হয়েছে, সে তা সামলায়। কুরতুবীও শব্দটির একই উৎস দেখান। নাসীর এসেছে নাসারতুকা থেকে, মানে আমি তোমাকে সাহায্য করলাম। নাসীর তাই এমন সহায়, যে পাশে দাঁড়ায় আর শক্তি জোগায়।"
+          },
+          {
+            "en": "Al-Baghawi starts elsewhere. For him the wali is someone near, a friend, qarib wa sadiq; the sense of a caretaker of affairs he gives second, under it has been said. His nasir is a helper who would keep the punishment from you. Ma'arif al-Qur'an, commenting on 2:106 and 2:107 together, ties the pair to the rulings themselves. As a friend, Allah keeps people's good in view when He lays down His injunctions; as a helper, He protects those who obey Him from the hostility of their foes.",
+            "bn": "বাগাভী শুরু করেন অন্য জায়গা থেকে। তাঁর কাছে ওয়ালী হলো কাছের মানুষ, বন্ধু: কারীব ওয়া সাদীক। কাজের দেখভালকারী অর্থটি তিনি আনেন পরে, 'বলা হয়েছে' বলে। তাঁর ব্যাখ্যায় নাসীর এমন সাহায্যকারী, যে শাস্তি থেকে বাঁচাবে। মাআরিফুল কুরআন ২:১০৬ ও ২:১০৭ একসঙ্গে ব্যাখ্যা করতে গিয়ে শব্দ দুটিকে জুড়ে দেয় বিধানের সঙ্গেই। বন্ধু হিসেবে আল্লাহ বিধান দেওয়ার সময় মানুষের কল্যাণের দিকে নজর রাখেন। আর সাহায্যকারী হিসেবে তাঁর বাধ্য বান্দাদের রক্ষা করেন শত্রুদের শত্রুতা থেকে।"
+          },
+          {
+            "en": "Min duni Allah, besides Allah, at-Tabari explains as other than Allah and after Allah, and al-Qurtubi gives the same gloss. Both quote a line of the old poet Umayya ibn Abi as-Salt: \"O soul, you have none but Allah to shield you, and nothing lasts against the turns of time\" (our translation). At-Tabari unfolds it: you have nobody, other than Allah and after Allah, to guard you from hateful things.",
+            "bn": "মিন দূনিল্লাহ, অর্থাৎ আল্লাহ ছাড়া। তাবারী এর মানে করেন আল্লাহ ব্যতীত এবং আল্লাহর পরে, কুরতুবীও একই ব্যাখ্যা দেন। দুজনেই আনেন পুরোনো কবি উমাইয়া ইবন আবিস সালতের এক চরণ: \"হে প্রাণ, আল্লাহ ছাড়া তোমাকে আগলে রাখার কেউ নেই, আর কালের আঘাতের সামনে কিছুই টিকে থাকে না\" (আমাদের অনুবাদ)। তাবারী কথাটা খুলে বলেন: আল্লাহ ব্যতীত এবং আল্লাহর পরে তোমার এমন কেউ নেই, যে তোমাকে অপ্রিয় বিপদ থেকে বাঁচাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spoken as Comfort, or as Warning",
+          "bn": "সান্ত্বনার সুরে, না হুঁশিয়ারির"
+        },
+        "p": [
+          {
+            "en": "Who hears that last line decides its tone. For at-Tabari it is spoken to the believers, and it steadies them. In his paraphrase Allah says: yield to My command in what I abrogate and what I leave, and do not be alarmed by anyone who opposes you over it, for no caretaker of your affair exists but Me and no helper but Me. I alone guard you, defend you and support you against whoever makes himself your enemy.",
+            "bn": "শেষ কথাটি কে শুনছে, তার উপরই নির্ভর করে এর সুর। তাবারীর কাছে কথাটি মুমিনদের বলা, আর তা তাদের মন শক্ত করে। তাঁর ব্যাখ্যায় আল্লাহ বলছেন: আমি যা রহিত করি আর যা রেখে দিই, সব কিছুতে আমার আদেশ মেনে নাও। এ নিয়ে কেউ তোমাদের বিরোধিতা করলে ঘাবড়ে যেয়ো না। আমি ছাড়া তোমাদের কাজের দেখভালকারী নেই, আমি ছাড়া সাহায্যকারীও নেই। তোমাদের অভিভাবক ও রক্ষক একমাত্র আমি। যে তোমাদের শত্রু হয়ে দাঁড়ায়, তার বিরুদ্ধে তোমাদের সাহায্যও করি একা আমিই।"
+          },
+          {
+            "en": "Al-Baghawi hears the same words said to the other side: you, company of disbelievers, when the punishment comes down. No friend and no helper will keep it from you then. The Muyassar stands between them. Its first line speaks to the Prophet ﷺ and his community; its last turns to whoever disobeys, who should know that nobody besides Allah will take charge of them or shield them from His punishment.",
+            "bn": "বাগাভী একই কথা শোনেন অপর পক্ষকে বলা হচ্ছে বলে: হে কাফির সম্প্রদায়, যখন শাস্তি নেমে আসবে। তখন কোনো বন্ধু বা সাহায্যকারী তোমাদের তা থেকে বাঁচাতে পারবে না। মুয়াসসার দাঁড়ায় এ দুয়ের মাঝখানে। তার প্রথম বাক্য নবী ﷺ ও তাঁর উম্মতকে বলা। শেষ বাক্য ফেরে অবাধ্যদের দিকে: তারা জেনে রাখুক, আল্লাহ ছাড়া এমন কেউ নেই যে তাদের ভার নেবে, কিংবা তাঁর শাস্তি থেকে তাদের রক্ষা করবে।"
+          },
+          {
+            "en": "No report in the tafsirs read for this verse settles the matter. Ma'arif al-Qur'an ties it, with 2:106, to the taunt told in that article, and none of them names a separate occasion. Both readings are kept. As this page weighs them, they agree on the fact and differ on the hearer: the absence of any other guardian is safety for someone leaning on Allah and danger for someone running from Him. A reader can ask honestly which of these describes today.",
+            "bn": "এ আয়াতের জন্য পড়া তাফসীরগুলোর কোনো বর্ণনা বিষয়টির মীমাংসা করে না। মাআরিফুল কুরআন একে ২:১০৬-এর সঙ্গে মিলিয়ে সেই পাতায় বলা খোঁটার সঙ্গে জোড়ে, আর আলাদা কোনো শানে নুযূলের কথা কেউ বলেননি। তাই দুই পাঠই রাখা হলো। এ পাতার নিজের বোঝাপড়ায়, মূল সত্যে তাঁরা একমত, ভিন্নমত শুধু শ্রোতা কে তা নিয়ে। আল্লাহ ছাড়া আর কোনো অভিভাবক নেই, এ কথা তাঁর উপর ভরসা করা মানুষের জন্য নিরাপত্তা, আর তাঁর থেকে পালানো মানুষের জন্য বিপদ। আজ আমি কোন দলে, পাঠক নিজেকে সৎভাবে জিজ্ঞেস করতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Help That Arrives Through People",
+          "bn": "মানুষের হাত ধরে আসা সাহায্য"
+        },
+        "p": [
+          {
+            "en": "Does the verse tell us not to look to anyone for help? The Qur'an itself says otherwise. In 8:62 Allah reminds the Prophet ﷺ that He supported him with His help and with the believers. In 9:71 believing men and believing women are awliya' of each other, the plural of the word denied here. The denial rests on min duni Allah. What it removes, as this article understands it, is a guardian in Allah's place, or any left once His care is withdrawn, not the people He sends.",
+            "bn": "তাহলে কি আয়াতটি বলছে, কারও কাছে সাহায্য খুঁজবেন না? কুরআন নিজেই ভিন্ন কথা বলে। ৮:৬২ আয়াতে আল্লাহ নবী ﷺ-কে মনে করিয়ে দেন, তিনি তাঁকে শক্তি জুগিয়েছেন নিজের সাহায্য দিয়ে এবং মুমিনদের দিয়ে। ৯:৭১ আয়াতে মুমিন পুরুষ ও মুমিন নারীরা একে অন্যের আউলিয়া, এখানে যে ওয়ালী নেই বলা হলো সেই শব্দেরই বহুবচন। 'নেই' কথাটার ভর আসলে মিন দূনিল্লাহর উপর। এ লেখার বোঝাপড়ায়, যা নাকচ হচ্ছে তা হলো আল্লাহর জায়গায় দাঁড়ানো কোনো অভিভাবক, কিংবা তিনি হাত সরিয়ে নিলেও আগলে রাখার মতো কেউ। তিনি যে মানুষদের পাঠান, তাঁদের নাকচ করা হচ্ছে না।"
+          },
+          {
+            "en": "So the verse can be lived without turning cold towards anyone. A doctor, a neighbour, a brother who lends money: accept what they bring, thank them, and remember in whose realm they were able to bring it. And if the person you counted on steps back, your affair has not lost its caretaker. When a command of Allah cuts across your plan, the question is waiting: do you not know whose kingdom this is?",
+            "bn": "তাই কারও প্রতি শীতল না হয়েও এ আয়াত নিয়ে বাঁচা যায়। ডাক্তার, প্রতিবেশী, ধার দিয়ে পাশে দাঁড়ানো ভাই: তাঁরা যা এনে দেন তা গ্রহণ করুন, কৃতজ্ঞতা জানান, আর মনে রাখুন কার রাজ্যে দাঁড়িয়ে তাঁরা তা আনতে পারলেন। আর যাঁর উপর নির্ভর করেছিলেন তিনি সরে গেলেও আপনার কাজ অভিভাবকহীন হয়ে যায়নি। আল্লাহর কোনো আদেশ যখন আপনার সাজানো পরিকল্পনা কেটে দেয়, প্রশ্নটা তখন সামনেই আছে: তুমি কি জান না এ রাজত্ব কার?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Dominion, Praised at Night",
+          "bn": "রাতের দোয়ায় একই রাজত্ব"
+        },
+        "p": [
+          {
+            "en": "None of the tafsirs read here attaches a hadith to this verse's own words; Ma'arif al-Qur'an cites one on abrogation for the pair. A general narration, not connected to the verse, carries its words into prayer. In Sahih al-Bukhari (1120), Ibn 'Abbas (RA) describes how the Prophet ﷺ praised Allah when he rose at night for tahajjud. The supplication calls Allah the qayyim of the heavens and the earth and of whoever is in them, and says that their dominion is His. Parts of its wording are quoted in the articles on 6:114 and 10:32. Qayyim is the very word at-Tabari used to explain wali.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের নিজের কথাগুলোর সঙ্গে কোনো হাদীস যুক্ত করেনি। মাআরিফুল কুরআন আয়াত দুটির জন্য একটি হাদীস আনে, তবে তা নসখ নিয়ে। সাধারণ একটি বর্ণনা অবশ্য আছে, এ আয়াতের সঙ্গে যার যোগ নেই, সেখানে এর শব্দগুলোই নামাযে উঠে আসে। সহীহ বুখারীতে (১১২০) ইবন আব্বাস (রাঃ) জানান, নবী ﷺ রাতে তাহাজ্জুদের জন্য উঠলে কীভাবে আল্লাহর প্রশংসা করতেন। সেই দোয়ায় আল্লাহকে বলা হয়েছে আসমান ও জমিন এবং তাদের ভেতরের সবার কাইয়্যিম, আর বলা হয়েছে এ সবের রাজত্ব তাঁরই। দোয়াটির কিছু কিছু অংশের শব্দ উদ্ধৃত আছে ৬:১১৪ ও ১০:৩২-এর পাতায়। কাইয়্যিম শব্দটি দিয়েই তাবারী ওয়ালীর অর্থ বুঝিয়েছিলেন।"
+          },
+          {
+            "en": "This closing link is the page's own. Al-Baqarah does not stop at the denial. Its final verse, 2:286, ends by asking for both things this verse said no other could give: anta mawlana fa-nsurna 'ala al-qawmi al-kafirin, You are our protector, so help us against the disbelieving people. Mawla shares its root with wali, and the plea for help shares its root with nasir. What was a question in 2:107 becomes a request. What better answer to alam ta'lam than to know whose the dominion is, and then to ask Him?",
+            "bn": "শেষের এই যোগটি এ পাতার নিজের। সূরা বাকারা এই 'নেই'-তে এসে থেমে যায় না। এর শেষ আয়াত ২:২৮৬ শেষ হয় সেই দুই জিনিস চেয়ে, যা আল্লাহ ছাড়া কেউ দিতে পারে না বলে এ আয়াত জানিয়েছে: আনতা মাওলানা ফানসুরনা আলাল কাওমিল কাফিরীন, তুমিই আমাদের অভিভাবক, তাই কাফির সম্প্রদায়ের বিরুদ্ধে আমাদের সাহায্য করো। মাওলা আর ওয়ালী এসেছে একই মূল থেকে, সাহায্যের আর্জি আর নাসীরও একই মূল থেকে। ২:১০৭-এ যা ছিল প্রশ্ন, সেখানে তা হয়ে যায় চাওয়া। রাজত্ব কার তা জেনে তাঁর কাছেই হাত পাতা, আলাম তা'লামের এর চেয়ে সুন্দর জবাব আর কী হতে পারে?"
+          }
+        ]
+      }
+    ]
+  },
   "2:108": {
     "sections": [
       {

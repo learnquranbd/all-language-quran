@@ -58833,6 +58833,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Check today whom you follow and what you do, while a wrong lead can still be left and a missed good can still be done.",
     "lessonBn": "কার পেছনে চলছেন আর কী করছেন, আজই যাচাই করুন। ভুল পথ ছেড়ে আসার আর ফেলে রাখা নেকি করে নেওয়ার সময় এখনো আছে।"
+  },
+  "2:107": {
+    "reflectionEn": "When something goes wrong, whose name comes to mind first? The relative with money, the friend with connections, the colleague who always knows what to do. Then this question: do you not know that the heavens and the earth are Allah's kingdom? It is put to people who already know, because knowing a thing and leaning on it are not the same. It comes after Allah speaks of replacing a ruling with something better or equal, so it touches two habits at once: arguing with His command when it changes my plans, and resting my weight on people. They may help me, and I should thank them. The realm in which they help is His. When He asks me to change, do I remember whose kingdom I live in?",
+    "reflectionBn": "কোনো বিপদ এলে আমার মনে প্রথমে কার নাম আসে? টাকাওয়ালা আত্মীয়, যোগাযোগওয়ালা বন্ধু, নাকি সেই সহকর্মী যে সব কিছুর উপায় জানে? তারপর আসে এ প্রশ্ন: তুমি কি জান না, আসমান ও জমিনের রাজত্ব আল্লাহরই? প্রশ্নটা এমন মানুষদের করা, যারা কথাটা আগে থেকেই জানে। কারণ জানা এক জিনিস, আর সেই জানার উপর ভর দেওয়া আরেক জিনিস। ঠিক আগের আয়াতে আল্লাহ এক বিধানের জায়গায় আরও ভালো বা সমান বিধান আনার কথা বলেছেন। তাই এ আয়াত একসঙ্গে দুটি অভ্যাসে হাত দেয়: তাঁর আদেশে আমার পরিকল্পনা বদলে গেলে তর্ক করা, আর মানুষের উপর ভর ছেড়ে দেওয়া। মানুষ আমাকে সাহায্য করতেই পারে, আমারও উচিত তাদের কৃতজ্ঞতা জানানো। যে রাজ্যে দাঁড়িয়ে তারা সাহায্য করে, সে রাজ্য তাঁর। তিনি যখন আমাকে বদলাতে বলেন, আমি কি মনে রাখি কার রাজ্যে আছি?",
+    "pointsEn": [
+      "Whose name comes to my mind first when trouble arrives, and how long does it take me to turn to Allah?",
+      "Which command of Allah have I been treating as a suggestion because it upsets a plan I made?",
+      "What do I know about Allah but not live by, so that I would be ashamed to be asked about it?",
+      "Through whom has Allah helped me this year, and have I thanked both Him and them?",
+      "If the person I depend on most stepped away tomorrow, how much of my sense of safety would be left?"
+    ],
+    "pointsBn": [
+      "বিপদ এলে আমার মনে প্রথমে কার নাম আসে? আর আল্লাহর দিকে ফিরতে আমার কতক্ষণ লাগে?",
+      "আল্লাহর কোন আদেশকে আমি শুধু পরামর্শের মতো ধরে নিয়েছি, কারণ সেটা মানলে আমার সাজানো পরিকল্পনা বদলাতে হয়?",
+      "আল্লাহ সম্পর্কে এমন কোন কথা আমি জানি, অথচ সেভাবে চলি না? কেউ সেটা নিয়ে প্রশ্ন করলে কি লজ্জা পাব?",
+      "এ বছর আল্লাহ কাদের হাত দিয়ে আমাকে সাহায্য করেছেন? তাঁর শুকরিয়া আর তাদের ধন্যবাদ, দুটোই কি আদায় করেছি?",
+      "যে মানুষটির উপর সবচেয়ে বেশি নির্ভর করি, সে কাল সরে গেলে আমার নিরাপত্তাবোধের কতটুকু বাকি থাকবে?"
+    ],
+    "lessonEn": "The heavens and the earth are Allah's kingdom: accept His commands even when they change your plans, rely on Him first, and see the people who help you as carriers of His help.",
+    "lessonBn": "আসমান ও জমিনের রাজত্ব আল্লাহর। তাঁর আদেশ নিজের পরিকল্পনা বদলে দিলেও মেনে নিন, সবার আগে তাঁর উপর ভরসা করুন, আর যারা আপনাকে সাহায্য করে তাদের দেখুন তাঁরই সাহায্যের বাহক হিসেবে।"
   }
 };
 
