@@ -6403,6 +6403,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:65": {
+    "sections": [
+      {
+        "h": {
+          "en": "First the Asking, Then the Unpacking",
+          "bn": "আগে অনুরোধ, পরে মালপত্র খোলা"
+        },
+        "p": [
+          {
+            "en": "The talk of 12:63 and 12:64 comes first. The sons reached home, told their father that grain would be withheld from them, asked for their brother, and heard Ya'qub (AS) answer. Only then does this verse say wa-lamma fatahu mata'ahum: and when they opened their baggage. Ma'arif al-Qur'an points out the order: the brothers had been describing the journey before they opened anything. Al-Baghawi has the same sequence. They had told Ya'qub (AS) of the king's kindness to them and urged him to send Binyamin, and then they opened the baggage.",
+            "bn": "১২:৬৩ ও ১২:৬৪ আয়াতের কথাবার্তা আগে হয়ে গেছে। ছেলেরা বাড়ি ফিরে বাবাকে জানাল, সামনে আর শস্য মিলবে না। ভাইকে সাথে দিতে বলল, আর ইয়াকুব (আঃ)-এর জবাবও শুনল। এরপরই এ আয়াত বলছে, ওয়ালাম্মা ফাতাহূ মাতাআহুম: আর যখন তারা তাদের মালপত্র খুলল। এই আগে-পরের ব্যাপারটা মাআরিফুল কুরআন ধরিয়ে দেয়। ভাইয়েরা সফরের কথা বলছিল মালপত্র খোলার আগেই। বাগাভীর বর্ণনাতেও ক্রম একই। বাদশাহ তাদের সাথে কত ভালো ব্যবহার করেছেন, সে কথা তারা ইয়াকুব (আঃ)-কে আগেই বলেছিল, বিনইয়ামীনকে পাঠাতে জোরও করেছিল। মালপত্র খুলল তার পরে।"
+          },
+          {
+            "en": "At-Tabari explains the two nouns. Mata'ahum, their baggage, is what they had carried from Egypt, from Yusuf (AS). Bida'atahum, their merchandise, is the price of the food they had received from him by measure. The Muyassar says it plainly: they opened their containers and found that the price they had paid had been given back. Ibn Kathir recalls how it got there, through the young men whom Yusuf (AS) had told to put it in their packs. That order, what the price consisted of and why it was returned are told at 12:62.",
+            "bn": "দুটি শব্দের অর্থ তাবারী খুলে বলেন। মাতাআহুম, তাদের মালপত্র: মিসর থেকে, ইউসুফ (আঃ)-এর কাছ থেকে যা তারা বয়ে এনেছিল। বিদাআতাহুম, তাদের পণ্য: তাঁর কাছ থেকে মেপে নেওয়া খাদ্যের দাম। মুয়াসসার সোজা কথায় বলে, তারা নিজেদের পাত্রগুলো খুলে দেখল, যে দাম দিয়েছিল তা ফেরত এসেছে। দামটা সেখানে গেল কীভাবে, ইবন কাসীর তা মনে করিয়ে দেন: ইউসুফ (আঃ) তাঁর যুবক কর্মচারীদের বলেছিলেন সেটা তাদের মালপত্রে রেখে দিতে। সেই নির্দেশ, দামটা কী দিয়ে দেওয়া হয়েছিল আর কেন ফেরানো হলো, এসব কথা আছে ১২:৬২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Returned to Us, They Said",
+          "bn": "তারা বলল, আমাদেরই ফেরত দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Ruddat ilayhim, it had been returned to them, says the verse, and a few words later the brothers say it themselves: ruddat ilayna, returned to us. Ma'arif al-Qur'an stops on their choice of words. Seeing their whole payment inside the baggage, they realised that this was no mistake and that it had been given back to them, and so they said returned to us. As-Sa'di reads the verse the same way: it is evidence they knew it had been sent back on purpose, and that he meant them to own it.",
+            "bn": "আয়াত বলছে রুদ্দাত ইলাইহিম, তাদের কাছে তা ফিরিয়ে দেওয়া হয়েছে। কয়েক শব্দ পরে ভাইয়েরা নিজেরাই বলে রুদ্দাত ইলাইনা, আমাদের কাছে ফিরিয়ে দেওয়া হয়েছে। তাদের এই শব্দ বাছাইয়ের দিকে মাআরিফুল কুরআন নজর দেয়। পুরো দামটাই মালপত্রের ভেতর দেখে তারা বুঝল, এ ভুল করে হয়নি, তাদের জিনিস তাদেরই ফেরত দেওয়া হয়েছে। তাই মুখে এল, আমাদের ফিরিয়ে দেওয়া হয়েছে। সা'দীও আয়াতটি এভাবেই পড়েন। তাঁর মতে এ থেকে প্রমাণ মেলে, তারা জানত দামটা ইচ্ছা করেই ফেরানো হয়েছে, আর যিনি ফিরিয়েছেন তিনি চেয়েছেন তারাই এর মালিক হোক।"
+          },
+          {
+            "en": "As-Sa'di writes the name Yusuf (AS) there, because his reader knows it. The brothers do not: 12:58 has already said that they did not recognise him. The Muyassar words their sentence with his title instead: this is the price of our goods, which the 'Aziz has returned to us. In the verse itself no giver is named, either time. They can see that someone has been generous to them, and they can tell their father so, without knowing whose generosity it was.",
+            "bn": "সা'দী সেখানে ইউসুফ (আঃ)-এর নাম লেখেন, কারণ তাঁর পাঠক নামটা জানে। ভাইয়েরা জানে না। ১২:৫৮ আয়াত আগেই বলেছে, তারা তাঁকে চিনতে পারেনি। মুয়াসসার তাদের মুখে নামের জায়গায় পদবি বসায়: এ তো আমাদের পণ্যের দাম, আযীয তা আমাদের ফিরিয়ে দিয়েছেন। খোদ আয়াতে দুবারের একবারও দাতার উল্লেখ নেই। কেউ একজন তাদের প্রতি উদার হয়েছেন, এটুকু তারা দেখতে পাচ্ছে, বাবাকে বলতেও পারছে। সেই উদার মানুষটি কে, তা তারা জানে না।"
+          },
+          {
+            "en": "In 12:62 the goods were put back with two hopes, that the brothers would recognise them at home and that they would return. Both begin to come true here. They know the payment as theirs, and in the same speech they are planning the next journey. What they then did with it this verse does not say; the report that they carried it back to Egypt is told at 12:73.",
+            "bn": "১২:৬২ আয়াতে দাম ফিরিয়ে রাখার পেছনে আশা ছিল দুটি: বাড়ি গিয়ে ভাইয়েরা তা চিনবে, আর তারা আবার আসবে। দুটোই এখানে ফলতে শুরু করেছে। দামটা যে তাদেরই, তারা চিনেছে। আর সেই একই কথার ভেতরে পরের সফরের পরিকল্পনাও করছে। এরপর দামটা নিয়ে তারা কী করল, এ আয়াত তা বলে না। তারা সেটা মিসরে ফেরত নিয়ে গিয়েছিল বলে যে বর্ণনা, তা আছে ১২:৭৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ma Nabghi, Heard as a Question",
+          "bn": "মা নাবগী যখন প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi begins by saying that nothing in the meaning of this verse is difficult, and then records two ways of hearing two of its words, ma nabghi. The first takes ma as a question: what do we seek? At-Tabari explains that ma is then a question word and the object of nabghi, and says that Qatada took it this way: what do we seek beyond this, when our goods have been returned to us and the measure has been given to us in full?",
+            "bn": "কুরতুবী শুরুতেই বলেন, এ আয়াতের অর্থে কঠিন কিছু নেই। তারপর এর দুটি শব্দ, মা নাবগী, শোনার দুটি ধরন তিনি লিখে রাখেন। প্রথম ধরনে মা প্রশ্নের শব্দ: আমরা কী চাই? তাবারী বুঝিয়ে দেন, তখন মা প্রশ্নবোধক আর নাবগী ক্রিয়ার কর্ম। তিনি জানান, কাতাদা কথাটা এভাবেই বুঝতেন: এরপর আমরা আর কী চাইব? আমাদের পণ্য তো আমাদের ফিরিয়ে দেওয়া হয়েছে, মাপও দেওয়া হয়েছে পুরোপুরি।"
+          },
+          {
+            "en": "Ibn Kathir repeats Qatada's words, and the Muyassar has them ask what more than this they could want. As-Sa'di turns it into a question about character. What could we ask for after this beautiful honour, when he gave us full measure and returned our goods in a fine way that holds sincerity and noble character? What strikes them is the manner of the gift as well as its amount.",
+            "bn": "ইবন কাসীর কাতাদার কথাটাই আবার বলেন। মুয়াসসারের ভাষায় তারা জানতে চায়, এর চেয়ে বেশি আর কী চাইব? সা'দীর হাতে প্রশ্নটা হয়ে ওঠে চরিত্রের কথা। এমন সুন্দর সম্মানের পর আমরা আর কী চাইতে পারি? তিনি আমাদের মাপ পুরো দিয়েছেন, আবার আমাদের পণ্যও ফিরিয়ে দিয়েছেন সুন্দরভাবে, যার মধ্যে আছে ইখলাস আর উন্নত চরিত্র। কতটা দেওয়া হলো শুধু তা নয়, কীভাবে দেওয়া হলো সেটাও তাদের মনে দাগ কেটেছে।"
+          },
+          {
+            "en": "Al-Baghawi hears something slightly different. Until now their father had only their word for the king's kindness. So al-Baghawi has them say: what is there to seek by talking, when here, before the eye, are the kindness and the honour? He gave us full measure and returned the price to us. On this reading the open baggage is their evidence, and it says more than any description they could give.",
+            "bn": "বাগাভীর কানে কথাটা একটু অন্যরকম বাজে। বাদশাহর ভালো ব্যবহারের প্রমাণ বলতে এতক্ষণ বাবার কাছে ছিল শুধু ছেলেদের মুখের কথা। বাগাভী তাই তাদের দিয়ে বলান: কথা দিয়ে আর কী চাইব, দয়া আর সম্মান তো এই চোখের সামনেই! তিনি আমাদের মাপ পুরো দিয়েছেন, দামটাও ফিরিয়ে দিয়েছেন। এভাবে পড়লে খোলা মালপত্রই তাদের প্রমাণ। মুখের যেকোনো বর্ণনার চেয়ে তা বেশি কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or: We Want Nothing From You",
+          "bn": "কিংবা: আপনার কাছে কিছু চাই না"
+        },
+        "p": [
+          {
+            "en": "The second way takes ma as a denial: we do not seek. Al-Qurtubi relates it with qila, it was said, and completes the sense: we want no dirhams from you and no goods; this merchandise of ours, which has been returned to us, is enough for us. Ma'arif al-Qur'an allows the same as another possible sense. Now that they have the price of the grain with them, they want nothing from their father, only that he send their brother with them.",
+            "bn": "দ্বিতীয় ধরনে মা মানে 'না': আমরা চাই না। কুরতুবী এটি আনেন কীলা, অর্থাৎ 'বলা হয়েছে' শব্দে, আর অর্থটা পুরো করে দেন: আপনার কাছে আমরা দিরহাম চাই না, পণ্যও চাই না। আমাদের যে পণ্য ফেরত এসেছে, তা-ই আমাদের জন্য যথেষ্ট। মাআরিফুল কুরআনও এটিকে আরেকটি সম্ভাব্য অর্থ হিসেবে জায়গা দেয়। শস্যের দাম এখন তাদের হাতেই আছে। বাবার কাছে তাদের আর কিছু চাওয়ার নেই, তিনি শুধু ভাইকে সাথে দিন।"
+          },
+          {
+            "en": "So the same returned goods can be pointed in two directions. As a question, the words look back to how well the brothers were treated. As a denial, they look ahead to a second journey already paid for. The other commentaries read here give only the question; al-Qurtubi and Ma'arif al-Qur'an set the denial beside it without ruling it out. The next words, this is our merchandise returned to us, can serve as the reason for either, and the choice is left open here.",
+            "bn": "ফেরত আসা একই পণ্য তাই দুই দিকে ইশারা করতে পারে। প্রশ্ন ধরলে কথাটা পেছনে তাকায়: তাদের সাথে কত ভালো ব্যবহার করা হয়েছে। 'না' ধরলে তাকায় সামনে: পরের সফরের খরচ তো জোগাড় হয়েই আছে। এখানে পড়া অন্য তাফসীরগুলোতে শুধু প্রশ্নটাই আছে। কুরতুবী আর মাআরিফুল কুরআন পাশে 'না' অর্থটাও রাখে, বাতিল করে না। পরের কথাটা, এই তো আমাদের পণ্য আমাদের ফিরিয়ে দেওয়া হয়েছে, দুই অর্থেরই কারণ হতে পারে। কোনটি ঠিক, সে ফয়সালা এখানে করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Easing a Father's Heart",
+          "bn": "বাবার মন শান্ত করতে"
+        },
+        "p": [
+          {
+            "en": "Why say this to him at all? At-Tabari gives the motive in a phrase: they were setting his heart at ease with what had been done for them when their goods were returned. Al-Qurtubi and al-Baghawi use nearly the same words. As-Sa'di names a further aim, to make him willing to send their brother with them. The Muyassar joins these aims: so be at ease about our brother, and send him with us. Ma'arif al-Qur'an adds their reasoning, that such treatment showed the 'Aziz to be kind, so they should have no apprehensions.",
+            "bn": "বাবাকে এ কথা বলা কেন? তাবারী উদ্দেশ্যটা অল্প কথায় বলেন: পণ্য ফিরিয়ে দিয়ে তাদের সাথে যে ভালো আচরণ করা হয়েছে, তা জানিয়ে তারা বাবার মন শান্ত করতে চাইছিল। কুরতুবী আর বাগাভীর শব্দও প্রায় একই। সা'দী আরও একটা লক্ষ্যের কথা বলেন: ভাইকে সাথে পাঠাতে বাবাকে আগ্রহী করা। মুয়াসসার দুটোকে এক করে দেয়: তাই আমাদের ভাইকে নিয়ে নিশ্চিন্ত থাকুন, আর তাকে আমাদের সাথে পাঠান। মাআরিফুল কুরআন তাদের যুক্তিটা জুড়ে দেয়: এমন ব্যবহারই বলে দেয় আযীয দয়ালু মানুষ, তাই ভয়ের কিছু থাকার কথা নয়।"
+          },
+          {
+            "en": "Ya'qub (AS) is not blamed for needing to be reassured. He had already been parted from Yusuf (AS), and 12:64 gives his words about that and about where he placed his trust. His reply to this new plea comes in 12:66, where he asks for a solemn pledge by Allah before he will send the boy. The verse leaves a careful father and hopeful sons facing each other, and none of the commentaries read here finds fault with either of them for it.",
+            "bn": "ইয়াকুব (আঃ)-এর যে আশ্বাসের দরকার হলো, তাতে তাঁর কোনো দোষ নেই। ইউসুফ (আঃ)-এর সাথে তাঁর বিচ্ছেদ আগেই ঘটে গেছে। সে নিয়ে তাঁর কথা, আর তিনি কার উপর ভরসা রাখলেন, দুটোই আছে ১২:৬৪ আয়াতে। এই নতুন অনুরোধের জবাব আসে ১২:৬৬ আয়াতে। সেখানে ছেলেকে পাঠানোর আগে তিনি আল্লাহর নামে পাকা অঙ্গীকার চান। এ আয়াতে মুখোমুখি দাঁড়িয়ে আছেন এক সাবধানী বাবা আর আশায় থাকা কয়েকজন ছেলে। এর জন্য দুই পক্ষের কাউকেই এখানে পড়া কোনো তাফসীর দোষ দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Namir: Bringing Food Home",
+          "bn": "নামীরু: ঘরে খাবার আনা"
+        },
+        "p": [
+          {
+            "en": "Wa-namiru ahlana: and we will bring provisions to our family. Al-Baghawi explains it as buying food for them and carrying it to them, and says mara ahlahu is used of a man who brings his family food from a town. At-Tabari gives the same verb and the sense, we seek food for our family and buy it for them. Both he and al-Qurtubi quote a poet they do not name, addressing someone sent on such an errand: I sent you for provisions and you stayed a year; when will your help reach those you are to help? (our translation)",
+            "bn": "ওয়া নামীরু আহলানা: আর আমরা আমাদের পরিবারের জন্য খাবার আনব। বাগাভী এর অর্থ করেন, তাদের জন্য খাদ্য কিনে তাদের কাছে বয়ে নিয়ে যাওয়া। তিনি জানান, কেউ কোনো শহর থেকে পরিবারের জন্য খাবার আনলে বলা হয় মারা আহলাহূ। তাবারীও একই ক্রিয়া দেখিয়ে অর্থ দেন: আমরা পরিবারের জন্য খাদ্য খুঁজব, তাদের জন্য তা কিনব। তাবারী আর কুরতুবী দুজনেই এক কবির চরণ আনেন, নাম বলেন না। এমন কাজেই পাঠানো একজনকে কবি বলছেন: তোমাকে খাবার আনতে পাঠালাম, আর তুমি রয়ে গেলে এক বছর। যাদের সাহায্য করবে, তাদের কাছে তোমার সাহায্য পৌঁছাবে কবে? (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The line is a complaint from someone left waiting, and there is a waiting household behind this verse too. As-Sa'di has the brothers explain that if their brother goes with them he becomes a reason for their being given grain, and so they can bring their family the food they cannot do without. Ma'arif al-Qur'an adds that what they had brought from this trip was much less than their needs and likely to be used up soon. Whatever else the story tells of these men, here they are thinking of the people they must feed.",
+            "bn": "চরণটি অপেক্ষায় বসে থাকা কারও অনুযোগ। এ আয়াতের পেছনেও অপেক্ষায় আছে গোটা এক পরিবার। সা'দীর ব্যাখ্যায় ভাইয়েরা বলছে, ভাইকে নিয়ে গেলে তার কারণেই আমরা শস্য পাব। তখন পরিবারের জন্য সেই খাবার আনতে পারব, যা ছাড়া তাদের চলছেই না। মাআরিফুল কুরআন যোগ করে, এ সফরে যা এনেছে তা দরকারের তুলনায় অনেক কম, ফুরিয়েও যাবে তাড়াতাড়ি। এ মানুষগুলোর ব্যাপারে কাহিনি আর যা-ই বলুক, এখানে তারা ভাবছে সেই মানুষদের কথা, যাদের মুখে খাবার তুলে দেওয়া তাদের দায়িত্ব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Brother, and One Load More",
+          "bn": "ভাই, আর বাড়তি এক বোঝাই"
+        },
+        "p": [
+          {
+            "en": "Between the food and the extra grain stands a promise: wa-nahfazu akhana, and we will guard our brother. Al-Baghawi completes it for the father's sake: Binyamin, from whatever you fear for him. The same promise had been made about Yusuf (AS) in 12:12, and it was made for this brother in 12:63. The father's memory of it is the subject of 12:64, and how far they were able to keep it this time is told at 12:81.",
+            "bn": "খাবার আর বাড়তি শস্য, এ দুয়ের মাঝখানে আছে এক প্রতিশ্রুতি: ওয়া নাহফাযু আখানা, আর আমরা আমাদের ভাইয়ের হেফাজত করব। বাবার কথা ভেবে বাগাভী বাক্যটা পুরো করেন: বিনইয়ামীনকে, তার ব্যাপারে আপনি যা কিছুর ভয় করেন তা থেকে। একই প্রতিশ্রুতি ১২:১২ আয়াতে দেওয়া হয়েছিল ইউসুফ (আঃ)-এর ব্যাপারে, আর ১২:৬৩ আয়াতে এই ভাইয়ের ব্যাপারে। বাবার মনে তার যে স্মৃতি, তা নিয়েই ১২:৬৪। এবার তারা কথাটা কতদূর রাখতে পারল, তা আছে ১২:৮১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Wa-nazdadu kayla ba'irin: and we will have a camel's load more. The reasoning is simple. Each man was given one camel-load, a rule described at 12:58, so one more brother meant one more load. In at-Tabari, Ibn Jurayj has them say exactly this, and al-Qurtubi says it is a camel's load for Binyamin. Mujahid took ba'ir here to mean a donkey, a usage explained at 12:72; al-Baghawi relates his view and judges the well-known camel sounder.",
+            "bn": "ওয়া নাযদাদু কাইলা বাঈর: আর আমরা বাড়তি পাব এক উট-বোঝাই। হিসাবটা সোজা। একজন মানুষ পেত এক উট-বোঝাই শস্য, নিয়মটার কথা আছে ১২:৫৮ আয়াতের আলোচনায়। তাই আরেক ভাই গেলে আরেক বোঝাই। তাবারীর কিতাবে ইবন জুরাইজ ঠিক এ কথাই তাদের মুখে দেন। কুরতুবী বলেন, এ হলো বিনইয়ামীনের জন্য এক উট-বোঝাই। মুজাহিদ এখানে বাঈর বলতে গাধা বুঝেছেন, সে ব্যবহারের ব্যাখ্যা আছে ১২:৭২ আয়াতের আলোচনায়। বাগাভী তাঁর মত উল্লেখ করে বলেন, চেনা উট অর্থটাই বেশি সঠিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Easy, but for Whom?",
+          "bn": "সহজ, তবে কার জন্য?"
+        },
+        "p": [
+          {
+            "en": "The speech ends with dhalika kaylun yasir: that is a yasir measure. Three of the commentaries read here explain yasir as easy, but they do not all say for whom. At-Tabari says only that it is a yasir load, and goes no further. The Muyassar takes it as easy for the giver: the 'Aziz measures out a camel-load to every man, and that is a light matter for him. Al-Baghawi's comment has the words no cost in it and no hardship, without saying whose.",
+            "bn": "কথার শেষে আছে যালিকা কাইলুন ইয়াসীর: ওই মাপ ইয়াসীর। এখানে পড়া তাফসীরগুলোর তিনটি ইয়াসীর শব্দের ব্যাখ্যা করে সহজ বলে, তবে কার জন্য সহজ, তা সবাই বলে না। তাবারী শুধু বলেন, এ এক ইয়াসীর বোঝাই, এর বেশি এগোন না। মুয়াসসারের মতে সহজ হলো দাতার জন্য: আযীয প্রত্যেককে এক উট-বোঝাই মেপে দেন, এ তাঁর কাছে হালকা ব্যাপার। বাগাভীর তাফসীরে আছে, এতে কোনো খরচ নেই, কষ্টও নেই। কার জন্য, তা বলা নেই।"
+          },
+          {
+            "en": "As-Sa'di turns the phrase towards the father: it is easy, and no harm will reach you, for the time will not be long and the benefit has become clear. Ibn Kathir's Arabic treats the phrase as a finishing touch that completes and adorns the speech, and the published English of his work says they spoke this way to make their case more appealing. So the ease may be the giver's, or it may be the waiting father's, or the words may simply round off the plea. Each view stands here under its own name.",
+            "bn": "সা'দী কথাটা ফেরান বাবার দিকে: এ সহজ, এতে আপনার কোনো ক্ষতি হবে না। কারণ সময় বেশি লাগবে না, আর উপকারটা তো পরিষ্কার হয়েই গেছে। ইবন কাসীরের আরবি তাফসীর একে ধরে কথার শেষ অলংকার হিসেবে, যা বক্তব্যকে পূর্ণ আর সুন্দর করে। তাঁর তাফসীরের প্রকাশিত ইংরেজি অনুবাদ বলে, নিজেদের আবেদনটা আরও আকর্ষণীয় করতেই তারা এভাবে বলেছিল। সহজ তাহলে দাতার জন্য হতে পারে, অপেক্ষায় থাকা বাবার জন্যও হতে পারে, কিংবা কথাটা শুধু আবেদনের সুন্দর সমাপ্তি। প্রতিটি মত এখানে যাঁর যাঁর নামেই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counting What Was Already Given",
+          "bn": "যা পাওয়া হয়ে গেছে তার হিসাব"
+        },
+        "p": [
+          {
+            "en": "This verse describes a few brothers in a single story, speaking to their own father about grain, a returned payment and a journey. It is no portrait of brothers in general, and it licenses nothing against any living person, family or community. Their earlier wrong is not denied, and in 12:97 they will admit it themselves; here they are men with a family to feed and a fair request to make. None of the commentaries read here attaches a hadith to the verse.",
+            "bn": "এ আয়াতে আছে এক কাহিনির কয়েকজন ভাই। তারা নিজেদের বাবার সাথে কথা বলছে শস্য, ফেরত আসা দাম আর সামনের সফর নিয়ে। ভাই মানেই এমন, এ কথা আয়াতটি বলে না। কোনো জীবিত মানুষ, পরিবার বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এতে নেই। তাদের আগের অন্যায় অস্বীকার করা হচ্ছে না, ১২:৯৭ আয়াতে তারা নিজেরাই তা মেনে নেবে। এখানে তারা এমন মানুষ, যাদের পরিবারকে খাওয়াতে হবে আর যাদের অনুরোধটা ন্যায্য। এখানে পড়া কোনো তাফসীর এ আয়াতের সাথে কোনো হাদিস যুক্ত করে না।"
+          },
+          {
+            "en": "A reader can take two habits from it. The first is to say what has already been given before asking for more; ma nabghi, heard as a question, does exactly that. The second is for anyone who must ask a worried person for something hard to give. The brothers do not call their father's fear foolish. They show him what is in the baggage, name the people the journey will feed, and promise to guard the son he fears for.",
+            "bn": "পাঠক এখান থেকে দুটি অভ্যাস নিতে পারেন। প্রথমটা হলো, আরও চাওয়ার আগে যা পাওয়া হয়ে গেছে তার কথা বলা। মা নাবগী প্রশ্ন হিসেবে শুনলে ঠিক সে কাজটাই করে। দ্বিতীয়টা তাঁর জন্য, যাঁকে কোনো উদ্বিগ্ন মানুষের কাছে এমন কিছু চাইতে হয়, যা দেওয়া তার পক্ষে কঠিন। ভাইয়েরা বাবার ভয়কে বোকামি বলে না। মালপত্রে কী আছে তা দেখায়, এ সফরে কারা খেতে পাবে তা বলে। আর যাকে নিয়ে বাবার ভয়, তার হেফাজতের কথা দেয়।"
+          },
+          {
+            "en": "There is a limit in it too. An open bag can show that a giver was kind, but not how the next journey will end, and theirs did not go as they planned. Ya'qub (AS) had already said where safety rests: Allah is the best guardian (12:64). A good sign can be welcomed with thanks and acted on, while the outcome is left with Him. The kindness in those bags was real, and it came from someone nearer to them than they knew.",
+            "bn": "এর একটা সীমাও আছে। খোলা মালপত্র দেখাতে পারে দাতা দয়ালু ছিলেন, কিন্তু পরের সফর কোথায় গিয়ে শেষ হবে তা দেখাতে পারে না। তাদের সফরও পরিকল্পনামতো চলেনি। নিরাপত্তা কার হাতে, ইয়াকুব (আঃ) তা আগেই বলে দিয়েছিলেন: আল্লাহই সর্বোত্তম রক্ষক (১২:৬৪)। ভালো লক্ষণ দেখলে শোকর করে তাকে স্বাগত জানানো যায়, সে অনুযায়ী কাজও করা যায়। ফল থাকে আল্লাহর হাতে। ওই মালপত্রের ভেতরের দয়াটা ছিল খাঁটি, আর তা এসেছিল এমন একজনের কাছ থেকে, যিনি তাদের ধারণার চেয়েও অনেক কাছের মানুষ।"
+          }
+        ]
+      }
+    ]
+  },
   "12:67": {
     "sections": [
       {

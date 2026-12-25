@@ -66047,6 +66047,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Nothing distracts Allah from you, and the delay you enjoy is time given to put things right. Settle your accounts now, and trust that no good deed will be passed over.",
     "lessonBn": "কোনো কিছুই আল্লাহকে আপনার দিক থেকে ব্যস্ত রাখে না। যে অবকাশ পাচ্ছেন, তা নিজেকে শুধরে নেওয়ার সময়। তাই হিসাব এখনই মিটিয়ে নিন, আর ভরসা রাখুন, কোনো ভালো কাজ বাদ পড়বে না।"
+  },
+  "12:65": {
+    "reflectionEn": "They open the baggage at home and find their payment lying with the grain. Someone in Egypt gave them food and then gave back what it cost. They turn to their father: what more could we want? The sons have a request to make, and it is a hard one for Ya'qub (AS): send our brother with us next time. They begin with the kindness they have received, show it to him, and name the people the journey will feed. I often do the reverse. I bring my list of wants and leave out what has already been put in my hands. And when I ask a worried person to trust me, do I show them something real, or only grow impatient with their fear?",
+    "reflectionBn": "বাড়িতে মালপত্র খুলে তারা দেখে, শস্যের সাথে তাদের দেওয়া দামটাও পড়ে আছে। মিসরের কেউ একজন তাদের খাবার দিয়েছেন, আবার খাবারের দামও ফিরিয়ে দিয়েছেন। তারা বাবাকে ডেকে বলে, আমরা আর কী চাই! ছেলেদের একটা অনুরোধ আছে, আর ইয়াকুব (আঃ)-এর জন্য তা কঠিন: পরের বার ভাইকে আমাদের সাথে পাঠান। তারা কথা শুরু করে যে দয়া পেয়েছে তা দিয়ে, বাবাকে তা দেখায়, এ সফরে কারা খেতে পাবে সে কথাও বলে। আমি প্রায়ই উল্টোটা করি। কী কী চাই তার তালিকা নিয়ে হাজির হই, হাতে যা আগেই এসে গেছে তার কথা তুলি না। আর কোনো উদ্বিগ্ন মানুষকে যখন বলি আমার উপর ভরসা রাখুন, তাকে কি সত্যিকারের কিছু দেখাই, নাকি তার ভয় দেখে শুধু অধৈর্য হই?",
+    "pointsEn": [
+      "What good has reached me lately that I did not expect, and have I said so aloud to anyone?",
+      "Before my next request, to a parent, an employer or Allah, can I first name what I have already been given?",
+      "Whose worry do I treat as an obstacle, when I know the loss it comes from?",
+      "When something comes back to me that I had already given up, do I stop to ask whose kindness is behind it?",
+      "Who depends on what I bring home, and do I carry that as a duty or remind them of it as a favour?"
+    ],
+    "pointsBn": [
+      "ইদানীং এমন কোন ভালো জিনিস পেয়েছি যা আশা করিনি? কাউকে কি মুখ ফুটে সে কথা বলেছি?",
+      "মা-বাবা, অফিসের কর্তা কিংবা আল্লাহ, যাঁর কাছেই এবার কিছু চাই, তার আগে কি বলতে পারি কী কী পাওয়া হয়ে গেছে?",
+      "কার দুশ্চিন্তাকে আমি পথের বাধা ভাবি, অথচ জানি কোন হারানোর ব্যথা থেকে তা আসে?",
+      "যা ছেড়েই দিয়েছিলাম তা যখন ফিরে আসে, আমি কি একটু থেমে ভাবি এর পেছনে কার দয়া আছে?",
+      "আমি ঘরে যা আনি তার উপর কারা নির্ভর করে? সেটা কি দায়িত্ব মনে করে বই, নাকি অনুগ্রহ বলে মনে করিয়ে দিই?"
+    ],
+    "lessonEn": "Before you ask for more, say what you have already been given; and when you ask a worried person to trust you, show them good reason and be patient with their fear.",
+    "lessonBn": "আরও চাওয়ার আগে যা পেয়েছেন তার কথা বলুন, আর উদ্বিগ্ন কাউকে ভরসা রাখতে বললে তাকে ভরসার কারণ দেখান, তার ভয়ের সাথে ধৈর্য ধরুন।"
   }
 };
 
