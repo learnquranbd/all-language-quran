@@ -67427,6 +67427,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A reminder can pass through open ears and leave nothing behind; when it reaches you, put the play aside for a moment and ask what it is calling you to.",
     "lessonBn": "খোলা কান দিয়েও উপদেশ ঢুকে কোনো ছাপ না রেখে বেরিয়ে যেতে পারে; তা যখন আপনার কাছে পৌঁছায়, খেলাটা একটু থামান, আর ভাবুন সে আপনাকে কোন দিকে ডাকছে।"
+  },
+  "16:13": {
+    "reflectionEn": "Look along a market stall: green beans, yellow lemons, dark dates, grey salt, a brown hen in a basket. Each has its own colour, its own shape and its own use, and the person selling them painted none of it. This verse says that whatever Allah spread on the earth, in all its colours, He created for you. It asks for no long argument. The sign lies in the open, and it reaches people who take heed, who let a thing they see wake up something they already know. I know who made these. So how often do I buy, cook and eat without once remembering it? Today one ordinary colour can bring that knowledge back, and thanks can follow it home.",
+    "reflectionBn": "বাজারের একটা দোকানের দিকে তাকান। সবুজ শিম, হলুদ লেবু, কালচে খেজুর, ধূসর লবণ, ঝুড়িতে একটা বাদামি মুরগি। প্রতিটির রং আলাদা, গড়ন আলাদা, কাজও আলাদা। যিনি বিক্রি করছেন, এর একটা রংও তাঁর দেওয়া নয়। আয়াতটি বলছে, পৃথিবীতে আল্লাহ যা কিছু নানা রঙে ছড়িয়ে দিয়েছেন, তা তিনি সৃষ্টি করেছেন আপনার জন্য। এখানে লম্বা যুক্তির দরকার নেই। নিদর্শন চোখের সামনেই আছে। তা পৌঁছায় তাদের কাছে যারা উপদেশ নেয়, যাদের দেখা জিনিস ভেতরের জানা কথাকে জাগিয়ে দেয়। এসব কে বানিয়েছেন, তা তো আমি জানি। তাহলে কতবার কিনি, রাঁধি আর খাই, অথচ একবারও মনে পড়ে না? আজ সাধারণ একটা রংই সেই জানা কথা ফিরিয়ে আনতে পারে, আর তার পেছনে পেছনে আসতে পারে শোকর।",
+    "pointsEn": [
+      "Which colour did I see today that I could have thanked Allah for, and walked past?",
+      "What do I already know about my Lord that my daily routine makes me forget?",
+      "Do I notice the things around me only when they run out or break?",
+      "When something in creation frightens or harms me, do I turn for safety to the One who made it?",
+      "What one thing on my table can I name with its colour, its shape and its use before I eat it?"
+    ],
+    "pointsBn": [
+      "আজ এমন কোন রং চোখে পড়েছে, যার জন্য আল্লাহর শোকর করতে পারতাম, অথচ পাশ কাটিয়ে চলে গেছি?",
+      "আমার রব সম্পর্কে কোন জানা কথাটা রোজকার ব্যস্ততা আমাকে ভুলিয়ে দেয়?",
+      "চারপাশের জিনিসগুলো কি আমার নজরে আসে শুধু তখনই, যখন তা ফুরিয়ে যায় বা নষ্ট হয়?",
+      "সৃষ্টির কোনো কিছু যখন আমাকে ভয় দেখায় বা কষ্ট দেয়, আমি কি নিরাপত্তার জন্য তার স্রষ্টার দিকে ফিরি?",
+      "খাওয়ার আগে দস্তরখানের কোন একটা জিনিসের রং, গড়ন আর উপকার আমি নাম ধরে বলতে পারি?"
+    ],
+    "lessonEn": "Let the colours, shapes and uses of ordinary things remind you of what you already know about their Maker, and thank Him for them, one blessing after another.",
+    "lessonBn": "সাধারণ জিনিসের রং, গড়ন আর উপকার দেখে তাদের স্রষ্টার জানা কথাগুলো মনে ফিরিয়ে আনুন, আর একটার পর একটা নিয়ামতের জন্য তাঁর শোকর করুন।"
   }
 };
 

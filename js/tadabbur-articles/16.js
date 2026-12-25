@@ -1387,6 +1387,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Clause Waiting for Its Verb",
+          "bn": "ক্রিয়ার অপেক্ষায় থাকা বাক্য"
+        },
+        "p": [
+          {
+            "en": "Wa ma dhara'a lakum fi al-ardi mukhtalifan alwanuh: and what He created for you on the earth, its colours differing. Taken alone, the clause hangs in the air. It names something and does not say what was done with it. Al-Qurtubi, al-Baghawi and al-Muyassar all complete it with the verb that opened the verse before: and He subjected what He created for you on the earth. The count of 16:12 is still running, then. After the night and the day, the sun and the moon, one more object is added to the same gift.",
+            "bn": "ওয়া মা যারাআ লাকুম ফিল আরদি মুখতালিফান আলওয়ানুহ: আর পৃথিবীতে তোমাদের জন্য তিনি যা সৃষ্টি করেছেন, যার রং নানা রকম। আলাদা করে পড়লে কথাটা ঝুলে থাকে। একটা জিনিসের নাম আসে, কিন্তু তাকে নিয়ে কী করা হলো তা বলা হয় না। কুরতুবী, বাগাভী আর মুয়াসসার সবাই আগের আয়াতের শুরুর ক্রিয়াটি এনে কথাটা পূর্ণ করেন: পৃথিবীতে তোমাদের জন্য যা সৃষ্টি করেছেন, তাও তিনি অধীন করে দিয়েছেন। তার মানে ১৬:১২ আয়াতের গোনা এখনো চলছে। রাত ও দিন, সূর্য ও চাঁদের পর একই দানের তালিকায় যোগ হলো আরেকটি জিনিস।"
+          },
+          {
+            "en": "At-Tabari completes it the same way and then argues the point from a single ending. Mukhtalifan, differing, stands in the accusative. To him this shows that the word describes the state these things are in, while the statement itself is already complete without it. Had a new sentence begun at wa ma dhara'a, he says, the word could only have been nominative, since it would then have been the very thing the sentence had to say. Al-Qurtubi and al-Baghawi also call it a description of state, without the longer argument.",
+            "bn": "তাবারীও একইভাবে কথাটা পূর্ণ করেন, তারপর একটিমাত্র শব্দের শেষ দেখিয়ে তার পক্ষে যুক্তি দেন। মুখতালিফান, অর্থাৎ নানা রকম, এসেছে নসব অবস্থায়। তাঁর কাছে এতে বোঝা যায়, শব্দটি জিনিসগুলোর হাল বা অবস্থা জানাচ্ছে, আর মূল বক্তব্য একে ছাড়াই পূর্ণ। তিনি বলেন, ওয়া মা যারাআ থেকে যদি নতুন বাক্য শুরু হতো, তবে শব্দটিতে রফা ছাড়া আর কিছু হতে পারত না। কারণ তখন এটিই হতো সেই বাক্যের আসল খবর। কুরতুবী আর বাগাভীও শব্দটিকে হাল বলেন, তবে এত লম্বা যুক্তিতে যান না।"
+          },
+          {
+            "en": "What hangs on that ending can be put simply, in this page's own words. If the clause were a fresh sentence, it would inform us that the things of the earth come in many colours. As at-Tabari reads it, it tells us that they have been placed at our service, many-coloured as they are. The Qur'an says as much elsewhere with the verb written out: anna Allaha sakhkhara lakum ma fi al-ard, that Allah has subjected to you what is on the earth (22:65). What that subjection means is told in the reflection on 16:12.",
+            "bn": "শব্দের ওই শেষটুকুর উপর কী নির্ভর করছে, তা এ লেখার নিজের ভাষায় সহজ করে বলা যায়। কথাটা নতুন বাক্য হলে আমরা শুধু এই খবর পেতাম যে পৃথিবীর জিনিস নানা রঙের। তাবারীর পাঠে আমরা জানছি, নানা রঙের এই জিনিসগুলো আমাদের কাজে লাগিয়ে দেওয়া হয়েছে। কুরআন অন্য জায়গায় ক্রিয়াটি উল্লেখ করেই এ কথা বলে: আন্নাল্লাহা সাখখারা লাকুম মা ফিল আরদ, পৃথিবীতে যা আছে আল্লাহ তা তোমাদের অধীন করে দিয়েছেন (২২:৬৫)। এই অধীন করার অর্থ কী, তা ১৬:১২ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verb Behind Offspring",
+          "bn": "বংশধর শব্দের উৎস যে ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "The verb inside the clause is dhara'a. At-Tabari and al-Baghawi explain it with the plain word khalaqa, He created, and at-Tabari passes on the same gloss from Qatadah. Al-Qurtubi agrees and gives its forms: dhara'a Allahu al-khalq, Allah created the creatures, and He is dhari', the One who creates them. As-Sa'di sets a second verb beside it: what Allah dhara'a wa nashara, created and spread out, for His servants, out of everything on the face of the earth.",
+            "bn": "বাক্যের ভেতরের ক্রিয়াটি হলো যারাআ। তাবারী আর বাগাভী এর ব্যাখ্যা করেন সোজা শব্দে: খালাকা, তিনি সৃষ্টি করেছেন। তাবারী কাতাদা থেকেও একই অর্থ বর্ণনা করেন। কুরতুবীও একমত, আর তিনি শব্দটির রূপগুলো দেখান: যারাআল্লাহুল খালক, আল্লাহ সৃষ্টিকে সৃষ্টি করেছেন, আর তিনি যারি', তাদের স্রষ্টা। সা'দী এর পাশে আরেকটি ক্রিয়া বসান: যারাআ ওয়া নাশারা। অর্থাৎ পৃথিবীর বুকে যা কিছু আছে, আল্লাহ তা বান্দাদের জন্য সৃষ্টি করেছেন আর ছড়িয়ে দিয়েছেন।"
+          },
+          {
+            "en": "Al-Qurtubi also goes down to the root. Its origin, he writes, is al-tafriq 'an jam', scattering what had been gathered. From the verb he derives dhurriyya, offspring, a word whose hamza the Arabs stopped pronouncing, and he records a good wish that keeps the older sound: may Allah make your dhar', your offspring, grow. Set side by side on this page, the spreading that as-Sa'di puts next to creation lies, for al-Qurtubi, in the origin of the word. The Qur'an uses the same verb of people in 23:79 and 67:24, and its senses are weighed there.",
+            "bn": "কুরতুবী শব্দটির মূলেও যান। তিনি লেখেন, এর আসল অর্থ আত-তাফরীক আন জাম', অর্থাৎ যা একসঙ্গে ছিল তাকে ছড়িয়ে দেওয়া। যারাআ ক্রিয়াটি থেকেই তিনি যুররিয়্যাহ শব্দটি বের করেন, যার মানে বংশধর। আরবরা এর হামযা উচ্চারণ করা ছেড়ে দিয়েছে। পুরোনো উচ্চারণ ধরে রাখা একটা শুভকামনাও তিনি তুলে আনেন: আল্লাহ তোমার যার', অর্থাৎ তোমার বংশধর বাড়িয়ে দিন। এ লেখায় দুজনকে পাশাপাশি রাখলে দেখা যায়, সা'দী সৃষ্টির পাশে যে ছড়িয়ে দেওয়ার কথা রাখেন, কুরতুবীর কাছে তা শব্দের উৎসেই আছে। ২৩:৭৯ আর ৬৭:২৪ আয়াতে কুরআন ক্রিয়াটি মানুষের বেলায় ব্যবহার করেছে, এর অর্থগুলোর বিচারও সেখানে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Because of You, So Thank Him",
+          "bn": "তোমাদেরই জন্য, তাই শোকর করো"
+        },
+        "p": [
+          {
+            "en": "Lakum, for you, has now come in four verses running, from 16:10 to this one. Al-Baghawi explains it as li-ajlikum, because of you, and builds it into his paraphrase: He subjected what He created because of you. As-Sa'di says it was spread out for the servants. The word is small and easy to read past, yet, as this page hears it, it turns a description of the earth into an address. Whose sake is meant, and what follows from it in law, is discussed at 2:29, where Allah created for you all that is on the earth.",
+            "bn": "লাকুম, তোমাদের জন্য। ১৬:১০ থেকে এ আয়াত পর্যন্ত পরপর চারটি আয়াতে শব্দটি এসেছে। বাগাভী এর অর্থ করেন লিআজলিকুম, তোমাদেরই কারণে, আর নিজের ব্যাখ্যার বাক্যেও তা বসিয়ে দেন: তোমাদের কারণে যা সৃষ্টি করেছেন, তা তিনি অধীন করে দিয়েছেন। সা'দী বলেন, এসব ছড়ানো হয়েছে বান্দাদের জন্য। শব্দটা ছোট, পড়তে গিয়ে চোখ এড়িয়ে যায়। অথচ এ লেখার দেখায় এই একটি শব্দেই পৃথিবীর বর্ণনা হয়ে ওঠে আমাদের উদ্দেশে বলা কথা। কার জন্য এই সৃষ্টি, আর তা থেকে শরীয়তের কোন কথা আসে, সে আলোচনা আছে ২:২৯ আয়াতে, যেখানে আল্লাহ পৃথিবীর সবকিছু তোমাদের জন্য সৃষ্টি করার কথা বলেছেন।"
+          },
+          {
+            "en": "At-Tabari hands down what Qatadah said on this clause. It means what He created for you in differing colours, of beasts, of trees and of fruits: ni'amun min Allahi mutazahira, blessings from Allah that come one upon another, fa-shkuruha lillah, so thank Allah for them. A second report from him, by another chain, gives only the list. The verse itself commands nothing; it states a gift and calls it a sign. Qatadah hears the duty inside the statement. This page would only add that if the blessings come one upon another, one round of thanks will not cover them.",
+            "bn": "এ কথাটি নিয়ে কাতাদা কী বলেছেন, তাবারী তা বর্ণনা করেন। অর্থ হলো, তোমাদের জন্য নানা রঙের যা তিনি সৃষ্টি করেছেন, পশু, গাছ আর ফল: নিআমুম মিনাল্লাহি মুতাযাহিরাহ, আল্লাহর পক্ষ থেকে একের পর এক আসা নিয়ামত, ফাশকুরূহা লিল্লাহ, তাই এর জন্য আল্লাহর শোকর করো। অন্য সনদে তাঁর আরেকটি বর্ণনায় আছে শুধু তালিকাটুকু। আয়াতে নিজে কোনো আদেশ নেই। সেখানে একটা দানের কথা বলা হয়েছে, আর তাকে বলা হয়েছে নিদর্শন। কাতাদা সেই কথার ভেতরেই দায়িত্বটা শুনতে পান। এ লেখা শুধু এটুকু যোগ করে: নিয়ামত যদি একের পর এক আসে, একবারের শোকরে তা কুলায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Everything Spread Is Tame",
+          "bn": "ছড়ানো সবকিছু পোষ মানে না"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then sets a limit that the other commentaries read here do not mention. Of what Allah spread, he says, some is subjected and made manageable, like beasts, cattle, trees and other things, and some is not. He gives no list of the second kind. As evidence he points to reports on seeking refuge, which are only mentioned here, not quoted. As-Sa'di draws no such line in his comment on this verse. He speaks of everything on the face of the earth, animals, trees, plants and more, as spread out for Allah's servants.",
+            "bn": "এরপর কুরতুবী একটা সীমা টানেন, যা এখানে পড়া অন্য তাফসীরগুলোতে নেই। তিনি বলেন, আল্লাহ যা ছড়িয়ে দিয়েছেন তার কিছু অধীন ও বশ করা, যেমন জীবজন্তু, গবাদি পশু, গাছপালা আর এমন আরও জিনিস। আর কিছু তেমন নয়। দ্বিতীয় ভাগের কোনো তালিকা তিনি দেন না। দলিল হিসেবে তিনি আশ্রয় চাওয়ার কিছু বর্ণনার দিকে ইশারা করেন। এখানে সেগুলোর শুধু উল্লেখ করা হলো, উদ্ধৃতি দেওয়া হলো না। সা'দী এ আয়াতের ব্যাখ্যায় এমন কোনো ভাগ করেন না। তিনি পৃথিবীর বুকের সবকিছুর কথাই বলেন, প্রাণী, গাছ, উদ্ভিদ ও আরও অনেক কিছু, যা আল্লাহ বান্দাদের জন্য ছড়িয়ে দিয়েছেন।"
+          },
+          {
+            "en": "The two comments can stand side by side. What follows is this page's own reading, not theirs: a thing may be spread for our sake without being placed in our hands. Al-Qurtubi himself supplies the verb subjected in this clause, and still leaves room for what has not been made to obey us. So for you does not promise that every creature will come when it is called. The Qur'an also teaches us to seek refuge min sharri ma khalaq, from the evil of what He created (113:2). He who is thanked for the fruit is also He who is asked for safety from the thorn.",
+            "bn": "কথা দুটি পাশাপাশি থাকতে পারে। এর পরের কথাগুলো এ লেখার নিজের ভাবনা, তাঁদের নয়: কোনো জিনিস আমাদের জন্য ছড়ানো হতে পারে, অথচ আমাদের হাতে তুলে দেওয়া না-ও হতে পারে। কুরতুবী নিজেই এ বাক্যে 'অধীন করেছেন' ক্রিয়াটি ধরে নেন, তবু যা আমাদের বশ করা হয়নি তার জন্য জায়গা রাখেন। তাই 'তোমাদের জন্য' কথাটার মানে এ নয় যে ডাকলেই প্রতিটি প্রাণী কাছে আসবে। কুরআন আমাদের এই আশ্রয় চাইতেও শেখায়: মিন শাররি মা খালাক, তিনি যা সৃষ্টি করেছেন তার অনিষ্ট থেকে (১১৩:২)। ফলের জন্য যাঁর শোকর করি, কাঁটা থেকে নিরাপত্তাও চাই তাঁরই কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Colour, Shape and Use",
+          "bn": "রং, গড়ন আর উপকার"
+        },
+        "p": [
+          {
+            "en": "Alwan is the ordinary plural for colours, and the commentators let it open wider. Al-Qurtubi explains its colours as hay'atuhu wa manaziruhu, its forms and its appearances, meaning beasts, trees and the rest. Ibn Kathir places shapes beside colours and then adds what the things hold of benefits and properties. Al-Muyassar and as-Sa'di both say that the colours differ and the benefits differ. Read together on this page, their glosses move from the surface inward: first how a thing looks, then the form it has, then the good that is in it.",
+            "bn": "আলওয়ান শব্দের সাধারণ অর্থ রংসমূহ, তবে তাফসীরকারেরা অর্থটাকে আরও বড় করে দেখেন। কুরতুবীর ব্যাখ্যায় এর রং মানে হাইআতুহু ওয়া মানাযিরুহু, এর গড়ন আর এর চেহারা। তিনি বোঝান পশু, গাছপালা আর অন্য সবকিছুর কথা। ইবন কাসীর রঙের পাশে আকৃতিকে রাখেন, তারপর যোগ করেন এসবের ভেতরে থাকা উপকার আর গুণের কথা। মুয়াসসার আর সা'দী দুজনেই বলেন, রংও আলাদা, উপকারও আলাদা। এ লেখায় একসঙ্গে পড়লে ব্যাখ্যাগুলো বাইরে থেকে ভেতরে যায়: আগে জিনিসটা দেখতে কেমন, তারপর তার গড়ন, তারপর তার ভেতরের কল্যাণ।"
+          },
+          {
+            "en": "Their lists grow too. At-Tabari names beasts and fruits, and al-Baghawi adds trees. Ibn Kathir says that Allah, having drawn attention to the landmarks of the heavens, now draws it to the wonders of the earth, and he counts animals, minerals and plants; al-Muyassar also has minerals. These lists speak of things, not of peoples, and nothing in them ranks one colour above another. Many colours from one water is the subject of 35:27 and 39:21, and the colours of people belong to 35:28 and 30:22.",
+            "bn": "তাঁদের তালিকাও বড় হতে থাকে। তাবারী নাম নেন পশু আর ফলের, বাগাভী যোগ করেন গাছ। ইবন কাসীর বলেন, আকাশের নিদর্শনগুলোর দিকে মনোযোগ ফেরানোর পর আল্লাহ এবার মনোযোগ ফেরালেন পৃথিবীর বিস্ময়কর জিনিসগুলোর দিকে। তিনি গোনেন প্রাণী, খনিজ আর উদ্ভিদ। খনিজের কথা মুয়াসসারেও আছে। এসব তালিকায় আছে নানা জিনিসের কথা, কোনো জাতির কথা নয়। এক রংকে আরেক রঙের উপরে রাখার কোনো কথাও এতে নেই। একই পানি থেকে নানা রং, সে আলোচনা ৩৫:২৭ আর ৩৯:২১ আয়াতের। মানুষের রঙের কথা আছে ৩৫:২৮ আর ৩০:২২ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Might and Kindness Together",
+          "bn": "একসঙ্গে কুদরত আর দয়া"
+        },
+        "p": [
+          {
+            "en": "Inna fi dhalika la-ayatan: in that is a sign. In what, exactly? Al-Qurtubi answers, in the difference of their colours. Al-Muyassar says, in that creation and in the difference of colours and benefits. For both of them the variety itself is evidence, and not only the things that vary. Both also explain the sign as 'ibra, a lesson to be drawn. Why this verse speaks of one sign, when the verse before it speaks of signs, is taken up in the reflection on 16:12.",
+            "bn": "ইন্না ফী যালিকা লাআয়াহ: এতে রয়েছে নিদর্শন। ঠিক কিসের মধ্যে? কুরতুবীর জবাব, এদের রঙের ভিন্নতার মধ্যে। মুয়াসসার বলে, সেই সৃষ্টির মধ্যে, আর রং ও উপকারের ভিন্নতার মধ্যে। দুটি তাফসীরেই বৈচিত্র্য নিজেই প্রমাণ, শুধু বিচিত্র জিনিসগুলো নয়। দুটিতেই নিদর্শনের অর্থ ইবরাহ, অর্থাৎ নেওয়ার মতো শিক্ষা। আগের আয়াতে বহু নিদর্শনের কথা, অথচ এখানে একটির কথা কেন, তা ১৬:১২ আয়াতের আলোচনায় এসেছে।"
+          },
+          {
+            "en": "And what does it point to? Al-Qurtubi and al-Muyassar say that those who take admonition know that in the subjecting of these things are marks of the oneness of Allah. Al-Qurtubi adds that no one but Him is able to do it, and al-Muyassar that worship is for Him alone. As-Sa'di hears more than might. He calls it a sign of the perfection of Allah's power, of His all-embracing kindness and of the breadth of His goodness, and then concludes that worship is due to none but Him. In his reading, variety is generosity as well.",
+            "bn": "আর নিদর্শনটি দেখায় কোন দিকে? কুরতুবী আর মুয়াসসার বলেন, যারা উপদেশ নেয় তারা জানে, এসব জিনিস অধীন করে দেওয়ার মধ্যে আল্লাহর একত্বের আলামত আছে। কুরতুবী যোগ করেন, তিনি ছাড়া আর কেউ এ কাজে সক্ষম নয়। মুয়াসসার যোগ করে, ইবাদত শুধু তাঁরই জন্য। সা'দী এখানে শুধু কুদরতের কথা শোনেন না। তাঁর ভাষায় এ হলো আল্লাহর পরিপূর্ণ ক্ষমতা, সবার উপর ছড়ানো অনুগ্রহ আর তাঁর কল্যাণের প্রশস্ততার নিদর্শন। তারপর তাঁর সিদ্ধান্ত, ইবাদত তিনি ছাড়া আর কারও প্রাপ্য নয়। তাঁর পাঠে এই বৈচিত্র্য দানশীলতারও পরিচয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Calling Knowledge Back to Mind",
+          "bn": "জানা কথা মনে ফিরিয়ে আনা"
+        },
+        "p": [
+          {
+            "en": "The sign is li-qawmin yadhdhakkarun, for a people who take heed. Al-Baghawi says they draw a lesson; al-Qurtubi and al-Muyassar say they accept admonition. Ibn Kathir names what it is they remember: the favours and blessings of Allah, and so they thank Him for them. As-Sa'di describes the act from within. They call up in their memory the useful knowledge that will benefit them, and they look closely at what Allah has called them to look at, until by it they are reminded of what it points to.",
+            "bn": "এ নিদর্শন লিকাওমিই ইয়াযযাক্কারূন, সেই লোকদের জন্য যারা উপদেশ নেয়। বাগাভী বলেন, তারা শিক্ষা নেয়। কুরতুবী আর মুয়াসসার বলেন, তারা নসিহত কবুল করে। তারা কী মনে রাখে, ইবন কাসীর তা বলে দেন: আল্লাহর অনুগ্রহ আর নিয়ামত, আর তাই তারা এর শোকর করে। সা'দী কাজটার ভেতরের ছবি আঁকেন। যে উপকারী ইলম তাদের কাজে আসবে, তা তারা স্মৃতিতে হাজির করে। আর আল্লাহ যা নিয়ে ভাবতে ডেকেছেন, তা তারা মন দিয়ে দেখে। দেখতে দেখতেই তাদের মনে পড়ে যায়, জিনিসটা কিসের দিকে ইশারা করছে।"
+          },
+          {
+            "en": "On that account the ripe fruit need not teach anything new. It returns something already known. The same closing phrase, li-qawmin yadhdhakkarun, ends one other verse, 6:126, where Allah says He has set out the signs in detail for a people who take heed. Setting the two side by side is this page's own step: one phrase serves the signs made clear there and the many-coloured things here. Four verses on, 16:17 makes a question of it. Is He who creates like one who does not create? Will you not then take heed?",
+            "bn": "এ হিসাবে পাকা ফলটির নতুন কিছু শেখানোর দরকার পড়ে না। জানা কথাটাই সে ফিরিয়ে দেয়। একই সমাপ্তি, লিকাওমিই ইয়াযযাক্কারূন, আছে আর একটি আয়াতে, ৬:১২৬। সেখানে আল্লাহ বলেন, উপদেশ নেওয়া লোকদের জন্য তিনি নিদর্শনগুলো খুলে খুলে বর্ণনা করেছেন। আয়াত দুটিকে পাশাপাশি রাখা এ লেখার নিজের কাজ। ওখানে স্পষ্ট করে দেওয়া নিদর্শন, এখানে নানা রঙের জিনিস, দুটির শেষে একই কথা। চারটি আয়াত পরে ১৬:১৭ একে প্রশ্ন বানিয়ে দেয়। যিনি সৃষ্টি করেন, তিনি কি তার মতো যে সৃষ্টি করে না? তবু কি তোমরা উপদেশ নেবে না?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Open to View, Easily Missed",
+          "bn": "চোখের সামনে, তবু নজর এড়ায়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an says that no deep thinking is needed here, because the proof has been laid out in the open. It adds one condition: a person must look at it carefully and learn the lesson. Someone with no sense or concern, who pays no attention, could hardly hope to benefit. So what shuts the sign, on this account, is a mind that does not attend. These commentaries give no occasion of revelation and no sound hadith about the verse; al-Qurtubi's passing reports are there for the verb dhara'a, and he does not grade them.",
+            "bn": "মাআরিফুল কুরআন বলে, এখানে গভীর চিন্তার দরকার নেই, কারণ প্রমাণ খোলাখুলি সামনে রাখা হয়েছে। তবে একটা শর্ত আছে: মন দিয়ে দেখতে হবে, শিক্ষাটা নিতে হবে। যার বোধ বা পরোয়া নেই, যে খেয়ালই করে না, তার উপকার পাওয়ার আশা সামান্য। এ হিসাবে নিদর্শনের দরজা বন্ধ করে দেয় অমনোযোগ। এই তাফসীরগুলোতে আয়াতটির কোনো শানে নুযূল নেই, এ আয়াত নিয়ে কোনো সহীহ হাদীসও নেই। কুরতুবী কথাপ্রসঙ্গে যে কটি বর্ণনা আনেন, তা যারাআ ক্রিয়াটির জন্য, আর সেগুলোর মান তিনি বলেননি।"
+          },
+          {
+            "en": "So the practice can be small. Pick one thing today, a lemon, a leaf, a cat asleep on a wall. Say to yourself its colour, its shape and one good that comes from it. Then do what as-Sa'di describes, and bring back what you already know: who created it, and that He made it for you. Let that end in the thanks Qatadah asked for. And when something in creation frightens you, ask its Creator for refuge from its harm. Tomorrow choose something else; the earth will not run out of colours first.",
+            "bn": "আমলটা তাই ছোটই হতে পারে। আজ একটা জিনিস বেছে নিন: একটা লেবু, একটা পাতা, দেয়ালের উপর ঘুমিয়ে থাকা একটা বিড়াল। মনে মনে বলুন তার রং কী, গড়ন কেমন, আর তা থেকে কোন একটা উপকার আসে। তারপর সা'দী যা বলেছেন তা-ই করুন, জানা কথাটা ফিরিয়ে আনুন: কে একে সৃষ্টি করেছেন, আর তিনি তা করেছেন আপনার জন্য। শেষটা হোক শোকরে, যে শোকরের কথা কাতাদা বলেছেন। আর সৃষ্টির কিছু দেখে ভয় পেলে তার অনিষ্ট থেকে স্রষ্টার কাছেই আশ্রয় চান। কাল বেছে নিন অন্য কিছু। পৃথিবীর রং এত সহজে ফুরাবে না।"
+          }
+        ]
+      }
+    ]
+  },
   "16:14": {
     "sections": [
       {
