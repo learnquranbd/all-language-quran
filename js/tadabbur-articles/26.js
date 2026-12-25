@@ -14219,6 +14219,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:199": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Scene Finds Its Ending",
+          "bn": "দৃশ্যের শেষ কোথায়"
+        },
+        "p": [
+          {
+            "en": "Fa-qara'ahu 'alayhim ma kanu bihi mu'minin: and he recited it to them, they would not have been believers in it. These six Arabic words finish a sentence that 26:198 left open. That verse supposed the Qur'an sent down upon one of the non-Arabs, and the reflection there weighs the word a'jamin, whom it covers and whom it does not. This verse adds the two things still missing from the scene, a recitation and a result. The imagined man reads it out to them, and the outcome does not change.",
+            "bn": "ফাকারাআহূ আলাইহিম মা কানূ বিহী মু'মিনীন: আর সে তা তাদের পড়ে শোনাত, তবুও তারা তাতে ঈমান আনত না। ২৬:১৯৮ আয়াত যে বাক্য খোলা রেখে গিয়েছিল, এই ছয়টি আরবি শব্দ তা শেষ করে। আগের আয়াত ধরে নিয়েছিল, কুরআন নাযিল হলো কোনো একজন অনারবের উপর। আজামীন শব্দটি কাকে বোঝায় আর কাকে বোঝায় না, সে আলোচনা সেখানেই আছে। এ আয়াত দৃশ্যে যোগ করে বাকি থাকা দুটি জিনিস: পড়ে শোনানো, আর তার ফল। কল্পনার সেই মানুষটি তাদের পড়ে শোনায়, অথচ ফল বদলায় না।"
+          },
+          {
+            "en": "At-Tabari fills in the persons. The one reciting is that a'jam, the one without clear speech. The ones listening are the disbelievers of the Prophet's ﷺ own people. What is recited is this Qur'an. The result he words in two ways: they were not going to believe in it, and they would not have held it to be true. The verse itself names nobody. It says only he, them and it, and so it leaves a question open, one on which the commentators go different ways: in what language did this man read?",
+            "bn": "দৃশ্যের মানুষগুলোর পরিচয় দেন তাবারী। যে পড়ছে, সে ওই আজাম, যার কথা স্পষ্ট নয়। যারা শুনছে, তারা নবী ﷺ-এর নিজের কওমের কাফিররা। যা পড়া হচ্ছে, তা এই কুরআন। ফলটা তিনি বলেন দুই ভাবে: তারা এতে ঈমান আনার ছিল না, আর তারা একে সত্য বলে মানত না। আয়াত নিজে কারও নাম নেয় না। সেখানে আছে শুধু 'সে', 'তাদের' আর 'তা'। একটা প্রশ্ন তাই খোলা থেকে যায়, যার উত্তরে তাফসীরকারেরা একেক দিকে গেছেন: সেই মানুষটি পড়ত কোন ভাষায়?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In Whose Language Was It Read?",
+          "bn": "সে পড়ত কোন ভাষায়?"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi's first answer is short: he recited it to them in other than the language of the Arabs. They would not have believed, and would have said, we do not understand your speech. Al-Qurtubi opens with the same picture and nearly the same reply: they would have said, we do not understand. Both set 41:44 beside it as the parallel, where Allah says that had He made it a foreign Qur'an, they would have said, why were its verses not made clear? On this view the reciter's tongue itself becomes the complaint.",
+            "bn": "বাগাভীর প্রথম উত্তর ছোট্ট: সে তাদের তা পড়ে শোনাত আরবদের ভাষা ছাড়া অন্য ভাষায়। তখন তারা ঈমান আনত না, বলত, তোমার কথা আমরা বুঝি না। কুরতুবীও শুরু করেন এই ছবি দিয়ে, জবাবটাও প্রায় এক: তারা বলত, আমরা বুঝি না। দুজনেই এর নজির হিসেবে আনেন ৪১:৪৪। সেখানে আল্লাহ বলেন, তিনি একে অনারবি কুরআন করলে তারা বলত, এর আয়াতগুলো খুলে বলা হলো না কেন? এ মতে পাঠকের ভাষাটাই হয়ে দাঁড়ায় তাদের আপত্তি।"
+          },
+          {
+            "en": "As-Sa'di does not name the language, but the complaint he puts in their mouths is of the same kind: we do not understand what he says, and we do not know what he is calling to. The second half reaches past the sounds to the message: a call has been made, and they say they cannot tell what it asks of them. The reflections on 26:195 and 41:44 take up that excuse at length. What these three commentators add here is where they place it: with listeners who cannot follow the one reciting.",
+            "bn": "সা'দী ভাষার নাম নেন না, তবে তাদের মুখে যে আপত্তি বসান তা একই ধরনের: সে কী বলছে আমরা বুঝি না, কীসের দিকে ডাকছে তা-ও জানি না। কথার শেষ অংশে আপত্তি শব্দে থেমে থাকে না, বার্তা পর্যন্ত পৌঁছায়। একটা ডাক এসেছে, আর তাদের ওজর, ডাকটা কী চায় তা তারা ধরতে পারছে না। এই অজুহাতের লম্বা আলোচনা আছে ২৬:১৯৫ ও ৪১:৪৪ আয়াতের লেখায়। এই তিনজন তাফসীরকার এখানে যা যোগ করেন তা হলো অজুহাতটার জায়গা: এমন শ্রোতার মুখে, যারা পাঠকের কথা ধরতে পারছে না।"
+          },
+          {
+            "en": "Al-Muyassar pictures the opposite. The man is one of those who do not speak Arabic, yet he recites to the disbelievers of Quraysh in a sound Arabic reading, and they reject it all the same. Ibn Kathir's picture is close to this: a man who knows not a word of Arabic, to whom this Book is sent down with its clarity and its eloquence. At-Tabari too speaks of this Arabic Qur'an. Seen so, the recitation is itself a wonder, faultless Arabic from someone who has none, in a language the listeners know. Their refusal is then harder to excuse.",
+            "bn": "মুয়াসসারের ছবিটা উল্টো। মানুষটি আরবি বলতে পারে না, এমন লোকদের একজন। অথচ কুরাইশের কাফিরদের সে কুরআন পড়ে শোনায় শুদ্ধ আরবিতে, তবু তারা তা অস্বীকার করে। ইবন কাসীরের ছবি এর কাছাকাছি: এমন এক ব্যক্তি, যে আরবির একটা শব্দও জানে না, আর তার উপর এই কিতাব নাযিল হলো এর সব স্পষ্টতা ও বাগ্মিতা নিয়ে। তাবারীও বলেন এই আরবি কুরআনের কথা। এভাবে দেখলে পাঠটাই এক বিস্ময়: যার আরবি জানা নেই, তার মুখে নির্ভুল আরবি, আর ভাষাটা শ্রোতাদের চেনা। তখন না মানার পক্ষে ওজর খুঁজে পাওয়া আরও কঠিন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Too Proud to Walk Behind Him",
+          "bn": "পেছনে চলতে যাদের বাধে"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi and al-Qurtubi each add a second view, introduced with qila, it has been said. Here the language of the recitation is not the point. The meaning is: had We sent it down upon a man who is not from the Arabs, they would not have believed, out of disdain. Al-Baghawi's word is anafa, being too proud to follow him; al-Qurtubi pairs it with kibr, arrogance. On this view understanding is not the trouble. What they could not have borne was to walk behind that man.",
+            "bn": "বাগাভী ও কুরতুবী দুজনেই আরেকটি মত যোগ করেন 'কীলা', অর্থাৎ 'বলা হয়েছে' শব্দটি দিয়ে। এ মতে কোন ভাষায় পড়া হলো, সেটা আসল কথা নয়। অর্থ হলো: আরবদের কেউ নয় এমন এক ব্যক্তির উপর যদি আমি তা নাযিল করতাম, আত্মগরিমায় তারা ঈমান আনত না। বাগাভীর শব্দ আনাফা, অর্থাৎ তার অনুসরণ করতে মানে লাগা। কুরতুবী এর সঙ্গে জোড়েন কিবর, অহংকার। এখানে সমস্যাটা বোঝার নয়। ওই মানুষটির পেছনে চলা, এটাই তাদের সহ্য হতো না।"
+          },
+          {
+            "en": "So there are three pictures. In the first the listeners plead that they cannot understand. In the second the way to understanding is open, and they refuse. In the third they refuse because of the man's people. Al-Baghawi and al-Qurtubi set the first and the third side by side and prefer neither, and this article does not decide between any of them. It notes only that the third, if it is meant, is told as a fault. The disdain belongs to the deniers, and the verse gives it no approval. Whoever belittles a reciter for his origin will find himself pictured here on the wrong side.",
+            "bn": "তাহলে ছবি দাঁড়াল তিনটি। প্রথমটিতে শ্রোতাদের ওজর, তারা বোঝে না। দ্বিতীয়টিতে বোঝার পথ খোলা, তবু তারা মানে না। তৃতীয়টিতে না মানার কারণ মানুষটির জাতি। বাগাভী ও কুরতুবী প্রথম আর তৃতীয় মত পাশাপাশি রাখেন, কোনোটিকে এগিয়ে দেন না। এই লেখাও কোনোটির পক্ষে রায় দেয় না। শুধু এটুকু বলা যায়, তৃতীয় অর্থটি যদি উদ্দেশ্য হয়, তবে তা এসেছে দোষ হিসেবে। এই আত্মগরিমা অস্বীকারকারীদের, আয়াত তাতে সায় দেয় না। জন্মপরিচয় দেখে যে কোনো তিলাওয়াতকারীকে ছোট ভাবে, সে এখানে নিজেকে খুঁজে পাবে ভুল দলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Foreign Book or Foreign Reciter?",
+          "bn": "অনারবি কিতাব, নাকি অনারব পাঠক?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reports another understanding, from Qatada: had Allah sent it down in a foreign tongue, they would have been the greatest losers by it of all people, because they do not know that tongue. Here the thing supposed is a foreign Qur'an, and the loss falls on the listeners themselves. A message would have come, and it would have stayed shut to them. Read so, the verse stands close to 41:44, and it reminds its hearers what they were spared.",
+            "bn": "তাবারী কাতাদা থেকে আনেন ভিন্ন এক বুঝ: আল্লাহ যদি তা অনারবি ভাষায় নাযিল করতেন, তবে মানুষের মধ্যে সবচেয়ে বেশি ক্ষতিগ্রস্ত হতো তারাই, কারণ সে ভাষা তারা জানে না। এখানে ধরে নেওয়া হচ্ছে কুরআনটাই অনারবি, আর ক্ষতিটা পড়ছে শ্রোতাদের নিজেদের ঘাড়ে। বার্তা এসে যেত, অথচ তা তাদের কাছে বন্ধই থাকত। এভাবে পড়লে আয়াতটি ৪১:৪৪-এর কাছাকাছি চলে আসে। শ্রোতার মনে পড়ে যায়, কোন ক্ষতি থেকে তাদের বাঁচানো হয়েছিল।"
+          },
+          {
+            "en": "At-Tabari does not accept it. This saying, he writes, has no basis, la wajha lahu, because it takes the words to mean, had We sent it down foreign. What was revealed is, had We sent it down upon one of the a'jamin: this Arabic Qur'an, given to one whose speech is not clear. His argument turns on one detail. The word a'jamin describes the one who receives, not the thing received. The objection is his own, set down beside Qatada's saying.",
+            "bn": "তাবারী এটা মানেন না। তিনি লেখেন, এ কথার কোনো ভিত্তি নেই, লা ওয়াজহা লাহূ। কারণ এতে অর্থ ধরা হয়েছে, আমি যদি তা অনারবি করে নাযিল করতাম। অথচ নাযিল হয়েছে এই কথা: আমি যদি তা কোনো এক আজামের উপর নাযিল করতাম। তাঁর ব্যাখ্যায় এর মানে, এই আরবি কুরআনই দেওয়া হলো এমন কাউকে, যার কথা স্পষ্ট নয়। যুক্তিটা দাঁড়িয়ে আছে একটা জায়গায়। আজামীন শব্দটি বর্ণনা দেয় যার উপর নাযিল হচ্ছে তার, যা নাযিল হচ্ছে তার নয়। আপত্তিটা তাবারীর নিজের, আর কাতাদার কথাটিও তিনি পাশেই রেখে দিয়েছেন।"
+          },
+          {
+            "en": "The form of the word raised a question too. Al-Qurtubi finds it unlikely that a'jamin is simply the plural of a'jam, and gives Ibn Jinni's account, which he says is also the school of Sibawayh: it was first al-a'jamiyyin, and the ending of relation was dropped. At-Tabari, on 26:198, holds that the Arabs do say a'jamun of a group whose speech is unclear. It is a point of language, and both sides are left standing.",
+            "bn": "শব্দটির গড়ন নিয়েও প্রশ্ন উঠেছে। আজামীন সরাসরি আজামের বহুবচন, কুরতুবীর কাছে এ কথা দূরের মনে হয়। তিনি আনেন ইবন জিন্নীর ব্যাখ্যা, আর বলেন সীবাওয়াইহের মতও এটাই: শব্দটি মূলে ছিল আল-আজামিয়্যীন, পরে সম্বন্ধ বোঝানো ইয়া পড়ে গেছে। তাবারী ২৬:১৯৮-এর আলোচনায় বলেন, যাদের কথা স্পষ্ট নয় এমন একদল লোককে আরবরা আজামূন বলে। বিষয়টা ভাষার, আর দুই পক্ষের কথাই এখানে রাখা রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Take Away the Pretext",
+          "bn": "অজুহাত সরিয়ে নিলে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari hears the verse as an address that lightens the Prophet's ﷺ load. Do not be troubled, it runs: you are a man from among them, and they say to you, you are only a human being like us, and why did an angel not come down with it? Had that a'jam recited this Qur'an to them, leaving them no pretext to push away that it is true and sent down from Me, they would still not have held it true. So lower your eagerness for their belief. The reflection on 26:200 treats this comfort, and the one on 26:3 the grief behind it.",
+            "bn": "তাবারীর কাছে আয়াতটি নবী ﷺ-এর বোঝা হালকা করার জন্য বলা, তাই ব্যাখ্যাটা তিনি দেন সরাসরি সম্বোধনে। তুমি ভেবো না। তুমি তাদেরই একজন মানুষ, আর তারা তোমাকে বলে, তুমি তো আমাদের মতোই মানুষ, এটা নিয়ে ফেরেশতা নামল না কেন? ওই আজাম যদি তাদের এই কুরআন পড়ে শোনাত, আর এটা যে সত্য, আমার কাছ থেকে নাযিল হওয়া, তা ঠেলে দেওয়ার কোনো অজুহাত তাদের হাতে না থাকত, তবু তারা একে সত্য বলে মানত না। তাই তাদের ঈমানের জন্য তোমার ব্যাকুলতা কমাও। এই সান্ত্বনার কথা আছে ২৬:২০০-এর লেখায়, আর এর পেছনের দুঃখের কথা ২৬:৩-এর লেখায়।"
+          },
+          {
+            "en": "Two complaints sit inside that paraphrase, and neither was new. You are only a human being like us was said to Salih (AS) in this same surah, at 26:154, and almost word for word to Shu'ayb (AS) at 26:186. The demand for an angel is answered at 6:8. The commentaries read here do not bring in these verses; the link is this article's own. Both complaints fault a messenger for being too much like his hearers. The verse supposes a reciter as unlike them as could be. At-Tabari's point is that the complaint would then have gone, and the refusal would have stayed.",
+            "bn": "এ ব্যাখ্যার ভেতরে দুটি আপত্তি আছে, আর কোনোটিই নতুন নয়। তুমি তো আমাদের মতোই মানুষ, কথাটা এ সূরাতেই সালিহ (আঃ)-কে বলা হয়েছিল ২৬:১৫৪ আয়াতে, আর প্রায় হুবহু একই শব্দে শুআইব (আঃ)-কে ২৬:১৮৬ আয়াতে। ফেরেশতা চাওয়ার জবাব আছে ৬:৮ আয়াতে। এখানে পড়া তাফসীরগুলো এসব আয়াত টানে না, যোগসূত্রটা এই লেখার নিজের। দুটি আপত্তিরই অভিযোগ, রাসূল বড় বেশি তাঁর শ্রোতাদের মতো। আয়াত ধরে নিল এমন এক পাঠককে, যে তাদের থেকে একেবারে আলাদা। তাবারীর কথা হলো, তখন অভিযোগটা সরে যেত, অস্বীকারটা থেকে যেত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Were Given Instead",
+          "bn": "বদলে তারা যা পেয়েছিল"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di turns from what was supposed to what was given. Let them praise their Lord, he writes, that it came to them on the tongue of the most eloquent of creation, the most able to express what is meant in clear phrases, and the most sincere of them in counsel. Let them hasten to affirm it, and receive it with submission and acceptance. The reciter they could not have followed was never sent. He who was sent could be followed, and wished them well. In as-Sa'di's hands the supposition becomes a reason for thanks.",
+            "bn": "যা ধরে নেওয়া হয়েছিল, সা'দী সেখান থেকে চোখ ফেরান যা দেওয়া হয়েছিল তার দিকে। তিনি লেখেন, তারা তাদের রবের প্রশংসা করুক যে, এটা তাদের কাছে এসেছে সৃষ্টির মধ্যে সবচেয়ে বাগ্মী মানুষটির মুখে, যিনি স্পষ্ট কথায় মনের উদ্দেশ্য বোঝাতে সবচেয়ে পারদর্শী, আর তাদের জন্য সবচেয়ে বেশি কল্যাণকামী। তারা যেন দেরি না করে একে সত্য বলে মেনে নেয়, আত্মসমর্পণ আর কবুলের সঙ্গে গ্রহণ করে। যার কথা তারা ধরতে পারত না, তেমন কাউকে পাঠানোই হয়নি। যাঁকে পাঠানো হলো, তাঁর কথা বোঝা যেত, তিনি তাদের ভালোও চাইতেন। সা'দীর হাতে কল্পনার দৃশ্যটি এভাবে শোকরের কারণ হয়ে ওঠে।"
+          },
+          {
+            "en": "Then he says what their denial was. No shubha, no real doubt, lay behind it; it was sheer disbelief and obstinacy, and something the denying nations had handed down among themselves. That last clause can be held beside this surah, a pairing this article makes and he does not: one people after another answers its messenger and the same sentences come round again. What is inherited in these stories is a habit of answering. The peoples differ, and their times and places; the reply is alike.",
+            "bn": "তারপর তিনি বলেন তাদের অস্বীকারটা আসলে কী ছিল। এর পেছনে কোনো শুবহা, সত্যিকারের কোনো সংশয় ছিল না। ছিল নিছক কুফর ও একগুঁয়েমি, আর এমন এক জিনিস যা অস্বীকারকারী জাতিগুলো উত্তরাধিকারের মতো পেয়ে এসেছে। শেষ কথাটা এ সূরার পাশে রেখে দেখা যায়; মেলানোটা এই লেখার, সা'দীর নয়। এ সূরায় একের পর এক কওম তাদের রাসূলকে জবাব দেয়, আর ঘুরেফিরে একই বাক্য শোনা যায়। এসব কাহিনিতে উত্তরাধিকার বলতে জবাব দেওয়ার একটা অভ্যাস। কওমগুলো আলাদা, তাদের সময় আর জায়গাও আলাদা। মিল শুধু তাদের দেওয়া জবাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Arab Nor Non-Arab Blamed",
+          "bn": "আরব-অনারব কারও দোষ নয়"
+        },
+        "p": [
+          {
+            "en": "The limit needs saying plainly. The verse describes what its words describe: certain deniers of that time, whom at-Tabari calls the disbelievers of the Prophet's ﷺ people, and Ibn Kathir and al-Muyassar name as Quraysh. It licenses nothing against any living person or community, Arab or non-Arab, and it sets no people above another. The non-Arab in the scene does no wrong; he recites what he was given. Nor is being Arab the fault: the one who brought them the Qur'an was himself, in at-Tabari's words, a man from among them.",
+            "bn": "সীমাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করে শুধু তা-ই, যা এর শব্দে আছে: সে সময়ের কিছু অস্বীকারকারীর কথা। তাবারী তাদের বলেন নবী ﷺ-এর কওমের কাফির, আর ইবন কাসীর ও মুয়াসসার নাম নেন কুরাইশের। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে, আরব হোক বা অনারব, এ আয়াত কোনো কিছুর অনুমতি দেয় না। কোনো জাতিকে অন্য জাতির উপরেও তোলে না। দৃশ্যের অনারব মানুষটির কোনো দোষ নেই, যা পেয়েছে সে তা-ই পড়ে শোনায়। আরব হওয়াটাও দোষ নয়। যিনি তাদের কাছে কুরআন এনেছেন, তাবারীর ভাষায় তিনি নিজেই তাদের একজন।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse, so none is quoted; Qatada's words are his own. At-Tabari also speaks here of what had already been decreed for these deniers; the reflection on 26:200 sets that out without taking a side. One caution stays with the reader. We know how those people would have answered because Allah tells us. We have no such knowledge of anyone we meet, and whoever has not believed today may believe tomorrow.",
+            "bn": "এখানে দেখা কোনো তাফসীরই এ আয়াতের সঙ্গে হাদীস জোড়েনি, তাই কোনো হাদীস আনা হলো না। কাতাদার কথাটি তাঁর নিজের। এই অস্বীকারকারীদের ব্যাপারে আগে থেকে কী স্থির হয়ে ছিল, তাবারী এখানে সে কথাও বলেন। ২৬:২০০-এর লেখায় তা কোনো পক্ষ না নিয়ে তুলে ধরা আছে। পাঠকের জন্য একটা সতর্কতা থেকে যায়। ওই লোকেরা কী জবাব দিত তা আমরা জানি, কারণ আল্লাহ জানিয়েছেন। আমাদের আশপাশের কারও ব্যাপারে তেমন জ্ঞান আমাদের নেই। আজ যে ঈমান আনেনি, সে কাল আনতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Is Still Stopping Me?",
+          "bn": "এখন আমাকে আটকাচ্ছে কী?"
+        },
+        "p": [
+          {
+            "en": "The verse takes an excuse away and shows what is left. That can be tried on oneself. I would read the Qur'an if I had more time; I would act on it if I understood it better; I would listen if someone else were speaking. Some of these are honest needs, and a person who does not understand should ask and be taught. But when the need has been met and I am still standing in the same place, the reason I gave was not the reason.",
+            "bn": "আয়াতটি একটা অজুহাত সরিয়ে দিয়ে দেখায়, তারপর কী পড়ে থাকে। নিজের উপরেও এটা খাটিয়ে দেখা যায়। আমি বলি, সময় পেলে কুরআন পড়তাম, আরেকটু বুঝলে আমল করতাম, অন্য কেউ বললে শুনতাম। এর কিছু সত্যিকারের প্রয়োজন। যে বোঝে না, সে জিজ্ঞেস করবে, শিখবে। কিন্তু প্রয়োজনটা মিটে যাওয়ার পরও যদি একই জায়গায় দাঁড়িয়ে থাকি, তাহলে যে কারণ দেখিয়েছিলাম, সেটা আসল কারণ ছিল না।"
+          },
+          {
+            "en": "As-Sa'di's order is a good one to follow: praise first, then haste. Thank Allah for one thing He has put within your reach, a teacher, a translation, a free hour, and use it today on a single ayah whose meaning you already know. And if the one reciting to you comes from another people, or speaks with an accent that is not yours, give your ear to what is being recited.",
+            "bn": "সা'দীর দেখানো ক্রমটাই ধরা যায়: আগে প্রশংসা, তারপর দেরি না করা। আল্লাহ আপনার নাগালে যা রেখেছেন, তার অন্তত একটির জন্য শোকর করুন: একজন শিক্ষক, একটা অনুবাদ, একটু অবসর। তারপর আজই তা কাজে লাগান এমন একটি আয়াতে, যার অর্থ আপনি আগে থেকেই জানেন। আর যিনি আপনাকে তিলাওয়াত শোনাচ্ছেন, তিনি যদি অন্য জাতির মানুষ হন, তাঁর উচ্চারণ যদি আপনার মতো না হয়, তবু যা তিলাওয়াত হচ্ছে তাতে কান দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "26:200": {
     "sections": [
       {

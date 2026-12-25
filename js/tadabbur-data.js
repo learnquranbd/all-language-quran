@@ -65827,6 +65827,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your worship leave you humble enough to keep asking: beg Allah to guard you from whatever leads to Hell, and to forgive what you have already done.",
     "lessonBn": "ইবাদত করে নিশ্চিন্ত হয়ে যাবেন না, চাইতে থাকুন: যা জাহান্নামের দিকে নিয়ে যায় তা থেকে আল্লাহ যেন বাঁচান, আর যা করে ফেলেছেন তা যেন মাফ করে দেন।"
+  },
+  "26:199": {
+    "reflectionEn": "The scene that opened in the verse before closes here: he recited it to them, and still they would not have believed. Now think of everything Allah did not put in their way. He did not send them a Book in speech they could not follow, or make them learn it from a stranger. They were given their own language, on the tongue of a man from among themselves. What they might have stumbled over had been moved aside before they reached it, and they stood where they were. So I look down at my own path. A translation on the shelf, someone to ask, a quiet hour, eyes that can read. How much has already been cleared for me, and what am I still waiting for?",
+    "reflectionBn": "আগের আয়াতে যে দৃশ্য শুরু হয়েছিল, তা এখানে এসে শেষ হয়: সে তাদের পড়ে শোনাত, তবুও তারা ঈমান আনত না। এবার ভাবুন, আল্লাহ তাদের পথে কত কিছুই রাখেননি। এমন ভাষায় কিতাব পাঠাননি যা তারা ধরতে পারে না। অচেনা কারও কাছ থেকে তা শিখতেও বলেননি। তারা পেয়েছিল নিজেদের ভাষা, নিজেদেরই একজন মানুষের মুখে। যেখানে হোঁচট খাওয়ার কথা, সে জায়গাগুলো আগেই পরিষ্কার করে দেওয়া হয়েছিল। তবু তারা যেখানে ছিল সেখানেই দাঁড়িয়ে রইল। তাই নিজের পথের দিকে তাকাই। তাকে রাখা একটা অনুবাদ, জিজ্ঞেস করার মতো একজন মানুষ, একটু নিরিবিলি সময়, পড়তে পারে এমন দুটি চোখ। আমার জন্য কত কিছু আগেই সহজ করে দেওয়া হয়েছে। আমি তাহলে এখনো কীসের অপেক্ষায়?",
+    "pointsEn": [
+      "What has Allah made easy for me in reaching the Qur'an that someone else has to struggle for?",
+      "The last time my reason for delaying was taken away, did I begin, or did I find another reason?",
+      "Which ayah do I already understand well enough to act on, and have still left where it was?",
+      "Has pride ever made me refuse something right because accepting it meant following the person who said it?",
+      "Whose accent or origin have I allowed to lower the worth of what they were telling me?"
+    ],
+    "pointsBn": [
+      "কুরআনের কাছে পৌঁছানোর কোন পথটা আল্লাহ আমার জন্য সহজ করে দিয়েছেন, যার জন্য অন্য কাউকে কষ্ট করতে হয়?",
+      "শেষবার যখন আমার দেরি করার কারণটা আর রইল না, আমি কি শুরু করেছিলাম, নাকি আরেকটা কারণ খুঁজে নিয়েছিলাম?",
+      "কোন আয়াতটা আমি আমল করার মতো যথেষ্ট বুঝি, অথচ এখনো যেমন ছিল তেমনই ফেলে রেখেছি?",
+      "মেনে নিলে যে বলেছে তার পেছনে চলতে হবে, এই অহংকারে কি কখনো ঠিক কথাও ফিরিয়ে দিয়েছি?",
+      "কার উচ্চারণ বা জন্মপরিচয় দেখে আমি তার বলা কথার দাম কমিয়ে দিয়েছি?"
+    ],
+    "lessonEn": "Thank Allah for every obstacle He has already cleared between you and His words, and act on what you have understood instead of waiting for the next excuse to be removed.",
+    "lessonBn": "আপনার আর আল্লাহর কালামের মাঝখান থেকে তিনি যত বাধা সরিয়ে দিয়েছেন, তার জন্য শোকর করুন। আরেকটা অজুহাত সরার অপেক্ষায় না থেকে যতটুকু বুঝেছেন, তার উপর আমল শুরু করুন।"
   }
 };
 
