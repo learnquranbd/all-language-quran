@@ -483,6 +483,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Sentence Said Twice",
+          "bn": "একই কথা, দুবার"
+        },
+        "p": [
+          {
+            "en": "Li-r-rijali nasibun mimma taraka al-walidani wa-l-aqrabun: for men a share of what the parents and close relatives leave. Then, almost word for word, for women a share of what the parents and close relatives leave. Two short phrases close over both halves: mimma qalla minhu aw kathur, be it little or much, and nasiban mafruda, an obligatory share. Nineteen Arabic words, and no fraction among them. The numbers wait for 4:11.",
+            "bn": "লির রিজালি নাসীবুম মিম্মা তারাকাল ওয়ালিদানি ওয়াল আকরাবূন: মা-বাবা আর নিকটাত্মীয়রা যা রেখে যায়, তাতে পুরুষদের অংশ আছে। তারপর প্রায় হুবহু সেই কথাই আবার, এবার নারীদের জন্য: মা-বাবা আর নিকটাত্মীয়রা যা রেখে যায়, তাতে নারীদেরও অংশ আছে। শেষে দুটি ছোট বাক্যাংশ দুই অর্ধেককেই ঘিরে ধরে। মিম্মা কাল্লা মিনহু আও কাসুর, অল্প হোক বা বেশি। নাসীবাম মাফরূদা, এক নির্ধারিত অংশ। আরবিতে মোট উনিশটি শব্দ, অথচ কোনো ভগ্নাংশ নেই। সংখ্যার হিসাব আসবে ৪:১১ আয়াতে।"
+          },
+          {
+            "en": "Al-Qurtubi explains the placement: having mentioned the matter of orphans, Allah joined to it the mention of inheritance. The verses just before, 4:5 and 4:6, end with a guardian handing an orphan's property over before witnesses; the next, 4:8, turns to people who attend a division and have no share in it. Between them this verse says who does. At-Tabari takes the men and women as the dead man's own children, al-Baghawi as his children and his relatives, and the Muyassar adds: small or grown.",
+            "bn": "আয়াতটি এখানে কেন, কুরতুবী তা বলে দেন: ইয়াতীমদের কথা বলার পর আল্লাহ তার সঙ্গে জুড়ে দিলেন মিরাসের কথা। ঠিক আগের ৪:৫ ও ৪:৬ শেষ হয় এমন এক অভিভাবককে দিয়ে, যিনি সাক্ষী রেখে ইয়াতীমের সম্পদ বুঝিয়ে দিচ্ছেন। পরের আয়াত ৪:৮ ফেরে সেই মানুষদের দিকে, যারা বণ্টনের সময় হাজির কিন্তু অংশীদার নয়। মাঝখানের এই আয়াত বলে, অংশীদার কারা। তাবারীর মতে এই পুরুষ ও নারী হলো মৃত ব্যক্তির নিজের ছেলেমেয়ে। বাগাভীর মতে তার সন্তান আর আত্মীয় দুই-ই। মুয়াসসার যোগ করে: ছোট হোক বা বড়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an stops at the repetition. The Qur'an could have merged both halves, it says, into a single line giving men and women both a share. Instead each has a full sentence, though this looks like repeating, and Ma'arif reads the purpose as emphasis: the right of women in inheritance is quite independent, and as important as the right of men.",
+            "bn": "কথাটা দুবার বলা হলো কেন, মাআরিফুল কুরআন সেখানে থামে। পুরুষ ও নারী উভয়ের অংশ আছে, এমন এক বাক্যেই তো কুরআন দুটোকে মিলিয়ে দিতে পারত। তা না করে প্রত্যেককে দেওয়া হলো পুরো একটি বাক্য, যদিও দেখতে তা পুনরাবৃত্তির মতো। মাআরিফ এর উদ্দেশ্য দেখে জোর দেওয়ার মধ্যে: মিরাসে নারীর হক সম্পূর্ণ স্বতন্ত্র, আর তার গুরুত্ব পুরুষের হকের সমান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those the Custom Shut Out",
+          "bn": "প্রথার বাইরে যারা ছিল"
+        },
+        "p": [
+          {
+            "en": "The early reports agree that a door was shut, and differ on how many stood behind it. Qatada, in at-Tabari, says simply that they did not let women inherit, and so the verse came down. Ibn Zayd, there too, says that women did not inherit from their fathers, and that the grown inherited while the small did not, even if male. Ibn Kathir gives the wider form from Sa'id ibn Jubayr and Qatada: the wealth went to grown men, and women and children received nothing.",
+            "bn": "দরজা যে বন্ধ ছিল, প্রথম যুগের বর্ণনাগুলো তাতে একমত। দরজার বাইরে কারা দাঁড়িয়ে ছিল, তা নিয়েই পার্থক্য। তাবারীর বর্ণনায় কাতাদা সোজা কথায় বলেন, তারা নারীদের মিরাস দিত না, তাই আয়াতটি নাযিল হয়। সেখানেই ইবন যায়দ বলেন, নারীরা বাবার মিরাস পেত না। আর বড়রা পেত, ছোটরা পেত না, ছেলে হলেও না। ইবন কাসীর সাঈদ ইবন জুবাইর ও কাতাদা থেকে আরও বিস্তৃত রূপটি আনেন: সম্পদ যেত প্রাপ্তবয়স্ক পুরুষদের হাতে, নারী আর শিশুরা কিছুই পেত না।"
+          },
+          {
+            "en": "As-Sa'di names the motive. The Arabs of that age, he says, out of tyranny and hardness, did not let the weak inherit, such as women and children, and gave the estate to strong men, because these, so they claimed, were the people of war and plunder. The article on 107:2 gives the custom's slogan as al-Qurtubi records it. Against it as-Sa'di sets what the merciful and wise Lord willed: a law in which men and women, strong and weak, stand alike.",
+            "bn": "এর পেছনের মনোভাবটা ধরিয়ে দেন সা'দী। তিনি বলেন, সে যুগের আরবরা দাপট আর কঠোরতার বশে দুর্বলদের মিরাস দিত না, যেমন নারী ও শিশুদের। মিরাস তারা দিত শক্তিশালী পুরুষদের, কারণ তাদের দাবিতে এরাই যুদ্ধ আর লুটের লোক। প্রথাটির স্লোগান কুরতুবীর ভাষায় দেওয়া আছে ১০৭:২ আয়াতের প্রবন্ধে। এর বিপরীতে সা'দী রাখেন পরম দয়ালু, প্রজ্ঞাময় রবের ইচ্ছাকে: এমন এক শরীয়ত, যেখানে পুরুষ ও নারী, সবল ও দুর্বল এক কাতারে।"
+          },
+          {
+            "en": "Al-Qurtubi turns the custom's logic against itself. The small heirs, he writes, ought to have had a better claim to the wealth than the grown, since they cannot yet manage their affairs or see to their own interests; those people reversed the ruling and emptied it of its wisdom. Weakness, which the custom treated as a reason to shut a child out, is in his reading a reason to put the child first.",
+            "bn": "প্রথাটির যুক্তি কুরতুবী তার নিজের দিকেই ঘুরিয়ে দেন। তিনি লেখেন, বড়দের চেয়ে ছোট ওয়ারিশদেরই তো সম্পদে বেশি হক থাকার কথা। তারা এখনো নিজেদের কাজকারবার চালাতে পারে না, নিজেদের ভালোমন্দও দেখতে পারে না। অথচ সেই লোকেরা বিধানটা উল্টে দিল, তার হিকমতটাও নষ্ট করল। যে দুর্বলতাকে প্রথা বানিয়েছিল শিশুকে বাদ দেওয়ার কারণ, তাঁর ব্যাখ্যায় সেটাই শিশুকে আগে রাখার কারণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Widow Brings Her Case",
+          "bn": "এক বিধবার নালিশ"
+        },
+        "p": [
+          {
+            "en": "Several commentators tell an occasion for the verse, and their details do not agree. In al-Baghawi and al-Qurtubi, Aws ibn Thabit of the Ansar died and left his wife, Umm Kujja, and three daughters. Two cousins who were also his executors, Suwayd and 'Arfaja, took his wealth and gave the widow and the girls nothing. In al-Baghawi she tells the Prophet ﷺ that their father left good wealth, and that she has nothing to spend on them.",
+            "bn": "আয়াতটি নাযিলের একটি উপলক্ষ কয়েকজন তাফসীরকার বর্ণনা করেন, তবে খুঁটিনাটিতে তাঁদের মিল নেই। বাগাভী ও কুরতুবীর বর্ণনায় আনসারদের আওস ইবন সাবিত মারা যান, রেখে যান স্ত্রী উম্মে কুজ্জা আর তিনটি মেয়েকে। তাঁর দুই চাচাতো ভাই সুওয়াইদ ও আরফাজা ছিলেন তাঁর অসিয়তের দায়িত্বেও। তাঁরা সব সম্পদ নিয়ে নেন, বিধবা আর মেয়েদের কিছুই দেন না। বাগাভীর বর্ণনায় উম্মে কুজ্জা নবী ﷺ-কে জানান, মেয়েদের বাবা ভালো সম্পদ রেখে গেছেন, অথচ তাদের জন্য খরচ করার মতো কিছু তাঁর হাতে নেই।"
+          },
+          {
+            "en": "Ma'arif, citing Ruh al-Ma'ani, gives Aws two daughters, a small boy and the wife. At-Tabari has other names from 'Ikrima: Umm Kahla, Kahla's daughter, Tha'laba and Aws ibn Suwayd, all of the Ansar, one of the men being her husband and the other her child's uncle. Ibn Kathir, from Ibn Mardawayh, has Jabir say that Umm Kujja came about two daughters whose father had died and who had nothing.",
+            "bn": "মাআরিফুল কুরআন রূহুল মাআনীর সূত্রে বলে, আওসের ছিল দুই মেয়ে, ছোট এক ছেলে আর স্ত্রী। তাবারী ইকরিমা থেকে অন্য কিছু নাম আনেন: উম্মে কাহলা, কাহলার মেয়ে, সা'লাবা ও আওস ইবন সুওয়াইদ, সবাই আনসার। পুরুষ দুজনের একজন সেই নারীর স্বামী, অন্যজন তাঁর সন্তানের চাচা। আর ইবন কাসীর ইবন মারদাওয়াইহ থেকে জাবির (রাঃ)-এর বর্ণনা আনেন: উম্মে কুজ্জা এসেছিলেন দুই মেয়ের কথা নিয়ে, যাদের বাবা মারা গেছেন আর যাদের হাতে কিছুই নেই।"
+          },
+          {
+            "en": "None of these commentaries grades the reports, so they are told here only as reports. The part to notice is the relatives' reply, which three of them carry. In al-Baghawi and al-Qurtubi the cousins say that her children ride no horse, carry no burden and harm no enemy; in at-Tabari the uncle says the like, and adds that others earn for her while she earns nothing. The verse does not argue about horses. It names parents and close kin. How the estate was then divided is also told differently, and belongs with 4:11.",
+            "bn": "এই তাফসীরগুলোর কোনোটিই বর্ণনাগুলোর মান বলেনি, তাই এখানে এগুলো শুধু বর্ণনা হিসেবেই বলা হলো। খেয়াল করার মতো হলো আত্মীয়দের জবাব, যা তিনটি তাফসীরে আছে। বাগাভী ও কুরতুবীর বর্ণনায় চাচাতো ভাইয়েরা বলেন, ওর সন্তানেরা ঘোড়ায় চড়ে না, বোঝা বয় না, শত্রুকে ঘায়েলও করে না। তাবারীর বর্ণনায় চাচাও এমনটাই বলেন, সঙ্গে যোগ করেন: ওর জন্য অন্যে রোজগার করে, ও নিজে কিছু রোজগার করে না। আয়াত ঘোড়া নিয়ে তর্কে যায় না। সে নাম নেয় মা-বাবা আর নিকটাত্মীয়ের। সম্পদ পরে কীভাবে ভাগ হয়েছিল, তা নিয়েও বর্ণনা ভিন্ন, আর সে কথা ৪:১১ আয়াতের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Rule Before the Fractions",
+          "bn": "আগে নীতি, পরে ভগ্নাংশ"
+        },
+        "p": [
+          {
+            "en": "Why give a law without its numbers? As-Sa'di answers from the listener's heart. Allah put a general command first, he says, so that souls would settle to it; then the detail comes after the outline, when souls have begun to look out for it and the strangeness bred by ugly customs has passed. People raised on shutting daughters out were first told that a daughter has a share. How much came later.",
+            "bn": "সংখ্যা না বলে আগে শুধু বিধানটা কেন? সা'দী এর জবাব খোঁজেন শ্রোতার মনে। তিনি বলেন, আল্লাহ আগে দিলেন একটি সংক্ষিপ্ত আদেশ, যাতে মন তাতে থিতু হয়। সংক্ষেপের পর যখন বিস্তারিত আসে, মন ততক্ষণে তার জন্য উন্মুখ, আর কুৎসিত প্রথা থেকে জন্মানো অচেনা ভাবটাও কেটে গেছে। মেয়েদের বাদ দিয়ে যারা বড় হয়েছে, তাদের আগে শুধু শোনানো হলো, মেয়েরও অংশ আছে। কতটুকু, তা এল পরে।"
+          },
+          {
+            "en": "Al-Qurtubi reaches the same place by another road. Among the benefits his scholars draw from the verse is that the obligatory share is left undetailed here and made clear in the verses of inheritance, so that this verse prepares the ground for the ruling and cancels the corrupt opinion until the full explanation comes. Al-Baghawi puts it in a line: it established inheritance for them, and did not state how much.",
+            "bn": "কুরতুবী একই জায়গায় পৌঁছান অন্য পথে। এ আয়াত থেকে তাঁর আলেমরা যেসব শিক্ষা বের করেন, তার একটি হলো: নির্ধারিত অংশের কথা এখানে সংক্ষেপে রাখা হয়েছে, খুলে বলা হয়েছে মিরাসের আয়াতগুলোতে। তাই এ আয়াত বিধানের জন্য জমি তৈরি করে, আর পূর্ণ ব্যাখ্যা আসার আগ পর্যন্ত সেই ভ্রান্ত ধারণাকে বাতিল করে রাখে। বাগাভী কথাটা এক বাক্যে বলেন: আয়াত তাদের জন্য মিরাস সাব্যস্ত করল, কতটুকু তা বলল না।"
+          },
+          {
+            "en": "Ibn Kathir says all are equal here in Allah's ruling: they stand alike in the root of inheriting, even if they differ in what Allah assigned to each, according to the tie that links each one to the dead, whether kinship, marriage or patronage (wala'). So the verse makes a single claim, that each of them has a right, and leaves the amounts to 4:11, 4:12 and 4:176.",
+            "bn": "ইবন কাসীর বলেন, আল্লাহর বিধানে এখানে সবাই সমান। মিরাস পাওয়ার মূল হকে তারা এক কাতারে, যদিও আল্লাহ যাকে যতটুকু দিয়েছেন তাতে তফাত আছে। সেই তফাত ঠিক হয় মৃতের সঙ্গে প্রত্যেকের সম্পর্ক দিয়ে: আত্মীয়তা, বিয়ে বা ওয়ালা, অর্থাৎ পৃষ্ঠপোষকতার বন্ধন। কাজেই আয়াতটির দাবি একটাই, প্রত্যেকের হক আছে। পরিমাণের কথা সে ছেড়ে দেয় ৪:১১, ৪:১২ আর ৪:১৭৬ আয়াতের হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Doubts, Two Answers",
+          "bn": "দুই সংশয়, দুই জবাব"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di hears a question behind each of the closing phrases. The first: does this share go back to custom and habit, so that people hand over whatever small gift they please, or is it something measured? The answer is nasiban mafruda: the Knowing, the Wise has measured it. What 4:7 names is not the family's to grant, only to deliver.",
+            "bn": "আয়াতের শেষ দুই বাক্যাংশের পেছনে সা'দী একটি করে প্রশ্ন শুনতে পান। প্রথম প্রশ্ন: এই অংশ কি প্রথা আর অভ্যাসের ব্যাপার, লোকে খুশিমতো অল্পস্বল্প কিছু দিয়ে দেবে? নাকি এর মাপ ঠিক করা আছে? জবাব হলো নাসীবাম মাফরূদা: যিনি সব জানেন, যিনি প্রজ্ঞাময়, তিনিই এর মাপ ঠিক করেছেন। ৪:৭ যে অংশের নাম নেয়, তা মঞ্জুর করার মালিক পরিবার নয়। পরিবারের কাজ শুধু পৌঁছে দেওয়া।"
+          },
+          {
+            "en": "The second: someone might imagine that women and children have no share except in a large estate. Allah removed that, he says, with the words little or much. Ma'arif sees another custom corrected here: some people kept certain things for certain heirs, so that a horse, or a weapon like a sword, could go only to young men. On its reading every heir's right stands in everything the dead person owned, and none may keep something for himself before the estate is formally distributed.",
+            "bn": "দ্বিতীয় সংশয়: কেউ ভাবতে পারে, সম্পদ অনেক হলে তবেই নারী আর শিশুরা অংশ পায়। তিনি বলেন, 'অল্প হোক বা বেশি' কথাটি দিয়ে আল্লাহ সে ধারণা দূর করেছেন। মাআরিফুল কুরআন এখানে আরেকটি প্রথার সংশোধন দেখে। কিছু লোক বিশেষ বিশেষ জিনিস বিশেষ ওয়ারিশের জন্য আলাদা করে রাখত। ঘোড়া কিংবা তলোয়ারের মতো অস্ত্র পেত কেবল জোয়ান ছেলেরা। মাআরিফের ব্যাখ্যায় মৃতের মালিকানার সবকিছুতেই প্রত্যেক ওয়ারিশের হক আছে, আর নিয়মমতো বণ্টনের আগে কেউ নিজের জন্য কিছু সরিয়ে রাখতে পারে না।"
+          },
+          {
+            "en": "The word mafrud the commentators gloss closely. At-Tabari: obligatory, known, fixed in measure. Al-Qurtubi: measured and binding, after listing how the grammarians al-Farra', az-Zajjaj and al-Akhfash each parse the phrase. Ma'arif draws the consequence: these shares were determined by Allah, and nobody has a right to add to them, take from them, change them or shift them by personal opinion.",
+            "bn": "মাফরূদ শব্দটির অর্থ তাফসীরকারেরা যত্ন করে বলেন। তাবারীর কাছে এর মানে: ওয়াজিব, জানা, পরিমাণ বেঁধে দেওয়া। কুরতুবীর কাছে: পরিমিত ও অবশ্যপ্রাপ্য। তার আগে তিনি দেখান, ব্যাকরণবিদ ফাররা, যাজ্জাজ ও আখফাশ বাক্যাংশটির গঠন কে কীভাবে বোঝেন। মাআরিফুল কুরআন এর ফলটা টানে: এসব অংশ আল্লাহর ঠিক করা। নিজের মত খাটিয়ে এতে কিছু বাড়ানো, কমানো, বদলানো বা এদিক-ওদিক করার অধিকার কারও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nearness Is the Reason",
+          "bn": "কাছের হওয়াটাই কারণ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's scholars also find in the verse the cause of inheritance, which is kinship, and find it general, however it runs, near or far. He then turns to Abu Talha's garden, given to his relatives, a report quoted in the article on 3:92, to ask how far the name of kin can reach. By the reckoning he cites, six fathers stood between Abu Talha and Ubayy ibn Ka'b, and Ubayy still counted among them.",
+            "bn": "কুরতুবীর আলেমরা আয়াতটিতে মিরাসের কারণও খুঁজে পান, আর সে কারণ আত্মীয়তা। আত্মীয়তা এখানে ব্যাপক অর্থে, কাছের হোক বা দূরের, যেদিক দিয়েই আসুক। এরপর তিনি যান আবু তালহা (রাঃ)-এর বাগানের কথায়, যা তিনি আত্মীয়দের দিয়েছিলেন। বর্ণনাটি ৩:৯২ আয়াতের প্রবন্ধে উদ্ধৃত আছে। কুরতুবীর প্রশ্ন, আত্মীয় নামটা কত দূর পর্যন্ত যায়? তাঁর উদ্ধৃত হিসাবে আবু তালহা আর উবাই ইবন কা'বের মাঝে ৬ পুরুষের ব্যবধান, তবু উবাই তাঁর আত্মীয়দের মধ্যেই গণ্য হয়েছিলেন।"
+          },
+          {
+            "en": "Ma'arif builds on the word al-aqrabun, the nearest. It covers every family tie, with parents named apart for their importance; but all people descend from one father and mother, so if kinship alone were the measure, every estate would be shared by the whole world. Hence the nearest come before the farther. And a boy and a girl are born to their parents alike. If the right rests on being related, Ma'arif argues, there is no sense in leaving out a small child or a girl.",
+            "bn": "মাআরিফুল কুরআন ধরে 'আল-আকরাবূন' শব্দটিকে, যার অর্থ সবচেয়ে কাছের জন। সব রকম পারিবারিক সম্পর্ক এর ভেতরে পড়ে, মা-বাবার নাম আলাদা করে নেওয়া হয়েছে তাঁদের গুরুত্বের জন্য। কিন্তু সব মানুষই তো একজন বাবা আর একজন মায়ের সন্তান। শুধু আত্মীয়তাই মাপকাঠি হলে প্রতিটি মিরাস ভাগ করতে হতো সারা দুনিয়ার মধ্যে। তাই দূরের জনের আগে আসে কাছের জন। আর মা-বাবার ঘরে ছেলে যেমন জন্মায়, মেয়েও তেমনি জন্মায়। হকের ভিত্তি যদি সম্পর্কই হয়, মাআরিফের যুক্তি, তবে ছোট শিশু বা মেয়েকে বাদ দেওয়ার কোনো মানে থাকে না।"
+          },
+          {
+            "en": "The same word, in Ma'arif's reading, means that an estate is not divided by need. A poorer relative farther off does not come before a nearer one, because need changes with circumstance and cannot become a settled rule. This concerns who inherits, and it closes no one's hand: 4:8 follows at once with something for relatives, orphans and the poor who are present.",
+            "bn": "মাআরিফের ব্যাখ্যায় এই একই শব্দের আরেক অর্থ, মিরাস অভাব দেখে ভাগ হয় না। দূরের কোনো আত্মীয় বেশি গরিব হলেও কাছের জনের আগে আসে না। কারণ অভাব অবস্থার সঙ্গে বদলায়, তা দিয়ে স্থায়ী নিয়ম দাঁড়ায় না। এ হলো কে ওয়ারিশ হবে সেই কথা, কারও দানের হাত এতে বন্ধ হয় না। ঠিক পরেই ৪:৮ আয়াত উপস্থিত আত্মীয়, ইয়াতীম আর মিসকীনদের জন্য কিছু দেওয়ার কথা নিয়ে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Splitting Spoils the Thing",
+          "bn": "ভাগ করলে যা নষ্ট হয়"
+        },
+        "p": [
+          {
+            "en": "Some jurists took the words little or much into a question about dividing things. Al-Qurtubi sets it out: what of a bathhouse, a house or an olive threshing floor, whose use is lost once it is cut into shares? Malik said it is divided, even if an heir's piece gives him nothing to use, because of these very words. Ibn Kinana and ash-Shafi'i said the same, and Abu Hanifa something like it, on a small house between two people when one asks for division.",
+            "bn": "'অল্প হোক বা বেশি' কথাটি কয়েকজন ফকীহ নিয়ে গেছেন জিনিস ভাগ করার এক মাসআলায়। কুরতুবী প্রশ্নটা এভাবে রাখেন: গোসলখানা, ঘর বা জলপাই মাড়াইয়ের জায়গা টুকরো করলে তো আর কাজে লাগে না, তার কী হবে? মালিক বলেন, ভাগ হবে, কোনো ওয়ারিশের টুকরো তার কাজে না লাগলেও। তাঁর দলিল আয়াতের ঠিক এই শব্দগুলো। ইবন কিনানা ও শাফিঈও তা-ই বলেন। আবু হানীফার কথাও এর কাছাকাছি: দুজনের মালিকানার ছোট একটি ঘর, একজন ভাগ চাইলে তা ভাগ করে দেওয়া হবে।"
+          },
+          {
+            "en": "Others said no. Ibn Abi Layla held that if any of them cannot use what he is allotted, it is not divided. Abu Thawr said the same, and Ibn al-Mundhir called it the sounder view. Ibn al-Qasim, who by Ibn al-'Arabi's account also transmitted it from Malik, thought that what cannot be split without harm should be sold.",
+            "bn": "অন্যরা বলেন, না। ইবন আবী লায়লার মতে, তাদের কেউ যদি নিজের ভাগে পাওয়া অংশ কাজে লাগাতে না পারে, তবে তা ভাগ হবে না। আবু সাওরও এ কথাই বলেন, আর ইবনুল মুনযির একে বলেন বেশি সঠিক মত। ইবনুল আরাবীর উল্লেখ অনুযায়ী ইবনুল কাসিম এ মতটি মালিক থেকেও বর্ণনা করেছেন। ইবনুল কাসিমের নিজের মত, ক্ষতি ছাড়া যা ভাগ করা যায় না তা বিক্রি করে দেওয়া হবে।"
+          },
+          {
+            "en": "Al-Qurtubi remarks that the verse does not touch the question. It makes a portion due to small and grown, in answer to the Jahiliyya; how it is drawn out rests on other evidence, and there he leans towards not dividing what division ruins. Two hadith topics come up on the way, a partner's right of pre-emption (al-Bukhari has a report on it, 2257) and causing no harm (Ibn Majah, 2340, without a grading). Neither concerns this verse's occasion. This article settles nothing; a real estate needs a qualified scholar.",
+            "bn": "কুরতুবীর মন্তব্য, আয়াতটি এ প্রশ্নে হাতই দেয় না। জাহিলিয়াতের জবাবে সে ছোট-বড় সবার জন্য অংশ সাব্যস্ত করে। অংশটা কীভাবে আলাদা করা হবে, তার দলিল অন্য জায়গায়। সেখানে তাঁর ঝোঁক, ভাগ করলে যা নষ্ট হয় তা ভাগ না করার দিকে। এ আলোচনায় হাদীসের দুটি প্রসঙ্গ আসে। একটি শরিকের অগ্রক্রয়ের হক, যা নিয়ে বুখারীর একটি বর্ণনা আছে (২২৫৭)। অন্যটি কারও ক্ষতি না করা (ইবন মাজাহ, ২৩৪০, তিনি কোনো মান বলেননি)। এর কোনোটিই আয়াত নাযিলের উপলক্ষ নিয়ে নয়। এ লেখা কোনো ফয়সালা দেয় না। বাস্তবের মিরাস নিয়ে যেতে হবে যোগ্য আলেমের কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Reaches Whose Hands",
+          "bn": "কার হাতে কী পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "This has to be said plainly. The verse and the reports around it describe a custom of a past society and answer it. They license no contempt for Arabs, then or now, or for any people. Nor do they make women a class to be pitied or managed: the verse gives them a right in a sentence of their own. And no commentary read here attaches a hadith graded sound to the occasion.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত আর তার আশপাশের বর্ণনাগুলো অতীতের এক সমাজের একটি প্রথার কথা বলে এবং তার জবাব দেয়। সেকালের বা একালের আরবদের, কিংবা অন্য কোনো জাতিকে তুচ্ছ করার অনুমতি এতে নেই। নারীরা করুণার পাত্র বা অন্যের হাতে চালানোর মতো কোনো শ্রেণি, এমন কথাও এতে নেই। আয়াত তাদের হক দিয়েছে তাদের নিজেদের একটি বাক্যে। আর এখানে যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই উপলক্ষটির সঙ্গে সহীহ বলে চিহ্নিত কোনো হাদীস জোড়েনি।"
+          },
+          {
+            "en": "Ma'arif draws another point from mafrud. Ownership passes to the heir by itself, it says, without acceptance or consent; even an heir who declares that he will not take his share is its owner, and may afterwards give it away, sell it or distribute it. On that reading a sister's portion is hers before anyone in the family has spoken, and the talk about whether she really needs it comes too late to turn it into a favour.",
+            "bn": "মাফরূদ শব্দ থেকে মাআরিফুল কুরআন আরেকটি কথা বের করে। মালিকানা ওয়ারিশের কাছে চলে আসে আপনা থেকেই, তার কবুল বা সম্মতি লাগে না। কেউ যদি বলেও দেয় যে সে নিজের অংশ নেবে না, তবু সে-ই তার মালিক। মালিক হওয়ার পর চাইলে সে তা দান করতে পারে, বেচতে পারে, বিলিয়ে দিতে পারে। এ ব্যাখ্যায় পরিবারের কেউ মুখ খোলার আগেই বোনের অংশ বোনের। ওর কি সত্যিই দরকার, এই আলাপ ওঠে অনেক দেরিতে। তত দিনে অংশটাকে আর অনুগ্রহ বানানোর উপায় নেই।"
+          },
+          {
+            "en": "4:32 later says again for men a share and for women a share, this time of what they earned, and 4:127 returns to orphan girls kept from what was prescribed for them. What is left for the reader is nearer home: some estate, or only a drawer of a dead parent's things, still undivided, and a name in the family that nobody has mentioned yet.",
+            "bn": "পরে ৪:৩২ আয়াতে আবার আসে পুরুষদের অংশ আর নারীদের অংশের কথা, এবার তারা যা অর্জন করেছে তা নিয়ে। আর ৪:১২৭ ফিরে যায় সেই ইয়াতীম মেয়েদের কাছে, যাদের জন্য বিধিবদ্ধ পাওনা তাদের দেওয়া হতো না। পাঠকের জন্য যা বাকি থাকে, তা ঘরের আরও কাছের। হয়তো কোনো জমিজমা, হয়তো শুধু মৃত বাবা বা মায়ের জিনিসে ভরা একটা দেরাজ, এখনো ভাগ হয়নি। আর পরিবারের এমন একটা নাম, যা এখনো কেউ মুখে আনেনি।"
+          }
+        ]
+      }
+    ]
+  },
   "4:8": {
     "sections": [
       {

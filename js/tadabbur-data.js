@@ -59713,6 +59713,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not let anyone's comfort or success make you doubt what is true: it lasts a short while, and it proves nothing about who is right.",
     "lessonBn": "কারও আরাম বা সাফল্য দেখে সত্য নিয়ে সন্দেহে পড়বেন না। এসব অল্প দিনের, আর কে ঠিক পথে আছে তার প্রমাণও এসব নয়।"
+  },
+  "4:7": {
+    "reflectionEn": "Left to habit, wealth follows strength. The one who can travel, argue or fight walks off with it, and the quiet ones watch it leave the house. Into that habit this verse speaks one sentence, and then says it again. For men, a share of what parents and close relatives leave. For women, a share of what parents and close relatives leave. The women are not tucked into the men's line. The share does not wait for a large estate, for the verse says little or much. And it is not called a kindness. It is called an obligation. Nobody has to earn it or plead for it. So I look at what has come into my hands, and ask whose it already is.",
+    "reflectionBn": "অভ্যাসের হাতে ছেড়ে দিলে সম্পদ যায় শক্তির পিছু পিছু। যে ছুটতে পারে, তর্ক করতে পারে, লড়তে পারে, সে-ই নিয়ে যায়। চুপচাপ মানুষগুলো শুধু চেয়ে দেখে, ঘর থেকে জিনিস বেরিয়ে যাচ্ছে। এই অভ্যাসের সামনে আয়াতটি একটি কথা বলে, তারপর কথাটা আবার বলে। মা-বাবা আর নিকটাত্মীয়দের রেখে যাওয়া সম্পদে পুরুষদের অংশ আছে। মা-বাবা আর নিকটাত্মীয়দের রেখে যাওয়া সম্পদে নারীদেরও অংশ আছে। নারীদের কথা পুরুষদের বাক্যের ভেতরে গুঁজে দেওয়া হয়নি। অনেক সম্পদ হলে তবেই অংশ, তা-ও নয়, আয়াত বলছে অল্প হোক বা বেশি। একে দয়া বলা হয়নি, বলা হয়েছে নির্ধারিত পাওনা। এর জন্য কাউকে যোগ্যতা দেখাতে হয় না, হাত পাততেও হয় না। তাই আমার হাতে যা এসেছে, তার দিকে তাকিয়ে ভাবি: এটা আসলে আগে থেকেই কার?",
+    "pointsEn": [
+      "Is there someone in my family whose share everyone speaks of as a favour rather than a right?",
+      "When the amount is small, do I still count it out carefully, or decide it is not worth mentioning?",
+      "Whose voice is missing when my family talks about money, and have I ever asked that person?",
+      "Have I kept hold of something because I work harder, need it more, or was simply there first?",
+      "Which family habit would I defend as the way we have always done it, though it keeps someone from what is theirs?"
+    ],
+    "pointsBn": [
+      "আমার পরিবারে এমন কেউ কি আছে, যার পাওনাকে সবাই হক না বলে অনুগ্রহ বলে?",
+      "পরিমাণ সামান্য হলেও কি আমি যত্ন করে হিসাব বুঝিয়ে দিই, নাকি ভাবি এ আর বলার মতো কী?",
+      "বাড়িতে টাকাপয়সার কথা উঠলে কার গলা শোনা যায় না? তাকে কি কখনো জিজ্ঞেস করেছি?",
+      "আমি বেশি খাটি, আমার দরকার বেশি, বা আমিই আগে ছিলাম, এমন যুক্তিতে কোনো জিনিস কি নিজের কাছে রেখে দিয়েছি?",
+      "'আমাদের বাড়িতে এমনই চলে আসছে' বলে কোন অভ্যাসের পক্ষ নিই, যা আসলে কাউকে তার পাওনা থেকে সরিয়ে রাখে?"
+    ],
+    "lessonEn": "The share of every heir, woman or man, was set by Allah however small the estate; treat it as already theirs, never as your favour to give.",
+    "lessonBn": "সম্পদ যত কমই হোক, নারী-পুরুষ প্রত্যেক ওয়ারিশের অংশ আল্লাহই ঠিক করে দিয়েছেন; তা আগে থেকেই তাদের বলে জানুন, নিজের অনুগ্রহ ভাববেন না।"
   }
 };
 
