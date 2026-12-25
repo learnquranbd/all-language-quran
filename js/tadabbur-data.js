@@ -60673,6 +60673,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The messengers will be asked what answer they were given, so give yours well now; and leave what is hidden in people's hearts to Allah, who alone knows it.",
     "lessonBn": "রাসূলদের জিজ্ঞেস করা হবে, তাঁরা কী জবাব পেয়েছিলেন। তাই নিজের জবাবটা এখনই ঠিক করে নিন, আর মানুষের মনের গোপন খবর ছেড়ে দিন আল্লাহর হাতে, তা কেবল তিনিই জানেন।"
+  },
+  "6:23": {
+    "reflectionEn": "They are asked one question: where are the partners you used to claim? When their answer comes, it is an oath: by Allah, our Lord, we were not among those who associated. They swear by the very Name beside which they had set others, and they swear it to the One who saw it all. By one early report, they want to be counted with people who had sins but worshipped Him alone. That place was open to them all their lives, and no false oath was needed to reach it. It is still open to me. When I have done wrong, my first reflex is often to explain, to soften, to deny. This verse asks me to bring Him the truth while the truth can still heal.",
+    "reflectionBn": "তাদের সামনে একটাই প্রশ্ন: কোথায় তোমাদের সেই শরিকেরা, যাদের তোমরা দাবি করতে? জবাব যখন আসে, তখন আসে কসম হয়ে: আমাদের রব আল্লাহর কসম, আমরা মুশরিক ছিলাম না। যে নামের পাশে তারা অন্যদের বসিয়েছিল, কসম খায় সেই নামেই। আর খায় তাঁর সামনে, যিনি সবই দেখেছেন। পুরোনো একটি বর্ণনায় আছে, সেই মুহূর্তে তারা চায় এমন মানুষদের দলে গোনা হতে, যাদের গুনাহ ছিল কিন্তু যারা ইবাদত করত শুধু তাঁর। সারা জীবন সেই জায়গা তাদের জন্য খোলা ছিল, পৌঁছাতে কোনো মিথ্যা কসম লাগত না। আমার জন্য তা আজও খোলা। ভুল করলে আমার প্রথম ঝোঁক হয় ব্যাখ্যা দেওয়া, হালকা করে বলা, অস্বীকার করা। এ আয়াত আমাকে বলে, সত্য যতক্ষণ সারিয়ে তুলতে পারে, ততক্ষণ সত্যটা নিয়েই তাঁর কাছে যাও।",
+    "pointsEn": [
+      "Which sin of mine have I been explaining to Allah instead of confessing to Him?",
+      "When did I last use an oath, or the name of Allah, to make someone believe what was not quite true?",
+      "If my hands and feet were asked today about this past week, what would they say that my tongue would leave out?",
+      "Do I treat my faith in Allah alone as a gift to guard, or as something I will only value when I see others saved by it?",
+      "Whom do I still owe a plain admission, without an excuse attached?"
+    ],
+    "pointsBn": [
+      "আমার কোন গুনাহটা আমি আল্লাহর কাছে স্বীকার না করে শুধু ব্যাখ্যা দিয়ে যাচ্ছি?",
+      "শেষ কবে আমি কসম খেয়ে বা আল্লাহর নাম নিয়ে কাউকে এমন কিছু বিশ্বাস করিয়েছি, যা পুরোপুরি সত্য ছিল না?",
+      "আজ যদি আমার হাত-পাকে গত সপ্তাহের কথা জিজ্ঞেস করা হয়, তারা এমন কী বলবে যা আমার জিভ বাদ দিয়ে যেত?",
+      "এক আল্লাহর উপর ঈমানকে আমি কি আগলে রাখার মতো নিয়ামত মনে করি, নাকি এর দাম বুঝব কেবল তখন, যখন দেখব অন্যরা এর জন্য বেঁচে যাচ্ছে?",
+      "কার কাছে আমার এখনো সোজাসুজি দোষ স্বীকার করা বাকি, কোনো অজুহাত না জুড়ে?"
+    ],
+    "lessonEn": "Tell Allah the truth about your sins today and ask Him to forgive them, for on that Day no oath will cover what was done.",
+    "lessonBn": "নিজের গুনাহের কথা আজই আল্লাহর কাছে সত্য করে বলুন আর মাফ চান, কারণ সেদিন কোনো কসম দিয়ে কৃতকর্ম ঢাকা যাবে না।"
   }
 };
 

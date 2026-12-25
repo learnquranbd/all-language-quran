@@ -2051,6 +2051,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:23": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Reply That Took Its Time",
+          "bn": "জবাব এলো অনেক দেরিতে"
+        },
+        "p": [
+          {
+            "en": "Thumma lam takun fitnatuhum illa an qalu wa-Allahi rabbina ma kunna mushrikin: then their fitnah will be nothing but that they say, by Allah, our Lord, we were not associators. In 6:22 everyone has been gathered, and a question is put to those who set partners beside Allah: where are the partners you used to claim? This verse is what they find to say. The reflection on 6:21 has already set out how the commentators gloss fitnatuhum and how the reciters voice the line. Here the interest is the reply itself: when it comes, what it swears, and why anyone would try it.",
+            "bn": "সুম্মা লাম তাকুন ফিতনাতুহুম ইল্লা আন কালূ ওয়াল্লাহি রাব্বিনা মা কুন্না মুশরিকীন। তখন তাদের ফিতনা এ ছাড়া আর কিছু হবে না যে তারা বলবে: আমাদের রব আল্লাহর কসম, আমরা মুশরিক ছিলাম না। ৬:২২ আয়াতে সবাইকে একত্র করা হয়েছে। যারা আল্লাহর সঙ্গে শরিক বানিয়েছিল, তাদের জিজ্ঞেস করা হয়েছে: তোমাদের দাবি করা সেই শরিকেরা কোথায়? এ আয়াতে আছে তাদের জবাব। তাফসীরকারেরা ফিতনাতুহুম শব্দের কী কী অর্থ করেছেন আর কারীরা বাক্যটি কীভাবে পড়েছেন, ৬:২১ আয়াতের আলোচনায় তা এসে গেছে। এখানে আমরা দেখব জবাবটাকেই: কখন এলো, কিসের কসম খেল, আর এমন কথা কেউ বলতে যাবে কেন।"
+          },
+          {
+            "en": "The verse opens with thumma, then. The reflection on 6:22 noted that Ma'arif al-Qur'an hears a long wait in that word before the question is put. It hears another one here, before the answer. The word indicates, it says, that they too will come up with their answer only after deliberating over it for a long period of time. On that reading the oath is not blurted out. It is what they settle on after a long time to think, and it is still false.",
+            "bn": "আয়াতের শুরু সুম্মা দিয়ে, অর্থাৎ তারপর। ৬:২২ আয়াতের আলোচনায় এসেছে, প্রশ্ন করার আগে ওই একই শব্দে মাআরিফুল কুরআন এক দীর্ঘ অপেক্ষার ইঙ্গিত পায়। এখানে সে আরেকটি অপেক্ষার ইঙ্গিত পায়, এবার জবাবের আগে। তার কথায়, শব্দটি বোঝায় যে তারাও লম্বা সময় ধরে ভেবেচিন্তে তবেই জবাব দেবে। এভাবে পড়লে কসমটা মুখ ফসকে বেরিয়ে যাওয়া কথা নয়। অনেক ভাবনার পর তারা এটাই বেছে নেয়, আর তারপরও কথাটা মিথ্যাই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Answer Is the Test",
+          "bn": "জবাবটাই যখন পরীক্ষা"
+        },
+        "p": [
+          {
+            "en": "Why call an answer a fitnah at all? The commentators go back to the word's sense of testing. As-Sa'di says that their answer, when they are tried and tested by that question, is only to deny their shirk and swear they were not associators. Al-Baghawi gives the reason for the name: fitnah is a trial, and since their being asked was a trial to bring out what was in their hearts, it was called fitnah. Al-Qurtubi adds the setting: they have by then seen the realities, and the motives have fallen away.",
+            "bn": "জবাবকে ফিতনা বলা হলো কেন? তাফসীরকারেরা ফিরে যান শব্দটির পরীক্ষা অর্থে। সা'দী বলেন, ওই প্রশ্ন দিয়ে যখন তাদের যাচাই ও পরীক্ষা করা হবে, তখন তাদের জবাব হবে কেবল নিজেদের শিরক অস্বীকার করা আর কসম খেয়ে বলা যে তারা মুশরিক ছিল না। নামটার কারণ বলে দেন বাগাভী: ফিতনা মানে পরীক্ষা। তাদের প্রশ্ন করাটা ছিল মনের ভেতরের কথা বের করে আনার পরীক্ষা, তাই একে ফিতনা বলা হয়েছে। কুরতুবী সময়টাও জানিয়ে দেন: ততক্ষণে তারা আসল সত্য দেখে ফেলেছে, আর যেসব টান তাদের চালাত সেগুলোও মিলিয়ে গেছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an says the word can mean trial or infatuation, and that both can be taken here. If it is trial, the answer they give becomes a trial by itself. If it is infatuation, the verse looks back over a life. They were infatuated with idols and other objects of worship they had made for themselves, and even made sacrifices for them. On this Day all of that is gone, and they have no choice but to declare that they had nothing to do with it.",
+            "bn": "মাআরিফুল কুরআন বলে, শব্দটির অর্থ পরীক্ষা হতে পারে, আবার মোহও হতে পারে, আর এখানে দুটোই নেওয়া যায়। পরীক্ষা ধরলে তাদের দেওয়া জবাবটাই হয়ে দাঁড়ায় এক পরীক্ষা। মোহ ধরলে আয়াতটি ফিরে তাকায় গোটা একটা জীবনের দিকে। মূর্তি আর নিজেদের বানানো নানা উপাস্যের মোহে তারা ডুবে ছিল, সেগুলোর জন্য কত কিছু উৎসর্গও করেছে। এই দিনে সেসবের কিছুই আর নেই। এগুলোর সঙ্গে কোনো সম্পর্ক ছিল না, এ কথা বলা ছাড়া তাদের আর উপায়ও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Oath Actually Swears",
+          "bn": "কসমে আসলে কী বলা হলো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari unfolds the last words, ma kunna mushrikin, as speech addressed to Allah: we were not calling on any partner for You, nor calling on anyone besides You. They are denying, he says, that they ever said such a thing in the world, and he calls it lying on their part in their oaths. Al-Muyassar hears two movements in the reply. They declare themselves clear of their partners, and they swear by Allah, their Lord, that they had not associated any other with Him.",
+            "bn": "শেষ কথাটুকু, মা কুন্না মুশরিকীন, তাবারী খুলে দেখান আল্লাহকে সম্বোধন করে বলা কথা হিসেবে: আমরা আপনার কোনো শরিককে ডাকতাম না, আপনাকে ছাড়া আর কাউকেও ডাকতাম না। তিনি বলেন, দুনিয়ায় তারা যে এমন কথা বলেছিল, সেটাই তারা অস্বীকার করছে। আর একে তিনি বলেন কসম খেয়ে মিথ্যা বলা। মুয়াসসার এই জবাবে দুটি কাজ দেখে। তারা নিজেদের শরিকদের সঙ্গে সম্পর্ক ছিন্ন করে, আর তাদের রব আল্লাহর কসম খেয়ে বলে, তাঁর সঙ্গে আর কাউকে তারা শরিক করেনি।"
+          },
+          {
+            "en": "Set the oath beside 6:19, a few verses earlier. There the Prophet ﷺ is told to ask them: do you truly testify that with Allah there are other gods? He is to answer that he will not testify to it. At the gathering those who held to that testimony swear that they never did, and they swear it by Allah and call Him our Lord. What they would not say as faith they now say as a defence. The commentators read here do not draw this line between the two verses; it comes from reading them together.",
+            "bn": "কসমটাকে রাখুন ৬:১৯ আয়াতের পাশে, কয়েক আয়াত আগে। সেখানে নবী ﷺ-কে বলা হয়েছে তাদের জিজ্ঞেস করতে: তোমরা কি সত্যিই সাক্ষ্য দাও যে আল্লাহর সঙ্গে আরও ইলাহ আছে? আর তাঁকে বলতে বলা হয়েছে, তিনি এমন সাক্ষ্য দেন না। ওই সাক্ষ্য যারা আঁকড়ে ছিল, হাশরের মাঠে তারাই কসম খেয়ে বলে, এমন তারা কখনো ছিল না। কসম খায় আল্লাহর নামে, তাঁকে ডাকে আমাদের রব বলে। ঈমান হিসেবে যে কথা তারা বলতে চায়নি, এখন তা-ই বলছে নিজেদের বাঁচাতে। এখানে পড়া তাফসীরগুলো দুই আয়াতের মধ্যে এই যোগসূত্র টানেনি। আয়াত দুটি পাশাপাশি পড়লে তা চোখে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Saw Being Forgiven",
+          "bn": "যে ক্ষমা তারা চোখে দেখল"
+        },
+        "p": [
+          {
+            "en": "Why this lie and not another? Al-Qurtubi answers that they disowned shirk because of what they saw of Allah's overlooking and forgiving the believers. Then he brings a report from Ibn 'Abbas (RA), with no chain given. Allah forgives the people of sincerity their sins, and no sin is too great for Him to forgive. When the associators see this, they say: our Lord forgives sins and does not forgive shirk, so come, let us say that we were people of sins and were not associators.",
+            "bn": "এত মিথ্যা থাকতে এটাই কেন? কুরতুবীর জবাব, মুমিনদের প্রতি আল্লাহর মাফ আর মাগফিরাত দেখেই তারা শিরক অস্বীকার করেছে। এরপর তিনি ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আনেন, কোনো সনদ ছাড়া। ইখলাসওয়ালা বান্দাদের গুনাহ আল্লাহ মাফ করে দেন, আর কোনো গুনাহই এত বড় নয় যে তিনি তা মাফ করতে পারেন না। মুশরিকরা তা দেখে বলে: আমাদের রব গুনাহ মাফ করেন, কিন্তু শিরক মাফ করেন না। তাহলে এসো, আমরা বলি, আমরা গুনাহগার ছিলাম, মুশরিক ছিলাম না।"
+          },
+          {
+            "en": "Al-Baghawi passes on a similar account, introduced only by the words it is said. On the Day of Resurrection they see Allah forgive the people of tawhid, and some of them say to others: come, let us conceal the shirk, so that perhaps we may be saved with the people of tawhid. The reflection on 6:21 gives a different report from Ibn 'Abbas, in which what they see is who enters Paradise. In each of these accounts the lie begins with watching other people being saved.",
+            "bn": "বাগাভী কাছাকাছি একটি বর্ণনা আনেন, শুধু 'বলা হয়' কথাটি দিয়ে। কিয়ামতের দিন তারা দেখবে, আল্লাহ তাওহীদের অনুসারীদের মাফ করে দিচ্ছেন। তখন তারা একে অন্যকে বলবে: এসো, শিরকের কথা লুকিয়ে রাখি, হয়তো তাওহীদের অনুসারীদের সঙ্গে আমরাও বেঁচে যাব। ৬:২১ আয়াতের আলোচনায় ইবন আব্বাস (রাঃ) থেকে আলাদা একটি বর্ণনা আছে, সেখানে তারা দেখে কারা জান্নাতে ঢুকছে। প্রতিটি বর্ণনাতেই মিথ্যার শুরু অন্যদের বেঁচে যেতে দেখে।"
+          },
+          {
+            "en": "Look at what they get right. The rule they quote is the Qur'an's own: 4:48 and 4:116 say that Allah does not forgive associating anything with Him, and forgives what is less than that for whom He wills. They have understood it, and too late. In the world even this sin had a way out. 25:68 puts calling on another god beside Allah first in a list of grave sins, and 25:70 makes an exception for whoever repents, believes and does righteous work. They are asking an oath to do what repentance would have done.",
+            "bn": "তারা কোন কথাটা ঠিক বুঝেছে, খেয়াল করুন। যে নিয়মের কথা তারা বলছে, তা কুরআনেরই নিয়ম। ৪:৪৮ ও ৪:১১৬ আয়াত বলছে, আল্লাহ তাঁর সঙ্গে শরিক করা মাফ করেন না, আর এর চেয়ে ছোট গুনাহ যাকে ইচ্ছা মাফ করেন। কথাটা তারা বুঝেছে, তবে বড় দেরিতে। দুনিয়ায় এই গুনাহ থেকেও ফেরার পথ ছিল। ২৫:৬৮ আয়াতে বড় বড় গুনাহের তালিকায় সবার আগে আছে আল্লাহর সঙ্গে অন্য ইলাহকে ডাকা। আর ২৫:৭০ আয়াত তাদের আলাদা করে রাখে, যারা তওবা করে, ঈমান আনে আর নেক আমল করে। তওবা যে কাজ করত, তারা এখন তা করাতে চাইছে একটা কসম দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Can Anyone Lie There?",
+          "bn": "সেখানে মিথ্যা বলা যায় কীভাবে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an finds something very astonishing in this answer. The hour is nerve-shattering, the power and authority of their Lord are in full view, and still they lie before Him and swear to it by His great name. Most commentators, it says, explain the answer as something not thought out. It came from the awe surrounding them and the loss of nerve, a condition in which a person utters what he does not intend.",
+            "bn": "মাআরিফুল কুরআন এই জবাবে খুব আশ্চর্যের একটা ব্যাপার দেখে। সময়টা বুক কাঁপানো, রবের ক্ষমতা আর কর্তৃত্ব চোখের সামনে। তবু তারা তাঁর সামনেই মিথ্যা বলে, আর তাঁর মহান নামেই কসম খায়। তার কথায়, অধিকাংশ তাফসীরকার মনে করেন, এ জবাব ভেবেচিন্তে দেওয়া নয়। চারপাশের ভয়াবহতা আর দিশাহারা অবস্থা থেকে কথাটা বেরিয়ে এসেছে। এমন অবস্থায় মানুষ যা বলতে চায় না, তা-ও বলে ফেলে।"
+          },
+          {
+            "en": "It then offers another explanation, as something that could be said. Allah gave them the freedom to speak there as they used to speak in the world, so that everyone present could see them in full: people who had not stopped at disbelief and shirk, but would not give up lying even on so terrible an occasion. It finds a hint of this in 58:18, then they will swear to Him as they swear to you. The way they swore before people becomes the way they swear before Allah.",
+            "bn": "এরপর সে নিজে আরেকটি সম্ভাব্য ব্যাখ্যা দেয়। দুনিয়ায় তারা যেমন কথা বলত, সেখানেও আল্লাহ তাদের তেমন বলার স্বাধীনতা দিয়েছেন। যেন উপস্থিত সবাই তাদের পুরো চেহারাটা দেখে নেয়: এরা কুফর আর শিরকেই থেমে থাকেনি, এমন ভয়ংকর মুহূর্তেও মিথ্যা ছাড়তে পারে না। এর একটা ইঙ্গিত সে পায় ৫৮:১৮ আয়াতে: তখন তারা তাঁর কাছে কসম খাবে, যেমন তোমাদের কাছে কসম খায়। মানুষের সামনে যেভাবে কসম খেত, আল্লাহর সামনেও সেভাবেই খায়।"
+          },
+          {
+            "en": "These explanations do not say the same thing. A man who has lost his nerve is not planning, yet the reports in the last section have them agreeing on what to say, and the wait heard in thumma gives them time to agree. Whether a lie is possible there at all is itself disputed, and the reflection on 6:21 gives al-Qurtubi's two sides. This article sets the explanations next to each other and does not choose. On any of them, the words win their speakers nothing.",
+            "bn": "ব্যাখ্যাগুলো এক কথা বলে না। যে মানুষ দিশা হারিয়েছে, সে ফন্দি আঁটে না। অথচ আগের অংশের বর্ণনায় তারা কী বলবে তা নিয়ে একমত হচ্ছে, আর সুম্মা শব্দে যে অপেক্ষার কথা এসেছে, তাতে একমত হওয়ার সময়ও আছে। সেখানে মিথ্যা বলা আদৌ সম্ভব কি না, তা নিয়েও মতভেদ আছে। কুরতুবীর তুলে ধরা দুই পক্ষ আছে ৬:২১ আয়াতের আলোচনায়। এ লেখা ব্যাখ্যাগুলো পাশাপাশি রাখছে, কোনোটা বেছে নিচ্ছে না। যেটাই ধরা হোক, কথাটা বলে তাদের কোনো লাভ হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Oath Answered by Their Limbs",
+          "bn": "কসমের জবাব দেয় অঙ্গপ্রত্যঙ্গ"
+        },
+        "p": [
+          {
+            "en": "The report in al-Qurtubi goes on from the oath to the sealing of their mouths, when their hands speak and their feet bear witness to what they used to earn. At that point, it says, the associators know that no statement can be concealed from Allah. It closes with 4:42, where those who disbelieved and disobeyed the Messenger wish the earth were levelled over them, and conceal no statement from Allah. Al-Baghawi's account also ends with sealed mouths, and with limbs testifying to their disbelief. The sealing itself belongs to 36:65, and the reflection on that verse treats it.",
+            "bn": "কুরতুবীর আনা বর্ণনা কসমেই শেষ হয় না। এরপর তাদের মুখে মোহর পড়ে, হাত কথা বলে, পা সাক্ষ্য দেয় তারা কী কামাই করত। বর্ণনাটি বলে, তখনই মুশরিকরা বুঝে যায়, আল্লাহর কাছে কোনো কথাই লুকানো যায় না। শেষে আসে ৪:৪২ আয়াত: যারা কুফরি করেছে আর রাসূলের নাফরমানি করেছে, তারা সেদিন চাইবে মাটি যেন তাদের উপর সমান করে দেওয়া হয়, আর আল্লাহর কাছে কোনো কথাই তারা গোপন করতে পারবে না। বাগাভীর বর্ণনাও শেষ হয় মোহর পড়া মুখ আর কুফরের সাক্ষ্য দেওয়া অঙ্গপ্রত্যঙ্গ দিয়ে। মোহরের কথা আসলে ৩৬:৬৫ আয়াতের বিষয়, সেখানকার আলোচনায় তা আছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an pictures a court. A wrongdoer is given full freedom to put his statement on record, and if he chooses to lie, as he did in his mortal life, that is not snatched away from him. Then Allah brings down the front of the lie through the testimony of his own body. It contrasts this with the questioning in the grave, where it says no one will have the courage to lie. It cites a hadith there without naming a collection, so only the topic is mentioned here. The reflection on 14:27 takes up that questioning.",
+            "bn": "মাআরিফুল কুরআন ছবিটা আঁকে আদালতের মতো করে। অপরাধীকে তার জবানবন্দি দেওয়ার পুরো স্বাধীনতা দেওয়া হবে। দুনিয়ার জীবনের মতো সেখানেও সে মিথ্যা বলতে চাইলে সেই সুযোগ কেড়ে নেওয়া হবে না। তারপর তার নিজের শরীরের সাক্ষ্য দিয়েই আল্লাহ সেই মিথ্যার দেয়াল ভেঙে দেবেন। পাশে সে রাখে কবরের সওয়ালকে, যেখানে তার মতে মিথ্যা বলার সাহস কারও হবে না। সেখানে সে একটি হাদিসের কথা বলে, তবে কোন কিতাবের তা জানায় না। তাই এখানে শুধু বিষয়টুকু উল্লেখ করা হলো। কবরের সেই সওয়াল নিয়ে আলোচনা আছে ১৪:২৭ আয়াতের প্রবন্ধে।"
+          },
+          {
+            "en": "The reason it gives for the difference is who is asking. In the grave the questioners are angels, who do not know the unseen and cannot make hands and feet testify, so a lie told there would have been acted on as it stood. On the Day the answers are given before Allah, and no lie works even if it is tried. None of the commentaries read here brings a hadith about the oath itself. The long narration in Sahih Muslim (2968) that al-Qurtubi places under this verse is described in the reflection on 6:21.",
+            "bn": "দুই জায়গার এই পার্থক্যের কারণ হিসেবে সে বলে, প্রশ্ন কে করছে সেটাই আসল। কবরে প্রশ্ন করেন ফেরেশতারা। তাঁরা গায়েব জানেন না, হাত-পাকে দিয়ে সাক্ষ্য দেওয়াতেও পারেন না। তাই সেখানে মিথ্যা বলা গেলে সেই জবাব ধরেই ফয়সালা হয়ে যেত। কিয়ামতের দিন জবাব দিতে হবে খোদ আল্লাহর সামনে, সেখানে মিথ্যা বললেও তা কাজে আসবে না। কসমটা নিয়ে কোনো হাদিস এখানে পড়া তাফসীরগুলোতে নেই। কুরতুবী এ আয়াতের নিচে সহীহ মুসলিমের (২৯৬৮) যে দীর্ঘ হাদিস এনেছেন, তার বিবরণ আছে ৬:২১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Questions the Verse Raises",
+          "bn": "আয়াত থেকে ওঠা দুটি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir relays the report of a man who came to Ibn 'Abbas (RA) with a question about these very words. The reflection on 6:21 gives the answer he received. In Ibn Kathir's version it ends with a question back: is there anything in your heart now? Then Ibn 'Abbas adds that there is nothing in the Qur'an without something having been sent down about it, but you do not know how it is meant. The man had met a verse that puzzled him. He took it to someone who knew, and was answered.",
+            "bn": "ইবন কাসীর এক লোকের কথা বর্ণনা করেন, যে ঠিক এই কথাগুলো নিয়েই ইবন আব্বাস (রাঃ)-এর কাছে প্রশ্ন করতে এসেছিল। সে কী জবাব পেয়েছিল, তা ৬:২১ আয়াতের আলোচনায় আছে। ইবন কাসীরের বর্ণনায় জবাবের শেষে আসে পাল্টা এক প্রশ্ন: এখন কি তোমার মনে আর কিছু আছে? তারপর ইবন আব্বাস (রাঃ) বলেন, কুরআনে এমন কিছু নেই যার ব্যাপারে কিছু নাযিল হয়নি, কিন্তু কোনটা কোন অর্থে তা তোমরা জানো না। আয়াতটা পড়ে লোকটির মনে খটকা লেগেছিল। যিনি জানেন, সে তাঁর কাছেই গেছে, আর জবাবও পেয়েছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an raises a second question. Some verses say that Allah will not speak to certain people on that Day; 2:174 says so, and so does 3:77, about those who sell their oaths for a small price. Yet here a question is put to them and they reply. Its answer is that what those verses deny is speech that honours them or accepts their prayers, not an address of rebuke. It adds that the address in this verse may also come through the angels.",
+            "bn": "দ্বিতীয় প্রশ্নটি তোলে মাআরিফুল কুরআন। কোনো কোনো আয়াতে আছে, সেদিন আল্লাহ কিছু মানুষের সঙ্গে কথা বলবেন না। ২:১৭৪ আয়াতে কথাটা আছে। ৩:৭৭ আয়াতেও আছে, তাদের ব্যাপারে যারা সামান্য দামে নিজেদের কসম বেচে দেয়। অথচ এখানে তাদের প্রশ্ন করা হচ্ছে, তারা জবাবও দিচ্ছে। তার উত্তর: ওসব আয়াতে যে কথা বলার অস্বীকৃতি আছে, তা সম্মান দেখানোর বা দোয়া কবুলের কথা। ধমকের কথা তাতে পড়ে না। সে আরও বলে, এ আয়াতের সম্বোধন ফেরেশতাদের মাধ্যমেও হতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Owning the Sin While It Helps",
+          "bn": "সময় থাকতে দোষ মেনে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what those who set partners beside Allah will say when He gathers them, and it licenses nothing against any living person or community. It does not let anyone call another person's shahadah an empty oath, or guess who will be among the speakers. It is Allah who exposes that oath, on that Day, through witnesses no human being can call. Nobody has been handed that work here.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। যারা আল্লাহর সঙ্গে শরিক বানিয়েছিল, তিনি যখন তাদের একত্র করবেন তখন তারা কী বলবে, আয়াতটি তারই বর্ণনা। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। কারও কালেমা শাহাদাতকে ফাঁকা কসম বলার অধিকার এ আয়াত কাউকে দেয় না, সেদিন কারা এ কথা বলবে তা আন্দাজ করার অধিকারও নয়। সেই কসমের আসল চেহারা খুলে দেবেন আল্লাহ, সেই দিনে, এমন সাক্ষী দিয়ে যাদের ডাকার সাধ্য কোনো মানুষের নেই। এখানে সে কাজ কারও হাতে দেওয়া হয়নি।"
+          },
+          {
+            "en": "What it leaves a reader is an unexpected discovery. In the reports above, the place these people beg for is not that of someone without sin. It is that of someone who had sins and worshipped Allah alone. A believer who carries a heavy record is standing today where they will wish they had stood. That is no reason to feel safe about the record. It is a reason to bring it to Him now, while asking forgiveness is still open.",
+            "bn": "পাঠকের জন্য এখানে একটা অপ্রত্যাশিত উপলব্ধি আছে। উপরের বর্ণনাগুলোতে এরা যে জায়গাটুকু পাওয়ার জন্য মরিয়া, তা নিষ্পাপ মানুষের জায়গা নয়। তা এমন মানুষের জায়গা, যার গুনাহ ছিল, কিন্তু ইবাদত করত শুধু আল্লাহর। যে মুমিনের আমলনামা গুনাহে ভারী, সে আজ ঠিক সেখানেই দাঁড়িয়ে আছে, যেখানে দাঁড়াতে না পারার আফসোস তারা সেদিন করবে। তাই বলে সেই আমলনামা নিয়ে নিশ্চিন্ত থাকার সুযোগ নেই। বরং মাফ চাওয়ার দরজা খোলা থাকতেই তা নিয়ে আল্লাহর কাছে যাওয়া দরকার।"
+          },
+          {
+            "en": "The habit to watch is small and familiar. A fault is noticed, and a sentence is ready before any thought: it was not like that, I never said so, by Allah I did not. An oath comes easily when people can only take us at our word. 3:135 describes another reflex, that of people who, when they do something shameful or wrong themselves, remember Allah, ask forgiveness for their sins, and do not knowingly persist. The same tongue can learn either answer.",
+            "bn": "যে অভ্যাসের দিকে নজর রাখতে হবে, তা ছোট আর খুব চেনা। ভুলটা কারও চোখে পড়ল, আর ভাবার আগেই মুখে কথা তৈরি: ব্যাপারটা এমন ছিল না, আমি তো এমন বলিনি, আল্লাহর কসম আমি করিনি। সামনের মানুষটির যখন মুখের কথা মেনে নেওয়া ছাড়া উপায় থাকে না, তখন কসম সহজেই চলে আসে। ৩:১৩৫ আয়াতে আছে অন্য এক অভ্যাসের কথা। কিছু মানুষ অশ্লীল কাজ করে ফেললে বা নিজের উপর জুলুম করলে আল্লাহকে স্মরণ করে, গুনাহের জন্য মাফ চায়, আর জেনেশুনে তাতে লেগে থাকে না। একই জিভ দুটো জবাবের যেকোনোটাই শিখতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "6:25": {
     "sections": [
       {
