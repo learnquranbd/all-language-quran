@@ -66067,6 +66067,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you ask for more, say what you have already been given; and when you ask a worried person to trust you, show them good reason and be patient with their fear.",
     "lessonBn": "আরও চাওয়ার আগে যা পেয়েছেন তার কথা বলুন, আর উদ্বিগ্ন কাউকে ভরসা রাখতে বললে তাকে ভরসার কারণ দেখান, তার ভয়ের সাথে ধৈর্য ধরুন।"
+  },
+  "21:32": {
+    "reflectionEn": "There is a roof I have never paid for, never repaired and hardly ever noticed. It was over the house where I was born, and it is over every road I have taken since. Allah says that He made it, and that it is guarded. Then the verse turns to the people underneath: they turn away from its signs. It does not say that the signs were hidden. The sun and the moon were there every day, and the thought went no further. I know that kind of look. I check the sky for rain, or for the hour, and lower my eyes again. What if one look today went a step further, from the roof to the One who made it?",
+    "reflectionBn": "একটা ছাদ আছে, যার জন্য আমি কোনোদিন টাকা দিইনি, কোনোদিন মেরামত করিনি, খেয়ালও করেছি কদাচিৎ। যে ঘরে আমার জন্ম, তার উপরে ছিল এই ছাদ। এরপর যত পথে হেঁটেছি, সবখানে মাথার উপরে সে-ই ছিল। আল্লাহ বলছেন, এটা তাঁর বানানো, আর এটা সুরক্ষিত। তারপর আয়াত ফেরে নিচের মানুষের দিকে: তারা এর নিদর্শন থেকে মুখ ফিরিয়ে আছে। নিদর্শন লুকানো ছিল, এমন কথা আয়াতে নেই। সূর্য আর চাঁদ রোজই ছিল, ভাবনাটা শুধু আর এগোয়নি। এমন তাকানো আমার চেনা। বৃষ্টি হবে কি না দেখি, বেলা কত হলো দেখি, তারপর চোখ নামিয়ে নিই। আজ একটিবার যদি দৃষ্টি আরেক ধাপ এগোয়, ছাদ থেকে তাঁর কাছে যিনি এটা বানিয়েছেন?",
+    "pointsEn": [
+      "When did I last look up at the sky for no other reason than to look at it?",
+      "What has been over me or around me for so long that I no longer see it as a gift?",
+      "When something beautiful stops me, does my thought end with it, or go on to the One who made it?",
+      "Which sign do I pass every day that I could stand still before for one minute tomorrow?",
+      "What keeps my eyes so busy that they come back down before I have thought about anything?"
+    ],
+    "pointsBn": [
+      "শুধু দেখার জন্যই আকাশের দিকে শেষ কবে তাকিয়েছি?",
+      "কোন জিনিসটা এতকাল ধরে আমার মাথার উপরে বা চারপাশে আছে যে তাকে আর দান বলে মনেই হয় না?",
+      "সুন্দর কিছু দেখে যখন থমকে যাই, ভাবনাটা কি সেখানেই শেষ হয়, নাকি যিনি বানিয়েছেন তাঁর দিকে এগোয়?",
+      "রোজ কোন নিদর্শনের পাশ দিয়ে চলে যাই, কাল যার সামনে এক মিনিট দাঁড়াতে পারি?",
+      "কী আমার চোখকে এত ব্যস্ত রাখে যে কিছু ভাবার আগেই তা নিচে নেমে আসে?"
+    ],
+    "lessonEn": "The sky is a roof you did not build and do not guard; when you raise your eyes to it, do not lower them before you have thought of the One who made it.",
+    "lessonBn": "আকাশ এমন এক ছাদ, যা আপনি বানাননি, পাহারাও দেন না। চোখ তুলে তাকালে যিনি এটা বানিয়েছেন তাঁর কথা একবার না ভেবে চোখ নামাবেন না।"
   }
 };
 

@@ -2339,6 +2339,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:32": {
+    "sections": [
+      {
+        "h": {
+          "en": "Above the Roads, a Roof",
+          "bn": "পথের উপরে এক ছাদ"
+        },
+        "p": [
+          {
+            "en": "Wa ja'alna s-sama'a saqfan mahfuzan: and We made the sky a guarded roof. The verse before, 21:31, was about the ground, its mountains and its roads; here the listener has to lift his head. At-Tabari completes the phrase in his own words: a roof for the earth, raised high, masmukan. Al-Muyassar too has a roof for the earth, and adds that no pillar holds it up. A roof belongs to a house; follow the picture a little further than they do, and the house is the whole earth.",
+            "bn": "ওয়া জাআলনাস সামাআ সাকফাম মাহফূযা: আর আমি আকাশকে বানিয়েছি সুরক্ষিত ছাদ। আগের আয়াত, ২১:৩১, ছিল মাটির কথা, তার পাহাড় আর রাস্তার কথা। এ আয়াত শুনলে মাথা তুলতে হয়। তাবারী কথাটা পূর্ণ করেন নিজের ভাষায়: পৃথিবীর জন্য ছাদ, উঁচু করে তোলা, মাসমূক। মুয়াসসারেও আছে পৃথিবীর ছাদের কথা, সঙ্গে যোগ হয়েছে, কোনো খুঁটি একে তুলে ধরে নেই। ছাদ তো থাকে ঘরের উপরে। তাঁদের ছবিটা আর একটু এগিয়ে নিলে সেই ঘর হলো গোটা পৃথিবী।"
+          },
+          {
+            "en": "The verse has two halves, and they face opposite ways. The first says what Allah did: We made. The second says what people do with it: and they, from its signs, are turning away. Nothing in the sentence suggests that the sky is hidden or hard to find; it is a roof. How the sky is held up is told at 22:65, its adornment at 15:16, and the flames that guard it at 37:10 and 67:5.",
+            "bn": "আয়াতটির দুই ভাগ, আর দুই ভাগের মুখ দুই দিকে। প্রথম ভাগে আল্লাহ কী করেছেন: আমি বানিয়েছি। দ্বিতীয় ভাগে মানুষ তা নিয়ে কী করে: আর তারা এর নিদর্শন থেকে মুখ ফিরিয়ে আছে। আকাশ লুকানো, বা খুঁজে পাওয়া কঠিন, এমন কোনো ইঙ্গিত আয়াতে নেই, আকাশ তো ছাদ। আকাশ কীভাবে ধরে রাখা আছে, তা আছে ২২:৬৫ আয়াতের আলোচনায়। আকাশের সাজের কথা আছে ১৫:১৬ আয়াতে, আর পাহারার অগ্নিশিখার কথা ৩৭:১০ ও ৬৭:৫ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Tent the Arabs Knew",
+          "bn": "আরবদের চেনা তাঁবু"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains the roof with a picture. The sky is over the earth, he says, and it is like a dome upon it, a qubba. He then sets three other verses beside this one: 51:47, where Allah says that He built the sky; 91:5, which swears by the sky and speaks of its building; and 50:6, which asks whether they have not looked at the sky above them, how We built it and adorned it. One verb runs through all three, to build.",
+            "bn": "ছাদ কথাটা ইবন কাসীর বোঝান একটা ছবি দিয়ে। তিনি বলেন, আকাশ পৃথিবীর উপরে, যেন তার উপর এক গম্বুজ, কুব্বা। তারপর এর পাশে আনেন আরও তিনটি আয়াত। ৫১:৪৭ আয়াতে আল্লাহ বলেন, আকাশ তিনি নির্মাণ করেছেন। ৯১:৫ আয়াতে আছে আকাশের কসম, সঙ্গে তার নির্মাণের কথা। আর ৫০:৬ আয়াতে প্রশ্ন: তারা কি তাদের উপরের আকাশের দিকে তাকায়নি, কীভাবে আমি তা নির্মাণ করেছি আর সাজিয়েছি? তিনটি আয়াতেই ফিরে আসে একই ক্রিয়া, নির্মাণ করা।"
+          },
+          {
+            "en": "So he says what building means here. Building, he explains, is the pitching of a qubba, and for the word he recalls the hadith that speaks of Islam as built on five things, which is in al-Bukhari (8), from Ibn Umar (RA). Five supports, he says, and this is only so with tents, as the Arabs knew them. The hadith stands here for that one word; it does not speak about this verse. A reader can picture the tent: the supports set up, the covering raised, a family underneath. The image opens a word. It is not a measurement of the sky.",
+            "bn": "তাই তিনি বলে দেন, এখানে নির্মাণ মানে কী। নির্মাণ হলো কুব্বা খাটানো। শব্দটির জন্য তিনি মনে করিয়ে দেন সেই হাদীস, যেখানে ইসলামকে পাঁচটি জিনিসের উপর নির্মিত বলা হয়েছে। হাদীসটি আছে বুখারীতে (৮), ইবন উমর (রাঃ) থেকে। অর্থাৎ পাঁচটি খুঁটি, তিনি বলেন, আর এমনটা হয় কেবল তাঁবুর বেলায়, আরবরা যেমন তাঁবু চিনত। হাদীসটি এখানে এসেছে ওই একটি শব্দের জন্য। এ আয়াত নিয়ে তা কিছু বলে না। পাঠক তাঁবুটা মনে আঁকতে পারেন: খুঁটি দাঁড়াল, উপরে ছাউনি উঠল, নিচে একটি পরিবার। ছবিটা একটা শব্দ খোলার জন্য। এটা আকাশের মাপজোখ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guarded, but From What?",
+          "bn": "কীসের হাত থেকে সুরক্ষিত?"
+        },
+        "p": [
+          {
+            "en": "Mahfuz means guarded, kept safe. The verse does not say from what, and the commentators do not give one answer. Al-Qurtubi opens with the nearest: guarded from dropping and falling onto the earth. Al-Baghawi says the same, and al-Muyassar includes it. Al-Qurtubi and al-Baghawi bring the same proof, 22:65, which says that Allah holds back the sky from falling on the earth except by His permission. On this reading, one might say, those who are kept safe are the people underneath.",
+            "bn": "মাহফূয মানে সুরক্ষিত, যাকে আগলে রাখা হয়েছে। কীসের হাত থেকে, আয়াত তা বলে না, আর তাফসীরকারদের জবাবও এক নয়। কুরতুবী শুরু করেন সবচেয়ে কাছের জবাবটা দিয়ে: পৃথিবীর উপর খসে পড়া থেকে সুরক্ষিত। বাগাভীও তা-ই বলেন, মুয়াসসারেও কথাটা আছে। কুরতুবী আর বাগাভীর দলিল একই, ২২:৬৫ আয়াত: আল্লাহ আকাশকে ধরে রাখেন, যাতে তাঁর অনুমতি ছাড়া তা পৃথিবীর উপর না পড়ে। বলা যায়, এ ব্যাখ্যায় নিরাপদ থাকছে আসলে নিচের মানুষ।"
+          },
+          {
+            "en": "At-Tabari, in his own voice, gives another answer: We guarded it from every expelled devil. His words are the words of 15:17, and al-Qurtubi and al-Baghawi cite that verse when they pass on the same view. Al-Qurtubi gives it under the name of al-Farra', who has the sky guarded by the stars. Al-Baghawi introduces it with 'it is said', and names the shooting flames, ash-shuhub. On this one, what is kept safe would be the sky itself.",
+            "bn": "তাবারী নিজের কথায় দেন অন্য জবাব: আমি একে প্রত্যেক বিতাড়িত শয়তান থেকে রক্ষা করেছি। শব্দগুলো ১৫:১৭ আয়াতেরই শব্দ। একই মত জানাতে গিয়ে কুরতুবী আর বাগাভীও দলিল আনেন সেই আয়াত। কুরতুবী মতটি জানান ফাররার নামে, তাতে আকাশের পাহারা নক্ষত্র দিয়ে। বাগাভী শুরু করেন 'বলা হয়' দিয়ে, আর নাম নেন ছুটন্ত অগ্নিশিখার, শুহুব। সে হিসেবে এ ব্যাখ্যায় নিরাপদ রাখা হচ্ছে খোদ আকাশকে।"
+          },
+          {
+            "en": "Al-Muyassar shows that the two answers can stand together: the sky is guarded, so it does not fall, and the devils do not break through it. That is one commentary's way of joining them; al-Qurtubi and al-Baghawi list them as separate views. The verse leaves the word open, and nothing these commentaries report closes it. A reader can still take one thing from the word itself. The sky does not guard itself; it is guarded. And the One who says We made it is the One who keeps it.",
+            "bn": "মুয়াসসার দেখায়, দুটি জবাব একসঙ্গে দাঁড়াতে পারে: আকাশ সুরক্ষিত, তাই তা পড়ে যায় না, আর শয়তানেরাও তা ভেদ করে না। এভাবে মেলানো একটি তাফসীরের ধরন। কুরতুবী আর বাগাভী দুটিকে আলাদা মত হিসেবে সাজান। আয়াত শব্দটাকে খোলা রেখেছে, আর এসব তাফসীরে এমন কিছু নেই যা তা বন্ধ করে দেয়। তবু পাঠক শব্দটা থেকে নিজেই একটা কথা তুলে নিতে পারেন। আকাশ নিজেকে পাহারা দেয় না, তাকে পাহারায় রাখা হয়। যিনি বলছেন 'আমি বানিয়েছি', আগলেও রাখছেন তিনিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raised Beyond Every Reach",
+          "bn": "নাগালের বাইরে, অনেক উঁচুতে"
+        },
+        "p": [
+          {
+            "en": "Other glosses move from danger to height. Mujahid says simply marfu', raised; at-Tabari gives this from him with its chains, and al-Qurtubi and Ibn Kathir repeat it. Qatada says: a raised roof, and a wave held back. Ibn Kathir's own gloss joins the height to the guarding: high, and guarded from being reached. To a reader, the word that sounded like a lock now speaks of distance too.",
+            "bn": "আরও কিছু ব্যাখ্যা বিপদের কথা ছেড়ে যায় উচ্চতার কথায়। মুজাহিদ সোজা বলেন মারফূ, উঁচু করে তোলা। তাবারী কথাটি তাঁর থেকে সনদসহ আনেন, কুরতুবী আর ইবন কাসীরও তা উল্লেখ করেন। কাতাদা বলেন: উঁচু করে তোলা ছাদ, আর আটকে রাখা ঢেউ। ইবন কাসীরের নিজের ব্যাখ্যায় উচ্চতা আর পাহারা মিলে যায়: উঁচু, আর এমনভাবে রক্ষিত যে তার নাগাল পাওয়া যায় না। যে শব্দ শুনে পাঠকের তালার কথা মনে হয়েছিল, তা এবার তাঁকে দূরত্বের কথাও বলে।"
+          },
+          {
+            "en": "Al-Qurtubi also lists further views, each under the words 'it is said' and with no name: guarded from ruin and from being undone, and from anyone reaching it by some ruse; guarded, so that it needs no pillar; guarded from shirk and from sins. He chooses none of these. What he put first, in his own words and with 22:65 as its proof, was safety from falling; but he does not say that the other views are wrong.",
+            "bn": "কুরতুবী আরও কয়েকটি মত সাজান। প্রতিটির আগে 'বলা হয়', কারও নাম নেই। ধ্বংস আর ভাঙন থেকে সুরক্ষিত, কেউ কোনো ছলে সেখানে পৌঁছে যাবে, তা থেকেও। সুরক্ষিত, তাই তার খুঁটির দরকার নেই। শিরক আর গুনাহ থেকে সুরক্ষিত। এগুলোর কোনোটিই তিনি বেছে নেন না। সবার আগে, নিজের ভাষায় আর ২২:৬৫ আয়াতের দলিল দিয়ে, তিনি রেখেছিলেন পড়ে যাওয়া থেকে সুরক্ষার কথা। তবে বাকি মতগুলো ভুল, এমন কথাও তিনি বলেন না।"
+          },
+          {
+            "en": "None of this is offered here as a description of the heavens to be matched against the findings of any age. At-Tabari's rule, told at 21:33, is about another word, but it can be borrowed here: say what Allah said, and keep silent about what we do not know. What He said here is short. The sky is a roof, He made it, and it is guarded. That much is plain, and from there the verse moves on to the signs.",
+            "bn": "এসব কথার কোনোটিকে এখানে কোনো যুগের আবিষ্কারের সঙ্গে মেলানো হচ্ছে না। তাবারীর একটি নীতি বলা আছে ২১:৩৩ আয়াতের আলোচনায়। সেটি অন্য একটি শব্দ নিয়ে, তবে এখানেও তা ধার নেওয়া যায়: আল্লাহ যা বলেছেন তা বলা, আর যা আমরা জানি না তা নিয়ে চুপ থাকা। এখানে তিনি যা বলেছেন, তা ছোট। আকাশ ছাদ, তিনি তা বানিয়েছেন, আর তা সুরক্ষিত। এটুকু পরিষ্কার, আর এখান থেকেই আয়াত এগোয় নিদর্শনের কথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Signs Named After the Sky",
+          "bn": "আকাশের নামে যত নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "The second half speaks of ayatiha, its signs, the signs of the sky. Which are they? In at-Tabari's report Mujahid names the sun, the moon and the stars as the signs of the sky. At-Tabari says the same in his own voice, and so does al-Muyassar. Al-Qurtubi passes on Mujahid's view with the sun and the moon alone. Al-Baghawi names the sun, the moon and the stars, and leaves the list open with the words 'and others'.",
+            "bn": "দ্বিতীয় ভাগে আছে আয়াতিহা, তার নিদর্শন, অর্থাৎ আকাশের নিদর্শন। সেগুলো কী কী? তাবারীর বর্ণনায় মুজাহিদ বলেন, সূর্য, চাঁদ আর তারা হলো আকাশের নিদর্শন। তাবারী নিজের কথাতেও তা-ই বলেন, মুয়াসসারও। কুরতুবী মুজাহিদের মতটি জানান শুধু সূর্য আর চাঁদের নামে। বাগাভী সূর্য, চাঁদ আর তারার নাম নেন, তারপর 'এবং অন্যান্য' বলে তালিকাটা খোলা রাখেন।"
+          },
+          {
+            "en": "As-Sa'di opens it wider. This is general, he says, for all the signs of the sky, and he begins not with the lights but with the sky itself: its height, its breadth, its greatness, its lovely colour, its wondrous perfection. Only then come the stars, the sun and the moon. Al-Qurtubi's list has the winds and the clouds too, beside the night and the day. Read this way, a sign needs no clear night and no special hour. An ordinary blue morning is enough.",
+            "bn": "সা'দী কথাটাকে আরও ছড়িয়ে দেন। তিনি বলেন, এটি আকাশের সব নিদর্শনের বেলায় খাটে। আর তিনি শুরু করেন আলোগুলো দিয়ে নয়, খোদ আকাশ দিয়ে: তার উচ্চতা, তার প্রশস্ততা, তার বিশালতা, তার সুন্দর রং, তার বিস্ময়কর নিখুঁত গড়ন। তারা, সূর্য আর চাঁদ আসে এর পরে। কুরতুবীর তালিকায় রাত আর দিনের পাশে বাতাস আর মেঘও আছে। এভাবে পড়লে নিদর্শনের জন্য পরিষ্কার রাত লাগে না, বিশেষ কোনো সময়ও লাগে না। সাধারণ নীল সকালই যথেষ্ট।"
+          },
+          {
+            "en": "Al-Qurtubi also notices something small in the wording. The signs are called the sky's, though in other places Allah calls the signs His own. They are the sky's, he explains, because they are placed in it, and they are His because He is the One who makes them. Both are true at once. One could add that whoever stops at the first has seen the place and missed the Maker.",
+            "bn": "কুরতুবী শব্দের একটা ছোট ব্যাপারও খেয়াল করেন। নিদর্শনগুলোকে এখানে বলা হয়েছে আকাশের, অথচ অন্য জায়গায় আল্লাহ নিদর্শনকে নিজের বলেছেন। তিনি বুঝিয়ে দেন: এগুলো আকাশের, কারণ এগুলো আকাশেই রাখা হয়েছে। আর এগুলো আল্লাহর, কারণ এগুলো তিনিই বানান। দুটি কথাই একসঙ্গে সত্যি। এর সঙ্গে যোগ করা যায়, যে প্রথম কথাটিতে এসে থেমে যায়, সে জায়গাটা দেখেছে, যিনি বানিয়েছেন তাঁকে খেয়াল করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen Daily, Never Considered",
+          "bn": "রোজ দেখা, তবু না ভাবা"
+        },
+        "p": [
+          {
+            "en": "Mu'ridun, turning away: but from what? Hardly from the bare sight of it. The people spoken of lived under this same sky. At-Tabari explains that they turn away from thinking about its signs, and from pondering the proofs against them that Allah has placed there: that the One who created it is One, and that worship should belong only to the One who arranges it and set it in order. Al-Baghawi says they do not reflect on the signs or take a lesson from them. Al-Muyassar calls them heedless, distracted from thinking.",
+            "bn": "মু'রিদূন, তারা মুখ ফিরিয়ে আছে। কিন্তু কী থেকে? শুধু চোখে দেখা থেকে নিশ্চয় নয়। যাদের কথা হচ্ছে, তারা এই একই আকাশের নিচে বাস করত। তাবারী বুঝিয়ে দেন, তারা মুখ ফেরায় আকাশের নিদর্শন নিয়ে ভাবা থেকে, আর সেখানে তাদের বিরুদ্ধে আল্লাহর যে প্রমাণ আছে তা নিয়ে চিন্তা করা থেকে। প্রমাণটা এই যে এর স্রষ্টা এক, আর ইবাদত কেবল তাঁরই হওয়া উচিত, যিনি এসব চালান, এসব সাজিয়েছেন। বাগাভী বলেন, তারা নিদর্শন নিয়ে ভাবে না, শিক্ষাও নেয় না। মুয়াসসার তাদের বলে গাফেল, ভাবনা থেকে মন সরে যাওয়া মানুষ।"
+          },
+          {
+            "en": "Ibn Kathir reads the line beside 12:105: how many a sign in the heavens and the earth they pass by, turning away from it. They do not think, he says, about the great breadth and the dazzling height that Allah created there, or about what He adorned it with. Al-Qurtubi follows the thought to its end. Had they looked and taken the lesson, they would have known that the sky has a Maker with power, who could not possibly have a partner.",
+            "bn": "ইবন কাসীর কথাটা পড়েন ১২:১০৫ আয়াতের পাশে রেখে: আকাশ আর পৃথিবীতে কত নিদর্শনের পাশ দিয়ে তারা চলে যায়, মুখ ফিরিয়ে। তিনি বলেন, আল্লাহ সেখানে যে বিরাট প্রশস্ততা আর চোখ ধাঁধানো উচ্চতা সৃষ্টি করেছেন, যা দিয়ে তা সাজিয়েছেন, তা নিয়ে তারা ভাবে না। কুরতুবী চিন্তাটাকে শেষ পর্যন্ত নিয়ে যান। তারা যদি তাকাত আর শিক্ষা নিত, তবে জানত যে আকাশের একজন ক্ষমতাবান নির্মাতা আছেন, তাঁর কোনো শরিক থাকা অসম্ভব।"
+          },
+          {
+            "en": "The commentators say who is meant. For at-Tabari it is these idolaters; for al-Qurtubi and al-Baghawi, the disbelievers. The verse describes their turning away, and it licenses nothing against any living person or community. Nor does it let anyone decide what another person is thinking when he looks up. As-Sa'di's longer comment, on the benefits of the sky's order and the end appointed for it, is told at 21:33.",
+            "bn": "কাদের কথা হচ্ছে, তাফসীরকারেরা তা বলে দেন। তাবারীর কথায় এই মুশরিকরা। কুরতুবী আর বাগাভীর কথায় কাফিররা। আয়াত তাদের মুখ ফেরানোর বর্ণনা দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো অনুমতি এতে নেই। অন্য কেউ আকাশের দিকে তাকিয়ে কী ভাবছে, তা ঠিক করে দেওয়ার সুযোগও এ আয়াত কাউকে দেয় না। আকাশের শৃঙ্খলার উপকার আর তার নির্ধারিত শেষ নিয়ে সা'দীর লম্বা কথাটি বলা আছে ২১:৩৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith graded sound to this verse itself, so none is quoted. Ibn Kathir closes with a story from Ibn Abi ad-Dunya's book on reflection, at-Tafakkur wa-l-I'tibar, about a worshipper of an earlier people and a look at the sky without thought. It is not a hadith, and he gives no chain for it, so it is only named here. The verse makes its point without it: a roof, its signs, and people who turn away.",
+            "bn": "এখানে পড়া কোনো তাফসীরে খোদ এ আয়াতের সঙ্গে সহীহ বলে চিহ্নিত কোনো হাদীস যুক্ত করা হয়নি, তাই কোনো হাদীস উদ্ধৃত করা হলো না। ইবন কাসীর শেষ করেন ইবন আবিদ দুনইয়ার চিন্তা-ভাবনা বিষয়ক বই আত-তাফাক্কুর ওয়াল ইতিবারের একটি কাহিনি দিয়ে। তা আগের যুগের এক ইবাদতকারী আর না ভেবে আকাশে তাকানো নিয়ে। এটা হাদীস নয়, এর কোনো সনদও তিনি দেননি। তাই এখানে শুধু নামটুকু থাকল। আয়াতের কথা এটা ছাড়াই পরিষ্কার: এক ছাদ, তার নিদর্শন, আর মুখ ফিরিয়ে থাকা মানুষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before I Lower My Eyes",
+          "bn": "চোখ নামিয়ে নেওয়ার আগে"
+        },
+        "p": [
+          {
+            "en": "The verse is about people who denied, but the habit it names is easy to catch. I look up to see whether it will rain, or how late it has grown. I get my answer and look down again. There is nothing wrong in a look like that. It is only that this roof has been there all my life, and what is always there is the easiest thing to stop seeing. Who thinks about the roof of the house he was born in until the day it leaks?",
+            "bn": "আয়াতটি তাদের নিয়ে, যারা অস্বীকার করেছিল। তবে যে অভ্যাসের কথা এতে আছে, তা সহজেই নিজের মধ্যে ঢুকে পড়ে। আমি উপরে তাকাই বৃষ্টি হবে কি না দেখতে, বেলা কত গড়াল বুঝতে। জবাব পাই, চোখ নামিয়ে নিই। এমন তাকানোয় দোষের কিছু নেই। ব্যাপার শুধু এই, ছাদটা সারা জীবন ধরে আছে, আর যা সব সময় থাকে, তা-ই সবচেয়ে সহজে নজর এড়ায়। যে ঘরে জন্ম, তার ছাদের কথা কে ভাবে, যতদিন না তা চুঁইয়ে পানি পড়ে?"
+          },
+          {
+            "en": "So the change can be small. The next time I raise my eyes I can leave them there a moment longer and finish the look: Allah made this, Allah guards it, and I live under it. A grey afternoon will do as well as a night full of stars. The next verse, 21:33, opens with the words and it is He, and that, as I read it, is where the look was meant to arrive. Turning away can begin with eyes lowered without a thought. Turning back can begin as small, with a lifted head.",
+            "bn": "বদলটা তাই ছোটই হতে পারে। পরের বার চোখ তুললে আর একটু সময় উপরে রাখতে পারি, দেখাটা শেষ করতে পারি: আল্লাহ এটা বানিয়েছেন, আল্লাহ এটা আগলে রাখছেন, আর আমি এর নিচে বেঁচে আছি। তারাভরা রাত যেমন, মেঘলা বিকেলেও তেমনই চলবে। পরের আয়াত, ২১:৩৩, শুরু হয় 'আর তিনিই' দিয়ে। আমি যেভাবে পড়ি, দৃষ্টির পৌঁছানোর কথা ছিল সেখানেই। মুখ ফেরানো শুরু হতে পারে না ভেবে চোখ নামানো থেকে। ফিরে আসাও শুরু হতে পারে তেমনই ছোট কিছু দিয়ে, মাথাটা একবার তুলে।"
+          }
+        ]
+      }
+    ]
+  },
   "21:33": {
     "sections": [
       {
