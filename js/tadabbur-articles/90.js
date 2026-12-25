@@ -1191,6 +1191,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "90:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Meal's Second Guest",
+          "bn": "খাবারের দ্বিতীয় মেহমান"
+        },
+        "p": [
+          {
+            "en": "Aw miskinan dha matrabah: or a needy person in the dust. The verse is four words in Arabic, and the opening aw, or, hangs it on what came before. The feeding on a day of severe hunger belongs to 90:14, and the first person fed, an orphan near of kin, to 90:15. Al-Muyassar repeats the frame when it explains the two verses together: feeding, on a day of severe famine, an orphan from among the relatives, or a destitute poor person who has nothing.",
+            "bn": "আও মিসকীনান যা মাতরাবাহ: অথবা ধুলোয় পড়ে থাকা কোনো মিসকীনকে। আরবীতে আয়াতটিতে চারটি শব্দ। শুরুর আও, মানে অথবা, একে আগের কথার সঙ্গে বেঁধে দেয়। প্রচণ্ড ক্ষুধার দিনে খাওয়ানোর কথা আছে ৯০:১৪ আয়াতে, আর যাকে প্রথম খাওয়ানো হবে, সেই নিকটাত্মীয় ইয়াতীমের কথা ৯০:১৫ আয়াতে। মুয়াসসার দুই আয়াতের ব্যাখ্যা একসঙ্গে দিতে গিয়ে পুরো কাঠামোটা আবার মনে করিয়ে দেয়: কঠিন দুর্ভিক্ষের দিনে আত্মীয়দের মধ্যকার কোনো ইয়াতীমকে খাওয়ানো, অথবা এমন নিঃস্ব গরীবকে, যার কাছে কিছুই নেই।"
+          },
+          {
+            "en": "This article stays with the two words that end the verse, dha matrabah. The steep pass has its reflection at 90:12, and the orphan and the day of hunger have theirs at 90:15. Three verses in a row close on words with the same ring: masghabah, hunger; maqrabah, kinship; matrabah, which has the ground in it. The first describes a day and the second a family tie. The third describes how low a person has been brought.",
+            "bn": "এ আলোচনা থাকবে আয়াতের শেষ দুই শব্দ নিয়ে: যা মাতরাবাহ। দুর্গম গিরিপথের কথা আছে ৯০:১২ আয়াতের আলোচনায়, ইয়াতীম আর ক্ষুধার দিনের কথা ৯০:১৫ আয়াতের আলোচনায়। পরপর তিনটি আয়াত শেষ হয় একই সুরের শব্দে: মাসগাবাহ, ক্ষুধা; মাকরাবাহ, আত্মীয়তা; আর মাতরাবাহ, যার ভেতরে মাটি আছে। প্রথমটি একটি দিনের কথা বলে, দ্বিতীয়টি পারিবারিক বন্ধনের। তৃতীয়টি বলে, একজন মানুষ কতটা নিচে নেমে যেতে বাধ্য হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word With Soil in It",
+          "bn": "যে শব্দে মাটি লেগে আছে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes matrabah as a word on the pattern maf'alah, from tariba ar-rajul, which he explains as: dust touched the man. Al-Baghawi takes it from the same verb, as its verbal noun, but gives the verb its other sense: tariba means he became poor. The two do not hear quite the same thing. For one, the word begins with earth on a body. For the other, it has already become a plain word for poverty.",
+            "bn": "তাবারীর মতে মাতরাবাহ শব্দটি মাফআলাহ ছাঁচের, এসেছে তারিবার রাজুল থেকে। এর অর্থ তিনি করেন: লোকটির গায়ে ধুলো লাগল। বাগাভীও শব্দটি আনেন একই ক্রিয়া থেকে, একে ক্রিয়ামূল ধরে। তবে ক্রিয়াটির অন্য অর্থ নেন তিনি: তারিবা মানে সে গরীব হয়ে গেল। দুজন ঠিক এক জিনিস শোনেন না। একজনের কাছে শব্দটির শুরু মানুষের গায়ে লাগা মাটি থেকে। আরেকজনের কাছে তা অভাব বোঝানোরই সোজা একটি শব্দ।"
+          },
+          {
+            "en": "Al-Qurtubi adds Abu Hamid al-Kharzanji, who ties matrabah to a word of the same root for hard circumstances. The passage then quotes a line by al-Hudhali: when a guest stopped in our land, we shed the blood of camels fi turbat al-hal, in the dust of our condition. The line is there for its vocabulary, but read as a scene it shows hosts who are hard pressed themselves and still feed whoever comes.",
+            "bn": "কুরতুবী এখানে আবু হামিদ খারযানজীর কথাও আনেন। তিনি মাতরাবাহকে জোড়েন একই ধাতুর এমন এক শব্দের সঙ্গে, যার অর্থ কঠিন অবস্থা। এরপর আসে হুযালীর কবিতার একটি চরণ: আমাদের দেশে কোনো মেহমান নামলে আমরা উটের রক্ত ঝরাতাম ফী তুরবাতিল হাল, অর্থাৎ আমাদের দুরবস্থার ধুলোর মধ্যেই। চরণটি আনা হয়েছে শব্দের প্রমাণ হিসেবে। তবে দৃশ্য হিসেবে পড়লে দেখা যায়, মেজবান নিজেই টানাটানিতে আছে, তবু যে এসেছে তাকে খাওয়াচ্ছে।"
+          },
+          {
+            "en": "Ibn Kathir brings in a second word for the ground. He glosses the miskin here as faqir mudqi', a poor man in utter want, clinging to the dust, and notes that dust is also called ad-daq'a'. So more than one Arabic word for deep poverty carries soil inside it. At 72:15 Ibn Zayd uses the root of this verse to set tarib, the destitute, against mutrib, the rich; the reflection there has that comparison.",
+            "bn": "ইবন কাসীর মাটির আরেকটি শব্দ সামনে আনেন। এখানকার মিসকীনকে তিনি বলেন ফাকীর মুদকি, অর্থাৎ এমন নিঃস্ব গরীব যে ধুলোর সঙ্গে লেগে আছে। সঙ্গে জানিয়ে দেন, ধুলোর আরেক নাম আদ-দাকআ। তাহলে চরম অভাব বোঝাতে আরবীর একাধিক শব্দের ভেতরেই মাটি মিশে আছে। ৭২:১৫ আয়াতে ইবন যায়দ এ আয়াতের ধাতু দিয়েই তারিব আর মুতরিবকে মুখোমুখি দাঁড় করান, একজন নিঃস্ব, অন্যজন ধনী। সে তুলনা ওই আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Between Him and Ground",
+          "bn": "মাটি আর তার মাঝে কিছু নেই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sorts what the early commentators said into three sides. The first is the man who clings to the dust. He brings it from Ibn 'Abbas (RA) by many chains, and the wording shifts a little from chain to chain: he has no shelter but the dust; nothing covers him but the dust; nothing protects him from it; he sticks to it from the severity of poverty; he is cast down on the road, with no house but the dust.",
+            "bn": "আগের যুগের মুফাসসিরদের কথা তাবারী তিনটি ভাগে সাজান। প্রথম ভাগে আছে সেই মানুষ, যে ধুলোর সঙ্গে লেগে আছে। কথাটি তিনি অনেকগুলো সূত্রে ইবন আব্বাস (রাঃ) থেকে আনেন, আর সূত্রভেদে শব্দ সামান্য বদলায়। ধুলো ছাড়া তার কোনো আশ্রয় নেই। ধুলো ছাড়া তাকে ঢাকার কিছু নেই। ধুলো থেকে তাকে বাঁচানোর কিছু নেই। অভাবের তীব্রতায় সে মাটির সঙ্গে লেগে গেছে। সে রাস্তায় পড়ে আছে, ধুলো ছাড়া তার কোনো ঘর নেই।"
+          },
+          {
+            "en": "Mujahid, through whom most of those chains run, says it in his own name as well: fallen in the dust, or cast on the ground with nothing to keep him from it. Al-Qurtubi's version of him is more exact: neither clothing nor anything else shields him from the dust. 'Ikrimah says: clinging to the ground out of need. Al-Baghawi and as-Sa'di give this sense as their own gloss, the first from his poverty and harm, the second from need and necessity.",
+            "bn": "এসব সূত্রের বেশির ভাগই গেছে মুজাহিদের মাধ্যমে। তিনি নিজের কথা হিসেবেও এটি বলেন: সে ধুলোয় পড়ে গেছে, কিংবা মাটিতে পড়ে আছে, তা থেকে আগলে রাখার কিছু নেই। কুরতুবীর উদ্ধৃতিতে মুজাহিদের কথা আরও নির্দিষ্ট: কাপড় বা অন্য কিছু, কোনোটিই তাকে ধুলো থেকে আড়াল করে না। ইকরিমা বলেন, অভাবের কারণে সে মাটির সঙ্গে লেগে আছে। বাগাভী আর সা'দী এ অর্থই নেন নিজেদের ব্যাখ্যা হিসেবে। বাগাভী কারণ বলেন তার দারিদ্র্য ও দুর্দশা, সা'দী বলেন প্রয়োজন ও নিরুপায় অবস্থা।"
+          },
+          {
+            "en": "Put side by side, these phrases describe what is missing, not what the man is like. No house, no clothing that would serve, nothing at all between a body and the bare earth. None of the commentaries read here describes his face, his manners or his past. The reader is told what he needs, which is all that someone bringing food would have to know.",
+            "bn": "কথাগুলো পাশাপাশি রাখলে বোঝা যায়, এখানে মানুষটি কেমন তা বলা হয়নি, বলা হয়েছে তার কী নেই। ঘর নেই, কাজে লাগার মতো কাপড় নেই, শরীর আর খালি মাটির মাঝে কিছুই নেই। তার চেহারা, আচরণ বা অতীত নিয়ে এখানে পড়া তাফসীরগুলোর কোনোটি কিছু বলে না। পাঠক শুধু জানতে পারে তার কী দরকার। যে খাবার নিয়ে যাবে, তার এর বেশি জানার দরকারও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Poor Without Visible Dust",
+          "bn": "ধুলো চোখে না পড়লেও অভাবী"
+        },
+        "p": [
+          {
+            "en": "The second side in at-Tabari moves the weight from the place to the need. He is the person in want, they said, whether he clings to the dust or not, and the phrase comes only from the saying tariba ar-rajul, the man became poor. Ibn 'Abbas (RA) is reported here too, through another chain: in severe need. Ibn Zayd says: a man with a need, and the tarib is the needy man. 'Ikrimah says: the muharaf who has no wealth, the luckless man described at 70:25.",
+            "bn": "তাবারীর দ্বিতীয় ভাগে জোরটা জায়গা থেকে সরে আসে অভাবের দিকে। এঁদের কথা হলো, সে অভাবী মানুষ, ধুলোয় লেগে থাকুক বা না থাকুক। কথাটা এসেছে কেবল তারিবার রাজুল থেকে, মানে লোকটি গরীব হয়ে গেল। অন্য এক সূত্রে এখানেও ইবন আব্বাস (রাঃ)-এর কথা আছে: তীব্র অভাবী। ইবন যায়দ বলেন, যার প্রয়োজন আছে; তারিব মানেই অভাবী। ইকরিমা বলেন, এমন মুহারাফ যার কোনো সম্পদ নেই। এই ভাগ্যবিড়ম্বিত মানুষটির পরিচয় আছে ৭০:২৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "If the dust is an idiom for want, then the person the verse means may be wearing clean clothes and standing under a roof. He may be a neighbour whose income has stopped. The needy who do not ask, and so go unnoticed, are the subject of 2:273, where the Prophet's ﷺ saying on who the miskin is has its place. How miskin differs from faqir is set out at 9:60 and 18:79. Here the verse adds a degree: need that has gone as far down as need can go.",
+            "bn": "ধুলো যদি অভাবেরই আরেক নাম হয়, তাহলে আয়াতের মানুষটির গায়ে পরিষ্কার জামা থাকতে পারে, মাথার উপর ছাদও থাকতে পারে। হতে পারে সে এমন কোনো প্রতিবেশী, যার রোজগার বন্ধ হয়ে গেছে। যে অভাবী হাত পাতে না বলে কারও চোখেও পড়ে না, তার কথা ২:২৭৩ আয়াতে। মিসকীন কে, তা নিয়ে নবী ﷺ-এর কথাটিও সেখানে আছে। মিসকীন আর ফকিরের তফাত আছে ৯:৬০ ও ১৮:৭৯ আয়াতের আলোচনায়। এ আয়াত যোগ করে অভাবের মাত্রা: যে অভাব নামতে নামতে একেবারে তলায় ঠেকেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Whole Household Brought Low",
+          "bn": "গোটা সংসার যখন মাটিতে"
+        },
+        "p": [
+          {
+            "en": "The third side looks at the whole family. He is the man with many dependants, who have been pressed to the dust by hardship and severe need. Ibn 'Abbas (RA) appears again, by yet another chain: a needy person with children and dependants, with no kinship between you and him. Sa'id ibn Jubayr says: a man with dependants. Qatadah says: we used to be told that the tarib is the man with dependants who has nothing. Ad-Dahhak says: dependants clinging to the ground from poverty and strain.",
+            "bn": "তৃতীয় ভাগের চোখ গোটা পরিবারের দিকে। তার উপর নির্ভর করে অনেকে, আর কষ্ট ও তীব্র অভাব তাদের সবাইকে ধুলোয় নামিয়ে এনেছে। আরও এক সূত্রে ইবন আব্বাস (রাঃ) আবার আসেন: সন্তান আর পরিবারের ভার বওয়া এক মিসকীন, যার সঙ্গে তোমার কোনো আত্মীয়তা নেই। সাঈদ ইবন জুবাইর বলেন, পরিবারের ভার যার কাঁধে। কাতাদা বলেন, আমাদের বলা হতো, তারিব সেই মানুষ, যার উপর পরিবারের ভার অথচ হাতে কিছু নেই। দাহহাক বলেন, দারিদ্র্য আর কষ্টে মাটির সঙ্গে লেগে থাকা পোষ্যরা।"
+          },
+          {
+            "en": "This widens the meal. The verse names a single needy person, but on this reading a family stands behind him, and whoever feeds him is feeding them as well. Ibn Kathir adds Muqatil ibn Hayyan to those who read it so. The dust is no longer a picture of a lone figure at the roadside.",
+            "bn": "এতে খাবারের পরিধি বড় হয়ে যায়। আয়াতে মিসকীন একজনই, কিন্তু এ ব্যাখ্যায় তার পেছনে দাঁড়িয়ে আছে গোটা পরিবার। তাকে যে খাওয়ায়, সে তাদেরও খাওয়ায়। যাঁরা এভাবে পড়েছেন, ইবন কাসীর তাঁদের সঙ্গে মুকাতিল ইবন হাইয়ানের নামও যোগ করেন। ধুলো তখন আর শুধু পথের ধারে একা পড়ে থাকা মানুষের ছবি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Name, Several Answers",
+          "bn": "একই নাম, কয়েকটি জবাব"
+        },
+        "p": [
+          {
+            "en": "The three sides are not three camps. Ibn 'Abbas (RA) stands on all of them. 'Ikrimah is on the first and the second. Sa'id ibn Jubayr passes on the first from Ibn 'Abbas and gives the third in his own name. Anyone who wants to pin one reading to one man will not manage it. At-Tabari does not try; he lets the same names come round again.",
+            "bn": "তিনটি ভাগ মানে তিনটি আলাদা দল নয়। ইবন আব্বাস (রাঃ) আছেন সব ভাগেই। ইকরিমা আছেন প্রথম আর দ্বিতীয় ভাগে। সাঈদ ইবন জুবাইর প্রথম কথাটি ইবন আব্বাস (রাঃ) থেকে পৌঁছে দেন, আর তৃতীয়টি বলেন নিজের নামে। একটি ব্যাখ্যাকে একজন মানুষের সঙ্গে বেঁধে ফেলতে চাইলে তা হওয়ার নয়। তাবারী সে চেষ্টাও করেন না, একই নাম বারবার ফিরে আসতে দেন।"
+          },
+          {
+            "en": "Then he chooses. The soundest view, he says, is that it means a needy person who has clung to the dust from poverty and need, because that is the plain sense, and because matrabah comes from dust touching a man. Al-Qurtubi's own opening is softer by a single word, ka'annahu, as if: he has nothing, so that it is as if he had clung to the dust from poverty, with no shelter but the dust. In at-Tabari the earth is a fact; in al-Qurtubi it can also be a likeness.",
+            "bn": "এরপর তিনি নিজে বেছে নেন। তাঁর মতে সবচেয়ে সঠিক কথা হলো, এখানে এমন মিসকীনের কথা, যে দারিদ্র্য আর অভাবে ধুলোর সঙ্গে লেগে গেছে। কারণ শব্দের প্রকাশ্য অর্থ এটাই, আর মাতরাবাহ এসেছে মানুষের গায়ে ধুলো লাগা থেকে। কুরতুবীর শুরুর কথাটা একটি শব্দের জন্য একটু নরম: কাআন্নাহু, যেন। তার কিছুই নেই, এতটাই যে মনে হয় যেন অভাবে সে ধুলোর সঙ্গে লেগে গেছে, ধুলো ছাড়া তার আশ্রয় নেই। তাবারীর কাছে মাটি বাস্তব, কুরতুবীর কথায় তা উপমাও হতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Debtor, Patient, Stranger",
+          "bn": "ঋণী, রোগী, পরদেশি"
+        },
+        "p": [
+          {
+            "en": "Beside these three, al-Qurtubi and Ibn Kathir keep a shorter list in which each speaker points to a particular person. 'Ikrimah: the man in debt; in Ibn Kathir's wording, the poor man who owes and is in need. Abu Sinan: the man with a chronic illness. Sa'id ibn Jubayr, in a further answer: the man who has nobody. Each is a different way to reach the ground: a loan, a body that does not recover, a life with no one left to call.",
+            "bn": "এই তিনটি ভাগের পাশে কুরতুবী আর ইবন কাসীর আরও ছোট একটি তালিকা রাখেন। সেখানে প্রত্যেকে একজন নির্দিষ্ট মানুষের দিকে আঙুল তোলেন। ইকরিমা: যে ঋণী; ইবন কাসীরের ভাষায়, এমন গরীব যার ঘাড়ে ঋণ আর হাতে অভাব। আবু সিনান: যে দীর্ঘদিনের রোগী। সাঈদ ইবন জুবাইরের আরেক জবাব: যার কেউ নেই। মাটিতে এসে ঠেকার পথ একেক জনের একেক রকম: ধারের টাকা, সেরে না ওঠা শরীর, ডাকার মতো কেউ না থাকা জীবন।"
+          },
+          {
+            "en": "The last on the list turns on another sense of soil. 'Ikrimah reports from Ibn 'Abbas (RA) that the man of matrabah is al-ba'id at-turbah, he whose own soil is far away, that is, the stranger far from his homeland. Ibn Kathir gives the same report, with Ibn Abi Hatim's explanation in nearly the same words. Now the dust is not under the man but behind him, the earth of a home he cannot reach. People who work or shelter far from their own country will know what is meant.",
+            "bn": "তালিকার শেষ কথাটি মাটির আরেক অর্থ ধরে। ইকরিমা ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, মাতরাবাহর মানুষটি হলো আল-বাঈদুত তুরবাহ, যার নিজের মাটি অনেক দূরে, অর্থাৎ স্বদেশ থেকে দূরে থাকা পরদেশি। ইবন কাসীরও এ বর্ণনা আনেন, আর ইবন আবী হাতিমের ব্যাখ্যা দেন প্রায় একই শব্দে। এখানে ধুলো আর মানুষটির নিচে নেই, আছে তার পেছনে: যে বাড়িতে সে ফিরতে পারছে না, সেই বাড়ির মাটি। কাজের খোঁজে বা আশ্রয়ের জন্য যারা নিজের দেশ থেকে দূরে থাকে, তারা কথাটা বুঝবে।"
+          },
+          {
+            "en": "Ibn Kathir closes his list with a short judgement: all of these are close in meaning. He does not ask the reader to choose the debtor over the patient, or the stranger over the father of many. Need has more than one road to the ground, and the verse has a single word wide enough for people who arrive by any of them.",
+            "bn": "ইবন কাসীর তালিকা শেষ করেন ছোট একটি মন্তব্যে: এ সবগুলোর অর্থ কাছাকাছি। রোগীকে ফেলে ঋণীকে, কিংবা অনেক সন্তানের বাবাকে ফেলে পরদেশিকে বেছে নিতে তিনি পাঠককে বলেন না। অভাবের পথ একটি নয়, তবে সব পথই মাটিতে এসে ঠেকে। যে যে পথেই আসুক, সবার জায়গা হয়ে যায় আয়াতের এই একটি শব্দে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fed Without Being Family",
+          "bn": "আত্মীয় নয়, তবু পাতে ভাগ"
+        },
+        "p": [
+          {
+            "en": "Set beside 90:15, a phrase in the third side's report from Ibn 'Abbas (RA) stands out: no kinship between you and him. The orphan of the verse before was dha maqrabah, tied to the giver by family, and the reflection there shows how a gift to kin counts twice. The needy person here brings no such tie. On this report his claim is his need and nothing more, and the surah still counts feeding him as part of the climb.",
+            "bn": "৯০:১৫ আয়াতের পাশে রাখলে তৃতীয় ভাগে ইবন আব্বাস (রাঃ)-এর বর্ণনার একটি কথা চোখে পড়ে: যার সঙ্গে তোমার কোনো আত্মীয়তা নেই। আগের আয়াতের ইয়াতীম ছিল যা মাকরাবাহ, দাতার সঙ্গে তার রক্তের টান। আত্মীয়কে দিলে কীভাবে দুই দিকের সওয়াব মেলে, তা ওই আয়াতের আলোচনায় আছে। এখানকার মিসকীনের তেমন কোনো বাঁধন নেই। এ বর্ণনায় তার দাবি শুধু তার অভাব। তবু তাকে খাওয়ানোকেও সূরা গিরিপথে চড়ারই অংশ ধরে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an measures the reward by the same need. Feeding any hungry person is an act of great reward, it says on this passage, and feeding certain people carries more; the poorer the person is, the greater the reward for the spender. Our own gifts often travel the other way, towards people who can return them.",
+            "bn": "মাআরিফুল কুরআন সওয়াবও মাপে ওই অভাব দিয়েই। এ অংশের ব্যাখ্যায় বলা হয়েছে, যেকোনো ক্ষুধার্তকে খাওয়ানো বড় সওয়াবের কাজ, আর কিছু মানুষকে খাওয়ালে সওয়াব আরও বেশি। মানুষটি যত গরীব, খরচ যে করে তার সওয়াবও তত বড়। অথচ আমাদের উপহার প্রায়ই উল্টো পথে চলে, যায় তাদের কাছে যারা ফিরিয়ে দিতে পারবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where He Lies, Where He Stands",
+          "bn": "ধুলোয় জায়গা, আল্লাহর কাছে মর্যাদা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. A general narration, not tied to it, belongs beside the dust. In Sahih Muslim (2622) Abu Hurayrah (RA) reports from the Prophet ﷺ that there are people with unkempt hair, pushed away at the doors, whose oath Allah would fulfil if they swore by Him. The Arabic says ash'ath, unkempt, which is not the word of this verse, but the point carries over: people push such a person from their doors, and Allah honours his oath.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি। তবে একটি সাধারণ হাদীস এই ধুলোর পাশে রাখার মতো, যদিও তা এ আয়াতের সঙ্গে বাঁধা নয়। সহীহ মুসলিমে (২৬২২) আবু হুরায়রা (রাঃ) নবী ﷺ থেকে বর্ণনা করেন যে, এলোমেলো চুলের এমন মানুষও আছে, যাদের দরজা থেকে তাড়িয়ে দেওয়া হয়, অথচ তারা আল্লাহর নামে কসম করলে আল্লাহ তা পূরণ করেন। আরবীতে শব্দটি আশআস, উশকোখুশকো; এ আয়াতের শব্দ সেটি নয়। তবু কথাটা এখানেও খাটে: মানুষ যাকে দরজা থেকে ঠেলে দেয়, আল্লাহ তার কসমের মান রাখেন।"
+          },
+          {
+            "en": "So the dust says where a man has been left, and nothing about where he stands with Allah. The commentators name poverty, need, harm and strain as what brought him there, and in none of the texts read here is he blamed for it. Nor does the verse make him something to look at. A meal given in order to be seen giving it belongs with the boast of 90:6, not with this climb.",
+            "bn": "তাই ধুলো শুধু জানায় একজন মানুষকে কোথায় ফেলে রাখা হয়েছে, আল্লাহর কাছে তার মর্যাদা নিয়ে কিছুই বলে না। কেন সে সেখানে, তার কারণ হিসেবে তাফসীরকারেরা বলেন দারিদ্র্য, অভাব, দুর্দশা আর কষ্টের কথা। এখানে পড়া কোনো লেখায় এর জন্য তাকে দোষ দেওয়া হয়নি। আয়াত তাকে তাকিয়ে দেখার জিনিসও বানায় না। লোকে দেখবে বলে যে খাবার দেওয়া হয়, তার জায়গা ৯০:৬ আয়াতের বড়াইয়ের পাশে, এই চড়াইয়ে নয়।"
+          },
+          {
+            "en": "Two limits belong here. The man of 90:11 who did not take the climb is described as the text describes him, and that licenses nothing against any living person or community. And this article rules nothing on who may receive zakah, a question taken up at 9:60. What the verse itself asks is plain: on a hard day, food for a person who has nothing.",
+            "bn": "দুটি সীমা এখানে বলে রাখা দরকার। ৯০:১১ আয়াতে যে মানুষটি গিরিপথে পা বাড়ায়নি, আয়াত তার যে বর্ণনা দেয়, তা কেবল তারই বর্ণনা। এর জোরে জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করা বা বলার অনুমতি নেই। আর যাকাত কে পাবে, সে ব্যাপারে এ লেখা কোনো রায় দেয় না, সে প্রসঙ্গ আছে ৯:৬০ আয়াতে। আয়াতের নিজের চাওয়াটা সোজা: কঠিন দিনে এমন একজনের জন্য খাবার, যার কিছুই নেই।"
+          }
+        ]
+      }
+    ]
+  },
   "90:17": {
     "sections": [
       {

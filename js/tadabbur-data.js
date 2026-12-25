@@ -65053,6 +65053,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Be the friend who helps others obey Allah, holds them back from wrong and prays for them; a bond kept for His sake will not turn when other friendships do.",
     "lessonBn": "এমন বন্ধু হোন, যে আল্লাহর আনুগত্যে সাহায্য করে, গুনাহ থেকে ফেরায় আর দোয়ায় মনে রাখে। অন্য বন্ধুত্ব যেদিন শত্রুতায় বদলাবে, আল্লাহর জন্য গড়া বন্ধন সেদিনও টিকে থাকবে।"
+  },
+  "90:16": {
+    "reflectionEn": "The orphan at this meal was family. Now the verse says or, and brings in someone who may be no relation of mine at all: a needy person, in the dust. The word it uses has soil inside it. The early readers heard many people in it: one with no shelter but the ground, one in debt, one long ill, one with a house full of children and nothing to give them, one far from his own country, one with nobody. None of these is a fault. The dust tells me where he has been left, not what he is worth to Allah. And the verse asks me for no verdict and no photograph, only food on a hard day. Whom have I been stepping around?",
+    "reflectionBn": "এই খাবারের প্রথম মেহমান ইয়াতীমটি ছিল আপনজন। এবার আয়াত বলে 'অথবা', আর সামনে আনে এমন একজনকে, যে হয়তো আমার কেউই নয়: ধুলোয় পড়ে থাকা এক মিসকীন। যে শব্দে তার কথা বলা হয়েছে, তার ভেতরেই মাটি আছে। আগের যুগের আলেমরা এ শব্দে অনেক মানুষকে দেখেছেন: মাটি ছাড়া যার আশ্রয় নেই, যে ঋণে ডুবে আছে, যে বহুদিন ধরে অসুস্থ, ঘরভরা সন্তান অথচ যার হাতে কিছু নেই, যে নিজের দেশ থেকে অনেক দূরে, যার পাশে কেউ নেই। এর কোনোটিই দোষ নয়। ধুলো শুধু জানায় সে কোথায় পড়ে আছে, আল্লাহর কাছে তার দাম কত তা জানায় না। আয়াত আমার কাছে রায় চায় না, ছবিও চায় না, চায় শুধু কঠিন দিনে একটু খাবার। আমি এতদিন কাকে পাশ কাটিয়ে গেছি?",
+    "pointsEn": [
+      "Whom do I pass on my usual road without seeing any more, and what would it take to stop there once this week?",
+      "When someone asks me for help, do I look first at his need, or first for a reason why it must be his own doing?",
+      "Who near me may be in want behind clean clothes and a closed door, and how could I find out without shaming them?",
+      "Do I give mostly to people who can thank me, return the favour or be seen with me?",
+      "When I last fed or helped someone, did I guard his dignity as carefully as I would want mine guarded?"
+    ],
+    "pointsBn": [
+      "রোজকার পথে কাকে আমি দেখেও আর দেখি না? এ সপ্তাহে অন্তত একবার তার কাছে থামতে আমার কী লাগবে?",
+      "কেউ সাহায্য চাইলে আমি কি আগে তার অভাবটা দেখি, নাকি আগে খুঁজি এ দশা তার নিজের দোষে কি না?",
+      "আমার আশপাশে পরিষ্কার জামা আর বন্ধ দরজার আড়ালে কে অভাবে আছে? তাকে লজ্জায় না ফেলে আমি কীভাবে তা জানতে পারি?",
+      "আমি কি বেশির ভাগ সময় তাদেরই দিই, যারা ধন্যবাদ দেবে, প্রতিদান দেবে, কিংবা যাদের পাশে আমাকে ভালো দেখাবে?",
+      "শেষবার যখন কাউকে খাইয়েছি বা সাহায্য করেছি, তার সম্মান কি ততটা আগলে রেখেছি, যতটা নিজের বেলায় চাইতাম?"
+    ],
+    "lessonEn": "Feed the person who has nothing, relative or stranger, and never mistake his place in the dust for his place with Allah.",
+    "lessonBn": "যার কিছুই নেই, সে আত্মীয় হোক বা অচেনা, তাকে খাওয়ান। ধুলোয় তার জায়গা দেখে আল্লাহর কাছে তার জায়গা মাপতে যাবেন না।"
   }
 };
 
