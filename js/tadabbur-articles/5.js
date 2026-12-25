@@ -479,6 +479,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Command, Two Memories",
+          "bn": "এক হুকুম, দুই স্মৃতি"
+        },
+        "p": [
+          {
+            "en": "Wadhkuru ni'mata Allahi 'alaykum wa-mithaqahu: and remember the favour of Allah upon you, and His covenant. The command is given once and covers two things, what Allah gave and what the believers answered. The verse just before, 5:6, ends its rules of purification with Allah's wish to complete His favour upon you, so that you may be grateful. Here that favour is to be kept in mind, and beside it stands a sentence the believers themselves once spoke: sami'na wa-ata'na, we hear and we obey.",
+            "bn": "ওয়াযকুরূ নি'মাতাল্লাহি আলাইকুম ওয়া মীসাকাহু: আর স্মরণ করো তোমাদের উপর আল্লাহর নিয়ামত, আর তাঁর অঙ্গীকার। হুকুম এসেছে একবার, কিন্তু মনে রাখতে বলা হয়েছে দুটি জিনিস: আল্লাহ কী দিলেন, আর মুমিনরা কী জবাব দিল। ঠিক আগের আয়াত ৫:৬ পবিত্রতার বিধান শেষ করেছে এই কথায় যে আল্লাহ তোমাদের উপর তাঁর নিয়ামত পূর্ণ করতে চান, যাতে তোমরা শোকর করো। এবার সেই নিয়ামত মনে গেঁথে রাখার ডাক। তার পাশেই রাখা আছে মুমিনদের নিজেদের মুখের এক বাক্য: সামি'না ওয়া আতা'না, আমরা শুনলাম, আমরা মানলাম।"
+          },
+          {
+            "en": "Ibn Kathir opens by reading the verse as a reminder to believers. The favour is that Allah laid down for them this great religion and sent them this noble Messenger ﷺ. The covenant is what He took from them when they pledged to follow the Messenger ﷺ, to help and support him, to uphold his religion, to convey it from him and to accept it from him. The religion they were given is the religion they promised to carry.",
+            "bn": "ইবন কাসীর শুরুতেই বলেন, এখানে আল্লাহ তাঁর মুমিন বান্দাদের মনে করিয়ে দিচ্ছেন। নিয়ামত হলো এই মহান দ্বীন, যা তিনি তাদের জন্য বিধান করেছেন, আর এই সম্মানিত রাসূল ﷺ, যাঁকে তিনি তাদের কাছে পাঠিয়েছেন। আর অঙ্গীকার হলো সেই ওয়াদা, যা রাসূল ﷺ-এর হাতে বাইআতের সময় তাদের কাছ থেকে নেওয়া হয়েছিল: তাঁকে অনুসরণ করবে, সাহায্য করবে, পাশে দাঁড়াবে, তাঁর দ্বীন কায়েম রাখবে, তাঁর পক্ষ থেকে তা পৌঁছে দেবে, নিজেরাও তা গ্রহণ করবে। যে দ্বীন তারা পেয়েছে, সেই দ্বীনই বহন করার কথা দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Wide Is the Favour",
+          "bn": "নিয়ামতের পরিধি কতটুকু"
+        },
+        "p": [
+          {
+            "en": "The commentators measure the favour differently. Al-Baghawi says it means all favours. Mujahid, in a report at-Tabari gives, explains it simply as Allah's bounties. The Muyassar looks at a particular kind: the favour in what Allah has legislated for you. At-Tabari ties it to the covenant itself. Allah guided the believers, he says, to contracts that please Him, and gave them the success to take up what saves them from misguidance and ruin.",
+            "bn": "নিয়ামতের মাপ তাফসীরকারেরা এক রকম করেননি। বাগাভী বলেন, এখানে উদ্দেশ্য সব নিয়ামত। তাবারীর আনা এক বর্ণনায় মুজাহিদ সোজা কথায় বলেন, আল্লাহর দান ও অনুগ্রহ। মুয়াসসারের নজর নির্দিষ্ট এক দিকে: আল্লাহ তোমাদের জন্য যে বিধান দিয়েছেন, সেই নিয়ামত। তাবারী নিয়ামতকে জুড়ে দেন অঙ্গীকারের সঙ্গেই। তাঁর কথায়, আল্লাহ মুমিনদের এমন চুক্তির পথ দেখিয়েছেন যাতে তাঁর সন্তুষ্টি আছে, আর এমন কাজের তাওফীক দিয়েছেন যা তাদের গোমরাহি ও ধ্বংস থেকে বাঁচায়।"
+          },
+          {
+            "en": "When at-Tabari states the reading he prefers, he names the favour more directly: Allah's guiding you to Islam. He also counts something easy to overlook. Allah favoured the believers by enabling them to accept the covenant, so that they could say we hear and we obey. On his account, the answer we might credit to ourselves belongs on the list of what we were given. As-Sa'di names favours of religion and favours of this world alike.",
+            "bn": "নিজের পছন্দের মত জানাতে গিয়ে তাবারী নিয়ামতটির নাম বলেন আরও সরাসরি: আল্লাহ তোমাদের ইসলামের পথ দেখিয়েছেন। সহজে চোখ এড়িয়ে যায়, এমন আরেকটি নিয়ামতও তিনি গোনায় ধরেন। মুমিনরা যে অঙ্গীকার কবুল করে বলতে পেরেছিল, শুনলাম আর মানলাম, সেই তাওফীকও আল্লাহর দেওয়া। অর্থাৎ যে জবাবকে আমরা নিজের কৃতিত্ব ভাবতে পারি, তাঁর হিসাবে সেটাও পাওয়া জিনিসের তালিকায় পড়ে। সা'দী দ্বীনের নিয়ামত আর দুনিয়ার নিয়ামত, দুটোর কথাই বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Remembering Does to Pride",
+          "bn": "স্মরণ যেভাবে আত্মগর্ব দূর করে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di explains how this remembering is done and what it changes in a person. It is done, he says, with the heart and with the tongue. To keep it up is a call to thank Allah and to love Him, and it fills the heart with His kindness. Then he adds another effect. It takes away a person's admiration of himself over the blessings of religion, and it brings an increase of Allah's favour and kindness.",
+            "bn": "এই স্মরণ কীভাবে করতে হয় আর তা মানুষকে কীভাবে বদলায়, সা'দী সে কথা বুঝিয়ে বলেন। স্মরণ হবে অন্তর দিয়ে, জবান দিয়েও। এতে লেগে থাকলে আল্লাহর শোকর আর ভালোবাসার দিকে মন টানে, তাঁর ইহসানে অন্তর ভরে ওঠে। এরপর তিনি আরেকটি ফলের কথা বলেন। দ্বীনের নিয়ামত নিয়ে নিজের প্রতি যে মুগ্ধতা জন্মায়, স্মরণ তা দূর করে। সঙ্গে বাড়িয়ে দেয় আল্লাহর অনুগ্রহ ও ইহসান।"
+          },
+          {
+            "en": "Eyesight and food are easy to recognise as gifts. Religious blessings are easier to claim as our own work. A person prays regularly, leaves a bad habit, learns some of the Qur'an, and starts to look at himself with satisfaction. The verse sends him back to the start: he was called, guided and made able to answer. Remembered that way, a good deed becomes a further reason to thank Allah, and leaves less room for looking down on anyone who still struggles.",
+            "bn": "চোখের দৃষ্টি বা খাবার যে আল্লাহর দান, তা বুঝতে কষ্ট হয় না। দ্বীনের নিয়ামতকেই মানুষ সহজে নিজের অর্জন ভেবে বসে। কেউ নিয়মিত নামাজ পড়ে, একটা খারাপ অভ্যাস ছাড়ে, কুরআনের কিছু অংশ শেখে, তারপর নিজের দিকে তাকিয়ে বেশ তৃপ্তি পায়। আয়াতটি তাকে ফিরিয়ে নেয় একেবারে গোড়ায়: তাকে ডাকা হয়েছিল, পথ দেখানো হয়েছিল, সাড়া দেওয়ার তাওফীক দেওয়া হয়েছিল। এভাবে মনে রাখলে নেক আমল শোকরের আরেকটি কারণ হয়ে দাঁড়ায়। যে এখনো লড়ে যাচ্ছে, তাকে ছোট করে দেখার জায়গাও কমে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Night and the Tree",
+          "bn": "সেই রাত, সেই গাছ"
+        },
+        "p": [
+          {
+            "en": "Which covenant does the verse mean? Al-Baghawi and al-Qurtubi both report the view of most commentators: the pledge believers gave the Prophet ﷺ to hear and obey, in what they liked and in what they did not. Al-Qurtubi names Ibn 'Abbas (RA) and as-Suddi among those who held it. In the wording at-Tabari records, as-Suddi speaks as part of the community: Allah took our covenant, and we said, we hear and we obey, upon faith and upon affirming Him and His Messenger ﷺ.",
+            "bn": "আয়াতে কোন অঙ্গীকারের কথা? বাগাভী ও কুরতুবী দুজনেই অধিকাংশ তাফসীরকারের মত জানান: এ হলো সেই বাইআত, যেখানে মুমিনরা নবী ﷺ-কে কথা দিয়েছিলেন, পছন্দের কাজে হোক আর অপছন্দের কাজে, তাঁরা শুনবেন ও মানবেন। এ মতের লোকদের মধ্যে কুরতুবী নাম নেন ইবন আব্বাস (রাঃ) ও সুদ্দীর। তাবারীর আনা বর্ণনায় সুদ্দী কথা বলেন উম্মতেরই একজন হয়ে: আল্লাহ আমাদের অঙ্গীকার নিলেন, আর আমরা বললাম, শুনলাম ও মানলাম, তাঁর উপর ও তাঁর রাসূল ﷺ-এর উপর ঈমান আর স্বীকৃতি নিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi gives as examples the night of al-'Aqaba and the pledge under the tree; the articles on 5:12 and 48:10 treat them. He explains that Allah ascribed this covenant to Himself as in 48:10, though it was given to the Prophet ﷺ. From the night of al-'Aqaba he recalls al-Bara' ibn Ma'rur (RA), the first to pledge, naming Ibn Ishaq's Sira as the source and giving no grading. All this, he says, connects with fulfil the contracts (5:1), and these people fulfilled what they had said. He prays that Allah reward them well.",
+            "bn": "কুরতুবী উদাহরণ হিসেবে আনেন আকাবার রাত আর গাছের নিচের বাইআতকে। এ দুটির কথা আছে ৫:১২ ও ৪৮:১০ আয়াতের প্রবন্ধে। বাইআত দেওয়া হয়েছিল নবী ﷺ-এর হাতে, অথচ আয়াত একে বলছে আল্লাহর অঙ্গীকার। কুরতুবী বুঝিয়ে দেন, ৪৮:১০ আয়াতের মতো এখানেও আল্লাহ একে নিজের সঙ্গে জুড়েছেন। আকাবার রাতের একজনকে তিনি আলাদা করে মনে করেন, বারা ইবন মা'রূর (রাঃ), সবার আগে যিনি বাইআত দেন। সূত্র হিসেবে নেন ইবন ইসহাকের সীরাতের নাম, মান নিয়ে কিছু বলেন না। তাঁর কথায়, এসব গিয়ে মেলে চুক্তিগুলো পূর্ণ করো (৫:১) হুকুমের সঙ্গে, আর এই মানুষগুলো নিজেদের কথা রেখেছিলেন। তিনি দুআ করেন, আল্লাহ যেন তাঁদের উত্তম প্রতিদান দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eager Days and Unwilling Days",
+          "bn": "মন চাইলেও, মন না চাইলেও"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains the pledge through the Companions' own words about it, without naming a collection. A close wording is in al-Bukhari's Sahih (7199), from 'Ubada ibn as-Samit (RA): 'We pledged to the Messenger of Allah ﷺ to hear and obey, in eagerness and in reluctance, and not to dispute the matter with those entrusted with it, and to stand for the truth, or to speak the truth, wherever we were, not fearing for Allah's sake the blame of any blamer' (our translation). The narration itself does not mention this verse.",
+            "bn": "সাহাবীরা নিজেরা এ বাইআতের কথা যেভাবে বলতেন, ইবন কাসীর তা দিয়েই ব্যাখ্যা করেন, তবে কোনো হাদীস গ্রন্থের নাম নেন না। কাছাকাছি শব্দে বর্ণনাটি আছে বুখারীর সহীহ গ্রন্থে (৭১৯৯), উবাদা ইবনুস সামিত (রাঃ) থেকে: 'আমরা রাসূলুল্লাহ ﷺ-এর কাছে বাইআত করেছি শোনা ও মানার উপর, মন চাইলেও, মন না চাইলেও; আর এ কথার উপর যে দায়িত্ব যাদের, তা নিয়ে তাদের সঙ্গে বিবাদ করব না; আর যেখানেই থাকি, সত্যের উপর দাঁড়াব, অথবা সত্য বলব, আল্লাহর ব্যাপারে কোনো নিন্দুকের নিন্দাকে ভয় করব না' (আমাদের অনুবাদ)। বর্ণনাটিতে এ আয়াতের কথা নেই।"
+          },
+          {
+            "en": "Al-Qurtubi and at-Tabari repeat that pair, al-manshat wal-makrah, in their comments on this verse, and at-Tabari adds hardship and ease. Both words describe the person who pledges, how he feels when the command reaches him. So the pledge expected reluctance from the start and counted such days among its own. Someone who finds a duty heavy has not left the covenant by feeling its weight. The article covering 2:84 to 2:86 sets the same pledge against the habit of keeping only part of the Book.",
+            "bn": "এই জোড়া শব্দ, আল-মানশাত ও আল-মাকরাহ, কুরতুবী আর তাবারীও এ আয়াতের আলোচনায় ব্যবহার করেন। তাবারী সঙ্গে যোগ করেন কঠিন সময় ও সহজ সময়ের কথা। শব্দ দুটি বলে বাইআতকারীর মনের অবস্থা, হুকুম যখন পৌঁছায় তখন তার কেমন লাগে। তার মানে শুরু থেকেই ধরা ছিল, অনিচ্ছার দিন আসবে। সে দিনগুলোও অঙ্গীকারের ভেতরেই গোনা হয়েছে। কোনো দায়িত্ব ভারী লাগলেই কেউ অঙ্গীকার থেকে বেরিয়ে যায় না। কিতাবের কেবল একাংশ মানার অভ্যাসের পাশে এই বাইআতকে রেখেছে ২:৮৪ থেকে ২:৮৬ আয়াতের প্রবন্ধ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Answers to Which Covenant",
+          "bn": "কোন অঙ্গীকার, আরও দুই মত"
+        },
+        "p": [
+          {
+            "en": "Mujahid answers differently: the covenant by which Allah bound the children of Adam (AS) while they were in Adam's back. Al-Baghawi and Ibn Kathir name Muqatil with him. The article on 7:172 tells of that day. We do not remember it, al-Qurtubi says, but the Truthful (as-sadiq) has told us of it, so we may well be commanded to keep it. Another view, which al-Qurtubi and Ibn Kathir introduce with it was said, takes the verse as a reminder to the Jews of covenants taken from them; Ibn Kathir traces it to Ibn 'Abbas (RA) through 'Ali ibn Abi Talha.",
+            "bn": "মুজাহিদের জবাব অন্য। তাঁর মতে এ সেই অঙ্গীকার, যা আল্লাহ আদম-সন্তানদের কাছ থেকে নিয়েছিলেন যখন তারা ছিল আদম (আঃ)-এর পিঠে। বাগাভী ও ইবন কাসীর তাঁর সঙ্গে মুকাতিলের নামও নেন। সেই দিনের কথা আছে ৭:১৭২ আয়াতের প্রবন্ধে। কুরতুবী বলেন, আমাদের তা মনে নেই ঠিকই, কিন্তু সত্যবাদী (আস-সাদিক) আমাদের তা জানিয়েছেন। তাই তা রক্ষার হুকুম আমাদের দেওয়া যেতেই পারে। আরেকটি মত কুরতুবী ও ইবন কাসীর আনেন 'বলা হয়েছে' বলে: আয়াতটি ইহুদিদের মনে করিয়ে দিচ্ছে তাদের কাছ থেকে নেওয়া অঙ্গীকারের কথা। ইবন কাসীর এর সূত্র দেখান ইবন আব্বাস (রাঃ) পর্যন্ত, আলী ইবন আবী তালহার মাধ্যমে।"
+          },
+          {
+            "en": "At-Tabari prefers the pledge given to the Prophet ﷺ and argues from the order of the surah. After reminding the believers of their covenant, Allah mentions in 5:12 the covenant of the Children of Israel, taken after a messenger had come to them and a Book had been sent down. People being exhorted, he reasons, should be in the same position as the people held up to them. So the believers' covenant too must be the kind taken after a messenger and a Book. Ibn Kathir also calls this view the more evident.",
+            "bn": "তাবারী এগিয়ে রাখেন নবী ﷺ-এর হাতে বাইআতের মতকে, আর যুক্তি দেন সূরার বিন্যাস থেকে। মুমিনদের তাদের অঙ্গীকারের কথা মনে করানোর পর ৫:১২ আয়াতে আল্লাহ বনী ইসরাঈলের অঙ্গীকারের কথা তোলেন। সে অঙ্গীকার নেওয়া হয়েছিল তাদের কাছে রাসূল আসার পর, কিতাব নাযিল হওয়ার পর। তাবারীর যুক্তি, যাদের উপদেশ দেওয়া হচ্ছে আর যাদের উদাহরণ টানা হচ্ছে, দুই দলের অবস্থা এক রকম হওয়া চাই। অতএব মুমিনদের অঙ্গীকারও হবে রাসূল ও কিতাব আসার পরের অঙ্গীকার। ইবন কাসীরও এ মতকে বেশি স্পষ্ট বলেন।"
+          },
+          {
+            "en": "At-Tabari places under this view a report from Ibn 'Abbas (RA): when Allah sent the Prophet ﷺ and sent down the Book to him, they said, we believe in the Prophet ﷺ and in the Book, and we affirm what is in the Torah; so Allah reminded them of the covenant they had acknowledged and commanded them to keep it. The verse and all these readings describe people being reminded of a promise, and nothing more. They license nothing against any Jewish person or community living now, or against anyone else.",
+            "bn": "এ মতের পক্ষে তাবারী ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আনেন। আল্লাহ যখন নবী ﷺ-কে পাঠালেন আর তাঁর উপর কিতাব নাযিল করলেন, তারা বলল: আমরা নবী ﷺ ও কিতাবের উপর ঈমান আনলাম, আর তাওরাতে যা আছে তা স্বীকার করলাম। তখন আল্লাহ তাদের স্বীকার করা অঙ্গীকারের কথা মনে করিয়ে দিলেন, আর তা পূর্ণ করার হুকুম দিলেন। আয়াত আর এসব ব্যাখ্যা শুধু এটুকুই বলে যে মানুষকে তার নিজের দেওয়া কথা মনে করিয়ে দেওয়া হচ্ছে। আজকের কোনো ইহুদি ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে, কিংবা অন্য কারও বিরুদ্ধে, এতে কোনো কিছুর অনুমতি নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faith Had Already Said Yes",
+          "bn": "ঈমান আনাতেই সম্মতি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di comes to the covenant from another side. The meaning, he says, is not that they uttered and pronounced it. It is that by believing in Allah and His Messenger ﷺ they bound themselves to obey them both. Here he differs from those who point to a spoken pledge, which Ibn Kathir places at the moment of entering Islam. On as-Sa'di's reading, whoever believes stands inside the verse, because the covenant was entered with faith itself.",
+            "bn": "অঙ্গীকারের কাছে সা'দী আসেন অন্য দিক থেকে। তাঁর কথায়, উদ্দেশ্য এ নয় যে তারা মুখে অঙ্গীকারের শব্দ উচ্চারণ করেছিল। উদ্দেশ্য হলো, আল্লাহ ও তাঁর রাসূল ﷺ-এর উপর ঈমান এনেই তারা উভয়ের আনুগত্য নিজেদের উপর আবশ্যক করে নিয়েছে। যাঁরা মুখে দেওয়া বাইআতের কথা বলেন, তাঁদের সঙ্গে এখানে তাঁর মত আলাদা। ইবন কাসীর সেই বাইআতের সময় ধরেন ইসলাম গ্রহণের মুহূর্ত। সা'দীর ব্যাখ্যা ধরলে প্রত্যেক মুমিন এ আয়াতের ভেতরে দাঁড়িয়ে আছে, কারণ ঈমানের সঙ্গেই সে অঙ্গীকারে ঢুকেছে।"
+          },
+          {
+            "en": "He then opens the two verbs. We heard: what You called us to through Your signs, those of the Qur'an and those in creation, with a hearing of understanding, acceptance and submission. We obeyed: by doing what You commanded and keeping away from what You forbade. This, he says, takes in all the laws of the religion, outward and inward. In all of it the believers remember Allah's covenant with them, keep it on their minds, and are eager to carry out in full what they were commanded.",
+            "bn": "এরপর তিনি শব্দ দুটি খুলে দেখান। শুনলাম, অর্থাৎ তোমার কুরআনের আয়াত আর সৃষ্টির নিদর্শন দিয়ে তুমি আমাদের যেদিকে ডেকেছ তা শুনলাম। সে শোনায় আছে বোঝা, মেনে নেওয়া আর আত্মসমর্পণ। মানলাম, অর্থাৎ যা হুকুম করেছ তা করে, আর যা নিষেধ করেছ তা থেকে দূরে থেকে। তিনি বলেন, দ্বীনের বাইরের ও ভেতরের সব বিধান এর মধ্যে পড়ে। এসবের মধ্যে মুমিনরা নিজেদের উপর আল্লাহর অঙ্গীকার স্মরণ করে, মনে জাগিয়ে রাখে, আর যা হুকুম হয়েছে তা পুরোপুরি আদায় করতে সচেষ্ট থাকে।"
+          },
+          {
+            "en": "At-Tabari hears a promise folded into the reminder. Keep for Allah the covenant He bound you by, he says, and He will keep for you what He guaranteed on that condition: completing His favour upon you, admitting you to His Garden, honouring you with lasting life there, and rescuing you from His punishment. On this reading, what a believer has been given so far is the start of what he has been promised.",
+            "bn": "এই স্মরণের ভেতরে তাবারী একটি প্রতিশ্রুতিও শোনেন। তিনি বলেন, আল্লাহ তোমাদের যে অঙ্গীকারে বেঁধেছেন তা তাঁর জন্য পূর্ণ করো, তাহলে সেই শর্তে তিনি যা দেওয়ার দায়িত্ব নিয়েছেন তা তোমাদের জন্য পূর্ণ করবেন: তোমাদের উপর তাঁর নিয়ামত সম্পূর্ণ করবেন, জান্নাতে দাখিল করবেন, সেখানে চিরস্থায়ী জীবন দিয়ে সম্মানিত করবেন, তাঁর শাস্তি থেকে বাঁচাবেন। এভাবে পড়লে মুমিন এ পর্যন্ত যা পেয়েছে, তা তাকে দেওয়া কথার শুরু মাত্র।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Behind the Spoken Promise",
+          "bn": "মুখের কথার আড়ালে"
+        },
+        "p": [
+          {
+            "en": "Wattaqu Allaha, inna Allaha 'alimun bi-dhati s-sudur: and fear Allah; Allah knows well what is in the breasts. Why does a verse about a spoken promise end inside the chest? At-Tabari takes it as a warning to the believers who were with the Messenger ﷺ, lest they break the covenant by hiding something other than what they had shown with their tongues. To say we hear and we obey, while keeping back in oneself the intention not to, is on his account already to go against what was promised.",
+            "bn": "ওয়াত্তাকুল্লাহ, ইন্নাল্লাহা আলীমুম বিযাতিস সুদূর: আর আল্লাহকে ভয় করো; বুকের ভেতরে যা আছে আল্লাহ তা ভালো করেই জানেন। মুখে দেওয়া কথার আয়াত বুকের ভেতরে গিয়ে শেষ হলো কেন? তাবারী একে দেখেন সতর্কবাণী হিসেবে, রাসূল ﷺ-এর সঙ্গে থাকা মুমিনদের জন্য। মুখে যা প্রকাশ করেছে, মনে তার উল্টো কিছু লুকিয়ে রেখে তারা যেন অঙ্গীকার ভেঙে না ফেলে। মুখে শুনলাম ও মানলাম বলে মনে মনে না মানার ইচ্ছা পুষে রাখা, তাঁর কথায়, তখনই দেওয়া কথার খেলাপ।"
+          },
+          {
+            "en": "The others describe how far that knowledge reaches. Al-Baghawi: whatever good or evil is in the hearts. The Muyassar: what you keep secret within yourselves. Ibn Kathir: the secrets and passing thoughts that stir in the conscience. He hears fear Allah as emphasis, urging people to hold to taqwa in every state. Al-Qurtubi reads it as fear of going against Him, and puts the ending in its widest form: He knows everything.",
+            "bn": "সেই জানা কত দূর পৌঁছায়, অন্যরা তা বলেন। বাগাভী: অন্তরে ভালো-মন্দ যা আছে। মুয়াসসার: তোমরা মনে মনে যা গোপন রাখো। ইবন কাসীর: মনের গভীরে নড়েচড়ে ওঠা গোপন কথা আর ভাবনা। আল্লাহকে ভয় করো কথাটিকে তিনি নেন জোর দেওয়া হিসেবে, সব অবস্থায় তাকওয়া ধরে রাখার উৎসাহ হিসেবে। কুরতুবী এর অর্থ করেন, তাঁর অবাধ্য হওয়ার ব্যাপারে ভয় করো। আর শেষ কথাটি তিনি সবচেয়ে বড় করে বলেন: তিনি সব কিছুই জানেন।"
+          },
+          {
+            "en": "As-Sa'di turns this into advice. Beware, he says, that Allah should see in your hearts a matter He is not pleased with, or that something He dislikes should come from you. Then comes the work: make your hearts flourish with knowing Him, loving Him and wishing well to His servants. If you are like that, He forgives your misdeeds and multiplies your good deeds, because He knows the soundness of your hearts. The knowledge that warns the pretender is a comfort to the sincere.",
+            "bn": "সা'দী একে নসিহতে রূপ দেন। তিনি বলেন, সাবধান থাকো, আল্লাহ যেন তোমাদের অন্তরে এমন কিছু না দেখেন যাতে তিনি সন্তুষ্ট নন, তোমাদের কাছ থেকেও যেন তাঁর অপছন্দের কিছু প্রকাশ না পায়। এরপর কাজের কথা: অন্তরকে আবাদ করো তাঁকে চেনা দিয়ে, তাঁকে ভালোবাসা দিয়ে, তাঁর বান্দাদের জন্য কল্যাণকামনা দিয়ে। এমন হলে তিনি তোমাদের গুনাহ মাফ করবেন, নেকি বহুগুণ বাড়াবেন, কারণ তোমাদের অন্তর যে ভালো আছে তা তিনি জানেন। যে জানা ভানকারীকে সাবধান করে, তা-ই খাঁটি মানুষকে ভরসা দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keeping My Side of It",
+          "bn": "আমার দেওয়া কথাটুকু"
+        },
+        "p": [
+          {
+            "en": "The verse can be practised in its own order. First the favour, with heart and tongue: name aloud today a gift of religion and a gift of worldly life, and thank the Giver. Then the promise. In 2:285 the believers say these same words, we hear and we obey, and at once ask for forgiveness: Your forgiveness, our Lord. We repeat the promise knowing we will need pardon for how we keep it. A good place to begin is a command I have heard clearly and keep putting off.",
+            "bn": "আয়াতের ক্রম ধরেই এর উপর আমল করা যায়। আগে নিয়ামত, অন্তর ও জবান দিয়ে: আজই মুখে উচ্চারণ করুন দ্বীনের একটি নিয়ামত আর দুনিয়ার একটি নিয়ামতের নাম, আর যিনি দিয়েছেন তাঁর শোকর করুন। তারপর অঙ্গীকার। ২:২৮৫ আয়াতে মুমিনরা ঠিক এই কথাই বলে, শুনলাম ও মানলাম, আর সঙ্গে সঙ্গেই মাফ চায়: তোমার মাগফিরাত চাই, হে আমাদের রব। কথাটা রাখতে গিয়েও যে আমাদের মাফের দরকার হবে, তা জেনেই আমরা ওয়াদা নতুন করি। শুরু হতে পারে এমন একটা হুকুম দিয়ে, যা আমি পরিষ্কার শুনেছি অথচ বারবার পিছিয়ে দিচ্ছি।"
+          },
+          {
+            "en": "Last comes the breast. Before sleeping I can ask whether what I said today and what I meant were the same: the yes I gave while planning not to come, the prayer I stood in while my heart was elsewhere. Nobody beside me can check this, and that is exactly where the verse is looking. The same knowledge also holds what nobody saw to my credit: a duty done on an unwilling day, a favour remembered in silence.",
+            "bn": "শেষে বুকের ভেতরের কথা। ঘুমানোর আগে নিজেকে জিজ্ঞেস করতে পারি, আজ যা বলেছি আর মনে যা ছিল, দুটো কি এক? যাব না জেনেও হ্যাঁ বলা, নামাজে দাঁড়িয়ে মন অন্য কোথাও রেখে আসা। পাশের মানুষ এসব যাচাই করতে পারে না, আর আয়াতের দৃষ্টি ঠিক সেখানেই। আমার যে ভালোটুকু কেউ দেখেনি, তা-ও এই একই জানার ভেতরে আছে: অনিচ্ছার দিনে আদায় করা দায়িত্ব, নীরবে মনে করা কোনো নিয়ামত।"
+          }
+        ]
+      }
+    ]
+  },
   "5:8": {
     "sections": [
       {

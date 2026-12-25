@@ -60533,6 +60533,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let the fear of Allah, not anger or another person's threat, decide what your hand does, above all when you are strong enough to strike.",
     "lessonBn": "আপনার হাত কী করবে, তা রাগ বা অন্যের হুমকি নয়, আল্লাহর ভয় ঠিক করুক; বিশেষ করে যখন আঘাত করার জোর আপনার আছে।"
+  },
+  "5:7": {
+    "reflectionEn": "I remember my requests better than I remember my answers. This verse asks for two memories at once: what Allah gave me, and what I said back. We hear and we obey is a short sentence, easy on the tongue, and most days I repeat it in some form without weighing it. It was meant for days when I am willing and for days when I am not. Then the verse looks past the tongue, into the chest, where the heart either keeps a promise company or leaves it alone. Nobody around me can tell the difference. Allah can. So I want to begin with the gift, thank Him for it, and then ask myself, quietly and honestly, whether my yes was really a yes.",
+    "reflectionBn": "নিজের চাওয়াগুলো আমার যত মনে থাকে, নিজের দেওয়া জবাবগুলো তত থাকে না। এ আয়াত একসঙ্গে দুটি কথা মনে করতে বলে: আল্লাহ আমাকে কী দিয়েছেন, আর জবাবে আমি কী বলেছি। শুনলাম ও মানলাম, ছোট্ট কথা, মুখে সহজেই আসে। বেশির ভাগ দিনই ওজন না বুঝে কোনো না কোনোভাবে তা বলে ফেলি। অথচ কথাটা মন চাওয়ার দিনের জন্য যেমন, মন না চাওয়ার দিনের জন্যও তেমন। এরপর আয়াতের দৃষ্টি জবান পেরিয়ে বুকের ভেতরে যায়। সেখানে মন হয় মুখের কথার সঙ্গে থাকে, নয়তো তাকে একা ফেলে রাখে। আশপাশের কেউ পার্থক্যটা ধরতে পারে না, আল্লাহ পারেন। তাই শুরু করতে চাই তাঁর দান থেকে, তার জন্য শোকর করে। তারপর চুপচাপ, সৎভাবে নিজেকে জিজ্ঞেস করতে চাই, আমার হ্যাঁ কি সত্যিই হ্যাঁ ছিল?",
+    "pointsEn": [
+      "Which blessing in my religion, such as praying or loving the Qur'an, have I begun to treat as my own achievement?",
+      "When did I last name a favour of Allah aloud, instead of only feeling it for a moment?",
+      "Which command have I heard clearly and agreed to, but keep leaving for a better day?",
+      "What do I do with a duty on the days when my heart is not in it?",
+      "If what was in my chest today were placed beside what I said today, where would the two disagree?"
+    ],
+    "pointsBn": [
+      "নামাজ পড়া বা কুরআনকে ভালোবাসা, দ্বীনের এমন কোন নিয়ামতকে আমি নিজের কৃতিত্ব ভাবতে শুরু করেছি?",
+      "আল্লাহর কোনো নিয়ামতের কথা শেষ কবে মুখে উচ্চারণ করেছি, শুধু ক্ষণিকের জন্য অনুভব না করে?",
+      "কোন হুকুম আমি পরিষ্কার শুনেছি, মেনেও নিয়েছি, অথচ বারবার কোনো ভালো দিনের জন্য ফেলে রাখছি?",
+      "যেদিন মন সায় দেয় না, সেদিন নিজের দায়িত্বটা নিয়ে আমি কী করি?",
+      "আজ বুকে যা ছিল আর মুখে যা বলেছি, পাশাপাশি রাখলে কোথায় কোথায় অমিল ধরা পড়বে?"
+    ],
+    "lessonEn": "Remember what Allah gave you and what you promised Him, and let your heart mean the yes your tongue has said, because He knows what the breast holds.",
+    "lessonBn": "আল্লাহ আপনাকে যা দিয়েছেন আর আপনি তাঁকে যে কথা দিয়েছেন, দুটোই মনে রাখুন। মুখের হ্যাঁ যেন মনেরও হ্যাঁ হয়, কারণ বুকের খবর তিনি জানেন।"
   }
 };
 
