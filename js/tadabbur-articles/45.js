@@ -2099,6 +2099,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "45:23": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Known Phrase, Carried Further",
+          "bn": "চেনা কথা, এবার আরও দূর"
+        },
+        "p": [
+          {
+            "en": "A-fa-ra'ayta mani ttakhadha ilahahu hawahu: have you seen him who has taken his desire as his god? The phrase stands almost word for word in 25:43, and the reflection on that verse covers its astonishment and its word order, with the god named before the desire. There the next question asks the Prophet ﷺ whether he would be a guardian over such a man. Here, in a verse of twenty-four Arabic words, the sentence goes on to tell what became of him.",
+            "bn": "আফারাআইতা মানিত্তাখাযা ইলাহাহু হাওয়াহু: তুমি কি তাকে দেখেছ, যে নিজের খেয়ালখুশিকে ইলাহ বানিয়েছে? কথাটা প্রায় হুবহু আছে ২৫:৪৩ আয়াতে। প্রশ্নের ভেতরের বিস্ময় আর ইলাহ শব্দটা আগে আসার কথা সেই আয়াতের আলোচনায় বলা হয়েছে। সেখানে পরের প্রশ্নটা নবী ﷺ-কে: তুমি কি এমন লোকের জিম্মাদার হবে? এখানে চব্বিশ শব্দের আয়াতটি আরও এগিয়ে যায়, আর জানায় লোকটার শেষে কী হলো।"
+          },
+          {
+            "en": "The surah has already warned about desire. In 45:18 the Prophet ﷺ is placed on an ordained way and told not to follow the desires, ahwa', of those who do not know. Five verses later comes a man whose desire has become his god. At-Tabari reads the opening as addressed to Muhammad ﷺ and the closing question, will you not be reminded, as addressed to the people.",
+            "bn": "খেয়ালখুশি নিয়ে সূরাটি আগেও সাবধান করেছে। ৪৫:১৮ আয়াতে নবী ﷺ-কে দীনের নির্ধারিত পথের উপর রাখা হয়েছে, আর বলা হয়েছে, যারা জানে না তাদের খেয়ালখুশির, আহওয়া-র, পেছনে যেও না। পাঁচ আয়াত পরেই এল এমন একজন, যার খেয়ালখুশিই তার ইলাহ। তাবারীর মতে শুরুর প্রশ্নটা মুহাম্মাদ ﷺ-কে করা, আর শেষের প্রশ্ন, তোমরা কি উপদেশ নেবে না, সব মানুষকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Desire Gets to Decide",
+          "bn": "খেয়ালখুশির হাতে সিদ্ধান্ত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reports that the commentators differed over the phrase. Some said that the man takes his religion from his desire: he wants nothing without going after it, because he does not believe in Allah, and he neither forbids what Allah forbade nor allows what He allowed. At-Tabari brings this from Qatada and from Ibn 'Abbas (RA), who called him the disbeliever who took up his religion with no guidance from Allah and no proof. Al-Baghawi and al-Qurtubi add the name of al-Hasan.",
+            "bn": "তাবারী জানান, কথাটার অর্থ নিয়ে তাফসীরকারদের মধ্যে মতভেদ আছে। একদল বলেছেন, লোকটা তার দীন বানিয়েছে নিজের খেয়ালখুশি দিয়ে। যা-ই মন চায়, তা সে করেই ছাড়ে। কারণ সে আল্লাহর উপর ঈমান রাখে না, আল্লাহর হারামকে হারাম মানে না, হালালকেও হালাল মানে না। তাবারী এ মত আনেন কাতাদা আর ইবন আব্বাস (রাঃ) থেকে। ইবন আব্বাস (রাঃ)-এর কথায়, এ হলো সেই কাফির, যে আল্লাহর কোনো হিদায়াত আর কোনো দলিল ছাড়াই নিজের দীন ধরেছে। বাগাভী ও কুরতুবী এঁদের সঙ্গে হাসানের নামও বলেন।"
+          },
+          {
+            "en": "Others said that what he worships is whatever his self happens to like. Al-Baghawi and al-Qurtubi bring this from Sa'id ibn Jubayr, who described people leaving a stone when they found a finer, a practice told at 25:43. Al-Qurtubi also has it from 'Ikrima: when the man finds a thing good and likes it, he takes it as a god. At-Tabari prefers this second view as the apparent sense of the words. The man worships whatever he likes, in place of the true God.",
+            "bn": "আরেক দল বলেছেন, তার মন যা পছন্দ করে, সেটাই তার উপাস্য। বাগাভী ও কুরতুবী কথাটা আনেন সাঈদ ইবন জুবাইর থেকে। তিনি বলেছেন সেই মানুষদের কথা, যারা আরও সুন্দর পাথর পেলে আগেরটা ফেলে দিত। সেই রীতির বিবরণ আছে ২৫:৪৩ আয়াতের আলোচনায়। কুরতুবী ইকরিমার কথাও আনেন: কোনো জিনিস ভালো মনে হলে আর মনে ধরলে লোকটা তাকেই ইলাহ বানিয়ে নেয়। তাবারীর কাছে এই দ্বিতীয় মতটাই বেশি ঠিক, কারণ আয়াতের শব্দ থেকে সোজাসুজি এটাই বোঝা যায়। সত্যিকারের ইলাহকে বাদ দিয়ে সে নিজের পছন্দের জিনিসের ইবাদত করে।"
+          },
+          {
+            "en": "Ibn Kathir describes the man as taking orders from his desire: what it finds good he does, and what it finds ugly he leaves. As-Sa'di says he goes after whatever he likes, whether it pleases Allah or angers Him. Ma'arif al-Qur'an remarks that no unbeliever says his desires are what he worships, so worship here must mean obedience. Whoever undertakes to obey someone against Allah has made him the object of his worship, even if he never says it aloud.",
+            "bn": "ইবন কাসীরের বর্ণনায় লোকটা হুকুম নেয় নিজের খেয়ালখুশির কাছ থেকে। সে যাকে ভালো বলে, লোকটা তা করে। যাকে মন্দ বলে, তা ছেড়ে দেয়। সা'দী বলেন, যা মনে ধরে সে তার পেছনেই চলে, আল্লাহ তাতে খুশিই হোন আর নারাজই হোন। মাআরিফুল কুরআন মনে করিয়ে দেয়, কোনো কাফিরই মুখে বলে না যে সে নিজের খেয়ালখুশির ইবাদত করে। তাই এখানে ইবাদত মানে আনুগত্য। আল্লাহর হুকুমের বিরুদ্ধে গিয়ে কেউ যার কথা মেনে চলে, তাকেই সে উপাস্য বানায়, মুখে কোনোদিন না বললেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Upon Knowledge, but Whose?",
+          "bn": "জেনেশুনে, কিন্তু কার জানা"
+        },
+        "p": [
+          {
+            "en": "Wa-adallahu Allahu 'ala 'ilm: and Allah led him astray upon knowledge. The words do not say whose knowledge is meant. Several of the commentaries read here take it as Allah's. At-Tabari explains that Allah withheld His help from him on the right road, knowing beforehand that he would not be guided even if every sign came to him, and he reports the like from Ibn 'Abbas (RA). Al-Baghawi says it is Allah's knowledge of how the man's affair would end.",
+            "bn": "ওয়া আদাল্লাহুল্লাহু আলা ইলম: আর আল্লাহ তাকে পথভ্রষ্ট করেছেন জ্ঞানের উপর। কার জ্ঞান, আয়াতের শব্দে তা বলা নেই। এখানে পড়া কয়েকটি তাফসীর একে আল্লাহর জ্ঞান ধরে। তাবারীর ব্যাখ্যা, আল্লাহ সঠিক পথে তাকে সাহায্য করা ছেড়ে দিয়েছেন। কারণ তিনি আগে থেকেই জানতেন, সব নিদর্শন সামনে এলেও সে হিদায়াত নেবে না। ইবন আব্বাস (রাঃ) থেকেও তিনি এমন কথাই বর্ণনা করেন। বাগাভী বলেন, লোকটার শেষ পরিণতি কী হবে, আল্লাহর সেই জ্ঞানের কথাই এখানে আছে।"
+          },
+          {
+            "en": "As-Sa'di agrees, and says what was known: that guidance did not suit this man and would not thrive in him. Ibn Kathir allows two meanings. Either Allah led him astray because He knew that he deserved it, or He did so after knowledge had reached the man and the proof had been established against him. The second includes the first, he adds, but the first does not include the second. Al-Muyassar gives only the second: knowledge had come to him, and the proof stood.",
+            "bn": "সা'দীও তাই বলেন, আর জানান কী জানা ছিল: হিদায়াত এই লোকের সঙ্গে মানায় না, তার ভেতরে তা বাড়বেও না। ইবন কাসীর দুটি অর্থেরই জায়গা রাখেন। হয় আল্লাহ তাকে পথভ্রষ্ট করেছেন, কারণ তিনি জানতেন সে এরই যোগ্য। নয়তো করেছেন তার কাছে জ্ঞান পৌঁছানোর পর, তার বিরুদ্ধে দলিল দাঁড়িয়ে যাওয়ার পর। তিনি যোগ করেন, দ্বিতীয় অর্থের ভেতরে প্রথমটা এসে যায়, কিন্তু প্রথমটার ভেতরে দ্বিতীয়টা আসে না। মুয়াসসার শুধু দ্বিতীয়টাই বলে: জ্ঞান তার কাছে পৌঁছেছিল, দলিলও দাঁড়িয়ে গিয়েছিল।"
+          },
+          {
+            "en": "Al-Qurtubi gathers several wordings of the first view, Muqatil's among them, and remarks that their meaning is close. Then he adds another, with it is said: the knowledge is the idol-worshipper's own, that his idol neither helps nor harms. The grammar, he shows, can carry both. Upon knowledge may describe the One who led astray, or it may describe the man, who knew that he was astray. The same phrase is weighed for other people at 44:32 and 39:49. No side is taken here.",
+            "bn": "কুরতুবী প্রথম মতের কয়েকটি বর্ণনা জড়ো করেন, তার মধ্যে মুকাতিলের কথাও আছে। তিনি বলেন, এগুলোর অর্থ কাছাকাছি। তারপর 'বলা হয়েছে' বলে আরেকটা মত আনেন: জ্ঞানটা মূর্তিপূজারির নিজের, সে জানে তার মূর্তি কোনো উপকার করে না, ক্ষতিও করে না। তিনি দেখান, আরবি বাক্যে দুটি অর্থই খাটে। জেনেশুনে কথাটা হতে পারে যিনি পথভ্রষ্ট করেছেন তাঁর বেলায়, আবার হতে পারে লোকটার বেলায়, যে জানত সে ভুল পথে আছে। একই শব্দ অন্য মানুষদের প্রসঙ্গে আলোচিত হয়েছে ৪৪:৩২ ও ৩৯:৪৯ আয়াতে। এ লেখা কোনো পক্ষ নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hearing First, Then the Heart",
+          "bn": "আগে কান, তারপর অন্তর"
+        },
+        "p": [
+          {
+            "en": "Wa-khatama 'ala sam'ihi wa-qalbihi: and He sealed his hearing and his heart. At-Tabari says what each has lost. The hearing is stamped, so that he does not hear Allah's admonitions and the verses of His Book in a way that would let him take a lesson, reflect on them, and grasp the light and guidance they hold. The heart is stamped as well, so that he understands nothing by it and holds on to no truth. What a seal is, and how it has been explained, is discussed at 2:7.",
+            "bn": "ওয়া খাতামা আলা সাম'ইহি ওয়া কালবিহ: আর তিনি তার কান ও অন্তরে মোহর করে দিয়েছেন। কোনটা কী হারাল, তাবারী তা বলে দেন। কানে মোহর পড়েছে, তাই আল্লাহর নসিহত আর তাঁর কিতাবের আয়াত সে এমনভাবে শোনে না, যাতে শিক্ষা নেওয়া যায়, ভাবা যায়, ভেতরের নূর আর হিদায়াত বোঝা যায়। মোহর পড়েছে অন্তরেও, তাই তা দিয়ে সে কিছু বোঝে না, কোনো সত্য ধরে রাখে না। মোহর জিনিসটা কী, আর তার কী কী ব্যাখ্যা আছে, সে আলোচনা ২:৭ আয়াতে।"
+          },
+          {
+            "en": "Then come the eyes: wa-ja'ala 'ala basarihi ghishawa, and He placed a covering over his sight. At-Tabari explains it as a covering against seeing Allah's proofs, by which the man might have been led to His oneness and known that there is no god but Him. Ibn Kathir sums up the three losses: he does not hear what would benefit him, does not take in anything that would guide him, and does not see a proof that would give him light. Al-Qurtubi notes that the words about the seal are taken by some as a report of such people's condition, and by others as a prayer against them.",
+            "bn": "এরপর চোখ: ওয়া জাআলা আলা বাসারিহি গিশাওয়াহ, আর তার চোখের উপর তিনি পর্দা রেখেছেন। তাবারীর ব্যাখ্যায় এ পর্দা আল্লাহর দলিলগুলো দেখতে দেয় না। দেখতে পেলে সে আল্লাহর একত্ব পর্যন্ত পৌঁছাতে পারত, জানত তিনি ছাড়া কোনো ইলাহ নেই। ইবন কাসীর তিনটি ক্ষতির সারকথা বলেন: যা তার উপকারে আসত তা সে শোনে না, যা তাকে পথ দেখাত তা বোঝে না, আর যে দলিল তাকে আলো দিত তা দেখে না। কুরতুবী জানান, মোহরের কথাটাকে কেউ ধরেছেন এমন মানুষদের অবস্থার খবর হিসেবে, কেউ তাদের বিরুদ্ধে দোয়া হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ghishawa and Ghashwa",
+          "bn": "গিশাওয়াহ, আবার গাশওয়াহ"
+        },
+        "p": [
+          {
+            "en": "The word for the covering is recited in two ways. At-Tabari reports that the reciters of Madina and Basra in general, and some of those of Kufa, read ghishawa, with an i after the gh and a long a, as a noun. The reciters of Kufa in general read ghashwa, with a short a and no long vowel, which he explains as Allah covering the man with something all at once, a single time. Al-Baghawi and al-Qurtubi name two who read it so: Hamza and al-Kisa'i.",
+            "bn": "পর্দার শব্দটা দুভাবে পড়া হয়। তাবারী জানান, মদীনা ও বসরার সাধারণ কারীরা আর কূফার কয়েকজন পড়েন গিশাওয়াহ, গাইনে যের আর তারপর আলিফ দিয়ে, বিশেষ্য হিসেবে। কূফার সাধারণ কারীরা পড়েন গাশওয়াহ, গাইনে যবর দিয়ে, আলিফ ছাড়া। তাবারীর ব্যাখ্যায় এর মানে, আল্লাহ তাকে কিছু একটা দিয়ে এক দফায়, একবারেই ঢেকে দিয়েছেন। যাঁরা এভাবে পড়েছেন, তাঁদের দুজনের নাম বলেন বাগাভী ও কুরতুবী: হামযা আর কিসাঈ।"
+          },
+          {
+            "en": "At-Tabari does not choose between them. Both are sound recitations in his view, and whoever recites either is right. The glosses vary a little as well. Al-Qurtubi and al-Muyassar say a cover, al-Baghawi says a darkness, and each names what is lost behind it: the right course for al-Qurtubi, Allah's proofs for al-Muyassar, guidance for al-Baghawi.",
+            "bn": "তাবারী দুটির মধ্যে বাছাই করেন না। তাঁর কাছে দুটি কিরাআতই সহীহ, যে যেটাই পড়ুক, ঠিক পড়েছে। অর্থ বলতে গিয়েও তাফসীরগুলোর শব্দ একটু আলাদা। কুরতুবী আর মুয়াসসার বলেন ঢাকনা, বাগাভী বলেন অন্ধকার। এর আড়ালে কী হারায়, তা-ও তাঁরা বলেন: কুরতুবীর কথায় সঠিক পথ, মুয়াসসারের কথায় আল্লাহর দলিল, বাগাভীর কথায় হিদায়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Left to Guide Him?",
+          "bn": "পথ দেখানোর আর কে রইল"
+        },
+        "p": [
+          {
+            "en": "Fa-man yahdihi min ba'di Allah: who, then, will guide him after Allah? Al-Qurtubi and al-Baghawi explain after Allah as after Allah has led him astray. At-Tabari spells the question out: who will grant him success in reaching the truth and seeing the road of right guidance? As-Sa'di answers it plainly: no one. Ibn Kathir sets beside it 7:186, that whoever Allah sends astray has no guide.",
+            "bn": "ফামান ইয়াহদীহি মিম বা'দিল্লাহ: তাহলে আল্লাহর পরে কে তাকে পথ দেখাবে? কুরতুবী ও বাগাভী বলেন, আল্লাহর পরে মানে আল্লাহ তাকে পথভ্রষ্ট করার পরে। তাবারী প্রশ্নটা খুলে বলেন: কে তাকে সত্য পর্যন্ত পৌঁছানোর তাওফীক দেবে, কে তাকে হিদায়াতের রাস্তা দেখতে দেবে? সা'দীর জবাব সোজা: কেউ না। ইবন কাসীর পাশে রাখেন ৭:১৮৬, আল্লাহ যাকে পথভ্রষ্ট করেন তার কোনো পথপ্রদর্শক নেই।"
+          },
+          {
+            "en": "As-Sa'di then guards the reader against a wrong conclusion. Allah has closed the doors of guidance to this man and opened to him the doors of error, he says, and Allah did not wrong him. It was he who wronged himself and brought about the withholding of Allah's mercy from him. The verse just before this one closes on the same assurance: and they will not be wronged (45:22). This article stays with as-Sa'di's words and goes no further into how Allah's decree and a person's choice meet.",
+            "bn": "এখান থেকে কেউ যেন ভুল সিদ্ধান্তে না পৌঁছায়, সা'দী সে ব্যাপারে সাবধান করেন। তিনি বলেন, আল্লাহ এ লোকের জন্য হিদায়াতের দরজা বন্ধ করেছেন, গোমরাহির দরজা খুলে দিয়েছেন, অথচ আল্লাহ তার উপর জুলুম করেননি। জুলুম সে নিজেই নিজের উপর করেছে, আল্লাহর রহমত থেকে বঞ্চিত হওয়ার কারণও সে নিজেই ঘটিয়েছে। ঠিক আগের আয়াতও শেষ হয়েছে একই আশ্বাসে: তাদের উপর জুলুম করা হবে না (৪৫:২২)। আল্লাহর তাকদীর আর মানুষের ইচ্ছা কোথায় মেলে, সে আলোচনায় এ লেখা আর এগোয় না, সা'দীর কথাতেই থামে।"
+          },
+          {
+            "en": "A-fa-la tadhakkarun: will you not, then, be reminded? At-Tabari takes the lesson to be that whoever Allah has done this to will never be guided, nor find for himself a protector to show him the way. Al-Qurtubi has it as: will you not take heed, and know that He is able to do what He wills? As-Sa'di turns it towards everyday choices: remember what benefits you, so that you follow it, and what harms you, so that you keep away from it.",
+            "bn": "আফালা তাযাক্কারূন: তবু কি তোমরা উপদেশ নেবে না? তাবারীর মতে শেখার কথাটা এই: আল্লাহ যার সঙ্গে এমন করেছেন, সে কখনো হিদায়াত পাবে না, নিজের জন্য পথ দেখানোর মতো কোনো অভিভাবকও পাবে না। কুরতুবী বলেন: তোমরা কি নসিহত নেবে না, আর জানবে না যে আল্লাহ যা চান তা-ই করতে পারেন? সা'দী কথাটাকে রোজকার সিদ্ধান্তের দিকে ঘুরিয়ে দেন: যা তোমাদের উপকার করে তা মনে রেখে সে পথে চলো, আর যা ক্ষতি করে তা মনে রেখে দূরে থাকো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never Mentioned Without Blame",
+          "bn": "কুরআনে যার শুধু নিন্দাই আছে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi stops longest at the word hawa, desire. He reports from Ibn 'Abbas (RA) that Allah has not mentioned desire in the Qur'an without blaming it, and then come verses that do so: 7:176, 18:28, 30:29, 28:50 and 38:26. He closes with 79:40 and 79:41, where whoever feared standing before his Lord and held his self back from desire has the Garden for a home. He and al-Baghawi also pass on ash-Sha'bi's account of the name: desire is called hawa because it makes its owner fall, yahwi, into the Fire.",
+            "bn": "হাওয়া, মানে খেয়ালখুশি, শব্দটার কাছে কুরতুবী সবচেয়ে বেশি সময় থামেন। ইবন আব্বাস (রাঃ) থেকে তিনি বর্ণনা করেন, আল্লাহ কুরআনে যেখানেই খেয়ালখুশির কথা বলেছেন, সেখানেই তার নিন্দা করেছেন। তারপর আসে এমন কয়েকটি আয়াত: ৭:১৭৬, ১৮:২৮, ৩০:২৯, ২৮:৫০ ও ৩৮:২৬। শেষে তিনি আনেন ৭৯:৪০ ও ৭৯:৪১। যে তার রবের সামনে দাঁড়ানোকে ভয় করেছে আর নিজেকে খেয়ালখুশি থেকে আটকে রেখেছে, তার ঠিকানা জান্নাত। নামটা কোথা থেকে এল, সে ব্যাপারে শা'বীর কথা আনেন তিনি আর বাগাভী দুজনেই: একে হাওয়া বলে, কারণ তা মানুষকে আগুনে ফেলে দেয়, ইয়াহউই।"
+          },
+          {
+            "en": "None of the commentaries read here ties a sound hadith to this verse. Al-Qurtubi gathers sayings about desire without naming a collection, and Ma'arif al-Qur'an repeats some of them. One, from Shaddad ibn Aws (RA), is in at-Tirmidhi (2459), who calls it hasan. It sets the person who calls himself to account against the one who lets his self follow its desire, and it is quoted at 7:169. Another, from Abu Tha'laba (RA), concerns 5:105 and also mentions desire. At-Tirmidhi (3058) calls it hasan gharib and Abu Dawud (4341) gives no grading, so it is only named here.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। কুরতুবী খেয়ালখুশি নিয়ে কয়েকটি বর্ণনা জড়ো করেন, কোন কিতাবে আছে তা বলেন না। মাআরিফুল কুরআন তার কয়েকটি আবার আনে। একটি শাদ্দাদ ইবন আওস (রাঃ)-এর, আছে তিরমিযীতে (২৪৫৯), তিনি একে হাসান বলেছেন। সেখানে এক পাশে আছে যে নিজের হিসাব নেয়, অন্য পাশে যে নিজেকে খেয়ালখুশির পেছনে ছেড়ে দেয়। পুরো কথাটি আছে ৭:১৬৯ আয়াতের আলোচনায়। আরেকটি আবু সা'লাবা (রাঃ)-এর, ৫:১০৫ আয়াত নিয়ে, তাতেও খেয়ালখুশির কথা আছে। তিরমিযী (৩০৫৮) একে হাসান গরীব বলেছেন, আবু দাউদ (৪৩৪১) কোনো মান জানাননি। তাই এখানে শুধু নামটুকুই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verse Names No One",
+          "bn": "আয়াত কারও নাম নেয়নি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi relays reports that the verse came down about one particular man, but they do not agree on who he was. He gives them no chain and no grading, so this article repeats no name and builds nothing on them. The verse itself names nobody. Al-Qurtubi also passes on, with it is said, a gloss that needs no name: have you seen the one who is led by his desire, asked so that people of understanding will wonder at such ignorance.",
+            "bn": "কুরতুবী কিছু বর্ণনা আনেন, যেখানে আয়াতটি নাজিল হয়েছিল নির্দিষ্ট একজনকে নিয়ে, কিন্তু লোকটি কে, তাতে বর্ণনাগুলোর মিল নেই। তিনি এগুলোর কোনো সনদ দেন না, মানও বলেন না। তাই এ লেখা কোনো নাম আনছে না, এগুলোর উপর কিছু দাঁড়ও করাচ্ছে না। আয়াত নিজে কারও নাম নেয়নি। কুরতুবী 'বলা হয়েছে' বলে আরেকটা ব্যাখ্যাও আনেন, যাতে নামের দরকারই পড়ে না: তুমি কি তাকে দেখেছ, যে নিজের খেয়ালখুশির কথায় চলে? প্রশ্নটা করা হয়েছে, যাতে বুদ্ধিমান মানুষ এমন অজ্ঞতায় অবাক হয়।"
+          },
+          {
+            "en": "This must be said plainly. The verse describes what it describes: a man whose god was his desire, and what Allah, who knew him, did with him. It licenses nothing against any living person or community. Nobody alive may be called sealed, or a worshipper of desire, on the strength of it. We know of this seal and this covering only because Allah has told us, and nobody can see them on anyone else. A person who sins, or who will not listen to advice today, has not been named here, and closing the way back is not our task.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বলে, তা-ই বলে: একজন মানুষ, যার ইলাহ ছিল তার খেয়ালখুশি, আর আল্লাহ, যিনি তাকে জানতেন, তার সঙ্গে কী করলেন। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এর জোরে আজকের কাউকে বলা যাবে না, তার অন্তরে মোহর পড়েছে বা সে খেয়ালখুশির পূজারি। এ মোহর আর এ পর্দার কথা আমরা জানি শুধু আল্লাহ জানিয়েছেন বলে, অন্য কারও মধ্যে তা দেখার সাধ্য কারও নেই। যে গুনাহ করছে, কিংবা আজ নসিহত শুনছে না, এখানে তার নাম নেওয়া হয়নি। তার ফেরার পথ বন্ধ করা আমাদের কাজ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Choice Further From Desire",
+          "bn": "মন যেদিকে কম টানে"
+        },
+        "p": [
+          {
+            "en": "Al-Muyassar closes with a line for believers: this verse is a foundation for warning them against letting desire be what drives their deeds. Al-Qurtubi passes on advice, without chains, that brings the warning close. Abu d-Darda' (RA) said that when a man wakes, his desire, his deeds and his knowledge come together. If his deeds follow his desire, his day is a bad day, and if they follow his knowledge, it is a good one.",
+            "bn": "মুয়াসসার শেষ করে মুমিনদের জন্য একটা কথা দিয়ে: খেয়ালখুশি যেন মুমিনের আমলের চালক না হয়, এ আয়াত সেই সাবধানতার এক মূল ভিত্তি। কুরতুবী সনদ ছাড়াই কিছু উপদেশ আনেন, তাতে সাবধানবাণীটা একেবারে কাছে চলে আসে। আবুদ দারদা (রাঃ) বলেছেন, মানুষ যখন সকালে ওঠে, তার খেয়ালখুশি, আমল আর ইলম এক জায়গায় জড়ো হয়। আমল যদি খেয়ালখুশির পেছনে চলে, দিনটা খারাপ দিন। আর যদি ইলমের পেছনে চলে, দিনটা ভালো দিন।"
+          },
+          {
+            "en": "Wahb's advice is for moments of doubt: when you hesitate between two things and do not know which is better, see which is further from your desire and do that. Sahl ibn 'Abd Allah at-Tustari said that your desire is your illness, and that going against it is your cure. So take one decision that is waiting for you today. Ask what you already know about it, and then what you simply want. Where the two part, let what you know lead, and ask Allah, who alone guides, for help.",
+            "bn": "ওয়াহবের উপদেশ দ্বিধার মুহূর্তের জন্য। দুটি কাজের কোনটা ভালো বুঝতে না পারলে দেখুন, কোনটা আপনার খেয়ালখুশি থেকে বেশি দূরে, সেটাই করুন। সাহল ইবন আবদুল্লাহ তুসতারী বলেছেন, আপনার খেয়ালখুশিই আপনার অসুখ, আর তার বিরুদ্ধে যাওয়াই আপনার ওষুধ। তাহলে আজ যে সিদ্ধান্তটা আপনার অপেক্ষায় আছে, তার একটা হাতে নিন। আগে ভাবুন, এ ব্যাপারে আপনি কী জানেন। তারপর ভাবুন, আপনার মন কী চায়। দুটি আলাদা হলে জানাটাকেই সামনে রাখুন। আর সাহায্য চান আল্লাহর কাছে, পথ দেখানোর মালিক একা তিনিই।"
+          }
+        ]
+      }
+    ]
+  },
   "45:24": {
     "sections": [
       {

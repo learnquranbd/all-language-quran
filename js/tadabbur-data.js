@@ -64513,6 +64513,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Winning an argument does not make you right. Be content with what you have, and do not press a weaker person until they have no words left to refuse.",
     "lessonBn": "তর্কে জিতলেই হক আপনার হয়ে যায় না। নিজের যা আছে তাতে সন্তুষ্ট থাকুন, আর দুর্বল মানুষকে এমন চাপ দেবেন না যে তার না বলার ভাষাটুকুও ফুরিয়ে যায়।"
+  },
+  "45:23": {
+    "reflectionEn": "This verse shows a man whose god is his own desire. What he likes, he does; what he dislikes, he drops. Then it tells what followed: his hearing and heart sealed, a covering over his eyes, and a question left standing, who will guide him after Allah? It frightens me, and it should. But it was not handed to me for judging anyone. It ends by asking whether we will be reminded, so I had better look at myself. I already know a good deal about what Allah wants from me, and knowing it has not always been enough to make me do it. On an ordinary day, when what I know and what I want part ways, which one do I follow?",
+    "reflectionBn": "এ আয়াতে এমন একজন মানুষের কথা আছে, যার ইলাহ তার নিজের খেয়ালখুশি। যা ভালো লাগে তা-ই করে, যা ভালো লাগে না তা ছেড়ে দেয়। তারপর কী হলো, আয়াত সেটাও বলে। কান আর অন্তরে মোহর পড়ল, চোখের উপর পর্দা নামল। একটা প্রশ্ন শুধু থেকে গেল: আল্লাহর পরে কে তাকে পথ দেখাবে? পড়লে ভয় লাগে, লাগাই উচিত। তবে কাউকে বিচার করার জন্য এ আয়াত আমার হাতে আসেনি। শেষে তো জিজ্ঞেস করা হচ্ছে, তোমরা কি উপদেশ নেবে না? কাজেই নিজের দিকে তাকানোই ভালো। আল্লাহ আমার কাছে কী চান, তার অনেকটাই আমি জানি। কিন্তু জানা থাকলেই যে সবসময় করা হয়েছে, তা নয়। সাধারণ একটা দিনে আমার জানা আর আমার চাওয়া যখন দুদিকে যায়, আমি কোনটার পেছনে যাই?",
+    "pointsEn": [
+      "When what I know and what I want pull in different directions, which one do my deeds usually follow?",
+      "Which command of Allah do I know perfectly well, yet keep putting off because I do not feel like it?",
+      "Is there a decision in front of me now where I only look for reasons on the side I already like?",
+      "When did a verse last change something I was about to do?",
+      "Do I read verses like this one with someone else's face in mind instead of my own?"
+    ],
+    "pointsBn": [
+      "আমার জানা আর আমার চাওয়া যখন দুদিকে টানে, আমার কাজ সাধারণত কোনটার পেছনে যায়?",
+      "আল্লাহর কোন হুকুমটা আমি খুব ভালো করেই জানি, তবু মন চায় না বলে বারবার পিছিয়ে দিই?",
+      "এখন কি এমন কোনো সিদ্ধান্ত আমার সামনে আছে, যেখানে আমি শুধু নিজের পছন্দের দিকটার পক্ষেই যুক্তি খুঁজছি?",
+      "শেষ কবে কোনো আয়াত আমার করতে যাওয়া একটা কাজ বদলে দিয়েছে?",
+      "এ ধরনের আয়াত পড়ার সময় আমার মনে কি নিজের বদলে অন্য কারও মুখ ভেসে ওঠে?"
+    ],
+    "lessonEn": "When your wish and your knowledge pull apart, let your deeds follow what you know, and ask Allah for guidance while His words can still reach you.",
+    "lessonBn": "আপনার চাওয়া আর আপনার জানা দুদিকে টানলে জানাটাকেই মেনে চলুন, আর আল্লাহর কথা যতদিন মনে পৌঁছায়, ততদিন তাঁর কাছেই হিদায়াত চাইতে থাকুন।"
   }
 };
 
