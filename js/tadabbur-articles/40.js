@@ -2703,6 +2703,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "40:32": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Nations, the Last Day",
+          "bn": "অতীত জাতির পর শেষ দিন"
+        },
+        "p": [
+          {
+            "en": "Wa ya qawmi inni akhafu 'alaykum yawma at-tanad: and O my people, I fear for you the Day of Calling. The man who believed, from Fir'awn's own house, had opened his last point with almost the same words: I fear for you the like of the day of the companies (40:30). That day lay behind his hearers, among nations already gone. This one lies ahead of them. As-Sa'di marks the step in a line: once he had made them fear the punishments of this world, he made them fear those of the Hereafter. Ibn Kathir, al-Baghawi and al-Qurtubi all explain the Day as the Day of Resurrection.",
+            "bn": "ওয়া ইয়া কওমি ইন্নী আখাফু আলাইকুম ইয়াওমাত তানাদ: হে আমার কওম, আমি তোমাদের জন্য ডাকাডাকির দিনের ভয় করি। ফিরআউনের ঘরের সেই মুমিন মানুষটি আগের কথাটাও শুরু করেছিলেন প্রায় একই শব্দে: আমি তোমাদের জন্য দলগুলোর দিনের মতো এক দিনের ভয় করি (৪০:৩০)। সেই দিন ছিল শ্রোতাদের পেছনে, হারিয়ে যাওয়া জাতিদের মধ্যে। আর এই দিন তাদের সামনে। ধাপটা সা'দী এক লাইনে ধরিয়ে দেন: দুনিয়ার শাস্তির ভয় দেখানোর পর তিনি তাদের আখিরাতের শাস্তির ভয় দেখালেন। ইবন কাসীর, বাগাভী ও কুরতুবী তিনজনই বলেন, এ দিন হলো কিয়ামতের দিন।"
+          },
+          {
+            "en": "Al-Qurtubi hears a change in the man himself. He added to his admonition and his warning, al-Qurtubi writes, and spoke openly of his faith. Two explanations are offered for that openness: either he had given himself up and settled his mind on being killed, or he was confident that they meant him no harm. Al-Qurtubi does not choose between them. He adds that Allah did guard him from their evil, and cites 40:45. How that protection came belongs to the reflection on 40:44, and the address \"my people\" to the one on 40:30.",
+            "bn": "মানুষটির নিজের মধ্যেও কুরতুবী একটা বদল দেখতে পান। কুরতুবী লেখেন, তিনি নসীহত আর ভয় দেখানো আরও বাড়িয়ে দিলেন, নিজের ঈমানের কথাও খোলাখুলি বলে দিলেন। এই সাহসের দুটি ব্যাখ্যা তিনি দেন। হয় মানুষটি নিজেকে সঁপে দিয়ে নিহত হওয়ার জন্য মন তৈরি করে ফেলেছিলেন, নয়তো তাঁর ভরসা ছিল যে তারা তাঁর কোনো ক্ষতি করতে চায় না। কুরতুবী দুটির কোনোটিকে বেছে নেন না। শুধু যোগ করেন, আল্লাহ তাঁকে তাদের অনিষ্ট থেকে বাঁচিয়েছিলেন, আর ৪০:৪৫ আয়াত উদ্ধৃত করেন। সেই রক্ষার কথা আছে ৪০:৪৪ আয়াতের আলোচনায়, আর \"হে আমার কওম\" সম্বোধনের কথা ৪০:৩০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fearing What That Day Holds",
+          "bn": "দিনটির ভয় আসলে কীসের"
+        },
+        "p": [
+          {
+            "en": "Read word for word, what he fears is a Day. The commentators ask what in that Day is to be feared, and they supply the word. At-Tabari paraphrases: I fear for you, through your killing Musa if you kill him, the punishment of Allah on the Day of Calling. Al-Qurtubi relays, with \"it is said\", that a word is left understood here, so that the sense is: I fear for you the punishment of the Day of Calling. Al-Muyassar builds the same sense into its paraphrase: the punishment of the Day of Resurrection.",
+            "bn": "শব্দ ধরে পড়লে তিনি ভয় করছেন একটা দিনকে। সেই দিনের কোন জিনিসটা ভয়ের, তাফসীরকারেরা তা খুলে বলেন, উহ্য শব্দটা বসিয়ে দেন। তাবারীর ভাষায় কথাটা দাঁড়ায়: তোমরা যদি মূসাকে হত্যা করো, তবে সেই হত্যার কারণে আমি তোমাদের জন্য ডাকাডাকির দিনে আল্লাহর শাস্তির ভয় করি। কুরতুবী \"বলা হয়\" কথাটি দিয়ে জানান, এখানে একটি শব্দ উহ্য আছে, পুরো অর্থ হলো: আমি তোমাদের জন্য ডাকাডাকির দিনের আযাবের ভয় করি। মুয়াসসারও একই অর্থ নিজের ব্যাখ্যায় বসিয়ে দেয়: কিয়ামতের দিনের শাস্তি।"
+          },
+          {
+            "en": "At-Tabari's \"if you kill him\" matters. It leaves the deed undone and the way back open, as the reflection on 40:30 shows at more length. The wording of the surah adds something of its own. It has already named this Day as the Day of Meeting (40:15), the Approaching Day (40:18) and, on the tongue of Musa (AS), the Day of Account (40:27). The believing man reaches for a different name, one made out of voices. None of the commentaries read here remarks on this series of names; it is only an observation on the text.",
+            "bn": "তাবারীর \"যদি হত্যা করো\" কথাটার গুরুত্ব আছে। কাজটা তখনো হয়নি, ফেরার পথও খোলা, যেমনটা ৪০:৩০ আয়াতের আলোচনায় আরও বিস্তারিত আছে। সূরার নিজের শব্দও এখানে কিছু যোগ করে। এ দিনের নাম সূরাটি আগেই কয়েকবার নিয়েছে: সাক্ষাতের দিন (৪০:১৫), ঘনিয়ে আসা দিন (৪০:১৮), আর মূসা (আঃ)-এর মুখে হিসাবের দিন (৪০:২৭)। মুমিন মানুষটি বেছে নিলেন আলাদা একটা নাম, যে নাম গড়া মানুষের ডাক দিয়ে। এখানে দেখা কোনো তাফসীর নামগুলোর এই ধারা নিয়ে কিছু বলেনি। এ শুধু আয়াতের শব্দ থেকে চোখে পড়া একটা কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Day Named for Voices",
+          "bn": "ডাক দিয়ে যে দিনের নাম"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains at-tanad by the pattern of mutual action: tanada al-qawm, the people called out to each other. Ma'arif al-Qur'an says the word is a shortened form of at-tanadi, calling each other, and that the Day is named so because it will ring with countless calls and cries. Al-Qurtubi notes that the reciters Ibn Kathir (not the commentator) and Ya'qub keep the final ya' and read at-tanadi, which he calls the word's original form. By Ma'arif's explanation, then, the sense is the same in both readings.",
+            "bn": "তাবারী আত-তানাদ শব্দটি বোঝান পারস্পরিক কাজের ছাঁচ দিয়ে: তানাদাল কওম, অর্থাৎ লোকেরা একে অন্যকে ডাকল। মাআরিফুল কুরআন বলে, শব্দটি আত-তানাদী-র সংক্ষিপ্ত রূপ, যার অর্থ পরস্পরকে ডাকা। দিনটির এমন নাম, কারণ সেদিন চারদিক অগণিত ডাক আর চিৎকারে ভরে উঠবে। কুরতুবী জানান, কারী ইবন কাসীর (তাফসীরকার ইবন কাসীর নন) ও ইয়াকুব শেষের ইয়া রেখে আত-তানাদী পড়েন, আর একে তিনি শব্দটির মূল রূপ বলেন। মাআরিফের ব্যাখ্যা ধরলে দুই পাঠেই অর্থ এক থাকে।"
+          },
+          {
+            "en": "The word was at home in poetry as well. Al-Qurtubi quotes a line of Umayya ibn Abi as-Salt which says that Allah scattered creation over the earth when He spread it out, and that people are its dwellers until the tanad. Why this name for the Day? Because people will call out to one another, al-Qurtubi answers, and he goes on to list the calls; al-Baghawi and Ibn Kathir have lists of their own. The sections below name each call and who records it. The full story of each belongs to its own verse.",
+            "bn": "কবিতাতেও শব্দটির চল ছিল। কুরতুবী উমাইয়া ইবন আবিস সালতের একটি পঙক্তি আনেন, যাতে বলা হয়েছে, আল্লাহ যখন জমিন বিছিয়ে দিলেন তখন তাতে সৃষ্টিকে ছড়িয়ে দিলেন, আর মানুষ সেখানে বাস করবে তানাদ পর্যন্ত। দিনটির এই নাম কেন? কুরতুবীর জবাব: কারণ মানুষ একে অন্যকে ডাকবে। এরপর তিনি ডাকগুলোর তালিকা দেন। বাগাভী আর ইবন কাসীরেরও নিজের নিজের তালিকা আছে। নিচের অংশগুলোতে থাকছে কোন ডাক আর কে তার কথা বলেছেন। প্রতিটির পুরো ঘটনা তার নিজের আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Between the Garden and the Fire",
+          "bn": "জান্নাত আর জাহান্নামের মাঝখানের ডাক"
+        },
+        "p": [
+          {
+            "en": "One pair of calls is in all these lists. The people of the Garden call to the people of the Fire that they have found their Lord's promise true, and ask whether the others have found the same (7:44). The people of the Fire call to the people of the Garden for water (7:50). At-Tabari carries both from Qatada, and from Ibn Zayd the first alone; he also cites the two verses himself to explain the word. Al-Baghawi, al-Qurtubi and as-Sa'di give the same pair, and Ibn Kathir records it with \"it is said\".",
+            "bn": "একজোড়া ডাক সব তালিকাতেই আছে। জান্নাতবাসীরা জাহান্নামবাসীদের ডেকে বলবে, রবের ওয়াদা তারা সত্য পেয়েছে, আর জানতে চাইবে তারাও পেয়েছে কি না (৭:৪৪)। জাহান্নামবাসীরা জান্নাতবাসীদের ডেকে পানি চাইবে (৭:৫০)। তাবারী দুটি ডাকই আনেন কাতাদা থেকে, আর ইবন যায়দ থেকে শুধু প্রথমটি। শব্দটা বোঝাতে তিনি নিজেও এ দুই আয়াত উদ্ধৃত করেন। বাগাভী, কুরতুবী ও সা'দী একই জোড়ার কথা বলেন, আর ইবন কাসীর তা আনেন \"বলা হয়\" কথাটি দিয়ে।"
+          },
+          {
+            "en": "A third voice comes from between the two. Al-Baghawi, al-Qurtubi and Ibn Kathir include the people of the Heights. Al-Qurtubi says they call to men whom they know by their marks, which is the wording of 7:48, while Ibn Kathir has them calling both to the people of the Garden and to the people of the Fire. Al-Qurtubi adds the angels, who tell the people of the Garden that they have inherited it for what they used to do (7:43). The reflections on 7:44, 7:46, 7:48 and 7:50 take up these exchanges in turn.",
+            "bn": "তৃতীয় ডাকটা আসে দুইয়ের মাঝখান থেকে। বাগাভী, কুরতুবী ও ইবন কাসীর তালিকায় আ'রাফবাসীদেরও রাখেন। কুরতুবী বলেন, তারা এমন কিছু লোককে ডাকবে যাদের তারা চিহ্ন দেখে চেনে, ৭:৪৮ আয়াতের কথাও এটাই। ইবন কাসীরের বর্ণনায় তারা ডাকবে জান্নাতবাসী আর জাহান্নামবাসী, দুই দলকেই। কুরতুবী আরও যোগ করেন ফেরেশতাদের কথা। তাঁরা জান্নাতবাসীদের ডেকে জানাবেন, নিজেদের আমলের বদলে তারা এই জান্নাতের উত্তরাধিকারী হয়েছে (৭:৪৩)। এসব কথোপকথন একে একে আছে ৭:৪৪, ৭:৪৬, ৭:৪৮ ও ৭:৫০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every People, Then Every Name",
+          "bn": "আগে সম্প্রদায়, তারপর নাম ধরে"
+        },
+        "p": [
+          {
+            "en": "Another call gathers people in groups. Al-Baghawi begins his list with it: every people is summoned by its leader. Al-Qurtubi ends his with it, and then adds that there are other calls besides. The wording echoes 17:71, and what \"leader\" means there is weighed in the reflection on that verse. Ibn Kathir relays something different from Qatada: each people is called by its deeds. The people of the Garden are called \"people of the Garden\", and the people of the Fire \"people of the Fire\". On that account, what people are called that Day comes from what they did.",
+            "bn": "আরেকটি ডাক মানুষকে জড়ো করবে দলে দলে। বাগাভীর তালিকা শুরুই হয় এটি দিয়ে: প্রতিটি সম্প্রদায়কে ডাকা হবে তাদের ইমাম বা নেতার পরিচয়ে। কুরতুবীর তালিকা শেষ হয় এটি দিয়ে, তারপর তিনি যোগ করেন, এ ছাড়াও আরও ডাক আছে। কথাটায় ১৭:৭১ আয়াতের প্রতিধ্বনি আছে, আর সেখানে \"ইমাম\" মানে কী, সে আলোচনা ওই আয়াতেই। ইবন কাসীর কাতাদা থেকে অন্য কথা আনেন: প্রতিটি সম্প্রদায়কে ডাকা হবে তাদের আমলের পরিচয়ে। জান্নাতবাসীদের ডাকা হবে \"জান্নাতবাসী\" বলে, জাহান্নামবাসীদের \"জাহান্নামবাসী\" বলে। এ কথা ধরলে সেদিন মানুষের পরিচয় ঠিক হবে তার কাজ দিয়ে।"
+          },
+          {
+            "en": "Then the call narrows to one person. Al-Baghawi and al-Qurtubi describe a cry of happiness and of misery: so-and-so, son of so-and-so, has found a happiness after which he will never be wretched; so-and-so has met a wretchedness after which he will never be happy. Al-Qurtubi places it at the weighing of deeds. Ibn Kathir has it with \"it is said\": an angel stands at the Scale and calls out at the top of his voice when a servant's deeds prove heavy, and calls again when they prove light. None of the three names a narrator for it here, so it stands only as their report.",
+            "bn": "এরপর ডাক নেমে আসে একজন একজন মানুষের উপর। বাগাভী আর কুরতুবী সৌভাগ্য ও দুর্ভাগ্যের এক ঘোষণার কথা বলেন: অমুকের ছেলে অমুক এমন সৌভাগ্য পেয়েছে, যার পর সে আর কখনো হতভাগা হবে না। আর অমুক এমন দুর্ভাগ্যে পড়েছে, যার পর সে আর কখনো সুখী হবে না। কুরতুবীর মতে এটা হবে আমল ওজনের সময়। ইবন কাসীর কথাটা আনেন \"বলা হয়\" দিয়ে: মীযানের পাশে একজন ফেরেশতা থাকবেন। বান্দার আমল ভারী হলে তিনি সর্বোচ্চ আওয়াজে তা ঘোষণা করবেন, হালকা হলেও ঘোষণা করবেন। তিনজনের কেউই এখানে কোনো বর্ণনাকারীর নাম দেননি, তাই এটি শুধু তাঁদের উল্লেখ হিসেবেই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pleas That Find No Yes",
+          "bn": "যে আকুতি আর কবুল হয় না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di follows the calling into the Fire itself. After the plea for water, which is refused, he sets three more. They call to Malik, asking that their Lord make an end of them, and are told that they will remain (43:77). They call to their Lord to bring them out (23:107), and are told to stay in it and not to speak to Him (23:108). The idolaters are told to call on their partners; they call, and no answer comes (28:64). The reflections on 43:78, 23:107 and 28:64 treat these scenes.",
+            "bn": "সা'দী এই ডাকাডাকির পিছু পিছু যান জাহান্নামের ভেতর পর্যন্ত। পানির আবদার ফিরিয়ে দেওয়া হয়। তারপর তিনি আরও তিনটি ডাক পাশাপাশি রাখেন। তারা মালিককে ডেকে বলবে, তাদের রব যেন তাদের শেষ করে দেন। জবাব আসবে, তোমরা এখানেই থাকবে (৪৩:৭৭)। তারা রবকে ডেকে বলবে, এখান থেকে বের করে নিন (২৩:১০৭)। বলা হবে, এর ভেতরেই পড়ে থাকো, আমার সঙ্গে কথা বোলো না (২৩:১০৮)। মুশরিকদের বলা হবে তাদের শরীকদের ডাকতে। তারা ডাকবে, কোনো সাড়া আসবে না (২৮:৬৪)। এসব দৃশ্যের আলোচনা আছে ৪৩:৭৮, ২৩:১০৭ ও ২৮:৬৪ আয়াতে।"
+          },
+          {
+            "en": "As-Sa'di adds no comment of his own to this sequence; he simply lays the verses in a row. Read together, they show calls that bring nothing back: each meets a refusal or a silence. Al-Qurtubi relays a view from Ibn Jurayj that stays close to this, linking the Day's name to the disbeliever and the cry of woe, ruin and regret. What makes these calls so heavy is that they come late. The relief begged for there is something a person could have asked of Allah here, while asking still changed the outcome.",
+            "bn": "এই ধারার উপর সা'দী নিজের কোনো মন্তব্য যোগ করেন না, শুধু আয়াতগুলো পরপর সাজিয়ে দেন। একসঙ্গে পড়লে দেখা যায়, এসব ডাক কিছুই ফিরিয়ে আনে না। কোনোটির জবাব প্রত্যাখ্যান, কোনোটির জবাব নীরবতা। কুরতুবী ইবন জুরাইজ থেকে এর কাছাকাছি একটি মত আনেন। সেখানে দিনটির নাম জোড়া হয়েছে কাফিরের সঙ্গে, আর দুর্ভোগ, ধ্বংস ও আফসোসের আর্তনাদের সঙ্গে। ডাকগুলো এত ভারী লাগে, কারণ সেগুলো আসে দেরিতে। সেখানে যে মুক্তির জন্য কাকুতি, মানুষ তা এখানেই আল্লাহর কাছে চাইতে পারত, যখন চাইলে পরিণতি বদলাত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Call That Ends Death",
+          "bn": "যে ঘোষণায় মৃত্যুর শেষ"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi and al-Qurtubi both include one more announcement: when death is slaughtered, the people of the Garden and the people of the Fire are each told that they will abide for ever and that there is no more death. The slaughter of death is in al-Bukhari's Sahih, from Abu Sa'id al-Khudri (RA) (4730). The wording is given in the reflection on 19:39, so only the gist stands here. In that narration the verse recited is 19:39, not this one; it is the commentators who bring the scene under the Day of Calling.",
+            "bn": "বাগাভী আর কুরতুবী দুজনেই আরও একটি ঘোষণার কথা বলেন। মৃত্যুকে যখন জবাই করা হবে, তখন জান্নাতবাসী আর জাহান্নামবাসী দুই দলকেই জানানো হবে, তারা চিরকাল থাকবে, আর মৃত্যু নেই। মৃত্যুকে জবাই করার কথা আছে সহীহ বুখারীতে, আবু সাঈদ খুদরী (রাঃ) থেকে (৪৭৩০)। পুরো পাঠ আছে ১৯:৩৯ আয়াতের আলোচনায়, এখানে শুধু সারকথা থাকল। সে হাদীসে তিলাওয়াত করা হয়েছে ১৯:৩৯ আয়াত, এ আয়াত নয়। দৃশ্যটিকে ডাকাডাকির দিনের সঙ্গে মিলিয়েছেন তাফসীরকারেরা।"
+          },
+          {
+            "en": "Ibn Kathir does not list that announcement. Among the reasons for the name he records one that is less a call than a flight: others, ad-Dahhak among them, say that when Hell is brought forward people will run, and the angels will meet them and turn them back to the place of gathering. The longer account is told in the reflection on 55:33, and the running itself belongs to the next verse.",
+            "bn": "ইবন কাসীর এ ঘোষণার কথা তোলেন না। নামের কারণগুলোর মধ্যে তিনি এমন একটি আনেন, যাতে ডাকের চেয়ে ছুটে পালানোর কথাই বেশি। দাহহাকসহ অন্য কেউ কেউ বলেন, জাহান্নামকে যখন সামনে আনা হবে, মানুষ ছুটে পালাবে। তখন ফেরেশতারা সামনে এসে তাদের ফিরিয়ে দেবেন হাশরের জায়গায়। বিস্তারিত বর্ণনাটি আছে ৫৫:৩৩ আয়াতের আলোচনায়। আর পালানোর কথা আসছে ঠিক পরের আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Terror, Reminder, Cry for Help",
+          "bn": "আতঙ্ক, স্মরণ আর সাহায্যের ডাক"
+        },
+        "p": [
+          {
+            "en": "At-Tabari closes with the meaning he settles on. The man fears for them the Day when people call to one another, for one of two reasons. Either it is from terror at what they have seen of the greatness of Allah's authority and at the dreadful distress that has come over them; or it is to remind one another that Allah has fulfilled the promise He made them in the world, and to beg help from each other in the great trial they meet. Al-Muyassar keeps to the first: people call to one another because of the terror of that standing.",
+            "bn": "শেষে তাবারী যে অর্থে এসে থামেন, তা হলো: মানুষটি তাদের জন্য সেই দিনের ভয় করেন, যেদিন লোকেরা একে অন্যকে ডাকবে। এর কারণ দুটির একটি। হয় আল্লাহর বিশাল কর্তৃত্ব চোখে দেখে আর সেদিনের ভয়াবহ কষ্টে ঢাকা পড়ে তারা আতঙ্কে ডেকে উঠবে। নয়তো তারা একে অন্যকে মনে করিয়ে দেবে যে, দুনিয়ায় আল্লাহ যে ওয়াদা দিয়েছিলেন তা তিনি পূরণ করেছেন, আর সেই বিরাট বিপদে একে অন্যের কাছে সাহায্য চাইবে। মুয়াসসার প্রথমটিতেই থামে: সেদিনের দাঁড়ানোর ভয়াবহতায় মানুষ একে অন্যকে ডাকবে।"
+          },
+          {
+            "en": "Must one of these calls be chosen? Ibn Kathir reports that al-Baghawi and others took the name to stand for all of them together. He calls that a good and excellent view, and ends with: and Allah knows best. Al-Baghawi's own comment fits this, for he sets call beside call and prefers none. At-Tabari's closing words stay with people calling to one another, while the lists also hold angels and announcers. The difference is one of emphasis, and no ranking is offered here.",
+            "bn": "এত ডাকের মধ্যে কি একটিকে বেছে নিতেই হবে? ইবন কাসীর জানান, বাগাভী ও আরও কেউ কেউ মনে করেন, নামটি রাখা হয়েছে এই সবগুলো মিলিয়ে। মতটিকে তিনি সুন্দর ও উত্তম বলেন, আর শেষ করেন এ কথায়: আল্লাহই ভালো জানেন। বাগাভীর নিজের ব্যাখ্যাও এর সঙ্গে মেলে। তিনি একটির পাশে আরেকটি ডাক রাখেন, কোনোটিকে এগিয়ে রাখেন না। তাবারীর শেষ কথায় আছে শুধু মানুষের একে অন্যকে ডাকা, আর তালিকাগুলোতে ফেরেশতা ও ঘোষকও আছেন। তফাতটা জোর দেওয়ার জায়গায়, এখানে কোনোটিকে উপরে বসানো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rising at Every Announcement",
+          "bn": "প্রতিটি ঘোষণায় উঠে দাঁড়ানো"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports a believing man's warning to Fir'awn's people, and it licenses nothing against any living person or community. Nor does it let anyone say whose name will be called among the wretched. The commentators write only \"so-and-so, son of so-and-so\" and leave the place empty; the answer is with Allah. None of the commentaries read here gives an occasion of revelation for the verse. It is read in its place, inside a plea made out of fear for the very people who heard it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি ফিরআউনের লোকদের প্রতি একজন মুমিনের সতর্কবাণী তুলে ধরে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। হতভাগাদের মধ্যে কার নাম ডাকা হবে, তা বলার অধিকারও কাউকে দেয় না। তাফসীরকারেরা শুধু লিখেছেন \"অমুকের ছেলে অমুক\", জায়গাটা খালিই রেখেছেন। উত্তর আল্লাহর কাছে। এখানে দেখা কোনো তাফসীর এ আয়াত নাযিলের আলাদা কোনো উপলক্ষ জানায়নি। আয়াতটি তাই পড়া হলো তার নিজের জায়গায়, এমন এক আবেদনের ভেতরে, যার শ্রোতাদের জন্যই বক্তার ভয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, citing Mazhari and Abu Nu'aym, preserves how one man heard these calls. Abu Hazim al-A'raj used to address himself: when the call comes for those who did such-and-such a sin to stand, you will stand with them; and when it comes for another sin, you will stand with those people too. He believed he would have to rise each time a sin was announced. He did not listen to the Day of Calling for other people's names. He listened for his own.",
+            "bn": "একজন মানুষ এসব ডাক কীভাবে শুনতেন, মাযহারী ও আবু নুআইমের বরাতে মাআরিফুল কুরআন তা ধরে রেখেছে। আবু হাযিম আল-আ'রাজ নিজেকেই বলতেন: যখন ডাক আসবে, অমুক গুনাহ যারা করেছে তারা দাঁড়াও, তুমি তাদের সঙ্গে দাঁড়াবে। যখন আরেক গুনাহের নামে ডাক আসবে, তুমি তাদের সঙ্গেও দাঁড়াবে। তাঁর ধারণা ছিল, প্রতিটি গুনাহের ঘোষণাতেই তাঁকে উঠে দাঁড়াতে হবে। ডাকাডাকির দিনে তিনি অন্যের নাম খুঁজতেন না, কান পাততেন নিজের নামের জন্য।"
+          },
+          {
+            "en": "That turns the verse towards us. Calls reach us now that can still be answered: the call to prayer, the call to repent, a person asking for help, a friend who says \"I fear for you\". On the Day this verse names there will be no shortage of calling, but much of it will come too late to help whoever is calling. The believing man spoke before that Day, to people who could still turn back. As we read his words, that same time is still in our hands.",
+            "bn": "আয়াতটি এভাবে আমাদের দিকে ফেরে। আজ এমন অনেক ডাক আসে, যাতে এখনো সাড়া দেওয়া যায়: আযানের ডাক, তওবার ডাক, সাহায্য চাওয়া কোনো মানুষের ডাক, আর সেই বন্ধুর ডাক যে বলে, \"তোমার জন্য আমার ভয় হয়\"। আয়াতে যে দিনের নাম, সেদিন ডাকের অভাব হবে না। কিন্তু অনেক ডাক আসবে এত দেরিতে যে, যারা ডাকছে তাদের আর কোনো কাজে আসবে না। মুমিন মানুষটি কথা বলেছিলেন সেই দিনের আগে, এমন লোকদের সঙ্গে যারা তখনো ফিরতে পারত। তাঁর কথা পড়তে পড়তে সেই সময়টুকু আমাদের হাতেও এখনো আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "40:33-34": {
     "sections": [
       {

@@ -64313,6 +64313,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "An evil plot comes home to the one who made it, even when it seems to succeed; so drop the plan you would need to hide, and trust Allah with the plans of others.",
     "lessonBn": "মন্দ চক্রান্ত সফল মনে হলেও শেষে তার মালিকের কাছেই ফেরে। তাই যে পরিকল্পনা লুকাতে হয় তা ছেড়ে দিন, আর অন্যের চক্রান্তের ভার আল্লাহর হাতে দিন।"
+  },
+  "40:32": {
+    "reflectionEn": "He has spoken of nations that fell. Now the believing man in Fir'awn's court looks further ahead and says: my people, I fear for you the Day of Calling. A whole Day is named after voices. People will call to one another from two sides that cannot meet, one to say the promise was true, the other to beg for water. Each people will be summoned. Some calls will be full of joy, and some will come too late to be granted. He says this to men who hold power over him, and he says it because he is afraid for them. Many calls reach me today as well. Which of them am I answering, and which am I leaving for that Day?",
+    "reflectionBn": "এতক্ষণ তিনি বলছিলেন ধ্বংস হয়ে যাওয়া জাতিদের কথা। এবার ফিরআউনের দরবারের সেই মুমিন মানুষটি আরও সামনে তাকিয়ে বলেন: হে আমার কওম, আমি তোমাদের জন্য ডাকাডাকির দিনের ভয় করি। গোটা একটা দিনের নাম রাখা হয়েছে মানুষের ডাক দিয়ে। দুই পাশ থেকে মানুষ একে অন্যকে ডাকবে, অথচ দুই পাশ কখনো এক হবে না। এক পাশ বলবে, ওয়াদা সত্য ছিল। অন্য পাশ চাইবে একটু পানি। প্রতিটি সম্প্রদায়কে ডাকা হবে। কোনো ডাকে থাকবে আনন্দ, আর কোনো ডাক আসবে এত দেরিতে যে তা আর কবুল হবে না। যাদের হাতে ক্ষমতা, তাদের সামনেই তিনি কথাটা বলছেন, আর বলছেন তাদের জন্য ভয় পাচ্ছেন বলে। আজ আমার কাছেও কত ডাক আসে। তার কোনটায় আমি সাড়া দিচ্ছি, আর কোনটা ফেলে রাখছি সেই দিনের জন্য?",
+    "pointsEn": [
+      "If my name were called aloud today, what would I hope to hear after it?",
+      "Which call to good have I heard more than once and still not answered?",
+      "When I warn someone, can they hear that I am afraid for them, and not that I am against them?",
+      "To whom do I owe an apology or an answer while the two of us can still speak?",
+      "When sins are mentioned, do I think first of other people or of myself?"
+    ],
+    "pointsBn": [
+      "আজ যদি সবার সামনে আমার নাম ধরে ডাকা হয়, তার পরে আমি কী শুনতে চাইব?",
+      "ভালোর দিকে কোন ডাকটা আমি একাধিকবার শুনেছি, অথচ এখনো সাড়া দিইনি?",
+      "কাউকে সাবধান করার সময় সে কি বুঝতে পারে যে আমি তার জন্য ভয় পাচ্ছি, তার বিরুদ্ধে দাঁড়াচ্ছি না?",
+      "কার কাছে আমার ক্ষমা চাওয়া বা জবাব দেওয়া বাকি, যখন দুজনের কথা বলার সুযোগ এখনো আছে?",
+      "গুনাহের কথা উঠলে আমার কি আগে অন্যদের কথা মনে পড়ে, নাকি নিজের কথা?"
+    ],
+    "lessonEn": "Answer the calls to Allah that reach you now, while an answer still helps, and when you warn others, let them hear that you fear for them.",
+    "lessonBn": "আল্লাহর দিকে যে ডাক আজ আপনার কাছে পৌঁছায়, সময় থাকতেই তাতে সাড়া দিন। আর কাউকে সাবধান করলে এমনভাবে করুন, যেন সে বোঝে আপনি তার জন্যই ভয় পাচ্ছেন।"
   }
 };
 
