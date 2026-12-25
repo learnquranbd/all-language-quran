@@ -65687,6 +65687,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you blame what is around you, look honestly at what you carry yourself; and when you are threatened for telling the truth, answer with the truth and never with a threat.",
     "lessonBn": "চারপাশকে দোষ দেওয়ার আগে নিজের ভেতরে কী বয়ে চলেছেন, সৎভাবে সেটা দেখুন। আর সত্য বলার জন্য হুমকি পেলে সত্য দিয়েই জবাব দিন, পাল্টা হুমকি দিয়ে নয়।"
+  },
+  "23:104": {
+    "reflectionEn": "Six words, and they stop at the face. The Fire scorches it, and what is left on it is a frown with the teeth laid bare. It is no smile. The verse does not linger, and I am not asked to picture whose face it is; no one living is described here. The next verse turns from the face to the ear: were not My verses recited to you, and you used to deny them? So the road there began with something heard and pushed away. I still hear those verses, in prayer, on a journey, from another room. What do I do in the moment after hearing? Do I let them change one thing in me, or let them pass as sound?",
+    "reflectionBn": "মাত্র ছয়টি শব্দ, আর তা এসে থামে মুখের কথায়। আগুন সেই মুখ ঝলসে দেয়। মুখে থাকে শুধু ভ্রূকুটি, দাঁত বেরিয়ে আছে। এটা হাসি নয়। আয়াত এখানে বেশিক্ষণ দাঁড়ায় না। কার মুখ, সে ছবি মনে আঁকতেও আমাকে বলা হয়নি, জীবিত কারও কথা এখানে নেই। পরের আয়াত মুখ থেকে চলে যায় কানের দিকে: তোমাদের কাছে কি আমার আয়াত তিলাওয়াত করা হতো না, আর তোমরা কি তা মিথ্যা বলতে না? তাহলে পথটার শুরু হয়েছিল এমন কিছু দিয়ে, যা কানে এসেছিল আর ঠেলে সরিয়ে দেওয়া হয়েছিল। সেই আয়াত আমি আজও শুনি, নামাজে, পথে, পাশের ঘর থেকে। শোনার ঠিক পরের মুহূর্তে আমি কী করি? আমার ভেতরের একটা কিছু কি বদলাতে দিই, নাকি শুধু সুর হয়ে কান পেরিয়ে যেতে দিই?",
+    "pointsEn": [
+      "Which verse did I hear this week that I knew was speaking to me, and what did I do with it?",
+      "When a warning in the Qur'an is recited, do I think first of someone else's face or of my own state?",
+      "What do I tell myself so that a verse I find uncomfortable can be put off?",
+      "Do I treat a person whose face is scarred or burned with the ordinary warmth I would want for myself?",
+      "What one deed could I do today as my answer to a verse I have already heard?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কোন আয়াত শুনে মনে হয়েছিল কথাটা আমাকেই বলা হচ্ছে? তারপর আমি কী করেছি?",
+      "কুরআনের কোনো সতর্কবাণী তিলাওয়াত হলে আমার কি আগে অন্য কারও মুখ মনে পড়ে, নাকি নিজের অবস্থা?",
+      "যে আয়াত শুনলে অস্বস্তি হয়, সেটা পরের জন্য তুলে রাখতে নিজেকে আমি কী বোঝাই?",
+      "যার মুখে পোড়া বা ক্ষতের দাগ, তার সঙ্গে কি আমি তেমনই সহজ আন্তরিকতায় মিশি, যেমনটা নিজের জন্য চাই?",
+      "যে আয়াত আগেই শুনেছি, তার জবাব হিসেবে আজ কোন একটা আমল করতে পারি?"
+    ],
+    "lessonEn": "The verses are still being recited to you; hear them as spoken to you, believe them, and let one of them change something you do today.",
+    "lessonBn": "আয়াতগুলো আপনার সামনে এখনো তিলাওয়াত হচ্ছে। নিজেকে বলা কথা হিসেবে শুনুন, বিশ্বাস করুন, আর অন্তত একটি আয়াতকে আজকের কোনো একটা কাজ বদলাতে দিন।"
   }
 };
 

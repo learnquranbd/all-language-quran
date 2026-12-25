@@ -8083,6 +8083,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:104": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words About the Face",
+          "bn": "মুখ নিয়ে ছয়টি শব্দ"
+        },
+        "p": [
+          {
+            "en": "The previous verse ends on the word khalidun, abiding: those whose scales are light will remain in Hell. What they lost there has its own reflection at 23:103. Our verse adds six words. Talfahu wujuhahumu n-nar: the Fire scorches their faces. Wa hum fiha kalihun: and they are in it, kalihun. The first half says what the Fire does; the second says how they look while it does so. No new group is introduced. The word their points back to the people of the light scales.",
+            "bn": "আগের আয়াত শেষ হয়েছে খালিদূন শব্দে, অর্থাৎ চিরকাল থাকবে: যাদের পাল্লা হালকা, তারা জাহান্নামেই থেকে যাবে। সেখানে তারা কী হারাল, সে কথা ২৩:১০৩ আয়াতের লেখায় আছে। আমাদের আয়াত যোগ করে ছয়টি শব্দ। তালফাহু উজূহাহুমুন নার: আগুন তাদের মুখ ঝলসে দেয়। ওয়া হুম ফীহা কালিহূন: আর তারা সেখানে কালিহ হয়ে থাকে। প্রথম অংশে আগুন কী করে, দ্বিতীয় অংশে তখন তাদের কেমন দেখায়। নতুন কোনো দলের কথা শুরু হয়নি। 'তাদের' বলতে সেই হালকা পাল্লার লোকেরাই।"
+          },
+          {
+            "en": "At-Tabari joins the halves in a single sentence. The flame of the Fire scorches their faces and burns them, he writes, and they are in it with their lips drawn back from their teeth, because of the Fire's burning their faces. For him, then, the second half is the result of the first. As-Sa'di words the cause more widely: their faces frown and their lips shrink from the severity of what they are in and the greatness of what they meet. The difference between them is small: at-Tabari names the burning, as-Sa'di everything that surrounds it.",
+            "bn": "তাবারী দুই অংশকে এক বাক্যে জুড়ে দেন। তিনি লেখেন, আগুনের শিখা তাদের মুখ ঝলসে পুড়িয়ে দেয়, আর আগুনে মুখ পোড়ার কারণেই সেখানে তাদের ঠোঁট দাঁত থেকে সরে যায়। তাঁর কাছে তাই দ্বিতীয় অংশটি প্রথম অংশের ফল। সা'দী কারণটা বলেন আরও বড় করে: তারা যে কঠিন অবস্থায় আছে, যত বড় বিপদের মুখোমুখি, তার চাপেই মুখে ভ্রূকুটি, ঠোঁট কুঁচকে যায়। দুজনের কথায় তফাত সামান্য: তাবারী বলেন পোড়ার কথা, সা'দী বলেন পুরো অবস্থাটার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Scorched, Then Burned",
+          "bn": "আঁচ লাগা, তারপর পোড়া"
+        },
+        "p": [
+          {
+            "en": "The first half turns on one verb, and it comes nowhere else in the Qur'an. At-Tabari glosses talfahu with tasfa'u, it scorches, and then adds the outcome: it burns them. Al-Baghawi gives the same first word, tasfa'u, and after it a second, introduced only as it is said: tuhriqu, it burns. Al-Muyassar keeps the second alone. None of them argues for one against the other. Scorching names the touch of the heat and burning names what it does, and at-Tabari's sentence has them in that order.",
+            "bn": "প্রথম অংশ দাঁড়িয়ে আছে একটি ক্রিয়ার উপর, আর কুরআনের অন্য কোথাও সেটি আসেনি। তাবারী তালফাহু শব্দের অর্থ করেন তাসফাউ, আঁচে ঝলসে দেয়। এরপর ফলটা জুড়ে দেন: পুড়িয়ে ফেলে। বাগাভীও প্রথমে বলেন তাসফাউ, তারপর 'বলা হয়' কথাটি দিয়ে আনেন আরেকটি শব্দ, তুহরিকু, পোড়ায়। মুয়াসসার রাখে শুধু দ্বিতীয়টি। কেউই একটির পক্ষ নিয়ে অন্যটি বাদ দেননি। ঝলসানো মানে আঁচ এসে লাগা, পোড়া মানে তার ফল। তাবারীর বাক্যে কথা দুটি এই ক্রমেই আছে।"
+          },
+          {
+            "en": "Al-Qurtubi looks at how the verb was used in speech. People said lafahathu n-naru wa s-samum when fire or a burning wind scorched someone with its heat. They also said it of a sword: lafahahu bi s-sayf, when he struck him with it lightly. He notes the second use without building on it. It should not be read back into the verse as if the scorching were slight, for in the same comment he has already said how strong this verb is, and that is the next thing to look at.",
+            "bn": "মানুষের মুখে ক্রিয়াটি কীভাবে চলত, কুরতুবী সেদিকে তাকান। আগুন বা লু হাওয়ার তাপে কেউ পুড়লে বলা হতো লাফাহাতহুন নারু ওয়াস সামূম। তলোয়ারের বেলাতেও শব্দটি চলত: লাফাহাহু বিস সাইফ, অর্থাৎ তলোয়ার দিয়ে তাকে হালকা একটা আঘাত করল। দ্বিতীয় ব্যবহারটি তিনি শুধু জানিয়ে রাখেন, তার উপর কিছু দাঁড় করান না। তাই আয়াতের আঁচকেও হালকা ভাবা ঠিক হবে না। একই আলোচনায় তিনি তার আগেই বলে নিয়েছেন ক্রিয়াটি কত জোরালো। এবার সেই কথায় আসা যাক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stronger Than a Breath",
+          "bn": "একটি ঝাপটার চেয়ে প্রবল"
+        },
+        "p": [
+          {
+            "en": "This verb has a lighter neighbour. At-Tabari carries, by way of Ibn Jurayj, a gloss from Ibn 'Abbas (RA) that explains talfahu by tanfahu, a verb one letter away from it. Al-Qurtubi also records that tanfahu is said in the same meaning, and he finds it behind the noun in 21:46: wa la'in massat-hum nafhatun min 'adhabi rabbik, and if a breath of your Lord's punishment touched them. Then he draws the line between the two: talfahu is the more forceful in its severity.",
+            "bn": "এই ক্রিয়ার এক হালকা প্রতিবেশী আছে। ইবন জুরাইজের সূত্রে তাবারী ইবন আব্বাস (রাঃ)-এর একটি ব্যাখ্যা আনেন, যেখানে তালফাহু শব্দের অর্থ বলা হয়েছে তানফাহু। দুটি ক্রিয়ার তফাত একটিমাত্র হরফে। কুরতুবীও জানান, একই অর্থে তানফাহু বলা হয়। ২১:৪৬ আয়াতের নাফহা শব্দটিকে তিনি এর সঙ্গেই মেলান: ওয়া লাইন মাসসাতহুম নাফহাতুন মিন আযাবি রব্বিক, তোমার রবের আযাবের একটু ঝাপটাও যদি তাদের ছুঁয়ে যায়। এরপর তিনি দুটিকে আলাদা করেন: কঠোরতায় তালফাহু বেশি প্রবল।"
+          },
+          {
+            "en": "Set the two verses side by side and the distance shows. In 21:46 the touch of a single breath is enough to bring out a confession: woe to us, we were wrongdoers. Here the word is the stronger of the pair, and no speech comes with it. The verse shows the faces and leaves them silent; their words come in 23:106, which has its own reflection. If the lighter word already ends all pretence, the heavier word does not need a reader's imagination to help it along.",
+            "bn": "আয়াত দুটি পাশাপাশি রাখলে দূরত্বটা চোখে পড়ে। ২১:৪৬ আয়াতে একটুখানি ঝাপটার ছোঁয়াতেই স্বীকারোক্তি বেরিয়ে আসে: হায় আমাদের দুর্ভোগ, আমরাই তো জালিম ছিলাম। এখানে শব্দটি আরও প্রবল, অথচ কোনো কথা শোনা যায় না। আয়াত মুখগুলো দেখায়, আর সেগুলো নীরব থাকে। তাদের কথা আসে ২৩:১০৬ আয়াতে, তার আলাদা লেখা আছে। হালকা শব্দটিতেই যদি সব ভান শেষ হয়ে যায়, তবে প্রবল শব্দটির জন্য পাঠকের কল্পনার জোগান লাগে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Faces Are Mentioned",
+          "bn": "মুখের কথাই কেন এল"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di takes the verb broadly. The Fire covers them from all their sides, he says, until it reaches their noble parts, a'da'ahum ash-sharifa. On his wording the faces are not the only place it reaches; the covering goes so far that even the parts held in most honour are not left out. He says this in a single clause, with no argument and no comparison, and moves straight on to the last word of the verse.",
+            "bn": "সা'দী ক্রিয়াটিকে বিস্তৃত অর্থে নেন। তিনি বলেন, আগুন চারদিক থেকে তাদের ঢেকে ফেলে, এমনকি তা পৌঁছে যায় তাদের সম্মানিত অঙ্গগুলোতেও, আ'দাআহুমুশ শারীফা। তাঁর কথামতো আগুন শুধু মুখেই পৌঁছায় না। তা এত দূর ঢেকে ফেলে যে সবচেয়ে সম্মানের অঙ্গও বাদ পড়ে না। কোনো যুক্তি বা তুলনা না টেনে এক বাক্যে এটুকু বলেই তিনি চলে যান আয়াতের শেষ শব্দে।"
+          },
+          {
+            "en": "Ibn Kathir explains the phrase by two other verses before he turns to reports: 14:50, where the Fire covers their faces, and 21:39, where they cannot keep it from their faces or their backs. Each has its own reflection, and the honour of the face and the failure of every shield are told there. What this verse adds is small and exact. In 14:50 the face is covered, in 21:39 it cannot be defended, and here, for the length of one word, its expression is described.",
+            "bn": "বর্ণনায় যাওয়ার আগে ইবন কাসীর কথাটি বোঝান অন্য দুটি আয়াত দিয়ে। একটি ১৪:৫০, যেখানে আগুন তাদের মুখ ঢেকে ফেলে। অন্যটি ২১:৩৯, যেখানে তারা মুখ বা পিঠ কোনোটা থেকেই আগুন ঠেকাতে পারে না। দুটিরই আলাদা লেখা আছে। মুখের সম্মান আর সব ঢাল ব্যর্থ হওয়ার কথা সেখানেই বলা হয়েছে। এ আয়াত যোগ করে ছোট কিন্তু সুনির্দিষ্ট একটি কথা। ১৪:৫০ আয়াতে মুখ ঢাকা পড়ে, ২১:৩৯ আয়াতে মুখ বাঁচানো যায় না, আর এখানে একটিমাত্র শব্দে বলা হয় সেই মুখের ভাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kalihun: The Brow, the Mouth",
+          "bn": "কালিহূন: ভ্রূকুটি, না ঠোঁট"
+        },
+        "p": [
+          {
+            "en": "The last word also occurs only here, and early readers explained it in two ways. 'Ali ibn Abi Talha relays from Ibn 'Abbas (RA) a single word for it, 'abisun, frowning. At-Tabari and Ibn Kathir both carry the report, and al-Baghawi gives frowning as his own gloss, before any narration. On this answer kalihun names an expression, the look of a frowning face, and says nothing yet about the lips or the teeth.",
+            "bn": "শেষ শব্দটিও কুরআনে শুধু এখানেই আছে। প্রথম যুগের মানুষেরা এর ব্যাখ্যা করেছেন দুইভাবে। আলী ইবন আবী তালহা ইবন আব্বাস (রাঃ) থেকে একটিমাত্র শব্দ বর্ণনা করেন, আবিসূন, অর্থাৎ ভ্রূকুটি করা। তাবারী ও ইবন কাসীর দুজনেই বর্ণনাটি এনেছেন। বাগাভী কোনো বর্ণনায় যাওয়ার আগে নিজের ব্যাখ্যা হিসেবেই এই অর্থ দেন। এ মতে কালিহূন মানে মুখের একটা ভাব, ভ্রূকুটি করা মুখের চেহারা। ঠোঁট বা দাঁতের কথা এতে এখনো আসেনি।"
+          },
+          {
+            "en": "The other answer looks at the mouth. Ibn Mas'ud (RA), as Ibn Kathir and al-Qurtubi name him, compares it to a singed head, its teeth showing and its lips drawn up. Ibn Zayd points to sheep when fire has touched their faces. At-Tabari defines the word the same way: kuluh is for the lips to shrink from the teeth until the teeth appear. For the usage he cites a line of the poet al-A'sha about the hour when the corner of the mouth draws back from the tooth.",
+            "bn": "অন্য ব্যাখ্যাটির নজর ঠোঁট আর দাঁতের দিকে। ইবন কাসীর ও কুরতুবী যাঁর নাম বলেন ইবন মাসউদ (রাঃ), তিনি তুলনা দেন আগুনে ঝলসানো একটি মাথার সঙ্গে, যার দাঁত বেরিয়ে আছে, ঠোঁট গুটিয়ে গেছে। ইবন যায়দ মনে করিয়ে দেন সেই ভেড়ার কথা, যার মুখে আগুন লেগেছে। তাবারীও শব্দটির সংজ্ঞা দেন এভাবেই: কুলূহ মানে দাঁত থেকে ঠোঁট এতটা সরে যাওয়া যে দাঁত দেখা যায়। শব্দের ব্যবহার দেখাতে তিনি কবি আ'শার একটি পঙ্‌ক্তি আনেন, যেখানে মুখের কোণ দাঁত থেকে সরে যাওয়ার মুহূর্তের কথা আছে।"
+          },
+          {
+            "en": "How far apart are the two? At-Tabari defines the word by the lips, yet he lists Ibn 'Abbas's frowning first among the reports he counts as similar to his own view. Al-Qurtubi carries a second report from Ibn 'Abbas that speaks of drawn lips, so one Companion's name stands beside both. He also quotes the people of language, for whom kuluh is baring the teeth within a frown. Al-Muyassar and as-Sa'di simply write both, frowning and lips drawn up. The two wordings remain, and none of these commentators rejects either.",
+            "bn": "দুটি ব্যাখ্যার মধ্যে দূরত্ব কতটা? তাবারী শব্দটির সংজ্ঞা দেন ঠোঁট দিয়ে। অথচ যেসব বর্ণনাকে তিনি নিজের মতের কাছাকাছি বলেন, তার শুরুতেই রাখেন ইবন আব্বাসের ভ্রূকুটির কথা। কুরতুবী ইবন আব্বাস থেকে দ্বিতীয় একটি বর্ণনা আনেন, যেখানে ঠোঁট গুটিয়ে যাওয়ার কথা আছে। ফলে দুই ব্যাখ্যার পাশেই একজন সাহাবীর নাম পাওয়া যায়। তিনি ভাষাবিদদের কথাও আনেন: ভ্রূকুটির মধ্যে দাঁত বেরিয়ে পড়াই কুলূহ। মুয়াসসার ও সা'দী দুটিই লেখেন, ভ্রূকুটিও, গুটানো ঠোঁটও। দুই ব্যাখ্যাই থেকে যায়, এই তাফসীরকারদের কেউ কোনোটি বাতিল করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bared Teeth, Never a Smile",
+          "bn": "দাঁত দেখা যায়, হাসি নেই"
+        },
+        "p": [
+          {
+            "en": "Someone who hears of drawn lips and visible teeth may think of a smile. The word means nothing of the kind. The glosses read here speak of a frown, of burning, of the severity of what they are in; none speaks of pleasure. Al-Qurtubi's linguists put the bared teeth inside a frown, and he adds that a harsh time was called dahr kalih. Ma'arif al-Qur'an says the word is used of a person whose lips do not meet and leave the teeth fully exposed.",
+            "bn": "ঠোঁট সরে গেছে, দাঁত দেখা যাচ্ছে, এ কথা শুনে কারও হাসির কথা মনে হতে পারে। শব্দটির অর্থ মোটেই তা নয়। এখানে পড়া ব্যাখ্যাগুলোয় আছে ভ্রূকুটির কথা, পোড়ার কথা, কঠিন অবস্থার কথা। আনন্দের কথা কেউ বলেননি। কুরতুবীর ভাষাবিদেরা বেরিয়ে পড়া দাঁতকে ভ্রূকুটির মধ্যেই রাখেন। তিনি আরও জানান, কঠিন সময়কে বলা হতো দাহর কালিহ। মাআরিফুল কুরআন বলে, শব্দটি এমন মানুষের বেলায় ব্যবহার হয় যার দুই ঠোঁট মেলে না, ফলে দাঁত পুরোপুরি বেরিয়ে থাকে।"
+          },
+          {
+            "en": "Laughter does belong to this passage, but in another place. In 23:110 the people being addressed are reminded that they used to laugh at a party of Allah's believing servants, and that laugh has its own reflection. None of the commentaries read for our verse links the two, so no link is claimed here. A reader may still notice that the surah speaks of these people's faces in the Fire a few verses before it recalls how they laughed in the world.",
+            "bn": "এই অংশে হাসির কথা আছে, তবে অন্য জায়গায়। ২৩:১১০ আয়াতে এই লোকদেরই মনে করিয়ে দেওয়া হয়, আল্লাহর একদল মুমিন বান্দাকে নিয়ে তারা হাসাহাসি করত। সেই হাসির কথা আলাদা লেখায় আছে। আমাদের আয়াতের জন্য পড়া তাফসীরগুলোর কোনোটিই দুটিকে মেলায়নি, তাই এখানেও তেমন দাবি করা হচ্ছে না। তবু পাঠকের চোখে পড়তে পারে, সূরাটি আগে বলে আগুনে এদের মুখের কথা, আর তার কয়েক আয়াত পরেই মনে করিয়ে দেয় দুনিয়ায় এরা কীভাবে হাসত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Narrations Mentioned, Not Quoted",
+          "bn": "যে বর্ণনার শুধু উল্লেখ"
+        },
+        "p": [
+          {
+            "en": "Several narrations stand beside the verse in the commentaries. The nearest is at-Tirmidhi's, from Abu Sa'id al-Khudri (RA), raised to the Prophet ﷺ and attached to these very words, wa hum fiha kalihun. Its subject is what the Fire does to the lips. At-Tirmidhi records it in two places, 3176 and 2587, and both times grades it hasan sahih gharib. Since his grading carries the word gharib, the narration is mentioned here and not quoted, and nothing in this reflection rests on it.",
+            "bn": "তাফসীরগুলোতে এ আয়াতের পাশে কয়েকটি বর্ণনা আছে। সবচেয়ে কাছেরটি তিরমিযীর। আবূ সাঈদ খুদরী (রাঃ) থেকে নবী ﷺ-এর কথা হিসেবে সেটি বর্ণিত, আর জড়ানো ঠিক এই শব্দগুলোর সঙ্গেই: ওয়া হুম ফীহা কালিহূন। বিষয়, আগুনে ঠোঁটের কী হয়। তিরমিযী দুই জায়গায় এটি এনেছেন, ৩১৭৬ ও ২৫৮৭ নম্বরে, আর দুবারই একে বলেছেন হাসান সহীহ গরীব। তাঁর মূল্যায়নে গরীব শব্দটি আছে বলে এখানে শুধু উল্লেখ করা হলো, উদ্ধৃত করা হলো না। এ লেখার কোনো কথাও এর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "Ibn Kathir relays two more on the first half of the verse, one that Ibn Abi Hatim carries from Abu Hurayra (RA) and one that Ibn Mardawayh carries from Abu ad-Darda' (RA). Both are raised to the Prophet ﷺ and speak of the scorching, and he gives no grading for either here. Al-Baghawi adds words of Abu Hurayra's own, not raised to the Prophet ﷺ, about a disbeliever's body in the Fire. They are named so that a reader knows they exist. The meaning of the verse does not wait for them.",
+            "bn": "আয়াতের প্রথম অংশ নিয়ে ইবন কাসীর আরও দুটি বর্ণনা আনেন। একটি আবূ হুরায়রা (রাঃ) থেকে ইবন আবী হাতিমের, অন্যটি আবুদ দারদা (রাঃ) থেকে ইবন মারদাওয়াইহের। দুটিই নবী ﷺ-এর কথা হিসেবে বর্ণিত, বিষয় আগুনের ঝলসানো। এখানে তিনি কোনোটির মান বলেননি। বাগাভী যোগ করেন আবূ হুরায়রার নিজের কিছু কথা, যা নবী ﷺ-এর কথা হিসেবে বর্ণিত নয়। বিষয়, আগুনে কাফিরের শরীর। পাঠক যেন জানেন এগুলো আছে, সে জন্যই নামটুকু বলা। আয়াতের অর্থ এগুলোর অপেক্ষায় থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nobody's Face Is Yours to Judge",
+          "bn": "কারও মুখ দেখে রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: those whose scales are light in 23:103, who are told in 23:105 that they denied the verses recited to them. As-Sa'di introduces it as the evil end of the disbelievers. It licenses nothing against any living person or community: no insult, no threat, no harm, and no guess about whose end this will be. The weighing belongs to a Day that has not come, and its outcome is known to Allah.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তাদের কথাই বলে, যাদের কথা এই অংশে আছে: ২৩:১০৩ আয়াতে যাদের পাল্লা হালকা, আর ২৩:১০৫ আয়াতে যাদের বলা হয়, তিলাওয়াত করা আয়াতকে তারা মিথ্যা বলেছিল। সা'দী এর পরিচয় দেন কাফিরদের মন্দ পরিণাম হিসেবে। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। অপমান নয়, হুমকি নয়, ক্ষতি নয়, কার পরিণাম এমন হবে সে অনুমানও নয়। ওজন হবে এমন এক দিনে যা এখনো আসেনি, আর তার ফল জানেন আল্লাহ।"
+          },
+          {
+            "en": "One misuse deserves its own line. There are people among us whose faces carry the marks of a burn, an illness or an injury. This verse has nothing to say about them. A scar is no sign of where anyone stands with Allah, and to joke about such a face in the words of this verse is to turn the Qur'an on people it is not speaking of. They are owed what every neighbour is owed: a greeting, an ordinary conversation, and eyes that do not stare.",
+            "bn": "একটি অপব্যবহারের কথা আলাদা করে বলা দরকার। আমাদের আশেপাশে এমন মানুষ আছেন, যাঁদের মুখে পোড়া, অসুখ বা আঘাতের দাগ। এ আয়াত তাঁদের নিয়ে কিছুই বলছে না। মুখের দাগ দেখে বোঝা যায় না আল্লাহর কাছে কার কী মর্যাদা। এ আয়াতের শব্দ দিয়ে এমন কারও মুখ নিয়ে ঠাট্টা করা মানে কুরআনকে এমন মানুষের বিরুদ্ধে দাঁড় করানো, যাঁদের কথা সেখানে নেই। যেকোনো প্রতিবেশীর যা প্রাপ্য, তাঁদেরও তা-ই প্রাপ্য: একটা সালাম, স্বাভাবিক দুটো কথা, আর এমন চোখ যা হাঁ করে তাকিয়ে থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Verses Still Within Hearing",
+          "bn": "আয়াত এখনো কানে আসে"
+        },
+        "p": [
+          {
+            "en": "The scene is not left to stand alone. The very next words, in 23:105, are a question: were not My verses recited to you, and you used to deny them? So the passage itself points to what lay behind those faces, and it is not a lack of warning. The verses had been recited to them, and they had called them false. How that question closes every excuse is told in the reflection on 23:106.",
+            "bn": "দৃশ্যটিকে একা ফেলে রাখা হয়নি। ঠিক পরের কথাটাই, ২৩:১০৫ আয়াতে, একটি প্রশ্ন: তোমাদের কাছে কি আমার আয়াত তিলাওয়াত করা হতো না, আর তোমরা কি তা মিথ্যা বলতে না? ওই মুখগুলোর পেছনে কী ছিল, এই অংশ নিজেই তা দেখিয়ে দেয়। সতর্কবাণীর অভাব ছিল না। আয়াত তাদের সামনে তিলাওয়াত হয়েছিল, আর তারা তা মিথ্যা বলে দিয়েছিল। প্রশ্নটি কীভাবে সব অজুহাতের পথ বন্ধ করে, সে কথা ২৩:১০৬ আয়াতের লেখায় আছে।"
+          },
+          {
+            "en": "Whoever is reading this stands in a different place in one plain respect: the verses are still being recited. They come in the prayer, from a phone on the bus, from a parent in the next room. The question of 23:105 can be answered today, while nobody is being reproached with it. Which verse did I hear this week and let go by? To listen to one, believe it, and let it change a single act before night is already an answer. Further on, 23:109 recalls servants of His who said: our Lord, we have believed, so forgive us and have mercy on us.",
+            "bn": "যিনি এ লেখা পড়ছেন, একটা জায়গায় তাঁর অবস্থা একেবারে আলাদা: আয়াত এখনো তিলাওয়াত হচ্ছে। নামাজে কানে আসে, বাসে বসে ফোনে শোনা যায়, পাশের ঘর থেকে মা বা বাবার গলায় ভেসে আসে। ২৩:১০৫ আয়াতের প্রশ্নের জবাব আজই দেওয়া যায়, যখন তা তিরস্কার হয়ে সামনে আসেনি। এ সপ্তাহে কোন আয়াত শুনেও আমি পার হয়ে যেতে দিয়েছি? একটি আয়াত মন দিয়ে শোনা, তাতে বিশ্বাস করা, আর রাতের আগে তাকে একটা কাজ বদলাতে দেওয়া, এটুকুও একটা জবাব। আরও পরে ২৩:১০৯ আয়াতে আসে আল্লাহর সেই বান্দাদের কথা, যাঁরা বলতেন: হে আমাদের রব, আমরা ঈমান এনেছি, তাই আমাদের ক্ষমা করে দাও, আমাদের উপর দয়া করো।"
+          }
+        ]
+      }
+    ]
+  },
   "23:106": {
     "sections": [
       {
