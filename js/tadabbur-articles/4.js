@@ -4971,6 +4971,174 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:58": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Order, Two Duties",
+          "bn": "এক হুকুম, দুই দায়িত্ব"
+        },
+        "p": [
+          {
+            "en": "Inna Allaha ya'murukum: Allah commands you. The order has two halves. An tu'addu l-amanati ila ahliha: that you render trusts to whom they are due. Then, when you judge between people, an tahkumu bi-l-'adl: that you judge with justice. The close praises the order and ends on Hearing and Seeing. Al-Qurtubi counts the verse among the mothers of rulings, ummahat al-ahkam, holding the whole of the religion and its law.",
+            "bn": "ইন্নাল্লাহা ইয়া'মুরুকুম: আল্লাহ তোমাদের হুকুম করছেন। আদেশটির দুটি ভাগ। আন তুআদ্দুল আমানাতি ইলা আহলিহা: আমানত তার হকদারের কাছে পৌঁছে দেবে। আর মানুষের মাঝে যখন বিচার করবে, আন তাহকুমু বিল আদল: ইনসাফের সঙ্গে করবে। শেষে আল্লাহ এ আদেশের প্রশংসা করেন, আর আয়াত থামে তাঁর শোনা ও দেখার কথায়। কুরতুবী আয়াতটিকে গণ্য করেন উম্মাহাতুল আহকামের মধ্যে, অর্থাৎ বিধানের মূল আয়াতগুলোর মধ্যে। তাঁর কথায়, গোটা দ্বীন ও শরিয়ত এতে ধরা আছে।"
+          },
+          {
+            "en": "Al-Qurtubi also explains why it stands here. The passage before it spoke of people given a portion of the Scripture who, he says, hid the description of Muhammad ﷺ and called the idolaters better guided (4:51). That was a betrayal on their part, so the speech moves on to trusts of every kind. The passage describes what those people did and licenses nothing against any living person or community. 3:75 itself names, among the People of the Scripture, one who returns a great sum entrusted to him.",
+            "bn": "আয়াতটি এখানে কেন এল, কুরতুবী তা-ও বলেন। আগের আয়াতগুলোয় এসেছে এমন লোকদের কথা, যাদের কিতাবের একটা অংশ দেওয়া হয়েছিল। তিনি মনে করিয়ে দেন, তারা মুহাম্মাদ ﷺ-এর পরিচয় গোপন করেছিল, আর মুশরিকদের বলেছিল বেশি সঠিক পথের পথিক (৪:৫১)। তাঁর ভাষায় এ ছিল খেয়ানত, তাই কথা এগিয়ে গেছে সব রকম আমানতের দিকে। আয়াতগুলো সেই লোকদের কাজের বর্ণনা দেয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি দেয় না। ৩:৭৫ আয়াত নিজেই আহলে কিতাবের মধ্যে এমন একজনের কথা বলে, যার কাছে বিপুল সম্পদ রাখলেও সে ফিরিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Hands Hold the Trust",
+          "bn": "আমানত কার হাতে"
+        },
+        "p": [
+          {
+            "en": "Who is the you of this command? At-Tabari opens with the disagreement. Some said: those in charge of the Muslims' affairs. He reports this from Zayd ibn Aslam, from Shahr, who says the verse came down about the commanders in particular, and from Makhul, who says those in authority in 4:59 are the people of this verse. He also relays a saying of 'Ali (RA): the leader must judge by what Allah revealed and render the trust, and once he does, people must listen, obey and answer when called.",
+            "bn": "এ আদেশ কাকে? তাবারী আলোচনা শুরুই করেন এই মতভেদ দিয়ে। একদল বলেছেন, মুসলিমদের শাসনভার যাঁদের হাতে, আয়াতটি তাঁদের জন্য। এ মত তিনি বর্ণনা করেন যায়দ ইবন আসলাম থেকে। শাহর থেকে বর্ণনা করেন, আয়াতটি বিশেষভাবে আমিরদের ব্যাপারে নাযিল। আর মাকহুল বলেন, ৪:৫৯ আয়াতে যাঁদের কর্তৃত্বের কথা আছে, তাঁরাই এ আয়াতের লোক। আলী (রাঃ)-এর একটি কথাও তাবারী আনেন: ইমামের কর্তব্য আল্লাহ যা নাযিল করেছেন তা দিয়ে বিচার করা আর আমানত আদায় করা। তিনি তা করলে মানুষের কর্তব্য শোনা, মানা আর ডাকলে সাড়া দেওয়া।"
+          },
+          {
+            "en": "Two narrower reports stand beside this. Ibn Jurayj takes the words as addressed to the Prophet ﷺ about the key of the Ka'bah. From Ibn 'Abbas (RA), through 'Ali ibn Abi Talhah, at-Tabari reports that the ruler is meant, and that he is to counsel women. Al-Qurtubi explains this as counsel over marital discord and the like, Ibn Kathir as counsel on the day of Eid. In his wording it is something included in the verse, not the whole of it.",
+            "bn": "এর পাশে আছে তুলনায় সীমিত দুটি বর্ণনা। ইবন জুরাইজের মতে কথাটি বলা হয়েছে নবী ﷺ-কে, কাবার চাবির ব্যাপারে। আর আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে তাবারী বর্ণনা করেন, এখানে শাসকের কথা বলা হয়েছে, তিনি নারীদের উপদেশ দেবেন। কুরতুবীর ব্যাখ্যায় এ উপদেশ দাম্পত্য বিরোধ ও এ ধরনের বিষয়ে, ইবন কাসীরের ব্যাখ্যায় ঈদের দিনে। ইবন কাসীরের ভাষ্যে শাসকের উপদেশ আয়াতের ভেতরে পড়ে, তবে সেটুকুই গোটা আয়াত নয়।"
+          },
+          {
+            "en": "The widest answer is: everyone. Al-Qurtubi calls it the more apparent, and names al-Bara' ibn 'Azib, Ibn Mas'ud, Ibn 'Abbas and Ubayy ibn Ka'b (RA) among those who held it. He mentions at-Tabari's choice in the same passage, but at-Tabari's own page prefers the rulers, since the next verse tells the ruled to obey. He still allows that a verse revealed about the key could intend everyone entrusted with anything. Ma'arif al-Qur'an holds both: rulers first, then all who keep a trust or are asked to arbitrate.",
+            "bn": "সবচেয়ে প্রশস্ত উত্তর: সবাইকে। কুরতুবীর কাছে এটাই বেশি স্পষ্ট। এ মতের লোক হিসেবে তিনি নাম নেন বারা ইবন আযিব, ইবন মাসউদ, ইবন আব্বাস ও উবাই ইবন কা'ব (রাঃ)-এর। একই আলোচনায় তিনি তাবারীর পছন্দের কথাও তোলেন। তবে তাবারীর নিজের পাতায় অগ্রাধিকার শাসকদের, কারণ পরের আয়াত শাসিতদের আনুগত্য করতে বলে। অবশ্য তিনি এ-ও মানেন, আয়াতটি চাবির ব্যাপারে নাযিল হয়ে থাকলেও উদ্দেশ্য হতে পারে প্রত্যেক আমানতদার। মাআরিফুল কুরআন দুটিই রাখে: আগে শাসকেরা, তারপর যার কাছেই আমানত আছে বা যাকেই সালিস মানা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Day the Key Came Back",
+          "bn": "যেদিন চাবি ফিরে এল"
+        },
+        "p": [
+          {
+            "en": "Many commentators, Ibn Kathir says, connect the verse with 'Uthman ibn Talhah (RA), keeper of the Ka'bah. What the versions share is short. On the day Makkah was opened the Prophet ﷺ took the key from 'Uthman and entered the House, and afterwards the key went back to the same man. Ibn Jurayj adds that the Prophet ﷺ came out reciting this verse, and relays from 'Umar (RA) that he had not heard him recite it before.",
+            "bn": "ইবন কাসীর বলেন, অনেক তাফসীরকার আয়াতটিকে জুড়ে দেন কাবার রক্ষক উসমান ইবন তালহা (রাঃ)-এর সঙ্গে। বর্ণনাগুলো যেখানে এক, সেই কথাটুকু ছোট। মক্কা বিজয়ের দিন নবী ﷺ উসমানের কাছ থেকে চাবি নিয়ে কাবায় ঢোকেন, পরে চাবি ফিরে যায় সেই একই মানুষের হাতে। ইবন জুরাইজ আরও বলেন, নবী ﷺ এ আয়াত তিলাওয়াত করতে করতে বেরিয়ে আসেন। উমর (রাঃ)-এর কথাও তিনি বর্ণনা করেন: এর আগে তাঁকে এ আয়াত পড়তে শুনিনি।"
+          },
+          {
+            "en": "Around that core the tellings differ. In al-Baghawi, and in a report Ibn Kathir takes from Ibn Mardawayh, al-'Abbas (RA) asks to hold the key along with the watering of pilgrims. In Ibn Ishaq's account 'Ali (RA) asks. Al-Baghawi says 'Uthman at first refused, and became a Muslim that very day. Ibn Kathir says he had already accepted Islam, in the truce between al-Hudaybiyah and the conquest. No grading comes with these reports, so the details stay as reports.",
+            "bn": "এর বাইরে বর্ণনাগুলো আলাদা হয়ে যায়। বাগাভীর বর্ণনায় আর ইবন মারদাওয়াইহ থেকে নেওয়া ইবন কাসীরের এক বর্ণনায় আব্বাস (রাঃ) হাজিদের পানি পান করানোর সঙ্গে চাবির দায়িত্বও চান। ইবন ইসহাকের বর্ণনায় চান আলী (রাঃ)। বাগাভী বলেন, উসমান প্রথমে চাবি দিতে চাননি, আর সেদিনই ইসলাম গ্রহণ করেন। ইবন কাসীর বলেন, তিনি আগেই মুসলিম হয়েছিলেন, হুদাইবিয়ার সন্ধি আর মক্কা বিজয়ের মাঝের সময়ে। এসব তাফসীরে বর্ণনাগুলোর কোনো মান বলা নেই, তাই খুঁটিনাটি এখানে বর্ণনা হিসেবেই রইল।"
+          },
+          {
+            "en": "The ruling does not wait for them to be settled. Whether or not the verse came down about this, Ibn Kathir writes, its ruling is general. Ma'arif notices what kind of thing was handed back. The key was not a financial asset, it says, but a symbol of the office of keeping the House. So the occasion itself hints that amanah is wider than money left for safekeeping.",
+            "bn": "তবে বিধানটা এসব মীমাংসার অপেক্ষায় থাকে না। ইবন কাসীর লেখেন, আয়াতটি এ ঘটনায় নাযিল হোক বা না হোক, এর হুকুম সবার জন্য। মাআরিফ খেয়াল করে, ফেরত গেল আসলে কী ধরনের জিনিস। চাবিটা কোনো আর্থিক সম্পদ ছিল না, ছিল কাবার দেখভালের পদের চিহ্ন। তাই ঘটনাটি নিজেই ইশারা দেয়, আমানত মানে শুধু জমা রাখা টাকা নয়, তার চেয়ে অনেক বড় কিছু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In Full, and On Time",
+          "bn": "পুরোটা, আর সময়মতো"
+        },
+        "p": [
+          {
+            "en": "Tu'addu, that you render, is about delivery, and as-Sa'di spells out what that means: complete and in full, not reduced, not shortchanged, not put off. The jurists hold, he adds, that whoever accepts a trust must keep it in a place fit for its kind, because it cannot be handed over unless it has first been guarded. On that reasoning the duty begins the day a thing arrives, long before its owner asks for it.",
+            "bn": "তুআদ্দু মানে পৌঁছে দেওয়া। সা'দী খুলে বলেন সেটা কেমন: পূর্ণ, কোনো কমতি নেই, ঠকানো নেই, আজ দেব কাল দেব বলে ঘোরানোও নেই। সঙ্গে ফকিহদের কথাও আনেন: যে আমানত নেয়, তাকে জিনিসটা তার উপযোগী নিরাপদ জায়গায় রাখতে হবে, কারণ আগে হেফাজত না করলে পৌঁছে দেওয়া যায় না। এ যুক্তিতে দায়িত্ব শুরু হয় জিনিসটা হাতে আসার দিন থেকেই, মালিক চাওয়ার অনেক আগে।"
+          },
+          {
+            "en": "Ila ahliha, to whom they are due, fixes the address. As-Sa'di takes from it that a trust goes only to whoever entrusted it, or to that person's agent; whoever hands it to someone else has not rendered it. Ma'arif presses the point against kind motives. What is held in trust may not be given to a needy person out of pity, nor used to meet the claim of a relative or a friend.",
+            "bn": "ইলা আহলিহা, তার হকদারের কাছে: এ কথায় ঠিকানাটা পাকা হয়ে যায়। সা'দী এখান থেকে বোঝেন, আমানত যাবে শুধু তার কাছে যে তা রেখেছিল, কিংবা তার প্রতিনিধির কাছে। অন্য কারও হাতে দিলে আমানত আদায় হয় না। মাআরিফ এ কথা ভালো নিয়তের বেলায়ও খাটায়। আমানতের জিনিস দয়া করে কোনো অভাবীকে দিয়ে দেওয়া যায় না, আত্মীয় বা বন্ধুর দাবি মেটাতেও খরচ করা যায় না।"
+          },
+          {
+            "en": "Neither the holder's means nor the owner's character changes this. Ibn 'Abbas (RA) said that Allah gave no leave, to rich or poor, to hold a trust back. He and Ibn al-Hanafiyyah also said the command covers the righteous and the wicked alike, and al-Qurtubi relays an agreement that trusts return to owners of either kind. Jurists do differ over the loss of a borrowed item that perishes without fault. A narration on returning trusts, brought here by al-Qurtubi and Ibn Kathir, is only mentioned: at-Tirmidhi (1264) grades it hasan gharib, and Abu Dawud (3535) gives no grading.",
+            "bn": "যার কাছে আমানত, তার অবস্থা যেমনই হোক, আর যার আমানত, সে মানুষ যেমনই হোক, এ হুকুম বদলায় না। ইবন আব্বাস (রাঃ) বলেছেন, আমানত আটকে রাখার ছাড় আল্লাহ ধনীকেও দেননি, গরিবকেও দেননি। তিনি ও ইবনুল হানাফিয়্যা আরও বলেছেন, এ হুকুম নেককার ও পাপী সবার বেলায় খাটে। কুরতুবীও ঐকমত্যের কথা আনেন যে মালিক যেমনই হোক, আমানত তার কাছেই ফিরবে। তবে ধার নেওয়া জিনিস কারও দোষ ছাড়াই নষ্ট হলে ক্ষতিটা কার, এ নিয়ে ফকিহদের মতভেদ আছে। আমানত ফেরানো নিয়ে কুরতুবী ও ইবন কাসীর একটি হাদীস আনেন, এখানে শুধু তার উল্লেখ রইল: তিরমিযী (১২৬৪) একে হাসান গরীব বলেছেন, আর আবু দাউদ (৩৫৩৫) কোনো মান বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What People Cannot Check",
+          "bn": "মানুষ যা যাচাই করতে পারে না"
+        },
+        "p": [
+          {
+            "en": "The word is plural, amanat, and Ibn Kathir fills it from two sides. There are Allah's rights upon His servants, such as prayer, zakah, fasting, expiations and vows, which other people do not see into. And there are people's rights upon each other, such as deposits and whatever they hand over without proof. Al-Qurtubi's list from the Companions runs from ablution and prayer to the measure and the scale. Abu l-'Aliyah put it in one line: the trust is what people were commanded and what they were forbidden.",
+            "bn": "শব্দটি বহুবচন, আমানাত। ইবন কাসীর একে ভরাট করেন দুই দিক থেকে। একদিকে বান্দার ওপর আল্লাহর হক: নামায, যাকাত, রোযা, কাফফারা, মানত, যার ভেতরটা অন্য মানুষ দেখতে পায় না। অন্যদিকে মানুষের ওপর মানুষের হক: গচ্ছিত জিনিস, আর যা কিছু মানুষ কোনো প্রমাণ ছাড়াই একে অন্যের হাতে তুলে দেয়। সাহাবীদের থেকে কুরতুবীর আনা তালিকায় ওযু ও নামায যেমন আছে, তেমনি আছে মাপ আর ওজন। আবুল আলিয়া একটি বাক্যেই বলে দেন: মানুষকে যা আদেশ করা হয়েছে আর যা নিষেধ করা হয়েছে, তা-ই আমানত।"
+          },
+          {
+            "en": "As-Sa'di's list has posts of authority, wealth and secrets, and then the commands that none but Allah observes. Ibn Kathir adds a warning: whoever does not render these things in this world will have them taken from him on the Day of Resurrection. There he cites the hadith of the hornless sheep (Muslim 2582), told at 20:111. The articles on 23:8 and 70:32 follow the same noun.",
+            "bn": "সা'দীর তালিকায় আছে দায়িত্বের পদ, সম্পদ ও গোপন কথা, তারপর এমন সব হুকুম যা আল্লাহ ছাড়া আর কেউ দেখেন না। ইবন কাসীর একটা হুঁশিয়ারি জুড়ে দেন: দুনিয়ায় যে এসব আদায় করবে না, কিয়ামতের দিন তার কাছ থেকে তা নিয়ে নেওয়া হবে। সেখানে তিনি আনেন শিংবিহীন ভেড়ার হাদীস (মুসলিম ২৫৮২), যার ভাষ্য আছে ২০:১১১ আয়াতের আলোচনায়। এই একই শব্দ নিয়ে আরও কথা আছে ২৩:৮ ও ৭০:৩২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hand on Abu Dharr's Shoulder",
+          "bn": "আবু যরের কাঁধে একটি হাত"
+        },
+        "p": [
+          {
+            "en": "Ma'arif gives much of its space here to a trust that is easily forgotten: a position. Offices, it says, are held as trusts from Allah, and whoever has the power to appoint must search for the person most fit for the work, not the friend or the relation. It adds quieter trusts: what is said in a private gathering, the advice someone asks for, the secret someone shares.",
+            "bn": "মাআরিফ এখানে অনেকটা জায়গা দেয় এমন এক আমানতকে, যা সহজেই ভুলে থাকা যায়: পদ। তার কথায়, পদ আল্লাহর দেওয়া আমানত। নিয়োগের ক্ষমতা যার হাতে, তাকে খুঁজে বের করতে হবে কাজটার সবচেয়ে যোগ্য মানুষকে, বন্ধু বা আত্মীয়কে নয়। আরও কিছু নীরব আমানতের কথাও সে তোলে: ঘরোয়া মজলিসে বলা কথা, কেউ পরামর্শ চাইলে সেই পরামর্শ, কেউ বিশ্বাস করে বলা গোপন কথা।"
+          },
+          {
+            "en": "In this discussion Ma'arif brings a report found in Sahih Muslim (1825). It is a general narration, not the occasion of the verse: \"It has been narrated on the authority of Abu Dharr who said: I said to the Prophet (ﷺ): Messenger of Allah, will you not appoint me to a public office? He stroked my shoulder with his hand and said: Abu Dharr, thou art weak and authority is a trust. and on the Day of judgment it is a cause of humiliation and repentance except for one who fulfils its obligations and (properly) discharges the duties attendant thereon.\"",
+            "bn": "এ আলোচনায় মাআরিফ একটি হাদীস আনে, যা সহীহ মুসলিমে আছে (১৮২৫)। এটি সাধারণ বর্ণনা, আয়াত নাযিলের কারণ নয়। আবু যর (রাঃ) বলেন: \"আমি বললাম, হে আল্লাহর রাসূল, আপনি কি আমাকে কোনো পদে নিয়োগ দেবেন না? তিনি আমার কাঁধে হাত দিয়ে চাপড় দিলেন, তারপর বললেন: হে আবু যর, তুমি দুর্বল, আর এটি একটি আমানত। কিয়ামতের দিন তা হবে লাঞ্ছনা ও অনুতাপের কারণ। তবে তার জন্য নয়, যে এর হক মেনে তা গ্রহণ করে আর এতে তার ওপর যে দায়িত্ব আসে তা আদায় করে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The Arabic says innaha amanah, it is a trust: the singular of the word in this verse. Ma'arif brings the report for those who would judge: whoever lacks the strength to uphold justice should not take the seat. The hadith of the shepherd is told at 66:6, and that on affairs given to the unfit at 12:54.",
+            "bn": "আরবিতে আছে ইন্নাহা আমানাহ, এটি আমানত। এ আয়াতের আমানাত শব্দেরই একবচন। মাআরিফ হাদীসটি আনে বিচারকের আসন নিয়ে কথা বলতে গিয়ে: ইনসাফ ধরে রাখার শক্তি যার নেই, সে যেন ওই আসনে না বসে। রাখালের হাদীসটি আছে ৬৬:৬ আয়াতের আলোচনায়, আর অযোগ্যের হাতে দায়িত্ব দেওয়ার হাদীস ১২:৫৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Between People, All of Them",
+          "bn": "মানুষের মাঝে, সব মানুষের"
+        },
+        "p": [
+          {
+            "en": "The second duty reads: wa idha hakamtum bayna n-nas, and when you judge between people. Ma'arif stops at the last word. Allah says between people, not between Muslims or between believers, so all human beings stand equal before the judge: Muslim or not, friend or enemy, of his own colour and language or of another. As-Sa'di widens the matters too: blood, property and honour, the little and the much, for the near and the distant, the righteous and the wicked.",
+            "bn": "দ্বিতীয় দায়িত্বটি এরকম: ওয়া ইযা হাকামতুম বাইনান নাস, আর যখন মানুষের মাঝে বিচার করবে। মাআরিফ থামে শেষ শব্দটিতে। আল্লাহ বলেছেন মানুষের মাঝে, মুসলিমদের মাঝে বা মুমিনদের মাঝে নয়। কাজেই বিচারকের সামনে সব মানুষ সমান: মুসলিম হোক বা না হোক, বন্ধু হোক বা শত্রু, নিজের রং ও ভাষার হোক বা অন্যের। সা'দী বিষয়ের দিকটাও প্রশস্ত করেন: রক্ত, সম্পদ ও ইজ্জত, অল্প হোক বা বেশি, আপনজন হোক বা দূরের কেউ, নেককার হোক বা পাপী।"
+          },
+          {
+            "en": "Justice, as-Sa'di says, is what Allah laid down on the tongue of His Messenger ﷺ, so the command requires knowing justice before applying it. Al-Qurtubi quotes ad-Dahhak on procedure: the claimant brings evidence, and whoever denies takes an oath. The words address rulers and judges, al-Qurtubi adds, but everyone enters them by meaning. He includes the scholar, since whoever gives a fatwa has judged.",
+            "bn": "সা'দীর কথায়, ইনসাফ হলো তা-ই, যা আল্লাহ তাঁর রাসূল ﷺ-এর জবানে বিধান করে দিয়েছেন। তাই ইনসাফ করার আগে ইনসাফ কী, তা জানতে হবে। বিচারের নিয়ম নিয়ে কুরতুবী আনেন দাহহাকের কথা: যে দাবি করে সে প্রমাণ আনবে, আর যে অস্বীকার করে সে কসম করবে। কুরতুবী আরও বলেন, কথাটি শাসক ও বিচারকদের বলা, তবে অর্থের দিক থেকে সব মানুষ এতে শামিল। আলেমও এর মধ্যে পড়েন, কারণ যিনি ফতোয়া দেন তিনিও বিচারই করেন।"
+          },
+          {
+            "en": "Why do trusts come before justice? Perhaps, Ma'arif suggests, because the second cannot stand without the first: where posts are given for friendship or bribes, even those at the top who want justice cannot bring it about. The Qur'an returns to the duty at 4:105, at 4:135, where testimony is owed even against oneself, and at 5:8, where hatred of a people must not stop anyone being just. The hadith of the pulpits of light (Muslim 1827) is told at 38:26.",
+            "bn": "আমানতের কথা আগে, ইনসাফের কথা পরে কেন? মাআরিফ বলে, হয়তো এ জন্য যে প্রথমটি ছাড়া দ্বিতীয়টি দাঁড়াতেই পারে না। পদ যেখানে বন্ধুত্ব বা ঘুষের জোরে মেলে, সেখানে একেবারে ওপরের মানুষ ইনসাফ চাইলেও তা কায়েম করতে পারেন না। কুরআন এ দায়িত্বে ফিরে আসে ৪:১০৫ আয়াতে, ৪:১৩৫ আয়াতে, যেখানে নিজের বিরুদ্ধেও সাক্ষ্য দিতে বলা হয়েছে, আর ৫:৮ আয়াতে, যেখানে কোনো সম্প্রদায়ের প্রতি বিদ্বেষ যেন কাউকে ইনসাফ থেকে না সরায়। নূরের মিম্বরের হাদীসটি (মুসলিম ১৮২৭) আছে ৩৮:২৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counsel From One Who Hears",
+          "bn": "যিনি শোনেন, তাঁর উপদেশ"
+        },
+        "p": [
+          {
+            "en": "Inna Allaha ni'imma ya'izukum bihi: excellent is that which Allah instructs you. Al-Baghawi opens the word out as ni'ma sh-shay', what an excellent thing. At-Tabari refers it to both halves, rendering trusts and judging with justice, and Ibn Kathir extends it to the rest of Allah's commands. As-Sa'di hears in it Allah's own praise of what He orders and forbids, because it gathers the good of both worlds and keeps harm away from both.",
+            "bn": "ইন্নাল্লাহা নিইম্মা ইয়াইযুকুম বিহি: আল্লাহ তোমাদের কত উত্তম উপদেশ দিচ্ছেন। বাগাভী নিইম্মা শব্দটি ভেঙে বলেন নি'মাশ শাইউ, কী চমৎকার জিনিস। তাবারী একে মেলান আয়াতের দুই ভাগের সঙ্গেই, আমানত আদায় আর ইনসাফের বিচার। ইবন কাসীর একে নিয়ে যান আল্লাহর বাকি সব হুকুম পর্যন্ত। সা'দী এতে শোনেন আল্লাহর নিজের আদেশ ও নিষেধের প্রশংসা, কারণ তাতে দুনিয়া ও আখিরাত দুই জায়গারই কল্যাণ জমা আছে, আর দুই জায়গার ক্ষতিই তা দূরে রাখে।"
+          },
+          {
+            "en": "He is ever Hearing, at-Tabari says, of what you say when you judge between people, and ever Seeing of what you do with what was entrusted to you and whether you ruled justly or unjustly. None of it is hidden from Him, and He repays good and evil, or pardons by His grace. Al-Qurtubi sets beside this the words to Musa and Harun (AS) in 20:46: I am with you both; I hear and I see.",
+            "bn": "তাবারী বলেন, মানুষের মাঝে বিচার করতে গিয়ে তোমরা যা বলো, আল্লাহ তা সব সময় শোনেন। তোমাদের কাছে যা আমানত রাখা হয়েছে তা নিয়ে কী করো, রায়ে ইনসাফ করলে নাকি জুলুম, তা-ও তিনি দেখেন। এর কিছুই তাঁর কাছে লুকানো নয়। ভালো আর মন্দের প্রতিদান তিনি দেবেন, কিংবা নিজ অনুগ্রহে মাফ করে দেবেন। কুরতুবী এর পাশে রাখেন ২০:৪৬ আয়াতে মূসা ও হারুন (আঃ)-কে বলা কথা: আমি তোমাদের দুজনের সঙ্গেই আছি, আমি শুনি, আমি দেখি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Anyone Has to Ask",
+          "bn": "কেউ চাওয়ার আগেই"
+        },
+        "p": [
+          {
+            "en": "The verse can be carried through an ordinary day. The book on my shelf with someone else's name in it. The sentence a friend began with please do not tell anyone. The vacancy at work, and whether I recommend the one I like or the one who can do it. The quarrel between two children, where I must decide and one of them is easier to love that day.",
+            "bn": "আয়াতটি নিয়ে একটা সাধারণ দিন পার করা যায়। আমার তাকে রাখা বই, যার ভেতরে অন্য কারও নাম লেখা। বন্ধুর সেই কথা, যা শুরু হয়েছিল 'কাউকে বোলো না' দিয়ে। অফিসের খালি পদ, যেখানে আমি কার নাম বলব: যাকে পছন্দ করি তার, নাকি যে কাজটা পারে তার? দুই বাচ্চার ঝগড়া, যেখানে ফয়সালা আমাকেই করতে হবে, আর সেদিন তাদের একজনের ওপর মনটা বেশি নরম।"
+          },
+          {
+            "en": "The weight falls on whoever holds a trust, not on whoever suspects another: the verse gives nobody leave to call a living person or a community treacherous. What follows is a supplication composed from its words, not a transmitted du'a: O Allah, Hearing and Seeing, help us return every trust before we are asked, guard our tongues over what we were told in confidence, make us just towards those we love and those we do not, and forgive what we held back.",
+            "bn": "ভারটা পড়ে যার হাতে আমানত তার ওপর, যে অন্যকে সন্দেহ করে তার ওপর নয়। জীবিত কোনো মানুষ বা সম্প্রদায়কে খেয়ানতকারী বলার অনুমতি আয়াতটি দেয় না। নিচের দোয়াটি আয়াতের কথা থেকে সাজানো, হাদীসে বর্ণিত দোয়া নয়: হে আল্লাহ, আপনি সব শোনেন, সব দেখেন। কেউ চাওয়ার আগেই প্রতিটি আমানত ফিরিয়ে দেওয়ার তাওফীক দিন। বিশ্বাস করে যা আমাদের বলা হয়েছে, তাতে আমাদের জিহ্বা সামলে রাখুন। যাদের ভালোবাসি আর যাদের বাসি না, সবার সঙ্গে ইনসাফ করার শক্তি দিন। আর যা আটকে রেখেছি, তা মাফ করে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "4:60-63": {
     "sections": [
       {

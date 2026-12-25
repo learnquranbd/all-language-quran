@@ -60033,6 +60033,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What you hold came to you from Allah's bounty: do not close your hand on it, do not talk others out of giving, and do not hide it as though He gave you nothing.",
     "lessonBn": "আপনার হাতে যা আছে তা আল্লাহর অনুগ্রহ: তা আঁকড়ে রাখবেন না, অন্যকে দান থেকে ফেরাবেন না, আর এমনভাবে লুকাবেন না যেন তিনি কিছুই দেননি।"
+  },
+  "4:58": {
+    "reflectionEn": "Something in my keeping is not mine. It may be money, a borrowed tool, a secret, a task, a post with my name on the door. Allah commands that it go back to the one it belongs to, whole and on time. Then He turns to the moment when two people stand before me and I must decide between them, and He asks for justice; and He says between people, not between my people. He calls this excellent counsel and tells me who is listening. No receipt may exist and no witness may speak, yet He hears how I argued and sees what I kept. What am I still holding that I should already have handed back?",
+    "reflectionBn": "আমার কাছে এমন কিছু আছে যা আমার নয়। হতে পারে টাকা, ধার নেওয়া কোনো জিনিস, কারও গোপন কথা, কোনো কাজের ভার, কিংবা দরজায় আমার নাম লেখা কোনো পদ। আল্লাহর হুকুম, যার জিনিস তার কাছে তা ফিরে যাবে, পুরোটা এবং সময়মতো। এরপর তিনি ধরেন সেই মুহূর্তটি, যখন দুজন মানুষ আমার সামনে দাঁড়িয়ে আর ফয়সালা আমাকেই করতে হবে। সেখানে তিনি চান ইনসাফ। আর তিনি বলেন মানুষের মাঝে, শুধু আমার লোকদের মাঝে নয়। একে তিনি বলেন চমৎকার উপদেশ, আর জানিয়ে দেন কে শুনছেন। হয়তো কোনো রসিদ নেই, কোনো সাক্ষীও মুখ খুলবে না। তবু আমি কীভাবে যুক্তি সাজিয়েছি তিনি তা শোনেন, কী রেখে দিয়েছি তা দেখেন। কী এখনো আমার হাতে, যা অনেক আগেই ফিরিয়ে দেওয়ার কথা ছিল?",
+    "pointsEn": [
+      "What do I have with me today, an object, money or papers, that belongs to someone else, and when will I return it?",
+      "Whose secret have I passed on, telling myself it did no harm?",
+      "When I recommend someone for a task, do I choose the one who can do it or the one I like?",
+      "The last time I settled a quarrel, did I listen to the person I was less fond of for as long as I listened to the other?",
+      "Which trust between me and Allah, a prayer, a vow, a fast to make up, is still waiting?"
+    ],
+    "pointsBn": [
+      "অন্যের কোন জিনিস, টাকা বা কাগজ আজও আমার কাছে পড়ে আছে, আর কবে আমি তা ফেরত দেব?",
+      "কার গোপন কথা আমি অন্যকে বলে দিয়েছি, নিজেকে এই বুঝিয়ে যে এতে কারও ক্ষতি হয়নি?",
+      "কোনো কাজের জন্য কারও নাম বলতে হলে আমি কাকে বেছে নিই: যে কাজটা পারে তাকে, নাকি যাকে আমার পছন্দ তাকে?",
+      "শেষবার যখন কোনো ঝগড়া মিটিয়েছি, যাকে কম পছন্দ করি তার কথা কি অন্যজনের কথার সমান সময় ধরে শুনেছি?",
+      "আল্লাহ আর আমার মাঝের কোন আমানত, কোনো নামায, কোনো মানত, কোনো কাযা রোযা, এখনো বাকি পড়ে আছে?"
+    ],
+    "lessonEn": "Return every trust whole and on time to the one it belongs to, and when you decide between people, be just to all of them, for Allah hears and sees.",
+    "lessonBn": "প্রতিটি আমানত পুরোপুরি আর সময়মতো তার হকদারের কাছে ফিরিয়ে দিন, আর মানুষের মাঝে ফয়সালা করলে সবার সঙ্গেই ইনসাফ করুন, কারণ আল্লাহ শোনেন, আল্লাহ দেখেন।"
   }
 };
 
