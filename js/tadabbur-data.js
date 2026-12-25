@@ -63293,6 +63293,46 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you are laughed at for doing right, put the laughter down. Allah is enough for you, so give your strength to the work in front of you.",
     "lessonBn": "ভালো কাজের জন্য কেউ হাসলে সেই হাসির বোঝা বয়ে বেড়াবেন না। আপনার জন্য আল্লাহই যথেষ্ট। আপনার শক্তিটুকু দিন সামনের কাজে।"
+  },
+  "28:26": {
+    "reflectionEn": "A stranger has just done a hard job for two sisters and asked for nothing. Now one of them turns to her father: hire him, for the best you can hire is the strong and the trustworthy. She does not flatter the man. She names two things that any work needs. Ability alone can finish a task and still cheat the one who gave it. Honesty alone can mean well and leave the task undone. Most of us are better at one than at the other. When I choose someone for a job, do I ask about both, or does one of them win me over? And when something is placed in my hands, would the people who know me best use both words about me?",
+    "reflectionBn": "অচেনা এক মানুষ দুই বোনের জন্য কঠিন এক কাজ করে দিয়েছেন, বিনিময়ে কিছুই চাননি। এবার তাঁদের একজন বাবাকে বলছেন, তাঁকে কাজে রাখুন। কাজে রাখার জন্য সেরা তো সেই, যে শক্তিশালী ও বিশ্বস্ত। মেয়েটি তোষামোদ করছেন না। যে কোনো কাজে যে দুটি জিনিস লাগে, তিনি শুধু তার নাম নিচ্ছেন। যোগ্যতা আছে কিন্তু সততা নেই, এমন লোক কাজ শেষ করেও মালিককে ঠকাতে পারে। সততা আছে কিন্তু যোগ্যতা নেই, এমন লোকের মন ভালো, তবু কাজ পড়ে থাকে। আমরা বেশির ভাগই একটিতে ভালো, অন্যটিতে কাঁচা। কাউকে কাজ দেওয়ার সময় আমি কি দুটিই খুঁজি, নাকি একটি দেখেই মুগ্ধ হয়ে যাই? আর আমার হাতে যখন কিছু তুলে দেওয়া হয়, যারা আমাকে সবচেয়ে ভালো চেনে, তারা কি আমার বেলায় দুটি শব্দই বলবে?",
+    "pointsEn": [
+      "Which of the two is weaker in me right now, my ability or my trustworthiness, and what would strengthen it this month?",
+      "What has been left in my care that I look after well only when someone is checking?",
+      "When I recommend someone, do I speak from what I have seen, or from liking them?",
+      "Whose advice at home do I pass over too quickly, when they may have noticed something I missed?",
+      "How do I treat people who can do nothing for me, and what would a stranger learn about me from watching?"
+    ],
+    "pointsBn": [
+      "যোগ্যতা আর বিশ্বস্ততা, এ দুটির কোনটি এখন আমার মধ্যে দুর্বল? এ মাসে কী করলে সেটা একটু মজবুত হবে?",
+      "আমার জিম্মায় এমন কী আছে, যার যত্ন আমি কেবল তখনই ঠিকমতো নিই, যখন কেউ খোঁজ নেয়?",
+      "কারও জন্য সুপারিশ করার সময় আমি কি নিজের চোখে দেখা কথা বলি, নাকি শুধু ভালো লাগে বলেই বলি?",
+      "ঘরের কার পরামর্শ আমি বেশি তাড়াতাড়ি পাশ কাটিয়ে যাই, অথচ আমার চোখ এড়িয়ে যাওয়া কিছু হয়তো তার চোখে পড়েছে?",
+      "যাদের কাছ থেকে আমার পাওয়ার কিছু নেই, তাদের সঙ্গে আমি কেমন ব্যবহার করি? দূর থেকে দেখে অচেনা কেউ আমার সম্পর্কে কী বুঝবে?"
+    ],
+    "lessonEn": "Look for both ability and honesty in the people you trust with work, and bring both to whatever is entrusted to you, even when no one is checking.",
+    "lessonBn": "যাকে কাজের ভার দেবেন, তার মধ্যে যোগ্যতা আর সততা দুটিই খুঁজুন। আর আপনার হাতে যা আমানত রাখা হয়েছে, কেউ খোঁজ না নিলেও তাতে দুটিই ঢেলে দিন।"
+  },
+  "24:62": {
+    "reflectionEn": "The work is not finished, and something at home is pulling at me. The verse does not scold the pull. It asks what I do with it. Do I fade out and hope nobody counts heads, or do I stand where I can be seen and say, I need to go? That small act of asking is how the verse describes those who believe in Allah and His Messenger ﷺ. Then it turns to the one being asked: give leave to whom you will, and pray for their forgiveness. The one who asks accepts that the answer may be no, and the one who answers sends him off with a prayer. What do my own departures look like?",
+    "reflectionBn": "কাজ তখনো শেষ হয়নি, অথচ ঘর থেকে কিছু একটা আমাকে টানছে। আয়াত এর জন্য আমাকে দোষ দেয় না। শুধু জানতে চায়, টানটা নিয়ে আমি কী করি। কেউ মাথা গুনবে না ভেবে চুপচাপ মিলিয়ে যাই, নাকি চোখে পড়ার মতো জায়গায় দাঁড়িয়ে বলি, আমার যাওয়া দরকার? অনুমতি চাওয়ার এই ছোট কাজটুকু দিয়েই আয়াত চিনিয়ে দেয় তাদের, যারা আল্লাহ ও তাঁর রসূল ﷺ-এর উপর ঈমান রাখে। তারপর কথা ঘোরে যাঁর কাছে চাওয়া হলো তাঁর দিকে: যাকে চান অনুমতি দিন, আর তাদের জন্য মাফ চান। যে চায়, সে মেনে নেয় যে উত্তর 'না'-ও হতে পারে। যিনি উত্তর দেন, তিনি দুআ দিয়ে বিদায় দেন। আমার নিজের চলে যাওয়াগুলো কেমন হয়?",
+    "pointsEn": [
+      "Which shared task have I been quietly drifting away from, and whom should I have told?",
+      "When I ask to be excused, am I ready to hear no, or have I already left in my mind?",
+      "Is the reason I give the real one, or only the one that sounds best?",
+      "When someone asks me for leave, do I make them feel guilty, or do I let them go with a prayer?",
+      "Do I say salam when I leave with the same care as when I arrive?"
+    ],
+    "pointsBn": [
+      "সবার সঙ্গে ধরা কোন কাজ থেকে আমি একটু একটু করে সরে যাচ্ছি, আর কথাটা কাকে জানানো উচিত ছিল?",
+      "ছুটি চাওয়ার সময় আমি কি 'না' শোনার জন্য তৈরি থাকি, নাকি মনে মনে আগেই চলে গেছি?",
+      "যে কারণটা বলি সেটাই কি আসল কারণ, নাকি শুধু শুনতে সবচেয়ে ভালো লাগে বলে বলি?",
+      "কেউ আমার কাছে যাওয়ার অনুমতি চাইলে আমি কি তাকে অপরাধী বানিয়ে ছাড়ি, নাকি দুআ দিয়ে বিদায় দিই?",
+      "আসার সময় যতটা যত্নে সালাম দিই, ওঠার সময়ও কি ততটা যত্নে দিই?"
+    ],
+    "lessonEn": "When a shared duty has gathered you, do not simply disappear: ask before you leave, accept the answer, and when others must go, send them off with a prayer.",
+    "lessonBn": "সবার কাজে একত্র হলে চুপচাপ উধাও হয়ে যাবেন না। যাওয়ার আগে অনুমতি চান, উত্তরটা মেনে নিন, আর অন্য কাউকে যেতে হলে দুআ দিয়ে বিদায় দিন।"
   }
 };
 

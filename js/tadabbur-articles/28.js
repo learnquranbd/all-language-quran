@@ -2067,6 +2067,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:26": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Daughter's Proposal",
+          "bn": "এক মেয়ের প্রস্তাব"
+        },
+        "p": [
+          {
+            "en": "Qalat ihdahuma ya abati sta'jirhu: one of the two said, O my father, hire him. At the end of 28:25 the old man had heard Musa's (AS) story and told him he was safe. The next to speak is a daughter. At-Tabari sets her words at the time when Musa came to her father, and identifies her only as one of the two women for whom he had watered. As-Suddi, in at-Tabari, says she was the girl who had called him. Ibn Kathir passes on, with the words it was said, that she was the one who had walked behind him.",
+            "bn": "কালাত ইহদাহুমা ইয়া আবাতিসতা'জিরহু: দুজনের একজন বললেন, বাবা, তাঁকে কাজে রাখুন। ২৮:২৫ আয়াতের শেষে বৃদ্ধ মূসা (আঃ)-এর কাহিনি শুনে তাঁকে জানিয়েছেন, এখন তিনি নিরাপদ। এর পরেই কথা বলছেন তাঁর এক মেয়ে। তাবারীর মতে, মূসা (আঃ) যখন মেয়েটির বাবার কাছে এলেন, কথাটা তখনকার। মেয়েটির পরিচয় তাবারী দেন শুধু এটুকু: মূসা (আঃ) যে দুই নারীর পশুকে পানি পান করিয়েছিলেন, ইনি তাঁদেরই একজন। তাবারীতে সুদ্দীর কথা আছে, যে মেয়ে তাঁকে ডাকতে গিয়েছিলেন, ইনিই তিনি। ইবন কাসীর 'বলা হয়' কথাটি দিয়ে জানান, পথে যিনি তাঁর পেছনে হেঁটেছিলেন, তিনিই এ কথা বলেছেন।"
+          },
+          {
+            "en": "Hire him for what? The verse does not say, and the commentators fill it in from the scene. At-Tabari, al-Muyassar and al-Baghawi say: to graze the flock. As-Sa'di adds the watering: take him on as a hired man with you, to tend the sheep and water them. Ma'arif al-Qur'an speaks more broadly of a man to help her father with his daily work at home. At the well, in 28:23, the sisters had said that their father was very old. Her proposal meets a need of the household.",
+            "bn": "কোন কাজে রাখবেন? আয়াত তা বলে না, তাফসীরকারেরা দৃশ্য থেকে বুঝে নেন। তাবারী, মুয়াসসার ও বাগাভী বলেন, পশু চরানোর কাজে। সা'দী সঙ্গে পানি পান করানোর কথাও বলেন: তাঁকে আপনার কাছে মজুর হিসেবে রাখুন, তিনি ছাগল-ভেড়া চরাবেন, পানিও খাওয়াবেন। মাআরিফুল কুরআন আরও খোলা ভাষায় বলে, ঘরের রোজকার কাজে বাবার একজন সাহায্যকারী দরকার ছিল। ২৮:২৩ আয়াতে কূপের ধারে দুই বোন বলেছিলেন, তাঁদের বাবা খুব বৃদ্ধ। সংসারে যে অভাবটা ছিল, মেয়েটির প্রস্তাব তা মেটায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rule, Not a Compliment",
+          "bn": "প্রশংসা নয়, একটা মাপকাঠি"
+        },
+        "p": [
+          {
+            "en": "Her speech is eight Arabic words. The first two make the request, and the other six give the reason: inna khayra man ista'jarta l-qawiyyu l-amin, the best you can hire is the strong and the trustworthy. She does not say that he is strong and that he is trustworthy. She says what makes anyone worth hiring, and leaves her father to see that it fits. As-Sa'di draws out the step she leaves unspoken: Musa (AS) is the most deserving of being hired, because he brought strength and trustworthiness together.",
+            "bn": "আরবিতে মেয়েটির কথায় মোটে আটটি শব্দ। প্রথম দুই শব্দে অনুরোধ, বাকি ছয়টি শব্দে তার কারণ: ইন্না খাইরা মানিসতা'জারতাল কাওয়িয়্যুল আমীন, আপনি যাদের কাজে রাখবেন তাদের মধ্যে সেরা সেই, যে শক্তিশালী ও বিশ্বস্ত। তিনি বলছেন না, এই মানুষটি শক্তিশালী আর এই মানুষটি বিশ্বস্ত। কাজে রাখার যোগ্য কে, তিনি কেবল তা-ই বলছেন। এ মাপকাঠিতে কে টেকে, তা দেখার ভার তিনি ছেড়ে দিয়েছেন বাবার উপর। যে কথাটা মেয়েটি মুখে আনেননি, সা'দী তা খুলে বলেন: কাজে রাখার সবচেয়ে বেশি যোগ্য মূসা (আঃ), কারণ শক্তি আর বিশ্বস্ততা দুটিই তাঁর মধ্যে এক হয়েছে।"
+          },
+          {
+            "en": "None of the commentaries read here remarks on this way of putting it, so the thought that follows is ours. A compliment asks the listener to share a feeling; a standard can be checked. It names two qualities, so her father can ask about each of them, and in the reports he does exactly that. It also keeps the matter on the work: who should look after the flock, and what she has seen of how this man works and behaves.",
+            "bn": "কথা বলার এই ধরনটা নিয়ে এখানে পড়া কোনো তাফসীর আলাদা করে কিছু বলেনি, তাই এরপরের ভাবনাটুকু আমাদের। প্রশংসা শুনলে মানুষ বক্তার ভালো লাগার ভাগ নেয়। মাপকাঠি হলে তা যাচাই করা যায়। মেয়েটি দুটি গুণের নাম নিয়েছেন, তাই বাবা দুটি নিয়েই প্রশ্ন করতে পারেন। বর্ণনাগুলোতে বাবা ঠিক তা-ই করেন। কথাটা কাজের ভেতরেও থাকে। পশুপালের ভার কার হাতে দেওয়া উচিত, আর মানুষটির কাজ ও আচরণ মেয়েটি নিজের চোখে কেমন দেখেছেন, কথা এটুকু নিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strong for Which Work?",
+          "bn": "কোন কাজের জন্য শক্তিশালী?"
+        },
+        "p": [
+          {
+            "en": "Strong in what? The commentators tie the word to the task. At-Tabari explains it as strong in guarding the livestock and in seeing to whatever keeps it sound, and al-Muyassar is close to him: strong in guarding your flock. Qatada's gloss is wider, al-qawiyy fi s-san'a, strong in the craft. Al-Baghawi has a man strong for the work, and as-Sa'di says strength and ability for whatever he was hired to do. The glosses differ in scope, yet all of them measure the strength by the work and not by the size of the man.",
+            "bn": "কিসে শক্তিশালী? তাফসীরকারেরা শব্দটিকে কাজের সঙ্গে বেঁধে দেন। তাবারীর ব্যাখ্যা: যে পশুপাল আগলে রাখতে পারে, আর যাতে পশু ভালো থাকে তার দেখভাল করতে পারে। মুয়াসসারও কাছাকাছি কথা বলে: আপনার পশু হেফাজত করতে যে শক্তিশালী। কাতাদার ব্যাখ্যা আরও খোলা, আল-কাওয়িয়্যু ফিস সানআহ, কাজের কারিগরিতে যে শক্তিশালী। বাগাভীর ভাষায়, যে কাজের উপযুক্ত শক্তি রাখে। সা'দী বলেন, যে কাজে তাকে রাখা হয়েছে, তা করার শক্তি ও সামর্থ্য। কারও ব্যাখ্যা সরু, কারও চওড়া। তবে সবাই শক্তি মাপেন কাজ দিয়ে, শরীরের আকার দিয়ে নয়।"
+          },
+          {
+            "en": "So the word asks about the fit between a person and a task. On at-Tabari's reading, a shepherd's strength shows in a flock that is guarded and kept sound. As-Sa'di's wording names no trade: strength is whatever the work in hand calls for, so when the work changes, the measure changes with it. In this story there was a flock, a crowded well and a very old father at home, and she had already seen the stranger do that very work. Joining as-Sa'di's wording to that scene is our own step.",
+            "bn": "শব্দটি তাহলে জানতে চায়, মানুষটির সঙ্গে কাজটি মেলে কি না। তাবারীর ব্যাখ্যা ধরলে রাখালের শক্তি দেখা যায় তার পশুপালে, পাল যখন আগলে রাখা হয় আর ভালো থাকে। সা'দীর কথায় কোনো পেশার নাম নেই। হাতের কাজ যে শক্তি চায়, শক্তি বলতে সেটাই, তাই কাজ বদলালে মাপও বদলায়। এ কাহিনিতে ছিল এক পশুপাল, ভিড়ে ভরা এক কূপ, আর ঘরে খুব বৃদ্ধ এক বাবা। অচেনা মানুষটিকে মেয়েটি ঠিক সেই কাজই করতে দেখেছিলেন। সা'দীর কথাকে এ দৃশ্যের সঙ্গে মেলানোটুকু আমাদের নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Trust Seen Before the Job",
+          "bn": "কাজ পাওয়ার আগেই বিশ্বস্ততার প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "Al-amin, the trustworthy, is explained from two sides. The first is what is handed over. At-Tabari: a man whose betrayal you do not fear in what you entrust to him. Ibn 'Abbas (RA), through a chain in at-Tabari: trustworthy in what he takes charge of, trustworthy over what is left in his keeping. Qatada also says trustworthy in what he takes charge of. Al-Baghawi says he delivers the trust, and as-Sa'di explains it as the absence of betrayal in the work he was hired for.",
+            "bn": "আল-আমীন, অর্থাৎ বিশ্বস্ত। শব্দটির ব্যাখ্যা আসে দুই দিক থেকে। প্রথম দিক, হাতে যা তুলে দেওয়া হয়। তাবারী বলেন, যার কাছে কিছু আমানত রাখলে খিয়ানতের ভয় থাকে না। তাবারীর এক সূত্রে ইবন আব্বাস (রাঃ) বলেন, যে কাজের ভার সে নেয় তাতে বিশ্বস্ত, তার কাছে যা গচ্ছিত রাখা হয় তাতেও বিশ্বস্ত। কাতাদাও বলেন, যে কাজের ভার সে নেয় তাতে বিশ্বস্ত। বাগাভীর ভাষায়, যে আমানত আদায় করে। আর সা'দীর ব্যাখ্যা, যে কাজে তাকে রাখা হয়েছে তাতে সে খিয়ানত করে না।"
+          },
+          {
+            "en": "The second side is conduct. Mujahid explains the words by saying that he lowered his gaze from the two sisters while he watered for them. Al-A'mash asked Tamim ibn Ibrahim how his trustworthiness had been known, and the answer was the same: by his lowered gaze. Other reports point to his asking her to walk behind him, which the reflection on 28:25 has already told. All of this came before he was hired. What showed that he could be trusted was not goods kept safe but his respect for two people he did not know.",
+            "bn": "দ্বিতীয় দিক হলো আচরণ। মুজাহিদ শব্দ দুটির ব্যাখ্যায় বলেন, দুই বোনের পশুকে পানি পান করানোর সময় তিনি তাঁদের দিক থেকে দৃষ্টি নামিয়ে রেখেছিলেন। আ'মাশ তামীম ইবন ইবরাহীমকে জিজ্ঞেস করেছিলেন, তাঁর বিশ্বস্ততা জানা গেল কীভাবে? উত্তর একই: তাঁর নামানো দৃষ্টি থেকে। অন্য কিছু বর্ণনায় আছে, তিনি মেয়েটিকে পেছনে হাঁটতে বলেছিলেন। ২৮:২৫-এর আলোচনায় সে কথা এসে গেছে। এ সবই তাঁকে কাজে রাখার আগের কথা। তাঁকে যে বিশ্বাস করা যায়, তা বোঝা গেছে মালামাল আগলে রাখা দেখে নয়, দুজন অচেনা মানুষের প্রতি তাঁর সম্মানবোধ দেখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "And How Do You Know?",
+          "bn": "তুমি তা জানলে কীভাবে?"
+        },
+        "p": [
+          {
+            "en": "The verse goes straight from her advice to her father's offer in 28:27. The reports put a conversation in between. At-Tabari gives the gist, with the words it is said: her father found it strange that she should describe the man this way, and asked her, and how do you know that? In Sa'id ibn Jubayr's report from Ibn 'Abbas (RA), a father's protectiveness prompts the question: what tells you of his strength and his trustworthiness? Ibn Kathir gives the same question from 'Umar and Ibn 'Abbas (RA), the judge Shurayh, Abu Malik, Qatada, Ibn Ishaq and others.",
+            "bn": "আয়াত মেয়ের পরামর্শ থেকে সোজা চলে যায় ২৮:২৭ আয়াতে, বাবার প্রস্তাবে। মাঝখানে একটা কথোপকথন শোনায় বর্ণনাগুলো। তাবারী 'বলা হয়' কথাটি দিয়ে তার সারকথা আনেন: মেয়ে লোকটির এমন পরিচয় দিচ্ছেন দেখে বাবা অবাক হলেন, জিজ্ঞেস করলেন, তুমি তা জানলে কীভাবে? ইবন আব্বাস (রাঃ) থেকে সাঈদ ইবন জুবাইরের বর্ণনায় প্রশ্নটা আসে মেয়েকে আগলে রাখা এক বাবার মন থেকে: তাঁর শক্তি আর বিশ্বস্ততা কেমন, তা তুমি কী করে বুঝলে? একই প্রশ্ন ইবন কাসীর আনেন উমর (রাঃ), ইবন আব্বাস (রাঃ), কাযী শুরাইহ, আবু মালিক, কাতাদা, ইবন ইসহাক ও আরও অনেকের কাছ থেকে।"
+          },
+          {
+            "en": "She answers with what she saw. In as-Suddi's version the old man takes her two words apart: this strength you saw when he moved the rock, but his trustworthiness, what tells you of that? She has an answer there too: he did not wish to betray me, and so he had me walk behind him. Ibn 'Abbas's report ends with the father's unease lifted. He believed her, and thought of Musa (AS) as she had said. Ibn Ishaq says it made him want the man more. In these reports, then, a daughter's judgement is questioned, explained and accepted.",
+            "bn": "মেয়েটি উত্তর দেন নিজের চোখে দেখা কথা দিয়ে। সুদ্দীর বর্ণনায় বৃদ্ধ শব্দ দুটি আলাদা করে ধরেন: পাথর সরানোর সময় তাঁর শক্তি তো তুমি দেখেছ, কিন্তু তাঁর বিশ্বস্ততা? সেটা কীভাবে বুঝলে? এর উত্তরও মেয়েটির কাছে আছে: তিনি আমার সঙ্গে খিয়ানত করতে চাননি, তাই আমাকে তাঁর পেছনে হাঁটতে বলেছেন। ইবন আব্বাস (রাঃ)-এর বর্ণনা শেষ হয় বাবার অস্বস্তি কেটে যাওয়ার কথায়। তিনি মেয়ের কথা বিশ্বাস করলেন, মূসা (আঃ) সম্পর্কে তাঁর ধারণাও হলো মেয়ের কথামতো। ইবন ইসহাক বলেন, এতে তাঁকে রাখার আগ্রহ বাবার আরও বেড়ে গেল। এসব বর্ণনায় তাহলে এক মেয়ের বিচারবুদ্ধিকে প্রশ্ন করা হয়, তিনি বুঝিয়ে বলেন, আর তা মেনেও নেওয়া হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seven, Ten, Thirty or Forty",
+          "bn": "সাত, দশ, ত্রিশ, না চল্লিশ"
+        },
+        "p": [
+          {
+            "en": "What had shown her his strength? Some reports point to the watering itself. In Sa'id ibn Jubayr's report from Ibn 'Abbas (RA), she says she had never seen a man stronger at that watering than he was. Qatada says it was mentioned to them that her animals did not wait long before he had given them their fill. In another chain he says it had reached them that his strength was the speed with which he watered the flock, and that he filled the basin with a single bucket.",
+            "bn": "তাঁর শক্তি মেয়েটি বুঝলেন কী দেখে? কিছু বর্ণনা বলে, পানি পান করানো দেখেই। ইবন আব্বাস (রাঃ) থেকে সাঈদ ইবন জুবাইরের বর্ণনায় মেয়েটি বলেন, পানি তোলার ওই কাজে তাঁর চেয়ে শক্তিশালী কোনো পুরুষ তিনি কখনো দেখেননি। কাতাদা বলেন, তাঁদের কাছে উল্লেখ করা হয়েছে, মেয়েটির পশুগুলোকে বেশিক্ষণ অপেক্ষা করতে হয়নি, তার আগেই তিনি সেগুলোকে তৃপ্তি ভরে পানি খাইয়ে দিয়েছেন। আরেক সূত্রে তিনি বলেন, তাঁদের কাছে পৌঁছেছে যে তাঁর শক্তি ছিল পশুকে তাড়াতাড়ি পানি খাওয়ানোতে, আর তিনি এক বালতিতেই হাউজ ভরে ফেলেছিলেন।"
+          },
+          {
+            "en": "Others say it was the stone over the well, and here the numbers part. Ibn Zayd says that no fewer than seven people could uncover it. 'Amr ibn Maymun and Shurayh say ten, the number Ibn Kathir also gives. Another chain from Ibn 'Abbas (RA) says thirty men had not been able to move it. Al-Baghawi has ten, then adds, it is said, forty. Mujahid gives no figure, only companies of people. The reflection on 28:24 tells of the stone itself. The sources leave the count open, and the verse, which mentions no stone, says only: the strong.",
+            "bn": "অন্যরা বলেন, কূপের মুখের পাথর সরাতে দেখে। সংখ্যা এখানেই আলাদা হয়ে যায়। ইবন যায়দ বলেন, সাতজনের কমে সেটা সরাতে পারত না। আমর ইবন মাইমূন ও শুরাইহ বলেন দশজন, ইবন কাসীরও এই সংখ্যাই দেন। ইবন আব্বাস (রাঃ) থেকে আরেক সূত্রে আছে, ত্রিশজন পুরুষও তা সরাতে পারেনি। বাগাভী বলেন দশ, তারপর 'বলা হয়' বলে যোগ করেন চল্লিশ। মুজাহিদ কোনো সংখ্যা দেন না, শুধু বলেন কয়েক দল মানুষ। পাথরটির কথা ২৮:২৪-এর আলোচনায় আছে। সূত্রগুলো সংখ্যার মীমাংসা করে না। আর আয়াতে পাথরের কোনো উল্লেখই নেই, আছে শুধু একটি শব্দ: শক্তিশালী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kindness With Nothing to Gain",
+          "bn": "পাওয়ার আশা ছাড়াই দয়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di looks for her evidence in another place. He agrees that she had seen Musa's (AS) strength and energy at the watering. When he turns to his trustworthiness and his religion, though, he mentions neither the walk nor the lowered gaze. What he sets beside them is mercy: Musa had taken pity on the two of them in a situation where no benefit could be hoped for from them, and in doing so he sought only the face of Allah. The deed itself is told at 28:24.",
+            "bn": "মেয়েটি কী দেখে বুঝেছিলেন, সা'দী তা খোঁজেন অন্য জায়গায়। পানি পান করানোর সময় মেয়েটি মূসা (আঃ)-এর শক্তি আর উদ্যম দেখেছিলেন, এটুকু সা'দীও বলেন। কিন্তু তাঁর বিশ্বস্ততা আর দ্বীনদারির কথায় এসে তিনি পথে হাঁটা বা দৃষ্টি নামানোর কথা তোলেন না। তিনি পাশে রাখেন দয়ার কথা। মূসা (আঃ) দুই বোনের প্রতি দয়া করেছিলেন এমন অবস্থায়, যখন তাঁদের কাছ থেকে কোনো উপকার পাওয়ার আশা ছিল না। এতে তিনি চেয়েছিলেন শুধু আল্লাহর সন্তুষ্টি। কাজটির কথা আছে ২৮:২৪-এর আলোচনায়।"
+          },
+          {
+            "en": "Why should pity count as a sign of trustworthiness? As-Sa'di does not spell it out, so what follows is our own reading. Kindness to someone who can repay it is hard to judge, because it may be a kind of investment. Two strangers waiting at the edge of a crowd offered him no prospect of return. Someone who deals well with people from whom he expects nothing is acting from something inside himself, and that is still there when he is left alone with another person's property.",
+            "bn": "দয়া কেন বিশ্বস্ততার চিহ্ন হবে? সা'দী তা খুলে বলেননি, তাই এরপরের কথাটুকু আমাদের নিজের বোঝা। যে প্রতিদান দিতে পারে, তার প্রতি দয়া দেখে মানুষ চেনা কঠিন, কারণ সেটা লাভের হিসাবও হতে পারে। ভিড়ের এক পাশে দাঁড়িয়ে থাকা দুই অচেনা মেয়ের কাছ থেকে তাঁর কিছু ফেরত পাওয়ার আশা ছিল না। যার কাছে পাওয়ার কিছু নেই, তার সঙ্গেও যে ভালো ব্যবহার করে, সে তা করে ভেতরের টানে। অন্যের সম্পদ নিয়ে একা থাকলেও সেই টান তার সঙ্গে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Either One Is Missing",
+          "bn": "দুটির একটি যদি না থাকে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di then lifts the two words out of the story. These two qualities, he writes, ought to be considered in everyone who takes charge of a task for a person, by hire or otherwise. His reason is short: things go wrong only when both are missing, or one of them, and when they come together the work is finished and complete. The words by hire or otherwise carry the rule far beyond wages. A guardian, a treasurer, a volunteer who holds the key: each is doing something on another's behalf. The examples are ours; the rule is his.",
+            "bn": "এরপর সা'দী শব্দ দুটিকে কাহিনির বাইরে নিয়ে আসেন। তিনি লেখেন, মানুষের কোনো কাজের ভার যে-ই নিক, মজুরিতে হোক বা অন্যভাবে, তার মধ্যে এ দুটি গুণ দেখা উচিত। কারণটা তিনি বলেন অল্প কথায়: কাজে গোলমাল হয় কেবল তখনই, যখন দুটি গুণই থাকে না, কিংবা একটি থাকে না। দুটি একসঙ্গে থাকলে কাজ পুরোপুরি শেষ হয়। 'মজুরিতে হোক বা অন্যভাবে', এ কথায় নিয়মটা বেতনের গণ্ডি ছাড়িয়ে অনেক দূর যায়। অভিভাবক, কোষাধ্যক্ষ, চাবি যার কাছে থাকে সেই স্বেচ্ছাসেবক: সবাই অন্যের হয়ে কিছু করছে। উদাহরণগুলো আমাদের, নিয়মটা তাঁর।"
+          },
+          {
+            "en": "The same pair appears elsewhere. In 27:39 an 'ifrit calls himself strong and trustworthy, and the reflection there weighs a claim made by the speaker about himself. Here the words come from someone else, about a man who, as far as the verse tells, had asked for no post, and they come after he had been seen at work. At 53:5 as-Sa'di finds the two qualities together in Jibril (AS). An able man who betrays and an honest man who cannot do the job can bring a flock to the same harm; that last thought is ours.",
+            "bn": "এই জোড়া অন্য জায়গাতেও আসে। ২৭:৩৯ আয়াতে এক ইফরীত নিজেকেই শক্তিশালী ও বিশ্বস্ত বলে। নিজের সম্পর্কে বক্তার সেই দাবি নিয়ে কথা আছে ওই আয়াতের আলোচনায়। এখানে কথাটা বলছেন অন্য একজন, এমন এক মানুষ সম্পর্কে, আয়াত যতটুকু জানায় তাতে যিনি কোনো কাজ চাননি। আর বলছেন তাঁকে কাজ করতে দেখার পরে। ৫৩:৫ আয়াতে সা'দী এ দুই গুণ একসঙ্গে পান জিবরীল (আঃ)-এর মধ্যে। দক্ষ লোক খিয়ানত করলে আর সৎ লোক কাজ না পারলে, দুই অবস্থাতেই পশুপালের একই রকম ক্ষতি হতে পারে। শেষের এই কথাটুকু আমাদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Verse Leaves Unnamed",
+          "bn": "আয়াত যা নাম ধরে বলেনি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi takes a ruling from her request. It is evidence, he says, that hiring was lawful and known among them, as it was in every religious community, and he counts it among the necessities of human life and the benefits of people living together. He notes that al-Asamm held otherwise. The terms offered to Musa (AS) come in 28:27, and how hire differs from a reward promised for a task is told at 12:72. One remark of our own: paid work carries no shame in this story, for the man being recommended for it is Musa (AS).",
+            "bn": "মেয়েটির অনুরোধ থেকে কুরতুবী একটি বিধান বের করেন। তিনি বলেন, এতে প্রমাণ হয় যে মজুরির বিনিময়ে লোক রাখা তাদের কাছে বৈধ ও পরিচিত ছিল, আর প্রতিটি ধর্মীয় সমাজেই তা-ই ছিল। একে তিনি গোনেন মানুষের জীবনের প্রয়োজন আর মিলেমিশে থাকার কল্যাণের মধ্যে। আল-আসাম্ম ভিন্ন মত রাখতেন, সেটাও তিনি জানান। মূসা (আঃ)-কে কী শর্ত দেওয়া হয়েছিল, তা আছে ২৮:২৭ আয়াতে। আর কাজের জন্য ঘোষিত পুরস্কার থেকে মজুরি কীভাবে আলাদা, সে কথা আছে ১২:৭২-এর আলোচনায়। আমাদের নিজের একটি কথা: এ কাহিনিতে মজুরির কাজে কোনো লজ্জা নেই, কারণ যাঁকে এ কাজে রাখতে বলা হচ্ছে, তিনি মূসা (আঃ)।"
+          },
+          {
+            "en": "Her father has no name here. At-Tabari lists Yathrun, from Abu 'Ubayda, Yathra, from Ibn 'Abbas (RA), and Shu'ayb, from others, and beside the last he sets al-Hasan's words: they say Shu'ayb, but he was the chief of the people of the water that day. Only a report could settle it, at-Tabari concludes, and none exists whose proof is binding; 28:27 has the wider discussion. None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse. The saying of 'Abdullah ibn Mas'ud (RA) that counts this daughter among three people of keen discernment is told at 12:21.",
+            "bn": "মেয়েটির বাবার নাম এখানে নেই। তাবারী আবু উবাইদা থেকে আনেন ইয়াসরূন, ইবন আব্বাস (রাঃ) থেকে ইয়াসরা, আর অন্যদের থেকে শুআইব। শেষ নামটির পাশে তিনি হাসানের কথাও রাখেন: লোকে বলে শুআইব, তবে তিনি ছিলেন সেদিন ওই পানির লোকদের সরদার। তাবারীর সিদ্ধান্ত, এটা জানা যায় কেবল খবর থেকে, আর এমন কোনো খবর নেই যার দলীল মানতেই হবে। বিস্তারিত আলোচনা আছে ২৮:২৭ আয়াতে। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি। আবদুল্লাহ ইবন মাসউদ (রাঃ) তীক্ষ্ণ অন্তর্দৃষ্টির তিনজন মানুষের মধ্যে এই মেয়েকেও গুনেছেন। সে কথা আছে ১২:২১-এর আলোচনায়।"
+          },
+          {
+            "en": "The verse records one daughter's advice about one man. It licenses nothing against any living person or community, and it is no ground for judging women by how they walk or workers by where they come from. What we take from it is a pair of questions, and they can be turned on oneself first. Am I able to do what I have taken on? Is it safe with me when no one is checking? Her father had to ask how she knew. The people who depend on us may never ask, which is a reason to answer honestly in private.",
+            "bn": "আয়াতে আছে একজন মানুষ সম্পর্কে এক মেয়ের পরামর্শ। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। হাঁটাচলা দেখে নারীর বিচার করা, কিংবা কোথা থেকে এসেছে তা দেখে শ্রমিকের বিচার করা, এর কোনোটির ভিত্তি এখানে নেই। আমরা এখান থেকে নিই দুটি প্রশ্ন, আর তা আগে নিজেকেই করা যায়। যে কাজের ভার নিয়েছি, আমি কি তা করতে পারি? কেউ খোঁজ না নিলেও কি তা আমার কাছে নিরাপদ? মেয়েটির বাবাকে জিজ্ঞেস করতে হয়েছিল, মেয়ে তা জানলেন কীভাবে। যাঁরা আমাদের উপর ভরসা করে আছেন, তাঁরা হয়তো কোনোদিন জিজ্ঞেসই করবেন না। তাই একান্তে নিজের কাছে সৎ উত্তর দেওয়া আরও জরুরি।"
+          }
+        ]
+      }
+    ]
+  },
   "28:27": {
     "sections": [
       {

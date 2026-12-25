@@ -4931,6 +4931,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "24:62": {
+    "sections": [
+      {
+        "h": {
+          "en": "Leave on the Way Out",
+          "bn": "বেরোনোর পথেও অনুমতি"
+        },
+        "p": [
+          {
+            "en": "Surah an-Nur has already taught its readers how to come in. 24:27 asks for leave and a salam before entering other people's houses, and 24:58 brings the asking indoors, to three private times of the day. This verse turns to the way out. Ibn Kathir puts the pair side by side: just as Allah commanded them to ask leave on entering, He commanded them to ask leave on departing, above all when they are with the Messenger ﷺ on a matter that gathers them.",
+            "bn": "ঘরে ঢোকার আদব সূরা নূর আগেই শিখিয়েছে। ২৪:২৭ বলে, অন্যের ঘরে ঢোকার আগে অনুমতি নাও আর সালাম দাও। ২৪:৫৮ সেই অনুমতিকে নিয়ে আসে নিজের ঘরের ভেতরে, দিনের তিনটি একান্ত সময়ে। এ আয়াত তাকায় বেরিয়ে যাওয়ার দিকে। ইবন কাসীর দুটোকে পাশাপাশি রাখেন: আল্লাহ যেমন ঢোকার সময় অনুমতি চাইতে বলেছেন, তেমনি বলেছেন চলে যাওয়ার সময়ও। বিশেষ করে যখন তারা রসূল ﷺ-এর সঙ্গে এমন কোনো কাজে আছে, যা সবাইকে একত্র করেছে।"
+          },
+          {
+            "en": "Al-Qurtubi sees a wider frame. The surah opened by saying that Allah had sent down clear verses in it (24:1), and it was upon Muhammad ﷺ that they were sent down. So, he says, the surah is sealed with a stress on following him, to make known that his commands are like the commands of the Qur'an. Only two verses follow this one, and here that large principle takes an ordinary shape: people are gathered, someone needs to go, and will he ask?",
+            "bn": "কুরতুবী দেখেন আরও বড় একটা ছবি। সূরার শুরুতে আল্লাহ বলেছেন, এতে তিনি স্পষ্ট আয়াত নাযিল করেছেন (২৪:১), আর তা নাযিল হয়েছে মুহাম্মাদ ﷺ-এর উপর। তাই, কুরতুবী বলেন, সূরার শেষে এসে জোর পড়েছে তাঁকে অনুসরণের উপর, যাতে জানা যায় তাঁর আদেশ কুরআনের আদেশের মতোই। এর পরে সূরায় আর মাত্র দুটি আয়াত। এত বড় নীতিটা এখানে নেমে আসে খুব সাধারণ এক মুহূর্তে: সবাই জড়ো হয়েছে, একজনের যাওয়া দরকার, সে কি জিজ্ঞেস করবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Belief and Asking, Said Twice",
+          "bn": "ঈমান আর অনুমতি, দুবার বলা"
+        },
+        "p": [
+          {
+            "en": "The verse makes its main point twice, from opposite ends. First, the believers are only those who believe in Allah and His Messenger and, when they are with him on a gathering matter, do not go until they have asked his leave. Then, those who ask your leave are the ones who believe in Allah and His Messenger. The first sentence starts from faith and arrives at asking; the second starts from asking and arrives at faith. Between them \"him\" becomes \"you\", as the Prophet ﷺ is addressed directly.",
+            "bn": "আয়াতটি তার মূল কথা দুবার বলে, দুই দিক থেকে। প্রথমে বলে, মুমিন তো কেবল তারাই, যারা আল্লাহ ও তাঁর রসূলের উপর ঈমান আনে, আর তাঁর সঙ্গে কোনো সমষ্টিগত কাজে থাকলে অনুমতি না নিয়ে চলে যায় না। তারপর বলে, যারা আপনার কাছে অনুমতি চায়, তারাই আল্লাহ ও তাঁর রসূলের উপর ঈমান রাখে। প্রথম বাক্য ঈমান থেকে শুরু করে অনুমতিতে পৌঁছায়। দ্বিতীয়টি অনুমতি থেকে শুরু করে ঈমানে পৌঁছায়। মাঝখানে 'তাঁর' হয়ে যায় 'আপনার', কারণ এবার সরাসরি নবী ﷺ-কেই বলা হচ্ছে।"
+          },
+          {
+            "en": "Innama, only, sets a limit. Al-Qurtubi explains it: a person's faith in Allah and His Messenger is not complete unless he listens to the Messenger and does not obstruct him, wanting to spoil by his departure what the Messenger wants to complete. At-Tabari speaks of those who believe with true faith, and Ibn Kathir of the complete believers. As-Sa'di says that faith itself requires not leaving without permission. True, complete, required: these words describe the quality of a faith. They give no reader a verdict on who is or is not a Muslim.",
+            "bn": "ইন্নামা মানে কেবল, শব্দটি সীমা টেনে দেয়। কুরতুবী বুঝিয়ে বলেন: আল্লাহ ও তাঁর রসূলের উপর কারও ঈমান তখনই পূর্ণ হয়, যখন সে রসূলের কথা শোনে আর তাঁর কাজে বাধা হয়ে দাঁড়ায় না। এমন যেন না হয় যে রসূল একটা কাজ শেষ করতে চাইছেন, আর সে মাঝপথে চলে গিয়ে তা নষ্ট করতে চাইছে। তাবারী বলেন তাদের কথা, যারা সত্যিকারের ঈমান রাখে। ইবন কাসীর বলেন কামিল মুমিনদের কথা। সা'দীর মতে, অনুমতি ছাড়া না যাওয়াটা ঈমানেরই দাবি। সত্যিকারের, পূর্ণ, ঈমানের দাবি: এসব কথা ঈমানের মান বোঝায়। কে মুসলিম আর কে নয়, সে রায় দেওয়ার অধিকার এগুলো কোনো পাঠককে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Gathers Them All",
+          "bn": "যে কাজ সবাইকে জড়ো করে"
+        },
+        "p": [
+          {
+            "en": "'Ala amrin jami': on a gathering matter. At-Tabari explains it as a matter that gathers them all, such as a war that has come, a prayer people have assembled for, or consultation over something that has arisen. Al-Baghawi's list is close to his, with Friday and 'Id named. As-Sa'di defines it by need: whatever, by necessity or benefit, calls for all of them to be in it together, like jihad and consultation, since the common good requires them to gather on it and not scatter.",
+            "bn": "আলা আমরিন জামি': এমন এক কাজে, যা সবাইকে একত্র করে। তাবারীর ব্যাখ্যায় এ এমন বিষয় যা তাদের সবাইকে জড়ো করে, যেমন সামনে এসে পড়া যুদ্ধ, যে নামাযের জন্য লোকে একত্র হয়েছে, কিংবা নতুন কোনো বিষয়ে পরামর্শ। বাগাভীর তালিকাও প্রায় একই, তাতে জুমুআ আর ঈদের নামও আছে। সা'দী সংজ্ঞা দেন প্রয়োজন দিয়ে: জরুরত বা কল্যাণের খাতিরে যে কাজে সবার একসঙ্গে থাকা দরকার, যেমন জিহাদ ও পরামর্শ। কারণ সবার কল্যাণ চায় তারা এক জায়গায় থাকুক, ছড়িয়ে না পড়ুক।"
+          },
+          {
+            "en": "Early reports lean towards one part of that list or another. In at-Tabari, Ibn 'Abbas calls it a matter of obedience to Allah. Az-Zuhri says it is Friday. Makhul, questioned about the verse while Ibn Jurayj listened, answered: on Friday, in an advance to battle, and in every gathering matter. Ibn Zayd names the assembly for war and Friday. Ma'arif al-Qur'an adds a boundary: Companions did leave the Prophet's ﷺ ordinary sittings without asking, so the rule concerns gatherings he had called for some need.",
+            "bn": "প্রথম যুগের বর্ণনাগুলো ওই তালিকার একেক দিকে ঝোঁকে। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) একে বলেন আল্লাহর আনুগত্যের কাজ। যুহরী বলেন, এ হলো জুমুআ। মাকহুলকে আয়াতটি নিয়ে জিজ্ঞেস করা হয়েছিল, ইবন জুরাইজ তখন শুনছিলেন। তাঁর উত্তর: জুমুআর দিনে, যুদ্ধের অগ্রযাত্রায়, আর সবাইকে জড়ো করা প্রতিটি কাজে। ইবন যায়দ নাম নেন যুদ্ধের জমায়েত আর জুমুআর। মাআরিফুল কুরআন একটা সীমা যোগ করে। নবী ﷺ-এর সাধারণ মজলিস থেকে সাহাবীরা অনুমতি ছাড়াও উঠে যেতেন। কাজেই নিয়মটা সেই জমায়েতের জন্য, যা তিনি কোনো প্রয়োজনে ডেকেছেন।"
+          },
+          {
+            "en": "One view is narrower. Al-Qurtubi reports that Ibn al-'Arabi took the rule as particular to war, following what Malik and Ibn Ishaq said about its occasion. Among his arguments: a man whose ablution breaks during the sermon has to go, and the imam has no choice in the matter, while the verse says give leave to whom you will. Al-Qurtubi replies that the general reading is worthier, higher and better. Both views are left here as their owners gave them.",
+            "bn": "একটি মত আরও সংকীর্ণ। কুরতুবী জানান, ইবনুল আরাবী নিয়মটাকে শুধু যুদ্ধের জন্য ধরেছেন। আয়াত নাযিলের উপলক্ষ নিয়ে মালিক ও ইবন ইসহাক যা বলেছেন, তিনি সেটাই নিয়েছেন। তাঁর একটা যুক্তি এরকম: খুতবার মাঝে কারও ওযু ভেঙে গেলে তাকে যেতেই হবে, সেখানে ইমামের আটকে রাখার সুযোগ নেই। অথচ আয়াত বলছে, যাকে চান অনুমতি দিন। কুরতুবীর জবাব, ব্যাপক অর্থটাই বেশি উপযুক্ত, বেশি উঁচু, বেশি সুন্দর। দুটি মত যাঁর যাঁর কথাতেই এখানে রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While the Trench Was Dug",
+          "bn": "পরিখা খোঁড়ার দিনগুলোয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi relates, as something reported, that the verse came down during the digging of the trench around Madinah, in Shawwal of the fifth year, when hypocrites were slipping away from the work with false excuses. Ma'arif al-Qur'an, citing Mazhari, looks at the others there: the believers were giving the work their best, and when a need or an emergency came, they asked the Prophet ﷺ before leaving it. Al-Qurtubi also mentions two accounts of 'Umar (RA) asking leave, from Muqatil and from Ibn 'Abbas, with no collection given, so nothing here rests on them.",
+            "bn": "কুরতুবী 'বর্ণিত আছে' বলে জানান, আয়াতটি নাযিল হয়েছিল মদীনা ঘিরে পরিখা খোঁড়ার সময়, পঞ্চম হিজরীর শাওয়াল মাসে। মুনাফিকেরা তখন মিথ্যা অজুহাত দেখিয়ে কাজ ফেলে সরে পড়ছিল। মাআরিফুল কুরআন তাফসীরে মাযহারীর সূত্রে তাকায় সেখানকার অন্য মানুষগুলোর দিকে। মুমিনরা প্রাণ দিয়ে খাটছিলেন, আর কোনো প্রয়োজন বা জরুরি অবস্থা এলে কাজ ছাড়ার আগে নবী ﷺ-এর কাছে অনুমতি চাইতেন। উমার (রাঃ)-এর অনুমতি চাওয়া নিয়েও কুরতুবী দুটি বর্ণনার উল্লেখ করেন, মুকাতিল ও ইবন আব্বাস (রাঃ) থেকে। কোনো হাদীসগ্রন্থের নাম তিনি দেননি, তাই এ লেখার কোনো কথা এগুলোর উপর দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "No commentary read here ties a graded hadith to this occasion. And this needs saying plainly: the hypocrites in these reports were particular people in the Messenger's lifetime, and the verse itself names no one; it praises those who asked. It gives nobody the right to call a person today a hypocrite for getting up and leaving, and it licenses nothing against any living person or community. The only motive a reader can examine here is their own.",
+            "bn": "এখানে দেখা কোনো তাফসীরই এই উপলক্ষের সঙ্গে মান উল্লেখ করা কোনো হাদীস জুড়ে দেয়নি। আর একটা কথা সোজাসুজি বলা দরকার। এসব বর্ণনার মুনাফিকেরা রসূলের জীবদ্দশার নির্দিষ্ট কিছু মানুষ। আয়াত নিজে কারও নাম নেয়নি, বরং যারা অনুমতি চেয়েছে তাদের প্রশংসা করেছে। আজ কেউ উঠে চলে গেলে তাকে মুনাফিক বলার অধিকার এ আয়াত কাউকে দেয় না। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও দেয় না। এখানে পাঠক একটা নিয়তই যাচাই করতে পারেন, সেটা তাঁর নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Standing Where He Could See",
+          "bn": "যেখানে দাঁড়ালে তিনি দেখবেন"
+        },
+        "p": [
+          {
+            "en": "How could anyone ask while the Prophet ﷺ is addressing a full mosque? Al-Baghawi passes on what the commentators said. When he went up the pulpit on a Friday and a man wanted to leave for a need or an excuse, the man did not go out until he had stood facing the Messenger of Allah ﷺ, where he could see him. The Prophet ﷺ would know that he had stood up only to ask, and gave leave to whom he wished. The account mentions no words. The asking was done by being seen.",
+            "bn": "ভরা মসজিদে নবী ﷺ কথা বলছেন, তখন অনুমতি চাওয়া যায় কীভাবে? তাফসীরকারদের কথা বাগাভী তুলে ধরেন। জুমুআর দিন তিনি মিম্বরে উঠলে কারও যদি কোনো প্রয়োজনে বা ওজরে বেরোনোর দরকার হতো, সে সোজা বেরিয়ে যেত না। আগে রসূলুল্লাহ ﷺ-এর মুখোমুখি এমন জায়গায় দাঁড়াত, যেখানে তিনি তাকে দেখতে পান। তিনি বুঝতেন, লোকটা উঠেছে শুধু অনুমতি চাইতে। তারপর যাকে চাইতেন অনুমতি দিতেন। বর্ণনায় কোনো কথার উল্লেখ নেই। চোখে পড়ার মতো করে দাঁড়ানোটাই ছিল চাওয়া।"
+          },
+          {
+            "en": "Signs carried on the custom. Mujahid, in al-Baghawi, says the imam's permission on Friday is a gesture of his hand. Ibn Sirin, in al-Qurtubi, says people used to ask the imam on the pulpit, and when this became frequent, Ziyad said that whoever put his hand over his mouth could go out without asking. The passage adds that this was done in Madinah too.",
+            "bn": "এরপর ইশারায় সেই রীতি চলতে থাকে। বাগাভীর বর্ণনায় মুজাহিদ বলেন, জুমুআর দিন ইমামের অনুমতি হলো হাতের ইশারা। কুরতুবীর বর্ণনায় ইবন সীরীন বলেন, লোকে মিম্বরে থাকা ইমামের কাছে অনুমতি চাইত। ব্যাপারটা যখন খুব বেড়ে গেল, যিয়াদ বললেন, যে মুখে হাত রাখবে সে অনুমতি ছাড়াই বেরিয়ে যেতে পারে। সেখানে আরও আছে, মদীনাতেও এর চল ছিল।"
+          },
+          {
+            "en": "Some need not ask at all. Al-Baghawi passes on from the people of knowledge that if something arises that prevents a person from staying, such as a woman's period beginning in the mosque, a state that calls for a bath, or an illness, no permission is needed. Ibn Zayd says of the Friday sermon that whoever can neither be seen by the person in charge nor reach him has his excuse with Allah, who is most entitled to accept it.",
+            "bn": "কারও কারও অনুমতি চাওয়ারই দরকার নেই। আলেমদের কথা হিসেবে বাগাভী জানান, এমন কিছু যদি ঘটে যাতে থাকা আর সম্ভব নয়, যেমন মসজিদে কোনো নারীর হায়েয শুরু হলো, কারও গোসল ফরজ হলো, কিংবা কেউ অসুস্থ হয়ে পড়ল, তাহলে অনুমতি লাগে না। জুমুআর খুতবা নিয়ে ইবন যায়দ বলেন, যে এমন জায়গায় আছে যেখান থেকে দায়িত্বশীল তাকে দেখেন না, সেও তাঁর কাছে পৌঁছাতে পারে না, তার ওজর আল্লাহর কাছে। ওজর কবুল করার সবচেয়ে বেশি হকদার তিনিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Signal Misused",
+          "bn": "ইশারার অপব্যবহার"
+        },
+        "p": [
+          {
+            "en": "At-Tabari preserves a story from al-Hasan about a sign that went wrong. A man with a need during the sermon would stand and hold his nose, and the imam would signal to him to go. One man wanted to return to his family. He stood before Harim ibn Hayyan, who was preaching, and held his nose, and Harim signalled that he could go. He went home and stayed there. When he came back, Harim asked where he had been. With my family, he said. With permission? Yes, he answered, and described the sign.",
+            "bn": "একটা ইশারা কীভাবে বিগড়ে গেল, হাসানের সূত্রে সে গল্প তাবারী ধরে রেখেছেন। খুতবার সময় কারও দরকার পড়লে সে উঠে নাক চেপে ধরত, আর ইমাম ইশারায় যেতে বলতেন। এক লোক ফিরতে চাইল পরিবারের কাছে। হারিম ইবন হাইয়ান খুতবা দিচ্ছিলেন। সে তাঁর সামনে দাঁড়িয়ে নাক ধরল, হারিম ইশারায় যেতে দিলেন। সে বাড়ি গিয়ে সেখানেই থেকে গেল। ফিরে আসার পর হারিম জিজ্ঞেস করলেন, কোথায় ছিলে? সে বলল, পরিবারের কাছে। অনুমতি নিয়ে গিয়েছিলে? সে বলল, হ্যাঁ, আর সেই ইশারার কথা শোনাল।"
+          },
+          {
+            "en": "Harim asked whether he had made this a means of deceit, or some word like it, as the report adds. The man had told no lie in words. He had taken the sign for a need and used it to cover a stay at home. The form of asking was kept and its truth was gone. Leave won by letting someone misunderstand is closer to slipping away than to asking.",
+            "bn": "হারিম জানতে চাইলেন, এটাকে কি তুমি ধোঁকার উপায় বানিয়ে নিলে? বর্ণনায় যোগ করা আছে, কিংবা এর কাছাকাছি কোনো শব্দ। লোকটি মুখে কোনো মিথ্যা বলেনি। প্রয়োজনের জন্য যে ইশারা, সেটা দিয়ে সে ঢেকে দিয়েছে বাড়িতে গিয়ে থেকে যাওয়া। অনুমতি চাওয়ার চেহারাটা ঠিক ছিল, ভেতরের সত্যটা ছিল না। কাউকে ভুল বুঝিয়ে যে অনুমতি আদায় হয়, তা অনুমতি চাওয়ার চেয়ে চুপিসারে সরে পড়ারই বেশি কাছাকাছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Some Affair of Theirs",
+          "bn": "নিজেদের কোনো কাজের জন্য"
+        },
+        "p": [
+          {
+            "en": "Fa'dhan li-man shi'ta minhum: give leave to whom you will of them. At-Tabari explains the affair they ask about as the needs that come up for them, and the answer is placed in the Prophet's ﷺ hands. Al-Qurtubi says he had the choice, to permit if he wished and to refuse if he wished, and al-Baghawi says the same. To ask, then, is to accept that the answer may be no.",
+            "bn": "ফা'যান লিমান শি'তা মিনহুম: তাদের মধ্যে যাকে চান অনুমতি দিন। যে কাজের জন্য তারা অনুমতি চায়, তাবারীর ব্যাখ্যায় তা হলো তাদের সামনে এসে পড়া নানা প্রয়োজন। আর উত্তরটা রাখা হয়েছে নবী ﷺ-এর হাতে। কুরতুবী বলেন, সিদ্ধান্ত ছিল তাঁর: চাইলে অনুমতি দেবেন, চাইলে মানা করবেন। বাগাভীও একই কথা বলেন। কাজেই অনুমতি চাওয়া মানে এটাও মেনে নেওয়া যে উত্তর 'না' হতে পারে।"
+          },
+          {
+            "en": "As-Sa'di finds two conditions in the wording. The request must be for a real affair or occupation; whoever asks without an excuse is not given leave. And the person asked must will it, as the common good calls for, without harm to himself. So even a person with a genuine excuse may be kept, if his staying brings a benefit through his judgement, his courage or the like. Sometimes the answer is no because you are needed.",
+            "bn": "সা'দী এ কথার মধ্যে দুটি শর্ত পান। এক, অনুমতি চাইতে হবে সত্যিকারের কোনো কাজ বা ব্যস্ততার জন্য। ওজর ছাড়া যে চায়, তাকে অনুমতি দেওয়া হয় না। দুই, যাঁর কাছে চাওয়া হলো তিনি তা চাইবেন, সবার কল্যাণও তা-ই দাবি করবে, আর অনুমতিদাতার কোনো ক্ষতি হবে না। তাই সত্যিকারের ওজর থাকলেও কাউকে রেখে দেওয়া যেতে পারে, যদি তার মতামত, সাহস বা এমন কিছু দিয়ে থেকে যাওয়াটা উপকারে আসে। কখনো কখনো উত্তর 'না' হয়, কারণ আপনাকে দরকার।"
+          },
+          {
+            "en": "Al-Qurtubi also records Qatadah's view that this permission was abrogated by 9:43; the opposite order is reported from him too, and the reflection on 9:45 sets out both sides. That passage concerns people who asked to stay behind from an expedition. The people here have already come, and they ask because their place in the gathering is not theirs alone to give up.",
+            "bn": "কুরতুবী কাতাদার একটি মতও আনেন, এই অনুমতি ৯:৪৩ দিয়ে রহিত হয়েছে। তাঁর থেকে উল্টো ক্রমের বর্ণনাও আছে। ৯:৪৫ আয়াতের আলোচনায় দুই দিকই তুলে ধরা হয়েছে। সেখানে কথা হচ্ছে এমন লোকদের নিয়ে, যারা অভিযানে না গিয়ে পেছনে থেকে যাওয়ার অনুমতি চেয়েছিল। এখানকার মানুষেরা কিন্তু আগেই এসে গেছে। তারা অনুমতি চায়, কারণ জমায়েতে তাদের জায়গাটা ছেড়ে দেওয়ার সিদ্ধান্ত তাদের একার নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forgiveness for the Excused",
+          "bn": "ওজর আছে, তবু ইস্তিগফার"
+        },
+        "p": [
+          {
+            "en": "Then comes an unexpected command: and ask Allah's forgiveness for them. They had a need, they asked, they were given leave. Why forgiveness? Al-Qurtubi says it is for their leaving the gathering, if you know that they have an excuse. As-Sa'di says it is because such a person may have fallen short in the asking. At-Tabari reads it more widely: pray that Allah graciously pardon them the consequences of what lies between Him and them.",
+            "bn": "এরপর আসে এমন এক আদেশ, যা হয়তো কেউ আশা করবে না: আর তাদের জন্য আল্লাহর কাছে মাফ চান। তাদের প্রয়োজন ছিল, তারা চেয়েছে, অনুমতিও পেয়েছে। তাহলে মাফ চাওয়া কেন? কুরতুবী বলেন, জমায়েত ছেড়ে যাওয়ার জন্য, যদি আপনি জানেন যে তাদের ওজর আছে। সা'দী বলেন, কারণ অনুমতি চাওয়ার মধ্যেই হয়তো কোনো কমতি থেকে গেছে। তাবারীর অর্থ আরও ব্যাপক: দুআ করুন, আল্লাহ যেন নিজ অনুগ্রহে তাঁর ও তাদের মধ্যকার বিষয়গুলোর দায় মাফ করে দেন।"
+          },
+          {
+            "en": "This is a mercy and not a charge. The verse has just called such people believers, and now it has the Prophet ﷺ pray for them as they go. Its closing names say the same: Allah is Forgiving, Merciful. As-Sa'di hears the mercy in the rule itself, since Allah forgives them their sins and has mercy on them by allowing them to ask leave when they have an excuse.",
+            "bn": "এ হলো রহমত, অভিযোগ নয়। আয়াত একটু আগেই এমন মানুষদের মুমিন বলেছে, আর এখন তাদের যাওয়ার সময় নবী ﷺ-কে বলছে তাদের জন্য দুআ করতে। শেষের দুটি নামও সে কথাই বলে: আল্লাহ ক্ষমাশীল, পরম দয়ালু। সা'দী খোদ নিয়মটার মধ্যেই রহমত দেখেন। আল্লাহ তাদের গুনাহ মাফ করেন, আর ওজর থাকলে অনুমতি চাওয়ার সুযোগ দিয়ে তাদের উপর দয়া করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When We Get Up to Go",
+          "bn": "আমরা যখন উঠে যাই"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir opens his comment by calling this an adab, a courtesy to which Allah guided His believing servants, and says they were commanded not to leave the Messenger ﷺ until they had asked his leave and consulted him. As-Sa'di hears praise in it: Allah commends them for doing this and for their good manners with His Messenger. And in one of the explanations al-Qurtubi relays, a person who goes with permission has the bad suspicion lifted from him. The asking takes a moment. It honours the one who called the gathering, and it leaves nobody to guess why a place is empty.",
+            "bn": "ইবন কাসীর আলোচনা শুরুই করেন একে আদব বলে: এ এমন এক শিষ্টাচার, যার দিকে আল্লাহ তাঁর মুমিন বান্দাদের পথ দেখিয়েছেন। তিনি বলেন, তাদের আদেশ দেওয়া হয়েছে, রসূল ﷺ-এর অনুমতি নেওয়া ও তাঁর সঙ্গে পরামর্শ করার আগে তারা যেন চলে না যায়। সা'দী এতে প্রশংসা শুনতে পান: আল্লাহ তাদের এই কাজের আর তাঁর রসূলের সঙ্গে তাদের আদবের প্রশংসা করেছেন। আর কুরতুবীর আনা একটি ব্যাখ্যায় আছে, যে অনুমতি নিয়ে যায়, তার উপর থেকে খারাপ ধারণা সরে যায়। জিজ্ঞেস করতে লাগে এক মুহূর্ত। তাতে যিনি সবাইকে ডেকেছেন তাঁর সম্মান থাকে, আর জায়গাটা খালি কেন, তা নিয়ে কাউকে অনুমান করতে হয় না।"
+          },
+          {
+            "en": "Ibn Kathir closes his comment with a hadith on leaving well. It is general and was not said about this verse. Abu Dawud (5208) has it from Abu Hurayra (RA), and his entry shows no grading; at-Tirmidhi (2706) records it in a slightly longer wording and calls it hasan. Its gist is simple: greet with salam when you join a gathering, and greet again when you rise to leave, because the first greeting has no greater claim than the last. So the way out has its own salam, just as this verse gave it its own asking.",
+            "bn": "ইবন কাসীর আলোচনা শেষ করেন সুন্দরভাবে বিদায় নেওয়ার একটি হাদীস দিয়ে। হাদীসটি সাধারণ, এ আয়াত প্রসঙ্গে বলা নয়। আবু দাউদ (৫২০৮) এটি আনেন আবু হুরায়রা (রাঃ) থেকে, তাঁর বর্ণনার সঙ্গে কোনো মান উল্লেখ নেই। তিরমিযী (২৭০৬) একটু দীর্ঘ শব্দে এটি বর্ণনা করে হাসান বলেছেন। মূল কথাটা সহজ: মজলিসে এসে সালাম দিন, উঠে যাওয়ার সময়ও সালাম দিন, কারণ প্রথম সালামের দাবি শেষেরটির চেয়ে বেশি নয়। তাই বেরোনোর পথেরও নিজের সালাম আছে, যেমন এ আয়াত তাকে দিয়েছে নিজের অনুমতি চাওয়া।"
+          },
+          {
+            "en": "Most of us take care over arriving: the salam, the seat, the apology for being late. This hadith asks for the same care at the end, and the verse asks for more when the work is shared. Tell whoever is responsible, give the true reason, accept the answer, and go with a salam. And if you are the one being asked, let people go kindly where you can, and pray for them.",
+            "bn": "আসার বেলায় আমরা বেশির ভাগ মানুষই যত্নবান: সালাম দিই, জায়গা দেখে বসি, দেরি হলে মাফ চাই। হাদীসটি চায় শেষেও একই যত্ন। আর কাজটা যখন সবার, আয়াত চায় আরও একটু বেশি। দায়িত্বে যিনি আছেন তাঁকে জানান, সত্যি কারণটা বলুন, উত্তর মেনে নিন, তারপর সালাম দিয়ে উঠুন। আর আপনার কাছেই যদি কেউ অনুমতি চায়, সম্ভব হলে হাসিমুখে যেতে দিন, আর তার জন্য দুআ করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "24:63": {
     "sections": [
       {
