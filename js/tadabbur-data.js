@@ -61553,6 +61553,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let every new blessing bring out thanks and one wrong given up; fear for yourself the ease that passes without either, and never use it to judge someone else.",
     "lessonBn": "প্রতিটি নতুন নিয়ামত যেন আপনার মুখে শোকর আনে আর একটা অন্যায় ছাড়ায়। এর কোনোটাই না আনলে সেই আরাম নিয়ে নিজের জন্য ভয় করুন, আর তা দিয়ে কখনো অন্যের বিচার করবেন না।"
+  },
+  "8:17": {
+    "reflectionEn": "You did not kill them; Allah did. You did not throw when you threw; Allah threw. Twice the verse takes a deed that people had really done and hands it back to its Giver. It does not call the deed nothing: 'when you threw' stays in the sentence. An arm moved and a handful left a hand, but where it landed was never the arm's doing. These words were said of a battle under the Prophet's ﷺ own command, and no one may borrow them for harm of his own. What they leave me is smaller and closer. When something good comes through me, a task finished or a person helped, how do I tell the story afterwards? And whose name comes first in it?",
+    "reflectionBn": "তোমরা তাদের হত্যা করনি, করেছেন আল্লাহ। যখন ছুঁড়েছিলে, তুমি ছোঁড়নি, ছুঁড়েছেন আল্লাহ। মানুষ সত্যিই যে কাজ করেছে, আয়াতটি দুবার তা তুলে নিয়ে আসল দাতার হাতে ফিরিয়ে দেয়। কাজটাকে মিথ্যা বলে না, কারণ 'যখন ছুঁড়েছিলে' কথাটা বাক্যেই রয়ে গেছে। হাত নড়েছিল, মুঠো থেকে ধুলোও বেরিয়েছিল। কিন্তু তা কোথায় গিয়ে লাগবে, সেটা কখনোই হাতের কাজ ছিল না। কথাগুলো বলা হয়েছে নবী ﷺ-এর নিজের হুকুমে হওয়া এক যুদ্ধ নিয়ে। নিজের করা ক্ষতি ঢাকতে এ কথা ধার নেওয়ার অধিকার কারও নেই। আমার জন্য যা থাকে, তা আরও ছোট, আরও কাছের। আমার হাত দিয়ে ভালো কিছু হলে, কোনো কাজ শেষ হলে বা কারও উপকার হলে, পরে গল্পটা আমি কীভাবে বলি? সেই গল্পে কার নাম আগে আসে?",
+    "pointsEn": [
+      "What good thing have I told people about lately, and did Allah's name come into the story before mine?",
+      "Which result am I proud of that really hung on things I never controlled?",
+      "Where have I held back my small part because I could not see how it would ever reach far enough?",
+      "When something goes well, do I take it as proof of my worth, or as a favour that is also testing me?",
+      "What do I say about my own part when I think no one who matters is listening?"
+    ],
+    "pointsBn": [
+      "ইদানীং নিজের কোন ভালো কাজের কথা মানুষকে বলেছি? সেই গল্পে আমার নামের আগে কি আল্লাহর নাম এসেছিল?",
+      "কোন সাফল্য নিয়ে আমি গর্ব করি, অথচ তা আসলে নির্ভর করেছিল এমন সব জিনিসের উপর যা কখনো আমার হাতে ছিল না?",
+      "আমার ছোট্ট চেষ্টা কত দূর আর পৌঁছাবে, এই ভেবে কোথায় আমি নিজের কাজটুকুও করিনি?",
+      "কোনো কিছু ভালো হলে আমি কি তাকে নিজের যোগ্যতার প্রমাণ ধরি, নাকি এমন নিয়ামত, যা দিয়ে আমার পরীক্ষাও চলছে?",
+      "গুরুত্বপূর্ণ কেউ শুনছে না মনে হলে নিজের অবদান নিয়ে আমি কী বলি?"
+    ],
+    "lessonEn": "Do your part with a whole hand, then name the Giver before the doer: the throw was yours, but how far it reached was His.",
+    "lessonBn": "নিজের কাজটুকু পুরো মন দিয়ে করুন, তারপর নিজের নামের আগে দাতার নাম নিন। ছোঁড়া আপনার, কিন্তু কত দূর পৌঁছাল তা তাঁর দান।"
   }
 };
 

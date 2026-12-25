@@ -1219,6 +1219,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "What Was Said on the Way",
+          "bn": "ফেরার পথের কথাবার্তা"
+        },
+        "p": [
+          {
+            "en": "8:15 told the believers to stand firm when an army closes in, and 8:16 set out the exceptions. Now the battle is behind them. Fa-lam taqtuluhum wa-lakinna llaha qatalahum: you did not kill them, but Allah killed them. At-Tabari names the people addressed, the believers who were at Badr with the Messenger of Allah ﷺ and fought the disbelievers of Quraysh beside him. Mujahid, in his report, ties the words to something being said at the time: this Companion was saying 'I killed', and that Companion 'I killed'.",
+            "bn": "৮:১৫ মুমিনদের বলেছিল, বাহিনী এগিয়ে এলে অটল থাকো। ৮:১৬ জানিয়েছিল এর ব্যতিক্রমগুলো। এখন যুদ্ধ শেষ। ফালাম তাকতুলূহুম ওয়ালাকিন্নাল্লাহা কাতালাহুম: তোমরা তাদের হত্যা করনি, বরং আল্লাহই তাদের হত্যা করেছেন। কাদের বলা হচ্ছে, তাবারী তা জানিয়ে দেন: যে মুমিনরা রাসূলুল্লাহ ﷺ-এর সঙ্গে বদরে ছিলেন আর তাঁর পাশে দাঁড়িয়ে কুরাইশের কাফিরদের সঙ্গে লড়েছিলেন। তাঁর আনা বর্ণনায় মুজাহিদ আয়াতটিকে তখনকার কিছু কথার সঙ্গে জুড়ে দেন। এক সাহাবী বলছিলেন, 'আমি হত্যা করেছি', আরেকজনও বলছিলেন, 'আমি হত্যা করেছি'।"
+          },
+          {
+            "en": "Al-Baghawi gives this from Mujahid as the occasion of the verse, and places the talk on the way back from the fighting. Al-Qurtubi relays it without naming a source and adds that some boasting came of it. None of them grades the report. Ma'arif al-Qur'an draws the lesson: the Companions were being taught not to grow proud over their effort. It counts this instruction as worth more to them than the victory, because it turned their minds from the means to the One who provides them, and saved them from the pride that intoxicates the victorious.",
+            "bn": "বাগাভী মুজাহিদের এ কথাকেই আয়াত নাযিলের কারণ হিসেবে আনেন, আর জানান কথাগুলো হচ্ছিল যুদ্ধ থেকে ফেরার সময়। কুরতুবী কারও নাম না নিয়ে একই বর্ণনা আনেন, সঙ্গে যোগ করেন যে তা থেকে কিছুটা গর্ব করাও শুরু হয়েছিল। বর্ণনাটির মান তাঁরা কেউ বলেননি। মাআরিফুল কুরআন শিক্ষাটা তুলে ধরে: সাহাবীদের শেখানো হচ্ছিল, নিজেদের চেষ্টা নিয়ে যেন অহংকার না আসে। তাঁদের কাছে এ শিক্ষার দাম বিজয়ের চেয়েও বেশি। কারণ তা মনকে উপায়-উপকরণ থেকে সরিয়ে উপকরণের মালিকের দিকে নিয়ে গেছে, আর বাঁচিয়েছে সেই অহংকার থেকে যা বিজয়ীদের মাতাল করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Denial Denies",
+          "bn": "কোন কথাটা নাকচ হলো"
+        },
+        "p": [
+          {
+            "en": "The believers had fought, and no commentator read here says otherwise. So what is being denied? At-Tabari answers that Allah ascribed the killing to Himself because He brought it about, and because the believers fought by His command. Others speak of strength. As-Sa'di: you did not kill them by your own power and might, but Allah killed them, in that He helped you to it. Al-Baghawi says it was by His support and His strengthening of them. Al-Qurtubi adds two views: Allah drove the enemy towards them until they were within reach, or He killed them through the angels, whose part is told at 8:12.",
+            "bn": "মুমিনরা যে লড়েছিলেন, এখানে পড়া কোনো তাফসীরই তা অস্বীকার করে না। তাহলে নাকচ হচ্ছে কী? তাবারীর জবাব: আল্লাহ হত্যাকে নিজের কাজ বলেছেন, কারণ তিনিই তা ঘটিয়েছেন, আর মুমিনরা লড়েছেন তাঁরই হুকুমে। অন্যরা বলেন শক্তির কথা। সা'দীর ভাষায়, তোমরা নিজেদের শক্তি-সামর্থ্যে তাদের হত্যা করনি, আল্লাহই করেছেন, কারণ তিনি তোমাদের এতে সাহায্য করেছেন। বাগাভী বলেন, তা হয়েছে তাঁর সাহায্যে, আর তিনি তাদের শক্তি জুগিয়েছেন বলে। কুরতুবী আরও দুটি মত আনেন। আল্লাহ শত্রুকে তাদের দিকে ঠেলে এনে একেবারে নাগালে পৌঁছে দিয়েছেন। অথবা তিনি তাদের হত্যা করেছেন ফেরেশতাদের দিয়ে, যাদের কথা ৮:১২-এর আলোচনায় আছে।"
+          },
+          {
+            "en": "Ibn Kathir sets other verses beside it. 3:123 says that Allah helped the believers at Badr when they were weak. 9:25 shows the reverse at Hunayn, where their great number pleased them and availed them nothing. 2:249 gives the rule in the words of Talut's companions: how often a small company has overcome a large company by Allah's leave. Victory, he concludes, does not come from numbers or from armour. It comes from Allah.",
+            "bn": "ইবন কাসীর এ আয়াতের পাশে আরও কয়েকটি আয়াত রাখেন। ৩:১২৩ বলে, বদরে মুমিনরা যখন দুর্বল, আল্লাহ তখন তাদের সাহায্য করেছেন। ৯:২৫ দেখায় হুনাইনের উল্টো ছবি: সেখানে নিজেদের বিপুল সংখ্যা দেখে তারা খুশি হয়েছিল, অথচ তা কোনো কাজে আসেনি। আর ২:২৪৯-এ তালূতের সঙ্গীদের মুখে আছে মূল কথাটা: কত ছোট দল আল্লাহর হুকুমে কত বড় দলকে হারিয়ে দিয়েছে! শেষে তিনি বলেন, বিজয় সংখ্যা থেকে আসে না, বর্ম থেকেও না। বিজয় আসে আল্লাহর কাছ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "You Threw, and You Did Not",
+          "bn": "ছুঁড়েছিলে, আবার ছোঁড়নি"
+        },
+        "p": [
+          {
+            "en": "The second clause turns from the fighters to the Prophet ﷺ alone, and its wording is stranger. Wa-ma ramayta idh ramayta: you did not throw when you threw. The first clause only denied. This one denies and affirms the same act within four Arabic words, and then the verb comes a third time, wa-lakinna llaha rama, but Allah threw. His hand really did throw something, and something about that throw was not his.",
+            "bn": "দ্বিতীয় বাক্যটি যোদ্ধাদের ছেড়ে শুধু নবী ﷺ-এর দিকে ফেরে, আর এর গড়ন আরও আশ্চর্য। ওয়ামা রামাইতা ইয রামাইতা: তুমি ছোঁড়নি, যখন তুমি ছুঁড়েছিলে। প্রথম বাক্যে ছিল শুধু 'না'। এখানে চারটি আরবি শব্দের ভেতরে একই কাজ নিয়ে 'না' আর 'হ্যাঁ' দুটোই আছে। তারপর ক্রিয়াটি তৃতীয়বার আসে, ওয়ালাকিন্নাল্লাহা রামা: বরং আল্লাহই ছুঁড়েছেন। তাঁর হাত সত্যিই কিছু ছুঁড়েছিল, আবার সেই ছোঁড়ার মধ্যে এমন কিছু ছিল যা তাঁর নয়।"
+          },
+          {
+            "en": "At-Tabari draws the line most exactly. It was one act: from the Messenger of Allah ﷺ came the tossing and the letting go, and from Allah the causing of it, the aiming of it, and its arrival at those it struck. The Muyassar says Allah carried the throw to the idolaters' faces. As-Sa'di words it as an address to the Prophet ﷺ: it was not by your strength that the dust reached their eyes; We brought it there by Our strength and power.",
+            "bn": "সীমারেখাটা সবচেয়ে সূক্ষ্মভাবে টানেন তাবারী। কাজ একটিই। রাসূলুল্লাহ ﷺ-এর দিক থেকে ছিল হাত থেকে ছুঁড়ে দেওয়া। আর আল্লাহর দিক থেকে ছিল তা ঘটানো, নিশানা ঠিক রাখা, আর যাদের গায়ে লাগার কথা তাদের কাছে পৌঁছে দেওয়া। মুয়াসসার বলে, আল্লাহই সেই নিক্ষেপ মুশরিকদের মুখ পর্যন্ত পৌঁছে দিয়েছেন। সা'দী কথাটা সাজান নবী ﷺ-কে সম্বোধন করে: ধুলো তাদের চোখে তোমার শক্তিতে পৌঁছায়নি, আমিই আমার শক্তি ও ক্ষমতায় তা পৌঁছে দিয়েছি।"
+          },
+          {
+            "en": "Al-Qurtubi collects more. Tha'lab takes the thing not thrown to be fear: you did not throw terror into their hearts when you threw the pebbles. Muhammad ibn Yazid says: not by your own strength did you throw, but by Allah's. Abu 'Ubayda is cited for an expression of the Arabs, 'Allah threw for you', meaning He helped you and gave you the upper hand. Some commentators go on from here to people's deeds in general. This article stays with what the verse keeps together: the act, and the One who gave it its reach.",
+            "bn": "কুরতুবী আরও কয়েকটি ব্যাখ্যা জড়ো করেন। সা'লাবের মতে যা ছোঁড়া হয়নি তা হলো ভয়: কাঁকর যখন ছুঁড়েছিলে, তাদের অন্তরে আতঙ্ক তুমি ছুঁড়ে দাওনি। মুহাম্মাদ ইবন ইয়াযীদ বলেন, তুমি নিজের শক্তিতে ছোঁড়নি, ছুঁড়েছ আল্লাহর শক্তিতে। আবু উবাইদার সূত্রে আসে আরবদের একটি বাগধারা, 'আল্লাহ তোমার হয়ে ছুঁড়েছেন', মানে তিনি তোমাকে সাহায্য করেছেন, জিতিয়ে দিয়েছেন। কোনো কোনো তাফসীরকার এখান থেকে মানুষের সব কাজের আলোচনায় চলে যান। এ লেখা থাকছে আয়াত যে দুটি কথা একসঙ্গে ধরে রেখেছে সেখানেই: কাজটি, আর যিনি কাজটিকে গন্তব্যে পৌঁছে দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Throws, One Verdict",
+          "bn": "চার নিক্ষেপ, এক রায়"
+        },
+        "p": [
+          {
+            "en": "Which throw is meant? Al-Qurtubi lists four answers. The first is the pebbles thrown at Hunayn, related from Malik. The second is the spear the Prophet ﷺ threw at Ubayy ibn Khalaf at Uhud, from Ibn al-Musayyab; al-Qurtubi calls this weak, because the verse came down straight after Badr. The third is an arrow at Khaybar that flew until it struck Ibn Abi l-Huqayq on his bed. He rejects that too, since Khaybar came long after Uhud, and says the sound account of that death is different.",
+            "bn": "কোন নিক্ষেপের কথা এখানে? কুরতুবী চারটি উত্তর তুলে ধরেন। প্রথমটি হুনাইনে ছোঁড়া কাঁকর, এ মত এসেছে মালিক থেকে। দ্বিতীয়টি উহুদে উবাই ইবন খালাফের দিকে নবী ﷺ-এর ছোঁড়া বর্শা, এসেছে ইবনুল মুসাইয়িব থেকে। কুরতুবী একে দুর্বল বলেন, কারণ আয়াতটি নাযিল হয়েছে বদরের ঠিক পরেই। তৃতীয়টি খাইবারের এক তীর, যা উড়ে গিয়ে নিজের বিছানায় থাকা ইবন আবিল হুকাইকের গায়ে লাগে। এটিও তিনি মানেন না, কারণ খাইবার উহুদেরও অনেক পরের ঘটনা। তিনি আরও বলেন, ওই মৃত্যুর সহীহ বিবরণ অন্যরকম।"
+          },
+          {
+            "en": "The fourth is Badr, and he calls it the soundest, because the surah belongs to Badr. Ibn Kathir holds the same, and says it is related from 'Urwa ibn az-Zubayr, Mujahid, 'Ikrima, Qatada and other leading scholars, though the Prophet ﷺ did the like at Hunayn as well. The views about Uhud and Khaybar he finds very strange. Yet he looks for a fair reading: perhaps those who held them meant that the verse covers such throws by its general wording, not that it was revealed about them.",
+            "bn": "চতুর্থটি বদর। কুরতুবীর কাছে এটিই সবচেয়ে সহীহ, কারণ সূরাটিই বদরের। ইবন কাসীরও এ মতে। তিনি জানান, উরওয়া ইবনুয যুবাইর, মুজাহিদ, ইকরিমা, কাতাদা ও আরও অনেক ইমাম থেকে এ কথা বর্ণিত, যদিও হুনাইনেও নবী ﷺ একই কাজ করেছিলেন। উহুদ আর খাইবারের মত দুটি তাঁর কাছে খুবই অদ্ভুত। তবু তিনি সেগুলোর একটা ভালো অর্থ খোঁজেন। হয়তো যাঁরা এ কথা বলেছেন তাঁরা বোঝাতে চেয়েছেন, আয়াতের ব্যাপক শব্দ এমন নিক্ষেপকেও শামিল করে, আয়াতটি তা নিয়েই নাযিল হয়েছে এমন নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Fistful Against an Army",
+          "bn": "এক বাহিনীর সামনে এক মুঠো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gathers the reports on Badr, and they agree on the event more than on its details. Through 'Ali ibn Abi Talha, Ibn 'Abbas (RA) has the Prophet ﷺ take a handful of dust, at the word of Jibril (AS), and throw it in the enemy's faces. Qatada speaks of three stones; Ibn Zayd of three pebbles, to the right, the left and the middle of the army. As-Suddi has 'Ali (RA) hand him pebbles with dust on them. At-Tabari gives the chains and no verdict, so these stand here as reports. The prayer that came before belongs to 8:9.",
+            "bn": "বদরের বর্ণনাগুলো তাবারী এক জায়গায় জড়ো করেন। মূল ঘটনায় সেগুলো যতটা মেলে, খুঁটিনাটিতে ততটা নয়। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন, জিবরীল (আঃ)-এর কথায় নবী ﷺ এক মুঠো ধুলো নিয়ে শত্রুর মুখের দিকে ছুঁড়ে দেন। কাতাদা বলেন তিনটি পাথরের কথা। ইবন যায়দ বলেন তিনটি কাঁকর: একটি বাহিনীর ডানে, একটি বাঁয়ে, একটি মাঝখানে। সুদ্দীর বর্ণনায় আলী (রাঃ) তাঁর হাতে ধুলোমাখা কাঁকর তুলে দেন। তাবারী সনদ দিয়েছেন, কিন্তু কোনো রায় দেননি। তাই এখানেও এগুলো থাকছে বর্ণনা হিসেবেই। এর আগের দোয়ার কথা আছে ৮:৯-এর আলোচনায়।"
+          },
+          {
+            "en": "What the reports share is a disproportion, and al-Baghawi rests the verse on it. It is in no human being's capacity, he says, to throw a handful of pebbles at the faces of an army so that not an eye among them is left without some of it. Ma'arif al-Qur'an says likewise that such a result was not the direct effect of the throwing but the perfect power of Allah. The hand did what a hand can do. The rest was given.",
+            "bn": "সব বর্ণনায় একটা জিনিস এক: এইটুকু মুঠো, আর সামনে গোটা এক বাহিনী। বাগাভী আয়াতের অর্থ দাঁড় করান ঠিক এর উপর। তিনি বলেন, কোনো মানুষের সাধ্য নেই এক মুঠো কাঁকর একটা বাহিনীর মুখের দিকে এমনভাবে ছোঁড়ার, যাতে একটা চোখও বাদ না পড়ে। মাআরিফুল কুরআনও বলে, এমন ফল সরাসরি ছোঁড়া থেকে আসেনি, এসেছে আল্লাহর পূর্ণ কুদরত থেকে। হাত যা পারে, হাত তা করেছে। বাকিটা ছিল দান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Throw Was a Beginning",
+          "bn": "ছোঁড়া ছিল শুধু শুরু"
+        },
+        "p": [
+          {
+            "en": "What did the handful do when it landed? Ibn Ishaq, in at-Tabari's report, says it was not the throw by itself: there was the help Allah had placed in it for the Prophet ﷺ, and what He cast through it into the enemy's hearts when He defeated them. As-Sa'di describes what followed. The dust reached faces, mouths and eyes, and then the enemy's edge was broken, their strength flagged, and weakness showed among them. Al-Baghawi records another reading, without naming who held it: you did not make it reach them when you threw; Allah made it reach.",
+            "bn": "মুঠোটা গিয়ে লাগার পর কী হলো? তাবারীর আনা বর্ণনায় ইবন ইসহাক বলেন, শুধু ছোঁড়াতেই তা হয়নি। আল্লাহ ওই নিক্ষেপে নবী ﷺ-এর জন্য সাহায্য রেখেছিলেন, আর শত্রুদের পরাজিত করার সময় এরই মধ্য দিয়ে তাদের অন্তরে যা ঢালার তা ঢেলে দিয়েছিলেন। এরপর কী ঘটল, তা জানান সা'দী। ধুলো পৌঁছাল তাদের চেহারায়, মুখে আর চোখে। তারপর তাদের ধার ভেঙে গেল, হাতের জোর কমে এল, দুর্বলতা প্রকাশ পেল। বাগাভী আরেকটি ব্যাখ্যা আনেন, কার কথা তা না জানিয়ে: যখন ছুঁড়েছিলে, তুমি তা পৌঁছে দাওনি, পৌঁছে দিয়েছেন আল্লাহ।"
+          },
+          {
+            "en": "Ibn Kathir keeps another detail. In his telling, which comes without a chain, the Prophet ﷺ then ordered the Companions to press the charge in earnest behind the handful, and they did. The gift came first and their effort followed it; it did not take the place of their effort. That sits well with the verse, which denies that the victory was the work of their own strength and never says they stood idle. They still had to go forward, and they still could not call the outcome theirs.",
+            "bn": "ইবন কাসীর আরেকটি কথা ধরে রাখেন। তাঁর বিবরণে, যেখানে কোনো সনদ দেওয়া নেই, নবী ﷺ এরপর সাহাবীদের হুকুম দিলেন সেই মুঠোর পেছনে পূর্ণ উদ্যমে এগিয়ে যেতে, আর তাঁরা তা-ই করলেন। দান এসেছে আগে, তাঁদের চেষ্টা এসেছে তার পরে। দান চেষ্টার জায়গা নিয়ে নেয়নি। আয়াতের সঙ্গেও এটা মেলে। আয়াত বলে, বিজয় তাঁদের নিজেদের শক্তির ফল নয়, কিন্তু কোথাও বলে না যে তাঁরা হাত গুটিয়ে বসে ছিলেন। তাঁদের এগোতে হয়েছিল, তবু ফলটাকে নিজেদের বলার উপায় ছিল না।"
+          },
+          {
+            "en": "Sahih Muslim 1777 tells of a handful like it on another day, at Hunayn, and names no verse. Salama (RA) relates that the Prophet ﷺ took a handful of dust from the ground and turned with it to the faces of the enemy, and that Allah filled the eyes of them all from it. That day was not Badr, and the hadith does not tie itself to 8:17. Even so, Salama tells it in the verse's two halves: the Prophet ﷺ takes the handful, and Allah fills the eyes.",
+            "bn": "সহীহ মুসলিম ১৭৭৭-এ এমন এক মুঠোর কথা আছে, তবে তা আরেক দিনের, হুনাইনের। সেখানে কোনো আয়াতের উল্লেখ নেই। সালামা (রাঃ) বলেন, নবী ﷺ মাটি থেকে এক মুঠো ধুলো নিয়ে শত্রুদের মুখের দিকে ফিরলেন, আর আল্লাহ তা দিয়ে তাদের প্রত্যেকের দুই চোখ ভরে দিলেন। দিনটি বদরের নয়, আর হাদীসটি নিজেকে ৮:১৭-এর সঙ্গে জোড়ে না। তবু সালামার কথাতেও আয়াতের সেই দুই দিক: মুঠো নেন নবী ﷺ, চোখ ভরে দেন আল্লাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Bala' That Is Good",
+          "bn": "যে বালা আসলে সুন্দর"
+        },
+        "p": [
+          {
+            "en": "Then comes the purpose: wa-li-yubliya l-mu'minina minhu bala'an hasana. At-Tabari reads it as favour: so that He may bless the believers with victory over their enemies, with spoils, and with the reward written for their striving. The good bala', he says, is the good and beautiful favour. Al-Qurtubi also says the word means favour here, and al-Baghawi has a great favour, in victory and spoils. Ibn Ishaq adds what the favour is for: that they may know His right by it, and thank Him.",
+            "bn": "এরপর আসে উদ্দেশ্যের কথা: ওয়া লিইউবলিয়াল মু'মিনীনা মিনহু বালাআন হাসানা। তাবারী একে পড়েন নিয়ামত হিসেবে: যাতে তিনি মুমিনদের শত্রুর উপর বিজয় দেন, গনীমত দেন, আর তাদের জিহাদের সওয়াব লিখে দেন। তাঁর কথায়, 'সুন্দর বালা' মানে সুন্দর নিয়ামত। কুরতুবীও বলেন, এখানে শব্দটির অর্থ নিয়ামত। বাগাভীর ব্যাখ্যায় তা বিজয় আর গনীমতের বিরাট নিয়ামত। নিয়ামতটা কিসের জন্য, ইবন ইসহাক তা-ও বলে দেন: যাতে তারা এর মধ্য দিয়ে আল্লাহর হক চিনতে পারে, আর তাঁর শোকর করে।"
+          },
+          {
+            "en": "Others keep the word's sense of a test. Ma'arif al-Qur'an explains that Allah tests at times by hardship and at times by comfort, and that this is the second kind: victory is given to see who takes it as His favour and who takes it as his own excellence. As-Sa'di says Allah could have given the believers victory with no fighting at all, but willed to test them and raise them to the highest ranks. The Muyassar joins the two readings, a test and a favour made known. 44:33 uses the same word, and 21:35 and 7:168 speak of testing by good as well as ill.",
+            "bn": "অন্যরা শব্দটির পরীক্ষা অর্থই ধরে রাখেন। মাআরিফুল কুরআন বোঝায়, আল্লাহ কখনো পরীক্ষা করেন কষ্ট দিয়ে, কখনো আরাম দিয়ে। এখানে দ্বিতীয়টি। বিজয় দেওয়া হয়েছে এটা দেখতে যে, কে তাকে আল্লাহর দান মনে করে আর কে মনে করে নিজের কৃতিত্ব। সা'দী বলেন, কোনো লড়াই ছাড়াই আল্লাহ মুমিনদের বিজয় দিতে পারতেন। কিন্তু তিনি চেয়েছেন তাদের পরীক্ষা করতে, আর সবচেয়ে উঁচু মর্যাদায় তুলতে। মুয়াসসার দুটি অর্থকেই মেলায়: পরীক্ষাও, আবার নিয়ামত চিনিয়ে দেওয়াও। ৪৪:৩৩-এ একই শব্দ আছে। আর ২১:৩৫ ও ৭:১৬৮ বলে, পরীক্ষা মন্দ দিয়ে যেমন হয়, ভালো দিয়েও হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Heard the Telling Too",
+          "bn": "গল্পগুলোও তিনি শুনেছেন"
+        },
+        "p": [
+          {
+            "en": "The verse closes on two names: Allah is Hearing, Knowing. At-Tabari applies the first to the Prophet's ﷺ prayer for help, and also to what the believers say and what all creation says. Al-Baghawi: He hears your supplication and knows your intentions. As-Sa'di: He hears what a servant hides and what he declares, and knows the good intentions in his heart and their opposite. If Mujahid's report gives the setting, the names fit it closely. The 'I killed' of the road was heard as surely as the prayer before the battle, and what lay under each was known.",
+            "bn": "আয়াত শেষ হয় দুটি নামে: আল্লাহ সব শোনেন, সব জানেন। তাবারীর মতে তিনি শোনেন নবী ﷺ-এর সাহায্য চাওয়ার দোয়া, শোনেন মুমিনদের কথা, শোনেন সমস্ত সৃষ্টির কথাও। বাগাভী বলেন, তিনি তোমাদের দোয়া শোনেন আর তোমাদের নিয়ত জানেন। সা'দী বলেন, বান্দা যা গোপন রাখে আর যা প্রকাশ করে, তিনি দুটোই শোনেন। তার অন্তরের ভালো নিয়ত আর তার উল্টোটাও জানেন। মুজাহিদের বর্ণনা যদি এ আয়াতের পটভূমি হয়, তবে নাম দুটি একেবারে জায়গামতো বসেছে। যুদ্ধের আগের দোয়া যেমন তিনি শুনেছেন, ফেরার পথের 'আমি হত্যা করেছি' কথাটাও তেমনি শুনেছেন। কোন কথার নিচে কী ছিল, তা-ও জেনেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Name the Giver Before the Doer",
+          "bn": "আগে দাতার নাম, পরে নিজের"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: a battle under the Prophet's ﷺ own command and a throw from his own hand, spoken of by Allah, who alone can say what He did there. It licenses nothing against any living person or community. No one may harm another and call it Allah's act, or take for himself words said to the Prophet ﷺ. Used that way, the verse would feed the very pride it came to correct.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, কেবল তা-ই বর্ণনা করে: নবী ﷺ-এর নিজের হুকুমে হওয়া এক যুদ্ধ, আর তাঁর নিজের হাতের এক নিক্ষেপ। বলছেন আল্লাহ, আর সেখানে তিনি কী করেছেন তা বলার অধিকার শুধু তাঁরই। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কারও ক্ষতি করে তাকে আল্লাহর কাজ বলার অধিকার কারও নেই। নবী ﷺ-কে বলা কথা নিজের জন্য টেনে নেওয়ার অধিকারও নেই। সেভাবে ব্যবহার করলে, যে অহংকার শোধরাতে আয়াতটি এসেছে, সেটাই আরও বাড়বে।"
+          },
+          {
+            "en": "What does carry over is a way of speaking about good. Ibn Kathir opens his comment by saying that Allah is the One to be praised for whatever good comes from people, since He enabled them and helped them to it. So try the verse on ordinary things: a child taught to read, a debt lifted from someone, a quarrel mended. You did it, and 'when you threw' lets you say so. But how far it reached was given to you. Next time you tell such a story, put the Giver's name before your own, and notice what happens to the rest of it.",
+            "bn": "আমাদের জীবনে যা আসে, তা হলো ভালো কাজের কথা বলার একটা ধরন। ইবন কাসীর আলোচনা শুরুই করেন এ কথা দিয়ে: মানুষের কাছ থেকে যত ভালো কাজ আসে, তার সব প্রশংসা আল্লাহর, কারণ তিনিই তাওফীক দিয়েছেন, তিনিই সাহায্য করেছেন। তাই রোজকার জিনিসে আয়াতটি মিলিয়ে দেখুন। কোনো শিশুকে পড়তে শেখালেন, কারও ঘাড় থেকে ঋণের বোঝা নামালেন, কোনো ঝগড়া মিটিয়ে দিলেন। কাজটা আপনিই করেছেন, 'যখন ছুঁড়েছিলে' কথাটা আপনাকে তা বলতেও দেয়। কিন্তু তা কত দূর পৌঁছাল, সেটা আপনাকে দেওয়া হয়েছে। পরের বার এমন গল্প বলার সময় নিজের নামের আগে দাতার নামটা বলুন। দেখুন, বাকি গল্পটা কেমন বদলে যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "8:19": {
     "sections": [
       {
