@@ -60753,6 +60753,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Pass on what Allah sent down whole, without quietly dropping the part that may displease someone, and leave people's hearts in Allah's hand.",
     "lessonBn": "আল্লাহ যা নাযিল করেছেন তা পুরোটাই পৌঁছে দিন, কারও ভালো না লাগতে পারে ভেবে কোনো অংশ চুপচাপ বাদ দেবেন না, আর মানুষের অন্তর ছেড়ে দিন আল্লাহর হাতে।"
+  },
+  "5:88": {
+    "reflectionEn": "The verse before this one said: do not forbid yourselves the good things. This one says: eat. What Allah provides reaches me by ordinary means, a wage, a market, someone's kitchen, and behind the means is the One who sent it. Two words stand guard over the plate. Lawful: how did this come to me? Good: what is it? Then, with the food still in front of me, the verse says: fear Allah, in whom you believe. That fear does not push the plate away. It keeps me from calling His gifts forbidden, and from helping myself to what He forbade. I can enjoy the meal, sometimes leave what I crave, and know in both whose gift it is.",
+    "reflectionBn": "আগের আয়াত বলেছিল, ভালো জিনিস নিজের জন্য হারাম বানিয়ো না। এ আয়াত বলছে, খাও। আল্লাহর রিযিক আমার কাছে আসে চেনা পথ ধরে: বেতন, বাজার, কারও রান্নাঘর। সেই পথের পেছনে আছেন তিনি, যিনি পাঠিয়েছেন। খাবারের পাতে পাহারা দেয় দুটি শব্দ। হালাল: জিনিসটা আমার কাছে এল কীভাবে? পবিত্র: জিনিসটা আসলে কী? খাবার তখনো সামনে, আয়াত বলে ওঠে: আল্লাহকে ভয় করো, যাঁর উপর তোমরা ঈমান এনেছ। এ ভয় থালা সরিয়ে দেয় না। এ ভয় আমাকে তাঁর দানকে হারাম বলতে দেয় না, আবার তিনি যা হারাম করেছেন সেদিকে হাতও বাড়াতে দেয় না। আমি তৃপ্তি করে খেতে পারি, কখনো মনের আবদার ফিরিয়েও দিতে পারি। দুই অবস্থাতেই মনে থাকে, দানটা কার।",
+    "pointsEn": [
+      "What did I enjoy today without once thinking of the One who sent it?",
+      "Is there anything on my table, or in the money that paid for it, whose road to me I would rather not trace?",
+      "Is there a lawful thing I leave mainly because leaving it makes me feel more religious than others?",
+      "When I crave something, am I the one who decides, or does the craving decide for me?",
+      "What good could the strength from my next meal be spent on?"
+    ],
+    "pointsBn": [
+      "আজ কোন জিনিসটা উপভোগ করেছি, অথচ একবারও মনে পড়েনি কে পাঠিয়েছেন?",
+      "আমার পাতে, বা যে টাকায় খাবারটা কেনা তাতে, এমন কিছু কি আছে যার উৎস খুঁজে দেখতে আমার অস্বস্তি হয়?",
+      "এমন কোনো হালাল জিনিস কি আছে, যা ছেড়ে দিয়ে আমি নিজেকে অন্যদের চেয়ে বেশি দ্বীনদার ভাবি?",
+      "কিছু খেতে মন চাইলে সিদ্ধান্তটা কি আমি নিই, নাকি মনের আবদারই আমার হয়ে সিদ্ধান্ত নেয়?",
+      "পরের বেলার খাবার থেকে যে শক্তি পাব, তা কোন ভালো কাজে লাগাতে পারি?"
+    ],
+    "lessonEn": "Take what is lawful and good as Allah's gift, and let your faith in Him guard the meal: do not forbid what He allowed, and do not allow what He forbade.",
+    "lessonBn": "হালাল ও পবিত্র জিনিস আল্লাহর দান হিসেবে গ্রহণ করুন, আর ঈমানকে খাবারের পাহারাদার বানান: তিনি যা হালাল করেছেন তা হারাম করবেন না, যা হারাম করেছেন তা হালাল করবেন না।"
   }
 };
 

@@ -8523,6 +8523,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:88": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Do Not Comes Eat",
+          "bn": "নিষেধের পরেই খাওয়ার আদেশ"
+        },
+        "p": [
+          {
+            "en": "5:87 told the believers what not to do: do not forbid the good things Allah has made lawful for you. 5:88 supplies the other half and opens with wa-kulu, and eat. At-Tabari hears one continuous address. Allah, he says, is speaking to the same believers whom He had forbidden to declare His good things unlawful, and now He tells them: eat, O believers, of the provision Allah gave you and made lawful for you. The prohibition cleared a space, and the command says what to do in it.",
+            "bn": "৫:৮৭ মুমিনদের একটা কাজে বাধা দিয়েছিল: আল্লাহ যে ভালো জিনিস হালাল করেছেন, তা নিজের জন্য হারাম বানিয়ো না। ৫:৮৮ কথার বাকি অর্ধেকটা বলে, আর শুরু হয় ওয়া কুলূ দিয়ে: আর খাও। তাবারীর কাছে এ একটানা সম্বোধন। তিনি বলেন, যে মুমিনদের আল্লাহ ভালো জিনিস হারাম করতে মানা করলেন, তাঁদেরই এবার বলছেন: হে মুমিনগণ, আল্লাহ তোমাদের যে রিযিক দিয়েছেন আর তোমাদের জন্য হালাল করেছেন, তা থেকে খাও। নিষেধ জায়গাটা খালি করেছিল, আদেশ বলে দিল সেখানে কী করতে হবে।"
+          },
+          {
+            "en": "As-Sa'di frames the command by contrast. Allah, he says, then ordered the opposite of what the idolaters were on, those who forbid what Allah has made lawful. Eating, seen this way, is itself an answer: the food is taken because He allowed it. As-Sa'di is describing a practice, and neither his remark nor the verse licenses contempt for any living person or community. The Companions who had resolved to give up meat and marriage, and the report that names the opening of this verse, are told at 5:87. This article stays with the verse's own twelve words.",
+            "bn": "সা'দী আদেশটাকে দেখেন বিপরীত দিক থেকে। তাঁর কথায়, মুশরিকেরা আল্লাহর হালাল করা জিনিস হারাম বানায়, আর আল্লাহ এখানে ঠিক তার উল্টো কাজের আদেশ দিলেন। এভাবে দেখলে খাওয়াটাই একটা জবাব: আল্লাহ অনুমতি দিয়েছেন বলেই হাত বাড়ানো। সা'দী এখানে একটা রীতির কথা বলছেন। তাঁর মন্তব্য বা এ আয়াত, কোনোটাই জীবিত কোনো মানুষ বা সম্প্রদায়কে হেয় করার অনুমতি দেয় না। যে সাহাবীরা গোশত আর বিয়ে ছেড়ে দেওয়ার সংকল্প করেছিলেন, আর যে বর্ণনায় এ আয়াতের শুরুর কথাটা এসেছে, সে আলোচনা আছে ৫:৮৭ আয়াতে। এ লেখা থাকবে আয়াতের নিজের বারোটি শব্দ নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eating Stands for Enjoying",
+          "bn": "খাওয়া বলতে সব উপভোগ"
+        },
+        "p": [
+          {
+            "en": "How wide is the verb? Al-Qurtubi takes eating in this verse as an expression for enjoyment: eating, drinking, clothing, riding and the like. Eating alone is mentioned, he says, because it is the greatest of what is sought and, of all the ways of benefiting, the most particular to a human being. The Muyassar reaches a similar breadth with a single verb. Where the verse says eat, it writes tamatta'u, enjoy: enjoy, O believers, the lawful and good out of what Allah has given you and granted you.",
+            "bn": "ক্রিয়াটার পরিধি কত বড়? কুরতুবীর মতে এ আয়াতে খাওয়া মানে উপভোগ করা: খাবার, পানীয়, পোশাক, বাহন আর এ জাতীয় সব কিছু। শুধু খাওয়ার নাম নেওয়া হলো কেন, তার কারণও তিনি বলেন। মানুষ যা চায় তার মধ্যে এটাই সবচেয়ে বড়, আর যত রকম উপকার সে নেয় তার মধ্যে এটাই তার সবচেয়ে নিজস্ব। মুয়াসসার এক ক্রিয়াতেই কাছাকাছি বিস্তারে পৌঁছায়। আয়াত যেখানে বলে খাও, মুয়াসসার সেখানে লেখে তামাত্তাউ, উপভোগ করো: হে মুমিনগণ, আল্লাহ তোমাদের যা দিয়েছেন ও দান করেছেন, তার মধ্য থেকে হালাল ও পবিত্র জিনিস উপভোগ করো।"
+          },
+          {
+            "en": "'Ikrimah, whom at-Tabari quotes through Ibn Jurayj, stays at the table: the words mean what Allah has made lawful for them of food. The two glosses differ in reach, and at-Tabari's own paraphrase simply repeats the verb, eat. On al-Qurtubi's reading the same sentence also covers the coat on the hook and the ride to work, so long as they too are lawful and good. He leaves the rulings on eating, drinking and clothing to his commentary on Surat al-A'raf, where 7:31 and 7:32 take them up.",
+            "bn": "ইকরিমা থাকেন খাবারের পাতেই। ইবন জুরাইজের সূত্রে তাবারী তাঁর কথা আনেন: এর অর্থ, খাবারের মধ্যে যা আল্লাহ তাদের জন্য হালাল করেছেন। দুই ব্যাখ্যার বিস্তার আলাদা, আর তাবারী নিজের ভাষ্যে খাও শব্দটাই আবার বলেন। কুরতুবীর ব্যাখ্যা ধরলে আলনায় ঝোলানো জামা আর কাজে যাওয়ার বাহনও এ বাক্যের ভেতরে পড়ে, যদি সেগুলোও হালাল ও পবিত্র হয়। খাওয়া, পান করা আর পোশাকের বিধান তিনি রেখে দেন সূরা আল-আ'রাফের তাফসীরের জন্য, যেখানে ৭:৩১ ও ৭:৩২ আয়াতে এসব কথা আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sent Along Easy Means",
+          "bn": "সহজ উপায় ধরে আসা রিযিক"
+        },
+        "p": [
+          {
+            "en": "Mimma razaqakumu-llah: of what Allah has provided you. As-Sa'di opens the phrase briefly: eat of His provision, which He brought to you by the means He made easy. Both halves are kept in a single sentence. There are means, whether a job, a trade, a harvest or a gift; and there is Allah, who made them easy and sent the provision along them. The Muyassar puts two verbs of giving side by side, what Allah has given you and granted you.",
+            "bn": "মিম্মা রাযাকাকুমুল্লাহ: আল্লাহ তোমাদের যে রিযিক দিয়েছেন তা থেকে। সা'দী অল্প কথায় তা খুলে দেন: তাঁর রিযিক থেকে খাও, যা তিনি নিজের সহজ করে দেওয়া উপায়ে তোমাদের কাছে পৌঁছে দিয়েছেন। এক বাক্যেই দুটি দিক রইল। উপায় আছে, হোক তা চাকরি, ব্যবসা, ফসল বা কারও উপহার। আবার আছেন আল্লাহ, যিনি উপায় সহজ করেছেন আর তার ভেতর দিয়ে রিযিক পাঠিয়েছেন। মুয়াসসার দেওয়ার দুটি ক্রিয়া পাশাপাশি রাখে: আল্লাহ যা তোমাদের দিয়েছেন ও দান করেছেন।"
+          },
+          {
+            "en": "That changes what a person sees when the plate is set down. The cook, the shop and the wage are real, and each has its due. None of them is where the food began. At-Tabari's paraphrase holds the same things together: the provision is Allah's, He provided it, and He made it lawful for you. So the believer is handed something that already carries the Giver's permission. There is no need to hesitate over it.",
+            "bn": "সামনে থালা এলে তখন মানুষ অন্য চোখে দেখে। যিনি রেঁধেছেন, যে দোকান থেকে এসেছে, যে বেতনে কেনা, সবই সত্যি, সবারই হক আছে। তবু খাবারের শুরু এদের কারও কাছে নয়। তাবারীর ভাষ্যেও কথাগুলো একসঙ্গে আছে: রিযিক আল্লাহর, তিনিই দিয়েছেন, তিনিই তোমাদের জন্য হালাল করেছেন। মুমিনের হাতে তাই এমন জিনিস আসে, যাতে দাতার অনুমতি আগে থেকেই দেওয়া আছে। এ নিয়ে দ্বিধার দরকার নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Lawful and Good Exclude",
+          "bn": "হালাল আর তাইয়িব, আলাদা শর্ত"
+        },
+        "p": [
+          {
+            "en": "Halalan tayyiban, lawful and good. Al-Baghawi quotes 'Abdullah ibn al-Mubarak: the lawful is what you took in its proper way, and the good is what nourishes and makes grow. The first word looks at how the thing came into the hand, the second at what it does once eaten. To add an example of our own, a loaf may feed the body well and still fail the first test, because it was taken from someone who never agreed to part with it.",
+            "bn": "হালালান তাইয়িবান, হালাল ও পবিত্র। বাগাভী এখানে আবদুল্লাহ ইবনুল মুবারকের কথা আনেন: হালাল হলো যা তুমি ঠিক পথে নিয়েছ, আর তাইয়িব হলো যা পুষ্টি দেয় ও বাড়িয়ে তোলে। প্রথম শব্দ দেখে জিনিসটা হাতে এল কীভাবে, দ্বিতীয় শব্দ দেখে খাওয়ার পর তা কী করে। এ লেখার নিজের একটা উদাহরণ দিলে, এক টুকরো রুটি শরীরে ভালোই পুষ্টি দিতে পারে, তবু প্রথম শর্তে আটকে যায়, যদি যার রুটি সে তা দিতে রাজি না হয়ে থাকে।"
+          },
+          {
+            "en": "As-Sa'di sorts the pair in his own way. Provision is lawful when it is not stolen, not seized by force, and not any other kind of wealth taken without right. It is good when there is no foulness in it, and that second word, he says, shuts out the foul among beasts of prey and other foul things. Set side by side here, he and Ibn al-Mubarak agree that halal asks about the taking. On tayyib they look from different sides: Ibn al-Mubarak at what builds the body, as-Sa'di at what has nothing foul in it.",
+            "bn": "সা'দী জোড়াটাকে সাজান নিজের মতো করে। রিযিক হালাল হয় যখন তা চুরির নয়, জোর করে কেড়ে নেওয়া নয়, অন্যায়ভাবে নেওয়া অন্য কোনো সম্পদও নয়। আর তাইয়িব হয় যখন তাতে নোংরা কিছু থাকে না। তিনি বলেন, এই দ্বিতীয় শব্দ দিয়ে হিংস্র পশুর মধ্যে যা অপবিত্র আর অন্য সব অপবিত্র জিনিস বাদ পড়ে যায়। দুজনের কথা এখানে পাশাপাশি রাখলে দেখা যায়, হালাল যে নেওয়ার পথ নিয়ে প্রশ্ন, তাতে তিনি আর ইবনুল মুবারক একমত। তাইয়িবকে তাঁরা দেখেন আলাদা দিক থেকে: ইবনুল মুবারক দেখেন কী শরীর গড়ে, সা'দী দেখেন কীসে অপবিত্র কিছু নেই।"
+          },
+          {
+            "en": "Ibn Kathir's note is brief. He takes the words as a state: eat of it while it is lawful and good. The pair halalan tayyiban stands in four verses of the Qur'an, 2:168, 5:88, 8:69 and 16:114, and the discussion at 16:114 sets the closely related ones side by side. In this article's own summary, the two words come down to two questions before a meal, and neither can answer for the other: how did this reach me, and what is it?",
+            "bn": "ইবন কাসীরের কথা ছোট। তিনি শব্দ দুটিকে অবস্থা হিসেবে ধরেন: জিনিসটা হালাল ও পবিত্র থাকা অবস্থায় তা থেকে খাও। হালালান তাইয়িবান জোড়াটা কুরআনের চারটি আয়াতে আছে: ২:১৬৮, ৫:৮৮, ৮:৬৯ আর ১৬:১১৪। কাছাকাছি আয়াতগুলোকে পাশাপাশি রেখে দেখা হয়েছে ১৬:১১৪ আয়াতের আলোচনায়। এ লেখার নিজের ভাষায় বললে, শব্দ দুটি দাঁড়ায় খাওয়ার আগের দুই প্রশ্নে, আর একটার উত্তর দিয়ে অন্যটার কাজ চলে না: এ জিনিস আমার কাছে এল কীভাবে, আর জিনিসটা কী?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Answers to a Craving",
+          "bn": "নফসের আবদারে তিন জবাব"
+        },
+        "p": [
+          {
+            "en": "Once the food is lawful and good, a question remains: how much of what it craves should the self be given? Al-Qurtubi says people take different ways on this, when the self tugs towards delicious things, and he sets out three. Some hold that turning it away and subduing it is more fitting, so that it becomes easy to lead and its stubbornness grows light. Give it what it wants, they say, and a person becomes the captive of its desires, led wherever it leads.",
+            "bn": "খাবার হালাল ও পবিত্র হলো, তারপরও প্রশ্ন থেকে যায়: নফস যা চায় তার কতটুকু তাকে দেওয়া উচিত? কুরতুবী বলেন, নফস যখন মজার জিনিসের দিকে টানে, তখন কী করতে হবে তা নিয়ে মানুষের মত আলাদা। তিনি তিনটি মত তুলে ধরেন। এক দলের মতে নফসকে ফিরিয়ে রাখা আর বশে আনাই বেশি উপযুক্ত, যাতে তাকে চালানো সহজ হয় আর তার জেদ কমে আসে। তাঁরা বলেন, যা চায় তা-ই দিলে মানুষ নফসের চাহিদার হাতে বন্দি হয়ে যায়, সে যেদিকে টানে সেদিকেই চলে।"
+          },
+          {
+            "en": "For this view he relays a small story, introduced only with it is told. Abu Hazim used to pass by fruit and crave it, and he would say: your appointment is Paradise. In the story he does not call the fruit unlawful; he puts the meeting off. On this article's own reading, that is where this restraint differs from what 5:87 forbids. A man is training himself, and nothing Allah made lawful has been given another name.",
+            "bn": "এ মতের পক্ষে তিনি একটা ছোট ঘটনা আনেন, শুধু 'বলা হয়' কথাটুকু দিয়ে। আবু হাযিম ফলের পাশ দিয়ে যেতেন, খেতে ইচ্ছে করত, আর তিনি বলতেন: তোমার সঙ্গে দেখা হবে জান্নাতে। ঘটনায় তিনি ফলকে হারাম বলেন না, শুধু দেখা করার সময়টা পিছিয়ে দেন। এ লেখার নিজের পাঠে, ৫:৮৭ যা মানা করে তার সঙ্গে এ সংযমের তফাত এখানেই। একজন মানুষ নিজেকে গড়ছেন, কিন্তু আল্লাহর হালাল করা কোনো কিছুর নাম বদলে দিচ্ছেন না।"
+          },
+          {
+            "en": "Others say that letting the self have its pleasures is better, for the ease it finds and the energy it gains on reaching what it wanted. Others again prefer the middle: giving sometimes and withholding sometimes joins the two, and that is fairness without blemish. Al-Qurtubi attaches no names to these last two views. Each side, in his wording, claims only that its way is better, and none calls the others sinful. The difference is left here as he left it.",
+            "bn": "আরেক দল বলেন, নফসকে তার স্বাদের জিনিস দেওয়াই ভালো, কারণ চাওয়া জিনিস পেলে সে আরাম পায়, উদ্যমও ফিরে পায়। অন্য আরেক দলের পছন্দ মাঝামাঝি পথ: কখনো দেওয়া, কখনো না দেওয়া। এতে দুই দিকই রক্ষা হয়, আর এটাই নিখুঁত ইনসাফ। শেষের দুই মতের সঙ্গে কুরতুবী কারও নাম জোড়েন না। তাঁর ভাষায় প্রত্যেক পক্ষ শুধু বলে নিজের পথটা বেশি ভালো, কেউ অন্যকে গুনাহগার বলে না। তিনি মতভেদটা যেভাবে রেখেছেন, এখানেও সেভাবেই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Loved Sweets and Honey",
+          "bn": "মিষ্টি আর মধু ছিল প্রিয়"
+        },
+        "p": [
+          {
+            "en": "Straight after the words and fear Allah, in whom you are believers, al-Baghawi places a report about food the Prophet ﷺ liked. He brings it with his own chain, through at-Tirmidhi, from 'A'isha (RA), and adds no comment. At-Tirmidhi has it as number 1831. Al-Bukhari records it in his Sahih (Bukhari 5431), and his wording is given here: \"Allah's Messenger (ﷺ) used to love sweet edible things and honey.\" The report does not mention this verse; it is al-Baghawi who set the two side by side.",
+            "bn": "আর আল্লাহকে ভয় করো, যাঁর উপর তোমরা ঈমান এনেছ: এ কথার ঠিক পরেই বাগাভী আনেন নবী ﷺ-এর পছন্দের খাবার নিয়ে এক বর্ণনা। নিজের সনদে, তিরমিযীর সূত্রে, আয়িশা (রাঃ) থেকে তিনি তা আনেন, কোনো মন্তব্য জোড়েন না। তিরমিযীতে এর নম্বর ১৮৩১। বুখারী তাঁর সহীহ গ্রন্থে এটি এনেছেন (বুখারী ৫৪৩১), এখানে তাঁর ভাষাই দেওয়া হলো: \"আল্লাহর রাসূল ﷺ মিষ্টি খাবার ও মধু ভালোবাসতেন।\" বর্ণনায় এ আয়াতের উল্লেখ নেই। দুটিকে পাশাপাশি রেখেছেন বাগাভী।"
+          },
+          {
+            "en": "Al-Baghawi leaves the placing without comment; what follows is this article's own reading. The Prophet ﷺ, who taught the believers to fear Allah, also loved something sweet, and it was his wife who told people so. The Companions told of at 5:87 had resolved, out of devotion, to leave good food. Here a liking of the Prophet ﷺ is simply reported. The report sets no amount and makes no one's taste a duty. It shows that delight in a lawful sweetness and fear of Allah met in one life.",
+            "bn": "বাগাভী এখানে কোনো মন্তব্য করেন না, এরপরের কথাগুলো এ লেখার নিজের পাঠ। যে নবী ﷺ মুমিনদের আল্লাহকে ভয় করতে শিখিয়েছেন, মিষ্টি জিনিস তিনিও ভালোবাসতেন, আর সে কথা মানুষকে জানিয়েছেন তাঁরই স্ত্রী। ৫:৮৭ আয়াতের আলোচনায় যে সাহাবীদের কথা আছে, তাঁরা ইবাদতের টানে ভালো খাবার ছাড়ার সংকল্প করেছিলেন। এখানে নবী ﷺ-এর একটা পছন্দের কথা সোজাসুজি বলা হলো। বর্ণনাটি কোনো পরিমাণ বেঁধে দেয় না, কারও রুচিকে দায়িত্বও বানায় না। শুধু দেখায়, হালাল মিষ্টির স্বাদ আর আল্লাহর ভয় এক জীবনেই মিলেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fear That Guards Both Edges",
+          "bn": "দুই দিকেই তাকওয়ার পাহারা"
+        },
+        "p": [
+          {
+            "en": "And fear Allah. At-Tabari ties the words to the command just before them: fear, O believers, lest you overstep His limits, and so make lawful what was forbidden to you and forbid what was made lawful for you. Beware of opposing Him in that, he goes on, so that His anger comes down on you or you earn His punishment. The warning runs in both directions. Whoever helps himself to the forbidden and whoever bans the permitted have each moved a line that was never theirs to move.",
+            "bn": "আর আল্লাহকে ভয় করো। তাবারী কথাটাকে বাঁধেন ঠিক আগের আদেশের সঙ্গে: হে মুমিনগণ, ভয় করো, যেন তাঁর সীমা পেরিয়ে না যাও, যা তোমাদের জন্য হারাম তা হালাল করে না ফেলো, আর যা হালাল তা হারাম করে না বসো। তিনি আরও বলেন, এ ব্যাপারে তাঁর বিরোধিতা থেকে সাবধান থাকো, নইলে তোমাদের উপর তাঁর ক্রোধ নেমে আসবে, অথবা তোমরা তাঁর শাস্তির যোগ্য হয়ে যাবে। সতর্কতা দুই দিকেই। যে হারামে হাত দেয় আর যে হালালকে হারাম বানায়, দুজনেই এমন দাগ সরায় যা সরানোর অধিকার তাদের ছিল না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, which treats 5:87 and 5:88 together, hears a mistaken idea of piety being corrected. Someone drops a lawful thing for the sake of reward and takes that for taqwa. This verse says clearly, in Ma'arif's reading, that leaving good and pure things as a source of reward is no taqwa; taqwa lies in using them as the blessings of Allah and showing gratitude for them. What is given up as a remedy it sets apart, and there it counts the elders who had found some lawful thing harmful to the desiring self.",
+            "bn": "মাআরিফুল কুরআন ৫:৮৭ ও ৫:৮৮ একসঙ্গে আলোচনা করে। তার মতে এখানে তাকওয়া নিয়ে একটা ভুল ধারণা শুধরে দেওয়া হচ্ছে। কেউ সওয়াবের আশায় হালাল জিনিস ছেড়ে দেয়, আর সেটাকেই তাকওয়া ভাবে। মাআরিফের পাঠে আয়াতটি সাফ বলে দেয়, সওয়াবের উপায় ভেবে ভালো ও পবিত্র জিনিস ছাড়া তাকওয়া নয়। তাকওয়া হলো সেগুলোকে আল্লাহর নেয়ামত হিসেবে ব্যবহার করা আর তার শোকর আদায় করা। চিকিৎসা হিসেবে যা ছাড়া হয়, তাকে মাআরিফ আলাদা রাখে। যে বুজুর্গরা কোনো হালাল জিনিসকে নিজের নফসের জন্য ক্ষতিকর পেয়েছিলেন, তাঁদেরও সে এই দলে ধরে।"
+          },
+          {
+            "en": "Ibn Kathir lets the command spread past the table: fear Him in all your affairs, follow what obeys and pleases Him, and leave opposing and disobeying Him. As-Sa'di and the Muyassar say it more briefly: carry out His commands and keep away from His prohibitions. At-Tabari keeps the fear on the line between lawful and unlawful; these commentaries hear a whole life in it.",
+            "bn": "ইবন কাসীর আদেশটাকে খাবারের পাতের বাইরে ছড়িয়ে দেন: তোমাদের সব ব্যাপারে তাঁকে ভয় করো, তাঁর আনুগত্য ও সন্তুষ্টির পথে চলো, তাঁর বিরোধিতা ও নাফরমানি ছাড়ো। সা'দী ও মুয়াসসার আরও ছোট করে বলে: তাঁর আদেশ পালন করো, তাঁর নিষেধ থেকে দূরে থাকো। তাবারী ভয়টাকে রাখেন হালাল আর হারামের দাগের উপর, আর এই তাফসীরগুলো তাতে শোনে গোটা জীবনের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In Whom You Are Believers",
+          "bn": "যাঁর উপর তোমাদের ঈমান"
+        },
+        "p": [
+          {
+            "en": "The sentence could have ended at fear Allah. It adds alladhi antum bihi mu'minun, in whom you are believers. At-Tabari glosses it: He whose oneness you affirm and whose lordship you hold to be true. As-Sa'di draws the consequence. Your faith in Allah obliges you to fear Him and to keep what is due to Him, for faith is not complete without that. The Muyassar speaks the same way: your faith obliges you to fear Him and to stay mindful of Him.",
+            "bn": "বাক্যটা 'আল্লাহকে ভয় করো' বলেই শেষ হতে পারত। কিন্তু সঙ্গে যোগ হলো আল্লাযী আনতুম বিহী মু'মিনূন, যাঁর উপর তোমরা ঈমান এনেছ। তাবারী এর অর্থ করেন: যাঁর একত্ব তোমরা স্বীকার করো, যাঁর রব হওয়াকে সত্য বলে মানো। সা'দী সেখান থেকে ফল বের করেন। আল্লাহর উপর ঈমান তোমাদের জন্য তাঁর তাকওয়া আর তাঁর হক রক্ষা করা জরুরি করে দেয়, কারণ এ ছাড়া ঈমান পূর্ণ হয় না। মুয়াসসারও তা-ই বলে: ঈমান তোমাদের জন্য তাঁর তাকওয়া জরুরি করে, আর তাঁর প্রতি সজাগ থাকাও।"
+          },
+          {
+            "en": "The full closing, and fear Allah, in whom you are believers, stands in only one other verse, 60:11, where believers are told to repay men whose wives had gone what those men had spent. Elsewhere in this surah the same command follows permissions about food. 5:4 lets them eat what trained animals catch, then says fear Allah, for He is swift in account. 5:96 allows the game of the sea and ends with Allah, to whom you will be gathered. Set together, and this is the article's own observation, each gives a different reason: His account, your faith, your return.",
+            "bn": "এই পুরো সমাপ্তি, আর আল্লাহকে ভয় করো যাঁর উপর তোমরা ঈমান এনেছ, আর একটি আয়াতেই আছে: ৬০:১১। সেখানে মুমিনদের বলা হয়েছে, যাদের স্ত্রী চলে গেছে তাদের খরচ করা অর্থ তাদের ফিরিয়ে দিতে। এ সূরার অন্য জায়গাতেও খাবারের অনুমতির পরে একই আদেশ এসেছে। ৫:৪ শেখানো পশুর ধরা শিকার খেতে দেয়, তারপর বলে আল্লাহকে ভয় করো, তিনি দ্রুত হিসাব নেন। ৫:৯৬ সমুদ্রের শিকার হালাল করে, আর শেষ হয় সেই আল্লাহর কথায়, যাঁর কাছে তোমাদের জড়ো করা হবে। একসঙ্গে রাখলে দেখা যায়, আর এ পর্যবেক্ষণ এ লেখার নিজের, প্রতিবার কারণ আলাদা: তাঁর হিসাব, তোমাদের ঈমান, তোমাদের ফিরে যাওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strength Spent in Obeying Him",
+          "bn": "যে শক্তি আনুগত্যে লাগে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends with what the verse shows. If a person forbids himself a lawful food or drink, it does not become forbidden because he said so; what such words cost him, and how the jurists differ over it, is told at 5:87. And a person ought not to avoid the good things and forbid them to himself. He should take them, seeking help by them to obey his Lord. That last clause gives the meal a direction: the strength in it is meant for something.",
+            "bn": "সা'দী শেষ করেন আয়াত থেকে পাওয়া শিক্ষা দিয়ে। কেউ হালাল খাবার বা পানীয় নিজের জন্য হারাম করলে তার কথায় তা হারাম হয়ে যায় না। এমন কথার দায় কী, আর তা নিয়ে ফকীহদের মতভেদ কোথায়, সে আলোচনা আছে ৫:৮৭ আয়াতে। আর ভালো জিনিস এড়িয়ে চলা, নিজের জন্য হারাম করা মানুষের উচিত নয়। সে বরং তা গ্রহণ করবে, আর তা দিয়ে রবের আনুগত্যে সাহায্য নেবে। শেষ কথাটুকু খাবারকে একটা দিক দেখায়: এর শক্তি কোনো কাজে লাগার জন্য।"
+          },
+          {
+            "en": "So the verse can be carried to an ordinary meal in its own order. Before eating: how did this reach me, and is it among the good things? While eating: who sent it? When the self asks for more: am I leading, or being led? Afterwards: what will this strength be used for? None of this calls for a bare table or a rich one. It asks for someone who can enjoy a gift, keep to a limit, and remember in both the One he already believes in.",
+            "bn": "আয়াতটাকে তাই তার নিজের ক্রমেই রোজকার খাবারের পাতে নিয়ে যাওয়া যায়। খাওয়ার আগে: এ জিনিস আমার কাছে এল কীভাবে, আর এ কি পবিত্র জিনিসের মধ্যে পড়ে? খেতে খেতে: কে পাঠালেন? নফস আরও চাইলে: আমি তাকে চালাচ্ছি, নাকি সে আমাকে? খাওয়ার পরে: এই শক্তি কোন কাজে যাবে? এর জন্য খালি থালাও লাগে না, ভরা দস্তরখানও না। লাগে এমন একজন মানুষ, যে দান উপভোগ করতে জানে, সীমা মানতে জানে, আর দুই সময়েই তাঁকে মনে রাখে যাঁর উপর সে আগে থেকেই ঈমান এনেছে।"
+          }
+        ]
+      }
+    ]
+  },
   "5:90-91": {
     "sections": [
       {
