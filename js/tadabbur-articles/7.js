@@ -1991,6 +1991,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:22": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Verse, Four Scenes",
+          "bn": "এক আয়াতে চার দৃশ্য"
+        },
+        "p": [
+          {
+            "en": "Fa-dallahuma bi-ghurur: so he brought the two of them down by deception. In 7:20 the Shaytan whispered to Adam (AS) and his wife, and in 7:21 he swore that he was one of their sincere advisers. This verse opens with fa, so, and shows what the whisper and the oath led to. In Arabic it runs to twenty-eight words, and four scenes pass inside them: a lowering, a tasting, a covering with leaves, and a call from their Lord.",
+            "bn": "ফাদাল্লাহুমা বিগুরূর: এভাবে সে ধোঁকা দিয়ে তাঁদের দুজনকে নামিয়ে আনল। ৭:২০ আয়াতে শয়তান আদম (আঃ) ও তাঁর স্ত্রীকে কুমন্ত্রণা দিয়েছিল। ৭:২১ আয়াতে সে কসম খেয়ে বলেছিল, আমি তোমাদের একজন আন্তরিক হিতাকাঙ্ক্ষী। এ আয়াত শুরু হয় ফা দিয়ে, মানে 'ফলে'। সেই কুমন্ত্রণা আর সেই কসম কোথায় গিয়ে ঠেকল, এবার তা দেখা যায়। আরবিতে আয়াতটি আটাশ শব্দের, আর তার ভেতরে চারটি দৃশ্য পার হয়ে যায়: নামিয়ে আনা, স্বাদ নেওয়া, পাতা দিয়ে ঢাকা, আর রবের ডাক।"
+          },
+          {
+            "en": "The reflections on the neighbouring verses tell the rest: 7:20 the whisper, 7:21 the oath, 7:23 the answer the two of them gave, and 20:121 the same tasting as Surah Ta-Ha tells it. This one stays with the verse's own words: the verb dalla, the word ghurur, the taste, the leaves, and a question from their Lord that holds two reminders.",
+            "bn": "কাহিনির বাকি অংশ আছে আশপাশের আয়াতের আলোচনায়: ৭:২০ আয়াতে কুমন্ত্রণা, ৭:২১ আয়াতে কসম, ৭:২৩ আয়াতে দুজনের জবাব, আর ২০:১২১ আয়াতে সূরা ত্বহার ভাষায় একই স্বাদ নেওয়ার ঘটনা। এখানে থাকবে শুধু এ আয়াতের নিজের শব্দগুলো: দাল্লা ক্রিয়াটি, গুরূর শব্দটি, স্বাদ, পাতা, আর রবের এক প্রশ্ন, যার ভেতরে দুটি কথা মনে করিয়ে দেওয়া আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Let Down Into a Dry Well",
+          "bn": "শুকনো কূয়ায় নামানো"
+        },
+        "p": [
+          {
+            "en": "What does dallahuma mean? At-Tabari's answer is short: he deceived them. He gives the Arabic usage behind it: so-and-so kept on lowering so-and-so with ghurur, meaning he kept deceiving him and speaking to him in ornamented, false words. Al-Baghawi opens with the same gloss and the same expression. Ornament and deception also stand together in the Qur'an itself, in 6:112, where the devils of mankind and jinn inspire one another with decorated speech in order to deceive.",
+            "bn": "দাল্লাহুমা মানে কী? তাবারীর উত্তর ছোট: সে তাঁদের ধোঁকা দিল। এর পেছনে আরবদের যে কথার চল, তিনি তা-ও শোনান: অমুক তো অমুককে গুরূর দিয়ে নামিয়েই চলেছে। মানে, তাকে ধোঁকা দিয়েই চলেছে, সাজানো মিথ্যা কথা শুনিয়ে চলেছে। বাগাভীও শুরু করেন একই অর্থ আর একই কথা দিয়ে। সাজানো কথা আর ধোঁকা কুরআনেও পাশাপাশি এসেছে। ৬:১১২ আয়াতে মানুষ ও জিনের শয়তানেরা ধোঁকা দেওয়ার জন্য একে অপরের কাছে চাকচিক্যময় কথা পৌঁছে দেয়।"
+          },
+          {
+            "en": "Under 'it is said', al-Baghawi gives a second view: he lowered them from the station of obedience to the state of disobedience. Tadalli, he explains, is only ever from above to below, and tadliyah is letting a bucket down into a well. As-Sa'di also reads a descent, a bringing down from their high rank. Al-Baghawi then quotes al-Azhari on the root picture. A thirsty man is lowered into a well to drink his fill, finds no water in it, and so has been let down by deception.",
+            "bn": "'বলা হয়' দিয়ে বাগাভী দ্বিতীয় মতটি আনেন: সে তাঁদের আনুগত্যের স্তর থেকে অবাধ্যতার অবস্থায় নামিয়ে আনল। তিনি বুঝিয়ে দেন, তাদাল্লী হয় কেবল উপর থেকে নিচে, আর তাদলিয়া মানে কূয়ায় বালতি নামানো। সা'দীও নামিয়ে আনার অর্থই নেন: উঁচু মর্যাদা থেকে নামানো। এরপর বাগাভী আযহারীর কাছ থেকে শব্দের মূল ছবিটা দেন। পিপাসার্ত এক লোককে তৃপ্তি ভরে পানি খাওয়ার জন্য কূয়ায় নামানো হলো, নেমে সে দেখে পানি নেই। তাকে নামানো হয়েছে ধোঁকা দিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi gives two more. His first gloss is that he cast them into ruin. Then, after noting that adla is said of letting a bucket down and dalla of drawing it out, he adds under 'it is said' that dallahuma comes from ad-dallah, boldness: he emboldened them to disobey, and they left the Garden. Al-Muyassar has the same idea, that he emboldened them and deceived them. So four senses stand side by side in the commentaries, deceiving, lowering, ruining and emboldening, and no commentator here argues against another's.",
+            "bn": "কুরতুবী আরও দুটি অর্থ দেন। প্রথমে বলেন, সে তাঁদের ধ্বংসে ফেলল। তারপর জানান, বালতি নামানোকে বলে আদলা, আর তুলে আনাকে দাল্লা। এরপর 'বলা হয়' দিয়ে যোগ করেন, দাল্লাহুমা এসেছে আদ-দাল্লাহ থেকে, যার অর্থ স্পর্ধা: সে তাঁদের অবাধ্যতার সাহস জোগাল, আর তাঁরা জান্নাত থেকে বের হলেন। মুয়াসসারও বলে, সে তাঁদের সাহস জোগাল আর ধোঁকা দিল। তাফসীরে তাই চারটি অর্থ পাশাপাশি থাকে: ধোঁকা দেওয়া, নামানো, ধ্বংসে ফেলা আর সাহস জোগানো। এখানে কেউ কারও অর্থের বিপক্ষে যুক্তি দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Goodwill Shown, Fraud Hidden",
+          "bn": "বাইরে দরদ, ভেতরে ধোঁকা"
+        },
+        "p": [
+          {
+            "en": "The means is named in one word, bi-ghurur, by deception. Al-Baghawi defines ghurur as showing good counsel while hiding fraud. The definition fits the verse before it closely. In 7:21 the swearer called himself one of the advisers, an-nasihin, and al-Baghawi's word for what ghurur puts on show is nush, from the same root. The goodwill was the surface, and this verse gives the name of what lay beneath it.",
+            "bn": "উপায়টা একটি শব্দেই বলা: বিগুরূর, ধোঁকা দিয়ে। বাগাভী গুরূরের সংজ্ঞা দেন: বাইরে শুভকামনা দেখানো, ভেতরে প্রতারণা লুকিয়ে রাখা। আগের আয়াতের সঙ্গে সংজ্ঞাটা কাছাকাছি মিলে যায়। ৭:২১ আয়াতে কসমকারী নিজেকে বলেছিল আন-নাসিহীন, হিতাকাঙ্ক্ষীদের একজন। আর গুরূর বাইরে যা দেখায়, তার জন্য বাগাভীর শব্দ নুসহ, একই ধাতু থেকে আসা। শুভকামনাটা ছিল উপরের আবরণ। তার নিচে কী ছিল, এ আয়াত তার নাম বলে দেয়।"
+          },
+          {
+            "en": "Al-Qurtubi relays from Ibn 'Abbas (RA) that he deceived them by the oath, and adds that Adam (AS) used to think no one would swear falsely by Allah. The reflection on 7:21 takes up that thought. Al-Qurtubi also brings a hadith here on the characters of the believer and the wrongdoer. At-Tirmidhi records it and calls it gharib, saying he knows it only by this route, and Abu Dawud records it as well. It is only mentioned here.",
+            "bn": "কুরতুবী ইবন আব্বাস (রাঃ) থেকে আনেন, সে তাঁদের ধোঁকা দিয়েছিল কসম দিয়ে। সঙ্গে যোগ করেন, আদম (আঃ) মনে করতেন আল্লাহর নামে কেউ মিথ্যা কসম খায় না। এই ধারণার আলোচনা আছে ৭:২১ আয়াতে। কুরতুবী এখানে মুমিন ও পাপাচারীর স্বভাব নিয়ে একটি হাদীসও আনেন। তিরমিযী সেটি সংকলন করে গরীব বলেছেন, এই সূত্র ছাড়া তিনি তা জানেন না। আবু দাউদও সেটি সংকলন করেছেন। এখানে শুধু উল্লেখটুকু থাকল।"
+          },
+          {
+            "en": "Al-Azhari's picture and al-Baghawi's definition explain each other. A man who goes down a well for water does not want the depth. He goes because he expects water. Deception works the same way: the good thing is spoken of, and the going down is left unsaid. In 7:20 what was held out was becoming angels or living forever. The word ghurur says the goodwill was only for show, and the picture of the well adds that what he was lowered for was never there.",
+            "bn": "আযহারীর ছবি আর বাগাভীর সংজ্ঞা একে অপরকে খুলে দেয়। যে পানির জন্য কূয়ায় নামে, সে গভীরতা চায় না। সে নামে পানির আশায়। ধোঁকাও এভাবেই কাজ করে: ভালো জিনিসটার কথা বলা হয়, নিচে নামার কথাটা বলা হয় না। ৭:২০ আয়াতে সামনে ধরা হয়েছিল ফেরেশতা হওয়া কিংবা চিরকাল বেঁচে থাকার লোভ। গুরূর শব্দটা জানায়, শুভকামনাটা ছিল লোক দেখানো। আর কূয়ার ছবি জানায়, যার আশায় নামানো হলো তা সেখানে ছিলই না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At the First Taste",
+          "bn": "প্রথম স্বাদেই"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma dhaqa sh-shajarah: and when the two of them tasted the tree. At-Tabari takes the taste as eating: Adam and Hawwa' tasted the fruit of the tree, that is, they ate it. Al-Qurtubi says the same, and al-Baghawi quotes it from al-Kalbi. Al-Baghawi then relays from Ibn 'Abbas (RA) that the uncovering came upon them before they had even swallowed. On the first reading the word simply means eating. On the second the smallness of the word matters: it was still only a taste.",
+            "bn": "ফালাম্মা যাকাশ শাজারাহ: আর যখন তাঁরা দুজন গাছের স্বাদ নিলেন। তাবারী স্বাদ নেওয়াকে খাওয়া অর্থেই ধরেন: আদম ও হাওয়া গাছটির ফলের স্বাদ নিলেন, অর্থাৎ তা খেলেন। কুরতুবীও তা-ই বলেন, আর বাগাভী কথাটা আনেন কালবীর কাছ থেকে। এরপর বাগাভী ইবন আব্বাস (রাঃ) থেকে বর্ণিত কথাটি আনেন: গিলে ফেলারও আগে তাঁদের আবরণ সরে গেল। প্রথম পাঠে শব্দটার মানে শুধু খাওয়া। দ্বিতীয় পাঠে শব্দটার সামান্যতাই বড় কথা: তখনো তা ছিল শুধু একটু স্বাদ।"
+          },
+          {
+            "en": "Which tree it was, the verse does not say, and we leave it unnamed here. For the disagreement over it al-Qurtubi sends the reader back to his notes on al-Baqarah. The verse says only ash-shajarah, the tree, which they had been told not to approach in 7:19. In the call that comes a little later it is pointed at again, that tree, and it still has no name. Between the two mentions stands what followed the taste: badat lahuma saw'atuhuma, their nakedness became apparent to them.",
+            "bn": "গাছটা কী গাছ, আয়াত বলে না। আমরাও এখানে তার নাম দিচ্ছি না। এ নিয়ে মতভেদের জন্য কুরতুবী পাঠককে সূরা বাকারায় নিজের আলোচনায় ফিরিয়ে দেন। আয়াত শুধু বলে আশ-শাজারাহ, সেই গাছ, যার কাছে যেতে ৭:১৯ আয়াতে নিষেধ করা হয়েছিল। একটু পরে রবের ডাকে গাছটির কথা আরেকবার আসে, ওই গাছ বলে। তখনো তার কোনো নাম নেই। দুই উল্লেখের মাঝখানে আছে স্বাদ নেওয়ার পরের ঘটনা: বাদাত লাহুমা সাওআতুহুমা, তাঁদের সতর তাঁদের সামনে প্রকাশ হয়ে পড়ল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Covering That Was a Gift",
+          "bn": "যে আবরণ ছিল এক দান"
+        },
+        "p": [
+          {
+            "en": "What had covered them until then? At-Tabari says that Allah took from them the clothing He had put on them before, and al-Muyassar that the covering Allah had given them went away. What that covering was, the verse does not say. Wahb ibn Munabbih, in at-Tabari, al-Baghawi and Ibn Kathir, says it was light, and the reflection on 7:20 has more on this. Qatadah, in at-Tabari, says that before this the two of them did not see their own nakedness.",
+            "bn": "এতদিন তাঁদের ঢেকে রেখেছিল কী? তাবারী বলেন, আল্লাহ আগে তাঁদের যে পোশাক পরিয়েছিলেন, তা সরিয়ে নিলেন। মুয়াসসার বলে, আল্লাহ যা দিয়ে তাঁদের ঢেকে রেখেছিলেন, তা চলে গেল। সেই আবরণ কী ছিল, আয়াত তা বলে না। তাবারী, বাগাভী ও ইবন কাসীরে ওয়াহব ইবন মুনাব্বিহের কথা আছে, তা ছিল নূর। এ নিয়ে আরও কথা আছে ৭:২০ আয়াতের আলোচনায়। তাবারীতে কাতাদা বলেন, এর আগে তাঁরা দুজন নিজেদের সতর দেখতেন না।"
+          },
+          {
+            "en": "The surah has used this verb already. In 7:20 the whisper is tied to the words li-yubdiya lahuma, to make apparent to them what had been covered from them. Here the same thing is told as done: badat lahuma, it became apparent to them. Whether that was the whisperer's aim or only the outcome is weighed in the reflection on 7:20. The surah then returns to clothing. In 7:26 there is clothing sent down to cover, and the garment of taqwa, which is better, and in 7:27 it is the Shaytan who strips the two of them of their clothing.",
+            "bn": "এই ক্রিয়া সূরায় আগেও এসেছে। ৭:২০ আয়াতে কুমন্ত্রণার সঙ্গে জোড়া আছে লিইউবদিয়া লাহুমা, তাঁদের কাছে যা ঢাকা ছিল তা প্রকাশ করার জন্য। এখানে সেই কথাই আসে ঘটে যাওয়া ঘটনা হয়ে: বাদাত লাহুমা, তাঁদের সামনে তা প্রকাশ হয়ে পড়ল। কুমন্ত্রণাদাতার উদ্দেশ্যই কি তা ছিল, নাকি শুধু পরিণতি, সে আলোচনা আছে ৭:২০ আয়াতে। এরপর সূরা আবার পোশাকের কথায় ফেরে। ৭:২৬ আয়াতে আছে ঢাকার জন্য নামানো পোশাক, আর তাকওয়ার পোশাক, যা উত্তম। আর ৭:২৭ আয়াতে দুজনের পোশাক খুলে নিচ্ছে শয়তান।"
+          },
+          {
+            "en": "The description of the covering as light is Wahb's saying in the commentaries read here, not words of the Prophet ﷺ, and nothing is built on it. On one point at-Tabari and al-Muyassar are clear: Allah was the One who had covered them. What went, then, was a gift. The verse does not stop to describe it. It shows the moment after, and in that moment two people who had been covered until now are already looking for something to cover themselves with.",
+            "bn": "আবরণটা নূর ছিল, এখানে পড়া তাফসীরগুলোতে এ হলো ওয়াহবের কথা, নবী ﷺ-এর বাণী নয়। এর উপর তাই কিছু দাঁড় করানো হচ্ছে না। একটা বিষয়ে তাবারী ও মুয়াসসার পরিষ্কার: তাঁদের ঢেকে রেখেছিলেন আল্লাহ। তাহলে যা গেল তা ছিল এক দান। আয়াত থেমে তার বর্ণনা দেয় না। দেখায় ঠিক পরের মুহূর্তটা। এতদিন যাঁরা ঢাকা ছিলেন, সেই মুহূর্তেই তাঁরা দুজন নিজেদের ঢাকার মতো কিছু খুঁজছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaf Upon Leaf",
+          "bn": "পাতার উপর পাতা"
+        },
+        "p": [
+          {
+            "en": "Wa-tafiqa yakhsifani: and the two of them set about fastening. Al-Qurtubi explains that they were cutting leaves and sticking them together to cover themselves, and that the mending of a sandal, khasf, comes from the same word. The khassaf is the man who patches it, and the mikhsaf is his piercing tool. Az-Zajjaj, in al-Baghawi, sees them placing one leaf over another. Mujahid's comparison with a garment, and the fig leaves of the early reports, are given in the reflection on 20:121.",
+            "bn": "ওয়া তাফিকা ইয়াখসিফানি: আর তাঁরা দুজন জোড়া দিতে লেগে গেলেন। কুরতুবীর ব্যাখ্যায়, নিজেদের ঢাকার জন্য তাঁরা পাতা কেটে একটার সঙ্গে আরেকটা লাগাচ্ছিলেন। জুতা মেরামতের শব্দ খাসফও এখান থেকেই। যে জুতায় তালি দেয় সে খাসসাফ, আর তার ফুটো করার যন্ত্র মিখসাফ। বাগাভীতে যাজ্জাজের ছবি হলো, তাঁরা একটা পাতার উপর আরেকটা পাতা রাখছিলেন। মুজাহিদ একে কাপড়ের সঙ্গে তুলনা করেছেন। সেই তুলনা আর প্রাচীন বর্ণনার ডুমুর পাতার কথা আছে ২০:১২১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "It is a humble word. A mended sandal is not new; it is made good, piece over piece, with whatever is at hand. As-Sa'di says that when their nakedness showed they felt shame, and began fastening leaves from the trees of the Garden so as to be covered. The order of the telling deserves notice too. The leaves come before the call. As the verse tells it, their hands had begun to cover them before anyone is heard telling them to.",
+            "bn": "শব্দটা সাদামাটা। তালি দেওয়া জুতা নতুন জুতা নয়। হাতের কাছে যা আছে, তা-ই টুকরার উপর টুকরা বসিয়ে সেটাকে চলার মতো করা হয়। সা'দী বলেন, সতর প্রকাশ হয়ে পড়ায় তাঁরা লজ্জা পেলেন, আর নিজেদের ঢাকার জন্য জান্নাতের গাছের পাতা জুড়তে লাগলেন। বর্ণনার ক্রমটাও খেয়াল করার মতো। পাতার কথা আসে ডাকের আগে। আয়াত যেভাবে বলে, তাতে কাউকে কিছু বলতে শোনার আগেই তাঁদের হাত নিজেদের ঢাকতে শুরু করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why They Hurried to Cover",
+          "bn": "ঢাকতে এত তাড়া কেন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws rulings from that haste. The verse is evidence, he says, that uncovering one's nakedness is ugly and that Allah had made covering a duty on the two of them, which is why they hurried to it. He adds, from the author of al-Bayan, a ruling of ash-Shafi'i: whoever finds nothing but tree leaves to cover himself with must use them, since they are an outward covering within his reach, as Adam (AS) did in the Garden.",
+            "bn": "সেই তাড়া থেকে কুরতুবী বিধান বের করেন। তিনি বলেন, আয়াতটি প্রমাণ যে সতর খোলা কুৎসিত কাজ, আর আল্লাহ তাঁদের দুজনের উপর ঢাকা ওয়াজিব করেছিলেন। এ জন্যই তাঁরা ঢাকতে ছুটে গেলেন। আল-বায়ানের লেখকের সূত্রে তিনি শাফিঈর একটি মাসআলাও যোগ করেন: যে গাছের পাতা ছাড়া সতর ঢাকার কিছু পায় না, তাকে তা দিয়েই ঢাকতে হবে। কারণ তা বাহ্যিক আবরণ, আর তার নাগালে আছে, যেমন আদম (আঃ) জান্নাতে করেছিলেন।"
+          },
+          {
+            "en": "Al-Muyassar turns the same evidence towards human nature. The verse shows, it says, that uncovering is among the grave matters, and that people's natures have always found it repugnant and their minds have always found it ugly. The scholars' discussion of the duty itself is at 7:26. What this verse adds is the reflex: two people with no cloth at hand, who reached for leaves rather than stay uncovered.",
+            "bn": "মুয়াসসার একই প্রমাণকে মানুষের স্বভাবের দিকে নিয়ে যায়। তার ভাষায়, আয়াতটি দেখায় সতর খোলা গুরুতর বিষয়। মানুষের স্বভাব বরাবরই একে ঘৃণা করে এসেছে, বুদ্ধিও একে বরাবর কুৎসিত জেনেছে। ঢাকার বিধান নিয়ে আলেমদের আলোচনা আছে ৭:২৬ আয়াতে। এ আয়াত যোগ করে সহজাত সাড়াটুকু। দুজন মানুষের হাতের কাছে কাপড় নেই, তবু খোলা না থেকে তাঁরা পাতার দিকেই হাত বাড়ালেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Call With Two Reminders",
+          "bn": "এক ডাকে দুই স্মরণ"
+        },
+        "p": [
+          {
+            "en": "Wa-nadahuma rabbuhuma: and their Lord called to them. As-Sa'di says the call came while they were in that state, in reproach and admonition. It comes as a question, alam anhakuma, did I not forbid you? Then it names the enemy. Iblis had made his enmity plain, at-Tabari explains, by refusing to prostrate to Adam (AS), out of envy and transgression. The warning itself is at 20:117.",
+            "bn": "ওয়া নাদাহুমা রাব্বুহুমা: আর তাঁদের রব তাঁদের ডাকলেন। সা'দী বলেন, তাঁরা তখনো ওই অবস্থায়, আর ডাকটা ছিল তিরস্কার ও অনুযোগের। ডাকটা আসে প্রশ্ন হয়ে, আলাম আনহাকুমা, আমি কি তোমাদের নিষেধ করিনি? তারপর আসে দুশমনের কথা। তাবারী বুঝিয়ে দেন, হিংসা ও সীমালঙ্ঘনের বশে আদম (আঃ)-কে সিজদা করতে অস্বীকার করে ইবলীস নিজেই শত্রুতা খুলে দেখিয়েছিল। মূল সতর্কবাণীটা আছে ২০:১১৭ আয়াতে।"
+          },
+          {
+            "en": "The question holds two reminders, and each one answers a part of the deception. In 7:20 the prohibition had been given a false reason. Here it comes back without that reason, simply as what their Lord said. In 7:21 the enemy had presented himself as an adviser. Here he is named for what he is, 'aduwwun mubin, a clear enemy. No new rule is announced; the call returns them to what they had already been told. This arrangement is an observation from reading the three verses together, not a commentator's saying.",
+            "bn": "প্রশ্নটার ভেতরে দুটি কথা মনে করিয়ে দেওয়া আছে, আর দুটিই ধোঁকার একেকটা অংশের জবাব। ৭:২০ আয়াতে নিষেধের একটা মিথ্যা কারণ দেখানো হয়েছিল। এখানে নিষেধটা ফিরে আসে সেই কারণ ছাড়া, শুধু তাঁদের রবের কথা হিসেবে। ৭:২১ আয়াতে দুশমন সেজেছিল হিতাকাঙ্ক্ষী। এখানে তার আসল পরিচয় বলা হয়, আদুওউন মুবীন, প্রকাশ্য দুশমন। নতুন কোনো বিধান আসে না। যা আগেই বলা ছিল, ডাকটা তাঁদের সেখানেই ফিরিয়ে আনে। এ মিলটা চোখে পড়ে আয়াত তিনটি একসঙ্গে পড়লে, এটি কোনো তাফসীরকারের কথা নয়।"
+          },
+          {
+            "en": "At-Tabari and al-Baghawi also carry a report from Ubayy ibn Ka'b (RA), raised to the Prophet ﷺ, about Adam (AS) in the moments after the tasting. At-Tabari and Ibn Kathir also carry it as Ubayy's own words, and the reflection on 20:121 notes a break in its chain. So it is only mentioned here. None of the commentaries read here attaches a sound hadith to this verse, and none reports an occasion of revelation.",
+            "bn": "তাবারী ও বাগাভী উবাই ইবন কা'ব (রাঃ)-এর একটি বর্ণনাও আনেন, যার সূত্র নবী ﷺ পর্যন্ত টানা হয়েছে। বিষয়, স্বাদ নেওয়ার পরের মুহূর্তে আদম (আঃ)। তাবারী ও ইবন কাসীর কথাটা উবাইয়ের নিজের কথা হিসেবেও আনেন। আর এর সনদ যে ভাঙা, তা আছে ২০:১২১ আয়াতের আলোচনায়। তাই এখানে শুধু উল্লেখটুকু থাকল। এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করে না, কোনো শানে নুযূলও জানায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Both Lowered, Both Called",
+          "bn": "নামানো দুজনকে, ডাকও দুজনকে"
+        },
+        "p": [
+          {
+            "en": "Whatever the two of them do in this verse is in the dual, and so is every pronoun for them. Both were brought down, both tasted, both fastened leaves, both were called, and both were reminded. Nothing here singles out Hawwa', and nothing gives ground for blaming women through her. The verse describes what happened to the first two people in the Garden. It licenses nothing against any living person or community: no mocking of someone who has been deceived, and no calling anyone the Shaytan's own.",
+            "bn": "এ আয়াতে দুজন যা-ই করেন তা দ্বিবচনে, তাঁদের জন্য আসা প্রতিটি সর্বনামও দ্বিবচনে। দুজনকেই নামিয়ে আনা হলো, দুজনেই স্বাদ নিলেন, দুজনেই পাতা জুড়লেন, দুজনকেই ডাকা হলো, দুজনকেই মনে করিয়ে দেওয়া হলো। হাওয়াকে আলাদা করে ধরার কিছু এখানে নেই, তাঁর সূত্র ধরে নারীদের দোষ দেওয়ারও কোনো ভিত্তি নেই। জান্নাতে প্রথম দুই মানুষের সঙ্গে কী ঘটেছিল, আয়াত তারই বর্ণনা দেয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। যে ধোঁকা খেয়েছে তাকে নিয়ে উপহাসের নয়, কাউকে শয়তানের লোক বলারও নয়।"
+          },
+          {
+            "en": "For a reader, the picture of the well is worth keeping. Before going down towards something promised, ask what is known of the water, and who is doing the lowering. If warm advice asks you to leave something Allah has said, weigh it against what He said. And when a fault leaves us exposed, covering it in haste is not the end of the matter. He who called is still named rabbuhuma, their Lord, and their answer in 7:23 opens with rabbana, our Lord.",
+            "bn": "পাঠকের জন্য কূয়ার ছবিটা মনে রাখার মতো। কেউ ভালো কিছুর আশা দিলে নিচে নামার আগে জেনে নিন, পানির খবর কতটুকু জানা আছে, আর নামাচ্ছে কে। দরদমাখা উপদেশ যদি আল্লাহর কোনো কথা ছাড়তে বলে, তবে তা তাঁর কথার সঙ্গেই মিলিয়ে দেখুন। আর কোনো ভুল যখন আমাদের উন্মুক্ত করে দেয়, তখন তাড়াহুড়ো করে ঢেকে ফেলাতেই ব্যাপারটা শেষ হয় না। যিনি ডাকলেন, আয়াত তাঁকে তখনো বলে রাব্বুহুমা, তাঁদের রব। আর ৭:২৩ আয়াতে দুজনের জবাব শুরু হয় রাব্বানা দিয়ে, হে আমাদের রব।"
+          }
+        ]
+      }
+    ]
+  },
   "7:23": {
     "sections": [
       {

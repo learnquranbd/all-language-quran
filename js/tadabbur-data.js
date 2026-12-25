@@ -61273,6 +61273,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your life will be related to you by the One who was never absent from it, so put right today what you would not want to hear on that Day.",
     "lessonBn": "আপনার জীবনের কথা আপনাকে শোনাবেন তিনি, যিনি তা থেকে কখনো অনুপস্থিত ছিলেন না। তাই সেদিন যা শুনতে চাইবেন না, আজই তা শুধরে নিন।"
+  },
+  "7:22": {
+    "reflectionEn": "A thirsty man is let down into a well. He goes willingly, because he expects water. There is none. That is one old picture behind the word this verse uses for what the whisperer did: he let the two of them down by deception, goodwill on the surface and fraud underneath. Then a taste, a covering gone, and hands reaching for leaves. While they are still covering themselves their Lord calls, and what He says is not new. He reminds them of the line He drew and of the enemy He named. They had been told both already. So I ask where I am being let down gently now, what I have really been promised, and which clear word of my Lord I have stopped hearing.",
+    "reflectionBn": "পিপাসার্ত এক লোককে কূয়ায় নামানো হচ্ছে। সে খুশিমনেই নামে, কারণ তার আশা নিচে পানি আছে। অথচ পানি নেই। কুমন্ত্রণাদাতা যা করেছিল, তার জন্য এ আয়াতের শব্দটির পেছনে এমনই এক পুরোনো ছবি আছে। ধোঁকা দিয়ে সে দুজনকে নামিয়ে আনল, উপরে শুভকামনা, নিচে প্রতারণা। তারপর একটু স্বাদ, আবরণ সরে যাওয়া, আর পাতার দিকে বাড়ানো হাত। তাঁরা তখনো নিজেদের ঢাকছেন, এমন সময় তাঁদের রব ডাকলেন। তিনি যা বললেন তা নতুন নয়। মনে করিয়ে দিলেন তাঁর টানা সীমা, আর যে দুশমনকে তিনি চিনিয়ে দিয়েছিলেন তার কথা। দুটোই তাঁদের আগে বলা ছিল। তাই নিজেকে জিজ্ঞেস করি: এখন কোথায় আমাকে আস্তে আস্তে নামানো হচ্ছে? আমাকে আসলে কীসের আশা দেওয়া হয়েছে? আর আমার রবের কোন স্পষ্ট কথাটা আমি আর শুনছি না?",
+    "pointsEn": [
+      "What am I being drawn down towards right now because I was led to expect something good at the bottom?",
+      "When advice reaches me warmly, do I ask what it has left unsaid before I follow it?",
+      "Which plain word of Allah have I let a good-sounding reason push out of my mind?",
+      "When a slip of mine is exposed, do I only patch over it, or do I also answer the One who is calling me back?",
+      "Where do I treat Satan's suggestion as harmless advice, when Allah has called him a clear enemy?"
+    ],
+    "pointsBn": [
+      "নিচে ভালো কিছু আছে, এমন আশা দেখিয়ে এখন আমাকে কীসের দিকে নামানো হচ্ছে?",
+      "দরদমাখা উপদেশ পেলে তা মেনে চলার আগে আমি কি জিজ্ঞেস করি, কোন কথাটা বলা হয়নি?",
+      "শুনতে ভালো এমন কোনো যুক্তিকে জায়গা দিতে গিয়ে আল্লাহর কোন স্পষ্ট কথা আমি মন থেকে সরিয়ে দিয়েছি?",
+      "আমার কোনো ভুল প্রকাশ হয়ে গেলে আমি কি শুধু তালি দিই, নাকি যিনি আমাকে ফিরে ডাকছেন তাঁর ডাকেও সাড়া দিই?",
+      "আল্লাহ শয়তানকে প্রকাশ্য দুশমন বলেছেন, তবু কোথায় আমি তার কুমন্ত্রণাকে নির্দোষ পরামর্শ ধরে নিই?"
+    ],
+    "lessonEn": "Deception lowers you gently, with a show of goodwill; test every kind-sounding offer against what Allah has already told you, and answer quickly when He reminds you.",
+    "lessonBn": "ধোঁকা মানুষকে নামায় আস্তে আস্তে, শুভকামনার মুখোশ পরে। তাই মিষ্টি শোনানো প্রতিটি প্রস্তাব আল্লাহর বলা কথার সঙ্গে মিলিয়ে দেখুন, আর তিনি মনে করিয়ে দিলে দ্রুত সাড়া দিন।"
   }
 };
 
