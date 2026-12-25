@@ -66247,6 +66247,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Relief is time given, not a matter closed: keep in ease the promises you made in hardship, and leave retribution to Allah, to whom alone it belongs.",
     "lessonBn": "স্বস্তি মানে ব্যাপার চুকে যাওয়া নয়, হাতে পাওয়া সময়। বিপদে দেওয়া কথা সুখের দিনেও রাখুন, আর প্রতিশোধ ছেড়ে দিন আল্লাহর হাতে, তা কেবল তাঁরই।"
+  },
+  "48:11": {
+    "reflectionEn": "I know this sentence from the inside: I was busy, there was work, there was the family. Often it is simply true, and no one is blamed for a real hindrance. What unsettles me is the second half: ask forgiveness for us, said by people whose hearts had not moved. Even a pious request can be a way of closing the subject. The answer does not argue about the property or the families. It asks who could hold back what Allah wills for them, harm or good, and says that He was aware all along. So before I offer my next excuse, I want to hear it as He hears it. Is this my reason, or only the reason I can say aloud?",
+    "reflectionBn": "কথাটা আমার নিজেরই চেনা: ব্যস্ত ছিলাম, কাজ ছিল, পরিবার ছিল। অনেক সময় কথাটা পুরোপুরি সত্যি, আর সত্যিকারের বাধার জন্য কাউকে দোষ দেওয়া হয় না। আমাকে অস্বস্তিতে ফেলে কথার পরের অংশটা: আমাদের জন্য মাগফিরাত চান। যারা বলছে, তাদের মন কিন্তু একটুও নড়েনি। দ্বীনি আবদারও কখনো কখনো প্রসঙ্গ চাপা দেওয়ার উপায় হয়ে যায়। জবাবে সম্পদ বা পরিবার নিয়ে কোনো তর্ক নেই। আছে একটা প্রশ্ন: আল্লাহ তাদের ক্ষতি চাইলে বা উপকার চাইলে কে তা ঠেকাবে? আর আছে একটা খবর: তিনি শুরু থেকেই সব জানেন। তাই পরের অজুহাতটা মুখে আনার আগে আমি ভাবতে চাই, তাঁর কাছে এটা কেমন শোনাচ্ছে। এটাই কি আমার আসল কারণ, নাকি শুধু সেই কারণ যা মুখে বলা যায়?",
+    "pointsEn": [
+      "When I last said I was busy, would I have gone if I had been free?",
+      "Which duty have I been explaining away with my work or my family, though neither is truly in its way?",
+      "When I ask someone to pray for me, is there a fault I am ready to admit and leave, or am I only being polite?",
+      "What harm am I trying to escape by staying away from something right, as if my safety were in my own hands?",
+      "Is there someone whose honest excuse I have doubted without any right to judge what is in their heart?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন বলেছিলাম ব্যস্ত ছিলাম, হাতে সময় থাকলে কি আমি সত্যিই যেতাম?",
+      "কোন দায়িত্বের বেলায় আমি বারবার কাজ বা পরিবারের কথা বলে পাশ কাটাই, অথচ আসলে এর কোনোটাই পথ আটকে নেই?",
+      "কারও কাছে যখন দোয়া চাই, তখন কি এমন কোনো ভুল আছে যা আমি মেনে নিয়ে ছাড়তে রাজি, নাকি কথাটা শুধুই ভদ্রতা?",
+      "ঠিক কাজ থেকে দূরে থেকে আমি কোন ক্ষতি এড়াতে চাইছি, যেন আমার নিরাপত্তা আমার নিজের হাতে?",
+      "এমন কেউ কি আছেন, যাঁর সত্যিকারের অজুহাতকে আমি সন্দেহ করেছি, অথচ তাঁর মনের খবর বিচার করার অধিকার আমার নেই?"
+    ],
+    "lessonEn": "Look for the real reason behind your excuse before you offer it, and when you ask for forgiveness, let the heart ask along with the tongue; Allah already knows both.",
+    "lessonBn": "অজুহাত দেওয়ার আগে তার পেছনের আসল কারণটা খুঁজে দেখুন। আর মাগফিরাত চাওয়ার সময় মুখের সঙ্গে মনও যেন চায়, কারণ আল্লাহ দুটোর খবরই রাখেন।"
   }
 };
 

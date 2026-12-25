@@ -923,6 +923,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "48:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Excuse Told in Advance",
+          "bn": "আগেই বলে দেওয়া অজুহাত"
+        },
+        "p": [
+          {
+            "en": "Sayaqulu laka l-mukhallafuna mina l-a'rab: those of the bedouins who were left behind will say to you. The verb looks forward. At-Tabari fills in the moment it has in view: when you have returned to them and reproached them for staying back from you. Al-Baghawi and al-Muyassar tie it to the same reproach. So the Prophet ﷺ is given their sentence, and the answer to it, before they come to say it. 9:94 and 9:95, set beside it here, do this with another group, their excuses first and then their oaths.",
+            "bn": "সাইয়াকূলু লাকাল মুখাল্লাফূনা মিনাল আ'রাব: বেদুঈনদের মধ্যে যারা পেছনে রয়ে গিয়েছিল, তারা আপনাকে বলবে। কথাটা সামনের দিনের। সেটা কোন মুহূর্ত, তাবারী তা খুলে বলেন: আপনি যখন তাদের কাছে ফিরে যাবেন আর সঙ্গে না যাওয়ার জন্য তাদের তিরস্কার করবেন। বাগাভী ও মুয়াসসারও একই তিরস্কারের কথা বলেন। অর্থাৎ তারা এসে বলার আগেই নবী ﷺ জেনে গেলেন তারা কী বলবে, আর তার জবাব কী হবে। এখানে এর পাশে রাখা ৯:৯৪ ও ৯:৯৫ আয়াতে আরেক দলের বেলায়ও তা-ই ঘটেছে, প্রথমে তাদের অজুহাত, তারপর তাদের কসম।"
+          },
+          {
+            "en": "What had they missed? At-Tabari gives an account that, he says, the scholars of the Prophet's ﷺ life and campaigns also give, Ibn Ishaq among them. In the year of al-Hudaybiya he meant to travel to Makka for 'umra. He called on the people around his city, desert dwellers among them, to come out with him, wary that Quraysh might offer him war or turn him away from the House. He put on ihram and drove the offering with him, so that people would know he did not want war. Many were slow to answer, and stayed. Al-Baghawi tells it the same way.",
+            "bn": "তারা কী হারিয়েছিল? তাবারী একটি বিবরণ দেন। তিনি বলেন, নবী ﷺ-এর জীবন ও অভিযানের ইতিহাস যাঁরা জানতেন, তাঁরাও একই কথা বলেছেন, ইবন ইসহাক তাঁদের একজন। হুদাইবিয়ার বছর নবী ﷺ উমরার জন্য মক্কা যেতে চাইলেন। শহরের আশপাশের মানুষকে, মরুবাসীদেরও, তিনি সঙ্গে বেরোতে ডাকলেন। আশঙ্কা ছিল, কুরাইশ হয়তো যুদ্ধ বাধাবে বা বাইতুল্লাহর পথ আটকে দেবে। তিনি ইহরাম বাঁধলেন, কুরবানির পশু সঙ্গে নিলেন, যাতে সবাই বোঝে তিনি যুদ্ধ চান না। অনেকেই গড়িমসি করল, আর রয়ে গেল। বাগাভীর বর্ণনাও একই রকম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left Behind, and by Whom?",
+          "bn": "পেছনে রেখে গেল কে?"
+        },
+        "p": [
+          {
+            "en": "The name they are given is al-mukhallafun, those left behind. Al-Qurtubi explains the choice of word: Allah left them behind from the company of His Prophet, and al-mukhallaf means one who has been left. At-Tabari and al-Baghawi read it the same way, those whom Allah left behind from your company. Ibn Kathir describes the same people from their own side: they chose to stay among their families and their occupations, and gave up the journey with the Messenger of Allah ﷺ.",
+            "bn": "আয়াত তাদের নাম দিয়েছে আল-মুখাল্লাফূন, যাদের পেছনে রেখে দেওয়া হয়েছে। কুরতুবী শব্দটি বেছে নেওয়ার কারণ বলেন: আল্লাহই তাদের তাঁর নবীর সঙ্গ থেকে পেছনে রেখে দিয়েছিলেন, আর মুখাল্লাফ মানে যাকে ফেলে রাখা হয়েছে। তাবারী ও বাগাভীও এভাবেই পড়েন: আল্লাহ যাদের আপনার সঙ্গ থেকে পেছনে রেখেছেন। ইবন কাসীর একই মানুষদের দেখেন তাদের নিজেদের দিক থেকে: তারা পরিবার আর কাজকর্মের মধ্যে থেকে যাওয়াই বেছে নিয়েছিল, আল্লাহর রসূল ﷺ-এর সঙ্গে সফর ছেড়ে দিয়েছিল।"
+          },
+          {
+            "en": "The two descriptions can stand together. The choice was theirs, and they are asked about it. The word in the verse tells them what the choice left them outside of: the company of the Prophet ﷺ on the road to the House of Allah. The same name appears in 9:81, and the reflection there weighs it more fully.",
+            "bn": "দুটি বর্ণনা পাশাপাশি থাকতে পারে। বেছে নিয়েছিল তারা নিজেরাই, তাই জবাবদিহিও তাদের। আর সেই বেছে নেওয়া তাদের কীসের বাইরে রেখে দিল, আয়াতের শব্দটা তা জানিয়ে দেয়: আল্লাহর ঘরের পথে নবী ﷺ-এর সঙ্গ। একই নাম আছে ৯:৮১ আয়াতেও। সেখানকার আলোচনায় শব্দটি আরও বিস্তারে দেখা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Property First, Then Family",
+          "bn": "আগে সম্পদ, তারপর পরিবার"
+        },
+        "p": [
+          {
+            "en": "Shaghalatna amwaluna wa ahluna: our property and our families kept us busy. At-Tabari opens it up: tending our property, putting our livelihood in order, and our families. Al-Baghawi takes the families to be the women and children, and gives the thought behind the excuse: we had no one to take our place among them. Al-Qurtubi says nearly the same, that there was no one to see to either.",
+            "bn": "শাগালাতনা আমওয়ালুনা ওয়া আহলূনা: আমাদের সম্পদ আর পরিবার আমাদের ব্যস্ত রেখেছিল। তাবারী কথাটা খুলে বলেন: সম্পদের দেখাশোনা, রুজি-রোজগার গুছিয়ে রাখা, আর পরিবার। বাগাভী পরিবার বলতে বোঝেন নারী ও সন্তানদের, আর অজুহাতের ভেতরের যুক্তিটাও বলেন: তাদের কাছে আমাদের জায়গা নেওয়ার মতো কেউ ছিল না। কুরতুবীর কথাও প্রায় এক: দুটোর কোনোটাই দেখার লোক ছিল না।"
+          },
+          {
+            "en": "The verse does not reply that there was no property and no family. In 33:13 an excuse is denied outright: our houses are exposed, they say, and the answer is that they are not. Here the answer goes to what the heart held. Real hindrances are accepted: 48:17 lifts blame from the blind, the lame and the sick. And 63:9 warns the believers themselves not to let wealth and children divert them from the remembrance of Allah. These comparisons are made here, not by the commentators. What keeps a person busy can be real, and still not be the reason.",
+            "bn": "আয়াত কিন্তু বলেনি যে তাদের সম্পদ ছিল না বা পরিবার ছিল না। ৩৩:১৩ আয়াতে অজুহাত সরাসরি নাকচ হয়েছে: তারা বলে, আমাদের ঘরবাড়ি অরক্ষিত, আর জবাব আসে, মোটেও অরক্ষিত নয়। এখানে জবাব যায় অন্তরে কী ছিল সেদিকে। সত্যিকারের বাধা মেনে নেওয়া হয়: ৪৮:১৭ আয়াত অন্ধ, খোঁড়া ও অসুস্থ মানুষের উপর থেকে দোষ তুলে নেয়। আর ৬৩:৯ আয়াত খোদ মুমিনদেরই সাবধান করে, সম্পদ ও সন্তান যেন আল্লাহর জিকির থেকে তাদের ভুলিয়ে না রাখে। এই তুলনাগুলো এখানে টানা, তাফসীরকারদের নয়। যা মানুষকে ব্যস্ত রাখে তা সত্যি হতে পারে, তবু সেটাই আসল কারণ না-ও হতে পারে।"
+          },
+          {
+            "en": "At-Tabari carries a report from Mujahid of what they said when they were asked to come. Shall we go with him to a people who came to him and killed his companions, and fight them? So, Mujahid says, they pleaded that they were busy. This is his account and not the wording of the verse. But it sets two sentences side by side, what was said when the call came and the plea that was offered for it, and only the second speaks of being busy.",
+            "bn": "সঙ্গে যেতে বলা হলে তারা কী বলেছিল, তাবারী সে বিষয়ে মুজাহিদের একটি বর্ণনা আনেন। আমরা কি তাঁর সঙ্গে এমন লোকদের কাছে যাব, যারা এসে তাঁর সঙ্গীদের হত্যা করেছে, আর তাদের সঙ্গে লড়ব? মুজাহিদ বলেন, এরপর তারা ব্যস্ততার অজুহাত দিল। এ তাঁর বর্ণনা, আয়াতের শব্দ নয়। তবু এতে দুটি কথা পাশাপাশি এসে যায়: ডাক আসার পর যা বলা হয়েছিল, আর তার জন্য যে অজুহাত দেওয়া হলো। ব্যস্ততার কথা আছে শুধু দ্বিতীয়টিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Words Rang Hollow?",
+          "bn": "কোন কথাটা ছিল ফাঁপা?"
+        },
+        "p": [
+          {
+            "en": "Yaquluna bi-alsinatihim ma laysa fi qulubihim: they say with their tongues what is not in their hearts. Which of their words does this mean? At-Tabari answers: their asking the Messenger of Allah ﷺ to seek forgiveness for them. They ask, he says, without repentance and without regret for disobeying Allah by staying back. Al-Baghawi first says that Allah was giving the lie to their excuse. Then he too ties the phrase to the matter of forgiveness: they do not care whether the Prophet ﷺ asks it for them or not.",
+            "bn": "ইয়াকূলূনা বিআলসিনাতিহিম মা লাইসা ফী কুলূবিহিম: তারা মুখে এমন কথা বলে যা তাদের অন্তরে নেই। তাদের কোন কথাটা এখানে উদ্দেশ্য? তাবারীর জবাব: আল্লাহর রসূল ﷺ-এর কাছে তাদের মাগফিরাতের দোয়া চাওয়া। তিনি বলেন, তারা এটা চাইছে তওবা ছাড়া, পেছনে থেকে আল্লাহর যে নাফরমানি করেছে তার জন্য কোনো অনুতাপ ছাড়া। বাগাভী প্রথমে বলেন, আল্লাহ তাদের অজুহাতকে মিথ্যা বলে দিয়েছেন। তারপর তিনিও বাক্যটিকে মাগফিরাতের সঙ্গে জোড়েন: নবী ﷺ তাদের জন্য মাগফিরাত চাইলেন কি চাইলেন না, তাতে তাদের কিছু যায় আসে না।"
+          },
+          {
+            "en": "Ibn Kathir takes in both halves. They pleaded that they were busy and they asked for forgiveness, and he describes this as something said without belief, to keep up appearances. Al-Qurtubi notes that they came asking for forgiveness while what they believed ran against what they showed, and he calls it plain hypocrisy. Al-Muyassar is brief: they say it with their tongues, and it has no reality in their hearts. So the commentators differ over how much of the speech is meant. On the request for forgiveness, all who explain the phrase here agree.",
+            "bn": "ইবন কাসীর দুটো অংশই এর মধ্যে ধরেন। তারা ব্যস্ততার কথা বলেছে, মাগফিরাতও চেয়েছে, আর তাঁর ভাষায় এসব বলা হয়েছে বিশ্বাস ছাড়া, শুধু মুখরক্ষার জন্য। কুরতুবী লক্ষ করেন, তারা মাগফিরাত চাইতে এসেছিল, অথচ বাইরে যা দেখাচ্ছিল ভেতরের বিশ্বাস ছিল তার উল্টো। তিনি একে বলেন খাঁটি নিফাক। মুয়াসসারের কথা ছোট: তারা মুখে বলে, অন্তরে এর কোনো সত্যতা নেই। তাহলে কথার কতটুকু উদ্দেশ্য, তা নিয়ে তাফসীরকারদের মত আলাদা। তবে মাগফিরাত চাওয়ার কথাটা যে উদ্দেশ্য, বাক্যটি এখানে যাঁরা ব্যাখ্যা করেছেন তাঁরা সবাই তাতে একমত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Asking Forgiveness Admits",
+          "bn": "মাগফিরাত চাওয়া মানে কী"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di turns the request over and finds what it ought to have meant. To ask the Messenger ﷺ to seek forgiveness for you shows regret, he says. It admits a fault against yourself, and it grants that staying behind was the kind of act that needs repentance. Had this been what was in their hearts, the Messenger's asking would have benefited them, because they would have repented and turned back. The words themselves were good. They only needed someone to mean them.",
+            "bn": "সা'দী তাদের আবদারটা উল্টেপাল্টে দেখেন, আর দেখান এর মানে আসলে কী হওয়ার কথা ছিল। রসূল ﷺ-কে নিজের জন্য মাগফিরাত চাইতে বলা মানে অনুতপ্ত হওয়া। মানে নিজের দোষ নিজে মেনে নেওয়া, আর স্বীকার করা যে পেছনে থাকাটা এমন কাজ ছিল যার জন্য তওবা দরকার। তিনি বলেন, অন্তরে সত্যিই এ কথা থাকলে রসূল ﷺ-এর ইস্তিগফার তাদের কাজে আসত, কারণ তখন তারা তওবা করে ফিরে আসত। কথাগুলোতে কোনো দোষ ছিল না। দরকার ছিল শুধু মন থেকে বলার মানুষ।"
+          },
+          {
+            "en": "What was in the heart instead? As-Sa'di says they stayed back only because they had thought ill of Allah. 48:12 tells what the thought was, that the Messenger and the believers would never return to their families, and the reflections on 48:6 and 48:13 follow it further. One link is made here, not by as-Sa'di: the people who gave their own families, ahluna, as the reason had been expecting that the believers would never go home to theirs, ahlihim. That expectation is what the excuse left out.",
+            "bn": "তাহলে অন্তরে কী ছিল? সা'দী বলেন, তারা পেছনে ছিল কেবল এ কারণে যে আল্লাহ সম্পর্কে তাদের ধারণা ছিল মন্দ। ধারণাটা কী, ৪৮:১২ আয়াত তা বলে দেয়: রসূল ও মুমিনরা আর কখনো নিজেদের পরিবারের কাছে ফিরবে না। ৪৮:৬ ও ৪৮:১৩ আয়াতের আলোচনায় এ কথা আরও এগিয়েছে। একটি যোগসূত্র এখানে টানা, সা'দীর নয়: যারা নিজেদের পরিবারকে, আহলূনা, কারণ হিসেবে দেখাল, তারাই ভেবে বসে ছিল মুমিনরা আর তাদের পরিবারের কাছে, আহলীহিম, ফিরতে পারবে না। এই ভাবনাটাই অজুহাত থেকে বাদ পড়েছে।"
+          },
+          {
+            "en": "63:5, a comparison made here, shows the opposite manner with the same emptiness. There people are told, come, the Messenger of Allah will ask forgiveness for you, and they turn their heads away. Here people ask for that very thing. The gift is refused there and politely requested here, and in neither place is the heart looking for it. 4:64 describes the asking that would have arrived: had those who wronged themselves come and sought Allah's forgiveness, and had the Messenger ﷺ asked it for them, they would have found Allah accepting of repentance and merciful.",
+            "bn": "তুলনাটা এখানে টানা: ৬৩:৫ আয়াতে আচরণ ঠিক উল্টো, অথচ ভেতরটা একই রকম ফাঁকা। সেখানে কিছু মানুষকে বলা হয়, এসো, আল্লাহর রসূল তোমাদের জন্য মাগফিরাত চাইবেন, আর তারা মাথা ঘুরিয়ে নেয়। এখানে মানুষ নিজেরাই ঠিক সেই জিনিস চাইছে। একদল উপহার ফিরিয়ে দেয়, আরেক দল ভদ্রভাবে চায়, কিন্তু কারও মনই তা খুঁজছে না। যে চাওয়া সত্যিই পৌঁছাত, তার কথা আছে ৪:৬৪ আয়াতে: যারা নিজেদের উপর জুলুম করেছিল, তারা যদি এসে আল্লাহর কাছে মাগফিরাত চাইত, আর রসূল ﷺ-ও তাদের জন্য চাইতেন, তাহলে তারা আল্লাহকে পেত তওবা কবুলকারী ও দয়ালু হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Could Turn It Back?",
+          "bn": "কে তা ফিরিয়ে দিতে পারে?"
+        },
+        "p": [
+          {
+            "en": "Qul fa-man yamliku lakum mina llahi shay'an: say, then who could do anything for you against Allah, if He intends harm for you or intends benefit for you? At-Tabari lets the Prophet ﷺ speak the answer in full. Suppose I do ask forgiveness for you, and then Allah wills your ruin, or the ruin of your property and your families; or He wills you good, making your property grow and setting your families right. Who is able to turn back what He has willed? The paraphrase returns to the very two things they had named.",
+            "bn": "কুল ফামান ইয়ামলিকু লাকুম মিনাল্লাহি শাইআ: বলুন, আল্লাহ তোমাদের ক্ষতি চাইলে বা উপকার চাইলে তাঁর মোকাবিলায় তোমাদের জন্য কিছু করার ক্ষমতা কার আছে? তাবারী জবাবটা নবী ﷺ-এর মুখে পুরোটা সাজিয়ে দেন। ধরো আমি তোমাদের জন্য মাগফিরাত চাইলাম, তারপর আল্লাহ চাইলেন তোমাদের ধ্বংস, কিংবা তোমাদের সম্পদ আর পরিবারের ধ্বংস। অথবা তিনি তোমাদের ভালো চাইলেন, তোমাদের সম্পদ বাড়িয়ে দিলেন, পরিবার ঠিকঠাক রাখলেন। তিনি যা চেয়েছেন, কে তা ফিরিয়ে দেবে? তারা যে দুটি জিনিসের নাম নিয়েছিল, তাবারীর কথা ঠিক সেখানেই ফিরে আসে।"
+          },
+          {
+            "en": "Al-Baghawi and al-Qurtubi hear the question answering a calculation. These people supposed that keeping away from the Prophet ﷺ would ward off harm and bring them benefit sooner; safety, al-Baghawi adds, for themselves and their property. The verse tells them that neither was theirs to arrange. Al-Qurtubi relays from Ibn 'Abbas (RA) that the harm meant here is defeat, and himself explains the benefit as victory and spoils.",
+            "bn": "বাগাভী ও কুরতুবীর মতে প্রশ্নটা একটা হিসাবের জবাব। এরা ভেবেছিল, নবী ﷺ-এর কাছ থেকে দূরে থাকলে ক্ষতি এড়ানো যাবে, উপকারও আসবে তাড়াতাড়ি। বাগাভী যোগ করেন, উপকার মানে নিজেদের আর সম্পদের নিরাপত্তা। আয়াত জানিয়ে দেয়, এর কোনোটাই তাদের হাতে ছিল না। কুরতুবী ইবন আব্বাস (রাঃ) থেকে আনেন, এখানে ক্ষতি মানে পরাজয়। আর উপকারের ব্যাখ্যায় কুরতুবী নিজে বলেন বিজয় ও গনীমত।"
+          },
+          {
+            "en": "The word for harm is recited in two ways. Hamza and al-Kisa'i read durran, which at-Tabari explains as hardship and sickness, and al-Qurtubi as wasting and a poor state. The others read darran, harm as the opposite of benefit. Al-Qurtubi also records a view that these are two forms with the same meaning. In 10:49, a link made here, the Prophet ﷺ is told to say it of himself: he holds no harm or benefit for himself, except what Allah wills.",
+            "bn": "ক্ষতি বোঝানো শব্দটি দুভাবে পড়া হয়। হামযা ও কিসাঈ পড়েন দুররান। তাবারী এর অর্থ করেন দুর্দশা ও অসুস্থতা, কুরতুবী করেন শীর্ণতা ও দুরবস্থা। অন্যরা পড়েন দাররান, অর্থাৎ উপকারের বিপরীত যে ক্ষতি। কুরতুবী আরেকটি মতও আনেন: এ দুই রূপের অর্থ একই। এখানে টানা আরেকটি যোগসূত্র: ১০:৪৯ আয়াতে নবী ﷺ-কে নিজের সম্পর্কেও এ কথা বলতে বলা হয়েছে: আল্লাহ যা চান তা ছাড়া নিজের ক্ষতি বা উপকারের কোনো ক্ষমতা তাঁর হাতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Aware Before They Spoke",
+          "bn": "বলার আগেই তিনি জানতেন"
+        },
+        "p": [
+          {
+            "en": "Bal kana llahu bima ta'maluna khabira: no, Allah has always been aware of what you do. At-Tabari explains what the word bal sets aside: the supposition that Allah does not know what these people keep folded within them. He has never ceased to be aware of what they do, good and bad, secret and open, and He keeps count of it until He repays them. Ibn Kathir reads: He knows your secrets and your inner thoughts, even if you put on a show for us and go along with us.",
+            "bn": "বাল কানাল্লাহু বিমা তা'মালূনা খাবীরা: বরং তোমরা যা করো, আল্লাহ সব সময়ই তার খবর রাখেন। বাল শব্দটা কোন ধারণাকে সরিয়ে দিচ্ছে, তাবারী তা বলেন: এরা ভেতরে যা লুকিয়ে রেখেছে, আল্লাহ তা জানেন না, এই ধারণা। তারা যা করে, ভালো হোক বা মন্দ, গোপনে হোক বা প্রকাশ্যে, কোনোটাই কখনো তাঁর অজানা ছিল না। তিনি সব গুনে রাখেন, একদিন তার প্রতিফল দেবেন। ইবন কাসীর পড়েন এভাবে: তোমরা আমাদের সামনে যতই সাজিয়ে দেখাও, যতই তাল মেলাও, তিনি তোমাদের গোপন কথা আর মনের খবর জানেন।"
+          },
+          {
+            "en": "The excuse was addressed to the Prophet ﷺ, and the answer moves it to where it will be judged. That is a warning, and there is comfort in it as well, because at-Tabari has this awareness cover the good along with the bad. The person who really was held back, and was too shy or too tired to explain why, is known as exactly as whoever found a good excuse. Allah knew before either of them spoke.",
+            "bn": "অজুহাতটা দেওয়া হয়েছিল নবী ﷺ-এর কাছে, আর জবাব তা নিয়ে যায় সেখানে, যেখানে এর বিচার হবে। এতে সাবধানবাণী আছে, সান্ত্বনাও আছে। কারণ তাবারীর কথায় এই জানার মধ্যে মন্দের সঙ্গে ভালোও পড়ে। যে মানুষ সত্যিই আটকে পড়েছিল, অথচ লজ্জায় বা ক্লান্তিতে কারণটা বলতে পারেনি, তার খবরও আল্লাহর কাছে ততটাই পরিষ্কার, যতটা সুন্দর অজুহাত খুঁজে পাওয়া মানুষটার। দুজনের কেউ মুখ খোলার আগেই আল্লাহ জানতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Tribe Stands Accused",
+          "bn": "কোনো গোত্র আসামি নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks of certain people among the bedouins who stayed behind on one journey. It licenses nothing against bedouins, desert peoples, any tribe or any community, then or now. It gives no one the right to call any person or group alive today a hypocrite, or to doubt someone kept back by work, illness or family. What these hearts held was disclosed by Allah, who knows hearts. The reflection on 9:97 shows that the word a'rab names a way of living, not a lineage, and 9:99 praises desert dwellers who believe and give.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বেদুঈনদের মধ্যে নির্দিষ্ট কিছু মানুষের কথা বলে, যারা একটি সফরে পেছনে রয়ে গিয়েছিল। বেদুঈন, মরুবাসী জনগোষ্ঠী, কোনো গোত্র বা কোনো সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না, সেদিনও না, আজও না। আজকের কোনো মানুষ বা কোনো দলকে মুনাফিক বলার অধিকার এটি কাউকে দেয় না। কাজ, অসুস্থতা বা পরিবারের কারণে যে আটকে গেছে, তাকে সন্দেহ করার অধিকারও দেয় না। এদের অন্তরে কী ছিল তা জানিয়েছেন আল্লাহ, যিনি অন্তরের খবর জানেন। ৯:৯৭ আয়াতের আলোচনায় দেখানো হয়েছে, আ'রাব শব্দটি জীবনযাপনের ধরন বোঝায়, বংশ নয়। আর ৯:৯৯ আয়াত প্রশংসা করে সেই মরুবাসীদের, যারা ঈমান আনে ও দান করে।"
+          },
+          {
+            "en": "Telling of the journey, at-Tabari and al-Baghawi write that many of the bedouins held back; neither says all. As-Sa'di describes the ones this verse blames: bedouins whose faith was weak, with sickness in their hearts and an ill thought of Allah. Ma'arif al-Qur'an adds that, according to some versions, some of those who stayed behind later repented and became sincere Muslims. On those versions, the excuse was not the end of their story. None of the commentaries read here attaches a hadith from the major collections to this verse.",
+            "bn": "সফরের বিবরণে তাবারী ও বাগাভী লেখেন, বেদুঈনদের অনেকে পেছনে রয়ে গিয়েছিল। সবাই রয়ে গিয়েছিল, এমন কথা দুজনের কেউই বলেন না। আয়াত যাদের দোষ দিচ্ছে, সা'দী তাদের বর্ণনা দেন: এমন বেদুঈন, যাদের ঈমান ছিল দুর্বল, অন্তরে ছিল রোগ, আর আল্লাহ সম্পর্কে ছিল মন্দ ধারণা। মাআরিফুল কুরআন যোগ করে, কোনো কোনো বর্ণনা অনুযায়ী পেছনে থেকে যাওয়াদের কেউ কেউ পরে তওবা করে নিষ্ঠাবান মুসলিম হয়েছিলেন। সেসব বর্ণনা অনুযায়ী, অজুহাতেই তাদের কাহিনি শেষ হয়নি। এখানে পড়া কোনো তাফসীর প্রধান হাদীসগ্রন্থগুলোর কোনো হাদীস এ আয়াতের সঙ্গে যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When I Say I Was Busy",
+          "bn": "যখন বলি, ব্যস্ত ছিলাম"
+        },
+        "p": [
+          {
+            "en": "Most of us will say this sentence, and often it will be true. Nothing here asks a person to apologise for an honest hindrance or to account for every absence. The question is narrower, and it is only for the speaker. If the work and the family had not been there, would I have gone? When the answer is no, busy is not my reason. It is only what I can say aloud, and the real reason deserves a look.",
+            "bn": "এ কথা আমরা প্রায় সবাই বলব, আর অনেক সময় তা সত্যিও হবে। সত্যিকারের বাধার জন্য মাফ চাইতে, কিংবা প্রতিটি অনুপস্থিতির কৈফিয়ত দিতে এখানে কাউকে বলা হয়নি। প্রশ্নটা আরও ছোট, আর তা কেবল যে বলছে তার জন্য। কাজ আর পরিবার না থাকলে আমি কি যেতাম? উত্তর যদি না হয়, তাহলে ব্যস্ততা আমার আসল কারণ নয়। ওটা শুধু মুখে বলার মতো কারণ। আসল কারণটার দিকে একবার তাকানো দরকার।"
+          },
+          {
+            "en": "The same goes for asking others to pray for us. It is a good thing to ask, and no one should stop for fear that the heart is lagging. As-Sa'di's reading shows what gives the request its weight: regret, an admitted fault, and turning back. Those can be supplied late, even after the words have been said. And 48:14, a little further on, describes Him to whom the turning is made: ever Forgiving, Merciful.",
+            "bn": "অন্যের কাছে দোয়া চাওয়ার বেলায়ও একই কথা। দোয়া চাওয়া ভালো কাজ। মন পিছিয়ে আছে, এই ভয়ে কারও তা ছেড়ে দেওয়া উচিত নয়। এ চাওয়ার ওজন কোথায়, সা'দীর ব্যাখ্যা তা দেখিয়ে দেয়: অনুতাপ, নিজের দোষ মেনে নেওয়া, আর ফিরে আসা। এগুলো দেরিতেও আনা যায়, এমনকি কথাগুলো বলে ফেলার পরেও। আর যাঁর কাছে ফিরে আসা, একটু পরেই ৪৮:১৪ আয়াত তাঁর পরিচয় দেয়: তিনি পরম ক্ষমাশীল, পরম দয়ালু।"
+          }
+        ]
+      }
+    ]
+  },
   "48:13": {
     "sections": [
       {
