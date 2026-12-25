@@ -58773,6 +58773,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Book can be thrown away by someone who still reads it; take one verse you already know, bring it back in front of you, and act on it.",
     "lessonBn": "যে এখনো কিতাব পড়ে, সেও কিতাব ছুড়ে ফেলতে পারে। আপনার জানা একটি আয়াত আবার চোখের সামনে আনুন, আর তার ওপর আমল করুন।"
+  },
+  "2:149": {
+    "reflectionEn": "A traveller's day has few fixed points. The bed changes, the meals change, the faces change. Into that loose day one line is spoken: from wherever you go out, turn your face toward the Sacred Mosque. The place behind me may be any place. The direction ahead is one. And the reason given is not that it suits me, or that I chose it, but that it is the truth from my Lord. Then the verse widens from one turning of the face to everything I do, and says that Allah is not unaware of it. Away from home, nobody who knows me is watching. So what do I carry out of the door with me, and what do I quietly leave behind on the step?",
+    "reflectionBn": "সফরের দিনে স্থির বলতে তেমন কিছু থাকে না। বিছানা বদলায়, খাবার বদলায়, চারপাশের মুখগুলোও বদলায়। সেই এলোমেলো দিনের মাঝখানে একটা কথা শোনা যায়: তুমি যেখান থেকেই বের হও, মাসজিদুল হারামের দিকে মুখ ফেরাও। পেছনের জায়গা যেকোনো জায়গা হতে পারে, সামনের দিক একটাই। কারণটাও বলে দেওয়া হলো। আমার সুবিধা হয় বলে নয়, আমি বেছে নিয়েছি বলেও নয়, এ আমার রবের পক্ষ থেকে সত্য। তারপর কথাটা মুখ ফেরানো ছাড়িয়ে আমার সব কাজ পর্যন্ত পৌঁছে যায়: আল্লাহ সে সম্পর্কে গাফিল নন। বাড়ির বাইরে চেনা কেউ আমাকে দেখছে না। তাহলে দরজা পেরোনোর সময় আমি সঙ্গে কী নিই, আর চুপচাপ চৌকাঠে কী ফেলে যাই?",
+    "pointsEn": [
+      "When I travel or my routine breaks, which act of worship slips first, and why that one?",
+      "Do I keep my prayer because it is the truth from my Lord, or because it suits the place and the company I am in?",
+      "What do I do differently in a town where nobody knows me?",
+      "Which command have I needed to hear more than once, and did I take the reminder as a nuisance or as a kindness?",
+      "If Allah is not unaware of anything I did today, which hour of it would I want to live again?"
+    ],
+    "pointsBn": [
+      "সফরে গেলে বা রুটিন ভেঙে গেলে আমার কোন ইবাদতটা সবার আগে ছুটে যায়? কেন ঠিক সেটাই?",
+      "আমি কি নামাজ ধরে রাখি তা রবের পক্ষ থেকে সত্য বলে, নাকি জায়গা আর সঙ্গীদের সঙ্গে মানিয়ে যায় বলে?",
+      "যে শহরে কেউ আমাকে চেনে না, সেখানে আমি কোন কাজটা অন্যভাবে করি?",
+      "কোন আদেশটা আমাকে একবারের বেশি শুনতে হয়েছে? সেই মনে করিয়ে দেওয়াকে আমি কি বিরক্তি ভেবেছি, নাকি দয়া?",
+      "আজ আমি যা করেছি, আল্লাহ তার কিছু থেকেই গাফিল নন। তাহলে দিনের কোন সময়টা আমি আবার নতুন করে কাটাতে চাইতাম?"
+    ],
+    "lessonEn": "Wherever the day takes you, keep the same direction before Allah, because it is the truth from Him and nothing you do on the way escapes Him.",
+    "lessonBn": "দিন আপনাকে যেখানেই নিয়ে যাক, আল্লাহর সামনে একই দিকে স্থির থাকুন। কারণ এ তাঁর পক্ষ থেকে সত্য, আর পথে আপনি যা করেন তার কিছুই তাঁর অগোচরে নয়।"
   }
 };
 

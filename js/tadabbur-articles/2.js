@@ -11031,6 +11031,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:149": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Road Enters the Command",
+          "bn": "আদেশের ভেতরে এল পথের কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-min haythu kharajta fa-walli wajhaka shatra l-masjidi l-haram: and from wherever you go out, turn your face toward the Sacred Mosque. The command itself is not new. It was given in 2:144, where the change of qiblah is told, and 2:148 then sent the believers racing to good. Now it returns with a clause it did not have before, from wherever you go out, and at-Tabari, as-Sa'di and the Muyassar all begin with that clause. Ibn Kathir describes the repeated command as a command to face the Mosque from all the regions of the earth.",
+            "bn": "ওয়া মিন হাইসু খারাজতা ফাওয়াল্লি ওয়াজহাকা শাতরাল মাসজিদিল হারাম: আর তুমি যেখান থেকেই বের হও, মাসজিদুল হারামের দিকে মুখ ফেরাও। আদেশটা নতুন নয়। ২:১৪৪ আয়াতে তা এসেছে, কিবলা বদলের ঘটনাও সেখানেই। তারপর ২:১৪৮ মুমিনদের পাঠিয়েছে কল্যাণের দৌড়ে। এবার আদেশ ফিরে এল এমন এক কথা নিয়ে, যা আগে ছিল না: যেখান থেকেই বের হও। তাবারী, সা'দী ও মুয়াসসার তিনজনের ব্যাখ্যাই শুরু হয় এই কথা দিয়ে। ইবন কাসীরের ভাষায়, বারবার আসা এ আদেশ পৃথিবীর সব প্রান্ত থেকে মাসজিদুল হারামের দিকে ফেরার আদেশ।"
+          },
+          {
+            "en": "2:150 will open with the same clause. The purposes attached there are taken up in the article on 2:150 and 2:151, along with Ibn Kathir's reading of the commands as a rising sequence. In that place this verse has two statements of its own: it is the truth from your Lord, and Allah is not unaware of what you do. So what follows keeps to this verse: how far going out reaches, why a command already given is given again, and what the two closing statements add.",
+            "bn": "২:১৫০ আয়াতও শুরু হবে একই কথা দিয়ে। তার সঙ্গে আছে কিছু উদ্দেশ্য। সেগুলোর আলোচনা ২:১৫০ ও ২:১৫১ আয়াতের লেখায় আছে। ইবন কাসীর আদেশগুলোকে যে ধাপে ধাপে উঁচু হতে দেখেন, সে কথাও সেখানে। ওই জায়গায় এ আয়াতের আছে নিজের দুটি কথা: এ তোমার রবের পক্ষ থেকে সত্য, আর তোমরা যা করো আল্লাহ সে সম্পর্কে গাফিল নন। তাই এখানে প্রশ্ন কেবল এ আয়াতের: বের হওয়া কথাটা কত দূর পৌঁছায়, দেওয়া আদেশ আবার কেন দেওয়া হলো, আর শেষের দুটি কথা তাতে কী যোগ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Wide Is Going Out",
+          "bn": "বের হওয়া কথাটা কত চওড়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes kharajta at its widest: from whatever place you have gone out, to whatever place you have headed, turn your face, O Muhammad. Turning, he reminds the reader, here means bringing the face toward the Mosque. As-Sa'di keeps the same width in fewer words: on your journeys and otherwise, and this is general; and he explains shatr as its direction. The Muyassar pictures a traveller: from whatever place you go out, O Prophet, on a journey, and you wish to pray, direct your face toward the Sacred Mosque.",
+            "bn": "তাবারী খারাজতা শব্দটিকে নেন সবচেয়ে চওড়া অর্থে: হে মুহাম্মাদ, যে জায়গা থেকেই বের হয়ে যে জায়গার দিকেই রওনা হও, মুখ ফেরাও। তিনি মনে করিয়ে দেন, এখানে ফেরানো মানে মাসজিদের দিকে মুখ করা। সা'দী একই প্রশস্ততা রাখেন আরও অল্প কথায়: তোমার সফরে এবং সফরের বাইরেও, কথাটা ব্যাপক। শাতর শব্দের অর্থ তিনি করেন, সেটির দিক। মুয়াসসারের ছবিতে আছেন একজন মুসাফির: হে নবী, যে জায়গা থেকেই তুমি সফরে বের হও আর নামাজ পড়তে চাও, মাসজিদুল হারামের দিকে মুখ করো।"
+          },
+          {
+            "en": "These readings do not quarrel; they differ in what they let the reader see. On the wording of at-Tabari and as-Sa'di, a short walk from the house is covered as much as a long road. On the Muyassar's, the road itself is in view. Ma'arif al-Qur'an, explaining this part of the passage, joins the two: whether staying at home or travelling, Muslims should turn their faces toward the Sacred Mosque, as they are bound to obey any other command. On every reading, no departure takes a person outside the command.",
+            "bn": "এই ব্যাখ্যাগুলোর মধ্যে কোনো বিরোধ নেই। তফাত শুধু এটুকু, পাঠকের চোখের সামনে কে কোন ছবি রাখেন। তাবারী ও সা'দীর কথায় বাড়ি থেকে অল্প হেঁটে বের হওয়াও পড়ে, লম্বা পথও পড়ে। মুয়াসসারের কথায় সামনে থাকে সফরের পথটাই। মাআরিফুল কুরআন এ অংশের ব্যাখ্যায় দুটিকে এক করে: ঘরে থাকুক বা সফরে, মুসলমান মাসজিদুল হারামের দিকেই মুখ ফেরাবে, আর এ আদেশ মানা অন্য যেকোনো আদেশ মানার মতোই জরুরি। যে ব্যাখ্যাই ধরুন, কোথাও রওনা হয়ে কেউ এ আদেশের বাইরে চলে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said Again to Settle Hearts",
+          "bn": "মন থিতু করতে আবার বলা"
+        },
+        "p": [
+          {
+            "en": "Why say it again? Al-Qurtubi begins with an answer he reports without a name: it is said that this is emphasis, and a mark of the importance of facing the Ka'bah, because the change had been very hard on them. So the command was stressed, that people might see the care given to it, and it would grow light for them and their souls would come to rest in it. On this answer the second telling is not a rebuke for having missed the first. It is addressed to a weight that was still being carried.",
+            "bn": "আবার বলা কেন? কুরতুবী প্রথমে একটি জবাব আনেন, কার জবাব তা না জানিয়ে। বলা হয়, এ হলো তাকিদ, কাবার দিকে ফেরার গুরুত্ব বোঝানো, কারণ বদলটা তাদের মনের উপর খুব ভারী হয়েছিল। তাই আদেশে জোর দেওয়া হলো। মানুষ দেখুক বিষয়টিকে কতটা গুরুত্ব দেওয়া হচ্ছে, তাতে ভার হালকা হোক, মন তাতে থিতু হোক। এই জবাবে দ্বিতীয়বার বলাটা প্রথমবার না শোনার ধমক নয়। যে ভার মানুষ তখনো বয়ে চলেছে, কথাটা তারই উদ্দেশে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an adds a point about the future. The reiteration, it says, also suggests that this is the final and definite decision about the qiblah, and that no further change is to be expected. That speaks to a natural worry: someone who has been moved once may wonder whether he will be moved again. Ibn Kathir reports the other well-known reason, that this was the first abrogation in Islam, on the word of Ibn 'Abbas (RA) and others; the articles on 2:143 and 2:150 already tell it.",
+            "bn": "মাআরিফুল কুরআন সামনের দিনের কথাও যোগ করে। আদেশ বারবার আসা থেকে এ ইশারাও মেলে যে কিবলার ব্যাপারে এটাই চূড়ান্ত ও পাকা ফয়সালা, এরপর আর কোনো বদল হওয়ার কথা নয়। এতে মানুষের খুব স্বাভাবিক এক দুশ্চিন্তার জবাব আছে। যাকে একবার ঘুরতে হয়েছে, সে ভাবতেই পারে আবারও ঘুরতে হবে কি না। ইবন কাসীর আরেকটি পরিচিত কারণ উল্লেখ করেন ইবন আব্বাস (রাঃ) ও অন্যদের কথা থেকে: ইসলামে এটাই ছিল প্রথম নাসখ। ২:১৪৩ ও ২:১৫০ আয়াতের লেখায় সে কথা আগেই এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Phrase Given Its Own Work",
+          "bn": "প্রতিটি কথার আলাদা কাজ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's second answer gives every phrase something to do. The first command means: face the Ka'bah itself, look at it when you pray opposite it. Then, wherever you are, speaks to the Muslims in all the other mosques, in Madinah and elsewhere. Then, from wherever you go out, makes facing it obligatory on journeys. Together they command turning to the Ka'bah in every place in every part of the earth. He calls this better than the first answer, because it lets each verse carry a benefit of its own.",
+            "bn": "কুরতুবীর দ্বিতীয় জবাবে প্রতিটি কথার নিজস্ব কাজ আছে। প্রথম আদেশের অর্থ: খোদ কাবার দিকে ফেরো, তার সামনে নামাজ পড়লে তাকে দেখে ফেরো। এরপর 'তোমরা যেখানেই থাকো' বলা হলো মদীনা ও অন্য সব জায়গার বাকি মসজিদের মুসলমানদের। আর 'যেখান থেকেই বের হও' কথাটি সফরেও কিবলামুখী হওয়া ওয়াজিব করল। সব মিলিয়ে পৃথিবীর প্রতিটি প্রান্তের প্রতিটি জায়গায় কাবার দিকে ফেরার আদেশ হলো। তাঁর মতে প্রথম জবাবের চেয়ে এটি ভালো, কারণ এতে প্রতিটি আয়াত নিজের একটা ফায়দা বহন করে।"
+          },
+          {
+            "en": "Others draw the map differently. Ibn Kathir reports from Fakhr ad-Din ar-Razi that the first command is for those who see the Ka'bah, the second for those in Makkah out of its sight, the third for other lands. He also sums up al-Qurtubi, not quite in al-Qurtubi's own terms: those in Makkah, then the other cities, then those on journeys. From Maulana Muhammad Idris, Ma'arif relays two more: Makkah, Arabia, the whole world; or all states, all places, all times. The verse does not label itself, and none of these is settled here.",
+            "bn": "অন্যেরা ভাগটা করেন অন্যভাবে। ইবন কাসীর ফখরুদ্দীন রাযী থেকে উল্লেখ করেন: প্রথম আদেশ যে কাবা চোখে দেখছে তার জন্য, দ্বিতীয়টি যে মক্কায় আছে কিন্তু কাবা দেখছে না তার জন্য, তৃতীয়টি অন্য দেশের মানুষের জন্য। কুরতুবীর মতও তিনি সংক্ষেপে বলেন, তবে কুরতুবীর নিজের ভাষার সঙ্গে তা পুরোপুরি মেলে না: মক্কাবাসী, তারপর অন্য সব শহর, তারপর সফরে থাকা মানুষ। মাওলানা মুহাম্মাদ ইদরীস থেকে মাআরিফ আরও দুটি ভাগ আনে: মক্কা, আরব, গোটা দুনিয়া; কিংবা সব অবস্থা, সব জায়গা, সব সময়। আয়াত নিজে কোনো ভাগের নাম বলে দেয়নি। এখানেও কোনোটিকে চূড়ান্ত ধরা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Prayer in the Saddle",
+          "bn": "বাহনের পিঠে নামাজ"
+        },
+        "p": [
+          {
+            "en": "Reading the verse as the journey verse, al-Qurtubi turns to the rider. He brings a report from Anas (RA), through ad-Daraqutni, and notes that Abu Dawud recorded it too. In Abu Dawud's wording (1225): \"When the Messenger of Allah (ﷺ) was on a journey and wished to say voluntary prayer, he made his she-camel face the qiblah and uttered the takbir (Allah is most great), then prayed in whatever direction his mount made his face.\" Abu Dawud gives no grading with it. The report describes voluntary prayer while travelling, and does not mention this verse.",
+            "bn": "এ আয়াতকে সফরের আয়াত ধরে কুরতুবী আসেন সওয়ারের প্রসঙ্গে। দারাকুতনীর সূত্রে তিনি আনাস (রাঃ)-এর একটি বর্ণনা আনেন, আর জানান যে আবু দাউদও তা লিপিবদ্ধ করেছেন। আবু দাউদের ভাষায় (১২২৫): \"আল্লাহর রাসূল ﷺ সফরে থাকা অবস্থায় নফল নামাজ পড়তে চাইলে নিজের উটনীকে কিবলামুখী করতেন এবং তাকবীর (আল্লাহু আকবার) বলতেন। তারপর তাঁর বাহন তাঁর মুখ যেদিকে ফেরাত, সেদিকেই নামাজ পড়তেন।\" আবু দাউদ এর সঙ্গে কোনো মান উল্লেখ করেননি। বর্ণনাটি সফরে নফল নামাজের, এ আয়াতের উল্লেখ তাতে নেই।"
+          },
+          {
+            "en": "Must such a rider face the qiblah as he begins? Al-Qurtubi names the sides. Ash-Shafi'i, Ahmad and Abu Thawr held to the report of Anas (RA). Malik held that facing it is not required of him, because of the report of Ibn 'Umar (RA), which Muslim records (700), that the Prophet ﷺ used to pray on his mount while coming from Makkah to Madinah, and that 2:115 came down about this. Al-Qurtubi sees no conflict, taking one report as unrestricted and the other as restricted, and himself prefers ash-Shafi'i's view. This article gives no ruling.",
+            "bn": "এমন সওয়ারকে কি নামাজ শুরুর সময় কিবলামুখী হতেই হবে? কুরতুবী দুই পক্ষের নাম বলেন। শাফিঈ, আহমাদ ও আবু সাওর আনাস (রাঃ)-এর বর্ণনা অনুযায়ী মত দিয়েছেন। মালিকের মতে তার জন্য কিবলামুখী হওয়া জরুরি নয়। তাঁর দলিল ইবন উমার (রাঃ)-এর বর্ণনা, যা মুসলিমে আছে (৭০০): মক্কা থেকে মদীনায় আসার পথে নবী ﷺ বাহনের পিঠে নামাজ পড়তেন, আর ২:১১৫ আয়াত এ বিষয়েই নাযিল হয়েছে। কুরতুবী দুই বর্ণনায় কোনো বিরোধ দেখেন না। তাঁর কাছে একটি শর্তহীন, অন্যটি শর্তযুক্ত। তিনি নিজে শাফিঈর মতকে এগিয়ে রাখেন। এ লেখা কোনো ফতোয়া দিচ্ছে না।"
+          },
+          {
+            "en": "The obligatory prayer is another matter. Al-Bukhari (400) has from Jabir (RA) that the Prophet ﷺ prayed on his mount wherever it turned, but when he wanted to pray the obligatory prayer he got down and faced the qiblah. No tafsir fetched here attaches this to the verse; it is a general report about his practice. Set beside the verse, it shows both halves of one habit. What was offered freely went along with the road; for what was owed, the journey stopped and the face was turned.",
+            "bn": "ফরজ নামাজের কথা আলাদা। বুখারীতে (৪০০) জাবির (রাঃ) থেকে এসেছে, নবী ﷺ বাহনের পিঠে নামাজ পড়তেন, বাহন যেদিকেই ঘুরুক। কিন্তু ফরজ নামাজ পড়তে চাইলে নেমে আসতেন, কিবলামুখী হতেন। এখানে দেখা কোনো তাফসীর এ বর্ণনাকে আয়াতটির সঙ্গে যুক্ত করেনি, এ তাঁর আমল নিয়ে একটি সাধারণ বর্ণনা। আয়াতের পাশে রাখলে একই অভ্যাসের দুটি দিক চোখে পড়ে। যা তিনি নিজের ইচ্ছায় বাড়তি পড়তেন, তা চলত পথের সঙ্গে সঙ্গে। আর যা ফরজ, তার জন্য সফরকেই থামতে হতো, মুখ ফিরত কিবলার দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Truth, Whatever One Likes",
+          "bn": "ভালো লাগার আগে সত্য"
+        },
+        "p": [
+          {
+            "en": "Wa-innahu la-l-haqqu min rabbik: and indeed it is the truth from your Lord. At-Tabari takes it to mean the turning itself: facing the Mosque is the truth, with no doubt in it, from your Lord, so keep to it and obey Allah in it. The Muyassar agrees: your turning to it is the established truth from your Lord. As-Sa'di looks at how the sentence is stressed, once by inna and again by the lam, and gives two reasons: so that nobody is left with the slightest doubt, and so that nobody supposes this was done from liking rather than obedience.",
+            "bn": "ওয়া ইন্নাহূ লাল হাক্কু মির রাব্বিক: আর নিশ্চয়ই এ তোমার রবের পক্ষ থেকে সত্য। তাবারীর মতে 'এ' মানে ওই ফেরাটাই। মাসজিদুল হারামের দিকে মুখ করা তোমার রবের পক্ষ থেকে এমন সত্য, যাতে কোনো সন্দেহ নেই। তাই তা ধরে রাখো, তাতে আল্লাহর আনুগত্য করো। মুয়াসসারও একই কথা বলে: তোমার এই মুখ ফেরানো রবের পক্ষ থেকে প্রতিষ্ঠিত সত্য। সা'দী দেখেন কথাটায় জোর কীভাবে পড়েছে, একবার ইন্না দিয়ে, আবার লাম দিয়ে। কারণ দেখান দুটি: কারও মনে যেন সামান্য সন্দেহও না থাকে, আর কেউ যেন না ভাবে যে এ কাজ হয়েছে মনের পছন্দে, আদেশ মানতে নয়।"
+          },
+          {
+            "en": "The second reason answers a thought that 2:144 could leave behind. There Allah promised the Prophet ﷺ a qiblah he would be pleased with, and Ibn Kathir says he was commanded toward the one he had longed to face. A careless hearer might conclude that the direction was only a wish granted. On as-Sa'di's reading, this verse closes that road: the direction was loved, and it was still obedience. 2:147 has just said that the truth is from your Lord, so never be among the doubters. Here the same words rest on a single act of the body.",
+            "bn": "দ্বিতীয় কারণটি এমন এক ভাবনার জবাব, যা ২:১৪৪ পড়ে কারও মনে আসতে পারে। সেখানে আল্লাহ নবী ﷺ-কে এমন কিবলার কথা দিয়েছিলেন, যাতে তিনি সন্তুষ্ট হবেন। ইবন কাসীর বলেন, যে কিবলার দিকে ফিরতে তাঁর মন চাইত, তাঁকে সেটিরই আদেশ দেওয়া হলো। হালকাভাবে শুনলে কেউ ভেবে বসতে পারে, এ শুধু এক ইচ্ছাপূরণ। সা'দীর ব্যাখ্যায় এ আয়াত সে পথ বন্ধ করে দেয়। দিকটি প্রিয় ছিল, তবু তা ছিল আদেশ মানা। একটু আগে ২:১৪৭ বলেছে, সত্য তোমার রবের পক্ষ থেকে, তাই সন্দেহকারীদের দলে যেয়ো না। এখানে সেই একই কথা এসে বসল শরীরের একটিমাত্র কাজের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Do, What You Do",
+          "bn": "তারা যা করে, তোমরা যা করো"
+        },
+        "p": [
+          {
+            "en": "2:144 closed by saying that Allah is not unaware of what they do, straight after mentioning those given the Scripture. This verse closes with almost the same sentence, but it says ta'malun, what you do, all of you. The eye that was on others is now on the ones being commanded. At-Tabari's paraphrase makes the same move: it begins with turn your face, O Muhammad, and goes on to keep to it, in the plural. Al-Baghawi notes that one reciter read the last verb with ya', what they do, and the rest with ta', what you do; he adds no comment.",
+            "bn": "২:১৪৪ শেষ হয়েছিল এই বলে যে তারা যা করে আল্লাহ সে সম্পর্কে গাফিল নন। ঠিক তার আগে ছিল কিতাব পাওয়া মানুষদের কথা। এ আয়াতের শেষটা প্রায় একই, তবে এখানে শব্দটি তা'মালূন: তোমরা সবাই যা করো। যে দৃষ্টি ছিল অন্যদের উপর, তা এবার এসে পড়ল যাদের আদেশ দেওয়া হচ্ছে তাদের উপর। তাবারীর ব্যাখ্যাও এভাবেই এগোয়। শুরু হয় 'হে মুহাম্মাদ, মুখ ফেরাও' দিয়ে, তারপর আসে সবার জন্য 'তোমরা তা ধরে রাখো'। বাগাভী জানান, একজন কারী শেষ ক্রিয়াটি ইয়া দিয়ে পড়েছেন, তারা যা করে। বাকিরা পড়েছেন তা দিয়ে, তোমরা যা করো। তিনি এর বেশি কিছু বলেননি।"
+          },
+          {
+            "en": "At-Tabari explains the clause as record and repayment: Allah is not heedless of your deeds; He keeps count of them for you until He repays you for them on the Day of Resurrection. The Muyassar says the same in brief. As-Sa'di draws out what it asks: He sees you in all your states, so have good manners with Him, and be mindful of Him by doing what He commands and leaving what He forbids, for your deeds will be repaid in full, good for good and evil for evil. The word ghafil itself is traced in the article on 2:140.",
+            "bn": "তাবারী এ কথার ব্যাখ্যা করেন হিসাব আর প্রতিদান দিয়ে: আল্লাহ তোমাদের আমল সম্পর্কে গাফিল নন। তিনি তোমাদের জন্য তা গুনে রাখছেন, কিয়ামতের দিন তার প্রতিদান দেওয়া পর্যন্ত। মুয়াসসার একই কথা বলে সংক্ষেপে। এ কথা মানুষের কাছে কী চায়, সা'দী তা খুলে বলেন। তিনি তোমাদের সব অবস্থায় দেখছেন। তাই তাঁর সঙ্গে আদব রাখো, আদেশ মেনে আর নিষেধ থেকে দূরে থেকে তাঁর প্রতি সজাগ থাকো। তোমাদের আমলের পুরো প্রতিদান দেওয়া হবে, ভালো হলে ভালো, মন্দ হলে মন্দ। গাফিল শব্দটির মূল আলোচনা আছে ২:১৪০ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Whoever Holds Only Part",
+          "bn": "যার মুখস্থ কেবল একটি অংশ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi ends his comment by widening the question. It is reported, he says without a chain, that Ja'far ibn Muhammad was asked why the stories are repeated in the Qur'an. He answered that Allah knew not everyone would memorise the Qur'an. Had a story not been repeated, it might have been with some people and not with others; so it was repeated, that it might be with whoever had memorised only a part. The answer is about stories, not about the qiblah, but al-Qurtubi chose to set it here, under a command that has come more than once.",
+            "bn": "কুরতুবী আলোচনা শেষ করেন প্রশ্নটাকে আরও বড় করে। কোনো সনদ না দিয়ে তিনি বলেন, বর্ণিত আছে যে জাফর ইবন মুহাম্মাদকে জিজ্ঞেস করা হয়েছিল, কুরআনে কাহিনিগুলো বারবার আসে কেন? তিনি জবাব দেন, আল্লাহ জানতেন যে সব মানুষ কুরআন মুখস্থ করবে না। কাহিনি একবারই এলে তা কারও কাছে থাকত, কারও কাছে থাকত না। তাই বারবার আনা হলো, যাতে যে শুধু কিছু অংশ মুখস্থ করেছে তার কাছেও তা থাকে। জবাবটা কাহিনি নিয়ে, কিবলা নিয়ে নয়। তবু কুরতুবী একে রেখেছেন ঠিক এখানে, একাধিকবার আসা এক আদেশের নিচে।"
+          },
+          {
+            "en": "So three uses of saying a thing again now stand side by side in one mufassir's comment on one verse: to settle hearts that found it hard, to reach a case the first telling had not named, and, for the stories, to be there for the person who holds only a little. A reader may take a quiet comfort from the last. Someone who has learned only this page of al-Baqarah has still been given the direction, and has been told in the same breath that it is the truth from his Lord.",
+            "bn": "একই আয়াতের ব্যাখ্যায় একজন মুফাসসিরের কাছে তাহলে আবার বলার তিনটি কাজ পাশাপাশি পাওয়া গেল। যাদের কাছে কঠিন লেগেছিল, তাদের মন থিতু করা। প্রথমবারে যে অবস্থার নাম আসেনি, সেখানে পৌঁছানো। আর কাহিনির বেলায়, অল্প যার কাছে আছে তার কাছেও থাকা। শেষ কথাটিতে পাঠক নীরব এক সান্ত্বনা পেতে পারেন। সূরা বাকারার শুধু এই পাতাটুকু যিনি শিখেছেন, দিকটা তিনিও পেয়ে গেছেন। একই সঙ্গে তাঁকে জানিয়ে দেওয়া হয়েছে, এ তাঁর রবের পক্ষ থেকে সত্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Packing for the Road",
+          "bn": "সফরের ব্যাগ গোছানোর সময়"
+        },
+        "p": [
+          {
+            "en": "This verse names no opponent. The verses around it do, and the commentators there speak of people who objected when the qiblah changed. All of that describes a dispute at that time, and it licenses nothing against any living person or community. What 2:149 asks is addressed to the believer's own face and the believer's own deeds. It gives everybody a reason to look at what happens to his own direction when he leaves the place where he is known.",
+            "bn": "এ আয়াত কোনো প্রতিপক্ষের নাম নেয় না। আশপাশের আয়াতে তাদের কথা আছে, আর কিবলা বদলের সময় যারা আপত্তি তুলেছিল, তাফসীরকারেরা সেখানে তাদের কথা বলেন। সে সবই সেই সময়ের এক বিবাদের বর্ণনা। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি তাতে নেই। ২:১৪৯ কথা বলে মুমিনের নিজের মুখ আর নিজের আমল নিয়ে। চেনা জায়গা ছেড়ে বের হলে নিজের দিকটার কী হয়, তা দেখার কারণ এখানে সবার জন্যই আছে।"
+          },
+          {
+            "en": "So before the next journey, settle two things while the bag is still open: where the prayers will fall on the road, and how you will find the direction when you arrive. Find it before you unpack. Then notice, on the second or third day, what has grown shorter because nobody there expects it of you. And when someone reminds you of a duty you already know, for the second time or the third, try hearing it as this verse was heard on al-Qurtubi's first answer: as care for a heart that finds it heavy.",
+            "bn": "তাই পরের সফরের আগে, ব্যাগ তখনো খোলা, দুটি জিনিস ঠিক করে নিন: পথে নামাজের সময়গুলো কোথায় পড়বে, আর পৌঁছে কিবলা কীভাবে খুঁজে নেবেন। জিনিসপত্র বের করার আগে দিকটা বের করুন। তারপর দ্বিতীয় বা তৃতীয় দিনে খেয়াল করুন, সেখানে কেউ আপনার কাছে আশা করে না বলে কোন আমলটা ছোট হয়ে এসেছে। আর জানা কোনো দায়িত্বের কথা কেউ দ্বিতীয় বা তৃতীয়বার মনে করিয়ে দিলে, কুরতুবীর প্রথম জবাবটা মনে করুন। যে মন ভার অনুভব করছে, কথাটা তার যত্ন নিতেই আবার বলা।"
+          }
+        ]
+      }
+    ]
+  },
   "2:150-151": {
     "sections": [
       {
