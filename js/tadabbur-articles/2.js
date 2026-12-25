@@ -951,6 +951,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Reply Opens With Ala",
+          "bn": "জবাবের শুরু আলা দিয়ে"
+        },
+        "p": [
+          {
+            "en": "Ala innahum hum al-mufsiduna wa-lakin la yash'urun: unquestionably, it is they who are the corrupters, but they perceive it not. The sentence has seven Arabic words, and it answers the claim that closed 2:11, we are but reformers. That claim, and the warning that drew it out, have their own article under 2:11. Here the speaker changes. Writing on 2:13, where the same pattern returns, Ibn Kathir remarks that Allah Himself took charge of answering them in all of these places.",
+            "bn": "আলা ইন্নাহুম হুমুল মুফসিদূনা ওয়ালাকিল লা ইয়াশউরূন: জেনে রাখো, তারাই ফাসাদ সৃষ্টিকারী, কিন্তু তারা তা টের পায় না। আরবিতে বাক্যটি মাত্র সাতটি শব্দের। ২:১১ আয়াত শেষ হয়েছিল তাদের দাবি দিয়ে, আমরা তো কেবল সংশোধনকারী। এ আয়াত সেই দাবির জবাব। দাবিটা আর যে সতর্কবাণীর উত্তরে তা এসেছিল, দুটোরই আলোচনা আছে ২:১১-এর প্রবন্ধে। এখানে বক্তা বদলে গেছে। একই ধাঁচের বাক্য ফিরে আসে ২:১৩ আয়াতে। সেখানে ইবন কাসীর বলেন, এই সব জায়গাতেই আল্লাহ নিজে তাদের জবাব দেওয়ার ভার নিয়েছেন।"
+          },
+          {
+            "en": "The first word is a call to attention. Al-Baghawi describes ala as a word of alerting, by which the person addressed is made to take notice. What follows is a flat contradiction. At-Tabari calls it Allah's denial of the hypocrites in what they claimed, and al-Qurtubi calls it a reply to them and a denial of what they said. Al-Qurtubi also passes on a remark from those who study meanings: whoever makes a show of a claim has lied. The evidence they offer is this verse, and he adds that the remark is sound.",
+            "bn": "প্রথম শব্দটাই কান খাড়া করার ডাক। বাগাভী বলেন, আলা সতর্ক করার শব্দ, যাকে বলা হচ্ছে তার মনোযোগ এতে টেনে আনা হয়। তারপর আসে সরাসরি প্রত্যাখ্যান। তাবারীর ভাষায়, মুনাফিকরা যা দাবি করেছিল আল্লাহ এখানে তাকে মিথ্যা বলে দিলেন। কুরতুবীও বলেন, এ হলো তাদের কথার জবাব, সে কথাকে মিথ্যা সাব্যস্ত করা। অর্থ নিয়ে যাঁরা গবেষণা করেন, তাঁদের একটি মন্তব্যও কুরতুবী তুলে দেন: যে দাবি জাহির করে বেড়ায়, সে মিথ্যা বলে। তাঁরা প্রমাণ হিসেবে এ আয়াতটিই আনেন। কুরতুবী যোগ করেন, কথাটা সঠিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Work Done by Hum",
+          "bn": "ছোট্ট হুম শব্দের কাজ"
+        },
+        "p": [
+          {
+            "en": "The sentence could have run innahum al-mufsidun. The verse adds hum, they, once more. Al-Qurtubi sets out three ways to read it. It may be a subject with al-mufsidun as its predicate, the pair together completing inna. It may be emphasis for the pronoun already inside innahum. Or it may be a separator, which the Kufans call a support, so that the underlying sentence is simply: they are the corrupters. He refers back to 2:5, it is those who are the successful, where the same hum stands, and he does not choose between the readings.",
+            "bn": "বাক্যটি ইন্নাহুমুল মুফসিদূন বললেও চলত। আয়াত সেখানে আরেকবার বসিয়েছে হুম, অর্থাৎ তারা। কুরতুবী শব্দটি পড়ার তিনটি পথ দেখান। হুম হতে পারে নতুন বাক্যের শুরু, যার খবর আল-মুফসিদূন, আর দুয়ে মিলে ইন্না-র কথা পূর্ণ করে। হতে পারে ইন্নাহুম শব্দের ভেতরে আগেই থাকা তারা-র উপর জোর। আবার হতে পারে মাঝখানের বিভাজক, কুফার ব্যাকরণবিদেরা যাকে বলেন খুঁটি। তখন মূল কথাটা দাঁড়ায়: তারা ফাসাদকারী। তিনি ২:৫ আয়াতের কথা মনে করিয়ে দেন, তারাই সফলকাম, সেখানেও একই হুম। কোনো পথকে তিনি আলাদা করে বেছে নেননি।"
+          },
+          {
+            "en": "The effect is easier to feel than to parse. As-Sa'di explains that their words, we are but reformers, confined reform to their own side, and carried inside them the suggestion that the believers were not people of reform. So Allah turned the claim over upon them. Of the twin sentence in 2:13, Ibn Kathir says Allah stressed it and confined the foolishness to them. At-Tabari ends his comment by drawing the same line from the other side: the corrupters are these people, not the believers who urge them to justice and forbid them to disobey Allah on His earth.",
+            "bn": "ব্যাকরণ যা-ই হোক, জোরটা কানে ধরা পড়ে। সা'দী বলেন, আমরা তো কেবল সংশোধনকারী, এ কথায় তারা সংশোধনকে শুধু নিজেদের ভাগে রেখেছিল। এর ভেতরে লুকিয়ে ছিল আরেক ইঙ্গিত: মুমিনরা সংশোধনের লোক নয়। তাই আল্লাহ দাবিটা তাদের দিকেই উল্টে দিলেন। ২:১৩ আয়াতের যমজ বাক্যটি নিয়ে ইবন কাসীর বলেন, আল্লাহ কথাটা জোর দিয়ে বলেছেন এবং নির্বুদ্ধিতাকে তাদের মধ্যেই সীমাবদ্ধ করেছেন। তাবারী একই রেখা টানেন অন্য পাশ থেকে: ফাসাদকারী এরাই, সেই মুমিনরা নন যাঁরা তাদের ন্যায়ের কথা বলেন আর আল্লাহর জমিনে তাঁর নাফরমানি করতে নিষেধ করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ruin Within, Ruin Around",
+          "bn": "ভেতরে নষ্ট, চারপাশেও নষ্ট"
+        },
+        "p": [
+          {
+            "en": "What does al-mufsidun hold? At-Tabari unfolds it into four descriptions: those who oppose Allah's command, overstep His limits, commit acts of disobedience to Him, and abandon what He made obligatory. Al-Baghawi sorts the harm by who suffers it: themselves, through disbelief, and other people, through being held back from faith. As-Sa'di counts disbelief in Allah's signs, barring people from His path, trying to deceive Him and His friends, siding with those at war with Him and His Messenger ﷺ, and then claiming that all this was reform. Is there, he asks, any corruption beyond this corruption?",
+            "bn": "আল-মুফসিদূন শব্দটার ভেতরে কী আছে? তাবারী একে চারটি বর্ণনায় খুলে দেন: যারা আল্লাহর হুকুমের বিরোধিতা করে, তাঁর সীমা ছাড়িয়ে যায়, তাঁর নাফরমানিতে নামে আর তাঁর ফরজ ছেড়ে দেয়। বাগাভী দেখান ক্ষতিটা কার কার উপর পড়ে। কুফরি দিয়ে তারা নিজেদের নষ্ট করেছে, আর ঈমান থেকে আটকে রেখে নষ্ট করেছে অন্য মানুষকে। সা'দীর তালিকায় আছে আল্লাহর আয়াত অস্বীকার, তাঁর পথে বাধা দেওয়া, তাঁকে ও তাঁর প্রিয় বান্দাদের ধোঁকা দেওয়ার চেষ্টা, আল্লাহ ও তাঁর রাসূল ﷺ-এর বিরুদ্ধে যুদ্ধরতদের পক্ষ নেওয়া। এর উপর আবার দাবি, এটাই নাকি সংশোধন। সা'দী প্রশ্ন করেন, এই ফাসাদের পর আর কোনো ফাসাদ বাকি থাকে কি?"
+          },
+          {
+            "en": "As-Sa'di also explains why sin counts as corruption on the earth, and he gives two reasons. Disobedience brings blights that spoil what grows on the ground: grain, fruit, trees and plants. And the earth is set right by being filled with faith in Allah and obedience to Him. For that, he says, Allah created people, settled them on it and let provision flow to them, so that they might use it to obey Him. To do the opposite there is to work for the earth's ruin and turn it from the purpose it was made for.",
+            "bn": "গুনাহকে জমিনের ফাসাদ বলা হবে কেন? সা'দী দুটি কারণ দেন। নাফরমানির কারণে নানা দুর্যোগ আসে, তাতে জমিনের উপরের শস্য, ফল, গাছপালা আর উদ্ভিদ নষ্ট হয়। আর জমিন ঠিক থাকে তখনই, যখন তা আল্লাহর প্রতি ঈমান ও তাঁর আনুগত্যে আবাদ হয়। তিনি বলেন, এ জন্যই আল্লাহ মানুষকে সৃষ্টি করেছেন, জমিনে বসতি দিয়েছেন, রিযিকের ধারা বইয়ে দিয়েছেন, যাতে তারা এসব কাজে লাগিয়ে তাঁর আনুগত্য করে। সেখানে উল্টো কাজ করা মানে জমিনকে উজাড় করার চেষ্টা, যে উদ্দেশ্যে তার সৃষ্টি তা থেকে তাকে সরিয়ে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Harm That Raises No Alarm",
+          "bn": "যে ক্ষতিতে সাড়া জাগে না"
+        },
+        "p": [
+          {
+            "en": "How can people corrupt and not perceive it? Ma'arif al-Qur'an, treating 2:11 and 2:12 together, separates two kinds of disorder. Some acts are known to everyone as harmful, such as theft, robbery and murder, and any person of conscience keeps away from them. Others do not look like disorder from outside. They work unseen, wear down people's morals, and so open the door to every other kind. The hypocrites, it says, kept clear of the first kind and rested their denial on that. Meanwhile malice and envy had led them to plot with the enemies of the Muslims.",
+            "bn": "মানুষ ফাসাদ করবে অথচ টের পাবে না, এ কেমন করে হয়? মাআরিফুল কুরআন ২:১১ ও ২:১২ একসঙ্গে আলোচনা করতে গিয়ে বিশৃঙ্খলাকে দুই ভাগে ভাগ করে। কিছু কাজ যে ক্ষতিকর তা সবাই জানে, যেমন চুরি, ডাকাতি, খুন। বিবেকবান মানুষ এসব থেকে দূরে থাকে। আর কিছু কাজ বাইরে থেকে দেখতে মোটেও ক্ষতিকর লাগে না। সেগুলো চোখের আড়ালে কাজ করে, মানুষের চরিত্র ক্ষইয়ে দেয়, আর এভাবে সব রকম অনাচারের দরজা খুলে দেয়। মাআরিফ বলে, মুনাফিকরা প্রথম ধরনের কাজ থেকে দূরে থাকত, আর তাদের অস্বীকারের ভরসা ছিল সেটাই। অথচ বিদ্বেষ আর হিংসা তাদের মুসলিমদের শত্রুদের সঙ্গে ষড়যন্ত্রে নামিয়েছিল।"
+          },
+          {
+            "en": "The second kind is the harder to cure. A robber can be restrained by law, Ma'arif observes, but laws are written and carried out by human beings, and when people lose their humanity no statute repairs the damage. That is why, it says, the Prophet ﷺ gave his whole attention to forming human beings, through the fear of Allah and concern for the reckoning. The remedy fits this verse. No guard can arrest what the offender himself does not feel. Only a heart that expects to be questioned will go looking for it.",
+            "bn": "দ্বিতীয় ধরনটা সারানোই কঠিন। মাআরিফের কথা হলো, ডাকাতকে আইন দিয়ে ঠেকানো যায়। কিন্তু আইন বানায় মানুষ, চালায়ও মানুষ। মানুষ যখন মনুষ্যত্ব হারায়, তখন কোনো আইনই সে ক্ষতি সারাতে পারে না। তাই নবী ﷺ তাঁর সবটুকু মনোযোগ দিয়েছিলেন মানুষ গড়ার কাজে, আল্লাহর ভয় আর হিসাবের চিন্তা দিয়ে। এ আয়াতের সঙ্গে প্রতিকারটা মিলে যায়। যে অপরাধ অপরাধী নিজেই টের পায় না, কোনো পাহারাদার তাকে ধরতে পারে না। তাকে খুঁজে বের করে কেবল সেই অন্তর, যে জানে একদিন জবাব দিতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was It They Missed?",
+          "bn": "তারা আসলে কী টের পায়নি"
+        },
+        "p": [
+          {
+            "en": "The verse says they do not perceive and leaves unsaid what escapes them. Ibn Kathir supplies it: the thing they lean on and call reform is corruption itself, yet in their ignorance they do not sense that it is corruption. The Muyassar says the same, but names a second cause beside ignorance: stubbornness. The first of al-Baghawi's two explanations runs along this line. They do not know that they are corrupters, because they suppose that the disbelief they keep hidden is something sound.",
+            "bn": "আয়াত বলছে তারা টের পায় না, কিন্তু কী টের পায় না তা বলেনি। ইবন কাসীর ফাঁকটা পূরণ করেন: যে কাজের উপর তারা ভর করে আছে আর যাকে সংশোধন বলে দাবি করছে, সেটাই আসল ফাসাদ। অথচ মূর্খতার কারণে তারা বোঝে না যে সেটা ফাসাদ। মুয়াসসারও তা-ই বলে, তবে মূর্খতার পাশে আরেকটা কারণ রাখে: জেদ। বাগাভীর দুটি ব্যাখ্যার প্রথমটিও এই ধারার। তারা যে ফাসাদকারী তা তারা জানে না, কারণ মনের ভেতর লুকিয়ে রাখা কুফরিকেই তারা ভালো কিছু ভাবে।"
+          },
+          {
+            "en": "Two other answers are offered. Al-Baghawi adds, with the words it was said, that they do not know the punishment Allah has prepared for them. Al-Qurtubi relays an answer from Ibn Kaysan: they practised corruption in secret while displaying uprightness, and did not perceive that their affair was becoming plain to the Prophet ﷺ. So the unnoticed thing may be what the deed is, where it leads, or who has already seen it. Neither commentator chooses, and the readings are left side by side here too.",
+            "bn": "অজানা জিনিসটা নিয়ে আরও দুটি জবাব আছে। বাগাভী 'বলা হয়' শব্দে যোগ করেন, আল্লাহ তাদের জন্য যে শাস্তি তৈরি রেখেছেন, সেটাই তারা জানে না। কুরতুবী ইবন কায়সানের একটি জবাব তুলে দেন: তারা গোপনে ফাসাদ করত আর বাইরে ভালোমানুষি দেখাত, কিন্তু টের পায়নি যে তাদের ব্যাপারটা নবী ﷺ-এর সামনে প্রকাশ হয়ে যাচ্ছে। তাহলে অজানা জিনিসটা হতে পারে কাজটার আসল পরিচয়, হতে পারে তার পরিণতি, কিংবা হতে পারে কে তা আগেই দেখে ফেলেছে। দুই মুফাসসিরের কেউই বাছাই করেননি, এখানেও মতগুলো পাশাপাশি রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Is Not Knowing an Excuse?",
+          "bn": "না জানা কি কোনো অজুহাত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's quotation from Ibn Kaysan begins with an objection a fair reader might raise. What blame falls on someone who does not know he is causing corruption? Surely a person is blamed when he knows it and does it anyway. Ibn Kaysan gives two answers. On the first, the corruption was done in secret behind a show of uprightness, and what they missed was that it had come to light. On the second, their corruption truly seemed sound to them, and still they had disobeyed Allah and His Messenger ﷺ, because they had given up making the truth clear and following it.",
+            "bn": "কুরতুবী ইবন কায়সানের যে কথা তুলে দেন, তার শুরু এক আপত্তি দিয়ে। ন্যায়বান পাঠকের মনেও প্রশ্নটা আসতে পারে। যে জানেই না সে ফাসাদ করছে, তার আবার দোষ কী? দোষ তো হবে তখন, যখন সে জেনেশুনে ফাসাদ করে। ইবন কায়সান দুটি জবাব দেন। প্রথম জবাবে, ফাসাদটা চলত গোপনে, ভালোমানুষির আড়ালে। তারা টের পায়নি যে ব্যাপারটা ফাঁস হয়ে গেছে। দ্বিতীয় জবাবে, নিজেদের ফাসাদকে তারা সত্যিই ভালো মনে করত। তবু তারা আল্লাহ ও তাঁর রাসূল ﷺ-এর নাফরমানি করেছে, কারণ সত্যকে স্পষ্ট করা আর সত্যের অনুসরণ, দুটোই তারা ছেড়ে দিয়েছিল।"
+          },
+          {
+            "en": "As-Sa'di reaches a similar place by separating two kinds of knowing. They did not know with a knowledge that benefits them, he says, although they did know with a knowledge by which Allah's proof stands against them. A truth can be in a person's possession and do nothing for him. What at-Tabari concludes from this verse about punishment is set out in the article on 2:11. Here it is enough to notice that the gap is not presented as innocent: Ibn Kaysan's second answer puts neglected truth behind it, and the Muyassar puts stubbornness.",
+            "bn": "সা'দী কাছাকাছি জায়গায় পৌঁছান দুই রকম জানার পার্থক্য করে। তিনি বলেন, যে জ্ঞান উপকারে আসে, সে জ্ঞান তাদের ছিল না। তবে যতটুকু জানলে আল্লাহর দলিল তাদের বিরুদ্ধে প্রতিষ্ঠিত হয়, ততটুকু তারা জানত। সত্য মানুষের জানা থাকতে পারে, অথচ তাতে তার কোনো লাভ নাও হতে পারে। এ আয়াত থেকে শাস্তি বিষয়ে তাবারী যে সিদ্ধান্ত টানেন, তা ২:১১-এর প্রবন্ধে আছে। এখানে শুধু এটুকু খেয়াল করার মতো, এই টের না পাওয়াকে নির্দোষ বলে দেখানো হয়নি। ইবন কায়সানের দ্বিতীয় জবাবে এর পেছনে আছে ছেড়ে দেওয়া সত্য, আর মুয়াসসারে আছে জেদ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Breaking What He Thinks He Mends",
+          "bn": "জোড়া দিতে গিয়ে ভাঙা"
+        },
+        "p": [
+          {
+            "en": "Three verses in this passage end with a failure of awareness. 2:9 closes with they do not perceive, 2:12 says it again, and 2:13 closes with they do not know. Al-Qurtubi says the wording of 2:13 is like that of 2:12, and gives as its cause the rust that lies over their hearts. The build of our verse sharpens the point. Lakin, but, he explains, stresses and corrects, so it must have an affirmation and a denial on its two sides. They are the corrupters: affirmed. They perceive it: denied.",
+            "bn": "এই অংশের তিনটি আয়াত শেষ হয়েছে না বোঝার কথা দিয়ে। ২:৯ আয়াতের শেষে আছে তারা টের পায় না, ২:১২ আয়াতে আবার সেই কথা, আর ২:১৩ আয়াতের শেষে তারা জানে না। কুরতুবী বলেন, ২:১৩ আয়াতের কথাটা ২:১২ আয়াতের মতোই। এর কারণ হিসেবে তিনি বলেন তাদের অন্তরের উপর জমে থাকা মরিচার কথা। এ আয়াতের গড়নও কথাটাকে ধারালো করে। তিনি বোঝান, লাকিন অর্থাৎ কিন্তু শব্দটা জোর দেয় আর আগের কথার ভুল ধারণা শুধরে দেয়, তাই তার দুই পাশে থাকতে হয় স্বীকার আর অস্বীকার। তারা ফাসাদকারী: স্বীকার। তারা তা টের পায়: অস্বীকার।"
+          },
+          {
+            "en": "At-Tabari's comment on 2:13 reads almost like a second comment on this verse. The fool, he writes, corrupts where he sees himself setting right, and loses where he sees himself guarding. So too the hypocrite: he disobeys his Lord where he thinks he is obeying, and harms himself where he reckons he is doing himself good. Then he quotes 2:12 as the place where Allah described them so. 18:104 uses similar language of those whose effort went astray while they reckoned they were doing well, and the article on 18:103 takes it up.",
+            "bn": "২:১৩ আয়াতের ব্যাখ্যায় তাবারী যা লিখেছেন, তা প্রায় এ আয়াতেরই দ্বিতীয় ব্যাখ্যার মতো। তিনি বলেন, নির্বোধ ফাসাদ করে সেখানেই, যেখানে সে ভাবে ঠিক করছে। আর নষ্ট করে সেখানেই, যেখানে সে ভাবে আগলে রাখছে। মুনাফিকও তেমনি। যেখানে সে ভাবে রবের আনুগত্য করছে, সেখানেই তাঁর নাফরমানি করে। যেখানে ভাবে নিজের ভালো করছে, সেখানেই নিজের ক্ষতি করে। এরপর তিনি ২:১২ আয়াতটিই উদ্ধৃত করেন, কারণ আল্লাহ তাদের এভাবেই বর্ণনা করেছেন। ১৮:১০৪ আয়াতেও কাছাকাছি কথা আছে: যাদের চেষ্টা বিফলে গেছে, অথচ তারা ভাবত তারা ভালো কাজই করছে। সে আলোচনা আছে ১৮:১০৩-এর প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sound Heart, Spoiled Heart",
+          "bn": "ভালো অন্তর, নষ্ট অন্তর"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read for this verse attaches a hadith to it. A general narration, not tied to the verse, shares its vocabulary. Al-Bukhari (52) records from an-Nu'man ibn Bashir (RA) a longer hadith of the Prophet ﷺ on the lawful and the unlawful. It closes with the heart, a small piece of flesh whose soundness makes the whole body sound and whose spoiling spoils it all. The article on 2:7 quotes that ending, and 88:4 an earlier part. The Arabic verbs there are salahat and fasadat, from the same roots as muslihun in 2:11 and mufsidun here, and the closing sentence opens with the same ala.",
+            "bn": "এ আয়াতের জন্য পড়া কোনো তাফসীরে এর সঙ্গে হাদীস জোড়া হয়নি। তবে একটি সাধারণ হাদীস আছে, এ আয়াতের সঙ্গে বাঁধা নয়, কিন্তু শব্দে মিল আছে। নুমান ইবন বশীর (রাঃ) থেকে বুখারী (৫২) হালাল-হারাম নিয়ে নবী ﷺ-এর একটি দীর্ঘ হাদীস বর্ণনা করেন। তার শেষ কথা অন্তর নিয়ে। শরীরের ছোট্ট এই গোশতের টুকরো ভালো থাকলে গোটা শরীর ভালো থাকে, আর নষ্ট হলে গোটা শরীরই নষ্ট হয়। সেই শেষ অংশের পাঠ আছে ২:৭ আয়াতের প্রবন্ধে, আর আগের একটি অংশ ৮৮:৪ আয়াতের প্রবন্ধে। আরবিতে ক্রিয়া দুটি সালাহাত আর ফাসাদাত। ২:১১ আয়াতের মুসলিহূন আর এ আয়াতের মুফসিদূন এসেছে ওই একই দুই ধাতু থেকে। শেষ বাক্যটির শুরুও সেই একই আলা দিয়ে।"
+          },
+          {
+            "en": "A second general narration speaks to the dulled sense itself. Al-Bukhari (6492) records from Ghaylan that Anas (RA) said: \"You people do (bad) deeds (commit sins) which seem in your eyes as tiny (minute) than hair while we used to consider those (very deeds) during the life-time of the Prophet (ﷺ) as destructive sins.\" Anas (RA) is setting his listeners beside the people of the Prophet's ﷺ own time. The deeds had not grown lighter; the eye that weighed them had changed. The Arabic word is al-mubiqat, and al-Bukhari himself explains it as the things that destroy.",
+            "bn": "আরেকটি সাধারণ বর্ণনা কথা বলে এই ভোঁতা হয়ে যাওয়া অনুভূতি নিয়েই। গায়লান থেকে বুখারী (৬৪৯২) বর্ণনা করেন, আনাস (রাঃ) বলেছিলেন: \"তোমরা এমন সব (মন্দ) কাজ করো, যা তোমাদের চোখে চুলের চেয়েও সূক্ষ্ম, অথচ নবী ﷺ-এর যুগে আমরা সেগুলোকে ধ্বংসকারী গুনাহ মনে করতাম।\" (আমাদের অনুবাদ) আনাস (রাঃ) এখানে শ্রোতাদের পাশে রাখছেন নবী ﷺ-এর যুগের মানুষদের। কাজগুলো হালকা হয়ে যায়নি, বদলে গেছে মাপার চোখ। আরবি শব্দটি আল-মুবিকাত, বুখারী নিজেই তার অর্থ বলেছেন: যা ধ্বংস করে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verdict That Is Not Ours",
+          "bn": "এ রায় দেওয়ার মালিক আমরা নই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: the hypocrites of whom this passage speaks, whose hidden state Allah knew and disclosed. The word hum is His, and so is the verdict. It licenses nothing against any living person or community. Nobody may take it up to brand an opponent, a group or a nation as corrupters who do not know it, nor treat a person's denial as proof of guilt. Ma'arif al-Qur'an, citing 2:220 here, says that Allah alone knows the states of hearts and their intentions.",
+            "bn": "কথাটা পরিষ্কার করে বলা দরকার। এ আয়াত যাদের কথা বলে, কেবল তাদের কথাই বলে: এ অংশে বর্ণিত সেই মুনাফিকরা, যাদের ভেতরের অবস্থা আল্লাহ জানতেন এবং জানিয়ে দিয়েছেন। হুম শব্দটি তাঁর, রায়ও তাঁর। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। প্রতিপক্ষ, কোনো দল বা জাতিকে না-জানা ফাসাদকারী বলে দাগিয়ে দিতে এ আয়াত হাতে নেওয়া যাবে না। কেউ অভিযোগ অস্বীকার করলে সেটাকেও দোষের প্রমাণ ধরা যাবে না। মাআরিফুল কুরআন এখানে ২:২২০ আয়াত এনে বলে, অন্তরের অবস্থা আর নিয়ত জানেন একমাত্র আল্লাহ।"
+          },
+          {
+            "en": "Turned inward, the verse is frightening, because the people it describes did not know it described them. So feeling at ease proves little, and the better tests lie outside the feeling. At-Tabari's four descriptions can be turned into questions: have I opposed a command, crossed a limit, gone into disobedience, left a duty undone? A sincere warning can be heard to its end. And Allah can be asked, in your own words: show me the fault I cannot see in myself, before the Day of reckoning shows it to me.",
+            "bn": "নিজের দিকে ফেরালে আয়াতটা ভয় ধরায়, কারণ যাদের কথা হচ্ছে তারা জানতই না যে কথাটা তাদের নিয়ে। তাই মনে অস্বস্তি নেই, এতে তেমন কিছু প্রমাণ হয় না। মাপকাঠি খুঁজতে হবে অনুভূতির বাইরে। তাবারীর চারটি বর্ণনাকেই প্রশ্ন বানিয়ে নেওয়া যায়: আমি কি কোনো হুকুমের বিরুদ্ধে গেছি, কোনো সীমা ছাড়িয়েছি, কোনো নাফরমানিতে নেমেছি, কোনো ফরজ ফেলে রেখেছি? আন্তরিক সতর্কবাণী শেষ পর্যন্ত শোনা যায়। আর নিজের ভাষায় আল্লাহর কাছে চাওয়া যায়: আমার যে দোষ আমি দেখি না, হিসাবের দিন আসার আগেই তা আমাকে দেখিয়ে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "2:14-16": {
     "sections": [
       {

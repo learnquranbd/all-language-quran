@@ -58853,6 +58853,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The heavens and the earth are Allah's kingdom: accept His commands even when they change your plans, rely on Him first, and see the people who help you as carriers of His help.",
     "lessonBn": "আসমান ও জমিনের রাজত্ব আল্লাহর। তাঁর আদেশ নিজের পরিকল্পনা বদলে দিলেও মেনে নিন, সবার আগে তাঁর উপর ভরসা করুন, আর যারা আপনাকে সাহায্য করে তাদের দেখুন তাঁরই সাহায্যের বাহক হিসেবে।"
+  },
+  "2:12": {
+    "reflectionEn": "They had given their answer and were satisfied with it. Then comes a sentence that begins like a hand on the shoulder: listen, it is they who are the corrupters. The heaviest part is kept for the end: but they do not perceive it. I usually trust an inner alarm. If something I did were truly wrong, surely I would feel it. This verse takes that comfort away. A heart can grow so used to its own damage that the damage begins to feel like order. So a quiet conscience is not yet proof. I need a measure outside my own feeling: what Allah commanded, what a sincere friend tells me, and what my conduct leaves behind in other people.",
+    "reflectionBn": "তারা জবাব দিয়ে ফেলেছে, নিজেদের জবাবে তারা সন্তুষ্টও। তখনই এমন এক বাক্য আসে, যেন কেউ কাঁধে হাত রেখে থামাল: শোনো, ফাসাদকারী আসলে তারাই। সবচেয়ে ভারী কথাটা রাখা হয়েছে শেষে: কিন্তু তারা টের পায় না। আমি সাধারণত ভেতরের একটা সংকেতের উপর ভরসা করি। ভাবি, সত্যিই ভুল কিছু করলে মনে তো একটু হলেও খচখচ করত। এ আয়াত সেই সান্ত্বনা কেড়ে নেয়। অন্তর নিজের ক্ষতিতে এমন অভ্যস্ত হয়ে যেতে পারে যে ক্ষতিটাকেই স্বাভাবিক মনে হয়। তাই মন চুপ থাকা মানেই সব ঠিক আছে, এমন নয়। আমার দরকার অনুভূতির বাইরের মাপকাঠি: আল্লাহ কী হুকুম দিয়েছেন, আন্তরিক বন্ধু কী বলছে, আর আমার আচরণ অন্য মানুষের জীবনে কী রেখে যাচ্ছে।",
+    "pointsEn": [
+      "What have I grown so used to doing that I no longer feel anything when I do it?",
+      "Do I treat a quiet conscience as proof that I am right, and when did it last mislead me?",
+      "If I look at the people around me instead of my intentions, what does my conduct leave behind?",
+      "Which truth have I known for a long time without letting it change anything?",
+      "Do I use a verse like this to find fault in someone else before I have held it up to myself?"
+    ],
+    "pointsBn": [
+      "কোন কাজটা করতে করতে আমি এমন অভ্যস্ত হয়ে গেছি যে এখন আর কিছুই অনুভব করি না?",
+      "মনে খচখচ না করলেই কি আমি ধরে নিই যে আমি ঠিক? শেষ কবে এই ভরসা আমাকে ভুল পথে নিয়েছিল?",
+      "নিজের নিয়তের দিকে না তাকিয়ে যদি চারপাশের মানুষগুলোর দিকে তাকাই, আমার আচরণ তাদের জীবনে কী রেখে যাচ্ছে?",
+      "কোন সত্যটা আমি বহুদিন ধরে জানি, অথচ তাতে আমার জীবনে কিছুই বদলায়নি?",
+      "এমন আয়াত শুনে আমি কি আগে অন্যের দোষ খুঁজি, নাকি আগে নিজের সামনে ধরি?"
+    ],
+    "lessonEn": "Do not take a quiet conscience as proof that all is well; measure your deeds by what Allah commanded, and ask Him to show you the harm you cannot feel.",
+    "lessonBn": "মন চুপ আছে বলেই সব ঠিক আছে ভাববেন না। নিজের কাজ আল্লাহর হুকুমের সঙ্গে মিলিয়ে দেখুন, আর যে ক্ষতি আপনি টের পান না তা দেখিয়ে দিতে তাঁর কাছে চান।"
   }
 };
 
