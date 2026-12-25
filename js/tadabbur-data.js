@@ -62573,6 +62573,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let what you say about Allah reach your worship, your thanks and your intentions, and ask Him daily to guard you from the shirk you may not notice in yourself.",
     "lessonBn": "আল্লাহ সম্পর্কে মুখে যা বলেন, তা আপনার ইবাদত, শোকর আর নিয়ত পর্যন্ত পৌঁছাক। আর যে শিরক নিজের ভেতরে হয়তো চোখেই পড়ে না, তা থেকে রোজ তাঁর কাছে আশ্রয় চান।"
+  },
+  "12:37": {
+    "reflectionEn": "Two prisoners have told him their dreams and are waiting. He begins with their food: none will come to you but I will have told you its meaning first. Then, before he interprets anything, he says where the knowledge is from: this is of what my Lord has taught me. And he says where he stands, clear of a people who do not believe in Allah and deny the Hereafter. He was never one of them; to leave, here, is to have no part in it. I notice the order. The Giver is named before the gift is used. When people come to me for something I know, whom do they leave thinking of? And can I be this clear about my faith and this kind to whoever asked?",
+    "reflectionBn": "দুই বন্দি তাঁকে স্বপ্নের কথা বলেছে, এখন উত্তরের অপেক্ষায়। তিনি শুরু করলেন তাদের খাবারের কথা দিয়ে: যে খাবারই তোমাদের কাছে আসুক, আসার আগেই আমি তার অর্থ বলে দেব। তারপর কোনো ব্যাখ্যা দেওয়ার আগেই জানিয়ে দিলেন এ জ্ঞান কোথা থেকে: আমার রব আমাকে যা শিখিয়েছেন, এ তারই অংশ। আর বললেন তিনি কোথায় দাঁড়িয়ে: যারা আল্লাহর উপর ঈমান রাখে না আর আখেরাত অস্বীকার করে, তাদের পথের সঙ্গে তাঁর কোনো সম্পর্ক নেই। তিনি কখনো তাদের একজন ছিলেন না। ছেড়ে দেওয়া মানে এখানে সেই পথে কোনো অংশই না রাখা। ক্রমটা আমার চোখে পড়ে। দান কাজে লাগানোর আগেই দাতার নাম। আমার জানা কোনো কিছুর জন্য মানুষ যখন আমার কাছে আসে, ফেরার সময় তাদের মনে কে থাকে? নিজের ঈমানের কথায় আমি কি এতটা স্পষ্ট, আর যে জানতে এল তার প্রতি এতটা দয়ালু হতে পারি?",
+    "pointsEn": [
+      "What do I know or do well that people come to me for, and when did I last say aloud that Allah taught it to me?",
+      "Who is waiting on an answer from me right now, and could I at least tell them today when it will come?",
+      "Is there a habit or belief around me that I should be clear of, even though I have never taken part in it?",
+      "When I have to give someone hard news, do I think about what they need to hear first?",
+      "Would the people I live and work with know, from my own words, that I expect to meet Allah?"
+    ],
+    "pointsBn": [
+      "আমার কোন জ্ঞান বা দক্ষতার জন্য মানুষ আমার কাছে আসে? এটা যে আল্লাহই শিখিয়েছেন, সে কথা শেষ কবে মুখে বলেছি?",
+      "এ মুহূর্তে কে আমার উত্তরের অপেক্ষায় আছে? উত্তরটা কবে পাবে, অন্তত সেটুকু কি আজই তাকে জানাতে পারি?",
+      "আমার চারপাশে এমন কোনো অভ্যাস বা বিশ্বাস কি আছে, যাতে আমি কখনো জড়াইনি, তবু যা থেকে আমার স্পষ্ট দূরত্ব থাকা দরকার?",
+      "কাউকে কঠিন খবর দিতে হলে আমি কি ভাবি, তার আগে কোন কথাটা শোনা দরকার?",
+      "আমার ঘরের আর কাজের মানুষেরা কি আমার নিজের মুখের কথা থেকে জানে যে আমি আল্লাহর সামনে দাঁড়ানোর অপেক্ষায় আছি?"
+    ],
+    "lessonEn": "Before people admire what you know, tell them who taught you. Put a waiting heart at ease, and be clear about your faith without being harsh to the one who asked.",
+    "lessonBn": "আপনার জ্ঞান দেখে মানুষ মুগ্ধ হওয়ার আগেই বলুন কে শিখিয়েছেন। অপেক্ষায় থাকা মনকে আশ্বস্ত করুন, আর যে জানতে এসেছে তার প্রতি রূঢ় না হয়ে নিজের ঈমানের কথা স্পষ্ট রাখুন।"
   }
 };
 

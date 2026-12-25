@@ -3055,6 +3055,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:37": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Answer That Begins With Food",
+          "bn": "উত্তর শুরু হলো খাবার দিয়ে"
+        },
+        "p": [
+          {
+            "en": "Two young men have told Yusuf (AS) their dreams and asked what they mean, for they see him as a man who does good (12:36). This verse opens his reply. In its twenty-six Arabic words he says nothing yet of the wine, the bread on the head or the birds. He speaks of food: no food that you are provided with will come to you, but I will have informed you of its ta'wil before it comes to you.",
+            "bn": "দুই যুবক ইউসুফ (আঃ)-কে তাদের স্বপ্ন বলেছে, অর্থ জানতে চেয়েছে। তারা তাঁকে সৎকর্মশীল মানুষ হিসেবে দেখে (১২:৩৬)। তাঁর জবাবের শুরু এই আয়াতে। আরবিতে ছাব্বিশটি শব্দ। অথচ মদ, মাথার উপরের রুটি বা পাখি, কোনোটার কথাই এখানে এখনো আসেনি। এসেছে খাবারের কথা। তিনি বললেন, তোমাদের যে খাবার দেওয়া হয়, তা তোমাদের কাছে পৌঁছানোর আগেই আমি তার তা'বীল তোমাদের জানিয়ে দেব।"
+          },
+          {
+            "en": "The reply moves in three steps. First an offer about food. Then its source: that is part of what my Lord has taught me. Then where he stands: I have left the milla, the religious way, of a people who do not believe in Allah and who deny the Hereafter. The commentators pause over each step. Which food did he mean? Why not explain the dreams at once? And what can left mean, said by a prophet who had never walked that road?",
+            "bn": "জবাবটায় তিনটি ধাপ। প্রথমে খাবার নিয়ে আশ্বাস। এরপর এ জ্ঞানের উৎস: আমার রব আমাকে যা শিখিয়েছেন, এ তারই অংশ। সবশেষে নিজের অবস্থান: যারা আল্লাহর উপর ঈমান রাখে না আর আখেরাত অস্বীকার করে, আমি তাদের মিল্লাত, তাদের ধর্মপথ, ছেড়ে দিয়েছি। তাফসীরকারেরা প্রতিটি ধাপেই থামেন। কোন খাবারের কথা বলা হলো? স্বপ্নের অর্থ সঙ্গে সঙ্গে বললেন না কেন? আর যে নবী ওই পথে কোনোদিন হাঁটেননি, তাঁর মুখে 'ছেড়ে দিয়েছি' কথার মানে কী?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Food Was Dreamt",
+          "bn": "খাবারটা যদি স্বপ্নের হয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes it as food seen in sleep. His paraphrase adds two phrases to the verse: no food will come to you, young men, in your sleep, but I will inform you of its ta'wil when you are awake, before it comes to you. He cites as-Suddi, who divides the sentence in the same way between sleeping and waking, and Ibn Ishaq, who also explains the food as food in your sleep.",
+            "bn": "তাবারীর মতে এ হলো ঘুমের মধ্যে দেখা খাবার। আয়াতের কথাটা তিনি দুটি বাড়তি কথা বসিয়ে খুলে দেন: হে যুবকেরা, ঘুমে তোমাদের কাছে যে খাবারই আসুক, জাগ্রত অবস্থায় আমি তার তা'বীল জানিয়ে দেব, তা তোমাদের কাছে আসার আগেই। তিনি সুদ্দীর কথা আনেন, যিনি বাক্যটাকে একইভাবে ঘুম আর জাগরণে ভাগ করেন। ইবন ইসহাকও বলেন, এ তোমাদের ঘুমে দেখা খাবার।"
+          },
+          {
+            "en": "On this reading ta'wil keeps the sense it has with dreams. At-Tabari explains the word here as what a thing comes to, what the food they saw in their sleep would turn out to be. Ibn Kathir states it broadly: whatever dream the two of them see, Yusuf (AS) knows its explanation and will tell them its ta'wil before it takes place. The offer is then larger than the request: they had brought him one dream each, and he answers for any.",
+            "bn": "এ ব্যাখ্যায় তা'বীল শব্দের অর্থ স্বপ্নের বেলায় যা, এখানেও তা-ই। তাবারী বলেন, এর মানে কোনো জিনিস শেষ পর্যন্ত যা হয়ে দাঁড়ায়। ঘুমে দেখা খাবারটা বাস্তবে কী রূপ নেবে, সেটাই তার তা'বীল। ইবন কাসীর কথাটা বলেন আরও ব্যাপক করে: দুজন ঘুমে যে স্বপ্নই দেখুক, ইউসুফ (আঃ) তার ব্যাখ্যা জানেন, আর তা ঘটার আগেই তাদের বলে দেবেন। তাহলে তারা যা চেয়েছিল, পেল তার চেয়ে বেশি। প্রত্যেকে এনেছিল নিজের একটা করে স্বপ্ন, আর তিনি কথা দিলেন যেকোনো স্বপ্নের ব্যাপারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Food Was Real",
+          "bn": "খাবারটা যদি সত্যিকারের হয়"
+        },
+        "p": [
+          {
+            "en": "The other reading keeps the two men awake. No food will reach you from your homes for you to eat, as al-Baghawi relays it, but I will tell you about it: its amount, its kind and the time it will arrive. Al-Qurtubi gives it as a scene. No food will come to you tomorrow from your home but I will inform you of it, so that you may know that I know the meaning of your dream. Do it, they said. He told them that such and such would come, and it was as he had said.",
+            "bn": "অন্য ব্যাখ্যায় দুজন জেগেই আছে। বাগাভী ব্যাখ্যাটা উল্লেখ করেন এভাবে: বাড়ি থেকে তোমাদের খাওয়ার জন্য যে খাবারই আসুক, আমি আগেই বলে দেব কতটুকু, কেমন, আর কখন পৌঁছাবে। কুরতুবী একে তুলে ধরেন একটা দৃশ্যের মতো করে। কাল তোমাদের বাড়ি থেকে যে খাবার আসবে, আসার আগেই আমি তার খবর দেব, যাতে তোমরা জানতে পারো যে তোমাদের স্বপ্নের অর্থও আমি জানি। তারা বলল, তা-ই করুন। তিনি বললেন, এই এই জিনিস আসবে। হলোও ঠিক তা-ই।"
+          },
+          {
+            "en": "Read this way, the sentence offers a sign. Al-Qurtubi calls it knowledge of the unseen given specially to Yusuf (AS), and cites al-Hasan: he used to tell them of what was out of their sight, like 'Isa (AS). Al-Baghawi draws the same comparison and quotes the verse he has in mind, where 'Isa (AS) says: I inform you of what you eat and what you store in your houses (3:49). There 'Isa (AS) calls what he brings a sign from your Lord, and Yusuf (AS), in his next words, points to his Lord too.",
+            "bn": "এভাবে পড়লে বাক্যটা এক নিদর্শনের কথা বলে। কুরতুবীর ভাষায় এ ছিল গায়েবের জ্ঞান, যা বিশেষভাবে ইউসুফ (আঃ)-কে দেওয়া হয়েছিল। তিনি আল-হাসানের কথাও আনেন: ঈসা (আঃ)-এর মতো তিনিও তাদের চোখের আড়ালের খবর বলে দিতেন। বাগাভী একই তুলনা দেন, সঙ্গে আয়াতটিও উদ্ধৃত করেন, যেখানে ঈসা (আঃ) বলেন: তোমরা যা খাও আর ঘরে যা জমা করে রাখো, আমি তোমাদের তা বলে দিই (৩:৪৯)। সেই আয়াতে ঈসা (আঃ) তাঁর আনা জিনিসকে বলেছেন তোমাদের রবের পক্ষ থেকে নিদর্শন। ইউসুফ (আঃ)-ও ঠিক পরের কথাতেই নিজের রবের দিকে ইশারা করেন।"
+          },
+          {
+            "en": "One report gives the food a darker meaning. Ibn Jurayj, in at-Tabari and al-Qurtubi, says that when the king wanted a man killed, he had a particular food made and sent to him. On that account, at-Tabari notes, the food is of waking life, and Yusuf (AS) was saying he knew what each kind meant for whoever received it. This is Ibn Jurayj's account, not the verse's wording. At-Tabari leads with sleep, al-Qurtubi with waking, al-Baghawi lists both, and al-Muyassar says only in any state whatever. This page settles none of it.",
+            "bn": "একটা বর্ণনায় খাবারের অর্থ আরও গম্ভীর। তাবারী ও কুরতুবীতে ইবন জুরাইজ বলেন, বাদশাহ কাউকে হত্যা করতে চাইলে তার জন্য নির্দিষ্ট এক খাবার বানিয়ে পাঠাতেন। তাবারী দেখান, এ কথা মানলে খাবারটা জাগ্রত অবস্থার। ইউসুফ (আঃ) তখন বলছিলেন, কোন খাবার এলে প্রাপকের জন্য তার কী মানে, তা তিনি জানেন। এ ইবন জুরাইজের বর্ণনা, আয়াতের নিজের শব্দ নয়। তাবারী আগে আনেন ঘুমের ব্যাখ্যা, কুরতুবী আগে আনেন জাগরণের, বাগাভী দুটোই লেখেন, আর মুয়াসসার শুধু বলে, যেকোনো অবস্থায়। এ লেখা কোনোটিকে চূড়ান্ত করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First Reassured, Then Answered",
+          "bn": "আশ্বাস আগে, উত্তর পরে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di hears reassurance in the sentence. Let your hearts be at rest, he paraphrases, for I will hasten to interpret your dream: your midday meal or your evening meal, whichever comes to you first, will not arrive before I have told you its meaning. The meal works like a clock: two waiting men learn that they have been heard, and roughly how long the wait will be. The interpretation itself comes in 12:41, once he has spoken of Allah for three more verses.",
+            "bn": "সা'দী এ কথায় শোনেন সান্ত্বনা। তাঁর ব্যাখ্যায় কথাটা এ রকম: মন শান্ত রাখো, তোমাদের স্বপ্নের অর্থ আমি তাড়াতাড়িই বলব। দুপুরের খাবার হোক বা রাতের, যেটাই আগে আসুক, তার আগেই তোমরা অর্থ জেনে যাবে। এ ব্যাখ্যায় খাবার যেন ঘড়ির কাজ করে। অপেক্ষায় থাকা দুজন জানল, তাদের কথা শোনা হয়েছে, আর অপেক্ষাটা মোটামুটি কত লম্বা। আসল ব্যাখ্যাটা আসে ১২:৪১ আয়াতে, আরও তিনটি আয়াতে আল্লাহর কথা বলার পর।"
+          },
+          {
+            "en": "Why wait at all? At-Tabari puts the question himself: where, in these words, is the answer to what the two had asked? He replies that Yusuf (AS) disliked giving them the interpretation, because he knew it held something hateful for one of them. So he turned to another subject, that they might leave off asking. At-Tabari cites Ibn Jurayj for this, who adds that he told them of something they had not asked about, to show them that he had knowledge.",
+            "bn": "তাহলে দেরি কেন? প্রশ্নটা তাবারী নিজেই তোলেন: দুজন যা জানতে চেয়েছিল, এ কথায় তার উত্তর কোথায়? তাঁর জবাব, ইউসুফ (আঃ) ব্যাখ্যাটা বলতে চাননি, কারণ তিনি জানতেন তাতে একজনের জন্য অপ্রিয় খবর আছে। তাই তিনি অন্য প্রসঙ্গে গেলেন, যাতে তারা আর জিজ্ঞেস না করে। এর পক্ষে তাবারী ইবন জুরাইজের কথা আনেন। ইবন জুরাইজ আরও বলেন, তারা যা জিজ্ঞেস করেনি তিনি তাদের এমন কিছু জানালেন, যাতে তারা বোঝে যে তাঁর কাছে জ্ঞান আছে।"
+          },
+          {
+            "en": "Others hear an invitation. Al-Qurtubi, giving what he himself takes the sense to be, names knowledge of your dream, knowledge of the food that will reach you and knowledge of Allah's religion; so listen first to what concerns religion, that you may be guided. He also relays that Yusuf (AS) knew one of them would be killed, and called both to Islam for their happiness. As-Sa'di says perhaps he chose the moment when their need of him had shown itself, so that the call would be more effective and easier to accept. The call itself, and more on why the dreams waited, is told under 12:40.",
+            "bn": "অন্যরা এতে শোনেন দাওয়াতের সুর। কুরতুবী নিজের বোঝা অর্থটা বলেন এভাবে: তোমাদের স্বপ্নের অর্থ আমি জানি, যে খাবার আসবে তার খবর জানি, আল্লাহর দ্বীনও জানি। তাই আগে দ্বীনের কথাটা শোনো, যাতে হিদায়াত পাও। তিনি এ কথাও উল্লেখ করেন যে, একজন নিহত হবে তা ইউসুফ (আঃ) জানতেন, তাই দুজনকেই ইসলামের দিকে ডাকলেন, যাতে তারা সৌভাগ্য পায়। সা'দী বলেন, হয়তো তিনি বেছে নিয়েছিলেন এমন সময়, যখন তাঁকে তাদের প্রয়োজন স্পষ্ট হয়ে উঠেছে। তখন দাওয়াত বেশি কাজে লাগে, মেনে নেওয়াও সহজ হয়। সেই দাওয়াতের কথা, আর স্বপ্নের উত্তর কেন পরে এল তার আরও আলোচনা, আছে ১২:৪০ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing of the Soothsayer Here",
+          "bn": "এ গণকের বিদ্যা নয়"
+        },
+        "p": [
+          {
+            "en": "Dhalikuma mimma 'allamani rabbi: that is part of what my Lord has taught me. Al-Baghawi and al-Qurtubi place a short exchange before these words. This is the work of diviners and soothsayers, the two men said. I am no soothsayer, he answered; it is only what my Lord has taught me. In the version al-Qurtubi relays he adds that he does not say it by soothsaying or by the stars, but by revelation from Allah.",
+            "bn": "যালিকুমা মিম্মা 'আল্লামানী রাব্বী: আমার রব আমাকে যা শিখিয়েছেন, এ তারই অংশ। এ কথার আগে বাগাভী ও কুরতুবী ছোট একটা কথোপকথন রাখেন। দুজন বলল, এ তো গণক আর জ্যোতিষীদের কাজ। তিনি বললেন, আমি গণক নই, এ শুধু আমার রবের শেখানো জ্ঞান। কুরতুবীর উল্লেখ করা বর্ণনায় তিনি আরও বলেন, গণনা করে বা নক্ষত্র দেখে আমি এ খবর দিচ্ছি না, এ এসেছে আল্লাহর ওহী থেকে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an makes the point without the exchange. This has nothing to do with divining by figures and lines, with soothsaying or with any occult practice, it says; his Lord tells him, and he passes the information on. It calls this an open miracle, a proof of prophethood and a major cause of confidence. As-Sa'di's paraphrase of the same words adds Allah's kindness: this is from Allah's knowledge, which He taught me, and by which He was good to me.",
+            "bn": "মাআরিফুল কুরআন একই কথা বলে ওই কথোপকথন ছাড়াই। সংখ্যা বা রেখা টেনে ভাগ্য গোনা, গণকগিরি কিংবা কোনো গুপ্তবিদ্যার সঙ্গে এর সম্পর্ক নেই। তাঁর রব তাঁকে জানান, আর তিনি সেই খবর পৌঁছে দেন। মাআরিফের ভাষায় এ এক প্রকাশ্য মু'জিযা, নবুওয়াতের প্রমাণ, মানুষের আস্থা পাওয়ার বড় কারণ। সা'দীর ব্যাখ্যায় একই কথার সঙ্গে আসে আল্লাহর অনুগ্রহ: এ আল্লাহর জ্ঞান থেকে পাওয়া, তিনি আমাকে শিখিয়েছেন, এর মাধ্যমে আমার প্রতি ইহসান করেছেন।"
+          },
+          {
+            "en": "The surah has prepared for this sentence. In 12:6 his father told him that his Lord would teach him the interpretation of narratives, and 12:21 gives that teaching as a reason for settling him in the land. At the far end of the story, in 12:101, he says it to Allah directly: You have taught me of the interpretation of dreams. Whether he is a prisoner or a man given authority, the credit goes to the same place. Here he gives it before a single dream has been explained.",
+            "bn": "সূরা আগে থেকেই এ বাক্যের পথ তৈরি করে রেখেছে। ১২:৬ আয়াতে পিতা তাঁকে বলেছিলেন, তোমার রব তোমাকে কথার ব্যাখ্যা শেখাবেন। ১২:২১ আয়াতে তাঁকে সে দেশে প্রতিষ্ঠিত করার এক উদ্দেশ্য হিসেবে এ শিক্ষার কথাই এসেছে। কাহিনির শেষ প্রান্তে, ১২:১০১ আয়াতে, তিনি সরাসরি আল্লাহকে বলেন: আপনি আমাকে স্বপ্নের ব্যাখ্যা শিখিয়েছেন। বন্দি থাকুন বা ক্ষমতায়, কৃতিত্ব যায় একই ঠিকানায়। আর এখানে তিনি তা বলছেন একটা স্বপ্নেরও ব্যাখ্যা দেওয়ার আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaving What He Never Entered",
+          "bn": "যেখানে ঢোকেননি, তা-ও ছাড়া যায়"
+        },
+        "p": [
+          {
+            "en": "Inni taraktu millata qawmin la yu'minuna billah: I have left the milla of a people who do not believe in Allah. As-Sa'di guards the verb from a misreading. Leaving, he says, is said of someone who was in a thing and then moved away from it, and it is also said of someone who never entered it at all. So it is not to be said that Yusuf (AS) was at any earlier time on anything other than the milla of Ibrahim (AS).",
+            "bn": "ইন্নী তারাকতু মিল্লাতা কাওমিন লা ইউ'মিনূনা বিল্লাহ: যারা আল্লাহর উপর ঈমান রাখে না, আমি তাদের মিল্লাত ছেড়ে দিয়েছি। ক্রিয়াটা যেন কেউ ভুল না বোঝেন, সা'দী সেদিকে নজর দেন। তিনি বলেন, 'ছেড়ে দেওয়া' বলা হয় এমন মানুষের বেলায় যে কিছুর ভেতরে ছিল, পরে সরে এসেছে। আবার এমন মানুষের বেলায়ও বলা হয়, যে তাতে কোনোদিন ঢোকেইনি। তাই এ কথা বলা চলবে না যে ইউসুফ (আঃ) আগে কখনো ইবরাহীম (আঃ)-এর মিল্লাত ছাড়া অন্য কিছুর উপর ছিলেন।"
+          },
+          {
+            "en": "The other paraphrases sit well with this. At-Tabari has: I am free of the milla of those who do not affirm Allah and acknowledge His oneness. Ibn Kathir has: I kept away from the milla of those who disbelieve in Allah and the Last Day. Al-Muyassar has: I believed in Him, made worship sincerely His, and stayed far from the religion of a people who do not believe in Allah. Free of it, away from it, far from it: these are words of distance, and none of them describes a former life. The reflection on 2:257 meets the same usage.",
+            "bn": "অন্যদের ব্যাখ্যাও এর সঙ্গে মেলে। তাবারীতে কথাটা এ রকম: যারা আল্লাহকে সত্য বলে মানে না, তাঁর একত্ব স্বীকার করে না, তাদের মিল্লাত থেকে আমি মুক্ত। ইবন কাসীরে: যারা আল্লাহ ও শেষ দিনে অবিশ্বাস করে, তাদের মিল্লাত আমি এড়িয়ে চলেছি। মুয়াসসারে: আমি তাঁর উপর ঈমান এনেছি, ইবাদত খাঁটি করেছি তাঁরই জন্য, আর যারা আল্লাহর উপর ঈমান রাখে না তাদের দ্বীন থেকে দূরে থেকেছি। মুক্ত থাকা, এড়িয়ে চলা, দূরে থাকা: সবই দূরত্বের কথা, কোনোটাই ফেলে আসা কোনো জীবনের কথা নয়। শব্দের একই ব্যবহার ২:২৫৭ আয়াতের আলোচনায়ও আছে।"
+          },
+          {
+            "en": "Which people? Al-Qurtubi says the religion of the king is meant. He also ties this clause to the one before it: Yusuf (AS) made clear that Allah had singled him out with this knowledge because he left aside the milla of a people who do not believe. Ibn Kathir joins them in the same way. So the second half of the verse explains the first: the gift is traced to Allah, and not to cleverness.",
+            "bn": "কোন সম্প্রদায়? কুরতুবী বলেন, উদ্দেশ্য বাদশাহর ধর্ম। এ অংশকে তিনি আগের অংশের সঙ্গেও জুড়ে দেন: ইউসুফ (আঃ) স্পষ্ট করলেন, আল্লাহ তাঁকে বিশেষভাবে এ জ্ঞান দিয়েছেন, কারণ যারা ঈমান রাখে না তাদের মিল্লাত তিনি বর্জন করেছেন। ইবন কাসীরও একইভাবে মেলান। আয়াতের দ্বিতীয় ভাগ তাই প্রথম ভাগের ব্যাখ্যা: এ দান আল্লাহর দিক থেকে, বুদ্ধির জোরে পাওয়া নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Small Word, Said Twice",
+          "bn": "ছোট্ট একটি শব্দ, দুবার"
+        },
+        "p": [
+          {
+            "en": "The verse ends wa-hum bil-akhirati hum kafirun, with hum, they, said twice: and they, in the Hereafter, they are disbelievers. For al-Baghawi the repetition is for emphasis. At-Tabari explains how the sentence is built. Because the words in the Hereafter came in between, the first hum became as if it were set aside, and the weight rests on the second. He sets beside it the believers of 27:3 and 31:4, and they, of the Hereafter, they are certain, and the repeated that you in 23:35.",
+            "bn": "আয়াতের শেষ কথা ওয়া হুম বিল আখিরাতি হুম কাফিরূন। এখানে হুম, মানে তারা, এসেছে দুবার: আর তারা, আখেরাতের ব্যাপারে তারা অবিশ্বাসী। বাগাভীর মতে এ পুনরাবৃত্তি জোর দেওয়ার জন্য। তাবারী বাক্যের গড়নটা বুঝিয়ে দেন। মাঝখানে 'আখেরাতের ব্যাপারে' কথাটা এসে যাওয়ায় প্রথম হুম যেন একপাশে সরে গেছে, ভর পড়েছে দ্বিতীয়টির উপর। পাশে তিনি রাখেন ২৭:৩ ও ৩১:৪ আয়াতের মুমিনদের, আর তারা, আখেরাতের ব্যাপারে তারা নিশ্চিত বিশ্বাসী। আরও রাখেন ২৩:৩৫ আয়াত, যেখানে 'যে তোমরা' কথাটা ফিরে আসে।"
+          },
+          {
+            "en": "What was it that they denied? At-Tabari answers: the return and the raising of the dead, reward and punishment. Al-Muyassar says the raising and the reckoning, and Ibn Kathir that they look for neither reward nor punishment when people are brought back. A reader who knows 12:41 may notice the timing. One of these two men is about to learn that he will die. Before that news reaches him, Yusuf (AS) has already spoken of the Hereafter.",
+            "bn": "তারা ঠিক কী অস্বীকার করত? তাবারী বলেন: মৃত্যুর পর ফিরে যাওয়া, আবার জীবিত হওয়া, প্রতিদান আর শাস্তি। মুয়াসসার বলে পুনরুত্থান ও হিসাবের কথা। ইবন কাসীর বলেন, মানুষকে যখন ফিরিয়ে আনা হবে, তখন প্রতিদান বা শাস্তি পাওয়ার কোনো অপেক্ষাই তারা রাখে না। ১২:৪১ আয়াত যাঁর জানা, সময়টা তাঁর চোখে পড়তে পারে। এ দুজনের একজন একটু পরেই জানবে যে তার মৃত্যু সামনে। সে খবর পৌঁছানোর আগেই ইউসুফ (আঃ) আখেরাতের কথা বলে রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Name the Teacher First",
+          "bn": "আগে শিক্ষকের নাম"
+        },
+        "p": [
+          {
+            "en": "The people of this verse are described only by what they rejected, belief in Allah and in the Hereafter, and they belong to one time and one story. Yusuf (AS) mentions their milla to say where he stands, and he says it to two men he is about to help. The verse licenses nothing against any living person or community, neither contempt nor harm. None of the commentaries read here attaches a hadith of the Prophet ﷺ to it or reports an occasion of revelation.",
+            "bn": "এ আয়াতের সম্প্রদায়ের পরিচয় শুধু এটুকু: তারা আল্লাহর উপর আর আখেরাতে ঈমান রাখেনি। তারা একটা নির্দিষ্ট সময়ের, একটা কাহিনির মানুষ। ইউসুফ (আঃ) তাদের মিল্লাতের কথা তুলেছেন নিজের অবস্থান জানাতে, আর বলেছেন এমন দুজনকে, যাদের তিনি একটু পরেই সাহায্য করবেন। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না, না ঘৃণার, না ক্ষতির। এখানে দেখা কোনো তাফসীর এর সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি, নাযিলের কোনো উপলক্ষও বলেনি।"
+          },
+          {
+            "en": "What the verse leaves us is within reach. When someone brings you a worry, let them know early that you have heard it and when they can expect an answer. When you hold knowledge that others need, say where it came from. The nurse who reads a chart and the uncle who understands the forms can both help well and still say: my Lord taught me this. It takes one sentence, best said before the thanks begin.",
+            "bn": "আয়াতটা যা শেখায়, তা আমাদের হাতের নাগালেই। কেউ দুশ্চিন্তা নিয়ে এলে শুরুতেই জানিয়ে দিন যে আপনি শুনেছেন, আর উত্তরটা সে কখন পাবে। অন্যের দরকারি কোনো জ্ঞান আপনার কাছে থাকলে বলুন তা কোথা থেকে পেয়েছেন। যে নার্স রিপোর্ট পড়ে বুঝিয়ে দেন, যে চাচা ফরম পূরণ করতে জানেন, দুজনেই ভালোভাবে সাহায্য করেও বলতে পারেন: এ আমার রব আমাকে শিখিয়েছেন। লাগে একটামাত্র বাক্য, আর তা বলার ভালো সময় ধন্যবাদ আসার আগেই।"
+          },
+          {
+            "en": "There is a lesson too for whoever carries hard news. Whichever reason the commentators give for the wait, it is a reason that favours the two men: to spare one of them, or to guide them both. Yusuf (AS) did not bargain with what he knew, and in the end he told them what they had asked. Whoever holds an answer that others are anxious for can ask: does the way I am giving this help the person in front of me, or does it only make me look important?",
+            "bn": "যাকে কঠিন খবর পৌঁছাতে হয়, তার জন্যও এখানে শিক্ষা আছে। দেরির যে কারণই তাফসীরকারেরা বলুন, তা দুই বন্দির ভালোর জন্যই: হয় একজনকে কষ্ট থেকে বাঁচানো, নয় দুজনকেই পথ দেখানো। ইউসুফ (আঃ) নিজের জ্ঞান নিয়ে দর-কষাকষি করেননি, শেষ পর্যন্ত যা তারা জানতে চেয়েছিল, তা জানিয়েও দিয়েছেন। যাঁর কাছে এমন উত্তর আছে, যার জন্য অন্যরা উদ্বেগে, তিনি নিজেকে জিজ্ঞেস করতে পারেন: আমি যেভাবে কথাটা বলছি, তাতে কি সামনের মানুষটার উপকার হচ্ছে, নাকি শুধু আমাকেই বড় দেখাচ্ছে?"
+          }
+        ]
+      }
+    ]
+  },
   "12:38": {
     "sections": [
       {
