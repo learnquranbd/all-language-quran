@@ -175,6 +175,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "106:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Same Word, Now Explained",
+          "bn": "একই শব্দ, এবার ব্যাখ্যাসহ"
+        },
+        "p": [
+          {
+            "en": "Ilafihim rihlata sh-shita'i wa-s-sayf: their ilaf, the journey of winter and summer. The verse is four Arabic words. The first is the word that opened the surah, back again with a pronoun, their; after it come the journey and the names of two seasons. At-Tabari, al-Baghawi, al-Qurtubi and Ibn Kathir all say that this ilaf stands in place of the first one, and the last two add the reason: to make it clear. In 106:1 the listener hears of a habit without hearing what the habit was. Here is the answer.",
+            "bn": "ঈলাফিহিম রিহলাতাশ শিতাই ওয়াস সাইফ: তাদের ঈলাফ, অর্থাৎ শীত ও গ্রীষ্মের সফর। আরবিতে আয়াতটি চার শব্দের। সূরার শুরুর শব্দটিই এখানে ফিরে আসে, এবার সঙ্গে একটি সর্বনাম: তাদের। তারপর আসে সফরের কথা, আর দুটি ঋতুর নাম। তাবারী, বাগাভী, কুরতুবী ও ইবন কাসীর চারজনই বলেন, এই ঈলাফ প্রথম ঈলাফের জায়গায় বসেছে। শেষের দুজন কারণটাও বলে দেন: কথাটা খুলে বলার জন্য। ১০৬:১ আয়াতে শ্রোতা এক অভ্যাসের কথা শোনেন, কিন্তু অভ্যাসটা কিসের তা শোনেন না। উত্তরটা এখানে।"
+          },
+          {
+            "en": "Rihla means a setting out, a journey, and the commentators explain why it stands in the accusative. At-Tabari says ilafihim acts upon it: the journey is the thing they had grown used to. Al-Baghawi understands an unspoken phrase, their setting out on the journey of winter and summer, and al-Qurtubi allows either. The word ilaf, its readings and the name Quraysh are treated in the article on 106:1; the opening lam, the link with the Elephant and the command to worship, in the article on 106:3. What remains for this verse is the journeys themselves.",
+            "bn": "রিহলা মানে বেরিয়ে পড়া, সফর। শব্দটির শেষে যবর কেন, তাফসীরকারেরা তা বুঝিয়ে বলেন। তাবারীর মতে ঈলাফিহিম শব্দটিই এর উপর কাজ করছে, মানে সফরটাই তাদের অভ্যাসের বিষয়। বাগাভী এখানে একটি উহ্য কথা ধরেন: শীত ও গ্রীষ্মের সফরে তাদের বেরিয়ে পড়া। কুরতুবীর কাছে দুটি ব্যাখ্যাই চলে। ঈলাফ শব্দ, তার নানা পাঠ আর কুরাইশ নামের আলোচনা আছে ১০৬:১ আয়াতের লেখায়। শুরুর লাম, হাতির ঘটনার সঙ্গে যোগ আর ইবাদতের আদেশের কথা আছে ১০৬:৩ আয়াতের লেখায়। এ আয়াতের জন্য রইল সফর দুটিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yemen in Winter, Sham in Summer",
+          "bn": "শীতে ইয়েমেন, গ্রীষ্মে শাম"
+        },
+        "p": [
+          {
+            "en": "Which journeys were they? Most of the commentaries read here name two trading roads. At-Tabari says so in his own words: one journey to Sham in the summer, the other to Yemen in the winter. He gives the same from al-Kalbi, and from Ibn Zayd with a reason attached: when winter came, the cold closed Sham to them, so their winter journey was to Yemen. From Sufyan he gives the shortest comment of all: they were traders. The verse has the word journey once, and at-Tabari's gloss opens it into two.",
+            "bn": "সফর দুটি কোথায়? এখানে পড়া বেশির ভাগ তাফসীর দুটি বাণিজ্যপথের নাম বলে। তাবারী নিজের ভাষাতেই বলেন: একটি সফর গ্রীষ্মে শামের দিকে, অন্যটি শীতে ইয়েমেনের দিকে। একই কথা তিনি আনেন কালবী থেকে। ইবন যায়দ থেকেও আনেন, সেখানে কারণটা জোড়া আছে: শীত এলে ঠান্ডার জন্য শামের পথ তাদের কাছে বন্ধ হয়ে যেত, তাই শীতের সফর হতো ইয়েমেনে। সবচেয়ে ছোট মন্তব্যটা সুফিয়ানের: তারা ছিল ব্যবসায়ী। আয়াতে সফর শব্দটি এসেছে একবার, তাবারীর ব্যাখ্যায় তা খুলে গিয়ে হয় দুটি।"
+          },
+          {
+            "en": "On this reading the weather sets the calendar. Al-Baghawi reports it as the view of others, after giving the reading of Ibn 'Abbas: two journeys every year for trade, in winter to Yemen because it is warmer, in summer to Sham. Al-Qurtubi supplies both halves, that Yemen is hot and Sham is cold, and Ma'arif al-Qur'an agrees. Ibn Kathir introduces the reading with the words it was said, and has them travel for trade and for other things. As-Sa'di, passing on the view of many commentators, gives the purpose as trade and earnings; the Muyassar, as bringing home what they needed.",
+            "bn": "এই মতে বছরের হিসাব ঠিক করে দেয় আবহাওয়া। বাগাভী প্রথমে ইবন আব্বাস (রাঃ)-এর মত আনেন, তারপর অন্যদের মত হিসেবে এটি বলেন: বছরে দুটি ব্যবসার সফর, শীতে ইয়েমেনে, কারণ জায়গাটা বেশি উষ্ণ, আর গ্রীষ্মে শামে। কুরতুবী দুই দিকই বলে দেন: ইয়েমেন গরম দেশ, শাম ঠান্ডা দেশ। মাআরিফুল কুরআনও তাই বলে। ইবন কাসীর মতটি আনেন 'বলা হয়েছে' কথাটি দিয়ে, আর তাঁর বর্ণনায় তারা যেত ব্যবসার কাজে, আরও নানা কাজে। সা'দী অনেক তাফসীরকারের মত তুলে ধরে উদ্দেশ্য বলেন ব্যবসা ও উপার্জন। মুয়াসসারের ভাষায়, যা তাদের দরকার তা ঘরে আনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Warm Makkah, Cool at-Ta'if",
+          "bn": "মক্কার উষ্ণতা, তায়েফের হাওয়া"
+        },
+        "p": [
+          {
+            "en": "The other reading keeps them near home. At-Tabari, with his chain through Sa'id ibn Jubayr, gives Ibn 'Abbas (RA) on this verse: they used to spend the winter in Makkah and the summer at at-Ta'if. Al-Baghawi has it from Ibn 'Abbas through both 'Ikrima and Sa'id ibn Jubayr, and he puts it first, before the trading roads. Al-Qurtubi gives it with its reasons, Makkah for its warmth and at-Ta'if for its air. Read this way, the journey is no merchant's road. It is a people moving with the season.",
+            "bn": "অন্য মতটি তাদের ঘরের কাছেই রাখে। তাবারী সাঈদ ইবন জুবাইরের সূত্রে নিজের সনদে এ আয়াত নিয়ে ইবন আব্বাস (রাঃ)-এর কথা আনেন: তারা শীত কাটাত মক্কায়, আর গ্রীষ্ম কাটাত তায়েফে। বাগাভী ইবন আব্বাস (রাঃ)-এর এ কথা আনেন ইকরিমা ও সাঈদ ইবন জুবাইর দুজনের সূত্রেই, আর রাখেন সবার আগে, বাণিজ্যপথের কথারও আগে। কুরতুবী সঙ্গে কারণও দেন: মক্কা তার উষ্ণতার জন্য, তায়েফ তার হাওয়ার জন্য। এভাবে পড়লে সফরটা আর ব্যবসায়ীর পথ থাকে না। হয়ে যায় ঋতুর সঙ্গে সঙ্গে মানুষের জায়গা বদল।"
+          },
+          {
+            "en": "Al-Qurtubi stops to weigh what that means. It is among the greatest of favours, he says, that a people should have a warm side to keep off the cold of winter and a cool side to keep off the heat of summer, and Allah reminded them of this favour. At-Tabari states the trading roads in his own voice, then reports Ibn 'Abbas last and does not answer him. The two readings name different places, and this article does not choose between them.",
+            "bn": "কথাটার ওজন কতখানি, কুরতুবী তা থেমে দেখান। তিনি বলেন, কোনো জাতির এক দিকে উষ্ণ এলাকা, যা শীতের ঠান্ডা ঠেকায়, আর আরেক দিকে শীতল এলাকা, যা গ্রীষ্মের তাপ ঠেকায়, এ তো সবচেয়ে বড় নিয়ামতগুলোর একটি। আল্লাহ তাদের সেই নিয়ামতই মনে করিয়ে দিয়েছেন। তাবারী বাণিজ্যপথের কথা বলেন নিজের ভাষায়, তারপর সবার শেষে আনেন ইবন আব্বাস (রাঃ)-এর বর্ণনা, আর তার কোনো জবাব দেন না। দুই মতে জায়গার নাম আলাদা। এ লেখা কোনো একটিকে বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Field, No Flock",
+          "bn": "ফসল নেই, পশুপালও নেই"
+        },
+        "p": [
+          {
+            "en": "Why travel at all? Al-Baghawi answers that the Haram was a barren valley, with no crops in it and no milk herds, and that Quraysh lived by their trade and their journeys. A gloss that al-Qurtubi passes on says the same: they were the residents of the Haram, they had neither crop nor herd, and they brought in their food in winter and in summer. Ma'arif al-Qur'an describes Makkah as lying in a bleak and arid valley where nothing is grown and no orchard stands.",
+            "bn": "সফরের দরকারটাই বা কী ছিল? বাগাভী জবাব দেন: হারাম এলাকা ছিল এক অনুর্বর উপত্যকা, সেখানে না ছিল ফসল, না দুধের পশু। কুরাইশ বাঁচত ব্যবসা আর সফরের উপর ভর করে। কুরতুবীর আনা একটি ব্যাখ্যাও একই কথা বলে: তারা হারামের বাসিন্দা, তাদের ফসলও নেই, পশুপালও নেই, শীতে-গ্রীষ্মে বাইরে থেকে খাবার আনতে হতো। মাআরিফুল কুরআনের বর্ণনায় মক্কা এক রুক্ষ শুকনো উপত্যকায়, যেখানে কিছু ফলে না, কোনো বাগানও নেই।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an sets beside this the prayer of Ibrahim (AS) in 2:126, that the town be made safe and its people provided with fruits, and 28:57, on the fruits of every thing being drawn to it. The article on 14:37 tells of the valley and that prayer. Al-Baghawi then ties the journeys to the House with two conditions. Had it not been for the two journeys, he says, they could not have stayed in Makkah; and had it not been for the safety of living beside the House, they could not have moved about at all.",
+            "bn": "এর পাশে মাআরিফুল কুরআন রাখে ২:১২৬ আয়াতে ইবরাহীম (আঃ)-এর দোয়া, শহরটি যেন নিরাপদ হয় আর তার বাসিন্দারা যেন ফলের রিযিক পায়। সঙ্গে রাখে ২৮:৫৭, যেখানে সব কিছুর ফল এ শহরে টেনে আনার কথা আছে। সেই উপত্যকা আর সেই দোয়ার কথা বলা হয়েছে ১৪:৩৭ আয়াতের লেখায়। এরপর বাগাভী দুটি শর্তে সফরকে বাঁধেন কা'বা ঘরের সঙ্গে। তিনি বলেন, দুই সফর না থাকলে মক্কায় তাদের থাকাই হতো না। আর আল্লাহর ঘরের পাশে থাকার নিরাপত্তা না থাকলে তারা কোথাও চলাফেরাই করতে পারত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Safe, and Whoever Went Along",
+          "bn": "নিরাপদ তারা, নিরাপদ সঙ্গীরাও"
+        },
+        "p": [
+          {
+            "en": "The journeys ended with a return, and Ibn Kathir dwells on it. They came back to their town safe from their travels, he says, because people held them in great regard as residents of Allah's sanctuary. Whoever knew them respected them; more than that, whoever came to them in friendship and travelled with them was safe because of them. That last clause widens the favour to people who did not live beside the House. For their life at home he cites 29:67, and its own article tells of the secure sanctuary and the people snatched away around it.",
+            "bn": "সফর শেষ হতো ঘরে ফেরায়, আর ইবন কাসীর সেখানেই জোর দেন। তিনি বলেন, তারা সফর থেকে নিরাপদে নিজেদের শহরে ফিরত, কারণ আল্লাহর হারামের বাসিন্দা বলে মানুষের চোখে তাদের মর্যাদা ছিল বড়। যে তাদের চিনত, সে সম্মান করত। শুধু তা-ই নয়, যে বন্ধু হয়ে তাদের কাছে আসত আর তাদের সঙ্গে পথ চলত, সেও তাদের কারণে নিরাপদ থাকত। এই শেষ কথাটুকু নিয়ামতকে পৌঁছে দেয় এমন মানুষের কাছেও, যারা কা'বার পাশে থাকত না। শহরে তাদের অবস্থার জন্য তিনি আনেন ২৯:৬৭। নিরাপদ হারাম আর চারপাশে ছিনিয়ে নেওয়া মানুষের কথা সেই আয়াতের লেখায় আছে।"
+          },
+          {
+            "en": "Others record what was said on the road. In al-Baghawi nobody troubled them with any harm, and the saying went: Quraysh are the residents of Allah's sanctuary and the keepers of His House. In the gloss al-Qurtubi passes on, they said it for themselves. When something confronted them on the way they would answer, we are the people of Allah's sanctuary, and people let them be. By either account the safety was not of their own making. It came from the House, and the next verse, 106:3, turns from the House to its Lord.",
+            "bn": "পথে কী বলা হতো, অন্যরা তা লিখে রেখেছেন। বাগাভীর বর্ণনায় কেউ তাদের কোনো ক্ষতি করতে আসত না। কথাটা চালু ছিল: কুরাইশ আল্লাহর হারামের বাসিন্দা, তাঁর ঘরের দেখাশোনাকারী। কুরতুবীর আনা ব্যাখ্যায় কথাটা তারা নিজেরাই বলত। পথে কোনো বাধা এলে জবাব দিত, আমরা আল্লাহর হারামের লোক। মানুষ তখন তাদের ছেড়ে দিত। দুই বর্ণনার যেটিই ধরা হোক, নিরাপত্তাটা তাদের নিজেদের গড়া নয়। তা এসেছিল আল্লাহর ঘর থেকে। আর পরের আয়াত, ১০৬:৩, ঘর থেকে মুখ ফেরায় ঘরের রবের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Brothers and Their Pacts",
+          "bn": "চার ভাই ও তাঁদের চুক্তি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also reports, from al-Harawi and others, that the roads were opened by agreement. The people of the ilaf were four brothers, the sons of 'Abd Manaf: Hashim, 'Abd Shams, al-Muttalib and Nawfal. Hashim dealt with the king of Sham, taking from him a bond and a covenant that made him safe in his trade there. 'Abd Shams did so with Abyssinia, al-Muttalib with Yemen, Nawfal with Persia. The merchants of Quraysh went back and forth to these lands under the brothers' bond, and nobody stood in their way.",
+            "bn": "কুরতুবী হারাভী ও অন্যদের থেকে আরও জানান, পথগুলো খুলেছিল চুক্তির মাধ্যমে। ঈলাফের লোক ছিলেন চারজন ভাই, আবদে মানাফের ছেলেরা: হাশিম, আবদে শামস, মুত্তালিব ও নাওফাল। হাশিম শামের রাজার কাছ থেকে নিয়েছিলেন একটি অঙ্গীকার ও চুক্তি, যাতে সেখানে তাঁর ব্যবসার পথ নিরাপদ থাকে। আবদে শামস একই কাজ করেন হাবশার সঙ্গে, মুত্তালিব ইয়েমেনের সঙ্গে, নাওফাল পারস্যের সঙ্গে। এই ভাইদের অঙ্গীকারের জোরে কুরাইশের ব্যবসায়ীরা সেসব দেশে আসা-যাওয়া করত, কেউ তাদের পথ আটকাত না।"
+          },
+          {
+            "en": "In this account ilaf carries a sense the article on 106:1 did not reach: a guarantee of safe passage. The verb used of the brothers, al-Qurtubi explains, means to grant protection, and so they were called al-mujirin, the protectors. He adds from az-Zuhri that ilaf is like giving protection by way of escort, as when someone sees loaded pack animals safely through. The map is also wider here, four lands and not two. Al-Qurtubi relates it beside the winter and summer roads and does not say how the two pictures fit together.",
+            "bn": "এ বর্ণনায় ঈলাফ শব্দটি এমন এক অর্থ পায়, ১০৬:১ আয়াতের লেখায় যা আসেনি: নিরাপদে পথ পার করে দেওয়ার নিশ্চয়তা। কুরতুবী বুঝিয়ে দেন, ভাইদের বেলায় ব্যবহৃত ক্রিয়াটির অর্থ আশ্রয় দেওয়া। তাই তাঁদের ডাকা হতো মুজীরীন, অর্থাৎ আশ্রয়দাতা। যুহরী থেকে তিনি যোগ করেন, ঈলাফ অনেকটা পাহারা দিয়ে আশ্রয় দেওয়ার মতো, যেমন কেউ মালবোঝাই পশুর দলকে নিরাপদে পার করে দেয়। এখানে মানচিত্রটাও বড়: দুটি নয়, চারটি দেশ। কুরতুবী শীত-গ্রীষ্মের পথের পাশেই এটি বর্ণনা করেন, তবে দুই ছবি কীভাবে মেলে তা বলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shared Between Rich and Poor",
+          "bn": "লাভের ভাগ গরিবের ঘরেও"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi quotes a longer report from the tafsir of Ibn Faris, whose chain goes back to Ibn 'Abbas; he gives it no grading. It begins as a report of hunger among Quraysh. 'Amr, the son of 'Abd Manaf, spoke to his people, and they said they would follow him. He slaughtered camels, rams and goats, broke bread into broth for them, and was named Hashim, the one who breaks. The article on 18:45 has another account of how he came by that name. Ma'arif al-Qur'an, also from Ibn 'Abbas, is briefer: the people of Makkah were very poor, and Hashim urged Quraysh to go out and trade.",
+            "bn": "কুরতুবী ইবন ফারিসের তাফসীর থেকে একটি লম্বা বর্ণনা আনেন, যার সনদ পৌঁছায় ইবন আব্বাস (রাঃ) পর্যন্ত। তিনি এর কোনো মান উল্লেখ করেননি। বর্ণনাটির শুরু কুরাইশের ক্ষুধার কথা দিয়ে। আবদে মানাফের ছেলে আমর নিজের লোকদের সামনে কথা বললেন, আর তারা বলল, আমরা আপনার কথা মানব। তিনি উট, ভেড়া আর ছাগল জবাই করলেন, ঝোলে রুটি ভেঙে তাদের খাওয়ালেন। সেই থেকে তাঁর নাম হলো হাশিম, যিনি ভাঙেন। নামটি কীভাবে এল, তার আরেকটি বর্ণনা আছে ১৮:৪৫ আয়াতের লেখায়। মাআরিফুল কুরআনও ইবন আব্বাস (রাঃ) থেকে কথাটা আনে, আরও সংক্ষেপে: মক্কার মানুষ ছিল খুব গরিব, আর হাশিম কুরাইশকে বাইরে গিয়ে ব্যবসা করতে উৎসাহ দিলেন।"
+          },
+          {
+            "en": "Then, the longer report says, he brought every clan together on two journeys, to Yemen in winter and to Sham in summer. Whatever the rich man gained he divided between himself and the poor man, until their poor were like their rich, and Islam came while they were living so. Ma'arif al-Qur'an too says that the profits were shared out among rich and poor. The longer report closes by reading 106:4 as Allah feeding them through what Hashim did. The surah itself names no man. It names the Lord of the House, and gives the feeding to Him.",
+            "bn": "লম্বা বর্ণনাটি বলে, এরপর তিনি প্রতিটি গোষ্ঠীকে দুটি সফরে একজোট করলেন, শীতে ইয়েমেনে আর গ্রীষ্মে শামে। ধনী যা লাভ করত, তা নিজের আর গরিবের মধ্যে ভাগ করে নিত। শেষে তাদের গরিবেরাও ধনীদের মতো হয়ে গেল। ইসলাম যখন এল, তারা এভাবেই চলছিল। মাআরিফুল কুরআনও বলে, লাভ ভাগ করে দেওয়া হতো ধনী-গরিব সবার মধ্যে। লম্বা বর্ণনাটির শেষে ১০৬:৪ আয়াতকে পড়া হয় এভাবে: হাশিমের কাজের মাধ্যমে আল্লাহ তাদের খাইয়েছেন। সূরাটি নিজে কোনো মানুষের নাম নেয় না। নেয় এই ঘরের রবের পরিচয়, আর খাওয়ানোর কাজটা তাঁরই বলে জানায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Food Came to Them",
+          "bn": "খাবার যখন নিজেই এল"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi ends with a turn in the story. Going back and forth to Yemen and Sham became hard on them. Then Tabala and Jurash, in the land of Yemen, grew fertile, and their people carried food towards Makkah, those of the coast by ship and those of the land on camels and donkeys. The first unloaded at Jeddah, the second at al-Muhassab. Sham grew fertile as well, and its people set their loads down at al-Abtah. Quraysh now collected their provisions from close by, and Allah spared them the burden of the two journeys.",
+            "bn": "বাগাভী শেষ করেন গল্পের এক মোড় দিয়ে। ইয়েমেন আর শামে বারবার আসা-যাওয়া তাদের জন্য কষ্টের হয়ে উঠল। তখন ইয়েমেনের তাবালা ও জুরাশ এলাকা ফসলে ভরে গেল। সেখানকার লোকেরাই খাবার নিয়ে চলল মক্কার দিকে, উপকূলের লোকেরা জাহাজে, ডাঙার লোকেরা উট আর গাধার পিঠে। প্রথম দল মাল নামাত জেদ্দায়, দ্বিতীয় দল মুহাসসাবে। শামেও ফসল হলো ভালো, সেখানকার লোকেরা বোঝা নামাত আবতাহে। কুরাইশ এখন কাছ থেকেই রসদ তুলে আনত। দুই সফরের বোঝা থেকে আল্লাহ তাদের রেহাই দিলেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an tells it much the same way and calls it an additional favour: the people of Makkah went only to Jeddah, two stations away, for what they needed. The article on 9:28 has a similar report from a later moment. One word here does not sit easily with another. In al-Baghawi the travelling had grown hard; Mujahid, in al-Qurtubi, says that no journey of winter or summer was hard on them, a favour from Allah upon Quraysh. These are separate reports, and this article leaves them separate. Both count the ease as something given.",
+            "bn": "মাআরিফুল কুরআনও প্রায় একই কথা বলে, আর একে বলে বাড়তি এক অনুগ্রহ: দরকারি জিনিসের জন্য মক্কার লোকদের যেতে হতো শুধু জেদ্দা পর্যন্ত, দুই মনজিল দূরে। পরের এক সময় নিয়ে এমনই একটি বর্ণনা আছে ৯:২৮ আয়াতের লেখায়। এখানে একটি কথা আরেকটির সঙ্গে সহজে মেলে না। বাগাভীর বর্ণনায় সফর কষ্টের হয়ে উঠেছিল। অথচ কুরতুবীর আনা মুজাহিদের কথায়, শীত বা গ্রীষ্মের কোনো সফরই তাদের কাছে কষ্টের ছিল না, আর তা ছিল কুরাইশের উপর আল্লাহর অনুগ্রহ। বর্ণনা দুটি আলাদা, এ লেখাও তাদের আলাদাই রাখে। তবে স্বস্তিটা যে পাওয়া জিনিস, দুটিই তা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Year in Two Halves",
+          "bn": "দুই ভাগে একটি বছর"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws practical points from the verse. One concerns the calendar: Malik held that winter is half the year and summer the other half, while others counted four seasons. Al-Qurtubi finds Malik's view sounder, because Allah divided time here into two and made no third part. Another concerns how to live. Since a winter journey and a summer journey were counted to Quraysh as a favour, a person may move between two places, each pleasanter in its season, and may use what cools in the heat and what warms in the cold.",
+            "bn": "কুরতুবী আয়াতটি থেকে কিছু কাজের কথা বের করেন। একটি বছরের হিসাব নিয়ে। ইমাম মালিকের মতে শীত বছরের অর্ধেক, গ্রীষ্ম বাকি অর্ধেক। অন্যরা গুনেছেন চারটি ঋতু। কুরতুবীর কাছে ইমাম মালিকের মতটিই বেশি সঠিক, কারণ আল্লাহ এখানে সময়কে দুই ভাগ করেছেন, তৃতীয় কোনো ভাগ রাখেননি। আরেকটি কথা জীবনযাপন নিয়ে। শীতের এক সফর আর গ্রীষ্মের এক সফর যখন কুরাইশের জন্য নিয়ামত বলে গোনা হলো, তখন মানুষ দুই জায়গায় ভাগ করে থাকতে পারে, যে ঋতুতে যেটি বেশি আরামের। গরমে ঠান্ডা রাখে আর শীতে গরম রাখে, এমন জিনিসও ব্যবহার করতে পারে।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a sound hadith to this verse. Al-Qurtubi mentions a report from Asma' (RA) on how its first word was recited, without a grading, and the article on 106:1 set it aside. The verse speaks of Quraysh, a people of that time, and of what they were given. It praises no one and blames no one by descent, and it licenses nothing for or against any living person or community. What it leaves with a reader is an ordinary year, out in one season and out in the other, counted as a gift.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করে না। আয়াতের প্রথম শব্দটি কীভাবে পড়া হয়েছিল, সে বিষয়ে কুরতুবী আসমা (রাঃ)-এর একটি বর্ণনার কথা বলেন, কোনো মান উল্লেখ না করে। ১০৬:১ আয়াতের লেখাতেও সেটি সরিয়ে রাখা হয়েছে। আয়াতটি সে যুগের একটি জাতি কুরাইশের কথা বলে, আর তারা কী পেয়েছিল তা বলে। বংশের কারণে এটি কারও প্রশংসাও করে না, নিন্দাও করে না। জীবিত কোনো মানুষ বা সম্প্রদায়ের পক্ষে বা বিপক্ষে কোনো কিছুর অনুমতিও দেয় না। পাঠকের হাতে এটি রেখে যায় সাদামাটা একটা বছর, এক ঋতুতে এক পথে, আরেক ঋতুতে আরেক পথে, আর সেই বছরটাই দান বলে গোনা।"
+          }
+        ]
+      }
+    ]
+  },
   "106:3": {
     "sections": [
       {

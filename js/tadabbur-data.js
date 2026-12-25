@@ -64753,6 +64753,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not take a smooth road as proof that it is the right one; look at what you are holding back, give what is due, and ask Allah to keep you safe.",
     "lessonBn": "রাস্তা মসৃণ বলেই তা ঠিক রাস্তা, এমন ভাববেন না। কী আটকে রেখেছেন দেখুন, যা পাওনা তা দিয়ে দিন, আর আল্লাহর কাছে নিরাপত্তা চান।"
+  },
+  "106:2": {
+    "reflectionEn": "Four Arabic words, and a whole year fits inside them: a road for the winter, a road for the summer. Nothing in the verse looks like a wonder. People load their animals, set out, do their business and come home. Yet the surah counts this ordinary round among the gifts for which the Lord of the House is to be worshipped. I have a round of my own: the morning route, the market day, the long trip at the end of the month. I call it my schedule. The verse would have me call it something given. Who kept the road open for me this year? Who brought me back through the door? And of what reached my hands, how much went on to someone who had less?",
+    "reflectionBn": "আরবিতে মাত্র চারটি শব্দ, অথচ তার ভেতরে ধরে গেছে গোটা একটা বছর। শীতের এক পথ, গ্রীষ্মের আরেক পথ। আয়াতে চমকে দেওয়ার মতো কিছু চোখে পড়ে না। মানুষ বাহনে মাল তোলে, বেরিয়ে পড়ে, কাজ সারে, ঘরে ফেরে। তবু যে দানগুলোর জন্য এই ঘরের রবের ইবাদত করতে বলা হচ্ছে, এই সাদামাটা আসা-যাওয়াকে সূরাটি তার মধ্যেই গুনেছে। আমারও এমন আসা-যাওয়া আছে। সকালের চেনা রাস্তা, হাটের দিন, মাসের শেষের লম্বা সফর। আমি একে বলি আমার রুটিন। আয়াতটি শেখায় একে দান বলতে। এ বছর আমার পথটা খোলা রাখলেন কে? কে আমাকে আবার ঘরের দরজায় ফিরিয়ে আনলেন? আর পথে যা হাতে এল, তার কতটুকু পৌঁছাল এমন কারও কাছে, যার আমার চেয়ে কম আছে?",
+    "pointsEn": [
+      "Which journey do I make so often that I no longer thank Allah for arriving?",
+      "When one door closes for a season, do I look for the road that is open, or only complain about the one that is shut?",
+      "Who travels more safely, or lives more easily, because they are with me?",
+      "When my work brings a gain, who with less than me has a share in it?",
+      "What comfort in heat or cold did I use today without once calling it a favour?"
+    ],
+    "pointsBn": [
+      "কোন পথে আমি এত ঘন ঘন যাই যে নিরাপদে পৌঁছে আল্লাহর শোকর করতেও আর মনে থাকে না?",
+      "কোনো মৌসুমে একটা দরজা বন্ধ হয়ে গেলে আমি কি খোলা পথটা খুঁজি, নাকি বন্ধটা নিয়েই শুধু অভিযোগ করি?",
+      "আমি সঙ্গে আছি বলে কার পথ একটু নিরাপদ হয়, কার জীবন একটু সহজ হয়?",
+      "কাজে লাভ হলে আমার চেয়ে কম আছে এমন কে তার ভাগ পায়?",
+      "গরমে বা শীতে আজ কোন আরামটা ভোগ করলাম, অথচ একবারও তাকে নিয়ামত বলে মনে হলো না?"
+    ],
+    "lessonEn": "Work with the season you are given and go out for your bread, but count the open road and the safe return as gifts, and let others share what you bring home.",
+    "lessonBn": "যে মৌসুম পেয়েছেন তা কাজে লাগান, রুজির খোঁজে বের হোন। তবে খোলা পথ আর নিরাপদে ফেরা, দুটোকেই আল্লাহর দান বলে জানুন, আর যা ঘরে আনেন তাতে অন্যকেও ভাগ দিন।"
   }
 };
 
