@@ -1343,6 +1343,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "34:19": {
+    "sections": [
+      {
+        "h": {
+          "en": "Their Answer to Safety",
+          "bn": "নিরাপত্তার জবাবে তাদের কথা"
+        },
+        "p": [
+          {
+            "en": "The verse before ended on a gift: travel in them, nights and days, in safety (34:18). This verse opens with what was said back. Fa-qalu rabbana ba'id bayna asfarina: so they said, our Lord, lengthen the distance between our journeys. The towns along the road, the measured stages and the safety belong to the reflection on 34:18 and are not retold here. What is new is speech. In 34:16 Saba' only turned away; here, for the first time in this passage, their own words are given.",
+            "bn": "আগের আয়াত শেষ হয়েছিল এক নিয়ামতের কথায়: সেগুলোর মাঝে রাতে ও দিনে নিরাপদে চলো (৩৪:১৮)। এ আয়াত শুরু হয় তার জবাব দিয়ে। ফাকালূ রব্বানা বাইদ বাইনা আসফারিনা: তারা বলল, হে আমাদের রব, আমাদের সফরের মাঝে দূরত্ব বাড়িয়ে দিন। পথের ধারের জনপদ, মাপা মনজিল আর নিরাপত্তার কথা ৩৪:১৮ আয়াতের আলোচনায় আছে, এখানে আর বলা হচ্ছে না। নতুন হলো তাদের মুখের কথা। ৩৪:১৬ আয়াতে সাবা শুধু মুখ ফিরিয়ে নিয়েছিল। এই অংশে এখানেই প্রথম তাদের নিজেদের কথা শোনা যায়।"
+          },
+          {
+            "en": "The Arabic is nineteen words, and it moves in four steps: what they said, what they did to themselves, what Allah made of them, and for whom it is a sign. The first step has drawn the most discussion, because a change of vowels in one verb turns a prayer into a complaint, and the commentators weighed both. The middle steps sit behind an Arabic proverb. The last names patience and gratitude, and it is there that the commentators place the lesson for whoever hears the story.",
+            "bn": "আরবিতে আয়াতটি ১৯ শব্দের, আর এগোয় ৪ ধাপে: তারা কী বলল, নিজেদের কী করল, আল্লাহ তাদের কী বানালেন, আর এ নিদর্শন কার জন্য। সবচেয়ে বেশি আলোচনা প্রথম ধাপ নিয়ে। কারণ একটি ক্রিয়ার হরকত বদলালেই দোয়া হয়ে যায় অভিযোগ, আর তাফসীরকারেরা দুটো দিকই যাচাই করেছেন। মাঝের দুই ধাপের সঙ্গে জড়িয়ে আছে আরবির এক প্রবাদ। শেষ ধাপে আসে সবর আর শোকরের নাম। কাহিনি যে শুনছে তার শিক্ষাটা তাফসীরকারেরা সেখানেই দেখান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Prayer for Distance",
+          "bn": "দূরত্ব চেয়ে দোয়া"
+        },
+        "p": [
+          {
+            "en": "Most reciters read ba'id, a request. At-Tabari gives it to the readers of Madina and Kufa in general, and calls it supplication and asking. Some of the people of Makka and Basra, he says, read ba''id, with the 'ayn doubled and no alif, and that too is supplication. Al-Qurtubi names those behind the second form: Ibn Kathir the reader, who is not the commentator, Abu 'Amr, and Hisham from Ibn 'Amir. An-Nahhas, whom he quotes, says the two verbs carry one meaning, as qaraba and qarraba do.",
+            "bn": "বেশির ভাগ কারী পড়েন বাইদ, অর্থাৎ অনুরোধ। তাবারীর ভাষ্যে এটি মদীনা ও কুফার সাধারণ কারীদের পাঠ, আর তিনি একে বলেন দোয়া ও চাওয়া। মক্কা ও বসরার কেউ কেউ পড়তেন বাইইদ, আলিফ ছাড়া, আইন হরফে তাশদীদ দিয়ে। তাঁর মতে সেটিও দোয়া। দ্বিতীয় পাঠটি কাদের, কুরতুবী তাঁদের নাম দেন: কারী ইবন কাসীর (ইনি তাফসীরকার ইবন কাসীর নন), আবু আমর, আর ইবন আমির থেকে হিশাম। কুরতুবী নাহহাসের কথা আনেন: দুই ক্রিয়ার অর্থ একই, যেমন কারাবা আর কাররাবার অর্থ এক।"
+          },
+          {
+            "en": "On either form, rabbana is a call: O our Lord. At-Tabari spells out what was being asked: put deserts and wastes between us and ash-Sham, so that we may ride our mounts through them and carry provisions with us. Al-Baghawi has almost the same words. Al-Muyassar puts it from the side of the towns: set our towns far apart, so that the journey between them is long and we find no inhabited place on our way. In each wording, what they ask to lose is the nearness they had been given.",
+            "bn": "দুই পাঠেই রব্বানা হলো ডাক: হে আমাদের রব। কী চাওয়া হচ্ছিল, তাবারী তা খুলে বলেন: আমাদের আর শামের মাঝে মরুভূমি ও জনহীন প্রান্তর বসিয়ে দিন, যেন আমরা বাহনে চড়ে তা পাড়ি দিই আর সঙ্গে পাথেয় বয়ে নিই। বাগাভীর কথাও প্রায় একই। মুয়াসসার কথাটা বলে জনপদের দিক থেকে: আমাদের জনপদগুলো দূরে দূরে সরিয়ে দিন, যাতে মাঝের সফর লম্বা হয় আর পথে কোনো আবাদ জনপদ না পড়ে। যেভাবেই বলা হোক, যে কাছাকাছি থাকাটা তাদের দেওয়া হয়েছিল, তারা সেটাই হারাতে চাইছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Words, Now a Grievance",
+          "bn": "একই কথা যখন নালিশ"
+        },
+        "p": [
+          {
+            "en": "Another reading changes who is doing what. Al-Baghawi gives it to Ya'qub the reader, and al-Qurtubi lists him among several: rabbuna ba'ada, with our Lord as the subject and the verb in the past. Now nothing is being asked. They are reporting: our Lord has put our journeys far apart. Al-Baghawi explains that it is as if they counted their short journeys long, out of insolence. Al-Qurtubi unfolds it from the other side, as if Allah were saying: We brought their journeys near to them, and they said, in arrogance, that their journeys had been made far.",
+            "bn": "আরেকটি পাঠে কে কী করছে, সেটাই বদলে যায়। বাগাভী এটিকে কারী ইয়াকূবের পাঠ বলেন, কুরতুবীও কয়েকজনের মধ্যে তাঁর নাম দেন: রব্বুনা বাআদা। এখানে 'আমাদের রব' হলেন কর্তা, আর ক্রিয়াটি অতীতের। এখন আর কিছু চাওয়া হচ্ছে না। তারা খবর দিচ্ছে: আমাদের রব আমাদের সফরগুলো দূরের করে দিয়েছেন। বাগাভীর ব্যাখ্যা, নিয়ামতের দেমাগে তারা যেন কাছের সফরকেই দূরের মনে করছিল। কুরতুবী কথাটা উল্টো দিক থেকে খুলে দেন, যেন আল্লাহ বলছেন: আমি তাদের সফর কাছের করে দিলাম, আর তারা অহংকার করে বলল, আমাদের সফর তো দূরের করে দেওয়া হয়েছে।"
+          },
+          {
+            "en": "Abu Hatim, in al-Qurtubi, chose this reading. They did not ask for distance, he argued; they wanted something nearer still than that nearness, out of insolence and vanity, along with their disbelief. At-Tabari stood on the other side. He accepted only the two forms of request, because those were the readings known in the cities, and he added that the explanations of the early commentators support a prayer and not a report. Both men are describing ingratitude. They differ over whether it spoke as a wish or as a complaint.",
+            "bn": "কুরতুবীর বর্ণনায় আবু হাতিম এই পাঠই বেছে নিয়েছেন। তাঁর যুক্তি, তারা দূরত্ব চায়নি। দেমাগ আর আত্মগরিমায়, সঙ্গে কুফরি তো ছিলই, তারা চেয়েছিল ওই কাছের চেয়েও কাছের কিছু। তাবারী দাঁড়িয়েছেন অন্য পাশে। তিনি শুধু অনুরোধের দুই পাঠ মেনেছেন, কারণ শহরে শহরে এ দুটোই পরিচিত ছিল। তিনি আরও বলেন, প্রথম যুগের মুফাসসিরদের ব্যাখ্যাও দোয়ার পক্ষে, খবরের পক্ষে নয়। দুজনেই অকৃতজ্ঞতার কথা বলছেন। তফাত শুধু এই যে, সেটা মুখ খুলেছিল আবদার হয়ে, নাকি নালিশ হয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First They Asked, Then Complained",
+          "bn": "আগে চাইল, পরে নালিশ করল"
+        },
+        "p": [
+          {
+            "en": "An-Nahhas, quoted by al-Qurtubi, declines to choose. When readings differ in meaning, he says, it is not allowed to call one of them better than another. Each tells us something about these people. One tells that they called on their Lord, out of insolence, to put distance between their journeys. The other tells that when He did this to them, they spoke of it and complained; and for the complaint he points to a saying of Ibn 'Abbas.",
+            "bn": "কুরতুবীর উদ্ধৃত নাহহাস কোনোটা বেছে নিতে রাজি নন। তাঁর কথা, পাঠভেদে অর্থ আলাদা হলে একটাকে আরেকটার চেয়ে ভালো বলা জায়েয নয়। প্রতিটি পাঠ এই মানুষগুলোর ব্যাপারে কিছু না কিছু জানায়। একটি জানায়, দেমাগের বশে তারা রবকে ডেকে সফরের মাঝে দূরত্ব চেয়েছিল। অন্যটি জানায়, তিনি যখন তা-ই করলেন, তারা সে কথা জানাল আর নালিশ করল। নালিশের বেলায় তিনি ইবন আব্বাস (রাঃ)-এর একটি কথার দিকে ইঙ্গিত করেন।"
+          },
+          {
+            "en": "On his account the two readings are two moments of one story, and the second is harder to look at than the first. A people tire of an easy road and ask for a hard one. The hard road comes, and the same mouths object to it. This article keeps both readings, as an-Nahhas does, and leaves at-Tabari's and Abu Hatim's choices standing as theirs. One thing is constant between the prayer and the complaint: the name they use. In both of them He is our Lord.",
+            "bn": "তাঁর হিসাবে দুই পাঠ একই কাহিনির দুই মুহূর্ত, আর দ্বিতীয়টার দিকে তাকানো প্রথমটার চেয়ে কঠিন। সহজ পথে অরুচি ধরে গেলে এক জাতি কঠিন পথ চেয়ে বসল। কঠিন পথ এল, আর সেই একই মুখ তাতে আপত্তি তুলল। এ লেখা নাহহাসের মতো দুটি পাঠই রেখে দিচ্ছে। তাবারী আর আবু হাতিমের পছন্দ তাঁদের নিজেদের মত হিসেবেই থাকছে। দোয়া আর নালিশের মাঝে একটা জিনিস বদলায়নি, তা হলো তাঁকে ডাকার নাম। দুই জায়গাতেই তিনি 'আমাদের রব'।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fruit That Was Too Near",
+          "bn": "হাতের কাছের ফলে অরুচি"
+        },
+        "p": [
+          {
+            "en": "Why would anyone ask for this? The early commentators answer with small pictures. Ibn 'Abbas (RA), in at-Tabari's chain, has them say that if the fruit of their gardens were farther off than it was, they would be likelier to crave it. Abu Malik says their towns in Yemen were joined, each looking out on the next, and they grew insolent over that. Ibn Zayd has them wanting to spend their nights in open desert. Mujahid, in al-Baghawi, says they grew insolent with the blessing and weary of rest.",
+            "bn": "এমন জিনিস কেউ চাইবে কেন? প্রথম যুগের মুফাসসিরেরা জবাব দেন ছোট ছোট ছবি দিয়ে। তাবারীর সনদে ইবন আব্বাস (রাঃ) তাদের কথাটা শোনান: আমাদের বাগানের ফল আরও দূরে হলে সেটা খাওয়ার ইচ্ছা বেশি জাগত। আবু মালিক বলেন, ইয়েমেনে তাদের জনপদগুলো ছিল গায়ে গায়ে লাগা, একটা থেকে আরেকটা দেখা যেত, আর এতেই তাদের দেমাগ বেড়ে গেল। ইবন যায়দের বর্ণনায় তারা রাত কাটাতে চাইছিল খোলা মরুভূমিতে। বাগাভীর উদ্ধৃতিতে মুজাহিদ বলেন, নিয়ামত পেয়ে তারা বেপরোয়া হলো আর আরামে ক্লান্ত হয়ে পড়ল।"
+          },
+          {
+            "en": "The commentators then name what lay beneath. At-Tabari calls it ignorance of the worth of well-being. Qatada says they belittled the honour Allah had shown them. Al-Qurtubi says they tired of rest and wished for long journeys and toil in earning a living. One word returns in nearly all of these accounts: batar, insolence over a blessing. None of the commentaries read here faults travel or hard work in themselves. What they fault is holding a gift from Allah and finding it beneath one's notice.",
+            "bn": "এর তলায় কী ছিল, তাফসীরকারেরা এরপর তার নাম দেন। তাবারী বলেন, সুখ-নিরাপত্তার কদর না জানা। কাতাদা বলেন, আল্লাহর দেওয়া সম্মানকে তারা তুচ্ছ করেছিল। কুরতুবী বলেন, আরামে ক্লান্ত হয়ে তারা চাইল লম্বা সফর আর রুজির জন্য খাটুনি। প্রায় সব বর্ণনায় একটা শব্দ ঘুরেফিরে আসে: বাতার, মানে নিয়ামত পেয়ে দেমাগ। এখানে দেখা কোনো তাফসীরই সফর বা পরিশ্রমকে দোষ দেয়নি। দোষটা হলো আল্লাহর দেওয়া জিনিস হাতে নিয়ে সেটাকে পাত্তা না দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Given Exactly What They Wanted",
+          "bn": "যা চাইল, তা-ই পেল"
+        },
+        "p": [
+          {
+            "en": "They were answered. At-Tabari says their Lord hastened the response to them, and al-Baghawi says the same in a short clause. At-Tabari and al-Qurtubi both set beside it the words of 8:32, where people asked for stones from the sky or a painful punishment if this was indeed the truth from Allah; what became of that request is told under 8:32. In at-Tabari's phrase, He gave them what they had desired and asked for. A quick answer, in this story, was no sign of favour.",
+            "bn": "তাদের কথার জবাব এসেছিল। তাবারী বলেন, রব তাদের চাওয়া তাড়াতাড়িই পূরণ করলেন। বাগাভীও ছোট এক বাক্যে একই কথা বলেন। তাবারী ও কুরতুবী দুজনেই এর পাশে রাখেন ৮:৩২ আয়াতের কথা। সেখানে কিছু লোক বলেছিল, এ যদি সত্যিই আল্লাহর পক্ষ থেকে হয়, তবে আকাশ থেকে পাথর বা কঠিন আযাব আসুক। সেই আবদারের কী হলো, তা ৮:৩২ আয়াতের আলোচনায় আছে। তাবারীর ভাষায়, তারা যা চেয়েছিল আর যার আবদার করেছিল, তিনি তাদের তা-ই দিলেন। এ কাহিনিতে চাইতেই পেয়ে যাওয়াটা আল্লাহর সন্তুষ্টির লক্ষণ ছিল না।"
+          },
+          {
+            "en": "Ibn Kathir, al-Qurtubi and Ma'arif al-Qur'an bring a milder-sounding parallel: the request put to Musa (AS) in 2:61 for herbs, lentils and onions, by people who were being fed manna and quails. Ibn Kathir then cites two verses about whole towns, one that grew insolent over its living (28:58) and one, safe and provided for, that denied Allah's favours (16:112). Each has its own reflection. Placed side by side, they suggest what he saw in common: comfort that was held without thanks.",
+            "bn": "ইবন কাসীর, কুরতুবী আর মাআরিফুল কুরআন শুনতে নরম একটা মিল দেখান: ২:৬১ আয়াতে মূসা (আঃ)-এর কাছে শাক, ডাল আর পেঁয়াজের আবদার। যারা চাইছিল, তাদের খাবার ছিল মান্না আর সালওয়া। এরপর ইবন কাসীর গোটা জনপদ নিয়ে দুটি আয়াত আনেন। একটি জনপদ নিজের সচ্ছলতা নিয়ে দেমাগ করেছিল (২৮:৫৮)। আরেকটি নিরাপদ ছিল, রিযিকও পেত, অথচ আল্লাহর নিয়ামত অস্বীকার করল (১৬:১১২)। প্রতিটি আয়াতের আলাদা আলোচনা আছে। পাশাপাশি রাখলে বোঝা যায়, তিনি কোথায় মিল দেখেছেন: আরাম হাতে ছিল, শোকর ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Harm Came Home",
+          "bn": "ক্ষতি ফিরল নিজেদের ঘরে"
+        },
+        "p": [
+          {
+            "en": "Wa-zalamu anfusahum: and they wronged themselves. The commentators describe the wrong in different terms. Ibn Kathir and al-Qurtubi say: by their disbelief. As-Sa'di says: by their disbelief in Allah and in His blessing. At-Tabari says it was their acting in ways that angered Allah, acts of disobedience that made His punishment due. Al-Baghawi says: by insolence and transgression. These need not exclude one another, but each is given here as its author gives it.",
+            "bn": "ওয়া যালামূ আনফুসাহুম: আর তারা নিজেদের উপর যুলম করল। যুলমটা কী ছিল, তাফসীরকারেরা তা নানা ভাষায় বলেন। ইবন কাসীর ও কুরতুবী বলেন: কুফরি করে। সা'দী বলেন: আল্লাহকে আর তাঁর নিয়ামতকে অস্বীকার করে। তাবারীর মতে যুলমটা ছিল আল্লাহকে নারাজ করার মতো কাজ, এমন নাফরমানি যাতে তাঁর শাস্তি পাওনা হয়ে যায়। বাগাভী বলেন: দেমাগ আর সীমা ছাড়িয়ে যাওয়া। একটা মানলে আরেকটা বাদ দিতে হয়, এমন নয়। তবে যাঁর কথা যেমন, এখানে তেমনই রাখা হলো।"
+          },
+          {
+            "en": "As-Sa'di carries the thought further. Allah punished them, he says, through this same blessing that had made them overstep, and wiped it out; the flood he then mentions is described under 34:16. The wording of the verse puts the weight on Saba' too. They aimed their words at the road, and the next clause names the people the words struck. It says nothing of any loss to Allah, whom they addressed, or to the towns along the way. The harm is counted against the ones who asked.",
+            "bn": "সা'দী কথাটা আরেক ধাপ এগিয়ে নেন। তাঁর মতে, যে নিয়ামত তাদের বেপরোয়া করেছিল, আল্লাহ সেই নিয়ামত দিয়েই তাদের শাস্তি দিলেন, সেটা মুছে দিলেন। এরপর তিনি যে বন্যার কথা বলেন, তার বিবরণ আছে ৩৪:১৬ আয়াতের আলোচনায়। আয়াতের ভাষাতেও জোরটা পড়ে সাবার নিজেদের উপর। তারা কথা ছুড়েছিল পথের দিকে, আর পরের বাক্যই বলে দেয় সে কথা কার গায়ে লাগল। যাঁকে তারা ডেকেছিল, সেই আল্লাহর কোনো ক্ষতির কথা এখানে নেই। পথের জনপদগুলোর ক্ষতির কথাও না। ক্ষতিটা লেখা হলো যারা চেয়েছিল তাদেরই নামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Scattered Like the Hands of Saba'",
+          "bn": "সাবার হাতের মতো ছড়িয়ে পড়া"
+        },
+        "p": [
+          {
+            "en": "Fa-ja'alnahum ahadith: so We made them tales. The same phrase stands in 23:44, where the word is discussed. Here Ibn Kathir explains that they became something for people to talk about in the evening, and al-Baghawi adds the use of it: a lesson for those after them. Wa-mazzaqnahum kulla mumazzaq: and We tore them apart completely. Al-Baghawi reads: We scattered them in every direction of the land. Ibn Kathir dwells on what was lost, for they had been together, on close terms and living pleasantly.",
+            "bn": "ফাজাআলনাহুম আহাদীস: ফলে আমি তাদের বানিয়ে দিলাম লোকের মুখের কাহিনি। একই কথা ২৩:৪৪ আয়াতেও আছে, শব্দটার আলোচনা সেখানেই। এখানে ইবন কাসীর বলেন, তারা হয়ে গেল মানুষের রাতের আসরের গল্প। বাগাভী তার কাজটাও বলে দেন: পরের লোকদের জন্য শিক্ষা। ওয়া মাযযাকনাহুম কুল্লা মুমাযযাক: আর আমি তাদের একেবারে ছিন্নভিন্ন করে দিলাম। বাগাভীর অর্থ: দেশের সব দিকে আমি তাদের ছড়িয়ে দিলাম। কী হারাল, ইবন কাসীর সেদিকে তাকান: তারা ছিল একসঙ্গে, মিলেমিশে, সুখের জীবনে।"
+          },
+          {
+            "en": "Arabic kept the memory as a saying. At-Tabari, Ibn Kathir and al-Qurtubi all record that when a group broke up, the Arabs would say tafarraqu aydiya Saba', they scattered like the hands of Saba', or in another form ayadiya Saba'. Al-Qurtubi explains the hands as the ways and roads Saba' took. So the people who asked for longer roads became the Arabs' image for roads that part. The verse says they were made into talk, and the proverb is a piece of that talk.",
+            "bn": "আরবি ভাষা সেই স্মৃতি ধরে রেখেছে এক প্রবাদে। তাবারী, ইবন কাসীর ও কুরতুবী তিনজনই লেখেন, কোনো দল ভেঙে ছড়িয়ে গেলে আরবরা বলত তাফাররাকূ আইদিয়া সাবা, অর্থাৎ তারা সাবার হাতের মতো ছড়িয়ে পড়ল। আরেক রূপে কথাটা আয়াদিয়া সাবা। কুরতুবীর ব্যাখ্যায় হাত মানে সাবার চলে যাওয়ার পথ আর রাস্তা। যারা লম্বা পথ চেয়েছিল, আরবদের মুখে তারাই হয়ে গেল আলাদা হয়ে যাওয়া পথের উপমা। আয়াত বলে তাদের কাহিনি বানানো হলো। প্রবাদটা সেই কাহিনিরই একটা টুকরো।"
+          },
+          {
+            "en": "Where did they go? Ash-Sha'bi's list appears in at-Tabari, Ibn Kathir and al-Qurtubi: Ghassan to ash-Sham, the Ansar to Yathrib, Khuza'a to Tihama and the Azd to Oman. Al-Baghawi has a somewhat longer form of it. There are also stories of a soothsayer who foresaw the scattering. Ibn Ishaq opens his with the words they claim, and Ibn Kathir calls another of them strange and astonishing, so they are only noted here. Ma'arif al-Qur'an says some of the people perished where they were and others spread out in small groups.",
+            "bn": "তারা গেল কোথায়? শা'বীর তালিকাটা তাবারী, ইবন কাসীর ও কুরতুবীতে আছে: গাসসান শামে, আনসার ইয়াসরিবে, খুযাআ তিহামায়, আযদ ওমানে। বাগাভীতে তালিকাটা আরেকটু লম্বা। এক গণকের গল্পও চালু আছে, যে নাকি এই ছড়িয়ে পড়া আগেই টের পেয়েছিল। ইবন ইসহাক তাঁর বর্ণনা শুরুই করেন 'লোকে দাবি করে' বলে। আরেকটি বর্ণনাকে ইবন কাসীর বলেন অদ্ভুত আর আশ্চর্য। তাই এখানে শুধু উল্লেখটুকু থাকল। মাআরিফুল কুরআন বলে, কেউ কেউ সেখানেই ধ্বংস হয়, অন্যরা ছোট ছোট দলে নানা দেশে ছড়িয়ে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Patience Has Work in Ease",
+          "bn": "আরামের দিনেও সবর লাগে"
+        },
+        "p": [
+          {
+            "en": "Inna fi dhalika la-ayatin li-kulli sabbarin shakur: in that are signs for everyone deeply patient, deeply grateful. The pair is studied under 42:33. On this verse the commentators differ over what the patience is for. Ibn Kathir and al-Muyassar say hardship; al-Qurtubi and al-Baghawi say keeping away from sins, though al-Baghawi also quotes Muqatil, who means the believer of this community, patient in trial and thankful in comfort. At-Tabari hears two dues owed to Allah: thanks when He gives, and patience when He tests.",
+            "bn": "ইন্না ফী যালিকা লাআয়াতিল লিকুল্লি সাব্বারিন শাকূর: এতে নিদর্শন আছে প্রত্যেক পরম ধৈর্যশীল, পরম কৃতজ্ঞের জন্য। শব্দজোড়া নিয়ে আলোচনা আছে ৪২:৩৩ আয়াতে। এ আয়াতে সবরটা কীসের উপর, তা নিয়ে তাফসীরকারদের কথা এক নয়। ইবন কাসীর ও মুয়াসসার বলেন, কষ্টের উপর। কুরতুবী ও বাগাভী বলেন, গুনাহ থেকে দূরে থাকার উপর। তবে বাগাভী মুকাতিলের কথাও আনেন: এ হলো এই উম্মতের মুমিন, যে বিপদে ধৈর্য ধরে আর সুখে শোকর করে। তাবারী এতে আল্লাহর দুটি পাওনা দেখেন: তিনি দিলে শোকর, আর পরীক্ষায় ফেললে সবর।"
+          },
+          {
+            "en": "Al-Qurtubi's first remark on the verse adds a third place for it: Saba' did not bear well-being with patience. So there is a patience for easy days too, which stays content with what is near. Ibn Kathir recalls here a hadith on the believer's patience and thanks. Muslim (2999) has it from Suhayb (RA); its gist is that ease met with thanks and trouble met with patience both turn out well for the believer. The wording is under 14:6.",
+            "bn": "আয়াতের ব্যাখ্যার শুরুতেই কুরতুবীর একটা কথা সবরের তৃতীয় এক জায়গা দেখায়: সাবা সুখ-নিরাপত্তার উপর সবর করতে পারেনি। অর্থাৎ সহজ দিনেরও একটা সবর আছে, যা কাছের জিনিসে সন্তুষ্ট থাকে। মুমিনের সবর ও শোকর নিয়ে ইবন কাসীর এখানে একটি হাদীস মনে করিয়ে দেন। মুসলিমে (২৯৯৯) সেটি সুহাইব (রাঃ) থেকে এসেছে। সারকথা, সুখে শোকর আর কষ্টে সবর, দুটোই মুমিনের জন্য ভালো হয়ে দাঁড়ায়। পুরো কথাটা আছে ১৪:৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The verse tells what a people of the past said, and what became of them. It licenses nothing against any living person or community, and it is no verdict on Saba's descendants. By ash-Sha'bi's list the Ansar themselves were among the scattered. The question it leaves is mine: which nearness in my life have I begun to find too near, and have I thanked Allah for it yet?",
+            "bn": "আয়াতটি জানায় অতীতের এক জাতি কী বলেছিল, আর তাদের কী হয়েছিল। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুর অনুমতি দেয় না। সাবার বংশধরদের উপরও এ কোনো রায় নয়। শা'বীর তালিকা ধরলে আনসাররাও ছিলেন সেই ছড়িয়ে পড়া মানুষদের মধ্যে। যে প্রশ্ন থেকে যায়, সেটা আমার নিজের: আমার জীবনে কাছের কোন জিনিসটা এখন বড় বেশি কাছের লাগছে, আর তার জন্য আমি কি আল্লাহর শোকর করেছি?"
+          }
+        ]
+      }
+    ]
+  },
   "34:20": {
     "sections": [
       {

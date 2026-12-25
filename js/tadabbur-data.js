@@ -64233,6 +64233,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold firmly that he truly saw, pass on the Companions' differing answers with honesty and respect, and leave the unseen as it was told to us.",
     "lessonBn": "তিনি সত্যিই দেখেছিলেন, এ বিশ্বাসে অটল থাকুন। সাহাবিদের ভিন্ন ভিন্ন উত্তর সততা ও সম্মানের সঙ্গে পৌঁছে দিন, আর গায়েবের কথা যেটুকু জানানো হয়েছে সেটুকুতেই রাখুন।"
+  },
+  "34:19": {
+    "reflectionEn": "The road was safe, the towns were close, the fruit was within reach. And they said: our Lord, put more distance between our journeys. It is a strange prayer, and I recognise it. Ease that goes on long enough begins to look small. The meal that always comes, the door that always opens, the people who are always there stop feeling like gifts, and I start wishing for something harder, farther, more worth talking about. They were given distance, and it scattered them until they were a story other people told. The verse ends on two qualities, patience and thanks. Perhaps patience is not only for hard days. Perhaps it is also how I stay inside a quiet mercy without asking for it to be taken apart.",
+    "reflectionBn": "পথ ছিল নিরাপদ, জনপদগুলো কাছাকাছি, ফল হাতের নাগালে। আর তারা বলল: হে আমাদের রব, আমাদের সফরের মাঝে দূরত্ব বাড়িয়ে দিন। অদ্ভুত এক দোয়া, অথচ আমার অচেনা নয়। আরাম অনেক দিন চললে ছোট মনে হতে থাকে। যে খাবার রোজ সামনে আসে, যে দরজা রোজ খোলা পাই, যে মানুষগুলো সবসময় পাশে থাকে, তাদের আর নিয়ামত বলে মনে হয় না। মন তখন চায় আরও কঠিন, আরও দূরের, গল্প করার মতো কিছু। তারা দূরত্ব পেয়েছিল। সেই দূরত্ব তাদের এমনভাবে ছড়িয়ে দিল যে শেষে তারা রইল শুধু অন্যদের মুখের গল্প হয়ে। আয়াত শেষ হয় দুটি গুণের কথায়: সবর আর শোকর। সবর হয়তো শুধু কষ্টের দিনের জন্য নয়। নীরব কোনো রহমতের ভেতরে থেকে সেটা ভেঙে দেওয়ার আবদার না করাও হয়তো সবর।",
+    "pointsEn": [
+      "Which blessing in my life has become so near and so regular that I have started to find it dull?",
+      "Have I ever asked for a change, received it, and then complained about the very thing I asked for?",
+      "When I long for something harder or farther, is it a good purpose calling me, or only boredom with what Allah has already given?",
+      "Who are the people close to me now whose closeness I would miss most if we were scattered?",
+      "What would it look like this week to be patient with an ordinary, easy day, and to give thanks for it before it ends?"
+    ],
+    "pointsBn": [
+      "আমার জীবনের কোন নিয়ামত এত কাছের আর এত নিয়মিত হয়ে গেছে যে সেটা এখন একঘেয়ে লাগে?",
+      "কখনো কি এমন হয়েছে যে আমি একটা বদল চেয়েছি, পেয়েছি, তারপর ঠিক সেটা নিয়েই নালিশ করেছি?",
+      "মন যখন আরও কঠিন বা আরও দূরের কিছু চায়, তখন কি কোনো ভালো উদ্দেশ্য আমাকে ডাকছে, নাকি আল্লাহ যা দিয়েছেন তাতে শুধু অরুচি ধরেছে?",
+      "এখন যারা আমার কাছে আছে, সবাই ছড়িয়ে পড়লে কার কাছে থাকাটা আমি সবচেয়ে বেশি খুঁজব?",
+      "এ সপ্তাহে একটা সাধারণ, সহজ দিনে সবর করা আর দিন ফুরানোর আগেই তার শোকর করা, আমার বেলায় সেটা কেমন হবে?"
+    ],
+    "lessonEn": "Do not let a blessing grow dull because it is near; thank Allah for ease while it lasts, and be patient enough to stay content within it.",
+    "lessonBn": "কাছে আছে বলেই কোনো নিয়ামতকে একঘেয়ে হতে দেবেন না। আরাম থাকতেই তার জন্য আল্লাহর শোকর করুন, আর তাতে সন্তুষ্ট থাকার সবরটুকু ধরে রাখুন।"
   }
 };
 
