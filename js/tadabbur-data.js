@@ -64813,6 +64813,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah needs nothing from you, and your thanks pleases Him for your own good: thank Him by obeying Him, and put right today what you will be told of tomorrow.",
     "lessonBn": "আল্লাহর আপনার কাছে কোনো প্রয়োজন নেই, আপনার শোকরে তিনি খুশি হন আপনারই কল্যাণে। তাই আনুগত্য দিয়ে তাঁর শোকর করুন, আর কাল যে কাজের কথা শুনতে হবে, আজই তা শুধরে নিন।"
+  },
+  "13:23": {
+    "reflectionEn": "The good end promised a moment ago now has a name and a picture: gardens nobody ever has to leave. The picture is not of one person alone. With them come the righteous among their parents, their husbands and wives, their children, while angels enter from every gate. In the middle of all that love one word stays firm: righteous. A family name by itself opens nothing. Yet the word is not handed to me for measuring my relatives. Some of us love people who do not share our faith, and kindness and prayer for them are still open to us today. So I turn the question on myself: am I walking toward that gate, and is my company making the road easier for those I love?",
+    "reflectionBn": "একটু আগে যে শুভ পরিণামের ওয়াদা এসেছিল, এবার তার নাম আর ছবি পাওয়া গেল: এমন বাগান, যা কাউকে কোনোদিন ছাড়তে হয় না। ছবিতে মানুষটা একা নেই। সঙ্গে আছে তার বাবা-মা, স্বামী বা স্ত্রী আর সন্তানদের মধ্যে যারা নেককার। আর প্রতিটি দরজা দিয়ে ঢুকছেন ফেরেশতারা। এত ভালোবাসার মাঝখানে একটা শব্দ অটল: নেককার। শুধু বংশের নামে কোনো দরজা খোলে না। তবে শব্দটা আমার হাতে এজন্য দেওয়া হয়নি যে আমি আত্মীয়দের মাপতে বসব। আমাদের কারও কারও প্রিয় মানুষ আমাদের ঈমানের সঙ্গী নন। তাঁদের প্রতি সদয় হওয়া আর তাঁদের জন্য দোয়া করার পথ আজও খোলা। তাই প্রশ্নটা নিজেকেই করি: আমি কি সেই দরজার দিকে হাঁটছি? আর আমার সঙ্গ কি প্রিয়জনদের পথটা সহজ করছে?",
+    "pointsEn": [
+      "If I picture the people I most want beside me in the Garden, what am I doing this week that helps them, and me, on the way there?",
+      "Where have I leaned on my family's good name instead of my own faith and deeds?",
+      "Which family tie have I let go cold, and what is one small step I could take to warm it?",
+      "Is there someone I love who does not share my faith, and do my words to them carry more kindness or more pressure?",
+      "When did I last ask Allah, by name, for the good of each person in my home?"
+    ],
+    "pointsBn": [
+      "জান্নাতে যাদের সবচেয়ে বেশি পাশে চাই, তাদের মুখগুলো মনে করলে এ সপ্তাহে আমি এমন কী করছি, যা তাদের আর আমাকে সেই পথে এগিয়ে দেয়?",
+      "নিজের ঈমান আর আমলের বদলে কোথায় আমি পরিবারের সুনামের উপর ভর করে আছি?",
+      "কোন আত্মীয়তার সম্পর্ক আমি ঠান্ডা হয়ে যেতে দিয়েছি? তাতে উষ্ণতা ফেরাতে ছোট কোন পদক্ষেপটা নিতে পারি?",
+      "এমন কেউ কি আছে যাকে ভালোবাসি, অথচ সে আমার ঈমানের সঙ্গী নয়? তার সঙ্গে আমার কথায় মমতা বেশি, নাকি চাপ?",
+      "শেষ কবে ঘরের প্রত্যেকের নাম ধরে আল্লাহর কাছে তার ভালো চেয়েছি?"
+    ],
+    "lessonEn": "Keep your family ties warm, pray by name for those you love, and walk toward the Garden yourself, since no one enters it on a family name.",
+    "lessonBn": "আত্মীয়তার সম্পর্কে উষ্ণতা রাখুন, প্রিয়জনদের জন্য নাম ধরে দোয়া করুন, আর নিজেও জান্নাতের পথে হাঁটুন। বংশের নামে কেউ সেখানে ঢোকে না।"
   }
 };
 

@@ -2291,6 +2291,138 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "13:23": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Phrase Opened Into Gardens",
+          "bn": "শুভ পরিণামের ছবি খোলে"
+        },
+        "p": [
+          {
+            "en": "The last words of 13:22 promised the people of understanding 'uqba ad-dar, the good outcome of the home. This verse opens by saying what that outcome is, in two words: jannatu 'adn, gardens of 'Adn. At-Tabari reads them as explaining the phrase before them, and compares an Arabic sentence, how good a man, 'Abdullah, where the name tells you who was praised. Al-Qurtubi allows this, and allows two more: that an entering of gardens is meant, or that a new sentence begins with its first word left unsaid.",
+            "bn": "১৩:২২ আয়াতের শেষ কথায় বোধসম্পন্ন মানুষদের জন্য ছিল উকবাদ দারের ওয়াদা, অর্থাৎ ঘরের শুভ পরিণাম। এ আয়াত শুরুই হয় সেই পরিণাম কী, তা জানিয়ে, মাত্র দুটি শব্দে: জান্নাতু আদন, আদনের বাগান। তাবারীর মতে কথাটি আগের কথারই ব্যাখ্যা। উদাহরণ দেন আরবি একটা বাক্য দিয়ে: কত ভালো মানুষ, আবদুল্লাহ! নামটা শুনেই বোঝা যায়, প্রশংসা কার। কুরতুবী এ পাঠ মেনে নেন, সঙ্গে আরও দুটি পথ খোলা রাখেন। অর্থ হতে পারে বাগানে প্রবেশ। আবার হতে পারে এখানে নতুন বাক্য শুরু, যার প্রথম শব্দটি উহ্য।"
+          },
+          {
+            "en": "Who are they? At-Tabari answers from the text itself: the people described in these three verses, who keep Allah's covenant, join what He ordered joined, fear their Lord, stay patient for His face and establish the prayer. The fifteen words of 13:23 then do three things. They name the place, they name the company, and they open the gates. Two matters that touch this verse are told elsewhere: the angels' greeting in the reflection on 13:24, and the angels' own prayer for such a reunion in the reflection on 40:8.",
+            "bn": "এই মানুষগুলো কারা? তাবারী উত্তর দেন আয়াত থেকেই: আগের তিন আয়াতে যাদের বর্ণনা এসেছে। তারা আল্লাহর অঙ্গীকার পূরণ করে, তিনি যা জুড়ে রাখতে বলেছেন তা জুড়ে রাখে, রবকে ভয় করে, তাঁর সন্তুষ্টির জন্য ধৈর্য ধরে, নামায কায়েম করে। এরপর ১৩:২৩ আয়াতের পনেরোটি শব্দ তিনটি কাজ করে। জায়গার নাম বলে, সঙ্গীদের পরিচয় দেয়, আর দরজাগুলো খুলে দেয়। এ আয়াতের সঙ্গে জড়িত দুটি বিষয় অন্য জায়গায় বলা আছে। ফেরেশতাদের সালামের কথা আছে ১৩:২৪ আয়াতের আলোচনায়, আর এমন মিলনের জন্য ফেরেশতাদের দোয়ার কথা ৪০:৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never Leaving, Never Wanting To",
+          "bn": "যাওয়া নেই, যাওয়ার ইচ্ছাও নেই"
+        },
+        "p": [
+          {
+            "en": "All the commentators read here give 'adn the sense of staying. Al-Qurtubi derives it from the verb 'adana, to settle in a place. Ibn Kathir says gardens of residence in which they abide for ever, al-Baghawi orchards of residence, and at-Tabari a residence with no departure. As-Sa'di adds what happens inside the person: they do not leave, and they do not want to exchange it for anything, because they see no aim above it. The reflection on 98:8 stays longer with that thought.",
+            "bn": "এখানে যে তাফসীরগুলো পড়া হয়েছে, তার সবকটিতেই আদন মানে থেকে যাওয়া। কুরতুবী শব্দটি আনেন আদানা ক্রিয়া থেকে, যার অর্থ কোনো জায়গায় থিতু হওয়া। ইবন কাসীর বলেন থাকার বাগান, যেখানে তারা চিরকাল থাকবে। বাগাভীর কথায় বসবাসের বাগান, আর তাবারীর কথায় এমন থাকা, যার পরে আর রওনা হওয়া নেই। সা'দী মানুষটির মনের খবরও দেন। তারা সেখান থেকে যাবে না, তার বদলে অন্য কিছু চাইবেও না, কারণ তার উপরে আর কোনো লক্ষ্য তাদের চোখে পড়ে না। কথাটি আরও খুলে বলা আছে ৯৮:৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Some add that the name belongs to a particular place. Al-Qushayri, quoted by al-Qurtubi, calls the gardens of 'Adn the middle of the Garden and its citadel, with the Throne of the Most Merciful as its roof. Ma'arif al-Qur'an says that some commentators make 'Adn the midmost and best of its stations. Ibn Kathir carries ad-Dahhak's picture of a city: in it are the messengers, prophets, martyrs and leaders of guidance, with the people around them and the gardens around it. 'Abdullah ibn 'Amr (RA) spoke of a palace by that name, in his own words; the reflection on 13:24 tells it.",
+            "bn": "কেউ কেউ এর সঙ্গে যোগ করেন, নামটি বিশেষ এক জায়গার। কুরতুবী কুশাইরীর কথা আনেন: আদনের বাগান হলো জান্নাতের মাঝখান, তার প্রাণকেন্দ্র, আর তার ছাদ পরম দয়াময়ের আরশ। মাআরিফুল কুরআন জানায়, কোনো কোনো তাফসীরকারের মতে আদন জান্নাতের একেবারে মাঝের ও সবচেয়ে উত্তম স্তরের নাম। ইবন কাসীর আনেন দাহহাকের আঁকা এক শহরের ছবি। সেখানে আছেন রাসূল, নবী, শহীদ আর হিদায়াতের ইমামেরা, তাঁদের চারপাশে মানুষ, আর শহর ঘিরে বাগান। আবদুল্লাহ ইবন আমর (রাঃ) নিজের কথায় এ নামের এক প্রাসাদের বর্ণনা দিয়েছেন। তা আছে ১৩:২৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Beside the reading of a place, al-Qurtubi sets a hadith of Sahih al-Bukhari (2790) in which the Prophet ﷺ tells believers to ask Allah for al-Firdaws, the middle and the highest part of the Garden; the reflection on 23:11 gives the wording. It is a general narration, not one about this verse, and al-Qurtubi says only that the gardens here may be the same. These commentaries do not rule one sense out in favour of the other, and this article does not choose. A place nobody leaves, or the best place there is: the promise loses nothing either way.",
+            "bn": "জায়গার এই পাঠের পাশে কুরতুবী সহীহ বুখারীর (২৭৯০) একটি হাদিস রাখেন। সেখানে নবী ﷺ মুমিনদের বলেন আল্লাহর কাছে ফিরদাউস চাইতে, যা জান্নাতের মাঝখান ও সবচেয়ে উঁচু অংশ। হাদিসটির শব্দ আছে ২৩:১১ আয়াতের আলোচনায়। এটি সাধারণ বর্ণনা, এ আয়াত নিয়ে বলা নয়। কুরতুবীও শুধু এটুকু বলেন, এখানকার বাগান হয়তো সেটাই। এসব তাফসীর একটি অর্থ রেখে অন্যটি বাতিল করেনি, এ লেখাও কোনোটি বেছে নিচ্ছে না। এমন জায়গা যা কেউ ছাড়ে না, কিংবা সবচেয়ে সেরা জায়গা, যেভাবেই পড়ুন, ওয়াদা একটুও ছোট হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Ways to Join the Family",
+          "bn": "পরিবারকে জুড়ে নেওয়ার চার পাঠ"
+        },
+        "p": [
+          {
+            "en": "Then the company: wa-man salaha min aba'ihim wa-azwajihim wa-dhurriyyatihim, and whoever was righteous among their fathers, their spouses and their offspring. How is this clause tied to what comes before? Al-Qurtubi allows four ways. It may join the people of 13:22, so that the righteous relatives share their good outcome. It may join the they inside yadkhulunaha, they will enter it. It may stand as a second entering: whoever was righteous among their fathers enters it too, meaning whoever was himself righteous, since they do not enter it by lineage.",
+            "bn": "এবার সঙ্গীদের কথা: ওয়া মান সালাহা মিন আবাইহিম ওয়া আযওয়াজিহিম ওয়া যুররিয়্যাতিহিম, আর তাদের বাপ-দাদা, স্বামী-স্ত্রী ও সন্তানদের মধ্যে যারা নেককার ছিল। আগের কথার সঙ্গে এ অংশ জুড়বে কীভাবে? কুরতুবী চারটি পথ দেখান। অংশটি জুড়তে পারে ১৩:২২ আয়াতের মানুষদের সঙ্গে, তখন নেককার আত্মীয়রাও সেই শুভ পরিণামের ভাগীদার। জুড়তে পারে ইয়াদখুলূনাহা, তারা তাতে ঢুকবে, এ শব্দের ভেতরের 'তারা'র সঙ্গে। আবার হতে পারে আলাদা এক প্রবেশ: তাদের বাপ-দাদার মধ্যে যে নিজে নেককার ছিল, সে-ও ঢুকবে, কারণ বংশের জোরে তারা সেখানে ঢোকে না।"
+          },
+          {
+            "en": "The fourth way reads the clause as with: they enter it with whoever was righteous among their fathers, even if he did not do deeds like theirs. Allah joins him to them, al-Qurtubi says, as an honour to them. So the relatives are sharers in the same outcome, or people walking in, or companions brought alongside. The grammar shifts how they arrive and for whose sake. What it does not shift is the word salaha, was righteous, which stays in place in every one of the four.",
+            "bn": "চতুর্থ পথে অংশটির অর্থ দাঁড়ায় 'সঙ্গে': তারা ঢুকবে বাপ-দাদার মধ্যে যারা নেককার ছিল তাদের সঙ্গে নিয়ে, সে তাদের মতো আমল না করে থাকলেও। কুরতুবী বলেন, আল্লাহ তাকে তাদের সঙ্গে মিলিয়ে দেন তাদেরই সম্মানে। তাহলে আত্মীয়রা কোথাও একই পরিণামের ভাগীদার, কোথাও নিজে হেঁটে ঢোকা মানুষ, কোথাও পাশে নিয়ে আসা সঙ্গী। তারা কীভাবে আসে আর কার খাতিরে আসে, ব্যাকরণের ভিন্নতায় তা বদলায়। বদলায় না শুধু সালাহা, অর্থাৎ নেককার ছিল, এই শব্দটি। চারটি পাঠেই সে নিজের জায়গায় থাকে।"
+          },
+          {
+            "en": "The three words for family reach further than they may first sound. As-Sa'di explains aba', fathers, as the male and the female, so mothers are within it, and azwaj as husband or wife. The Muyassar names fathers, wives and offspring and then adds, of the males and the females, so daughters stand beside sons. At-Tabari glosses azwaj as their wives and their households. As-Sa'di then widens the word for spouses to companions and friends; the reflection on 40:8 takes up that reading.",
+            "bn": "পরিবারের জন্য বলা তিনটি শব্দ প্রথম শোনায় যতটুকু মনে হয়, তার চেয়ে অনেক দূর যায়। সা'দী আবা, অর্থাৎ পিতাদের ব্যাখ্যায় বলেন পুরুষ ও নারী দুই-ই, তাই মায়েরাও এর ভেতরে। আযওয়াজ তাঁর কাছে স্বামী অথবা স্ত্রী। মুয়াসসার পিতা, স্ত্রী ও সন্তানদের কথা বলে যোগ করে, পুরুষ ও নারী উভয়ের মধ্য থেকে। তাই ছেলেদের পাশে মেয়েরাও আছে। তাবারী আযওয়াজের অর্থ করেন তাদের স্ত্রী ও পরিবার-পরিজন। সা'দী এরপর শব্দটিকে সঙ্গী ও বন্ধু পর্যন্ত টেনে নেন। সে কথা আছে ৪০:৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Much Salaha Asks",
+          "bn": "সালাহা শব্দের দাবি কতটুকু"
+        },
+        "p": [
+          {
+            "en": "What does that word ask for? At-Tabari reports from Mujahid, through several chains, that it means whoever believed in this world. At-Tabari's own gloss has two parts: their righteousness is their faith in Allah, and their following His command and the command of His Messenger ﷺ. Al-Qurtubi reports Ibn 'Abbas (RA) on the side of faith, with a reason. This righteousness, he said, is faith in Allah and the Messenger; had they brought other acts of obedience along with faith, they would have entered by that obedience and not by way of following.",
+            "bn": "এ শব্দ আসলে কী চায়? তাবারী কয়েকটি সূত্রে মুজাহিদ থেকে আনেন: যে দুনিয়ায় ঈমান এনেছে। তাবারীর নিজের ব্যাখ্যায় দুটি অংশ আছে। তাদের নেককার হওয়া মানে আল্লাহর উপর ঈমান, আর তাঁর ও তাঁর রাসূল ﷺ-এর আদেশ মেনে চলা। কুরতুবী ইবন আব্বাস (রাঃ)-কে আনেন ঈমানের পক্ষে, যুক্তিসহ। তিনি বলেন, এখানে নেককার হওয়া মানে আল্লাহ ও রাসূলের উপর ঈমান। ঈমানের সঙ্গে তাদের যদি অন্য আনুগত্যের কাজও থাকত, তবে তারা সেই আনুগত্যের গুণেই ঢুকত, কারও অনুগামী হয়ে নয়।"
+          },
+          {
+            "en": "Al-Qushayri, quoted next by al-Qurtubi, finds this open to question. Faith is needed in any case, he answers, so what is said of making good deeds a condition is like what is said of making faith one. To him the clearer view is that deeds as a whole are meant. On his reading the blessing is made complete for these people by gathering them with their relatives in the Garden, although every person enters by his own deed. Then he adds at once: rather, by the mercy of Allah Most High.",
+            "bn": "এর পরেই কুরতুবী কুশাইরীর কথা আনেন, যাঁর মতে এ কথায় প্রশ্নের অবকাশ আছে। তাঁর জবাব, ঈমান তো লাগবেই। তাই নেক আমলকে শর্ত করার কথা আর ঈমানকে শর্ত করার কথা একই রকম। তাঁর কাছে বেশি স্পষ্ট মত হলো, এখানে সব আমল মিলিয়েই বলা হয়েছে। তাঁর পাঠে এই মানুষদের নিয়ামত পূর্ণ হয় জান্নাতে আত্মীয়দের সঙ্গে তাদের একত্র করে দেওয়ায়, যদিও প্রত্যেকে ঢোকে নিজের আমলে। সঙ্গে সঙ্গেই তিনি যোগ করেন: বরং আল্লাহ তাআলার রহমতে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an makes the condition goodness of deeds, and sets its lowest degree at being Muslim. The relatives' own conduct would not have brought them to this level, it says; they are admitted to it through the regard and blessing of Allah's accepted servants. Ibn Kathir speaks of those among the believers who are fit to enter the Garden. So the commentators differ over how much the word takes in, and the difference is left here as a difference. All who explain the word count faith within it.",
+            "bn": "মাআরিফুল কুরআন শর্ত হিসেবে ধরে আমলে ভালো হওয়াকে, আর তার সবচেয়ে নিচের ধাপ মুসলিম হওয়া। সেখানে বলা হয়েছে, আত্মীয়দের নিজেদের আমল তাদের এ স্তর পর্যন্ত আনত না। আল্লাহর কবুল বান্দাদের খাতিরে ও বরকতে তারা এখানে জায়গা পায়। ইবন কাসীর বলেন সেই মুমিনদের কথা, যারা জান্নাতে ঢোকার যোগ্য। তাহলে শব্দটির ভেতরে কতটুকু পড়ে, তা নিয়ে তাফসীরকারদের মত এক নয়, আর এখানে সেই ভিন্নতা ভিন্নতাই রইল। তবে যাঁরা শব্দটির ব্যাখ্যা করেছেন, তাঁরা সবাই ঈমানকে এর ভেতরে রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not by Lineage, Yet Not Alone",
+          "bn": "বংশের জোরে নয়, একাও নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's short clause, they do not enter it by lineage, deserves a second look. A respected surname opens no gate, and a pious grandfather's record is not his grandchild's. What is given for the sake of family comes after that, as a gift. Ibn Kathir says Allah brings them together with those they love so that their eyes are cooled, and raises the lower in rank to the higher without taking anything from the higher. He quotes 52:21 for this, and the reflection on 40:8 follows it. As-Sa'di counts this company as part of the completeness of their bliss and the delight of their eyes.",
+            "bn": "কুরতুবীর ছোট্ট কথাটি, বংশের জোরে তারা সেখানে ঢোকে না, আরেকবার থেমে পড়ার মতো। নামী বংশের পরিচয়ে কোনো দরজা খোলে না, আর দাদার নেক আমল নাতির আমলনামায় উঠে যায় না। পরিবারের খাতিরে যা মেলে, তা আসে এর পরে, উপহার হয়ে। ইবন কাসীর বলেন, আল্লাহ তাদের প্রিয়জনদের সঙ্গে একত্র করেন, যাতে তাদের চোখ জুড়ায়। যার মর্যাদা নিচে, তাকে উপরে তোলেন, আর যে উপরে, তার কিছুই কমান না। এর দলিল হিসেবে তিনি ৫২:২১ আয়াত আনেন। বিস্তারিত আছে ৪০:৮ আয়াতের আলোচনায়। সা'দী এই সঙ্গকে ধরেন তাদের সুখের পূর্ণতা আর চোখের শীতলতার অংশ হিসেবে।"
+          },
+          {
+            "en": "One more thought, and it is this article's own, not a reading any commentator here gives. In 13:21 these same people join what Allah has ordered to be joined, which Ibn Kathir's abridged commentary explains as being good to relatives and not cutting the bond of kinship. Two verses later they are shown with the righteous of their own family around them. The verse does not say that one is payment for the other. Still, those who kept their ties here do not arrive there to solitude.",
+            "bn": "আরেকটা ভাবনা, তবে এটি এ লেখার নিজের, এখানকার কোনো তাফসীরকারের ব্যাখ্যা নয়। ১৩:২১ আয়াতে এই মানুষেরাই আল্লাহ যা জুড়ে রাখতে বলেছেন তা জুড়ে রাখে। ইবন কাসীরের সংক্ষিপ্ত তাফসীরে এর অর্থ আত্মীয়দের প্রতি সদয় হওয়া, রক্তের সম্পর্ক না ছেঁড়া। দুই আয়াত পরেই তাদের দেখা যায় নিজের পরিবারের নেককার মানুষদের মাঝে। একটি অন্যটির প্রতিদান, আয়াত এ কথা বলে না। তবু এখানে যারা সম্পর্ক ধরে রেখেছিল, সেখানে গিয়ে তারা একা হয়ে পড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Gates the Angels Enter",
+          "bn": "ফেরেশতারা আসেন কোন দরজায়"
+        },
+        "p": [
+          {
+            "en": "Wa-l-mala'ikatu yadkhuluna 'alayhim min kulli bab: and the angels enter upon them from every gate. The verb of entering returns: first the people enter the gardens, now the angels come in to them. Gates of what? Al-Baghawi records two views, each introduced with it is said: the gates of the Garden, or the gates of the palaces. He does not choose between them. At-Tabari has the angels enter upon them in the gardens of 'Adn, from every gate of those gardens.",
+            "bn": "ওয়াল মালাইকাতু ইয়াদখুলূনা আলাইহিম মিন কুল্লি বাব: আর ফেরেশতারা প্রতিটি দরজা দিয়ে তাদের কাছে ঢুকবেন। ঢোকার ক্রিয়াটি আবার ফিরে এল। প্রথমে মানুষেরা বাগানে ঢোকে, এবার ফেরেশতারা ঢোকেন তাদের কাছে। কিন্তু কীসের দরজা? বাগাভী 'বলা হয়' কথা দিয়ে দুটি মত আনেন: জান্নাতের দরজা, অথবা প্রাসাদগুলোর দরজা। কোনোটি তিনি বেছে নেন না। তাবারীর ব্যাখ্যায় ফেরেশতারা তাদের কাছে আসেন আদনের বাগানেই, সেই বাগানের প্রতিটি দরজা দিয়ে।"
+          },
+          {
+            "en": "Why do they come? Al-Qurtubi says with gifts and presents from Allah, to honour them. The Muyassar says to congratulate them on entering the Garden, and as-Sa'di that they congratulate them on their safety and on the honour Allah has shown them. What the angels say is the next verse, 13:24. Beyond the general hadith on al-Firdaws, none of these commentaries brings a narration from the two Sahihs or the four Sunan under this verse.",
+            "bn": "তাঁরা আসেন কেন? কুরতুবী বলেন, আল্লাহর কাছ থেকে উপহার আর হাদিয়া নিয়ে, তাদের সম্মান জানাতে। মুয়াসসার বলে, জান্নাতে ঢোকার জন্য অভিনন্দন জানাতে। সা'দীর কথায় তাঁরা অভিনন্দন জানান তাদের নিরাপত্তার জন্য, আর আল্লাহ তাদের যে সম্মান দিয়েছেন তার জন্য। ফেরেশতারা কী বলেন, তা আছে পরের আয়াতে, ১৩:২৪। ফিরদাউসের সাধারণ হাদিসটি ছাড়া এ আয়াতের নিচে এসব তাফসীরের কোনোটি দুই সহীহ বা চারটি সুনান থেকে কোনো বর্ণনা আনেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Homes Where Faith Is Not Shared",
+          "bn": "ঘরে যখন সবার বিশ্বাস এক নয়"
+        },
+        "p": [
+          {
+            "en": "Some who read this verse love a parent, a husband or wife, or a child who does not share their faith, and these words can sting. It helps to see what the verse does. It describes who is gathered. It does not name your relative, and it gives nobody the right to pronounce where any particular person, living or dead, will end. It licenses nothing against any living person or community. Nor does it let anyone rest on descent, as though belonging to a good family settled the matter. Each soul's end is Allah's to know.",
+            "bn": "এ আয়াত পড়েন এমন কারও কারও মা বা বাবা, স্বামী বা স্ত্রী, কিংবা সন্তান তাঁদের ঈমানের সঙ্গী নন, অথচ তাঁরা সেই মানুষটিকে ভালোবাসেন। কথাগুলো তাঁদের বুকে বিঁধতে পারে। তাই আয়াতটি কী করে, তা দেখে নেওয়া ভালো। কারা একত্র হবে, আয়াত সেটুকুই বলে। আপনার আত্মীয়ের নাম বলে না। জীবিত বা মৃত, নির্দিষ্ট কোনো মানুষের শেষ পরিণাম ঘোষণা করার অধিকারও কাউকে দেয় না। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি এতে নেই। আবার ভালো পরিবারে জন্মেছি বলেই সব মিটে গেছে, এমন ভরসাও আয়াত দেয় না। কার শেষ কেমন, তা আল্লাহই জানেন।"
+          },
+          {
+            "en": "What stays open is wide, though the links drawn here are this article's own. In 31:15 a child whose parents press them towards shirk must not obey that, and must still keep them good company in this world. When Asma' bint Abi Bakr (RA) asked about her mother, who was not then a Muslim, the Prophet ﷺ told her to keep the tie; the report is general, not about this verse, and 9:23 has it from Sahih al-Bukhari (2620). The reflection on 9:113 tells of many scholars who saw no harm in praying for such parents while they live.",
+            "bn": "যা খোলা থাকে, তার পরিসর অনেক বড়, যদিও এখানকার যোগসূত্রগুলো এ লেখার নিজের। ৩১:১৫ আয়াতে মা-বাবা সন্তানকে শিরকের দিকে চাপ দিলে সে তা মানবে না, তবু দুনিয়ায় তাঁদের সঙ্গে থাকবে সদ্ভাবে। আসমা বিনতে আবী বকর (রাঃ)-এর মা তখন মুসলিম ছিলেন না। আসমা তাঁর কথা জিজ্ঞেস করলে নবী ﷺ সম্পর্ক রাখতেই বলেছিলেন। বর্ণনাটি সাধারণ, এ আয়াত নিয়ে নয়। সহীহ বুখারী (২৬২০) থেকে তা আছে ৯:২৩ আয়াতের আলোচনায়। আর ৯:১১৩ আয়াতের আলোচনায় আছে বহু আলেমের কথা, যাঁরা এমন মা-বাবার জন্য তাঁদের জীবদ্দশায় দোয়া করায় কোনো দোষ দেখেননি।"
+          },
+          {
+            "en": "The order of the verse is worth carrying home. It says they will enter it, and only then turns to their families. My own walking comes first, and it may be the gentlest invitation I can give. So three small things for this week. Warm one family tie that has gone cold. Ask Allah, by name, for the guidance and good of someone you love. And look honestly at your own prayer and conduct, since nobody else's faith can stand in for yours.",
+            "bn": "আয়াতের ক্রমটা মনে নিয়ে ফেরার মতো। আগে বলা হয়েছে তারা ঢুকবে, তারপর এসেছে পরিবারের কথা। তাই আগে আমার নিজের পথ চলা। হয়তো সেটাই আমার দেওয়া সবচেয়ে কোমল দাওয়াত। এ সপ্তাহের জন্য তিনটি ছোট কাজ। ঠান্ডা হয়ে যাওয়া একটা আত্মীয়তায় উষ্ণতা ফেরান। ভালোবাসেন এমন কারও নাম ধরে আল্লাহর কাছে তাঁর হিদায়াত ও কল্যাণ চান। আর নিজের নামায ও আচরণের দিকে সৎভাবে তাকান, কারণ অন্য কারও ঈমান আপনার ঈমানের জায়গা নিতে পারে না।"
+          }
+        ]
+      }
+    ]
+  },
   "13:24": {
     "sections": [
       {
