@@ -60993,6 +60993,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Leave the settling of scores with Allah, who knows the wrongdoers and their time, and use the respite He gives you to turn back to Him.",
     "lessonBn": "হিসাব চুকানোর ভার আল্লাহর হাতে ছেড়ে দিন, জালিম কারা আর তাদের সময় কখন তিনিই জানেন। আর নিজে যে অবকাশ পেয়েছেন, তা কাজে লাগান তাঁর দিকে ফিরে আসতে।"
+  },
+  "6:61": {
+    "reflectionEn": "You cannot add one breath to your life or hold back the last one. The verse says as much in its opening words: He has full power over His servants, and nothing stirs outside it. Then it adds something gentler. He sends guardians over you. You walked through today inside a keeping you never saw, and what you did was kept as well. That lasts until a day already fixed, and when it comes His messengers take you, not early, not late, not careless. I often live the other way round, anxious about what is being kept for me and careless about what I hand over to be kept. What would today look like if I trusted the first and took more care with the second?",
+    "reflectionBn": "নিজের জীবনে একটা নিঃশ্বাস বাড়ানোর সাধ্য আপনার নেই, শেষ নিঃশ্বাসটা আটকে রাখারও নেই। আয়াতের শুরুর কথাতেই তা বলা আছে: বান্দাদের উপর পূর্ণ ক্ষমতা তাঁর, সেই ক্ষমতার বাইরে কিছুই নড়ে না। তারপর আসে কোমল একটা কথা। তিনি আপনার উপর রক্ষক পাঠান। আজ সারা দিন আপনি এমন এক পাহারার ভেতরে হেঁটেছেন, যা চোখে দেখেননি। যা যা করেছেন, তা-ও সংরক্ষিত হয়েছে। এ পাহারা চলবে আগে থেকে ঠিক করা একটা দিন পর্যন্ত। সেদিন তাঁর প্রেরিতরা আপনাকে নিয়ে নেবেন। আগে নয়, দেরিতে নয়, হেলাফেলা করেও নয়। আমি অনেক সময় উল্টোভাবে বাঁচি। আমার জন্য যা রাখা আছে তা নিয়ে দুশ্চিন্তা করি, অথচ যে আমল জমা দিচ্ছি তা নিয়ে ভাবি না। প্রথমটায় ভরসা রেখে দ্বিতীয়টায় যদি যত্নবান হতাম, আজকের দিনটা কেমন হতো?",
+    "pointsEn": [
+      "What did I hand over today to be kept, and which part of it would I be glad to meet again?",
+      "Which fear do I carry as though no one had been set to guard me?",
+      "If my term can be neither stretched nor cut short, what am I still postponing as though I could stretch it?",
+      "Where am I careless with something entrusted to me, while the angels are never careless with me?",
+      "When I sit beside someone who is ill or dying, what do my words bring into that room?"
+    ],
+    "pointsBn": [
+      "আজ আমি কী কী জমা দিলাম, আর তার কোন অংশটা আবার সামনে পেলে খুশি হব?",
+      "কোন ভয়টা আমি এমনভাবে বয়ে বেড়াই, যেন আমাকে পাহারা দেওয়ার কেউ নেই?",
+      "আমার মেয়াদ যদি বাড়ানোও না যায়, কমানোও না যায়, তবে কোন কাজটা এখনো এমনভাবে ফেলে রাখছি যেন সময় বাড়িয়ে নিতে পারব?",
+      "ফেরেশতারা আমার ব্যাপারে কখনো অবহেলা করেন না। আমার হাতে দেওয়া কোন আমানতে আমি অবহেলা করছি?",
+      "অসুস্থ বা মৃত্যুপথযাত্রী কারও পাশে বসলে আমার কথাগুলো সেই ঘরে কী নিয়ে আসে?"
+    ],
+    "lessonEn": "Live as someone both guarded and recorded: trust the One who set keepers over you, and take care with the deeds they keep, because His messengers will come exactly on time.",
+    "lessonBn": "এমনভাবে বাঁচুন যেন আপনি পাহারাতেও আছেন, হিসাবেও আছেন: যিনি রক্ষক পাঠিয়েছেন তাঁর উপর ভরসা রাখুন, আর যে আমল জমা হচ্ছে তাতে যত্ন নিন, কারণ তাঁর প্রেরিতরা ঠিক সময়েই আসবেন।"
   }
 };
 

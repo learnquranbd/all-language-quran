@@ -5815,6 +5815,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:61": {
+    "sections": [
+      {
+        "h": {
+          "en": "Subdued, and Still Looked After",
+          "bn": "অধীন, তবু পাহারায়"
+        },
+        "p": [
+          {
+            "en": "In 6:60 He took people by night and gave them back by day. This verse opens by naming the One who does so: wa huwa al-qahiru fawqa 'ibadih, and He is the subjugator over His servants. The same words stand in 6:18, and their discussion is left to that verse. One gloss is enough here, Ibn Kathir's: He is the One who has subdued everything, and to whose majesty and greatness everything has submitted. What is new is the verb that follows. After power comes a sending: wa yursilu 'alaykum hafazah, and He sends guardians over you.",
+            "bn": "৬:৬০ আয়াতে তিনি রাতে মানুষকে নিয়ে নেন, আবার দিনে ফিরিয়ে দেন। এ আয়াত শুরু হচ্ছে সেই সত্তার পরিচয় দিয়ে: ওয়া হুয়াল কাহিরু ফাওকা ইবাদিহ, আর তিনি তাঁর বান্দাদের উপর পূর্ণ ক্ষমতাবান। হুবহু এই শব্দগুলো ৬:১৮ আয়াতেও আছে, সে আলোচনা ওই আয়াতের জন্যই থাক। এখানে একটা ব্যাখ্যাই যথেষ্ট। ইবন কাসীর বলেন, তিনিই সবকিছুকে বশ করেছেন, আর তাঁর প্রতাপ ও মহত্ত্বের সামনে সবকিছু নত হয়েছে। নতুন হলো এর পরের ক্রিয়াটি। ক্ষমতার কথার পরেই আসে পাঠানোর কথা: ওয়া ইউরসিলু আলাইকুম হাফাযাহ, আর তিনি তোমাদের উপর রক্ষক পাঠান।"
+          },
+          {
+            "en": "As-Sa'di makes the turn between the two halves easy to hear. Allah's will runs through His servants, he writes; they own nothing of the matter, and they neither move nor come to rest except by His leave. Then he adds wa ma'a dhalika, and even so: He has put keepers from among the angels in charge of them, who keep the servant and keep what he has done. A person who cannot stir without permission has also been given an escort.",
+            "bn": "দুই অংশের মাঝখানের মোড়টা সা'দীর কথায় সহজে ধরা পড়ে। তিনি লেখেন, বান্দাদের মধ্যে আল্লাহর ইচ্ছাই কার্যকর হয়। কোনো কিছুর মালিকানা তাদের হাতে নেই, তাঁর অনুমতি ছাড়া তারা নড়েও না, থামেও না। তারপর তিনি জুড়ে দেন ওয়া মাআ যালিক, তা সত্ত্বেও: তিনি বান্দাদের জন্য ফেরেশতাদের মধ্য থেকে রক্ষক নিযুক্ত করেছেন, যাঁরা বান্দাকে রক্ষা করেন আর তার আমলও সংরক্ষণ করেন। অনুমতি ছাড়া যে নড়তেও পারে না, তাকেই আবার পাহারা দিয়ে রাখা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sent With Something to Carry",
+          "bn": "দায়িত্ব সঙ্গে দিয়ে পাঠানো"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi stops at the verb. Irsal, sending, in its proper sense is letting a thing go with the message it has been given to carry, so the angels are sent with the keeping they were commanded to do. Hafazah, he adds, is the plural of hafiz, a keeper, as katabah is the plural of katib, a writer. Al-Baghawi also gives it as that plural, and both men set 82:10 beside it: and indeed over you are keepers. So the verse names these angels by their work and does not describe them further.",
+            "bn": "কুরতুবী ক্রিয়াটির কাছে এসে থামেন। তাঁর মতে ইরসাল, অর্থাৎ পাঠানো, আসলে কোনো কিছুকে তার বহন করার বার্তাসহ ছেড়ে দেওয়া। তাই ফেরেশতাদের পাঠানো হয় সেই হেফাজতের দায়িত্ব দিয়ে, যার হুকুম তাঁরা পেয়েছেন। তিনি আরও বলেন, হাফাযাহ হলো হাফিয, অর্থাৎ রক্ষক, শব্দের বহুবচন, যেমন কাতিব, অর্থাৎ লেখক, থেকে কাতাবাহ। বাগাভীও একে সেই বহুবচনই বলেন। দুজনেই পাশে রাখেন ৮২:১০ আয়াত: নিশ্চয়ই তোমাদের উপর আছে সংরক্ষকেরা। আয়াতটি তাই এই ফেরেশতাদের পরিচয় দেয় তাঁদের কাজ দিয়ে। এর বেশি বর্ণনা দেয় না।"
+          },
+          {
+            "en": "How many are they? The verse does not say, and al-Qurtubi gives only what is said, attached to no name. One saying has two angels by night and two by day, one writing the good and the other the bad; when a person walks, one is in front of him and the other behind, and when he sits, one is on his right and the other on his left, as in 50:17. Another gives every person five: two by night, two by day, and a fifth who never leaves him. He closes with: and Allah knows best. Ibn Kathir's own count is told at 13:11.",
+            "bn": "তাঁরা কতজন? আয়াত তা বলে না। কুরতুবী শুধু 'বলা হয়' বলে দুটি কথা আনেন, কারও নাম দেন না। এক কথায় রাতে দুজন ফেরেশতা, দিনে দুজন, একজন ভালোটা লেখেন, অন্যজন মন্দটা। মানুষ হাঁটলে একজন থাকেন সামনে, একজন পেছনে। বসলে একজন ডানে, একজন বামে, যেমন ৫০:১৭ আয়াতে আছে। আরেক কথায় প্রত্যেক মানুষের সঙ্গে পাঁচজন: রাতে দুজন, দিনে দুজন, আর পঞ্চমজন কখনোই তাকে ছেড়ে যান না। শেষে তিনি বলেন, আল্লাহই ভালো জানেন। ইবন কাসীরের নিজের হিসাবটা ১৩:১১ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deeds, Body, Provision, Term",
+          "bn": "আমল, শরীর, রিযিক, মেয়াদ"
+        },
+        "p": [
+          {
+            "en": "Guardians of what, then? The commentators give three answers. The first is deeds. Al-Baghawi says these are the angels who keep the deeds of the children of Adam, and the Muyassar says they keep deeds and count them. At-Tabari opens in the same way: they are His angels, who take turns over you by night and by day, keeping your deeds and counting them. He adds that they do not fall short in that keeping and counting, nor lose any of it. The phrase that will close the verse is, in his reading, already true of the guardians.",
+            "bn": "তাহলে তাঁরা কী সংরক্ষণ করেন? তাফসীরকারদের কাছে তিনটি উত্তর মেলে। প্রথম উত্তর, আমল। বাগাভী বলেন, এঁরা সেই ফেরেশতা যাঁরা আদম সন্তানের আমল সংরক্ষণ করেন। মুয়াসসার বলে, তাঁরা আমল সংরক্ষণ করেন ও গুনে রাখেন। তাবারীও শুরু করেন এভাবে: এঁরা আল্লাহর ফেরেশতা, রাতে ও দিনে পালা করে তোমাদের কাছে আসেন, তোমাদের আমল সংরক্ষণ করেন ও গুনে রাখেন। তিনি যোগ করেন, এই সংরক্ষণ আর গণনায় তাঁরা ত্রুটি করেন না, কিছু নষ্টও করেন না। আয়াতের শেষে যে কথাটা আসবে, তাবারীর পাঠে রক্ষকদের বেলায়ও তা সত্য।"
+          },
+          {
+            "en": "The second answer is the person as well as the deeds. As-Suddi, in at-Tabari, calls them the mu'aqqibat, the angels who come in turns: they keep him and they keep his deeds. Al-Qurtubi says they keep the servants' deeds and keep the servants themselves from harms. Ibn Kathir speaks of angels who keep a person's body, citing 13:11, and of keepers who keep and count his deeds, citing 82:10 and the verses after it. As-Sa'di, as we saw, joins them. At-Tabari's own summary, further on, also names both: keeping you, and keeping your deeds.",
+            "bn": "দ্বিতীয় উত্তর, আমলের সঙ্গে মানুষটিও। তাবারীর বর্ণনায় সুদ্দী এঁদের বলেন মুআক্কিবাত, অর্থাৎ পালা করে আসা ফেরেশতা: তাঁরা মানুষটিকে রক্ষা করেন, তার আমলও সংরক্ষণ করেন। কুরতুবী বলেন, তাঁরা বান্দাদের আমল সংরক্ষণ করেন, আর বান্দাদের বিপদ-আপদ থেকে বাঁচান। ইবন কাসীর এক দল ফেরেশতার কথা বলেন যাঁরা মানুষের শরীর রক্ষা করেন, দলিল ১৩:১১। আরেক দল রক্ষক তার আমল সংরক্ষণ করেন ও গুনে রাখেন, দলিল ৮২:১০ ও তার পরের আয়াতগুলো। সা'দী দুটোকে এক করেন, তা আমরা দেখেছি। পরে তাবারীর নিজের সারকথাতেও দুটোই আছে: তোমাদের রক্ষা করা, আর তোমাদের আমল সংরক্ষণ করা।"
+          },
+          {
+            "en": "The third answer is Qatada's, also in at-Tabari, and it is the fullest. They keep for you, O son of Adam, your deed, your provision and your term; when you have received that in full, you are taken to your Lord. His word for receiving in full, tawaffayta, belongs to the same verb the verse uses for death, tawaffathu, whose sense of taking a full count is told at 6:60. A life, heard this way, is a measured amount held in safe keeping, and death comes when nothing of it is left to collect.",
+            "bn": "তৃতীয় উত্তর কাতাদার, সেটাও তাবারীতে আছে, আর সেটাই সবচেয়ে বিস্তৃত। হে আদম সন্তান, তাঁরা তোমার জন্য সংরক্ষণ করেন তোমার আমল, তোমার রিযিক আর তোমার মেয়াদ। তা যখন তুমি পুরোপুরি বুঝে নেবে, তখন তোমাকে তোমার রবের কাছে তুলে নেওয়া হবে। পুরোপুরি বুঝে নেওয়ার জন্য তাঁর শব্দটি তাওয়াফফাইতা। মৃত্যুর জন্য আয়াতের শব্দ তাওয়াফফাতহু সেই একই ক্রিয়ার রূপ। পুরোপুরি গুনে নেওয়ার এই অর্থ ৬:৬০ আয়াতের আলোচনায় বলা আছে। এভাবে শুনলে জীবন হলো মেপে দেওয়া একটা পরিমাণ, যা হেফাজতে রাখা আছে। তার কিছুই যখন আর নেওয়ার বাকি থাকে না, তখনই মৃত্যু আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Death Comes to One of You",
+          "bn": "মৃত্যু আসে একেকজনের কাছে"
+        },
+        "p": [
+          {
+            "en": "Hatta idha ja'a ahadakumu al-mawt: until, when death comes to one of you. The guardians were sent over all of you; death arrives for one. Al-Qurtubi says its coming means the coming of its causes. Ibn Kathir says it is when a person is on the point of dying and his term has arrived. At-Tabari keeps the whole sentence in one thread: your Lord keeps you by messengers whom He sends to you one after another, until death attends you and the command of Allah comes down upon you.",
+            "bn": "হাত্তা ইযা জাআ আহাদাকুমুল মাওত: অবশেষে যখন তোমাদের কারও কাছে মৃত্যু আসে। রক্ষক পাঠানো হয়েছিল সবার উপর, মৃত্যু আসে একজনের কাছে। কুরতুবী বলেন, মৃত্যু আসা মানে তার কারণগুলো এসে যাওয়া। ইবন কাসীর বলেন, এ হলো সেই সময় যখন মানুষ মুমূর্ষু, আর তার মেয়াদ এসে গেছে। তাবারী পুরো বাক্যটাকে এক সুতোয় ধরে রাখেন: তোমাদের রব একের পর এক দূত পাঠিয়ে তোমাদের রক্ষা করেন, যতক্ষণ না মৃত্যু তোমাদের সামনে হাজির হয় আর আল্লাহর হুকুম তোমাদের উপর নেমে আসে।"
+          },
+          {
+            "en": "Hatta, until, puts an edge on the first task. As-Sa'di ends his comment on the guardians with the words: this is His keeping of them in the state of life. Ma'arif al-Qur'an says that as long as Allah wills to have His servants living, He assigns angels to protect them, so that no one dares harm them. So the verse never offers guarding as a promise of not dying. The sentence that gives us keepers also gives us the day their keeping reaches its limit.",
+            "bn": "হাত্তা, অর্থাৎ যতক্ষণ না, প্রথম দায়িত্বের একটা সীমা টেনে দেয়। রক্ষকদের কথা সা'দী শেষ করেন এই বলে: এ হলো জীবিত অবস্থায় তাঁর পক্ষ থেকে বান্দাদের হেফাজত। মাআরিফুল কুরআন বলে, আল্লাহ যতদিন বান্দাদের জীবিত রাখতে চান, ততদিন তাদের রক্ষায় ফেরেশতা নিযুক্ত রাখেন, ফলে কেউ তাদের ক্ষতি করার সাহস পায় না। কাজেই পাহারা মানে মৃত্যু আসবে না, এমন কথা আয়াত কোথাও দেয় না। যে বাক্যে রক্ষকের কথা, সেই বাক্যেই একটানা এসে যায় পাহারার শেষ দিনটির কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Hand, at Whose Order",
+          "bn": "কার হাতে, কার হুকুমে"
+        },
+        "p": [
+          {
+            "en": "Tawaffathu rusuluna: Our messengers take him. Al-Qurtubi explains the verb's feminine ending as the one a group takes; Hamza recited tawaffahu, with the masculine, and al-Qurtubi draws no change of meaning from it. At-Tabari raises a reader's question. Is it not the angel of death who takes souls, as 32:11 says? Why messengers, then? Allah may have given him helpers, he answers, who act at his order, so the taking is credited to him, just as those whom a ruler's aides kill or flog at his command are said to be killed and flogged by the ruler.",
+            "bn": "তাওয়াফফাতহু রুসুলুনা: আমার প্রেরিতরা তাকে নিয়ে নেন। এখানে ক্রিয়ার স্ত্রীবাচক রূপটি কুরতুবী ব্যাখ্যা করেন দল বোঝানোর রূপ হিসেবে। হামযা পড়েছেন পুরুষবাচক রূপে, তাওয়াফফাহু, আর কুরতুবী তাতে অর্থের কোনো বদল দেখান না। তাবারী পাঠকের হয়ে একটা প্রশ্ন তোলেন। ৩২:১১ আয়াতে তো মৃত্যুর ফেরেশতাই রূহ কবজ করেন, তাহলে এখানে প্রেরিতরা কেন? তাঁর জবাব, আল্লাহ হয়তো তাঁকে সহকারী দিয়েছেন, যাঁরা তাঁর হুকুমে কাজটা করেন, তাই কাজটা তাঁর নামেই বলা হয়। শাসকের হুকুমে তাঁর লোকেরা কাউকে হত্যা করলে বা চাবুক মারলে যেমন বলা হয়, শাসকই তা করেছেন।"
+          },
+          {
+            "en": "Ibn 'Abbas (RA) said the angel of death has helpers from among the angels. An early authority named Ibrahim, and Qatada, said these messengers take the soul and then hand it to him. Ibn Kathir, citing Ibn 'Abbas and others, says they draw the soul out of the body and he takes it when it reaches the throat. Al-Kalbi has the order the other way round: the angel of death takes the soul himself, then passes it to the angels of mercy if the person was a believer, or to the angels of punishment if he was a disbeliever.",
+            "bn": "ইবন আব্বাস (রাঃ) বলেন, ফেরেশতাদের মধ্যে মৃত্যুর ফেরেশতার সহকারী আছেন। ইবরাহীম নামের এক পূর্বসূরি আলেম আর কাতাদা বলেন, এই প্রেরিতরা রূহ কবজ করেন, তারপর তা মৃত্যুর ফেরেশতার হাতে তুলে দেন। ইবন কাসীর ইবন আব্বাস ও অন্যদের বরাতে বলেন, তাঁরা শরীর থেকে রূহ বের করে আনেন, আর তা কণ্ঠনালিতে পৌঁছালে মৃত্যুর ফেরেশতা তা কবজ করেন। কালবীর বর্ণনায় ক্রমটা উল্টো: মৃত্যুর ফেরেশতা নিজেই রূহ কবজ করেন, তারপর মানুষটি মুমিন হলে তা দেন রহমতের ফেরেশতাদের হাতে, কাফির হলে আযাবের ফেরেশতাদের হাতে।"
+          },
+          {
+            "en": "Two more readings stay on record. Al-Baghawi reports, naming no one, that the messengers are the angel of death alone, one being mentioned in the plural. Ma'arif al-Qur'an says these very guardian angels become the agents of the person's death, so that those sent to protect him are those who come for him. Most of the commentaries read here take the messengers as his helpers. The verse itself states only that they are Our messengers, and that they do not fall short. How 32:11 and 39:42 fit beside it is told at 32:11.",
+            "bn": "আরও দুটি মত লেখা আছে। বাগাভী কারও নাম না নিয়ে আনেন যে প্রেরিতরা বলতে শুধু মৃত্যুর ফেরেশতাকেই বোঝানো হয়েছে, একজনের কথা বহুবচনে বলা হয়েছে। মাআরিফুল কুরআন বলে, এই রক্ষক ফেরেশতারাই মানুষটির মৃত্যুর বাহক হয়ে যান। মানে যাঁদের পাঠানো হয়েছিল তাকে রক্ষা করতে, তাঁরাই আসেন তাকে নিতে। এখানে পড়া বেশির ভাগ তাফসীরে প্রেরিতরা হলেন মৃত্যুর ফেরেশতার সহকারী। আয়াত নিজে শুধু এটুকুই বলে: তাঁরা আল্লাহর প্রেরিত, আর তাঁরা ত্রুটি করেন না। এর পাশে ৩২:১১ আর ৩৯:৪২ কীভাবে মেলে, তা ৩২:১১ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not an Hour Over or Under",
+          "bn": "এক মুহূর্তও এদিক-ওদিক নয়"
+        },
+        "p": [
+          {
+            "en": "Wa hum la yufarritun: and they do not fall short. In at-Tabari, Ibn 'Abbas (RA) and as-Suddi both say it means they let nothing be lost. Al-Qurtubi says they neither lose nor fall short, that is, they obey the command of Allah. He also quotes Abu 'Ubayda: they do not slacken. His note on the root of the verb is told at 6:31. And each angel under command, he says a little earlier, does only what he was commanded.",
+            "bn": "ওয়া হুম লা ইউফাররিতূন: আর তাঁরা ত্রুটি করেন না। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) ও সুদ্দী দুজনেই বলেন, এর মানে তাঁরা কিছুই নষ্ট হতে দেন না। কুরতুবী বলেন, তাঁরা নষ্টও করেন না, কমতিও করেন না, অর্থাৎ আল্লাহর হুকুম মেনে চলেন। আবু উবায়দার কথাও তিনি আনেন: তাঁরা ঢিলেমি করেন না। শব্দটির মূল নিয়ে তাঁর কথা ৬:৩১ আয়াতের আলোচনায় আছে। আর একটু আগে তিনি বলেন, হুকুমপ্রাপ্ত প্রত্যেক ফেরেশতা কেবল সেটুকুই করেন, যার হুকুম তিনি পেয়েছেন।"
+          },
+          {
+            "en": "Fall short in what? As-Sa'di answers with time: they do not add an hour to what Allah has decreed, nor take any away, and they carry out nothing except as His decrees lay down. Ibn Kathir answers with the soul itself. They do not fall short in keeping the soul of the dead; they keep it and set it down where Allah wills, in 'Illiyyin if he was of the righteous, in Sijjin if he was of the wicked, and he asks Allah's refuge from that. In his reading, the keeping that began over a living person goes on past death.",
+            "bn": "কিসে ত্রুটি করেন না? সা'দীর উত্তর সময় নিয়ে: আল্লাহ যা নির্ধারণ করেছেন, তাতে তাঁরা এক মুহূর্ত বাড়ানও না, কমানও না, আর তাঁর ফয়সালার বাইরে কিছুই কার্যকর করেন না। ইবন কাসীরের উত্তর খোদ রূহ নিয়ে। মৃত মানুষের রূহের হেফাজতে তাঁরা ত্রুটি করেন না। তাঁরা তা হেফাজত করেন আর আল্লাহ যেখানে চান সেখানে পৌঁছে দেন: নেককার হলে ইল্লিয়্যীনে, পাপাচারী হলে সিজ্জীনে। তারপর তিনি এ পরিণতি থেকে আল্লাহর আশ্রয় চান। তাঁর পাঠে জীবিত মানুষের উপর যে হেফাজত শুরু হয়েছিল, মৃত্যুর পরেও তা চলতে থাকে।"
+          },
+          {
+            "en": "The verb has already been heard twice in this surah. In 6:31 those who denied the meeting with Allah cry, when the Hour comes upon them, ya hasratana 'ala ma farratna fiha: O our regret over what we neglected concerning it. In 6:38 Allah says ma farratna fi al-kitab min shay': We have not neglected a thing in the Book. Here His messengers are cleared of it. Of the three places, only the human voice confesses to neglect. That is a reader's observation, not a commentator's.",
+            "bn": "এই সূরায় ক্রিয়াটি আগেও দুবার শোনা গেছে। ৬:৩১ আয়াতে যারা আল্লাহর সাক্ষাৎ অস্বীকার করেছিল, কিয়ামত এসে পড়লে তারা চিৎকার করে বলে, ইয়া হাসরাতানা আলা মা ফাররাতনা ফীহা: হায় আফসোস, এ ব্যাপারে আমরা কত অবহেলা করেছি! ৬:৩৮ আয়াতে আল্লাহ বলেন, মা ফাররাতনা ফিল কিতাবি মিন শাই: কিতাবে আমি কোনো কিছুই বাদ দিইনি। আর এখানে তাঁর প্রেরিতদের অবহেলা থেকে মুক্ত ঘোষণা করা হলো। তিনটি জায়গার মধ্যে অবহেলার স্বীকারোক্তি আসে শুধু মানুষের মুখে। এ কোনো তাফসীরকারের কথা নয়, পাঠকের চোখে পড়া একটা মিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Amen at the Bedside",
+          "bn": "শিয়রে ফেরেশতাদের আমীন"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith of the two Sahihs to 6:61. On the next verse Ibn Kathir brings from Ahmad a long narration of Abu Hurayrah (RA) about the angels who come to a dying person. Ibn Majah records it (4262), with no grading of his own; 7:38 and 7:40 quote it in part. Its gist is two endings, a good soul welcomed and an evil one turned back. Such lines, al-Kalbi's and Ibn Kathir's included, describe what they describe. They license nothing against any living person or community, and nobody can say of a named person which ending was his.",
+            "bn": "এখানে পড়া কোনো তাফসীরই ৬:৬১ আয়াতের সঙ্গে দুই সহীহ গ্রন্থের কোনো হাদীস জুড়ে দেয়নি। পরের আয়াতের আলোচনায় ইবন কাসীর আহমাদ থেকে আবু হুরায়রা (রাঃ)-এর একটি দীর্ঘ বর্ণনা আনেন, মুমূর্ষু মানুষের কাছে আসা ফেরেশতাদের নিয়ে। ইবন মাজাহ তা সংকলন করেছেন (৪২৬২), নিজে কোনো মান বলেননি। ৭:৩৮ ও ৭:৪০ আয়াতের আলোচনায় এর কিছু অংশ উদ্ধৃত আছে। সারকথা দুই পরিণতি: ভালো রূহকে স্বাগত জানানো হয়, মন্দ রূহকে ফিরিয়ে দেওয়া হয়। কালবী ও ইবন কাসীরের কথাসহ এসব বর্ণনা যা বলার শুধু তা-ই বলে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এগুলো কোনো অনুমতি দেয় না। আর নাম ধরে কারও ব্যাপারে কেউ বলতে পারে না, কোন পরিণতি তার হয়েছে।"
+          },
+          {
+            "en": "On a near subject, though not attached to this verse, Sahih Muslim (919) has: “Umm Salama reported Allah's Messenger (ﷺ) as saying: Whenever you visit the sick or the dead, supplicate for good because angels say\" Amen\" to whatever you say. She added: When Abu Salama died, I went to the Messenger of Allah (ﷺ) and said: Messenger of Allah, Abu Salama has died. He told me to recite:\" O Allah! forgive me and him (Abu Salama) and give me a better substitute than he.\" So I said (this), and Allah gave me in exchange Muhammad, who is better for me than him (Abu Salama).”",
+            "bn": "কাছাকাছি বিষয়ে সহীহ মুসলিমে (৯১৯) একটি হাদীস আছে, তবে তা এ আয়াতের সঙ্গে যুক্ত নয়: “উম্মে সালামা (রাঃ) বলেন, আল্লাহর রাসূল ﷺ বলেছেন: তোমরা যখন কোনো রোগী বা মৃতের কাছে যাও, তখন ভালো কথা বলো। কারণ তোমরা যা বলো, ফেরেশতারা তাতে আমীন বলেন। তিনি বলেন, আবু সালামা মারা গেলে আমি নবী ﷺ-এর কাছে এসে বললাম, হে আল্লাহর রাসূল, আবু সালামা মারা গেছেন। তিনি বললেন, বলো: হে আল্লাহ, আমাকে ও তাঁকে ক্ষমা করুন, আর তাঁর পরে আমাকে উত্তম প্রতিদান দিন। আমি তা বললাম। তারপর আল্লাহ তাঁর জায়গায় আমাকে এমন একজনকে দিলেন, যিনি আমার জন্য তাঁর চেয়ে উত্তম: মুহাম্মাদ ﷺ।” (আমাদের অনুবাদ)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Sendings, One Day",
+          "bn": "দুই পাঠানো, একটাই দিন"
+        },
+        "p": [
+          {
+            "en": "Muslim's narration does not say which angels these are. It does say how to sit in such a room: with good words, since they are being answered. The verse asks something similar of the days before. Beside the guardians, as-Sa'di and Ibn Kathir both set 50:17 and 50:18: two angels seated on the right and on the left, and not a word uttered without a ready watcher at the speaker's side. As-Sa'di adds 82:11 and 82:12, noble writers who know what you do. So words are being kept long before anyone sits at a bedside.",
+            "bn": "এঁরা কোন ফেরেশতা, মুসলিমের বর্ণনা তা বলে না। তবে এমন ঘরে কীভাবে বসতে হয় তা বলে: ভালো কথা নিয়ে, কারণ সে কথার জবাব আসছে। তার আগের দিনগুলোর কাছেও আয়াতের দাবি অনেকটা একই রকম। রক্ষকদের কথার পাশে সা'দী ও ইবন কাসীর দুজনেই আনেন ৫০:১৭ ও ৫০:১৮ আয়াত: ডানে ও বামে বসা দুই ফেরেশতা, আর মুখ থেকে এমন কোনো কথা বের হয় না, যার জন্য পাশে একজন প্রস্তুত পর্যবেক্ষক নেই। সা'দী সঙ্গে আনেন ৮২:১১ ও ৮২:১২ আয়াত: সম্মানিত লেখকেরা, তোমরা যা করো তা তাঁরা জানেন। তাই কারও শিয়রে বসার অনেক আগে থেকেই মানুষের কথা জমা হতে থাকে।"
+          },
+          {
+            "en": "The sentence does not end at the taking. Thumma ruddu ila Allahi mawlahumu al-haqq: then they are returned to Allah, their true Lord (6:62). Between the two sendings, keepers now and messengers later, lies the one stretch a person has a say in: what is given to the keepers to keep. No one can lengthen it, and as-Sa'di says no angel will shorten it. Lived with that in mind, a day needs less dread than care: a deed worth keeping, and good words in the rooms where others are being taken.",
+            "bn": "রূহ নিয়ে নেওয়াতেই বাক্য শেষ হয় না। সুম্মা রুদ্দূ ইলাল্লাহি মাওলাহুমুল হাক্ক: তারপর তাদের ফিরিয়ে নেওয়া হয় আল্লাহর কাছে, যিনি তাদের প্রকৃত অভিভাবক (৬:৬২)। এখন রক্ষক, পরে প্রেরিত, এই দুই পাঠানোর মাঝখানের সময়টুকুতেই মানুষের কিছু করার আছে: সংরক্ষকদের হাতে সে কী তুলে দেবে। সময়টা কেউ বাড়াতে পারে না। সা'দীর কথায়, কোনো ফেরেশতা তা কমাবেনও না। কথাটা মনে রেখে দিন কাটাতে আতঙ্কের চেয়ে যত্নটাই বেশি দরকার: সংরক্ষণ করার মতো একটা আমল, আর যে ঘরে অন্য কেউ বিদায় নিচ্ছে, সেখানে কিছু ভালো কথা।"
+          }
+        ]
+      }
+    ]
+  },
   "6:63": {
     "sections": [
       {
