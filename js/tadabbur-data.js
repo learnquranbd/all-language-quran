@@ -62533,6 +62533,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When Allah brings you through, tell the story as thanks: name His kindness first, honour your parents, and leave out what would shame those you have already forgiven.",
     "lessonBn": "আল্লাহ যখন কঠিন সময় পার করে দেন, তখন নিজের গল্পটা শুকরিয়া হিসেবে বলুন। আগে তাঁর অনুগ্রহের কথা বলুন, বাবা-মাকে সম্মান দিন, আর যাদের মাফ করে দিয়েছেন তাদের লজ্জা দেয় এমন কথা বাদ দিন।"
+  },
+  "13:29": {
+    "reflectionEn": "The verse is short: believe, do what is right, and two things are yours. The first is tuba, a word the Qur'an uses only here. It grows from the root of what is good and wholesome, and it has been explained as joy, as comfort of the eye, as the Garden, and as a tree in it. The second is a good place to come back to. No one is named, so I cannot read my own name into it, or strike anyone else's out. What I can do is look at the two things it asks for. One lives in my heart, the other shows in my hours. If I really believed I was on my way home, would today look the way it does?",
+    "reflectionBn": "আয়াতটি ছোট। ঈমান আনো, সৎকাজ করো, তাহলে দুটি জিনিস তোমার। প্রথমটি তূবা। কুরআনে শব্দটি এই একবারই এসেছে। যা কিছু ভালো ও পবিত্র, সেই অর্থের মূল থেকেই এর জন্ম। কেউ এর মানে বলেছেন আনন্দ, কেউ চোখের শীতলতা, কেউ জান্নাত, কেউ জান্নাতের একটি গাছ। দ্বিতীয়টি ফিরে যাওয়ার মতো সুন্দর এক ঠিকানা। এখানে কারও নাম নেই। তাই নিজের নামটা আমি এতে বসিয়ে নিতে পারি না, অন্য কারও নামও কেটে দিতে পারি না। যা পারি তা হলো, আয়াত যে দুটি জিনিস চেয়েছে সেদিকে তাকানো। একটি থাকে আমার অন্তরে, অন্যটি ধরা পড়ে আমার সময়ের হিসাবে। আমি বাড়ি ফিরছি, এ কথা সত্যিই বিশ্বাস করলে আজকের দিনটা কি এমনই হতো?",
+    "pointsEn": [
+      "Which deed of the heart, love of Allah, fear of Him or hope in Him, have I neglected while my hands stayed busy?",
+      "What do I say I believe that nothing in my week would show?",
+      "When I picture a good life, how close is my picture to what this verse offers?",
+      "Do I ever decide in my own mind who will have a good return and who will not?",
+      "If each day is a step on the way back, which way did yesterday's steps go?"
+    ],
+    "pointsBn": [
+      "আল্লাহকে ভালোবাসা, তাঁকে ভয় করা, তাঁর কাছে আশা রাখা: হাতের কাজে ব্যস্ত থেকে অন্তরের কোন আমলটি আমি ফেলে রেখেছি?",
+      "মুখে এমন কী বিশ্বাসের কথা বলি, আমার সারা সপ্তাহের কোথাও যার ছাপ নেই?",
+      "সুখের জীবন বলতে আমি যে ছবি আঁকি, এ আয়াত যা দিতে চায় তার সঙ্গে সে ছবির মিল কতটুকু?",
+      "কার ফেরাটা সুন্দর হবে আর কার হবে না, মনে মনে আমি কি কখনো সে রায় দিয়ে ফেলি?",
+      "প্রতিটি দিন যদি ফেরার পথে এক একটি পা হয়, তাহলে গতকাল আমার পা কোন দিকে পড়েছে?"
+    ],
+    "lessonEn": "Keep faith and good deeds together today, the heart's deeds as well as the hands', and live like someone on the way to a good place of return.",
+    "lessonBn": "আজ ঈমান আর নেক আমলকে একসঙ্গে রাখুন, হাতের আমলের সঙ্গে অন্তরের আমলও। চলুন সেই মানুষের মতো, যে সুন্দর এক ঠিকানায় ফিরছে।"
   }
 };
 

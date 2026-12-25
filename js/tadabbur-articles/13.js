@@ -2723,6 +2723,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "13:29": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Sentence With Its Answer",
+          "bn": "বাক্যের শুরু আর তার উত্তর"
+        },
+        "p": [
+          {
+            "en": "The verse is eight Arabic words, and it is a whole sentence. Alladhina amanu wa 'amilu s-salihat, those who have believed and done righteous deeds, is its subject; tuba lahum wa husnu ma'ab, tuba is theirs and a good place of return, is what it says about them. Al-Baghawi and al-Qurtubi both divide it that way. The verse before opens with the same two words, alladhina amanu, and describes hearts at rest in the remembrance of Allah (13:28). This one adds deeds to faith and then says what belongs to such people.",
+            "bn": "আয়াতটিতে আরবি শব্দ মাত্র আটটি, আর এতেই একটি বাক্য পূর্ণ হয়ে গেছে। আল্লাযীনা আমানূ ওয়া আমিলুস সালিহাত, যারা ঈমান এনেছে ও সৎকাজ করেছে: কথা শুরু হয়েছে তাদের নিয়ে। তূবা লাহুম ওয়া হুসনু মাআব, তাদের জন্য তূবা আর ফেরার উত্তম ঠিকানা: এ হলো তাদের সম্পর্কে বলা কথা। বাগাভী ও কুরতুবী দুজনেই বাক্যটিকে এভাবে ভাগ করেন। আগের আয়াতের শুরুতেও একই দুটি শব্দ, আল্লাযীনা আমানূ। সেখানে ছিল আল্লাহর জিকিরে প্রশান্ত অন্তরের বর্ণনা (১৩:২৮)। এ আয়াত ঈমানের পাশে আমলকে রাখে, তারপর জানায় এমন মানুষের পাওনা কী।"
+          },
+          {
+            "en": "Al-Qurtubi ends his comment with another reading, given without a name. On it the sense is: those who believed, and whose hearts are at rest in the remembrance of Allah, and who did righteous deeds, tuba is theirs. The resting heart of 13:28 is carried into this verse and stands between faith and deeds. The reflection on 13:28 closes with two early glosses of tuba, from Ibn 'Abbas and Qatada. Here the word is followed through its wider range, and then the second gift, husnu ma'ab.",
+            "bn": "কুরতুবী তাঁর আলোচনার শেষে আরেকটি পাঠ আনেন, কারও নাম না নিয়ে। সে পাঠে কথাটা দাঁড়ায় এমন: যারা ঈমান এনেছে, আল্লাহর জিকিরে যাদের অন্তর প্রশান্ত, আর যারা সৎকাজ করেছে, তূবা তাদের জন্য। ১৩:২৮ আয়াতের সেই শান্ত অন্তর এভাবে এ আয়াতেও চলে আসে, জায়গা নেয় ঈমান আর আমলের মাঝখানে। ১৩:২৮ নিয়ে লেখাটি শেষ হয়েছে তূবার দুটি প্রাচীন ব্যাখ্যা দিয়ে, ইবন আব্বাস ও কাতাদার। এখানে শব্দটি নিয়ে বাকি মতগুলোও দেখা হবে। তারপর আসবে দ্বিতীয় উপহার, হুসনু মাআব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deeds the Eye Cannot See",
+          "bn": "যে আমল চোখে ধরা পড়ে না"
+        },
+        "p": [
+          {
+            "en": "What counts as as-salihat? At-Tabari answers briefly: the righteous among deeds, and that means acting on what their Lord commanded them. The Muyassar keeps the two parts side by side: they believed in Allah and His Messenger, and they did righteous deeds. As-Sa'di says more. They believed with their hearts in Allah, His angels, His Books, His messengers and the Last Day, and they proved this faith true with righteous deeds. In his wording the deed confirms the faith; it is where a person's belief shows that it was meant.",
+            "bn": "আস-সালিহাত বলতে কোন কাজ বোঝায়? তাবারী অল্প কথায় উত্তর দেন: আমলের মধ্যে যা সৎ, অর্থাৎ তাদের রব যা আদেশ করেছেন তা পালন করা। মুয়াসসার দুটি অংশকে পাশাপাশি রাখে: তারা আল্লাহ ও তাঁর রাসূলকে সত্য বলে মেনেছে, আর সৎকাজ করেছে। সা'দী আরেকটু খুলে বলেন। তারা অন্তর দিয়ে ঈমান এনেছে আল্লাহর উপর, তাঁর ফেরেশতা, কিতাব ও রাসূলগণের উপর, আর শেষ দিনের উপর। তারপর নেক আমল দিয়ে সেই ঈমানকে সত্য প্রমাণ করেছে। তাঁর কথায় আমলই ঈমানের সাক্ষী। বিশ্বাসটা যে মন থেকে ছিল, আমলেই তা বোঝা যায়।"
+          },
+          {
+            "en": "Then he divides the deeds into two. There are deeds of the heart, such as love of Allah, fear of Him and hope in Him, and there are deeds of the limbs, such as prayer and the like. The heart's deeds come first in his list. It follows from his division that the verse is not asking only for what other people can watch. Someone whose body can do little today may still be doing much, and someone whose hands are never idle may find, on looking inward, that a whole kind of deed has been left undone.",
+            "bn": "এরপর তিনি আমলকে দুই ভাগ করেন। এক ভাগ অন্তরের আমল, যেমন আল্লাহকে ভালোবাসা, তাঁকে ভয় করা, তাঁর কাছে আশা রাখা। আরেক ভাগ অঙ্গপ্রত্যঙ্গের আমল, যেমন সালাত ও এ রকম অন্য কাজ। তাঁর তালিকায় অন্তরের আমলই আগে এসেছে। এ ভাগ থেকে বোঝা যায়, আয়াতটি শুধু লোকে দেখতে পায় এমন কাজ চাইছে না। শরীর যার আজ প্রায় অচল, সেও হয়তো অনেক আমল করে চলেছে। আর যার হাত কখনো থামে না, সে নিজের ভেতরে তাকিয়ে হয়তো দেখবে, এক ধরনের আমল পুরোটাই বাকি পড়ে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Used Only This Once",
+          "bn": "শুধু এখানেই যে শব্দ এসেছে"
+        },
+        "p": [
+          {
+            "en": "Tuba occurs in the Qur'an only here, but its family is found all through the Book: it comes from t-y-b, the root of tayyib, good and wholesome. Az-Zajjaj, quoted by al-Qurtubi, explains the form. It is fu'la from tib, and it means the state they find pleasant. It was originally tuyba; the ya carried no vowel and came after a u, so it turned into waw, as it did in musir and muqin. An-Nahhas, also in al-Qurtubi, gives the same root and puts the sense simply: the good life is theirs.",
+            "bn": "তূবা শব্দটি কুরআনে শুধু এখানেই এসেছে। তবে এর আত্মীয় শব্দ ছড়িয়ে আছে পুরো কিতাবে, কারণ এর মূল ত-ই-ব, যা থেকে আসে তাইয়িব: ভালো, পবিত্র। কুরতুবীর উদ্ধৃতিতে যাজ্জাজ শব্দটির গড়ন বুঝিয়ে দেন। তীব থেকে ফু'লা ওজনে এটি তৈরি, আর মানে এমন অবস্থা যা তাদের কাছে মনোরম। আদতে ছিল তুইবা। ইয়া হরফে হরকত ছিল না, তার আগে ছিল পেশ, তাই ইয়া বদলে ওয়াও হয়ে গেছে, যেমন হয়েছে মূসির ও মূকিন শব্দে। কুরতুবীর কাছেই নাহহাস একই মূলের কথা বলেন, আর অর্থটা বলেন সহজ করে: উত্তম জীবন তাদেরই।"
+          },
+          {
+            "en": "Al-Bukhari says the same in his Sahih. At the end of hadith 2887, in which the word occurs, stands a note that tuba is fu'la from everything tayyib, and that its waw was once a ya. People also said it to one another. Qatada, in al-Baghawi, gives the phrase as one man says it to another, tuba laka, meaning that good has come to him. At-Tabari has a shorter form, tubaka, and sets it beside waylaka, woe to you, to explain the grammar. The comparison is only grammatical, yet it is worth noticing: wayl opens 83:1 and 104:1 as a warning, and tuba stands here as good news.",
+            "bn": "বুখারীর সহীহ গ্রন্থেও একই কথা আছে। ২৮৮৭ নম্বর হাদীসে শব্দটি এসেছে, আর তার শেষে টীকা আছে: তূবা হলো যা কিছু তাইয়িব তা থেকে ফু'লা, এর ওয়াও আগে ছিল ইয়া। মানুষ একে অন্যকেও কথাটি বলত। বাগাভীর উদ্ধৃতিতে কাতাদা দেখান, একজন আরেকজনকে বলে তূবা লাকা, মানে তুমি ভালো কিছু পেয়েছ। তাবারী আনেন আরও ছোট একটি রূপ, তূবাকা। ব্যাকরণ বোঝাতে তিনি তার পাশে রাখেন ওয়াইলাকা, তোমার দুর্ভোগ। তুলনাটা কেবল ব্যাকরণের, তবু খেয়াল করার মতো। ৮৩:১ ও ১০৪:১ শুরু হয় সতর্কবাণীর শব্দ ওয়াইল দিয়ে, আর এখানে তূবা দাঁড়িয়ে আছে সুখবর হয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Good Is What Is Theirs",
+          "bn": "কত উত্তম তাদের পাওনা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets out the early explanations one after another: some said this, others said that. 'Ikrima: ni'ma ma lahum, how good is what they have. Ad-Dahhak: ghibta, an enviable happiness. Ibn 'Abbas: joy and comfort of the eye. Qatada: husna, the best is theirs. Ibrahim an-Nakha'i: good is theirs, and in a second report from him, the good and the honour that Allah has given them. Each of these answers describes how things will be for these people. None of them, so far, names a place.",
+            "bn": "তাবারী প্রাচীন ব্যাখ্যাগুলো একটির পর একটি সাজান: কেউ বলেছেন এই, অন্যেরা বলেছেন ওই। ইকরিমা: নি'মা মা লাহুম, তাদের যা আছে তা কতই না উত্তম। দাহহাক: গিবতা, এমন সুখ যা দেখে অন্যেরও পেতে ইচ্ছে করে। ইবন আব্বাস: আনন্দ আর চোখের শীতলতা। কাতাদা: হুসনা, সবচেয়ে ভালোটা তাদের। ইবরাহীম নাখঈ: তাদের জন্য কল্যাণ। তাঁর আরেক বর্ণনায় আছে, আল্লাহ তাদের যে কল্যাণ ও সম্মান দিয়েছেন। প্রতিটি উত্তরই বলছে এই মানুষগুলোর অবস্থা কেমন হবে। কোনো জায়গার নাম এখনো কেউ বলেননি।"
+          },
+          {
+            "en": "Are these rival views? Ibn Kathir says no: these sayings are one thing, and there is no contradiction between them. An-Nahhas, in al-Qurtubi, explains why they sit so near each other: the word is from tib, and all of these things go back to what is tayyib. At-Tabari keeps them under separate headings. The Muyassar, which gives the whole verse a single line, simply joins them: joy, comfort of the eye and a good state.",
+            "bn": "এগুলো কি পরস্পরবিরোধী মত? ইবন কাসীর বলেন, না। তাঁর কাছে সব কথা আসলে একই, এদের মধ্যে কোনো বিরোধ নেই। এগুলো এত কাছাকাছি কেন, কুরতুবীর উদ্ধৃতিতে নাহহাস তা বুঝিয়ে দেন: শব্দটি এসেছে তীব থেকে, আর এই সবকিছু শেষ পর্যন্ত তাইয়িব জিনিসের কাছেই ফিরে যায়। তাবারী এগুলোকে আলাদা আলাদা শিরোনামে রাখেন। মুয়াসসার গোটা আয়াতের জন্য লেখে একটি মাত্র লাইন, আর সেখানে সব মিলিয়ে দেয়: আনন্দ, চোখের শীতলতা, ভালো অবস্থা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word From Another Shore",
+          "bn": "শব্দটি কি ভিন দেশের"
+        },
+        "p": [
+          {
+            "en": "Another group says that tuba is the Garden itself. At-Tabari reports this from Mujahid and from 'Ikrima, and gives the sense of the sentence on this reading: the Garden is theirs. Some early reports add that the word came from elsewhere. Sa'id ibn Jubayr transmits from Ibn 'Abbas that it is the name of the Garden, or of the land of the Garden, in the language of Abyssinia. Sa'id ibn Masjuh calls it the name of the Garden in the language of India, and ar-Rabi' ibn Anas says that it means an orchard, bustan, in that language.",
+            "bn": "আরেক দলের মতে তূবা মানে জান্নাতই। তাবারী এ মত বর্ণনা করেন মুজাহিদ ও ইকরিমা থেকে, আর এ পাঠে বাক্যের অর্থও বলে দেন: জান্নাত তাদের। কিছু প্রাচীন বর্ণনা বলে, শব্দটি এসেছে বাইরে থেকে। সাঈদ ইবন জুবাইর ইবন আব্বাস থেকে বর্ণনা করেন, হাবশার ভাষায় এটি জান্নাতের নাম, কিংবা জান্নাতের ভূমির নাম। সাঈদ ইবন মাসজূহ বলেন, হিন্দের ভাষায় এটি জান্নাতের নাম। আর রাবী ইবন আনাসের মতে সে ভাষায় এর মানে বুস্তান, অর্থাৎ বাগান।"
+          },
+          {
+            "en": "Qatada, on the other hand, calls it an Arabic word, and the scholars of language quoted above derive it from an Arabic root. Al-Qushayri, in al-Qurtubi, offers a way for both to be right, and he puts it with an if. Speaking just after the report about India, he says that if this is sound, it is a case of two languages agreeing. The question is left there. Wherever the word was first spoken, this second group hears a place in it, where the first group heard a state.",
+            "bn": "অন্যদিকে কাতাদা একে বলেন আরবি শব্দ। উপরে যে ভাষাবিদদের কথা এসেছে, তাঁরাও শব্দটির মূল খুঁজে পান আরবিতেই। কুরতুবীর উদ্ধৃতিতে কুশাইরী এমন একটি পথ দেখান, যাতে দুই পক্ষই ঠিক থাকে। তবে কথাটা তিনি বলেন 'যদি' দিয়ে। হিন্দের ভাষার বর্ণনাটির ঠিক পরেই তাঁর মন্তব্য: এটি যদি সহীহ হয়, তবে এ হলো দুই ভাষার মিলে যাওয়া। প্রশ্নটা এখানেই থাক। শব্দটি প্রথম যেখানেই উচ্চারিত হোক, প্রথম দল এতে শুনেছেন অবস্থার কথা, আর এই দ্বিতীয় দল শুনেছেন জায়গার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Tree Called Tuba",
+          "bn": "তূবা নামের গাছ"
+        },
+        "p": [
+          {
+            "en": "A third group says that tuba is a tree in the Garden. At-Tabari reports it from Ibn 'Abbas, Abu Hurayra, Shahr ibn Hawshab, Mughith ibn Sumayy and others. Ibn Kathir relates it from a number of the early Muslims, with the detail that every home of the Garden has a branch of that tree. At-Tabari notes what this does to the sentence. Tuba is then a proper name, like Zayd or 'Amr, and wa husnu can only be joined to it in the nominative.",
+            "bn": "তৃতীয় দলের মতে তূবা জান্নাতের একটি গাছ। তাবারী এ মত বর্ণনা করেন ইবন আব্বাস, আবূ হুরায়রা, শাহর ইবন হাওশাব, মুগীস ইবন সুমাই ও আরও কয়েকজন থেকে। ইবন কাসীর সালাফের অনেকের কাছ থেকে কথাটি বর্ণনা করেন, সঙ্গে এই বিবরণ যে জান্নাতের প্রতিটি ঘরে সে গাছের একটি ডাল আছে। এতে বাক্যের গড়নে কী বদলায়, তাবারী তা দেখিয়ে দেন। তূবা তখন যায়দ বা আমরের মতো একটি নাম, আর ওয়া হুসনু শব্দটিকে তার সঙ্গে পেশ দিয়েই জুড়তে হয়।"
+          },
+          {
+            "en": "Al-Qurtubi calls this the sound view, and rests it on a report raised to the Prophet ﷺ through 'Utba ibn 'Abd as-Sulami, which at-Tabari also relays. A second report, from Abu Sa'id al-Khudri, is in at-Tabari and, as Ibn Kathir shows, in Ahmad. Both name the tree Tuba. They are only mentioned here: their wording is not given, and no grading is claimed for them. The longer descriptions of the tree that come from early narrators are left aside.",
+            "bn": "কুরতুবীর মতে এটিই সঠিক মত। এর ভিত্তি হিসেবে তিনি নেন উতবা ইবন আবদ আস-সুলামীর সূত্রে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনা, যা তাবারীও এনেছেন। আবূ সাঈদ খুদরী থেকে আরেকটি বর্ণনা আছে তাবারীর কাছে, আর ইবন কাসীর দেখান, সেটি আহমাদেও আছে। দুটি বর্ণনাতেই গাছটির নাম তূবা। এখানে এগুলোর শুধু উল্লেখ করা হলো। ভাষা দেওয়া হয়নি, কোনো মানও দাবি করা হচ্ছে না। প্রাচীন বর্ণনাকারীদের কাছ থেকে গাছটির আরও লম্বা যেসব বিবরণ এসেছে, সেগুলো এখানে আনা হলো না।"
+          },
+          {
+            "en": "The two Sahihs do have a tree. Al-Bukhari (6552) and Muslim (2827) record from Sahl ibn Sa'd that there is a tree in the Garden whose shade a rider would travel for a hundred years without crossing. Ibn Kathir cites it under this verse, but in neither wording is the tree called Tuba. The same shade, as Abu Hurayra and Anas narrated it, is quoted with 13:35 and 36:56. As-Sa'di brings the views together: he explains tuba as a good state, and counts the tree of Tuba, with that shade, among the things the good state includes.",
+            "bn": "দুই সহীহ গ্রন্থে অবশ্য একটি গাছের কথা আছে। বুখারী (৬৫৫২) ও মুসলিম (২৮২৭) সাহল ইবন সা'দ থেকে বর্ণনা করেন, জান্নাতে এমন এক গাছ আছে যার ছায়ায় আরোহী একশো বছর চলেও তা পার হতে পারবে না। ইবন কাসীর এ আয়াতের আলোচনায় হাদীসটি আনেন, তবে দুই গ্রন্থের কোনোটির ভাষাতেই গাছটির নাম তূবা বলা হয়নি। আবূ হুরায়রা ও আনাসের বর্ণনায় সেই ছায়ার কথা উদ্ধৃত আছে ১৩:৩৫ ও ৩৬:৫৬ আয়াতের লেখায়। সা'দী মতগুলোকে এক জায়গায় আনেন। তাঁর ব্যাখ্যায় তূবা মানে ভালো অবস্থা, আর সেই ছায়াসহ তূবা গাছটি এ ভালো অবস্থারই একটি অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tuba in the Prophet's Speech",
+          "bn": "নবীজি ﷺ যখন তূবা বলেছেন"
+        },
+        "p": [
+          {
+            "en": "The same word is heard in other narrations. One is enough here; it is general, and the commentaries read here do not attach it to this verse. Ibn Majah (3818) has it from 'Abdullah ibn Busr (RA), and gives no grading there. The Prophet ﷺ said: \"Glad tidings to those who find a lot of seeking forgiveness in the record of their deeds.\" The published English says glad tidings; the Arabic says tuba. There the word is tied to something a person does. The verse does the same on a wider scale: it puts faith and righteous deeds first, and only then says tuba.",
+            "bn": "একই শব্দ আরও কিছু হাদীসে শোনা যায়। এখানে একটিই আনা হলো। এটি সাধারণ বর্ণনা, এখানে পড়া তাফসীরগুলো একে এ আয়াতের সঙ্গে জোড়েনি। ইবন মাজাহ (৩৮১৮) আবদুল্লাহ ইবন বুসর (রাঃ) থেকে হাদীসটি বর্ণনা করেন, তবে সেখানে কোনো মান উল্লেখ করেননি। নবী ﷺ বলেছেন: \"সুসংবাদ তার জন্য, যে নিজের আমলনামায় অনেক ইস্তিগফার পেয়েছে।\" (আমাদের অনুবাদ) বাংলায় যা সুসংবাদ, আরবিতে সেটিই তূবা। শব্দটি এখানে জুড়ে আছে মানুষ যা করে তার সঙ্গে। আয়াতটিও তা-ই করে, আরও বড় পরিসরে: আগে আসে ঈমান ও নেক আমল, তূবা আসে তার পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Somewhere Good to Return",
+          "bn": "ফেরার মতো সুন্দর ঠিকানা"
+        },
+        "p": [
+          {
+            "en": "The second gift is husnu ma'ab. At-Tabari glosses it as husnu munqalab, a good place to turn back to, with a report from ad-Dahhak in the same words, and al-Baghawi explains it in the same way. Al-Qurtubi gives only the verb behind it: aba, said of someone who returns. The Muyassar names the destination: a good return to Allah's Garden and His pleasure. The noun itself is taken apart in the reflection on 78:22, where it is the transgressors' place of return, and 38:50 names the good return as Gardens of 'Adn.",
+            "bn": "দ্বিতীয় উপহার হুসনু মাআব। তাবারী এর অর্থ করেন হুসনু মুনকালাব, ফিরে যাওয়ার উত্তম জায়গা। দাহহাক থেকেও তিনি হুবহু এই কথা বর্ণনা করেন, আর বাগাভীর ব্যাখ্যাও একই। কুরতুবী শুধু পেছনের ক্রিয়াটি বলে দেন: আবা, কেউ ফিরে এলে যা বলা হয়। মুয়াসসার গন্তব্যের নামটাও বলে: আল্লাহর জান্নাত ও তাঁর সন্তুষ্টির দিকে সুন্দর ফেরা। মাআব শব্দটির খুঁটিনাটি আছে ৭৮:২২ আয়াতের লেখায়, সেখানে এটি সীমালঙ্ঘনকারীদের ফেরার জায়গা। আর ৩৮:৫০ উত্তম প্রত্যাবর্তনের নাম বলে দেয়: আদনের জান্নাত।"
+          },
+          {
+            "en": "The Qur'an joins these two words in only a few places; the comparison is this article's own. In 3:14 the best return is with Allah. Of Dawud (AS) it says that he has nearness with Allah and husna ma'ab, a good place of return (38:25), and it says the same, word for word, of Sulayman (AS) (38:40). In 38:49 the pair is for the mindful. In 13:29 no prophet is named and no rank mentioned, only faith and righteous deeds. The likeness is in wording and does not make their ranks equal. Still, words spoken about two prophets are spoken here about believers whose names we are not given.",
+            "bn": "কুরআন এ দুটি শব্দকে একসঙ্গে এনেছে অল্প কয়েক জায়গায়। তুলনাটা এ লেখার নিজের। ৩:১৪ আয়াতে উত্তম প্রত্যাবর্তন আল্লাহর কাছে। দাউদ (আঃ) সম্পর্কে বলা হয়েছে, আল্লাহর কাছে তাঁর জন্য আছে নৈকট্য আর হুসনা মাআব, ফেরার উত্তম জায়গা (৩৮:২৫)। সুলাইমান (আঃ) সম্পর্কেও হুবহু একই কথা (৩৮:৪০)। ৩৮:৪৯ আয়াতে কথাটি মুত্তাকীদের জন্য। আর ১৩:২৯ আয়াতে কোনো নবীর নাম নেই, কোনো পদমর্যাদার কথাও নেই, আছে শুধু ঈমান আর নেক আমল। মিলটা শব্দের, এতে মর্যাদা সমান হয়ে যায় না। তবু যে কথা দুজন নবীকে নিয়ে বলা হয়েছে, এখানে তা বলা হয়েছে এমন মুমিনদের নিয়ে, যাদের নাম আমাদের জানানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Living Toward a Good Return",
+          "bn": "ফেরার পথে আজকের দিনটি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di says how the good state and the good return come about: through what these people attain of Allah's pleasure and His honour, in this world and in the Hereafter. He adds that theirs is complete ease and full tranquillity, tamam at-tuma'nina, a noun from the same family as the verb in 13:28, where hearts come to rest. On his reading, then, the gift is not kept entirely for later. Something of it may reach a person now, in a heart that has grown still in Allah's remembrance, while its fullness waits at the place of return.",
+            "bn": "এই ভালো অবস্থা আর সুন্দর ফেরা কীভাবে আসে, সা'দী তা বলে দেন: আল্লাহর সন্তুষ্টি ও তাঁর দেওয়া সম্মান থেকে তারা যা পায় তার মাধ্যমে, দুনিয়াতেও, আখিরাতেও। তিনি আরও বলেন, তাদের জন্য আছে পরিপূর্ণ আরাম আর পূর্ণ প্রশান্তি, তামামুত তুমা'নীনা। ১৩:২৮ আয়াতে অন্তর শান্ত হওয়ার যে ক্রিয়া, এ শব্দ সেই একই পরিবারের। তাহলে তাঁর ব্যাখ্যায় উপহারটা পুরোপুরি পরের জন্য তুলে রাখা নয়। আল্লাহর জিকিরে যে অন্তর শান্ত হয়েছে, এর কিছুটা হয়তো সে এখনই পায়। পুরোটা অপেক্ষা করছে ফেরার সেই ঠিকানায়।"
+          },
+          {
+            "en": "The verse names no one, and no one can be told from it that tuba is theirs, or that it is not. It gives two things to live by. A reader can take one from each side of as-Sa'di's list today: a deed of the limbs, such as a prayer that keeps being delayed, and a deed of the heart, such as hope in Allah where there has only been worry. Then some istighfar before sleep, with Ibn Majah's narration in mind. And a simple request in one's own words: O Allah, make my return to You a good one.",
+            "bn": "আয়াতটি কারও নাম নেয়নি। তাই তূবা কার প্রাপ্য আর কার নয়, এ আয়াত দেখিয়ে কাউকে তা বলা যায় না। আয়াত দিয়েছে জীবনে ধরে রাখার দুটি জিনিস। সা'দীর তালিকার দুই পাশ থেকে আজ একটি করে বেছে নেওয়া যায়। অঙ্গপ্রত্যঙ্গের আমল থেকে হয়তো সেই সালাত, যা বারবার দেরি হয়ে যাচ্ছে। অন্তরের আমল থেকে হয়তো আল্লাহর কাছে আশা, যেখানে এতদিন ছিল শুধু দুশ্চিন্তা। তারপর ইবন মাজাহর হাদীসটি মনে রেখে ঘুমানোর আগে কিছু ইস্তিগফার। আর নিজের ভাষায় ছোট একটি চাওয়া: হে আল্লাহ, আপনার কাছে আমার ফেরাটা সুন্দর করে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "13:31": {
     "sections": [
       {
