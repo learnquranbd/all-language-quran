@@ -9379,6 +9379,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:118": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Names Inside One Sentence",
+          "bn": "এক বাক্যে তিনটি নাম"
+        },
+        "p": [
+          {
+            "en": "Wa 'ala ath-thalathati alladhina khullifu: and to the three who were left back. The verse opens without a verb of its own. At-Tabari supplies it from the verse before: Allah has turned to the Prophet ﷺ, the Muhajirun and the Ansar, and to these three. One small and brings three men into the same sentence as the Prophet ﷺ and those who followed him in the hour of hardship, which 9:117 tells. The thirty-one Arabic words of this verse stay with the three.",
+            "bn": "ওয়া আলাস সালাসাতিল্লাযীনা খুল্লিফূ: আর সেই তিনজনের প্রতিও, যাঁদের পেছনে রাখা হয়েছিল। আয়াতের শুরুতে আলাদা কোনো ক্রিয়া নেই। তাবারী তা জুড়ে নেন আগের আয়াত থেকে: আল্লাহ ফিরেছেন নবী ﷺ, মুহাজির ও আনসারদের দিকে, আর এই তিনজনের দিকেও। ছোট্ট একটি 'আর' তিনজন মানুষকে নিয়ে এল সেই একই বাক্যে, যেখানে আছেন নবী ﷺ এবং সংকটের প্রহরে তাঁর সঙ্গে চলা মানুষেরা। সেই প্রহরের কথা বলে ৯:১১৭ আয়াত। একত্রিশটি আরবি শব্দের এ আয়াত থাকে এই তিনজনকে নিয়েই।"
+          },
+          {
+            "en": "They were Ka'b ibn Malik (RA), Hilal ibn Umayya (RA) and Murara ibn ar-Rabi' (RA), all of the Ansar, as Jabir (RA) says in at-Tabari and Ibn Kathir. Some reports have Murara ibn Rabi'a; Ibn Kathir holds that ibn ar-Rabi' is correct. Ma'arif al-Qur'an says the three had a distinguished record in the service of Islam. At-Tabari, relaying it as something said, identifies them with the people of 9:106, whose matter was put off. That verse left the outcome open; this verse closes the waiting with mercy.",
+            "bn": "তাঁরা হলেন কা'ব ইবন মালিক (রাঃ), হিলাল ইবন উমাইয়া (রাঃ) ও মুরারা ইবনুর রাবী (রাঃ)। তাবারী ও ইবন কাসীরে জাবির (রাঃ)-এর বর্ণনায় আছে, তাঁরা সবাই আনসার। কোনো কোনো বর্ণনায় আছে মুরারা ইবন রাবীআ। ইবন কাসীরের মতে ইবনুর রাবী নামটিই ঠিক। মাআরিফুল কুরআন বলে, ইসলামের খেদমতে এই তিনজনের উজ্জ্বল অতীত ছিল। তাবারী 'বলা হয়েছে' বলে জানান, ৯:১০৬ আয়াতে যাঁদের ব্যাপার মুলতবি ছিল, এঁরা তাঁরাই। সেই আয়াত পরিণতি খোলা রেখেছিল। এ আয়াত অপেক্ষার ইতি টানে রহমত দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deferred, or Left at Home",
+          "bn": "মুলতবি, নাকি পেছনে রাখা"
+        },
+        "p": [
+          {
+            "en": "Khullifu means they were put behind. Behind what? At-Tabari reads it as behind others in tawba: Allah held their case back after turning to others who had stayed. From 'Ikrima and Qatada he reports, left back from tawba; from Mujahid, those who were deferred. Ka'b (RA) himself says this as his account ends: the verse means not their staying back from the campaign but the Prophet's ﷺ putting off their case, while he accepted those who swore to him. Al-Qurtubi calls this view the sound one.",
+            "bn": "খুল্লিফূ মানে তাঁদের পেছনে রাখা হয়েছিল। কিসের পেছনে? তাবারীর মতে তওবার বেলায়: যাঁরা থেকে গিয়েছিলেন তাঁদের মধ্যে অন্যদের দিকে আল্লাহ আগে ফিরলেন, আর এঁদের ফয়সালা রাখলেন পরে। ইকরিমা ও কাতাদার বরাতেও তিনি একই কথা আনেন, তওবা থেকে পেছনে রাখা। মুজাহিদের বরাতে আনেন, যাঁদের ব্যাপার মুলতবি ছিল। কা'ব (রাঃ) নিজেও তাঁর বর্ণনার শেষে এ কথাই বলেন: আয়াত তাঁদের অভিযানে না যাওয়ার কথা বলছে না। যারা কসম খেয়েছিল, নবী ﷺ তাদের কথা মেনে নিয়েছিলেন আর এঁদের ব্যাপার পিছিয়ে দিয়েছিলেন, কথাটা সেটা নিয়ে। কুরতুবী এ মতকেই সহীহ বলেছেন।"
+          },
+          {
+            "en": "Others read the word by the campaign. Al-Qurtubi has Qatada saying left back from the expedition of Tabuk, though at-Tabari's report from him says from tawba; each book is given as it stands. As-Sa'di's first gloss is left back from going out with the Muslims, and al-Muyassar likewise speaks of their staying behind the Messenger ﷺ. Al-Qurtubi also relays from Muhammad ibn Zayd that khullifu means they were left, as when a man is left sitting. Both readings stand here.",
+            "bn": "অন্যরা শব্দটিকে পড়েন অভিযানের সঙ্গে মিলিয়ে। কুরতুবীর কিতাবে কাতাদার মত: তাবুকের অভিযান থেকে পেছনে রাখা। অথচ তাবারীর বর্ণনায় কাতাদা বলছেন তওবার কথা। যে কিতাবে যেমন আছে, এখানে তেমনই রাখা হলো। সা'দীর প্রথম ব্যাখ্যা: মুসলমানদের সঙ্গে বেরোনো থেকে পেছনে রাখা। মুয়াসসারও বলে রাসূল ﷺ-এর সঙ্গে না গিয়ে তাঁদের থেকে যাওয়ার কথা। কুরতুবী মুহাম্মাদ ইবন যায়দের বরাতে আরও জানান, খুল্লিফূ মানে তাঁদের ছেড়ে যাওয়া হয়েছিল। যেমন কাউকে বসা অবস্থায় রেখে মানুষ চলে যায়। দুই পাঠই এখানে থাকল।"
+          },
+          {
+            "en": "Then as-Sa'di notices a kindness in the word. Out of gentleness to the three, he says, Allah marked them with a mark that is no disgrace to them. He said khullifu, they were left behind; He did not say takhallafu, they stayed behind. Their staying, he adds, did not come from any distaste for good. So the word by which the Qur'an names them spares them, and whoever tells their story owes them the same care.",
+            "bn": "শব্দটির ভেতরে সা'দী এক মমতা দেখতে পান। তিনি বলেন, তিনজনের প্রতি আল্লাহর কোমলতার একটি দিক এই যে, তিনি তাঁদের এমন চিহ্ন দিয়েছেন যাতে তাঁদের কোনো লজ্জা নেই। তিনি বলেছেন খুল্লিফূ, তাঁদের পেছনে রাখা হয়েছিল। তিনি বলেননি তাখাল্লাফূ, তাঁরা পেছনে থেকে গেছেন। সা'দী আরও বলেন, ভালো কাজে অনীহা থেকে তাঁদের এই থেকে যাওয়া ঘটেনি। কুরআন যে শব্দে তাঁদের পরিচয় দেয়, সে শব্দই তাঁদের মান রাখে। যে তাঁদের কাহিনি বলে, তার কাছেও সেই যত্ন পাওনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fifty Nights of Silence",
+          "bn": "নীরবতার পঞ্চাশ রাত"
+        },
+        "p": [
+          {
+            "en": "Ka'b (RA) tells the story himself, in al-Bukhari (4418) and Muslim (2769); 9:119 gives what he said before the Prophet ﷺ. Told to wait until Allah decided his case, he learned that two righteous men had answered the same way. Then the Prophet ﷺ told the Muslims not to speak to the three. Hilal and Murara (RA) stayed at home, weeping. Ka'b, the youngest and hardiest, still came to the prayers and walked the markets. He would greet the Prophet ﷺ and wonder whether his lips had moved in reply.",
+            "bn": "কাহিনিটি কা'ব (রাঃ)-এর নিজের মুখের, আছে বুখারী (৪৪১৮) ও মুসলিমে (২৭৬৯)। নবী ﷺ-এর সামনে তিনি কী বলেছিলেন, তা আছে ৯:১১৯ আয়াতের আলোচনায়। তাঁকে বলা হলো আল্লাহর ফয়সালা আসা পর্যন্ত অপেক্ষা করতে। তিনি জানলেন, আরও দুজন নেককার মানুষ একই জবাব দিয়েছেন। এরপর নবী ﷺ মুসলমানদের বললেন এই তিনজনের সঙ্গে কথা না বলতে। হিলাল ও মুরারা (রাঃ) ঘরে বসে কাঁদতেন। কা'ব ছিলেন সবচেয়ে কমবয়সী আর শক্তপোক্ত, তিনি জামাতে যেতেন, বাজারে ঘুরতেন। নবী ﷺ-কে সালাম দিয়ে ভাবতেন, জবাবে কি তাঁর ঠোঁট নড়ল?"
+          },
+          {
+            "en": "When this had lasted long, he climbed the garden wall of Abu Qatada (RA), his cousin and the dearest of people to him. His greeting was not returned. Twice he asked him, by Allah, whether he knew that he loved Allah and His Messenger, and met silence. The third time came the answer: Allah and His Messenger know best. Ka'b left in tears. In the market a trader from Syria handed him a letter from the king of Ghassan, inviting him to come and be comforted. Ka'b called it a further test, and burned it in an oven.",
+            "bn": "এভাবে অনেক দিন গেলে তিনি দেয়াল টপকে ঢুকলেন আবু কাতাদা (রাঃ)-এর বাগানে। আবু কাতাদা তাঁর চাচাতো ভাই, তাঁর সবচেয়ে প্রিয় মানুষ। সালামের জবাব এল না। কা'ব আল্লাহর কসম দিয়ে জিজ্ঞেস করলেন, আপনি কি জানেন আমি আল্লাহ ও তাঁর রাসূলকে ভালোবাসি? আবু কাতাদা চুপ। আবার জিজ্ঞেস করলেন, আবারও চুপ। তৃতীয়বারে জবাব এল, আল্লাহ ও তাঁর রাসূলই ভালো জানেন। কা'ব চোখের পানি নিয়ে ফিরে এলেন। এরপর বাজারে শামের এক ব্যবসায়ী তাঁর হাতে দিল গাসসানের রাজার চিঠি: আমাদের কাছে আসুন, আমরা সান্ত্বনা দেব। কা'ব বললেন, এও আরেক পরীক্ষা। চিঠিটা তিনি চুলায় পুড়িয়ে দিলেন।"
+          },
+          {
+            "en": "After forty nights came a further order: stay apart from your wives. Ka'b asked whether this meant divorce. No, only distance; so he sent her to her family. Hilal's wife asked the Prophet ﷺ whether she might serve him, an old man with no servant. He allowed it, though they were to stay apart, and she said Hilal had not stopped weeping since it began. Ka'b, a young man, would not ask the same leave, not knowing what the Prophet ﷺ would say. Ten more nights completed the fifty.",
+            "bn": "চল্লিশ রাত পেরোলে আরেক নির্দেশ এল: স্ত্রীদের কাছ থেকে আলাদা থাকুন। কা'ব জানতে চাইলেন, তালাক দেব? না, শুধু আলাদা থাকুন। তিনি স্ত্রীকে পাঠিয়ে দিলেন তাঁর পরিবারের কাছে। হিলালের স্ত্রী নবী ﷺ-এর কাছে গিয়ে বললেন, তিনি বৃদ্ধ মানুষ, কোনো খাদেম নেই, আমি কি তাঁর সেবা করতে পারি? নবী ﷺ অনুমতি দিলেন, তবে আলাদা থাকার শর্তে। স্ত্রী জানালেন, এ ব্যাপার শুরু হওয়ার পর থেকে হিলালের কান্না থামেনি। কা'ব নিজে সেই অনুমতি চাইতে রাজি হলেন না। তিনি যুবক মানুষ, নবী ﷺ কী বলবেন তা তিনি জানেন না। আরও দশটি রাত গেল, পঞ্চাশ পূর্ণ হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Narrow at Its Full Width",
+          "bn": "প্রশস্ত পৃথিবী, তবু সংকীর্ণ"
+        },
+        "p": [
+          {
+            "en": "Hatta idha daqat 'alayhimu al-ardu bima rahubat: until the earth closed in on them for all its breadth. They were shunned, al-Qurtubi explains, and no one dealt with them or spoke to them. At-Tabari says it narrowed with grief and regret over having stayed back. Ibn Kathir describes every way blocked before them, so that they did not know what to do. In Ka'b's (RA) telling the land itself turned strange. The earth had lost none of its width; they could find no place in it.",
+            "bn": "হাত্তা ইযা দাকাত আলাইহিমুল আরদু বিমা রাহুবাত: শেষে পৃথিবী তার সবটুকু প্রশস্ততা নিয়েও তাঁদের জন্য সংকীর্ণ হয়ে গেল। কুরতুবী কারণটা বলেন: তাঁদের এড়িয়ে চলা হতো, কেউ লেনদেন করত না, কথাও বলত না। তাবারী বলেন, পেছনে থেকে যাওয়ার দুঃখে আর অনুতাপে পৃথিবী চেপে এসেছিল। ইবন কাসীর বলেন, সব পথ তাঁদের সামনে বন্ধ হয়ে গিয়েছিল, কী করবেন বুঝে পাচ্ছিলেন না। কা'ব (রাঃ)-এর বর্ণনায় মাটিটাই অচেনা হয়ে গিয়েছিল। পৃথিবী কিন্তু এতটুকু ছোট হয়নি। শুধু সেখানে তাঁদের ঠাঁই মিলছিল না।"
+          },
+          {
+            "en": "Then a closer narrowing: wa daqat 'alayhim anfusuhum, and their own selves closed in on them. Al-Qurtubi speaks of chests tight with worry, loneliness and the coldness they met. The wide space grew tight, as-Sa'di says, and so did the self, which was dearer to them than anything and does not normally feel cramped. The reason he gives: they had put the pleasure of Allah and of His Messenger before everything. On his reading, the pain shows whose pleasure they lived for.",
+            "bn": "তারপর আরও কাছের এক সংকীর্ণতা: ওয়া দাকাত আলাইহিম আনফুসুহুম, তাঁদের নিজেদের প্রাণও তাঁদের জন্য সংকীর্ণ হয়ে গেল। কুরতুবী বলেন দুশ্চিন্তা, একাকিত্ব আর মানুষের শীতল ব্যবহারে বুক চেপে আসার কথা। সা'দী বলেন, খোলা জগৎ চেপে এল, চেপে এল নিজের প্রাণও, যা তাঁদের কাছে সবকিছুর চেয়ে প্রিয় আর যার ভেতরে মানুষ সাধারণত হাঁপিয়ে ওঠে না। কারণটাও তিনি বলেন: তাঁরা আল্লাহ ও তাঁর রাসূলের সন্তুষ্টিকে সবকিছুর আগে রেখেছিলেন। তাঁর পাঠে এ কষ্টই বলে দেয়, তাঁরা কার সন্তুষ্টির জন্য বেঁচে ছিলেন।"
+          },
+          {
+            "en": "Al-Qurtubi quotes Abu Bakr al-Warraq, who made the verse into a definition. Sincere tawba, he said, is when the earth, for all its breadth, grows narrow for the person who repents, and his own self grows narrow for him, like the tawba of Ka'b and his two companions. The point in their story that looks darkest from outside is, for him, the pattern of repentance.",
+            "bn": "কুরতুবী এখানে আবু বকর আল-ওয়াররাকের কথা আনেন, যিনি আয়াতটিকেই বানিয়েছেন সংজ্ঞা। তাঁর মতে খাঁটি তওবা হলো, তওবাকারীর জন্য পৃথিবী তার প্রশস্ততা নিয়েও সংকীর্ণ হয়ে আসবে, নিজের প্রাণও তার জন্য সংকীর্ণ হয়ে আসবে, যেমন হয়েছিল কা'ব ও তাঁর দুই সঙ্গীর তওবায়। তাঁদের কাহিনির যে জায়গাটা বাইরে থেকে সবচেয়ে অন্ধকার লাগে, ওয়াররাকের কাছে সেটাই তওবার নমুনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fleeing From Him to Him",
+          "bn": "তাঁর থেকে তাঁরই দিকে"
+        },
+        "p": [
+          {
+            "en": "Wa zannu an la malja'a mina Allahi illa ilayh: and they were certain that there is no refuge from Allah except with Him. Zann can mean supposing, but at-Tabari, al-Qurtubi, al-Baghawi, as-Sa'di and al-Muyassar all read certainty here. Nothing could save them, at-Tabari explains, from the distress they were in or the punishment they feared, except Allah. Al-Qurtubi speaks of refuge for pardon and for the acceptance of their tawba: with Him alone. The jinn reach a like certainty in 72:12.",
+            "bn": "ওয়া যান্নূ আল্লা মালজাআ মিনাল্লাহি ইল্লা ইলাইহ: আর তাঁরা নিশ্চিত জানলেন, আল্লাহর কাছ থেকে বাঁচার আশ্রয় তাঁর কাছে ছাড়া কোথাও নেই। যান্না শব্দে ধারণা করাও বোঝায়। তবে তাবারী, কুরতুবী, বাগাভী, সা'দী ও মুয়াসসার, সবাই এখানে নিশ্চিত জ্ঞানই পড়েন। তাবারী খুলে বলেন: যে কষ্ট তাঁদের ওপর নেমেছিল আর যে শাস্তির ভয় তাঁরা করছিলেন, আল্লাহ ছাড়া কিছুই তা থেকে তাঁদের বাঁচাতে পারত না। কুরতুবী বলেন মাফ পাওয়া আর তওবা কবুলের আশ্রয়ের কথা: সেটা শুধু তাঁরই কাছে। ৭২:১২ আয়াতে জিনেরাও এমনই এক নিশ্চয়তায় পৌঁছায়।"
+          },
+          {
+            "en": "As-Sa'di describes what that certainty did. Their attachment to creatures was cut, they attached themselves to Allah their Lord, and they fled from Him to Him. Set the letter from Ghassan beside this. When Ka'b (RA) was loneliest, a king offered him comfort, and it looked like a refuge. Into the oven it went. Those he loved had fallen silent, and he still knew which door was not a way out.",
+            "bn": "সেই নিশ্চয়তা কী করেছিল, সা'দী তা বলেন। সৃষ্টির ওপর তাঁদের ভরসার সুতো ছিঁড়ে গেল, তাঁরা আঁকড়ে ধরলেন তাঁদের রব আল্লাহকে, আর তাঁর কাছ থেকে পালালেন তাঁরই কাছে। এর পাশে রাখুন গাসসানের চিঠিটা। কা'ব (রাঃ) যখন সবচেয়ে একা, তখনই এক রাজা তাঁকে দিতে চাইলেন সান্ত্বনা। দেখতে সেটা আশ্রয়ের মতোই ছিল। কিন্তু তা গেল চুলায়। প্রিয় মানুষেরা তখন নীরব, তবু তিনি জানতেন কোন দরজাটা বেরোনোর পথ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Voice From Sal'",
+          "bn": "সাল' পাহাড়ের ডাক"
+        },
+        "p": [
+          {
+            "en": "On the fiftieth morning Ka'b (RA) prayed Fajr on a rooftop and sat there. In al-Bukhari's wording, he was in the condition Allah described: \"my very soul seemed straitened to me and even the earth seemed narrow to me for all its spaciousness, there I heard the voice of one who had ascended the mountain of Sala' calling with his loudest voice, 'O Ka`b bin Malik! Be happy (by receiving good tidings).' I fell down in prostration before Allah, realizing that relief has come.\"",
+            "bn": "পঞ্চাশতম সকালে কা'ব (রাঃ) ঘরের ছাদে ফজর পড়ে বসে ছিলেন। বুখারীর বর্ণনায়, তিনি ছিলেন সেই অবস্থায়, যার কথা আল্লাহ বলেছেন: \"আমার প্রাণ আমার জন্য সংকীর্ণ হয়ে গিয়েছিল, পৃথিবীও তার প্রশস্ততা নিয়ে আমার জন্য সংকীর্ণ হয়ে গিয়েছিল। তখন শুনলাম, সাল' পাহাড়ে উঠে একজন সবচেয়ে উঁচু গলায় ডাকছেন, 'হে কা'ব ইবন মালিক, সুসংবাদ নিন!' আমি সিজদায় পড়ে গেলাম, বুঝলাম স্বস্তি এসে গেছে।\""
+          },
+          {
+            "en": "After Fajr the Prophet ﷺ had announced that Allah accepted their tawba, and people hurried out with the news. A horseman rode for Ka'b, but the voice of a man of Aslam on the hill was faster than the horse. Ka'b gave him the clothes he was wearing, the only ones he had that day, and borrowed others. People met him in groups, congratulating him. In the mosque Talha ibn 'Ubaydullah (RA) hurried to shake his hand, the only Muhajir to rise for him, and Ka'b never forgot it.",
+            "bn": "নবী ﷺ ফজরের পর ঘোষণা করেছিলেন, আল্লাহ তাঁদের তওবা কবুল করেছেন। লোকেরা ছুটল খবর দিতে। একজন ঘোড়া ছোটালেন কা'বের দিকে, আর আসলাম গোত্রের একজন দৌড়ে উঠলেন পাহাড়ে। ঘোড়ার আগেই পৌঁছে গেল তাঁর গলা। কা'ব নিজের গায়ের কাপড় খুলে তাঁকে পরিয়ে দিলেন। সেদিন তাঁর আর কোনো কাপড় ছিল না, নিজে পরলেন ধার করা কাপড়। পথে দলে দলে মানুষ তাঁকে মোবারকবাদ দিল। মসজিদে তালহা ইবন উবাইদুল্লাহ (রাঃ) ছুটে এসে হাত মেলালেন। মুহাজিরদের মধ্যে কেবল তিনিই উঠেছিলেন, আর কা'ব সে কথা কখনো ভোলেননি।"
+          },
+          {
+            "en": "The Prophet's ﷺ face was bright with joy (see 76:11), and he told Ka'b to be glad of the best day since his mother bore him. From you, Ka'b asked, or from Allah? From Allah, he said. Ka'b wished to give away all his wealth; he was told to keep some. Ma'arif al-Qur'an notices those who ran to him: their silence had been obedience to the Prophet ﷺ, and love for Ka'b had been in their hearts all along.",
+            "bn": "নবী ﷺ-এর মুখ তখন আনন্দে উজ্জ্বল (দেখুন ৭৬:১১)। তিনি কা'বকে বললেন খুশি হতে, মা তাঁকে জন্ম দেওয়ার পর থেকে এটাই তাঁর সেরা দিন। কা'ব জিজ্ঞেস করলেন, এ কি আপনার পক্ষ থেকে, না আল্লাহর পক্ষ থেকে? জবাব এল, আল্লাহর পক্ষ থেকে। কা'ব তাঁর সব সম্পদ সদকা করে দিতে চাইলেন। তাঁকে বলা হলো কিছু রেখে দিতে। যাঁরা তাঁর কাছে ছুটে এসেছিলেন, মাআরিফুল কুরআন তাঁদের দিকেও তাকায়: তাঁরা চুপ ছিলেন শুধু নবী ﷺ-এর আদেশে, কা'বের জন্য ভালোবাসা তাঁদের মনে বরাবরই ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "So That They Might Turn",
+          "bn": "যেন তাঁরাও ফিরে আসেন"
+        },
+        "p": [
+          {
+            "en": "Thumma taba 'alayhim li-yatubu: then He turned to them so that they might turn. At-Tabari explains that Allah granted them the return to His obedience so that they would come back to Him, and he reads at-Tawwab, in the closing line, as the Giver of that return. As-Sa'di says He permitted their tawba and enabled them for it, so that it would come from them and He would accept it. Al-Qurtubi puts it briefly: the tawba began from Him.",
+            "bn": "সুম্মা তাবা আলাইহিম লিয়াতূবূ: তারপর তিনি তাঁদের দিকে ফিরলেন, যেন তাঁরা ফিরে আসেন। তাবারীর ব্যাখ্যায় আল্লাহ তাঁদের নিজের আনুগত্যে ফেরার তাওফীক দিলেন, যেন তাঁরা তাঁর কাছে ফিরে আসেন। আয়াতের শেষের আত-তাওয়াব নামটিও তিনি পড়েন এভাবে: যিনি বান্দাদের এই ফেরা দান করেন। সা'দী বলেন, আল্লাহ তাঁদের তওবার অনুমতি দিলেন, তার তাওফীকও দিলেন, যেন তওবা তাঁদের থেকে ঘটে আর তিনি তা কবুল করেন। কুরতুবীর কথা সংক্ষিপ্ত: তওবার শুরু তাঁর দিক থেকেই।"
+          },
+          {
+            "en": "He then quotes Abu Zayd, who said he had been wrong about four things at the start of his way with Allah. He thought he loved Allah, and found that Allah loved him, as in 5:54. He thought he was pleased with Allah, and found Allah already pleased with him. He thought he remembered Allah, and found that Allah remembered him (29:45). He thought he was repenting, and found that Allah had already turned to him; and he recited this verse.",
+            "bn": "এরপর কুরতুবী আনেন আবু যায়দের কথা। তিনি বলেছিলেন, আল্লাহর পথের শুরুতে চারটি বিষয়ে তাঁর ভুল হয়েছিল। ভেবেছিলেন তিনি আল্লাহকে ভালোবাসেন, পরে দেখলেন আল্লাহই তাঁকে ভালোবাসেন, যেমন আছে ৫:৫৪ আয়াতে। ভেবেছিলেন তিনি আল্লাহর প্রতি সন্তুষ্ট, দেখলেন আল্লাহ আগেই তাঁর প্রতি সন্তুষ্ট। ভেবেছিলেন তিনি আল্লাহকে স্মরণ করেন, দেখলেন আল্লাহই তাঁকে স্মরণ করেন (২৯:৪৫)। ভেবেছিলেন তিনি তওবা করছেন, দেখলেন আল্লাহ আগেই তাঁর দিকে ফিরেছেন। এ কথার দলিলে তিনি পড়লেন এই আয়াত।"
+          },
+          {
+            "en": "Others read the purpose differently. Their tawba had already come, says al-Baghawi, so li-yatubu means that they should stay upright on it. Al-Qurtubi records much the same as something said, that they should remain firm in tawba, and compares 4:136, where believers are told to believe. He records another view: He gave them room and did not hasten their punishment. These readings stand side by side here.",
+            "bn": "অন্যরা উদ্দেশ্যটা পড়েন আলাদাভাবে। বাগাভী বলেন, তাঁদের তওবা তো আগেই হয়ে গেছে, তাই লিয়াতূবূ মানে যেন তাঁরা তওবার ওপর সোজা থাকেন। কুরতুবীও 'বলা হয়েছে' বলে প্রায় একই মত আনেন, যেন তাঁরা তওবায় অটল থাকেন। তুলনা দেন ৪:১৩৬ দিয়ে, যেখানে মুমিনদেরই বলা হয় ঈমান আনতে। আরেকটি মতও আনেন: আল্লাহ তাঁদের অবকাশ দিলেন, শাস্তিতে তাড়াহুড়া করলেন না। মতগুলো এখানে পাশাপাশিই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Three Teach Us",
+          "bn": "এই তিনজনের কাছে যা শিখি"
+        },
+        "p": [
+          {
+            "en": "The silence around the three was the Prophet's ﷺ own order, and it ended when revelation came. Whatever rulings on shunning the commentators draw from it (see 20:97), this page gives no one leave to boycott a person today. The verse tells of three Companions whom Allah accepted. It licenses nothing against any living person or community, nor any blame of these three, whose acceptance is recited wherever this surah is read.",
+            "bn": "তিনজনকে ঘিরে সেই নীরবতা ছিল নবী ﷺ-এর নিজের আদেশ, ওহী আসার পর তা শেষ হয়ে যায়। তাফসীরকারেরা এখান থেকে সম্পর্ক বন্ধ রাখা নিয়ে যে বিধানই টানুন (দেখুন ২০:৯৭), আজ কাউকে একঘরে করার অনুমতি এ লেখা দেয় না। আয়াত বলছে তিনজন সাহাবির কথা, যাঁদের আল্লাহ কবুল করেছেন। জীবিত কোনো মানুষ বা সমাজের বিরুদ্ধে এতে কোনো দলিল নেই। এই তিনজনকে দোষ দেওয়ারও কোনো সুযোগ নেই। সূরাটি যেখানেই পড়া হয়, সেখানেই পড়া হয় তাঁদের কবুল হওয়ার খবর।"
+          },
+          {
+            "en": "Allah's turning to a servant, as-Sa'di says, is the highest of aims; He made it the summit for His chosen servants. It comes in the measure of a person's regret, and the tawba of someone who does not mind a sin is flawed, whatever he claims. The sign of good, and of hardship lifting, is a heart tied wholly to Allah. Ibn Kathir adds how the three waited: patient with Allah's command, humble and firm, until He brought them relief because they had told the truth.",
+            "bn": "সা'দী বলেন, বান্দার দিকে আল্লাহর ফেরা সবচেয়ে উঁচু লক্ষ্য, আল্লাহ একে বানিয়েছেন তাঁর বিশেষ বান্দাদের শেষ মনজিল। এ ফেরা মেলে অনুতাপের মাপে। গুনাহকে যে গায়েই মাখে না, তার তওবায় খুঁত থেকে যায়, মুখে সে যা-ই দাবি করুক। আর কল্যাণের আলামত, কষ্ট কেটে যাওয়ার আলামত হলো মন পুরোপুরি আল্লাহর সঙ্গে জুড়ে যাওয়া। তিনজন কীভাবে অপেক্ষা করেছিলেন, ইবন কাসীর তা-ও বলেন: আল্লাহর আদেশে সবর করে, বিনয়ী আর অটল থেকে। শেষে সত্য বলার কারণেই আল্লাহ তাঁদের কষ্ট দূর করলেন।"
+          },
+          {
+            "en": "Most of our narrow places are smaller than theirs, but the side doors look alike: an excuse that would pass, a letter promising comfort elsewhere. The three told the truth and waited at the one door that could open. When a day closes in because of something I did, I can ask which refuge my hand is reaching for. If the wish to turn back stirs, answer it at once; for at-Tabari and as-Sa'di, even that turning is His gift.",
+            "bn": "আমাদের বেশির ভাগ সংকীর্ণতা তাঁদের চেয়ে ছোট, তবে পাশের দরজাগুলো দেখতে একই রকম: চালিয়ে দেওয়ার মতো অজুহাত, অন্য কোথাও সান্ত্বনার আশ্বাস দেওয়া চিঠি। তিনজন সত্য বলেছিলেন, তারপর অপেক্ষা করেছিলেন সেই একটিমাত্র দরজায়, যা খুলতে পারে। নিজের কোনো কাজের জন্য দিনটা যখন চেপে আসে, নিজেকে জিজ্ঞেস করতে পারি, আমার হাত কোন আশ্রয়ের দিকে যাচ্ছে? আর ফেরার ইচ্ছা যদি জাগে, তখনই সাড়া দেওয়া ভালো। তাবারী ও সা'দীর পাঠে সেই ফেরাটুকুও তাঁরই দান।"
+          }
+        ]
+      }
+    ]
+  },
   "9:119": {
     "sections": [
       {

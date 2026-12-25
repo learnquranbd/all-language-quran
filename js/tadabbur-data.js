@@ -61953,6 +61953,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Weigh a true word by its truth and not by how ordinary its carrier is, and live for the footing that is kept with your Lord.",
     "lessonBn": "সত্য কথাকে মাপুন তার সত্যতা দিয়ে, যিনি বললেন তিনি কত সাধারণ তা দিয়ে নয়। আর বাঁচুন সেই মর্যাদার জন্য, যা আপনার রবের কাছে রাখা আছে।"
+  },
+  "9:118": {
+    "reflectionEn": "Three Companions were left waiting to hear what Allah would say about them. The earth had lost none of its width, yet they found no room on it. Their own selves, the last place a person can go, closed in as well. Then one thing became certain: there is no refuge from Allah except with Him. That is where the verse turns. He turned to them so that they might turn back, and His turning is named before theirs. Their acceptance is still recited today. When my own world narrows, I look for a side door: a distraction, someone to take my part, an excuse that sounds good. What if the narrowing is itself the road, and it leads to Him?",
+    "reflectionBn": "তিনজন সাহাবি অপেক্ষায় ছিলেন, তাঁদের ব্যাপারে আল্লাহ কী বলেন। পৃথিবী এক চুলও ছোট হয়নি, তবু তাতে তাঁদের দাঁড়ানোর জায়গা মিলছিল না। নিজের প্রাণটুকু মানুষের শেষ ঠাঁই, সেটাও দমবন্ধ হয়ে উঠল। তখন একটা কথা তাঁদের কাছে নিশ্চিত হয়ে গেল: আল্লাহর কাছ থেকে বাঁচার জায়গা আছে শুধু আল্লাহরই কাছে। ঠিক সেখানেই আয়াতের মোড়। তিনি তাঁদের দিকে ফিরলেন, যেন তাঁরা ফিরে আসেন, আর আয়াতে তাঁর ফেরার কথাই আসে আগে। তাঁদের কবুল হওয়ার খবর মানুষ আজও তিলাওয়াত করে। আমার দুনিয়া যখন চেপে আসে, আমি খুঁজি পাশের দরজা: একটু ভুলে থাকা, আমার পক্ষ নেবে এমন কেউ, শুনতে ভালো কোনো অজুহাত। যদি এই সংকীর্ণতাই হয় পথ, আর সে পথ তাঁর কাছেই যায়?",
+    "pointsEn": [
+      "When my world last closed in, where did I run first, and how long was it before I ran to Allah?",
+      "Is there a person, a place or a habit I still use to hide from Allah, when the only safety is with Him?",
+      "What have I been explaining away that I could simply admit to Him tonight?",
+      "If the wish to repent stirs in me today, what will I do with it before it fades?",
+      "Whose return to Allah could I greet with joy this week, without reminding them of where they had been?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন দুনিয়াটা চেপে এসেছিল, আমি প্রথমে কোথায় ছুটেছিলাম? আল্লাহর কাছে ছুটতে কত দেরি হয়েছিল?",
+      "কোনো মানুষ, জায়গা বা অভ্যাসকে কি আমি এখনো আল্লাহর কাছ থেকে লুকানোর আড়াল বানিয়ে রেখেছি, অথচ নিরাপত্তা শুধু তাঁরই কাছে?",
+      "কোন কথাটা আমি এত দিন ব্যাখ্যা দিয়ে ঢেকে রাখছি, যা আজ রাতে তাঁর কাছে সোজাসুজি স্বীকার করতে পারি?",
+      "আজ যদি মনে তওবার ইচ্ছা জাগে, তা মিলিয়ে যাওয়ার আগে আমি কী করব?",
+      "এ সপ্তাহে কার আল্লাহর দিকে ফিরে আসাকে আমি খুশিমনে বরণ করতে পারি, সে আগে কোথায় ছিল তা মনে না করিয়ে দিয়ে?"
+    ],
+    "lessonEn": "When the world narrows on you, run to Allah and not away from Him: there is no refuge anywhere else, and even the power to return is His gift.",
+    "lessonBn": "দুনিয়া যখন আপনার জন্য সংকীর্ণ হয়ে আসে, আল্লাহর কাছ থেকে নয়, আল্লাহরই কাছে ছুটুন। আশ্রয় আর কোথাও নেই, ফিরে আসার শক্তিটুকুও তাঁরই দান।"
   }
 };
 
