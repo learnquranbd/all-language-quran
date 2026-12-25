@@ -3019,6 +3019,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:40": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Tie Cut, Another Named",
+          "bn": "এক সম্পর্ক কাটল, আরেকটি এল"
+        },
+        "p": [
+          {
+            "en": "Ma kana Muhammadun aba ahadin min rijalikum: Muhammad is not the father of any of your men. Wa-lakin rasula llahi wa-khatama n-nabiyyin: but he is the Messenger of Allah and the seal of the prophets. The verse says what he is not, then what he is, and closes on Allah: wa-kana llahu bi-kulli shay'in 'alima, and Allah is ever Knowing of all things. What it denies is a matter of family. What it affirms is a mission, and that reaches far beyond any family.",
+            "bn": "মা কানা মুহাম্মাদুন আবা আহাদিম মির রিজালিকুম: মুহাম্মাদ তোমাদের কোনো পুরুষের পিতা নন। ওয়া লাকির রাসূলাল্লাহি ওয়া খাতামান নাবিয়্যীন: তিনি বরং আল্লাহর রাসূল ও নবীদের মোহর। তিনি কী নন, আয়াত আগে তা বলে। তারপর বলে তিনি কী। শেষ কথাটি আল্লাহকে নিয়ে: ওয়া কানাল্লাহু বিকুল্লি শাইয়িন আলীমা, আল্লাহ সবকিছু জানেন। যা নাকচ হলো তা পরিবারের বিষয়। যা সাব্যস্ত হলো তা এক দায়িত্ব, আর তার সীমানা যেকোনো পরিবার ছাড়িয়ে বহুদূর।"
+          },
+          {
+            "en": "The verses before it deal with a marriage and the talk around it. 33:37 tells the event, 33:38 lifts blame from the Prophet ﷺ, and 33:39 praises those who convey Allah's messages and fear no one but Him. Elsewhere the surah calls to him by his office, O Prophet, as in 33:1 and 33:45. Here it speaks about him to the people, and it uses his name, Muhammad, which the Qur'an does in only three other verses: 3:144, 47:2 and 48:29. The name fits the matter. A man had been known as Zayd, son of Muhammad.",
+            "bn": "আগের আয়াতগুলোর বিষয় একটি বিয়ে আর তা নিয়ে লোকের কথা। ৩৩:৩৭ ঘটনাটি বলে, ৩৩:৩৮ নবী ﷺ-এর উপর থেকে দোষের কথা সরিয়ে দেয়, আর ৩৩:৩৯ প্রশংসা করে তাঁদের, যাঁরা আল্লাহর বাণী পৌঁছে দেন আর তাঁকে ছাড়া কাউকে ভয় করেন না। এ সূরার অন্য জায়গায় তাঁকে ডাকা হয় পদবি ধরে, হে নবী, যেমন ৩৩:১ ও ৩৩:৪৫ আয়াতে। এখানে কথা হচ্ছে মানুষের সঙ্গে, তাঁকে নিয়ে, আর এসেছে তাঁর নাম। কুরআনে এ নাম আছে আর মাত্র তিনটি আয়াতে: ৩:১৪৪, ৪৭:২ ও ৪৮:২৯। প্রসঙ্গের সঙ্গে নামটি মিলে যায়। একজন মানুষকে তো লোকে যায়েদ ইবন মুহাম্মাদ বলেই চিনত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What People Had Been Saying",
+          "bn": "লোকে তখন যা বলছিল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives the setting in a line. When the Prophet ﷺ married Zaynab (RA), people said that he had married his son's wife, and the verse came down: Zayd is not his son, so the woman who had been Zayd's wife was not forbidden to him. By this verse, al-Qurtubi says, Allah took away what had settled in the minds of the hypocrites and others. At-Tabari reports from Qatada and from 'Ali ibn al-Husayn that it came down about Zayd ibn Harithah (RA). The marriage itself is told under 33:37.",
+            "bn": "প্রেক্ষাপটটা কুরতুবী এক লাইনে বলেন। নবী ﷺ যায়নাব (রাঃ)-কে বিয়ে করলে লোকে বলল, তিনি ছেলের স্ত্রীকে বিয়ে করেছেন। তখন আয়াতটি নাযিল হয়: যায়েদ তাঁর ছেলে নন, তাই যিনি যায়েদের স্ত্রী ছিলেন, তিনি তাঁর জন্য হারাম নন। কুরতুবী বলেন, মুনাফিক ও অন্যদের মনে যে কথা বসে গিয়েছিল, এ আয়াত দিয়ে আল্লাহ তা দূর করে দিলেন। তাবারী কাতাদা ও আলী ইবনুল হুসাইন থেকে বর্ণনা করেন, আয়াতটি নাযিল হয়েছে যায়েদ ইবন হারিসা (রাঃ)-কে নিয়ে। বিয়ের ঘটনাটি আছে ৩৩:৩৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "At-Tirmidhi (3207) also records a report on this occasion from 'A'isha (RA), but he calls it gharib, so it is only mentioned here. Ibn Kathir draws the practical result. After this verse it was forbidden to say Zayd ibn Muhammad, because the Prophet ﷺ was not his father, even though he had adopted him. As-Sa'di likewise says that the verse cuts off Zayd's ascription to him on this side. How that name began, and how Zayd (RA) came to live in his house, is told under 33:4.",
+            "bn": "এ প্রসঙ্গে তিরমিযী (৩২০৭) আয়েশা (রাঃ) থেকেও একটি বর্ণনা এনেছেন, তবে তিনি নিজেই একে গরীব বলেছেন। তাই এখানে শুধু উল্লেখটুকু রইল। ইবন কাসীর দেখান কাজের ফলটা। এ আয়াতের পর যায়েদ ইবন মুহাম্মাদ বলা নিষেধ হয়ে গেল। নবী ﷺ তাঁকে পালকপুত্র করেছিলেন ঠিকই, কিন্তু তিনি তাঁর পিতা ছিলেন না। সা'দীও বলেন, এ দিক থেকে যায়েদের সঙ্গে তাঁর বংশের সম্বন্ধ আয়াতটি কেটে দিয়েছে। নামটি কীভাবে চালু হয়েছিল, আর যায়েদ (রাঃ) কীভাবে তাঁর ঘরে এলেন, সে কথা আছে ৩৩:৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an notices how wide the answer is. It would have been enough to say that Zayd's father was Harithah. For emphasis the statement was made general instead: he is not the father of any of your men. A single man's case is settled by a sentence that covers them all, and the ruling rests on a plain fact, not on a name people had grown used to. What ends here is a label. The sentence says nothing against Zayd (RA) himself.",
+            "bn": "জবাবটা কত ব্যাপক, মাআরিফুল কুরআন সেদিকে নজর দেয়। যায়েদের পিতা হারিসা, এটুকু বললেই চলত। কিন্তু জোর দেওয়ার জন্য কথাটি বলা হলো সবাইকে জড়িয়ে: তিনি তোমাদের কোনো পুরুষেরই পিতা নন। যে বাক্য সবার বেলায় খাটে, তা দিয়েই মিটে গেল একজনের বিষয়। বিধানটা দাঁড়াল সোজা সত্যের উপর, লোকের মুখে চলে আসা নামের উপর নয়। এখানে শেষ হলো একটা পরিচয়ের তকমা। যায়েদ (রাঃ)-এর নিজের বিরুদ্ধে আয়াতে কোনো কথা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why It Says Your Men",
+          "bn": "কেন বলা হলো তোমাদের পুরুষ"
+        },
+        "p": [
+          {
+            "en": "The Prophet ﷺ did have children, sons among them, and al-Qurtubi says so outright: the verse does not mean that no child was born to him. Boys were born, but none of them lived long enough to become a man. Qatada, in at-Tabari, also stresses that sons were born to him. The names are given differently. Qatada and al-Qurtubi list al-Qasim, Ibrahim, at-Tayyib and al-Mutahhar; Ibn Kathir and al-Baghawi have at-Tahir where they have al-Mutahhar. A longer list, with its own count, is given under 42:50.",
+            "bn": "নবী ﷺ-এর সন্তান ছিল, ছেলেও ছিল। কুরতুবী কথাটা খোলাখুলি বলেন: তাঁর কোনো সন্তান জন্মায়নি, আয়াতের উদ্দেশ্য তা নয়। ছেলে তাঁর হয়েছিল, কিন্তু পুরুষ হয়ে ওঠার বয়স পর্যন্ত কেউ বাঁচেননি। তাবারীর বর্ণনায় কাতাদাও জোর দিয়ে বলেন যে তাঁর ছেলে হয়েছিল। নামগুলো অবশ্য সবাই এক রকম বলেননি। কাতাদা ও কুরতুবীর তালিকায় আছেন কাসিম, ইবরাহীম, তাইয়িব ও মুতাহহার। ইবন কাসীর ও বাগাভী মুতাহহারের জায়গায় বলেন তাহির। আরও লম্বা একটি তালিকা, নিজস্ব গণনাসহ, আছে ৪২:৫০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn Kathir fills in the human side. Al-Qasim, at-Tayyib and at-Tahir, the sons of Khadija (RA), died small. Ibrahim, the son of Mariya, died while still being nursed. There were four daughters, Zaynab, Ruqayya, Umm Kulthum and Fatima (RA). Three died in his lifetime; Fatima lived to lose him, and followed him six months later. So the man of whom this verse speaks outlived every son he had and most of his daughters. The word is men, and it takes nothing away from his fatherhood of them.",
+            "bn": "মানুষ হিসেবে তাঁর জীবনের ছবিটা দেন ইবন কাসীর। খাদীজা (রাঃ)-এর গর্ভের ছেলে কাসিম, তাইয়িব ও তাহির ছোট বয়সেই মারা যান। মারিয়ার গর্ভের ইবরাহীম মারা যান দুধের শিশু থাকতেই। মেয়ে ছিলেন চারজন: যায়নাব, রুকাইয়া, উম্মু কুলসূম ও ফাতিমা (রাঃ)। তাঁর জীবদ্দশাতেই তিনজন চলে যান। ফাতিমা (রাঃ) তাঁকে হারানোর শোক পান, আর ৬ মাস পরে নিজেও বিদায় নেন। যাঁকে নিয়ে এ আয়াত, নিজের সব ছেলে আর বেশির ভাগ মেয়ের মৃত্যুশোক তিনি জীবদ্দশাতেই পেয়েছেন। আয়াতের শব্দ হলো পুরুষ। ওই সন্তানদের পিতা হওয়ার মর্যাদা থেকে তা কিছুই কমায় না।"
+          },
+          {
+            "en": "What of his grandsons? Al-Baghawi raises al-Hasan and al-Husayn (RA), since the Prophet ﷺ once called al-Hasan his son, in a report al-Bukhari also records (2704). An answer he passes on is that they were children then, not men, and al-Qurtubi says the same of the two boys. Al-Baghawi himself holds another answer to be the sound one: the sentence means men whom the Prophet ﷺ had not fathered. At-Tabari explains the words in that way too. On either answer the verse denies a claim about other people's sons, not his own family.",
+            "bn": "আর নাতিরা? বাগাভী হাসান ও হুসাইন (রাঃ)-এর কথা তোলেন, কারণ নবী ﷺ একবার হাসানকে নিজের ছেলে বলেছিলেন। বর্ণনাটি বুখারীও এনেছেন (২৭০৪)। বাগাভী একটি জবাব উদ্ধৃত করেন: তাঁরা তখন শিশু ছিলেন, পুরুষ নন। কুরতুবীও এ দুজনের বেলায় একই কথা বলেন। তবে বাগাভী নিজে সঠিক মনে করেন অন্য জবাবটি: এখানে সেই পুরুষদের কথা, যাঁরা নবী ﷺ-এর ঔরসজাত নন। তাবারীও কথাটির ব্যাখ্যা এভাবেই করেন। যে জবাবই নেওয়া হোক, আয়াত নাকচ করছে অন্যের ছেলেদের নিয়ে করা দাবি, তাঁর নিজের পরিবারকে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Work of One Small But",
+          "bn": "ছোট্ট 'কিন্তু'র কাজ"
+        },
+        "p": [
+          {
+            "en": "Wa-lakin, but, is a small word with a job to do. Ma'arif al-Qur'an explains that Arabic uses it to clear away a doubt that the words before it might raise. The doubt here is this. Every prophet is in some sense a father to his people, so a listener might think that denying the fatherhood comes close to denying the prophethood. The second half answers at once: he is the Messenger of Allah. The rules of marriage follow fatherhood by blood. A prophet's fatherhood of his community is of another kind, and those rules do not follow from it.",
+            "bn": "ওয়া লাকিন, অর্থাৎ কিন্তু। শব্দটি ছোট, তবে তার কাজ আছে। মাআরিফুল কুরআন বোঝায়, আগের কথা থেকে কোনো সংশয় জাগতে পারলে আরবিতে এ শব্দ তা দূর করে। সংশয়টা এই: প্রত্যেক নবী এক অর্থে তাঁর উম্মতের পিতা। তাই পিতা নন শুনে কেউ ভাবতে পারে, তাঁর নবুওয়াতই বুঝি নাকচ হয়ে যাচ্ছে। আয়াতের পরের অংশ সঙ্গে সঙ্গে জবাব দেয়: তিনি আল্লাহর রাসূল। বিয়ের বিধান চলে রক্তের পিতৃত্ব ধরে। উম্মতের সঙ্গে নবীর পিতৃত্ব অন্য রকম, সেখান থেকে ওই বিধান আসে না।"
+          },
+          {
+            "en": "As-Sa'di reads the turn in the same way. He takes the denial as general, covering fatherhood by lineage and fatherhood by claim. But it was already settled earlier that the Messenger ﷺ is a father to all the believers and that his wives are their mothers, so the verse guards that bond from being swept away with the rest. His rank, as-Sa'di says, is that of the one who is obeyed and followed, whose love must come before the love of anyone else, and whose goodness and sincere counsel make him as a father to them.",
+            "bn": "সা'দীও মোড়টাকে এভাবেই পড়েন। তাঁর মতে অস্বীকৃতিটা ব্যাপক: বংশের পিতৃত্বও এতে পড়ে, দাবি করা পিতৃত্বও পড়ে। কিন্তু আগেই স্থির হয়ে গেছে যে রাসূল ﷺ সব মুমিনের পিতা, আর তাঁর স্ত্রীরা তাদের মা। তাই ওই সম্পর্কটাও যেন বাকিগুলোর সঙ্গে নাকচ না হয়ে যায়, আয়াত সেদিকে খেয়াল রাখে। সা'দী বলেন, তাঁর মর্যাদা এমন একজনের, যাঁকে মানা হয়, যাঁর পেছনে চলা হয়, যাঁর ভালোবাসা সবার ভালোবাসার আগে রাখতে হয়। মুমিনদের প্রতি তাঁর দরদ আর খাঁটি উপদেশের কারণে তিনি যেন তাদের পিতা।"
+          },
+          {
+            "en": "So the verse does not leave an empty place where a father had been. Al-Qurtubi calls him the father of his community in reverence and honour; whether the title itself may be used is an old question, set out under 33:6. Ma'arif al-Qur'an hears a reply here to those who mocked him for having no surviving son. A message is carried on by the people who follow it, not by male heirs, and those people are his children in spirit. That taunt, and the answer to it, belong to 108:3.",
+            "bn": "আয়াতটি তাই পিতার জায়গাটা শূন্য রেখে যায় না। কুরতুবী তাঁকে বলেন সম্মান ও মর্যাদার দিক থেকে উম্মতের পিতা। তাঁর জন্য শব্দটি ব্যবহার করা যাবে কি না, সেটি পুরোনো প্রশ্ন, আলোচনা আছে ৩৩:৬ আয়াতে। তাঁর কোনো ছেলে বেঁচে নেই বলে যারা বিদ্রূপ করত, মাআরিফুল কুরআন এখানে তাদের জবাবও শুনতে পায়। কোনো বার্তা এগিয়ে নেয় তার অনুসারীরা, ছেলে উত্তরাধিকারীরা নয়। আর সেই অনুসারীরাই আত্মিক দিক থেকে তাঁর সন্তান। সেই বিদ্রূপ আর তার জবাবের আলোচনা আছে ১০৮:৩ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Khatam, Khatim: Two Recitations",
+          "bn": "খাতাম ও খাতিম: দুই কিরাআত"
+        },
+        "p": [
+          {
+            "en": "The last title is recited in two ways. 'Asim reads khatam, with a fatha on the ta, and at-Tabari adds another reader, named al-Hasan; the majority read khatim, with a kasra. Al-Qurtubi explains the first to mean that the prophets were sealed by him, so that he is to them like a signet ring or a stamp. The second means that he sealed them: he came as the last of them. He also passes on a view that both are forms of a single word, as Arabs say both taba' and tabi' for a stamp.",
+            "bn": "শেষ উপাধিটি দুইভাবে তিলাওয়াত হয়। আসিম পড়েন খাতাম, তা অক্ষরে যবর দিয়ে; তাবারী তাঁর সঙ্গে হাসান নামে আরেকজন কারীর কথাও বলেন। অধিকাংশ পড়েন খাতিম, যের দিয়ে। প্রথমটির অর্থ কুরতুবী এভাবে বোঝান: তাঁকে দিয়ে নবীদের উপর মোহর পড়েছে, তাই তিনি তাঁদের জন্য মোহরের আংটি বা সিলের মতো। দ্বিতীয়টির অর্থ, তিনি তাঁদের মোহর করে দিয়েছেন, অর্থাৎ সবার শেষে এসেছেন। তিনি আরেকটি মতও আনেন: দুটো আসলে একই শব্দের দুই রূপ, আরবরা যেমন সিল বোঝাতে তাবা' আর তাবি' দুটোই বলে।"
+          },
+          {
+            "en": "At-Tabari takes khatim as he who sealed the prophets and khatam as the last of them. For the second he compares the drink of Paradise in 83:26, where those who read the same form took it to mean that its last is musk. Al-Baghawi explains the pair much as he does. Ma'arif al-Qur'an sums up: whichever way it is recited, the word holds both last and seal, because a seal is set on something when it is meant to stay closed.",
+            "bn": "তাবারীর কাছে খাতিম মানে যিনি নবীদের মোহর করেছেন, আর খাতাম মানে তাঁদের শেষজন। দ্বিতীয় অর্থের জন্য তিনি তুলনা দেন ৮৩:২৬ আয়াতের জান্নাতি পানীয়ের সঙ্গে। সেখানে যাঁরা এ রূপেই পড়েছেন, তাঁরা অর্থ নিয়েছেন: তার শেষটা মিশক। বাগাভীর ব্যাখ্যাও প্রায় এক রকম। মাআরিফুল কুরআন সারকথাটা বলে: যেভাবেই পড়া হোক, শব্দটিতে শেষ আর মোহর দুটো অর্থই আছে। কারণ কোনো কিছু বন্ধ রাখতে চাইলে তবেই তার উপর মোহর দেওয়া হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Opened Again Until the Hour",
+          "bn": "কিয়ামতের আগে আর খুলবে না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari states the meaning without hesitation: he sealed prophethood and set a stamp on it, so it will not be opened to anyone after him until the Hour comes. Qatada's gloss is brief: the last of them. The Muyassar says there is no prophethood after him until the Day of Resurrection. Al-Qurtubi relays from Ibn 'Atiyya that the scholars of the community, early and late, received these words in their full generality, as a clear text that no prophet comes after him ﷺ. On this the commentators read here do not differ.",
+            "bn": "অর্থটা তাবারী কোনো দ্বিধা ছাড়াই বলেন: তিনি নবুওয়াতের সমাপ্তি টেনেছেন আর তার উপর সিল দিয়েছেন। তাই কিয়ামত পর্যন্ত তাঁর পরে কারও জন্য তা আর খোলা হবে না। কাতাদার ব্যাখ্যা ছোট: তাঁদের শেষজন। মুয়াসসার বলে, কিয়ামতের দিন পর্যন্ত তাঁর পরে আর নবুওয়াত নেই। কুরতুবী ইবন আতিয়্যার কথা আনেন: উম্মতের আগের ও পরের আলেমরা এ শব্দগুলো পুরো ব্যাপক অর্থেই গ্রহণ করেছেন। তাঁদের কাছে এটি স্পষ্ট দলিল যে তাঁর ﷺ পরে কোনো নবী নেই। এখানে পড়া তাফসীরগুলোতে এ নিয়ে কোনো মতভেদ নেই।"
+          },
+          {
+            "en": "Why seal of the prophets, when the title just before it is Messenger? Every messenger is a prophet, Ibn Kathir answers, but not every prophet is a messenger. If no prophet follows him, then all the more no messenger does. Ma'arif al-Qur'an adds that the return of 'Isa (AS) does not touch this, since he was made a prophet before Muhammad ﷺ. And al-Baghawi relates from Ibn 'Abbas (RA), without a chain, how the verse's two halves meet: had Allah not sealed the prophets with him, He would have given him a son to be a prophet after him.",
+            "bn": "ঠিক আগের উপাধিটি রাসূল, তাহলে মোহর কেন নবীদের? ইবন কাসীরের জবাব: প্রত্যেক রাসূলই নবী, কিন্তু প্রত্যেক নবী রাসূল নন। তাঁর পরে যখন কোনো নবীই নেই, তখন রাসূল না থাকা তো আরও নিশ্চিত। মাআরিফুল কুরআন যোগ করে, ঈসা (আঃ)-এর ফিরে আসায় এতে কোনো হেরফের হয় না, কারণ তিনি নবুওয়াত পেয়েছিলেন মুহাম্মাদ ﷺ-এর আগেই। আয়াতের দুই অংশ কোথায় মেলে, বাগাভী তা সনদ ছাড়া ইবন আব্বাস (রাঃ) থেকে আনেন: তাঁকে দিয়ে নবীদের ধারা শেষ না করলে আল্লাহ তাঁকে এমন এক ছেলে দিতেন, যে তাঁর পরে নবী হতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Brick in the Corner",
+          "bn": "কোণের সেই একটি ইট"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi, al-Qurtubi and Ibn Kathir all bring the same parable here. Al-Bukhari records it (3535) from Abu Hurayra (RA), that Allah's Messenger ﷺ said: \"My likeness, and the likeness of the prophets before me, is that of a man who built a house and made it fine and beautiful, except for the place of one brick in a corner. People began to go around it and admire it, and to say: Why was this brick not set in place? He said: So I am the brick, and I am the seal of the prophets.\" (our translation)",
+            "bn": "বাগাভী, কুরতুবী ও ইবন কাসীর, সবাই এখানে একই উপমা আনেন। বুখারী (৩৫৩৫) আবু হুরাইরা (রাঃ) থেকে বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: \"আমার আর আমার আগের নবীদের দৃষ্টান্ত এমন এক ব্যক্তির মতো, যে একটি ঘর বানাল এবং তা সুন্দর ও মনোরম করে গড়ল, শুধু এক কোণে একটি ইটের জায়গা ছাড়া। মানুষ ঘরটি ঘুরে ঘুরে দেখতে লাগল, মুগ্ধ হতে লাগল আর বলতে লাগল: এই ইটটি বসানো হলো না কেন? তিনি বলেন: আমিই সেই ইট, আর আমিই নবীদের মোহর।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "He does not run down what stood before him. The house is already admired, and he calls himself a brick in its corner. Ma'arif al-Qur'an draws the plain sense: the house is prophethood, the last space in it was filled, and no space is left. Al-Bukhari also has the parable from Jabir (3534), and Muslim from Abu Hurayra and Abu Sa'id (2286) and Jabir (2287). Ibn Kathir sets other reports beside it: the Prophet's ﷺ names, told under 61:6; the six gifts, under 2:253; and the good dream that remains, under 10:64.",
+            "bn": "আগে যা গড়া হয়েছে, তাকে তিনি ছোট করেন না। ঘরটি আগে থেকেই মানুষের চোখ জুড়ায়, আর নিজেকে তিনি বলেন তার কোণের ইট। সোজা অর্থটা বলে মাআরিফুল কুরআন: ঘরটি হলো নবুওয়াত, তার শেষ খালি জায়গাটি ভরে গেছে, আর কোনো জায়গা বাকি নেই। উপমাটি বুখারী জাবির (রাঃ) থেকেও এনেছেন (৩৫৩৪)। মুসলিম এনেছেন আবু হুরাইরা ও আবু সাঈদ (রাঃ) থেকে (২২৮৬), আর জাবির (রাঃ) থেকে (২২৮৭)। ইবন কাসীর এর পাশে আরও বর্ণনা রাখেন: নবী ﷺ-এর নামগুলো, যা আছে ৬১:৬ আয়াতের আলোচনায়; ছয়টি বিশেষ দান, ২:২৫৩ আয়াতে; আর যে ভালো স্বপ্ন এখনো বাকি আছে, ১০:৬৪ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known Before It Was Sealed",
+          "bn": "মোহরের আগেই যা জানা ছিল"
+        },
+        "p": [
+          {
+            "en": "Why close on knowledge? At-Tabari turns it towards the listeners: Allah knows your deeds, your words and all else, and nothing is hidden from Him. After a verse that answers talk, that lands close to home. Ibn Kathir and as-Sa'di turn it towards the choice. Ibn Kathir sets beside it 6:124, Allah knows best where He places His message; as-Sa'di says He knows who is fit for His favour and who is not. Allah knew whose son Zayd was, and He knew whom to make the last.",
+            "bn": "শেষে জ্ঞানের কথা কেন? তাবারী কথাটা ফেরান শ্রোতাদের দিকে: তোমাদের কাজ, তোমাদের কথা, সবই আল্লাহ জানেন, কিছুই তাঁর কাছে গোপন থাকে না। যে আয়াত লোকের কথার জবাব দিচ্ছে, তার শেষে এ বাক্য গায়ে এসে লাগে। ইবন কাসীর ও সা'দী কথাটা ফেরান বাছাইয়ের দিকে। ইবন কাসীর পাশে রাখেন ৬:১২৪ আয়াত: আল্লাহই ভালো জানেন, তাঁর বার্তা কোথায় রাখবেন। সা'দী বলেন, কে তাঁর অনুগ্রহের যোগ্য আর কে নয়, তা তিনি জানেন। যায়েদ কার ছেলে তা যিনি জানতেন, কাকে শেষ নবী করবেন তাও তিনিই জানতেন।"
+          },
+          {
+            "en": "This needs saying plainly. The verse tells who Muhammad ﷺ is and answers what was being said in his own lifetime. It judges no living person or community and licenses nothing against any. Nor is it a word against adopted or fostered children, or those who raise them; it speaks of lineage and of a name. Ibn Kathir reads the sealing as mercy and honour: Allah sent him to people, closed the line of prophets with him, and completed the religion for him.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জানায় মুহাম্মাদ ﷺ কে, আর জবাব দেয় তাঁর জীবদ্দশায় লোকে যা বলছিল তার। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিচার এ আয়াত করে না, কারও বিরুদ্ধে কিছুর অনুমতিও দেয় না। পালক সন্তান বা যাঁরা তাদের বড় করেন, তাঁদের বিরুদ্ধেও এতে কিছু নেই; কথাটা বংশ আর নাম নিয়ে। ইবন কাসীর এই সমাপ্তিকে দেখেন রহমত ও সম্মান হিসেবে: আল্লাহ তাঁকে মানুষের কাছে পাঠিয়েছেন, তাঁকে দিয়ে নবীদের ধারা শেষ করেছেন, আর তাঁর জন্য দ্বীন পূর্ণ করেছেন।"
+          },
+          {
+            "en": "What it asks of me is quiet. A tie of blood is not something anyone can choose. The other tie is open to all: to obey him, to love him before others, to pass on what he brought. Nothing further is coming that would make it reasonable to wait. The house is finished and the last brick is in its place. What remains is to live in it.",
+            "bn": "আমার কাছে এ আয়াতের চাওয়াটা নীরব। রক্তের সম্পর্ক কেউ বেছে নিতে পারে না। অন্য সম্পর্কটি সবার জন্য খোলা: তাঁকে মানা, সবার আগে তাঁকে ভালোবাসা, তিনি যা এনেছেন তা অন্যের কাছে পৌঁছে দেওয়া। নতুন কিছু আর আসবে না, যার আশায় বসে থাকা চলে। ঘর গড়া শেষ, শেষ ইটটিও জায়গামতো বসেছে। এখন বাকি শুধু সেই ঘরে বাস করা।"
+          }
+        ]
+      }
+    ]
+  },
   "33:41-42": {
     "sections": [
       {

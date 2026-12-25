@@ -64353,6 +64353,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep the word of tawhid alive in your own speech and home, so that those after you have something to return to, and rely on your own worship, not on your lineage.",
     "lessonBn": "নিজের মুখে ও ঘরে তাওহীদের কালিমা জীবন্ত রাখুন, যাতে পরের মানুষদের ফিরে আসার জায়গা থাকে। আর ভরসা রাখুন নিজের ইবাদতে, বংশপরিচয়ে নয়।"
+  },
+  "33:40": {
+    "reflectionEn": "People had long called a man by the name of someone who was not his father, and gossip grew on it. The verse answers with a plain fact: Muhammad ﷺ is not the father of any of your men. Then it says who he is: the Messenger of Allah and the seal of the prophets, after whom no prophet comes. A tie of blood is denied, and in the same breath a wider tie is named, open to anyone who believes in him, loves him and follows him. The guidance he brought is whole, and nobody is coming to finish it. What am I still waiting for before I live by it? And when I talk about others, do I remember that Allah knows every word?",
+    "reflectionBn": "একজন মানুষকে লোকে বহুদিন ডেকেছে এমন একজনের নামে, যিনি তাঁর পিতা নন। সেই ডাকের উপরই গুজব দাঁড়িয়ে গেল। আয়াত জবাব দেয় সোজা এক সত্য দিয়ে: মুহাম্মাদ ﷺ তোমাদের কোনো পুরুষের পিতা নন। তারপর জানায় তিনি কে: আল্লাহর রাসূল, নবীদের মোহর, যাঁর পরে আর কোনো নবী আসবেন না। রক্তের সম্পর্ক নাকচ হলো, আর সেই সঙ্গেই এল আরও বড় এক সম্পর্ক। তাঁর উপর ঈমান এনে, তাঁকে ভালোবেসে, তাঁর পথে চলে যে কেউ সেখানে ঢুকতে পারে। তাঁর আনা হেদায়েত পূর্ণ, তা শেষ করতে আর কেউ আসবেন না। তা মেনে চলতে আমি আর কীসের অপেক্ষায় আছি? আর অন্যের কথা বলার সময় কি মনে থাকে, আল্লাহ প্রতিটি শব্দ জানেন?",
+    "pointsEn": [
+      "Which part of the Prophet's ﷺ guidance do I keep putting off, as though something clearer were still to come?",
+      "If my tie to him ﷺ is in following him, what in this past week would show it?",
+      "When did I last repeat talk about someone's marriage or family without knowing the facts?",
+      "Is there a name or label I keep using for someone, though I know it is not true of them?",
+      "No prophet comes after him; whom am I helping to receive what he left behind?"
+    ],
+    "pointsBn": [
+      "নবী ﷺ-এর শিক্ষার কোন অংশটা আমি বারবার পরের জন্য তুলে রাখি, যেন এর চেয়ে স্পষ্ট কিছু এখনো আসা বাকি?",
+      "তাঁর ﷺ সঙ্গে আমার সম্পর্ক যদি তাঁকে অনুসরণেই হয়, তাহলে গত এক সপ্তাহের কোন কাজে তা ধরা পড়বে?",
+      "আসল ঘটনা না জেনে কারও বিয়ে বা পরিবার নিয়ে শোনা কথা শেষ কবে আমি অন্যকে বলেছি?",
+      "কারও জন্য কি আমি এমন কোনো নাম বা তকমা ব্যবহার করে চলেছি, যা তার বেলায় সত্য নয় বলে আমি জানি?",
+      "তাঁর পরে আর কোনো নবী নেই। তিনি যা রেখে গেছেন, তা পৌঁছে দিতে আমি কাকে সাহায্য করছি?"
+    ],
+    "lessonEn": "Muhammad ﷺ is the last of the prophets and his guidance is complete: hold to him by following it, and keep your tongue from gossip about other people's homes.",
+    "lessonBn": "মুহাম্মাদ ﷺ শেষ নবী, তাঁর আনা হেদায়েত পূর্ণ। তা মেনে চলেই তাঁর সঙ্গে সম্পর্ক গড়ুন, আর অন্যের ঘরের কথা নিয়ে গুজব থেকে জিহ্বাকে বাঁচিয়ে রাখুন।"
   }
 };
 
