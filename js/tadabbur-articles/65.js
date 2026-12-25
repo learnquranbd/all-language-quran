@@ -627,6 +627,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "65:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Purses, One Command",
+          "bn": "দুই রকম সামর্থ্য, একটাই আদেশ"
+        },
+        "p": [
+          {
+            "en": "Li-yunfiq dhu sa'atin min sa'atihi, wa-man qudira 'alayhi rizquhu fal-yunfiq mimma atahu Allah: let the man of ample means spend from his ample means, and let him whose provision is narrowed spend from what Allah has given him. The previous verse gave a divorced woman lodging, provision through pregnancy and a wage for nursing (65:6). Those orders reach very different households. So 65:7 takes up the question every payment raises sooner or later: out of what, and how much?",
+            "bn": "লিইউনফিক যূ সাআতিন মিন সাআতিহী, ওয়া মান কুদিরা আলাইহি রিযকুহূ ফালইউনফিক মিম্মা আতাহুল্লাহ: যার সামর্থ্য প্রশস্ত সে খরচ করুক তার প্রশস্ততা থেকে, আর যার রিযিক সংকুচিত সে খরচ করুক আল্লাহ তাকে যা দিয়েছেন তা থেকে। আগের আয়াত তালাকপ্রাপ্তা নারীর জন্য থাকার জায়গা, গর্ভকালের খরচ আর দুধ পান করানোর পারিশ্রমিক ঠিক করে দিয়েছে (৬৫:৬)। কিন্তু সব ঘরের অবস্থা এক নয়। তাই টাকার কথা উঠলেই যে প্রশ্ন আসে, ৬৫:৭ সেটাই ধরে: কোথা থেকে দেবে, আর কতটুকু দেবে?"
+          },
+          {
+            "en": "Both men hear the same verb, let him spend. The wealthy man is not told to give whatever he pleases, and the poor man is not told to wait until he has more. What differs is the source each one draws on: the first spends from his sa'a, his ampleness, and the second from what Allah has given him.",
+            "bn": "দুজনের জন্য ক্রিয়া একটাই: খরচ করুক। সচ্ছলকে বলা হয়নি, যা মন চায় দাও। অভাবীকেও বলা হয়নি, হাতে আরও আসুক, তারপর দেখা যাবে। আলাদা শুধু উৎসটা। প্রথমজন দেবে তার সাআ, অর্থাৎ প্রশস্ততা থেকে। দ্বিতীয়জন দেবে আল্লাহ তাকে যা দিয়েছেন তা থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Upkeep Is Meant?",
+          "bn": "খরচটা কার জন্য?"
+        },
+        "p": [
+          {
+            "en": "The commentaries read here name the payer and the dependant in different ways. Al-Muyassar keeps to the setting of the surah: the husband spends on his divorced wife and on his child. Ma'arif al-Qur'an likewise treats the verse as a rule on the amount of a divorced woman's maintenance. Mujahid, in at-Tabari, narrows it further: it concerns the divorced woman when she nurses the man's child.",
+            "bn": "কে খরচ করবে আর কার জন্য করবে, এখানে দেখা তাফসীরগুলো তা একভাবে বলে না। মুয়াসসার সূরার প্রসঙ্গেই থাকে: স্বামী খরচ করবে তার তালাকপ্রাপ্তা স্ত্রী ও সন্তানের জন্য। মাআরিফুল কুরআনও আয়াতটিকে তালাকপ্রাপ্তার খোরপোশের পরিমাণের বিধান হিসেবে পড়ে। তাবারীর বর্ণনায় মুজাহিদ পরিধিটা আরও ছোট করেন: এ কথা তালাকপ্রাপ্তা নারীর ব্যাপারে, যখন সে ওই পুরুষের সন্তানকে দুধ পান করায়।"
+          },
+          {
+            "en": "Others look past the divorce. In al-Qurtubi's gloss the husband spends on his wife and his small child, and he does not limit this to a wife who has been divorced. Ibn Kathir puts the newborn at the centre: the father, or his guardian, spends on him according to his ability. At-Tabari, on the next clause, speaks of anyone whose upkeep binds a man through kinship. As-Sa'di applies the rule that no soul is charged beyond its means to maintenance and to other matters.",
+            "bn": "অন্যরা তালাকের প্রসঙ্গ ছাড়িয়ে তাকান। কুরতুবীর ব্যাখ্যায় স্বামী খরচ করবে তার স্ত্রী ও ছোট সন্তানের জন্য। স্ত্রীকে তালাকপ্রাপ্তা হতে হবে, এমন শর্ত তিনি দেন না। ইবন কাসীরের কেন্দ্রে আছে নবজাতক: বাবা বা তার অভিভাবক সাধ্য অনুযায়ী তার জন্য খরচ করবে। পরের অংশে এসে তাবারী এমন সবার কথা বলেন, আত্মীয়তার কারণে যাদের খরচ একজন মানুষের উপর বর্তায়। সা'দীর মতে, সাধ্যের বেশি ভার না চাপানোর নিয়মটি খোরপোশের বাইরেও খাটে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Provision Is Narrowed",
+          "bn": "রিযিক যখন সংকুচিত"
+        },
+        "p": [
+          {
+            "en": "Dhu sa'a is the man with room to spare. As-Suddi, in at-Tabari, explains min sa'atihi as from the ampleness of what he has, and Sufyan as from his capacity. Al-Baghawi says: according to his wealth. As-Sa'di draws out the edge of the command: the rich man spends out of his riches, so he does not spend as the poor spend.",
+            "bn": "যূ সাআ মানে যার হাতে প্রশস্ততা আছে। তাবারীর বর্ণনায় সুদ্দী 'মিন সাআতিহী' কথাটির অর্থ করেন: তার কাছে যা আছে তার প্রাচুর্য থেকে। সুফইয়ান বলেন: তার সামর্থ্য থেকে। বাগাভী বলেন: তার সচ্ছলতার মাপে। আদেশটির ধার কোথায়, সা'দী তা দেখিয়ে দেন। ধনী খরচ করবে তার ধন থেকে, গরিবের মতো খরচ সে করবে না।"
+          },
+          {
+            "en": "Wa-man qudira 'alayhi rizquhu is the other man. As-Suddi glosses it as the man whose provision has been made scant, as-Sa'di as the man on whom it has been narrowed, and al-Muyassar says outright that he is the poor man. The verb is looked at more closely in the reflections on 13:26 and 89:16. Being poor does not take him out of the command. He spends from what Allah gave him, of wealth, al-Baghawi adds. What he holds may be little, yet the verse still calls it something Allah gave.",
+            "bn": "ওয়া মান কুদিরা আলাইহি রিযকুহূ: এবার অন্য মানুষটি। সুদ্দীর ব্যাখ্যায়, যার রিযিক কমিয়ে দেওয়া হয়েছে। সা'দীর ভাষায়, যার উপর তা সংকীর্ণ করা হয়েছে। মুয়াসসার সোজা বলে দেয়, সে গরিব। ক্রিয়াটি নিয়ে বিস্তারিত আছে ১৩:২৬ ও ৮৯:১৬ আয়াতের আলোচনায়। গরিব বলে সে আদেশের বাইরে চলে যায় না। আল্লাহ যা দিয়েছেন সে তা থেকেই দেবে, আর বাগাভী যোগ করেন: সম্পদ থেকে। তার হাতে যা আছে তা সামান্য হতে পারে। কিন্তু আয়াত সেটুকুকেও বলছে আল্লাহর দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighing Need Against Means",
+          "bn": "প্রয়োজন আর সাধ্যের হিসাব"
+        },
+        "p": [
+          {
+            "en": "How much is that in practice? The scholars differed, and this article sets out their answers without choosing. Al-Qurtubi's own answer is a judgement made case by case. Upkeep is assessed by the state of the payer and the need of the dependant, through reasoning that follows the ordinary custom of life. The mufti looks first at how much is needed, then at the payer's state. If that state can bear the amount, he applies it; if it cannot, he brings the amount down to what the payer can bear.",
+            "bn": "বাস্তবে সেটা কত? আলেমদের মধ্যে এ নিয়ে মতভেদ আছে। এই লেখা কোনোটি বেছে না নিয়ে মতগুলো তুলে ধরছে। কুরতুবীর নিজের উত্তর: প্রতিটি ক্ষেত্র আলাদা করে বিচার করতে হবে। যে খরচ দেবে তার অবস্থা আর যার জন্য দেবে তার প্রয়োজন, দুটো মিলিয়ে সমাজের স্বাভাবিক রীতি ধরে ইজতিহাদ করে পরিমাণ ঠিক হবে। মুফতি আগে দেখবেন নির্ভরশীল মানুষটির কতটা দরকার, তারপর দেখবেন খরচদাতার অবস্থা। সে অবস্থায় কুলালে ওই পরিমাণই বহাল থাকবে। না কুলালে তিনি তা নামিয়ে আনবেন খরচদাতার সাধ্যের মাপে।"
+          },
+          {
+            "en": "Al-Qurtubi finds support in 2:233, where mothers are owed food and clothing bi-l-ma'ruf, by what is recognised as fair. That word, he argues, concerns both the man and the woman, since the verse did not single out either of them. He adds that it is not part of ma'ruf for what suffices a rich woman to be the same as the upkeep of a poor woman.",
+            "bn": "কুরতুবী দলিল দেন ২:২৩৩ থেকে, যেখানে মায়েদের খাবার ও কাপড় প্রাপ্য বলা হয়েছে বিল মা'রূফ, অর্থাৎ প্রচলিত ন্যায্যতার মাপে। তাঁর যুক্তি, আয়াতটি পুরুষ বা নারী কাউকে আলাদা করেনি, তাই মা'রূফ কথাটা দুজনের বেলাতেই খাটে। তিনি আরও বলেন, সচ্ছল নারীর যতটুকুতে চলে আর গরিব নারীর খরচ, দুটো সমান হয়ে যাওয়া মা'রূফের মধ্যে পড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Case for a Fixed Sum",
+          "bn": "নির্দিষ্ট অঙ্কের পক্ষে যুক্তি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi reports a second answer, from ash-Shafi'i and his companions. Upkeep is a set amount, and neither judge nor mufti has room to estimate it. It follows the husband's state alone, his ease or hardship, and not the wife's circumstances or what would suffice her: the caliph's daughter, they said, is due what the watchman's daughter is due. A husband of means owes two mudds (a measure used for food), a man in the middle a mudd and a half, and a man in hardship one. They argue from this verse, and from the words of 2:236 on the wealthy and the straitened.",
+            "bn": "কুরতুবী দ্বিতীয় একটি উত্তর আনেন শাফেঈ ও তাঁর সঙ্গীদের থেকে। তাঁদের মতে খোরপোশের পরিমাণ বাঁধা, এতে বিচারক বা মুফতির অনুমানের সুযোগ নেই। হিসাব হবে শুধু স্বামীর সচ্ছলতা বা অভাব দেখে। স্ত্রীর অবস্থা বা তার কতটুকুতে চলে, তা ধরা হবে না। তাঁদের কথায়, খলিফার মেয়ের যা প্রাপ্য, পাহারাদারের মেয়েরও তা-ই। সচ্ছল স্বামী দেবে দুই মুদ্দ (খাবার মাপার একটি পরিমাপ), মাঝারি অবস্থার স্বামী দেড় মুদ্দ, আর অভাবী এক মুদ্দ। দলিল হিসেবে তাঁরা এই আয়াত আনেন, সঙ্গে আনেন সচ্ছল ও অসচ্ছলের মাপ নিয়ে ২:২৩৬ আয়াতের কথা।"
+          },
+          {
+            "en": "Their reason is practical. What suffices her cannot be known to a judge or to anyone else, so the matter would end in a quarrel: the husband claims she is asking for more than she needs, and she says it is exactly what she needs. A fixed amount cuts the quarrel off. Al-Qurtubi answers that the verse gives no more than a difference between a rich man's upkeep and a poor man's, which he grants. That the wife's state counts for nothing is not in it, and a fixed figure would need a text to set it, which this verse does not call for.",
+            "bn": "তাঁদের কারণটা বাস্তব। স্ত্রীর ঠিক কতটুকুতে চলে, বিচারক বা অন্য কারও তা জানার উপায় নেই। তাই ব্যাপারটা ঝগড়ায় গড়াবে। স্বামী বলবে, সে দরকারের চেয়ে বেশি চাইছে। স্ত্রী বলবে, এটুকুই আমার দরকার। পরিমাণ বেঁধে দিলে সেই ঝগড়ার পথ বন্ধ হয়। কুরতুবী এর জবাব দেন। আয়াত থেকে কেবল এটুকু পাওয়া যায় যে ধনী আর গরিবের খরচ আলাদা, আর তা তিনি মেনে নেন। কিন্তু স্ত্রীর অবস্থা একেবারেই ধর্তব্য নয়, এ কথা আয়াতে নেই। আর নির্দিষ্ট অঙ্ক বেঁধে দিতে হলে আলাদা দলিল লাগবে, এ আয়াত তা দাবি করে না।"
+          },
+          {
+            "en": "He also brings Hind's (RA) question about upkeep that fell short. As al-Qurtubi reads it, the Prophet ﷺ, knowing that her husband had ample means, referred her to what would suffice her and her child, by what is fair, and tied it to no fixed measure. The hadith stands in full in the reflection on 60:12. Ma'arif al-Qur'an records the ruling of Imam Abu Hanifah: the husband's means decide, even if the wife is wealthy, while other schools hold differing views.",
+            "bn": "তিনি হিন্দ (রাঃ)-এর প্রশ্নও আনেন, যাঁর ঘরের খরচ প্রয়োজনের চেয়ে কম পড়ত। কুরতুবীর ব্যাখ্যায়, নবী ﷺ জানতেন তাঁর স্বামী সচ্ছল। তাই তাঁর ও সন্তানের ন্যায্যভাবে যতটুকুতে চলে, নবী ﷺ তাঁকে সেই মাপের কথাই বলেছেন। কোনো বাঁধা মাপ ঠিক করে দেননি। হাদীসটি পুরো আছে ৬০:১২ আয়াতের আলোচনায়। মাআরিফুল কুরআন ইমাম আবূ হানীফার মত জানায়: স্ত্রী ধনী হলেও হিসাব হবে স্বামীর সামর্থ্য দেখে। অন্য মাযহাবগুলোর মত এ থেকে আলাদা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Child Is Owed",
+          "bn": "সন্তানের পাওনা যেখানে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi takes a further rule from the verse: it is a root for the father's duty, and not the mother's, to spend on the child. He notes that Muhammad ibn al-Mawwaz differed, placing it on both parents in proportion to their shares of inheritance, and that Ibn al-'Arabi thought he may have meant the mother's duty when there is no father.",
+            "bn": "কুরতুবী আয়াতটি থেকে আরও একটি বিধান নেন। সন্তানের খরচ বাবার দায়িত্ব, মায়ের নয়, আর এ আয়াত তার মূল ভিত্তি। তিনি জানান, মুহাম্মাদ ইবনুল মাওয়াযের মত ভিন্ন: খরচ মা-বাবা দুজনের উপর, উত্তরাধিকারে যার যেমন অংশ সেই হারে। ইবনুল আরাবীর ধারণা, তিনি হয়তো বুঝিয়েছেন বাবা না থাকলে দায়িত্ব মায়ের।"
+          },
+          {
+            "en": "A general narration in al-Bukhari, number 5355, speaks of this same duty: Narrated Abu Huraira: \"The Prophet (ﷺ) said, 'The best alms is that which is given when one is rich, and a giving hand is better than a taking one, and you should start first to support your dependents.' A wife says, 'You should either provide me with food or divorce me.' A slave says, 'Give me food and enjoy my service.\" A son says, \"Give me food; to whom do you leave me?\" The people said, \"O Abu Huraira! Did you hear that from Allah's Messenger (ﷺ) ?\" He said, \"No, it is from my own self.\"",
+            "bn": "এই দায়িত্ব নিয়েই বুখারীতে একটি সাধারণ বর্ণনা আছে, নম্বর ৫৩৫৫: আবূ হুরায়রা (রাঃ) বলেন, নবী ﷺ বলেছেন, 'সর্বোত্তম সদকা সেটাই, যার পরও সচ্ছলতা থেকে যায়। উপরের হাত নিচের হাতের চেয়ে উত্তম। আর শুরু করো তাদের দিয়ে, যাদের ভরণপোষণ তোমার দায়িত্বে।' স্ত্রী বলে, 'হয় আমাকে খেতে দাও, নয়তো তালাক দাও।' দাস বলে, 'আমাকে খেতে দাও, আর আমাকে কাজে লাগাও।' ছেলে বলে, 'আমাকে খেতে দাও, কার কাছে আমাকে ছেড়ে যাচ্ছ?' লোকেরা বলল, 'হে আবূ হুরায়রা, আপনি কি এ কথা আল্লাহর রাসূল ﷺ-এর কাছে শুনেছেন?' তিনি বললেন, 'না, এটা আবূ হুরায়রার নিজের ঝুলি থেকে।' (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "So the report holds two voices. The Prophet ﷺ says that giving starts with the people who depend on you. The pleas of the wife, the slave and the son are, by Abu Hurayrah's (RA) own answer, his own words. The narration stands here for its subject. Its text does not mention 65:7, and it is not given as the occasion on which the verse came down.",
+            "bn": "তাহলে বর্ণনাটিতে দুটি কণ্ঠ আছে। দান শুরু হবে নির্ভরশীলদের দিয়ে, এ কথা নবী ﷺ-এর। আর স্ত্রী, দাস ও ছেলের আবেদনগুলো, আবূ হুরায়রা (রাঃ)-এর নিজের জবাব অনুযায়ী, তাঁর নিজের কথা। বর্ণনাটি এখানে আনা হয়েছে বিষয়ের মিলের কারণে। এতে ৬৫:৭ আয়াতের উল্লেখ নেই, আর একে আয়াত নাযিলের উপলক্ষ হিসেবেও আনা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Soul Charged Past Its Gift",
+          "bn": "দেওয়ার চেয়ে বেশি চাওয়া নয়"
+        },
+        "p": [
+          {
+            "en": "La yukallifu Allahu nafsan illa ma ataha: Allah does not charge a soul except with what He has given it. At-Tabari keeps the clause close to maintenance. For those whose upkeep binds him through kinship, nobody is charged beyond what Allah gave him: a man of ample means from his ampleness, a man of narrow provision from what he was given, as far as he is able. The poor man is not charged with the rich man's spending. As-Suddi, al-Qurtubi and al-Muyassar say the same in nearly the same words.",
+            "bn": "লা ইউকাল্লিফুল্লাহু নাফসান ইল্লা মা আতাহা: আল্লাহ কাউকে যা দিয়েছেন, তার বেশি ভার তার উপর চাপান না। তাবারী কথাটা খরচের প্রসঙ্গেই রাখেন। আত্মীয়তার কারণে যাদের খরচ কারও উপর বর্তায়, তাদের জন্য তার কাছে আল্লাহর দেওয়ার বেশি কিছু চাওয়া হয় না। সচ্ছল দেবে তার প্রশস্ততা থেকে। যার রিযিক সংকুচিত, সে দেবে যা পেয়েছে তা থেকে, যতটা তার সাধ্যে কুলায়। ধনীর খরচ গরিবের উপর চাপানো হয় না। সুদ্দী, কুরতুবী ও মুয়াসসারও প্রায় একই ভাষায় একই কথা বলেন।"
+          },
+          {
+            "en": "At-Tabari also carries shorter glosses. Sufyan: except what it is able to do. Hushaym: except what He has made obligatory on it. Ibn Zayd takes the clause beyond the household: Allah does not charge a person to give charity when he has nothing to give, nor to pay zakah when he has nothing to pay it from. Ibn Kathir sets beside it the words of 2:286, that Allah charges no soul beyond its capacity.",
+            "bn": "তাবারী আরও কয়েকটি ছোট ব্যাখ্যা আনেন। সুফইয়ান বলেন: যতটুকু সে পারে। হুশাইম বলেন: যতটুকু তিনি তার উপর ফরয করেছেন। ইবন যায়দ কথাটাকে ঘরের বাইরেও নিয়ে যান। যার সদকা করার মতো কিছু নেই, আল্লাহ তাকে সদকার ভার দেন না। যার যাকাত দেওয়ার মতো কিছু নেই, তাকে যাকাতের ভারও দেন না। ইবন কাসীর এর পাশে রাখেন ২:২৮৬ আয়াতের কথা: আল্লাহ কারও উপর তার সাধ্যের বেশি ভার চাপান না।"
+          },
+          {
+            "en": "As-Sa'di finds wisdom and mercy in the line: Allah set each person's duty by his own state and lightened it for whoever is in hardship, in maintenance and in other things. Notice too what the clause measures by. It says ma ataha, what He has given it, echoing atahu, gave him, in the clause before. What is asked of a person is weighed against what was first placed in his hands, and both times the giver is Allah.",
+            "bn": "সা'দী এই বাক্যে আল্লাহর হিকমত ও রহমত দেখেন। তিনি প্রত্যেকের দায়িত্ব রেখেছেন তার অবস্থা অনুযায়ী, আর অভাবীর ভার হালকা করেছেন, খরচের বেলায়ও, অন্য ব্যাপারেও। মাপটা কী দিয়ে হচ্ছে, সেটাও খেয়াল করুন। বাক্যটি বলছে মা আতাহা, তাকে যা দিয়েছেন। আগের অংশেও ছিল আতাহু, তাকে দিয়েছেন। মানুষের কাছে যা চাওয়া হচ্ছে, তা মাপা হচ্ছে তার হাতে আগে যা তুলে দেওয়া হয়েছে তা দিয়ে। আর দুবারই দাতা আল্লাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ease Promised After Hardship",
+          "bn": "কষ্টের পরে স্বস্তির ওয়াদা"
+        },
+        "p": [
+          {
+            "en": "Sa-yaj'alu Allahu ba'da 'usrin yusra: Allah will bring about ease after hardship. Ibn Kathir calls this a promise from Him, a true promise that He does not break. As-Sa'di calls it good news for those in straits, that Allah will remove the severity from them and lift the difficulty. Both set it beside 94:5 and 94:6, where ease is with hardship; here the word is after, and the reflection on those verses takes up both words. Earlier in this surah, 65:4 spoke of ease for whoever fears Allah.",
+            "bn": "সাইয়াজআলুল্লাহু বা'দা উসরিন ইউসরা: আল্লাহ কষ্টের পর স্বস্তি দেবেন। ইবন কাসীর বলেন, এটা আল্লাহর ওয়াদা, সত্য ওয়াদা, তিনি তা ভাঙেন না। সা'দী একে বলেন অভাবীদের জন্য সুসংবাদ: আল্লাহ তাদের উপর থেকে কঠিন অবস্থা সরিয়ে দেবেন, কষ্ট তুলে নেবেন। দুজনেই এর পাশে আনেন ৯৪:৫ ও ৯৪:৬ আয়াত। সেখানে স্বস্তি কষ্টের সঙ্গে, আর এখানে শব্দটা হলো পরে। দুটি শব্দ মিলিয়ে দেখা হয়েছে ওই আয়াত দুটির আলোচনায়। এই সূরাতেই একটু আগে, ৬৫:৪ আয়াতে, যে আল্লাহকে ভয় করে তার জন্য সহজতার কথা এসেছে।"
+          },
+          {
+            "en": "What kind of ease? Al-Baghawi, al-Qurtubi and al-Muyassar speak of plenty after want, as-Sa'di of relief from severity. Ma'arif al-Qur'an keeps a poor husband bound to provide at his own level, and advises his wife to be content for now with what he can give, since ease and difficulty are in Allah's hands and poverty need not last. Citing Ruh al-Ma'ani, it sees here a sign of ease for husbands who do their best to provide what is due and do not make a habit of keeping their wives in want.",
+            "bn": "স্বস্তিটা কেমন? বাগাভী, কুরতুবী ও মুয়াসসার বলেন অভাবের পর সচ্ছলতার কথা। সা'দী বলেন কঠিন অবস্থা থেকে মুক্তির কথা। মাআরিফুল কুরআনের কথায়, গরিব স্বামীকেও তার সাধ্যের মাপে খরচ দিতেই হবে। আর স্ত্রীকে এ তাফসীর পরামর্শ দেয়, স্বামী যতটুকু দিতে পারে আপাতত তাতেই সন্তুষ্ট থাকতে। কারণ সচ্ছলতা ও অভাব আল্লাহর হাতে, আর অভাব চিরকাল থাকবে এমন ভাবার কারণ নেই। রূহুল মাআনীর বরাতে এ তাফসীর আরও বলে, এখানে স্বস্তির ইঙ্গিত আছে সেই স্বামীদের জন্য, যারা ওয়াজিব খরচ দিতে সাধ্যমতো চেষ্টা করে এবং স্ত্রীকে অভাবে রাখাকে অভ্যাস বানায় না।"
+          },
+          {
+            "en": "For someone counting what is left, the order of the verse is itself a comfort. Before it promises ease, it says that no more is asked of him than he was given. So he does not wait for relief under a demand he cannot meet: a little, given from a little, is what the command wants from him. Then comes the promise, and the One who makes it is the One who gave him what he has. When the ease comes, and in what shape, is left to Allah. But the hardship has an after, and it is Allah who says so.",
+            "bn": "যে মানুষ গুনছে হাতে আর কত বাকি, আয়াতের কথাগুলোর ক্রমটাই তার জন্য সান্ত্বনা। স্বস্তির ওয়াদার আগেই আয়াত বলে দেয়, তাকে যা দেওয়া হয়েছে তার বেশি তার কাছে চাওয়া হয় না। তাই সাধ্যের বাইরের কোনো দাবি মাথায় নিয়ে তাকে স্বস্তির অপেক্ষা করতে হয় না। অল্প থেকে অল্প দেওয়া, আদেশ তার কাছে এটুকুই চায়। এরপর আসে ওয়াদা। যিনি ওয়াদা করছেন, তার হাতে যা আছে তা তাঁরই দেওয়া। স্বস্তি কবে আসবে, কোন রূপে আসবে, তা আল্লাহর হাতে। কিন্তু কষ্টের একটা 'পর' আছে, আর সে কথা বলছেন আল্লাহ নিজেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Excuse Nor Taunt",
+          "bn": "অজুহাত নয়, খোঁটাও নয়"
+        },
+        "p": [
+          {
+            "en": "A verse about measure can be bent from either side, so this needs saying plainly. It gives no excuse to a man who withholds what he has and pleads hardship. It gives nobody leave to shame a husband who is poor and pays what he can. The upkeep due to a divorced woman or a child is their right, not a favour. How much is due in a real case is a question for a qualified scholar who hears both sides, and this article gives no ruling for any couple or court today.",
+            "bn": "মাপের কথা বলা আয়াতকে দুদিক থেকেই বাঁকানো যায়। তাই সোজা কথাটা বলে রাখা দরকার। যে নিজের সম্পদ আটকে রেখে অভাবের দোহাই দেয়, এ আয়াত তার জন্য অজুহাত নয়। আবার যে স্বামী গরিব, কিন্তু যতটুকু পারে দেয়, তাকে লজ্জা দেওয়ার অনুমতিও এ আয়াত কাউকে দেয় না। তালাকপ্রাপ্তা নারী বা সন্তানের যে খরচ প্রাপ্য, তা তাদের হক, কারও দয়া নয়। বাস্তবে কার কত প্রাপ্য, সে প্রশ্ন যাবে যোগ্য আলেমের কাছে, যিনি দুই পক্ষের কথা শুনবেন। এই লেখা আজকের কোনো দম্পতি বা আদালতের জন্য কোনো ফয়সালা দিচ্ছে না।"
+          },
+          {
+            "en": "What the verse asks of everyone is an honest account: from what Allah gave you, what have you spent on those who depend on you? If the answer is small because the means are small, the verse has already said that Allah asks no more than He gave. For that person its last word is yusra, ease.",
+            "bn": "আয়াত সবার কাছে একটা সৎ হিসাব চায়: আল্লাহ যা দিয়েছেন, তা থেকে আপনার উপর নির্ভরশীলদের জন্য কতটুকু খরচ করলেন? সামর্থ্য অল্প বলেই যদি উত্তরটা অল্প হয়, আয়াত তো আগেই বলে দিয়েছে, আল্লাহ যা দিয়েছেন তার বেশি চান না। সেই মানুষের জন্য আয়াতের শেষ শব্দটি ইউসরা, স্বস্তি।"
+          }
+        ]
+      }
+    ]
+  },
   "65:8": {
     "sections": [
       {

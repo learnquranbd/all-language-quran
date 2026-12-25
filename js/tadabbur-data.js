@@ -64593,6 +64593,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you have nothing to give, still give a gentle word: an honest excuse, a prayer, or a promise you will keep, while you hope for your Lord's mercy.",
     "lessonBn": "দেওয়ার মতো কিছু না থাকলেও নরম কথাটুকু দিন: সত্যিকারের ওজর, দু'আ, কিংবা এমন ওয়াদা যা আপনি রাখবেন; আর নিজে থাকুন রবের রহমতের আশায়।"
+  },
+  "65:7": {
+    "reflectionEn": "Two people hear the same word: spend. One has room to spare. The other counts what is left before the month is out. The verse does not ask them for the same amount, and it lets neither of them off. The one with plenty gives out of plenty, not as if he were poor. The one with little gives from what Allah has given him, and is not asked for more than that. It comes among rulings on divorce, where a woman and a child still need to eat. Then comes a promise, ease after hardship, from the One who set the measure. When I say I cannot afford what I owe my family, is that the truth, or only the easier thing to say?",
+    "reflectionBn": "দুজন মানুষ একই কথা শুনছে: খরচ করো। একজনের হাতে বাড়তি আছে। আরেকজন মাস শেষ হওয়ার আগেই গুনছে, আর কত বাকি। আয়াত দুজনের কাছে সমান অঙ্ক চায় না, আবার কাউকে ছেড়েও দেয় না। যার অনেক আছে, সে দেবে সেই অনেক থেকেই, গরিব সেজে নয়। যার অল্প আছে, সে দেবে আল্লাহ তাকে যা দিয়েছেন তা থেকে, এর বেশি তার কাছে চাওয়া হয় না। কথাটা এসেছে তালাকের বিধানের মধ্যে, যখন একজন নারী আর একটি শিশুর খাওয়া-পরার প্রয়োজন রয়েই গেছে। তারপর আসে একটি ওয়াদা: কষ্টের পর স্বস্তি। ওয়াদা করছেন তিনিই, যিনি মাপটাও ঠিক করে দিয়েছেন। পরিবারের হক নিয়ে আমি যখন বলি, আমার সামর্থ্য নেই, সেটা কি সত্যি, নাকি কেবল বলা সহজ বলে বলি?",
+    "pointsEn": [
+      "Who depends on me for daily needs, and does what I give them match what I actually have?",
+      "Do I spend freely on myself, and speak of hard times only when someone else's due comes up?",
+      "When money is tight, do I tell those who rely on me the truth, or leave them to guess?",
+      "Have I ever belittled someone for giving little, when it was what they had?",
+      "What has Allah already placed in my hands that could ease my household this week?"
+    ],
+    "pointsBn": [
+      "রোজকার প্রয়োজনে কে কে আমার উপর নির্ভর করে? তাদের যা দিই, তা কি আমার আসল সামর্থ্যের সঙ্গে মেলে?",
+      "নিজের বেলায় কি হাত খুলে খরচ করি, আর অন্যের হক দেওয়ার সময় এলেই টানাটানির কথা তুলি?",
+      "হাতে টাকা কম থাকলে যারা আমার উপর নির্ভর করে তাদের কি সত্যিটা জানাই, নাকি আন্দাজ করার জন্য ছেড়ে দিই?",
+      "কেউ তার সাধ্যমতো অল্প দিয়েছে, আর আমি কি তাকে সে জন্য ছোট করেছি?",
+      "আল্লাহ আমার হাতে আগে থেকেই কী দিয়ে রেখেছেন, যা দিয়ে এ সপ্তাহে ঘরের মানুষের কষ্ট একটু হালকা করা যায়?"
+    ],
+    "lessonEn": "Spend on those who depend on you in line with what Allah has given you: do not plead poverty from plenty, and do not despair when you have little.",
+    "lessonBn": "আল্লাহ আপনাকে যা দিয়েছেন, সেই মাপে আপনার উপর নির্ভরশীলদের জন্য খরচ করুন। প্রাচুর্যে থেকে অভাবের দোহাই দেবেন না, আর হাতে অল্প থাকলে নিরাশ হবেন না।"
   }
 };
 
