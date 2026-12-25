@@ -60073,6 +60073,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Act on what is already clear to you, and keep your face toward Allah: the danger is not stumbling on His road but being left with a road you chose against it.",
     "lessonBn": "যা আপনার কাছে স্পষ্ট হয়ে গেছে, তা মেনে চলুন, আর মুখ রাখুন আল্লাহর দিকে। তাঁর পথে হোঁচট খাওয়া আসল বিপদ নয়, আসল বিপদ তাঁর পথের বিপরীতে নিজের বাছা পথে ছাড়া পেয়ে যাওয়া।"
+  },
+  "4:64": {
+    "reflectionEn": "Every messenger was sent to be obeyed, not only to be admired. And even that obedience happens by Allah's leave, so I cannot boast of it; I can only ask for it. Then the verse turns to people who had done wrong, and it speaks of what was still within their reach. Had they come, had they asked Allah to forgive them, had the Messenger asked for them, they would have found Him turning to them in mercy. The verses just before show them arriving with oaths and good intentions instead. I know that habit. When I have wronged myself, how long do I stand there explaining, when the asking could already have begun, and the finding with it?",
+    "reflectionBn": "প্রত্যেক রাসূল এসেছেন মান্য হওয়ার জন্য, শুধু শ্রদ্ধা পাওয়ার জন্য নয়। আর সেই মানাটুকুও ঘটে আল্লাহর অনুমতিতে। তাই এ নিয়ে গর্ব করার কিছু নেই, শুধু চেয়ে নেওয়ার আছে। এরপর আয়াতটি ফেরে এমন কিছু মানুষের দিকে, যারা অন্যায় করে ফেলেছে। বলে দেয়, তখনও কী তাদের নাগালে ছিল। তারা যদি আসত, আল্লাহর কাছে ক্ষমা চাইত, রাসূলও তাদের জন্য ক্ষমা চাইতেন, তবে তারা আল্লাহকে পেত তওবা কবুলকারী, দয়ালু। অথচ ঠিক আগের আয়াতগুলোতে দেখি, তারা আসে কসম আর ভালো নিয়তের কথা নিয়ে। এই অভ্যাস আমার চেনা। নিজের উপর যুলুম করে ফেলার পর আমি কতক্ষণ দাঁড়িয়ে শুধু ব্যাখ্যা দিই? অথচ চাওয়াটা তখনই শুরু হতে পারত, পাওয়াটাও।",
+    "pointsEn": [
+      "Which teaching of the Prophet ﷺ do I speak of with respect but have not yet begun to follow?",
+      "When did I last ask Allah for the help to obey, instead of relying on my own resolve?",
+      "After my last wrong, what came first: a reason, or a request for forgiveness?",
+      "Whose guidance did I turn down, and could I go back to that same person and say so?",
+      "If I trusted that I would find Allah ready to turn to me, what would I bring to Him tonight?"
+    ],
+    "pointsBn": [
+      "নবীজি ﷺ-এর কোন শিক্ষার কথা আমি শ্রদ্ধা নিয়ে বলি, কিন্তু মানা এখনো শুরু করিনি?",
+      "মানার তাওফীক আল্লাহর কাছে শেষ কবে চেয়েছি, নাকি শুধু নিজের মনের জোরের উপরই ভরসা করে গেছি?",
+      "শেষবার অন্যায় করার পর আমার মুখে আগে কী এসেছিল: একটা কারণ, নাকি ক্ষমা চাওয়া?",
+      "কার ভালো পরামর্শ আমি ফিরিয়ে দিয়েছিলাম? তাঁর কাছেই ফিরে গিয়ে কি সে কথা স্বীকার করতে পারি?",
+      "আল্লাহ আমার দিকে ফিরবেন, এই ভরসা মনে থাকলে আজ রাতে আমি কোন কথাটা তাঁর কাছে নিয়ে যেতাম?"
+    ],
+    "lessonEn": "Ask Allah for the help to obey His Messenger ﷺ, and when you have wronged yourself, come back quickly with a plea for forgiveness and not with an excuse.",
+    "lessonBn": "রাসূল ﷺ-কে মানার তাওফীক আল্লাহর কাছেই চান। আর নিজের উপর যুলুম করে ফেললে দেরি না করে ফিরে আসুন, অজুহাত নিয়ে নয়, ক্ষমা চাওয়া নিয়ে।"
   }
 };
 

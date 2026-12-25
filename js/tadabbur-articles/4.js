@@ -5287,6 +5287,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:64": {
+    "sections": [
+      {
+        "h": {
+          "en": "Every Messenger, Sent to Be Obeyed",
+          "bn": "রাসূল আসেন মান্য হওয়ার জন্যই"
+        },
+        "p": [
+          {
+            "en": "Wa ma arsalna min rasulin illa li-yuta'a: We did not send any messenger except to be obeyed. The verses from 4:60 to 4:63 described people who claimed to believe and still wished to take their disputes elsewhere. This verse answers them with a rule older than their case. Al-Qurtubi says the small word min is added for emphasis, which leaves no messenger outside the sentence, and he explains obeyed as obeyed in what the messenger commands and forbids.",
+            "bn": "ওয়া মা আরসালনা মির রাসূলিন ইল্লা লিইউতাআ: আমি যে রাসূলই পাঠিয়েছি, পাঠিয়েছি এজন্য যে তাঁকে মান্য করা হবে। এর আগে ৪:৬০ থেকে ৪:৬৩ আয়াতে এমন লোকদের কথা এসেছে, যারা ঈমানের দাবি করত, অথচ বিবাদ নিয়ে যেতে চাইত অন্যখানে। এ আয়াত তাদের জবাব দেয় এমন এক নীতি দিয়ে, যা তাদের ঘটনার চেয়ে পুরোনো। কুরতুবী বলেন, ছোট্ট 'মিন' শব্দটি এসেছে জোর দেওয়ার জন্য। ফলে কোনো রাসূলই এ কথার বাইরে থাকেন না। আর মান্য করা মানে, রাসূল যা আদেশ করেন আর যা নিষেধ করেন, তাতে তাঁকে মানা।"
+          },
+          {
+            "en": "At-Tabari hears the sentence spoken to the Prophet ﷺ about himself: We sent no messenger without making obedience to him a duty on those he was sent to, and you, Muhammad, are one of those messengers. He also calls it a rebuke to the hypocrites who had sought judgement from taghut. Whoever leaves the Messenger's judgement for that of taghut, in his paraphrase, has opposed Allah's command and neglected what He made obligatory.",
+            "bn": "তাবারীর ব্যাখ্যায় কথাটি নবীজি ﷺ-কে তাঁর নিজের সম্পর্কেই বলা: আমি যে রাসূলই পাঠিয়েছি, যাদের কাছে পাঠিয়েছি তাদের উপর তাঁর আনুগত্য ফরয করেছি, আর হে মুহাম্মাদ, আপনিও সেই রাসূলদের একজন। তাবারী একে মুনাফিকদের প্রতি তিরস্কারও বলেন, যারা তাগূতের কাছে বিচার চাইতে গিয়েছিল। যে রাসূলের ফয়সালা ছেড়ে তাগূতের ফয়সালা নিতে যায়, তাঁর ভাষ্যে সে আল্লাহর আদেশের বিরোধিতা করল, আর আল্লাহ যা ফরয করেছেন তা নষ্ট করল।"
+          },
+          {
+            "en": "As-Sa'di calls the verse a statement that carries a command inside it, urging people to obey the Messenger ﷺ and yield to him. Then he reasons from it. Allah commanded obedience to the messengers without restriction, so they must be protected in what they convey from Him and in what they command and forbid; otherwise He would not have commanded it so absolutely.",
+            "bn": "সা'দী বলেন, আয়াতটি একটি সংবাদ, কিন্তু তার ভেতরে আছে আদেশ: রাসূল ﷺ-এর আনুগত্য করো, তাঁর সামনে নত হও। এরপর তিনি এখান থেকে যুক্তি টানেন। আল্লাহ রাসূলদের আনুগত্যের আদেশ দিয়েছেন কোনো শর্ত ছাড়াই। তাহলে আল্লাহর পক্ষ থেকে তাঁরা যা পৌঁছান, যা আদেশ ও নিষেধ করেন, তাতে তাঁরা নিশ্চয়ই ভুল থেকে সুরক্ষিত। তা না হলে আল্লাহ এমন শর্তহীন আদেশ দিতেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "By Leave: Command or Decree?",
+          "bn": "বিইযনিল্লাহ: আদেশ, নাকি তাকদীর?"
+        },
+        "p": [
+          {
+            "en": "The obedience comes with a phrase attached: bi-idhni Allah, by Allah's leave. The commentators understand that leave in two ways. The first is command. Al-Baghawi opens with by the command of Allah, because obeying the Messenger became a duty through Allah's command, and he quotes az-Zajjaj: because Allah has given leave for it and commanded it. On this reading people obey a messenger because the One who sent him told them to.",
+            "bn": "এই আনুগত্যের সঙ্গে একটি কথা জুড়ে দেওয়া আছে: বিইযনিল্লাহ, আল্লাহর অনুমতিতে। এই অনুমতিকে তাফসীরকারেরা বুঝেছেন দুইভাবে। প্রথমটি হলো আদেশ। বাগাভী শুরুতেই অর্থ করেন 'আল্লাহর আদেশে', কারণ রাসূলের আনুগত্য ওয়াজিব হয়েছে আল্লাহর আদেশেই। তিনি যাজ্জাজের কথাও আনেন: কারণ আল্লাহ এর অনুমতি দিয়েছেন এবং এর আদেশ করেছেন। এই ব্যাখ্যায় মানুষ রাসূলকে মানে, কারণ যিনি তাঁকে পাঠিয়েছেন তিনিই মানতে বলেছেন।"
+          },
+          {
+            "en": "The second is decree. At-Tabari explains the leave as Allah's determining of it, a decree that went before in His knowledge and will. Al-Baghawi relays this side too: by His knowledge and decree, so that the obedience itself takes place by His leave. Al-Qurtubi says by Allah's knowledge, and adds, as something said, by His enabling. Al-Muyassar keeps both senses in one phrase, by Allah's command and His decree. Ibn Kathir compares 3:152, where he glosses the same word as His command, decree and will.",
+            "bn": "দ্বিতীয়টি হলো তাকদীর। তাবারীর ব্যাখ্যায় এই অনুমতি মানে আল্লাহর নির্ধারণ, তাঁর জ্ঞান ও ইচ্ছায় আগে থেকেই থাকা ফয়সালা। বাগাভী এই দিকটিও উল্লেখ করেন: আল্লাহর জ্ঞান ও ফয়সালায়, অর্থাৎ আনুগত্যটুকু ঘটেই তাঁর অনুমতিতে। কুরতুবী বলেন, আল্লাহর জ্ঞানে। সঙ্গে 'বলা হয়েছে' বলে যোগ করেন, আল্লাহর তাওফীকে। মুয়াসসার একটি বাক্যেই দুই অর্থ রাখে: আল্লাহর আদেশে ও তাঁর ফয়সালায়। ইবন কাসীর তুলনা টানেন ৩:১৫২ আয়াতের সঙ্গে, যেখানে একই শব্দের অর্থ তিনি করেন আল্লাহর আদেশ, তাকদীর ও ইচ্ছা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking for Help to Obey",
+          "bn": "মানার শক্তিটুকুও চেয়ে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws something practical from the phrase. It establishes Allah's decree, he says, and it urges people to seek Allah's help, since a person cannot obey the Messenger unless Allah helps him. So the sentence that lays down a duty also says where the strength for it is found. Whoever finds obedience heavy knows whom to ask, and whoever finds it easy has a reason to thank Allah rather than admire himself.",
+            "bn": "সা'দী এই কথা থেকে একটা কাজের শিক্ষা বের করেন। তিনি বলেন, এতে আল্লাহর তাকদীর সাব্যস্ত হয়, আবার আল্লাহর কাছে সাহায্য চাইতেও উৎসাহ দেওয়া হয়। কারণ আল্লাহ সাহায্য না করলে মানুষের পক্ষে রাসূলকে মানা সম্ভব নয়। তাহলে যে বাক্য দায়িত্ব দেয়, সেই বাক্যই বলে দেয় দায়িত্ব পালনের শক্তি কোথায় মিলবে। মানাটা যাঁর কাছে ভারী লাগে, তিনি জানেন কার কাছে চাইতে হবে। আর যাঁর কাছে সহজ লাগে, তাঁর নিজেকে বাহবা দেওয়ার কিছু নেই, আছে আল্লাহর শোকর করার কারণ।"
+          },
+          {
+            "en": "At-Tabari also hears a hint in the phrase, aimed at the hypocrites of the passage. That they left obedience to Allah and His Messenger, and contentment with his judgement, came from what had already gone before for them: Allah's withholding of His help, and wretchedness overcoming them. Otherwise they would have been among those given leave to accept his judgement and hurry to obey him. The verse's next words still call the wrong their own, done to themselves, and still say what they would have found had they come.",
+            "bn": "তাবারী এই কথায় ওই মুনাফিকদের প্রতি একটা ইঙ্গিতও দেখেন। তারা যে আল্লাহ ও তাঁর রাসূলের আনুগত্য ছেড়েছে, তাঁর ফয়সালায় সন্তুষ্ট হয়নি, তার পেছনে আছে তাদের ব্যাপারে আগেই যা স্থির হয়ে গেছে: আল্লাহ তাঁর সাহায্য তুলে নিয়েছেন, দুর্ভাগ্য তাদের উপর চেপে বসেছে। তা না হলে তারাও সেই লোকদের মধ্যে থাকত, যাদের তাঁর ফয়সালা মেনে নেওয়ার আর তাঁর আনুগত্যে ছুটে আসার অনুমতি মিলেছে। তবু আয়াতের পরের কথাগুলো যুলুমটাকে তাদের নিজেদের কাজই বলে, নিজেদের উপর করা। আর বলে, এলে তারা কী পেত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verb, Two Ways of Coming",
+          "bn": "আসা একই, আসার ধরন আলাদা"
+        },
+        "p": [
+          {
+            "en": "Wa law annahum idh zalamu anfusahum ja'uka: and if, when they wronged themselves, they had come to you. The passage has just used this verb. In 4:62 they come to him too, ja'uka, but they come swearing by Allah that they meant nothing but good conduct and accommodation. In 4:64 the same verb is followed by something else: fa-staghfaru Allah, and asked forgiveness of Allah. What differs is what they say on arriving, an oath or a plea.",
+            "bn": "ওয়া লাও আন্নাহুম ইয যালামূ আনফুসাহুম জাঊকা: নিজেদের উপর যুলুম করার পর তারা যদি আপনার কাছে আসত। একটু আগেই এই ক্রিয়াটি এসেছে। ৪:৬২ আয়াতেও তারা তাঁর কাছে আসে, সেখানেও শব্দটি জাঊকা। কিন্তু আসে আল্লাহর নামে কসম করতে করতে, বলে তারা সদ্ভাব আর সম্প্রীতি ছাড়া কিছুই চায়নি। ৪:৬৪ আয়াতে একই ক্রিয়ার পরে আছে অন্য কথা: ফাসতাগফারুল্লাহ, আর আল্লাহর কাছে ক্ষমা চাইত। তফাত শুধু এসে তারা কী বলে: কসম, নাকি ক্ষমার আবেদন।"
+          },
+          {
+            "en": "The commentators fill in that second coming. At-Tabari has them come repenting and turning back, at the time they did what they did. As-Sa'di has them come acknowledging their sins and humbled by them. Ma'arif al-Qur'an draws the contrast openly, reading the verse as advice in the hypocrites' own best interest: rather than false oaths and interpretations, they would have done better to confess their error and present themselves before him. Ibn Kathir, too, places the coming at the point where the mistake and the disobedience occur.",
+            "bn": "দ্বিতীয় আসাটা কেমন হতো, তাফসীরকারেরা তা খুলে বলেন। তাবারীর বর্ণনায় তারা আসত তওবা করে, আল্লাহর দিকে ফিরে, যখন কাজটা করেছে তখনই। সা'দীর বর্ণনায় তারা আসত গুনাহ স্বীকার করে, তার ভারে নত হয়ে। মাআরিফুল কুরআন তুলনাটা সরাসরি টানে। তার মতে আয়াতটি মুনাফিকদের ভালোর জন্যই এক পরামর্শ: মিথ্যা কসম আর নানা ব্যাখ্যার বদলে ভুল স্বীকার করে তাঁর সামনে হাজির হওয়াই তাদের জন্য ভালো ছিল। ইবন কাসীরও এই আসাকে রাখেন ঠিক সেখানে, যখন ভুল আর নাফরমানি ঘটে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Wrong, and How Wide",
+          "bn": "যুলুমটা কার, পরিধি কতটুকু"
+        },
+        "p": [
+          {
+            "en": "Who are the ones who wronged themselves? At-Tabari says they are the hypocrites he has been describing, who turned away when called to the judgement of Allah and His Messenger, and that their wrong was the great sin they earned by taking their case to taghut. Al-Baghawi too explains the wrong as their going to taghut for judgement. Mujahid, whom at-Tabari also records, ties the words to the two men who took their dispute to Ka'b ibn al-Ashraf, whose case is discussed at 4:65.",
+            "bn": "নিজেদের উপর যুলুম করল কারা? তাবারী বলেন, এরা সেই মুনাফিকেরাই যাদের বর্ণনা তিনি দিয়ে আসছেন। আল্লাহ ও তাঁর রাসূলের ফয়সালার দিকে ডাকা হলে তারা মুখ ফিরিয়ে নিয়েছিল। তাগূতের কাছে বিচার নিয়ে গিয়ে যে বড় গুনাহ তারা কামিয়েছে, সেটাই তাদের যুলুম। বাগাভীও যুলুম বলতে বোঝান তাগূতের কাছে তাদের বিচার চাইতে যাওয়া। তাবারী মুজাহিদের কথাও এনেছেন। তিনি কথাটিকে যুক্ত করেন সেই দুজনের সঙ্গে, যারা কা'ব ইবন আশরাফের কাছে বিবাদ নিয়ে গিয়েছিল। তাদের ঘটনার আলোচনা আছে ৪:৬৫ আয়াতে।"
+          },
+          {
+            "en": "Others read it more widely. Al-Muyassar speaks of those who wronged themselves by committing evil deeds, and names no case. Ibn Kathir says Allah is guiding the disobedient and the sinful here, whenever a mistake or an act of disobedience comes from them. Ma'arif al-Qur'an holds both together: the verse came against the background of a particular incident among the hypocrites, yet its words yield a general rule.",
+            "bn": "অন্যরা কথাটিকে আরও ব্যাপক অর্থে নেন। মুয়াসসার বলে তাদের কথা, যারা মন্দ কাজ করে নিজেদের উপর যুলুম করেছে, কোনো ঘটনার নাম নেয় না। ইবন কাসীর বলেন, আল্লাহ এখানে নাফরমান ও গুনাহগারদের পথ দেখাচ্ছেন, যখনই তাদের থেকে ভুল বা অবাধ্যতা ঘটে। মাআরিফুল কুরআন দুটোকেই ধরে রাখে: আয়াতটি এসেছে মুনাফিকদের একটি বিশেষ ঘটনার প্রেক্ষাপটে, তবে এর শব্দ থেকে একটি সাধারণ নীতি পাওয়া যায়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes people in the lifetime of the Prophet ﷺ whose hearts Allah knew, as 4:63 has just said. It licenses nothing against any living person or community, and it gives no one the right to call another Muslim a hypocrite. Nor does a report about two men and the judge they chose say anything about the people they came from. The word the verse uses is anfusahum, themselves. The first soul it asks me to examine is my own.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবীজি ﷺ-এর জীবদ্দশার এমন কিছু মানুষের কথা বলে, যাদের অন্তরের খবর আল্লাহ জানতেন। ঠিক আগেই ৪:৬৩ আয়াত সে কথা বলেছে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আরেকজন মুসলিমকে মুনাফিক বলার অধিকারও কাউকে দেয় না। দুজন মানুষ আর তাদের বেছে নেওয়া বিচারকের একটি বর্ণনা থেকে তাদের গোষ্ঠী সম্পর্কেও কিছু প্রমাণ হয় না। আয়াতের শব্দটি হলো আনফুসাহুম, নিজেদের উপর। তাই সবার আগে যাকে যাচাই করতে বলা হচ্ছে, সে আমি নিজে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They Ask, and He Asks",
+          "bn": "তাদের চাওয়া, রাসূলেরও চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Two requests follow. Fa-staghfaru Allah: they ask Allah's forgiveness themselves. Wa-staghfara lahumu ar-rasul: and the Messenger asks forgiveness for them. At-Tabari explains the first as asking Allah to pardon them the punishment of their sin by covering it over, and says His Messenger ﷺ would have asked Allah for the same on their behalf. In his gloss both requests go to Allah, and both ask for one thing. The verse names their own asking first, and joins the Messenger's asking to it.",
+            "bn": "এরপর আসে দুটি চাওয়া। ফাসতাগফারুল্লাহ: তারা নিজেরা আল্লাহর কাছে ক্ষমা চাইত। ওয়াসতাগফারা লাহুমুর রাসূল: আর রাসূলও তাদের জন্য ক্ষমা চাইতেন। প্রথমটির ব্যাখ্যায় তাবারী বলেন, তারা আল্লাহর কাছে চাইত যেন তিনি গুনাহ ঢেকে দিয়ে তার শাস্তি মাফ করেন। আর তাঁর রাসূল ﷺ-ও তাদের জন্য আল্লাহর কাছে একই জিনিস চাইতেন। এই ব্যাখ্যায় দুটি আবেদনই যায় আল্লাহর কাছে, দুটিতেই চাওয়া হয় একই বিষয়। আয়াত আগে বলে তাদের নিজেদের চাওয়ার কথা, তারপর তার সঙ্গে জুড়ে দেয় রাসূলের চাওয়া।"
+          },
+          {
+            "en": "Why was his asking part of it? Ma'arif al-Qur'an offers a reason, and introduces it with perhaps. By disregarding his decision they had violated the station of prophethood Allah gave him and caused him pain, so coming to him, and his praying for them, were made conditions for their repentance to be accepted. The wording can be heard beside this. It says they came to you, then does not say you asked; it says the Messenger asked. The title from the verse's opening returns here, though none of the commentators read remarks on it.",
+            "bn": "এর মধ্যে তাঁর চাওয়ার কথা এল কেন? মাআরিফুল কুরআন একটি কারণ বলে, তবে শুরু করে 'সম্ভবত' দিয়ে। তাঁর ফয়সালা অগ্রাহ্য করে তারা আল্লাহর দেওয়া নবুওয়তের মর্যাদা লঙ্ঘন করেছিল, তাঁকে কষ্ট দিয়েছিল। তাই তওবা কবুল হওয়ার জন্য তাঁর কাছে আসা আর তাঁর দোয়া করা শর্ত করা হয়। এর পাশে আয়াতের শব্দগুলোও শোনা যায়। বলা হয়েছে তারা 'আপনার কাছে' আসত, কিন্তু এরপর 'আপনি ক্ষমা চাইতেন' বলা হয়নি, বলা হয়েছে 'রাসূল ক্ষমা চাইতেন'। আয়াতের শুরুর সেই রাসূল শব্দটিই এখানে ফিরে আসে। এ আয়াতের জন্য পড়া কোনো তাফসীরে অবশ্য এ নিয়ে মন্তব্য নেই।"
+          },
+          {
+            "en": "The commentators read here differ on whether this coming belongs only to his lifetime. As-Sa'di says it does, because the context points to it and the Messenger's asking for forgiveness could take place only while he lived, and al-Muyassar writes in your lifetime into its paraphrase; Ma'arif al-Qur'an says that presenting oneself at his resting place in Madinah today falls under the same rule. Reports are also told in this connection. The texts read here give them no grading, so they are not retold. This article records the difference and gives no ruling.",
+            "bn": "এই আসা কি শুধু তাঁর জীবদ্দশার জন্য? এখানে পড়া তাফসীরগুলো এ বিষয়ে একমত নয়। সা'দী বলেন, এটি তাঁর জীবদ্দশার সঙ্গেই নির্দিষ্ট, কারণ আয়াতের প্রসঙ্গ তা-ই বোঝায়, আর রাসূলের ক্ষমা চাওয়া কেবল তাঁর জীবদ্দশাতেই হতে পারে; মুয়াসসারও ভাবার্থে 'আপনার জীবদ্দশায়' কথাটি যোগ করে। মাআরিফুল কুরআন বলে, আজও মদীনায় তাঁর রওযায় হাজির হওয়া একই নীতির মধ্যে পড়ে। এ প্রসঙ্গে কিছু বর্ণনাও বলা হয়ে থাকে। এখানে পড়া কিতাবগুলো সেগুলোর মান জানায়নি, তাই সেগুলো তুলে ধরা হলো না। এ প্রবন্ধ শুধু মতভেদটুকু জানাচ্ছে, কোনো ফয়সালা দিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turned Toward What They Love",
+          "bn": "অপছন্দ থেকে পছন্দের দিকে ফেরা"
+        },
+        "p": [
+          {
+            "en": "La-wajadu Allaha tawwaban rahima: they would have found Allah accepting of repentance, merciful. Al-Qurtubi explains the first word simply: accepting their repentance. At-Tabari unfolds it in a line worth keeping, that Allah would have turned for them from what they dislike to what they love. The second word he explains as mercy in leaving their punishment for the sin they had repented of. So in his reading the turning is not theirs alone.",
+            "bn": "লাওয়াজাদুল্লাহা তাওওয়াবার রাহীমা: তারা আল্লাহকে পেত তওবা কবুলকারী, পরম দয়ালু। কুরতুবী প্রথম শব্দটির সহজ অর্থ করেন: তাদের তওবা কবুলকারী। তাবারী সেটি খুলে বলেন মনে রাখার মতো একটি কথায়: তারা যা অপছন্দ করে তা থেকে তারা যা ভালোবাসে তার দিকে আল্লাহ তাদের জন্য ফিরতেন। আর দ্বিতীয় শব্দটির অর্থ তিনি করেন, যে গুনাহ থেকে তারা তওবা করেছে তার শাস্তি ছেড়ে দিয়ে দয়া করা। তাহলে তাঁর ব্যাখ্যায় ফেরাটা শুধু বান্দার নয়।"
+          },
+          {
+            "en": "As-Sa'di counts several gifts here. Allah would have turned to them by forgiving their wrong, and shown them mercy by accepting the repentance, by enabling them to make it, and by rewarding them for it. If even the ability to repent is His gift, the end of the verse meets its beginning, where obedience was by His leave. He introduces these words as news of Allah's great generosity, calling those who have done evil to admit it, repent and ask forgiveness. What it means to find Allah so is taken up at 4:110.",
+            "bn": "সা'দী এখানে কয়েকটি দান দেখেন। আল্লাহ তাদের যুলুম মাফ করে তাদের দিকে ফিরতেন। আর দয়া করতেন তওবা কবুল করে, তওবার তাওফীক দিয়ে এবং তার সওয়াব দিয়ে। তওবা করতে পারাটাও যদি তাঁরই দান হয়, তাহলে আয়াতের শেষ এসে মেলে তার শুরুর সঙ্গে, যেখানে আনুগত্য ছিল তাঁর অনুমতিতে। আয়াতের এই অংশকে তিনি বলেন আল্লাহর বিরাট দয়া ও উদারতার খবর। যারা মন্দ কাজ করে ফেলেছে, তাদের তিনি ডাকছেন তা স্বীকার করতে, তওবা করতে, ক্ষমা চাইতে। আল্লাহকে এভাবে পাওয়ার অর্থ কী, সে আলোচনা আছে ৪:১১০ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Obey Me, Said Each of Them",
+          "bn": "'আমাকে মানো': নবীদের অভিন্ন ডাক"
+        },
+        "p": [
+          {
+            "en": "The rule that every messenger was sent to be obeyed can be heard in their own voices. In Surah ash-Shu'ara, Nuh, Hud, Salih, Lut and Shu'ayb (AS) each tell their people to fear Allah and obey me (26:108, 26:126, 26:144, 26:163, 26:179), and 'Isa (AS) says it in 3:50 and 43:63. 14:4 opens with the same words as this verse and completes them differently: in the language of his people, to make things clear to them.",
+            "bn": "প্রত্যেক রাসূল মান্য হতেই এসেছেন, এ নীতি তাঁদের নিজেদের মুখেও শোনা যায়। সূরা শুআরায় নূহ, হূদ, সালিহ, লূত ও শুআইব (আঃ) প্রত্যেকে নিজের জাতিকে বলেন, আল্লাহকে ভয় করো আর আমাকে মানো (২৬:১০৮, ২৬:১২৬, ২৬:১৪৪, ২৬:১৬৩, ২৬:১৭৯)। ঈসা (আঃ)-ও একই কথা বলেন ৩:৫০ ও ৪৩:৬৩ আয়াতে। ১৪:৪ আয়াত শুরু হয় এ আয়াতের মতো একই শব্দে, কিন্তু শেষ হয় অন্যভাবে: রাসূল পাঠানো হয়েছে তাঁর জাতির ভাষায়, যেন তিনি তাদের কাছে স্পষ্ট করে বলতে পারেন।"
+          },
+          {
+            "en": "The phrase by Allah's leave is also on their lips. In 14:11 the messengers say they are only human beings like their people, and cannot bring them a proof except by Allah's leave. The Messenger's asking has its echoes too: the Prophet ﷺ is told to ask forgiveness for the believers in 3:159, for those who seek his permission to go in 24:62, and for the women who pledge to him in 60:12. 63:5 shows the refusal: invited to come so that he might ask forgiveness for them, they turned their heads away.",
+            "bn": "আল্লাহর অনুমতির কথাটিও রাসূলদের মুখে আছে। ১৪:১১ আয়াতে তাঁরা বলেন, তাঁরা তো তাঁদের জাতির মতোই মানুষ, আল্লাহর অনুমতি ছাড়া কোনো প্রমাণ আনা তাঁদের কাজ নয়। রাসূলের ক্ষমা চাওয়ার কথাও ফিরে ফিরে আসে। নবীজি ﷺ-কে ক্ষমা চাইতে বলা হয়েছে মুমিনদের জন্য ৩:১৫৯ আয়াতে, যারা যাওয়ার অনুমতি চায় তাদের জন্য ২৪:৬২ আয়াতে, আর যে নারীরা বাইআত করেন তাঁদের জন্য ৬০:১২ আয়াতে। ৬৩:৫ আয়াতে আছে প্রত্যাখ্যানের ছবি: ডাকা হলো, এসো, রাসূল তোমাদের জন্য ক্ষমা চাইবেন, আর তারা মাথা ঘুরিয়ে নিল।"
+          },
+          {
+            "en": "No tafsir read for this verse attaches a sound hadith to it. A general narration, not said about this verse, stands beside its first half. Al-Bukhari records from Abu Hurayrah (RA), number 7137, that the Messenger of Allah ﷺ said: \"Whoever obeys me, obeys Allah, and whoever disobeys me, disobeys Allah, and whoever obeys the ruler I appoint, obeys me, and whoever disobeys him, disobeys me.\" 4:80 says it in the Qur'an's own words: whoever obeys the Messenger has obeyed Allah.",
+            "bn": "এ আয়াতের জন্য পড়া কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। তবে আয়াতের প্রথম অংশের পাশে রাখা যায় একটি সাধারণ হাদীস, যা এ আয়াত প্রসঙ্গে বলা নয়। বুখারী (৭১৩৭) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"যে আমার আনুগত্য করল, সে আল্লাহরই আনুগত্য করল। যে আমার অবাধ্য হলো, সে আল্লাহরই অবাধ্য হলো। যে আমার নিযুক্ত আমীরের আনুগত্য করল, সে আমার আনুগত্য করল। আর যে আমার আমীরের অবাধ্য হলো, সে আমার অবাধ্য হলো।\" ৪:৮০ আয়াতে কথাটি আছে কুরআনের নিজের ভাষায়: যে রাসূলের আনুগত্য করল, সে আল্লাহর আনুগত্য করল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Coming Back Without an Oath",
+          "bn": "কসম নয়, ক্ষমা চেয়ে ফেরা"
+        },
+        "p": [
+          {
+            "en": "For a reader the verse runs in a short sequence: the wrong, the coming, the asking. In 4:62 an explanation fills the space where the asking should be. A sharp message sent in anger, a prayer let slip, money kept back from its owner: I can spend days polishing why I did it. At-Tabari and Ibn Kathir both set the return close to the act. The days spent on reasons could have been spent on asking.",
+            "bn": "পাঠকের জন্য আয়াতের ধাপগুলো ছোট: অন্যায়, আসা, চাওয়া। ৪:৬২ আয়াতে চাওয়ার জায়গাটা দখল করে আছে ব্যাখ্যা। রাগের মাথায় পাঠানো একটা কড়া মেসেজ, ছুটে যাওয়া এক ওয়াক্ত নামায, পাওনাদারের আটকে রাখা টাকা। কেন করলাম, সেই যুক্তি সাজাতেই দিনের পর দিন কেটে যায়। অথচ তাবারী ও ইবন কাসীর দুজনেই ফিরে আসাকে রেখেছেন কাজটার একেবারে কাছে। যুক্তি সাজানোর দিনগুলো ক্ষমা চাওয়াতেই কাটতে পারত।"
+          },
+          {
+            "en": "Obedience can be asked for in the same way. Before a duty I find heavy I can say, in my own words and not as a transmitted du'a: O Allah, I cannot obey Your Messenger ﷺ unless You help me, so help me; and when I wrong myself, bring me back quickly, and let me find You accepting and merciful. Then the questions. Which instruction of his do I respect but not follow? What am I still explaining that I should already be asking forgiveness for?",
+            "bn": "আনুগত্যও একইভাবে চেয়ে নেওয়া যায়। কোনো দায়িত্ব ভারী লাগলে নিজের ভাষায় বলতে পারি, এটি বর্ণিত কোনো দোয়া নয়: হে আল্লাহ, আপনি সাহায্য না করলে আপনার রাসূল ﷺ-কে মানার সাধ্য আমার নেই, তাই সাহায্য করুন। আর নিজের উপর যুলুম করে ফেললে আমাকে তাড়াতাড়ি ফিরিয়ে আনুন, আমি যেন আপনাকে পাই তওবা কবুলকারী ও দয়ালু হিসেবে। তারপর নিজেকে প্রশ্ন। তাঁর কোন নির্দেশকে আমি শ্রদ্ধা করি, কিন্তু মানি না? কোন কাজের ব্যাখ্যা এখনো দিয়ে যাচ্ছি, যার জন্য এতক্ষণে ক্ষমা চাওয়ার কথা ছিল?"
+          }
+        ]
+      }
+    ]
+  },
   "4:65": {
     "sections": [
       {
