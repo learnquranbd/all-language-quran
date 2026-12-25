@@ -61653,6 +61653,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Being tried is not being forgotten; let no hidden loyalty settle inside you against Allah and His Messenger, and leave other people's hearts to the One who is aware of them.",
     "lessonBn": "পরীক্ষায় পড়া মানে আল্লাহ ভুলে গেছেন, তা নয়। আল্লাহ ও তাঁর রসূলের বিপরীতে কোনো গোপন আনুগত্যকে মনে বাসা বাঁধতে দেবেন না, আর অন্যের মনের খবর ছেড়ে দিন তাঁর হাতে, যিনি সব জানেন।"
+  },
+  "8:31": {
+    "reflectionEn": "The verses are recited, and the answer comes back at once: we have heard; if we wished, we could say something like this; it is only old stories. Each part shuts a door. The first says there is nothing left to hear. The second claims a power that was never shown, though the challenge to show it stood open. The third puts a label on the Book so that it need not be answered. The verse speaks of certain men in Makkah; it is not a name to pin on anyone around me. Its mirror is closer. I too can say I know this surah, and stop listening right there. I too can say I could if I wished, about a good deed I have never once begun.",
+    "reflectionBn": "আয়াত তিলাওয়াত হলো, আর জবাবও এল সঙ্গে সঙ্গে: শুনলাম তো; চাইলে আমরাও এমন বলতে পারতাম; এ তো পুরোনো কেচ্ছা। প্রতিটি কথাই একটা করে দরজা বন্ধ করে। প্রথমটি বলে, আর শোনার কিছু নেই। দ্বিতীয়টি এমন ক্ষমতার দাবি করে যা কখনো দেখানো হয়নি, অথচ দেখানোর চ্যালেঞ্জ খোলাই ছিল। তৃতীয়টি কিতাবের গায়ে একটা তকমা লাগিয়ে দেয়, যাতে জবাব দিতে না হয়। আয়াতটি মক্কার কিছু লোকের কথা বলে, আশপাশের কারও গায়ে সেঁটে দেওয়ার নাম এটা নয়। আয়নাটা আরও কাছে। আমিও তো বলি, এ সূরা আমার জানা, আর ঠিক সেখানেই শোনা থামিয়ে দিই। আমিও বলি, চাইলেই পারি, এমন ভালো কাজের বেলায় যা একবারও শুরু করিনি।",
+    "pointsEn": [
+      "Which surah do I recite so easily that I no longer hear what it says to me?",
+      "What good deed do I keep saying I could do if I wished, and when did I last actually try?",
+      "When a reminder reaches me, do I answer what it says, or do I find a label for it and move on?",
+      "Have I ever spoken against something with confidence while knowing, inside, that I had not looked at it honestly?",
+      "What would change today if my answer to a verse were we hear and we obey, instead of I have heard this already?"
+    ],
+    "pointsBn": [
+      "কোন সূরা আমি এত সহজে পড়ে ফেলি যে সেটা আমাকে কী বলছে, তা আর কানে ঢোকে না?",
+      "কোন ভালো কাজের বেলায় আমি বারবার বলি চাইলেই পারি? শেষ কবে সত্যিই চেষ্টা করেছি?",
+      "কোনো উপদেশ কানে এলে আমি কি কথাটার জবাব দিই, নাকি একটা তকমা লাগিয়ে পাশ কাটিয়ে যাই?",
+      "এমন কি কখনো হয়েছে, কোনো কিছুর বিরুদ্ধে জোর গলায় বলেছি, অথচ মনে মনে জানতাম যে সৎভাবে তা খতিয়ে দেখিনি?",
+      "আয়াত শুনে 'এ তো আগেই শুনেছি' না বলে যদি বলতাম 'শুনলাম আর মানলাম', আজ আমার কী বদলাত?"
+    ],
+    "lessonEn": "Do not let I have heard this before end your listening, and do not count as yours a good deed you only say you could do.",
+    "lessonBn": "'এ তো আগেই শুনেছি' বলে শোনা থামিয়ে দেবেন না, আর যে ভালো কাজ শুধু চাইলে পারি বলেই রেখে দিয়েছেন, তাকে নিজের আমল বলে গুনবেন না।"
   }
 };
 

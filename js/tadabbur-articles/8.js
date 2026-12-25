@@ -2455,6 +2455,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Claims in One Reply",
+          "bn": "এক জবাবে তিন দাবি"
+        },
+        "p": [
+          {
+            "en": "Wa-idha tutla 'alayhim ayatuna: and when Our verses are recited to them. The verse before, 8:30, recalled what the chiefs of Makkah planned in secret. Now the surah recalls what was said aloud when the Qur'an was recited. The reply makes three short claims: we have heard; if we wished, we could say the like of this; this is nothing but the legends of the ancients. The first is about their ears, the second about their powers, the third about the Book. None of them answers what the verses had said.",
+            "bn": "ওয়া ইযা তুতলা আলাইহিম আয়াতুনা: আর যখন তাদের সামনে আমার আয়াত তিলাওয়াত করা হয়। আগের আয়াত ৮:৩০ মনে করিয়েছিল, মক্কার নেতারা গোপনে কী পরিকল্পনা করেছিল। এ আয়াত মনে করায়, কুরআন তিলাওয়াত হলে তারা প্রকাশ্যে কী বলত। জবাবটায় ছোট ছোট তিনটি দাবি: শুনলাম তো; চাইলে আমরাও এমন কথা বলতে পারতাম; এ তো আগের লোকদের কেচ্ছা ছাড়া কিছু নয়। প্রথম দাবি তাদের কান নিয়ে, দ্বিতীয়টি তাদের ক্ষমতা নিয়ে, তৃতীয়টি কিতাব নিয়ে। আয়াতে যা বলা হয়েছিল, তার জবাব কোনোটিতেই নেই।"
+          },
+          {
+            "en": "At-Tabari takes Our verses as the verses of Allah's Book, clear to anyone whose breast Allah has opened to understand it. As-Sa'di describes them by what they do: they point to the truth of what the Messenger ﷺ brought. Ibn Kathir opens with the reply and what it shows of Quraysh: their disbelief, their insolence, their rebellion and stubbornness, and a false claim made at the very moment they heard His verses recited to them.",
+            "bn": "তাবারী বলেন, এগুলো আল্লাহর কিতাবের আয়াত, আর বোঝার জন্য আল্লাহ যার বুক খুলে দিয়েছেন তার কাছে একেবারে স্পষ্ট। সা'দী আয়াতের পরিচয় দেন তার কাজ দিয়ে: রসূল ﷺ যা নিয়ে এসেছেন তা যে সত্য, এ আয়াতগুলোই তার প্রমাণ দেয়। ইবন কাসীর শুরু করেন জবাবটা থেকে। তাতে কুরাইশের যা যা ধরা পড়ে, একে একে বলেন: কুফর, ঔদ্ধত্য, অবাধ্যতা আর জেদ। সেই সঙ্গে আছে একটা মিথ্যা দাবি, আর সেটা করা হচ্ছে ঠিক তখন, যখন আল্লাহর আয়াত তাদের কানে আসছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard, but Heard What?",
+          "bn": "শুনলাম তো, কিন্তু কী শুনলাম"
+        },
+        "p": [
+          {
+            "en": "Qad sami'na, we have heard. The sentence does not say what, and the commentators complete it in different ways. The Muyassar has them say: we have heard this before. On that reading nothing in the recitation is new to them. Ibn Jurayj, in at-Tabari, ties the words to one man and one memory: an-Nadr ibn al-Harith said them because of what he had heard from other worshippers on his travels. There, what was heard was something else, and the Qur'an is being filed beside it.",
+            "bn": "কাদ সামি'না, আমরা শুনেছি। কী শুনেছে, বাক্যে তা বলা নেই। তাফসীরকারেরা ফাঁকটা ভরেন ভিন্ন ভিন্নভাবে। মুয়াসসারে কথাটা দাঁড়ায়: এ আমরা আগেই শুনেছি। এভাবে পড়লে তিলাওয়াতের কোনো কিছুই তাদের কাছে নতুন নয়। তাবারীর আনা ইবন জুরাইজের বর্ণনায় কথাটা একজন মানুষের, আর তার পেছনে আছে একটা স্মৃতি। সফরে গিয়ে নাযর ইবনুল হারিস অন্য একদল ইবাদতকারীর মুখে যা শুনেছিল, সে কারণেই কথাটা বলেছিল। তাহলে শোনা জিনিসটা ছিল অন্য কিছু, আর কুরআনকে সে তুলে রাখছে তারই পাশের তাকে।"
+          },
+          {
+            "en": "Either way the word closes the matter. Earlier in this surah, in 8:21, the believers were told not to be like those who say we have heard while they do not hear; the pages on 8:20 and 8:22 follow that warning. The believers' own reply in 2:285 begins with the same verb and goes somewhere else: we hear and we obey. Setting the two side by side is this page's own step. In one mouth hearing ends the conversation; in the other it begins one.",
+            "bn": "যেভাবেই পড়া হোক, শব্দটা আলাপের ইতি টেনে দেয়। এ সূরাতেই একটু আগে, ৮:২১ আয়াতে, মুমিনদের বলা হয়েছে তাদের মতো না হতে, যারা বলে শুনলাম, অথচ শোনে না। ৮:২০ আর ৮:২২ আয়াতের আলোচনায় সেই সতর্কবাণীর কথা আছে। ২:২৮৫ আয়াতে মুমিনদের নিজেদের জবাবও শুরু হয় একই ক্রিয়া দিয়ে, কিন্তু যায় অন্য দিকে: শুনলাম আর মানলাম। আয়াত দুটিকে পাশাপাশি রাখার কাজটা এ লেখার নিজের। এক মুখে শোনা মানে কথা শেষ, আরেক মুখে শোনা মানে কথা শুরু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Traveller Had Seen",
+          "bn": "মুসাফির সফরে যা দেখেছিল"
+        },
+        "p": [
+          {
+            "en": "The verb is plural, they said, and at-Tabari's paraphrase keeps it plural. The reports name one man, an-Nadr ibn al-Harith. Al-Qurtubi and al-Baghawi name him outright; Ibn Kathir does so under the words it was said, tracing the name to Sa'id ibn Jubayr, as-Suddi, Ibn Jurayj and others. Both are kept here, the plural and the name. Sa'id's report also tells of the man's end at Badr, which belongs to the page on 8:32.",
+            "bn": "ক্রিয়াটি বহুবচন, তারা বলে, আর তাবারীর ব্যাখ্যাতেও বহুবচনই থাকে। বর্ণনাগুলো অবশ্য একজনের নাম নেয়: নাযর ইবনুল হারিস। কুরতুবী ও বাগাভী নামটা বলেন সরাসরি। ইবন কাসীর বলেন 'বলা হয়েছে' কথাটি জুড়ে, আর নামের সূত্র হিসেবে আনেন সাঈদ ইবন জুবায়র, সুদ্দী, ইবন জুরাইজ ও আরও কয়েকজনকে। এখানে দুটোই রাখা হলো, বহুবচনও, নামটাও। সাঈদের বর্ণনায় বদরে লোকটির পরিণতির কথাও আছে, তবে সে আলোচনার জায়গা ৮:৩২।"
+          },
+          {
+            "en": "The reports differ over what he was comparing the Qur'an with. Ibn Jurayj has him trading in Persia and passing by a people called al-'Ibad, who were reading the Injil, bowing and prostrating; back in Makkah he found Muhammad ﷺ receiving revelation, bowing and prostrating. As-Suddi has him visiting al-Hira and hearing the rhymed speech of its people, and says that this rhymed speech is what he meant by the legends of the ancients. In the first report the likeness is in the worship, in the second it is in the sound.",
+            "bn": "কুরআনকে সে কিসের সঙ্গে মেলাচ্ছিল, তা নিয়ে বর্ণনাগুলো এক নয়। ইবন জুরাইজ বলেন, ব্যবসার কাজে সে পারস্যে যাতায়াত করত, আর আল-ইবাদ নামের একদল লোকের পাশ দিয়ে যেত। তারা ইনজিল পড়ত, রুকু করত, সিজদা করত। মক্কায় ফিরে সে দেখল, মুহাম্মাদ ﷺ-এর উপর ওহি নাযিল হয়েছে, আর তিনিও রুকু ও সিজদা করছেন। সুদ্দী বলেন, সে হীরায় যাতায়াত করত আর সেখানকার লোকদের ছন্দে বাঁধা কথা শুনত। আগের লোকদের কেচ্ছা বলতে সে ওই ছন্দোবদ্ধ কথাই বুঝিয়েছিল। এক বর্ণনায় মিলটা ইবাদতের, আরেক বর্ণনায় ধ্বনির।"
+          },
+          {
+            "en": "Others compare the stories. Al-Baghawi has him hear the tales of Rustam and Isfandiyar in Persia and al-Hira, and pass by Jews and Christians at the Torah and the Injil. Al-Qurtubi has him buy, at al-Hira, the tales of Kalila wa Dimna and of Kisra and Qaysar; when the Prophet ﷺ told of those who had gone before, he made his boast. The pages on 6:25, 16:24 and 31:7 say more of that storytelling. In each report a likeness on the surface is taken for the thing itself.",
+            "bn": "অন্যরা মিলটা দেখান কাহিনিতে। বাগাভীর বর্ণনায় সে পারস্য আর হীরায় গিয়ে রুস্তম ও ইসফানদিয়ারের গল্প শুনত, আর তাওরাত ও ইনজিল পাঠরত ইহুদি ও খ্রিস্টানদের পাশ দিয়ে যেত। কুরতুবীর বর্ণনায় সে হীরায় গিয়ে কিনে আনে কালীলা ওয়া দিমনার কাহিনি, সঙ্গে কিসরা ও কায়সারের কাহিনি। তারপর নবী ﷺ যখন আগের লোকদের খবর শোনালেন, সে বড়াইটা করে বসল। তার গল্প শোনানোর আরও কথা আছে ৬:২৫, ১৬:২৪ আর ৩১:৭ আয়াতের আলোচনায়। প্রতিটি বর্ণনাতেই উপরের মিলটুকুকে আসল জিনিস বলে ধরে নেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Did They Believe Their Boast?",
+          "bn": "বড়াইটা কি তারা নিজেরা বিশ্বাস করত"
+        },
+        "p": [
+          {
+            "en": "Did the speakers think they could do it? Here the commentators part. At-Tabari's answer is no. They said it out of ignorance and in stubborn resistance to the truth, while they knew that they were lying in saying it. Al-Qurtubi's first comment is as blunt: this was insolence and a lie. On this reading the boast was never a judgement about the Qur'an. It was a thing said to avoid having to judge at all.",
+            "bn": "তারা কি সত্যিই ভাবত যে পারবে? এখানে তাফসীরকারেরা একমত নন। তাবারীর জবাব, না। তাঁর ব্যাখ্যায় কথাটা এসেছে অজ্ঞতা থেকে, আর সত্যের বিরুদ্ধে জেদ থেকে। তারা যে মিথ্যা বলছে, তা তারা জানত। কুরতুবীর প্রথম মন্তব্যও সোজাসাপ্টা: এ ছিল ধৃষ্টতা আর মিথ্যা। এভাবে পড়লে বড়াইটা কুরআন সম্পর্কে কোনো বিচারই ছিল না। বিচার করতে বসার দায় এড়াতেই কথাটা বলা।"
+          },
+          {
+            "en": "Al-Qurtubi then records another view, introduced with it was said. They imagined that they could bring its like, as the magicians of Musa (AS) had imagined. Then they attempted it, were unable, and said out of stubbornness: this is nothing but the legends of the ancients. On this telling the verse holds two moments, a confidence that was real and a label reached for once the confidence had failed.",
+            "bn": "কুরতুবী এরপর 'বলা হয়েছে' দিয়ে আরেকটি মত আনেন। তারা সত্যিই ধারণা করেছিল, এর মতো কিছু আনতে পারবে, যেমন ধারণা করেছিল মূসা (আঃ)-এর সময়ের জাদুকররা। তারপর চেষ্টা করল, পারল না, আর জেদের বশে বলল: এ তো আগের লোকদের কেচ্ছা ছাড়া কিছু নয়। এ বিবরণে আয়াতের ভেতরে দুটি মুহূর্ত ধরা আছে। প্রথমে সত্যিকারের আত্মবিশ্বাস, তারপর সেটা ভেঙে গেলে হাতের কাছে পাওয়া একটা তকমা।"
+          },
+          {
+            "en": "Ibn Kathir's wording can be heard between the two. It was speech and not action, he says, by which they deluded themselves and those who followed them in their falsehood. Someone who deludes himself with his own sentence is neither simply lying nor simply sincere. Taken together, the commentaries read here do not settle the question, and this page takes no side. Those who speak of the outcome, whichever reading they give, report the same one: nothing like the Qur'an was brought.",
+            "bn": "ইবন কাসীরের কথাটা এ দুইয়ের মাঝামাঝি শোনায়। তিনি বলেন, এ ছিল মুখের কথা, কাজ নয়। এ কথা দিয়ে তারা নিজেদের ধোঁকা দিত, আর ধোঁকা দিত তাদের, যারা তাদের বাতিলের পেছনে চলত। নিজের কথায় যে নিজেই ভোলে, তাকে শুধু মিথ্যাবাদীও বলা যায় না, শুধু সরলও বলা যায় না। এখানে দেখা তাফসীরগুলো মিলিয়ে প্রশ্নটার মীমাংসা হয় না, এ লেখাও কোনো পক্ষ নিচ্ছে না। তবে ফল কী হয়েছিল তা যাঁরা বলেছেন, তাঁদের পাঠ যা-ই হোক, খবর একটাই: কুরআনের মতো কিছু কেউ আনেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If We Wished, They Said",
+          "bn": "চাইলে পারতাম, বলল তারা"
+        },
+        "p": [
+          {
+            "en": "Law nasha'u, if we wished. The claim hangs on that clause, because it turns a missing attempt into a choice: we could, we have only not wanted to. Ma'arif al-Qur'an relates that some of the Companions put the plain question to an-Nadr: if you can say something like this, why do you not say it? It names no source for the exchange, so it stands here only as Ma'arif's report.",
+            "bn": "লাও নাশাউ, আমরা যদি চাইতাম। পুরো দাবিটা ঝুলে আছে এ কথাটুকুর উপর। চেষ্টা যে করা হয়নি, সেটাকেই এ কথা বানিয়ে দেয় নিজের ইচ্ছা: পারি তো, শুধু চাইনি। মাআরিফুল কুরআন জানায়, কয়েকজন সাহাবী নাযরকে সোজা প্রশ্নটাই করেছিলেন: এমন কিছু যদি বলতেই পারো, তবে বলছ না কেন? এ কথোপকথনের কোনো সূত্র সেখানে দেওয়া নেই। তাই এখানে তা কেবল মাআরিফের বর্ণনা হিসেবেই থাকল।"
+          },
+          {
+            "en": "Ibn Kathir notes that they had been challenged more than once to bring a surah like it and found no way to do so. As-Sa'di recalls the terms, close to the wording of 10:38: a surah like it, with whomever they could call on besides Allah. They were not able, and their inability became plain, so the saying was a mere claim that reality had belied. The challenge itself is followed on the pages for 2:23, 2:24 and 17:88.",
+            "bn": "ইবন কাসীর মনে করিয়ে দেন, এর মতো একটি সূরা আনতে তাদের একাধিকবার চ্যালেঞ্জ দেওয়া হয়েছিল, আর তারা কোনো পথ খুঁজে পায়নি। সা'দী শর্তগুলোও বলেন, ১০:৩৮ আয়াতের ভাষার কাছাকাছি: এর মতো একটি সূরা আনো, আর আল্লাহ ছাড়া যাকে পারো ডেকে নাও। তারা পারেনি, তাদের অক্ষমতা প্রকাশ হয়ে গেছে। তাই কথাটা নিছক দাবি, বাস্তবই যাকে মিথ্যা প্রমাণ করেছে। চ্যালেঞ্জটার বিস্তারিত আলোচনা আছে ২:২৩, ২:২৪ আর ১৭:৮৮ আয়াতের লেখায়।"
+          },
+          {
+            "en": "The comparison with the magicians, in the view al-Qurtubi relays, holds a contrast he does not draw out; it is this page's own remark. In 26:44 they threw their ropes and staffs and swore that they would win. On that view both groups were sure of themselves, both tried, and neither could do it. What came next is where they differ. The Makkans, out of stubbornness, reached for a label. The magicians, when they saw the answer, fell in prostration (26:46) and said: we have believed in the Lord of the worlds (26:47).",
+            "bn": "জাদুকরদের সঙ্গে তুলনাটা কুরতুবীর আনা দ্বিতীয় মতের। তাতে একটা পার্থক্য লুকিয়ে আছে, যা তিনি খুলে বলেননি। কথাটা এ লেখার নিজের। ২৬:৪৪ আয়াতে জাদুকররা রশি আর লাঠি ছুড়ে কসম করে বলেছিল, জিতবে তারাই। ওই মত ধরলে দুই দলই নিজেদের নিয়ে নিশ্চিত ছিল, দুই দলই চেষ্টা করেছিল, আর কোনো দলই পারেনি। তফাতটা এর পরে। মক্কার লোকেরা জেদের বশে হাতে তুলে নিল একটা তকমা। আর জাদুকররা জবাব চোখে দেখে সিজদায় লুটিয়ে পড়ল (২৬:৪৬), বলল: আমরা ঈমান আনলাম সারা জাহানের রবের উপর (২৬:৪৭)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word Made of Lines",
+          "bn": "যে শব্দের ভেতরে লেখার সারি"
+        },
+        "p": [
+          {
+            "en": "The last claim is a label, asatir al-awwalin. At-Tabari explains the word as a plural of a plural: satr, a line, gives astur, and astur gives asatir. Some scholars of Arabic, he adds, took its singular to be ustura. Ibn Kathir gives ustura too, and al-Baghawi explains it as something written, from satartu, I wrote. The Muyassar goes straight to the verdict: the lies of the ancients. The page on 6:25 follows the phrase across the Qur'an, and 68:15 has it in a single man's mouth.",
+            "bn": "শেষ দাবিটা একটা তকমা, আসাতীরুল আওয়ালীন। তাবারীর মতে আসাতীর হলো বহুবচনেরও বহুবচন: সাতর মানে লেখার সারি, তা থেকে আসতুর, আর আসতুর থেকে আসাতীর। তিনি জানান, আরবি ভাষার কোনো কোনো পণ্ডিত এর একবচন ধরেন উসতূরা। ইবন কাসীরও উসতূরা বলেন। বাগাভী বুঝিয়ে দেন, উসতূরা মানে লিখে রাখা জিনিস, সাতারতু থেকে, অর্থাৎ আমি লিখেছি। মুয়াসসার সরাসরি রায়ে চলে যায়: আগের লোকদের মিথ্যা কথা। কুরআনজুড়ে কথাটা কোথায় কোথায় আছে, ৬:২৫ আয়াতের লেখায় তার আলোচনা আছে। আর ৬৮:১৫ আয়াতে কথাটা একজন মাত্র মানুষের মুখে।"
+          },
+          {
+            "en": "Inside the label sits a charge about origin. The idolaters meant, at-Tabari says, that this Qur'an is only what earlier people wrote down of the news of nations, as though it had been taken from the children of Adam and Allah had not revealed it. Ibn Kathir words the charge more sharply: that the Prophet ﷺ had drawn it from their books, learning from them and reciting it to the people. This charge, Ibn Kathir says, is the pure lie.",
+            "bn": "তকমাটার ভেতরে আছে উৎস নিয়ে একটা অভিযোগ। তাবারী বলেন, মুশরিকরা বোঝাতে চেয়েছিল, এ কুরআন আগের লোকদের লিখে রাখা নানা জাতির খবর মাত্র। যেন এটা আদমসন্তানের কাছ থেকে নেওয়া, আল্লাহ ওহি করে পাঠাননি। ইবন কাসীরের ভাষায় অভিযোগটা আরও ধারালো: নবী ﷺ নাকি তাদের কিতাব থেকে নিয়েছেন, সেখান থেকে শেখেন আর মানুষকে পড়ে শোনান। ইবন কাসীরের মন্তব্য, এ অভিযোগ একেবারে নির্জলা মিথ্যা।"
+          },
+          {
+            "en": "For the answer Ibn Kathir turns to 25:5 and 25:6, which say in short: they say, legends of the ancients that he has had written down; say, He sent it down who knows the secret in the heavens and the earth; He is ever Forgiving, Merciful. Why should a reply to slander end on forgiveness? It is for whoever repents and turns to Him, Ibn Kathir explains; Allah accepts that from him and pardons him. On his reading the door was open even to people who had said this.",
+            "bn": "জবাবের জন্য ইবন কাসীর যান ২৫:৫ আর ২৫:৬ আয়াতে। সংক্ষেপে সেখানে আছে: তারা বলে, আগের লোকদের কেচ্ছা, যা সে লিখিয়ে নিয়েছে। বলে দিন, এটা নাযিল করেছেন তিনি, যিনি আসমান ও জমিনের গোপন কথা জানেন। তিনি বড় ক্ষমাশীল, পরম দয়ালু। অপবাদের জবাব ক্ষমার কথায় গিয়ে শেষ হয় কেন? ইবন কাসীর বুঝিয়ে দেন, এ ক্ষমা তার জন্য, যে তওবা করে তাঁর দিকে ফেরে। আল্লাহ তার তওবা কবুল করেন, তাকে মাফ করে দেন। তাঁর ব্যাখ্যা ধরলে, যারা এমন কথা বলেছিল, দরজাটা তাদের জন্যও খোলা ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Had Gone Out to Learn",
+          "bn": "শিখতে বেরিয়েছিল আসলে কে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di answers the charge from what was known of the Prophet ﷺ: he was unlettered, neither reading nor writing, and had not travelled to study the ancients' reports. His clause can mean that the speaker himself knew this, or simply that it was known; the argument holds either way. Yet he brought this majestic Book, which falsehood does not approach from before it or behind it, a revelation from the Wise, the Praiseworthy: the words of 41:42. No commentary read here cites 29:48; setting it here is this page's own step. It tells him: you did not recite any scripture before this, nor write any with your right hand.",
+            "bn": "সা'দী অভিযোগের জবাব দেন নবী ﷺ সম্পর্কে জানা একটি কথা দিয়ে। তিনি উম্মী, পড়তেও জানতেন না, লিখতেও না। আগের লোকদের খবর শিখতে তিনি কোথাও সফরেও যাননি। সা'দীর বাক্যটি দুভাবে পড়া যায়: বক্তা নিজেই তা জানত, অথবা শুধু এটুকু যে কথাটা জানা ছিল। যেভাবেই পড়া হোক, যুক্তিটা টেকে। অথচ তিনি নিয়ে এলেন এ মহান কিতাব, সামনে বা পেছনে কোনো দিক থেকেই যার কাছে বাতিল আসতে পারে না, যা প্রজ্ঞাময় ও প্রশংসিত সত্তার নাযিল করা। শেষের কথাগুলো ৪১:৪২ আয়াতের। এখানে দেখা কোনো তাফসীর ২৯:৪৮ আয়াত আনেনি, এখানে তা রাখার কাজটা এ লেখার নিজের। সেখানে তাঁকে বলা হয়েছে: এর আগে আপনি কোনো কিতাব পড়েননি, নিজের ডান হাতে কোনো কিতাব লেখেনওনি।"
+          },
+          {
+            "en": "One contrast lies on the surface of these reports, though no commentary read here draws it, so it is marked as this page's own. The charge was that the Qur'an had been gathered from other people's books. In the reports, the one who had travelled, listened to the tales and, in al-Qurtubi's account, paid for them was the man who made the charge. The history he laid at the Messenger's ﷺ door was his own.",
+            "bn": "বর্ণনাগুলো পাশাপাশি রাখলে একটা বৈপরীত্য চোখে পড়ে। এখানে দেখা কোনো তাফসীর কথাটা বলেনি, তাই এ লেখার নিজের মন্তব্য হিসেবেই তা বলা হচ্ছে। অভিযোগ ছিল, কুরআন অন্যদের বইপত্র থেকে জোগাড় করা। অথচ বর্ণনাগুলোতে যে লোক সফরে গেছে, গল্প শুনেছে, এমনকি কুরতুবীর বিবরণে দাম দিয়ে তা কিনেছে, অভিযোগটা তারই মুখে। নিজের ইতিহাসটাই সে চাপিয়ে দিয়েছিল রসূল ﷺ-এর উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Knowing It Ends the Listening",
+          "bn": "জানি বলেই যেখানে শোনা থামে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes certain men of Makkah in the time of the Prophet ﷺ and what they said when the Qur'an was recited to them. It licenses nothing against any living person or community: not against those who do not believe today, not against anyone with an honest question, and not against the peoples whose tales or worship the reports mention. None of the commentaries read here ties the verse to a hadith from the well-known collections, so none is quoted.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ আয়াত নবী ﷺ-এর সময়ের মক্কার কিছু লোকের কথা বলে, আর কুরআন তিলাওয়াত হলে তারা কী বলেছিল, সে কথা। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে আয়াতটি কোনো কিছুরই অনুমতি দেয় না। আজ যারা ঈমান আনেনি তাদের বিরুদ্ধে নয়, যার মনে সৎ প্রশ্ন আছে তার বিরুদ্ধেও নয়। বর্ণনাগুলোতে যেসব জাতির গল্প বা ইবাদতের কথা এসেছে, তাদের বিরুদ্ধেও নয়। এখানে দেখা কোনো তাফসীর পরিচিত হাদীসগ্রন্থের কোনো হাদীসকে এ আয়াতের সঙ্গে যুক্ত করেনি, তাই কোনো হাদীস উদ্ধৃত হলো না।"
+          },
+          {
+            "en": "What is left for a reader is the posture. We have heard can be said by someone who loves the Qur'an: I know this surah, I know this story, I have sat through this sermon before. The words may be true and still be the point where listening stops. The men in the verse had heard, by their own account. What they did not take was the next step, letting the verses speak to them.",
+            "bn": "পাঠকের জন্য থেকে যায় ভঙ্গিটা। শুনেছি তো, এ কথা এমন মানুষও বলতে পারেন, যিনি কুরআন ভালোবাসেন: এ সূরা আমার জানা, এ কাহিনি আমার জানা, এ ওয়াজ আগেও শুনেছি। কথাগুলো সত্য হতে পারে, তবু ঠিক সেখানেই হয়তো শোনা থেমে যায়। আয়াতের লোকেরা নিজেরাই বলেছে, তারা শুনেছে। পরের ধাপটুকু তারা আর নেয়নি: আয়াতকে নিজের সঙ্গে কথা বলতে দেওয়া।"
+          },
+          {
+            "en": "The second claim has its mirror too. How much of what I could do, if I wished, have I ever tried? The prayer I could get up for, the habit I could drop, the surah I could learn: if I wished keeps my opinion of myself safe and leaves the deed undone. A small test is open to anyone tonight. Take a few verses long known by heart and recite them slowly, as if hearing them for the first time.",
+            "bn": "দ্বিতীয় দাবিটাও একটা আয়না। চাইলেই পারি বলে যা যা ভাবি, তার কতটুকু আমি কখনো চেষ্টা করে দেখেছি? যে নামাজের জন্য উঠতে পারতাম, যে অভ্যাস ছাড়তে পারতাম, যে সূরা শিখতে পারতাম। চাইলেই পারতাম, এ কথায় নিজের সম্পর্কে ধারণাটা অক্ষত থাকে, কাজটা পড়ে থাকে। ছোট একটা পরীক্ষা আজ রাতেই করা যায়। বহুদিনের মুখস্থ কয়েকটি আয়াত নিন, ধীরে ধীরে পড়ুন, যেন এই প্রথম শুনছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "8:32": {
     "sections": [
       {
