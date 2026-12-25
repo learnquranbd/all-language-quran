@@ -61473,6 +61473,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask others to pray for you, but do not leave your Lord to them: turn to Him yourself, and mean the promise you make while the trouble is still there.",
     "lessonBn": "অন্যের কাছে দোয়া চান, তবে রবের কাছে চাওয়ার কাজটা শুধু তাদের উপর ছেড়ে দেবেন না। নিজেও তাঁর দিকে ফিরুন, আর বিপদের মধ্যে যে ওয়াদা করেন, তা মন থেকে করুন।"
+  },
+  "7:146": {
+    "reflectionEn": "Nothing is hidden from the people in this verse. They see every sign, they see the right road, and they see the wrong one; then they make the wrong one their own. What has gone missing is the understanding that would let a sign reach them, and the verse says why: they were proud in the land without any right to be, they denied the signs, and they paid them no heed. It names no one, so I cannot hand it to anybody else. I ask instead what pride has cost me without my noticing. A correction I brushed aside because of who brought it. A question I never asked, because asking would show that I did not know. How much did I look at today, and not see?",
+    "reflectionBn": "এ আয়াতের মানুষগুলোর চোখের আড়ালে কিছুই নেই। প্রতিটি নিদর্শন তারা দেখে, সঠিক পথ দেখে, ভুল পথও দেখে। তারপর ভুলটাকেই নিজের পথ বানিয়ে নেয়। হারিয়ে গেছে শুধু সেই বুঝ, যা থাকলে নিদর্শন অন্তরে পৌঁছাত। কেন হারাল, আয়াত নিজেই বলে দেয়। যমীনে তারা অহংকার করেছে, যার কোনো হক তাদের ছিল না। নিদর্শনকে মিথ্যা বলেছে, আর সেদিকে খেয়ালই করেনি। আয়াতে কারও নাম নেই, তাই এটা অন্য কারও হাতে তুলে দেওয়ার উপায় আমার নেই। বরং নিজেকে জিজ্ঞেস করি, অহংকার চুপচাপ আমার কাছ থেকে কী কেড়ে নিয়েছে? হয়তো কারও ধরিয়ে দেওয়া একটা ভুল, যা কানে তুলিনি শুধু কে বলেছে তা দেখে। হয়তো এমন একটা প্রশ্ন, যা করলে ধরা পড়ে যেত যে আমি জানি না। আজ কত কিছুর দিকে তাকালাম, অথচ দেখলাম না?",
+    "pointsEn": [
+      "When did I last refuse something true because of the person who said it?",
+      "Which right road can I see clearly this month, and what do I tell myself for not taking it?",
+      "What did I once find ugly that has slowly begun to look fine to me?",
+      "What am I embarrassed not to know, and whom could I ask this week?",
+      "When I open the Qur'an, am I looking for what it says to me, or for something to say to others?"
+    ],
+    "pointsBn": [
+      "শেষ কবে একটা সত্য কথা ফিরিয়ে দিয়েছি শুধু কে বলেছে তা দেখে?",
+      "এ মাসে কোন সঠিক পথটা আমি পরিষ্কার দেখতে পাচ্ছি, আর সে পথে না হাঁটার জন্য নিজেকে কী বুঝ দিচ্ছি?",
+      "কোন জিনিসটা একসময় আমার কুৎসিত লাগত, অথচ এখন আস্তে আস্তে ভালোই লাগতে শুরু করেছে?",
+      "কোন বিষয়টা না জানা নিয়ে আমি লজ্জা পাই, আর এ সপ্তাহে কাকে তা জিজ্ঞেস করতে পারি?",
+      "কুরআন খুলে আমি কি খুঁজি সে আমাকে কী বলছে, নাকি খুঁজি অন্যকে শোনানোর মতো কিছু?"
+    ],
+    "lessonEn": "Come to Allah's signs ready to be corrected and taught; pride can leave a person looking straight at the truth and gaining nothing from it.",
+    "lessonBn": "আল্লাহর নিদর্শনের কাছে আসুন ভুল শোধরাতে আর শিখতে রাজি হয়ে। অহংকার থাকলে মানুষ সত্যের দিকে সোজা তাকিয়েও তা থেকে কিছুই পায় না।"
   }
 };
 

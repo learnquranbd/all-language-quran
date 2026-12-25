@@ -13315,6 +13315,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:146": {
+    "sections": [
+      {
+        "h": {
+          "en": "Spoken Between Tablets and Calf",
+          "bn": "ফলক আর বাছুরের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Sa-asrifu 'an ayatiya: I will turn away from My signs. The verse opens with a warning in the first person, and the people it warns are known only by a habit: they are arrogant in the land without right. It stands between the tablets of 7:145 and the calf of 7:148 (the reflection on 7:145 shows what that place means). Most of the rest describes what such people do with a sign, with a right road and with a wrong one.",
+            "bn": "সাআসরিফু আন আয়াতিয়া: আমি আমার নিদর্শন থেকে ফিরিয়ে দেব। আয়াত শুরু হয় সতর্কবাণী দিয়ে, আর কথা বলছেন আল্লাহ নিজে। যাদের সতর্ক করা হচ্ছে, তাদের পরিচয় শুধু একটা স্বভাব: তারা যমীনে অন্যায়ভাবে অহংকার করে। আয়াতটি এসেছে ৭:১৪৫ আয়াতের ফলক আর ৭:১৪৮ আয়াতের বাছুরের মাঝখানে। এই জায়গার মানে কী, তা ৭:১৪৫ আয়াতের আলোচনায় আছে। বাকি কথার বেশির ভাগ জুড়ে আছে এমন মানুষের আচরণ: নিদর্শন দেখে তারা কী করে, সঠিক পথ দেখে কী করে, আর ভুল পথ দেখে কী করে।"
+          },
+          {
+            "en": "One phrase keeps returning in that description. In yaraw, if they see, comes three times: every sign, the way of right guidance, the way of error. These people, then, are not short of things to look at. That observation is this article's, but it leads to the commentators' question. If the signs and both roads are in view, what exactly has been taken away? They differ over the answer, and then over whom the warning was first meant for.",
+            "bn": "এ বর্ণনায় একটা কথা বারবার ফিরে আসে। ইন ইয়ারাও, তারা যদি দেখে, এসেছে তিনবার: প্রতিটি নিদর্শন, সঠিক পথ, ভ্রান্তির পথ। দেখার জিনিসের তাহলে কোনো অভাব এদের নেই। কথাটা এই লেখার নিজের পর্যবেক্ষণ। তবে তাফসীরকারেরা যে প্রশ্ন নিয়ে কাজ করেছেন, তা এখান থেকেই ওঠে। নিদর্শন আর দুই পথ যদি চোখের সামনেই থাকে, তাহলে কেড়ে নেওয়া হলো ঠিক কী? জবাবে তাঁরা একমত নন। সতর্কবাণীটি প্রথমে কাদের জন্য ছিল, তা নিয়েও নন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Exactly Is Withheld",
+          "bn": "ঠিক কী আটকে দেওয়া হয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari begins by saying the commentators differ. For some, what is taken is understanding of the Book, and he gives this from Sufyan ibn 'Uyayna: \"I strip from them the understanding of the Qur'an and turn them away from My signs\" (our translation). Al-Qurtubi has almost the same from Qatada and says that Ibn 'Uyayna said it too. On this view the page may be open and the words recited well, and the reader still leaves without what they carry.",
+            "bn": "তাবারী শুরুতেই জানান, তাফসীরকারেরা এখানে একমত নন। একদলের মতে, কেড়ে নেওয়া হয় কিতাবের বুঝ। সুফিয়ান ইবন উয়াইনার কথা তিনি আনেন এভাবে: \"আমি তাদের থেকে কুরআনের বুঝ ছিনিয়ে নিই, আর আমার নিদর্শন থেকে তাদের ফিরিয়ে দিই\" (আমাদের অনুবাদ)। কুরতুবী কাতাদার কাছ থেকে প্রায় একই কথা আনেন, আর বলেন, ইবন উয়াইনাও এ কথা বলেছেন। এ মতে মুসহাফ খোলা থাকতে পারে, তিলাওয়াতও সুন্দর হতে পারে, অথচ আয়াত যা বলছে তা না নিয়েই পাঠক উঠে যায়।"
+          },
+          {
+            "en": "The second view looks beyond the Book. Ibn Jurayj, in at-Tabari and al-Baghawi, takes the signs to be the creation of the heavens and the earth and what is in them: these people will be turned from reflecting on it and drawing its lesson. Al-Qurtubi lists two more, each under \"it is said\": turned from believing in the signs, or turned from benefiting from them. The signs are then the miracles or the revealed books. Al-Baghawi's own gloss is close to the first of these.",
+            "bn": "দ্বিতীয় মত কিতাবের বাইরে তাকায়। তাবারী ও বাগাভীতে ইবন জুরাইজ বলেন, নিদর্শন মানে আসমান-যমীনের সৃষ্টি আর তার ভেতরের সবকিছু। এসব নিয়ে ভাবা আর শিক্ষা নেওয়া থেকে তাদের ফিরিয়ে দেওয়া হবে। কুরতুবী 'বলা হয়' বলে আরও দুটি মত যোগ করেন: নিদর্শনে ঈমান আনা থেকে ফেরানো, অথবা তা থেকে উপকার পাওয়া থেকে ফেরানো। তখন নিদর্শন মানে মুজিযা বা নাযিল হওয়া কিতাব। বাগাভীর নিজের ব্যাখ্যা এর প্রথমটির কাছাকাছি।"
+          },
+          {
+            "en": "At-Tabari prefers not to choose one part. Allah's signs, he says, are the proofs and markers of the truth of what He commands. The heavens, the earth and every created thing are among them, the Qur'an is too, and the verse speaks without limiting it. So, on his reading, the arrogant are turned from understanding all of it and from being reminded by it. As-Sa'di also joins the two: the signs in the horizons and in people themselves, and the verses of the Book. Ma'arif al-Qur'an, on this verse and the next together, says both kinds may be meant.",
+            "bn": "তাবারী কোনো একটি অংশ বেছে নেন না। তাঁর কথায়, আল্লাহর নিদর্শন হলো সেই সব দলিল ও চিহ্ন, যা তাঁর হুকুমের সত্যতা দেখিয়ে দেয়। আসমান, যমীন আর প্রতিটি সৃষ্ট জিনিস এর মধ্যে পড়ে, কুরআনও পড়ে। আয়াত কথাটা সাধারণভাবেই বলেছে। তাই তাঁর মতে অহংকারীদের ফেরানো হয় এর সবটুকু বোঝা থেকে, সবটুকু থেকে উপদেশ নেওয়া থেকে। সা'দীও দুটিকে একসঙ্গে রাখেন: দিগন্তে আর মানুষের নিজের ভেতরে থাকা নিদর্শন, আর কিতাবের আয়াত বোঝা। মাআরিফুল কুরআন এ আয়াত ও পরের আয়াতের যৌথ আলোচনায় বলে, দুই রকম নিদর্শনই উদ্দেশ্য হতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Musa's People, or Everyone",
+          "bn": "মূসার কওম, নাকি সবাই"
+        },
+        "p": [
+          {
+            "en": "The verse sits inside the story of Musa (AS), so who is being warned? At-Tabari draws an inference from Ibn 'Uyayna's words. If what is stripped away is understanding of the Qur'an, he says, then Ibn 'Uyayna took the verse as a threat to the disbelievers among those our Prophet ﷺ was sent to, and not to the people of Musa, because the Qur'an was sent down to Muhammad ﷺ and not to Musa (AS).",
+            "bn": "আয়াতটি মূসা (আঃ)-এর কাহিনির ভেতরে বসে আছে। তাই প্রশ্ন ওঠে, সতর্ক করা হচ্ছে কাকে? ইবন উয়াইনার কথা থেকে তাবারী একটা সিদ্ধান্ত টানেন। কেড়ে নেওয়া জিনিসটা যদি কুরআনের বুঝ হয়, তাহলে ইবন উয়াইনার কাছে এ আয়াত ছিল আমাদের নবী ﷺ যাদের কাছে প্রেরিত, তাদের মধ্যকার কাফিরদের প্রতি হুমকি। মূসার কওমের প্রতি নয়। কারণ কুরআন নাযিল হয়েছে মুহাম্মাদ ﷺ-এর উপর, মূসা (আঃ)-এর উপর নয়।"
+          },
+          {
+            "en": "Ibn Kathir quotes this conclusion and answers it: it does not follow. Ibn 'Uyayna only meant, he says, that this holds for every community alike, with no difference between one person and another, and he ends with Allah knows best. Al-Baghawi reports a narrower view, under \"it is said\": the ruling concerns the people of Egypt alone, and the signs are the nine that Musa (AS) was given. Most, he adds, take the verse as general. The exchange is reported here without a verdict.",
+            "bn": "ইবন কাসীর এ সিদ্ধান্ত উদ্ধৃত করে জবাব দেন: কথাটা এমন হওয়া জরুরি নয়। তাঁর মতে ইবন উয়াইনা শুধু বলতে চেয়েছেন, ব্যাপারটা প্রতিটি উম্মতের বেলায় একই রকম খাটে, এতে একজনের সঙ্গে আরেকজনের কোনো তফাত নেই। শেষে বলেন, আল্লাহই ভালো জানেন। বাগাভী 'বলা হয়' বলে আরও সীমিত একটা মত আনেন: হুকুমটা শুধু মিসরবাসীর জন্য, আর নিদর্শন হলো মূসা (আঃ)-কে দেওয়া নয়টি নিদর্শন। তবে তিনি জানান, অধিকাংশের মতে আয়াতটি সাধারণ। এখানে কোনো পক্ষে রায় না দিয়ে কথাগুলো শুধু তুলে ধরা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reason Given at the End",
+          "bn": "শেষে বলা কারণটি"
+        },
+        "p": [
+          {
+            "en": "The verse gives a reason in its own last clause: dhalika bi-annahum, that is because they denied Our signs and were heedless of them. At-Tabari takes it as the reason for the turning away, as if Allah said: We turned them from understanding Our signs and taking a lesson from them, as a punishment for their denying them. Al-Qurtubi calls it a recompense for their pride. Al-Baghawi says they were punished by being deprived of guidance for their stubbornness against the truth. Both set 61:5 beside the verse; Ibn Kathir adds 6:110.",
+            "bn": "আয়াত নিজেই শেষ বাক্যাংশে একটা কারণ বলে দেয়। যালিকা বিআন্নাহুম: এটা এ কারণে যে তারা আমার নিদর্শনকে মিথ্যা বলেছে আর সেগুলো থেকে গাফিল ছিল। তাবারী একে ফিরিয়ে দেওয়ার কারণ হিসেবে নেন, যেন আল্লাহ বলছেন: আমি তাদের আমার নিদর্শন বোঝা আর তা থেকে শিক্ষা নেওয়া থেকে ফিরিয়ে দিয়েছি, নিদর্শনকে মিথ্যা বলার শাস্তি হিসেবে। কুরতুবীর ভাষায় এ তাদের অহংকারের প্রতিফল। বাগাভী বলেন, সত্যের বিরুদ্ধে একগুঁয়েমির জন্য হেদায়াত থেকে বঞ্চিত করে তাদের শাস্তি দেওয়া হয়েছে। এ দুজন আয়াতটির পাশে ৬১:৫ রাখেন, ইবন কাসীর যোগ করেন ৬:১১০।"
+          },
+          {
+            "en": "Ibn Kathir fits the penalty to the deed in a single line: as they were proud without right, Allah humbled them with ignorance. As-Sa'di explains the same closing clause by three things: they rejected the signs, they were heedless of what was meant by them, and they held them in contempt. This, he says, is what brought them to walk the road of error and leave the road of right guidance. The wider question of Allah's decree and human choice is not opened in this article.",
+            "bn": "ইবন কাসীর এক বাক্যে কাজ আর প্রতিফলকে মিলিয়ে দেন: তারা যেমন অন্যায়ভাবে অহংকার করেছিল, আল্লাহ তেমনি অজ্ঞতা দিয়ে তাদের লাঞ্ছিত করলেন। সা'দী শেষ বাক্যাংশটি বোঝান তিনটি কথায়। তারা নিদর্শন ফিরিয়ে দিয়েছে, নিদর্শনের উদ্দেশ্য থেকে গাফিল থেকেছে, আর সেগুলোকে তুচ্ছ করেছে। তাঁর মতে এটাই তাদের ভ্রান্তির পথে নামিয়েছে, সঠিক পথ ছাড়িয়েছে। তাকদীর আর মানুষের ইচ্ছার বড় প্রশ্নটি এ লেখায় তোলা হচ্ছে না।"
+          },
+          {
+            "en": "And ghafilin, heedless? The same words close 7:136, and the reflection there weighs them. For this verse at-Tabari says they did not reflect on the signs, were distracted from them and took no lesson. Al-Qurtubi offers two possibilities: by giving up pondering the truth they were like people unaware, or they were heedless of the recompense that was coming to them.",
+            "bn": "আর গাফিল কথাটা? ৭:১৩৬ আয়াতও একই শব্দে শেষ হয়, সেখানকার আলোচনায় শব্দটি বিস্তারিত আছে। এ আয়াতে তাবারী বলেন, তারা নিদর্শন নিয়ে ভাবত না, তা থেকে অন্যমনস্ক থাকত, কোনো শিক্ষা নিত না। কুরতুবী দুটি সম্ভাবনা দেন। সত্য নিয়ে ভাবা ছেড়ে দিয়ে তারা গাফিল মানুষের মতো হয়ে গিয়েছিল। অথবা যে প্রতিফল তাদের দিকে আসছে, সে ব্যাপারে তারা গাফিল ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fed Morning and Evening",
+          "bn": "সকাল-সন্ধ্যা তাঁরই দেওয়া রিযিক"
+        },
+        "p": [
+          {
+            "en": "Bi-ghayri l-haqq: without right. Al-Qurtubi explains the phrase by what the proud think of themselves. They see themselves as the best of creation, a false supposition, and so the verse says without right. In their pride they neither follow a prophet nor listen to him. At-Tabari sets this against their real position: they are too proud to believe in Allah and His Messenger and to submit to His command and prohibition, while they are His slaves, whom He feeds with His favour and whose provision He brings to them morning and evening.",
+            "bn": "বিগাইরিল হাক্ক: কোনো হক ছাড়া, অন্যায়ভাবে। কুরতুবী কথাটা বোঝান অহংকারীর নিজের সম্পর্কে ধারণা দিয়ে। তারা নিজেদের সৃষ্টির সেরা মনে করে। ধারণাটা মিথ্যা, তাই আয়াত বলেছে হক ছাড়া। অহংকারের কারণে তারা কোনো নবীর অনুসরণ করে না, তাঁর কথায় কানও দেয় না। তাবারী অহংকারটাকে রাখেন তাদের আসল অবস্থার পাশে। আল্লাহ ও তাঁর রাসূলের প্রতি ঈমান আনতে, তাঁর আদেশ-নিষেধ মানতে তাদের অহংকারে বাধে। অথচ তারা আল্লাহরই বান্দা। তিনিই নিজের নিয়ামতে তাদের খাওয়ান, সকাল-সন্ধ্যা তাদের রিযিক পৌঁছে দেন।"
+          },
+          {
+            "en": "Ibn Kathir names two directions for this pride: too proud to obey Allah, and proud over people. As-Sa'di names three: over Allah's servants, over the truth, and over whoever brings it. From Ibn 'Abbas (RA), al-Baghawi gives the harshest form: those who tyrannise over My servants and fight My friends. Someone may be courteous to everyone in the room and still refuse a true word because of who said it, and in as-Sa'di's list that is pride as well.",
+            "bn": "ইবন কাসীর এ অহংকারের দুটি দিকের কথা বলেন: আল্লাহর আনুগত্য করতে অহংকার, আর মানুষের উপর অহংকার। সা'দী বলেন তিনটি: আল্লাহর বান্দাদের উপর, সত্যের উপর, আর সত্য যিনি নিয়ে আসেন তাঁর উপর। বাগাভী ইবন আব্বাস (রাঃ) থেকে সবচেয়ে কঠিন রূপটি আনেন: যারা আমার বান্দাদের উপর জুলুম চালায় আর আমার বন্ধুদের সঙ্গে লড়ে। কেউ ঘরের সবার সঙ্গে ভদ্র, তবু একটা সত্য কথা ফিরিয়ে দিল শুধু কে বলেছে তা দেখে। সা'দীর তালিকায় সেটাও অহংকার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Both Roads in Plain View",
+          "bn": "দুই পথই চোখের সামনে"
+        },
+        "p": [
+          {
+            "en": "Every sign, for at-Tabari, means every proof of Allah's oneness and lordship. They do not accept that it points to what it proves; they call it magic and lies. The reflection on 7:132 follows that reply elsewhere in the Qur'an. Then the verse turns to two roads. At-Tabari describes the first as guidance and soundness, a road that would have saved them from ruin; the second leads to ruin. As-Sa'di adds that they neither walk the first nor want it.",
+            "bn": "তাবারীর কাছে প্রতিটি নিদর্শন মানে আল্লাহর একত্ব ও রুবুবিয়াতের প্রতিটি প্রমাণ। সেটা যা প্রমাণ করে, তারা তা মানে না। বলে, এ তো জাদু আর মিথ্যা। এ জবাব কুরআনের আর কোথায় আসে, তা ৭:১৩২ আয়াতের আলোচনায় আছে। এরপর আয়াত দুটি পথের কথা তোলে। তাবারীর বর্ণনায় প্রথমটি হেদায়াত ও সঠিকতার পথ। এ পথে চললে তারা ধ্বংস থেকে বাঁচত। দ্বিতীয়টি ধ্বংসের দিকে নিয়ে যায়। সা'দী যোগ করেন, প্রথম পথে তারা চলেও না, সে পথ চায়ও না।"
+          },
+          {
+            "en": "One verb serves both roads: yattakhidhuhu, to take it as a way, denied of the first and affirmed of the second. At-Tabari glosses it as making it a road for oneself; al-Qurtubi and al-Muyassar say they take the road of error as their religion. Why that one? At-Tabari says it is because Allah turned them from His signs and sealed their hearts, and then that this turning was a punishment for their denial. As-Sa'di starts from their rejecting and their heedlessness.",
+            "bn": "দুই পথের জন্য একই ক্রিয়া: ইয়াত্তাখিযূহু, তাকে পথ হিসেবে গ্রহণ করা। প্রথমটির বেলায় না, দ্বিতীয়টির বেলায় হ্যাঁ। তাবারীর ব্যাখ্যায় এর মানে নিজের জন্য সেটাকে রাস্তা বানিয়ে নেওয়া। কুরতুবী ও মুয়াসসার বলেন, ভ্রান্তির পথকে তারা নিজেদের দ্বীন বানিয়ে নেয়। কিন্তু ওটাই কেন? তাবারী বলেন, কারণ আল্লাহ তাদের নিদর্শন থেকে ফিরিয়ে দিয়েছেন, তাদের অন্তরে মোহর করে দিয়েছেন। তারপর বলেন, এই ফেরানোটা ছিল তাদের মিথ্যা বলার শাস্তি। সা'দী শুরু করেন তাদের প্রত্যাখ্যান আর গাফলতি থেকে।"
+          },
+          {
+            "en": "The right road's name is read two ways: ar-rashad, with two short a's, by Hamza and al-Kisa'i, and ar-rushd by the others, as al-Baghawi reports. Al-Kisa'i held them to be one meaning, and at-Tabari says whoever reads either is right. Abu 'Amr is reported to have separated them, soundness as in 4:6 and uprightness in religion as in 18:66, though al-Qurtubi records that the sound report from him is different. Al-Qurtubi ends with the root sense: to gain what one is seeking, the opposite of disappointment.",
+            "bn": "সঠিক পথের নামটি দুইভাবে পড়া হয়েছে। বাগাভী জানান, হামযা ও কিসাঈ পড়েন আর-রাশাদ, রা ও শীন দুটিতেই যবর দিয়ে। বাকিরা পড়েন আর-রুশদ। কিসাঈর মতে দুটির অর্থ একই। তাবারী বলেন, যে যেভাবেই পড়ুক, সে ঠিক পড়েছে। আবু আমর থেকে বর্ণিত আছে, তিনি দুটিকে আলাদা করতেন: একটি কাজকর্মে সঠিকতা, যেমন ৪:৬ আয়াতে, অন্যটি দ্বীনে সোজা থাকা, যেমন ১৮:৬৬ আয়াতে। তবে কুরতুবী লেখেন, তাঁর থেকে সহীহ বর্ণনাটি ভিন্ন। শেষে কুরতুবী শব্দের মূল অর্থ বলেন: মানুষ যা চায় তা পেয়ে যাওয়া, ব্যর্থ হওয়ার উল্টো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Hour of Being Taught",
+          "bn": "শেখার জন্য একটু ছোট হওয়া"
+        },
+        "p": [
+          {
+            "en": "Beside his line about ignorance, Ibn Kathir's Arabic text places two sayings of early Muslims and names neither speaker. They are not hadith. One says: \"Neither the shy nor the arrogant attains knowledge\" (our translation). The other: \"Whoever does not bear the humiliation of learning for an hour remains in the humiliation of ignorance for ever\" (our translation). The proud person avoids a short lowering, the moment of saying I do not know, and is left with a long one. The shy person, for a gentler reason, loses the same question.",
+            "bn": "অজ্ঞতা নিয়ে নিজের ওই বাক্যের পাশে ইবন কাসীর, তাঁর আরবি পাঠে, সালাফের দুজনের দুটি কথা আনেন। কারও নাম বলেন না। এগুলো হাদীস নয়। একজন বলেছেন: \"লাজুকও ইলম পায় না, অহংকারীও না\" (আমাদের অনুবাদ)। অন্যজন: \"যে শেখার অপমান এক ঘণ্টা সইতে পারে না, সে চিরকাল অজ্ঞতার অপমানে থেকে যায়\" (আমাদের অনুবাদ)। 'আমি জানি না' বলার ছোট্ট মুহূর্তটুকু অহংকারী এড়িয়ে যায়, আর তার ভাগে থাকে দীর্ঘ এক লাঞ্ছনা। লাজুক মানুষও একই প্রশ্ন হারায়, তবে তার কারণটা কোমল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, again on this verse and the next, relays from Ruh al-Bayan that arrogance raises a wall between a person and the knowledge that comes from Allah, since it comes through His mercy, and His mercy visits the humble. None of the commentaries read here brings a hadith for the verse. The Prophet's ﷺ definition of pride is general, and the reflection on 7:119 carries it. And in 18:66 Musa (AS) himself asks to follow someone so as to be taught, and his word for what he hopes to learn is rushd.",
+            "bn": "মাআরিফুল কুরআন, এ আয়াত ও পরের আয়াতের একই আলোচনায়, রূহুল বায়ান থেকে আনে: অহংকার মানুষ আর আল্লাহর কাছ থেকে আসা ইলমের মাঝে দেয়াল তুলে দেয়। কারণ সে ইলম আসে আল্লাহর রহমতের পথ ধরে, আর রহমত আসে বিনয়ীদের কাছে। এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস আনেনি। নবী ﷺ অহংকারের যে সংজ্ঞা দিয়েছেন তা সাধারণ, ৭:১১৯ আয়াতের আলোচনায় সেটি আছে। আর ১৮:৬৬ আয়াতে মূসা (আঃ) নিজেই একজনের সঙ্গে চলতে চান, যাতে তাঁর কাছে শিখতে পারেন। যা শিখতে চান, তার জন্য তিনি বলেন এই রুশদ শব্দটিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Finding the Ugly Beautiful",
+          "bn": "কুৎসিতকে যখন সুন্দর লাগে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di describes the loss as it might look from inside. Whoever has this quality, he says, Allah deprives of much good and leaves without help; he grasps nothing of the signs that would benefit him, and realities may even turn over for him until he finds the ugly beautiful. The last phrase is the most unsettling. A person in that state would feel no loss, for his own taste would agree with him. So feeling clear-sighted is not evidence of seeing clearly, and that is a reason to let others correct us.",
+            "bn": "ক্ষতিটা ভেতর থেকে কেমন দেখায়, সা'দী তার বর্ণনা দেন। যার মধ্যে এ স্বভাব আছে, আল্লাহ তাকে অনেক কল্যাণ থেকে বঞ্চিত করেন, সাহায্যহীন ছেড়ে দেন। নিদর্শন থেকে উপকারী কিছুই সে বোঝে না। এমনকি কখনো কখনো বাস্তবতাই তার কাছে উল্টে যায়, কুৎসিত জিনিস তার সুন্দর লাগে। শেষ কথাটাই সবচেয়ে অস্বস্তির। এমন মানুষ কোনো ক্ষতি টেরই পাবে না। কারণ তার নিজের পছন্দই তার সঙ্গে একমত। তাই 'আমি তো পরিষ্কার দেখছি' মনে হওয়াটা ঠিক দেখার প্রমাণ নয়। অন্যকে ভুল ধরিয়ে দিতে দেওয়া দরকার এ কারণেই।"
+          },
+          {
+            "en": "The verse describes a quality and what follows from it. It names no person and no people, and it licenses nothing against any living person or community. Who has been turned away from the signs is known to Allah; no one may look at a neighbour, a rival or another group and call them sealed. Whoever does that has already begun to look down on people. The warning is best read first by those who study. A teacher or a student with many books sees more signs than most, and has more chances to be proud of it.",
+            "bn": "আয়াতটি বর্ণনা করে একটা স্বভাব আর তার পরিণতি। কোনো মানুষের নাম নেয় না, কোনো জাতিরও না। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও দেয় না। কাকে নিদর্শন থেকে ফিরিয়ে দেওয়া হয়েছে, তা আল্লাহ জানেন। প্রতিবেশী, প্রতিদ্বন্দ্বী বা অন্য কোনো দলকে দেখে কেউ বলতে পারে না যে এদের অন্তরে মোহর পড়ে গেছে। যে বলে, সে তো এরই মধ্যে মানুষকে ছোট করে দেখতে শুরু করেছে। সতর্কবাণীটি সবার আগে পড়া উচিত তাদের, যারা ইলম নিয়ে থাকে। শিক্ষক বা অনেক কিতাব পড়া ছাত্র অন্যদের চেয়ে বেশি নিদর্শন দেখে, তা নিয়ে গর্ব করার সুযোগও তার বেশি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Questions for Someone Who Reads",
+          "bn": "যিনি পড়েন, তাঁর জন্য প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "When someone younger or less read corrects me, do I weigh the words or the speaker? When I can see that a road is right and do not take it, what reason do I give myself? Do I open the Qur'an to be changed by it or to win with it? Is there something I once found ugly that has slowly begun to look fine? And when did I last say I do not know, in front of people whose opinion matters to me?",
+            "bn": "আমার চেয়ে ছোট বা কম পড়া কেউ ভুল ধরিয়ে দিলে আমি কি কথাটা ওজন করি, নাকি মানুষটাকে? একটা পথ ঠিক জেনেও যখন সে পথে হাঁটি না, নিজেকে কী কারণ দেখাই? কুরআন খুলি কি নিজে বদলাতে, নাকি তর্কে জিততে? এমন কিছু কি আছে, যা একসময় আমার কুৎসিত লাগত, আর এখন আস্তে আস্তে বেশ ভালোই লাগছে? আর যাদের মতামতের দাম আমার কাছে অনেক, তাদের সামনে শেষ কবে বলেছি, 'আমি জানি না'?"
+          },
+          {
+            "en": "The verse is not itself a supplication, but its words can shape one: O Allah, do not turn me away from Your signs because of my pride; when I see the way of right guidance, let me take it as my way; and do not let what is ugly look beautiful to me. That is a prayer built from the verse and from as-Sa'di's warning, not a narrated du'a. Then a small act: choose one thing you are embarrassed not to know, and ask someone about it today.",
+            "bn": "আয়াতটি নিজে দোয়া নয়, তবে এর শব্দ দিয়ে দোয়া গড়ে নেওয়া যায়: হে আল্লাহ, আমার অহংকারের কারণে আমাকে আপনার নিদর্শন থেকে ফিরিয়ে দেবেন না। সঠিক পথ দেখলে সেটাকেই আমার পথ বানানোর তাওফীক দিন। আর কুৎসিত জিনিস যেন আমার চোখে সুন্দর না লাগে। দোয়াটি আয়াতের কথা আর সা'দীর সতর্কবাণী থেকে গড়া, কোনো বর্ণিত দোয়া নয়। সঙ্গে ছোট একটা কাজও করা যায়। যা জানেন না বলে লজ্জা পান, এমন একটা বিষয় বেছে নিন, আর আজই কাউকে জিজ্ঞেস করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "7:148": {
     "sections": [
       {
