@@ -595,6 +595,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words Between Two Punishments",
+          "bn": "দুই শাস্তির মাঝে সাতটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "In ahsantum ahsantum li-anfusikum, wa-in asa'tum fa-laha: if you do good, you do good for yourselves, and if you do evil, that too is your own. The verse has 23 words in Arabic, and these first seven are a rule with no name, place or date in it. Before them, 17:5 told of servants of Allah sent against the Children of Israel, and 17:6 of the turn given back to them. After them comes the second punishment. The rule stands in the middle, where it can explain what lies on both sides.",
+            "bn": "ইন আহসানতুম আহসানতুম লি-আনফুসিকুম, ওয়া ইন আসা'তুম ফা-লাহা: তোমরা ভালো করলে নিজেদের জন্যই ভালো করবে, আর মন্দ করলে তাও তোমাদেরই। আরবিতে আয়াতটি ২৩টি শব্দের। প্রথম সাতটি শব্দে আছে এমন এক নিয়ম, যাতে কোনো নাম নেই, জায়গা নেই, সন-তারিখও নেই। এর আগে ১৭:৫ জানিয়েছে, আল্লাহর কিছু বান্দাকে বনী ইসরাঈলের বিরুদ্ধে পাঠানো হয়েছিল। ১৭:৬ জানিয়েছে, পালা আবার তাদের হাতে ফিরেছিল। এর পরেই আসে দ্বিতীয় শাস্তি। নিয়মটা দাঁড়িয়ে আছে ঠিক মাঝখানে, দুই পাশের ঘটনাই তা দিয়ে বোঝা যায়।"
+          },
+          {
+            "en": "At-Tabari reads the rule as part of what Allah had decreed to the Children of Israel in the Torah, so it was with them beforehand, like the warning of 17:4. As-Sa'di hears it spoken to people who had already seen both halves of it. The benefit comes back to you even in this world, he writes, as you witnessed in your victory over your enemies; and the harm comes back to you, as Allah showed you when enemies were given power over you. The rule arrives with its proofs standing beside it.",
+            "bn": "তাবারীর মতে, আল্লাহ তাওরাতে বনী ইসরাঈলকে যে ফয়সালা জানিয়েছিলেন, এ নিয়ম তারই অংশ। অর্থাৎ ১৭:৪-এর সাবধানবাণীর মতো এটাও আগে থেকেই তাদের জানা ছিল। সা'দীর ব্যাখ্যায় কথাটা বলা হচ্ছে এমন মানুষদের, যারা নিয়মের দুই দিকই দেখে ফেলেছে। তিনি লেখেন, ভালোর লাভ দুনিয়াতেও তোমাদের কাছে ফেরে, যেমন শত্রুর উপর বিজয়ে তোমরা দেখেছ। মন্দের ক্ষতিও তোমাদের কাছেই ফেরে, যেমন শত্রুকে তোমাদের উপর চাপিয়ে দিয়ে আল্লাহ দেখিয়েছেন। নিয়মটা এসেছে প্রমাণ সঙ্গে নিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Good Comes Home",
+          "bn": "ভালো কাজ যার ঘরে ফেরে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains doing good here as obeying Allah, putting your affairs right, and keeping to what He commands and forbids. Whoever does that, he tells the Children of Israel, benefits only himself, in this world and in the Hereafter. In this world Allah wards off those who would do you harm, makes your wealth grow, and adds strength to your strength. In the Hereafter He rewards you for it with His gardens.",
+            "bn": "এখানে ভালো করা মানে কী? তাবারী বলেন, আল্লাহর আনুগত্য করা, নিজেদের অবস্থা শুধরে নেওয়া, তাঁর আদেশ-নিষেধ মেনে চলা। বনী ইসরাঈলকে উদ্দেশ করে তাঁর কথা: এতে তোমরা উপকার করছ কেবল নিজেদেরই, দুনিয়াতেও, আখিরাতেও। দুনিয়ায় যারা তোমাদের ক্ষতি চায়, আল্লাহ তাদের ঠেকিয়ে দেন, তোমাদের সম্পদ বাড়ান, শক্তির উপর আরও শক্তি দেন। আর আখিরাতে এর বদলে দেন তাঁর জান্নাত।"
+          },
+          {
+            "en": "If you disobey Allah and take up what He has forbidden, at-Tabari goes on, it is to yourselves that you do evil, because you bring your Lord's anger on yourselves: in this world He gives your enemy power over you, and in the Hereafter there is humiliating punishment. The Muyassar widens what counts as doing good, naming deeds and words together. The reward of that returns to you, it says, and the punishment of evil returns upon you. Speech is on this account as surely as action.",
+            "bn": "অন্য দিকটা নিয়ে তাবারী বলেন, আল্লাহর নাফরমানি করলে, তাঁর নিষেধ করা কাজে নামলে তোমরা মন্দটা করছ নিজেদের সঙ্গেই। কারণ এতে নিজেদের উপর রবের অসন্তোষ ডেকে আনছ। দুনিয়ায় তিনি শত্রুকে তোমাদের উপর ক্ষমতা দেন, আর আখিরাতে আছে অপমানের শাস্তি। ভালো করার সীমানাটা মুয়াসসার আরও বড় করে দেখায়, কাজের সঙ্গে কথাকেও ধরে। এর সওয়াব তোমাদের কাছেই ফিরবে, আর মন্দের শাস্তিও ফিরবে তোমাদের উপরেই। মুখের কথাও তাই কাজের মতোই এ হিসাবের ভেতরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For It, or Against It",
+          "bn": "নিজের জন্য, না নিজের বিরুদ্ধে"
+        },
+        "p": [
+          {
+            "en": "The second half holds a small surprise. 41:46 states the same rule and changes the preposition: good is li, for the soul, and evil is 'ala, upon it. Here the lam stays on both sides, fa-laha, as if the evil too were done in one's own favour. Ibn Kathir answers by setting the words of 41:46 beside it: fa-laha means fa-'alayha, against them. Al-Baghawi and al-Qurtubi say the same, and compare the greeting salamun laka, found in 56:91, where laka, to you, is understood as 'alayka, upon you.",
+            "bn": "দ্বিতীয় অংশে ছোট একটা চমক আছে। ৪১:৪৬ একই নিয়ম বলে, তবে অব্যয় বদলে দেয়। ভালোর বেলায় লি, নফসের জন্য। মন্দের বেলায় আলা, নফসের উপরে। এখানে কিন্তু দুদিকেই লাম: ফা-লাহা। যেন মন্দটাও নিজের পক্ষেই করা! ইবন কাসীর জবাব দেন ৪১:৪৬-এর কথাগুলো পাশে রেখে: ফা-লাহা মানে ফা-আলাইহা, অর্থাৎ নিজেদের বিরুদ্ধে। বাগাভী আর কুরতুবীও তা-ই বলেন। তাঁরা তুলনা দেন ৫৬:৯১-এর সালামুন লাকা দিয়ে। সেখানে লাকা, মানে তোমার জন্য, বোঝায় আলাইকা, তোমার উপর।"
+          },
+          {
+            "en": "At-Tabari takes the lam another way, as ila, to: the evil goes back to yourselves. His proof is 99:5, where awha laha, He inspired her, means awha ilayha, He inspired to her. Al-Baghawi and al-Qurtubi also pass on, under the words it is said, that something is left unspoken: for it is the recompense and the punishment. These readings part over the grammar and meet in the sense. Whoever else an evil deed hurts on its way, it does not stay out there; it comes back to the one who did it.",
+            "bn": "তাবারী লামকে নেন অন্য অর্থে, ইলা, মানে দিকে: মন্দটা ফিরে যায় তোমাদের নিজেদেরই দিকে। তাঁর দলিল ৯৯:৫। সেখানে আওহা লাহা কথাটার মানে আওহা ইলাইহা, তার প্রতি ওহি করেছেন। বাগাভী আর কুরতুবী 'বলা হয়' বলে আরেকটা মতও আনেন: এখানে কিছু কথা উহ্য, পুরোটা হলো, তার জন্যই আছে প্রতিদান আর শাস্তি। ব্যাকরণে মতগুলো আলাদা, মর্মে এসে মিলে যায়। মন্দ কাজ পথে আর যাকেই কষ্ট দিক, বাইরে থেকে যায় না। যে একজন তা করেছে, তার কাছেই ফিরে আসে।"
+          },
+          {
+            "en": "Another reading opens a different door. Al-Qurtubi relays from al-Husayn ibn al-Fadl: fa-laha rabbun yaghfiru l-isa'a, then it has a Lord who forgives the wrong. The evil still belongs to the self, but the self is not left alone with it. Al-Qurtubi sets this beside the other readings without comment. Whoever hears the clause in fear and whoever hears it in hope are both hearing something the commentators kept, and the next verse, 17:8, itself opens with the hope that your Lord will have mercy on you.",
+            "bn": "আরেকটা মত খুলে দেয় একেবারে অন্য দরজা। কুরতুবী হুসাইন ইবনুল ফাদলের কথা আনেন: ফা-লাহা রাব্বুন ইয়াগফিরুল ইসাআহ, তবে তার আছে এমন এক রব, যিনি মন্দ মাফ করেন। মন্দটা তখনও নিজেরই, কিন্তু মানুষটাকে তার সঙ্গে একা ফেলে রাখা হয়নি। কুরতুবী কোনো মন্তব্য ছাড়াই মতটা অন্যগুলোর পাশে রাখেন। কেউ বাক্যটা শোনে ভয় নিয়ে, কেউ আশা নিয়ে। দুটোই মুফাসসিরদের সংরক্ষণ করা অর্থ। আর পরের আয়াত ১৭:৮ শুরুই হয় এ আশা দিয়ে যে তোমাদের রব তোমাদের উপর রহম করবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Possible Listeners",
+          "bn": "কথাটা কাদের বলা হচ্ছে"
+        },
+        "p": [
+          {
+            "en": "Who is being told this? Al-Qurtubi leaves three possibilities open. It may be addressed to the Children of Israel at the time of the events: you did evil, so killing, captivity and ruin came upon you; then you did good, and kingship, standing and good order returned to you. It may be addressed to those of them who lived in the time of Muhammad ﷺ, who knew what disobedience had brought on their forebears and should watch for the like. Or it may be addressed, in the same way, to the idolaters of Quraysh.",
+            "bn": "কথাটা বলা হচ্ছে কাদের? কুরতুবী তিনটি সম্ভাবনা খোলা রাখেন। হতে পারে শ্রোতা ঘটনার সময়কার বনী ইসরাঈল: তোমরা মন্দ করেছিলে, তাই হত্যা, বন্দিত্ব আর ধ্বংস নেমে এসেছিল। তারপর ভালো করেছ, তাই রাজত্ব, মর্যাদা আর গোছানো অবস্থা ফিরে এসেছে। হতে পারে শ্রোতা মুহাম্মাদ ﷺ-এর যুগের বনী ইসরাঈল। নাফরমানি পূর্বপুরুষদের উপর কী ডেকে এনেছিল তা তারা জানত, তাই তেমন কিছু আসতে পারে ভেবে যেন সতর্ক থাকে। আবার একইভাবে শ্রোতা হতে পারে কুরাইশের মুশরিকরাও।"
+          },
+          {
+            "en": "On the last possibility, the lesson of one people's history is spoken to another people who had no part in it, and the only condition is the doing. The form is worth noticing too, though what follows is our own reading and not a commentator's. 41:46 and 17:15 speak in the singular, whoever does, whoever is guided, and 17:15 gives the law that no soul bears another's load. This verse says you, in the plural. A whole people is addressed together, while each soul's own account stays as 17:15 has it.",
+            "bn": "শেষ সম্ভাবনাটা ধরলে, একটি জাতির ইতিহাসের শিক্ষা শোনানো হচ্ছে আরেক জাতিকে, সে ঘটনায় যাদের কোনো হাতই ছিল না। শর্ত শুধু একটাই, কাজ। শব্দের গড়নটাও খেয়াল করার মতো, তবে এর পরের কথাটুকু আমাদের নিজস্ব পাঠ, কোনো মুফাসসিরের নয়। ৪১:৪৬ আর ১৭:১৫ কথা বলে একবচনে, যে করে, যে হিদায়াত পায়। কেউ কারও বোঝা বইবে না, এ বিধানও আছে ১৭:১৫ আয়াতে। আর এ আয়াত বলে 'তোমরা', বহুবচনে। এখানে গোটা একটি জাতিকে একসঙ্গে বলা হচ্ছে, তবে প্রত্যেকের নিজের হিসাব ১৭:১৫ যেমন বলেছে তেমনই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Last of Two Promises",
+          "bn": "দুই প্রতিশ্রুতির শেষটি"
+        },
+        "p": [
+          {
+            "en": "Fa-idha ja'a wa'du l-akhira: then, when the promise of the last came. Al-akhira is a familiar name for the Hereafter, but the commentaries read here agree that in this verse it means the later of two times. At-Tabari has the promise of the last of your two corruptions; Ibn Kathir, the last time, when you spread corruption again and your enemies came; Qatada, the last of the two punishments. 17:104 uses the same phrase, and there most of them take it as the Resurrection.",
+            "bn": "ফা-ইযা জাআ ওয়া'দুল আখিরাহ: তারপর যখন শেষটির প্রতিশ্রুতি এল। আখিরাহ বলতে আমরা সাধারণত পরকাল বুঝি। কিন্তু এখানে যে তাফসীরগুলো দেখা হয়েছে, সেগুলো একমত: এ আয়াতে এর মানে দুই বারের পরেরটি। তাবারী বলেন, তোমাদের দুই বিপর্যয়ের শেষটির প্রতিশ্রুতি। ইবন কাসীর বলেন, শেষ বার, যখন তোমরা আবার বিপর্যয় ঘটালে আর শত্রুরা এল। কাতাদার কথায়, দুই শাস্তির শেষটি। ১৭:১০৪ আয়াতেও একই শব্দবন্ধ আছে, আর সেখানে তাঁদের বেশির ভাগ এর অর্থ করেন কিয়ামত।"
+          },
+          {
+            "en": "The sentence then leaves something out. When the promise came, to sadden your faces: but what happened when it came? Al-Qurtubi says the answer to when is dropped, and its sense is We sent them, as the We sent of 17:5 shows. At-Tabari gives that completion as well, and beside it another, it came, for those who take the coming of the promise itself as what saddens the faces. The first punishment is told with its sending; the second passes over the sending and goes straight to what was done.",
+            "bn": "এরপর বাক্যটা কিছু কথা উহ্য রাখে। প্রতিশ্রুতি এল, তোমাদের চেহারা মলিন করতে। কিন্তু এলে কী হলো? কুরতুবী বলেন, 'যখন'-এর জবাবটা বাদ রাখা হয়েছে। অর্থ দাঁড়ায়, 'আমি তাদের পাঠালাম', যার ইশারা আছে ১৭:৫-এর 'পাঠালাম' শব্দে। তাবারীও এভাবে বাক্য পূরণ করেন, পাশে আরেকটা রূপও দেন: 'তা এসে গেল'। যাঁরা মনে করেন প্রতিশ্রুতির আগমনই চেহারা মলিন করেছে, এ রূপ তাঁদের জন্য। প্রথম শাস্তির বেলায় পাঠানোর কথা মুখে বলা হয়েছে। দ্বিতীয়টির বেলায় তা উহ্য রেখে আয়াত সোজা চলে গেছে যা ঘটেছিল তাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Grief Written on the Face",
+          "bn": "চেহারায় ফুটে ওঠা শোক"
+        },
+        "p": [
+          {
+            "en": "Li-yasu'u wujuhakum: to sadden your faces. Al-Baghawi explains it as bringing in grief and sorrow. Al-Qurtubi says it came by killing and captivity, until the trace of sadness showed on the face. Qatada has, to make your faces ugly; Ibn Kathir, to humiliate and overpower you; and the Muyassar speaks of the marks of humiliation appearing on the face. Al-Qurtubi adds, under the words it is said, that faces here means the leaders, and the sense is to humble them.",
+            "bn": "লি-ইয়াসূউ উজূহাকুম: তোমাদের চেহারা মলিন করতে। বাগাভীর ব্যাখ্যায় এর মানে দুঃখ আর দুশ্চিন্তা ঢুকিয়ে দেওয়া। কুরতুবী বলেন, এটা হয়েছিল হত্যা আর বন্দিত্বের মাধ্যমে, শেষে চেহারায় দুঃখের ছাপ ফুটে উঠেছিল। কাতাদা বলেন, তোমাদের চেহারা কুৎসিত করে দিতে। ইবন কাসীর বলেন, তোমাদের অপমান আর পরাভূত করতে। মুয়াসসারের কথায়, লাঞ্ছনার চিহ্ন চেহারায় দেখা দেয়। কুরতুবী 'বলা হয়' বলে আরও যোগ করেন, চেহারা বলতে এখানে নেতাদের বোঝানো হয়েছে, অর্থাৎ তাদের নত করতে।"
+          },
+          {
+            "en": "The verb was recited in three ways, and al-Baghawi and al-Qurtubi name the reciters. Ibn 'Amir, Hamza and the reciter Abu Bakr read the singular: He, Allah, or it, the promise. Al-Kisa'i read We, in the voice of We decreed and We sent. The rest read they: the servants of great might. There is an echo in the letters too. Asa'tum, you did evil, and yasu'u, they sadden, share a single root, s-w-'. None of the commentaries read here draws the link; it is our own reading that the evil of the first clause is heard again on the faces of the second.",
+            "bn": "ক্রিয়াটি তিনভাবে পড়া হয়েছে। তিনটি পাঠের কারীদের নাম বলেন বাগাভী আর কুরতুবী। ইবন আমির, হামযা আর কারী আবু বকর পড়েন একবচনে। তখন অর্থ হয় 'তিনি', অর্থাৎ আল্লাহ, কিংবা 'তা', অর্থাৎ সেই প্রতিশ্রুতি। কিসাঈ পড়েন 'আমি', যেমন 'আমি ফয়সালা জানিয়েছি', 'আমি পাঠিয়েছি'। বাকি সবার পাঠে অর্থ 'তারা', মানে প্রবল শক্তিধর সেই বান্দারা। অক্ষরেও একটা প্রতিধ্বনি আছে। আসা'তুম, তোমরা মন্দ করলে, আর ইয়াসূউ, তারা মলিন করবে, দুটোরই মূল একটাই: সীন-ওয়াও-হামযা। এখানে দেখা কোনো তাফসীর এ সংযোগ টানেনি। প্রথম অংশের মন্দ যে দ্বিতীয় অংশের চেহারায় আবার শোনা যায়, এটা আমাদের নিজস্ব পাঠ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Entered Again, Then Laid Waste",
+          "bn": "আবার প্রবেশ, তারপর ধ্বংস"
+        },
+        "p": [
+          {
+            "en": "Wa-li-yadkhulu l-masjida kama dakhaluhu awwala marra: and to enter the mosque as they entered it the first time. At-Tabari, al-Baghawi, Ibn Kathir, as-Sa'di and the Muyassar all take it to be Bayt al-Maqdis. At-Tabari adds that the entry was by force and overpowering, as it had been at the first corruption. Ibn Kathir ties the first time to the searching among the homes in 17:5. That verse names only the homes; here the reader learns that the mosque had been entered then as well.",
+            "bn": "ওয়া লি-ইয়াদখুলুল মাসজিদা কামা দাখালূহু আওয়ালা মাররাহ: আর মসজিদে ঢুকতে, যেভাবে প্রথমবার ঢুকেছিল। তাবারী, বাগাভী, ইবন কাসীর, সা'দী আর মুয়াসসার সবাই বলেন, এ মসজিদ বাইতুল মাকদিস। তাবারী যোগ করেন, প্রথম বিপর্যয়ের সময়ের মতো এবারও ঢোকা হয়েছিল জোর খাটিয়ে, পরাস্ত করে। প্রথমবার বলতে ইবন কাসীর বোঝেন সেই সময়, যখন ঘরে ঘরে ঢুকে তল্লাশি হয়েছিল, যার কথা ১৭:৫ আয়াতে আছে। সেখানে কিন্তু শুধু ঘরবাড়ির কথা। তখন যে মসজিদেও ঢোকা হয়েছিল, পাঠক তা জানতে পারে এ আয়াত থেকে।"
+          },
+          {
+            "en": "Wa-li-yutabbiru ma 'alaw tatbira: and to destroy utterly what they overcame. At-Tabari explains it by another verb, dammara, said of a land when it is laid waste and its people are destroyed, and he cites tabar, ruin, from 71:28. What was overcome? Your lands, say at-Tabari, al-Baghawi and al-Qurtubi; as-Sa'di lists houses, mosques and fields. The closing noun, tatbira, repeats the verb, and the Muyassar renders it as complete destruction. The root is explained under 7:139.",
+            "bn": "ওয়া লি-ইউতাব্বিরূ মা আলাও তাতবীরা: আর যা কিছু তারা দখলে পেয়েছে তা একেবারে ধ্বংস করে দিতে। তাবারী শব্দটা বোঝান আরেক ক্রিয়া দিয়ে, দাম্মারা। কোনো জনপদ উজাড় করে তার মানুষদের শেষ করে দিলে এ শব্দ বলা হয়। ধ্বংস অর্থে তাবার শব্দটি তিনি আনেন ৭১:২৮ থেকে। কী দখলে পেয়েছিল? তাবারী, বাগাভী আর কুরতুবী বলেন, তোমাদের দেশ। সা'দী গুনে দেন ঘরবাড়ি, মসজিদ আর ফসলের মাঠ। শেষের তাতবীরা ক্রিয়াটিকেই আবার বলে, আর মুয়াসসার এর অর্থ করে পুরোপুরি ধ্বংস। শব্দমূলটির আলোচনা আছে ৭:১৩৯ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names Held at Arm's Length",
+          "bn": "নামগুলো একটু দূরে রেখে"
+        },
+        "p": [
+          {
+            "en": "The verse names neither the second corruption nor those who came. At-Tabari, al-Baghawi and al-Qurtubi tie it to the killing of Yahya (AS). For the invader, Sa'id ibn Jubayr, Mujahid and Qatada name Nebuchadnezzar; Ibn Ishaq, a king of Babylon; al-Baghawi, the Persians and the Romans; Ma'arif al-Qur'an, a Roman emperor. Al-Qurtubi relays from as-Suhayli and ath-Tha'labi that Nebuchadnezzar does not fit the time of Yahya (AS). Ibn Zayd compares the blows: the first only a defeat, the second destruction. These are reports, given here with their names and not as fact.",
+            "bn": "দ্বিতীয় বিপর্যয় কী ছিল, কারা এসেছিল, আয়াত কোনোটাই বলে না। তাবারী, বাগাভী আর কুরতুবী একে যুক্ত করেন ইয়াহইয়া (আঃ)-কে হত্যার সঙ্গে। আক্রমণকারী হিসেবে সাঈদ ইবন জুবাইর, মুজাহিদ আর কাতাদা বলেন বুখতনাসরের নাম। ইবন ইসহাক বলেন বাবিলের এক রাজার কথা, বাগাভী পারস্য আর রোমের লোকদের কথা, মাআরিফুল কুরআন এক রোমান সম্রাটের কথা। কুরতুবী সুহাইলী আর সা'লাবী থেকে আনেন, বুখতনাসর ইয়াহইয়া (আঃ)-এর সময়ের সঙ্গে মেলে না। ইবন যায়দ দুই আঘাতের তুলনা করেন: প্রথমটি ছিল শুধু পরাজয়, দ্বিতীয়টি ধ্বংস। এগুলো বর্ণনা, যাঁর কথা তাঁর নামেই দেওয়া হলো, প্রমাণিত ঘটনা হিসেবে নয়।"
+          },
+          {
+            "en": "17:4 has a section on such reports, with Ibn Kathir's word that there is no need of them, and this reflection keeps to it. No commentary read here attaches a sound hadith to this verse. Al-Qurtubi and Ma'arif al-Qur'an carry a long narration from Hudhayfa (RA) about Bayt al-Maqdis, raised to the Prophet ﷺ, without giving a grading; it is only named here, and nothing rests on it.",
+            "bn": "এমন বর্ণনা নিয়ে ১৭:৪ আয়াতের আলোচনায় আলাদা একটা অংশ আছে। সেখানে ইবন কাসীরের কথাও আছে যে এগুলোর কোনো প্রয়োজন আমাদের নেই। এ লেখাও সে কথাই মেনে চলে। এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। কুরতুবী আর মাআরিফুল কুরআন হুযাইফা (রাঃ) থেকে বাইতুল মাকদিস নিয়ে একটা দীর্ঘ বর্ণনা আনেন, যার সূত্র নবী ﷺ পর্যন্ত তোলা হয়েছে, তবে কোনো মান জানান না। এখানে শুধু তার উল্লেখ থাকল, এর উপর কিছু দাঁড় করানো হলো না।"
+          },
+          {
+            "en": "This needs saying plainly. The verse speaks of one people's past in order to teach a rule that holds for everyone. It licenses nothing, in word or in deed, against any living person or community, whatever their faith or descent. It names no people of today, no state, no land or border, no place of worship as it now stands, and it foretells nothing about our own day. Nor is the wrecking of a house of prayer something to copy: 22:40 names monasteries, churches, synagogues and mosques together. Whoever makes a weapon of this verse has passed over its first seven words.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একটি জাতির অতীতের কথা বলে, যাতে সবার জন্য খাটে এমন এক নিয়ম শেখানো যায়। আজ জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে, তাদের ধর্ম বা বংশ যা-ই হোক, এ আয়াত কথায় বা কাজে কোনো কিছুরই অনুমতি দেয় না। আজকের কোনো জাতি, রাষ্ট্র, ভূখণ্ড বা সীমানার নাম এতে নেই, এখনকার কোনো ইবাদতখানার কথাও নেই। আমাদের সময় নিয়ে কোনো ভবিষ্যদ্বাণীও এতে নেই। ইবাদতের ঘর ভাঙাও অনুকরণ করার মতো কিছু নয়। ২২:৪০ মঠ, গির্জা, সিনাগগ আর মসজিদের নাম একসঙ্গে নেয়। যে এ আয়াতকে অস্ত্র বানায়, সে এর প্রথম সাতটি শব্দ না পড়েই এগিয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Builder or Breaker",
+          "bn": "গড়ছি, না ভাঙছি"
+        },
+        "p": [
+          {
+            "en": "On the word tatbir, al-Qurtubi quotes a poet: 'People are but two workers: one ruins what he builds, and another raises' (our translation). The line was not composed for this verse, and setting it beside the opening rule is our own reading, yet it puts that rule into a picture. The man who ruins is not breaking a stranger's house; he is breaking what he built himself. That is fa-laha. A habit of prayer that took years to form, a name for honesty, a child's trust: the hands that raised these can also bring them down.",
+            "bn": "তাতবীর শব্দের আলোচনায় কুরতুবী এক কবির কথা আনেন: 'মানুষ তো দুজন কারিগর: একজন নিজের গড়া জিনিস ভাঙে, আরেকজন উঁচু করে তোলে' (আমাদের অনুবাদ)। কথাটা এ আয়াতের জন্য লেখা হয়নি। শুরুর নিয়মটার পাশে একে বসানো আমাদের নিজস্ব পাঠ। তবু নিয়মটাকে তা ছবির মতো দেখিয়ে দেয়। যে ভাঙছে, সে অচেনা কারও ঘর ভাঙছে না, ভাঙছে নিজেরই গড়া ঘর। ফা-লাহা কথাটার মানে এখানেই। বহু বছরে গড়ে ওঠা নামাজের অভ্যাস, সততার সুনাম, সন্তানের বিশ্বাস: যে হাত এগুলো গড়েছে, সে হাতই আবার এগুলো ধসিয়ে দিতে পারে।"
+          },
+          {
+            "en": "The rule is also a relief. If the good I do is for myself, I can stop waiting for thanks; the person I helped may forget, and nothing is lost. The hadith of Sahih Muslim (2577) quoted under 41:46, general and not about this verse, ends on the same note: deeds are kept and repaid, and whoever meets something other than good has only himself to blame. So I can ask of the next thing I do, before it leaves my hand, whether I want it back. And for what already went out wrong, there is still a Lord who forgives.",
+            "bn": "নিয়মটার মধ্যে স্বস্তিও আছে। আমার ভালো কাজ যদি আমার নিজের জন্যই হয়, তবে ধন্যবাদের অপেক্ষায় আর বসে থাকতে হয় না। যার উপকার করেছি সে ভুলে গেলেও কিছুই হারায় না। ৪১:৪৬ আয়াতের আলোচনায় সহীহ মুসলিমের যে হাদীস (২৫৭৭) তুলে দেওয়া আছে, তা সাধারণ একটি হাদীস, এ আয়াত নিয়ে নয়। তার শেষ কথাও একই সুরের: আমল জমা থাকে, তার প্রতিদান দেওয়া হয়, আর ভালো ছাড়া অন্য কিছু যে পায়, সে যেন নিজেকেই দোষ দেয়। তাই পরের কাজটা হাত থেকে বেরোনোর আগে জিজ্ঞেস করতে পারি, এটা কি ফেরত চাই? আর যে মন্দ আগেই বেরিয়ে গেছে, তার জন্য এখনো আছেন এমন এক রব, যিনি মাফ করেন।"
+          }
+        ]
+      }
+    ]
+  },
   "17:9": {
     "sections": [
       {

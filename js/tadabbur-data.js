@@ -63053,6 +63053,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Leave what endangers your faith, trusting the One who delivers and who chooses where you arrive; keep believing company on the road, and let your blessings reach others.",
     "lessonBn": "যা ঈমানকে বিপদে ফেলে তা ছেড়ে আসুন, ভরসা রাখুন তাঁর উপর যিনি উদ্ধার করেন আর ঠিকানাও ঠিক করেন। পথে ঈমানদারের সঙ্গ ধরে রাখুন, আর নিজের বরকত অন্যের কাছেও পৌঁছে দিন।"
+  },
+  "17:7": {
+    "reflectionEn": "Between two punishments in the past of the Children of Israel, the verse stops and states a rule in seven Arabic words: if you do good, you do good for yourselves, and if you do evil, that is yours too. Then the second time comes. Faces fill with grief, the mosque is entered again, and what stood is brought down. The story belongs to the past and hands me no one to condemn. The rule belongs to me. The harsh word I sent off last week did not really leave me, and neither did the help nobody thanked me for. Each is on its way home. So before I act, I can ask a simple question: would I want this back?",
+    "reflectionBn": "বনী ইসরাঈলের অতীতে দুটি শাস্তি। তার মাঝখানে আয়াতটি থেমে আরবির সাতটি শব্দে একটা নিয়ম বলে দেয়: ভালো করলে নিজেদের জন্যই ভালো করবে, আর মন্দ করলে তাও তোমাদেরই। তারপর আসে দ্বিতীয় সময়টা। চেহারায় শোক নেমে আসে, মসজিদে আবার ঢুকে পড়া হয়, যা দাঁড়িয়ে ছিল তা ধসে যায়। কাহিনিটা অতীতের, কাউকে দোষী বানানোর জন্য তা আমার হাতে দেওয়া হয়নি। কিন্তু নিয়মটা আমার। গত সপ্তাহে যে কড়া কথাটা ছুড়ে দিয়েছিলাম, তা আসলে আমাকে ছেড়ে যায়নি। যে উপকারের জন্য কেউ ধন্যবাদ দেয়নি, সেটাও না। দুটোই ঘরে ফেরার পথে। তাই কিছু করার আগে নিজেকে একটা সহজ প্রশ্ন করতে পারি: এটা কি আমি ফেরত পেতে চাইব?",
+    "pointsEn": [
+      "Which deed of mine this week would I be glad to have come back to me, and which would I dread?",
+      "Where am I still waiting for thanks, as though the good I did were only for someone else?",
+      "What am I slowly breaking that I once built with care: a habit of worship, a friendship, someone's trust?",
+      "When something went wrong because of my own choice, whom did I blame first?",
+      "Which wrong do I still need to bring to the Lord who forgives, and to put right with the person I hurt?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে আমার কোন কাজটা ফিরে এলে খুশি হব, আর কোনটা ফিরে আসার কথা ভাবতেই ভয় লাগে?",
+      "কোথায় আমি এখনো ধন্যবাদের আশায় বসে আছি, যেন ভালো কাজটা শুধু অন্যের জন্যই করেছিলাম?",
+      "একসময় যত্ন করে গড়েছিলাম, এখন একটু একটু করে ভাঙছি, এমন কী আছে: ইবাদতের কোনো অভ্যাস, কোনো বন্ধুত্ব, কারও বিশ্বাস?",
+      "নিজের সিদ্ধান্তের কারণে যখন কিছু বিগড়ে গেছে, তখন সবার আগে কাকে দোষ দিয়েছি?",
+      "কোন অন্যায়টা নিয়ে এখনো ক্ষমাশীল রবের কাছে যাওয়া বাকি, আর যাকে কষ্ট দিয়েছি তার সঙ্গে মিটিয়ে নেওয়া বাকি?"
+    ],
+    "lessonEn": "The good you do is for yourself, and the evil you do comes back to you; send out only what you would be glad to receive, and put the rest right today.",
+    "lessonBn": "ভালো যা করেন নিজের জন্যই করেন, আর মন্দ যা করেন তা আপনার কাছেই ফিরে আসে। তাই যা ফেরত পেলে খুশি হবেন শুধু তা-ই করুন, আর বাকিটা আজই শুধরে নিন।"
   }
 };
 
