@@ -1799,6 +1799,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:22": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Marriage Named on Its Own",
+          "bn": "আলাদা করে বলা একটি বিয়ে"
+        },
+        "p": [
+          {
+            "en": "Wa la tankihu ma nakaha aba'ukum mina an-nisa': and do not marry those women whom your fathers married. The verse is 17 Arabic words long, and it has a place to itself. Before it, 4:19 to 4:21 speak of how a wife and a widow are to be treated. After it, 4:23 lists the women of the family who are forbidden. Between them stands this marriage, forbidden in its own sentence, with its own exception and its own blame.",
+            "bn": "ওয়ালা তানকিহূ মা নাকাহা আবাউকুম মিনান নিসা: তোমাদের বাবারা যেসব নারীকে বিয়ে করেছেন, তাদের তোমরা বিয়ে করো না। আয়াতটি আরবিতে ১৭ শব্দের, আর এর জায়গাটাও আলাদা। আগে ৪:১৯ থেকে ৪:২১ আয়াতে বলা হয়েছে স্ত্রী ও বিধবার সঙ্গে কেমন আচরণ করতে হবে। পরে ৪:২৩ আয়াতে আসবে পরিবারের যে নারীরা হারাম, তাঁদের তালিকা। মাঝখানে এই বিয়েটি নিষেধ হয়েছে নিজস্ব এক বাক্যে, নিজস্ব ব্যতিক্রম আর নিজস্ব নিন্দাসহ।"
+          },
+          {
+            "en": "Why does it stand apart? At-Tabari transmits from Ibn 'Abbas (RA) that the people of the Jahiliyya, the time before Islam, held forbidden what is forbidden, except the father's wife and joining two sisters. Al-Qurtubi writes that in some Arab tribes it was customary for a son to take over his father's wife. So the verse meets something people were doing. Ma'arif al-Qur'an asks: how can someone call a woman his mother for a long time and then, once his father has died, make her his wife? The other exception, two sisters, belongs to 4:23.",
+            "bn": "আলাদা কেন? তাবারী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, জাহিলিয়াতের মানুষ, অর্থাৎ ইসলামের আগের যুগের লোকেরা, যা হারাম তা হারামই মানত। বাদ ছিল কেবল বাবার স্ত্রী আর দুই বোনকে একসঙ্গে বিয়ে করা। কুরতুবী লেখেন, আরবের কিছু গোত্রে বাবার স্ত্রীকে ছেলের নিজের করে নেওয়া রেওয়াজ হয়ে গিয়েছিল। তাই আয়াতটি কথা বলছে মানুষের চালু অভ্যাস নিয়ে। মাআরিফুল কুরআন প্রশ্ন তোলে: দীর্ঘদিন যাঁকে মা বলে ডেকেছে, বাবার মৃত্যুর পর তাঁকেই মানুষ স্ত্রী বানায় কী করে? অন্য ব্যতিক্রমটি, অর্থাৎ দুই বোনের কথা, ৪:২৩ আয়াতের বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "She Counted Him as a Son",
+          "bn": "যাকে তিনি ছেলে ভাবতেন"
+        },
+        "p": [
+          {
+            "en": "The commentators connect the verse with a death among the Ansar. Al-Baghawi and al-Qurtubi relay it from Ash'ath ibn Sawwar, and Ibn Kathir from Ibn Abi Hatim, whose chain runs through Ash'ath to an unnamed man of the Ansar. A righteous man died, and his son proposed to the widow. She said she counted him as a son, but she would go to the Messenger of Allah ﷺ and ask. She went, and the verse came down.",
+            "bn": "তাফসীরকারেরা আয়াতটিকে জোড়েন আনসারদের এক মৃত্যুর ঘটনার সঙ্গে। বাগাভী ও কুরতুবী ঘটনাটি আনেন আশআস ইবন সাওয়ার থেকে, আর ইবন কাসীর আনেন ইবন আবী হাতিম থেকে, যাঁর সনদ আশআস হয়ে পৌঁছায় নাম-না-জানা এক আনসারী পর্যন্ত। এক নেককার মানুষ মারা গেলে তাঁর ছেলে বিধবাকে বিয়ের প্রস্তাব দেয়। বিধবা বললেন, তিনি তো তাকে ছেলে বলেই গণ্য করেন, তবু আল্লাহর রাসূল ﷺ-এর কাছে গিয়ে জিজ্ঞেস করবেন। তিনি গেলেন, আর আয়াত নাযিল হলো।"
+          },
+          {
+            "en": "'Ikrima, in at-Tabari, tells it differently. In his account the man who dies in the first report had himself taken over his own father's wife, and he adds other cases, whose people are not named here. So the two reports point to the same family and disagree about who stood where in it. Ibn Kathir sets both down and chooses neither. No tafsir read here grades either report, so nothing is built on their details.",
+            "bn": "তাবারীতে ইকরিমার বর্ণনা অন্যরকম। তাঁর কথায়, প্রথম বর্ণনায় যিনি মারা গেছেন, তিনি নিজেই তাঁর বাবার স্ত্রীকে নিজের করে নিয়েছিলেন। সঙ্গে তিনি আরও কয়েকটি ঘটনার কথা আনেন, সেগুলোর মানুষদের নাম এখানে বলা হলো না। অর্থাৎ দুটি বর্ণনা একই পরিবারের দিকে ইশারা করে, কিন্তু কে কোন জায়গায় ছিল তা নিয়ে মেলে না। ইবন কাসীর দুটোই লিখে রাখেন, কোনোটি বেছে নেন না। এখানে দেখা কোনো তাফসীর বর্ণনা দুটির মান বলেনি, তাই এদের খুঁটিনাটির উপর কিছু দাঁড় করানো হচ্ছে না।"
+          },
+          {
+            "en": "Al-Qurtubi adds a step in time, introduced with it is said. After 4:19 forbade inheriting women against their will, people went on marrying a father's wife with her agreement, until this verse closed it in every case. Here even the consent of both does not open the door. And in Ash'ath's report it is the widow who hesitates. She tells the son he is among the righteous of his people, and still takes her question to the Prophet ﷺ.",
+            "bn": "কুরতুবী 'বলা হয়' কথাটি দিয়ে সময়ের একটা ধাপ যোগ করেন। ৪:১৯ আয়াত জোর করে নারীদের ওয়ারিশ হওয়া নিষেধ করার পরও মানুষ বাবার স্ত্রীকে তাঁর সম্মতি নিয়ে বিয়ে করত। শেষে এই আয়াত সব অবস্থাতেই তা বন্ধ করে দেয়। অর্থাৎ এখানে দুজনের সম্মতিও দরজা খোলে না। আর আশআসের বর্ণনায় দ্বিধাটা আসে বিধবার দিক থেকেই। ছেলেকে তিনি বলেন, তুমি তোমার গোত্রের নেককারদের একজন। তবু প্রশ্নটা নিয়ে যান নবী ﷺ-এর কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Small Word Ma Covers",
+          "bn": "ছোট্ট মা শব্দটির পরিধি"
+        },
+        "p": [
+          {
+            "en": "Much turns on ma, that which, in ma nakaha aba'ukum. The early authorities in at-Tabari, Ibn 'Abbas (RA), Qatada, 'Ikrima and 'Ata', take it of the women: do not marry those your fathers married. Al-Qurtubi calls this the sounder view and lets ma carry the sense of whom. His evidence is how the verse was received: the Companions understood it so, and drew from it that sons may not marry their fathers' wives. As-Sa'di and al-Muyassar gloss it the same way.",
+            "bn": "অনেক কিছু নির্ভর করছে মা নাকাহা আবাউকুম কথাটির মা শব্দের উপর, যার সাধারণ অর্থ 'যা'। তাবারীতে প্রথম যুগের যাঁদের কথা আছে, সেই ইবন আব্বাস (রাঃ), কাতাদা, ইকরিমা ও আতা, তাঁরা এর অর্থ ধরেন নারীদের: বাবারা যাদের বিয়ে করেছেন, তাদের বিয়ে করো না। কুরতুবী এ মতকেই বেশি সঠিক বলেন, মা এখানে 'যাদের' অর্থে। তাঁর দলিল, সাহাবীরা আয়াতটি এভাবেই বুঝেছেন, আর এখান থেকেই জেনেছেন যে ছেলেরা বাবার স্ত্রীকে বিয়ে করতে পারে না। সা'দী ও মুয়াসসারের ব্যাখ্যাও এ রকম।"
+          },
+          {
+            "en": "At-Tabari himself argues otherwise. In Arabic, he says, man is for people and ma for what is not human; had the women alone been meant, the verse would have said man. So he reads ma nakaha as a verbal noun: do not marry by your fathers' kind of marriage, the corrupt forms that Islam does not allow anyone to begin. This takes in the fathers' wives, he answers, along with every other such marriage of the Jahiliyya.",
+            "bn": "তাবারী নিজে অন্য কথা বলেন। তাঁর যুক্তি, আরবিতে মানুষের জন্য আসে মান, আর মানুষ ছাড়া অন্য কিছুর জন্য মা। শুধু নারীদের বোঝালে আয়াতে মান থাকত। তাই মা নাকাহা কথাটির অর্থ তিনি ধরেন 'বিয়ে করা': তোমাদের বাবাদের ধরনে বিয়ে করো না, অর্থাৎ সেই সব ফাসেদ বিয়ে, যা ইসলামে নতুন করে শুরু করা যায় না। কেউ আপত্তি তুললে তাঁর উত্তর, এ অর্থে বাবার স্ত্রীরাও পড়েন, জাহিলিয়াতের এমন আর সব বিয়েও পড়ে।"
+          },
+          {
+            "en": "A third reading, from Ibn Zayd in at-Tabari, turns on the exception: what has passed means relations outside marriage, with women who had never been the fathers' wives. Al-Qurtubi notes that a question of law hangs on this; it is left here to the jurists. The readings differ on how the sentence is built. On none of them does a father's wife become lawful to his son, and this page does not choose between them.",
+            "bn": "তৃতীয় ব্যাখ্যাটি তাবারীতে ইবন যায়দের, আর তার ভিত্তি ব্যতিক্রমের অংশটুকু। তাঁর মতে 'যা আগে হয়ে গেছে' মানে বিয়ের বাইরের সম্পর্ক, এমন নারীদের সঙ্গে যারা কখনো বাবাদের স্ত্রী ছিল না। কুরতুবী জানান, এর সঙ্গে ফিকহের একটা প্রশ্ন জড়িয়ে আছে। সেটা এখানে ফকীহদের হাতেই ছেড়ে দেওয়া হলো। ব্যাখ্যাগুলোর তফাত বাক্যের গাঁথুনি নিয়ে। কোনো ব্যাখ্যাতেই বাবার স্ত্রী ছেলের জন্য হালাল হন না। এ আলোচনা এগুলোর কোনোটিকে বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left Behind, Not Held Against Them",
+          "bn": "পেছনে ফেলা, হিসাবে না ধরা"
+        },
+        "p": [
+          {
+            "en": "Illa ma qad salaf: except what has already passed. At-Tabari takes illa here as but: but what has passed is gone. He relays that Islam came while people were living in such marriages. Allah forbade them to remain in them, and pardoned what they had done in their days of ignorance, not taking them to account for it, if they feared Him and obeyed Him in their Islam. Al-Baghawi and al-Muyassar likewise say it is not held against them.",
+            "bn": "ইল্লা মা কাদ সালাফ: তবে যা আগে হয়ে গেছে। তাবারীর মতে ইল্লা এখানে 'কিন্তু' অর্থে: কিন্তু যা হয়ে গেছে, তা চলে গেছে। তিনি জানান, ইসলাম যখন আসে, কিছু মানুষ তখন এমন বিয়ের মধ্যেই ছিল। আল্লাহ তাদের জন্য সেই সম্পর্কে থেকে যাওয়া হারাম করলেন, আর জাহিলিয়াতে যা করেছিল তা মাফ করে দিলেন। সেজন্য তাদের পাকড়াও করলেন না, যদি তারা ইসলামে এসে আল্লাহকে ভয় করে ও তাঁর কথা মেনে চলে। বাগাভীর কথাও তা-ই, মুয়াসসারেরও: এ নিয়ে তাদের আর ধরা হবে না।"
+          },
+          {
+            "en": "Al-Qurtubi gathers other ways of hearing it. Illa may mean after: after what has passed. It may mean nor: nor what has passed, as some read 4:92. The words may be transposed, so that the exception follows the blame. Or a clause is understood: if you do this you will be held to account, except for what has passed. At-Tabari, on 44:56, also explains our phrase with after; the article there weighs that grammar.",
+            "bn": "কুরতুবী আরও কয়েকটি অর্থ জড়ো করেন। ইল্লা হতে পারে 'পরে' অর্থে: যা হয়ে গেছে তার পরে। হতে পারে 'আর না' অর্থে: যা হয়ে গেছে তা-ও না, যেমন কেউ কেউ ৪:৯২ আয়াত পড়েন। হতে পারে কথার আগ-পিছ হয়েছে, ব্যতিক্রমটা আসলে নিন্দার পরে বসবে। অথবা একটা কথা উহ্য আছে: এমন করলে তোমাদের পাকড়াও করা হবে, তবে যা হয়ে গেছে তা বাদে। ৪৪:৫৬ আয়াতের তাফসীরে তাবারীও আমাদের এই কথাটির অর্থ বলেন 'পরে'। সেখানকার আলোচনায় এ ব্যাকরণ বিস্তারিত আছে।"
+          },
+          {
+            "en": "These few words hold two things together. The pardon is not permission, for those who were in such a marriage had to leave it. And the ban does not reach backwards to make people answer for days gone by. Anyone who has left a wrong behind may hear something here too: stop, and live by what is now known. The years before are with Allah, whom the end of 4:23 calls Forgiving and Merciful.",
+            "bn": "এই অল্প কটি শব্দ দুটি কথা একসঙ্গে ধরে রাখে। মাফ মানে অনুমতি নয়, কারণ যারা এমন বিয়েতে ছিল, তাদের তা ছেড়ে দিতে হয়েছে। আবার নিষেধটা পেছনে গিয়ে পুরোনো দিনের জবাবদিহিও চায় না। যে মানুষ কোনো অন্যায় পেছনে ফেলে এসেছে, সে-ও এখানে নিজের জন্য কিছু শুনতে পারে: থামুন, আর এখন যা জানেন তা মেনে চলুন। আগের বছরগুলো আল্লাহর হাতে। ৪:২৩ আয়াতের শেষে তাঁরই পরিচয় দেওয়া হয়েছে ক্ষমাশীল, দয়ালু বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Blame Without a Pause",
+          "bn": "একটানা নিন্দার তিন কথা"
+        },
+        "p": [
+          {
+            "en": "Innahu kana fahishatan wa maqtan wa sa'a sabila: it was an immorality, hateful, and evil as a way. Al-Qurtubi hears the blame as intense and unbroken, a sign that the deed had reached the far end of ugliness. Al-Baghawi defines fahisha as the ugliest of sins and maqt as the most intense hatred. The last phrase, says Ibn Kathir, means an evil road for whoever walks it.",
+            "bn": "ইন্নাহু কানা ফাহিশাতাও ওয়া মাকতাও ওয়া সাআ সাবীলা: নিশ্চয়ই তা ছিল অশ্লীল কাজ, ঘৃণ্য, আর জঘন্য পথ। কুরতুবীর চোখে এ নিন্দা তীব্র ও একটানা। এতে বোঝা যায়, কাজটা কদর্যতার শেষ সীমায় পৌঁছেছিল। বাগাভী ফাহিশার অর্থ বলেন সবচেয়ে কুৎসিত গুনাহ, আর মাকতের অর্থ সবচেয়ে তীব্র ঘৃণা। শেষ কথাটির অর্থ ইবন কাসীরের ভাষায়, যে এ পথে হাঁটে তার জন্য এ বড় মন্দ রাস্তা।"
+          },
+          {
+            "en": "What of kana, it was? Al-Baghawi calls the verb a sila here, a word that adds no past sense, so the meaning is: it is an immorality. At-Tabari keeps it on the past, on the marriages they used to contract. The first reading shuts the door ahead. The second gives an honest name to what lies behind, just after the exception has pardoned it. A thing can be forgiven and still be called what it was.",
+            "bn": "কানা, অর্থাৎ 'ছিল', কেন? বাগাভী ক্রিয়াটিকে এখানে সিলা বলেন, অর্থাৎ এমন শব্দ যা অতীতের অর্থ যোগ করে না। মানে দাঁড়ায়, কাজটা অশ্লীল। তাবারী একে অতীতেই রাখেন, তারা আগে যেসব বিয়ে করত সেগুলোর উপর। প্রথম অর্থ সামনের দরজা বন্ধ করে দেয়। দ্বিতীয় অর্থ পেছনের জিনিসটাকে তার আসল নামে ডাকে, তা-ও ঠিক মাফের ঘোষণার পরে। কোনো কাজ মাফ হয়ে যেতে পারে, তবু সেটা যা ছিল তা-ই বলা চলে।"
+          },
+          {
+            "en": "Ibn Kathir sets 17:32 beside it. There unlawful relations are called an immorality and an evil way. Here both descriptions return, and maqt is added between them; Ibn Zayd, in at-Tabari, also remarks on the addition. Ibn Kathir explains it: the matter is grave in itself, and it leads a son to hate his own father after marrying his wife.",
+            "bn": "ইবন কাসীর এর পাশে রাখেন ১৭:৩২ আয়াত। সেখানে যিনাকে বলা হয়েছে অশ্লীল কাজ আর মন্দ পথ। এখানে সেই দুই কথাই ফিরে আসে, আর মাঝখানে যোগ হয় মাকত। তাবারীতে ইবন যায়দও এই বাড়তি শব্দটি লক্ষ করেন। ইবন কাসীরের ব্যাখ্যা, ব্যাপারটা এমনিতেই গুরুতর, তার উপর বাবার স্ত্রীকে বিয়ে করার পর ছেলের মনে নিজের বাবার প্রতিই ঘৃণা জন্মায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Hatred Is It?",
+          "bn": "এ ঘৃণা কার?"
+        },
+        "p": [
+          {
+            "en": "Maqt stands in this verse without an owner. The noun comes in four other verses, 35:39, 40:10, 40:35 and 61:3, and in each Allah, or their Lord, is named beside it. Here the commentators say whose it is. 'Ata' answers that Allah hates the doer; al-Baghawi, that the deed brings on Allah's hatred. As-Sa'di widens it: hatred from Allah and from people, and more, the son comes to hate his father and the father his son, although the son is commanded to honour him.",
+            "bn": "এ আয়াতে মাকত শব্দটি এসেছে, কিন্তু ঘৃণাটা কার তা বলা হয়নি। শব্দটি আরও চারটি আয়াতে আছে, ৩৫:৩৯, ৪০:১০, ৪০:৩৫ ও ৬১:৩, আর প্রতিটিতে পাশেই আছে আল্লাহর নাম বা 'তাদের রব' কথাটি। এখানে তাই তাফসীরকারেরা বলে দেন ঘৃণাটা কার। আতার উত্তর, যে এ কাজ করে আল্লাহ তাকে ঘৃণা করেন। বাগাভী বলেন, কাজটা আল্লাহর ঘৃণা ডেকে আনে। সা'দী আরও ছড়িয়ে দেন: ঘৃণা আল্লাহর দিক থেকে, মানুষের দিক থেকেও। এমনকি ছেলে বাবাকে আর বাবা ছেলেকে ঘৃণা করতে শুরু করে, অথচ ছেলেকে বাবার সঙ্গে সদাচরণের হুকুম দেওয়া হয়েছে।"
+          },
+          {
+            "en": "Ibn Kathir explains that last point from ordinary temper. Usually, he says, a man who marries a woman dislikes the husband she had before; in this marriage that husband is his own father. It is a remark about what often happens, and no blame on a widow who remarries: 2:234 leaves her free, once her waiting period ends, to do with herself what is acceptable. The harm he sees is a father turned into his son's rival.",
+            "bn": "শেষ কথাটা ইবন কাসীর বোঝান মানুষের সাধারণ স্বভাব দিয়ে। তিনি বলেন, সাধারণত কেউ কোনো নারীকে বিয়ে করলে তাঁর আগের স্বামীকে অপছন্দ করে। আর এ বিয়েতে আগের স্বামী তার নিজেরই বাবা। এটা যা প্রায়ই ঘটে তা নিয়ে তাঁর মন্তব্য, যে বিধবা আবার বিয়ে করেন তাঁর কোনো দোষ নয়। ২:২৩৪ আয়াত ইদ্দত শেষে তাঁকে নিজের ব্যাপারে ন্যায়সঙ্গত সিদ্ধান্ত নেওয়ার পথ খোলা রেখেছে। ইবন কাসীর যে ক্ষতিটা দেখান তা হলো, বাবা হয়ে দাঁড়ান ছেলের প্রতিদ্বন্দ্বী।"
+          },
+          {
+            "en": "The Arabs already had a name for it. Asked about nikah al-maqt, the hateful marriage, Ibn al-A'rabi said, in al-Qurtubi, that it is a man marrying his father's wife after he divorces her or dies. A child born of it, say Ibn 'Arafa and al-Baghawi, was given a name from the same root. So people practised it and called it hateful at once. That name for the child was theirs, not the Quran's. The verse blames the marriage, and 35:18 says no soul bears another's burden.",
+            "bn": "আরবদের কাছে এর একটা নাম আগে থেকেই ছিল। কুরতুবীতে আছে, ইবনুল আ'রাবীকে নিকাহুল মাকত, অর্থাৎ ঘৃণ্য বিয়ে সম্পর্কে জিজ্ঞেস করা হলে তিনি বলেন, বাবা তালাক দিলে বা মারা গেলে ছেলে তাঁর স্ত্রীকে বিয়ে করলে সেটাই এই বিয়ে। ইবন আরাফা ও বাগাভী বলেন, এ বিয়ের সন্তানকেও ডাকা হতো একই ধাতুর একটা নামে। অর্থাৎ মানুষ কাজটা করতও, আবার ঘৃণ্যও বলত। সন্তানের ওই নাম তাদের দেওয়া, কুরআনের নয়। আয়াতের নিন্দা বিয়েটার উপর, আর ৩৫:১৮ আয়াত বলে, কেউ অন্যের বোঝা বইবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Respect That Outlives the Father",
+          "bn": "বাবার পরেও যে সম্মান থাকে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir opens with the reason: Allah forbade the wives of fathers in honour of the fathers and out of respect for them. So much so, he says, that the contract alone forbids her to the son, and on this there is consensus. Ibn 'Abbas (RA), in at-Tabari, says every woman your father married is forbidden to you, whether he consummated the marriage or not. 'Ata' was asked about a man who divorces a wife he has not yet seen: may his son marry her? He answered with this verse.",
+            "bn": "ইবন কাসীর শুরুতেই কারণটা বলেন: আল্লাহ বাবাদের স্ত্রীদের হারাম করেছেন বাবাদেরই সম্মানে, তাঁদের মর্যাদা ও শ্রদ্ধা রাখতে। তাঁর কথায়, এতটাই যে শুধু আকদ হলেই তিনি ছেলের জন্য হারাম হয়ে যান, আর এতে ইজমা আছে। তাবারীতে ইবন আব্বাস (রাঃ) বলেন, তোমার বাবা যে নারীকেই বিয়ে করেছেন, মিলন হোক বা না হোক, তিনি তোমার জন্য হারাম। আতাকে জিজ্ঞেস করা হয়েছিল, কেউ বিয়ে করে স্ত্রীকে দেখার আগেই তালাক দিলে তাঁকে কি তার ছেলে বিয়ে করতে পারে? তিনি এই আয়াত দিয়েই জবাব দেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an points to the wording: nothing in it makes consummation a condition. As-Sa'di extends fathers upward, the father however high, so a grandfather's wife is included. Ibn Kathir then turns to a greater case. The wives of the Prophet ﷺ were forbidden to the community because they are its mothers, and he is like a father to it; his right, indeed, is greater than that of fathers. The articles on 33:6 and 33:53 carry that subject.",
+            "bn": "মাআরিফুল কুরআন ধরিয়ে দেয়, আয়াতের ভাষায় মিলনের কোনো শর্ত নেই। সা'দী বাবা শব্দটিকে উপরের দিকে নিয়ে যান, বাবা যত উপরেরই হোন। তাই দাদার স্ত্রীও এর ভেতরে পড়েন। এরপর ইবন কাসীর যান আরও বড় এক প্রসঙ্গে। নবী ﷺ-এর স্ত্রীরা উম্মাহর জন্য হারাম, কারণ তাঁরা উম্মাহর মা, আর তিনি উম্মাহর কাছে বাবার মতো। বরং তাঁর হক বাবাদের হকের চেয়েও বড়। এ বিষয়ের আলোচনা আছে ৩৩:৬ ও ৩৩:৫৩ আয়াতে।"
+          },
+          {
+            "en": "No tafsir read here attaches to the verse a hadith that its collector calls sound. Al-Baghawi and Ibn Kathir bring al-Bara' ibn 'Azib's (RA) account of an uncle sent with a banner over such a case, found in Abu Dawud (4457) and graded hasan gharib by at-Tirmidhi (1362). It is only mentioned here: it was a judgement on the Prophet's ﷺ own authority, and it hands nothing to any private person.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে এমন হাদীস জোড়েনি, যাকে তার সংকলক নিজে সহীহ বলেছেন। বাগাভী ও ইবন কাসীর বারা ইবন আযিব (রাঃ)-এর একটা বর্ণনা আনেন, যেখানে এমন এক ঘটনায় তাঁর চাচা বা মামাকে পতাকাসহ পাঠানো হয়। বর্ণনাটি আবু দাঊদে (৪৪৫৭) আছে, আর তিরমিযী (১৩৬২) একে হাসান গরীব বলেছেন। এখানে শুধু উল্লেখ করা হলো। সেটা ছিল নবী ﷺ-এর নিজের কর্তৃত্বে দেওয়া ফয়সালা, কোনো সাধারণ মানুষের হাতে তা কিছুই তুলে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Custom Refused, a Father Honoured",
+          "bn": "প্রথা বাতিল, বাবার মান অটুট"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di says why this road is evil: it belongs to the customs of the Jahiliyya, which Islam came to raise people above and to disown. So the word fathers does two things in the verse: a father's honour is protected, and a father's custom is refused. In 2:170 people answer revelation by saying they will follow what they found their fathers doing. This verse shows how to love one's fathers without giving that answer.",
+            "bn": "পথটা মন্দ কেন, সা'দী তার কারণ বলেন: এটা জাহিলিয়াতের একটা প্রথা, আর ইসলাম এসেছে মানুষকে এসব থেকে পবিত্র রাখতে, এসবের সঙ্গে সম্পর্ক চুকিয়ে দিতে। তাই বাবা শব্দটি আয়াতে দুটি কাজ করে: বাবার সম্মান রক্ষা পায়, আর বাবার প্রথা বাতিল হয়। ২:১৭০ আয়াতে মানুষ ওহীর জবাবে বলে, আমরা বাপ-দাদাদের যে পথে পেয়েছি সে পথেই চলব। ওই জবাব না দিয়েও বাপ-দাদাদের কীভাবে ভালোবাসা যায়, এ আয়াত তা দেখিয়ে দেয়।"
+          },
+          {
+            "en": "What the verse does not license should be said plainly. It describes a custom of some Arabs before Islam, closes it, and pardons what had passed. It gives nobody a warrant against any living person, family or people, and no contempt for a child, a convert's past or a widow. Its prohibition is addressed to the men who would marry; it lays no blame on the woman. A real case, with its own details of contract or divorce, belongs with a qualified scholar.",
+            "bn": "আয়াতটি কিসের অনুমতি দেয় না, তা সোজাসুজি বলা দরকার। এখানে আছে ইসলামের আগের কিছু আরবের একটা প্রথার বর্ণনা। আয়াত সেটা বন্ধ করেছে, আর যা হয়ে গেছে তা মাফ করেছে। জীবিত কোনো মানুষ, পরিবার বা জাতির বিরুদ্ধে এতে কোনো ছাড়পত্র নেই। কোনো সন্তানকে, নতুন মুসলিমের অতীতকে বা কোনো বিধবাকে হেয় করার সুযোগও নেই। নিষেধটা বলা হয়েছে যে পুরুষেরা বিয়ে করতে চায় তাদের, নারীর উপর কোনো দোষ চাপানো হয়নি। বাস্তব কোনো ঘটনায় আকদ বা তালাকের খুঁটিনাটি থাকে, সেটা নিয়ে যেতে হবে যোগ্য আলিমের কাছে।"
+          },
+          {
+            "en": "In most homes the verse now arrives more quietly: a stepmother, or a widow with no blood tie to her husband's children. She can never be a match for his sons, so nothing stands in the way of plain respect. Visit her after he is gone. Hand her the share 4:12 gives her before she has to ask. And keep the prayer of 17:24 for those who raised you: my Lord, have mercy upon them, as they brought me up when I was small.",
+            "bn": "আজ বেশির ভাগ ঘরে আয়াতটি আসে আরও নীরবে: একজন সৎমা, কিংবা এমন এক বিধবা, স্বামীর সন্তানদের সঙ্গে যাঁর রক্তের সম্পর্ক নেই। স্বামীর ছেলেদের সঙ্গে তাঁর বিয়ের প্রশ্ন কোনোদিন উঠবে না, তাই সহজ সম্মানের পথে কোনো বাধাও নেই। বাবা চলে যাওয়ার পরও তাঁকে দেখতে যান। ৪:১২ আয়াত তাঁকে যে অংশ দিয়েছে, চাওয়ার আগেই তা তাঁর হাতে তুলে দিন। আর যাঁরা আপনাকে বড় করেছেন, তাঁদের জন্য ১৭:২৪ আয়াতের দোয়াটি করুন: হে আমার রব, তাঁদের উপর রহম করুন, যেমন তাঁরা ছোটবেলায় আমাকে লালন-পালন করেছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "4:23": {
     "sections": [
       {

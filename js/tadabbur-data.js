@@ -59893,6 +59893,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not read an untroubled life as proof that you are in the right; use the time you are given to turn back and do good before it ends.",
     "lessonBn": "ঝামেলাহীন জীবনকে নিজের ঠিক থাকার প্রমাণ ভাববেন না। যে সময় পেয়েছেন তা ফুরানোর আগেই ফিরে আসুন আর ভালো কাজে লাগান।"
+  },
+  "4:22": {
+    "reflectionEn": "Before the long list of relatives a man may never marry, the Quran sets one case apart: the woman his father married. A son may have eaten at her table, called her by a mother's name, stood beside her at his father's grave. Yet people had made it a custom, and its age had made it look normal. The verse does not argue with how old it is. It calls it indecent, hateful, an evil way. And in the same breath it lifts the past off the shoulders of those who stop: except what has already passed. Not everything handed down is worth keeping. What have I received from those before me that I have never weighed? And what old wrong can I leave behind today without despair?",
+    "reflectionBn": "যাদের কখনো বিয়ে করা যায় না, তাঁদের লম্বা তালিকার আগে কুরআন একজনের কথা আলাদা করে বলে: বাবার স্ত্রী। ছেলে হয়তো তাঁর হাতের রান্না খেয়েছে, তাঁকে মা বলে ডেকেছে, বাবার কবরের পাশে তাঁর সঙ্গে দাঁড়িয়েছে। তবু মানুষ এটাকে রেওয়াজ বানিয়ে ফেলেছিল, আর রেওয়াজ পুরোনো হলে স্বাভাবিক মনে হয়। কত দিনের পুরোনো, আয়াত সে হিসাবে যায় না। সোজা বলে দেয়: এ অশ্লীল, ঘৃণ্য, মন্দ পথ। আবার একই সঙ্গে যারা থেমে যায় তাদের কাঁধ থেকে অতীতের ভার নামিয়ে দেয়: তবে যা আগে হয়ে গেছে। হাতে হাতে পাওয়া সবকিছু ধরে রাখার মতো নয়। আগের মানুষদের কাছ থেকে এমন কী পেয়েছি, যা কোনোদিন যাচাই করে দেখিনি? আর কোন পুরোনো অন্যায় আজই পেছনে ফেলে আসতে পারি, নিরাশ না হয়ে?",
+    "pointsEn": [
+      "Which custom in my family do I keep only because it has always been there, and have I ever asked what Allah says of it?",
+      "If I have a stepmother, or someone who raised me without a tie of blood, does she feel respected by me?",
+      "How do I honour the people my father or mother loved, now and after my parents are gone?",
+      "What wrong have I already left behind but still carry as if it had never been forgiven?",
+      "When something is called normal around me, do I let its being common decide the matter for me?"
+    ],
+    "pointsBn": [
+      "আমাদের পরিবারের কোন রেওয়াজটা আমি শুধু বরাবর চলে আসছে বলেই মানি? আল্লাহ এ নিয়ে কী বলেন, কখনো কি জানতে চেয়েছি?",
+      "আমার যদি সৎমা থাকেন, কিংবা রক্তের সম্পর্ক ছাড়াই কেউ আমাকে বড় করে থাকেন, তিনি কি আমার কাছে সম্মান পান?",
+      "বাবা বা মা যাঁদের ভালোবাসতেন, আমি তাঁদের কীভাবে সম্মান করি? মা-বাবা চলে যাওয়ার পরও কি করব?",
+      "কোন অন্যায় আমি ছেড়ে এসেছি, অথচ এখনো এমনভাবে বয়ে বেড়াচ্ছি যেন তা কোনোদিন মাফ হয়নি?",
+      "চারপাশের মানুষ যখন কোনো কিছুকে স্বাভাবিক বলে, সবাই করে বলেই কি আমি সেটা মেনে নিই?"
+    ],
+    "lessonEn": "Honour those your parents honoured, let no old custom make a wrong thing right, and once you have turned from a past mistake, leave it with Allah's pardon.",
+    "lessonBn": "মা-বাবা যাঁদের মান দিতেন, আপনিও তাঁদের মান দিন। পুরোনো রেওয়াজ বলে কোনো অন্যায়কে ঠিক ভাববেন না। আর অতীতের ভুল থেকে ফিরে এলে তা আল্লাহর ক্ষমার হাতে ছেড়ে দিন।"
   }
 };
 
