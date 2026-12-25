@@ -7007,6 +7007,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:79": {
+    "sections": [
+      {
+        "h": {
+          "en": "The First Errand Explained",
+          "bn": "প্রথম কাজের ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Amma as-safinatu fa-kanat li-masakina ya'maluna fi al-bahr: as for the ship, it belonged to poor people working at sea. After the parting of 18:78, al-Khidr gives the reasons he had held back, in the order the deeds were done, and the ship comes first. Ibn Kathir introduces the verse as the explanation of a matter whose meaning had been unclear to Musa (AS), who had objected to its outward side, while Allah had made its inner side known to al-Khidr. At-Tabari unfolds the sentence: as for my doing what I did with the ship, it was because it belonged to poor people.",
+            "bn": "আম্মাস সাফীনাতু ফাকানাত লিমাসাকীনা ইয়া'মালূনা ফিল বাহর: নৌকাটি ছিল কিছু মিসকীনের, তারা সমুদ্রে কাজ করত। ১৮:৭৮ আয়াতে বিদায়ের ঘোষণা হয়ে গেছে। এবার খিযির এতক্ষণ না-বলা কারণগুলো খুলে বলছেন, কাজগুলো যে ক্রমে ঘটেছিল সেই ক্রমেই। নৌকার কথা তাই সবার আগে। ইবন কাসীর আয়াতটির পরিচয় দেন এভাবে: যে বিষয়ের অর্থ মূসা (আঃ)-এর কাছে অস্পষ্ট ছিল আর যার বাইরের দিকটায় তিনি আপত্তি তুলেছিলেন, এ তারই ব্যাখ্যা। ভেতরের দিকটা আল্লাহ খিযিরকে জানিয়ে দিয়েছিলেন। তাবারী বাক্যটি খুলে বলেন: নৌকার সঙ্গে আমি যা করেছি তার কারণ, নৌকাটি ছিল কিছু মিসকীন মানুষের।"
+          },
+          {
+            "en": "Musa's question on board had been about people: have you holed it to drown its people? (18:71). The answer begins with the same people. Before any word about a king, al-Khidr says whose ship it was and how they lived. The verse then gives his intention, and only at its end the danger, so the listener learns who was being protected before learning from what. Musa (AS) had spoken up for the crew, and the reason he now hears is for their sake. The two men had been given different knowledge, but they were never on opposite sides of those people.",
+            "bn": "নৌকায় দাঁড়িয়ে মূসা (আঃ)-এর প্রশ্নটা ছিল মানুষ নিয়ে: আরোহীদের ডুবিয়ে দেওয়ার জন্যই কি এতে ছিদ্র করলেন? (১৮:৭১)। জবাবও শুরু হয় সেই মানুষদের দিয়ে। রাজার কথা তোলার আগেই খিযির জানান নৌকাটা কাদের, আর তাদের দিন চলে কীভাবে। এরপর আসে তাঁর ইচ্ছার কথা, আর বিপদের কথা একেবারে শেষে। শ্রোতা তাই আগে জানে কাদের বাঁচানো হচ্ছিল, পরে জানে কীসের হাত থেকে। মূসা (আঃ) কথা বলেছিলেন এই মানুষগুলোর পক্ষে, আর এখন যে কারণ শুনছেন তা-ও তাদেরই ভালোর জন্য। দুজনকে দেওয়া জ্ঞান ছিল আলাদা, কিন্তু ওই মানুষদের ব্যাপারে তাঁরা কখনোই দুই পক্ষে ছিলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who the Boatmen Were",
+          "bn": "নৌকার মালিক কারা ছিল"
+        },
+        "p": [
+          {
+            "en": "Masakin is the plural of miskin, and the commentators do not all hear it alike. Ibn Kathir takes it as plain poverty: the owners were poor people who had nothing else to benefit from besides this ship. The Muyassar says they were needy, not possessing what would suffice them and meet their need, and that they worked on the ship at sea in pursuit of a living. Ibn Kathir then adds, under the words it was said, that they were orphans. He names no source for it.",
+            "bn": "মাসাকীন শব্দটি মিসকীনের বহুবচন। তাফসীরকারেরা সবাই একে একভাবে বোঝেননি। ইবন কাসীর নেন সোজা দারিদ্র্যের অর্থ: মালিকেরা ছিল এমন গরিব মানুষ, এই নৌকা ছাড়া যাদের কাজে লাগানোর মতো আর কিছুই ছিল না। মুয়াসসার বলে, তারা ছিল অভাবী, প্রয়োজন মেটানোর মতো যথেষ্ট সম্পদ তাদের ছিল না; রিযিকের খোঁজে তারা নৌকাটি নিয়ে সমুদ্রে কাজ করত। এরপর ইবন কাসীর 'বলা হয়েছে' কথাটি দিয়ে যোগ করেন যে তারা ছিল এতিম। এর কোনো সূত্র তিনি দেন না।"
+          },
+          {
+            "en": "Al-Qurtubi records a different view, also opened with it is said: they were traders. They were called masakin because they were travellers with little, out on the deep of the sea, too weak to push back a calamity, so that their state drew pity. In the same way, he explains, you say miskin of a rich man who has fallen into trouble. His own conclusion keeps the two senses close. The more apparent meaning, he writes, is that the ship belonged to weak people who ought to be treated with compassion, and Allah knows best.",
+            "bn": "কুরতুবী ভিন্ন একটি মতও আনেন, সেটিরও শুরু 'বলা হয়েছে' দিয়ে: তারা ছিল ব্যবসায়ী। তবু তাদের মিসকীন বলা হয়েছে, কারণ তারা ছিল অল্প সম্বলের মুসাফির, মাঝসমুদ্রে, বিপদ ঠেকানোর শক্তি যাদের নেই। এমন অবস্থা দেখলে মায়া জাগে। তিনি বুঝিয়ে দেন, বিপদে পড়া ধনী মানুষকেও তো লোকে মিসকীন বলে। তাঁর নিজের সিদ্ধান্তে দুই অর্থ কাছাকাছিই থাকে। তিনি লেখেন, বেশি স্পষ্ট অর্থ হলো, নৌকাটি ছিল দুর্বল কিছু মানুষের, যাদের প্রতি দরদ দেখানো উচিত। আর আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "Reports go further than the verse. Ka'b is cited by al-Baghawi and al-Qurtubi, and in Ma'arif al-Qur'an, for ten brothers, five of them chronically ill and five working at sea; al-Qurtubi also has a version with seven owners. None of the three gives a chain or a grading, so nothing here is built on the number. As-Sa'di stays with the wording itself. That they were poor people working at sea, he says, calls for being gentle with them and merciful towards them.",
+            "bn": "আয়াত যতটুকু বলেছে, কিছু বর্ণনা তার চেয়ে এগিয়ে যায়। বাগাভী, কুরতুবী আর মাআরিফুল কুরআনে কা'বের কথা এসেছে: তারা ছিল দশজন ভাই, পাঁচজন দীর্ঘদিনের রোগী, পাঁচজন সমুদ্রে কাজ করত। কুরতুবীতে সাতজন মালিকের কথাও আছে। তিনজনের কেউই সনদ বা মান উল্লেখ করেননি। তাই সংখ্যাটার উপর এখানে কিছু দাঁড় করানো হলো না। সা'দী থাকেন আয়াতের শব্দের কাছেই। তিনি বলেন, তারা মিসকীন, সমুদ্রে খেটে খায়, এ কথাটাই দাবি করে যে তাদের প্রতি কোমল হতে হবে, দয়া করতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Owning a Ship, Still Poor",
+          "bn": "নৌকা আছে, তবু মিসকীন"
+        },
+        "p": [
+          {
+            "en": "How can people who own a ship be called poor? Al-Baghawi draws a point from it: the verse is evidence that a miskin, even if he owns something, does not lose the name when what he owns does not meet his needs. He reads their work in the same light: they took hire and earned by the ship. Ma'arif al-Qur'an, citing Tafsir Mazhari, reasons likewise. A ship is worth no small sum, yet its owners were still called masakin, because it was tied up in earning what they basically needed.",
+            "bn": "যাদের নিজের নৌকা আছে, তারা মিসকীন হয় কীভাবে? বাগাভী এখান থেকে একটি কথা বের করেন: এ আয়াত প্রমাণ করে, মিসকীনের হাতে কিছু সম্পদ থাকলেও তার মিসকীন নামটা ঘোচে না, যদি সে সম্পদে তার প্রয়োজন না মেটে। তাদের কাজটাও তিনি একই আলোয় দেখেন: তারা ভাড়া খেটে নৌকা দিয়ে রোজগার করত। তাফসীরে মাযহারীর সূত্রে মাআরিফুল কুরআনের যুক্তিও একই রকম। নৌকার দাম তো কম নয়, তবু মালিকদের মিসকীনই বলা হয়েছে। কারণ, নৌকাটা আটকে ছিল তাদের একান্ত জরুরি প্রয়োজনের রোজগারে।"
+          },
+          {
+            "en": "Behind this stands an old discussion of two words, faqir and miskin. Al-Qurtubi notes that the verse was used as evidence by those who say that the miskin is better off than the faqir. The views on that pair are set out under 9:60, where as-Sa'di measures both by how much of what they need they can find. These are the definitions of the scholars named. Who may receive zakah is a question for 9:60 and for people of knowledge, and this article rules nothing on it.",
+            "bn": "এর পেছনে আছে দুটি শব্দ নিয়ে পুরোনো এক আলোচনা: ফকীর ও মিসকীন। কুরতুবী জানান, যাঁরা বলেন মিসকীনের অবস্থা ফকীরের চেয়ে ভালো, তাঁরা এ আয়াতকে দলিল করেছেন। শব্দ দুটি নিয়ে মতগুলো ৯:৬০ আয়াতের আলোচনায় আছে। সেখানে সা'দী দুজনকেই মাপেন প্রয়োজনের কতটুকু তাদের জোটে তা দিয়ে। সংজ্ঞাগুলো এখানে নাম নেওয়া আলিমদেরই। যাকাত কে পেতে পারে, সে প্রশ্নের জায়গা ৯:৬০ আয়াত আর আলিমদের কাছে। এ লেখা তাতে কোনো ফয়সালা দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Give It a Flaw",
+          "bn": "খুঁত করে দেওয়ার উদ্দেশ্য"
+        },
+        "p": [
+          {
+            "en": "Fa-aradtu an a'ibaha: so I wanted to give it a fault. Al-Baghawi and al-Qurtubi gloss the verb alike, to make it a thing with a defect, and al-Qurtubi adds the usage: 'ibtu ash-shay'a fa-'aba, I marred the thing and it became marred. At-Tabari names the fault, the hole he had made in it, and brings Mujahid's gloss through his chains: I hole it. The aim was a flaw, not a wreck, and the rest of the verse shows what the flaw was for.",
+            "bn": "ফাআরাদতু আন আ'ঈবাহা: তাই আমি চাইলাম একে খুঁতযুক্ত করে দিতে। ক্রিয়াটির অর্থ বাগাভী ও কুরতুবী একইভাবে বলেন: জিনিসটাকে ত্রুটিযুক্ত করা। কুরতুবী আরবি ব্যবহারও দেখান: ইবতুশ শাইআ ফাআবা, আমি জিনিসটায় খুঁত করলাম আর তাতে খুঁত হলো। খুঁতটা কী, তাবারী তা বলে দেন: যে ছিদ্র তিনি করেছিলেন। মুজাহিদের ব্যাখ্যাও তিনি নিজের সনদে আনেন: আমি তাতে ছিদ্র করি। উদ্দেশ্য ছিল একটা খুঁত, নৌকা ধ্বংস করা নয়। সেই খুঁত কী কাজে লাগবে, তা জানায় আয়াতের বাকি অংশ।"
+          },
+          {
+            "en": "As-Sa'di puts the purpose into one sentence: I wanted to hole it so that there would be a fault in it, and it would be safe from that oppressor. Ibn Kathir says the same from the owners' side: to turn the king away from it because of its fault, so that its poor owners could benefit from it. Notice too that al-Khidr says I wanted here, and your Lord wanted in 18:82. What the commentators draw from that difference, as manners in speaking of Allah, is told under 18:82 and 26:80.",
+            "bn": "উদ্দেশ্যটা সা'দী এক বাক্যে গুছিয়ে দেন: আমি ছিদ্র করতে চাইলাম যাতে এতে একটা খুঁত থাকে, আর নৌকাটা ওই যালিমের হাত থেকে বেঁচে যায়। ইবন কাসীর একই কথা বলেন মালিকদের দিক থেকে: খুঁতের কারণে রাজা যেন একে ছেড়ে দেয়, আর গরিব মালিকেরা যেন এর উপকার পায়। আরেকটি কথা খেয়াল করুন: এখানে খিযির বলেন 'আমি চাইলাম', আর ১৮:৮২ আয়াতে বলেন 'আপনার রব চাইলেন'। এই তফাত থেকে তাফসীরকারেরা আল্লাহর ব্যাপারে কথা বলার যে আদব বের করেন, তা আছে ১৮:৮২ ও ২৬:৮০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Way the King Lay",
+          "bn": "রাজা ছিল কোন দিকে"
+        },
+        "p": [
+          {
+            "en": "Wa-kana wara'ahum malikun: and beyond them there was a king. Wara' commonly means behind, and here the sides part. Qatada says ahead of them, and compares 45:10, where Hell is wara' people although it lies in front of them. Al-Qurtubi says that most take it so. Al-Baghawi, citing 14:16, calls it the sounder view, and the Muyassar gives the same. Another view, in al-Baghawi and al-Qurtubi, keeps the usual meaning: the king was behind them, and their way back led past him.",
+            "bn": "ওয়া কানা ওয়ারাআহুম মালিকুন: আর তাদের ওপারে ছিল এক রাজা। ওয়ারা শব্দের সাধারণ অর্থ পেছনে, আর এখানেই মত ভাগ হয়ে যায়। কাতাদা বলেন, তাদের সামনে। তিনি তুলনা দেন ৪৫:১০ আয়াতের সঙ্গে; সেখানে জাহান্নামকে মানুষের ওয়ারা বলা হয়েছে, অথচ তা তাদের সামনে। কুরতুবী বলেন, অধিকাংশের মত এটাই। বাগাভী ১৪:১৬ আয়াত টেনে একে বেশি শুদ্ধ বলেন, মুয়াসসারও এ অর্থই দেয়। বাগাভী ও কুরতুবীতে অন্য একটি মতও আছে, যেখানে শব্দের চেনা অর্থই থাকে: রাজা ছিল তাদের পেছনে, আর ফেরার পথ ছিল তার পাশ দিয়ে।"
+          },
+          {
+            "en": "At-Tabari also glosses it as ahead of them, but he explains why the word fits. What lies in front of you can be called wara' because you are going to meet it as it is going to meet you, so it is as though it were behind you and you in front of it. Ibn 'Atiyya, in al-Qurtubi, keeps the word in its own sense and reads it of time: after these people and their work and effort comes the king's seizure. The same word is weighed under 23:100 and 45:10. On every one of these readings, the meeting with the king was still to come.",
+            "bn": "তাবারীও অর্থ করেন 'তাদের সামনে', তবে শব্দটা কেন খাটে তা-ও বুঝিয়ে দেন। সামনের জিনিসকে ওয়ারা বলা যায়, কারণ আপনি তার দেখা পেতে চলেছেন, সে-ও আপনার দেখা পেতে চলেছে। তাই সে যেন আপনার পেছনে, আর আপনি তার সামনে। কুরতুবীতে ইবন আতিয়্যা শব্দটিকে তার নিজের অর্থেই রাখেন, তবে সময়ের হিসাবে: এই মানুষগুলোর কাজ আর চেষ্টার পরে আসছে রাজার কেড়ে নেওয়া। একই শব্দের আলোচনা আছে ২৩:১০০ ও ৪৫:১০ আয়াতে। প্রতিটি মতেই রাজার মুখোমুখি হওয়াটা তখনো বাকি ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Every Ship Was Taken",
+          "bn": "সব নৌকাই যদি নিয়ে নেয়"
+        },
+        "p": [
+          {
+            "en": "Ya'khudhu kulla safinatin ghasba: taking every ship by force. At-Tabari stops here to put an objection in a questioner's mouth. If the king was taking all ships, the faulty and the sound, what good did the hole do for the ship's owners, and how could al-Khidr give the king as his reason? At-Tabari answers that the king took every sound ship by force and left the faulty alone.",
+            "bn": "ইয়া'খুযু কুল্লা সাফীনাতিন গাসবা: সে জোর করে প্রতিটি নৌকা কেড়ে নিত। তাবারী এখানে থেমে এক প্রশ্নকারীর মুখে আপত্তি তোলেন। রাজা যদি ভালো আর খুঁতওয়ালা সব নৌকাই নিয়ে নেয়, তবে ছিদ্র করে মালিকদের কী লাভ হলো? আর খিযির রাজার কথাটা কারণ হিসেবেই বা বলেন কীভাবে? তাবারীর জবাব: রাজা জোর করে নিত প্রতিটি ভালো নৌকা, আর খুঁতওয়ালাগুলো ছেড়ে দিত।"
+          },
+          {
+            "en": "And what shows that this is the meaning? At-Tabari points back into the verse itself: so I wanted to give it a fault. By these words, he says, al-Khidr made plain that he damaged it only because the king did not trouble the faulty ones, and this was enough, without the verse having to say every sound ship. Ibn Kathir, al-Baghawi, as-Sa'di and the Muyassar all read the phrase the same way, as every good ship.",
+            "bn": "এটাই যে অর্থ, তার প্রমাণ কী? তাবারী আঙুল তোলেন আয়াতেরই দিকে: তাই আমি চাইলাম একে খুঁতযুক্ত করে দিতে। তিনি বলেন, এ কথাতেই খিযির পরিষ্কার করে দিয়েছেন যে খুঁত করার একমাত্র কারণ, খুঁতওয়ালা নৌকায় রাজা হাত দিত না। এটুকুই যথেষ্ট ছিল, 'প্রতিটি ভালো নৌকা' বলার আর দরকার পড়েনি। ইবন কাসীর, বাগাভী, সা'দী আর মুয়াসসারও কথাটা এভাবেই নেন: প্রতিটি ভালো নৌকা।"
+          },
+          {
+            "en": "Ghasb is taking by force, and as-Sa'di adds that he took them wrongfully. Ibn Kathir calls the king one of the oppressors. His name is not settled. Shu'ayb al-Jaba'i has Hudad ibn Budad, a name that al-Qurtubi and Ibn Kathir say al-Bukhari mentions too; others have al-Julanda, and Ibn Ishaq gives another form. The verse leaves him unnamed, and nothing depends on it. The owners had no news of him, says al-Qurtubi, and a report in al-Baghawi says the same. For them there was only the hole.",
+            "bn": "গাসব মানে জোর করে নেওয়া। সা'দী যোগ করেন, সে তা নিত যুলুম করে। ইবন কাসীর রাজাকে বলেন যালিমদের একজন। তার নাম নিশ্চিত নয়। শুআইব আল-জাবাঈ বলেন হুদাদ ইবন বুদাদ; কুরতুবী ও ইবন কাসীর জানান, বুখারীতেও এ নাম এসেছে। অন্যরা বলেন জুলান্দা, আর ইবন ইসহাক দেন আরেকটি রূপ। আয়াত তার নাম বলেনি, নামের উপর কিছু নির্ভরও করে না। কুরতুবী বলেন, মালিকেরা এই রাজার খবর জানত না; বাগাভীর আনা এক বর্ণনাতেও তা-ই আছে। তাদের কাছে ছিল শুধু একটা ছিদ্র।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Passed By, Then Mended",
+          "bn": "ছেড়ে গেল, তারপর মেরামত"
+        },
+        "p": [
+          {
+            "en": "What became of the ship? For the wisdom of the hole al-Qurtubi turns to Sahih Muslim. The words stand in Muslim 2380, a very long hadith on the journey that Ubayy ibn Ka'b (RA) heard from the Prophet ﷺ. Only its lines on the ship are given here: 'As for the boat, it belonged to the poor people working on the river and I intended to damage it for there was ahead of them (a king) who seized boats by force. (When he came) to catch hold of it he found it a damaged boat, so he spared it (and later on) it was set right with wood.'",
+            "bn": "নৌকাটার শেষে কী হলো? ছিদ্রের হিকমত দেখাতে কুরতুবী যান সহীহ মুসলিমে। কথাগুলো আছে মুসলিমের ২৩৮০ নম্বরে, সফরের খুব দীর্ঘ এক হাদিসে, যা উবাই ইবন কা'ব (রাঃ) নবী ﷺ-এর মুখে শুনেছেন। এখানে দেওয়া হলো তার শুধু নৌকার অংশটুকু: 'নৌকাটি ছিল কিছু মিসকীনের, তারা সমুদ্রে কাজ করত, আয়াতের শেষ পর্যন্ত। এরপর যে একে জোর করে কাজে লাগায়, সে এসে দেখে নৌকায় ছিদ্র। তাই সে একে ছেড়ে চলে যায়, আর তারা কাঠ দিয়ে তা মেরামত করে নেয়।' (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "In the Arabic the last lines are brief: fa-tajawazaha, he passes it by, and fa-aslahuha bi-khashaba, they mend it with a piece of wood (our translation). Muslim gives the hadith a place in his Sahih. Other parts of the journey's telling are quoted under 18:65 and 18:71, from al-Bukhari, and under 18:76, from Muslim. Some reports name another repair: pitch, from Ibn Jurayj in at-Tabari, and glass or pitch in al-Baghawi. No grading comes with them, and the wood of the hadith is enough.",
+            "bn": "আরবিতে শেষের কথাগুলো খুব ছোট: ফাতাজাওয়াযাহা, সে একে ছেড়ে চলে যায়; ফাআসলাহূহা বিখাশাবাহ, তারা কাঠ দিয়ে তা মেরামত করে নেয় (আমাদের অনুবাদ)। মুসলিম হাদিসটিকে তাঁর সহীহ গ্রন্থে জায়গা দিয়েছেন। এই সফরের বর্ণনার অন্য অংশ উদ্ধৃত আছে ১৮:৬৫ ও ১৮:৭১ আয়াতের আলোচনায় বুখারী থেকে, আর ১৮:৭৬ আয়াতের আলোচনায় মুসলিম থেকে। কিছু বর্ণনায় মেরামতের অন্য উপকরণের কথা আছে: তাবারীতে ইবন জুরাইজ থেকে আলকাতরা, বাগাভীতে কাচ অথবা আলকাতরা। এগুলোর কোনো মান বলা হয়নি, আর হাদিসের কাঠের কথাটাই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spoiling a Part, Saving the Whole",
+          "bn": "একটু নষ্ট করে সবটা বাঁচানো"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi takes two points of law from the deed. One is acting on a benefit once its reality is established. The other is that a whole property may be put right by spoiling part of it; under 18:71 he applies this to a guardian who fears that a tyrant will seize what belongs to an orphan. His condition should be read together with the permission: idha tahaqqaqa wajhuha, when the benefit has been made certain. A hope or a guess that some good may come of the damage does not meet that wording.",
+            "bn": "কুরতুবী কাজটি থেকে ফিকহের দুটি কথা বের করেন। এক, কল্যাণ নিশ্চিত হলে সে অনুযায়ী কাজ করা যায়। দুই, সম্পদের একটা অংশ নষ্ট করে পুরোটা ঠিক রাখা জায়েয। ১৮:৭১ আয়াতের আলোচনায় তিনি এটি প্রয়োগ করেন এতিমের অভিভাবকের বেলায়, যিনি ভয় পান কোনো যালিম এতিমের সম্পদ কেড়ে নেবে। অনুমতির সঙ্গে তাঁর শর্তটাও পড়তে হবে: ইযা তাহাক্কাকা ওয়াজহুহা, যখন সে কল্যাণ নিশ্চিত। ক্ষতি করলে হয়তো ভালো কিছু হবে, এমন আশা বা আন্দাজ এ কথার শর্ত পূরণ করে না।"
+          },
+          {
+            "en": "He then turns to the heart. From this, he says, comes an urging to patience in hardships, for how many benefits may lie inside a disliked thing. He ties it to 2:216: perhaps you dislike a thing and it is good for you. The owners of the ship show it plainly. They were left with a damaged ship, but it was theirs; undamaged, it would have been the king's. Not every loss is explained like this, and the verse does not promise that it will be.",
+            "bn": "এরপর তিনি আসেন মনের কথায়। তিনি বলেন, এখান থেকে বিপদে সবর করার উৎসাহ পাওয়া যায়, কারণ অপছন্দের জিনিসের ভেতরে কত উপকারই না থাকে। কথাটা তিনি জুড়ে দেন ২:২১৬ আয়াতের সঙ্গে: হতে পারে তোমরা কিছু অপছন্দ করছ, অথচ তা তোমাদের জন্য ভালো। নৌকার মালিকদের বেলায় তা পরিষ্কার দেখা যায়। তাদের নৌকায় ছিদ্র ছিল, কিন্তু নৌকাটা তাদেরই রইল; ছিদ্র না থাকলে তা চলে যেত রাজার হাতে। সব ক্ষতির কারণ এভাবে জানা যায় না, আয়াতও তেমন ওয়াদা দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Excuse for Damaging Others",
+          "bn": "অন্যের ক্ষতি করার অজুহাত নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. No one may damage another person's boat, shop, house or field and then claim a hidden reason for it. Al-Khidr acted on what Allah had shown him, as Ibn Kathir says on this verse, and in 18:82 he says that he did not do it of his own accord. No such knowledge comes to us, and whoever spoils what belongs to others answers for it. The king, too, is one oppressor in one story. The verse names no living ruler or people, and it licenses nothing against any of them.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। কারও নৌকা, দোকান, ঘর বা ক্ষেতের ক্ষতি করে কেউ বলতে পারে না যে এর পেছনে গোপন কারণ আছে। খিযির কাজ করেছিলেন আল্লাহর জানানো জ্ঞানে, এ আয়াতে ইবন কাসীর সে কথাই বলেন। ১৮:৮২ আয়াতে খিযির নিজেও বলেন, এ কাজ তিনি নিজের পক্ষ থেকে করেননি। আমাদের কাছে তেমন জ্ঞান আসে না। অন্যের জিনিস যে নষ্ট করে, তার দায় তারই। রাজাটিও একটি কাহিনির একজন যালিম। আয়াত আজকের কোনো শাসক বা জাতির নাম নেয় না, কারও বিরুদ্ধে কোনো কিছুর অনুমতিও দেয় না।"
+          },
+          {
+            "en": "What it leaves with us is nearer to hand. The first word about these owners is their need, and as-Sa'di hears in it a call to gentleness; a reader can act on that today, with anyone who works hard and still does not have enough. The king looked at good ships and took them. Al-Khidr guarded what fed poor people. And Musa (AS), who had asked on their behalf, now heard the reason. When something of ours is holed, we can mend it, and leave what we do not know to Allah.",
+            "bn": "আয়াত যা রেখে যায়, তা আমাদের হাতের কাছেই। মালিকদের নিয়ে প্রথম কথাটাই তাদের অভাব, আর সা'দী তাতে শোনেন কোমল হওয়ার ডাক। যে মানুষ খেটেও কুলিয়ে উঠতে পারে না, তার সঙ্গে আজই সে কোমলতা দেখানো যায়। রাজা ভালো নৌকা দেখত আর কেড়ে নিত। খিযির আগলে রেখেছিলেন গরিব মানুষের রোজগারের পথ। আর মূসা (আঃ), যিনি তাদের হয়েই প্রশ্ন তুলেছিলেন, এবার কারণটা শুনলেন। আমাদের কিছু ফুটো হলে আমরা তা সারাতে পারি, আর যা জানি না তা আল্লাহর হাতে ছেড়ে দিতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "18:80": {
     "sections": [
       {

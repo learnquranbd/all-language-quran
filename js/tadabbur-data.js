@@ -63093,6 +63093,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take the rest and provision Allah places within your reach, and do not wear yourself out answering every voice; some answers are His to give, in His own time.",
     "lessonBn": "আল্লাহ হাতের নাগালে যে বিশ্রাম আর রিজিক রাখেন তা গ্রহণ করুন। সবার কথার জবাব দিতে গিয়ে নিজেকে ক্ষয় করবেন না, কিছু জবাব আল্লাহই দেন, তাঁর নিজের সময়ে।"
+  },
+  "18:79": {
+    "reflectionEn": "In the verse, the owners of the ship never hear this explanation. What they saw was a hole in the thing they lived by. They did not know that a king was seizing ships, or that the damage would make him leave theirs alone. The first thing said about them is that they were poor and worked at sea; their need is mentioned before his power. I have had broken planks of my own: a plan that failed, something that gave way at the worst time. I cannot claim to know what any of them kept from me. But I can mend what is in front of me, go slowly with my complaint, and look for the person near me who works hard and has no one to protect them.",
+    "reflectionBn": "আয়াতে নৌকার মালিকেরা এ ব্যাখ্যা শুনতে পায় না। যে নৌকায় তাদের দিন চলে, তারা দেখেছে তাতে শুধু একটা ছিদ্র। তারা জানত না, এক রাজা জোর করে নৌকা কেড়ে নিচ্ছে, আর এই ছিদ্রের কারণেই সে তাদেরটা ছেড়ে যাবে। তাদের নিয়ে প্রথম কথাটাই হলো, তারা গরিব, সমুদ্রে খেটে খায়। রাজার ক্ষমতার আগে এসেছে তাদের অভাবের কথা। আমার জীবনেও ভাঙা তক্তা আছে: ভেস্তে যাওয়া কোনো পরিকল্পনা, সবচেয়ে খারাপ সময়ে হাতছাড়া হওয়া কিছু। সেগুলো আমাকে কী থেকে বাঁচিয়েছে, তা জানি বলে দাবি করতে পারি না। তবে সামনে যা ভেঙেছে তা সারাতে পারি, অভিযোগে তাড়াহুড়ো না করতে পারি। আর খুঁজে দেখতে পারি, আমার আশপাশে কে খেটে মরছে অথচ তাকে আগলে রাখার কেউ নেই।",
+    "pointsEn": [
+      "What is broken in my life right now that I could start mending today instead of only grieving over it?",
+      "Who near me works hard and still does not have enough, and what would gentleness towards them look like this week?",
+      "Do I ever use my position to take from people who cannot refuse me, even in small things like time or credit?",
+      "Which past loss do I still call pure loss, and can I leave its meaning with Allah without inventing one?",
+      "When I damage something that belongs to someone else, do I admit it and repair it, or explain it away?"
+    ],
+    "pointsBn": [
+      "আমার জীবনে এখন কী ভেঙে আছে, যা নিয়ে শুধু দুঃখ না করে আজই সারানো শুরু করতে পারি?",
+      "আমার কাছের কে খেটেও কুলিয়ে উঠতে পারছে না? এ সপ্তাহে তার সঙ্গে কোমল আচরণ কেমন হতে পারে?",
+      "যারা আমাকে না বলতে পারে না, নিজের অবস্থানের জোরে আমি কি তাদের কাছ থেকে কিছু নিয়ে নিই, হোক তা সময় বা কৃতিত্বের মতো ছোট কিছু?",
+      "পুরোনো কোন ক্ষতিকে আমি আজও নিছক ক্ষতি বলেই জানি? মনগড়া কোনো কারণ না বানিয়ে তার অর্থ কি আল্লাহর হাতে ছেড়ে দিতে পারি?",
+      "অন্যের কোনো জিনিস নষ্ট করলে আমি কি তা স্বীকার করে সারিয়ে দিই, নাকি নানা যুক্তি দেখিয়ে পার পেতে চাই?"
+    ],
+    "lessonEn": "When something of yours is damaged, mend what you can and wait before you call it a loss; and treat people who have little with gentleness, never as easy prey.",
+    "lessonBn": "আপনার কিছু নষ্ট হলে যতটা পারেন সারিয়ে নিন, তাকে নিছক ক্ষতি বলার আগে একটু অপেক্ষা করুন; আর যাদের সম্বল অল্প, তাদের সহজ শিকার না ভেবে কোমল আচরণ করুন।"
   }
 };
 
