@@ -64733,6 +64733,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask in order to learn, never only to corner someone; and honour those near to Allah as they would wish, by giving worship to Allah alone.",
     "lessonBn": "প্রশ্ন করুন শেখার জন্য, কাউকে শুধু কোণঠাসা করার জন্য নয়। আর আল্লাহর নৈকট্যপ্রাপ্তদের সম্মান করুন তাঁরা যেভাবে চাইতেন সেভাবে, ইবাদত শুধু আল্লাহর জন্য রেখে।"
+  },
+  "92:10": {
+    "reflectionEn": "Three verses earlier the word was a gift: the one who gives will be eased toward ease. Now the same word returns for the one who holds back, counts himself free of need and denies the best, and this time it leads to hardship. That unsettles me, because I tend to take a smooth road as a good sign. The verse names the man's own acts first and the easing after them. So I would rather look at my acts than guess at anyone's end, my own included. What have I held back that was due? My hand can still open today. And what I cannot manage alone I can ask for: O Allah, keep me safe.",
+    "reflectionBn": "তিন আয়াত আগে শব্দটা ছিল উপহার: যে দেয়, তাকে সহজের দিকে সহজ করে দেওয়া হবে। এবার একই শব্দ ফিরে এল তার জন্য, যে আটকে রাখে, নিজেকে অমুখাপেক্ষী ভাবে, উত্তমকে অস্বীকার করে। এবার তা নিয়ে যায় কঠিনের দিকে। এখানেই আমার অস্বস্তি, কারণ রাস্তা মসৃণ হলেই আমি ধরে নিই সব ঠিক আছে। আয়াত আগে বলে লোকটির নিজের কাজের কথা, সহজ করে দেওয়ার কথা তার পরে। তাই কার শেষ কোথায়, আমার নিজেরটাও, তা আন্দাজ না করে আমি বরং নিজের কাজের দিকে তাকাই। যা দেওয়ার কথা ছিল, তার কী আমি আটকে রেখেছি? হাত তো আজও খোলা যায়। আর যা একা পারি না, তা চেয়ে নিতে পারি: হে আল্লাহ, আমাকে নিরাপদ রাখুন।",
+    "pointsEn": [
+      "What has become easy for me that ought to have stayed difficult?",
+      "Which good deed has grown heavy for me, and what small part of it could I do today?",
+      "Is there something due from me, money, time or an apology, that I keep putting off?",
+      "When I say no to a request, is it sound judgement or only a closed hand?",
+      "Have I ever taken someone's comfort or trouble as proof of where they stand with Allah?"
+    ],
+    "pointsBn": [
+      "কোন কাজটা আমার কাছে সহজ হয়ে গেছে, যা কঠিন থাকাই উচিত ছিল?",
+      "কোন ভালো কাজ আমার কাছে ভারী হয়ে উঠেছে? তার ছোট্ট কোন অংশটুকু আজই করতে পারি?",
+      "টাকা, সময় বা ক্ষমা চাওয়া, আমার কাছে কারও এমন কোনো পাওনা কি আছে যা আমি বারবার পিছিয়ে দিচ্ছি?",
+      "কাউকে যখন না বলি, সেটা কি ভেবেচিন্তে নেওয়া সিদ্ধান্ত, নাকি শুধু মুঠো বন্ধ রাখা?",
+      "কারও সুখ বা বিপদ দেখে আমি কি কখনো ধরে নিয়েছি, আল্লাহর কাছে তার অবস্থান কোথায়?"
+    ],
+    "lessonEn": "Do not take a smooth road as proof that it is the right one; look at what you are holding back, give what is due, and ask Allah to keep you safe.",
+    "lessonBn": "রাস্তা মসৃণ বলেই তা ঠিক রাস্তা, এমন ভাববেন না। কী আটকে রেখেছেন দেখুন, যা পাওনা তা দিয়ে দিন, আর আল্লাহর কাছে নিরাপত্তা চান।"
   }
 };
 

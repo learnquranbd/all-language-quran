@@ -619,6 +619,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "92:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Word Changed at the End",
+          "bn": "বদলেছে শুধু শেষ শব্দ"
+        },
+        "p": [
+          {
+            "en": "Fa-sanuyassiruhu lil-'usra: We will ease him toward hardship. The verse is two words in Arabic, and the first of them has just been heard. In 92:7 the same word told what would follow for the person who gives, guards himself and affirms the best. Here it tells what follows for the person who withholds, counts himself free of need and denies the best. Only the last word has changed, from al-yusra, ease, to al-'usra, hardship.",
+            "bn": "ফাসানুয়াসসিরুহু লিল-উসরা: তবে আমি তাকে কঠিনের দিকে সহজ করে দেব। আরবিতে আয়াতটি দুই শব্দের, আর প্রথম শব্দটি একটু আগেই শোনা গেছে। ৯২:৭ আয়াতে হুবহু এই শব্দ জানিয়েছিল, যে দেয়, নিজেকে বাঁচিয়ে চলে আর উত্তমকে সত্য বলে মানে, তার জন্য কী আসছে। এখানে তা জানাচ্ছে, যে আটকে রাখে, নিজেকে অমুখাপেক্ষী ভাবে আর উত্তমকে অস্বীকার করে, তার জন্য কী আসছে। বদলেছে কেবল শেষ শব্দ। আল-ইউসরা, অর্থাৎ সহজ, হয়ে গেছে আল-উসরা, অর্থাৎ কঠিন।"
+          },
+          {
+            "en": "The reflections on 92:7 and 92:8 have already gone through the two portraits, the acts on each side, and what it means for a person to be eased. This one keeps to what is left, and what is left is a puzzle. Easing is a kind word. A listener expects it to lead somewhere pleasant, as it did three verses earlier. So what can it mean to make the way easy for a man when it leads to hardship itself?",
+            "bn": "দুটি ছবি, দুই পক্ষের কাজগুলো, আর মানুষকে সহজ করে দেওয়া বলতে কী বোঝায়, এসব কথা ৯২:৭ ও ৯২:৮ আয়াতের আলোচনায় এসে গেছে। এখানে থাকছে বাকিটুকু, আর সেই বাকিটুকু একটা ধাঁধা। সহজ করে দেওয়া কথাটা মমতার। শুনলে মনে হয় সামনে ভালো কিছু আছে, তিনটি আয়াত আগে যেমন ছিল। তাহলে পথের শেষে যদি কঠিনই থাকে, সে পথ সহজ করে দেওয়ার মানে কী?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Is There Easing in Hardship?",
+          "bn": "কঠিনের মধ্যে আবার সহজ কী"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi brings the question from al-Farra', who puts it in an objector's mouth: how did He say, We will ease him toward hardship, and is there any easing in hardship? The answer rests on the pair. Easing, al-Farra' says, belongs in origin to what gladdens. But when two statements are brought together, one about good and the other about evil, the word may come in both. The first half of the pair, in other words, lends its verb to the second.",
+            "bn": "প্রশ্নটা কুরতুবী আনেন ফাররার কাছ থেকে। ফাররা তা বসান এক আপত্তিকারীর মুখে: আল্লাহ কীভাবে বললেন, তাকে কঠিনের দিকে সহজ করে দেব? কঠিনের মধ্যে কি সহজ কিছু আছে? উত্তরটা দাঁড়িয়ে আছে জোড়ার উপর। ফাররা বলেন, সহজ করা কথাটা মূলে আনন্দের বিষয়ের জন্য। তবে দুটি কথা যখন পাশাপাশি আসে, একটি ভালোর আর অন্যটি মন্দের, তখন শব্দটা দুই জায়গাতেই আসতে পারে। মানে, জোড়ার প্রথম অংশ তার ক্রিয়াটি দ্বিতীয় অংশকে ধার দেয়।"
+          },
+          {
+            "en": "His example is a phrase the Qur'an uses of punishment: give them tidings of a painful punishment. Good tidings too, he says, belong in origin to what gladdens, and there too the word came to serve both sides. The reflection on 84:24 is given to that phrase and to other explanations of it. At-Tabari answers the same way without naming al-Farra'. There is no easing in hardship, he says; the wording follows from the easing spoken of first, in 92:7, and where good and evil are mentioned together the verb is allowed for both.",
+            "bn": "তাঁর উদাহরণ শাস্তি নিয়ে কুরআনের একটি বাক্য: তাদের যন্ত্রণাদায়ক শাস্তির সুসংবাদ দাও। তিনি বলেন, সুসংবাদও মূলে আনন্দের বিষয়ের জন্য, অথচ সেখানেও শব্দটা দুই দিকেই চলেছে। ৮৪:২৪ আয়াতের আলোচনা ওই বাক্য আর তার অন্য ব্যাখ্যাগুলো নিয়েই। তাবারীও একই উত্তর দেন, ফাররার নাম না নিয়ে। তিনি বলেন, কঠিনের মধ্যে সহজ কিছু নেই। কথাটা এভাবে এসেছে আগে ৯২:৭ আয়াতে সহজ করার কথা আছে বলে। ভালো আর মন্দ যেখানে একসঙ্গে বলা হয়, সেখানে ক্রিয়াটি দুটির জন্যই চলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Flock Ready to Give Birth",
+          "bn": "বাচ্চা দিতে তৈরি পাল"
+        },
+        "p": [
+          {
+            "en": "Both men also explain the verb from the speech of the Arabs, and there it carries no promise of pleasure. People say of a man's flock, qad yassarat, when the animals have given birth or are ready to. At-Tabari opens with this: We will make him ready, sa-nuhayyi'uhu, in this world, for the hard trait. Al-Farra', as al-Qurtubi quotes him, has the same gloss and the same flock. Both cite a poet's line about two men who claim to be masters, and who are masters only because their flocks have given birth.",
+            "bn": "দুজনেই ক্রিয়াটি আরবদের মুখের কথা থেকেও বোঝান, আর সেখানে এতে সুখের কোনো আশ্বাস নেই। কারও ছাগল-ভেড়ার পাল বাচ্চা দিলে বা বাচ্চা দেওয়ার জন্য তৈরি হলে আরবরা বলে, কাদ ইয়াসসারাত। তাবারী শুরুই করেন এটা দিয়ে: আমি তাকে দুনিয়াতে কঠিন স্বভাবটির জন্য তৈরি করে দেব, সানুহাইয়িউহু। কুরতুবীর উদ্ধৃতিতে ফাররার ব্যাখ্যাও এটাই, উদাহরণও সেই পাল। দুজনেই এক কবির চরণ আনেন। তাতে দুই লোক নিজেদের সর্দার বলে দাবি করে, অথচ তাদের সর্দারি শুধু এই কারণে যে তাদের পাল বাচ্চা দিয়েছে।"
+          },
+          {
+            "en": "The two explanations do different work. On the first, easing keeps its pleasant sense, and its partner in 92:7 is what lets it stand beside hardship. On the second, the word speaks of being made ready, and a person can be made ready for something bad as well as for something good. Al-Baghawi takes this second road: We will make him ready for evil, until he does what does not please Allah and the Fire becomes due to him. At-Tabari and al-Farra' give both explanations and do not set one against the other.",
+            "bn": "দুই ব্যাখ্যার কাজ দুই রকম। প্রথমটিতে সহজ করা কথাটার মিষ্টি অর্থ বহাল থাকে, আর ৯২:৭ আয়াতের জোড়াটাই তাকে কঠিনের পাশে বসার সুযোগ দেয়। দ্বিতীয়টিতে শব্দটা বলে তৈরি করে দেওয়ার কথা, আর মানুষ ভালোর জন্য যেমন তৈরি হতে পারে, মন্দের জন্যও পারে। বাগাভী এই দ্বিতীয় পথেই হাঁটেন: আমি তাকে মন্দের জন্য তৈরি করে দেব, শেষে সে এমন কাজ করবে যাতে আল্লাহ সন্তুষ্ট নন, আর তার জন্য আগুন অবধারিত হবে। তাবারী ও ফাররা দুটি ব্যাখ্যাই দেন, একটিকে অন্যটির বিপক্ষে দাঁড় করান না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Good Grows Heavy",
+          "bn": "ভালো কাজ যখন ভারী"
+        },
+        "p": [
+          {
+            "en": "A third explanation turns the verse around. Al-Qurtubi relays it under the words it was said, naming nobody: We will make the means of good and righteousness hard for him, until doing them is difficult for him. Al-Baghawi has it from Muqatil in a shorter form: We make it hard for him to come to any good. On this reading the verse is not describing a smooth road into evil. What the man meets is good that has become a burden to him.",
+            "bn": "তৃতীয় একটি ব্যাখ্যা আয়াতটিকে উল্টো দিক থেকে পড়ে। কুরতুবী তা আনেন 'বলা হয়েছে' বলে, কারও নাম না নিয়ে: আমি তার জন্য কল্যাণ ও নেকির উপায়গুলো কঠিন করে দেব, শেষে সেগুলো করা তার পক্ষে কষ্টকর হয়ে উঠবে। বাগাভী কথাটা আনেন মুকাতিল থেকে, আরও ছোট করে: কোনো ভালো কাজে আসা আমি তার জন্য কঠিন করে দিই। এ পাঠে মন্দের দিকে মসৃণ কোনো রাস্তার কথা নেই। লোকটার সামনে আছে ভালো কাজ, যা তার কাছে বোঝা হয়ে গেছে।"
+          },
+          {
+            "en": "Set this beside al-Qurtubi's own words on 92:7 and the two verses answer each other closely. There he spoke of guidance to the means of good until doing them is easy; here, of the means of good until doing them is hard. Ma'arif al-Qur'an, which reads 92:7 to 92:10 together, joins both directions and offers the thought only as probable: the second group will feel comfortable with the deeds of Hell and uneasy with the deeds of Paradise. Its remark that the person himself is eased is in the reflection on 92:7.",
+            "bn": "৯২:৭ আয়াতে কুরতুবীর নিজের কথার পাশে এটা রাখলে দেখা যায়, দুই আয়াত বেশ কাছাকাছি ভাষায় একে অন্যের জবাব দেয়। সেখানে তিনি বলেছিলেন কল্যাণের উপায়ের দিকে পথ দেখানোর কথা, যাতে তা করা সহজ হয়ে যায়। এখানে সেই কল্যাণের উপায়ই, কিন্তু তা করা হয়ে যায় কঠিন। মাআরিফুল কুরআন ৯২:৭ ও ৯২:১০ আয়াতকে মাঝের আয়াতসহ একসঙ্গে পড়ে, আর দুটি দিককেই এক জায়গায় আনে, তবে কেবল সম্ভাবনা হিসেবে: দ্বিতীয় দলটি জাহান্নামের কাজে স্বস্তি পাবে, জান্নাতের কাজে অস্বস্তি। মানুষটিকেই সহজ করা হয়, মাআরিফের এ কথা আছে ৯২:৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where This Easing Leads",
+          "bn": "এ সহজ পথ কোথায় যায়"
+        },
+        "p": [
+          {
+            "en": "The second word is explained in several ways. Al-Qurtubi's own gloss is evil: We will smooth his road to it. At-Tabari carries the same word from Ibn 'Abbas (RA) by way of 'Ikrima, and Ibn Kathir has the path of evil. Al-Qurtubi then relays from Ibn Mas'ud (RA) that it means the Fire. Ma'arif al-Qur'an goes the same way: 'usra literally denotes extreme distress, it says, and here refers to Hell.",
+            "bn": "দ্বিতীয় শব্দটির ব্যাখ্যা কয়েক রকম। কুরতুবীর নিজের ব্যাখ্যা হলো মন্দ: আমি তার জন্য সেদিকের রাস্তা সহজ করে দেব। তাবারী একই শব্দ আনেন ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) থেকে, আর ইবন কাসীর বলেন মন্দের পথ। এরপর কুরতুবী ইবন মাসউদ (রাঃ) থেকে আনেন, এর অর্থ আগুন। মাআরিফুল কুরআনও সেদিকেই যায়। তার ভাষায় উসরার আভিধানিক অর্থ চরম কষ্ট, আর এখানে তা দিয়ে জাহান্নাম বোঝানো হয়েছে।"
+          },
+          {
+            "en": "At-Tabari's own wording looks at conduct. The hardship meant here, he says, is acting by what Allah dislikes and is not pleased with. As-Sa'di names a condition and a character together: the hard state and the blameworthy traits, so that the person is eased toward evil wherever he may be. Al-Muyassar speaks of the causes of misery, and goes straight on to the wealth he withheld, which will not help him when he falls into the Fire. That last point belongs to 92:11.",
+            "bn": "তাবারীর নিজের কথা আচরণ নিয়ে। তিনি বলেন, এখানে কঠিন মানে এমন কাজ করা যা আল্লাহ অপছন্দ করেন, যাতে তিনি সন্তুষ্ট নন। সা'দী একসঙ্গে বলেন অবস্থা ও স্বভাবের কথা: কঠিন অবস্থা আর নিন্দনীয় স্বভাব, ফলে লোকটি যেখানেই থাকুক মন্দ তার জন্য সহজ হয়ে থাকে। মুয়াসসার বলে দুর্ভাগ্যের উপায়গুলোর কথা, তারপর সোজা চলে যায় তার আটকে রাখা সম্পদে, যা আগুনে পড়ার সময় তার কোনো কাজে আসবে না। শেষ কথাটা আসলে ৯২:১১ আয়াতের।"
+          },
+          {
+            "en": "Some of these name the road and others name its end. Al-Baghawi's sentence, given above, has both, since the deeds come first and the Fire becomes due after them, and Ma'arif too speaks of deeds that lead there. That is only an observation about their wording. Hardship as conduct, hardship as character and hardship as destination each has its named source, and the commentaries read here leave the readings side by side.",
+            "bn": "এর কোনোটি বলে রাস্তার কথা, কোনোটি রাস্তার শেষের কথা। উপরে দেওয়া বাগাভীর বাক্যে দুটোই আছে, কারণ সেখানে কাজ আসে আগে, আগুন অবধারিত হয় তার পরে। মাআরিফও এমন কাজের কথা বলে, যা সেখানে নিয়ে যায়। এটা শুধু তাঁদের ভাষা মিলিয়ে দেখা, এর বেশি কিছু নয়। কঠিন মানে আচরণ, কঠিন মানে স্বভাব, কঠিন মানে গন্তব্য: প্রতিটি কথার পেছনে নাম ধরে সূত্র আছে, আর এখানে পড়া তাফসীরগুলো কথাগুলোকে পাশাপাশিই রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Came Before the Easing",
+          "bn": "সহজ করার আগে যা ছিল"
+        },
+        "p": [
+          {
+            "en": "The order of the passage is plain, and it can be stated without entering any argument. Withholding, self-sufficiency and denial come first, in 92:8 and 92:9. The easing toward hardship comes after them, tied to them by the opening fa, then. Ibn Kathir sets 6:110 beside this verse. He adds a general statement about those who intend good and those who intend evil, and about the decree, which is given in the reflection on 92:7.",
+            "bn": "অংশটির ক্রম স্পষ্ট, কোনো বিতর্কে না গিয়েই তা বলা যায়। আটকে রাখা, নিজেকে অমুখাপেক্ষী ভাবা আর অস্বীকার করা আসে আগে, ৯২:৮ ও ৯২:৯ আয়াতে। কঠিনের দিকে সহজ করে দেওয়া আসে তার পরে, শুরুর ফা, অর্থাৎ তবে, তাকে আগের কথার সঙ্গে বেঁধে রাখে। ইবন কাসীর এ আয়াতের পাশে রাখেন ৬:১১০। যারা ভালো চায় আর যারা মন্দ চায়, তাদের নিয়ে এবং তাকদীর নিয়ে তাঁর একটি সাধারণ কথাও আছে। সেটি দেওয়া হয়েছে ৯২:৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "'Ali (RA) narrates that the Prophet ﷺ recited this passage, down to this verse, after people at a funeral had asked whether they should rely on what is written and give up work. The answer he gave them was to act (Sahih al-Bukhari 4945, set out in the reflection on 92:4). At-Tabari places several versions of that narration under this very verse. How the decree and human choice stand together is not argued here. What is kept is the answer the questioners received, and the order in which the verses speak.",
+            "bn": "আলী (রাঃ) বর্ণনা করেন, এক জানাজায় লোকেরা জানতে চেয়েছিল, যা লেখা আছে তার উপর ভরসা করে তারা আমল ছেড়ে দেবে কি না। এর পরেই নবী ﷺ এ আয়াত পর্যন্ত অংশটি তিলাওয়াত করেন। তিনি তাদের উত্তর দিয়েছিলেন, আমল করো (সহীহ বুখারী ৪৯৪৫, বিস্তারিত আছে ৯২:৪ আয়াতের আলোচনায়)। তাবারী ওই বর্ণনার কয়েকটি রূপ ঠিক এই আয়াতের নিচেই এনেছেন। তাকদীর আর মানুষের ইচ্ছা কীভাবে একসঙ্গে চলে, সে তর্ক এখানে নয়। এখানে থাকছে প্রশ্নকারীদের পাওয়া উত্তর, আর আয়াতগুলোর কথা বলার ক্রম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Withholding Earns Praise",
+          "bn": "না দেওয়াও যখন প্রশংসার"
+        },
+        "p": [
+          {
+            "en": "Under this verse al-Qurtubi also takes up a question of measure. The scholars say, he writes, that this verse and others, such as 2:274 on those who spend by night and by day, secretly and openly, establish that generosity is among the noble traits and miserliness among the lowest. Then he guards both words against loose use. A person is not generous merely for giving, nor a miser merely for keeping. It depends on whether giving was in place.",
+            "bn": "এ আয়াতের নিচে কুরতুবী মাপের একটা প্রশ্নও তোলেন। তিনি লেখেন, আলেমরা বলেন, এ আয়াত আর এমন আরও আয়াত প্রমাণ করে যে দানশীলতা মহৎ স্বভাবের অংশ, আর কৃপণতা সবচেয়ে নিচু স্বভাবের। যেমন ২:২৭৪, যেখানে আছে রাতে ও দিনে, গোপনে ও প্রকাশ্যে খরচ করা মানুষের কথা। তারপর তিনি শব্দ দুটির ঢিলেঢালা ব্যবহার ঠেকান। শুধু দিলেই কেউ দানশীল হয় না, শুধু রেখে দিলেই কেউ কৃপণ হয় না। দেখতে হয়, জায়গাটা দেওয়ার ছিল কি না।"
+          },
+          {
+            "en": "The generous one, he says, is not the one who gives where giving is out of place, and the miser is not the one who withholds where withholding is in place. The generous one gives where giving belongs; the miser withholds where giving belongs. He adds a test by outcome. Whoever gains reward and praise by what he gives is generous. Whoever comes to deserve blame or punishment by what he withholds is a miser.",
+            "bn": "তিনি বলেন, যেখানে দেওয়ার কথা নয় সেখানে যে দেয়, সে দানশীল নয়। আর যেখানে না দেওয়াই ঠিক, সেখানে যে দেয় না, সে কৃপণ নয়। দানশীল সে, যে দেওয়ার জায়গায় দেয়। কৃপণ সে, যে দেওয়ার জায়গায় আটকে রাখে। ফল দেখে চেনার একটা উপায়ও তিনি বলে দেন। দিয়ে যে সওয়াব ও প্রশংসা পায়, সে দানশীল। না দিয়ে যে নিন্দা বা শাস্তির যোগ্য হয়, সে কৃপণ।"
+          },
+          {
+            "en": "That leaves two people who are easily misnamed. One gives and gains neither reward nor praise, only blame; al-Qurtubi calls him wasteful, and the reflections on 17:26 and 25:67 deal with waste and the middle way. The other withholds, and what he earns by it is praise, with no blame or punishment. He is among the people of sound judgement, al-Qurtubi says, fit to be put in charge of other people's wealth because he manages well and decides soundly.",
+            "bn": "বাকি থাকে দুজন, যাদের সহজেই ভুল নামে ডাকা হয়। একজন দেয়, কিন্তু সওয়াবও পায় না, প্রশংসাও না, পায় শুধু নিন্দা। কুরতুবী তাকে বলেন অপচয়কারী। অপচয় আর মাঝামাঝি পথের কথা আছে ১৭:২৬ ও ২৫:৬৭ আয়াতের আলোচনায়। অন্যজন দেয় না, আর তাতে নিন্দা বা শাস্তি নয়, প্রশংসাই পায়। কুরতুবী বলেন, সে সুবিবেচক মানুষদের একজন। সে ভালোভাবে সামলায়, ঠিক সিদ্ধান্ত নেয়, তাই অন্যের সম্পদের দায়িত্বও তার হাতে দেওয়া চলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named Here, Not Retold",
+          "bn": "শুধু উল্লেখ, কাহিনি নয়"
+        },
+        "p": [
+          {
+            "en": "Some commentaries attach stories of an occasion to this passage. The ones about Abu Bakr (RA), Bilal (RA) and Umayya ibn Khalaf are taken up in the reflections on 92:20 and 92:8, along with what the sources say of their standing, so they are not retold here. The verse can be understood without them. No one is named here as its man, since the wording is open: whoever withholds. What follows in the verse is tied to what a person does, not to a name.",
+            "bn": "কোনো কোনো তাফসীর এ অংশের সঙ্গে নাজিলের উপলক্ষ হিসেবে কিছু ঘটনা যুক্ত করে। আবু বকর (রাঃ), বিলাল (রাঃ) ও উমাইয়া ইবন খালাফকে নিয়ে বর্ণনাগুলো আছে ৯২:২০ ও ৯২:৮ আয়াতের আলোচনায়, সূত্রগুলো সেগুলোর মান নিয়ে কী বলে তা-সহ। তাই এখানে আর বলা হলো না। সেগুলো ছাড়াও আয়াতটি বোঝা যায়। এ আয়াতের লোকটি কে, এখানে তার কোনো নাম বলা হচ্ছে না, কারণ কথাটা খোলা: যে-ই আটকে রাখে। আয়াতে এরপর যা আসে, তা বাঁধা মানুষের কাজের সঙ্গে, কোনো নামের সঙ্গে নয়।"
+          },
+          {
+            "en": "A narration in Sahih al-Bukhari (1442), from Abu Hurayra (RA), has the same two people in it, though in al-Bukhari's wording it does not mention this verse. Every day two angels come down. One asks Allah to make good what the giver spends, and the other asks for loss to the one who withholds. Its full wording is in the reflection on 36:47. Verse and hadith meet at one point: holding back what should be given is not without consequence.",
+            "bn": "সহীহ বুখারীর একটি হাদিসেও (১৪৪২) এই দুই রকম মানুষের কথা আছে, আবু হুরায়রা (রাঃ) থেকে। তবে বুখারীর ভাষ্যে এ আয়াতের উল্লেখ নেই। প্রতিদিন দুজন ফেরেশতা নেমে আসেন। একজন আল্লাহর কাছে চান, দাতা যা খরচ করে তা যেন পূরণ হয়ে যায়। অন্যজন চান, যে আটকে রাখে তার যেন ক্ষতি হয়। হাদিসটির পুরো ভাষ্য আছে ৩৬:৪৭ আয়াতের আলোচনায়। আয়াত আর হাদিস এক জায়গায় এসে মেলে: যা দেওয়ার কথা, তা আটকে রাখার ফল আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking to Be Kept Safe",
+          "bn": "নিরাপদ থাকার দোয়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends his note on this verse with a prayer: we ask Allah for safety. The verse describes a man who withholds, counts himself free of need and denies the best, and it says what follows for him. It licenses nothing against any living person or community. No reader may look at someone's money, sins or troubles and call that person eased toward hardship, because the verse gives no reader knowledge of where anyone stands with Allah.",
+            "bn": "সা'দী এ আয়াতের ব্যাখ্যা শেষ করেন দোয়া দিয়ে: আমরা আল্লাহর কাছে নিরাপত্তা চাই। আয়াতটি এমন একজনের কথা বলে যে আটকে রাখে, নিজেকে অমুখাপেক্ষী ভাবে আর উত্তমকে অস্বীকার করে। তার জন্য কী আসছে, তাও বলে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুর অনুমতি এ আয়াত দেয় না। কারও টাকাপয়সা, গুনাহ বা বিপদ দেখে কোনো পাঠক বলতে পারেন না যে তাকে কঠিনের দিকে সহজ করে দেওয়া হয়েছে। আল্লাহর কাছে কার অবস্থান কোথায়, সে জ্ঞান আয়াত কোনো পাঠকের হাতে দেয় না।"
+          },
+          {
+            "en": "The word hardship needs the same care. The commentaries read here explain it under this verse as evil or its path, blameworthy traits, acts Allah dislikes, the causes of misery, or the Fire. Even the hard state in as-Sa'di's note is explained by him as being eased toward evil. None of them explains the word as poverty or illness. So the verse gives no ground for reading a poor person's need or a sick person's pain as a sign of sin. It speaks of a man who withholds, not of a life that is hard.",
+            "bn": "কঠিন শব্দটা নিয়েও একই সাবধানতা দরকার। এখানে পড়া তাফসীরগুলো এ আয়াতে এর ব্যাখ্যা দেয় মন্দ বা মন্দের পথ, নিন্দনীয় স্বভাব, আল্লাহর অপছন্দের কাজ, দুর্ভাগ্যের উপায় কিংবা আগুন বলে। সা'দীর লেখায় যে কঠিন অবস্থার কথা আছে, সেটিও তিনি বোঝান মন্দের দিকে সহজ হয়ে যাওয়া দিয়ে। দারিদ্র্য বা অসুস্থতা বলে কেউ শব্দটির ব্যাখ্যা দেয় না। তাই গরিবের অভাব বা রোগীর কষ্টকে গুনাহের চিহ্ন বলে পড়ার কোনো ভিত্তি এ আয়াতে নেই। আয়াতটি বলে এমন একজনের কথা যে আটকে রাখে, কষ্টে থাকা কোনো জীবনের কথা নয়।"
+          },
+          {
+            "en": "Nor is it a sentence to read over oneself. Someone who finds prayer heavy, or giving difficult, has not been told by this verse that the road is closed. Those who asked the Prophet ﷺ were told to act, and that answer still holds. So the use of the verse is practical. Think of one thing that is due and has been held back: the zakat, a debt, help a relative needs. Give it while it still feels hard, and ask Allah for the safety as-Sa'di asked for.",
+            "bn": "নিজের বিরুদ্ধে রায় হিসেবেও এ আয়াত পড়ার নয়। কারও হয়তো নামাজ ভারী লাগে, কিংবা দিতে কষ্ট হয়। রাস্তা বন্ধ হয়ে গেছে, এ আয়াত তাঁকে এমন কথা বলেনি। যাঁরা নবী ﷺ-কে জিজ্ঞেস করেছিলেন, তাঁদের বলা হয়েছিল আমল করতে, আর সে উত্তর আজও বহাল। তাই এ আয়াতের ব্যবহার হাতে-কলমে। এমন একটা পাওনার কথা ভাবুন যা আটকে আছে: জাকাত, ঋণ, কোনো আত্মীয়ের দরকারি সাহায্য। কষ্ট লাগতে লাগতেই সেটা দিয়ে দিন, আর সা'দী যে নিরাপত্তা চেয়েছেন, আল্লাহর কাছে সেটাই চান।"
+          }
+        ]
+      }
+    ]
+  },
   "92:11": {
     "sections": [
       {
