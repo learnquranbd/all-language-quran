@@ -59553,6 +59553,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let no voice that wants your faith undone decide what you believe, and when someone stirs an old quarrel, lay it down and return to the verses of Allah.",
     "lessonBn": "যে কণ্ঠ আপনার ঈমান নষ্ট দেখতে চায়, আপনি কী বিশ্বাস করবেন তা তাকে ঠিক করতে দেবেন না। আর কেউ পুরোনো ঝগড়া খোঁচালে তা নামিয়ে রেখে আল্লাহর আয়াতের কাছে ফিরে আসুন।"
+  },
+  "3:118": {
+    "reflectionEn": "Some clothes are worn to be seen, and one layer lies against the skin where nobody looks. The Arabic word here for an intimate is the word for that inner layer. The verse warns the first believers about people around them who spared no effort to ruin them, wished them hardship, and had already let their hatred out in speech. It speaks of that group, and gives me no leave to suspect a neighbour or colleague because of their faith; kindness and fairness towards peaceful people stay open. What it leaves me with is a question of trust. Whom have I let so close, and on what evidence? And those who have let me that close: are their secrets, and their good, safe with me?",
+    "reflectionBn": "কিছু কাপড় মানুষ পরে দেখানোর জন্য। আর একটা পরত থাকে গায়ের সঙ্গে লেগে, যা কেউ দেখে না। অন্তরঙ্গ মানুষ বোঝাতে আয়াতে যে আরবি শব্দ এসেছে, তা আসলে ভেতরের ওই পরতেরই নাম। প্রথম যুগের মু'মিনদের এখানে সতর্ক করা হচ্ছে তাদের আশপাশের এমন কিছু লোক সম্পর্কে, যারা তাদের ক্ষতি করতে কোনো চেষ্টা বাকি রাখত না, তাদের কষ্ট চাইত, আর যাদের বিদ্বেষ মুখের কথায় বেরিয়েও পড়েছিল। কথাটা ওই দলকে নিয়ে। ধর্ম আলাদা বলে কোনো প্রতিবেশী বা সহকর্মীকে সন্দেহ করার অনুমতি এতে নেই। শান্তিপ্রিয় মানুষের সঙ্গে সদয় ও ন্যায্য ব্যবহারের পথ খোলাই আছে। আমার জন্য থেকে যায় আস্থার প্রশ্ন। কাকে আমি এত কাছে আসতে দিয়েছি, কী দেখে? আর যারা আমাকে এত কাছে টেনেছে, তাদের গোপন কথা আর তাদের ভালোমন্দ কি আমার কাছে নিরাপদ?",
+    "pointsEn": [
+      "Who knows the things I hide from almost everyone, and how did they earn that place?",
+      "Have I ever mistaken a person's flattery for goodwill?",
+      "When someone's own words showed me ill will, did I take note, or explain it away because I wanted the friendship?",
+      "Do I ever hold a whole group in suspicion when I have evidence about one person, or about no one at all?",
+      "If a friend's secret reached me today, how far would it have travelled by tomorrow?"
+    ],
+    "pointsBn": [
+      "যে কথা প্রায় সবার কাছে লুকাই, তা কে কে জানে? এই জায়গা তারা পেল কীভাবে?",
+      "কারও তোষামোদকে কি কখনো শুভকামনা ভেবে ভুল করেছি?",
+      "কারও নিজের কথাতেই যখন বিদ্বেষ ধরা পড়েছে, আমি কি খেয়াল করেছি, নাকি বন্ধুত্বটা টিকিয়ে রাখার টানে এড়িয়ে গেছি?",
+      "প্রমাণ আছে একজনের বিরুদ্ধে, কিংবা কারও বিরুদ্ধেই নেই, তবু কি আমি গোটা একটা দলকে সন্দেহের চোখে দেখি?",
+      "আজ যদি কোনো বন্ধুর গোপন কথা আমার কানে আসে, কাল নাগাদ তা কত দূর পৌঁছাবে?"
+    ],
+    "lessonEn": "Give your inmost trust with care, to people whose goodwill you have seen; treat everyone else fairly and without suspicion; and guard every secret placed with you.",
+    "lessonBn": "মনের ভেতরের আস্থা দিন বুঝেশুনে, যার শুভকামনা নিজে দেখেছেন তাকে। বাকি সবার সঙ্গে সন্দেহ ছাড়া ন্যায্য ব্যবহার করুন। আর আপনার কাছে রাখা প্রতিটি গোপন কথা আগলে রাখুন।"
   }
 };
 

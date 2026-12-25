@@ -7295,6 +7295,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:118": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Layer Against the Skin",
+          "bn": "গায়ের সঙ্গে লেগে থাকা পরত"
+        },
+        "p": [
+          {
+            "en": "Ya ayyuha lladhina amanu la tattakhidhu bitanatan min dunikum: O you who have believed, do not take as intimates those other than yourselves. The command rests on one word, bitana. It follows 3:116 and 3:117, where wealth cannot save its owners and a harvest is lost to frost, and it turns to the believers with an instruction about trust. Al-Qurtubi also hears an earlier warning behind it, the one in 3:100 about obeying a group of those given the Scripture, and says this verse is joined to it.",
+            "bn": "ইয়া আইয়ুহাল্লাযীনা আমানূ লা তাত্তাখিযূ বিতানাতাম মিন দূনিকুম: হে মু'মিনগণ, নিজেদের লোক ছাড়া অন্য কাউকে অন্তরঙ্গ বানিয়ো না। পুরো আদেশটা দাঁড়িয়ে আছে একটা শব্দের উপর: বিতানা। ঠিক আগে ৩:১১৬ ও ৩:১১৭ আয়াতে ছিল এমন সম্পদের কথা, যা মালিককে বাঁচাতে পারে না, আর হিমেল হাওয়ায় নষ্ট হওয়া ফসলের ছবি। এবার কথা ঘুরল মু'মিনদের দিকে, বিষয় আস্থা। কুরতুবী এর পেছনে আরও আগের একটা সতর্কবাণী শুনতে পান। ৩:১০০ আয়াতে কিতাবপ্রাপ্তদের একটি দলের কথা মানার ব্যাপারে সাবধান করা হয়েছিল। তিনি বলেন, এ আয়াত সেই কথার সঙ্গেই যুক্ত।"
+          },
+          {
+            "en": "Bitana is first a piece of clothing. At-Tabari says the word was made a likeness for a man's close friend, who is compared to the clothes next to his belly because he has settled into the same place: he knows the secrets a man folds away from strangers and from many of his own relatives. Al-Baghawi draws the same picture from the part of a garment that lies against the belly. Ma'arif al-Qur'an names its opposite: zihara is the outer part, bitana the inner part, such as a lining, that touches the body.",
+            "bn": "বিতানা প্রথমত কাপড়ের নাম। তাবারী বলেন, মানুষের ঘনিষ্ঠ বন্ধুর উপমা হিসেবে শব্দটি আনা হয়েছে। পেটের সঙ্গে লেগে থাকা কাপড়ের সঙ্গে তার তুলনা, কারণ সে-ও বসে আছে ঠিক ওই জায়গায়। যে গোপন কথা মানুষ দূরের লোকের কাছ থেকে, এমনকি অনেক আত্মীয়ের কাছ থেকেও ভাঁজ করে সরিয়ে রাখে, সে তা জানে। বাগাভীও একই ছবি আঁকেন, কাপড়ের যে অংশ পেটের সঙ্গে লেগে থাকে তা দিয়ে। মাআরিফুল কুরআন এর উল্টোটার নামও বলে দেয়: যিহারা হলো কাপড়ের বাইরের দিক, আর বিতানা ভেতরের দিক, যেমন আস্তর, যা শরীর ছুঁয়ে থাকে।"
+          },
+          {
+            "en": "Al-Qurtubi traces the word to batn, the belly, as opposed to the back, and notes that it serves for one person or for many. A man's bitana, he says, are his special circle who see into his affairs. Ibn Kathir puts it as the closest of his people, who know the inside of his business. So the verse is speaking about one position, the nearest there is. A neighbour, a customer or a workmate can be met with every kindness without ever holding it.",
+            "bn": "কুরতুবী শব্দটির মূল দেখান বাতন, অর্থাৎ পেট, যা পিঠের বিপরীত। তিনি আরও জানান, একজনের বেলায়ও শব্দটি চলে, অনেকের বেলায়ও। তাঁর কথায়, কারও বিতানা হলো তার সেই বিশেষ মানুষেরা, যারা তার ভেতরের খবর রাখে। ইবন কাসীর বলেন, নিজের লোকদের মধ্যে সবচেয়ে কাছের জন, যারা তার কাজকর্মের অন্দরমহল চেনে। তাহলে আয়াতের কথা একটিমাত্র জায়গা নিয়ে, সবচেয়ে কাছের জায়গা। প্রতিবেশী, খদ্দের বা সহকর্মী এ জায়গায় না বসেও আপনার কাছ থেকে সবটুকু সদয় ব্যবহার পেতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Than You, Read Closely",
+          "bn": "'তোমাদের ছাড়া' মানে কারা"
+        },
+        "p": [
+          {
+            "en": "Min dunikum says where such an intimate is not to come from. At-Tabari explains it as other than the people of your religion, that is, other than the believers. Al-Baghawi says the same, and Ibn Kathir reads it as people of other religions. Al-Qurtubi's gloss is simply other than you, and he supports it with al-Farra', who explained the same word, dun, in another verse as 'other than'. Then, with 'it is said', he passes on a different sense: it refers to conduct and to a good way of life.",
+            "bn": "এমন অন্তরঙ্গ কোথা থেকে নেওয়া যাবে না, তা বলে মিন দূনিকুম। তাবারীর ব্যাখ্যা: তোমাদের দ্বীনের লোক ছাড়া, অর্থাৎ মু'মিনদের বাইরের কেউ। বাগাভীও তা-ই বলেন, আর ইবন কাসীর বোঝেন অন্য ধর্মের অনুসারী। কুরতুবীর ব্যাখ্যা ছোট: তোমাদের ছাড়া অন্য কেউ। সমর্থনে তিনি ফাররার কথা আনেন, যিনি অন্য এক আয়াতে এই দূন শব্দের অর্থ করেছিলেন 'ছাড়া'। তারপর 'বলা হয়েছে' বলে কুরতুবী আরেকটা অর্থও জানিয়ে রাখেন: কথাটা চালচলন আর সুন্দর জীবনপথ নিয়ে।"
+          },
+          {
+            "en": "Who were these people? The early voices differ, and the article on 3:119 sets out their reports. In brief, Mujahid, Qatada, as-Suddi and Ibn Zayd speak of hypocrites, while a report from Ibn 'Abbas (RA) speaks of Jewish men to whom some Muslims were tied by old neighbourhood and alliance. Ibn Kathir begins with the hypocrites. As-Sa'di speaks of hypocrites from the People of the Book and from others. At-Tabari chose the neighbours under covenant, and he found his reason inside the verse, in the words about what their mouths had shown.",
+            "bn": "এই লোকেরা কারা ছিল? প্রথম যুগের ব্যাখ্যাকারেরা এখানে একমত নন। তাঁদের বর্ণনাগুলো ৩:১১৯-এর নিবন্ধে সাজানো আছে। সংক্ষেপে, মুজাহিদ, কাতাদা, সুদ্দী ও ইবন যায়দ মুনাফিকদের কথা বলেন। আর ইবন আব্বাস (রাঃ)-এর একটি বর্ণনায় আছে এমন কিছু ইহুদি পুরুষের কথা, যাদের সঙ্গে কিছু মুসলিমের পুরোনো প্রতিবেশিতা আর মৈত্রী ছিল। ইবন কাসীর শুরু করেন মুনাফিকদের দিয়ে। সা'দী বলেন আহলে কিতাব ও অন্যদের মধ্যকার মুনাফিকদের কথা। তাবারী বেছে নেন চুক্তিবদ্ধ প্রতিবেশীদের। তাঁর যুক্তিটা আয়াতের ভেতরেই, ওদের মুখ থেকে যা বেরিয়ে পড়েছিল সেই কথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Effort That Never Slackens",
+          "bn": "যে চেষ্টায় ঢিল পড়ে না"
+        },
+        "p": [
+          {
+            "en": "The first description is la ya'lunakum khabala. Al-Qurtubi explains the verb alawtu as falling short, and gives the usage la alu jahdan, I hold back no effort. With the negative in front, the sense is that they hold nothing back. At-Tabari says this circle does not give up its effort in whatever will bring khabal upon you. Al-Baghawi has them neither falling short nor leaving off in what brings you harm and corruption.",
+            "bn": "প্রথম বর্ণনা: লা ইয়া'লূনাকুম খাবালা। কুরতুবী আলাওতু ক্রিয়ার অর্থ করেন কমতি রাখা, আর আরবদের চলতি কথা লা আলূ জাহদান তুলে ধরেন, মানে আমি চেষ্টার কোনো কমতি রাখি না। সামনে 'না' বসলে অর্থ দাঁড়ায়, ওরা কিছুই বাকি রাখে না। তাবারী বলেন, এই অন্তরঙ্গ দল তোমাদের উপর খাবাল নামিয়ে আনার চেষ্টা কখনো ছাড়ে না। বাগাভীর কথায়, যাতে তোমাদের অনিষ্ট আর ফাসাদ হয়, তাতে ওরা কমতিও করে না, থামেও না।"
+          },
+          {
+            "en": "Khabal is what all that effort aims at. At-Tabari gives its root sense as corruption, a word then used in many ways. Al-Qurtubi says it can touch actions, bodies and minds: a ruined limb is called by it, and khabalahu l-hubb is said of a man whom love has undone. He adds that even where such people do not fight you openly, they do not give up their effort in plotting and deceit. That is why the warning is about the inner circle. An open opponent has no way into it.",
+            "bn": "এত চেষ্টার লক্ষ্য হলো খাবাল। তাবারী বলেন, শব্দটির মূল অর্থ ফাসাদ, নষ্ট হওয়া, পরে তা নানা অর্থে চলেছে। কুরতুবী বলেন, এ ফাসাদ কাজেও হতে পারে, শরীরেও, বুদ্ধিতেও। অকেজো হয়ে যাওয়া অঙ্গের বেলায় শব্দটি আসে। আবার প্রেমে কেউ দিশাহারা হলে বলা হয় খাবালাহুল হুব্ব, প্রেম তাকে নষ্ট করেছে। কুরতুবী আরও বলেন, এমন লোকেরা প্রকাশ্যে লড়াই না করলেও ষড়যন্ত্র আর ধোঁকার চেষ্টা ছাড়ে না। সতর্কবাণীটা তাই ভেতরের বৃত্ত নিয়ে। প্রকাশ্য প্রতিপক্ষের তো সেখানে ঢোকার পথই নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wishing Hardship on You",
+          "bn": "তোমাদের কষ্টই যাদের চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Waddu ma 'anittum: they wish you would have hardship. 'Anat is hardship, and al-Qurtubi reads the clause as they wished for your hardship, for whatever is heavy on you. Hardship of what kind? Al-Baghawi answers broadly: harm, evil and ruin. At-Tabari records two answers that bring it closer to faith. As-Suddi says they wished you to go astray, and Ibn Jurayj says it means hardship in your religion. At-Tabari's own gloss holds both sides: hardship and evil in your religion, and whatever grieves you.",
+            "bn": "ওয়াদ্দূ মা আনিত্তুম: তোমরা কষ্টে পড়ো, এটাই ওদের চাওয়া। আনাত মানে কষ্ট। কুরতুবী বাক্যটি পড়েন এভাবে: ওরা চেয়েছে তোমাদের কষ্ট, যা তোমাদের উপর ভারী হয়ে চাপে। কেমন কষ্ট? বাগাভীর জবাব ব্যাপক: ক্ষতি, অনিষ্ট আর ধ্বংস। তাবারী আরও দুটি জবাব লিখে রাখেন, যা কথাটাকে ঈমানের কাছে নিয়ে আসে। সুদ্দী বলেন, ওরা চেয়েছে তোমরা পথ হারাও। ইবন জুরাইজ বলেন, কষ্টটা তোমাদের দ্বীনের ব্যাপারে। তাবারীর নিজের ব্যাখ্যায় দুই দিকই আছে: দ্বীনের ব্যাপারে কষ্ট ও অনিষ্ট, আর যা কিছু তোমাদের মন খারাপ করে।"
+          },
+          {
+            "en": "At-Tabari then stops over how the clause is attached. Some scholars of Arabic made it part of the phrase describing the bitana. He reads it as a second, separate statement about the same people, as if to say: do not take intimates whose description is this, whose description is that. Either way the verse is drawing a portrait stroke by stroke: effort spent on your ruin, a wish for your trouble, and then hatred spoken aloud.",
+            "bn": "বাক্যটা আগের কথার সঙ্গে কীভাবে জোড়া, তাবারী এবার তা নিয়ে থামেন। আরবি ভাষার কোনো কোনো পণ্ডিত একে বিতানার বর্ণনারই অংশ ধরেছেন। তাবারী একে পড়েন ওই একই লোকদের সম্পর্কে আলাদা দ্বিতীয় খবর হিসেবে। যেন বলা হচ্ছে: এমন অন্তরঙ্গ নিয়ো না যাদের স্বভাব এই, যাদের স্বভাব ওই। যেভাবেই পড়ুন, আয়াত একটা একটা আঁচড়ে ছবি আঁকছে: ক্ষতি করার চেষ্টা, কষ্ট দেখার ইচ্ছা, তারপর মুখ ফুটে বলা বিদ্বেষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Their Mouths Let Slip",
+          "bn": "মুখ ফসকে যা বেরিয়ে এল"
+        },
+        "p": [
+          {
+            "en": "Qad badati l-baghda'u min afwahihim: hatred has already appeared from their mouths. At-Tabari says this means by their tongues: they stood openly by their disbelief and by their enmity to whoever opposed it. Al-Baghawi says the sign of enmity showed in insults and slander against the Muslims, then adds, with 'it is said', that it came out when they passed the believers' secrets to the idolaters. Ibn Kathir widens the picture to faces and slips of the tongue, plain to anyone of sound mind.",
+            "bn": "কাদ বাদাতিল বাগদাউ মিন আফওয়াহিহিম: বিদ্বেষ তো ওদের মুখ থেকেই বেরিয়ে পড়েছে। তাবারী বলেন, মানে জিহ্বা দিয়ে। ওরা নিজেদের কুফরে আর বিরোধীদের সঙ্গে শত্রুতায় প্রকাশ্যেই অটল ছিল। বাগাভী বলেন, শত্রুতার আলামত দেখা গেছে মুসলিমদের গালি দেওয়া আর বদনাম করার মধ্যে। তারপর 'বলা হয়েছে' বলে যোগ করেন, তা বেরিয়েছে মু'মিনদের গোপন কথা মুশরিকদের কাছে ফাঁস করার মধ্য দিয়ে। ইবন কাসীর ছবিটা আরও বড় করেন: চেহারায় আর মুখ ফসকে বেরোনো কথায় তা এমন ফুটে উঠেছিল যে সুস্থ বুদ্ধির কারও চোখ এড়ানোর কথা নয়।"
+          },
+          {
+            "en": "Qatada and ar-Rabi' heard the clause differently. For them the mouths are those of the hypocrites, and Qatada says the hatred came out to their brothers among the disbelievers. At-Tabari rejects this, for a reason the next section follows. Then comes wa ma tukhfi suduruhum akbar: what their breasts conceal is greater. Here Qatada, ar-Rabi' and at-Tabari agree: greater than what their tongues had shown. Al-Qurtubi takes it as Allah informing the believers that these people hide more hatred than they speak.",
+            "bn": "কাতাদা ও রাবী' কথাটা অন্যভাবে বুঝেছেন। তাঁদের কাছে এ মুখ মুনাফিকদের মুখ। কাতাদা বলেন, সেই বিদ্বেষ বেরিয়েছিল কাফিরদের মধ্যে ওদের ভাইদের সামনে। তাবারী এ মত মানেন না, কারণটা পরের অংশে আসছে। এরপর ওয়া মা তুখফী সুদূরুহুম আকবার: ওদের বুক যা লুকায় তা আরও বড়। এখানে কাতাদা, রাবী' আর তাবারী একমত: জিহ্বায় যা প্রকাশ পেয়েছে তার চেয়ে বড়। কুরতুবীর কাছে এ হলো আল্লাহর দেওয়া খবর: মুখে যতটা বলে, এরা ভেতরে তার চেয়ে বেশি বিদ্বেষ পুষে রাখে।"
+          },
+          {
+            "en": "Why mouths, and not tongues? Al-Qurtubi hears a picture in the choice: people holding forth with mouths wide open, well past the one who hides his dislike and betrays it only in his eyes. Then he turns the picture towards his own readers. To open one's mouth wide against a brother's honour is forbidden, and no one should conclude that doing it in a whisper is allowed. That too, he says, is forbidden by agreement of the scholars, and he points to 49:12 on backbiting.",
+            "bn": "জিহ্বা না বলে মুখ কেন? কুরতুবী এই শব্দ বাছাইয়ে একটা ছবি দেখেন: মুখ হাঁ করে গলা ছেড়ে কথা বলে যাচ্ছে কিছু লোক। যে নিজের অপছন্দ চেপে রাখে, কেবল চোখে ধরা পড়ে, এরা তাকে অনেক আগেই ছাড়িয়ে গেছে। তারপর ছবিটা তিনি ঘুরিয়ে দেন নিজের পাঠকদের দিকে। ভাইয়ের সম্মানের উপর মুখ খুলে হামলা করা নিষেধ। এ থেকে কেউ যেন ভেবে না বসে যে ফিসফিস করে করলে চলবে। তিনি বলেন, আলেমদের ঐকমত্যে সেটাও হারাম, আর গীবত নিয়ে ৪৯:১২ আয়াতের দিকে ইশারা করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Only Those Already Known",
+          "bn": "যাদের চেনা হয়ে গেছে, কেবল তারাই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's reason sets the limit of the whole verse. Allah, he argues, forbade the believers to take as intimates only people they already knew for deceit and hatred, either through clear evidence that this was their character or because they had shown their enmity openly. Where the believers had no such knowledge, they could not have been told to avoid anyone until he was made known to them, by name or by a description they recognised. What hypocrites said to their friends in private, while professing faith in public, gave them no such knowledge.",
+            "bn": "তাবারীর যুক্তিটা পুরো আয়াতের সীমা টেনে দেয়। তিনি বলেন, আল্লাহ মু'মিনদের কেবল এমন লোকদের অন্তরঙ্গ বানাতে নিষেধ করেছেন, যাদের ধোঁকা আর বিদ্বেষের কথা তারা আগে থেকেই জানত। হয় স্পষ্ট প্রমাণে জানা গেছে যে ওদের স্বভাবই এমন, নয়তো ওরা নিজেরাই প্রকাশ্যে শত্রুতা দেখিয়েছে। যার ব্যাপারে এমন কিছু জানা নেই, নাম ধরে বা চেনা যায় এমন বর্ণনা দিয়ে চিনিয়ে দেওয়ার আগে তার থেকে দূরে থাকতে বলার কথাই আসে না। মুনাফিকরা বাইরে ঈমানের কথা বলত, আর আড়ালে বন্ধুদের কাছে যা বলত, তা থেকে মু'মিনদের এই জানাটা হতো না।"
+          },
+          {
+            "en": "So he concludes that the verse means people the believers could recognise from its description: those of the People of the Book who lived among them in the days of the Messenger of Allah ﷺ and had a covenant with him. Enemies at open war are not meant either, he says, since they lived in other lands and the believers were not taking them as intimates. Others kept to the hypocrites, and that difference stands. But his argument is worth keeping: the ban follows ill will that has shown itself, not a guess about it.",
+            "bn": "তাই তাঁর সিদ্ধান্ত, আয়াতে এমন লোকদের কথা বলা হচ্ছে যাদের মু'মিনরা এই বর্ণনা শুনেই চিনতে পারত: আহলে কিতাবের সেই লোকেরা, যারা রাসূলুল্লাহ ﷺ-এর যুগে তাদের মাঝেই থাকত আর তাঁর সঙ্গে চুক্তিবদ্ধ ছিল। প্রকাশ্য যুদ্ধে থাকা শত্রুরাও এখানে উদ্দেশ্য নয়, তিনি বলেন। তারা থাকত অন্য এলাকায়, মু'মিনরা তাদের অন্তরঙ্গ বানাচ্ছিলও না। অন্যরা মুনাফিকদের কথাই বলেছেন, আর সেই মতভেদ থেকেই যায়। তবে তাঁর যুক্তিটা মনে রাখার মতো: নিষেধ আসে প্রকাশ পেয়ে যাওয়া বিদ্বেষের পেছনে, আন্দাজের পেছনে নয়।"
+          },
+          {
+            "en": "This must be said plainly. The verse describes a hostile group around the believers of Madina in the Prophet's ﷺ time, and it licenses nothing against any living person or community. It makes no neighbour, colleague or friend of another faith an enemy, and it is no ground for suspicion, insult or unfair treatment. In this same surah, 3:113 to 3:115 have just said of the People of the Book that they are not all alike, and 60:8 leaves kindness and justice open towards those who neither fought the believers over religion nor drove them from their homes.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর যুগে মদীনার মু'মিনদের আশপাশে থাকা একটি শত্রুভাবাপন্ন দলের বর্ণনা দেয়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। অন্য ধর্মের কোনো প্রতিবেশী, সহকর্মী বা বন্ধুকে এ আয়াত শত্রু বানায় না। সন্দেহ, অপমান বা অন্যায় ব্যবহারের পক্ষেও এ কোনো দলিল নয়। এই সূরাতেই ৩:১১৩ থেকে ৩:১১৫ আয়াত একটু আগে জানিয়েছে, আহলে কিতাব সবাই সমান নয়। আর যারা দ্বীন নিয়ে মু'মিনদের সঙ্গে লড়াই করেনি, তাদের ঘরছাড়াও করেনি, তাদের সঙ্গে সদয় ও ন্যায্য ব্যবহারের পথ ৬০:৮ খোলা রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Beside It, Reason Within",
+          "bn": "পাশের বর্ণনা, ভেতরের কারণ"
+        },
+        "p": [
+          {
+            "en": "No commentary read here brings a sound hadith that explains this verse directly. Ibn Kathir and al-Qurtubi do cite a general one about the two circles of advisers around those in authority, Bukhari 7198, which the article on 3:119 quotes in full. Ma'arif al-Qur'an sets beside the verse several reports against wronging people under treaty. It gives no grading for them, so they are only mentioned here.",
+            "bn": "সরাসরি এই আয়াতের ব্যাখ্যা দেয় এমন কোনো সহীহ হাদীস এখানে পড়া তাফসীরগুলোতে নেই। ইবন কাসীর ও কুরতুবী অবশ্য একটি সাধারণ হাদীস আনেন, দায়িত্বশীলদের ঘিরে থাকা দুই দল পরামর্শদাতা নিয়ে, বুখারী ৭১৯৮। ৩:১১৯-এর নিবন্ধে তা পুরোটা উদ্ধৃত আছে। মাআরিফুল কুরআন আয়াতটির পাশে রাখে চুক্তিবদ্ধ মানুষের উপর যুলুম না করার কয়েকটি বর্ণনা। সেগুলোর কোনো মান সেখানে বলা নেই, তাই এখানে শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "Al-Hasan al-Basri tied one more narration to the verse. An-Nasa'i (5209) records it from Anas ibn Malik (RA) and gives no grading; it concerns the idolaters, and engraving on rings. At-Tabari relates that al-Hasan explained part of it as being about consulting them in one's own affairs, and recited this verse in support. Ibn Kathir finds that explanation open to question, and this use of the verse as well. He also relays from Ibn Abi Hatim a report about 'Umar (RA) and a clerk from al-Hira, and al-Qurtubi has similar ones without chains. None of these comes with a grading, so they are only mentioned.",
+            "bn": "হাসান বসরী আরও একটি বর্ণনাকে এই আয়াতের সঙ্গে জুড়েছেন। নাসাঈ (৫২০৯) আনাস ইবন মালিক (রাঃ) থেকে তা লিপিবদ্ধ করেছেন, কোনো মান উল্লেখ করেননি। বর্ণনাটি মুশরিকদের প্রসঙ্গে, আর আংটিতে খোদাই করা নিয়ে। তাবারী জানান, হাসান এর একটি অংশকে নিজেদের ব্যাপারে তাদের পরামর্শ নেওয়ার কথা বলে ব্যাখ্যা করেন, আর সমর্থনে এই আয়াত তিলাওয়াত করেন। ইবন কাসীরের মতে এ ব্যাখ্যায় কথা আছে, আয়াতটিকে এভাবে দলিল করাতেও কথা আছে। ইবন আবি হাতিমের বরাতে তিনি উমর (রাঃ) আর হীরার এক লেখক নিয়ে একটি বর্ণনাও আনেন। কুরতুবীর কাছেও এমন কয়েকটি আছে, সনদ ছাড়া। এগুলোর কোনোটির সঙ্গেই মান বলা নেই। তাই শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "The verse gives the reason for its own ban, and al-Baghawi and al-Qurtubi both point it out: once the prohibition is stated, la ya'lunakum khabala tells the believers why. The reason is something done, a steady effort to ruin them. No people is named in it. Ma'arif al-Qur'an ties the ban to the spilling of secrets, and in the same discussion says that Islam has instructed Muslims to treat non-Muslims with compassion, goodwill and kindliness. The commentary that guards the inner circle also asks for kindness outside it.",
+            "bn": "নিষেধের কারণ আয়াত নিজেই বলে দেয়। বাগাভী ও কুরতুবী দুজনেই তা ধরিয়ে দেন: নিষেধের কথা শেষ হতেই লা ইয়া'লূনাকুম খাবালা মু'মিনদের জানিয়ে দেয়, কেন এই নিষেধ। কারণটা একটা কাজ, তাদের ক্ষতি করার একটানা চেষ্টা। কোনো জাতির নাম তাতে নেই। মাআরিফুল কুরআন নিষেধটিকে জুড়ে দেয় গোপন কথা ফাঁস হওয়ার সঙ্গে। ওই একই আলোচনায় সেখানে বলা আছে, অমুসলিমদের সঙ্গে দয়া, শুভকামনা আর সদয় ব্যবহার করতে ইসলাম মুসলিমদের নির্দেশ দিয়েছে। যে তাফসীর ভেতরের বৃত্তটা আগলে রাখে, বৃত্তের বাইরে সদয় হতেও বলে সেটিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clear Signs, Careful Trust",
+          "bn": "স্পষ্ট নিদর্শন, হিসাব করা আস্থা"
+        },
+        "p": [
+          {
+            "en": "Qad bayyanna lakumu l-ayat, in kuntum ta'qilun: We have made the signs clear to you, if you will use reason. At-Tabari takes the signs as lessons drawn from the conduct of these people, and reasoning as understanding Allah's counsel, His commands and prohibitions, and seeing where the benefit lies. The Muyassar speaks of proofs and arguments. For as-Sa'di they hold the believers' good in religion and in worldly life, and they teach them to tell a friend from an enemy.",
+            "bn": "কাদ বাইয়ান্না লাকুমুল আয়াত, ইন কুনতুম তা'কিলূন: তোমাদের জন্য নিদর্শনগুলো স্পষ্ট করে দিয়েছি, যদি তোমরা বুদ্ধি খাটাও। তাবারীর কাছে এই নিদর্শন হলো ওই লোকদের আচরণ থেকে নেওয়া শিক্ষা। আর বুদ্ধি খাটানো মানে আল্লাহর নসিহত, আদেশ আর নিষেধ বোঝা, আর নিজের উপকার কোথায় তা চিনতে পারা। মুয়াসসার বলে দলিল আর প্রমাণের কথা। সা'দীর কাছে এসবের মধ্যে মু'মিনদের দ্বীন ও দুনিয়া দুটোরই কল্যাণ আছে, আর এ থেকেই তারা বন্ধু আর শত্রুর তফাত করতে শেখে।"
+          },
+          {
+            "en": "As-Sa'di draws the practical line briefly: not everyone is made a bitana. The sensible person who is tried with having to mix with an enemy, he says, keeps that mixing on the surface and shows him nothing of what lies within, even if the other flatters him and swears to be his friend. His advice concerns an enemy. It takes nothing away from honest dealing and good manners with everyone else.",
+            "bn": "সা'দী কাজের সীমাটা অল্প কথায় টেনে দেন: সবাইকে বিতানা বানানো যায় না। তিনি বলেন, শত্রুর সঙ্গে মেলামেশার পরীক্ষায় পড়লে বুদ্ধিমান মানুষ সেই মেলামেশা বাইরের দিকেই রাখে। ভেতরের কোনো কথা তাকে জানতে দেয় না, সে যতই তোষামোদ করুক আর কসম খেয়ে নিজেকে বন্ধু বলুক। এ পরামর্শ শত্রুর বেলায়। বাকি সবার সঙ্গে সৎ লেনদেন আর সুন্দর ব্যবহারে এতে কোনো কমতি আসে না।"
+          },
+          {
+            "en": "So the verse leaves a question on my own table. Who sits closest to me, and why did I let them so near: flattery, or years of hearing how they speak of people who are not in the room? And turned round: whose inner layer am I? Someone has told me what they fold away from strangers. The bitana in this verse wished them hardship. A good one guards the secret and wishes them ease.",
+            "bn": "আয়াত তাই আমার সামনেই একটা প্রশ্ন রেখে যায়। আমার সবচেয়ে কাছে কে বসে আছে, আর তাকে এত কাছে আসতে দিলাম কেন? তোষামোদে গলে, নাকি যে ঘরে নেই তাকে নিয়ে সে কেমন কথা বলে তা বছরের পর বছর শুনে? প্রশ্নটা উল্টো দিকেও ঘোরে: আমি কার ভেতরের পরত? কেউ তো আমাকে এমন কথা বলেছে, যা সে বাইরের লোকের কাছ থেকে ভাঁজ করে রাখে। এ আয়াতের বিতানা তাদের কষ্ট চেয়েছিল। ভালো অন্তরঙ্গ গোপন কথা আগলে রাখে, আর চায় তার জীবনটা সহজ হোক।"
+          }
+        ]
+      }
+    ]
+  },
   "3:119": {
     "sections": [
       {
