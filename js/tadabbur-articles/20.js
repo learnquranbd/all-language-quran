@@ -10943,17 +10943,17 @@ Object.assign(TADABBUR_ARTICLES, {
       },
       {
         "h": {
-          "en": "Free Yourself for My Worship",
-          "bn": "আমার ইবাদতে নিজেকে খালি করো"
+          "en": "Worship Before the Worry",
+          "bn": "দুশ্চিন্তার আগে ইবাদত"
         },
         "p": [
           {
-            "en": "Ibn Kathir attaches a hadith to la nas'aluka rizqan, noting that at-Tirmidhi and Ibn Majah recorded it from Abu Hurayrah. In Jami' at-Tirmidhi (2466), the Messenger of Allah ﷺ said: Indeed Allah, Most High, said: O son of Adam! Devote yourself to My worship, I will fill your chest with riches and alleviate your poverty. And if you do not do so, then I will fill your hands with problems and not alleviate your poverty. At-Tirmidhi himself grades it hasan gharib.",
-            "bn": "লা নাসআলুকা রিযকার সঙ্গে ইবন কাসীর একটি হাদীস জুড়ে দেন, আর জানান যে তিরমিযী ও ইবন মাজাহ তা আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেছেন। জামি তিরমিযীতে (২৪৬৬) রাসূলুল্লাহ ﷺ বলেছেন: আল্লাহ তাআলা বলেন, হে আদম সন্তান! আমার ইবাদতের জন্য নিজেকে মুক্ত করে নাও, আমি তোমার বুক প্রাচুর্যে ভরে দেব এবং তোমার অভাব দূর করব। আর যদি তা না করো, তবে তোমার দুই হাত ব্যস্ততায় ভরে দেব এবং তোমার অভাব দূর করব না। তিরমিযী নিজে একে হাসান গরীব বলেছেন।"
+            "en": "Ibn Kathir attaches hadiths to la nas'aluka rizqan. The first, from Abu Hurayrah (RA), he takes from at-Tirmidhi and Ibn Majah; its subject is the servant who gives himself to the worship of Allah. At-Tirmidhi (2466) grades it hasan gharib, so it is only mentioned here. Ma'arif al-Qur'an brings the same report. Two more that Ibn Kathir takes from Ibn Majah, on what a person makes his chief concern, come without a grading in these commentaries, so they too are only named. Nothing in this article is built on any of them.",
+            "bn": "লা নাসআলুকা রিযকার সঙ্গে ইবন কাসীর কয়েকটি হাদীস আনেন। প্রথমটি আবু হুরায়রা (রাঃ) থেকে, তিরমিযী ও ইবন মাজাহর বরাতে। বিষয়: যে বান্দা নিজেকে আল্লাহর ইবাদতে নিয়োজিত করে। তিরমিযী (২৪৬৬) একে হাসান গরীব বলেছেন, তাই এখানে শুধু উল্লেখ করা হলো। মাআরিফুল কুরআনও একই বর্ণনা আনে। ইবন মাজাহ থেকে ইবন কাসীর আরও দুটি আনেন, মানুষ কোন চিন্তাকে সবচেয়ে বড় করে দেখে তা নিয়ে। এই তাফসীরগুলোতে সেগুলোর কোনো মান বলা নেই, তাই সেগুলোরও শুধু নাম নেওয়া হলো। এ লেখার কোনো কথা এগুলোর উপর দাঁড়িয়ে নেই।"
           },
           {
-            "en": "The wording above is at-Tirmidhi's alone. Ibn Majah's version, which Ibn Kathir's text follows, says chest in the second half where at-Tirmidhi has hands, and its narrator adds that he only thought it was traced to the Prophet ﷺ. Ma'arif al-Qur'an explains the closing warning: such a person stays poor however much he gathers, because his greed grows with it. The hadith gives the verse's promise its other side. The riches it offers sit in the chest, and on Ma'arif's reading so does the poverty it warns of.",
-            "bn": "ওপরের ভাষ্য কেবল তিরমিযীর। ইবন কাসীরের লেখা অনুসরণ করে ইবন মাজাহর বর্ণনা। সেখানে দ্বিতীয় অংশে হাতের জায়গায় আছে বুক, আর বর্ণনাকারী যোগ করেন, তাঁর ধারণা হাদীসটি নবী ﷺ পর্যন্ত পৌঁছায়। শেষের সতর্কবাণী মাআরিফুল কুরআন ব্যাখ্যা করে এভাবে: এমন মানুষ যত জমায় ততই গরিব থাকে, কারণ জমার সঙ্গে সঙ্গে লোভও বাড়ে। আয়াতের প্রতিশ্রুতির অন্য পিঠ এই হাদীস। যে প্রাচুর্যের কথা এখানে, তার জায়গা বুকে। মাআরিফের পাঠে যে দারিদ্র্যের ভয় দেখানো হলো, তার জায়গাও সেখানেই।"
+            "en": "The verse makes its point without them. Look at its order. The prayer is commanded first, then perseverance in it, and only after that comes the word on provision, and it comes as a promise: We provide for you. Nothing in it tells a person to leave his work. The farmer in Ma'arif al-Qur'an still ploughs and sows. What changes is which of the two waits for the other. A day can be arranged around its prayers, with the work fitted between them, or around its worries, with the prayers fitted in where they can. The verse asks for the first.",
+            "bn": "কথাটা বুঝতে আয়াতের নিজের শব্দই যথেষ্ট। ক্রমটা দেখুন। প্রথমে সালাতের আদেশ, তারপর তাতে অবিচল থাকা, আর তার পরেই রিযকের কথা। সেটাও আসে প্রতিশ্রুতি হয়ে: আমিই তোমাকে রিযক দিই। কাজ ছেড়ে দিতে আয়াত কাউকে বলে না। মাআরিফুল কুরআনের কৃষক এখনো জমি চষে, বীজ বোনে। বদলায় শুধু এটুকু: দুটোর মধ্যে কে কার জন্য অপেক্ষা করবে। একটা দিন সাজানো যায় সালাতকে ঘিরে, কাজ বসে তার ফাঁকে ফাঁকে। আবার সাজানো যায় দুশ্চিন্তাকে ঘিরে, সালাত ঢোকে যেখানে একটু জায়গা মেলে। আয়াত চায় প্রথমটা।"
           }
         ]
       },
