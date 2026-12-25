@@ -60613,6 +60613,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep every rightful agreement whole, with Allah, with people and with yourself, and enjoy what He has allowed inside the limits He set.",
     "lessonBn": "আল্লাহর সঙ্গে, মানুষের সঙ্গে আর নিজের সঙ্গে করা প্রতিটি বৈধ চুক্তি পুরোপুরি রাখুন, আর তিনি যা হালাল করেছেন তা উপভোগ করুন তাঁর দেওয়া সীমার ভেতরে।"
+  },
+  "5:4": {
+    "reflectionEn": "The list of forbidden foods has just ended, and people come with a question: what is allowed, then? The answer opens wide: the good things. Then it turns to a trained animal bringing back its catch, and to a small phrase about its trainer: you teach them from what Allah has taught you. Every skill in my hands came to me from somewhere. Someone showed me, and before them, Allah taught. The trained animal holds its catch for another, not for itself, and I wonder how much of my own work is held that way. Then the verse asks for His name, asks me to be mindful of Him, and reminds me that His account is swift.",
+    "reflectionBn": "হারাম খাবারের তালিকা এইমাত্র শেষ হলো। মানুষ প্রশ্ন নিয়ে এল: তাহলে হালাল কী? জবাবটা দরজা খুলে দেয়: ভালো ও পবিত্র জিনিস। তারপর আসে শেখানো এক শিকারি প্রাণীর কথা, যে শিকার ধরে এনে দেয়। আর তার প্রশিক্ষককে নিয়ে ছোট্ট একটা কথা: আল্লাহ তোমাদের যা শিখিয়েছেন, তা থেকে তোমরা ওদের শেখাও। আমার হাতের প্রতিটি দক্ষতা কোথাও না কোথাও থেকে পাওয়া। কেউ আমাকে দেখিয়ে দিয়েছে, আর তারও আগে শিখিয়েছেন আল্লাহ। শেখানো প্রাণীটি শিকার ধরে রাখে অন্যের জন্য, নিজের জন্য নয়। আমার কাজের কতটুকু এমন? তারপর আয়াত চায় তাঁর নাম, চায় তাঁকে মনে রেখে চলা, আর মনে করিয়ে দেয়, তাঁর হিসাব দ্রুত।",
+    "pointsEn": [
+      "What good thing did I eat or use today without once thinking of it as given?",
+      "Which skill do I speak of as my own, and who taught it to me?",
+      "When I work for others, what part am I quietly keeping for myself?",
+      "What do I begin every day without saying Allah's name?",
+      "Is there something allowed that I enjoy so much that my prayer waits for it?"
+    ],
+    "pointsBn": [
+      "আজ কোন ভালো জিনিসটা খেলাম বা ব্যবহার করলাম, অথচ একবারও মনে হলো না যে এটা আমাকে দেওয়া হয়েছে?",
+      "কোন দক্ষতাকে আমি নিজের বলে গল্প করি? সেটা আমাকে কে শিখিয়েছিল?",
+      "অন্যের জন্য কাজ করতে গিয়ে কোন অংশটা আমি চুপচাপ নিজের জন্য রেখে দিই?",
+      "প্রতিদিন কোন কাজটা আমি আল্লাহর নাম না নিয়েই শুরু করি?",
+      "হালাল কোনো আনন্দ কি আমার এত প্রিয় যে তার জন্য নামায অপেক্ষায় থাকে?"
+    ],
+    "lessonEn": "Enjoy the good things Allah allows, treat what you know as something taught to you, begin with His name, and live ready for an account that comes quickly.",
+    "lessonBn": "আল্লাহ যেসব ভালো জিনিস হালাল করেছেন তা উপভোগ করুন, নিজের জানাকে শেখানো জিনিস বলে মানুন, তাঁর নামে শুরু করুন, আর দ্রুত আসা হিসাবের জন্য তৈরি থাকুন।"
   }
 };
 

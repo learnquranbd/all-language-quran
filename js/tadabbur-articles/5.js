@@ -483,6 +483,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Forbidden, a Question",
+          "bn": "নিষেধের তালিকার পরে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Yas'alunaka madha uhilla lahum: they ask you what has been made lawful for them. The verse before, 5:3, had gone through the forbidden foods item by item. Ibn Kathir reads the two together: having named the foul things that harm whoever takes them, in body, in religion or in both, and having made an exception for dire need, Allah now turns to what is lawful. The question does not complain that so much is closed. It asks what is open.",
+            "bn": "ইয়াসআলুনাকা মাযা উহিল্লা লাহুম: তারা আপনার কাছে জানতে চায়, তাদের জন্য কী হালাল করা হয়েছে। ঠিক আগের আয়াতে, ৫:৩-এ, হারাম খাবারগুলো একে একে বলা হয়ে গেছে। ইবন কাসীর দুই আয়াতকে মিলিয়ে পড়েন। যেসব নোংরা জিনিস মানুষের দেহের, দ্বীনের বা দুটোরই ক্ষতি করে, আল্লাহ সেগুলোর কথা বলেছেন, নিরুপায় অবস্থার ছাড়ও দিয়েছেন। এবার আসছে হালালের কথা। এত কিছু কেন বন্ধ, সে নালিশ তারা তোলেনি। জানতে চেয়েছে কোন দরজা খোলা।"
+          },
+          {
+            "en": "Who asked? Al-Baghawi relays from Sa'id ibn Jubayr that the verse came down about two men of Tayyi', 'Adi ibn Hatim and Zayd al-Khayl, who said their people hunted with dogs and falcons and asked what of it was lawful. In al-Qurtubi's telling the worry is plain: some game they reach in time to slaughter, some the dogs kill first, and the carcass had been forbidden. At-Tabari and Ibn Kathir also carry a second account, from Abu Rafi' (RA), 'Ikrima and Muhammad ibn Ka'b, that the question followed an order about dogs. Al-Baghawi calls the first the sounder.",
+            "bn": "কারা জিজ্ঞেস করেছিল? বাগাভী সাঈদ ইবন জুবাইর থেকে আনেন, আয়াতটি নাযিল হয়েছে তাঈ গোত্রের দুজন মানুষকে নিয়ে, আদী ইবন হাতিম ও যায়েদ আল-খাইল। তাঁরা বলেছিলেন, তাঁদের লোকেরা কুকুর ও বাজপাখি দিয়ে শিকার করে, এর কতটুকু হালাল? কুরতুবীর বর্ণনায় দুশ্চিন্তাটা স্পষ্ট। কোনো শিকার তাঁরা সময়মতো হাতে পেয়ে জবাই করতে পারেন, কোনোটা কুকুর আগেই মেরে ফেলে, অথচ মৃত জন্তু তো হারাম। তাবারী ও ইবন কাসীর আরেকটি বর্ণনাও আনেন, আবু রাফি (রাঃ), ইকরিমা ও মুহাম্মাদ ইবন কা'ব থেকে: কুকুর নিয়ে এক নির্দেশের পর প্রশ্নটা উঠেছিল। বাগাভীর মতে প্রথমটিই বেশি সহীহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good, by Whose Measure?",
+          "bn": "কোন মাপে জিনিস ভালো?"
+        },
+        "p": [
+          {
+            "en": "Qul uhilla lakumu at-tayyibat: say, the good things have been made lawful for you. At-Tabari takes them as the lawful slaughtered animals your Lord has permitted you to eat, and Ibn Kathir cites Sa'id ibn Jubayr for much the same. Muqatil, also in Ibn Kathir, widens it to all lawful provision. Al-Baghawi gives animals slaughtered in Allah's name first, then a second view: whatever the Arabs found good and pleasant, as long as no text of the Book or the Sunnah forbids it. Al-Qurtubi begins with the lawful itself, adding that nothing forbidden is good.",
+            "bn": "কুল উহিল্লা লাকুমুত তাইয়িবাত: বলুন, তোমাদের জন্য ভালো ও পবিত্র জিনিসগুলো হালাল করা হয়েছে। তাবারীর কাছে এর মানে সেই হালাল জবাই করা পশু, যা খাওয়ার অনুমতি রব দিয়েছেন। ইবন কাসীর সাঈদ ইবন জুবাইর থেকেও প্রায় এ কথাই আনেন। তাঁর আনা মুকাতিলের ব্যাখ্যা আরও চওড়া: সব হালাল রিযিক। বাগাভী প্রথমে বলেন আল্লাহর নামে জবাই করা পশু, তারপর আনেন দ্বিতীয় মত: আরবরা যা ভালো ও সুস্বাদু মনে করত তার সবই, যদি কিতাব বা সুন্নাহর কোনো বাণী তা হারাম না করে। কুরতুবী শুরু করেন হালাল দিয়েই, আর বলেন, হারাম কোনো কিছুই ভালো নয়।"
+          },
+          {
+            "en": "As-Sa'di's definition is broad: everything that holds benefit or pleasure without harm to the body or the mind. He counts in it grains and fruits, the animals of the sea, and those of the land except what the Lawgiver has excepted. By implication, he says, the verse also forbids foul things, as 7:157 states outright. Notice the shape of the answer. The forbidden came as a list. The lawful comes as a quality, followed only by the hunting case that worried them.",
+            "bn": "সা'দীর সংজ্ঞা প্রশস্ত। যাতে উপকার বা স্বাদ আছে, অথচ দেহ বা বুদ্ধির কোনো ক্ষতি নেই, তা সবই এর ভেতরে। শস্য ও ফল আছে, সাগরের প্রাণী আছে, ডাঙার প্রাণীও আছে, শরীয়ত যেগুলো বাদ দিয়েছে সেগুলো ছাড়া। তাঁর কথায়, আয়াতটি ইঙ্গিতে নোংরা জিনিসও হারাম করে, যা ৭:১৫৭ আয়াত খোলাখুলি বলেছে। জবাবের ধরনটা খেয়াল করুন। হারাম এসেছিল তালিকা হয়ে। হালাল এল গুণের নামে, তারপর শুধু সেই শিকারের কথা, যা নিয়ে তাদের দুশ্চিন্তা ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Animals Named for Earning",
+          "bn": "যে প্রাণীর নাম উপার্জনকারী"
+        },
+        "p": [
+          {
+            "en": "Then comes the case they had asked about: wa ma 'allamtum mina al-jawarih, and what you have taught of the hunting animals. At-Tabari and al-Qurtubi both say a word is understood here: the catch of what you have taught. It is the game that is made lawful, not the animal that brought it. At-Tabari explains jawarih from earning: the Arabs would say a man jaraha good for his family when he earned it, and these animals earn their owners' food. Another derivation, from wounding, al-Qurtubi calls weak. The same root speaks of human deeds in 6:60.",
+            "bn": "এরপর তাদের আসল প্রশ্ন: ওয়া মা আল্লামতুম মিনাল জাওয়ারিহ, শিকারি প্রাণীদের যেগুলোকে তোমরা শিখিয়েছ। তাবারী ও কুরতুবী দুজনেই বলেন, এখানে একটা শব্দ উহ্য আছে: যাদের শিখিয়েছ, তাদের ধরা শিকার। হালাল হচ্ছে শিকারটা, যে প্রাণী সেটা এনে দিল সে নয়। তাবারী জাওয়ারিহ শব্দের ব্যাখ্যা দেন উপার্জন দিয়ে। কেউ পরিবারের জন্য ভালো কিছু রোজগার করলে আরবরা জারাহা শব্দটা বলত, আর এ প্রাণীগুলোও মালিকের খাবার জোগাড় করে আনে। শব্দটার আরেক উৎস ধরা হয় জখম করা, কুরতুবী সেটাকে দুর্বল বলেন। মানুষের আমল বোঝাতে একই মূল এসেছে ৬:৬০ আয়াতে।"
+          },
+          {
+            "en": "Which animals? At-Tabari reports from Ibn 'Abbas (RA), al-Hasan and Tawus that the word covers beasts and birds taught to hunt: dogs, cheetahs, falcons and the like. Ad-Dahhak and as-Suddi kept it to dogs alone. At-Tabari chooses the first, since Allah spoke of every hunting animal and singled none out, and Ibn Kathir gives it as the view of most Companions, Successors and imams. A report about falcons is also cited for it, but at-Tirmidhi (1467) knows it only through Mujalid, so it is only mentioned here.",
+            "bn": "কোন কোন প্রাণী? তাবারী ইবন আব্বাস (রাঃ), হাসান ও তাউস থেকে আনেন, শিকার শেখানো পশু ও পাখি সবই এর মধ্যে: কুকুর, চিতা, বাজ, এমন আরও যা আছে। দাহহাক ও সুদ্দী একে শুধু কুকুরে সীমিত রাখেন। তাবারী প্রথম মতটি বেছে নেন, কারণ আল্লাহ সব শিকারি প্রাণীর কথা বলেছেন, কোনোটাকে আলাদা করেননি। ইবন কাসীর একে অধিকাংশ সাহাবী, তাবেয়ী ও ইমামের মত বলে জানান। বাজপাখি নিয়ে এক বর্ণনাও এর পক্ষে আনা হয়। তিরমিযী (১৪৬৭) বলেন, মুজালিদের সূত্র ছাড়া তিনি সেটি জানেন না। তাই এখানে শুধু উল্লেখটুকুই থাকল।"
+          },
+          {
+            "en": "What, then, does mukallibin say, a word built on kalb, dog? At-Tabari says it describes the hunter, not the animal, as if it were said: the good things are lawful for you as believers. It still fits a hunter who sometimes uses something other than dogs. Al-Baghawi says dogs are named because they are the most common, while every hunting animal is meant. Al-Qurtubi relays from ar-Rummani that both of its meanings are possible: owners of dogs, or people who train animals to the hunt as dogs are trained.",
+            "bn": "তাহলে মুকাল্লিবীন শব্দটা কী বলছে, যার মূলে আছে কালব, মানে কুকুর? তাবারী বলেন, এটা শিকারির বর্ণনা, প্রাণীর নয়। যেন বলা হলো, মুমিন অবস্থায় ভালো জিনিস তোমাদের জন্য হালাল। কেউ কখনো কখনো অন্য প্রাণী দিয়ে শিকার করলেও শব্দটা তার বেলায় খাটে। বাগাভী বলেন, কুকুরের নাম এসেছে কারণ শিকারে কুকুরই বেশি চলে, তবে উদ্দেশ্য সব শিকারি প্রাণী। কুরতুবী রুম্মানী থেকে জানান, শব্দটার দুই অর্থই সম্ভব: কুকুরের মালিক, অথবা কুকুরকে যেভাবে শিকারে অভ্যস্ত করা হয়, অন্য প্রাণীকে সেভাবে অভ্যস্ত করায় যারা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taught From What You Were Taught",
+          "bn": "শেখানো বিদ্যা থেকেই শেখানো"
+        },
+        "p": [
+          {
+            "en": "Tu'allimunahunna mimma 'allamakumu Allah: you teach them from what Allah has taught you. The verb of teaching comes three times in this one verse, and the last time the One who teaches is Allah. Al-Baghawi explains that you discipline the animals in the manners of taking game, out of the knowledge Allah taught you. At-Tabari is close to him: from the discipline Allah gave you and the knowledge He taught you. The skill that passes from a human hand to an animal was itself received, not invented.",
+            "bn": "তুআল্লিমূনাহুন্না মিম্মা আল্লামাকুমুল্লাহ: আল্লাহ তোমাদের যা শিখিয়েছেন, তা থেকে তোমরা ওদের শেখাও। শেখানোর কথাটা এই একই আয়াতে তিনবার এসেছে, আর শেষবার যিনি শেখাচ্ছেন তিনি আল্লাহ। বাগাভী বলেন, তোমরা প্রাণীগুলোকে শিকার ধরার আদব শেখাও সেই জ্ঞান থেকে, যা আল্লাহ তোমাদের দিয়েছেন। তাবারীর কথাও কাছাকাছি: আল্লাহ তোমাদের যে আদব শিখিয়েছেন আর যে জ্ঞান দিয়েছেন, তা থেকে। মানুষের হাত ঘুরে যে দক্ষতা প্রাণীর কাছে পৌঁছায়, মানুষ নিজেও তা পেয়েছে, নিজে বানায়নি।"
+          },
+          {
+            "en": "As-Suddi read it differently: you teach them as Allah taught you. At-Tabari does not accept this. In the speech of the Arabs, he says, min marks a portion of something, while the kaf of comparison marks likeness. A particle may stand in for another when their meanings lie close together, and these do not. So the verse says 'from', a share of it. On his reading the trainer passes on a little of what he was given.",
+            "bn": "সুদ্দী অন্যভাবে পড়েছেন: আল্লাহ যেভাবে তোমাদের শিখিয়েছেন, সেভাবে ওদের শেখাও। তাবারী তা মানেন না। তাঁর কথায়, আরবদের ভাষায় মিন বোঝায় কোনো কিছুর অংশ, আর কাফ বোঝায় মিল। দুই শব্দের অর্থ কাছাকাছি হলে তবেই একটা আরেকটার জায়গায় বসে, এ দুটোর অর্থ কাছাকাছি নয়। তাই আয়াত বলছে 'থেকে', মানে তার কিছু অংশ। তাঁর ব্যাখ্যা ধরলে প্রশিক্ষক যা পেয়েছেন, তার সামান্য কিছু এগিয়ে দেন।"
+          },
+          {
+            "en": "As-Sa'di draws many points from the verse, and two belong here. The first is the merit of knowledge: the taught animal's catch is lawful because of that teaching, and the untaught animal's is not. The second is that training a dog or a bird is neither blameworthy nor idle play, since it is the means to lawful food. Al-Qurtubi goes further: if a taught dog ranks above other dogs, a person with knowledge deserves it more among people, above all when he acts on what he knows. He cites a saying related from 'Ali (RA), that a person's worth is what he does well.",
+            "bn": "সা'দী এ আয়াত থেকে অনেক কথা বের করেন, তার দুটি এখানে বসে। প্রথমটি জ্ঞানের মর্যাদা। শেখানো প্রাণীর শিকার সেই শিক্ষার কারণেই হালাল, না-শেখা প্রাণীরটা নয়। দ্বিতীয়টি, কুকুর বা পাখিকে শেখানোর পেছনে সময় দেওয়া নিন্দার কিছু নয়, বেহুদা খেলাও নয়, কারণ এতেই হালাল খাবারের পথ খোলে। কুরতুবী আরও এগিয়ে যান। শেখানো কুকুর যদি অন্য কুকুরের চেয়ে মর্যাদা পায়, তবে মানুষের মধ্যে জ্ঞানী তো সে মর্যাদার আরও বেশি হকদার, বিশেষ করে সে যদি জানা কথার উপর আমল করে। তিনি আলী (রাঃ)-এর নামে বর্ণিত একটি কথা আনেন: মানুষ যা ভালোভাবে করতে জানে, সেটাই তার দাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sent, Checked, and Holding Back",
+          "bn": "পাঠালে যায়, থামালে থামে"
+        },
+        "p": [
+          {
+            "en": "What makes an animal taught? As-Sa'di leaves it to what people count as training, and names three signs: it goes when sent, it stops when checked, and it does not eat what it has caught. Al-Baghawi gives the same three and wants them seen repeatedly, three times at the least. Al-Qurtubi says there is no dispute over obeying the command and the check in dogs and beasts. Over birds, and over not eating, there is.",
+            "bn": "কোন প্রাণীকে শেখানো বলা যাবে? সা'দী তা ছেড়ে দেন মানুষের প্রচলিত ধারণার উপর, আর তিনটি লক্ষণ বলেন: পাঠালে যায়, থামালে থামে, শিকার ধরলে তা খায় না। বাগাভীও এ তিনটিই বলেন, তবে তা বারবার দেখা চাই, অন্তত তিনবার। কুরতুবী বলেন, কুকুর ও শিকারি পশুর বেলায় আদেশ মানা আর বারণ শোনা, এ দুই শর্তে মতভেদ নেই। মতভেদ আছে পাখির বেলায়, আর না খাওয়ার শর্ত নিয়ে।"
+          },
+          {
+            "en": "'Adi ibn Hatim (RA), named in the first account, narrates in al-Bukhari (5483): “I asked Allah's Messenger (ﷺ). \"We hunt with the help of these hounds.\" He said, \"If you let loose your trained hounds after a game, and mention the name of Allah, then you can eat what the hounds catch for you, even if they killed the game. But you should not eat of it if the hound has eaten of it, for then it is likely that the hound has caught the game for itself. And if other hounds join your hound in hunting the game, then do not eat of it.\"”",
+            "bn": "প্রথম বর্ণনায় যাঁর নাম এসেছিল, সেই আদী ইবন হাতিম (রাঃ) বুখারীতে (৫৪৮৩) বলেন: “আমি রাসূলুল্লাহ ﷺ-কে জিজ্ঞেস করলাম। বললাম, আমরা এমন লোক যারা এসব কুকুর দিয়ে শিকার করি। তিনি বললেন: তোমার শেখানো কুকুরগুলোকে যখন আল্লাহর নাম নিয়ে ছাড়বে, তখন ওরা তোমাদের জন্য যা ধরে রাখে তা থেকে খাও, মেরে ফেললেও। তবে কুকুর যদি খেয়ে ফেলে, তাহলে নয়; কারণ আমার আশঙ্কা, সে ওটা নিজের জন্যই ধরে রেখেছে। আর বাইরের কুকুর যদি ওদের সঙ্গে মিশে যায়, তবে খেয়ো না।” (আমাদের অনুবাদ)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Held for You, or Itself?",
+          "bn": "কার জন্য ধরে রাখা?"
+        },
+        "p": [
+          {
+            "en": "Fa-kulu mimma amsakna 'alaykum: so eat of what they hold for you. At-Tabari, al-Baghawi and Ibn Kathir all bring 'Adi's hadith here, and in al-Bukhari's Arabic it carries the verse's own phrase, amsakna 'alaykum. If the animal has eaten some, was it holding for you? At-Tabari reports from Ibn 'Abbas (RA) that it was holding for itself, so the game is not eaten, and from ash-Sha'bi that it has not learned what you taught it. Al-Baghawi counts most scholars on this side, and at-Tabari chooses it.",
+            "bn": "ফাকুলূ মিম্মা আমসাকনা আলাইকুম: তারা তোমাদের জন্য যা ধরে রাখে, তা থেকে খাও। তাবারী, বাগাভী ও ইবন কাসীর সবাই এখানে আদী (রাঃ)-এর হাদীস আনেন, আর বুখারীর আরবি পাঠে আছে আয়াতেরই কথা, আমসাকনা আলাইকুম। প্রাণীটি যদি কিছুটা খেয়ে ফেলে, তখন কি সে আপনার জন্য ধরে রেখেছিল? তাবারী ইবন আব্বাস (রাঃ) থেকে আনেন, সে ধরেছে নিজের জন্য, তাই ওই শিকার খাওয়া হবে না। শা'বী থেকে আনেন, আপনি যা শিখিয়েছেন তা সে শেখেইনি। বাগাভীর হিসাবে অধিকাংশ আলেম এই পক্ষে, আর তাবারীও এ মতই বেছে নেন।"
+          },
+          {
+            "en": "Others allowed it. Salman, Sa'd ibn Abi Waqqas and Ibn 'Umar (RA) are reported to have permitted what is left, and Malik held this. Their evidence is a hadith of Abu Tha'laba (RA) in Abu Dawud (2852), which gives leave even when the dog has eaten of the game; Abu Dawud adds no grading there. Ibrahim an-Nakha'i set birds apart from dogs. A report from Ibn 'Abbas gives the reason: a dog that is struck does not do it again, but a bird is not struck, and its training is to come back to its owner.",
+            "bn": "অন্যরা অনুমতি দিয়েছেন। সালমান ফারসী, সা'দ ইবন আবী ওয়াক্কাস ও ইবন উমর (রাঃ) থেকে বর্ণিত, বাকিটুকু খাওয়া যাবে। মালিকেরও এই মত। তাঁদের দলিল আবু দাউদে (২৮৫২) আবু সা'লাবা (রাঃ)-এর হাদীস, যেখানে কুকুর শিকার থেকে কিছু খেয়ে ফেললেও খাওয়ার অনুমতি আছে। আবু দাউদ সেখানে হাদীসটির মান নিয়ে কিছু বলেননি। ইবরাহীম নাখঈ পাখিকে কুকুর থেকে আলাদা করেন। ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনায় কারণটা আছে: মারলে কুকুর ও কাজ আর করে না, কিন্তু পাখিকে মারা হয় না। পাখির শিক্ষা হলো মালিকের কাছে ফিরে আসা।"
+          },
+          {
+            "en": "Some looked for a way to hold both hadith. If the animal ate as soon as it caught, it was catching for itself. If it held the game, waited long for its owner and then ate from hunger, that does not make the game unlawful. Ibn Kathir calls this a good distinction. Al-Qurtubi reports another path: the first hadith is a counsel of caution, the second a permission. The sides are named here, not settled; whoever hunts should ask a scholar. What is left for every reader is the question inside 'alaykum: who was this really for?",
+            "bn": "কেউ কেউ দুই হাদীসকে মেলানোর পথ খুঁজেছেন। শিকার ধরেই যদি খায়, তবে ধরেছে নিজের জন্য। আর যদি ধরে রেখে মালিকের জন্য অনেকক্ষণ অপেক্ষা করে, শেষে ক্ষুধায় খায়, তবে তাতে শিকার হারাম হয় না। ইবন কাসীর একে সুন্দর পার্থক্য বলেন। কুরতুবী আরেকটি পথ জানান: প্রথম হাদীসটি সাবধানতার পরামর্শ, দ্বিতীয়টি অনুমতি। মতগুলো এখানে শুধু বলা হলো, মীমাংসা করা হলো না। যিনি শিকার করেন, তিনি আলেমের কাছে জেনে নেবেন। তবে আলাইকুম শব্দের ভেতরের প্রশ্নটা সবার জন্য: কাজটা আসলে কার জন্য ছিল?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Name Is Said",
+          "bn": "নামটা কখন বলতে হবে"
+        },
+        "p": [
+          {
+            "en": "Wa-dhkuru isma Allahi 'alayhi: and mention the name of Allah over it. When? At-Tabari reports Ibn 'Abbas (RA) saying: at the release, say bismillah, and if you forget, there is no harm. As-Suddi too places it at the release. Ibn Kathir calls this the well-known view of most scholars, and 'Adi's hadith also sets the sending and the naming side by side. At that moment the hunter does not yet know whether anything will be caught. The name comes before the result.",
+            "bn": "ওয়াযকুরুসমাল্লাহি আলাইহি: আর তার উপর আল্লাহর নাম নাও। কখন? তাবারী ইবন আব্বাস (রাঃ) থেকে আনেন: প্রাণীটিকে ছাড়ার সময় বিসমিল্লাহ বলো, ভুলে গেলে দোষ নেই। সুদ্দীও ছাড়ার সময়ের কথাই বলেন। ইবন কাসীরের কথায় এটিই অধিকাংশের প্রসিদ্ধ মত, আর আদী (রাঃ)-এর হাদীসেও ছাড়া আর নাম নেওয়া পাশাপাশি এসেছে। সেই মুহূর্তে শিকারি জানে না কিছু ধরা পড়বে কি না। ফল আসার আগেই নামটা আসে।"
+          },
+          {
+            "en": "Others took it of the meal: name Him when you eat. Al-Qurtubi finds this the more apparent sense. He and Ibn Kathir both bring what the Prophet ﷺ taught 'Umar ibn Abi Salama (RA), who tells it himself in al-Bukhari (5376). He was a boy in the Prophet's ﷺ care, his hand wandering round the dish, and he was taught to name Allah, to eat with his right hand and to eat from what was near him. Whether meat is lawful when the name was left out is a separate dispute; it is told, with 'A'isha's hadith, in the article on 6:121.",
+            "bn": "অন্যরা একে খাওয়ার সময়ের কথা ধরেন: খেতে বসে তাঁর নাম নাও। কুরতুবীর চোখে এ অর্থই বেশি স্পষ্ট। তিনি ও ইবন কাসীর দুজনেই আনেন উমর ইবন আবী সালামা (রাঃ)-কে নবী ﷺ-এর শেখানো কথাটা, বুখারীতে (৫৩৭৬) যা তিনি নিজেই শোনান। তিনি তখন নবী ﷺ-এর তত্ত্বাবধানে থাকা এক বালক, খেতে বসে হাত থালার চারদিকে ঘুরত। তাঁকে শেখানো হলো আল্লাহর নাম নিতে, ডান হাতে খেতে, আর নিজের কাছের দিক থেকে খেতে। নাম নেওয়া বাদ পড়লে সেই গোশত হালাল কি না, তা আলাদা বিতর্ক। আয়েশা (রাঃ)-এর হাদীসসহ তা আছে ৬:১২১ আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hunting That Keeps Its Prayer",
+          "bn": "শিকারেও যেন নামায না হারায়"
+        },
+        "p": [
+          {
+            "en": "Hunting can slide into sport. Al-Qurtubi relays that Malik disliked it when amusement is mixed into the aim, while Ibn 'Abd al-Hakam allowed it. To send the animal with no intention of lawful slaughter at all is, al-Qurtubi says, forbidden, because it is corruption, the destroying of an animal for no benefit. Ma'arif al-Qur'an ends its comment on the verse with its own warning: this hunting is lawful, but neglecting the prayer and other duties for the fun of the chase is not.",
+            "bn": "শিকার কখন যেন খেলায় বদলে যায়। কুরতুবী জানান, শিকারের নিয়তের সঙ্গে আমোদ মিশলে মালিক তা অপছন্দ করতেন, ইবন আবদুল হাকাম অনুমতি দিতেন। আর হালাল জবাইয়ের কোনো নিয়ত ছাড়াই শিকারে পাঠানো, কুরতুবীর কথায়, হারাম। কারণ তা ফাসাদ, কোনো উপকার ছাড়াই একটা প্রাণীকে শেষ করে দেওয়া। মাআরিফুল কুরআন এ আয়াতের আলোচনা শেষ করে আরেক সাবধানবাণী দিয়ে: এই শিকার হালাল, কিন্তু শিকারের পেছনে ছোটার আনন্দে নামায ও দ্বীনের অন্য জরুরি কাজে অবহেলা করা জায়েয নয়।"
+          },
+          {
+            "en": "Wattaqu Allah, inna Allaha sari'u al-hisab: and fear Allah; Allah is swift in account. At-Tabari ties the fear to what the verse has ordered and forbidden, and the account to gratitude: Allah reckons with you over His favour and the thanks given for it, for He keeps all of it and none of it is hidden from Him. Al-Qurtubi says He is swift because He knows everything and needs no counting; or the account is soon to come; or the words threaten a recompense close at hand. As-Sa'di, too, hears a Day that has drawn near.",
+            "bn": "ওয়াত্তাকুল্লাহ, ইন্নাল্লাহা সারীউল হিসাব: আল্লাহকে ভয় করো, আল্লাহ হিসাব নেন দ্রুত। তাবারী ভয়ের কথাটা বাঁধেন আয়াতের আদেশ-নিষেধের সঙ্গে, আর হিসাবের কথাটা শুকরিয়ার সঙ্গে। আল্লাহ হিসাব নেবেন তাঁর নেয়ামতের আর তার জন্য করা শুকরিয়ার। সবই তিনি সংরক্ষণ করেন, কিছুই তাঁর কাছে গোপন নয়। কুরতুবী কয়েকটি অর্থ দেন। তিনি সব জানেন, তাই গোনার দরকার হয় না। অথবা সেই হিসাব আসতে দেরি নেই। অথবা এটা কাছে এসে পড়া প্রতিফলের হুঁশিয়ারি। সা'দীও এখানে শোনেন এমন এক দিনের কথা, যা ঘনিয়ে এসেছে।"
+          },
+          {
+            "en": "So a verse that began with a question about food ends at the reckoning. Three things can come home with us from it. Ask about what is allowed as carefully as you ask about what is forbidden, and take it with thanks. Treat every skill you have as something you were taught, and teach it well to whoever comes next. And before the work is begun or the plate is touched, say the name. Nobody needs a falcon for that.",
+            "bn": "খাবারের প্রশ্ন দিয়ে যে আয়াত শুরু, তা শেষ হলো হিসাবের কথায়। এখান থেকে তিনটি জিনিস সঙ্গে নেওয়া যায়। হারাম নিয়ে যতটা যত্নে জিজ্ঞেস করেন, হালাল নিয়েও ততটা যত্নে করুন, আর তা নিন শুকরিয়া করে। নিজের প্রতিটি দক্ষতাকে শেখানো জিনিস বলে ভাবুন, আর পরের জনকে তা ভালো করে শিখিয়ে দিন। আর কাজে হাত দেওয়ার আগে, থালায় হাত দেওয়ার আগে, নামটা নিন। এর জন্য কারও বাজপাখি লাগে না।"
+          }
+        ]
+      }
+    ]
+  },
   "5:5": {
     "sections": [
       {
