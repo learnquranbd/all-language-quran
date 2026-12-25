@@ -12559,6 +12559,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:142": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Appointment Was For",
+          "bn": "কিসের জন্য এই নির্ধারিত সময়"
+        },
+        "p": [
+          {
+            "en": "Wa-wa'adna Musa: and We made an appointment with Musa (AS). The verse before, 7:141, has just recalled the rescue; now the story turns towards the mountain. At-Tabari says the appointment was for intimate speech with Allah, and that, as the people of knowledge said, it came after Pharaoh was destroyed and the Children of Israel were saved. Al-Baghawi reaches further back. While they were still in Egypt, he says, Musa (AS) had promised them that when Allah destroyed their enemy He would bring them a Book showing what to do and what to leave.",
+            "bn": "ওয়া ওয়াআদনা মূসা: আর আমি মূসা (আঃ)-এর জন্য সময় নির্ধারণ করলাম। ঠিক আগের আয়াত, ৭:১৪১, উদ্ধারের কথা মনে করিয়ে দিয়েছে। এবার কাহিনি ঘুরছে পাহাড়ের দিকে। তাবারী বলেন, এ সময় ঠিক হয়েছিল আল্লাহর সঙ্গে নিভৃতে কথা বলার জন্য। আলিমদের বরাতে তিনি জানান, ফিরআউন ধ্বংস হওয়ার আর বনী ইসরাঈল মুক্তি পাওয়ার পরের ঘটনা এটি। বাগাভী আরও পেছনে যান। তাঁর কথায়, তারা তখনও মিসরে। মূসা (আঃ) তাদের ওয়াদা দিয়েছিলেন, আল্লাহ তাদের শত্রুকে ধ্বংস করলে তাদের এমন এক কিতাব দেবেন, যাতে থাকবে কী করতে হবে আর কী ছাড়তে হবে।"
+          },
+          {
+            "en": "Ibn Kathir reads the verse as a favour recounted to the Children of Israel: guidance reached them when Allah spoke to Musa (AS) and gave him the Torah, with their rulings and the details of their law. As-Sa'di says that, having saved them from their enemy, Allah willed to complete His favour by sending down the Book. Al-Qurtubi looks at the man himself and counts the promise among the honours given to Musa (AS).",
+            "bn": "ইবন কাসীর আয়াতটিকে পড়েন বনী ইসরাঈলের উপর এক নিয়ামতের বর্ণনা হিসেবে। আল্লাহ মূসা (আঃ)-এর সঙ্গে কথা বললেন, তাঁকে তাওরাত দিলেন, আর সেভাবেই তাদের কাছে হিদায়াত পৌঁছাল। তাওরাতে ছিল তাদের বিধান আর শরীয়তের খুঁটিনাটি। সা'দী বলেন, শত্রুর হাত থেকে বাঁচানোর পর আল্লাহ কিতাব নাযিল করে তাদের উপর নিজের নিয়ামত পূর্ণ করতে চাইলেন। কুরতুবীর চোখ মানুষটির দিকে। মূসা (আঃ)-কে যেসব সম্মান দেওয়া হয়েছে, এই ওয়াদাকে তিনি তার মধ্যে গোনেন।"
+          },
+          {
+            "en": "The verse has twenty-three words. Eleven tell of the nights, and twelve carry Musa's (AS) parting charge to his brother Harun (AS). That charge ends with a prohibition, do not follow the way of the corrupters, so one thing should be said early. Ibn Kathir calls it a notice and a reminder, for Harun (AS) is a noble prophet, honoured with Allah, a man of standing and majesty. Ma'arif al-Qur'an says the same: a prophet of Allah could not be supposed to take part in mischief.",
+            "bn": "আয়াতে ২৩টি শব্দ। ১১টি বলে রাতগুলোর কথা। বাকি ১২টিতে মূসা (আঃ) বিদায়ের সময় ভাই হারূন (আঃ)-কে দায়িত্ব বুঝিয়ে দেন। সে কথা শেষ হয় এক নিষেধ দিয়ে: ফাসাদকারীদের পথে চলো না। তাই একটা কথা শুরুতেই বলে রাখা দরকার। ইবন কাসীর বলেন, এ হলো সতর্ক করা আর মনে করিয়ে দেওয়া। কারণ হারূন (আঃ) সম্মানিত নবী, আল্লাহর কাছে মর্যাদাবান, উঁচু অবস্থান আর মহিমার অধিকারী। মাআরিফুল কুরআনও একই কথা বলে: আল্লাহর একজন নবী ফাসাদে জড়াবেন, এমন ধারণাই করা যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Month, and Ten Nights After",
+          "bn": "এক মাস, তারপর দশ রাত"
+        },
+        "p": [
+          {
+            "en": "Which nights were they? At-Tabari first writes, it is said: thirty nights of Dhul-Qa'dah, and ten of Dhul-Hijjah. Then come the names. Mujahid says it in several reports, Ibn Jurayj passes on the same from Ibn 'Abbas (RA), and Masruq calls the added ten the ten of al-Adha. Al-Baghawi writes the two months straight into his gloss. Ibn Kathir notes that the commentators differed over the ten and that most held this view.",
+            "bn": "কোন রাতগুলো? তাবারী প্রথমে লেখেন, বলা হয়: জিলকদের ত্রিশ রাত, আর জিলহজ্জের দশটি। তারপর আসে নামগুলো। মুজাহিদ থেকে কয়েকটি বর্ণনায় কথাটি এসেছে। ইবন জুরাইজ একই কথা পৌঁছে দেন ইবন আব্বাস (রাঃ) থেকে। আর মাসরূক যোগ হওয়া দশ রাতকে বলেন ঈদুল আযহার দশ। বাগাভী ব্যাখ্যার ভেতরেই মাস দুটির নাম বসিয়ে দেন। ইবন কাসীর জানান, এই দশ রাত নিয়ে তাফসীরকারদের মতভেদ আছে, তবে বেশির ভাগের মত এটিই।"
+          },
+          {
+            "en": "On this count the term ends on a day every Muslim knows. Ibn Kathir says it was completed on the Day of Sacrifice, and that on that day Allah spoke to Musa (AS). Al-Qurtubi too places the speech on the morning of the Sacrifice. Ibn Kathir then sets 5:3 beside it, the verse of the perfected religion, whose own day, at 'Arafa, is told in its reflection. The dates rest on the reports of early commentators; the verse itself gives only the numbers.",
+            "bn": "এই হিসাবে মেয়াদ শেষ হয় এমন এক দিনে, যা প্রত্যেক মুসলিম চেনেন। ইবন কাসীর বলেন, মেয়াদ পূর্ণ হয়েছিল কুরবানির দিনে, আর সেদিনই আল্লাহ মূসা (আঃ)-এর সঙ্গে কথা বলেছিলেন। কুরতুবীও বলেন, সে কথা হয়েছিল কুরবানির দিন সকালে। ইবন কাসীর এর পাশে রাখেন ৫:৩ আয়াত, দ্বীন পূর্ণ হওয়ার আয়াত। সে আয়াতের নিজের দিনটি আরাফার, তার কথা আছে ওই আয়াতের আলোচনায়। এসব তারিখ দাঁড়িয়ে আছে প্রথম যুগের তাফসীরকারদের বর্ণনার উপর। আয়াত নিজে দেয় শুধু সংখ্যাগুলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reasons the Verse Leaves Unsaid",
+          "bn": "যে কারণ আয়াত জানায়নি"
+        },
+        "p": [
+          {
+            "en": "Why not say forty from the first? One answer comes as a story. Al-Baghawi and al-Qurtubi tell that Musa (AS) was ordered to fast the month, and at its end he disliked the smell of his mouth and used a tooth-stick, so ten more days of fasting were added. Ibn Kathir passes it on from the commentators, with tree bark as the tooth-stick. Abu al-'Aliya, in al-Baghawi, says he ate from the bark of a tree. Some tellings add words from the angels and from Allah about that smell; they come with no chain, so they are only mentioned.",
+            "bn": "শুরুতেই চল্লিশ বলা হলো না কেন? একটি উত্তর আসে ঘটনা হয়ে। বাগাভী আর কুরতুবী বলেন, মূসা (আঃ)-কে মাসটি রোজা রাখার হুকুম দেওয়া হয়েছিল। মাস শেষে নিজের মুখের গন্ধ তাঁর ভালো লাগল না, তাই তিনি মিসওয়াক করলেন। তখন আরও দশটি রোজা যোগ হলো। ইবন কাসীর ঘটনাটি আনেন তাফসীরকারদের বরাতে, সেখানে মিসওয়াকটা গাছের ছালের। বাগাভীর বর্ণনায় আবুল আলিয়া বলেন, তিনি গাছের ছাল খেয়েছিলেন। কোনো কোনো বর্ণনায় সেই গন্ধ নিয়ে ফেরেশতাদের আর আল্লাহর কথাও জুড়ে দেওয়া আছে। সেগুলোর কোনো সনদ নেই, তাই এখানে শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an puts a limit on the story. The report is cited without a chain, it says, and the order could have been for Musa (AS) alone or for the followers of the Torah, so it does not make brushing the teeth while fasting forbidden or disliked. What is sound is wider than the story: al-Bukhari (1894) and Muslim (1151) record that the breath of a fasting person is better with Allah than musk. The reflection on 39:10 quotes Muslim's wording, and it names neither Musa (AS) nor a tooth-stick.",
+            "bn": "মাআরিফুল কুরআন এ ঘটনার একটা সীমা টেনে দেয়। বর্ণনাটি এসেছে সনদ ছাড়া। আর হুকুমটি হতে পারে শুধু মূসা (আঃ)-এর জন্য, কিংবা তাওরাতের অনুসারীদের জন্য। তাই রোজা রেখে দাঁত মাজা নিষেধ বা অপছন্দনীয়, এ থেকে তা প্রমাণ হয় না। যা সহীহ, তা এ ঘটনার চেয়ে ব্যাপক। বুখারী (১৮৯৪) ও মুসলিম (১১৫১) বর্ণনা করেছেন, রোজাদারের মুখের গন্ধ আল্লাহর কাছে মেশকের চেয়েও উত্তম। মুসলিমের পূর্ণ ভাষ্য আছে ৩৯:১০ আয়াতের আলোচনায়। সেখানে মূসা (আঃ)-এর নাম নেই, মিসওয়াকের কথাও নেই।"
+          },
+          {
+            "en": "Others give reasons that need no story. As-Sa'di says the nights were set so that Musa (AS) could make ready for Allah's promise, and so that the Book would weigh greatly with the people and find them longing for it. Ma'arif cites Ruh al-Bayan for another: laws brought in by degrees are easier to practise. It also says, before listing any reason, that no one has access to all the wisdom in what Allah does. The verse gives the thirty, the ten and the forty, and leaves the reason unsaid.",
+            "bn": "অন্যরা যে কারণ দেখান, তাতে কোনো ঘটনা লাগে না। সা'দী বলেন, এই রাতগুলো রাখা হয়েছিল যাতে মূসা (আঃ) আল্লাহর ওয়াদার জন্য তৈরি হতে পারেন। আর কিতাব যখন আসবে, তখন যেন মানুষের কাছে তার ওজন থাকে, তারা যেন তার জন্য অধীর হয়ে থাকে। মাআরিফ রূহুল বায়ান থেকে আরেকটি কারণ আনে: বিধান ধাপে ধাপে এলে আমল করা সহজ হয়। কারণগুলো গোনার আগেই মাআরিফ বলে নেয়, আল্লাহর কাজের সব হিকমত কারও নাগালে নেই। আয়াত জানায় ত্রিশ রাত, তারপর দশটি, সব মিলিয়ে চল্লিশ। কারণটা সে জানায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forty, Whole and in Parts",
+          "bn": "চল্লিশ, একসঙ্গে আর ভাগে ভাগে"
+        },
+        "p": [
+          {
+            "en": "Fa-tamma miqatu rabbihi arba'ina laylah: so the term of his Lord was completed, forty nights. Anyone can add thirty and ten, so why state the sum? So that no one imagines the ten were part of the thirty, al-Qurtubi answers. 2:51 says forty at once, and he asks whether the two verses show a plan that changed. No, he says, they are one statement: forty is the number joined together, and thirty and ten is the same number in parts. The Arabs count this way, and a poet says ten and four for the fourteenth, the night of the full moon.",
+            "bn": "ফাতাম্মা মীকাতু রাব্বিহী আরবাঈনা লাইলাহ: এভাবে তাঁর রবের নির্ধারিত সময় চল্লিশ রাতে পূর্ণ হলো। ত্রিশ আর দশ তো যে কেউ যোগ করতে পারে, তবু যোগফলটা বলা কেন? কুরতুবীর উত্তর, যাতে কেউ না ভাবে যে দশটি রাত ওই ত্রিশেরই অংশ। ২:৫১ আয়াত একবারেই চল্লিশ বলে। তিনি প্রশ্ন তোলেন, তবে কি সিদ্ধান্ত বদলেছিল? তাঁর জবাব, না, দুটি আয়াত একই কথা বলে। চল্লিশ হলো জোড়া দেওয়া সংখ্যা, ত্রিশ আর দশ সেই সংখ্যারই ভাগ। আরবরা এভাবে গোনে। এক কবি চৌদ্দ তারিখ, মানে পূর্ণিমার রাত বোঝাতে বলেন ১০ আর ৪।"
+          },
+          {
+            "en": "The verse counts nights, not days. Al-Qurtubi takes from this that dates are kept by nights, because nights are where months begin, and he quotes Ibn al-'Arabi: the reckoning of the sun is for benefits, and the reckoning of the moon is for rites. Ma'arif explains that a lunar month opens with the sighting of the new moon, so its dates change at sunset. The moon's stations and the twelve months are treated in the reflections on 10:5, 6:96 and 9:36.",
+            "bn": "আয়াত গুনছে রাত, দিন নয়। কুরতুবী এ থেকে বোঝেন, তারিখের হিসাব হয় রাত দিয়ে, কারণ মাস শুরু হয় রাতে। তিনি ইবনুল আরাবীর কথা আনেন: সূর্যের হিসাব উপকারের জন্য, আর চাঁদের হিসাব ইবাদতের জন্য। মাআরিফ বুঝিয়ে দেয়, চান্দ্র মাস শুরু হয় নতুন চাঁদ দেখে, তাই তার তারিখ বদলায় সূর্যাস্তে। চাঁদের মানযিল আর বছরের বারোটি মাসের কথা আছে ১০:৫, ৬:৯৬ ও ৯:৩৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Wait Grew Longer",
+          "bn": "অপেক্ষা যখন দীর্ঘ হলো"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws a practice from the ten. Setting a term is old, he says, citing earlier scholars: Allah laid it down and taught the nations by it how to go about things without haste, and the first term was the six days of creation (50:38). Ibn al-'Arabi adds what follows from it. When a term arrives and the thing it was set for is not yet in hand, more time is given, for insight and to leave room for an excuse. Al-Qurtubi joins to this the hadith of the man allowed to reach sixty, told in the reflection on 35:37.",
+            "bn": "এই দশটি রাত থেকে কুরতুবী একটা রীতি বের করেন। আগের আলিমদের বরাতে তিনি বলেন, মেয়াদ বেঁধে দেওয়া পুরোনো নিয়ম। আল্লাহ নিজেই তা চালু করেছেন, আর এর মাধ্যমে জাতিগুলোকে শিখিয়েছেন তাড়াহুড়া না করে কাজ করতে। প্রথম মেয়াদ ছিল সৃষ্টির ছয়টি দিন (৫০:৩৮)। এরপর কী, তা বলেন ইবনুল আরাবী। মেয়াদ এসে গেছে, অথচ যে কাজের জন্য মেয়াদ, তা এখনো হাতে আসেনি। তখন আরও সময় দেওয়া হয়, যাতে বোঝার সুযোগ থাকে, ওজরেরও জায়গা থাকে। কুরতুবী এর সঙ্গে জোড়েন ষাট বছর পর্যন্ত আয়ু পাওয়া মানুষের হাদীস, যা আছে ৩৫:৩৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The same ten nights tested the people below. Al-Qurtubi relays from Ibn 'Abbas (RA) that Musa (AS) told them his Lord had promised him thirty nights and that he was leaving Harun (AS) among them; then Allah added ten, and their trial fell in those ten. They did not grasp that a delay is possible, al-Qurtubi says. They said Musa (AS) had lost his way or forgotten, and they worshipped something other than Allah. The calf itself is told at 7:148, and how the news reached Musa (AS) at 20:85.",
+            "bn": "ওই দশটি রাতেই পাহাড়ের নিচের মানুষেরা পরীক্ষায় পড়ল। কুরতুবী ইবন আব্বাস (রাঃ) থেকে আনেন, মূসা (আঃ) তাদের বলেছিলেন, তাঁর রব তাঁকে ত্রিশ রাতের ওয়াদা দিয়েছেন, আর তিনি হারূন (আঃ)-কে তাদের মধ্যে রেখে যাচ্ছেন। এরপর আল্লাহ দশ রাত বাড়িয়ে দিলেন, আর তাদের ফিতনা ঘটল সেই দশ রাতেই। কুরতুবী বলেন, দেরি যে হতে পারে, এটুকু তারা বুঝল না। তারা বলল, মূসা (আঃ) পথ হারিয়েছেন বা ভুলে গেছেন। তারপর আল্লাহকে ছেড়ে অন্য কিছুর পূজা করল। বাছুরের কথা আছে ৭:১৪৮ আয়াতে, আর সে খবর মূসা (আঃ)-এর কাছে কীভাবে পৌঁছাল তা আছে ২০:৮৫ আয়াতে।"
+          },
+          {
+            "en": "The wrong belongs to those who took the calf in that hour. The verse and its story describe what the text describes, and they license nothing against any living person or community. What they offer is a mirror. Ten nights past the expected date were enough for some to decide that the man was lost. Many of us have a date of our own, for an answer, a recovery, a letter, and we know how soon we begin to explain the silence for ourselves once it has gone by.",
+            "bn": "অন্যায়টা তাদেরই, যারা সে সময় বাছুর গ্রহণ করেছিল। আয়াত আর তার কাহিনি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে তা কিছুরই অনুমতি দেয় না। এ কাহিনি আমাদের সামনে আয়না ধরে। নির্ধারিত তারিখের পর দশটি রাত পেরোতেই কেউ কেউ ধরে নিল, মানুষটি হারিয়ে গেছেন। আমাদেরও অনেকের এমন একটা তারিখ আছে: কোনো উত্তরের, সেরে ওঠার, কোনো চিঠির। তারিখটা পেরিয়ে গেলে কত তাড়াতাড়ি আমরা নীরবতার মনগড়া ব্যাখ্যা বানাতে শুরু করি, তা আমাদের জানা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Take My Place Among Them",
+          "bn": "আমার জায়গায় তুমি থেকো"
+        },
+        "p": [
+          {
+            "en": "Ukhlufni fi qawmi: take my place among my people. At-Tabari explains: be my deputy among them until I return. As-Sa'di adds, and act among them as I used to act, and he says Musa (AS) gave this charge out of care and compassion for them. The commentators place the moment differently. At-Tabari, al-Baghawi and al-Muyassar have it said as he was leaving for the meeting with his Lord. Ibn Kathir puts it after the term was complete, when Musa (AS) resolved to go to the mountain, and cites 20:80.",
+            "bn": "উখলুফনী ফী কাওমী: আমার কওমের মধ্যে তুমি আমার জায়গায় থাকো। তাবারী বুঝিয়ে বলেন, আমি ফিরে না আসা পর্যন্ত তাদের মধ্যে আমার প্রতিনিধি হও। সা'দী যোগ করেন, আমি তাদের মধ্যে যা করতাম তুমিও তা-ই করো। তিনি বলেন, কওমের জন্য দরদ আর মমতা থেকেই মূসা (আঃ) এ দায়িত্ব দিয়ে যান। কথাটা কখন বলা, তা নিয়ে তাফসীরকারদের বর্ণনা এক নয়। তাবারী, বাগাভী আর মুয়াসসারে তা রবের সাক্ষাতে রওনা হওয়ার সময়ের কথা। ইবন কাসীর একে রাখেন মেয়াদ পূর্ণ হওয়ার পরে, যখন মূসা (আঃ) পাহাড়ে যাওয়ার সিদ্ধান্ত নিলেন। সঙ্গে তিনি আনেন ২০:৮০ আয়াত।"
+          },
+          {
+            "en": "Al-Qurtubi takes from the words that one person may stand in for another. The Prophet ﷺ, he notes, left Ibn Umm Maktum (RA) and others in charge of Madinah. He also brings the hadith in which the Prophet ﷺ, leaving 'Ali (RA) behind on one of his expeditions, compared his place to that of Harun (AS) with Musa (AS) and added that there is no prophet after him; al-Bukhari's wording is in the reflection on 20:32. Ma'arif draws the everyday duty: whoever holds a responsibility should appoint someone before leaving, and leave instructions too.",
+            "bn": "এ কথা থেকে কুরতুবী বোঝেন, একজনের জায়গায় আরেকজন দাঁড়াতে পারে। তিনি উল্লেখ করেন, নবী ﷺ ইবন উম্মে মাকতূম (রাঃ) ও অন্যদের মদীনার দায়িত্বে রেখে গেছেন। তিনি সেই হাদীসও আনেন, যেখানে নবী ﷺ এক অভিযানে যাওয়ার সময় আলী (রাঃ)-কে রেখে গিয়ে তাঁর অবস্থানকে তুলনা করেন মূসা (আঃ)-এর পাশে হারূন (আঃ)-এর অবস্থানের সঙ্গে, আর জানিয়ে দেন, নবীজির পরে কোনো নবী নেই। বুখারীর ভাষ্যটি আছে ২০:৩২ আয়াতের আলোচনায়। মাআরিফ এখান থেকে প্রতিদিনের একটা কর্তব্য বের করে। যার হাতে কোনো দায়িত্ব আছে, যাওয়ার আগে সে যেন কাউকে তা দেখার ভার দেয়, দরকারি নির্দেশনাও রেখে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Instructions for a Deputy",
+          "bn": "প্রতিনিধির জন্য দুই নির্দেশ"
+        },
+        "p": [
+          {
+            "en": "The first is one word, wa-aslih, set right. At-Tabari and al-Baghawi explain it as setting the people right by bringing them to obey Allah. Ibn 'Abbas (RA), in al-Baghawi, says he meant gentleness and kindness towards them. Ibn Jurayj, in at-Tabari, says part of it was not to let the calf be worshipped; in al-Qurtubi, to restrain the Samiri. Al-Qurtubi also records, under it is said, be gentle with them, put their affairs and your own self in order, that is, be one who mends. Taken together, these readings ask anyone left in charge for softness with people, firmness against the great wrong, and work on oneself.",
+            "bn": "প্রথমটি মাত্র একটি শব্দ, ওয়া আসলিহ: সংশোধন করো। তাবারী ও বাগাভীর ব্যাখ্যায়, মানুষকে আল্লাহর আনুগত্যে এনে তাদের ঠিক রাখো। বাগাভীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, উদ্দেশ্য তাদের সঙ্গে নরম হওয়া আর ভালো আচরণ করা। তাবারীর বর্ণনায় ইবন জুরাইজ বলেন, এ সংশোধনের মধ্যে ছিল বাছুরের পূজা হতে না দেওয়া। কুরতুবীতে তাঁর কথা, সামিরীকে বাধা দেওয়া। 'বলা হয়' দিয়ে কুরতুবী আরও আনেন: তাদের সঙ্গে নরম হও, তাদের অবস্থা আর নিজেকে গুছিয়ে রাখো, মানে সংশোধনকারী হও। সব মিলিয়ে দায়িত্বে থাকা যে কারও কাছে চাওয়া হচ্ছে মানুষের সঙ্গে নরম থাকা, বড় অন্যায়ের সামনে শক্ত হওয়া, আর নিজের উপর কাজ করা।"
+          },
+          {
+            "en": "The second is what to refuse, the way of the corrupters. At-Tabari describes them as people who spread corruption in the land by disobeying their Lord and by helping others to disobey Him. Al-Baghawi says: do not obey anyone who disobeys Allah, and do not go along with him. Al-Qurtubi says: do not be a helper to wrongdoers. Ma'arif says Harun (AS) did exactly as he was told when he held his people back and admonished the Samiri; his own words to them stand at 20:90.",
+            "bn": "দ্বিতীয়টি বলে কী ছাড়তে হবে: ফাসাদকারীদের পথ। তাবারীর বর্ণনায় তারা সেই মানুষ, যারা রবের নাফরমানি করে আর অন্যদের নাফরমানিতে সাহায্য করে জমিনে ফাসাদ ছড়ায়। বাগাভী বলেন, যে আল্লাহর নাফরমানি করে তার কথা মেনো না, তার কাজে সায়ও দিয়ো না। কুরতুবী বলেন, জালিমদের সাহায্যকারী হয়ো না। মাআরিফ বলে, হারূন (আঃ) ঠিক এই নির্দেশমতোই কাজ করেছিলেন। তিনি কওমকে বাধা দিয়েছিলেন, সামিরীকেও তিরস্কার করেছিলেন। কওমকে বলা তাঁর নিজের কথাগুলো আছে ২০:৯০ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaving, Waiting, Being in Charge",
+          "bn": "যাওয়া, অপেক্ষা আর দায়িত্ব"
+        },
+        "p": [
+          {
+            "en": "There are three places to stand in this verse. Some of us are leaving, for work, for Hajj, for a hospital bed, and the pattern is to name who stands in for us and to say briefly what matters most. Some are left in charge, of a home, a class, a parent, and the two duties are to mend what we can and to lend no hand to what spoils people. And some are waiting past the date they were given. For them the forty nights say that a longer wait is not a broken promise.",
+            "bn": "এ আয়াতে দাঁড়ানোর জায়গা তিনটি। কেউ রওনা হচ্ছেন কাজে, হজে বা হাসপাতালের বিছানায়। তাঁর জন্য শিক্ষা: কে আমার জায়গায় থাকবে তা বলে যাওয়া, আর সবচেয়ে জরুরি কথাটা অল্প কথায় জানিয়ে যাওয়া। কারও হাতে দায়িত্ব পড়েছে, কোনো ঘরের, ক্লাসের, মা-বাবার। তাঁর কাজ দুটি: যতটুকু পারেন ঠিক করা, আর যা মানুষকে নষ্ট করে তাতে হাত না লাগানো। আর কেউ অপেক্ষায় আছেন, কথা দেওয়া তারিখ পেরিয়ে গেছে। চল্লিশ রাত তাঁকে বলে, অপেক্ষা লম্বা হলেই ওয়াদা ভাঙে না।"
+          },
+          {
+            "en": "The commentaries read here give no occasion of revelation for this verse, and the sound hadith they bring serve side points. A prayer can still be made from its words; what follows is ours, not a transmitted du'a. O Allah, when You make me wait, keep me on what I was taught. When people are placed in my care, let me set right and be gentle while I do it. Do not let me follow the way of the corrupters or help anyone along it, and keep in Your care those I leave behind.",
+            "bn": "এখানে পড়া তাফসীরগুলো এ আয়াতের কোনো শানে নুযূল দেয় না। যে সহীহ হাদীস তারা আনে, তা আনে পার্শ্ব-আলোচনায়। তবু আয়াতের শব্দ দিয়ে দুআ করা যায়। এ দুআ আমাদের নিজের ভাষায়, বর্ণিত কোনো দুআ নয়। হে আল্লাহ, আপনি যখন আমাকে অপেক্ষায় রাখেন, যা শিখেছি তার উপর আমাকে অটল রাখুন। মানুষকে যখন আমার দায়িত্বে দেন, আমাকে দিয়ে সংশোধন করান, আর সে কাজে আমাকে নরম রাখুন। আমাকে ফাসাদকারীদের পথে চলতে দেবেন না, সে পথে কাউকে সাহায্যও করতে দেবেন না। আর যাদের রেখে যাই, তাদের আপনার হেফাজতে রাখুন।"
+          },
+          {
+            "en": "Is there a delay in my life that I have already begun to explain in my own way? Who looks after things when I am away, and have I told them plainly what matters? When I was last left in charge, did I mend anything, or only keep things quiet? And when someone I respect reminds me of what I already know, do I hear an accusation, or can I take it as a word from a brother who trusts me?",
+            "bn": "আমার জীবনে কি এখন এমন কোনো দেরি আছে, যার ব্যাখ্যা আমি নিজের মতো করে বানাতে শুরু করেছি? আমি না থাকলে কে সবকিছু দেখে রাখে, আর কোনটা জরুরি তা কি তাকে খুলে বলেছি? শেষবার যখন দায়িত্ব পেয়েছিলাম, কিছু কি ঠিক করেছিলাম, নাকি শুধু সব চুপচাপ রেখেছিলাম? আর শ্রদ্ধার কেউ যখন জানা কথাই আবার মনে করিয়ে দেন, আমি কি তাতে অভিযোগ শুনি, নাকি আমাকে বিশ্বাস করেন এমন এক ভাইয়ের কথা বলে তা নিতে পারি?"
+          }
+        ]
+      }
+    ]
+  },
   "7:143": {
     "sections": [
       {

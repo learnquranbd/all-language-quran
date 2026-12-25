@@ -61313,6 +61313,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A proof is given to bring you to the One it points to, and a warning is given to keep you from harm; answer both while there is still time.",
     "lessonBn": "প্রমাণ আসে আপনাকে তাঁর কাছে নিয়ে যেতে, যাঁর দিকে সে ইশারা করে। আর সতর্কবাণী আসে আপনাকে ক্ষতি থেকে বাঁচাতে। সময় থাকতেই দুটোর জবাব দিন।"
+  },
+  "7:142": {
+    "reflectionEn": "He was given thirty nights. Then ten more were added, and only at forty was the term complete. On the mountain those extra nights belonged to the appointment. Down below, early reports say, they were the nights in which some people gave up waiting and turned to a calf. The verse gives no reason for the ten. Before leaving, Musa (AS) placed his people in his brother's hands with two short instructions: set things right, and do not follow the way of those who corrupt. It was a reminder to a noble prophet, not a doubt about him. So when a wait runs past its date, what do I turn to? And when people are left with me, do I mend, or only keep things quiet?",
+    "reflectionBn": "তাঁকে বলা হয়েছিল ত্রিশ রাত। তারপর যোগ হলো আরও দশ, আর চল্লিশে গিয়ে মেয়াদ পূর্ণ হলো। পাহাড়ে সেই বাড়তি রাতগুলো ছিল সাক্ষাতেরই অংশ। আর নিচে, প্রথম যুগের বর্ণনায় আছে, ওই রাতগুলোতেই কিছু মানুষ অপেক্ষা ছেড়ে বাছুরের দিকে ঝুঁকে পড়েছিল। দশ রাত কেন বাড়ল, আয়াত তা বলে না। যাওয়ার আগে মূসা (আঃ) তাঁর কওমকে ভাইয়ের হাতে রেখে গেলেন ছোট দুটি নির্দেশ দিয়ে: সংশোধন করো, আর ফাসাদকারীদের পথে চলো না। এ ছিল সম্মানিত এক নবীকে মনে করিয়ে দেওয়া, তাঁকে নিয়ে কোনো সন্দেহ নয়। অপেক্ষা যখন তারিখ পেরিয়ে যায়, আমি তখন কার দিকে, কিসের দিকে ফিরি? আর মানুষকে যখন আমার কাছে রেখে যাওয়া হয়, আমি কি কিছু ঠিক করি, নাকি শুধু সব চুপচাপ রাখি?",
+    "pointsEn": [
+      "What am I waiting for that has run past the date I expected, and what have I started to tell myself about the delay?",
+      "When I go away, do I leave someone clear words about what matters most, or do I leave them to guess?",
+      "Who has been placed in my care for now, and what is one thing I could set right for them this week?",
+      "Is there a wrong I am helping along simply by going along with the people who do it?",
+      "When someone reminds me of what I already know, do I hear trust or do I hear suspicion?"
+    ],
+    "pointsBn": [
+      "কোন জিনিসের অপেক্ষায় আছি, যার আশা করা তারিখ পেরিয়ে গেছে? এই দেরি নিয়ে মনে মনে নিজেকে কী বোঝাতে শুরু করেছি?",
+      "কোথাও গেলে কোনটা সবচেয়ে জরুরি, তা কি কাউকে খুলে বলে যাই, নাকি তাকে আন্দাজের উপর ছেড়ে দিই?",
+      "এখন কে আমার দায়িত্বে আছে? এ সপ্তাহে তার জন্য কোন একটা জিনিস ঠিক করে দিতে পারি?",
+      "এমন কোনো অন্যায় কি আছে, যারা তা করে তাদের সঙ্গে তাল মিলিয়ে আমিও যাকে এগিয়ে দিচ্ছি?",
+      "জানা কথা কেউ মনে করিয়ে দিলে আমি কি তাতে আস্থা শুনি, নাকি সন্দেহ?"
+    ],
+    "lessonEn": "When a wait grows longer than you expected, hold to what you were taught; and when people are left in your care, set things right and give corruption no help.",
+    "lessonBn": "অপেক্ষা যখন ভাবনার চেয়ে লম্বা হয়, যা শিখেছেন তা আঁকড়ে থাকুন। আর মানুষ যখন আপনার দায়িত্বে থাকে, তাদের অবস্থা ঠিক করুন, ফাসাদে কোনো সাহায্য করবেন না।"
   }
 };
 
