@@ -1343,6 +1343,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "53:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "When, Tied to the Seeing",
+          "bn": "দেখার সেই মুহূর্ত"
+        },
+        "p": [
+          {
+            "en": "Idh yaghsha s-sidrata ma yaghsha: when there covered the Lote Tree that which covered it. The verse is five words in Arabic, and it does not stand alone. At-Tabari ties its first word, idh, when, to the verb ra'ahu, he saw him, three verses earlier: he saw him at another descent, when the tree was covered by what covered it. So 53:14 gives the place of that second sighting, 53:15 says what lies near it, and this verse gives its moment.",
+            "bn": "ইয ইয়াগশাস সিদরাতা মা ইয়াগশা: যখন গাছটিকে ঢেকে নিল যা ঢেকে নেওয়ার। আরবিতে আয়াতটি পাঁচ শব্দের, আর এটি একা দাঁড়িয়ে নেই। তাবারী এর প্রথম শব্দ 'ইয' অর্থাৎ 'যখন'-কে জুড়ে দেন তিনটি আয়াত আগের 'রাআহু' ক্রিয়ার সঙ্গে, যার অর্থ 'তাকে দেখেছিলেন'। মানে দাঁড়ায়: আরেক অবতরণে তিনি তাকে দেখেছিলেন, যখন গাছটিকে ঢেকে নিয়েছিল যা ঢেকে নেওয়ার। দ্বিতীয়বার সেই দেখার জায়গাটা বলে ৫৩:১৪, তার কাছে কী আছে তা বলে ৫৩:১৫, আর মুহূর্তটা বলে এই আয়াত।"
+          },
+          {
+            "en": "The verb comes twice, yaghsha and again yaghsha, yet what did the covering is given only as ma, that which. The tree is named; the thing that came over it is not. The commentaries read here are, each in its own way, answers to that small word. Some name what covered the tree, some explain why it was left unnamed, and some say no more than that it was great. None of them gives an occasion of revelation for the verse.",
+            "bn": "'ইয়াগশা' ক্রিয়াটি এসেছে দুবার। কিন্তু ঢেকে নিল কে বা কী, তার জায়গায় আছে শুধু ছোট্ট একটি শব্দ, 'মা', অর্থাৎ 'যা'। গাছটির নাম আছে, তার উপর যা এল তার নাম নেই। এখানে পড়া তাফসীরগুলো যার যার মতো করে এই ছোট শব্দটিরই উত্তর। কেউ বলেন কী গাছটিকে ঢেকেছিল, কেউ বোঝান কেন তার নাম বলা হলো না, আর কেউ শুধু এটুকু বলেন যে তা ছিল বিরাট কিছু। আয়াতটি নাযিলের বিশেষ কোনো উপলক্ষ তাঁদের কেউ উল্লেখ করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Too Great to Be Named",
+          "bn": "নাম না বলাই যার মহিমা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's whole comment is one line: something tremendous from the command of Allah covered it, and none knows its description but Allah, Mighty and Majestic. Al-Muyassar says the same in nearly the same words. Neither offers a list, and neither says that those who offer one are mistaken. They put the size of the thing first and leave the telling of it with the One who knows it. Read this way, the verse has not left something out. It has said how far description goes.",
+            "bn": "সা'দীর গোটা মন্তব্য এক লাইনের: আল্লাহর আদেশের বিরাট কিছু একটা গাছটিকে ঢেকে নিয়েছিল, যার বর্ণনা মহান আল্লাহ ছাড়া কেউ জানে না। মুয়াসসারও প্রায় একই শব্দে একই কথা বলে। দুজনের কেউ কোনো তালিকা দেন না, আবার যাঁরা তালিকা দিয়েছেন তাঁদের ভুলও বলেন না। বিষয়টা যে কত বড়, সেটাই তাঁরা আগে রাখেন, আর তার বিবরণ ছেড়ে দেন তাঁর কাছে যিনি তা জানেন। এভাবে পড়লে আয়াতটি কিছু বাদ দিয়ে যায়নি। মানুষের বর্ণনা কত দূর যেতে পারে, সেটাই সে জানিয়ে দিয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi records a view close to this under the words it is said: the phrase magnifies the matter, as if He had said, when there covered the Lote Tree what Allah has made known of the signs of His dominion. He then points to the same manner of speech elsewhere: He revealed to His servant what He revealed (53:10), the overturned towns covered by what covered them (53:54), and the question that opens Surah al-Haqqah (69:1 and 69:2). In each, the listener learns that something is great by being told no more.",
+            "bn": "কুরতুবী এর কাছাকাছি একটি মত আনেন 'বলা হয়' কথাটি দিয়ে: এভাবে বলে বিষয়টিকে মহিমান্বিত করা হয়েছে। যেন বলা হলো, যখন সিদরাকে ঢেকে নিল আল্লাহর রাজত্বের সেসব নিদর্শন, যা আল্লাহ জানিয়েছেন। এরপর তিনি দেখান, কুরআনের অন্য জায়গাতেও কথা বলার এই ধরন আছে: তিনি তাঁর বান্দার প্রতি ওহী করলেন যা ওহী করার (৫৩:১০), উল্টে দেওয়া জনপদকে ঢেকে নিল যা ঢেকে নেওয়ার (৫৩:৫৪), আর সূরা হাক্কাহর শুরুর প্রশ্নটি (৬৯:১ ও ৬৯:২)। প্রতিটি জায়গায় এর বেশি কিছু না বলাতেই শ্রোতা বুঝে নেয়, বিষয়টা কত বড়।"
+          },
+          {
+            "en": "The likeness with 53:54 is worth a pause. There the covering is ruin coming down on towns long gone; here, in the narration of Anas (RA), it leaves the tree more beautiful than anyone can say. One turn of phrase serves both, so what it conveys is neither terror nor beauty in itself but measure: this was beyond telling. The verse about the towns reports what befell a people of the past and licenses nothing against any living person or community; 53:53 treats their story.",
+            "bn": "৫৩:৫৪ আয়াতের সঙ্গে এই মিলটার কাছে একটু থামা যায়। সেখানে ঢেকে নেওয়া মানে বহু আগের কিছু জনপদের উপর নেমে আসা ধ্বংস। এখানে আনাসের (রাঃ) বর্ণনা অনুযায়ী গাছটি হয়ে ওঠে এত সুন্দর যে কেউ তা বলে বোঝাতে পারে না। দুই জায়গায় বলার ধরন একটাই। তাই ধরনটা নিজে ভয়ের কথাও বলে না, সৌন্দর্যের কথাও না, বলে পরিমাপের কথা: এ ছিল বর্ণনার অতীত। জনপদের আয়াতটি অতীতের এক জাতির পরিণতি জানায়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে তা কোনো কিছুর অনুমতি দেয় না। তাদের কথা আছে ৫৩:৫৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Said Moths",
+          "bn": "যাঁরা বলেছেন পতঙ্গ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says openly that the people of interpretation differed over what covered the tree, and he puts first those who said moths of gold. He gives it, with chains, from 'Abdullah, from Masruq, and from Mujahid and Ibrahim. Al-Qurtubi names Ibn 'Abbas (RA), ad-Dahhak, and Ibn Mas'ud (RA) with his companions. Ibn Mas'ud's report is in Sahih Muslim (173), where this very verse is recited and the answer follows it. Its full wording is given at 53:14 and is not repeated here.",
+            "bn": "কী গাছটিকে ঢেকেছিল তা নিয়ে তাফসীরকারদের মতভেদ আছে, তাবারী তা খোলাখুলি বলেন। সবার আগে তিনি রাখেন তাঁদের, যাঁরা বলেছেন সোনার পতঙ্গ। সনদসহ তিনি এটি আনেন আবদুল্লাহ থেকে, মাসরূক থেকে, আর মুজাহিদ ও ইবরাহীম থেকে। কুরতুবী নাম করেন ইবন আব্বাস (রাঃ), দাহহাক, আর ইবন মাসউদ (রাঃ) ও তাঁর সঙ্গীদের। ইবন মাসউদের (রাঃ) বর্ণনাটি আছে সহীহ মুসলিমে (১৭৩)। সেখানে ঠিক এই আয়াতটিই পড়া হয়েছে, আর তার পরপরই এসেছে উত্তরটি। পুরো বর্ণনা ৫৩:১৪ আয়াতের আলোচনায় দেওয়া আছে, তাই এখানে আর আনা হলো না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, passing on that report, speaks of golden butterflies falling on the tree from all sides, and says it seemed as if the tree had been decorated for the occasion in honour of its guest, the Prophet ﷺ. Muslim's text says only moths of gold, so the decorated tree is best read as Ma'arif's way of telling it. It is a gentle picture all the same. A guest arrives, and the place he is brought to has been made ready for him.",
+            "bn": "মাআরিফুল কুরআন এই বর্ণনাটি তুলে ধরে বলে, সোনার প্রজাপতি চারদিক থেকে গাছটির উপর এসে পড়ছিল। যেন সবচেয়ে সম্মানিত মেহমান নবী ﷺ-এর সম্মানে গাছটিকে সেদিনের জন্য সাজানো হয়েছে। মুসলিমের বর্ণনায় আছে শুধু সোনার পতঙ্গের কথা। তাই সাজানো গাছের ছবিটিকে মাআরিফের নিজের বলার ভঙ্গি হিসেবে নেওয়াই ভালো। তবু ছবিটি বড় কোমল। মেহমান আসছেন, আর তাঁকে যেখানে আনা হচ্ছে সে জায়গা তাঁর জন্য তৈরি হয়ে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Angels, Birds, Light, Locusts",
+          "bn": "ফেরেশতা, পাখি, নূর, পঙ্গপাল"
+        },
+        "p": [
+          {
+            "en": "Other names were given too. Al-Baghawi has from Muqatil that angels covered it, like crows, and from as-Suddi that it was birds. At-Tabari gives from ar-Rabi' that the light of the Lord covered it, and that the angels covered it out of love for Allah, as crows do when they settle on a tree. Al-Hasan, in al-Qurtubi, also says light: the light of the Lord of the worlds covered it, and it shone. The reports say light and go no further, and nothing is added to them here.",
+            "bn": "আরও কিছু উত্তর এসেছে। বাগাভী মুকাতিল থেকে আনেন, ফেরেশতারা কাকের ঝাঁকের মতো গাছটিকে ঢেকে নিয়েছিলেন। আর সুদ্দী থেকে আনেন, সেগুলো ছিল পাখি। তাবারী রাবী' থেকে আনেন, রবের নূর গাছটিকে ঢেকে নিয়েছিল, আর ফেরেশতারা আল্লাহর ভালোবাসায় তার উপর নেমেছিলেন, যেমন কাক এসে গাছে বসে। কুরতুবীর কাছে হাসানের কথাও নূর নিয়ে: জগৎসমূহের রবের নূর তাকে ঢেকে নিল, আর তা আলোয় ভরে উঠল। বর্ণনাগুলো নূর পর্যন্ত বলে থেমে যায়। এখানেও তার সঙ্গে কিছু যোগ করা হলো না।"
+          },
+          {
+            "en": "Al-Qurtubi has two more. Anas ibn Malik (RA) said locusts of gold, and Mujahid said a green rafraf, a word al-Qurtubi leaves unexplained here. At-Tabari adds from Mujahid that the branches of the tree were pearl and ruby, or chrysolite. Some of these details, and one about angels and leaves, are also raised to the Prophet ﷺ in these commentaries, and there is a longer account whose narrator was unsure whether it came from Abu Hurayrah (RA) or someone else. No grading is given for them there, so they are only mentioned.",
+            "bn": "কুরতুবীর কাছে আছে আরও দুটি উত্তর। আনাস ইবন মালিক (রাঃ) বলেছেন সোনার পঙ্গপাল, আর মুজাহিদ বলেছেন সবুজ রফরফ। শব্দটির মানে কুরতুবী এখানে খুলে বলেননি। তাবারী মুজাহিদ থেকে আরও আনেন, গাছটির ডালপালা ছিল মুক্তা ও ইয়াকুতের, অথবা জবরজদের। এসবের কিছু বিবরণ, আর ফেরেশতা ও পাতা নিয়ে আরেকটি, এই তাফসীরগুলোতে নবী ﷺ-এর কথা হিসেবেও এসেছে। একটি দীর্ঘ বর্ণনাও আছে, যা আবু হুরায়রা (রাঃ) থেকে নাকি অন্য কারও থেকে, বর্ণনাকারী নিজেই তা নিয়ে সন্দিহান ছিলেন। সেখানে এগুলোর কোনো মান বলা হয়নি, তাই এখানে শুধু উল্লেখটুকু থাকল।"
+          },
+          {
+            "en": "Does one answer cancel another? At-Tabari, who stated a preference at 53:10, states none here; he sets out his two groups and moves on. Ibn Kathir does not treat the answers as rivals. The narrations of the Night Journey, he says, have already told that angels covered the tree, like crows, and that the light of the Lord covered it, and colours. No commentary read here rules any of the answers out, and none is chosen in this article either.",
+            "bn": "একটি উত্তর মানলে কি অন্যটি বাতিল হয়ে যায়? ৫৩:১০ আয়াতে তাবারী নিজের পছন্দের মতটি জানিয়েছিলেন, এখানে জানাননি। দুটি পক্ষ সাজিয়ে তিনি পরের আয়াতে চলে গেছেন। ইবন কাসীর উত্তরগুলোকে একে অন্যের বিরোধী ধরেন না। তিনি বলেন, ইসরার হাদীসগুলোতে আগেই এসেছে যে গাছটিকে ঢেকে নিয়েছিলেন ফেরেশতারা, কাকের মতো, ঢেকে নিয়েছিল রবের নূর, আর নানা রং। এখানে পড়া কোনো তাফসীরই এসব উত্তরের কোনোটিকে নাকচ করে না। এই লেখাও তাই একটিকে বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wording Al-Qurtubi Explains",
+          "bn": "যে কথাটি কুরতুবী বুঝিয়ে দেন"
+        },
+        "p": [
+          {
+            "en": "One wording calls for care. At-Tabari's second group say that what covered the tree was the Lord of might and His angels, and he brings a report for this from Ibn 'Abbas (RA). Al-Qurtubi relates a like wording from Ibn 'Abbas (RA) and at once gives an explanation of it: that is, His command. He points to the phrase in Sahih Muslim, where the tree is covered by what covered it of the command of Allah. As-Sa'di and al-Muyassar do not mention the report; each speaks of something tremendous from the command of Allah.",
+            "bn": "একটি কথার বেলায় সাবধান হওয়া দরকার। তাবারীর দ্বিতীয় পক্ষ বলেন, গাছটিকে ঢেকে নিয়েছিলেন মহাপরাক্রমশালী রব ও তাঁর ফেরেশতারা। এর পক্ষে তিনি ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা আনেন। কুরতুবীও ইবন আব্বাস (রাঃ) থেকে এমন একটি কথা আনেন, আর সঙ্গে সঙ্গেই তার একটি ব্যাখ্যা দেন: অর্থাৎ তাঁর আদেশ। তিনি দেখান সহীহ মুসলিমের কথাটি, যেখানে গাছটিকে ঢেকে নেয় আল্লাহর আদেশের যা ঢেকে নেওয়ার। সা'দী ও মুয়াসসার বর্ণনাটির উল্লেখ করেন না। দুজনেই বলেন আল্লাহর আদেশের বিরাট কিছু একটার কথা।"
+          },
+          {
+            "en": "The wording and al-Qurtubi's explanation are both reported here as they stand. How such wordings are to be understood is a question of creed, and this article takes no side in it and adds no description of its own. Whom the Prophet ﷺ saw at the tree is a separate question. It belongs to 53:13, and the views on it are set out there and at 53:7 and 53:17. What this verse adds is narrower: it gives the moment of that seeing, and it says that the tree was covered without telling the reader what the covering was like.",
+            "bn": "কথাটি আর কুরতুবীর ব্যাখ্যা, দুটিই এখানে যেমন আছে তেমনই রাখা হলো। এ ধরনের কথা কীভাবে বুঝতে হবে, সেটা আকীদার প্রশ্ন। এই লেখা তাতে কোনো পক্ষ নিচ্ছে না, নিজের থেকে কোনো বর্ণনাও যোগ করছে না। গাছটির কাছে নবী ﷺ কাকে দেখেছিলেন, সে প্রশ্ন আলাদা। তা ৫৩:১৩ আয়াতের প্রশ্ন। তা নিয়ে মতগুলো বলা আছে সেখানে, আর ৫৩:৭ ও ৫৩:১৭ আয়াতের আলোচনায়। এ আয়াত যা যোগ করে তা আরও ছোট একটি কথা: সেই দেখার মুহূর্তটা সে জানায়। জানায় যে গাছটি তখন ঢাকা ছিল, কিন্তু যা ঢেকেছিল তা দেখতে কেমন, তা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Colours He Did Not Name",
+          "bn": "যে রঙের নাম তিনি বলেননি"
+        },
+        "p": [
+          {
+            "en": "In Sahih al-Bukhari (349), Abu Dharr (RA) relates from the Prophet ﷺ a long account of the Night Journey. One clause of it concerns this tree, and it is quoted here as an excerpt, not as the whole. After telling how he was brought to Sidrat al-Muntaha, the Prophet ﷺ said: \"and colours covered it; I do not know what they were\" (our translation). The verb, ghashiya, is the verb of our verse. Al-Bukhari includes the narration in his Sahih without a separate grading.",
+            "bn": "সহীহ বুখারীতে (৩৪৯) আবু যর (রাঃ) নবী ﷺ থেকে ইসরার একটি দীর্ঘ বিবরণ বর্ণনা করেন। তার একটি বাক্যাংশ এই গাছ নিয়ে। এখানে শুধু সেই অংশটুকু আনা হলো, পুরো হাদীস নয়। সিদরাতুল মুনতাহা পর্যন্ত তাঁকে পৌঁছানোর কথা বলে নবী ﷺ বলেন: \"আর তাকে ঢেকে নিল নানা রং; আমি জানি না সেগুলো কী\" (আমাদের অনুবাদ)। এখানকার 'গাশিয়া' ক্রিয়াটি আমাদের আয়াতেরই ক্রিয়া। বুখারী বর্ণনাটি তাঁর সহীহ গ্রন্থে রেখেছেন, আলাদা কোনো মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "Consider who is speaking. He was brought to the tree and saw it, and of the colours over it he said, I do not know what they were. In Anas's narration in Muslim (162), whose description of the tree is told at 53:14, the tree changed when the command of Allah covered it, and nobody in creation could describe its beauty. The verse says that which covered it, and he who stood there keeps the same reserve in his own words. The unnamed thing in the Qur'an stays unnamed in the hadith.",
+            "bn": "কে বলছেন, একবার ভাবুন। তাঁকে গাছটির কাছে নেওয়া হয়েছিল, তিনি তা দেখেছেন, আর তার উপরের রংগুলো নিয়ে বলেছেন, আমি জানি না সেগুলো কী। মুসলিমে (১৬২) আনাসের (রাঃ) যে বর্ণনায় গাছটির বিবরণ আছে, তা বলা হয়েছে ৫৩:১৪ আয়াতের আলোচনায়। সেখানে আল্লাহর আদেশ গাছটিকে ঢেকে নিলে তা বদলে যায়, আর সৃষ্টির কেউ তার সৌন্দর্য বর্ণনা করতে পারে না। আয়াত বলে 'যা ঢেকে নেওয়ার', আর যিনি সেখানে দাঁড়িয়েছিলেন তিনি নিজের কথাতেও সেই সংযম রাখেন। কুরআনে যার নাম বলা হয়নি, হাদীসেও তা নাম ছাড়াই থেকে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shade, Taste and Scent",
+          "bn": "ছায়া, স্বাদ আর সুবাস"
+        },
+        "p": [
+          {
+            "en": "Why a lote tree, out of all trees? Al-Qurtubi quotes the question from al-Mawardi's work on the meanings of the Qur'an, together with an answer. The lote has three qualities: a long shade, a pleasant taste and a sweet scent. In this it resembles faith, which joins word, deed and intention. Its shade stands for deeds, because shade reaches beyond the tree. Its taste stands for intention, because taste is hidden. Its scent stands for speech, because scent comes out into the open.",
+            "bn": "এত গাছ থাকতে বরই গাছ কেন? কুরআনের অর্থ নিয়ে লেখা মাওয়ার্দীর গ্রন্থ থেকে কুরতুবী প্রশ্নটি তুলে আনেন, সঙ্গে একটি উত্তরও। বরই গাছের তিনটি গুণ: দীর্ঘ ছায়া, মজার স্বাদ আর মিষ্টি সুবাস। এখানেই ঈমানের সঙ্গে তার মিল, কারণ ঈমানে একসঙ্গে থাকে কথা, আমল ও নিয়ত। ছায়া হলো আমলের মতো, কারণ ছায়া গাছ ছাড়িয়ে দূরে গিয়ে পড়ে। স্বাদ হলো নিয়তের মতো, কারণ স্বাদ থাকে ভেতরে লুকিয়ে। আর সুবাস হলো কথার মতো, কারণ সুবাস বাইরে ছড়িয়ে পড়ে।"
+          },
+          {
+            "en": "This is a scholar's likeness, not a report of why the tree was chosen, and the passage does not claim more for it. As a likeness it repays thought. Shade serves people who never planted the tree, as a good deed reaches past the one who did it. Taste is found only on the inside, where Allah alone sees what a person truly meant. Scent is what others meet first, as they meet our words. Each of the three can be checked in a single day, and it is easy to tend one while the others dry up.",
+            "bn": "এটি একজন আলেমের দেওয়া উপমা। গাছটি কেন বেছে নেওয়া হলো তার কোনো বর্ণনা এটি নয়, আর লেখাটিতে তেমন দাবিও নেই। তবে উপমা হিসেবে এ নিয়ে ভাবলে লাভ আছে। গাছ যে লাগায়নি, ছায়া তারও কাজে আসে। ভালো আমলও তেমনি আমলকারীকে ছাড়িয়ে অন্যের কাছে পৌঁছায়। স্বাদ মেলে কেবল ভেতরে, আর মানুষ আসলে কী চেয়েছিল তা দেখেন একমাত্র আল্লাহ। সুবাসই অন্যের কাছে আগে পৌঁছায়, যেমন পৌঁছায় আমাদের কথা। এই তিনটির খোঁজ একদিনেই নেওয়া যায়। একটির যত্ন নিতে নিতে বাকি দুটি শুকিয়ে ফেলাও খুব সহজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Covered Tree Asks",
+          "bn": "ঢেকে যাওয়া গাছটি যা চায়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi closes his comment on this verse with a hadith on another subject, the cutting down of lote trees, which Abu Dawud relates in his Sunan (5239) and explains there. Abu Dawud gives it no grading, and it says nothing of what covered the tree in our verse, so it is only mentioned here, without its wording. What is left to think about is the verse itself: a tree that is named, and a covering that is not.",
+            "bn": "কুরতুবী এ আয়াতের আলোচনা শেষ করেন অন্য বিষয়ের একটি হাদীস দিয়ে, বরই গাছ কাটা নিয়ে। আবু দাউদ তাঁর সুনানে (৫২৩৯) হাদীসটি এনেছেন, আর সেখানেই এর ব্যাখ্যা দিয়েছেন। তবে এর কোনো মান তিনি উল্লেখ করেননি। আমাদের আয়াতের গাছটিকে কী ঢেকেছিল, তা নিয়েও হাদীসটিতে কিছু নেই। তাই এখানে শুধু উল্লেখটুকু থাকল, এর কথাগুলো আনা হলো না। ভাবার জন্য রইল আয়াতটিই: গাছের নাম আছে, যা তাকে ঢেকে নিল তার নাম নেই।"
+          },
+          {
+            "en": "That tree stands where no reader has been, and what it asks of us is honesty. Say who said moths, who said angels and who said light, and let the word that which stay as wide as Allah left it. The Prophet ﷺ saw the tree and said that he did not know what its colours were. Someone who has only read about it can say as much without embarrassment, when a child or a friend asks about the unseen and the texts have stopped.",
+            "bn": "সেই গাছ যেখানে, সেখানে কোনো পাঠক যায়নি। আমাদের কাছে সে চায় সততা। কে বলেছেন পতঙ্গ, কে ফেরেশতা, কে নূর, তা নাম ধরে বলুন, আর 'যা' শব্দটিকে ততটাই খোলা থাকতে দিন, আল্লাহ যতটা খোলা রেখেছেন। নবী ﷺ গাছটি দেখেছেন, তবু বলেছেন, তার রংগুলো কী তা তিনি জানেন না। যে শুধু পড়ে জেনেছে, তার মুখে এ কথা আসতে লজ্জার কিছু নেই। কোনো শিশু বা বন্ধু যখন গায়েব নিয়ে প্রশ্ন করে, আর বর্ণনা যেখানে শেষ, সেখানে এটাই উত্তর।"
+          },
+          {
+            "en": "Al-Mawardi's likeness brings the matter closer to home. We will not see the covered tree in this life, but the faith he compares it to can be tended today. Do one thing this week whose shade falls on somebody else: a visit, a debt made lighter, a chore taken from tired hands. Before anyone praises it, ask yourself what you meant by it. And when you speak, about that deed or about the unseen, let your words carry no more than you know.",
+            "bn": "মাওয়ার্দীর উপমাটি কথাটাকে আরও কাছে নিয়ে আসে। ঢেকে যাওয়া সেই গাছ এ জীবনে আমরা দেখব না। কিন্তু যে ঈমানের সঙ্গে তিনি তাকে মিলিয়েছেন, তার যত্ন আজই নেওয়া যায়। এ সপ্তাহে এমন একটা কাজ করুন যার ছায়া অন্য কারও উপর পড়ে: কাউকে দেখতে যাওয়া, কারও ঋণ হালকা করা, ক্লান্ত কারও হাত থেকে একটা কাজ তুলে নেওয়া। কেউ প্রশংসা করার আগেই নিজেকে জিজ্ঞেস করুন, কাজটা কেন করেছিলেন। আর যখন কথা বলবেন, সে কাজ নিয়ে হোক বা গায়েব নিয়ে, যতটুকু জানেন তার বেশি যেন না বলেন।"
+          }
+        ]
+      }
+    ]
+  },
   "53:17": {
     "sections": [
       {

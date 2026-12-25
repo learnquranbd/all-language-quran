@@ -65289,6 +65289,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not rest on the name of this religion: learn one true thing it teaches, live it today, and leave its rise to the One who sent it.",
     "lessonBn": "দ্বীনের শুধু নামটুকু নিয়ে বসে থাকবেন না। তার একটা সত্য শিখুন, আজই মেনে চলুন, আর দ্বীনকে উঁচু করার ভার ছেড়ে দিন তাঁরই হাতে, যিনি তা পাঠিয়েছেন।"
+  },
+  "53:16": {
+    "reflectionEn": "A tree stands at the furthest boundary, and something comes over it. The verse tells when it happened and names the tree. Then, just where the listener leans in to hear what it was, it says only: what covered it. The early generations passed on answers, gold moths, angels, light, and the verse keeps its own silence. That silence does not read like a gap. It reads like the size of the thing. I am used to wanting every detail, and where I have none I often put a confident guess. Here one of the greatest sights is told in five words. Can I let something be greater than my description of it, and say, without shame, that I do not know?",
+    "reflectionBn": "শেষ সীমায় একটি গাছ দাঁড়িয়ে আছে, আর কিছু একটা এসে তাকে ঢেকে নিচ্ছে। কখন ঘটল, আয়াতটি তা বলে, গাছটির নামও বলে। তারপর ঠিক যেখানে শ্রোতা কান পাতে জিনিসটা কী ছিল শোনার জন্য, সেখানে শুধু এটুকু: যা ঢেকে নেওয়ার। প্রথম যুগের মানুষেরা কিছু উত্তর রেখে গেছেন, সোনার পতঙ্গ, ফেরেশতা, নূর। আয়াত নিজে চুপই থাকে। এই চুপ থাকাকে ফাঁক মনে হয় না, মনে হয় বিষয়টা এতই বড়। আমার অভ্যাস সব খুঁটিনাটি জানতে চাওয়া, আর যা জানি না সেখানে জোর গলায় একটা অনুমান বসিয়ে দেওয়া। অথচ এত বড় একটি দৃশ্য এখানে বলা হলো মাত্র পাঁচটি শব্দে। কোনো কিছুকে কি আমি আমার বর্ণনার চেয়ে বড় থাকতে দিতে পারি? লজ্জা না পেয়ে কি বলতে পারি, আমি জানি না?",
+    "pointsEn": [
+      "When I am asked about the unseen and do not know, do I say so, or do I reach for a guess?",
+      "Which verse have I been pressing for details it chose not to give, and what has it already told me that I have not yet acted on?",
+      "When did something Allah made last leave me without words, and did I let that turn into praise?",
+      "If my faith were a tree, would others find shade in what I do, sweetness in what I intend, and a good scent in what I say?",
+      "What shade that others depend on am I careless with, because losing it would cost me nothing?"
+    ],
+    "pointsBn": [
+      "গায়েবের কোনো কথা কেউ জিজ্ঞেস করলে, আর আমার তা জানা না থাকলে, আমি কি সেটা স্বীকার করি, নাকি একটা অনুমান বলে দিই?",
+      "কোন আয়াতের কাছে আমি এমন খুঁটিনাটি চেয়ে বসে আছি যা সে বলতে চায়নি? আর যেটুকু সে বলেছে, তার কোনটা এখনো আমলে আনা বাকি?",
+      "আল্লাহর কোনো সৃষ্টি দেখে শেষ কবে আমার মুখে কথা আসেনি? সেই মুহূর্তটা কি তাঁর প্রশংসায় গিয়ে পৌঁছেছিল?",
+      "আমার ঈমান যদি একটা গাছ হতো, মানুষ কি আমার কাজে ছায়া পেত, আমার নিয়তে মিষ্টতা, আর আমার কথায় সুবাস?",
+      "যে ছায়ার উপর অন্যরা ভরসা করে, তা হারালে আমার ক্ষতি নেই বলে কোথায় আমি বেখেয়াল হয়ে আছি?"
+    ],
+    "lessonEn": "Let what Allah left unnamed stay great and unnamed: say what you were told, admit what you do not know, and never fill the silence with a guess.",
+    "lessonBn": "আল্লাহ যা নাম ধরে বলেননি, তাকে তেমনই বড় ও না-বলা থাকতে দিন। যা জানানো হয়েছে তা বলুন, যা জানেন না তা স্বীকার করুন, আর নীরবতার জায়গায় অনুমান বসাবেন না।"
   }
 };
 
