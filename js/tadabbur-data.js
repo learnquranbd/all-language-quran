@@ -61733,6 +61733,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Never hold back a good deed because it is small. What you spend and every step you take for Allah is written, and He repays with the best.",
     "lessonBn": "ছোট বলে কোনো ভালো কাজ আটকে রাখবেন না। আল্লাহর জন্য আপনার প্রতিটি খরচ আর প্রতিটি পদক্ষেপ লেখা হয়, আর তিনি দেন সর্বোত্তম প্রতিদান।"
+  },
+  "9:19": {
+    "reflectionEn": "Picture a hot day in Makkah and a man drawing up water, again and again, so that strangers can drink. It is good work. Now someone lays it on one side of a scale, lays belief in Allah and the Last Day and striving in His way on the other, and declares them level. Have you made these equal, the verse asks. People drew that equals sign; with Allah it is not there. Nothing here tells the man to put his bucket down. What is taken away is the claim built on it. My own bucket may be a mosque rota, a charity, a family I feed. What have I been telling myself it makes up for? And who asked me to do the weighing?",
+    "reflectionBn": "মক্কার এক গরমের দিন ভাবুন। একজন মানুষ বারবার পানি তুলছে, যাতে অচেনা মানুষেরা পান করতে পারে। কাজটা ভালো। এবার কেউ সেটাকে তুলল পাল্লার এক দিকে। অন্য দিকে রাখল আল্লাহ ও শেষ দিনের উপর ঈমান আর তাঁর পথে জিহাদ। তারপর বলে দিল, দুই দিক সমান। আয়াতটি জিজ্ঞেস করে, তোমরা কি এ দুটোকে সমান বানিয়ে ফেলেছ? সমান চিহ্নটা মানুষের আঁকা, আল্লাহর কাছে তা নেই। লোকটিকে বালতি নামিয়ে রাখতে এখানে কেউ বলেনি। সরিয়ে নেওয়া হয়েছে শুধু সেই দাবি, যা বালতির উপর দাঁড় করানো হয়েছিল। আমার বালতি হয়তো মাসজিদের কোনো দায়িত্ব, কোনো দান, কিংবা যে পরিবারকে আমি খাওয়াই। মনে মনে আমি কী ধরে বসে আছি, এটা দিয়ে কোন ঘাটতি পুষিয়ে যাচ্ছে? আর মাপার ভারটাই বা আমাকে কে দিল?",
+    "pointsEn": [
+      "Which service of mine have I quietly been treating as payment for something I owe Allah and have left undone?",
+      "If nobody ever learned that I do it, would I still carry the water?",
+      "Where has being useful to a mosque, a family or a cause become my reason not to listen when Allah's words correct me?",
+      "Whose work do I look down on because it seems small beside mine, and what do I know of how Allah weighs it?",
+      "What small, repeated service could I begin this week and mention to no one?"
+    ],
+    "pointsBn": [
+      "আমার কোন খেদমতকে আমি চুপচাপ এমন কিছুর দাম ধরে নিয়েছি, যা আল্লাহর কাছে আমার বাকি পড়ে আছে?",
+      "আমি যে কাজটা করি তা যদি কেউ কোনোদিন না জানত, তবু কি আমি পানি বয়ে নিয়ে যেতাম?",
+      "মাসজিদ, পরিবার বা কোনো ভালো উদ্যোগের কাজে লাগি, এই অজুহাতে কোথায় আমি আল্লাহর কথার সংশোধন শোনা বন্ধ করে দিয়েছি?",
+      "নিজের কাজের পাশে ছোট মনে হয় বলে কার কাজকে আমি তুচ্ছ চোখে দেখি? আল্লাহ সেটাকে কীভাবে মাপেন, তার আমি কতটুকু জানি?",
+      "এ সপ্তাহে কোন ছোট খেদমত শুরু করতে পারি, যা বারবার করব আর কাউকে বলব না?"
+    ],
+    "lessonEn": "Serve people gladly, but never let a service stand in for faith or be made its equal; carry the water, and leave the weighing to Allah.",
+    "lessonBn": "খুশিমনে মানুষের খেদমত করুন, তবে কোনো খেদমতকে ঈমানের বদলি বা সমান বানাবেন না। পানি বয়ে যান, মাপার ভার আল্লাহর হাতে ছেড়ে দিন।"
   }
 };
 

@@ -1775,6 +1775,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:19": {
+    "sections": [
+      {
+        "h": {
+          "en": "Who Called Them Equal?",
+          "bn": "সমান বলল কে?"
+        },
+        "p": [
+          {
+            "en": "A-ja'altum: have you made? The verse opens with a question, and the question leaves the equation in its hearers' hands. It sets siqayat al-hajj, giving water to the pilgrims, and 'imarat al-masjid al-haram, the upkeep of the Sacred Mosque, against whoever believes in Allah and the Last Day and strives in His way. At-Tabari calls it a rebuke to people who boasted of the water and of keeping the House: Allah was telling them that pride belongs to faith and striving, not to what they boasted of.",
+            "bn": "আজা'আলতুম: তোমরা কি বানিয়ে ফেলেছ? আয়াত শুরু হয় প্রশ্ন দিয়ে, আর সমান করার দায়টা সে শ্রোতাদের হাতেই রেখে দেয়। এক দিকে আছে সিকায়াতাল হাজ্জ, হাজীদের পানি পান করানো, আর ইমারাতাল মাসজিদিল হারাম, মাসজিদুল হারামের দেখাশোনা। অন্য দিকে আছে সেই মানুষ, যে আল্লাহ ও শেষ দিনে ঈমান রাখে আর তাঁর পথে জিহাদ করে। তাবারী একে বলেন তিরস্কার, যাদের গর্ব ছিল পানি পান করানো আর কা'বার তত্ত্বাবধান নিয়ে তাদের প্রতি। আল্লাহ তাদের জানিয়ে দিলেন, গর্বের জায়গা ঈমান ও জিহাদ, তারা যা নিয়ে বড়াই করছিল তা নয়।"
+          },
+          {
+            "en": "Who had said such a thing? As-Sa'di leaves two possibilities open: some Muslims had differed over it, or some Muslims and some idolaters had. The dispute by the pulpit on a Friday, the names given in other reports, and al-Qurtubi's difficulty over how the verse's ending could fit believers are all set out in the reflection on 9:20. This page stays with the words of the verse itself: what is being weighed against what, why the two sides are not level, and what becomes of the water.",
+            "bn": "এমন কথা বলেছিল কারা? সা'দী দুটি সম্ভাবনাই খোলা রাখেন: হয় কিছু মুসলমানের নিজেদের মধ্যে মতভেদ হয়েছিল, নয়তো কিছু মুসলমান আর কিছু মুশরিকের মধ্যে। জুমার দিনে মিম্বারের পাশের তর্ক, অন্য বর্ণনায় আসা নামগুলো, আর আয়াতের শেষ কথাটি মু'মিনদের সঙ্গে কীভাবে মেলে তা নিয়ে কুরতুবীর জটিলতা, সবই ৯:২০-এর আলোচনায় বলা আছে। এ পাতা থাকবে আয়াতের নিজের শব্দের কাছে: কিসের সঙ্গে কিসের তুলনা, দুই দিক সমান নয় কেন, আর পানি পান করানোর কাজটার তাহলে কী হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Deed Set Beside a Person",
+          "bn": "এক পাশে কাজ, অন্য পাশে মানুষ"
+        },
+        "p": [
+          {
+            "en": "Read slowly, the comparison is uneven. Giving water and keeping a mosque are actions; man amana, one who believed, is a person. Something has been left unsaid, and the commentators supply it from two directions. At-Tabari, the Muyassar and al-Baghawi's first reading complete the second side: have you made these works like the faith of one who believed? Al-Baghawi carries it to the end of the phrase, like the faith of one who believed and the striving of one who strove. Now a deed faces a deed.",
+            "bn": "ধীরে পড়লে তুলনাটা একটু অসমান লাগে। পানি পান করানো আর মাসজিদ দেখাশোনা হলো কাজ, আর মান আমানা, যে ঈমান এনেছে, সে একজন মানুষ। মাঝখানে কিছু একটা না বলা রয়ে গেছে। তাফসীরকারেরা দুই দিক থেকে তা পূরণ করেন। তাবারী, মুয়াসসার আর বাগাভীর প্রথম ব্যাখ্যা পূরণ করে দ্বিতীয় দিকটা: তোমরা কি এসব কাজকে মু'মিনের ঈমানের মতো বানিয়ে ফেলেছ? বাগাভী কথাটা শেষ পর্যন্ত নিয়ে যান: যে ঈমান এনেছে তার ঈমানের মতো, আর যে জিহাদ করেছে তার জিহাদের মতো। এবার কাজের সামনে দাঁড়াল কাজ।"
+          },
+          {
+            "en": "The other direction completes the first side. Al-Qurtubi starts there: have you made the people of the water-giving like the person who believed and strove? He also allows the work of watering to be set against the work of the believer, and gives the faith reading last. Al-Baghawi has the giver of water and the keeper of the mosque as a second view, comparing 20:132, where the good outcome is said to belong to taqwa and those who have taqwa are meant. Person against person or deed against deed, none of them changes the verdict.",
+            "bn": "অন্য ব্যাখ্যা পূরণ করে প্রথম দিকটা। কুরতুবী শুরুই করেন সেখান থেকে: যারা পানি পান করায়, তোমরা কি তাদের বানিয়ে ফেলেছ সেই মানুষের মতো, যে ঈমান এনেছে আর জিহাদ করেছে? পানি পান করানোর কাজকে মু'মিনের কাজের পাশে রাখাও তাঁর মতে চলে, আর ঈমানের ব্যাখ্যাটি তিনি আনেন সবার শেষে। বাগাভীর দ্বিতীয় মতে কথাটা পানি পান করানোর লোক আর মাসজিদের দেখাশোনাকারীকে নিয়ে। উদাহরণ দেন ২০:১৩২ থেকে: সেখানে শুভ পরিণাম তাকওয়ার বলা হয়েছে, অথচ উদ্দেশ্য তাকওয়াবান মানুষ। মানুষের পাশে মানুষ হোক বা কাজের পাশে কাজ, রায় কারও ব্যাখ্যাতেই বদলায় না।"
+          },
+          {
+            "en": "At-Tabari shows that this is ordinary Arabic: once the meaning is known, a person's name may stand where a quality belongs. People say that generosity is Hatim and poetry is Zuhayr, an example al-Qurtubi repeats. The idiom suits this verse. Faith is not entered here as one more item on a list of services. It arrives as somebody who believes.",
+            "bn": "তাবারী দেখান, আরবি ভাষায় এ খুব চেনা রীতি। অর্থ জানা থাকলে গুণের জায়গায় মানুষের নাম বসিয়ে দেওয়া যায়। লোকে বলে, দানশীলতা মানে হাতিম, কবিতা মানে যুহাইর। কুরতুবীও উদাহরণটি আনেন। এ আয়াতে রীতিটা সুন্দর মানায়। খেদমতের তালিকায় ঈমান এখানে আরেকটা নাম হয়ে ঢোকেনি। সে এসেছে একজন ঈমানদার মানুষ হয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Water Drawn for Pilgrims",
+          "bn": "হাজীদের জন্য তোলা পানি"
+        },
+        "p": [
+          {
+            "en": "Siqaya, al-Qurtubi says, is a verbal noun on the pattern of si'aya and himaya, so here it names the work of giving drink. As-Sa'di says which water: when the word is used without further detail, it is known to mean giving the pilgrims water from Zamzam. In 12:70 the same word names a thing instead, the king's drinking vessel hidden in a brother's pack. Al-hajj looks singular, but al-Qurtubi explains it as a noun for the whole kind, the pilgrims.",
+            "bn": "কুরতুবী বলেন, সিকায়া শব্দটি সি'আয়া আর হিমায়ার মতো ক্রিয়াবাচক বিশেষ্য। তাই এখানে এর মানে পানি পান করানোর কাজ। কোন পানি, তা বলেন সা'দী: শব্দটি আলাদা কিছু না জুড়ে বললে সবাই বোঝে, হাজীদের যমযমের পানি পান করানো। ১২:৭০ আয়াতে একই শব্দ আবার একটা জিনিসের নাম, বাদশাহর পানপাত্র, যা ভাইয়ের মালপত্রের ভেতর লুকিয়ে রাখা হয়েছিল। আল-হাজ্জ দেখতে একবচন, কিন্তু কুরতুবীর ব্যাখ্যায় এটি পুরো দলটার নাম: হাজীরা।"
+          },
+          {
+            "en": "'Imara, the second service, is explained by al-Qurtubi as looking after the mosque and seeing to its needs, while as-Sa'di counts building in it, and prayer and worship too. That difference will matter below, and the reflection on 9:17 follows the word at length. Whatever its width, the work was real. Somebody drew the water and somebody kept the place fit for the crowd. The verse does not say that nobody was helped by it. It asks what the work had been made equal to.",
+            "bn": "দ্বিতীয় খেদমত ইমারা। কুরতুবীর ব্যাখ্যায় এর মানে মাসজিদের খোঁজখবর রাখা আর তার প্রয়োজন মেটানো। সা'দী এর মধ্যে নির্মাণও ধরেন, আবার সেখানে নামায আর ইবাদতও ধরেন। এ পার্থক্যের কথা একটু পরে কাজে লাগবে। শব্দটি নিয়ে লম্বা আলোচনা আছে ৯:১৭-এর পাতায়। অর্থ যত বড়ই হোক, কাজটা ছিল সত্যিকারের। কেউ পানি তুলত, কেউ ভিড়ের জন্য জায়গাটা ঠিকঠাক রাখত। এতে কারও উপকার হয়নি, আয়াত এমন কথা বলে না। আয়াত জানতে চায়, কাজটাকে কিসের সমান বানানো হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Condition No Service Replaces",
+          "bn": "যে শর্তের কোনো বদলি নেই"
+        },
+        "p": [
+          {
+            "en": "La yastawuna 'inda Allah: they are not equal in the sight of Allah. At-Tabari gives the reason. Neither their states nor their standings are level with Him, because Allah accepts no deed without faith in Him and in the Last Day. The Muyassar says the same and names the two sides as believers and disbelievers. In 'Ali ibn Abi Talha's report, Ibn 'Abbas (RA) hears the answer this way: that was in shirk, and I do not accept what was in shirk. It answered al-'Abbas (RA), then a captive from Badr who had not yet accepted Islam; he did so later.",
+            "bn": "লা ইয়াসতাউনা ইনদাল্লাহ: আল্লাহর কাছে তারা সমান নয়। কারণটা বলেন তাবারী। আল্লাহর কাছে তাদের অবস্থাও এক নয়, মর্যাদাও এক নয়, কারণ তাঁর উপর আর শেষ দিনের উপর ঈমান ছাড়া তিনি কোনো আমল কবুল করেন না। মুয়াসসারও একই কথা বলে, আর দুই পক্ষের নাম দেয় মু'মিন ও কাফির। আলী ইবন আবী তালহার বর্ণনায় ইবন আব্বাস (রাঃ) জবাবটা বোঝেন এভাবে: ওসব ছিল শিরকের মধ্যে, আর শিরকের মধ্যে যা ছিল তা আমি কবুল করি না। জবাবটা ছিল আব্বাস (রাঃ)-এর কথার, যিনি তখন বদরের বন্দি, তখনো মুসলমান হননি। পরে তিনি ইসলাম গ্রহণ করেন।"
+          },
+          {
+            "en": "As-Sa'di explains it as a structure. Faith is the root of the religion; through it deeds are accepted and character grows pure. Striving in Allah's way is its highest point, by which the religion is protected and truth is helped. Then he says plainly that the upkeep and the water-giving are righteous deeds, but they depend on faith, and they do not hold the benefits that faith and striving hold. So the water is not called worthless; it is shown its place, resting on something else.",
+            "bn": "সা'দী বিষয়টা বোঝান একটা কাঠামোর মতো করে। ঈমান দ্বীনের মূল। ঈমানের কারণেই আমল কবুল হয়, স্বভাব পরিশুদ্ধ হয়। আল্লাহর পথে জিহাদ তার চূড়া, এর মাধ্যমে দ্বীন রক্ষা পায়, সত্য সাহায্য পায়। তারপর তিনি সোজাসুজি বলেন, মাসজিদের দেখাশোনা আর পানি পান করানো নেক আমল, তবে এগুলো দাঁড়িয়ে আছে ঈমানের উপর, আর ঈমান ও জিহাদে যে কল্যাণ আছে তা এগুলোতে নেই। তাই পানিকে এখানে মূল্যহীন বলা হয়নি। তাকে তার জায়গাটা দেখিয়ে দেওয়া হয়েছে, আর সে জায়গা দাঁড়িয়ে আছে অন্য কিছুর উপর।"
+          },
+          {
+            "en": "Al-'Awfi's report from Ibn 'Abbas (RA) shows how the service had turned. The idolaters said that keeping the House and standing over its water was better than believing and striving, and they carried themselves proudly in the sanctuary because they were its people. Beside our verse he sets 23:66 and 23:67, where they turn on their heels when the verses are recited; the reflection on 23:66 follows that pride. What had been done for Allah's House had become a reason for not listening to Allah.",
+            "bn": "আওফীর বর্ণনায় ইবন আব্বাস (রাঃ) দেখান, খেদমতটা কোন দিকে মোড় নিয়েছিল। মুশরিকরা বলত, আল্লাহর ঘর আবাদ রাখা আর পানির দায়িত্ব সামলানো ঈমান আর জিহাদের চেয়ে ভালো। হারাম এলাকার মানুষ বলে সেখানে তারা অহংকার নিয়ে চলত। আমাদের আয়াতের পাশে তিনি রাখেন ২৩:৬৬ ও ২৩:৬৭, যেখানে আয়াত পড়ে শোনানো হলে তারা উল্টো পায়ে ফিরে যেত। সেই অহংকারের কথা আছে ২৩:৬৬-এর আলোচনায়। আল্লাহর ঘরের জন্য করা কাজই হয়ে উঠেছিল আল্লাহর কথা না শোনার অজুহাত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verse, Two Corrections",
+          "bn": "এক আয়াতে দুই সংশোধন"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an hears two claims behind the verse and finds an answer to each. The idolaters had set their services above faith, and the superiority of faith is the reply to them. Some Muslims had set the same services above striving, and the superiority of striving corrects that view. It thinks the verses may well have come down first about the idolaters' pride and been recited later when believers differed, so that listeners took them to be revealed for that occasion.",
+            "bn": "মাআরিফুল কুরআন আয়াতের পেছনে দুটি দাবি শোনে, আর দুটিরই জবাব পায়। মুশরিকরা নিজেদের খেদমতকে ঈমানের উপরে বসিয়েছিল। তাদের জবাব হলো ঈমানের শ্রেষ্ঠত্ব। কিছু মুসলমান সেই একই খেদমতকে জিহাদের উপরে বসিয়েছিলেন। সেই ধারণা শুধরে দেয় জিহাদের শ্রেষ্ঠত্ব। মাআরিফের মতে, আয়াতগুলো হয়তো আগে মুশরিকদের অহংকার নিয়েই নাযিল হয়েছিল। পরে মু'মিনদের মতভেদের সময় আবার পড়া হয়, আর শ্রোতাদের মনে হয় সেই ঘটনাতেই তা নাযিল হলো।"
+          },
+          {
+            "en": "Is worship in the mosque also ranked below striving? Here the commentaries part. As-Sa'di includes prayer and worship in the upkeep and puts faith and striving many degrees above it. Ma'arif, citing Qadi Thana'ullah's Tafsir Mazhari, limits the ranking to outward upkeep: building, repair and cleaning. Being present for worship and remembrance is another sense of 'imara, and in that sense it holds the upkeep to be above striving. It leans on a hadith of Abu ad-Darda' (RA) naming the remembrance of Allah as the best of deeds; at-Tirmidhi's wording (3377) is given in the reflection on 33:41 and 33:42.",
+            "bn": "তাহলে মাসজিদে ইবাদতও কি জিহাদের নিচে? এখানে তাফসীরগুলো আলাদা পথে যায়। সা'দী দেখাশোনার মধ্যে নামায আর ইবাদতও ধরেন, আর ঈমান ও জিহাদকে রাখেন তার অনেক স্তর উপরে। মাআরিফ কাজী সানাউল্লাহর তাফসীরে মাযহারী থেকে এনে বলে, এ তুলনা শুধু বাইরের দেখাশোনা নিয়ে: নির্মাণ, মেরামত, পরিচ্ছন্নতা। ইবাদত আর জিকিরের জন্য মাসজিদে হাজির থাকা ইমারার আরেক অর্থ, আর সে অর্থে ইমারা জিহাদেরও উপরে। দলিল হিসেবে সে আনে আবু দারদা (রাঃ)-এর হাদীস, যেখানে আল্লাহর জিকিরকে সবচেয়ে উত্তম আমল বলা হয়েছে। তিরমিযীর বর্ণনাটি (৩৩৭৭) আছে ৩৩:৪১ ও ৩৩:৪২-এর আলোচনায়।"
+          },
+          {
+            "en": "From there Ma'arif draws a wider rule: which deed is better shifts with the circumstances. When the community must be defended, striving comes first; when the need is less pressing, remembrance and worship are better. So this verse is not a fixed table for grading the people around us. Two things in it do not move with the season. Faith lies under every deed that is accepted, and the weighing is 'inda Allah, with Him and not with us.",
+            "bn": "এখান থেকে মাআরিফ একটা বড় নিয়ম টানে: কোন আমল উত্তম, তা অবস্থার সঙ্গে বদলায়। যখন মুসলমানদের রক্ষা করা জরুরি হয়ে পড়ে, তখন জিহাদ আগে। যখন প্রয়োজন অত তীব্র নয়, তখন জিকির আর ইবাদত উত্তম। তাই এ আয়াত আশপাশের মানুষকে নম্বর দেওয়ার কোনো বাঁধা ছক নয়। তবে এর দুটি কথা সময়ের সঙ্গে বদলায় না। যে আমল কবুল হয়, তার নিচে ঈমান থাকে। আর মাপটা হয় ইনদাল্লাহ, আল্লাহর কাছে, আমাদের কাছে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Water Everyone's Hands Touched",
+          "bn": "যে পানিতে সবার হাত"
+        },
+        "p": [
+          {
+            "en": "Is the giver of water made small by this verse? Al-Baghawi closes his comment on it with two narrations about the water itself, and the first comes with his own chain through al-Bukhari. It is Sahih al-Bukhari 1635, narrated by Ibn 'Abbas (RA). It is not about the occasion of the verse. It shows what the Prophet ﷺ did when he came to the people who gave the pilgrims water.",
+            "bn": "এ আয়াত কি তাহলে পানি পান করানো মানুষটিকে ছোট করে দেয়? বাগাভী এর তাফসীর শেষ করেন পানি নিয়েই দুটি হাদীস দিয়ে। প্রথমটি তিনি আনেন নিজের সনদে, বুখারীর সূত্রে। এটি সহীহ বুখারীর ১৬৩৫ নম্বর হাদীস, বর্ণনা করেছেন ইবন আব্বাস (রাঃ)। আয়াত কোন ঘটনায় নাযিল হলো, হাদীসটি তা নিয়ে নয়। হাজীদের যাঁরা পানি পান করাতেন, নবী ﷺ তাঁদের কাছে এসে কী করলেন, সেটাই এখানে দেখা যায়।"
+          },
+          {
+            "en": "“The Messenger of Allah ﷺ came to the water-place and asked for a drink. Al-'Abbas said: Fadl, go to your mother and bring the Messenger of Allah ﷺ a drink from her. He said: Give me water. [Al-'Abbas] said: Messenger of Allah, they put their hands in it. He said: Give me water. So he drank from it. Then he came to Zamzam, where they were giving water and working, and said: Work on, for you are doing a righteous deed. Then he said: But that you would be overwhelmed, I would come down and put the rope on this, meaning his shoulder, and pointed to his shoulder.” (our translation)",
+            "bn": "“রাসূলুল্লাহ ﷺ পানি পান করানোর জায়গায় এসে পানি চাইলেন। আব্বাস বললেন, ফযল, তোমার মায়ের কাছে যাও, তাঁর কাছ থেকে রাসূলুল্লাহ ﷺ-এর জন্য পানীয় নিয়ে এসো। তিনি বললেন, আমাকে পান করাও। [আব্বাস] বললেন, ইয়া রাসূলাল্লাহ, লোকেরা এতে হাত দেয়। তিনি বললেন, আমাকে পান করাও। তারপর তিনি তা থেকেই পান করলেন। এরপর যমযমের কাছে এলেন, সেখানে তারা পানি পান করাচ্ছিল আর কাজ করছিল। তিনি বললেন, কাজ করে যাও, তোমরা নেক কাজ করছ। তারপর বললেন, তোমরা কাবু হয়ে পড়বে, এমন না হলে আমি নেমে এসে দড়িটা এর উপর রাখতাম, অর্থাৎ তাঁর কাঁধে, আর তিনি নিজের কাঁধের দিকে ইশারা করলেন।” (আমাদের অনুবাদ)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told to Keep Pouring",
+          "bn": "পান করিয়ে যাওয়ার নির্দেশ"
+        },
+        "p": [
+          {
+            "en": "The second narration is Sahih Muslim 1316. A bedouin asked Ibn 'Abbas (RA) by the Ka'ba why his cousins served honey and milk while his own house served nabidh, which the published English explains as water sweetened with dates. Was it need or miserliness? Neither, he said. The Prophet ﷺ had once drunk that nabidh, passed the rest to Usama (RA), praised them for doing well and told them to go on in the same way, so they would not change it.",
+            "bn": "দ্বিতীয় হাদীসটি সহীহ মুসলিমের ১৩১৬ নম্বর। কা'বার পাশে এক বেদুইন ইবন আব্বাস (রাঃ)-কে জিজ্ঞেস করল, আপনার চাচাতো ভাইয়েরা মধু আর দুধ পান করান, আর আপনারা নাবীয পান করান কেন? অভাবে, নাকি কৃপণতায়? প্রকাশিত ইংরেজি অনুবাদ এখানে নাবীযের অর্থ করেছে খেজুর দিয়ে মিষ্টি করা পানি। ইবন আব্বাস বললেন, কোনোটাই নয়। নবী ﷺ একবার সেই নাবীয পান করেছিলেন, বাকিটা উসামা (রাঃ)-কে দিয়েছিলেন, ভালো করেছ বলে তাঁদের প্রশংসা করেছিলেন, আর এভাবেই করে যেতে বলেছিলেন। তাই তাঁরা তা বদলাতে চান না।"
+          },
+          {
+            "en": "At-Tabari and Ibn Kathir also carry, without a grading, a report from al-Hasan about al-'Abbas (RA) and his water-giving; the reflection on 9:20 notes it. Al-Baghawi's two narrations do not lean on it. In both of them the Prophet ﷺ asks for a drink, takes it from what the people are being served, and tells those serving to go on. At Zamzam he calls the work 'amal salih, a righteous deed; as-Sa'di, under this verse, uses the same words in the plural for these services. Not equal, then, did not mean not wanted.",
+            "bn": "তাবারী আর ইবন কাসীর হাসানের সূত্রে আরেকটি বর্ণনাও আনেন। তার বিষয় আব্বাস (রাঃ) আর তাঁর পানি পান করানোর কাজ। দুজনের কেউই এর মান বলেননি। বর্ণনাটির উল্লেখ আছে ৯:২০-এর আলোচনায়। বাগাভীর আনা হাদীস দুটি এর উপর দাঁড়িয়ে নেই। দুটিতেই নবী ﷺ পান করতে চান, লোকজনকে যা দেওয়া হচ্ছিল তা থেকেই পান করেন, আর যাঁরা পান করাচ্ছিলেন তাঁদের কাজ চালিয়ে যেতে বলেন। যমযমের কাছে তিনি কাজটাকে বলেন আমাল সালিহ, নেক কাজ। সা'দীও এ আয়াতের তাফসীরে এসব খেদমতের জন্য একই শব্দ ব্যবহার করেন, বহুবচনে। তাহলে সমান নয় কথাটার মানে এই নয় যে কাজটার দরকার নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Last Clause Describes",
+          "bn": "শেষ বাক্যটি যাদের কথা বলে"
+        },
+        "p": [
+          {
+            "en": "The verse ends: and Allah does not guide the wrongdoing people. At-Tabari explains that He does not grant success in good deeds to whoever disbelieves in Him and denies His oneness. Ibn 'Abbas (RA), in al-'Awfi's report, says they are the ones who claimed to be the keepers of the House, called wrongdoers for their shirk. As-Sa'di reads the word as a description that has settled on them. Ma'arif hears guidance as understanding: the matter was clear, and the unjust are not given the gift of seeing it.",
+            "bn": "আয়াতের শেষ কথা: আর আল্লাহ যালিম সম্প্রদায়কে হিদায়াত দেন না। তাবারী বলেন, যে আল্লাহকে অস্বীকার করে, তাঁর একত্ব মানে না, তাকে তিনি নেক আমলের তাওফীক দেন না। আওফীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, এরা সেই লোক, যারা নিজেদের কা'বার আবাদকারী বলে দাবি করত, আর শিরকের কারণেই তাদের যালিম বলা হয়েছে। সা'দীর কাছে শব্দটা এমন এক বিশেষণ, যা তাদের পরিচয় হয়ে দাঁড়িয়েছে। মাআরিফের কাছে হিদায়াত মানে বোঝার ক্ষমতা: বিষয়টা পরিষ্কার ছিল, কিন্তু যালিমদের তা দেখার নিয়ামত দেওয়া হয় না।"
+          },
+          {
+            "en": "Those are words about the idolaters of Makkah in the time of the Prophet ﷺ and a claim they made about the House. The verse describes what the text describes and licenses nothing against any living person or community. The striving it names belongs to the believers of that hour and what they faced; no call for our own day is drawn from it here. Nor does it let one person pronounce on another's faith. One of those who had spoken for the water, al-'Abbas (RA), came to Islam.",
+            "bn": "কথাগুলো নবী ﷺ-এর যুগের মক্কার মুশরিকদের নিয়ে, আর কা'বা নিয়ে তাদের একটা দাবির জবাবে। পাঠে যা আছে, আয়াত সেটুকুই বর্ণনা করে। আজকের কোনো মানুষ বা কোনো জনগোষ্ঠীর বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। যে জিহাদের কথা এখানে, তা সেই সময়ের মু'মিনদের আর তাঁরা যার মুখোমুখি হয়েছিলেন তার কথা। আমাদের দিনের জন্য কোনো ডাক এখান থেকে টানা হচ্ছে না। একজনের ঈমান নিয়ে আরেকজনের রায় দেওয়ার অধিকারও এতে নেই। পানির পক্ষে যাঁরা কথা বলেছিলেন, তাঁদের একজন আব্বাস (রাঃ), পরে ইসলামে এসেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carrying Water Without a Claim",
+          "bn": "দাবি ছাড়া পানি বওয়া"
+        },
+        "p": [
+          {
+            "en": "The passage does not stop at not equal. 9:20 names the higher rank, 9:21 the glad tidings, and 9:22 ends with abiding forever and an immense reward with Allah. As-Sa'di says of that ending that they will not move from it or want anything in its place, and that nobody should find its size strange beside the bounty of Him who says to a thing Be, and it is.",
+            "bn": "আলোচনাটা 'সমান নয়' কথায় থেমে যায় না। ৯:২০ বলে কাদের মর্যাদা বড়, ৯:২১ শোনায় সুসংবাদ, আর ৯:২২ শেষ হয় চিরকাল থাকা আর আল্লাহর কাছে মহাপুরস্কারের কথায়। সেই শেষটুকু নিয়ে সা'দী বলেন, তারা সেখান থেকে সরবে না, তার বদলে অন্য কিছু চাইবেও না। আর এ পুরস্কারের বিশালতায় অবাক হওয়ারও কিছু নেই, কারণ তা আসছে তাঁর অনুগ্রহ থেকে, যিনি কোনো কিছুকে বলেন হও, আর তা হয়ে যায়।"
+          },
+          {
+            "en": "So a reader may carry on with whatever water is theirs to carry, and look at what has been resting on it. Has a visible service begun to answer for a prayer let slip, or for a correction I would rather not hear? One sentence may be asked, claimed as no Sunnah du'a: O Allah, keep my faith in You and the Last Day alive beneath my work, accept the work, and do not let me set it up as anything's equal.",
+            "bn": "তাই যার ভাগে যে পানি বওয়ার কাজ পড়েছে, সে তা বয়ে যাক। শুধু দেখুক, সেই কাজের উপর সে কী চাপিয়ে রেখেছে। লোকে দেখে এমন কোনো খেদমত কি ছুটে যাওয়া নামাযের জবাব হয়ে উঠছে, কিংবা যে সংশোধন আমি শুনতে চাই না তার জবাব? একটা কথা চাওয়া যায়, সুন্নাহর দোয়া বলে দাবি না করে: হে আল্লাহ, আমার কাজের নিচে আপনার উপর আর শেষ দিনের উপর ঈমান জীবিত রাখুন, কাজটুকু কবুল করুন, আর একে কোনো কিছুর সমান বানাতে দেবেন না।"
+          }
+        ]
+      }
+    ]
+  },
   "9:20": {
     "sections": [
       {
