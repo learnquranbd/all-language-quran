@@ -65767,6 +65767,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When people's words hurt, be patient and remember those who worshipped Allah before you; spend your strength on obeying Him, at a pace you can keep, and always return to Him.",
     "lessonBn": "মানুষের কথায় কষ্ট পেলে সবর করুন, আর আপনার আগে যাঁরা আল্লাহর ইবাদতে কাটিয়েছেন তাঁদের স্মরণ করুন। নিজের শক্তি খরচ করুন আল্লাহর আনুগত্যে, যতটা ধরে রাখতে পারবেন ততটাই, আর বারবার তাঁর দিকেই ফিরে আসুন।"
+  },
+  "40:65": {
+    "reflectionEn": "After the earth, the sky, your own form and the good things you eat, this verse stops counting gifts and speaks of the Giver. He is the Living. There is no god but He. So call on Him, and keep the call for Him alone. Then, with no word to join it, comes praise: all praise belongs to Allah, Lord of the worlds. Everyone else I lean on can fall asleep, forget, or die before I finish my sentence. He does not. Yet I often bring Him my needs last, after every other door, and save my thanks for when the answer comes. What would change if I asked Him first, asked Him sincerely, and praised Him before I knew how it would end?",
+    "reflectionBn": "পৃথিবী, আকাশ, নিজের গড়ন আর ভালো ভালো রিজিকের কথা বলার পর এ আয়াত আর দানের হিসাব দেয় না, দাতার কথা বলে। তিনি চিরঞ্জীব। তিনি ছাড়া কোনো ইলাহ নেই। তাই তাঁকেই ডাকুন, আর সেই ডাকে কাউকে ভাগ দেবেন না। তারপর মাঝখানে কোনো সংযোগের শব্দ ছাড়াই চলে আসে প্রশংসা: সব প্রশংসা আল্লাহর, যিনি সারা জাহানের রব। আর যাদের উপর আমি ভরসা করি, আমার কথা শেষ হওয়ার আগেই তারা ঘুমিয়ে পড়তে পারে, ভুলে যেতে পারে, মারাও যেতে পারে। তিনি তেমন নন। অথচ সব দরজা ঘুরে তাঁর কাছে আসি সবার শেষে, আর শুকরিয়াটা তুলে রাখি জবাব পাওয়ার দিনের জন্য। যদি আগে তাঁর কাছেই চাইতাম, খাঁটি মনে চাইতাম, আর শেষটা কী হবে জানার আগেই তাঁর প্রশংসা করতাম, তাহলে কী বদলে যেত?",
+    "pointsEn": [
+      "Who do I turn to first when something goes wrong, and how long is it before I turn to Allah?",
+      "When I make du'a, is any part of it meant for the people who might be listening?",
+      "Do I call on Allah with the same sincerity on a quiet day as I do when I am frightened?",
+      "What am I still waiting to receive before I will say al-hamdu lillah and mean it?",
+      "Which of the things I depend on would I hold more lightly if I remembered that it, too, will come to an end?"
+    ],
+    "pointsBn": [
+      "কোনো বিপদ এলে আমি সবার আগে কার কাছে যাই? আল্লাহর দিকে ফিরতে আমার কতক্ষণ লাগে?",
+      "আমি যখন দোয়া করি, তার কোনো অংশ কি আশপাশে যারা শুনছে তাদের জন্য?",
+      "ভয় পেলে যেমন খাঁটি মনে আল্লাহকে ডাকি, শান্ত দিনেও কি তেমনি ডাকি?",
+      "মন থেকে আলহামদু লিল্লাহ বলার জন্য আমি এখনো কী পাওয়ার অপেক্ষায় বসে আছি?",
+      "যা কিছুর উপর আমি ভর করে আছি, তারও একদিন শেষ আছে, এ কথা মনে রাখলে কোনটাকে আর এতটা আঁকড়ে ধরতাম না?"
+    ],
+    "lessonEn": "Call on the One who never dies, keep your asking and your worship for Him alone, and let praise follow at once, before you have seen the answer.",
+    "lessonBn": "যাঁর মৃত্যু নেই তাঁকেই ডাকুন, চাওয়া আর ইবাদত শুধু তাঁর জন্যই রাখুন। আর জবাব চোখে দেখার আগেই তাঁর প্রশংসা করুন।"
   }
 };
 

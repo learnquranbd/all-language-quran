@@ -5547,6 +5547,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "40:65": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Endings in a Row",
+          "bn": "পরপর তিন আয়াতের শেষ"
+        },
+        "p": [
+          {
+            "en": "Huwa l-hayyu la ilaha illa huwa: He is the Living, there is no god but He. The verse has fourteen Arabic words and moves in three steps. Six words say who He is. Four give a command: so call on Him, making the religion sincerely His. The last four are praise: al-hamdu lillahi rabbi l-'alamin. From 40:61 to 40:64 the surah spoke of what He made, the night and the day, the earth and the sky, the human form. This verse points to no gift. It speaks of Him.",
+            "bn": "হুওয়াল হাইয়ু লা ইলাহা ইল্লা হুওয়া: তিনি চিরঞ্জীব, তিনি ছাড়া কোনো ইলাহ নেই। আয়াতটিতে আরবি শব্দ চৌদ্দটি, আর কথা এগোয় তিনটি ধাপে। প্রথম ছয়টি শব্দ বলে তিনি কে। পরের চারটি আদেশ: তাই তাঁকে ডাকো, দ্বীনকে তাঁর জন্য খাঁটি করে। শেষ চারটি প্রশংসা: আলহামদু লিল্লাহি রাব্বিল আলামীন। ৪০:৬১ থেকে ৪০:৬৪ পর্যন্ত সূরা বলেছে তিনি কী কী বানিয়েছেন: রাত ও দিন, পৃথিবী ও আকাশ, মানুষের গড়ন। এ আয়াত কোনো দানের দিকে আঙুল তোলে না। কথা বলে সরাসরি তাঁকে নিয়ে।"
+          },
+          {
+            "en": "The ending is worth hearing beside its neighbours. Three verses in a row close on the Lord of the worlds. In 40:64 He is blessed, fa-tabaraka llahu. In 40:65 He is praised. In 40:66 the Prophet ﷺ is told to say that he has been commanded to submit to Him. That is an observation from the text, not a commentator's remark. It shows where our verse stands: after the gifts are counted, and before the Messenger ﷺ declares whose servant he is.",
+            "bn": "শেষটুকু আশপাশের আয়াতের সঙ্গে মিলিয়ে শোনার মতো। পরপর তিনটি আয়াত শেষ হয়েছে সারা জাহানের রবের কথায়। ৪০:৬৪ আয়াতে তিনি বরকতময়, ফাতাবারাকাল্লাহু। ৪০:৬৫ আয়াতে তাঁর প্রশংসা। ৪০:৬৬ আয়াতে নবী ﷺ-কে বলতে বলা হয়েছে, তাঁকে আদেশ দেওয়া হয়েছে সেই রবের কাছে আত্মসমর্পণ করতে। কথাটা আয়াতের ভাষা দেখে বলা, কোনো তাফসীরকারের মন্তব্য নয়। এতে আমাদের আয়াতের জায়গাটা চেনা যায়: দানের হিসাব শেষ হয়েছে, আর রাসূল ﷺ একটু পরেই ঘোষণা করবেন তিনি কার বান্দা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Life Nothing Cuts Short",
+          "bn": "যে জীবনের ছেদ নেই"
+        },
+        "p": [
+          {
+            "en": "Al-Hayy, the Living, comes first. At-Tabari explains: He does not die, and His life is lasting, while the life of everything besides Him is cut off and does not last. Ibn Kathir stretches the thought in both directions: living without beginning and without end, He always was and always will be, the First and the Last, the Outward and the Inward. Al-Qurtubi is brief: He who remains, who does not die. The Muyassar says: He whose life is complete and perfect.",
+            "bn": "সবার আগে এসেছে আল-হাইয়ু, চিরঞ্জীব নামটি। তাবারীর ব্যাখ্যা: তিনি মরেন না, তাঁর জীবন স্থায়ী। তিনি ছাড়া আর সব কিছুর জীবন একদিন কেটে যায়, টিকে থাকে না। ইবন কাসীর কথাটাকে দুই দিকেই ছড়িয়ে দেন। তাঁর জীবনের শুরু নেই, শেষও নেই। তিনি সব সময় ছিলেন, সব সময় থাকবেন, তিনিই প্রথম ও শেষ, প্রকাশ্য ও গোপন। কুরতুবীর কথা ছোট: যিনি থেকে যান, যাঁর মৃত্যু নেই। মুয়াসসার বলে: যাঁর জীবন পরিপূর্ণ, যাতে কোনো কমতি নেই।"
+          },
+          {
+            "en": "As-Sa'di says what comes with such a life. It is complete and perfect, he writes, and the attributes that belong to it come with it: hearing, sight, power, knowledge, speech and the other attributes of His perfection. Read that list as someone about to make du'a. A caller needs to be heard, seen and known, and needs to ask Him who is able to give. As-Sa'di does not draw that line himself; it is this article's reading. But the command to call on Him comes only a few words later.",
+            "bn": "এমন জীবনের সঙ্গে আর কী কী থাকে, সা'দী তা বলেন। তাঁর ভাষায় এ জীবন পূর্ণ ও নিখুঁত, আর এর সঙ্গে আসে তাঁর সেসব গুণ যা এ জীবনের দাবি: শোনা, দেখা, ক্ষমতা, জ্ঞান, কথা বলা এবং তাঁর পূর্ণতার আরও সব গুণ। এই তালিকাটা এমন একজনের চোখে পড়ে দেখুন, যে এখনই দোয়ায় হাত তুলবে। যে ডাকে, সে চায় কেউ তাকে শুনুক, দেখুক, তার অবস্থা জানুক। আর চায় এমন কারও কাছে চাইতে, যাঁর দেওয়ার ক্ষমতা আছে। সা'দী নিজে এই যোগসূত্র টানেননি, এটি এই প্রবন্ধের ভাবনা। তবে তাঁকে ডাকার আদেশ আসছে মাত্র কয়েকটি শব্দ পরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Attributes These Are",
+          "bn": "এসব গুণ যাঁর"
+        },
+        "p": [
+          {
+            "en": "La ilaha illa huwa: there is no god but He. At-Tabari unfolds the clause like this: there is none rightly worshipped, none whose worship is allowed and for whom divinity is fitting, except Allah, whose attributes are these attributes. So He who is to be worshipped is He who has just been described, whose life does not end. Ibn Kathir's gloss is that He has no peer and no equal; as-Sa'di's, that nothing is rightly worshipped except His noble Face.",
+            "bn": "লা ইলাহা ইল্লা হুওয়া: তিনি ছাড়া কোনো ইলাহ নেই। তাবারী বাক্যটি খুলে বলেন এভাবে: ইবাদতের প্রকৃত হকদার আর কেউ নেই, আর কারও ইবাদত জায়েয নয়, ইলাহ হওয়া আর কারও সাজে না, কেবল আল্লাহ ছাড়া, এসব গুণ যাঁর গুণ। তাহলে যাঁর ইবাদত করতে হবে, তিনি সেই সত্তাই যাঁর পরিচয় এইমাত্র দেওয়া হলো, যাঁর মৃত্যু নেই। ইবন কাসীরের ব্যাখ্যা: তাঁর কোনো তুলনা নেই, সমকক্ষও নেই। সা'দীর ব্যাখ্যা: তাঁর মহান চেহারা ছাড়া আর কিছুই ইবাদতের হকদার নয়।"
+          },
+          {
+            "en": "The Name also stands in 2:255, 3:2, 20:111 and 25:58, whose articles treat its sense at length, as the article on 40:62 does for the clause. One thing differs here, noticed by this article from the wording. In 2:255 and 3:2 the words there is no god but He come first, and the Name follows, paired with al-Qayyum. In this verse the Name comes first and alone. So the listener hears that He lives, then that there is no god but He, and only then is told to call.",
+            "bn": "নামটি আছে ২:২৫৫, ৩:২, ২০:১১১ ও ২৫:৫৮ আয়াতেও, আর সেসব আয়াতের প্রবন্ধে এর অর্থ নিয়ে বিস্তারিত কথা আছে। লা ইলাহা ইল্লা হুওয়া বাক্যটির কথা আছে ৪০:৬২ আয়াতের প্রবন্ধে। এখানে একটা জিনিস আলাদা, আয়াতের শব্দ মিলিয়ে এই প্রবন্ধ তা লক্ষ করেছে। ২:২৫৫ ও ৩:২ আয়াতে আগে আসে 'তিনি ছাড়া কোনো ইলাহ নেই', তারপর নামটি, সঙ্গে জোড়া হয়ে আল-কাইয়ুম। এ আয়াতে নামটি আসে আগে, একা। শ্রোতা তাই প্রথমে শোনে তিনি জীবিত, তারপর শোনে তিনি ছাড়া কোনো ইলাহ নেই। ডাকার আদেশ আসে তারও পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verb, Two Callings",
+          "bn": "এক শব্দে দুই ডাক"
+        },
+        "p": [
+          {
+            "en": "Fad'uhu: so call on Him. The article on 40:60 follows two readings of the call in that verse: worship Me, or ask of Me. On this verse as-Sa'di says outright that the command takes in both, the du'a of worship and the du'a of asking. The Muyassar words it in a similar way: so ask Him, and turn your worship to Him alone. At-Tabari leaves the verb as it is and names who is addressed: so call on Him, O people.",
+            "bn": "ফাদ'ঊহু: তাই তাঁকে ডাকো। ৪০:৬০ আয়াতের ডাকের দুটি ব্যাখ্যা আছে সেই আয়াতের প্রবন্ধে: আমার ইবাদত করো, অথবা আমার কাছে চাও। এ আয়াতে এসে সা'দী সোজাসুজি বলেন, আদেশটি দুটোকেই ধরে, ইবাদতের দোয়া আর চাওয়ার দোয়া। মুয়াসসারের ভাষাও কাছাকাছি: তাঁর কাছে চাও, আর তোমাদের ইবাদত শুধু তাঁরই জন্য করো। তাবারী ক্রিয়াটিকে যেমন আছে তেমনই রেখে দেন, শুধু বলে দেন কথাটা কাদের উদ্দেশে: তাই তাঁকে ডাকো, হে মানুষ।"
+          },
+          {
+            "en": "Ibn Kathir's gloss leans towards testimony: declaring Him one, and acknowledging that there is no god but He. The English abridgement of his commentary closes here with the dhikr 'Abdullah ibn az-Zubayr (RA) used to say after every prayer; the article on 40:62 has its words. The next thought is this article's own. Someone who raises his hands over a small need, a debt or a fever, has already shown whom he believes to be living, hearing and able to give. The need is personal, and the asking is still worship.",
+            "bn": "ইবন কাসীরের ব্যাখ্যা সাক্ষ্যের দিকে ঝোঁকে: তাঁর একত্ব মানা, একমাত্র তিনিই যে ইলাহ তা স্বীকার করা। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ এখানকার আলোচনা শেষ করে সেই জিকির দিয়ে, যা আবদুল্লাহ ইবনুয যুবাইর (রাঃ) প্রতি নামাজের পর বলতেন। কথাগুলো আছে ৪০:৬২ আয়াতের প্রবন্ধে। পরের ভাবনাটা এই প্রবন্ধের নিজের। একটু ঋণ বা জ্বরের মতো ছোট দরকারেও যে হাত তোলে, সে তখনই দেখিয়ে দেয় কাকে সে জীবিত বলে মানে, কে শোনেন আর কে দিতে পারেন। দরকারটা নিজের, তবু সেই চাওয়াও ইবাদত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sincere Without a Storm",
+          "bn": "ঝড় ছাড়াই খাঁটি ডাক"
+        },
+        "p": [
+          {
+            "en": "Mukhlisina lahu d-din: making the religion sincerely His. Din here is obedience, says at-Tabari; obedience and worship, says al-Qurtubi; your religion and your obedience, says the Muyassar. At-Tabari spells out what sincerity keeps out: associate nothing with Him in worship, neither idol nor image, and give Him no rival and no equal. As-Sa'di spells out what it aims at: in every act of worship, every du'a and every deed, seek the Face of Allah, for sincerity is what has been commanded. He quotes 98:5, which has its own article.",
+            "bn": "মুখলিসীনা লাহুদ দ্বীন: দ্বীনকে তাঁর জন্য খাঁটি করে। এখানে দ্বীন মানে কী? তাবারী বলেন আনুগত্য, কুরতুবী বলেন আনুগত্য ও ইবাদত, মুয়াসসার বলে তোমাদের দ্বীন ও আনুগত্য। ইখলাস কী কী বাইরে রাখে, তাবারী তা খুলে বলেন: তাঁর ইবাদতে কোনো কিছুকে শরিক কোরো না, না প্রতিমা, না মূর্তি। তাঁর কোনো প্রতিদ্বন্দ্বী বা সমকক্ষও বানিয়ো না। ইখলাসের লক্ষ্য কী, সেটা বলেন সা'দী: প্রতিটি ইবাদতে, প্রতিটি দোয়ায়, প্রতিটি আমলে আল্লাহর চেহারা চাও, কারণ আদেশ তো ইখলাসেরই। তিনি ৯৮:৫ আয়াত আনেন, যার আলাদা প্রবন্ধ আছে।"
+          },
+          {
+            "en": "The same three words stand in seven verses of the Qur'an, 98:5 among them. The comparison here is this article's own. In 7:29, 40:14 and here they belong to a command to call on Allah. In 10:22, 29:65 and 31:32 they describe people at sea who call on Him sincerely. Then they are saved, and 10:23 and 29:65 say that at once they do wrong or associate others with Him. Our verse has no storm in it. It comes after a calm list of gifts, and asks in safety for the sincerity that fear draws out of people.",
+            "bn": "ঠিক এই তিনটি শব্দ কুরআনের সাতটি আয়াতে আছে, ৯৮:৫ তার একটি। এখানকার তুলনাটা এই প্রবন্ধের নিজের। ৭:২৯, ৪০:১৪ আর এখানে এগুলো আল্লাহকে ডাকার আদেশের অংশ। ১০:২২, ২৯:৬৫ ও ৩১:৩২ আয়াতে এগুলো সমুদ্রের যাত্রীদের কথা, যারা খাঁটি মনে তাঁকে ডাকে। তারপর তারা বেঁচে যায়, আর ১০:২৩ ও ২৯:৬৫ জানায়, বেঁচে গিয়েই তারা অন্যায় করতে থাকে বা তাঁর সঙ্গে শরিক করে। আমাদের আয়াতে কোনো ঝড় নেই। এটি এসেছে শান্ত ভঙ্গিতে নিয়ামতের কথা বলার পর। ভয় মানুষের ভেতর থেকে যে ইখলাস বের করে আনে, এ আয়াত নিরাপদ সময়েই তা চায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Statement Holding an Order",
+          "bn": "খবরের ভেতরে আদেশ"
+        },
+        "p": [
+          {
+            "en": "Then come four words with nothing to join them to what went before: al-hamdu lillahi rabbi l-'alamin. In form they are a statement: praise belongs to Allah, Lord of the worlds. Al-Qurtubi and al-Baghawi both pass on the view of al-Farra' that the statement has a command left unspoken inside it. In al-Qurtubi's wording: call on Him and praise Him. Al-Baghawi's is almost the same. On this view the verse gives two orders, and the second is worded as a fact.",
+            "bn": "তারপর আসে চারটি শব্দ, আগের কথার সঙ্গে জোড়ার মতো কিছু ছাড়াই: আলহামদু লিল্লাহি রাব্বিল আলামীন। গড়নে এটি একটি খবর: প্রশংসা আল্লাহর, যিনি সারা জাহানের রব। কুরতুবী ও বাগাভী দুজনেই ফাররার মত আনেন: এই খবরের ভেতরে একটি আদেশ আছে, যা মুখে বলা হয়নি। কুরতুবীর বর্ণনায় কথাটা দাঁড়ায়: তাঁকে ডাকো এবং তাঁর প্রশংসা করো। বাগাভীর বর্ণনাও প্রায় একই। এ মতে আয়াতে আদেশ দুটি, আর দ্বিতীয়টি এসেছে খবরের চেহারায়।"
+          },
+          {
+            "en": "At-Tabari's own paraphrase keeps to the statement and opens with thanks: thanks belong to Allah. But he also reports a group of the people of knowledge who took the verse as an order from Allah to say these words. As a statement, it is true whether or not anyone says it. As an order, it asks the listener to join in. The other places where this sentence stands in the Qur'an are gathered in the article on 6:45.",
+            "bn": "তাবারীর নিজের ব্যাখ্যা খবরের অর্থেই থাকে, আর শুরু হয় শোকর দিয়ে: শোকর আল্লাহর। তবে তিনি একদল আলিমের কথাও জানান, যাঁরা আয়াতটিকে ধরেছেন এ কথাগুলো বলার জন্য আল্লাহর আদেশ হিসেবে। খবর হিসেবে কথাটা সত্য, কেউ মুখে বলুক বা না বলুক। আর আদেশ হিসেবে তা শ্রোতাকেও সেই প্রশংসায় শামিল হতে ডাকে। কুরআনের আর কোথায় কোথায় এ বাক্য আছে, তা একসঙ্গে পাওয়া যাবে ৬:৪৫ আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Owner and the Owned",
+          "bn": "মালিক আর মালিকানাধীন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says why the praise goes to Him. He is the Owner of every kind of creature, angels, jinn, humans and the rest. The thanks do not go to the gods and idols, which own nothing and have no power to harm or to help. Then he turns the point over. The idol is itself owned, and if someone were to do it harm, it could not push that harm away from itself. So He who is praised owns everything, and what was called on besides Him is among the things He owns.",
+            "bn": "প্রশংসা কেন তাঁর, তাবারী তার কারণ বলেন। ফেরেশতা, জিন, মানুষ আর বাকি সব, সৃষ্টির প্রতিটি জাতের মালিক তিনিই। এই শোকর সেসব উপাস্য ও মূর্তির নয়, যারা কোনো কিছুর মালিক নয়, ক্ষতি বা উপকার করার ক্ষমতাও যাদের নেই। তারপর তিনি কথাটা উল্টো দিক থেকে দেখান। মূর্তি নিজেই তো অন্যের মালিকানায়। কেউ তার ক্ষতি করতে এলে সে নিজেকেও বাঁচাতে পারে না। তাহলে যাঁর প্রশংসা, তিনি সব কিছুর মালিক। আর তাঁকে ছেড়ে যাকে ডাকা হতো, সে-ও তাঁরই মালিকানার একটা জিনিস।"
+          },
+          {
+            "en": "That was said of the idols of that time and of those who called on them. The verse describes what the text describes. It licenses nothing against any living person or community, and it is no permission to insult what a neighbour holds sacred. What it demands, it demands of whoever hears it: call on Him, and keep the call for Him.",
+            "bn": "কথাটা বলা হয়েছে সে সময়ের মূর্তি আর সেগুলোকে যারা ডাকত তাদের সম্পর্কে। আয়াত যা বর্ণনা করে, তা-ই বর্ণনা করে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই। প্রতিবেশী যা পবিত্র মনে করে, তাকে অপমান করার ছাড়পত্রও এটি নয়। এ আয়াতের দাবি শুধু তার কাছে, যে আয়াতটি শুনছে: তাঁকে ডাকো, আর সেই ডাক শুধু তাঁর জন্যই রাখো।"
+          },
+          {
+            "en": "As-Sa'di widens the praise itself. All praise and commendation, he writes, belong to Allah alone with no partner, in speech, as when creatures mention Him, and in deed, as when they worship Him. He gives the reasons: His perfection in His attributes and His acts, and the completeness of His blessings. So, as this article reads it, the end of the verse leans back on its beginning. He is praised for what He gives, and He is praised for what He is: the Living, named at the verse's start.",
+            "bn": "সা'দী প্রশংসার পরিধিটাই বড় করে দেন। তিনি লেখেন, সব প্রশংসা ও গুণগান একমাত্র আল্লাহর, তাঁর কোনো শরিক নেই। মুখের কথায়, যেমন সৃষ্টি তাঁর জিকির করে। আর কাজে, যেমন তারা তাঁর ইবাদত করে। কারণও তিনি বলে দেন: গুণে ও কাজে তিনি পূর্ণ, আর তাঁর নিয়ামতও পরিপূর্ণ। এই প্রবন্ধের পাঠে আয়াতের শেষ তাই ফিরে তাকায় শুরুর দিকে। তিনি যা দেন তার জন্য তাঁর প্রশংসা। আর তিনি যা, তার জন্যও তাঁর প্রশংসা: তিনিই সেই চিরঞ্জীব, যাঁর নাম দিয়ে আয়াতের শুরু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tahlil, Then Hamd at Once",
+          "bn": "তাহলীলের পরেই হামদ"
+        },
+        "p": [
+          {
+            "en": "A practice rests on this verse. At-Tabari records that a group of the people of knowledge used to tell whoever said la ilaha illa Allah to follow it with al-hamdu lillahi rabbi l-'alamin. Through Mujahid he brings the words of Ibn 'Abbas (RA): \"Whoever says la ilaha illa Allah, let him say right after it: al-hamdu lillahi rabbi l-'alamin\" (our translation). That, he said, is what Allah says here, and he quoted this verse. Al-Baghawi passes on the same report, and al-Qurtubi gives it in short.",
+            "bn": "এ আয়াতের উপর দাঁড়িয়ে আছে একটি আমল। তাবারী জানান, একদল আলিম লা ইলাহা ইল্লাল্লাহ যে বলত তাকে বলতেন, এর পরেই আলহামদু লিল্লাহি রাব্বিল আলামীন বলো। মুজাহিদের সূত্রে তিনি ইবন আব্বাস (রাঃ)-এর কথা আনেন: \"যে লা ইলাহা ইল্লাল্লাহ বলে, সে যেন এর ঠিক পরেই বলে: আলহামদু লিল্লাহি রাব্বিল আলামীন\" (আমাদের অনুবাদ)। তিনি বলেন, আল্লাহর এ বাণীতে সেই কথাই আছে, আর আয়াতটি উদ্ধৃত করেন। বাগাভীও একই বর্ণনা এনেছেন, কুরতুবী এনেছেন সংক্ষেপে।"
+          },
+          {
+            "en": "Sa'id ibn Jubayr held the same, and at-Tabari has it from him by three chains. In two he instructs others: when one of you says there is no god but Allah alone, let him say the praise after it. In the third he himself liked to follow the one with the other, and then he recited this verse. Ibn Kathir's version starts a step earlier, with the words of 40:14: when you recite call on Allah, making the religion sincerely His, say la ilaha illa Allah, then the praise. Then he recited our verse.",
+            "bn": "সাঈদ ইবন জুবাইরও একই কথা বলতেন। তাবারী তাঁর কাছ থেকে এটি এনেছেন তিনটি সনদে। দুটিতে তিনি অন্যদের শেখাচ্ছেন: তোমাদের কেউ যখন বলে একমাত্র আল্লাহ ছাড়া কোনো ইলাহ নেই, সে যেন এর পরে প্রশংসার বাক্যটি বলে। তৃতীয়টিতে তিনি নিজেই একটির পরে অন্যটি বলা পছন্দ করতেন, তারপর এ আয়াত তিলাওয়াত করতেন। ইবন কাসীরের বর্ণনা শুরু হয় এক ধাপ আগে, ৪০:১৪ আয়াতের কথা দিয়ে: যখন পড়বে আল্লাহকে ডাকো, দ্বীনকে তাঁর জন্য খাঁটি করে, তখন বলো লা ইলাহা ইল্লাল্লাহ, তারপর প্রশংসার বাক্য। এরপর তিনি আমাদের আয়াতটি পড়লেন।"
+          },
+          {
+            "en": "These are the words of a Companion and of a Successor. This article reports them as their reading of the verse, and calls them neither a duty nor a sunnah. A narration in Sahih Muslim may be set beside them, though it is general and not a comment on this verse. Muslim (2137) records from Samura ibn Jundub (RA) that the Prophet ﷺ counted la ilaha illa Allah and al-hamdu lillah among the four phrases dearest to Allah, with subhan Allah and Allahu akbar, and said there is no harm in whichever of them one begins with.",
+            "bn": "এগুলো একজন সাহাবি আর একজন তাবেয়ির কথা। এ প্রবন্ধ কথাগুলোকে আয়াতটি নিয়ে তাঁদের বুঝ হিসেবেই তুলে ধরছে, একে ফরজও বলছে না, সুন্নতও বলছে না। এর পাশে সহীহ মুসলিমের একটি বর্ণনা রাখা যায়, যদিও তা সাধারণ, এ আয়াতের ব্যাখ্যা নয়। মুসলিম (২১৩৭) সামুরা ইবন জুনদুব (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ আল্লাহর কাছে সবচেয়ে প্রিয় চারটি বাক্যের মধ্যে লা ইলাহা ইল্লাল্লাহ আর আলহামদু লিল্লাহকে গুনেছেন, সঙ্গে সুবহানাল্লাহ আর আল্লাহু আকবার। তিনি আরও বলেছেন, এগুলোর যেটি দিয়েই শুরু করা হোক, তাতে ক্ষতি নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praise Before the Answer",
+          "bn": "জবাবের আগেই প্রশংসা"
+        },
+        "p": [
+          {
+            "en": "One general narration, which no commentary read here attaches to this verse, sets praise beside asking. At-Tirmidhi (3477), who grades it hasan sahih, records from Fadalah ibn 'Ubayd (RA): \"The Prophet (ﷺ) heard a man supplicating in his Salat but he did not send Salat upon the Prophet (ﷺ), so the Prophet (ﷺ) said: ‘This one has rushed.’ Then he called him and said to him, or to someone other than him: ‘When one of you performs Salat, then let him begin by expressing gratitude to Allah and praising Him. Then, let him send Salat upon the Prophet (ﷺ), then let him supplicate after that, whatever he wishes.’\"",
+            "bn": "একটি সাধারণ বর্ণনা প্রশংসাকে চাওয়ার পাশে রাখে, যদিও এখানে দেখা কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি। তিরমিযী (৩৪৭৭) ফাদালা ইবন উবাইদ (রাঃ) থেকে এটি বর্ণনা করে হাসান সহীহ বলেছেন: \"নবী ﷺ একজনকে তার নামাজে দোয়া করতে শুনলেন, কিন্তু সে নবী ﷺ-এর উপর দরুদ পড়েনি। তখন নবী ﷺ বললেন: 'এ লোক তাড়াহুড়া করেছে।' তারপর তিনি তাকে ডাকলেন, আর তাকে অথবা অন্য কাউকে বললেন: 'তোমাদের কেউ যখন নামাজ পড়ে, সে যেন আল্লাহর হামদ ও প্রশংসা দিয়ে শুরু করে, তারপর নবী ﷺ-এর উপর দরুদ পড়ে, তারপর যা ইচ্ছা দোয়া করে।'\""
+          },
+          {
+            "en": "Much of our asking begins and ends with the need. This verse begins with who He is and ends with praise, and the call stands between them. Try it tonight with a single request. Remember who is being asked: the Living, who does not die. Keep the request for Him, not for the ears of whoever is near. Then say al-hamdu lillahi rabbi l-'alamin before the answer is known. The praise need not wait for it, because He is already the Lord of the worlds.",
+            "bn": "আমাদের অনেক চাওয়া দরকার দিয়ে শুরু হয়, দরকারেই শেষ হয়। এ আয়াত শুরু হয় তিনি কে তা দিয়ে, শেষ হয় প্রশংসায়, আর ডাকটা থাকে মাঝখানে। আজ রাতে একটা মাত্র চাওয়া নিয়েই এটা করে দেখুন। আগে মনে করুন কার কাছে চাইছেন: তিনি চিরঞ্জীব, তাঁর মৃত্যু নেই। চাওয়াটা শুধু তাঁর জন্যই রাখুন, পাশে কে শুনছে তার জন্য নয়। তারপর জবাব জানার আগেই বলুন আলহামদু লিল্লাহি রাব্বিল আলামীন। প্রশংসাকে জবাবের অপেক্ষায় বসে থাকতে হয় না, কারণ তিনি তো এখনই সারা জাহানের রব।"
+          }
+        ]
+      }
+    ]
+  },
   "40:67": {
     "sections": [
       {
