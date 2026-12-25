@@ -59293,6 +59293,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do what is in your hands for Allah's sake, then rest your hope on His mercy and not on what you did.",
     "lessonBn": "আপনার হাতে যা আছে তা আল্লাহর জন্য করে ফেলুন, তারপর আশাটা রাখুন তাঁর রহমতের উপর, নিজের আমলের উপর নয়।"
+  },
+  "2:245": {
+    "reflectionEn": "Who will lend to Allah? The One who owns everything asks for a loan from people who own nothing He did not give them. He does not need it. He calls my gift a loan so that I will know it is coming back, and coming back many times over. Then the verse answers the fear that closes my hand: it is Allah who holds provision back and lets it flow. Keeping my money cannot make me safe, and giving it cannot make me poor. And at the end I return to the very One I lent to. So what am I holding today that was lent to me first? And who near me is waiting for the thing I keep saying I cannot spare?",
+    "reflectionBn": "কে আছে, আল্লাহকে ঋণ দেবে? সবকিছুর মালিক ঋণ চাইছেন এমন মানুষের কাছে, যাদের হাতে তাঁর দেওয়া জিনিস ছাড়া আর কিছুই নেই। তাঁর কোনো প্রয়োজন নেই। আমার দানকে তিনি ঋণ বলেন, যাতে আমি বুঝি এটা ফেরত আসবে, আর আসবে বহু গুণ হয়ে। তারপর যে ভয়ে আমার মুঠো বন্ধ হয়ে যায়, আয়াত তারও জবাব দেয়: রিজিক আটকে রাখেন আল্লাহ, খুলেও দেন তিনিই। টাকা জমিয়ে রাখলেই আমি নিরাপদ হয়ে যাই না, দিয়ে দিলেও গরিব হয়ে যাই না। আর শেষে ফিরতে হবে তাঁরই কাছে, যাঁকে ঋণ দিয়েছিলাম। তাহলে আজ আমার হাতে এমন কী আছে, যা আগে আমাকেই ধার দেওয়া হয়েছিল? আর আমার কাছের কে সেই জিনিসটার অপেক্ষায় আছে, যা নিয়ে আমি বারবার বলি, এটা দেওয়া সম্ভব নয়?",
+    "pointsEn": [
+      "What could I give for Allah this week that would really feel like a piece cut from what I have?",
+      "When I hold back from giving, what exactly am I afraid will happen, and who do I think controls it?",
+      "Who around me is eager to do some good and lacks only the means that I have sitting unused?",
+      "Have I ever reminded someone, even with a look, of what I once gave them?",
+      "How do I repay what I owe people: late and grudgingly, or a little better than I took it?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে আল্লাহর জন্য এমন কী দিতে পারি, যা দিতে গিয়ে সত্যিই মনে হবে নিজের সম্পদ থেকে এক টুকরো কেটে দিলাম?",
+      "দিতে গিয়ে যখন হাত গুটিয়ে নিই, তখন ঠিক কী ঘটার ভয় পাই? আর সেটা কার হাতে বলে মনে করি?",
+      "আমার চারপাশে এমন কে আছে, যে ভালো কিছু করতে উদগ্রীব, শুধু সামর্থ্যটুকু নেই, অথচ সেই সামর্থ্য আমার কাছে অব্যবহৃত পড়ে আছে?",
+      "কাউকে একসময় যা দিয়েছি, তা কি কখনো তাকে মনে করিয়ে দিয়েছি, হোক শুধু চোখের চাহনিতে?",
+      "মানুষের পাওনা আমি কীভাবে শোধ করি: দেরি করে, বেজার মুখে, নাকি যা নিয়েছিলাম তার চেয়ে একটু ভালো করে?"
+    ],
+    "lessonEn": "Give something lawful today, gladly and for Allah, as a loan to the One who always repays, and remember that keeping it back will not widen your provision.",
+    "lessonBn": "আজ হালাল সম্পদ থেকে কিছু দিন, খুশি মনে, শুধু আল্লাহর জন্য। এ ঋণ তাঁকে দেওয়া, যিনি অবশ্যই ফিরিয়ে দেন। আর মনে রাখুন, আটকে রাখলে রিজিক বাড়ে না।"
   }
 };
 
