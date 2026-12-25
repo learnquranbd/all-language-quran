@@ -1608,7 +1608,7 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "No hadith is attached to this verse in the tafsir files fetched for it, and none is brought here. A word, too, on the people addressed. At-Tabari names them as the polytheists of the Arabs who rejected the Prophet's ﷺ counsel. The verse describes what it describes, a reply spoken to them in their moment. It is not a label to fasten on anyone living today, and it licenses nothing against any person or community. Its weight falls on the speaker's station, not on the listeners' fate.",
+            "en": "No hadith is attached to this verse in the tafsirs fetched for it, and none is brought here. A word, too, on the people addressed. At-Tabari names them as the polytheists of the Arabs who rejected the Prophet's ﷺ counsel. The verse describes what it describes, a reply spoken to them in their moment. It is not a label to fasten on anyone living today, and it licenses nothing against any person or community. Its weight falls on the speaker's station, not on the listeners' fate.",
             "bn": "এ আয়াতের জন্য যে তাফসীরগুলো আনা হয়েছে, তার কোনোটিতে আয়াতটির সঙ্গে যুক্ত কোনো হাদীস নেই, তাই এখানেও কোনো হাদীস আনা হয়নি। যাদের সম্বোধন করা হয়েছে, তাদের নিয়েও একটা কথা। তাবারী বলেন, তারা আরবের সেই মুশরিক, যারা নবী ﷺ-এর নসিহত ফিরিয়ে দিয়েছিল। আয়াত শুধু ততটুকুই বলে: সেই সময়ে তাদের উদ্দেশে দেওয়া একটি জবাব। আজকের কোনো জীবিত মানুষের গায়ে এটা লাগানোর তকমা নয়। কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না। এর ভার বক্তার মর্যাদার উপর, শ্রোতাদের পরিণতির উপর নয়।"
           },
           {

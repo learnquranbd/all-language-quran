@@ -688,7 +688,7 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "Several commentators relay reports that picture the lookout as crossings over Hell. In the files read for this verse none of them is attributed to the Prophet ﷺ; each belongs to the person it is told from, and their numbers differ. At-Tabari gives 'Amr ibn Qays, who says it reached him that Hell has three bridges: one with the trust on it, which says, Lord, this one was trustworthy, Lord, this one betrayed; one with kinship, which says, this one joined, this one cut; and one on which is the Lord.",
+            "en": "Several commentators relay reports that picture the lookout as crossings over Hell. In the commentaries read for this verse none of them is attributed to the Prophet ﷺ; each belongs to the person it is told from, and their numbers differ. At-Tabari gives 'Amr ibn Qays, who says it reached him that Hell has three bridges: one with the trust on it, which says, Lord, this one was trustworthy, Lord, this one betrayed; one with kinship, which says, this one joined, this one cut; and one on which is the Lord.",
             "bn": "কয়েকজন মুফাসসির এমন কিছু বর্ণনা আনেন, যেখানে এই ঘাঁটিকে দেখানো হয়েছে জাহান্নামের উপরের পারাপার হিসেবে। এ আয়াতের জন্য পড়া তাফসীরগুলোতে এর কোনোটিই নবী ﷺ-এর দিকে সম্পর্কিত নয়। প্রতিটি বর্ণনা যার কাছ থেকে এসেছে তারই কথা, আর সাঁকোর সংখ্যাও এক নয়। তাবারী আমর ইবন কায়সের কথা আনেন। তিনি বলেন, তাঁর কাছে খবর পৌঁছেছে যে জাহান্নামের উপর তিনটি সাঁকো। একটিতে আমানত, যা বলে: হে রব, এ লোক আমানতদার, হে রব, এ লোক খেয়ানতকারী। আরেকটিতে আত্মীয়তা, যা বলে: এ সম্পর্ক রেখেছে, এ ছিন্ন করেছে। আর একটির উপর রব।"
           },
           {

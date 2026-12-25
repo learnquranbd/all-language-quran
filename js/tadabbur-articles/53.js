@@ -356,8 +356,8 @@ Object.assign(TADABBUR_ARTICLES, {
             "bn": "প্রবল শক্তির অধিকারী সেই একজন কে? এখানে যেসব তাফসীর পড়া হয়েছে, প্রায় সবগুলোই একসুরে বলে: জিবরীল (আঃ)। তাবারী তা-ই বলেন, তারপর নিজের সনদে তাঁর আগের যুগের কয়েকজনের নাম আনেন যাঁরা একই কথা বলেছিলেন। কাতাদা বলেছেন, এর মানে জিবরীল। রাবী' বলেছেন, জিবরাঈল। বাগাভী এক শব্দেই নাম বলে দেন: জিবরীল। সা'দী তাঁকে বলেন সম্মানিত ফেরেশতাদের মধ্যে শ্রেষ্ঠ, তাঁদের মধ্যে সবচেয়ে শক্তিমান ও সবচেয়ে পূর্ণাঙ্গ। মুয়াসসারও ফেরেশতার নাম বলে জিবরীল, আর একই বাক্যে চলে যায় তিনি কীভাবে দেখা দিয়েছিলেন সেই কথায়।"
           },
           {
-            "en": "Ibn Kathir supports the name with another passage, 81:19 to 81:21, where the Qur'an is called the word of a noble messenger, possessed of power, secure in rank with the Owner of the Throne, obeyed there and trustworthy. The article on 53:7 already traced that parallel, so it is only cited here. Al-Qurtubi gives the agreement its exact size: Jibril, in the view of all the commentators, except al-Hasan, who said it is Allah, Mighty and Majestic. The text fetched for this verse breaks off just there, mid-sentence, so how al-Hasan's reading continues is not reported here.",
-            "bn": "নামটির সমর্থনে ইবন কাসীর আরেকটি জায়গার আয়াত আনেন, ৮১:১৯ থেকে ৮১:২১। সেখানে কুরআনকে বলা হয়েছে এক সম্মানিত বার্তাবাহকের বাণী, যিনি শক্তিধর, আরশের মালিকের কাছে মর্যাদায় প্রতিষ্ঠিত, সেখানে তাঁর আনুগত্য করা হয়, আর তিনি বিশ্বস্ত। ৫৩:৭-এর প্রবন্ধে এই মিলটি আগেই দেখানো হয়েছে, তাই এখানে শুধু উল্লেখ রইল। ঐকমত্য কতখানি, কুরতুবী তা মেপে বলেন: সব তাফসীরকারের মতে ইনি জিবরীল, কেবল হাসান ছাড়া। তিনি বলেছেন, ইনি মহিমান্বিত আল্লাহ। এই আয়াতের জন্য সংগৃহীত লেখাটি ঠিক সেখানেই, বাক্যের মাঝখানে থেমে গেছে। তাই হাসানের মত এরপর কোন দিকে গেছে, তা এখানে বলা হলো না।"
+            "en": "Ibn Kathir supports the name with another passage, 81:19 to 81:21, where the Qur'an is called the word of a noble messenger, possessed of power, secure in rank with the Owner of the Throne, obeyed there and trustworthy. The article on 53:7 already traced that parallel, so it is only cited here. Al-Qurtubi gives the agreement its exact size: Jibril, in the view of all the commentators, except al-Hasan, who said it is Allah, Mighty and Majestic.",
+            "bn": "নামটির সমর্থনে ইবন কাসীর আরেকটি জায়গার আয়াত আনেন, ৮১:১৯ থেকে ৮১:২১। সেখানে কুরআনকে বলা হয়েছে এক সম্মানিত বার্তাবাহকের বাণী, যিনি শক্তিধর, আরশের মালিকের কাছে মর্যাদায় প্রতিষ্ঠিত, সেখানে তাঁর আনুগত্য করা হয়, আর তিনি বিশ্বস্ত। ৫৩:৭-এর প্রবন্ধে এই মিলটি আগেই দেখানো হয়েছে, তাই এখানে শুধু উল্লেখ রইল। ঐকমত্য কতখানি, কুরতুবী তা মেপে বলেন: সব তাফসীরকারের মতে ইনি জিবরীল, কেবল হাসান ছাড়া। তিনি বলেছেন, ইনি মহিমান্বিত আল্লাহ।"
           }
         ]
       },
@@ -1611,8 +1611,8 @@ Object.assign(TADABBUR_ARTICLES, {
       },
       {
         "h": {
-          "en": "What the Files Do Not Hold",
-          "bn": "সংগ্রহে যা পাওয়া যায়নি"
+          "en": "What the Commentaries Do Not Hold",
+          "bn": "তাফসীরগুলোতে যা নেই"
         },
         "p": [
           {
@@ -4984,7 +4984,7 @@ Object.assign(TADABBUR_ARTICLES, {
             "bn": "ইবন কাসীর আর মুয়াসসার একই কথায় বলেন: তারা অবাক হয় মিন আন ইয়াকূনা সাহীহান, অর্থাৎ এটা সত্য হতে পারে ভেবে। ইবন কাসীরের ইংরেজি সংক্ষেপ এর অনুবাদ করেছে এভাবে: সত্য কিনা সন্দেহ করে বিস্মিত হওয়া। কুরতুবীর কথা আগেই এসেছে, তাঁর কাছে এ বিস্ময় অস্বীকারেরই এক রূপ। সা'দী একে বর্ণনা করেন এভাবে: তারা কুরআনকে ধরে নিয়েছিল মুখালিফ লিল আদাহ, স্বাভাবিক নিয়মের বিপরীত কিছু হিসেবে, যা মানুষের জানা বিষয় ও বাস্তবতাকে ভেঙে দেয়। কোনো বাণীকে এভাবে দেখা মানে তাকে অসম্ভবের খাতায় তুলে রাখা, যেখানে তা আর কখনো ওজন করে দেখতে হয় না।"
           },
           {
-            "en": "These are four emphases rather than four rival positions. A people can find a message strange because of who brought it, doubt that it can be true, deny it outright, and dismiss it as against all reason, all in the same hour. The fetched files do not set the readings against each other, and this article does not rank them. What they share is the turn the verse condemns: amazement used as a reason to stop listening, rather than as a reason to listen harder.",
+            "en": "These are four emphases rather than four rival positions. A people can find a message strange because of who brought it, doubt that it can be true, deny it outright, and dismiss it as against all reason, all in the same hour. The fetched commentaries do not set the readings against each other, and this article does not rank them. What they share is the turn the verse condemns: amazement used as a reason to stop listening, rather than as a reason to listen harder.",
             "bn": "এগুলো চারটি পরস্পরবিরোধী মত নয়, বরং চার দিকে দেওয়া জোর। একই মানুষ একই সময়ে কোনো বাণীকে অদ্ভুত ভাবতে পারে বাহকের কারণে, সত্য হতে পারে কিনা তা নিয়ে সন্দেহ করতে পারে, সরাসরি অস্বীকার করতে পারে, আবার যুক্তির বাইরে বলে উড়িয়েও দিতে পারে। সংগৃহীত তাফসীরগুলো এ ব্যাখ্যাগুলোকে মুখোমুখি দাঁড় করায় না, এ প্রবন্ধও কোনোটাকে এগিয়ে রাখে না। সবগুলোর মধ্যে মিল একটাই, আর আয়াতের তিরস্কার সেখানেই। বিস্ময়কে তারা বেশি মন দিয়ে শোনার কারণ বানায়নি, বানিয়েছে শোনা বন্ধ করার অজুহাত।"
           }
         ]

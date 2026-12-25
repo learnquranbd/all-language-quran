@@ -200,7 +200,7 @@ Object.assign(TADABBUR_ARTICLES, {
             "bn": "মুয়াসসারের কথা বাগাভীর কাছাকাছি: পাহাড়গুলো জমিনের বুক থেকে সরিয়ে নেওয়া হবে, আর সেগুলো হবে হাবাআন মুম্বাসসা, চারদিকে উড়ে যাওয়া ধুলা। তাবারী নিজের ব্যাখ্যার পর বলেন, তাফসীরবিদরাও এ রকমই বলেছেন, আর প্রমাণ হিসেবে একটি বর্ণনা আনেন। ইসরাঈল থেকে, আবূ ইয়াহইয়া থেকে, তাঁর সনদে মুজাহিদ ওয়া ইযাল জিবালু সুয়্যিরাত সম্পর্কে মাত্র একটি শব্দ বলেছেন: যাহাবাত, চলে গেল। সব ব্যাখ্যার মধ্যে এটিই সবচেয়ে ছোট, আর এতে কেবল পরিণতিটুকু থাকে। পাহাড় ছিল, এখন আর নেই।"
           },
           {
-            "en": "Read side by side, these say much the same thing with different weight. Ibn Kathir stresses the place left behind, al-Baghawi the uprooting, Mujahid the going, and at-Tabari and al-Muyassar what the mountains become. None of them argues with another, and none rules another out. The one place where the files offer two distinct ways of taking the verb is in al-Qurtubi: whether suyyirat means moved through space, or means a change in what the mountains are made of.",
+            "en": "Read side by side, these say much the same thing with different weight. Ibn Kathir stresses the place left behind, al-Baghawi the uprooting, Mujahid the going, and at-Tabari and al-Muyassar what the mountains become. None of them argues with another, and none rules another out. The one place where the commentaries offer two distinct ways of taking the verb is in al-Qurtubi: whether suyyirat means moved through space, or means a change in what the mountains are made of.",
             "bn": "পাশাপাশি পড়লে দেখা যায়, সবাই প্রায় একই কথা বলছেন, শুধু জোর পড়েছে ভিন্ন জায়গায়। ইবন কাসীরের জোর খালি পড়ে থাকা জায়গার উপর, বাগাভীর উপড়ে ফেলার উপর, মুজাহিদের চলে যাওয়ার উপর, আর তাবারী ও মুয়াসসারের জোর পাহাড়গুলো কী হয়ে যায় তার উপর। কেউ কারও সঙ্গে তর্ক করেন না, কেউ কাউকে বাতিলও করেন না। ক্রিয়াটি বোঝার দুটি আলাদা পথ এসব উৎসে পাওয়া যায় কেবল কুরতুবীর কাছে। সুয়্যিরাত মানে কি জায়গা বদলে চলে যাওয়া, নাকি পাহাড় যে উপাদানে গড়া, তারই বদলে যাওয়া?"
           }
         ]
@@ -236,7 +236,7 @@ Object.assign(TADABBUR_ARTICLES, {
             "bn": "৮১:৩ নিয়ে তাফসীরকারেরা যা বলেন, তার বড় অংশই কুরআন থেকে নেওয়া। সুয়্যিরাত ক্রিয়াটি আবার এসেছে ৭৮:২০ আয়াতে, আর সেখানে বাক্যটা পূর্ণ: ওয়া সুয়্যিরাতিল জিবালু ফাকানাত সারাবা, আর পাহাড়গুলোকে চালানো হবে, ফলে তা মরীচিকা হয়ে যাবে। আমাদের আয়াতের ব্যাখ্যায় তাবারী হুবহু সেই শব্দই ব্যবহার করেন, ফাকানাত সারাবান। তারপর যোগ করেন হাবাআন মুম্বাসসা, যা ৫৬:৬ আয়াতের শব্দ, যেখানে চূর্ণ পাহাড় ছড়ানো ধুলায় পরিণত হয়। তাঁর ব্যাখ্যা আসলে আরও দুটি আয়াতকে এ আয়াতের সঙ্গে জুড়ে দেওয়া।"
           },
           {
-            "en": "Ibn Kathir's phrase qa'an safsafa is the wording of 20:106, where the earth is left a level plain. Al-Qurtubi uses it too, and goes on with the next verse, 20:107: you will see in it no crookedness and no rise. There is also a small difference of wording between the glosses. Al-Baghawi and al-Qurtubi say haba' manthur; at-Tabari, as-Sa'di and al-Muyassar say haba' munbath, as 56:6 does. Both describe dust scattered apart, and nothing in the files makes the difference a point of dispute.",
+            "en": "Ibn Kathir's phrase qa'an safsafa is the wording of 20:106, where the earth is left a level plain. Al-Qurtubi uses it too, and goes on with the next verse, 20:107: you will see in it no crookedness and no rise. There is also a small difference of wording between the glosses. Al-Baghawi and al-Qurtubi say haba' manthur; at-Tabari, as-Sa'di and al-Muyassar say haba' munbath, as 56:6 does. Both describe dust scattered apart, and nothing in the commentaries makes the difference a point of dispute.",
             "bn": "ইবন কাসীরের কা'আন সাফসাফা কথাটি ২০:১০৬ আয়াতের শব্দ, যেখানে জমিনকে সমতল ময়দান করে রেখে দেওয়ার কথা আছে। কুরতুবীও কথাটি ব্যবহার করেন, আর তার পরের আয়াত ২০:১০৭-ও টেনে আনেন: তাতে তুমি কোনো বাঁক বা উঁচু-নিচু দেখবে না। ব্যাখ্যাগুলোর মধ্যে শব্দের ছোট একটা পার্থক্যও আছে। বাগাভী ও কুরতুবী বলেন হাবাআন মানসূরা। তাবারী, সা'দী ও মুয়াসসার বলেন হাবাআন মুম্বাসসা, ৫৬:৬ আয়াতের মতো। দুটোই ছড়িয়ে পড়া ধুলার বর্ণনা। উৎসগুলোর কোথাও এ পার্থক্যকে মতভেদ বানানো হয়নি।"
           }
         ]
@@ -259,12 +259,12 @@ Object.assign(TADABBUR_ARTICLES, {
       },
       {
         "h": {
-          "en": "What the Files Leave Unsaid",
+          "en": "What the Commentaries Leave Unsaid",
           "bn": "উৎসগুলো যা বলে না"
         },
         "p": [
           {
-            "en": "No commentator in these files attaches a sound hadith to 81:3 itself. Ibn Kathir opens the surah with a report relayed from Ahmad and at-Tirmidhi on reading this surah, and the article on 81:1 discusses it, so it is not repeated here. Al-Bukhari's report about the sun and the moon also belongs with 81:1. For the mountains in particular, the files give glosses and parallel verses, and no words of the Prophet ﷺ. That is an honest limit, and the article keeps to it.",
+            "en": "No commentator read here attaches a sound hadith to 81:3 itself. Ibn Kathir opens the surah with a report relayed from Ahmad and at-Tirmidhi on reading this surah, and the article on 81:1 discusses it, so it is not repeated here. Al-Bukhari's report about the sun and the moon also belongs with 81:1. For the mountains in particular, the commentaries give glosses and parallel verses, and no words of the Prophet ﷺ. That is an honest limit, and the article keeps to it.",
             "bn": "এসব উৎসে কোনো তাফসীরকার ৮১:৩ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেননি। ইবন কাসীর সূরার শুরুতে আহমাদ ও তিরমিযীর সূত্রে এ সূরা পাঠ সম্পর্কে একটি বর্ণনা আনেন। ৮১:১ আয়াতের প্রবন্ধে তার আলোচনা আছে, তাই এখানে আর তোলা হলো না। সূর্য ও চাঁদ নিয়ে বুখারীর বর্ণনাটিও ৮১:১ আয়াতের সঙ্গেই সম্পর্কিত। বিশেষ করে পাহাড় নিয়ে উৎসগুলো দেয় শুধু ব্যাখ্যা আর সমার্থক আয়াত, নবী ﷺ-এর কোনো বাণী নয়। এটা সৎভাবে মেনে নেওয়ার মতো সীমা, আর প্রবন্ধটি সেই সীমার ভেতরেই থাকছে।"
           },
           {
@@ -1004,8 +1004,8 @@ Object.assign(TADABBUR_ARTICLES, {
             "bn": "এ আয়াতে কুরতুবী আরও দুটি বর্ণনা আনেন। এখানে দুটিরই শুধু উল্লেখ করা হলো। প্রথমটি মারসাদ ইবন ওয়াদাআর, তাঁর নিজের কথা হিসেবেই এসেছে, নবী ﷺ পর্যন্ত পৌঁছানো নয়। কিয়ামতের দিন আমলনামাগুলো কীভাবে মালিকদের কাছে পৌঁছায়, তা এর বিষয়। কুরতুবী যেভাবে এনেছেন, তাতে বর্ণনাটি ৬৯:২২ থেকে ৬৯:২৪ এবং ৫৬:৪২ থেকে ৫৬:৪৪ আয়াতের কথা টেনে আনে। সনদ বা মান কোনোটিই তিনি দেন না। বিষয়টি গায়েবের, তাই এর খুঁটিনাটি এখানে বলা হলো না, আর এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই।"
           },
           {
-            "en": "The second is introduced with ruwiya, it is reported, and is raised to the Prophet ﷺ through Umm Salama (RA). Its topic is the people gathered on the Day and what will keep them occupied. Al-Qurtubi names no collection and gives no grading, and no collection entry for it was confirmed in preparing this article, so its wording is not given. None of the commentaries read for this verse attaches a sound hadith to it, and the article leaves that slot empty rather than fill it with a weaker report.",
-            "bn": "দ্বিতীয়টি শুরু হয় 'বর্ণিত আছে' কথাটি দিয়ে, আর উম্মে সালামা (রাঃ)-এর সূত্রে নবী ﷺ পর্যন্ত পৌঁছানো বলে উল্লেখ করা হয়েছে। এর বিষয় কিয়ামতের দিন সমবেত মানুষ, আর কোন ব্যাপার তাদের ব্যস্ত রাখবে। কুরতুবী কোনো হাদীসগ্রন্থের নাম বলেন না, মানও উল্লেখ করেন না। এ লেখা তৈরির সময় কোনো হাদীসগ্রন্থে বর্ণনাটি নিশ্চিত করা যায়নি, তাই এর ভাষা এখানে দেওয়া হলো না। এ আয়াতের জন্য পড়া কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। দুর্বলতর বর্ণনা দিয়ে সেই ফাঁক ভরানো হলো না।"
+            "en": "The second is introduced with ruwiya, it is reported, and is raised to the Prophet ﷺ through Umm Salama (RA). Its topic is the people gathered on the Day and what will keep them occupied. Al-Qurtubi names no collection and gives no grading, and no collection entry for it was confirmed in preparing this article, so its wording is not given. None of the commentaries read for this verse attaches a sound hadith to it, and the article says so rather than bring in a weaker report.",
+            "bn": "দ্বিতীয়টি শুরু হয় 'বর্ণিত আছে' কথাটি দিয়ে, আর উম্মে সালামা (রাঃ)-এর সূত্রে নবী ﷺ পর্যন্ত পৌঁছানো বলে উল্লেখ করা হয়েছে। এর বিষয় কিয়ামতের দিন সমবেত মানুষ, আর কোন ব্যাপার তাদের ব্যস্ত রাখবে। কুরতুবী কোনো হাদীসগ্রন্থের নাম বলেন না, মানও উল্লেখ করেন না। এ লেখা তৈরির সময় কোনো হাদীসগ্রন্থে বর্ণনাটি নিশ্চিত করা যায়নি, তাই এর ভাষা এখানে দেওয়া হলো না। এ আয়াতের জন্য পড়া কোনো তাফসীর এর সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। তাই এখানে কোনো দুর্বলতর বর্ণনাও আনা হলো না।"
           }
         ]
       },

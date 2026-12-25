@@ -1296,7 +1296,7 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "Al-Qurtubi is the only commentator consulted here who asks who is meant. He relays that Muqatil, without a chain, says it concerned four men of one clan, two of whom later accepted Islam. No other file read for this verse carries the report, so it stands here as Muqatil's statement, relayed by al-Qurtubi, and not as an established occasion of revelation. This article does not name the clan, and nothing in it is built on the report's details.",
+            "en": "Al-Qurtubi is the only commentator consulted here who asks who is meant. He relays that Muqatil, without a chain, says it concerned four men of one clan, two of whom later accepted Islam. No other commentary read for this verse carries the report, so it stands here as Muqatil's statement, relayed by al-Qurtubi, and not as an established occasion of revelation. This article does not name the clan, and nothing in it is built on the report's details.",
             "bn": "এখানে যত তাফসীর দেখা হয়েছে, তার মধ্যে কেবল কুরতুবীই প্রশ্ন তোলেন, আয়াতটি কাদের নিয়ে। তিনি জানান, মুকাতিল কোনো সনদ ছাড়াই বলেন, আয়াতটি একটি গোত্রের চারজন মানুষকে নিয়ে, যাদের দুজন পরে ইসলাম গ্রহণ করেছিল। এ আয়াতের জন্য পড়া অন্য কোনো তাফসীরে বর্ণনাটি নেই। তাই এটা এখানে মুকাতিলের বক্তব্য হিসেবেই থাকছে, কুরতুবীর মাধ্যমে পাওয়া, প্রতিষ্ঠিত শানে নুযূল হিসেবে নয়। এ লেখা গোত্রটির নাম নেয় না, আর এর কোনো কথা বর্ণনার খুঁটিনাটির উপর দাঁড়িয়ে নেই।"
           },
           {

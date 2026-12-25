@@ -860,7 +860,7 @@ Object.assign(TADABBUR_ARTICLES, {
             "bn": "একটি ব্যাখ্যা এতক্ষণ পাশে রাখা ছিল। ৯০:৮ আয়াতের প্রবন্ধে সেটি বিস্তারিত আছে। প্রথম যুগের কেউ কেউ নাজদাইন বলতে বুঝেছেন মায়ের দুটি স্তন, শিশুর দুধ পাওয়ার দুই পথ। তাবারী এ মত আনেন ইবন আব্বাস (রাঃ) ও দাহহাক থেকে, কুরতুবী আনেন ইকরিমা, সাঈদ ইবনুল মুসাইয়িব আর দাহহাক থেকে। বড় দলটি, অর্থাৎ ইবন মাসউদ (রাঃ), ইবন আব্বাস (রাঃ), মুজাহিদ ও অন্যরা, পড়েছেন ভালো আর মন্দের পথ। তাবারী ভালো-মন্দের ব্যাখ্যাকেই বেশি সঠিক ধরেছেন। কারণ ৭৬:২ ও ৭৬:৩ আয়াতে আল্লাহ যখন নিজের নিয়ামত গোনেন, পথ দেখানোকেও সেখানে গোনেন।"
           },
           {
-            "en": "Three details in the files add to that picture. At-Tabari says he knows of no saying on the verse other than these two, so the field as he surveyed it held only good and evil, or the breasts. Among those for good and evil he also gives Ibn Zayd, whose gloss names the road of good and evil and who recited 76:3 with it. And the sources do not agree on every name: at-Tabari's reports have ar-Rabi' ibn Khuthaym say they are not the two breasts, while Ibn Kathir lists him among those reported to say they are.",
+            "en": "Three details in the commentaries add to that picture. At-Tabari says he knows of no saying on the verse other than these two, so the field as he surveyed it held only good and evil, or the breasts. Among those for good and evil he also gives Ibn Zayd, whose gloss names the road of good and evil and who recited 76:3 with it. And the sources do not agree on every name: at-Tabari's reports have ar-Rabi' ibn Khuthaym say they are not the two breasts, while Ibn Kathir lists him among those reported to say they are.",
             "bn": "সংগৃহীত তাফসীরে আরও তিনটি খুঁটিনাটি আছে। তাবারী বলেন, এ আয়াত নিয়ে এই দুই মতের বাইরে আর কোনো কথা তাঁর জানা নেই। অর্থাৎ তাঁর সামনে ক্ষেত্রটিতে ছিল কেবল দুটি মত: ভালো-মন্দ, অথবা স্তন। ভালো-মন্দের পক্ষে তিনি ইবন যায়দকেও আনেন। তাঁর ব্যাখ্যায় এসেছে ভালো ও মন্দের পথের কথা, আর সঙ্গে তিনি পড়েছেন ৭৬:৩ আয়াত। আবার সব নামের বেলায় সূত্রগুলো একমত নয়। তাবারীর বর্ণনায় রবী' ইবন খুসাইম বলেন, এ দুটি স্তন নয়। অথচ ইবন কাসীর তাঁকে রাখেন তাঁদের দলে, যাঁদের থেকে স্তনের ব্যাখ্যা বর্ণিত।"
           },
           {
@@ -1712,7 +1712,7 @@ Object.assign(TADABBUR_ARTICLES, {
             "bn": "দ্বিতীয়টি ইয়াহইয়া ইবন সাল্লামের: কারণ তারা মাশাইমু আলা আনফুসিহিম, নিজেদের জন্যই অশুভ। তাঁর শব্দ মাশাইম গড়া হয়েছে মাশআমাহ শব্দের অক্ষরগুলো দিয়েই। তাই এ ব্যাখ্যা নামটিকে পড়ে অশুভের অর্থে, হাত বা পাশের অর্থে নয়। আর যে অশুভের কথা তিনি বলেন, তা পড়ে তাদের নিজেদের উপরেই। তাঁর কথায়, নিজেরা যা বেছে নিয়েছে, তার ক্ষতি এসে পড়ে বেছে নেওয়া মানুষগুলোর উপরই। চারটি ব্যাখ্যার মধ্যে কেবল এটিই নামটিকে পড়ে মানুষগুলোর নিজেদের বর্ণনা হিসেবে।"
           },
           {
-            "en": "The third is from Ibn Zayd: because they were taken from the left side of Adam (AS). The fourth is from Maymun: because their station is on the left. Al-Qurtubi relays each in a single line, with no chain and no further detail, and he does not rank them or reject any of them. The article adds nothing to the third explanation beyond the words he gives, since the file for this verse carries nothing more. The four stand as he left them: a hand, an omen, an origin and a place.",
+            "en": "The third is from Ibn Zayd: because they were taken from the left side of Adam (AS). The fourth is from Maymun: because their station is on the left. Al-Qurtubi relays each in a single line, with no chain and no further detail, and he does not rank them or reject any of them. The article adds nothing to the third explanation beyond the words he gives, since the commentary for this verse carries nothing more. The four stand as he left them: a hand, an omen, an origin and a place.",
             "bn": "তৃতীয়টি ইবন যায়দের: কারণ তাদের নেওয়া হয়েছিল আদম (আঃ)-এর বাম পাশ থেকে। চতুর্থটি মাইমূনের: কারণ তাদের অবস্থান বাম দিকে। কুরতুবী প্রতিটি কথা আনেন এক লাইনে, কোনো সনদ বা বাড়তি বিবরণ ছাড়া। তিনি এগুলোর মধ্যে কোনো ক্রম ঠিক করেন না, কোনোটিকে বাতিলও করেন না। তৃতীয় ব্যাখ্যার বেলায় তাঁর দেওয়া কথার বাইরে এ প্রবন্ধ কিছু যোগ করে না, কারণ এ আয়াতের জন্য সংগ্রহ করা লেখায় এর বেশি কিছু নেই। চারটি ব্যাখ্যা থাকে যেমন তিনি রেখে গেছেন: একটি হাত, একটি অশুভ, একটি উৎস আর একটি অবস্থান।"
           }
         ]
@@ -1767,7 +1767,7 @@ Object.assign(TADABBUR_ARTICLES, {
       },
       {
         "h": {
-          "en": "What the Files Leave Out",
+          "en": "What the Commentaries Leave Out",
           "bn": "যা উৎসে মেলে না"
         },
         "p": [

@@ -800,7 +800,7 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "Al-Qurtubi reports a cause of revelation, introduced with it is said, so with no chain and no firm attribution. The unbelievers, on this report, said: if what the Muslims follow were true, Allah would have protected them from calamities in this world. The verse, on this account, answers that argument. Of the files fetched for this verse, only al-Qurtubi carries the report, and he gives it as one view among others, so it is best read as a possible setting rather than settled history.",
+            "en": "Al-Qurtubi reports a cause of revelation, introduced with it is said, so with no chain and no firm attribution. The unbelievers, on this report, said: if what the Muslims follow were true, Allah would have protected them from calamities in this world. The verse, on this account, answers that argument. Of the commentaries fetched for this verse, only al-Qurtubi carries the report, and he gives it as one view among others, so it is best read as a possible setting rather than settled history.",
             "bn": "কুরতুবী আয়াত নাযিলের একটি কারণ উল্লেখ করেন, তবে 'বলা হয়' দিয়ে শুরু করে। তাই এর কোনো সনদ নেই, কারও নামে দৃঢ়ভাবে বলাও নেই। এই বর্ণনা অনুযায়ী অবিশ্বাসীরা বলেছিল: মুসলমানরা যে পথে আছে তা সত্য হলে আল্লাহ তাদের দুনিয়ার বিপদ থেকে রক্ষা করতেন। আয়াতটি তখন সেই যুক্তির জবাব। এই আয়াতের জন্য যত তাফসীর আনা হয়েছে, তার মধ্যে কেবল কুরতুবীই বর্ণনাটি এনেছেন, তাও কয়েকটি মতের একটি হিসেবে। তাই একে নিশ্চিত ইতিহাস না ধরে সম্ভাব্য প্রেক্ষাপট হিসেবে পড়াই ভালো।"
           },
           {
