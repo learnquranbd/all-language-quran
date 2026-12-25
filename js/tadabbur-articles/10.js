@@ -8344,8 +8344,8 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "No commentary consulted for this verse attaches a saying of the Prophet ﷺ to it. What at-Tabari and al-Qurtubi bring is the statement of a Companion, Ibn Abbas (RA), about what the Prophet ﷺ wanted and what Allah then told him. That is valuable, and it is not a narration from the Prophet ﷺ himself. The honest thing is to say so and leave the slot empty rather than borrow from a neighbouring verse.",
-            "bn": "এ আয়াতের জন্য দেখা কোনো তাফসীরই এর সঙ্গে নবী ﷺ-এর কোনো বাণী জুড়ে দেয় না। তাবারী আর কুরতুবী যা আনেন, তা একজন সাহাবী, ইবনে আব্বাস (রাঃ)-এর কথা: নবী ﷺ কী চাইতেন আর আল্লাহ তাঁকে কী জানালেন। কথাটা মূল্যবান, তবু তা নবী ﷺ-এর নিজের মুখের বর্ণনা নয়। সততার দাবি হল এ কথা খোলাখুলি বলে দেওয়া আর জায়গাটা খালি রাখা, পাশের আয়াত থেকে কিছু ধার করে না আনা।"
+            "en": "No commentary consulted for this verse attaches a saying of the Prophet ﷺ to it. What at-Tabari and al-Qurtubi bring is the statement of a Companion, Ibn Abbas (RA), about what the Prophet ﷺ wanted and what Allah then told him. That is valuable, and it is not a narration from the Prophet ﷺ himself. It is best to say so openly, and to bring here no narration that the commentators did not tie to this verse.",
+            "bn": "এ আয়াতের জন্য দেখা কোনো তাফসীরই এর সঙ্গে নবী ﷺ-এর কোনো বাণী জুড়ে দেয় না। তাবারী আর কুরতুবী যা আনেন, তা একজন সাহাবী, ইবনে আব্বাস (রাঃ)-এর কথা: নবী ﷺ কী চাইতেন আর আল্লাহ তাঁকে কী জানালেন। কথাটা মূল্যবান, তবু তা নবী ﷺ-এর নিজের মুখের বর্ণনা নয়। ভালো হয় কথাটা খোলাখুলি বলে দেওয়া, আর তাফসীরকারেরা এ আয়াতের সঙ্গে জোড়েননি এমন কোনো বর্ণনা এখানে না আনা।"
           },
           {
             "en": "There is a narration in this territory and it belongs elsewhere. Al-Qurtubi's note that the people here was said to mean Abu Talib points to the deathbed account recorded in Sahih al-Bukhari 4772, at the end of which al-Bukhari reports that 28:56 was then revealed about him. That verse has its own entry in this module and the account is told there. Here it is enough that the account exists, sits on another verse, and says the same thing about who guides.",
