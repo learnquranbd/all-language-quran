@@ -63353,6 +63353,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Call a lie about an innocent person a lie, add nothing of your own to it, and if you are the one wronged, trust Allah to bring good out of it.",
     "lessonBn": "নির্দোষ মানুষের নামে বলা মিথ্যাকে মিথ্যাই বলুন, তাতে নিজের কিছু জুড়বেন না। আর অন্যায়টা আপনার উপর হলে ভরসা রাখুন, আল্লাহ তা থেকে ভালো বের করে আনবেন।"
+  },
+  "29:46": {
+    "reflectionEn": "An argument about faith can go wrong in two ways: the words turn ugly, or the heart is only after a win. This verse closes both doors. Do not argue with the People of the Book, it says, except in the best way. Then it supplies the words to begin with: we believe in what was sent down to us and to you, our God and your God is one, and we submit to Him. It sets apart those among them who did wrong. That belongs to its own setting, and gives me no leave to be harsh with a neighbour today. It asks me: do I know the subject, do I speak fairly, and do I accept what is true when the other side says it?",
+    "reflectionBn": "ঈমান নিয়ে তর্ক দুভাবে নষ্ট হয়। কথাটা কুৎসিত হয়ে যায়, অথবা মন পড়ে থাকে শুধু জেতার দিকে। এ আয়াত দুটি দরজাই বন্ধ করে দেয়। বলে, উত্তম পন্থা ছাড়া কিতাবধারীদের সঙ্গে তর্ক কোরো না। তারপর শুরু করার কথাটাও শিখিয়ে দেয়: যা আমাদের প্রতি আর তোমাদের প্রতি নাযিল হয়েছে, আমরা তাতে ঈমান এনেছি; আমাদের ইলাহ ও তোমাদের ইলাহ একই; আমরা তাঁরই কাছে সমর্পিত। তাদের মধ্যে যারা জুলুম করেছিল, আয়াত তাদের আলাদা রাখে। সে কথা আয়াতের নিজের প্রেক্ষাপটের। আজ কোনো প্রতিবেশীর সঙ্গে রূঢ় হওয়ার অনুমতি আমি তা থেকে পাই না। এর প্রশ্ন আমাকেই: বিষয়টা কি আমি জানি? ইনসাফের সঙ্গে কথা বলছি তো? আর অন্য পক্ষ সত্য কিছু বললে কি তা মেনে নিই?",
+    "pointsEn": [
+      "Before my last argument about religion, did I know the subject, or did I only want to win?",
+      "When someone is rude to me about my faith, what would a good answer sound like?",
+      "Have I ever turned away a true point because of who made it?",
+      "What do I share with the person I disagree with, and do I ever begin from there?",
+      "When I hear a claim I cannot check, can I leave it unjudged, or do I rush to affirm or deny it?"
+    ],
+    "pointsBn": [
+      "শেষবার ধর্ম নিয়ে তর্কে নামার আগে বিষয়টা কি আমার জানা ছিল, নাকি শুধু জিততে চেয়েছিলাম?",
+      "আমার ঈমান নিয়ে কেউ রূঢ় কথা বললে একটা ভালো জবাব কেমন শোনাবে?",
+      "কে বলছে তা দেখে আমি কি কখনো সত্য কথা ফিরিয়ে দিয়েছি?",
+      "যার সঙ্গে আমার মতের অমিল, তার সঙ্গে আমার মিল কোথায়? কখনো কি সেখান থেকে কথা শুরু করি?",
+      "যাচাই করতে পারি না এমন কথা শুনলে আমি কি রায় না দিয়ে থাকতে পারি, নাকি তাড়াহুড়ো করে হ্যাঁ বা না বলে দিই?"
+    ],
+    "lessonEn": "Argue only with knowledge and in the best way, begin from what you share, accept what is true from anyone, and leave unjudged what you cannot check.",
+    "lessonBn": "তর্ক করুন শুধু জেনে আর উত্তম পন্থায়। শুরু করুন মিলের জায়গা থেকে, সত্য যার মুখেই আসুক মেনে নিন, আর যা যাচাই করতে পারেন না তা নিয়ে রায় দেবেন না।"
   }
 };
 

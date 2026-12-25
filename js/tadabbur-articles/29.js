@@ -3147,6 +3147,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "29:46": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Prayer, Speech",
+          "bn": "নামাযের পর কথার আদব"
+        },
+        "p": [
+          {
+            "en": "The previous verse told the Prophet ﷺ to recite the Book and establish the prayer (29:45). Now the subject is how the believers speak with others: wa la tujadilu ahla l-kitab, do not argue with the People of the Book, except in the way that is best. At-Tabari says the address is to those who believe in Allah and His Messenger, and that the People of the Book here are the Jews and the Christians. Al-Baghawi glosses the verb simply: do not quarrel with them.",
+            "bn": "আগের আয়াতে নবী ﷺ-কে বলা হয়েছিল কিতাব পড়তে আর নামায কায়েম করতে (২৯:৪৫)। এবার কথা অন্যদের সঙ্গে মুমিনদের কথা বলার ধরন নিয়ে: ওয়ালা তুজাদিলূ আহলাল কিতাব, উত্তম পন্থা ছাড়া আহলে কিতাবের সঙ্গে তর্ক কোরো না। তাবারী বলেন, ডাকটা তাদের প্রতি, যারা আল্লাহ ও তাঁর রাসূলের উপর ঈমান এনেছে। আর এখানে আহলে কিতাব হলো ইহুদি ও খ্রিস্টানরা। বাগাভী ক্রিয়াটির সোজা মানে করেন: তাদের সঙ্গে ঝগড়া কোরো না।"
+          },
+          {
+            "en": "Why name them in particular? Ma'arif al-Qur'an notes that the same courtesy is asked for in Surah an-Nahl (16:125) with regard to the pagans. The People of the Book are singled out here because the two sides have a great deal in common, as the rest of the verse shows. Of its 25 Arabic words, 12 carry the prohibition and its exceptions, and 13 form a sentence the believers are given to say.",
+            "bn": "আলাদা করে তাদের নাম এল কেন? মাআরিফুল কুরআন বলে, একই সৌজন্যের কথা সূরা নাহলে (১৬:১২৫) এসেছে মুশরিকদের বেলায়। এখানে আহলে কিতাবের কথা বিশেষভাবে বলার কারণ, দুই পক্ষের মধ্যে মিল অনেক। আয়াতের বাকি অংশ তা দেখিয়ে দেয়। আয়াতের ২৫টি আরবি শব্দের ১২টিতে আছে নিষেধ আর তার ব্যতিক্রম। বাকি ১৩টি মিলে একটি বাক্য, যা মুমিনদের শেখানো হলো বলার জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If They Speak Ill, Speak Well",
+          "bn": "মন্দ কথার জবাবে ভালো কথা"
+        },
+        "p": [
+          {
+            "en": "What makes a way the best? At-Tabari answers: beautiful speech, which he explains as calling to Allah by His signs and drawing attention to His proofs. Al-Baghawi puts the Qur'an before the same two. Al-Qurtubi, setting out Mujahid's view, gives its spirit: in hope that they will respond to faith, and not by way of harshness and roughness.",
+            "bn": "কোন পন্থা সবচেয়ে উত্তম? তাবারীর উত্তর, সুন্দর কথা। তার মানে আল্লাহর আয়াত দিয়ে তাঁর দিকে ডাকা আর তাঁর প্রমাণগুলোর দিকে দৃষ্টি ফেরানো। বাগাভী এ দুটির আগে রাখেন কুরআনকে। মুজাহিদের মত বোঝাতে গিয়ে কুরতুবী ভেতরের মেজাজটা তুলে ধরেন: আশা থাকবে তারা ঈমানের ডাকে সাড়া দেবে, কর্কশ বা রুক্ষ হওয়া চলবে না।"
+          },
+          {
+            "en": "Mujahid himself, in at-Tabari, puts it in a few words: if they say something bad, say something good. Ma'arif al-Qur'an turns that into practice: politeness for impudence, mildness for rage, dignified speech for uproar. Ibn Kathir relays a reason, that this manner works better on whoever wants insight into the religion, and beside it stands the command to Musa (AS) and Harun (AS) to speak gently to Fir'awn (20:44).",
+            "bn": "তাবারীর বর্ণনায় মুজাহিদ নিজে কথাটা বলেছেন খুব অল্পে: তারা মন্দ কিছু বললে তোমরা ভালো কিছু বলো। মাআরিফুল কুরআন একে কাজে নামিয়ে দেখায়। বেয়াদবির জবাব ভদ্রতায়, রাগের জবাব নম্রতায়, হইচইয়ের জবাব মার্জিত কথায়। ইবন কাসীর একটি কারণ বর্ণনা করেন: যে দ্বীন বুঝতে চায়, তার উপর এই ভঙ্গি বেশি কাজ করে। পাশে আসে মূসা (আঃ) ও হারূন (আঃ)-এর প্রতি আদেশ, ফিরআউনকে যেন নরম কথা বলেন (২০:৪৪)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Arguing to Guide, Not Win",
+          "bn": "জেতার জন্য নয়, পথ দেখাতে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di hears a wider prohibition here. What Allah forbids, he says, is arguing with the People of the Book when the person arguing has no insight, or no sound rule to go by. So the first condition falls on the speaker, not the listener. Then comes the manner: good character, kindness, soft words, making the truth attractive, and showing falsehood for what it is.",
+            "bn": "সা'দীর চোখে আয়াতের নিষেধ আরও চওড়া। তিনি বলেন, আল্লাহ নিষেধ করছেন এমন তর্ক, যেখানে তর্ককারীর নিজেরই বিষয়টার জ্ঞান নেই, অথবা যার পেছনে কোনো গ্রহণযোগ্য নিয়ম নেই। প্রথম শর্তটা তাই শ্রোতার উপর নয়, বক্তার উপর। এরপর আসে ধরন: সুন্দর আচরণ, দয়া, নরম কথা, সত্যকে সুন্দর করে তুলে ধরা আর বাতিলের আসল চেহারা দেখিয়ে দেওয়া।"
+          },
+          {
+            "en": "Then the aim. The purpose, as-Sa'di writes, must not be mere arguing, overpowering the other and the love of being above; it must be to make the truth clear and to guide people. His comment on 16:125 draws the same line, and the reflection there follows it further. Here it becomes a question to put to oneself before the first sentence, not after the last.",
+            "bn": "তারপর উদ্দেশ্য। সা'দী লেখেন, শুধু তর্কের জন্য তর্ক, অন্যকে হারানো আর উপরে থাকার লোভ যেন লক্ষ্য না হয়। লক্ষ্য হবে সত্যকে পরিষ্কার করা আর মানুষকে পথ দেখানো। ১৬:১২৫ আয়াতের ব্যাখ্যাতেও তিনি একই দাগ টানেন, সেখানকার আলোচনায় কথাটা আরও খোলা আছে। এখানে প্রশ্নটা নিজেকে করতে হয় প্রথম বাক্য বলার আগে, শেষ বাক্যের পরে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Wrongdoers Are Excepted",
+          "bn": "ব্যতিক্রম কোন জালিমেরা"
+        },
+        "p": [
+          {
+            "en": "Illa lladhina zalamu minhum: except those of them who did wrong. Who are they? The commentators differ, and at-Tabari, in giving his own preference, draws an important limit. The wrong meant here, he says, is not the wrong people do to themselves in matters of belief; it is wrong done to the believers. Al-Baghawi says the same, and so does al-Qurtubi when he explains Mujahid's view: those who wronged you. Read this way, the exception is about harm done, not about belonging to another faith.",
+            "bn": "ইল্লাল্লাযীনা যালামূ মিনহুম: তবে তাদের মধ্যে যারা জুলুম করেছে তারা বাদে। তারা কারা? মুফাসসিরদের মত এক নয়। নিজের পছন্দের মত জানাতে গিয়ে তাবারী একটি জরুরি সীমা টেনে দেন। তিনি বলেন, বিশ্বাসের ব্যাপারে মানুষ নিজের উপর যে জুলুম করে, এখানে তা উদ্দেশ্য নয়। উদ্দেশ্য মুমিনদের উপর করা জুলুম। বাগাভীও একই কথা বলেন, আর মুজাহিদের মত বোঝাতে গিয়ে কুরতুবীও: যারা তোমাদের উপর জুলুম করেছে। এভাবে পড়লে ব্যতিক্রমটা কারও উপর করা অন্যায় নিয়ে, অন্য ধর্মের মানুষ হওয়া নিয়ে নয়।"
+          },
+          {
+            "en": "Ibn Zayd divides the verse differently. Those to be argued with only in the best way are the believers from among them, since they may know something in the Book of Allah that you do not; the exception is those who stayed on their religion. Al-Qurtubi relays this reading too, with 'Abdullah ibn Salam (RA) and those who believed with him as the example. At-Tabari rejects it. A believer among them, he reasons, may not be argued with at all unless he brings something untrue, so the first clause cannot be about him.",
+            "bn": "ইবন যায়দ আয়াতকে ভাগ করেন অন্যভাবে। তাঁর মতে, উত্তম পন্থা ছাড়া যাদের সঙ্গে তর্ক নিষেধ, তারা আহলে কিতাবের সেই মানুষ, যারা ঈমান এনেছিল। আল্লাহর কিতাবের কোনো বিষয় হয়তো তাদের জানা, যা আপনার জানা নেই। আর ব্যতিক্রম হলো যারা নিজেদের ধর্মে রয়ে গেছে। কুরতুবীও এ মত আনেন, আর উদাহরণ দেন আবদুল্লাহ ইবন সালাম (রাঃ) ও তাঁর সঙ্গে যারা ঈমান এনেছিলেন তাঁদের। তাবারী এ মত মানেন না। তাঁর যুক্তি, তাদের কোনো মুমিনের সঙ্গে তর্ক করাই চলে না, যদি না সে অসত্য কিছু আনে। তাই প্রথম অংশ তাদের নিয়ে হতে পারে না।"
+          },
+          {
+            "en": "Two more readings look at words and motives. In a report at-Tabari carries, Mujahid points to things some of them had said about Allah, or to their hurting Muhammad ﷺ, and he keeps the words we believe for those who did not say such things. As-Sa'di looks at intent: someone whose aim and state show no wish for the truth, who argues only to stir up trouble and win. Arguing with such a person has no benefit, he says, because its purpose is lost. None of these readings is chosen here.",
+            "bn": "আরও দুটি পাঠ তাকায় মুখের কথা আর মনের দিকে। তাবারীর আনা এক বর্ণনায় মুজাহিদ দেখান আল্লাহ সম্পর্কে তাদের কারও কারও বলা কিছু কথা, অথবা মুহাম্মাদ ﷺ-কে কষ্ট দেওয়ার দিকে। 'আমরা ঈমান এনেছি' কথাটা তিনি রাখেন তাদের জন্য, যারা এমন কথা বলেনি। সা'দী দেখেন নিয়ত: যার উদ্দেশ্য আর অবস্থা থেকে বোঝা যায় সে সত্য চায় না, তর্ক করে শুধু গোলমাল পাকাতে আর জিততে। তিনি বলেন, তার সঙ্গে তর্কে লাভ নেই, কারণ তর্কের আসল উদ্দেশ্যই সেখানে হারিয়ে গেছে। এখানে কোনো পাঠকে বেছে নেওয়া হলো না।"
+          },
+          {
+            "en": "Some commentators, at-Tabari and al-Baghawi among them, take the excepted to be those who had set up war against the believers, and the commentators differ over whether the verse was later abrogated, as Qatada held, or still stands, as Mujahid and at-Tabari held. This article goes no further into that. Ma'arif al-Qur'an stays with speech: if dignified words are met with stubborn injustice, a reply in kind is justified, yet courtesy for rudeness and fairness for unfairness are still preferable. It points to 16:126, where patience is called better for those who are patient.",
+            "bn": "কয়েকজন মুফাসসির, যেমন তাবারী ও বাগাভী, ব্যতিক্রম বলতে বোঝেন তাদের, যারা মুমিনদের বিরুদ্ধে যুদ্ধ বাধিয়েছিল; আর আয়াতটি পরে রহিত হয়েছে, যেমন কাতাদা বলেন, নাকি বহাল আছে, যেমন মুজাহিদ ও তাবারী বলেন, তা নিয়ে মুফাসসিরদের মতভেদ আছে। এ লেখা সে আলোচনায় আর এগোয় না। মাআরিফুল কুরআন থাকে মুখের কথার সীমায়। মার্জিত কথার জবাবে কেউ জেদ আর অন্যায় দেখালে সমান জবাব দেওয়া বৈধ, তবু রুক্ষতার বদলে ভদ্রতা আর অবিচারের বদলে ইনসাফই বেশি ভালো। মাআরিফ এখানে আনে ১৬:১২৬, যেখানে সবরকে সবরকারীদের জন্য উত্তম বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When You Cannot Tell",
+          "bn": "সত্য-মিথ্যা যখন অজানা"
+        },
+        "p": [
+          {
+            "en": "Wa qulu amanna: and say, we believe in what was sent down to us and sent down to you. At-Tabari ties this to a real situation. When the People of the Book tell you something from their Books that may be true or false, and you do not know which, say this. Ibn Kathir explains: we do not rush to call it a lie, since it may be true, nor to call it true, since it may be false. The belief is general, on condition that the thing was sent down, not altered or misinterpreted.",
+            "bn": "ওয়া কূলূ আমান্না: আর বলো, আমরা ঈমান এনেছি যা আমাদের প্রতি নাযিল হয়েছে আর যা তোমাদের প্রতি নাযিল হয়েছে তার উপর। তাবারী কথাটাকে বসান বাস্তব এক পরিস্থিতিতে। আহলে কিতাব তাদের কিতাব থেকে এমন কিছু শোনাল, যা সত্যও হতে পারে, মিথ্যাও হতে পারে, আর কোনটা তা আপনার জানা নেই। তখন এ কথা বলবেন। ইবন কাসীর খুলে বলেন: মিথ্যা বলতে তাড়াহুড়ো করি না, কারণ তা সত্য হতে পারে। সত্য বলতেও তাড়াহুড়ো করি না, কারণ তা বাতিল হতে পারে। এ ঈমান সামগ্রিক, আর তার শর্ত হলো কথাটা নাযিল করা হতে হবে, বদলে দেওয়া বা ভুল ব্যাখ্যা করা নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an says the same of the Torah and the Gospel: faith in them as they were revealed to Musa (AS) and 'Isa (AS), in their original form, and not in what was altered. So the sentence is neither a blanket approval nor a blanket refusal. It affirms with certainty that Allah sent down Books, and leaves a particular report, which the hearer cannot check, where it is.",
+            "bn": "তাওরাত ও ইনজীল নিয়ে মাআরিফুল কুরআনের কথাও তা-ই। ঈমান সেই কিতাবের উপর, যা মূসা (আঃ) ও ঈসা (আঃ)-এর উপর আসল রূপে নাযিল হয়েছিল; যে অংশ বদলে গেছে তার উপর নয়। তাই বাক্যটা ঢালাও অনুমোদন নয়, ঢালাও অস্বীকারও নয়। আল্লাহ যে কিতাব নাযিল করেছেন, তা এটি নিশ্চিতভাবে মেনে নেয়। আর যে বিশেষ কথা শ্রোতা যাচাই করতে পারে না, তাকে তার জায়গাতেই রেখে দেয়।"
+          },
+          {
+            "en": "At-Tabari, al-Qurtubi, al-Baghawi and Ibn Kathir all bring a hadith here, from Abu Hurayra (RA), which al-Bukhari has in his Sahih (4485 and 7362). Its gist: the People of the Book used to read the Torah in Hebrew and explain it in Arabic to the Muslims, and the Prophet ﷺ taught the Muslims neither to affirm nor to deny what they heard, but to state their belief in what was sent down. The wording is in the reflections on 6:156 and 37:123.",
+            "bn": "তাবারী, কুরতুবী, বাগাভী ও ইবন কাসীর সবাই এখানে একটি হাদীস আনেন আবু হুরাইরা (রাঃ) থেকে। বুখারীর সহীহ গ্রন্থে তা আছে (৪৪৮৫ ও ৭৩৬২)। সারকথা হলো, আহলে কিতাব তাওরাত পড়ত হিব্রুতে, আর মুসলমানদের তা বোঝাত আরবিতে। নবী ﷺ মুসলমানদের শেখালেন, শোনা কথাকে সত্যও না বলতে, মিথ্যাও না বলতে, বরং যা নাযিল হয়েছে তার উপর নিজেদের ঈমানের কথা জানাতে। পুরো ভাষ্য আছে ৬:১৫৬ ও ৩৭:১২৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truth From an Opponent's Mouth",
+          "bn": "প্রতিপক্ষের মুখেও সত্য থাকলে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the sentence as the ground on which the whole debate stands. Let your argument with them be built on faith in what was sent down to you and to them, in your Messenger and theirs, and on God being one. It must not become an attack on any of the divine Books or any of the messengers. That, he says, is what the ignorant person does when debating an opponent: he attacks everything the other has, the true along with the false.",
+            "bn": "সা'দীর কাছে এই বাক্যই পুরো আলোচনার ভিত। তাঁর কথায়, আহলে কিতাবের সঙ্গে তোমাদের আলোচনা দাঁড়াবে তোমাদের ও তাদের প্রতি যা নাযিল হয়েছে তার উপর ঈমানে, তোমাদের রাসূল ও তাদের রাসূলের উপর ঈমানে, আর ইলাহ যে একজনই সে কথায়। আলোচনা যেন আসমানি কোনো কিতাব বা কোনো রাসূলের উপর আঘাতে না গড়ায়। তিনি বলেন, প্রতিপক্ষের সঙ্গে তর্কে নেমে মূর্খ লোক ঠিক এটাই করে: অন্যের কাছে সত্য-মিথ্যা যা আছে, সবকিছুর উপর আঘাত হানে।"
+          },
+          {
+            "en": "As-Sa'di calls this zulm, wrongdoing, and a departure from the manners of debate. The duty is to reject what is false in the opponent's case and accept what is true in it, and not to turn truth away because of who said it, even if the speaker does not believe. The verse uses the same root, zalamu, for those it excepts; as-Sa'di, addressing believers, uses it for whoever debates unfairly. Setting the two side by side is this article's own observation, and it keeps the warning pointed inward.",
+            "bn": "সা'দী একে বলেন জুলুম, আর আলোচনার আদব থেকে সরে যাওয়া। কর্তব্য হলো প্রতিপক্ষের কথায় যা বাতিল তা ফিরিয়ে দেওয়া, আর যা সত্য তা গ্রহণ করা। কে বলল তা দেখে সত্যকে ফেরানো চলবে না, বক্তা ঈমানদার না হলেও না। আয়াত যাদের ব্যতিক্রম ধরে, তাদের জন্য এসেছে যালামূ, একই ধাতুর শব্দ। আর মুমিনদের উদ্দেশে কথা বলতে গিয়ে সা'দী শব্দটা বসান তার জন্য, যে অন্যায়ভাবে তর্ক করে। দুটিকে পাশাপাশি রাখা এ লেখার নিজের পর্যবেক্ষণ। তাতে সাবধানবাণীর মুখ নিজের দিকেই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ending on Our Own Obedience",
+          "bn": "শেষ কথা নিজেদের আনুগত্য"
+        },
+        "p": [
+          {
+            "en": "Wa ilahuna wa ilahukum wahid, wa nahnu lahu muslimun: our God and your God is one, and to Him we submit. At-Tabari: the One we worship and the One you worship is one, and we are humble before Him, obedient to His commands and prohibitions. The Muyassar adds that He has no partner in His divinity, His lordship, or His names and attributes. As-Sa'di: yielding and surrendering to His command. So courtesy does not mean silence about belief. Oneness is stated openly, together with what is shared.",
+            "bn": "ওয়া ইলাহুনা ওয়া ইলাহুকুম ওয়াহিদ, ওয়া নাহনু লাহূ মুসলিমূন: আমাদের ইলাহ আর তোমাদের ইলাহ একই, আর আমরা তাঁরই কাছে সমর্পিত। তাবারী বলেন, আমাদের মাবুদ আর তোমাদের মাবুদ একজনই, আর তাঁর আদেশ ও নিষেধ মেনে আমরা তাঁর সামনে বিনত। মুয়াসসার যোগ করে, তাঁর উলুহিয়াতে, রুবুবিয়াতে, নাম ও গুণে কোনো শরিক নেই। সা'দী বলেন, তাঁর আদেশের সামনে অনুগত ও সমর্পিত। সৌজন্যের মানে তাই নিজের বিশ্বাস নিয়ে চুপ থাকা নয়। মিলের কথার সঙ্গে তাওহীদের কথাও এখানে খোলাখুলি বলা।"
+          },
+          {
+            "en": "Notice where the sentence ends: not with a verdict on the listener, but with us and how we stand before Him. As-Sa'di adds that affirming all the Books and all the messengers is a distinguishing mark of Islam, and Ma'arif al-Qur'an hears in the words an assurance to the other side that they have no reason for hostility. The next verse, 29:47, speaks of people given the Book who believe, and the reflection there takes up the shared root of the two revelations.",
+            "bn": "বাক্যটা কোথায় গিয়ে থামে, খেয়াল করুন। শ্রোতার উপর কোনো রায় দিয়ে নয়। শেষ অংশে আছি আমরা, আর তাঁর সামনে আমাদের অবস্থান। সা'দী বলেন, সব কিতাব আর সব রাসূলকে সত্য বলে মানা ইসলামের বিশেষ বৈশিষ্ট্যগুলোর একটি। মাআরিফুল কুরআন কথাগুলোতে শোনে অন্য পক্ষের জন্য আশ্বাস: আমাদের সঙ্গে শত্রুতার কোনো কারণ তোমাদের নেই। পরের আয়াত ২৯:৪৭ বলে কিতাব পাওয়া সেই মানুষদের কথা, যারা ঈমান আনে। দুই ওহীর একই উৎসের কথা সেখানকার আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Exception, Not a Permit",
+          "bn": "ব্যতিক্রম কোনো ছাড়পত্র নয়"
+        },
+        "p": [
+          {
+            "en": "This must be said plainly. The verse describes what it describes, and licenses nothing against any living person or community, Jewish, Christian or any other. Its exception concerns people who did wrong in a particular setting. It gives no reader the right to decide that a neighbour is among them, to insult anyone's faith, or to treat a whole people as the exception. The rule of the verse is the best way. The exception is narrow, and at-Tabari himself refuses to read it as everyone who did not believe.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত যা বর্ণনা করে, শুধু সেটুকুই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে, ইহুদি হোক, খ্রিস্টান হোক বা অন্য কেউ, এ আয়াত কোনো কিছুর অনুমতি দেয় না। ব্যতিক্রমটা এক বিশেষ পরিস্থিতিতে যারা জুলুম করেছিল তাদের নিয়ে। পাশের কাউকে সেই দলে ফেলার অধিকার পাঠকের নেই। কারও ধর্মকে অপমান করার বা গোটা এক জনগোষ্ঠীকে ব্যতিক্রম ধরে নেওয়ার অধিকারও নেই। আয়াতের নিয়ম হলো উত্তম পন্থা। ব্যতিক্রমটা সীমিত, আর যারা ঈমান আনেনি তাদের সবাইকে এর ভেতরে ধরতে তাবারী নিজেই রাজি নন।"
+          },
+          {
+            "en": "What is left for us is mostly work on ourselves. Do I know this subject, or only feel strongly about it? When the other person says something true, can I say yes? When I hear a claim I cannot check, can I leave it unjudged? The verse begins by restraining the tongue and ends by giving it something to say, and that sentence is first of all about our own faith and our own submission.",
+            "bn": "আমাদের ভাগে যা থাকে, তার বেশির ভাগই নিজেকে নিয়ে কাজ। বিষয়টা কি আমি জানি, নাকি শুধু জোরালো আবেগ আছে? অন্যজন সত্য কিছু বললে আমি কি মেনে নিতে পারি? যাচাই করা যায় না এমন কথা শুনলে কি রায় না দিয়ে থাকতে পারি? আয়াত শুরু হয় জিভের লাগাম টেনে, শেষ হয় বলার মতো একটি কথা শিখিয়ে দিয়ে। সে কথা সবার আগে আমাদের নিজেদের ঈমান আর নিজেদের সমর্পণ নিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "29:47": {
     "sections": [
       {
