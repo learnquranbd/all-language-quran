@@ -59573,6 +59573,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give your inmost trust with care, to people whose goodwill you have seen; treat everyone else fairly and without suspicion; and guard every secret placed with you.",
     "lessonBn": "মনের ভেতরের আস্থা দিন বুঝেশুনে, যার শুভকামনা নিজে দেখেছেন তাকে। বাকি সবার সঙ্গে সন্দেহ ছাড়া ন্যায্য ব্যবহার করুন। আর আপনার কাছে রাখা প্রতিটি গোপন কথা আগলে রাখুন।"
+  },
+  "3:28": {
+    "reflectionEn": "Two verses ago I was taught to say that honour and abasement are in Allah's hand. This verse asks whether my heart believed it. Those who first heard it lived among powerful people, some of them openly hostile, and a frightened person looks for someone strong to stand behind. So it asks where my loyalty goes when loyalty costs me something. It makes room for the one who is truly in danger. It does not hand me an enemy to look for: 60:8 keeps kindness and fairness open towards all who live in peace with us. Then it turns me around. The One I should be most careful about is the One I am going back to.",
+    "reflectionBn": "দুই আয়াত আগে আমাকে বলতে শেখানো হয়েছে, সম্মান আর অপমান আল্লাহর হাতে। এ আয়াত জিজ্ঞেস করে, আমার অন্তর কি কথাটা বিশ্বাস করেছিল? প্রথম যাঁরা এ আয়াত শুনেছিলেন, তাঁদের চারপাশে ছিল ক্ষমতাবান মানুষ, কেউ কেউ প্রকাশ্য শত্রু। আর ভয় পেলে মানুষ পেছনে দাঁড়ানোর জন্য শক্তিশালী কাউকে খোঁজে। তাই প্রশ্নটা হলো, আনুগত্যের যখন দাম দিতে হয়, তখন আমার আনুগত্য কোন দিকে যায়? যে সত্যিই বিপদে আছে, তার জন্য আয়াতটি জায়গা রেখেছে। আমাকে কোনো শত্রু খুঁজে বের করতে বলেনি। যারা আমাদের সঙ্গে শান্তিতে থাকে, তাদের সবার প্রতি সদয় ও ন্যায্য আচরণের পথ ৬০:৮ আয়াত খোলা রেখেছে। শেষে আয়াতটি আমাকে নিজের দিকে ফিরিয়ে দেয়। যাঁর ব্যাপারে আমার সবচেয়ে সাবধান থাকা উচিত, আমি ফিরে যাচ্ছি তাঁরই কাছে।",
+    "pointsEn": [
+      "When I am afraid of losing something, whose backing do I look for first, and what am I ready to give up for it?",
+      "Have I ever passed on someone's secret or weak point to stay in favour with a stronger person?",
+      "Do I treat people of other faiths around me with the kindness and fairness that 60:8 leaves open, or have I let a verse like this make me cold?",
+      "What have I been calling necessity that is really only comfort or advantage?",
+      "If what I hide in my heart were laid open today, which loyalty would surprise the people who know me?"
+    ],
+    "pointsBn": [
+      "কিছু হারানোর ভয় হলে আমি সবার আগে কার সমর্থন খুঁজি? তার জন্য কী কী ছেড়ে দিতে রাজি থাকি?",
+      "ক্ষমতাবান কারও সুনজরে থাকতে গিয়ে কখনো কি কারও গোপন কথা বা দুর্বলতা ফাঁস করেছি?",
+      "আশপাশের অন্য ধর্মের মানুষদের সঙ্গে কি আমি ৬০:৮ আয়াতের খোলা রাখা সদয় ও ন্যায্য আচরণ করি, নাকি এমন কোনো আয়াতকে অজুহাত করে শীতল হয়ে গেছি?",
+      "কোন জিনিসটাকে আমি ঠেকায় পড়া বলে আসছি, যা আসলে শুধু আরাম বা সুবিধা?",
+      "অন্তরে যা লুকিয়ে রাখি, আজ তা প্রকাশ হয়ে গেলে আমার কোন আনুগত্যটা দেখে চেনা মানুষেরা অবাক হতো?"
+    ],
+    "lessonEn": "Keep your deepest loyalty for Allah and the believers, be kind and fair to everyone who lives in peace with you, and remember to whom you are returning.",
+    "lessonBn": "অন্তরের গভীর আনুগত্য রাখুন আল্লাহ ও মুমিনদের জন্য, শান্তিতে থাকা সবার সঙ্গে সদয় ও ন্যায্য থাকুন, আর মনে রাখুন কার কাছে ফিরে যাচ্ছেন।"
   }
 };
 

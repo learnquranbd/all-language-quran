@@ -1967,6 +1967,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Dominion to Loyalty",
+          "bn": "রাজত্বের কথার পর আনুগত্য"
+        },
+        "p": [
+          {
+            "en": "Two verses earlier the believers are given words to say: Allah is the Owner of sovereignty, He honours whom He wills and humbles whom He wills, and good is in His hand (3:26). Then comes 3:28: la yattakhidhi al-mu'minuna al-kafirina awliya'a min duni al-mu'minin, let the believers not take the disbelievers as awliya' in place of the believers. The commentaries read for this article do not draw the link themselves, but the order can be seen on the page. First, whose hand holds honour; then, whose backing a person seeks.",
+            "bn": "দুই আয়াত আগে মুমিনদের মুখে কিছু কথা তুলে দেওয়া হয়েছে: রাজত্বের মালিক আল্লাহ, তিনি যাকে চান সম্মান দেন, যাকে চান অপদস্থ করেন, কল্যাণ তাঁরই হাতে (৩:২৬)। তারপর আসে ৩:২৮ আয়াত: লা ইয়াত্তাখিযিল মু'মিনূনাল কাফিরীনা আওলিয়াআ মিন দূনিল মু'মিনীন, মুমিনরা যেন মুমিনদের বাদ দিয়ে কাফিরদের আওলিয়া না বানায়। এ লেখার জন্য পড়া তাফসীরগুলো নিজেরা এই যোগসূত্র টানেনি, তবে আয়াতের ক্রমটা চোখের সামনেই আছে। আগে জানা গেল সম্মান কার হাতে, তারপর প্রশ্ন এল মানুষ কার ভরসায় দাঁড়াতে চায়।"
+          },
+          {
+            "en": "At-Tabari begins with the form of the sentence. It is a prohibition from Allah to the believers, he says, and he goes on to paraphrase it as direct speech: do not take them, O believers. The verse makes that turn itself, halfway through. It starts by speaking about the believers, and from the exception onwards it speaks to them: unless you guard yourselves, and Allah warns you.",
+            "bn": "তাবারী শুরু করেন বাক্যের গড়ন দিয়ে। তাঁর কথায় এটি মুমিনদের প্রতি আল্লাহর নিষেধ। এরপর তিনি কথাটা সরাসরি সম্বোধনে বুঝিয়ে দেন: হে মুমিনরা, তোমরা তাদের এভাবে গ্রহণ কোরো না। আয়াত নিজেও মাঝপথে এই মোড় নেয়। শুরুতে মুমিনদের সম্পর্কে বলা হচ্ছিল, ব্যতিক্রমের জায়গা থেকে কথাটা সোজা তাদেরই বলা হয়: তবে তোমরা যদি আত্মরক্ষা করো, আর আল্লাহ তোমাদের সাবধান করছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Helpers Against Their Own Side",
+          "bn": "নিজের লোকের বিপক্ষে সাহায্যকারী"
+        },
+        "p": [
+          {
+            "en": "What are awliya' here? At-Tabari answers with three nouns: a'wan, ansar and zuhur, that is, helpers, supporters and backers. He spells out the forbidden thing in the same breath: allying with them on their religion, supporting them against the Muslims in place of the believers, and showing them the Muslims' weak points. As-Suddi, whose report he carries, says much the same in two short clauses. Al-Baghawi explains 'whoever does that' as alliance by passing news to them and exposing where the Muslims are vulnerable. All three picture a side taken.",
+            "bn": "আওলিয়া বলতে এখানে কী বোঝায়? তাবারী তিনটি শব্দে উত্তর দেন: আ'ওয়ান, আনসার ও যুহূর, মানে সহায়, সাহায্যকারী আর পৃষ্ঠপোষক। নিষেধটা কিসের, তা-ও তিনি সঙ্গে সঙ্গেই খুলে বলেন: তাদের ধর্মের উপর তাদের সঙ্গে জোট বাঁধা, মুমিনদের ছেড়ে মুসলিমদের বিরুদ্ধে তাদের মদদ দেওয়া, আর মুসলিমদের দুর্বল জায়গাগুলো তাদের দেখিয়ে দেওয়া। তাবারীর আনা বর্ণনায় সুদ্দীও ছোট দুই বাক্যে প্রায় একই কথা বলেন। বাগাভী 'যে এমন করবে' কথাটির ব্যাখ্যা দেন: তাদের কাছে খবর পৌঁছে দিয়ে আর মুসলিমদের দুর্বলতা ফাঁস করে জোট বাঁধা। তিনজনের বর্ণনাতেই ছবিটা এক পক্ষে যোগ দেওয়ার।"
+          },
+          {
+            "en": "Others put the weight on affection. Ibn Kathir describes believers giving them secret affection in place of the believers, and the Muyassar says: with love and support, in place of the believers. Ibn 'Abbas, in at-Tabari's report, says Allah forbade showing them cordiality or taking them as a walijah, close confidants, in place of the believers. As-Sa'di names love, support and seeking their help in the Muslims' affairs, and draws the circle wider than the others, to close company as well. Most of them repeat the verse's own limit: in place of the believers.",
+            "bn": "অন্যরা জোর দেন ভালোবাসার দিকটায়। ইবন কাসীর বলেন সেই মুমিনদের কথা, যারা মুমিনদের বাদ দিয়ে গোপনে তাদের প্রতি ভালোবাসা পৌঁছে দেয়। মুয়াসসার বলে: মুমিনদের বাদ দিয়ে ভালোবাসা ও সাহায্য দেওয়া। তাবারীর বর্ণনায় ইবন আব্বাস বলেন, মুমিনদের ছেড়ে তাদের সঙ্গে অন্তরঙ্গতা দেখাতে বা তাদের ওয়ালীজা, মানে ভেতরের লোক, বানাতে আল্লাহ নিষেধ করেছেন। সা'দী ভালোবাসা, সাহায্য আর মুসলিমদের কাজে তাদের সহায়তা চাওয়ার কথা বলেন। বৃত্তটা তিনি অন্যদের চেয়ে বড় করেন, ঘনিষ্ঠ মেলামেশাকেও তার ভেতরে আনেন। তাঁদের বেশির ভাগই আয়াতের নিজের সীমাটি আবার মনে করিয়ে দেন: মুমিনদের বাদ দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Settings, None Graded",
+          "bn": "পাঁচ প্রেক্ষাপট, মান কোনোটির বলা নেই"
+        },
+        "p": [
+          {
+            "en": "The commentaries give several accounts of when the verse came down, and they do not agree. At-Tabari and al-Baghawi carry one from Ibn 'Abbas: some of the Ansar, the believers of Madinah, had grown close to a few named men among the Jews of that time who meant to turn them from their religion, and would not listen when other Ansar warned them. Al-Baghawi also has Muqatil, who names Hatib ibn Abi Balta'ah (RA) and others who showed affection to the disbelievers of Makkah, and al-Kalbi, who names the hypocrites around 'Abdullah ibn Ubayy.",
+            "bn": "আয়াতটি কখন নাযিল হলো, তাফসীরগুলোতে তার কয়েকটি বর্ণনা আছে, আর সেগুলো একে অন্যের সঙ্গে মেলে না। তাবারী ও বাগাভী ইবন আব্বাস থেকে একটি আনেন। মদীনার মুমিন আনসারদের কয়েকজন সে সময়ের নাম-জানা কয়েকজন ইহুদির ঘনিষ্ঠ হয়ে পড়েছিলেন। সেই লোকদের ইচ্ছা ছিল এঁদের দ্বীন থেকে সরিয়ে দেওয়া। অন্য আনসাররা সাবধান করলেও এঁরা শোনেননি। বাগাভী মুকাতিলের কথাও আনেন। তিনি হাতিব ইবন আবি বালতাআ (রাঃ) ও আরও কয়েকজনের নাম করেন, যাঁরা মক্কার কাফিরদের প্রতি ভালোবাসা দেখিয়েছিলেন। আর কালবী বলেন আবদুল্লাহ ইবন উবাই ও তার সঙ্গী মুনাফিকদের কথা।"
+          },
+          {
+            "en": "Al-Qurtubi adds two more: 'Ubadah ibn as-Samit (RA) and his allies at the time of al-Ahzab, from ad-Dahhak from Ibn 'Abbas, and, as an unnamed view, 'Ammar ibn Yasir (RA). None of these is graded in the texts read here, so none is preferred, and no sound hadith of the Prophet ﷺ is attached to the verse in them. Hatib's story is told at 60:1 and 8:27 and 'Ammar's at 16:106, while 5:51 has a different report about 'Ubadah. What most of the accounts share is a young community with open enemies, where old friendships and alliances ran across the lines.",
+            "bn": "কুরতুবী আরও দুটি যোগ করেন। একটি দাহহাকের সূত্রে ইবন আব্বাস থেকে: আহযাবের সময়কার উবাদা ইবনুস সামিত (রাঃ) ও তাঁর মিত্রদের কথা। অন্যটি নাম ছাড়া এক মত: আম্মার ইবন ইয়াসির (রাঃ)। এখানে পড়া পাঠগুলোতে কোনোটিরই মান বলা নেই, তাই কোনোটিকে এগিয়ে রাখা হলো না। আয়াতটির সঙ্গে নবী ﷺ-এর কোনো সহীহ হাদিসও সেগুলোতে জুড়ে দেওয়া হয়নি। হাতিবের ঘটনা আছে ৬০:১ ও ৮:২৭ আয়াতের লেখায়, আম্মারের ঘটনা ১৬:১০৬ আয়াতের লেখায়। উবাদা সম্পর্কে অন্য একটি বর্ণনা আছে ৫:৫১ আয়াতের লেখায়। বেশির ভাগ বর্ণনায় একটা জিনিস মেলে: নতুন এক সমাজ, চারপাশে প্রকাশ্য শত্রু, আর পুরোনো বন্ধুত্ব ও মৈত্রী ছড়িয়ে আছে দুই পক্ষ জুড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "With Allah in Nothing",
+          "bn": "আল্লাহর সঙ্গে কোনো কিছুতেই নয়"
+        },
+        "p": [
+          {
+            "en": "Fa-laysa mina Allahi fi shay': he has nothing with Allah. Ibn Kathir and as-Sa'di call this a threat, and the commentators use severe words here for siding with an enemy at war. Ibn Kathir sets other verses with a like warning beside it, 4:144 and 60:1 among them. As-Sa'di turns to where allegiance belongs: faith, he says, commands it towards Allah and His believing allies, and he quotes 9:71, where believing men and women are allies of one another. The word refused in 3:28, awliya', is the very word given to believers there.",
+            "bn": "ফা লাইসা মিনাল্লাহি ফী শাই': আল্লাহর সঙ্গে তার কোনো কিছুই নেই। ইবন কাসীর ও সা'দী দুজনেই একে হুঁশিয়ারি বলেন, আর যুদ্ধরত শত্রুর পক্ষ নেওয়া নিয়ে তাফসীরকারেরা এখানে কঠোর ভাষা ব্যবহার করেন। ইবন কাসীর এর পাশে একই রকম হুঁশিয়ারির আরও কয়েকটি আয়াত রাখেন, তার মধ্যে আছে ৪:১৪৪ ও ৬০:১। আনুগত্যের আসল জায়গা কোথায়, সা'দী সেদিকে ফেরেন। তাঁর কথায়, ঈমান আদেশ করে আল্লাহর সঙ্গে আর তাঁর মুমিন ওলীদের সঙ্গে মৈত্রী রাখতে। তিনি ৯:৭১ আয়াত উদ্ধৃত করেন, যেখানে মুমিন পুরুষ ও মুমিন নারী একে অন্যের আওলিয়া। ৩:২৮ আয়াতে যে আওলিয়া শব্দে নিষেধ এসেছে, সেখানে ঠিক সেই শব্দটিই মুমিনদের পরিচয়।"
+          },
+          {
+            "en": "Al-Qurtubi reads it as a matter of belonging: he is not of Allah's party, nor of His allies, in anything. He hears a word left unsaid, as in 'ask the town' at 12:82, where its people are meant, and he cites an idiom from Sibawayh, 'he is from me two farsakhs', meaning he is one of my companions and with me. All of these are readings of a deed as the verse describes it. This article draws no verdict from them on any person's faith, and a reader with one verse open is in no position to pass one.",
+            "bn": "কুরতুবী একে দেখেন দলভুক্তির কথা হিসেবে: কোনো দিক থেকেই সে আল্লাহর দলের নয়, তাঁর ওলীদেরও নয়। তাঁর মতে এখানে একটি শব্দ উহ্য, যেমন ১২:৮২ আয়াতে 'জনপদকে জিজ্ঞেস করুন' বলে জনপদের মানুষদের বোঝানো হয়েছে। সীবাওয়াইহ থেকে তিনি আরবি বাগধারাও আনেন, 'সে আমার থেকে দুই ফারসাখ', মানে সে আমার সঙ্গীদের একজন, আমার সঙ্গেই আছে। এ সবই আয়াতে বলা একটি কাজের ব্যাখ্যা। কোনো মানুষের ঈমান নিয়ে এ লেখা এখান থেকে কোনো রায় দেয় না। একটি আয়াত খুলে বসা পাঠকও এমন রায় দেওয়ার জায়গায় নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unless You Guard Yourselves",
+          "bn": "তবে আত্মরক্ষার কথা আলাদা"
+        },
+        "p": [
+          {
+            "en": "Illa an tattaqu minhum tuqatan: unless you guard yourselves against them. At-Tabari explains the case: you are under their authority and fear for your lives, so you show them alliance with your tongues, without following them in unbelief or helping them against a Muslim by any deed. He carries Ibn 'Abbas: it is speaking with the tongue while the heart is at rest with faith. Abu al-'Aliyah says: with the tongue, and not by action. Ad-Dahhak says no sin falls on someone forced to say what is disobedience to Allah, who says it fearing for himself, his heart at rest with faith.",
+            "bn": "ইল্লা আন তাত্তাকূ মিনহুম তুকাতান: তবে তোমরা যদি তাদের থেকে আত্মরক্ষা করো। তাবারী অবস্থাটা বুঝিয়ে দেন। আপনি তাদের ক্ষমতার অধীনে, প্রাণের ভয় আছে, তাই মুখে তাদের সঙ্গে মৈত্রী দেখালেন। কিন্তু তাদের কুফরে সঙ্গ দিলেন না, কোনো কাজ দিয়ে কোনো মুসলিমের বিরুদ্ধে সাহায্যও করলেন না। তিনি ইবন আব্বাসের কথা আনেন: এ হলো মুখে বলা, আর অন্তর ঈমানে স্থির। আবুল আলিয়া বলেন: মুখে, কাজে নয়। দাহহাক বলেন, কাউকে যদি এমন কথা বলতে বাধ্য করা হয় যা আল্লাহর নাফরমানি, আর সে প্রাণের ভয়ে তা বলে, অন্তর থাকে ঈমানে স্থির, তবে তার গুনাহ নেই।"
+          },
+          {
+            "en": "A second reading hears family in the exception. Qatadah says it means that there is kinship between you and him, and you keep the tie for its sake. Al-Hasan says: keep company with them in this world in a fitting way, relatives and others, but not in religion. At-Tabari says Qatadah's reading has a way to it, yet it is not what the plain wording points to, since the usual sense of these words is to be afraid of them.",
+            "bn": "আরেকটি ব্যাখ্যা এই ব্যতিক্রমে আত্মীয়তার কথা শোনে। কাতাদা বলেন, এর মানে আপনার আর তার মধ্যে রক্তের সম্পর্ক আছে, সে কারণে আপনি সম্পর্ক রক্ষা করেন। হাসান বলেন: দুনিয়ায় তাদের সঙ্গে ভালোভাবে চলুন, আত্মীয় হোক বা অন্য কেউ, তবে দ্বীনের ব্যাপারে নয়। তাবারী বলেন, কাতাদার ব্যাখ্যার একটা ভিত্তি আছে। তবু আয়াতের বাহ্যিক শব্দ সেদিকে ইশারা করে না, কারণ এ কথার প্রচলিত অর্থ হলো তাদের ভয় করা।"
+          },
+          {
+            "en": "The last word of the clause is recited in two ways. At-Tabari says the reciters of the great cities in general read tuqatan, and others taqiyyatan; he keeps to the first because it came down by widespread transmission. For the second, al-Baghawi names Mujahid and Ya'qub, and al-Qurtubi names Jabir ibn Zayd, Mujahid and ad-Dahhak.",
+            "bn": "বাক্যটির শেষ শব্দ দুই রীতিতে পড়া হয়। তাবারী বলেন, বড় বড় শহরের কারীরা সাধারণভাবে পড়েছেন তুকাতান, অন্যরা পড়েছেন তাকিয়্যাতান। প্রথমটিই তিনি ধরে রাখেন, কারণ সেটি বহু মানুষের ব্যাপক বর্ণনায় এসেছে। দ্বিতীয়টির জন্য বাগাভী নাম করেন মুজাহিদ ও ইয়াকূবের, আর কুরতুবী নাম করেন জাবির ইবন যায়দ, মুজাহিদ ও দাহহাকের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Limits of a Concession",
+          "bn": "ছাড়েরও সীমানা আছে"
+        },
+        "p": [
+          {
+            "en": "The permission is fenced on every side. 'Ikrimah says: so long as no Muslim's blood is shed and his property is not taken as lawful. Al-Baghawi rules out unlawful blood, unlawful property and exposing the Muslims' weak points, and allows it only where death is feared and the intention is sound. Al-Qurtubi relays a view that names fear of death, of losing a limb or of grave harm, and reports from al-Hasan that it never covers killing. It is a concession, al-Baghawi adds, and one who holds firm until he is killed has a great reward; 16:106 takes that up.",
+            "bn": "এই অনুমতির চারদিকেই বেড়া দেওয়া। ইকরিমা বলেন: যতক্ষণ না কোনো মুসলিমের রক্ত ঝরে আর তার সম্পদ হালাল করে নেওয়া হয়। বাগাভী হারাম রক্ত, হারাম সম্পদ আর মুসলিমদের দুর্বলতা ফাঁস করাকে এর বাইরে রাখেন। তাঁর মতে প্রাণনাশের ভয় আর নিয়তের সততা ছাড়া এর সুযোগই নেই। কুরতুবীর আনা এক মতে আছে মৃত্যু, অঙ্গহানি বা গুরুতর কষ্টের ভয়ের কথা, আর হাসান থেকে তিনি আনেন যে হত্যার বেলায় এ ছাড় কখনো চলে না। বাগাভী আরও বলেন, এ একটা ছাড়মাত্র। কেউ যদি ধৈর্য ধরে নিহত হয়, তার জন্য আছে বিরাট সওয়াব। ১৬:১০৬ আয়াতের লেখায় সে আলোচনা আছে।"
+          },
+          {
+            "en": "They also differ on how long it lasts. Mu'adh ibn Jabal (RA) and Mujahid say it belonged to the early days of Islam, before the Muslims had strength. Al-Baghawi reports that Sa'id ibn Jubayr, told of al-Hasan's view, answered that there is no such guarding within Islam; it is only with regard to people at war. Al-Hasan held that it remains until the Day of Resurrection, which Ibn Kathir cites from al-Bukhari and al-Qurtubi also gives. The disagreement is theirs, and it is not settled here.",
+            "bn": "এ ছাড় কত দিনের, তা নিয়েও তাঁদের মতভেদ আছে। মুআয ইবন জাবাল (রাঃ) ও মুজাহিদ বলেন, এটি ছিল ইসলামের শুরুর দিকের কথা, মুসলিমরা শক্তিশালী হওয়ার আগের। বাগাভীর বর্ণনায় সাঈদ ইবন জুবাইরকে হাসানের মত জানানো হলে তিনি জবাব দেন, ইসলামের ভেতরে এমন আত্মরক্ষা নেই, এ কেবল যুদ্ধরত লোকদের বেলায়। হাসানের মত হলো, কিয়ামত পর্যন্ত এ সুযোগ থাকবে। ইবন কাসীর কথাটি বুখারী থেকে আনেন, কুরতুবীও উল্লেখ করেন। মতভেদটা তাঁদের, এ লেখা তার মীমাংসা করে না।"
+          },
+          {
+            "en": "On the reading that speaks of fear, these texts describe a person under threat choosing words to stay alive. They give no general leave to deceive. Nothing in them lets a reader doubt the honesty of anyone who says they believe, or suspect a neighbour of hiding something. To read them that way would turn a mercy meant for the frightened into an accusation against the innocent.",
+            "bn": "যে ব্যাখ্যা ভয়ের কথা বলে, সেখানে ছবিটা হুমকির মুখে থাকা এক মানুষের, যে প্রাণ বাঁচাতে কথা বেছে নিচ্ছে। এতে মানুষকে ধোঁকা দেওয়ার ঢালাও অনুমতি নেই। কেউ নিজেকে মুমিন বললে তার সততায় সন্দেহ করার সুযোগও এখানে নেই, প্রতিবেশী কিছু লুকাচ্ছে ভেবে বসারও নয়। সেভাবে পড়লে ভীত মানুষের জন্য রাখা রহমত হয়ে যাবে নির্দোষ মানুষের বিরুদ্ধে অভিযোগ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Kindness Is Left Open",
+          "bn": "সদাচারের যে পথ খোলা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an, commenting on 3:28 to 3:30 together, sorts relations with non-Muslims into four degrees. Muwalat, deep friendship of the heart, is what it says is barred. Muwasat, sympathy, charity and well-wishing, is open towards all except those at war with Muslims. Mudarat, courtesy and friendly manners, is open towards all, and it places the verse's exception here. Mu'amalat, trade, employment and other dealings, is open unless it harms Muslims at large. For the second degree it cites 60:8.",
+            "bn": "মাআরিফুল কুরআন ৩:২৮ থেকে ৩:৩০ আয়াতের আলোচনা একসঙ্গে করেছে। অমুসলিমদের সঙ্গে সম্পর্ককে সেখানে চারটি স্তরে ভাগ করা হয়েছে। মুওয়ালাত, মানে অন্তরের গভীর বন্ধুত্ব: মাআরিফের মতে নিষেধ এটিই। মুওয়াসাত, মানে সহানুভূতি, দান ও কল্যাণকামনা, মুসলিমদের সঙ্গে যুদ্ধরতরা ছাড়া সবার জন্য খোলা। মুদারাত, মানে সৌজন্য ও ভালো ব্যবহার, সবার জন্যই খোলা, আর আয়াতের ব্যতিক্রমটিকে মাআরিফ এই স্তরে রাখে। মুআমালাত, মানে ব্যবসা, চাকরি ও অন্য লেনদেন, খোলা, যদি তাতে মুসলিম সমাজের ক্ষতি না হয়। দ্বিতীয় স্তরের জন্য মাআরিফ ৬০:৮ আয়াতের উদ্ধৃতি দেয়।"
+          },
+          {
+            "en": "That verse says: \"Allāh does not forbid you from those who do not fight you because of religion and do not expel you from your homes - from being righteous toward them and acting justly toward them. Indeed, Allāh loves those who act justly.\" The verse after it, 60:9, names whom the ban on alliance concerns: those who fought the believers over religion, drove them from their homes and helped in driving them out. The article on 60:8 follows the readings.",
+            "bn": "সেই আয়াতে আছে: \"দীনের ব্যাপারে যারা তোমাদের সাথে যুদ্ধ করেনি, আর তোমাদেরকে তোমাদের ঘর-বাড়ী থেকে বের ক’রে দেয়নি তাদের সঙ্গে সদয় ব্যবহার করতে আর ন্যায়নিষ্ঠ আচরণ করতে আল্লাহ নিষেধ করেন নি। আল্লাহ ন্যায়পরায়ণদেরকে ভালবাসেন।\" ঠিক পরের আয়াত ৬০:৯ জানিয়ে দেয়, মৈত্রীর নিষেধ কাদের নিয়ে: যারা দ্বীনের কারণে মুমিনদের সঙ্গে যুদ্ধ করেছে, তাঁদের ঘর থেকে তাড়িয়েছে আর তাড়াতে সাহায্য করেছে। তাফসীরকারদের ব্যাখ্যাগুলো আছে ৬০:৮ আয়াতের লেখায়।"
+          },
+          {
+            "en": "A general narration, not attached to this verse, shows such kindness at home. Abu Dawud (5152) records it, with no grading from him on the page read: \"Narrated Abdullah ibn Amr ibn al-'As: Mujahid said that Abdullah ibn Amr slaughtered a sheep and said: Have you presented a gift from it to my neighbour, the Jew, for I heard the Messenger of Allah (ﷺ) say: Gabriel kept on commending the neighbour to me so that I thought he would make an heir?\"",
+            "bn": "একটি সাধারণ বর্ণনা এই সদাচারকে ঘরের ভেতরে দেখায়, যদিও তা এ আয়াতের সঙ্গে জুড়ে দেওয়া নয়। আবু দাউদ (৫১৫২) এটি এনেছেন, যে পাতা পড়া হয়েছে সেখানে তাঁর দেওয়া কোনো মান নেই। মুজাহিদ জানান, আবদুল্লাহ ইবন আমর (রাঃ) একটি ছাগল জবাই করে বললেন: \"তোমরা কি আমার ইহুদি প্রতিবেশীকে এর থেকে হাদিয়া দিয়েছ? আমি রাসূলুল্লাহ ﷺ-কে বলতে শুনেছি: জিবরীল আমাকে প্রতিবেশীর ব্যাপারে এত তাগিদ দিতে থাকলেন যে আমার মনে হলো, তিনি তাকে ওয়ারিশ বানিয়ে দেবেন।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "So this has to be said plainly. The verse speaks to believers in a time of open hostility about giving their allegiance to those working against them. It describes what the text describes and licenses nothing against any living person or community. It gives no ground for hostility, suspicion or coldness towards peaceful neighbours, colleagues or relatives of any faith, and none for judging the faith of another Muslim. To use it that way is to set it against 60:8, in the same Book.",
+            "bn": "তাই কথাটা সোজাসুজি বলা দরকার। প্রকাশ্য শত্রুতার এক সময়ে যারা মুমিনদের বিরুদ্ধে কাজ করছিল, তাদের হাতে আনুগত্য তুলে দেওয়া নিয়েই আয়াতটি মুমিনদের সঙ্গে কথা বলে। আয়াতে যা বলা আছে, তা সেটুকুরই বর্ণনা। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। শান্তিতে থাকা কোনো ধর্মের প্রতিবেশী, সহকর্মী বা আত্মীয়ের প্রতি শত্রুতা, সন্দেহ বা শীতলতার কোনো ভিত্তি এখানে নেই। অন্য মুসলিমের ঈমান বিচার করার ভিত্তিও নেই। সে কাজে আয়াতটি টেনে আনলে একই কিতাবের ৬০:৮ আয়াতের বিপরীতে তাকে দাঁড় করানো হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Warned, Then Called Home",
+          "bn": "সাবধানবাণী, তারপর ফেরার ঠিকানা"
+        },
+        "p": [
+          {
+            "en": "Wa yuhadhdhirukumu Allahu nafsahu, and Allah warns you of Himself. Az-Zajjaj, in al-Qurtubi, takes the phrase simply as warning you of Him; another view there, and al-Baghawi, say it means His punishment, and Ibn Kathir says His retribution. At-Tabari explains: He makes you fear Him, lest you commit what He has forbidden or ally with His enemies. Then wa ila Allahi al-masir, to Allah is the return, which at-Tabari takes as the return after death, on the day of gathering for the reckoning. The same warning comes again in 3:30.",
+            "bn": "ওয়া ইউহাযযিরুকুমুল্লাহু নাফসাহ: আল্লাহ তোমাদের তাঁর নিজের ব্যাপারে সাবধান করছেন। কুরতুবীর বর্ণনায় যাজ্জাজ একে সরলভাবে নেন, মানে তাঁর ব্যাপারেই সাবধান করা। সেখানে আরেকটি মত হলো, উদ্দেশ্য তাঁর শাস্তি, বাগাভীও তা-ই বলেন। আর ইবন কাসীর বলেন তাঁর কঠিন পাকড়াও। তাবারীর ব্যাখ্যায়, আল্লাহ তাঁকে ভয় করতে বলছেন, যেন তোমরা তাঁর নাফরমানিতে না জড়াও, তাঁর শত্রুদের সঙ্গে জোট না বাঁধো। তারপর ওয়া ইলাল্লাহিল মাসীর, ফেরা আল্লাহরই কাছে। তাবারীর কাছে এ হলো মৃত্যুর পরের ফেরা, হিসাবের জন্য একত্র হওয়ার দিনে। একই সাবধানবাণী আবার আসে ৩:৩০ আয়াতে।"
+          },
+          {
+            "en": "The next verse moves inward: whether you conceal what is in your breasts or reveal it, Allah knows it (3:29). Ma'arif al-Qur'an explains why it belongs here. Deep friendship is a matter of the heart, and hearts are known to none but Allah, so a person may deny with the tongue what they carry within. As-Sa'di draws from it a call to purify the heart, to keep Allah's knowledge present at every moment, and to be ashamed that He should see it given over to every bad thought.",
+            "bn": "পরের আয়াত কথাটাকে ভেতরে নিয়ে যায়: বুকের ভেতরে যা আছে তা গোপন করো বা প্রকাশ করো, আল্লাহ তা জানেন (৩:২৯)। কথাটা এখানে কেন এল, মাআরিফুল কুরআন তা বুঝিয়ে দেয়। গভীর বন্ধুত্ব অন্তরের ব্যাপার, আর অন্তরের খবর আল্লাহ ছাড়া কেউ জানে না। তাই ভেতরে যা আছে, মানুষ মুখে তা অস্বীকার করতে পারে। সা'দী এখান থেকে অন্তর পরিষ্কার করার ডাক শোনেন। আল্লাহ যে জানেন, তা প্রতি মুহূর্তে মনে রাখতে হবে। আর তিনি এ অন্তরকে যত মন্দ চিন্তার আস্তানা হিসেবে দেখবেন, সে কথা ভেবে লজ্জা পেতে হবে।"
+          },
+          {
+            "en": "That leaves me with questions about myself, not about others. Whose approval do I reach for when I am afraid? Have I ever handed over someone's confidence to stay in favour? Do I call it necessity when it is only advantage? The verse makes room for real fear, and 60:8 keeps kindness open. He who gives honour in 3:26 is the Lord I return to in 3:28, and He already knows which way my heart leaned.",
+            "bn": "এরপর যে প্রশ্নগুলো থাকে, সেগুলো আমার নিজেকে নিয়ে, অন্যকে নিয়ে নয়। ভয় পেলে আমি কার সমর্থন খুঁজি? কারও আস্থার কথা কি কখনো অন্যের হাতে তুলে দিয়েছি, শুধু তার সুনজরে থাকার জন্য? যেটা আসলে সুবিধা, তাকে কি আমি ঠেকায় পড়া বলে চালাই? সত্যিকার ভয়ের জন্য আয়াতটি জায়গা রাখে, আর ৬০:৮ সদাচারের পথ খোলা রাখে। ৩:২৬ আয়াতে যিনি সম্মান দেন, ৩:২৮ আয়াতে আমার ফেরা তাঁরই কাছে। আমার অন্তর কোন দিকে ঝুঁকেছিল, তিনি তা আগে থেকেই জানেন।"
+          }
+        ]
+      }
+    ]
+  },
   "3:30": {
     "sections": [
       {
