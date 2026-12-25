@@ -5863,6 +5863,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:70": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Calf Nobody Touched",
+          "bn": "যে বাছুরে কেউ হাত দিল না"
+        },
+        "p": [
+          {
+            "en": "The previous verse ends with a roasted calf set down in front of strangers. Now the Qur'an tells what their host saw next: fa-lamma ra'a aydiyahum la tasilu ilayhi, and when he saw their hands not reaching for it. In eighteen Arabic words the verse moves from his eyes to his heart, and then to his guests' answer. He saw, he found them strange, he felt a fear, and they spoke.",
+            "bn": "আগের আয়াত শেষ হয়েছে অচেনা মানুষদের সামনে ভুনা বাছুর রাখার দৃশ্যে। এবার কুরআন জানাচ্ছে, মেজবান এরপর কী দেখলেন: ফালাম্মা রাআ আইদিয়াহুম লা তাসিলু ইলাইহি, যখন তিনি দেখলেন তাদের হাত সেদিকে এগোচ্ছে না। আঠারোটি আরবি শব্দে আয়াতটি তাঁর চোখ থেকে মনে যায়, তারপর মেহমানদের জবাবে। তিনি দেখলেন, তাদের অচেনা লাগল, মনে ভয় এল, আর তারা কথা বলল।"
+          },
+          {
+            "en": "The scene is told in other surahs, and each telling keeps something different. In 51:27 Ibrahim (AS) asks, will you not eat? At 51:28 comes the fear, and the reflection there explains what an untouched meal meant. In 15:52 he says the fear aloud. Here the Qur'an stays with the hands. Al-Muyassar, at-Tabari and al-Baghawi take ilayhi, to it, as the calf; as-Sa'di takes it as that hospitality. The same verb of reaching, from w-s-l, returns at 11:81, where the messengers tell Lut (AS) that his townsmen will never reach him.",
+            "bn": "এ দৃশ্য অন্য সূরাতেও আছে, আর প্রতিটি বর্ণনা আলাদা কিছু ধরে রাখে। ৫১:২৭ আয়াতে ইবরাহীম (আঃ) জিজ্ঞেস করেন, আপনারা খাবেন না? ৫১:২৮ আয়াতে আসে ভয়ের কথা, আর না-ছোঁয়া খাবার তখন কী বোঝাত তা ওই আয়াতের আলোচনায় বলা আছে। ১৫:৫২ আয়াতে তিনি ভয়টা মুখে বলেন। এখানে কুরআনের দৃষ্টি হাতগুলোর উপর। মুয়াসসার, তাবারী ও বাগাভীর কাছে ইলাইহি, অর্থাৎ 'সেদিকে', মানে বাছুরটির দিকে; সা'দীর কাছে ওই মেহমানদারির দিকে। পৌঁছানোর এই একই ক্রিয়া, ওয়াও-সোয়াদ-লাম থেকে, ফিরে আসে ১১:৮১ আয়াতে। সেখানে দূতেরা লূত (আঃ)-কে বলেন, শহরের লোকেরা কখনো তাঁর কাছে পৌঁছাতে পারবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guests Without an Appetite",
+          "bn": "যে মেহমানদের ক্ষুধা ছিল না"
+        },
+        "p": [
+          {
+            "en": "Why did the hands stay back? Ibn Kathir answers from what angels are. They have no concern for food, he writes; they do not desire it and they do not eat it. So Ibrahim (AS) saw them turning away from what he had brought, leaving it entirely alone, and at that he found them strange. At-Tabari, passing on what has been mentioned, says it more briefly: they held back from eating because they were not of those who eat it.",
+            "bn": "হাতগুলো থেমে রইল কেন? ইবন কাসীর জবাব দেন ফেরেশতাদের স্বভাব থেকে। খাবারের প্রতি তাদের কোনো টান নেই, তারা তা চায়ও না, খায়ও না। তাই ইবরাহীম (আঃ) দেখলেন, তিনি যা এনেছেন তা থেকে তারা মুখ ফিরিয়ে আছে, খাবারটা একেবারেই ছুঁয়ে দেখছে না। তখনই তাদের অচেনা লাগল। তাবারী 'যেমন বলা হয়েছে' বলে কথাটা আরও সংক্ষেপে আনেন: তারা খাওয়া থেকে বিরত রইল, কারণ তারা এ খাবার খাওয়ার কেউ নয়।"
+          },
+          {
+            "en": "At-Tabari also hands down a small picture of the moment, through a chain that ends with Jundub ibn Sufyan. When Ibrahim's guests came in, he brought the calf close to them, and they began to poke about with arrow shafts they had in their hands, while their hands did not reach it; at that he found them strange. The text gives this as Jundub's own words, not as a saying of the Prophet ﷺ. The verse itself says nothing of arrow shafts. In this report the hands are busy, only not with the food.",
+            "bn": "তাবারী সে মুহূর্তের ছোট একটা ছবিও ধরে রেখেছেন, এমন এক সনদে যা শেষ হয় জুনদুব ইবন সুফিয়ানে। ইবরাহীমের মেহমানেরা ঢুকলে তিনি বাছুরটি তাদের কাছে এগিয়ে দিলেন। তারা হাতে থাকা তীরের কাঠি দিয়ে খোঁচাতে লাগল, অথচ হাত খাবার পর্যন্ত গেল না। তখন তাঁর কাছে তাদের অচেনা ঠেকল। বর্ণনাটি জুনদুবের নিজের কথা হিসেবেই এসেছে, নবী ﷺ-এর বাণী হিসেবে নয়। আয়াতে তীরের কাঠির কোনো কথা নেই। এ বর্ণনায় হাতগুলো ব্যস্ত, শুধু খাবার নিয়ে নয়।"
+          },
+          {
+            "en": "Other reports gather around the table. One, in which the guests ask the price of the meal, is told in another version at 51:28. Ibn Kathir relays more through Ibn Abi Hatim, on the guests' names and on what became of the calf. They are not traced to the Prophet ﷺ there, and he gives no grading, so they are only mentioned here.",
+            "bn": "এ মেহমানদারি ঘিরে আরও বর্ণনা আছে। একটিতে মেহমানেরা খাবারের দাম জানতে চায়; তার আরেকটি রূপ ৫১:২৮ আয়াতের আলোচনায় আছে। ইবন কাসীর ইবন আবী হাতিমের সূত্রে আরও কিছু বর্ণনা আনেন, মেহমানদের নাম নিয়ে আর বাছুরটির কী হলো তা নিয়ে। সেখানে সেগুলো নবী ﷺ পর্যন্ত পৌঁছায়নি, আর তিনি সেগুলোর মানও বলেননি। তাই এখানে শুধু উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nakira, Ankara, and a Poet",
+          "bn": "নাকিরা, আনকারা আর এক কবি"
+        },
+        "p": [
+          {
+            "en": "Nakirahum: he found them strange. At-Tabari says nakira and ankara carry one meaning, and brings a line in which a poet uses both. He gives it to al-A'sha: she found me strange, and of all that time brings, what she found strange was only the grey hair and the baldness (our translation). The poet, at-Tabari says, joined the two forms in a single line. Al-Qurtubi quotes the same line without naming the poet, and makes the same remark. The line also serves the reflection on 77:23, for another pair of forms.",
+            "bn": "নাকিরাহুম: তাদের তাঁর কাছে অচেনা লাগল। তাবারী বলেন, নাকিরা আর আনকারা একই অর্থ দেয়। তারপর তিনি আনেন এমন এক পঙ্‌ক্তি, যাতে কবি দুটোই ব্যবহার করেছেন। তিনি পঙ্‌ক্তিটি আল-আ'শার বলে জানান: সে আমাকে অচেনা ভাবল, অথচ কাল যা কিছু আনে তার মধ্যে তার অচেনা লেগেছিল শুধু পাকা চুল আর টাক (আমাদের অনুবাদ)। তাবারী বলেন, কবি এক পঙ্‌ক্তিতেই দুই রূপ মিলিয়ে দিয়েছেন। কুরতুবীও একই পঙ্‌ক্তি আনেন কবির নাম না বলে, আর একই মন্তব্য করেন। ৭৭:২৩ আয়াতের আলোচনাতেও পঙ্‌ক্তিটি আছে, অন্য এক জোড়া রূপের প্রসঙ্গে।"
+          },
+          {
+            "en": "Al-Qurtubi explains when the word is used: you say it of someone when you find them other than you had known them. The line of poetry shows it. The woman knew the man; it was his changed looks that she did not know. Al-Qurtubi then adds a finer distinction, as something also said: nakira is for what you see with your eyes, and ankara for what you see with your heart. He does not say which he prefers. The verse has the first form, close behind the words when he saw.",
+            "bn": "শব্দটা কখন বলা হয়, কুরতুবী তা জানিয়ে দেন: কাউকে আগে যেমন চিনতেন তেমন না পেলে আপনি এ কথা বলেন। কবিতার পঙ্‌ক্তিতেই তা দেখা যায়। মহিলা মানুষটিকে চিনত, অচেনা লেগেছিল তার বদলে যাওয়া চেহারা। এরপর কুরতুবী 'বলা হয়' বলে আরও সূক্ষ্ম এক পার্থক্য যোগ করেন: চোখে দেখা জিনিসের বেলায় নাকিরা, আর মন দিয়ে দেখা জিনিসের বেলায় আনকারা। কোনটা তাঁর পছন্দ, তা তিনি বলেননি। আয়াতে এসেছে প্রথম রূপটি, 'যখন তিনি দেখলেন' কথাটির অল্প পরেই।"
+          },
+          {
+            "en": "What did he find strange? The commentators point to the act. Al-Muyassar writes that he found that strange of them: the hands held back and the food uneaten. At-Tabari says that their holding back, when they were his guests, was a strange thing in Ibrahim's eyes; there was no acquaintance between them, and their affair alarmed him. When they arrived he had already called them a people unknown, in 51:25, with a word from the same root. Now the strangers had done a strange thing.",
+            "bn": "অচেনা লাগল কী? তাফসীরকারেরা আঙুল রাখেন কাজটার উপর। মুয়াসসারের ভাষায়, তাদের এ আচরণ তাঁর কাছে অদ্ভুত ঠেকল: হাত না বাড়ানো আর না খাওয়া। তাবারী বলেন, মেহমান হয়েও তারা খাওয়া থেকে বিরত রইল, এটা ইবরাহীমের চোখে ছিল অস্বাভাবিক। তাদের সঙ্গে তাঁর কোনো পরিচয়ও ছিল না, ব্যাপারটা তাঁকে শঙ্কিত করল। তারা আসার সময়ই ৫১:২৫ আয়াতে তিনি তাদের অচেনা লোক বলেছিলেন, একই মূলের এক শব্দে। সেই অচেনা লোকেরাই এবার অচেনা এক কাজ করল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Alarm With Reasons",
+          "bn": "শঙ্কার পেছনে কারণ ছিল"
+        },
+        "p": [
+          {
+            "en": "Qatada, in two chains at-Tabari gives and more briefly in al-Baghawi, explains it from custom. When a guest stopped with them and did not eat their food, they would think that he had not come for good and was turning some harm over in his mind. How that custom worked is set out at 51:28. In the chain through Ma'mar, Qatada adds what came next: at that point they told him what they had come with.",
+            "bn": "কাতাদা ব্যাপারটা বোঝান সে সময়ের রীতি দিয়ে। তাবারী তাঁর কথা দুই সনদে আনেন, বাগাভী আনেন আরও সংক্ষেপে। কোনো মেহমান তাদের কাছে এসে খাবার না খেলে তারা ভাবত, সে ভালো উদ্দেশ্যে আসেনি, মনে মনে কোনো ক্ষতির কথা ভাঁজছে। রীতিটা কীভাবে চলত, তা ৫১:২৮ আয়াতের আলোচনায় আছে। মা'মারের সূত্রে কাতাদা এরপর কী হলো তাও বলেন: তখন তারা তাঁকে জানাল, কী নিয়ে তারা এসেছে।"
+          },
+          {
+            "en": "As-Sa'di puts it briefly: he thought they had come to him with harm and something hateful, and that was before he knew their affair. The clause about time matters. Judged by what a host could see, the alarm was sound; the words that would remove it had not yet been said to him. None of the commentaries read here counts the fear against Ibrahim (AS). They give its cause and then its answer, as the verse does.",
+            "bn": "সা'দী সংক্ষেপে বলেন: তিনি ভাবলেন তারা তাঁর কাছে অনিষ্ট আর অপ্রীতিকর কিছু নিয়ে এসেছে, আর তা ছিল তাদের ব্যাপার জানার আগে। সময়ের এ কথাটুকু জরুরি। মেজবান যা দেখতে পাচ্ছিলেন, তার বিচারে শঙ্কাটা ঠিকই ছিল। যে কথা শুনলে তা কেটে যেত, সেটা তখনো তাঁকে বলা হয়নি। এখানে দেখা কোনো তাফসীরই এ ভয়কে ইবরাহীম (আঃ)-এর দোষ হিসেবে ধরেনি। তারা আগে ভয়ের কারণ বলে, তারপর তার জবাব, আয়াতও তা-ই করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fear That Found a Way In",
+          "bn": "যে ভয় মনে ঢুকে পড়ল"
+        },
+        "p": [
+          {
+            "en": "Wa-awjasa minhum khifa: and he felt a fear of them. Al-Baghawi glosses the verb as he concealed, and quotes Muqatil: it fell into his heart. Then he gives the root. Wujus, he says, is at its origin entering, as though the fear had entered his heart. At-Tabari has both halves: he sensed within himself a fear of them, and he kept it hidden.",
+            "bn": "ওয়া আওজাসা মিনহুম খীফা: আর তাদের ব্যাপারে তিনি ভয় অনুভব করলেন। বাগাভী ক্রিয়াটির অর্থ করেন, তিনি গোপন রাখলেন। তারপর মুকাতিলের কথা আনেন: ভয়টা তাঁর অন্তরে এসে পড়ল। এরপর শব্দের মূলটা দেখান। তিনি বলেন, উজূসের মূল অর্থ প্রবেশ করা, যেন ভয় তাঁর অন্তরে ঢুকে পড়েছিল। তাবারীর কথায় দুটো দিকই আছে: তিনি মনে মনে তাদের ভয় টের পেলেন, আর তা চেপে রাখলেন।"
+          },
+          {
+            "en": "What follows is this article's own observation; no commentary read here makes it. The Qur'an uses this verb three times: here, at 51:28 of the same visit, and at 20:67 of Musa (AS), before the magicians' ropes and staffs. Each time the verb takes khifa, a fear. Each time the next words spoken are la takhaf, do not fear: from the angels to Ibrahim (AS), and in 20:68 from Allah to Musa (AS). Two prophets felt it. Neither is rebuked in those verses; each is reassured.",
+            "bn": "এবারের কথাটা এ লেখার নিজের পর্যবেক্ষণ, এখানে দেখা কোনো তাফসীরে তা নেই। কুরআনে এ ক্রিয়া এসেছে তিনবার: এখানে, একই সাক্ষাতের বর্ণনায় ৫১:২৮ আয়াতে, আর ২০:৬৭ আয়াতে মূসা (আঃ)-এর বেলায়, জাদুকরদের দড়ি আর লাঠির সামনে। প্রতিবার ক্রিয়াটির সঙ্গে আছে খীফা, ভয়। প্রতিবার এরপর যে কথা বলা হয় তা লা তাখাফ, ভয় পেয়ো না: ইবরাহীম (আঃ)-কে বলেন ফেরেশতারা, আর ২০:৬৮ আয়াতে মূসা (আঃ)-কে বলেন আল্লাহ। দুই নবীই ভয় টের পেয়েছিলেন। ওই আয়াতগুলোতে কাউকেই তিরস্কার করা হয়নি, দুজনকেই আশ্বস্ত করা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answered Before He Spoke",
+          "bn": "মুখ খোলার আগেই জবাব"
+        },
+        "p": [
+          {
+            "en": "He says nothing of the fear here, yet it is answered. At-Tabari says the angels spoke when they saw what was in Ibrahim of fear of them, and al-Muyassar says the same. At-Tabari fills out their words: do not fear us, be safe, for we are the angels of your Lord. Al-Baghawi has them call him by name: O Ibrahim, we are messengers of your Lord.",
+            "bn": "এখানে তিনি ভয়ের কথা মুখে আনেন না, তবু জবাব আসে। তাবারী বলেন, ইবরাহীমের মনে তাদের নিয়ে যে ভয়, ফেরেশতারা তা দেখেই কথা বলেছিল। মুয়াসসারও তা-ই বলে। তাদের কথাটা তাবারী আরেকটু খুলে দেন: আমাদের ভয় পাবেন না, নিশ্চিন্ত থাকুন, আমরা আপনার রবের ফেরেশতা। বাগাভীর বর্ণনায় তারা নাম ধরে ডাকে: হে ইবরাহীম, আমরা আপনার রবের দূত।"
+          },
+          {
+            "en": "The comfort carries news as well. Inna ursilna ila qawmi Lut: we have been sent to the people of Lut. The verb is passive and leaves the sender unnamed, so as-Sa'di supplies Him: we are messengers of Allah, and Allah sent us to destroy Lut's people. Ibn Kathir and al-Muyassar add the same purpose. For Ibrahim (AS) the sentence settles who they are and that their errand is not against him. The messengers say do not fear to Lut (AS) too, in 29:33, when their coming distresses him.",
+            "bn": "এ সান্ত্বনার সঙ্গে খবরও আছে। ইন্না উরসিলনা ইলা কাওমি লূত: আমাদের পাঠানো হয়েছে লূতের কওমের কাছে। কে পাঠিয়েছেন, বাক্যে তা বলা নেই। সা'দী সেটুকু ভরে দেন: আমরা আল্লাহর দূত, আল্লাহ আমাদের পাঠিয়েছেন লূতের কওমকে ধ্বংস করতে। ইবন কাসীর ও মুয়াসসারও একই উদ্দেশ্যের কথা যোগ করেন। এতে ইবরাহীম (আঃ)-এর কাছে পরিষ্কার হয়ে যায় তারা কারা, আর তাদের কাজ যে তাঁর বিরুদ্ধে নয়। ২৯:৩৩ আয়াতে দূতেরা লূত (আঃ)-কেও বলেন, ভয় পেয়ো না, যখন তাদের আসায় তিনি বিচলিত।"
+          },
+          {
+            "en": "The sentence on that people needs its limit stated. The verse speaks of one people of the past, and of a judgement carried by angels at Allah's command. It licenses nothing against any living person or community, and it hands no reader the messengers' errand. What follows in this house belongs to the next verses: his wife's laugh and the tidings at 11:71, and at 11:74 the fear leaving him, when he begins to plead over those same people.",
+            "bn": "ওই কওমের শাস্তির কথায় একটা সীমা সোজাসুজি বলে রাখা দরকার। আয়াতটি অতীতের এক কওমের কথা বলে, আর এমন এক ফয়সালার কথা যা আল্লাহর হুকুমে ফেরেশতারা বয়ে এনেছিলেন। আজকের কোনো মানুষ বা গোষ্ঠীর বিরুদ্ধে এতে কোনো কিছুর অনুমতি নেই, আর ওই দূতদের কাজ কোনো পাঠকের হাতে তুলে দেওয়া হয়নি। এ ঘরে এরপর যা ঘটে তা পরের আয়াতগুলোর কথা: ১১:৭১ আয়াতে তাঁর স্ত্রীর হাসি আর সুসংবাদ, ১১:৭৪ আয়াতে ভয় কেটে যাওয়া, যখন তিনি ওই কওমের ব্যাপারেই আরজি শুরু করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Guest Has Duties Too",
+          "bn": "মেহমানেরও কিছু দায় আছে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an takes a lesson in manners from the untouched food. Guests have an etiquette of their own, it says: a guest should accept what is offered and eat a little of it to please the host, even when he would rather not, because the taste does not suit him, for instance. The guests in this verse had a reason no human guest has. For the rest of us, a plate left untouched without a word can worry or hurt the person who prepared it.",
+            "bn": "না-ছোঁয়া খাবার থেকে মাআরিফুল কুরআন আদবের শিক্ষা নেয়। তার কথা, মেহমানেরও আদব আছে। যা সামনে দেওয়া হয় তা গ্রহণ করবে, মেজবানকে খুশি করতে অল্প হলেও খাবে, মন না চাইলেও, যেমন স্বাদ পছন্দ না হলে। এ আয়াতের মেহমানদের না খাওয়ার যে কারণ ছিল, কোনো মানুষ মেহমানের তা থাকে না। আমাদের বেলায় একটা কথাও না বলে থালা না ছুঁলে যিনি রেঁধেছেন তিনি দুশ্চিন্তায় পড়তে পারেন, কষ্টও পেতে পারেন।"
+          },
+          {
+            "en": "A general narration in Sahih Muslim speaks to the invited guest; no commentary read here ties it to this verse. From Abu Hurayrah (RA), number 1431: “If any one of you is invited, he should accept (the invitation). In case he is fasting, he should pray (in order to bless the inmates of the house), and if he is not fasting he should eat.” Another there, from Jabir (RA) at number 1430, also has the guest accept, but leaves the eating to his choice.",
+            "bn": "সহীহ মুসলিমের একটি সাধারণ হাদীস দাওয়াতের মেহমানকে নিয়ে; এখানে দেখা কোনো তাফসীর এটিকে আয়াতের সঙ্গে জোড়েনি। আবু হুরায়রা (রাঃ) থেকে, নম্বর ১৪৩১: “তোমাদের কোনো একজনকে দাওয়াত দেওয়া হলে সে যেন সাড়া দেয়। রোজা থাকলে সে যেন দোয়া করে, আর রোজা না থাকলে যেন খায়।” ওই কিতাবেই জাবির (রাঃ) থেকে ১৪৩০ নম্বরে আরেকটি হাদীসও মেহমানকে সাড়া দিতে বলে, তবে খাওয়াটা তার ইচ্ছার উপর ছেড়ে দেয়।"
+          },
+          {
+            "en": "Both narrations ask the guest to come. How scholars put the two together is not settled on this page. The manner Ma'arif al-Qur'an describes can sit beside both: a little, for the cook's sake. And someone who cannot eat, because of a fast or their health, can explain, as the messengers explained themselves, so that no host is left to guess.",
+            "bn": "দুটি হাদীসেই মেহমানকে যেতে বলা হয়েছে। আলেমরা এ দুটিকে কীভাবে মেলান, এ লেখা তার ফয়সালা দিচ্ছে না। মাআরিফুল কুরআনের বলা আদবটা দুটির পাশেই বসতে পারে: যিনি রেঁধেছেন তাঁর মনের দিকে চেয়ে অল্প একটু খাওয়া। আর রোজা বা স্বাস্থ্যের কারণে যিনি খেতে পারছেন না, তিনি কারণটা বলে দিতে পারেন, যেমন ওই দূতেরা নিজেদের কথা খুলে বলেছিল। তাহলে মেজবানকে আন্দাজ করতে হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Glance, Not a Stare",
+          "bn": "এক নজর, একদৃষ্টে নয়"
+        },
+        "p": [
+          {
+            "en": "The same clause teaches the host. Ma'arif al-Qur'an says he should not think his duty done once the food is on the table; he should notice, kindly, whether the guest is eating, as Ibrahim (AS) noticed that the angels were not. But the noticing has to be discreet, and a passing look will do. To follow each mouthful a guest takes goes against the manners of hospitality, it says, and humiliates the person who was invited.",
+            "bn": "ওই একই কথায় মেজবানেরও শিক্ষা আছে। মাআরিফুল কুরআন বলে, খাবার সামনে রেখেই মেজবান ভাববেন না যে তাঁর দায়িত্ব শেষ। মেহমান খাচ্ছেন কি না, মমতা নিয়ে সেদিকে খেয়াল রাখবেন, যেমন ইবরাহীম (আঃ) খেয়াল করেছিলেন ফেরেশতারা খাচ্ছে না। তবে সে খেয়াল হবে আড়ালে, এক ঝলক তাকালেই যথেষ্ট। মেহমানের প্রতিটি লোকমার দিকে চেয়ে থাকা মেহমানদারির আদবের বিরুদ্ধে, আর যাঁকে দাওয়াত দেওয়া হয়েছে তাঁর জন্য অপমানের।"
+          },
+          {
+            "en": "It illustrates this with a story about the caliph Hisham ibn 'Abd al-Malik, for which it names no source. A desert Arab was eating with him, and there was a hair in the man's mouthful. Hisham noticed and told him. The man got up at once, saying that his people do not eat with someone who watches their mouthfuls. What the guest felt was that he was being watched, and the meal was over.",
+            "bn": "এর উদাহরণে তাফসীরটি খলিফা হিশাম ইবন আব্দুল মালিকের এক ঘটনা আনে, তবে কোনো সূত্র বলে না। তাঁর সঙ্গে খাচ্ছিল এক মরুবাসী আরব, তার লোকমায় ছিল একটা চুল। হিশাম তা দেখে তাকে বলে দিলেন। লোকটি সঙ্গে সঙ্গে উঠে দাঁড়াল আর বলল, যে মানুষ আমাদের লোকমা দেখে, তার সঙ্গে আমরা খাই না। মেহমানের মনে হলো তার উপর নজর রাখা হচ্ছে, আর খাওয়া সেখানেই শেষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reading Faces at Your Table",
+          "bn": "দস্তরখানে বসা মুখগুলো পড়া"
+        },
+        "p": [
+          {
+            "en": "No commentary read here attaches a hadith or an occasion of revelation to this verse. What it leaves is a quiet exchange between a host and his guests, each noticing the other. Ibrahim (AS) noticed hands that did not move towards the food. The messengers noticed a fear he had not put into words. Neither side looked past the other's unease, and a visit that had turned tense went on to good news.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে হাদীস বা নাযিলের উপলক্ষ জোড়েনি। আয়াতটি রেখে যায় এক মেজবান আর তাঁর মেহমানদের নীরব আদান-প্রদান, যেখানে দুই পক্ষই একে অন্যকে খেয়াল করেছে। ইবরাহীম (আঃ) খেয়াল করলেন, হাত খাবারের দিকে যাচ্ছে না। দূতেরা খেয়াল করল এমন ভয়, যা তিনি মুখে আনেননি। কেউ কারও অস্বস্তি এড়িয়ে যায়নি। আর যে সাক্ষাৎ থমথমে হয়ে উঠেছিল, তা এগিয়ে গেল সুসংবাদের দিকে।"
+          },
+          {
+            "en": "An ordinary home can practise this. When you host, see whether your guest is at ease, and look away soon enough for them to stay at ease. When you are the guest, do not leave your host wondering. When someone's behaviour alarms you, be careful, but remember how little you may yet know, and give them room to explain. And when you can see that the alarm is because of you, do not wait to be asked: say who you are and why you have come.",
+            "bn": "সাধারণ ঘরেও এর চর্চা করা যায়। মেজবান হলে দেখুন মেহমান স্বচ্ছন্দে আছেন কি না, আবার চোখ সরিয়েও নিন, যেন তিনি স্বচ্ছন্দেই থাকেন। মেহমান হলে মেজবানকে দুশ্চিন্তায় রাখবেন না। কারও আচরণে শঙ্কা জাগলে সতর্ক থাকুন, তবে মনে রাখুন আপনি হয়তো এখনো খুব কম জানেন, তাকে বুঝিয়ে বলার সুযোগ দিন। আর যদি দেখেন শঙ্কাটা আপনার কারণেই, জিজ্ঞেস করার অপেক্ষায় থাকবেন না: বলে দিন আপনি কে, কেন এসেছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "11:71": {
     "sections": [
       {

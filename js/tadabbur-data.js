@@ -62113,6 +62113,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Tell the hard truth in full, but do not stop there: hardship has an end that Allah knows, and you can carry honest hope to others while still waiting for your own relief.",
     "lessonBn": "কঠিন সত্যটা পুরো বলুন, তবে সেখানেই থামবেন না। কষ্টের শেষ আছে, তার সময় আল্লাহ জানেন। নিজের স্বস্তির অপেক্ষায় থেকেও আপনি অন্যের কাছে সত্যিকারের আশার কথা পৌঁছে দিতে পারেন।"
+  },
+  "11:70": {
+    "reflectionEn": "He set a roasted calf before strangers and saw that no hand moved towards it. A fear came into his heart, and he kept it there. His guests saw it all the same, and they did not leave him guessing: do not fear, they said, and told him where they had been sent. I know both sides of that table. I have sat with someone whose silence left me imagining the worst, and I have been the silent one, too taken up with my own errand to see what it was doing to the person across from me. The food was never eaten, yet nobody was left alone with a fear. Whose unspoken worry have I seen this week and walked past?",
+    "reflectionBn": "অচেনা কয়েকজনের সামনে তিনি ভুনা বাছুর রাখলেন, আর দেখলেন কারও হাত সেদিকে যাচ্ছে না। মনে ভয় ঢুকল, তিনি তা মনেই রাখলেন। মেহমানেরা তবু দেখে ফেলল, আর তাঁকে আন্দাজের মধ্যে ফেলে রাখল না। বলল, ভয় পেয়ো না, আর জানিয়ে দিল তাদের কোথায় পাঠানো হয়েছে। ওই দস্তরখানের দুই পাশই আমার চেনা। কারও চুপ করে থাকা আমাকে কত খারাপ কিছু ভাবিয়েছে। আবার আমি নিজেও চুপ থেকেছি, নিজের কাজে এমন ডুবে ছিলাম যে সামনের মানুষটার উপর তার কী প্রভাব পড়ছে খেয়াল করিনি। সে খাবার কেউ খায়নি, তবু ভয় নিয়ে কাউকে একা থাকতে হয়নি। এ সপ্তাহে কার না-বলা দুশ্চিন্তা আমি দেখেও পাশ কাটিয়ে গেছি?",
+    "pointsEn": [
+      "Who in my home has gone quiet lately, and have I noticed without making them feel watched?",
+      "When did my silence last make someone imagine the worst, and what would one sentence from me have changed?",
+      "When someone's behaviour unsettles me, how much do I actually know, and how much have I filled in myself?",
+      "As a guest, do I let the person who cooked for me see that their effort was welcome?",
+      "What fear have I been carrying without a word, and have I told Allah about it?"
+    ],
+    "pointsBn": [
+      "আমার ঘরে ইদানীং কে চুপচাপ হয়ে গেছে? আমি কি তা খেয়াল করেছি, তার উপর নজর রাখা হচ্ছে এমন অনুভূতি না দিয়ে?",
+      "শেষ কবে আমার চুপ থাকা কাউকে খারাপ কিছু ভাবিয়েছে? আমার একটা কথায় কী বদলে যেত?",
+      "কারও আচরণে অস্বস্তি হলে আমি আসলে কতটুকু জানি, আর কতটুকু নিজে বানিয়ে নিয়েছি?",
+      "মেহমান হয়ে গেলে, যিনি আমার জন্য রেঁধেছেন তাঁকে কি বুঝতে দিই যে তাঁর কষ্টটুকু আমার ভালো লেগেছে?",
+      "কোন ভয় আমি কাউকে না বলে বয়ে বেড়াচ্ছি? আল্লাহকে কি তা বলেছি?"
+    ],
+    "lessonEn": "Notice, without staring, how the people at your table are doing, and when you see a fear nobody has spoken, answer it early with the plain truth.",
+    "lessonBn": "একদৃষ্টে না তাকিয়ে খেয়াল রাখুন আপনার দস্তরখানের মানুষগুলো কেমন আছে। আর কারও না-বলা ভয় চোখে পড়লে দেরি না করে সত্যি কথাটা বলে তা দূর করুন।"
   }
 };
 
