@@ -59273,6 +59273,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Never let an oath or a grudge keep you from good or from making peace; if you have sworn against good, the Prophet ﷺ taught to do the better thing and expiate the oath.",
     "lessonBn": "কোনো কসম বা রাগ যেন আপনাকে ভালো কাজ আর মিলমিশ থেকে আটকে না রাখে। ভালোর বিরুদ্ধে কসম খেয়ে থাকলে নবী ﷺ শিখিয়েছেন ভালোটাই করতে, আর কসমের কাফফারা দিতে।"
+  },
+  "2:218": {
+    "reflectionEn": "To believe, to leave home for His sake, to strive in His path: few things asked of a person are heavier. I expect the sentence to end with a reward already counted out. It ends with a hope. Those are the ones who hope for Allah's mercy. So hope is not the comfort of people who have done nothing; it belongs to hands that have been busy. And even busy hands are not told to lean on their work. I usually get one half wrong. Some days I hope and do nothing. Some days I do a little and begin to feel owed. This verse allows me neither. Do the work, hold it out to Him, and wait on the One who is Forgiving, Merciful.",
+    "reflectionBn": "ঈমান আনা, তাঁর জন্য ঘর ছাড়া, তাঁর পথে প্রাণপণ চেষ্টা করা: মানুষের কাছে এর চেয়ে ভারী দাবি কমই আছে। ভাবি, বাক্যের শেষে বুঝি গুনে গুনে পুরস্কার বলে দেওয়া হবে। অথচ শেষে আছে আশা। এরাই আল্লাহর রহমতের আশা রাখে। তাহলে আশা তাদের সান্ত্বনা নয় যারা কিছুই করেনি। আশা সেই হাতের, যে হাত কাজে লেগে ছিল। আবার কাজে লেগে থাকা হাতকেও বলা হয়নি নিজের কাজের উপর ভর দিতে। আমি সাধারণত এর এক দিকে ভুল করি। কোনো দিন শুধু আশা করি, কিছুই করি না। কোনো দিন অল্প কিছু করেই ভাবি, আমার তো পাওনা হয়ে গেছে। এ আয়াত দুটোর কোনোটাই করতে দেয় না। কাজটা করি, তাঁর সামনে তুলে ধরি, আর অপেক্ষায় থাকি তাঁর, যিনি ক্ষমাশীল, পরম দয়ালু।",
+    "pointsEn": [
+      "What am I hoping Allah will give me, and what have I actually done towards it this week?",
+      "When I manage something good, how soon do I begin to feel that I am owed?",
+      "Which loved and familiar thing would I find hardest to leave if pleasing Allah asked it of me?",
+      "When I say I hope for Paradise, which way are my feet moving?",
+      "Can I name a good deed I was only able to do because Allah first made me want it?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কাছে আমি কীসের আশা করছি, আর এ সপ্তাহে তার জন্য সত্যি সত্যি কী করেছি?",
+      "একটা ভালো কাজ করতে পারলে কত তাড়াতাড়ি আমার মনে হতে থাকে যে আমার কিছু পাওনা হয়েছে?",
+      "আল্লাহর সন্তুষ্টির জন্য প্রিয় ও চেনা কিছু ছাড়তে হলে কোনটা ছাড়া আমার সবচেয়ে কঠিন হবে?",
+      "মুখে যখন বলি জান্নাতের আশা রাখি, তখন আমার পা চলছে কোন দিকে?",
+      "এমন একটা নেক কাজের কথা কি মনে পড়ে, যা করতে পেরেছি শুধু এ জন্য যে আল্লাহ আগে মনে তার ইচ্ছা জাগিয়েছিলেন?"
+    ],
+    "lessonEn": "Do what is in your hands for Allah's sake, then rest your hope on His mercy and not on what you did.",
+    "lessonBn": "আপনার হাতে যা আছে তা আল্লাহর জন্য করে ফেলুন, তারপর আশাটা রাখুন তাঁর রহমতের উপর, নিজের আমলের উপর নয়।"
   }
 };
 

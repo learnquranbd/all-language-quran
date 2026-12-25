@@ -18551,6 +18551,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:218": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Question the Relief Left Behind",
+          "bn": "স্বস্তির পরে রয়ে যাওয়া প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Inna alladhina amanu wa alladhina hajaru wa jahadu fi sabili-llah: those who have believed, and those who have emigrated and striven in the way of Allah. Ula'ika yarjuna rahmata-llah: those hope for the mercy of Allah. Wa-llahu ghafurun rahim: and Allah is Forgiving, Merciful. The verse before, 2:217, closed on deeds that come to nothing and people who stay in the Fire. Here the text turns to the other side. It names three deeds, and what it says of the people who did them is that they hope.",
+            "bn": "ইন্নাল্লাযীনা আমানূ ওয়াল্লাযীনা হাজারূ ওয়া জাহাদূ ফী সাবীলিল্লাহ: যারা ঈমান এনেছে, আর যারা হিজরত করেছে ও আল্লাহর পথে জিহাদ করেছে। উলাইকা ইয়ারজূনা রাহমাতাল্লাহ: তারাই আল্লাহর রহমতের আশা রাখে। ওয়াল্লাহু গাফূরুর রাহীম: আল্লাহ ক্ষমাশীল, পরম দয়ালু। আগের আয়াত ২:২১৭ শেষ হয়েছিল এমন আমলের কথায়, যা বৃথা হয়ে যায়, আর এমন মানুষের কথায়, যারা আগুনেই থেকে যায়। এ আয়াত মুখ ফেরায় অন্য দিকে। তিনটি কাজের নাম নেয়, আর যারা তা করেছে তাদের সম্পর্কে বলে: তারা আশা রাখে।"
+          },
+          {
+            "en": "At-Tabari says it was mentioned that this verse too came down about Abdullah ibn Jahsh and his companions. Their expedition to Nakhlah, and the killing in the sacred month, are told in the article on 2:217. Ibn Ishaq reports through 'Urwa ibn az-Zubayr that once their distress was lifted they began to long for the reward. They asked the Messenger of Allah ﷺ whether they might hope for it to be a campaign that earned them the reward of those who strive. Then this verse came down, and by it, the account adds, Allah set them upon the greatest of hope.",
+            "bn": "তাবারী বলেন, উল্লেখ আছে যে এ আয়াতটিও নাযিল হয়েছে আবদুল্লাহ ইবন জাহশ (রাঃ) ও তাঁর সঙ্গীদের ব্যাপারে। নাখলায় তাঁদের অভিযান আর পবিত্র মাসে সেই হত্যার কাহিনি আছে ২:২১৭-এর আলোচনায়। উরওয়া ইবন যুবাইরের সূত্রে ইবন ইসহাক বর্ণনা করেন, দুশ্চিন্তা কেটে গেলে তাঁদের মনে সওয়াবের আকাঙ্ক্ষা জাগল। তাঁরা রাসূলুল্লাহ ﷺ-কে জিজ্ঞেস করলেন, এটি কি তাঁদের জন্য এমন এক অভিযান হওয়ার আশা করা যায়, যাতে মুজাহিদদের সওয়াব মিলবে? তখন এ আয়াত নাযিল হলো। বর্ণনাটি যোগ করে, এর মাধ্যমে আল্লাহ তাঁদের সবচেয়ে বড় আশার উপর দাঁড় করালেন।"
+          },
+          {
+            "en": "The other report starts from a doubt. At-Tabari carries it from Jundub ibn Abdullah, through a chain with an unnamed man in it: some of the Muslims said that if the party had incurred no burden on their journey, they had no reward for it either. Al-Qurtubi gives this doubt with only 'it is said', after a fuller account from Jundub, 'Urwa and others. No commentator here grades the reports. Al-Qurtubi's own conclusion is wider: the verse stands for everyone who does what Allah has mentioned in it.",
+            "bn": "অন্য বর্ণনাটি শুরু হয় এক সংশয় থেকে। তাবারী তা আনেন জুনদুব ইবন আবদুল্লাহ (রাঃ) থেকে, আর সে সনদে এক বর্ণনাকারীর নাম বলা নেই। কিছু মুসলিম বলেছিলেন, এ সফরে দলটির যদি গুনাহ না-ও হয়ে থাকে, সওয়াবও তো নেই। কুরতুবী এ সংশয়ের কথা আনেন শুধু 'বলা হয়' বলে, তার আগে জুনদুব, উরওয়া ও অন্যদের থেকে আরও বিস্তারিত বিবরণ দিয়ে। এখানে কোনো তাফসীরকার বর্ণনাগুলোর মান বলেননি। কুরতুবীর নিজের সিদ্ধান্তটি আরও বিস্তৃত: আল্লাহ এখানে যা উল্লেখ করেছেন তা যে-ই করে, আয়াতটি তার জন্যও বহাল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Pivot a Life Turns On",
+          "bn": "যে কীলকে জীবন ঘোরে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di begins with the three deeds together. They are, he says, the title of happiness and the pivot on which the mill of servanthood turns. Faith, in at-Tabari's gloss, is affirming Allah, His Messenger and what he brought. Do not ask about its merit, says as-Sa'di, for how can you ask about the very thing that divides the people of happiness from the people of wretchedness? When a servant has it, his good deeds are accepted.",
+            "bn": "সা'দী শুরু করেন তিনটি কাজকে একসঙ্গে ধরে। তাঁর কথায়, এগুলো সৌভাগ্যের শিরোনাম, আর বন্দেগির জাঁতা ঘোরে এই কীলকেই। তাবারীর ব্যাখ্যায় ঈমান মানে আল্লাহকে, তাঁর রাসূলকে আর তিনি যা এনেছেন তা সত্য বলে মানা। সা'দী বলেন, এর ফজিলত জিজ্ঞেস করবেন না। যে জিনিস সৌভাগ্যবান আর হতভাগা মানুষদের আলাদা করে দেয়, তার ফজিলত নিয়ে আবার প্রশ্ন কীসের? বান্দার কাছে ঈমান থাকলে তার নেক আমল কবুল হয়।"
+          },
+          {
+            "en": "The same three verbs come together elsewhere, with a different ending each time. In 8:74 those who believed, emigrated and strove, along with those who sheltered and helped, are the believers in truth, with forgiveness and a noble provision. In 9:20 they are greater in rank before Allah, and they are the ones who attain success. Here the same deeds are followed by no title and no rank, only by a verb: yarjuna, they hope. Why a verse that praises them stops there is a question al-Qurtubi answers below.",
+            "bn": "এ তিনটি ক্রিয়া একসঙ্গে অন্য জায়গাতেও এসেছে, আর প্রতিবারই শেষটা আলাদা। ৮:৭৪-এ যারা ঈমান এনেছে, হিজরত করেছে, জিহাদ করেছে, আর যারা আশ্রয় দিয়েছে ও সাহায্য করেছে, তারাই প্রকৃত মুমিন। তাদের জন্য আছে ক্ষমা আর সম্মানজনক রিজিক। ৯:২০-এ আল্লাহর কাছে তাদের মর্যাদা অনেক বড়, আর তারাই সফল। এখানে একই কাজের পরে উপাধিও নেই, মর্যাদার কথাও নেই। আছে শুধু একটি ক্রিয়া, ইয়ারজূনা: তারা আশা রাখে। যে আয়াত তাদের প্রশংসা করছে, সে এটুকুতেই থামল কেন? এর উত্তর একটু পরে কুরতুবীর কথায় আসছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was Left, and Why",
+          "bn": "কী ছাড়া হলো, কেন ছাড়া হলো"
+        },
+        "p": [
+          {
+            "en": "Hajaru. At-Tabari reads it of those who gave up living among the polytheists in their towns and moved away. The word begins, he says, with a man breaking off from another over a grudge, then came to be used of anyone who leaves a thing because of something he dislikes in it. The Companions were called Emigrants because they left homes where they were not safe from being tried in their faith, for a place where they would be.",
+            "bn": "হাজারূ। তাবারীর মতে এরা তারা, যারা মুশরিকদের শহরে তাদের সঙ্গে থাকা ছেড়ে অন্যত্র চলে গেছে। শব্দটির মূলে তিনি দেখেন মনোমালিন্যের কারণে কারও সঙ্গে সম্পর্ক ছেড়ে দেওয়া। পরে যে-কেউ কোনো কিছুর মধ্যে অপছন্দের কিছু দেখে তা ছেড়ে দেয়, তার বেলায়ও শব্দটি চলে এসেছে। সাহাবিদের মুহাজির বলা হলো, কারণ যে ঘরবাড়িতে দ্বীনের ব্যাপারে ফিতনা থেকে তাঁরা নিরাপদ ছিলেন না, তা ছেড়ে তাঁরা গেলেন এমন জায়গায়, যেখানে সেই নিরাপত্তা আছে।"
+          },
+          {
+            "en": "Al-Qurtubi defines hijrah by its direction: moving from place to place, and intending to leave the first out of preference for the second. He corrects those who take it to mean moving from the desert to settled land. That was only the commonest case among the Arabs, he says, and by their definition the people of Makkah would not be emigrants at all. On his account, what makes a move hijrah is the choice inside the leaving, not the kind of place left behind.",
+            "bn": "কুরতুবী হিজরতকে চেনান তার গতিপথ দিয়ে: এক জায়গা থেকে আরেক জায়গায় যাওয়া, আর দ্বিতীয়টিকে বেশি পছন্দ করে প্রথমটি ছেড়ে দেওয়ার নিয়ত রাখা। কেউ কেউ মনে করেন, হিজরত মানে মরুভূমি থেকে জনপদে চলে আসা। কুরতুবী তাঁদের ভুল ধরিয়ে দেন। আরবদের মধ্যে ওটাই বেশি ঘটত, এই যা। তাঁদের সংজ্ঞা মানলে মক্কার লোকেরা মুহাজিরই হন না। কুরতুবীর হিসাবে তাই কোন ধরনের জায়গা ছাড়া হলো, তা দিয়ে হিজরত হয় না। হয় ছাড়ার ভেতরের সিদ্ধান্ত দিয়ে।"
+          },
+          {
+            "en": "As-Sa'di looks at what the one leaving had in his hands. Hijrah, he says, is parting with what is loved and familiar for the pleasure of Allah: homeland, wealth, family and close friends. Al-Baghawi's list is much the same: their clans, their homes and their wealth. At-Tabari names what they were escaping; these lists name what the escape cost. A person can dislike the danger in a place and still love every street of it.",
+            "bn": "যিনি ছেড়ে গেলেন, তাঁর হাতে কী ছিল, সা'দী তাকান সেদিকে। তাঁর কথায়, হিজরত মানে আল্লাহর সন্তুষ্টির জন্য প্রিয় ও চেনা জিনিস ছেড়ে আসা: দেশ, সম্পদ, পরিবার আর কাছের বন্ধু। বাগাভীর তালিকাও প্রায় একই: গোত্র, ঘরবাড়ি আর সম্পদ। তাবারী বলছেন তাঁরা কী থেকে বাঁচছিলেন, আর এ তালিকাগুলো বলছে বাঁচতে গিয়ে কী হারাতে হলো। কোনো জায়গার বিপদ অপছন্দ করেও মানুষ তার প্রতিটি গলি ভালোবাসতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strain, Effort and Hard Ground",
+          "bn": "কষ্ট, চেষ্টা আর শক্ত মাটি"
+        },
+        "p": [
+          {
+            "en": "Wa jahadu. At-Tabari, speaking of people who had moved away in fear of being tried in their faith, glosses it plainly: they fought and waged war. The word itself, he says, describes two sides, each enduring hardship and strain from the other. Al-Qurtubi takes the same form in another sense, to draw out one's effort. Ijtihad, he adds, is spending one's whole capacity, and al-jahad, with a fatha, is hard ground.",
+            "bn": "ওয়া জাহাদূ। তাবারী কথা বলছেন এমন মানুষদের নিয়ে, যারা দ্বীনের ব্যাপারে ফিতনার ভয়ে সরে গিয়েছিল। তাদের সম্পর্কে তিনি সোজাসুজি বলেন, তারা লড়াই করেছে, যুদ্ধ করেছে। শব্দটির মধ্যে তিনি দেখেন দুটি পক্ষ, প্রত্যেকেই অপরের কাছ থেকে কষ্ট আর কাঠিন্য সইছে। কুরতুবী একই শব্দকে নেন অন্য অর্থে: নিজের চেষ্টাটুকু বের করে আনা। তিনি যোগ করেন, ইজতিহাদ মানে সাধ্যের সবটুকু ঢেলে দেওয়া, আর যবর দিয়ে আল-জাহাদ মানে শক্ত মাটি।"
+          },
+          {
+            "en": "Fi sabili-llah settles whom the effort is for. At-Tabari glosses Allah's way as His path and His religion. Al-Baghawi reads the phrase as obedience to Allah, and says that He then made the party's journey a jihad. As-Sa'di describes jihad as the spending of effort in facing the enemies, and complete striving to help Allah's religion, and calls it the summit of righteous deeds. Strain by itself is not praised here; strain on His path is.",
+            "bn": "ফী সাবীলিল্লাহ বলে দেয় চেষ্টাটা কার জন্য। তাবারীর মতে আল্লাহর পথ মানে তাঁর রাস্তা ও তাঁর দ্বীন। বাগাভী কথাটির অর্থ করেন আল্লাহর আনুগত্য, আর বলেন, আল্লাহ দলটির সফরকে জিহাদ বানিয়ে দিলেন। সা'দীর কাছে জিহাদ হলো শত্রুর মোকাবেলায় সাধ্য ঢেলে দেওয়া আর আল্লাহর দ্বীনের সাহায্যে পুরো চেষ্টা করা। একে তিনি বলেন নেক আমলের চূড়া। শুধু কষ্ট করার প্রশংসা এখানে নেই, প্রশংসা তাঁর পথে কষ্ট করার।"
+          },
+          {
+            "en": "One thing must be said plainly. The verse describes believers of the Prophet's ﷺ time, who had left their homes so as not to be forced out of their faith. It licenses no fighting, raid or act of violence against any person or community today, and it gives no one the right to call his own quarrel the way of Allah.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করছে নবী ﷺ-এর যুগের মুমিনদের, যাঁরা ঘর ছেড়েছিলেন যাতে ঈমান থেকে তাঁদের জোর করে সরানো না যায়। আজ কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে লড়াই, হামলা বা সহিংসতার কোনো অনুমতি এ আয়াত দেয় না। নিজের ঝগড়াকে আল্লাহর পথ বলে চালানোর অধিকারও কাউকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praised, Yet Only Hoping",
+          "bn": "প্রশংসা পেয়েও শুধু আশা"
+        },
+        "p": [
+          {
+            "en": "Yarjuna, says al-Qurtubi, means that they long for it and think it near. At-Tabari has them longing for Allah to have mercy on them and bring them into His Garden by the bounty of that mercy. Why, after praising these people, does the verse say only that they hope? Because, al-Qurtubi answers, no one in this world knows that he is bound for Paradise, however far he has gone in obeying Allah.",
+            "bn": "কুরতুবীর কথায় ইয়ারজূনা মানে তারা আকাঙ্ক্ষা রাখে, আর তা কাছেই মনে করে। তাবারী বলেন, তাদের আকাঙ্ক্ষা এই যে আল্লাহ তাদের রহম করবেন আর সেই রহমতের অনুগ্রহে তাদের জান্নাতে নেবেন। আল্লাহ এদের প্রশংসা করেছেন, তবু শুধু 'আশা রাখে' বললেন কেন? কুরতুবী উত্তর দেন, আল্লাহর আনুগত্যে যত দূরেই কেউ যাক, দুনিয়ায় বসে কেউ জানে না যে সে জান্নাতেই যাচ্ছে।"
+          },
+          {
+            "en": "He gives two reasons. A person does not know with what his life will be sealed, and he should not come to lean on his deeds. Hope, he adds, always has fear with it, just as fear has hope with it. Other articles here follow that pairing: 10:8, where at-Tabari reads the same verb as fear, and 17:57 and 39:9, where the two stand side by side. Here the lesson comes after deeds as heavy as these. If the emigrants hoped, who can afford to be certain?",
+            "bn": "এর কারণ তিনি দেন দুটি। মানুষ জানে না তার জীবনের শেষটা কীসের উপর হবে, আর সে যেন নিজের আমলের উপর ভর দিয়ে না বসে। তিনি যোগ করেন, আশার সঙ্গে সব সময় ভয় থাকে, যেমন ভয়ের সঙ্গে থাকে আশা। এ জোড়ার কথা অন্য আলোচনাতেও আছে: ১০:৮-এ, যেখানে তাবারী একই ক্রিয়া পড়েন ভয় অর্থে, আর ১৭:৫৭ ও ৩৯:৯-এ, যেখানে দুটি আছে পাশাপাশি। এখানে শিক্ষাটি আসছে এত ভারী সব আমলের পরে। মুহাজিররাই যদি আশা রেখে থাকেন, নিশ্চিন্ত হওয়ার সাহস কার?"
+          },
+          {
+            "en": "Yet the word is an honour too. Qatadah, in at-Tabari, says that in this verse Allah gave the Companions of His Prophet ﷺ the finest praise: these are the best of this community, and then Allah made them people of hope, as you hear. And he adds: whoever hopes, seeks, and whoever fears, flees. Read that way, hope is no feeling that sits and waits. It shows in the direction a person is moving, as the emigrants' hope showed in the road they took.",
+            "bn": "তবু শব্দটির মধ্যে সম্মানও আছে। তাবারীর বর্ণনায় কাতাদা বলেন, এ আয়াতে আল্লাহ তাঁর নবী ﷺ-এর সাহাবিদের সবচেয়ে সুন্দর প্রশংসা করেছেন। এঁরা এ উম্মতের সেরা মানুষ, তারপর আল্লাহ এঁদের বানালেন আশার মানুষ, যেমনটা তোমরা শুনছ। তিনি যোগ করেন: যে আশা করে, সে খোঁজে; যে ভয় পায়, সে পালায়। এভাবে পড়লে আশা বসে থাকার কোনো অনুভূতি নয়। মানুষ কোন দিকে চলছে, তাতেই তা ধরা পড়ে, যেমন মুহাজিরদের আশা ধরা পড়েছিল তাঁদের বেছে নেওয়া পথে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Harvest Without Seed",
+          "bn": "বীজ না বুনলে ফসল নেই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws out the rule. It is fitting, he says, that these should be the ones who hope for Allah's mercy, because they brought the cause that calls for it. He sees here proof that hope comes only after a person has taken up the causes of happiness. Hope joined to laziness, with those causes left undone, he calls by three other names: inability, wishing and delusion. It points, he says, to weak resolve and a lack of sense in whoever holds it.",
+            "bn": "সা'দী এখান থেকে নিয়মটি বের করেন। তাঁর কথায়, আল্লাহর রহমতের আশা এদেরই মানায়, কারণ যা রহমত ডেকে আনে, এরা তা নিয়ে এসেছে। এতে তিনি প্রমাণ দেখেন, সৌভাগ্যের উপায়গুলো হাতে নেওয়ার পরেই আশা হয়, আগে নয়। যে আশার সঙ্গে আলসেমি জুড়ে থাকে, উপায়ের কাজগুলো পড়ে থাকে, তাকে তিনি ডাকেন অন্য তিনটি নামে: অক্ষমতা, খেয়ালি কামনা আর ধোঁকা। তাঁর মতে এমন আশা দেখিয়ে দেয়, মানুষটির মনোবল দুর্বল আর বুদ্ধিতে ঘাটতি আছে।"
+          },
+          {
+            "en": "Then he gives a picture anyone can see. Such a person is like someone who hopes for a child without marriage, or for a crop without sowing and watering. Nobody calls the second man hopeful. The hopeful farmer has sown and watered, and now looks at the sky: what was in his hands is done, and he waits for what was not. In the article on 41:23, al-Hasan says something close about people whose good opinion of Allah left no good deed behind it.",
+            "bn": "তারপর তিনি এমন একটা ছবি দেন যা সবাই চেনে। সে যেন সেই লোক, যে বিয়ে না করে সন্তান চায়, অথবা বীজ না বুনে, পানি না দিয়ে ফসল চায়। দ্বিতীয় লোকটিকে কেউ আশাবাদী বলে না। আশাবাদী সেই কৃষক, যে বীজ বুনেছে, সেচ দিয়েছে, তারপর আকাশের দিকে তাকিয়ে আছে। যা তার হাতে ছিল তা করা শেষ, যা হাতে ছিল না তার অপেক্ষায় আছে। ৪১:২৩-এর আলোচনায় আল-হাসানের কাছাকাছি এক কথা আছে, এমন লোকদের নিয়ে যাদের আল্লাহ সম্পর্কে সুধারণা পেছনে কোনো নেক আমল রেখে যায়নি।"
+          },
+          {
+            "en": "The rule does not measure hope by the size of the deed. It asks whether the seed went into the ground. Someone hoping for forgiveness has seed to sow: turning back, returning what he took, a prayer at its time. Someone hoping to mend a family has it too: the first call, the first apology. Seed does not bring the rain. It only tells a hope from a wish.",
+            "bn": "আমল কত বড়, তা দিয়ে এ নিয়মে আশা মাপা হয় না। প্রশ্ন শুধু এই, বীজটা মাটিতে পড়েছে কি না। ক্ষমার আশা যার, তারও বোনার মতো বীজ আছে: তওবা, যা নিয়েছিল তা ফিরিয়ে দেওয়া, সময়মতো একটা নামাজ। ভাঙা সংসার জোড়ার আশা যার, তারও আছে: আগে ফোনটা করা, আগে মাফ চাওয়া। বীজ বৃষ্টি নামায় না। তবে কোনটা আশা আর কোনটা খেয়াল, তা চিনিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy Before and After the Deed",
+          "bn": "আমলের আগে রহমত, পরেও রহমত"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di then turns the clause the other way. Those hope for the mercy of Allah: in this he finds a sign that a servant who has brought even such deeds should not rely on them. He hopes for his Lord's mercy, for his deeds to be accepted, his sins forgiven and his faults covered. So the verse stands between two mistakes, hoping with nothing done and ceasing to hope because much was done. The article on 5:10 quotes a hadith from al-Bukhari (6463) with the same thought.",
+            "bn": "এরপর সা'দী একই কথাকে উল্টো দিক থেকে পড়েন। 'তারাই আল্লাহর রহমতের আশা রাখে', এতে তিনি ইঙ্গিত পান যে এমন সব আমল নিয়ে আসার পরেও বান্দার উচিত নয় সেগুলোর উপর নির্ভর করা। সে আশা করবে রবের রহমতের, আমল কবুল হওয়ার, গুনাহ মাফের আর দোষ ঢাকা পড়ার। আয়াতটি তাই দাঁড়িয়ে আছে দুটি ভুলের মাঝখানে: কিছু না করেই আশা করা, আর অনেক কিছু করে আশা ছেড়ে দেওয়া। একই কথার একটি হাদিস আছে ৫:১০-এর আলোচনায়, বুখারী (৬৪৬৩) থেকে।"
+          },
+          {
+            "en": "That, he says, is why the verse ends on these two names. Ghafur: forgiving to whoever repents sincerely. Rahim: His mercy takes in everything. At-Tabari glosses ghafur as He who covers His servants' sins by pardoning them. From the ending as-Sa'di concludes that those who do these deeds receive forgiveness, since good deeds take away bad ones, the words of 11:114, and receive mercy, with which comes every good of this world and the next.",
+            "bn": "তাঁর কথায়, এ কারণেই আয়াত শেষ হয়েছে এ দুটি নামে। গাফূর: যে খাঁটি তওবা করে, তাকে তিনি ক্ষমা করেন। রাহীম: তাঁর রহমত সবকিছু ঘিরে আছে। তাবারীর ব্যাখ্যায় গাফূর তিনি, যিনি মাফ করে বান্দার গুনাহ ঢেকে দেন। আয়াতের এই শেষ থেকে সা'দী বোঝেন, যারা এসব আমল করে তারা মাগফিরাত পায়, কারণ নেক আমল গুনাহ মুছে দেয়, যে কথা আছে ১১:১১৪-তে। তারা রহমতও পায়, আর রহমতের সঙ্গে আসে দুনিয়া ও আখিরাতের সব কল্যাণ।"
+          },
+          {
+            "en": "His last step goes deepest. Their deeds were themselves part of Allah's mercy to them. Had He not granted them success, they would not have wanted these deeds; had He not given them the power, they could not have done them; without His kindness they would have been neither completed nor accepted. The favour is His, first and last. Mercy, then, is not only what waits at the end of the road. It was there when they took the first step.",
+            "bn": "তাঁর শেষ কথাটি সবচেয়ে গভীরে যায়। তাদের আমলগুলোও ছিল তাদের প্রতি আল্লাহর রহমত। তিনি তাওফিক না দিলে তারা এসব আমল চাইতই না। তিনি শক্তি না দিলে করতে পারত না। তাঁর দয়া না থাকলে এগুলো পূর্ণও হতো না, কবুলও হতো না। শুরুতেও অনুগ্রহ তাঁর, শেষেও তাঁর। রহমত তাহলে শুধু পথের শেষে অপেক্ষা করে নেই। প্রথম পা ফেলার সময়ও তা সঙ্গে ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Leaving Open to Everyone",
+          "bn": "যে হিজরত সবার জন্য খোলা"
+        },
+        "p": [
+          {
+            "en": "The commentaries fetched for this verse bring only the ungraded reports of its occasion; none attaches a sound hadith to it. A general narration, not tied to the verse, opens its second deed to every reader. Al-Bukhari records in his Sahih (10) from Abdullah ibn 'Amr that the Prophet ﷺ said: 'A Muslim is the one who avoids harming Muslims with his tongue and hands. And a Muhajir (emigrant) is the one who gives up (abandons) all what Allah has forbidden.'",
+            "bn": "এ আয়াতের জন্য আনা তাফসীরগুলোতে নাযিলের প্রেক্ষাপটের কিছু বর্ণনা আছে, যেগুলোর মান বলা নেই। কোনো সহীহ হাদিস তারা আয়াতটির সঙ্গে জুড়ে দেয়নি। তবে একটি সাধারণ হাদিস, যা এ আয়াতের সঙ্গে বাঁধা নয়, দ্বিতীয় কাজটি সব পাঠকের জন্য খুলে দেয়। বুখারী তাঁর সহীহ গ্রন্থে (১০) আবদুল্লাহ ইবন আমর (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: 'মুসলিম সে-ই, যার জিহ্বা ও হাত থেকে মুসলিমরা নিরাপদ থাকে। আর মুহাজির সে-ই, যে আল্লাহ যা নিষেধ করেছেন তা ছেড়ে দেয়।'"
+          },
+          {
+            "en": "The first emigrants left a city for Allah's sake. The emigrant of this narration may never pack a bag, yet he too has something to walk away from: an income he knows is wrong, company that pulls him down, a habit as comfortable as an old house. As-Sa'di's definition fits him as well. And when he has done it, this verse gives him his posture: not a claim, but a hope, resting on the One who is Forgiving, Merciful.",
+            "bn": "প্রথম মুহাজিররা আল্লাহর জন্য একটা শহর ছেড়েছিলেন। এ হাদিসের মুহাজিরকে হয়তো কোনো দিন ব্যাগ গোছাতে হবে না। তবু তারও ছেড়ে আসার মতো কিছু আছে: যে আয় সে ভুল বলে জানে, যে সঙ্গ তাকে টেনে নামায়, যে অভ্যাস পুরোনো বাড়ির মতো আরামের। সা'দীর সংজ্ঞা তার বেলায়ও খাটে। আর ছেড়ে আসার পর এ আয়াত তাকে শিখিয়ে দেয় কীভাবে দাঁড়াতে হয়: দাবি নিয়ে নয়, আশা নিয়ে, সেই রবের উপর ভর রেখে যিনি ক্ষমাশীল, পরম দয়ালু।"
+          }
+        ]
+      }
+    ]
+  },
   "2:219": {
     "sections": [
       {
