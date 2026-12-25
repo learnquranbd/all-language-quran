@@ -58553,6 +58553,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take the truth in whatever small form Allah sends it, ask in order to understand, and never let the plainness of an example become your excuse for turning away.",
     "lessonBn": "আল্লাহ যত ছোট জিনিসের উপমাতেই সত্য পাঠান, তা গ্রহণ করুন। প্রশ্ন করুন বোঝার জন্য, আর উপমা সাদামাটা বলে মুখ ফিরিয়ে নেবেন না।"
+  },
+  "2:41": {
+    "reflectionEn": "A people who already held a Book are asked to welcome the Book that agrees with it. The truth had come to their door looking like something they knew, and they were told: do not be the first to turn it away, and do not trade My signs for a small price. The verse spoke to the Children of Israel of that day, and it hands me no charge to lay against anyone living. It hands me questions. What do I already know to be true and still keep waiting outside? What am I afraid of losing if I say yes? Who is watching how I answer, ready to do the same? The closing words name one concern large enough to quiet the others: be mindful of Me alone.",
+    "reflectionBn": "যাদের হাতে আগে থেকেই কিতাব ছিল, তাদের বলা হচ্ছে সেই কিতাবকে বরণ করে নিতে, যা তাদের কিতাবের সঙ্গে মেলে। সত্য তাদের দরজায় এসেছিল চেনা চেহারা নিয়ে। তাদের বলা হলো: একে ফিরিয়ে দেওয়ার কাজে তোমরা প্রথম হয়ো না, আর সামান্য দামে আমার আয়াত বেচে দিয়ো না। কথাটা সেই সময়ের বনি ইসরাইলকে বলা। আজকের কারও গায়ে অভিযোগ সেঁটে দেওয়ার অনুমতি এতে নেই, আছে আমার নিজের জন্য কিছু প্রশ্ন। কোন সত্যটা আমি জানি, তবু বাইরে দাঁড় করিয়ে রেখেছি? হ্যাঁ বললে কী হারানোর ভয় পাচ্ছি? কে আমাকে দেখছে, আমি যা করব সেও তা-ই করবে বলে? শেষের কথাটা এমন এক ভাবনার নাম দেয়, যা বাকি সব দুশ্চিন্তাকে চুপ করিয়ে দিতে পারে: কেবল আমাকেই ভয় করো।",
+    "pointsEn": [
+      "Which command of Allah do I already recognise as true, and what reason do I give myself for not answering it yet?",
+      "Where have I been the first to let something good slip, at home or among friends, so that others found it easier to follow?",
+      "What would I lose if I said the truth I know this week, and is that loss certain or only imagined?",
+      "When did I last soften, delay or hide something from Allah's Book so that people would stay pleased with me?",
+      "Whose displeasure do I plan my days around, and what would change if it were only Allah's?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোন হুকুমটা সত্য বলে আমি আগে থেকেই জানি? এখনো সাড়া না দেওয়ার জন্য নিজেকে কী অজুহাত দিই?",
+      "ঘরে বা বন্ধুদের মধ্যে কোন ভালো কাজটা আমিই প্রথম ছেড়ে দিয়েছি, আর তাতে অন্যদের ছেড়ে দেওয়া সহজ হয়ে গেছে?",
+      "যে সত্যটা জানি, এ সপ্তাহে তা বললে আমার কী হারাবে? সেই ক্ষতি কি নিশ্চিত, নাকি শুধু আমার কল্পনা?",
+      "মানুষ যেন আমার উপর খুশি থাকে, সে জন্য আল্লাহর কিতাবের কোনো কথা শেষ কবে নরম করে বলেছি, দেরিতে বলেছি বা চেপে গেছি?",
+      "কার অসন্তুষ্টির হিসাব করে আমার দিন সাজাই? সেই হিসাব যদি শুধু আল্লাহর জন্য হতো, কী বদলে যেত?"
+    ],
+    "lessonEn": "Welcome the truth you already recognise, be first towards it and never first away from it, and let no gain, however large it looks, become the price of Allah's signs.",
+    "lessonBn": "যে সত্য আপনি চেনেন তাকে বরণ করে নিন। তার দিকে এগোতে প্রথম হোন, সরে যেতে নয়। লাভ যত বড়ই দেখাক, তার বিনিময়ে আল্লাহর আয়াত ছেড়ে দেবেন না।"
   }
 };
 

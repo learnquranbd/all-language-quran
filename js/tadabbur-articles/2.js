@@ -2283,6 +2283,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:41": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Clauses After the Covenant",
+          "bn": "অঙ্গীকারের পর চারটি কথা"
+        },
+        "p": [
+          {
+            "en": "2:40 asked the Children of Israel to keep the covenant. This verse spells out what that asks of them. Wa aminu bima anzaltu musaddiqan lima ma'akum: believe in what I have sent down, confirming what is with you. Wa la takunu awwala kafirin bih: and do not be the first to disbelieve in it. Wa la tashtaru bi-ayati thamanan qalila: and do not exchange My signs for a small price. Wa iyyaya fattaqun: and be mindful of Me alone.",
+            "bn": "২:৪০ আয়াতে বনি ইসরাইলকে অঙ্গীকার রক্ষা করতে বলা হয়েছিল। তাতে তাদের কী করতে হবে, এ আয়াত তা খুলে বলে। ওয়া আমিনূ বিমা আনযালতু মুসাদ্দিকাল লিমা মাআকুম: আমি যা নাযিল করেছি তাতে ঈমান আনো, তা তোমাদের কাছে যা আছে তার সত্যায়ন করে। ওয়ালা তাকূনূ আওয়ালা কাফিরিম বিহ: আর তোমরাই এর প্রথম অস্বীকারকারী হয়ো না। ওয়ালা তাশতারূ বিআয়াতী সামানান কালীলা: আর আমার আয়াতের বদলে সামান্য দাম নিয়ো না। ওয়া ইয়্যায়া ফাত্তাকূন: আর কেবল আমাকেই ভয় করো।"
+          },
+          {
+            "en": "As-Sa'di reads the clauses as one movement: a command without which their faith is neither complete nor sound, its opposite forbidden, the thing that held them back named, and last the mindfulness that would put it in its place. Al-Baghawi says the verse came down about a named leader and his companions among the scholars of the time. He gives no chain, so nothing here is built on that.",
+            "bn": "সা'দী কথাগুলোকে পড়েন একটানা এক ধারায়। প্রথমে আসে সেই বিশেষ হুকুম, যা ছাড়া তাদের ঈমান পূর্ণও হয় না, শুদ্ধও হয় না। তারপর নিষেধ করা হয় এর উল্টোটা। তারপর নাম আসে সেই জিনিসের, যা তাদের আটকে রেখেছিল। সবশেষে আসে তাকওয়া, যা সেই জিনিসকে তার জায়গায় নামিয়ে আনে। বাগাভী বলেন, আয়াতটি নাযিল হয়েছিল সেই সময়ের আলেমদের একজন নেতা ও তাঁর সঙ্গীদের ব্যাপারে, আর তিনি নেতার নামও দেন। তবে কোনো সনদ দেন না, তাই এ প্রবন্ধ তার উপর কিছু দাঁড় করায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Book That Sides With Yours",
+          "bn": "যে কিতাব তোমাদের কিতাবের পক্ষে"
+        },
+        "p": [
+          {
+            "en": "What I have sent down is the Qur'an, say at-Tabari, al-Qurtubi and al-Baghawi. What is with you is the Torah, say al-Qurtubi and al-Baghawi; Mujahid, in at-Tabari, says the Torah and the Injil. Al-Baghawi lists where they agree: the oneness of Allah, prophethood, the reports, and the description of the Prophet ﷺ. The Muyassar words it with care: in agreement with what you know of the sound Torah. At-Tabari draws the consequence: to affirm the Qur'an is to affirm the Torah, and to deny it is to deny the Torah. (On the word musaddiq, see 2:89 and 3:3.)",
+            "bn": "তাবারী, কুরতুবী ও বাগাভী বলেন, 'আমি যা নাযিল করেছি' মানে কুরআন। আর 'তোমাদের কাছে যা আছে' মানে কুরতুবী ও বাগাভীর কাছে তাওরাত। তাবারীতে মুজাহিদ বলেন তাওরাত ও ইনজীল। মিলটা কোথায়, বাগাভী তার তালিকা দেন: তাওহীদ, নবুওয়াত, খবরাখবর আর নবী ﷺ-এর বিবরণ। মুয়াসসার কথাটা বলে মেপে: সহীহ তাওরাতের যা তোমরা জানো, তার সঙ্গে মিল রেখে। তাবারী এর ফলটা বলে দেন: কুরআনকে সত্য মানলে তাওরাতকেও সত্য মানা হয়, আর কুরআনকে অস্বীকার করলে তাওরাতকেও অস্বীকার করা হয়। (মুসাদ্দিক শব্দের আলোচনা আছে ২:৮৯ ও ৩:৩ আয়াতের প্রবন্ধে।)"
+          },
+          {
+            "en": "As-Sa'di hears three arguments in the phrase. If the Qur'an agrees with your books, nothing stands in the way of believing it, and people of scripture and knowledge are the most fitting to believe first. If you refuse it, the refusal comes back on what you hold, since it brought what Musa (AS) and 'Isa (AS) brought. And your own books carry the description and good news of this Prophet ﷺ, so refusing him means denying part of them, and whoever denies part has denied the whole.",
+            "bn": "সা'দী কথাটির মধ্যে তিনটি যুক্তি শোনেন। কুরআন যদি তোমাদের কিতাবের সঙ্গে মেলে, তবে তাতে ঈমান আনতে কোনো বাধা নেই। কিতাব আর ইলমের অধিকারীদেরই তো সবার আগে ঈমান আনা মানায়। আর যদি ফিরিয়ে দাও, সেই অস্বীকার গিয়ে পড়ে তোমাদের হাতের কিতাবের উপরেই, কারণ মূসা (আঃ) ও ঈসা (আঃ) যা এনেছিলেন, এও তা-ই এনেছে। তা ছাড়া তোমাদের কিতাবেই এই নবীর ﷺ বিবরণ ও সুসংবাদ আছে। তাঁকে না মানা মানে তার একটা অংশ অস্বীকার করা, আর যে অংশ অস্বীকার করে সে পুরোটাই অস্বীকার করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Answers for One Pronoun",
+          "bn": "এক সর্বনামের তিনটি উত্তর"
+        },
+        "p": [
+          {
+            "en": "Do not be the first to disbelieve in it: in what? Al-Qurtubi records three answers. Abu al-'Aliya says in Muhammad ﷺ. Ibn Jurayj says in the Qur'an, since the words what I have sent down already contain it. Others say in the Torah, since the words what is with you contain that. At-Tabari explains the thinking behind the third view: their Book commands them to follow Muhammad ﷺ, so to deny him is to deny their own Book.",
+            "bn": "'এর প্রথম অস্বীকারকারী হয়ো না', কিসের? কুরতুবী তিনটি উত্তর লিখে রাখেন। আবুল আলিয়া বলেন, মুহাম্মাদ ﷺ-এর। ইবন জুরাইজ বলেন, কুরআনের, কারণ 'আমি যা নাযিল করেছি' কথাটির ভেতরেই কুরআন আছে। অন্যরা বলেন, তাওরাতের, কারণ 'তোমাদের কাছে যা আছে' কথাটির ভেতরে তাওরাত আছে। এই শেষ মতের পেছনের ভাবনাটা তাবারী খুলে বলেন: তাদের কিতাবই তাদের মুহাম্মাদ ﷺ-এর অনুসরণ করতে বলে, তাই তাঁকে অস্বীকার করা মানে নিজেদের কিতাবকেই অস্বীকার করা।"
+          },
+          {
+            "en": "At-Tabari argues for the Qur'an. The verse opened by commanding belief in something sent down, and Muhammad ﷺ is a messenger who was sent, not a revelation that was sent down. Nor is he named openly in the verse. What they are told not to deny should be the very thing they were told to believe. Ibn Kathir reports this choice, then says that both the Qur'an and the Prophet ﷺ are correct answers, because neither can be denied without denying the other. As-Sa'di also names both.",
+            "bn": "তাবারী দাঁড়ান কুরআনের পক্ষে। তাঁর যুক্তি, আয়াতের শুরুতে হুকুম এসেছে নাযিল করা একটা কিছুর উপর ঈমান আনার। মুহাম্মাদ ﷺ তো প্রেরিত রাসূল, নাযিল করা ওহী নন। আয়াতে তাঁর নামও খোলাখুলি আসেনি। তাই যা মানতে বলা হয়েছে, যা অস্বীকার করতে মানা করা হচ্ছে তা সেই একই জিনিস হওয়ার কথা। ইবন কাসীর তাঁর এই মত উল্লেখ করেন। তারপর বলেন, কুরআন ও নবী ﷺ, দুটি উত্তরই সঠিক, কারণ একটিকে অস্বীকার করলে অন্যটিকেও অস্বীকার করা হয়। সা'দীও দুটির কথাই বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First, When Quraysh Came Earlier",
+          "bn": "কুরাইশ আগে, তবু 'প্রথম' কেন"
+        },
+        "p": [
+          {
+            "en": "The word first raises a question. Quraysh had already rejected the Qur'an in Makkah. So al-Qurtubi explains it as first among the People of the Book, because in a matter like this people look to them, as those thought to have knowledge. Ibn Kathir says the Jews of al-Madinah were the first of the Children of Israel whom the Qur'an addressed. Ibn 'Abbas (RA) gives the weight of it, in at-Tabari: when you have knowledge of it that others do not have.",
+            "bn": "'প্রথম' শব্দটা একটা প্রশ্ন তোলে। মক্কায় কুরাইশ তো আগেই কুরআন ফিরিয়ে দিয়েছিল। তাই কুরতুবী এর মানে করেন, আহলে কিতাবের মধ্যে প্রথম। কারণ এমন বিষয়ে মানুষ তাদের দিকেই তাকায়, ধরে নেয় তাদের কাছে ইলম আছে। ইবন কাসীর বলেন, বনি ইসরাইলের মধ্যে কুরআন সবার আগে সম্বোধন করেছিল মদীনার ইহুদিদের। কথাটার ওজন কোথায়, তাবারীর বর্ণনায় তা জানান ইবন আব্বাস (রাঃ): অথচ এ ব্যাপারে তোমাদের কাছে এমন ইলম আছে, যা অন্যদের কাছে নেই।"
+          },
+          {
+            "en": "At-Tabari stops at the grammar too. A whole group is addressed, so why is kafir, disbeliever, singular? After a word like awwal, he answers, a noun drawn from a verb stands in for man, whoever: do not be the first of whoever disbelieves in it. Such a word can be singular in form and plural in sense. Al-Qurtubi records another explanation, that a word is understood: the first group to disbelieve in it.",
+            "bn": "তাবারী ব্যাকরণেও থামেন। ডাকা হচ্ছে গোটা দলকে, তাহলে 'কাফির' শব্দটি একবচন কেন? তাঁর জবাব, আওয়ালের মতো শব্দের পরে ক্রিয়া থেকে আসা বিশেষ্য 'মান' শব্দের জায়গা নেয়, যার অর্থ 'যে কেউ'। মানে দাঁড়ায়: যারা একে অস্বীকার করে তাদের প্রথম হয়ো না। এমন শব্দ দেখতে একবচন, অর্থে বহুবচন হতে পারে। কুরতুবী আরেকটি ব্যাখ্যা উল্লেখ করেন, এখানে একটি শব্দ উহ্য আছে: এর প্রথম অস্বীকারকারী দল।"
+          },
+          {
+            "en": "Nobody should hear permission to be second. Al-Qurtubi says the aim is to forbid disbelief from first to last, and the first is named only because going ahead in it is graver. Ma'arif al-Qur'an says much the same. The Qur'an also turns this word the other way. In 26:51 the magicians hope to be forgiven because they were the first of the believers, and in 39:12 the Prophet ﷺ says he was commanded to be the first of the Muslims.",
+            "bn": "কেউ যেন এতে দ্বিতীয় হওয়ার অনুমতি না শোনে। কুরতুবী বলেন, উদ্দেশ্য হলো শুরু থেকে শেষ পর্যন্ত কুফরিই নিষেধ করা। প্রথমের কথা আলাদা করে এসেছে, কারণ এতে এগিয়ে থাকা আরও গুরুতর। মাআরিফুল কুরআনও প্রায় একই কথা বলে। শব্দটি কুরআনে উল্টো দিকেও মুখ করে আছে। ২৬:৫১ আয়াতে জাদুকররা ক্ষমার আশা করে, কারণ তারা ছিল মুমিনদের মধ্যে প্রথম। আর ৩৯:১২ আয়াতে নবী ﷺ বলেন, তাঁকে হুকুম করা হয়েছে মুসলিমদের মধ্যে প্রথম হতে।"
+          },
+          {
+            "en": "As-Sa'di finds do not be the first to disbelieve in it stronger than a plain do not disbelieve. To be first is to hurry towards the very thing that suited them least, and to carry, beside their own sin, the sin of those who later took them as an example. Al-Baghawi says the same: others will follow you, and you will return with your sins and theirs. 16:25 and 29:13 state the principle, and the article on 3:99 quotes a general narration on it from Sahih Muslim (2674), which the tafsirs read here do not attach to this verse.",
+            "bn": "সা'দীর কাছে 'এর প্রথম অস্বীকারকারী হয়ো না' কথাটি শুধু 'অস্বীকার কোরো না' বলার চেয়ে জোরালো। প্রথম হওয়া মানে এমন জিনিসের দিকে ছুটে যাওয়া, যা তাদের সবচেয়ে কম মানায়। আর নিজের গুনাহের সঙ্গে তাদের গুনাহও বয়ে বেড়ানো, যারা পরে তাদের দেখে শেখে। বাগাভীও তা-ই বলেন: অন্যরা তোমাদের পিছু নেবে, আর তোমরা ফিরবে নিজেদের ও তাদের গুনাহ নিয়ে। নীতিটা আছে ১৬:২৫ ও ২৯:১৩ আয়াতে। এ নিয়ে সহীহ মুসলিমের একটি সাধারণ বর্ণনা (২৬৭৪) উদ্ধৃত আছে ৩:৯৯ আয়াতের প্রবন্ধে, যদিও এখানে পড়া তাফসীরগুলো একে এ আয়াতের সঙ্গে জোড়েনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Buying a Price With Signs",
+          "bn": "আয়াত দিয়ে দাম কেনা"
+        },
+        "p": [
+          {
+            "en": "The Arabic puts the trade in a striking order: do not buy, with My signs, a small price. The signs are what is handed over, and the price is what is carried home. At-Tabari explains why he glosses it as do not sell: whoever buys a small price with the signs of Allah is a seller of the signs, since in any exchange each thing is sold by one side and bought by the other.",
+            "bn": "আরবিতে লেনদেনটা আসে চোখে পড়ার মতো এক ক্রমে: আমার আয়াত দিয়ে সামান্য দাম কিনো না। হাত থেকে চলে যাচ্ছে আয়াত, আর ঘরে আসছে দাম। তাবারী কেন এর মানে করেন 'বেচো না', তা নিজেই বোঝান। যে আল্লাহর আয়াত দিয়ে সামান্য দাম কেনে, সে আসলে আয়াতেরই বিক্রেতা। কারণ যেকোনো লেনদেনে একই জিনিস এক পক্ষ বেচে, আরেক পক্ষ কেনে।"
+          },
+          {
+            "en": "What was the trade? At-Tabari says it was leaving unexplained what their Book held about Muhammad ﷺ, in return for leadership over their followers and payment. As-Suddi says: do not take a small greed and conceal the name of Allah. Al-Qurtubi lists several views: bribes for altering the Prophet's ﷺ description, which he gives from al-Hasan and others; a regular allowance drawn on their knowledge; and teaching their religion for hire. Abu al-'Aliya too reads it as taking no wage. Al-Baghawi mentions yearly dues that some leaders feared to lose.",
+            "bn": "লেনদেনটা কী ছিল? তাবারী বলেন, তাদের কিতাবে মুহাম্মাদ ﷺ সম্পর্কে যা ছিল তা মানুষকে খুলে না বলা, বিনিময়ে অনুসারীদের উপর নেতৃত্ব আর পারিশ্রমিক। সুদ্দী বলেন: সামান্য লোভের জিনিস নিয়ে আল্লাহর নাম গোপন কোরো না। কুরতুবী কয়েকটি মত সাজান। নবী ﷺ-এর বিবরণ বদলে দেওয়ার জন্য ঘুষ, যা তিনি হাসান ও অন্যদের থেকে আনেন। ইলমের বিনিময়ে বাঁধা ভাতা। আর মজুরি নিয়ে নিজেদের ধর্ম শেখানো। আবুল আলিয়াও এর মানে করেন মজুরি না নেওয়া। বাগাভী বলেন বার্ষিক পাওনার কথা, যা হারানোর ভয় ছিল কিছু নেতার।"
+          },
+          {
+            "en": "Why small? Ibn Kathir brings Sa'id ibn Jubayr's answer: the signs are the Book sent down to them, and the small price is this world and its desires. He also carries al-Hasan al-Basri's saying, met in the article on 2:79, that the whole world is the small price. As-Sa'di looks at what they feared for: positions and livelihoods they imagined would be cut off if they believed. Imagined is the telling word. The loss was a forecast, while what they gave away to avoid it was real.",
+            "bn": "সামান্য কেন? ইবন কাসীর সাঈদ ইবন জুবাইরের জবাব আনেন: আয়াত মানে তাদের কাছে নাযিল করা কিতাব, আর সামান্য দাম মানে এই দুনিয়া ও তার যত চাওয়া। হাসান বসরীর কথাও তিনি আনেন, যা ২:৭৯ আয়াতের প্রবন্ধে এসেছে: গোটা দুনিয়াটাই সেই সামান্য দাম। সা'দী দেখেন তারা কী হারানোর ভয়ে ছিল: পদ আর রুজি, যা ঈমান আনলে বন্ধ হয়ে যাবে বলে তারা ধারণা করত। আসল কথা এই 'ধারণা' শব্দেই। ক্ষতিটা ছিল আশঙ্কা, অথচ তা এড়াতে যা তারা দিয়ে দিল তা ছিল সত্যিকারের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "May a Teacher Be Paid?",
+          "bn": "শিক্ষক কি মজুরি নিতে পারেন?"
+        },
+        "p": [
+          {
+            "en": "Jurists brought a question of their own to this clause: may someone be paid for teaching the Qur'an? Al-Qurtubi reports that az-Zuhri and a group of jurists said no. Teaching it, they held, is a duty that needs a pure intention, like prayer and fasting, and they cited this verse. Malik, ash-Shafi'i, Ahmad, Abu Thawr and most scholars allowed it. Their case, as he argues it, is that the verse addresses the Children of Israel, or concerns someone personally bound to teach who refuses until he is paid.",
+            "bn": "এ কথাটির কাছে ফকীহরা নিজেদের একটা প্রশ্ন নিয়ে এসেছেন: কুরআন শিখিয়ে কি পারিশ্রমিক নেওয়া যায়? কুরতুবী জানান, যুহরী ও একদল ফকীহ বলেছেন, না। তাঁদের মতে কুরআন শেখানো এমন দায়িত্ব, যাতে নামায-রোযার মতোই খাঁটি নিয়ত লাগে। দলিল হিসেবে তাঁরা এ আয়াতও এনেছেন। মালিক, শাফিঈ, আহমাদ, আবু সাওর ও অধিকাংশ আলেম অনুমতি দিয়েছেন। কুরতুবী তাঁদের পক্ষে যুক্তি দেন, আয়াতের সম্বোধন বনি ইসরাইলের প্রতি। অথবা কথাটা তার ব্যাপারে, শেখানো যার নিজের উপর ফরজ হয়ে গেছে, অথচ মজুরি না পেলে সে শেখাতে রাজি নয়।"
+          },
+          {
+            "en": "He also cites a narration that al-Bukhari records (5737) from Ibn 'Abbas (RA). A Companion recited al-Fatihah over a man who had been stung, in return for some sheep. His companions disliked it, and in al-Madinah they put the matter to the Prophet ﷺ, who said: 'The worthiest thing for which you have taken a wage is the Book of Allah' (our translation). Al-Qurtubi holds that this text settles the matter. The other side cites reports too, among them one in Abu Dawud about a bow given to a teacher.",
+            "bn": "তিনি একটি হাদীসও আনেন, যা বুখারী (৫৭৩৭) ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেছেন। একজন সাহাবি কয়েকটি ভেড়ার বিনিময়ে দংশনে কাতর এক লোকের উপর সূরা ফাতিহা পড়েছিলেন। তাঁর সঙ্গীরা ব্যাপারটা অপছন্দ করলেন। মদীনায় এসে তাঁরা নবী ﷺ-কে জানালে তিনি বললেন: 'তোমরা যেসব জিনিসের বিনিময়ে মজুরি নিয়েছ, তার মধ্যে সবচেয়ে উপযুক্ত হলো আল্লাহর কিতাব' (আমাদের অনুবাদ)। কুরতুবীর মতে এ ভাষ্যেই বিষয়টার মীমাংসা হয়ে যায়। অন্য পক্ষও কিছু বর্ণনা আনেন, তার মধ্যে আবু দাউদের একটি, এক শিক্ষককে দেওয়া ধনুক নিয়ে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an separates two things. Taking money to misinterpret or conceal the verses, so as to please people, is forbidden by consensus, and that is what the verse is about. A wage for teaching them correctly is, it says, a different question, on which the jurists differ. It adds that later Hanafi jurists, whose imam had not allowed it, came to permit it once teachers lost their support from the public treasury. This article leaves that ruling with the jurists.",
+            "bn": "মাআরিফুল কুরআন দুটি বিষয় আলাদা করে। মানুষকে খুশি করতে টাকা নিয়ে আয়াতের ভুল ব্যাখ্যা দেওয়া বা আয়াত গোপন করা সর্বসম্মতভাবে হারাম, আর আয়াতের কথা সেটা নিয়েই। ঠিকভাবে শেখানোর মজুরি, তার ভাষায়, আলাদা প্রশ্ন, যেখানে ফকীহদের মতভেদ আছে। মাআরিফ আরও জানায়, হানাফী মাযহাবের ইমাম এর অনুমতি দেননি। পরে বাইতুল মাল থেকে শিক্ষকদের ভাতা বন্ধ হয়ে গেলে সেই মাযহাবের পরবর্তী ফকীহরা অনুমতি দেন। এ প্রবন্ধ সেই বিধান ফকীহদের হাতেই রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Fear That Outweighs Loss",
+          "bn": "যে ভয় ক্ষতির ভয়কে ছাপিয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "The verse closes with wa iyyaya fattaqun. The article on 2:40 sets this ending beside the farhabun of that verse. Al-Baghawi says simply: fear Me. The Muyassar says: Me alone, so act in obedience to Me and leave disobedience. Ibn Kathir hears a warning against deliberately hiding the truth and showing its opposite, and brings Talq ibn Habib's definition of taqwa, quoted in the article on 33:1, where hope and fear both walk by a light from Allah.",
+            "bn": "আয়াত শেষ হয় ওয়া ইয়্যায়া ফাত্তাকূন দিয়ে। ২:৪০ আয়াতের প্রবন্ধে এই সমাপ্তিকে সেখানকার ফারহাবূন শব্দের পাশে রাখা হয়েছে। বাগাভী বলেন শুধু: আমাকে ভয় করো। মুয়াসসার বলে: কেবল আমাকেই, তাই আমার আনুগত্য করো আর আমার নাফরমানি ছাড়ো। ইবন কাসীর এতে শোনেন জেনেশুনে সত্য লুকানো আর তার উল্টোটা দেখানোর বিরুদ্ধে সতর্কবাণী। তিনি তাকওয়া নিয়ে তালক ইবন হাবীবের সংজ্ঞাও আনেন, যেখানে আশা আর ভয় দুটিই আল্লাহর দেওয়া আলোয় পথ চলে। সংজ্ঞাটি উদ্ধৃত আছে ৩৩:১ আয়াতের প্রবন্ধে।"
+          },
+          {
+            "en": "As-Sa'di ties the ending directly to the trade. If you are mindful of Allah alone, he writes, that will make you put faith in His signs ahead of the small price; and if you choose the small price, it is a sign that taqwa has departed from your hearts. So the last clause answers the clause before it. 5:44 joins them again: do not fear people but fear Me, and do not exchange My signs for a small price. A person afraid of losing income or standing is helped by a greater concern.",
+            "bn": "সা'দী এই সমাপ্তিকে সরাসরি সেই লেনদেনের সঙ্গে বাঁধেন। তিনি লেখেন, কেবল আল্লাহকে ভয় করলে সেই তাকওয়াই তোমাদের শেখাবে সামান্য দামের আগে তাঁর আয়াতের উপর ঈমানকে রাখতে। আর সামান্য দাম বেছে নিলে বোঝা যাবে, তাকওয়া তোমাদের অন্তর ছেড়ে চলে গেছে। শেষ কথাটা তাই আগের কথার জবাব। ৫:৪৪ আয়াত এ দুটিকে আবার পাশাপাশি আনে: মানুষকে নয়, আমাকে ভয় করো, আর আমার আয়াতের বদলে সামান্য দাম নিয়ো না। রুজি বা মান হারানোর ভয়ে যে কাতর, তার কাজে আসে আরও বড় এক ভাবনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What This Address Leaves Me",
+          "bn": "এ সম্বোধন থেকে আমার পাওনা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse addresses the Children of Israel of the Prophet's ﷺ time, and the commentators describe what some of their scholars and leaders did then. It licenses nothing against any living person or community, and gives no reason to suspect anyone for their descent or faith. The Qur'an itself does not judge all by some. 3:199 speaks of those among the People of the Book who believe in what was sent down to you and to them, humble before Allah, and who do not exchange His signs for a small price.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতের সম্বোধন নবী ﷺ-এর সময়কার বনি ইসরাইলের প্রতি। তাদের কিছু আলেম ও নেতা তখন কী করেছিল, তাফসীরকারেরা তারই বর্ণনা দেন। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই, বংশ বা ধর্মের কারণে কাউকে সন্দেহ করার কারণও নেই। কুরআন নিজেই কয়েকজনকে দিয়ে সবার বিচার করে না। ৩:১৯৯ আয়াতে আহলে কিতাবের এমন মানুষদের কথা আছে, যারা তোমাদের প্রতি ও তাদের প্রতি যা নাযিল হয়েছে তাতে ঈমান রাখে, আল্লাহর সামনে বিনয়ী থাকে, আর সামান্য দামে তাঁর আয়াত বেচে না।"
+          },
+          {
+            "en": "Al-Qurtubi turns the verse towards everyone else. Though it is particular to the Children of Israel, he writes, it takes in whoever does what they did: whoever accepts a bribe to change or cancel a right, or refuses to teach what he is bound to teach until he is paid. Both he and Ibn Kathir then bring Abu Dawud's narration (3664) on seeking sacred knowledge only for worldly gain. Abu Dawud adds no grading of his own in the text read here, and the wording is in the article on 26:109.",
+            "bn": "কুরতুবী আয়াতটিকে বাকি সবার দিকেও ফেরান। তিনি লেখেন, কথাটা বনি ইসরাইলের জন্য খাস হলেও, যে তাদের মতো কাজ করে সে-ও এর আওতায় পড়ে: যে কোনো হক বদলে দিতে বা বাতিল করতে ঘুষ নেয়, কিংবা যা শেখানো তার উপর ফরজ, মজুরি না পেলে তা শেখাতে চায় না। এরপর তিনি ও ইবন কাসীর দুজনেই আবু দাউদের হাদীস (৩৬৬৪) আনেন, শুধু দুনিয়ার লাভের জন্য দ্বীনের ইলম শেখা নিয়ে। এখানে পড়া পাঠে আবু দাউদ নিজে এর কোনো মান বলেননি। পুরো ভাষ্যটি আছে ২৬:১০৯ আয়াতের প্রবন্ধে।"
+          },
+          {
+            "en": "In an ordinary week the small price is rarely money. It is the room that would cool if I said what I know, or the friend I would rather not correct. Being first is rarely announced either: someone younger at home notices which prayer I let go. So take one thing Allah has already made clear to you and answer it before anyone else in the house does. Then ask, in words of our own that are not narrated: O Allah, let nothing I could gain be dearer to me than Your signs.",
+            "bn": "সাধারণ একটা সপ্তাহে সেই সামান্য দাম টাকার চেহারায় কমই আসে। আসে এমন আসর হয়ে, যেখানে জানা কথাটা বললে পরিবেশ ঠান্ডা হয়ে যাবে। আসে এমন বন্ধু হয়ে, যার ভুল ধরিয়ে দিতে মন চায় না। প্রথম হওয়াটাও ঢাক পিটিয়ে আসে না। ঘরের ছোট কেউ চুপচাপ দেখে নেয়, কোন নামাযটা আমি ছেড়ে দিলাম। তাই আল্লাহ আপনার কাছে আগেই স্পষ্ট করেছেন এমন একটি বিষয় বেছে নিন, ঘরের আর কেউ সাড়া দেওয়ার আগে আপনি সাড়া দিন। তারপর আমাদের নিজেদের ভাষায় চান, এ দোয়া হাদীসের নয়: হে আল্লাহ, আমার কোনো লাভ যেন আমার কাছে আপনার আয়াতের চেয়ে প্রিয় না হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "2:42-43": {
     "sections": [
       {
