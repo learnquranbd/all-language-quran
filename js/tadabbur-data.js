@@ -65209,6 +65209,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer the one who calls to Allah and turn back while forgiveness is offered, and when you invite others, lead with hope and want nothing for yourself.",
     "lessonBn": "আল্লাহর দিকে যিনি ডাকেন তাঁর ডাকে সাড়া দিন, ক্ষমার সুযোগ থাকতেই ফিরে আসুন। আর অন্যকে ডাকলে আশার কথা আগে বলুন, নিজের জন্য কিছু চাইবেন না।"
+  },
+  "10:20": {
+    "reflectionEn": "Why has no sign come down to him from his Lord? The question was put to the Prophet ﷺ by people who had already heard the Qur'an. He was not told to explain the delay or to promise a date. He was given three short sentences: the unseen belongs only to Allah; so wait; I am with you among those who wait. There is no guess in it, and no show of knowing more than he had been told. I find that hard to copy. When something I hoped for does not come, I want the reason, or at least the day. When someone asks me why, I would rather invent an answer than admit I have none. Can I say, Allah knows, and keep walking while I wait?",
+    "reflectionBn": "তাঁর রবের কাছ থেকে তাঁর ওপর কোনো নিদর্শন নামে না কেন? নবী ﷺ-কে এ প্রশ্ন করেছিল এমন মানুষ, যারা আগেই কুরআন শুনেছে। দেরির কারণ ব্যাখ্যা করতে তাঁকে বলা হয়নি, কোনো তারিখের কথা দিতেও নয়। তাঁকে শেখানো হলো ছোট তিনটি বাক্য: গায়েব শুধু আল্লাহরই; তাহলে অপেক্ষা করো; আমিও তোমাদের সঙ্গে অপেক্ষায় আছি। এতে কোনো আন্দাজ নেই, যতটুকু জানানো হয়েছে তার বেশি জানার ভানও নেই। এটুকু করা আমার জন্য কঠিন। কোনো আশা পূরণ না হলে আমি কারণটা জানতে চাই, না হয় অন্তত দিনটা। কেউ 'কেন' জিজ্ঞেস করলে 'জানি না' বলার চেয়ে বানিয়ে কিছু একটা বলে দেওয়া আমার কাছে সহজ লাগে। আমি কি বলতে পারি, আল্লাহই জানেন, আর অপেক্ষার সময়টাতেও পথ চলতে থাকতে পারি?",
+    "pointsEn": [
+      "Which unanswered \"why\" am I carrying, and can I leave its reason with Allah without pretending to know it?",
+      "When someone asks me why their hardship has not lifted, do I say \"I do not know\", or hand them a reason I made up?",
+      "Is there something Allah has already made clear to me, for which I keep asking one more proof?",
+      "What fills my waiting: following what I already know, or standing still until something happens?",
+      "When I am sure someone is wrong, can I leave the judgement with Allah without hoping for their ruin?"
+    ],
+    "pointsBn": [
+      "কোন 'কেন'-র জবাব আমি আজও পাইনি? জানার ভান না করে তার কারণটা কি আল্লাহর কাছে ছেড়ে দিতে পারি?",
+      "কেউ যখন জিজ্ঞেস করে তার কষ্ট কেন কাটছে না, আমি কি বলি 'আমি জানি না', নাকি নিজের বানানো একটা কারণ ধরিয়ে দিই?",
+      "এমন কোনো বিষয় কি আছে, যা আল্লাহ আমার কাছে আগেই পরিষ্কার করে দিয়েছেন, অথচ আমি আরও একটা প্রমাণ চেয়েই যাচ্ছি?",
+      "আমার অপেক্ষার সময়টা কী দিয়ে ভরা: যা জানি তা মেনে চলা, নাকি কিছু একটা ঘটার আশায় থেমে থাকা?",
+      "কেউ ভুল পথে আছে বলে নিশ্চিত হলেও কি আমি বিচারটা আল্লাহর হাতে ছেড়ে দিতে পারি, তার সর্বনাশ না চেয়ে?"
+    ],
+    "lessonEn": "What is hidden belongs to Allah: the reason, the hour and the outcome. Say so honestly when you do not know, and keep following what He has already made clear while you wait.",
+    "lessonBn": "যা আড়ালে তা আল্লাহর: কারণ, সময়, পরিণাম সবই। না জানলে সোজাসুজি বলুন জানি না, আর অপেক্ষার সময়টাতে মেনে চলুন যা তিনি আগেই পরিষ্কার করে দিয়েছেন।"
   }
 };
 

@@ -1843,6 +1843,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "Asked Again, Answered in Three Steps",
+          "bn": "আবার সেই দাবি, তিন ধাপে জবাব"
+        },
+        "p": [
+          {
+            "en": "Wa-yaquluna lawla unzila 'alayhi ayatun min rabbihi: and they say, why is a sign not sent down to him from his Lord? Al-Qurtubi and al-Baghawi take the speakers as the people of Makkah, at-Tabari as these idolaters. In 10:15 they had asked for a different Qur'an, or for this Qur'an changed. Now they ask for something besides it. The reply taught to the Prophet ﷺ moves in three steps: a fact, the unseen belongs only to Allah; a command, so wait; and a word about himself, I am with you among those who wait.",
+            "bn": "ওয়া ইয়াকূলূনা লাওলা উনযিলা আলাইহি আয়াতুম মির রাব্বিহ: তারা বলে, তাঁর রবের কাছ থেকে তাঁর ওপর কোনো নিদর্শন নামে না কেন? কুরতুবী ও বাগাভীর মতে কথাটা মক্কার লোকদের। তাবারী বলেন, এই মুশরিকদের। ১০:১৫ আয়াতে তারা চেয়েছিল অন্য এক কুরআন, নয়তো এই কুরআনেরই বদল। এবার চাইছে কুরআনের বাইরে অন্য কিছু। নবী ﷺ-কে শেখানো জবাবের তিনটি ধাপ। আগে একটা সত্য: গায়েব শুধু আল্লাহরই। তারপর একটা হুকুম: তাহলে অপেক্ষা করো। শেষে নিজের কথা: আমিও তোমাদের সঙ্গে অপেক্ষায় আছি।"
+          },
+          {
+            "en": "What did they mean by a sign? At-Tabari words it for them: a mark and a proof by which we may know that Muhammad is right in what he says. The Muyassar makes it a sign for the senses, al-Baghawi a sign of our own proposing, and al-Qurtubi a miracle other than this miracle, so even his gloss of the demand admits that a miracle was already there. The wonders the commentators list here, and why they were held back, are told in the reflections on 17:59, 17:90 and 29:50.",
+            "bn": "নিদর্শন বলতে তারা কী বোঝাচ্ছিল? তাবারী তাদের কথাটা এভাবে খুলে বলেন: এমন এক আলামত ও দলিল, যা দেখে আমরা জানব মুহাম্মাদ যা বলছেন তাতে তিনি সত্যের ওপর আছেন। মুয়াসসারের ভাষায় তা ইন্দ্রিয় দিয়ে ধরা যায় এমন নিদর্শন। বাগাভী বলেন, আমাদের নিজেদের প্রস্তাব করা নিদর্শন। কুরতুবী বলেন, এই মুজিযা ছাড়া অন্য কোনো মুজিযা। অর্থাৎ দাবিটা বোঝাতে গিয়েও মানা হয়ে যায় যে মুজিযা তাদের সামনে আগে থেকেই ছিল। তাফসীরকারেরা এখানে যেসব অলৌকিক জিনিসের নাম করেন, আর সেগুলো কেন দেওয়া হয়নি, সে আলোচনা আছে ১৭:৫৯, ১৭:৯০ ও ২৯:৫০ আয়াতের পাতায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Same Demand, Different Replies",
+          "bn": "দাবি এক, জবাব একাধিক"
+        },
+        "p": [
+          {
+            "en": "The Qur'an reports this demand several times in nearly the same words, and the reply changes with the place. In 6:37 it is that Allah is able to send down a sign, but most of them do not know. In 13:7 the Prophet ﷺ is told that he is only a warner, and for every people is a guide. In 13:27 Allah leaves astray whom He wills and guides to Himself whoever turns back. In 29:50 the signs are only with Allah.",
+            "bn": "এই দাবি কুরআনে কয়েকবার এসেছে, প্রায় একই শব্দে। জবাব কিন্তু সব জায়গায় এক নয়। ৬:৩৭ আয়াতে বলা হয়েছে, আল্লাহ নিদর্শন নামাতে সক্ষম, কিন্তু তাদের বেশির ভাগই জানে না। ১৩:৭ আয়াতে নবী ﷺ-কে বলা হয়, আপনি কেবল সতর্ককারী, আর প্রত্যেক জাতির জন্য আছে পথপ্রদর্শক। ১৩:২৭ বলছে, আল্লাহ যাকে চান পথহারা হতে দেন, আর যে তাঁর দিকে ফেরে তাকে নিজের দিকে পথ দেখান। ২৯:৫০ বলছে, নিদর্শন তো আল্লাহরই কাছে।"
+          },
+          {
+            "en": "10:20 answers with the unseen, and then with waiting. It does not say that no sign will come, nor that a sign will. It moves the matter to a place the askers cannot see into. So why should the unseen be an answer to a demand for a sign? The comparison of verses here is this article's own, but that question the commentators do answer, and not all in the same way.",
+            "bn": "১০:২০ জবাব দেয় গায়েবের কথা বলে, তারপর অপেক্ষার কথা বলে। কোনো নিদর্শন আসবে না, এমন কথা এখানে নেই। আসবে, এমন কথাও নেই। বিষয়টা শুধু সরে যায় এমন জায়গায়, যেখানে প্রশ্নকারীদের চোখ পৌঁছায় না। তাহলে নিদর্শনের দাবির জবাবে গায়েবের কথা কেন? আয়াতগুলোর তুলনাটা এ লেখার নিজের। তবে এই প্রশ্নের জবাব তাফসীরকারেরা দিয়েছেন, আর সবাই একভাবে দেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Part Is Hidden",
+          "bn": "আড়ালে আসলে কোনটুকু"
+        },
+        "p": [
+          {
+            "en": "For al-Baghawi, first, it is the reason that is hidden. He gives the Prophet ﷺ these words: you have only asked me about the unseen, and the unseen belongs only to Allah. Nobody knows why He did not do that; none knows it but He. On this reading the demand is taken as a real question, why has it not come, and the reply names Him who alone could answer it. The reason for the delay was not in their hands, and the Messenger ﷺ was not asked to guess at it.",
+            "bn": "বাগাভীর প্রথম ব্যাখ্যায় আড়ালে আছে কারণটা। তিনি নবী ﷺ-এর জবাব এভাবে সাজান: তোমরা তো আমার কাছে গায়েবের কথাই জানতে চাইলে, আর গায়েব শুধু আল্লাহরই। তিনি কেন তা করেননি, কেউ জানে না; জানেন কেবল তিনিই। এভাবে পড়লে দাবিটাকে ধরা হয় সত্যিকারের প্রশ্ন হিসেবে: নিদর্শন এল না কেন? আর জবাব নাম বলে দেয় তাঁর, যিনি ছাড়া এর উত্তর কেউ দিতে পারে না। দেরির কারণ তাদের হাতে ছিল না। রাসূল ﷺ-কেও তা আন্দাজ করতে বলা হয়নি।"
+          },
+          {
+            "en": "For al-Qurtubi it is the event: say, O Muhammad, the coming down of the sign is something unseen. Al-Baghawi records this too, after 'it is said', and adds the hour: none but Allah knows when it will come down. Read this way, the reply neither promises a sign nor rules it out. The demand had treated the sign as overdue. The answer is that nobody there could know such a thing, because its time had not been shown to them.",
+            "bn": "কুরতুবীর কাছে আড়ালে আছে ঘটনাটাই: হে মুহাম্মাদ, বলুন, নিদর্শন নেমে আসার বিষয়টা গায়েব। বাগাভীও 'বলা হয়' বলে এ কথা আনেন, সঙ্গে সময়ের কথাটাও যোগ করেন: কখন তা নামবে, আল্লাহ ছাড়া কেউ জানে না। এভাবে পড়লে জবাবটা কোনো নিদর্শনের কথা দেয় না, আবার নাকচও করে না। দাবির সুরে মনে হচ্ছিল, নিদর্শন আসার সময় যেন পার হয়ে গেছে। জবাব বলছে, সেখানে কারও পক্ষেই তা জানা সম্ভব ছিল না, কারণ সময়টা তাদের দেখানো হয়নি।"
+          },
+          {
+            "en": "The others speak of the whole matter. Ibn Kathir: the entire affair is Allah's, and He knows how things will end. As-Sa'di: His knowledge encompasses the states of His servants, and He manages them as that knowledge and His wondrous wisdom require. At-Tabari explains the word itself: the secret and hidden side of things, which none knows but Allah. The Muyassar draws the consequence: if He wills He does it, and if He wills He does not. Reason, hour, outcome: the readings overlap, and this article does not rank them.",
+            "bn": "অন্যরা বলেন গোটা বিষয়টার কথা। ইবন কাসীর: সব ব্যাপার আল্লাহর, কোন কাজের পরিণাম কী তা তিনিই জানেন। সা'দী: বান্দাদের সব অবস্থা তাঁর জ্ঞানের ঘেরে, আর তিনি তাদের পরিচালনা করেন সেই জ্ঞান ও অপূর্ব হিকমতের দাবি মতো। তাবারী শব্দটারই অর্থ বলে দেন: গায়েব হলো সব বিষয়ের গোপন ও লুকানো দিক, যা আল্লাহ ছাড়া কেউ জানে না। মুয়াসসার ফলটা টানে: তিনি চাইলে করেন, না চাইলে করেন না। কারণ, সময়, পরিণাম: ব্যাখ্যাগুলো একে অন্যের গায়ে গায়ে লেগে আছে। এ লেখা কোনোটাকে অন্যটার ওপরে রাখছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No One Else Arranges It",
+          "bn": "ব্যবস্থাপনায় আর কারও হাত নেই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not stop at knowledge. Nobody, he says, has any part in the managing: not in a ruling or a proof, not in an aim or a reason. The word proof matters in that list. People readily grant that rulings belong to Allah. These askers wanted to settle what would count as evidence and have it delivered, and as-Sa'di places the evidence, like the ruling, with Him. The reflection on 29:50 follows this thought of his further.",
+            "bn": "সা'দী জ্ঞানের কথায় থেমে যান না। তিনি বলেন, পরিচালনায় আর কারও কোনো অংশ নেই: হুকুমে নয়, দলিলে নয়, উদ্দেশ্যে নয়, কারণেও নয়। এই তালিকায় 'দলিল' শব্দটা খেয়াল করার মতো। হুকুম আল্লাহর, এ কথা মানুষ সহজেই মানে। কিন্তু এই প্রশ্নকারীরা ঠিক করে দিতে চাইছিল কোনটা দলিল বলে গণ্য হবে, আর সেটাই হাজির করাতে চাইছিল। সা'দী হুকুমের মতো দলিলকেও রাখেন আল্লাহরই হাতে। তাঁর এই ভাবনা আরও এগিয়েছে ২৯:৫০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Waiting for Sign or Verdict",
+          "bn": "অপেক্ষা নিদর্শনের, নাকি ফয়সালার"
+        },
+        "p": [
+          {
+            "en": "Fa-ntaziru, so wait: for what? The verse does not say, and the commentators give two answers. Al-Qurtubi and al-Baghawi put the sign first. Wait for it to come down, says al-Baghawi; al-Qurtubi completes the Prophet's ﷺ half, I am with you among those who wait for it to come down. On this reading both sides look toward the same thing, and neither is told its time. The wait grows out of the clause before it: the sign's coming is unseen, so it can only be waited for.",
+            "bn": "ফানতাযিরূ, তাহলে অপেক্ষা করো। কিসের অপেক্ষা? আয়াতে তা বলা নেই, তাফসীরকারেরা দুটি জবাব দেন। কুরতুবী ও বাগাভী আগে রাখেন নিদর্শনের কথা। বাগাভী বলেন, তা নেমে আসার অপেক্ষা করো। কুরতুবী নবী ﷺ-এর অংশটুকু পূর্ণ করেন এভাবে: আমিও তোমাদের সঙ্গে তা নেমে আসার অপেক্ষায় আছি। এভাবে পড়লে দুই পক্ষ একই জিনিসের দিকে তাকিয়ে, আর কখন আসবে তা কাউকেই বলা হয়নি। আগের কথা থেকেই অপেক্ষাটা আসে: নিদর্শনের আসা যখন গায়েব, তখন তার জন্য শুধু অপেক্ষাই করা যায়।"
+          },
+          {
+            "en": "At-Tabari gives the other. Wait, people, for Allah's judgement between us, by His hastening the punishment of whichever of us is in the wrong and making the party in the right prevail; I am with you among those who wait for that. The Muyassar is close to his words. Ibn Kathir ties it to their condition: if you will not believe until you see what you asked for, wait for Allah's judgement on me and on you. Al-Qurtubi and al-Baghawi record this meaning too, each after 'it is said', having put the sign first.",
+            "bn": "অন্য জবাব তাবারীর। হে লোকেরা, আমাদের মাঝে আল্লাহর ফয়সালার অপেক্ষা করো: আমাদের মধ্যে যে বাতিলের ওপর, তার শাস্তি তিনি ত্বরান্বিত করবেন, আর যে হকের ওপর, তাকে বিজয়ী করবেন। আমিও তোমাদের সঙ্গে তারই অপেক্ষায় আছি। মুয়াসসারের কথাও প্রায় এমন। ইবন কাসীর কথাটা জুড়ে দেন তাদের শর্তের সঙ্গে: যা চেয়েছ তা না দেখে যদি ঈমান না-ই আনো, তবে আমার আর তোমাদের ব্যাপারে আল্লাহর ফয়সালার অপেক্ষা করো। কুরতুবী ও বাগাভীও এ অর্থ আনেন, দুজনেই 'বলা হয়' বলে, নিদর্শনের কথাটা আগে রেখে।"
+          },
+          {
+            "en": "The choice changes what the reply is about. On the first reading it stays with the request: a sign may come, and its time is not ours to know. On the second it passes to the quarrel underneath. They wanted to know, as at-Tabari words it, whether Muhammad ﷺ was right, and the reply says that Allah will settle exactly that. This article keeps both.",
+            "bn": "কোনটা ধরা হচ্ছে, তাতে জবাবের বিষয়ই বদলে যায়। প্রথম ব্যাখ্যায় কথাটা দাবির সঙ্গেই থাকে: নিদর্শন আসতে পারে, কখন আসবে তা আমাদের জানার নয়। দ্বিতীয় ব্যাখ্যায় কথা পৌঁছায় তলার বিরোধে। তাবারীর ভাষায় তারা জানতে চাইছিল মুহাম্মাদ ﷺ সত্যের ওপর আছেন কি না। জবাব বলছে, ঠিক সেটারই মীমাংসা আল্লাহ করবেন। এ লেখা দুটি ব্যাখ্যাই রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Parties Under One Judgement",
+          "bn": "দুই পক্ষ, একই বিচারের নিচে"
+        },
+        "p": [
+          {
+            "en": "The second reading has an even-handed sound. At-Tabari does not have the Prophet ﷺ say your punishment; he has him say the punishment of whichever of us is in the wrong. As-Sa'di hears both sides in it as well: each waits for the other to meet what he deserves, so look and see who will have the good end. This is not doubt about who is right. The Prophet ﷺ is content to have the matter judged by Allah, and to stand under that judgement together with those who deny him.",
+            "bn": "দ্বিতীয় ব্যাখ্যার সুরে একটা সমতা আছে। তাবারীর বর্ণনায় নবী ﷺ 'তোমাদের শাস্তি' বলেন না, বলেন আমাদের মধ্যে যে বাতিলের ওপর তার শাস্তি। সা'দীও এতে দুই পক্ষকেই দেখেন: প্রত্যেকে অপেক্ষায় আছে, অন্যজন তার প্রাপ্যটা পাক; কাজেই দেখো, শুভ পরিণাম কার হয়। কে সত্যের ওপর, সে ব্যাপারে এখানে কোনো সন্দেহ নেই। নবী ﷺ আল্লাহর বিচারেই সন্তুষ্ট, আর যারা তাঁকে অস্বীকার করছে তাদের সঙ্গে একই বিচারের সামনে দাঁড়াতেও রাজি।"
+          },
+          {
+            "en": "Hud (AS) says the same words to 'Ad in 7:71, and they return as a warning in 10:102; 52:31 has nearly the same with another verb. Those verses have reflections of their own. What belongs to 10:20 is its ground. By this article's own comparison, of these four only here does the command to wait follow a statement about the unseen. In Surah Hud the wait comes first, in 11:122, and the unseen after it, in 11:123.",
+            "bn": "একই কথা ৭:৭১ আয়াতে হূদ (আঃ) বলেন আদ জাতিকে, ১০:১০২ আয়াতে তা ফিরে আসে সতর্কবাণী হয়ে, আর ৫২:৩১ প্রায় একই কথা বলে অন্য ক্রিয়ায়। সেসব আয়াতের আলাদা আলোচনা আছে। ১০:২০ আয়াতের নিজস্বতা তার ভিত্তিতে। তুলনাটা এ লেখার নিজের: এই চারটির মধ্যে শুধু এখানেই অপেক্ষার হুকুম এসেছে গায়েবের কথার পরে। সূরা হূদে অপেক্ষা আসে আগে, ১১:১২২ আয়াতে, আর গায়েবের কথা তার পরে, ১১:১২৩ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Names Badr",
+          "bn": "তাবারী বলেন বদরের কথা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave the judgement in the future. Allah did that, he writes, and judged between them and him by having them killed by the sword on the day of Badr. None of the other commentaries read here names a day for this verse. Al-Qurtubi and al-Baghawi speak only of the right being made to prevail over the wrong, and as-Sa'di leaves his readers looking toward the outcome. The verse's own words fix no time, which suits an answer that begins with the unseen.",
+            "bn": "তাবারী ফয়সালাকে ভবিষ্যতে ফেলে রাখেন না। তিনি লেখেন, আল্লাহ তা করেছেন: বদরের দিন তলোয়ারে তাদের নিহত করে তাদের ও নবী ﷺ-এর মাঝে ফয়সালা করে দিয়েছেন। এখানে পড়া অন্য তাফসীরগুলো এ আয়াতে কোনো দিনের নাম করে না। কুরতুবী ও বাগাভী শুধু বলেন বাতিলের ওপর হকের বিজয়ী হওয়ার কথা, আর সা'দী পাঠককে পরিণামের দিকে তাকিয়ে থাকতে বলেন। আয়াতের নিজের শব্দ কোনো সময় বেঁধে দেয় না। যে জবাবের শুরু গায়েব দিয়ে, তার সঙ্গে এটাই মানায়।"
+          },
+          {
+            "en": "Ibn Kathir looks back instead: they had already seen greater than what they asked for, the splitting of the moon (54:1). Had they been asking to be guided, he says, Allah would have answered them, a point the reflections on 29:50 and 17:90 take up. For people whom no sign would move he cites 10:96 and 10:97, from this same surah. He also mentions a choice the Prophet ﷺ was given over such requests, naming no collection; the reflection on 17:59 covers that subject.",
+            "bn": "ইবন কাসীর তাকান পেছনের দিকে: তারা যা চেয়েছিল তার চেয়ে বড় নিদর্শন আগেই দেখেছে, চাঁদ দুভাগ হওয়া (৫৪:১)। তিনি বলেন, তারা হিদায়াত পেতে চাইলে আল্লাহ সাড়া দিতেন; এ কথা আছে ২৯:৫০ ও ১৭:৯০ আয়াতের আলোচনায়। কোনো নিদর্শনেই যাদের মন গলবে না, তাদের নিয়ে তিনি এই সূরারই ১০:৯৬ ও ১০:৯৭ আনেন। এমন দাবির ব্যাপারে নবী ﷺ-কে বেছে নেওয়ার সুযোগ দেওয়ার কথাও তিনি বলেন, কোনো সংকলনের নাম করেন না। বিষয়টা আছে ১৭:৫৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Reply Does Not Permit",
+          "bn": "যে অনুমতি এই জবাবে নেই"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here quotes a hadith from a named collection for this verse, so none is added. What several of them agree on is the spirit of the asking. Ibn Kathir, as-Sa'di and the Muyassar call the askers obstinate, and Ibn Kathir adds that they were not asking in order to be guided. That describes the deniers of Makkah whom the verse answers, and it stays with them.",
+            "bn": "এখানে পড়া কোনো তাফসীরই এ আয়াতের সঙ্গে কোনো সংকলনের নাম করে হাদীস আনে না, তাই এখানেও কিছু যোগ করা হলো না। তবে দাবিটার মেজাজ নিয়ে কয়েকজনের কথা মেলে। ইবন কাসীর, সা'দী ও মুয়াসসার প্রশ্নকারীদের বলেন একগুঁয়ে। ইবন কাসীর আরও বলেন, হিদায়াত পাওয়ার জন্য তারা চাইছিল না। এ বর্ণনা মক্কার সেই অস্বীকারকারীদের, আয়াত যাদের জবাব দিচ্ছে, আর তা তাদের মধ্যেই সীমিত।"
+          },
+          {
+            "en": "The verse licenses nothing against any living person or community. Someone who asks an honest question about Allah, about revelation or about their own pain is not making this demand, and Ibn Kathir's remark on those who ask to be guided is on their side. Nor does 'so wait' give anyone leave to forecast punishment for a neighbour or a nation, or to hope for it. In at-Tabari's reading the judgement is Allah's to give. How another person's story will end is part of the unseen too.",
+            "bn": "এ আয়াত আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না। আল্লাহ, ওহী বা নিজের কষ্ট নিয়ে যে সৎ মনে প্রশ্ন করে, তার প্রশ্ন এই দাবির মতো নয়। যারা হিদায়াত চেয়ে প্রশ্ন করে, ইবন কাসীরের কথাটা তো তাদেরই পক্ষে। 'তাহলে অপেক্ষা করো' কথাটাও কাউকে প্রতিবেশী বা কোনো জাতির শাস্তির ভবিষ্যদ্বাণী করার ছাড়পত্র দেয় না, তা কামনা করারও নয়। তাবারীর ব্যাখ্যায় ফয়সালা দেওয়ার মালিক আল্লাহ। অন্য একজনের জীবনের শেষটা কেমন হবে, তা-ও গায়েবেরই অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When I Have No Answer",
+          "bn": "যখন আমার কাছে জবাব নেই"
+        },
+        "p": [
+          {
+            "en": "Much of what people ask when they are hurt has this shape. Why did the help not come? When will it? How will this end? The readings above place all three with Allah: the reason, the hour and the outcome. With a grieving friend, or alone at night, it is tempting to supply an explanation on His behalf. The Prophet ﷺ, pressed by hostile questioners, was not taught to do that. I do not know, Allah knows, can be said with full faith, and it is safer than a guess passed off as His reason.",
+            "bn": "কষ্টে থাকা মানুষের অনেক প্রশ্নের চেহারা এমনই। সাহায্য এল না কেন? কবে আসবে? এর শেষ কোথায়? উপরের ব্যাখ্যাগুলো তিনটিকেই আল্লাহর কাছে রাখে: কারণ, সময় আর পরিণাম। শোকে ভেঙে পড়া বন্ধুর পাশে, কিংবা রাতে একা নিজের সঙ্গে, আল্লাহর হয়ে একটা ব্যাখ্যা দাঁড় করাতে ইচ্ছে হয়। বিরোধীদের চাপের মুখেও নবী ﷺ-কে তা শেখানো হয়নি। 'আমি জানি না, আল্লাহ জানেন', কথাটা পূর্ণ ঈমান নিয়েই বলা যায়। নিজের আন্দাজকে তাঁর কারণ বলে চালিয়ে দেওয়ার চেয়ে এটা নিরাপদও।"
+          },
+          {
+            "en": "The wait is not empty either. The last verse of this surah, 10:109, tells the Prophet ﷺ to follow what is revealed to him and be patient until Allah judges. That is the work that fills the time between question and verdict, and it needs no new sign to begin. The prayer due today, the promise already made, the wrong I already know is wrong: none of these is hidden. What is out of sight can be left with Allah. Has my attention this week gone there, or to what He has already shown me?",
+            "bn": "অপেক্ষার সময়টা ফাঁকাও নয়। এই সূরার শেষ আয়াত, ১০:১০৯, নবী ﷺ-কে বলে: আপনার কাছে যা ওহী হয় তা মেনে চলুন, আর আল্লাহ ফয়সালা করা পর্যন্ত সবর করুন। প্রশ্ন আর ফয়সালার মাঝের সময়টা ভরে রাখে এই কাজ, আর তা শুরু করতে নতুন কোনো নিদর্শন লাগে না। আজকের ওয়াক্তের নামাজ, আগে দেওয়া কথা, যে অন্যায়কে আমি অন্যায় বলেই জানি: এর কোনোটাই গায়েব নয়। যা আড়ালে, তা আল্লাহর ওপর ছেড়ে দেওয়া যায়। এ সপ্তাহে আমার মন কি পড়ে ছিল সেদিকেই, নাকি যা তিনি আগেই দেখিয়ে দিয়েছেন তার দিকে?"
+          }
+        ]
+      }
+    ]
+  },
   "10:21": {
     "sections": [
       {
