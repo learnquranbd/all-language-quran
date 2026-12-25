@@ -67167,6 +67167,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Lean on Allah, who hears and answers, and test your other hopes today, because a hope you invented for yourself cannot come to your help when you need it.",
     "lessonBn": "ভরসা রাখুন আল্লাহর উপর, যিনি শোনেন ও সাড়া দেন। আর বাকি আশাগুলো আজই যাচাই করে নিন, কারণ নিজের বানানো আশা দরকারের দিনে সাহায্য করতে আসে না।"
+  },
+  "25:16": {
+    "reflectionEn": "The verse before this one said that the Garden has been promised. This one opens the promise and shows what is inside: whatever they wish, a stay that does not end, and a word given by your Lord, a promise to be asked for. That last part is surprising. If Allah has already promised, why would anyone still ask? Yet the believers in the Qur'an do ask, and they ask for the thing they were promised. Asking shows that the heart wants the gift and trusts the One who offered it. Most of us remember to ask for health, for work, for a door to open. The Garden slips off the list, as if it would take care of itself. Put it back today, in your own words.",
+    "reflectionBn": "আগের আয়াত জানিয়েছে, জান্নাতের ওয়াদা দেওয়া হয়ে গেছে। এই আয়াত সেই ওয়াদা খুলে দেখায় ভেতরে কী আছে: যা মন চাইবে তা-ই, এমন থাকা যার শেষ নেই, আর তোমার রবের দেওয়া কথা, যে ওয়াদা চেয়ে নেওয়ার। শেষের এই কথাটুকু অবাক করে দেয়। আল্লাহ যদি কথা দিয়েই রেখেছেন, তবে আবার চাওয়া কেন? অথচ কুরআনের মুমিনরা চায়, আর ঠিক সেটাই চায় যার ওয়াদা তারা পেয়েছে। চাওয়া মানে মন জিনিসটার জন্য টান অনুভব করে, আর যিনি দেবেন বলেছেন তাঁর উপর ভরসা রাখে। সুস্থতা, কাজ, কোনো বন্ধ দরজা খুলে যাওয়া, এসব চাইতে আমাদের মনে থাকে। জান্নাতটাই তালিকা থেকে পড়ে যায়, যেন ওটা আপনা-আপনি হয়ে যাবে। আজ নিজের ভাষায় তাকে আবার তালিকায় তুলুন।",
+    "pointsEn": [
+      "When did I last ask Allah for the Garden itself, and not only for things along the way?",
+      "Which of Allah's promises do I say I believe, yet live as though it might not come?",
+      "If my days could speak, what would they be asking Him for?",
+      "For whom could I ask this today without their ever knowing?",
+      "Is someone still waiting to ask me about a promise I made?"
+    ],
+    "pointsBn": [
+      "শেষ কবে আমি আল্লাহর কাছে খোদ জান্নাত চেয়েছি, শুধু পথের দরকারি জিনিসগুলো নয়?",
+      "আল্লাহর কোন ওয়াদা আমি মুখে বিশ্বাস করি, অথচ চলি এমনভাবে যেন তা না-ও আসতে পারে?",
+      "আমার দিনগুলো কথা বলতে পারলে তাঁর কাছে কী চাইত?",
+      "আজ কার জন্য আমি এই দোয়া করতে পারি, যে কোনোদিন তা জানবেও না?",
+      "আমার দেওয়া কোনো কথার খোঁজ নিতে কেউ কি এখনো অপেক্ষায় আছে?"
+    ],
+    "lessonEn": "Allah's promise of the Garden is certain, and He lets you ask Him for it. Ask in words, and let the way you live ask for it too.",
+    "lessonBn": "জান্নাতের ব্যাপারে আল্লাহর ওয়াদা নিশ্চিত, তবু তিনি আপনাকে তা চাইতে দেন। মুখে চান, আর আপনার চলাফেরাও যেন সেটাই চায়।"
   }
 };
 

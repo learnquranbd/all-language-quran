@@ -1339,6 +1339,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Promise Holds",
+          "bn": "ওয়াদার ভেতরে কী আছে"
+        },
+        "p": [
+          {
+            "en": "Lahum fiha ma yasha'una khalidin: for them in it is whatever they wish, and they abide there. The verse before named the Garden of Eternity and said that it had been promised to the God-fearing (25:15). This verse carries it on. At-Tabari fills in the pronouns: for these God-fearing people, in the Garden Allah promised them, is what they wish. The question that opens the passage and the name of that Garden belong to the reflection on 25:15. Here the promise is opened.",
+            "bn": "লাহুম ফীহা মা ইয়াশাঊনা খালিদীন: সেখানে তাদের জন্য আছে যা তারা চাইবে, আর সেখানেই তারা থেকে যাবে। আগের আয়াত চিরস্থায়ী জান্নাতের নাম নিয়েছে, বলেছে মুত্তাকীদের এর ওয়াদা দেওয়া হয়েছে (২৫:১৫)। এই আয়াত সেখান থেকেই এগোয়। সর্বনামগুলো কার দিকে, তাবারী তা ধরিয়ে দেন: এই মুত্তাকীদের জন্য, আল্লাহর ওয়াদা করা সেই জান্নাতে, আছে তাদের চাওয়ার সবকিছু। কথার শুরুতে যে প্রশ্ন, আর ওই জান্নাতের নামের যে অর্থ, তার আলোচনা আছে ২৫:১৫ আয়াতের লেখায়। এখানে ওয়াদাটা খুলে দেখানো হচ্ছে।"
+          },
+          {
+            "en": "By our own count the verse has ten Arabic words, in two equal halves. The first five say what these people have. The other five say what stands behind it: kana 'ala rabbika wa'dan mas'ula, it is upon your Lord a promise asked for. Most of the commentaries read here stay longest with the last word, mas'ul. Asked for by whom, and when? Or does it mean something other than a request? They do not all give the same answer.",
+            "bn": "আমাদের গণনায় আয়াতটিতে দশটি আরবি শব্দ, সমান দুই ভাগে। প্রথম পাঁচটি বলে এই মানুষগুলো কী পাবে। বাকি পাঁচটি বলে এর পেছনে কী আছে: কানা আলা রাব্বিকা ওয়া'দাম মাসঊলা, এ তোমার রবের উপর এমন ওয়াদা যা চাওয়া হয়। এখানে পড়া তাফসীরগুলোর বেশির ভাগই সবচেয়ে বেশি সময় দেয় শেষ শব্দ মাসঊল-কে। চাওয়া হয়, কিন্তু কে চায়, কখন চায়? নাকি শব্দটার অর্থ চাওয়া নয়, অন্য কিছু? সবার জবাব এক নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Top of the List",
+          "bn": "তালিকার সবচেয়ে উপরে"
+        },
+        "p": [
+          {
+            "en": "Whatever they wish: at-Tabari explains it as what souls desire and what eyes delight in, words that recall 43:71. Al-Qurtubi says only: of the bliss. Ibn Kathir names food and drink, clothing and homes, mounts and sights, and other things that no eye has seen, no ear has heard and no heart has imagined. The hadith behind that last phrase is given in the reflections on 25:15 and 32:17, and how far such a wish can reach is followed at 16:31.",
+            "bn": "যা তারা চাইবে: তাবারীর ব্যাখ্যায় তা হলো মন যা কামনা করে আর চোখ যাতে জুড়ায়। কথাটা ৪৩:৭১ আয়াতকে মনে করিয়ে দেয়। কুরতুবী শুধু বলেন, নিয়ামতের মধ্য থেকে। ইবন কাসীর নাম ধরে বলেন খাবার ও পানীয়, পোশাক ও ঘর, বাহন ও দৃশ্যের কথা। তারপর আরও এমন সব জিনিস, যা কোনো চোখ দেখেনি, কোনো কান শোনেনি, কোনো অন্তরে যার ভাবনাও আসেনি। শেষের কথাটা যে হাদীস থেকে, তা আছে ২৫:১৫ ও ৩২:১৭ আয়াতের লেখায়। আর এমন চাওয়া কত দূর যেতে পারে, সে আলোচনা ১৬:৩১ আয়াতে।"
+          },
+          {
+            "en": "As-Sa'di's list is the longest, and it climbs. He glosses they wish as they ask for, with their hopes and their will fastened to it. Then he counts: food and drink, high palaces, gardens and fruit, rivers they direct wherever they like, moving voices, visits between friends, the enjoyment of meeting those they love. Higher than all of that, he says, is looking at the Face of the merciful Lord, hearing His speech, being near Him, happy in His pleasure and safe from His anger. The reflections on 10:26 and 75:23 treat that sight.",
+            "bn": "সবচেয়ে লম্বা তালিকা সা'দীর, আর তা ধাপে ধাপে উপরে ওঠে। তারা চাইবে কথাটার অর্থ তিনি করেন, তারা তলব করবে, তাদের আশা আর ইচ্ছা যার সঙ্গে জড়িয়ে থাকবে। তারপর গুনতে থাকেন: খাবার ও পানীয়, উঁচু প্রাসাদ, বাগান আর ফল, এমন নদী যা তারা যেদিকে খুশি বইয়ে নেবে, মন ছুঁয়ে যাওয়া সুর, ভাই-বন্ধুদের দেখা-সাক্ষাৎ, প্রিয়জনকে কাছে পাওয়ার আনন্দ। তাঁর কথায়, এ সবকিছুর উপরে আছে দয়াময় রবের চেহারার দিকে তাকানো, তাঁর কথা শোনা, তাঁর কাছে থাকা, তাঁর সন্তুষ্টিতে সুখী হওয়া আর তাঁর অসন্তুষ্টি থেকে নিরাপদ থাকা। সেই দেখার আলোচনা ১০:২৬ ও ৭৫:২৩ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Leaves the Other",
+          "bn": "কেউ কাউকে ছেড়ে যাবে না"
+        },
+        "p": [
+          {
+            "en": "Khalidin, abiding. At-Tabari gives it two sides: they do not pass away from the Garden, and its bliss does not pass away from them. A good thing here can end in either way. The house stands and its owner has died, or the owner lives and the house is gone. His gloss shuts both doors. Ibn Kathir adds that they will want no move away from it, the words of 18:108. As-Sa'di goes a step further: this bliss lasts, and it also increases as time passes. In 25:15 a word from this same root described the Garden; here it describes the people in it.",
+            "bn": "খালিদীন, চিরকাল থাকবে। তাবারী এর দুটি দিক দেখান: তারা জান্নাত থেকে সরে যাবে না, আর জান্নাতের নিয়ামতও তাদের থেকে সরে যাবে না। দুনিয়ার ভালো জিনিস দুভাবেই ফুরায়। কখনো বাড়ি দাঁড়িয়ে থাকে, মালিক চলে যান। কখনো মালিক বেঁচে থাকেন, বাড়ি থাকে না। তাবারীর ব্যাখ্যা দুই পথই বন্ধ করে দেয়। ইবন কাসীর যোগ করেন, তারা সেখান থেকে সরতেও চাইবে না। কথাটা ১৮:১০৮ আয়াতের। সা'দী আরও এক ধাপ এগোন: এই নিয়ামত শুধু টিকেই থাকে না, সময়ের সঙ্গে বাড়তেও থাকে। ২৫:১৫ আয়াতে এই একই মূলের শব্দ ছিল জান্নাতের পরিচয়, এখানে তা জান্নাতের মানুষদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked For in This World",
+          "bn": "দুনিয়ায় থাকতেই চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Who asked? At-Tabari answers: the believers did, in this world, when they said, grant us what You promised us through Your messengers (3:194). He then puts the line in his own words. Giving the believers the Garden of Eternity in the Hereafter was a promise Allah made them for their obeying Him in this world and for their asking Him for it. Al-Baghawi glosses the word as matlub, sought, and explains it in the same way with the same verse. Two things, then, stand beside the promise: a life of obedience, and a request.",
+            "bn": "কে চেয়েছিল? তাবারীর জবাব: মুমিনরা, এই দুনিয়াতেই, যখন তারা বলেছিল, তোমার রাসূলদের মাধ্যমে আমাদের যে ওয়াদা দিয়েছ তা আমাদের দাও (৩:১৯৪)। তারপর তিনি পুরো কথাটা নিজের ভাষায় বলেন। আখিরাতে মুমিনদের চিরস্থায়ী জান্নাত দেওয়া ছিল আল্লাহর ওয়াদা। এ ওয়াদা তিনি দিয়েছেন দুনিয়ায় তারা তাঁর আনুগত্য করেছে বলে, আর তাঁর কাছে তা চেয়েছে বলে। বাগাভী শব্দটার অর্থ করেন মাতলূব, যা তলব করা হয়েছে। একই আয়াত এনে তিনি একই ব্যাখ্যা দেন। ওয়াদার পাশে তাহলে দাঁড়িয়ে আছে দুটি জিনিস: আনুগত্যের জীবন, আর একটি চাওয়া।"
+          },
+          {
+            "en": "At-Tabari supports this from Ibn 'Abbas (RA), through 'Ata' al-Khurasani: they asked for what He had promised them, and sought its fulfilment. Ibn Kathir has the saying from Ibn 'Abbas by way of 'Ata' too, but in another form. There it is not an account of what people did. It is a call to do it: ask for what you were promised, and it will be fulfilled. The first form looks back on the asking; the second invites it. In both, the promise and the request belong together.",
+            "bn": "এর পক্ষে তাবারী আতা খুরাসানীর সূত্রে ইবন আব্বাস (রাঃ)-এর কথা আনেন: আল্লাহ তাদের যে ওয়াদা দিয়েছিলেন তারা তা চাইল, আর তা পূরণের আবেদন করল। ইবন কাসীরও কথাটা আতার মাধ্যমেই ইবন আব্বাস থেকে এনেছেন, তবে অন্য রূপে। সেখানে মানুষ কী করেছিল তার বিবরণ নেই, আছে করার ডাক: তোমাদের যে ওয়াদা দেওয়া হয়েছে তা চাও, পূরণ করা হবে। প্রথম রূপ পেছনের চাওয়ার দিকে তাকায়, দ্বিতীয়টি চাইতে ডাকে। দুটোতেই ওয়াদা আর চাওয়া একসঙ্গে বাঁধা।"
+          },
+          {
+            "en": "Al-Qurtubi brings two more early voices. Al-Kalbi says that Allah promised the believers the Garden as a reward for their deeds, so they asked Him for that promise in the words of 3:194. Zayd ibn Aslam says that they asked Allah for the Garden in this world and turned to Him in du'a with longing, so in the Hereafter He answered them and gave them what they sought. This, al-Qurtubi remarks, goes back to the first view. Why ask for a thing already promised? The reflection on 40:55 records an answer: the asking is itself worship.",
+            "bn": "কুরতুবী আরও দুজন আদি তাফসীরকারের কথা আনেন। কালবী বলেন, আল্লাহ মুমিনদের আমলের প্রতিদান হিসেবে জান্নাতের ওয়াদা দিয়েছেন, তাই তারা ৩:১৯৪ আয়াতের ভাষায় সেই ওয়াদা চেয়েছে। যায়দ ইবন আসলাম বলেন, তারা দুনিয়ায় আল্লাহর কাছে জান্নাত চেয়েছে, আগ্রহ নিয়ে দোয়ায় তাঁর দিকে ঝুঁকেছে। তাই আখিরাতে তিনি তাদের ডাকে সাড়া দিলেন, যা চেয়েছিল তা-ই দিলেন। কুরতুবীর মন্তব্য, এ কথা প্রথম মতেই গিয়ে মেলে। যার ওয়াদা হয়েই গেছে তা আবার চাওয়া কেন? ৪০:৫৫ আয়াতের লেখায় তার একটা জবাব আছে: চাওয়াটাই ইবাদত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Measured Like Daily Bread",
+          "bn": "রুজির মতোই মেপে রাখা"
+        },
+        "p": [
+          {
+            "en": "Ibn Zayd's explanation, in at-Tabari, begins on the same ground. They asked Him for it in this world, he says, and He gave them what He had promised when they asked Him to give it. Then he sets beside it the food we eat. Allah fixed the provisions of His servants in the earth before He created them, and made them sustenance for those who ask; in the same way He fixed this upon their asking. And he recited 41:10, where the earth's provisions are measured out, alike for those who ask.",
+            "bn": "ইবন যায়দের ব্যাখ্যাও তাবারীতে আছে। শুরুটা একই জায়গা থেকে। তিনি বলেন, তারা দুনিয়ায় তাঁর কাছে তা চেয়েছে, আর চাওয়ার পর তিনি তাদের ওয়াদার জিনিস দিয়েছেন। এরপর পাশে রাখেন আমাদের রোজকার খাবার। বান্দাদের সৃষ্টি করার আগেই আল্লাহ জমিনে তাদের রিজিক ঠিক করে রেখেছেন, যারা চায় তাদের খোরাক বানিয়েছেন। তেমনি এটাও তিনি ঠিক করেছেন তাদের চাওয়ার উপর। তারপর তিনি পড়লেন ৪১:১০ আয়াত, যেখানে জমিনের খোরাক মেপে দেওয়া হয়েছে, যারা চায় তাদের জন্য সমানভাবে।"
+          },
+          {
+            "en": "The reflection on 41:10 sets out the readings of that closing phrase, his among them. What he adds here is the likeness. Food was measured out before there was anyone to be hungry, and people still plough, sow and pray for rain. Nobody leaves the field alone because provision is decreed. To leave the Garden out of our du'a because it has been promised would make as little sense. That application is ours, not Ibn Zayd's.",
+            "bn": "৪১:১০ আয়াতের শেষ কথাটা কে কীভাবে পড়েছেন, তাঁর পাঠসহ সে আলোচনা ওই আয়াতের লেখায় আছে। এখানে তিনি যোগ করেন তুলনাটা। খিদে পাওয়ার মতো কেউ আসার আগেই খাবার মাপা হয়ে গেছে। তবু মানুষ জমি চষে, বীজ বোনে, বৃষ্টির জন্য দোয়া করে। রিজিক লেখা আছে বলে কেউ মাঠ ফেলে রাখে না। তাহলে ওয়াদা হয়ে গেছে বলে দোয়া থেকে জান্নাত বাদ দেওয়াও চলে না। এই প্রয়োগটুকু আমাদের, ইবন যায়দের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Voices That Ask",
+          "bn": "আরও যারা চায়"
+        },
+        "p": [
+          {
+            "en": "Muhammad ibn Ka'b al-Qurazi hears someone else in the word. The angels ask for it on the believers' behalf: Our Lord, admit them to the gardens of 'Adn which You have promised them (40:8). Al-Baghawi, al-Qurtubi and Ibn Kathir all carry his view. Set his verse beside at-Tabari's, and we notice a likeness: in 3:194 people say what You promised us, and in 40:8 angels say which You have promised them. The reflection on 40:8 follows the angels' prayer through.",
+            "bn": "মুহাম্মাদ ইবন কা'ব কুরাযী শব্দটার মধ্যে শোনেন অন্য কারও গলা। মুমিনদের হয়ে তা চান ফেরেশতারা: হে আমাদের রব, তাদের আদন জান্নাতে দাখিল করো, যার ওয়াদা তুমি তাদের দিয়েছ (৪০:৮)। বাগাভী, কুরতুবী ও ইবন কাসীর তিনজনই তাঁর মতটা এনেছেন। তাঁর আয়াত আর তাবারীর আয়াত পাশাপাশি রাখলে একটা মিল আমাদের চোখে পড়ে। ৩:১৯৪ আয়াতে মানুষ বলে, আমাদের যে ওয়াদা দিয়েছ। ৪০:৮ আয়াতে ফেরেশতারা বলেন, তাদের যে ওয়াদা দিয়েছ। ফেরেশতাদের দোয়াটির পুরো আলোচনা ৪০:৮ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Abu Hazim, in Ibn Kathir, moves the asking to the Day itself. When the Day of Resurrection comes, the believers will say: Our Lord, we did for You what You commanded us, so fulfil for us what You promised us. That, he says, is the promise asked for. As-Sa'di names no time. Allah's God-fearing servants, he says, ask Him for it with the tongue of their state and the tongue of their speech. None of these commentators says that his answer rules out the others, and this page does not choose between them.",
+            "bn": "ইবন কাসীরের তাফসীরে আবু হাযিম এই চাওয়াকে নিয়ে যান খোদ কিয়ামাতের দিনে। সেদিন মুমিনরা বলবে: হে আমাদের রব, তুমি আমাদের যা আদেশ করেছিলে আমরা তোমার জন্য তা করেছি, এবার আমাদের যে ওয়াদা দিয়েছিলে তা পূরণ করো। তাঁর মতে এটাই সেই চাওয়া ওয়াদা। সা'দী কোনো সময়ের কথা বলেন না। তাঁর ভাষায়, আল্লাহর মুত্তাকী বান্দারা তাঁর কাছে তা চায় অবস্থার ভাষায়, আবার মুখের ভাষায়ও। এঁদের কেউই বলেন না যে তাঁর জবাবে অন্যদের জবাব বাতিল হয়ে যায়। এ লেখাও কোনো একটা বেছে নেয় না।"
+          },
+          {
+            "en": "As-Sa'di leaves the two tongues unexplained. We hear them this way, and the reading is only ours: words ask when the hands are raised, and a state asks when a life leans towards what it says it wants. Someone who prays for the Garden, then guards the next prayer and gives back what he owes, has asked in both ways.",
+            "bn": "এই দুই ভাষা বলতে কী বোঝায়, সা'দী তা খুলে বলেন না। একভাবে শোনা যায়, আর এ শুধু আমাদেরই বোঝা: হাত তুললে মুখ চায়, আর জীবন যখন নিজের চাওয়া জিনিসের দিকে ঝুঁকে চলে তখন অবস্থা চায়। যে জান্নাতের দোয়া করে, তারপর পরের ওয়াক্তের নামাজ আগলে রাখে আর কারও পাওনা ফিরিয়ে দেয়, সে চাইল দুই ভাষাতেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Due, Even If Unasked",
+          "bn": "কেউ না চাইলেও পাওনা"
+        },
+        "p": [
+          {
+            "en": "There is another answer, and in it the word does not depend on any request. At-Tabari reports it from some of the scholars of Arabic: wa'dan mas'ula means a promise that is due, since a thing that can be asked for is owed even if nobody asks, like a debt. They compared it with what the Arabs say: I will surely give you a thousand, a promise to be asked for, meaning that it is yours by right, so you may ask for it. Ibn Kathir explains that it must take place and must be, and cites their view.",
+            "bn": "আরেকটা জবাবও আছে, যেখানে শব্দটা কারও চাওয়ার উপর নির্ভর করে না। আরবি ভাষার কয়েকজন আলিম থেকে তাবারী তা বর্ণনা করেন: ওয়া'দাম মাসঊলা মানে অবধারিত ওয়াদা। কারণ যা চাওয়ার হক আছে, কেউ না চাইলেও তা পাওনা থাকে, ঋণের মতো। তাঁরা আরবদের একটা কথার সঙ্গে একে মেলান: আমি তোমাকে এক হাজার দেবই, চেয়ে নেওয়ার মতো ওয়াদা। অর্থাৎ এ তোমার হক, তাই তুমি চাইতে পারো। ইবন কাসীরের ব্যাখ্যা, এ ঘটতেই হবে, না হয়ে পারে না। তারপর তিনি ওই আলিমদের মতটা উল্লেখ করেন।"
+          },
+          {
+            "en": "Al-Qurtubi records it under it is said, in two shades. In the first, the promise is due even if it is never asked for. In the second, it is due to you, and so you ask for it. What separates this from the earlier readings is order. There people ask, and the promise is named after their asking. Here the promise stands firm by itself, and whoever asks is asking for something already certain. The commentaries leave both answers in place.",
+            "bn": "কুরতুবী এ মত আনেন 'বলা হয়' বলে, দুটি রূপে। প্রথম রূপে, কেউ কোনোদিন না চাইলেও ওয়াদাটা পাওনা। দ্বিতীয় রূপে, এ তোমার পাওনা, আর সে জন্যই তুমি তা চাও। আগের ব্যাখ্যাগুলোর সঙ্গে এর তফাত আসলে কোনটা আগে তা নিয়ে। সেখানে মানুষ চায়, আর সেই চাওয়া থেকেই ওয়াদার নাম। এখানে ওয়াদা নিজের জোরেই পাকা, আর যে চায় সে চায় এমন কিছু যা আগেই নিশ্চিত। তাফসীরগুলো দুই জবাবকেই নিজের জায়গায় রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word He Gave Himself",
+          "bn": "তাঁর নিজেরই দেওয়া কথা"
+        },
+        "p": [
+          {
+            "en": "Kana 'ala rabbika: it is upon your Lord. How can something be upon Allah? Ibn Kathir leads up to the phrase in this way: it is part of the promise of Allah, by which He favoured them and was good to them, and that is why He said these words. The Muyassar ends its comment: and Allah does not break His promise. The certainty, then, comes from His own word and His own favour, not from a claim anyone holds against Him. The reflection on 11:6, where provision too is said to be upon Allah, gives the commentators' explanations of that word.",
+            "bn": "কানা আলা রাব্বিকা: এ তোমার রবের উপর। আল্লাহর উপর আবার কিছু থাকে কী করে? ইবন কাসীর কথাটায় পৌঁছান এভাবে: এ আল্লাহর সেই ওয়াদার অংশ, যা দিয়ে তিনি তাদের উপর অনুগ্রহ করেছেন, তাদের প্রতি ইহসান করেছেন, আর এ কারণেই তিনি এ কথা বলেছেন। মুয়াসসার শেষ করে এই বলে: আল্লাহ তাঁর ওয়াদা ভাঙেন না। নিশ্চয়তাটা তাহলে আসে তাঁর নিজের কথা আর নিজের অনুগ্রহ থেকে, তাঁর উপর কারও কোনো দাবি থেকে নয়। ১১:৬ আয়াতে রিজিকের বেলায়ও বলা হয়েছে তা আল্লাহর উপর। শব্দটার ব্যাখ্যা তাফসীরকারেরা কীভাবে করেছেন, তা আছে ওই আয়াতের লেখায়।"
+          },
+          {
+            "en": "Our own search of the Qur'an adds two small things. The words kana 'ala rabbika come only twice, here and in 19:71. There they carry a decree; here they carry a promise. And mas'ulan, in this form, comes four times. In 17:34, 17:36 and 33:15 it belongs to the reckoning: people are asked about their pledges, and about their hearing, sight and heart. Only here is it said of what Allah gives. There the question comes to us. Here, on the first readings above, the asking goes from us to Him.",
+            "bn": "কুরআনে আমরা নিজেরা খুঁজে আরও দুটি ছোট জিনিস পাই। কানা আলা রাব্বিকা কথাটা এসেছে মাত্র দুবার, এখানে আর ১৯:৭১ আয়াতে। সেখানে তা বয়ে আনে এক ফয়সালা, এখানে এক ওয়াদা। আর মাসঊলান শব্দটা এই রূপে আছে চারটি জায়গায়। ১৭:৩৪, ১৭:৩৬ ও ৩৩:১৫ আয়াতে তা হিসাবের শব্দ: মানুষকে জিজ্ঞেস করা হবে তাদের অঙ্গীকার নিয়ে, তাদের কান, চোখ আর অন্তর নিয়ে। কেবল এখানেই শব্দটা এসেছে আল্লাহর দানের বেলায়। ওখানে প্রশ্ন আসে আমাদের দিকে। এখানে, উপরের প্রথম ব্যাখ্যাগুলো ধরলে, চাওয়া যায় আমাদের কাছ থেকে তাঁর দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Line in the Prayer",
+          "bn": "নামাজের ভেতরে একটি চাওয়া"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here names a hadith for this verse. A general narration in Sunan Abu Dawud (792), not told about it, lets us hear such asking. Abu Dawud gives no grading there, so only its gist is given here. Some of the Companions report that a man told the Prophet ﷺ what he says in his prayer: after the tashahhud he asks Allah for the Garden and seeks refuge from the Fire. The murmured prayers of the Prophet ﷺ and of Mu'adh, he said, were beyond him. The answer he received is that their murmuring, too, goes around it.",
+            "bn": "এখানে পড়া কোনো তাফসীরই এ আয়াতের সঙ্গে কোনো হাদীসের নাম নেয় না। সুনান আবু দাউদের (৭৯২) একটি সাধারণ বর্ণনা আছে, এ আয়াত নিয়ে নয়, তবে তাতে এমন চাওয়া শোনা যায়। আবু দাউদ সেখানে কোনো মান উল্লেখ করেননি, তাই এখানে শুধু মূল কথাটুকু। কয়েকজন সাহাবী বর্ণনা করেন, এক লোক নবী ﷺ-কে জানায় সে নামাজে কী বলে: তাশাহহুদের পর সে আল্লাহর কাছে জান্নাত চায়, আর জাহান্নাম থেকে আশ্রয় চায়। নবী ﷺ আর মুআয যেভাবে গুনগুন করে দোয়া করেন, তা তার আসে না, সে এ কথাও বলে। জবাবে সে শোনে, তাঁদের গুনগুনও এরই চারপাশে।"
+          },
+          {
+            "en": "As we hear it, the answer puts the man's single line at the centre of the longer prayers too. Another general narration, in al-Bukhari (2790), tells those who ask Allah to ask for al-Firdaws; the reflection on 23:11 gives its wording. Whatever words a person has are enough to begin with, and what he asks for may be the highest there is.",
+            "bn": "আমরা যেমন বুঝি, জবাবটা লোকটির ওই এক লাইনের চাওয়াকেই রাখল অন্যদের লম্বা দোয়ারও ঠিক মাঝখানে। বুখারীর (২৭৯০) আরেকটি সাধারণ বর্ণনায় বলা হয়েছে, আল্লাহর কাছে চাইলে ফিরদাউস চাও। তার শব্দগুলো আছে ২৩:১১ আয়াতের লেখায়। যার মুখে যেটুকু কথা আছে, শুরু করতে সেটুকুই যথেষ্ট। আর যা চাইবে, তা হতে পারে সবচেয়ে উঁচুটাই।"
+          },
+          {
+            "en": "As-Sa'di does not end his comment with an explanation. Having said that the God-fearing ask for this promise in speech, he turns to Allah and asks, hoping to be made one of those for whom He has written the best and more, the words of 10:26. The verse leaves the same door open to whoever has just read it. Ask for the Garden now, in any language. Ask it for someone you love, as the angels do. Then let one thing you do today ask for it too.",
+            "bn": "সা'দী তাঁর আলোচনা ব্যাখ্যা দিয়ে শেষ করেন না। মুত্তাকীরা মুখের ভাষায় এই ওয়াদা চায়, এ কথা বলার পর তিনি নিজেই আল্লাহর দিকে ফিরে চাইতে শুরু করেন। তাঁর আশা, আল্লাহ তাঁকে তাদের একজন করবেন যাদের জন্য তিনি লিখে রেখেছেন কল্যাণ এবং আরও বেশি, ১০:২৬ আয়াতের কথায়। এইমাত্র যিনি আয়াতটি পড়লেন, তাঁর জন্যও সেই দরজা খোলা। এখনই জান্নাত চান, যে ভাষায় পারেন। প্রিয় কারও জন্যও চান, ফেরেশতারা যেমন চান। তারপর আজকের একটা কাজও যেন সেটাই চায়।"
+          }
+        ]
+      }
+    ]
+  },
   "25:17-18": {
     "sections": [
       {
