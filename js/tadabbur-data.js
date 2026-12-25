@@ -64273,6 +64273,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Fear Allah in how you treat someone who is waiting, above all a pregnant woman: do not stretch her burden, help her carry it, and trust Him for the ease He promises.",
     "lessonBn": "যিনি অপেক্ষায় আছেন, বিশেষ করে গর্ভবতী মায়ের সঙ্গে আচরণে আল্লাহকে ভয় করুন। তাঁর ভার বাড়াবেন না, বইতে হাত লাগান, আর আল্লাহর ওয়াদা করা সহজতার উপর ভরসা রাখুন।"
+  },
+  "64:16": {
+    "reflectionEn": "So fear Allah as much as you are able. The sentence measures me by my own reach, not by someone else's. On days when I am ill, tired or short of money, that is a mercy: what is truly beyond me is not being asked. It is also a quiet question, because I know how early I usually stop. Then come three things to do with that strength: listen, obey, spend. The last one says who gains: it is good for yourselves. And the verse knows what gets in the way. It is not only an empty purse. It is a soul that closes its fist. Willpower alone does not open that fist. I can ask Allah to protect me from it, and then give something today.",
+    "reflectionBn": "কাজেই তোমরা যতটা পারো আল্লাহকে ভয় করো। কথাটা আমাকে মাপে আমার নিজের সাধ্য দিয়ে, অন্য কারও সাধ্য দিয়ে নয়। যেদিন আমি অসুস্থ, ক্লান্ত বা হাতে টাকা নেই, সেদিন এ বড় দয়া। যা সত্যিই আমার নাগালের বাইরে, তা আমার কাছে চাওয়াই হচ্ছে না। আবার এর ভেতরে নীরব এক প্রশ্নও আছে, কারণ আমি জানি সাধারণত কত তাড়াতাড়ি থেমে যাই। এরপর সেই শক্তি দিয়ে করার তিনটি কাজ: শোনো, মানো, খরচ করো। শেষ কাজটিতে লাভ কার, তাও বলা আছে: তোমাদের নিজেদেরই ভালো। বাধাটা কোথায়, আয়াত তাও জানে। সমস্যা শুধু খালি পকেট নয়। সমস্যা সেই মন, যা মুঠো বন্ধ করে রাখে। শুধু ইচ্ছার জোরে এ মুঠো খোলে না। আল্লাহর কাছে এ থেকে রক্ষা চাইতে পারি, তারপর আজই কিছু দিতে পারি।",
+    "pointsEn": [
+      "Where do I say 'I am not able' when the honest words would be 'I do not want to'?",
+      "Which duty have I dropped altogether because I could not do all of it, and which part of it can I still do?",
+      "When I hear the Qur'an, do I listen in order to act, or only to have heard it?",
+      "Who has a claim on my money, a relative, a neighbour, someone in need, that I have been slow to meet?",
+      "Whom have I judged for doing too little, without knowing how much strength they had?"
+    ],
+    "pointsBn": [
+      "কোথায় আমি বলি 'আমি পারি না', অথচ সত্যি কথাটা হলো 'আমার ইচ্ছা করে না'?",
+      "পুরোটা পারি না বলে কোন আমলটা একেবারেই ছেড়ে দিয়েছি? তার কতটুকু এখনো আমি করতে পারি?",
+      "কুরআন যখন শুনি, আমল করার জন্য শুনি, নাকি শুধু শোনা হলো বলে শুনি?",
+      "আমার সম্পদে কার হক আছে, কোনো আত্মীয়, প্রতিবেশী বা অভাবী মানুষ, যা দিতে আমি দেরি করছি?",
+      "কার আমল কম দেখে তাকে বিচার করেছি, অথচ তার কতটুকু শক্তি ছিল তা জানতামই না?"
+    ],
+    "lessonEn": "Give Allah the full measure of what you can do, without despair over what you cannot, and ask Him to free your soul from the grip that keeps it from giving.",
+    "lessonBn": "যতটা পারেন তার পুরোটা আল্লাহর জন্য দিন, যা পারেন না তা নিয়ে হতাশ হবেন না। আর যে কৃপণতা মনকে দিতে দেয় না, তা থেকে তাঁর কাছেই রক্ষা চান।"
   }
 };
 

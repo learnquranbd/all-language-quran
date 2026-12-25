@@ -1215,6 +1215,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "64:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Commands, One Promise",
+          "bn": "চার আদেশ, এক সুসংবাদ"
+        },
+        "p": [
+          {
+            "en": "Fattaqu Allaha ma istata'tum wa-sma'u wa ati'u wa anfiqu khayran li-anfusikum: so fear Allah as much as you are able, and listen, and obey, and spend; it is good for yourselves. The verse is sixteen words in the Arabic, and four of them are commands. A promise closes it: whoever is protected from the shuhh, the stinginess, of his own soul, those are the successful. The two verses before it, 64:14 and 64:15, name the pull of home and property, and each has its own reflection. This verse says what to do about that pull.",
+            "bn": "ফাত্তাকুল্লাহা মাস্তাতা'তুম ওয়াসমাঊ ওয়া আতীঊ ওয়া আনফিকূ খাইরাল লিআনফুসিকুম: কাজেই যতটা পারো আল্লাহকে ভয় করো, শোনো, মানো আর খরচ করো, তাতে তোমাদের নিজেদেরই ভালো। আরবিতে আয়াতটি ষোলো শব্দের। তার চারটিই আদেশ। শেষে আছে সুসংবাদ: নিজের নফসের শুহহ বা কৃপণতা থেকে যাদের রক্ষা করা হয়, তারাই সফলকাম। ঠিক আগের দুই আয়াত, ৬৪:১৪ ও ৬৪:১৫, ঘর আর সম্পদের টানটাকে চিনিয়ে দেয়। দুটিরই আলাদা আলোচনা আছে। সেই টান নিয়ে কী করতে হবে, তা বলে এ আয়াত।"
+          },
+          {
+            "en": "At-Tabari opens the first command into its parts. Beware of Allah and fear His punishment, and keep clear of His torment by carrying out what He made obligatory, by leaving what He forbade, and by doing what brings you near to Him. As-Sa'di gives the short form: taqwa is following His commands and avoiding His prohibitions. So the fear in this verse shows in what a person does all day, and is not only a feeling. At-Tabari states the limit: as far as you are able and your capacity reaches. As-Sa'di says Allah has tied the command to ability and power.",
+            "bn": "প্রথম আদেশটি তাবারী ভাগে ভাগে খুলে দেন। আল্লাহর ব্যাপারে সাবধান হও, তাঁর শাস্তিকে ভয় করো। তাঁর আযাব থেকে দূরে থাকো ফরজ আদায় করে, নাফরমানি ছেড়ে দিয়ে, আর যে কাজ তাঁর কাছে নিয়ে যায় তা করে। সা'দী বলেন অল্প কথায়: তাকওয়া মানে তাঁর আদেশ মানা আর নিষেধ এড়িয়ে চলা। তাই এ আয়াতে ভয় শুধু মনের অনুভূতি নয়, তা সারা দিনের কাজে দেখা যায়। সীমাটা তাবারী বলেন এভাবে: যতটা তোমরা পারো, যত দূর তোমাদের সাধ্য পৌঁছায়। সা'দী বলেন, আল্লাহ আদেশটিকে সামর্থ্য আর ক্ষমতার সঙ্গে বেঁধে দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As Far as Your Strength Goes",
+          "bn": "শক্তি যত দূর যায়"
+        },
+        "p": [
+          {
+            "en": "Ma istata'tum sets a limit, and the commentators hear effort inside it. Ibn Kathir glosses it with two nouns, your exertion and your capacity. Al-Baghawi uses one verb: as far as you can manage. The Muyassar turns the phrase into the command itself: put your exertion and your capacity into the fear of Allah. Read this way, the words ask for whatever a person really has, not for how little will do. The measure is each listener's own strength, so the amount will differ from person to person and from week to week.",
+            "bn": "মাস্তাতা'তুম কথাটি সীমা টানে, আর তাফসীরকারেরা সেই সীমার ভেতরে চেষ্টার ডাকও শোনেন। ইবন কাসীর এর অর্থ করেন দুটি শব্দে: তোমাদের চেষ্টা আর তোমাদের সামর্থ্য। বাগাভী বলেন একটি শব্দে: যতটা তোমরা পেরে ওঠো। মুয়াসসার একে আদেশের মূল কথাই বানিয়ে দেয়: আল্লাহর তাকওয়ায় তোমাদের চেষ্টা ও সামর্থ্য ঢেলে দাও। এভাবে পড়লে প্রশ্নটা আর এই থাকে না যে কত কমে চলে। প্রশ্ন হয়, মানুষটির কাছে সত্যিই কতটুকু আছে। মাপকাঠি প্রত্যেকের নিজের শক্তি। তাই পরিমাণ একেক মানুষের একেক রকম, একেক সপ্তাহেও একেক রকম।"
+          },
+          {
+            "en": "As-Sa'di draws a rule from the phrase. Every duty a servant is unable to perform falls away from him; and if he can do part of what is commanded and not the rest, he does the part he can, and the rest falls away. He supports it with a saying of the Prophet ﷺ that Ibn Kathir also brings here, from al-Bukhari and Muslim. Its gist is that what he commands is to be done as far as one is able, while what he forbids is to be left alone. The full wording is in the reflection on 4:66 (Sahih al-Bukhari 7288).",
+            "bn": "এ কথা থেকে সা'দী একটি মূলনীতি বের করেন। বান্দা যে ওয়াজিব পালনে অক্ষম, তা তার উপর থেকে নেমে যায়। আর আদেশের কিছু অংশ পারলে ও কিছু অংশ না পারলে, যা পারে তা সে করবে, বাকিটা তার উপর থাকে না। দলিল হিসেবে তিনি আনেন নবী ﷺ-এর একটি কথা, যা ইবন কাসীরও এখানে বুখারী ও মুসলিমের সহীহ থেকে আনেন। তার সারকথা: তিনি যা আদেশ করেন তা সাধ্যমতো করতে হবে, আর যা নিষেধ করেন তা ছেড়ে দিতে হবে। পুরো কথাটি আছে ৪:৬৬ আয়াতের আলোচনায় (সহীহ বুখারী ৭২৮৮)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Swollen Heels, Blistered Foreheads",
+          "bn": "ফোলা গোড়ালি, কপালে ঘা"
+        },
+        "p": [
+          {
+            "en": "Why was the limit spelled out? Sa'id ibn Jubayr tells it this way. When the command of 3:102 came down, to fear Allah with the fear that is His due, the work grew hard on the people. They stood so long that their heels swelled and their foreheads broke into sores. Then Allah sent down, to lighten the load on the Muslims: fear Allah as much as you are able. Ibn Kathir gives the report with Ibn Abi Hatim's chain and states no grading. Al-Qurtubi records it too, under a reading that ties the phrase to voluntary worship and charity.",
+            "bn": "সীমাটা মুখে বলে দেওয়ার দরকার হলো কেন? সাঈদ ইবন জুবায়র ঘটনাটা বলেন এভাবে। ৩:১০২ আয়াতে যখন আদেশ এল আল্লাহকে তাঁর হক অনুযায়ী ভয় করার, তখন আমল মানুষের জন্য কঠিন হয়ে গেল। তাঁরা এত দীর্ঘ সময় দাঁড়ালেন যে পায়ের গোড়ালি ফুলে গেল, কপালে ঘা হয়ে গেল। তখন মুসলিমদের ভার হালকা করতে আল্লাহ নাযিল করলেন: যতটা পারো আল্লাহকে ভয় করো। ইবন কাসীর বর্ণনাটি আনেন ইবন আবী হাতিমের সনদে, তবে মান বলেন না। কুরতুবীও এটি উল্লেখ করেন, এমন এক ব্যাখ্যার সঙ্গে যা কথাটিকে নফল ইবাদত আর সদকার সঙ্গে জোড়ে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, in its note on 64:16 to 64:18, describes the same moment without naming a narrator. The Companions found the words of 3:102 very hard, since no one can give Allah all the taqwa that is His due, and this verse made clear that nobody is charged with more than he can bear. Al-Qurtubi adds a careful note from al-Mawardi. If that report is not established, al-Mawardi says, the phrase may mean that a person forced into a sin is not held to account for it, because he was not able to guard himself against it.",
+            "bn": "৬৪:১৬ থেকে ৬৪:১৮ আয়াতের আলোচনায় মাআরিফুল কুরআন একই কথা বলে, তবে কোনো বর্ণনাকারীর নাম নেয় না। ৩:১০২-এর কথা সাহাবীদের কাছে খুব কঠিন লেগেছিল, কারণ আল্লাহর যতটা হক ততটা তাকওয়া কারও পক্ষে সম্ভব নয়। এ আয়াত জানিয়ে দিল, সাধ্যের বাইরে কারও উপর কিছু চাপানো হয় না। কুরতুবী মাওয়ারদীর একটি সতর্ক কথাও জুড়ে দেন। ওই বর্ণনা যদি প্রমাণিত না হয়, তবে কথাটির অর্থ এমনও হতে পারে: যাকে জোর করে গুনাহ করানো হয়েছে, তাকে সে জন্য ধরা হবে না, কারণ তা থেকে বাঁচার সামর্থ্য তার ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Acting on Both Verses",
+          "bn": "দুই আয়াতেই আমল"
+        },
+        "p": [
+          {
+            "en": "Does this verse then abrogate 3:102? Sa'id ibn Jubayr, Qatadah, al-Baghawi and several others say it does; Ibn 'Abbas (RA) says it does not. The reflections on 3:102 and 22:78 open up the question. What belongs here is at-Tabari's own conclusion. He finds in the words of 64:16 no clear proof of abrogation, since 3:102 could itself mean: fear Allah as is His due, in what you are able. Nor, he says, is abrogation reported from the Messenger of Allah ﷺ. So both verses must be acted on together.",
+            "bn": "তাহলে এ আয়াত কি ৩:১০২-কে রহিত করেছে? সাঈদ ইবন জুবায়র, কাতাদা, বাগাভী ও আরও কয়েকজন বলেন, হ্যাঁ। ইবন আব্বাস (রাঃ) বলেন, না। ৩:১০২ ও ২২:৭৮ আয়াতের আলোচনায় প্রশ্নটি খুলে বলা আছে। এখানে বলার মতো কথা তাবারীর নিজের সিদ্ধান্ত। তাঁর মতে ৬৪:১৬-এর শব্দে রহিত হওয়ার স্পষ্ট প্রমাণ নেই। কারণ ৩:১০২-এর অর্থও হতে পারে: তোমাদের সাধ্যের ভেতরে আল্লাহকে তাঁর হক অনুযায়ী ভয় করো। তিনি বলেন, রাসূলুল্লাহ ﷺ থেকেও রহিত হওয়ার কথা আসেনি। তাই দুই আয়াতের উপরেই একসঙ্গে আমল করতে হবে।"
+          },
+          {
+            "en": "Two opposite answers here end in the same mercy. Qatadah, who holds that 3:102 was abrogated, explains the fear that is His due in this way: that Allah be obeyed and not disobeyed. Then, he says, Allah lightened the load of His servants. At-Tabari, who finds no clear proof of abrogation, can still read the limit of ability inside 3:102 itself. Ma'arif al-Qur'an says it of taqwa as such: it too is to be kept as far as a person is able. None of the three leaves anyone owing more than he has. Which answer is right is not settled here.",
+            "bn": "দুই বিপরীত উত্তর এখানে এসে মেলে একই দয়ায়। কাতাদার মতে ৩:১০২ রহিত। যে ভয় আল্লাহর হক, তার অর্থ তিনি করেন এভাবে: আল্লাহর আনুগত্য করা হবে, নাফরমানি করা হবে না। তিনি বলেন, এরপর আল্লাহ বান্দাদের ভার হালকা করে দিলেন। তাবারী রহিত হওয়ার স্পষ্ট প্রমাণ দেখেন না, তবু তাঁর মতে ৩:১০২-এর ভেতরেও সাধ্যের সীমাটি ধরা যায়। মাআরিফুল কুরআন কথাটি বলে তাকওয়া নিয়েই: তাকওয়াও রক্ষা করতে হয় ততটাই, যতটা মানুষের পক্ষে সম্ভব। তিনটির কোনোটিই কাউকে তার সাধ্যের বেশি কিছুর দায়ে রাখে না। কোন উত্তরটি ঠিক, এখানে তার ফয়সালা করা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Listening That Accepts",
+          "bn": "যে শোনা মেনে নেয়"
+        },
+        "p": [
+          {
+            "en": "Wa-sma'u wa ati'u: and listen, and obey. Al-Qurtubi gives several glosses of the first word. Listen to what you are admonished with. Muqatil: lend your ear to what comes down to you of the Book of Allah, which is the basis of listening. Others: accept what you hear, and the verse says hearing because acceptance is its benefit. As-Sa'di joins the steps: listen to what Allah admonishes you with and lays down for you, know it, and yield to it. The Muyassar says how to listen: with reflection and thought.",
+            "bn": "ওয়াসমাঊ ওয়া আতীঊ: আর শোনো, আর মানো। প্রথম শব্দটির কয়েকটি ব্যাখ্যা কুরতুবী দেন। একটি হলো, তোমাদের যে উপদেশ দেওয়া হয় তা শোনো। মুকাতিল বলেন, আল্লাহর কিতাব থেকে যা তোমাদের কাছে নাযিল হয় তাতে কান পাতো, শোনার আসল কথা এটাই। আরেকটি ব্যাখ্যা: যা শোনো তা কবুল করো। কবুল করাই শোনার ফল, তাই আয়াতে শোনার কথা বলা হয়েছে। সা'দী ধাপগুলো এক সুতোয় গাঁথেন: আল্লাহ যে উপদেশ দেন আর যে বিধান দেন তা শোনো, জানো, তারপর তার সামনে নত হও। কেমন করে শুনতে হবে, মুয়াসসার তা বলে: ভেবেচিন্তে, মন দিয়ে।"
+          },
+          {
+            "en": "Whom to obey is said as well. Al-Baghawi and as-Sa'di: Allah and His Messenger. At-Tabari: the Messenger of Allah ﷺ, in what he commanded and what he forbade. Ibn Kathir describes obedience by directions. Be led by what Allah and His Messenger command, do not swerve from it to the right or the left, do not push ahead of them, and do not fall behind what you were told to do.",
+            "bn": "কার আনুগত্য, তাও বলা আছে। বাগাভী ও সা'দী বলেন, আল্লাহ ও তাঁর রাসূলের। তাবারী বলেন, রাসূলুল্লাহ ﷺ-এর, তিনি যা আদেশ করেছেন আর যা নিষেধ করেছেন তাতে। ইবন কাসীর আনুগত্যের চেহারাটা আঁকেন দিক দেখিয়ে। আল্লাহ ও তাঁর রাসূল যা আদেশ করেন তার অনুগত থাকো, ডানে বা বাঁয়ে সরে যেয়ো না, তাঁদের আগে বেড়ে যেয়ো না, আবার যা করতে বলা হয়েছে তা থেকে পিছিয়েও থেকো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pledge With Room Inside",
+          "bn": "সাধ্যের শর্তে বাইআত"
+        },
+        "p": [
+          {
+            "en": "Qatadah, in at-Tabari, calls the verse a concession from Allah, who is merciful to His servants, and hears it speak to each person: in what you are able, child of Adam. He recalls that the Messenger of Allah ﷺ took the pledge to hear and obey on those terms. Sahih al-Bukhari (7202) has the same from 'Abdullah ibn 'Umar (RA): 'When we pledged to the Messenger of Allah ﷺ to hear and obey, he would say to us: In what you are able' (our translation). It is a general report about the pledge, not one tied to this verse.",
+            "bn": "তাবারীর বর্ণনায় কাতাদা এ আয়াতকে বলেন আল্লাহর দেওয়া ছাড়, কারণ আল্লাহ বান্দাদের প্রতি দয়ালু। তিনি একে প্রতিটি মানুষের প্রতি ডাক হিসেবে শোনেন: হে আদম সন্তান, তোমার যতটা সাধ্য ততটাতে। তিনি মনে করিয়ে দেন, রাসূলুল্লাহ ﷺ শোনা ও মানার বাইআতও নিয়েছিলেন এই শর্তেই। সহীহ বুখারীতে (৭২০২) আবদুল্লাহ ইবন উমর (রাঃ) একই কথা বলেন: 'আমরা যখন রাসূলুল্লাহ ﷺ-এর কাছে শোনা ও মানার বাইআত করতাম, তিনি আমাদের বলতেন: তোমার যতটা সাধ্য ততটাতে' (আমাদের অনুবাদ)। হাদীসটি বাইআত নিয়ে, সাধারণভাবে। এ আয়াতের সঙ্গে তা সরাসরি যুক্ত নয়।"
+          },
+          {
+            "en": "The Arabic of that reply, fima istata'ta, uses the verb of our verse. The Prophet ﷺ put the limit in himself, at the moment when people were binding themselves and might have promised more than they could carry. Al-Bukhari also has Jarir ibn 'Abdullah (RA) (7204), whom the Prophet ﷺ prompted, at this same kind of pledge, to add that it was as far as he was able, along with sincere counsel to every Muslim. A person can give his word honestly without claiming a strength he does not have.",
+            "bn": "ওই জবাবের আরবি, ফীমাস্তাতা'তা, এ আয়াতের ক্রিয়াটিই ব্যবহার করে। সীমাটা জুড়ে দিয়েছেন নবী ﷺ নিজে, ঠিক সেই মুহূর্তে যখন মানুষ ওয়াদায় নিজেকে বাঁধছে আর সাধ্যের বেশি কথা দিয়ে ফেলতে পারে। বুখারীতে জারীর ইবন আবদুল্লাহ (রাঃ)-এর কথাও আছে (৭২০৪)। এমনই এক বাইআতের সময় নবী ﷺ তাঁকে শিখিয়ে দেন বলতে যে তা তাঁর সাধ্যমতো, আর সঙ্গে প্রত্যেক মুসলিমের কল্যাণ চাওয়ার কথাও। যে শক্তি নেই তা আছে বলে দাবি না করেও মানুষ সৎভাবে কথা দিতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good That Returns to You",
+          "bn": "যে ভালো নিজের কাছেই ফেরে"
+        },
+        "p": [
+          {
+            "en": "Wa anfiqu: and spend. On what? Al-Qurtubi lists the answers. Ibn 'Abbas: zakah. Others: voluntary giving. Ad-Dahhak: jihad. Al-Hasan: what a man spends on himself. Ibn al-'Arabi thinks the words for yourselves led to that last view, and replies that charity, obligatory or voluntary, is already spending on oneself, citing 17:7: if you do good, you do it for yourselves. As-Sa'di hears both kinds in it, the obligatory and the recommended. Ibn Kathir names who receives, relatives, the poor and the needy, and asks for kindness to Allah's creation as Allah has been kind to you.",
+            "bn": "ওয়া আনফিকূ: আর খরচ করো। কোন খাতে? কুরতুবী উত্তরগুলো একে একে বলেন। ইবন আব্বাস (রাঃ): যাকাত। কেউ কেউ: নফল দান। দাহহাক: জিহাদ। হাসান: মানুষ নিজের জন্য যা খরচ করে। ইবনুল আরাবী মনে করেন, 'নিজেদের জন্য' কথাটি থেকেই শেষ মতটি এসেছে। তাঁর জবাব, ফরজ হোক বা নফল, সদকা তো এমনিতেই নিজের জন্য খরচ। প্রমাণ হিসেবে তিনি আনেন ১৭:৭: ভালো করলে তোমরা নিজেদের জন্যই ভালো করো। সা'দীর মতে এতে দুই রকম খরচই আছে, ওয়াজিবও, মুস্তাহাবও। কারা পাবে, ইবন কাসীর তা বলেন: আত্মীয়, গরিব ও অভাবী মানুষ। আর আল্লাহ যেমন তোমাদের প্রতি ভালো করেছেন, তাঁর সৃষ্টির প্রতি তেমন ভালো করতে বলেন।"
+          },
+          {
+            "en": "For the order of giving, al-Qurtubi mentions a man who told the Prophet ﷺ he had a dinar, then another, and another. A version from Abu Hurayrah (RA) is in Sunan Abi Dawud (1691), where Abu Dawud gives no grading. Its gist: after calling for charity, the Prophet ﷺ sent one coin after another to the man's own self, his children, his wife and his servant, and left the next to his judgement. The Arabic there calls each of these charity. Al-Qurtubi takes from his version that self and household come first, and charity to others after.",
+            "bn": "কার পর কাকে দিতে হবে, তা বোঝাতে কুরতুবী এক ব্যক্তির কথা আনেন, যে নবী ﷺ-কে জানাল তার কাছে এক দীনার আছে, তারপর আরেকটি, তারপর আরও একটি। আবু হুরায়রা (রাঃ) থেকে এর একটি বর্ণনা আছে সুনান আবু দাউদে (১৬৯১), আবু দাউদ সেখানে মান উল্লেখ করেননি। সারকথা হলো, সদকার আদেশ দেওয়ার পর নবী ﷺ একেকটি মুদ্রা পাঠালেন লোকটির নিজের দিকে, তারপর সন্তান, স্ত্রী ও খাদেমের দিকে। পরেরটি ছেড়ে দিলেন তার নিজের বিবেচনায়। সেখানে আরবিতে এর প্রতিটিকেই সদকা বলা হয়েছে। কুরতুবী তাঁর আনা বর্ণনা থেকে বোঝেন, আগে নিজে ও পরিবার, তারপর অন্যদের সদকা।"
+          },
+          {
+            "en": "Khayran, good, is explained in more than one way. Sibawayh supplies a verb: bring something good for yourselves, or send it ahead from your wealth. Al-Kisa'i and al-Farra' take it to describe the spending: spend in a way that is good for you. Abu 'Ubaydah supplies it will be, and Ibn Kathir and the Muyassar phrase it so: it will be good for you. At-Tabari takes khayr here as wealth itself: spend from your wealth for yourselves, and rescue yourselves with it from Allah's punishment. Each way, the giver is the one who gains.",
+            "bn": "খাইরান, অর্থাৎ ভালো, শব্দটির ব্যাখ্যা একাধিক। সীবাওয়াইহ একটি ক্রিয়া ধরে নেন: নিজেদের জন্য ভালো কিছু আনো, বা সম্পদ থেকে তা আগে পাঠাও। কিসাঈ ও ফাররার মতে শব্দটি খরচের গুণ বলছে: এমন খরচ করো যা তোমাদের জন্য ভালো। আবু উবায়দা 'হবে' কথাটি ধরে নেন, আর ইবন কাসীর ও মুয়াসসারও এভাবেই বলেন: তা তোমাদের জন্য ভালো হবে। তাবারীর মতে খাইর এখানে সম্পদ: নিজেদের জন্য তোমাদের সম্পদ থেকে খরচ করো, তা দিয়ে আল্লাহর আযাব থেকে নিজেদের বাঁচাও। যেভাবেই পড়ুন, লাভটা দাতারই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Soul Grips",
+          "bn": "নফস কেন মুঠো করে"
+        },
+        "p": [
+          {
+            "en": "Wa man yuqa shuhha nafsihi. The same clause, word for word, closes 59:9, and the early discussion of shuhh is told in the reflection there. At this verse at-Tabari explains it as following the soul's desire into what Allah has forbidden, and brings Ibn 'Abbas: the desire of his soul, when he follows it and does not accept faith. Al-Qurtubi describes who is protected: a man who spends on zakah, kin and guests is no miser even if he holds back from himself, while whoever is generous to himself and skips these has not been protected.",
+            "bn": "ওয়া মাই ইউকা শুহহা নাফসিহী। হুবহু এই কথা দিয়েই শেষ হয়েছে ৫৯:৯। শুহহ কী, তা নিয়ে প্রথম যুগের কথাগুলো আছে ওই আয়াতের আলোচনায়। এ আয়াতে তাবারী এর অর্থ করেন আল্লাহ যা নিষেধ করেছেন তাতে নফসের খেয়ালের পেছনে চলা। ইবন আব্বাস (রাঃ) থেকে তিনি আনেন: নফসের খেয়াল, যখন মানুষ তার পেছনে চলে আর ঈমান কবুল করে না। কে রক্ষা পেল, কুরতুবী তা বলেন। যে যাকাত দেয়, আত্মীয় ও মেহমানের জন্য খরচ করে, সে নিজের বেলায় হাত গুটিয়ে রাখলেও কৃপণ নয়। আর যে নিজের জন্য দুহাতে খরচ করে অথচ এসব বাদ দেয়, সে রক্ষা পায়নি।"
+          },
+          {
+            "en": "As-Sa'di explains why the clause closes this verse. After the command to spend comes the blight that keeps many people from it, the shuhh on which most souls are formed: they cling to wealth, love having it, and hate to see it leave the hand. He then suggests it may cover every command and prohibition. A tight soul does not yield to what it is told. A generous one is calm and open to Allah's law, and only not knowing a duty stands between it and the deed. The successful, at-Tabari says, are those who reached what they sought with their Lord.",
+            "bn": "আয়াতের শেষে এ কথা কেন, সা'দী তা বুঝিয়ে দেন। খরচের আদেশের পরেই আছে এক রোগ, যা অনেক মানুষকে তা থেকে আটকে রাখে: সেই শুহহ, যা বেশির ভাগ নফসের স্বভাবেই আছে। নফস সম্পদ আঁকড়ে ধরে, তা কাছে থাকুক এটাই ভালোবাসে, আর হাত থেকে বেরিয়ে যাওয়া খুবই অপছন্দ করে। এরপর তিনি বলেন, কথাটি হয়তো সব আদেশ আর নিষেধকেই ছোঁয়। আঁটসাঁট নফস যা বলা হয় তার সামনে নত হয় না। উদার নফস শান্ত, আল্লাহর বিধানের জন্য তার বুক খোলা। তার আর আমলের মাঝখানে বাধা শুধু একটাই, বিধানটা না জানা। সফলকাম কারা? তাবারী বলেন, যারা রবের কাছে যা চেয়েছিল তা পেয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Honest Measure",
+          "bn": "নিজের সঙ্গে সৎ হিসাব"
+        },
+        "p": [
+          {
+            "en": "As much as you are able can be misused in two directions. It is no excuse to stop early: the commentators explain it as exertion and capacity, and as-Sa'di's rule still asks for the part a person can do. Nor is it a stick for anyone else. Someone who is ill, worn out or poor is measured by what Allah has given them, and no onlooker can see that measure from outside. The verse gives no one leave to grade a neighbour's prayer or charity.",
+            "bn": "'যতটা পারো' কথাটির ভুল ব্যবহার হতে পারে দুই দিকে। এটি তাড়াতাড়ি থেমে যাওয়ার অজুহাত নয়। তাফসীরকারেরা এর অর্থ করেছেন চেষ্টা আর সামর্থ্য, আর সা'দীর মূলনীতিতেও যতটুকু পারা যায় ততটুকু করতেই হয়। আবার এটি অন্যকে পেটানোর লাঠিও নয়। যে অসুস্থ, ক্লান্ত বা গরিব, তার মাপ হয় আল্লাহ তাকে যা দিয়েছেন তা দিয়ে। বাইরে থেকে কেউ সেই মাপ দেখতে পায় না। পাশের মানুষের নামায বা দানে নম্বর দেওয়ার অনুমতি এ আয়াত কাউকে দেয় না।"
+          },
+          {
+            "en": "In practice the verse asks for plain things. Take a duty you dropped because you could not do all of it, and return to the part you can. Listen to the Qur'an expecting to be told something, and act on it while it is fresh. Give once this week before the hand has time to close, starting with those who depend on you. And ask Allah for protection from shuhh, since in at-Tabari's reading it is He who protects. The next verse, 64:17, calls such giving a loan to Allah.",
+            "bn": "কাজে নামালে আয়াতটি সোজা কয়েকটি জিনিস চায়। পুরোটা পারবেন না বলে যে আমল ছেড়ে দিয়েছেন, তার যতটুকু পারেন সেটুকুতে ফিরে আসুন। কুরআন শুনুন এই আশা নিয়ে যে আপনাকে কিছু বলা হবে, আর শোনা তাজা থাকতেই তার উপর আমল করুন। এ সপ্তাহে একবার দান করুন, মুঠো বন্ধ হওয়ার আগেই, শুরু করুন যাঁরা আপনার উপর নির্ভর করেন তাঁদের দিয়ে। আর শুহহ থেকে রক্ষা চান আল্লাহর কাছেই, কারণ তাবারীর ব্যাখ্যায় রক্ষা করেন তিনিই। পরের আয়াত ৬৪:১৭ এমন দানকেই বলে আল্লাহকে দেওয়া ঋণ।"
+          }
+        ]
+      }
+    ]
+  },
   "64:17": {
     "sections": [
       {
