@@ -60513,6 +60513,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Faith does not end with the first yes: mend what is weak in it, learn what is missing, and hold on to all of it until you die.",
     "lessonBn": "প্রথমবার হ্যাঁ বলাতেই ঈমানের কাজ শেষ হয় না: যা দুর্বল তা ঠিক করুন, যা নেই তা শিখুন, আর মৃত্যু পর্যন্ত পুরোটাই ধরে রাখুন।"
+  },
+  "5:28": {
+    "reflectionEn": "Someone has just sworn to kill him. He could answer a threat with a threat. Instead he says: even if you stretch out your hand to kill me, I will not stretch out mine to kill you. Then he gives his reason, and it is not fear of his brother. I fear Allah, Lord of the worlds. He will not let another man's sin decide what his own hand does. These words are no order for anyone in danger to stay silent or to stay where they are being hurt. They show one heart refusing to become a killer. My own moments are smaller: a message, a secret, a sharp word within reach. When I am wronged, who decides what my hand does next?",
+    "reflectionBn": "একজন সবে কসম খেয়েছে, তাঁকে মেরে ফেলবে। হুমকির জবাবে তিনিও হুমকি দিতে পারতেন। তা না করে বললেন, আমাকে মারতে তুমি হাত বাড়ালেও তোমাকে মারতে আমি হাত বাড়াব না। কারণটাও বলে দিলেন, আর তা ভাইয়ের ভয় নয়: আমি ভয় করি আল্লাহকে, যিনি বিশ্বজগতের রব। আরেকজনের গুনাহ তাঁর হাতকে চালাবে, এটা তিনি হতে দেবেন না। যে মানুষ বিপদে আছে বা মার খাচ্ছে, তাকে চুপ করে সেখানেই পড়ে থাকতে বলা হয়নি এখানে। এখানে আছে এমন এক অন্তরের ছবি, যে খুনি হতে রাজি নয়। আমার জীবনের মুহূর্তগুলো এর চেয়ে ছোট: একটা মেসেজ, কারও গোপন কথা, জিভের ডগায় আসা ধারালো একটা কথা। আমার উপর অন্যায় হলে এরপর আমার হাত কী করবে, সেটা ঠিক করে কে?",
+    "pointsEn": [
+      "When someone threatens or insults me, does their behaviour set mine, or does something steadier decide?",
+      "Where am I the stronger one, at home, at work or in an argument, and what does my strength do there when I am angry?",
+      "If I held back from hurting someone this week, was it for the sake of Allah, or only because I might be caught or blamed?",
+      "What do I keep ready to use against another person, a message, a secret, an old mistake, and can I put it down today?",
+      "Is anyone near me being harmed and told to bear it quietly, and how can I help them reach safety?"
+    ],
+    "pointsBn": [
+      "কেউ হুমকি দিলে বা অপমান করলে আমার আচরণ কি তার আচরণ দেখে ঠিক হয়, নাকি আরও মজবুত কিছু তা ঠিক করে দেয়?",
+      "ঘরে, কাজে বা তর্কে কোথায় আমার জোর বেশি? রেগে গেলে সেখানে আমার সেই জোর কী করে?",
+      "এ সপ্তাহে কাউকে কষ্ট দেওয়া থেকে যদি থেমে থাকি, তা কি আল্লাহর জন্য, নাকি শুধু ধরা পড়ার বা দোষী হওয়ার ভয়ে?",
+      "কারও বিরুদ্ধে ব্যবহারের জন্য আমি কী জমিয়ে রেখেছি: কোনো মেসেজ, গোপন কথা, পুরোনো ভুল? আজই কি সেটা নামিয়ে রাখতে পারি?",
+      "আমার আশেপাশে কেউ কি নির্যাতন সইছে, আর তাকে বলা হচ্ছে চুপচাপ মেনে নিতে? সে যাতে নিরাপদ জায়গায় পৌঁছাতে পারে, তাতে আমি কী করতে পারি?"
+    ],
+    "lessonEn": "Let the fear of Allah, not anger or another person's threat, decide what your hand does, above all when you are strong enough to strike.",
+    "lessonBn": "আপনার হাত কী করবে, তা রাগ বা অন্যের হুমকি নয়, আল্লাহর ভয় ঠিক করুক; বিশেষ করে যখন আঘাত করার জোর আপনার আছে।"
   }
 };
 

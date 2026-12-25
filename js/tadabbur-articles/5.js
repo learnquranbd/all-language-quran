@@ -2275,6 +2275,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Reply Shaped Like the Threat",
+          "bn": "হুমকির শব্দেই হুমকির জবাব"
+        },
+        "p": [
+          {
+            "en": "La-in basatta ilayya yadaka li-taqtulani: if you stretch your hand toward me to kill me. The brother whose offering was accepted is still speaking. A moment earlier, in 5:27, the other had sworn to kill him, and he had answered that Allah accepts only from those who fear Him. Now he says what he himself will do. At-Tabari introduces the verse as Allah's report of what the slain son of Adam (AS) said to his killer. He puts an oath before the words, by Allah, and explains basatta with a plainer verb, madadta: you stretched out.",
+            "bn": "লাইন বাসাত্তা ইলাইয়া ইয়াদাকা লি-তাকতুলানী: আমাকে হত্যা করতে তুমি যদি আমার দিকে হাত বাড়াও। কথা বলছেন সেই ভাই, যাঁর কুরবানি কবুল হয়েছিল। একটু আগে, ৫:২৭ আয়াতে, অন্য ভাই তাঁকে মেরে ফেলার কসম খেয়েছে। জবাবে তিনি বলেছেন, আল্লাহ কবুল করেন কেবল মুত্তাকিদের কাছ থেকে। এবার তিনি জানাচ্ছেন, নিজে কী করবেন। তাবারী আয়াতটির পরিচয় দেন এভাবে: আদম (আঃ)-এর নিহত পুত্র তার হত্যাকারীকে কী বলেছিলেন, আল্লাহ তা জানাচ্ছেন। কথার শুরুতে তিনি একটা কসম ধরে নেন, আল্লাহর কসম। আর বাসাত্তা শব্দটি বোঝান আরও সহজ ক্রিয়া দিয়ে, মাদাদতা: তুমি বাড়িয়ে দিলে।"
+          },
+          {
+            "en": "The reply is made out of the threat's own words. Ilayya yadaka, your hand toward me, comes back as yadiya ilayka, my hand toward you. Li-taqtulani, to kill me, comes back as li-aqtulaka, to kill you. What is new is the denial placed in front: ma ana, I am not one who does this. The Qur'an uses the same picture for intended harm in 5:11 and 60:2, where people would stretch out their hands against the believers. The Muyassar says he spoke as one admonishing his brother, and puts the reply simply: you will not find from me the like of what you do.",
+            "bn": "জবাবটা গড়া হুমকিরই শব্দ দিয়ে। ইলাইয়া ইয়াদাকা, আমার দিকে তোমার হাত, ফিরে আসে ইয়াদিয়া ইলাইকা হয়ে: তোমার দিকে আমার হাত। লি-তাকতুলানী, আমাকে হত্যা করতে, ফিরে আসে লি-আকতুলাকা হয়ে: তোমাকে হত্যা করতে। নতুন শুধু সামনে বসানো অস্বীকারটুকু, মা আনা: আমি এমন নই। ক্ষতি করতে চাওয়ার এই একই ছবি কুরআনে আছে ৫:১১ আর ৬০:২ আয়াতেও, যেখানে লোকেরা মুমিনদের দিকে হাত বাড়াতে চায়। মুয়াসসার বলে, তিনি কথাটা বলেছিলেন ভাইকে নসিহত করে। জবাবটা সেখানে খুব সাদামাটা: তুমি যা করছ, আমার কাছ থেকে তেমন কিছু পাবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Exactly He Refuses",
+          "bn": "ঠিক কোন কাজে তাঁর না"
+        },
+        "p": [
+          {
+            "en": "Is he refusing to kill, or refusing to lift a hand at all? The sentence names its purpose twice, to kill me and to kill you, and the commentators weigh that differently. Al-Qurtubi's own gloss is about intent: if you aim at killing me, I do not aim at killing you. He calls this an act of surrender on his part. As-Sa'di takes the refusal as wide as it can go. The brother is telling him that he does not mean to go about killing him, neither by striking first nor in defending himself.",
+            "bn": "তিনি কি হত্যা করতে অস্বীকার করছেন, নাকি হাত তুলতেই? বাক্যে উদ্দেশ্যটা দুইবার বলা: আমাকে হত্যা করতে, তোমাকে হত্যা করতে। তাফসীরকারেরা এটাকে ভিন্ন ভিন্নভাবে ওজন করেন। কুরতুবীর নিজের ব্যাখ্যা নিয়ত নিয়ে: তুমি আমাকে হত্যা করতে চাইলেও আমি তোমাকে হত্যা করতে চাই না। একে তিনি বলেন তাঁর পক্ষ থেকে নিজেকে সঁপে দেওয়া। সা'দী অস্বীকারটাকে যত দূর সম্ভব চওড়া করে নেন। ভাই জানিয়ে দিচ্ছেন, তাকে হত্যার পথে তিনি যাবেনই না, আগ বাড়িয়েও না, নিজেকে বাঁচাতে গিয়েও না।"
+          },
+          {
+            "en": "Al-Qurtubi then lists other senses, each under 'it was said'. In the first, the brother means: I do not aim to kill you, I aim only to defend myself. In another: if you begin by killing, the beginning will not be mine. In another: if you stretch out your hand to me in wrong, I am no wrongdoer. On that first sense he never gave up defending himself; he gave up only the wish to kill. Al-Qurtubi passes no verdict between these senses, and the difference stands.",
+            "bn": "এরপর কুরতুবী 'বলা হয়' বলে আরও কয়েকটি অর্থ আনেন। প্রথমটিতে ভাই বলছেন: তোমাকে মারা আমার উদ্দেশ্য নয়, আমার উদ্দেশ্য শুধু নিজেকে বাঁচানো। আরেক অর্থে: তুমি হত্যা শুরু করলেও শুরুটা আমার হাত দিয়ে হবে না। আরও এক অর্থে: তুমি অন্যায়ভাবে হাত বাড়ালেও আমি জালিম নই। এই প্রথম অর্থ ধরলে তিনি আত্মরক্ষা ছাড়েননি, ছেড়েছেন কেবল হত্যার ইচ্ছা। এগুলোর মধ্যে কুরতুবী কোনো রায় দেন না, মতভেদটা তেমনই থেকে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Stronger One Held Back",
+          "bn": "জোর যাঁর বেশি, থামলেন তিনিই"
+        },
+        "p": [
+          {
+            "en": "Was he simply too weak to fight? An early report says the opposite. 'Abdullah ibn 'Amr swore by Allah that the slain man was the stronger of the two, but scruple kept him from stretching out his hand to his brother. At-Tabari carries it with a chain. Ibn Kathir has it too, and explains the scruple in a word: wara', pious caution. Al-Baghawi's text gives the saying to Ibn 'Umar instead. Al-Qurtubi attributes the view to Ibn 'Amr and to most people: Habil had more strength than Qabil, yet he held back out of scruple.",
+            "bn": "তবে কি লড়ার মতো শক্তিই তাঁর ছিল না? প্রাচীন একটি বর্ণনা বলে উল্টো কথা। আবদুল্লাহ ইবন আমর (রাঃ) আল্লাহর কসম করে বলেন, দুজনের মধ্যে নিহত ভাইয়ের গায়েই জোর ছিল বেশি। কিন্তু গুনাহর ভয় তাঁকে ভাইয়ের দিকে হাত বাড়াতে দেয়নি। তাবারী এটি এনেছেন সনদসহ। ইবন কাসীরও এনেছেন, আর সেই ভয়টাকে বুঝিয়েছেন এক শব্দে: ওয়ারা, অর্থাৎ পরহেজগারি। বাগাভীর কিতাবে কথাটা আছে ইবন উমর (রাঃ)-এর নামে। কুরতুবী মতটিকে ইবন আমর (রাঃ) আর অধিকাংশ মানুষের বলে জানান: হাবীলের শক্তি কাবীলের চেয়ে বেশি ছিল, তবু গুনাহর ভয়ে তিনি থেমে যান।"
+          },
+          {
+            "en": "As-Sa'di puts it in the brother's own voice: this is not cowardice in me, nor inability. Ibn 'Atiyya, whom al-Qurtubi quotes, finds the account of his greater strength the more evident one. The verse itself does not say which of them was stronger, and it describes no struggle. It gives only what he said: an if about his brother's hand, a plain no about his own, and then a reason, I fear Allah. He makes no boast of strength there and pleads no weakness. The Qur'an names neither brother; Habil and Qabil are the commentators' names for them.",
+            "bn": "সা'দী কথাটা বসান ভাইয়ের নিজের মুখে: এটা আমার কাপুরুষতা নয়, অক্ষমতাও নয়। কুরতুবী ইবন আতিয়্যার কথা উদ্ধৃত করেন। নিহত ভাইয়ের জোর বেশি ছিল, এ বর্ণনাই তাঁর কাছে বেশি স্পষ্ট। আয়াত নিজে অবশ্য বলে না দুজনের মধ্যে কার জোর বেশি ছিল, কোনো ধস্তাধস্তির কথাও বলে না। সেখানে আছে শুধু তাঁর কথাটুকু: ভাইয়ের হাত নিয়ে একটা 'যদি', নিজের হাত নিয়ে একটা সোজা 'না', তারপর কারণ, আমি আল্লাহকে ভয় করি। এ কথায় তিনি শক্তির বড়াই করেননি, দুর্বলতার অজুহাতও দেননি। কুরআন দুই ভাইয়ের কারও নাম নেয়নি। হাবীল ও কাবীল তাফসীরকারদের দেওয়া নাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Was Holding Back Their Law?",
+          "bn": "হাত না তোলা কি তাদের বিধান?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari records a dispute over why the slain brother said this and did not stop him. Some held that he was informing his brother that he did not consider it lawful to kill him, nor to stretch out a hand to him in a way Allah had not permitted. Under this view at-Tabari places Ibn 'Amr's saying. Beside it he sets a report from Ibn 'Abbas, which has the brother say: I am not one to strike back, and I will surely hold my hand from you. On this side the reason lies in his own conscience.",
+            "bn": "নিহত ভাই কেন এ কথা বললেন, আর কেনই বা তাকে বাধা দিলেন না, এ নিয়ে তাবারী একটি মতভেদ লিখে রাখেন। একদল বলেন, তিনি ভাইকে জানিয়ে দিচ্ছিলেন যে তাকে হত্যা করা তিনি হালাল মনে করেন না। আল্লাহ যেভাবে অনুমতি দেননি, সেভাবে তার দিকে হাত বাড়ানোও না। ইবন আমর (রাঃ)-এর কথাটি তাবারী এই মতের নিচেই রাখেন। পাশে রাখেন ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা, সেখানে ভাই বলছেন: আমি পাল্টা আঘাত করার লোক নই, তোমার থেকে আমি হাত গুটিয়েই রাখব। এ মতে কারণটা তাঁর নিজের বিবেকে।"
+          },
+          {
+            "en": "Others said it was the rule of their time. In at-Tabari, Mujahid says it had been prescribed for them that when a man wanted to kill another, the other left him alone and did not resist. Al-Qurtubi reports the same from Mujahid, adding that no one was to draw a sword, and relays from 'our scholars' that a law like this could well have been laid down. Al-Baghawi words it more lightly. In Adam's law, he writes, it was allowed for a person about to be killed to yield and give himself up, seeking the reward. Then he quotes Mujahid's stronger version.",
+            "bn": "আরেক দল বলেন, সে যুগের বিধানই ছিল এমন। তাবারীর বর্ণনায় মুজাহিদ বলেন, তাদের উপর লিখে দেওয়া হয়েছিল: কেউ কাউকে হত্যা করতে চাইলে সে তাকে ছেড়ে দেবে, বাধা দেবে না। কুরতুবীও মুজাহিদ থেকে এ কথা আনেন, সঙ্গে যোগ করেন যে কারও তলোয়ার বের করারও অনুমতি ছিল না। 'আমাদের আলেমদের' বরাতে তিনি বলেন, এমন বিধান আসা অসম্ভব কিছু নয়। বাগাভীর ভাষা আরও হালকা। তিনি লেখেন, আদম (আঃ)-এর শরীয়তে এটা জায়েজ ছিল: যাকে হত্যা করতে চাওয়া হচ্ছে, সে সওয়াবের আশায় নিজেকে সঁপে দিতে পারত। তারপর তিনি মুজাহিদের কড়া ভাষ্যটি আনেন।"
+          },
+          {
+            "en": "At-Tabari's own choice is measured. Allah had forbidden unjust killing to them, he says, so killing his brother was as unlawful for the slain man as it was for his killer, and that is why he spoke so. But the verse gives no proof that, when the moment came, he knew what his brother was about to do and chose not to push him away. A group of scholars say he was killed by stealth, while he slept. Nor does the verse show that he was commanded not to defend himself; for that claim at-Tabari asks for binding proof.",
+            "bn": "তাবারীর নিজের মতটি মাপা। তিনি বলেন, অন্যায় হত্যা আল্লাহ তাদের উপর হারাম করেছিলেন। তাই হত্যাকারীর জন্য ভাইকে মারা যেমন হারাম ছিল, নিহতের জন্যও ভাইকে মারা তেমনই হারাম ছিল। এ কারণেই তিনি ওভাবে বলেছিলেন। কিন্তু সময় যখন এল, তখন ভাই কী করতে যাচ্ছে তা তিনি জানতেন, আর জেনেও তাকে ঠেকাননি, এর কোনো প্রমাণ আয়াতে নেই। আলেমদের একদল বলেন, তাঁকে মারা হয়েছিল গোপনে, ঘুমের মধ্যে। আত্মরক্ষা না করার হুকুম তাঁর উপর ছিল, এমন কিছু তাবারী আয়াতে পান না। কেউ তা দাবি করলে তিনি চান অকাট্য প্রমাণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reason in His Own Words",
+          "bn": "কারণটা তাঁর নিজের মুখেই"
+        },
+        "p": [
+          {
+            "en": "Inni akhafu llaha rabba l-'alamin: I fear Allah, Lord of the worlds. The reason he gives is not his brother's strength, nor what people might say. At-Tabari completes the thought: I fear that Allah, the Owner of all creatures, would punish me for stretching out my hand to you, if I stretched it out to kill you. Ibn Kathir reads it as fear of doing what the other wants to do; rather, I will be patient and seek the reward. And he explains the refusal through equality: I will not meet your corrupt act with its like, so that you and I become equal in sin.",
+            "bn": "ইন্নী আখাফুল্লাহা রাব্বাল আলামীন: আমি আল্লাহকে ভয় করি, যিনি বিশ্বজগতের রব। তিনি যে কারণ দিলেন, তা ভাইয়ের গায়ের জোর নয়, লোকে কী বলবে তা-ও নয়। তাবারী কথাটা পুরো করে দেন: তোমাকে হত্যা করতে হাত বাড়ালে সব সৃষ্টির মালিক আল্লাহ আমাকে সেজন্য শাস্তি দেবেন, আমার ভয় এটাই। ইবন কাসীরের ব্যাখ্যায় ভয়টা হলো, তুমি যা করতে চাও আমিও তা করে বসি কি না; আমি বরং সবর করব আর সওয়াবের আশা রাখব। অস্বীকারের অর্থও তিনি বোঝান সমান হয়ে যাওয়ার কথা দিয়ে: তোমার নষ্ট কাজের জবাব আমি একই কাজ দিয়ে দেব না, তাহলে তো গুনাহে তুমি আর আমি সমান হয়ে যাব।"
+          },
+          {
+            "en": "As-Sa'di draws the general rule: whoever fears Allah does not step forward to sins, above all the great ones. He also hears the words turn outward. They are meant to frighten the one who intends to kill, and to tell him that he too ought to be wary of Allah and fear Him. So one short clause does two jobs. It holds back the speaker's hand, and it tries to hold back his brother's by naming the Lord over them both.",
+            "bn": "সা'দী এখান থেকে সাধারণ নিয়মটা বের করেন: যে আল্লাহকে ভয় করে, সে গুনাহর দিকে পা বাড়ায় না, বিশেষ করে বড় গুনাহর দিকে। কথাটার মুখ যে বাইরের দিকেও, সেটাও তিনি শোনেন। যে হত্যা করতে চায় তাকে এ কথা ভয় দেখায়, বলে দেয় যে তারও আল্লাহকে ভয় করা উচিত, তাঁর ব্যাপারে সাবধান হওয়া উচিত। ছোট একটা বাক্য তাই দুটি কাজ করে। বক্তার হাত থামায়, আর দুজনেরই রবের নাম নিয়ে ভাইয়ের হাতটাও থামাতে চায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sa'd's Question, and 'Uthman",
+          "bn": "সা'দের প্রশ্ন, আর উসমানের আমল"
+        },
+        "p": [
+          {
+            "en": "One hadith is transmitted with this verse beside it. Abu Dawud records (no. 4257) that Sa'd ibn Abi Waqqas asked: 'Messenger of Allah! tell me if someone enters my house and extends his hands to kill me (what should I do?) The Messenger of Allah (ﷺ) replied: Be like the two sons of Adam.' Yazid ibn Khalid, a narrator in the chain, then recited this verse, so the link to 5:28 there is his. Abu Dawud gives no grading. Another report in his book, from Abu Musa al-Ash'ari (no. 4259), says the better of Adam's two sons, and that settles which brother is meant.",
+            "bn": "একটি হাদীস বর্ণিতই হয়েছে এ আয়াতটি পাশে নিয়ে। আবু দাউদ (নং ৪২৫৭) বর্ণনা করেছেন, সা'দ ইবন আবী ওয়াক্কাস (রাঃ) জিজ্ঞেস করলেন: 'হে আল্লাহর রাসূল! বলুন তো, কেউ যদি আমার ঘরে ঢুকে আমাকে হত্যা করতে হাত বাড়ায় (আমি কী করব)? আল্লাহর রাসূল (ﷺ) জবাব দিলেন: আদমের দুই পুত্রের মতো হও।' এরপর সনদের একজন বর্ণনাকারী ইয়াযীদ ইবন খালিদ এই আয়াতটি তিলাওয়াত করেন। অর্থাৎ সেখানে ৫:২৮ আয়াতের সঙ্গে যোগসূত্রটা তাঁর করা। আবু দাউদ কোনো মান উল্লেখ করেননি। তাঁর কিতাবেই আবু মূসা আশআরী (রাঃ)-এর আরেক বর্ণনায় (নং ৪২৫৯) আছে আদমের দুই পুত্রের মধ্যে উত্তমজনের কথা। কোন ভাই উদ্দেশ্য, তাতেই তা পরিষ্কার।"
+          },
+          {
+            "en": "Two related reports are quoted in the reflection on 5:29. One is at-Tirmidhi's version of Sa'd's question. The other, which Ibn Kathir cites from the two Sahihs, concerns two Muslims who face each other with swords: the one killed is under threat too, because he was set on killing his companion. The brother in this verse says he has no such aim. Ibn Kathir also brings a long report from Abu Dharr, which Abu Dawud has (no. 4261), and one from Hudhayfa through Ibn Mardawayh, both on keeping to one's house in such times. They are only mentioned here.",
+            "bn": "এর কাছাকাছি দুটি হাদীস উদ্ধৃত আছে ৫:২৯ আয়াতের আলোচনায়। একটি সা'দ (রাঃ)-এর প্রশ্নের তিরমিযীর বর্ণনা। অন্যটি ইবন কাসীর এনেছেন দুই সহীহ কিতাব থেকে: দুই মুসলিম তলোয়ার নিয়ে মুখোমুখি হলে নিহতও সতর্কবাণীর মধ্যে পড়ে, কারণ সে-ও সঙ্গীকে মারতে উঠেপড়ে লেগেছিল। এ আয়াতের ভাই বলছেন, তাঁর তেমন কোনো উদ্দেশ্যই নেই। ইবন কাসীর আবু যার (রাঃ)-এর একটি দীর্ঘ বর্ণনাও আনেন, যা আবু দাউদে আছে (নং ৪২৬১), আর ইবন মারদুওয়াইহের সূত্রে হুযাইফা (রাঃ)-এর একটি। দুটিরই বিষয় এমন সময়ে ঘরে থাকা। এখানে শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "Ibn Kathir also relays, from Ibn Abi Hatim, a saying of Ayyub as-Sakhtiyani: the first of this Ummah to act on this verse was 'Uthman ibn 'Affan. Al-Baghawi names 'Uthman beside this verse as well, as an example of someone who gave himself up seeking the reward, and Ibn 'Atiyya, in al-Qurtubi, does much the same. The reflection on 5:32 tells how Abu Hurayra came to fight for him and was sent home. Nothing here takes a side in the strife of those days.",
+            "bn": "ইবন কাসীর ইবন আবী হাতিমের সূত্রে আইয়ুব সাখতিয়ানীর একটি কথাও আনেন: এই উম্মতের মধ্যে এ আয়াতের উপর প্রথম আমল করেন উসমান ইবন আফফান (রাঃ)। বাগাভীও এ আয়াতের পাশে উসমান (রাঃ)-এর নাম নেন, সওয়াবের আশায় নিজেকে সঁপে দেওয়ার উদাহরণ হিসেবে। কুরতুবীর উদ্ধৃতিতে ইবন আতিয়্যাও প্রায় একই কথা বলেন। আবু হুরায়রা (রাঃ) তাঁর পক্ষে লড়তে এসে কীভাবে ফিরে গিয়েছিলেন, তা আছে ৫:৩২ আয়াতের আলোচনায়। সেই দিনগুলোর ফিতনায় এ লেখা কোনো পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not an Order to Submit",
+          "bn": "মুখ বুজে সওয়ার হুকুম নয়"
+        },
+        "p": [
+          {
+            "en": "Does the verse ask a person under attack to do nothing? Al-Qurtubi answers from the law of this Ummah, not from the story. He relays from 'our scholars' that repelling the attacker is allowed in our law by consensus. Whether it is obligatory is disputed, and obligation is called the sounder view, because it belongs to forbidding wrong. He mentions some who did not allow it and argued from Abu Dharr's hadith; the scholars, he says, took that hadith to mean leaving the fighting in times of strife, and holding back when matters are unclear. That is his account. No ruling is given here.",
+            "bn": "তাহলে কি আয়াতটি আক্রান্ত মানুষকে কিছুই না করতে বলছে? কুরতুবী এর জবাব দেন এই উম্মতের শরীয়ত থেকে, কাহিনি থেকে নয়। 'আমাদের আলেমদের' বরাতে তিনি বলেন, আক্রমণকারীকে প্রতিহত করা আমাদের শরীয়তে সর্বসম্মতভাবে জায়েজ। ওয়াজিব কি না, তা নিয়ে মতভেদ আছে। ওয়াজিব হওয়ার মতটিকেই সেখানে বেশি সঠিক বলা হয়েছে, কারণ এটা অন্যায়ে বাধা দেওয়ার অংশ। কেউ কেউ একে জায়েজ বলেননি, দলিল দিয়েছেন আবু যার (রাঃ)-এর হাদীস থেকে, তিনি তা-ও উল্লেখ করেন। তাঁর ভাষ্যে, আলেমরা সে হাদীসের অর্থ করেছেন ফিতনার সময় লড়াই ছেড়ে দেওয়া, আর বিষয় অস্পষ্ট হলে হাত গুটিয়ে রাখা। এ হলো তাঁর বিবরণ। এ লেখা নিজে কোনো ফতোয়া দেয় না।"
+          },
+          {
+            "en": "This needs saying plainly. The verse reports what one man said to his brother before a murder. It licenses nothing against any living person or community, and it does not tell anyone who is being hurt or threatened to stay and bear it. None of the commentaries read here turns the brother's words into such an order for us. Whoever holds it up to a person in danger, at home or outside, to keep them quiet makes it say what it does not say. The wrong here belongs to the man who reached out to kill, and the verse puts no blame on the man he killed.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। একটি খুনের আগে এক ভাই আরেক ভাইকে কী বলেছিলেন, আয়াতটি তা-ই জানায়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। যে মার খাচ্ছে বা হুমকির মুখে আছে, তাকে সেখানে পড়ে থেকে সয়ে যেতেও বলে না। এখানে দেখা কোনো তাফসীরই ভাইয়ের কথাকে আমাদের জন্য তেমন হুকুম বানায়নি। ঘরে হোক বা বাইরে, বিপদে পড়া মানুষকে চুপ করাতে কেউ যদি এ আয়াত তুলে ধরে, তবে আয়াত যা বলেনি সে তা-ই আয়াতের মুখে বসাচ্ছে। এ কাহিনিতে অন্যায়টা তার, যে মারতে হাত বাড়িয়েছিল। যাঁকে সে মারল, আয়াত তাঁর উপর কোনো দোষ দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before My Own Hand Moves",
+          "bn": "আমার হাত ওঠার আগে"
+        },
+        "p": [
+          {
+            "en": "Few of us will ever stand where he stood. The moment before a hand moves is common, though: a message typed in anger, a secret I could spill, an old mistake I could hold over someone. In 60:2 it is tongues as well as hands that are stretched out with harm. The brother's sentence shows how to think in that moment. He names what the other may do, says what he himself will not do, and then says why. He does not wait for the other man to become reasonable, and he does not let his own conduct hang on his brother's.",
+            "bn": "তিনি যেখানে দাঁড়িয়েছিলেন, আমাদের খুব কম জনকেই সেখানে দাঁড়াতে হবে। তবে হাত ওঠার আগের মুহূর্তটা সবার চেনা: রাগের মাথায় লেখা একটা মেসেজ, ফাঁস করে দেওয়া যায় এমন কোনো গোপন কথা, কারও পুরোনো ভুল নিয়ে খোঁটা দেওয়ার সুযোগ। ৬০:২ আয়াতে ক্ষতি করতে শুধু হাত নয়, জিভও বাড়ে। সেই মুহূর্তে কীভাবে ভাবতে হয়, ভাইয়ের বাক্যটা তা দেখায়। অন্যজন কী করতে পারে তা তিনি বলেন, নিজে কী করবেন না তা বলেন, তারপর বলেন কেন। অন্যজন কবে বুঝদার হবে, সে অপেক্ষায় তিনি থাকেন না। নিজের আচরণও ভাইয়ের আচরণের উপর ছেড়ে দেন না।"
+          },
+          {
+            "en": "Notice also who is holding back. By Ibn 'Amr's account it was he who could have won. Restraint is tested most where there is power: a parent with a child, an employer with a worker, whoever, in a quarrel, knows the sharper words. As-Sa'di's rule is worth carrying into those rooms, that whoever fears Allah does not step forward to sin. After a wrong has been done to me, the question is not only what the other person deserves. It is also what my own hand will have to answer for, before the Lord of the worlds.",
+            "bn": "কে থামছেন, সেটাও খেয়াল করার মতো। ইবন আমর (রাঃ)-এর কথা অনুযায়ী, লড়লে জেতার কথা ছিল তাঁরই। সংযমের আসল পরীক্ষা হয় যেখানে হাতে ক্ষমতা আছে: সন্তানের সামনে মা-বাবা, কর্মচারীর সামনে মালিক, ঝগড়ায় সেই মানুষটি যার জানা আছে বেশি ধারালো কথা। সা'দীর নিয়মটা এসব জায়গায় সঙ্গে রাখার মতো: যে আল্লাহকে ভয় করে, সে গুনাহর দিকে পা বাড়ায় না। আমার উপর অন্যায় হওয়ার পর প্রশ্ন শুধু এটা নয় যে অন্যজনের কী পাওনা। প্রশ্ন এটাও, বিশ্বজগতের রবের সামনে আমার নিজের হাতকে কীসের জবাব দিতে হবে।"
+          }
+        ]
+      }
+    ]
+  },
   "5:29": {
     "sections": [
       {
