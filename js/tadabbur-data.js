@@ -62353,6 +62353,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Safety is not in the height you climb to but in the mercy of Allah. Take the means you have, lean on Him, and answer the call while it can still be answered.",
     "lessonBn": "কত উঁচুতে উঠলেন তাতে নিরাপত্তা নেই, নিরাপত্তা আল্লাহর রহমতে। হাতের উপায় কাজে লাগান, ভরসা রাখুন তাঁর উপর, আর সাড়া দেওয়ার সময় থাকতেই ডাকে সাড়া দিন।"
+  },
+  "9:29": {
+    "reflectionEn": "This verse was given to the Prophet ﷺ and his community at a particular time, and it holds an ending as well as a beginning: when the payment is made, the fighting stops. It licenses nothing against any person or community living now. What stays with me is what comes after the word until. Someone who stood on the far side is now under another's protection, and whoever holds the upper hand will be asked how he used it. Few of us will command an army, yet each holds some small power, over a worker, a tenant, a debtor, a child. Do I take only what is due? Do I ease the one who truly cannot pay? Or does being in the right become my excuse to be harsh?",
+    "reflectionBn": "এ আয়াত নবী ﷺ ও তাঁর সমাজকে দেওয়া হয়েছিল এক নির্দিষ্ট সময়ে। এতে শুরুর কথা যেমন আছে, শেষের কথাও আছে: অর্থ দেওয়া হলে লড়াই থেমে যায়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আমাকে যা ভাবায়, তা হলো 'যতক্ষণ না' কথাটার পরের অংশ। যে ছিল ওপারে, সে এখন অন্যের আশ্রয়ে। যার হাতে ক্ষমতা, তাকে একদিন জবাব দিতে হবে সে ক্ষমতা কীভাবে খাটিয়েছে। আমরা বেশিরভাগ মানুষ কোনোদিন সেনাদল চালাব না। তবু প্রত্যেকের হাতেই একটু ক্ষমতা আছে: কর্মচারীর উপর, ভাড়াটের উপর, দেনাদারের উপর, সন্তানের উপর। আমি কি শুধু পাওনাটুকুই নিই? যে সত্যিই দিতে পারে না, তার বোঝা কি হালকা করি? নাকি হক আমার পক্ষে বলেই কঠোর হওয়ার ছুতো পেয়ে যাই?",
+    "pointsEn": [
+      "Who is under my authority right now, and would they say that I deal with them fairly?",
+      "When someone owes me and does not pay, do I find out whether he cannot or will not before I press him?",
+      "Have I ever humiliated a person while collecting something that was truly mine?",
+      "When I pass by someone being mistreated by people on my own side, do I stop and speak, or do I walk on?",
+      "Have I ever lifted a verse out of its setting to give weight to a dislike I already had?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে কারা আমার কর্তৃত্বের নিচে আছে? তারা কি বলবে, আমি তাদের সঙ্গে ইনসাফ করি?",
+      "কেউ আমার পাওনা না দিলে, চাপ দেওয়ার আগে আমি কি জেনে নিই সে দিতে পারছে না, নাকি দিতে চাইছে না?",
+      "যা সত্যিই আমার প্রাপ্য, তা আদায় করতে গিয়ে আমি কি কখনো কাউকে অপমান করেছি?",
+      "আমার নিজের পক্ষের লোক যখন কারও সঙ্গে খারাপ আচরণ করে, পাশ দিয়ে যেতে যেতে আমি কি থেমে মুখ খুলি, নাকি হেঁটে চলে যাই?",
+      "মনে আগে থেকেই যে অপছন্দ ছিল, তার জোর বাড়াতে আমি কি কখনো কোনো আয়াতকে তার জায়গা থেকে তুলে এনেছি?"
+    ],
+    "lessonEn": "Where you hold power over someone, take no more than is due, spare whoever cannot pay, and never turn a verse of one setting into a licence against people living now.",
+    "lessonBn": "যার উপর আপনার ক্ষমতা আছে, তার কাছ থেকে পাওনার বেশি নেবেন না, যে দিতে পারে না তাকে ছাড় দিন, আর এক সময়ের প্রেক্ষাপটে আসা আয়াতকে আজকের মানুষের বিরুদ্ধে অনুমতিপত্র বানাবেন না।"
   }
 };
 

@@ -2855,6 +2855,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:29": {
+    "sections": [
+      {
+        "h": {
+          "en": "Before the March to Tabuk",
+          "bn": "তাবুকের পথে বেরোনোর আগে"
+        },
+        "p": [
+          {
+            "en": "Mujahid, as at-Tabari and al-Baghawi report him, places this verse at the time the Prophet ﷺ was ordered to march against the Romans, and the expedition to Tabuk followed. Ibn Kathir calls it the first command to fight the People of the Book, given in the ninth year, once Arabia had settled. The rest he tells briefly: a year of drought, a season of fierce heat, about 30,000 men, some twenty days beside the water at Tabuk, a prayer for Allah's guidance, and then the road home.",
+            "bn": "তাবারী ও বাগাভী মুজাহিদের যে কথা আনেন, তাতে আয়াতটি নাযিল হয় যখন নবী ﷺ রোমানদের বিরুদ্ধে অভিযানের আদেশ পেলেন। এর পরেই তাবুকের অভিযান। ইবন কাসীরের ভাষায়, আহলে কিতাবের সঙ্গে লড়াইয়ের এটাই প্রথম আদেশ। এসেছিল নবম হিজরীতে, আরব উপদ্বীপ শান্ত হয়ে আসার পর। বাকিটা তিনি সংক্ষেপে বলেন: খরার বছর, প্রচণ্ড গরমের মৌসুম, প্রায় ৩০,০০০ মানুষ, তাবুকের পানির ধারে প্রায় বিশ দিন, আল্লাহর কাছে ইস্তিখারা, তারপর ঘরে ফেরা।"
+          },
+          {
+            "en": "Al-Kalbi, in al-Baghawi, gives another setting: it came down about Qurayza and an-Nadir, who then made terms, and theirs was the first jizya the Muslims received. Al-Baghawi lists the two accounts and chooses neither. Al-Qurtubi ties the verse to the one before it: jizya had not been taken earlier, and Allah made it lawful here in place of the trade the believers were afraid of losing in 9:28.",
+            "bn": "বাগাভীর আনা কালবীর কথায় পটভূমি আলাদা: আয়াতটি নাযিল হয়েছিল বনু কুরাইযা ও বনু নাযীরের ব্যাপারে। এরপর তাদের সঙ্গে সন্ধি হয়, আর মুসলমানদের হাতে আসা প্রথম জিযিয়া ছিল সেটাই। বাগাভী দুটি বর্ণনাই রেখে দেন, কোনো একটি বেছে নেন না। কুরতুবী আয়াতটিকে জুড়ে দেন আগের আয়াতের সঙ্গে: এর আগে জিযিয়া নেওয়া হতো না, এখানে আল্লাহ তা হালাল করলেন সেই ব্যবসার বদলে, যা হারানোর ভয়ের কথা ৯:২৮-এ আছে।"
+          },
+          {
+            "en": "Before anything else, this needs saying plainly. The verse is a command given to the Prophet ﷺ and his community in its own setting, and it licenses nothing against any living person or community. The unbelief it describes is not a verdict for a reader to hang on a neighbour. This reflection takes no ruling and no policy from it for the present. It asks smaller things: what the words meant, how jurists limited them, and what a Companion said when he saw this payment collected cruelly.",
+            "bn": "সবার আগে একটা কথা সোজাসুজি বলা দরকার। এ আয়াত নবী ﷺ ও তাঁর সমাজকে দেওয়া এক আদেশ, তার নিজের প্রেক্ষাপটে। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এখানে যে অবিশ্বাসের কথা আছে, তা প্রতিবেশীর গায়ে সেঁটে দেওয়ার রায় নয়। বর্তমানের জন্য কোনো বিধান বা নীতিও এই আলোচনা এখান থেকে টানছে না। এখানে খোঁজা হচ্ছে ছোট কয়েকটা জিনিস: শব্দগুলোর মানে কী ছিল, ফকীহরা সেগুলোর সীমা কীভাবে বেঁধেছেন, আর এই অর্থ আদায়ে নিষ্ঠুরতা দেখে একজন সাহাবী কী বলেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Did They Not Already Believe?",
+          "bn": "তারা কি আগেই ঈমানদার ছিল না?"
+        },
+        "p": [
+          {
+            "en": "The people meant are those given the Scripture: the Jews and the Christians, say at-Tabari, al-Baghawi and the Muyassar. Al-Baghawi asks the obvious question: do they not already believe in Allah and the Last Day? Not as the believers do, he answers, and points to the two sayings quoted in 9:30. Ma'arif al-Qur'an grants that they did not openly reject the oneness of Allah, and says that words of faith alone are not the faith Allah asks for.",
+            "bn": "আয়াতে যাদের কথা, তারা কিতাবপ্রাপ্ত: তাবারী, বাগাভী ও মুয়াসসারের ভাষায় ইহুদি ও খ্রিস্টান। স্বাভাবিক প্রশ্নটা বাগাভী নিজেই তোলেন: তারা কি আগে থেকেই আল্লাহ ও শেষ দিনে বিশ্বাস করে না? তাঁর জবাব, মুমিনরা যেভাবে বিশ্বাস করে, তারা সেভাবে করে না। প্রমাণ হিসেবে তিনি ৯:৩০-এ উদ্ধৃত দুটি কথার দিকে ইঙ্গিত করেন। মাআরিফুল কুরআনে মেনে নেওয়া হয়েছে যে তারা আল্লাহর একত্বকে প্রকাশ্যে অস্বীকার করত না। তবে আল্লাহ যে ঈমান চান, শুধু মুখের কথায় তা হয় না।"
+          },
+          {
+            "en": "Others answer differently. At-Tabari explains the clause as not affirming a Garden or a Fire. As-Sa'di says what is missing is a sound faith, borne out by deeds. Ibn Kathir says that belief in the earlier messengers does not hold once Muhammad ﷺ is rejected, since all the prophets gave news of him and told people to follow him. These are explanations of doctrine; they name no individual, and Allah alone knows what any heart holds.",
+            "bn": "অন্যদের জবাব অন্যরকম। তাবারীর ব্যাখ্যায় কথাটার মানে, তারা জান্নাত ও জাহান্নামকে সত্য বলে মানে না। সা'দীর মতে যা নেই তা হলো সঠিক ঈমান, যার প্রমাণ মেলে আমলে। ইবন কাসীর বলেন, মুহাম্মাদ ﷺ-কে অস্বীকার করলে আগের রাসূলদের উপর ঈমানও টেকে না, কারণ সব নবীই তাঁর সুসংবাদ দিয়েছেন আর তাঁকে অনুসরণ করতে বলেছেন। এগুলো আকীদার ব্যাখ্যা, নির্দিষ্ট কোনো ব্যক্তির নাম এতে নেই। কার মনে কী আছে, তা জানেন কেবল আল্লাহ।"
+          },
+          {
+            "en": "Why are they singled out? Al-Qurtubi gives a reason with two sides. They are named in honour of their Book, and because they knew of Allah's oneness, the messengers and the laws, and of Muhammad ﷺ in particular, so that when they denied him the proof against them was the stronger. Ma'arif sees another purpose: the Muslims might have held back from people who believed, to a degree, in the Torah and the Gospel and in Musa (AS) and 'Isa (AS).",
+            "bn": "আলাদা করে তাদের নাম নেওয়া হলো কেন? কুরতুবীর দেওয়া কারণের দুটি দিক আছে। তাদের কিতাবের সম্মানে তাদের কথা আলাদা করে বলা হয়েছে। আবার তারা তাওহীদ, রাসূল ও শরীয়তের কথা জানত, বিশেষ করে মুহাম্মাদ ﷺ-এর কথা। তাই তাঁকে অস্বীকার করায় তাদের বিরুদ্ধে প্রমাণ আরও জোরালো হলো। মাআরিফ আরেকটি উদ্দেশ্য দেখে। এরা তাওরাত ও ইনজীলে, মূসা (আঃ) ও ঈসা (আঃ)-এর উপর কিছুটা হলেও বিশ্বাস রাখত, তাই মুসলমানরা দ্বিধায় পড়তে পারতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Din They Did Not Follow",
+          "bn": "যে দ্বীন তারা মানেনি"
+        },
+        "p": [
+          {
+            "en": "The verse adds that they do not hold forbidden what Allah and His Messenger have forbidden. As-Sa'di reads this as not following His law in its prohibitions. Ma'arif takes it back to their own scriptures: many things that the Torah or the Gospel had ruled out were no longer treated as unlawful. On that reading the fault is less about turning down a new law than about letting go of an old one, which is a question to put to oneself first.",
+            "bn": "আয়াত আরও বলে, আল্লাহ ও তাঁর রাসূল যা হারাম করেছেন তারা তা হারাম মানে না। সা'দীর পাঠে এর মানে, নিষেধের ব্যাপারে তারা আল্লাহর শরীয়ত মেনে চলে না। মাআরিফ কথাটা নিয়ে যায় তাদের নিজেদের কিতাবের কাছে: তাওরাত বা ইনজীলে নিষিদ্ধ ছিল এমন অনেক কিছুকে তারা আর হারাম ভাবত না। এ পাঠে দোষটা যতটা না নতুন শরীয়ত ফিরিয়ে দেওয়ার, তার চেয়ে বেশি পুরোনো একটা শরীয়ত ছেড়ে দেওয়ার। এ প্রশ্ন আগে নিজেকেই করার।"
+          },
+          {
+            "en": "Then comes din al-haqq. At-Tabari explains the verb through obedience: whoever obeys a king or a man of power is da'in to him. So for him the clause means that they do not give Allah true obedience. Al-Baghawi takes the phrase as simply the true religion, and brings Qatada's view that al-Haqq here is Allah Himself. As-Sa'di argues that what they follow is either an altered religion, or a religion Allah laid down and then replaced with the law of Muhammad ﷺ.",
+            "bn": "এরপর আসে দ্বীনাল হাক্ক। তাবারী ক্রিয়াটি বোঝান আনুগত্য দিয়ে: যে কোনো বাদশাহ বা ক্ষমতাবান মানুষের কথা মানে, সে তার দাইন। তাই তাঁর কাছে কথাটার মানে, তারা আল্লাহর সত্যিকার আনুগত্য করে না। বাগাভী সোজাসুজি অর্থ করেন সত্য দ্বীন, আর কাতাদার মত আনেন যে আল-হাক্ক এখানে স্বয়ং আল্লাহ। সা'দীর যুক্তি, তারা যা মানে তা হয় বদলে ফেলা দ্বীন, নয়তো এমন দ্বীন যা আল্লাহই দিয়েছিলেন, পরে মুহাম্মাদ ﷺ-এর শরীয়ত দিয়ে তা বদলে দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An End Written Into It",
+          "bn": "আদেশের ভেতরেই শেষ সীমা"
+        },
+        "p": [
+          {
+            "en": "The command carries its own limit in the word hatta, until. Allah set an end to the fighting, al-Qurtubi writes, and that end is the giving of the jizya, which comes instead of killing; he calls this the sound view. He also passes on Ibn 'Aqil's reading, that the last clause shows how far the command reaches and names what lifts it. Ma'arif remarks that all wars must end, and that this verse sets the limit here.",
+            "bn": "আদেশটার সীমা তার নিজের মধ্যেই আছে, হাত্তা শব্দে, যার মানে 'যতক্ষণ না'। কুরতুবী লেখেন, আল্লাহ লড়াইয়ের একটা শেষ ঠিক করে দিয়েছেন। সেই শেষ হলো জিযিয়া দেওয়া, যা হত্যার বদলে আসে। এই মতকেই তিনি সঠিক বলেন। ইবন আকীলের পাঠও তিনি আনেন: আয়াতের শেষ অংশ জানিয়ে দেয় আদেশটা কতদূর পর্যন্ত, আর কীসে তা উঠে যায়। মাআরিফের মন্তব্য, সব যুদ্ধেরই শেষ থাকতে হয়, আর এ আয়াত এখানে সেই সীমা ঠিক করে দেয়।"
+          },
+          {
+            "en": "And the word jizya? At-Tabari derives it from jaza, to settle what one owes. Al-Qurtubi uses the same verb for repaying something received, as though they gave it in return for the safety they had been granted. As-Sa'di calls it money given in return for the Muslims leaving off fighting them, and for living among them secure in person and property.",
+            "bn": "আর জিযিয়া শব্দটা? তাবারী একে বের করেন জাযা থেকে, মানে নিজের উপর যা পাওনা তা মিটিয়ে দেওয়া। কুরতুবী সেই একই ক্রিয়াকে নেন পাওয়া কিছুর প্রতিদান দেওয়ার অর্থে: যে নিরাপত্তা তারা পেয়েছে, যেন তার বিনিময়েই এটা দেয়। সা'দীর ভাষায় এ হলো সেই অর্থ, যা দেওয়া হয় মুসলমানরা তাদের সঙ্গে লড়াই ছেড়ে দেওয়ার বিনিময়ে, আর তাদের মাঝে জান ও মাল নিয়ে নিরাপদে থাকার বিনিময়ে।"
+          },
+          {
+            "en": "What it answered for was argued over by jurists of those centuries. Al-Qurtubi reports that the Maliki scholars and ash-Shafi'i tied it to the sparing of life, ash-Shafi'i adding residence in the land, while some Hanafis said it takes the place of giving help and fighting. Ma'arif states what was owed in return to those who paid: that state's government was responsible for protecting their lives, property and honour, and nothing was to hinder them in their religious duties.",
+            "bn": "এটা কীসের বদলে, তা নিয়ে সে যুগের ফকীহদের মতভেদ ছিল। কুরতুবী জানান, মালিকী আলেমরা ও শাফিঈ একে জুড়েছেন প্রাণ রক্ষা পাওয়ার সঙ্গে, শাফিঈ তার সঙ্গে যোগ করেছেন দেশে বসবাস। হানাফীদের কেউ কেউ বলেছেন, এ হলো সাহায্য করা ও যুদ্ধে যোগ দেওয়ার বদল। যারা দিত, বিনিময়ে তাদের কী পাওনা ছিল, মাআরিফ তা বলে দেয়: তাদের জান, মাল ও সম্মান রক্ষার দায়িত্ব ছিল সে রাষ্ট্রের সরকারের, আর ধর্মীয় কাজে কোনো বাধা দেওয়ার কথা ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "'An Yad, Read Several Ways",
+          "bn": "আন ইয়াদ, কয়েক রকম পাঠে"
+        },
+        "p": [
+          {
+            "en": "Two short phrases close the verse, and neither has a single agreed reading. At-Tabari says 'an yad means from the giver's hand into the hand of the receiver. Ibn 'Abbas (RA) says they give it themselves and send it by no other hand. Qatada, in al-Qurtubi, reads it as under compulsion. Al-Baghawi adds an unnamed view: in cash, not on credit. Ma'arif takes the hand as a sign of power: the payment recognised that the Muslims had prevailed.",
+            "bn": "আয়াত শেষ হয় ছোট দুটি কথায়, আর কোনোটিরই অর্থ নিয়ে সবাই একমত নন। তাবারীর মতে আন ইয়াদ মানে দাতার হাত থেকে সরাসরি গ্রহীতার হাতে। ইবন আব্বাস (রাঃ) বলেন, তারা নিজের হাতে দেবে, অন্য কাউকে দিয়ে পাঠাবে না। কুরতুবীতে কাতাদার অর্থ, বাধ্য হয়ে। বাগাভী নাম ছাড়া আরেকটি মত আনেন: বাকিতে নয়, নগদে। মাআরিফ হাতকে ধরে ক্ষমতার চিহ্ন: এ অর্থ দেওয়া মানে মুসলমানদের বিজয় মেনে নেওয়া।"
+          },
+          {
+            "en": "Wa-hum saghirun is harder. At-Tabari glosses it as lowered and overpowered, then lists three views of what that means: how giver and receiver are placed ('Ikrima); that they bring it themselves, unwillingly, which he says comes from Ibn 'Abbas by a route that needs looking into; or that giving it is itself the lowering. Ash-Shafi'i, in al-Baghawi and Ma'arif, gives it a legal sense: the rulings of Islam apply to them, as the common law they lived under. These readings speak of the two sides in that war; no measure for treating anyone now is taken from them.",
+            "bn": "ওয়া হুম সাগিরূন অংশটা আরও কঠিন। তাবারী এর অর্থ করেন অবনত ও পরাভূত, তারপর এর মানে নিয়ে তিনটি মত আনেন। ইকরিমার মতে, দাতা ও গ্রহীতা কে কীভাবে থাকবে, কথাটা তা নিয়ে। আরেক মতে, তারা অনিচ্ছা নিয়ে নিজেরাই তা বয়ে আনবে। এটি ইবন আব্বাস থেকে যে সূত্রে এসেছে, তাবারীর ভাষায় তা খতিয়ে দেখার দাবি রাখে। আর শেষ মতে, দেওয়াটাই সেই অবনত হওয়া। বাগাভী ও মাআরিফে শাফিঈর অর্থটা আইনের দিক থেকে: ইসলামের বিধান তাদের উপর প্রযোজ্য হবে, যে আইনের অধীনে তারা থাকত তার সাধারণ বিধান হিসেবে। এগুলো সেই যুদ্ধের দুই পক্ষকে নিয়ে বলা একটি কথার ব্যাখ্যা। আজ কারও সঙ্গে কেমন আচরণ করতে হবে, তার কোনো মাপকাঠি এই লেখা এখান থেকে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made to Stand in the Sun",
+          "bn": "রোদে দাঁড় করানো মানুষগুলো"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi brings the report while discussing this verse, and Muslim (2613) records it in several versions. One reads in full: \"Hisham reported on the authority of his father that Hisham b. Hakim b. Hizam happened to pass by people, the farmers of Syria, who had been made to stand in the sun. He said: What is the matter with them? They said: They have been detained for Jizya. Thereupon Hisham said: I bear testimony to the fact that I heard Allah's Messenger (ﷺ) as saying: Allah would torment those who torment people in the world.\"",
+            "bn": "কুরতুবী এ আয়াতের আলোচনাতেই বর্ণনাটি আনেন। ইমাম মুসলিম (২৬১৩) এটি কয়েকটি সূত্রে সংকলন করেছেন। একটি বর্ণনা পুরোটা এই: \"হিশাম তাঁর বাবার সূত্রে বর্ণনা করেন, হিশাম ইবন হাকীম ইবন হিযাম সিরিয়ার একদল কৃষকের পাশ দিয়ে যাচ্ছিলেন, যাদের রোদে দাঁড় করিয়ে রাখা হয়েছিল। তিনি বললেন, এদের কী হয়েছে? তারা বলল, জিযিয়ার জন্য এদের আটকে রাখা হয়েছে। তখন হিশাম বললেন, আমি সাক্ষ্য দিচ্ছি, আমি রাসূলুল্লাহ ﷺ-কে বলতে শুনেছি: আল্লাহ তাদের আযাব দেবেন, যারা দুনিয়াতে মানুষকে আযাব দেয়।\""
+          },
+          {
+            "en": "Two men here are called Hisham: the narrator is Ibn 'Urwa, and the speaker is Hisham ibn Hakim (RA). Another of Muslim's chains gives the sequel. 'Umayr ibn Sa'd was governor over Palestine that day. Hisham told him the hadith, and he ordered the people released. The saying is general, about anyone who torments people. None of the commentaries read here attaches a sound hadith to the revelation of this verse itself.",
+            "bn": "এখানে হিশাম দুজন। একজন বর্ণনাকারী, হিশাম ইবন উরওয়া; যিনি কথাটা বলেছেন, তিনি হিশাম ইবন হাকীম (রাঃ)। মুসলিমেরই আরেকটি সূত্রে পরের ঘটনা আছে। সেদিন ফিলিস্তিনের শাসক ছিলেন উমাইর ইবন সা'দ। হিশাম তাঁকে হাদীসটি শোনালেন, আর তিনি লোকগুলোকে ছেড়ে দেওয়ার আদেশ দিলেন। নবীজির কথাটি সাধারণ, মানুষকে যে-ই আযাব দেয় তার ব্যাপারে। এখানে দেখা কোনো তাফসীরই খোদ এ আয়াত নাযিল হওয়ার সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি।"
+          },
+          {
+            "en": "Al-Qurtubi gives the ruling the jurists he calls our scholars drew from it in their age. Setting apart the person who can pay and refuses, they say that once inability is clear, punishment is not lawful, because whoever cannot pay the jizya no longer owes it. He adds a narration found in Abu Dawud (3052), who gives no grading there: on the Day of Resurrection the Prophet ﷺ will himself plead for a person under covenant who was wronged or burdened beyond his strength.",
+            "bn": "কুরতুবী যাঁদের 'আমাদের আলেম' বলেন, নিজেদের যুগে তাঁরা এ থেকে যে বিধান বের করেছিলেন, তা তিনি তুলে ধরেন। যে দিতে পারে অথচ দেয় না, তার কথা তাঁরা আলাদা রাখেন। কিন্তু অক্ষমতা পরিষ্কার হয়ে গেলে শাস্তি দেওয়া হালাল নয়। কারণ যে জিযিয়া দিতে অক্ষম, তার উপর থেকে তা উঠে যায়। তিনি আরও একটি বর্ণনা আনেন, যা আবু দাউদে (৩০৫২) আছে। আবু দাউদ সেখানে কোনো মান বলেননি। চুক্তিবদ্ধ যে মানুষের উপর জুলুম হয়েছে, বা সাধ্যের বেশি বোঝা চাপানো হয়েছে, কিয়ামতের দিন নবী ﷺ নিজে তার পক্ষে দাঁড়াবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those It Was Never Laid On",
+          "bn": "যাদের উপর এটা কখনো চাপেনি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi, writing the law of his age, argues from the verse's wording. It says fight, until they give, so the jizya falls on men who fight. He reports agreement that it is laid on free adult men only, and not on women, children, slaves, people who have lost their reason, or the very old. On monks they differed: Malik, through Ibn Wahb, takes nothing from them, while Mutarrif and Ibn al-Majishun limit that to men who were monks before it was imposed. Ma'arif leaves out the very poor and the disabled as well.",
+            "bn": "নিজের যুগের আইন লিখতে গিয়ে কুরতুবী যুক্তি টানেন আয়াতের শব্দ থেকে। আয়াত বলছে লড়ো, যতক্ষণ না তারা দেয়। তাই জিযিয়া আসে সেই পুরুষদের উপর, যারা লড়াই করে। তিনি জানান, আলেমরা একমত যে এটা শুধু স্বাধীন প্রাপ্তবয়স্ক পুরুষের উপর ধার্য হয়। নারী, শিশু, দাস, বোধশক্তি হারানো মানুষ আর অতিবৃদ্ধের উপর নয়। সন্ন্যাসীদের নিয়ে মতভেদ আছে। ইবন ওয়াহবের সূত্রে মালিকের মত, তাদের কাছ থেকে কিছু নেওয়া হবে না। মুতাররিফ ও ইবনুল মাজিশূন এ ছাড় দেন শুধু তাকে, যে জিযিয়া ধার্য হওয়ার আগেই সন্ন্যাসী হয়েছিল। মাআরিফ অতিদরিদ্র ও প্রতিবন্ধীদেরও বাদ রাখে।"
+          },
+          {
+            "en": "Duties ran the other way too. The ruler, al-Qurtubi writes, must fight their enemy in their defence. Once they have paid, all their property is left to them. If they rise up because they were wronged, their case is examined, they return to their protected standing, and they get justice against whoever wronged them. The same pages also list restrictions. All of it belongs to the law books of that age, and none of it is carried into the present here.",
+            "bn": "দায়িত্ব উল্টো দিকেও ছিল। কুরতুবী লেখেন, তাদের রক্ষা করতে তাদের শত্রুর সঙ্গে লড়া শাসকের কর্তব্য। জিযিয়া দেওয়ার পর তাদের সব সম্পদ তাদেরই থাকে। জুলুমের শিকার হয়ে তারা যদি বেরিয়ে পড়ে, তবে তাদের অভিযোগ খতিয়ে দেখা হবে, তারা আগের নিরাপত্তায় ফিরবে, আর যে জুলুম করেছে তার কাছ থেকে তাদের ইনসাফ আদায় করে দেওয়া হবে। একই আলোচনায় কিছু বিধিনিষেধও আছে। সবটাই সে যুগের ফিকহের কিতাবের কথা। এর কিছুই এই লেখা আজকের সময়ে টেনে আনছে না।"
+          },
+          {
+            "en": "From whom, and how much? The early jurists differed. Ash-Shafi'i and Ahmad kept to the People of the Book and the Magians; Malik and al-Awza'i went much wider; Abu Hanifa left out the Arab idolaters. In al-Bukhari (3156), 'Umar (RA) took nothing from the Magians until 'Abd ar-Rahman ibn 'Awf (RA) testified that the Prophet ﷺ had taken it from those of Hajar. The Qur'an names no amount, al-Qurtubi notes. 'Ata' left it to agreement; ash-Shafi'i set a dinar as the least, from the hadith sending Mu'adh (RA) to Yemen (Abu Dawud 3038; at-Tirmidhi 623, who calls it hasan but another form sounder). None is chosen, or applied to today.",
+            "bn": "কার কাছ থেকে, আর কত? প্রথম যুগের ফকীহদের মধ্যে এ নিয়ে মতভেদ ছিল। শাফিঈ ও আহমাদ সীমা টেনেছেন আহলে কিতাব ও মাজূসীদের মধ্যে। মালিক ও আওযাঈর পরিধি অনেক বড়। আবু হানীফা আরবের মুশরিকদের বাদ রেখেছেন। বুখারীর (৩১৫৬) বর্ণনায়, উমর (রাঃ) মাজূসীদের কাছ থেকে কিছু নেননি, যতক্ষণ না আবদুর রহমান ইবন আওফ (রাঃ) সাক্ষ্য দিলেন যে নবী ﷺ হাজর এলাকার মাজূসীদের কাছ থেকে তা নিয়েছিলেন। কুরতুবী মনে করিয়ে দেন, আল্লাহ তাঁর কিতাবে কোনো পরিমাণ বলেননি। আতার মতে যা নিয়ে সন্ধি হয়, তা-ই। শাফিঈর মতে অন্তত এক দীনার, মুআয (রাঃ)-কে ইয়েমেনে পাঠানোর হাদীস থেকে (আবু দাউদ ৩০৩৮; তিরমিযী ৬২৩, যিনি একে হাসান বলেন, তবে আরেকটি রূপকে বেশি সহীহ মনে করেন)। এখানে কোনো মত বেছে নেওয়া হলো না, আজকের জন্যও কিছু টানা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Hisham Leaves With Us",
+          "bn": "হিশাম আমাদের যা দিয়ে যান"
+        },
+        "p": [
+          {
+            "en": "How this verse sits beside earlier commands to pardon and to accept peace is a dispute of its own. Some early authorities held that it ended them; others would not accept that. The reflections on 2:109 and 8:62 give the names on each side, 10:109 takes up patience, and 48:16 looks at another call to fight.",
+            "bn": "ক্ষমা করা আর শান্তি মেনে নেওয়ার আগের আদেশগুলোর পাশে এ আয়াত কীভাবে দাঁড়ায়, সে এক আলাদা বিতর্ক। প্রথম যুগের কেউ কেউ বলেছেন, এ আয়াত সেগুলোর মেয়াদ শেষ করে দিয়েছে। অন্যরা তা মানেননি। কোন পক্ষে কারা, তা আছে ২:১০৯ ও ৮:৬২-এর আলোচনায়। ১০:১০৯-এ আছে সবরের প্রসঙ্গ, আর ৪৮:১৬-এ লড়াইয়ের আরও একটি ডাকের কথা।"
+          },
+          {
+            "en": "The verse describes what the text describes, from within its own time. This reflection sets beside it, on its own account, two others. 60:8 says Allah does not forbid kindness and fair dealing toward those who did not fight the believers over religion or drive them from their homes. 5:8 tells the believers not to let hatred of a people keep them from justice. Whoever lifts 9:29 out of its place to harm or demean someone living now finds no support in it.",
+            "bn": "আয়াতটি যা বলে, তা বলে তার নিজের সময়ের ভেতরে দাঁড়িয়ে। এর পাশে এই লেখা নিজের দায়িত্বে আরও দুটি আয়াত রাখছে। ৬০:৮ বলে, দ্বীনের ব্যাপারে যারা মুমিনদের সঙ্গে লড়েনি, তাদের ঘর থেকে বের করে দেয়নি, তাদের সঙ্গে সদাচার ও ইনসাফ করতে আল্লাহ নিষেধ করেন না। ৫:৮ মুমিনদের বলে, কোনো সম্প্রদায়ের প্রতি বিদ্বেষ যেন তাদের ইনসাফ থেকে সরিয়ে না দেয়। আজকের কোনো মানুষের ক্ষতি করতে বা তাকে ছোট করতে যে ৯:২৯-কে তার জায়গা থেকে তুলে আনে, এ আয়াতে সে কোনো সমর্থন পায় না।"
+          },
+          {
+            "en": "Hisham ibn Hakim was only passing by. He stopped, asked what was happening, and took what he had heard from the Prophet ﷺ to the man who could end it. In these reports he never argues over whether the payment was due; he speaks about how people were being treated. Most of us hold some small power over somebody: a worker, a tenant, a person who owes us money. A right can be real and still be collected wrongly. Ask for it gently, and leave room for whoever truly cannot pay.",
+            "bn": "হিশাম ইবন হাকীম শুধু পাশ দিয়ে যাচ্ছিলেন। তিনি থামলেন, কী হচ্ছে জিজ্ঞেস করলেন, তারপর নবী ﷺ-এর কাছ থেকে যা শুনেছিলেন তা নিয়ে গেলেন এমন মানুষের কাছে, যিনি এটা থামাতে পারেন। অর্থটা পাওনা ছিল কি না, এসব বর্ণনায় তা নিয়ে তিনি তর্কই করেননি। বলেছেন শুধু মানুষের সঙ্গে আচরণ নিয়ে। আমাদের বেশিরভাগের হাতেই কারও না কারও উপর একটু ক্ষমতা আছে: কর্মচারী, ভাড়াটে, দেনাদার। পাওনা সত্যি হতে পারে, তবু আদায়ের ধরনটা অন্যায় হতে পারে। নরমভাবে চান, আর যে সত্যিই দিতে পারছে না, তার জন্য জায়গা রাখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "9:31": {
     "sections": [
       {
