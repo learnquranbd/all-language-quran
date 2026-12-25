@@ -2768,8 +2768,8 @@ Object.assign(TADABBUR_ARTICLES, {
             "bn": "ইবন কাসীর তাঁর সম্মিলিত আলোচনায় সহীহ গ্রন্থের দুটি বর্ণনা ৪৩:৩৫ আয়াতের নিচে রাখেন। বুখারী (৪৯১৩) ইবন আব্বাস (রাঃ) থেকে উমর (রাঃ)-এর দীর্ঘ ঘটনাটি বর্ণনা করেছেন। নবী ﷺ তখন স্ত্রীদের থেকে আলাদা থাকছিলেন। উমর (রাঃ) গিয়ে দেখেন, তিনি খেজুরপাতার চাটাইয়ের উপর শুয়ে আছেন, মাঝখানে আর কিছু নেই। পাঁজরে চাটাইয়ের দাগ দেখে উমর (রাঃ) কেঁদে ফেলেন। বলেন, কায়সার আর কিসরা কত আরামে আছে, অথচ আপনি আল্লাহর রাসূল! নবী ﷺ জবাব দেন: \"তুমি কি খুশি নও যে দুনিয়া তাদের হোক আর আখিরাত আমাদের?\""
           },
           {
-            "en": "The second is a general ruling, not tied by any commentator to this verse as its occasion. Al-Bukhari (5633) records from Hudhayfa that the Prophet ﷺ said: \"Do not drink from vessels of gold and silver, and do not wear silk or brocade, for they are theirs in this world and yours in the Hereafter.\" Ibn Kathir quotes a version of it on 43:35.",
-            "bn": "দ্বিতীয়টি একটি সাধারণ বিধান, কোনো মুফাসসির একে এ আয়াতের শানে নুযুল বলেননি। বুখারী (৫৬৩৩) হুযায়ফা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: \"তোমরা সোনা ও রুপার পাত্রে পান করো না, আর রেশম ও দিবাজ পরো না। কারণ এগুলো দুনিয়ায় তাদের জন্য, আর আখিরাতে তোমাদের জন্য।\" ইবন কাসীর ৪৩:৩৫ আয়াতে এর একটি রূপ উদ্ধৃত করেছেন।"
+            "en": "The second is a general ruling, not tied by any commentator to this verse as its occasion. Al-Bukhari (5633) records from Hudhayfa that the Prophet ﷺ said: \"Do not drink from vessels of gold and silver, and do not wear silk or brocade, for they are theirs in this world and yours in the Hereafter.\" (our translation) Ibn Kathir quotes a version of it on 43:35.",
+            "bn": "দ্বিতীয়টি একটি সাধারণ বিধান, কোনো মুফাসসির একে এ আয়াতের শানে নুযুল বলেননি। বুখারী (৫৬৩৩) হুযায়ফা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: \"তোমরা সোনা ও রুপার পাত্রে পান করো না, আর রেশম ও দিবাজ পরো না। কারণ এগুলো দুনিয়ায় তাদের জন্য, আর আখিরাতে তোমাদের জন্য।\" (আমাদের অনুবাদ) ইবন কাসীর ৪৩:৩৫ আয়াতে এর একটি রূপ উদ্ধৃত করেছেন।"
           }
         ]
       },

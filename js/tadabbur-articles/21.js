@@ -2656,7 +2656,7 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "The first reading takes min 'ajal as a description of temperament. Qatada, in at-Tabari's chain, says simply: he was created hasty. Al-Qurtubi explains the turn of phrase. Man was built upon haste and so created hasty, just as 30:54 says Allah created you from weakness, meaning weak. The Arabs, he adds, say a man was created of evil when they want to stress how evil he is,. Al-Baghawi gives the same idiom: one says you were created of play, or of anger, to describe someone overflowing with it.",
+            "en": "The first reading takes min 'ajal as a description of temperament. Qatada, in at-Tabari's chain, says simply: he was created hasty. Al-Qurtubi explains the turn of phrase. Man was built upon haste and so created hasty, just as 30:54 says Allah created you from weakness, meaning weak. The Arabs, he adds, say a man was created of evil when they want to stress how evil he is. Al-Baghawi gives the same idiom: one says you were created of play, or of anger, to describe someone overflowing with it.",
             "bn": "প্রথম ব্যাখ্যায় মিন আজাল কথাটি মানুষের মেজাজের বর্ণনা। তাবারীর সনদে কাতাদা ছোট্ট করে বলেন: তাকে তাড়াহুড়াপ্রবণ করে সৃষ্টি করা হয়েছে। বাকরীতিটা কুরতুবী খুলে বলেন। মানুষকে গড়া হয়েছে তাড়ার উপর, ফলে সে জন্ম থেকেই তাড়াহুড়াপ্রবণ। যেমন ৩০:৫৪ আয়াত বলছে, আল্লাহ তোমাদের সৃষ্টি করেছেন দুর্বলতা থেকে, অর্থাৎ দুর্বল করে। তিনি আরও বলেন, আরবরা কাউকে খুব মন্দ বোঝাতে বলে, তাকে মন্দ দিয়ে গড়া হয়েছে। বাগাভীও একই বাকরীতি আনেন। কারও মধ্যে খেলা বা রাগ উপচে পড়লে বলা হয়, তোমাকে খেলা দিয়ে, কিংবা রাগ দিয়ে গড়া হয়েছে।"
           },
           {

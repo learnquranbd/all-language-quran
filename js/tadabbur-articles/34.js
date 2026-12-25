@@ -1311,17 +1311,17 @@ Object.assign(TADABBUR_ARTICLES, {
       },
       {
         "h": {
-          "en": "Neither a Land nor a Woman",
-          "bn": "দেশও নয়, নারীও নয়"
+          "en": "Who Saba' Was",
+          "bn": "সাবা কে ছিলেন"
         },
         "p": [
           {
-            "en": "No tafsir fetched for this verse attaches a sound hadith to the flood or the trees. The one prophetic narration Ibn Kathir brings concerns who Saba' was, and belongs to the passage, not to this verse. At-Tirmidhi records from Farwah ibn Musayk al-Muradi that when what was revealed about Saba' was revealed, a man asked: O Messenger of Allah, what is Saba', a land or a woman? He ﷺ said: 'It is neither a land nor a woman, but it is a man who had ten sons among the Arabs. Six of them went south and four of them went north.'",
-            "bn": "এ আয়াতের জন্য সংগৃহীত কোনো তাফসীর বন্যা বা গাছপালার প্রসঙ্গে কোনো সহীহ হাদীস আনেনি। ইবন কাসীর এ অংশের জন্য নবী ﷺ-এর যে একটি বর্ণনা আনেন, তা সাবা কে ছিল সে সম্পর্কে। তাই এটি গোটা অংশের সঙ্গে যুক্ত, বিশেষভাবে এ আয়াতের সঙ্গে নয়। তিরমিযী ফারওয়া ইবন মুসাইক আল-মুরাদী (রাঃ) থেকে বর্ণনা করেন: সাবা সম্পর্কে যা নাযিল হওয়ার তা নাযিল হলে এক ব্যক্তি জিজ্ঞেস করল, হে আল্লাহর রাসূল, সাবা কী, কোনো দেশ, নাকি কোনো নারী? তিনি ﷺ বললেন: 'সে দেশও নয়, নারীও নয়। সে ছিল আরবের এক পুরুষ, যার দশটি সন্তান হয়েছিল। তাদের ৬ জন দক্ষিণে গেল, ৪ জন উত্তরে।'"
+            "en": "No tafsir read here for this verse attaches a sound hadith to the flood or the trees. The one prophetic narration Ibn Kathir brings concerns who Saba' was, and belongs to the passage, not to this verse. At-Tirmidhi records it (3222) from Farwah ibn Musayk al-Muradi (RA) and grades it hasan gharib. It is therefore only mentioned here. Its topic is the man after whom the people were named and the tribes that came from him; its wording is left out, and nothing in this section rests on it.",
+            "bn": "এ আয়াতের জন্য এখানে পড়া কোনো তাফসীর বন্যা বা গাছপালার প্রসঙ্গে কোনো সহীহ হাদীস আনেনি। ইবন কাসীর নবী ﷺ-এর যে একটি বর্ণনা আনেন, তা সাবা কে ছিলেন সে সম্পর্কে। তাই এটি গোটা অংশের সঙ্গে যুক্ত, বিশেষভাবে এ আয়াতের সঙ্গে নয়। তিরমিযী (৩২২২) ফারওয়া ইবন মুসাইক আল-মুরাদী (রাঃ) থেকে তা বর্ণনা করেছেন আর হাসান গরীব বলেছেন। তাই এখানে শুধু উল্লেখ রইল। বিষয় হলো সেই মানুষটি, যাঁর নামে জাতির নাম, আর তাঁর থেকে আসা গোত্রগুলো। এর ভাষা আনা হলো না, এ অংশের কোনো কথাও এর উপর দাঁড় করানো হয়নি।"
           },
           {
-            "en": "The answer goes on: 'As for those who went north, they are Lakhm, Judham, Ghassan and 'Amilah. As for those who went south, they are Azd, al-Ash'ariyun, Himyar, Madhhij, Anmar and Kindah.' At-Tirmidhi grades the hadith hasan gharib. Ibn Kathir explains that the ten were of Saba''s line, not all sons of his own body, with generations between some of them, and he ties the six and the four to what followed the flood: some stayed in their homeland and others left for other lands.",
-            "bn": "জবাব চলতে থাকে: 'যারা উত্তরে গেল, তারা লাখম, জুযাম, গাসসান ও আমিলা। আর যারা দক্ষিণে গেল, তারা আযদ, আশআরীগণ, হিমইয়ার, মাযহিজ, আনমার ও কিন্দা।' তিরমিযী হাদীসটিকে হাসান গরীব বলেছেন। ইবন কাসীর ব্যাখ্যা করেন, এই ১০ জন সাবার বংশধারার মানুষ, সবাই তার ঔরসজাত সন্তান নয়। কারও কারও সঙ্গে তার মাঝে কয়েক প্রজন্মের ব্যবধান। ৬ আর ৪-এর এই ভাগকে তিনি বন্যার পরের ঘটনার সঙ্গে মেলান: কেউ কেউ নিজ দেশে থেকে গেল, আর অন্যরা চলে গেল অন্য দেশে।"
+            "en": "For the name itself Ibn Kathir turns to the genealogists, Muhammad ibn Ishaq among them. In their account Saba' was 'Abd Shams ibn Yashjub ibn Ya'rub ibn Qahtan. That is the word of scholars of descent, not a saying of the Prophet ﷺ. Ibn Kathir then follows the people past the flood. When the dam gave way and they were scattered through the land, some of them settled in Yathrib and a group in Syria. On 34:19 he adds that the Arabs came to say of any people broken up that they were scattered like Saba'.",
+            "bn": "নামটির ব্যাপারে ইবন কাসীর যান বংশবিদদের কাছে, তাঁদের মধ্যে আছেন মুহাম্মাদ ইবন ইসহাক। তাঁদের বিবরণে সাবা হলেন আবদু শামস ইবন ইয়াশজুব ইবন ইয়া'রুব ইবন কাহতান। এটি বংশবিদদের কথা, নবী ﷺ-এর বাণী নয়। এরপর ইবন কাসীর বন্যার পরে সেই মানুষদের পিছু নেন। বাঁধ ভেঙে তারা যখন দেশে দেশে ছড়িয়ে পড়ল, তাদের কেউ কেউ বসতি গড়ল ইয়াসরিবে, আর একদল সিরিয়ায়। ৩৪:১৯ আয়াতের আলোচনায় তিনি আরও বলেন, কোনো জাতি ছিন্নভিন্ন হয়ে গেলে আরবরা বলত, তারা সাবার মতো ছড়িয়ে গেছে।"
           }
         ]
       },
