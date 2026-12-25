@@ -8127,6 +8127,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:94": {
+    "sections": [
+      {
+        "h": {
+          "en": "Words Kept for the Arrival",
+          "bn": "হাজিরার দিনের জন্য তোলা কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad ji'tumuna furada: and you have certainly come to Us alone. The verse before it, 6:93, stood at a deathbed and has its own reflection. As-Sa'di marks the step between the two. That, he says, is their state in the barzakh, the life between death and rising; as for the Day of Resurrection, they arrive at it bankrupt and alone. Ibn Kathir also places the words on the day of their return, and sets 18:48 beside them, where people stand in rows and hear the same.",
+            "bn": "ওয়া লাকাদ জি'তুমূনা ফুরাদা: তোমরা আমার কাছে এসেছ একা একা। আগের আয়াত ৬:৯৩ ছিল মৃত্যুশয্যার দৃশ্য, তার আলাদা আলোচনা আছে। দুই আয়াতের মাঝের ধাপটা ধরিয়ে দেন সা'দী। তিনি বলেন, ওটা ছিল বারযাখে তাদের অবস্থা, অর্থাৎ মৃত্যু আর পুনরুত্থানের মাঝের জীবনে। আর কিয়ামতের দিন তারা হাজির হবে নিঃস্ব হয়ে, একা একা। ইবন কাসীরও কথাগুলো রাখেন তাদের ফিরে আসার দিনে। পাশে আনেন ১৮:৪৮ আয়াত, যেখানে মানুষ সারি বেঁধে হাজির হবে আর একই কথা শুনবে।"
+          },
+          {
+            "en": "At-Tabari explains whose words these are. Allah is telling His servants beforehand what He will say on the Day of Resurrection to those who set up gods and rivals as His equals, when they come before Him. Al-Baghawi says the same in one line, of the disbelievers. So the sentence is heard here, while there is time, before it is spoken there. Ibn Kathir adds that they used to deny this return and think it far-fetched; now the Day of Rising has come.",
+            "bn": "কথাগুলো কার, তাবারী তা খুলে বলেন। যারা উপাস্য আর শরিক বানিয়ে আল্লাহর সমান করে, কিয়ামতের দিন তারা তাঁর সামনে এলে তিনি তাদের কী বলবেন, সে খবর তিনি বান্দাদের আগেই জানিয়ে রাখছেন। বাগাভী এক লাইনে একই কথা বলেন, কাফিরদের সম্পর্কে। তাই বাক্যটা ওখানে উচ্চারিত হওয়ার আগে এখানেই শোনা যাচ্ছে, সময় থাকতে। ইবন কাসীর যোগ করেন, এই ফিরে আসাকে তারা অস্বীকার করত, দূরের কথা ভাবত। আর এখন এসে গেছে সেই পুনরুত্থানের দিন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Furada: Each Person by Himself",
+          "bn": "ফুরাদা: ভিড়ের মধ্যেও একা"
+        },
+        "p": [
+          {
+            "en": "Furada is a plural that means by ones. Al-Qurtubi and al-Baghawi take it as the plural of fardan; at-Tabari lists other singulars for it, among them farad. Al-Qurtubi's paraphrase is wahidan wahidan, one by one, each of you by himself. The crowd of that Day is real, for he calls the phrase an expression for the Gathering, al-hashr. Yet inside the crowd each one stands alone. 19:95 says this of everyone in the heavens and the earth, using the singular, farda.",
+            "bn": "ফুরাদা বহুবচন, মানে একজন একজন করে। কুরতুবী ও বাগাভীর মতে এটি ফারদান শব্দের বহুবচন। তাবারী এর অন্য একবচনও দেন, যার একটি ফারাদ। কুরতুবীর ভাষায় অর্থটা ওয়াহিদান ওয়াহিদান: একে একে, তোমাদের প্রত্যেকে আলাদা। সেদিনের ভিড় মিথ্যা নয়, কারণ তাঁর মতে কথাটি হাশরের, অর্থাৎ সবাইকে জড়ো করারই বর্ণনা। তবু সেই ভিড়ের মধ্যে প্রত্যেকে দাঁড়িয়ে একা। ১৯:৯৫ আয়াত এই কথাই বলে আসমান-জমিনের সবার সম্পর্কে, একবচন শব্দ ফারদা দিয়ে।"
+          },
+          {
+            "en": "What is missing? At-Tabari says they have no wealth with them, and nothing of all that Allah had granted them in the world. Al-Baghawi lists no wealth, no spouse, no child and no servants. As-Sa'di adds soldiers and supporters. Al-Qurtubi's list ends on a sharper note: no helper from among those who kept you company in error, and no benefit from what you worshipped besides Allah. The crowd that can make a person feel safe in a wrong is absent on the day he answers for it.",
+            "bn": "সঙ্গে কী কী নেই? তাবারী বলেন, তাদের সঙ্গে সম্পদ নেই, দুনিয়ায় আল্লাহ যা কিছু দিয়েছিলেন তার কিছুই নেই। বাগাভীর তালিকা: সম্পদ নেই, স্বামী বা স্ত্রী নেই, সন্তান নেই, খাদেম নেই। সা'দী যোগ করেন সৈন্যসামন্ত আর সাহায্যকারী। কুরতুবীর তালিকা শেষ হয় আরও ধারালো কথায়: ভুল পথে যারা তোমাদের সঙ্গ দিত, তাদের মধ্য থেকেও কোনো সাহায্যকারী নেই, আর আল্লাহকে ছেড়ে যাদের ইবাদত করেছ, তারাও কোনো উপকারে আসেনি। যে দলের ভরসায় মানুষ অন্যায় করেও নিশ্চিন্ত থাকে, জবাব দেওয়ার দিনে সেই দলটাই নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The State You Began In",
+          "bn": "যে অবস্থায় শুরু হয়েছিল"
+        },
+        "p": [
+          {
+            "en": "Kama khalaqnakum awwala marra: as We created you the first time. The commentators explain the likeness differently. At-Tabari reads it of the body: naked, uncircumcised and barefoot, as their mothers bore them, with nothing on them or with them of what they used to boast about. Al-Baghawi gives the same three words, al-Muyassar two of them, barefoot and naked. Al-Qurtubi puts another sense first: alone, as you were created. He then brings the bodily sense under it is said.",
+            "bn": "কামা খালাকনাকুম আউয়ালা মাররাহ: যেমন প্রথমবার তোমাদের সৃষ্টি করেছিলাম। মিলটা কোথায়, তাফসীরকারেরা তা একভাবে বলেন না। তাবারী দেখেন শরীরের দিক: বস্ত্রহীন, খতনাবিহীন, খালি পায়ে, মায়েরা যেমন জন্ম দিয়েছিল। দুনিয়ায় যা নিয়ে বড়াই করত, তার কিছুই গায়ে নেই, সঙ্গেও নেই। বাগাভীও এই তিনটি কথাই বলেন, আর মুয়াসসার বলে দুটি: খালি পায়ে, বস্ত্রহীন। কুরতুবী আগে রাখেন অন্য অর্থ: একা, যেমন একা তোমাদের সৃষ্টি করা হয়েছিল। শরীরের অর্থটি তিনি আনেন পরে, 'বলা হয়' বলে।"
+          },
+          {
+            "en": "At-Tabari and al-Qurtubi relay that 'A'isha (RA), on reciting these words, was troubled at the thought of men and women gathered together in that state, and that the Prophet ﷺ answered her. Al-Qurtubi says Muslim recorded the report in its meaning. Muslim's own wording (2859) does not mention this verse. It is quoted in the reflection on 80:37, and al-Bukhari's in the reflection on 37:19, so only the gist is given here: that Day will be too grave for anyone to look at anyone else.",
+            "bn": "তাবারী ও কুরতুবী বর্ণনা করেন, এ কথাগুলো পড়ে আয়েশা (রাঃ) বিচলিত হয়েছিলেন এই ভেবে যে, নারী-পুরুষ সবাই ওই অবস্থায় একসঙ্গে জড়ো হবে, আর নবী ﷺ তাঁকে জবাব দিয়েছিলেন। কুরতুবী বলেন, মুসলিম হাদিসটি এনেছেন একই অর্থে। মুসলিমের নিজের পাঠে (২৮৫৯) এ আয়াতের উল্লেখ নেই। সেই পাঠ আছে ৮০:৩৭ আয়াতের আলোচনায়, আর বুখারীরটি ৩৭:১৯ আয়াতের আলোচনায়। এখানে তাই শুধু সারকথা: দিনটি এতই কঠিন হবে যে কারও দিকে তাকানোর ফুরসত কারও থাকবে না।"
+          },
+          {
+            "en": "As-Sa'di's reading goes further than the body. They come, he says, bare of everything, because things are acquired only after that first creation, through their causes. On that Day everything a person had in the world is cut off, except good deeds and bad deeds. From deeds, he says, the next home arises, its beauty or ugliness, its joy or grief. And family, children, wealth and helpers? He calls them loans from outside, passing qualities, states that change.",
+            "bn": "সা'দীর ব্যাখ্যা শরীর ছাড়িয়ে আরও দূরে যায়। তাঁর মতে তারা আসবে সবকিছু থেকে খালি হয়ে, কারণ ধনদৌলত মানুষের হাতে আসে প্রথম সৃষ্টির পরে, নানা উপায় ধরে। সেদিন দুনিয়ার সবকিছু বান্দার কাছ থেকে কেটে যাবে, থাকবে কেবল ভালো আমল আর মন্দ আমল। তিনি বলেন, আখিরাতের ঘর গড়ে ওঠে এই আমল থেকেই: তার সৌন্দর্য বা কদর্যতা, তার আনন্দ বা দুঃখ। আর পরিবার, সন্তান, সম্পদ, সাহায্যকারী? তাঁর ভাষায় এগুলো বাইরে থেকে পাওয়া ধার, ক্ষণিকের গুণ, বদলে যাওয়া অবস্থা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Khawwalnakum: Granted, Then Flaunted",
+          "bn": "খাওওয়ালনাকুম: পাওয়া জিনিসের বড়াই"
+        },
+        "p": [
+          {
+            "en": "Wa-taraktum ma khawwalnakum wara'a zuhurikum: and you have left what We bestowed on you behind your backs. At-Tabari defines the verb: whatever you give another and make him the owner of, you have khawwaltahu. Al-Qurtubi has the same pair, We gave you and made you owners. What was given? As-Suddi says wealth and servants; al-Baghawi says wealth, children and servants. The verb appears in the reflection on 74:12 too, and again in 39:49, where a man granted a blessing says he was given it only because of knowledge.",
+            "bn": "ওয়া তারাকতুম মা খাওওয়ালনাকুম ওয়ারাআ যুহূরিকুম: আর যা তোমাদের দিয়েছিলাম, তা পিঠের পেছনে ফেলে এসেছ। তাবারী ক্রিয়াটির অর্থ ধরিয়ে দেন: কাউকে কিছু দিয়ে তাকে তার মালিক বানিয়ে দিলে বলা হয় খাওওয়ালতাহু। কুরতুবীও দুটি কথাই বলেন: তোমাদের দিয়েছি, মালিক করেছি। কী দেওয়া হয়েছিল? সুদ্দীর মতে সম্পদ আর খাদেম, বাগাভীর মতে সম্পদ, সন্তান আর খাদেম। ৭৪:১২ আয়াতের আলোচনাতেও ক্রিয়াটি এসেছে। আবার এসেছে ৩৯:৪৯ আয়াতে, যেখানে নিয়ামত পেয়ে মানুষ বলে, এ তো আমি পেয়েছি কেবল জ্ঞানের কারণে।"
+          },
+          {
+            "en": "Then comes the sting. At-Tabari says Allah is reproaching these idolaters for the boasting they used to do in the world over their wealth, and al-Muyassar too speaks of wealth they vied in boasting about. The verb already answers the boast: what they showed off had been given to them. You left it behind you in the world, at-Tabari explains, and did not carry it with you. What was once held out in front for people to admire is now behind the back.",
+            "bn": "এরপরই কথার কাঁটা। তাবারী বলেন, দুনিয়ায় সম্পদ নিয়ে এই মুশরিকরা যে বড়াই করত, আল্লাহ এখানে সে জন্যই তাদের লজ্জা দিচ্ছেন। মুয়াসসারও বলে সেই সম্পদের কথা, যা নিয়ে তারা গর্বের পাল্লা দিত। অথচ ক্রিয়াটাই বড়াইয়ের জবাব দিয়ে দেয়: যা দেখিয়ে বেড়াত, তা ছিল আল্লাহরই দেওয়া। তাবারীর ব্যাখ্যা: তোমরা তা দুনিয়াতেই পেছনে রেখে এসেছ, সঙ্গে বয়ে আনোনি। একদিন যা সামনে মেলে ধরা হতো লোকের বাহবার জন্য, আজ তা পিঠের পেছনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Things Counted as Yours",
+          "bn": "যে তিনটি জিনিস সত্যিই নিজের"
+        },
+        "p": [
+          {
+            "en": "On this clause Ibn Kathir brings one hadith, saying only that it is established in the Sahih, in which the son of Adam keeps saying, my wealth, my wealth. Muslim has two neighbouring reports close to his version. One, from Mutarrif from his father (2958), is quoted at 102:1 and 57:7. The other, from Abu Hurayra (RA) (2959), carries his closing line about what is left to people.",
+            "bn": "এ অংশে ইবন কাসীর একটি হাদিস আনেন, শুধু এটুকু জানিয়ে যে তা সহীহ গ্রন্থে প্রমাণিত। তাতে আদম সন্তান বলতে থাকে, আমার মাল, আমার মাল। মুসলিমে পাশাপাশি দুটি বর্ণনা তাঁর দেওয়া পাঠের কাছাকাছি। একটি মুতাররিফ তাঁর পিতা থেকে (২৯৫৮), তা আছে ১০২:১ আর ৫৭:৭ আয়াতের আলোচনায়। অন্যটি আবু হুরায়রা (রাঃ) থেকে (২৯৫৯), আর মানুষের জন্য রেখে যাওয়ার শেষ বাক্যটি আছে এতেই।"
+          },
+          {
+            "en": "Here it is whole, in the published English, where the bracketed words are the translator's. Abu Huraira reported Allah's Messenger (ﷺ) as saying: \"A servant says, My wealth. my wealth, but out of his wealth three things are only his: whatever he eats and makes use of or by means of which he dresses himself and it wears out or he gives as charity, and this is what he stored for himself (as a reward for the Hereafter), and what is beyond this (it is of no use to you) because you are to depart and leave it for other people.\" (Sahih Muslim 2959)",
+            "bn": "আরবি থেকে পুরো হাদিসটি এই। আবু হুরায়রা (রাঃ) বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: \"বান্দা বলে, আমার মাল, আমার মাল! অথচ তার মালের মধ্যে তার নিজের কেবল তিনটি: যা খেয়ে শেষ করেছে, কিংবা যা পরে পুরোনো করেছে, কিংবা যা দান করে জমা রেখেছে। এর বাইরে যা কিছু, তা ছেড়ে সে চলে যাবে, আর মানুষের জন্য রেখে যাবে।\" (আমাদের অনুবাদ) (সহীহ মুসলিম ২৯৫৯)"
+          },
+          {
+            "en": "The verse and the hadith meet on one root: taraktum, you left, and at the end of the Arabic, tarikuhu li-n-nas, leaving it for people. Muslim adds no grading of his own to it. Ibn Kathir also relays, from Ibn Abi Hatim and without grading it, a saying of al-Hasan al-Basri about a person questioned on that Day over what he gathered and what he sent ahead; al-Hasan then recited this verse. It is his word, not a hadith.",
+            "bn": "আয়াত আর হাদিস এসে মেলে একই ধাতুতে। আয়াতে আছে তারাকতুম, তোমরা ফেলে এসেছ। আর আরবি হাদিসের শেষে আছে তারিকুহু লিন্নাস, মানুষের জন্য তা রেখে যাবে। মুসলিম এর সঙ্গে নিজের কোনো মান-মন্তব্য যোগ করেননি। ইবন কাসীর ইবন আবী হাতিমের বরাতে হাসান বসরীর একটি কথাও আনেন, মান উল্লেখ না করে। তাতে সেদিন একজন মানুষকে জিজ্ঞেস করা হয়, সে কী জমিয়েছিল আর কী আগে পাঠিয়েছিল। কথাটি বলে হাসান এ আয়াত তিলাওয়াত করেন। এটি তাঁর নিজের কথা, হাদিস নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Intercessors Who Did Not Come",
+          "bn": "যে সুপারিশকারীরা এল না"
+        },
+        "p": [
+          {
+            "en": "Wa-ma nara ma'akum shufa'a'akum: and We do not see with you your intercessors. At-Tabari paraphrases: those you used to claim in the world would intercede for you with your Lord. Ibn Kathir calls the line a rebuke for the rivals and idols they had taken, thinking these would avail them in both lives. The question where are they? belongs to 6:22; here the finding is stated: they are not with you.",
+            "bn": "ওয়া মা নারা মাআকুম শুফাআআকুম: আর তোমাদের সঙ্গে তোমাদের সুপারিশকারীদের দেখছি না। তাবারীর ভাষায়, এরা তারাই, যাদের সম্পর্কে দুনিয়ায় তোমরা দাবি করতে যে তারা রবের কাছে তোমাদের জন্য সুপারিশ করবে। ইবন কাসীর একে বলেন তিরস্কার। তারা যেসব প্রতিমা আর সমকক্ষ বানিয়েছিল, ভেবেছিল সেগুলো দুনিয়া আর আখিরাত দুই জায়গাতেই কাজে আসবে। শরিকরা কোথায়, সে প্রশ্ন আছে ৬:২২ আয়াতে। এখানে প্রশ্ন নেই, আছে শুধু ফলাফল: তারা তোমাদের সঙ্গে নেই।"
+          },
+          {
+            "en": "Who had said such a thing? At-Tabari relays from 'Ikrima that one man said al-Lat and al-'Uzza would intercede for him, and that the verse then came down. He also records the view that it was the claim of all who worshipped idols, with as-Suddi's account of it, and he does not choose between the two. Al-Qurtubi also mentions the occasion, only as something related. Neither of them calls it established, so it stays a report here. The reflection on 10:3 meets the same claim.",
+            "bn": "এমন কথা কে বলেছিল? ইকরিমা থেকে তাবারী বর্ণনা করেন, একজন লোক বলেছিল লাত আর উযযা তার জন্য সুপারিশ করবে, তখন এ আয়াত নাযিল হয়। তিনি আরেকটি মতও আনেন: এ ছিল সব মূর্তিপূজারির দাবি। এর পক্ষে দেন সুদ্দীর বর্ণনা। দুটির কোনোটি তিনি বেছে নেন না। কুরতুবীও ঘটনাটির উল্লেখ করেন, শুধু 'বর্ণিত আছে' বলে। দুজনের কেউই একে প্রমাণিত বলেন না, তাই এখানেও এটি একটি বর্ণনা হিসেবেই রইল। একই দাবির কথা আছে ১০:৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The wording is exact: annahum fikum shuraka'u, that they were partners in you. Ibn Kathir explains it as partners in worship, as if they held a share in the right to be worshipped by you. As-Sa'di says they gave created things a portion of themselves and a partnership in their worship, though all are Allah's servants and He owns them. It is this claim that falls. Intercession by His leave is another matter, affirmed in 2:255.",
+            "bn": "শব্দগুলো মেপে বসানো: আন্নাহুম ফীকুম শুরাকা, তারা তোমাদের মধ্যে শরিক। ইবন কাসীরের ব্যাখ্যা: ইবাদতে শরিক, তোমাদের ইবাদত পাওয়ার হকে তাদেরও যেন ভাগ আছে। সা'দী বলেন, তারা নিজেদের একটা অংশ আর নিজেদের ইবাদতের ভাগ দিয়ে দিয়েছিল সৃষ্টিকে, অথচ সবাই আল্লাহর বান্দা, আর তিনিই সবার মালিক। ভেঙে পড়ে এই দাবিটাই। আল্লাহর অনুমতি নিয়ে যে সুপারিশ, তা আলাদা কথা, ২:২৫৫ আয়াত তা সাব্যস্ত করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Baynakum or Baynukum",
+          "bn": "বাইনাকুম, নাকি বাইনুকুম"
+        },
+        "p": [
+          {
+            "en": "Laqad taqatta'a baynakum: it has been severed between you. The word is read in two ways. With a fatha it is baynakum, and al-Qurtubi names Nafi', al-Kisa'i and Hafs for it: the bond that was between you has been cut. With a damma it is baynukum, and bayn is itself the thing that is cut: your bond has been severed. Al-Qurtubi gives this to the remaining readers, and at-Tabari to most reciters of Makkah and Iraq.",
+            "bn": "লাকাদ তাকাত্তাআ বাইনাকুম: তোমাদের মাঝখানে ছিঁড়ে গেছে। শব্দটির কিরাআত দুই রকম। যবর দিয়ে বাইনাকুম। কুরতুবী এর জন্য নাম নেন নাফি', কিসাঈ আর হাফসের। তখন অর্থ: তোমাদের মাঝে যে বন্ধন ছিল, তা ছিঁড়ে গেছে। আর পেশ দিয়ে বাইনুকুম। তখন বাইন শব্দটাই ছেঁড়া জিনিসটির নাম: তোমাদের বন্ধন ছিঁড়ে গেছে। কুরতুবীর হিসাবে বাকি কারীরা এভাবে পড়েছেন। তাবারী একে মক্কা ও ইরাকের অধিকাংশ কারীর কিরাআত বলেন।"
+          },
+          {
+            "en": "At-Tabari prefers neither. Both are well-known readings that agree in meaning, he says, and whichever a reciter reads, he is right. Al-Qurtubi mentions al-Akhfash's view of the grammar, on which the two mean the same, and closes: read with whichever you wish. Al-Baghawi adds that bayn is a word of opposites, for it can be a joining and it can be a parting. Both senses seem to meet here, since the thing that joined them is the thing now torn.",
+            "bn": "তাবারী কোনোটিকে এগিয়ে রাখেন না। তাঁর মতে দুটিই প্রসিদ্ধ কিরাআত, অর্থেও এক, আর কারী যেটিই পড়ুন, ঠিক পড়েছেন। কুরতুবী আখফাশের ব্যাকরণগত মত উল্লেখ করেন, যাতে দুটির অর্থ এক হয়ে যায়। তারপর বলেন: যেটি ইচ্ছা পড়ো। বাগাভী যোগ করেন, বাইন এমন শব্দ, যার অর্থ উল্টো দুই দিকে যায়: কখনো মিলন, কখনো বিচ্ছেদ। এখানে যেন দুই দিকই এসে মিলেছে। যা তাদের জুড়ে রেখেছিল, ছিঁড়েছে সেটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Tie Was Severed",
+          "bn": "কার সঙ্গে কার সম্পর্ক ছিঁড়ল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads it of the ties these people had among themselves. In the world they kept company and helped each other; on that Day all of it has vanished, with no bond, no affection and no help, and none of them stands by his companion. Mujahid explains bayn as their mutual ties, Qatada as your bond. From Ibn 'Abbas (RA), through 'Ali ibn Abi Talha, come two names for what is cut: kinship and homes.",
+            "bn": "তাবারীর মতে সম্পর্কটা এদের নিজেদের মধ্যকার। দুনিয়ায় তারা মেলামেশা করত, একে অপরকে সাহায্য করত। সেদিন সব মিলিয়ে যাবে: সম্পর্ক নেই, ভালোবাসা নেই, সাহায্য নেই, কেউ তার সঙ্গীর পাশে দাঁড়ায় না। মুজাহিদের ব্যাখ্যায় বাইন মানে তাদের পারস্পরিক যোগাযোগ, কাতাদার ব্যাখ্যায় তোমাদের বন্ধন। ইবন আব্বাস (রাঃ) থেকে আলী ইবন আবী তালহার বর্ণনায় আছে দুটি জিনিসের নাম: রক্তের সম্পর্ক আর ঘরবাড়ি।"
+          },
+          {
+            "en": "Others look toward the partners. Al-Qurtubi argues from the words just before, We do not see with you your intercessors: they point to a break between the idolaters and their partners, who disowned them. As-Sa'di too speaks of the ties between you and your partners, intercession and the rest, which brought no benefit. Al-Baghawi compares 2:166. Ibn Kathir sets 2:167, 23:101, 28:64 and 29:25 beside this verse, and each has its own reflection.",
+            "bn": "অন্যরা তাকান শরিকদের দিকে। কুরতুবীর দলিল ঠিক আগের কথাটি, তোমাদের সঙ্গে তোমাদের সুপারিশকারীদের দেখছি না। তাঁর মতে এতে বোঝা যায়, ছেদটা মুশরিক আর তাদের শরিকদের মধ্যে, কারণ শরিকরা তাদের অস্বীকার করেছে। সা'দীও বলেন তোমাদের আর তোমাদের শরিকদের মধ্যকার সম্পর্কের কথা, সুপারিশ আর বাকি সব, যা কোনো উপকারে আসেনি। বাগাভী তুলনা করেন ২:১৬৬ আয়াতের সঙ্গে। ইবন কাসীর এ আয়াতের পাশে আনেন ২:১৬৭, ২৩:১০১, ২৮:৬৪ ও ২৯:২৫, প্রতিটির আলাদা আলোচনা আছে।"
+          },
+          {
+            "en": "Wa-dalla 'ankum ma kuntum taz'umun: and what you used to claim is lost from you. Al-Qurtubi says it went away. At-Tabari says it has turned aside from your road, so the partner you claimed for your Lord does not intercede for you today. As-Sa'di names what had been hoped for: gain, safety, happiness and rescue, made attractive in their hearts by Satan until their tongues spoke it. What came clear, he says, was the opposite.",
+            "bn": "ওয়া দাল্লা আনকুম মা কুনতুম তাযউমূন: আর তোমাদের কাছ থেকে হারিয়ে গেছে, যা তোমরা দাবি করতে। কুরতুবী বলেন, তা চলে গেছে। তাবারীর ভাষায়, তা তোমাদের পথ থেকে সরে গেছে, তাই যাকে তোমরা রবের শরিক বলতে, সে আজ তোমাদের জন্য সুপারিশ করছে না। কী পাওয়ার আশা ছিল, সা'দী তার নাম নেন: লাভ, নিরাপত্তা, সুখ আর মুক্তি। শয়তান এগুলো তাদের মনে সাজিয়ে দিয়েছিল, শেষে তা মুখেও এসেছিল। তিনি বলেন, যা স্পষ্ট হলো, তা ঠিক উল্টো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Testing What Holds Me Up",
+          "bn": "কিসের উপর দাঁড়িয়ে আছি আমি"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: words Allah will say on that Day to people who gave Him partners. It licenses nothing against any living person or community. Nobody may tell another person that he will arrive like this, his ties cut and his hopes gone; how any life will end is known to Allah alone. Nor is the verse a reason to grow cold toward family or to despise what you own. It calls such things Allah's gifts.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তা-ই বর্ণনা করে যা পাঠ্যে আছে: যারা আল্লাহর শরিক বানিয়েছিল, সেদিন তাদের উদ্দেশে আল্লাহর কথা। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কেউ কাউকে বলতে পারে না যে তুমি এভাবেই হাজির হবে, তোমার সম্পর্ক ছিঁড়বে, আশা হারাবে। কার শেষ কেমন হবে, তা জানেন শুধু আল্লাহ। পরিবারের প্রতি শীতল হওয়ার বা নিজের যা আছে তা তুচ্ছ করার কারণও এ আয়াত নয়। এগুলোকে সে আল্লাহর দান বলেই ডাকে।"
+          },
+          {
+            "en": "So the question comes back to whoever is reading. What am I leaning on? Perhaps a bank balance, a family name, someone important who will put in a word, or a good opinion of myself that I have never tested. Having wealth or helpers is no sin. As-Sa'di's word for them is loans, and a loan can be put to good use before it goes back. Money can become charity and strength can become service, while they are still in front of me and not behind my back.",
+            "bn": "প্রশ্নটা তাই ফিরে আসে যে পড়ছে তার কাছেই। আমি কিসের উপর ভর দিয়ে আছি? হয়তো ব্যাংকের হিসাব, বংশের নাম, এমন কোনো প্রভাবশালী মানুষ যে আমার হয়ে একটা কথা বলে দেবে, কিংবা নিজের সম্পর্কে এমন এক ভালো ধারণা, যা কখনো যাচাই করে দেখিনি। সম্পদ বা সাহায্যকারী থাকা গুনাহ নয়। সা'দীর ভাষায় এগুলো ধার, আর ধারের জিনিস ফেরত যাওয়ার আগে ভালো কাজে লাগানো যায়। টাকা হতে পারে সদকা, শক্তি হতে পারে খেদমত, যতক্ষণ এগুলো আমার সামনে আছে, পিঠের পেছনে চলে যায়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "6:95": {
     "sections": [
       {

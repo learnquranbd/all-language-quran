@@ -60953,6 +60953,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah needs nothing from you and still shows you mercy, so obey Him for your own good, and use well the place others left you before you leave it too.",
     "lessonBn": "আল্লাহর আপনার কাছে কিছুই লাগে না, তবু তিনি আপনাকে দয়া করেন। তাই নিজের ভালোর জন্যই তাঁর কথা মানুন, আর অন্যের রেখে যাওয়া জায়গাটুকু ছেড়ে যাওয়ার আগে ভালো কাজে লাগান।"
+  },
+  "6:94": {
+    "reflectionEn": "Before a long journey we open the bag again and again, afraid of leaving something behind. This verse describes an arrival with no bag at all. You have come to Us alone, it says, as We created you the first time, and you have left what We gave you behind your backs. The gifts are still called gifts; they simply did not come along. Then a harder absence: the ones supposed to speak up for them are nowhere to be seen. The tie is cut and the claim is gone. These words will be said to people who gave Allah partners. Still, I look at my own hands. Of everything I call my strength, how much will come with me, and how much will be lying behind my back?",
+    "reflectionBn": "লম্বা সফরে বেরোনোর আগে আমরা বারবার ব্যাগ খুলে দেখি, কিছু ফেলে যাচ্ছি না তো! এ আয়াতে এমন এক হাজিরার কথা আছে, যেখানে সঙ্গে কোনো ব্যাগই নেই। তোমরা আমার কাছে এসেছ একা একা, যেমন প্রথমবার তোমাদের সৃষ্টি করেছিলাম। আর তোমাদের যা দিয়েছিলাম, তা ফেলে এসেছ পিঠের পেছনে। সেগুলোকে এখনো দান বলেই ডাকা হচ্ছে, শুধু সঙ্গে আসেনি। তারপর আরও কঠিন এক শূন্যতা: যারা তাদের হয়ে কথা বলবে বলে ভরসা ছিল, তাদের কাউকেই দেখা যাচ্ছে না। সম্পর্ক ছিঁড়ে গেছে, দাবিও হারিয়ে গেছে। কথাগুলো বলা হবে তাদের, যারা আল্লাহর শরিক বানিয়েছিল। তবু পড়তে পড়তে নিজের হাতের দিকে তাকাই। যা কিছুকে আমার শক্তি বলি, তার কতটুকু আমার সঙ্গে যাবে, আর কতটুকু পড়ে থাকবে পিঠের পেছনে?",
+    "pointsEn": [
+      "If I had to arrive today with nothing but my deeds, which one would I be glad to have with me?",
+      "What did Allah give me that I now speak of as if I had made it myself?",
+      "Whose good word do I count on more than I count on Allah?",
+      "Which of my friendships would last if it were measured by what it does for my Hereafter?",
+      "What is still in my hands that I could send ahead this week, before it is behind my back?"
+    ],
+    "pointsBn": [
+      "আজই যদি শুধু আমলটুকু নিয়ে হাজির হতে হতো, কোন আমলটা সঙ্গে আছে দেখে আমি খুশি হতাম?",
+      "আল্লাহর দেওয়া কোন জিনিসটা নিয়ে আমি এখন এমনভাবে কথা বলি, যেন ওটা আমারই গড়া?",
+      "কার সুপারিশের উপর আমার ভরসা আল্লাহর উপর ভরসার চেয়েও বেশি?",
+      "আখিরাতে কতটা কাজে আসবে, এই মাপে মাপলে আমার কোন বন্ধুত্বগুলো টিকে থাকবে?",
+      "এখনো আমার হাতে আছে এমন কোন জিনিসটা আমি এ সপ্তাহেই আগে পাঠিয়ে দিতে পারি, পিঠের পেছনে চলে যাওয়ার আগে?"
+    ],
+    "lessonEn": "Lean on Allah alone and send good deeds ahead, for you will come to Him as you were first made, with everything else left behind your back.",
+    "lessonBn": "ভরসা রাখুন শুধু আল্লাহর উপর, আর নেক আমল আগে পাঠান। তাঁর কাছে আপনি যাবেন ঠিক প্রথম সৃষ্টির মতো, বাকি সবকিছু পড়ে থাকবে পেছনে।"
   }
 };
 
