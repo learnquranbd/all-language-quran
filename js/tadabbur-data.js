@@ -62893,6 +62893,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Turn down any honour that belongs to Allah alone, and meet the hope in this verse with good work today, not with claims about where you or anyone else will end up.",
     "lessonBn": "যে সম্মান শুধু আল্লাহর, তা নিজের জন্য নেবেন না। আর এ আয়াতের আশার জবাব দিন আজকের নেক কাজ দিয়ে, নিজের বা অন্য কারও পরিণতি নিয়ে দাবি করে নয়।"
+  },
+  "16:76": {
+    "reflectionEn": "People carry their idol in, set it down, tend to it, and then ask it to take care of them. The verse turns that into a picture: one without speech, able to do nothing, leaning on the one who keeps him, coming back from every errand with nothing good. The picture shows what an idol is. It says nothing against any person who cannot speak or who needs another's care. Across from it is the One who commands justice and is on a straight path, and the verse ends by asking whether the two are equal. It waits for my answer. So what do I hold up with my own strength each day, and then lean on as if it were holding me?",
+    "reflectionBn": "মানুষ মূর্তিকে বয়ে আনে, জায়গামতো বসায়, সেবা করে, তারপর তার কাছেই চায় আশ্রয়। আয়াতটি এই উল্টো ব্যাপারটার ছবি আঁকে। এমন একজন, যার মুখে কথা নেই, কিছু করার ক্ষমতা নেই, যে অভিভাবকের উপর ভর করে আছে, আর যে কাজেই পাঠানো হোক, ভালো কিছু নিয়ে ফেরে না। মূর্তি আসলে কী, ছবিটা তা-ই দেখায়। যে মানুষ কথা বলতে পারেন না, কিংবা যাঁর অন্যের যত্ন দরকার, তাঁদের বিরুদ্ধে এখানে কোনো কথা নেই। অন্য পাশে আছেন তিনি, যিনি ইনসাফের আদেশ দেন এবং সরল পথে আছেন। আয়াত শেষ হয় প্রশ্ন দিয়ে: এরা কি সমান? উত্তরটা দিতে হবে আমাকেই। রোজ নিজের শক্তি দিয়ে আমি কী ধরে রাখি, তারপর এমনভাবে তার উপর ভর দিই, যেন সে-ই আমাকে ধরে রেখেছে?",
+    "pointsEn": [
+      "What in my life needs constant guarding and upkeep from me, and yet I expect it to keep me safe?",
+      "When I was last in real need, where did I send my first request, and what came back?",
+      "Do my words call for fairness in places where my own dealings do not yet show it?",
+      "Is there someone who depends on my care, and do I serve them with respect, without ever making them feel like a weight?",
+      "If the answer to this verse's question is obvious, what would change in my day if I lived by it?"
+    ],
+    "pointsBn": [
+      "আমার জীবনে কোন জিনিসটা সারাক্ষণ আমাকেই আগলে রাখতে হয়, অথচ আমি আশা করি সে-ই আমাকে নিরাপদ রাখবে?",
+      "শেষবার যখন সত্যিই বিপদে পড়েছিলাম, প্রথম আবেদনটা কার কাছে পাঠিয়েছিলাম, আর কী ফিরে এসেছিল?",
+      "আমি কি এমন জায়গায় ইনসাফের কথা বলি, যেখানে আমার নিজের লেনদেনে তা এখনো দেখা যায় না?",
+      "আমার যত্নের উপর নির্ভর করেন এমন কেউ কি আছেন? আমি কি সম্মানের সঙ্গে তাঁর সেবা করি, নিজেকে বোঝা মনে করতে না দিয়ে?",
+      "এ আয়াতের প্রশ্নের উত্তর যদি এত স্পষ্ট হয়, তবে সেই উত্তর মেনে চললে আমার দিনটা কোথায় বদলে যেত?"
+    ],
+    "lessonEn": "Put your hope in Allah, who commands justice, not in things you must hold up yourself; speak for what is fair, and let your own conduct walk the same straight path.",
+    "lessonBn": "যা আপনাকেই ধরে রাখতে হয় তার উপর নয়, ভরসা রাখুন আল্লাহর উপর, যিনি ইনসাফের আদেশ দেন। ন্যায্য কথা বলুন, আর নিজের আচরণকেও সেই সরল পথে রাখুন।"
   }
 };
 

@@ -6279,6 +6279,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:76": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Second of Two Likenesses",
+          "bn": "দুই দৃষ্টান্তের দ্বিতীয়টি"
+        },
+        "p": [
+          {
+            "en": "In 16:74 people were told not to strike likenesses for Allah, and right after it He struck two of His own. The first, the slave with no power and the free man who gives, is told in the reflection on 16:75. This verse brings the second: wa daraba Allahu mathalan rajulayn, and Allah strikes a likeness, two men. Al-Muyassar calls it another likeness, given to show that shirk is false.",
+            "bn": "১৬:৭৪ আয়াতে মানুষকে আল্লাহর জন্য দৃষ্টান্ত বানাতে নিষেধ করা হলো। তার ঠিক পরেই তিনি নিজে দুটি দৃষ্টান্ত দিলেন। প্রথমটিতে আছে এক অক্ষম দাস আর এক দানশীল স্বাধীন মানুষ। সে দৃষ্টান্তের কথা ১৬:৭৫ আয়াতের আলোচনায় আছে। এ আয়াত আনে দ্বিতীয়টি: ওয়া দারাবাল্লাহু মাসালার রাজুলাইন, আর আল্লাহ দৃষ্টান্ত দিলেন দুজন মানুষের। মুয়াসসারের ভাষায়, শিরক যে বাতিল তা দেখাতেই এই আরেকটি দৃষ্টান্ত।"
+          },
+          {
+            "en": "One phrase passes from the first likeness into the second: la yaqdiru 'ala shay'in, he is able to do nothing. The rest of the picture is new. In 16:75 the powerless figure stood opposite a man who spends. Here he is without speech, he leans on the one who keeps him, every errand he is given ends empty, and opposite him is one who commands justice on a straight path. At-Tabari and al-Qurtubi both open by saying that Allah struck this likeness for Himself and for what is worshipped besides Him.",
+            "bn": "একটি কথা প্রথম দৃষ্টান্ত থেকে দ্বিতীয়টিতেও এসেছে: লা ইয়াকদিরু আলা শাইয়িন, সে কিছুই করতে পারে না। বাকি ছবিটা নতুন। ১৬:৭৫ আয়াতে অক্ষম মানুষটির বিপরীতে ছিল এমন একজন, যে দান করে। এখানে প্রথমজনের মুখে কথা নেই, সে তার অভিভাবকের উপর ভর করে আছে, যে কাজেই পাঠানো হোক ফেরে খালি হাতে। আর বিপরীতে আছেন একজন, যিনি ইনসাফের আদেশ দেন এবং সরল পথে আছেন। তাবারী ও কুরতুবী দুজনেই শুরুতে বলেন, আল্লাহ এ দৃষ্টান্ত দিয়েছেন নিজের জন্য এবং তাঁকে ছেড়ে যার পূজা করা হয় তার জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Word Abkam Covers",
+          "bn": "আবকাম শব্দে কী বোঝায়"
+        },
+        "p": [
+          {
+            "en": "Ahaduhuma abkam: one of the two is abkam. Al-Qurtubi gives three explanations of the word. The abkam is the one who has no speech; or, it is said, the one who does not reason; or, it is said, the one who neither hears nor sees. He adds that in the commentary the abkam here is the idol: the verse makes plain that it has no power and no command. As-Sa'di and al-Muyassar join hearing to speech: it neither hears nor talks.",
+            "bn": "আহাদুহুমা আবকাম: দুজনের একজন আবকাম। কুরতুবী শব্দটির তিনটি অর্থ আনেন। আবকাম হলো যার মুখে কথা নেই। কারও মতে, যে বোঝে না। আবার কারও মতে, যে শোনেও না, দেখেও না। তিনি আরও বলেন, তাফসীরে এসেছে যে এখানে আবকাম মানে মূর্তি। আয়াত দেখিয়ে দেয়, তার কোনো ক্ষমতা নেই, কোনো আদেশও নেই। সা'দী ও মুয়াসসার কথার সঙ্গে শোনাও যোগ করেন: সে শোনে না, বলেও না।"
+          },
+          {
+            "en": "At-Tabari says exactly what sort of thing is without speech. It is the idol, which hears nothing and says nothing, because it is either carved wood or worked copper. It can bring no benefit to whoever serves it and can keep no harm away from him. Al-Baghawi's list is just as short: idols do not hear, do not speak, do not reason. Ibn Kathir puts it in a rhyming pair, fa-la maqal wa la fi'al, no word and no deed. Both return, reversed, in the second figure of the verse.",
+            "bn": "কথা বলতে পারে না এমন জিনিসটি আসলে কী, তাবারী তা সোজাসুজি বলেন। সেটি মূর্তি। সে কিছু শোনে না, কিছু বলে না, কারণ সে হয় খোদাই করা কাঠ, নয়তো গড়া তামা। যে তার সেবা করে, তাকে সে কোনো উপকার দিতে পারে না, তার কোনো ক্ষতিও ঠেকাতে পারে না। বাগাভীর কথাও এমনই ছোট: মূর্তি শোনে না, কথা বলে না, বোঝে না। ইবন কাসীর মিল দেওয়া দুটি শব্দে বলেন, ফালা মাকাল ওয়ালা ফিআল: না আছে কথা, না আছে কাজ। আয়াতের দ্বিতীয় চরিত্রে এ দুটোই ফিরে আসে, তবে উল্টো হয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carved Wood, Not a Human Being",
+          "bn": "কাঠের কথা, মানুষের নয়"
+        },
+        "p": [
+          {
+            "en": "This has to be said plainly. The verse borrows a situation its hearers knew, someone without speech who is looked after by relatives, only to show what an idol is. It passes no judgement on anyone who cannot speak or hear, on anyone who lives with a disability, or on anyone whose daily needs are met by another's hands. What at-Tabari means by it is wood and metal that people have shaped, and the fault lies in worshipping them. The verse describes a likeness, and it licenses nothing against any living person or community.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। কথা বলতে পারেন না এমন কেউ, আত্মীয়রা যাঁর দেখাশোনা করেন, এ অবস্থা শ্রোতাদের চেনা ছিল। মূর্তি আসলে কী, শুধু তা দেখাতেই আয়াত এ ছবি ধার নিয়েছে। যিনি কথা বলতে বা শুনতে পারেন না, যিনি প্রতিবন্ধিতা নিয়ে বাঁচেন, কিংবা যাঁর রোজকার প্রয়োজন অন্যের হাতে মেটে, তাঁদের কারও সম্পর্কে এ আয়াত কোনো রায় দেয় না। তাবারীর কাছে এর উদ্দেশ্য মানুষের হাতে গড়া কাঠ আর ধাতু। দোষটা সেগুলোর পূজায়। আয়াতটি একটি দৃষ্টান্ত তুলে ধরে মাত্র। জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না।"
+          },
+          {
+            "en": "The surah itself helps a reader hear it this way, though the link is our own reflection. A few verses earlier, 16:70 says that some among you are returned to the weakest age, until they know nothing after having known. A little later, 16:78 says that Allah brought you out of your mothers' wombs knowing nothing, and gave you hearing, sight and hearts. Everyone begins life being carried, and many end it so. Needing care is part of how people were made.",
+            "bn": "সূরাটি নিজেই পাঠককে এভাবে বুঝতে সাহায্য করে, তবে এই মিল আমাদের নিজেদের ভাবনা। কয়েক আয়াত আগে ১৬:৭০ বলেছে, তোমাদের কাউকে কাউকে ফিরিয়ে নেওয়া হয় দুর্বলতম বয়সে, তখন একদিন যা জানা ছিল তার কিছুই আর জানা থাকে না। একটু পরে ১৬:৭৮ বলে, আল্লাহ তোমাদের মায়ের পেট থেকে বের করেছেন এমন অবস্থায় যে তোমরা কিছুই জানতে না, আর দিয়েছেন শোনার শক্তি, দেখার শক্তি ও অন্তর। সবাই জীবন শুরু করে অন্যের কোলে, অনেকে শেষও করে অন্যের হাতে ভর দিয়ে। যত্নের দরকার হওয়া মানুষের সৃষ্টিরই অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kall, a Weight Someone Bears",
+          "bn": "কাল্ল: যে ভার কেউ বয়"
+        },
+        "p": [
+          {
+            "en": "Wa huwa kallun 'ala mawlah: and he is a kall upon his mawla. Al-Qurtubi explains kall as a weight on the guardian and the relatives, and shows how widely the word was used. An orphan could be called kall, because of the weight on whoever takes charge of him. So could someone with neither child nor parent, and so could dependants in general. People also used its verb of a knife whose edge had grown thick, so that it no longer cut.",
+            "bn": "ওয়া হুয়া কাল্লুন আলা মাওলাহ: আর সে তার মাওলার উপর কাল্ল। কুরতুবী কাল্লের অর্থ করেন অভিভাবক ও আত্মীয়দের উপর ভার, আর দেখান শব্দটি কত জায়গায় চলত। এতিমকে কাল্ল বলা হতো, কারণ যে তার দায়িত্ব নেয় তার উপর ভার পড়ে। যার সন্তানও নেই, মা-বাবাও নেই, তাকেও বলা হতো। পরিবারের পোষ্যদেরও বলা হতো। ছুরির ধার মোটা হয়ে আর না কাটলে, তার বেলায়ও লোকে এ শব্দের ক্রিয়া ব্যবহার করত।"
+          },
+          {
+            "en": "Used of an orphan, then, the word measures the load on the one who carries, not a fault in the one carried. And 93:9 forbids oppressing the orphan. The mawla in the picture is, for at-Tabari, a cousin, allies and those bound to him by guardianship; for al-Muyassar, whoever has charge of him and supports him. Ibn Kathir adds the everyday side of it: a dependant, and a cost upon his mawla. So far the scene is an ordinary household.",
+            "bn": "এতিমের বেলায় শব্দটি তাহলে মাপে বহনকারীর ভার, যাকে বহন করা হয় তার কোনো দোষ নয়। আর ৯৩:৯ আয়াত এতিমের উপর জুলুম করতে নিষেধ করে। ছবিতে মাওলা কে? তাবারীর কথায় চাচাতো ভাই, মিত্ররা আর অভিভাবকত্বের সম্পর্কে বাঁধা লোকজন। মুয়াসসারের কথায়, যে তার দায়িত্বে আছে আর তার ভরণপোষণ করে। ইবন কাসীর রোজকার দিকটাও ধরেন: সে পোষ্য, তার খরচ মাওলার উপর পড়ে। এ পর্যন্ত দৃশ্যটা সাধারণ একটা পরিবারের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Worshipper Does the Lifting",
+          "bn": "ভার বইতে হয় পূজারিকেই"
+        },
+        "p": [
+          {
+            "en": "Applied to the idol, the mawla is its worshipper. At-Tabari says the idol is a kall on whoever worships it: he has to carry it, set it down and serve it. Al-Baghawi names the same three tasks. Al-Qurtubi sees it from the workshop: someone else carves it and someone else moves it, so it is a burden on him. The relation people had imagined is turned over. They went to the idol to be looked after, and all the looking after is left to them.",
+            "bn": "মূর্তির বেলায় মাওলা হলো তার পূজারি। তাবারী বলেন, যে মূর্তির পূজা করে, মূর্তি তারই উপর ভার: তাকে বয়ে নিতে হয়, নামিয়ে রাখতে হয়, সেবা করতে হয়। বাগাভীও এই তিনটি কাজের কথাই বলেন। কুরতুবী ব্যাপারটা দেখেন কারিগরের দিক থেকে: অন্য কেউ তাকে খোদাই করে, অন্য কেউ সরায়, তাই সে তার উপর বোঝা। মানুষ যে সম্পর্ক কল্পনা করেছিল, তা এখানে উল্টে যায়। তারা মূর্তির কাছে গিয়েছিল আশ্রয় পেতে। দেখা গেল, দেখাশোনার সব দায় তাদেরই কাঁধে।"
+          },
+          {
+            "en": "37:95 puts the same contradiction as a question: do you worship what you carve? Here it is drawn as a scene. As-Sa'di words it wide enough to go beyond wood and metal. Whoever is worshipped besides Allah, he says, has no power over anything that serves his own interests, and if Allah did not uphold those interests he could manage none of them. What is itself being held up cannot hold up the one who turns to it. The worshipper and the worshipped stand in the same need, before the same Lord.",
+            "bn": "৩৭:৯৫ একই অসঙ্গতিকে প্রশ্ন করে তোলে: তোমরা কি তারই পূজা করো, যা নিজেরা খোদাই করো? এখানে সেটা এসেছে দৃশ্য হয়ে। সা'দীর কথা কাঠ আর ধাতুর বাইরেও যায়। তিনি বলেন, আল্লাহকে ছেড়ে যার ইবাদত করা হয়, নিজের কোনো কল্যাণের উপরও তার ক্ষমতা নেই। আল্লাহ সেগুলো চালিয়ে না নিলে সে তার একটাও সামলাতে পারত না। যে জিনিসকে অন্যের ধরে রাখতে হয়, তা তার কাছে আসা মানুষকে ধরে রাখতে পারে না। পূজারি আর পূজিত, দুজনেই একই রবের সামনে একই রকম মুখাপেক্ষী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Errand Comes Back Empty",
+          "bn": "প্রতিবার ফেরে খালি হাতে"
+        },
+        "p": [
+          {
+            "en": "Aynama yuwajjihhu la ya'ti bi-khayr: wherever he directs him, he brings no good. Al-Baghawi and Ibn Kathir gloss the verb as sending, and Ibn Kathir adds that his effort does not succeed. At-Tabari gives the reason inside the picture: he does not understand what is said to him, and he cannot express what he wants. Then he applies it. The idol does not grasp what is said to it, so as to carry out anyone's order, and it does not speak, so as to command and forbid.",
+            "bn": "আইনামা ইউওয়াজ্জিহহু লা ইয়াতি বিখাইর: যেদিকেই তাকে পাঠায়, সে কোনো কল্যাণ নিয়ে আসে না। বাগাভী ও ইবন কাসীর ক্রিয়াটির অর্থ করেন পাঠানো, আর ইবন কাসীর যোগ করেন, তার চেষ্টা সফল হয় না। তাবারী ছবির ভেতরের কারণটা বলেন: তাকে যা বলা হয় সে বোঝে না, আর নিজে যা চায় তা জানাতেও পারে না। এরপর তিনি কথাটা মূর্তির উপর আনেন। মূর্তি কথা বোঝে না যে কারও আদেশ মেনে কাজ করবে, কথা বলতেও পারে না যে আদেশ দেবে বা নিষেধ করবে।"
+          },
+          {
+            "en": "Read that way, the errand is the worshipper's own prayer. He sends the idol for rain, for a child, for a safe journey, and it cannot even take in the message. Al-Muyassar's wording fits: sent on some matter, he does not succeed, and nothing good returns to the sender. The link between errand and prayer is our own reflection, not a quotation from the commentators. 7:148 says of the calf that it did not speak to them and did not guide them to a way; the reflection on that verse takes this up.",
+            "bn": "এভাবে পড়লে, পূজারির দোয়াটাই হলো সেই কাজে পাঠানো। সে মূর্তিকে পাঠায় বৃষ্টির জন্য, সন্তানের জন্য, নিরাপদ সফরের জন্য, অথচ মূর্তি তার কথাটুকু নিতেই পারে না। মুয়াসসারের ভাষ্যও এর সঙ্গে মেলে: কোনো কাজে পাঠালে সে সফল হয় না, যে পাঠায় তার কাছে ভালো কিছু ফেরে না। কাজে পাঠানোর সঙ্গে দোয়ার এই মিল আমাদের নিজেদের ভাবনা, তাফসীরকারদের উদ্ধৃতি নয়। ৭:১৪৮ আয়াত বাছুরটি সম্পর্কে বলে, সে তাদের সঙ্গে কথা বলত না, তাদের পথও দেখাত না। ওই আয়াতের আলোচনায় তা খুলে বলা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One Who Commands Justice",
+          "bn": "যিনি ইনসাফের আদেশ দেন"
+        },
+        "p": [
+          {
+            "en": "Hal yastawi huwa wa man ya'muru bil-'adl: is he equal to him who commands justice? On the reading at-Tabari chooses, this is Allah, Single and All-Subduing, who speaks, commands the truth and calls His servants to His oneness and to obeying Him. Al-Baghawi says: Allah is able, He speaks, He commands tawhid. Ibn Kathir and al-Muyassar explain justice here as fairness. Later in the surah 16:90 says it outright, that Allah commands justice, and the reflection on that verse explains what the command asks for.",
+            "bn": "হাল ইয়াসতাবী হুয়া ওয়া মান ইয়ামুরু বিল আদল: সে কি তাঁর সমান, যিনি ইনসাফের আদেশ দেন? তাবারীর বেছে নেওয়া ব্যাখ্যায় ইনি আল্লাহ, এক ও পরাক্রমশালী। তিনি কথা বলেন, হকের আদেশ দেন, আর বান্দাদের ডাকেন তাঁর তাওহীদ ও আনুগত্যের দিকে। বাগাভী বলেন, আল্লাহ ক্ষমতাবান, তিনি কথা বলেন, তাওহীদের আদেশ দেন। ইবন কাসীর ও মুয়াসসার এখানে আদলের অর্থ করেন ন্যায্যতা। এ সূরাতেই পরে ১৬:৯০ সরাসরি বলে, আল্লাহ আদলের আদেশ দেন। সে আদেশ কী চায়, তা ওই আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "Wa huwa 'ala siratin mustaqim: and he is on a straight path. At-Tabari explains that along with commanding justice, He is on a way of truth in calling to it, a way that does not bend from the truth and does not leave it. Al-Baghawi relays from al-Kalbi: He guides you to a straight path. Hud (AS) says the same of his Lord in 11:56. For Ibn Kathir the figure is true in word and straight in deed. As-Sa'di concludes that nothing worshipped besides Allah can be a match for the One who says only the truth and does only what He is praised for.",
+            "bn": "ওয়া হুয়া আলা সিরাতিম মুস্তাকীম: আর তিনি আছেন সরল পথে। তাবারী বলেন, ইনসাফের আদেশ দেওয়ার সঙ্গে সঙ্গে তিনি সেদিকে ডাকার বেলায়ও হকের পথে আছেন। সে পথ হক থেকে বাঁকে না, সরেও যায় না। বাগাভী কালবীর কথা আনেন: তিনি তোমাদের সরল পথ দেখান। ১১:৫৬ আয়াতে হূদ (আঃ) তাঁর রব সম্পর্কে একই কথা বলেন। ইবন কাসীরের ভাষায় এই দ্বিতীয়জনের কথা সত্য, কাজও সরল। সা'দীর সিদ্ধান্ত, আল্লাহকে ছেড়ে যার ইবাদত করা হয়, সে কখনো তাঁর সমকক্ষ হতে পারে না, যিনি সত্য ছাড়া বলেন না, আর করেন কেবল তা-ই যার জন্য তাঁর প্রশংসা হয়।"
+          },
+          {
+            "en": "In 16:75 praise of Allah followed the question at once. Here the verse ends inside its question, and the answer is left to whoever is listening. At-Tabari writes it out: He and the idol are not equal. Al-Muyassar asks how anyone could level the idol with Allah, the Able, the Giver of every good. Ma'arif al-Qur'an stops at the same place: how could anything created become equal to the Creator and Master of the universe?",
+            "bn": "১৬:৭৫ আয়াতে প্রশ্নের পরপরই এসেছিল আল্লাহর প্রশংসা। এখানে আয়াত শেষ হয় প্রশ্নের ভেতরেই, উত্তর ছেড়ে দেওয়া হয় শ্রোতার উপর। তাবারী উত্তরটা লিখে দেন: মূর্তি আল্লাহর সমান নয়। মুয়াসসার প্রশ্ন তোলে, মূর্তিকে কীভাবে আল্লাহর সমান করা হয়, যিনি ক্ষমতাবান, সব কল্যাণের দাতা? মাআরিফুল কুরআনও থামে একই জায়গায়: সৃষ্ট কোনো কিছু কীভাবে বিশ্বজগতের স্রষ্টা ও মালিকের সমান হবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Two Men Stand For",
+          "bn": "দুজন আসলে কাদের ছবি"
+        },
+        "p": [
+          {
+            "en": "Mujahid said of this likeness, and of the likeness before it, that both are for the true God and for the falsehood called on besides Him. Qatada said that what is able to do nothing is the idol, and that it is Allah who commands justice. Ibn Kathir adds as-Suddi and 'Ata' al-Khurasani to this side; at-Tabari chooses it, and al-Muyassar, as-Sa'di and Ma'arif al-Qur'an explain the verse along the same line. The other reading comes from Ibn 'Abbas (RA) through al-'Awfi: the two are the disbeliever and the believer, and the likeness is about deeds. Al-Qurtubi calls that good, because it is general. Both stand here side by side.",
+            "bn": "মুজাহিদ বলেন, এ দৃষ্টান্ত আর এর আগেরটি, দুটোই সত্য ইলাহ এবং তাঁকে ছেড়ে যে বাতিলকে ডাকা হয়, তা নিয়ে। কাতাদা বলেন, যে কিছুই করতে পারে না সে মূর্তি, আর ইনসাফের আদেশ দেন আল্লাহ। ইবন কাসীর এ মতে সুদ্দী ও আতা আল-খুরাসানীর নামও আনেন। তাবারী এটিই বেছে নেন। মুয়াসসার, সা'দী ও মাআরিফুল কুরআনও আয়াতটি এই ধারায় বোঝায়। অন্য ব্যাখ্যা এসেছে আওফীর সূত্রে ইবন আব্বাস (রাঃ) থেকে: দুজন হলো কাফির ও মুমিন, আর এ দৃষ্টান্ত আমল নিয়ে। কুরতুবী একে ভালো বলেন, কারণ এর অর্থ ব্যাপক। দুটি ব্যাখ্যাই এখানে পাশাপাশি রইল।"
+          },
+          {
+            "en": "At-Tabari reads the two neighbouring likenesses differently, and says why. The generous man of 16:75 was given his provision, while Allah provides and is not provided for, so that pair is the disbeliever and the believer. The figure here can do nothing at all. Yet among disbelievers there are some with great wealth, and some who at times do serious harm by their corruption. A figure that can do nothing, he argues, is no picture of people who can do so much. What it fits is the idol.",
+            "bn": "তাবারী পাশাপাশি দুটি দৃষ্টান্তকে দুভাবে পড়েন, কারণও বলেন। ১৬:৭৫ আয়াতের দানশীল মানুষটিকে রিযক দেওয়া হয়েছিল, অথচ আল্লাহ রিযক দেন, তাঁকে রিযক দেওয়া হয় না। তাই ওই জোড়া হলো কাফির আর মুমিন। এ আয়াতের প্রথমজন কিছুই করতে পারে না। কিন্তু কাফিরদের মধ্যে অনেক সম্পদের মালিকও আছে, আবার কেউ কেউ কখনো ফাসাদ করে বড় ক্ষতিও করে। তাঁর যুক্তি, যে কিছুই পারে না, সে এমন লোকের ছবি হতে পারে না যারা এত কিছু পারে। ছবিটা মেলে মূর্তির সঙ্গে।"
+          },
+          {
+            "en": "Other reports tie the verse to particular people, and they do not agree. Some speak of a Companion and a client of his who had not accepted Islam; others point to men of Quraysh who opposed the Prophet ﷺ. The commentaries read here give these reports no grading, so no one is identified here, and nothing in this reflection is built on them. Nor do those commentaries attach any hadith of the Prophet ﷺ to the verse.",
+            "bn": "আরও কিছু বর্ণনা আয়াতটিকে নির্দিষ্ট মানুষের সঙ্গে জোড়ে, আর সেগুলো একে অন্যের সঙ্গে মেলে না। কয়েকটিতে আছেন এক সাহাবী ও তাঁর এক আশ্রিত লোক, যে ইসলাম গ্রহণ করেনি। অন্যগুলো ইশারা করে কুরাইশের কিছু লোকের দিকে, যারা নবী ﷺ-এর বিরোধিতা করত। আমাদের পড়া তাফসীরগুলোতে এসব বর্ণনার কোনো মান বলা নেই, তাই এখানে কারও পরিচয় দেওয়া হলো না, আর এ আলোচনার কোনো কথাও এগুলোর উপর দাঁড় করানো হয়নি। আয়াতটির সঙ্গে নবী ﷺ-এর কোনো হাদীসও তারা যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Am I Holding Up?",
+          "bn": "আমি কী বয়ে বেড়াচ্ছি?"
+        },
+        "p": [
+          {
+            "en": "For a reader with no statue in the house, the question of weight remains. There are things I prop up every day, a reputation, a bank balance, one person's good opinion, and then lean on as though they were propping me up. There is no fault in having them. The mistake is to ask of them what only Allah gives; sent to fetch peace of heart, they come back with nothing. The verse teaches a simple test: who is carrying whom? Allah depends on no one's effort.",
+            "bn": "ঘরে মূর্তি নেই এমন পাঠকের জন্যও ভারের প্রশ্নটা রয়ে যায়। কিছু জিনিস আমি রোজ ধরে রাখি: সুনাম, ব্যাংকের টাকা, বিশেষ একজনের ভালো ধারণা। তারপর সেগুলোর উপরই ভর দিই, যেন ওরাই আমাকে ধরে রেখেছে। এগুলো থাকা দোষের নয়। ভুলটা হয় তখন, যখন এগুলোর কাছে এমন কিছু চাই যা কেবল আল্লাহ দেন। মনের শান্তি আনতে পাঠালে এরা ফেরে খালি হাতে। আয়াত একটা সহজ পরীক্ষা শিখিয়ে দেয়: কে কাকে বইছে? আল্লাহ কারও চেষ্টার উপর নির্ভর করেন না।"
+          },
+          {
+            "en": "The second man in the likeness also leaves us work to do. Ma'arif al-Qur'an reads him as complete in two ways: in mind, since he bids justice and teaches what is good, and in practice, since he takes the path of moderation and right guidance himself. The verse keeps the word and the road together. Whoever speaks up for fairness can look first at their own dealings: the wage paid, the share handed over, the apology still owed. And whoever cares for a person who depends on them is doing a good that this verse never makes small.",
+            "bn": "দৃষ্টান্তের দ্বিতীয় মানুষটি আমাদের জন্য কাজও রেখে যান। মাআরিফুল কুরআন তাঁকে দুই দিক থেকে পূর্ণ মানুষ হিসেবে পড়ে। বুঝের দিক থেকে, কারণ তিনি ইনসাফের আদেশ দেন, ভালো কথা শেখান। কাজের দিক থেকে, কারণ তিনি নিজেও মধ্যপন্থা ও হেদায়েতের পথে চলেন। আয়াত কথা আর পথকে একসঙ্গে রাখে। যে ইনসাফের কথা বলে, সে আগে নিজের লেনদেনের দিকে তাকাতে পারে: যে মজুরি দেওয়া হলো, যে ভাগ বুঝিয়ে দেওয়া হলো, যে মাফ চাওয়া এখনো বাকি। আর নির্ভরশীল কোনো মানুষের দেখাশোনা যিনি করেন, তাঁর সেই ভালো কাজকে এ আয়াত একটুও ছোট করে না।"
+          }
+        ]
+      }
+    ]
+  },
   "16:78": {
     "sections": [
       {
