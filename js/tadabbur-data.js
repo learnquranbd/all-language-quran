@@ -64533,6 +64533,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When your wish and your knowledge pull apart, let your deeds follow what you know, and ask Allah for guidance while His words can still reach you.",
     "lessonBn": "আপনার চাওয়া আর আপনার জানা দুদিকে টানলে জানাটাকেই মেনে চলুন, আর আল্লাহর কথা যতদিন মনে পৌঁছায়, ততদিন তাঁর কাছেই হিদায়াত চাইতে থাকুন।"
+  },
+  "37:103": {
+    "reflectionEn": "Everything has been said. The father has told his son, and the son has answered. Now the verse gives only what followed: both of them submitted, and he laid him down on the side of his forehead. The surrender of two hearts is named before anything the hands do. Then the verse stops with its 'when' still open, and the next voice is Allah's, calling him by name. This was a command to a prophet, and Allah Himself ended it; no one may harm a child, or act on a dream, because of it. What I can take from it is the order. Do I settle my heart with Allah before I begin, or do my hands obey while I am still arguing inside?",
+    "reflectionBn": "যা বলার, বলা হয়ে গেছে। বাবা ছেলেকে জানিয়েছেন, ছেলেও জবাব দিয়েছে। এখন আয়াতে আছে শুধু এরপর কী হলো: দুজনেই নিজেদের সঁপে দিলেন, আর বাবা তাকে কপালের এক পাশে শুইয়ে দিলেন। হাতের কাজের আগে এসেছে দুই হৃদয়ের আত্মসমর্পণ। তারপর 'যখন' খোলা রেখেই আয়াত থেমে যায়, আর এর পরের কণ্ঠ আল্লাহর, তিনি নাম ধরে ডাকছেন। এ আদেশ ছিল একজন নবীর জন্য, আর আল্লাহ নিজেই তা থামিয়ে দিয়েছেন। এর দোহাই দিয়ে কোনো শিশুর ক্ষতি করা বা স্বপ্নকে আদেশ ধরে কিছু করা কারও জন্য বৈধ নয়। আমি নিতে পারি ক্রমটুকু। কাজ শুরুর আগে আমি কি আল্লাহর সামনে মনটাকে স্থির করি? নাকি হাত মেনে চলে, আর ভেতরে তর্ক চলতেই থাকে?",
+    "pointsEn": [
+      "Which command of Allah am I carrying out with my hands while my heart is still arguing against it?",
+      "Do I wait to obey until it stops feeling heavy, or can I go forward with the weight still there?",
+      "Is it easier or harder for the people at home to obey Allah because I am beside them?",
+      "Is there a clear duty, a prayer or an honest word, that I keep putting off because someone I love may not like it?",
+      "When I have done my part and nothing has come of it yet, can I leave the rest of the sentence to Allah?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোন আদেশ আমি হাত দিয়ে পালন করছি, অথচ মন এখনো তর্ক করে যাচ্ছে?",
+      "ভার নেমে গেলে তবেই মানব, আমি কি সেই অপেক্ষায় থাকি? নাকি ভারটুকু নিয়েই এগোতে পারি?",
+      "আমি পাশে আছি বলে ঘরের মানুষদের জন্য আল্লাহর কথা মানা কি সহজ হয়, নাকি কঠিন?",
+      "এমন কোনো স্পষ্ট দায়িত্ব কি আছে, হয়তো নামাজ বা একটা সত্য কথা, যা প্রিয় কেউ অখুশি হবে ভেবে বারবার পিছিয়ে দিচ্ছি?",
+      "আমার অংশটুকু করার পরও যখন ফল দেখা যায় না, বাক্যের বাকিটা কি আল্লাহর হাতে ছাড়তে পারি?"
+    ],
+    "lessonEn": "Settle your heart with Allah before your hands begin. Obedience does not ask you to stop loving; it asks that your love stand beneath His command.",
+    "lessonBn": "হাত কাজে নামার আগে আল্লাহর সামনে মনকে স্থির করুন। আনুগত্য আপনাকে ভালোবাসা ছাড়তে বলে না, বলে ভালোবাসাকে তাঁর আদেশের নিচে রাখতে।"
   }
 };
 

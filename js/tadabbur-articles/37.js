@@ -7219,6 +7219,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:103": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Last Word Is Spoken",
+          "bn": "কথা শেষ হওয়ার পর"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma aslama wa-tallahu li-l-jabin: so when the two of them had submitted, and he laid him down on the side of his forehead. In Arabic it is four words. In 37:102 the father spoke and his son answered; here the verse quotes neither. The first verb gives what happened inside them both, the second what the father's hands did. The next voice, in 37:104, is Allah's, calling Ibrahim (AS) by name. This reflection stays with the verse between those voices.",
+            "bn": "ফালাম্মা আসলামা ওয়া তাল্লাহু লিল জাবীন: তারপর যখন দুজনেই নিজেদের সঁপে দিলেন, আর তিনি তাকে কপালের এক পাশে শুইয়ে দিলেন। আরবিতে চারটি শব্দ। ৩৭:১০২ আয়াতে বাবা কথা বলেছেন, তাঁর ছেলে জবাব দিয়েছে। এ আয়াত কারও মুখের কথা আনে না। প্রথম ক্রিয়ায় আছে দুজনের ভেতরের কথা, দ্বিতীয় ক্রিয়ায় বাবার হাতের কাজ। এর পরের কণ্ঠ আল্লাহর, ৩৭:১০৪ আয়াতে, তিনি ইবরাহীম (আঃ)-কে নাম ধরে ডাকছেন। এই দুই কণ্ঠের মাঝখানের আয়াতটুকু নিয়েই এ আলোচনা।"
+          },
+          {
+            "en": "The verse does not say which son it was. On it Ibn Kathir, as-Sa'di and Ma'arif al-Qur'an write Isma'il (AS); at-Tabari, on 37:107, writes Ishaq (AS). Ibn Kathir notes here that both names are reported from Ibn 'Abbas (RA). The reflections on 37:102, 37:107 and 37:112 set the two sides out, and no verdict is given here. The verse says only 'him', so what follows says only 'his son'.",
+            "bn": "কোন ছেলে, আয়াত তা বলে না। এ আয়াতে ইবন কাসীর, সাদী ও মাআরিফুল কুরআন লেখেন ইসমাঈল (আঃ)। ৩৭:১০৭ আয়াতে তাবারী লেখেন ইসহাক (আঃ)। ইবন কাসীর এখানে জানান, ইবন আব্বাস (রাঃ) থেকে দুই নামই বর্ণিত। দুই পক্ষের কথা ৩৭:১০২, ৩৭:১০৭ ও ৩৭:১১২ আয়াতের আলোচনায় আছে, এখানে কোনো রায় দেওয়া হচ্ছে না। আয়াত শুধু 'তাকে' বলেছে। তাই এ লেখাও বলবে শুধু 'তাঁর ছেলে'।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Submission Before Anything Is Done",
+          "bn": "কাজের আগে দুজনের আত্মসমর্পণ"
+        },
+        "p": [
+          {
+            "en": "Aslama is a dual verb: both of them submitted. How the early commentators shared it out, the father giving up his son and the son giving up himself, is told in the reflection on 37:110. Ibn Kathir opens with another gloss: when the two had pronounced the testimony of faith and remembered Allah, Ibrahim (AS) over the sacrifice, his son as the testimony of someone about to die. Only then does he give a second view, that they yielded and complied, naming Mujahid, 'Ikrima, as-Suddi, Qatada and Ibn Ishaq for it.",
+            "bn": "আসলামা দ্বিবচনের ক্রিয়া: দুজনেই সঁপে দিলেন। প্রথম যুগের তাফসীরকারেরা একে দুজনের মধ্যে কীভাবে ভাগ করেছেন, বাবা দিলেন ছেলেকে আর ছেলে দিল নিজেকে, তা ৩৭:১১০ আয়াতের আলোচনায় আছে। ইবন কাসীর শুরু করেন অন্য এক অর্থ দিয়ে। দুজনে যখন শাহাদাহ উচ্চারণ করলেন আর আল্লাহকে স্মরণ করলেন: ইবরাহীম (আঃ) যবেহের সময়, আর তাঁর ছেলে মৃত্যুর মুখের শাহাদাহ হিসেবে। এরপর তিনি আনেন দ্বিতীয় মত, দুজনে অনুগত হলেন ও মেনে নিলেন। এ মতে তিনি মুজাহিদ, ইকরিমা, সুদ্দী, কাতাদা ও ইবন ইসহাকের নাম নেন।"
+          },
+          {
+            "en": "As-Sa'di looks first at the father. Ibrahim (AS), he says, was fully resolved, though this was his son and 'the fruit of his heart', out of compliance with his Lord's command and fear of His punishment. His words on the son's patience are told at 37:110. The love and the resolve stand side by side. Ma'arif al-Qur'an explains the verb in the same direction: to submit, to bow down, to become obedient, to be ready to carry out the command. What the verse calls submission is that readiness, and both had reached it before anything was done.",
+            "bn": "সাদী আগে তাকান বাবার দিকে। তিনি বলেন, ইবরাহীম (আঃ) পুরোপুরি মনস্থির করে ফেলেছিলেন, অথচ এ তাঁর ছেলে, 'তাঁর হৃদয়ের ফল'। তা ছিল রবের আদেশ মানতে গিয়ে, তাঁর শাস্তির ভয়ে। ছেলের ধৈর্য নিয়ে তাঁর কথা ৩৭:১১০ আয়াতের আলোচনায় আছে। মমতা আর সংকল্প এখানে পাশাপাশি। মাআরিফুল কুরআনও ক্রিয়াটি এভাবেই বোঝায়: নিজেকে সঁপে দেওয়া, নত হওয়া, অনুগত হওয়া, আদেশ পালনে প্রস্তুত হয়ে যাওয়া। আয়াত যাকে আত্মসমর্পণ বলছে, তা এই প্রস্তুতি। কিছু করার আগেই দুজনে সেখানে পৌঁছে গেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verb for Laying Him Down",
+          "bn": "শুইয়ে দেওয়ার আরবি ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Wa-tallahu: and he laid him down. At-Tabari glosses it with sara'ahu, he brought him down, and al-Baghawi has the same verb, adding 'on the ground'. Al-Qurtubi turns to the scholars of language. Al-Jawhari compares it to saying that someone was put down on his face. Al-Harawi says tall is pushing and bringing down, and he cites reports in which the same root names the place where a man falls, and the making of a she-camel kneel. How the son was laid is left to the next word.",
+            "bn": "ওয়া তাল্লাহু: আর তিনি তাকে শুইয়ে দিলেন। তাবারী এর অর্থ লেখেন সারাআহু, তাকে নিচে নামিয়ে আনলেন। বাগাভীও একই ক্রিয়া আনেন, সঙ্গে যোগ করেন 'মাটির উপর'। কুরতুবী যান ভাষাবিদদের কাছে। জাওহারী বলেন, কথাটি তেমনই, যেমন বলা হয় কাউকে মুখের উপর শুইয়ে দেওয়া হলো। হারাবী বলেন, তাল্ল মানে ঠেলে দেওয়া ও নামিয়ে আনা। কিছু বর্ণনা থেকে তিনি উদাহরণও দেন, যেখানে একই ধাতু থেকে আসে মানুষের ঢলে পড়ার জায়গা আর উটনীকে বসানোর কথা। ছেলেকে কীভাবে শোয়ানো হলো, তা বলে পরের শব্দ।"
+          },
+          {
+            "en": "Al-Qurtubi then calls a witness for the verb from Sahih Muslim (2030): \"Sahl b. Sa'd Sa'idi reported that Allah's Messenger (ﷺ) was given a drink, and he drank from that, and there was on his right side a boy. and on his left some old men. He said to the boy: Do you permit me to give it to them (the old men), but that boy said: by God. I will not give preference at your hand over me in my share. He (the narrator) said that Allah's Messenger (ﷺ) then gave it in his hand.\"",
+            "bn": "কুরতুবী এরপর ক্রিয়াটির সাক্ষ্য আনেন সহীহ মুসলিম (২০৩০) থেকে: \"সাহল ইবন সাদ আস-সাইদী (রাঃ) বর্ণনা করেন, আল্লাহর রাসূল ﷺ-এর কাছে পানীয় আনা হলো। তিনি তা থেকে পান করলেন। তাঁর ডান পাশে ছিল এক বালক, বাঁ পাশে কয়েকজন বয়স্ক মানুষ। তিনি বালকটিকে বললেন, তুমি কি আমাকে অনুমতি দাও যে আমি এঁদের দিই? বালকটি বলল, না, আল্লাহর কসম, আপনার কাছ থেকে পাওয়া আমার অংশে আমি কাউকে অগ্রাধিকার দেব না। বর্ণনাকারী বলেন, তখন আল্লাহর রাসূল ﷺ তা তার হাতে দিলেন।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "In Arabic the last sentence is fa-tallahu rasulu-llahi fi yadihi, and al-Qurtubi explains: he means that he put it in his hand. Muslim adds two more routes whose narrators do not use this verb; in Ya'qub's, he gave it to him. Al-Bukhari (5620) has the narration with the verb. It is about a drink and a boy's share, not about this verse, and stands here only as a witness to the word. It does show that the verb by itself need not be harsh: it can put a cup into a boy's hand.",
+            "bn": "হাদীসের শেষ বাক্যের আরবি: ফাতাল্লাহু রাসূলুল্লাহি ফী ইয়াদিহি। কুরতুবী বুঝিয়ে দেন, উদ্দেশ্য হলো তিনি তা তার হাতে রাখলেন। মুসলিম আরও দুটি সূত্র আনেন, যার বর্ণনাকারীরা এ ক্রিয়াটি বলেননি। তার মধ্যে ইয়াকুবের বর্ণনায় আছে, তিনি তা তাকে দিলেন। বুখারীর বর্ণনায় (৫৬২০) ক্রিয়াটি আছে। হাদীসটি পানীয় আর এক বালকের অংশ নিয়ে, এ আয়াত নিয়ে নয়। এখানে তা শুধু শব্দের সাক্ষী। তবু এতে ধরা পড়ে, ক্রিয়াটি নিজে থেকে কঠোর হতেই হবে এমন নয়: এ শব্দ এক বালকের হাতে পেয়ালাও তুলে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Sides of the Forehead",
+          "bn": "কপালের দুই পাশ"
+        },
+        "p": [
+          {
+            "en": "Li-l-jabin: on the jabin. At-Tabari explains that the two jabins are what lies to the right and to the left of the jabha, the middle of the forehead; the face has two of them, with the jabha between. The Muyassar says it in a phrase: the jabin is the side of the forehead, and Ibrahim (AS) put his son down upon it on the ground. Ma'arif al-Qur'an agrees. The li before the word means 'on' here, a point of Ibn Kathir's told in the reflection on 21:104.",
+            "bn": "লিল জাবীন: জাবীনের উপর। তাবারী বলেন, কপালের মাঝখানটা জাবহা, আর তার ডানে ও বাঁয়ে যা আছে তা দুই জাবীন। প্রতিটি মুখে জাবীন দুটি, মাঝে জাবহা। মুয়াসসার এক কথায় বলে, জাবীন হলো কপালের পাশ, আর ইবরাহীম (আঃ) তাঁর ছেলেকে তারই উপর মাটিতে শুইয়ে দিলেন। মাআরিফুল কুরআনের কথাও তা-ই। শব্দটির আগের ছোট্ট লি এখানে 'উপর' বোঝায়। ইবন কাসীরের এ কথাটি ২১:১০৪ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "How, then, did he lie? The first answer keeps close to the word. Al-Baghawi reports from Ibn 'Abbas (RA) that he laid him on his jabin on the ground, the jabha being between the two jabins. Ma'arif al-Qur'an, citing Tafsir Mazhari, gives his explanation as lying on the side, with an edge of the forehead touching the ground. It finds this weightier in language, because of what the word jabin names, and says that Mawlana Thanawi translated the verse in that sense.",
+            "bn": "তাহলে তিনি কীভাবে শুয়েছিলেন? প্রথম জবাব শব্দটির কাছাকাছি থাকে। বাগাভী ইবন আব্বাস (রাঃ) থেকে আনেন, তিনি তাকে জাবীনের উপর মাটিতে শুইয়ে দেন, আর দুই জাবীনের মাঝখানে থাকে জাবহা। তাফসীরে মাযহারীর বরাতে মাআরিফুল কুরআন তাঁর ব্যাখ্যাটি দেয় এভাবে: কাত করে শোয়ালেন, যাতে কপালের এক কিনারা মাটি ছোঁয়। মাআরিফের মতে ভাষার দিক থেকে এর ওজন বেশি, কারণ জাবীন বলতে পাশটাই বোঝায়। মাওলানা থানভী এ অর্থেই অনুবাদ করেছেন, সে কথাও সেখানে আছে।"
+          },
+          {
+            "en": "The other answer is face down. Ibn Kathir says he laid him on his face, and names Ibn 'Abbas, Mujahid, Sa'id ibn Jubayr, ad-Dahhak and Qatada for it. In at-Tabari, Mujahid says he put his face to the ground. Ibn 'Abbas is therefore reported on both sides, and at-Tabari has a further wording from him, 'on his jabha', the middle of the forehead. As-Sa'di holds the two together: laid on his jabin, and bent over onto his face. The difference is left open here.",
+            "bn": "অন্য জবাব হলো উপুড় করে। ইবন কাসীর লেখেন, তিনি তাকে মুখের উপর শুইয়ে দেন। এ মতে তিনি নাম নেন ইবন আব্বাস, মুজাহিদ, সাঈদ ইবন জুবাইর, দাহহাক ও কাতাদার। তাবারীতে মুজাহিদ বলেন, তিনি তার মুখ মাটির দিকে রাখলেন। তাহলে ইবন আব্বাসের নাম দুই দিকেই আছে। তাবারীতে তাঁর আরেকটি কথাও আছে: জাবহার উপর, অর্থাৎ কপালের মাঝখানে। সাদী দুটিকে একসঙ্গে রাখেন: জাবীনের উপর শোয়ানো, আর মুখ নিচের দিকে। মতভেদটি এখানে খোলাই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Face Was Turned",
+          "bn": "মুখ কেন ফেরানো হলো"
+        },
+        "p": [
+          {
+            "en": "Why that posture? Ibn Kathir gives the reason in a few words: so that he would not see his son's face at that moment, which would be easier on him. As-Sa'di gives the same reason, that he should not be looking at his face at the time. Neither calls this reluctance. In this reflection's reading, a father is making room for his own tenderness. He does not pretend that he could look into that face and feel nothing. He goes forward in obedience with the love still in him.",
+            "bn": "এমন ভঙ্গি কেন? ইবন কাসীর অল্প কথায় কারণ বলেন: যাতে সে সময় ছেলের মুখ তাঁর চোখে না পড়ে, তাতে তাঁর জন্য সহজ হবে। সাদীর কারণও একই: ওই মুহূর্তে যেন তার মুখের দিকে তাকাতে না হয়। দুজনের কেউ একে অনিচ্ছা বলেন না। এ আলোচনার পাঠ হলো, একজন বাবা এখানে নিজের মমতাকে জায়গা করে দিচ্ছেন। ওই মুখের দিকে চেয়েও তাঁর কিছু হবে না, এমন ভান তিনি করেন না। মমতা সঙ্গে নিয়েই তিনি আনুগত্যের পথে এগোন।"
+          },
+          {
+            "en": "In some reports the son himself asks for this, lest his father see his face and pity him. At-Tabari has it from 'Ikrima and Mujahid; al-Baghawi brings it in with only 'they said', al-Qurtubi with 'in the report'. In the last two he also asks that his mother be given his greeting of peace. Al-Baghawi adds that his father may take his shirt to her, if he sees fit, as some comfort. Ibrahim (AS) answers, 'What a good helper you are, my son, in Allah's command', and both of them weep. None of these books raises it to the Prophet ﷺ.",
+            "bn": "কিছু বর্ণনায় ছেলে নিজেই এমনটা চায়, যাতে বাবা তার মুখ দেখে মায়ায় না পড়েন। তাবারী তা আনেন ইকরিমা ও মুজাহিদ থেকে, বাগাভী শুধু 'তারা বলেন' বলে, কুরতুবী 'বর্ণনায় আছে' বলে। শেষের দুটিতে ছেলে আরও অনুরোধ করে, মাকে যেন তার সালাম পৌঁছে দেওয়া হয়। বাগাভীর বর্ণনায় আরও আছে, বাবা ভালো মনে করলে তার জামাটা মায়ের কাছে নিয়ে যেতে পারেন, হয়তো মা কিছুটা সান্ত্বনা পাবেন। ইবরাহীম (আঃ) জবাব দেন, 'আল্লাহর আদেশে তুমি কত ভালো সহায়, হে আমার ছেলে।' ওই বর্ণনায় দুজনেই কাঁদছেন। এসব কিতাবের কোনোটিই একে নবী ﷺ পর্যন্ত পৌঁছায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Told Around the Verse",
+          "bn": "আয়াতের চারপাশের কিছু বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Another report puts Shaytan on the road. Al-Baghawi has it from Ka'b al-Ahbar, through Abu Hurayra (RA), and from Ibn Ishaq through his own sources. In the form of a man he goes to the mother, then the son, then the father, trying to turn each of them back. None of them listens, and all three answers rest on the same ground, that this is his Lord's command. Ibrahim (AS) recognises him and sends him away. It is told from Ka'b and Ibn Ishaq, not from the Prophet ﷺ.",
+            "bn": "আরেক বর্ণনায় পথে শয়তান আসে। বাগাভী তা আনেন আবু হুরায়রা (রাঃ)-এর মাধ্যমে কাব আল-আহবার থেকে, আর ইবন ইসহাক থেকে, তাঁর নিজের সূত্রে। মানুষের রূপ ধরে সে প্রথমে মায়ের কাছে যায়, তারপর ছেলের কাছে, শেষে বাবার কাছে। প্রত্যেককে সে ফেরাতে চায়। কেউ তার কথা শোনেন না, আর তিনটি জবাবের ভিত্তি একই: এ তাঁর রবের আদেশ। ইবরাহীম (আঃ) তাকে চিনে ফেলে তাড়িয়ে দেন। কথাগুলো কাব ও ইবন ইসহাকের সূত্রে আসা, নবী ﷺ থেকে নয়।"
+          },
+          {
+            "en": "A second report is from Ibn 'Abbas (RA). Ibn Kathir gives it from Imam Ahmad: when Ibrahim (AS) was commanded the rites (manasik), Shaytan met him at the place of sa'y and raced him, and Ibrahim outran him; then, at Jamrat al-'Aqaba and at the middle jamra, he threw seven pebbles at him. Al-Baghawi and al-Qurtubi name three places, with seven pebbles at each. Ma'arif al-Qur'an links such reports to the pebbles still thrown at the three pillars of Mina. The words are Ibn 'Abbas's own, and none of the commentaries read here grades them.",
+            "bn": "দ্বিতীয় বর্ণনা ইবন আব্বাস (রাঃ)-এর। ইবন কাসীর তা আনেন ইমাম আহমাদ থেকে: ইবরাহীম (আঃ)-কে যখন মানাসিক, অর্থাৎ হজের আমলগুলোর আদেশ দেওয়া হলো, সাঈর জায়গায় শয়তান সামনে এসে তাঁর সঙ্গে দৌড়ে পাল্লা দেয়, আর তিনি তাকে পেছনে ফেলেন। এরপর জামরাতুল আকাবায় আর মাঝের জামরায় তিনি তাকে সাতটি করে কাঁকর মারেন। বাগাভী ও কুরতুবী তিনটি জায়গার নাম নেন, প্রতিটিতে সাতটি কাঁকর। মাআরিফুল কুরআন এমন বর্ণনাকে মেলায় মিনার তিন স্তম্ভে আজও যে কাঁকর মারা হয় তার সঙ্গে। কথাগুলো ইবন আব্বাসের নিজের। এখানে পড়া কোনো তাফসীর এর মান বলেনি।"
+          },
+          {
+            "en": "Some accounts go on to describe the act itself, beyond anything the verse says, and they are left out here. Al-Qurtubi, after relaying one, says that its unsoundness has already been pointed out. The meaning, for him, is this: when Ibrahim (AS) held the act to be a duty and made ready for it, a ransom was given in its place, and the act itself never took place. On this reading the verse tells of readiness and stops there. The call that ended it comes in 37:104, and the ransom in 37:107.",
+            "bn": "কিছু বিবরণ আরও এগিয়ে কাজটিরই বর্ণনা দেয়, যা আয়াতের কথায় নেই। সেগুলো এখানে আনা হলো না। এমন একটি বিবরণ আনার পর কুরতুবী বলেন, এটি যে সহীহ নয় সে ইঙ্গিত আগেই দেওয়া হয়েছে। তাঁর কাছে অর্থটা এই: ইবরাহীম (আঃ) যখন কাজটিকে ওয়াজিব বলে বিশ্বাস করে তার জন্য প্রস্তুত হলেন, তখন তার বদলে মুক্তিপণ দেওয়া হলো, আর কাজটি আদৌ ঘটেনি। এ পাঠে আয়াতটি বলে প্রস্তুতির কথা, আর সেখানেই থামে। যে ডাকে তা শেষ হলো, তা আছে ৩৭:১০৪ আয়াতে, আর মুক্তিপণের কথা ৩৭:১০৭ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Answer to 'When'",
+          "bn": "'যখন' আছে, জবাব নেই"
+        },
+        "p": [
+          {
+            "en": "The verse opens with lamma, when, and a 'when' makes the ear wait for a 'then'. These four words do not supply it. Al-Qurtubi reports two answers from the grammarians. The Basrans say it is left out and understood: when they submitted and he laid him down, We ransomed him with a ram. The Kufans find it in 37:104, 'We called to him', and take the waw before it as extra. As parallels al-Qurtubi lists 12:15, then 21:96 with 21:97, and 39:73.",
+            "bn": "আয়াত শুরু হয় লাম্মা দিয়ে, মানে 'যখন'। 'যখন' শুনলে কান একটা 'তখন'-এর অপেক্ষা করে। এ চারটি শব্দে তা নেই। কুরতুবী ব্যাকরণবিদদের দুটি জবাব আনেন। বসরার ব্যাকরণবিদেরা বলেন, কথাটা উহ্য, শ্রোতা বুঝে নেন: দুজনে যখন সঁপে দিলেন আর তিনি তাকে শুইয়ে দিলেন, তখন আমি এক দুম্বার বিনিময়ে তাকে মুক্ত করলাম। কুফার ব্যাকরণবিদেরা জবাব পান ৩৭:১০৪ আয়াতে, 'আমি তাকে ডাকলাম', আর তার আগের ওয়াওকে ধরেন অতিরিক্ত। নজির হিসেবে কুরতুবী আনেন ১২:১৫, তারপর ২১:৯৬ ও ২১:৯৭, আর ৩৯:৭৩।"
+          },
+          {
+            "en": "An-Nahhas, in al-Qurtubi, does not accept this: the waw is among the letters that carry meaning, and it may not be added as an extra. The same question of grammar is met in the reflection on 84:1, where this verse is among the examples. The two readings pause in different places. In the Kufan reading the sentence runs on into the call: when they submitted, We called. In the Basran reading it stops with a forehead on the ground, and the listener is left to understand the ransom.",
+            "bn": "কুরতুবীর কিতাবেই নাহহাস এতে রাজি নন। তাঁর কথা, ওয়াও অর্থ বহনকারী হরফগুলোর একটি, একে অতিরিক্ত ধরা চলে না। ব্যাকরণের একই প্রশ্ন ৮৪:১ আয়াতের আলোচনায় আছে, সেখানে এ আয়াতও উদাহরণ হয়ে এসেছে। দুই পাঠে বাক্য থামে দুই জায়গায়। কুফার পাঠে বাক্যটা গড়িয়ে যায় ডাকের ভেতরে: যখন তাঁরা সঁপে দিলেন, আমি ডাকলাম। বসরার পাঠে বাক্য থামে মাটিতে রাখা এক কপালে, আর মুক্তিপণের কথা শ্রোতা নিজে বুঝে নেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an hears a hint in the gap itself. What happened when this came to pass is not mentioned, it says, and that points to how singular the self-submission of father and son was, so much so that words fail to describe it more fully. On this view the silence is part of the telling. The next thing told is not something either of them did. It is a call, and what it says is told in the reflection on 37:105.",
+            "bn": "মাআরিফুল কুরআন এই ফাঁকটুকুর মধ্যেই ইঙ্গিত শোনে। এ ঘটার পর কী হলো, তা বলা হয়নি। তাতে বোঝা যায়, বাবা ও ছেলের এ আত্মসমর্পণ কত অনন্য, এত অনন্য যে পুরোটা বলতে ভাষা কুলায় না। এ দৃষ্টিতে নীরবতাও বর্ণনার অংশ। এরপর যা বলা হয়, তা দুজনের কারও কাজ নয়। তা এক ডাক, আর সে ডাকের কথাগুলো ৩৭:১০৫ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First the Heart, Then the Hands",
+          "bn": "আগে হৃদয়, পরে হাত"
+        },
+        "p": [
+          {
+            "en": "This must be said plainly: it was a command revealed to a prophet, which Allah Himself ended, and it licenses no harm to any child and no acting on a dream. What the verse leaves a reader is the order of its two verbs. The submitting comes first, and what the hands do comes after. Our own obedience often runs the other way. The hands begin, in prayer or in some duty at home, while the heart is still arguing behind them. This verse names the inner work first.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার: এ ছিল একজন নবীর কাছে ওহীতে আসা আদেশ, যা আল্লাহ নিজেই থামিয়ে দিয়েছেন, তাই এ আয়াত কোনো শিশুর ক্ষতি করার বা স্বপ্নকে আদেশ ধরে কাজ করার অনুমতি কাউকে দেয় না। পাঠকের জন্য এখানে থাকে দুই ক্রিয়ার ক্রম। আগে সঁপে দেওয়া, তারপর হাতের কাজ। আমাদের আনুগত্য অনেক সময় উল্টো পথে চলে। নামাজে বা ঘরের কোনো দায়িত্বে হাত কাজ শুরু করে দেয়, আর ভেতরে মন তখনো তর্ক করতে থাকে। এ আয়াত ভেতরের কাজটার কথা আগে বলে।"
+          },
+          {
+            "en": "The dual is worth keeping too. The verse does not tell of someone who obeyed and another who only endured it; both submitted, each in his own part. So a question comes home: do those who live beside me find it easier to obey Allah, or harder? And as-Sa'di's phrase stays, the fruit of his heart. This father was not asked to stop loving his son. That love was asked to stand beneath Allah's command, and 37:107 tells how Allah gave the ransom and spared the son.",
+            "bn": "দ্বিবচনটাও মনে রাখার মতো। একজন মানলেন আর অন্যজন শুধু সয়ে গেলেন, আয়াত এমন বলে না। দুজনেই সঁপে দিলেন, যার যার অংশে। তাই প্রশ্নটা ঘরে এসে দাঁড়ায়: যারা আমার পাশে থাকে, তাদের জন্য আল্লাহর কথা মানা সহজ হয়, নাকি কঠিন? সাদীর কথাটাও সঙ্গে থাকুক, তাঁর হৃদয়ের ফল। এ বাবাকে ছেলেকে ভালোবাসা ছাড়তে বলা হয়নি। বলা হয়েছিল সে ভালোবাসাকে আল্লাহর আদেশের নিচে রাখতে। আর ৩৭:১০৭ আয়াতে আছে, আল্লাহ কীভাবে মুক্তিপণ দিয়ে ছেলেকে বাঁচিয়ে দিলেন।"
+          }
+        ]
+      }
+    ]
+  },
   "37:105": {
     "sections": [
       {
