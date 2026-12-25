@@ -62653,6 +62653,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold as certain what Allah has told you, admit what you have not been told, and before you pass on any words, ask whose they are.",
     "lessonBn": "আল্লাহ যা জানিয়েছেন তা নিশ্চিত বলে ধরুন, যা জানানো হয়নি তা জানেন না বলে মেনে নিন, আর কোনো কথা অন্যকে শোনানোর আগে জেনে নিন কথাটা কার।"
+  },
+  "17:46": {
+    "reflectionEn": "The recitation goes on, and the listeners stay, until one word arrives: alone. Your Lord, alone. At that, backs turn. Nothing had been wrong with their ears. What they could not bear was a sentence that left no room for anything beside Him. It is easy to read this as a story about other people. But I also have a place where the words grow heavy: when He alone provides, and I have been leaning on a salary; when He alone is to be feared, and I have been managing opinions. I do not walk out. I let my mind wander, which is a quieter way of turning my back. The verse asks me to notice that moment, and to stay a little longer than I want to.",
+    "reflectionBn": "তিলাওয়াত চলছে, শ্রোতারাও বসে আছে। তারপর একটা শব্দ এল: একমাত্র। একমাত্র তোমার রব। অমনি পিঠ ঘুরে গেল। কানে তাদের কোনো দোষ ছিল না। তাদের সহ্য হয়নি এমন এক কথা, যা তাঁর পাশে আর কারও জন্য জায়গা রাখে না। একে অন্য মানুষের গল্প ভেবে পড়ে যাওয়া সহজ। কিন্তু আমারও একটা জায়গা আছে, যেখানে এসে কথাগুলো ভারী লাগে। রিজিক দেন একমাত্র তিনি, অথচ আমি ভরসা করে বসে আছি বেতনের উপর। ভয় করার কথা একমাত্র তাঁকে, অথচ আমি সামলে চলছি মানুষের মতামত। আমি উঠে চলে যাই না। শুধু মনটাকে অন্য দিকে যেতে দিই, আর সেটাও পিঠ ফেরানো, শুধু একটু নীরবে। আয়াতটি চায়, ওই মুহূর্তটা আমি চিনে নিই। আর যতটুকু মন চায়, তার চেয়ে একটু বেশি সময় বসে থাকি।",
+    "pointsEn": [
+      "Which reminder that Allah alone gives, protects or judges do I find hardest to sit through, and why that one?",
+      "When my attention leaves during recitation, what was being said just before it left?",
+      "What would I have to put down if I took the word \"alone\" at full strength this week?",
+      "Do I listen to the Qur'an in a way that changes something, or only in a way that lets me say I heard it?",
+      "Have I used a verse like this to judge someone else's heart when it was asking about mine?"
+    ],
+    "pointsBn": [
+      "দেন, রক্ষা করেন, বিচার করেন একমাত্র আল্লাহ: এর মধ্যে কোন কথাটা শুনতে আমার সবচেয়ে কষ্ট হয়? কেন ঠিক ওটাই?",
+      "তিলাওয়াতের মাঝে মন যখন সরে যায়, ঠিক তার আগে কী পড়া হচ্ছিল?",
+      "\"একমাত্র\" শব্দটাকে এ সপ্তাহে পুরো ওজনে নিলে আমাকে কোন জিনিসটা নামিয়ে রাখতে হতো?",
+      "আমি কি এমনভাবে কুরআন শুনি যাতে কিছু বদলায়, নাকি শুধু এটুকু বলতে পারার জন্য যে শুনেছি?",
+      "এমন আয়াত যখন আমার দিলের খবর নিচ্ছিল, তখন কি আমি তা দিয়ে অন্য কারও দিলের বিচার করেছি?"
+    ],
+    "lessonEn": "When the Qur'an speaks of Allah alone and something in you wants to leave, stay: the word that feels heavy is showing you what you have been leaning on beside Him.",
+    "lessonBn": "কুরআন যখন একমাত্র আল্লাহর কথা বলে আর মন উঠে যেতে চায়, তখন থেকে যান। যে কথাটা ভারী লাগছে, সেটাই দেখিয়ে দিচ্ছে তাঁর পাশে আপনি আর কীসের উপর ভরসা করে আছেন।"
   }
 };
 

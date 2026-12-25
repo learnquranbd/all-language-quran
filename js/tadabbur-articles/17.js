@@ -3227,6 +3227,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:46": {
+    "sections": [
+      {
+        "h": {
+          "en": "What Was Placed, What They Did",
+          "bn": "কী রাখা হলো, কী করল তারা"
+        },
+        "p": [
+          {
+            "en": "Verse 17:45 says that when the Prophet ﷺ recites the Qur'an, a hidden screen is placed between him and those who do not believe in the Hereafter. Verse 17:46 carries on with the same people, and its nineteen Arabic words fall into two parts. In the first, Allah says what He has placed: coverings over their hearts, lest they understand it, and in their ears a heaviness. In the second, the verb belongs to them: when you mention your Lord alone in the Qur'an, they turn on their backs.",
+            "bn": "১৭:৪৫ আয়াত বলছে, নবী ﷺ যখন কুরআন পড়েন, তখন তাঁর আর আখিরাতে অবিশ্বাসীদের মাঝে এক অদৃশ্য পর্দা টেনে দেওয়া হয়। ১৭:৪৬ একই মানুষদের কথা চালিয়ে যায়। আরবিতে উনিশটি শব্দ, দুটি ভাগ। প্রথম ভাগে আল্লাহ বলছেন তিনি কী রেখেছেন: তাদের অন্তরে আবরণ, যাতে তারা তা না বোঝে, আর কানে ভার। দ্বিতীয় ভাগের ক্রিয়াটা তাদের নিজেদের: আপনি যখন কুরআনে একমাত্র আপনার রবের কথা উল্লেখ করেন, তারা পিঠ ফিরিয়ে চলে যায়।"
+          },
+          {
+            "en": "At-Tabari keeps the scene in view: these are people who do not believe in the Hereafter, and this happens when you recite the Qur'an to them. Al-Muyassar calls them the idolaters. The surrounding verses have been arguing with exactly such listeners. In 17:42 they are told what would follow if there were other gods with Him, as they say, and 17:43 declares Him far above their claim. So when this verse speaks of the Lord mentioned alone, it touches the very point under dispute.",
+            "bn": "তাবারী দৃশ্যটা চোখের সামনে রাখেন। এরা আখিরাতে বিশ্বাস করে না, আর ব্যাপারটা ঘটে যখন আপনি তাদের সামনে কুরআন পড়েন। মুয়াসসার তাদের বলেন মুশরিক। আশপাশের আয়াতগুলো ঠিক এমন শ্রোতাদের সঙ্গেই কথা বলছিল। তারা বলত, তাঁর সঙ্গে আরও ইলাহ আছে। তা হলে কী দাঁড়াত, ১৭:৪২ সেটা শুনিয়ে দেয়। ১৭:৪৩ জানায়, তাদের কথার বহু ঊর্ধ্বে তিনি। তাই এ আয়াতে যখন একমাত্র রবের উল্লেখ আসে, তা বিতর্কের আসল জায়গাতেই হাত দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard, but to No Benefit",
+          "bn": "কানে গেল, কাজে লাগল না"
+        },
+        "p": [
+          {
+            "en": "The two images are explained at length in the reflections on 6:25, 18:57, 31:7 and 41:5, so a few lines are enough here. Akinna is the plural of kinan, whatever covers a thing; al-Qurtubi notes that the root is used both for keeping something sheltered and for hiding it. Waqr is heaviness. At-Tabari separates two close words: waqr, with an a, is weight in the ear, while wiqr, with an i, is a load that is carried.",
+            "bn": "ছবি দুটির বিস্তারিত ব্যাখ্যা আছে ৬:২৫, ১৮:৫৭, ৩১:৭ ও ৪১:৫ আয়াতের আলোচনায়। এখানে কয়েক লাইনই যথেষ্ট। আকিন্নাহ শব্দটি কিনানের বহুবচন, মানে যা দিয়ে কোনো কিছু ঢাকা হয়। কুরতুবী জানান, এই ধাতু কোনো জিনিস আগলে রাখা আর লুকিয়ে রাখা, দুই অর্থেই চলে। ওয়াকর মানে ভার। তাবারী কাছাকাছি দুটি শব্দ আলাদা করে দেন। ওয়াকর হলো কানের ভার, আর উইকর হলো বয়ে নেওয়ার বোঝা।"
+          },
+          {
+            "en": "Three of the commentators on this verse make clear that the sound did arrive. The meaning is not, al-Qurtubi says, that they do not hear and do not understand. Since they gained nothing from what they heard and did not yield to the truth, they were in the position of someone who neither hears nor understands. Ibn Kathir describes the heaviness as something that keeps them from a hearing that would benefit them and guide them. As-Sa'di says they do hear it, with a hearing by which the proof stands against them.",
+            "bn": "আওয়াজ যে ঠিকই পৌঁছেছিল, এ আয়াতের তিনজন তাফসীরকার তা পরিষ্কার করে বলেন। কুরতুবী বলেন, এর মানে এই নয় যে তারা শোনে না বা বোঝে না। যা শুনত তা থেকে তাদের কোনো উপকার হতো না, সত্যের সামনে তারা নতও হতো না। তাই তাদের অবস্থা দাঁড়াল এমন মানুষের মতো, যে শোনেও না, বোঝেও না। ইবন কাসীরের কথায়, এই ভার তাদের এমন শোনা থেকে আটকে রাখে যা উপকার দেয়, পথ দেখায়। সা'দী বলেন, তারা শোনে ঠিকই, তবে সে শোনায় তাদের বিরুদ্ধেই প্রমাণ দাঁড়িয়ে যায়।"
+          },
+          {
+            "en": "Al-Qurtubi also spells out what goes missing: understanding the commands and prohibitions in the Qur'an, its wisdom and its meanings. He calls the covering a recompense for their disbelief, and at-Tabari describes it as Allah leaving them without help to grasp what is recited. How the placing, which is Allah's act, and the refusing, which is theirs, fit together is a question raised in the reflections on 6:25 and 41:5. This one takes no side in it. The verse states both, one after the other, and both are left standing here.",
+            "bn": "কী হাতছাড়া হয়, কুরতুবী সেটাও খুলে বলেন: কুরআনের আদেশ-নিষেধ, তার হিকমত আর তার অর্থ বোঝা। তাঁর মতে এই আবরণ তাদের কুফরির প্রতিফল। তাবারীর বর্ণনায়, যা পড়া হচ্ছে তা বোঝার ব্যাপারে আল্লাহ তাদের সাহায্য ছাড়াই ছেড়ে দিয়েছেন, এটাই সেই আবরণ। আবরণ রাখা আল্লাহর কাজ, আর মুখ ফেরানো তাদের কাজ। দুটো কীভাবে মেলে, সে প্রশ্ন উঠেছে ৬:২৫ ও ৪১:৫ আয়াতের আলোচনায়। এই লেখা তাতে কোনো পক্ষ নেয় না। আয়াত দুটোই বলেছে, একটার পর একটা। এখানেও দুটোই সেভাবে থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was He Reciting?",
+          "bn": "তিনি তখন কী পড়ছিলেন?"
+        },
+        "p": [
+          {
+            "en": "When you mention your Lord alone in the Qur'an: what mention is this? At-Tabari, al-Baghawi and al-Qurtubi give nearly the same answer. It is when you say la ilaha illa llah, there is no god but Allah, while you are reciting the Qur'an. Ibn Kathir says the same and puts a general phrase before it: when you declare Allah to be One in your recitation. On this reading a single sentence is meant, and it is met in the course of recitation rather than in a debate.",
+            "bn": "আপনি যখন কুরআনে একমাত্র আপনার রবের কথা উল্লেখ করেন। কোন উল্লেখ এটা? তাবারী, বাগাভী ও কুরতুবীর জবাব প্রায় এক: কুরআন তিলাওয়াত করতে করতে আপনি যখন বলেন লা ইলাহা ইল্লাল্লাহ, আল্লাহ ছাড়া কোনো ইলাহ নেই। ইবন কাসীরও তা-ই বলেন, তবে তার আগে একটা ব্যাপক কথা রাখেন: যখন আপনি তিলাওয়াতে আল্লাহকে এক বলে ঘোষণা করেন। এই ব্যাখ্যায় উদ্দেশ্য একটিমাত্র বাক্য। আর সে বাক্য সামনে আসে তিলাওয়াতের মাঝে, কোনো তর্কের আসরে নয়।"
+          },
+          {
+            "en": "As-Sa'di and al-Muyassar describe it more broadly: you mention Him in the Qur'an calling people to His oneness and forbidding them to set partners beside Him. Here the mention is a whole call. The two readings sit comfortably together, since the sentence at-Tabari names has both halves inside it: it denies every other god and affirms Him alone. The reflection on 37:35 looks at people who were too proud to say that sentence. Here it is enough that they hear it.",
+            "bn": "সা'দী ও মুয়াসসার কথাটাকে আরও বড় করে দেখেন: আপনি কুরআনে তাঁর উল্লেখ করেন মানুষকে তাঁর তাওহীদের দিকে ডাকতে, তাঁর সঙ্গে শরিক করতে মানা করতে। এখানে উল্লেখ মানে গোটা এক দাওয়াত। দুই ব্যাখ্যায় কোনো ঠোকাঠুকি নেই। তাবারী যে বাক্যের কথা বলেন, তার ভেতরেই দুটো দিক আছে: অন্য সব ইলাহকে অস্বীকার, আর একমাত্র আল্লাহকে স্বীকার। ৩৭:৩৫ আয়াতের আলোচনায় আছে তাদের কথা, যারা অহংকারে বাক্যটা মুখে আনেনি। এখানে শুধু কানে আসাটাই যথেষ্ট হয়ে গেল।"
+          },
+          {
+            "en": "Al-Qurtubi preserves a third answer, from 'Ali ibn al-Husayn: it is saying bismi llahi r-rahmani r-rahim, in the name of Allah, the Most Merciful, the Giver of Mercy. He gives it here in a line and refers back to his discussion of the basmala at the start of his commentary, where the same explanation appears. He adds no argument for it, and none of the other commentaries read here mentions it.",
+            "bn": "কুরতুবী তৃতীয় একটা জবাবও ধরে রেখেছেন, আলী ইবনুল হুসাইনের কাছ থেকে: এর মানে বিসমিল্লাহির রাহমানির রাহীম বলা, পরম করুণাময় অতি দয়ালু আল্লাহর নামে। এখানে তিনি এক লাইনে কথাটা বলেন, তারপর নিজের তাফসীরের শুরুতে বিসমিল্লাহর আলোচনার দিকে ইশারা করেন। সেখানেও একই ব্যাখ্যা আছে। এর পক্ষে তিনি কোনো যুক্তি দেননি, আর এখানে পড়া অন্য কোনো তাফসীরেও এর উল্লেখ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Alone Was the Heavy Word",
+          "bn": "ভারী ঠেকল \"একমাত্র\" শব্দটি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and as-Sa'di both set 39:45 beside this verse. There, when Allah alone is mentioned, the hearts of those who do not believe in the Hereafter shrink, and when those besides Him are mentioned, they rejoice at once. The reflection on 16:22 considers that verse, so one observation will do. The two verses share the word wahdahu, alone. In 39:45 it is the heart that recoils and in 17:46 it is the body that leaves, and in both places the word that sets it off is the same.",
+            "bn": "ইবন কাসীর ও সা'দী দুজনেই এ আয়াতের পাশে রাখেন ৩৯:৪৫। সেখানে আছে, যখন একমাত্র আল্লাহর উল্লেখ হয়, আখিরাতে অবিশ্বাসীদের অন্তর কুঁকড়ে যায়। আর তাঁকে বাদ দিয়ে অন্যদের কথা উঠলে তখনই তারা খুশিতে ভরে ওঠে। ১৬:২২ আয়াতের আলোচনায় সে আয়াতের কথা এসেছে, তাই এখানে একটা কথাই বলা যাক। দুই আয়াতেই আছে ওয়াহদাহু, একমাত্র। ৩৯:৪৫ আয়াতে সরে যায় অন্তর, ১৭:৪৬ আয়াতে সরে যায় গোটা মানুষটা। আর দুই জায়গাতেই যে শব্দে এমন হয়, তা একই।"
+          },
+          {
+            "en": "The name of Allah was not strange to such people. If you asked them who created the heavens and the earth and made the sun and the moon serve, 29:61 says, they would surely answer: Allah. That link is this article's own and is not drawn by the commentaries read here. They could agree to a Creator and stay where they were. The word alone asked for more, because it emptied the space around Him of everything they had placed there, and that was the cost they would not pay.",
+            "bn": "আল্লাহর নাম এমন মানুষদের কাছে অচেনা ছিল না। আসমান-জমিন কে সৃষ্টি করেছেন, চাঁদ-সূর্যকে কে কাজে লাগিয়েছেন, জিজ্ঞেস করলে তারা অবশ্যই বলত: আল্লাহ। এ কথা আছে ২৯:৬১ আয়াতে। দুই আয়াতের এই যোগটা এ লেখার নিজের, এখানে পড়া তাফসীরগুলো তা টানেনি। একজন স্রষ্টা মেনে নিয়েও তারা নিজের জায়গায় থেকে যেতে পারত। \"একমাত্র\" শব্দটা চাইল আরও বেশি। তাঁর চারপাশে তারা যা কিছু বসিয়েছিল, এ শব্দ সব সরিয়ে দেয়। সেই দামটা দিতেই তারা রাজি হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Still the Same Listeners",
+          "bn": "শ্রোতা এখনো সেই একই মানুষ"
+        },
+        "p": [
+          {
+            "en": "Who are \"they\" in \"they turn\"? At-Tabari takes them to be the idolaters, and his reason is the order of the text. The verse before speaks of those who do not believe in the Hereafter, and this report is joined to the one about them. So it is more fitting, he says, that it be about them than about someone who has not been mentioned at all. As-Sa'di and al-Muyassar carry the same people through to the end of the verse. Ibn Kathir's parallel, 39:45, also names those who do not believe in the Hereafter.",
+            "bn": "\"তারা পিঠ ফিরিয়ে চলে যায়\", এই তারা কারা? তাবারীর মতে মুশরিকরা, আর তাঁর যুক্তি হলো আয়াতের ক্রম। আগের আয়াতে আখিরাতে অবিশ্বাসীদের কথা এসেছে, আর এ খবরটা তাদের খবরের সঙ্গেই জোড়া। তাই তিনি বলেন, যার কোনো উল্লেখই হয়নি তার কথা ধরার চেয়ে এদের কথা ধরাই বেশি মানানসই। সা'দী ও মুয়াসসারও আয়াতের শেষ পর্যন্ত একই মানুষদের কথা ধরে রাখেন। ইবন কাসীর এর পাশে রাখেন ৩৯:৪৫ আয়াত, আর সেখানেও আছে আখিরাতে অবিশ্বাসীদেরই কথা।"
+          },
+          {
+            "en": "The wording points the same way, though this observation is the article's own. One pronoun runs through the Arabic from beginning to end: their hearts, their ears, their backs. What was covered, what was weighed down and what turned away all belong to the same people. None of the commentaries read here attaches a saying of the Prophet ﷺ to 17:46, and none gives an occasion for its revelation. So the verse has to be read from its own words and from the verses around it.",
+            "bn": "আয়াতের শব্দও সেদিকেই ইশারা করে, তবে এই পর্যবেক্ষণ এ লেখার নিজের। আরবিতে শুরু থেকে শেষ পর্যন্ত একটাই সর্বনাম চলে: তাদের অন্তর, তাদের কান, তাদের পিঠ। যা ঢাকা পড়ল, যা ভারী হলো আর যা ফিরে গেল, সবই একই মানুষদের। এখানে পড়া কোনো তাফসীর ১৭:৪৬ আয়াতের সঙ্গে নবী ﷺ-এর কোনো বাণী জোড়েনি। আয়াতটি কোন ঘটনায় নাযিল হয়েছে, সে কথাও কেউ বলেনি। তাই আয়াতটি বুঝতে হয় তার নিজের শব্দ আর আশপাশের আয়াত থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Gathering Breaks Up",
+          "bn": "ভেঙে গেল আসর"
+        },
+        "p": [
+          {
+            "en": "Wallaw 'ala adbarihim: they turn on their backs. Ibn Kathir explains it as turning round and going back. The last word, nufura, can be taken in two ways, and at-Tabari, Ibn Kathir and al-Qurtubi allow both. It may be the plural of nafir, a person fleeing, as qu'ud is the plural of qa'id, a person sitting; al-Baghawi gives only this. Or it may be a verbal noun, because \"they turned\" already means \"they fled\". The first shows us the people running, and the second the running itself.",
+            "bn": "ওয়াল্লাও আলা আদবারিহিম: তারা পিঠ ফিরিয়ে চলে যায়। ইবন কাসীর বলেন, মানে ঘুরে ফিরে যাওয়া। শেষ শব্দ নুফূরা দুই ভাবে ধরা যায়, আর তাবারী, ইবন কাসীর ও কুরতুবী দুটোকেই জায়গা দেন। এটি নাফিরের বহুবচন হতে পারে, মানে যারা পালাচ্ছে, যেমন কাইদ (যে বসে আছে) থেকে কুঊদ। বাগাভী শুধু এটাই বলেন। আবার এটি ক্রিয়ামূলও হতে পারে, কারণ \"মুখ ফেরাল\" বলতেই বোঝায় \"পালাল\"। প্রথমটায় চোখে পড়ে পলায়নরত মানুষ, দ্বিতীয়টায় পালানোটাই।"
+          },
+          {
+            "en": "At-Tabari paints the moment: they scattered and went away from you. In 17:41 the same word named an aversion that grew each time they were reminded, and the reflection there follows that growth. The next verse here adds a surprise, for it speaks of these people listening to him. Those who fled the sentence still bent an ear to the reciter, and the reflection on 17:47 tells why.",
+            "bn": "মুহূর্তটা তাবারী এঁকে দেন: তারা ছত্রভঙ্গ হয়ে আপনার কাছ থেকে চলে গেল। ১৭:৪১ আয়াতে একই শব্দ ছিল এমন বিমুখতার নাম, যা প্রতিবার উপদেশ পেয়ে বাড়ত। কীভাবে বাড়ত, তা আছে সেখানকার আলোচনায়। এখানে পরের আয়াতে আবার অবাক হওয়ার মতো কথা: সেখানে এরাই তাঁর কথা কান পেতে শুনছে। বাক্যটা থেকে যারা পালাল, তিলাওয়াতকারীর দিকে তারাই আবার কান পাতল। কেন, তা আছে ১৭:৪৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pride, Dislike and Old Loves",
+          "bn": "অহংকার, বিরাগ আর পুরোনো টান"
+        },
+        "p": [
+          {
+            "en": "Why did one sentence empty the place? At-Tabari says pride: they held themselves above what he said and found it too much that Allah should be declared One. Al-Muyassar agrees and adds the words \"in His worship\". Ibn Zayd, in at-Tabari, says it was hatred of what he was saying, so that they would not have to hear it, just as the people of Nuh (AS) put their fingers in their ears. That older scene has its own place, in the reflection on 71:7.",
+            "bn": "একটা বাক্যে জায়গাটা ফাঁকা হয়ে গেল কেন? তাবারী বলেন, অহংকারে। তাঁর কথাকে তারা নিজেদের চেয়ে ছোট মনে করত, আর আল্লাহকে এক বলা হবে, এটা তাদের কাছে বড় বেশি ঠেকত। মুয়াসসারও তা-ই বলেন, সঙ্গে যোগ করেন \"তাঁর ইবাদতে\" কথাটুকু। তাবারীর বর্ণনায় ইবন যায়দ বলেন, কারণ ছিল তাঁর কথার প্রতি ঘৃণা। শুনতে যাতে না হয় সেজন্যই তারা সরে যেত, যেমন নূহ (আঃ)-এর জাতি কানে আঙুল দিত। সেই পুরোনো দৃশ্যের কথা আছে ৭১:৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "As-Sa'di names two forces at once: how strongly they hated it, and how much they loved the falsehood they were living in. Dislike of a true word is often the shadow of an attachment to something the word would take away. A person may have no argument against what he hears and still get up, because staying would mean putting something down. That last step is this article's reflection on his words and not his own statement.",
+            "bn": "সা'দী একসঙ্গে দুটি টানের কথা বলেন: এর প্রতি তাদের তীব্র ঘৃণা, আর যে বাতিলের মধ্যে তারা ছিল তার প্রতি ভালোবাসা। সত্য কথা অপছন্দ হওয়ার পেছনে অনেক সময় থাকে এমন কিছুর মায়া, যা ওই কথা কেড়ে নেবে। যা শুনছে তার বিরুদ্ধে মানুষের হয়তো কোনো যুক্তিই নেই। তবু সে উঠে পড়ে, কারণ বসে থাকলে কিছু একটা ছাড়তে হবে। শেষের এই ভাবনাটুকু সা'দীর কথা নয়, তাঁর কথা থেকে এ লেখার উপলব্ধি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qatada on a Small Beginning",
+          "bn": "ছোট শুরু নিয়ে কাতাদার কথা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari and Ibn Kathir both carry a comment from Qatada on this verse. When the Muslims said la ilaha illa llah, he says, the idolaters objected to it and it weighed heavily on them. Iblis and his troops set themselves against it, but Allah would accept nothing except to carry it through and make it prevail over whoever opposed it. Whoever argues by this word, he adds, wins the argument. He says something close to this on 42:13 too. These are Qatada's own words and not a hadith.",
+            "bn": "এ আয়াতে কাতাদার একটি কথা তাবারী ও ইবন কাসীর দুজনেই এনেছেন। তিনি বলেন, মুসলিমরা যখন লা ইলাহা ইল্লাল্লাহ বলল, মুশরিকরা তাতে আপত্তি তুলল, কথাটা তাদের কাছে বড় ভারী ঠেকল। ইবলিস আর তার দলবল এর বিরুদ্ধে দাঁড়িয়ে গেল। কিন্তু আল্লাহ এ কালিমাকে এগিয়ে নেবেন আর বিরোধীদের উপর জয়ী করবেন, এর বাইরে কিছুই তিনি মানলেন না। তিনি আরও বলেন, এ কালিমা দিয়ে যে যুক্তি দেয়, সে-ই জেতে। ৪২:১৩ আয়াতেও তাঁর কাছাকাছি কথা আছে। এগুলো কাতাদার নিজের কথা, হাদিস নয়।"
+          },
+          {
+            "en": "Then he turns to geography. Only the Muslims of this peninsula know this word, he says, a land a rider crosses in a few nights, while he could travel for an age among throngs of people who neither know it nor acknowledge it. The ground it held was small, and he set that beside the promise he saw in it. A reader saying the same sentence today, in a land Qatada never named, can judge how that turned out.",
+            "bn": "তারপর তিনি ভূগোলের দিকে তাকান। তাঁর কথায়, এ কালিমা চেনে কেবল এই উপদ্বীপের মুসলিমরা, যে ভূখণ্ড একজন আরোহী কয়েক রাতেই পার হয়ে যায়। অথচ সে যুগের পর যুগ পথ চলতে পারে এমন সব মানুষের মাঝে, যারা একে চেনেও না, মানেও না। জমিনে এর জায়গা ছিল অল্প, আর তিনি সেটাকে রাখলেন এর মধ্যে দেখা প্রতিশ্রুতির পাশে। কাতাদা যে দেশের নামও নেননি, সেখানে বসে আজ যিনি এই বাক্য পড়ছেন, পরে কী হলো তা তিনি নিজেই বিচার করতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Staying When It Grows Heavy",
+          "bn": "ভারী লাগলেও বসে থাকা"
+        },
+        "p": [
+          {
+            "en": "One thing must be said plainly. This verse describes people who turned from the recitation of the Prophet ﷺ in his own time, as the text describes them. It licenses nothing against any living person or community, and no one alive today may be called veiled or sealed on the strength of it. The coverings it speaks of lie over hearts, and Allah alone sees those. The one heart a reader is placed to examine is his own.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। যারা নবী ﷺ-এর সময়ে তাঁর তিলাওয়াত থেকে মুখ ফিরিয়েছিল, আয়াতটি তাদের কথা বলছে, ঠিক যেভাবে আয়াতে আছে সেভাবে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। এর জোরে আজ কাউকে বলা যাবে না যে তার দিলে পর্দা বা মোহর পড়ে গেছে। যে আবরণের কথা এখানে, তা থাকে অন্তরের উপর, আর অন্তর দেখেন একমাত্র আল্লাহ। পাঠক যে অন্তরটা যাচাই করতে পারেন, সেটা তাঁর নিজের।"
+          },
+          {
+            "en": "So ask which mention of Allah alone feels heavy. It may be that He alone provides, or that He alone deserves to be feared, or that praise belongs to Him when we wanted some of it. Few of us walk out at such a line, but attention can leave while the body stays. Al-Qurtubi's measure helps here: hearing counts when it benefits us and we yield to it. The next time a verse presses on a sore place, stay with it, read it again, and yield in one small thing.",
+            "bn": "তাই নিজেকে জিজ্ঞেস করুন, একমাত্র আল্লাহর কোন উল্লেখটা ভারী লাগে। রিজিক দেন একমাত্র তিনি, হয়তো এটা। হয়তো এটা যে ভয় পাওয়ার যোগ্য একমাত্র তিনি। অথবা এটা যে প্রশংসা তাঁরই, অথচ আমরা তার কিছুটা নিজের জন্য চেয়েছিলাম। এমন কথায় আমরা কমই উঠে চলে যাই, তবে শরীর বসে থাকলেও মন চলে যেতে পারে। এখানে কুরতুবীর মাপকাঠি কাজে আসে: শোনা তখনই শোনা, যখন তা উপকার দেয় আর আমরা তার সামনে নত হই। এরপর কোনো আয়াত দুর্বল জায়গায় চাপ দিলে থেকে যান, আবার পড়ুন, আর ছোট একটা বিষয়ে হলেও নত হন।"
+          }
+        ]
+      }
+    ]
+  },
   "17:47": {
     "sections": [
       {
