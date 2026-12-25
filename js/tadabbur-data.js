@@ -67585,6 +67585,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You do not need one more sign before you answer Allah. Look, with thought, at what He has already placed above you and around you, and let it move you.",
     "lessonBn": "আল্লাহর ডাকে সাড়া দিতে আরেকটা নিদর্শনের দরকার নেই। আপনার মাথার উপরে আর চারপাশে তিনি যা রেখেছেন, ভেবে দেখুন, আর তা যেন আপনাকে নাড়া দেয়।"
+  },
+  "18:70": {
+    "reflectionEn": "Musa has promised patience, and al-Khidr does not answer, then come. He says: if you follow me. The choice is handed back, and its price is named before the first step. Do not ask me about anything, he says, until I speak of it to you myself. It sounds like a shut door, yet there is an until in it. The explanation will come, and he will begin it. Those terms belonged to one road, where Allah had taught the one and sent the other. Nobody today may use them to hush an honest question or cover a wrong. The smaller test is mine. Do I hear a person out before I object? And when I ask someone to wait for an answer, do I come back with it?",
+    "reflectionBn": "মূসা (আঃ) ধৈর্যের কথা দিয়েছেন। খিযির কিন্তু জবাবে বলেন না, তাহলে চলুন। বলেন, আপনি যদি আমার অনুসরণ করেন। বেছে নেওয়ার ভার আবার মূসার হাতেই ফিরে আসে, আর প্রথম কদমের আগেই জানিয়ে দেওয়া হয় এ পথের দাম কত। আমি নিজে কথা না তোলা পর্যন্ত আমাকে কিছু জিজ্ঞেস করবেন না। শুনতে বন্ধ দরজার মতো লাগে, অথচ কথাটার ভেতরে একটা 'পর্যন্ত' আছে। ব্যাখ্যা আসবে, আর তিনিই তা শুরু করবেন। এ শর্ত ছিল একটিমাত্র পথের জন্য, যেখানে একজনকে আল্লাহ শিখিয়েছেন, অন্যজনকে আল্লাহ পাঠিয়েছেন। আজ কেউ এ কথা দিয়ে কারও সৎ প্রশ্ন থামাতে পারে না, কোনো অন্যায়ও ঢাকতে পারে না। তবু ছোট পরীক্ষাটা আমার জন্য রয়ে যায়। আপত্তি তোলার আগে আমি কি মানুষটার কথা শেষ পর্যন্ত শুনি? আর কাউকে জবাবের জন্য অপেক্ষা করতে বললে, সেই জবাব নিয়ে আমি কি ফিরে আসি?",
+    "pointsEn": [
+      "Is there someone I told, I will explain later, who is still waiting for that later to come?",
+      "When I take on a task or a companion, do I say my terms at the start, or let the other person discover them on the way?",
+      "Was my last question meant to understand, or was it a verdict with a question mark after it?",
+      "Do I leave people a real choice when I set conditions, or only the look of one?",
+      "Has anyone told me to stay silent about a wrong in the name of respect, and whom can I safely speak to about it?"
+    ],
+    "pointsBn": [
+      "কাকে বলেছিলাম, পরে বুঝিয়ে বলব, আর সে আজও সেই 'পরে'র অপেক্ষায় আছে?",
+      "কোনো কাজ বা সঙ্গী বেছে নেওয়ার সময় শর্তগুলো কি শুরুতেই বলি, নাকি পথে নেমে অন্যজনকে তা টের পেতে হয়?",
+      "আমার শেষ প্রশ্নটা কি বোঝার জন্য ছিল, নাকি রায় আগেই দিয়ে শেষে শুধু প্রশ্নচিহ্ন বসিয়েছিলাম?",
+      "শর্ত দেওয়ার সময় মানুষকে কি সত্যিই না বলার সুযোগ দিই, নাকি শুধু তেমন দেখাই?",
+      "সম্মানের দোহাই দিয়ে কেউ কি আমাকে কোনো অন্যায় নিয়ে চুপ থাকতে বলেছে? নিরাপদে কার কাছে আমি কথাটা বলতে পারি?"
+    ],
+    "lessonEn": "State your terms before the road begins, and when you ask someone to wait for an answer, be the one who brings it; never demand silence over a wrong.",
+    "lessonBn": "পথে নামার আগেই শর্তটা খুলে বলুন। কাউকে জবাবের জন্য অপেক্ষা করতে বললে সেই জবাব নিজেই পৌঁছে দিন। আর কোনো অন্যায় নিয়ে কারও কাছে নীরবতা দাবি করবেন না।"
   }
 };
 

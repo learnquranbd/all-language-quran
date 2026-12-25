@@ -6907,6 +6907,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:70": {
+    "sections": [
+      {
+        "h": {
+          "en": "Terms Before the First Step",
+          "bn": "প্রথম কদমের আগেই শর্ত"
+        },
+        "p": [
+          {
+            "en": "Qala fa-ini ttaba'tani fa-la tas'alni 'an shay'in hatta uhditha laka minhu dhikra: he said, then if you follow me, do not ask me about anything until I myself bring up some mention of it to you. In the Arabic it is twelve words. Al-Khidr has already warned Musa (AS) twice, in 18:67 and 18:68, and Musa has answered with a promise in 18:69. Here the warnings stop. The Muyassar opens its gloss with consent: al-Khidr agreed, and then he spoke the condition.",
+            "bn": "কালা ফাইনিত্তাবা'তানী ফালা তাসআলনী আন শাইইন হাত্তা উহদিসা লাকা মিনহু যিকরা: তিনি বললেন, তাহলে আপনি যদি আমার অনুসরণ করেন, আমাকে কোনো কিছু নিয়ে প্রশ্ন করবেন না, যতক্ষণ না আমি নিজেই আপনার কাছে সে কথা তুলি। আরবিতে বারোটি শব্দ। ১৮:৬৭ ও ১৮:৬৮ আয়াতে খিযির মূসা (আঃ)-কে দুবার সতর্ক করেছেন, আর ১৮:৬৯ আয়াতে মূসা জবাব দিয়েছেন ওয়াদা দিয়ে। সতর্কবাণী এখানে এসে থামে। মুয়াসসার ব্যাখ্যা শুরুই করে সম্মতির কথা দিয়ে: খিযির রাজি হলেন, তারপর শর্তটা বললেন।"
+          },
+          {
+            "en": "Al-Baghawi notices how the consent is phrased. He explains if you follow me as if you keep me company, and then remarks that al-Khidr did not say, follow me. He left the choice to Musa (AS), only he laid down a condition for him. The request had been Musa's own, may I follow you, in 18:66. The reply hands the same verb back to him with an if in front of it, so that the decision to walk is still his to make.",
+            "bn": "রাজি হওয়ার কথাটা কীভাবে বলা হলো, বাগাভী তা লক্ষ করেন। আপনি যদি আমার অনুসরণ করেন, এর অর্থ তিনি বলেন, আপনি যদি আমার সঙ্গে থাকেন। তারপর মন্তব্য করেন, খিযির বলেননি, আমার অনুসরণ করুন। বেছে নেওয়ার ভার তিনি মূসা (আঃ)-এর হাতেই রেখেছেন, শুধু সঙ্গে একটা শর্ত দিয়েছেন। অনুরোধটা ছিল মূসার নিজের। ১৮:৬৬ আয়াতে তিনি বলেছিলেন, আমি কি আপনার অনুসরণ করতে পারি? জবাবে সেই একই ক্রিয়া ফিরে এল, সামনে শুধু একটা 'যদি'। পথে নামবেন কি না, সে সিদ্ধান্ত তখনো তাঁর।"
+          },
+          {
+            "en": "At-Tabari has him say it with one added word: if you follow me now. The condition is spoken at the threshold, before there is a ship or a shore behind them. Whatever comes later, Musa (AS) will not meet a rule that nobody told him about. The verse records no spoken reply from him. The next words are fa-ntalaqa, so the two of them set out (18:71).",
+            "bn": "তাবারীর ভাষ্যে খিযিরের কথায় বাড়তি একটা শব্দ আছে: আপনি যদি এখন আমার অনুসরণ করেন। শর্তটা বলা হচ্ছে যাত্রার মুখে দাঁড়িয়ে। তখনো কোনো নৌকায় ওঠা হয়নি, কোনো তীরও পেছনে পড়েনি। পরে যা-ই ঘটুক, মূসা (আঃ)-কে এমন কোনো নিয়মের সামনে পড়তে হবে না, যা তাঁকে আগে জানানো হয়নি। মুখে তিনি কী জবাব দিলেন, আয়াত তা বলেনি। এর পরের কথাই ফানতালাকা, তারপর দুজন চলতে লাগলেন (১৮:৭১)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Ban With an Until",
+          "bn": "নিষেধের ভেতরে এক 'পর্যন্ত'"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di hears both a prohibition and a pledge in this sentence. Fa-nahahu 'an su'alihi, so he forbade him to ask him; wa wa'adahu an yuqifahu 'ala haqiqati l-amr, and he promised to bring him to the truth of the matter. The two stand side by side. Take the promise away, and what remains is a bare order to keep quiet. With it, the sentence tells Musa (AS) that there is an explanation, that it will reach him, and who will bring it.",
+            "bn": "সা'দী এ বাক্যে নিষেধও শোনেন, ওয়াদাও শোনেন। ফানাহাহু আন সুআলিহি: তিনি তাঁকে প্রশ্ন করতে নিষেধ করলেন। ওয়া ওয়াআদাহু আন ইউকিফাহু আলা হাকীকাতিল আমর: আর ওয়াদা করলেন, বিষয়টার আসল সত্য তাঁকে জানাবেন। দুটি কথা পাশাপাশি দাঁড়িয়ে আছে। ওয়াদাটা সরিয়ে নিলে পড়ে থাকে শুধু চুপ থাকার হুকুম। ওয়াদাসহ বাক্যটা মূসা (আঃ)-কে জানিয়ে দেয়, ব্যাখ্যা একটা আছে, তা তাঁর কাছে পৌঁছাবে, আর কে পৌঁছে দেবেন সেটাও।"
+          },
+          {
+            "en": "The two halves meet at hatta, until. As-Sa'di fills in what sort of until it is: until I am the one who tells you how the matter stands, at the time when you ought to be told of it. So the waiting has an end, and on his reading that end comes at a fitting time. There is a right hour for the telling, and al-Khidr takes the telling on himself. Musa (AS) is asked to let the answer arrive at that hour, and nowhere is he asked to give up on an answer.",
+            "bn": "দুই অংশ এসে মেলে হাত্তা শব্দে, যার অর্থ পর্যন্ত। এই 'পর্যন্ত' কেমন, সা'দী তা খুলে বলেন: যতক্ষণ না আমি নিজেই আপনাকে বিষয়টার অবস্থা জানাই, যে সময়ে তা আপনাকে জানানো উচিত। তাহলে অপেক্ষার শেষ আছে। তাঁর ব্যাখ্যায় সেই শেষটা আসবে উপযুক্ত সময়ে। বলার একটা ঠিক সময় আছে, আর বলার ভার খিযির নিজেই নিচ্ছেন। মূসা (আঃ)-কে বলা হচ্ছে জবাবটাকে তার সময়ে আসতে দিতে। জবাবের আশা ছেড়ে দিতে তাঁকে কোথাও বলা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Will Speak of It First",
+          "bn": "কথাটা আগে তুলবেন কে"
+        },
+        "p": [
+          {
+            "en": "Until I bring up some mention of it to you: the commentaries read here are close to agreement about these words. Al-Khidr himself will begin. Ibn Kathir has him say, until I begin it with you before you ask me. Al-Baghawi: until I begin by mentioning it to you and make its matter clear. Al-Qurtubi: until it is I who explain it to you. The Muyassar: until I make clear to you what was hidden from you, without your asking.",
+            "bn": "যতক্ষণ না আমি নিজেই আপনার কাছে সে কথা তুলি: এ কথার ব্যাখ্যায় এখানে দেখা তাফসীরগুলো প্রায় একমত। শুরুটা করবেন খিযির নিজে। ইবন কাসীরের ভাষ্যে: আপনি জিজ্ঞেস করার আগে আমিই আপনার কাছে তা শুরু করব। বাগাভীর ভাষ্যে: আমিই প্রথমে আপনার কাছে তা উল্লেখ করব, তারপর বিষয়টা পরিষ্কার করে দেব। কুরতুবীর ভাষ্যে: আমিই হব সেই ব্যক্তি, যে আপনাকে তা ব্যাখ্যা করে দেবে। মুয়াসসারের ভাষ্যে: আপনার কাছে যা গোপন ছিল, আপনার কোনো প্রশ্ন ছাড়াই আমি তা পরিষ্কার করে দেব।"
+          },
+          {
+            "en": "At-Tabari ties the telling to the deeds. He has al-Khidr promise to speak to Musa (AS) of the acts he will see and find objectionable, to make their matter plain, and to open the report of them himself. Ibn 'Abbas (RA), through at-Tabari's chain, puts it in one line: about anything I do, until I make its matter plain to you. On that reading the anything of the verse has a boundary. It means what al-Khidr will do on this road, before Musa's eyes.",
+            "bn": "তাবারী এই বলাটাকে জুড়ে দেন কাজগুলোর সঙ্গে। তাঁর ভাষ্যে খিযির কথা দিচ্ছেন, মূসা (আঃ) যেসব কাজ দেখবেন আর যেগুলো তাঁর কাছে আপত্তিকর লাগবে, সেগুলোর কথা তিনি নিজেই তুলবেন, আসল ব্যাপার খুলে বলবেন, আর খবরটা দেওয়া শুরু করবেন নিজে থেকে। তাবারীর সনদে ইবন আব্বাস (রাঃ) কথাটা বলেন এক বাক্যে: আমি যা করি এমন কোনো কিছু নিয়ে, যতক্ষণ না আমি আপনাকে তার ব্যাপারটা পরিষ্কার করে দিই। এ ব্যাখ্যায় আয়াতের 'কোনো কিছু' কথাটার একটা সীমানা আছে। এর মানে এই পথে মূসার চোখের সামনে খিযির যা করবেন।"
+          },
+          {
+            "en": "The Qur'an has this wording in other places too. No commentary read here brings them in, so the comparison is this article's own. In 20:113 the Qur'an says that it was sent down in Arabic with its warnings set out in many ways, so that people may be mindful, aw yuhdithu lahum dhikra, or that it may bring about remembrance in them: the same verb with the same noun. Later in this surah people ask the Prophet ﷺ about Dhul-Qarnayn, and he is told to say, I will recite to you minhu dhikra, a mention of him (18:83). There the question comes first.",
+            "bn": "একই ধরনের কথা কুরআনে অন্য জায়গাতেও আছে। এখানে দেখা কোনো তাফসীর সেগুলোর কথা তোলেনি, তাই এই তুলনা এ লেখার নিজের। ২০:১১৩ আয়াতে কুরআন নিজের কথা বলে: তা আরবি ভাষায় নাযিল হয়েছে, তাতে সতর্কবাণী এসেছে নানাভাবে, যাতে মানুষ তাকওয়া অবলম্বন করে, আও ইউহদিসু লাহুম যিকরা, অথবা তা তাদের মনে উপদেশ জাগিয়ে তোলে। সেই একই ক্রিয়া, একই বিশেষ্য। এই সূরাতেই আরও পরে মানুষ নবী ﷺ-কে যুলকারনাইন সম্পর্কে জিজ্ঞেস করে। তাঁকে বলতে বলা হয়, আমি তোমাদের কাছে মিনহু যিকরা, তাঁর কিছু কথা, তিলাওয়াত করব (১৮:৮৩)। সেখানে প্রশ্নটাই আসে আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Question Is Held Back",
+          "bn": "কোন প্রশ্নটা থামানো হলো"
+        },
+        "p": [
+          {
+            "en": "What kind of asking is ruled out? At-Tabari has al-Khidr say: about anything I do that you find objectionable. The Muyassar likewise has, a thing you find objectionable. Al-Baghawi says the same and adds, and do not object to it. As-Sa'di pairs the words: do not open with a question and a disapproval. In all four the question stands beside a protest. What is held back is the question with an objection inside it, asked over a deed whose reason has not yet been told.",
+            "bn": "কোন ধরনের প্রশ্ন নিষেধ করা হলো? তাবারীর ভাষ্যে খিযির বলেন: আমার এমন কোনো কাজ নিয়ে, যা আপনার কাছে আপত্তিকর লাগে। মুয়াসসারেও একই কথা: এমন কিছু, যা আপনার কাছে আপত্তিকর। বাগাভীও তা-ই বলেন, সঙ্গে জুড়ে দেন, আর তাতে আপত্তি তুলবেন না। সা'দী শব্দ দুটো পাশাপাশি রাখেন: প্রশ্ন আর অস্বীকৃতি দিয়ে আপনি আগে শুরু করবেন না। চারজনের কাছেই প্রশ্নটা দাঁড়িয়ে আছে প্রতিবাদের পাশে। থামানো হচ্ছে সেই প্রশ্ন, যার ভেতরে আপত্তি আছে, আর যা করা হচ্ছে এমন কাজ নিয়ে যার কারণ এখনো বলা হয়নি।"
+          },
+          {
+            "en": "At-Tabari also gives the ground for it: for I have already let you know that I act upon the unseen, which you do not encompass in knowledge. The condition leans back on 18:68. Al-Baghawi notes that the word itself is recited in two ways. Abu Ja'far, Nafi' and Ibn 'Amir read it with an open lam and a doubled nun, fa-la tas'alanni, and the others with a silent lam and a light nun, fa-la tas'alni. He draws no difference in meaning between them.",
+            "bn": "তাবারী এর কারণও জানান: আমি তো আপনাকে আগেই জানিয়েছি, আমি কাজ করি গায়েবের ভিত্তিতে, যা আপনার জ্ঞানের আয়ত্তে নেই। শর্তটা তাহলে দাঁড়িয়ে আছে ১৮:৬৮ আয়াতের উপর। বাগাভী আরও জানান, শব্দটা দুইভাবে তিলাওয়াত করা হয়। আবু জাফর, নাফে ও ইবন আমির পড়েন লামে যবর আর নূনে তাশদীদ দিয়ে, ফালা তাসআলান্নী। অন্যরা পড়েন লামে সাকিন আর তাশদীদ ছাড়া নূন দিয়ে, ফালা তাসআলনী। দুই পাঠের অর্থে তিনি কোনো পার্থক্য টানেন না।"
+          },
+          {
+            "en": "None of this is a ban on a learner's questions. Musa's (AS) own opening words in 18:66 were a question, and the abridged Ibn Kathir, which treats 18:66 to 18:70 together, calls it a question in gentle terms, the way a seeker of knowledge should address a scholar. Elsewhere the Qur'an orders those who do not know to ask those who do, and the reflection on 16:43 is about that order. What 18:70 holds back is one sort of question, on one road, until a stated point.",
+            "bn": "এর কোনোটাই শিক্ষার্থীর প্রশ্নের উপর নিষেধ নয়। ১৮:৬৬ আয়াতে মূসা (আঃ)-এর নিজের প্রথম কথাটাই ছিল প্রশ্ন। ইবন কাসীরের সংক্ষিপ্ত সংস্করণ ১৮:৬৬ থেকে ১৮:৭০ আয়াত একসঙ্গে আলোচনা করে। সেখানে বলা হয়েছে, প্রশ্নটা করা হয়েছে নরম ভাষায়, আর জ্ঞানের সন্ধানী একজন আলিমের সঙ্গে এভাবেই কথা বলবে। যারা জানে না, তাদের কুরআন অন্যত্র হুকুম দিয়েছে যারা জানে তাদের কাছে জিজ্ঞেস করতে। ১৬:৪৩ আয়াতের আলোচনা সেই হুকুম নিয়েই। ১৮:৭০ থামায় এক ধরনের প্রশ্ন, এক বিশেষ পথে, আর তা-ও বেঁধে দেওয়া এক সময় পর্যন্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Advice for Staying Together",
+          "bn": "একসঙ্গে থাকার পরামর্শ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi hears courtesy in the condition. This, he says, is from al-Khidr ta'dib wa irshad, a teaching of manners and a guidance, lima yaqtadi dawama s-suhba, to what makes companionship last. On his reading the condition does not stand as a wall between the two men. It is advice on how to remain together, and it comes from the one who had already told his companion where the strain would fall. A rule given for the sake of the company sounds different from a rule given for the sake of the one who rules.",
+            "bn": "কুরতুবী এ শর্তে শোনেন আদবের সুর। তিনি বলেন, খিযিরের পক্ষ থেকে এটি তা'দীব ওয়া ইরশাদ, আদব শেখানো আর পথ দেখানো, লিমা ইয়াকতাদী দাওয়ামাস সুহবাহ, যে জিনিসে সঙ্গ টিকে থাকে তার দিকে। তাঁর ব্যাখ্যায় শর্তটা দুজনের মাঝখানে দেয়াল হয়ে দাঁড়ায় না। এটা একসঙ্গে থাকার উপায় নিয়ে পরামর্শ। আর পরামর্শটা দিচ্ছেন এমন একজন, যিনি সঙ্গীকে আগেই বলে রেখেছেন কোথায় এসে টান পড়বে। সঙ্গ বাঁচানোর জন্য দেওয়া নিয়ম আর নিজের কর্তৃত্বের জন্য দেওয়া নিয়ম শুনতে এক রকম লাগে না।"
+          },
+          {
+            "en": "How the road went belongs to the verses that follow, and the reflections on 18:71 and 18:76 take it up. One thing should be said here, because it guards the reading of this verse. When Musa (AS) did speak, it was not a restless temper speaking. Al-Qurtubi gives the reason at 18:68: prophets do not stay silent before what looks wrong. Musa (AS) had been sent with the law, and this condition touched the very place where that charge weighed most on him. That he set out under it at all shows how much he wished to learn.",
+            "bn": "পথে কী ঘটল, তা পরের আয়াতগুলোর কথা। ১৮:৭১ ও ১৮:৭৬ আয়াতের আলোচনায় তা এসেছে। এখানে একটা কথা বলে রাখা দরকার, যাতে এ আয়াত ভুলভাবে পড়া না হয়। মূসা (আঃ) পরে যখন মুখ খুলেছেন, তা অস্থির মেজাজের কারণে নয়। কারণটা কুরতুবী বলেছেন ১৮:৬৮ আয়াতে: যা অন্যায় বলে মনে হয়, তার সামনে নবীরা চুপ থাকেন না। মূসা (আঃ) শরীয়ত নিয়ে প্রেরিত। সেই দায়িত্ব যেখানে তাঁর উপর সবচেয়ে ভারী, শর্তটা ছুঁয়েছে ঠিক সেই জায়গা। তবু তিনি এ শর্ত নিয়ে পথে নেমেছেন। শেখার আগ্রহ তাঁর কত গভীর ছিল, এতেই তা বোঝা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Condition in the Reports",
+          "bn": "হাদীস ও বর্ণনায় এই শর্ত"
+        },
+        "p": [
+          {
+            "en": "In Sahih al-Bukhari's long narration of this meeting (4725), from Ubayy ibn Ka'b (RA), al-Khidr speaks the condition in the words of this verse, and the two then walk on along the shore. Its other parts are taken up where they belong: the opening at 18:60, Musa's (AS) promise at 18:69, the bird that dips its beak in the sea at 18:71. Beyond that telling of the whole story, the commentaries read here attach no sound hadith to this verse in particular, so none is offered.",
+            "bn": "সহীহ বুখারীতে এই সাক্ষাতের দীর্ঘ বর্ণনায় (৪৭২৫), যা উবাই ইবন কা'ব (রাঃ) থেকে এসেছে, খিযির শর্তটা বলেন এ আয়াতেরই শব্দে। তারপর দুজন সাগরের তীর ধরে হাঁটতে থাকেন। বর্ণনার অন্য অংশগুলো নিজ নিজ জায়গায় আলোচিত হয়েছে: শুরুটা ১৮:৬০ আয়াতে, মূসা (আঃ)-এর ওয়াদা ১৮:৬৯ আয়াতে, আর সাগরে ঠোঁট ডোবানো পাখির কথা ১৮:৭১ আয়াতে। পুরো কাহিনির এই বর্ণনার বাইরে এখানে দেখা তাফসীরগুলো বিশেষ করে এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। তাই এখানেও আনা হলো না।"
+          },
+          {
+            "en": "Ibn Kathir does place one long report here, taken from at-Tabari with his chain to Ibn 'Abbas (RA). In it Musa (AS) asks his Lord which of His servants is dearest to Him, which judges best and which knows most, and then come the search for al-Khidr, this condition and the journey by sea. It is told as Ibn 'Abbas's account, not as words of the Prophet ﷺ, and Ibn Kathir gives no grading of it here. The reflection on 18:65 mentions the same report. Its subject is named, and nothing is rested on it.",
+            "bn": "ইবন কাসীর অবশ্য এখানে একটা দীর্ঘ বর্ণনা রাখেন, যা তিনি নিয়েছেন তাবারীর সনদে ইবন আব্বাস (রাঃ) থেকে। তাতে মূসা (আঃ) তাঁর রবকে জিজ্ঞেস করেন, বান্দাদের মধ্যে কে তাঁর সবচেয়ে প্রিয়, কে সবচেয়ে ভালো বিচার করে, আর কে সবচেয়ে বেশি জানে। তারপর আসে খিযিরের খোঁজ, এই শর্ত আর সাগরপথের যাত্রা। এটি এসেছে ইবন আব্বাসের বর্ণনা হিসেবে, নবী ﷺ-এর কথা হিসেবে নয়। ইবন কাসীর এখানে এর কোনো মান জানাননি। ১৮:৬৫ আয়াতের আলোচনায়ও এ বর্ণনার উল্লেখ আছে। এখানে শুধু বিষয়টা জানানো হলো, এর উপর কিছু দাঁড় করানো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Began It Himself",
+          "bn": "শুরুটা তিনিই করলেন"
+        },
+        "p": [
+          {
+            "en": "An until can be checked against what came after. In 18:78 al-Khidr says, this is the parting between me and you, and in the same verse, sa'unabbi'uka, I will inform you of the meaning of what you could not bear with patience. In that verse no one asks him for it. He opens the subject himself, as he had said he would. The explanations follow one after another, and 18:82 closes them: that is the meaning of what you could not bear with patience.",
+            "bn": "'পর্যন্ত' বলে যে কথা দেওয়া হয়, পরে কী হলো তা দিয়ে সেটা মিলিয়ে দেখা যায়। ১৮:৭৮ আয়াতে খিযির বলেন, এখানেই আমার ও আপনার বিচ্ছেদ। একই আয়াতে বলেন, সাউনাব্বিউকা, যে বিষয়ে আপনি ধৈর্য রাখতে পারেননি, তার তাৎপর্য আমি আপনাকে জানিয়ে দেব। সে আয়াতে কেউ তাঁর কাছে ব্যাখ্যা চায়নি। যেমন বলেছিলেন, তেমনি নিজেই কথাটা তুললেন। তারপর একের পর এক ব্যাখ্যা আসে, আর ১৮:৮২ আয়াত তার ইতি টানে: এ-ই হলো সেই বিষয়ের তাৎপর্য, যাতে আপনি ধৈর্য রাখতে পারেননি।"
+          },
+          {
+            "en": "The order is worth a second look. The commentaries read here do not remark on it, so this is the article's own observation. By then the company is ending, and the condition ends with it, yet the promised half of the sentence still stands. Al-Khidr does not treat the parting as a reason to keep the explanation to himself. He gives it, and the reflection on 18:82 follows its last part. Anyone who has ever said, I will explain later, can take their own measure here. The later has to arrive, even when things between the two people have changed in the meantime.",
+            "bn": "ক্রমটা আরেকবার দেখার মতো। এখানে দেখা তাফসীরগুলো এ নিয়ে কিছু বলে না, তাই এটি এ লেখার নিজের পর্যবেক্ষণ। ততক্ষণে সঙ্গ শেষ হয়ে আসছে, তার সঙ্গে শর্তও। কিন্তু বাক্যের যে অংশে ওয়াদা ছিল, তা তখনো বহাল। বিচ্ছেদ হচ্ছে বলে খিযির ব্যাখ্যাটা নিজের কাছে রেখে দেন না। তিনি তা দিয়ে যান, আর তার শেষ অংশ নিয়ে আলোচনা আছে ১৮:৮২ আয়াতে। যে কোনোদিন কাউকে বলেছে, পরে বুঝিয়ে বলব, সে এখানে নিজেকে মেপে দেখতে পারে। সেই 'পরে' একদিন আসতেই হবে, এর মধ্যে দুজনের সম্পর্ক বদলে গেলেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No One Inherits This Condition",
+          "bn": "এ শর্তের উত্তরাধিকারী কেউ নেই"
+        },
+        "p": [
+          {
+            "en": "The verse can do harm if it is lifted out of its place. Ma'arif al-Qur'an, treating 18:67 to 18:70 together, calls the situation unique: prophets stood on both sides, and what al-Khidr did was exempted for him by revelation. The reflections on 18:68 and 18:69 set that out, and 18:82 has the other view, that he was not a prophet. Either way, this verse licenses no teacher, spiritual guide, parent or leader today to demand silence over a plain wrong. Nor does it ask a student or a child to stay quiet about harm done to them or to someone else. They should speak, and be heard.",
+            "bn": "নিজের জায়গা থেকে তুলে আনলে এ আয়াত দিয়ে ক্ষতিও করা যায়। মাআরিফুল কুরআন ১৮:৬৭ থেকে ১৮:৭০ আয়াত একসঙ্গে আলোচনা করে বলে, পরিস্থিতিটা ছিল অনন্য। দুই দিকেই ছিলেন নবী, আর খিযির যা করেছেন, তার ছাড় তিনি পেয়েছিলেন ওহীর মাধ্যমে। ১৮:৬৮ ও ১৮:৬৯ আয়াতের আলোচনায় তা বিস্তারিত এসেছে। খিযির নবী ছিলেন না, এই অন্য মতটি আছে ১৮:৮২ আয়াতের আলোচনায়। দুই মতের যেটিই ধরা হোক, আজকের কোনো উস্তাদ, পীর, অভিভাবক বা নেতাকে এ আয়াত স্পষ্ট অন্যায়ের সামনে নীরবতা দাবি করার অনুমতি দেয় না। কোনো ছাত্র বা শিশুকেও বলে না, নিজের বা অন্য কারও উপর হওয়া ক্ষতি নিয়ে চুপ থাকতে। তারা মুখ খুলবে, আর তাদের কথা শুনতে হবে।"
+          },
+          {
+            "en": "What can be carried over is smaller, and still useful. Whoever leads can state the terms before the journey, leave the other person free to refuse, and come back with the explanation that was promised. Whoever follows can ask in order to understand, and can learn to hear when their own question is really a protest. Sometimes the protest is right and must be made. Sometimes the answer was already on its way, and a little waiting would have let it come.",
+            "bn": "সঙ্গে নেওয়ার মতো যা আছে, তা এর চেয়ে ছোট, তবে কাজের। যিনি পথ দেখান, তিনি যাত্রার আগেই শর্ত বলে দিতে পারেন, অন্যজনকে না বলার সুযোগ দিতে পারেন, আর যে ব্যাখ্যার কথা দিয়েছেন তা নিয়ে ফিরে আসতে পারেন। যিনি পেছনে চলেন, তিনি প্রশ্ন করতে পারেন বোঝার জন্য। নিজের কোন প্রশ্নটা আসলে প্রতিবাদ, সেটাও চিনতে শিখতে পারেন। কখনো প্রতিবাদটাই ঠিক, তখন তা করতেই হবে। আবার কখনো জবাবটা পথেই ছিল, একটু অপেক্ষা করলেই এসে পৌঁছাত।"
+          }
+        ]
+      }
+    ]
+  },
   "18:71": {
     "sections": [
       {
