@@ -5195,6 +5195,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:58": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Hearts to Whole Towns",
+          "bn": "অন্তর থেকে গোটা জনপদে"
+        },
+        "p": [
+          {
+            "en": "Wa-in min qaryatin illa nahnu muhlikuha qabla yawmi l-qiyamati aw mu'adhdhibuha 'adhaban shadida: and there is no town but that We will destroy it before the Day of Resurrection, or punish it with a severe punishment. The verse is eighteen Arabic words long. The verse before it, 17:57, closed on the punishment of your Lord, ever a thing to be feared. Here the same word, 'adhab, comes back, and what stands before it now is not a servant's heart but a whole town.",
+            "bn": "ওয়া ইন মিন কারইয়াতিন ইল্লা নাহনু মুহলিকূহা কাবলা ইয়াওমিল কিয়ামাতি আও মুআযযিবূহা আযাবান শাদীদা: এমন কোনো জনপদ নেই যাকে আমি কিয়ামতের দিনের আগে ধ্বংস করব না, কিংবা কঠিন শাস্তি দেব না। পুরো আয়াতে আরবি শব্দ আঠারোটি। আগের আয়াত ১৭:৫৭ শেষ হয়েছিল আপনার রবের শাস্তির কথায়, যা সব সময়ই ভয় করার মতো। এখানে আযাব শব্দটি আবার এল। তবে এবার তার সামনে কোনো বান্দার অন্তর নয়, দাঁড়িয়ে আছে গোটা একটা জনপদ।"
+          },
+          {
+            "en": "The verses around it set the frame. In 17:54 the listeners are told that their Lord may have mercy on them or punish them as He wills, and that the Prophet ﷺ was not sent over them as a manager. None of the commentaries read here brings 17:54 in; that link is this reflection's own. In 17:59 the talk turns to why the signs people asked for were held back. Between these stands a sentence about towns, spoken by the One who says We. What it announces is His act and nobody else's.",
+            "bn": "চারপাশের আয়াতগুলো কথাটার সীমানা এঁকে দেয়। ১৭:৫৪ আয়াতে শ্রোতাদের বলা হয়েছে, তাদের রব চাইলে রহম করবেন, চাইলে শাস্তি দেবেন, আর নবী ﷺ-কে তাদের কাজের জিম্মাদার করে পাঠানো হয়নি। এখানে পড়া তাফসীরগুলোর কোনোটি ১৭:৫৪ আয়াতের কথা তোলে না; যোগসূত্রটি এ লেখার নিজের। ১৭:৫৯ আয়াতে কথা ঘুরে যায় অন্য দিকে: মানুষ যেসব নিদর্শন চেয়েছিল, তা কেন আটকে রাখা হলো। এর মাঝখানে জনপদ নিয়ে একটা বাক্য, আর সেখানে 'আমি' বলছেন আল্লাহ নিজে। যে কাজের ঘোষণা এখানে, তা তাঁরই কাজ, আর কারও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Town on Earth",
+          "bn": "পৃথিবীর প্রতিটি জনপদ"
+        },
+        "p": [
+          {
+            "en": "Which towns are meant? At-Tabari paraphrases the opening as no town among the towns, and one line of early comment takes that breadth just as it stands. He carries it from Mujahid: every town on earth will be struck by some of this. A second chain from Mujahid words it a little differently: this will strike it, or some of it. No town is set apart in either wording, and Mujahid does not say here what brings it on.",
+            "bn": "কোন জনপদের কথা বলা হচ্ছে? তাবারী শুরুটার অর্থ করেন এভাবে: জনপদগুলোর মধ্যে এমন কোনো জনপদ নেই। প্রথম যুগের একটি ব্যাখ্যা কথাটাকে এই পুরো বিস্তার নিয়েই গ্রহণ করে। তাবারী তা এনেছেন মুজাহিদ থেকে: পৃথিবীর প্রতিটি জনপদকেই এর কিছু না কিছু স্পর্শ করবে। মুজাহিদ থেকে দ্বিতীয় এক সনদে ভাষাটা সামান্য আলাদা: এটা তাকে স্পর্শ করবে, অথবা এর কিছু অংশ। কোনো বর্ণনাতেই কোনো জনপদকে আলাদা করা হয়নি। কেন তা আসবে, মুজাহিদ এখানে তা বলেন না।"
+          },
+          {
+            "en": "Qatada, also in at-Tabari, hears a ruling with no way around it: a decree from Allah, as you hear, from which there is no escape. Either He destroys the town by death, or He destroys it by a punishment that uproots it, when its people have abandoned His command and denied His messengers. So in his reading every town comes to an end, but not every end is a punishment. The uprooting comes with a condition: defiance after messengers have come.",
+            "bn": "কাতাদার কথাও তাবারীতে আছে। তিনি এতে শোনেন এমন এক ফয়সালা, যা এড়ানোর পথ নেই: তোমরা যেমন শুনছ, এ আল্লাহর ফয়সালা, এর থেকে রেহাই নেই। হয় তিনি জনপদটিকে শেষ করেন মৃত্যু দিয়ে, নয়তো সমূলে উপড়ে ফেলা শাস্তি দিয়ে, যখন সেখানকার লোকেরা তাঁর হুকুম ছেড়ে দেয় আর তাঁর রাসূলদের মিথ্যা বলে। তাঁর ব্যাখ্যায় প্রতিটি জনপদেরই শেষ আছে, তবে প্রতিটি শেষ শাস্তি নয়। উপড়ে ফেলার সঙ্গে একটা শর্ত জোড়া আছে: রাসূল আসার পরেও অবাধ্য থাকা।"
+          },
+          {
+            "en": "Muqatil draws a similar line, and it has come down in two shapes. In al-Qurtubi it sorts towns: the righteous one meets its end by death, the wicked one by punishment. In al-Baghawi, who gives it from Muqatil and others, it sorts people: for the believers the destroying means being caused to die, and for the disbelievers there are kinds of punishment. Here, then, a believer's end is simply death. A link of this reflection's own fits here: in 40:34 the Qur'an uses the verb halaka for the death of Yusuf (AS), with no blame in it.",
+            "bn": "মুকাতিলও কাছাকাছি একটা রেখা টানেন, আর তাঁর কথাটা দুই চেহারায় পৌঁছেছে। কুরতুবীর বর্ণনায় ভাগ হয় জনপদ: নেক জনপদের শেষ আসে মৃত্যুতে, মন্দ জনপদের শাস্তিতে। বাগাভী কথাটা আনেন মুকাতিল ও অন্যদের থেকে, আর সেখানে ভাগ হয় মানুষ: মুমিনদের বেলায় ধ্বংস মানে তাদের মৃত্যু দেওয়া, আর কাফিরদের বেলায় নানা রকম শাস্তি। তাহলে এ ব্যাখ্যায় মুমিনের শেষ নিছক মৃত্যু। এর সঙ্গে মেলে এ লেখার নিজের টানা একটি যোগসূত্র: ৪০:৩৪ আয়াতে কুরআন ইউসুফ (আঃ)-এর ইন্তেকালের জন্য হালাকা ক্রিয়াটি ব্যবহার করেছে, আর সেখানে নিন্দার কিছু নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Only Towns That Wronged",
+          "bn": "নাকি শুধু জালিম জনপদ"
+        },
+        "p": [
+          {
+            "en": "Others hear a limit inside the word town. Al-Qurtubi sets this view down under the words it was said: the meaning is 'and there is no wrongdoing town', with the rest of the verse as it stands. He says 28:59, which has its own reflection, strengthens it: Allah would not destroy the towns except while their people were wrongdoers. Then he spells out the warning: let the idolaters beware, for there is no disbelieving town but that punishment will come down on it.",
+            "bn": "অন্যরা জনপদ শব্দটির ভেতরেই একটা সীমা শোনেন। কুরতুবী মতটি আনেন 'বলা হয়েছে' কথাটি দিয়ে: অর্থ হলো 'এমন কোনো জালিম জনপদ নেই', আর আয়াতের বাকি অংশ যেমন আছে তেমনই। তিনি বলেন, ২৮:৫৯ আয়াত এ মতকে জোর দেয়: অধিবাসীরা জালিম না হলে আল্লাহ জনপদ ধ্বংস করেন না। আয়াতটির আলাদা আলোচনা আছে। এরপর কুরতুবী সতর্কবার্তাটা খুলে বলেন: মুশরিকরা যেন সাবধান হয়, কারণ এমন কোনো কাফির জনপদ নেই যার উপর শাস্তি নামবে না।"
+          },
+          {
+            "en": "Al-Muyassar and as-Sa'di put the limit straight into their paraphrase. Al-Muyassar says Allah is warning the disbelievers: there is no disbelieving town that denies the messengers but that His punishment will come down on it, by destruction in this world before the Day of Resurrection or by a severe punishment for its people. As-Sa'di too speaks only of towns that deny the messengers. Ibn Kathir keeps the broad wording, no town at all, and then adds the cause: this comes only because of their sins and errors.",
+            "bn": "মুয়াসসার ও সা'দী সীমাটা সরাসরি নিজেদের ব্যাখ্যার ভেতরেই বসিয়ে দেন। মুয়াসসার বলে, আল্লাহ কাফিরদের হুঁশিয়ার করছেন: রাসূলদের মিথ্যা বলে এমন কোনো কাফির জনপদ নেই যার উপর তাঁর শাস্তি নামবে না, হয় কিয়ামতের আগে দুনিয়াতেই ধ্বংস হয়ে, নয়তো অধিবাসীদের কঠিন শাস্তিতে। সা'দীও বলেন শুধু সেই জনপদগুলোর কথা, যারা রাসূলদের মিথ্যা বলে। ইবন কাসীর ব্যাপক কথাটাই রাখেন, কোনো জনপদই বাদ নেই। তারপর কারণটা যোগ করেন: এটা আসে কেবল তাদের গুনাহ ও অপরাধের কারণে।"
+          },
+          {
+            "en": "None of the commentators read here argues the other reading down. In the first, every place is included, and the difference lies in how its end comes. In the second, the sentence was about wrongdoing towns from the start. This reflection leaves both standing. Something does repeat across them: wherever a cause for the punishment is named, by Qatada, al-Baghawi, al-Qurtubi or Ibn Kathir, it is what the people themselves did.",
+            "bn": "এখানে পড়া তাফসীরকারদের কেউ অন্য ব্যাখ্যাটিকে খণ্ডন করেন না। প্রথমটিতে সব জনপদই শামিল, তফাত শুধু শেষটা কীভাবে আসে তাতে। দ্বিতীয়টিতে কথাটা গোড়া থেকেই ছিল জালিম জনপদ নিয়ে। এ লেখা দুটিকেই নিজের জায়গায় রেখে দিচ্ছে। তবে একটা জিনিস বারবার ফিরে আসে। কাতাদা, বাগাভী, কুরতুবী বা ইবন কাসীর, শাস্তির কারণ যিনিই বলেছেন, তিনি বলেছেন মানুষের নিজেদের কাজের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brought to an End, or Punished",
+          "bn": "শেষ করা, নাকি শাস্তি দেওয়া"
+        },
+        "p": [
+          {
+            "en": "The verse sets two outcomes side by side with aw, or. At-Tabari explains the first as bringing the town's people to an end and wiping them out entirely, and the second as punishing them, by the affliction of being killed with the sword or by other kinds of punishment. Mujahid has the same split in fewer words: the first is wiping out, the second is killing and affliction. Ibn Kathir's account matches theirs, with the affliction left open: whatever He wills.",
+            "bn": "আয়াতটি আও, অর্থাৎ 'অথবা' দিয়ে দুটি পরিণতি পাশাপাশি রাখে। তাবারীর ব্যাখ্যায় প্রথমটি হলো জনপদের মানুষদের শেষ করে দেওয়া, একেবারে নিশ্চিহ্ন করা। দ্বিতীয়টি তাদের শাস্তি দেওয়া, তা তরবারিতে নিহত হওয়ার বিপদ দিয়ে হোক বা অন্য কোনো রকম শাস্তি দিয়ে। মুজাহিদ একই ভাগ করেন আরও অল্প কথায়: প্রথমটি নিশ্চিহ্ন করা, দ্বিতীয়টি হত্যা ও বিপদ। ইবন কাসীরের কথাও এর সঙ্গে মেলে, শুধু বিপদটা তিনি খোলা রাখেন: আল্লাহ যা চান।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi begin with the place instead. Al-Qurtubi's gloss on muhlikuha is mukharribuha, We lay it in ruins, and the gloss stops there. Al-Baghawi has the same word and then joins the people to it: and destroy its people. At-Tabari has the people in the phrase from his first line, and the reflection on 15:4 explains how town can stand for those who live in it.",
+            "bn": "কুরতুবী আর বাগাভী শুরু করেন জায়গাটা দিয়ে। মুহলিকূহা শব্দের অর্থ কুরতুবী করেন মুখাররিবূহা, আমি তাকে উজাড় করে দিই। শব্দার্থটা ওখানেই শেষ। বাগাভীও একই শব্দ আনেন, তারপর মানুষদেরও যোগ করেন: আর তার অধিবাসীদের ধ্বংস করি। তাবারী তো প্রথম লাইন থেকেই মানুষের কথা বলেছেন। জনপদ বলে কীভাবে তার বাসিন্দাদের বোঝানো যায়, সে আলোচনা আছে ১৫:৪ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reason Beside the Ruling",
+          "bn": "ফয়সালার পাশে তার কারণ"
+        },
+        "p": [
+          {
+            "en": "Having said that this comes only because of their sins and errors, Ibn Kathir brings two passages about earlier nations. The first is 11:101, where Allah says that He did not wrong them, but they wronged themselves. The second is 65:8 with 65:9, on a town that defied the command of its Lord and His messengers and then tasted the result of its own affair; the reflection on 65:8 stays with it. A listener could hear bare power in so sweeping a sentence. The verses set beside it speak of justice.",
+            "bn": "এটা আসে কেবল তাদের গুনাহ ও অপরাধের কারণে, এ কথা বলে ইবন কাসীর আগের জাতিগুলোকে নিয়ে দুটি জায়গা থেকে আয়াত আনেন। প্রথমটি ১১:১০১, যেখানে আল্লাহ বলেন, তিনি তাদের উপর জুলুম করেননি, তারাই নিজেদের উপর জুলুম করেছে। দ্বিতীয়টি ৬৫:৮ ও তার সঙ্গে ৬৫:৯। সেখানে এক জনপদ তার রব আর তাঁর রাসূলদের হুকুম অমান্য করেছিল, তারপর নিজের কাজের ফল ভোগ করেছিল। তাদের কথা আছে ৬৫:৮ আয়াতের লেখায়। এত ব্যাপক একটা বাক্যে কেউ হয়তো শুধু ক্ষমতার কথাই শুনবেন। পাশে রাখা আয়াতগুলো কিন্তু ইনসাফের কথা বলে।"
+          },
+          {
+            "en": "The surah had also set a condition before it reached this verse. In 17:15 Allah says that He would never punish until He had sent a messenger, and 17:16 tells what follows when a town's wealthy are commanded and defy. Each has its own reflection. Linking them to 17:58 is this reflection's own step, not a commentator's. Qatada's words fit that order: the uprooting comes when they have denied His messengers, and nobody can deny a messenger who never came.",
+            "bn": "এ আয়াতে পৌঁছানোর আগেই সূরাটি একটা শর্ত জানিয়ে রেখেছে। ১৭:১৫ আয়াতে আল্লাহ বলেন, রাসূল না পাঠিয়ে তিনি কখনো শাস্তি দেন না। আর কোনো জনপদের বিত্তবানরা হুকুম পেয়েও অবাধ্য হলে কী হয়, তা বলে ১৭:১৬ আয়াত। দুটিরই আলাদা আলোচনা আছে। ১৭:৫৮ আয়াতের সঙ্গে এ দুটির যোগসূত্র এ লেখার নিজের, কোনো তাফসীরকারের নয়। কাতাদার কথাও এই ক্রমের সঙ্গে মেলে: সমূলে ধ্বংস আসে রাসূলদের মিথ্যা বলার পর। আর যে রাসূল আসেনইনি, তাঁকে তো কেউ মিথ্যা বলতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Line Already Written",
+          "bn": "যে লাইন আগেই লেখা"
+        },
+        "p": [
+          {
+            "en": "Kana dhalika fi l-kitabi mastura: that has ever been inscribed in the Book. At-Tabari says this is the Book in which everything that will be is written, and that it is the Preserved Tablet. Al-Baghawi, al-Qurtubi, Ibn Kathir and al-Muyassar name the Tablet too. Ibn Zayd, in at-Tabari, says the Mother of the Book, and recites the opening of 8:68, on a writing from Allah that had gone before. As-Sa'di names no Tablet. He speaks of a writing Allah wrote and a decree He made firm, which has to come to pass.",
+            "bn": "কানা যালিকা ফিল কিতাবি মাসতূরা: এটা কিতাবে লেখা হয়ে আছে। তাবারী বলেন, এ সেই কিতাব যাতে যা কিছু ঘটবে সবই লেখা, আর তা হলো লাওহে মাহফুজ। বাগাভী, কুরতুবী, ইবন কাসীর ও মুয়াসসারও লাওহে মাহফুজের নাম নেন। তাবারীর আনা বর্ণনায় ইবন যায়দ বলেন উম্মুল কিতাব, আর ৮:৬৮ আয়াতের শুরুটা পড়েন, যেখানে আল্লাহর এমন এক লিখনের কথা আছে যা আগেই হয়ে গেছে। সা'দী লাওহের নাম নেন না। তিনি বলেন এমন এক লিখনের কথা, যা আল্লাহ লিখেছেন, এমন এক ফয়সালার কথা, যা তিনি পাকা করেছেন, আর যা ঘটবেই।"
+          },
+          {
+            "en": "Al-Qurtubi glosses mastur as written, and says satr is a line and writing. At-Tabari says written and made plain, and brings lines by the poet al-'Ajjaj about what the Lord of Majesty decreed in the first books He had written, where the verb is satar, from the same root. The word returns in the oath of 52:2, and the reflection there looks at it closely.",
+            "bn": "কুরতুবী মাসতূরের অর্থ করেন লিখিত, আর বলেন সাতর মানে রেখা ও লেখা। তাবারী বলেন, লিখিত ও স্পষ্ট করা। সঙ্গে তিনি কবি আজ্জাজের কয়েকটি চরণ আনেন, যার বিষয় মহিমাময় রব প্রথম কিতাবগুলোতে যা লিখে ফয়সালা করেছেন। সেখানে ক্রিয়াটি সাতার, একই ধাতু থেকে। শব্দটি আবার আসে ৫২:২ আয়াতের শপথে, আর সেখানকার লেখায় এ নিয়ে খুঁটিয়ে আলোচনা আছে।"
+          },
+          {
+            "en": "Al-Baghawi ends his note with a narration that 'Ubada ibn as-Samit (RA) heard from the Prophet ﷺ about the pen: that Allah created it first of all and told it to write the decree. He names no collection and gives no grading. Abu Dawud records a version (4700), also without a grading, and the reflection on 96:4 has its wording. It says nothing of towns. None of the commentaries read here attaches to this verse a hadith of the Prophet ﷺ about the towns themselves.",
+            "bn": "বাগাভী তাঁর আলোচনা শেষ করেন একটি বর্ণনা দিয়ে, যা উবাদা ইবনুস সামিত (রাঃ) নবী ﷺ থেকে শুনেছেন। বিষয় কলম: আল্লাহ সবার আগে কলম সৃষ্টি করেছেন, আর তাকে তাকদীর লিখতে বলা হয়েছে। তিনি কোনো হাদীসগ্রন্থের নাম নেন না, মানও বলেন না। আবু দাউদও মান না বলে এর একটি ভাষ্য এনেছেন (৪৭০০), আর তার কথাগুলো আছে ৯৬:৪ আয়াতের লেখায়। জনপদের কথা তাতে নেই। জনপদগুলো নিয়ে নবী ﷺ-এর কোনো হাদীস এ আয়াতের সঙ্গে জুড়েছে, এখানে পড়া তাফসীরগুলোর একটিতেও এমন পাওয়া যায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A List Nobody Has Read",
+          "bn": "যে তালিকা কেউ পড়েনি"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes Allah's own decree over towns, and it licenses nothing against any living person or community. No disaster, no war and no ruined town of our day may be called a punishment on the strength of it. The writing is in a Book that none of us has read. The commentators read here name no town, give no date, and offer no way of learning either. Whoever says 'this verse is about those people over there' is claiming to have seen a page that nobody showed them.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জনপদ নিয়ে আল্লাহর নিজের ফয়সালার বর্ণনা দেয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। এর জোরে আজকের কোনো দুর্যোগ, কোনো যুদ্ধ বা কোনো বিধ্বস্ত জনপদকে শাস্তি বলা যাবে না। লেখাটা আছে এমন এক কিতাবে, যা আমাদের কেউ পড়েনি। এখানে পড়া তাফসীরকারেরা কোনো জনপদের নাম নেন না, কোনো তারিখ দেন না, জানার কোনো উপায়ও দেখান না। যে বলে 'এ আয়াত ওই লোকগুলোকে নিয়ে', সে এমন এক পাতা দেখার দাবি করছে, যা কেউ তাকে দেখায়নি।"
+          },
+          {
+            "en": "The act is not ours either. The verse says nahnu, We, and nobody is handed a share in it; a person who harms others and quotes this verse over it has taken a place that belongs to Allah. Nor can anything be guessed from outside. In Muqatil's reading the righteous town ends as well, so an ending seen from far away says nothing about the people who lived there. The reflection on 17:68 sets the same limit for disasters. What is owed to people who suffer is help, and du'a.",
+            "bn": "কাজটাও আমাদের নয়। আয়াত বলে নাহনু, আমি, আর এতে কাউকে কোনো ভাগ দেওয়া হয়নি। যে মানুষ অন্যের ক্ষতি করে আর তার উপর এ আয়াত পড়ে, সে এমন জায়গা দখল করেছে যা আল্লাহর। বাইরে থেকে কিছু আন্দাজ করারও উপায় নেই। মুকাতিলের ব্যাখ্যায় নেক জনপদেরও শেষ আছে। তাই দূর থেকে দেখা কোনো সমাপ্তি সেখানকার মানুষদের সম্পর্কে কিছুই জানায় না। দুর্যোগের বেলায় একই সীমা টেনে দেয় ১৭:৬৮ আয়াতের লেখা। কষ্টে থাকা মানুষের পাওনা হলো সাহায্য, আর দোয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Written, So Turn Back Now",
+          "bn": "লেখা আছে, তাই এখনই ফিরুন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws out of the decree something a reader may not expect: a call. He has just said that it must come to pass, and he does not go on to tell the deniers that nothing can be done. He tells them to hurry. Let them turn back to Allah and believe His messengers, before the word of punishment is completed against them and the sentence falls due. So the warning comes with hope in it: the way back is still open, even to those who denied. For him, what is written is a reason to move.",
+            "bn": "এই ফয়সালা থেকে সা'দী এমন কিছু বের করে আনেন, যা পাঠক হয়তো আশা করেন না: একটা ডাক। তিনি এইমাত্র বলেছেন, এ ফয়সালা ঘটবেই। কিন্তু এরপর অস্বীকারকারীদের বলেন না যে আর কিছু করার নেই। তিনি তাদের তাড়া দেন। শাস্তির কথা তাদের উপর পূর্ণ হওয়ার আগে, রায় সাব্যস্ত হওয়ার আগে তারা যেন আল্লাহর দিকে ফিরে আসে আর তাঁর রাসূলদের সত্য বলে মেনে নেয়। তাই হুঁশিয়ারির ভেতরেই আশা আছে: ফেরার পথ এখনো খোলা, যারা অস্বীকার করেছে তাদের জন্যও। তাঁর কাছে, লেখা আছে মানে এখনই নড়ে বসার কারণ আছে।"
+          },
+          {
+            "en": "That is worth carrying home by people who already believe. It is easy to say of a wrong in a house or a street that things were always going to be this way. The writing is real, but I have not read it; what I have been given to read is the call. So the useful question about my town is not when its end is written, but what I am adding to it now: a wage left unpaid, a cruelty everyone steps around, a true word I keep swallowing.",
+            "bn": "আগে থেকেই যারা ঈমান এনেছেন, কথাটা তাদেরও ঘরে নিয়ে যাওয়ার মতো। ঘরের বা পাড়ার কোনো অন্যায় নিয়ে সহজেই বলে ফেলা যায়, এ তো এমনই হওয়ার ছিল। লেখাটা সত্য, কিন্তু আমি তা পড়িনি। আমাকে যা পড়তে দেওয়া হয়েছে, তা ওই ডাক। তাই নিজের জনপদ নিয়ে কাজের প্রশ্ন এটা নয় যে তার শেষ কবে লেখা। প্রশ্ন হলো, আমি এখন তাতে কী যোগ করছি: কারও বাকি রাখা মজুরি, এমন কোনো নিষ্ঠুরতা যা সবাই পাশ কাটিয়ে যায়, এমন একটা সত্য কথা যা আমি বারবার গিলে ফেলি।"
+          }
+        ]
+      }
+    ]
+  },
   "17:59": {
     "sections": [
       {

@@ -66647,6 +66647,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep the return to Allah inside today's plans, because a heart that expects no return soon stops caring which wrongs it takes on.",
     "lessonBn": "আজকের দিনের হিসাবেই আল্লাহর কাছে ফিরে যাওয়ার কথাটা রাখুন। যে মন ফেরার কথা ভাবে না, কোন গুনাহ কাঁধে নিচ্ছে তা নিয়েও সে আর মাথা ঘামায় না।"
+  },
+  "17:58": {
+    "reflectionEn": "Every town has an end. This verse says so without naming one: before the Day of Resurrection each will be brought to its close or severely punished, and that has long been written. Some hear in it every place on earth, the good ones ending by ordinary death; others hear only towns that hold on to wrong. Either way, I am handed no list. I cannot read that Book, and I have no right to look at a suffering place and announce that its line has come. What I can read is my own street, my own house, my own habits. They will not stand for ever. The writing is finished, but nothing in it stops me from turning back today. So what am I waiting for?",
+    "reflectionBn": "প্রতিটি জনপদেরই একটা শেষ আছে। এ আয়াত কারও নাম না নিয়েই কথাটা বলে: কিয়ামতের দিনের আগে প্রতিটির সমাপ্তি আসবে, নয়তো আসবে কঠিন শাস্তি, আর তা বহু আগেই লেখা হয়ে আছে। কেউ এতে শোনেন পৃথিবীর সব জায়গার কথা, যেখানে ভালো জনপদ শেষ হয় সাধারণ মৃত্যুতে। কেউ শোনেন শুধু সেই জনপদের কথা, যা জুলুম আঁকড়ে থাকে। যেভাবেই শুনি, আমার হাতে কোনো তালিকা দেওয়া হয়নি। সেই কিতাব আমি পড়তে পারি না। কোনো দুঃখী জনপদের দিকে তাকিয়ে তার পালা এসেছে বলে ঘোষণা দেওয়ার হকও আমার নেই। আমি পড়তে পারি আমার নিজের গলি, নিজের ঘর, নিজের অভ্যাস। এগুলো চিরকাল থাকবে না। লেখা শেষ হয়ে গেছে, কিন্তু আজ ফিরে আসতে তা আমাকে বাধা দিচ্ছে না। তাহলে আমি কিসের অপেক্ষায় আছি?",
+    "pointsEn": [
+      "If I knew the last day of the place I live in, what would I put right first?",
+      "When I hear of a town in pain, do I start explaining it, or do I make du'a and look for a way to help?",
+      "Which wrong in my own home has become so ordinary that nobody mentions it now?",
+      "Do I use 'it was already written' as a reason to sit still, or as a reason to hurry back to Allah?",
+      "If my part in this town ended this week, what good would I be leaving in it?"
+    ],
+    "pointsBn": [
+      "আমার এলাকার শেষ দিনটা যদি জানা থাকত, সবার আগে আমি কোন জিনিসটা ঠিক করতাম?",
+      "কোনো জনপদের কষ্টের খবর শুনলে আমি কি তার ব্যাখ্যা দিতে বসি, নাকি দোয়া করি আর সাহায্যের পথ খুঁজি?",
+      "আমার নিজের ঘরে কোন অন্যায়টা এত স্বাভাবিক হয়ে গেছে যে এখন আর কেউ তার কথা তোলে না?",
+      "'সব তো আগেই লেখা' কথাটা কি আমি বসে থাকার অজুহাত বানাই, নাকি তাড়াতাড়ি আল্লাহর কাছে ফেরার কারণ বানাই?",
+      "এই জনপদে আমার পালা যদি এ সপ্তাহেই শেষ হয়, আমি এখানে কোন ভালোটুকু রেখে যাব?"
+    ],
+    "lessonEn": "Every town, yours included, has a written end: pass no verdict on places that suffer, and use the time you still have to turn back to Allah.",
+    "lessonBn": "প্রতিটি জনপদের শেষ লেখা আছে, আপনারটিরও। যে জনপদ কষ্টে আছে তার উপর রায় দেবেন না; হাতে যে সময়টুকু আছে, তাতে আল্লাহর দিকে ফিরে আসুন।"
   }
 };
 
