@@ -60293,6 +60293,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The help you give goes ahead of you: give loyalty and support only where you would be glad to find them waiting, and stay fair and kind to everyone.",
     "lessonBn": "যাকে সাহায্য করেন, সেই সাহায্য আপনার আগেই চলে যায়। তাই আনুগত্য আর সাহায্য দিন এমন জায়গায়, যা গিয়ে সামনে পেলে খুশি হবেন, আর সবার সঙ্গে ইনসাফ ও ভালো আচরণ বজায় রাখুন।"
+  },
+  "5:52": {
+    "reflectionEn": "Their reason sounded sensible: we are afraid that hard times may strike us. So they hurried to the side they expected to win and left something in store there, a favour to call in later. The rest they did not say, that they expected the believers to lose. Allah answers with a perhaps of His own: perhaps He will bring an opening, or a command from Him. Then they would be sorry over what they had kept hidden, and the shelter they had built would show everyone where they stood. The verse gives me no right to search another person's heart. It asks about mine. When I am afraid, what do I say aloud, and what do I leave out?",
+    "reflectionBn": "তাদের কারণটা শুনতে মন্দ ছিল না: আমাদের ভয় হয়, দুর্দিন এসে পড়বে। তাই যে পক্ষ জিতবে বলে মনে হচ্ছিল, তারা ছুটল সেদিকে। সেখানে জমা রাখল একটু অনুগ্রহ, দরকারে যেন ফেরত চাওয়া যায়। বাকি কথাটা মুখে আনেনি: তারা ধরেই নিয়েছিল, মু'মিনরা হারবে। আল্লাহ জবাব দিলেন নিজের এক 'হয়তো' দিয়ে: হয়তো তিনি বিজয় এনে দেবেন, কিংবা তাঁর পক্ষ থেকে কোনো ফয়সালা। তখন মনের লুকানো কথাটাই হবে তাদের অনুতাপের কারণ। আর যে আশ্রয় তারা গড়েছিল, সেটাই সবাইকে দেখিয়ে দেবে তারা কোথায় দাঁড়িয়ে ছিল। অন্যের অন্তর ঘেঁটে দেখার কোনো অধিকার এ আয়াত আমাকে দেয় না। প্রশ্নটা আমার অন্তর নিয়ে। ভয় পেলে আমি মুখে কী বলি, আর কোন কথাটা চেপে যাই?",
+    "pointsEn": [
+      "What reason have I been giving lately that is true, but is not the whole reason?",
+      "Where am I keeping a second option warm, and does the person relying on me know about it?",
+      "When things look bad, do I expect Allah's help, or do I quietly plan as though it will not come?",
+      "If what I am hiding about one decision became known tomorrow, would I be relieved or ashamed?",
+      "When someone near me is frightened, do I judge their heart, or do I stay with them?"
+    ],
+    "pointsBn": [
+      "ইদানীং আমি এমন কোন কারণ দেখাচ্ছি, যা মিথ্যা নয়, আবার পুরো কথাও নয়?",
+      "কোথায় আমি গোপনে আরেকটা পথ খোলা রাখছি? যে আমার উপর ভরসা করে আছে, সে কি তা জানে?",
+      "অবস্থা খারাপ দেখলে আমি কি আল্লাহর সাহায্যের আশা রাখি, নাকি চুপচাপ এমনভাবে হিসাব কষি যেন সাহায্য আসবেই না?",
+      "কোনো একটা সিদ্ধান্ত নিয়ে যা লুকিয়ে রেখেছি, কাল তা জানাজানি হলে আমি কি হাঁফ ছেড়ে বাঁচব, নাকি লজ্জায় পড়ব?",
+      "কাছের কেউ ভয় পেলে আমি কি তার অন্তরের বিচার করতে বসি, নাকি তার পাশে থাকি?"
+    ],
+    "lessonEn": "When you are afraid, be honest about what you are really counting on, stay true to those you stand with, and leave the outcome to Allah.",
+    "lessonBn": "ভয় পেলে আসলে কিসের উপর ভরসা করছেন, তা নিজের কাছে সৎভাবে স্বীকার করুন। যাদের পাশে আছেন তাদের প্রতি বিশ্বস্ত থাকুন, আর ফলাফল ছেড়ে দিন আল্লাহর উপর।"
   }
 };
 

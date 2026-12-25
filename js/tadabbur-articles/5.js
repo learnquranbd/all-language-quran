@@ -4343,6 +4343,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:52": {
+    "sections": [
+      {
+        "h": {
+          "en": "Fa-Tara: A Scene to Watch",
+          "bn": "ফাতারা: চোখের সামনে এক দৃশ্য"
+        },
+        "p": [
+          {
+            "en": "Fa-tara alladhina fi qulubihim marad: so you see those in whose hearts is a disease. At-Tabari names the one addressed: you see, O Muhammad ﷺ. The verse before it forbade taking allies against the believers; this one shows people doing it. As-Sa'di makes the link: having forbidden the believers that alliance, Allah tells them that among those who claim faith there is a group who enter into it.",
+            "bn": "ফাতারাল্লাযীনা ফী কুলূবিহিম মারাদ: তুমি দেখবে তাদের, যাদের অন্তরে রোগ। কাকে বলা হচ্ছে, তাবারী তা জানিয়ে দেন: হে মুহাম্মাদ ﷺ, তুমি দেখবে। আগের আয়াতে ছিল নিষেধ, মু'মিনদের বিপক্ষে কাউকে মিত্র বানানো যাবে না। এ আয়াত দেখায়, কিছু লোক ঠিক সেটাই করছে। সা'দী দুই আয়াতকে জোড়েন এভাবে: মু'মিনদের সেই মৈত্রী থেকে নিষেধ করার পর আল্লাহ জানালেন, ঈমানের দাবিদারদের মধ্যেই একটা দল তাতে জড়ায়।"
+          },
+          {
+            "en": "The article on 5:51 gave this verse in outline, as the motive behind the ban. Here its twenty-eight Arabic words are read for themselves. They move in five steps: a disease in the heart, a rush toward the other side, an excuse spoken aloud, an answer from Allah, and regret. The sentence begins with something that can be seen and closes on something they had hidden within themselves. In the middle stands a short saying of their own.",
+            "bn": "৫:৫১ আয়াতের লেখায় এ আয়াত এসেছিল সংক্ষেপে, নিষেধের পেছনের কারণ হিসেবে। এখানে এর আটাশটি আরবি শব্দ পড়া হবে আলাদা করে। কথা এগোয় পাঁচ ধাপে: অন্তরের রোগ, অন্য পক্ষের দিকে ছোটা, মুখে বলা অজুহাত, আল্লাহর জবাব, আর শেষে অনুতাপ। শুরুতে এমন কিছু, যা চোখে দেখা যায়। শেষে এমন কিছু, যা তারা মনের ভেতরে লুকিয়ে রেখেছিল। মাঝখানে তাদের নিজেদের ছোট্ট একটা কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Ailed Them, Who They Were",
+          "bn": "রোগটা কী, রোগী কারা"
+        },
+        "p": [
+          {
+            "en": "What is the disease? As-Suddi, in at-Tabari's report, answers in a word: doubt. At-Tabari himself speaks of doubt, and of a sick faith in Muhammad's ﷺ prophethood and in what he brought from his Lord. Al-Baghawi says hypocrisy; al-Qurtubi and the Muyassar, doubt and hypocrisy; Ibn Kathir, doubt, misgiving and hypocrisy. As-Sa'di adds weakness of faith. The Muyassar also makes the disease the cause: they hurried because of what was in their hearts. The article on 2:8 to 2:10 treats the disease itself.",
+            "bn": "রোগটা কী? তাবারীর বর্ণনায় সুদ্দীর জবাব এক শব্দে: সন্দেহ। তাবারী নিজে বলেন সন্দেহের কথা, আর মুহাম্মাদ ﷺ-এর নবুওয়াত ও রবের কাছ থেকে তিনি যা এনেছেন তার প্রতি রুগ্ন ঈমানের কথা। বাগাভী বলেন নিফাক। কুরতুবী ও মুয়াসসার বলেন সন্দেহ ও নিফাক। ইবন কাসীর বলেন সন্দেহ, সংশয় ও নিফাক। সা'দী এর সঙ্গে যোগ করেন ঈমানের দুর্বলতা। মুয়াসসার রোগটাকে কারণ হিসেবেও দেখায়: অন্তরে যা ছিল, তার জন্যই তারা ছুটেছিল। রোগটির নিজের আলোচনা আছে ২:৮ থেকে ২:১০ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Whom does the verse mean? At-Tabari says the interpreters differed. Some named 'Abdullah ibn Ubayy ibn Salul. At-Tabari carries this from 'Atiyyah ibn Sa'd and from 'Ubadah ibn al-Walid, who ties it to the man's own words, that he feared a turn would strike him. Al-Baghawi and al-Qurtubi name him together with his companions. Others named no individual: Mujahid says the hypocrites, and Qatadah says people among the hypocrites who were friendly to the Jews and gave them counsel, leaving the believers out.",
+            "bn": "আয়াতে কাদের কথা? তাবারী বলেন, ব্যাখ্যাকারদের এ নিয়ে মতভেদ আছে। কেউ কেউ নাম নিয়েছেন আবদুল্লাহ ইবন উবাই ইবন সালূলের। তাবারী এটি এনেছেন আতিয়্যা ইবন সা'দ আর উবাদা ইবনুল ওয়ালীদ থেকে। উবাদা ইবনুল ওয়ালীদ কথাটাকে জোড়েন লোকটির নিজের উক্তির সঙ্গে: সে ভয় পাচ্ছিল, কোনো পালাবদল তাকে ধরে ফেলবে। বাগাভী ও কুরতুবী তার সঙ্গে তার সঙ্গীদেরও ধরেন। অন্যরা কারও নাম নেননি। মুজাহিদ বলেন, মুনাফিকরা। কাতাদা বলেন, মুনাফিকদের কিছু লোক, যারা মু'মিনদের বাদ দিয়ে ইয়াহূদিদের সঙ্গে ভাব রাখত আর তাদেরই পরামর্শ দিত।"
+          },
+          {
+            "en": "At-Tabari's own judgement is careful. This, he says, is Allah's report about people among the hypocrites who allied themselves with the Jews and Christians and deceived the believers. The words may have been 'Abdullah ibn Ubayy's, and they may have been someone else's; what he does not doubt is that hypocrites said them. The Muyassar also stops at a group of the hypocrites, and Ibn Kathir's comment on this verse names no one.",
+            "bn": "তাবারীর নিজের রায়টা সতর্ক। তাঁর মতে, এ হলো মুনাফিকদের কিছু লোক সম্পর্কে আল্লাহর দেওয়া খবর, যারা ইয়াহূদি ও নাসারাদের সঙ্গে মৈত্রী করত আর মু'মিনদের ধোঁকা দিত। কথাটা আবদুল্লাহ ইবন উবাইয়ের হতে পারে, অন্য কারও হতে পারে। তবে কথাটা যে মুনাফিকদের, তাতে তাঁর সন্দেহ নেই। মুয়াসসারও থামে মুনাফিকদের একটা দলের কথা বলে। আর ইবন কাসীর এ আয়াতের ব্যাখ্যায় কারও নামই নেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How the Running Looked",
+          "bn": "ছুটে যাওয়াটা দেখতে কেমন"
+        },
+        "p": [
+          {
+            "en": "Yusari'una fihim: they hasten into them. At-Tabari explains that the racing is in allying with them and in musana'ah, accommodating people to keep their favour. Mujahid fills in the picture with three things: accommodating the Jews in this way, talking with them in private, and having their own children nursed by them. Al-Qurtubi and al-Baghawi gloss the phrase as alliance and help. Ibn Kathir says they rushed to give loyalty and affection, inwardly and outwardly.",
+            "bn": "ইউসারি'ঊনা ফীহিম: তারা ছুটে গিয়ে তাদের মধ্যে ভেড়ে। তাবারীর ব্যাখ্যায় এই ছোটা হলো তাদের সঙ্গে মৈত্রী করায় আর মুসানাআয়, মানে মন জুগিয়ে চলে কারও সুনজরে থাকায়। মুজাহিদ তিনটি জিনিস দিয়ে ছবিটা পূর্ণ করেন: ইয়াহূদিদের মন জুগিয়ে চলা, তাদের সঙ্গে গোপনে কথা বলা, আর নিজেদের সন্তানদের তাদের কাছে দুধ খাওয়াতে দেওয়া। কুরতুবী ও বাগাভী বলেন মৈত্রী আর সাহায্যের কথা। ইবন কাসীর বলেন, ভেতরে-বাইরে তারা আনুগত্য আর ভালোবাসা নিয়ে এগিয়ে যেত।"
+          },
+          {
+            "en": "The fault in this picture is the side being taken. At-Tabari's people deceive the believers while they ally with others. Qatadah's counsel the Jews and leave the believers out. And their own excuse shows the setting: a struggle they thought the believers might lose. Nobody here is blamed for being a good neighbour. Justice and kindness toward people of other faiths who live in peace with the Muslims stay open, by the plain words of 60:8, as the article on 5:51 sets out.",
+            "bn": "এ ছবিতে দোষটা হলো কার পক্ষ নেওয়া হচ্ছে, তা নিয়ে। তাবারীর বর্ণনার লোকেরা অন্যদের সঙ্গে মৈত্রী করে আর মু'মিনদের ধোঁকা দেয়। কাতাদার বর্ণনার লোকেরা ইয়াহূদিদের পরামর্শ দেয়, মু'মিনদের বাদ রাখে। আর পরিস্থিতিটা বোঝা যায় তাদের অজুহাত থেকেই: এমন এক সংঘাত, যেখানে তাদের মনে হচ্ছিল মু'মিনরা হেরে যেতে পারে। ভালো প্রতিবেশী হওয়ার জন্য এখানে কারও নিন্দা নেই। অন্য ধর্মের যেসব মানুষ মুসলমানদের সঙ্গে শান্তিতে থাকে, তাদের প্রতি ইনসাফ আর সদাচারের পথ খোলাই আছে। ৬০:৮ তা সোজা ভাষায় বলে, আর ৫:৫১ আয়াতের লেখায় সে আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Turn They Dreaded",
+          "bn": "কোন পালাবদলের ভয়"
+        },
+        "p": [
+          {
+            "en": "Nakhsha an tusibana da'irah: we fear that a turn may strike us. At-Tabari explains da'irah as dawlah, fortune changing hands, and quotes a line of rajaz verse about the turns of time coming round. Al-Qurtubi quotes the same line in the same sense. At-Tabari then puts their thought into plain words: fortune may turn, we shall need these people to help us, and that is why we ally with them.",
+            "bn": "নাখশা আন তুসীবানা দা'ইরা: আমাদের ভয় হয়, কোনো পালাবদল আমাদের ধরে ফেলবে। তাবারী দা'ইরার অর্থ করেন দাওলা, মানে ভাগ্যের হাতবদল। তিনি রাজায ছন্দের একটি পঙ্‌ক্তিও আনেন, যেখানে কালের পালা ঘুরে আসার কথা আছে। কুরতুবীও একই পঙ্‌ক্তি একই অর্থে আনেন। তারপর তাবারী তাদের মনের কথাটা সোজা ভাষায় বলে দেন: ভাগ্য ঘুরে যেতে পারে, তখন এদের সাহায্য আমাদের লাগবে, তাই আমরা এদের সঙ্গে মৈত্রী রাখি।"
+          },
+          {
+            "en": "Which turn? Mujahid: that the turn would go to the Jews. As-Suddi: that the idolaters would prevail. Ibn 'Abbas, in al-Baghawi: that Muhammad's ﷺ cause would not be completed and things would turn against them. Al-Baghawi also gives, with no name, a turn of drought, when they would be refused provisions and loans. Al-Qurtubi has both drought and a victory of the Jews over the Muslims, and finds the victory closer to the sense, pointing to the fath that follows. At-Tabari allows any of these enemies, or some calamity falling on the hypocrites themselves.",
+            "bn": "কোন পালাবদল? মুজাহিদের মতে, পালা চলে যাবে ইয়াহূদিদের হাতে। সুদ্দীর মতে, মুশরিকরা প্রবল হয়ে উঠবে। বাগাভীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, মুহাম্মাদ ﷺ-এর কাজ পূর্ণ হবে না, আর অবস্থা ঘুরে যাবে তাদের বিপক্ষে। বাগাভী কারও নাম না নিয়ে আরেকটি মতও আনেন: খরা আর অভাবের পালা, যখন তাদের খাদ্যশস্য ও ধার দেওয়া হবে না। কুরতুবী খরার কথাও বলেন, মুসলমানদের উপর ইয়াহূদিদের জয়ের কথাও বলেন। জয়ের মতটাই তাঁর কাছে অর্থের বেশি কাছাকাছি, আর তিনি দেখান পরের 'ফাতহ' শব্দটিকে। তাবারী এই শত্রুদের যে কারও কথা মেনে নেন, কিংবা খোদ মুনাফিকদের উপর নেমে আসা কোনো বিপদের কথাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Favour Kept on Deposit",
+          "bn": "আগাম জমা রাখা অনুগ্রহ"
+        },
+        "p": [
+          {
+            "en": "The commentators hear a calculation inside the excuse. Ibn Kathir says these people explained their friendship away: they feared the disbelievers might gain the victory over the Muslims, and in that case they would have favours standing with the Jews and Christians, which would then be of use to them. As-Sa'di says the same in the language of debt: if the turn is theirs, we shall have a hand with them for which they will repay us. On both readings the friendship was a deposit, made early to be drawn on later.",
+            "bn": "অজুহাতের ভেতরে মুফাসসিররা একটা হিসাব শুনতে পান। ইবন কাসীর বলেন, এরা নিজেদের বন্ধুত্বের একটা ব্যাখ্যা দাঁড় করিয়েছিল। তাদের ভয়, কাফিররা মুসলমানদের উপর জয়ী হয়ে যেতে পারে। তেমন হলে ইয়াহূদি ও নাসারাদের কাছে তাদের কিছু অনুগ্রহ পাওনা থাকবে, আর সেটা তখন কাজে আসবে। সা'দী একই কথা বলেন দেনা-পাওনার ভাষায়: পালা যদি তাদের হয়, তবে তাদের কাছে আমাদের একটা উপকার জমা থাকবে, তারা তার প্রতিদান দেবে। দুই ব্যাখ্যাতেই বন্ধুত্বটা ছিল আমানতের মতো, আগেভাগে জমা রাখা, পরে তুলে নেওয়ার জন্য।"
+          },
+          {
+            "en": "As-Sa'di then names what the calculation gave away: it was an ill opinion of Islam on their part. These were people who had sworn their strongest oaths that they were with the believers, as 5:53 recalls, while their arrangements assumed that the believers would lose. That same ill opinion, and the turn that came round on those who held it, is the subject of the article on 48:6.",
+            "bn": "এরপর সা'দী বলে দেন, এই হিসাবে কোন কথাটা ফাঁস হয়ে গেল: ইসলাম সম্পর্কে তাদের মন্দ ধারণা। ৫:৫৩ মনে করিয়ে দেয়, এরাই শক্ত কসম খেয়ে বলেছিল তারা মু'মিনদের সঙ্গে আছে। অথচ তাদের আয়োজন চলছিল মু'মিনরা হারবে ধরে নিয়ে। সেই মন্দ ধারণা, আর যারা তা পুষেছিল তাদের উপরেই পালা ঘুরে আসা, এ নিয়ে আলোচনা আছে ৪৮:৬ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Perhaps, and Then the Opening",
+          "bn": "'হয়তো', তারপর সেই ফাতহ"
+        },
+        "p": [
+          {
+            "en": "Fa-'asa Allahu an ya'tiya bi-l-fathi aw amrin min 'indihi: perhaps Allah will bring the fath, or a command from Him. As-Sa'di says the words reject their ill opinion, and then reports the outcome: the fath came, by which Allah helped Islam and the Muslims. Ma'arif al-Qur'an reads it the same way: they were under the impression that the Muslims would be overcome, but Allah had decided that it would not happen.",
+            "bn": "ফা'আসাল্লাহু আইঁ ইয়া'তিয়া বিল ফাতহি আও আমরিম মিন ইনদিহী: হয়তো আল্লাহ ফাতহ এনে দেবেন, কিংবা তাঁর পক্ষ থেকে কোনো ফয়সালা। সা'দীর মতে, এ কথা তাদের মন্দ ধারণার জবাব। তারপর তিনি ফলটাও জানিয়ে দেন: ফাতহ এসেছিল, আর তা দিয়ে আল্লাহ ইসলাম ও মুসলমানদের সাহায্য করেছিলেন। মাআরিফুল কুরআনও তা-ই বলে: তারা ভেবেছিল মুসলমানরা হেরে যাবে, কিন্তু আল্লাহর ফয়সালা ছিল, তা হবে না।"
+          },
+          {
+            "en": "What was the fath? Qatadah said the judgement, and al-Baghawi joins Muqatil to him: a decisive judgement in help for Muhammad ﷺ over those who opposed him. As-Suddi and al-Kalbi said the conquest of Makkah, and the Muyassar and Ma'arif al-Qur'an say so too. Ad-Dahhak said the towns of the Jews, such as Khaybar and Fadak. Ibn 'Abbas, in al-Qurtubi, connects it with what befell Banu Qurayzah and Banu an-Nadir.",
+            "bn": "ফাতহটা কী ছিল? কাতাদা বলেন, ফয়সালা। বাগাভী তাঁর সঙ্গে মুকাতিলকেও যোগ করেন: বিরোধীদের উপর মুহাম্মাদ ﷺ-কে সাহায্য করে দেওয়া চূড়ান্ত ফয়সালা। সুদ্দী ও কালবী বলেন মক্কা বিজয়, মুয়াসসার আর মাআরিফুল কুরআনও তা-ই বলে। দাহহাক বলেন ইয়াহূদিদের জনপদগুলোর কথা, যেমন খায়বার ও ফাদাক। কুরতুবীর বর্ণনায় ইবন আব্বাস (রাঃ) একে জোড়েন বনু কুরাইযা ও বনু নাযীরের পরিণতির সঙ্গে।"
+          },
+          {
+            "en": "At-Tabari shows how the first two can meet. In the speech of the Arabs, he says, fath is judgement, and he cites the prayer in 7:89, our Lord, decide between us and our people in truth. Yet the judgement promised here may itself be the conquest of Makkah, because that was among the great decrees of Allah and His decisive ruling between the people of faith and the people of disbelief. He says may, and the readings are left here as they stand.",
+            "bn": "প্রথম দুটি মত কোথায় মিলতে পারে, তাবারী তা দেখান। তিনি বলেন, আরবদের ভাষায় ফাতহ মানে ফয়সালা। প্রমাণ হিসেবে আনেন ৭:৮৯ আয়াতের দোয়া: হে আমাদের রব, আমাদের ও আমাদের কওমের মধ্যে হক অনুযায়ী ফয়সালা করে দিন। তবে এখানে যে ফয়সালার ওয়াদা, তা মক্কা বিজয়ও হতে পারে। কারণ সেটি ছিল আল্লাহর বড় ফয়সালাগুলোর একটি, ঈমানদার ও কাফিরদের মাঝে তাঁর চূড়ান্ত বিচার। তিনি বলেন 'হতে পারে'। মতগুলো তাই এখানেও যেমন আছে তেমনই থাকল।"
+          },
+          {
+            "en": "The command from Him is read as widely. As-Suddi: the jizyah. Al-Hasan, in al-Qurtubi, speaks of the hypocrites being exposed and their names told, and Ma'arif al-Qur'an too speaks of their hypocrisy laid bare, even before Makkah. Al-Baghawi lists, without names, the completion of Muhammad's ﷺ cause, a punishment for them, and the sending out of Banu an-Nadir. Al-Qurtubi adds, as something said, plenty for the Muslims. At-Tabari does not tie it down: whichever it was, it gave the believers the upper hand and grieved the hypocrites.",
+            "bn": "'তাঁর পক্ষ থেকে কোনো ফয়সালা' নিয়েও মত অনেক। সুদ্দী বলেন জিযিয়া। কুরতুবীর বর্ণনায় হাসান বলেন মুনাফিকদের ব্যাপার প্রকাশ হয়ে যাওয়া আর তাদের নাম জানিয়ে দেওয়ার কথা। মাআরিফুল কুরআনও বলে, মক্কা বিজয়ের আগেই তাদের নিফাক খুলে যেতে পারে। বাগাভী কারও নাম না নিয়ে তিনটি মত আনেন: মুহাম্মাদ ﷺ-এর কাজ পূর্ণ হওয়া, তাদের জন্য কোনো শাস্তি, আর বনু নাযীরের নির্বাসন। কুরতুবী 'বলা হয়' বলে যোগ করেন মুসলমানদের সচ্ছলতার কথা। তাবারী কোনো একটিতে আটকে থাকেন না। যা-ই হোক, তা মু'মিনদের পাল্লা ভারী করেছে আর মুনাফিকদের কষ্ট দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sorry for the Hidden Part",
+          "bn": "লুকানো কথাটার জন্যই অনুতাপ"
+        },
+        "p": [
+          {
+            "en": "Fa-yusbihu 'ala ma asarru fi anfusihim nadimin: and they will become, over what they hid within themselves, regretful. At-Tabari fills in what was hidden: friendship and affection for the Jews and Christians, and hatred and opposition toward the believers. Al-Baghawi says the alliance, and slipping news to the other side. Qatadah speaks of their friendliness with the Jews and their cheating of Islam and its people. What they had said aloud was a fear. What they are sorry for is the part they had kept to themselves.",
+            "bn": "ফাইউসবিহূ আলা মা আসাররূ ফী আনফুসিহিম নাদিমীন: তখন মনের ভেতরে যা লুকিয়ে রেখেছিল, তার জন্য তারা অনুতপ্ত হবে। কী লুকানো ছিল, তাবারী তা বলে দেন: ইয়াহূদি ও নাসারাদের প্রতি বন্ধুত্ব আর টান, মু'মিনদের প্রতি বিদ্বেষ আর বিরোধিতা। বাগাভী বলেন সেই মৈত্রী আর অন্য পক্ষের কাছে গোপনে খবর পৌঁছে দেওয়ার কথা। কাতাদা বলেন ইয়াহূদিদের সঙ্গে তাদের ভাব, আর ইসলাম ও মুসলমানদের ধোঁকা দেওয়ার কথা। মুখে তারা বলেছিল ভয়ের কথা। অনুতাপ আসে সেই অংশ নিয়ে, যা তারা মুখে আনেনি।"
+          },
+          {
+            "en": "When does it come? Al-Qurtubi gives two moments: when they see Allah's help for the believers, and when, at death, they see for themselves and are given tidings of punishment. As-Sa'di ties it to the fath and describes its weight: what they had done harmed them and brought them no benefit, and such grief came over them as Allah alone knows.",
+            "bn": "এ অনুতাপ আসে কখন? কুরতুবী দুটি সময়ের কথা বলেন। একবার, যখন তারা মু'মিনদের জন্য আল্লাহর সাহায্য দেখতে পায়। আরেকবার মৃত্যুর সময়, যখন তারা নিজের চোখে দেখে আর তাদের আযাবের খবর দেওয়া হয়। সা'দী একে জোড়েন সেই ফাতহের সঙ্গে, আর বলেন এর ভার কতটা: যা তারা করেছিল তা তাদের ক্ষতিই করেছে, কোনো লাভ দেয়নি। এমন দুঃখ তাদের পেয়ে বসেছিল, যার খবর কেবল আল্লাহ জানেন।"
+          },
+          {
+            "en": "Ibn Kathir puts the turn most sharply. The alliance, he says, did nothing for them and kept no harm away; it was itself the very harm, because it was how they were exposed. Allah made their affair plain, in this world, to His believing servants, after they had been covered and nobody knew how they stood. They had feared that a change of fortune would find them on the wrong side. The precaution they took against that is what showed everyone which side they had chosen.",
+            "bn": "উল্টো ফলটা সবচেয়ে ধারালো করে বলেন ইবন কাসীর। তাঁর ভাষায়, সেই মৈত্রী তাদের কোনো কাজে আসেনি, কোনো বিপদও ঠেকায়নি। সেটাই ছিল আসল ক্ষতি, কারণ তাতেই তারা ধরা পড়ে গেল। এতদিন তারা আড়ালে ছিল, তাদের অবস্থা কেউ জানত না। আল্লাহ এই দুনিয়াতেই মু'মিন বান্দাদের সামনে তাদের ব্যাপার খুলে দিলেন। তারা ভয় পেয়েছিল, ভাগ্য ঘুরলে তারা ভুল পক্ষে ধরা পড়বে। সেই ভয়ে যে সাবধানতা নিয়েছিল, সেটাই সবাইকে জানিয়ে দিল তারা কোন পক্ষ বেছেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verdict Not Handed to Us",
+          "bn": "যে রায় আমাদের হাতে দেওয়া হয়নি"
+        },
+        "p": [
+          {
+            "en": "No commentary read here attaches a saying of the Prophet ﷺ to this verse, so none is cited. What they carry are the explanations of early interpreters, and those speak of certain hypocrites in the Prophet's ﷺ own time and of the groups those men dealt with then. It is Allah who says what was in these hearts. At-Tabari had the reports in his hands, was sure the speakers were hypocrites, and still would not settle on the name. A reader today has no such report about anyone.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো বাণী জুড়ে দেয়নি, তাই কোনো হাদীসও আনা হয়নি। তাফসীরগুলোতে আছে প্রথম যুগের ব্যাখ্যাকারদের কথা। তাঁরা বলেন নবী ﷺ-এর সময়ের কিছু মুনাফিকের কথা, আর তখন তারা যেসব দলের সঙ্গে মিশত তাদের কথা। এদের অন্তরে কী ছিল, তা বলছেন আল্লাহ নিজে। তাবারীর হাতে বর্ণনাগুলো ছিল। বক্তারা যে মুনাফিক, তাতে তিনি নিশ্চিত ছিলেন, তবু নাম নিয়ে চূড়ান্ত কথা বলেননি। আজকের পাঠকের হাতে কারও সম্পর্কে এমন কোনো বর্ণনা নেই।"
+          },
+          {
+            "en": "So it needs saying plainly. The verse describes what the text describes: certain hypocrites, in the conflict of that time, running to the side they expected to win. It licenses nothing against any living person or community. It gives nobody the right to call a Muslim a hypocrite because of whom he befriends, works with or asks for help, and it gives no ground for ill will toward Jews, Christians or anyone else today. Being afraid is not in itself proof of a sick heart; a frightened person needs company more than a verdict.",
+            "bn": "তাই কথাটা সোজাসুজি বলা দরকার। আয়াত যা বর্ণনা করে তা এই: সেই সময়ের সংঘাতে কিছু মুনাফিক ছুটেছিল সেই পক্ষের দিকে, যারা জিতবে বলে তাদের মনে হয়েছিল। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কোনো মুসলিম কার সঙ্গে বন্ধুত্ব করে, কার সঙ্গে কাজ করে বা কার কাছে সাহায্য চায়, তা দেখে তাকে মুনাফিক বলার অধিকার এ আয়াত কাউকে দেয় না। আজকের ইয়াহূদি, খ্রিস্টান বা অন্য কারও প্রতি বিদ্বেষের কোনো ভিত্তিও এতে নেই। আর ভয় পাওয়া মানেই অন্তর রুগ্ন, এমন নয়। ভয় পাওয়া মানুষের রায়ের চেয়ে সঙ্গ বেশি দরকার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reason Given, the Reason Held",
+          "bn": "বলা কারণ, না-বলা কারণ"
+        },
+        "p": [
+          {
+            "en": "What the verse leaves the reader is himself. It pulls apart two things that easily run together: the reason we give and the reason we hold. We are afraid sounded sensible, even prudent. Under it lay an expectation that the truth they professed would lose. The same gap can open in small matters: a promise kept loosely while another offer is tried, a principle held until it begins to cost something. The test is whether the reason I speak could stand beside the one I hide.",
+            "bn": "আয়াত পাঠকের হাতে তুলে দেয় তার নিজেকেই। দুটি জিনিস সহজেই মিশে যায়, আয়াত সে দুটিকে আলাদা করে: যে কারণ আমরা মুখে বলি, আর যে কারণ মনে রাখি। 'আমাদের ভয় হয়' কথাটা শুনতে যুক্তিসঙ্গত, এমনকি দূরদর্শীও। তার তলায় ছিল এই ধারণা যে, মুখে যে সত্যকে তারা মানে, সে সত্য হেরে যাবে। ছোটখাটো ব্যাপারেও এই ফাঁক তৈরি হতে পারে। একটা কথা দিয়ে রেখে অন্য সুযোগ খুঁজে দেখা। নীতি মেনে চলা, যতক্ষণ না তার দাম দিতে হয়। পরখটা এই: যে কারণ মুখে বলি, তা কি লুকানো কারণটার পাশে দাঁড়াতে পারবে?"
+          },
+          {
+            "en": "Regret in this verse arrives after the cover is off. It can be brought forward. Before the next decision made out of fear, I can finish the sentence honestly, at least before Allah: I am doing this because I expect what? If the answer is something I would be sorry to have shown, it is better to be sorry now, while the decision can still be changed. And for anyone who is afraid, the verse keeps its own perhaps. What Allah may bring is not limited to the loss I have been preparing for.",
+            "bn": "এ আয়াতে অনুতাপ আসে মুখোশ খুলে যাওয়ার পর। তাকে আগেই ডেকে আনা যায়। ভয় থেকে পরের সিদ্ধান্তটা নেওয়ার আগে আমি বাক্যটা সৎভাবে শেষ করতে পারি, অন্তত আল্লাহর সামনে: আমি এটা করছি, কারণ আমি আসলে কী ঘটবে বলে ধরে নিয়েছি? উত্তরটা যদি এমন হয় যে তা প্রকাশ পেলে অনুতাপ হতো, তবে অনুতাপটা এখনই হওয়া ভালো, যখন সিদ্ধান্ত বদলানোর সময় আছে। আর যে ভয় পেয়েছে, তার জন্যও আয়াতে নিজস্ব এক 'হয়তো' রাখা আছে। আমি যে ক্ষতির জন্য তৈরি হচ্ছি, আল্লাহ যা আনতে পারেন তা কেবল সেটুকুতে সীমিত নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "5:54": {
     "sections": [
       {
