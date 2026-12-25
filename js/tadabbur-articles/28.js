@@ -1167,6 +1167,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nine Words After Forgiveness",
+          "bn": "ক্ষমার পর নয়টি শব্দ"
+        },
+        "p": [
+          {
+            "en": "The verse before is a plea and its answer: Musa (AS) asks to be forgiven, and Allah forgives him. This verse is what he says next. Qala rabbi bima an'amta 'alayya fa-lan akuna zahiran li-l-mujrimin: he said, my Lord, for the favour You have shown me, I will never be a backer of the criminals. In Arabic it is only nine words. What happened in the city is told at 28:15 and the morning after at 28:18; here there is only Musa (AS), speaking to his Lord.",
+            "bn": "আগের আয়াতে আছে এক আর্জি আর তার জবাব: মূসা (আঃ) ক্ষমা চাইলেন, আল্লাহ তাঁকে ক্ষমা করলেন। এরপর তিনি যা বললেন, সেটাই এ আয়াত। কালা রাব্বি বিমা আনআমতা আলাইয়া ফালান আকূনা যাহীরান লিলমুজরিমীন: তিনি বললেন, হে আমার রব, আপনি আমার উপর যে অনুগ্রহ করেছেন তার জন্য আমি কখনো অপরাধীদের পৃষ্ঠপোষক হব না। আরবিতে মাত্র নয়টি শব্দ। শহরে কী ঘটেছিল তা আছে ২৮:১৫ আয়াতের আলোচনায়, পরদিন সকালের কথা ২৮:১৮ আয়াতে। এখানে শুধু মূসা (আঃ) তাঁর রবের সঙ্গে কথা বলছেন।"
+          },
+          {
+            "en": "He calls on Him as rabbi, my Lord, as he does at 28:16, 28:21 and 28:24, a run of prayers traced in the reflection on 28:21. In those three verses he brings a need: to be forgiven, to be saved, to be given some good. This verse opens with what has already been given. The sentence has two halves, a favour named and a thing he will never be, and the commentators' questions gather around each in turn.",
+            "bn": "তিনি ডাকছেন রাব্বি বলে, হে আমার রব। ২৮:১৬, ২৮:২১ ও ২৮:২৪ আয়াতেও তাঁর মুখে একই ডাক, সে ধারার কথা আছে ২৮:২১ আয়াতের আলোচনায়। সেই তিনটি আয়াতে তিনি আসেন প্রয়োজন নিয়ে: ক্ষমা চাই, রক্ষা চাই, কিছু কল্যাণ চাই। এই আয়াতে কথা শুরু হয় যা আগেই পেয়ে গেছেন তা দিয়ে। বাক্যটির দুটি ভাগ: একদিকে পাওয়া অনুগ্রহ, অন্যদিকে যা তিনি কখনো হবেন না। তাফসীরকারদের প্রশ্নগুলোও পালা করে এ দুই ভাগকে ঘিরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Favour Did He Mean?",
+          "bn": "কোন অনুগ্রহের কথা বললেন তিনি"
+        },
+        "p": [
+          {
+            "en": "What had he been given? The verse does not say, and the answers differ. Al-Baghawi says forgiveness. Al-Qurtubi finds the same in al-Mahdawi and ath-Tha'labi, and al-Mahdawi words it this way: You forgave me, and so You did not punish me. At-Tabari is close to them: by Your favour to me in pardoning me for this death. As-Sa'di and al-Muyassar begin with repentance and forgiveness, then widen the answer to the many favours besides.",
+            "bn": "কী পেয়েছিলেন তিনি? আয়াত সেটা বলে না, আর উত্তরগুলোও এক নয়। বাগাভী বলেন, ক্ষমা। কুরতুবী একই উত্তর পান মাহদাবী ও সা'লাবীর কাছে। মাহদাবীর ভাষায়: আপনি আমাকে ক্ষমা করেছেন, তাই শাস্তি দেননি। তাবারীও তাঁদের কাছাকাছি: এই মৃত্যুর ব্যাপারে আমাকে মাফ করে আপনি আমার উপর যে অনুগ্রহ করেছেন। সা'দী ও মুয়াসসার শুরু করেন তওবা আর মাগফিরাত দিয়ে, তারপর উত্তরটা ছড়িয়ে দেন আরও বহু নেয়ামতের দিকে।"
+          },
+          {
+            "en": "Others look further back. Al-Qurtubi's own first gloss is knowledge, judgement and tawhid, which brings to mind the judgement and knowledge of 28:14. Al-Mawardi, whom he quotes, allows two answers, forgiveness or guidance. Ibn Kathir reads it as standing, honour and protection, the position Allah had given him among people. On that reading the gift is influence, and the rest of the sentence settles whom that influence will never serve.",
+            "bn": "অন্যরা তাকান আরও পেছনে। কুরতুবীর নিজের প্রথম ব্যাখ্যা হলো জ্ঞান, বিচারবোধ আর তাওহীদ। এতে ২৮:১৪ আয়াতের বিচারবোধ ও জ্ঞানের কথা মনে পড়ে। তিনি মাওয়ার্দীর যে কথা আনেন, তাতে উত্তর দুটি: ক্ষমা, নয়তো হেদায়াত। ইবন কাসীর পড়েন মর্যাদা, সম্মান ও নিরাপত্তা, অর্থাৎ মানুষের মধ্যে আল্লাহ তাঁকে যে অবস্থান দিয়েছিলেন। এ পাঠে দানটা হলো প্রভাব, আর বাক্যের বাকি অংশ ঠিক করে দেয় সেই প্রভাব কখনো কাদের কাজে লাগবে না।"
+          },
+          {
+            "en": "Al-Qushayri objects to the first answer. Musa (AS) did not say, for the forgiveness You showed me, he notes, because this was before revelation and he did not know that Allah had forgiven him. Al-Qurtubi replies with the words just before, fa-ghafara lahu, so He forgave him, which point to forgiveness, and he adds, Allah knows best. One asks what Musa (AS) knew at that hour; the other asks what the text has just told us. We leave both standing.",
+            "bn": "প্রথম উত্তরে আপত্তি তোলেন কুশাইরী। তাঁর কথা, মূসা (আঃ) বলেননি 'আপনি আমাকে যে ক্ষমা করেছেন তার জন্য'। কারণ এটা ওহী আসার আগের ঘটনা, আল্লাহ যে তাঁকে ক্ষমা করে দিয়েছেন তা তিনি জানতেন না। কুরতুবী জবাব দেন ঠিক আগের শব্দগুলো দিয়ে: ফাগাফারা লাহু, অতঃপর তিনি তাঁকে ক্ষমা করলেন। তাঁর মতে এ কথা ক্ষমার দিকেই ইঙ্গিত করে, তবে সঙ্গে যোগ করেন, আল্লাহই ভালো জানেন। একজনের প্রশ্ন, সেই মুহূর্তে মূসা (আঃ) কী জানতেন। অন্যজনের প্রশ্ন, কুরআন এইমাত্র আমাদের কী জানাল। আমরা দুটি মতই যেমন আছে তেমন রাখছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Vow, an Oath, a Plea",
+          "bn": "প্রতিজ্ঞা, কসম, নাকি মিনতি"
+        },
+        "p": [
+          {
+            "en": "What kind of sentence is I will never be? An-Nahhas, in al-Qurtubi, hears a statement and says it sits better with the flow of the words, as in the saying: I will not disobey You, because You have favoured me. Al-Qurtubi agrees that it is a report and not a prayer. As-Sa'di calls it a promise from Musa (AS), made because of Allah's gift to him. At-Tabari says it is as though he swore to it.",
+            "bn": "'আমি কখনো হব না', এটা কেমন ধরনের কথা? কুরতুবীর আনা উদ্ধৃতিতে নাহহাস একে সাধারণ বক্তব্য হিসেবে শোনেন। তাঁর মতে কথার ধারার সঙ্গে এটাই বেশি মানায়, যেমন বলা হয়: আমি আপনার নাফরমানি করব না, কারণ আপনি আমার উপর অনুগ্রহ করেছেন। কুরতুবীও একমত যে এটা বক্তব্য, দোয়া নয়। সা'দী একে বলেন মূসা (আঃ)-এর ওয়াদা, আল্লাহর দানের কারণেই যা তিনি করেছেন। তাবারী বলেন, তিনি যেন এ কথার উপর কসম খেলেন।"
+          },
+          {
+            "en": "Az-Zamakhshari, quoted by al-Qurtubi, allows two readings. It may be an oath whose answer is left unsaid: I swear by Your favour to me that I will surely repent, and so I will never back the criminals. Or it may be an appeal for tenderness: my Lord, protect me, by the forgiveness You favoured me with, and if You protect me I will never back them. In the second the resolve is still his own, but the strength to keep it is asked for.",
+            "bn": "কুরতুবী যামাখশারীর কথা আনেন, যিনি দুটি পাঠের সুযোগ রাখেন। হতে পারে এটা কসম, যার জবাবটা মুখে বলা হয়নি: আমার উপর আপনার অনুগ্রহের কসম, আমি অবশ্যই তওবা করব, তাই কখনো অপরাধীদের পক্ষে দাঁড়াব না। আবার হতে পারে এটা দয়া চেয়ে মিনতি: হে আমার রব, আমাকে রক্ষা করুন, আপনার দেওয়া সেই ক্ষমার দোহাই; আপনি রক্ষা করলে আমি কখনো তাদের পক্ষে দাঁড়াব না। দ্বিতীয় পাঠেও সংকল্পটা তাঁর নিজের, কিন্তু তা ধরে রাখার শক্তি তিনি চেয়ে নিচ্ছেন।"
+          },
+          {
+            "en": "Others hear a prayer: do not make me, my Lord, a backer of the criminals. Al-Farra' took it so and credited the view to Ibn 'Abbas (RA). An-Nahhas answers with Ibn 'Abbas's own remark that Musa (AS) made no exception, meaning that he did not add if Allah wills. No one attaches that phrase to a prayer, he argues, or says: O Allah, forgive me if You will. So Ibn 'Abbas, on his account, must have heard a statement. We settle none of these.",
+            "bn": "কেউ কেউ এতে দোয়া শোনেন: হে আমার রব, আমাকে অপরাধীদের পৃষ্ঠপোষক বানাবেন না। ফাররা এভাবেই নিয়েছেন, আর মতটিকে ইবন আব্বাস (রাঃ)-এর বলে জানিয়েছেন। নাহহাস জবাব দেন ইবন আব্বাসের নিজের কথা দিয়েই: মূসা (আঃ) ব্যতিক্রম রাখেননি, অর্থাৎ 'আল্লাহ চাইলে' কথাটি যোগ করেননি। নাহহাসের যুক্তি, দোয়ার সঙ্গে কেউ এ কথা জোড়ে না, কেউ বলে না: হে আল্লাহ, আপনি চাইলে আমাকে ক্ষমা করুন। তাই তাঁর হিসাবে ইবন আব্বাস একে বক্তব্য হিসেবেই শুনেছিলেন। এগুলোর কোনোটির পক্ষেই আমরা রায় দিচ্ছি না।"
+          },
+          {
+            "en": "Ibn 'Abbas ties that unsaid phrase to what followed, that he was tried on the second day, and Qatada remarks that few men say such a thing without being tried. We pass these on as their words and add no judgement of our own on a prophet. What the Qur'an tells us here is that he asked and was forgiven. The second day belongs to 28:18, and the phrase if Allah wills to the reflection on 18:23 and 18:24.",
+            "bn": "সেই না-বলা কথাটির সঙ্গে ইবন আব্বাস পরের ঘটনাকে মেলান: দ্বিতীয় দিনে তিনি পরীক্ষায় পড়লেন। কাতাদার মন্তব্য, এমন কথা বলে পরীক্ষায় পড়েনি, এমন মানুষ কমই আছে। এগুলো আমরা তাঁদের কথা হিসেবেই জানালাম, একজন নবীর ব্যাপারে নিজেদের কোনো রায় যোগ করছি না। কুরআন এখানে আমাদের জানায়, তিনি ক্ষমা চেয়েছেন এবং ক্ষমা পেয়েছেন। দ্বিতীয় দিনের কথা আছে ২৮:১৮ আয়াতে, আর 'আল্লাহ চাইলে' কথাটির আলোচনা ১৮:২৩ ও ১৮:২৪ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word, Vow and Command",
+          "bn": "একই শব্দ, প্রতিজ্ঞায় ও আদেশে"
+        },
+        "p": [
+          {
+            "en": "The thing he will never be is a zahir. Al-Baghawi and al-Qurtubi explain it as 'awn, a help; Ibn Kathir and al-Muyassar as mu'in, a helper; as-Sa'di as helper and supporter. So the word looks past the wrong itself to whoever stands behind it: the hand that steadies, the voice that vouches, the weight added to the scale. A person can keep his own hands clean and still be a zahir to another's wrong.",
+            "bn": "যা তিনি কখনো হবেন না, তা হলো যাহীর। বাগাভী ও কুরতুবী এর অর্থ করেন আওন, সহায়। ইবন কাসীর ও মুয়াসসার বলেন মুঈন, সাহায্যকারী। সা'দী বলেন সাহায্যকারী ও সহযোগী। তাই শব্দটির নজর অন্যায় কাজটা ছাড়িয়ে তার পেছনে দাঁড়ানো মানুষটির দিকে: যে হাত ঠেকনা দেয়, যে মুখ সাফাই গায়, যে নিজের ওজনটা এক পাল্লায় তুলে দেয়। নিজের হাত পরিষ্কার রেখেও মানুষ অন্যের অন্যায়ের যাহীর হয়ে যেতে পারে।"
+          },
+          {
+            "en": "The word returns near the end of the same sura. In 28:86 the Prophet ﷺ is told that the Book came to him only as a mercy from his Lord, and then: fa-la takunanna zahiran li-l-kafirin, so do not be an assistant to the disbelievers. Setting the two side by side is our own pairing, not the commentators': in both, a gift is named first, and then a help that is ruled out.",
+            "bn": "সূরাটির শেষের দিকে শব্দটি আবার ফিরে আসে। ২৮:৮৬ আয়াতে নবী ﷺ-কে বলা হয়, এই কিতাব তাঁর কাছে এসেছে কেবল তাঁর রবের রহমত হিসেবে। তারপর: ফালা তাকূনান্না যাহীরান লিলকাফিরীন, অতএব আপনি কাফিরদের সাহায্যকারী হবেন না। দুটিকে পাশাপাশি রাখা আমাদের নিজেদের মেলানো, তাফসীরকারদের নয়। দুই আয়াতেই আগে আসে পাওয়া দানের কথা, তারপর যে সাহায্য দেওয়া যাবে না তার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who the Mujrimin Are Here",
+          "bn": "এখানে মুজরিম কারা"
+        },
+        "p": [
+          {
+            "en": "Li-l-mujrimin: for the criminals. Ibn 'Abbas takes the word as the disbelievers; al-Qurtubi glosses it the same way, and Ibn Kathir says those who disbelieve in Allah and go against His command. At-Tabari says the polytheists. Qatada looks at the act: he will not help a wrongdoer in his wickedness, nor towards any sin. So do as-Sa'di and al-Muyassar: I will help no one in disobedience.",
+            "bn": "লিলমুজরিমীন: অপরাধীদের জন্য। ইবন আব্বাস শব্দটিকে নেন কাফির অর্থে। কুরতুবীর ব্যাখ্যাও তা-ই, আর ইবন কাসীর বলেন, যারা আল্লাহকে অস্বীকার করে ও তাঁর হুকুমের বিরুদ্ধে চলে। তাবারী বলেন মুশরিক। কাতাদা তাকান কাজটার দিকে: তিনি কোনো জালিমকে তার পাপাচারে সাহায্য করবেন না, কোনো গুনাহের পথেও না। সা'দী ও মুয়াসসারও তা-ই করেন: নাফরমানির কাজে আমি কাউকেই সাহায্য করব না।"
+          },
+          {
+            "en": "Az-Zamakhshari explains in two ways what backing them would have meant. It may be keeping Pharaoh's company, being counted in his following and making its number look larger, since Musa (AS) used to ride out with him as a son does with a father. Or it may be backing anyone whose backing ends in crime and sin. The second reading turns into a question for any act of support: where does this help of mine end up?",
+            "bn": "তাদের পক্ষে দাঁড়ানো বলতে কী বোঝাত, যামাখশারী তা দুই ভাবে ব্যাখ্যা করেন। হতে পারে তা ফেরাউনের সঙ্গে থাকা, তার দলের একজন গণ্য হওয়া, দলটাকে আরও বড় দেখানো। কারণ ছেলে যেমন বাবার সঙ্গে বেরোয়, মূসা (আঃ)-ও তেমনি তার সঙ্গে সওয়ার হয়ে বেরোতেন। আবার হতে পারে তা এমন যে কারও পক্ষ নেওয়া, যার পক্ষ নিলে শেষে অপরাধ আর গুনাহ ঘটে। দ্বিতীয় পাঠটি যেকোনো সাহায্যের বেলায় এক প্রশ্ন হয়ে দাঁড়ায়: আমার এই সাহায্য শেষ পর্যন্ত কোথায় গিয়ে ঠেকছে?"
+          },
+          {
+            "en": "Tied to this is another question: did the man he had helped share his faith? Al-Baghawi infers from Ibn 'Abbas's gloss that he did not, and says Muqatil held so. Some reports in al-Qurtubi agree: he is called one of Musa's party only because he was an Israelite. Ma'arif al-Qur'an leans there too, and says he was helped as a man being wronged. Another view in al-Qurtubi makes him a believer, so that the words mean: I will not give up helping the Muslims against the criminals. The verse does not say which.",
+            "bn": "এর সঙ্গে জড়িয়ে আছে আরেকটি প্রশ্ন: যাকে তিনি সাহায্য করেছিলেন, সে কি তাঁর দ্বীনের লোক ছিল? ইবন আব্বাসের ব্যাখ্যা থেকে বাগাভী বুঝে নেন, ছিল না, আর জানান মুকাতিলের মতও এটাই। কুরতুবীর আনা কিছু বর্ণনা একই কথা বলে: তাকে মূসার দলের লোক বলা হয়েছে শুধু ইসরাঈলি বলে। মাআরিফুল কুরআনও সেদিকেই ঝোঁকে, আর বলে, তাকে সাহায্য করা হয়েছিল মজলুম হিসেবে। কুরতুবীর আনা আরেক মতে লোকটি মুমিন ছিল। তখন কথাটার অর্থ দাঁড়ায়: অপরাধীদের বিরুদ্ধে মুসলিমদের সাহায্য করা আমি ছাড়ব না। কোনটি ঠিক, আয়াত তা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Stipend and a Pen",
+          "bn": "কিছু ভাতা আর একটি কলম"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi sets two short accounts under this verse. In the first, told by Salama ibn Nubayt, a man sends ad-Dahhak the stipends of the people of Bukhara and tells him to hand them out. Ad-Dahhak asks to be excused, and keeps asking until he is. Someone says to him: what harm is there in giving it to them, when you take nothing of theirs? He answers that he does not like to help the wrongdoers in anything of their affairs.",
+            "bn": "এ আয়াতের নিচে কুরতুবী দুটি ছোট ঘটনা রাখেন। প্রথমটি সালামা ইবন নুবাইতের বলা। একজন লোক বুখারাবাসীর ভাতা দাহহাকের কাছে পাঠিয়ে বললেন, এগুলো তাদের মধ্যে বিলি করে দিন। দাহহাক অব্যাহতি চাইলেন, আর অব্যাহতি না পাওয়া পর্যন্ত চাইতেই থাকলেন। কেউ তাঁকে বলল, তাদের দিয়ে দিলে আপনার ক্ষতি কী, আপনি তো তাদের কিছুই নিচ্ছেন না? তিনি জবাব দিলেন, জালিমদের কোনো কাজেই সাহায্য করা তিনি পছন্দ করেন না।"
+          },
+          {
+            "en": "The second is a question put to 'Ata' ibn Abi Rabah. A man says his brother lives by his pen, only reckoning what comes in and what goes out; he has a family, and without the work he would fall into need and debt. 'Ata' asks who is at the head of it, and is told. Then he says, do you not read what the righteous servant said, and recites this verse. He recalls Ibn 'Abbas's words about the trial that came next, with an ending the shorter versions lack: and Allah helped him. So let your brother not help them, he says, for Allah will help him.",
+            "bn": "দ্বিতীয়টি আতা ইবন আবী রাবাহের কাছে করা এক প্রশ্ন। একজন বললেন, তাঁর ভাই কলমের আয়ে চলেন, শুধু হিসাব রাখেন কী এল আর কী গেল। তাঁর পরিবার আছে, কাজটা ছেড়ে দিলে অভাব আর ঋণে পড়বেন। আতা জানতে চাইলেন, এর মাথায় কে আছে? তাঁকে জানানো হলো। তখন তিনি বললেন, নেক বান্দা কী বলেছিলেন তা কি পড়ো না? এই বলে আয়াতটি তিলাওয়াত করলেন। এরপরের পরীক্ষা নিয়ে ইবন আব্বাসের কথাটাও তিনি আনলেন, সঙ্গে এমন এক শেষাংশ যা ছোট বর্ণনাগুলোতে নেই: আর আল্লাহ তাঁকে সাহায্য করলেন। তাই তোমার ভাই যেন তাদের সাহায্য না করে, বললেন তিনি, আল্লাহই তাকে সাহায্য করবেন।"
+          },
+          {
+            "en": "These are the scruples of two men about the people and the money in front of them. Ma'arif al-Qur'an adds that scholars have also argued from this verse about service under cruel rulers, then says that support takes many forms and that their rulings are set out in detail in the books of fiqh. We leave them there. Nothing here passes judgement on anyone's livelihood, and a person with a real question about his work should take it to a scholar who knows his circumstances.",
+            "bn": "এগুলো দুজন মানুষের সতর্কতা, তাঁদের সামনে থাকা লোক আর টাকা নিয়ে। মাআরিফুল কুরআন যোগ করে, জালিম শাসকের অধীনে চাকরির প্রশ্নেও আলেমরা এ আয়াত থেকে দলিল নিয়েছেন। তারপর বলে, সহায়তার নানা রূপ আছে, আর সেগুলোর হুকুম ফিকহের কিতাবে বিস্তারিত দেওয়া আছে। আমরাও তা সেখানেই রাখছি। কারও রুজি নিয়ে এখানে কোনো রায় দেওয়া হচ্ছে না। নিজের কাজ নিয়ে যাঁর সত্যিই প্রশ্ন আছে, তিনি এমন আলেমের কাছে যান, যিনি তাঁর অবস্থা জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Walking Along Becomes Helping",
+          "bn": "সঙ্গে হাঁটা কখন সাহায্য হয়"
+        },
+        "p": [
+          {
+            "en": "How far does the word reach? Walking with a wrongdoer is not in itself a crime, al-Qurtubi says, unless the walking is done to help him; that is what Allah forbade in 5:2, wa-la ta'awanu 'ala l-ithmi wa-l-'udwan, do not cooperate in sin and aggression. He also compares the vow to 11:113, do not incline toward those who do wrong. The weight falls on the help, on what my presence is there to do.",
+            "bn": "শব্দটির সীমা কতদূর? কুরতুবী বলেন, জালিমের সঙ্গে হাঁটা নিজে কোনো অপরাধ নয়, যদি না কেউ তাকে সাহায্য করার জন্যই সঙ্গে হাঁটে। তখন সে তা-ই করল, যা আল্লাহ ৫:২ আয়াতে নিষেধ করেছেন: ওয়ালা তাআওয়ানু আলাল ইসমি ওয়াল উদওয়ান, গুনাহ ও সীমালঙ্ঘনে একে অন্যকে সাহায্য কোরো না। প্রতিজ্ঞাটিকে তিনি ১১:১১৩ আয়াতের সঙ্গেও মেলান: যারা জুলুম করে, তাদের দিকে ঝুঁকে পোড়ো না। আসল কথাটা তাই সাহায্য নিয়ে, আমার উপস্থিতি সেখানে কোন কাজে লাগছে তা নিয়ে।"
+          },
+          {
+            "en": "None of the commentaries read here ties to this verse a hadith whose collection and grading it names. A general narration in al-Bukhari (2444), not attached to this verse, says that a brother who does wrong is helped by being kept from it. Its wording is at 28:18, and a sister narration is at 5:2 and 49:9. Setting it beside this verse is our own pairing, and it shows the other kind of help: standing in front of a wrong to stop it, not behind it.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে এমন কোনো হাদিস জুড়ে দেয় না, যার সংকলন ও মান সেখানে জানানো হয়েছে। বুখারীর একটি সাধারণ বর্ণনা (২৪৪৪), যা এ আয়াতের সঙ্গে যুক্ত নয়, জানায়: যে ভাই জুলুম করছে, তাকে তা থেকে ঠেকানোই তাকে সাহায্য করা। এর পুরো কথা আছে ২৮:১৮ আয়াতের আলোচনায়, আর কাছাকাছি আরেক বর্ণনা ৫:২ ও ৪৯:৯ আয়াতে। এ আয়াতের পাশে একে রাখা আমাদের নিজেদের মেলানো। তাতে দেখা যায় অন্য রকম এক সাহায্য: অন্যায়ের পেছনে নয়, তাকে থামাতে তার সামনে দাঁড়ানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Favour Calls For",
+          "bn": "অনুগ্রহ বান্দাকে যেদিকে ডাকে"
+        },
+        "p": [
+          {
+            "en": "Al-mujrimin is a word Musa (AS) speaks to his Lord about his own conduct, inside his own story. It hands nobody a label. No living person, office, state or community is called the criminals by this verse; it licenses nothing against them, and no one may quote it as a verdict on them. The promise begins with I, and what it restrains is the speaker.",
+            "bn": "আল-মুজরিমীন শব্দটি মূসা (আঃ) বলছেন তাঁর রবকে, নিজের কাহিনির ভেতরে, নিজের আচরণ নিয়ে। এ শব্দ কারও হাতে কোনো তকমা তুলে দেয় না। এ আয়াত আজকের কোনো জীবিত মানুষ, দপ্তর, রাষ্ট্র বা জনগোষ্ঠীকে অপরাধী বলে না, তাদের বিরুদ্ধে কোনো কিছুর অনুমতিও দেয় না, আর তাদের উপর রায় হিসেবে কেউ একে উদ্ধৃত করতেও পারে না। ওয়াদাটা শুরু হয় 'আমি' দিয়ে, লাগাম পরায় যে বলছে তাকেই।"
+          },
+          {
+            "en": "As-Sa'di draws the lesson from the promise itself: it was made because of Allah's gift, and so favours call upon a servant to do good and leave evil. The order of the words bears him out: bima an'amta comes first, and fa-lan akuna grows out of it. In the sura, so He forgave him is said before any promise is made. Thanks here is more than a word on the tongue; it decides where a person's strength will go.",
+            "bn": "সা'দী শিক্ষাটা নেন ওয়াদাটি থেকেই। আল্লাহর দানের কারণেই ওয়াদাটি করা, তাই নেয়ামত বান্দার কাছে দাবি করে সে ভালো কাজ করুক, মন্দ ছেড়ে দিক। শব্দের ক্রমও তাঁর কথাকে সমর্থন করে। আগে আসে বিমা আনআমতা, আর তা থেকেই বেরিয়ে আসে ফালান আকূনা। সূরাটিতে কোনো ওয়াদার আগেই বলা হয়ে গেছে, অতঃপর তিনি তাঁকে ক্ষমা করলেন। শোকর এখানে মুখের কথার চেয়ে বেশি কিছু। মানুষের শক্তি কোন দিকে যাবে, শোকরই তা ঠিক করে দেয়।"
+          },
+          {
+            "en": "That leaves a reader with two short lists. On one: what have I been given, a pardon, some learning, a name people trust, a skill with figures or words? On the other: who is leaning on those gifts now, and for what? The requests that reach most of us are small: vouch for me, sign here, say you never saw it. The answer can be given quietly, and first of all to the One who gave the gift: my Lord, for what You have given me, not this.",
+            "bn": "পাঠকের হাতে তাই থাকে দুটি ছোট তালিকা। একটিতে: আমি কী পেয়েছি, কোনো ক্ষমা, কিছু জ্ঞান, মানুষের আস্থা আছে এমন সুনাম, হিসাব বা কথার দক্ষতা? অন্যটিতে: এই মুহূর্তে সেই দানগুলোর উপর কে ভর দিয়ে আছে, কীসের জন্য? আমাদের বেশির ভাগের কাছে যে অনুরোধ আসে, তা ছোট: আমার হয়ে একটু বলে দিন, এখানে সই করুন, বলবেন আপনি কিছু দেখেননি। জবাবটা নিচু স্বরেই দেওয়া যায়, আর সবার আগে দেওয়া যায় তাঁকে, যিনি দানটা দিয়েছেন: হে আমার রব, আপনি আমাকে যা দিয়েছেন তার জন্য, এটা আমি করব না।"
+          }
+        ]
+      }
+    ]
+  },
   "28:18": {
     "sections": [
       {

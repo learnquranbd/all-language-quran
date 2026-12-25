@@ -65647,6 +65647,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not let your dislike of the one who warns you hold you in the wrong. Set the quarrel aside and turn back to Allah while the lesson is still near.",
     "lessonBn": "যে আপনাকে সতর্ক করে তাকে ভালো লাগে না বলে অন্যায় আঁকড়ে থাকবেন না। বিরোধটা সরিয়ে রাখুন, শিক্ষাটা কাছে থাকতেই আল্লাহর দিকে ফিরে আসুন।"
+  },
+  "28:17": {
+    "reflectionEn": "He has just asked to be forgiven, and he has been. The next thing Musa (AS) speaks of is what the gift will mean for his conduct: my Lord, for the favour You have shown me, I will never be a backer of the criminals. The word he chooses is for the one who stands behind a wrong and lends it weight. Few of us are ever asked to commit a great injustice. We are asked to vouch for a small one, to sign beneath it, to keep quiet so that it can pass. The verse is no label to pin on other people; it is a promise Musa (AS) makes about himself. What have I been given, and who is leaning on it now?",
+    "reflectionBn": "তিনি এইমাত্র ক্ষমা চেয়েছেন, ক্ষমা পেয়েও গেছেন। এরপর মূসা (আঃ) যে কথাটা বলেন, তা এই দান তাঁর চলাফেরায় কী বদল আনবে তা নিয়ে: হে আমার রব, আপনি আমার উপর যে অনুগ্রহ করেছেন তার জন্য আমি কখনো অপরাধীদের পৃষ্ঠপোষক হব না। যে শব্দটি তিনি বেছে নেন, তা বোঝায় সেই মানুষকে, যে অন্যায়ের পেছনে দাঁড়িয়ে তার জোর বাড়ায়। বড় কোনো জুলুম নিজের হাতে করতে আমাদের কমজনকেই বলা হয়। আমাদের বলা হয় ছোট একটা অন্যায়ের পক্ষে সাক্ষ্য দিতে, তার নিচে সই করতে, কিংবা চুপ থাকতে, যাতে সেটা পার হয়ে যায়। এ আয়াত অন্যের গায়ে সেঁটে দেওয়ার তকমা নয়, নিজের ব্যাপারে মূসা (আঃ)-এর ওয়াদা। আমাকে কী দেওয়া হয়েছে, আর এই মুহূর্তে কে তার উপর ভর দিয়ে আছে?",
+    "pointsEn": [
+      "Which of Allah's gifts do I use most, a skill, a position, a good name, and whose purposes does it serve?",
+      "Is there something I am being asked to sign, vouch for or keep quiet about that I already know is wrong?",
+      "The last time I was forgiven, by Allah's mercy or by another person, what did I change afterwards?",
+      "Whom do I love enough to hold back from a wrong, instead of helping them get away with it?",
+      "If I refused one small favour that feeds an injustice, what am I afraid I would lose?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোন দানটা আমি সবচেয়ে বেশি কাজে লাগাই, কোনো দক্ষতা, কোনো পদ, নাকি সুনাম? আর তাতে কার উদ্দেশ্য পূরণ হচ্ছে?",
+      "এমন কিছু কি আছে, যাতে আমাকে সই করতে, সাক্ষ্য দিতে বা চুপ থাকতে বলা হচ্ছে, অথচ আমি জানি সেটা অন্যায়?",
+      "শেষবার যখন ক্ষমা পেয়েছি, আল্লাহর রহমতে হোক বা কোনো মানুষের কাছে, এরপর আমি নিজের মধ্যে কী বদলেছি?",
+      "কাকে আমি এতটা ভালোবাসি যে অন্যায়ে পার পেতে সাহায্য না করে তাকে সেই অন্যায় থেকে টেনে ধরব?",
+      "যে ছোট্ট উপকারটা কোনো জুলুমকে টিকিয়ে রাখে, সেটা করতে রাজি না হলে কী হারানোর ভয় পাই আমি?"
+    ],
+    "lessonEn": "Let every favour Allah gives you become a reason to do good, and never lend your name, your skill or your silence to anyone's wrong.",
+    "lessonBn": "আল্লাহর প্রতিটি অনুগ্রহকে ভালো কাজের কারণ বানিয়ে নিন। নিজের নাম, দক্ষতা কিংবা নীরবতা কারও অন্যায়ের কাজে ধার দেবেন না।"
   }
 };
 
