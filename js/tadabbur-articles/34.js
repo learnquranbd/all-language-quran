@@ -1059,6 +1059,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "34:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Kingdom, the Decree",
+          "bn": "রাজত্বের পরে এল ফয়সালা"
+        },
+        "p": [
+          {
+            "en": "The two verses before this listed what Allah gave Sulayman (AS): the wind, the flowing copper, the jinn at work before him, and a call to the family of Dawud (AS) to work in thanks (34:12 and 34:13). This verse goes straight to the end: fa-lamma qadayna 'alayhi al-mawt, so when We decreed death for him. At-Tabari glosses it: when We carried out Our decree of death upon Sulayman (AS), and he died. Al-Qurtubi hears in the verb a judgement already given, like a matter finished with, and then death coming to pass.",
+            "bn": "এর আগের দুই আয়াতে ছিল সুলাইমান (আঃ)-কে আল্লাহ কী কী দিয়েছিলেন তার তালিকা: বাতাস, গলিত তামার স্রোত, তাঁর সামনে কাজে লেগে থাকা জিন, আর দাউদ (আঃ)-এর পরিবারের প্রতি শোকর হিসেবে কাজ করার ডাক (৩৪:১২ ও ৩৪:১৩)। এ আয়াত সোজা চলে যায় শেষ কথায়: ফালাম্মা কাদাইনা আলাইহিল মাওত, তারপর যখন আমি তাঁর মৃত্যুর ফয়সালা করলাম। তাবারীর ব্যাখ্যা: যখন আমি সুলাইমান (আঃ)-এর উপর মৃত্যুর ফয়সালা কার্যকর করলাম, আর তিনি ইন্তেকাল করলেন। কুরতুবী ক্রিয়াটির মধ্যে শোনেন এমন এক রায়, যা হয়েই গেছে, যেন ব্যাপারটা চুকে গেছে; তারপর মৃত্যু এসে পড়ল।"
+          },
+          {
+            "en": "The One who speaks here is the One who gave the kingdom. Ma'arif al-Qur'an draws the first lesson from this: a ruler whose command reached people, jinn, birds and the wind had no way past death, which came at the time set for it. We add 21:34, which says the same: no human being before the Prophet ﷺ was given lasting life. In a report at-Tabari carries, 'Ata' says that Sulayman (AS) was at prayer and died while standing in it. Ibn Zayd adds, in a longer account, that what he did was no flight from the angel of death.",
+            "bn": "এখানে যিনি কথা বলছেন, রাজত্বটাও তাঁরই দেওয়া। মাআরিফুল কুরআন এখান থেকে প্রথম যে শিক্ষা নেয় তা হলো, মানুষ, জিন, পাখি আর বাতাস পর্যন্ত যাঁর হুকুম চলত, মৃত্যু এড়ানোর পথ তাঁরও ছিল না; আর তা এসেছে ঠিক নির্ধারিত সময়ে। এর সঙ্গে আমরা ২১:৩৪ আয়াতটি যোগ করি, তাতেও একই কথা: নবী ﷺ-এর আগে কোনো মানুষকেই চিরকালের জীবন দেওয়া হয়নি। তাবারীর আনা এক বর্ণনায় আতা বলেন, সুলাইমান (আঃ) নামাজ পড়ছিলেন, সেই দাঁড়ানো অবস্থাতেই তাঁর ইন্তেকাল হয়। ইবন যায়দ এক দীর্ঘ বর্ণনার ভেতরে যোগ করেন, তিনি যা করেছিলেন তা মৃত্যুর ফেরেশতার কাছ থেকে পালানো ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "News Brought by a Wood-Eater",
+          "bn": "কাঠখেকো এক প্রাণীর আনা খবর"
+        },
+        "p": [
+          {
+            "en": "Ma dallahum 'ala mawtihi illa dabbatu al-ard: nothing showed them his death except a creature of the earth. At-Tabari takes 'them' to be the jinn, and the creature to be the arada, the termite, which got into the staff he was leaning on and ate it. He carries that identification from Ibn 'Abbas and Mujahid. Ibn Zayd speaks more generally of a creature that eats wood, called al-qadih. Al-Qurtubi sets these down as two views, though al-Jawhari, whom he quotes, calls the arada itself a small creature that eats wood.",
+            "bn": "মা দাল্লাহুম আলা মাওতিহী ইল্লা দাব্বাতুল আরদ: মাটির এক প্রাণী ছাড়া আর কিছুই তাদের তাঁর মৃত্যুর কথা জানায়নি। তাবারীর মতে এখানে 'তাদের' মানে জিনদের, আর প্রাণীটি হলো আরাদা, অর্থাৎ উইপোকা। যে লাঠিতে তিনি ভর দিয়ে ছিলেন, পোকা তাতে ঢুকে তা খেয়ে ফেলে। এই পরিচয় তিনি আনেন ইবন আব্বাস (রাঃ) ও মুজাহিদ থেকে। ইবন যায়দ কথাটা আরেকটু সাধারণভাবে বলেন: কাঠখেকো এক প্রাণী, যার নাম কাদিহ। কুরতুবী এ দুটিকে দুই মত হিসেবে সাজান। তবে তাঁরই উদ্ধৃত জাওহারী বলেন, আরাদা নিজেই ছোট এক প্রাণী, যা কাঠ খায়।"
+          },
+          {
+            "en": "The sentence denies everything, then makes one tiny exception. An 'ifrit had once offered to bring a throne to Sulayman (AS) before he could rise from his place (27:39, a link of ours), yet none of that strength told the jinn what had happened in front of them. Al-Qurtubi explains the creature's part: it was the cause by which his death came to light. It carried no message of its own. As-Sa'di says that it was given power over the staff and went on feeding on it until the wood wore away.",
+            "bn": "বাক্যটি আগে সব অস্বীকার করে, তারপর রাখে একটি ব্যতিক্রম, আর তা অতি ক্ষুদ্র। একবার এক ইফরীত বলেছিল, সুলাইমান (আঃ) নিজের জায়গা থেকে ওঠার আগেই সে সিংহাসন এনে দেবে (২৭:৩৯, মিলটা আমাদের টানা)। অথচ চোখের সামনে কী ঘটে গেছে, এত শক্তি জিনদের তা জানাতে পারল না। প্রাণীটির ভূমিকা কুরতুবী বুঝিয়ে বলেন: তার কারণেই মৃত্যুটা প্রকাশ পেয়েছে। নিজের কোনো বার্তা সে বয়ে আনেনি। সা'দী বলেন, লাঠিটির উপর তাকে ক্ষমতা দেওয়া হয়েছিল, আর সে তা খেতেই থাকল, যতক্ষণ না কাঠ ক্ষয়ে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Minsa'a, the Staff He Leaned On",
+          "bn": "মিনসাআ: যে লাঠিতে ছিল ভর"
+        },
+        "p": [
+          {
+            "en": "Ta'kulu minsa'atah, eating his staff; the word is found in the Qur'an only here. Ibn 'Abbas, Mujahid, Qatada and Ibn Zayd all gloss minsa'a as 'asa, a staff. Its origin is disputed. As-Suddi called it Ethiopian. Al-Qushayri, in al-Qurtubi, mentions the view that it is from the speech of Yemen. Others derive it within Arabic from nasa'a, to drive animals on with a call, because a staff is what things are driven with.",
+            "bn": "তা'কুলু মিনসাআতাহু, তাঁর লাঠি খাচ্ছিল। কুরআনে শব্দটি শুধু এখানেই এসেছে। ইবন আব্বাস (রাঃ), মুজাহিদ, কাতাদা ও ইবন যায়দ সবাই বলেন, মিনসাআ মানে আসা, অর্থাৎ লাঠি। শব্দটি এল কোথা থেকে, তা নিয়ে মতভেদ আছে। সুদ্দীর মতে এটি হাবশার ভাষার শব্দ। কুরতুবীর উদ্ধৃতিতে কুশাইরী আরেকটি মত জানান: শব্দটি ইয়েমেনের ভাষার। অন্যরা আরবির ভেতরেই এর মূল খোঁজেন: নাসাআ, পশুকে হাঁক দিয়ে তাড়িয়ে নেওয়া, কারণ লাঠি দিয়েই তো তাড়ানো হয়।"
+          },
+          {
+            "en": "The reciters differ by one letter. Those of Madinah and Abu 'Amr read minsatahu, without the hamza; the others, al-Baghawi says, read it with the hamza, and both are Arabic usage. At-Tabari says that learned reciters have used each with one meaning, so whoever recites either is correct, though he himself chooses the hamza as the original. From the same root, he and al-Baghawi cite the expression nasa'a Allahu fi ajalik, may Allah put back your term. They bring it only for the language.",
+            "bn": "কিরাআতের পার্থক্য এক অক্ষরের। মদীনার কারীরা ও আবু আমর পড়েন মিনসাতাহু, হামযা ছাড়া। বাগাভী বলেন, বাকিরা পড়েন হামযা দিয়ে, আর দুটিই আরবদের মুখে চলে। তাবারীর মতে আলেম কারীরা দুইভাবেই পড়েছেন, অর্থ একই, তাই যে যেভাবে পড়ুক সে সঠিক; তবে মূল রূপ বলে তিনি নিজে হামযাকে বেছে নেন। একই ধাতু থেকে তিনি ও বাগাভী একটি আরবি কথা আনেন, নাসাআল্লাহু ফী আজালিক: আল্লাহ তোমার মেয়াদ পিছিয়ে দিন। তাঁরা এটি এনেছেন শুধু ভাষার খাতিরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Work Went On Around Him",
+          "bn": "তাঁকে ঘিরে কাজ চলতেই থাকল"
+        },
+        "p": [
+          {
+            "en": "What passed between the decree and its coming to light, the verse leaves almost unsaid, and as-Sa'di fills it in briefly. Sulayman (AS) was leaning on his staff; whenever the jinn passed him they took him to be alive and stood in awe of him, and so they went out to their work as before. Al-Baghawi gives a reason why nothing seemed strange to them. His prayer had been long before that time too, so they did not wonder that he stayed inside.",
+            "bn": "ফয়সালা আর তা জানাজানি হওয়ার মাঝখানে কী ঘটেছিল, আয়াত তা প্রায় না বলেই রাখে। সা'দী অল্প কথায় জায়গাটা ভরেন। সুলাইমান (আঃ) লাঠিতে ভর দিয়ে ছিলেন। জিনেরা পাশ দিয়ে যাওয়ার সময় তাঁকে জীবিত ভাবত, তাঁকে সমীহ করত, আর আগের মতোই কাজে চলে যেত। কিছুই কেন তাদের অদ্ভুত লাগেনি, বাগাভী তার একটি কারণ বলেন। এর আগেও তিনি দীর্ঘ সময় নামাজে কাটাতেন, তাই তাঁর ভেতরে থেকে যাওয়া দেখে তারা অবাক হয়নি।"
+          },
+          {
+            "en": "How long this lasted, the verse does not say. At-Tabari writes of a full year after his death, and Qatada also speaks of a year; Ibn Kathir says a long time, about a year; as-Sa'di writes a whole year, but adds 'as it is said'. His age is reported just as variously, fifty-three or sixty-seven in al-Qurtubi, and so are the years of his reign. Nothing in the verse rests on any of these numbers.",
+            "bn": "এভাবে কতদিন গেল, আয়াত বলে না। তাবারী লেখেন, তাঁর মৃত্যুর পর পুরো এক বছর। কাতাদাও এক বছরের কথা বলেন। ইবন কাসীরের ভাষায় দীর্ঘ সময়, প্রায় এক বছর। সা'দী পুরো এক বছর লিখেও জুড়ে দেন 'যেমন বলা হয়'। তাঁর বয়স নিয়েও বর্ণনা এমনই নানারকম; কুরতুবীতে আছে তিপ্পান্ন, আবার সাতষট্টি বছর। রাজত্বের বছর নিয়েও তাই। আয়াতের কোনো কথাই এসব সংখ্যার উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "Two of the fuller stories told about the verse are only mentioned here. One concerns a tree that grew where he prayed. Some raise it to the Prophet ﷺ, but the commentaries read here bring no collector's grading for it, so its content is left out and nothing rests on it. The other is as-Suddi's long account, which goes on to what the jinn did for the termite. Ibn Kathir judges that it was received from the scholars of the People of the Book, to be neither affirmed nor denied where the truth is silent.",
+            "bn": "আয়াতটি নিয়ে বলা দীর্ঘ কাহিনিগুলোর দুটি এখানে শুধু উল্লেখ করা হলো। একটি এক গাছ নিয়ে, যা তাঁর নামাজের জায়গায় গজিয়েছিল। কেউ কেউ একে নবী ﷺ-এর কথা হিসেবে বর্ণনা করেন। তবে এখানে পড়া তাফসীরগুলো এর জন্য কোনো সংকলকের দেওয়া মান আনেনি। তাই এর বিষয়বস্তু বাদ রাখা হলো, এর উপর কিছু দাঁড়ও করানো হলো না। অন্যটি সুদ্দীর দীর্ঘ বর্ণনা, যা উইপোকার জন্য জিনেরা কী করেছিল সে পর্যন্ত যায়। ইবন কাসীরের বিচারে এটি আহলে কিতাবের আলেমদের কাছ থেকে পাওয়া। সত্য যেখানে নীরব, সেখানে একে সত্যও বলা হবে না, মিথ্যাও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Learning It, or Laid Bare",
+          "bn": "জিনেরা জানল, নাকি ধরা পড়ল"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma kharra, when he fell, tabayyanat al-jinnu: a verb that can mean to see clearly or to become clear. In the first sense the jinn are the ones who learned. Al-Baghawi reads: the jinn knew and were certain that, had they known the unseen, they would not have stayed in that toil. Allah willed by this, he says, that the jinn should know that they do not know it, for in their ignorance they had supposed they did. The Muyassar too says that the jinn then knew. Az-Zajjaj, in al-Qurtubi, has them perceive his death.",
+            "bn": "ফালাম্মা খাররা, তারপর যখন তিনি পড়ে গেলেন, তাবাইয়ানাতিল জিন্নু। ক্রিয়াটির দুই অর্থ হয়: স্পষ্ট করে জানা, আবার স্পষ্ট হয়ে যাওয়া। প্রথম অর্থে যারা জানল তারা জিনেরাই। বাগাভী বলেন, জিনেরা জানল ও নিশ্চিত হলো যে গায়েব জানলে তারা ওই কষ্টে পড়ে থাকত না। তাঁর কথায়, আল্লাহ এর মাধ্যমে চেয়েছেন জিনেরা জানুক যে তারা গায়েব জানে না; অজ্ঞতার কারণে তারা ভাবত, জানে। মুয়াসসারও বলে, তখন জিনেরা জানল। কুরতুবীর উদ্ধৃতিতে যাজ্জাজ বলেন, জিনেরা তাঁর মৃত্যুর কথা টের পেল।"
+          },
+          {
+            "en": "In the second sense the jinn are what became clear, and people are the ones who saw. Al-Baghawi reports from al-Azhari that the jinn were laid bare to mankind: it came to light that they do not know the unseen, after they had confused people about it. Al-Qurtubi records it as the affair of the jinn becoming clear, with a word left unsaid, as in 'ask the town' (12:82). At-Tabari's grammar runs the same way: when he fell, it was uncovered that the jinn, had they known the unseen, would not have stayed. As-Sa'di too says that it was people who saw it.",
+            "bn": "দ্বিতীয় অর্থে স্পষ্ট হয়ে গেল জিনদের অবস্থা, আর তা দেখল মানুষ। বাগাভী আযহারী থেকে আনেন, জিনেরা মানুষের সামনে ধরা পড়ে গেল। প্রকাশ পেল যে তারা গায়েব জানে না, অথচ আগে এ নিয়ে মানুষকে তারা ধাঁধায় রেখেছিল। কুরতুবী মতটি আনেন এভাবে: জিনদের ব্যাপারটা স্পষ্ট হলো, মাঝের একটি শব্দ উহ্য, যেমন 'জনপদকে জিজ্ঞেস করুন' (১২:৮২)। তাবারীর ব্যাকরণ-ব্যাখ্যাও এ পথেই যায়: তিনি যখন পড়ে গেলেন, তখন উন্মোচিত হলো যে জিনেরা গায়েব জানলে সেখানে পড়ে থাকত না। সা'দীও বলেন, তা দেখেছিল মানুষ।"
+          },
+          {
+            "en": "Ibn Kathir holds the two together: it became clear to the jinn, and to people as well, that the jinn do not know the unseen, though they used to imagine it and make people imagine it. His sentence names two faults, misleading oneself and misleading others, and one moment answered both. Those who had made the claim saw it fail, and so did those who had believed it.",
+            "bn": "ইবন কাসীর দুটিকে একসঙ্গে ধরেন। জিনদের কাছে, মানুষের কাছেও, স্পষ্ট হয়ে গেল যে জিনেরা গায়েব জানে না; অথচ তারা নিজেরা উল্টোটা ভাবত, মানুষকেও তাই ভাবাত। তাঁর বাক্যে দুটি দোষের কথা আছে, নিজেকে ভুল বোঝানো আর অন্যকে ভুল বোঝানো। একটি মুহূর্তই দুটির জবাব দিয়ে দিল। দাবি যারা করেছিল, তারা দেখল দাবিটা টিকল না; যারা বিশ্বাস করেছিল, তারাও তাই দেখল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Reasons It Stayed Hidden",
+          "bn": "গোপন থাকার দুই কারণ"
+        },
+        "p": [
+          {
+            "en": "Why was the death hidden at all? Al-Qurtubi, who says that Sulayman (AS) himself asked Allah for this, sets out two reasons. The first came from Qatada and others: the jinn claimed to know the unseen. In at-Tabari's report, Qatada says they used to tell people that they knew what tomorrow holds, so they were tested by the death of Sulayman (AS), and toiled that year without sensing it. As-Sa'di puts it as Allah's purpose: they had deceived people, and He willed to show His servants that the claim was false.",
+            "bn": "মৃত্যুটা আদৌ গোপন রইল কেন? কুরতুবী বলেন, সুলাইমান (আঃ) নিজেই আল্লাহর কাছে তা চেয়েছিলেন, আর এর দুটি কারণ তিনি আনেন। প্রথমটি কাতাদা ও অন্যদের: জিনেরা গায়েব জানার দাবি করত। তাবারীর বর্ণনায় কাতাদা বলেন, তারা মানুষকে বলত, আগামীকাল কী হবে তা তারা জানে। তাই সুলাইমান (আঃ)-এর মৃত্যু দিয়ে তাদের পরীক্ষা করা হলো; সে বছর তারা খেটেই চলল, কিছুই টের পেল না। সা'দী একে বলেন আল্লাহর ইচ্ছা: এ দাবি দিয়ে তারা মানুষকে ধোঁকা দিয়েছিল, আর তিনি বান্দাদের দেখাতে চাইলেন যে দাবিটা মিথ্যা।"
+          },
+          {
+            "en": "The second reason, which al-Qurtubi opens with 'it is said', is that Bayt al-Maqdis was not yet finished, and, as Ma'arif al-Qur'an explains, the jinn would have stopped had they known. Ma'arif accepts both reasons. Al-Qurtubi thinks it sounder that it was completed in Sulayman's (AS) lifetime, arguing from a hadith of 'Abdullah ibn 'Amr (RA) about what he asked for once it was built. An-Nasa'i (693) records it without a grading of his own; a version is quoted in the reflection on 38:35. Ma'arif suggests that only some work remained. That hadith concerns the building; the commentaries read here attach none from the well-known collections to the verse itself.",
+            "bn": "দ্বিতীয় কারণটি কুরতুবী আনেন 'বলা হয়' দিয়ে: বায়তুল মাকদিসের কাজ তখনো শেষ হয়নি। মাআরিফুল কুরআন বুঝিয়ে বলে, জানতে পারলে জিনেরা কাজ থামিয়ে দিত। মাআরিফ দুটি কারণই মেনে নেয়। কুরতুবীর কাছে বেশি সঠিক হলো, ইমারতটি সুলাইমান (আঃ)-এর জীবদ্দশাতেই শেষ হয়েছিল। তাঁর দলিল আবদুল্লাহ ইবন আমর (রাঃ)-এর একটি হাদীস, নির্মাণ শেষে সুলাইমান (আঃ) কী চেয়েছিলেন সে বিষয়ে। নাসাঈ (৬৯৩) এটি এনেছেন, নিজে কোনো মান বলেননি; এর একটি রূপ উদ্ধৃত আছে ৩৮:৩৫ আয়াতের আলোচনায়। মাআরিফের ধারণা, হয়তো শুধু কিছু কাজ বাকি ছিল। হাদীসটি ইমারত নিয়ে। খোদ আয়াতটির সঙ্গে এখানে পড়া তাফসীরগুলো প্রসিদ্ধ সংকলনের কোনো হাদীস জুড়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Undone by Their Own Staying",
+          "bn": "থেকে যাওয়াই দাবি ভেঙে দিল"
+        },
+        "p": [
+          {
+            "en": "The verse then argues: law kanu ya'lamuna al-ghayba ma labithu, had they known the unseen, they would not have stayed. The proof is in what they did. As-Sa'di puts it plainly: they would have known of Sulayman's (AS) death, news they were most eager for, to be free of what they were in. Al-muhin, the humiliating, at-Tabari glosses as that which abases. The commentators explain this punishment as the work itself: in al-Qurtubi's words, forced service, carrying, building and the rest. 34:12 has already said that they worked by his Lord's leave.",
+            "bn": "এরপর আয়াত যুক্তি দেয়: লাও কানূ ইয়া'লামূনাল গাইবা মা লাবিসূ, গায়েব জানলে তারা পড়ে থাকত না। প্রমাণ তাদের নিজেদের কাজই। সা'দী সোজা কথায় বলেন, গায়েব জানলে তারা সুলাইমান (আঃ)-এর মৃত্যুর কথা জানত। এ খবরের জন্যই তারা সবচেয়ে উদগ্রীব ছিল, যাতে ওই অবস্থা থেকে বাঁচে। মুহীন মানে অপমানকর; তাবারীর ব্যাখ্যায় যা হেয় করে। তাফসীরকারেরা বলেন, এ শাস্তি হলো কাজটাই। কুরতুবীর ভাষায় বেগার খাটা, বোঝা বওয়া, ইমারত গড়া ইত্যাদি। আর তারা যে তাঁর রবের অনুমতিতেই কাজ করত, ৩৪:১২ তা আগেই বলে দিয়েছে।"
+          },
+          {
+            "en": "Other verses say as much, though the choice is ours. The jinn who listened to the Qur'an admit that they do not know whether evil or right guidance is intended for those on earth (72:10). In 27:65 the Prophet ﷺ is told to say that none in the heavens and the earth knows the unseen except Allah, and He discloses it only to a messenger He approves (72:26 and 72:27). The Muyassar says our verse voids the belief of some people that the jinn know the unseen. Ma'arif al-Qur'an adds that people amazed by the jinn's work might have come to worship them, and this event removed that danger.",
+            "bn": "কুরআনের অন্য আয়াতও এ কথাই বলে, তবে আয়াতগুলো আমরাই বেছে এনেছি। যে জিনেরা কুরআন শুনেছিল, তারা নিজেরাই স্বীকার করে: পৃথিবীবাসীর জন্য মন্দ চাওয়া হচ্ছে, নাকি তাদের রব তাদের সঠিক পথ দিতে চান, তারা জানে না (৭২:১০)। ২৭:৬৫ আয়াতে নবী ﷺ-কে বলতে বলা হয়েছে, আসমান ও জমিনে আল্লাহ ছাড়া কেউ গায়েব জানে না। আর তিনি তা জানান শুধু তাঁর পছন্দের কোনো রাসূলকে (৭২:২৬ ও ৭২:২৭)। আমাদের আয়াত থেকে মুয়াসসারের সিদ্ধান্ত: জিনেরা গায়েব জানে বলে কিছু মানুষের যে বিশ্বাস, তা বাতিল। মাআরিফুল কুরআন যোগ করে, জিনদের বিস্ময়কর কাজ দেখে মানুষ হয়তো তাদের পূজা শুরু করত, এ ঘটনা সে আশঙ্কাও দূর করল।"
+          },
+          {
+            "en": "This is said of those jinn and of their claim. It is no verdict on the jinn as a whole, who say of themselves that some are righteous and some are not (72:11, also our reference), and it licenses nothing against any living person or community. When someone says they know what is coming, through the jinn or by any other road, the claim can be measured by this verse and declined. But the verse names nobody, and no one may use it to accuse a neighbour of soothsaying or of dealing with jinn.",
+            "bn": "কথাটা ওই জিনদের আর তাদের দাবি নিয়ে। গোটা জিন জাতির বিরুদ্ধে রায় এটি নয়; তারা নিজেরাই বলে, তাদের মধ্যে নেককার আছে, আবার অন্যরকমও আছে (৭২:১১, এটিও আমাদের আনা)। আজ বেঁচে আছে এমন কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধেও আয়াতটি কিছুর অনুমতি দেয় না। জিনের মাধ্যমে হোক বা অন্য কোনো উপায়ে, কেউ ভবিষ্যৎ জানার দাবি করলে দাবিটা এ আয়াত দিয়ে মাপা যায়, আর তা মেনে নেওয়া চলে না। কিন্তু আয়াত কারও নাম নেয়নি। একে হাতে নিয়ে প্রতিবেশীকে গণক বলা বা তার বিরুদ্ধে জিন নিয়ে কারবারের অভিযোগ তোলার অধিকার কারও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Wood Under Our Weight",
+          "bn": "যে কাঠে আমাদের ভর"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an sees in the staff a lesson about means: the causes and instruments of this world do their work as long as Allah lets them, and when He does not, they fail, as this support failed through a termite. We lean on things that look just as firm: a salary, good health, a careful plan, someone who always answers our call. Leaning is no fault; Sulayman (AS) leaned on a staff. The mistake is to forget Who keeps the wood whole. So use the means, thank Allah for them, and keep the heart's trust for Him.",
+            "bn": "লাঠিটির মধ্যে মাআরিফুল কুরআন উপায়-উপকরণ নিয়ে একটি শিক্ষা দেখে। দুনিয়ার সব উপায় ততক্ষণই কাজ করে, যতক্ষণ আল্লাহ করতে দেন। তিনি না দিলে তা অকেজো হয়ে যায়, যেমন উইপোকার কারণে এই ভরটুকু সরে গিয়েছিল। আমরাও এমন অনেক কিছুতে ভর দিই, যা একইরকম শক্ত দেখায়: মাসের বেতন, ভালো স্বাস্থ্য, গুছিয়ে রাখা পরিকল্পনা, ডাকলেই সাড়া দেয় এমন মানুষ। ভর দেওয়া দোষের নয়, সুলাইমান (আঃ)-ও লাঠিতে ভর দিয়েছিলেন। ভুল হয় তখন, যখন ভুলে যাই কাঠটাকে অটুট রাখেন কে। তাই উপায় কাজে লাগান, তার জন্য শোকর করুন, আর অন্তরের ভরসা রাখুন আল্লাহর উপর।"
+          },
+          {
+            "en": "Two habits can be taken from the verse. The first is to say 'I do not know' when we do not, instead of passing off a guess about someone's future, illness or intentions as knowledge. The second is to live as people whose term is written but unseen, so that death finds us at something we would want to be found doing. We add Sulayman's (AS) own prayer in 27:19, which asks to be enabled to give thanks, to do righteous work that pleases Allah, and to be admitted by His mercy among His righteous servants. The next verse turns to Saba', and to gratitude tested again.",
+            "bn": "আয়াতটি থেকে দুটি অভ্যাস নেওয়া যায়। প্রথমটি হলো, না জানলে 'জানি না' বলা। কারও ভবিষ্যৎ, অসুখ বা মনের ইচ্ছা নিয়ে অনুমান করে তাকে জ্ঞান বলে চালিয়ে না দেওয়া। দ্বিতীয়টি হলো এমন মানুষের মতো বাঁচা, যার মেয়াদ লেখা আছে কিন্তু চোখে দেখা যায় না; যাতে মৃত্যু এসে আমাদের এমন কাজে পায়, যে কাজে থাকতেই আমরা চাইতাম। এর সঙ্গে আমরা মেলাই ২৭:১৯ আয়াতে সুলাইমান (আঃ)-এর নিজের দোয়া। সেখানে তিনি চান শোকর করার তাওফীক, আল্লাহর পছন্দের নেক আমল, আর তাঁর রহমতে নেককার বান্দাদের দলে জায়গা। পরের আয়াতে কথা ঘুরে যায় সাবার দিকে, যেখানে আবার শোকরেরই পরীক্ষা।"
+          }
+        ]
+      }
+    ]
+  },
   "34:16": {
     "sections": [
       {

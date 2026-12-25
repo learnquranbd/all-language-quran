@@ -64613,6 +64613,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Spend on those who depend on you in line with what Allah has given you: do not plead poverty from plenty, and do not despair when you have little.",
     "lessonBn": "আল্লাহ আপনাকে যা দিয়েছেন, সেই মাপে আপনার উপর নির্ভরশীলদের জন্য খরচ করুন। প্রাচুর্যে থেকে অভাবের দোহাই দেবেন না, আর হাতে অল্প থাকলে নিরাশ হবেন না।"
+  },
+  "34:14": {
+    "reflectionEn": "The wind ran at his command and the jinn built for him, yet when Allah decreed Sulayman's (AS) death, none of that power could bring the news. He stayed leaning on his staff, and the jinn, thinking him alive, kept on working. The news came from one of the smallest creatures, eating wood. When the staff gave way the truth stood open: had the jinn known the unseen, they would not have stayed on in that labour. I think of the voices I have trusted to tell me what is coming, and of the things I lean on as if nothing could ever eat through them. My own term is written too, and no one near me can read it. What am I resting my weight on today?",
+    "reflectionBn": "বাতাস চলত তাঁর হুকুমে, জিনেরা তাঁর জন্য ইমারত গড়ত। তবু আল্লাহ যখন সুলাইমান (আঃ)-এর মৃত্যুর ফয়সালা করলেন, এত ক্ষমতার কোনোটাই সে খবর দিতে পারল না। তিনি লাঠিতে ভর দিয়ে রইলেন, আর জিনেরা তাঁকে জীবিত ভেবে খেটেই চলল। খবরটা এল একেবারে ছোট এক প্রাণীর কাছ থেকে, যে কাঠ খাচ্ছিল। লাঠি ভাঙতেই সত্যটা সামনে এসে দাঁড়াল: গায়েব জানলে জিনেরা ওই খাটুনিতে পড়ে থাকত না। আমি ভাবি, সামনে কী আছে তা জানতে কত কণ্ঠে ভরসা করেছি, আর এমন কত কিছুতে ভর দিয়েছি, যেন তাতে কখনো ঘুণ ধরবে না। আমার মেয়াদও লেখা হয়ে আছে, আশপাশের কেউ তা পড়তে পারে না। আজ আমি কিসের উপর ভর দিয়ে আছি?",
+    "pointsEn": [
+      "What am I leaning on, such as my health, my income or one particular person, as though it could never give way?",
+      "Whose predictions about my future do I allow to frighten or comfort me, as if they could see what is hidden?",
+      "If my own term were to end this hour, what would it find me doing, and would I be content with that?",
+      "Do I work honestly because Allah sees me, or only while I believe that someone is watching?",
+      "When did I last pass off a guess as something I knew, and did I go back and correct it?"
+    ],
+    "pointsBn": [
+      "স্বাস্থ্য, আয় কিংবা কোনো একজন মানুষ: কিসের উপর আমি এমনভাবে ভর দিয়ে আছি, যেন তা কখনো ভাঙবে না?",
+      "আমার ভবিষ্যৎ নিয়ে কার কথায় আমি ভয় পাই বা নিশ্চিন্ত হই, যেন আড়ালের জিনিস সে দেখতে পায়?",
+      "এই মুহূর্তেই যদি আমার মেয়াদ ফুরায়, মৃত্যু আমাকে কোন কাজে পাবে? তাতে কি আমার মন সায় দেবে?",
+      "আল্লাহ দেখছেন বলে কি আমি সৎভাবে কাজ করি, নাকি শুধু ততক্ষণ, যতক্ষণ মনে হয় কেউ তাকিয়ে আছে?",
+      "শেষ কবে নিজের অনুমানকে জানা কথা বলে চালিয়ে দিয়েছি? পরে কি ফিরে গিয়ে তা শুধরে দিয়েছি?"
+    ],
+    "lessonEn": "Only Allah knows the unseen; believe no one who claims it. Thank Him for every support you lean on, rest your trust in Him, and live ready for a term you cannot see.",
+    "lessonBn": "গায়েব জানেন শুধু আল্লাহ, তাই এ দাবি যে করে তাকে বিশ্বাস করবেন না। যেসব ভরসায় ভর দিয়ে আছেন তার জন্য তাঁর শোকর করুন, আসল ভরসা রাখুন তাঁরই উপর, আর না-দেখা মেয়াদের জন্য তৈরি থাকুন।"
   }
 };
 
