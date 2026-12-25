@@ -61513,6 +61513,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep a promise to the last day of its term when the other side has kept theirs, and never hunt for an excuse or a clever reading to slip out of it.",
     "lessonBn": "অন্য পক্ষ কথা রাখলে আপনিও মেয়াদের শেষ দিন পর্যন্ত কথা রাখুন। অজুহাত বা চালাক ব্যাখ্যা খুঁজে তা থেকে সরে আসার পথ বানাবেন না।"
+  },
+  "7:169": {
+    "reflectionEn": "They had the Book. They had read it, and they knew what it asked of them. Then some goods of this nearer life came within reach, and they took them and said: it will be forgiven us. The next offer came, and they took that too. The verse does not blame them for hoping in mercy. It blames them for speaking on Allah's behalf while meaning to change nothing. I know that sentence from the inside. I have used tomorrow's forgiveness to pay for today's wrong. Real asking sounds different. It regrets, it puts the thing down, and it does not keep a hand open for the next one. The home of the Hereafter is better. Will I not use my reason?",
+    "reflectionBn": "কিতাব তাদের হাতেই ছিল। তারা তা পড়েছে, তাতে কী চাওয়া হয়েছে তা-ও জানত। তারপর এই কাছের জীবনের কিছু সামগ্রী নাগালে এল। তারা তা নিয়ে বলল, আমাদের তো মাফ করে দেওয়া হবে। আবার তেমন সুযোগ এল, সেটাও নিল। রহমতের আশা করেছে বলে আয়াত তাদের দোষ দিচ্ছে না। দোষ দিচ্ছে এ জন্য যে তারা আল্লাহর হয়ে কথা বলে দিল, অথচ নিজেরা বদলানোর কোনো ইচ্ছাই রাখল না। কথাটা আমার ভেতর থেকেই চেনা। কালকের মাফের ভরসায় আমিও আজকের গুনাহ করেছি। সত্যিকারের চাওয়া অন্য রকম। তাতে অনুতাপ থাকে, জিনিসটা নামিয়ে রাখা থাকে, পরেরটার জন্য হাত পেতে রাখা থাকে না। আখিরাতের ঘরই ভালো। আমি কি বুঝব না?",
+    "pointsEn": [
+      "Which wrong do I keep going back to while telling myself it will be forgiven?",
+      "When the same offer came round a second time, what did I do, and what does that say about how I asked forgiveness the first time?",
+      "What do I know well from the Qur'an and have quietly stopped acting on?",
+      "Whom have I criticised for something I might do myself if I had their position?",
+      "What small gain, close at hand, am I holding up against the home that lasts?"
+    ],
+    "pointsBn": [
+      "কোন গুনাহে আমি বারবার ফিরে যাই, আর নিজেকে বলি, মাফ তো হয়েই যাবে?",
+      "একই সুযোগ দ্বিতীয়বার সামনে এলে আমি কী করেছি? প্রথমবারের মাফ চাওয়াটা কেমন ছিল, তা থেকে কী বোঝা যায়?",
+      "কুরআনের কোন কথাটা আমি ভালো করেই জানি, অথচ চুপচাপ তার উপর আমল ছেড়ে দিয়েছি?",
+      "এমন কোন কাজের জন্য আমি কাউকে দোষ দিয়েছি, যা তার জায়গায় থাকলে হয়তো আমিও করতাম?",
+      "হাতের কাছের কোন ছোট লাভটাকে আমি চিরস্থায়ী ঘরের পাশে রেখে মাপছি?"
+    ],
+    "lessonEn": "Ask forgiveness as someone who is sorry: regret the wrong, put it down and mean not to go back. Do not turn Allah's mercy into permission for the next one.",
+    "lessonBn": "মাফ চান অনুতপ্ত মানুষের মতো: ভুলের জন্য অনুতাপ করুন, তা ছেড়ে দিন, আর না ফেরার সংকল্প করুন। আল্লাহর রহমতকে পরের গুনাহের অনুমতি বানাবেন না।"
   }
 };
 

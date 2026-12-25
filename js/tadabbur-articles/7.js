@@ -15575,6 +15575,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:169": {
+    "sections": [
+      {
+        "h": {
+          "en": "Heirs to a Trust",
+          "bn": "আমানতের উত্তরাধিকারী"
+        },
+        "p": [
+          {
+            "en": "Fa-khalafa min ba'dihim khalfun warithu l-kitab: then after them came successors who inherited the Book. The verse before had left a mixed people, some righteous and some below that, tested with good times and hard ones so that they might turn back (7:168). Ibn Kathir hears the change at once. After a generation that held both the righteous and the corrupt, he says, another came with no good in it.",
+            "bn": "ফাখালাফা মিম বা'দিহিম খালফুন ওয়ারিসুল কিতাব: তারপর তাদের পরে এল এমন উত্তরসূরি, যারা কিতাবের উত্তরাধিকারী হলো। আগের আয়াতে মানুষগুলো ছিল মিশ্র, কেউ নেককার, কেউ তার চেয়ে নিচে। ভালো আর কঠিন দুই রকম সময় দিয়ে তাদের পরীক্ষা করা হয়েছিল, যেন তারা ফিরে আসে (৭:১৬৮)। ইবনু কাসীর বদলটা সঙ্গে সঙ্গেই ধরেন। যে প্রজন্মে নেককার আর বদকার দুই-ই ছিল, তার পরে এল আরেক প্রজন্ম, যার মধ্যে কোনো কল্যাণ ছিল না।"
+          },
+          {
+            "en": "What came into their hands was a trust. Al-Baghawi says the Book is the Torah, and that it passed to them from their fathers. Qatada, in at-Tabari, looks further back: they inherited it after their prophets and messengers, and it was Allah who made them its heirs and gave them a charge. As-Sa'di adds the power that came with it. People now turned to them to learn what the Book said, and they handled it by their own desires. Those who do hold fast to it come next, in 7:170.",
+            "bn": "হাতে যা এল, তা ছিল আমানত। বাগাভী বলেন, কিতাবটি তাওরাত, বাপ-দাদার কাছ থেকে তা এদের কাছে পৌঁছেছিল। তাবারীর বর্ণনায় কাতাদা আরও পেছনে তাকান: নবী-রাসূলদের পরে এরা কিতাবের উত্তরাধিকার পায়, আল্লাহই তাদের ওয়ারিস বানান আর তাদের উপর দায়িত্ব দেন। সা'দী মনে করিয়ে দেন, সঙ্গে ক্ষমতাও এসেছিল। কিতাবে কী আছে তা জানতে মানুষ এখন এদের কাছেই আসত, আর এরা তা কাজে লাগাত নিজের খেয়াল-খুশিমতো। কিতাব যারা সত্যিই আঁকড়ে ধরে, তাদের কথা আসে ঠিক পরেই, ৭:১৭০ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Milk Left Too Long",
+          "bn": "মশকে পড়ে থাকা দুধ"
+        },
+        "p": [
+          {
+            "en": "A missing vowel usually turns the word into a reproach. At-Tabari says that khalaf, with a vowel on the lam, comes mostly in praise, and khalf, without it, mostly in blame, though each is sometimes used for the other; the reflection on 19:59 meets the same pair. Then he offers a guess about the origin. When the word is used of corruption, he supposes, it comes from what was said of milk: khalafa l-laban, it soured from being left so long in the skin that it spoiled. The corrupt man is likened to that.",
+            "bn": "একটা স্বরচিহ্ন না থাকলে শব্দটা সাধারণত নিন্দা হয়ে যায়। তাবারী বলেন, লামে যবর দিয়ে খালাফ বেশির ভাগ সময় প্রশংসায় আসে, আর লাম সাকিন রেখে খালফ আসে নিন্দায়। তবে কখনো কখনো একটার জায়গায় অন্যটাও চলে। ১৯:৫৯ আয়াতের আলোচনায়ও এই জোড়া এসেছে। এরপর তিনি শব্দটার উৎস নিয়ে একটা অনুমান করেন। নষ্ট মানুষ বোঝাতে শব্দটা এসেছে সম্ভবত দুধের কথা থেকে: খালাফাল লাবান, মানে মশকে অনেক দিন পড়ে থেকে দুধ টকে নষ্ট হয়ে গেছে। নষ্ট মানুষকে তারই সঙ্গে তুলনা করা হলো।"
+          },
+          {
+            "en": "Two lines of poetry show both uses, and at-Tabari and al-Qurtubi quote them both. Labid grieves: gone are those in whose shelter one could live, and I am left among a khalf like the skin of the mangy. Hassan ibn Thabit uses the same unvowelled form with pride: ours was the first step toward you, and our khalf follows the first of us in obeying Allah (our translations). So the form alone condemns nobody. Al-Qurtubi looks to the verse and says that blame is what it intends. The picture of the milk fits: these heirs were given something good, and it was left standing.",
+            "bn": "দুই রকম ব্যবহারেরই সাক্ষী আছে কবিতায়, আর দুটি পঙ্ক্তিই এনেছেন তাবারী ও কুরতুবী। লাবীদের আক্ষেপ: যাদের ছায়ায় একজন মানুষ বাঁচতে পারত তারা চলে গেছে, আমি পড়ে আছি এমন এক খালফের মধ্যে, যা খোসপাঁচড়াওয়ালার চামড়ার মতো। আর হাসসান ইবনু সাবিত একই সাকিন রূপ আনেন গর্বের সঙ্গে: আপনার দিকে প্রথম কদম আমাদেরই, আর আমাদের খালফ আল্লাহর আনুগত্যে আমাদের প্রথমদের অনুসারী (আমাদের অনুবাদ)। তাই শুধু শব্দের রূপ দেখে কাউকে দোষী বলা যায় না। কুরতুবী তাকান আয়াতের দিকে, আর বলেন, এখানে উদ্দেশ্য নিন্দাই। দুধের ছবিটাও এখানে মানায়: এই উত্তরাধিকারীরা ভালো জিনিসই পেয়েছিল, শুধু তা পড়ে থেকেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Passage Follows",
+          "bn": "কাদের কথা চলছে এখানে"
+        },
+        "p": [
+          {
+            "en": "The commentators do not agree on who these heirs were. Al-Qurtubi reports from the commentators that they are the Jews, who read the Book of Allah and learned it, then went against its ruling; al-Baghawi and al-Muyassar say the same. Mujahid, in at-Tabari and Ibn Kathir, says they are the Christians. At-Tabari finds the first closer, and his reason is the setting. The verses before are about the Children of Israel, the verses after are about them as well, and nothing in this verse points the report towards anyone else.",
+            "bn": "এই উত্তরসূরিরা কারা, তা নিয়ে মুফাসসিরদের মত এক নয়। কুরতুবী মুফাসসিরদের কথা হিসেবে আনেন, এরা ইয়াহুদী; আল্লাহর কিতাব পড়েছে, শিখেছে, তারপর তার হুকুমের উল্টো চলেছে। বাগাভী ও মুয়াসসারও তা-ই বলেন। তাবারী ও ইবনু কাসীরের বর্ণনায় মুজাহিদ বলেন, এরা নাসারা। তাবারীর কাছে প্রথম মতটাই বেশি কাছের, আর তাঁর যুক্তি হলো আয়াতের আগে-পরের কথা। আগের আয়াতগুলো বনী ইসরাঈলকে নিয়ে, পরেরগুলোও তাদের নিয়ে, আর এ আয়াতে এমন কিছু নেই যা কথাটাকে অন্য কারও দিকে ঘুরিয়ে দেয়।"
+          },
+          {
+            "en": "Others leave the circle wider. After citing Mujahid, Ibn Kathir adds that it may be more general than that. Al-Qurtubi relays, as something said, that a later clause belongs to a particular time and place: if goods like it come to them speaks of the Jews of Madinah in the Prophet's ﷺ own day, who would take it as their forebears had. This reflection settles none of these. What the verse itself gives is a description, four things a person can be seen to do: inherit, take, excuse himself, and take again.",
+            "bn": "কেউ কেউ পরিসরটা খোলা রাখেন। মুজাহিদের কথা আনার পর ইবনু কাসীর যোগ করেন, কথাটা এর চেয়ে ব্যাপকও হতে পারে। কুরতুবী আবার 'বলা হয়' বলে একটা মত আনেন, যাতে পরের একটি কথা নির্দিষ্ট সময় আর জায়গার সঙ্গে বাঁধা: তেমন সামগ্রী আবার এলে, এই কথাটা নবী ﷺ-এর নিজের যুগের মদীনার ইয়াহুদীদের নিয়ে; পূর্বপুরুষেরা যেমন নিয়েছিল, তারাও তেমন নিত। এই আলোচনা কোনো মতকেই চূড়ান্ত করছে না। আয়াত নিজে যা দেয় তা একটা বর্ণনা, মানুষের চারটি কাজ যা চোখে দেখা যায়: উত্তরাধিকার পাওয়া, নেওয়া, অজুহাত দেওয়া, আবার নেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Near, Low and Passing",
+          "bn": "কাছের, নীচু আর ক্ষণস্থায়ী"
+        },
+        "p": [
+          {
+            "en": "Ya'khudhuna 'arada hadha l-adna: they take the passing goods of this nearer life. Al-Baghawi and al-Qurtubi explain 'arad as the goods of the world. Ma'arif al-Qur'an hears impermanence in the word, since 'arad is also used for what cannot appear on its own, as colour needs something else to show itself. It gives al-adna two possible roots, nearness or lowness. At-Tabari takes the first and sets it against its opposite: nearer than what is deferred and farther off.",
+            "bn": "ইয়া'খুযূনা আরাদা হাযাল আদনা: তারা এই কাছের জীবনের ক্ষণস্থায়ী সামগ্রী নিয়ে নেয়। বাগাভী ও কুরতুবীর ব্যাখ্যায় আরাদ মানে দুনিয়ার মালসামান। মাআরিফুল কুরআন শব্দটির ভেতরেই অস্থায়িত্ব শোনে, কারণ আরাদ এমন জিনিসকেও বলে যা নিজে নিজে দেখা দিতে পারে না, যেমন রং ফুটতে হলে অন্য কিছুর গায়ে ফুটতে হয়। আদনা শব্দের সম্ভাব্য উৎস সেখানে দুটি: কাছে থাকা, অথবা নীচতা। তাবারী প্রথমটি নেন, আর তাকে রাখেন তার উল্টোটার সামনে: যা পরে আসবে আর আরও দূরে, তার চেয়ে এটা কাছের।"
+          },
+          {
+            "en": "What did they take? Most of the commentaries read here answer: bribes. At-Tabari says they were bribed over Allah's rulings. As-Sa'di describes money offered to them for untrue fatwas and judgments, until bribery spread among them, and Ma'arif al-Qur'an adds altering the text of the Torah for payment. How two books served this trade, in Ibn Zayd's telling, is at 2:75. Some early voices read it more widely. Sa'id ibn Jubayr says simply: sins. Ibn 'Abbas (RA), in at-Tabari, says they took what they came upon and left what they wished, lawful or unlawful.",
+            "bn": "কী নিত তারা? এখানে পড়া বেশির ভাগ তাফসীরের জবাব: ঘুষ। তাবারী বলেন, আল্লাহর বিধানের ফয়সালা নিয়ে তাদের ঘুষ দেওয়া হতো। সা'দী দেখান, অসত্য ফতোয়া আর রায়ের জন্য তাদের সামনে টাকা ধরা হতো, এভাবে তাদের মধ্যে ঘুষ ছড়িয়ে পড়ে। মাআরিফুল কুরআন যোগ করে, টাকার বিনিময়ে তাওরাতের কথাও তারা বদলে দিত। ইবনু যায়দের বর্ণনায় এ কারবারে দুই কিতাব কীভাবে কাজে লাগত, তা আছে ২:৭৫ আয়াতের আলোচনায়। প্রথম যুগের কেউ কেউ অর্থটা আরও চওড়া করেন। সাঈদ ইবনু জুবায়র সোজা বলেন: গুনাহ। তাবারীর বর্ণনায় ইবনু আব্বাস (রাঃ) বলেন, হালাল হোক বা হারাম, যা হাতে পেত তা নিত, আর যা ইচ্ছা ছেড়ে দিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pardon They Gave Themselves",
+          "bn": "নিজেরাই নিজেদের দেওয়া মাফ"
+        },
+        "p": [
+          {
+            "en": "Wa-yaquluna sa-yughfaru lana: and they say, it will be forgiven us. Sa'id ibn Jubayr describes a circle: they commit the sin, then ask Allah to forgive it, and when that sin presents itself they take it. Mujahid says nothing of this world came into their view but they took it, lawful or unlawful, while wishing for forgiveness, and if they found the like of it the next day they took that. Qatada calls it vain wishes laid upon Allah, and a delusion by which they deceived themselves.",
+            "bn": "ওয়া ইয়াকূলূনা সাইউগফারু লানা: আর তারা বলে, আমাদের তো মাফ করে দেওয়া হবে। সাঈদ ইবনু জুবায়র দেখান একটা ঘুরপাক: তারা গুনাহ করে, তারপর আল্লাহর কাছে মাফ চায়, আর সেই গুনাহ আবার সামনে এলে আবার ধরে। মুজাহিদ বলেন, দুনিয়ার যা-ই তাদের চোখে পড়ত, হালাল হোক বা হারাম, তারা নিয়ে নিত, সঙ্গে থাকত মাফ পাওয়ার আশা; পরদিন তেমন কিছু পেলে সেটাও নিত। কাতাদা একে বলেন আল্লাহর উপর চাপানো অলীক আশা, আর এমন ধোঁকা যা তারা নিজেদেরই দিত।"
+          },
+          {
+            "en": "Was this asking for forgiveness at all? As-Sa'di says it was not. They admitted that what they did was a sin, yet the words were empty, because real asking would have brought regret for what they had done and a resolve not to return to it. Al-Qurtubi finds the proof in the next clause, wa-in ya'tihim 'aradun mithluhu ya'khudhuh: and if goods like it come to them, they take it. That shows they were not repenting, he says, and only a person who has quit and regretted says, we will be forgiven. At-Tabari calls them people of persistence, not of return.",
+            "bn": "এটা কি আদৌ মাফ চাওয়া ছিল? সা'দীর জবাব, না। কাজটা যে গুনাহ, তা তারা মানত, তবু কথাটার ভেতর ছিল ফাঁকা। সত্যিই মাফ চাইলে যা করেছে তার জন্য অনুতাপ আসত, সেদিকে আর না ফেরার সংকল্পও থাকত। কুরতুবী প্রমাণ পান ঠিক পরের কথায়, ওয়া ইন ইয়া'তিহিম আরাদুম মিসলুহূ ইয়া'খুযূহ: তেমন সামগ্রী আবার এলে আবার নেয়। তাঁর মতে, এতেই বোঝা যায় তারা তওবা করছিল না; 'আমাদের মাফ করা হবে' কেবল সে-ই বলে, যে গুনাহ ছেড়েছে আর অনুতপ্ত হয়েছে। তাবারী এদের বলেন গুনাহে অনড় থাকা লোক, ফিরে আসার লোক নয়।"
+          },
+          {
+            "en": "None of this narrows Allah's mercy. Ma'arif al-Qur'an says in the same passage that His forgiveness is always there for those who see their error, turn to their Lord with remorse and firmly promise not to repeat it. What it calls self-deception is persisting in the sin and claiming the pardon. Ibn Kathir shows the habit from inside: they kept putting themselves off with a promise of repentance, and whenever something like the first appeared, they fell into it. How open the door is for whoever does turn back is told at 7:153.",
+            "bn": "এতে আল্লাহর রহমত ছোট হয়ে যায় না। একই আলোচনায় মাআরিফুল কুরআন বলে, যারা নিজের ভুল চেনে, অনুতাপ নিয়ে রবের দিকে ফেরে আর তা আর না করার পাকা কথা দেয়, তাদের জন্য তাঁর মাফ সব সময়ই আছে। গুনাহ চালিয়ে যাওয়া আর সঙ্গে মাফের দাবি করা, একেই সে বলে আত্মপ্রবঞ্চনা। অভ্যাসটা ভেতর থেকে কেমন, তা দেখান ইবনু কাসীর: তওবা করব, এই কথা দিয়ে তারা নিজেদের ঠেকিয়ে রাখত, আর আগের মতো কিছু চোখে পড়লেই তাতে পড়ে যেত। যে সত্যিই ফেরে, তার জন্য দরজা কতটা খোলা, তা আছে ৭:১৫৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Critic Became Judge",
+          "bn": "নিন্দুক যখন বিচারকের আসনে"
+        },
+        "p": [
+          {
+            "en": "As-Suddi, in at-Tabari and Ibn Kathir, tells a story behind the clause. Whenever a judge was appointed among the Children of Israel, he says, he took bribes. The best of them met and took pledges from each other to stop it. Then a man of theirs was made judge, and he took bribes. What is the matter with you, he was asked, taking bribes in judgment? He answered: I will be forgiven. The rest found fault with him for what he had done.",
+            "bn": "তাবারী ও ইবনু কাসীরের বর্ণনায় সুদ্দী এই কথার পেছনের একটা ঘটনা শোনান। তিনি বলেন, বনী ইসরাঈলের মধ্যে যাকেই কাজি বানানো হতো, সে ঘুষ নিত। তাদের ভালো মানুষেরা একত্র হয়ে একে অন্যের কাছ থেকে অঙ্গীকার নিলেন, এ কাজ বন্ধ করতে হবে। তারপর তাদেরই একজন কাজি হলো, আর সে-ও ঘুষ নিল। তাকে জিজ্ঞেস করা হলো, তোমার হলো কী, বিচার করতে বসে ঘুষ নিচ্ছ? সে জবাব দিল, আমাকে মাফ করে দেওয়া হবে। বাকিরা তার এ কাজের নিন্দা করল।"
+          },
+          {
+            "en": "Then that judge died, or was removed, and a man who used to condemn him was put in his place. He took bribes too. So as-Suddi hears the clause turning to the others: if the goods of this world came to them, they would take them. This is his own account, with no words of the Prophet ﷺ in it. It shows where criticism is tested. The critics were right about the bribe. What they had not yet learned was what they would do when the same seat, and the same offer, were theirs.",
+            "bn": "এরপর সেই কাজি মারা গেল, কিংবা তাকে সরানো হলো। তার জায়গায় বসানো হলো এমন একজনকে, যে আগে তার নিন্দা করত। সে-ও ঘুষ নিল। তাই সুদ্দীর কাছে কথাটা ঘুরে যায় অন্যদের দিকে: দুনিয়ার সামগ্রী তাদের সামনে এলে তারাও নেবে। এটা তাঁর নিজের বর্ণনা, নবী ﷺ-এর কোনো কথা এতে নেই। সমালোচনার পরীক্ষা কোথায় হয়, ঘটনাটা তা দেখায়। ঘুষ নিয়ে নিন্দুকদের কথা ঠিকই ছিল। তারা শুধু তখনো জানত না, একই আসন আর একই প্রস্তাব নিজের হাতে এলে কী করবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words Laid on Allah",
+          "bn": "আল্লাহর নামে বসানো কথা"
+        },
+        "p": [
+          {
+            "en": "A-lam yu'khadh 'alayhim mithaqu l-kitab: was not the covenant of the Book taken from them, that they would say nothing about Allah but the truth? At-Tabari explains it as the pledges Allah took from the Children of Israel to uphold the Torah and act by it, to ascribe to Him only what He sent down to Musa (AS), and not to lie about Him. Ibn Kathir links it to the covenant to make the truth clear to people, told at 3:187.",
+            "bn": "আলাম ইউ'খায আলাইহিম মীসাকুল কিতাব: কিতাবের অঙ্গীকার কি তাদের কাছ থেকে নেওয়া হয়নি যে আল্লাহর ব্যাপারে তারা সত্য ছাড়া কিছু বলবে না? তাবারী তা খুলে বলেন: বনী ইসরাঈলের কাছ থেকে আল্লাহ কথা নিয়েছিলেন যে তারা তাওরাত কায়েম রাখবে, তার উপর আমল করবে, মূসা (আঃ)-এর উপর তিনি যা নাযিল করেছেন তা ছাড়া কিছু তাঁর নামে বলবে না, আর তাঁর নামে মিথ্যা বলবে না। ইবনু কাসীর একে মেলান মানুষের কাছে সত্য খুলে বলার সেই অঙ্গীকারের সঙ্গে, যার কথা আছে ৩:১৮৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Which untruth is meant? Ibn 'Abbas (RA), through Ibn Jurayj, says: what they made binding on Allah, forgiveness for sins they kept returning to and did not repent of. Al-Baghawi reads it alike, and adds that the Torah holds no promise of forgiveness with persistence. Ibn Zayd, in al-Qurtubi, says it means the rulings they gave. Al-Qurtubi himself hears a stress on truth in law and judgment, so that judges do not lean to falsehood for bribes, and says the same duty binds us. On the first reading, it will be forgiven us is no light remark. It is a claim about Allah.",
+            "bn": "কোন মিথ্যার কথা বলা হচ্ছে? ইবনু জুরায়জের সূত্রে ইবনু আব্বাস (রাঃ) বলেন: যে গুনাহে তারা বারবার ফিরে যেত আর তওবা করত না, তার মাফ তারা আল্লাহর উপর আবশ্যক বানিয়ে নিয়েছিল। বাগাভীও এই অর্থ নেন, আর যোগ করেন, গুনাহে অনড় থেকেও মাফ মিলবে, তাওরাতে এমন কোনো ওয়াদা নেই। কুরতুবীর বর্ণনায় ইবনু যায়দ বলেন, কথাটা তাদের দেওয়া রায় নিয়ে। কুরতুবী নিজে এখানে শোনেন বিধান ও বিচারে সত্য বলার জোর তাগিদ, যেন বিচারক ঘুষ খেয়ে মিথ্যার দিকে না ঝোঁকে; একই দায়িত্ব আমাদের উপরও আছে। প্রথম মতটি ধরলে 'আমাদের মাফ করা হবে' আর হালকা কথা থাকে না। এটা আল্লাহর ব্যাপারে একটা দাবি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Studied, Taught, or Worn Away",
+          "bn": "পড়া, শেখানো, নাকি মুছে ফেলা"
+        },
+        "p": [
+          {
+            "en": "Wa-darasu ma fihi: and they studied what was in it. At-Tabari joins this to the opening: they inherited the Book, read it, knew it, and left off acting on it. For al-Baghawi, studying a book is reading and pondering it time after time, so they remembered. As-Sa'di draws out the weight: nothing in it was unclear to them, they acted deliberately and with open eyes, and that makes the sin greater. Ibn Zayd, in at-Tabari, reads the verb as teaching what is in the Book, and recites 3:79.",
+            "bn": "ওয়া দারাসূ মা ফীহ: আর তাতে যা আছে তা তারা পড়েছে। তাবারী কথাটা জোড়েন আয়াতের শুরুর সঙ্গে: তারা কিতাবের উত্তরাধিকার পেল, পড়ল, জানল, তারপর আমল ছেড়ে দিল। বাগাভীর কাছে কিতাব পড়া মানে বারবার তা পড়া আর তা নিয়ে ভাবা, তাই কথাগুলো তাদের মনেই ছিল। সা'দী এর ভারটা দেখান: তাদের কাছে এতে কিছুই অস্পষ্ট ছিল না, তারা জেনেশুনে, চোখ খোলা রেখে এ কাজ করেছে, আর এতে গুনাহ আরও বড় হয়। তাবারীর বর্ণনায় ইবনু যায়দ ক্রিয়াটিকে নেন কিতাবে যা আছে তা শেখানোর অর্থে, আর ৩:৭৯ আয়াত পড়েন।"
+          },
+          {
+            "en": "Al-Qurtubi relays a very different sense from some scholars. Arabs say darasati r-rihu l-athar, the wind wiped out the traces, and writing that has faded is called daris. On this reading they erased the Book by no longer acting on it or understanding it, and he finds that in keeping with 2:101, where a party threw the Book of Allah behind their backs. No ink has to fade for this to happen. A page can be recited every day and still wear away in the life of the person reciting it.",
+            "bn": "কুরতুবী কিছু আলেমের কাছ থেকে একেবারে অন্য এক অর্থ আনেন। আরবরা বলে, দারাসাতির রীহুল আসার, বাতাস চিহ্নগুলো মুছে দিয়েছে; আর যে লেখা মুছে গেছে তাকে বলে দারিস। এই অর্থে তারা আমল আর বোঝা দুটোই ছেড়ে দিয়ে কিতাবকে মুছে ফেলেছে। তাঁর মতে এ অর্থ ২:১০১ আয়াতের সঙ্গে মেলে, যেখানে একদল আল্লাহর কিতাব পিঠের পেছনে ছুড়ে ফেলেছিল। এমনটা ঘটতে কালি মোছার দরকার হয় না। একটা পাতা রোজ তিলাওয়াত হতে পারে, তবু যে পড়ছে তার জীবন থেকে তা মুছে যেতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hope That Does Its Work",
+          "bn": "যে আশা কাজও করে"
+        },
+        "p": [
+          {
+            "en": "Under the words it will be forgiven us, al-Baghawi brings a hadith with his own chain from Shaddad ibn Aws (RA). At-Tirmidhi records it (2459) and calls it hasan: \"The shrewd person is he who calls himself to account and works for what is after death, and the incapable person is he who lets his self follow its desire and lays wishes upon Allah\" (our translation). At-Tirmidhi explains the first part as reckoning with oneself in this world before the reckoning on the Day of Resurrection. The last verb is the one Qatada used of these heirs: they wished.",
+            "bn": "'আমাদের মাফ করা হবে' কথাটার ব্যাখ্যায় বাগাভী নিজের সনদে শাদ্দাদ ইবনু আওস (রাঃ) থেকে একটি হাদিস আনেন। তিরমিযী সেটি বর্ণনা করেছেন (২৪৫৯) আর একে হাসান বলেছেন: \"বুদ্ধিমান সে, যে নিজের হিসাব নেয় আর মৃত্যুর পরের জন্য আমল করে; আর অক্ষম সে, যে নিজের নফসকে তার খেয়াল-খুশির পেছনে চলতে দেয় আর আল্লাহর উপর আশা-আকাঙ্ক্ষা চাপায়\" (আমাদের অনুবাদ)। প্রথম অংশের ব্যাখ্যায় তিরমিযী বলেন, এর মানে কিয়ামতের দিনের হিসাবের আগে দুনিয়াতেই নিজের হিসাব নেওয়া। শেষের ক্রিয়াটি কাতাদা এই উত্তরাধিকারীদের বেলায়ও ব্যবহার করেছিলেন: তারা আশা-আকাঙ্ক্ষা করেছিল।"
+          },
+          {
+            "en": "One thing has to be said clearly. The verse describes what some heirs of the Book did, and the sources differ over who they were. It licenses nothing against any Jew or Christian, or any other person or community, living today. Al-Qurtubi turns it on the reader instead: this description, for which Allah blamed them, is found among us. He names nobody, and neither does this reflection.",
+            "bn": "একটা কথা পরিষ্কার করে বলা দরকার। কিতাবের কিছু উত্তরাধিকারী কী করেছিল, আয়াত তারই বর্ণনা দেয়, আর তারা কারা, তা নিয়ে সূত্রগুলোর মধ্যে মতভেদ আছে। আজকের কোনো ইয়াহুদী বা নাসারার বিরুদ্ধে, কিংবা অন্য কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কুরতুবী বরং আয়াতটি ঘুরিয়ে ধরেন পাঠকের দিকে: যে বৈশিষ্ট্যের জন্য আল্লাহ তাদের নিন্দা করেছেন, তা আমাদের মধ্যেও আছে। তিনি কারও নাম নেননি, এই আলোচনাও নিচ্ছে না।"
+          },
+          {
+            "en": "The verse ends by weighing: the home of the Hereafter is better for those who fear Allah; will you not use reason? As-Sa'di says the special mark of reason is to look at outcomes. So I can put the question to a single habit. Which wrong do I leave unrepented because I have already told myself how it will end? Asking forgiveness tonight means regretting it, setting it down, and deciding now what I will do when the same offer returns.",
+            "bn": "আয়াত শেষ হয় ওজন করে দেখার ডাকে: যারা তাকওয়া অবলম্বন করে তাদের জন্য আখিরাতের ঘরই ভালো; তোমরা কি বুঝবে না? সা'দী বলেন, বুদ্ধির আসল বৈশিষ্ট্য পরিণামের দিকে তাকানো। তাই প্রশ্নটা আমি নিজের একটা অভ্যাসকে করতে পারি। কোন গুনাহ থেকে আমি তওবা করছি না, শুধু এ কারণে যে শেষটা কী হবে তা নিজেকে আগেই বলে রেখেছি? আজ রাতে মাফ চাওয়া মানে কাজটার জন্য অনুতপ্ত হওয়া, তা ছেড়ে দেওয়া, আর একই প্রস্তাব আবার এলে কী করব, তা এখনই ঠিক করে ফেলা।"
+          }
+        ]
+      }
+    ]
+  },
   "7:170": {
     "sections": [
       {
