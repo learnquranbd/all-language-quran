@@ -2279,6 +2279,174 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Invitation Answers the Talk",
+          "bn": "কানাঘুষার জবাবে দাওয়াত"
+        },
+        "p": [
+          {
+            "en": "In 12:30 some women of the city talked about the wife of al-'Aziz, and that talk has its own reflection there. Here it reaches her. The verse is thirty-two words long in Arabic, and it moves by its verbs. Five are hers: she heard, she sent for them, she prepared, she gave, she said. Four belong to her guests: they saw him, they held him great, they cut their hands, they said. Between the two sets stands one command, addressed to Yusuf (AS): come out before them.",
+            "bn": "১২:৩০ আয়াতে নগরীর কয়েকজন নারী আযীযের স্ত্রীকে নিয়ে কথা বলছিল। সে আলোচনা ওই আয়াতের পাতায় আছে। এখানে কথাটা তার কানে পৌঁছাল। আরবিতে আয়াতটি ৩২টি শব্দের, আর এটি এগোয় ক্রিয়ার পায়ে পায়ে। পাঁচটি ক্রিয়া তার: সে শুনল, ডেকে পাঠাল, আয়োজন করল, দিল, বলল। চারটি অতিথিদের: তারা তাঁকে দেখল, তাঁকে মহান মনে করল, নিজেদের হাত কাটল, আর বলল। দুই দলের মাঝখানে একটিমাত্র আদেশ, ইউসুফ (আঃ)-কে বলা: ওদের সামনে বেরিয়ে এসো।"
+          },
+          {
+            "en": "None of the eight commentaries read here records an occasion of revelation for this verse; its setting is the story itself. The verse gives no names and does not say how many guests came. Several commentaries relay further reports about the gathering. This reflection leaves them aside, because the Qur'an draws the scene in a few strokes and keeps its weight for the last sentence, what the guests say about Yusuf (AS).",
+            "bn": "এখানে পড়া আটটি তাফসীরের কোনোটিতেই এ আয়াত নাযিলের আলাদা কোনো উপলক্ষ্যের কথা নেই। কাহিনিটাই এর পটভূমি। আয়াতে কারও নাম নেই, কতজন অতিথি এসেছিল তা-ও বলা হয়নি। কয়েকটি তাফসীরে মজলিসটি নিয়ে বাড়তি কিছু বর্ণনা আছে। এ আলোচনায় সেগুলো আনা হলো না। কারণ কুরআন দৃশ্যটা এঁকেছে অল্প কয়েকটি আঁচড়ে, আর সবটুকু ভার রেখেছে শেষ বাক্যটির জন্য, ইউসুফ (আঃ) সম্পর্কে অতিথিদের মুখের কথাটির জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Call Talk a Scheme?",
+          "bn": "মুখের কথাকে মাকর বলা কেন?"
+        },
+        "p": [
+          {
+            "en": "The verse calls their words makr, scheming, and the commentators explain the word. The plainest answer is that it simply means what they said. At-Tabari reports from as-Suddi bi-qawlihinna, their saying, and from Qatada bi-hadithihinna, their talk. Al-Qurtubi and the Muyassar put the fault into the gloss: their backbiting of her, and their artfulness in finding blame. Ma'arif al-Qur'an says they had planned no trick against her, but because they spoke ill of her in secret, it was called makr.",
+            "bn": "আয়াত তাদের কথাকে বলেছে মাকর, অর্থাৎ চক্রান্ত। তাফসীরকারেরা শব্দটির ব্যাখ্যা দেন। সবচেয়ে সোজা ব্যাখ্যা হলো, এর মানে স্রেফ তাদের কথা। তাবারী সুদ্দী থেকে বর্ণনা করেন বি-কাওলিহিন্না, তাদের বলা কথা। কাতাদা থেকে আনেন বি-হাদীসিহিন্না, তাদের আলাপ। কুরতুবী ও মুয়াসসার অর্থের ভেতরেই দোষটা ধরিয়ে দেন: আড়ালে তার গীবত, আর তাকে দোষী করার নানা কৌশল। মাআরিফুল কুরআন বলে, তারা তার বিরুদ্ধে কোনো ফন্দি আঁটেনি। তবে গোপনে তার বদনাম করেছিল বলেই একে মাকর বলা হয়েছে।"
+          },
+          {
+            "en": "Ibn Ishaq, in at-Tabari, hears a purpose in it, one the reflection on 12:30 has already met: they had heard Yusuf's beauty described, and they said what they said as a device, so that she would let them see him. As-Sa'di reads it the same way. Their aim was not merely to blame her, but to reach a sight of him through these words. Al-Baghawi and al-Qurtubi add another view, introduced with it is said: she had trusted them with her secret, and they spread it.",
+            "bn": "তাবারীর বর্ণনায় ইবন ইসহাক কথাগুলোর পেছনে একটা উদ্দেশ্য দেখেন, যা ১২:৩০ আয়াতের আলোচনাতেও এসেছে। ইউসুফ (আঃ)-এর সৌন্দর্যের কথা তাদের কানে এসেছিল। তারা কথাটা তুলেছিল কৌশল করে, যাতে সে তাঁকে তাদের সামনে আনে। সাদীও তা-ই বোঝেন: শুধু তাকে দোষ দেওয়া তাদের লক্ষ্য ছিল না, এ কথার সূত্র ধরে তারা তাঁকে দেখার সুযোগ চাইছিল। বাগাভী ও কুরতুবী 'বলা হয়' বলে আরেকটি মত যোগ করেন: সে বিশ্বাস করে তাদের কাছে নিজের গোপন কথা বলেছিল, আর তারা তা ছড়িয়ে দেয়।"
+          },
+          {
+            "en": "The verse does not choose between these. What they share is smaller and nearer to us: these were words about a woman who was not present, and they did not stay where they were spoken. Whoever talks about an absent person rarely controls where the sentence ends up. Here it came back as an invitation, courteous on its surface, with a purpose the guests did not know.",
+            "bn": "আয়াত এগুলোর কোনো একটিকে বেছে দেয় না। তবে সবগুলোর মধ্যে একটা মিল আছে, ছোট কিন্তু আমাদের খুব কাছের। কথাগুলো ছিল এমন এক নারীকে নিয়ে, যে সেখানে ছিল না। আর যেখানে বলা হয়েছিল, কথাগুলো সেখানে থেমে থাকেনি। অনুপস্থিত মানুষকে নিয়ে কিছু বললে তা কোথায় গিয়ে ঠেকবে, সে লাগাম বক্তার হাতে থাকে না। এখানে তা ফিরে এল দাওয়াত হয়ে। বাইরে সৌজন্য, ভেতরে এমন উদ্দেশ্য, যা অতিথিরা জানত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Seat and the Knives",
+          "bn": "আসন আর হাতে হাতে ছুরি"
+        },
+        "p": [
+          {
+            "en": "She made ready for them a muttaka'. At-Tabari explains it as a sitting place for a meal, with the cushions people lean on, and relates from Ibn 'Abbas (RA) a single word for it: majlisan, a sitting place. An-Nahhas, quoted by al-Qurtubi, calls that report the soundest thing said about it. As-Sa'di describes a place laid with spreads and cushions, along with the good food that goes with such a gathering.",
+            "bn": "সে তাদের জন্য তৈরি করল মুত্তাকা। তাবারীর ব্যাখ্যায় এটি খাবারের মজলিস, সঙ্গে হেলান দেওয়ার বালিশ। ইবন আব্বাস (রাঃ) থেকে তিনি এর এক শব্দের অর্থ আনেন: মাজলিসান, বসার জায়গা। কুরতুবীর উদ্ধৃতিতে নাহহাস বলেন, এ শব্দ নিয়ে যত কথা আছে, তার মধ্যে এই বর্ণনাই সবচেয়ে সঠিক। সাদী ছবিটা আঁকেন এভাবে: নানা রকম বিছানা আর বালিশে সাজানো জায়গা, সঙ্গে এমন মজলিসের উপযোগী সুস্বাদু খাবার।"
+          },
+          {
+            "en": "Others took the word to mean the food itself; at-Tabari reports this from Mujahid, Qatada, Ibn Ishaq and others. Al-Baghawi explains the step: people who sit down to eat lean on cushions, so the food borrowed the name. Some named the dish. A report from Ibn 'Abbas (RA) through Mujahid says citron, and ad-Dahhak says anything that is cut with a knife.",
+            "bn": "অন্যদের মতে শব্দটির অর্থ খোদ খাবার। তাবারী মতটি বর্ণনা করেন মুজাহিদ, কাতাদা, ইবন ইসহাক ও আরও কয়েকজন থেকে। খাবারের নাম মুত্তাকা হলো কীভাবে, বাগাভী তা বুঝিয়ে দেন: খেতে বসে মানুষ বালিশে হেলান দেয়, তাই খাবারই ধার নিয়েছে হেলানের নাম। কেউ কেউ খাবারটির নামও বলেছেন। মুজাহিদের সূত্রে ইবন আব্বাস (রাঃ) থেকে এক বর্ণনায় আছে উতরুজ, লেবুজাতীয় এক ফল। দাহহাক বলেন, ছুরি দিয়ে কাটা হয় এমন যেকোনো কিছু।"
+          },
+          {
+            "en": "At-Tabari brings them together. Those who said food or citron were describing what had been set out at the seat, while the seat is what the word itself names. His evidence is the next clause: she gave each of them a knife. Knives are handed to seated guests only to cut what is eaten, so the listener understands the meal without being told. The verse says less than it means and trusts its hearer.",
+            "bn": "তাবারী মতগুলোকে এক জায়গায় মেলান। যাঁরা খাবার বা উতরুজ বলেছেন, তাঁরা আসনের সামনে সাজানো জিনিসের কথা বলেছেন। আর শব্দটি নিজে বোঝায় আসনকেই। তাঁর প্রমাণ ঠিক পরের কথাটি: প্রত্যেককে সে একটা করে ছুরি দিল। মজলিসে বসা অতিথির হাতে ছুরি দেওয়া হয় কেবল খাবার কাটার জন্যই। তাই খাবারের কথা না বললেও শ্রোতা বুঝে নেয়। আয়াত অল্প বলে, বাকিটা শ্রোতার বোধের উপর ছেড়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Called From Another Room",
+          "bn": "অন্য ঘর থেকে ডাক"
+        },
+        "p": [
+          {
+            "en": "Ukhruj 'alayhinna, come out before them. At-Tabari spells out who is speaking and to whom: the wife of al-'Aziz said it to Yusuf (AS), and he came out. Ibn Kathir says she had kept him out of sight in another place, and Ma'arif al-Qur'an adds that he did not know what she intended. He was living in her house (12:23), and he was told to come.",
+            "bn": "উখরুজ আলাইহিন্না, ওদের সামনে বেরিয়ে এসো। কে কাকে বলছে, তাবারী তা স্পষ্ট করে দেন: আযীযের স্ত্রী কথাটা বলেছিল ইউসুফ (আঃ)-কে, আর তিনি বেরিয়ে এলেন। ইবন কাসীর বলেন, সে তাঁকে আগে থেকেই অন্য এক জায়গায় আড়ালে রেখেছিল। মাআরিফুল কুরআন যোগ করে, তার মনে কী ছিল, তিনি তা জানতেন না। তিনি থাকতেন তারই ঘরে (১২:২৩), আর তাঁকে আসতে বলা হয়েছিল।"
+          },
+          {
+            "en": "So the scene is of her making. Ibn Kathir calls it a stratagem on her side, her answer to their own device for seeing him. The verse attaches nothing to Yusuf (AS) beyond being called and being seen, and it reports no word from him. When he does speak, in 12:33, it is to his Lord, saying that prison is dearer to him than what they call him to. A person may be discussed, summoned and stared at, and none of it is his doing.",
+            "bn": "দৃশ্যটা তাই তার নিজের হাতে সাজানো। ইবন কাসীর একে বলেন তার পাল্টা কৌশল, কারণ তারাও তাঁকে দেখার জন্য কৌশল করেছিল। ইউসুফ (আঃ) সম্পর্কে আয়াত শুধু এটুকুই বলে যে তাঁকে ডাকা হলো আর তাঁকে দেখা হলো। তাঁর মুখের কোনো কথা এখানে নেই। তিনি কথা বলেন ১২:৩৩ আয়াতে, আর তা নিজের রবের সঙ্গে: তারা যেদিকে ডাকছে, তার চেয়ে জেলখানা তাঁর কাছে বেশি প্রিয়। একজন মানুষকে নিয়ে আলোচনা হতে পারে, তাকে ডেকে আনা হতে পারে, লোকে তাকিয়েও থাকতে পারে। এর কোনোটাই তার নিজের কাজ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Awe That Felt No Pain",
+          "bn": "বিস্ময়ে ব্যথাও টের পেল না"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma ra'aynahu akbarnahu: when they saw him, they held him great. At-Tabari glosses the verb as holding him mighty and honouring him, with chains for the first of these from Ibn 'Abbas (RA), Mujahid, Qatada and as-Suddi. Al-Baghawi reports from Abu al-'Aliya that the sight of him awed them and left them dumbfounded. As-Sa'di places the greatness in their hearts. The verse itself describes nothing of his looks. It shows only what seeing him did to others.",
+            "bn": "ফালাম্মা রাআইনাহু আকবারনাহু: তাঁকে দেখে তারা তাঁকে মহান মনে করল। তাবারীর ব্যাখ্যায় ক্রিয়াটির অর্থ তাঁকে বড় মনে করা ও সম্মান দেওয়া। প্রথম অর্থটি তিনি সনদসহ আনেন ইবন আব্বাস (রাঃ), মুজাহিদ, কাতাদা ও সুদ্দী থেকে। বাগাভী আবুল আলিয়া থেকে বর্ণনা করেন, তাঁকে দেখে তারা অভিভূত ও হতবাক হয়ে গিয়েছিল। সাদী বলেন, এই মহত্ত্ব তারা অনুভব করেছিল নিজেদের অন্তরে। তাঁর চেহারা কেমন ছিল, আয়াত তার কোনো বর্ণনা দেয় না। শুধু দেখায়, তাঁকে দেখে অন্যদের কী হলো।"
+          },
+          {
+            "en": "Then wa-qatta'na aydiyahunna, and they cut their hands. At-Tabari first sets out the view that they nicked them while thinking they were cutting the fruit. He relates it from as-Suddi, from Ibn Zayd, and from Ibn 'Abbas (RA) through Mujahid; Qatada adds that they did not notice. An-Nahhas, in al-Qurtubi, notes that Arabic speaks this way: when someone scratches another's hand, people say he cut it. Al-Baghawi says they felt no pain because their hearts were taken up with Yusuf (AS).",
+            "bn": "তারপর ওয়া কাত্তা'না আইদিয়াহুন্না, আর তারা নিজেদের হাত কেটে ফেলল। তাবারী প্রথমে যে মতটি আনেন, তাতে ফল কাটছে ভেবে তারা হাতে আঁচড় কেটে ফেলেছিল। মতটি তিনি বর্ণনা করেন সুদ্দী থেকে, ইবন যাইদ থেকে, আর মুজাহিদের সূত্রে ইবন আব্বাস (রাঃ) থেকে। কাতাদা যোগ করেন, তারা তা খেয়ালই করেনি। কুরতুবীর উদ্ধৃতিতে নাহহাস জানান, আরবিতে এভাবে বলার চল আছে: কেউ কারও হাতে আঁচড় দিলেও লোকে বলে, সে তার হাত কেটে দিয়েছে। বাগাভী বলেন, ইউসুফ (আঃ)-কে নিয়ে তাদের মন এমন মগ্ন ছিল যে ব্যথাই টের পায়নি।"
+          },
+          {
+            "en": "Another report from Mujahid and Qatada has the cut going right through. Al-Baghawi calls the milder reading sounder. At-Tabari allows either, then says nothing is more correct here than accepting the plain words of the revelation, and Ibn Kathir, after giving both, says that Allah knows best. There is courtesy in stopping there. The verse gives the injury two words and moves on to what they said.",
+            "bn": "মুজাহিদ ও কাতাদা থেকেই আরেকটি বর্ণনা আছে, তাতে হাত পুরোপুরি কেটে যাওয়ার কথা বলা হয়েছে। বাগাভী হালকা জখমের অর্থটিকেই বেশি সঠিক বলেন। তাবারীর মতে দুটোই হতে পারে। তারপর তিনি বলেন, ওহীর সোজাসুজি কথাটা মেনে নেওয়ার চেয়ে সঠিক কিছু এখানে নেই। ইবন কাসীরও দুটি মত উল্লেখ করে বলেন, আল্লাহই ভালো জানেন। এখানে থেমে যাওয়াই আদব। আয়াতও জখমের কথা বলে মাত্র দুটি শব্দে, তারপর চলে যায় তারা কী বলল সেদিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Allah's Name in Their Amazement",
+          "bn": "বিস্ময়ের মুখে আল্লাহর নাম"
+        },
+        "p": [
+          {
+            "en": "Their first words are hasha lillah. At-Tabari relates from Mujahid and al-Hasan that this means Allah forbid, and says that here it declares Allah free of all fault; as-Sa'di takes it the same way. Al-Baghawi notes that Abu 'Amr recites it with its long ending when reading on, while the others drop it. At-Tabari says both are well known, with one meaning, and the reciter may choose.",
+            "bn": "তাদের মুখের প্রথম কথা হাশা লিল্লাহ। তাবারী মুজাহিদ ও হাসান থেকে বর্ণনা করেন, এর অর্থ আল্লাহর পানাহ। তিনি বলেন, এখানে কথাটি আল্লাহকে সব ত্রুটি থেকে পবিত্র ঘোষণা করে। সাদীও একই অর্থ নেন। বাগাভী জানান, থেমে না গিয়ে পড়ে গেলে আবু আমর শব্দটির শেষে লম্বা টান রাখেন, অন্যরা তা বাদ দেন। তাবারীর মতে দুটি কিরাআতই সুপরিচিত, অর্থও এক, কারী যেটা ইচ্ছা পড়তে পারেন।"
+          },
+          {
+            "en": "Al-Qurtubi records from Abu 'Ali an explanation that turns the phrase toward Yusuf (AS): he stands far removed from what was said about him, or from being human at all. Both halves of that will matter in the next sentence. Either way, people caught off guard reached for the name of Allah before they reached for a comparison.",
+            "bn": "কুরতুবী আবু আলী থেকে আরেকটি ব্যাখ্যা আনেন, যা কথাটিকে ইউসুফ (আঃ)-এর দিকে ফেরায়। তাঁকে নিয়ে যা বলা হয়েছে, তিনি তা থেকে বহু দূরে এক পাশে সরে আছেন, অথবা সাধারণ মানুষ হওয়া থেকেই দূরে। পরের বাক্যে এই দুটি দিকই কাজে লাগবে। যেভাবেই বোঝা হোক, হঠাৎ অভিভূত হওয়া মানুষগুলো তুলনা খোঁজার আগে আল্লাহর নামটাই মুখে এনেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For His Beauty or His Purity?",
+          "bn": "সৌন্দর্যের জন্য, না পবিত্রতার জন্য?"
+        },
+        "p": [
+          {
+            "en": "Ma hadha basharan: this is no human being. What made them say it? At-Tabari and the Muyassar answer: his beauty. At-Tabari explains that they had never seen anyone of such form, so they reasoned that a human being would look like some of the people they knew, and that he must be one of the angels. Al-Baghawi explains karim, noble, as honoured with Allah.",
+            "bn": "মা হাযা বাশারান: এ তো মানুষ নয়। কী দেখে তারা এ কথা বলল? তাবারী ও মুয়াসসারের জবাব, তাঁর সৌন্দর্য। তাবারী বুঝিয়ে বলেন, এমন রূপের কোনো মানুষ তারা আগে দেখেনি। তাই তারা ধরে নিল, মানুষ হলে তিনি তাদের চেনা মানুষদেরই কারও মতো হতেন, কাজেই তিনি নিশ্চয়ই ফেরেশতাদের একজন। কারীম অর্থাৎ সম্মানিত শব্দটির ব্যাখ্যায় বাগাভী বলেন, আল্লাহর কাছে সম্মানিত।"
+          },
+          {
+            "en": "Al-Qurtubi relates another reading from Abu Nasr al-Qushayri. Their hasha lillah clears Yusuf (AS) of what the wife of al-'Aziz had accused him of, and the likeness to angels is about purity: he is like them in being clear of sins, and his form does not come into it. This answers a question al-Qushayri raises from 95:4, where Allah says He created the human being in the best of forms. On this reading, he says, the two verses do not conflict.",
+            "bn": "কুরতুবী আবু নাসর কুশাইরী থেকে অন্য একটি অর্থ আনেন। আযীযের স্ত্রী ইউসুফ (আঃ)-এর উপর যে অভিযোগ চাপিয়েছিল, হাশা লিল্লাহ বলে তারা তাঁকে তা থেকে নির্দোষ বলছে। ফেরেশতার সঙ্গে তুলনাটা তখন পবিত্রতায়: গুনাহ থেকে মুক্ত থাকায় তিনি তাঁদের মতো, চেহারার কথা এখানে আসেই না। কুশাইরী ৯৫:৪ আয়াত থেকে যে প্রশ্ন তুলেছিলেন, এতে তার জবাব মেলে। সেখানে আল্লাহ বলেন, তিনি মানুষকে সৃষ্টি করেছেন সবচেয়ে সুন্দর গঠনে। কুশাইরী বলেন, এই অর্থে দুই আয়াতের মধ্যে কোনো বিরোধ থাকে না।"
+          },
+          {
+            "en": "If they did mean beauty, al-Qurtubi relates a second answer: they spoke from what they supposed. They imagined an angel's form to be more beautiful, and 95:4, a verse of our Book, had not reached them. People do say of something beautiful that it is like an angel, though they do not see the angels; the reflection on 37:65 takes up that habit of speech. The Qur'an reports their sentence as theirs.",
+            "bn": "আর যদি তারা সৌন্দর্যই বুঝিয়ে থাকে, কুরতুবী তারও জবাব আনেন: তারা কথা বলেছিল নিজেদের ধারণা থেকে। তারা ভেবেছিল ফেরেশতার রূপ আরও সুন্দর। আর ৯৫:৪ তো আমাদের কিতাবের আয়াত, তাদের কাছে তা পৌঁছায়নি। মানুষ সুন্দর কিছু দেখলে বলেই থাকে, যেন ফেরেশতা, যদিও ফেরেশতাদের তারা দেখে না। কথা বলার এই অভ্যাস নিয়ে আলোচনা আছে ৩৭:৬৫ আয়াতের পাতায়। কুরআন বাক্যটি জানিয়েছে তাদেরই মুখের কথা হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Met in the Third Heaven",
+          "bn": "তৃতীয় আসমানে যাঁর সঙ্গে দেখা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir brings to this verse a passage from the Night Journey. Muslim relates the long hadith from Anas ibn Malik (RA), at number 162 of his Sahih, and only its line about Yusuf (AS), in the third heaven, is quoted here. In the published English the Prophet ﷺ said: \"I saw Yusuf (peace of Allah be upon him) who had been given half of (world) beauty.\" The word world is the translator's addition; the Arabic says half of beauty. The narration goes on to say that Yusuf welcomed him and prayed for his good.",
+            "bn": "এ আয়াতের আলোচনায় ইবন কাসীর মিরাজের হাদিসের একটি অংশ আনেন। মুসলিম তাঁর সহীহ গ্রন্থের ১৬২ নম্বরে আনাস ইবন মালিক (রাঃ) থেকে দীর্ঘ হাদিসটি বর্ণনা করেছেন। এখানে শুধু তৃতীয় আসমানে ইউসুফ (আঃ) সম্পর্কে বলা বাক্যটি দেওয়া হলো। নবী ﷺ বলেছেন: \"আমি ইউসুফকে দেখলাম (তাঁর উপর আল্লাহর শান্তি বর্ষিত হোক), যাঁকে সৌন্দর্যের অর্ধেক দেওয়া হয়েছে।\" প্রকাশিত ইংরেজি অনুবাদে 'দুনিয়ার' শব্দটি অনুবাদকের যোগ করা, আরবিতে আছে শুধু সৌন্দর্যের অর্ধেক। বর্ণনাটি এরপর জানায়, ইউসুফ তাঁকে স্বাগত জানান আর তাঁর কল্যাণের জন্য দোয়া করেন।"
+          },
+          {
+            "en": "What did half of beauty mean? Ibn Kathir passes on as-Suhayli's explanation: Yusuf (AS) had half the beauty of Adam (AS), whom Allah created with His hand in the most complete and beautiful form, and whom none of his descendants equalled in it. That is as-Suhayli's reading; the hadith does not say it. Two things in the narration need no calculation. The beauty was given to him, so the praise belongs to the Giver. And what Yusuf (AS) offered at that meeting was a welcome and a prayer.",
+            "bn": "সৌন্দর্যের অর্ধেক মানে কী? ইবন কাসীর সুহাইলীর ব্যাখ্যা তুলে ধরেন: ইউসুফ (আঃ)-এর সৌন্দর্য ছিল আদম (আঃ)-এর সৌন্দর্যের অর্ধেক। আল্লাহ আদমকে নিজের হাতে সবচেয়ে পূর্ণ ও সুন্দর আকৃতিতে সৃষ্টি করেছেন, আর তাঁর সন্তানদের কেউ সৌন্দর্যে তাঁর সমান ছিল না। এটি সুহাইলীর ব্যাখ্যা, হাদিসে কথাটি নেই। তবে বর্ণনার দুটি কথা বুঝতে কোনো হিসাব লাগে না। সৌন্দর্যটা তাঁকে দেওয়া হয়েছিল, তাই প্রশংসা দাতারই। আর সেই সাক্ষাতে ইউসুফ (আঃ)-এর পক্ষ থেকে ছিল স্বাগত আর দোয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Guests Could Not See",
+          "bn": "অতিথিদের চোখে যা ধরা পড়েনি"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes one gathering, in one house, and how particular guests reacted. It passes no judgement on women, and it licenses no contempt toward them, or toward any living person or community. Nor is the woman who arranged it ours to condemn: in 12:51 she herself says that the truth has come out and that he is truthful. Being carried away through the eyes is a human matter. 24:30 tells believing men to lower their gaze, and 24:31 then tells believing women the same.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলছে এক ঘরের একটিমাত্র মজলিসের কথা, আর সেখানে নির্দিষ্ট কয়েকজন অতিথির কী হয়েছিল, সেই কথা। নারীদের নিয়ে এটি কোনো রায় দেয় না। তাদের তুচ্ছ করার, কিংবা জীবিত কোনো মানুষ বা সম্প্রদায়কে তুচ্ছ করার অনুমতিও দেয় না। যে নারী এই আয়োজন করেছিল, তাকে ধিক্কার দেওয়াও আমাদের কাজ নয়। ১২:৫১ আয়াতে সে নিজেই বলে, সত্য প্রকাশ হয়ে গেছে, আর তিনি সত্যবাদী। চোখের পথে মন ভেসে যাওয়া মানুষমাত্রেরই ব্যাপার। ২৪:৩০ মুমিন পুরুষদের দৃষ্টি নত রাখতে বলে, তারপর ২৪:৩১ মুমিন নারীদেরও একই কথা বলে।"
+          },
+          {
+            "en": "What we can carry away is closer to home. In 12:30 they had called another person's feeling clear error, and then a single look overwhelmed them too. A weakness is easy to judge from outside the room. And the hand was cut while the heart was elsewhere: what dazzles us can harm us unnoticed, on a street or on a screen. The deeper beauty of Yusuf (AS), his chastity, was still hidden from them; they hear of it in 12:32, and the reflection there takes it up.",
+            "bn": "আমাদের নেওয়ার মতো শিক্ষাটা আরও কাছের। ১২:৩০ আয়াতে তারা আরেকজনের মনের টানকে বলেছিল স্পষ্ট ভুল। তারপর এক পলকের দেখায় অভিভূত হলো নিজেরাও। ঘরের বাইরে দাঁড়িয়ে অন্যের দুর্বলতার বিচার করা সহজ। আর হাত যখন কাটছিল, মন তখন অন্য কোথাও। যা আমাদের চোখ ধাঁধায়, তা আমাদের অজান্তেই ক্ষতি করতে পারে, রাস্তায় হোক বা মোবাইলের পর্দায়। ইউসুফ (আঃ)-এর আরও গভীর সৌন্দর্য, তাঁর চারিত্রিক পবিত্রতা, তখনো তাদের অজানা। সে কথা তারা শোনে ১২:৩২ আয়াতে, আলোচনাও সেখানেই।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a Sunnah supplication to this verse, so here is a short prayer in its own vocabulary, offered as such and not as a narration: O Allah, You are far above every fault. Let what is beautiful lead my heart to You. Guard my eyes, and wake me before I harm myself without feeling it. Keep my tongue from those who are absent, and give me a purity within that is better than anything people can see.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটি এ আয়াতের সঙ্গে সুন্নাহর কোনো দোয়া জুড়ে দেয়নি। তাই আয়াতের নিজের শব্দ থেকে একটি ছোট দোয়া দেওয়া হলো। এটি দোয়া হিসেবেই দেওয়া, কোনো বর্ণনা হিসেবে নয়: হে আল্লাহ, আপনি সব ত্রুটি থেকে পবিত্র। সুন্দর যা কিছু দেখি, তা যেন আমার মনকে আপনার দিকেই নিয়ে যায়। আমার চোখ হেফাজত করুন, আর টের না পেয়ে নিজের ক্ষতি করে ফেলার আগেই আমাকে জাগিয়ে দিন। যারা সামনে নেই, তাদের নিয়ে মন্দ বলা থেকে আমার জিহ্বাকে বাঁচান। আর ভেতরে এমন পবিত্রতা দিন, যা মানুষের চোখে পড়া সব সৌন্দর্যের চেয়ে উত্তম।"
+          }
+        ]
+      }
+    ]
+  },
   "12:32": {
     "sections": [
       {

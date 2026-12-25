@@ -61753,6 +61753,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Serve people gladly, but never let a service stand in for faith or be made its equal; carry the water, and leave the weighing to Allah.",
     "lessonBn": "খুশিমনে মানুষের খেদমত করুন, তবে কোনো খেদমতকে ঈমানের বদলি বা সমান বানাবেন না। পানি বয়ে যান, মাপার ভার আল্লাহর হাতে ছেড়ে দিন।"
+  },
+  "12:31": {
+    "reflectionEn": "She hears how they have talked about her, and she answers with an invitation: a comfortable seat, food, a knife for each guest. Then she tells Yusuf (AS) to come out. They see him, and awe takes the whole room. They cut their own hands and say what people say when words run out: this is no human being, only a noble angel. A little earlier they were judges of someone else's weakness. Now one look has carried them away too. The verse does not mock them, and it passes no judgement on women; it shows me a human heart. What I blame in another may be waiting for me in a room I have not entered yet. And what dazzles me may be wounding me while I feel nothing.",
+    "reflectionBn": "তাকে নিয়ে কী কথা চলছে, তা তার কানে পৌঁছায়। জবাবে সে তাদেরই দাওয়াত দেয়: আরামের আসন, খাবার, প্রত্যেকের হাতে একটা করে ছুরি। তারপর ইউসুফ (আঃ)-কে বলে সামনে আসতে। তাঁকে দেখামাত্র গোটা ঘর বিস্ময়ে অভিভূত। তারা নিজেদেরই হাত কেটে ফেলে, আর ভাষা ফুরিয়ে গেলে মানুষ যা বলে তা-ই বলে: এ তো মানুষ নয়, এ এক সম্মানিত ফেরেশতা। একটু আগেও তারা ছিল আরেকজনের দুর্বলতার বিচারক। এখন এক পলকের দেখায় ভেসে গেছে নিজেরাই। আয়াতটি তাদের নিয়ে হাসে না, নারীদের নিয়ে কোনো রায়ও দেয় না। এখানে দেখা যায় মানুষের মন। অন্যের যে দুর্বলতাকে আমি দোষ দিই, তা হয়তো আমার জন্যও অপেক্ষা করছে এমন কোনো ঘরে, যেখানে আমি এখনো পা রাখিনি। আর যা আমার চোখ ধাঁধিয়ে দেয়, তা হয়তো আমাকে জখম করছে, অথচ আমি টেরই পাচ্ছি না।",
+    "pointsEn": [
+      "Whose weakness have I judged from a safe distance, without ever having stood where that person stood?",
+      "What holds my eyes so completely that I no longer notice the harm it is doing me?",
+      "When something beautiful stops me, does Allah's name come to my tongue, or only praise of the thing itself?",
+      "If my words about an absent person reached them today, what would they hear?",
+      "When people admire something in me, do I remember that it was given to me, and by whom?"
+    ],
+    "pointsBn": [
+      "কার দুর্বলতার বিচার আমি নিরাপদ দূরত্বে বসে করেছি, অথচ তার জায়গায় নিজে কখনো দাঁড়াইনি?",
+      "কোন জিনিস আমার চোখ এমনভাবে আটকে রাখে যে তা আমার কী ক্ষতি করছে, সেটাও আর খেয়াল করি না?",
+      "সুন্দর কিছু দেখে যখন থমকে যাই, মুখে কি আল্লাহর নাম আসে, নাকি শুধু ওই জিনিসটারই প্রশংসা?",
+      "অনুপস্থিত কাউকে নিয়ে বলা আমার কথাগুলো আজ তার কানে পৌঁছালে সে কী শুনত?",
+      "মানুষ যখন আমার কোনো গুণে মুগ্ধ হয়, আমার কি মনে থাকে যে এটা আমাকে দেওয়া হয়েছে, আর কে দিয়েছেন?"
+    ],
+    "lessonEn": "Be slow to judge a weakness you have never been tested with, and guard your eyes and your heart, for what dazzles you can wound you before you feel it.",
+    "lessonBn": "যে পরীক্ষায় নিজে কখনো পড়েননি, তা নিয়ে অন্যের বিচার করতে তাড়াহুড়ো করবেন না। চোখ আর মন সামলে রাখুন, কারণ যা চোখ ধাঁধায়, তা টের পাওয়ার আগেই জখম করে দিতে পারে।"
   }
 };
 
