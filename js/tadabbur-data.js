@@ -64393,6 +64393,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your faith be true in heart, word and deed, and leave every title and rank to Allah, with whom the reward and the light are kept.",
     "lessonBn": "অন্তরে, কথায় আর কাজে ঈমানকে সত্য করে তুলুন। উপাধি আর মর্যাদার হিসাব ছেড়ে দিন আল্লাহর উপর, প্রতিদান আর নূর তো তাঁরই কাছে।"
+  },
+  "33:26": {
+    "reflectionEn": "A city is surrounded, and a group bound to it by treaty goes over to the besiegers. The armies leave. The group stays behind its walls, and the walls do not save it. This is a grave verse, and it ends in death and captivity. It speaks of one group and one broken treaty in that war. It says nothing about Jews, or about any people of any later time. What it leaves in my hands is my own word. I keep promises easily while they cost nothing. The test comes when the other side looks stronger, when someone keeps asking, when I feel safe enough behind my walls to go back on what I said. What do I do with my word then?",
+    "reflectionBn": "একটা শহর অবরুদ্ধ, আর চুক্তিতে বাঁধা একটি দল হাত মেলাল অবরোধকারীদের সঙ্গে। বাহিনী চলে গেল। দলটি রয়ে গেল নিজের দেয়ালের আড়ালে, কিন্তু দেয়াল তাদের বাঁচাল না। আয়াতটি ভারী, এর শেষে আছে মৃত্যু আর বন্দিত্ব। এ কথা সেই যুদ্ধের একটি দল আর একটি ভাঙা চুক্তির। ইহুদিদের সম্পর্কে, কিংবা পরের কোনো যুগের কোনো জাতি সম্পর্কে, এ আয়াত কিছুই বলে না। আমার হাতে যা থেকে যায়, তা আমার নিজের দেওয়া কথা। যতক্ষণ দাম দিতে হয় না, কথা রাখা সহজ। পরীক্ষা আসে তখন, যখন অন্য পক্ষকে বেশি শক্তিশালী লাগে, যখন কেউ বারবার চাপ দেয়, যখন নিজের দেয়ালের আড়ালে এতটাই নিরাপদ লাগে যে কথা ফিরিয়ে নিতে ভয় হয় না। তখন আমি আমার কথার কী করি?",
+    "pointsEn": [
+      "Which promise of mine is starting to cost me something, and what would keeping it look like this week?",
+      "Who keeps asking me to go back on my word, and have I ended that conversation or only put off my answer?",
+      "What do I count on to protect me if I do wrong: money, position, friends, or the fact that nobody knows?",
+      "When a group I belong to is about to do wrong, do I say no, even if I am the only one saying it?",
+      "Have I ever blamed a whole people for what some of them did, and what would justice ask of me now?"
+    ],
+    "pointsBn": [
+      "আমার কোন ওয়াদা এখন দাম চাইতে শুরু করেছে? এ সপ্তাহে সেটা রাখতে হলে আমাকে কী করতে হবে?",
+      "কথা থেকে সরে আসতে কে আমাকে বারবার বলছে? আমি কি সে আলাপ শেষ করেছি, নাকি শুধু উত্তরটা ঝুলিয়ে রেখেছি?",
+      "অন্যায় করলে কিসে আমাকে বাঁচাবে বলে ধরে রেখেছি: টাকা, পদ, বন্ধুবান্ধব, নাকি কেউ জানে না এই ভরসা?",
+      "আমার নিজের দল যখন অন্যায়ের দিকে এগোয়, আমি কি না বলি, একা হলেও?",
+      "কিছু মানুষের কাজের জন্য আমি কি কখনো গোটা একটা জাতিকে দোষ দিয়েছি? ইনসাফ এখন আমার কাছে কী চায়?"
+    ],
+    "lessonEn": "Keep your word when keeping it costs you, for no wall protects a broken promise; and never lay one group's wrong on a whole people.",
+    "lessonBn": "দাম দিতে হলেও কথা রাখুন, কারণ ভাঙা ওয়াদাকে কোনো দেয়াল আগলে রাখে না। আর একটি দলের অন্যায় কখনো গোটা জাতির ঘাড়ে চাপাবেন না।"
   }
 };
 

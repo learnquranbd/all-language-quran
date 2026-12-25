@@ -1963,6 +1963,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:26": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Siege Account Turns Closer",
+          "bn": "অবরোধের কাহিনি এবার কাছের দিকে"
+        },
+        "p": [
+          {
+            "en": "Wa anzala-lladhina zaharuhum min ahli-l-kitabi min sayasihim: and He brought down those who backed them, from among the People of the Scripture, from their strongholds. The verse before it, 33:25, sent the confederate armies home with their rage and nothing gained. This one stays inside the same war and turns to a party much nearer, who lived, Ibn Kathir says, some miles from Madinah. The land named in 33:27 is left to that verse.",
+            "bn": "ওয়া আনযালাল্লাযীনা যাহারূহুম মিন আহলিল কিতাবি মিন সায়াসীহিম: আহলে কিতাবের মধ্যে যারা তাদের সাহায্য করেছিল, তিনি তাদের নামিয়ে আনলেন তাদের দুর্গ থেকে। আগের আয়াত, ৩৩:২৫, সম্মিলিত বাহিনীকে খালি হাতে, বুকভরা রাগ নিয়ে ঘরে ফিরিয়ে দিয়েছে। এ আয়াত একই যুদ্ধের ভেতরে থেকে মুখ ফেরায় অনেক কাছের এক দলের দিকে। ইবন কাসীর বলেন, তারা থাকত মদীনা থেকে কয়েক মাইল দূরে। ৩৩:২৭ আয়াতে যে জমির কথা আছে, সে আলোচনা ওই আয়াতের জন্যই থাকল।"
+          },
+          {
+            "en": "It is a grave verse, and it asks to be read slowly. Behind it stand a treaty, a city under siege, and a day that ended in deaths and captivity. The commentators surround its few words with long reports, which this article does not retell in full. It stays close to the words themselves, and to a few people in the reports who kept a promise or let one go.",
+            "bn": "আয়াতটি ভারী, ধীরে পড়ার মতো। এর পেছনে আছে একটি চুক্তি, একটি অবরুদ্ধ শহর, আর এমন এক দিন, যার শেষে ছিল মৃত্যু আর বন্দিত্ব। আয়াতের অল্প কটা শব্দের চারপাশে তাফসীরকারেরা দীর্ঘ বর্ণনা এনে রাখেন। এ লেখা সেসব পুরোটা শোনায় না। এখানে থাকবে আয়াতের নিজের শব্দগুলো, আর বর্ণনার কয়েকজন মানুষ, যাদের কেউ কথা রেখেছিল, কেউ রাখেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known by an Act of Backing",
+          "bn": "পরিচয় এল একটি কাজ দিয়ে"
+        },
+        "p": [
+          {
+            "en": "The party is introduced by a verb. Zaharuhum, at-Tabari says, means that they helped the confederates of Quraysh and Ghatafan against the Messenger of Allah ﷺ and his Companions. Al-Qurtubi, al-Baghawi, Ibn Kathir and as-Sa'di give the same sense. At-Tabari, al-Qurtubi, al-Baghawi, Ibn Kathir and the Muyassar all name a single clan, Banu Qurayza, and at-Tabari has the name from Mujahid and Qatada. From among the People of the Scripture then says which community the clan came from: people of the Torah, in at-Tabari's words. The charge sits in the verb.",
+            "bn": "দলটিকে আয়াত চিনিয়ে দেয় একটি ক্রিয়া দিয়ে। তাবারী বলেন, যাহারূহুম মানে তারা আল্লাহর রাসূল ﷺ ও তাঁর সাহাবিদের বিরুদ্ধে কুরাইশ ও গাতাফানের সম্মিলিত বাহিনীকে সাহায্য করেছিল। কুরতুবী, বাগাভী, ইবন কাসীর ও সা'দীও একই অর্থ দেন। তাবারী, কুরতুবী, বাগাভী, ইবন কাসীর ও মুয়াসসার একটিমাত্র গোত্রের নাম নেন: বনু কুরাইযা। তাবারী নামটি আনেন মুজাহিদ ও কাতাদা থেকে। আহলে কিতাবের মধ্যে কথাটি এরপর জানায়, গোত্রটি কোন সম্প্রদায়ের। তাবারীর ভাষায়, তাওরাতের অনুসারী। কিন্তু অভিযোগটা আছে ক্রিয়াটিতে।"
+          },
+          {
+            "en": "Qatada, in at-Tabari, says what the backing was: they sided with Abu Sufyan, exchanged messages with him, and so broke the covenant that stood between them and the Prophet of Allah ﷺ. Ibn Kathir's account also begins from the treaty: when the confederate armies came and camped against Madinah, Banu Qurayza broke what had been agreed between them and the Messenger ﷺ. So the matter, as they tell it, is a treaty broken in the middle of a siege.",
+            "bn": "সাহায্যটা কেমন ছিল, তাবারীর বর্ণনায় কাতাদা তা বলেন: তারা আবু সুফিয়ানের পক্ষ নিয়েছিল, তার সঙ্গে বার্তা চালাচালি করেছিল, আর এভাবে আল্লাহর নবী ﷺ-এর সঙ্গে তাদের যে চুক্তি ছিল তা ভেঙেছিল। ইবন কাসীরের বর্ণনাও শুরু হয় চুক্তি থেকে। সম্মিলিত বাহিনী এসে মদীনার সামনে শিবির গাড়লে বনু কুরাইযা রাসূল ﷺ-এর সঙ্গে করা অঙ্গীকার ভেঙে ফেলে। অর্থাৎ তাঁদের বর্ণনায় বিষয়টা হলো অবরোধের মাঝখানে ভাঙা একটি চুক্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How a Pledge Was Talked Away",
+          "bn": "কথায় কথায় ভাঙল অঙ্গীকার"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir tells how it came about. Huyayy ibn Akhtab, of Banu an-Nadir, entered their fortress and worked on their chief, Ka'b ibn Asad. I have brought you the glory of the age, he said: Quraysh and Ghatafan with all their followers, who would not leave until they had finished Muhammad ﷺ and his Companions. Ka'b saw it otherwise. No, by Allah, he answered, you have brought me the humiliation of the age. He called him a man of ill omen and asked to be left alone.",
+            "bn": "কীভাবে তা ঘটল, ইবন কাসীর সে কথা বলেন। বনু নাযীরের হুয়াই ইবন আখতাব তাদের দুর্গে ঢুকে তাদের সর্দার কা'ব ইবন আসাদকে বোঝাতে শুরু করে। সে বলে, আমি তোমার কাছে যুগের সম্মান নিয়ে এসেছি: কুরাইশ আর গাতাফান, সঙ্গে তাদের সব অনুসারী। মুহাম্মাদ ﷺ ও তাঁর সঙ্গীদের শেষ না করে তারা যাবে না। কা'ব ব্যাপারটা দেখেছিল অন্যভাবে। তার জবাব: না, আল্লাহর কসম, তুমি আমার কাছে এনেছ যুগের লাঞ্ছনা। সে হুয়াইকে অশুভ লোক বলে, আর বলে তাকে ছেড়ে দিতে।"
+          },
+          {
+            "en": "Huyayy did not leave him alone. He kept on, Ibn Kathir says, until Ka'b gave in, with a promise in return: if the confederates went away with nothing done, Huyayy would enter the fortress and share whatever befell them. When news of the broken treaty reached the Messenger of Allah ﷺ, it grieved him and weighed heavily on the Muslims. Ibn Kathir gives no chain for the account at this place. What it shows is painfully ordinary: someone who saw clearly at first, and was worn down by being asked again.",
+            "bn": "হুয়াই তাকে ছাড়েনি। ইবন কাসীর বলেন, সে লেগেই থাকল, শেষ পর্যন্ত কা'ব রাজি হয়ে গেল। বিনিময়ে হুয়াই কথা দিল, সম্মিলিত বাহিনী কিছু না করে ফিরে গেলে সে নিজে এসে তাদের দুর্গে ঢুকবে, তাদের যা হয় তারও তা-ই হবে। চুক্তি ভাঙার খবর আল্লাহর রাসূল ﷺ-এর কাছে পৌঁছালে তিনি কষ্ট পান, মুসলমানদের উপরও তা খুব ভারী হয়ে ওঠে। ইবন কাসীর এ জায়গায় কোনো সনদ দেননি। এতে যা দেখা যায় তা খুব চেনা, আর কষ্টের: একজন মানুষ শুরুতেই ঠিক দেখেছিল, কিন্তু বারবার চাপে সে নরম হয়ে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Horn, Spur and Weaver's Spike",
+          "bn": "শিং, নখর আর তাঁতির কাঁটা"
+        },
+        "p": [
+          {
+            "en": "Then comes sayasi, a word the Qur'an uses only here. The commentators agree that it means fortresses; Ibn Kathir cites Mujahid, 'Ikrima, 'Ata', Qatada and as-Suddi for it. At-Tabari's reports vary only in shade: Qatada says their forts and towers, and Mujahid their palaces. But the word had a life far from war. Al-Baghawi says that a horn, a cock's spur and the weaver's spike were all called by its singular. Al-Qurtubi explains the last of these: the tool with which the weaver evens out the warp and the weft.",
+            "bn": "এরপর আসে সায়াসী শব্দটি, কুরআনে যা শুধু এখানেই আছে। এখানে এর অর্থ যে দুর্গ, সে বিষয়ে তাফসীরকারেরা একমত। ইবন কাসীর এ অর্থের পক্ষে নাম নেন মুজাহিদ, ইকরিমা, আতা, কাতাদা ও সুদ্দীর। তাবারীর বর্ণনাগুলোতে তফাত সামান্য: কাতাদা বলেন তাদের কেল্লা ও উঁচু দুর্গঘর, আর মুজাহিদ বলেন তাদের প্রাসাদ। তবে শব্দটির জীবন ছিল যুদ্ধ থেকে অনেক দূরেও। বাগাভী বলেন, শিং, মোরগের পায়ের নখর আর তাঁতির কাঁটা, সবই ডাকা হতো এর একবচন দিয়ে। শেষেরটা কুরতুবী বুঝিয়ে দেন: এ সেই যন্ত্র, যা দিয়ে তাঁতি টানা আর পোড়েনের সুতা সমান করে।"
+          },
+          {
+            "en": "They link the meanings differently. Al-Qurtubi says the horns of cattle are called sayasi because the animals defend themselves with them; Ibn Kathir, because horns are the highest thing on them. At-Tabari adds that the Arabs used the word for the edge of a mountain and for the root of a thing. Both he and al-Qurtubi recall a poet's line in which spears strike \"like the fall of the spikes on stretched cloth\" (our translation). Height, defence, root: a stronghold is all three to the people inside it. It is where they climb, fight from and feel rooted.",
+            "bn": "অর্থগুলোর যোগসূত্র তাঁরা একেকভাবে দেখান। কুরতুবী বলেন, গরুর শিংকে সায়াসী বলা হয়, কারণ এ দিয়েই সে নিজেকে রক্ষা করে। ইবন কাসীর বলেন, কারণ শিং-ই তার শরীরের সবচেয়ে উঁচু জিনিস। তাবারী যোগ করেন, আরবরা পাহাড়ের কিনারা আর কোনো জিনিসের মূল বোঝাতেও শব্দটি ব্যবহার করত। তিনি ও কুরতুবী দুজনেই এক কবির পঙ্‌ক্তি মনে করিয়ে দেন, যেখানে বর্শা এসে লাগে \"টানটান কাপড়ে কাঁটা পড়ার মতো\" (আমাদের অনুবাদ)। উচ্চতা, প্রতিরক্ষা, মূল: ভেতরের মানুষের কাছে দুর্গ এই তিনটিই। সেখানে তারা ওঠে, সেখান থেকে লড়ে, আর সেখানেই নিজেদের শিকড় টের পায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Walls They Thought Would Hold",
+          "bn": "যে দেয়াল টিকবে ভেবেছিল"
+        },
+        "p": [
+          {
+            "en": "Ibn Zayd, in at-Tabari, adds what the people inside believed: these were their fortresses, which they supposed would protect them from Allah, Blessed and Exalted. The reflection on 59:2 meets the same thought in another account. Against it stands the first verb of the verse, anzala, He brought down. The height that was meant to keep them safe is the very place they come down from, and the verse gives that act to Allah, not to the strength of those outside.",
+            "bn": "ভেতরের মানুষেরা কী ভেবেছিল, তাবারীর বর্ণনায় ইবন যায়দ তা যোগ করেন: এগুলো ছিল তাদের সেই দুর্গ, যা আল্লাহ তাবারাকা ওয়া তাআলার হাত থেকে তাদের বাঁচাবে বলে তারা ধরে নিয়েছিল। ৫৯:২ আয়াতের আলোচনায় আরেক ঘটনায় একই ভাবনার দেখা মেলে। এর বিপরীতে দাঁড়ায় আয়াতের প্রথম ক্রিয়া, আনযালা, তিনি নামিয়ে আনলেন। যে উচ্চতা তাদের নিরাপদ রাখার কথা, সেখান থেকেই তারা নেমে আসে। আর কাজটি আয়াত আল্লাহর বলে জানায়, বাইরে দাঁড়ানো মানুষের শক্তির নয়।"
+          },
+          {
+            "en": "Wa qadhafa fi qulubihimu-r-ru'b: and He cast terror into their hearts. At-Tabari explains it as fear of the believers. As-Sa'di says they had no strength left for fighting and surrendered. In Ibn Ishaq's account, which at-Tabari and al-Baghawi relay, the siege had lasted twenty-five nights, and Ibn Kathir gives the same number. The verse names no breach in any wall. It names what happened inside the people behind it.",
+            "bn": "ওয়া কাযাফা ফী কুলূবিহিমুর রু'ব: আর তিনি তাদের অন্তরে ভীতি ঢেলে দিলেন। তাবারীর ব্যাখ্যায় এ হলো মু'মিনদের ভয়। সা'দী বলেন, লড়াই করার শক্তি তাদের আর রইল না, তারা আত্মসমর্পণ করল। তাবারী ও বাগাভী ইবন ইসহাকের যে বর্ণনা আনেন, তাতে অবরোধ চলেছিল ২৫ রাত। ইবন কাসীরও একই সংখ্যা দেন। আয়াত কোনো দেয়ালে ফাটলের কথা বলে না। বলে দেয়ালের আড়ালের মানুষগুলোর ভেতরে কী ঘটল।"
+          },
+          {
+            "en": "How did the march begin? Al-Bukhari (4117) records from 'A'isha (RA) that when the Prophet ﷺ came back from the Trench, laid down his arms and washed, Jibril (AS) came to him, told him to go out again, and pointed towards Banu Qurayza. In this report, given here in gist, the Prophet ﷺ does not plan the day; he is sent. The Companions' well-known difference over where to pray 'Asr belongs to the same march, and the reflection on 2:239 tells it.",
+            "bn": "অভিযানটা শুরু হলো কীভাবে? বুখারী (৪১১৭) আয়িশা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ খন্দক থেকে ফিরে অস্ত্র নামিয়ে রেখে গোসল করলেন। তখন জিবরীল (আঃ) এসে তাঁকে আবার বের হতে বললেন আর বনু কুরাইযার দিকে ইশারা করলেন। বর্ণনাটির সারকথাই এখানে বলা হলো। এতে দেখা যায়, দিনটির পরিকল্পনা নবী ﷺ করেননি, তাঁকে পাঠানো হয়েছে। আসর কোথায় পড়া হবে, তা নিয়ে সাহাবিদের পরিচিত মতভেদটিও এই পথেরই ঘটনা। ২:২৩৯ আয়াতের আলোচনায় তা বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Judge They Agreed To",
+          "bn": "যাঁর ফয়সালায় তারা রাজি হলো"
+        },
+        "p": [
+          {
+            "en": "How it ended is told in two ways. Ibn Kathir says they accepted the judgement of Sa'd ibn Mu'adh (RA), chief of the Aws, by their own choice, because the Aws had been their allies before Islam and they hoped he would be kind. Al-Bukhari (4121), from Abu Sa'id al-Khudri (RA), also says they agreed to Sa'd's verdict. Al-Bukhari's other report (4122), from 'A'isha (RA), has a step before it: they surrendered to the judgement of the Prophet ﷺ, and he passed it to Sa'd. Ibn Ishaq's account in at-Tabari agrees with that, adding that the Aws had pleaded for their old allies.",
+            "bn": "শেষটা কীভাবে হলো, তা দুই ভাবে বলা হয়েছে। ইবন কাসীর বলেন, তারা নিজেদের ইচ্ছাতেই আওসের সর্দার সা'দ ইবন মুআয (রাঃ)-এর ফয়সালা মেনে নেয়। ইসলামের আগে আওস ছিল তাদের মিত্র, তাই তারা আশা করেছিল তিনি সদয় হবেন। বুখারীতে (৪১২১) আবু সাঈদ খুদরী (রাঃ)-এর বর্ণনাও বলে, তারা সা'দের ফয়সালায় রাজি হয়েছিল। বুখারীর আরেক বর্ণনায় (৪১২২) আয়িশা (রাঃ) এর আগের একটি ধাপ জানান: তারা নবী ﷺ-এর ফয়সালার কাছে আত্মসমর্পণ করে, আর তিনি তা সা'দের হাতে দেন। তাবারীতে ইবন ইসহাকের বর্ণনাও এর সঙ্গে মেলে। সেখানে আরও আছে, আওস তাদের পুরোনো মিত্রদের জন্য অনুরোধ করেছিল।"
+          },
+          {
+            "en": "Sa'd, wounded at the Trench, was brought from the tent where he was being nursed. His people, Ibn Kathir and Ibn Ishaq relate, urged him to be good to his allies; he answered that the time had come for him to heed no one's reproach where Allah was concerned. In al-Bukhari's report (4121) the Prophet ﷺ told him that he had judged by Allah's judgement. The outcome is what the verse itself says: a party you kill, and you take captive a party. The commentators explain these as the men who fought, and the women and children. The reports say more; this article stops where the verse stops.",
+            "bn": "সা'দ খন্দকের যুদ্ধে আহত হয়েছিলেন। যে তাঁবুতে তাঁর সেবা চলছিল, সেখান থেকে তাঁকে আনা হলো। ইবন কাসীর ও ইবন ইসহাকের বর্ণনায় আছে, তাঁর নিজের লোকেরা তাঁকে মিত্রদের প্রতি সদয় হতে অনুরোধ করল। তিনি জবাব দিলেন, আল্লাহর ব্যাপারে কারও নিন্দার পরোয়া না করার সময় এখন তাঁর এসেছে। বুখারীর বর্ণনায় (৪১২১) নবী ﷺ তাঁকে বললেন, তিনি আল্লাহর ফয়সালা অনুযায়ীই ফয়সালা করেছেন। পরিণতি আয়াত নিজেই বলে: একদলকে তোমরা হত্যা করছ, আর একদলকে বন্দি করছ। তাফসীরকারদের ব্যাখ্যায় প্রথম দল যারা লড়েছিল সেই পুরুষেরা, দ্বিতীয় দল নারী ও শিশুরা। বর্ণনাগুলোতে আরও কথা আছে। আয়াত যেখানে থেমেছে, এ লেখাও সেখানেই থামল।"
+          },
+          {
+            "en": "Nothing in this is offered to be enjoyed. Ibn Ishaq's account does not hide the human side of it. When Abu Lubaba (RA), a man of their allies, came to them during the siege, the women and children wept before him, and his heart softened towards them; the reflection on 8:27 tells what he did next. Sorrow is not disloyalty to the verse. It is part of reading it as something that happened to people.",
+            "bn": "এর কোনো কিছুই আনন্দ পাওয়ার জন্য বলা হয়নি। ঘটনার মানবিক দিকটা ইবন ইসহাকের বর্ণনা লুকায় না। অবরোধের সময় তাদের মিত্রপক্ষের আবু লুবাবা (রাঃ) যখন তাদের কাছে গেলেন, নারী ও শিশুরা তাঁর সামনে কাঁদতে লাগল, আর তাঁর মন তাদের জন্য নরম হয়ে গেল। এরপর তিনি কী করলেন, তা আছে ৮:২৭ আয়াতের আলোচনায়। দুঃখ পাওয়া মানে আয়াতের অবাধ্য হওয়া নয়। ঘটনাটা যে মানুষের জীবনেই ঘটেছিল, দুঃখ সেটাই মনে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Man Who Kept Faith",
+          "bn": "একজন কথা রেখেছিলেন"
+        },
+        "p": [
+          {
+            "en": "The same account, in at-Tabari and al-Baghawi, keeps the name of a man of Qurayza who would not go with the rest. 'Amr ibn Su'da had refused to join the breach: I will never betray Muhammad, he said. On the night the clan surrendered he came out and passed the Prophet's guard, where Muhammad ibn Maslama (RA) recognised him and let him go. He spent the night in the Prophet's mosque and left, no one knows where. Some told it differently, Ibn Ishaq notes. The account also relays a remark of the Prophet ﷺ about him, with no grading, so it is only mentioned.",
+            "bn": "একই বর্ণনা, তাবারী ও বাগাভীতে, কুরাইযার এমন একজনের নাম ধরে রেখেছে, যিনি বাকিদের সঙ্গে যাননি। আমর ইবন সু'দা চুক্তি ভাঙায় যোগ দিতে অস্বীকার করেছিলেন। বলেছিলেন, আমি কখনো মুহাম্মাদের সঙ্গে বিশ্বাসঘাতকতা করব না। গোত্রটি যে রাতে নেমে আসে, সে রাতে তিনি বেরিয়ে নবী ﷺ-এর প্রহরীদের সামনে দিয়ে যান। মুহাম্মাদ ইবন মাসলামা (রাঃ) তাঁকে চিনতে পেরে ছেড়ে দেন। তিনি নবী ﷺ-এর মসজিদে রাত কাটান, তারপর চলে যান। কোথায় গেলেন, কেউ জানে না। ইবন ইসহাক জানান, কেউ কেউ তাঁর চলে যাওয়ার কথা অন্যভাবে বলত। বর্ণনায় তাঁর সম্পর্কে নবী ﷺ-এর একটি মন্তব্যও আছে। তার কোনো মান উল্লেখ নেই, তাই এখানে শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "He was not quite alone. Ibn Ishaq's account names three men, kin of the clan though not of it, who accepted Islam that same night. Al-Bukhari (4028) records from Ibn 'Umar (RA), in a longer report about the clans of Madinah, that some of Qurayza joined the Prophet ﷺ, that he gave them safety, and that they accepted Islam. The reflection on 59:3 speaks of that hadith too. A clan is not a single will: inside this one a man said never, and he was let go.",
+            "bn": "তিনি একেবারে একা ছিলেন না। ইবন ইসহাকের বর্ণনায় আরও তিনজনের নাম আছে। তাঁরা এ গোত্রের ছিলেন না, তবে আত্মীয় ছিলেন, আর সেই রাতেই ইসলাম গ্রহণ করেন। বুখারী (৪০২৮) ইবন উমার (রাঃ) থেকে মদীনার গোত্রগুলো নিয়ে দীর্ঘ এক বর্ণনা আনেন। তাতে আছে, কুরাইযার কিছু লোক নবী ﷺ-এর সঙ্গে এসে যোগ দেয়, তিনি তাদের নিরাপত্তা দেন, আর তারা ইসলাম গ্রহণ করে। ৫৯:৩ আয়াতের আলোচনাতেও হাদীসটির কথা আছে। একটি গোত্র মানে একটিমাত্র ইচ্ছা নয়। এই গোত্রের ভেতরেও একজন বলেছিলেন কখনো না, আর তাঁকে যেতে দেওয়া হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Clan, One Broken Treaty",
+          "bn": "একটি গোত্র, একটি ভাঙা চুক্তি"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse tells of one clan, in one place, and of one treaty broken in one war of the Prophet's lifetime ﷺ. It says nothing about Jews as a people, and nothing about any people of any later time. It licenses no hatred, no suspicion, no punishment and no claim against any living person or community, and no one today can borrow it as a warrant. The judgement was given by a named judge, on one day, in the presence of the Prophet ﷺ. No reader inherits it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলে নবী ﷺ-এর জীবনকালের এক যুদ্ধে, এক জায়গায়, একটি গোত্র আর একটি ভাঙা চুক্তির কথা। জাতি হিসেবে ইহুদিদের সম্পর্কে এ আয়াত কিছুই বলে না, পরের কোনো যুগের কোনো জাতি সম্পর্কেও না। আজকের কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে ঘৃণা, সন্দেহ, শাস্তি বা কোনো দাবির অনুমতি এতে নেই, আর আজ কেউ একে নিজের কাজের সনদ বানাতে পারে না। ফয়সালাটি দিয়েছিলেন নাম জানা একজন বিচারক, এক নির্দিষ্ট দিনে, নবী ﷺ-এর সামনে। কোনো পাঠক তার উত্তরাধিকারী নয়।"
+          },
+          {
+            "en": "The Qur'an guards this reading itself. Its words here are those who backed them from among the People of the Scripture: a deed, and some people out of a community. 3:75 says that among the People of the Scripture is one who, trusted with a great amount, returns it. 5:8 commands the believers: \"do not let the hatred of a people prevent you from being just.\" And 60:8 says that Allah does not forbid kindness and fairness towards those who have not fought you over religion or driven you from your homes.",
+            "bn": "এই পাঠকে কুরআন নিজেই আগলে রাখে। এখানে তার শব্দ হলো, আহলে কিতাবের মধ্যে যারা তাদের সাহায্য করেছিল: একটি কাজ, আর একটি সম্প্রদায়ের কিছু মানুষ। ৩:৭৫ বলে, আহলে কিতাবের মধ্যে এমন মানুষও আছে, যার কাছে বিপুল সম্পদ আমানত রাখলেও সে তা ফেরত দেবে। ৫:৮ মু'মিনদের আদেশ দেয়, কোনো জাতির প্রতি বিদ্বেষ যেন তোমাদের ইনসাফ থেকে সরিয়ে না দেয়। আর ৬০:৮ বলে, দ্বীনের কারণে যারা তোমাদের সঙ্গে লড়েনি, তোমাদের ঘরছাড়াও করেনি, তাদের সঙ্গে সদয় ও ন্যায্য আচরণ করতে আল্লাহ নিষেধ করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise When the Wind Turns",
+          "bn": "হাওয়া ঘুরলে ওয়াদার কী হয়"
+        },
+        "p": [
+          {
+            "en": "What stays with the reader is the promise. Ka'b's treaty gave way when a stronger side stood near and a guest would not stop asking. That is the hour a promise is made for. An agreement when a better offer arrives, a secret, a loan, a word given to a child: each meets its siege sooner or later. 17:34 says that every commitment will be asked about. The reflection on 8:58 shows how, even with a party whose treachery is feared, a treaty is ended openly and never by stealth.",
+            "bn": "পাঠকের কাছে যা থেকে যায়, তা হলো ওয়াদা। কা'বের চুক্তি টলে গেল তখন, যখন বেশি শক্তিশালী পক্ষ কাছে এসে দাঁড়িয়েছে আর এক মেহমান অনুরোধ থামাচ্ছে না। ওয়াদা আসলে সেই মুহূর্তটার জন্যই করা হয়। ভালো প্রস্তাব এলে পুরোনো চুক্তি, গোপন কথা, ধার, সন্তানকে দেওয়া কথা: আগে বা পরে সবগুলোর সামনেই অবরোধ আসে। ১৭:৩৪ বলে, প্রতিটি অঙ্গীকার সম্পর্কে জিজ্ঞাসা করা হবে। আর ৮:৫৮ আয়াতের আলোচনা দেখায়, যাদের বিশ্বাসঘাতকতার ভয় আছে, তাদের সঙ্গেও চুক্তি শেষ করতে হয় প্রকাশ্যে, গোপনে কখনো নয়।"
+          },
+          {
+            "en": "Two questions follow. Whose voice keeps coming back after I have said no? Ka'b knew the answer the first time; knowing was not enough while the conversation stayed open. And what is my stronghold, the thing I think would hold even if I did wrong behind it: money, connections, the fact that nobody has noticed? 'Amr ibn Su'da walked out with no fortress at all, only a word he had kept. That is the quieter way out of this story, and it is open to anyone, of any people, on any side.",
+            "bn": "এরপর আসে দুটি প্রশ্ন। আমি না বলার পরও কার কণ্ঠ বারবার ফিরে আসে? কা'ব প্রথমবারেই উত্তরটা জানত। কিন্তু আলাপের দরজা খোলা রেখে শুধু জানা যথেষ্ট হয়নি। আর আমার দুর্গ কোনটা? কোন জিনিস দেখে ভাবি, এর আড়ালে অন্যায় করলেও এটা আমাকে বাঁচাবে: টাকা, চেনাজানা মানুষ, নাকি কেউ টের পায়নি এই স্বস্তি? আমর ইবন সু'দা বেরিয়ে এসেছিলেন কোনো দুর্গ ছাড়াই, সঙ্গে ছিল শুধু রাখা একটি কথা। এ কাহিনি থেকে বেরোনোর এটাই শান্ত পথ। যে কোনো জাতির, যে কোনো পক্ষের মানুষের জন্য তা খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "33:28": {
     "sections": [
       {
