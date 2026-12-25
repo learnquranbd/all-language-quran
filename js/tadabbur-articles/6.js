@@ -11271,6 +11271,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:133": {
+    "sections": [
+      {
+        "h": {
+          "en": "Not Unaware, Not in Need",
+          "bn": "বেখবর নন, মুখাপেক্ষীও নন"
+        },
+        "p": [
+          {
+            "en": "Wa-rabbuka l-ghaniyyu dhu r-rahmah: and your Lord is the Free of need, the possessor of mercy. The close of 6:132 also spoke of your Lord, to say that He is not unaware of what people do. This verse takes up the same words and says who He is. It has 18 Arabic words. The first four hold these two descriptions of Him. The other fourteen say what He can do if He wills: take you away and let whatever He wills come after you, as He produced you from the offspring of another people.",
+            "bn": "ওয়া রাব্বুকাল গানিয়্যু যুর রাহমাহ: আর তোমার রব অভাবমুক্ত, দয়ার মালিক। ৬:১৩২ আয়াতের শেষেও ছিল ‘তোমার রব’ কথাটা। সেখানে বলা হয়েছিল, মানুষ যা করে সে ব্যাপারে তিনি বেখবর নন। এ আয়াত ওই কথাটাই আবার ধরে জানিয়ে দেয়, তিনি কেমন। আয়াতে আরবি শব্দ ১৮টি। প্রথম চারটি শব্দে তাঁর এই দুই পরিচয়। বাকি চৌদ্দটি শব্দ বলে তিনি চাইলে কী করতে পারেন: তোমাদের সরিয়ে নিয়ে তোমাদের পরে যা ইচ্ছা তা আনতে পারেন, যেমন তোমাদের তিনি সৃষ্টি করেছেন অন্য এক জাতির বংশ থেকে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an ties the verse to what came just before it. Those verses said that messengers and guidance were sent to every people among jinn and humankind, and that no punishment came until they had been fully warned. Was all this done because the Lord of the worlds needed obedience and worship? Never, the commentary answers. He needs nothing, and along with that He has mercy. None of the commentaries read here attaches a hadith or an occasion of revelation to the verse.",
+            "bn": "মাআরিফুল কুরআন আয়াতটিকে জুড়ে দেয় ঠিক আগের কথার সঙ্গে। সেখানে বলা হয়েছিল, জিন ও মানুষের প্রতিটি দলের কাছে রাসূল আর হেদায়েত পাঠানো হয়েছে, আর পুরোপুরি সতর্ক না করে কাউকে শাস্তি দেওয়া হয়নি। এত আয়োজন কি এ জন্য যে বিশ্বজগতের রবের আনুগত্য আর ইবাদত দরকার ছিল? তাফসীরটির জবাব, কখনোই না। তাঁর কিছুই লাগে না, আর সেই সঙ্গে তাঁর দয়াও আছে। এখানে পড়া কোনো তাফসীরই আয়াতটির সঙ্গে কোনো হাদীস বা নাযিলের কোনো ঘটনা জুড়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Commanded for Our Own Good",
+          "bn": "হুকুম আমাদেরই ভালোর জন্য"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the words your Lord through what this Lord does. It is He, O Muhammad, who gave His servants their commands and prohibitions, who rewarded them for obedience and punished them for disobedience. And this same Lord is al-Ghani: free of any need of the servants He commands, of their deeds and of their worship of Him. They are the ones in need of Him, at-Tabari adds, because in His hand are their life and their death, their provision and their food, what benefits them and what harms them.",
+            "bn": "‘তোমার রব’ কথাটা তাবারী বোঝান এই রবের কাজ দিয়ে। হে মুহাম্মাদ, তিনিই সেই সত্তা যিনি বান্দাদের আদেশ দিয়েছেন, নিষেধ করেছেন, আনুগত্যে পুরস্কার আর নাফরমানিতে শাস্তি দিয়েছেন। আর তিনিই আল-গানী। যে বান্দাদের তিনি হুকুম দেন, তাদের কাছে তাঁর কোনো প্রয়োজন নেই, তাদের আমলেরও নয়, ইবাদতেরও নয়। প্রয়োজন বরং তাদের। তাবারী কারণটাও বলেন: তাদের জীবন ও মৃত্যু, রিযিক ও খাবার, লাভ ও ক্ষতি সবই তাঁর হাতে।"
+          },
+          {
+            "en": "Then he gives the sense of the pairing in a paraphrase of his own. It was not out of any need of them, or of their deeds, that Allah created them and gave them commands and prohibitions. It was to favour them with His mercy, and to reward them for their good if they do good, for He is the possessor of kindness and mercy. So in his reading the commands are given for the sake of those who receive them.",
+            "bn": "এরপর দুই পরিচয় একসঙ্গে কী বোঝায়, তাবারী তা নিজের ভাষায় খুলে বলেন। বান্দাদের বা তাদের আমলের কোনো দরকার ছিল বলে আল্লাহ তাদের সৃষ্টি করেননি, আদেশ-নিষেধও দেননি। দিয়েছেন নিজের রহমতে তাদের অনুগ্রহ করতে, আর তারা ভালো করলে সেই ভালোর প্রতিদান দিতে। কারণ তিনি স্নেহ ও দয়ার মালিক। তাঁর পাঠে তাই হুকুমগুলো তাদেরই জন্য, যাদের তা দেওয়া হয়েছে।"
+          },
+          {
+            "en": "Ibn Kathir makes the first description as wide as it can go. Allah is free of need of all His creation, in every respect, and they are in need of Him in all their states. He joins the second to it with a short phrase, wa-huwa ma'a dhalika: and He is, along with that, merciful and kind to them. Beside it he sets 2:143, Allah is kind and merciful to people. The article on 6:132 has as-Sa'di's words on this thought, and 35:15 treats the name al-Ghani at length.",
+            "bn": "ইবন কাসীর প্রথম পরিচয়টিকে যতদূর সম্ভব চওড়া করে ধরেন। আল্লাহ তাঁর গোটা সৃষ্টির কাছ থেকে সব দিক দিয়ে অভাবমুক্ত, আর সৃষ্টি তাদের সব অবস্থায় তাঁর মুখাপেক্ষী। দ্বিতীয় পরিচয়টা তিনি এর সঙ্গে জোড়েন ছোট্ট এক কথায়, ওয়া হুয়া মাআ যালিক: এর সঙ্গে সঙ্গেই তিনি তাদের প্রতি দয়ালু, স্নেহশীল। পাশে তিনি রাখেন ২:১৪৩ আয়াত, আল্লাহ মানুষের প্রতি স্নেহশীল, পরম দয়ালু। এ ভাবনায় সা'দীর কথা আছে ৬:১৩২ আয়াতের লেখায়, আর আল-গানী নামটির লম্বা আলোচনা আছে ৩৫:১৫ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When People Need Nobody",
+          "bn": "মানুষের যখন কাউকে লাগে না"
+        },
+        "p": [
+          {
+            "en": "Among people, needing no one and being merciful often pull apart. That is how Ma'arif al-Qur'an brings out the pairing. When human beings become independent of circumstance, it says, they stop caring about the gain and loss, the sorrow and comfort of others, and may even grow bolder in wronging them. It cites 96:6 and 96:7: man oversteps the bounds when he sees himself as free of need. The article on 96:7 follows that passage. In Allah the two stand together: He needs no one, and He is the possessor of mercy.",
+            "bn": "মানুষের বেলায় কাউকে না লাগা আর দয়ালু হওয়া প্রায়ই একসঙ্গে থাকে না। মাআরিফুল কুরআন এ দিক থেকেই দুই পরিচয়ের পাশাপাশি আসাটা বোঝায়। মানুষ যখন কোনো কিছুর মুখাপেক্ষী থাকে না, তখন অন্যের লাভ-লোকসান, সুখ-দুঃখ নিয়ে সে আর ভাবে না। উল্টো জুলুমে তার সাহস আরও বেড়ে যেতে পারে। দলিল হিসেবে আসে ৯৬:৬ ও ৯৬:৭ আয়াত: মানুষ সীমা ছাড়িয়ে যায়, যখন সে নিজেকে অভাবমুক্ত দেখে। ওই অংশের আলোচনা আছে ৯৬:৭ আয়াতের লেখায়। আল্লাহর বেলায় দুটি পরিচয় পাশাপাশি থাকে। তাঁর কাউকেই লাগে না, অথচ তিনিই দয়ার মালিক।"
+          },
+          {
+            "en": "So Allah, it goes on, has tied people together by needs they cannot meet alone. A king needs his attendants, a wealthy man needs a helper, a factory owner needs workers. The driver comes out on the road to earn his day's living, and the person who can pay for the ride has to go looking for him. Each needs the other, it says, and no one is doing anyone a favour. Without this, no porter would lift another person's load. It counts the whole arrangement as a showing of that same mercy.",
+            "bn": "তাই, তাফসীরটি বলে, আল্লাহ মানুষকে এমন সব প্রয়োজন দিয়ে একে অন্যের সঙ্গে বেঁধে দিয়েছেন যা একা মেটানো যায় না। রাজার লাগে কর্মচারী, ধনীর লাগে সাহায্যকারী, কারখানার মালিকের লাগে শ্রমিক। চালক রাস্তায় নামেন দিনের রোজগারের জন্য, আর যাঁর ভাড়া দেওয়ার সামর্থ্য আছে, তাঁকেও গাড়ি খুঁজতে হয়। একজনের আরেকজনকে লাগে, কেউ কাউকে করুণা করছে না। এ বাঁধন না থাকলে কোনো মুটে অন্যের বোঝা তুলত না। গোটা ব্যবস্থাটাকে মাআরিফ সেই রহমতেরই প্রকাশ বলে গোনে।"
+          },
+          {
+            "en": "Ma'arif also looks at the form of the second description. A single word, ar-Rahman or ar-Rahim, would have been enough to speak of mercy. The verse says dhu r-rahmah instead, the possessor of mercy, and the commentary takes the longer form as chosen to show how the two attributes belong together: He depends on nothing, and He is at the same time the master of mercy. It adds that this mercy is the real reason messengers and books were sent for the good of human beings.",
+            "bn": "দ্বিতীয় পরিচয়টি কোন রূপে এসেছে, মাআরিফ সেদিকেও তাকায়। দয়ার কথা বলতে আর-রাহমান বা আর-রাহীম, একটা শব্দই যথেষ্ট ছিল। আয়াতে তার বদলে আছে যুর রাহমাহ, দয়ার মালিক। তাফসীরটির মতে লম্বা রূপটি বেছে নেওয়া হয়েছে দুই গুণের সম্পর্ক দেখাতে: তিনি কোনো কিছুর উপর নির্ভর করেন না, আবার একই সঙ্গে তিনিই দয়ার মালিক। তাফসীরটি আরও বলে, মানুষের কল্যাণে রাসূল আর কিতাব পাঠানোর আসল কারণও এই রহমত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy Before Anyone Asked",
+          "bn": "কেউ চাওয়ার আগেই রহমত"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an points to gifts of this mercy that came before any request. Existence itself was given unasked: no human being prayed to be born, and a prayer made before existing cannot even be imagined. The same is true of the eyes, ears, hands and feet, the heart and the brain. Did anyone ask for them, or have the awareness to ask? We were not there, it says, and we made no request; His mercy heard what had not been said.",
+            "bn": "মাআরিফুল কুরআন দেখায় রহমতের সেই সব দান, যা চাওয়ার আগেই এসে গেছে। অস্তিত্বটাই তো না চাইতে পাওয়া। জন্ম নেওয়ার জন্য কোনো মানুষ দোয়া করেনি, আর অস্তিত্বের আগে দোয়া করার কথা কল্পনাও করা যায় না। চোখ, কান, হাত, পা, হৃদয়, মগজ, সবকিছুর বেলাতেই তাই। কেউ কি এগুলো চেয়েছিল? চাওয়ার মতো হুঁশই বা কার ছিল? তাফসীরটি বলে, আমরা ছিলামই না, কিছু চাইওনি। না-বলা কথাটাই তাঁর রহমত শুনে নিয়েছে।"
+          },
+          {
+            "en": "On whom the mercy falls, the commentators speak differently. Al-Baghawi reports Ibn 'Abbas (RA): possessor of mercy towards His allies and those who obey Him; al-Qurtubi explains it the same way in his own voice. Al-Baghawi then reports al-Kalbi: towards His creation, the One who pardons and passes over. Ibn Kathir says merciful to them, the creatures who need Him, and cites 2:143, which speaks of people. The Muyassar calls the mercy wide and names no one. Whether the verse means the mercy kept for those who obey, or the mercy that reaches all He made, is left open here.",
+            "bn": "এ রহমত কাদের জন্য, তা নিয়ে তাফসীরকারদের কথা এক নয়। বাগাভী ইবন আব্বাস (রাঃ)-এর কথা আনেন: তিনি দয়ার মালিক তাঁর বন্ধুদের প্রতি আর তাঁর অনুগতদের প্রতি। কুরতুবীও নিজের ভাষায় একই ব্যাখ্যা দেন। এরপর বাগাভী আনেন কালবীর কথা: তাঁর সৃষ্টির প্রতি, তিনি মাফ করেন, ছেড়ে দেন। ইবন কাসীর বলেন, তিনি তাদের প্রতি দয়ালু, অর্থাৎ যে সৃষ্টি তাঁর মুখাপেক্ষী। দলিল দেন ২:১৪৩ আয়াত, যেখানে মানুষের কথা আছে। মুয়াসসার বলে প্রশস্ত রহমত, কারও নাম নেয় না। আয়াতে অনুগতদের জন্য রাখা রহমতের কথা, নাকি সব সৃষ্টির কাছে পৌঁছানো রহমতের কথা, তা এখানে খোলাই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taken Away, With No Trace",
+          "bn": "সরিয়ে নেওয়া, চিহ্নও না রেখে"
+        },
+        "p": [
+          {
+            "en": "In yasha' yudhhibkum: if He wills, He can take you away. At-Tabari joins it to the opening: the Lord who made His creation without any need of them could, if He willed, destroy these children of Adam whom He made. As-Sa'di too says by destruction. Al-Qurtubi names death and a punishment that uproots, al-Baghawi hears a threat to the people of Makkah, and Ibn Kathir adds a condition: if you go against His command. The article on 4:133 compares the verses that share these opening words.",
+            "bn": "ইন ইয়াশা' ইউযহিবকুম: তিনি চাইলে তোমাদের সরিয়ে নিতে পারেন। তাবারী একে জুড়ে দেন শুরুর সঙ্গে: যে রব কোনো প্রয়োজন ছাড়াই সৃষ্টিকে গড়েছেন, তিনি চাইলে নিজের গড়া এই আদমসন্তানদের ধ্বংস করে দিতে পারেন। সা'দীও বলেন, ধ্বংস করে। কুরতুবী বলেন মৃত্যু আর সমূলে উপড়ে ফেলা আযাবের কথা। বাগাভী এতে মক্কাবাসীর প্রতি হুমকি শোনেন। আর ইবন কাসীর একটা শর্ত জোড়েন: যদি তোমরা তাঁর হুকুমের বিরুদ্ধে যাও। যেসব আয়াতের শুরু এই একই কথায়, সেগুলোর তুলনা আছে ৪:১৩৩ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an stays with the verb itself. Yudhhibkum is to take away so that no trace is left behind, and so, it notes, the verse makes no mention of destroying, killing or wiping out. It speaks only of taking: being, name, identity and mark are all gone. He could undo everyone in a moment, it says, and His power would not be altered in the slightest. Both ways of explaining the verb are kept here. And the sentence opens with if. It tells people what can happen; it does not announce that it will.",
+            "bn": "মাআরিফুল কুরআন থামে ক্রিয়াটার উপরেই। ইউযহিবকুম মানে এমনভাবে সরিয়ে নেওয়া যে পেছনে কোনো চিহ্ন থাকে না। তাই, তাফসীরটি খেয়াল করিয়ে দেয়, আয়াতে ধ্বংস, হত্যা বা নির্মূল করার কথা নেই। আছে শুধু নিয়ে যাওয়ার কথা: অস্তিত্ব, নাম, পরিচয়, চিহ্ন কিছুই আর থাকে না। এক মুহূর্তে তিনি সবাইকে শেষ করে দিতে পারেন, আর তাতে তাঁর ক্ষমতায় এতটুকু হেরফের হবে না। ক্রিয়াটির দুই রকম ব্যাখ্যাই এখানে পাশাপাশি থাকল। আর বাক্যটা শুরু হয়েছে ‘যদি’ দিয়ে। কী হতে পারে, আয়াত তা জানায়। তা হবেই, এমন ঘোষণা দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Garment for Your Dinar",
+          "bn": "দীনারের বদলে একখানা কাপড়"
+        },
+        "p": [
+          {
+            "en": "Kama ansha'akum min dhurriyyati qawmin akharin: as He produced you from the offspring of another people. What does min, from, mean here? At-Tabari says it marks one thing following in the place of another, and gives an everyday sentence: I gave you, from your dinar, a garment. The garment is no part of the dinar; it comes in its place. So the verse, he says, does not mean that its listeners came from the loins of other people. They were produced in the place of a creation that had perished before them. Al-Qurtubi has the same example: He puts others where you were.",
+            "bn": "কামা আনশাআকুম মিন যুররিয়্যাতি কাওমিন আখারীন: যেমন তিনি তোমাদের সৃষ্টি করেছেন অন্য এক জাতির বংশ থেকে। এখানে ‘মিন’, অর্থাৎ ‘থেকে’, বলতে কী বোঝায়? তাবারীর মতে এর অর্থ একটার জায়গায় আরেকটা আসা। তিনি মুখের কথার একটা উদাহরণ দেন: তোমার দীনার থেকে তোমাকে একটা কাপড় দিলাম। কাপড় তো দীনারের অংশ নয়, এসেছে দীনারের বদলে। তাই, তিনি বলেন, আয়াতের অর্থ এ নয় যে শ্রোতারা অন্য জাতির ঔরস থেকে এসেছে। তাদের সৃষ্টি করা হয়েছে আগে ধ্বংস হয়ে যাওয়া এক সৃষ্টির জায়গায়। কুরতুবীও একই উদাহরণ দেন: তোমাদের জায়গায় তিনি অন্যদের বসান।"
+          },
+          {
+            "en": "Others read the phrase as descent. Al-Baghawi explains it as their forefathers who passed away, generation after generation. The Muyassar has: as He brought you into being from the progeny of other people who were before you. Ma'arif al-Qur'an likewise says that those on the earth today are the descendants of earlier generations. The difference is real, and it is not settled here. On the first reading you stand where others stood; on the second you also come from them. Either way, those before you are gone, and once you were the newcomers.",
+            "bn": "অন্যেরা কথাটাকে পড়েন বংশধারা হিসেবে। বাগাভীর ব্যাখ্যায় এরা তাদেরই বিগত বাপ-দাদা, প্রজন্মের পর প্রজন্ম। মুয়াসসারে আছে: যেমন তিনি তোমাদের অস্তিত্ব দিয়েছেন তোমাদের আগের অন্য এক জাতির বংশ থেকে। মাআরিফুল কুরআনও বলে, আজ যারা পৃথিবীতে আছে তারা আগের প্রজন্মগুলোরই বংশধর। পার্থক্যটা সত্যিকারের, আর এ লেখা তার মীমাংসা করে না। প্রথম পাঠে আপনি দাঁড়িয়ে আছেন অন্যদের জায়গায়। দ্বিতীয় পাঠে আপনি তাদের থেকেই এসেছেন। যেভাবেই পড়ুন, আগের মানুষেরা চলে গেছে, আর একদিন আপনিই ছিলেন নতুন আসা মানুষ।"
+          },
+          {
+            "en": "The word dhurriyya can look both ways, to those a person comes from and to those who come from him. Ibn Kathir passes on a report that Aban ibn 'Uthman said about this very verse: dhurriyya is the root, and dhurriyya is the offspring. At-Tabari traces it to dhara'a, He created, with the hamza dropped. Its other senses are set out in the article on 10:83, where one early voice cites this verse for the meaning a few.",
+            "bn": "যুররিয়্যা শব্দটা দুই দিকে তাকাতে পারে: মানুষ যাদের থেকে আসে তাদের দিকে, আর যারা তার থেকে আসে তাদের দিকেও। ইবন কাসীর একটি বর্ণনা আনেন, আবান ইবন উসমান ঠিক এ আয়াত নিয়েই বলেছেন: যুররিয়্যা মানে মূল, আবার যুররিয়্যা মানে বংশধর। তাবারী এর উৎস দেখান ‘যারাআ’ ক্রিয়ায়, যার অর্থ তিনি সৃষ্টি করলেন। পরে মুখে মুখে হামযাটা পড়ে গেছে। শব্দটির অন্য অর্থগুলো আছে ১০:৮৩ আয়াতের লেখায়। সেখানে আগের যুগের একজন ‘অল্প কয়েকজন’ অর্থের পক্ষে এ আয়াতটিই এনেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "This Earth a Century Ago",
+          "bn": "একশো বছর আগের এই পৃথিবী"
+        },
+        "p": [
+          {
+            "en": "The proof, says Ma'arif al-Qur'an, is in front of people in every age. Think of the multitudes who live on the earth now and run its affairs. Then think of the same earth a hundred years earlier. It was peopled as it is now, and its business went on as usual, but those who run things today were not there. Another set of people was, and they now lie under the ground. Ibn Kathir puts it this way: as He took away the first generations and brought those after them, so He can take these and bring others, and for Him it is easy.",
+            "bn": "মাআরিফুল কুরআন বলে, এর প্রমাণ সব যুগেই মানুষের চোখের সামনে থাকে। আজ যে বিপুল মানুষ পৃথিবীতে থাকে আর তার কাজকর্ম চালায়, তাদের কথা ভাবুন। তারপর ভাবুন একশো বছর আগের এই পৃথিবীর কথা। তখনও তা এমনই ভরা ছিল, কাজও চলছিল নিয়মমতো, কিন্তু আজ যারা সব চালাচ্ছে তারা কেউ ছিল না। ছিল অন্য একদল মানুষ, যারা এখন মাটির নিচে। ইবন কাসীর কথাটা বলেন এভাবে: তিনি যেমন আগের প্রজন্মগুলোকে নিয়ে গিয়ে পরের মানুষদের এনেছেন, তেমনি এদের নিয়ে গিয়ে অন্যদের আনতেও পারেন। তাঁর কাছে তা সহজ।"
+          },
+          {
+            "en": "About those who might come next, the verse says only ma yasha', whatever He wills. At-Tabari keeps it nearly as open: another creation, other nations, who follow you on the earth. Four others describe them by obedience. Al-Baghawi and al-Qurtubi say a creation better than you and more obedient; Ibn Kathir and the Muyassar say people who act in obedience to Him. None of them says here who they would be. The verses 14:19 and 47:38 speak of others being brought too, each in its own setting.",
+            "bn": "এরপর কারা আসতে পারে, আয়াত সে ব্যাপারে শুধু বলে মা ইয়াশা', তিনি যা চান। তাবারীও কথাটা প্রায় ততটাই খোলা রাখেন: অন্য এক সৃষ্টি, অন্য সব জাতি, যারা পৃথিবীতে তোমাদের পরে আসবে। আর চারজন তাদের চেনান আনুগত্য দিয়ে। বাগাভী ও কুরতুবী বলেন, তোমাদের চেয়ে উত্তম ও বেশি অনুগত এক সৃষ্টি। ইবন কাসীর ও মুয়াসসার বলেন, এমন মানুষ যারা তাঁর আনুগত্যে কাজ করে। তারা কারা, এখানে কেউই তা বলেন না। অন্যদের আনার কথা ১৪:১৯ ও ৪৭:৩৮ আয়াতেও আছে, তবে যার যার নিজের প্রসঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Passing Through, Not Settling",
+          "bn": "পথের ঘর, থাকার ঘর নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di turns the last words into a question. You must move on from this home as others moved on, and leave it empty for those after you, as those before you left it empty for you. Why, then, have you taken it as a place to settle, and forgotten that it is dar mamarr, la dar maqarr, a home to pass through and not a home to stay in? Ahead of you, he says, is a home that has gathered every delight and is safe from every harm and lack, and the first and the last are travelling towards it.",
+            "bn": "সা'দী আয়াতের শেষ কথাটাকে প্রশ্ন বানিয়ে ফেরত দেন। অন্যেরা যেমন এ ঘর ছেড়ে গেছে, আপনাদেরও যেতে হবে। আগের মানুষেরা যেমন আপনাদের জন্য খালি করে দিয়ে গেছে, আপনারাও পরের মানুষের জন্য খালি করে যাবেন। তাহলে একে স্থায়ী ঠিকানা বানালেন কেন? কেন ভুলে গেলেন, এটা দারু মামার, লা দারু মাকার, পেরিয়ে যাওয়ার ঘর, থেকে যাওয়ার নয়? সামনে, তিনি বলেন, এমন এক ঘর আছে যেখানে সব নেয়ামত জড়ো হয়েছে, যা সব বিপদ আর কমতি থেকে নিরাপদ। আগের আর পরের সবাই চলেছে সেদিকেই।"
+          },
+          {
+            "en": "One limit has to be said plainly. The verse describes what Allah is able to do if He wills. It licenses nothing against any living person or community. No one may use it to say who was once removed to make room for whom, to predict that a nation, a town or a family is next, or to count himself among the better ones still to come. The will in this verse is Allah's alone, and the verse names no one.",
+            "bn": "একটা সীমা সোজাসুজি বলে রাখা দরকার। আল্লাহ চাইলে কী করতে পারেন, আয়াতটি তা-ই বলে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। কাকে সরিয়ে কাকে জায়গা দেওয়া হয়েছিল, এ আয়াত দেখিয়ে কেউ তা বলতে পারে না। এবার কোন জাতি, শহর বা পরিবারের পালা, সে ভবিষ্যদ্বাণীও করা চলে না। নিজেকে আসন্ন উত্তম দলের একজন ভেবে নেওয়াও নয়। এ আয়াতে ইচ্ছাটা একা আল্লাহর, আর আয়াত কারও নাম নেয়নি।"
+          },
+          {
+            "en": "What remains is this article's own reflection. If Allah is al-Ghani, my prayer and my giving add nothing to Him, and I can stop counting them as favours He owes me for. If He is dhu r-rahmah, the command to pray was a kindness before it was a duty. And if my room was left by others and will be left by me, one small question is worth asking tonight: what do I want to have done in it before I hand it on?",
+            "bn": "বাকি থাকে এ লেখার নিজের কিছু ভাবনা। আল্লাহ যদি আল-গানী হন, তবে আমার নামাজ আর দান তাঁর কিছুই বাড়ায় না। এগুলোকে তাঁর কাছে পাওনা বলে গোনা আমি বন্ধ করতে পারি। তিনি যদি যুর রাহমাহ হন, তবে নামাজের হুকুমটা ফরজ হওয়ার আগে ছিল দয়া। আর আমার ঘরটা যদি অন্যের রেখে যাওয়া হয়, আমিও যদি একদিন তা রেখে যাই, তবে আজ রাতে একটা ছোট প্রশ্ন করাই যায়: অন্যের হাতে তুলে দেওয়ার আগে এ ঘরে আমি কী করে যেতে চাই?"
+          }
+        ]
+      }
+    ]
+  },
   "6:135": {
     "sections": [
       {

@@ -60933,6 +60933,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When voices pull at you, measure them against what Allah has sent, answer the one calling you to His guidance, and do not walk backwards from a gift already given.",
     "lessonBn": "নানা দিকের ডাক যখন টানে, আল্লাহ যা পাঠিয়েছেন তার সঙ্গে মিলিয়ে দেখুন, যে ডাক তাঁর হেদায়েতের দিকে তাতে সাড়া দিন, আর পাওয়া নেয়ামত ফেলে পেছনে হাঁটবেন না।"
+  },
+  "6:133": {
+    "reflectionEn": "Your Lord needs nothing from you: not your prayer, not your charity, not even your staying alive. And in the same breath He is called the possessor of mercy. People who need no one often grow careless of others. He needs no one, and still He gave you eyes before you could ask for them. Then comes the reminder. If He wills, He can take you away and let others follow, just as you once followed someone else. You live among rooms and streets that others emptied, and one day you will empty them too. So the commands you find heavy were never for His gain. They are mercy, meant for you, while your turn lasts. What will you do with a place you were only lent?",
+    "reflectionBn": "আপনার রবের আপনার কাছে কোনো কিছুরই দরকার নেই। আপনার নামাজের নয়, দানের নয়, এমনকি আপনার বেঁচে থাকারও নয়। অথচ একই নিঃশ্বাসে তাঁর পরিচয় দেওয়া হলো দয়ার মালিক বলে। যে মানুষের কাউকে লাগে না, সে প্রায়ই অন্যের ব্যাপারে উদাসীন হয়ে যায়। তাঁর কাউকেই লাগে না, তবু চাইতে শেখার আগেই তিনি আপনাকে চোখ দিয়েছেন। এরপর আসে মনে করিয়ে দেওয়া কথাটা। তিনি চাইলে আপনাকে সরিয়ে নিয়ে অন্যদের আনতে পারেন, যেমন আপনিও একদিন এসেছিলেন অন্য কারও পরে। যে ঘরে, যে রাস্তায় আপনার দিন কাটে, তা অন্যেরা খালি করে দিয়ে গেছে। একদিন আপনিও খালি করে দেবেন। তাই যে হুকুম আপনার ভারী লাগে, তাতে তাঁর কোনো লাভ ছিল না কখনো। তা রহমত, আপনারই জন্য, যতদিন আপনার পালা চলছে। যে জায়গা আপনি পেয়েছেন শুধু কিছুদিনের জন্য, তা নিয়ে কী করবেন?",
+    "pointsEn": [
+      "Do I ever pray or give as though I were doing Allah a favour, and what changes when I remember that He needs none of it?",
+      "Which gift of mine did I never ask for, and when did I last thank Him for it?",
+      "When life gets comfortable and I need people less, do I also begin to care about them less?",
+      "Who lived, worked or taught in my place before me, and what did they leave that I still use?",
+      "If I had to hand over my home, my work or my role this year, what would I want to put right first?"
+    ],
+    "pointsBn": [
+      "আমি কি কখনো এমনভাবে নামাজ পড়ি বা দান করি, যেন আল্লাহর উপকার করছি? এর কিছুই তাঁর লাগে না, এ কথা মনে পড়লে কী বদলে যায়?",
+      "না চাইতেই পাওয়া কোন নেয়ামতটা আমার আছে, আর তার জন্য শেষ কবে তাঁর শুকরিয়া আদায় করেছি?",
+      "জীবন যখন আরামের হয় আর মানুষকে কম লাগে, তখন কি তাদের জন্য আমার মায়াও কমে যায়?",
+      "আমার জায়গায় আমার আগে কে থেকেছেন, কাজ করেছেন বা পড়িয়েছেন? তাঁদের রেখে যাওয়া কোন জিনিস আমি আজও ব্যবহার করি?",
+      "এ বছরই যদি আমার ঘর, কাজ বা দায়িত্ব অন্যের হাতে তুলে দিতে হতো, সবার আগে কোন জিনিসটা ঠিক করে যেতে চাইতাম?"
+    ],
+    "lessonEn": "Allah needs nothing from you and still shows you mercy, so obey Him for your own good, and use well the place others left you before you leave it too.",
+    "lessonBn": "আল্লাহর আপনার কাছে কিছুই লাগে না, তবু তিনি আপনাকে দয়া করেন। তাই নিজের ভালোর জন্যই তাঁর কথা মানুন, আর অন্যের রেখে যাওয়া জায়গাটুকু ছেড়ে যাওয়ার আগে ভালো কাজে লাগান।"
   }
 };
 
