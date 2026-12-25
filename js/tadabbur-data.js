@@ -58873,6 +58873,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not take a quiet conscience as proof that all is well; measure your deeds by what Allah commanded, and ask Him to show you the harm you cannot feel.",
     "lessonBn": "মন চুপ আছে বলেই সব ঠিক আছে ভাববেন না। নিজের কাজ আল্লাহর হুকুমের সঙ্গে মিলিয়ে দেখুন, আর যে ক্ষতি আপনি টের পান না তা দেখিয়ে দিতে তাঁর কাছে চান।"
+  },
+  "2:170": {
+    "reflectionEn": "The call has one verb in it, and so does the reply. Follow what Allah has sent down. Rather, we follow what we found our fathers upon. Both sides agree that people follow; they differ over whom. I need to notice that, because I like to think I lead myself. In truth someone is always walking ahead of me: a parent, a friend, a loud voice, a habit older than I am. The verse does not mock anyone for being a father. It asks what those fathers had understood of Allah's religion, and whether they were guided. A clever person can still be lost here. So before I walk behind anyone in my religion, have I asked what they know, and whether they live by it?",
+    "reflectionBn": "ডাকে যে শব্দ, জবাবেও সেই একই শব্দ। বলা হলো, আল্লাহ যা নাযিল করেছেন তার অনুসরণ করো। তারা বলল, বরং আমরা তারই অনুসরণ করি, যার উপর বাপ-দাদাদের পেয়েছি। মানুষ কারও না কারও পেছনে চলে, এ নিয়ে দুই পক্ষের অমিল নেই। অমিল শুধু কার পেছনে। কথাটা আমার খেয়াল করা দরকার, কারণ আমি ভাবতে ভালোবাসি যে আমি নিজের মতে চলি। আসলে আমার সামনে সব সময়ই কেউ হাঁটছে: মা-বাবা, কোনো বন্ধু, কোনো জোরালো গলা, আমার চেয়ে বয়সে বড় কোনো অভ্যাস। বাপ-দাদা হওয়ার জন্য আয়াত কাউকে খোঁচা দেয় না। জানতে চায়, আল্লাহর দীনের তারা কী বুঝেছিল, আর সঠিক পথে ছিল কি না। বুদ্ধিমান মানুষও এখানে পথ হারাতে পারে। তাই দীনের ব্যাপারে কারও পেছনে হাঁটার আগে আমি কি জেনে নিয়েছি, তিনি কী জানেন আর তা মেনে চলেন কি না?",
+    "pointsEn": [
+      "In matters of religion, who is actually walking ahead of me, and when did I choose them?",
+      "When someone puts an ayah in front of me, do I answer the ayah, or do I answer with a person's name?",
+      "Is there anyone I trust about Allah's religion only because they are successful, clever or dear to me?",
+      "When I look into a disputed matter, is the truth my aim, or do I only want to end up where I already stand?",
+      "If those who look up to me copied me exactly this month, what would they be walking towards?"
+    ],
+    "pointsBn": [
+      "দীনের ব্যাপারে আসলে কে আমার সামনে হাঁটছেন? তাঁকে আমি কবে বেছে নিয়েছিলাম?",
+      "কেউ আমার সামনে কোনো আয়াত রাখলে আমি কি আয়াতের জবাব দিই, নাকি জবাবে কোনো মানুষের নাম বলি?",
+      "এমন কেউ কি আছেন, যাঁকে আল্লাহর দীনের ব্যাপারে ভরসা করি শুধু তিনি সফল, বুদ্ধিমান বা আমার প্রিয় বলে?",
+      "মতভেদের কোনো বিষয় ঘাঁটতে বসলে সত্যটাই কি আমার লক্ষ্য থাকে, নাকি যেখানে আগে থেকে দাঁড়িয়ে আছি সেখানেই ফিরতে চাই?",
+      "যারা আমাকে দেখে শেখে, তারা যদি এ মাসে হুবহু আমার মতো চলত, তাহলে কোন দিকে হাঁটত?"
+    ],
+    "lessonEn": "You will always follow someone, so let what Allah has sent down lead you, and walk behind those who understand it and live by it.",
+    "lessonBn": "আপনি কারও না কারও পেছনে চলবেনই। তাই আল্লাহ যা নাযিল করেছেন তাকেই সামনে রাখুন, আর তাদের পেছনে হাঁটুন যারা তা বোঝেন ও মেনে চলেন।"
   }
 };
 

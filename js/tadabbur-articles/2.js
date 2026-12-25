@@ -13319,6 +13319,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:170": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Verb, Two Leaders",
+          "bn": "একই শব্দ, দুই নেতা"
+        },
+        "p": [
+          {
+            "en": "Wa-idha qila lahumu-ttabi'u ma anzala-llah: and when it is said to them, follow what Allah has sent down. Qalu bal nattabi'u ma alfayna 'alayhi aba'ana: they say, rather, we follow what we found our fathers upon. The call and the reply share one verb. The speakers do not claim that they follow nobody. They keep the verb and change what comes after it, putting their fathers' way in the place of what Allah sent down. Al-Muyassar spells out the half they leave unsaid: we do not follow your religion.",
+            "bn": "ওয়া ইযা কীলা লাহুমুত্তাবিঊ মা আনযালাল্লাহ: যখন তাদের বলা হয়, আল্লাহ যা নাযিল করেছেন তার অনুসরণ করো। কালূ বাল নাত্তাবিউ মা আলফাইনা আলাইহি আবাআনা: তারা বলে, বরং আমরা তারই অনুসরণ করি, যার উপর বাপ-দাদাদের পেয়েছি। ডাকে যে শব্দ, জবাবেও সেই একই শব্দ: অনুসরণ। তারা দাবি করে না যে তারা কারও পেছনে চলে না। শব্দটা রেখে দেয়, বদলে দেয় শুধু পরের অংশ। আল্লাহ যা নাযিল করেছেন তার জায়গায় বসায় বাপ-দাদার পথ। যে অর্ধেক কথা তারা মুখে আনেনি, মুয়াসসার তা খুলে বলে: আমরা তোমাদের দীনের অনুসরণ করি না।"
+          },
+          {
+            "en": "The verb has been sounding for several verses. In 2:166 those who were followed disown those who followed them, with the punishment in view. In 2:167 the followers wish for one more turn in the world, so that they could do the disowning. In 2:168 mankind is told not to follow the footsteps of Satan, a command with an article of its own. Whoever reads the surah in order has already seen where one kind of following ends before hearing anyone say, rather, we follow. That link is this article's own observation from the wording.",
+            "bn": "শব্দটা কয়েক আয়াত ধরেই কানে বাজছে। ২:১৬৬ আয়াতে আযাব চোখের সামনে দেখে অনুসৃত লোকেরা নিজেদের অনুসারীদের অস্বীকার করে। ২:১৬৭ আয়াতে অনুসারীরা দুনিয়ায় ফেরার আর একটা সুযোগ চায়, যাতে এবার তারাই ওদের অস্বীকার করতে পারে। ২:১৬৮ আয়াতে সব মানুষকে বলা হলো, শয়তানের পদাঙ্ক অনুসরণ কোরো না। সেই আদেশের জন্য আলাদা লেখা আছে। সুরাটি যিনি পর পর পড়ে আসছেন, 'বরং আমরা অনুসরণ করি' শোনার আগেই তিনি দেখে ফেলেছেন এক ধরনের অনুসরণের শেষ কোথায়। এই যোগসূত্র আয়াতের শব্দ দেখে এ লেখার নিজের পর্যবেক্ষণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spoken to Which People?",
+          "bn": "কথাটা কাদের বলা হলো?"
+        },
+        "p": [
+          {
+            "en": "The verse says to them and names no one. At-Tabari offers two ways to trace the pronoun. It may go back to 2:165, to those who take rivals beside Allah, or to mankind, addressed in 2:168: eat of what is on the earth. He holds the second to be nearer to what is right, because this verse comes straight after that address, while several verses stand between it and 2:165 and a new account has begun. The turn from speaking to people to speaking about them is, he says, like that in 10:22.",
+            "bn": "আয়াত বলে 'তাদের', কিন্তু কারও নাম নেয় না। এই 'তাদের' কারা, তাবারী তা ধরার দুটি পথ দেখান। এক পথে কথাটা ফেরে ২:১৬৫ আয়াতের দিকে, যারা আল্লাহর সঙ্গে সমকক্ষ দাঁড় করায় তাদের কাছে। অন্য পথে ফেরে ২:১৬৮ আয়াতের সব মানুষের কাছে, যাদের বলা হয়েছিল, জমিনে যা আছে তা থেকে খাও। তাঁর কাছে দ্বিতীয়টিই সঠিকের বেশি কাছাকাছি। কারণ এ আয়াত এসেছে ঠিক সেই ডাকের পরে। আর ২:১৬৫ আয়াতের সঙ্গে মাঝখানে কয়েক আয়াতের দূরত্ব, নতুন প্রসঙ্গও শুরু হয়ে গেছে। মানুষকে সরাসরি বলতে বলতে তাদের সম্পর্কে বলায় চলে যাওয়া, এমন মোড় তিনি ১০:২২ আয়াতেও দেখান।"
+          },
+          {
+            "en": "He also relates a report, through Ibn Ishaq, from Ibn 'Abbas (RA). The Messenger of Allah ﷺ called Jews from the People of the Book to Islam, encouraged them and warned them of Allah's punishment, and two of them replied that they would follow what they found their fathers upon, since those fathers knew more and were better than they were. The verse, it says, came down about their words. Al-Baghawi and Ibn Kathir relay it too, and al-Qurtubi mentions it briefly. None of them grades it here, so it stands as a report.",
+            "bn": "ইবন ইসহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনাও তিনি আনেন। রাসূলুল্লাহ ﷺ আহলে কিতাবের ইহুদিদের ইসলামের দিকে ডাকলেন, উৎসাহ দিলেন, আল্লাহর শাস্তির ব্যাপারে সতর্কও করলেন। তখন তাদের দুজন জবাব দিল, তারা বাপ-দাদার পথেই চলবে, কারণ বাপ-দাদারা তাদের চেয়ে বেশি জানত, তাদের চেয়ে ভালোও ছিল। বর্ণনাটি বলে, তাদের এই কথা নিয়েই আয়াত নাযিল হয়। বাগাভী ও ইবন কাসীরও এটি এনেছেন, কুরতুবী উল্লেখ করেছেন সংক্ষেপে। এখানে তাঁদের কেউ এর মান বলেননি, তাই এটি বর্ণনা হিসেবেই রইল।"
+          },
+          {
+            "en": "Al-Qurtubi's own first gloss is the disbelievers of the Arabs. He ties the verse to the animals they had set apart by their own opinion, the bahira, the sa'iba and the wasila, pleading their fathers' custom. Al-Baghawi lists three views and states no preference, and the inherited thing shifts with them: the worship of idols if the verse returns to 2:165, self-made bans on crops and cattle if it returns to 2:168. This article leaves the question open, as he does.",
+            "bn": "কুরতুবীর নিজের প্রথম ব্যাখ্যা: আরবের কাফিররা। মনগড়া মতে তারা বাহীরা, সাইবা ও ওয়াসীলা নামে কিছু পশু আলাদা করে রেখেছিল, আর দোহাই দিত বাপ-দাদার রীতির। আয়াতটিকে তিনি এর সঙ্গেই জোড়েন। বাগাভী তিনটি মত পাশাপাশি রাখেন, কোনোটিকে এগিয়ে দেন না। মত বদলালে উত্তরাধিকারে পাওয়া জিনিসটাও বদলে যায়। আয়াতের কথা ২:১৬৫ আয়াতের দিকে ফিরলে তা মূর্তিপূজা, আর ২:১৬৮ আয়াতের দিকে ফিরলে ফসল ও গবাদি পশু নিয়ে নিজেদের বানানো নিষেধ। তিনি যেমন প্রশ্নটা খোলা রেখেছেন, এ লেখাও তেমনি রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Following Would Mean",
+          "bn": "অনুসরণ করতে হলে যা লাগে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari paraphrases the command so that nothing in it stays vague. Act by what Allah sent down in His Book to His Messenger, hold lawful what it makes lawful and unlawful what it makes unlawful, and make it for yourselves an imam to be led by and a leader whose rulings you follow. In his sentence the Book is given the very place the fathers hold in the reply. Al-Qurtubi is shorter: follow it by acceptance and by action. On either wording, agreeing that the Book is true is only the beginning.",
+            "bn": "আদেশটি তাবারী এমনভাবে খুলে বলেন যে ঝাপসা কিছু থাকে না। আল্লাহ তাঁর কিতাবে তাঁর রাসূলের উপর যা নাযিল করেছেন, সেই অনুযায়ী আমল করো। তার হালালকে হালাল মানো, হারামকে হারাম মানো। তাকে বানাও নিজেদের ইমাম, যার পেছনে চলবে, আর এমন নেতা, যার বিধান মেনে নেবে। জবাবে বাপ-দাদার যে জায়গা, তাবারীর বাক্যে ঠিক সেই জায়গায় বসে কিতাব। কুরতুবীর কথা আরও ছোট: কবুল করে আর আমল করে অনুসরণ করো। দুজনের কথাতেই বোঝা যায়, কিতাবকে সত্য বলে মেনে নেওয়া শুরু মাত্র।"
+          },
+          {
+            "en": "Who was speaking to them? The verse says only that it was said. Al-Muyassar hears the believers, and calls them sincere advisers, so the call was meant for the good of those who heard it. The phrase ma anzala Allah, what Allah has sent down, returns at 2:174, where people conceal it and take a small price for it. Within a few lines the surah has shown two ways of losing one gift: some are offered it and prefer something else, and others hold it and hide it.",
+            "bn": "কথাটা তাদের কে বলছিল? আয়াতে শুধু আছে, বলা হয়। মুয়াসসার এখানে মুমিনদের কণ্ঠ শোনে, আর তাদের বলে আন্তরিক উপদেশদাতা। অর্থাৎ ডাকটা ছিল শ্রোতাদের ভালোর জন্যই। 'মা আনযালাল্লাহ', আল্লাহ যা নাযিল করেছেন, এই কথাটি আবার ফিরে আসে ২:১৭৪ আয়াতে। সেখানে কিছু লোক তা গোপন করে আর বিনিময়ে নেয় সামান্য দাম। অল্প কয়েক আয়াতের ভেতরে সুরাটি একই নিয়ামত হারানোর দুটি পথ দেখিয়ে দিল। কেউ তা সামনে পেয়েও অন্য কিছু বেছে নেয়, আর কেউ হাতে রেখেও লুকিয়ে ফেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Found, but Never Weighed",
+          "bn": "পেয়েছি, কিন্তু যাচাই করিনি"
+        },
+        "p": [
+          {
+            "en": "Alfayna means we found. At-Tabari says so, relays the same from Qatada and ar-Rabi', and supports it with a line of Arabic verse that al-Qurtubi quotes as well. The gloss is plain, and it shows what kind of answer this is. Found is what a person says of a thing already there on arrival. The speakers do not say that they examined their fathers' way, or that a book or a messenger taught it to them. The article on 43:22, where the speakers also claim to be guided, looks closely at that gap.",
+            "bn": "আলফাইনা মানে আমরা পেয়েছি। তাবারী এ কথাই বলেন, কাতাদা ও রাবী' থেকেও একই অর্থ আনেন, আর প্রমাণ হিসেবে দেন আরবি কবিতার একটি পঙ্‌ক্তি, যা কুরতুবীও উদ্ধৃত করেছেন। অর্থ সহজ, আর তাতেই ধরা পড়ে জবাবটা কী ধরনের। যে জিনিস এসে দেখি আগে থেকেই আছে, তাকেই বলি 'পেয়েছি'। তারা বলে না যে বাপ-দাদার পথ তারা পরখ করে দেখেছে, কিংবা কোনো কিতাব বা রাসূল তাদের এ পথ শিখিয়েছেন। ৪৩:২২ আয়াতে বক্তারা নিজেদের হিদায়াতপ্রাপ্তও দাবি করে। এই ফাঁকটা সেই আয়াতের লেখায় কাছ থেকে দেখা হয়েছে।"
+          },
+          {
+            "en": "The same verb takes the same object at 37:69, and there it is Allah who says it: indeed they found, alfaw, their fathers astray. 37:70 adds that they hurry along in their footsteps. The two passages read well together, since here the children say only that they found, and there we are told what it was they found. Al-Baghawi also records a point of recitation: al-Kisa'i merged the lam of bal into the nun that follows. He draws no difference of meaning from it.",
+            "bn": "৩৭:৬৯ আয়াতে একই ক্রিয়া আসে, সঙ্গে সেই বাপ-দাদাই। তবে সেখানে কথাটা বলছেন আল্লাহ: তারা তাদের বাপ-দাদাদের পথহারা পেয়েছিল, আলফাও। ৩৭:৭০ যোগ করে, তারা তাদেরই পায়ের ছাপ ধরে ছুটে চলে। দুই জায়গা পাশাপাশি পড়লে ছবিটা পুরো হয়। এখানে সন্তানেরা শুধু বলে পেয়েছি। কী পেয়েছিল, তা জানা যায় সেখানে। বাগাভী তিলাওয়াতের একটি কথাও লিখে রাখেন: কিসাঈ 'বাল' শব্দের লাম পরের নূনের সঙ্গে মিলিয়ে পড়েছেন। এতে অর্থের কোনো তফাত তিনি দেখান না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Full of Wonder",
+          "bn": "বিস্ময়ে ভরা প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Allah's answer comes as a question: a-wa-law kana aba'uhum, even if their fathers understood nothing and were not guided? How that opening is built is explained under 5:104. What al-Baghawi adds here is its tone. The waw joins one statement to another, he says, and it is also called the waw of wonder, and the question particle was placed before it as a rebuke. Ibn Kathir likewise says that Allah speaks these words in disapproval of them.",
+            "bn": "আল্লাহর জবাব আসে প্রশ্ন হয়ে: আওয়ালাও কানা আবাউহুম, তাদের বাপ-দাদারা কিছুই না বুঝলেও, সঠিক পথে না থাকলেও? প্রশ্নটার শুরু কীভাবে গড়া, তার ব্যাখ্যা আছে ৫:১০৪ আয়াতের লেখায়। বাগাভী এখানে বাড়তি যা দেন, তা প্রশ্নের সুর। তিনি বলেন, ওয়াও হরফটি একটি কথাকে আরেক কথার সঙ্গে জোড়ে, আর একে বিস্ময়ের ওয়াও-ও বলা হয়। তার আগে প্রশ্নের হরফ বসেছে ধমক দেওয়ার জন্য। ইবন কাসীরও বলেন, আল্লাহ এ কথা বলেছেন তাদের প্রতি আপত্তি জানিয়ে।"
+          },
+          {
+            "en": "At-Tabari turns the question to face them: how, O people, can you follow what you found your fathers upon and leave what your Lord commands you, when your fathers understood nothing of Allah's command, were not right about any truth and had reached no sound direction? He sets what was found beside what was commanded, and asks how the first could outweigh the second. The verse does not say that a custom is false because it is old. It asks about two things only, understanding and guidance.",
+            "bn": "তাবারী প্রশ্নটা ঘুরিয়ে দেন সরাসরি তাদের দিকে: হে লোকেরা, তোমরা কীভাবে বাপ-দাদার পথ ধরে চলো আর তোমাদের রবের আদেশ ছেড়ে দাও? অথচ তোমাদের বাপ-দাদারা আল্লাহর আদেশের কিছুই বুঝত না, কোনো সত্যে পৌঁছায়নি, সঠিক পথের দিশাও পায়নি। একদিকে তিনি রাখেন যা পাওয়া গেছে, অন্যদিকে যা আদেশ করা হয়েছে, আর জানতে চান প্রথমটা দ্বিতীয়টার চেয়ে ভারী হয় কীভাবে। কোনো রীতি পুরোনো বলেই মিথ্যা, আয়াত এমন বলে না। আয়াতের প্রশ্ন শুধু দুটি বিষয়ে: বুঝ আর হিদায়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wise in Worldly Things",
+          "bn": "দুনিয়ার কাজে বুঝদার"
+        },
+        "p": [
+          {
+            "en": "La ya'qiluna shay'an, they understood nothing, sounds total. Al-Baghawi limits it: the wording is general and the meaning particular. They understood nothing of the matters of religion, he explains, for they did understand the affairs of this world. At-Tabari fills in the same limit: nothing of Allah's religion, His obligations, His command and His prohibition. Al-Muyassar has, nothing about Allah. So the fathers are not being called dull. A person may manage worldly business well, on this reading, and still be no guide to Allah.",
+            "bn": "লা ইয়া'কিলূনা শাইআ, তারা কিছুই বুঝত না। শুনলে মনে হয়, কোনো কিছুই বাদ নেই। বাগাভী সীমা টেনে দেন: শব্দ সাধারণ, অর্থ নির্দিষ্ট। দীনের বিষয়ে তারা কিছুই বুঝত না, কারণ দুনিয়ার কাজ তো তারা বুঝত। তাবারীও একই সীমা দেন: আল্লাহর দীন, তাঁর ফরজ, তাঁর আদেশ ও নিষেধের কিছুই নয়। মুয়াসসারের কথা: আল্লাহ সম্পর্কে কিছুই নয়। কাজেই বাপ-দাদাদের এখানে বোকা বলা হচ্ছে না। এই ব্যাখ্যায় কেউ দুনিয়ার কাজকর্ম চমৎকার সামলাতে পারেন, তবু আল্লাহর পথ দেখানোর লোক না-ও হতে পারেন।"
+          },
+          {
+            "en": "Wa-la yahtadun, nor were they guided, is the second half. At-Tabari explains that they had no right direction by which others could be guided, or which a seeker of religion who wanted the truth could take as a model. Reason is a word this passage keeps returning to. 2:164 ended with signs for a people who reason, and 2:171 ends with people who do not. Between them stands this verse, where the reason that is missing is the fathers', and the children walk behind them all the same.",
+            "bn": "ওয়ালা ইয়াহতাদূন, তারা সঠিক পথেও ছিল না: এ হলো দ্বিতীয় অর্ধেক। তাবারী বুঝিয়ে দেন, তাদের কাছে এমন কোনো সঠিক দিশা ছিল না যা দেখে অন্যেরা পথ পাবে, কিংবা দীনের সন্ধানী কেউ, সত্যই যার চাওয়া, তাদের আদর্শ মানবে। আকল বা বুঝের কথা এ অংশে বারবার ফিরে আসে। ২:১৬৪ শেষ হয়েছিল আকল খাটানো মানুষের জন্য নিদর্শনের কথায়, আর ২:১৭১ শেষ হয় এমন লোকের কথায় যারা আকল খাটায় না। মাঝখানে এই আয়াত। এখানে আকলের অভাব বাপ-দাদাদের, আর সন্তানেরা তবু তাদেরই পেছনে হাঁটে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Someone Worth Walking Behind",
+          "bn": "যার পেছনে হাঁটা যায়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari closes with a rule. A follower, he says, follows only one who has knowledge of a thing and puts it to use in himself. As for the ignorant, nobody follows him in what he is ignorant of except a person without reason or discernment. Two conditions stand in that sentence, knowing and doing, and so does a limit: in what he is ignorant of. The rule measures a guide by the matter in hand. It does not mention age, rank or kinship.",
+            "bn": "তাবারী শেষে একটি নিয়ম দিয়ে যান। অনুসরণকারী অনুসরণ করে কেবল এমন একজনের, যিনি বিষয়টা জানেন এবং নিজের জীবনে তা কাজে লাগান। আর যে জানে না, তার না-জানা বিষয়ে তাকে অনুসরণ করে কেবল সে-ই, যার আকল নেই, ভালো-মন্দ আলাদা করার বোধ নেই। বাক্যটিতে শর্ত দুটি, জানা আর মানা। সীমাও আছে: যে বিষয়ে সে জানে না। পথপ্রদর্শককে এ নিয়ম মাপে হাতের বিষয়টা দিয়ে। বয়স, পদ বা আত্মীয়তার কথা এতে নেই।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, commenting on 2:170 and 2:171 together, finds a permission inside the censure. These fathers were not to be followed because they lacked two things, so the same two words mark who may be. Guidance, it says, means rulings Allah revealed openly, and reason means what a qualified scholar derives from the sources. To follow such a scholar is not to obey his person but to obey Allah's rulings. Al-Qurtubi's two sides on taqlid are set out under 43:22, and asking those who know under 16:43. No ruling is given here.",
+            "bn": "মাআরিফুল কুরআন ২:১৭০ ও ২:১৭১ একসঙ্গে ব্যাখ্যা করতে গিয়ে নিন্দার ভেতরেই একটা অনুমতি খুঁজে পায়। ওই বাপ-দাদাদের অনুসরণ চলে না, কারণ তাদের মধ্যে দুটি জিনিস ছিল না। তাহলে কার অনুসরণ চলে, ওই দুটি শব্দই তা চিনিয়ে দেয়। তার ভাষায় হিদায়াত হলো আল্লাহর স্পষ্ট নাযিল করা বিধান, আর আকল হলো যোগ্য আলিম উৎস থেকে যা বের করেন। এমন আলিমের অনুসরণ মানে তাঁর ব্যক্তিকে মানা নয়, আল্লাহর বিধানই মানা। তাকলীদ নিয়ে কুরতুবীর দুই দিক আছে ৪৩:২২ আয়াতের লেখায়, আর যারা জানেন তাঁদের জিজ্ঞেস করার কথা ১৬:৪৩ আয়াতের লেখায়। এখানে কোনো ফয়সালা দেওয়া হচ্ছে না।"
+          },
+          {
+            "en": "One image of al-Qurtubi's belongs to this verse. Taqlid, he says, is taken from the collar of a camel: the Arabs use the verb when they put a rope on its neck to lead it, as though the one who imitates hands his whole affair to whoever leads him, wherever that person wishes. Everything then depends on whose hand holds the rope. Earlier in this surah the sons of Ya'qub (AS) tell him they will worship his God and the God of his fathers, one God (2:133). They name fathers too, and what they received was tawhid.",
+            "bn": "কুরতুবীর একটি ছবি এ আয়াতের সঙ্গে মানায়। তিনি বলেন, তাকলীদ শব্দটা এসেছে উটের গলার বেড়ি থেকে। উটকে টেনে নিতে গলায় রশি পরালে আরবরা এ ক্রিয়া ব্যবহার করে। যে তাকলীদ করে, সে যেন নিজের পুরো ব্যাপারটা তুলে দেয় চালকের হাতে, চালক যেদিকে খুশি নিয়ে যাক। তখন সবকিছু নির্ভর করে রশিটা কার হাতে। এ সুরাতেই আগে ইয়াকুব (আঃ)-এর ছেলেরা তাঁকে বলেন, তাঁরা ইবাদত করবেন তাঁর ইলাহের, তাঁর বাপ-দাদাদের ইলাহের, যিনি একমাত্র ইলাহ (২:১৩৩)। বাপ-দাদার নাম তাঁরাও নেন, আর তাঁদের কাছ থেকে তাঁরা পেয়েছেন তাওহীদ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Truth Is the Aim",
+          "bn": "সত্য যখন লক্ষ্য"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di looks at the motive beneath the reply. They were content to imitate their fathers, he writes, and had no appetite for believing in the prophets. He calls their plea a feeble doubt for turning the truth away, and reads it as evidence that they had turned from the truth, did not want it and were not being fair. Had they been guided to what was right for them, and had their intention been good, the truth itself would have been their aim.",
+            "bn": "সা'দী তাকান জবাবের পেছনের মনটার দিকে। তিনি লেখেন, তারা বাপ-দাদার তাকলীদেই সন্তুষ্ট ছিল, নবীদের উপর ঈমান আনার আগ্রহ তাদের ছিল না। তাদের অজুহাতকে তিনি বলেন সত্যকে ঠেকানোর দুর্বল সংশয়। এতেই তিনি প্রমাণ দেখেন যে তারা সত্য থেকে মুখ ফিরিয়েছিল, সত্য চায়নি, ইনসাফও করেনি। সঠিক পথের দিশা যদি তারা পেত, আর নিয়ত যদি ভালো হতো, তাহলে সত্যই হতো তাদের লক্ষ্য।"
+          },
+          {
+            "en": "Then he says something that reaches any reader. Whoever makes the truth his aim, and weighs it against what is other than it, will certainly find the truth become clear, and will follow it if he is fair. Aim, weigh, be fair: none of the three asks a person to despise what was handed down. An inherited practice can go on the scale with everything else, and it may well prove sound. What the reply in this verse refused was the weighing.",
+            "bn": "এরপর তিনি এমন কথা বলেন যা যেকোনো পাঠকের গায়ে লাগে। যে সত্যকে নিজের লক্ষ্য বানায়, আর অন্য সবকিছুর সঙ্গে তাকে মেপে দেখে, তার কাছে সত্য নিশ্চিতভাবেই স্পষ্ট হয়ে যাবে। ইনসাফ থাকলে সে তা মেনেও নেবে। লক্ষ্য ঠিক করা, মেপে দেখা, ইনসাফ করা: এ তিনটির কোনোটিই পূর্বপুরুষের রেখে যাওয়া জিনিসকে তুচ্ছ করতে বলে না। উত্তরাধিকারে পাওয়া আমলও বাকি সবকিছুর সঙ্গে পাল্লায় উঠতে পারে, আর হতে পারে তা খাঁটিই বের হবে। আয়াতের জবাবদাতারা যা করতে রাজি হয়নি, তা ওই মেপে দেখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Stick for Anyone",
+          "bn": "কারও দিকে তোলার লাঠি নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes people who were called to what Allah sent down and preferred something else, and it judges that reply. It licenses nothing against any living person or community. It condemns no reader's parents and no reader's people, whichever report is followed about who first said the words, and it is no stick to raise against anyone's school. This surah sets kindness to parents beside the worship of Allah alone (2:83), and says of those who passed on that you will not be asked about what they used to do (2:134).",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি এমন লোকদের কথা বলে, যাদের ডাকা হয়েছিল আল্লাহ যা নাযিল করেছেন তার দিকে, আর তারা বেছে নিয়েছিল অন্য কিছু। বিচার হয়েছে সেই জবাবের। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কথাটা প্রথম কারা বলেছিল, সে ব্যাপারে যে বর্ণনাই ধরা হোক, কোনো পাঠকের মা-বাবা বা জাতিকে এ আয়াত দোষী করে না। কারও মাযহাবের বিরুদ্ধে তোলার লাঠিও এটি নয়। এ সুরাতেই এক আল্লাহর ইবাদতের পাশে বসেছে মা-বাবার প্রতি সদাচার (২:৮৩)। আর যারা গত হয়েছে, তারা কী করত সে প্রশ্ন আপনাকে করা হবে না (২:১৩৪)।"
+          },
+          {
+            "en": "Apart from that report about its occasion, none of the commentaries read here attaches a hadith to the verse, so none is quoted. What remains is the call, which reaches the reader with the same verb. Everyone who hears it is already walking behind someone: a parent, a teacher, a crowd, a habit. So the useful question is whether the one in front has understood what Allah sent down and lives by it. And when an ayah is placed before me, is my first word yes, or is it rather?",
+            "bn": "নাযিলের প্রেক্ষাপট নিয়ে ওই বর্ণনাটি ছাড়া এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে হাদিস জোড়েনি, তাই কোনো হাদিস উদ্ধৃত হলো না। থেকে যায় ডাকটা, আর তা একই শব্দে পাঠকের কাছেও পৌঁছায়। যিনি শোনেন, তিনি আগে থেকেই কারও না কারও পেছনে হাঁটছেন: মা-বাবা, কোনো শিক্ষক, ভিড়, কিংবা কোনো অভ্যাস। কাজের প্রশ্ন তাই এই: সামনে যিনি আছেন, তিনি কি আল্লাহর নাযিল করা কথা বুঝেছেন, সে মতো চলেন? আর আমার সামনে যখন কোনো আয়াত রাখা হয়, আমার মুখের প্রথম শব্দ কি 'হ্যাঁ', নাকি 'বরং'?"
+          }
+        ]
+      }
+    ]
+  },
   "2:172-173": {
     "sections": [
       {
