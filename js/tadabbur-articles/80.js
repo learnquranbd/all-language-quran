@@ -759,6 +759,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "80:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Sentence Comes Down",
+          "bn": "বাক্যটি যেখানে এসে থামে"
+        },
+        "p": [
+          {
+            "en": "Fa-anta 'anhu talahha: so you, from him, are occupied. The verse is three Arabic words, and it finishes a sentence that began two verses earlier: as for the one who came to you striving (80:8), while he fears (80:9), so you, from him, are occupied. Until these words arrive, the listener has a man hurrying forward and nothing yet to say how he was met. The reflection on 80:9 stays with the fear he came in. This page takes up the three words that follow him, and chiefly the last of them.",
+            "bn": "ফাআনতা আনহু তালাহহা: আর তুমি তার দিক থেকে অন্য দিকে ব্যস্ত। আরবিতে মাত্র তিনটি শব্দ। দুই আয়াত আগে যে কথা শুরু হয়েছিল, এখানে এসে তা পূর্ণ হয়: আর যে তোমার কাছে ছুটে এল (৮০:৮), মনে তার ভয় (৮০:৯), তুমি তার দিক থেকে অন্য দিকে ব্যস্ত। এই শব্দগুলো আসার আগ পর্যন্ত শ্রোতা দেখে একজন মানুষ ছুটে আসছেন, কিন্তু এসে কী পেলেন তা তখনো বলা হয়নি। কোন ভয় নিয়ে তিনি এসেছিলেন, সে আলোচনা ৮০:৯-এর প্রবন্ধে আছে। এ পাতার বিষয় তার পরের তিনটি শব্দ, বিশেষ করে শেষেরটি।"
+          },
+          {
+            "en": "Most of the scene already has its own place. The report of Aishah (RA), which names Ibn Umm Maktum (RA) as the blind man, is quoted whole in the reflection on 80:7. The third person of the surah's opening, read as a mark of honour for the Prophet ﷺ, is discussed on 80:1. What is left for this verse is narrower: what kind of act the verb names, what was holding the Prophet's ﷺ attention at that hour, and what the reports tell of the man who came, once the scene was over.",
+            "bn": "দৃশ্যটির বেশির ভাগ কথা আগেই অন্য পাতায় বলা হয়েছে। আয়েশা (রাঃ)-এর বর্ণনায় অন্ধ মানুষটির নাম আসে, ইবনে উম্মে মাকতুম (রাঃ)। সে বর্ণনা পুরোটা আছে ৮০:৭-এর প্রবন্ধে। সূরার শুরুতে সরাসরি 'তুমি' না বলার মধ্যে নবী ﷺ-এর যে সম্মান তাফসীরকারেরা দেখেছেন, তার আলোচনা ৮০:১-এ। এ আয়াতের জন্য বাকি থাকে ছোট একটু জায়গা। ক্রিয়াটি ঠিক কোন কাজের নাম, সেই সময়ে নবী ﷺ-এর মনোযোগ কিসে ছিল, আর যিনি এসেছিলেন, পরের দিনগুলোতে তাঁর সম্পর্কে বর্ণনাগুলো কী জানায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Occupied, Not at Play",
+          "bn": "ব্যস্ততার শব্দ, খেলার নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi explains the word from its form. Its origin, he says, is tatalahha, with one more t than the verse has, and he gives the usage behind it: lahitu 'an ash-shay', I was taken up with something else and away from it. His gloss on the sentence has two halves: you turn from him with your face, and you are busied with another. Then he explains the noun, talahhi, by one word, taghaful, which is letting a thing pass without attending to it. In this form the word comes nowhere else in the Qur'an.",
+            "bn": "কুরতুবী শব্দটি বোঝান এর গড়ন থেকে। তাঁর মতে শব্দটির মূল রূপ তাতালাহহা, আয়াতে যা আছে তার চেয়ে একটি 'তা' বেশি। এর পেছনের ব্যবহারটিও তিনি দেখান: লাহীতু আনিশ শাই, অর্থাৎ অন্য কিছুতে ব্যস্ত হয়ে আমি ওটা থেকে সরে ছিলাম। বাক্যটির ব্যাখ্যায় তিনি দুটি কথা বলেন: তুমি তার দিক থেকে মুখ ফেরাচ্ছ, আর অন্য একজনকে নিয়ে ব্যস্ত হচ্ছ। তারপর তালাহহী বিশেষ্যটির অর্থ দেন এক শব্দে, তাগাফুল: কোনো কিছু খেয়াল না করে পার হতে দেওয়া। এই রূপে শব্দটি কুরআনের আর কোথাও নেই।"
+          },
+          {
+            "en": "The others say nearly the same, each stopping at a different point. Ibn Kathir's Arabic has a single word, tatashaghal, you are occupied, and the abridged English gives, you are too busy. The Muyassar, explaining 80:9 to 80:16 together, uses the same verb. Al-Baghawi has two: you are occupied, and you turn from him. At-Tabari has three: you turn from him, you are busied away from him with another, and you leave him unnoticed. These are the commentators' own terms, and they are reported here as theirs.",
+            "bn": "অন্যদের কথাও প্রায় একই, শুধু একেকজন একেক জায়গায় থামেন। ইবন কাসীরের আরবি পাঠে আছে একটিমাত্র শব্দ, তাতাশাগাল, তুমি ব্যস্ত থাকছ। সংক্ষিপ্ত ইংরেজি সংস্করণ বলে, তুমি খুব ব্যস্ত। মুয়াসসার ৮০:৯ থেকে ৮০:১৬ পর্যন্ত একসঙ্গে ব্যাখ্যা করে, সেখানেও একই ক্রিয়া। বাগাভী বলেন দুটি কথা: তুমি ব্যস্ত থাকছ, আর তার দিক থেকে ফিরে যাচ্ছ। তাবারী বলেন তিনটি: তুমি তার দিক থেকে ফিরে যাচ্ছ, অন্যকে নিয়ে তার দিক থেকে ব্যস্ত থাকছ, আর তাকে খেয়াল না করে ছেড়ে দিচ্ছ। এসব তাফসীরকারদের নিজেদের শব্দ, তাঁদের কথা হিসেবেই এখানে আনা হলো।"
+          },
+          {
+            "en": "The same root also gives lahw, the word for amusement in verses such as 6:32, where the life of this world is called play and diversion. None of the glosses read here brings that sense to this verse. They speak of being occupied, and at-Tabari and al-Qurtubi add: with another. Closer to it are two verses where the root names what fills a person's attention: 24:37, on men whom neither trade nor sale diverts from remembering Allah, and 63:9, on wealth and children. There it is goods and family. Here it was a man being called to Islam. The comparison is this page's own.",
+            "bn": "একই ধাতু থেকে আসে লাহও, আমোদ-প্রমোদ, যেমন ৬:৩২ আয়াতে দুনিয়ার জীবনকে বলা হয়েছে খেলা আর আমোদ। এখানে দেখা কোনো ব্যাখ্যাই এ আয়াতে সেই অর্থ আনে না। সবাই বলেন ব্যস্ত থাকার কথা। কাকে নিয়ে, সেটাও তাবারী ও কুরতুবী বলে দেন: অন্য একজনকে নিয়ে। এর কাছাকাছি বরং দুটি আয়াত, যেখানে এই ধাতু বলে মানুষের মনোযোগ কিসে ভরে থাকে। ২৪:৩৭ আয়াতে সেই মানুষদের কথা, ব্যবসা বা বেচাকেনা যাঁদের আল্লাহর স্মরণ থেকে সরায় না। আর ৬৩:৯ আয়াতে ধনসম্পদ ও সন্তানের কথা। ওখানে মন টানে সম্পদ আর পরিবার। এখানে ছিল একজন মানুষ, যাকে ইসলামের দিকে ডাকা হচ্ছিল। এই তুলনা এ পাতার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lahu and 'Anhu, Side by Side",
+          "bn": "লাহু আর আনহু, পাশাপাশি"
+        },
+        "p": [
+          {
+            "en": "Four verses earlier stands a sentence of the same build. Fa-anta lahu tasadda: so you, to him, give your attention (80:6). Fa-anta 'anhu talahha: so you, from him, are occupied (80:10). The first word is the same in both. The second is a small word joined to the pronoun him: lahu, to him, and then 'anhu, from him. The two closing verbs rhyme. One person is addressed, two men stand before him, and the whole difference between the two sentences is carried by a preposition and a verb. This remark is the page's own.",
+            "bn": "চারটি আয়াত আগে ঠিক একই গড়নের আরেকটি বাক্য আছে। ফাআনতা লাহু তাসাদ্দা: তুমি তার দিকে মনোযোগ দিচ্ছ (৮০:৬)। ফাআনতা আনহু তালাহহা: তুমি তার দিক থেকে অন্য দিকে ব্যস্ত (৮০:১০)। দুই বাক্যের প্রথম শব্দ এক। দ্বিতীয়টি ছোট্ট একটি শব্দ, সঙ্গে 'তার' জোড়া: লাহু, তার দিকে, আর আনহু, তার দিক থেকে। শেষের ক্রিয়া দুটির মিলও কানে বাজে। সম্বোধন একজনকেই, সামনে মানুষ দুজন। আর দুই বাক্যের পুরো তফাতটা বয়ে নিচ্ছে ওই ছোট্ট শব্দ আর একটি করে ক্রিয়া। এ মন্তব্য এ পাতার নিজের।"
+          },
+          {
+            "en": "What the pairing brings out is how plain the matter is. The verse does not say that the man was sent away, or that anything harsh was said to him. It records a direction: attention was with one man, and so it was away from the other. Ibn Kathir's abridged English explains the first of the two sentences by its purpose, you face the rich person so that perhaps he may be guided. Read with that in view, the second sentence is the other side of the same hope. That is this page's own reading, not a commentator's words.",
+            "bn": "পাশাপাশি রাখলে বোঝা যায়, কথাটা কত সরল। আয়াত বলেনি যে মানুষটিকে বিদায় করে দেওয়া হয়েছিল, কিংবা তাঁকে কড়া কিছু বলা হয়েছিল। আয়াত শুধু একটা দিকের কথা বলে: মনোযোগ ছিল একজনের দিকে, তাই অন্যজনের দিকে ছিল না। দুটি বাক্যের প্রথমটির ব্যাখ্যায় ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ উদ্দেশ্যটাও বলে দেয়: তুমি ধনী লোকটির দিকে ফিরেছ, যাতে সে হয়তো হেদায়েত পায়। সেটা মনে রেখে পড়লে দ্বিতীয় বাক্যটি ওই একই আশার অন্য পিঠ। এটি এ পাতার নিজের পাঠ, কোনো তাফসীরকারের কথা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Filled Those Moments",
+          "bn": "কী নিয়ে ছিল সেই ব্যস্ততা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's abridged English tells the scene from more than one of the scholars of tafsir. The Messenger of Allah ﷺ was speaking with one of the great leaders of Quraysh, hoping that he would accept Islam, when Ibn Umm Maktum (RA), one of the earliest Muslims, came and asked him earnestly about something. What occupied the Prophet ﷺ, then, was another man's guidance, and guiding people is the work a messenger is sent for; that last remark is this page's own. No commentary read here says that wealth, comfort or anything for himself held his attention.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ একাধিক তাফসীরবিদের বরাতে দৃশ্যটি শোনায়। আল্লাহর রাসূল ﷺ কুরাইশের বড় নেতাদের একজনের সঙ্গে কথা বলছিলেন, আশা ছিল সে ইসলাম গ্রহণ করবে। এমন সময় এলেন ইবনে উম্মে মাকতুম (রাঃ), একেবারে শুরুর দিকের মুসলিমদের একজন। তিনি গভীর আগ্রহ নিয়ে একটি বিষয় জানতে চাইলেন। তাহলে নবী ﷺ ব্যস্ত ছিলেন আরেকজন মানুষের হেদায়েত নিয়ে, আর মানুষকে পথ দেখাতেই তো রাসূল আসেন। এই শেষ কথাটুকু এ পাতার নিজের। এখানে দেখা কোনো তাফসীর বলেনি যে ধনসম্পদ, আরাম বা নিজের কোনো স্বার্থ তাঁর মন টেনেছিল।"
+          },
+          {
+            "en": "The commentators have their own words for what the passage says to him, and other pages carry them. As-Sa'di, under this very verse, calls turning to the man who came in need the more fitting and the required course; his rule about a known good and a supposed good is on 80:7. Ibn Kathir draws from these words the command to warn the noble and the weak alike, set out on 80:3 and 80:7, where Ma'arif's order of duties also stands. Al-Qushayri's phrase for the moment is on 80:11. This page adds no verdict of its own on the Messenger ﷺ.",
+            "bn": "আয়াতগুলো নবী ﷺ-কে কী বলছে, তার জন্য তাফসীরকারদের নিজেদের ভাষা আছে, আর তা অন্য পাতাগুলোয় এসেছে। সা'দী ঠিক এ আয়াতের নিচেই বলেন, যে প্রয়োজন নিয়ে এসেছে তার দিকে ফেরাই বেশি মানানসই, আর সেটাই করণীয়। নিশ্চিত কল্যাণ আর অনুমিত কল্যাণ নিয়ে তাঁর নীতিটি আছে ৮০:৭-এ। অভিজাত আর দুর্বল সবাইকে সমানভাবে সতর্ক করার যে আদেশ ইবন কাসীর এখান থেকে বের করেন, তা আছে ৮০:৩ ও ৮০:৭-এ। কোন দায়িত্ব আগে, সে বিষয়ে মাআরিফের কথাও সেখানেই। মুহূর্তটির জন্য কুশাইরীর শব্দটি আছে ৮০:১১-এ। রাসূল ﷺ সম্পর্কে এ পাতা নিজে থেকে কোনো রায় যোগ করে না।"
+          },
+          {
+            "en": "One thing needs saying plainly about the other man in the scene. The passage knows him only by his stance in one meeting: he thought himself without need. It describes that meeting, and it licenses nothing against any living person or community, neither the wealthy, nor those who lead, nor people of another faith. Ibn Kathir's own lesson under this verse points the other way, for the rich and the noble are on his list of those to whom the warning is owed.",
+            "bn": "দৃশ্যের অন্য মানুষটি সম্পর্কে একটা কথা সোজাসুজি বলা দরকার। আয়াতগুলো তাকে চেনে শুধু একটি বৈঠকে তার মনোভাব দিয়ে: সে ভেবেছিল তার কিছুর দরকার নেই। বর্ণনাটা ওই বৈঠকেরই। এতে কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি নেই। ধনীদের বিরুদ্ধে নয়, নেতাদের বিরুদ্ধে নয়, অন্য ধর্মের মানুষের বিরুদ্ধেও নয়। এ আয়াতের নিচে ইবন কাসীরের শিক্ষা বরং উল্টো দিকে যায়। সতর্কবাণী যাদের কাছে পৌঁছানো চাই, তাঁর সেই তালিকায় ধনী আর অভিজাতও আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Is Known of Him",
+          "bn": "তাঁর সম্পর্কে যা জানা যায়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir does not leave the story at this verse. He goes on to reports about the man himself. One is from the Musnad of Abu Ya'la, through Qatadah from Anas (RA), and its subject is the occasion of the surah and what followed for Ibn Umm Maktum (RA). Ibn Kathir passes no judgement on it, so only its subject is named here, and nothing on this page is built on it. The occasion is also in at-Tirmidhi (3331), who grades his report hasan gharib; its wording is on 80:7.",
+            "bn": "ইবন কাসীর এ আয়াতে এসেই কথা শেষ করেন না। এরপর তিনি মানুষটিকে নিয়ে কয়েকটি বর্ণনা আনেন। একটি আবু ইয়ালার মুসনাদ থেকে, আনাস (রাঃ) থেকে কাতাদার সূত্রে। তার বিষয় সূরাটি নাযিলের প্রেক্ষাপট, আর তারপর ইবনে উম্মে মাকতুম (রাঃ)-এর বেলায় কী হয়েছিল। বর্ণনাটির মান নিয়ে ইবন কাসীর কিছু বলেননি। তাই এখানে শুধু বিষয়টুকুর নাম নেওয়া হলো, এ পাতার কোনো কথা এর উপর দাঁড় করানো হয়নি। নাযিলের প্রেক্ষাপট তিরমিযীতেও আছে (৩৩৩১), তিনি তাঁর বর্ণনাটিকে হাসান গরীব বলেছেন। তার ভাষ্য ৮০:৭-এ।"
+          },
+          {
+            "en": "A longer account, from Ibn 'Abbas (RA), has the same subject. Ibn Kathir relays it, then says that there is something strange and rejected in it and that its chain has been spoken against, so its details are left out here. On who the man was he is firm: 'Urwa ibn az-Zubayr, Mujahid, Abu Malik, Qatadah, ad-Dahhak, Ibn Zayd and others, early and late, say the surah came down about Ibn Umm Maktum. On his given name he leaves some room. The well-known view is that he was called 'Abdullah; it is also said 'Amr; and Allah knows best.",
+            "bn": "ইবন আব্বাস (রাঃ) থেকে আসা আরও লম্বা একটি বর্ণনার বিষয়ও একই। ইবন কাসীর সেটি উল্লেখ করে নিজেই বলেন, এতে অদ্ভুত ও অগ্রহণযোগ্য কথা আছে, আর এর সনদ নিয়েও আপত্তি উঠেছে। তাই এর খুঁটিনাটি এখানে বাদ থাকল। মানুষটি কে, সে বিষয়ে তিনি নিশ্চিত। উরওয়া ইবনুয যুবাইর, মুজাহিদ, আবু মালিক, কাতাদা, দাহহাক, ইবন যায়দ, আর আগের ও পরের যুগের আরও অনেকে বলেছেন, সূরাটি ইবনে উম্মে মাকতুমকে নিয়েই নাযিল। তাঁর আসল নামের বেলায় তিনি একটু জায়গা রাখেন। প্রসিদ্ধ মতে নাম আবদুল্লাহ, কেউ কেউ বলেন আমর, আর আল্লাহই ভালো জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Voice Awaited at Dawn",
+          "bn": "ভোরে যে কণ্ঠের অপেক্ষা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir then brings a hadith of another kind, through Ibn Abi Hatim, from Salim, from his father 'Abdullah ibn 'Umar (RA). Its subject is the adhan before dawn, and the version he relays links the caller with the opening of 'Abasa. He gives no judgement on that version, so its wording is not used here. Al-Bukhari records the hadith in his Sahih (617), through the same Salim, without that link. So in al-Bukhari's wording it is not a comment on this verse. It is a picture of the same man at his work.",
+            "bn": "এরপর ইবন কাসীর আনেন অন্য ধরনের একটি হাদিস, ইবন আবি হাতিমের সূত্রে, সালিম থেকে, তাঁর পিতা আবদুল্লাহ ইবন উমর (রাঃ)-এর বরাতে। বিষয় ভোরের আগের আযান। তাঁর আনা ভাষ্যে মুআযযিনকে সূরা আবাসার শুরুর সঙ্গে যুক্ত করা হয়েছে। সে ভাষ্যের মান নিয়ে তিনি কিছু বলেননি, তাই এখানে তার শব্দ আনা হলো না। বুখারী তাঁর সহীহে হাদিসটি এনেছেন (৬১৭), ওই সালিমেরই সূত্রে, তবে সেখানে এই যোগসূত্র নেই। কাজেই বুখারীর ভাষ্যে এটি এ আয়াতের ব্যাখ্যা নয়। এটি সেই একই মানুষের আরেক ছবি, নিজের কাজে দাঁড়ানো অবস্থায়।"
+          },
+          {
+            "en": "Salim reports from his father that the Messenger of Allah ﷺ said, \"Bilal pronounces 'Adhan at night, so keep on eating and drinking (Suhur) till Ibn Um Maktum pronounces Adhan.\" Salim added, \"He was a blind man who would not pronounce the Adhan unless he was told that the day had dawned.\" In the Arabic he is told it twice: asbahta, asbahta, you have reached morning, you have reached morning. Someone saw the light and told him, and he gave the call.",
+            "bn": "সালিম তাঁর পিতা থেকে বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: \"বিলাল রাত থাকতেই আযান দেন। কাজেই ইবনে উম্মে মাকতুম আযান দেওয়া পর্যন্ত (সাহরিতে) খেতে ও পান করতে থাকো।\" সালিম আরও বলেন: \"তিনি ছিলেন অন্ধ মানুষ। ভোর হয়েছে, এ কথা তাঁকে না বলা পর্যন্ত তিনি আযান দিতেন না।\" আরবিতে কথাটা তাঁকে দুবার বলা হয়: আসবাহতা, আসবাহতা, ভোর হয়ে গেছে, ভোর হয়ে গেছে। কেউ আলো দেখে তাঁকে জানাত, আর তিনি আযান দিতেন।"
+          },
+          {
+            "en": "Al-Bukhari has the instruction from Aishah (RA) as well (1918), and there the Prophet ﷺ gives the reason himself: Ibn Umm Maktum does not call until dawn has broken. The end of the night's eating was tied to his voice. People eating before the fast were to listen for him, and to stop when he began. So the man of this verse became the voice a whole city listened for at first light, and it was the Prophet ﷺ who told them to listen for it. That link is this page's own remark.",
+            "bn": "বুখারীতে নির্দেশটি আয়েশা (রাঃ) থেকেও আছে (১৯১৮)। সেখানে কারণটা নবী ﷺ নিজেই বলে দেন: ভোর না হলে ইবনে উম্মে মাকতুম আযান দেন না। রাতের খাওয়া কখন শেষ হবে, তা বাঁধা ছিল তাঁর কণ্ঠের সঙ্গে। সাহরি খেতে বসা মানুষ কান পেতে রাখবে তাঁর দিকে, তিনি শুরু করলে থামবে। এ আয়াতের মানুষটিই এভাবে হয়ে উঠলেন সেই কণ্ঠ, ভোরের প্রথম আলোয় গোটা শহর যার অপেক্ষায় থাকে। আর সেই কণ্ঠের দিকে কান পেতে রাখতে বলেছিলেন নবী ﷺ নিজে। এই মিলটা এ পাতার নিজের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Teacher and Caller in Madinah",
+          "bn": "মদীনার শিক্ষক ও মুআযযিন"
+        },
+        "p": [
+          {
+            "en": "Two more reports fill in the portrait, and neither is about this verse. In al-Bukhari (4941), al-Bara' ibn 'Azib (RA) recalls that the first of the Companions to reach them in Madinah were Mus'ab ibn 'Umayr and Ibn Umm Maktum (RA), and that the two began teaching them the Qur'an. In Muslim (380), Ibn 'Umar (RA) says that the Messenger of Allah ﷺ had two mu'adhdhins, Bilal and Ibn Umm Maktum. In 80:8 he is the one who comes striving. In al-Bara's memory he is one of two men from whom a town began to learn the Qur'an.",
+            "bn": "ছবিটা আরও ভরে ওঠে দুটি বর্ণনায়, যদিও কোনোটিই এ আয়াত নিয়ে নয়। বুখারীতে (৪৯৪১) বারা ইবন আযিব (রাঃ) স্মরণ করেন, সাহাবীদের মধ্যে সবার আগে মদীনায় তাঁদের কাছে এসেছিলেন মুসআব ইবন উমাইর আর ইবনে উম্মে মাকতুম (রাঃ), আর দুজনে মিলে তাঁদের কুরআন পড়াতে শুরু করেন। মুসলিমে (৩৮০) ইবন উমর (রাঃ) বলেন, আল্লাহর রাসূল ﷺ-এর মুআযযিন ছিলেন দুজন, বিলাল আর ইবনে উম্মে মাকতুম। ৮০:৮ আয়াতে তিনি ছুটে আসা মানুষ। আর বারা (রাঃ)-এর স্মৃতিতে তিনি সেই দুজনের একজন, যাঁদের কাছে একটি শহর কুরআন শিখতে শুরু করে।"
+          },
+          {
+            "en": "He has a place in the story of another verse too: the reflection on 4:95 tells how he spoke up about striving while that verse was being written down. Set side by side, these reports show a man who kept coming forward: to ask, to teach, to call people to prayer. The scene in this surah is one hour of that life, and the reports do not let it be the whole. Putting them together this way is this page's own doing.",
+            "bn": "আরেকটি আয়াতের ঘটনাতেও তিনি আছেন। জিহাদের সেই আয়াত লেখা হওয়ার সময় তিনি কীভাবে নিজের কথা তুলেছিলেন, তা আছে ৪:৯৫-এর প্রবন্ধে। সব পাশাপাশি রাখলে এমন এক মানুষকে দেখা যায়, যিনি বারবার এগিয়ে আসেন: জানতে, শেখাতে, মানুষকে নামাযের দিকে ডাকতে। এ সূরার দৃশ্যটি সেই জীবনের একটি ঘণ্টা মাত্র। বর্ণনাগুলো ওই এক ঘণ্টাকে তাঁর পুরো পরিচয় হতে দেয় না। এভাবে মিলিয়ে দেখাটা এ পাতার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whoever Is Waiting on Me",
+          "bn": "আমার অপেক্ষায় যে আছে"
+        },
+        "p": [
+          {
+            "en": "This last part is about us. The word to carry away is occupied, because nobody has to be idle for someone else to be left waiting. It happens while I finish a call or help one child with homework as another tugs at my sleeve. The work is good, so I do not notice. When I look back over a day I ask whether I wasted it. This verse gives me a second question: who was standing there while I was busy, and did I see them?",
+            "bn": "শেষ কথাগুলো আমাদের নিয়ে। সঙ্গে নেওয়ার শব্দটা হলো ব্যস্ত। কারণ কাউকে অপেক্ষায় রাখতে হলে অলস বসে থাকা লাগে না। একটা ফোন শেষ করছি, কিংবা এক সন্তানকে পড়া দেখাচ্ছি, আর অন্যজন জামা ধরে টানছে। কাজটা ভালো, তাই খেয়ালও হয় না। দিন শেষে পেছন ফিরে আমি ভাবি, সময়টা কি নষ্ট করলাম? এ আয়াত আমাকে আরেকটা প্রশ্ন দেয়: আমি যখন ব্যস্ত ছিলাম, তখন কে দাঁড়িয়ে ছিল? আমি কি তাকে দেখেছিলাম?"
+          },
+          {
+            "en": "There is something here for whoever waits as well. Ibn Umm Maktum (RA) came with a question, and later reports have him teaching the Qur'an and calling others to prayer. Someone told to wait at a mosque, a school or an office can keep the question and bring it back. And whoever has a room full of people to attend to can measure the day by Ibn Kathir's list: noble and weak, rich and poor, men and women, young and old. Which of them had my time today, and who is still at the door?",
+            "bn": "যে অপেক্ষা করে, তার জন্যও এখানে কিছু আছে। ইবনে উম্মে মাকতুম (রাঃ) এসেছিলেন প্রশ্ন নিয়ে। পরের বর্ণনাগুলোয় দেখি, তিনি কুরআন শেখাচ্ছেন, মানুষকে নামাযের দিকে ডাকছেন। মসজিদে, স্কুলে বা অফিসে কাউকে অপেক্ষা করতে বলা হলে সে প্রশ্নটা মনে রেখে আবার আসতে পারে। আর যাঁর চারপাশে সারাদিন মানুষের ভিড়, তিনি দিনটা মেপে দেখতে পারেন ইবন কাসীরের তালিকা দিয়ে: অভিজাত ও দুর্বল, ধনী ও গরিব, নারী ও পুরুষ, ছোট ও বড়। আজ তাদের কে আমার সময় পেল? কে এখনো দরজায় দাঁড়িয়ে?"
+          }
+        ]
+      }
+    ]
+  },
   "80:11": {
     "sections": [
       {

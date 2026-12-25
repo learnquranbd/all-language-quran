@@ -66867,6 +66867,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Offer fair terms and keep your word even with those you oppose, but never mistake a fair arrangement for a true claim; look honestly at a thing before you name it.",
     "lessonBn": "যার সঙ্গে বিরোধ, তার সঙ্গেও ন্যায্য শর্তে বসুন আর কথা রাখুন। তবে আয়োজন ন্যায্য হলেই দাবি সত্য হয় না, তাই নাম দেওয়ার আগে জিনিসটাকে সৎ চোখে দেখুন।"
+  },
+  "80:10": {
+    "reflectionEn": "A man has come hurrying, with the fear of Allah in his heart, and the sentence about him closes on a word for being occupied with someone else. It is not a word for idleness. At that hour the Prophet ﷺ was intent on another person's guidance. I stop there, because I know how to regret a wasted hour, but I seldom think of those who wait while I am busy with something good: the child at my elbow, the quiet one at the back of the class, the friend whose message I meant to answer. Allah spoke of one man who came, and we recite it still. Who is waiting on me today, and have I even looked up?",
+    "reflectionBn": "একজন মানুষ ছুটে এসেছেন, বুকে আল্লাহর ভয়। তাঁর কথা বলা বাক্যটি শেষ হয় এমন এক শব্দে, যার মানে অন্য কাউকে নিয়ে ব্যস্ত থাকা। শব্দটা অলস সময় কাটানোর নয়। নবী ﷺ তখন আরেকজন মানুষের হেদায়েতের চিন্তায় মগ্ন। এখানে এসে আমি থেমে যাই। সময় নষ্ট হলে আফসোস করতে জানি। কিন্তু ভালো কাজে ডুবে থাকার সময় কারা আমার অপেক্ষায় থাকে, তা ভাবি কমই: পাশে দাঁড়ানো বাচ্চাটা, ক্লাসের পেছনের চুপচাপ ছেলেটা, যে বন্ধুর মেসেজের জবাব দেব ভেবেছিলাম সে। যিনি এসেছিলেন, আল্লাহ তাঁর কথা বলেছেন, আর আমরা আজও তা তিলাওয়াত করি। আজ আমার অপেক্ষায় কে আছে? আমি কি একবারও মুখ তুলে দেখেছি?",
+    "pointsEn": [
+      "Who has been waiting for an answer from me this week while I was busy with something I was pleased to be doing?",
+      "When two people need me at the same moment, what decides which of them I turn to first?",
+      "Whom do I notice sooner: the person who may be useful to me, or the one who came sincerely?",
+      "When I am the one asked to wait, do I keep my question and come back with it, or let it go?",
+      "What could I put down for five minutes today so that one person is properly heard?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে আমার জবাবের অপেক্ষায় কে ছিল, যখন আমি নিজের পছন্দের কোনো কাজে ব্যস্ত ছিলাম?",
+      "একই সময়ে দুজনের আমাকে দরকার হলে কার দিকে আগে ফিরব, সেটা কী দেখে ঠিক করি?",
+      "কে আমার চোখে আগে পড়ে: যাকে দিয়ে আমার কাজ হতে পারে সে, নাকি যে খাঁটি মনে এসেছে সে?",
+      "আমাকে অপেক্ষা করতে বলা হলে আমি কি প্রশ্নটা মনে রেখে আবার আসি, নাকি ছেড়ে দিই?",
+      "আজ কোন কাজটা পাঁচ মিনিটের জন্য সরিয়ে রাখলে একজন মানুষের কথা মন দিয়ে শোনা যায়?"
+    ],
+    "lessonEn": "Even while you are busy with good work, look up often enough to see who has come to you sincerely, and turn to them while they are still at the door.",
+    "lessonBn": "ভালো কাজে ব্যস্ত থাকলেও মাঝে মাঝে মুখ তুলে দেখুন, খাঁটি মন নিয়ে কে আপনার কাছে এসেছে। সে দরজায় থাকতেই তার দিকে ফিরুন।"
   }
 };
 
