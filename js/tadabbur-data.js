@@ -66007,6 +66007,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Read each command in the Qur'an as sent to you and binding on you first, and keep returning to its clear signs until they come to mind when you need them.",
     "lessonBn": "কুরআনের প্রতিটি হুকুম আগে নিজের জন্য নাযিল হওয়া, নিজের উপর ফরয কথা হিসেবে পড়ুন, আর এর সুস্পষ্ট আয়াতগুলোর কাছে বারবার ফিরুন, যেন দরকারের সময় তা মনে পড়ে।"
+  },
+  "40:56": {
+    "reflectionEn": "They argue about Allah's signs with nothing in their hands, and the verse looks past the argument into the chest. What it finds there is pride, reaching for a height it will never touch. I know a small version of this. A discussion goes well until I sense I might be wrong, and from then on I am no longer asking what is true; I am guarding how I look. The verse does not send me to search anyone else's heart for this. Only the One who hears and sees knows what is there. It gives a short remedy instead: seek refuge in Allah. So before my next reply I can ask to be kept safe from the harm of others, and from the pride that could rise in me.",
+    "reflectionBn": "হাতে কোনো দলিল নেই, তবু তারা আল্লাহর আয়াত নিয়ে তর্ক করে। আয়াতটি সেই তর্ক পেরিয়ে সোজা তাকায় বুকের ভেতরে। সেখানে পাওয়া যায় অহংকার, যা এমন এক উচ্চতার দিকে হাত বাড়ায়, যার নাগাল সে কোনোদিন পাবে না। এর ছোট একটা চেহারা আমারও চেনা। আলাপ ভালোই চলছিল, হঠাৎ টের পেলাম আমার ভুল হতে পারে। তারপর থেকে আমি আর সত্য খুঁজি না, নিজের মুখ বাঁচাই। অন্যের অন্তরে এ জিনিস খুঁজতে আয়াত আমাকে পাঠায়নি। সেখানে কী আছে, জানেন কেবল তিনি, যিনি সব শোনেন, সব দেখেন। আয়াত বরং ছোট্ট একটা ওষুধ দেয়: আল্লাহর কাছে আশ্রয় চাও। তাই পরের জবাবটা দেওয়ার আগে আমি চাইতে পারি, তিনি যেন আমাকে অন্যের অনিষ্ট থেকে বাঁচান, আর আমার ভেতরে মাথা তুলতে পারে যে অহংকার, তা থেকেও।",
+    "pointsEn": [
+      "In my last disagreement, when did I stop asking what is true and start guarding how I looked?",
+      "Is there a truth I already recognise but will not admit, because it would put me second to someone?",
+      "When someone else is given what I wanted, do I argue with the gift, or ask Allah from His bounty?",
+      "Do I ever announce what is in a person's heart when all I have heard is their words?",
+      "What would change if I sought refuge in Allah before I answered, and not after?"
+    ],
+    "pointsBn": [
+      "শেষ মতভেদটায় ঠিক কখন আমি সত্য খোঁজা ছেড়ে নিজের মুখ বাঁচাতে শুরু করেছিলাম?",
+      "এমন কোনো সত্য কি আছে, যা আমি চিনি কিন্তু মুখে মানি না, কারণ মানলে কারও পেছনে দাঁড়াতে হয়?",
+      "আমি যা চেয়েছিলাম তা অন্য কেউ পেলে আমি কি সেই দান নিয়ে আপত্তি তুলি, নাকি আল্লাহর কাছে তাঁর অনুগ্রহ চাই?",
+      "কেবল মুখের কথা শুনেই কি আমি কখনো ঘোষণা করে দিই, কার অন্তরে কী আছে?",
+      "জবাব দেওয়ার পরে নয়, আগেই যদি আল্লাহর কাছে আশ্রয় চাইতাম, কী বদলাত?"
+    ],
+    "lessonEn": "When an argument turns into a defence of your own standing, stop and seek refuge in Allah: pride never reaches the height it is after.",
+    "lessonBn": "তর্ক যখন নিজের মর্যাদা বাঁচানোর লড়াই হয়ে দাঁড়ায়, থামুন, আল্লাহর কাছে আশ্রয় চান। অহংকার যে উচ্চতা চায়, সেখানে সে কখনো পৌঁছায় না।"
   }
 };
 

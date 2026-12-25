@@ -5083,6 +5083,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "40:56": {
+    "sections": [
+      {
+        "h": {
+          "en": "Argument Without a Warrant",
+          "bn": "হাতে দলিল নেই, তবু তর্ক"
+        },
+        "p": [
+          {
+            "en": "Inna lladhina yujadiluna fi ayati llahi bi-ghayri sultanin atahum: those who dispute about the signs of Allah without any authority having come to them. At-Tabari reads it as spoken to the Prophet ﷺ about the people facing him. They quarrel with you, Muhammad, he paraphrases, over the signs you brought them from your Lord, with no proof come to them from Allah for their quarrel. The verse before, 40:55, told the Prophet ﷺ to be patient, because Allah's promise is true. This verse says what lies behind the arguing he faces.",
+            "bn": "ইন্নাল্লাযীনা ইউজাদিলূনা ফী আয়াতিল্লাহি বিগাইরি সুলতানিন আতাহুম: কোনো দলিল না আসা সত্ত্বেও যারা আল্লাহর আয়াত নিয়ে তর্ক করে। তাবারী কথাটিকে পড়েন নবী ﷺ-এর উদ্দেশে বলা, তাঁর সামনের লোকদের ব্যাপারে। তাঁর ভাষ্যে: হে মুহাম্মাদ, রবের কাছ থেকে আপনি যেসব আয়াত এনেছেন, তারা তা নিয়ে আপনার সঙ্গে ঝগড়া করে, অথচ এই ঝগড়ার পক্ষে আল্লাহর কাছ থেকে কোনো প্রমাণ তাদের কাছে আসেনি। আগের আয়াত ৪০:৫৫ নবী ﷺ-কে সবর করতে বলেছিল, কারণ আল্লাহর ওয়াদা সত্য। তিনি যে তর্কের মুখে, তার পেছনে কী আছে, এ আয়াত তা জানিয়ে দেয়।"
+          },
+          {
+            "en": "Ibn Kathir describes their method. They push truth away with falsehood and answer sound proofs with corrupt doubts, holding no evidence or argument from Allah; the Muyassar says the same in nearly the same words. The reflection on 40:5 shows where an honest question parts from the quarrelling the Qur'an condemns, and the one on 40:23 takes up the word sultan. The surah has used almost the same opening before, in 40:35. There it goes on to say how hateful such disputing is with Allah. Here it goes on to what is in the disputers' breasts.",
+            "bn": "তাদের কৌশলটা ইবন কাসীর খুলে বলেন। তারা বাতিল দিয়ে হককে ঠেলে সরায়, আর সহীহ দলিলের জবাব দেয় ভ্রান্ত সব সংশয় দিয়ে। আল্লাহর কাছ থেকে পাওয়া কোনো প্রমাণ বা যুক্তি তাদের হাতে নেই। মুয়াসসারও প্রায় একই শব্দে একই কথা বলে। সৎ প্রশ্ন কোথায় গিয়ে কুরআনের নিন্দিত ঝগড়া থেকে আলাদা হয়, সে কথা আছে ৪০:৫ আয়াতের আলোচনায়। আর সুলতান শব্দটির কথা আছে ৪০:২৩ আয়াতের আলোচনায়। এই সূরায় প্রায় একই শুরু আগেও এসেছে, ৪০:৩৫ আয়াতে। সেখানে এরপর বলা হয়, এমন তর্ক আল্লাহর কাছে কত ঘৃণ্য। এখানে কথা এগোয় তর্ককারীদের বুকের ভেতরের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Idolaters, or Everyone Who Rejected",
+          "bn": "মুশরিকরা, নাকি সব অস্বীকারকারী"
+        },
+        "p": [
+          {
+            "en": "Who are they? Al-Qurtubi first answers: the idolaters. Later he records a wider view, that the verse means everyone who rejected the Prophet ﷺ, and he approves of it: this is good, he says, because it is general. As-Sa'di names no group; for him the verse speaks of whoever disputes Allah's signs in order to cancel them with falsehood, with no clear evidence and no proof. On that reading a person comes under the verse through an aim and a method, not through a name or a birth.",
+            "bn": "কারা এরা? কুরতুবীর প্রথম উত্তর: মুশরিকরা। পরে তিনি আরও ব্যাপক একটি মত আনেন, নবী ﷺ-কে যারাই অস্বীকার করেছে, তাদের সবার কথাই এখানে। এ মত তাঁর পছন্দও হয়। তিনি বলেন, কথাটি সুন্দর, কারণ এতে সবাই এসে যায়। সা'দী কোনো দলের নামই নেন না। তাঁর মতে আয়াতটি বলছে এমন যে-কারও কথা, যে স্পষ্ট প্রমাণ বা দলিল ছাড়া বাতিল দিয়ে আল্লাহর আয়াতকে অচল করতে তর্কে নামে। এভাবে পড়লে মানুষ এ আয়াতের আওতায় আসে তার উদ্দেশ্য আর পদ্ধতির কারণে, নাম বা জন্মের কারণে নয়।"
+          },
+          {
+            "en": "So this needs saying plainly. The verse itself names no people. It describes what it describes: people who fought Allah's signs with nothing in hand, and the pride that drove them. It licenses nothing against any living person or community, whatever their name or faith: no contempt, no suspicion, no harm. Nor does it let a reader announce what is in someone else's breast. Here it is Allah who says so, and He hears and sees. A person who disagrees with us, or who asks something hard, has not been described by this verse because we say so.",
+            "bn": "তাই কথাটা সোজাসুজি বলা দরকার। আয়াত নিজে কোনো জাতির নাম নেয়নি। এটি যা বর্ণনা করে, তা-ই বর্ণনা করে: খালি হাতে আল্লাহর আয়াতের বিরুদ্ধে লড়া মানুষ, আর তাদের পেছনে কাজ করা অহংকার। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না, তাদের নাম বা ধর্ম যা-ই হোক। ঘৃণা নয়, সন্দেহ নয়, ক্ষতি নয়। অন্যের বুকে কী আছে, তা ঘোষণা করার অধিকারও পাঠককে দেয় না। এখানে সে কথা বলছেন আল্লাহ, আর তিনি সব শোনেন, সব দেখেন। কেউ আমাদের সঙ্গে একমত না হলে, বা কঠিন কোনো প্রশ্ন করলে, আমরা বললেই সে এ আয়াতের লোক হয়ে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing There but Kibr",
+          "bn": "বুকের ভেতর শুধু কিবর"
+        },
+        "p": [
+          {
+            "en": "In fi sudurihim illa kibrun: there is nothing in their breasts but pride. Al-Baghawi explains the word breasts. The breast is the place of the heart, so the heart is what is meant, called by the name of its near neighbour. He then quotes Ibn 'Abbas (RA): nothing carries them to deny you except the pride and sense of greatness in their breasts. The disputers talk about the signs; the verse says the trouble was never in the signs.",
+            "bn": "ইন ফী সুদূরিহিম ইল্লা কিবর: তাদের বুকে অহংকার ছাড়া আর কিছু নেই। বুক শব্দটি কেন এল, বাগাভী তা বুঝিয়ে দেন। বুক হলো অন্তরের জায়গা। তাই অন্তরকেই বোঝানো হয়েছে, কাছের প্রতিবেশীর নামে ডেকে। তারপর তিনি ইবন আব্বাস (রাঃ)-এর কথা আনেন: আপনাকে অস্বীকার করতে তাদের ঠেলছে কেবল বুকের ভেতরের অহংকার আর বড়ত্ববোধ। তর্ককারীরা কথা বলে নিদর্শন নিয়ে। আয়াত বলছে, গোলমালটা নিদর্শনে কখনোই ছিল না।"
+          },
+          {
+            "en": "Ibn Kathir finds the pride facing two ways: too proud to follow the truth, and full of contempt for the one who brought it to them. As-Sa'di has a similar pair and adds the aim: to rise above the truth by means of the falsehood they hold. A hadith in Sahih Muslim (91) also joins two things in defining pride, refusing the truth and looking down on people. No commentary read here brings it to this verse; its wording is given in the reflection on 7:48.",
+            "bn": "ইবন কাসীর এই অহংকারের দুটি মুখ দেখান: হকের অনুসরণে অহংকার, আর যিনি তা তাদের কাছে এনেছেন তাঁকে তুচ্ছ করা। সা'দীর কথাতেও প্রায় একই জোড়া। সঙ্গে তিনি উদ্দেশ্যটাও বলে দেন: নিজেদের হাতের বাতিল দিয়ে তারা হকের উপরে উঠতে চায়। সহীহ মুসলিমের একটি হাদীসও (৯১) অহংকারের পরিচয় দিতে দুটি জিনিস একসঙ্গে বলে, সত্যকে অগ্রাহ্য করা আর মানুষকে তুচ্ছ করা। এখানে পড়া কোনো তাফসীর হাদীসটিকে এ আয়াতের সঙ্গে আনেনি। এর ভাষ্য দেওয়া আছে ৭:৪৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Height Inside the Chest",
+          "bn": "বুকের ভেতরের উচ্চতা"
+        },
+        "p": [
+          {
+            "en": "Then three words: ma hum bi-balighihi, they will not reach it. What is the it? One answer is the greatness itself. At-Tabari relates, as a view that has been held, that there is nothing in their breasts but a greatness they will not reach, because Allah brings them low, and he quotes Mujahid, who explained kibr here with one word: greatness. Al-Baghawi gives Mujahid's view more fully: they will not reach what that pride demands, because Allah humbles them. On this reading the height exists in the chest and nowhere else.",
+            "bn": "তারপর আসে তিনটি শব্দ: মা হুম বিবালিগীহি, তারা সেখানে পৌঁছাবে না। কোথায় পৌঁছাবে না? এক উত্তর, সেই বড়ত্বেই। তাবারী একটি বর্ণিত মত হিসেবে আনেন, তাদের বুকে আছে কেবল এমন এক বড়ত্ব যার নাগাল তারা পাবে না, কারণ আল্লাহ তাদের নিচু করে দেন। তিনি মুজাহিদের কথাও আনেন, যিনি এখানে কিবরের মানে বলেছেন এক শব্দে: বড়ত্ব। বাগাভীর কিতাবে মুজাহিদের মত আরেকটু খোলা: এই অহংকার যা দাবি করে, সেখানে তারা পৌঁছাবে না, কারণ আল্লাহ তাদের নত করে দেন। এভাবে পড়লে উচ্চতাটা আছে শুধু বুকের ভেতরে, বাইরে কোথাও নেই।"
+          },
+          {
+            "en": "Al-Qurtubi shows how the grammar was handled. Az-Zajjaj supplied something left unsaid: they will not reach what they intend by it. Others held that nothing is missing and that the pride itself is what they do not reach. The short pronoun leaves room, and when the commentators say what exactly these people wanted and missed, their answers are not the same. The next sections set those answers side by side and prefer none of them.",
+            "bn": "ব্যাকরণের দিকটা কীভাবে সামলানো হয়েছে, কুরতুবী তা দেখান। যাজ্জাজ এখানে একটি উহ্য কথা ধরেন: এই অহংকার দিয়ে তারা যা চায়, সেখানে পৌঁছাবে না। অন্যদের মতে কিছুই উহ্য নেই, সেই অহংকারের জায়গাতেই তারা পৌঁছাবে না। ছোট্ট সর্বনামটি জায়গা রেখে দেয়। এই লোকেরা ঠিক কী চেয়েছিল আর কী পেল না, তা বলতে গিয়ে তাফসীরকারদের উত্তর এক থাকে না। পরের অংশগুলোতে উত্তরগুলো পাশাপাশি রাখা হলো, কোনোটিকে প্রাধান্য না দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Envy of Another's Gift",
+          "bn": "অন্যের পাওয়া দান দেখে হিংসা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own reading goes to the motive under the pride. They were too proud to follow the Prophet ﷺ and accept the truth he brought, he says, out of envy of the bounty Allah had given him and the prophethood He had honoured him with. What they will not reach is the thing they envied. It is not a matter they will attain, because it is Allah's bounty, which He gives to whom He wills, and it is not something reached by wishes. The Muyassar follows the same line.",
+            "bn": "তাবারীর নিজের পাঠ যায় অহংকারের তলায় থাকা কারণটার দিকে। তিনি বলেন, তারা নবী ﷺ-এর অনুসরণ করতে আর তাঁর আনা হক মেনে নিতে বড়াই করেছে হিংসার কারণে। আল্লাহ তাঁকে যে অনুগ্রহ দিয়েছেন, যে নবুওয়ত দিয়ে সম্মানিত করেছেন, হিংসা ছিল তা নিয়েই। তারা যেখানে পৌঁছাবে না, তা হলো সেই হিংসার জিনিস। সেটা তাদের পাওয়ার নয়, কারণ তা আল্লাহর অনুগ্রহ, যাকে চান তাকে দেন। শুধু কামনা করে তা মেলে না। মুয়াসসারও এই পথেই যায়।"
+          },
+          {
+            "en": "The words at-Tabari leans on are the Qur'an's own. In 62:4, two verses after the sending of a messenger among the unlettered, comes: that is Allah's bounty, which He gives to whom He wills. Al-Qurtubi relays a nearby view without naming who held it: kibr here means a great matter, that is, they were seeking prophethood. Envy argues as if a gift could be moved by winning the debate. On at-Tabari's reading the gift stays where Allah placed it, and the envier keeps only the wish.",
+            "bn": "তাবারী যে কথায় ভর দেন, তা কুরআনেরই কথা। ৬২:৪ আয়াতে, উম্মীদের মাঝে রসূল পাঠানোর কথার দুই আয়াত পরে, এসেছে: এ হলো আল্লাহর অনুগ্রহ, যাকে চান তাকে তিনি তা দেন। কুরতুবী কাছাকাছি একটি মত আনেন, কার মত তা বলেন না: এখানে কিবর মানে বড় কোনো বিষয়, অর্থাৎ তারা নবুওয়ত চাইছিল। হিংসা এমনভাবে তর্ক করে, যেন তর্কে জিতলেই দানটা এদিকে সরে আসবে। তাবারীর পাঠে দান থাকে সেখানেই, যেখানে আল্লাহ রেখেছেন। হিংসুকের হাতে থাকে কেবল কামনাটুকু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Afraid of Coming Second",
+          "bn": "দ্বিতীয় হয়ে যাওয়ার ভয়"
+        },
+        "p": [
+          {
+            "en": "Another answer looks at rank. Al-Qurtubi relays it from those who saw nothing left unsaid in the sentence. They thought that if they followed the Prophet ﷺ, their height would shrink and their standing would drop, and that they would stay high so long as they were nobody's followers. So Allah made known that they would not reach the elevation they hoped for by denying him. On this view they weighed the message by what accepting it would cost them, and the rank they were guarding is the very thing they will not reach.",
+            "bn": "আরেকটি উত্তর তাকায় মর্যাদার দিকে। বাক্যে কিছু উহ্য নেই বলে যাঁরা মনে করেন, কুরতুবী এটি আনেন তাঁদের কাছ থেকে। এই লোকেরা ভেবেছিল, নবী ﷺ-এর অনুসরণ করলে তাদের উচ্চতা কমবে, অবস্থান নেমে যাবে। আর কারও অনুসারী না হলে তারা উঁচুতেই থাকবে। তাই আল্লাহ জানিয়ে দিলেন, অস্বীকার করে যে উঁচু জায়গার আশা তারা করেছে, সেখানে তারা পৌঁছাবে না। এ মতে, মেনে নিলে কত হারাতে হবে, তা দিয়েই তারা বার্তাটাকে মেপেছিল। অথচ যে মর্যাদা তারা আগলে রাখছিল, ঠিক সেটার নাগালই তারা পাবে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, citing al-Qurtubi, puts the same thing in terms of power. They assumed that their strong position came from holding firmly to their old creed, and that giving it up would leave them with no power or territory. The goals of that assumed greatness, it says, they would never reach without accepting Islam; had they accepted it, honour and greatness would have followed in their footsteps. That is said of those disputers. A smaller form of the fear is easy to recognise in oneself: the point is clear, but to admit it would be to come second.",
+            "bn": "মাআরিফুল কুরআন কুরতুবীর বরাতে একই কথা বলে ক্ষমতার ভাষায়। তারা ধরে নিয়েছিল, পুরোনো বিশ্বাস আঁকড়ে থাকার জোরেই তাদের এই শক্ত অবস্থান। সেটা ছাড়লে ক্ষমতাও যাবে, এলাকাও যাবে। মাআরিফ বলে, এই কাল্পনিক বড়ত্বের লক্ষ্যে ইসলাম গ্রহণ না করে তারা কখনো পৌঁছাবে না। গ্রহণ করলে সম্মান আর মর্যাদা তাদের পায়ে পায়ে চলে আসত। কথাটা সেই তর্ককারীদের নিয়ে। তবে এই ভয়ের ছোট একটা চেহারা নিজের মধ্যেও চেনা যায়: কথাটা যে ঠিক তা পরিষ্কার, কিন্তু মেনে নিলে আমাকে দ্বিতীয় হতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truth Raised, Their Purpose Lowered",
+          "bn": "হক উপরে, তাদের মতলব নিচে"
+        },
+        "p": [
+          {
+            "en": "For Ibn Kathir what escapes them is the project itself. The silencing of truth and raising of falsehood that they aim at will not come to them; rather, the truth is what is raised, and their words and purpose are what is put down. Al-Baghawi quotes Ibn Qutayba in the same direction: pride against Muhammad ﷺ and a hope of overcoming him, which they will not reach. Al-Qurtubi adds, as things that were said, some great matter by which they would get at him, killing and the like, or a wish that he would die before his religion was complete.",
+            "bn": "ইবন কাসীরের কাছে যা তাদের হাতছাড়া, তা হলো পুরো মতলবটাই। তারা চায় হককে চাপা দিতে আর বাতিলকে উঁচু করতে। তা তাদের হবে না। বরং হকই উপরে, আর তাদের কথা ও উদ্দেশ্যই নিচে। বাগাভী ইবন কুতাইবার কথা আনেন, সেটাও এই দিকেই: মুহাম্মাদ ﷺ-এর উপর অহংকার, আর তাঁকে হারিয়ে দেওয়ার আশা, যা পূরণ হবে না। 'বলা হয়েছে' বলে কুরতুবী আরও যোগ করেন: হত্যা বা এমন কোনো বড় কাণ্ড, যা দিয়ে তারা তাঁর নাগাল পেতে চেয়েছিল, কিংবা দ্বীন পূর্ণ হওয়ার আগেই তাঁর মৃত্যুর কামনা।"
+          },
+          {
+            "en": "As-Sa'di draws the widest conclusion. He calls the words a plain text and good news: whoever disputes against the truth is overcome, and whoever is too proud for it is, at his end, brought low. He is speaking of where that road finishes. His words name no date and no living opponent, and they do not promise that whoever quotes this verse is standing with the truth. The good news belongs to the truth. A person shares in it by following it, which these disputers were too proud to do.",
+            "bn": "সবচেয়ে ব্যাপক সিদ্ধান্ত টানেন সা'দী। তিনি একে বলেন স্পষ্ট বক্তব্য ও সুসংবাদ: হকের বিরুদ্ধে যে-ই তর্ক করে সে পরাজিত, আর হকের সামনে যে-ই অহংকার করে, শেষে গিয়ে সে লাঞ্ছিত। তিনি বলছেন পথটা কোথায় গিয়ে শেষ হয়, সে কথা। তাঁর কথায় কোনো তারিখ নেই, জীবিত কোনো প্রতিপক্ষের নামও নেই। আর যে-ই এ আয়াত শোনায়, সে-ই যে হকের পক্ষে, এমন আশ্বাসও নেই। সুসংবাদটা হকের। মানুষ তাতে ভাগ পায় হকের অনুসরণ করে। আর এ কাজটুকু করতেই তর্ককারীদের অহংকারে বেধেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seek Refuge, but From What?",
+          "bn": "আশ্রয়, তবে কী থেকে?"
+        },
+        "p": [
+          {
+            "en": "Fa-sta'idh bi-llah: so seek refuge in Allah. From what, the verse does not say, and the answers part. At-Tabari: ask Allah's protection from the evil of these disputers. The Muyassar agrees, and al-Qurtubi relays it too. Ibn Kathir: from being in a state like theirs, or from the evil of their like. Al-Qurtubi also relays another: from the like of the disbelief and pride they were tried with. One answer guards against what such people may do. The other guards against becoming what they are.",
+            "bn": "ফাসতাইয বিল্লাহ: অতএব আল্লাহর কাছে আশ্রয় চান। কী থেকে, আয়াত তা বলে না, আর উত্তরগুলোও আলাদা হয়ে যায়। তাবারী বলেন, এই তর্ককারীদের অনিষ্ট থেকে আল্লাহর কাছে নিরাপত্তা চান। মুয়াসসারের কথাও তা-ই, কুরতুবীও মতটি আনেন। ইবন কাসীর বলেন, এদের মতো অবস্থায় পড়া থেকে, অথবা এদের মতো লোকের অনিষ্ট থেকে। কুরতুবী আরও একটি মত আনেন: যে কুফর আর অহংকারের পরীক্ষায় তারা পড়েছে, তেমন কিছুতে পড়া থেকে। এক উত্তর বাঁচায় এমন লোকেরা যা করতে পারে তা থেকে। অন্যটি বাঁচায় তাদের মতো হয়ে যাওয়া থেকে।"
+          },
+          {
+            "en": "At-Tabari joins both. In his paraphrase the refuge is from the evil of those who dispute without authority, and from pride as well. The command is given to the Prophet ﷺ, and through him it teaches everyone who follows him; it is a protection offered, not a fault reported. If even the best of creation was told to seek refuge in Allah, the rest of us have all the more reason to ask for it.",
+            "bn": "তাবারী দুটোকে একসঙ্গে আনেন। তাঁর ভাষ্যে আশ্রয় চাওয়া হয় দলিল ছাড়া তর্ক করা এই লোকদের অনিষ্ট থেকে, আর অহংকার থেকেও। আদেশটি দেওয়া হয়েছে নবী ﷺ-কে, আর তাঁর মাধ্যমে তা শেখায় তাঁর প্রত্যেক অনুসারীকে। এ হলো সুরক্ষার পথ দেখানো, কোনো দোষের খবর নয়। সৃষ্টির সেরা মানুষটিকেই যদি আল্লাহর কাছে আশ্রয় চাইতে বলা হয়, তাহলে আমাদের বাকি সবার তা চাওয়ার কারণ তো আরও বেশি।"
+          },
+          {
+            "en": "As-Sa'di reads the silence as deliberate. What refuge is sought from is not mentioned, he says, so that the command stays general: from the pride that makes a person too big for the truth, from the devils among humankind and jinn, and from all evils. However long the dispute runs, the answer given here is two words in Arabic. The verse does not tell the Prophet ﷺ to out-talk them. It turns him to Allah.",
+            "bn": "সা'দীর মতে এই নীরবতা ইচ্ছাকৃত। কী থেকে আশ্রয় চাইতে হবে তা বলা হয়নি, যাতে আদেশটি সবকিছুর জন্য খোলা থাকে: যে অহংকার মানুষকে হকের সামনে বড়াই করায় তা থেকে, মানুষ ও জিনের মধ্যকার শয়তান থেকে, আর সব রকম অনিষ্ট থেকে। তর্ক যত লম্বাই হোক, এখানে দেওয়া জবাব আরবিতে মাত্র দুই শব্দের। আয়াত নবী ﷺ-কে বলে না কথায় তাদের হারিয়ে দিতে। তাঁকে ফেরায় আল্লাহর দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Word, Every Movement",
+          "bn": "প্রতিটি কথা, প্রতিটি নড়াচড়া"
+        },
+        "p": [
+          {
+            "en": "Innahu huwa s-sami'u l-basir: He is the Hearing, the Seeing. At-Tabari explains that Allah hears what these disputers and others say and sees what their limbs do, and none of it is hidden from Him. The Muyassar adds that He will requite them for it. As-Sa'di widens the names to every sound and everything that can be seen. The same command stands in 7:200 and 41:36, against a prod from the Shaytan, and both verses end on Hearing and Knowing. Here, among people who talk and act, the ending is Hearing and Seeing. That comparison is a reader's, not a commentator's.",
+            "bn": "ইন্নাহূ হুওয়াস সামীউল বাসীর: তিনিই সব শোনেন, সব দেখেন। তাবারী বুঝিয়ে দেন, এই তর্ককারীরা ও অন্যরা যা বলে আল্লাহ তা শোনেন, তাদের অঙ্গপ্রত্যঙ্গ যা করে তা দেখেন। কিছুই তাঁর কাছে গোপন নয়। মুয়াসসার যোগ করে, এর প্রতিফলও তিনি তাদের দেবেন। সা'দী নাম দুটিকে ছড়িয়ে দেন সব আওয়াজ আর দেখার মতো সবকিছুর উপর। একই আদেশ আছে ৭:২০০ ও ৪১:৩৬ আয়াতে, শয়তানের খোঁচার বিরুদ্ধে। দুটোই শেষ হয় শোনা আর জানার নামে। এখানে, কথা বলা আর কাজ করা মানুষের মাঝে, শেষটা হলো শোনা আর দেখার নামে। এই তুলনা একজন পাঠকের, কোনো তাফসীরকারের নয়।"
+          },
+          {
+            "en": "None of the commentaries read here brings a hadith from the canonical collections for this verse, so none is quoted. In the next disagreement, watch for the moment when the question stops being 'is this true?' and becomes 'how will I look if I give way?' That is the moment for the two words of refuge, said first for our own hearts. What others carry in theirs has already been heard and seen, and judging it was never handed to us.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের জন্য প্রধান হাদীসগ্রন্থগুলো থেকে কোনো হাদীস আনেনি, তাই কোনোটি উদ্ধৃতও হলো না। পরের বার মতভেদ হলে খেয়াল রাখুন, ঠিক কখন 'কথাটা কি সত্যি?' প্রশ্নটা বদলে হয়ে যায় 'মেনে নিলে আমাকে কেমন দেখাবে?' আশ্রয় চাওয়ার ওই দুই শব্দ বলার সময় তখনই, আর আগে নিজের অন্তরের জন্য। অন্যের অন্তরে কী আছে, তা আগেই শোনা ও দেখা হয়ে গেছে। তার বিচার আমাদের হাতে কখনো দেওয়া হয়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "40:57": {
     "sections": [
       {
