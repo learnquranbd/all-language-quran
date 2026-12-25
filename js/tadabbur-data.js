@@ -65747,6 +65747,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Come to the Qur'an's stories with a question, and let the answer change something. Signs help the one who asks; whoever turns away gains nothing from them.",
     "lessonBn": "কুরআনের কাহিনির কাছে প্রশ্ন নিয়ে আসুন, আর উত্তরটাকে নিজের কিছু একটা বদলাতে দিন। যে জানতে চায়, নিদর্শন তারই কাজে লাগে। যে মুখ ফিরিয়ে নেয়, সে তা থেকে কিছুই পায় না।"
+  },
+  "38:17": {
+    "reflectionEn": "The mockers have just asked, as a joke, for their share to come before the Day of Account. What the Prophet ﷺ is given is not a reply to throw back. It is patience, and then a name: remember Our servant Dawud (AS). He was strong, and the verse says where that strength went, for he was always turning back to Allah. We tend to count strength by what a person can lift, win or say last in a quarrel. Here it is praised in someone who returns to his Lord, again and again. When words sting me, whom do I keep thinking about: the people who said them, or the servants of Allah who were patient before me? And the strength I have today, where is it going?",
+    "reflectionBn": "বিদ্রূপকারীরা এইমাত্র ঠাট্টা করে বলেছে, হিসাবের দিনের আগেই তাদের পাওনাটা দিয়ে দেওয়া হোক। নবী ﷺ-এর হাতে পাল্টা ছুড়ে দেওয়ার মতো কোনো জবাব তুলে দেওয়া হলো না। দেওয়া হলো সবর, তারপর একটি নাম: স্মরণ করুন আমার বান্দা দাঊদকে। দাঊদ (আঃ) ছিলেন শক্তিমান। সে শক্তি কোথায় যেত, আয়াত তা-ও বলে দেয়: তিনি বারবার আল্লাহর দিকে ফিরতেন। আমরা শক্তি মাপি কে কতটা বোঝা তুলল, কে জিতল, ঝগড়ায় শেষ কথাটা কে বলল তা দিয়ে। এখানে শক্তির প্রশংসা এমন একজনের, যিনি বারবার তাঁর রবের কাছে ফেরেন। কথার খোঁচা লাগলে আমি কার কথা ভাবতে থাকি? যারা বলেছে তাদের, নাকি আমার আগে সবর করে যাওয়া আল্লাহর বান্দাদের? আর আজ আমার যে শক্তি আছে, তা যাচ্ছে কোথায়?",
+    "pointsEn": [
+      "Whose words am I still carrying today, and what would it take to put them down for one hour?",
+      "When I am hurt, which servant of Allah do I call to mind, and do I know their story well enough for it to help me?",
+      "What is my strongest quality, and how much of it reached my worship this week?",
+      "If someone described me in three words, would one of them have anything to do with returning to Allah?",
+      "Which act of worship did I begin too heavily and then drop, and what smaller amount could I keep?"
+    ],
+    "pointsBn": [
+      "কার কথা আজও বয়ে বেড়াচ্ছি? এক ঘণ্টার জন্য হলেও তা নামিয়ে রাখতে আমার কী করা দরকার?",
+      "কষ্ট পেলে আল্লাহর কোন বান্দার কথা আমার মনে আসে? তাঁর কাহিনি কি এতটা জানি যে তা আমার কাজে লাগবে?",
+      "আমার সবচেয়ে বড় শক্তি কোনটি, আর এ সপ্তাহে তার কতটুকু আমার ইবাদতে পৌঁছেছে?",
+      "কেউ তিন শব্দে আমার পরিচয় দিলে তার একটিতেও কি আল্লাহর দিকে ফেরার কথা থাকত?",
+      "কোন ইবাদত খুব ভারী করে শুরু করে পরে ছেড়ে দিয়েছি? কতটা কমিয়ে নিলে তা ধরে রাখতে পারব?"
+    ],
+    "lessonEn": "When people's words hurt, be patient and remember those who worshipped Allah before you; spend your strength on obeying Him, at a pace you can keep, and always return to Him.",
+    "lessonBn": "মানুষের কথায় কষ্ট পেলে সবর করুন, আর আপনার আগে যাঁরা আল্লাহর ইবাদতে কাটিয়েছেন তাঁদের স্মরণ করুন। নিজের শক্তি খরচ করুন আল্লাহর আনুগত্যে, যতটা ধরে রাখতে পারবেন ততটাই, আর বারবার তাঁর দিকেই ফিরে আসুন।"
   }
 };
 

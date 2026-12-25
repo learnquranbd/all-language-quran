@@ -1347,6 +1347,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "38:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eleven Words After a Taunt",
+          "bn": "এক বিদ্রূপের পরে এগারো শব্দ"
+        },
+        "p": [
+          {
+            "en": "In 38:16 the deniers make a joke of the warning: our Lord, hasten for us our share before the Day of Account. Ibn Kathir says they spoke in mockery, holding the thing far-fetched. The next verse does not answer them. It turns to the Prophet ﷺ: isbir 'ala ma yaquluna wa-dhkur 'abdana Dawuda dha l-ayd, innahu awwab; be patient over what they say, and remember Our servant Dawud, the possessor of strength; indeed, he kept turning back. In Arabic it is eleven words.",
+            "bn": "৩৮:১৬ আয়াতে অস্বীকারকারীরা সতর্কবাণীটাকে ঠাট্টা বানিয়ে ফেলে: হে আমাদের রব, হিসাবের দিনের আগেই আমাদের পাওনাটা তাড়াতাড়ি দিয়ে দিন। ইবন কাসীর বলেন, কথাটা ছিল বিদ্রূপ, যেন এমন কিছু ঘটতেই পারে না। পরের আয়াত তাদের জবাব দেয় না। ফেরে নবী ﷺ-এর দিকে: ইসবির আলা মা ইয়াকূলূনা ওয়াযকুর আবদানা দাঊদা যাল আইদ, ইন্নাহূ আওয়াব। ওরা যা বলে তাতে সবর করুন, আর স্মরণ করুন আমার বান্দা দাঊদকে, যিনি ছিলেন শক্তির অধিকারী; তিনি বারবার ফিরে আসতেন। আরবিতে মোট ১১টি শব্দ।"
+          },
+          {
+            "en": "Two commands stand side by side, be patient and remember, and then a short portrait: a servant, strong, returning. The mountains and birds that glorified with Dawud (AS), his kingdom and judgement, and the iron made soft for him belong to 38:18, 38:20 and 34:10, which have their own reflections. This one asks why, while people are mocking him, is the Prophet ﷺ asked to think of Dawud?",
+            "bn": "দুটি হুকুম পাশাপাশি: সবর করুন, স্মরণ করুন। তারপর ছোট্ট এক পরিচয়: একজন বান্দা, শক্তিমান, বারবার ফিরে আসা মানুষ। দাঊদ (আঃ)-এর সঙ্গে পাহাড় আর পাখির তাসবীহ, তাঁর রাজত্ব ও বিচার, তাঁর হাতে নরম হওয়া লোহা, এসবের কথা আছে ৩৮:১৮, ৩৮:২০ ও ৩৪:১০ আয়াতের আলোচনায়। এখানে প্রশ্ন একটাই। লোকে যখন নবী ﷺ-কে নিয়ে ঠাট্টা করছে, ঠিক তখন তাঁকে দাঊদের কথা মনে করতে বলা হলো কেন?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Upper Hand Comes Later",
+          "bn": "বিজয় আসবে, তবে পরে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari fills out the first command: be patient, Muhammad, over the things you dislike hearing from the idolaters of your people. Then he gives the reason, speaking as from Allah: We test you with hardships as We tested the rest of Our messengers before you, and then We give height and victory to you over those who denied you, as was Our way with the messengers before. Among those messengers he names Ayyub and Dawud (AS). So Dawud enters his comment as one of the tested.",
+            "bn": "প্রথম হুকুমটা তাবারী খুলে বলেন: হে মুহাম্মাদ, আপনার কওমের মুশরিকরা আপনাকে যেসব অপছন্দের কথা শোনায়, তাতে সবর করুন। এরপর কারণটা তিনি বলেন আল্লাহর পক্ষ থেকে বলার ভঙ্গিতে: আগের সব রাসূলকে যেমন পরীক্ষা করেছি, আপনাকেও তেমনি কষ্ট দিয়ে পরীক্ষা করছি। তারপর যারা আপনাকে অস্বীকার করেছে, তাদের উপর আপনাকে উঁচু করব, বিজয় দেব। আগের রাসূলদের বেলায়ও এটাই ছিল আমার নিয়ম। সেই রাসূলদের মধ্যে তিনি নাম নেন আইয়ুব ও দাঊদ (আঃ)-এর। অর্থাৎ তাঁর তাফসীরে দাঊদ আসেন পরীক্ষা দেওয়া মানুষদের একজন হয়ে।"
+          },
+          {
+            "en": "Ibn Kathir hears a command and good news together: patience with their harm, and for that patience the good outcome, help and triumph. As-Sa'di weighs the words themselves. Be patient as the messengers before you were, he says, for what they say does no harm to the truth, and they cannot harm you in anything; they harm only themselves. The Muyassar ends its comment by naming the purpose: in this there is consolation for the Messenger ﷺ.",
+            "bn": "ইবন কাসীর এখানে হুকুম আর সুসংবাদ একসঙ্গে শোনেন: ওদের দেওয়া কষ্টে সবর করুন, আর সেই সবরের জন্য আছে শুভ পরিণাম, সাহায্য আর বিজয়। সা'দী ওজন করেন কথাগুলোকেই। তিনি বলেন, আপনার আগের রাসূলরা যেমন সবর করেছেন, তেমনি সবর করুন। ওদের কথায় সত্যের কোনো ক্ষতি হয় না, আপনারও ওরা কিছুই করতে পারবে না; ক্ষতি করছে শুধু নিজেদের। মুয়াসসার শেষে উদ্দেশ্যটা বলে দেয়: এতে রাসূল ﷺ-এর জন্য আছে সান্ত্বনা।"
+          },
+          {
+            "en": "Al-Qurtubi says the command came because they mocked him, and that it was abrogated by the verse of the sword. The other commentaries read here do not raise that on this verse; the reflections on 20:130 and 50:39, where nearly the same words return, set out the views, and no verdict is given here. The mockers meant are those of the Prophet's ﷺ own time. The verse describes what they said to him and licenses nothing against any living person or community.",
+            "bn": "কুরতুবী বলেন, ওরা বিদ্রূপ করেছিল বলেই এ হুকুম এসেছিল, আর তরবারির আয়াত দিয়ে তা রহিত হয়েছে। এখানে পড়া অন্য তাফসীরগুলো এ আয়াতে সে প্রসঙ্গ তোলে না। প্রায় একই শব্দ ফিরে আসে ২০:১৩০ ও ৫০:৩৯ আয়াতে, মতগুলো সেখানকার আলোচনায় সাজানো আছে; এখানে কোনো রায় দেওয়া হলো না। বিদ্রূপকারী বলতে নবী ﷺ-এর নিজের যুগের লোকেরাই উদ্দেশ্য। ওরা তাঁকে কী বলত, আয়াত সেটুকুই জানায়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why a Prophet's Story Now",
+          "bn": "এখানে একজন নবীর কথা কেন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi follows the thread of the surah. It has told of the deniers, their opposition and the generations destroyed before them, and the Prophet ﷺ is told to bear their harm and is consoled by all of it. Then it takes up Dawud and the stories of the prophets, so that he may find comfort in the patience of those among them who were patient. He adds another comfort: to know that in the Hereafter he has many times what Dawud and the other prophets were given.",
+            "bn": "কুরতুবী সূরার সুতোটা ধরে এগোন। এতক্ষণ বলা হয়েছে অস্বীকারকারীদের কথা, তাদের বিরোধিতা আর তাদের আগে ধ্বংস হওয়া প্রজন্মগুলোর কথা। এরপর নবী ﷺ-কে তাদের দেওয়া কষ্টে সবর করতে বলা হলো, আর এই সব কথা দিয়েই তাঁকে সান্ত্বনা দেওয়া হলো। তারপর শুরু হলো দাঊদ ও অন্য নবীদের কাহিনি, যেন তাঁদের মধ্যে যাঁরা সবর করেছেন তাঁদের সবরে তিনি সান্ত্বনা পান। কুরতুবী আরেকটি সান্ত্বনার কথাও বলেন: দাঊদ ও অন্য নবীরা যা পেয়েছেন, আখিরাতে তাঁর জন্য আছে তার বহুগুণ, এটা তিনি যেন জানেন।"
+          },
+          {
+            "en": "He also records a reading opened with 'it is said': be patient over their words, and tell them the stories of the prophets, so that these may be a proof that your prophethood is true. On this reading the remembering faces outward, and the account of Dawud (AS) becomes evidence set before the mockers. On the first it faces inward, to the Prophet's ﷺ own heart. Al-Qurtubi gives both and does not choose between them.",
+            "bn": "'বলা হয়' দিয়ে তিনি আরেকটি ব্যাখ্যাও আনেন: ওদের কথায় সবর করুন, আর ওদের নবীদের কাহিনি শোনান, যেন তা আপনার নবুওয়াতের সত্যতার প্রমাণ হয়। এভাবে পড়লে স্মরণের মুখ বাইরের দিকে। দাঊদ (আঃ)-এর কাহিনি তখন বিদ্রূপকারীদের সামনে রাখা এক দলিল। আর আগের ব্যাখ্যায় স্মরণের মুখ ভেতরের দিকে, নবী ﷺ-এর নিজের অন্তরে। কুরতুবী দুটোই লিখে রাখেন, কোনোটি বেছে নেন না।"
+          },
+          {
+            "en": "As-Sa'di finds a third link. Having ordered His Messenger ﷺ to be patient with his people, Allah orders him to seek help for that patience in worshipping Allah alone, and to call to mind the state of the worshippers. As-Sa'di sets 20:130 beside it, where patience over what they say is followed at once by glorifying the Lord before sunrise and before sunset. Here, in the same place, stands a person: Dawud (AS), whom he counts among the greatest of worshippers.",
+            "bn": "সা'দী পান তৃতীয় এক যোগসূত্র। আল্লাহ তাঁর রাসূল ﷺ-কে কওমের ব্যাপারে সবর করতে বললেন। সঙ্গে বললেন, সেই সবরের জন্য সাহায্য নিন এক আল্লাহর ইবাদত থেকে, আর মনে করুন ইবাদতকারীদের অবস্থা। পাশে তিনি রাখেন ২০:১৩০ আয়াত। সেখানে ওদের কথায় সবরের পরপরই আসে সূর্য ওঠার আগে আর ডোবার আগে রবের তাসবীহ। এখানে ঠিক সেই জায়গায় আছেন একজন মানুষ: দাঊদ (আঃ), সা'দীর চোখে যিনি সবচেয়ে বড় ইবাদতকারীদের একজন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Servant Before Strong or King",
+          "bn": "শক্তি আর রাজত্বের আগে বান্দা"
+        },
+        "p": [
+          {
+            "en": "Before the strength, and three verses before the kingdom, comes a title: 'abdana, Our servant. Al-Qurtubi says the word makes his honour plain by this joining; to be called Allah's own servant is the distinction. Ibn Kathir introduces him as Allah's servant and messenger. The surah will say 'abdana again of Ayyub (AS) in 38:41, and speaks of Ibrahim, Ishaq and Ya'qub (AS) in the same way in 38:45. A king is being described, and the first thing said is whose he is.",
+            "bn": "শক্তির কথা আসার আগে, রাজত্বের কথা আসারও তিনটি আয়াত আগে, আসে একটি পরিচয়: আবদানা, আমার বান্দা। কুরতুবী বলেন, নিজের সঙ্গে এভাবে জুড়ে দিয়ে আল্লাহ তাঁর মর্যাদা প্রকাশ করেছেন। আল্লাহর নিজের বান্দা বলে ডাক পাওয়াটাই সম্মান। ইবন কাসীর তাঁর পরিচয় দেন আল্লাহর বান্দা ও রাসূল বলে। সূরাটি ৩৮:৪১ আয়াতে আইয়ুব (আঃ)-কেও আবদানা বলবে, আর ৩৮:৪৫ আয়াতে একইভাবে বলবে ইবরাহীম, ইসহাক ও ইয়াকূব (আঃ)-এর কথা। কথা হচ্ছে একজন বাদশাহকে নিয়ে, অথচ প্রথমেই জানানো হলো তিনি কার।"
+          },
+          {
+            "en": "The order is the verse's own, though this remark on it is ours. The Prophet ﷺ is not asked to recall a throne that silenced its enemies. He is asked to recall a servant, then a strength, then a habit of returning; the firm kingdom waits until 38:20. For someone with mockers around him and no kingdom, that is a portrait already within reach: belonging to Allah, and coming back to Him.",
+            "bn": "এই ক্রম আয়াতের নিজের, তবে তা নিয়ে এই মন্তব্যটুকু আমাদের। নবী ﷺ-কে এমন কোনো সিংহাসনের কথা মনে করতে বলা হয়নি যা শত্রুর মুখ বন্ধ করে দিয়েছিল। মনে করতে বলা হয়েছে একজন বান্দাকে, তারপর একটি শক্তিকে, তারপর বারবার ফিরে আসার এক অভ্যাসকে। মজবুত রাজত্বের কথা আসবে ৩৮:২০ আয়াতে। যাঁর চারপাশে বিদ্রূপকারী, হাতে কোনো রাজত্ব নেই, তাঁর কাছে এ ছবি দূরের কিছু নয়: আল্লাহর বান্দা হওয়া, আর আল্লাহর কাছেই ফিরে আসা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Ayd, and Strength for What",
+          "bn": "আল-আইদ: কীসের জন্য এই শক্তি"
+        },
+        "p": [
+          {
+            "en": "Al-ayd means strength; on that the commentaries read here agree. Al-Qurtubi gives its family: al-ayd and al-ad are two forms of one word, as al-'ayb and al-'ab are, and a strong man is called ayyid. Ibn Zayd, in at-Tabari, recites 51:47 for it, the sky built bi-aydin, with strength, which has its own reflection. Where they part is over what the strength of Dawud (AS) was for.",
+            "bn": "আল-আইদ মানে শক্তি, এতে এখানে পড়া সব তাফসীর একমত। কুরতুবী শব্দটার পরিবার চিনিয়ে দেন। আল-আইদ আর আল-আদ একই শব্দের দুই রূপ, যেমন আল-আইব আর আল-আব; আর শক্তিশালী মানুষকে বলা হয় আইয়িদ। তাবারীর বর্ণনায় ইবন যায়দ এর জন্য তিলাওয়াত করেন ৫১:৪৭ আয়াত, যেখানে আকাশ বানানোর কথা আছে বিআইদিন, মানে শক্তি দিয়ে। সে আয়াতের আলাদা আলোচনা আছে। মত আলাদা হয় এই প্রশ্নে: দাঊদ (আঃ)-এর শক্তিটা ছিল কীসের জন্য?"
+          },
+          {
+            "en": "At-Tabari joins two things: strength and mighty force for Allah's sake, and patience in obeying Him. Then he relays the early voices. Ibn 'Abbas (RA) says simply, possessor of strength. Mujahid and as-Suddi say strength in obeying Allah; Ibn Zayd, strength in worshipping Him; Qatada, that he was given strength in worship and understanding of Islam. Al-Baghawi reports strength in worship from Ibn 'Abbas himself, and al-Qurtubi says the same, adding that he was strong in supplication.",
+            "bn": "তাবারী দুটি জিনিস একসঙ্গে রাখেন: আল্লাহর জন্য শক্তি ও প্রবল পরাক্রম, আর তাঁর আনুগত্যে সবর। এরপর তিনি আগের যুগের কথাগুলো আনেন। ইবন আব্বাস (রাঃ) শুধু বলেন, শক্তির অধিকারী। মুজাহিদ ও সুদ্দী বলেন, আল্লাহর আনুগত্যে শক্তি। ইবন যায়দ বলেন, আল্লাহর ইবাদতে শক্তি। কাতাদা বলেন, তাঁকে দেওয়া হয়েছিল ইবাদতের শক্তি আর ইসলামের বুঝ। বাগাভী ইবাদতের শক্তির কথাটা ইবন আব্বাস থেকেই আনেন। কুরতুবীও তা-ই বলেন, সঙ্গে যোগ করেন যে তিনি দোয়ায়ও ছিলেন শক্তিমান।"
+          },
+          {
+            "en": "Others turn it differently. Ibn Kathir: strength in knowledge and in action. The Muyassar: strength against Allah's enemies, with patience in obeying Him. Al-Baghawi also records, under 'it is said', strength in rule. As-Sa'di: great strength for the worship of Allah, in his body and in his heart. Ma'arif al-Qur'an says nearly all commentators understood the courage and strength he showed in worship, and that this is why the verse goes straight on to his turning to Allah.",
+            "bn": "অন্যরা কথাটা ঘোরান অন্যদিকে। ইবন কাসীর বলেন, ইলম ও আমলের শক্তি। মুয়াসসার বলে, আল্লাহর শত্রুদের বিরুদ্ধে শক্তি, সঙ্গে আল্লাহর আনুগত্যে সবর। বাগাভী 'বলা হয়' দিয়ে রাজত্বের শক্তির কথাও লেখেন। সা'দী বলেন, আল্লাহর ইবাদতের জন্য বিরাট শক্তি, দেহে আর অন্তরে। মাআরিফুল কুরআন জানায়, প্রায় সব তাফসীরকার এর অর্থ বুঝেছেন ইবাদতে তাঁর দেখানো সাহস ও শক্তি। আর সে কারণেই আয়াতটি এর পরপরই চলে যায় আল্লাহর দিকে তাঁর ফেরার কথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Companion Sent to Dawud's Fast",
+          "bn": "দাঊদের রোজার দিকে এক সাহাবী"
+        },
+        "p": [
+          {
+            "en": "How did that strength look on an ordinary day? The commentators answer with a hadith. Ibn Kathir and Ma'arif al-Qur'an cite it from the two Sahihs, and al-Baghawi through his own chain: the prayer and the fast dearest to Allah are those of Dawud (AS). The reflection on 34:13 gives al-Bukhari's wording (1131). A sister narration, which they do not cite here, keeps the talk in which 'Abdullah ibn 'Amr (RA) was pointed to that fast.",
+            "bn": "সাধারণ একটা দিনে সেই শক্তি কেমন দেখাত? তাফসীরকারেরা জবাব দেন হাদীস দিয়ে। ইবন কাসীর ও মাআরিফুল কুরআন দুই সহীহ গ্রন্থের বরাতে, আর বাগাভী নিজের সনদে আনেন: আল্লাহর কাছে সবচেয়ে প্রিয় নামাজ ও রোজা দাঊদ (আঃ)-এর নামাজ ও রোজা। বুখারীর ভাষ্যটি (১১৩১) আছে ৩৪:১৩ আয়াতের আলোচনায়। এর কাছাকাছি আরেকটি বর্ণনা তাঁরা এখানে আনেননি। আবদুল্লাহ ইবন আমর (রাঃ)-কে কীভাবে সেই রোজার পথ দেখানো হলো, সেই কথাবার্তা আছে তাতে।"
+          },
+          {
+            "en": "Sahih al-Bukhari (3419): \"The Prophet (ﷺ) said to me, 'I have been informed that you pray all the nights and observe fast all the days; is this true?' I replied, 'Yes.' He said, 'If you do so, your eyes will become weak and you will get bored. So fast three days a month, for this will be the fasting of a whole year, or equal to the fasting of a whole year.' I said, 'I find myself able to fast more.' He said, 'Then fast like the fasting of (the Prophet) David who used to fast on alternate days and would not flee on facing the enemy.'\"",
+            "bn": "সহীহ বুখারী (৩৪১৯): \"নবী ﷺ আমাকে বললেন, 'আমাকে কি জানানো হয়নি যে তুমি রাতভর নামাজ পড়ো আর রোজা রেখেই চলো?' আমি বললাম, 'হ্যাঁ।' তিনি বললেন, 'এমন করলে তোমার চোখ বসে যাবে, শরীর-মন ক্লান্ত হয়ে পড়বে। প্রতি মাসে তিনটি রোজা রাখো। সেটাই সারা বছরের রোজা, অথবা সারা বছরের রোজার মতো।' আমি বললাম, 'আমি তো নিজের মধ্যে শক্তি পাই।' তিনি বললেন, 'তাহলে দাঊদ আলাইহিস সালামের রোজা রাখো। তিনি এক দিন রোজা রাখতেন, এক দিন রাখতেন না, আর শত্রুর মুখোমুখি হলে পালাতেন না।'\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Where 'Abdullah says he is able to do more, the Arabic has a narrator, Mis'ar, supply the word he meant: quwwa, strength, the word the commentators use to explain al-ayd. So a man with strength to spare is sent to Dawud (AS), who also, the answer adds, would not flee from the enemy; al-Qurtubi and Ibn Kathir mention that under this verse too. The link through the word quwwa is ours, not theirs.",
+            "bn": "আবদুল্লাহ (রাঃ) যেখানে আরও বেশি পারার কথা বলেন, আরবিতে সেখানে মিসআর নামের এক বর্ণনাকারী তাঁর বোঝাতে চাওয়া শব্দটি বসিয়ে দেন: কুওয়াহ, শক্তি। আল-আইদ বোঝাতে তাফসীরকারেরা ঠিক এই শব্দটিই ব্যবহার করেন। যাঁর হাতে বাড়তি শক্তি আছে, তাঁকে পাঠানো হলো দাঊদ (আঃ)-এর পথে। জবাবে আরও আছে, দাঊদ শত্রুর সামনে থেকে পালাতেন না। এ আয়াতের আলোচনায় কুরতুবী ও ইবন কাসীরও কথাটি আনেন। তবে কুওয়াহ শব্দ ধরে যোগসূত্রটা আমাদের, তাঁদের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Harder Than Fasting Every Day",
+          "bn": "রোজ রোজা রাখার চেয়েও কঠিন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi calls this fast on alternate days the hardest and the best. Ma'arif al-Qur'an explains the hardness. Someone who fasts all the time grows used to it, and after a while it is no longer so hard; with a day left out in between, the difficulty continues. Its second reason is about other people: whoever fasts this way can join worship to what he owes himself, his family and those he knows.",
+            "bn": "এক দিন রোজা রেখে পরের দিন না রাখা, কুরতুবীর কথায় এটাই সবচেয়ে কঠিন আর সবচেয়ে উত্তম রোজা। কঠিন কেন, মাআরিফুল কুরআন তা বুঝিয়ে বলে। যে সারাক্ষণ রোজা রাখে, সে অভ্যস্ত হয়ে যায়; কিছুদিন পর তা আর অত কঠিন লাগে না। মাঝে এক দিন করে বাদ গেলে কষ্টটা থেকেই যায়। দ্বিতীয় কারণটা অন্য মানুষদের নিয়ে। এভাবে যে রোজা রাখে, সে ইবাদতের সঙ্গে নিজের হক, পরিবারের হক আর চেনা মানুষদের হকও আদায় করতে পারে।"
+          },
+          {
+            "en": "So, as we read it, the strength in view is not the strength of doing the most. In a neighbouring narration, al-Bukhari (3418), 'Abdullah (RA) says he can do more even than this, and the Prophet ﷺ tells him there is nothing better. In the one quoted above, the first offer was only three days a month, and the reason was the wear of going without rest.",
+            "bn": "তাই আমরা যেমন বুঝি, এখানে যে শক্তির কথা, তা সবচেয়ে বেশি করার শক্তি নয়। বুখারীর পাশের একটি বর্ণনায় (৩৪১৮) আবদুল্লাহ (রাঃ) বলেন, তিনি এর চেয়েও বেশি পারেন। নবী ﷺ জানিয়ে দেন, এর চেয়ে উত্তম কিছু নেই। উপরের হাদীসে প্রথমে বলা হয়েছিল মাসে মাত্র তিনটি রোজার কথা, আর কারণ ছিল বিশ্রামহীন চলার ক্লান্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Praise in Awwab",
+          "bn": "আওয়াব শব্দে লুকোনো প্রশংসা"
+        },
+        "p": [
+          {
+            "en": "The verse ends, innahu awwab. At-Tabari explains that Dawud (AS) kept turning back to what pleases Allah, away from what He dislikes; the Arabs say aba of a man who comes back to his family, an image the reflection on 17:25 follows. Ibn Kathir: he turned to Allah in all his affairs. As-Sa'di fills the turning with love and devotion, fear and hope, and much pleading. Qatada says obedient and much in prayer; as-Suddi, glorifying Allah, and Ibn Jubayr the same, calling it a word of Abyssinian speech.",
+            "bn": "আয়াত শেষ হয় ইন্নাহূ আওয়াব দিয়ে। তাবারী বলেন, আল্লাহ যা অপছন্দ করেন তা থেকে দূরে সরে দাঊদ (আঃ) বারবার ফিরতেন তাঁর সন্তুষ্টির দিকে। কেউ পরিবারের কাছে ফিরে এলে আরবরা বলে 'আবা'; ছবিটা বিস্তারিত আছে ১৭:২৫ আয়াতের আলোচনায়। ইবন কাসীর বলেন, সব ব্যাপারেই তিনি আল্লাহর দিকে ফিরতেন। সা'দী সেই ফেরাকে ভরে দেন ভালোবাসা ও ইবাদত, ভয় ও আশা, আর অনেক কাকুতি-মিনতি দিয়ে। কাতাদা বলেন, অনুগত আর অনেক নামাজ আদায়কারী। সুদ্দী বলেন, তাসবীহ পাঠকারী। ইবন জুবাইরও তা-ই বলেন, তাঁর মতে শব্দটি হাবশার ভাষার।"
+          },
+          {
+            "en": "Ad-Dahhak, in al-Qurtubi, and the Muyassar gloss the word as tawwab, much given to repentance; the Muyassar adds, often returning to what pleases Allah. This is praise, and no commentary read here ties a story to it. Al-Qurtubi sets beside it the Prophet's ﷺ own seeking of forgiveness a hundred times a day; the reflection on 40:55 has Muslim's wording. The surah says innahu awwab again of Sulayman (AS) in 38:30 and Ayyub (AS) in 38:44, right after calling each an excellent servant. Al-Qurtubi concludes that Dawud, returning to Allah's obedience and pleasure in every matter, is worthy of being followed.",
+            "bn": "কুরতুবীর বর্ণনায় দাহহাক, আর মুয়াসসারও, শব্দটির অর্থ বলেন তাওয়াব, যিনি অনেক তওবা করেন। মুয়াসসার যোগ করে, যা আল্লাহকে সন্তুষ্ট করে বারবার তার দিকে ফেরা। এটি প্রশংসা, আর এখানে পড়া কোনো তাফসীর এর সঙ্গে কোনো ঘটনা জুড়ে দেয় না। কুরতুবী পাশে রাখেন নবী ﷺ-এর নিজের আমল, দিনে এক শ বার ইস্তিগফার; মুসলিমের ভাষ্যটি আছে ৪০:৫৫ আয়াতের আলোচনায়। এ সূরা ইন্নাহূ আওয়াব আবার বলে ৩৮:৩০ আয়াতে সুলাইমান (আঃ)-কে আর ৩৮:৪৪ আয়াতে আইয়ুব (আঃ)-কে, দুজনকেই চমৎকার বান্দা বলার ঠিক পরে। কুরতুবীর শেষ কথা: দাঊদ সব ব্যাপারে আল্লাহর আনুগত্য ও সন্তুষ্টির দিকে ফিরতেন, তাই তিনি অনুসরণ করার যোগ্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Sentence Keeps Replaying",
+          "bn": "একটা কথাই যখন মাথায় ঘোরে"
+        },
+        "p": [
+          {
+            "en": "Most of us know the evening when someone's words will not leave the mind. The verse offers two movements for it. The first is to bear it without letting it choose what we do next; as-Sa'di's point helps, that such words do not damage what is true. The second is to change whom we are thinking about: to put the speaker down for a while and remember a servant of Allah who stayed at his worship.",
+            "bn": "কারও বলা কথা মন থেকে সরছে না, এমন সন্ধ্যা আমাদের প্রায় সবারই চেনা। আয়াতটি তার জন্য দুটি পদক্ষেপ দেয়। প্রথমটি সবর: কথাটা সয়ে নেওয়া, কিন্তু আমরা এরপর কী করব তা সেই কথার হাতে ছেড়ে না দেওয়া। সা'দীর কথাটা এখানে কাজে লাগে, এমন কথায় সত্যের কোনো ক্ষতি হয় না। দ্বিতীয়টি হলো কার কথা ভাবছি তা বদলে ফেলা। যে বলেছে তাকে কিছুক্ষণের জন্য সরিয়ে রেখে মনে করা আল্লাহর এমন এক বান্দাকে, যিনি নিজের ইবাদতে অটল ছিলেন।"
+          },
+          {
+            "en": "Then ask what your own strength is for, whether it is health, learning, a position or a steady temper. Choose one act of worship small enough to keep for months, as three days a month were offered before anything harder, and leave room in it for sleep and for the people who have a claim on you. When you miss it, come back; the last word of the verse is about returning. None of this has to wait for the talk to stop.",
+            "bn": "তারপর নিজেকে জিজ্ঞেস করুন, আপনার শক্তিটা কীসের জন্য। হতে পারে তা স্বাস্থ্য, ইলম, পদ কিংবা ঠান্ডা মেজাজ। এমন একটি ইবাদত বেছে নিন, যা মাসের পর মাস ধরে রাখা যায়; কঠিন কিছুর আগে তো মাসে তিনটি রোজার কথাই বলা হয়েছিল। তাতে ঘুমের জায়গা রাখুন, যাদের হক আপনার উপর আছে তাদের জায়গাও রাখুন। কোনো দিন ছুটে গেলে ফিরে আসুন; আয়াতের শেষ শব্দটাই তো ফিরে আসার। লোকের কথা কবে থামবে, এসবের কোনোটিই সেই অপেক্ষায় বসে থাকে না।"
+          }
+        ]
+      }
+    ]
+  },
   "38:18": {
     "sections": [
       {
