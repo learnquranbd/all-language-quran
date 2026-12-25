@@ -66787,6 +66787,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Turn away from what is wrong even when no one is watching, and leave the judging of other people's hearts to Allah, who hears, sees and judges with truth.",
     "lessonBn": "কেউ না দেখলেও অন্যায় থেকে চোখ ফিরিয়ে নিন। আর অন্যের মনের বিচার ছেড়ে দিন আল্লাহর হাতে, যিনি সব শোনেন, সব দেখেন, ফয়সালা করেন সত্য দিয়ে।"
+  },
+  "40:29": {
+    "reflectionEn": "The court has heard the argument; now it hears a question. The kingdom is yours today, the believing man says, and you have the upper hand in the land. But who will help us against Allah's might, if it comes to us? He grants them the power, and counts himself among those needing rescue. Fir'awn does not answer. He says: I show you only what I see, and I guide you only to the right way. He names no helper; he offers his own certainty instead. I have a small kingdom too: a home, a class, a desk, a few people who take my word. When I tell them this is best for you, have I looked for what is true, or only for what keeps me in charge?",
+    "reflectionBn": "দরবার যুক্তি শুনেছে, এবার শুনছে একটা প্রশ্ন। মুমিন মানুষটি বলছেন, আজ রাজত্ব তোমাদের, দেশে তোমরাই প্রবল। কিন্তু আল্লাহর শাস্তি যদি আমাদের উপর এসে পড়ে, কে আমাদের সাহায্য করবে? তাদের ক্ষমতা তিনি মেনে নেন, আবার বিপদের দিনে যাদের সাহায্য লাগবে, নিজেকেও তাদের মধ্যেই ধরেন। ফিরআউন প্রশ্নটার উত্তর দেয় না। সে বলে, আমি যা দেখি তোমাদের কেবল তা-ই দেখাই, আর তোমাদের কেবল সঠিক পথই দেখাই। কোনো সাহায্যকারীর নাম সে নেয় না, সামনে রাখে শুধু নিজের নিশ্চয়তা। ছোট একটা রাজত্ব আমারও আছে: একটা ঘর, একটা ক্লাস, একটা টেবিল, আমার কথা মেনে চলে এমন কয়েকজন মানুষ। তাদের যখন বলি, এতেই তোমাদের ভালো, তখন আমি কি সত্যটা খুঁজেছি, নাকি শুধু খুঁজেছি আমার কর্তৃত্ব কিসে টিকে থাকে?",
+    "pointsEn": [
+      "What do I hold today, a post, an income, a say in other people's lives, that I speak of as if it could never be taken back?",
+      "When I last corrected someone, did I speak only of what would happen to them, or did I count myself among those who need Allah's protection?",
+      "When someone asks me a hard question, do I answer it, or do I only repeat that I know best?",
+      "Have I told a child, a student or a colleague that something was for their good when it was mainly for mine?",
+      "Which blessing in my hands have I used for years without thanking Allah for it?"
+    ],
+    "pointsBn": [
+      "আজ আমার হাতে কী আছে, কোনো পদ, আয়, অন্যের জীবনে কথা বলার অধিকার, যা নিয়ে আমি এমনভাবে কথা বলি যেন তা কোনোদিন ফিরিয়ে নেওয়া হবে না?",
+      "শেষবার যখন কারও ভুল ধরিয়ে দিয়েছি, আমি কি শুধু তার কী হবে সে কথাই বলেছি, নাকি আল্লাহর আশ্রয় যাদের দরকার, নিজেকেও তাদের মধ্যে রেখেছি?",
+      "কেউ কঠিন প্রশ্ন করলে আমি কি তার উত্তর দিই, নাকি ঘুরেফিরে শুধু বলি যে আমিই ভালো বুঝি?",
+      "সন্তান, ছাত্র বা সহকর্মীকে আমি কি কখনো বলেছি 'এটা তোমার ভালোর জন্য', অথচ আসলে তা ছিল বেশির ভাগই আমার নিজের জন্য?",
+      "আমার হাতের কোন নিয়ামতটি বছরের পর বছর ব্যবহার করছি, অথচ তার জন্য আল্লাহর শুকরিয়া আদায় করিনি?"
+    ],
+    "lessonEn": "Hold whatever authority you have as a favour to thank Allah for, count yourself among those you warn, and never call your own interest the right way.",
+    "lessonBn": "হাতে যেটুকু কর্তৃত্ব আছে, তাকে আল্লাহর নিয়ামত জেনে শুকরিয়া করুন। যাদের সাবধান করছেন, নিজেকেও তাদের একজন ভাবুন। আর নিজের স্বার্থকে কখনো সঠিক পথ বলে চালাবেন না।"
   }
 };
 

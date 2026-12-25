@@ -2851,6 +2851,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "40:29": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Voices in One Verse",
+          "bn": "এক আয়াতে দুই কণ্ঠ"
+        },
+        "p": [
+          {
+            "en": "Ya qawmi, lakumu al-mulku al-yawma zahirina fi al-ard: O my people, yours is the kingdom today, and you have the upper hand in the land. The believing man of Fir'awn's family is still speaking. In 40:28 he argued from both sides, if he is lying and if he is truthful; who he was is told in the reflection on 40:30. Then, within the same twenty-six Arabic words, another voice breaks in, and the verse ends with Fir'awn's reply.",
+            "bn": "ইয়া কওমি, লাকুমুল মুলকুল ইয়াওমা যাহিরীনা ফিল আরদ: হে আমার কওম, আজ রাজত্ব তোমাদের, দেশে তোমরাই প্রবল। কথা বলে চলেছেন ফিরআউনের পরিবারের সেই মুমিন মানুষটি। ৪০:২৮ আয়াতে তিনি দুই দিক ধরেই যুক্তি দিয়েছিলেন: 'যদি মিথ্যাবাদী হয়' আর 'যদি সত্যবাদী হয়'। তিনি কে ছিলেন, সে কথা ৪০:৩০ আয়াতের আলোচনায় আছে। এরপর ছাব্বিশ শব্দের এই আয়াতের ভেতরেই আরেকটা কণ্ঠ ঢুকে পড়ে, আর আয়াত শেষ হয় ফিরআউনের জবাব দিয়ে।"
+          },
+          {
+            "en": "Ibn Kathir names the turn the speech takes here: the believer warns his people that Allah's favour may leave them and that Allah's vengeance may settle on them. As-Sa'di hears four things in it. The man warned his people, counselled them, made them fear the punishment of the Hereafter, and forbade them to be deluded by the kingdom before their eyes. The verse itself begins with what they have, and only then asks how far it will protect them.",
+            "bn": "ইবন কাসীরের ভাষায়, মুমিন মানুষটি এখানে কওমকে সাবধান করছেন: আল্লাহর নিয়ামত তাদের হাত থেকে চলে যেতে পারে, আর আল্লাহর শাস্তি তাদের উপর নেমে আসতে পারে। সা'দী তাঁর কথায় চারটি কাজ দেখেন। তিনি কওমকে সতর্ক করেছেন, তাদের ভালো চেয়ে উপদেশ দিয়েছেন, আখিরাতের আযাবের ভয় দেখিয়েছেন, আর চোখের সামনের রাজত্ব দেখে ধোঁকায় পড়তে মানা করেছেন। আয়াতের শুরুতে তাই আসে তাদের কী আছে সে কথা। তারপর প্রশ্ন ওঠে, এসব তাদের কতদূর বাঁচাতে পারবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Masters of Egypt, for Today",
+          "bn": "মিসর আজ যাদের হাতে"
+        },
+        "p": [
+          {
+            "en": "What was theirs? At-Tabari answers with as-sultan and al-mulk, authority and kingdom, and says over whom: you have the upper hand over the Children of Isra'il in the land of Egypt. Al-Muyassar widens the circle to your subjects, the Children of Isra'il and others. As-Sa'di also says over your subjects, and adds what that meant in practice: you carry out among them whatever arrangements you wish. Al-Qurtubi and al-Baghawi gloss zahirin as ghalibin, those who prevail, and al-Qurtubi explains that the word describes a state: while you are prevailing.",
+            "bn": "কী ছিল তাদের? তাবারী বলেন, সুলতান আর মুলক, অর্থাৎ ক্ষমতা আর রাজত্ব। কাদের উপর, তা-ও বলেন: মিসরের মাটিতে বনী ইসরাঈলের উপর তোমরা প্রবল। মুয়াসসার পরিধিটা বাড়িয়ে বলে, তোমাদের প্রজাদের উপর, তারা বনী ইসরাঈল হোক বা অন্য কেউ। সা'দীও প্রজাদের কথাই বলেন, আর দেখান কাজে তার মানে কী দাঁড়াত: তাদের নিয়ে যে ব্যবস্থা চাও, তা-ই চালু করে দাও। যাহিরীন শব্দের অর্থ কুরতুবী ও বাগাভী করেন গালিবীন, অর্থাৎ বিজয়ী, প্রবল। কুরতুবী বুঝিয়ে দেন, শব্দটি একটা অবস্থার কথা বলছে: তোমরা যখন প্রবল, সেই অবস্থায়।"
+          },
+          {
+            "en": "The land is Egypt, al-Qurtubi says, in the view of as-Suddi and others, and he compares the Qur'an's words about Yusuf (AS): wa kadhalika makkanna li-Yusufa fi al-ard, and so We established Yusuf in the land, words that stand in both 12:21 and 12:56. He adds only that the land there is Egypt too. The comparison invites a thought of our own. In the country these men now held, Allah had once given a prophet his place, and Yusuf (AS) will soon be mentioned by name, in 40:34.",
+            "bn": "কুরতুবী জানান, সুদ্দী ও অন্যদের মতে এখানে দেশ মানে মিসর। পাশে তিনি আনেন ইউসুফ (আঃ)-কে নিয়ে কুরআনের কথা: ওয়া কাযালিকা মাক্কান্না লি ইউসুফা ফিল আরদ, এভাবেই আমি ইউসুফকে সে দেশে প্রতিষ্ঠা দিয়েছিলাম। কথাটি আছে ১২:২১ ও ১২:৫৬ দুই আয়াতেই। কুরতুবী শুধু এটুকু যোগ করেন যে সেখানেও দেশটি মিসর। তুলনাটা আমাদের একটু ভাবায়। যে দেশ এখন এদের হাতে, সেখানে আল্লাহ একদিন এক নবীকে জায়গা করে দিয়েছিলেন। একটু পরে ৪০:৩৪ আয়াতে ইউসুফ (আঃ)-এর নামও আসবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thank Him While It Lasts",
+          "bn": "থাকতে থাকতে শুকরিয়া"
+        },
+        "p": [
+          {
+            "en": "How should people hold such a thing? Al-Qurtubi's gloss on lakumu al-mulk is a short instruction: so thank Allah for it. Ibn Kathir unfolds the same thought. Allah has favoured you with this kingdom and with ascendancy in the land, with a word that is carried out and a wide standing, so guard this favour by thanking Allah and believing His messenger, and beware of His vengeance if you deny him. So the man is not flattering the court. He is reminding them of a gift, and a gift has a Giver.",
+            "bn": "এমন জিনিস মানুষ কীভাবে ধরে রাখবে? লাকুমুল মুলক কথার ব্যাখ্যায় কুরতুবীর নির্দেশ ছোট্ট: তাই এর জন্য আল্লাহর শুকরিয়া আদায় করো। ইবন কাসীর এই কথাটাই খুলে বলেন। আল্লাহ তোমাদের এই রাজত্ব দিয়েছেন, দেশে প্রতাপ দিয়েছেন, তোমাদের হুকুম চলে, মান-মর্যাদাও বিস্তৃত। তাই আল্লাহর শুকরিয়া করে আর তাঁর রসূলকে সত্য মেনে এই নিয়ামতের যত্ন নাও। রসূলকে অস্বীকার করলে আল্লাহর শাস্তি আসবে, সে ভয় রাখো। এভাবে পড়লে মানুষটি দরবারের তোষামোদ করছেন না। তিনি একটা দানের কথা মনে করিয়ে দিচ্ছেন, আর দান থাকলে দাতাও আছেন।"
+          },
+          {
+            "en": "Al-yawm, today, sets a limit. As-Sa'di explains it as in this world, and then lets the man grant them everything: suppose you have all this, and have it in full. And it never will be in full, he adds in the same breath. The other commentaries read here do not dwell on the word. Its quiet force can be felt all the same. Whoever says today to people in power has already told them, without saying it, that there is a tomorrow.",
+            "bn": "আল-ইয়াওম, আজ। শব্দটি একটা সীমা টেনে দেয়। সা'দী এর অর্থ করেন: দুনিয়ায়। তারপর তর্কের খাতিরে সবটুকুই তাদের হাতে ধরে নেন: ধরো, এসব তোমরা পেলে, পুরোপুরিই পেলে। সঙ্গে সঙ্গে যোগ করেন, পুরোপুরি কখনোই হবে না। এখানে দেখা অন্য তাফসীরগুলো শব্দটি নিয়ে আলাদা করে কিছু বলে না। তবু এর চাপা জোরটুকু টের পাওয়া যায়। ক্ষমতা যাদের হাতে, তাদের যিনি 'আজ' বলেন, তিনি মুখে না এনেও জানিয়ে দেন যে আগামীকাল বলে কিছু আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If It Comes to Us",
+          "bn": "যদি আমাদের উপর আসে"
+        },
+        "p": [
+          {
+            "en": "Fa-man yansuruna min ba'si-llahi in ja'ana: then who will help us against the might of Allah, if it comes to us? As-Sa'di stops at the pronoun. This is part of the beauty of his call, he writes: he made the matter shared between himself and them, saying who will help us and if it comes to us, so that they would understand that he counsels them as he counsels himself and approves for them what he approves for himself. Al-Qurtubi hears a like closeness in O my people: he joined them to himself so that they would be nearer to accepting his admonition.",
+            "bn": "ফামান ইয়ানসুরুনা মিম বা'সিল্লাহি ইন জাআনা: তাহলে আল্লাহর শাস্তি যদি আমাদের উপর এসে পড়ে, কে আমাদের সাহায্য করবে? সা'দী থামেন 'আমাদের' শব্দটিতে। তিনি লেখেন, এ তাঁর দাওয়াতের সৌন্দর্যের অংশ। 'কে আমাদের সাহায্য করবে' আর 'যদি আমাদের উপর আসে' বলে তিনি ব্যাপারটাকে নিজের ও তাদের সবার করে নিয়েছেন। যেন তারা বোঝে, নিজেকে তিনি যে উপদেশ দেন, তাদেরও তা-ই দিচ্ছেন, আর নিজের জন্য যা পছন্দ করেন, তাদের জন্যও তা-ই পছন্দ করেন। 'হে আমার কওম' ডাকে কুরতুবীও এমন আপনভাব দেখেন: তিনি তাদের নিজের সঙ্গে জুড়ে নিয়েছেন, যাতে তারা উপদেশ মেনে নেওয়ার আরও কাছে আসে।"
+          },
+          {
+            "en": "Set the two halves of his sentence side by side and the change is plain. Yours is the kingdom; who will help us? He claims no share in their power, yet he takes a share in their danger. He could have said who will help you, and it would have been true. He had already spoken against the killing. Still he talks as one of them, standing where they would stand if the punishment came. The contrast is a reader's observation on the wording; as-Sa'di's remark concerns the us alone.",
+            "bn": "তাঁর কথার দুই অংশ পাশাপাশি রাখুন, বদলটা চোখে পড়বে। রাজত্ব তোমাদের, কিন্তু সাহায্য করবে কে আমাদের? তাদের ক্ষমতায় তিনি কোনো ভাগ দাবি করেন না, অথচ তাদের বিপদে নিজেকে শরিক করেন। 'কে তোমাদের সাহায্য করবে' বললেও কথাটা সত্যই থাকত। হত্যার বিপক্ষে তো তিনি আগেই মুখ খুলেছেন। তবু তিনি কথা বলেন তাদেরই একজন হয়ে, শাস্তি এলে তারা যেখানে দাঁড়াবে, সেখানেই দাঁড়িয়ে। এই তুলনাটা আয়াতের শব্দ পড়ে পাঠকের নিজের লক্ষ করা। সা'দীর মন্তব্য কেবল 'আমাদের' শব্দটি নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Soldiers Cannot Stand Guard",
+          "bn": "সৈন্য যেখানে কাজে আসে না"
+        },
+        "p": [
+          {
+            "en": "The question expects one answer: nobody. At-Tabari paraphrases it: who will push the might of Allah and His onslaught away from us if it settles on us, and His punishment if it comes to us? Ibn Kathir turns from the kingdom to its armies: these soldiers and these troops will avail you nothing, and they will turn back from us nothing of Allah's might if He wills harm for us. What gave the court its confidence no longer counts for anything on the scales.",
+            "bn": "প্রশ্নটার উত্তর একটাই: কেউ না। তাবারী কথাটা এভাবে বলেন: আল্লাহর শাস্তি আর তাঁর পাকড়াও যদি আমাদের উপর নেমে আসে, কে তা আমাদের উপর থেকে সরিয়ে দেবে? ইবন কাসীর রাজত্ব থেকে নজর ফেরান সৈন্যদের দিকে। এই সব বাহিনী, এই সব সেনাদল তোমাদের কোনো কাজে আসবে না। আল্লাহ আমাদের অকল্যাণ চাইলে তাঁর শাস্তির কিছুই এরা আমাদের উপর থেকে ফেরাতে পারবে না। যে শক্তির ভরসায় দরবার এত নিশ্চিন্ত, পাল্লায় তুললে তার কোনো ওজনই থাকে না।"
+          },
+          {
+            "en": "Al-Baghawi ties the halves together. The meaning, he says, is: yours is the kingdom today, so do not expose yourselves to Allah's punishment by denying and by killing the prophet, for nothing can hold back Allah's punishment if it settles on you. Al-Qurtubi calls the words a warning of Allah's vengeance if Musa (AS) was truthful, and sums the man up in two verbs: he reminded and he warned. The if is no sign of doubt in him; the reflection on 40:28 deals with that. What was still open was what the court would do.",
+            "bn": "বাগাভী দুই অংশকে এক সুতোয় গাঁথেন। তাঁর ব্যাখ্যায় কথাটা হলো: আজ রাজত্ব তোমাদের, তাই অস্বীকার করে আর নবীকে হত্যা করে নিজেদের আল্লাহর আযাবের মুখে ঠেলে দিয়ো না। সে আযাব তোমাদের উপর নেমে এলে ঠেকানোর কিছু নেই। কুরতুবী বলেন, মূসা (আঃ) সত্যবাদী হয়ে থাকলে আল্লাহর যে শাস্তি আসবে, এ তারই সাবধানবাণী। মানুষটির কাজকে তিনি দুটি শব্দে ধরেন: তিনি মনে করিয়ে দিয়েছেন, আর সাবধান করেছেন। এই 'যদি' তাঁর মনের সংশয় নয়, সে কথা আছে ৪০:২৮ আয়াতের আলোচনায়। তখনো যা ঠিক হয়নি, তা হলো দরবার কী করবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The King Answers Something Else",
+          "bn": "রাজার জবাব অন্য প্রশ্নের"
+        },
+        "p": [
+          {
+            "en": "Qala Fir'awnu ma urikum illa ma ara: Fir'awn said, I show you only what I see. Most of the commentaries read here take this as opinion and advice. Ibn Zayd, in al-Qurtubi, paraphrases: I advise you only what I see for myself, and Ibn Kathir explains it in nearly the same words. At-Tabari and al-Muyassar add a claim of benefit: what I see as good and right for myself and for you. Al-Baghawi also records ad-Dahhak, who took the seeing as knowing: I make known to you only what I know.",
+            "bn": "কালা ফিরআউনু মা উরীকুম ইল্লা মা আরা: ফিরআউন বলল, আমি যা দেখি তোমাদের কেবল তা-ই দেখাই। এখানে দেখা তাফসীরগুলোর বেশির ভাগ একে মত আর পরামর্শের কথা হিসেবে নেয়। কুরতুবীর উদ্ধৃতিতে ইবন যায়দ বলেন: নিজের জন্য যা দেখি, তোমাদের কেবল সে পরামর্শই দিই। ইবন কাসীরের ব্যাখ্যাও প্রায় একই। তাবারী ও মুয়াসসারে এর সঙ্গে কল্যাণের দাবিও আছে: আমার আর তোমাদের জন্য যা ভালো ও সঠিক মনে করি, তা-ই দেখাই। বাগাভী দাহহাকের মতও এনেছেন। তিনি দেখাকে নিয়েছেন জানা অর্থে: আমি যা জানি, তোমাদের কেবল তা-ই জানাই।"
+          },
+          {
+            "en": "Why did he speak up at this point? Al-Qurtubi's answer is short: Fir'awn knew that the man's argument had prevailed, and so he said it. At-Tabari has him replying to the believer who was forbidding the killing; Ibn Kathir and al-Muyassar have him addressing his people in reply; as-Sa'di says he was opposing the man and deluding his people so that they would not follow Musa (AS). Read the exchange again and something is missing. He had been asked who would help them against the might of Allah. He names nobody. He puts his own judgement where the answer should be.",
+            "bn": "ঠিক এই সময়ে সে কথা বলে উঠল কেন? কুরতুবীর উত্তর ছোট: ফিরআউন বুঝে গিয়েছিল মানুষটির যুক্তি জিতে গেছে, তাই এ কথা বলল। তাবারীর মতে সে জবাব দিচ্ছে সেই মুমিনকে, যিনি হত্যা করতে মানা করছিলেন। ইবন কাসীর ও মুয়াসসারের মতে জবাবটা সে দিচ্ছে নিজের কওমের উদ্দেশে। সা'দী বলেন, সে মানুষটির বিরোধিতা করছিল, আর কওমকে ধোঁকা দিচ্ছিল যেন তারা মূসা (আঃ)-এর অনুসরণ না করে। কথোপকথনটা আবার পড়ুন, একটা জিনিস পাওয়া যাবে না। তাকে জিজ্ঞেস করা হয়েছিল, আল্লাহর শাস্তি থেকে কে বাঁচাবে। সে কারও নাম নেয় না। উত্তরের জায়গায় বসিয়ে দেয় নিজের মত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Sentence Was the Lie",
+          "bn": "কোন কথাটা মিথ্যা ছিল"
+        },
+        "p": [
+          {
+            "en": "Was he telling the truth about himself? Here two commentators part. Ibn Kathir holds that he lied in both sentences. Fir'awn was sure that Musa (AS) was truthful in his message; Ibn Kathir cites 17:102, where Musa (AS) tells him, you know that none sent these down but the Lord of the heavens and the earth, and 27:14, which says they rejected the signs while their own souls were certain of them. So I show you only what I see was a lie and a fabrication, and he cheated his people and did not counsel them sincerely.",
+            "bn": "নিজের ব্যাপারে সে কি সত্য বলছিল? এখানে দুই তাফসীরকার দুদিকে যান। ইবন কাসীরের মতে দুই বাক্যেই সে মিথ্যা বলেছে। মূসা (আঃ) যে রিসালাত এনেছেন তা সত্য, ফিরআউন এ কথা নিশ্চিত জানত। এর পক্ষে ইবন কাসীর আনেন ১৭:১০২ আয়াত, যেখানে মূসা (আঃ) তাকে বলেন, তুমি তো জানোই, এসব আসমান ও যমীনের রব ছাড়া আর কেউ নাযিল করেননি। আরও আনেন ২৭:১৪ আয়াত: তারা নিদর্শনগুলো অস্বীকার করেছিল, অথচ তাদের অন্তর তাতে নিশ্চিত ছিল। তাই 'আমি যা দেখি কেবল তা-ই দেখাই' কথাটাও মিথ্যা আর বানানো। সে কওমকে ঠকিয়েছে, তাদের খাঁটি উপদেশ দেয়নি।"
+          },
+          {
+            "en": "As-Sa'di finds the first sentence true, and asks what it was that he saw. He saw that he should make light of his people so that they would follow him and he could keep up his leadership through them. He did not see the truth as being on his own side; he saw it with Musa (AS), and denied it while certain of it. The lie, for as-Sa'di, is in the second sentence. So the two agree on what Fir'awn knew and that the second sentence was false. They differ on whether the first was a lie or, in its own way, true; the difference is left as it stands.",
+            "bn": "সা'দী প্রথম বাক্যটাকে সত্য মানেন, তারপর প্রশ্ন করেন: সে আসলে কী দেখেছিল? দেখেছিল, কওমকে হালকা করে নিতে হবে, যাতে তারা তার পেছনে চলে আর তাদের দিয়ে তার নেতৃত্ব টিকে থাকে। সত্য তার নিজের পক্ষে, এমন সে দেখেনি। দেখেছিল সত্য মূসা (আঃ)-এর সঙ্গে, আর নিশ্চিত জেনেও তা অস্বীকার করেছে। সা'দীর কাছে মিথ্যাটা দ্বিতীয় বাক্যে। ফিরআউন কী জানত, তা নিয়ে তাই দুজন একমত। দ্বিতীয় বাক্যটা যে মিথ্যা, তাতেও একমত। মতভেদ শুধু প্রথম বাক্য নিয়ে: সেটা মিথ্যা, নাকি নিজের মতো করে সত্য। মতভেদটা এখানে যেমন আছে তেমনই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Wrong Borrows Right's Name",
+          "bn": "ভুলের গায়ে সঠিকের নাম"
+        },
+        "p": [
+          {
+            "en": "Wa ma ahdikum illa sabila ar-rashad: and I guide you only to the way of right conduct. Which way did he mean? At-Tabari: the way of truth and right in the matter of Musa and killing him, for if you do not kill him he will change your religion and make corruption appear in your land, which is the fear Fir'awn voiced in 40:26. Al-Qurtubi: in denying Musa and believing in me. Al-Baghawi gives only the plain sense, the path of guidance. On the first two readings a killing and a denial are being handed the most honourable of names.",
+            "bn": "ওয়া মা আহদীকুম ইল্লা সাবীলার রাশাদ: আর তোমাদের কেবল সঠিক পথই দেখাই। কোন পথের কথা বলছে সে? তাবারীর ব্যাখ্যায়, মূসা (আঃ) ও তাঁকে হত্যার ব্যাপারে সত্য ও সঠিক পথ। কারণ তাঁকে হত্যা না করলে তিনি তোমাদের ধর্ম বদলে দেবেন আর তোমাদের দেশে ফাসাদ ছড়াবেন। ৪০:২৬ আয়াতে ফিরআউন এই ভয়ের কথাই বলেছিল। কুরতুবীর ব্যাখ্যায়, মূসা (আঃ)-কে অস্বীকার করা আর আমার উপর ঈমান আনার পথ। বাগাভী শুধু সরল অর্থটা দেন: হিদায়াতের পথ। প্রথম দুটি ব্যাখ্যায় হত্যা আর অস্বীকারের গায়ে বসিয়ে দেওয়া হচ্ছে সবচেয়ে সম্মানের নামটা।"
+          },
+          {
+            "en": "As-Sa'di calls this turning the truth upside down, and he weighs it. Had he ordered them simply to follow him, upon his disbelief and error, the evil would have been lighter. But he claimed that following him was following the truth, and that following the truth was following error. Ibn Kathir notes that his people obeyed him all the same, and sets 11:97 and 20:79 beside the claim: Fir'awn's command was not rightly guided, and he led his people astray and did not guide them. The believing man will use the same phrase in 40:38, a contrast noted in the reflection on 40:39.",
+            "bn": "সা'দী একে বলেন সত্যকে উল্টে দেওয়া, তারপর এর ওজন মাপেন। নিজের কুফর আর গোমরাহির উপর থেকেই সে যদি শুধু বলত আমার পেছনে চলো, মন্দটা হালকা হতো। কিন্তু সে দাবি করল, তার পেছনে চলাই সত্যের পেছনে চলা, আর সত্যের পেছনে চলা মানে গোমরাহির পেছনে চলা। ইবন কাসীর বলেন, তবু কওম তাকেই মেনেছিল। এই দাবির পাশে তিনি রাখেন ১১:৯৭ ও ২০:৭৯: ফিরআউনের হুকুম সঠিক ছিল না, সে কওমকে পথভ্রষ্ট করেছে, পথ দেখায়নি। ৪০:৩৮ আয়াতে মুমিন মানুষটিও এই একই শব্দ বলবেন। সে বৈপরীত্যের কথা আছে ৪০:৩৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The People in Our Care",
+          "bn": "যাদের ভার আমাদের হাতে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes with a hadith about a leader who cheats those under him. He names no collection and gives no grading, so it is only mentioned here. A warning on the same subject is in al-Bukhari's Sahih (7150): 'Narrated Ma'qil: I heard the Prophet (ﷺ) saying, \"Any man whom Allah has given the authority of ruling some people and he does not look after them in an honest manner, will never feel even the smell of Paradise.\"' None of the commentaries read here quotes it in this wording, so it is set beside the verse and not attached to it.",
+            "bn": "ইবন কাসীর শেষ করেন একটি হাদীস দিয়ে, যার বিষয় এমন নেতা যে অধীনদের ঠকায়। তিনি কোনো কিতাবের নাম বলেননি, মানও জানাননি, তাই এখানে শুধু উল্লেখ করা হলো। একই বিষয়ে একটি সাবধানবাণী আছে বুখারীর সহীহ (৭১৫০)-এ: 'মা'কিল থেকে বর্ণিত: আমি নবী ﷺ-কে বলতে শুনেছি, \"আল্লাহ যাকে কিছু মানুষের উপর শাসনের দায়িত্ব দিয়েছেন, অথচ সে আন্তরিক কল্যাণকামনা নিয়ে তাদের দেখাশোনা করে না, সে জান্নাতের ঘ্রাণটুকুও পাবে না।\"' (আমাদের অনুবাদ) এখানে দেখা কোনো তাফসীর এই শব্দে হাদীসটি আনেনি। তাই এটি আয়াতের পাশে রাখা হলো, আয়াতের সঙ্গে জুড়ে দেওয়া হলো না।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: Fir'awn, his court, and a man who spoke up in it. It licenses nothing against any living person or community, and it gives nobody the right to cast another as Fir'awn. None of the commentaries read here gives an occasion of revelation for it. It is read in its place, inside a speech made in a palace, and what it leaves with the reader is a question to put to oneself.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত শুধু সেটুকুই বর্ণনা করে, যা তার কথায় আছে: ফিরআউন, তার দরবার, আর সেখানে মুখ খোলা এক মানুষ। জীবিত কোনো ব্যক্তি বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কাউকে ফিরআউনের জায়গায় বসানোর অধিকারও কাউকে দেয় না। এখানে দেখা কোনো তাফসীর এর নাযিলের আলাদা উপলক্ষ জানায়নি। আয়াতটি পড়া হয় তার নিজের জায়গায়, প্রাসাদের ভেতরে দেওয়া বক্তব্যের অংশ হিসেবে। পাঠকের হাতে সে রেখে যায় নিজেকে করার মতো একটা প্রশ্ন।"
+          },
+          {
+            "en": "That question is about care. Behind honest manner stands the Arabic bi-nasiha, with sincere counsel, and nasiha is the word at-Tabari uses when he spells out what Fir'awn claimed to be showing them. A parent, a teacher or an employer also says, I only want what is right for you. Often it is true. As-Sa'di's question is a way to check: but what was it that he saw? Do I see the good of those in my care, or only what keeps me in charge? And when they ask me something hard, do I answer it?",
+            "bn": "প্রশ্নটা দায়িত্ব নিয়ে। হাদীসের আরবিতে আছে বি নাসীহা, আন্তরিক কল্যাণকামনা নিয়ে। ফিরআউন কওমকে কী দেখানোর দাবি করছিল, তা খুলে বলতে গিয়ে তাবারী এই নাসীহা শব্দটিই ব্যবহার করেন। মা-বাবা, শিক্ষক বা প্রতিষ্ঠানের মালিকও তো বলেন, আমি শুধু তোমার ভালোটাই চাই। অনেক সময় কথাটা সত্য। যাচাই করার একটা উপায় সা'দীর প্রশ্ন: কিন্তু সে দেখেছিল কী? যাদের ভার আমার হাতে, আমি কি তাদের ভালোটা দেখছি, নাকি শুধু দেখছি আমার কর্তৃত্ব কিসে টিকে থাকে? আর তারা কঠিন কিছু জিজ্ঞেস করলে আমি কি তার উত্তর দিই?"
+          }
+        ]
+      }
+    ]
+  },
   "40:30": {
     "sections": [
       {
