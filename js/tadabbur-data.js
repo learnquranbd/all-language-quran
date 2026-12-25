@@ -65847,6 +65847,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Thank Allah for every obstacle He has already cleared between you and His words, and act on what you have understood instead of waiting for the next excuse to be removed.",
     "lessonBn": "আপনার আর আল্লাহর কালামের মাঝখান থেকে তিনি যত বাধা সরিয়ে দিয়েছেন, তার জন্য শোকর করুন। আরেকটা অজুহাত সরার অপেক্ষায় না থেকে যতটুকু বুঝেছেন, তার উপর আমল শুরু করুন।"
+  },
+  "19:56": {
+    "reflectionEn": "The Book asks for one more name to be mentioned, and then says almost nothing about him. No people, no argument, no miracle, no ending. Two words: he was a man of truth, and he was a prophet. The next verse adds that he was raised to a high place, and the account is over. I could collect every story told about Idris (AS) and still walk past what I was actually given. If someone had to describe me in one word, and that someone knew what I say in private, what I round up and what I leave out, would the word be truthful? Prophethood is closed to me. Truthfulness is asked of me today, in the next sentence I speak.",
+    "reflectionBn": "কিতাব আরেকজনের নাম স্মরণ করতে বলে, তারপর তাঁর সম্পর্কে প্রায় কিছুই বলে না। কোনো জাতির কথা নেই, তর্ক নেই, মুজিযা নেই, শেষটাও নেই। শুধু দুটি শব্দ: তিনি ছিলেন সত্যনিষ্ঠ, আর তিনি ছিলেন নবী। পরের আয়াত জানায়, তাঁকে উঁচু স্থানে তোলা হয়েছে। ব্যস, কথা শেষ। ইদরীস (আঃ)-কে নিয়ে যত গল্প আছে সব জড়ো করেও আমি হয়তো সেটুকুই পাশ কাটিয়ে যাব, যা আমাকে আসলে দেওয়া হয়েছে। কেউ যদি আমাকে এক শব্দে বর্ণনা করত, আর সে জানত আড়ালে আমি কী বলি, কোথায় বাড়িয়ে বলি, কোনটা চেপে যাই, তবে শব্দটা কি হতো সত্যবাদী? নবুওয়াতের দরজা আমার জন্য বন্ধ। কিন্তু সত্য আমার কাছে চাওয়া হচ্ছে আজই, আমার মুখের পরের বাক্যটিতে।",
+    "pointsEn": [
+      "If two words had to stand for my whole life, which two would the people who know me best choose?",
+      "Where do I round up, leave out or soften the facts, and tell myself it does not count as a lie?",
+      "Do my actions this week agree with what I said I would do?",
+      "Am I more drawn to curious stories about the prophets than to the quality Allah named in them?",
+      "In the work my hands do every day, where does honesty cost me something, and do I still pay it?"
+    ],
+    "pointsBn": [
+      "আমার গোটা জীবনের হয়ে যদি দুটি শব্দই দাঁড়াত, আমাকে সবচেয়ে ভালো চেনে যারা, তারা কোন দুটি শব্দ বেছে নিত?",
+      "কোথায় আমি বাড়িয়ে বলি, বাদ দিই বা নরম করে বলি, আর নিজেকে বোঝাই যে এটা মিথ্যার মধ্যে পড়ে না?",
+      "যা করব বলেছিলাম, এ সপ্তাহে আমার কাজ কি তার সঙ্গে মেলে?",
+      "নবীদের নিয়ে কৌতূহলের গল্প কি আমাকে বেশি টানে, নাকি তাঁদের যে গুণের কথা আল্লাহ বলেছেন সেটি?",
+      "রোজ হাতে যে কাজ করি, তাতে সততার দাম কোথায় দিতে হয়, আর আমি কি তবু সে দাম দিই?"
+    ],
+    "lessonEn": "Allah described a prophet's life in two words, and the first was about truth. Let your words, deeds and heart agree, beginning with the next thing you say.",
+    "lessonBn": "একজন নবীর জীবন আল্লাহ দুটি শব্দে তুলে ধরেছেন, আর প্রথমটিই সত্য নিয়ে। কথা, কাজ আর অন্তরকে এক করুন, শুরু করুন মুখের পরের কথাটি দিয়ে।"
   }
 };
 

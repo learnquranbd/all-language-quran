@@ -5015,6 +5015,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:56": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eight Words for Idris",
+          "bn": "ইদরীসের জন্য আট শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-dhkur fi l-kitabi Idris, innahu kana siddiqan nabiyya: and mention Idris in the Book; he was a man of truth, a prophet. At-Tabari reads the command as spoken to the Prophet ﷺ: mention Idris in this Book of Ours. Al-Muyassar says that what he is to mention is the account of Idris (AS) in this Qur'an. The same opening has already brought in Maryam in 19:16, Ibrahim (AS) in 19:41, Musa (AS) in 19:51 and Isma'il (AS) in 19:54. Idris (AS) is the fifth it introduces in this surah, and the last.",
+            "bn": "ওয়াযকুর ফিল কিতাবি ইদরীস, ইন্নাহু কানা সিদ্দীকান নাবিয়্যা: আর কিতাবে ইদরীসের কথা স্মরণ করুন; তিনি ছিলেন সত্যনিষ্ঠ, একজন নবী। তাবারীর মতে আদেশটি নবী ﷺ-কে: আমার এই কিতাবে ইদরীসের কথা বলুন। মুয়াসসার বলে, যা উল্লেখ করতে হবে তা হলো এই কুরআনে আসা ইদরীস (আঃ)-এর খবর। একই শুরু দিয়ে সূরাটি আগে এনেছে মারইয়ামকে ১৯:১৬ আয়াতে, ইবরাহীম (আঃ)-কে ১৯:৪১ আয়াতে, মূসা (আঃ)-কে ১৯:৫১ আয়াতে আর ইসমাঈল (আঃ)-কে ১৯:৫৪ আয়াতে। এ সূরায় এভাবে আনা পঞ্চম নাম ইদরীস (আঃ), আর এটিই শেষ।"
+          },
+          {
+            "en": "As-Sa'di explains what sort of mention is meant: one that honours and reveres him, and describes him by qualities of perfection. Ibn Kathir too calls it a mention of Idris (AS) with praise. What follows is very short. No people are named, no argument with them is reported, and no sign or hardship is told. The whole account is the two descriptions here and the single line of 19:57. The only other place the Qur'an names him is 21:85, where he is counted among the patient. A reader is left with little to retell, and with two words to weigh.",
+            "bn": "কেমন উল্লেখ, সা'দী তা বুঝিয়ে দেন: এমন উল্লেখ, যাতে তাঁর সম্মান ও মর্যাদা প্রকাশ পায়, আর পূর্ণতার গুণগুলো দিয়ে তাঁর বর্ণনা হয়। ইবন কাসীরও বলেন, এখানে ইদরীস (আঃ)-এর কথা এসেছে প্রশংসার সঙ্গে। এরপর যা আসে তা খুবই ছোট। কোনো জাতির নাম নেই, তাদের সঙ্গে তর্কের কথা নেই, কোনো মুজিযা বা কষ্টের কাহিনিও নেই। পুরো বিবরণ বলতে এ আয়াতের দুটি গুণ আর ১৯:৫৭ আয়াতের একটি বাক্য। কুরআন তাঁর নাম নিয়েছে আর মাত্র এক জায়গায়, ২১:৮৫ আয়াতে, ধৈর্যশীলদের একজন হিসেবে। পাঠকের হাতে তাই শোনানোর মতো কাহিনি থাকে সামান্যই, থাকে ওজন করে দেখার মতো দুটি শব্দ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Does the Name Mean Study?",
+          "bn": "নামের অর্থ কি অধ্যয়ন?"
+        },
+        "p": [
+          {
+            "en": "Some commentators hear a meaning in the name itself. Al-Baghawi says his name was Akhnukh, and that he was called Idris because of how much he studied the books, li-kathrati darsihi l-kutub. Al-Qurtubi opens with the same explanation, and in his wording what was studied is the Book of Allah. On this account Idris comes from dars, study, and the name becomes a small portrait: a man known for returning again and again to what Allah had revealed. The name Akhnukh, and those who report it, appear in the reflection on 21:85 as well.",
+            "bn": "কেউ কেউ নামটির ভেতরেই একটা অর্থ খুঁজে পান। বাগাভী বলেন, তাঁর নাম ছিল আখনূখ; কিতাব অনেক বেশি পড়তেন বলে তাঁকে ডাকা হতো ইদরীস, লিকাসরাতি দারসিহিল কুতুব। কুরতুবীও শুরু করেন একই ব্যাখ্যা দিয়ে, তাঁর ভাষায় যা পড়া হতো তা আল্লাহর কিতাব। এ হিসাবে ইদরীস এসেছে দারস থেকে, যার অর্থ অধ্যয়ন, আর নামটি হয়ে ওঠে ছোট্ট এক ছবি: এমন একজন মানুষ, আল্লাহর নাযিল করা কথার কাছে যিনি বারবার ফিরে যেতেন। আখনূখ নামটি আর তা যাঁরা বর্ণনা করেছেন, তাঁদের কথা ২১:৮৫ আয়াতের আলোচনাতেও আছে।"
+          },
+          {
+            "en": "Al-Qurtubi then quotes az-Zamakhshari, who says this derivation is not correct, and his argument is one of grammar. Had Idris been an Arabic word built from dars, he argues, only one thing would hold back its full ending, that it is a name, and one is not enough. Yet the full ending is missing, and he reads that as proof that the name is not Arabic. The verse shows the difference: siddiqan and nabiyyan end in tanwin, Idrisa does not. He allows that in its own language the name may have meant something close to study, which a narrator then took for an Arabic root. The question stays open here.",
+            "bn": "এরপর কুরতুবী যামাখশারীর কথা আনেন। তিনি বলেন, এই ব্যুৎপত্তি ঠিক নয়, আর তাঁর যুক্তি ব্যাকরণের। ইদরীস যদি দারস থেকে গড়া আরবি শব্দ হতো, তবে শেষের তানবীন ঠেকানোর কারণ থাকত একটাই, এটি একজনের নাম; আর একটি কারণ যথেষ্ট নয়। অথচ শব্দটিতে তানবীন নেই, আর এটাকেই তিনি প্রমাণ ধরেন যে নামটি আরবি নয়। আয়াতেই তফাতটা চোখে পড়ে: সিদ্দীকান ও নাবিয়্যান শেষ হয়েছে তানবীনে, ইদরীসা হয়নি। তবে তিনি এটুকু মানেন যে নামটির নিজের ভাষায় হয়তো অধ্যয়নের কাছাকাছি কোনো অর্থ ছিল, আর কোনো বর্ণনাকারী সেটাকে আরবি মূল ভেবে নিয়েছেন। প্রশ্নটি এখানে খোলাই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Much Siddiq Holds",
+          "bn": "সিদ্দীক শব্দে কতটা ধরে"
+        },
+        "p": [
+          {
+            "en": "The commentaries do not all give siddiq the same width. At-Tabari's gloss is the shortest: la yaqulu l-kadhib, he does not speak lies. Al-Muyassar widens it from the tongue to the whole of conduct: he was great in truthfulness, in his speech and in his action. As-Sa'di goes furthest inward. For him the rank of the siddiq gathers four things: complete tasdiq, the affirming of what is true, along with full knowledge, firm certainty and righteous action. No gloss cancels another. All three describe the same man, at different depths.",
+            "bn": "সিদ্দীক শব্দটিকে সব তাফসীর সমান চওড়া করে দেখে না। তাবারীর ব্যাখ্যা সবচেয়ে ছোট: লা ইয়াকূলুল কাযিব, তিনি মিথ্যা বলেন না। মুয়াসসার শব্দটিকে জিহ্বা থেকে গোটা আচরণে ছড়িয়ে দেয়: কথায় ও কাজে তাঁর সত্যনিষ্ঠা ছিল বিরাট। সবচেয়ে ভেতরে যান সা'দী। তাঁর কাছে সিদ্দীকের মর্যাদা চারটি জিনিস জড়ো করে: পূর্ণ তাসদীক, অর্থাৎ যা সত্য তাকে সত্য বলে মেনে নেওয়া, সঙ্গে পূর্ণ জ্ঞান, অটল ইয়াকীন আর নেক আমল। একটি ব্যাখ্যা অন্যটিকে বাতিল করে না। তিনটিই একই মানুষের বর্ণনা, শুধু গভীরতা আলাদা।"
+          },
+          {
+            "en": "Read in that order, the glosses make a path, though the ordering is this reflection's and not the commentators'. It starts where anyone can check, in whether a person's words are true. It goes on to whether deeds agree with words. It ends where no one else can look, in what the heart has accepted and how firmly it holds to it. The word is treated more fully in the reflection on 12:46, where a freed prisoner gives the title to Yusuf (AS), and in those on 4:69, 4:70 and 57:19, which speak of the siddiqun as a company.",
+            "bn": "এই ক্রমে পড়লে ব্যাখ্যাগুলো একটা পথের মতো দাঁড়ায়। ক্রমটি অবশ্য এই লেখার সাজানো, তাফসীরকারদের নয়। পথের শুরু এমন জায়গায়, যা যে কেউ যাচাই করতে পারে: মানুষটির কথা সত্য কি না। তারপর আসে, কাজ কথার সঙ্গে মেলে কি না। আর শেষ হয় এমন জায়গায়, যেখানে অন্য কারও চোখ পৌঁছায় না: অন্তর কী মেনে নিয়েছে, আর তা কতটা শক্ত করে ধরে আছে। শব্দটির আরও আলোচনা আছে ১২:৪৬ আয়াতে, যেখানে মুক্তি পাওয়া এক বন্দি ইউসুফ (আঃ)-কে এই উপাধি দেয়, আর ৪:৬৯ ও ৪:৭০ এবং ৫৭:১৯ আয়াতের আলোচনায়, যেখানে সিদ্দীকদের কথা এসেছে একটি দল হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Truthful Man, Also a Prophet",
+          "bn": "সত্যনিষ্ঠ মানুষ, সেই সঙ্গে নবী"
+        },
+        "p": [
+          {
+            "en": "After siddiqan comes nabiyya. At-Tabari explains it as one to whom We reveal of Our affair what We will, and al-Muyassar as a prophet who receives revelation. As-Sa'di reads the two words together: for Idris (AS), Allah joined the rank of the siddiq with being chosen for His revelation and picked for His message. The first word tells what the man was like; the second tells what he was given. The Qur'an uses this exact pair, siddiqan nabiyya, for only one other person, Ibrahim (AS) in 19:41.",
+            "bn": "সিদ্দীকান শব্দের পরেই আসে নাবিয়্যা। তাবারী এর ব্যাখ্যা দেন এভাবে: আমার বিষয়ের যা ইচ্ছা, তাঁর কাছে তা ওহী করি। মুয়াসসার বলে, এমন নবী, যাঁর কাছে ওহী আসে। সা'দী শব্দ দুটি একসঙ্গে পড়েন: আল্লাহ ইদরীস (আঃ)-এর মধ্যে সিদ্দীকের মর্যাদার সঙ্গে মিলিয়ে দিয়েছেন নিজের ওহীর জন্য তাঁকে বেছে নেওয়া আর রিসালাতের জন্য মনোনীত করা। প্রথম শব্দটি বলে মানুষটি কেমন ছিলেন, দ্বিতীয়টি বলে তাঁকে কী দেওয়া হয়েছিল। হুবহু এই জোড়া, সিদ্দীকান নাবিয়্যা, কুরআন ব্যবহার করেছে আর একজনের জন্যই, ১৯:৪১ আয়াতে ইবরাহীম (আঃ)-এর জন্য।"
+          },
+          {
+            "en": "The pair has also served as evidence in another discussion. In 5:75 the mother of 'Isa (AS) is called siddiqa, and some argued from the title that she was not a prophet. Al-Qurtubi says there that this needs examination, since one person can be siddiq and prophet together, and he gives Idris (AS) as his example. The reflection on 5:75 sets out both positions and leaves the question where it stands. For our verse the point is smaller. In 4:69 the prophets and the siddiqun are named as two companies; here one man is called by both names.",
+            "bn": "এই জোড়া শব্দ আরেকটি আলোচনায় দলিল হিসেবেও এসেছে। ৫:৭৫ আয়াতে ঈসা (আঃ)-এর মাকে বলা হয়েছে সিদ্দীকা। কেউ কেউ এ উপাধি থেকেই যুক্তি দিয়েছেন যে তিনি নবী ছিলেন না। কুরতুবী সেখানে বলেন, কথাটি ভেবে দেখার মতো, কারণ একই মানুষ সিদ্দীক ও নবী দুটোই হতে পারেন, আর উদাহরণ দেন ইদরীস (আঃ)-এর। দুই মতই ৫:৭৫ আয়াতের আলোচনায় আছে, প্রশ্নটি সেখানে খোলাই রাখা হয়েছে। এ আয়াতের জন্য কথাটা আরও ছোট। ৪:৬৯ আয়াতে নবী আর সিদ্দীকদের নাম এসেছে দুটি আলাদা দল হিসেবে, আর এখানে একজন মানুষকেই ডাকা হয়েছে দুই নামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First With Pen and Needle",
+          "bn": "কলমে প্রথম, সুঁইয়েও প্রথম"
+        },
+        "p": [
+          {
+            "en": "Around this short verse the commentators collect a list of firsts. Al-Qurtubi and al-Baghawi both say that Idris (AS) was the first to write with the pen, the first to sew garments and wear sewn clothing, and the first to look into the knowledge of the stars and reckoning. Al-Baghawi calls him a tailor and says that people before him wore skins. He also makes him the first to take up weapons. Ma'arif al-Qur'an has much the same list, and adds that he was the first to devise instruments for measuring.",
+            "bn": "ছোট এই আয়াতটি ঘিরে তাফসীরকারেরা অনেকগুলো 'প্রথম' জড়ো করেছেন। কুরতুবী ও বাগাভী দুজনেই বলেন, ইদরীস (আঃ) প্রথম কলম দিয়ে লিখেছেন, প্রথম কাপড় সেলাই করেছেন ও সেলাই করা পোশাক পরেছেন, আর প্রথম নক্ষত্র ও হিসাবের জ্ঞান নিয়ে ভেবেছেন। বাগাভী তাঁকে দর্জি বলেন, আর জানান যে তাঁর আগে মানুষ চামড়া পরত। অস্ত্রও তিনিই প্রথম হাতে নেন, এ কথাও বাগাভীর। মাআরিফুল কুরআনের তালিকা প্রায় একই, সেখানে বাড়তি আছে যে মাপার যন্ত্র তিনিই প্রথম বানিয়েছিলেন।"
+          },
+          {
+            "en": "These are reports, and in the texts read here the list comes without a chain of narration. The first use of the pen is also told of Adam (AS); the reflection on 96:4 gives both views. Al-Qurtubi and Ma'arif mention thirty scrolls given to Idris (AS) and refer to Abu Dharr (RA) for it, with no chain and no grading, so it is only noted here. What the list does show is how his memory was kept, as a prophet whose hands worked at writing, sewing and counting. The Qur'an mentions none of these. It mentions that he was true.",
+            "bn": "এগুলো বর্ণনা মাত্র, আর এখানে পড়া তাফসীরগুলোতে তালিকাটি এসেছে কোনো সনদ ছাড়াই। কলম দিয়ে প্রথম লেখার কথা আদম (আঃ) সম্পর্কেও বলা হয়; ৯৬:৪ আয়াতের আলোচনায় দুই মতই আছে। কুরতুবী ও মাআরিফ ইদরীস (আঃ)-কে ত্রিশটি সহীফা দেওয়ার কথা বলেন আবু যর (রাঃ)-এর বরাতে, তবে সনদ বা মান কিছুই জানান না, তাই এখানে কথাটি শুধু উল্লেখ করা হলো। তালিকাটি যা দেখায় তা হলো, মানুষ তাঁকে কীভাবে মনে রেখেছে: এমন এক নবী, যাঁর হাত ব্যস্ত ছিল লেখায়, সেলাইয়ে আর হিসাবে। কুরআন এর কোনোটিই উল্লেখ করেনি। উল্লেখ করেছে যে তিনি ছিলেন সত্যনিষ্ঠ।"
+          },
+          {
+            "en": "One more first is about time. Al-Qurtubi closes by relaying that Idris (AS) was the first of Adam's children to be given prophethood. Ma'arif calls him the first prophet after Adam (AS), living a thousand years before Nuh (AS) and among his ancestors, and al-Baghawi makes him the grandfather of Nuh's father. Al-Qurtubi, though, calls it a mistake to make him Nuh's forefather, and passes on the lineage only as what people claim. The reflections on 7:59, 19:58 and 23:23 set out that dispute, and 37:123 the view that Ilyas (AS) is Idris (AS). Nothing is settled here.",
+            "bn": "আরেকটি 'প্রথম' সময় নিয়ে। কুরতুবী শেষে জানান, আদমের সন্তানদের মধ্যে নবুওয়াত প্রথম দেওয়া হয় ইদরীস (আঃ)-কে। মাআরিফের কথায় আদম (আঃ)-এর পরে তিনিই প্রথম নবী, নূহ (আঃ)-এর এক হাজার বছর আগের মানুষ, তাঁর পূর্বপুরুষদের একজন। বাগাভীর হিসাবে তিনি নূহের বাবার দাদা। অথচ কুরতুবী তাঁকে নূহের পূর্বপুরুষ বলাকে ভুল বলেন, আর বংশধারাটি আনেন শুধু লোকের দাবি হিসেবে। এই মতভেদ আছে ৭:৫৯, ১৯:৫৮ ও ২৩:২৩ আয়াতের আলোচনায়, আর ইলিয়াস (আঃ)-ই ইদরীস (আঃ), এ মতটি আছে ৩৭:১২৩ আয়াতের আলোচনায়। এখানে কোনোটিরই মীমাংসা করা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How High Is That Place",
+          "bn": "কত উঁচু সেই স্থান"
+        },
+        "p": [
+          {
+            "en": "The next verse completes the portrait in three words: wa-rafa'nahu makanan 'aliyya, and We raised him to a high place (19:57). One group of commentators reads a height of honour. As-Sa'di and al-Muyassar say, in almost the same words, that Allah raised his mention throughout the worlds and his standing among those brought near, so that both were high. Al-Baghawi passes on a view that it means elevation of rank in this world. Ma'arif al-Qur'an explains it as a special position and closeness to Allah.",
+            "bn": "পরের আয়াত তিনটি শব্দে ছবিটি পূর্ণ করে: ওয়া রাফা'নাহু মাকানান আলিয়্যা, আর আমি তাঁকে উঁচু স্থানে তুলেছি (১৯:৫৭)। একদল তাফসীরকার একে পড়েন সম্মানের উচ্চতা হিসেবে। সা'দী ও মুয়াসসার প্রায় একই ভাষায় বলেন, আল্লাহ জগৎজুড়ে তাঁর সুনাম উঁচু করেছেন, আর নৈকট্যপ্রাপ্তদের মধ্যে তাঁর মর্যাদা উঁচু করেছেন, তাই দুটোই ছিল উঁচু। বাগাভী একটি মত জানান, এর অর্থ দুনিয়াতেই মর্যাদার উচ্চতা। মাআরিফুল কুরআনের ব্যাখ্যা, বিশেষ মর্যাদা আর আল্লাহর নৈকট্য।"
+          },
+          {
+            "en": "Others read an actual place. At-Tabari glosses the words as a place of height and elevation, then reports two views, the sixth heaven and the fourth. The sixth comes from Ibn 'Abbas (RA) and ad-Dahhak; the fourth from Mujahid and Abu Sa'id al-Khudri (RA), to whom al-Qurtubi adds Anas (RA). In Ibn Kathir, al-Hasan says it is Paradise. Ma'arif al-Qur'an remarks that the verse does not specify whether he was raised in rank or in body, and that explaining the Qur'an does not depend on the answer. The views are left side by side here.",
+            "bn": "অন্যরা সত্যিকার একটি স্থানই বোঝেন। তাবারী শব্দগুলোর অর্থ করেন উঁচু ও উন্নত এক স্থান, তারপর দুটি মত জানান, ষষ্ঠ আসমান আর চতুর্থ আসমান। ষষ্ঠ আসমানের মতটি আসে ইবন আব্বাস (রাঃ) ও দাহহাক থেকে। চতুর্থ আসমানের মতটি মুজাহিদ ও আবু সাঈদ খুদরী (রাঃ) থেকে, কুরতুবী যাঁদের সঙ্গে আনাস (রাঃ)-এর নামও যোগ করেন। ইবন কাসীরে হাসানের কথা, তা জান্নাত। মাআরিফুল কুরআন বলে, তাঁকে মর্যাদায় তোলা হয়েছে নাকি সশরীরে, আয়াত তা নির্দিষ্ট করে না, আর কুরআনের তাফসীর এ উত্তরের উপর নির্ভরও করে না। মতগুলো এখানে পাশাপাশি রইল।"
+          },
+          {
+            "en": "Stories are also told to explain the raising. At-Tabari and Ibn Kathir carry one as Ka'b al-Ahbar's answer to a question from Ibn 'Abbas (RA), and al-Qurtubi and al-Baghawi have others. Ibn Kathir introduces Ka'b's as a strange and astonishing report, and ends by calling it one of Ka'b's Isra'iliyyat, narratives from the People of the Book, with something objectionable in part of it. These are Ka'b's words, not a hadith. So the stories are not told here, and nothing is built on them. What remains without them is the verse's own statement: Allah raised Idris (AS), and the place was high.",
+            "bn": "এই তুলে নেওয়ার ব্যাখ্যায় কিছু কাহিনিও বলা হয়। তাবারী ও ইবন কাসীর একটি আনেন ইবন আব্বাস (রাঃ)-এর প্রশ্নের জবাবে কা'ব আল-আহবারের কথা হিসেবে, আর কুরতুবী ও বাগাভীতে আছে আরও কয়েকটি। কা'বের কাহিনিটিকে ইবন কাসীর শুরুতেই বলেন অদ্ভুত ও বিস্ময়কর বর্ণনা, আর শেষে বলেন, এটি কা'বের ইসরাঈলিয়্যাতের একটি, অর্থাৎ আহলে কিতাবের কাছ থেকে আসা কাহিনি, যার কিছু অংশ আপত্তিকর। কথাগুলো কা'বের, হাদীস নয়। তাই কাহিনিগুলো এখানে বলা হলো না, এগুলোর উপর কিছু দাঁড় করানোও হলো না। এগুলো বাদ দিলে থাকে আয়াতের নিজের কথা: আল্লাহ ইদরীস (আঃ)-কে তুলেছেন, আর সে স্থান উঁচু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Met in the Fourth Heaven",
+          "bn": "চতুর্থ আসমানে দেখা"
+        },
+        "p": [
+          {
+            "en": "The narration that names Idris (AS) in this passage belongs to 19:57, not to our verse. At-Tirmidhi records it (3157) under that verse: Qatada relays from Anas ibn Malik (RA) that the Prophet ﷺ said, \"When I was brought up, I saw Idris in the Fourth Heaven.\" At-Tirmidhi calls it hasan sahih, and says he takes it as a shortened form of the long hadith of the Ascent, which Anas narrated from Malik ibn Sa'sa'ah (RA). None of the commentaries read here gives an occasion of revelation for our verse.",
+            "bn": "এ অংশে ইদরীস (আঃ)-এর নাম নিয়ে যে হাদীস, তা ১৯:৫৭ আয়াতের, এ আয়াতের নয়। তিরমিযী সেই আয়াতের অধীনে তা বর্ণনা করেছেন (৩১৫৭): কাতাদা আনাস ইবন মালিক (রাঃ) থেকে জানান, নবী ﷺ বলেছেন: \"যখন আমাকে উপরে নিয়ে যাওয়া হলো, আমি চতুর্থ আসমানে ইদরীসকে দেখলাম\" (আমাদের অনুবাদ)। তিরমিযী একে হাসান সহীহ বলেছেন। তিনি বলেন, তাঁর মতে এটি মি'রাজের দীর্ঘ হাদীসের সংক্ষিপ্ত রূপ, যা আনাস বর্ণনা করেছেন মালিক ইবন সা'সাআ (রাঃ) থেকে। এ আয়াতের কোনো শানে নুযূল এখানে পড়া তাফসীরগুলোর কোনোটিতে নেই।"
+          },
+          {
+            "en": "Sahih Muslim (162) has the longer account from Anas (RA). The gate of the fourth heaven is opened, Idris (AS) is there, he welcomes the Prophet ﷺ and prays for good for him, and the words of 19:57 are then recited about him. These are a few lines of a long report; the reflection on 94:1 draws on another part. Al-Qurtubi cites it, and beside it the account of Malik ibn Sa'sa'ah (RA), also in Muslim (164), where Idris (AS) is again in the fourth heaven. The hadith tells where he was met. It does not tell how he came to be there.",
+            "bn": "আনাস (রাঃ) থেকে দীর্ঘ বর্ণনাটি আছে সহীহ মুসলিমে (১৬২)। চতুর্থ আসমানের দরজা খোলা হয়, সেখানে ইদরীস (আঃ)। তিনি নবী ﷺ-কে স্বাগত জানান, তাঁর কল্যাণের জন্য দোয়া করেন, আর তারপর তাঁর প্রসঙ্গে পড়া হয় ১৯:৫৭ আয়াতের কথা। দীর্ঘ এক হাদীসের এ কয়েকটি লাইন মাত্র; আরেক অংশ এসেছে ৯৪:১ আয়াতের আলোচনায়। কুরতুবী এটি উল্লেখ করেন, সঙ্গে আনেন মালিক ইবন সা'সাআ (রাঃ)-এর বর্ণনা, যা মুসলিমেও আছে (১৬৪); সেখানেও ইদরীস (আঃ) চতুর্থ আসমানে। হাদীস জানায় কোথায় দেখা হয়েছিল। তিনি সেখানে কীভাবে পৌঁছালেন, তা জানায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Two Words Were Left",
+          "bn": "যদি দুটি শব্দই থাকে"
+        },
+        "p": [
+          {
+            "en": "Suppose a whole life had to be told in two words, by the One who knows all of it. For Idris (AS) the first of them was siddiq. The commentators kept the pen, the needle and the stars beside his name; the verse kept his truthfulness. A skill is a good thing to be remembered for, and if the reports are right, this prophet had several. But what Allah chose to have recited about him is that he was true. The second word, prophet, is closed to everyone after Muhammad ﷺ, the seal of the prophets (33:40). The first is still asked of everybody.",
+            "bn": "ধরুন, গোটা একটা জীবন বলতে হবে দুই শব্দে, আর বলবেন তিনি, যিনি সে জীবনের সবটুকু জানেন। ইদরীস (আঃ)-এর বেলায় প্রথম শব্দটি সিদ্দীক। তাফসীরকারেরা তাঁর নামের পাশে রেখেছেন কলম, সুঁই আর নক্ষত্র; আয়াত রেখেছে তাঁর সত্যনিষ্ঠা। কোনো দক্ষতার জন্য মানুষ মনে রাখলে তা ভালো কথা, আর বর্ণনাগুলো ঠিক হলে এই নবীর দক্ষতা ছিল কয়েকটি। তবু আল্লাহ তাঁর সম্পর্কে যা তিলাওয়াত করাতে চাইলেন, তা হলো তিনি সত্যনিষ্ঠ ছিলেন। দ্বিতীয় শব্দ, নবী, মুহাম্মাদ ﷺ-এর পরে সবার জন্য বন্ধ, কারণ তিনি শেষ নবী (৩৩:৪০)। প্রথমটি আজও সবার কাছে চাওয়া হয়।"
+          },
+          {
+            "en": "At-Tabari's short gloss is a good place to begin, because it can be tried before tonight: he does not speak lies. Let one day pass without the rounded figure, the excuse that is nearly true, the story improved in the telling. Then take up the wider question al-Muyassar's gloss raises, whether the deeds agree with the words. What the Prophet ﷺ said about where truthfulness leads is quoted in the reflections on 9:119 and 12:16. Much about Idris (AS) is disputed on these pages: his name, his time, the place he was raised to. No one here disputes that he was true.",
+            "bn": "শুরু করার জন্য তাবারীর ছোট ব্যাখ্যাটিই ভালো, কারণ আজ রাতের আগেই তা পরখ করা যায়: তিনি মিথ্যা বলেন না। একটা দিন কাটুক সংখ্যা বাড়িয়ে না বলে, প্রায়-সত্য অজুহাত না দিয়ে, গল্পে রং না চড়িয়ে। তারপর আসুক মুয়াসসারের ব্যাখ্যা থেকে ওঠা বড় প্রশ্নটি: কাজ কি কথার সঙ্গে মেলে? সত্যবাদিতা মানুষকে কোথায় নিয়ে যায়, সে সম্পর্কে নবী ﷺ-এর কথা উদ্ধৃত আছে ৯:১১৯ ও ১২:১৬ আয়াতের আলোচনায়। ইদরীস (আঃ)-কে নিয়ে এখানে অনেক কিছুতেই মতভেদ দেখা গেল: তাঁর নাম, তাঁর সময়, যে স্থানে তাঁকে তোলা হলো। তিনি যে সত্যনিষ্ঠ ছিলেন, তা নিয়ে কারও মতভেদ নেই।"
+          }
+        ]
+      }
+    ]
+  },
   "19:58": {
     "sections": [
       {
