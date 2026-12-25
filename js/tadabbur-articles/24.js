@@ -5235,6 +5235,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "24:59": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Three Hours to Every Hour",
+          "bn": "তিন সময় থেকে সব সময়ে"
+        },
+        "p": [
+          {
+            "en": "Wa idha balagha l-atfalu minkumu l-hulum: and when the children among you reach puberty. The preceding verse, 24:58, had the young of the house ask leave at three private hours and let them come and go freely for the rest of the day. This verse takes up those same children once they are children no longer. Its instruction is brief: fal-yasta'dhinu, then let them ask leave, as those before them asked leave. This time no hours are named.",
+            "bn": "ওয়া ইযা বালাগাল আতফালু মিনকুমুল হুলুম: আর তোমাদের শিশুরা যখন সাবালক হয়। এর আগের আয়াত ২৪:৫৮ ঘরের ছোটদের তিনটি নিভৃত সময়ে অনুমতি নিতে বলেছিল, দিনের বাকি সময় তাদের আসা-যাওয়া খোলা রেখেছিল। এ আয়াত কথা বলছে সেই শিশুদের নিয়েই, যখন তারা আর শিশু নেই। নির্দেশটা ছোট: ফাল-ইয়াসতা'যিনূ, তাহলে তারা যেন অনুমতি নেয়, যেমন তাদের আগের লোকেরা অনুমতি নিয়েছে। এবার কোনো সময়ের নাম নেই।"
+          },
+          {
+            "en": "The commentators spell out what that means. Al-Qurtubi sets the two stages side by side: children were told to ask at the three times and were left free otherwise; then, once they come of age, they are put under the same rule as grown men, asking leave at every time. At-Tabari relays it from Ibn 'Abbas (RA): whoever has come of age does not enter upon a man and his household except with leave, in every case. Al-Baghawi, as-Sa'di and al-Muyassar likewise say at all times.",
+            "bn": "এর মানে কী, তাফসীরকারেরা তা খুলে বলেন। কুরতুবী দুটি ধাপ পাশাপাশি রাখেন। শিশুদের বলা হয়েছিল তিনটি সময়ে অনুমতি নিতে, অন্য সময়ে তাদের ছাড় ছিল। তারপর সাবালক হলে তাদের উপর বড় পুরুষদের নিয়মই খাটে, অর্থাৎ সব সময়ে অনুমতি নেওয়া। তাবারী ইবন আব্বাস (রাঃ) থেকে একই কথা আনেন: যে সাবালক হয়েছে, সে কোনো অবস্থাতেই অনুমতি ছাড়া কোনো ব্যক্তি ও তার পরিবারের কাছে ঢোকে না। বাগাভী, সা'দী আর মুয়াসসারও বলেন, সব সময়ে।"
+          },
+          {
+            "en": "Nothing else in the home has moved. The rooms, the doors and the faces are the ones this child has always known. As-Sa'di draws the line simply: the detailed ruling of the three hours was for those below puberty, and after puberty there is only the asking of leave. What was once a rule for a few marked moments becomes the ordinary way of coming in to someone, kept by a person old enough to understand why it matters.",
+            "bn": "বাড়িতে আর কিছুই বদলায়নি। ঘরগুলো, দরজাগুলো, চেনা মুখগুলো সব আগের মতোই আছে। সা'দী সীমারেখাটা সহজ করে টানেন: তিনটি সময়ের বিস্তারিত বিধান ছিল নাবালকদের জন্য, সাবালক হওয়ার পর আছে শুধু অনুমতি নেওয়া। যা ছিল হাতে গোনা কয়েকটা সময়ের নিয়ম, তা-ই হয়ে গেল কারও কাছে যাওয়ার স্বাভাবিক রীতি। আর তা মেনে চলে এমন একজন, যার এখন বোঝার বয়স হয়েছে এর দাম কোথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far Does It Reach?",
+          "bn": "নিয়মটা কত দূর যায়?"
+        },
+        "p": [
+          {
+            "en": "Every time, then; but is any moment or any person left out? Here the commentators word things differently. At-Tabari is sweeping about the hours: let them not come in to you at any time except with leave, neither in the three hours of privacy nor outside them. 'Ata', whom he relays through Ibn Jurayj, is sweeping about the people: it is a duty on everyone, once they come of age, to ask leave of whoever it may be.",
+            "bn": "তাহলে সব সময়ে। কিন্তু কোনো মুহূর্ত বা কোনো মানুষ কি এর বাইরে থাকে? এখানে তাফসীরকারদের কথার ধরন আলাদা। সময়ের ব্যাপারে তাবারী কোনো ফাঁক রাখেন না: অনুমতি ছাড়া তারা যেন কোনো সময়েই তোমাদের কাছে না ঢোকে, নিভৃতির তিনটি সময়েও না, তার বাইরেও না। ইবন জুরাইজের সূত্রে তিনি আতার যে কথা আনেন, তা ফাঁক রাখে না মানুষের ব্যাপারে: সাবালক হলে সবার উপর ওয়াজিব অনুমতি নেওয়া, যার কাছেই যাওয়া হোক।"
+          },
+          {
+            "en": "Ibn Kathir words it with more distinctions. Asking leave becomes binding on them in every case, he writes, and then he explains what he means by that: with regard to people who are not their close kin, and with regard to the times when a couple is alone together, even outside the three hours. The three wordings are left here as they stand. On none of them may a grown son or daughter treat another person's private moment as open.",
+            "bn": "ইবন কাসীর কথাটা বলেন আরেকটু ভাগ করে। তিনি লেখেন, তাদের উপর সব অবস্থায় অনুমতি নেওয়া ওয়াজিব হয়ে যায়। তারপর ব্যাখ্যা করেন এর মানে কী: যারা তাদের নিকটাত্মীয় নয় তাদের বেলায়, আর স্বামী-স্ত্রী যখন একান্তে থাকেন সেই সময়গুলোতে, তিন সময়ের বাইরে হলেও। তিনজনের কথা এখানে যেমন আছে তেমনই রইল। তবে কারও কথাতেই বড় হয়ে যাওয়া ছেলে বা মেয়ে অন্যের নিভৃত মুহূর্তকে খোলা দরজা ভাবতে পারে না।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a saying of the Prophet ﷺ to the words of this verse. The hadith that explains asking leave in general is in Sahih al-Bukhari (6241), and its wording is given in the reflection on 24:27; its gist is that leave was laid down on account of what the eye may fall on. Read beside this verse, it suggests why growing up matters: whoever stands at the door now notices what there is to see, and understands it.",
+            "bn": "এখানে পড়া কোনো তাফসীরই এ আয়াতের কথাগুলোর সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয় না। অনুমতি নেওয়ার সাধারণ কারণ জানায় যে হাদীস, তা আছে সহীহ বুখারীতে (৬২৪১), আর তার পুরো কথা দেওয়া আছে ২৪:২৭ আয়াতের আলোচনায়। সারকথা এই: চোখ কোথায় গিয়ে পড়ে, সেই কারণেই অনুমতির বিধান। এ আয়াতের পাশে রেখে পড়লে আঁচ করা যায় বড় হওয়া কেন এত গুরুত্বের। দরজায় যে দাঁড়িয়ে, সে এখন খেয়াল করে, আর যা দেখে তা বোঝেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Are Those Before Them?",
+          "bn": "তাদের আগের লোকেরা কারা?"
+        },
+        "p": [
+          {
+            "en": "Kama sta'dhana lladhina min qablihim: as those before them asked leave. Who are they? At-Tabari answers from inside the family: the grown ones among a man's children and his relatives. Ibn Kathir carries the same sense from Sa'id ibn Jubayr. Al-Baghawi says, more broadly, the free and the grown. On this reading the newly grown are simply told to do what their elder brothers, sisters and cousins already do when they come to a door.",
+            "bn": "কামাসতা'যানাল্লাযীনা মিন কাবলিহিম: যেমন তাদের আগের লোকেরা অনুমতি নিয়েছে। তারা কারা? তাবারী উত্তর খোঁজেন পরিবারের ভেতরেই: ব্যক্তির সন্তান ও আত্মীয়দের মধ্যে যারা বড়। ইবন কাসীর সাঈদ ইবন জুবাইর থেকে একই অর্থ আনেন। বাগাভী আরও ব্যাপক করে বলেন, স্বাধীন ও বড়রা। এই অর্থে সদ্য বড় হওয়াদের সোজা কথায় বলা হচ্ছে, বড় ভাই, বোন, চাচাতো-মামাতো ভাইবোনেরা দরজায় এসে যা করে, তোমরাও তা-ই করো।"
+          },
+          {
+            "en": "As-Sa'di finds them on the page instead. They are the people addressed in 24:27, the believers told not to enter houses other than their own until they have asked leave and greeted those inside. On his reading the young now step into a rule the surah had already given to adults. Al-Baghawi also records another view, introduced only with it is said: that these are the people who were with Ibrahim, Musa and 'Isa (AS). He does not argue for it, and the difference is left open here.",
+            "bn": "সা'দী তাদের খুঁজে পান সূরার পাতাতেই। তারা হলেন ২৪:২৭ আয়াতে যাঁদের সম্বোধন করা হয়েছে, সেই মুমিনরা, যাঁদের বলা হয়েছে নিজেদের ঘর ছাড়া অন্য ঘরে অনুমতি না নিয়ে আর ঘরের লোককে সালাম না করে না ঢুকতে। তাঁর মতে সূরা বড়দের যে নিয়ম আগেই দিয়েছে, ছোটরা এখন তাতে শামিল হলো। বাগাভী 'বলা হয়' বলে আরেকটি মতও আনেন: এরা হলেন ইবরাহীম, মূসা ও ঈসা (আঃ)-এর সঙ্গে যাঁরা ছিলেন। এর পক্ষে তিনি কোনো যুক্তি দেন না, আর মতভেদটা এখানে খোলাই রইল।"
+          },
+          {
+            "en": "If the first reading is taken, the comparison asks something of the older ones too. The young are not handed a bare command; they are pointed to people they can watch. A household where the grown children and the parents walk in on each other unannounced has no such example to offer. The verse speaks to those who have just come of age, yet the word as quietly examines everyone who came of age before them.",
+            "bn": "প্রথম অর্থটা ধরলে তুলনাটা বড়দের কাছেও কিছু দাবি করে। ছোটদের হাতে শুধু হুকুম ধরিয়ে দেওয়া হয়নি, দেখিয়ে দেওয়া হয়েছে এমন মানুষ, যাদের দেখে শেখা যায়। যে বাড়িতে বড় ছেলেমেয়ে আর মা-বাবা একে অন্যের ঘরে সাড়া না দিয়েই ঢুকে পড়ে, সেখানে দেখানোর মতো কোনো নমুনা নেই। আয়াত কথা বলছে সদ্য সাবালক হওয়াদের নিয়ে। তবু 'যেমন' শব্দটা চুপচাপ যাচাই করে নেয় তাদেরও, যারা আগেই বড় হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At a Mother's Door",
+          "bn": "মায়ের দরজায় দাঁড়িয়ে"
+        },
+        "p": [
+          {
+            "en": "Does a grown man ask leave before going in to his own mother? Two early scholars tie this very verse to that question. Sa'id ibn al-Musayyab, in at-Tabari and al-Baghawi, says that a man asks leave of his mother, and that the verse was sent down about precisely this. Az-Zuhri, in al-Qurtubi, says the same: a man asks leave of his mother, and it was with this meaning that the verse came down.",
+            "bn": "বড় হয়ে যাওয়া ছেলে কি নিজের মায়ের কাছে যাওয়ার আগে অনুমতি নেবে? প্রথম যুগের দুজন আলেম ঠিক এই প্রশ্নের সঙ্গেই আয়াতটিকে জুড়ে দেন। তাবারী ও বাগাভীর বর্ণনায় সাঈদ ইবনুল মুসাইয়িব বলেন, মানুষ তার মায়ের কাছে যেতেও অনুমতি নেবে, আর আয়াতটি নাযিল হয়েছে এ নিয়েই। কুরতুবীর বর্ণনায় যুহরীও একই কথা বলেন: মানুষ তার মায়ের কাছে যেতে অনুমতি নেবে, আর এ অর্থেই আয়াতটি নাযিল হয়েছে।"
+          },
+          {
+            "en": "Hudhayfa (RA), in al-Baghawi, was asked the same thing: does a man seek leave of his mother? Yes, he answered; if he does not, he will see of her what he would dislike to see. These are reports from a Companion and two early scholars, not sayings of the Prophet ﷺ, and al-Baghawi gives Hudhayfa's answer here without a chain or a grading. The reflection on 24:27 touches the same question through 'Ata' and Ibn Mas'ud (RA).",
+            "bn": "বাগাভীর বর্ণনায় হুযাইফা (রাঃ)-কেও একই কথা জিজ্ঞেস করা হয়েছিল: মানুষ কি তার মায়ের কাছে যেতে অনুমতি নেবে? তিনি বললেন, হ্যাঁ। না নিলে সে মায়ের এমন কিছু দেখে ফেলবে, যা দেখা তার নিজেরই অপছন্দ। এগুলো একজন সাহাবী ও প্রথম যুগের দুজন আলেমের কথা, নবী ﷺ-এর হাদীস নয়। হুযাইফার উত্তরটি বাগাভী এখানে সনদ বা মান উল্লেখ না করেই এনেছেন। ২৪:২৭ আয়াতের আলোচনায় আতা ও ইবন মাসউদ (রাঃ)-এর সূত্রে একই প্রশ্ন ছুঁয়ে যাওয়া হয়েছে।"
+          },
+          {
+            "en": "The answer runs against instinct. She raised him, and hers is the one door at which he might feel that no leave is needed. These scholars heard the verse say otherwise. Her nearness to him does not cancel her right to be ready before she is seen, and his love for her is shown in the pause, not in skipping it. What holds at a mother's door will hold more easily at a sister's, a brother's or a grown child's.",
+            "bn": "উত্তরটা সহজাত ভাবনার উল্টো দিকে যায়। মা-ই তাকে বড় করেছেন। তাই মনে হতে পারে, অন্তত এই একটা দরজায় অনুমতি লাগে না। এই আলেমরা আয়াতটিতে শুনেছেন অন্য কথা। কাছের মানুষ বলে মায়ের এই হক মুছে যায় না যে, কেউ দেখার আগে তিনি নিজেকে গুছিয়ে নেবেন। আর মায়ের প্রতি ভালোবাসা প্রকাশ পায় ওই থামাটুকুতে, না থেমে ঢুকে পড়ায় নয়। মায়ের দরজায় যে আদব টেকে, বোন, ভাই বা বড় হয়ে যাওয়া সন্তানের দরজায় তা আরও সহজে টিকবে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, commenting on this verse together with 24:58, describes what this can look like for a man coming into his own house, where the women of his close family live. He is advised to make his presence felt, by clearing his throat or by the sound of his steps. It calls this preferable rather than obligatory, though mildly disliked to leave out, and cites Tafsir Mazhari for the reason: someone inside may not be ready to be seen, and even a remote chance of that calls for care.",
+            "bn": "মাআরিফুল কুরআন এ আয়াত ও ২৪:৫৮ একসঙ্গে আলোচনা করে দেখায়, নিজের যে বাড়িতে নিকটাত্মীয় নারীরা থাকেন, সেখানে ঢোকার সময় ব্যাপারটা কেমন হতে পারে। পরামর্শ হলো, গলা খাঁকারি দিয়ে বা পায়ের আওয়াজ করে নিজের উপস্থিতি জানান দেওয়া। কিতাবটির মতে এ কাজ ওয়াজিব নয়, উত্তম, তবে ছেড়ে দেওয়া হালকা মাকরূহ। কারণ হিসেবে তাফসীরে মাযহারীর উদ্ধৃতি দেয়: ভেতরে কেউ হয়তো দেখা দেওয়ার মতো অবস্থায় নেই। সম্ভাবনাটা দূরের হলেও সাবধান থাকা চাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Duty Changes Hands",
+          "bn": "দায়িত্ব এবার নিজের কাঁধে"
+        },
+        "p": [
+          {
+            "en": "A small word is missing here. In 24:58 the command was li-yasta'dhinkum, let them ask leave of you; in this verse it is fal-yasta'dhinu, let them ask leave. Al-Qurtubi notices that the you has gone and explains why it stood there before: children are not themselves addressed by the law, nor held to its acts of worship. So the earlier wording kept the elders in the sentence, and this one leaves the grown child alone with the command.",
+            "bn": "এখানে ছোট একটা শব্দ নেই। ২৪:৫৮ আয়াতে নির্দেশ ছিল লি-ইয়াসতা'যিনকুম, তারা যেন তোমাদের কাছে অনুমতি নেয়। এ আয়াতে আছে ফাল-ইয়াসতা'যিনূ, তারা যেন অনুমতি নেয়। 'তোমাদের' কথাটা যে নেই, কুরতুবী তা খেয়াল করেন, আর আগে কেন ছিল তার কারণও বলেন: শিশুরা নিজেরা শরীয়তের সম্বোধনের পাত্র নয়, ইবাদতের দায়ও তাদের উপর নেই। তাই আগের বাক্যে বড়রা ছিলেন। এই বাক্যে নির্দেশের সামনে বড় হয়ে যাওয়া সন্তান একা।"
+          },
+          {
+            "en": "As-Sa'di hears the earlier verse a little differently. Its words, no blame upon you nor upon them, show, he says, that the young child is addressed as well, just as the guardian is. Al-Qurtubi, then, has the child not yet addressed, and as-Sa'di has the child addressed beside the elder; both views are left standing. They meet at this verse. Until now a parent could be asked why a child had burst in. From now on the young man or woman answers for it.",
+            "bn": "সা'দী আগের আয়াতটি একটু অন্যভাবে শোনেন। তাঁর মতে 'তোমাদের উপর কোনো দোষ নেই, তাদের উপরও নেই' কথাটা দেখায়, অভিভাবকের মতো ছোট শিশুও সম্বোধনের মধ্যে আছে। তাহলে কুরতুবীর কাছে শিশু এখনো সম্বোধনের পাত্র নয়, আর সা'দীর কাছে বড়দের পাশাপাশি সেও সম্বোধিত। দুটি মতই এখানে বহাল রইল। এ আয়াতে এসে দুজন এক জায়গায় মেলেন। এতদিন শিশু হুট করে ঢুকে পড়লে জবাব চাওয়া যেত মা-বাবার কাছে। এখন থেকে জবাব দেবে সেই তরুণ বা তরুণী নিজে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taught Before It Is Owed",
+          "bn": "ওয়াজিব হওয়ার আগেই শেখানো"
+        },
+        "p": [
+          {
+            "en": "A habit owed at puberty cannot begin on that day. From the two verses together as-Sa'di draws the lesson that a child's guardian is charged with teaching knowledge and good manners, because God addressed the adults about the children's asking, and that cannot happen without teaching and training. Ma'arif al-Qur'an compares it with prayer, which a hadith has parents teach from the age of seven; that report is given in the reflection on 66:6.",
+            "bn": "যে অভ্যাস সাবালক হলে ওয়াজিব, তা ঠিক সেই দিন থেকে শুরু করা যায় না। দুই আয়াত মিলিয়ে সা'দী এই শিক্ষা নেন যে, শিশুকে দ্বীনের জ্ঞান ও আদব শেখানোর দায়িত্ব অভিভাবকের। কারণ শিশুদের অনুমতি নেওয়ার কথা আল্লাহ বলেছেন বড়দের সম্বোধন করে, আর শেখানো ও গড়ে তোলা ছাড়া তা সম্ভব নয়। মাআরিফুল কুরআন একে তুলনা করে নামাযের সঙ্গে, হাদীসে যা ৭ বছর বয়স থেকে শেখাতে বলা হয়েছে। হাদীসটি আছে ৬৬:৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "How early should it start? Al-Qurtubi relates that Abu Ishaq al-Fazari asked al-Awza'i what marks the child who is to ask leave. Four years, he said, and such a child does not go in to a woman until he has asked. Ibn Kathir relates, through al-Awza'i from Yahya ibn Abi Kathir, the two steps in order: the young boy asks leave of his parents at the three private hours, and once he comes of age he asks at every time. The figure is one scholar's answer; the verse names no age.",
+            "bn": "কত আগে শুরু করা উচিত? কুরতুবী বর্ণনা করেন, আবু ইসহাক আল-ফাযারী আওযাঈকে জিজ্ঞেস করেছিলেন, কোন বয়সের শিশু অনুমতি নেবে। তিনি বললেন, ৪ বছর, আর এমন শিশু অনুমতি না নিয়ে কোনো নারীর কাছে ঢুকবে না। ইবন কাসীর আওযাঈর সূত্রে ইয়াহইয়া ইবন আবী কাসীর থেকে দুটি ধাপ পরপর আনেন: ছোট ছেলে মা-বাবার কাছে অনুমতি নেবে নিভৃতির তিনটি সময়ে, আর সাবালক হলে সব সময়ে। বয়সের হিসাবটা একজন আলেমের উত্তর, আয়াত কোনো বয়স বলে না।"
+          },
+          {
+            "en": "As-Sa'di has a word for whoever does the teaching. When God gave the ruling in 24:58 He gave its reason with it, three times of privacy for you; so a teacher or preacher should join a ruling to its basis and its purpose, and not throw it down bare. A parent can do the same: knock, because people rest and change and wish to be ready. He adds that a child may be asked for ordinary help about the house, so long as it does not burden him.",
+            "bn": "যিনি শেখান, তাঁর জন্যও সা'দীর একটা কথা আছে। ২৪:৫৮ আয়াতে আল্লাহ বিধান দেওয়ার সঙ্গে কারণটাও বলে দিয়েছেন: এ তিনটি তোমাদের নিভৃতির সময়। তাই শিক্ষক বা ওয়ায়েযের উচিত বিধানের সঙ্গে তার দলিল আর উদ্দেশ্য জুড়ে দেওয়া, শুকনো হুকুম ছুড়ে না দেওয়া। মা-বাবাও তা পারেন: কড়া নাড়ো, কারণ মানুষ বিশ্রাম নেয়, কাপড় বদলায়, একটু গুছিয়ে নিতে চায়। তিনি আরও বলেন, শিশুকে ঘরের সাধারণ কাজে লাগানো যায়, যদি তা তার জন্য কষ্টকর না হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Is Childhood Over?",
+          "bn": "শৈশব ফুরায় কখন?"
+        },
+        "p": [
+          {
+            "en": "Al-hulum is the word for the bodily sign that childhood has ended. Al-Muyassar adds what it brings: the age at which a person is charged with the rulings of the faith. As-Sa'di says the sign itself is agreed upon, and every ruling tied to maturity takes effect with it; what is disputed is whether maturity can also be settled in other ways, such as by years. The ages the jurists named are set out in the reflection on 4:5 and 4:6.",
+            "bn": "আল-হুলুম হলো শৈশব শেষ হওয়ার শারীরিক লক্ষণের নাম। এর সঙ্গে কী আসে, মুয়াসসার তা যোগ করে: এই বয়সে মানুষের উপর শরীয়তের বিধান বর্তায়। সা'দী বলেন, লক্ষণটি নিয়ে সবাই একমত, আর সাবালকত্বের সঙ্গে বাঁধা প্রতিটি বিধান এতেই কার্যকর হয়। মতভেদ আছে অন্য কিছু দিয়ে, যেমন বয়সের হিসাব দিয়ে, সাবালকত্ব ধরা যায় কি না তা নিয়ে। ফকীহরা কোন কোন বয়সের কথা বলেছেন, তা আছে ৪:৫ ও ৪:৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The verse speaks only of children, though 24:58 had also named the bondservants of the household of that time. At-Tabari explains the silence: for them, old and young alike, the rule stayed at the three hours. 'Ata', as al-Qurtubi quotes him, makes the duty fall on all who come of age, free or bondservant. Both describe homes of their own age, and nothing here licenses holding any person in bondage today.",
+            "bn": "আয়াতে শুধু শিশুদের কথা আছে, অথচ ২৪:৫৮ সে যুগের ঘরের দাস-দাসীদের নামও নিয়েছিল। কেন এবার তাদের কথা নেই, তাবারী তা বোঝান: ছোট হোক বা বড়, তাদের বেলায় বিধান তিনটি সময়েই রয়ে গেছে। আর কুরতুবীর উদ্ধৃতিতে আতা বলেন, সাবালক হলে দায়িত্বটা সবার, স্বাধীন হোক বা দাস। দুজনেই নিজেদের যুগের ঘরের কথা বলছেন। আজ কোনো মানুষকে দাসত্বে রাখার অনুমতি এখানে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Verses, His Knowledge",
+          "bn": "তাঁর আয়াত, তাঁর জ্ঞান"
+        },
+        "p": [
+          {
+            "en": "Thus does Allah make clear to you His verses. The verse before ended almost word for word the same, but said the verses; here they are His. The commentaries read here do not explain the change, so it is only noted. At-Tabari takes His verses as His rulings and the laws of His religion, made clear just as He made clear the matter of these children. Al-Baghawi first says His proofs, then records another view: His rulings.",
+            "bn": "এভাবেই আল্লাহ তোমাদের জন্য তাঁর আয়াতগুলো স্পষ্ট করেন। আগের আয়াতের শেষটাও প্রায় হুবহু এমন, শুধু সেখানে ছিল 'আয়াতগুলো', আর এখানে 'তাঁর আয়াতগুলো'। এখানে পড়া তাফসীরগুলো এই বদলের কোনো ব্যাখ্যা দেয় না, তাই শুধু উল্লেখ করা হলো। তাবারীর মতে এর অর্থ তাঁর বিধান ও তাঁর দ্বীনের শরীয়ত, যা তিনি এই শিশুদের ব্যাপারটার মতোই স্পষ্ট করে দেন। বাগাভী প্রথমে বলেন তাঁর প্রমাণগুলো, তারপর আরেকটি মত আনেন: তাঁর বিধান।"
+          },
+          {
+            "en": "And Allah is Knowing, Wise: Knowing what sets His creation right, says at-Tabari, and Wise in how He directs it. He who knows what lies behind every closed door asks the grown child to stop at it. The rule is there so that members of a family guard each other. It gives no licence to spy on a son or daughter, to shame them for growing up, or to hold them under suspicion. After it, 24:60 turns to an easing for women in old age.",
+            "bn": "আর আল্লাহ সর্বজ্ঞ, প্রজ্ঞাময়। তাবারীর কথায়, কিসে তাঁর সৃষ্টির কল্যাণ তা তিনি জানেন, আর সৃষ্টি পরিচালনায় তিনি প্রজ্ঞাময়। প্রতিটি বন্ধ দরজার ওপাশে কী আছে তা যিনি জানেন, তিনিই বড় হওয়া সন্তানকে দরজায় থামতে বলছেন। পরিবারের লোক যেন একে অন্যকে আগলে রাখে, নিয়মটা সেজন্যই। ছেলে বা মেয়ের উপর গোয়েন্দাগিরি করা, বড় হয়ে ওঠা নিয়ে তাকে লজ্জা দেওয়া বা সন্দেহের চোখে রাখার কোনো অনুমতি এতে নেই। এর পরে ২৪:৬০ আসে বয়স্ক নারীদের জন্য এক সহজতা নিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "24:60": {
     "sections": [
       {

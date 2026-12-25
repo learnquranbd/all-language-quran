@@ -66547,6 +66547,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not let a laugh decide for you: the news that you will be made again after your body has come apart is about you, so hear it in earnest.",
     "lessonBn": "হাসিঠাট্টাকে আপনার হয়ে সিদ্ধান্ত নিতে দেবেন না। শরীর ছড়িয়ে যাওয়ার পর আবার আপনাকে গড়া হবে, এ খবর আপনারই। তাই মন দিয়ে শুনুন।"
+  },
+  "24:59": {
+    "reflectionEn": "One day the child who has run in and out of every room is a child no longer. The house is the same, and so are the people in it, yet Allah now asks for something new: pause, and ask leave, as the grown ones do. Until now it was needed at three quiet hours. From here on the asking is theirs at any hour, even at a mother's door. This is not coldness. It is how a family tells one of its own: you are grown now, and our rest is in your keeping, as yours is in ours. The verse points the young to those before them, so someone must already be doing it. When I come to a familiar door, what do they learn from me?",
+    "reflectionBn": "যে শিশু এতদিন সব ঘরে দৌড়ে ঢুকেছে আর বেরিয়েছে, একদিন সে আর শিশু থাকে না। বাড়ি সেই একই, মানুষগুলোও একই। তবু আল্লাহ এবার নতুন কিছু চাইছেন: থামো, অনুমতি নাও, বড়রা যেমন নেয়। এতদিন তা লাগত তিনটি নিরিবিলি সময়ে। এখন থেকে অনুমতি চাওয়াটা তার নিজের, যেকোনো সময়ে, মায়ের দরজাতেও। এতে সম্পর্ক শীতল হয় না। পরিবার এভাবেই নিজের একজনকে জানিয়ে দেয়: তুমি এখন বড় হয়েছ, আমাদের বিশ্রামের আমানত তোমার কাছে, তোমারটাও আমাদের কাছে। আয়াতটি ছোটদের দেখিয়ে দেয় তাদের আগের মানুষদের দিকে। তার মানে কাউকে আগে থেকেই কাজটা করে দেখাতে হবে। চেনা দরজার সামনে এসে আমি যা করি, তা দেখে ওরা কী শেখে?",
+    "pointsEn": [
+      "Do I still walk in on my mother, father, brother or sister without a word, only because I always have?",
+      "Who in my house is learning how to open a door by watching me?",
+      "When I teach a child a rule, do I give the reason with it, or only the rule?",
+      "Is there a young person near me whose growing up I have met with teasing or suspicion instead of respect?",
+      "Which duty did my parents once carry on my behalf that is now mine to carry?"
+    ],
+    "pointsBn": [
+      "মা, বাবা, ভাই বা বোনের ঘরে আমি কি এখনো কিছু না বলেই ঢুকে পড়ি, শুধু বরাবর তা-ই করে এসেছি বলে?",
+      "আমার বাড়িতে কে আমাকে দেখে দেখে দরজা খোলার আদব শিখছে?",
+      "কোনো শিশুকে নিয়ম শেখানোর সময় আমি কি কারণটাও বলি, নাকি শুধু নিয়মটাই শুনিয়ে দিই?",
+      "আমার কাছের এমন কোনো কিশোর বা কিশোরী কি আছে, যার বড় হয়ে ওঠাকে আমি সম্মান না দিয়ে ঠাট্টা বা সন্দেহ দিয়ে নিয়েছি?",
+      "কোন দায়িত্ব একসময় মা-বাবা আমার হয়ে বহন করতেন, যা এখন আমার নিজের?"
+    ],
+    "lessonEn": "When children grow up, asking leave becomes their own to keep, at any hour and even at a parent's door; teach it early, explain why, and let them see you do it first.",
+    "lessonBn": "সন্তান বড় হলে অনুমতি নেওয়ার আদব তার নিজের হয়ে যায়, যেকোনো সময়ে, মা-বাবার দরজাতেও। আগেভাগে শেখান, কারণটা বুঝিয়ে বলুন, আর আগে নিজে করে দেখান।"
   }
 };
 
