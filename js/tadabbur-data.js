@@ -71343,6 +71343,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Bring the orphan close and keep the account honest: do what is best for those in your care, and remember that Allah knows who spoils and who sets right.",
     "lessonBn": "এতিমকে কাছে টানুন, আর হিসাবটা রাখুন পরিষ্কার। যারা আপনার দায়িত্বে আছে, তাদের জন্য যা সবচেয়ে ভালো তা-ই করুন। মনে রাখুন, কে নষ্ট করে আর কে ঠিক করে, আল্লাহ তা জানেন।"
+  },
+  "84:19": {
+    "reflectionEn": "Four Arabic words answer the oaths: you will surely pass from stage to stage. I hardly need it proved to me. The child I was is gone, and so is the year I thought would never end. Some stages I walked into gladly; others carried me in without asking. The verse does not tell me why this one came, or how long it will last. It tells me that it is a stage, and that others come after it. If today is easy, I can give thanks without clutching it. If today is hard, I can ask my Lord for help with this one stretch, and take the next step towards Him. What would change if I stopped treating this stage as my home?",
+    "reflectionBn": "শপথগুলোর জবাব আসে আরবি চারটি শব্দে: তোমরা অবশ্যই এক ধাপ থেকে আরেক ধাপে পৌঁছাবে। কথাটা আমার কাছে প্রমাণ করার তেমন দরকার পড়ে না। যে শিশু আমি ছিলাম, সে আর নেই। যে বছরটা কোনোদিন ফুরাবে না ভেবেছিলাম, সেটাও চলে গেছে। কিছু ধাপে আমি খুশিমনে পা রেখেছি, আবার কিছু ধাপ আমাকে জিজ্ঞেস না করেই টেনে নিয়ে গেছে। আজকের ধাপটা কেন এলো, কতদিন থাকবে, আয়াত তা বলে না। শুধু বলে, এটা একটা ধাপ, আর এর পরেও ধাপ আছে। আজ যদি সহজ হয়, আঁকড়ে না ধরেও শুকরিয়া আদায় করতে পারি। আজ যদি কঠিন হয়, এই পথটুকুর জন্য রবের কাছে সাহায্য চাইতে পারি, আর তাঁর দিকে পরের পা ফেলতে পারি। এই ধাপকে নিজের স্থায়ী ঘর ভাবা ছেড়ে দিলে আমার কী কী বদলাত?",
+    "pointsEn": [
+      "Which stage am I in now, and what am I assuming about it that the last one should have cured me of?",
+      "When a stage was taken from me before I was ready, what did I say to my Lord about it?",
+      "Is the good I am doing today leading me towards a greater good, or has some small wrong begun to lead me further?",
+      "Who near me is in a hard stage, and could use my company more than my explanations?",
+      "What have I set aside for the stages that begin when this life ends?"
+    ],
+    "pointsBn": [
+      "আমি এখন কোন ধাপে আছি? এ ধাপ নিয়ে এমন কী ধরে বসে আছি, যে ভুল আগের ধাপেই ভেঙে যাওয়ার কথা ছিল?",
+      "আমি তৈরি হওয়ার আগেই যখন কোনো ধাপ আমার কাছ থেকে নিয়ে নেওয়া হয়েছে, তখন রবকে তা নিয়ে আমি কী বলেছিলাম?",
+      "আজ যে ভালো কাজটা করছি, তা কি আমাকে আরও বড় ভালোর দিকে নিচ্ছে? নাকি ছোট কোনো অন্যায় আমাকে আরও দূরে টেনে নিতে শুরু করেছে?",
+      "আমার কাছের কে এখন কঠিন ধাপে আছে, যার আমার ব্যাখ্যার চেয়ে আমার সঙ্গ বেশি দরকার?",
+      "এ জীবন শেষ হলে যে ধাপগুলো শুরু হবে, তার জন্য আমি কী জমিয়ে রেখেছি?"
+    ],
+    "lessonEn": "Whatever stage you are in, ease or hardship, hold it as a stage and not as home: turn to the One who moves you through it, and prepare for the stages after death.",
+    "lessonBn": "স্বস্তি হোক বা কষ্ট, যে ধাপেই থাকুন, তাকে ধাপ হিসেবেই নিন, স্থায়ী ঘর ভাববেন না। যিনি আপনাকে এর ভেতর দিয়ে নিয়ে চলেছেন তাঁর দিকে ফিরুন, আর মৃত্যুর পরের ধাপগুলোর প্রস্তুতি নিন।"
   }
 };
 

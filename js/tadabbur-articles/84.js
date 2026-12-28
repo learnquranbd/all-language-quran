@@ -1211,6 +1211,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "84:19": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words, One Long Road",
+          "bn": "চারটি শব্দ, দীর্ঘ এক পথ"
+        },
+        "p": [
+          {
+            "en": "La-tarkabunna tabaqan 'an tabaq: you will surely pass from stage to stage. The Arabic is four words, and as-Sa'di names their place: this is the thing sworn to, the answer to the oaths by the glow, the night and the full moon in 84:16, 84:17 and 84:18. Ma'arif al-Qur'an derives the verb from rukub, to mount, and explains tabaq as a stage. People keep mounting stage after stage, it says, and never remain in the same condition all the time.",
+            "bn": "লাতারকাবুন্না তাবাকান আন তাবাক: তোমরা অবশ্যই এক ধাপ থেকে আরেক ধাপে পৌঁছাবে। আরবিতে শব্দ মাত্র চারটি। এর জায়গাটা সা'দী চিনিয়ে দেন: শপথ করা হয়েছে এ কথার উপরেই। ৮৪:১৬, ৮৪:১৭ ও ৮৪:১৮ আয়াতে গোধূলির লালিমা, রাত আর পূর্ণ চাঁদের যে শপথ, এটাই তার জবাব। মাআরিফুল কুরআন বলে, ক্রিয়াটি এসেছে রুকূব থেকে, অর্থ আরোহণ করা, আর তাবাক মানে ধাপ। মানুষ একের পর এক ধাপে উঠতে থাকে, সব সময় এক অবস্থায় কখনোই থাকে না।"
+          },
+          {
+            "en": "Al-Baghawi settles the small word between the two nouns in a line: 'an here means after. One of al-Qurtubi's parsings makes the phrase a stage that passes beyond another stage. The verse itself names no stage and gives no number. The commentators fill it in, and they differ on two questions: who is being spoken to, and what the stages are. The reflection on 84:18 sums up both in brief; this one adds the answers and the names it leaves out.",
+            "bn": "দুই তাবাকের মাঝখানের ছোট্ট শব্দটির অর্থ বাগাভী এক কথায় বলে দেন: এখানে আন মানে পরে। কুরতুবীর একটি বিশ্লেষণে কথাটি দাঁড়ায় এমন এক ধাপ, যা আরেক ধাপকে পেরিয়ে যায়। আয়াত নিজে কোনো ধাপের নাম বলে না, কোনো সংখ্যাও দেয় না। সেই জায়গাটা ভরেছেন তাফসীরকারেরা, আর তাঁদের মতভেদ দুটি প্রশ্নে: কথাটা কাকে বলা হচ্ছে, আর ধাপগুলো কী। ৮৪:১৮ আয়াতের লেখায় দুটোরই সংক্ষিপ্ত সার আছে। যেসব উত্তর ও নাম সেখানে আসেনি, এ লেখা সেগুলো যোগ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Arabs Called Tabaq",
+          "bn": "আরবরা যাকে তাবাক বলত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gathers the uses of the word. Its sense here is hal, a state, and he quotes al-Aqra' ibn Habis of Tamim, who says in a line of verse that he has tasted whatever time has to give, and that one tabaq has driven him on to another. The word is also said of a crowd of people or a swarm of locusts. Al-'Abbas (RA), praising the Prophet ﷺ in verse, uses it for a generation of people.",
+            "bn": "শব্দটির নানা ব্যবহার কুরতুবী এক জায়গায় জড়ো করেন। এখানে এর অর্থ হাল, মানে অবস্থা। প্রমাণ হিসেবে তিনি তামীম গোত্রের আকরা ইবন হাবিসের একটি পঙক্তি আনেন। কবি বলছেন, সময়ের যা কিছু দেওয়ার আছে সবই তিনি চেখে দেখেছেন, আর এক তাবাক তাঁকে তাড়িয়ে নিয়ে গেছে আরেক তাবাকের দিকে। একদল মানুষ বা এক ঝাঁক পঙ্গপালকেও তাবাক বলা হয়। আব্বাস (রাঃ) নবী ﷺ-এর প্রশংসায় বলা কবিতায় শব্দটি এনেছেন মানুষের এক প্রজন্ম অর্থে।"
+          },
+          {
+            "en": "There is a darker use, and at-Tabari ends his comment on the verse with it. The Arabs say that a man has fallen into banat tabaq, the daughters of tabaq, when he has fallen into a severe affair. Al-Qurtubi adds that a grave calamity is called umm tabaq, and he traces the expression to snakes, because a snake coils itself up.",
+            "bn": "শব্দটির একটা অন্ধকার ব্যবহারও আছে, আয়াতের আলোচনা তাবারী শেষ করেন সেটি দিয়েই। কেউ কঠিন বিপাকে পড়লে আরবরা বলে, সে বানাতু তাবাকের মধ্যে পড়েছে, অর্থাৎ তাবাকের কন্যাদের মধ্যে। কুরতুবী যোগ করেন, বড় বিপদকে বলা হয় উম্মু তাবাক। তাঁর মতে কথাটির গোড়ায় আছে সাপ, কারণ সাপ কুণ্ডলী পাকিয়ে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Vowel, Two Addressees",
+          "bn": "এক হরকত, দুই সম্বোধন"
+        },
+        "p": [
+          {
+            "en": "Two readings are transmitted, and one vowel separates them. With a fatha the address is to one person; with a damma it is to people as a whole. Who read each, which of them at-Tabari and others preferred, and the sound report from Ibn 'Abbas in al-Bukhari (4940) are all in the reflection on 84:18. As-Sa'di and al-Muyassar explain the verse with the words O people. This reflection takes no side.",
+            "bn": "পাঠ দুটি, আর তাদের আলাদা করে একটিমাত্র হরকত। যবর দিয়ে পড়লে সম্বোধন একজনকে, পেশ দিয়ে পড়লে সব মানুষকে। কোন পাঠ কার, তাবারী ও অন্যরা কোনটি পছন্দ করেছেন, আর বুখারীতে (৪৯৪০) ইবন আব্বাস (রাঃ) থেকে আসা সহীহ বর্ণনাটি, সবই আছে ৮৪:১৮ আয়াতের লেখায়। সা'দী ও মুয়াসসার আয়াতটির ব্যাখ্যা করেন ‘হে মানুষ’ বলে। এ লেখা কোনো পক্ষ নিচ্ছে না।"
+          },
+          {
+            "en": "The singular is first explained as you, O Muhammad. Al-Qurtubi records another way to hear the same vowel, under it is said: you, O human being, will pass through state after state, from being a drop, a clot and a lump of flesh to being alive and dead, rich and poor. The one addressed is then the human being of 84:6, who toils towards his Lord, and that noun, he says, means people.",
+            "bn": "একজনকে সম্বোধনের প্রথম ব্যাখ্যা হলো: হে মুহাম্মাদ, আপনি। একই হরকত অন্যভাবেও শোনা যায়, কুরতুবী তা আনেন ‘বলা হয়’ কথাটি দিয়ে: হে মানুষ, তুমি অবস্থার পর অবস্থা পার হবে। ছিলে শুক্রবিন্দু, জমাট রক্ত, মাংসপিণ্ড, তারপর জীবিত ও মৃত, ধনী ও গরিব। তখন সম্বোধন ৮৪:৬ আয়াতের সেই মানুষকে, যে তার রবের দিকে খেটে চলেছে। কুরতুবী বলেন, সেখানে শব্দটির অর্থ সব মানুষ।"
+          },
+          {
+            "en": "The explanation with the longest list of names in at-Tabari does not say which stage is meant. It is simply state after state, and he carries it from Ibn 'Abbas, 'Ikrimah, al-Hasan, Murrah, Sa'id, Mujahid, Qatadah and ad-Dahhak. From Ibn 'Abbas, al-Hasan, Qatadah and ad-Dahhak he also has station after station, and from Mujahid affair after affair. These words leave the stages open. The answers below name them.",
+            "bn": "তাবারীতে যে ব্যাখ্যার সঙ্গে সবচেয়ে বেশি নাম আছে, তা কোন ধাপ সেটা বলে না। কথাটা শুধু এই: অবস্থার পর অবস্থা। তিনি এটি আনেন ইবন আব্বাস (রাঃ), ইকরিমা, হাসান, মুররা, সাঈদ, মুজাহিদ, কাতাদা ও দাহহাক থেকে। ইবন আব্বাস (রাঃ), হাসান, কাতাদা ও দাহহাক থেকে তিনি আরও আনেন মনযিলের পর মনযিল, আর মুজাহিদ থেকে বিষয়ের পর বিষয়। এসব কথায় ধাপগুলো খোলা থাকে। নিচের উত্তরগুলো সেগুলোর নাম বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heavens, or the Sky Itself",
+          "bn": "আসমানের পর আসমান, নাকি আকাশ"
+        },
+        "p": [
+          {
+            "en": "Among those who heard the Prophet ﷺ addressed, some took the stages to be the heavens. At-Tabari reports this from al-Hasan and Abu al-'Aliyah through Qatadah, from Masruq, from ash-Sha'bi, and from 'Abdullah, whose wording is heaven above heaven. Al-Baghawi names ash-Sha'bi and Mujahid, and quotes al-Kalbi: you ascend through them. He also allows a related sense, degree after degree and rank after rank in nearness to Allah, and al-Qurtubi gives similar words under ash-Sha'bi's name. Ibn Kathir's note on this view is in the reflection on 84:18.",
+            "bn": "যাঁরা মনে করেন কথাটা নবী ﷺ-কে বলা, তাঁদের কেউ কেউ ধাপ বলতে বুঝেছেন আসমানগুলোকে। তাবারী এ মত আনেন কাতাদার সূত্রে হাসান ও আবুল আলিয়া থেকে, আরও আনেন মাসরূক, শা'বী আর আবদুল্লাহ থেকে। আবদুল্লাহর শব্দ হলো আসমানের উপর আসমান। বাগাভী নাম করেন শা'বী ও মুজাহিদের, আর কালবীর কথা উদ্ধৃত করেন: আপনি সেগুলোতে আরোহণ করবেন। কাছাকাছি আরেকটি অর্থের সুযোগও তিনি রাখেন: আল্লাহর নৈকট্যে স্তরের পর স্তর, মর্যাদার পর মর্যাদা। কুরতুবী প্রায় একই কথা আনেন শা'বীর নামে। এ মত নিয়ে ইবন কাসীরের মন্তব্যটি আছে ৮৪:১৮ আয়াতের লেখায়।"
+          },
+          {
+            "en": "A different view looks at the sky itself. At-Tabari carries it from Ibn Mas'ud: the sky is now like oil, now split. Al-Baghawi passes the view on under it is said, without a name. Al-Qurtubi links it to the states in which Allah describes the sky, its splitting and its rolling up among them. The surah opens on that very scene, in 84:1.",
+            "bn": "আরেকটি মত তাকায় খোদ আকাশের দিকে। তাবারী তা বর্ণনা করেন ইবন মাসউদ (রাঃ) থেকে: আকাশ কখনো হবে তেলের মতো, কখনো ফেটে যাবে। বাগাভী মতটি আনেন ‘বলা হয়’ বলে, কারও নাম না নিয়ে। কুরতুবী একে মেলান আকাশের সেই অবস্থাগুলোর সঙ্গে, যার বর্ণনা আল্লাহ দিয়েছেন। তার মধ্যে আছে আকাশের ফেটে যাওয়া আর গুটিয়ে যাওয়া। এ সূরা শুরুই হয় সেই দৃশ্য দিয়ে, ৮৪:১ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nursling, Youth, Old Man",
+          "bn": "দুধের শিশু থেকে বৃদ্ধ"
+        },
+        "p": [
+          {
+            "en": "Another group of answers stays with ordinary life. 'Ikrimah's, in al-Baghawi's wording, is a ladder of ages: a nursling, then weaned, then a boy, then a youth, then an old man. Al-Hasan's pairs, such as ease and hardship, are in the reflection on 84:18. 'Ata' says: once poor, once rich. Makhul counts by twenty years. In each such span, as Ibn Kathir has it, you bring about something you were not upon before; in al-Qurtubi's wording, you find it.",
+            "bn": "আরেক গুচ্ছ উত্তর থাকে সাধারণ জীবনের ভেতরেই। বাগাভীর বর্ণনায় ইকরিমার উত্তর বয়সের এক সিঁড়ি: দুধের শিশু, তারপর দুধ ছাড়া শিশু, তারপর বালক, তারপর যুবক, তারপর বৃদ্ধ। হাসানের জোড়াগুলো, যেমন কষ্ট ও স্বস্তি, আছে ৮৪:১৮ আয়াতের লেখায়। আতা বলেন: কখনো গরিব, কখনো ধনী। মাকহুল হিসাব করেন বিশ বছর ধরে। ইবন কাসীরের শব্দে, প্রতি বিশ বছরে তোমরা এমন কিছু ঘটাও যা আগে তোমাদের মধ্যে ছিল না। কুরতুবীর শব্দে, তোমরা এমন কিছু পাও।"
+          },
+          {
+            "en": "As-Sa'di and al-Muyassar begin earlier and end later, from the drop to the raising; the stages of the womb belong to 22:5 and its reflection. After birth as-Sa'di counts a newborn and a child, then a child who can tell things apart, then a person for whom the pen of responsibility runs, with command and prohibition, then death, raising and recompense for deeds. In his list growing up means becoming answerable, and death is a stage but not the last.",
+            "bn": "সা'দী ও মুয়াসসার শুরু করেন আরও আগে, শেষ করেন আরও পরে, শুক্রবিন্দু থেকে পুনরুত্থান পর্যন্ত। মায়ের গর্ভের ধাপগুলোর জায়গা ২২:৫ আয়াত ও তার লেখায়। জন্মের পর সা'দী গোনেন নবজাতক, শিশু, তারপর ভালোমন্দ চিনতে পারা শিশু। এরপর সেই মানুষ, যার উপর দায়িত্বের কলম চলে, সঙ্গে আদেশ ও নিষেধ। তারপর মৃত্যু, পুনরুত্থান আর আমলের প্রতিদান। তাঁর তালিকায় বড় হওয়া মানে জবাবদিহির যোগ্য হওয়া, আর মৃত্যু একটা ধাপ, কিন্তু শেষ ধাপ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Stages Beyond the Grave",
+          "bn": "কবরের ওপারের ধাপগুলো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own choice is told in the reflection on 84:18. In short, he holds that the Prophet ﷺ is addressed and all people are meant, and that the states are the hardships and terrors of the Day of Resurrection. That preference is his. Al-Baghawi, explaining the damma, also speaks of affair after affair in the standing of the Resurrection, where conditions turn people about until their state in the Hereafter differs from their state in this world.",
+            "bn": "তাবারীর নিজের পছন্দের কথা বলা আছে ৮৪:১৮ আয়াতের লেখায়। সংক্ষেপে তাঁর মত, সম্বোধন নবী ﷺ-কে, কিন্তু উদ্দেশ্য সব মানুষ, আর অবস্থাগুলো হলো কিয়ামতের দিনের নানা কষ্ট ও ভয়াবহতা। এ পছন্দ তাঁর নিজের। পেশের পাঠ ব্যাখ্যা করতে গিয়ে বাগাভীও বলেন কিয়ামতের ময়দানে একের পর এক বিষয়ের কথা। সেখানে অবস্থাগুলো মানুষকে ওলটপালট করে দেবে, ফলে দুনিয়ায় তারা যে হালে ছিল আখিরাতে আর সেই হালে থাকবে না।"
+          },
+          {
+            "en": "Through 'Amr ibn Dinar, al-Baghawi reports from Ibn 'Abbas: hardships and the terrors of death, then the raising, then the presentation. Muqatil says death, then life. Ibn Zayd, in at-Tabari, says the Hereafter after the first life. Ma'arif al-Qur'an, commenting on this passage, answers those who assume that death or the grave is the final stage: the grave is only a waiting room before the far larger world to come.",
+            "bn": "আমর ইবন দীনারের সূত্রে বাগাভী ইবন আব্বাস (রাঃ) থেকে আনেন: কষ্ট আর মৃত্যুর ভয়াবহতা, তারপর পুনরুত্থান, তারপর আল্লাহর সামনে পেশ হওয়া। মুকাতিল বলেন: মৃত্যু, তারপর জীবন। তাবারীর বর্ণনায় ইবন যায়দ বলেন: প্রথম জীবনের পর আখিরাত। কেউ কেউ ধরে নেয়, মৃত্যু বা কবরই শেষ ধাপ। এ আয়াতগুলোর আলোচনায় মাআরিফুল কুরআন তাদের জবাব দেয়: কবর কেবল এক অপেক্ষার ঘর, সামনে আছে এর চেয়ে অনেক বড় এক জগৎ।"
+          },
+          {
+            "en": "Sa'id ibn Jubayr sees ranks exchanged. In Ibn Kathir's report, some whose standing was low in this world rise in the Hereafter, and others who were noble in this world are brought low there. He names no one, so the saying cannot be used to guess the end of anyone we know. It does take away the habit of reading a person's worth before Allah from the step they happen to stand on today.",
+            "bn": "সাঈদ ইবন জুবাইর এখানে দেখেন মর্যাদার অদলবদল। ইবন কাসীরের বর্ণনায় তিনি বলেন, দুনিয়ায় যাদের অবস্থান ছিল নিচু, এমন কিছু লোক আখিরাতে উপরে উঠবে। আবার দুনিয়ায় সম্ভ্রান্ত ছিল, এমন কিছু লোক সেখানে নিচে নামবে। তিনি কারও নাম করেননি, তাই চেনা কোনো মানুষের পরিণতি আন্দাজ করতে এ কথা খাটানো যায় না। তবে একটা অভ্যাস এতে ভাঙে: কেউ আজ যে সিঁড়িতে দাঁড়িয়ে, তা দেখে আল্লাহর কাছে তার দাম মাপা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Walking Where Others Walked",
+          "bn": "অন্যদের চলা পথে হাঁটা"
+        },
+        "p": [
+          {
+            "en": "Some heard in the verse the ways of earlier peoples. As-Suddi, in Ibn Kathir, says: the deeds of those before you, stage after stage. Abu 'Ubaydah, in al-Baghawi, says: the ways of those before you and their states. Al-Qurtubi also lists the way of those before you among the possible senses. These sayings are addressed to the listener. Neither they nor the verse license anything against any living person or community.",
+            "bn": "কেউ কেউ আয়াতটিতে শুনেছেন আগের যুগের মানুষদের পথের কথা। ইবন কাসীরের বর্ণনায় সুদ্দী বলেন: তোমাদের আগের লোকদের কাজ, ধাপের পর ধাপ। বাগাভীর বর্ণনায় আবু উবাইদা বলেন: তোমাদের আগের লোকদের পথ আর তাদের অবস্থা। সম্ভাব্য অর্থগুলোর মধ্যে কুরতুবীও আগের লোকদের পথের কথা রাখেন। এসব কথা বলা হয়েছে শ্রোতাকেই। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এসব কথায় নেই, আয়াতটিতেও নেই।"
+          },
+          {
+            "en": "Al-Qurtubi keeps a further reading, under it is said. Whoever is upon something sound, it calls him to something sound above it, and whoever is upon corruption, it calls him to a corruption above it, because everything runs towards its like. Here a stage is more than something that happens to a person. The deed I settle into today is already leaning towards the next, and I can still choose which way it leans.",
+            "bn": "‘বলা হয়’ বলে কুরতুবী আরও একটি অর্থ রেখে যান। কেউ ভালোর উপর থাকলে সেই ভালো তাকে ডাকে তার চেয়ে উঁচু ভালোর দিকে। আর কেউ মন্দের উপর থাকলে সেই মন্দ তাকে ডাকে আরও বড় মন্দের দিকে। কারণ প্রতিটি জিনিস ছোটে নিজের মতো জিনিসের দিকেই। এ অর্থে ধাপ মানে শুধু মানুষের উপর এসে পড়া কোনো ঘটনা নয়। আজ যে কাজে আমি থিতু হচ্ছি, সে এর মধ্যেই পরের কাজটার দিকে ঝুঁকে আছে। কোন দিকে ঝুঁকবে, তা বেছে নেওয়ার সময় এখনো আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Moved by a Hand Not Ours",
+          "bn": "যে হাত আমাদের নয়"
+        },
+        "p": [
+          {
+            "en": "What does all this changing show? As-Sa'di's answer, that Allah alone is the One to be worshipped and that the servant is poor and powerless, is in the reflection on 84:18. The same sentence says how Allah manages His servants: by His wisdom and His mercy. Al-Qurtubi passes on a saying of the wise: whoever is in one state today and in another tomorrow should know that his affairs are managed by someone other than himself.",
+            "bn": "এত বদল আসলে কী দেখায়? সা'দীর উত্তর, ইবাদতের যোগ্য একমাত্র আল্লাহ, আর বান্দা অভাবী ও অসহায়। তা আছে ৮৪:১৮ আয়াতের লেখায়। আল্লাহ বান্দাদের কীভাবে চালান, সা'দীর একই বাক্যে সে কথাও আছে: নিজের প্রজ্ঞা ও রহমত দিয়ে। কুরতুবী জ্ঞানীদের একটি কথা শোনান: যে আজ এক অবস্থায় আর কাল আরেক অবস্থায়, সে জেনে রাখুক, তার সব বিষয়ের ব্যবস্থা অন্য কারও হাতে।"
+          },
+          {
+            "en": "He also relates that Abu Bakr al-Warraq was asked for the proof that this world has a Maker. The answer was a list: the turning of states, the failing of strength, the weakening of the limbs, the overpowering of intention, the undoing of resolve. Each item can be checked at home. I was strong, and then I was not; I had made up my mind, and it came apart.",
+            "bn": "তিনি আরও জানান, আবু বকর ওয়াররাককে জিজ্ঞেস করা হয়েছিল, এ জগতের যে একজন স্রষ্টা আছেন তার প্রমাণ কী। জবাবে তিনি কয়েকটি জিনিস গুনে দেন: অবস্থার বদল, শক্তির ফুরিয়ে যাওয়া, হাত-পায়ের দুর্বলতা, নিয়তের হার মানা, পাকা সিদ্ধান্তের ভেঙে যাওয়া। এর প্রতিটিই ঘরে বসে মিলিয়ে দেখা যায়। আমার জোর ছিল, পরে আর রইল না। মন ঠিক করে ফেলেছিলাম, তবু তা টিকল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Your Stage Is Hard",
+          "bn": "আপনার ধাপটা যদি কঠিন হয়"
+        },
+        "p": [
+          {
+            "en": "Someone will reach this verse in the middle of a hard stage: an illness, a debt, a grief. The verse does not say why it came, and this reflection will not guess. Al-Hasan's list runs both ways, ease after hardship and hardship after ease, so it promises no date. What the verse does say is that this is a stage and that another follows. And as-Sa'di's two words for how Allah manages His servants through every stage are wisdom and mercy.",
+            "bn": "কেউ হয়তো এ আয়াতে এসে পৌঁছাবেন কঠিন কোনো ধাপের মাঝখানে: অসুখ, ঋণ বা শোক নিয়ে। সেটা কেন এলো, আয়াত তা বলে না, এ লেখাও আন্দাজ করবে না। হাসানের তালিকা দুই দিকেই চলে, কষ্টের পর স্বস্তি, আবার স্বস্তির পর কষ্ট। তাই সেখানে কোনো তারিখের প্রতিশ্রুতি নেই। আয়াত যা বলে তা হলো, এটা একটা ধাপ, আর এর পরে আরেকটা আছে। আর প্রতিটি ধাপে আল্লাহ বান্দাদের কীভাবে চালান, তা বলতে সা'দী বেছে নেন দুটি শব্দ: প্রজ্ঞা ও রহমত।"
+          },
+          {
+            "en": "A general narration, not attached to this verse, asks for every stage at once. Abu Hurairah (RA) reported that Allah's Messenger ﷺ used to supplicate: 'O Allah, set right for me my religion which is the safeguard of my affairs. And set right for me the affairs of my world wherein is my living. And set right for me my Hereafter on which depends my after-life. And make the life for me (a source) of abundance for every good and make my death a source of comfort for me protecting me against every evil.' (Sahih Muslim 2720).",
+            "bn": "একটি সাধারণ বর্ণনার দোয়ায়, যা এ আয়াতের সঙ্গে যুক্ত নয়, সব ধাপের জন্য একসঙ্গে চাওয়া হয়েছে। আবু হুরায়রা (রাঃ) জানান, আল্লাহর রাসূল ﷺ এভাবে দোয়া করতেন: 'হে আল্লাহ, আমার দ্বীন ঠিক করে দিন, যা আমার সব বিষয়ের রক্ষাকবচ। আমার দুনিয়ার বিষয়গুলো ঠিক করে দিন, যেখানে আমার জীবনযাপন। আমার আখিরাত ঠিক করে দিন, যেখানে আমাকে ফিরে যেতে হবে। জীবনকে আমার জন্য প্রতিটি কল্যাণ বাড়ার উপায় করে দিন, আর মৃত্যুকে করে দিন সব অনিষ্ট থেকে আমার স্বস্তি।' (সহীহ মুসলিম ২৭২০)।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an says that a person is covering the stages of the journey even while walking, sleeping, sitting and standing, and it recalls the hadith of being in this world like a stranger or a traveller, which the reflection on 10:8 quotes. The road runs to the meeting named in 84:6. So today's stage asks for today's share: a prayer kept, a bill faced, a hand held, and then whatever comes next.",
+            "bn": "মাআরিফুল কুরআন বলে, হাঁটা, ঘুমানো, বসা, দাঁড়ানো, এসবের ভেতরেও মানুষ তার সফরের ধাপগুলো পার হচ্ছে। সেখানে মনে করিয়ে দেওয়া হয় দুনিয়াতে অচেনা মানুষ বা পথিকের মতো থাকার হাদীসটি, যার পাঠ আছে ১০:৮ আয়াতের লেখায়। পথটা গিয়ে পৌঁছায় সেই সাক্ষাতে, যার কথা বলা হয়েছে ৮৪:৬ আয়াতে। তাই আজকের ধাপ চায় শুধু আজকের ভাগটুকু: ঠিক সময়ে আদায় করা একটা নামাজ, সাহস করে খোলা একটা বিল, শক্ত করে ধরা একটা হাত। তারপর যা আসে।"
+          }
+        ]
+      }
+    ]
+  },
   "84:21": {
     "sections": [
       {
