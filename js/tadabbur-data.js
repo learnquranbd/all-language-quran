@@ -68405,6 +68405,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Stop where Allah has drawn the line instead of drawing your own, and let His clear signs humble you now by choice; use this verse to check yourself, never to label others.",
     "lessonBn": "নিজে আলাদা সীমা না টেনে আল্লাহর টানা সীমায় থামুন, তাঁর স্পষ্ট নিদর্শনের সামনে আজই স্বেচ্ছায় নত হোন। এ আয়াত দিয়ে নিজেকে যাচাই করুন, অন্যের গায়ে তকমা দেবেন না।"
+  },
+  "25:49": {
+    "reflectionEn": "I turn a tap, fill a glass and drink without a thought. This verse walks me back to where that glass began. Rain came down for a purpose: so that ground with nothing on it could live, and so that thirsty creatures could drink. The animals are named beside us, given the same water by the same Giver. Nobody in the line has earned it. The soil did not ask, the herd cannot say thank you, and I, who can, often forget. I may never have waited months for a cloud, but someone is waiting today, and so are animals no one notices. If I am one of the many who have been given to drink, what do I say when the glass is empty, and who drinks after me?",
+    "reflectionBn": "কল ঘোরাই, গ্লাস ভরি, কিছু না ভেবেই খেয়ে ফেলি। এ আয়াত আমাকে সেই গ্লাসের শুরুর জায়গায় ফিরিয়ে নিয়ে যায়। বৃষ্টি নেমেছিল একটা উদ্দেশ্যে: যে মাটিতে কিছুই নেই তা যেন বেঁচে ওঠে, আর তৃষ্ণার্ত সৃষ্টি যেন পান করতে পারে। পশুদের নাম এসেছে আমাদের পাশেই। একই পানি, দিচ্ছেনও একজনই। এই সারিতে কেউ নিজের যোগ্যতায় পানি পায়নি। মাটি চায়নি, পশুর পাল ধন্যবাদ বলতে পারে না, আর আমি বলতে পারি, তবু প্রায়ই ভুলে যাই। এক টুকরো মেঘের জন্য মাসের পর মাস আমাকে হয়তো কখনো অপেক্ষা করতে হয়নি। কিন্তু আজও কেউ অপেক্ষায় আছে, আছে এমন প্রাণীও যাদের দিকে কেউ তাকায় না। যে অনেককে পান করানো হয়েছে, আমি যদি তাদেরই একজন হই, তবে গ্লাস খালি হলে আমি কী বলি? আর আমার পরে পান করে কে?",
+    "pointsEn": [
+      "When did I last thank Allah for plain water, and not only for the things I had been waiting for?",
+      "Which person or animal near me is short of water, and what could I put within their reach this week?",
+      "How much clean water do I let run away in a day without noticing?",
+      "What in my life looks like bare ground right now, and have I asked Allah to send it life?",
+      "When I hear of drought somewhere else, is my first response a prayer or a passing glance?"
+    ],
+    "pointsBn": [
+      "শুধু বহু প্রতীক্ষার জিনিসের জন্য নয়, সাধারণ পানির জন্য শেষ কবে আল্লাহর শোকর করেছি?",
+      "আমার আশপাশে কোন মানুষ বা প্রাণী পানির কষ্টে আছে? এ সপ্তাহে তার নাগালে আমি কী রেখে আসতে পারি?",
+      "খেয়াল না করেই দিনে কতটা পরিষ্কার পানি আমি বয়ে যেতে দিই?",
+      "আমার জীবনের কোন জায়গাটা এখন খালি মাটির মতো? সেখানে প্রাণ পাঠাতে আমি কি আল্লাহর কাছে চেয়েছি?",
+      "অন্য কোথাও খরার খবর শুনলে আমার প্রথম সাড়া কি দোয়া, নাকি একবার তাকিয়েই চোখ ফিরিয়ে নেওয়া?"
+    ],
+    "lessonEn": "Receive water as a gift sent to land, animals and people alike: thank Allah for it, do not waste it, and help it reach whoever is still thirsty.",
+    "lessonBn": "পানিকে জমিন, পশু ও মানুষ সবার জন্য পাঠানো দান হিসেবে গ্রহণ করুন: এর জন্য আল্লাহর শোকর করুন, অপচয় করবেন না, আর যে এখনো তৃষ্ণার্ত তার কাছে পানি পৌঁছাতে সাহায্য করুন।"
   }
 };
 

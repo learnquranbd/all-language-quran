@@ -4343,6 +4343,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:49": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Purposes for One Rain",
+          "bn": "এক বৃষ্টির দুই উদ্দেশ্য"
+        },
+        "p": [
+          {
+            "en": "Li-nuhyiya bihi baldatan maytan, wa-nusqiyahu mimma khalaqna an'aman wa-anasiyya kathira: that We may give life by it to a dead land, and give it as drink to many of the livestock and people We have created. These ten Arabic words finish a sentence that began in 25:48. The article on that verse follows the winds, the word mercy and the purity of the water. Here the subject is what the water was sent to do, and the verse gives two answers: to give life, and to give drink.",
+            "bn": "লিনুহইয়া বিহী বালদাতাম মাইতা, ওয়া নুসকিয়াহূ মিম্মা খালাকনা আনআমাওঁ ওয়া আনাসিয়্যা কাসীরা: যাতে তা দিয়ে আমি মৃত ভূমিকে জীবন দিই, আর আমার সৃষ্টির মধ্য থেকে বহু গবাদিপশু ও মানুষকে তা পান করাই। আরবিতে দশটি শব্দ। এরা শেষ করছে সেই বাক্য, যার শুরু ২৫:৪৮ আয়াতে। বাতাস, রহমত শব্দটি আর পানির পবিত্রতার কথা ওই আয়াতের আলোচনায় আছে। এখানে দেখার বিষয় পানিটা কেন পাঠানো হলো। আয়াত দুটি উত্তর দেয়: জীবন দিতে, আর পান করাতে।"
+          },
+          {
+            "en": "Bihi, by it, is explained by al-Baghawi and al-Qurtubi in the same words: by the rain. The rain is the means, and the One who gives life remains We. Al-Qurtubi adds a saying of Ka'b, that rain is the spirit of the earth, by which Allah gives it life. He gives no chain for it here, and it is Ka'b's own remark, not a hadith. It keeps the balance of the verse: water does the reviving only because Allah revives by it. As-Sa'di, explaining both verses together, counts this revival as part of the blessing, baraka, placed in the water.",
+            "bn": "বিহী মানে তা দিয়ে। বাগাভী ও কুরতুবী একই কথায় এর ব্যাখ্যা দেন: অর্থাৎ বৃষ্টি দিয়ে। বৃষ্টি এখানে মাধ্যম, জীবনদাতা সেই ‘আমি’-ই। কুরতুবী কা'বের একটি কথা যোগ করেন: বৃষ্টি জমিনের রূহ, এর মাধ্যমে আল্লাহ তাকে জীবন দেন। এর কোনো সনদ তিনি এখানে দেননি। কথাটি কা'বের নিজের, হাদিস নয়। তবে আয়াতের ভারসাম্য এতে ঠিক থাকে: পানি জীবন ফেরায়, কারণ আল্লাহ পানি দিয়ে জীবন ফেরান। সা'দী দুটি আয়াত একসঙ্গে ব্যাখ্যা করেছেন। তাঁর মতে জমিনের এই বেঁচে ওঠা পানিতে রাখা বরকতেরই অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ground That Had Been Waiting",
+          "bn": "অপেক্ষায় থাকা মাটি"
+        },
+        "p": [
+          {
+            "en": "What makes a land dead? At-Tabari says it is land struck by drought that grows nothing. Al-Qurtubi names three things: barrenness, failure of rain and the absence of plants. The Muyassar speaks of a place with no vegetation in it. Ibn Kathir adds time to the picture. This is ground whose wait for the rain has grown long, so that it lies hamida, lifeless, with no plant in it nor anything else. The Qur'an uses the same word in 22:5, you see the earth hamida, and he goes on to quote that verse.",
+            "bn": "কোন জমিনকে মৃত বলা হচ্ছে? তাবারী বলেন, খরায় পোড়া সেই জমিন, যাতে কিছু জন্মায় না। কুরতুবী তিনটি জিনিসের নাম নেন: অনুর্বরতা, অনাবৃষ্টি আর গাছপালা না থাকা। মুয়াসসার বলে এমন জায়গার কথা, যেখানে কোনো উদ্ভিদ নেই। ইবন কাসীর এই ছবিতে সময় যোগ করেন। এ সেই মাটি, বৃষ্টির জন্য যার অপেক্ষা দীর্ঘ হয়েছে। তাই সে পড়ে আছে হামিদা, নিষ্প্রাণ হয়ে, তাতে গাছ নেই, কিছুই নেই। কুরআন ২২:৫ আয়াতে ঠিক এই শব্দটিই এনেছে, তুমি জমিনকে দেখো হামিদা। ইবন কাসীর এরপর সেই আয়াতটিই উদ্ধৃত করেন।"
+          },
+          {
+            "en": "Then the wait ends. When the rain came to it, Ibn Kathir writes, the land lived, and its hills were clothed in every kind of blossom and colour. From 22:5 he quotes the rest: when We send down water upon it, it stirs and swells and brings forth every delightful kind. As-Sa'di looks at the variety, plants and trees of differing sorts, and at once at its use: from them people and livestock eat. So the first purpose is already serving the second. The living land feeds the same creatures the water is about to be given to.",
+            "bn": "তারপর অপেক্ষা ফুরায়। ইবন কাসীর লেখেন, বৃষ্টি যখন এল, জমিন বেঁচে উঠল, আর তার টিলাগুলো নানা জাতের ফুল ও রঙের পোশাক পরল। ২২:৫ থেকে তিনি বাকিটুকু আনেন: আমি যখন তাতে পানি নামাই, তখন তা নড়ে ওঠে, ফুলে ওঠে আর সব রকম মনোরম উদ্ভিদ জন্মায়। সা'দীর চোখ বৈচিত্র্যের দিকে, নানা রকমের লতাপাতা ও গাছ। সঙ্গে সঙ্গে তিনি এর উপকারও বলেন: এ থেকে মানুষ ও পশু খায়। প্রথম উদ্দেশ্যটি তাই দ্বিতীয়টির কাজে লেগে গেছে। যাদের একটু পরেই পান করানো হবে, জীবিত জমিন তাদেরই খাবার জোগায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Maytan and Not Maytah",
+          "bn": "মাইতাতান নয়, মাইতান কেন"
+        },
+        "p": [
+          {
+            "en": "A small point of wording held several commentators. Baldah, land, is a feminine word, yet the verse describes it with the masculine maytan. At-Tabari notes that it does not say maytah and explains why: what is meant is giving life to a dead spot, a dead place. Al-Baghawi says the same, that the word looks back to the spot and the place. Al-Qurtubi reports az-Zajjaj's answer, that baldah and balad have one meaning, and then adds, under it is said, that by land the verse means the place.",
+            "bn": "শব্দের ছোট্ট একটা ব্যাপারে কয়েকজন মুফাসসির থেমেছেন। বালদাহ, অর্থাৎ ভূমি, স্ত্রীবাচক শব্দ। অথচ আয়াতে তার বিশেষণ এসেছে পুরুষবাচক রূপে, মাইতান। তাবারী বলেন, এখানে মাইতাহ বলা হয়নি, কারণ উদ্দেশ্য হলো একটি মৃত জায়গা, একটি মৃত স্থানকে জীবন দেওয়া। বাগাভীও তা-ই বলেন: শব্দটি জায়গা ও স্থানের দিকে ফিরেছে। কুরতুবী যাজ্জাজের উত্তর বর্ণনা করেন: বালদাহ আর বালাদ একই অর্থের শব্দ। এরপর ‘বলা হয়েছে’ বলে তিনি যোগ করেন, ভূমি বলতে এখানে স্থান বোঝানো হয়েছে।"
+          },
+          {
+            "en": "The Qur'an uses both forms. In 36:33 the dead earth is al-ard al-maytah, feminine, a sign for people; in 43:11 and 50:11 the revived land is again baldatan maytan, exactly as here. The commentators treat this as a matter of meaning, not a difficulty. The two explanations differ in route, one going through the sense of place and the other through a twin word, but they arrive together. The reader is asked to picture an actual stretch of ground, somewhere that rain had not reached, and then to picture it after the rain.",
+            "bn": "কুরআনে দুই রূপই আছে। ৩৬:৩৩ আয়াতে মৃত জমিন হলো আল-আরদুল মাইতাহ, স্ত্রীবাচক, মানুষের জন্য এক নিদর্শন। আবার ৪৩:১১ ও ৫০:১১ আয়াতে জীবন পাওয়া ভূমি ঠিক এখানকার মতোই বালদাতাম মাইতা। মুফাসসিররা একে অর্থের ব্যাপার হিসেবে দেখেছেন, সমস্যা হিসেবে নয়। দুই ব্যাখ্যার পথ আলাদা, একটি যায় স্থানের অর্থ ধরে, অন্যটি যমজ একটি শব্দ ধরে। পৌঁছায় কিন্তু এক জায়গাতেই। পাঠককে ভাবতে হয় সত্যিকারের এক টুকরো মাটির কথা, যেখানে বৃষ্টি পৌঁছায়নি। তারপর ভাবতে হয় বৃষ্টির পরে সেই মাটির চেহারা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Thirsty Are Given to Drink",
+          "bn": "তৃষ্ণার্তকে পান করানো"
+        },
+        "p": [
+          {
+            "en": "Wa-nusqiyahu: and that We may give it as drink. Al-Baghawi keeps to the simplest gloss, that We give livestock to drink from that water. Ibn Kathir describes who is drinking: living creatures, both livestock and human beings, whose need for it is extreme. And he lists what the need covers, their drinking, their crops and their fruits. A person meets the rain more than once, then: in the cup, in the field and on the tree. Beside this he sets 42:28, He it is who sends down the rain after they have despaired and spreads out His mercy.",
+            "bn": "ওয়া নুসকিয়াহূ: আর যাতে আমি তা পান করাই। বাগাভী সবচেয়ে সহজ কথাটি বলেন: আমি সেই পানি থেকে পশুদের পান করাই। কারা পান করছে, ইবন কাসীর তার বর্ণনা দেন: প্রাণীরা, পশু ও মানুষ দুই-ই, যাদের এই পানির প্রয়োজন চরমে। প্রয়োজনটা কীসের, সেটাও তিনি গুনে দেন: তাদের পান করা, তাদের ফসল আর তাদের ফলফলাদি। মানুষ তাহলে বৃষ্টির দেখা পায় একাধিকবার: পেয়ালায়, খেতে, গাছে। এর পাশে তিনি রাখেন ৪২:২৮ আয়াত: তিনিই বৃষ্টি নামান তারা নিরাশ হয়ে যাওয়ার পর, আর ছড়িয়ে দেন তাঁর রহমত।"
+          },
+          {
+            "en": "As-Sa'di changes the angle by changing the pronoun. The verse speaks of livestock and people in the third person, of what We created. He explains it as: We give it to you to drink, you and your livestock. In his gloss nobody is left watching from outside. The people being given water are the ones hearing the verse. He then closes with a question about who alone deserves worship, which the article on 25:48 relates. What belongs here is the turn that prepares it: before the question comes, the hearer has been told, this drink was yours.",
+            "bn": "সা'দী সর্বনাম বদলে দেখার কোণটাই বদলে দেন। আয়াতে পশু ও মানুষের কথা এসেছে দূরের কারও মতো করে, আমার সৃষ্টির মধ্য থেকে। তিনি ব্যাখ্যা করেন: আমি তা পান করাই তোমাদের, তোমাদেরকে আর তোমাদের পশুদেরকে। তাঁর ব্যাখ্যায় বাইরে দাঁড়িয়ে দেখার কেউ আর থাকে না। যাদের পান করানো হচ্ছে, আয়াতটা শুনছে তারাই। এরপর তিনি প্রশ্ন তোলেন, একমাত্র কে ইবাদতের যোগ্য। সে প্রশ্ন ২৫:৪৮ আয়াতের আলোচনায় আছে। এখানে লক্ষ করার বিষয় প্রশ্নের আগের মোড়টুকু। প্রশ্ন আসার আগেই শ্রোতাকে বলে দেওয়া হয়েছে, এই পানি ছিল আপনারই জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Herds Before Their Owners",
+          "bn": "মালিকের আগে পশুর পাল"
+        },
+        "p": [
+          {
+            "en": "The verse moves from land to livestock to people. The commentaries read here do not say why, so what follows is only a reader's remark. The same order appears in 32:27, where crops are brought out from which their livestock eat, and they themselves. Elsewhere it turns round: 80:32 calls the earth's produce a provision for you and for your livestock. The order is therefore no ranking of worth. What it does do, in 25:49, is keep the animals from being an afterthought. They stand in the sentence as receivers in their own right.",
+            "bn": "আয়াতের ক্রম হলো জমিন, তারপর পশু, তারপর মানুষ। কেন এই ক্রম, এখানে পড়া তাফসীরগুলো তা বলে না। তাই এরপরের কথাটুকু কেবল একজন পাঠকের পর্যবেক্ষণ। ৩২:২৭ আয়াতেও একই ক্রম: ফসল বের করা হয়, তা থেকে খায় তাদের পশুরা এবং তারা নিজেরা। অন্য জায়গায় ক্রমটা উল্টে যায়: ৮০:৩২ আয়াত জমিনের ফলনকে বলে তোমাদের ও তোমাদের পশুদের ভোগের সামগ্রী। কাজেই এই ক্রম মর্যাদার তালিকা নয়। তবে ২৫:৪৯ আয়াতে এর একটা ফল আছে: পশুরা এখানে পরে মনে পড়া কেউ নয়। বাক্যে তারা নিজেরাই প্রাপক।"
+          },
+          {
+            "en": "Ibn Kathir's wording fits this. He gathers both under a single noun, al-hayawan, living creatures, and then divides it into livestock and people. Thirst puts them in the same company. The verse, too, places both under of what We have created, so that the beast at the trough and the person beside it share a Maker as well as a drink. The Prophet ﷺ told of a man whom Allah forgave after he climbed down a well to bring water to a thirsty dog; that general report, Sahih al-Bukhari 2363, is related in the article on 7:50.",
+            "bn": "ইবন কাসীরের ভাষা এর সঙ্গে মেলে। তিনি দুই দলকেই আনেন এক শব্দের নিচে, আল-হায়াওয়ান, অর্থাৎ প্রাণী। তারপর ভাগ করেন পশু ও মানুষে। তৃষ্ণা তাদের এক কাতারে এনে দাঁড় করায়। আয়াতও দুই দলকে রেখেছে ‘আমার সৃষ্টির মধ্য থেকে’ কথাটির অধীনে। পানির পাত্রে মুখ দেওয়া পশু আর তার পাশের মানুষ, দুজনের পানি যেমন এক, স্রষ্টাও তেমনি এক। নবী ﷺ এক ব্যক্তির কথা বলেছেন, যে কুয়ায় নেমে তৃষ্ণার্ত এক কুকুরের জন্য পানি এনেছিল, আর আল্লাহ তাকে মাফ করে দিয়েছিলেন। সহীহ বুখারীর ২৩৬৩ নম্বর এই বর্ণনাটি সাধারণ, এর বিবরণ ৭:৫০ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Anasiyy: Insan or Insi",
+          "bn": "আনাসিয়্য: ইনসান না ইনসি"
+        },
+        "p": [
+          {
+            "en": "The word for people, anasiyy, appears nowhere else in the Qur'an, and the commentators ask what its singular is. At-Tabari takes it as a plural of insan, human being, with the letter ya put in place of the nun that insan ends with. Al-Baghawi gives the same account: the original was anasin, like bustan, garden, and its plural basatin, and then the ya replaced the nun. At-Tabari does not close the door on the other view. If someone says the singular is insi, he writes, that too is a position that has been reported.",
+            "bn": "মানুষ বোঝাতে এখানে এসেছে আনাসিয়্য। কুরআনের আর কোথাও শব্দটি নেই। মুফাসসিররা প্রশ্ন তোলেন, এর একবচন কী? তাবারীর মতে এটি ইনসান, অর্থাৎ মানুষ, শব্দের বহুবচন। ইনসানের শেষের নুনের জায়গায় এসেছে ইয়া। বাগাভীও একই ব্যাখ্যা দেন: মূল রূপ ছিল আনাসীন, যেমন বুসতান বা বাগানের বহুবচন বাসাতীন, পরে নুনের বদলে ইয়া এসেছে। তবে তাবারী অন্য মতের দরজা বন্ধ করেন না। তিনি লেখেন, কেউ যদি বলে এর একবচন ইনসি, তবে সেটিও বর্ণিত একটি মত।"
+          },
+          {
+            "en": "Al-Qurtubi puts that other view first. The singular is insi, he says, and he names al-Akhfash and al-Mubarrad for it, along with one of two opinions of al-Farra'; the second opinion of al-Farra' is insan, with the nun changed to ya. Ma'arif al-Qur'an likewise gives insi and mentions insan as the view of some linguists. Neither side is preferred here, and the sense does not hang on it. Al-Baghawi and al-Qurtubi both gloss the word simply as bashar, human beings. Whatever its singular, it means people who need a drink.",
+            "bn": "কুরতুবী সেই অন্য মতটিকেই আগে রাখেন। তিনি বলেন, একবচন হলো ইনসি। এ মতের পক্ষে তিনি আখফাশ ও মুবাররাদের নাম নেন, সঙ্গে ফাররার দুই মতের একটি। ফাররার দ্বিতীয় মত হলো ইনসান, যার নুন বদলে ইয়া হয়েছে। মাআরিফুল কুরআনও ইনসি-র কথা বলে, আর ইনসানকে উল্লেখ করে কিছু ভাষাবিদের মত হিসেবে। এখানে কোনো পক্ষকে এগিয়ে রাখা হচ্ছে না, অর্থও এর উপর ঝুলে নেই। বাগাভী ও কুরতুবী দুজনেই শব্দটির সোজা অর্থ করেন বাশার, মানুষ। একবচন যা-ই হোক, কথাটা সেই মানুষদের নিয়ে, যাদের পানি দরকার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many, Though Not All",
+          "bn": "অনেকে, তবে সবাই নয়"
+        },
+        "p": [
+          {
+            "en": "The verse ends on kathira, many. Al-Qurtubi asks why the form is singular when people are plural, and answers that a word of this pattern can carry the sense of a multitude; he compares 4:69, how excellent are those as companion, where the last word is singular too. He and al-Baghawi attach many to the people: many human beings. The Muyassar spreads it over both, many of the livestock and of the people, and Ma'arif al-Qur'an speaks in the same way of many cattle and humans.",
+            "bn": "আয়াত শেষ হয় কাসীরা শব্দে, অর্থাৎ অনেক। কুরতুবী প্রশ্ন তোলেন, মানুষ যেখানে বহুবচন, সেখানে শব্দটি একবচন কেন? তাঁর উত্তর, এই গড়নের শব্দ দিয়ে বহুজনও বোঝানো যায়। তিনি ৪:৬৯ আয়াতের সঙ্গে তুলনা করেন, সঙ্গী হিসেবে তারা কত উত্তম, সেখানেও শেষ শব্দটি একবচন। তিনি ও বাগাভী ‘অনেক’ কথাটিকে জোড়েন মানুষের সঙ্গে: অনেক মানুষ। মুয়াসসার একে দুই দলের উপরই ছড়িয়ে দেয়, পশু ও মানুষের মধ্য থেকে অনেকে। মাআরিফুল কুরআনও একইভাবে বহু পশু ও মানুষের কথা বলে।"
+          },
+          {
+            "en": "Ma'arif then raises the question an attentive reader would raise. If the rain is for everyone, why say many, as though some people had no benefit from it? Its answer turns on how people get their water. The verse, it says, may be speaking of the animals and people of jungles and deserts, who use rainwater directly, while people in towns normally use wells, canals and the like. On this reading the word describes who drinks straight from the sky. It is offered as a possible reply, and no other commentary read here takes up the question.",
+            "bn": "এরপর মাআরিফ সেই প্রশ্নটি তোলে, যা মনোযোগী পাঠকের মনে আসবেই। বৃষ্টি যদি সবার জন্য হয়, তবে ‘অনেক’ বলা কেন, যেন কিছু মানুষ এর উপকার পায় না? উত্তরটি দাঁড়িয়ে আছে মানুষ কীভাবে পানি পায় তার উপর। মাআরিফ বলে, আয়াতে হয়তো বন ও মরুভূমির পশু আর মানুষের কথা বলা হচ্ছে, যারা সরাসরি বৃষ্টির পানি ব্যবহার করে। শহরের মানুষ সাধারণত কুয়া, খাল ইত্যাদির পানি ব্যবহার করে। এই ব্যাখ্যায় শব্দটি জানায়, কারা সোজা আকাশের পানি পান করে। মাআরিফ একে সম্ভাব্য উত্তর হিসেবেই দেয়। এখানে পড়া অন্য কোনো তাফসীর প্রশ্নটি তোলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking for What It Names",
+          "bn": "আয়াতের কথাগুলোই দোয়ায়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse itself. One reported prayer, though, shares several of its words. In Sunan Abi Dawud (1176), from 'Amr ibn Shu'ayb, from his father, from his grandfather: \"When the Messenger of Allah (ﷺ) prayed for rain, he said: O Allah! Provide water for Your servants and Your cattle, display Your mercy and give life to Your dead land.\" Abu Dawud gives no grading. A second route there, through Malik, stops at 'Amr and names no Companion; the wording, he says, is Malik's. The report is general, not a comment on 25:49, and nothing here is built on it.",
+            "bn": "এখানে পড়া কোনো তাফসীর খোদ এই আয়াতের সঙ্গে কোনো হাদিস জোড়েনি। তবে বর্ণিত একটি দোয়ায় আয়াতের কয়েকটি শব্দ আছে। সুনান আবু দাউদে (১১৭৬) আমর ইবন শুআইব তাঁর পিতা থেকে, তিনি তাঁর দাদা থেকে বর্ণনা করেন: “রাসূলুল্লাহ ﷺ যখন বৃষ্টির জন্য দোয়া করতেন, বলতেন: হে আল্লাহ! আপনার বান্দাদের ও আপনার পশুদের পানি দিন, আপনার রহমত ছড়িয়ে দিন, আর আপনার মৃত ভূমিকে জীবন দিন।” আবু দাউদ হাদিসটির কোনো মান উল্লেখ করেননি। সেখানে মালিকের সূত্রে দ্বিতীয় একটি সনদও আছে। সেটি আমর পর্যন্ত এসে থেমে যায়, কোনো সাহাবীর নাম তাতে নেই। তিনি জানান, শব্দগুলো মালিকের বর্ণনার। বর্ণনাটি সাধারণ, ২৫:৪৯ আয়াতের ব্যাখ্যা নয়। এর উপর এখানে কোনো কথা দাঁড় করানো হচ্ছে না।"
+          },
+          {
+            "en": "Set the two side by side and the match is close. The verse has a dead land given life, then livestock and people given water. The prayer has people, then animals, then the dead land, and between them a request that mercy be spread, which recalls the 42:28 that Ibn Kathir quotes. The comparison is ours, not a commentator's, and it notes a likeness of wording and no more. The report explains nothing in the verse, and the verse does not settle the standing of the report. The two purposes, life for the land and drink for the creatures, rest on the verse's own words.",
+            "bn": "দুটিকে পাশাপাশি রাখলে মিলটা চোখে পড়ে। আয়াতে মৃত ভূমি জীবন পায়, তারপর পশু ও মানুষ পানি পায়। দোয়ায় আগে মানুষ, তারপর পশু, শেষে মৃত ভূমি। মাঝখানে আছে রহমত ছড়িয়ে দেওয়ার আবেদন, যা ইবন কাসীরের উদ্ধৃত ৪২:২৮ আয়াতকে মনে করিয়ে দেয়। এই তুলনা আমাদের, কোনো মুফাসসিরের নয়। এতে শুধু শব্দের মিলটুকু দেখানো হলো, এর বেশি কিছু নয়। বর্ণনাটি আয়াতের কোনো ব্যাখ্যা দেয় না, আয়াতও বর্ণনাটির মান ঠিক করে দেয় না। ভূমির জীবন আর সৃষ্টির পানি, এই দুই উদ্দেশ্য দাঁড়িয়ে আছে আয়াতের নিজের কথার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the Field to the Cup",
+          "bn": "খেত থেকে পেয়ালা"
+        },
+        "p": [
+          {
+            "en": "In 7:57, 35:9 and 43:11 a revived land is followed by a clause beginning thus, and it points to the raising of the dead. Here no such clause comes. Ibn Kathir still makes the link, quoting 30:50, where the One who revives the earth is the One who revives the dead. The verse itself goes from the field to the drinker, and 25:50 then says why it was told: so that they might remember, though most refused. That refusal is the text's own description; it licenses nothing against any living person or community, and a drought today is no verdict on those who suffer it.",
+            "bn": "৭:৫৭, ৩৫:৯ ও ৪৩:১১ আয়াতে ভূমির বেঁচে ওঠার পরে ‘এভাবেই’ দিয়ে একটি কথা আসে, আর তা দেখিয়ে দেয় মৃতদের পুনরুত্থান। এখানে তেমন বাক্য নেই। ইবন কাসীর তবু যোগসূত্রটি টানেন ৩০:৫০ উদ্ধৃত করে, সেখানে যিনি জমিনকে জীবন দেন, তিনিই মৃতকে জীবন দেন। আয়াতটি নিজে খেত থেকে যায় পানকারীর কাছে। তারপর ২৫:৫০ জানায় কেন এসব বলা: যাতে তারা স্মরণ করে, কিন্তু অধিকাংশই অস্বীকার করেছে। এই অস্বীকার আয়াতের নিজের বর্ণনা। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। আজকের কোনো খরাও ভুক্তভোগীদের বিরুদ্ধে কোনো রায় নয়।"
+          },
+          {
+            "en": "What can a reader do with ten words about rain? Begin with the next glass of water, and let it be traced back: from the tap to the well or the river, and from there to a cloud. Say thanks as one of the many. Then look at who else is in the verse. Put water where an animal can reach it, help a household or a village that has none, and when rain is late, for your own fields or for someone else's, ask Allah for it, for land, animals and people together.",
+            "bn": "বৃষ্টি নিয়ে এই দশটি শব্দ দিয়ে পাঠক কী করতে পারেন? শুরু হোক পরের গ্লাস পানি থেকে। ভেবে দেখুন তা কোথা থেকে এল: কল থেকে কুয়া বা নদী, সেখান থেকে মেঘ। যে অনেককে পান করানো হয়েছে, তাদের একজন হয়ে শোকর করুন। তারপর দেখুন আয়াতে আর কারা আছে। এমন জায়গায় পানি রাখুন, যেখানে কোনো প্রাণী তার নাগাল পায়। যে ঘরে বা গ্রামে পানি নেই, তাদের সাহায্য করুন। আর বৃষ্টি আসতে দেরি হলে, নিজের খেতের জন্য হোক বা অন্যের, আল্লাহর কাছে তা চান: ভূমি, পশু আর মানুষ, সবার জন্য একসঙ্গে।"
+          }
+        ]
+      }
+    ]
+  },
   "25:51": {
     "sections": [
       {
