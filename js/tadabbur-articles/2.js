@@ -6887,6 +6887,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:73": {
+    "sections": [
+      {
+        "h": {
+          "en": "When Allah Says: We Said",
+          "bn": "আল্লাহ যখন বলেন: আমরা বললাম"
+        },
+        "p": [
+          {
+            "en": "Fa-qulna dribuhu bi-ba'diha: so We said, strike him with part of it. From 2:67 to 2:71 the instructions about the cow reached the people through the mouth of Musa (AS), who told them again and again, He says. Here Allah speaks of the command as His own: We said. At-Tabari names the people addressed: the people of Musa (AS) who had pushed the killing onto one another. He settles the pronouns too. 'Him' is the dead man, and 'it' is the cow they had been told to slaughter and had slaughtered.",
+            "bn": "ফাকুলনাদরিবূহু বিবা'দিহা: তখন আমরা বললাম, এর একটা অংশ দিয়ে তাকে আঘাত করো। ২:৬৭ থেকে ২:৭১ পর্যন্ত গরু নিয়ে সব নির্দেশ মানুষ পেয়েছে মূসা (আঃ)-এর মুখে। তিনি বারবার বলেছেন, আল্লাহ বলছেন। এখানে আল্লাহ আদেশটির কথা বলছেন নিজের কথা হিসেবেই: আমরা বললাম। কাদের বলা হলো, তাবারী তা জানান: মূসা (আঃ)-এর কওমের সেই লোকদের, যারা খুনের দায় একে অন্যের দিকে ঠেলছিল। সর্বনাম দুটিও তিনি খুলে দেন। 'তাকে' মানে নিহত মানুষটি। আর 'এর' মানে সেই গরু, যেটি জবাই করার আদেশ তারা পেয়েছিল এবং জবাই করেছিল।"
+          },
+          {
+            "en": "How the cow came to be described so closely is told in the reflection on 2:67 to 2:71, and the quarrel over the killing in the reflection on 2:72. In short, a man had been killed, and what was known about it was being hidden. The verse before this one ended by saying that Allah brings out what they were concealing. This verse says how, and then turns to something far larger than one hidden crime.",
+            "bn": "গরুর বর্ণনা কীভাবে এত খুঁটিনাটি পর্যন্ত গড়াল, তা আছে ২:৬৭ থেকে ২:৭১ আয়াতের আলোচনায়। খুন নিয়ে ঝগড়ার কথা আছে ২:৭২ আয়াতের আলোচনায়। সংক্ষেপে, একজন মানুষ খুন হয়েছিল, আর যা জানা ছিল তা লুকানো হচ্ছিল। আগের আয়াত শেষ হয়েছিল এই কথায় যে, তারা যা লুকাচ্ছিল আল্লাহ তা বের করে দেন। কীভাবে তা হলো, এ আয়াত সেটা জানায়, তারপর চলে যায় এমন এক কথায়, যা একটা লুকানো অপরাধের চেয়ে অনেক বড়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "So He Was Struck, and Lived",
+          "bn": "আঘাত করা হলো, সে বেঁচে উঠল"
+        },
+        "p": [
+          {
+            "en": "Between the command and the word thus, something goes unsaid. Al-Baghawi supplies the hidden words: so he was struck, and he lived. Ibn Kathir says nearly the same. At-Tabari explains that it was left out because the words that are there already point to it, and he compares 26:63, where Musa (AS) is told to strike the sea with his staff and the next thing we hear is that it parted. That scene belongs to the reflection on 26:63.",
+            "bn": "আদেশ আর 'এভাবেই' শব্দের মাঝখানে একটা কথা বলা হয়নি। বাগাভী ঊহ্য কথাটুকু বসিয়ে দেন: তাকে আঘাত করা হলো, আর সে জীবিত হলো। ইবন কাসীরও প্রায় একই কথা বলেন। তাবারীর ব্যাখ্যা, যে শব্দগুলো আছে সেগুলোই এর দিকে ইশারা করে, তাই এটুকু বাদ রাখা হয়েছে। তুলনা হিসেবে তিনি আনেন ২৬:৬৩। সেখানে মূসা (আঃ)-কে লাঠি দিয়ে সাগরে আঘাত করতে বলা হয়, আর তার পরেই শোনা যায়, সাগর ভাগ হয়ে গেল। সে দৃশ্যের কথা আছে ২৬:৬৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "What was the striking for? At-Tabari answers: so that the man would live and tell the prophet of Allah, Musa (AS), and those who disputed over him, who had killed him. The Muyassar and as-Sa'di also say that Allah gave him life and that he told of his killer. Al-Qurtubi adds that he then went back to being dead as he had been. So this was a short-lived sign, not a return to ordinary life. The words he spoke, and the name he gave, are not in the verse.",
+            "bn": "আঘাতটা কেন? তাবারীর উত্তর: যাতে লোকটি জীবিত হয়ে আল্লাহর নবী মূসা (আঃ)-কে আর তাকে নিয়ে যারা ঝগড়া করছিল তাদের জানিয়ে দেয়, কে তাকে মেরেছে। মুয়াসসার ও সা'দীও বলেন, আল্লাহ তাকে জীবিত করলেন আর সে তার হত্যাকারীর কথা জানাল। কুরতুবী যোগ করেন, এরপর সে আগের মতোই আবার মৃত হয়ে গেল। কাজেই এ ছিল অল্প সময়ের এক নিদর্শন, স্বাভাবিক জীবনে ফেরা নয়। সে কী কথা বলেছিল, কার নাম নিয়েছিল, আয়াতে তা নেই।"
+          },
+          {
+            "en": "Which part of the cow it was is reported in several ways, and at-Tabari finds that neither the verse nor any report strong enough to stand as proof points to one. Not knowing does no harm, he adds, and knowing brings no benefit, so long as one accepts that they struck him with some part of it and that Allah gave him life. Ibn Kathir reasons alike: had naming it helped our religion or our life in this world, Allah would have made it clear, so we leave it vague as He left it.",
+            "bn": "গরুর কোন অংশ ছিল সেটা, তা নিয়ে বর্ণনা কয়েক রকম। তাবারী দেখেন, আয়াতে কোনো একটি অংশের দিকে ইশারা নেই, দলিল হওয়ার মতো কোনো বর্ণনাতেও নেই। তিনি বলেন, তা না জানলে ক্ষতি নেই, জানলেও লাভ নেই, যদি এটুকু মানা হয় যে, তারা গরুটির কোনো একটা অংশ দিয়ে তাকে আঘাত করেছিল আর আল্লাহ তাকে জীবন দিয়েছিলেন। ইবন কাসীরের যুক্তিও একই রকম: নামটা জানায় আমাদের দ্বীন বা দুনিয়ার কোনো উপকার থাকলে আল্লাহ তা স্পষ্ট করে দিতেন। তাই তিনি যেমন অস্পষ্ট রেখেছেন, আমরাও তেমনই রাখি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Life Was Not in the Cow",
+          "bn": "জীবনটা গরু থেকে আসেনি"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an asks two questions. Why should the raising of a dead man wait on the touch of a piece of flesh, when Allah could have given him life with nothing in between? And why raise him at all, when the killer could have been made known some other way? It answers that Allah acts under no compulsion, that all His actions come from His wisdom, and that He alone knows their reasons. The Shari'ah does not oblige us to find them all out, nor could we.",
+            "bn": "মাআরিফুল কুরআন দুটি প্রশ্ন তোলে। আল্লাহ তো মাঝখানে কিছু ছাড়াই জীবন দিতে পারতেন, তাহলে মৃত মানুষটির বেঁচে ওঠা এক টুকরো মাংসের ছোঁয়ার জন্য অপেক্ষা করল কেন? আর হত্যাকারীর পরিচয় যখন অন্যভাবেও জানানো যেত, তখন তাকে জীবিত করার দরকারই বা কী ছিল? উত্তরে বলা হয়, আল্লাহ কোনো কিছুতে বাধ্য নন। তাঁর সব কাজ আসে তাঁর হিকমত থেকে, আর কোন কাজের কী কারণ তা কেবল তিনিই জানেন। সব কারণ খুঁজে বের করার দায় শরিয়ত আমাদের দেয়নি, আমাদের পক্ষে তা সম্ভবও নয়।"
+          },
+          {
+            "en": "So the touch was what they were told to do, and the life was what Allah did. As-Sa'di's sentence keeps them apart: they struck him with part of it, and Allah gave him life. Nothing here makes meat, bone or any other object a source of healing. What the scene does show is a command that looks far too small for its result.",
+            "bn": "কাজেই ছোঁয়ানোটা ছিল তাদের করতে বলা কাজ, আর জীবন দেওয়াটা আল্লাহর কাজ। সা'দীর বাক্যেও তা আলাদা থাকে: তারা এর একটা অংশ দিয়ে তাকে আঘাত করল, আর আল্লাহ তাকে জীবিত করলেন। এখান থেকে মাংস, হাড় বা অন্য কোনো জিনিসকে আরোগ্যের উৎস বানানোর সুযোগ নেই। দৃশ্যটা বরং দেখায়, আদেশটা দেখতে কত সামান্য, অথচ তার পরে যা ঘটল তা কত বড়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thus: From One to All",
+          "bn": "এভাবেই: একজন থেকে সবাই"
+        },
+        "p": [
+          {
+            "en": "Kadhalika yuhyi llahu l-mawta: thus does Allah bring the dead to life. By our own count, this sentence comes nowhere else in the Qur'an. Al-Qurtubi opens up the first word: as He gave life to this man after his death, so Allah gives life to everyone who has died. At-Tabari writes it out as Allah's own speech: as I gave him life in this world, so I give life to the dead after their death, and raise them on the Day of Raising. The Muyassar adds when: on the Day of Resurrection.",
+            "bn": "কাযালিকা ইউহয়িল্লাহুল মাওতা: এভাবেই আল্লাহ মৃতদের জীবন দেন। আমাদের নিজেদের গণনায়, এই বাক্যটি কুরআনের আর কোথাও আসেনি। প্রথম শব্দটি কুরতুবী খুলে দেন: এ মানুষটিকে মৃত্যুর পর যেমন জীবন দিলেন, তেমনি যত মানুষ মারা গেছে সবাইকে আল্লাহ জীবন দেন। তাবারী কথাটা লেখেন আল্লাহর নিজের জবানিতে: দুনিয়ায় একে যেমন জীবিত করেছি, মৃতদেরও মৃত্যুর পর তেমনি জীবিত করব, আর পুনরুত্থানের দিনে তাদের ওঠাব। মুয়াসসার সময়টা জুড়ে দেয়: কিয়ামতের দিন।"
+          },
+          {
+            "en": "The step from one to all is the argument of the verse. Ibn Kathir says that Allah drew attention to His power, and to His giving life to the dead, by what they had seen happen to the slain man. Ma'arif al-Qur'an puts it in terms anyone can follow: the precedent should lead people to use their reason and see that what has happened in the past can as easily happen in the future.",
+            "bn": "একজন থেকে সবার দিকে এই পা বাড়ানোটাই আয়াতের যুক্তি। ইবন কাসীর বলেন, নিহত লোকটির বেলায় তারা যা দেখেছিল, তা দিয়ে আল্লাহ নিজের ক্ষমতার দিকে আর মৃতদের জীবন দেওয়ার দিকে মনোযোগ টেনেছেন। মাআরিফুল কুরআন কথাটা বলে সবার বোঝার মতো করে: এই নজির দেখে মানুষের বুদ্ধি খাটানো উচিত। যা একবার ঘটেছে, তা সামনেও ততটাই সহজে ঘটতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Whom Is This Said?",
+          "bn": "কথাটা বলা হচ্ছে কাকে?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes the sentence as Allah speaking to His believing servants, and arguing by it against the idolaters who denied the raising, who are told to take a lesson from the slain man of the Children of Israel. Why put that event before Arabs who had no scripture? Because, he says, people of the Children of Israel who knew of it were living among them. At the next words, He shows you His signs, he hears those who rejected Muhammad ﷺ addressed.",
+            "bn": "তাবারীর মতে, এখানে আল্লাহ তাঁর মুমিন বান্দাদের সম্বোধন করছেন। আর যে মুশরিকেরা পুনরুত্থান অস্বীকার করত, এ দিয়ে তাদের বিরুদ্ধে যুক্তি দিচ্ছেন। তাদের বলা হচ্ছে বনী ইসরাঈলের নিহত লোকটির ঘটনা থেকে শিক্ষা নিতে। যে আরবদের কোনো কিতাব ছিল না, তাদের সামনে এ ঘটনা কেন? তাবারীর উত্তর, বনী ইসরাঈলের যারা এ কথা জানত, তারা ওই আরবদের মাঝেই বাস করত। পরের কথা, 'তিনি তোমাদের তাঁর নিদর্শন দেখান', এখানে তিনি মুহাম্মাদ ﷺ-কে অস্বীকারকারীদের সম্বোধন শোনেন।"
+          },
+          {
+            "en": "Other commentaries stay closer to the people of the story. At He shows you, the Muyassar adds the words O Children of Israel. Ibn Kathir does not say who is addressed; he says that Allah made what was done a proof for them of the return to life, and an end to the quarrel that had been between them. As-Sa'di names no one either, but notes that the reviving was done while they watched, and that it points to Allah's reviving the dead. Al-Qurtubi and al-Baghawi name no listener, and Ma'arif al-Qur'an speaks broadly of those who deny the Resurrection. None is chosen here.",
+            "bn": "অন্য তাফসীরগুলো থাকে কাহিনির মানুষদের আরও কাছাকাছি। 'তোমাদের দেখান' কথায় মুয়াসসার যোগ করে: হে বনী ইসরাঈল। কাকে সম্বোধন করা হচ্ছে, ইবন কাসীর তা বলেন না। তিনি বলেন, যা করা হলো আল্লাহ তাকে তাদের জন্য আবার জীবিত হওয়ার প্রমাণ বানালেন, আর তাদের মধ্যে যে ঝগড়া চলছিল তারও ইতি টানলেন। সা'দীও কারও নাম নেন না। তবে তিনি খেয়াল করান, লোকটিকে জীবিত করা হয় তাদের চোখের সামনে, আর আল্লাহ যে মৃতদের জীবিত করেন, এতে তার প্রমাণ আছে। কুরতুবী ও বাগাভী কোনো শ্রোতার নাম নেন না। মাআরিফুল কুরআন সাধারণভাবে বলে পুনরুত্থান অস্বীকারকারীদের কথা। এখানে কোনোটি বেছে নেওয়া হলো না।"
+          },
+          {
+            "en": "One thing must be said plainly. The verse describes a single event among one group of people in the time of Musa (AS). It licenses nothing against any Jewish person or any living community, and no one today answers for that killing. Whichever listener is meant, what the verse draws from the event is an argument about the raising of the dead. It is not a judgement on a people.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি মূসা (আঃ)-এর যুগের একদল মানুষের মাঝে ঘটা একটিমাত্র ঘটনার বর্ণনা দেয়। কোনো ইহুদি মানুষ বা আজকের কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই, আর সেই খুনের জবাবদিহি আজকের কারও নয়। শ্রোতা যে-ই হোক, আয়াত ঘটনাটি থেকে টানে মৃতদের জীবিত হওয়ার যুক্তি। কোনো জাতির ব্যাপারে রায় এটা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Raisings, and the Rain",
+          "bn": "পাঁচটি ঘটনা, আর বৃষ্টি"
+        },
+        "p": [
+          {
+            "en": "In this surah, Ibn Kathir says, Allah mentions His giving life to the dead in five places: then We raised you after your death (2:56), this story, the thousands who left their homes in fear of death (2:243), the man who passed by a ruined town (2:259), and Ibrahim (AS) with the birds (2:260). Each has its own reflection.",
+            "bn": "ইবন কাসীর বলেন, এই সূরাতেই আল্লাহ পাঁচ জায়গায় মৃতদের জীবন দেওয়ার কথা বলেছেন। 'তারপর তোমাদের মৃত্যুর পর তোমাদের উঠিয়েছি' (২:৫৬), এই কাহিনি, মৃত্যুভয়ে ঘর ছেড়ে যাওয়া হাজার হাজার মানুষ (২:২৪৩), বিধ্বস্ত জনপদের পাশ দিয়ে যাওয়া লোকটি (২:২৫৯), আর পাখি নিয়ে ইবরাহীম (আঃ) (২:২৬০)। প্রতিটির নিজের আলোচনা আছে।"
+          },
+          {
+            "en": "Then he turns to the ground. By the reviving of the earth after its death, he says, Allah points to bodies being brought back after they have crumbled, and he cites the dead land of 36:33. A sentence in 7:57 is shaped much like ours: thus do We bring out the dead, that you may remember. There the likeness is rain on dead land, as the reflection on 7:57 tells; here it is one man. The man who asked who could give life to crumbled bones has his answer in the reflection on 36:78.",
+            "bn": "এরপর তিনি তাকান মাটির দিকে। তিনি বলেন, মরা জমিনকে আবার জীবিত করে আল্লাহ ইশারা করেন যে, গুঁড়ো হয়ে যাওয়ার পর শরীরও ফিরিয়ে আনা হবে। এ কথায় তিনি ৩৬:৩৩ আয়াতের মৃত জমিনের কথা আনেন। ৭:৫৭ আয়াতের একটি বাক্যের গড়নও প্রায় আমাদের আয়াতের মতো: এভাবেই আমরা মৃতদের বের করে আনি, যাতে তোমরা স্মরণ করো। সেখানে তুলনা মরা জমিনে বৃষ্টির সঙ্গে, সে কথা আছে ৭:৫৭ আয়াতের আলোচনায়। এখানে তুলনা একজন মানুষের সঙ্গে। ক্ষয়ে যাওয়া হাড়কে কে জীবন দেবে, এ প্রশ্ন যে করেছিল তার জবাব পাবেন ৩৬:৭৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a sound hadith to this event. Ibn Kathir relays from at-Tayalisi a report in which Abu Razin al-'Uqayli asks the Prophet ﷺ how Allah gives life to the dead. He gives no grading for it here, so it is mentioned and nothing rests on it. The other narrations that the commentaries bring under this verse belong to legal questions about oaths, evidence and inheritance after a killing. This article draws no ruling from the verse.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ ঘটনার সঙ্গে কোনো সহীহ হাদীস যুক্ত করে না। ইবন কাসীর তায়ালিসী থেকে একটি বর্ণনা আনেন, যেখানে আবু রাযীন আল-উকায়লী নবী ﷺ-কে জিজ্ঞেস করেন, আল্লাহ কীভাবে মৃতদের জীবন দেন। এখানে তিনি এর কোনো মান বলেননি। তাই শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না। এ আয়াতের নিচে তাফসীরগুলোতে আর যেসব হাদীস আসে, সেগুলো হত্যার পর শপথ, প্রমাণ ও উত্তরাধিকার নিয়ে ফিকহের আলোচনা। এ লেখা আয়াতটি থেকে কোনো বিধান বের করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shown, So That You Reason",
+          "bn": "দেখানো হলো, যেন আপনি বোঝেন"
+        },
+        "p": [
+          {
+            "en": "Wa-yurikum ayatihi la'allakum ta'qilun: and He shows you His signs, that you might reason. What are these signs? Al-Qurtubi: His marks and His power. The Muyassar: His miracles, which point to the completeness of His power. At-Tabari: His markers and proofs that point to the prophethood of Muhammad ﷺ. The purpose follows from that. You are to understand, says at-Tabari, that he is true and truthful, and so believe in him and follow him.",
+            "bn": "ওয়া ইউরীকুম আয়াতিহী লাআল্লাকুম তা'কিলূন: আর তিনি তোমাদের তাঁর নিদর্শন দেখান, যাতে তোমরা বোঝ। কোন নিদর্শন? কুরতুবী বলেন, তাঁর আলামত ও তাঁর ক্ষমতা। মুয়াসসার বলে, তাঁর সেই মুজিযাগুলো, যা তাঁর ক্ষমতার পূর্ণতা দেখিয়ে দেয়। তাবারী বলেন, তাঁর সেই চিহ্ন ও দলিলগুলো, যা মুহাম্মাদ ﷺ-এর নবুওয়তের প্রমাণ দেয়। উদ্দেশ্যও সেখান থেকেই আসে। তাবারীর কথায়, তোমরা যেন বোঝ যে তিনি সত্যের উপর আছেন ও সত্য বলেন, আর তাঁর উপর ঈমান আনো ও তাঁকে অনুসরণ করো।"
+          },
+          {
+            "en": "Others carry ta'qilun from the mind into conduct. Al-Qurtubi explains it as holding yourselves back from disobeying Him, for Arabs say 'aqaltu nafsi, I held myself back. Al-Baghawi reports the same sense with the words it is said: that you restrain yourselves from sins. As-Sa'di: that you be deterred from what harms you. The Muyassar joins the two halves in one line: that you reflect with your minds, and so keep away from disobeying Him. The root itself is opened further in the reflection on 2:44.",
+            "bn": "অন্যরা তা'কিলূন শব্দটিকে মাথা থেকে আমলে নামিয়ে আনেন। কুরতুবীর ব্যাখ্যা, তোমরা যেন তাঁর নাফরমানি থেকে নিজেদের আটকে রাখো। আরবরা তো বলে 'আকালতু নাফসী', আমি নিজেকে আটকালাম। বাগাভী 'বলা হয়' কথাটি জুড়ে একই অর্থ আনেন: তোমরা যেন নিজেদের গুনাহ থেকে ফেরাও। সা'দী বলেন, যা তোমাদের ক্ষতি করে তা থেকে যেন তোমরা বিরত হও। মুয়াসসার দুই দিক এক বাক্যে মেলায়: তোমরা যেন বুদ্ধি দিয়ে ভাবো, আর তাঁর নাফরমানি থেকে দূরে থাকো। শব্দটির মূল নিয়ে আরও কথা আছে ২:৪৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Read that way, the sign has done its work only when something in a person stops, or turns. The next verse shows why that measure is needed. 2:74 opens with then, and says that after this the hearts grew hard, like stones or harder. Seeing had not been enough by itself. How the commentators read that hardening is told in the reflection on 2:74.",
+            "bn": "এভাবে পড়লে নিদর্শনের কাজ শেষ হয় তখনই, যখন মানুষের ভেতরে কিছু একটা থামে, বা মোড় ঘোরে। এই মাপকাঠি কেন দরকার, পরের আয়াতই তা দেখায়। ২:৭৪ শুরু হয় 'তারপর' দিয়ে, আর বলে, এর পরও অন্তরগুলো শক্ত হয়ে গেল, পাথরের মতো বা তার চেয়েও শক্ত। শুধু দেখাটাই যথেষ্ট হয়নি। সেই কঠিন হওয়া তাফসীরকারেরা কীভাবে পড়েছেন, তা আছে ২:৭৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If You Have Buried Someone",
+          "bn": "আপনি যদি কাউকে কবর দিয়ে থাকেন"
+        },
+        "p": [
+          {
+            "en": "A reader who has lost someone may find it hard to read of a dead man getting up. So it should be said gently: the verse does not promise that anyone we have lost will come back to us in this life, and it tells us nothing about how any one of them is now. Missing them is no weakness of faith. The Prophet ﷺ himself wept over his dying son, as the reflection on 12:84 tells. What the verse does say is that Allah gives life to the dead, and al-Qurtubi's gloss leaves out no one who has died.",
+            "bn": "যিনি আপনজন হারিয়েছেন, মৃত একজন মানুষের উঠে দাঁড়ানোর কথা পড়তে তাঁর কষ্ট হতে পারে। তাই কথাটা নরম করেই বলা দরকার। আমরা যাদের হারিয়েছি তাদের কেউ এই জীবনে ফিরে আসবে, আয়াত এমন ওয়াদা করে না। তাদের কে এখন কেমন আছে, সে কথাও বলে না। তাদের জন্য মন কাঁদা ঈমানের দুর্বলতা নয়। নবী ﷺ নিজেও তাঁর মৃত্যুপথযাত্রী ছেলের জন্য কেঁদেছেন, সে কথা আছে ১২:৮৪ আয়াতের আলোচনায়। আয়াতটি যা বলে তা হলো, আল্লাহ মৃতদের জীবন দেন। কুরতুবীর ব্যাখ্যায় সেখান থেকে মৃত কেউই বাদ পড়ে না।"
+          },
+          {
+            "en": "The next time you pass a graveyard, remember that the One who raised one man will raise all who lie there, and you with them. Then take one thing you would not want to be raised with, an unpaid debt, a grudge, a prayer let slip, and begin to put it right today. A du'a in our own words: O Allah, You give life to the dead. Keep that Day before my eyes, forgive the believers who went before us, and hold me back from what displeases You.",
+            "bn": "সামনে যেদিন কোনো কবরস্থানের পাশ দিয়ে যাবেন, মনে করুন, যিনি একজনকে জীবিত করেছেন তিনি সেখানে শুয়ে থাকা সবাইকে ওঠাবেন, সঙ্গে আপনাকেও। তারপর এমন একটা জিনিস ধরুন, যা নিয়ে আপনি সেদিন উঠতে চান না: বাকি থাকা ঋণ, মনে পুষে রাখা রাগ, ছুটে যাওয়া নামাজ। আজই সেটা শোধরানো শুরু করুন। আমাদের নিজেদের ভাষায় একটি দু'আ: হে আল্লাহ, আপনি মৃতদের জীবন দেন। সেই দিনটা আমার চোখের সামনে রাখুন, আমাদের আগে চলে যাওয়া মুমিনদের ক্ষমা করুন, আর যা আপনাকে অসন্তুষ্ট করে তা থেকে আমাকে ফিরিয়ে রাখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "2:74": {
     "sections": [
       {

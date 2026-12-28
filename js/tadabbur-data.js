@@ -71623,6 +71623,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Make your plan, and when it falls through, do not invent a reason Allah has not told you; bring Him what you need, and act on what is already clear.",
     "lessonBn": "পরিকল্পনা করুন। তা ভেস্তে গেলে এমন কারণ বানাবেন না যা আল্লাহ আপনাকে জানাননি। যা দরকার তাঁর কাছে চান, আর যেটুকু পরিষ্কার সেটুকু ধরে কাজ করুন।"
+  },
+  "2:73": {
+    "reflectionEn": "A man lay dead, and those who knew the truth about it were hiding it. Then came a command no one would have guessed: strike him with a part of the cow. Nothing in that touch could give life. Life came because Allah gave it. And the verse does not linger over the marvel. It turns at once and says: thus does Allah bring the dead to life. One man is raised in front of his own people, and the sentence opens onto everyone who has ever died. I was not there. What I have is the word of Allah about it, and a mind He asks me to use. Do I remember that Day only when someone mentions it, or does it reach the way I live this one?",
+    "reflectionBn": "একজন মানুষ মরে পড়ে আছে, আর আসল কথা যারা জানে তারা তা লুকাচ্ছে। তখন এমন এক আদেশ এল, যা কারও মাথায় আসার কথা নয়: গরুটির একটা অংশ দিয়ে তাকে আঘাত করো। ওই ছোঁয়ায় প্রাণ দেওয়ার মতো কিছুই ছিল না। প্রাণ এসেছে, কারণ আল্লাহ দিয়েছেন। আয়াতটিও সেই বিস্ময়ে আটকে থাকে না। সঙ্গে সঙ্গে বলে, এভাবেই আল্লাহ মৃতদের জীবন দেন। নিজের লোকদের চোখের সামনে উঠল একজন, অথচ কথাটা ছড়িয়ে গেল আজ পর্যন্ত যত মানুষ মারা গেছে সবার দিকে। আমি সেখানে ছিলাম না। আমার কাছে আছে এ বিষয়ে আল্লাহর কথা, আর একটা মন, যা তিনি খাটাতে বলেন। সেই দিনের কথা কি শুধু কেউ তুললেই আমার মনে পড়ে, নাকি আজকের দিনটা আমি কীভাবে কাটাই তাতেও তার ছাপ থাকে?",
+    "pointsEn": [
+      "If I kept in mind this week that I will be raised, which one habit of mine would have to change first?",
+      "Which sign has Allah already let me see, and what did I do with it once the wonder wore off?",
+      "When He asks something whose reason I cannot see, do I do it, or do I wait until it is explained to my satisfaction?",
+      "Do I chase the details the Quran left out, and lose hold of the thing it actually said?",
+      "When I stand beside a grave, what do I truly believe about the One who can raise the people in it?"
+    ],
+    "pointsBn": [
+      "আমাকে আবার জীবিত করা হবে, এ সপ্তাহে কথাটা মনে রাখলে আমার কোন অভ্যাসটা সবার আগে বদলাতে হতো?",
+      "আল্লাহ আমাকে কোন নিদর্শন এরই মধ্যে দেখিয়েছেন? বিস্ময় কেটে যাওয়ার পর সেটা নিয়ে আমি কী করেছি?",
+      "তিনি এমন কিছু চাইলেন যার কারণ আমি বুঝি না। আমি কি তা করি, নাকি মনমতো ব্যাখ্যা না পাওয়া পর্যন্ত বসে থাকি?",
+      "কুরআন যেসব খুঁটিনাটি বলেনি, সেগুলোর পেছনে ছুটতে গিয়ে কি আসল কথাটাই হারিয়ে ফেলি?",
+      "কোনো কবরের পাশে দাঁড়িয়ে আমি সত্যিই কী বিশ্বাস করি সেই সত্তার ব্যাপারে, যিনি কবরের মানুষগুলোকে আবার ওঠাতে পারেন?"
+    ],
+    "lessonEn": "He who raised one man in front of his people will raise us all; let that certainty hold you back from wrong today, not only comfort you.",
+    "lessonBn": "যিনি একজনকে তার লোকদের সামনে জীবিত করেছেন, তিনি আমাদের সবাইকে ওঠাবেন। এই বিশ্বাস শুধু সান্ত্বনা হয়ে না থাকুক, আজই আপনাকে অন্যায় থেকে ফিরিয়ে রাখুক।"
   }
 };
 
