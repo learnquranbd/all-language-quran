@@ -70843,6 +70843,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A person's worth is not the price others put on them. Do not measure yourself by those who valued you little, nor look down on anyone whose rank with Allah you cannot see.",
     "lessonBn": "মানুষ যে দাম ধরে, সেটা কারও আসল মূল্য নয়। যারা আপনাকে কম দাম দিয়েছে তাদের মাপে নিজেকে মাপবেন না, আর আল্লাহর কাছে যার মর্যাদা আপনি দেখতে পান না তাকে ছোট ভাববেন না।"
+  },
+  "2:103": {
+    "reflectionEn": "Imagine someone walking away from a stall, pleased with what they bought, while something far better, meant for them, stays behind on the table. This verse shows us that table. After people chose what harmed them, Allah names what they passed by: had they believed and been mindful of Him, a reward from Him would have been better. Two things were asked: faith in the heart, and care over what the hands go after. Then comes the quiet ending: if only they knew. I say that I know it. Yet how often do I choose as though nobody had told me? The verse speaks of people who had already chosen. I am still standing at the stall, and today's choice is not made yet.",
+    "reflectionBn": "ধরুন, কেউ দোকান থেকে খুশি মনে সওদা নিয়ে ফিরছে। অথচ তার জন্য রাখা এর চেয়ে বহুগুণ ভালো জিনিসটা পড়ে রইল টেবিলেই। এ আয়াত আমাদের সেই টেবিলটা দেখায়। মানুষ নিজের ক্ষতির জিনিস বেছে নিল। তারপর আল্লাহ বলে দিলেন, কী তারা পাশ কাটিয়ে গেল: তারা যদি ঈমান আনত আর তাকওয়া অবলম্বন করত, তবে আল্লাহর কাছ থেকে পাওয়া প্রতিদানই হতো উত্তম। চাওয়া হয়েছিল দুটি জিনিস। অন্তরে ঈমান, আর হাত কোন দিকে বাড়ছে সে ব্যাপারে সাবধানতা। শেষে খুব শান্ত একটা কথা: যদি তারা জানত! আমি তো বলি, আমি জানি। তবু কতবার এমনভাবে বেছে নিই, যেন কেউ আমাকে কিছু বলেইনি? আয়াতের মানুষগুলো বেছে নিয়ে ফেলেছিল। আমি এখনো দোকানের সামনে দাঁড়িয়ে, আজকের বাছাই এখনো বাকি।",
+    "pointsEn": [
+      "What am I holding on to right now that I would put down if I truly believed something better was waiting with Allah?",
+      "Where is my faith clear on my tongue but missing from what my hands go after?",
+      "Which gain of mine has already begun to cost me more than it gave?",
+      "When did I last leave something for Allah's sake, and did I trust that He would not let it go to waste?",
+      "What do I say I know about the Hereafter that my choices this week did not show?"
+    ],
+    "pointsBn": [
+      "এখন কোন জিনিসটা আঁকড়ে আছি, যা আমি ছেড়ে দিতাম, যদি মন থেকে মানতাম যে আল্লাহর কাছে এর চেয়ে ভালো কিছু আছে?",
+      "কোথায় আমার ঈমান মুখে স্পষ্ট, কিন্তু হাতের কাজে তার দেখা নেই?",
+      "আমার কোন লাভটা যা দিয়েছে, তার চেয়ে বেশি কেড়ে নিতে শুরু করেছে?",
+      "শেষ কবে আল্লাহর জন্য কিছু ছেড়েছি? তিনি তা বৃথা যেতে দেবেন না, এ ভরসা কি তখন ছিল?",
+      "আখিরাতের কোন কথাটা আমি জানি বলে দাবি করি, অথচ এ সপ্তাহের বাছাইয়ে তার ছাপ পড়েনি?"
+    ],
+    "lessonEn": "Even a little from Allah is better than anything we would trade our faith for; let that decide the choice while it is still open.",
+    "lessonBn": "আল্লাহর কাছ থেকে পাওয়া সামান্যও সেসব কিছুর চেয়ে উত্তম, যার জন্য মানুষ ঈমান বিকিয়ে দেয়। বাছাইয়ের সুযোগ থাকতেই কথাটা মনে রেখে সিদ্ধান্ত নিন।"
   }
 };
 

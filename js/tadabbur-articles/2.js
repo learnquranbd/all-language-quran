@@ -9043,6 +9043,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:103": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Better Thing Left Behind",
+          "bn": "যে ভালোটা পড়ে রইল"
+        },
+        "p": [
+          {
+            "en": "Verse 2:102 ends on a bad sale: people gave up their own selves for magic, if only they knew. What they followed, and how, is told in the reflection on 2:102. This verse, twelve Arabic words long, turns to the other side of that sale. Wa law annahum amanu wa-ttaqaw la-mathubatun min 'indi llahi khayr: had they believed and been mindful of Allah, a reward from Allah would have been better, if only they knew.",
+            "bn": "২:১০২ আয়াত শেষ হয় এক মন্দ বেচাকেনায়: কিছু মানুষ জাদুর বদলে নিজেদেরই বিকিয়ে দিল, যদি তারা জানত! তারা কীসের পেছনে গিয়েছিল, কীভাবে, সে কথা আছে ২:১০২ আয়াতের আলোচনায়। বারোটি শব্দের এই আয়াত সেই বেচাকেনার অন্য পিঠটা দেখায়। ওয়া লাও আন্নাহুম আমানূ ওয়াত্তাকাও লামাছূবাতুম মিন ইনদিল্লাহি খাইর: তারা যদি ঈমান আনত আর তাকওয়া অবলম্বন করত, তবে আল্লাহর কাছ থেকে পাওয়া প্রতিদানই হতো উত্তম, যদি তারা জানত!"
+          },
+          {
+            "en": "Tantawi, in al-Tafsir al-Wasit, describes the turn. Allah has set out the harm that came of following falsehood, he says, and now sets out the good that would have come back to them had they followed the truth. The verse names two things they could have done and one thing that would have been waiting for them. Beside what they carried off, it places what they left lying there.",
+            "bn": "এই মোড় ফেরাটা তানতাবী তাঁর আত-তাফসীরুল ওয়াসীতে খুলে বলেন। বাতিলের পেছনে চলায় কী ক্ষতি হলো, আল্লাহ তা আগে জানিয়েছেন। এবার জানাচ্ছেন, হকের পথে চললে কী কী ভালো তাদের কাছে ফিরে আসত। আয়াতে দুটি কাজের নাম আসে, যা তারা করতে পারত। আর একটি জিনিসের নাম, যা তাদের জন্য থাকত। তারা যা নিয়ে গেল, তার পাশেই আয়াত রেখে দেয় যা তারা ফেলে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Loss Is Being Named",
+          "bn": "কাদের ক্ষতির কথা হচ্ছে"
+        },
+        "p": [
+          {
+            "en": "The verse says only they, and the commentators fill in the word differently. At-Tabari: those who learn from the two angels, the people of 2:102. The Muyassar: the Jews. Tantawi goes by what was done: those Jews who threw the Book of Allah aside, which points back to 2:101. Al-Qurtubi and Ibn Kathir name no one here. Ibn Kathir knows them by their choice, what they picked for themselves and were content with. Al-Baghawi names no group at this word either.",
+            "bn": "আয়াতে আছে শুধু ‘তারা’। শব্দটা তাফসীরকারেরা একেকজন একেকভাবে ভরাট করেন। তাবারী বলেন, যারা দুই ফেরেশতার কাছে শেখে, অর্থাৎ ২:১০২ আয়াতের মানুষেরা। মুয়াসসার বলে, ইহুদিরা। তানতাবী পরিচয় দেন কাজ দিয়ে: সেই ইহুদিরা, যারা আল্লাহর কিতাব ছুড়ে ফেলেছিল। তাতে কথাটা ফিরে যায় ২:১০১ আয়াতে। কুরতুবী আর ইবন কাসীর এখানে কারও নাম নেন না। ইবন কাসীর তাদের চেনান তাদের পছন্দ দিয়ে, নিজেদের জন্য যা তারা বেছে নিয়েছিল আর যাতে খুশি ছিল। বাগাভীও এ শব্দে কোনো দলের নাম করেন না।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: people who were offered something better and took something else. It licenses nothing against any Jewish person or community, or against anyone else, living today. 2:101 speaks of a party, not of a whole people, and 3:113 says of the People of the Book that they are not all alike. What the sentence holds out to those it speaks of is a reward. No reader can turn it into a reason to shut that door on somebody.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত যা বর্ণনা করে, কেবল তা-ই বর্ণনা করে: কিছু মানুষের সামনে ভালোটা ছিল, তারা নিল অন্যটা। আজ বেঁচে থাকা কোনো ইহুদি ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে, কিংবা অন্য কারও বিরুদ্ধে, এ আয়াত কিছুরই অনুমতি দেয় না। ২:১০১ আয়াত বলেছে একটি দলের কথা, গোটা জাতির কথা নয়। আর ৩:১১৩ আয়াত আহলে কিতাব সম্পর্কে বলে, তারা সবাই এক রকম নয়। যাদের কথা এখানে বলা হচ্ছে, তাদের সামনে বাক্যটা তুলে ধরে প্রতিদান। সে দরজা কারও মুখের উপর বন্ধ করার অজুহাত কোনো পাঠক এখান থেকে বানাতে পারেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Belief That Reaches the Hands",
+          "bn": "যে ঈমান হাত পর্যন্ত পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "The first verb of the condition is amanu, they believed. At-Tabari explains it as affirming the truth of Allah, of His Messenger, and of what he brought them from their Lord. Al-Baghawi says belief in Muhammad ﷺ and the Qur'an. Ibn Kathir says belief in Allah and His messengers. Tantawi gives two possibilities, joined by an or: that they believed in Muhammad ﷺ, or that they believed in the Torah with a true belief. He does not choose between them.",
+            "bn": "শর্তের প্রথম ক্রিয়া আমানূ, তারা ঈমান আনত। তাবারীর ব্যাখ্যায় এর মানে আল্লাহকে, তাঁর রাসূলকে আর রবের কাছ থেকে তিনি যা এনেছেন তাকে সত্য বলে মেনে নেওয়া। বাগাভী বলেন, মুহাম্মাদ ﷺ আর কুরআনের উপর ঈমান। ইবন কাসীর বলেন, আল্লাহ ও তাঁর রাসূলদের উপর ঈমান। তানতাবী দুটি সম্ভাবনা রাখেন, মাঝখানে একটা ‘অথবা’ দিয়ে: মুহাম্মাদ ﷺ-এর উপর ঈমান, অথবা তাওরাতের উপরই খাঁটি ঈমান। দুটির কোনোটি তিনি বেছে নেন না।"
+          },
+          {
+            "en": "The second is ittaqaw, they were mindful and guarded themselves. Here the glosses run from narrow to wide. Al-Qurtubi says they guarded against magic. Al-Baghawi says against their former disbelief and against magic. Ibn Kathir says against forbidden things; Tantawi, against whatever brings sin, magic included. At-Tabari describes a way of living: they feared their Lord and His punishment, obeyed Him in what He made obligatory, and kept away from disobeying Him. He then speaks of one recompense for both, their faith and their taqwa. 5:65 joins the same two verbs, and its reflection takes up the answer given there.",
+            "bn": "দ্বিতীয় ক্রিয়া ইত্তাকাও, তারা তাকওয়া অবলম্বন করত, নিজেদের বাঁচিয়ে চলত। এখানে ব্যাখ্যাগুলো ছোট পরিসর থেকে বড় পরিসরে যায়। কুরতুবী বলেন, জাদু থেকে বাঁচত। বাগাভী বলেন, তাদের আগের কুফর থেকে আর জাদু থেকে। ইবন কাসীর বলেন, হারাম জিনিস থেকে। তানতাবী বলেন, যা কিছু গুনাহে ফেলে তা থেকে, জাদুও তার মধ্যে। তাবারীর বর্ণনায় এ এক গোটা জীবনযাপন: তারা রবকে ও তাঁর শাস্তিকে ভয় করত, তাঁর ফরজগুলো আদায় করে তাঁকে মানত, তাঁর নাফরমানি থেকে দূরে থাকত। এরপর ঈমান আর তাকওয়া দুটির জন্য তিনি একটাই প্রতিদানের কথা বলেন। ৫:৬৫ আয়াতেও এ দুই ক্রিয়া পাশাপাশি আসে। সেখানকার জবাব নিয়ে কথা আছে সেই আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word That Means Coming Back",
+          "bn": "যে শব্দে ফিরে আসার কথা"
+        },
+        "p": [
+          {
+            "en": "The word for reward is mathubah. Qatadah, as-Suddi and ar-Rabi', all in at-Tabari, explain it with the everyday word thawab, reward. At-Tabari himself goes to the root. A thing is said to thaba to you when it returns to you. So to reward a man for a gift is to send something back to him in its place. From there, he says, anyone who gives another a return for his work, his gift or his kindness came to be called a rewarder.",
+            "bn": "প্রতিদানের জন্য এখানে শব্দটি মাছূবাহ। তাবারীতে কাতাদা, সুদ্দী ও রাবী তিনজনই একে বোঝান চেনা শব্দ ছাওয়াব দিয়ে, অর্থাৎ প্রতিদান। তাবারী নিজে যান শব্দের গোড়ায়। কোনো জিনিস আপনার কাছে ফিরে এলে আরবরা বলে, সেটা আপনার দিকে ছাবা করেছে। তাই উপহারের প্রতিদান দেওয়া মানে তার জায়গায় অন্য কিছু ফেরত পাঠানো। তাবারী বলেন, সেখান থেকেই যে কেউ অন্যের কাজ, উপহার বা উপকারের বদলা দেয়, তাকে প্রতিদানদাতা বলা হতে থাকে।"
+          },
+          {
+            "en": "He carries this over to Allah's reward: He gives His servants a return and a recompense for their deeds, until something comes back to them in place of the work they did. Set that beside 2:102. There people learn what harms them and does not benefit them, and give themselves in payment. Here the deed goes out and good returns. The pairing is this article's own; both halves are in the verses. The noun alone promises nothing, since 5:60 uses it of a recompense that is evil. What makes it good news here is the word after it: better.",
+            "bn": "এই অর্থটাই তিনি আল্লাহর প্রতিদানে নিয়ে আসেন। আল্লাহ বান্দাদের আমলের বদলা ও বিনিময় দেন, ফলে তারা যে কাজ করেছে তার জায়গায় কিছু একটা তাদের কাছে ফিরে আসে। এবার ২:১০২ আয়াত পাশে রাখুন। সেখানে মানুষ শেখে এমন জিনিস, যা তাদের ক্ষতি করে, উপকার করে না, আর দাম হিসেবে দেয় নিজেদেরই। এখানে আমল যায়, কল্যাণ ফিরে আসে। এভাবে মিলিয়ে দেখাটা এ প্রবন্ধের নিজের, তবে দুটি দিকই আয়াতে আছে। শব্দটা একা কোনো আশ্বাস দেয় না, কারণ ৫:৬০ আয়াতে একই শব্দ এসেছে মন্দ প্রতিফলের জন্য। এখানে তা সুখবর হয়ে ওঠে পরের শব্দটার জন্য: উত্তম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Had They Believed, Then What?",
+          "bn": "ঈমান আনলে কী হতো?"
+        },
+        "p": [
+          {
+            "en": "An if of this kind needs an answer, al-Qurtubi notes, yet no verb follows here to say what would have happened. One view is that the answer is left unsaid, they would have been rewarded: al-Qurtubi has it from al-Akhfash Sa'id, at-Tabari from a Basran grammarian he does not name. The other is that the word reward is itself the answer: al-Qurtubi gives this as the view of some, at-Tabari has it from another unnamed Basran, and Tantawi holds it too. At-Tabari does not say which he prefers.",
+            "bn": "কুরতুবী জানান, এ ধরনের ‘যদি’র একটা জবাব লাগে। অথচ কী হতো, তা বলার মতো কোনো ক্রিয়া এখানে নেই। এক মত হলো, জবাবটা মুখে বলা হয়নি, আর তা হলো: তাদের প্রতিদান দেওয়া হতো। কুরতুবী এটি আনেন আখফাশ সাঈদ থেকে, তাবারী আনেন বসরার এক ব্যাকরণবিদ থেকে, নাম না বলে। অন্য মতে, প্রতিদান শব্দটাই জবাব। কুরতুবী একে কিছু লোকের মত বলে জানান, তাবারী আনেন বসরার আরেক নাম-না-বলা ব্যাকরণবিদ থেকে, আর তানতাবীও এ মতই নেন। দুটির কোনটি তাবারীর পছন্দ, তা তিনি বলেন না।"
+          },
+          {
+            "en": "On either view, the reward is what they missed. At-Tabari puts it in his own words before he turns to grammar: Allah's recompense for their faith and their taqwa would have been better for them than magic and what they earned by it. Tantawi quotes the author of al-Kashshaf on why a noun stands where a verb was expected: it shows the reward as firm and settled, as the wording of the greeting salamun 'alaykum does.",
+            "bn": "যে মতই ধরা হোক, তারা যা হারাল তা ওই প্রতিদান। ব্যাকরণে যাওয়ার আগে তাবারী কথাটা নিজের ভাষায় বলেন: জাদু আর জাদু দিয়ে যা কামিয়েছে, তার চেয়ে তাদের ঈমান ও তাকওয়ার জন্য আল্লাহর প্রতিদান তাদের পক্ষে ভালো হতো। যেখানে ক্রিয়া আসার কথা, সেখানে বিশেষ্য কেন, তা বোঝাতে তানতাবী কাশশাফের লেখকের কথা তোলেন: এতে প্রতিদানটা স্থির ও পাকা বলে বোঝা যায়, যেমন বোঝায় সালামুন আলাইকুম বলার ভঙ্গি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Little That Outweighs",
+          "bn": "অল্পটুকুও যেখানে ভারী"
+        },
+        "p": [
+          {
+            "en": "The verse says only khayr, better, without saying better than what. The Muyassar, like at-Tabari, answers: than magic and what they gained by it. Tantawi says than magic and anything else. Ibn Kathir says than what they had chosen for themselves and were content with. The other side of the scale is left open, and whatever I am holding when I read it can be set down there. The verse only asks what it weighs beside this.",
+            "bn": "আয়াত বলে শুধু খাইর, উত্তম। কীসের চেয়ে, তা বলে না। তাবারীর মতো মুয়াসসারের জবাবও: জাদু আর তা দিয়ে যা পেয়েছে তার চেয়ে। তানতাবী বলেন, জাদু ও অন্য সবকিছুর চেয়ে। ইবন কাসীর বলেন, নিজেদের জন্য যা তারা পছন্দ করেছিল আর যাতে খুশি ছিল, তার চেয়ে। পাল্লার অন্য পাশটা খোলা থাকে। আয়াতটা পড়ার সময় আমার হাতে যা আছে, সেটাই ওখানে তুলে দেখা যায়। আয়াত শুধু জানতে চায়, এর পাশে রাখলে তার ওজন কত।"
+          },
+          {
+            "en": "How little of it would be enough? Al-Alusi, as Tantawi quotes him, hears a hint of smallness in the indefinite word, so that even a little of Allah's reward in the lasting Hereafter is better than much enjoyment in a passing world. A general narration, which no commentary read here attaches to the verse, stands close to this. In Sahih al-Bukhari (3250) the Prophet ﷺ sets a space in Paradise no larger than a whip above this whole world; the wording is in the reflection on 3:185.",
+            "bn": "তার কতটুকু হলেই যথেষ্ট? তানতাবীর উদ্ধৃতিতে আলূসী বলেন, শব্দটা অনির্দিষ্ট রাখায় অল্পের আভাস আসে, তাই চিরস্থায়ী আখিরাতে আল্লাহর সামান্য প্রতিদানও ফুরিয়ে যাওয়া দুনিয়ার অনেক ভোগের চেয়ে উত্তম। একটি সাধারণ বর্ণনা এ কথার কাছাকাছি। এখানে পড়া কোনো তাফসীর সেটিকে এ আয়াতের সঙ্গে জোড়েনি। সহীহ বুখারীতে (৩২৫০) নবী ﷺ জান্নাতে চাবুক রাখার মতো একটু জায়গাকে গোটা দুনিয়ার উপরে রেখেছেন। হাদীসের ভাষা আছে ৩:১৮৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Only They Knew, Twice",
+          "bn": "দুবার ‘যদি তারা জানত’"
+        },
+        "p": [
+          {
+            "en": "The same words, law kanu ya'lamun, close 2:102 and close this verse. Yet 2:102 also says that they knew. Al-Qurtubi relates several answers there. From Qutrub and al-Akhfash: the devils knew, and the humans who sold themselves did not. From az-Zajjaj: the scholars among them knew, but stopped acting on it, and so stood where someone who does not know stands. At-Tabari, on 2:102, says that those who learned from the two angels did not know how badly the sale would end, while the party who threw the Book behind their backs did know.",
+            "bn": "২:১০২ আয়াত আর এ আয়াত শেষ হয় একই কথায়: লাও কানূ ইয়ালামূন, যদি তারা জানত। অথচ ২:১০২ আয়াতেই আছে, তারা জানত। সেখানে কুরতুবী কয়েকটি জবাব আনেন। কুতরুব ও আখফাশ থেকে: জানত শয়তানরা, আর যে মানুষেরা নিজেদের বিকিয়েছে তারা জানত না। যাজ্জাজ থেকে: তাদের আলেমরা জানত, কিন্তু সেই জানা অনুযায়ী আমল ছেড়ে দিয়েছিল, তাই গিয়ে দাঁড়াল না-জানা মানুষের জায়গায়। ২:১০২ আয়াতে তাবারী বলেন, দুই ফেরেশতার কাছে যারা শিখেছিল তারা জানত না এ সওদার শেষ কত মন্দ, আর যে দল কিতাব পিঠের পেছনে ছুড়ে ফেলেছিল, তারা জানত।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains the two statements much as az-Zajjaj does. The Qur'an first says that they knew, and then takes the word back with if only they knew, because their practice went against their knowledge. When someone neither acts on what he knows nor tries to understand it properly, it says, his knowledge is no better than ignorance. Al-Baghawi lists the same answer as the second of two views; in the first, it is the devils who knew.",
+            "bn": "মাআরিফুল কুরআন দুটি কথাকে অনেকটা যাজ্জাজের মতোই মেলায়। কুরআন আগে বলে, তারা জানত। তারপর ‘যদি তারা জানত’ বলে সেই জানাকে নাকচ করে, কারণ তাদের কাজ চলেছিল জানার উল্টো দিকে। কেউ যা জানে তা অনুযায়ী যদি আমল না করে, ঠিকমতো বোঝার চেষ্টাও না করে, তবে তার জ্ঞান অজ্ঞতার চেয়ে ভালো কিছু নয়। বাগাভী একই জবাব আনেন দুটি মতের দ্বিতীয়টি হিসেবে। প্রথম মতে, জানত শয়তানরা।"
+          },
+          {
+            "en": "On 2:103 itself the missing knowledge has its own object. At-Tabari says what they lacked was knowing how great Allah's reward is, and the measure of His recompense for obeying Him. The Muyassar: had they truly known what faith and taqwa bring, they would have believed. Tantawi: had they known Allah's reward, they would not have bought magic at the price of faith. So, on at-Tabari's reading, the first ending is about how bad the bargain was, and the second about how good the thing was that they passed by.",
+            "bn": "২:১০৩ আয়াতে এসে না-জানা বিষয়টা আলাদা। তাবারী বলেন, তারা জানত না আল্লাহর প্রতিদান কত বড়, তাঁর আনুগত্যের বদলার পরিমাণ কত। মুয়াসসার বলে, ঈমান ও তাকওয়ায় কী মেলে তা সত্যিকারভাবে জানলে তারা ঈমান আনত। তানতাবী বলেন, আল্লাহর প্রতিদানের কথা জানলে তারা ঈমানের দামে জাদু কিনত না। তাবারীর পাঠে তাই প্রথম সমাপ্তি বলে সওদাটা কত মন্দ ছিল, আর দ্বিতীয়টি বলে পাশ কাটিয়ে যাওয়া জিনিসটা কত ভালো ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One If Closed, Another Open",
+          "bn": "এক ‘যদি’ বন্ধ, আরেকটি খোলা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi quotes Muhammad ibn Yazid on what sets law apart: the words of condition turn a past verb toward the future, and law does not. It looks back. The Qur'an also puts these two verbs after the other if, in, and speaks to the listener: if you believe and are mindful, He will give you your rewards (47:36), and there is a great reward for you (3:179). Ibn Kathir sets 28:80 beside our verse, where people given knowledge say that Allah's reward is better for whoever believes and does right.",
+            "bn": "লাও কোথায় আলাদা, তা বোঝাতে কুরতুবী মুহাম্মাদ ইবন ইয়াযীদের কথা তোলেন: শর্তের শব্দগুলো অতীতের ক্রিয়াকে ভবিষ্যতের দিকে ঘুরিয়ে দেয়, লাও তা করে না। সে তাকায় পেছনে। কুরআন এ দুটি ক্রিয়াকেই আবার আনে অন্য ‘যদি’, অর্থাৎ ইন-এর পরে, আর সরাসরি শ্রোতাকে বলে: তোমরা যদি ঈমান আনো ও তাকওয়া অবলম্বন করো, তিনি তোমাদের প্রতিদান দেবেন (৪৭:৩৬), তোমাদের জন্য আছে মহাপ্রতিদান (৩:১৭৯)। ইবন কাসীর আমাদের আয়াতের পাশে রাখেন ২৮:৮০ আয়াত। সেখানে জ্ঞানপ্রাপ্ত মানুষেরা বলে, যে ঈমান আনে ও সৎকাজ করে তার জন্য আল্লাহর প্রতিদানই উত্তম।"
+          },
+          {
+            "en": "Among the People of the Book there were those who did believe. A general narration in Sahih al-Bukhari (97), which no commentary read here attaches to this verse, counts among three who have a double reward the one from the People of the Book who believed in his own prophet and then in Muhammad ﷺ. It is given in full in the reflection on 28:54. For such a person the sentence no longer begins with had they. The reward is his, and it is counted twice.",
+            "bn": "আহলে কিতাবের মধ্যে এমন মানুষও ছিলেন, যাঁরা ঈমান এনেছেন। সহীহ বুখারীর একটি সাধারণ বর্ণনায় (৯৭) তিনজনের জন্য দ্বিগুণ প্রতিদানের কথা আছে। তাঁদের একজন আহলে কিতাবের সেই মানুষ, যিনি নিজের নবীর উপর ঈমান এনেছেন, তারপর মুহাম্মাদ ﷺ-এর উপরও। এখানে পড়া কোনো তাফসীর বর্ণনাটিকে এ আয়াতের সঙ্গে জোড়েনি। এর পুরো ভাষ্য আছে ২৮:৫৪ আয়াতের আলোচনায়। এমন মানুষের বেলায় বাক্যটা আর ‘যদি ঈমান আনত’ দিয়ে শুরু হয় না। প্রতিদান তাঁর, আর তা গোনা হয় দুবার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before It Becomes Had I",
+          "bn": "‘যদি করতাম’ বলার আগে"
+        },
+        "p": [
+          {
+            "en": "Many of my own losses could be told in this sentence. A gain I knew was not clean, a grudge I kept because it tasted sweet, an hour given to what I knew was empty: none of them looked like a sale while it was going on. The verse lets me ask its question early, while the answer can still help. If I leave this for Allah, what might He give me in its place, and do I believe that it is better?",
+            "bn": "আমার নিজের অনেক ক্ষতির কাহিনিও এই এক বাক্যে বলা যায়। এমন লাভ, যা পরিষ্কার নয় জেনেও নিয়েছি। এমন রাগ, যা মিষ্টি লাগে বলে পুষে রেখেছি। এমন এক ঘণ্টা, যা ফাঁকা জেনেও দিয়ে দিয়েছি। তখন একটাকেও বেচাকেনা মনে হয়নি। আয়াতটা আমাকে প্রশ্নটা আগেভাগে করার সুযোগ দেয়, যখন জবাবটা এখনো কাজে লাগবে। এটা আল্লাহর জন্য ছেড়ে দিলে তিনি এর জায়গায় কী দিতে পারেন? আর সেটা যে উত্তম, আমি কি তা বিশ্বাস করি?"
+          },
+          {
+            "en": "Then there is knowing. I can recite that Allah's reward is better and still choose as if I had never heard it. So this week I take one thing where belief is on my tongue and taqwa is missing from my hands, and I leave it for His sake. And I ask, in words of my own and not from a narration: O Allah, show me the worth of what is with You before I choose, and let what I know be seen in what I do.",
+            "bn": "তারপর আসে জানার কথা। আল্লাহর প্রতিদান উত্তম, এ কথা মুখে তিলাওয়াত করেও আমি এমনভাবে বেছে নিতে পারি, যেন কোনোদিন শুনিইনি। তাই এ সপ্তাহে একটা জিনিস ধরি, যেখানে ঈমান মুখে আছে কিন্তু হাতে তাকওয়া নেই, আর তাঁর জন্যই সেটা ছেড়ে দিই। তারপর নিজের ভাষায় চাই, কোনো বর্ণনা থেকে নয়: হে আল্লাহ, বেছে নেওয়ার আগেই আমাকে দেখিয়ে দিন আপনার কাছে যা আছে তার মূল্য কত। আর আমি যা জানি, তা যেন আমার কাজে দেখা যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "2:104": {
     "sections": [
       {
