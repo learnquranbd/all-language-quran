@@ -5863,6 +5863,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:62": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Answer Made of Hours",
+          "bn": "যে জবাব সময় দিয়ে গড়া"
+        },
+        "p": [
+          {
+            "en": "Wa huwa alladhi ja'ala al-layla wa an-nahara khilfatan: and it is He who made the night and the day a khilfa, for whoever wishes to remember or wishes to give thanks. In 25:60 people asked what the Most Merciful is, and 25:61 answered with the sky, its lamp and its moon. This verse brings the answer down into the hours every listener lives in. Al-Qurtubi hears it that way. It is as though, he writes, when they said, and what is the Most Merciful, the reply was: it is He who has power over these things.",
+            "bn": "ওয়া হুওয়াল্লাযী জা'আলাল লাইলা ওয়ান নাহারা খিলফাতান: আর তিনিই রাত ও দিনকে করেছেন খিলফা, তার জন্য যে মনে করতে চায় কিংবা শোকর করতে চায়। ২৫:৬০ আয়াতে লোকেরা জানতে চেয়েছিল, রহমান আবার কী? ২৫:৬১ জবাব দিয়েছে আকাশ, তার প্রদীপ আর তার চাঁদ দেখিয়ে। এ আয়াত সেই জবাব নামিয়ে আনে সময়ের ভেতরে, যে সময়ে প্রত্যেক শ্রোতা বাস করে। কুরতুবীও কথাটা এভাবেই শোনেন। তিনি লেখেন, যেন তারা যখন বলল রহমান আবার কী, তখন জবাব এল: তিনি সেই সত্তা, এসব কিছুর উপর যাঁর ক্ষমতা আছে।"
+          },
+          {
+            "en": "One word carries most of the weight here: khilfa. The commentators explain it in three ways, and at-Tabari sets the three side by side with their holders. One reading is about a deed that was missed, another about dark and light, the third about taking turns. The names do not divide neatly, since two of the early authorities turn up on more than one side. So each view is given below with its holders, as each book reports them.",
+            "bn": "এ আয়াতের ভার অনেকটাই বহন করে একটি শব্দ: খিলফা। তাফসীরকারেরা এর ব্যাখ্যা দেন তিনভাবে। তাবারী তিনটি মতই পাশাপাশি রাখেন, কে কোন মত দিয়েছেন তাও জানান। এক ব্যাখ্যায় শব্দটি বলে ছুটে যাওয়া আমলের কথা। আরেক ব্যাখ্যায় অন্ধকার আর আলোর কথা। তৃতীয় ব্যাখ্যায় পালা করে আসার কথা। তবে নামগুলো পরিষ্কার ভাগ হয়ে যায় না, কারণ প্রথম যুগের দুজনের নাম একাধিক মতের পাশে পাওয়া যায়। তাই নিচে প্রতিটি মত আসছে তার নিজের প্রবক্তাদের নামসহ, যে কিতাবে যেমন আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Standing In for the Other",
+          "bn": "একজনের বদলে আরেকজন"
+        },
+        "p": [
+          {
+            "en": "The first view in at-Tabari is that Allah made each of the two a replacement for the other, so that a deed done for Allah which slips away in one can be caught up in the other. He gives it from 'Umar ibn al-Khattab, Ibn 'Abbas (RA) and al-Hasan. Ibn 'Abbas says: whoever misses something of the night that he would have done reaches it by day, or something of the day, by night. Al-Hasan's words run in both directions in the same way.",
+            "bn": "তাবারী প্রথমে যে মত আনেন তা হলো: আল্লাহ রাত ও দিনের প্রত্যেকটিকে অন্যটির বদলি বানিয়েছেন। আল্লাহর জন্য করা কোনো আমল একটিতে ছুটে গেলে অন্যটিতে তা ধরা যায়। এ মত তিনি আনেন উমর ইবনুল খাত্তাব, ইবন আব্বাস (রাঃ) ও হাসান থেকে। ইবন আব্বাস বলেন, রাতের কোনো আমল কারও ছুটে গেলে সে দিনে তা পেয়ে যায়, আর দিনের কিছু ছুটলে পায় রাতে। হাসানের কথাও একইভাবে দুই দিক নিয়েই।"
+          },
+          {
+            "en": "Al-Baghawi reports the same view from Ibn 'Abbas, al-Hasan and Qatada, and explains khilfa as a successor and a substitute, each of the two standing in its companion's place. Ibn Kathir reports it from Ibn 'Abbas, 'Ikrima, Sa'id ibn Jubayr and al-Hasan. In his own words, Allah made the two follow each other to give His servants set times for worshipping Him, so whoever misses a deed in one makes it good in the other. He says much the same elsewhere; the reflection on 28:72 and 28:73 tells it.",
+            "bn": "বাগাভী একই মত আনেন ইবন আব্বাস, হাসান ও কাতাদা থেকে। খিলফার অর্থ তিনি করেন স্থলাভিষিক্ত ও বিনিময়: দুটির একটি তার সঙ্গীর জায়গায় দাঁড়ায়। ইবন কাসীর মতটি আনেন ইবন আব্বাস, ইকরিমা, সাঈদ ইবন জুবাইর ও হাসান থেকে। তাঁর নিজের কথায়, আল্লাহ দুটিকে একের পর এক আনেন, যাতে বান্দারা তাঁর ইবাদতের জন্য নির্দিষ্ট সময় পায়। তাই একটিতে কোনো আমল ছুটে গেলে মানুষ অন্যটিতে তা পুষিয়ে নেয়। এর কাছাকাছি কথা তিনি আরেক জায়গায়ও বলেছেন, ২৮:৭২ ও ২৮:৭৩ আয়াতের লেখায় তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What 'Umar Told the Man",
+          "bn": "লোকটিকে উমর যা বলেছিলেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari and al-Baghawi both carry a short scene from Shaqiq. A man came to 'Umar ibn al-Khattab (RA) and said that the prayer had escaped him that night. 'Umar told him to catch up in his day what had escaped him of his night, because Allah made the night and the day a khilfa for whoever wishes to remember. The report does not say which prayer it was, or what had kept the man from it. It records no rebuke either. 'Umar gives him the coming day, and a verse to go with it.",
+            "bn": "তাবারী ও বাগাভী দুজনেই শাকীক থেকে ছোট একটি ঘটনা আনেন। এক লোক উমর ইবনুল খাত্তাব (রাঃ)-এর কাছে এসে বলল, আজ রাতে তার নামাজ ছুটে গেছে। উমর তাকে বললেন, রাতে যা ছুটে গেছে তা দিনে ধরে নাও। কারণ আল্লাহ রাত ও দিনকে খিলফা করেছেন তার জন্য, যে মনে করতে চায়। কোন নামাজ ছুটেছিল, কেনই বা ছুটেছিল, বর্ণনায় তা নেই। কোনো বকুনির কথাও নেই। উমর তার হাতে তুলে দেন সামনের দিনটি, আর সঙ্গে একটি আয়াত।"
+          },
+          {
+            "en": "Ibn Kathir adds a second scene, which he takes from Abu Dawud at-Tayalisi, through al-Hasan. 'Umar (RA) once prayed the duha prayer at length, and someone remarked that he had done something that day which he did not usually do. He answered that part of his regular portion was still left, and he had wanted to complete it, or, in the narrator's other wording, to make it up. Then he recited this verse. Both scenes report a Companion's words and practice. Neither is a saying of the Prophet ﷺ.",
+            "bn": "ইবন কাসীর আরেকটি ঘটনা যোগ করেন। তিনি তা নেন আবু দাউদ তায়ালিসী থেকে, হাসানের সূত্রে। উমর (রাঃ) একদিন চাশতের নামাজ লম্বা করে পড়লেন। কেউ বলল, আজ আপনি এমন কিছু করলেন যা সাধারণত করেন না। তিনি জবাব দিলেন, আমার নিয়মিত আমলের কিছুটা বাকি ছিল, তাই চেয়েছি সেটা পুরো করতে। বর্ণনাকারীর আরেক শব্দে, কাযা করতে। তারপর তিনি এ আয়াত তিলাওয়াত করলেন। দুটি ঘটনাই একজন সাহাবীর কথা ও আমলের বর্ণনা। কোনোটিই নবী ﷺ-এর বাণী নয়।"
+          },
+          {
+            "en": "We pass these sayings on as the commentators give them, and we draw no ruling from them. Whether a missed prayer or fast is made up, when, and in what way, whether it was obligatory or voluntary, and what illness changes, are questions for a qualified scholar who can hear your own case. What the sayings do show is how these early Muslims met a missed act of worship.",
+            "bn": "তাফসীরকারেরা কথাগুলো যেভাবে এনেছেন, আমরা সেভাবেই পৌঁছে দিচ্ছি। এখান থেকে কোনো মাসআলা বের করছি না। ছুটে যাওয়া নামাজ বা রোজা কাযা করতে হবে কি না, কখন, কীভাবে, সেটা ফরজ ছিল না নফল, অসুস্থ হলে কী হবে, এসব প্রশ্ন নিয়ে যান একজন যোগ্য আলেমের কাছে, যিনি আপনার নিজের অবস্থা শুনে বলতে পারবেন। কথাগুলো যা দেখায় তা হলো, ইবাদত ছুটে গেলে প্রথম যুগের এই মুসলিমরা কী করতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dark and Bright, Going and Coming",
+          "bn": "আঁধার ও আলো, যাওয়া ও আসা"
+        },
+        "p": [
+          {
+            "en": "The second view in at-Tabari is that Allah made each of the two unlike its companion, this black and that white. He brings it from Mujahid by several chains, and Mujahid's whole comment is two words: black and white. Al-Qurtubi also gives it from Mujahid, who took khilfa from khilaf, being different. Ibn Kathir reports it from Mujahid and Qatada: the two are different, this with its blackness and that with its brightness. Qatada is therefore named for this view in Ibn Kathir and for the first view in al-Baghawi.",
+            "bn": "তাবারীর আনা দ্বিতীয় মত: আল্লাহ দুটির প্রত্যেকটিকে তার সঙ্গীর চেয়ে আলাদা করেছেন, এটি কালো, ওটি সাদা। তিনি এ মত আনেন মুজাহিদ থেকে, কয়েকটি সূত্রে। মুজাহিদের পুরো মন্তব্য দুটি শব্দ: কালো আর সাদা। কুরতুবীও এটি মুজাহিদ থেকেই আনেন, যিনি খিলফাকে নিয়েছেন খিলাফ থেকে, মানে আলাদা হওয়া। ইবন কাসীর মতটি আনেন মুজাহিদ ও কাতাদা থেকে: দুটি ভিন্ন রকম, এটি তার কালো নিয়ে, ওটি তার উজ্জ্বলতা নিয়ে। ফলে কাতাদার নাম ইবন কাসীরের কিতাবে এই মতের পাশে, আর বাগাভীর কিতাবে প্রথম মতের পাশে।"
+          },
+          {
+            "en": "The third view is that each comes after the other: when this goes, that comes. At-Tabari gives it from Mujahid again, by another chain, and from Ibn Zayd, who explains why it matters. Had Allah not made them a khilfa, he says, no one would know what to do. If all time were night, how would anyone know how to fast? If it were all day, how would anyone know how to pray? Ibn Zayd's own gloss joins the two ideas: they are different, and this one goes and that one comes.",
+            "bn": "তৃতীয় মত: একটির পর আরেকটি আসে। এটি গেলে ওটি আসে। তাবারী এ মতও আনেন মুজাহিদ থেকে, অন্য এক সূত্রে, আর আনেন ইবন যায়েদ থেকে। এতে লাভ কী, ইবন যায়েদ তা বুঝিয়ে বলেন। আল্লাহ এদের খিলফা না করলে কী করতে হবে কেউ জানত না। পুরো সময়টাই রাত হলে মানুষ রোজা রাখত কীভাবে? পুরোটাই দিন হলে নামাজ পড়ত কীভাবে? ইবন যায়েদের নিজের ব্যাখ্যায় দুটি ভাবনাই মিলে যায়: রাত আর দিন আলাদা, আর এটি যায়, ওটি আসে।"
+          },
+          {
+            "en": "Several commentators explain the verse by this third sense. Ibn Kathir says the two follow one another without slackening, and cites 14:33, 7:54 and 36:40; the last has a reflection of its own. As-Sa'di says one goes and the other comes after it, always, so that the two are never together and never both gone. Both Ibn Kathir and as-Sa'di also speak of making good in one what was missed in the other.",
+            "bn": "কয়েকজন তাফসীরকার আয়াতটি ব্যাখ্যা করেন এই তৃতীয় অর্থ ধরে। ইবন কাসীর বলেন, দুটি একে অন্যের পেছনে আসে, কোনো শিথিলতা নেই। তিনি ১৪:৩৩, ৭:৫৪ ও ৩৬:৪০ আয়াত আনেন। শেষেরটির আলাদা লেখা আছে। সা'দী বলেন, একটি যায়, তার পেছনে অন্যটি আসে, সবসময়। দুটি কখনো একসঙ্গে থাকে না, আবার দুটিই একসঙ্গে উধাও হয় না। একটিতে যা ছুটে গেছে অন্যটিতে তা ধরে নেওয়ার কথাও ইবন কাসীর ও সা'দী দুজনেই বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where at-Tabari Stops Short",
+          "bn": "তাবারীর আলোচনা যেখানে থামে"
+        },
+        "p": [
+          {
+            "en": "After listing the three views, at-Tabari does not say here which one is right. He turns to the word, a verbal noun, which is why it stays singular though it speaks of two; the Arabs use it when a thing comes in place of a thing that has gone. He quotes Zuhayr's wild cattle and gazelles walking khilfatan, one group leaving and another taking its place, then allows that he may have meant their varied colours, or their going one way and coming another. When he paraphrases the verse, he speaks of each coming after the other. That is his wording; he gives no verdict against the rest.",
+            "bn": "তিনটি মত তুলে ধরার পর তাবারী এখানে বলেন না কোনটি সঠিক। তিনি চলে যান শব্দটির আলোচনায়। শব্দটি ক্রিয়ামূল, তাই দুটির কথা বললেও একবচনেই থাকে। কোনো জিনিস চলে গিয়ে তার জায়গায় আরেকটি এলে আরবরা এ শব্দ বলে। তিনি যুহাইরের কবিতা আনেন, যেখানে বুনো গরু আর হরিণ চলে খিলফাতান: একদল যায়, আরেক দল তাদের জায়গা নেয়। তবে তিনি এও বলেন, যুহাইর হয়তো তাদের নানা রঙের কথা বুঝিয়েছেন, কিংবা একদিকে গিয়ে আরেকদিকে ফেরার কথা। আয়াতটি নিজের ভাষায় বলার সময় তিনি একটির পর অন্যটি আসার কথা বলেন। এটুকুই তাঁর কথা। বাকি মতগুলোর বিপক্ষে তিনি কোনো রায় দেন না।"
+          },
+          {
+            "en": "Al-Qurtubi does rank two of them. He opens with Abu 'Ubayda, for whom khilfa is anything that comes after another, then gives Mujahid's reading of difference, and says the first is stronger. The view about the missed deed he reports afterwards from 'Umar, Ibn 'Abbas and al-Hasan as the meaning they gave, without weighing it against the others. We record both books and take no side.",
+            "bn": "কুরতুবী অবশ্য দুটি মতের মধ্যে তুলনা করেন। তিনি শুরু করেন আবু উবাইদাকে দিয়ে, যাঁর কাছে একটির পরে আসা যেকোনো জিনিসই খিলফা। তারপর আনেন মুজাহিদের ভিন্নতার ব্যাখ্যা, আর বলেন প্রথমটি বেশি শক্তিশালী। ছুটে যাওয়া আমলের মতটি তিনি পরে আনেন উমর, ইবন আব্বাস ও হাসানের দেওয়া অর্থ হিসেবে। অন্যগুলোর সঙ্গে এর তুলনা করেন না। আমরা দুই কিতাবের কথাই জানালাম, কোনো পক্ষ নিলাম না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Remembering, Recited Two Ways",
+          "bn": "মনে করা, দুই কিরাতে"
+        },
+        "p": [
+          {
+            "en": "For whoever wishes to remember: at-Tabari notes two recitations of the verb. The readers of Madina and Basra, and some of Kufa, recite yadhdhakkara, with doubling, in the sense of taking heed; the general readers of Kufa recite yadhkura, without it. Both are well known and close in meaning, he says, and whichever a reciter uses, he is right. Al-Baghawi and al-Qurtubi name Hamza for the lighter form, and al-Qurtubi too says that the two mean the same.",
+            "bn": "যে মনে করতে চায় তার জন্য: এখানে ক্রিয়াটির দুটি কিরাত আছে বলে জানান তাবারী। মদীনা ও বসরার কারীরা, আর কুফার কেউ কেউ, পড়েন ইয়াযযাক্কারা, তাশদীদ দিয়ে, উপদেশ নেওয়ার অর্থে। কুফার সাধারণ কারীরা পড়েন ইয়াযকুরা, তাশদীদ ছাড়া। তিনি বলেন, দুটিই সুপরিচিত, অর্থও কাছাকাছি, যে যেটিই পড়ুক, সে সঠিক। হালকা রূপটির জন্য বাগাভী ও কুরতুবী হামযার নাম নেন। দুটির অর্থ যে এক, কুরতুবীও তা বলেন।"
+          },
+          {
+            "en": "Al-Qurtubi then adds a view introduced only as something said: the lighter form means recalling in one of the two times what was forgotten in the other. As for taking heed, he explains it as knowing that Allah did not make night and day this way in vain. The people of 3:190 and 3:191 say something close to that about the heavens and the earth. Joining the two passages here is our own reading.",
+            "bn": "এরপর কুরতুবী একটি মত যোগ করেন, শুধু 'বলা হয়েছে' বলে: হালকা রূপটির অর্থ, দুই সময়ের একটিতে যা ভুলে গেছে, অন্যটিতে তা মনে করা। আর উপদেশ নেওয়ার ব্যাখ্যায় তিনি বলেন, এ কথা জানা যে আল্লাহ রাত-দিনকে অকারণে এমন করেননি। ৩:১৯০ ও ৩:১৯১ আয়াতের মানুষেরা আসমান ও জমিন নিয়ে এর কাছাকাছি কথাই বলে। দুই জায়গাকে এখানে মেলানো আমাদের নিজেদের পাঠ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thanks Owed for Both",
+          "bn": "দুটির জন্যই শোকর"
+        },
+        "p": [
+          {
+            "en": "Or wishes to give thanks. At-Tabari reads it as thanking Allah for the favour He gave in the alternation of night and day, and brings Mujahid's short gloss: thanks for his Lord's favour to him in the two of them. In the two, and so in the dark half as much as in the bright. Al-Qurtubi ties the thanks to Allah's having made them a support for people's livelihood. The verse uses the verb for wishing twice, once for each purpose, and asks for no rank, strength or number before either.",
+            "bn": "কিংবা শোকর করতে চায়। তাবারীর ব্যাখ্যায় এ হলো রাত-দিনের পালাবদলে আল্লাহ যে নেয়ামত দিয়েছেন তার শোকর। তিনি মুজাহিদের ছোট কথাটিও আনেন: এ দুটিতে তার রবের যে নেয়ামত তার উপর, সেটির শোকর। কথাটা দুটি নিয়েই। তাই আলোর অর্ধেকের জন্য যেমন শোকর, আঁধারের অর্ধেকের জন্যও তেমনি। কুরতুবী এ শোকরকে জুড়ে দেন মানুষের জীবিকার সঙ্গে, কারণ আল্লাহ রাত-দিনকে তার অবলম্বন করেছেন। আয়াতে চাওয়ার ক্রিয়াটি এসেছে দুবার, প্রতিটি উদ্দেশ্যের সঙ্গে একবার। কোনোটির আগেই মর্যাদা, শক্তি বা সংখ্যার শর্ত নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Slept Through, Yet Written Down",
+          "bn": "ঘুমে কাটল, তবু লেখা হলো"
+        },
+        "p": [
+          {
+            "en": "On nights lost to sleep, al-Qurtubi brings a hadith from Sahih Muslim (747), and its narrator is 'Umar himself: \"Should anyone fall asleep and fail to recite his portion of the Qur'an, or a part of it, if he recites it between the dawn prayer and the noon prayer, it will be recorded for him as though he had recited it during the night.\" The hadith does not mention this verse; the link is al-Qurtubi's. It speaks of a person's own portion of recitation. We draw no ruling from it about making up worship; that too is a question for a qualified scholar.",
+            "bn": "ঘুমে রাত পার হয়ে যাওয়া নিয়ে কুরতুবী সহীহ মুসলিমের (৭৪৭) একটি হাদীস আনেন, যার বর্ণনাকারী উমর (রাঃ) নিজেই: \"কেউ যদি ঘুমিয়ে পড়ে এবং কুরআনের নিজের নির্ধারিত অংশ বা তার কিছুটা পড়তে না পারে, তারপর ফজরের নামাজ ও যোহরের নামাজের মাঝখানে তা পড়ে নেয়, তবে তার জন্য এমনভাবে লেখা হবে যেন সে তা রাতেই পড়েছে।\" হাদীসে এ আয়াতের উল্লেখ নেই, সম্পর্কটি জুড়েছেন কুরতুবী। এখানে কথা হচ্ছে মানুষের নিজের নিয়মিত তিলাওয়াতের অংশ নিয়ে। এ থেকে আমরা ইবাদত কাযা করার কোনো মাসআলা বের করছি না। সে প্রশ্নও একজন যোগ্য আলেমের কাছে নেওয়ার।"
+          },
+          {
+            "en": "Al-Qurtubi also brings a narration about someone whom sleep keeps from the night prayer; in an-Nasa'i (1784) it has an unnamed narrator and no grading, so we do not quote it. Ibn Kathir turns instead to repentance, with a hadith that Muslim records (2759): Allah holds out His hand by night for whoever did wrong by day, and by day for whoever did wrong by night. Its wording is in the reflection on 28:67. Beside this verse, it reminds us that the next stretch of time is open for returning to Him too.",
+            "bn": "রাতের নামাজ থেকে যাকে ঘুম আটকে রাখে, তাকে নিয়ে কুরতুবী আরেকটি বর্ণনাও আনেন। নাসাঈতে (১৭৮৪) এর একজন বর্ণনাকারীর নাম নেই, মানও জানানো হয়নি, তাই আমরা তা উদ্ধৃত করছি না। ইবন কাসীর নিয়ে যান তওবার দিকে। তিনি এমন একটি হাদীস আনেন যা মুসলিমে (২৭৫৯) আছে: দিনে যে অন্যায় করেছে তার জন্য আল্লাহ রাতে হাত বাড়িয়ে দেন, আর রাতে যে অন্যায় করেছে তার জন্য দিনে। এর পুরো কথাগুলো আছে ২৮:৬৭ আয়াতের লেখায়। এ আয়াতের পাশে রাখলে তা মনে করিয়ে দেয়, সামনের সময়টুকু তাঁর কাছে ফিরে আসার জন্যও খোলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Your Nights Are Hard",
+          "bn": "আপনার রাতগুলো যদি কঠিন হয়"
+        },
+        "p": [
+          {
+            "en": "Perhaps you are ill, or work through the night, or rise again and again for a small child. A counsel that al-Qurtubi passes on says that Allah made the servant subject to sleep, since perfection belongs to the Creator, and it urges a man to resist sleep only as far as he is able. The sick are named in 73:20, where the night prayer is lightened. The reflection on 73:7 tells how the Prophet ﷺ himself could miss the night prayer, through pain or some other cause, and what he then did by day.",
+            "bn": "হয়তো আপনি অসুস্থ, কিংবা রাতের পালায় কাজ করেন, কিংবা ছোট বাচ্চার জন্য বারবার উঠতে হয়। কুরতুবীর আনা একটি উপদেশে আছে, আল্লাহ বান্দাকে ঘুমের অধীন করেছেন, কারণ পূর্ণতা কেবল স্রষ্টার। ঘুম ঠেকানোর কথাও সেখানে আছে, তবে ততটুকুই, যতটুকু মানুষের সাধ্যে আছে। ৭৩:২০ আয়াতে রাতের নামাজ হালকা করার সময় অসুস্থদের কথা আলাদা করে এসেছে। আর ৭৩:৭ আয়াতের লেখায় আছে, ব্যথা বা অন্য কোনো কারণে নবী ﷺ-এর নিজেরও রাতের নামাজ ছুটে যেত, আর তখন দিনে তিনি কী করতেন।"
+          },
+          {
+            "en": "So a missed night is not a lost servant. Nothing in this verse lets anyone look down on a person whose nights go differently. As-Sa'di says hearts change through the hours, from energy to laziness, from remembrance to heedlessness, and Allah brings night and day round again so that remembrance, energy and thanks may come back at another time.",
+            "bn": "তাই একটি রাত ছুটে যাওয়া মানে একজন বান্দা হারিয়ে যাওয়া নয়। যার রাত অন্যভাবে কাটে, তাকে ছোট করে দেখার কোনো সুযোগ এ আয়াত দেয় না। সা'দী বলেন, রাত-দিনের প্রহরে প্রহরে মানুষের দিল বদলায়। কখনো উদ্যম, কখনো অলসতা, কখনো স্মরণ, কখনো গাফিলতি। আল্লাহ রাত আর দিনকে ঘুরিয়ে ঘুরিয়ে আনেন, যাতে অন্য সময়ে স্মরণ, উদ্যম আর শোকর আবার ফিরে আসে।"
+          },
+          {
+            "en": "The next verses show people who live in both halves. 25:63 meets the servants of the Most Merciful as they walk the earth by day, and 25:64 finds them before their Lord at night. This verse stands just ahead of them with its two wishes. Whichever hour you are reading in, it has come in place of another, and it can still hold a word of remembrance or a word of thanks.",
+            "bn": "পরের আয়াতগুলোতে দেখা মেলে এমন মানুষের, যাদের জীবনে দুটি অংশই জেগে আছে। ২৫:৬৩ রহমানের বান্দাদের দেখায় দিনে, জমিনে চলার পথে। ২৫:৬৪ তাদের খুঁজে পায় রাতে, রবের সামনে। তাদের ঠিক আগে দাঁড়িয়ে আছে এ আয়াত, তার দুটি চাওয়া নিয়ে। আপনি এখন যে সময়েই পড়ুন, সে সময় এসেছে চলে যাওয়া আরেক সময়ের জায়গায়। এখনো তাতে একটু স্মরণ বা একটু শোকরের জায়গা আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "25:63": {
     "sections": [
       {

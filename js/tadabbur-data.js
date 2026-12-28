@@ -71703,6 +71703,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Care for those who depend on you, then give what you can, and let Allah's promise of forgiveness and bounty speak louder than the fear of running short.",
     "lessonBn": "যারা আপনার উপর নির্ভর করে তাদের দেখাশোনা করুন, তারপর যতটুকু পারেন দিন। কমে যাওয়ার ভয়ের চেয়ে আল্লাহর মাগফিরাত আর অনুগ্রহের ওয়াদাকে বড় করে দেখুন।"
+  },
+  "25:62": {
+    "reflectionEn": "Night goes and day comes; day goes and night comes. The verse says He made them this way for someone: for whoever wishes to remember, or wishes to give thanks. I tend to count hours by what I lost in them: a night slept through, a morning that ran away, a prayer I meant to rise for. Yet the next stretch of time is already arriving, and it comes as a gift. If I was ill, or at work until sunrise, or up with a crying child, no door was shut on me. The verse asks for a wish, and it says the word twice. What do I still want to remember today? And have I thanked Him for this hour?",
+    "reflectionBn": "রাত যায়, দিন আসে। দিন যায়, রাত আসে। আয়াতটি বলছে, তিনি এ পালাবদল কারও জন্য রেখেছেন: যে মনে করতে চায়, কিংবা শোকর করতে চায়, তার জন্য। আমি সময়ের হিসাব করি কী হারালাম তা দিয়ে। ঘুমে পার হয়ে যাওয়া রাত, হাত ফসকে যাওয়া সকাল, যে নামাজের জন্য উঠব ভেবেও ওঠা হয়নি। অথচ পরের সময়টুকু ততক্ষণে এসে পড়ছে, আর আসছে দান হয়ে। আমি যদি অসুস্থ থাকি, ভোর পর্যন্ত কাজে থাকি, কিংবা কাঁদতে থাকা শিশুকে নিয়ে জেগে থাকি, তবু আমার জন্য কোনো দরজা বন্ধ হয়ে যায়নি। আয়াতটি চায় শুধু একটু ইচ্ছা, আর সে কথাটি বলে দুবার। আজ আমি এখনো কী মনে করতে চাই? এই সময়টুকুর জন্য কি তাঁর শোকর করেছি?",
+    "pointsEn": [
+      "What good habit did I drop after missing it once, and what would it take to pick it up in the next few hours?",
+      "When a night or a day goes badly, do I treat it as the end of the matter or as something the next one can answer?",
+      "Which part of my day most easily turns into remembering Allah, and which part do I never think to thank Him for?",
+      "If illness, work or small children have changed my nights, what small act of worship still fits the hours I do have?",
+      "Do I look down, even silently, on someone whose nights are harder than mine?"
+    ],
+    "pointsBn": [
+      "কোন ভালো অভ্যাস একবার ছুটে যাওয়ার পর আমি পুরোই ছেড়ে দিয়েছি? আগামী কয়েক ঘণ্টার মধ্যে সেটা আবার ধরতে কী লাগবে?",
+      "কোনো রাত বা দিন খারাপ গেলে আমি কি ধরে নিই সব শেষ, নাকি ভাবি পরের সময়টুকুতে তা সামলে নেওয়া যায়?",
+      "দিনের কোন সময়ে আল্লাহকে মনে করা আমার জন্য সবচেয়ে সহজ? আর কোন সময়টার জন্য শোকর করার কথা আমার মাথাতেই আসে না?",
+      "অসুখ, কাজ বা ছোট বাচ্চার কারণে আমার রাত যদি বদলে গিয়ে থাকে, হাতে থাকা সময়ে কোন ছোট আমলটা তবু করা যায়?",
+      "যার রাত আমার চেয়ে কঠিন, মনে মনে হলেও আমি কি তাকে ছোট করে দেখি?"
+    ],
+    "lessonEn": "Night and day keep replacing each other, so begin again: remember Allah in the hour you have now, thank Him for it, and do not let one missed night become giving up.",
+    "lessonBn": "রাত আর দিন একে অন্যের জায়গা নিতেই থাকে, তাই আবার শুরু করুন। হাতে থাকা এই সময়ে আল্লাহকে স্মরণ করুন, এর জন্য শোকর করুন, আর এক রাত ছুটে গেছে বলে হাল ছাড়বেন না।"
   }
 };
 
