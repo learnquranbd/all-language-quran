@@ -70783,6 +70783,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take with thanks what Allah opens, leave what He closes for as long as He closes it, and in both remember that you will be gathered to Him.",
     "lessonBn": "আল্লাহ যা খুলে দেন তা শোকরের সঙ্গে নিন, যা বন্ধ করেন তা যতদিন বন্ধ ততদিন ছেড়ে থাকুন, আর দুই অবস্থাতেই মনে রাখুন, আপনাকে তাঁর কাছেই জড়ো হতে হবে।"
+  },
+  "2:178": {
+    "reflectionEn": "Before Islam, a strong clan could answer one death with many, and choose whom to kill by rank instead of by guilt. This verse stops that. Where a life has been taken on purpose, only the one who took it answers for it, and the case belongs to a court, never to an angry family. Then, inside a ruling about murder, comes a word few would expect: brother. A way to pardon is opened, and both sides are told how to walk it: ask fairly, pay well. Allah calls this a lightening and a mercy, and warns whoever accepts the settlement and then takes revenge. I may never stand in such a case. But I know what it is to be owed, and to owe.",
+    "reflectionBn": "ইসলামের আগে শক্তিশালী গোত্র একটি মৃত্যুর জবাব দিত অনেক মৃত্যু দিয়ে। কাকে মারা হবে, তা ঠিক হতো মর্যাদা দেখে, দোষ দেখে নয়। এ আয়াত সেটা থামিয়ে দেয়। কেউ ইচ্ছা করে কারও প্রাণ নিলে তার জবাবদিহি শুধু তারই। আর সে বিচার আদালতের কাজ, রেগে থাকা পরিবারের কখনো নয়। তারপর হত্যার বিধানের ভেতরেই আসে এমন এক শব্দ, যা অনেকেই আশা করেন না: ভাই। মাফ করার একটা পথ খুলে যায়, আর দুই পক্ষকেই বলে দেওয়া হয় সে পথে কীভাবে হাঁটতে হবে: চাইবে ন্যায্যভাবে, শোধ করবে সুন্দরভাবে। আল্লাহ একে বলেন ভার হালকা করা ও রহমত। আর মীমাংসা মেনে নিয়ে পরে যে প্রতিশোধ নেয়, তাকে সতর্ক করেন। আমি হয়তো কখনো এমন মামলায় দাঁড়াব না। কিন্তু পাওনা থাকা কী জিনিস, আর দেনা থাকা কী জিনিস, তা আমি জানি।",
+    "pointsEn": [
+      "When someone hurts me, do I want what is fair, or do I want them to hurt more than I did?",
+      "Whom have I been cold to for something that only their relative or friend did?",
+      "Is there someone who wronged me badly whom I could still bring myself to call brother or sister?",
+      "When I am owed something, how do I ask for it? And when I owe, does the other person have to chase me?",
+      "Which quarrel have I declared settled and then gone on punishing someone for?"
+    ],
+    "pointsBn": [
+      "কেউ আমাকে কষ্ট দিলে আমি কি ইনসাফ চাই, নাকি চাই সে আমার চেয়েও বেশি কষ্ট পাক?",
+      "দোষ করেছে কারও আত্মীয় বা বন্ধু, অথচ মুখ ফিরিয়ে রেখেছি তার দিক থেকেই, এমন কে আছে?",
+      "আমার উপর বড় অন্যায় করেছে, তবু যাকে এখনো ভাই বা বোন বলে ডাকতে পারি, এমন কেউ কি আছে?",
+      "আমার পাওনা থাকলে আমি কীভাবে চাই? আর দেনা থাকলে পাওনাদারকে কি আমার পেছনে ঘুরতে হয়?",
+      "কোন ঝগড়াটা মিটে গেছে বলে ঘোষণা দিয়েও আমি কাউকে তার শাস্তি দিয়ে চলেছি?"
+    ],
+    "lessonEn": "Want justice and nothing beyond it, leave punishment to the court, and where you can pardon, ask gently, pay well and let the matter stay closed.",
+    "lessonBn": "ইনসাফ চান, তার বেশি কিছু নয়। শাস্তির ভার আদালতের হাতে ছেড়ে দিন। আর যেখানে মাফ করা যায়, সেখানে নরমভাবে চান, সুন্দরভাবে শোধ করুন, মিটে যাওয়া ব্যাপার আর খুলবেন না।"
   }
 };
 

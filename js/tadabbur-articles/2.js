@@ -16107,6 +16107,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:178": {
+    "sections": [
+      {
+        "h": {
+          "en": "Justice Prescribed, Vengeance Stopped",
+          "bn": "ইনসাফ ফরজ হলো, থামল প্রতিশোধ"
+        },
+        "p": [
+          {
+            "en": "2:177 described the righteous: people who give, keep their promises and stay patient. This verse brings the same believers to a far harder test, a killing. Kutiba 'alaykumu-l-qisasu fi-l-qatla: qisas is prescribed for you concerning those who were killed. Al-Baghawi explains qisas as evenness; al-Muyassar says the case is a deliberate killing. The word's root is told at 5:45, and the life that lies in the ruling at 2:179.",
+            "bn": "২:১৭৭ আয়াত নেককার মানুষের ছবি এঁকেছে: তারা দান করে, কথা রাখে, সবর করে। এ আয়াত সেই মুমিনদেরই নিয়ে যায় আরও অনেক কঠিন এক পরীক্ষায়, একটি হত্যার সামনে। কুতিবা আলাইকুমুল কিসাসু ফিল কাতলা: নিহতদের ব্যাপারে তোমাদের উপর কিসাস ফরজ করা হলো। বাগাভীর ব্যাখ্যায় কিসাস মানে সমতা। মুয়াসসার বলে, এখানে কথা হচ্ছে ইচ্ছাকৃত হত্যা নিয়ে। শব্দটির ধাতুর কথা আছে ৫:৪৫ আয়াতের আলোচনায়, আর এ বিধানে যে জীবন আছে তার কথা ২:১৭৯ আয়াতে।"
+          },
+          {
+            "en": "This must be said first. Judging such a case, and carrying out its outcome, is the work of a court under lawful authority. It is never for a person, a family or a crowd. Al-Qurtubi writes under this verse that there is no dispute about it: only those in authority carry out qisas for a killing. Allah addressed all the believers, he explains, and since they cannot all gather to do it, they put the ruler in their place.",
+            "bn": "সবার আগে এ কথাটাই বলা দরকার। এমন মামলার বিচার করা, আর রায় কার্যকর করা, বৈধ কর্তৃপক্ষের অধীনে আদালতের কাজ। কোনো ব্যক্তি, কোনো পরিবার বা কোনো জনতার কাজ এটা কখনোই নয়। এ আয়াতের আলোচনায় কুরতুবী লেখেন, এ নিয়ে কোনো মতভেদ নেই: হত্যার কিসাস কার্যকর করে শুধু কর্তৃত্বে থাকা লোকেরাই। তিনি বুঝিয়ে বলেন, আল্লাহ সব মুমিনকে সম্বোধন করেছেন। কিন্তু সবাই মিলে তো তা করতে পারে না, তাই তারা শাসককে নিজেদের জায়গায় দাঁড় করিয়েছে।"
+          },
+          {
+            "en": "Does kutiba oblige the heir to demand a life? At-Tabari asks this and answers no: that is allowed to him, and so are pardon and blood-money. What Allah made binding is to stop at the killer and never pass to anyone else. As-Sa'di adds that since all believers are addressed, no one, not even the killer's own family, may obstruct justice or shelter him from it.",
+            "bn": "তাহলে কুতিবা শব্দটি কি ওয়ারিশকে প্রাণের দাবি তুলতে বাধ্য করে? তাবারী প্রশ্নটি তোলেন, আর জবাব দেন: না। সেটা তার জন্য বৈধ, যেমন বৈধ মাফ করা আর রক্তপণ নেওয়া। আল্লাহ যা ফরজ করেছেন তা হলো হত্যাকারীতেই থামা, তাকে ছাড়িয়ে আর কারও দিকে না যাওয়া। সা'দী যোগ করেন, সম্বোধন যেহেতু সব মুমিনকে, তাই কেউই, এমনকি হত্যাকারীর নিজের পরিবারও, ইনসাফের পথে বাধা হতে পারে না, তাকে আড়াল করতেও পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Oath of the Stronger Clan",
+          "bn": "শক্তিশালী গোত্রের সেই কসম"
+        },
+        "p": [
+          {
+            "en": "What had been going wrong? The reporters al-Baghawi names agree on this much: two sides had dead and wounded between them, and the one greater in number and standing swore to kill a free man for its slave, a man for its woman, and two men for its one. The matter came to the Prophet ﷺ, the verse commanded equality, and they accepted it. Al-Qurtubi, from ash-Sha'bi, Qatadah and others, adds that for someone of low standing such a clan would take only a noble. Rank decided who died, not guilt.",
+            "bn": "গোলমালটা ছিল কোথায়? বাগাভী যাঁদের বর্ণনা এনেছেন, তাঁরা এটুকুতে একমত: দুই পক্ষের মধ্যে নিহত আর আহতের হিসাব বাকি ছিল। এক পক্ষ সংখ্যায় আর মর্যাদায় বড়। তারা কসম খেয়েছিল, নিজেদের দাসের বদলে মারবে স্বাধীন মানুষ, নারীর বদলে পুরুষ, আর একজন পুরুষের বদলে দুজন। বিষয়টি নবী ﷺ-এর কাছে তোলা হলো, সমতার আদেশ নিয়ে আয়াত নাযিল হলো, আর তারা তা মেনে নিল। কুরতুবী শা'বী, কাতাদা ও অন্যদের থেকে যোগ করেন, এমন গোত্রের সাধারণ কেউ নিহত হলে তারা বদলে চাইত শুধু অভিজাত কাউকে। কে মরবে তা ঠিক করত মর্যাদা, দোষ নয়।"
+          },
+          {
+            "en": "Who were they? In al-Baghawi, ash-Sha'bi, al-Kalbi and Qatadah speak of two Arab clans shortly before Islam, Muqatil ibn Hayyan of Banu Qurayzah and an-Nadir, and Sa'id ibn Jubayr of al-Aws and al-Khazraj. Ibn Kathir begins with Qurayzah and an-Nadir, then carries from Sa'id a report of two Arab clans. In at-Tabari, two reports place it later, with the Prophet ﷺ making peace: as-Suddi names a Muslim group and one under treaty, Abu Malik two clans of the Ansar. None of these comes with a grading, so we leave the names open. The verse judges a conduct, and it licenses nothing against any living person or community.",
+            "bn": "তারা কারা ছিল? বাগাভীর বর্ণনায় শা'বী, কালবী ও কাতাদা বলেন ইসলামের অল্প আগের দুই আরব গোত্রের কথা, মুকাতিল ইবন হাইয়ান বলেন বনু কুরাইযা ও বনু নাযীরের কথা, আর সাঈদ ইবন জুবাইর বলেন আউস ও খাযরাজের কথা। ইবন কাসীর শুরু করেন কুরাইযা ও নাযীর দিয়ে, পরে সাঈদ থেকেই আনেন দুই আরব গোত্রের বর্ণনা। তাবারীর দুটি বর্ণনায় ঘটনাটি পরের, নবী ﷺ তখন দুই পক্ষের মীমাংসা করছেন: সুদ্দী বলেন এক মুসলিম দল আর চুক্তিবদ্ধ আরেক দলের কথা, আবু মালিক বলেন আনসারদের দুই গোত্রের কথা। এগুলোর কোনোটির সঙ্গেই মান উল্লেখ নেই, তাই নামগুলো আমরা খোলা রাখি। আয়াত বিচার করে একটা আচরণের। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Pairs, One Killer",
+          "bn": "তিন জোড়া, হত্যাকারী একজনই"
+        },
+        "p": [
+          {
+            "en": "Al-hurru bi-l-hurr, wa-l-'abdu bi-l-'abd, wa-l-untha bi-l-untha: the free for the free, the slave for the slave, the female for the female. This does not mean that a man who kills a woman goes free, at-Tabari says, and he records four readings. A first group, in which he cites ash-Sha'bi and Qatadah, ties the words to that oath: the killer alone is liable, so no free man dies for what a slave did, and no man for what a woman did.",
+            "bn": "আল-হুররু বিল হুরর, ওয়াল আবদু বিল আবদ, ওয়াল উনসা বিল উনসা: স্বাধীনের বদলে স্বাধীন, দাসের বদলে দাস, নারীর বদলে নারী। তাবারী বলেন, এর মানে এ নয় যে নারীকে হত্যা করে কোনো পুরুষ ছাড়া পেয়ে যাবে। তারপর তিনি চারটি মত আনেন। প্রথম দলের মধ্যে তিনি আনেন শা'বী ও কাতাদার কথা। তাঁরা কথাটিকে জোড়েন সেই কসমের সঙ্গে: দায় শুধু হত্যাকারীর। তাই দাসের কাজের জন্য কোনো স্বাধীন মানুষ মরবে না, নারীর কাজের জন্য কোনো পুরুষও নয়।"
+          },
+          {
+            "en": "A second group, as-Suddi and Abu Malik, with ash-Sha'bi in another report, places the verse in a settlement in the Prophet's ﷺ time: blood-monies were set off, women's against women's, men's against men's, slaves' against slaves'. A third reading, reported from 'Ali (RA) and al-Hasan, sees a rule for balancing unequal blood-monies; al-Qurtubi says ash-Sha'bi's report of it from 'Ali is not sound. A fourth, from Ibn 'Abbas through 'Ali ibn Abi Talhah, says people would not hold a man to account for a woman until 5:45 came down: a life for a life.",
+            "bn": "দ্বিতীয় দলে আছেন সুদ্দী ও আবু মালিক, আরেক বর্ণনায় শা'বীও। তাঁদের মতে আয়াতটি নবী ﷺ-এর যুগের এক মীমাংসা নিয়ে: নারীদের রক্তপণ কাটাকাটি হলো নারীদের রক্তপণের সঙ্গে, পুরুষদেরটা পুরুষদের সঙ্গে, দাসদেরটা দাসদের সঙ্গে। তৃতীয় মতটি আলী (রাঃ) ও হাসান থেকে বর্ণিত। এতে দেখা হয় দুই রক্তপণের ফারাক মিটিয়ে দেওয়ার নিয়ম। কুরতুবী বলেন, আলী (রাঃ) থেকে শা'বীর সে বর্ণনা সহীহ নয়। চতুর্থ মতটি আলী ইবন আবি তালহার সূত্রে ইবন আব্বাস থেকে: লোকেরা নারীর জন্য পুরুষকে দায়ী করত না, যতক্ষণ না ৫:৪৫ নাযিল হলো, প্রাণের বদলে প্রাণ।"
+          },
+          {
+            "en": "At-Tabari's own preference is the first: qisas must not pass from the one who killed to anyone else, and a man's life does answer for a woman's. Ibn Kathir carries from Sa'id ibn Jubayr and Abu Malik that 5:45 abrogated these words. Al-Qurtubi has two reports from Ibn 'Abbas. In one they are abrogated, which is also the view of the people of Iraq. In the other, which is Mujahid's view, the verse still stands: it speaks of each kind killing its own kind, and 5:45 explains the rest.",
+            "bn": "তাবারীর নিজের পছন্দ প্রথম মতটি: কিসাস হত্যাকারীকে ছাড়িয়ে আর কারও কাছে যাবে না, আর নারীর প্রাণের বদলে পুরুষের প্রাণ দায়ী হয়। আর ইবন কাসীর সাঈদ ইবন জুবাইর ও আবু মালিক থেকে আনেন যে ৫:৪৫ আয়াত কথাগুলো রহিত করেছে। কুরতুবীর কাছে ইবন আব্বাস থেকে দুটি বর্ণনা আছে। একটিতে এগুলো রহিত, ইরাকবাসীদের মতও তা-ই। অন্যটিতে, যা মুজাহিদেরও মত, আয়াতটি এখনো বহাল: এটি বলে একই শ্রেণির একজন আরেকজনকে হত্যা করলে কী হবে, আর বাকিটা ব্যাখ্যা করে ৫:৪৫।"
+          },
+          {
+            "en": "Ibn Kathir also reports that al-Hasan and 'Ata' did not hold a man liable in this way for a woman, because of this verse, and that the majority opposed them because of 5:45; in at-Tabari, 'Ata' says neither ranks above the other. The jurists debated much more, including where a slave was killed. We take no position and give no ruling. The questions belong to scholars, and acting on any answer belongs to a court, never to a person or a family. People were still owned then, and 2:177 had just counted freeing them as part of righteousness.",
+            "bn": "ইবন কাসীর আরও জানান, এ আয়াতের কারণে হাসান ও আতা নারীর বদলে পুরুষকে এভাবে দায়ী মনে করতেন না, আর ৫:৪৫ আয়াতের কারণে বেশির ভাগ আলেম তাঁদের বিরোধিতা করেছেন। তাবারীর বর্ণনায় আবার আতা নিজেই বলেন, দুজনের কেউ কারও চেয়ে বড় নয়। ফকীহদের বিতর্ক এখানেই থামেনি, নিহত মানুষটি দাস হলে কী হবে তা নিয়েও মতভেদ আছে। আমরা কোনো পক্ষ নিই না, কোনো ফতোয়াও দিই না। প্রশ্নগুলো আলেমদের, আর যে জবাবই হোক তা কার্যকর করা আদালতের কাজ, কোনো ব্যক্তি বা পরিবারের কখনো নয়। তখনো মানুষ মানুষের মালিকানায় ছিল। আর ঠিক আগেই ২:১৭৭ তাদের মুক্ত করাকে নেকির অংশ বলে গুনেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Still Called a Brother",
+          "bn": "তবু তাকে বলা হলো ভাই"
+        },
+        "p": [
+          {
+            "en": "Then the verse turns: fa-man 'ufiya lahu min akhihi shay', whoever is forgiven something by his brother. Whose brother? In the reading al-Qurtubi gives from Ibn 'Abbas, Qatadah, Mujahid and a group of scholars, the one forgiven is the killer and the brother is the person he killed, whose heir gives up the claim. From Malik he gives another: the brother is the killer, and payment is being made easy for the heir.",
+            "bn": "এবার আয়াত মোড় নেয়: ফামান উফিয়া লাহু মিন আখীহি শাইউন, যাকে তার ভাইয়ের পক্ষ থেকে কিছু মাফ করা হয়। কার ভাই? কুরতুবী একটি ব্যাখ্যা আনেন ইবন আব্বাস, কাতাদা, মুজাহিদ ও একদল আলেম থেকে। তাতে যাকে মাফ করা হলো সে হত্যাকারী, আর ভাই হলো নিহত মানুষটি, যার ওয়ারিশ দাবি ছেড়ে দিচ্ছে। মালিক থেকে তিনি আনেন আরেক ব্যাখ্যা: ভাই হলো হত্যাকারী, আর ওয়ারিশের জন্য রক্তপণ পাওয়া সহজ করা হচ্ছে।"
+          },
+          {
+            "en": "As-Sa'di says brother here means the brotherhood of faith, which the killer has not lost, and he hears in it an urging towards pardon. Al-Baghawi notices that the verse opens by calling those who believe and still says brother afterwards: the killing did not cut that bond. None of this makes the crime small: 4:93 and 5:32 say how heavy it is.",
+            "bn": "সা'দী বলেন, এখানে ভাই মানে ঈমানের ভ্রাতৃত্ব, হত্যাকারী যা হারায়নি। তিনি এতে শোনেন মাফের দিকে এগিয়ে দেওয়ার ডাক। বাগাভী খেয়াল করেন, আয়াত শুরু হয় মুমিনদের ডেকে, আর হত্যার কথার পরেও বলে ভাই: হত্যা সে বন্ধন কেটে দেয়নি। তাই বলে অপরাধটা ছোট হয়ে যায় না। তা কত ভারী, সে কথা আছে ৪:৯৩ ও ৫:৩২ আয়াতে।"
+          },
+          {
+            "en": "Even shay', something, carries weight. Al-Baghawi takes from it that when some of the heirs pardon, the claim to the killer's life falls. Ma'arif al-Qur'an pictures two sons, one who pardons and one who does not: the killer is released from that penalty, and the other son keeps his share of the blood-money. Such a pardon must be freely given, never pressed out of anyone.",
+            "bn": "শাইউন, মানে কিছু, এ ছোট্ট শব্দেরও ওজন আছে। বাগাভী এ থেকে বোঝেন, ওয়ারিশদের কেউ কেউ মাফ করলেই হত্যাকারীর প্রাণের দাবি পড়ে যায়। মাআরিফুল কুরআন দুই ছেলের উদাহরণ দেয়, একজন মাফ করল, অন্যজন করল না। হত্যাকারী সে শাস্তি থেকে রেহাই পায়, আর অন্য ছেলে পায় রক্তপণে নিজের ভাগ। তবে এমন মাফ আসতে হবে মন থেকে, চাপ দিয়ে কেউ তা আদায় করতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ask Fairly, Pay Well",
+          "bn": "চাইবে ন্যায্যভাবে, দেবে সুন্দরভাবে"
+        },
+        "p": [
+          {
+            "en": "What does this pardon look like? Ibn 'Abbas says it is accepting blood-money after a deliberate killing, and at-Tabari prefers that sense; as-Suddi took the words to mean that part of the blood-money is still owed. Two short commands follow. Fa-ttiba'un bi-l-ma'ruf, to the creditor: follow it up fairly. At-Tabari says he must not add to what is his or demand what Allah did not require. As-Sa'di says he should ask well, never pressing beyond what the other can bear.",
+            "bn": "এ মাফের চেহারা কেমন? ইবন আব্বাস বলেন, ইচ্ছাকৃত হত্যার পর রক্তপণ মেনে নেওয়াই মাফ। তাবারীরও পছন্দ এ অর্থ। সুদ্দী বুঝেছেন অন্যভাবে: রক্তপণের কিছু অংশ তখনো পাওনা রয়ে গেছে। এরপর আসে দুটি ছোট আদেশ। পাওনাদারকে বলা হলো ফাত্তিবাউন বিল মারূফ: ন্যায্যভাবে তাগাদা দাও। তাবারী বলেন, সে নিজের হকের বেশি চাইবে না, আল্লাহ যা আবশ্যক করেননি তা চাপাবে না। সা'দী বলেন, সে সুন্দরভাবে চাইবে, অন্যজনের সাধ্যের বাইরে চাপ দেবে না।"
+          },
+          {
+            "en": "Wa-ada'un ilayhi bi-ihsan, to the debtor: pay him with goodness. At-Tabari says he must not be forced to come asking. As-Sa'di lists no delay, no shortfall and no hurt in deed or word, and asks whether the goodness of pardon can be answered with anything but goodness in payment. The verse, he adds, encourages pardon in return for blood-money, and pardoning for nothing is better still.",
+            "bn": "আর দেনাদারকে বলা হলো ওয়া আদাউন ইলাইহি বিইহসান: সুন্দরভাবে তাকে শোধ করো। তাবারী বলেন, পাওনাদারকে বারবার চাইতে বাধ্য করা যাবে না। সা'দী গুনে বলেন, টালবাহানা নয়, কম দেওয়া নয়, কাজে বা কথায় কষ্ট দেওয়াও নয়। তিনি প্রশ্ন করেন, মাফ করে যে ইহসান করল, তার জবাব সুন্দর শোধ ছাড়া আর কী হতে পারে? তিনি আরও বলেন, আয়াত রক্তপণ নিয়ে মাফ করতে উৎসাহ দেয়, আর কিছু না নিয়ে মাফ করা তার চেয়েও সুন্দর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Paid What Others Owed",
+          "bn": "অন্যের রক্তপণ দিলেন যিনি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi bring a hadith here, from Abu Shurayh al-Ka'bi. Abu Dawud records it (4504) and gives no grading; its gist is this. The Prophet ﷺ told the people of Khuza'ah that they had killed a man of Hudhayl, and that he himself would pay the blood-money. From then on, he said, the family of anyone killed would have two choices: to accept blood-money or to have the killer put to death. At-Tirmidhi has it within a longer address (1406) and calls it hasan sahih. The choice is the family's; judging the case and carrying it out are the court's, never theirs.",
+            "bn": "কুরতুবী ও বাগাভী এখানে আবু শুরাইহ কা'বীর একটি হাদীস আনেন। আবু দাউদ তা বর্ণনা করেছেন (৪৫০৪), কোনো মান বলেননি। তার সারকথা এই: নবী ﷺ খুযাআ গোত্রকে বললেন, তারা হুযাইলের এক লোককে হত্যা করেছে, আর তার রক্তপণ তিনি নিজেই দেবেন। এরপর থেকে কেউ নিহত হলে তার পরিবারের সামনে দুটি পথ থাকবে: রক্তপণ নেওয়া, নয়তো হত্যাকারীর মৃত্যুদণ্ড চাওয়া। তিরমিযীতে এটি আছে আরও লম্বা এক ভাষণের ভেতরে (১৪০৬), আর তিনি একে বলেছেন হাসান সহীহ। বেছে নেওয়ার হক পরিবারের। কিন্তু মামলার বিচার আর রায় কার্যকর করা আদালতের কাজ, পরিবারের কখনো নয়।"
+          },
+          {
+            "en": "Before naming anyone else's choice, he took on himself the payment for a killing that was not his. Al-Baghawi also sets the story of ar-Rubayyi' (RA) beside this verse. She had broken a girl's tooth; the girl's family refused to pardon and refused payment, and the Prophet ﷺ upheld their right until they themselves forgave. That story is told at 5:45.",
+            "bn": "অন্য কারও পথের কথা বলার আগেই তিনি এমন এক হত্যার দেনা নিজের কাঁধে নিলেন, যা তাঁর নয়। বাগাভী এ আয়াতের পাশে রুবাইয়ি' (রাঃ)-এর ঘটনাও রাখেন। তিনি এক মেয়ের দাঁত ভেঙে ফেলেছিলেন। মেয়েটির পরিবার মাফ করতে রাজি হয়নি, ক্ষতিপূরণ নিতেও নয়। নবী ﷺ তাদের হকের পক্ষেই থাকলেন, শেষে তারা নিজেরাই মাফ করল। সে কাহিনি আছে ৫:৪৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Burden Made Lighter",
+          "bn": "হালকা করে দেওয়া এক ভার"
+        },
+        "p": [
+          {
+            "en": "Dhalika takhfifun min rabbikum wa rahmah: this is a lightening from your Lord and a mercy. Lighter than what? Al-Bukhari records Ibn 'Abbas (RA) (6881): \"There was qisas among the Children of Israel, and there was no blood-money among them. So Allah said to this community: 'Qisas is prescribed for you concerning those killed', to this verse: 'Whoever is forgiven something by his brother'. Ibn 'Abbas said: The pardon is that he accepts blood-money in a deliberate killing. He said: 'A fair following up' is that he asks fairly and pays with goodness.\" (our translation)",
+            "bn": "যালিকা তাখফীফুম মির রব্বিকুম ওয়া রাহমাহ: এ তোমাদের রবের পক্ষ থেকে ভার হালকা করা, আর রহমত। কীসের তুলনায় হালকা? বুখারী ইবন আব্বাস (রাঃ)-এর কথা বর্ণনা করেন (৬৮৮১): \"বনী ইসরাঈলের মধ্যে কিসাস ছিল, কিন্তু তাদের মধ্যে রক্তপণ ছিল না। তাই আল্লাহ এ উম্মতকে বললেন: 'নিহতদের ব্যাপারে তোমাদের উপর কিসাস ফরজ করা হলো', এই আয়াত পর্যন্ত: 'যাকে তার ভাইয়ের পক্ষ থেকে কিছু মাফ করা হয়'। ইবন আব্বাস বলেন: মাফ হলো ইচ্ছাকৃত হত্যায় রক্তপণ কবুল করা। তিনি বলেন: 'ন্যায্যভাবে তাগাদা' মানে ন্যায্যভাবে চাওয়া আর সুন্দরভাবে শোধ করা।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Qatadah, in at-Tabari, says the people of the Torah had retaliation or pardon with no payment between them, the people of the Gospel were told to pardon, and this community was given retaliation, pardon and blood-money. Al-Baghawi tells it differently: the Christians had blood-money and no retaliation. These are the commentators' reports about older laws, not a description of anyone today. A bereaved family, then, need not choose only between a second death and nothing.",
+            "bn": "তাবারীর বর্ণনায় কাতাদা বলেন, তাওরাতের অনুসারীদের জন্য ছিল কিসাস অথবা মাফ, তাদের মধ্যে কোনো রক্তপণ ছিল না। ইনজীলের অনুসারীদের বলা হয়েছিল মাফ করতে। আর এ উম্মতকে দেওয়া হলো কিসাস, মাফ ও রক্তপণ। বাগাভী বলেন একটু ভিন্নভাবে: খ্রিস্টানদের বিধানে রক্তপণ ছিল, কিসাস ছিল না। এগুলো পুরোনো বিধান নিয়ে তাফসীরকারদের বর্ণনা, আজকের কারও পরিচয় নয়। তাহলে যে পরিবার আপনজন হারিয়েছে, তাকে শুধু আরেকটা মৃত্যু আর একেবারে শূন্য হাতের মধ্যে বেছে নিতে হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Settled Means Settled",
+          "bn": "মীমাংসা হলে সেখানেই শেষ"
+        },
+        "p": [
+          {
+            "en": "Fa-mani 'tada ba'da dhalik: whoever transgresses after that. At-Tabari reads this closing warning of the heir who takes the blood-money and then kills, and cites Ibn 'Abbas, Mujahid, Qatadah, ar-Rabi', al-Hasan, 'Ikrimah, as-Suddi and Ibn Zayd. Al-Hasan recalls how it was done before Islam: a killer fled to his people, they settled with a payment, he came out feeling safe, and was killed and the payment thrown back.",
+            "bn": "ফামানি'তাদা বা'দা যালিক: এরপর যে সীমা ছাড়ায়। তাবারীর মতে শেষের এ সতর্কবাণী সেই ওয়ারিশকে নিয়ে, যে রক্তপণ নিয়েও পরে হত্যা করে। তিনি আনেন ইবন আব্বাস, মুজাহিদ, কাতাদা, রাবী', হাসান, ইকরিমা, সুদ্দী ও ইবন যায়দের কথা। হাসান বলেন জাহিলি যুগে কাজটা কীভাবে হতো: হত্যাকারী নিজের লোকদের কাছে পালিয়ে যেত, তারা রক্তপণ দিয়ে তার হয়ে মীমাংসা করত। সে নিরাপদ ভেবে বেরিয়ে আসত, আর তখন তাকে মেরে রক্তপণটা ছুড়ে ফেরত দেওয়া হতো।"
+          },
+          {
+            "en": "They differ over the painful punishment. At-Tabari, with ad-Dahhak, Sa'id ibn Jubayr and 'Ikrimah, places it in this world; as-Sa'di places it in the Hereafter; al-Muyassar allows either. Whatever part belongs to this world is, once more, for a court and never for a family. Ma'arif al-Qur'an extends the warning to someone who brings a false or doubtful murder case, or reopens one after pardon. 17:33 lays the same rein on the heir: authority, and no excess.",
+            "bn": "যন্ত্রণাদায়ক শাস্তিটা কী, তা নিয়ে তাঁদের মতভেদ আছে। তাবারী, আর তাঁর সঙ্গে দাহহাক, সাঈদ ইবন জুবাইর ও ইকরিমা, একে দুনিয়ার শাস্তি বলেন। সা'দী বলেন আখিরাতের। মুয়াসসার দুটোরই অবকাশ রাখে। দুনিয়ার যেটুকু, তা আবারও আদালতের কাজ, কোনো পরিবারের কখনো নয়। মাআরিফুল কুরআন সতর্কবাণীটিকে আরও ছড়িয়ে দেয়: যে মিথ্যা বা সন্দেহজনক হত্যা মামলা আনে, কিংবা মাফের পর মামলা আবার খোলে, সেও এর মধ্যে। ওয়ারিশের হাতে একই লাগাম পরায় ১৭:৩৩: অধিকার আছে, বাড়াবাড়ি নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Debts Closer to Home",
+          "bn": "ঘরের কাছের দেনা-পাওনা"
+        },
+        "p": [
+          {
+            "en": "Few of us will ever face such a case. But as-Sa'di applied these manners to everything people owe each other. If you are owed, ask clearly and without shaming anyone. If you owe, pay before you are chased. And let one matter you have called settled really be settled this week. Then ask, in our own words, not a transmitted du'a: O Allah, keep my anger from reaching anyone who did not wrong me, keep me from taking more than my right, and make me quick to pay and gentle when I ask.",
+            "bn": "আমাদের খুব কম মানুষই কখনো এমন মামলার অংশ হব। তবে সা'দী বলেন, এ আদব মানুষের পরস্পরের সব দেনা-পাওনাতেই চাই। আপনার পাওনা থাকলে স্পষ্ট করে চান, কাউকে লজ্জা না দিয়ে। দেনা থাকলে তাগাদা আসার আগেই শোধ করুন। আর যে ব্যাপার মিটে গেছে বলেছেন, তেমন একটা এ সপ্তাহে সত্যিই মিটে যেতে দিন। তারপর আল্লাহর কাছে চান, এ আমাদের নিজেদের ভাষা, বর্ণিত কোনো দোয়া নয়: হে আল্লাহ, যে আমার উপর জুলুম করেনি, আমার রাগ যেন তার কাছে না পৌঁছায়। হকের বেশি নেওয়া থেকে আমাকে বাঁচান। আমাকে বানান শোধে দ্রুত, আর চাওয়ায় নরম।"
+          }
+        ]
+      }
+    ]
+  },
   "2:179": {
     "sections": [
       {
