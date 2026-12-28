@@ -70903,6 +70903,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Return what you were trusted with even when nothing was written down, and speak the truth you hold when someone's right depends on it.",
     "lessonBn": "কোথাও লেখা না থাকলেও যে আমানত আপনার কাছে আছে তা ফিরিয়ে দিন, আর কারও হক আপনার জানা সত্যের উপর নির্ভর করলে সেই সত্য বলে দিন।"
+  },
+  "24:10": {
+    "reflectionEn": "Some sentences in the Qur'an are left open. Were it not for Allah's favour upon you and His mercy, and that He accepts repentance and is Wise: and then silence. It comes after the oaths between a husband and a wife, where the truth is known to them and to no onlooker. What would have happened without that favour? I can finish the sentence from my own life: the faults that were never made public, the punishment that did not come that day, the rule that gave me a way through when I saw none. He left the cover on, and He left time to return. So when I hear half of someone else's story, can I leave it unfinished too?",
+    "reflectionBn": "কুরআনের কিছু বাক্য খোলা রেখে দেওয়া হয়েছে। যদি না থাকত তোমাদের উপর আল্লাহর অনুগ্রহ ও তাঁর রহমত, আর তিনি যদি তওবা কবুলকারী ও প্রজ্ঞাময় না হতেন: তারপর নীরবতা। আয়াতটি এসেছে স্বামী ও স্ত্রীর শপথের ঠিক পরে, যেখানে সত্যটা জানে তারা, বাইরের কেউ জানে না। সেই অনুগ্রহ না থাকলে কী হতো? বাক্যটা আমি নিজের জীবন থেকেই শেষ করতে পারি: যে দোষগুলো কখনো মানুষের সামনে আসেনি, যে শাস্তি সেদিন নামেনি, যে বিধান আমাকে পথ দিয়েছে যখন কোনো পথ দেখছিলাম না। তিনি পর্দা সরাননি, ফিরে আসার সময়ও দিয়েছেন। তাহলে অন্য কারও আধখানা কাহিনি শুনলে আমিও কি সেটা অসমাপ্ত রেখে দিতে পারি?",
+    "pointsEn": [
+      "Which fault of mine did Allah keep covered, and have I ever thanked Him for that?",
+      "How would I finish this sentence about myself: were it not for Allah's favour, by now I would have what?",
+      "Is there something I insisted on, knowing it was not true, that I still need to take back?",
+      "When I hear that a marriage has broken, do I start guessing who was to blame?",
+      "Which command of Allah feels heavy to me, and what hardship might it be sparing me?"
+    ],
+    "pointsBn": [
+      "আমার কোন দোষটি আল্লাহ ঢেকে রেখেছেন? তার জন্য কি কখনো তাঁর শোকর করেছি?",
+      "নিজের বেলায় বাক্যটা আমি কীভাবে শেষ করব: আল্লাহর অনুগ্রহ না থাকলে এতদিনে আমার কী হতো?",
+      "সত্য নয় জেনেও জোর দিয়ে বলেছি, এমন কোনো কথা কি আছে যা আমার এখনো ফিরিয়ে নেওয়া বাকি?",
+      "কারও সংসার ভেঙেছে শুনলে আমি কি মনে মনে দোষী খুঁজতে শুরু করি?",
+      "আল্লাহর কোন হুকুমটি আমার কাছে ভারী লাগে? সেটি আমাকে কোন কষ্ট থেকে বাঁচিয়ে রাখছে?"
+    ],
+    "lessonEn": "Thank Allah for the faults He has kept covered, use the time He has given you to turn back, and do not finish other people's stories for them.",
+    "lessonBn": "আল্লাহ আপনার যে দোষ ঢেকে রেখেছেন, তার জন্য শোকর করুন, ফিরে আসার যে সময় দিয়েছেন তা কাজে লাগান, আর অন্যের কাহিনির শেষটা নিজে থেকে বানিয়ে নেবেন না।"
   }
 };
 

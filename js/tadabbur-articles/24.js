@@ -1027,6 +1027,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "24:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "Stopped Before the Answer",
+          "bn": "জবাবের আগেই থেমে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Nine Arabic words, and the sentence never finishes: wa-lawla fadlu Allahi 'alaykum wa-rahmatuhu wa-anna Allaha tawwabun hakim. Were it not for Allah's favour upon you and His mercy, and that Allah is Accepting of repentance, All-Wise. Then what? The verse does not say. It comes straight after the oaths between a husband and wife in 24:6 to 24:9, and those verses have their own reflections. The subject here is only this unfinished sentence.",
+            "bn": "আরবিতে মাত্র নয়টি শব্দ, আর বাক্যটি শেষই হয় না: ওয়া লাওলা ফাদলুল্লাহি আলাইকুম ওয়া রাহমাতুহু ওয়া আন্নাল্লাহা তাওয়াবুন হাকীম। যদি না থাকত তোমাদের উপর আল্লাহর অনুগ্রহ ও তাঁর রহমত, আর আল্লাহ যদি তওবা কবুলকারী, প্রজ্ঞাময় না হতেন। তাহলে কী হতো? আয়াত তা বলে না। এর জায়গা ২৪:৬ থেকে ২৪:৯ আয়াতে স্বামী ও স্ত্রীর শপথের ঠিক পরেই, আর সেসব আয়াতের আলাদা আলোচনা আছে। এখানে কথা শুধু এই অসমাপ্ত বাক্যটি নিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi explains the grammar. Fadl, favour, is the subject, as Sibawayh has it, and its predicate is something the Arabs leave unvoiced. The answer of lawla is dropped as well, he says, because its like is mentioned afterwards. His note on 24:14 shows which words he means, and the reflection on that verse takes them up. So for him the missing half does arrive, but a few verses later.",
+            "bn": "কুরতুবী ব্যাকরণটা বুঝিয়ে দেন। সিবওয়াইহর মতে ফাদল, অর্থাৎ অনুগ্রহ, এখানে উদ্দেশ্য, আর এর বিধেয় আরবরা মুখে আনে না। লাওলার জবাবও বাদ পড়েছে। কারণ, কুরতুবী বলেন, এর মতো কথা পরে উল্লেখ করা হয়েছে। কোন কথা তিনি বোঝাচ্ছেন, তা দেখা যায় ২৪:১৪ আয়াতে তাঁর টীকায়, আর সেই আয়াতের আলোচনায় তা এসেছে। তাঁর হিসাবে তাই বাকি অর্ধেক আসে, তবে কয়েক আয়াত পরে।"
+          },
+          {
+            "en": "At-Tabari gives another reason for the silence: the answer was left out because the hearer already knows what is meant. As-Sa'di says the run of the passage points to it. Yet when the commentators write out what the hearer is supposed to know, they do not all write the same thing. The next three sections set their answers side by side, each with the names that hold it.",
+            "bn": "নীরবতার আরেকটি কারণ দেন তাবারী: জবাবটা বাদ দেওয়া হয়েছে, কারণ কী বোঝানো হচ্ছে তা শ্রোতা জানেই। সা'দী বলেন, কথার ধারাই সেদিকে ইশারা করে। অথচ শ্রোতার যা জানা থাকার কথা, তাফসীরকারেরা যখন তা লিখে দেন, তখন সবাই একই কথা লেখেন না। পরের তিনটি অংশে তাঁদের জবাবগুলো পাশাপাশি রাখা হলো, কোনটি কার, নামসহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Hurried, Not Exposed",
+          "bn": "তাড়াহুড়া নয়, ফাঁসও নয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari speaks to everyone: O people. Were it not for Allah's favour and mercy, he writes, He would have hastened punishment upon you for your disobedience, and would have disgraced the sinners among you by their sins. But He covered your sins and left off disgracing you by them here and now, as a mercy and a favour. So thank Him for His blessings, he concludes, and stop going ahead into what He has forbidden you. Two things are held back in that sentence: the punishment, and the exposure.",
+            "bn": "তাবারীর সম্বোধন সবার প্রতি: হে মানুষ। তিনি লেখেন, আল্লাহর অনুগ্রহ ও রহমত না থাকলে তোমাদের নাফরমানির জন্য তিনি তাড়াতাড়ি শাস্তি দিতেন, আর তোমাদের মধ্যে যারা গুনাহগার, গুনাহ ফাঁস করে তাদের অপদস্থ করতেন। কিন্তু তিনি তোমাদের গুনাহ ঢেকে রেখেছেন, এখনই তা দিয়ে তোমাদের অপদস্থ করেননি। এটি তাঁর রহমত ও অনুগ্রহ। তাই, শেষে তিনি বলেন, তাঁর নিয়ামতের শোকর করো, আর যা তিনি নিষেধ করেছেন সেদিকে এগোনো থামাও। এই বাক্যে দুটি জিনিস আটকে রাখা হয়েছে: শাস্তি, আর ফাঁস হয়ে যাওয়া।"
+          },
+          {
+            "en": "Al-Baghawi supplies the same first answer: He would have hastened punishment upon you. Disgrace is not in his sentence. Then he says what happened instead: He covered you, and by these oaths turned the set penalty away from you. Both commentators use the word covering, and for both, punishment was not hurried. At-Tabari speaks of people's sins in general, while al-Baghawi stays close to the oaths just described.",
+            "bn": "বাগাভীও প্রথম জবাবটাই দেন: তিনি তোমাদের তাড়াতাড়ি শাস্তি দিতেন। অপদস্থ হওয়ার কথা তাঁর বাক্যে নেই। তারপর বলেন, এর বদলে কী হয়েছে: তিনি তোমাদের ঢেকে রেখেছেন, আর এই শপথের মাধ্যমে নির্ধারিত শাস্তি তোমাদের থেকে সরিয়ে দিয়েছেন। ঢেকে রাখার কথাটা দুজনেই বলেন, আর দুজনের মতেই শাস্তি তাড়াতাড়ি আসেনি। তাবারী বলেন মানুষের গুনাহ নিয়ে, সাধারণভাবে। বাগাভী থাকেন এইমাত্র বলা শপথের কাছাকাছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Had the Fifth Oath Landed",
+          "bn": "পঞ্চম শপথ যদি ফলে যেত"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di takes the answer from the lines just before. Each spouse's fifth sentence calls something down on the speaker, if the speaker is lying: the curse of Allah in 24:7, the wrath of Allah in 24:9. So the missing words, he says, are that He would have brought down on the liar of the two what that one had invoked. Al-Muyassar completes the sentence in almost the same words. Both say the liar of the two. Neither says which of the two it is.",
+            "bn": "সা'দী জবাবটা নেন ঠিক আগের আয়াতগুলো থেকে। স্বামী হোক বা স্ত্রী, প্রত্যেকের পঞ্চম বাক্যে বক্তা মিথ্যাবাদী হলে নিজের উপরই কিছু ডেকে আনে: ২৪:৭ আয়াতে আল্লাহর লা'নত, ২৪:৯ আয়াতে আল্লাহর গযব। তাই তাঁর মতে বাদ পড়া কথাটি হলো, দুজনের মধ্যে যে মিথ্যাবাদী, সে নিজের উপর যা ডেকেছে, আল্লাহ তা-ই তার উপর নামিয়ে দিতেন। মুয়াসসারও প্রায় একই শব্দে বাক্যটি পূর্ণ করে। দুই তাফসীরই বলে, দুজনের মধ্যে যে মিথ্যাবাদী। সে কোনজন, তা কেউই বলে না।"
+          },
+          {
+            "en": "The delay is not indifference. As-Sa'di goes on to list what else belongs to Allah's mercy and favour here. He made plain to you how grave and ugly zina is, and how ugly the charge of it is. And He laid down repentance from these major sins and from others. So the seriousness stays, and the way back stays with it. For someone who swore falsely, we may add, the time that was left is time to turn back.",
+            "bn": "এই দেরি মানে উদাসীনতা নয়। আল্লাহর রহমত ও অনুগ্রহের মধ্যে আর কী কী আছে, সা'দী তা গুনে দেন। যিনা কত গুরুতর ও জঘন্য, আর যিনার অপবাদ দেওয়াও কত জঘন্য, আল্লাহ তা তোমাদের স্পষ্ট করে দিয়েছেন। আবার এসব কবীরা গুনাহ ও অন্য গুনাহ থেকে তওবার বিধানও দিয়েছেন। তাই গুনাহের ভার কমে না, ফেরার পথও বন্ধ হয় না। আমরা এটুকু যোগ করতে পারি: যে মিথ্যা শপথ করেছে, তার হাতে যে সময় রয়ে গেল, তা ফিরে আসার সময়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hardship Lifted by Law",
+          "bn": "বিধান দিয়ে কষ্ট দূর"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's answer is neither punishment nor exposure. Were it not for this favour, he says, you would have been in straits, and many of your affairs would have been hard on you. The abridged English edition leads into the verse the same way: Allah mentions His grace and kindness in having prescribed for people a way out of their difficulties. On this reading the favour is the ruling itself, the lawful way laid down in 24:6 to 24:9.",
+            "bn": "ইবন কাসীরের জবাব শাস্তিও নয়, ফাঁস হওয়াও নয়। তিনি বলেন, এই অনুগ্রহ না থাকলে তোমরা সংকটে পড়তে, তোমাদের অনেক বিষয় তোমাদের জন্য কঠিন হয়ে যেত। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণও আয়াতটির ভূমিকা দেয় এভাবে: আল্লাহ নিজের অনুগ্রহ ও দয়ার কথা বলছেন, কারণ মানুষের কষ্ট থেকে বেরোনোর একটি পথ তিনি বিধান করে দিয়েছেন। এই পাঠে অনুগ্রহ হলো বিধানটি নিজেই, ২৪:৬ থেকে ২৪:৯ আয়াতে বেঁধে দেওয়া বৈধ পথ।"
+          },
+          {
+            "en": "Others say this alongside their own answers. As-Sa'di counts it part of Allah's mercy and favour that this ruling, particular to husband and wife, was established, because the need for it was so pressing. Al-Muyassar puts it inside the opening words: Allah's favour and mercy upon you, O believers, through this legislation for husbands and wives. A rule is not often thought of as a kindness. These commentators look at one and call it by the verse's own words.",
+            "bn": "অন্যরাও নিজেদের জবাবের পাশে এ কথা বলেন। সা'দীর কাছে আল্লাহর রহমত ও অনুগ্রহের একটি অংশ হলো, স্বামী ও স্ত্রীর জন্য বিশেষ এই বিধান দেওয়া হয়েছে, কারণ এর প্রয়োজন ছিল খুব বেশি। মুয়াসসার কথাটা শুরুর শব্দগুলোর ভেতরেই বসিয়ে দেয়: হে মুমিনগণ, স্বামী ও স্ত্রীদের জন্য এই বিধান দিয়ে তোমাদের উপর আল্লাহর অনুগ্রহ ও রহমত। বিধানকে আমরা সাধারণত দয়া বলে ভাবি না। এই তাফসীরগুলো একটি বিধানের দিকে তাকিয়ে তাকে আয়াতের নিজের শব্দেই ডাকে।"
+          },
+          {
+            "en": "So the answers stand like this. For at-Tabari and al-Baghawi, punishment would have been hastened, and at-Tabari adds disgrace. For as-Sa'di and al-Muyassar, the one of the two who lied would have met the very thing invoked. For Ibn Kathir, many matters would have become hard. This reflection does not choose between them. A sentence left open has room for more than one harm that never came.",
+            "bn": "তাহলে জবাবগুলো দাঁড়ায় এমন। তাবারী ও বাগাভীর মতে শাস্তি তাড়াতাড়ি আসত, তাবারী তার সঙ্গে অপদস্থ হওয়ার কথাও যোগ করেন। সা'দী ও মুয়াসসারের মতে, দুজনের মধ্যে যে মিথ্যা বলেছে, সে যা ডেকেছিল তার উপর তা-ই নেমে আসত। ইবন কাসীরের মতে বহু বিষয় কঠিন হয়ে যেত। এই লেখা এগুলোর মধ্যে কোনো একটি বেছে নেয় না। খোলা রাখা বাক্যে এমন একাধিক ক্ষতির জায়গা থাকে, যা শেষ পর্যন্ত আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Opening, Four Places",
+          "bn": "এক সূচনা, চার জায়গায়"
+        },
+        "p": [
+          {
+            "en": "The same opening comes four times in this surah: here, in 24:14, in 24:20 and in 24:21. In 24:14 the sentence is finished, and that verse has its own reflection. In 24:20 it breaks off once more, but where this verse closes on Accepting of repentance and Wise, that one closes on Kind and Merciful. There at-Tabari supplies ruin and hastened punishment. As-Sa'di says Allah would not have explained these rulings and counsels, nor given time to whoever went against His command.",
+            "bn": "এই একই সূচনা এ সূরায় চারটি জায়গায় আসে: এখানে, ২৪:১৪ আয়াতে, ২৪:২০ আয়াতে আর ২৪:২১ আয়াতে। ২৪:১৪ আয়াতে বাক্যটি পূর্ণ হয়, সে আয়াতের আলাদা আলোচনা আছে। ২৪:২০ আয়াতে বাক্যটি আবার মাঝপথে থামে। তবে আলোচ্য আয়াত শেষ হয় তওবা কবুলকারী ও প্রজ্ঞাময় দিয়ে, আর সেটি শেষ হয় স্নেহশীল ও দয়ালু দিয়ে। সেখানে তাবারীর জবাব ধ্বংস আর তাড়াতাড়ি আসা শাস্তি। সা'দী বলেন, আল্লাহ এসব বিধান ও উপদেশ স্পষ্ট করে দিতেন না, আর যে তাঁর হুকুমের বিরুদ্ধে গেছে তাকে সময়ও দিতেন না।"
+          },
+          {
+            "en": "In 24:21 the answer is spoken, and it is not a punishment: 'not one of you would have been pure, ever, but Allah purifies whom He wills'. At-Tabari explains that none of you would have been cleansed of the stain of his sins and his shirk. In that clause he addresses all people, as he does here. So nobody who watches a hard case from outside stands outside the 'you' of this sentence.",
+            "bn": "২৪:২১ আয়াতে জবাবটা উচ্চারিত, আর তা কোনো শাস্তি নয়: তোমাদের একজনও কখনো পবিত্র হতে পারত না, তবে আল্লাহ যাকে চান পবিত্র করেন। তাবারীর ব্যাখ্যা, তোমাদের কেউই নিজের গুনাহ ও শিরকের ময়লা থেকে পরিষ্কার হতে পারত না। ওই কথাটিতে তাঁর সম্বোধন সব মানুষের প্রতি, যেমন এখানেও। তাই কঠিন কোনো ঘটনা যে বাইরে থেকে দেখছে, সে-ও এই বাক্যের 'তোমাদের' বাইরে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One Who Keeps Returning",
+          "bn": "যিনি বারবার ফেরেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains tawwab here as 'awwad: Allah keeps returning to His creatures with His kindness and His bounty. Al-Baghawi ties it to the person who moves: He comes back with mercy to whoever turns back from sins. Al-Muyassar says it briefly: He is tawwab to those of His servants who repent. In at-Tabari's gloss the returning is Allah's own habit of generosity. In the other two it meets a person who is already on the way.",
+            "bn": "তাবারী এখানে তাওয়াব শব্দের অর্থ করেন আওয়াদ: আল্লাহ নিজের দয়া ও দান নিয়ে বারবার তাঁর সৃষ্টির দিকে ফেরেন। বাগাভী একে জুড়ে দেন সেই মানুষের সঙ্গে, যে নিজে পা বাড়ায়: যে গুনাহ থেকে ফিরে আসে, আল্লাহ রহমত নিয়ে তার দিকে ফেরেন। মুয়াসসার বলে সংক্ষেপে: তাঁর বান্দাদের মধ্যে যে তওবা করে, তিনি তার তওবা কবুলকারী। তাবারীর ব্যাখ্যায় এই ফেরা আল্লাহর নিজেরই দানশীলতা। বাকি দুই ব্যাখ্যায় তা এমন মানুষের দেখা পায়, যে এর মধ্যেই পথে নেমেছে।"
+          },
+          {
+            "en": "The reflection on 24:7 gives Ibn Kathir's remark that this acceptance reaches even a person who comes back after weighty oaths. Placed here, the name leaves the door open for whoever spoke falsely. Yet 24:5 had already joined repentance to putting things right, and the reflection there says what that asks of a person. A way back to Allah does not, by itself, repair someone else's name.",
+            "bn": "ভারী শপথের পরে কেউ ফিরে এলেও আল্লাহ তার তওবা কবুল করেন, ইবন কাসীরের এই কথাটি ২৪:৭ আয়াতের আলোচনায় আছে। এই জায়গায় এসে নামটি তার জন্য দরজা খোলা রাখে, যে মিথ্যা বলেছে। তবে ২৪:৫ আয়াত আগেই তওবার সঙ্গে সংশোধনকে জুড়ে দিয়েছে, আর তা মানুষের কাছে কী চায়, সে কথা ওই আয়াতের আলোচনায় আছে। আল্লাহর দিকে ফেরার পথ খোলা থাকলেই অন্যের নষ্ট হওয়া সুনাম আপনা থেকে মেরামত হয়ে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Merciful Usually Stands",
+          "bn": "যেখানে সাধারণত থাকে রহীম"
+        },
+        "p": [
+          {
+            "en": "The pairing at the end is rare. As a name of Allah, tawwab comes in eleven verses of the Qur'an. In nine of them rahim, Merciful, follows it, as in 2:37, 9:104 and 49:12. In 110:3 it stands alone. Only here is it followed by hakim, Wise. None of the commentaries read for this verse stops over that, so this is a reader's observation and not a reported opinion: mercy has already been named in the verse, and the close adds wisdom.",
+            "bn": "শেষের এই জোড়াটি বিরল। আল্লাহর নাম হিসেবে তাওয়াব শব্দটি কুরআনের ১১টি আয়াতে আসে। তার নয়টিতে এর পরে আছে রহীম, দয়ালু, যেমন ২:৩৭, ৯:১০৪ ও ৪৯:১২ আয়াতে। ১১০:৩ আয়াতে শব্দটি একা। শুধু এখানেই এর পরে এসেছে হাকীম, প্রজ্ঞাময়। এই আয়াতের জন্য পড়া কোনো তাফসীর এ নিয়ে থামেনি। তাই এটি পাঠকের একটি লক্ষ্য করা কথা, কারও বর্ণিত মত নয়: রহমতের কথা আয়াতে আগেই বলা হয়ে গেছে, শেষটা তার সঙ্গে প্রজ্ঞা যোগ করে।"
+          },
+          {
+            "en": "What the commentaries do explain is where the wisdom shows. At-Tabari: in how He manages and governs His creatures. Al-Baghawi: in the set penalties He has laid down. Ibn Kathir: in what He legislates, commands and forbids. Al-Muyassar: in His law and His ordering of things. As we read it, law alone might leave a person who regrets with nowhere to go, and forgiveness alone might leave a wronged person unprotected. The verse sets both names together.",
+            "bn": "তাফসীরগুলো যা বুঝিয়ে দেয় তা হলো, এই প্রজ্ঞা কোথায় দেখা যায়। তাবারী: তিনি যেভাবে সৃষ্টিকে পরিচালনা ও শাসন করেন, তাতে। বাগাভী: যে নির্ধারিত শাস্তি তিনি বেঁধে দিয়েছেন, তাতে। ইবন কাসীর: তিনি যা বিধান দেন, যা হুকুম করেন, যা নিষেধ করেন, তাতে। মুয়াসসার: তাঁর শরীয়ত ও ব্যবস্থাপনায়। আমাদের পাঠে, শুধু আইন থাকলে অনুতপ্ত মানুষটির যাওয়ার জায়গা থাকত না, আর শুধু ক্ষমা থাকলে মজলুম মানুষটি আশ্রয় পেত না। আয়াতটি দুটি নামকেই পাশাপাশি রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Cover He Left On",
+          "bn": "যে পর্দা তিনি সরাননি"
+        },
+        "p": [
+          {
+            "en": "No commentary read here attaches a hadith to this verse's own wording. The reports Ibn Kathir gathers under it concern the oaths, and the reflections on 24:6, 24:7 and 24:9 deal with those. But at-Tabari's word for the favour, covering, appears in general narrations too, not attached to this verse. In Sahih al-Bukhari (2441), from Ibn 'Umar (RA), Allah brings a believer near and, once he has confessed, forgives the sins He had screened for him in the world. The wording is in the reflection on 69:19.",
+            "bn": "এখানে পড়া কোনো তাফসীর এই আয়াতের নিজের শব্দের সঙ্গে কোনো হাদীস জুড়ে দেয় না। ইবন কাসীর এর নিচে যেসব বর্ণনা জড়ো করেছেন, সেগুলো শপথের ঘটনা নিয়ে, আর ২৪:৬, ২৪:৭ ও ২৪:৯ আয়াতের আলোচনায় তা এসেছে। তবে তাবারী অনুগ্রহ বোঝাতে যে শব্দটি বেছেছেন, ঢেকে রাখা, তা সাধারণ কিছু হাদীসেও আছে, যা এই আয়াতের সঙ্গে যুক্ত নয়। সহীহ বুখারীতে (২৪৪১) ইবন উমর (রাঃ) থেকে বর্ণিত, আল্লাহ মুমিনকে কাছে টেনে নেন, আর সে স্বীকার করার পর দুনিয়ায় তার যেসব গুনাহ ঢেকে রেখেছিলেন, সেগুলো মাফ করে দেন। পুরো কথাটি আছে ৬৯:১৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Another general narration shows how a cover is lost. In Sahih al-Bukhari (6069), from Abu Hurayra (RA) and quoted at 31:12, the warning is for someone who sins at night, is screened by Allah, and tells of it in the morning. What covering asks of us towards others is in the reflection on 24:19. Covering has a limit, though. It is no reason to stay silent while someone is being harmed, or to ask the person harmed to keep quiet.",
+            "bn": "পর্দা কীভাবে হারিয়ে যায়, আরেকটি সাধারণ হাদীস তা দেখায়। সহীহ বুখারীতে (৬০৬৯) আবু হুরায়রা (রাঃ) থেকে বর্ণিত হাদীসটি ৩১:১২ আয়াতের আলোচনায় উদ্ধৃত। সতর্কবাণী সেখানে সেই মানুষের জন্য, যে রাতে গুনাহ করে, আল্লাহ তা ঢেকে রাখেন, আর সকালে উঠে সে নিজেই তা বলে দেয়। অন্যের দোষ ঢাকার কথা আছে ২৪:১৯ আয়াতের আলোচনায়। তবে ঢেকে রাখার একটা সীমা আছে। কারও ক্ষতি হচ্ছে দেখেও চুপ থাকার, কিংবা যার ক্ষতি হয়েছে তাকে চুপ থাকতে বলার অজুহাত এটি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Charge Broke the Home",
+          "bn": "অভিযোগে যখন ঘর ভাঙে"
+        },
+        "p": [
+          {
+            "en": "Some readers come to this verse from inside such a story: a marriage that ended in a charge, a name never quite given back. The verse tells no one which spouse lied, and it does not make the end of a marriage a proof of guilt. If you were accused of what you did not do, Allah knows it, and your standing with Him never hung on what people decided. If you said what was false, or more than you knew, the name at the end of the verse calls you back too, and so does the repair that 24:5 asks for.",
+            "bn": "কেউ কেউ এই আয়াতের কাছে আসেন এমনই এক কাহিনির ভেতর থেকে: অভিযোগে শেষ হওয়া একটি সংসার, পুরোপুরি ফিরে না পাওয়া একটি সুনাম। আয়াতটি কাউকে বলে দেয় না স্বামী আর স্ত্রীর মধ্যে কে মিথ্যা বলেছে। সংসার ভাঙাকে সে দোষের প্রমাণও বানায় না। আপনি যা করেননি তার অভিযোগ যদি আপনার উপর এসে থাকে, আল্লাহ তা জানেন। মানুষ কী রায় দিল, তার উপর তাঁর কাছে আপনার মর্যাদা কখনো ঝুলে ছিল না। আর যদি আপনি মিথ্যা কিছু বলে থাকেন, কিংবা জানার চেয়ে বেশি বলে ফেলেন, তবে আয়াতের শেষের নামটি আপনাকেও ফিরে ডাকে, আর ডাকে সেই সংশোধন, যা ২৪:৫ আয়াত চায়।"
+          },
+          {
+            "en": "One thing needs saying plainly. The verse speaks of Allah's favour over people in a hard case. It licenses nothing against any living person or community: no guess about which spouse was lying, no suspicion of a divorced woman or man, no shaming of a child, no reopening of what has been closed. We do not know what was held back from others. We are told what held it back: His favour, His mercy, His acceptance of repentance, His wisdom.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি কথা বলে কঠিন এক অবস্থায় মানুষের উপর আল্লাহর অনুগ্রহ নিয়ে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না: কে মিথ্যা বলছিল তা আন্দাজ করার নয়, তালাক হওয়া কোনো নারী বা পুরুষকে সন্দেহ করার নয়, কোনো সন্তানকে লজ্জা দেওয়ার নয়, বন্ধ হয়ে যাওয়া বিষয় আবার খুঁচিয়ে তোলারও নয়। অন্যদের থেকে কী আটকে রাখা হয়েছে, আমরা জানি না। কিসে তা আটকে রেখেছে, সেটুকু আমাদের বলা হয়েছে: তাঁর অনুগ্রহ, তাঁর রহমত, তাঁর তওবা কবুল করা, তাঁর প্রজ্ঞা।"
+          }
+        ]
+      }
+    ]
+  },
   "24:11": {
     "sections": [
       {
