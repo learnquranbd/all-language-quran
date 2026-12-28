@@ -69203,6 +69203,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Nothing can push back Allah's punishment once it falls, so do not lean on any other shield: turn to Him now, while turning back is still open to you.",
     "lessonBn": "আল্লাহর আযাব এসে পড়লে তা ঠেকানোর কেউ নেই, তাই অন্য কোনো ঢালের ভরসায় না থেকে এখনই তাঁর দিকে ফিরুন, ফেরার পথ খোলা থাকতেই।"
+  },
+  "73:13": {
+    "reflectionEn": "One bite, stuck. It will not go down and it will not come back up, and for a moment nothing else in the world matters. Anyone who has choked on a crumb knows that fear, and the relief when it passes. This verse speaks of a food in the Hereafter for which that relief is not mentioned. It is named for people who had plenty and denied the truth in the middle of their ease. I am told of it now, while there is time, and it is no label for me to pin on anyone else. So I look at my own plate. How many mouthfuls went down today without my noticing? If each one was a mercy, did I thank the One who gave it?",
+    "reflectionBn": "এক লোকমা খাবার গলায় আটকে গেল। নিচেও নামে না, উপরেও ওঠে না। সেই মুহূর্তে দুনিয়ার আর কিছুই মাথায় থাকে না। সামান্য একটা দানা গলায় আটকেছে যার, সে এই ভয় চেনে, আর তা কেটে যাওয়ার স্বস্তিও চেনে। এ আয়াত আখিরাতের এমন এক খাবারের কথা বলে, যার বেলায় সেই স্বস্তির কোনো উল্লেখ নেই। কথাটা এসেছে তাদের প্রসঙ্গে, যারা প্রাচুর্যে ডুবে থেকে সত্যকে অস্বীকার করেছিল। আমাকে তা জানানো হচ্ছে এখনই, সময় থাকতে। অন্য কারও গায়ে সেঁটে দেওয়ার জন্য নয়। তাই নিজের থালার দিকে তাকাই। আজ কত লোকমা নেমে গেছে, আমি টেরই পাইনি? প্রতিটি লোকমা যদি রহমত হয়, যিনি দিলেন তাঁর শোকর কি আদায় করেছি?",
+    "pointsEn": [
+      "When did I last notice that a mouthful went down easily, and whom did I thank for it?",
+      "Which comfort of mine has made it easier to put off something Allah has asked of me?",
+      "When I hear a verse of warning, do I let it reach me, or do I quickly think of someone else it must be about?",
+      "Is there a verse that has ever stopped me in the middle of an ordinary evening, and what did I do with that moment?",
+      "If fear or grief kept a friend from eating, would I go and sit with them until they took something?"
+    ],
+    "pointsBn": [
+      "খাবার সহজে গলা দিয়ে নেমে গেল, এটা শেষ কবে খেয়াল করেছি? তখন কার শোকর আদায় করেছি?",
+      "আমার কোন আরামটা আল্লাহর কোনো হুকুমকে পরে করব বলে ফেলে রাখা সহজ করে দিয়েছে?",
+      "সতর্কবাণীর আয়াত শুনলে আমি কি তা নিজের ভেতরে পৌঁছাতে দিই, নাকি চট করে ভাবি কথাটা অন্য কাউকে নিয়ে?",
+      "কোনো আয়াত কি কখনো সাধারণ এক সন্ধ্যায় আমাকে থামিয়ে দিয়েছে? সেই মুহূর্তটা নিয়ে আমি কী করেছি?",
+      "ভয় বা শোকে কোনো বন্ধু খাওয়া ছেড়ে দিলে আমি কি তার পাশে গিয়ে বসতাম, যতক্ষণ না সে কিছু মুখে দেয়?"
+    ],
+    "lessonEn": "Thank Allah for every mouthful that goes down with ease, and let the warning of a food that never does turn you to Him while there is time.",
+    "lessonBn": "যে লোকমা সহজে গলা দিয়ে নামে, তার জন্য আল্লাহর শোকর করুন। আর যে খাবার কখনো নামে না, তার সতর্কবাণী শুনে সময় থাকতেই তাঁর দিকে ফিরুন।"
   }
 };
 

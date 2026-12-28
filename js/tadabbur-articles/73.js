@@ -743,6 +743,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "73:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two More on the List",
+          "bn": "তালিকায় আরও দুটি"
+        },
+        "p": [
+          {
+            "en": "Wa-ta'aman dha ghussatin wa-'adhaban alima: and food that chokes, and a painful punishment. The verse is five words long and does not begin a sentence of its own. It continues 73:12, indeed with Us are shackles and a blazing fire, and adds two things to the two already named. The Muyassar explains the two verses as a single statement: with Us for them in the Hereafter are heavy fetters and a kindled fire by which they are burned, a loathsome food that sticks in throats and cannot be swallowed, and a painful punishment.",
+            "bn": "ওয়া তা'আমান যা গুসসাতিও ওয়া 'আযাবান আলীমা: আর গলায় আটকে যাওয়া খাবার, আর যন্ত্রণাদায়ক শাস্তি। আয়াতে শব্দ মাত্র পাঁচটি, আর এখানে নতুন কোনো বাক্য শুরু হয়নি। ৭৩:১২ বলেছিল, আমার কাছে আছে শেকল আর জ্বলন্ত আগুন। সেই দুটির সঙ্গে এখানে যোগ হলো আরও দুটি। মুয়াসসার দুই আয়াতকে এক কথায় বুঝিয়েছে: আখিরাতে তাদের জন্য আমার কাছে আছে ভারী বেড়ি, জ্বলন্ত আগুন যাতে তারা পুড়বে, গলায় বিঁধে থাকা জঘন্য খাবার যা গেলা যায় না, আর কষ্টদায়ক শাস্তি।"
+          },
+          {
+            "en": "Whom it is for was said in 73:11: the deniers, people of ease, given a little respite. When it comes is said in 73:14: the Day the earth and the mountains quake. Both questions are taken up in the reflections on those verses. Shackles and fire are expected in a threat. Food is not. It is what a host offers and what a hungry person hopes for, and here a single word, ghussa, spoils it.",
+            "bn": "কাদের জন্য, তা বলা হয়েছে ৭৩:১১ আয়াতে: অস্বীকারকারী সচ্ছল লোকেরা, যাদের অল্প কিছু অবকাশ দেওয়া হয়েছে। কখন, তা বলছে ৭৩:১৪: যেদিন জমিন আর পাহাড় কেঁপে উঠবে। দুটি প্রশ্নই ওই দুই আয়াতের আলোচনায় আছে। হুমকির কথায় শেকল আর আগুন আসবে, এটা মানুষ ধরেই নেয়। খাবারের কথা কেউ ভাবে না। মেজবান মেহমানকে খাবার দেয়, ক্ষুধার্ত মানুষ খাবারের আশায় থাকে। অথচ এখানে একটিমাত্র শব্দ, গুসসা, সেই খাবারকেই বিষিয়ে তোলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Lodges in the Throat",
+          "bn": "গলায় যা বিঁধে থাকে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi stops to explain the word. Al-ghussa, he says, is al-shaja, and that is whatever lodges in the throat, a bone or anything else; its plural is ghusas. So the word is not the name of a dish. It names what has gone wrong in the throat of the person eating, the lump that will not move. The verse calls this food dha ghussa, a food that has ghussa to it, as though the choking were served along with it.",
+            "bn": "কুরতুবী শব্দটির অর্থ খুলে বলেন। আল-গুসসা হলো আশ-শাজা, অর্থাৎ যা গলায় বিঁধে থাকে, হাড় হোক বা অন্য কিছু। এর বহুবচন গুসাস। তাহলে শব্দটি কোনো খাবারের নাম নয়। যে খাচ্ছে তার গলায় কী বিপদ ঘটেছে, শব্দটি সে কথাই বলে: একটা দলা আটকে আছে, নড়ছে না। আয়াত এই খাবারকে বলেছে যা গুসসা, গুসসাওয়ালা খাবার। যেন গলায় আটকে যাওয়াটাও খাবারের সঙ্গেই পাতে দেওয়া হয়েছে।"
+          },
+          {
+            "en": "He then lists the word's relatives. Ghasas is the noun for the act, from saying to a man ghasista, you choked. Whoever chokes is ghass, or ghassan, and aghsastuhu means I made him choke. His last example leaves the table altogether: al-manzil ghass bi-l-qawm, the house is choked with people, which he explains as filled with them. The house in that saying and the throat in this verse share the picture of a space with no room left in it.",
+            "bn": "এরপর তিনি শব্দটির আত্মীয়দের কথা বলেন। কাজটির নাম গাসাস, যেমন কাউকে বলা হয় গাসিসতা, তোমার গলায় আটকেছে। যার আটকায় সে গাস্স বা গাসসান। আর আগসাসতুহু মানে আমি তার গলায় আটকে দিয়েছি। শেষ উদাহরণটি খাবারের প্রসঙ্গ ছেড়ে অন্য দিকে যায়: আল-মানযিলু গাস্সুন বিল কাওম, ঘরটা লোকে ঠাসা। কুরতুবী বলেন, অর্থাৎ লোকে ভরে গেছে। ওই কথার ঘর আর এ আয়াতের গলা, দুইয়ের ছবি এক: এমন ভরাট জায়গা, যেখানে আর একটুও ফাঁক নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mouthful Stopped Halfway",
+          "bn": "মাঝপথে থেমে যাওয়া লোকমা"
+        },
+        "p": [
+          {
+            "en": "On what the phrase means, the commentators speak almost with one voice. At-Tabari: a food on which its eater chokes, so that it neither goes down from his throat nor comes out of it. Al-Qurtubi: not easy to swallow, it seizes the throat, neither descending nor coming out. Al-Baghawi says nearly the same. Ibn Kathir gives it as the saying of Ibn 'Abbas (RA): it sticks in the throat, and neither enters nor comes out. A foul food that went down would at least be finished with. This one is not.",
+            "bn": "কথাটির অর্থ নিয়ে তাফসীরকারেরা প্রায় একসুরে কথা বলেন। তাবারী বলেন, এমন খাবার যা খেতে গিয়ে গলায় আটকে যায়, গলা থেকে নিচেও নামে না, বাইরেও আসে না। কুরতুবী বলেন, তা সহজে গেলা যায় না, গলা চেপে ধরে, নামেও না, বেরোয়ও না। বাগাভীর কথাও প্রায় একই। ইবন কাসীর এটি এনেছেন ইবন আব্বাস (রাঃ)-এর উক্তি হিসেবে: গলায় বিঁধে থাকে, ঢোকেও না, বেরোয়ও না। জঘন্য খাবারও নেমে গেলে অন্তত ব্যাপারটা চুকে যেত। এখানে তা-ও হয় না।"
+          },
+          {
+            "en": "The Qur'an has a companion picture for drink. In 14:17 a man gulps it and hardly swallows it, la yakadu yusighuh. Al-Qurtubi and al-Baghawi both explain the food of our verse with a word from that same family: ghayr sa'igh, not going down easily. Whether the drink of 14:17 is swallowed in the end is a point on which the commentators differ, and the reflection on that verse sets out their sides. About the food here, the commentaries read for this verse record no such difference.",
+            "bn": "পানীয়ের বেলায়ও কুরআনে এমন এক ছবি আছে। ১৪:১৭ আয়াতে একজন তা ঢোক ঢোক করে খায়, অথচ গিলতে পারে না বললেই চলে: লা ইয়াকাদু ইউসীগুহ। আমাদের আয়াতের খাবার বোঝাতে কুরতুবী আর বাগাভী দুজনেই ওই একই পরিবারের শব্দ এনেছেন, গাইরু সায়িগ, যা সহজে নামে না। ১৪:১৭ আয়াতের পানীয় শেষ পর্যন্ত গেলা যায় কি না, তা নিয়ে তাফসীরকারদের মতভেদ আছে। সেই আয়াতের আলোচনায় দুই পক্ষের কথাই রয়েছে। এই খাবার নিয়ে এখানে দেখা তাফসীরগুলোতে তেমন কোনো মতভেদ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Thorn or a Tree",
+          "bn": "কাঁটা, নাকি গাছ"
+        },
+        "p": [
+          {
+            "en": "Which food is it? The verse does not say, and the early answers differ. At-Tabari's own paraphrase names nothing. He then brings a report from Ibn 'Abbas (RA), through 'Ikrimah: shawk, thorns, which seize the throat and neither go in nor come out. After it he brings one from Mujahid, through Ibn Abi Najih: shajarat al-zaqqum, the tree of zaqqum. He sets the two reports next to each other and does not choose between them.",
+            "bn": "কোন খাবার এটি? আয়াত তা বলেনি, আর প্রথম যুগের উত্তরগুলোও এক নয়। তাবারী নিজের ব্যাখ্যায় কোনো নাম নেন না। এরপর তিনি ইকরিমার সূত্রে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আনেন: শাওক, অর্থাৎ কাঁটা, যা গলা চেপে ধরে, ঢোকেও না, বেরোয়ও না। তারপর ইবন আবী নাজীহের সূত্রে আনেন মুজাহিদের কথা: শাজারাতুয যাক্কুম, যাক্কুম গাছ। বর্ণনা দুটি তিনি পাশাপাশি রাখেন, কোনো একটিকে বেছে নেন না।"
+          },
+          {
+            "en": "Al-Qurtubi's list is longer. Ibn 'Abbas (RA), he says, named three things, ghislin, zaqqum and dari', and is also reported to have said thorns. Al-Zajjaj said their food is dari', as in 88:6, they have no food except from dari', and that it is a thorn like the 'awsaj bush. Mujahid said it is zaqqum, as in 44:43 and 44:44: the tree of zaqqum is the food of the sinful. Al-Baghawi names two of these together, zaqqum and dari'.",
+            "bn": "কুরতুবীর তালিকা আরও লম্বা। তিনি বলেন, ইবন আব্বাস (রাঃ) তিনটি জিনিসের নাম নিয়েছেন: গিসলীন, যাক্কুম আর দারী'। কাঁটার কথাটিও তাঁর থেকেই বর্ণিত। যাজ্জাজ বলেন, তাদের খাবার দারী', যেমন ৮৮:৬ আয়াতে আছে: দারী' ছাড়া তাদের কোনো খাবার নেই। তাঁর মতে তা আওসাজ ঝোপের মতো কাঁটা। মুজাহিদ বলেন যাক্কুম, যেমন ৪৪:৪৩ ও ৪৪:৪৪ আয়াতে আছে: যাক্কুম গাছ পাপীর খাবার। বাগাভী এর মধ্যে দুটি একসঙ্গে বলেন, যাক্কুম আর দারী'।"
+          },
+          {
+            "en": "Each name has its own verse. Zaqqum is followed in the reflections on 37:62 and 44:43. Dari' was a plant the Arabs knew: at-Tabari, on 88:6, says it is called shibriq, and that the people of Hijaz call it dari' when it dries. Ghislin comes in 69:36, where at-Tabari explains it as what flows from the pus of the people of the Fire. He also records there the caution of Ibn Zayd, that no one knows what ghislin and zaqqum are.",
+            "bn": "প্রতিটি নামের নিজের আয়াত আছে। যাক্কুমের কথা আছে ৩৭:৬২ ও ৪৪:৪৩ আয়াতের আলোচনায়। দারী' আরবদের চেনা গাছ। ৮৮:৬ আয়াতের ব্যাখ্যায় তাবারী বলেন, একে শিবরিক বলা হয়, আর শুকিয়ে গেলে হিজাযের লোকেরা বলে দারী'। গিসলীনের কথা আছে ৬৯:৩৬ আয়াতে। তাবারী সেখানে বলেন, জাহান্নামবাসীদের পুঁজ থেকে যা গড়িয়ে পড়ে, তা-ই গিসলীন। ইবন যায়দের একটি সতর্ক কথাও তিনি সেখানে এনেছেন: গিসলীন আর যাক্কুম আসলে কী, কেউ জানে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Several Names, One Meaning",
+          "bn": "নাম কয়েকটি, অর্থ একটি"
+        },
+        "p": [
+          {
+            "en": "After the names, al-Qurtubi closes the matter briefly: wa-l-ma'na wahid, and the meaning is one. Whether it is called thorn, tree or discharge, the food does the same thing to whoever eats it. That remark also shows what is particular to this verse. Other passages give the food a name. Here the name is passed over and the effect is kept: we are told what happens in the throat, not what was on the plate.",
+            "bn": "নামগুলোর পর কুরতুবী ছোট্ট এক কথায় প্রসঙ্গ শেষ করেন: ওয়াল মা'না ওয়াহিদ, অর্থ একটাই। কাঁটা বলুন, গাছ বলুন আর পুঁজ বলুন, যে খাবে তার দশা একই হবে। এ আয়াতের নিজস্বতাও এই কথায় ধরা পড়ে। অন্য আয়াতগুলো খাবারটির নাম দেয়। এখানে নাম বাদ দিয়ে ফলটুকু রাখা হয়েছে। গলায় কী ঘটবে তা বলা হয়েছে, পাতে কী ছিল তা নয়।"
+          },
+          {
+            "en": "Do the names clash? Al-Qurtubi meets that question on 88:6, since that verse allows no food except dari' and 69:36 allows none except ghislin. One way he joins them is that the Fire has levels: some there have zaqqum for food, some ghislin, some dari'. Another is that the two verses may speak of two different states. The same discussion also quotes the food of our verse, with a gloss introduced by it is said: dha shawk, having thorns.",
+            "bn": "নামগুলো কি একে অন্যের বিরুদ্ধে যায়? কুরতুবী প্রশ্নটির মুখোমুখি হন ৮৮:৬ আয়াতে। কারণ সেখানে দারী' ছাড়া কোনো খাবার নেই, আর ৬৯:৩৬ আয়াতে গিসলীন ছাড়া কোনো খাবার নেই। তাঁর এক সমাধান হলো, জাহান্নামের স্তর আছে: কারও খাবার যাক্কুম, কারও গিসলীন, কারও দারী'। আরেকটি হলো, দুই আয়াত দুই আলাদা অবস্থার কথা বলতে পারে। ওই আলোচনাতেই আমাদের আয়াতের খাবারের কথাও এসেছে, সঙ্গে 'বলা হয়' বলে একটি ব্যাখ্যা: যা শাওক, কাঁটাওয়ালা।"
+          },
+          {
+            "en": "He also relays there a thought from al-Qutabi: Allah has pointed us to what is hidden with Him by what is present with us, so the names agree in what they indicate while the realities differ. A thorn bush and a mouthful that sticks are things people already know. By that rule they make the warning understandable without being a full account of the food of the Fire.",
+            "bn": "সেখানে তিনি কুতাবীর একটি কথাও এনেছেন: আমাদের সামনে যা আছে, তা দিয়েই আল্লাহ তাঁর কাছে থাকা গায়েবের জিনিস আমাদের চিনিয়েছেন। তাই নামের ইশারা মেলে, কিন্তু আসল জিনিসটা আলাদা। কাঁটাঝোপ আর গলায় আটকে যাওয়া লোকমা মানুষের চেনা জিনিস। এই নিয়মে চেনা জিনিসগুলো আনা হয়েছে, যাতে সতর্কবাণীটা বোঝা যায়। জাহান্নামের খাবার ঠিক কেমন, তার পুরো বিবরণ এগুলো নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why It Will Not Pass",
+          "bn": "কেন তা গলা পেরোয় না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di asks a different question: not which food this is, but why it chokes. His answer is its bitterness and repulsiveness, the loathsomeness of its taste, and its vile, stinking smell. The report about thorns places the obstacle in the food's shape. As-Sa'di places it in what the food is like to taste and to smell, before anything has reached the throat. The Muyassar's karih, loathsome, sits closer to his explanation.",
+            "bn": "সা'দীর প্রশ্ন অন্য। কোন খাবার, তা নয়; কেন আটকায়, সেটাই তিনি বলেন। কারণ তা তেতো আর বীভৎস, তার স্বাদ জঘন্য, আর গন্ধ পচা ও দুর্গন্ধময়। কাঁটার বর্ণনায় বাধাটা খাবারের গড়নে। সা'দীর কথায় বাধাটা তার স্বাদে আর গন্ধে, গলায় পৌঁছানোরও আগে। মুয়াসসারের শব্দ কারীহ, অর্থাৎ জঘন্য, কাঁটার চেয়ে তাঁর ব্যাখ্যারই কাছাকাছি।"
+          },
+          {
+            "en": "The two explanations can stand together, and none of the commentaries read here sets one against the other. On 88:6 al-Qurtubi brings them into one plant. Dari', in the account he gives from 'Ikrimah and Mujahid and ascribes to most commentators, is a thorny growth that clings to the ground, that no animal goes near, and that is the foulest and ugliest of foods. And 88:7 says what such eating achieves: it neither fattens nor avails against hunger.",
+            "bn": "দুটি ব্যাখ্যা একসঙ্গে চলতে পারে, আর এখানে দেখা কোনো তাফসীর একটিকে অন্যটির বিরুদ্ধে দাঁড় করায় না। ৮৮:৬ আয়াতের আলোচনায় কুরতুবী দুটোকে একই গাছে মিলিয়ে দেন। ইকরিমা ও মুজাহিদ থেকে তিনি যে বিবরণ আনেন, আর যাকে অধিকাংশ তাফসীরকারের মত বলেন, তাতে দারী' মাটি আঁকড়ে থাকা কাঁটাগাছ। কোনো পশু তার কাছে ঘেঁষে না, আর তা সবচেয়ে নোংরা ও কুৎসিত খাবার। এমন খাবারে কী লাভ, তা বলে ৮৮:৭: শরীরও পুষ্ট হয় না, ক্ষুধাও মেটে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Fourth Is Left Undescribed",
+          "bn": "চতুর্থটির বর্ণনা নেই"
+        },
+        "p": [
+          {
+            "en": "Wa-'adhaban alima: and a painful punishment. Shackles, fire and food are each something definite. The fourth item is not. At-Tabari explains alim as mu'lim muji', hurting and giving pain. As-Sa'di has muji' mufzi', painful and dreadful, and the Muyassar keeps to muji'. All three explain the adjective. None of them says what the punishment consists of, and al-Baghawi and the Arabic text of Ibn Kathir quote the words and leave them without comment.",
+            "bn": "ওয়া 'আযাবান আলীমা: আর যন্ত্রণাদায়ক শাস্তি। শেকল, আগুন, খাবার, এর প্রতিটিই নির্দিষ্ট জিনিস। চতুর্থটি তেমন নয়। তাবারী আলীম শব্দের অর্থ করেন মু'লিম মূজি', যা কষ্ট দেয়, ব্যথা দেয়। সা'দী বলেন মূজি' মুফযি', কষ্টকর ও ভয়াবহ। মুয়াসসার শুধু মূজি' বলে। তিনটিই বিশেষণটির অর্থ বলে। শাস্তিটি আসলে কী, তা কেউ বলে না। বাগাভী আর ইবন কাসীরের আরবি পাঠ শব্দ দুটি উদ্ধৃত করে কোনো মন্তব্য ছাড়াই ছেড়ে দেয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an finds the meaning in that openness. After describing particular forms of punishment, it says, the verse turns general, and this indicates many more, so terrible that a person cannot even imagine them. At that point the commentary breaks off for a short prayer, asking Allah to save us from every form of punishment. It does not fill the blank with pictures of its own.",
+            "bn": "মাআরিফুল কুরআন এই খোলা রাখার মধ্যেই অর্থ খুঁজে পায়। নির্দিষ্ট কয়েকটি শাস্তির পর আয়াত সাধারণ কথায় চলে গেছে। এতে বোঝা যায়, আরও বহু ভয়ংকর শাস্তি আছে, যা মানুষ কল্পনাও করতে পারে না। ঠিক এখানে তাফসীরটি থেমে ছোট্ট এক দোয়া করে: আল্লাহ যেন আমাদের সব রকম শাস্তি থেকে বাঁচান। ফাঁকা জায়গাটা সে নিজের আঁকা ছবি দিয়ে ভরতে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Evenings Without Supper",
+          "bn": "না খেয়ে তিন সন্ধ্যা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi tells how al-Hasan heard these words. Khulayd ibn Hassan said that he was with them in the evening, fasting, and Khulayd brought him food. Then this verse came before him, and he said: take your food away. The second and third evenings went the same way. So his son told Thabit al-Bunani, Yazid al-Dabbi and Yahya al-Bakka', and they came and kept at him until he took a drink of sawiq, a preparation of roasted grain. Ma'arif al-Qur'an, citing Ruh al-Ma'ani, tells the same story of Hasan al-Basri with small differences: his sons went for help, and he ate a little.",
+            "bn": "হাসান কথাগুলো কীভাবে শুনেছিলেন, কুরতুবী তা শোনান। খুলাইদ ইবন হাসসান বলেন, এক সন্ধ্যায় তিনি তাঁদের কাছে ছিলেন, রোযা অবস্থায়। খুলাইদ তাঁর জন্য খাবার আনলেন। তখন এই আয়াত তাঁর সামনে ভেসে উঠল, আর তিনি বললেন, তোমার খাবার তুলে নাও। দ্বিতীয় ও তৃতীয় সন্ধ্যায়ও তা-ই হলো। তখন তাঁর ছেলে সাবিত আল-বুনানী, ইয়াযীদ আদ-দাব্বী আর ইয়াহইয়া আল-বাক্কাকে জানালেন। তাঁরা এসে তাঁকে বলতেই থাকলেন, শেষে তিনি এক ঢোক সাওয়ীক খেলেন, ভাজা শস্যের তৈরি খাবার। মাআরিফুল কুরআন রূহুল মাআনীর বরাতে হাসান বসরীর এই ঘটনাই বলে, সামান্য তফাতসহ: সেখানে ছেলেরা সাহায্য চাইতে যান, আর তিনি অল্প কিছু খান।"
+          },
+          {
+            "en": "This is a report of one man's fear, not a practice the verse asks for. No one in it treats going hungry as the aim. His family goes for help, and three visitors press him until he drinks. Neither commentary draws a rule from it. A reader can take from it how seriously he heard the words, and how kind it was of the others to come.",
+            "bn": "এ একজন মানুষের ভয়ের বর্ণনা, আয়াত কাউকে এমন করতে বলেনি। ঘটনার কেউ না খেয়ে থাকাকে লক্ষ্য মনে করেননি। পরিবার সাহায্য চাইতে গেছে, তিনজন এসে তাঁকে না খাইয়ে ছাড়েননি। দুই তাফসীরের কোনোটিই এখান থেকে কোনো বিধান বের করে না। পাঠক নিতে পারেন দুটি জিনিস: কত গভীরভাবে তিনি কথাগুলো শুনেছিলেন, আর যাঁরা ছুটে এলেন তাঁদের মমতা।"
+          },
+          {
+            "en": "Another report stands beside it. At-Tabari and al-Qurtubi relay, through Humran ibn A'yan, a narration about the Prophet ﷺ reciting these verses. Neither grades it, so it is only mentioned here and nothing is built on it. Ma'arif al-Qur'an mentions a report about an unnamed person who heard the verse. The commentaries read here attach no other narration to 73:13, and none of them gives an occasion for its revelation.",
+            "bn": "এর পাশে আরেকটি বর্ণনা আছে। তাবারী ও কুরতুবী হুমরান ইবন আ'ইয়ানের সূত্রে নবী ﷺ-এর এই আয়াতগুলো তিলাওয়াত করা নিয়ে একটি বর্ণনা এনেছেন। দুজনের কেউই এর মান বলেননি। তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কোনো কথা দাঁড় করানো হলো না। মাআরিফুল কুরআন আয়াতটি শুনেছিলেন এমন নাম না জানা একজনের বর্ণনার কথা বলে। এখানে দেখা তাফসীরগুলো ৭৩:১৩ আয়াতের সঙ্গে আর কোনো বর্ণনা জোড়ে না, নাযিলের কোনো উপলক্ষও বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thanks for an Easy Swallow",
+          "bn": "সহজে নামা লোকমার শোকর"
+        },
+        "p": [
+          {
+            "en": "One narration about ordinary meals, not attached to this verse, is worth reading beside it. Abu Dawud records (3851), without a grading, from Abu Ayyub al-Ansari (RA): \"When the Messenger of Allah (ﷺ) ate or drank, he said: 'Praise be to Allah Who has given food and drink and made it easy to swallow, and provided an exit for it.'\" The Arabic for made it easy to swallow is sawwaghahu, from the family of sa'igh, the word al-Qurtubi and al-Baghawi denied to the food of this verse.",
+            "bn": "সাধারণ খাওয়াদাওয়া নিয়ে একটি হাদীস আছে। এ আয়াতের সঙ্গে তা জুড়ে দেওয়া হয়নি, তবে পাশে রেখে পড়ার মতো। আবু দাউদ (৩৮৫১) কোনো মান উল্লেখ না করে আবু আইয়ুব আনসারী (রাঃ) থেকে বর্ণনা করেন: রাসূলুল্লাহ ﷺ যখন খেতেন বা পান করতেন, তখন বলতেন, \"সমস্ত প্রশংসা আল্লাহর, যিনি খাওয়ালেন ও পান করালেন, তা সহজে গেলার উপযোগী করলেন এবং তার বের হওয়ার পথ করে দিলেন।\" সহজে গেলার উপযোগী করার আরবি হলো সাওওয়াগাহু। শব্দটি সায়িগের পরিবারের, যে গুণ এ আয়াতের খাবারে নেই বলে কুরতুবী ও বাগাভী জানিয়েছেন।"
+          },
+          {
+            "en": "No commentary read here makes this comparison; it is a reader's. The exit in the prayer need not be the same thing as coming back up from the throat, so the match is not exact. Still, the prayer gives thanks at the very point where this verse gives its warning, the moment when food either passes or does not. Most mouthfuls pass unnoticed. The Prophet ﷺ thanked Allah for them.",
+            "bn": "এখানে দেখা কোনো তাফসীর এই তুলনা করেনি, এটি পাঠকের ভাবনা। দোয়ায় বের হওয়ার পথ আর গলা থেকে উঠে আসা এক জিনিস না-ও হতে পারে, তাই মিলটা হুবহু নয়। তবু আয়াত যেখানে সতর্ক করে, দোয়াটি ঠিক সেখানেই শোকর করে: সেই মুহূর্ত, যখন খাবার হয় নামে, নয় নামে না। বেশির ভাগ লোকমা কখন নেমে যায়, আমরা টেরও পাই না। নবী ﷺ এর জন্য আল্লাহর শোকর করতেন।"
+          },
+          {
+            "en": "A plain limit belongs here too. The verse describes what the text says awaits the deniers of 73:11 on the Day named in 73:14. It licenses nothing against any living person or community, it lets no one say whose food this will be, and it does not condemn wealth or a full table as such. What it leaves the reader is close at hand: to eat with thanks, and to hear the warning while the way of 73:19 is open to whoever wills.",
+            "bn": "একটি সীমাও এখানে সোজাসুজি বলা দরকার। ৭৩:১১ আয়াতের অস্বীকারকারীদের জন্য ৭৩:১৪ আয়াতের সেই দিনে কী অপেক্ষা করছে, আয়াতটি শুধু তারই বর্ণনা দেয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। এ খাবার কার কপালে আছে, তা বলার অধিকারও কাউকে দেয় না। ধনসম্পদ বা ভরা দস্তরখানকেও এমনিতে দোষ দেয় না। পাঠকের জন্য যা থাকে তা হাতের কাছেই: শোকর করে খাওয়া, আর ৭৩:১৯ আয়াতের পথটি যে চায় তার জন্য খোলা থাকতেই সতর্কবাণী শোনা।"
+          }
+        ]
+      }
+    ]
+  },
   "73:14": {
     "sections": [
       {
