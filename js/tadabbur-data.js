@@ -69883,6 +69883,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Wash as someone being prepared to meet Allah, take His ease when you need it, and thank Him, because His commands are meant to purify you and not to press you down.",
     "lessonBn": "ওযু করুন আল্লাহর সামনে দাঁড়ানোর প্রস্তুতি হিসেবে, প্রয়োজনে তাঁর দেওয়া সহজ পথ নিন, আর শোকর করুন। তাঁর হুকুম আপনাকে চেপে ধরতে নয়, পবিত্র করতে।"
+  },
+  "1:7": {
+    "reflectionEn": "I ask for a road, and the next breath tells me how to know it: by the people walking on it. They were favoured, so even their walking was a gift. Then the prayer names two ways a road is lost. Some know where it runs and step off it. Others walk hard and never learn where it runs. I can find both in an ordinary week. There are things I have known for years and still not done. There are things I do with energy and have never checked. These words do not send me out to look for who is lost. They turn me to my own feet, and in the next prayer they let me ask again to be kept on the road.",
+    "reflectionBn": "আমি একটা পথ চাইছি, আর পরের নিঃশ্বাসেই জেনে যাচ্ছি পথটা চিনব কী করে: যাঁরা সে পথে হাঁটেন, তাঁদের দেখে। তাঁরা অনুগ্রহ পেয়েছিলেন, তাই তাঁদের হাঁটাটাও ছিল দান। তারপর এ দোয়া পথ হারানোর দুটি ধরন মনে করিয়ে দেয়। কেউ জানে পথ কোন দিকে, তবু নেমে যায়। কেউ প্রাণপণ হাঁটে, অথচ পথ কোন দিকে তা কখনো জেনে নেয় না। সাধারণ একটা সপ্তাহেই আমি নিজের মধ্যে দুটোই খুঁজে পাই। কিছু কথা বহু বছর ধরে জানি, আজও করা হয়নি। কিছু কাজ খুব উৎসাহে করি, ঠিক হচ্ছে কি না কখনো যাচাই করিনি। কে পথ হারিয়েছে তা খুঁজতে এ কথাগুলো আমাকে বাইরে পাঠায় না। আমার চোখ ফেরায় নিজের পায়ের দিকে। আর পরের নামাজে আবার চাইতে দেয়, যেন পথেই থাকি।",
+    "pointsEn": [
+      "What have I known to be right for a long time and still not done?",
+      "Which act of worship or habit do I keep up without ever having learned how it should be done?",
+      "Whose life, among the people I actually know, helps me picture the path I am asking for?",
+      "When I reach the end of al-Fatihah, do I think of other people's faults or of my own?",
+      "Do I treat the good I manage to do as my achievement, or as a favour I was given?"
+    ],
+    "pointsBn": [
+      "কোন কাজটা ঠিক বলে অনেক দিন ধরে জানি, অথচ আজও করিনি?",
+      "কোন ইবাদত বা অভ্যাস ধরে রেখেছি, অথচ কীভাবে করতে হয় তা কখনো শিখে নিইনি?",
+      "আমার চেনা মানুষদের মধ্যে কার জীবন দেখলে সেই পথের ছবি পাই, যে পথ আমি চাইছি?",
+      "ফাতিহার শেষে এসে আমার মনে কার দোষ ভাসে, অন্যের নাকি নিজের?",
+      "যেটুকু ভালো কাজ করতে পারি, তাকে কি নিজের কৃতিত্ব ভাবি, নাকি পাওয়া অনুগ্রহ?"
+    ],
+    "lessonEn": "Ask for the road of those Allah has favoured, then mind both gaps in yourself: do what you already know, and learn before you act.",
+    "lessonBn": "আল্লাহ যাঁদের অনুগ্রহ করেছেন, তাঁদের পথ চান। তারপর নিজের দুটি ফাঁকই খেয়াল রাখুন: যা জানেন তা করুন, আর করার আগে জেনে নিন।"
   }
 };
 

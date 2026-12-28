@@ -330,5 +330,165 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "1:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Word Path Returns",
+          "bn": "পথ শব্দটি ফিরে এল"
+        },
+        "p": [
+          {
+            "en": "Sirata alladhina an'amta 'alayhim: the path of those You have favoured. The request in 1:6 was for the straight path. This verse, nine words long in Arabic, says which path that is. At-Tabari calls it a clarification, needed because every road among the roads of truth is a straight path. Al-Qurtubi explains the grammar. The second sirat stands in place of the first, as when someone says: Zayd came to me, your father. It is the same man, now better known.",
+            "bn": "সিরাতাল্লাযীনা আনআমতা আলাইহিম: তাদের পথ, যাদের তুমি অনুগ্রহ করেছ। ১:৬ আয়াতে চাওয়া হয়েছিল সরল পথ। আরবিতে নয়টি শব্দের এ আয়াত বলে দেয়, সে পথ কোনটি। তাবারীর ভাষায় এ হলো সরল পথের ব্যাখ্যা। ব্যাখ্যার দরকার ছিল, কারণ সত্যের যত রাস্তা আছে, তার প্রতিটিই সরল পথ। কুরতুবী ব্যাকরণটা বুঝিয়ে দেন। দ্বিতীয় 'সিরাত' বসেছে প্রথমটির জায়গায়। যেমন কেউ বলে: যায়দ আমার কাছে এসেছিলেন, আপনার বাবা। মানুষ একজনই, শুধু পরিচয়টা আরও খুলে গেল।"
+          },
+          {
+            "en": "Al-Qurtubi then says what the repeated word is asking: keep our guidance going, since a person may be guided to the road and then be cut off on it. He also records another account, from Ja'far ibn Muhammad, that this is a different path, meaning knowledge of Allah and understanding from Him. What the straight path is, with the several names given to it, belongs to the reflection on 1:6. This reflection stays with the people of 1:7: those who walk the path, and those who lose it.",
+            "bn": "এই পুনরাবৃত্তির ভেতরে কী চাওয়া হচ্ছে, কুরতুবী এরপর তা বলেন: আমাদের হিদায়াত জারি রাখো। কারণ মানুষ পথের দিশা পেয়েও মাঝপথে আটকে যেতে পারে। জাফর ইবন মুহাম্মাদ থেকে তিনি আরেকটি মতও আনেন। সে মতে এ আলাদা এক পথ, যার মানে আল্লাহকে জানা এবং তাঁর কাছ থেকে বুঝ পাওয়া। সরল পথ কী, তার কত নাম, সে আলোচনা আছে ১:৬ আয়াতের ভাবনায়। এখানে কথা হবে ১:৭ আয়াতের মানুষদের নিয়ে: যাঁরা পথে হাঁটেন, আর যারা পথ হারায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Another Surah Names Them",
+          "bn": "নাম মেলে আরেক সূরায়"
+        },
+        "p": [
+          {
+            "en": "Who are they? This verse gives no names, but the Qur'an does. Most commentators, al-Qurtubi says, take them to be the prophets, the truthful, the martyrs and the righteous. They draw this from 4:69, where whoever obeys Allah and the Messenger is with those whom Allah has favoured, and the same groups are listed. At-Tabari quotes the passage from 4:66 onward, so the promise of guidance to a straight path, in 4:68, stands right beside the names of the people on it.",
+            "bn": "তাঁরা কারা? এ আয়াতে নাম নেই, তবে কুরআনেই আছে। কুরতুবী বলেন, অধিকাংশ তাফসীরকারের মতে তাঁরা হলেন নবী, সিদ্দীক, শহীদ ও নেককারগণ। এ কথা তাঁরা নিয়েছেন ৪:৬৯ আয়াত থেকে। সেখানে বলা আছে, যে আল্লাহ ও রাসূলের আনুগত্য করে, সে থাকবে আল্লাহর অনুগ্রহ পাওয়া মানুষদের সঙ্গে। তারপর এই দলগুলোর নামই আসে। তাবারী উদ্ধৃতি শুরু করেন ৪:৬৬ থেকে। ফলে ৪:৬৮ আয়াতের সরল পথ দেখানোর ওয়াদাটি এসে দাঁড়ায় সে পথের মানুষদের নামের ঠিক পাশে।"
+          },
+          {
+            "en": "Other early answers are recorded too. A report from Ibn Abbas (RA) adds the angels to these groups. Ar-Rabi' said the prophets, and al-Baghawi gives the same from Ikrimah. Another report from Ibn Abbas says the believers. Waki' said the Muslims, and Abd ar-Rahman ibn Zayd said the Prophet ﷺ and those with him. Al-Baghawi also carries, from Ibn Abbas, that they are the people of Musa (AS) and Isa (AS) before they changed their religion.",
+            "bn": "আগের যুগের আরও কিছু উত্তর পাওয়া যায়। ইবন আব্বাস (রাঃ)-এর এক বর্ণনায় এ দলগুলোর সঙ্গে ফেরেশতারাও আছেন। রবী বলেছেন, তাঁরা নবীগণ। বাগাভী ইকরিমা থেকেও এ কথাই আনেন। ইবন আব্বাসের আরেক বর্ণনায় তাঁরা মুমিনগণ। ওয়াকী বলেছেন মুসলিমগণ। আবদুর রহমান ইবন যায়দের মতে নবী ﷺ ও তাঁর সঙ্গীরা। বাগাভী ইবন আব্বাস থেকে আরও একটি কথা আনেন: তাঁরা মূসা (আঃ) ও ঈসা (আঃ)-এর কওম, নিজেদের দ্বীন বদলে ফেলার আগে।"
+          },
+          {
+            "en": "Al-Qurtubi sees no contest here. Everything that has been said, in his view, goes back to 4:69, so there is no point in multiplying opinions. Ibn Kathir compares the reports he lists and calls the fuller one from Ibn Abbas, with the angels, prophets, truthful, martyrs and righteous, the most general and inclusive. What it means to be promised their company is told in the reflection on 4:69 and 4:70. Here one thing matters: that list opens with whoever obeys, so the way in is described by what a person does.",
+            "bn": "কুরতুবী এতে কোনো বিরোধ দেখেন না। তাঁর মতে যা কিছু বলা হয়েছে, সবই ৪:৬৯ আয়াতে গিয়ে মেলে, তাই মতের সংখ্যা বাড়িয়ে লাভ নেই। ইবন কাসীর নিজের আনা বর্ণনাগুলো মিলিয়ে দেখেন। ইবন আব্বাসের যে বর্ণনায় ফেরেশতা, নবী, সিদ্দীক, শহীদ ও নেককার সবাই আছেন, সেটিকেই তিনি সবচেয়ে ব্যাপক বলেন। তাঁদের সঙ্গ পাওয়ার ওয়াদা মানে কী, তা আছে ৪:৬৯ ও ৪:৭০ আয়াতের ভাবনায়। এখানে একটি কথাই জরুরি। সে তালিকার শুরুতে আছে 'যে আনুগত্য করে', অর্থাৎ ঢোকার পথটা চেনানো হয়েছে মানুষের আমল দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Gift Before a Deed",
+          "bn": "আমলের আগে অনুগ্রহ"
+        },
+        "p": [
+          {
+            "en": "An'amta means You have favoured, and it is said straight to Allah. At-Tabari finds a clear proof in it: those who obey Allah reach obedience only because He favours them with it and enables them. All their guidance, obedience and worship is traced back to His favour. But favoured with what? The verse does not say. At-Tabari answers that Arabic often leaves out what the nearby words already show. The path has just been asked for, so the favour is the path itself.",
+            "bn": "আনআমতা মানে তুমি অনুগ্রহ করেছ। কথাটা সরাসরি আল্লাহকে বলা। তাবারী এতে স্পষ্ট এক দলিল পান: যারা আল্লাহর আনুগত্য করে, তারা তা পারে কেবল তাঁর অনুগ্রহে ও তাওফীকে। তাদের হিদায়াত, আনুগত্য ও ইবাদত, সবকিছুকেই এখানে তাঁর অনুগ্রহ বলা হয়েছে। কিন্তু কোন অনুগ্রহ? আয়াতে তা বলা নেই। তাবারীর জবাব, কাছের শব্দ থেকেই যা বোঝা যায়, আরবি ভাষা তা প্রায়ই উহ্য রাখে। একটু আগেই পথ চাওয়া হয়েছে। কাজেই সেই অনুগ্রহ হলো পথটাই।"
+          },
+          {
+            "en": "Al-Baghawi says the same in fewer words: You were gracious to them with guidance and enabling. From Ikrimah he gives firmness in faith and uprightness. So the prayer does not call them those who succeeded. It calls them those You favoured, and their walking is credited to the One who made them able to walk. Further on, at-Tabari says what this teaches: every blessing people have, in their religion and in their worldly life, is from Him, so they should turn their longing to Him and seek their needs from Him.",
+            "bn": "বাগাভী একই কথা বলেন আরও অল্প কথায়: তুমি তাদের হিদায়াত ও তাওফীক দিয়ে ধন্য করেছ। ইকরিমা থেকে তিনি আনেন ঈমান ও সঠিক পথে অবিচল থাকার কথা। তাই দোয়ায় তাঁদের 'সফল মানুষ' বলা হয়নি। বলা হয়েছে, যাদের তুমি অনুগ্রহ করেছ। তাঁদের পথচলার কৃতিত্ব তাঁরই, যিনি চলার সামর্থ্য দিয়েছেন। তাবারী পরে এর শিক্ষাটাও বলেন। দ্বীন ও দুনিয়ায় বান্দার যত নিয়ামত, সবই আল্লাহর কাছ থেকে। তাই তারা যেন তাঁর দিকেই মন ফেরায়, প্রয়োজনের কথা তাঁকেই বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why People, Not Only Pages",
+          "bn": "শুধু পাতা নয়, মানুষও"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an stops at a question. It would have been shorter to say the path of the Qur'an, or the path of the Prophet. Why point to people? Its answer is that a book alone does not train a human being; we also learn by being with those who know. The Prophet ﷺ was not to remain in this world for ever, and no prophet comes after him. The truthful, the martyrs and the righteous, it says, will be found among us until the last day.",
+            "bn": "মাআরিফুল কুরআন এখানে এসে একটা প্রশ্ন তোলে। কুরআনের পথ বা নবীর পথ বললে তো কথাটা ছোট হতো। তাহলে মানুষের কথা কেন? জবাবে বলে, শুধু বই মানুষ গড়ে না। যাঁরা জানেন, তাঁদের কাছে থেকেও শিখতে হয়। নবী ﷺ এ দুনিয়ায় চিরদিন থাকার জন্য আসেননি, আর তাঁর পরে কোনো নবীও আসবেন না। কিন্তু সিদ্দীক, শহীদ ও নেককার মানুষ আমাদের মধ্যে শেষ দিন পর্যন্ত পাওয়া যাবে।"
+          },
+          {
+            "en": "The same commentary guards the point on both sides. People are to be weighed by the principles of Allah's Book, and whoever does not match them is not to be followed as a guide. It describes two ways this goes wrong. Some hold to the Book and give no value to those who could teach it. Others make certain people their only measure of truth and grow indifferent to the Book. Both, it says, lead to fatal error.",
+            "bn": "একই তাফসীর কথাটার দুই দিকেই পাহারা বসায়। মানুষকে মাপতে হবে আল্লাহর কিতাবের নীতি দিয়ে। যে সে মাপে টেকে না, তাকে পথপ্রদর্শক মানা যাবে না। ভুল হয় দুইভাবে। কেউ কিতাব ধরে রাখে, কিন্তু যাঁরা তা শেখাতে পারেন তাঁদের কোনো দাম দেয় না। কেউ আবার কিছু মানুষকেই সত্যের একমাত্র মাপকাঠি বানায়, কিতাবের দিকে আর ফিরে তাকায় না। তাফসীরটির মতে দুটোই মারাত্মক ভুলে নিয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not This, Nor That",
+          "bn": "এটিও নয়, ওটিও নয়"
+        },
+        "p": [
+          {
+            "en": "Ghayri al-maghdubi 'alayhim wa la ad-dallin: not of those who have earned anger, nor of those who are astray. At-Tabari allows two ways of joining this to what came before. It may describe the favoured themselves, who are neither under anger nor astray. Or the word path is understood again: not the path of those. He calls both sound, and says their meanings are close. Whoever Allah has favoured and guided to His true religion is already safe from his Lord's anger and saved from straying.",
+            "bn": "গাইরিল মাগদূবি আলাইহিম ওয়ালাদ দাল্লীন: যাদের উপর গজব পড়েছে তাদের নয়, যারা পথহারা তাদেরও নয়। আগের কথার সঙ্গে এ অংশ জোড়ে কীভাবে? তাবারী দুটি উপায় বলেন। এ হতে পারে অনুগ্রহ পাওয়া মানুষদেরই পরিচয়: তাঁদের উপর গজবও নেই, তাঁরা পথহারাও নন। অথবা 'পথ' শব্দটা আবার ধরে নিতে হবে: ওদের পথ নয়। তাঁর মতে দুটোই সঠিক, অর্থও কাছাকাছি। আল্লাহ যাকে অনুগ্রহ করে সত্য দ্বীনের দিশা দিয়েছেন, সে তো রবের গজব থেকে নিরাপদ, পথ হারানো থেকেও বেঁচে গেছে।"
+          },
+          {
+            "en": "Ibn Kathir takes the second way: not the path of those. Then he turns to the small word la, nor. Some grammarians thought it added nothing to the meaning. He disagrees, and so does at-Tabari. For Ibn Kathir the repeated negation shows that there are two corrupt roads here, and it keeps them apart so that each can be avoided. Al-Qurtubi relays a similar reason: la was placed there so that nobody would imagine the astray were being joined to the favoured.",
+            "bn": "ইবন কাসীর দ্বিতীয় উপায়টিই নেন: ওদের পথ নয়। তারপর তিনি আসেন ছোট্ট শব্দ 'লা'-তে, যার মানে 'ও নয়'। কোনো কোনো ব্যাকরণবিদ মনে করতেন, এ শব্দ অর্থে কিছু যোগ করে না। তিনি তা মানেন না, তাবারীও মানেন না। ইবন কাসীরের মতে, না-বাচক কথাটা আবার বলায় বোঝা যায়, এখানে দুটি ভুল রাস্তা আছে। রাস্তা দুটিকে আলাদাও রাখা হলো, যেন প্রতিটি থেকেই বাঁচা যায়। কুরতুবী কাছাকাছি একটি কারণ আনেন: কেউ যেন পথহারাদের অনুগ্রহ পাওয়া মানুষদের সঙ্গে জুড়ে না ফেলে, তাই 'লা' এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Anger, Left Unsaid",
+          "bn": "কার গজব, বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir admires how the verse assigns its verbs. The favour is given openly to Allah: You have favoured. With the anger, the doer is left out, although in reality it is His, as 58:14 says outright. The straying is ascribed to those in whom it is found, although guiding and leaving astray are in His decree, as in 18:17. The reflection on 26:80 sets this beside the manners of Ibrahim (AS) in speaking of his Lord.",
+            "bn": "আয়াতটি কোন কাজ কার বলে জানাচ্ছে, ইবন কাসীর তার সৌন্দর্য দেখান। অনুগ্রহের বেলায় আল্লাহর কথা খোলাখুলি: তুমি অনুগ্রহ করেছ। গজবের বেলায় কর্তা উহ্য, যদিও আসলে তা তাঁরই, ৫৮:১৪ আয়াতে যেমন সরাসরি বলা আছে। আর পথ হারানোকে বলা হয়েছে তাদেরই কাজ, যারা পথ হারিয়েছে। যদিও পথ দেখানো ও পথহারা করা তাঁর তাকদীরের অধীন, যেমন ১৮:১৭ আয়াতে। ২৬:৮০ আয়াতের ভাবনায় এর পাশে আছে রবের কথা বলতে গিয়ে ইবরাহীম (আঃ)-এর আদব।"
+          },
+          {
+            "en": "What does anger mean when it is said of Allah? At-Tabari records three answers without closing the matter here. Some said it is His sending punishment on a person, in this life or the next. Some said it is His blame of them and their deeds. Others said its meaning is understood and is affirmed as His attribute, yet it is unlike human anger, which unsettles and hurts the person who feels it. Al-Qurtubi explains it as the will to punish, or as the punishment itself. The difference is left standing.",
+            "bn": "আল্লাহর বেলায় গজব কথাটার মানে কী? তাবারী তিনটি উত্তর আনেন, এখানে কোনোটিকে চূড়ান্ত করেন না। কেউ বলেছেন, এর মানে দুনিয়ায় বা আখিরাতে কারও উপর তাঁর শাস্তি নামানো। কেউ বলেছেন, এর মানে তাদের ও তাদের কাজের নিন্দা করা। অন্যরা বলেছেন, এর অর্থ বোঝা যায়, আর তা তাঁর সিফাত হিসেবে সাব্যস্ত। তবে তা মানুষের রাগের মতো নয়, যে রাগ মানুষকে অস্থির করে, কষ্ট দেয়। কুরতুবী বলেন, এর মানে শাস্তির ইচ্ছা, অথবা শাস্তিটাই। এ মতভেদ এখানে মতভেদ হিসেবেই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Ways to Lose It",
+          "bn": "পথ হারানোর দুই ধরন"
+        },
+        "p": [
+          {
+            "en": "Dalal, al-Qurtubi says, is to leave the right course and the way of truth. He gives a homely example: Arabs say milk has dalla in water when it disappears into it. Al-Baghawi has the picture the other way round, water vanishing into milk. At-Tabari says the Arabs call anyone who turns off the right road and takes another way dall, because he has lost the direction of the road.",
+            "bn": "কুরতুবী বলেন, দালাল মানে সোজা রাস্তা ও হকের পথ ছেড়ে সরে যাওয়া। উদাহরণটা তিনি দেন ঘর থেকে: দুধ পানিতে মিশে হারিয়ে গেলে আরবরা বলে, দুধ পানিতে 'দাল্লা' হয়েছে। বাগাভীর ছবিটা উল্টো, সেখানে পানি হারায় দুধের ভেতরে। তাবারী বলেন, যে সঠিক রাস্তা ছেড়ে অন্য পথ ধরে, আরবরা তাকেই দাল্ল বলে, কারণ সে রাস্তার দিক হারিয়ে ফেলেছে।"
+          },
+          {
+            "en": "The other loss is different. Ibn Kathir describes those under anger as people whose will was corrupted: they knew the truth and turned away from it. The astray are people who lost knowledge, so they wander and do not arrive at the truth. As-Sa'di puts it just as briefly: the first knew the truth and left it, the second left it out of ignorance. The first has knowledge without action, the second action without knowledge. The way of the people of faith, Ibn Kathir says, holds both: knowing the truth and acting on it.",
+            "bn": "অন্য হারানোটা আলাদা। ইবন কাসীরের বর্ণনায়, যাদের উপর গজব, তাদের ইচ্ছাটাই নষ্ট হয়ে গিয়েছিল। তারা হক চিনেছে, তারপর মুখ ফিরিয়েছে। আর পথহারারা ইলম হারিয়েছে, তাই ঘুরে মরে, হক পর্যন্ত পৌঁছায় না। সা'দীও এমনই অল্প কথায় বলেন: প্রথম দল হক জেনে ছেড়েছে, দ্বিতীয় দল ছেড়েছে না জেনে। প্রথম দলের ইলম আছে, আমল নেই। দ্বিতীয় দলের আমল আছে, ইলম নেই। ইবন কাসীর বলেন, ঈমানদারদের পথে দুটোই থাকে: হককে জানা, আর সে অনুযায়ী আমল করা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an frames the pair as falling short and going too far. Some know Allah's commands well and still, for the sake of their desires, do less than they were told. Others, from ignorance or lack of thought, go beyond the limits He set. The prayer asks for a middle path that leans to neither side. Put this beside Ibn Kathir's account and a warning appears: running hard from one danger can carry a person into the other.",
+            "bn": "মাআরিফুল কুরআন এ জোড়াকে দেখে কমতি আর বাড়াবাড়ি হিসেবে। কেউ আল্লাহর হুকুম ভালো করেই জানে, তবু নফসের টানে যা বলা হয়েছে তার চেয়ে কম করে। কেউ না জেনে বা না ভেবে তাঁর বেঁধে দেওয়া সীমা পেরিয়ে যায়। দোয়ায় চাওয়া হচ্ছে এ দুয়ের মাঝের পথ, যা কোনো দিকেই হেলে না। ইবন কাসীরের কথার পাশে রাখলে একটা সতর্কতা চোখে পড়ে। এক বিপদ থেকে প্রাণপণ পালাতে গিয়ে মানুষ অন্যটায় গিয়ে পড়তে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report, Not a Weapon",
+          "bn": "এ বর্ণনা, হাতিয়ার নয়"
+        },
+        "p": [
+          {
+            "en": "The closing words turn on two faults: knowledge without action in the first group, action without knowledge in the second. Who were they? Al-Qurtubi reports a majority view that names two communities, resting on the report of Adi ibn Hatim (RA), covered in the reflection on 1:6, and on verses such as 5:77. Beside it he records other views: the idolaters and the hypocrites, or those who follow innovations and those who stray from the ways of guidance. He calls the last of these good, but ranks the explanation reported from the Prophet ﷺ above it. As-Sa'di and al-Muyassar add to each group those who are like them.",
+            "bn": "আয়াতের শেষ কথাগুলো দুটি দোষ নিয়ে: প্রথম দলের ইলম আছে, আমল নেই; দ্বিতীয় দলের আমল আছে, ইলম নেই। তারা কারা ছিল? কুরতুবী অধিকাংশ তাফসীরকারের মত আনেন, যেখানে দুটি সম্প্রদায়ের নাম বলা হয়েছে। এর ভিত্তি আদী ইবন হাতিম (রাঃ)-এর বর্ণনা, যার কথা আছে ১:৬ আয়াতের ভাবনায়, আর ৫:৭৭-এর মতো আয়াত। এর পাশে তিনি অন্য মতও আনেন: মুশরিক ও মুনাফিক, কিংবা যারা বিদআতের পেছনে চলে আর যারা হিদায়াতের পথ থেকে সরে যায়। শেষ মতটিকে তিনি ভালো বলেন, তবে নবী ﷺ থেকে বর্ণিত ব্যাখ্যাকে রাখেন তার উপরে। সা'দী ও মুয়াসসার প্রতিটি দলের সঙ্গে যোগ করেন তাদের মতো লোকদেরও।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes, and it licenses nothing against any living person or community. No neighbour, colleague or stranger may be insulted, suspected or judged by it. Its form is a prayer, spoken to Allah by people asking about their own road. Ibn Kathir, as-Sa'di and al-Muyassar each describe the two groups by their fault, and a fault can be anyone's. The words 'those like them' leave no reciter free to assume it belongs only to somebody else.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করার তা-ই করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এর দোহাই দিয়ে প্রতিবেশী, সহকর্মী বা অচেনা কাউকে অপমান করা, সন্দেহ করা বা বিচার করা চলে না। এ তো দোয়া, নিজেদের পথের জন্য আল্লাহর কাছে মানুষের চাওয়া। ইবন কাসীর, সা'দী ও মুয়াসসার, তিনজনই দুই দলকে চেনান তাদের দোষ দিয়ে। আর দোষ যে কারও হতে পারে। 'তাদের মতো লোক' কথাটির পর কোনো তিলাওয়াতকারী ধরে নিতে পারে না যে দোষটা শুধু অন্যের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Closing Your Own Two Gaps",
+          "bn": "নিজের দুই ফাঁক ভরা"
+        },
+        "p": [
+          {
+            "en": "Al-Muyassar says this supplication holds healing for a Muslim's heart from the sickness of denial, ignorance and straying. So take it as medicine and look for the symptoms at home. The Qur'an puts the first question to believers directly in 61:2: why do you say what you do not do? And 17:36 guards against the second: do not pursue that of which you have no knowledge. Placing those two verses here is our reading, not something these commentators say, but each touches one of the two gaps.",
+            "bn": "মুয়াসসার বলে, এ দোয়ায় মুসলিমের অন্তরের জন্য শিফা আছে: অস্বীকার, অজ্ঞতা ও পথ হারানোর রোগ থেকে। তাই একে ওষুধ হিসেবে নিন, আর লক্ষণ খুঁজুন নিজের ঘরেই। প্রথম ফাঁকের প্রশ্নটা কুরআন ৬১:২ আয়াতে সরাসরি মুমিনদের করে: তোমরা যা করো না, তা বলো কেন? আর ১৭:৩৬ দ্বিতীয়টি থেকে সাবধান করে: যে বিষয়ে তোমার জ্ঞান নেই, তার পেছনে পড়ো না। আয়াত দুটিকে এখানে পাশাপাশি রাখা আমাদের পাঠ, এই তাফসীরকারদের কথা নয়। তবে প্রতিটি আয়াত দুই ফাঁকের একটিকে ছুঁয়ে যায়।"
+          },
+          {
+            "en": "Begin small. Choose something you have known for years and left undone: a prayer you delay, a debt, an apology. Do it this week. Then choose something you do often and never learned properly, perhaps the meaning of what you recite, and ask a person who knows. Al-Qurtubi notices that the verse asks in two directions: as they asked Him to guide them, they asked Him not to let them go astray, and he sets 3:8 beside it.",
+            "bn": "শুরুটা ছোট হোক। এমন একটা কাজ বেছে নিন, যা বহু বছর ধরে জানেন কিন্তু করা হয়নি: দেরিতে পড়া কোনো নামাজ, একটা ঋণ, একটা ক্ষমা চাওয়া। এ সপ্তাহেই করে ফেলুন। তারপর বেছে নিন এমন কিছু, যা প্রায়ই করেন অথচ ঠিকমতো শেখেননি। হতে পারে যা তিলাওয়াত করেন, তার অর্থ। যিনি জানেন, তাঁকে জিজ্ঞেস করুন। কুরতুবী খেয়াল করেন, এ আয়াতে চাওয়াটা দুই দিকের। বান্দারা যেমন হিদায়াত চেয়েছে, তেমনি চেয়েছে যেন পথহারা না হয়। এর পাশে তিনি রাখেন ৩:৮ আয়াত।"
+          },
+          {
+            "en": "After the last word the reciter says amin, which al-Baghawi explains as: O Allah, hear and answer. The next time you arrive there, let the first half of the verse bring a person to mind, someone whose knowledge and deeds agree. Let the second half bring your own two gaps to mind, and nobody else's. Then ask. In every rak'ah you are given these words again, and with them another chance to mean them.",
+            "bn": "শেষ শব্দের পর পাঠক বলে আমীন। বাগাভীর ব্যাখ্যায় এর মানে: হে আল্লাহ, শোনো, কবুল করো। পরের বার ওখানে পৌঁছে আয়াতের প্রথম অংশে এমন একজনের কথা মনে আনুন, যাঁর জানা আর করা মিলে যায়। দ্বিতীয় অংশে মনে আনুন নিজের দুটি ফাঁকের কথা, অন্য কারও নয়। তারপর চান। প্রতি রাকাতে এ কথাগুলো আবার হাতে আসে। সঙ্গে আসে মন থেকে বলার আরেকটা সুযোগ।"
+          }
+        ]
+      }
+    ]
   }
 });
