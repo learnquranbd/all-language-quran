@@ -71723,6 +71723,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Night and day keep replacing each other, so begin again: remember Allah in the hour you have now, thank Him for it, and do not let one missed night become giving up.",
     "lessonBn": "রাত আর দিন একে অন্যের জায়গা নিতেই থাকে, তাই আবার শুরু করুন। হাতে থাকা এই সময়ে আল্লাহকে স্মরণ করুন, এর জন্য শোকর করুন, আর এক রাত ছুটে গেছে বলে হাল ছাড়বেন না।"
+  },
+  "28:10": {
+    "reflectionEn": "A mother has put her baby on the river, and there is room in her for nothing else. The verse says her heart became empty, and that she came very close to giving him away. It does not scold her. It tells us that Allah tied her heart firm, so that she could hold on to what He had promised. The breaking and the holding are in one sentence, and the holding was His work. Some of us know a heart like that: one name in it, and no space left. I cannot say why such partings come, or how each one ends. I can ask Him to hold my heart when I cannot, and I can sit gently beside someone whose heart has room for only one name.",
+    "reflectionBn": "এক মা নিজের শিশুকে নদীতে ভাসিয়ে দিয়েছেন। এখন তাঁর ভেতরে আর কিছুর জায়গা নেই। আয়াত বলছে, তাঁর অন্তর খালি হয়ে গিয়েছিল, আর একটু হলেই তিনি শিশুটির কথা প্রকাশ করে ফেলতেন। এ জন্য তাঁকে কোনো দোষ দেওয়া হয়নি। বরং জানানো হয়েছে, আল্লাহ তাঁর অন্তর শক্ত করে বেঁধে দিয়েছিলেন, যাতে তিনি আল্লাহর দেওয়া কথা আঁকড়ে থাকতে পারেন। খেয়াল করি, ভেঙে পড়া আর সামলে ওঠা একই বাক্যে আছে, আর সামলে দেওয়ার কাজটা ছিল আল্লাহর। এমন অন্তর আমাদের কারও কারও চেনা: ভেতরে একটাই নাম, আর কোনো জায়গা নেই। এমন বিচ্ছেদ কেন আসে, কোনটার শেষ কেমন হয়, তা আমি বলতে পারি না। তবে নিজে যখন পারি না, তখন তাঁর কাছে চাইতে পারি, তিনি যেন আমার অন্তর ধরে রাখেন। আর যার অন্তরে একটা নাম ছাড়া কিছুর জায়গা নেই, তার পাশে নরম হয়ে বসতে পারি।",
+    "pointsEn": [
+      "What fills my heart so completely today that there is little room for anything else, and have I told Allah about it?",
+      "When have I been held together at a moment I was sure I would break, and did I thank the One who held me?",
+      "Is there a parent near me who is missing a child, and how can I be with them without explaining or correcting their grief?",
+      "Which of Allah's promises do I most need to keep hold of when fear is loud?",
+      "What has someone trusted me to keep safe by keeping quiet, and who can I safely speak to about my own pain?"
+    ],
+    "pointsBn": [
+      "আজ কোন জিনিসে আমার অন্তর এতটাই ভরে আছে যে আর কিছুর তেমন জায়গা নেই? আল্লাহকে কি তা বলেছি?",
+      "ভেঙে পড়বই ভেবেছিলাম, অথচ কেউ আমাকে সামলে রেখেছিলেন, এমন সময় কবে এসেছিল? যিনি সামলালেন, তাঁর শুকরিয়া কি আদায় করেছি?",
+      "আমার কাছের কোনো মা বা বাবা কি সন্তানের অভাবে কষ্ট পাচ্ছেন? তাঁর শোকের ব্যাখ্যা না দিয়ে, ভুল না ধরে কীভাবে তাঁর পাশে থাকতে পারি?",
+      "ভয় যখন খুব বেড়ে যায়, আল্লাহর কোন ওয়াদাটা তখন আঁকড়ে ধরা আমার সবচেয়ে বেশি দরকার?",
+      "কারও নিরাপত্তার জন্য কোন কথা গোপন রাখার ভার আমার উপর আছে? আর নিজের কষ্টের কথা আমি নিশ্চিন্তে কাকে বলতে পারি?"
+    ],
+    "lessonEn": "A heart emptied by fear for someone loved is not a heart Allah has left. Ask Him to hold it firm, and be gentle with anyone who is grieving.",
+    "lessonBn": "প্রিয়জনের চিন্তায় অন্তর খালি হয়ে গেলেই আল্লাহ তাকে ছেড়ে দিয়েছেন, এমন নয়। তাঁর কাছে চান, তিনি যেন অন্তর শক্ত করে ধরে রাখেন। আর যে শোকে আছে, তার সঙ্গে কোমল হোন।"
   }
 };
 

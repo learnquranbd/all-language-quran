@@ -887,6 +887,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between the River and Pharaoh's House",
+          "bn": "নদী আর ফেরাউনের ঘরের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Wa-asbaha fu'adu ummi Musa farighan: and the heart of the mother of Musa (AS) became empty. In 28:7 Allah had told her to cast him into the river when she feared for him, and not to fear or grieve, for He would return him to her. In 28:9 the child is already inside Pharaoh's house. This verse turns back to the mother and stays with her for seventeen Arabic words. 28:11 then opens with what she did next.",
+            "bn": "ওয়া আসবাহা ফুআদু উম্মি মূসা ফারিগা: আর মূসা (আঃ)-এর মায়ের অন্তর খালি হয়ে গেল। ২৮:৭ আয়াতে আল্লাহ তাঁকে বলেছিলেন, শিশুর জন্য ভয় হলে তাকে নদীতে ভাসিয়ে দিতে, আর ভয় বা দুঃখ না করতে, কারণ তিনি শিশুকে তাঁর কাছে ফিরিয়ে দেবেন। ২৮:৯ আয়াতে শিশুটি ফেরাউনের ঘরে পৌঁছে গেছে। এ আয়াত আবার মায়ের দিকে ফিরে আসে, আর সতেরোটি আরবি শব্দ জুড়ে তাঁর কাছেই থাকে। এরপর তিনি কী করলেন, ২৮:১১ শুরু হয় তা দিয়ে।"
+          },
+          {
+            "en": "The first verb, asbaha, can mean to be something in the morning or simply to become. Al-Qurtubi gives both. By the first explanation she had cast him into the water by night, so her heart was empty when the day came. In the other she cast him by day, and asbaha means became, as in a line of poetry he quotes. Ibn Kathir places the emptiness at the moment her child was carried off by the water.",
+            "bn": "প্রথম ক্রিয়া আসবাহার মানে হতে পারে সকালে কোনো অবস্থায় পৌঁছানো, আবার শুধু হয়ে যাওয়াও হতে পারে। কুরতুবী দুটোই দেন। এক ব্যাখ্যায় মা তাঁকে রাতে পানিতে ভাসিয়েছিলেন, তাই দিনের বেলা তাঁর অন্তর ছিল খালি। অন্য ব্যাখ্যায় ভাসিয়েছিলেন দিনে, আর আসবাহা মানে হয়ে গেল, যেমনটা তাঁর উদ্ধৃত কবিতার এক চরণে আছে। ইবন কাসীর এই শূন্যতাকে রাখেন সেই সময়ে, যখন পানি তাঁর সন্তানকে নিয়ে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Room for One Name Only",
+          "bn": "একটি নামেরই জায়গা"
+        },
+        "p": [
+          {
+            "en": "Farigh means empty, and at-Tabari opens by saying that the interpreters differed over what her heart was empty of. The first view: of everything except the thought of Musa. He carries it from Ibn 'Abbas through several chains, one of them worded, she remembers nothing but Musa, and another, everything except concern for Musa. He gives it also from Mujahid, Qatada and ad-Dahhak, and from Matar, who likewise says concern. In this view the heart was not bare at all. One child had taken up the whole of it.",
+            "bn": "ফারিগ মানে খালি। তাবারী শুরুতেই বলেন, তাঁর অন্তর কী থেকে খালি হয়েছিল, তা নিয়ে ব্যাখ্যাকারদের মধ্যে মতভেদ আছে। প্রথম মত: মূসার স্মরণ ছাড়া আর সবকিছু থেকে। ইবন আব্বাস থেকে তিনি কয়েকটি সনদে এ মত আনেন। একটির ভাষা, মূসা ছাড়া আর কিছুই তাঁর মনে আসে না। আরেকটির ভাষা, মূসার চিন্তা ছাড়া সবকিছু থেকে। মুজাহিদ, কাতাদা ও দাহহাক থেকেও তিনি এ মত আনেন, আর মাতার থেকেও, যিনি চিন্তা শব্দটিই বলেছেন। এ মতে অন্তরটা আসলে ফাঁকা ছিল না। একটি শিশুই তার সবটুকু জুড়ে ছিল।"
+          },
+          {
+            "en": "Other books lengthen the list. Al-Qurtubi names Ibn Mas'ud, Ibn 'Abbas, al-Hasan, Mujahid, 'Ikrima, Qatada, ad-Dahhak, Abu 'Imran al-Jawni and Abu 'Ubayda. Ibn Kathir's list has no Ibn Mas'ud and no Abu 'Imran, but adds Sa'id ibn Jubayr, and closes with, and others. Al-Baghawi calls it the view of most commentators, and al-Muyassar explains the verse by it alone: empty of everything in this world except concern for Musa and the thought of him.",
+            "bn": "অন্য কিতাবে তালিকাটা আরও লম্বা। কুরতুবী নাম নেন ইবন মাসউদ, ইবন আব্বাস, হাসান, মুজাহিদ, ইকরিমা, কাতাদা, দাহহাক, আবু ইমরান আল-জাওনী ও আবু উবাইদার। ইবন কাসীরের তালিকায় ইবন মাসউদ ও আবু ইমরান নেই, তবে সাঈদ ইবন জুবাইর আছেন, আর শেষে আছে, এবং আরও অনেকে। বাগাভী বলেন, এ মত অধিকাংশ মুফাসসিরের। মুয়াসসার শুধু এ মতেই আয়াতটি বোঝায়: মূসার চিন্তা আর তাঁর স্মরণ ছাড়া দুনিয়ার সবকিছু থেকে খালি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Trial Hid the Promise",
+          "bn": "পরীক্ষার ভারে আড়াল হওয়া ওয়াদা"
+        },
+        "p": [
+          {
+            "en": "The second view says her heart was empty of the revelation itself, the command and the promise given to her in 28:7. At-Tabari reports it from Ibn Zayd, al-Hasan and Ibn Ishaq, and al-Qurtubi names the same three. Al-Hasan's wording is that she forgot the promise that her son would be given back, and al-Baghawi too reports from him that farigh means forgetting. His name therefore stands under both views in al-Qurtubi, who marks it by writing that al-Hasan also said this.",
+            "bn": "দ্বিতীয় মত বলে, তাঁর অন্তর খালি হয়েছিল ওহী থেকেই, অর্থাৎ ২৮:৭ আয়াতে তাঁকে দেওয়া নির্দেশ আর ওয়াদা থেকে। তাবারী এ মত আনেন ইবন যায়দ, হাসান ও ইবন ইসহাক থেকে, কুরতুবীও এই তিনজনেরই নাম নেন। হাসানের ভাষায়, ছেলেকে ফিরিয়ে দেওয়ার ওয়াদাটা তিনি ভুলে গিয়েছিলেন। বাগাভীও হাসান থেকে আনেন যে ফারিগ মানে ভুলে যাওয়া। কুরতুবীর কিতাবে তাই হাসানের নাম দুই মতের নিচেই আছে। তিনি নিজেই লেখেন, হাসান এ কথাও বলেছেন।"
+          },
+          {
+            "en": "Ibn Ishaq speaks here of the greatness of her trial, not of a fault in her. She kept listening for any mention of her son, he says, until news came that Pharaoh had found a boy in a chest in the Nile that morning. She knew the description. He was in the hands of the enemy she had fled with him, and the greatness of the trial made her forget. Ibn Zayd adds that Satan came to tell her she had killed the child herself. The verse does not mention this; in the report, that accusing voice is Satan's.",
+            "bn": "ইবন ইসহাক এখানে মায়ের পরীক্ষার বিশালতার কথা বলেন, তাঁর কোনো দোষের কথা নয়। তিনি বলেন, মা কান পেতে থাকতেন, ছেলের কোনো খবর আসে কি না। শেষে খবর এল, সেদিন সকালে ফেরাউন নীলনদে সিন্দুকের ভেতর এক শিশু পেয়েছে। বর্ণনা শুনেই তিনি চিনলেন। যে শত্রুর কাছ থেকে ছেলেকে নিয়ে পালাতে চেয়েছিলেন, ছেলে পড়েছে তারই হাতে। পরীক্ষার বিশালতাই তাঁকে ভুলিয়ে দিয়েছিল। ইবন যায়দ যোগ করেন, শয়তান এসে তাঁকে বলেছিল, শিশুকে তিনি নিজেই মেরে ফেলেছেন। আয়াতে এ কথা নেই। আর বর্ণনাতেও দোষ দেওয়ার সেই কণ্ঠ শয়তানের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Was She Empty of Grief?",
+          "bn": "তবে কি দুঃখই ছিল না?"
+        },
+        "p": [
+          {
+            "en": "A third view turns the word round: her heart was empty of grief. Al-Qurtubi gives it from Abu 'Ubayda and al-Akhfash, because she knew he had not drowned; al-Baghawi gives it from Abu 'Ubayda, because she knew Allah's promise was true. At-Tabari ascribes it only to someone versed in the speech of the Arabs, and rejects it as against what all the interpreters said. Al-Qutaybi, in al-Baghawi, asks how it could be so when the verse goes on to say that she nearly disclosed him. Al-Qurtubi records the same objection.",
+            "bn": "তৃতীয় মত শব্দটাকে উল্টো দিক থেকে দেখে: তাঁর অন্তর দুঃখ থেকে খালি ছিল। কুরতুবী এ মত দেন আবু উবাইদা ও আখফাশ থেকে, কারণ মা জানতেন শিশু ডুবে যায়নি। বাগাভী দেন আবু উবাইদা থেকে, কারণ মা জানতেন আল্লাহর ওয়াদা সত্য। তাবারী কারও নাম নেন না, শুধু বলেন আরবি ভাষা জানা একজনের কথা। সব ব্যাখ্যাকারের কথার বিপরীত বলে তিনি তা নাকচ করেন। বাগাভীর কিতাবে কুতাইবী প্রশ্ন তোলেন, তা কী করে হয়, যেখানে আয়াতেই এরপর আছে, তিনি প্রায় প্রকাশ করে ফেলেছিলেন? একই আপত্তি কুরতুবীও আনেন।"
+          },
+          {
+            "en": "Al-Qurtubi gathers further words for her state. Al-'Ala' ibn Ziyad says her heart was startled away, al-Kisa'i that it was forgetful and dazed, and a wording Sa'id ibn Jubayr transmits has distraught. From Malik, through Ibn al-Qasim, comes the loss of reason, which al-Qurtubi explains: when she heard that he had fallen into Pharaoh's hands, her mind took flight from the excess of her anguish and shock. He compares 14:43, and the reflection on that verse says why such a heart is not being condemned.",
+            "bn": "তাঁর অবস্থা বোঝাতে কুরতুবী আরও কিছু শব্দ জড়ো করেন। আলা ইবন যিয়াদ বলেন, অন্তর যেন চমকে ছুটে গিয়েছিল। কিসাঈ বলেন, আত্মভোলা ও দিশেহারা। সাঈদ ইবন জুবাইরের বর্ণিত এক কথায় আছে ব্যাকুল। ইবনুল কাসিমের সূত্রে মালিক থেকে আসে বোধবুদ্ধি হারানোর কথা। কুরতুবী এর ব্যাখ্যা দেন: শিশু ফেরাউনের হাতে পড়েছে শুনে তীব্র অস্থিরতা ও আঘাতে তাঁর বোধ উড়ে গিয়েছিল। তিনি ১৪:৪৩ আয়াতের সঙ্গে তুলনা করেন। এমন অন্তরকে কেন নিন্দা করা হচ্ছে না, তা ওই আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Weighs the Emptiness",
+          "bn": "তাবারীর বিচারে কোন মত এগিয়ে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari states his preference: empty of everything except concern for Musa. His first reason is the clause that follows. Suppose her heart had been empty of the revelation, and the thing she nearly disclosed were that same revelation. She could have come so close to telling it only by remembering it often, and no one is attached to a thing without having it in mind. His second reason is the wording: the verse names nothing in particular, so the emptiness is general, except for what is proven never to have left her heart.",
+            "bn": "তাবারী নিজের পছন্দ জানিয়ে দেন: মূসার চিন্তা ছাড়া আর সবকিছু থেকে খালি। তাঁর প্রথম যুক্তি পরের বাক্যাংশ। ধরা যাক, অন্তর খালি ছিল ওহী থেকে, আর যা প্রকাশ করতে যাচ্ছিলেন তা সেই ওহীই। বারবার মনে না পড়লে তো তিনি তা বলে ফেলার এত কাছে যেতেন না। আর যে জিনিসে মন পড়ে থাকে, তা মনে না রেখে কেউ পারে না। দ্বিতীয় যুক্তি আয়াতের শব্দ। কী থেকে খালি, আয়াত তা আলাদা করে বলে না, তাই কথাটা ব্যাপক। বাদ যাবে শুধু সেটুকু, যা তাঁর অন্তর ছেড়ে যায়নি বলে প্রমাণ আছে।"
+          },
+          {
+            "en": "An-Nahhas, in al-Qurtubi, also calls the first view the soundest and its holders the more knowing of Allah's Book; a heart empty of all but Musa, he adds, is empty of the revelation too. Al-Baghawi likewise finds the first sounder. As-Sa'di speaks of her more simply: she grieved intensely, and her heart was emptied by the anxiety that shook her, as human nature goes, although Allah had told her not to grieve or fear and had promised his return. Each view stands here with its holders, and this reflection takes no side.",
+            "bn": "কুরতুবীর কিতাবে নাহহাসও প্রথম মতকে সবচেয়ে বিশুদ্ধ বলেন, আর বলেন, এ মতের লোকেরাই আল্লাহর কিতাব বেশি জানতেন। তিনি যোগ করেন, মূসা ছাড়া সবকিছু থেকে যে অন্তর খালি, তা ওহী থেকেও খালি। বাগাভীর কাছেও প্রথম মতই বেশি শুদ্ধ। সা'দী সহজ করে বলেন: মা ভীষণ দুঃখ পেয়েছিলেন, আর অস্থিরতা তাঁকে নাড়িয়ে দিয়ে অন্তর খালি করে দিয়েছিল। মানুষের স্বভাবে এমনই হয়, যদিও আল্লাহ তাঁকে দুঃখ ও ভয় করতে মানা করেছিলেন আর শিশুকে ফেরানোর ওয়াদা দিয়েছিলেন। এখানে প্রতিটি মত তার প্রবক্তাদের নামেই রইল, এ আলোচনা কোনো পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words That Almost Came Out",
+          "bn": "মুখে এসে যাওয়া কথা"
+        },
+        "p": [
+          {
+            "en": "In kadat la-tubdi bihi: she very nearly disclosed it, or him. Most reports take the pronoun as Musa, and differ over the words and the moment. Ibn 'Abbas, through Sa'id ibn Jubayr, says she nearly cried, O my son! Al-Qurtubi's version sets this at the casting. He also has Ibn Mas'ud's wording: I am his mother. Qatada says she would have told that he was her son, from the strength of her feeling. As-Suddi puts it later, when the child had taken her breast: she nearly said, he is my son, and Allah guarded her.",
+            "bn": "ইন কাদাত লাতুবদী বিহী: তিনি তা, কিংবা তার কথা, প্রায় প্রকাশই করে ফেলেছিলেন। বেশির ভাগ বর্ণনায় সর্বনামটি মূসার দিকে ফেরে। মতভেদ শুধু কথাটা কী আর সময়টা কখন, তা নিয়ে। সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাস বলেন, তিনি প্রায় চিৎকার করে উঠেছিলেন, হায় আমার ছেলে! কুরতুবীর বর্ণনায় তা শিশুকে পানিতে ভাসানোর সময়। ইবন মাসউদের ভাষাও তিনি আনেন: আমি তার মা। কাতাদা বলেন, মমতার তীব্রতায় তিনি বলে ফেলতেন যে এ তাঁরই ছেলে। সুদ্দীর মতে ঘটনা আরও পরের, শিশু যখন তাঁর দুধ মুখে নিয়েছে। তিনি প্রায় বলেই ফেলেছিলেন, এ আমার ছেলে, আর আল্লাহ তাঁকে রক্ষা করলেন।"
+          },
+          {
+            "en": "Al-Baghawi adds two scenes. Muqatil says she saw the chest lifted by a wave and lowered by the next, feared he would drown, and almost screamed out of tenderness. Al-Kalbi says it was later, when Musa had grown and she heard people call him the son of Pharaoh; it hurt her, and she nearly said, no, he is my son. At-Tabari and al-Qurtubi have a similar account without a name. Ibn Kathir keeps to her state: from grief she nearly let it be known that a child of hers was gone.",
+            "bn": "বাগাভী আরও দুটি দৃশ্য যোগ করেন। মুকাতিল বলেন, মা দেখলেন এক ঢেউ সিন্দুকটা তুলছে, পরের ঢেউ নামিয়ে দিচ্ছে। শিশু ডুবে যাবে ভেবে মমতায় তিনি প্রায় চিৎকার করে উঠেছিলেন। কালবীর মতে তা আরও পরের কথা। মূসা তখন বড় হয়েছেন, আর মা শুনলেন লোকে তাঁকে ফেরাউনের ছেলে বলছে। কথাটা তাঁর বুকে লাগল, প্রায় বলে ফেলেছিলেন, না, ও আমার ছেলে। তাবারী ও কুরতুবী কারও নাম না নিয়ে এর কাছাকাছি বর্ণনা দেন। ইবন কাসীর থাকেন মায়ের অবস্থার কথায়: দুঃখে তিনি প্রায় জানিয়ে দিচ্ছিলেন যে তাঁর এক সন্তান হারিয়ে গেছে।"
+          },
+          {
+            "en": "Others, whom at-Tabari, al-Baghawi and al-Qurtubi leave unnamed, take the pronoun as the revelation: she nearly made known what Allah had inspired to her about his return. At-Tabari prefers the first sense, that she almost said, O my dear son, since the authorities agree on it and since it follows directly on the words about her heart. Al-Qurtubi calls it the more apparent. On either view the verse says kadat, she came near. Al-Muyassar finishes the thought: she was patient, and she did not disclose him.",
+            "bn": "আরেক দল সর্বনামটিকে ওহীর দিকে ফেরান, তাবারী, বাগাভী ও কুরতুবী কেউই তাঁদের নাম বলেন না। এ মতে, শিশুকে ফেরানোর যে কথা আল্লাহ তাঁর মনে দিয়েছিলেন, তিনি প্রায় সেটাই জানিয়ে দিচ্ছিলেন। তাবারী প্রথম অর্থটি পছন্দ করেন, অর্থাৎ তিনি প্রায় বলে ফেলেছিলেন, ওরে আমার বাছা! তাঁর যুক্তি, নির্ভরযোগ্য ব্যাখ্যাকারেরা এতে একমত, আর কথাটা এসেছে ঠিক তাঁর অন্তরের বর্ণনার পরেই। কুরতুবীর কাছেও এটাই বেশি স্পষ্ট। তবে যে মতই ধরা হোক, আয়াতের শব্দ কাদাত, অর্থাৎ কাছাকাছি গিয়েছিলেন। মুয়াসসার কথাটা শেষ করে এভাবে: তিনি সবর করলেন, প্রকাশ করলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tied From Above",
+          "bn": "উপর থেকে বাঁধা অন্তর"
+        },
+        "p": [
+          {
+            "en": "Law la an rabatna 'ala qalbiha: had We not bound her heart. At-Tabari explains: had We not guarded her from it by steadying her and enabling her to keep silent. Qatada names what it was bound with: faith. As-Suddi says protection, and al-Qurtubi gives patience as a further view without a name. In his own words the binding of the heart is the inspiring of patience. Al-Baghawi joins protection, patience and steadying together, and Ibn Kathir says Allah made her firm and gave her patience. In every version it is Allah who ties.",
+            "bn": "লাওলা আর রাবাতনা আলা কালবিহা: আমি যদি তাঁর অন্তর বেঁধে না দিতাম। তাবারী বোঝান: আমি যদি তাঁকে অবিচল রেখে আর চুপ থাকার তাওফীক দিয়ে এ থেকে রক্ষা না করতাম। কী দিয়ে বাঁধা, কাতাদা তা বলেন: ঈমান দিয়ে। সুদ্দী বলেন, সুরক্ষা দিয়ে। আরেকটি মত কুরতুবী নাম ছাড়াই আনেন: সবর দিয়ে। তাঁর নিজের ভাষায়, অন্তর বাঁধা মানে সবরের ইলহাম করা। বাগাভী সুরক্ষা, সবর ও দৃঢ়তা একসঙ্গে রাখেন। ইবন কাসীর বলেন, আল্লাহ তাঁকে অটল রেখেছিলেন আর সবর দিয়েছিলেন। সব বর্ণনাতেই যিনি বাঁধেন, তিনি আল্লাহ।"
+          },
+          {
+            "en": "The Qur'an uses the same verb in 18:14 for the youths of the cave, and in 8:11 for the believers at Badr; the reflections on 18:15 and 8:11 explain the image. Here the purpose is stated: li-takuna mina al-mu'minin, that she might be of the believers. At-Tabari reads this as believing in Allah's promise and being certain of it, and al-Qurtubi and al-Baghawi point to the promise in 28:7. As-Sa'di says it is by that patience and firmness that she would be of them, for when a servant is struck by a calamity and stays patient and firm, faith grows by it.",
+            "bn": "১৮:১৪ আয়াতে গুহার যুবকদের বেলায় আর ৮:১১ আয়াতে বদরের মুমিনদের বেলায় কুরআন একই ক্রিয়া ব্যবহার করে। ছবিটার ব্যাখ্যা আছে ১৮:১৫ ও ৮:১১ আয়াতের আলোচনায়। এখানে উদ্দেশ্যটা বলে দেওয়া হয়েছে: লিতাকূনা মিনাল মুমিনীন, যাতে তিনি মুমিনদের একজন হন। তাবারী এর অর্থ করেন, আল্লাহর ওয়াদায় বিশ্বাসী আর তাতে নিশ্চিত। কুরতুবী ও বাগাভী দেখান ২৮:৭ আয়াতের ওয়াদার দিকে। সা'দী বলেন, সেই সবর ও দৃঢ়তা দিয়েই তিনি তাঁদের একজন হবেন, কারণ বান্দার উপর বিপদ এলে সে যদি সবর করে আর অটল থাকে, তাতে তার ঈমান বাড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Prayer Shortened for a Mother",
+          "bn": "এক মায়ের জন্য নামাজ সংক্ষেপ"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse. A general narration, not about it, speaks of what a mother feels. In al-Bukhari's Sahih (709), Anas ibn Malik relates that the Prophet ﷺ said: \"I enter the prayer wanting to make it long, then I hear the crying of a child, so I shorten my prayer, because of what I know of the intensity of his mother's feeling at his crying\" (our translation).",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করে না। তবে মায়ের মনের কথা আছে এক সাধারণ বর্ণনায়, যা এ আয়াত প্রসঙ্গে নয়। বুখারীর সহীহ গ্রন্থে (৭০৯) আনাস ইবন মালিক বর্ণনা করেন, নবী ﷺ বলেছেন: \"আমি নামাজে প্রবেশ করি তা লম্বা করার ইচ্ছা নিয়ে। তারপর শিশুর কান্না শুনি, তাই আমার নামাজ সংক্ষেপ করি, কারণ তার কান্নায় তার মায়ের মনের আবেগ কত তীব্র হয়, তা আমি জানি\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "The Arabic for her feeling there is wajd, the word Qatada and Ibn Kathir use for the mother of Musa. In the narration the Prophet ﷺ does not ask the mother to feel less; he shortens his own prayer. His own eyes shed tears when his son Ibrahim was dying, and the reflection on 12:84 gives that account. Those who love him can make the same room for a parent beside them.",
+            "bn": "সেখানে মায়ের মনের অবস্থা বোঝাতে আরবি শব্দটি ওয়াজদ। মূসা (আঃ)-এর মায়ের বেলায় কাতাদা ও ইবন কাসীর এ শব্দই ব্যবহার করেছেন। বর্ণনায় নবী ﷺ মাকে আবেগ কমাতে বলেন না, নিজের নামাজই সংক্ষেপ করেন। ছেলে ইবরাহীমের মৃত্যুর সময় তাঁর নিজের চোখেও পানি এসেছিল, ১২:৮৪ আয়াতের আলোচনায় সে ঘটনা আছে। যাঁরা তাঁকে ভালোবাসেন, তাঁরাও পাশের কোনো মা বা বাবার জন্য সেই জায়গাটুকু রাখতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Your Child Is Not Near",
+          "bn": "সন্তান যদি আপনার পাশে না থাকে"
+        },
+        "p": [
+          {
+            "en": "You may be reading this apart from a child, or after losing one. The promise in 28:7 was made to one mother about one son, and 28:13 tells how it was kept. This page cannot turn it into a promise about yours, and it does not know why you were parted. What the verse does show is a mother whose heart became empty and who very nearly spoke, told without a word of reproach. If you feel like that, nothing in this verse blames you, and your grief is not a fault you have to explain.",
+            "bn": "হয়তো সন্তানের কাছ থেকে দূরে বসে আপনি এ লেখা পড়ছেন, হয়তো সন্তান হারানোর পর। ২৮:৭ আয়াতের ওয়াদা ছিল এক মায়ের কাছে, এক ছেলেকে নিয়ে। তা কীভাবে পূরণ হয়েছিল, ২৮:১৩ আয়াত তা জানায়। এ লেখা সেটাকে আপনার সন্তানের বেলায় ওয়াদা বানাতে পারে না। কেন এই বিচ্ছেদ, তা-ও এ লেখা জানে না। আয়াত শুধু এক মাকে দেখায়, যাঁর অন্তর খালি হয়ে গিয়েছিল, যিনি প্রায় বলেই ফেলেছিলেন, অথচ তাঁকে তিরস্কারের একটা শব্দও সেখানে নেই। আপনারও যদি এমন লাগে, এ আয়াতের কোনো কথা আপনাকে দোষ দেয় না, আপনার শোকও এমন দোষ নয় যার কৈফিয়ত দিতে হবে।"
+          },
+          {
+            "en": "Her silence helped keep a child safe under a ruler who killed infants. It is no rule that the grieving must hide their pain, so tell someone you trust. Pharaoh belongs to that history, and nothing here licenses harm or blame against any living person or community. In 28:11 her next words were to her daughter, and the reflections on 28:11, 20:38 and 20:40 follow the story on. For yourself you can ask, in your own words and not as a narration: O Allah, my heart is emptied; bind it, and keep me among those who trust You.",
+            "bn": "তাঁর নীরবতা এক শিশুকে নিরাপদ রাখতে সাহায্য করেছিল, এমন এক শাসকের আমলে যে শিশুদের হত্যা করত। এ থেকে এমন নিয়ম হয় না যে শোকে থাকা মানুষকে কষ্ট লুকিয়ে রাখতে হবে। বিশ্বাস করেন এমন কাউকে বলুন। ফেরাউন সেই ইতিহাসের মানুষ। আজকের কোনো মানুষ বা জনগোষ্ঠীর ক্ষতি করার বা তাদের দোষ দেওয়ার অনুমতি এখানে নেই। ২৮:১১ আয়াতে মায়ের পরের কথাটা ছিল মেয়ের সঙ্গে। কাহিনির পরের অংশ আছে ২৮:১১, ২০:৩৮ ও ২০:৪০ আয়াতের আলোচনায়। নিজের জন্য নিজের ভাষায় চাইতে পারেন, হাদীসের দোয়া হিসেবে নয়: হে আল্লাহ, আমার অন্তর খালি হয়ে গেছে। আপনি তা বেঁধে দিন, আর আমাকে রাখুন তাদের মধ্যে, যারা আপনার উপর ভরসা করে।"
+          }
+        ]
+      }
+    ]
+  },
   "28:11": {
     "sections": [
       {
