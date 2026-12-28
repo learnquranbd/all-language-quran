@@ -2443,6 +2443,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between Refusal and Flight",
+          "bn": "ফিরিয়ে দেওয়া আর দৌড়ের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "In 12:23 Yusuf (AS) has already answered: I seek refuge with Allah. In 12:25 he is already running for the door. Between the two stands one verse of nineteen words. Wa-laqad hammat bihi: she certainly set her mind on him. Wa-hamma biha lawla an ra'a burhana rabbihi: and he would have inclined to her, had he not seen the proof of his Lord. Then the reason is given: thus it was, to turn evil and indecency away from him; he was of Our chosen servants.",
+            "bn": "১২:২৩ আয়াতে ইউসুফ (আঃ) জবাব দিয়ে ফেলেছেন: আমি আল্লাহর আশ্রয় চাই। ১২:২৫ আয়াতে তিনি দরজার দিকে দৌড়াচ্ছেন। এ দুইয়ের মাঝখানে উনিশ শব্দের একটি আয়াত। ওয়া লাকাদ হাম্মাত বিহী: সে তো তাঁর ব্যাপারে মন স্থির করেই ফেলেছিল। ওয়া হাম্মা বিহা লাওলা আর রাআ বুরহানা রাব্বিহ: আর তিনিও তার দিকে ঝুঁকতেন, যদি না তাঁর রবের প্রমাণ দেখতেন। তারপর আসে কারণ: এভাবেই হলো, যাতে তাঁর কাছ থেকে মন্দ ও অশ্লীলতা সরিয়ে দিই। তিনি ছিলেন আমার বাছাই করা বান্দাদের একজন।"
+          },
+          {
+            "en": "A reader who honours the prophets wants to know exactly what these words say of him. The verse supplies its own frame: his refusal stands before it, his flight stands after it, and in its last clauses Allah Himself praises him. Commentators explain the middle clause in two ways that keep him clear, and they differ over which of the two the Arabic supports. Both are set out below with their holders' names, and this article does not choose between them.",
+            "bn": "নবীদের যিনি সম্মান করেন, তিনি জানতে চান, এ শব্দগুলো তাঁর সম্পর্কে ঠিক কী বলে। আয়াত নিজেই তার সীমানা এঁকে দেয়: আগে আছে তাঁর প্রত্যাখ্যান, পরে আছে তাঁর দৌড়ে সরে যাওয়া, আর শেষ কথাগুলোতে আল্লাহ নিজেই তাঁর প্রশংসা করেন। মাঝের অংশটি তাফসীরকারেরা এমন দুইভাবে ব্যাখ্যা করেন, যার দুটোতেই তিনি নির্দোষ থাকেন। আরবি বাক্য কোনটিকে সমর্থন করে, তা নিয়ে তাঁদের মতভেদ আছে। দুটো মতই নিচে এল, কারা তা বলেছেন সেই নামসহ। এ লেখা দুটির কোনোটিকে বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Much Hamma Can Hold",
+          "bn": "হাম্মা শব্দে কতটুকু ধরে"
+        },
+        "p": [
+          {
+            "en": "Everything turns on one verb, hamma. Ma'arif al-Qur'an says Arabic uses the word in two senses: a person intends something and is determined on it, or a thought simply appears in the heart, beyond his control. For the first he is answerable; for the second he is not. Al-Qurtubi quotes two lines of poetry in which a speaker says hamamtu, and remarks that all of this is the talk of the soul, without resolve.",
+            "bn": "সব কথা এসে দাঁড়ায় একটি ক্রিয়ার উপর, হাম্মা। মাআরিফুল কুরআন জানায়, আরবিতে শব্দটি দুই অর্থে চলে। এক, মানুষ কিছু করার ইচ্ছা করে এবং তাতে স্থির হয়। দুই, মনে একটা ভাবনা এসে পড়ে, যার উপর তার হাত নেই। প্রথমটির জন্য তাকে জবাব দিতে হয়, দ্বিতীয়টির জন্য নয়। কুরতুবী কবিতার দুটি উদ্ধৃতি আনেন, যেখানে বক্তা নিজের বেলায় বলছে হামামতু। তাঁর মন্তব্য, এর সবই মনের কথা, এতে কোনো সংকল্প নেই।"
+          },
+          {
+            "en": "So the same verb need not weigh the same twice. Hers, says al-Baghawi, was a resolve to disobey. The Qur'an, says Ma'arif, could have joined the two of them in one dual verb, which would have been shorter. It mentions each separately, and it places the emphatic laqad beside her verb and not beside his. Ma'arif takes this as a sign that the two were different in kind. Al-Qurtubi relays from Ahmad ibn Yahya that she was set on it, and that between the two there is a difference.",
+            "bn": "তাই একই ক্রিয়া দুই জায়গায় সমান ওজনের হতে হবে, এমন নয়। বাগাভীর মতে মহিলার হাম্ম ছিল নাফরমানির সংকল্প। মাআরিফ বলে, কুরআন চাইলে দুজনকে একটি দ্বিবচন ক্রিয়ায় মিলিয়ে বলতে পারত, তাতে কথাও ছোট হতো। তা না করে দুজনের কথা আলাদা করে বলেছে, আর জোর দেওয়ার শব্দ লাকাদ বসিয়েছে মহিলার ক্রিয়ার সঙ্গে, তাঁর ক্রিয়ার সঙ্গে নয়। মাআরিফ এতে ইঙ্গিত পায় যে দুটো এক জাতের ছিল না। কুরতুবী আহমাদ ইবন ইয়াহইয়ার কথাও আনেন: মহিলা নিজের ইচ্ছায় অটল ছিল, আর দুজনের হাম্মের মধ্যে পার্থক্য আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reading One: He Never Inclined",
+          "bn": "প্রথম মত: তিনি ঝোঁকেননি"
+        },
+        "p": [
+          {
+            "en": "On the first reading, he did not incline at all. Al-Qurtubi relays it from Abu 'Ubayda, who takes the words as put in a different order from their sense: she set her mind on him, and had he not seen the proof of his Lord, he would have inclined to her. He did see it, so it did not happen. At-Tabari records some who say the report about her ends at hammat bihi and the report about him then begins. Their parallel is 4:83: had it not been for Allah's favour upon you and His mercy, you would have followed Shaytan, except a few.",
+            "bn": "প্রথম মতে তিনি একেবারেই ঝোঁকেননি। কুরতুবী মতটি আনেন আবু উবাইদা থেকে। তাঁর মতে, বাক্যে শব্দ আগে-পরে বসেছে, অর্থটা এ রকম: সে তাঁর ব্যাপারে মন স্থির করেছিল, আর রবের প্রমাণ না দেখলে তিনিও তার দিকে ঝুঁকতেন। প্রমাণ তিনি দেখেছেন, তাই সেটা আর ঘটেনি। তাবারী এমন লোকদের কথা জানান, যাঁরা বলেন মহিলার খবর শেষ হয়েছে হাম্মাত বিহী-তে, এরপর তাঁর সম্পর্কে নতুন খবর শুরু। তাঁদের দেওয়া মিল হলো ৪:৮৩ আয়াত: তোমাদের উপর আল্লাহর অনুগ্রহ ও রহমত না থাকলে অল্প কজন ছাড়া তোমরা শয়তানের পিছু নিতে।"
+          },
+          {
+            "en": "Al-Baghawi says some later scholars took this reading because they held that what certain reports say does not befit the prophets. The objection to it is grammatical. At-Tabari says the Arabs do not put the answer of lawla before it. Al-Baghawi reports the same from the grammarians, and Ibn Kathir finds the view open to question in Arabic. Ma'arif calls its meaning correct, yet gives more weight to the second reading, in which, it says, his God-consciousness and chastity stand higher still.",
+            "bn": "বাগাভী বলেন, পরবর্তী যুগের কেউ কেউ এ মত নিয়েছেন, কারণ কিছু বর্ণনায় যা বলা হয়, তাঁদের চোখে তা নবীদের শানে মানায় না। এ মতের উপর আপত্তিটা ব্যাকরণের। তাবারীর কথায়, আরবরা লাওলার জবাব লাওলার আগে আনে না। বাগাভী ব্যাকরণবিদদের কাছ থেকে একই আপত্তি জানান, আর ইবন কাসীর বলেন, আরবি ভাষার দিক থেকে মতটি প্রশ্নসাপেক্ষ। মাআরিফ এর অর্থকে সঠিক বলে, তবে বেশি ওজন দেয় দ্বিতীয় মতকে। তার মতে, সেখানে তাঁর তাকওয়া ও পবিত্রতা আরও উঁচুতে ওঠে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cold Water on a Fast",
+          "bn": "রোজার দিনে ঠান্ডা পানি"
+        },
+        "p": [
+          {
+            "en": "On the second reading, something crossed his heart and went no further. Al-Qurtubi relays from al-Qushayri that some described it as a movement of human nature, with no decision to act, and a servant is not taken to account for that. The example is a fasting person who thinks of cold water. If he neither drinks nor resolves to, the thought is not held against him. The proof turned Yusuf (AS) away before it could become a resolve. Al-Qurtubi calls this a good view and names al-Hasan among those who held it.",
+            "bn": "দ্বিতীয় মতে তাঁর মনে কিছু একটা এসেছিল, কিন্তু তা আর এগোয়নি। কুরতুবী কুশাইরী থেকে জানান, একদল একে বলেছেন মানবস্বভাবের একটা নড়াচড়া, তাতে কাজ করার কোনো সিদ্ধান্ত নেই। এর জন্য বান্দাকে ধরা হয় না। উদাহরণ দেওয়া হয়েছে রোজাদারের, যার মনে ঠান্ডা পানির কথা এসে যায়। সে পান না করলে, পান করার সংকল্পও না করলে, মনে যা এল তার জন্য সে দায়ী নয়। সেটা সংকল্প হয়ে ওঠার আগেই প্রমাণ ইউসুফ (আঃ)-কে ফিরিয়ে দিয়েছিল। কুরতুবী একে সুন্দর মত বলেন, আর এর প্রবক্তাদের মধ্যে হাসানের নাম নেন।"
+          },
+          {
+            "en": "Ma'arif too calls it an involuntary thought. Al-Baghawi relays from some scholars that there are two kinds of hamm: a settled one, with resolve and consent, like hers, and a passing one, without choice or resolve, like his. Ibn Kathir passes this view on from him. The Muyassar speaks of passing thoughts. As-Sa'di says it was a hamm he left for Allah, putting what Allah wants first. Al-Qurtubi's own conclusion is that, for a prophet, only a thought that occurs and does not settle can be meant, the kind no one has power to keep out.",
+            "bn": "মাআরিফও একে বলে এমন ভাবনা, যাতে নিজের ইচ্ছার হাত নেই। বাগাভী কয়েকজন আলেমের কথা আনেন যে হাম্ম দুই রকম। একটি স্থির, তাতে সংকল্প ও সম্মতি থাকে, যেমন ছিল মহিলার। অন্যটি ক্ষণিকের, তাতে ইচ্ছা বা সংকল্প নেই, যেমন ছিল তাঁর। ইবন কাসীর তাঁর সূত্রে এ মত উল্লেখ করেন। মুয়াসসার বলে মনে উঁকি দেওয়া ভাবনার কথা। সা'দী বলেন, এ ছিল এমন হাম্ম যা তিনি আল্লাহর জন্য ছেড়ে দিয়েছেন, আল্লাহ যা চান তাকেই আগে রেখেছেন। কুরতুবীর নিজের সিদ্ধান্ত: নবীর বেলায় কেবল এমন ভাবনাই বোঝানো যেতে পারে, যা মনে আসে কিন্তু থিতু হয় না, যা ঠেকানোর ক্ষমতা কারও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Is Not Repeated Here",
+          "bn": "যা এখানে বলা হলো না"
+        },
+        "p": [
+          {
+            "en": "Some older books also carry reports that say more than either reading. Nothing in the verse gives them, and nor does any established hadith in the commentaries read here. Al-Qurtubi relays Ibn 'Atiyya's rejection of them: for a prophet, only a passing thought is possible, and nothing of those descriptions is sound, because protection comes with prophethood. Al-Qurtubi agrees, and holds that Yusuf (AS) was already a prophet. So they are not told here. When his prophethood began is discussed in the reflection on 12:22.",
+            "bn": "পুরোনো কিছু কিতাবে এমন বর্ণনাও আছে, যা এ দুই মতের চেয়ে বেশি কিছু বলে। আয়াতের কোনো শব্দে তা নেই, এখানে পড়া তাফসীরগুলোতে আনা কোনো প্রতিষ্ঠিত হাদীসেও নেই। ইবন আতিয়্যা সেগুলো প্রত্যাখ্যান করেন, কুরতুবী তাঁর কথা জানান: নবীর বেলায় ক্ষণিকের ভাবনা ছাড়া আর কিছু সম্ভব নয়, ওসব বিবরণের কিছুই সঠিক নয়, কারণ নবুওয়াতের সঙ্গে থাকে আল্লাহর সুরক্ষা। কুরতুবী এতে একমত, আর তাঁর মতে ইউসুফ (আঃ) তখন নবীই ছিলেন। তাই সেসব এখানে বলা হলো না। তাঁর নবুওয়াত কখন শুরু হয়, সে আলোচনা আছে ১২:২২ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Al-Qurtubi then says plainly that Yusuf (AS) acted on what Allah had taught him: he did not approach the wife of al-'Aziz or answer her call, but turned his back and fled. The surah's own witnesses agree. In 12:32 she says that he held himself firm. In 12:51 the women say they knew no evil of him, and she herself owns what she did and calls him truthful. The verse reports one person's wrong in one house. It licenses nothing against women, or against any living person or community.",
+            "bn": "এরপর কুরতুবী সোজা কথায় বলেন, আল্লাহ যা শিখিয়েছিলেন ইউসুফ (আঃ) সে অনুযায়ীই চলেছেন। তিনি আযীযের স্ত্রীর কাছে যাননি, তার ডাকে সাড়াও দেননি, বরং পিঠ ফিরিয়ে সরে গেছেন। সূরার নিজের সাক্ষীরাও তা-ই বলে। ১২:৩২ আয়াতে মহিলা নিজে বলে, তিনি নিজেকে সামলে রেখেছিলেন। ১২:৫১ আয়াতে নারীরা বলে, তাঁর মধ্যে কোনো মন্দ তারা জানে না। সেখানে আযীযের স্ত্রীও নিজের কাজ স্বীকার করে, আর তাঁকে সত্যবাদী বলে। আয়াতটি এক ঘরে একজনের অন্যায়ের খবর দেয়। নারীদের বিরুদ্ধে, কিংবা আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Proof Left Undescribed",
+          "bn": "যে প্রমাণের বিবরণ নেই"
+        },
+        "p": [
+          {
+            "en": "What was burhana rabbihi, the proof of his Lord? Al-Qurtubi notes that the Qur'an does not mention it. The reports differ, and at-Tabari declines to pick one. It may have been the form of his father Ya'qub (AS), he says, or the form of the king, or the Qur'an's warnings against unlawful relations, but no decisive argument settles which. The right course is to say what Allah said, believe in it, and leave the rest to the One who knows it. Ibn Kathir quotes him and ends in the same place: leave it unspecified, as Allah said it.",
+            "bn": "বুরহানা রাব্বিহ, তাঁর রবের প্রমাণ, কী ছিল সেটা? কুরতুবী বলেন, কুরআন তা উল্লেখ করেনি। বর্ণনাগুলো একটার সঙ্গে আরেকটা মেলে না, আর তাবারী কোনো একটিকে বেছে নিতে রাজি হননি। তাঁর কথায়, তা হতে পারে পিতা ইয়াকুব (আঃ)-এর আকৃতি, হতে পারে বাদশাহর আকৃতি, হতে পারে অবৈধ সম্পর্ক নিয়ে কুরআনের সতর্কবাণী। কিন্তু কোনটি, তা ঠিক করার মতো চূড়ান্ত দলিল নেই। তাই আল্লাহ যা বলেছেন তা-ই বলা, তাতে ঈমান আনা, আর বাকিটা যিনি জানেন তাঁর হাতে ছেড়ে দেওয়াই সঠিক। ইবন কাসীর তাঁকে উদ্ধৃত করে একই জায়গায় থামেন: আল্লাহ যেমন বলেছেন, কথাটি তেমনই অনির্দিষ্ট থাকুক।"
+          },
+          {
+            "en": "Some looked for the proof within him. Al-Baghawi relays from Ja'far ibn Muhammad as-Sadiq that it was the prophethood Allah had placed in his chest, which stood between him and what displeases Allah. As-Sa'di says it was the knowledge and faith he carried, which call for leaving everything Allah has forbidden. Al-Qurtubi sums up without naming a form: it was one of Allah's signs, which Allah showed him. Two things the wording itself makes certain. He saw it, and it was from his Lord.",
+            "bn": "কেউ কেউ প্রমাণটি খুঁজেছেন তাঁর ভেতরেই। বাগাভী জাফর ইবন মুহাম্মাদ সাদিক থেকে বর্ণনা করেন, তা ছিল নবুওয়াত, যা আল্লাহ তাঁর বুকে রেখেছিলেন। আল্লাহ যাতে অসন্তুষ্ট হন, তার আর তাঁর মাঝখানে সেটাই আড়াল হয়ে দাঁড়ায়। সা'দী বলেন, তা ছিল তাঁর সঙ্গে থাকা ইলম ও ঈমান, যার দাবি হলো আল্লাহর হারাম করা সবকিছু ছেড়ে দেওয়া। কুরতুবী কোনো আকৃতির নাম না নিয়ে কথাটা গুটিয়ে আনেন: তা ছিল আল্লাহর নিদর্শনগুলোর একটি, যা আল্লাহ তাঁকে দেখিয়েছেন। আয়াতের শব্দ থেকে দুটি কথা নিশ্চিত: তিনি তা দেখেছেন, আর তা ছিল তাঁর রবের পক্ষ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Way the Turning Went",
+          "bn": "কাকে সরানো হলো, কোথা থেকে"
+        },
+        "p": [
+          {
+            "en": "Kadhalika li-nasrifa 'anhu as-su'a wa-l-fahsha': thus, to turn evil and indecency away from him. Allah does not say, Ma'arif notes, that He turned Yusuf (AS) away from evil; He says that He turned evil away from him. As Ma'arif reads it, he was already far from the sin. It was evil that had closed in around him, and Allah broke the trap. Ibn Kathir and the Muyassar widen the promise beyond that room: Allah kept evil and indecency from him in all his affairs.",
+            "bn": "কাযালিকা লিনাসরিফা আনহুস সূআ ওয়াল ফাহশা: এভাবেই, যাতে তাঁর কাছ থেকে মন্দ ও অশ্লীলতা সরিয়ে দিই। মাআরিফ লক্ষ করে, আল্লাহ বলেননি যে তিনি ইউসুফ (আঃ)-কে মন্দ থেকে সরিয়েছেন। বলেছেন, মন্দকে তিনি তাঁর কাছ থেকে সরিয়েছেন। মাআরিফ এতে এই ইঙ্গিত পায় যে গুনাহ থেকে তিনি আগে থেকেই দূরে ছিলেন। মন্দই এসে তাঁকে ঘিরে ধরেছিল, আর আল্লাহ সেই ফাঁদ ভেঙে দিয়েছেন। ইবন কাসীর ও মুয়াসসার এ সুরক্ষাকে ওই ঘরের বাইরেও ছড়িয়ে দেন: আল্লাহ তাঁর সব ব্যাপারেই মন্দ ও অশ্লীলতাকে তাঁর থেকে দূরে রেখেছেন।"
+          },
+          {
+            "en": "What do the two words cover? For al-Baghawi su' is sin and fahsha' is unlawful relations. Al-Qurtubi lists other views: su' may be an ugly report about him, or betrayal of his companion. Ma'arif takes the pair as minor and major sins, and says he was kept from both. The surah keeps returning to these words. In 12:25 she accuses him of intending su'; in 12:51 the women know of no su' in him. In 12:34 their scheming is turned from him, with the same verb as here.",
+            "bn": "শব্দ দুটির মধ্যে কী কী পড়ে? বাগাভীর কাছে সূ মানে গুনাহ, আর ফাহশা মানে অবৈধ সম্পর্ক। কুরতুবী অন্য মতও আনেন: সূ হতে পারে তাঁর নামে কোনো কদর্য রটনা, কিংবা সঙ্গীর সঙ্গে খেয়ানত। মাআরিফ দুটিকে ধরে ছোট গুনাহ ও বড় গুনাহ হিসেবে, আর বলে, দুটো থেকেই আল্লাহ তাঁকে বাঁচিয়ে রেখেছেন। সূরাটি এ শব্দগুলোর কাছে বারবার ফিরে আসে। ১২:২৫ আয়াতে মহিলা অভিযোগ তোলে, তিনি সূ চেয়েছেন। ১২:৫১ আয়াতে নারীরা তাঁর মধ্যে কোনো সূ জানে না। ১২:৩৪ আয়াতে তাদের চক্রান্ত তাঁর কাছ থেকে সরিয়ে দেওয়া হয়, এ আয়াতের একই ক্রিয়া দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Vowel, Two Honours",
+          "bn": "এক হরকতে দুই সম্মান"
+        },
+        "p": [
+          {
+            "en": "The verse ends with its reason: innahu min 'ibadina al-mukhlasin, he was of Our chosen servants. The last word has two accepted readings. Al-Qurtubi gives the reciters: Ibn Kathir, a reciter and not the commentator of that name, with Abu 'Amr and Ibn 'Amir, read al-mukhlisin, those who made their obedience sincere for Allah. The rest read al-mukhlasin, those whom Allah chose for His message. Yusuf (AS), he says, had both qualities. At-Tabari says both are well known and agree in meaning, since whoever Allah chooses is sincere to Him; whichever a reciter reads, he is right.",
+            "bn": "আয়াত শেষ হয় কারণটা জানিয়ে: ইন্নাহূ মিন ইবাদিনাল মুখলাসীন, তিনি ছিলেন আমার বাছাই করা বান্দাদের একজন। শেষ শব্দটির দুটি স্বীকৃত পাঠ আছে। কুরতুবী কারিদের নাম দেন। ইবন কাসীর (ইনি কারি, একই নামের তাফসীরকার নন), আবু আমর ও ইবন আমির পড়েছেন আল-মুখলিসীন: যাঁরা আল্লাহর জন্য আনুগত্যকে খাঁটি করেছেন। বাকিরা পড়েছেন আল-মুখলাসীন: যাঁদের আল্লাহ তাঁর রিসালাতের জন্য বেছে নিয়েছেন। তাঁর কথায়, ইউসুফ (আঃ)-এর মধ্যে দুটি গুণই ছিল। তাবারী বলেন, দুটি পাঠই সুপরিচিত, অর্থেও এক, কারণ আল্লাহ যাঁকে বেছে নেন তিনি আল্লাহর প্রতি খাঁটিই হন। কারি যেটিই পড়ুন, তিনি সঠিক।"
+          },
+          {
+            "en": "As-Sa'di hears both senses in the word: Allah turned evil and indecency away from Yusuf (AS) because he was one of the servants sincere in worship, whom Allah had chosen and singled out for Himself. Ma'arif recalls that Shaytan himself admitted, in 15:40, that such servants are out of his reach; the reflection on 15:40 follows that thread and the two readings further. So the last thing this verse says of Yusuf (AS) is whose servant he was. Whoever retells the scene should end where the verse ends.",
+            "bn": "সা'দী শব্দটিতে দুটি অর্থই শোনেন। আল্লাহ ইউসুফ (আঃ)-এর কাছ থেকে মন্দ ও অশ্লীলতা সরিয়ে দিয়েছেন, কারণ তিনি ছিলেন ইবাদতে খাঁটি বান্দাদের একজন, যাঁদের আল্লাহ বেছে নিয়ে নিজের জন্য আলাদা করেছেন। মাআরিফ মনে করিয়ে দেয়, ১৫:৪০ আয়াতে শয়তান নিজেই মেনে নিয়েছে যে এমন বান্দারা তার নাগালের বাইরে। সেই সূত্র আর দুই পাঠের কথা আরও আছে ১৫:৪০ আয়াতের লেখায়। তাই ইউসুফ (আঃ) সম্পর্কে এ আয়াতের শেষ কথা হলো, তিনি কার বান্দা। ঘটনাটি যিনি আবার শোনাবেন, তাঁরও থামা উচিত আয়াত যেখানে থামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Written as a Good Deed",
+          "bn": "যা ছাড়লে নেকি লেখা হয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir, al-Baghawi and al-Qurtubi bring under this verse a hadith from Abu Hurayra (RA) on intentions, in differing wordings. It speaks of any servant of Allah and does not name Yusuf (AS), so it is given here only as a general rule. In Muslim's wording (129), which al-Qurtubi takes, the angels speak of such a servant and are told to watch him. Another general narration, about a man who refuses such a call and says he fears Allah (al-Bukhari 660), is quoted whole in the reflection on 12:25. The wording below is al-Bukhari's (7501).",
+            "bn": "এ আয়াতের নিচে ইবন কাসীর, বাগাভী ও কুরতুবী আবু হুরাইরা (রাঃ) থেকে নিয়ত নিয়ে একটি হাদীস আনেন, একেকজন একেক শব্দে। হাদীসটি আল্লাহর যেকোনো বান্দার কথা বলে, ইউসুফ (আঃ)-এর নাম নেয় না। তাই এখানে তা এল কেবল সাধারণ নিয়ম হিসেবে। কুরতুবী নেন মুসলিমের শব্দ (১২৯), যেখানে ফেরেশতারা এমন বান্দার কথা তোলেন আর তাঁদের বলা হয় তার দিকে নজর রাখতে। আরেকটি সাধারণ হাদীসে (বুখারী ৬৬০) আছে সেই মানুষের কথা, যে এমন ডাক ফিরিয়ে দিয়ে বলে, আমি আল্লাহকে ভয় করি। সেটি পুরো উদ্ধৃত আছে ১২:২৫ আয়াতের লেখায়। নিচের শব্দগুলো বুখারীর (৭৫০১)।"
+          },
+          {
+            "en": "Allah's Messenger ﷺ said: \"Allah says, 'If My slave intends to do a bad deed then (O Angels) do not write it unless he does it; if he does it, then write it as it is, but if he refrains from doing it for My Sake, then write it as a good deed (in his account). (On the other hand) if he intends to do a good deed, but does not do it, then write a good deed (in his account), and if he does it, then write it for him (in his account) as ten good deeds up to seven-hundred times.' \"",
+            "bn": "আল্লাহর রাসূল ﷺ বলেছেন: \"আল্লাহ বলেন, আমার বান্দা কোনো মন্দ কাজ করতে চাইলে তা না করা পর্যন্ত তার বিরুদ্ধে লিখো না। যদি করে ফেলে, তবে যতটুকু করেছে ততটুকুই লেখো। আর যদি আমার জন্য তা ছেড়ে দেয়, তবে তার জন্য একটি নেকি লেখো। আর যদি সে কোনো ভালো কাজ করতে চায় কিন্তু না করে, তবে তার জন্য একটি নেকি লেখো। যদি করে, তবে তার জন্য দশটি নেকি থেকে সাতশ গুণ পর্যন্ত লেখো।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "For My sake: those words reach anyone pulled toward a wrong. A thought that arrives uninvited is not yet a deed. Do not feed it, and do not despair over it. Remember what your Lord has already shown you, and walk away. The commentaries read here attach no supplication to this verse, so this is only a prayer in its own words: O Allah, let me see Your proof when I need it. Turn evil and indecency away from me, make me sincere to You, and count me among those You choose.",
+            "bn": "\"আমার জন্য\": কথাটি পৌঁছায় প্রত্যেকের কাছে, যাকে কোনো অন্যায় কখনো টেনেছে। যে চিন্তা না ডাকতেই আসে, তা এখনো কাজ নয়। তাকে খোরাক দেবেন না, আবার তা নিয়ে হতাশও হবেন না। আপনার রব আগেই যা দেখিয়েছেন তা মনে করুন, আর সরে যান। এখানে পড়া তাফসীরগুলো এ আয়াতের সঙ্গে কোনো দোয়া যুক্ত করেনি। তাই এটি কেবল আয়াতের শব্দ নিয়ে সাজানো একটি দোয়া: হে আল্লাহ, প্রয়োজনের মুহূর্তে আমাকে আপনার প্রমাণ দেখতে দিন। আমার কাছ থেকে মন্দ ও অশ্লীলতা সরিয়ে দিন, আমাকে আপনার প্রতি খাঁটি করুন, আর আপনার বাছাই করা বান্দাদের মধ্যে গণ্য করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "12:25": {
     "sections": [
       {

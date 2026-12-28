@@ -70443,6 +70443,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let no greeting fall flat with you: answer it with more warmth than it brought, or at least with as much, because Allah keeps account even of this.",
     "lessonBn": "কোনো সালাম যেন আপনার কাছে এসে মিইয়ে না যায়। যতটা আন্তরিকতা এসেছে তার চেয়ে বেশি দিয়ে জবাব দিন, না পারলে অন্তত ততটুকু দিন। আল্লাহ এরও হিসাব রাখেন।"
+  },
+  "12:24": {
+    "reflectionEn": "She had made up her mind, and every door was shut. Then the verse speaks about him, and it speaks with care: he would have inclined to her, had he not seen the proof of his Lord. What he saw is never described. We are told only that it came from his Lord, that it was enough, and that Allah was turning evil away from him, because he was one of His chosen servants. I know how a thought can arrive that I never invited. It is not yet a deed, and it does not have to become one. What have I already been shown that should be enough to stop me? And when I am kept from a wrong, whom do I thank?",
+    "reflectionBn": "মহিলা মন স্থির করে ফেলেছে, দরজাও সব বন্ধ। এরপর আয়াত তাঁর কথা বলে, আর বলে খুব যত্ন করে: রবের প্রমাণ না দেখলে তিনিও তার দিকে ঝুঁকতেন। কী দেখেছিলেন, তা কোথাও খুলে বলা হয়নি। আমরা জানি শুধু এটুকু: তা এসেছিল তাঁর রবের কাছ থেকে, আর সেটাই যথেষ্ট ছিল। আল্লাহ তাঁর কাছ থেকে মন্দকে সরিয়ে দিচ্ছিলেন, কারণ তিনি ছিলেন আল্লাহর বাছাই করা বান্দাদের একজন। না ডাকতেই মনে কোনো চিন্তা এসে হাজির হয়, এ অভিজ্ঞতা আমারও আছে। সেই চিন্তা তখনো কাজ নয়, কাজ হয়ে ওঠা তার জন্য জরুরিও নয়। আমাকে থামানোর মতো কী কী আল্লাহ আগেই দেখিয়ে রেখেছেন? আর কোনো অন্যায় থেকে বেঁচে গেলে আমি কাকে ধন্যবাদ দিই?",
+    "pointsEn": [
+      "When an unwanted thought comes, do I let it pass, or do I sit down with it and give it room?",
+      "What do I already know about Allah that should be enough to stop me, even when nobody is watching?",
+      "Is there something I could leave this week purely for Allah's sake, without telling anyone that I left it?",
+      "Looking back, which wrong was turned away from me before I even saw how close it had come?",
+      "When I hear a story that lowers a good person's name, do I ask for proof, or do I pass it on?"
+    ],
+    "pointsBn": [
+      "অনাকাঙ্ক্ষিত কোনো চিন্তা এলে আমি কি তাকে চলে যেতে দিই, নাকি পাশে বসিয়ে জায়গা করে দিই?",
+      "আল্লাহ সম্পর্কে আমি আগে থেকেই কী জানি, যা কেউ না দেখলেও আমাকে থামানোর জন্য যথেষ্ট হওয়া উচিত?",
+      "এ সপ্তাহে এমন কিছু কি আছে, যা শুধু আল্লাহর জন্যই ছাড়তে পারি, আর ছেড়েছি যে সে কথা কাউকে না বলে?",
+      "পেছনে তাকালে কোন অন্যায়টা দেখি, যা কত কাছে এসে গিয়েছিল আমি টের পাওয়ার আগেই আমার কাছ থেকে সরিয়ে দেওয়া হয়েছে?",
+      "কোনো ভালো মানুষের সম্মান কমায় এমন গল্প শুনলে আমি কি প্রমাণ চাই, নাকি আরেকজনের কানে তুলে দিই?"
+    ],
+    "lessonEn": "A thought that comes uninvited is not yet a deed. Leave it for Allah's sake, hold on to what He has already shown you, and thank Him when He turns harm away.",
+    "lessonBn": "যে চিন্তা না ডাকতেই আসে, তা এখনো কাজ নয়। আল্লাহর জন্য তা ছেড়ে দিন, তিনি আগেই যা দেখিয়েছেন তা আঁকড়ে থাকুন, আর তিনি মন্দ সরিয়ে দিলে তাঁর শোকর করুন।"
   }
 };
 
