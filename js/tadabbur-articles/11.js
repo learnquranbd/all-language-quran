@@ -9852,7 +9852,7 @@ Object.assign(TADABBUR_ARTICLES, {
             "bn": "তিনি বললেন: আমল করে যাও, কারণ প্রত্যেকের জন্য সহজ করে দেওয়া হয়, যার জন্য তাকে সৃষ্টি করা হয়েছে। যে সৌভাগ্যবানদের দলের, তার জন্য সৌভাগ্যবানদের আমল সহজ করে দেওয়া হয়। আর যে হতভাগাদের দলের, তার জন্য হতভাগাদের আমল সহজ করে দেওয়া হয়। তারপর তিনি তিলাওয়াত করলেন: যে দান করে ও তাকওয়া অবলম্বন করে, আর উত্তম বিষয়কে সত্য বলে মানে, ৯২:৫ ও ৯২:৬। বর্ণনাটি শেষ হয়েছে সূরা আল-লাইলের আয়াতে, এই আয়াতে নয়। বাগাভী একে এখানে এনেছেন, কারণ এতে একই দুটি শব্দের কথা আছে।"
           },
           {
-            "en": "So it is a general narration, not one attached to 11:105 by its own wording. Its answer is the same one 'Umar was given, and in this wording it opens with a command: act. Those at the funeral asked exactly what a reader of this verse might ask, whether to rely on the writing and stop. They were not given an explanation of the writing. They were told what to do with the day in front of him.",
+            "en": "So it is a general narration, not one attached to 11:105 by its own wording. Its answer is the same one 'Umar was given, and in this wording it opens with a command: act. Those at the funeral asked exactly what a reader of this verse might ask, whether to rely on the writing and stop. They were not given an explanation of the writing. They were told what to do with the day in front of them.",
             "bn": "অর্থাৎ এটি সাধারণ বর্ণনা, নিজের শব্দে ১১:১০৫-এর সঙ্গে যুক্ত নয়। তবে এর জবাব সেটাই, যা উমর (রাঃ) পেয়েছিলেন। আর এ ভাষ্যে জবাব শুরুই হয়েছে একটি আদেশ দিয়ে: আমল করো। জানাযায় উপস্থিত সাহাবীরা ঠিক সেই প্রশ্নই করেছিলেন, যা এ আয়াতের পাঠকের মনে জাগতে পারে: লেখার উপর ভরসা করে থেমে যাব কি না। তাঁদের লেখার রহস্য বুঝিয়ে দেওয়া হয়নি। বলা হয়েছে, সামনের দিনটা নিয়ে কী করতে হবে।"
           }
         ]
