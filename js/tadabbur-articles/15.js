@@ -2371,6 +2371,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:29": {
+    "sections": [
+      {
+        "h": {
+          "en": "Orders for a Day Not Come",
+          "bn": "যে দিন আসেনি, তার হুকুম"
+        },
+        "p": [
+          {
+            "en": "Fa-idha sawwaytuhu wa nafakhtu fihi min ruhi fa-qa'u lahu sajidin: so when I have proportioned him and breathed into him of My spirit, fall down to him in prostration. These nine words are still part of what Allah said to the angels in 15:28. That verse told them what He would create and from what. This one tells them what to do about it, and when. Two acts belong to Allah, the shaping and the breathing. One act belongs to the angels, and it waits for the other two.",
+            "bn": "ফাইযা সাওওয়াইতুহূ ওয়া নাফাখতু ফীহি মিন রূহী ফাকাঊ লাহূ সাজিদীন: আমি যখন তাকে সুঠাম করব আর তাতে আমার রূহ থেকে ফুঁকে দেব, তখন তোমরা তার প্রতি সাজদায় পড়ে যেও। এই নয়টি শব্দও ১৫:২৮ আয়াতে ফেরেশতাদের বলা কথারই অংশ। সেখানে তাদের জানানো হয়েছে, আল্লাহ কী সৃষ্টি করবেন আর কী দিয়ে। এখানে জানানো হচ্ছে, তাদের কী করতে হবে আর কখন। দুটি কাজ আল্লাহর, গড়া আর ফুঁকে দেওয়া। একটি কাজ ফেরেশতাদের, আর সেটি বাকি দুটির অপেক্ষায় থাকে।"
+          },
+          {
+            "en": "The verbs for shaping and breathing are past in form, yet nothing had happened when they were spoken. Al-Qurtubi explains this at 38:72, where the same words return: idha turns the past towards the future, because it resembles the particles of condition, and its answer is like the answer of a condition. As-Sa'di, also at 38:72, describes what the angels did with so early an order. They settled themselves upon it, for the time when his creation would be complete and the spirit breathed into him, obeying their Lord and honouring Adam (AS).",
+            "bn": "গড়া আর ফুঁকে দেওয়ার ক্রিয়া দুটি রূপে অতীতকালের, অথচ কথাটা বলার সময় এর কিছুই ঘটেনি। একই শব্দ আবার এসেছে ৩৮:৭২ আয়াতে, আর কুরতুবী সেখানে এর ব্যাখ্যা দেন। ইযা শব্দটি অতীতকে ভবিষ্যতের দিকে ঘুরিয়ে দেয়, কারণ এটি শর্তের শব্দের মতো, আর এর জবাবও শর্তের জবাবের মতো। এত আগে পাওয়া হুকুম নিয়ে ফেরেশতারা কী করলেন, সা'দী তা ৩৮:৭২ আয়াতের আলোচনায় বলেন। আদম (আঃ)-এর সৃষ্টি যখন পূর্ণ হবে আর তাঁর মধ্যে রূহ ফুঁকে দেওয়া হবে, সেই সময়ের জন্য তাঁরা নিজেদের মন স্থির করে নিলেন। এতে ছিল রবের আনুগত্য আর আদমের প্রতি সম্মান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made Level, Made Complete",
+          "bn": "সমান করা, পূর্ণ করা"
+        },
+        "p": [
+          {
+            "en": "Sawwaytuhu is the first condition. At-Tabari explains it as: when I have given him form and made his form balanced. Al-Baghawi says: I have balanced his form and completed his creation. The Muyassar keeps the same two ideas, proportion and a finished form, and al-Qurtubi says that both his make and his form were set right. Between them the word carries two senses, a body made even and a body with nothing left undone.",
+            "bn": "প্রথম শর্ত সাওওয়াইতুহূ। তাবারী এর অর্থ করেন: যখন আমি তাকে রূপ দেব আর তার রূপকে সুষম করব। বাগাভী বলেন: তার রূপ সুষম করেছি আর তার সৃষ্টি পূর্ণ করেছি। মুয়াসসারেও এ দুটি কথাই আছে, সুঠাম করা আর রূপ সম্পূর্ণ করা। কুরতুবী বলেন, তার গড়ন ও রূপ দুটোই ঠিকঠাক করা হলো। সব মিলিয়ে শব্দটির দুটি অর্থ দাঁড়ায়। শরীরটি সুষম, আর তাতে কোনো কাজ বাকি নেই।"
+          },
+          {
+            "en": "As-Sa'di's gloss is two words, jasadan tamman, a complete body. A body is what he calls it, and at this point it is no more than that. Life comes with the second verb. At-Tabari and al-Baghawi both place it after the breathing, in the same phrase, fa-sara basharan hayyan: so he became a living human being. The Jalalayn likewise says that he becomes a living thing when the spirit is made to flow in him.",
+            "bn": "সা'দীর ব্যাখ্যা মাত্র দুটি শব্দ, জাসাদান তাম্মান, একটি পূর্ণ দেহ। তিনি একে দেহই বলছেন, আর এ পর্যায়ে এটি দেহের বেশি কিছু নয়। প্রাণ আসে দ্বিতীয় ক্রিয়ার সঙ্গে। তাবারী ও বাগাভী দুজনেই প্রাণের কথা বলেন ফুঁকে দেওয়ার পরে, আর একই বাক্যে: ফাসারা বাশারান হাইয়ান, ফলে সে জীবন্ত মানুষ হয়ে গেল। জালালাইনও বলে, রূহ তার মধ্যে প্রবাহিত করা হলে সে জীবন্ত সত্তা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Breath, Wind and Life",
+          "bn": "ফুঁক, বাতাস আর প্রাণ"
+        },
+        "p": [
+          {
+            "en": "Wa nafakhtu fihi: and I have breathed into him. Al-Qurtubi defines nafkh as making wind run into a thing. The ruh, he says, is a subtle body, and Allah has made it the usual way of things that He creates life in the body together with it. Al-Baghawi agrees that it is a subtle body, one by which a person lives. Al-Qurtubi then notes another view: whoever says the ruh is life itself takes the words to mean, when I have set life in him.",
+            "bn": "ওয়া নাফাখতু ফীহি: আর আমি তাতে ফুঁকে দেব। কুরতুবী নাফখের সংজ্ঞা দেন এভাবে: কোনো কিছুর ভেতরে বাতাস বইয়ে দেওয়া। তাঁর মতে রূহ একটি সূক্ষ্ম দেহ। আল্লাহ নিয়ম করে দিয়েছেন, এই সূক্ষ্ম দেহের সঙ্গেই তিনি শরীরে প্রাণ সৃষ্টি করেন। বাগাভীও একে সূক্ষ্ম দেহ বলেন, যা দিয়ে মানুষ বেঁচে থাকে। এরপর কুরতুবী আরেকটি মত উল্লেখ করেন। যাঁরা বলেন রূহ মানে প্রাণই, তাঁদের কাছে কথাটির অর্থ: যখন আমি তার মধ্যে প্রাণ স্থাপন করব।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an sets out the wider dispute. Most scholars of the ummah, it says, hold the ruh to be a highly refined physical entity, and on that view breathing it in needs no further explanation. Al-Ghazali and ar-Razi held that it is pure essence and not a body at all; breathing it in would then mean joining it to the body. It also passes on al-Munawi's remark that up to a thousand positions have been taken, and adds that all of them rest on conjecture and none can be called certain.",
+            "bn": "এ নিয়ে বড় মতভেদটি তুলে ধরে মাআরিফুল কুরআন। তাতে বলা হয়েছে, উম্মাহর অধিকাংশ আলেমের মতে রূহ অতি সূক্ষ্ম এক দৈহিক সত্তা। এ মতে ফুঁকে দেওয়ার কথাটা আর আলাদা করে বোঝাতে হয় না। গাযালী ও রাযীর মতে রূহ কোনো দেহই নয়, নিছক এক সত্তা। তখন ফুঁকে দেওয়ার অর্থ দাঁড়ায় শরীরের সঙ্গে তাকে জুড়ে দেওয়া। মাআরিফ আল-মুনাবীর একটি কথাও জানায়: এ বিষয়ে এক হাজার পর্যন্ত মত আছে। সঙ্গে যোগ করে, সবগুলোই অনুমানের উপর দাঁড়ানো, কোনোটিকেই নিশ্চিত বলা যায় না।"
+          },
+          {
+            "en": "At 38:72 at-Tabari records another reading, introduced with it was said: of My spirit means of My power. He gives it from ad-Dahhak. Here, at 15:29, he offers no definition and states only the result, a living human being. That restraint sits well beside 17:85, where the questioners are told that the ruh is of my Lord's affair and that they have been given only a little knowledge; the reflection on that verse gathers the views. This verse tells the angels that the spirit will be given. It does not tell them what it is.",
+            "bn": "৩৮:৭২ আয়াতে তাবারী 'বলা হয়েছে' কথাটি দিয়ে আরেকটি ব্যাখ্যা আনেন: আমার রূহ থেকে মানে আমার কুদরত থেকে। এটি তিনি দাহহাক থেকে বর্ণনা করেন। আর এখানে, ১৫:২৯ আয়াতে, তিনি কোনো সংজ্ঞা দেন না, শুধু ফলটা বলেন: এক জীবন্ত মানুষ। এই সংযম ১৭:৮৫ আয়াতের পাশে মানানসই। সেখানে প্রশ্নকারীদের বলা হয়েছে, রূহ আমার রবের বিষয়, আর তোমাদের জ্ঞান দেওয়া হয়েছে সামান্যই। মতগুলো ওই আয়াতের আলোচনায় একত্রে আছে। এই আয়াত ফেরেশতাদের জানায় যে রূহ দেওয়া হবে। রূহ কী, তা জানায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mine by Ownership and Honour",
+          "bn": "মালিকানায় আমার, সম্মানে আমার"
+        },
+        "p": [
+          {
+            "en": "Min ruhi, of My spirit. Al-Qurtubi is exact about the my: it joins a created thing to its Creator. The spirit is one of His creations, which He ascribed to Himself tashrifan wa takriman, to honour and ennoble it. He lines up five others of the kind: My earth, My heaven, My house, the she-camel of Allah, the month of Allah. At 38:72 he explains it by ownership: the spirit that I own and that no one but Me owns. Al-Baghawi and the Jalalayn also call it an ascription of honour.",
+            "bn": "মিন রূহী, আমার রূহ থেকে। 'আমার' শব্দটি নিয়ে কুরতুবী খুব স্পষ্ট: এখানে সৃষ্টিকে তার স্রষ্টার সঙ্গে সম্পর্কিত করা হয়েছে। রূহ তাঁর সৃষ্টিগুলোরই একটি। তিনি একে নিজের দিকে সম্পর্কিত করেছেন তাশরীফান ওয়া তাকরীমান, মর্যাদা ও সম্মান দিতে। এমন আরও পাঁচটি উদাহরণ তিনি পরপর সাজান: আমার জমিন, আমার আসমান, আমার ঘর, আল্লাহর উটনী, আল্লাহর মাস। ৩৮:৭২ আয়াতে তিনি এর ব্যাখ্যা করেন মালিকানা দিয়ে: সেই রূহ, যার মালিক আমি, আমি ছাড়া আর কেউ নয়। বাগাভী ও জালালাইনও একে সম্মানের সম্বন্ধ বলেন।"
+          },
+          {
+            "en": "So the words give no one a share in Allah. The earth is His, and no field is a piece of Him; the spirit is His in the same way. Al-Qurtubi sets 4:171 beside this verse, where 'Isa (AS) is called a spirit from Him, and there he says that some people went astray by taking such words to mean a part of Allah. The reflections on 4:171 and 32:9 follow that wording further. What this verse adds is the place of the honour: it is spoken before the angels, just ahead of the command to fall down.",
+            "bn": "তাই এ কথায় কেউ আল্লাহর কোনো অংশ পায় না। জমিন তাঁর, কিন্তু কোনো মাঠই তাঁর টুকরো নয়। রূহও ঠিক সেভাবেই তাঁর। কুরতুবী এ আয়াতের পাশে আনেন ৪:১৭১, যেখানে ঈসা (আঃ)-কে বলা হয়েছে তাঁর পক্ষ থেকে এক রূহ। সেখানে তিনি বলেন, এমন কথাকে আল্লাহর অংশ অর্থে নিয়ে কিছু মানুষ পথ হারিয়েছে। ৪:১৭১ ও ৩২:৯ আয়াতের আলোচনায় এ নিয়ে আরও কথা আছে। এই আয়াতে যা বাড়তি পাওয়া যায়, তা হলো সম্মানটি কোথায় উচ্চারিত হলো: ফেরেশতাদের সামনে, সাজদার হুকুমের ঠিক আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fall, Not Only Bow",
+          "bn": "শুধু ঝোঁকা নয়, লুটিয়ে পড়া"
+        },
+        "p": [
+          {
+            "en": "The command itself is fa-qa'u lahu sajidin. It could have been a plain prostrate, as in 2:34 and 7:11. Here the verb means fall, and prostrating describes the state in which they fall. Al-Qurtubi and the Muyassar both gloss it with khirru, drop down, and at-Tabari does the same at 38:72: prostrate to him, and drop down to him in prostration. As the answer to a condition, the falling waits on the breath.",
+            "bn": "হুকুমটি হলো ফাকাঊ লাহূ সাজিদীন। ২:৩৪ ও ৭:১১ আয়াতের মতো সোজা 'সাজদা করো'-ও বলা যেত। এখানে ক্রিয়াটির অর্থ পড়ে যাও, আর সাজিদীন জানায় কী অবস্থায় পড়বে: সাজদারত হয়ে। কুরতুবী ও মুয়াসসার দুটিতেই এর ব্যাখ্যা এসেছে খিররূ শব্দে, মানে লুটিয়ে পড়ো। তাবারীও ৩৮:৭২ আয়াতে তা-ই বলেন: তাকে সাজদা করো, আর তার প্রতি সাজদায় লুটিয়ে পড়ো। এটি শর্তের জবাব, তাই লুটিয়ে পড়া রূহ ফুঁকে দেওয়ার অপেক্ষায় থাকে।"
+          },
+          {
+            "en": "What did the falling look like? At 2:34 al-Qurtubi reports a difference. The majority said the angels were told to put their foreheads to the ground, as in prayer, since that is what prostration plainly means in usage and in the law. Others kept to the root sense of the word, humility and yielding: submit to Adam and acknowledge his excellence. Al-Baghawi, on the same verse, says there was no placing of the face on the ground, only a bending. Ibn Kathir calls the view that it was mere submission weak.",
+            "bn": "এই লুটিয়ে পড়া দেখতে কেমন ছিল? ২:৩৪ আয়াতে কুরতুবী এ নিয়ে মতভেদ জানান। অধিকাংশের মতে ফেরেশতাদের নামাযের মতো কপাল মাটিতে রাখতে বলা হয়েছিল, কারণ প্রচলনে ও শরীয়তে সাজদা বলতে সোজাসুজি এটাই বোঝায়। অন্যরা শব্দটির মূল অর্থে থেকেছেন, অর্থাৎ বিনয় ও মেনে নেওয়া: আদমের সামনে বিনীত হও, তার শ্রেষ্ঠত্ব স্বীকার করো। একই আয়াতে বাগাভী বলেন, মাটিতে মুখ রাখা হয়নি, শুধু ঝোঁকা হয়েছিল। আর সাজদা মানে নিছক বিনয়, এ মতকে ইবন কাসীর দুর্বল বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Adam, or Towards Adam",
+          "bn": "আদমকে, না আদমের দিকে"
+        },
+        "p": [
+          {
+            "en": "Lahu, to him, is the word that needs care. At-Tabari meets it at once: a prostration of greeting and honour, not a prostration of worship. Al-Qurtubi, al-Baghawi and the Muyassar say the same on this verse, in almost the same words, and at 2:34 al-Qurtubi reports agreement that it was not worship. The angels were given an order by the only One they worship, and the order was to honour someone He had made.",
+            "bn": "লাহূ, অর্থাৎ তাকে, এই শব্দটিতেই সাবধান হওয়া দরকার। তাবারী সঙ্গে সঙ্গেই তা পরিষ্কার করেন: এ ছিল অভিবাদন ও সম্মানের সাজদা, ইবাদতের সাজদা নয়। কুরতুবী, বাগাভী ও মুয়াসসার এ আয়াতে প্রায় একই শব্দে একই কথা বলে। ২:৩৪ আয়াতে কুরতুবী জানান, এটি যে ইবাদত ছিল না, এতে সবাই একমত। ফেরেশতারা একমাত্র যাঁর ইবাদত করেন, হুকুমটি দিয়েছেন তিনিই। আর তা ছিল তাঁরই এক সৃষ্টিকে সম্মান করার হুকুম।"
+          },
+          {
+            "en": "They do differ over what to him means. Al-Qurtubi closes his note here with a view under it was said: they were told to prostrate to Allah in Adam's presence, and Adam was their qibla. At 2:34 he argues in that direction himself, and paraphrases this very verse: fall down to Me, when his creation is complete and you are facing him. The proof offered is 17:78, establish prayer li-duluk ash-shams, where the same small lam means at the sun's decline, and not to it.",
+            "bn": "তবে 'তাকে' কথাটির মানে কী, এ নিয়ে মতভেদ আছে। কুরতুবী এখানে তাঁর আলোচনা শেষ করেন 'বলা হয়েছে' দিয়ে আনা একটি মতে: তাঁদের বলা হয়েছিল আদমের সামনে আল্লাহকে সাজদা করতে, আর আদম ছিলেন তাঁদের কিবলা। ২:৩৪ আয়াতে তিনি নিজেই এ দিকে যুক্তি দেন, আর এই আয়াতেরই অর্থ করেন এভাবে: তার সৃষ্টি পূর্ণ হলে, তার দিকে মুখ করে, আমার উদ্দেশে সাজদায় পড়ে যাও। প্রমাণ আনা হয় ১৭:৭৮ থেকে, লিদুলূকিশ শামস। সেখানে একই ছোট্ট লাম হরফের অর্থ সূর্য ঢলার সময়, সূর্যের উদ্দেশে নয়।"
+          },
+          {
+            "en": "Ibn Kathir, at 2:34, finds that comparison open to question. The stronger view to him is that the prostration was to Adam, in honour, esteem, respect and greeting, and that it was obedience to Allah because it carried out His command. He adds that ar-Razi supported this and found the qibla view weak, since no honour for Adam appears in it. Al-Baghawi too calls the prostration to Adam in reality the sounder view. Either way, nobody may borrow the scene today: such prostration is forbidden in our law, as the reflections on 38:71 and 41:37 explain.",
+            "bn": "ইবন কাসীর ২:৩৪ আয়াতে বলেন, এ তুলনায় আপত্তির সুযোগ আছে। তাঁর কাছে জোরালো মত হলো, সাজদাটি আদমকেই ছিল, সম্মান, মর্যাদা, শ্রদ্ধা ও সালাম হিসেবে। আবার তা আল্লাহরই আনুগত্য, কারণ এতে তাঁর হুকুম পালিত হয়েছে। তিনি জানান, রাযী এ মতকে জোরালো করেছেন, আর কিবলার মতটিকে দুর্বল বলেছেন, কারণ তাতে আদমের কোনো সম্মান প্রকাশ পায় না। বাগাভীর কাছেও বেশি সঠিক হলো, সাজদা সত্যিই আদমকে ছিল। যে মতই ধরা হোক, আজ কেউ এ দৃশ্যকে দলিল বানাতে পারে না। আমাদের শরীয়তে এমন সাজদা নিষিদ্ধ, যা ৩৮:৭১ ও ৪১:৩৭ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Does the Bow Settle Rank?",
+          "bn": "সাজদায় কি মর্যাদার ফয়সালা হয়?"
+        },
+        "p": [
+          {
+            "en": "If angels fell down before a man, is he above them? Al-Qurtubi's comment here moves straight to that question. Allah may prefer whom He wills, he writes, so He preferred the prophets over the angels. Then he reports al-Qaffal, who held the reverse: the angels were better than Adam, and Allah tested them with prostrating to him so as to open the way for them to an abundant reward.",
+            "bn": "ফেরেশতারা যদি একজন মানুষের সামনে লুটিয়ে পড়েন, তবে কি তিনি তাঁদের উপরে? কুরতুবীর আলোচনা এখানে সোজা এ প্রশ্নে চলে যায়। তিনি লেখেন, আল্লাহ যাকে চান শ্রেষ্ঠত্ব দিতে পারেন, তাই তিনি নবীদের ফেরেশতাদের উপর শ্রেষ্ঠত্ব দিয়েছেন। এরপর তিনি কাফফালের উল্টো মতটি জানান: ফেরেশতারা আদমের চেয়ে শ্রেষ্ঠ ছিলেন, আর আল্লাহ তাঁকে সাজদা করার হুকুম দিয়ে তাঁদের পরীক্ষা করেছেন, যাতে তাঁদের জন্য বিপুল সওয়াবের পথ খোলে।"
+          },
+          {
+            "en": "At 2:34 al-Qurtubi weighs the argument itself. Those who placed Adam and his children higher used the command as their proof. The answer he gives is that whoever a prostration is made towards need not be better than whoever makes it, and the qibla shows as much. The reflection on 17:70 lays out the wider debate and his caution there. What is not disputed is the angels' conduct. As-Sa'di ends his short note on this verse with it: so they carried out their Lord's command.",
+            "bn": "২:৩৪ আয়াতে কুরতুবী যুক্তিটিকেই যাচাই করেন। যাঁরা আদম ও তাঁর সন্তানদের উপরে রাখেন, তাঁরা এই হুকুমকে প্রমাণ হিসেবে আনেন। তিনি যে জবাব দেন তা হলো, যার দিকে সাজদা করা হয়, সে সাজদাকারীর চেয়ে শ্রেষ্ঠ হবেই এমন নয়, আর কিবলাই তা দেখিয়ে দেয়। বড় বিতর্কটি আর সেখানে তাঁর সতর্কতার কথা আছে ১৭:৭০ আয়াতের আলোচনায়। ফেরেশতাদের আচরণ নিয়ে অবশ্য কোনো মতভেদ নেই। সা'দী এ আয়াতের ছোট আলোচনাটি শেষ করেন তা দিয়েই: ফলে তাঁরা তাঁদের রবের হুকুম পালন করলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said to Adam That Day",
+          "bn": "সেদিন আদমকে যা বলা হবে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here explains the words of this verse by a hadith of the Prophet ﷺ; Ma'arif al-Qur'an only brings in a saying on love, in passing and ungraded, when discussing man's honour. At-Tabari does relay a report from Ibn 'Abbas about angels before these, which Ibn Kathir doubts and thinks comes from Israelite lore; the reflection on 15:31 gives his verdict, and nothing is built on it here. A sound narration on another subject, though, names the same gifts as this verse. It is a general report about the Day of Resurrection, not an explanation of 15:29.",
+            "bn": "এখানে পড়া কোনো তাফসীর নবী ﷺ-এর কোনো হাদিস দিয়ে এ আয়াতের কথাগুলোর ব্যাখ্যা করে না। মাআরিফুল কুরআন শুধু মানুষকে দেওয়া সম্মানের আলোচনায় প্রসঙ্গক্রমে ভালোবাসা নিয়ে তাঁর একটি বাণী আনে, মান উল্লেখ না করে। তাবারী অবশ্য ইবন আব্বাস থেকে এঁদের আগের ফেরেশতাদের নিয়ে একটি বর্ণনা আনেন। ইবন কাসীর সেটি নিয়ে সন্দেহ করেন, আর মনে করেন তা ইসরাঈলী বর্ণনা থেকে আসা। তাঁর রায় ১৫:৩১ আয়াতের আলোচনায় আছে, এখানে এর উপর কিছু দাঁড় করানো হয়নি। তবে ভিন্ন প্রসঙ্গের একটি সহীহ বর্ণনায় এ আয়াতের দানগুলোরই নাম আসে। সেটি কিয়ামতের দিন নিয়ে একটি সাধারণ বর্ণনা, ১৫:২৯-এর ব্যাখ্যা নয়।"
+          },
+          {
+            "en": "In the long hadith of intercession in Sahih al-Bukhari (4712), Abu Hurayra (RA) relates from the Prophet ﷺ that people in distress will come to Adam (AS) and say: \"You are the father of mankind; Allah created you with His Own Hand, and breathed into you of His Spirit (meaning the spirit which he created for you); and ordered the angels to prostrate before you; so (please) intercede for us with your Lord.\" The words in brackets are the translator's. This is one part of a longer narration, which goes on to the other prophets.",
+            "bn": "সহীহ বুখারীতে (৪৭১২) শাফাআতের দীর্ঘ হাদিসে আবু হুরায়রা (রাঃ) নবী ﷺ থেকে বর্ণনা করেন, বিপদে পড়া মানুষ আদম (আঃ)-এর কাছে এসে বলবে: \"আপনি মানবজাতির পিতা। আল্লাহ আপনাকে নিজের হাতে সৃষ্টি করেছেন, আর আপনার মধ্যে তাঁর রূহ থেকে ফুঁকে দিয়েছেন (অর্থাৎ যে রূহ তিনি আপনার জন্য সৃষ্টি করেছেন); আর ফেরেশতাদের আপনাকে সাজদা করার হুকুম দিয়েছেন। তাই আপনার রবের কাছে আমাদের জন্য সুপারিশ করুন।\" বন্ধনীর কথাটুকু ইংরেজি অনুবাদকের। এটি একটি দীর্ঘ বর্ণনার একটি অংশ, এরপর তা অন্য নবীদের কথায় এগিয়ে যায়।"
+          },
+          {
+            "en": "The order is the order of our verse: made, breathed into, prostrated to. What the angels heard as a plan, people on that Day will recite as a memory, to the man it happened to. They do not mention the clay. They name what Allah did for him and hope that a man so honoured may ask on their behalf.",
+            "bn": "ক্রমটা আমাদের আয়াতেরই ক্রম: সৃষ্টি, রূহ ফুঁকে দেওয়া, তারপর সাজদা। ফেরেশতারা যা শুনেছিলেন আগামী দিনের কথা হিসেবে, মানুষ সেদিন তা বলবে স্মৃতি হিসেবে, আর বলবে তাঁকেই, যাঁর সঙ্গে তা ঘটেছিল। তারা মাটির কথা তুলবে না। আল্লাহ তাঁর জন্য কী করেছেন, সেটাই বলবে, আর আশা করবে এত সম্মান পাওয়া মানুষটি তাদের হয়ে কিছু চাইবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Clay Was Given",
+          "bn": "মাটি যা পেল"
+        },
+        "p": [
+          {
+            "en": "Read slowly, the verse leaves the human being nothing to boast of and a great deal to look after. Adam (AS) did not shape himself, did not breathe life into himself and did not ask the angels to fall. Every verb of honour here has Allah behind it. The verse licenses no one to demand that others bow, and gives no ground for contempt towards any living person or community. It says where dignity comes from, and it is not from us.",
+            "bn": "ধীরে পড়লে দেখা যায়, আয়াতটি মানুষের জন্য অহংকারের কিছু রাখে না, কিন্তু যত্নে রাখার মতো অনেক কিছু দেয়। আদম (আঃ) নিজেকে গড়েননি, নিজের মধ্যে প্রাণ ফুঁকে দেননি, ফেরেশতাদের লুটিয়ে পড়তেও বলেননি। সম্মানের প্রতিটি কাজের পেছনে আছেন আল্লাহ। অন্যকে নিজের সামনে মাথা নোয়াতে বলার অনুমতি এ আয়াত কাউকে দেয় না। জীবিত কোনো মানুষ বা সম্প্রদায়কে তুচ্ছ করার কোনো ভিত্তিও দেয় না। মর্যাদা কোথা থেকে আসে, আয়াতটি তা বলে দেয়, আর তা আমাদের কাছ থেকে নয়।"
+          },
+          {
+            "en": "The angels offer the other half of the lesson. They were told in advance, the order concerned someone made of dark mud, and when the moment came they fell. Many of our own duties are like that. We know long beforehand what we should do when the time comes: forgive when he apologises, give when the wages arrive, stand when the call to prayer is heard. As-Sa'di says, at 38:72, that they had settled themselves on it already. A person can do the same tonight, and decide now what the body will do at dawn.",
+            "bn": "শিক্ষার বাকি অর্ধেক আসে ফেরেশতাদের কাছ থেকে। তাঁদের আগেই জানানো হয়েছিল, হুকুমটি ছিল কালো কাদা থেকে গড়া একজনকে নিয়ে, আর সময় এলে তাঁরা লুটিয়ে পড়লেন। আমাদের অনেক দায়িত্বও এমন। সময় এলে কী করতে হবে, তা আমরা অনেক আগে থেকেই জানি: সে ক্ষমা চাইলে মাফ করা, বেতন হাতে এলে দান করা, আযান শুনলে উঠে দাঁড়ানো। সা'দী ৩৮:৭২ আয়াতে বলেন, তাঁরা আগেই এর জন্য মন স্থির করে নিয়েছিলেন। আজ রাতে আমরাও তা করতে পারি। ভোরে শরীর কী করবে, সে সিদ্ধান্ত নেওয়া যায় এখনই।"
+          }
+        ]
+      }
+    ]
+  },
   "15:31": {
     "sections": [
       {

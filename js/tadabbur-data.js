@@ -68583,6 +68583,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When relief comes, remember honestly how hopeless you felt just before it, and let that memory keep you thankful now and hopeful in the next dry season.",
     "lessonBn": "স্বস্তি এলে মনে রাখুন, তার ঠিক আগে আপনি কতটা আশাহীন ছিলেন। সেই স্মৃতি আজ আপনাকে কৃতজ্ঞ রাখুক, আর পরের শুকনো মৌসুমে আশাবাদী রাখুক।"
+  },
+  "15:29": {
+    "reflectionEn": "The angels are given their instruction before there is anyone to honour. When I have shaped him, when I have breathed into him of My spirit, then fall down to him. The clay does nothing in this verse. It is levelled, completed and given life, and the honour arrives with the gift, not with the material. The angels are asked to go down before a creature of dark mud, and their going down is obedience to Allah, not worship of a man. So I carry something I did not make, lent to me by the One who owns it. How do I treat it in myself, and in the person I find hardest to respect? And when His command comes, do I fall, or first ask who is worth it?",
+    "reflectionBn": "সম্মান করার মতো কেউ তখনো নেই, অথচ ফেরেশতারা হুকুম পেয়ে গেছেন। আমি যখন তাকে গড়ব, যখন তাতে আমার রূহ থেকে ফুঁকে দেব, তখন তার প্রতি সাজদায় পড়ে যেও। এ আয়াতে মাটি নিজে কিছুই করে না। তাকে সুষম করা হয়, পূর্ণ করা হয়, প্রাণ দেওয়া হয়। সম্মান আসে সেই দানের সঙ্গে, উপাদানের সঙ্গে নয়। ফেরেশতাদের বলা হলো কালো কাদার এক সৃষ্টির সামনে নত হতে। সেই নত হওয়া আল্লাহরই আনুগত্য, মানুষের ইবাদত নয়। তাহলে আমি এমন কিছু বয়ে বেড়াচ্ছি যা আমি বানাইনি। যিনি এর মালিক, তিনিই তা আমাকে আমানত দিয়েছেন। নিজের মধ্যে আমি এর কতটা যত্ন নিই? আর যাকে সম্মান করা আমার কাছে সবচেয়ে কঠিন, তার মধ্যে? আল্লাহর হুকুম এলে আমি কি লুটিয়ে পড়ি, নাকি আগে জানতে চাই কে এর যোগ্য?",
+    "pointsEn": [
+      "Which of the things I am praised for did I actually give myself?",
+      "Whose dignity have I been measuring by their background or their work, instead of by what Allah gave every child of Adam?",
+      "What command of Allah do I already know is coming, and have I settled my heart on obeying it before the moment arrives?",
+      "When I put my forehead on the ground today, will I remember that this bow belongs to Allah alone?",
+      "If the life in me is a trust from its Owner, what did I spend it on this week?"
+    ],
+    "pointsBn": [
+      "যেসব গুণের জন্য লোকে আমার প্রশংসা করে, তার কোনটি আমি সত্যিই নিজেকে দিয়েছি?",
+      "আল্লাহ আদমের প্রতিটি সন্তানকে যা দিয়েছেন তা না দেখে, কার মর্যাদা আমি বংশ বা পেশা দিয়ে মাপছি?",
+      "আল্লাহর কোন হুকুম সামনে আসছে বলে আমি আগে থেকেই জানি? সময় আসার আগেই কি তা মানার জন্য মন স্থির করেছি?",
+      "আজ যখন মাটিতে কপাল রাখব, তখন কি মনে থাকবে যে এই সাজদা শুধু আল্লাহর?",
+      "আমার ভেতরের প্রাণ যদি তার মালিকের দেওয়া আমানত হয়, এ সপ্তাহে আমি তা কিসে খরচ করলাম?"
+    ],
+    "lessonEn": "Your worth is a gift Allah placed in clay, not something the clay earned: honour it in yourself and in everyone, and when His command comes, obey without delay.",
+    "lessonBn": "আপনার মর্যাদা মাটির অর্জন নয়, মাটিতে রাখা আল্লাহর দান। নিজের মধ্যে ও সবার মধ্যে একে সম্মান করুন, আর তাঁর হুকুম এলে দেরি না করে মেনে নিন।"
   }
 };
 
