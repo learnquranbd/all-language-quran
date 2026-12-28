@@ -7067,6 +7067,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "40:74": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Question Finished Mid-Verse",
+          "bn": "আয়াতের শুরুতে প্রশ্নের শেষটুকু"
+        },
+        "p": [
+          {
+            "en": "Min duni Allah, other than Allah: the verse opens on the last three words of a question. In 40:73 the people of this passage, already in the chains and the Fire of 40:71 and 40:72, are asked where the partners are that they used to set up. At-Tabari fills in what the question is waiting for: where are they, so that they may come to your aid and rescue you from the affliction and punishment you are in? For the one who is worshipped, he adds, comes to the aid of whoever worshipped and served him.",
+            "bn": "মিন দূনিল্লাহ, আল্লাহকে ছেড়ে: একটা প্রশ্নের শেষ তিনটি শব্দ দিয়ে আয়াতটি শুরু। ৪০:৭১ ও ৪০:৭২ আয়াতের শিকল আর আগুনে যারা পৌঁছে গেছে, ৪০:৭৩ আয়াতে তাদের জিজ্ঞেস করা হয়, যাদের শরীক বানাতে তারা কোথায়? প্রশ্নটা কিসের অপেক্ষায় আছে, তাবারী তা খুলে বলেন: কোথায় তারা, এসে তোমাদের সাহায্য করুক, যে বিপদ আর আযাবে আছ তা থেকে তোমাদের উদ্ধার করুক। তিনি যোগ করেন, যার ইবাদত করা হয়, সে তো তার ইবাদত আর খেদমত যে করেছে তাকে সাহায্য করে।"
+          },
+          {
+            "en": "The question is not asked for information. At-Tabari says the words are spoken to rebuke and reproach them for what they did in the world, disbelieving in Allah and obeying Satan, and al-Qurtubi and al-Muyassar also call it a rebuke. Others put the question as a test of usefulness. Ibn Kathir: do the idols help you today? As-Sa'di: did they benefit you, or push away from you any part of the punishment? Al-Muyassar adds a challenge: call them, then, to save you from this affliction, if they are able. The reflections on 6:22 and 28:64 follow two other scenes of this kind.",
+            "bn": "কিছু জানার জন্য এ প্রশ্ন করা হয় না। তাবারী বলেন, দুনিয়ায় তারা আল্লাহর সঙ্গে কুফরি করেছে আর শয়তানের কথা মেনেছে, সেজন্য ধমক আর তিরস্কার করতেই কথাটা বলা। কুরতুবী আর মুয়াসসারও একে ধমকই বলেন। অন্যদের ভাষায় প্রশ্নটা যেন উপকারের পরীক্ষা। ইবন কাসীর: মূর্তিগুলো কি আজ তোমাদের সাহায্য করছে? সা'দী: তারা কি তোমাদের কোনো উপকার করেছে, আযাবের একটু অংশও কি ঠেকিয়েছে? মুয়াসসার একটা চ্যালেঞ্জও জুড়ে দেয়: পারলে ডাকো তাদের, এ বিপদ থেকে তোমাদের বাঁচাক। এমন আরও দুটি দৃশ্যের কথা আছে ৬:২২ ও ২৮:৬৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like Water Lost in Milk",
+          "bn": "দুধে মিশে যাওয়া পানির মতো"
+        },
+        "p": [
+          {
+            "en": "Qalu dallu 'anna: they say, they have strayed from us. At-Tabari's comment on this answer stands under 40:73, where he takes question and answer together. The gods turned away from us, took a road other than ours, he explains, and left us in this affliction. Al-Qurtubi begins elsewhere. They perished and went from us, he says, and left us in the punishment, and he takes the word from the Arabic expression for water that is lost in milk, meaning that it is hidden. The reflection on 32:10 explains that saying, where the same verb is used of bodies lost in the earth.",
+            "bn": "কালূ দাল্লূ আন্না: তারা বলবে, ওরা আমাদের কাছ থেকে হারিয়ে গেছে। এ জবাব নিয়ে তাবারীর কথাগুলো আছে ৪০:৭৩ আয়াতের তাফসীরে, সেখানে তিনি প্রশ্ন আর জবাব একসঙ্গে ধরেছেন। তাঁর ব্যাখ্যা: ওরা আমাদের থেকে সরে গেছে, আমাদের পথ ছেড়ে অন্য পথ ধরেছে, আর এই বিপদে আমাদের ফেলে গেছে। কুরতুবী শুরু করেন অন্য জায়গা থেকে। তিনি বলেন, ওরা ধ্বংস হয়ে গেছে, আমাদের ছেড়ে চলে গেছে, আযাবের মধ্যে আমাদের ফেলে রেখে গেছে। শব্দটা তিনি নেন আরবির এক চলতি কথা থেকে: পানি দুধে হারিয়ে গেছে, মানে আড়াল হয়ে গেছে। কথাটা বুঝিয়ে বলা আছে ৩২:১০ আয়াতের আলোচনায়, যেখানে একই ক্রিয়া এসেছে মাটিতে হারিয়ে যাওয়া দেহের কথায়।"
+          },
+          {
+            "en": "Al-Qurtubi adds a second sense under the words it has been said: they have come to be where we cannot find them. Al-Baghawi puts it in the speakers' own voice: we have lost them, and we do not see them. Al-Muyassar has them say that the gods are absent from our eyes and have not benefited us in anything. So one short verb is heard as desertion, as perishing and as disappearance. The same two words are the answer given to the angels in 7:37, and the reflection there sets out how they were read in that place.",
+            "bn": "'বলা হয়েছে' বলে কুরতুবী আরেকটা অর্থও আনেন: ওরা এমন অবস্থায় চলে গেছে যে আমরা ওদের খুঁজে পাচ্ছি না। বাগাভী কথাটা বলেন তাদেরই মুখ দিয়ে: আমরা ওদের হারিয়েছি, ওদের দেখতে পাচ্ছি না। মুয়াসসারের ভাষ্যে তারা বলে, ওরা আমাদের চোখের আড়ালে চলে গেছে, আমাদের কোনো উপকারই করেনি। ছোট্ট একটা ক্রিয়া তাই শোনা যায় তিনভাবে: ফেলে যাওয়া, ধ্বংস হওয়া, উধাও হওয়া। ৭:৩৭ আয়াতে ফেরেশতাদের দেওয়া জবাবেও ঠিক এই দুটি শব্দ আছে। সেখানে শব্দ দুটি কীভাবে বোঝা হয়েছে, তা আছে সেই আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Out of Sight, Out of Use",
+          "bn": "চোখের আড়ালে, কাজেরও বাইরে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an explains in what sense the partners have disappeared: the speakers do not see them around. The idols and devils they used to worship might still be lying somewhere in a corner of Jahannam. It counts their being there as proved from other verses, and gives 21:98 as an example, where the idolaters are told that they and what they worship besides Allah are the fuel of Hell. On this reading the answer reports only what the speakers can see. The words of 21:98 have their own reflection.",
+            "bn": "শরীকেরা কোন অর্থে উধাও, মাআরিফুল কুরআন তা বুঝিয়ে দেয়: বক্তারা আশপাশে ওদের দেখতে পাচ্ছে না। যেসব মূর্তি আর শয়তানের ইবাদত তারা করত, সেগুলো হয়তো জাহান্নামেরই কোনো কোণে পড়ে আছে। ওদের সেখানে থাকাটা এ তাফসীর অন্য আয়াত থেকে প্রমাণিত বলে ধরে। উদাহরণ দেয় ২১:৯৮, যেখানে মুশরিকদের বলা হয়েছে, তারা আর আল্লাহকে ছেড়ে যাদের ইবাদত করে তারা জাহান্নামের জ্বালানি। এ ব্যাখ্যায় জবাবটা শুধু জানায়, বক্তারা কী দেখছে। ২১:৯৮ আয়াতের কথাগুলো নিয়ে আলাদা আলোচনা আছে।"
+          },
+          {
+            "en": "As-Sa'di goes past the question of place. They were absent and did not come, he says, and even if they had come, they would have been of no use. Ibn Kathir's gloss carries the same weight: they went away and did not benefit us. So distance is not the heart of the matter. An idol within arm's reach would have left them exactly where they were. We set 40:43 beside this; the link is ours. There a believing man tells Pharaoh's people, while they can still act on it, that what they invite him to has no response to a supplication, in this world or in the Hereafter.",
+            "bn": "সা'দী জায়গার প্রশ্ন ছাড়িয়ে যান। তিনি বলেন, ওরা অনুপস্থিত, আসেনি। আর এলেও কোনো কাজে লাগত না। ইবন কাসীরের ব্যাখ্যাতেও একই কথার ভার: ওরা চলে গেছে, আমাদের কোনো উপকার করেনি। তাই দূরত্বটা আসল কথা নয়। মূর্তি হাতের নাগালে থাকলেও তারা যেখানে ছিল সেখানেই থাকত। এর পাশে আমরা রাখছি ৪০:৪৩। এ যোগসূত্র আমাদের। সেখানে একজন মুমিন ফিরআউনের লোকদের বলেন, যখন কথাটা কাজে লাগানোর সময় ছিল: তোমরা আমাকে যার দিকে ডাকছ, দুনিয়ায় বা আখিরাতে কোথাও ডাকে সাড়া দেওয়ার কিছু তার নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rather, We Called on Nothing",
+          "bn": "না, আমরা কাউকেই ডাকতাম না"
+        },
+        "p": [
+          {
+            "en": "Bal lam nakun nad'u min qablu shay'an: rather, we did not use to call on anything before. The small word bal turns the answer around. At-Tabari spells out the turn, again under 40:73: rather, they did not stray from us; but before this, in the world, we did not call on anything, meaning that we did not worship anything. On his wording the second sentence takes back the first. What was never called on cannot have wandered off. He stops there, and does not say whether the speakers are lying or admitting something.",
+            "bn": "বাল লাম নাকুন নাদঊ মিন কাবলু শাইআ: না, আগে আমরা কোনো কিছুকেই ডাকতাম না। 'বাল' ছোট্ট শব্দ, কিন্তু জবাবটাকে ঘুরিয়ে দেয়। কীভাবে ঘোরে, তাবারী তা খুলে বলেন, এটাও ৪০:৭৩ আয়াতের তাফসীরেই: না, ওরা আমাদের কাছ থেকে হারায়নি। আসলে এর আগে দুনিয়ায় আমরা কিছুকে ডাকতামই না, অর্থাৎ কিছুর ইবাদত করতাম না। তাঁর ভাষ্যে দ্বিতীয় বাক্যটা প্রথমটাকে ফিরিয়ে নেয়। যাকে কখনো ডাকাই হয়নি, তার হারিয়ে যাওয়ার প্রশ্নও ওঠে না। তাবারী এখানেই থামেন। বক্তারা মিথ্যা বলছে, না কিছু স্বীকার করছে, তা তিনি বলেন না।"
+          },
+          {
+            "en": "Ibn Kathir does say. They denied their worship, he writes, and he sets beside this verse 6:23, where the idolaters swear by Allah, our Lord, that they were not associators. Al-Baghawi lists the same view first, under it has been said: they denied. As-Sa'di introduces the words with then they denied, but goes on to weigh what they meant. Denial is one possibility he allows, and he supplies the motive: they supposed that the denial would benefit them and do them some good. How anyone could lie in such a place, and what became of that oath, is the subject of the reflection on 6:23.",
+            "bn": "ইবন কাসীর সেটা বলেন। তাঁর কথায়, তারা নিজেদের ইবাদত অস্বীকার করেছে। এ আয়াতের পাশে তিনি রাখেন ৬:২৩, যেখানে মুশরিকরা আমাদের রব আল্লাহর কসম বলে দাবি করে, তারা মুশরিক ছিল না। বাগাভীও 'বলা হয়েছে' বলে এ মতটাই আগে আনেন: তারা অস্বীকার করেছে। সা'দী কথাটা শুরু করেন 'তারপর তারা অস্বীকার করল' বলে, তবে এরপর ওজন করেন তারা কী বোঝাতে চেয়েছে। অস্বীকার তাঁর কাছে একটা সম্ভাবনা, আর তার কারণটাও তিনি বলেন: তারা ভেবেছিল অস্বীকার করলে তাদের লাভ হবে, কাজে আসবে। অমন জায়গায় কেউ মিথ্যা বলে কীভাবে, আর সেই কসমের পরিণতি কী হলো, সে আলোচনা আছে ৬:২৩ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or an Error Finally Owned",
+          "bn": "নাকি শেষমেশ ভুল মেনে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi reads the same words the other way, and sets the first reading aside. This is not a denial that they worshipped the idols, he says; it is an acknowledgement that their worship of the idols was false. He glosses shay'an, anything, as a thing that neither sees nor hears, neither harms nor benefits. The second view in al-Baghawi is close to his: we did not use to call on anything that benefits and harms. In al-Muyassar, too, they acknowledge that they were in ignorance about their affair, and that their worship was void and worth nothing.",
+            "bn": "একই কথা কুরতুবী পড়েন উল্টো দিক থেকে, আর প্রথম অর্থটা সরিয়ে রাখেন। তিনি বলেন, এটা মূর্তিপূজা অস্বীকার করা নয়। এটা মেনে নেওয়া যে তাদের মূর্তিপূজা বাতিল ছিল। 'শাইআ', অর্থাৎ কোনো কিছু, এ শব্দের ব্যাখ্যায় তিনি বলেন: এমন জিনিস যা দেখে না, শোনে না, ক্ষতিও করে না, উপকারও করে না। বাগাভীর আনা দ্বিতীয় মতটা এর কাছাকাছি: উপকার বা ক্ষতি করতে পারে এমন কিছুকে আমরা ডাকতাম না। মুয়াসসারেও তারা স্বীকার করে যে নিজেদের ব্যাপারে তারা অজ্ঞতার মধ্যে ছিল, আর তাদের সেই ইবাদত ছিল বাতিল, যার কোনো দামই নেই।"
+          },
+          {
+            "en": "As-Sa'di weighs both readings and calls this the more apparent. What they mean, he says, is to affirm that the divinity of what they worshipped was false, that Allah has no partner in reality, and that they were astray and mistaken in worshipping something with no divinity in it. Heard this way, the sentence says at last what the messengers had said all along. But it is spoken from inside the punishment. How late that is, and what 40:84 and 40:85 say of faith declared at the sight of punishment, is told in the reflection on 40:70.",
+            "bn": "সা'দী দুটো অর্থই ওজন করেন, আর এটাকেই বেশি স্পষ্ট বলেন। তাঁর মতে তারা বোঝাতে চায়: যাদের ইবাদত করত তাদের উপাস্য হওয়াটাই মিথ্যা ছিল, বাস্তবে আল্লাহর কোনো শরীক নেই, আর যার মধ্যে উপাস্য হওয়ার কিছুই নেই তার ইবাদত করে তারা পথ হারিয়েছিল, ভুল করেছিল। এভাবে শুনলে রসূলরা এতদিন যা বলে এসেছেন, বাক্যটা অবশেষে সেটাই বলে। কিন্তু বলা হচ্ছে আযাবের ভেতর থেকে। তখন যে কত দেরি হয়ে গেছে, আর শাস্তি দেখে আনা ঈমান নিয়ে ৪০:৮৪ ও ৪০:৮৫ কী বলে, তা আছে ৪০:৭০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "I Was Not Doing Anything",
+          "bn": "'আমি তো কিছুই করছিলাম না'"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi keeps a third explanation, from al-Husayn ibn al-Fadl. The meaning, he says, is: we did not use to do anything before; that is, our worship of them was lost. He compares it to ordinary speech, in which someone whose work has come to nothing says, I was not doing anything. As we understand the comparison, such a person does not deny having worked. The work was done, but nothing is left to show for it, and so it is spoken of as nothing.",
+            "bn": "বাগাভী তৃতীয় একটি ব্যাখ্যা রাখেন, হুসাইন ইবনুল ফাদলের কাছ থেকে। তাঁর মতে অর্থটা হলো: আগে আমরা কিছুই করতাম না, অর্থাৎ ওদের যে ইবাদত করেছি তা বরবাদ হয়ে গেছে। তিনি মিলিয়ে দেখান মানুষের রোজকার কথার সঙ্গে। যার কাজ নষ্ট হয়ে গেছে, সে বলে, আমি তো কিছুই করছিলাম না। তুলনাটা আমরা যেভাবে বুঝি, এমন মানুষ কাজ করার কথা অস্বীকার করছে না। কাজটা হয়েছে, কিন্তু দেখানোর মতো কিছু বাকি নেই, তাই মুখে সেটা 'কিছুই না' হয়ে যায়।"
+          },
+          {
+            "en": "This article takes no side between the three. On the first, which Ibn Kathir gives, the speakers hide what they did. On the second, which al-Qurtubi and al-Muyassar give and as-Sa'di finds more apparent, they say what it was worth. On the third, from al-Husayn ibn al-Fadl, they say what became of it. Al-Baghawi sets all three side by side and does not choose. At-Tabari reads the words as correcting the first answer, and he is not counted here with any of the three.",
+            "bn": "এ তিনটির মধ্যে এ লেখা কোনো পক্ষ নেয় না। প্রথম অর্থটা ইবন কাসীরের: তারা যা করেছে তা লুকায়। দ্বিতীয়টা কুরতুবী আর মুয়াসসারের, সা'দীর কাছেও এটাই বেশি স্পষ্ট: তারা বলে, তার দাম কতটুকু ছিল। তৃতীয়টা হুসাইন ইবনুল ফাদলের: তারা বলে, তার কী দশা হলো। বাগাভী তিনটিকেই পাশাপাশি রাখেন, কোনোটা বেছে নেন না। তাবারী কথাটাকে পড়েন প্রথম জবাবের সংশোধন হিসেবে। এ তিনটির কোনোটির সঙ্গেই তাঁকে এখানে ধরা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Root, Two Kinds of Loss",
+          "bn": "এক ধাতু, দুই রকম হারানো"
+        },
+        "p": [
+          {
+            "en": "Kadhalika yudillu Allahu al-kafirin: thus does Allah lead the disbelievers astray. The verb comes from the same root as dallu, and at-Tabari explains the one through the other. As He made these people lose their gods and idols, when what they used to worship in the world strayed from them in Hell, so He leads those who disbelieve in Him away from Himself, from His mercy and from His worship. Al-Baghawi says briefly: as He led these astray. Al-Qurtubi widens it: as was done with these, so it is done with every disbeliever.",
+            "bn": "কাযালিকা ইউদিল্লুল্লাহুল কাফিরীন: এভাবেই আল্লাহ কাফিরদের পথহারা করেন। এ ক্রিয়া আর 'দাল্লূ' একই ধাতুর, আর তাবারী একটিকে বোঝান অন্যটি দিয়ে। দুনিয়ায় তারা যাদের ইবাদত করত, জাহান্নামে তারা তাদের কাছ থেকে হারিয়ে গেছে। আল্লাহ যেমন এদের থেকে এদের উপাস্য আর মূর্তিদের হারিয়ে দিয়েছেন, তেমনি যারা তাঁকে অস্বীকার করে তাদের তিনি দূরে সরিয়ে দেন তাঁর কাছ থেকে, তাঁর রহমত আর তাঁর ইবাদত থেকে। বাগাভী সংক্ষেপে বলেন: যেমন এদের পথহারা করেছেন। কুরতুবী কথাটা ছড়িয়ে দেন: এদের সঙ্গে যা করা হলো, প্রত্যেক কাফিরের সঙ্গেই তা করা হয়।"
+          },
+          {
+            "en": "At-Tabari then says what this leaves them without: He does not have mercy on them, so as to save them from the Fire, nor does He come to their aid, so as to lighten the affliction they are in. The verb for coming to someone's aid is the same that he used on the question in 40:73. There the gods were looked for, that they might bring aid; here no aid comes from Allah either. Joining his two comments is our step. So is the link to 40:34, whose last clause opens with this verse's words, kadhalika yudillu Allah, and names whoever is a transgressor and a doubter.",
+            "bn": "এতে তারা কী হারায়, তাবারী এরপর তা বলেন। আল্লাহ তাদের উপর রহম করেন না যে আগুন থেকে বাঁচাবেন। তাদের সাহায্যেও আসেন না যে তাদের বিপদ একটু হালকা করবেন। সাহায্যে আসার এই ক্রিয়াটাই তিনি ৪০:৭৩ আয়াতের প্রশ্নের ব্যাখ্যায় এনেছিলেন। সেখানে খোঁজা হচ্ছিল উপাস্যদের, এসে সাহায্য করুক। এখানে আল্লাহর কাছ থেকেও কোনো সাহায্য আসে না। তাঁর দুটি কথাকে এভাবে জোড়া দেওয়া আমাদের কাজ। পরের যোগসূত্রটাও আমাদের: ৪০:৩৪ আয়াতের শেষ অংশও শুরু হয় এ আয়াতের কথায়, কাযালিকা ইউদিল্লুল্লাহ, আর সেখানে বলা হয়েছে তার কথা, যে সীমালঙ্ঘনকারী ও সন্দেহপোষণকারী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "So Clear They Say It Themselves",
+          "bn": "এত স্পষ্ট যে নিজেরাই বলে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di takes the word thus in another direction. For him it points back to the straying they lived in while they were in the world, a straying plain to everyone, so plain that they themselves affirm its falsehood on the Day of Resurrection. That is why he counts this closing clause as evidence that their answer is an admission. On that Day, he says, the meaning of another verse becomes clear to them: those who call on partners besides Allah follow nothing but assumption (10:66).",
+            "bn": "'এভাবেই' কথাটা সা'দী নেন অন্য দিকে। তাঁর কাছে এটা ফিরে যায় দুনিয়ার সেই গোমরাহির দিকে, যার মধ্যে তারা দিন কাটিয়েছে। সে গোমরাহি সবার কাছেই স্পষ্ট। এত স্পষ্ট যে কিয়ামতের দিন তারা নিজেরাই মেনে নেয়, তা বাতিল ছিল। এ কারণেই তিনি আয়াতের এ শেষ অংশকে দলিল ধরেন যে তাদের জবাবটা স্বীকারোক্তি। তিনি বলেন, সেদিন তাদের কাছে আরেকটি আয়াতের অর্থ পরিষ্কার হয়ে যায়: যারা আল্লাহকে ছেড়ে শরীকদের ডাকে, তারা শুধু ধারণার পেছনেই চলে (১০:৬৬)।"
+          },
+          {
+            "en": "He brings two more verses in support. In 35:14, on the Day of Resurrection those who were called on will deny your associating them with Allah. In 46:5 the question is who is further astray than whoever calls, besides Allah, on those who will not answer him until the Day of Resurrection. Each of the three verses he chose contains the verb of calling, the same verb the speakers use here, nad'u. That is our observation, not his. The reflections on 10:66 and 46:5 treat two of them at length.",
+            "bn": "সমর্থনে তিনি আরও দুটি আয়াত আনেন। ৩৫:১৪ আয়াতে আছে, যাদের ডাকা হতো, কিয়ামতের দিন তারা তোমাদের এই শরীক করাকে অস্বীকার করবে। ৪৬:৫ আয়াতের প্রশ্ন: তার চেয়ে বড় পথহারা কে, যে আল্লাহকে ছেড়ে এমন কাউকে ডাকে যে কিয়ামত পর্যন্ত তার ডাকে সাড়া দেবে না? তাঁর বেছে নেওয়া তিনটি আয়াতেই ডাকার ক্রিয়াটি আছে। এখানে বক্তাদের মুখেও সেই ক্রিয়া, 'নাদঊ'। এটা আমাদের চোখে পড়া কথা, তাঁর বলা নয়। এর দুটি নিয়ে বিস্তারিত আছে ১০:৬৬ ও ৪৬:৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Anyone Asks Me Where",
+          "bn": "কেউ 'কোথায়' জিজ্ঞেস করার আগে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: people who denied the Book and the messengers' message, as 40:70 says, who set up partners with Allah, and who are now answering from the Fire. It licenses nothing against any living person or community. Nobody may look at a neighbour, a family or a people and decide that this answer will be theirs. The judgement here is Allah's alone. None of the commentaries read here attaches a hadith to the verse, so none is offered.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতে যাদের কথা আছে, আয়াত শুধু তাদেরই বর্ণনা দেয়: ৪০:৭০ আয়াতের ভাষায় যারা কিতাব আর রসূলদের বাণীকে মিথ্যা বলেছে, আল্লাহর সঙ্গে শরীক বানিয়েছে, আর এখন আগুন থেকে জবাব দিচ্ছে। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। প্রতিবেশী, কোনো পরিবার বা কোনো জাতির দিকে তাকিয়ে কেউ ঠিক করে দিতে পারে না যে এ জবাব তাদেরই হবে। এখানে বিচার একমাত্র আল্লাহর। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে হাদীস যুক্ত করেনি, তাই আনাও হলো না।"
+          },
+          {
+            "en": "What remains is a question about my own calling. This surah also carries an open invitation: your Lord says, call upon Me, I will respond to you (40:60), and then, call upon Him, making the religion sincerely His (40:65). The speakers of 40:74 learn that what they called on could not come, and they learn it where nothing can be changed. A reader can learn it this evening. Before anyone asks me where my supports have gone, I can take my need to the One who has promised an answer.",
+            "bn": "বাকি থাকে আমার নিজের ডাক নিয়ে একটা প্রশ্ন। এ সূরাতেই একটা খোলা দাওয়াতও আছে: তোমাদের রব বলেন, আমাকে ডাকো, আমি সাড়া দেব (৪০:৬০)। তারপর: তাঁকে ডাকো, দ্বীনকে খাঁটিভাবে তাঁরই জন্য রেখে (৪০:৬৫)। ৪০:৭৪ আয়াতের বক্তারা জানল, যাদের ডাকত তাদের আসার সাধ্যই নেই। জানল এমন জায়গায়, যেখানে আর কিছু বদলানো যায় না। পাঠক তা জেনে নিতে পারেন আজ সন্ধ্যাতেই। আমার ভরসাগুলো কোথায় গেল, কেউ তা জিজ্ঞেস করার আগেই আমার প্রয়োজনটা নিয়ে যেতে পারি তাঁর কাছে, যিনি সাড়া দেওয়ার ওয়াদা করেছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "40:75": {
     "sections": [
       {

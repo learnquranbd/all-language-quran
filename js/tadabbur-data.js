@@ -69643,6 +69643,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Qur'an reached you through a messenger who held nothing back and could be trusted with all of it. Receive it fully, and share what you know openly and honestly.",
     "lessonBn": "কুরআন আপনার কাছে এসেছে এমন এক রাসূলের হাত ধরে, যিনি কিছুই আটকে রাখেননি, আর যাঁর উপর পুরোটার ভরসা করা যায়। একে পুরোপুরি গ্রহণ করুন, আর নিজে যা জানেন তা খোলা মনে, সততার সঙ্গে অন্যকে জানান।"
+  },
+  "40:74": {
+    "reflectionEn": "The question has been asked: where are the ones you used to set beside Allah? The answer comes in two short sentences. They have strayed from us. No, we were not calling on anything before. Some hear a denial in the second, some a late admission that what they called on was nothing at all. Either way, the partners bring them no help. I read this while my own calling is still going on. In fear or in need, some name or some hope rises first in me. Would it still be there if everything else were gone? The answer in this verse came when it could change nothing. Mine can still change where I turn tonight.",
+    "reflectionBn": "প্রশ্নটা করা হয়ে গেছে: আল্লাহর পাশে যাদের বসাতে, তারা কোথায়? জবাব আসে ছোট দুটি বাক্যে। ওরা আমাদের কাছ থেকে হারিয়ে গেছে। না, আগে আমরা কোনো কিছুকেই ডাকতাম না। দ্বিতীয় বাক্যে কেউ শোনেন অস্বীকার। কেউ শোনেন দেরিতে আসা স্বীকারোক্তি, যাদের ডাকতাম তারা আসলে কিছুই ছিল না। যেটাই হোক, শরীকেরা তাদের কোনো সাহায্যে আসে না। আমি আয়াতটা পড়ছি এমন সময়ে, যখন আমার নিজের ডাকাডাকি এখনো চলছে। ভয়ে বা প্রয়োজনে কোনো একটা নাম, কোনো একটা ভরসা আমার মনে সবার আগে আসে। বাকি সব চলে গেলেও কি সেটা থাকবে? এ আয়াতের জবাব এসেছে এমন সময়ে, যখন তা দিয়ে আর কিছু বদলায় না। আমার জবাব আজ রাতেও বদলে দিতে পারে, আমি কার দিকে ফিরব।",
+    "pointsEn": [
+      "When fear comes suddenly, whose name or what plan rises in me before I turn to Allah?",
+      "Which support in my life do I treat as if it could never be missing when I need it?",
+      "Is there an effort I have poured years into that I would one day have to call nothing?",
+      "When I am asked about a wrong I did, do I hide it, or say honestly what it was?",
+      "What one need will I take to Allah tonight before I take it to anyone else?"
+    ],
+    "pointsBn": [
+      "হঠাৎ ভয় পেলে আল্লাহর দিকে ফেরার আগে কার নাম বা কোন ফন্দি আমার মনে আসে?",
+      "জীবনের কোন ভরসাটাকে আমি এমনভাবে দেখি, যেন দরকারের সময় সেটা না থাকার কথাই ওঠে না?",
+      "এমন কোনো চেষ্টায় কি বছরের পর বছর ঢেলে দিচ্ছি, যাকে একদিন 'কিছুই না' বলতে হবে?",
+      "আমার কোনো অন্যায় নিয়ে কেউ জিজ্ঞেস করলে আমি কি তা লুকাই, নাকি যা ছিল সৎভাবে তা-ই বলি?",
+      "কোন প্রয়োজনটা আজ রাতে আর কারও কাছে নেওয়ার আগে আল্লাহর কাছে নিয়ে যাব?"
+    ],
+    "lessonEn": "Give your calling and your worship to Allah alone while you still can, because whatever is called on besides Him will be missing at the hour it is needed most.",
+    "lessonBn": "সময় থাকতেই আপনার ডাক আর ইবাদত শুধু আল্লাহর জন্য রাখুন। তাঁকে ছেড়ে যাকেই ডাকা হোক, সবচেয়ে দরকারের মুহূর্তে তাকে পাওয়া যাবে না।"
   }
 };
 
