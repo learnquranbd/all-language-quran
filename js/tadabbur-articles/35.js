@@ -2371,6 +2371,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "35:35": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Same Breath Continues",
+          "bn": "একই নিঃশ্বাসের বাকি কথা"
+        },
+        "p": [
+          {
+            "en": "Al-ladhi ahallana: He who has settled us. The verse opens with who, because it is not a new statement. It is the second half of what the people of Paradise begin saying in 35:34, where they praise Allah for taking grief away and call their Lord Forgiving and Appreciative. At-Tabari joins the two verses as he explains them, reading straight from the first into the second: our Lord is Forgiving, Appreciative, who has settled us in the home of staying. He hears it all as the words of those who have been admitted to the Garden. The first half is told in the reflection on 35:34.",
+            "bn": "আল্লাযী আহাল্লানা: যিনি আমাদের বসবাস করিয়েছেন। আয়াতটি শুরু হয়েছে 'যিনি' দিয়ে, কারণ এখানে নতুন কোনো কথা শুরু হচ্ছে না। জান্নাতবাসীরা ৩৫:৩৪ আয়াতে যা বলতে শুরু করেছিল, এ তারই বাকি অংশ। সেখানে তারা দুঃখ দূর করার জন্য আল্লাহর প্রশংসা করে, আর নিজেদের রবকে বলে গাফূর ও শাকূর। তাবারী ব্যাখ্যা করতে গিয়ে দুই আয়াতকে এক টানে পড়েন: আমাদের রব ক্ষমাশীল, গুণগ্রাহী, যিনি আমাদের থাকার ঘরে নামিয়েছেন। তাঁর কাছে পুরোটাই তাদের কথা, যাদের জান্নাতে প্রবেশ করানো হয়েছে। প্রথম অংশের আলোচনা আছে ৩৫:৩৪ আয়াতের ভাবনায়।"
+          },
+          {
+            "en": "In fourteen Arabic words they name one gift and two absences. The gift is a home. The absences are nasab and lughub, two words for being worn out, and each is denied in a full clause of its own: la yamassuna fiha, it does not touch us in it, said once and then said again. The commentators spend their notes on exactly these points: what kind of settling this is, why the home is called al-muqama, what min fadlihi, out of His bounty, says about our deeds, and what the two words for tiredness mean.",
+            "bn": "আরবিতে মাত্র চৌদ্দটি শব্দ। তাতে তারা একটি দানের কথা বলে, আর বলে দুটি জিনিস না থাকার কথা। দানটি হলো ঘর। যে দুটি নেই, তা হলো নাসাব ও লুগূব, দুটোই ক্লান্তির শব্দ। প্রতিটির জন্য আলাদা পূর্ণ বাক্য এসেছে: লা ইয়ামাসসুনা ফীহা, সেখানে তা আমাদের স্পর্শ করে না। কথাটি একবার বলা হয়েছে, তারপর আবার। তাফসীরকারদের আলোচনাও ঠিক এই জায়গাগুলোতে: এ কেমন বসবাস, ঘরটির নাম কেন আল-মুকামা, মিন ফাদলিহি বা 'তাঁর অনুগ্রহে' কথাটি আমাদের আমল সম্পর্কে কী বলে, আর ক্লান্তির শব্দ দুটির অর্থ কী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Set Down, Not Passing Through",
+          "bn": "পথিকের থামা নয়, থিতু হওয়া"
+        },
+        "p": [
+          {
+            "en": "Ahallana is glossed almost identically by several commentators. At-Tabari, al-Baghawi and al-Muyassar each explain it with the verb anzala: He set us down there. On its own that might sound like a traveller's halt, so as-Sa'di says which kind of alighting he means: the alighting of one who settles and stays, hulul wa istiqrar, not the alighting of one who passes through and takes heed, ma'bar wa i'tibar. The second half of his sentence describes a road, the first half describes a home. The speakers in this verse have finished with roads.",
+            "bn": "আহাল্লানা শব্দটি কয়েকজন তাফসীরকার প্রায় একইভাবে ব্যাখ্যা করেন। তাবারী, বাগাভী ও মুয়াসসার তিনজনই আনযালা ক্রিয়াটি আনেন: তিনি আমাদের সেখানে নামিয়েছেন। শুধু এটুকু শুনলে মনে হতে পারে কোনো মুসাফিরের যাত্রাবিরতি। তাই সা'দী বলে দেন কেমন নামা: হুলূল ওয়া ইসতিকরার, অর্থাৎ নেমে থিতু হয়ে যাওয়া। মা'বার ওয়া ই'তিবার নয়, অর্থাৎ পার হতে হতে শিক্ষা নেওয়ার জন্য নামা নয়। তাঁর বাক্যের শেষ অংশে আছে পথের ছবি, প্রথম অংশে ঘরের। এ আয়াতে যারা কথা বলছে, তাদের পথ চলা শেষ।"
+          },
+          {
+            "en": "Notice also who does the settling. They do not say, we arrived, or, we have come home. Allah is the one who acts, and they are the ones acted upon, the small na at the end of the verb: us. Ibn Kathir's paraphrase leans the same way. They are saying: He who gave us this rank and this station from His bounty, His favour and His mercy. Every word there puts the giving on one side. After a life of effort, the people of the Garden describe the end of their journey as something done for them.",
+            "bn": "আরও দেখুন, থিতু করার কাজটি কে করছেন। তারা বলে না, আমরা পৌঁছেছি, কিংবা আমরা ঘরে ফিরেছি। কাজটি আল্লাহর, আর তারা সেই কাজের পাত্র। ক্রিয়ার শেষে ছোট্ট 'না' অংশটির মানে 'আমাদের'। ইবন কাসীরের ভাষ্যও সেদিকেই যায়। তারা যেন বলছে: যিনি নিজ অনুগ্রহে, দয়ায় ও রহমতে আমাদের এই মর্যাদা আর এই স্থান দিয়েছেন। এখানে প্রতিটি শব্দ দেওয়ার কাজটিকে এক পক্ষেই রাখে। সারা জীবন চেষ্টার পর জান্নাতবাসীরা সফরের শেষটুকুর কথা বলে এভাবে যে, কেউ একজন তাদের জন্য তা করে দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Kind of Staying",
+          "bn": "কেমন সেই থাকা"
+        },
+        "p": [
+          {
+            "en": "Why this name for Paradise? At-Tabari answers with a point of vowelling. When the first letter of al-muqama has a damma, as it does here, the word comes from iqama, staying. With a fatha it would belong to an assembly, or the place where one stands, and he quotes a line of poetry for that use. So dar al-muqama is the home of staying, one that is never exchanged for another and never left. He then passes on Qatada's gloss of the phrase, as short as it could be: they have stayed, so they do not move.",
+            "bn": "জান্নাতের এ নাম কেন? তাবারী জবাব দেন একটি হরকত ধরে। আল-মুকামা শব্দের প্রথম অক্ষরে পেশ হলে, যেমন এখানে আছে, শব্দটি আসে ইকামা থেকে, যার অর্থ থাকা। যবর হলে তা বোঝাত মজলিস, কিংবা দাঁড়ানোর জায়গা। সেই ব্যবহারের পক্ষে তিনি কবিতার একটি লাইনও আনেন। তাই দারুল মুকামা হলো থাকার ঘর, যে ঘর বদলাতে হয় না, ছেড়েও যেতে হয় না। এরপর তিনি কাতাদার ব্যাখ্যা শোনান, যার চেয়ে ছোট করে বলা কঠিন: তারা থেকে গেছে, তাই আর সরে না।"
+          },
+          {
+            "en": "As-Sa'di hears two things in the name: the home where staying lasts, and the home where people want to stay, because its good things are many, its joys keep coming in turn and what clouds them is gone. The second matters, since a place can be permanent and still be tiresome. Ibn Kathir raises that very thought at 18:108: it could be imagined that a person who lives somewhere always will grow bored of it, so Allah tells us that they choose no move away. Ma'arif al-Qur'an adds, on our verse, that there is no danger of being expelled at any time.",
+            "bn": "সা'দী এ নামে দুটি কথা শোনেন। এক, যে ঘরে থাকা চিরকাল চলে। দুই, যে ঘরে মানুষ থাকতে চায়, কারণ সেখানে কল্যাণ অনেক, আনন্দ আসে একের পর এক, আর আনন্দ মলিন করার মতো কিছু থাকে না। দ্বিতীয় কথাটি জরুরি, কারণ স্থায়ী জায়গাও একঘেয়ে হতে পারে। ১৮:১০৮ আয়াতে ইবন কাসীর ঠিক এ ভাবনাটাই তোলেন: কেউ ভাবতে পারে, এক জায়গায় সবসময় থাকলে মানুষের বিরক্তি ধরে যায়। তাই আল্লাহ জানিয়ে দেন, তারা সেখান থেকে সরে যাওয়া বেছে নেয় না। আর আমাদের আয়াতে মাআরিফুল কুরআন যোগ করে, সেখান থেকে কখনো বের করে দেওয়ার ভয়ও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They Name Only the Bounty",
+          "bn": "তারা শুধু অনুগ্রহের নাম নেয়"
+        },
+        "p": [
+          {
+            "en": "Min fadlihi, out of His bounty, is how the speakers explain their being there. As-Sa'di is direct: by His bounty to us and His generosity, not by our deeds; were it not for His bounty, we would not have reached what we have reached. Ibn Kathir has them say that their deeds were not equal to this. He supports it with a hadith from the Sahih in which the Prophet ﷺ says that no one's deeds bring him into Paradise, himself included, unless Allah covers him with mercy. Al-Bukhari records it (5673), and its wording is given in the reflection on 3:136.",
+            "bn": "মিন ফাদলিহি, তাঁর অনুগ্রহে। নিজেরা কীভাবে সেখানে এল, এ কথাতেই তারা তা বুঝিয়ে দেয়। সা'দী সোজাসুজি বলেন: আমাদের উপর তাঁর অনুগ্রহ ও দানে, আমাদের আমলের জোরে নয়। তাঁর অনুগ্রহ না থাকলে আমরা যেখানে পৌঁছেছি, সেখানে পৌঁছাতাম না। ইবন কাসীরের ভাষ্যে তারা বলে, আমাদের আমল এর সমান ছিল না। তিনি সহীহ থেকে একটি হাদীস আনেন। সেখানে নবী ﷺ জানান, কারও আমল তাকে জান্নাতে নেবে না, তাঁকেও না, যদি না আল্লাহ রহমতে ঢেকে নেন। বুখারী তা বর্ণনা করেছেন (৫৬৭৩), আর তার পুরো ভাষ্য আছে ৩:১৩৬ আয়াতের ভাবনায়।"
+          },
+          {
+            "en": "Yet the same comment does not make deeds worthless. A few lines later Ibn Kathir quotes 69:24, said to the people of the Garden: eat and drink in ease for what you sent ahead in the days gone by. He sets the two near each other and does not stop to explain how they fit. A reader can at least notice who is speaking in each. In 69:24 the deeds are mentioned to them. In 35:35, where they speak for themselves, they mention only the bounty. There is a courtesy in that: let Allah name what we did, and let us name what He gave.",
+            "bn": "তবে এ ব্যাখ্যা আমলকে মূল্যহীন করে দেয় না। কয়েক লাইন পরেই ইবন কাসীর ৬৯:২৪ আয়াত আনেন, যা জান্নাতবাসীদের বলা হবে: বিগত দিনগুলোতে যা আগে পাঠিয়েছ, তার বিনিময়ে তৃপ্তি নিয়ে খাও ও পান করো। দুটি কথা তিনি কাছাকাছি রাখেন, কীভাবে মেলে তা আর খুলে বলেন না। পাঠক অন্তত খেয়াল করতে পারেন, কোথায় কে কথা বলছে। ৬৯:২৪ আয়াতে আমলের কথা তাদের শোনানো হচ্ছে। আর ৩৫:৩৫ আয়াতে তারা যখন নিজেরা বলে, তখন শুধু অনুগ্রহের কথাই বলে। এর মধ্যে একটা আদব আছে: আমরা কী করেছি তা আল্লাহ বলুন, আর তিনি কী দিয়েছেন তা আমরা বলি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nasab Beside Lughub",
+          "bn": "নাসাবের পাশে লুগূব"
+        },
+        "p": [
+          {
+            "en": "Nasab and lughub are close in meaning, and the commentators do not divide them in the same way. At-Tabari explains nasab as tiredness and pain, and lughub as toil and exhaustion, al-'ana' wa-l-i'ya'. From Qatada he relays nasab as pain, and from Ibn 'Abbas (RA) lughub as toil, al-'ana'. Al-Baghawi puts that same word, 'ana', on the other side: nasab is toil and hardship, and lughub is the exhaustion that comes from tiredness. Al-Qurtubi gives each a single word: nasab is tiredness and lughub is exhaustion.",
+            "bn": "নাসাব ও লুগূব অর্থে কাছাকাছি, তবে তাফসীরকারেরা দুটিকে একভাবে ভাগ করেন না। তাবারীর ব্যাখ্যায় নাসাব হলো ক্লান্তি ও ব্যথা, আর লুগূব হলো কষ্ট ও অবসাদ, আল-আনা ওয়াল ই'ইয়া। কাতাদা থেকে তিনি বর্ণনা করেন, নাসাব মানে ব্যথা। ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, লুগূব মানে কষ্ট, আল-আনা। বাগাভী এই 'আনা' শব্দটিই রাখেন অন্য পাশে: নাসাব হলো কষ্ট ও পরিশ্রমের ভার, আর লুগূব হলো ক্লান্তি থেকে আসা অবসাদ। কুরতুবী প্রতিটির জন্য এক শব্দ দেন: নাসাব ক্লান্তি, লুগূব অবসাদ।"
+          },
+          {
+            "en": "On al-Baghawi's wording, then, the first is the strain and the second what the strain leaves behind, while at-Tabari has pain in the first and toil in the second. Neither discusses the other's division, and the commentaries read here do not settle it. The words can even stand in for each other. On 50:38, where Allah says that no lughub touched Him in creating the heavens and the earth, at-Tabari relays from Mujahid, and in a report from Ibn 'Abbas (RA), that lughub there means nasab. From Sufyan he relays another sense, sa'ama, being weary of a thing.",
+            "bn": "বাগাভীর কথা ধরলে প্রথমটি হলো খাটুনির চাপ, আর দ্বিতীয়টি সেই চাপের পর যা থেকে যায়। তাবারীর কথায় প্রথমটিতে আছে ব্যথা, দ্বিতীয়টিতে কষ্ট। কেউ অন্যের ভাগ নিয়ে আলোচনা করেন না, আর এখানে পড়া তাফসীরগুলো এর মীমাংসাও দেয় না। শব্দ দুটি একে অন্যের জায়গাতেও বসে। ৫০:৩৮ আয়াতে আল্লাহ বলেন, আসমান ও যমীন সৃষ্টিতে কোনো লুগূব তাঁকে স্পর্শ করেনি। সেখানে তাবারী মুজাহিদ থেকে, আর এক বর্ণনায় ইবন আব্বাস (রাঃ) থেকেও জানান, লুগূব মানে নাসাব। আর সুফিয়ান থেকে বর্ণনা করেন আরেকটি অর্থ, সাআমা, অর্থাৎ কোনো কিছুতে বিরক্তি ধরে যাওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Body Nor Spirit",
+          "bn": "শরীরেও নয়, রূহেও নয়"
+        },
+        "p": [
+          {
+            "en": "If the words overlap, why deny both? Ibn Kathir begins from the overlap: each of the two, he says, is used for tiredness. Then he offers a purpose, and offers it carefully, opening with ka-anna, as if, and closing with Allah knows best. It is as if denying both means that there is no tiredness upon their bodies and none upon their spirits. He does not say which word belongs to which. On his suggestion the repetition is there so that no part of a person is left out.",
+            "bn": "শব্দ দুটির অর্থ যদি মিলেই যায়, তবে দুটিকেই অস্বীকার করা কেন? ইবন কাসীর এই মিল থেকেই শুরু করেন। তিনি বলেন, দুটি শব্দই ক্লান্তি বোঝাতে ব্যবহার হয়। তারপর একটি উদ্দেশ্যের কথা বলেন, বেশ সাবধানে। শুরুতে বলেন কাআন্না, অর্থাৎ যেন, আর শেষে বলেন, আল্লাহই ভালো জানেন। যেন দুটিকেই অস্বীকার করার মানে, তাদের শরীরে কোনো ক্লান্তি নেই, রূহেও নেই। কোন শব্দ কোনটির জন্য, তা তিনি বলেন না। তাঁর এ কথা অনুযায়ী পুনরাবৃত্তির কারণ হলো, মানুষের কোনো অংশই যেন বাদ না পড়ে।"
+          },
+          {
+            "en": "As-Sa'di makes the list longer: no tiredness in their bodies, none in the heart or their powers, and none from the abundance of enjoyment. The last item is striking, because in this life pleasure too can wear people out. He reasons that Allah gives their bodies a complete form of life and prepares for them lasting causes of rest, so that neither fatigue nor weariness, neither worry nor grief, touches them. Ma'arif al-Qur'an, whose English renders the second word as boredom, says that no one there will experience the least fatigue or boredom.",
+            "bn": "সা'দী তালিকাটি আরও লম্বা করেন: শরীরে ক্লান্তি নেই, মনে বা শক্তিতেও নেই, এমনকি অনেক ভোগ করার কারণেও ক্লান্তি আসে না। শেষ কথাটি চোখে পড়ার মতো, কারণ এ জীবনে আনন্দও মানুষকে ক্লান্ত করে ফেলতে পারে। তাঁর যুক্তি হলো, আল্লাহ তাদের শরীরকে দেন পূর্ণাঙ্গ এক জীবন, আর আরামের উপকরণ তাদের জন্য সবসময় তৈরি রাখেন। তাই ক্লান্তি বা অবসাদ, দুশ্চিন্তা বা দুঃখ কিছুই তাদের ছোঁয় না। মাআরিফুল কুরআনের ইংরেজি অনুবাদে দ্বিতীয় শব্দটির অর্থ একঘেয়েমি। সেখানেও বলা হয়েছে, জান্নাতে কেউ সামান্যতম ক্লান্তি বা একঘেয়েমি টের পাবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tiredness Elsewhere in the Qur'an",
+          "bn": "কুরআনের অন্যখানে ক্লান্তির কথা"
+        },
+        "p": [
+          {
+            "en": "The Qur'an uses the first word for tiredness in this life too. In 18:62 Musa (AS) asks for the morning meal and says that they have met nasab on this journey of theirs. In 9:120 nasab is among the things that reach those who go out in the way of Allah, beside thirst and hunger, and the verse says that a righteous deed is written for them by it. So the tiredness that the people of the Garden no longer feel was not always a loss to them. Some of it had been written down in their favour.",
+            "bn": "এ জীবনের ক্লান্তির জন্যও কুরআন প্রথম শব্দটি ব্যবহার করে। ১৮:৬২ আয়াতে মূসা (আঃ) সকালের খাবার চান আর বলেন, এই সফরে তাঁরা নাসাবের মুখে পড়েছেন। ৯:১২০ আয়াতে আল্লাহর পথে যারা বের হয়, তাদের উপর যা যা আসে তার মধ্যে পিপাসা ও ক্ষুধার পাশে নাসাবও আছে। আয়াতটি বলে, এর বদলে তাদের জন্য একটি নেক আমল লেখা হয়। তাই জান্নাতবাসীরা যে ক্লান্তি আর টের পায় না, তা তাদের জন্য সবসময় লোকসান ছিল না। তার কিছু তাদের পক্ষেই লেখা হয়ে গিয়েছিল।"
+          },
+          {
+            "en": "In 15:48 the Qur'an says it of the God-fearing in its own voice: no nasab touches them there, and they will not be put out of it. That verse denies one of the words. This one denies both, and here the residents say it themselves, as people who have found it so. The second word stands in 50:38 with the same verb, to touch: wa ma massana min lughub, and no weariness touched Us. That is said of Allah, like whom there is nothing. The people of the Garden are creatures, and they are kept from weariness by His gift.",
+            "bn": "১৫:৪৮ আয়াতে মুত্তাকীদের সম্পর্কে কুরআন নিজেই কথাটি বলে: সেখানে কোনো নাসাব তাদের স্পর্শ করে না, আর সেখান থেকে তাদের বের করাও হবে না। ওই আয়াতে একটি শব্দ অস্বীকার করা হয়েছে। এখানে দুটিই, আর বলছে বাসিন্দারা নিজেরা, যারা তা নিজেদের জীবনে পেয়েছে। দ্বিতীয় শব্দটি ৫০:৩৮ আয়াতে একই 'স্পর্শ করা' ক্রিয়ার সঙ্গে এসেছে: ওয়া মা মাসসানা মিন লুগূব, কোনো ক্লান্তি আমাকে স্পর্শ করেনি। সে কথা আল্লাহর সম্পর্কে, যাঁর মতো কিছুই নেই। জান্নাতবাসীরা সৃষ্টি, তাঁর দানেই তারা ক্লান্তি থেকে বেঁচে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A House Promised to Khadija",
+          "bn": "খাদীজার জন্য প্রতিশ্রুত ঘর"
+        },
+        "p": [
+          {
+            "en": "The commentaries read here quote no nasab hadith on this verse; Ma'arif al-Qur'an says narrations mention the subject. On 15:48 Ibn Kathir cites a general one from the two Sahihs, worded differently. Al-Bukhari (3820) records from Abu Hurayrah (RA) that Gabriel came to the Prophet ﷺ and said: \"O Allah's Messenger (ﷺ)! This is Khadija coming to you with a dish having meat soup (or some food or drink). When she reaches you, greet her on behalf of her Lord (i.e. Allah) and on my behalf, and give her the glad tidings of having a Qasab palace in Paradise wherein there will be neither any noise nor any fatigue (trouble).\"",
+            "bn": "এখানে পড়া তাফসীরগুলো এ আয়াতে নাসাব নিয়ে কোনো হাদীস উদ্ধৃত করে না। মাআরিফুল কুরআন শুধু বলে, কিছু বর্ণনায় বিষয়টির উল্লেখ আছে। তবে ১৫:৪৮ আয়াতে ইবন কাসীর দুই সহীহ থেকে একটি হাদীস আনেন, ভিন্ন ভাষ্যে। হাদীসটি সাধারণ, এ আয়াতের সঙ্গে বাঁধা নয়। বুখারী (৩৮২০) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, জিবরীল (আঃ) নবী ﷺ-এর কাছে এসে বললেন: \"হে আল্লাহর রাসূল! এই যে খাদীজা আসছেন, তাঁর সঙ্গে একটি পাত্র, তাতে তরকারি, অথবা খাবার, অথবা পানীয়। তিনি আপনার কাছে পৌঁছালে তাঁকে তাঁর রবের পক্ষ থেকে ও আমার পক্ষ থেকে সালাম দেবেন। আর তাঁকে জান্নাতে কাসাবের একটি ঘরের সুসংবাদ দেবেন, যেখানে কোনো হইচই নেই, কোনো ক্লান্তিও নেই।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The Arabic has bayt, a house, and ends la sakhaba fihi wa la nasab: no clamour in it and no nasab, the word of our verse. The report itself does not say why these two things were chosen, and no reason is guessed at here. What it does show is the moment. Khadija (RA) was on her way with food for the Prophet ﷺ, in the middle of an ordinary act of care, when the greeting and the good news were sent to her. The promise of a house without fatigue came while there was still something to carry.",
+            "bn": "আরবিতে শব্দটি বাইত, অর্থাৎ ঘর। শেষে আছে লা সাখাবা ফীহি ওয়া লা নাসাব: তাতে হইচই নেই, নাসাবও নেই। এটি আমাদের আয়াতেরই শব্দ। কেন এই দুটি জিনিসের কথাই বলা হলো, বর্ণনাটিতে তা নেই, তাই এখানেও কোনো কারণ অনুমান করা হচ্ছে না। তবে সময়টা দেখা যায়। খাদীজা (রাঃ) তখন নবী ﷺ-এর জন্য খাবার নিয়ে আসছিলেন, রোজকার যত্নের একটি কাজের মাঝখানে। ঠিক তখনই তাঁর জন্য সালাম আর সুসংবাদ পাঠানো হলো। ক্লান্তিহীন ঘরের প্রতিশ্রুতি এল এমন সময়ে, যখন হাতে তখনো বয়ে নেওয়ার মতো কিছু ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Labour Ends",
+          "bn": "যেখানে খাটুনি ফুরায়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir ties this rest to the tiredness that came before it. They used to wear themselves out in worship in this world, he writes; when they entered the Garden the obligation fell away from them, and they came into a rest that is lasting and unbroken. As-Sa'di draws a further conclusion: they do not sleep there. The use of sleep is that it removes tiredness and brings rest, and they have no need of that; and it is a lesser death, while the people of the Garden do not die. The reflection on 25:24 meets the same point from the midday rest.",
+            "bn": "ইবন কাসীর এই আরামকে জুড়ে দেন আগের ক্লান্তির সঙ্গে। তিনি লেখেন, দুনিয়ায় তারা ইবাদতে নিজেদের খাটিয়ে ক্লান্ত করত। জান্নাতে ঢোকার সঙ্গে সঙ্গে সেই দায়িত্ব তাদের উপর থেকে নেমে গেল, আর তারা পেল এমন আরাম যা চলতেই থাকে, থামে না। সা'দী আরেকটি সিদ্ধান্ত টানেন: তারা সেখানে ঘুমায় না। ঘুমের কাজ ক্লান্তি দূর করা আর আরাম দেওয়া, তাদের তা লাগে না। তাছাড়া ঘুম হলো ছোট মৃত্যু, আর জান্নাতবাসীরা মরে না। দুপুরের বিশ্রামের প্রসঙ্গে একই কথা এসেছে ২৫:২৪ আয়াতের ভাবনায়।"
+          },
+          {
+            "en": "For now the tiredness is real, and nothing in the verse asks anyone to deny it. It gives a tired person somewhere to look. Two habits can follow. When good work leaves you worn out, a night beside a sick child, an early prayer, a day of honest labour, tell yourself that this weariness has an end and the home it is spent for does not. And when something good reaches you, say where it came from before you say what you did for it, as they do in this verse: min fadlihi, out of His bounty.",
+            "bn": "আপাতত ক্লান্তিটা সত্যি, আর আয়াতের কোথাও তা অস্বীকার করতে বলা হয়নি। ক্লান্ত মানুষকে এ আয়াত তাকানোর একটা জায়গা দেয়। এখান থেকে দুটি অভ্যাস গড়া যায়। অসুস্থ সন্তানের পাশে জেগে থাকা রাত, ভোরের নামায, সৎ পরিশ্রমের দিন, এমন কোনো ভালো কাজে শরীর ভেঙে এলে নিজেকে বলুন: এ ক্লান্তির শেষ আছে, কিন্তু যে ঘরের আশায় এই খাটুনি, তার শেষ নেই। আর ভালো কিছু হাতে এলে নিজে কী করেছেন তা বলার আগে বলুন তা কোথা থেকে এসেছে। এ আয়াতে তারা যেমন বলে: মিন ফাদলিহি, তাঁর অনুগ্রহে।"
+          }
+        ]
+      }
+    ]
+  },
   "35:37": {
     "sections": [
       {

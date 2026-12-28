@@ -67925,6 +67925,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Daylight is lent to you, never owned. When it is drawn away each evening, remember the One who takes it and brings it back, and thank Him for both.",
     "lessonBn": "দিনের আলো আপনার কাছে আমানত, আপনার সম্পত্তি নয়। রোজ সন্ধ্যায় তা সরে গেলে তাঁকে স্মরণ করুন, যিনি আলো নেন আবার ফিরিয়েও দেন, আর দুটোর জন্যই তাঁর শোকর করুন।"
+  },
+  "35:35": {
+    "reflectionEn": "They are still speaking, the people who have just thanked Allah for taking their grief away. Now they look around at where they are. He settled us here, they say, in the home where one stays. Not a stop on the way, not a room to be given back. And they say why: out of His bounty. No one lists the nights of prayer or the years of patience. Then comes a small, very human detail. Nothing here tires us, and nothing here wears us down. I know both of those well. My body gets tired, and so does something deeper than my body. If rest like that is waiting, what am I spending my tiredness on today, and whom do I thank when something good arrives?",
+    "reflectionBn": "দুঃখ দূর করার জন্য এইমাত্র যারা আল্লাহর শুকরিয়া জানাল, তাদের কথা এখনো শেষ হয়নি। এবার তারা চারপাশে তাকায়। বলে, তিনিই আমাদের এখানে এনে রেখেছেন, থাকার ঘরে। এ পথের কোনো বিরতি নয়, ফিরিয়ে দিতে হবে এমন ঘরও নয়। কারণটাও তারা বলে: তাঁর অনুগ্রহে। রাত জেগে নামায বা বছরের পর বছর ধৈর্যের হিসাব কেউ শোনায় না। তারপর আসে ছোট্ট, খুব মানবিক একটা কথা। এখানে কিছুই আমাদের ক্লান্ত করে না, কিছুই ভেতর থেকে ক্ষয় করে না। দুটোই আমার খুব চেনা। আমার শরীর ক্লান্ত হয়, শরীরের চেয়ে গভীর কিছুও ক্লান্ত হয়। এমন আরাম যদি অপেক্ষায় থাকে, তবে আজ আমার ক্লান্তি আমি কীসের পেছনে খরচ করছি? আর ভালো কিছু এলে কাকে ধন্যবাদ দিই?",
+    "pointsEn": [
+      "What has tired me most this week, and would I be glad to have spent that tiredness on it?",
+      "Which place or position do I treat as my permanent home, though I know I will have to leave it?",
+      "When something good comes to me, do I speak first of my effort or of His bounty?",
+      "Is it my body that is worn out right now, or something inside me, and have I told Allah about it?",
+      "Whose tiredness could I lighten today, at home or at work?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কোন জিনিস আমাকে সবচেয়ে ক্লান্ত করেছে? সেই ক্লান্তি এর পেছনে খরচ করে আমি কি খুশি?",
+      "কোন জায়গা বা পদকে আমি স্থায়ী ঘর ভেবে বসে আছি, অথচ জানি একদিন তা ছাড়তেই হবে?",
+      "ভালো কিছু পেলে আমি আগে কার কথা বলি, নিজের পরিশ্রমের, নাকি তাঁর অনুগ্রহের?",
+      "এখন ক্লান্ত কি আমার শরীর, নাকি ভেতরের কিছু? সে কথা কি আল্লাহকে বলেছি?",
+      "ঘরে বা কাজের জায়গায় আজ কার ক্লান্তি আমি একটু কমিয়ে দিতে পারি?"
+    ],
+    "lessonEn": "Spend your tiredness on what leads to the home where no tiredness reaches, and when good comes to you, name Allah's bounty before your own effort.",
+    "lessonBn": "যে ঘরে কোনো ক্লান্তি পৌঁছায় না, সেই ঘরের পথেই নিজের ক্লান্তি খরচ করুন। আর ভালো কিছু পেলে নিজের চেষ্টার আগে আল্লাহর অনুগ্রহের কথা বলুন।"
   }
 };
 
