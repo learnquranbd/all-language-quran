@@ -11307,6 +11307,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:131": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Ears to the Eyes",
+          "bn": "কান থেকে চোখে"
+        },
+        "p": [
+          {
+            "en": "Wa-la tamuddanna 'aynayka ila ma matta'na bihi azwajan minhum: and do not stretch your eyes to what We have given some of them to enjoy, the flower of the life of this world, that We may test them by it; and the provision of your Lord is better and more lasting. The verse before, 20:130, met hurtful words with patience and with praise at fixed hours, that you may be content. Now the command turns to what the eyes meet.",
+            "bn": "ওয়ালা তামুদ্দান্না আইনাইকা ইলা মা মাত্তা'না বিহী আযওয়াজাম মিনহুম: তাদের কিছু মানুষকে দুনিয়ার জীবনের ফুল হিসেবে যা ভোগ করতে দিয়েছি, সেদিকে চোখ বাড়িয়ে দিয়ো না। তা দিয়ে আমি তাদের পরীক্ষা করি। আর তোমার রবের রিযিক উত্তম ও বেশি স্থায়ী। আগের আয়াত ২০:১৩০ কষ্টের কথার জবাবে শিখিয়েছিল ধৈর্য আর বাঁধা সময়ে রবের প্রশংসা, যাতে মন সন্তুষ্ট হয়। এবার হুকুম এল চোখের সামনে যা পড়ে তা নিয়ে।"
+          },
+          {
+            "en": "At-Tabari and Ibn Kathir both open by saying that Allah is speaking to His Prophet Muhammad ﷺ. Al-Qurtubi gives the sense: Muhammad, give the flower of this world no weight, for it does not last. Ma'arif al-Qur'an says that the words are addressed to him and are meant as guidance for his followers, who are told not to look covetously at the splendour of those absorbed in worldly pleasure. As-Sa'di closes by speaking of the servant in general.",
+            "bn": "তাবারী ও ইবন কাসীর দুজনেই শুরুতে বলেন, আল্লাহ এখানে কথা বলছেন তাঁর নবী মুহাম্মাদ ﷺ-এর সঙ্গে। কুরতুবী অর্থটা বলেন এভাবে: হে মুহাম্মাদ, দুনিয়ার ফুলকে কোনো ওজন দিয়ো না, কারণ তা টিকবে না। মাআরিফুল কুরআন বলে, সম্বোধন তাঁকে, আর উদ্দেশ্য তাঁর অনুসারীদের পথ দেখানো। দুনিয়ার ভোগে মেতে থাকা মানুষের জাঁকজমকের দিকে তারা যেন লোভের চোখে না তাকায়। আর সা'দী শেষে সাধারণভাবে যেকোনো বান্দার কথা বলেন।"
+          },
+          {
+            "en": "None of the commentaries read here takes the command as the report of a fault. An instruction tells us what is asked; it does not say that the opposite was done. Al-Qurtubi says that the closing words, on his Lord's provision, came to console him. Ibn Kathir describes him as the most abstinent of people in this world while able to have it: when it reached him he spent it, this way and that, on Allah's servants, and stored nothing for himself for the next day.",
+            "bn": "এখানে দেখা কোনো তাফসীরই হুকুমটিকে কোনো ত্রুটির খবর হিসেবে নেয় না। আদেশ জানায় কী চাওয়া হচ্ছে। উল্টোটা ঘটেছিল, এমন কথা তাতে থাকে না। কুরতুবী বলেন, রবের রিযিক নিয়ে শেষ কথাটি এসেছে তাঁকে সান্ত্বনা দিতে। ইবন কাসীরের বর্ণনায় তিনি ছিলেন দুনিয়ার প্রতি সবচেয়ে নিরাসক্ত মানুষ, অথচ পাওয়ার সামর্থ্য তাঁর ছিল। হাতে কিছু এলে আল্লাহর বান্দাদের মধ্যে এদিকে-ওদিকে বিলিয়ে দিতেন, নিজের জন্য পরের দিনের কিছুই জমা রাখতেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stretching Is Not Glancing",
+          "bn": "তাকানো আর চোখ বাড়ানো এক নয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, Ibn Kathir, al-Baghawi and the Muyassar all gloss the verb simply as do not look. Al-Qurtubi notices that the Arabic says more. Do not stretch, he writes, is stronger than do not look, because a person who stretches out his sight is driven to it by an eagerness that comes along with it, while a person who looks may have nothing of the kind in him. On his reading, then, the verse is about a gaze with a wish behind it.",
+            "bn": "তাবারী, ইবন কাসীর, বাগাভী ও মুয়াসসার ক্রিয়াটির সোজা অর্থ দেন: তাকিয়ো না। কুরতুবী খেয়াল করেন, আরবি শব্দটি আরও বেশি কিছু বলে। তিনি লেখেন, 'চোখ বাড়িয়ো না' কথাটি 'তাকিয়ো না'-র চেয়ে জোরালো। যে চোখ বাড়িয়ে দেয়, তাকে সেদিকে ঠেলে দেয় সঙ্গে থাকা এক লোভ। আর যে শুধু তাকায়, তার মনে সেই লোভ না-ও থাকতে পারে। তাঁর ব্যাখ্যায় তাই আয়াতের কথা সেই দৃষ্টি নিয়ে, যার পেছনে একটা চাওয়া কাজ করে।"
+          },
+          {
+            "en": "As-Sa'di describes how such a gaze behaves. Do not stretch your eyes in admiration, he says, and do not keep repeating the look with approval, toward the conditions of this world and those who enjoy it, their food, clothes and decorated houses. 15:88 has the same opening command, and the reflection there explains the Arab idiom behind it; in 18:28 the eyes are told not to pass beyond poor companions toward the world's adornment.",
+            "bn": "এমন দৃষ্টি কী করে, সা'দী তার বর্ণনা দেন। দুনিয়ার হাল-অবস্থা আর তা ভোগ করা মানুষের দিকে মুগ্ধ হয়ে চোখ বাড়িয়ো না, ভালো লাগার টানে বারবার ফিরে তাকিয়ো না। তাঁর উদাহরণের মধ্যে আছে খাবার, পোশাক, সাজানো বাড়ি। একই হুকুম এসেছে ১৫:৮৮ আয়াতে, সেখানকার আলোচনায় আরবদের এই বাগধারাটি বোঝানো আছে। আর ১৮:২৮ আয়াতে বলা হয়েছে, গরিব সঙ্গীদের ছাড়িয়ে চোখ যেন দুনিয়ার শোভার দিকে চলে না যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Some of Them, but Which?",
+          "bn": "তাদের কিছু মানুষ, কারা তারা?"
+        },
+        "p": [
+          {
+            "en": "Azwajan minhum is glossed in several ways. At-Tabari: men of them who are alike, the like of those who turned away from the signs of their Lord. Al-Baghawi: kinds. Mujahid, in Ibn Kathir: the rich. Ibn Kathir's own paraphrase speaks of these people of luxury, those like them and those comparable to them. The Muyassar has these idolaters and others like them. As-Sa'di speaks of those given this world to enjoy, and then of wrongdoing people who enjoy it with no regard for the Hereafter.",
+            "bn": "আযওয়াজাম মিনহুম কথাটির ব্যাখ্যা এসেছে কয়েক রকম। তাবারী: তাদের এমন কিছু লোক যারা পরস্পরের মতো, রবের আয়াত থেকে মুখ ফেরানো মানুষদের মতোই। বাগাভী: নানা শ্রেণি। ইবন কাসীরের আনা মুজাহিদের কথা: ধনীরা। ইবন কাসীর নিজে বলেন এই বিলাসী লোকেরা, তাদের মতো আর তাদের সমকক্ষ যারা। মুয়াসসার বলে এই মুশরিকরা ও তাদের মতো অন্যরা। সা'দী প্রথমে শুধু বলেন তাদের কথা, যাদের দুনিয়া ভোগ করতে দেওয়া হয়েছে। পরে বলেন সেই জালিমদের কথা, যারা আখিরাতের দিকে না তাকিয়ে তা ভোগ করে।"
+          },
+          {
+            "en": "These glosses stand here with their holders, and this article makes no choice among them. The verb before the word deserves equal notice: matta'na, which al-Baghawi glosses as We gave. The enjoyment did not slip into the wrong hands while no one was watching. Allah says that He gave it, and the next words say why.",
+            "bn": "যাঁর যে মত, তাঁর নামেই এখানে রাখা হলো, কোনোটি বেছে নেওয়া হলো না। শব্দটির আগের ক্রিয়াটিও সমান খেয়াল করার মতো: মাত্তা'না, বাগাভীর ভাষায় আমি দিয়েছি। কেউ খেয়াল করেনি আর ভোগের জিনিস ভুল হাতে চলে গেছে, এমন নয়। আল্লাহ বলছেন, তিনিই দিয়েছেন। কেন দিয়েছেন, পরের কথায় তা-ও বলে দিচ্ছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Blossom With Its Season",
+          "bn": "যে ফুলের মৌসুম ফুরায়"
+        },
+        "p": [
+          {
+            "en": "Zahrata l-hayati d-dunya: the flower of the life of this world. Qatada, in at-Tabari and Ibn Kathir, and as-Suddi, in Ibn Kathir, take it to mean its adornment. At-Tabari says the same, and speaks of the bloom and freshness of this hurried world; al-Baghawi says its adornment and delight, and notes that Ya'qub read zahara, with an open ha, while the general body of readers leave the ha still. Al-Qurtubi ties the word to growing things. It is the world's adornment through its plants, he says, and zahra is a plant's blossom.",
+            "bn": "যাহরাতাল হায়াতিদ দুনিয়া: দুনিয়ার জীবনের ফুল। তাবারী ও ইবন কাসীরের আনা কাতাদার কথায়, আর ইবন কাসীরের আনা সুদ্দীর কথায়, এর মানে দুনিয়ার সাজ। তাবারীও তা-ই বলেন, সঙ্গে বলেন এই ক্ষণিক দুনিয়ার ফুটে ওঠা আর সজীবতার কথা। বাগাভী বলেন, এর সাজ ও আনন্দ-শোভা। তিনি জানান, ইয়াকুব হা-তে যবর দিয়ে যাহারা পড়েছেন, আর অন্য কারীরা সাধারণভাবে পড়েন হা-তে সাকিন দিয়ে। কুরতুবী শব্দটিকে জুড়ে দেন গাছপালার সঙ্গে। তাঁর মতে এ হলো উদ্ভিদ দিয়ে দুনিয়ার সেজে ওঠা, আর যাহরা মানে গাছের ফুল।"
+          },
+          {
+            "en": "Ibn Kathir draws out what the image implies: what they have is a flower that passes and a favour that shifts. As-Sa'di says that all of it goes quickly. Al-Qurtubi prefers, among several explanations, to read zahra as a state: do not stretch your eyes to the life of this world while it is in bloom. At-Tabari links it to the pronoun in bihi: We gave it to them as a bloom in this life and an adornment. The reflection on 57:20 follows such growth until it turns yellow.",
+            "bn": "এ ছবি থেকে কী বোঝা যায়, ইবন কাসীর তা খুলে বলেন: তাদের কাছে যা আছে তা ঝরে যাওয়া ফুল, হাতবদল হওয়া নেয়ামত। সা'দী বলেন, এর সবটাই দ্রুত চলে যায়। ব্যাকরণ নিয়ে কুরতুবী কয়েকটি ব্যাখ্যা আনেন। তাঁর পছন্দ যাহরাকে অবস্থা হিসেবে পড়া: দুনিয়ার জীবন যখন ফুটে আছে, তখন সেদিকে চোখ বাড়িয়ো না। তাবারী একে জোড়েন বিহী শব্দের সর্বনামের সঙ্গে: আমি তাদের তা দিয়েছি এ জীবনের ফুল আর সাজ হিসেবে। এমন ফসল কীভাবে হলুদ হয়ে যায়, ৫৭:২০ আয়াতের আলোচনায় তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Word in a Hadith",
+          "bn": "হাদীসে সেই একই শব্দ"
+        },
+        "p": [
+          {
+            "en": "Beside this word Ibn Kathir sets a narration of Abu Sa'id al-Khudri (RA), through Ibn Abi Hatim's chain. Muslim records it (1052). Its gist: what the Prophet ﷺ feared most for his Companions was the flower of this world that Allah would bring out for them, and when asked what it was, he named the blessings of the earth. The Arabic has zahrat ad-dunya, the word of this verse, though the narration does not mention the verse. The rest of the report is told in the reflection on 72:17. In our verse the flower is in other people's hands; in the hadith it is in their own.",
+            "bn": "এ শব্দের পাশে ইবন কাসীর আবু সাঈদ খুদরী (রাঃ)-এর একটি বর্ণনা রাখেন, ইবন আবী হাতিমের সনদে। মুসলিমও এটি এনেছেন (১০৫২)। সারকথা: সাহাবীদের জন্য নবী ﷺ সবচেয়ে বেশি ভয় করতেন দুনিয়ার সেই ফুলকে, যা আল্লাহ তাঁদের জন্য বের করে দেবেন। সেটা কী, জানতে চাইলে তিনি বলেন জমিনের বরকতের কথা। সেখানকার আরবি শব্দ যাহরাতুদ দুনিয়া, এ আয়াতেরই শব্দ, তবে বর্ণনাটিতে আয়াতের উল্লেখ নেই। বাকি অংশ আছে ৭২:১৭ আয়াতের আলোচনায়। আমাদের আয়াতে ফুলটি অন্যের হাতে, হাদীসে তা তাঁদের নিজেদের হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Enjoyment That Asks a Question",
+          "bn": "যে ভোগ প্রশ্ন করে"
+        },
+        "p": [
+          {
+            "en": "Li-naftinahum fihi: that We may test them by it. At-Tabari explains: to try them in what We gave them, for it is perishing and deceptive; and he cites Qatada for the same sense of trial. Ibn Kathir reads it the same way. As-Sa'di says that Allah made these things a test to show who stops at them and is deceived, and who is best in deeds. He cites 18:7 and 18:8, on the earth's adornment as a test.",
+            "bn": "লিনাফতিনাহুম ফীহি: যাতে তা দিয়ে আমি তাদের পরীক্ষা করি। তাবারীর ব্যাখ্যা: যা দিয়েছি তাতে তাদের যাচাই করতে, কারণ তা ফুরিয়ে যাওয়ার জিনিস, ধোঁকার জিনিস। পরীক্ষার এই অর্থে তিনি কাতাদার কথাও আনেন। ইবন কাসীরও এভাবেই পড়েন। সা'দী বলেন, আল্লাহ এসবকে পরীক্ষা বানিয়েছেন, যাতে দেখা যায় কে এখানেই থেমে ধোঁকা খায়, আর কার আমল সবচেয়ে ভালো। তিনি ১৮:৭ ও ১৮:৮ আয়াত আনেন, যেখানে জমিনের সাজকে পরীক্ষা বলা হয়েছে।"
+          },
+          {
+            "en": "A second reading is recorded too. Al-Qurtubi gives testing first and then, under it is said, that Allah makes it a temptation and a straying for them. Al-Baghawi reads the phrase in that direction: a trial, in that He increases the favour for them and they increase in disbelief and transgression. Both readings stand with their holders. Ma'arif al-Qur'an heads its comment with the words that worldly wealth is fleeting and is no evidence of Allah's favour.",
+            "bn": "আরেকটি ব্যাখ্যাও আছে। কুরতুবী আগে দেন পরীক্ষার অর্থ। তারপর 'বলা হয়' দিয়ে আনেন, আল্লাহ একে তাদের জন্য ফিতনা ও পথ হারানোর কারণ করেন। বাগাভীর ব্যাখ্যা এদিকেই যায়: ফিতনা এভাবে যে, তিনি তাদের নেয়ামত বাড়ান, আর তারা বাড়ায় কুফর ও সীমালঙ্ঘন। দুটি ব্যাখ্যাই যাঁর যাঁর নামে রইল। মাআরিফুল কুরআন আলোচনার মাথায়ই বলে: দুনিয়ার সম্পদ ক্ষণস্থায়ী, আর তা আল্লাহর অনুগ্রহের প্রমাণ নয়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse speaks of what some people around the Prophet ﷺ had been given. It licenses nothing against any living person or community. It does not say that the wealthy are bad, nor that having little proves anyone's faith, and it gives no one leave to read a neighbour's house as a verdict on the neighbour's heart. The reflection on 18:46 shows how wealth, given away, can join the deeds that endure.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। নবী ﷺ-এর চারপাশের কিছু মানুষকে যা দেওয়া হয়েছিল, আয়াতটি তার কথা বলে। আজকের কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। ধনীরা মন্দ, এমন কথা এতে নেই। কম থাকলেই কারও ঈমান প্রমাণ হয়, তা-ও নেই। প্রতিবেশীর বাড়ি দেখে তার অন্তরের রায় দেওয়ার অধিকারও এ আয়াত কাউকে দেয় না। দান করা সম্পদ কীভাবে টিকে থাকা নেক আমলের দলে যোগ দেয়, ১৮:৪৬ আয়াতের আলোচনায় তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Occasion the Scholars Question",
+          "bn": "যে শানে নুযূল নিয়ে আপত্তি আছে"
+        },
+        "p": [
+          {
+            "en": "A report is told as the occasion of this verse. Its topic is a guest, a request for food on credit, and a lender who wanted a pledge, and it goes back to Abu Rafi' (RA). At-Tabari introduces it with it was mentioned and gives two chains; al-Wahidi gives one; al-Baghawi tells it without a chain; al-Qurtubi brings it under some people said. None of these pages gives it a grading, so the words it ascribes to the Prophet ﷺ are not repeated here and nothing is built on it.",
+            "bn": "এ আয়াতের শানে নুযূল হিসেবে একটি বর্ণনা বলা হয়। বিষয় এক মেহমান, ধারে খাবার চাওয়া, আর বন্ধক চাওয়া এক ঋণদাতা। বর্ণনাটি আবু রাফি (রাঃ) পর্যন্ত যায়। তাবারী একে আনেন 'বলা হয়েছে' দিয়ে, সঙ্গে দুটি সনদ দেন। ওয়াহিদী দেন একটি সনদ, বাগাভী বলেন সনদ ছাড়া, আর কুরতুবী আনেন 'কেউ কেউ বলেছেন' দিয়ে। এঁদের কারও পাতায় বর্ণনাটির মান বলা নেই। তাই এতে নবী ﷺ-এর নামে যে কথা আছে তা তুলে দেওয়া হলো না, এর উপর কিছু দাঁড় করানোও হলো না।"
+          },
+          {
+            "en": "Al-Qurtubi follows it with Ibn 'Atiyya's objection: the surah is Meccan, while the story belongs to Medina, near the end of the Prophet's life. What appears, says Ibn 'Atiyya, is that the verse is in keeping with what precedes it. The deniers were rebuked and warned; then the Prophet ﷺ was told to make little of their affair, to be patient with their words and to turn away from their wealth.",
+            "bn": "এরপর কুরতুবী আনেন ইবন আতিয়্যার আপত্তি: সূরাটি মাক্কী, অথচ ঘটনাটি মদীনার, নবী ﷺ-এর জীবনের শেষ দিকের। ইবন আতিয়্যার মতে যা স্পষ্ট তা হলো, আয়াতটি তার আগের কথার সঙ্গেই গাঁথা। অস্বীকারকারীদের তিরস্কার করা হলো, সতর্ক করা হলো। তারপর নবী ﷺ-কে বলা হলো তাদের ব্যাপারকে তুচ্ছ জানতে, তাদের কথায় ধৈর্য ধরতে, তাদের সম্পদ থেকে মুখ ফিরিয়ে নিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Your Lord Keeps for You",
+          "bn": "রব আপনার জন্য যা রেখেছেন"
+        },
+        "p": [
+          {
+            "en": "Wa-rizqu rabbika khayrun wa-abqa: and the provision of your Lord is better and more lasting. At-Tabari places it in the Hereafter: the reward your Lord promised to provide you there until you are pleased is better for you than what We gave them, and more enduring, since it is never cut off and never runs out. The Muyassar explains it as your Lord's provision and His reward. Al-Baghawi says the Garden. Ibn Kathir says that what Allah has stored for His Messenger in the Hereafter is beyond limit and description, and he cites 93:5.",
+            "bn": "ওয়া রিযকু রব্বিকা খাইরুও ওয়া আবকা: আর তোমার রবের রিযিক উত্তম ও বেশি স্থায়ী। তাবারী একে রাখেন আখিরাতে। তোমার রব সেখানে তোমাকে যে প্রতিদান দেওয়ার ওয়াদা করেছেন, যাতে তুমি সন্তুষ্ট হও, তা তাদের দেওয়া ভোগের চেয়ে তোমার জন্য উত্তম। তা বেশি স্থায়ীও, কারণ তাতে ছেদ নেই, শেষ নেই। মুয়াসসার বলে, তোমার রবের রিযিক ও তাঁর প্রতিদান। বাগাভী বলেন, জান্নাত। ইবন কাসীর বলেন, আখিরাতে আল্লাহ তাঁর রসূলের জন্য যা জমা রেখেছেন, তার সীমা নেই, বর্ণনাও হয় না। তিনি ৯৩:৫ আয়াত আনেন।"
+          },
+          {
+            "en": "Others include what is already in hand. As-Sa'di counts two provisions: one now, of knowledge, faith and the reality of good deeds, and one to come, of lasting bliss near the merciful Lord. Al-Qurtubi gives Allah's reward for patience and for caring little about the world, then, under it is said, the lands and spoils that Allah opens to the believers. Ma'arif al-Qur'an speaks of blessings given to the Prophet ﷺ and through him to his followers. Ibn Kathir also recalls 15:87 and the great Qur'an.",
+            "bn": "অন্যরা এর মধ্যে হাতে থাকা নেয়ামতও ধরেন। সা'দী দুটি রিযিক গোনেন। একটি এখনকার: ইলম, ঈমান আর নেক আমলের হাকীকত। অন্যটি পরের: দয়াময় রবের কাছে স্থায়ী সুখ। কুরতুবী বলেন ধৈর্য আর দুনিয়াকে বড় করে না দেখার সওয়াবের কথা। তারপর 'বলা হয়' দিয়ে আনেন সেই সব দেশ ও গনীমতের কথা, যা আল্লাহ মুমিনদের জন্য খুলে দেন। মাআরিফুল কুরআন বলে সেই নেয়ামতের কথা, যা নবী ﷺ-কে আর তাঁর মাধ্যমে তাঁর অনুসারীদের দেওয়া হয়েছে। ইবন কাসীর ১৫:৮৭ আয়াত আর মহান কুরআনের কথাও মনে করিয়ে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Scrolling Past Other Lives",
+          "bn": "পর্দায় অন্যের জীবন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di finds a method in the verse. When a servant sees in himself a craving for the adornment of this world and a turning toward it, he should remind his soul of the provision of its Lord that lies ahead, and weigh the one against the other. He does not ask anyone to pretend that the flower is ugly.",
+            "bn": "সা'দী এ আয়াতে একটা কাজের পথ খুঁজে পান। বান্দা যখন নিজের মধ্যে দুনিয়ার সাজের জন্য টান আর সেদিকে ঝোঁক দেখে, তখন সে যেন নিজের মনকে মনে করিয়ে দেয় সামনে থাকা রবের রিযিকের কথা। তারপর যেন দুটোকে পাশাপাশি মাপে। ফুলটাকে কুৎসিত ভাবতে তিনি কাউকে বলেন না।"
+          },
+          {
+            "en": "What follows is our own reflection, not commentary. A phone can carry us through a dozen homes in one evening: weddings, journeys, a new car. It offers a second glance and a third, the repeated look as-Sa'di warned of. It shows the flower and seldom mentions the test. The reflection on 15:88 has a practice for that moment. This verse suggests another: before the next swipe, set what we saw beside what does not fade, wish the other person well, and ask our Lord for good from what is His.",
+            "bn": "এবার যা বলছি তা আমাদের নিজেদের ভাবনা, তাফসীর নয়। এক সন্ধ্যায় একটা ফোন আমাদের ঘুরিয়ে আনে কত ঘরে: কারও বিয়ে, কারও ভ্রমণ, কারও নতুন গাড়ি। দ্বিতীয়বার দেখায়, তৃতীয়বার দেখায়। বারবার ফিরে তাকানোর কথাই তো সা'দী বলেছিলেন। পর্দা ফুলটা দেখায়, পরীক্ষার কথা প্রায় বলেই না। এমন মুহূর্তের জন্য ১৫:৮৮ আয়াতের আলোচনায় একটা অভ্যাসের কথা আছে। এ আয়াত থেকে আরেকটা নেওয়া যায়। পরের ছবিতে যাওয়ার আগে যা দেখলাম, তাকে রাখি সেই জিনিসের পাশে, যা ফুরায় না। ওই মানুষটির ভালো চাই, আর রবের কাছে চাই তাঁর ভান্ডার থেকে ভালো কিছু।"
+          },
+          {
+            "en": "This is no blame for a reader in need. To want food, a safe room, medicine or relief from debt is not the gaze this verse describes, and asking for help is no failure of faith. Nor is it a charge against people who have much, or who share their happiness. The verse speaks to the one who is looking. The next verse, 20:132, then brings the eyes home, to a family called to prayer and the words, We provide for you.",
+            "bn": "যে পাঠক অভাবে আছেন, তাঁকে এখানে দোষ দেওয়া হচ্ছে না। খাবার, নিরাপদ একটা ঘর, ওষুধ বা ঋণ থেকে মুক্তি চাওয়া এ আয়াতের বলা সেই দৃষ্টি নয়। সাহায্য চাওয়াও ঈমানের দুর্বলতা নয়। যাদের অনেক আছে, বা যারা নিজেদের আনন্দ অন্যদের দেখান, তাঁদের বিরুদ্ধেও এ কোনো অভিযোগ নয়। আয়াত কথা বলে তার সঙ্গে, যে তাকিয়ে আছে। পরের আয়াত ২০:১৩২ চোখ দুটোকে ঘরে ফিরিয়ে আনে, নামাজের ডাক পাওয়া পরিবারের কাছে, আর এই কথার কাছে: আমিই তোমাকে রিযিক দিই।"
+          }
+        ]
+      }
+    ]
+  },
   "20:132": {
     "sections": [
       {

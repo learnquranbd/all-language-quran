@@ -71803,6 +71803,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hand the harm you cannot see to the Lord of the daybreak in words, accuse no one of it, and take illness to a doctor as well as to prayer.",
     "lessonBn": "যে ক্ষতি চোখে দেখেন না, মুখের কথায় তা ভোরের রবের হাতে তুলে দিন। এ নিয়ে কাউকে দোষ দেবেন না, আর অসুখ হলে দোয়ার সঙ্গে ডাক্তারও দেখান।"
+  },
+  "20:131": {
+    "reflectionEn": "I stop at someone else's window and the look does not come back. It stays, it returns, it begins to count. This verse speaks to that moment. It does not say the thing is ugly; it calls it a flower, lovely and brief. It does not say the owner is bad; it says that what was given is a test. Then it sets something beside it: the provision of your Lord, better and more lasting. If I am short of what I need, my need is no sin, and I may ask Him for it. But when I already have enough and still feel poor after looking, perhaps it is my eyes that need calling home, back to what my Lord has given me and what He keeps with Him.",
+    "reflectionBn": "অন্যের জানালায় চোখ আটকে যায়, আর ফিরে আসে না। চোখ থেকে যায়, বারবার ফেরে, তারপর হিসাব কষতে বসে। আয়াতটি ঠিক সেই মুহূর্তের সঙ্গে কথা বলে। জিনিসটাকে কুৎসিত বলে না, বলে ফুল: সুন্দর, তবে অল্প দিনের। যার কাছে আছে তাকে মন্দ বলে না, বলে, যা দেওয়া হয়েছে তা পরীক্ষা। তারপর পাশে রাখে আরেকটি জিনিস: তোমার রবের রিযিক, যা উত্তম ও বেশি স্থায়ী। আমার যদি সত্যিই অভাব থাকে, সে অভাব গুনাহ নয়, তাঁর কাছে তা চাইতেও পারি। কিন্তু যথেষ্ট থাকার পরও যদি অন্যেরটা দেখে নিজেকে গরিব লাগে, তাহলে হয়তো চোখ দুটোকেই ঘরে ডাকা দরকার। ফিরিয়ে আনা দরকার রবের দেওয়া নেয়ামতের দিকে, আর যা তিনি নিজের কাছে রেখেছেন তার দিকে।",
+    "pointsEn": [
+      "Whose life do I keep going back to look at, and how do I feel about my own when I stop?",
+      "What do I already have today that I would miss at once if it were gone?",
+      "When I admire what someone owns, can I be glad for them and ask Allah for good without wishing it away from them?",
+      "If the things I enjoy are a test, what would passing it look like this week?",
+      "Which part of my Lord's provision, such as faith, knowledge or a chance to do good, have I forgotten to count?"
+    ],
+    "pointsBn": [
+      "কার জীবন আমি বারবার ঘুরে ঘুরে দেখি? দেখা শেষ হলে নিজের জীবনটা আমার কেমন লাগে?",
+      "আজ আমার কাছে এমন কী আছে, যা হারালে সঙ্গে সঙ্গে টের পেতাম?",
+      "কারও কিছু দেখে ভালো লাগলে আমি কি তার জন্য খুশি হতে পারি? তারটা চলে যাক, এ কামনা না করে আল্লাহর কাছে নিজের জন্য ভালো কিছু চাইতে পারি?",
+      "আমি যা ভোগ করছি তা যদি পরীক্ষা হয়, এ সপ্তাহে সেই পরীক্ষায় পাস করা মানে কী?",
+      "ঈমান, ইলম, ভালো কাজের সুযোগ: রবের রিযিকের কোন অংশটা আমি গুনতে ভুলে গেছি?"
+    ],
+    "lessonEn": "Let your eyes come back from what others were given to enjoy; it is a passing flower and a test, and what your Lord provides is better and lasts longer.",
+    "lessonBn": "অন্যকে ভোগের জন্য যা দেওয়া হয়েছে, তা থেকে চোখ ফিরিয়ে আনুন। ওটা ক্ষণিকের ফুল, আর পরীক্ষা। আপনার রবের রিযিকই উত্তম, আর তা-ই টিকে থাকে।"
   }
 };
 
