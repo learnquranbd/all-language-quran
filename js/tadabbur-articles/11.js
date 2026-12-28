@@ -1048,7 +1048,7 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "Ibn Kathir closes his comment on 11:11 with two passages that draw the same shape. In 70:19 to 70:22, mankind was created anxious: impatient when evil touches him, withholding when good touches him, except those who pray. The verb of touching is the one used here. In 103:2 and 103:3, mankind is in loss, except those who believed, did righteous deeds, and urged one another to truth and to patience.. Each time the portrait is general, and each time an exception is named.",
+            "en": "Ibn Kathir closes his comment on 11:11 with two passages that draw the same shape. In 70:19 to 70:22, mankind was created anxious: impatient when evil touches him, withholding when good touches him, except those who pray. The verb of touching is the one used here. In 103:2 and 103:3, mankind is in loss, except those who believed, did righteous deeds, and urged one another to truth and to patience. Each time the portrait is general, and each time an exception is named.",
             "bn": "ইবন কাসীর ১১:১১ আয়াতের আলোচনা শেষ করেন আরও দুটি অংশ এনে, যেগুলো একই ছক আঁকে। ৭০:১৯ থেকে ৭০:২২ আয়াতে বলা হয়েছে, মানুষকে সৃষ্টি করা হয়েছে অস্থির করে। মন্দ তাকে ছুঁলে সে হা-হুতাশ করে, ভালো ছুঁলে সে কৃপণ হয়, তবে নামাযীরা ছাড়া। ছোঁয়ার ক্রিয়াটি এখানেও সেটাই। ১০৩:২ ও ১০৩:৩ আয়াতে মানুষ ক্ষতির মধ্যে আছে, তবে তারা ছাড়া যারা ঈমান এনেছে, নেক আমল করেছে, আর একে অপরকে হক ও সবরের উপদেশ দিয়েছে। প্রতিবারই ছবিটা সাধারণ, আর প্রতিবারই একটি ব্যতিক্রমের নাম আছে।"
           },
           {
