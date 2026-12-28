@@ -7547,6 +7547,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:83": {
+    "sections": [
+      {
+        "h": {
+          "en": "Good News and Bad Alike",
+          "bn": "সুখবর হোক বা দুঃসংবাদ"
+        },
+        "p": [
+          {
+            "en": "Wa idha ja'ahum amrun mina l-amni awi l-khawf: and when a matter of safety or of fear comes to them. The passage has been following a group who say obedience in front of the Prophet ﷺ and plan something else by night (4:81), and who are asked whether they do not ponder the Qur'an (4:82). At-Tabari says the word them here goes back to that same party. What reached them was news: a report that a raiding party of the Muslims was safe from its enemy because it had overcome them, or was in fear because the enemy had struck it.",
+            "bn": "ওয়া ইযা জাআহুম আমরুম মিনাল আমনি আবিল খাওফ: আর যখন তাদের কাছে নিরাপত্তা বা ভয়ের কোনো বিষয় আসে। আগের আয়াতগুলোতে চলছিল এক দলের কথা, যারা নবী ﷺ-এর সামনে বলে আনুগত্য, আর রাতে ঠিক করে অন্য কিছু (৪:৮১)। তাদের জিজ্ঞেস করা হয়েছে, তারা কি কুরআন নিয়ে ভাবে না (৪:৮২)। তাবারীর মতে এখানে 'তাদের' বলতে সেই দলটিই। তাদের কাছে যা আসত তা হলো খবর। হয়তো মুসলিমদের কোনো অভিযানকারী দল শত্রুকে হারিয়ে নিরাপদ হয়েছে। নয়তো শত্রু তাদের উপর আঘাত করেছে, তাই তাদের নিয়ে ভয়ের কারণ আছে।"
+          },
+          {
+            "en": "Al-Baghawi names the two kinds: safety is conquest and spoils, fear is killing and defeat. So the verse is not only about alarming talk. The glad report comes first, under the same rule as the frightening report. How far does the rule reach? Ibn Zayd, in at-Tabari, says that this concerns war. Ma'arif al-Qur'an, drawing on al-Jassas, answers that the verse mentions no enemy, so its safety and fear are general and take in day-to-day matters as well.",
+            "bn": "বাগাভী দুই ধরনের খবরের নাম দেন: নিরাপত্তা মানে বিজয় ও গনিমত, ভয় মানে নিহত হওয়া ও পরাজয়। তাই আয়াতটি শুধু আতঙ্কের কথা নিয়ে নয়। খুশির খবরটাই আগে এসেছে, আর ভয়ের খবরের যে নিয়ম, তার বেলায়ও সেই নিয়ম। নিয়মটা কত দূর যায়? তাবারীর কিতাবে ইবন যায়দ বলেন, এটা যুদ্ধের ব্যাপার। মাআরিফুল কুরআন জাসসাসের কথা ধরে জবাব দেয়, আয়াতে শত্রুর কোনো উল্লেখ নেই। তাই এর নিরাপত্তা ও ভয় ব্যাপক, রোজকার বিষয়ও এর মধ্যে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like a Fire on a Height",
+          "bn": "উঁচু জায়গায় জ্বলা আগুনের মতো"
+        },
+        "p": [
+          {
+            "en": "Adha'u bihi: they spread it about. At-Tabari glosses it as making the news public and scattering it among the people before the Messenger of Allah ﷺ had done so. He quotes a line of the poet Abu l-Aswad about something spread among people until it was as if a fire had been lit on a height. A fire on high ground is seen from every side, and whoever lit it cannot call its light back.",
+            "bn": "আযাঊ বিহী: তারা তা রটিয়ে দিল। তাবারীর ব্যাখ্যায় এর মানে, রাসূলুল্লাহ ﷺ জানানোর আগেই তারা খবরটা ফাঁস করে মানুষের মধ্যে ছড়িয়ে দিল। তিনি কবি আবুল আসওয়াদের একটি চরণ আনেন। তাতে একটা কথা মানুষের মধ্যে এমনভাবে ছড়ায়, যেন উঁচু জায়গায় আগুন জ্বালানো হয়েছে। উঁচুতে জ্বলা আগুন চারদিক থেকে দেখা যায়। যে জ্বালিয়েছে, সেও আর সেই আলো ফিরিয়ে আনতে পারে না।"
+          },
+          {
+            "en": "The early voices in at-Tabari are brief. Ibn 'Abbas (RA): they announced it and spread it. Qatada: they hurried with it. As-Suddi follows the talk to where it ends: they spread it until word of them reached their enemy. Ibn Jurayj describes the scene. When a party went out, people asked around for news and said, the Muslims have done such and such to their enemy, or the enemy to the Muslims, though the Prophet ﷺ had not told them.",
+            "bn": "তাবারীর কিতাবে প্রথম যুগের মানুষদের কথাগুলো ছোট ছোট। ইবন আব্বাস (রাঃ): তারা তা ঘোষণা করে ছড়িয়ে দিল। কাতাদা: তারা তা নিয়ে তাড়াহুড়া করল। কথাটা গড়িয়ে কোথায় পৌঁছায়, সুদ্দী তা দেখান: তারা ছড়াতেই থাকত, শেষে তাদের অবস্থার কথা শত্রুর কানে পৌঁছে যেত। দৃশ্যটা আঁকেন ইবন জুরাইজ। কোনো দল অভিযানে বের হলে মানুষ একে অন্যের কাছে খবর জানতে চাইত। বলত, মুসলিমরা শত্রুর এই এই ক্ষতি করেছে, কিংবা শত্রু মুসলিমদের এই এই ক্ষতি করেছে। অথচ নবী ﷺ তাদের এ খবর দেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hypocrites, or Weak Muslims?",
+          "bn": "মুনাফিক, নাকি দুর্বল মুসলিম?"
+        },
+        "p": [
+          {
+            "en": "Who did this? Al-Baghawi says the hypocrites. The Prophet ﷺ used to send out parties, and whether they won or lost, the hypocrites hurried to ask how they had fared and talked of it before he had spoken, weakening the hearts of the believers. Al-Qurtubi gives that view from ad-Dahhak and Ibn Zayd. From al-Hasan he gives another: these were weak Muslims, who used to spread the Prophet's ﷺ affairs and thought that nothing was held against them for it.",
+            "bn": "কাজটা কারা করেছিল? বাগাভী বলেন, মুনাফিকেরা। নবী ﷺ অভিযানে দল পাঠাতেন। তারা জিতুক বা হারুক, মুনাফিকেরা ছুটে গিয়ে তাদের অবস্থা জানতে চাইত। তারপর তিনি কিছু বলার আগেই তা বলে বেড়াত, আর এতে মুমিনদের মন দুর্বল হয়ে পড়ত। কুরতুবী এ মত আনেন দাহহাক ও ইবন যায়দ থেকে। হাসান থেকে আনেন আরেক মত: এরা ছিল দুর্বল মুসলিম। তারা নবী ﷺ-এর বিষয়গুলো ছড়িয়ে দিত, আর ভাবত এতে তাদের কোনো দোষ হচ্ছে না।"
+          },
+          {
+            "en": "At-Tabari keeps to the party of 4:81, yet he also records Ibn Zayd leaving the matter open: those who spread it were either hypocrites or others who were weak. So al-Qurtubi has Ibn Zayd for the first view, and at-Tabari has him allowing both. The Muyassar speaks of people in whose hearts faith had not settled. As-Sa'di names no group; he calls the verse Allah's training of His servants over an act that does not befit them. The question stays open here.",
+            "bn": "তাবারী ৪:৮১ আয়াতের দলটিকেই ধরে রাখেন। তবে তিনি ইবন যায়দের এমন কথাও আনেন, যেখানে ব্যাপারটা খোলা: যারা ছড়িয়েছিল তারা হয় মুনাফিক, নয়তো দুর্বল অন্য কিছু মানুষ। কাজেই কুরতুবীর কিতাবে ইবন যায়দ প্রথম মতের পক্ষে, আর তাবারীর কিতাবে তিনি দুটির সুযোগই রাখেন। মুয়াসসার বলে এমন মানুষদের কথা, যাদের অন্তরে ঈমান থিতু হয়নি। সা'দী কোনো দলের নাম নেন না। তাঁর কাছে আয়াতটি বান্দাদের জন্য আল্লাহর আদব শেখানো, কারণ এমন কাজ তাদের মানায় না। প্রশ্নটা এখানে খোলাই রইল।"
+          },
+          {
+            "en": "One limit should be plain. The verse describes people around the Prophet ﷺ in his lifetime, whose hearts were known to Allah. It licenses nothing against any living person or community, and it gives no reader a label for the neighbour who passed on something foolish. On al-Hasan's reading, the people described did not even think they were doing wrong.",
+            "bn": "একটা সীমা পরিষ্কার থাকা দরকার। আয়াতটি বলছে নবী ﷺ-এর জীবদ্দশায় তাঁর আশপাশের কিছু মানুষের কথা, যাদের অন্তরের খবর আল্লাহ জানতেন। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। যে প্রতিবেশী না বুঝে একটা বাজে কথা ছড়িয়েছে, তার গায়ে লাগানোর মতো কোনো তকমাও আয়াতটি পাঠকের হাতে দেয় না। হাসানের মত ধরলে, এই মানুষগুলো ভাবেওনি যে তারা ভুল কিছু করছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hard Knock at the Door",
+          "bn": "দরজায় সেই জোরালো করাঘাত"
+        },
+        "p": [
+          {
+            "en": "For at-Tabari and al-Baghawi the setting is the raiding parties. Ibn Kathir adds a hadith of 'Umar (RA), agreed upon by al-Bukhari and Muslim, which begins with a rumour inside Madinah. 'Umar and a neighbour from the Ansar took turns going to the Prophet ﷺ and brought each other the day's news. In al-Bukhari's short version (89), the neighbour came back one day, beat hard on the door and said something grave had happened. 'Umar asked Hafsa (RA) whether the Prophet ﷺ had divorced his wives. She said she did not know. So he asked the Prophet ﷺ himself, and the answer was no.",
+            "bn": "তাবারী ও বাগাভীর কাছে প্রেক্ষাপট হলো অভিযানে পাঠানো দলগুলো। ইবন কাসীর এখানে উমর (রাঃ)-এর একটি হাদীসও যোগ করেন, যেটি বুখারী ও মুসলিম দুজনেই এনেছেন। তার শুরু মদীনার ভেতরের এক গুজব দিয়ে। উমর ও তাঁর এক আনসারী প্রতিবেশী পালা করে নবী ﷺ-এর কাছে যেতেন, আর একে অন্যকে সেদিনের খবর এনে দিতেন। বুখারীর ছোট বর্ণনায় (৮৯) আছে, একদিন প্রতিবেশী ফিরে এসে দরজায় জোরে জোরে আঘাত করলেন আর বললেন, গুরুতর কিছু ঘটে গেছে। উমর হাফসা (রাঃ)-কে জিজ্ঞেস করলেন, নবী ﷺ তাঁর স্ত্রীদের তালাক দিয়েছেন কি না। তিনি বললেন, জানেন না। তাই উমর খোদ নবী ﷺ-কেই জিজ্ঞেস করলেন, আর উত্তর এল: না।"
+          },
+          {
+            "en": "Muslim's longer version (1479a) names our verse. The rumour was already going round the mosque when 'Umar came in. Once the Prophet ﷺ had told him it was not so, 'Umar asked whether he might go down and tell the people. Given leave, he stood at the mosque door and announced the truth as loudly as he could. Then, he says, this verse came down, and it was he who had drawn that matter out. The verb he uses, istanbattu, is the verse's own. The rest of the account belongs to the Prophet's ﷺ household and is left aside here.",
+            "bn": "মুসলিমের লম্বা বর্ণনায় (১৪৭৯ক) আমাদের আয়াতটির কথা আছে। উমর যখন মসজিদে ঢোকেন, গুজবটা তখন সেখানে মুখে মুখে ঘুরছে। নবী ﷺ তাঁকে জানালেন যে কথাটা ঠিক নয়। এরপর উমর জানতে চাইলেন, নেমে গিয়ে মানুষকে তা জানাবেন কি না। অনুমতি পেয়ে তিনি মসজিদের দরজায় দাঁড়িয়ে যত জোরে পারেন সত্যটা জানিয়ে দিলেন। তিনি বলেন, এরপর এ আয়াত নাযিল হয়, আর বিষয়টা বের করে এনেছিলেন তিনিই। তাঁর মুখের ক্রিয়াটি, ইসতাম্বাততু, এ আয়াতেরই ক্রিয়া। বর্ণনার বাকি অংশ নবী ﷺ-এর ঘরের কথা, তাই এখানে তা বলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carried Back Before It Travels",
+          "bn": "ছড়ানোর আগে ফিরিয়ে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa law radduhu ila r-rasuli wa ila uli l-amri minhum: had they taken it back to the Messenger and to those in authority among them. At-Tabari begins with silence. They would have kept quiet until its truth or falsehood was established with him or with those in authority, to be confirmed if sound and cancelled if false. Al-Qurtubi and al-Baghawi agree: until the Prophet ﷺ himself spoke of it.",
+            "bn": "ওয়া লাও রাদ্দূহু ইলার রাসূলি ওয়া ইলা উলিল আমরি মিনহুম: যদি তারা তা ফিরিয়ে দিত রাসূলের কাছে আর তাদের মধ্যে যাঁরা কর্তৃত্বশীল তাঁদের কাছে। তাবারী শুরু করেন চুপ থাকা দিয়ে। তারা মুখ বন্ধ রাখত, কানে আসা খবর ছড়াত না, যতক্ষণ না রাসূল ﷺ বা কর্তৃত্বশীলদের কাছে তার সত্য-মিথ্যা সাব্যস্ত হয়। সঠিক হলে তাঁরা তা সমর্থন করতেন, মিথ্যা হলে বাতিল করতেন। কুরতুবী ও বাগাভীও একই কথা বলেন: যতক্ষণ না নবী ﷺ নিজে তা বলেন।"
+          },
+          {
+            "en": "Who are those in authority here? At-Tabari glosses them as their commanders. Al-Qurtubi reports the people of knowledge and understanding from al-Hasan, Qatada and others, the governors from as-Suddi and Ibn Zayd, and, under 'it was said', the commanders of the raiding parties. Al-Baghawi has the Companions of sound judgement, such as Abu Bakr, 'Umar, 'Uthman and 'Ali (RA). Ma'arif al-Qur'an, following al-Jassas, takes in both scholars and rulers. The same phrase stands in 4:59, and the reflection there sets out the wider debate over it.",
+            "bn": "এখানে কর্তৃত্বশীল কারা? তাবারীর ব্যাখ্যায় তাঁরা তাদের আমির। কুরতুবী হাসান, কাতাদা ও অন্যদের থেকে আনেন, তাঁরা ইলম ও ফিকহের মানুষ। সুদ্দী ও ইবন যায়দ থেকে আনেন, তাঁরা শাসক। আর 'বলা হয়েছে' কথাটি দিয়ে আনেন, তাঁরা অভিযানকারী দলের আমির। বাগাভী বলেন, সাহাবিদের মধ্যে যাঁদের বিচারবুদ্ধি পাকা, যেমন আবু বকর, উমর, উসমান ও আলী (রাঃ)। মাআরিফুল কুরআন জাসসাসের পথ ধরে আলিম ও শাসক দুই দলকেই ধরে। একই কথা আছে ৪:৫৯ আয়াতেও, আর এ নিয়ে বড় মতভেদটা তুলে ধরা হয়েছে সেখানকার আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Water Dug From the News",
+          "bn": "খবরের কুয়া খুঁড়ে পানি তোলা"
+        },
+        "p": [
+          {
+            "en": "La-'alimahu lladhina yastanbitunahu minhum: those among them who draw it out would have known it. The verb belongs to wells. Istanbattu l-ma', al-Qurtubi explains, means I brought the water out, and nabat is the first water to come up when a well is dug. Ibn Kathir speaks of a man digging out a spring and bringing it up from its depths. At-Tabari widens the word: whoever brings out a thing that was hidden from the eyes, or from what hearts know, is a mustanbit of it.",
+            "bn": "লাআলিমাহুল্লাযীনা ইয়াসতাম্বিতূনাহূ মিনহুম: তাদের মধ্যে যারা তা বের করে আনে, তারা তা জেনে নিত। ক্রিয়াটি কুয়ার জগতের। কুরতুবী বলেন, ইসতাম্বাততুল মা মানে আমি পানি বের করে আনলাম। আর কুয়া খুঁড়লে প্রথম যে পানি ওঠে, তার নাম নাবাত। ইবন কাসীর বলেন এমন মানুষের কথা, যে ঝরনা খুঁড়ে তার গভীর থেকে পানি তুলে আনে। তাবারী শব্দটিকে আরও ছড়িয়ে দেন: চোখের আড়ালে কিংবা অন্তরের জানার আড়ালে থাকা কিছু যে বের করে আনে, সে-ই তার মুসতাম্বিত।"
+          },
+          {
+            "en": "Who does this digging? At-Tabari reads among them as among those in authority, and describes people who search for a thing and extract it. As-Suddi says those who probe reports; Qatada, those who examine it and care about it; Ibn 'Abbas (RA), those who seek it out. Mujahid gives their questions: what was it, what have you heard? Ibn Zayd, who has the governors in war in mind, gives the test: true or a lie?",
+            "bn": "এই খোঁড়ার কাজটা কারা করে? তাবারী 'তাদের মধ্যে' বলতে বোঝেন কর্তৃত্বশীলদের মধ্যে। এরা এমন মানুষ, যারা বিষয়টা খোঁজে আর বের করে আনে। সুদ্দী বলেন, যারা খবর ঘেঁটে দেখে। কাতাদা বলেন, যারা তা পরখ করে আর যাদের কাছে তা গুরুত্ব পায়। ইবন আব্বাস (রাঃ) বলেন, যারা তার সন্ধান করে। মুজাহিদ তাদের প্রশ্নগুলোই বলে দেন: কী হয়েছিল, তোমরা কী শুনেছ? ইবন যায়দের মনে আছে যুদ্ধের শাসকেরা, আর তিনি দেন পরীক্ষাটা: সত্য, নাকি মিথ্যা?"
+          },
+          {
+            "en": "Truth is not the only thing they would have known. Al-Qurtubi and al-Baghawi add: what of it ought to be told and what ought to be kept. As-Sa'di describes the weighing. If people of judgement, knowledge and composure saw that announcing it would hearten the believers, gladden them and guard them from their enemies, they announced it; if they saw no good in it, or more harm than good, they did not. Al-Qurtubi also finds evidence here for ijtihad where there is no text or consensus, and al-Baghawi for qiyas.",
+            "bn": "শুধু সত্যটুকুই নয়, তারা আরও কিছু জানত। কুরতুবী ও বাগাভী যোগ করেন: এর কতটুকু বলা উচিত, আর কতটুকু চেপে রাখা উচিত। সা'দী সেই ওজন করার ছবিটা দেন। বিচারবুদ্ধি, ইলম ও ধীরতার মানুষেরা যদি দেখতেন, খবরটা জানালে মুমিনেরা চাঙা হবে, খুশি হবে আর শত্রু থেকে সাবধান থাকবে, তবে জানাতেন। যদি দেখতেন এতে উপকার নেই, কিংবা উপকারের চেয়ে ক্ষতি বেশি, তবে জানাতেন না। যেখানে নস বা ইজমা নেই সেখানে ইজতিহাদের দলিলও কুরতুবী এখানে পান, আর বাগাভী পান কিয়াসের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "All but a Few of Whom?",
+          "bn": "সেই অল্প কজন কারা?"
+        },
+        "p": [
+          {
+            "en": "The verse closes: were it not for Allah's favour upon you and His mercy, you would have followed Satan, except a few. Al-Baghawi states the difficulty: without His favour all would have followed, so who is left to except? The commentaries give several answers. One joins the few to the spreading: they spread it, except a few of them. At-Tabari has it from Ibn 'Abbas (RA), for whom the few are the believers, and from Ibn Zayd, who says the verse's words stand out of order, and that without that favour neither few nor many would have been saved. Al-Baghawi names al-Kalbi and al-Farra' for it.",
+            "bn": "আয়াতের শেষ কথা: তোমাদের উপর আল্লাহর অনুগ্রহ ও রহমত না থাকলে তোমরা শয়তানের পেছনে চলতে, অল্প কজন বাদে। জটটা বাগাভী খুলে বলেন: তাঁর অনুগ্রহ ছাড়া তো সবাই চলত, তাহলে বাদ পড়ে কে? তাফসীরগুলোতে এর কয়েকটি উত্তর আছে। একটিতে 'অল্প কজন' জোড়া লাগে ছড়ানোর সঙ্গে: তারা তা ছড়িয়ে দিল, তাদের অল্প কজন বাদে। তাবারী এটি আনেন ইবন আব্বাস (রাঃ) ও ইবন যায়দ থেকে। ইবন আব্বাসের কাছে এই অল্প কজন হলেন মুমিনেরা। ইবন যায়দ বলেন, আয়াতে কথা আগে-পরে সাজানো, আর সেই অনুগ্রহ না থাকলে অল্প বা বেশি কেউই রক্ষা পেত না। এ মতে বাগাভী নাম নেন কালবী ও ফাররার।"
+          },
+          {
+            "en": "A second joins them to the drawing out: they would have known it, except a few. At-Tabari has this from Qatada and Ibn Jurayj, al-Qurtubi from al-Hasan and others, and az-Zajjaj chose it. A third takes the words where they stand. Al-Baghawi gives it under 'it was said': the few are people guided before the Prophet ﷺ came and the Qur'an was sent down, such as Zayd ibn 'Amr ibn Nufayl and Waraqa ibn Nawfal. Al-Qurtubi has something close, with no name attached: a few who held to the oneness of Allah.",
+            "bn": "দ্বিতীয় উত্তরে তা জোড়া লাগে বের করে আনার সঙ্গে: তারা তা জেনে নিত, অল্প কজন বাদে। তাবারী এটি আনেন কাতাদা ও ইবন জুরাইজ থেকে, কুরতুবী আনেন হাসান ও অন্যদের থেকে, আর যাজ্জাজ এটিই বেছে নেন। তৃতীয় উত্তর শব্দগুলোকে নিজের জায়গাতেই রাখে। বাগাভী এটি আনেন 'বলা হয়েছে' কথাটি দিয়ে: অল্প কজন মানে সেই মানুষেরা, যাঁরা নবী ﷺ আসার ও কুরআন নাযিল হওয়ার আগেই হেদায়েত পেয়েছিলেন, যেমন যায়দ ইবন আমর ইবন নুফাইল ও ওয়ারাকা ইবন নাওফাল। কুরতুবীর কিতাবে কাছাকাছি একটি কথা আছে, কারও নাম ছাড়া: অল্প কজন, যাঁরা আল্লাহর একত্ব মানতেন।"
+          },
+          {
+            "en": "The last answer says that a few here means none: you would all have followed him. At-Tabari names nobody for it; Ibn Kathir gives all of you from Qatada. At-Tabari himself prefers the spreading. Someone whom Allah has favoured, he argues, cannot be a follower of Satan; once a matter is made clear, all who draw it out know it equally; and Allah's words should keep the sense that is usual in Arabic. Az-Zajjaj chose otherwise, and no choice is made here.",
+            "bn": "শেষ উত্তরটি বলে, এখানে 'অল্প কজন' মানে কেউই নয়: তোমরা সবাই তার পেছনে চলতে। তাবারী এ মতের কারও নাম বলেন না। ইবন কাসীর কাতাদা থেকে আনেন, 'তোমরা সবাই'। তাবারী নিজে প্রাধান্য দেন ছড়ানোর সঙ্গে জোড়া মতটিকে। তাঁর যুক্তি, আল্লাহ যাকে অনুগ্রহ করেছেন সে শয়তানের অনুসারী হতে পারে না। বিষয় একবার পরিষ্কার হলে যারা বের করে আনে তারা সবাই তা সমান জানে। আর আল্লাহর কথাকে রাখতে হবে আরবি ভাষার প্রচলিত অর্থে। যাজ্জাজের বাছাই অন্য, আর এখানে কোনোটা বেছে নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Message Waiting to Be Sent",
+          "bn": "যে বার্তা এখনো পাঠাইনি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir hears a rebuke for whoever rushes to spread a matter before making sure of it, when it may have no truth. He brings the hadith that relating everything heard is fault enough. Its wording in Abu Dawud (4992) is quoted in the reflection on 49:6; Muslim has it in the introduction to his Sahih, with lie where Abu Dawud has sin. Another, in al-Bukhari (1477), counts qila wa qala, it was said and he said, among three things Allah dislikes for us.",
+            "bn": "ইবন কাসীর এখানে সেই মানুষের প্রতি তিরস্কার শোনেন, যে নিশ্চিত হওয়ার আগেই ছুটে যায় আর এমন কথা ছড়ায় যা হয়তো সত্যই নয়। তিনি সেই হাদীসটি আনেন, যাতে যা শোনা যায় সবই বলে বেড়ানোকে যথেষ্ট দোষ বলা হয়েছে। আবু দাউদের (৪৯৯২) শব্দে তা উদ্ধৃত আছে ৪৯:৬ আয়াতের আলোচনায়। মুসলিম তা এনেছেন তাঁর সহীহ-এর ভূমিকায়, আবু দাউদে যেখানে 'গুনাহ' সেখানে তাঁর বর্ণনায় 'মিথ্যা'। বুখারীর (১৪৭৭) আরেক হাদীসে আমাদের জন্য আল্লাহর অপছন্দের তিনটি জিনিসের একটি হলো কীলা ওয়া কালা, মানে বলা হলো আর সে বলল।"
+          },
+          {
+            "en": "What follows is our own application, not the commentators'. News now reaches a pocket before it reaches anyone who could know. A clip says a road is unsafe, a message says a danger has passed, and forwarding costs nothing. The verse passes no verdict on any outlet, government or group alive today, and neither do we. It gives an order of steps: hold it, take it to someone placed to know, and let the telling wait for the answer. If a life may be at risk, tell those who can act, at once.",
+            "bn": "এরপরের কথাগুলো আমাদের নিজেদের প্রয়োগ, তাফসীরকারদের নয়। এখন খবর পকেটে পৌঁছে যায় এমন কারও কাছে পৌঁছানোর আগে, যিনি সত্যটা জানতে পারেন। একটা ভিডিও বলে রাস্তাটা নিরাপদ নয়, একটা বার্তা বলে বিপদ কেটে গেছে, আর ফরোয়ার্ড করতে কিছুই লাগে না। আজকের কোনো সংবাদমাধ্যম, সরকার বা দলের ব্যাপারে আয়াতটি রায় দেয় না, আমরাও দিই না। আয়াতটি দেয় ধাপের একটা ক্রম: থামুন, যিনি জানতে পারেন তাঁর কাছে নিয়ে যান, উত্তর না আসা পর্যন্ত বলা থামিয়ে রাখুন। কারও প্রাণের ঝুঁকি থাকলে যাঁরা ব্যবস্থা নিতে পারেন, তাঁদের তখনই জানান।"
+          },
+          {
+            "en": "Other verses guard the same door. 24:15 shows talk received by tongues and counted light, 33:60 warns those who shook a city with alarm, and 49:6 asks for a report to be checked. To our eyes this verse adds a question: is it mine to tell? As-Sa'di draws the rule that a matter should be left to those fit for it, since that is nearer to what is right. 'Umar had his answer from the Prophet ﷺ himself, and still asked before announcing it.",
+            "bn": "আরও কিছু আয়াত একই দরজা পাহারা দেয়। ২৪:১৫ দেখায় জিভে জিভে নেওয়া কথা, যাকে হালকা ভাবা হয়েছিল। ৩৩:৬০ সাবধান করে তাদের, যারা আতঙ্ক ছড়িয়ে একটা শহরকে কাঁপিয়ে দিয়েছিল। ৪৯:৬ বলে খবর যাচাই করতে। আমাদের চোখে এ আয়াত আরেকটা প্রশ্ন যোগ করে: কথাটা কি আমার বলার? সা'দী এখান থেকে একটা নিয়ম বের করেন। কোনো বিষয় ছেড়ে দিতে হবে তার যোগ্য মানুষের হাতে, কারণ সেটাই সঠিকের বেশি কাছে। উমর উত্তরটা পেয়েছিলেন খোদ নবী ﷺ-এর মুখে, তবু ঘোষণা করার আগে অনুমতি চেয়েছিলেন।"
+          }
+        ]
+      }
+    ]
+  },
   "4:84": {
     "sections": [
       {

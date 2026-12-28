@@ -71263,6 +71263,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Pride is something we put into our own hearts, while calm is sent down by Allah; when a quarrel heats up, ask Him for the calm and hold to the word of taqwa.",
     "lessonBn": "জিদ আমরা নিজেরাই নিজেদের অন্তরে ঢোকাই, আর প্রশান্তি নাযিল করেন আল্লাহ। ঝগড়া গরম হয়ে উঠলে তাঁর কাছে সেই প্রশান্তি চান, আর তাকওয়ার কালিমা আঁকড়ে থাকুন।"
+  },
+  "4:83": {
+    "reflectionEn": "Some news is hard to hold. A rumour of safety lifts me, a rumour of danger shakes me, and either way I am already looking for someone to tell. This verse describes people who did just that: the matter reached them, and they spread it. Allah shows them another road. They could have carried it to the Messenger ﷺ and to those entrusted with their affairs, and the ones able to draw out its truth would have known it. Then He reminds the believers what kept them from following Satan: His favour and His mercy. So the pause before I speak is not coldness. It is a mercy I can ask for. What reached me today, and did I check it before I gave it away?",
+    "reflectionBn": "কিছু খবর চেপে রাখা কঠিন। নিরাপত্তার গুজবে মন হালকা হয়, বিপদের গুজবে বুক কাঁপে। দুই বেলাতেই আমি খুঁজতে থাকি কাকে বলা যায়। এ আয়াত ঠিক এমন কিছু মানুষের কথা বলে: খবর তাদের কাছে এল, আর তারা তা ছড়িয়ে দিল। আল্লাহ তাদের আরেকটা পথ দেখান। খবরটা তারা নিয়ে যেতে পারত রাসূল ﷺ-এর কাছে, আর যাঁদের হাতে তাদের দায়িত্ব তাঁদের কাছে। তাহলে যাঁরা ভেতরের সত্যটা বের করে আনতে পারেন, তাঁরা তা জেনে নিতেন। তারপর তিনি মুমিনদের মনে করিয়ে দেন, শয়তানের পেছনে চলা থেকে তাদের বাঁচিয়েছে তাঁরই অনুগ্রহ ও রহমত। তাই কথা বলার আগে একটু থামা মানে নির্লিপ্ত থাকা নয়। এ এক রহমত, যা আমি চেয়ে নিতে পারি। আজ আমার কাছে কী খবর এল, আর অন্যকে দেওয়ার আগে আমি কি তা যাচাই করেছি?",
+    "pointsEn": [
+      "What was the last piece of news I passed on, and how did I know it was true?",
+      "Do I check good news as carefully as bad news, or do I let it through because I like it?",
+      "Who in my life is placed to know the truth of such things, and do I ask them before I tell others?",
+      "Have I ever told something true that was not mine to tell, or that helped no one?",
+      "When did Allah hold me back from repeating something I would now regret?"
+    ],
+    "pointsBn": [
+      "শেষ যে খবরটা আমি অন্যকে দিয়েছি, সেটা যে সত্য তা আমি জেনেছিলাম কীভাবে?",
+      "ভালো খবর কি আমি খারাপ খবরের মতোই যাচাই করি, নাকি শুনতে ভালো লাগে বলে ছেড়ে দিই?",
+      "আমার চেনাজানার মধ্যে এমন বিষয়ের সত্যটা কে জানতে পারেন, আর অন্যদের বলার আগে আমি কি তাঁকে জিজ্ঞেস করি?",
+      "এমন কোনো সত্য কথা কি কখনো বলে ফেলেছি, যা বলার দায়িত্ব আমার ছিল না, কিংবা যাতে কারও উপকার হয়নি?",
+      "কোন কথাটা ছড়ানো থেকে আল্লাহ আমাকে আটকে রেখেছিলেন, যা ছড়ালে আজ আফসোস করতাম?"
+    ],
+    "lessonEn": "When news stirs your hope or your fear, hold it, take it to someone able to know the truth of it, and pass on only what is sound and does good.",
+    "lessonBn": "কোনো খবর আশা বা ভয় জাগালে আগে তা নিজের কাছে রাখুন, সত্যটা যিনি জানতে পারেন তাঁর কাছে নিয়ে যান, আর ছড়ান শুধু সেটুকু যা সঠিক ও উপকারী।"
   }
 };
 
