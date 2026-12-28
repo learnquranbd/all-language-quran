@@ -5811,6 +5811,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:68": {
+    "sections": [
+      {
+        "h": {
+          "en": "Asking, Too Late, Against Others",
+          "bn": "দেরিতে চাওয়া, অন্যের বিরুদ্ধে"
+        },
+        "p": [
+          {
+            "en": "Rabbana atihim di'fayni mina l-'adhabi wa-l'anhum la'nan kabira: our Lord, give them double of the punishment, and curse them with a great curse. The verse has eight Arabic words, and all of them are still inside the speech that began in 33:66. There the people of the Fire wished they had obeyed Allah and the Messenger. In 33:67 they named the masters and the great ones they had obeyed instead. Here they stop explaining and ask for something.",
+            "bn": "রব্বানা আতিহিম দি'ফাইনি মিনাল আযাবি ওয়ালআনহুম লা'নান কাবীরা: হে আমাদের রব, তাদেরকে দ্বিগুণ শাস্তি দিন আর তাদেরকে মহা অভিশাপ দিন। আরবিতে আয়াতটি আট শব্দের। ৩৩:৬৬ আয়াতে যে কথা শুরু হয়েছিল, এই আটটি শব্দও সেই কথারই অংশ। সেখানে আগুনের বাসিন্দারা আফসোস করেছিল, যদি আল্লাহ ও রাসূলকে মানতাম! ৩৩:৬৭ আয়াতে তারা জানাল, এর বদলে কোন নেতা আর বড়দের মেনেছিল। এবার আর ব্যাখ্যা নয়, এবার তারা কিছু চাইছে।"
+          },
+          {
+            "en": "What they ask for is worth noticing. Rabbana, our Lord, opens their words in 33:67 and opens them again here, so twice in two verses they call on the Lord they had not obeyed. Yet their speech, across three verses, holds a wish, an accusation and a request, and no plea for their own forgiveness. That is an observation on the passage, not a commentator's remark. As-Sa'di does describe their mood: once they knew that they and their great ones alike deserved punishment, they wanted to get satisfaction from those who had misled them.",
+            "bn": "কী চাইছে, সেটা খেয়াল করার মতো। ৩৩:৬৭ আয়াতে তাদের কথা শুরু হয়েছিল রব্বানা বলে, এখানেও তাই। যে রবকে তারা মানেনি, পরপর দুই আয়াতে দুবার তাঁকেই ডাকছে। অথচ তিনটি আয়াতজুড়ে তাদের কথায় আছে এক আফসোস, এক অভিযোগ আর এক আবদার; নিজেদের জন্য মাফ চাওয়া কোথাও নেই। এটুকু আয়াতগুলো পড়ে আমাদের লক্ষ করা, কোনো তাফসীরকারের মন্তব্য নয়। তাদের মনের অবস্থাটা অবশ্য সা'দী বলেছেন: যখন তারা বুঝল যে তারা আর তাদের বড়রা সবাই শাস্তির যোগ্য, তখন যারা পথ ভুলিয়েছে তাদের উপর মনের ঝাল মেটাতে চাইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Double, but Double of What?",
+          "bn": "দ্বিগুণ, তবে কিসের দ্বিগুণ?"
+        },
+        "p": [
+          {
+            "en": "The request turns on one word, di'fayn, and the commentators measure it differently. At-Tabari measures it from where the speakers stand: punish them with twice the punishment with which You punish us. Al-Muyassar, reading 33:67 and 33:68 together, says nearly the same, twice our punishment. On this reading the followers' own pain is the unit. They know what one share feels like, and they ask for two such shares to be laid on the people they used to follow.",
+            "bn": "পুরো আবদার দাঁড়িয়ে আছে দি'ফাইন শব্দটির উপর, আর তাফসীরকারেরা এর মাপ নেন একেক জায়গা থেকে। তাবারী মাপেন বক্তাদের নিজেদের অবস্থা দিয়ে: আমাদের যে শাস্তি দিচ্ছেন, তাদের দিন তার দুই গুণ। মুয়াসসার ৩৩:৬৭ ও ৩৩:৬৮ একসঙ্গে পড়ে প্রায় একই কথা বলে, আমাদের শাস্তির দ্বিগুণ। এভাবে পড়লে অনুসারীদের নিজের যন্ত্রণাই মাপকাঠি। এক ভাগ কেমন লাগে তা তারা জানে। যাদের পেছনে চলত, তাদের উপর তারা চাইছে এমন দুই ভাগ।"
+          },
+          {
+            "en": "Al-Baghawi measures against everyone else: double the punishment of others. Al-Qurtubi reports two further answers, and these count kinds rather than amounts. Qatada said the two are the punishment of this world and the punishment of the Hereafter. Another view, which he gives without a name, is that they are the punishment for disbelief and the punishment for leading astray. He unfolds it this way: punish them with twice what You punish us with, for they went astray themselves and they led others astray.",
+            "bn": "বাগাভী মাপেন বাকিদের সঙ্গে তুলনা করে: অন্যদের শাস্তির দ্বিগুণ। কুরতুবী আরও দুটি উত্তর এনেছেন, আর সেখানে পরিমাণ নয়, গোনা হচ্ছে শাস্তির ধরন। কাতাদা বলেছেন, দুটি মানে দুনিয়ার শাস্তি আর আখিরাতের শাস্তি। আরেকটি মত কুরতুবী কারও নাম না নিয়ে উল্লেখ করেন: একটি কুফরির শাস্তি, অন্যটি পথভ্রষ্ট করার শাস্তি। কথাটা তিনি খুলে বলেন এভাবে: আমাদের যে শাস্তি দিচ্ছেন তাদের দিন তার দুই গুণ, কারণ তারা নিজেরাও পথ হারিয়েছে, অন্যদেরও পথ হারিয়েছে।"
+          },
+          {
+            "en": "Ibn Kathir's gloss is close to that last view: for their disbelief and for their misleading us. Does the word fix the number at two? On 33:30, where the same word appears, al-Qurtubi quotes an-Nahhas, who says of the present verse that di'fayn means two likes, and who gives an everyday example: if you pay me a dirham I will pay you its double, meaning two dirhams. He also quotes al-Azhari, that in Arab speech di'f is a like and whatever goes beyond it, not limited to two. The debate over 33:30 itself is told in the reflection on 33:31.",
+            "bn": "ইবন কাসীরের ব্যাখ্যা এই শেষ মতের কাছাকাছি: তাদের কুফরির জন্য, আর আমাদের পথভ্রষ্ট করার জন্য। শব্দটা কি ঠিক দুইয়েই আটকে থাকে? একই শব্দ আছে ৩৩:৩০ আয়াতে। সেখানে কুরতুবী নাহহাসের কথা এনেছেন। আমাদের এই আয়াত নিয়ে নাহহাস বলেন, দি'ফাইন মানে সমান দুটি। রোজকার একটা উদাহরণও দেন: তুমি আমাকে এক দিরহাম দিলে আমি তোমাকে তার দ্বিগুণ দেব, মানে দুই দিরহাম। কুরতুবী আযহারীর কথাও আনেন: আরবদের ভাষায় দি'ফ হলো সমান একটি আর তার চেয়ে যা বাড়ে, দুইয়ে তা সীমাবদ্ধ নয়। ৩৩:৩০ নিয়ে মূল আলোচনাটা আছে ৩৩:৩১ আয়াতের ভাবনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A True Charge, Half Told",
+          "bn": "সত্য অভিযোগ, তবে অর্ধেকটা"
+        },
+        "p": [
+          {
+            "en": "There is a truth inside the complaint. The second share is asked for because these people led others off the way. At-Tabari, on 33:67, spells out what the followers say was taken from them: they moved us off the road of truth and the path of guidance, off faith in You, affirming Your oneness and obeying You sincerely in the world. The Qur'an itself treats that as an added weight. In 16:25, those who mislead others carry their own burdens in full, and some of the burdens of the people they misled.",
+            "bn": "অভিযোগটার ভেতরে সত্য আছে। বাড়তি ভাগটা চাওয়া হচ্ছে এ কারণে যে এরা অন্যদের পথ থেকে সরিয়েছিল। অনুসারীরা কী হারানোর কথা বলছে, ৩৩:৬৭ আয়াতে তাবারী তা খুলে বলেন: তারা আমাদের সরিয়ে দিয়েছিল সত্যের রাস্তা আর হিদায়াতের পথ থেকে, আপনার প্রতি ঈমান থেকে, আপনার একত্ব মেনে নেওয়া আর দুনিয়ায় খাঁটি মনে আপনার আনুগত্য করা থেকে। কুরআন নিজেও একে বাড়তি বোঝা হিসেবে দেখে। ১৬:২৫ আয়াতে আছে, যারা অন্যদের পথভ্রষ্ট করে তারা নিজেদের বোঝা পুরোটাই বইবে, সঙ্গে বইবে যাদের ভুল পথে নিয়েছে তাদের বোঝারও কিছুটা।"
+          },
+          {
+            "en": "But the complaint leaves something out. One verse earlier the speakers said ata'na, we obeyed. Al-Qurtubi completes the phrase for them: we obeyed them in disobeying You and in what they called us to. As-Sa'di's completion is, and we imitated them in their misguidance. The masters did the calling; the obeying was done by the ones now speaking. They ask for the masters' share to be raised, and in this verse they say nothing of their own.",
+            "bn": "তবে অভিযোগে একটা কথা বাদ পড়ে গেছে। এক আয়াত আগেই তারা বলেছে আতা'না, আমরা মেনেছি। কুরতুবী তাদের হয়ে বাক্যটা পুরো করেন: আপনার অবাধ্য হতে আমরা তাদের মেনেছি, তারা যেদিকে ডেকেছে সেদিকে গিয়েছি। সা'দীর ভাষায়, তাদের গোমরাহীতে আমরা তাদেরই অনুকরণ করেছি। ডাকটা ছিল নেতাদের, কিন্তু মানার কাজটা করেছে তারাই, যারা এখন কথা বলছে। নেতাদের ভাগ বাড়ানোর কথা তারা তুলছে। নিজেদের ভাগের কথা এ আয়াতে একবারও বলছে না।"
+          },
+          {
+            "en": "Al-Muyassar draws the lesson out in its closing lines on the two verses. They show, it says, that obeying anyone other than Allah in what goes against His command and the command of His Messenger brings Allah's displeasure and punishment, and that the follower and the one followed share in that punishment; so let the Muslim beware of this. The warning is addressed to the one who follows. Being led is part of the story, but it is not the whole of it.",
+            "bn": "দুই আয়াতের আলোচনা শেষ করতে গিয়ে মুয়াসসার শিক্ষাটা সামনে আনে। তার কথায়, এখানে প্রমাণ আছে যে আল্লাহ ও তাঁর রাসূলের হুকুমের বিরুদ্ধে গিয়ে অন্য কাউকে মানলে আল্লাহর অসন্তোষ ও শাস্তি নেমে আসে। অনুসারী আর যার অনুসরণ করা হয়েছে, শাস্তিতে দুজনেই শরিক। মুসলিম যেন এ থেকে সাবধান থাকে। হুঁশিয়ারিটা যে অনুসরণ করে, তাকেই শোনানো। কেউ আমাকে টেনে নিয়ে গেছে, কথাটা কাহিনির একটা অংশ, পুরো কাহিনি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer Heard in Another Surah",
+          "bn": "জবাবটা শোনা যায় অন্য সূরায়"
+        },
+        "p": [
+          {
+            "en": "This passage records the request and gives no reply to it; the next verse, 33:69, turns to the believers. As-Sa'di supplies the reply all the same: Allah says, for each there is double. Those are the words of 7:38, where the last to enter the Fire ask for a double punishment for the first. He explains it in his own words: all of you took part in disbelief and in acts of disobedience, so you will share in the penalty, even though the punishment of some will differ from that of others as their crimes differ.",
+            "bn": "এখানে আবদারটা আছে, জবাব নেই। পরের আয়াত ৩৩:৬৯ কথা ঘুরিয়ে নেয় মু'মিনদের দিকে। জবাবটা তবু সা'দী জানিয়ে দেন: আল্লাহ বলেন, প্রত্যেকের জন্যই দ্বিগুণ। কথাটা ৭:৩৮ আয়াতের, যেখানে আগুনে শেষে আসা দল আগে আসা দলের জন্য দ্বিগুণ শাস্তি চায়। সা'দী নিজের ভাষায় ব্যাখ্যা করেন: কুফরি আর নাফরমানিতে তোমরা সবাই শরিক ছিলে, তাই শাস্তিতেও শরিক হবে; তবে অপরাধ যেমন কমবেশি, একজনের শাস্তি আরেকজনের চেয়ে তেমনি কমবেশি হবে।"
+          },
+          {
+            "en": "Al-Qurtubi, commenting on 7:38, names this verse as its parallel. Set beside each other, the pleas show a small difference. 7:38 asks for 'adhaban di'fan, a double punishment. So does 38:61, where people in the Fire say: our Lord, whoever brought this upon us, increase for him double punishment in the Fire. Here the word becomes di'fayn, and a curse is added after it. That comparison is ours. How the commentators explain a double share for the followers too is set out in the reflection on 7:38.",
+            "bn": "৭:৩৮ আয়াতের আলোচনায় কুরতুবী এ আয়াতকে তার জোড়া হিসেবে উল্লেখ করেন। আবদারগুলো পাশাপাশি রাখলে ছোট একটা তফাত চোখে পড়ে। ৭:৩৮ আয়াতে চাওয়া হয় আযাবান দি'ফান, দ্বিগুণ শাস্তি। ৩৮:৬১ আয়াতেও তাই। সেখানে আগুনের লোকেরা বলে: হে আমাদের রব, যে আমাদের এর সামনে এনেছে, আগুনে তার শাস্তি দ্বিগুণ বাড়িয়ে দিন। আর এখানে শব্দটা হয়ে যায় দি'ফাইন, তার পরে যোগ হয় অভিশাপ। এ তুলনা আমাদের। অনুসারীদের ভাগেও দ্বিগুণ কেন, তাফসীরকারদের সেই ব্যাখ্যা আছে ৭:৩৮ আয়াতের ভাবনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Curse Would Do",
+          "bn": "অভিশাপে তারা কী চায়"
+        },
+        "p": [
+          {
+            "en": "The second request is wa-l'anhum la'nan kabira: and curse them with a great curse. What exactly are they asking for? At-Tabari answers, disgrace them with a great disgrace. Al-Muyassar answers, drive them out of Your mercy with a severe driving out. Al-Baghawi relays from al-Kalbi that it means much punishment. One hears shame in the word, one hears distance, and one hears more of the pain already asked for. The three are given as explanations of the same phrase, and none of them argues against the others.",
+            "bn": "দ্বিতীয় আবদার, ওয়ালআনহুম লা'নান কাবীরা: আর তাদেরকে মহা অভিশাপ দিন। এতে তারা ঠিক কী চাইছে? তাবারীর উত্তর: তাদেরকে লাঞ্ছিত করুন, বড় লাঞ্ছনায়। মুয়াসসারের উত্তর: আপনার রহমত থেকে তাদের কঠোরভাবে তাড়িয়ে দিন। বাগাভী কালবীর সূত্রে জানান, এর মানে অনেক শাস্তি। শব্দটিতে একজন শোনেন লাঞ্ছনা, একজন দূরত্ব, আর একজন সেই যন্ত্রণারই বাড়তি অংশ যা আগেই চাওয়া হয়েছে। একই কথার তিনটি ব্যাখ্যা, কেউ কারও বিরুদ্ধে যুক্তি দেননি।"
+          },
+          {
+            "en": "Ibn Kathir explains the curse in 33:64, four verses earlier, as Allah having put the disbelievers far from His mercy. Read with that, the request turns bitter. The people asking for this curse belong to the group 33:64 has already described as cursed. They want others sent far from a mercy they are far from themselves, and nothing in the passage says that asking for it brings them any nearer. This is our reading of the two verses together. The word la'nah is weighed at more length in the reflection on 2:161.",
+            "bn": "চারটি আয়াত আগে ৩৩:৬৪ আয়াতের অভিশাপ বোঝাতে ইবন কাসীর বলেন, আল্লাহ কাফিরদের তাঁর রহমত থেকে দূরে সরিয়ে দিয়েছেন। সেটা মাথায় রেখে পড়লে আবদারটা তেতো ঠেকে। যারা এ অভিশাপ চাইছে, ৩৩:৬৪ আয়াত তাদের দলকেই আগে অভিশপ্ত বলেছে। যে রহমত থেকে নিজেরাই দূরে, অন্যদেরও তারা সেখান থেকে দূরে পাঠাতে চায়। আর এ চাওয়া যে তাদের একটুও কাছে আনে, আয়াতগুলোতে তেমন কোনো কথা নেই। দুই আয়াত মিলিয়ে এ আমাদের পাঠ। লা'নত শব্দটি নিয়ে আরও আলোচনা আছে ২:১৬১ আয়াতের ভাবনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Letter: Great or Many",
+          "bn": "এক হরফের তফাত: মহা, না বহু"
+        },
+        "p": [
+          {
+            "en": "The last word is recited in two ways. 'Asim read kabiran, with a ba', great; the other reading is kathiran, with a tha', many or much. At-Tabari and al-Baghawi name 'Asim alone for the ba', while al-Qurtubi also names Ibn Mas'ud (RA) and his companions, and Yahya. At-Tabari reports the tha' from the general body of reciters in the great cities and prefers it because of their agreement. Al-Qurtubi says Abu Hatim, Abu 'Ubayd and an-Nahhas chose it too.",
+            "bn": "শেষ শব্দটি দুই ভাবে পড়া হয়। আসিম পড়েছেন কাবীরান, বা হরফ দিয়ে, মানে মহা বা বড়। অন্য কিরাআত কাসীরান, সা হরফ দিয়ে, মানে বহু বা অনেক। বা দিয়ে পড়ার বেলায় তাবারী ও বাগাভী শুধু আসিমের নাম নেন। কুরতুবী সঙ্গে যোগ করেন ইবন মাসঊদ (রাঃ) ও তাঁর সঙ্গীদের নাম, আর ইয়াহইয়ার নাম। তাবারী জানান, বড় শহরগুলোর সাধারণ কারীরা পড়েছেন সা দিয়ে, আর তাঁদের ঐকমত্যের কারণে তিনি সেটাকেই প্রাধান্য দেন। কুরতুবী বলেন, আবূ হাতিম, আবূ উবাইদ ও নাহহাসও সেটাই বেছে নিয়েছেন।"
+          },
+          {
+            "en": "Those who read many point to other verses for support. Al-Baghawi cites 2:161, where the curse of Allah, the angels and all the people is upon those who die disbelieving, and says this bears witness to muchness: time after time. Al-Qurtubi cites 2:159, those whom Allah curses and whom the cursers curse. Yet he does not leave the two readings as rivals. The ba', he says, comes back in meaning to the tha', because what is great is also abundant and mighty in measure.",
+            "bn": "যাঁরা বহু পড়েন, তাঁরা অন্য আয়াত থেকে সমর্থন আনেন। বাগাভী আনেন ২:১৬১, যেখানে কুফরি নিয়ে মারা যাওয়া লোকদের উপর আল্লাহর, ফেরেশতাদের ও সব মানুষের লা'নতের কথা আছে। তিনি বলেন, এতে আধিক্যের সাক্ষ্য মেলে: বারবার, একের পর এক। কুরতুবী আনেন ২:১৫৯, যাদেরকে আল্লাহ লা'নত করেন, লা'নতকারীরাও লা'নত করে। তবে দুই কিরাআতকে তিনি প্রতিপক্ষ বানিয়ে রাখেন না। তাঁর কথায়, বা দিয়ে পড়লেও অর্থ ঘুরে সা-এর কাছেই আসে, কারণ যা বড় তা পরিমাণেও অনেক আর বিশাল।"
+          },
+          {
+            "en": "Ibn Kathir does not choose between them. The two are close in meaning, he writes, and the reciter is free to take either; whichever he recites is good, but he is not to join both. There is a courtesy in that rule which reaches past this one word. A difference handed down with care does not have to be settled by blending it, or by running one side down. One person recites great, another recites many, and each can leave the other's word whole.",
+            "bn": "ইবন কাসীর কোনো একটিকে বেছে নেন না। তিনি লেখেন, দুটির অর্থ কাছাকাছি। কারী যেটা ইচ্ছা পড়তে পারেন, যেটাই পড়ুন সুন্দর, তবে দুটি একসঙ্গে জুড়ে পড়বেন না। এ নিয়মে একটা সৌজন্য আছে, আর তা এই এক শব্দেই ফুরিয়ে যায় না। যত্ন করে পৌঁছে দেওয়া মতভেদ মেটাতে গিয়ে দুটিকে মিশিয়ে ফেলতে হয় না, এক পক্ষকে খাটোও করতে হয় না। কেউ পড়েন মহা, কেউ পড়েন বহু। একজন আরেকজনের শব্দ অক্ষত রেখেই চলতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Word in Another Prayer",
+          "bn": "একই শব্দ, আরেক দোয়ায়"
+        },
+        "p": [
+          {
+            "en": "To show how near the two words are, Ibn Kathir brings a hadith about prayer, not about this verse. In al-Bukhari's wording (834), 'Abdullah ibn 'Amr reports from Abu Bakr as-Siddiq (RA) that he said to the Messenger of Allah ﷺ: “Teach me a supplication to make in my prayer.” He said: “Say: O Allah, I have wronged myself with much wrong, and none forgives sins but You, so forgive me with a forgiveness from Yourself and have mercy on me. Indeed You are the Forgiving, the Merciful” (our translation).",
+            "bn": "শব্দ দুটি কত কাছাকাছি, তা দেখাতে ইবন কাসীর একটি হাদীস আনেন। হাদীসটি নামাজের দোয়া নিয়ে, এ আয়াত নিয়ে নয়। বুখারীর বর্ণনায় (৮৩৪) আবদুল্লাহ ইবন আমর আবূ বকর সিদ্দীক (রাঃ) থেকে জানান, তিনি রাসূলুল্লাহ ﷺ-কে বললেন: “আমাকে একটি দোয়া শিখিয়ে দিন, যা আমি আমার নামাজে পড়ব।” তিনি বললেন: “বলো: হে আল্লাহ, আমি নিজের উপর অনেক জুলুম করেছি, আর আপনি ছাড়া গুনাহ মাফ করার কেউ নেই। তাই আপনার পক্ষ থেকে আমাকে মাফ করে দিন, আমার উপর রহম করুন। নিশ্চয়ই আপনি ক্ষমাশীল, পরম দয়ালু” (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "The word for much there is kathiran. Muslim (2705) records the same prayer with kabiran, great wrong, and notes that Qutaybah, one of the two men he heard it from, said kathiran. Ibn Kathir calls both sound in meaning. Some, he says, liked the person praying to say the two words together; he questions this, and thinks it better to say one at one time and the other at another, just as the reciter does with the two readings. None of the commentaries read here offers a hadith that explains the verse itself.",
+            "bn": "সেখানে অনেক বোঝাতে শব্দটি কাসীরান। মুসলিম (২৭০৫) একই দোয়া এনেছেন কাবীরান শব্দে, বড় জুলুম। সঙ্গে জানিয়ে দিয়েছেন, যে দুজনের কাছে তিনি এটি শুনেছেন তাঁদের একজন, কুতাইবা, বলেছেন কাসীরান। ইবন কাসীরের মতে অর্থের দিক থেকে দুটিই সঠিক। তিনি জানান, কেউ কেউ দোয়ায় দুটি শব্দ একসঙ্গে বলা পছন্দ করতেন। এ নিয়ে তিনি প্রশ্ন তোলেন। তাঁর কাছে ভালো হলো কখনো এটি, কখনো ওটি বলা, কারী যেমন দুই কিরাআতের বেলায় করেন। আয়াতটিকেই ব্যাখ্যা করে, এমন কোনো হাদীস এখানে পড়া তাফসীরগুলোতে নেই।"
+          },
+          {
+            "en": "Put the two prayers side by side, and one word falls in two very different places. In the Fire, great or much describes the curse they want for someone else. In the prayer taught to Abu Bakr (RA), it describes the wrong a person has done to himself, and what follows is a plea for forgiveness and mercy. Ibn Kathir was comparing words; the contrast between the prayers is ours. Still, it shows what the speech in these verses never arrives at: a sentence that begins with I, and asks to be forgiven.",
+            "bn": "দোয়া দুটি পাশাপাশি রাখুন। একই শব্দ বসেছে একেবারে আলাদা দুই জায়গায়। আগুনে মহা বা বহু কথাটা সেই অভিশাপের মাপ, যা তারা অন্যের জন্য চায়। আবূ বকর (রাঃ)-কে শেখানো দোয়ায় তা নিজের উপর নিজের করা জুলুমের মাপ, আর তার পরেই আসে মাফ আর রহমত চাওয়া। ইবন কাসীর মিলিয়ে দেখছিলেন শব্দ, দোয়া দুটির এ তুলনা আমাদের। তবু এতে ধরা পড়ে, এই আয়াতগুলোর বক্তারা কোন কথাটায় পৌঁছায়ই না: যে কথা শুরু হয় আমি দিয়ে, আর শেষ হয় মাফ চেয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before I Name Who Misled Me",
+          "bn": "দোষ দেওয়ার আগে নিজের হিসাব"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports what people in the Fire say, as the text describes them. It is not a supplication handed to the reader, and it licenses nothing against any living person or community: no curse on a leader, a scholar or a group, and no claim to know who will stand in that place. Nor does it tell anyone who was deceived or pressured that the wrong done to them was nothing. What it shows is that pointing to whoever led us does not settle our own account.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আগুনের লোকেরা কী বলবে, আয়াত তা-ই জানাচ্ছে, আর তাদের কথা বলছে কুরআন যেমন বলেছে তেমনভাবেই। পাঠকের হাতে তুলে দেওয়া কোনো দোয়া এটি নয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না: কোনো নেতা, আলেম বা দলকে অভিশাপ দেওয়ার নয়, কে সেখানে থাকবে তা জানার দাবিরও নয়। যাকে ঠকানো হয়েছে বা চাপ দেওয়া হয়েছে, তার উপর করা অন্যায়টা কিছুই না, এমন কথাও আয়াত বলে না। শুধু দেখায়, কে আমাদের নিয়ে গেছে তা আঙুল তুলে দেখালেই নিজের হিসাব চুকে যায় না।"
+          },
+          {
+            "en": "What remains is close to home, and it has two ends. I follow people: a teacher, a friend, a voice I have come to trust. What they ask of me can be measured now against what Allah and His Messenger ﷺ have asked, and left alone where it goes against that. People also follow me: a child, a student, a younger colleague. If I lead them somewhere wrong, my share does not stop at my own deed. Both checks can be made today, and neither needs anybody to be cursed.",
+            "bn": "যা থাকে তা একেবারে ঘরের কথা, আর তার দুটি দিক। আমি মানুষের পেছনে চলি: কোনো শিক্ষক, কোনো বন্ধু, ভরসা করি এমন কোনো কণ্ঠ। তারা আমার কাছে যা চায়, আল্লাহ ও তাঁর রাসূল ﷺ যা চেয়েছেন তার সঙ্গে সেটা এখনই মিলিয়ে দেখা যায়, উল্টো হলে ছেড়েও দেওয়া যায়। আবার আমার পেছনেও মানুষ চলে: সন্তান, ছাত্র, বয়সে ছোট সহকর্মী। তাদের ভুল দিকে নিলে আমার ভাগ শুধু নিজের কাজটুকুতে থামে না। দুটো যাচাই আজই করা যায়, আর এর কোনোটির জন্যই কাউকে অভিশাপ দিতে হয় না।"
+          }
+        ]
+      }
+    ]
+  },
   "33:69": {
     "sections": [
       {

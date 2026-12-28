@@ -67885,6 +67885,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A wrong you settle into does not stay still; it can carry you toward denying and mocking what you once honoured, so turn back while the signs of Allah still move you.",
     "lessonBn": "যে গুনাহে আপনি থিতু হয়ে যান তা এক জায়গায় বসে থাকে না। একদিন যাকে সম্মান করতেন, তাকেই অস্বীকার ও ঠাট্টা করার দিকে তা টেনে নিতে পারে। তাই আল্লাহর নিদর্শন যতদিন মনকে নাড়া দেয়, ততদিনের মধ্যেই ফিরে আসুন।"
+  },
+  "33:68": {
+    "reflectionEn": "They have stopped wishing and started asking. Our Lord, they say, give them double the punishment, and curse them with a great curse. After everything, the prayer on their lips is about someone else's pain. The ones they blame did lead them wrong, and misleading people is a heavy thing to carry. But one verse earlier the speakers had said, we obeyed. The following was their own. I know a small version of this voice. It can list who misled me, who pressed me, who set a bad example, and it goes quiet when it reaches my part. I still have time for a different prayer, one that begins with what I did and asks to be forgiven.",
+    "reflectionBn": "আফসোস থামিয়ে এবার তারা চাইতে শুরু করেছে। হে আমাদের রব, তাদেরকে দ্বিগুণ শাস্তি দিন, আর মহা অভিশাপ দিন। এত কিছুর পরেও তাদের মুখের দোয়াটা অন্যের যন্ত্রণা নিয়ে। যাদের দোষ দিচ্ছে, তারা সত্যিই ভুল পথে নিয়েছিল, আর মানুষকে পথ ভোলানোর বোঝা খুব ভারী। কিন্তু এক আয়াত আগে তারা নিজেরাই বলেছে, আমরা মেনেছি। পেছনে চলার কাজটা তাদের নিজেদের। এই গলার ছোট একটা রূপ আমার চেনা। কে আমাকে ভুল বুঝিয়েছে, কে চাপ দিয়েছে, কে খারাপ নজির রেখেছে, সব সে গড়গড় করে বলতে পারে। আমার নিজের অংশে এলেই চুপ। আমার হাতে এখনো সময় আছে অন্য এক দোয়ার, যা শুরু হয় আমি কী করেছি তা দিয়ে, আর যাতে থাকে মাফ চাওয়া।",
+    "pointsEn": [
+      "When something goes wrong because I listened to someone, how long do I talk about them before I mention my own choice?",
+      "Whose word do I follow without ever checking it against what Allah has asked of me?",
+      "Who takes their direction from me, and where am I leading them this week?",
+      "Is there someone whose punishment I think about more often than my own forgiveness?",
+      "What would I say if my next prayer had to begin with my own wrong?"
+    ],
+    "pointsBn": [
+      "কারও কথা শুনে কিছু ভুল হয়ে গেলে, নিজের সিদ্ধান্তের কথায় আসার আগে আমি কতক্ষণ তাকে নিয়েই কথা বলি?",
+      "কার কথা আমি মেনে চলি, অথচ আল্লাহ আমার কাছে যা চেয়েছেন তার সঙ্গে কখনো মিলিয়ে দেখিনি?",
+      "কে আমাকে দেখে পথ ঠিক করে, আর এ সপ্তাহে আমি তাকে কোন দিকে নিচ্ছি?",
+      "এমন কেউ কি আছে, যার শাস্তির কথা আমি নিজের মাফ পাওয়ার চেয়ে বেশি ভাবি?",
+      "আমার পরের দোয়াটা যদি নিজের ভুল দিয়ে শুরু করতে হতো, আমি কী বলতাম?"
+    ],
+    "lessonEn": "Check whom you follow while you can still turn back, and when you have gone wrong, begin with your own part and ask forgiveness instead of asking for someone else's punishment.",
+    "lessonBn": "ফেরার সময় থাকতেই দেখে নিন কার পেছনে চলছেন। আর ভুল হয়ে গেলে অন্যের শাস্তি না চেয়ে নিজের দায়টুকু আগে বলুন, মাফ চান।"
   }
 };
 
