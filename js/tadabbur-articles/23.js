@@ -6335,6 +6335,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:77": {
+    "sections": [
+      {
+        "h": {
+          "en": "How Far the Refusal Runs",
+          "bn": "না মানার দৌড় কত দূর"
+        },
+        "p": [
+          {
+            "en": "Hatta idha: until, when. The verse begins in the middle of a thought. Two verses earlier, 23:75 said that relief would not change these people. Then 23:76 said that pain had not changed them either: Allah had seized them with punishment, and they did not yield to their Lord or plead with Him. The reflection on 23:75 follows the first of those two statements. This verse supplies what comes after both. Their refusal goes on through ease and through hardship, until a door is opened over them, and there it stops.",
+            "bn": "হাত্তা ইযা: অবশেষে, যখন। আয়াতটি শুরু হয় একটা চলমান কথার মাঝখান থেকে। দুই আয়াত আগে ২৩:৭৫ বলেছে, স্বস্তি এলেও এ মানুষগুলো বদলাত না। তারপর ২৩:৭৬ বলেছে, কষ্টও তাদের বদলায়নি। আল্লাহ তাদের শাস্তি দিয়ে পাকড়াও করেছিলেন, তবু তারা রবের সামনে নত হয়নি, কাকুতি-মিনতিও করেনি। প্রথম কথাটির আলোচনা আছে ২৩:৭৫ আয়াতের লেখায়। এ আয়াত জানায় দুটোর পরে কী আসে। সুখে-দুঃখে তাদের না মানা চলতেই থাকে। তারপর তাদের উপর একটা দরজা খুলে যায়, আর সেখানেই তা থামে।"
+          },
+          {
+            "en": "The surah uses this opening, hatta idha, three times. In 23:64 the affluent are seized, and at once they cry for help. In 23:99 death comes to one of them, and he asks to be sent back. Between them stands 23:77, where nobody is heard at all. There is no cry in it and no request. The verse gives only a condition: they are in it, mublisun, in despair. Set side by side, the silence of the middle verse is hard to miss.",
+            "bn": "সূরাটিতে হাত্তা ইযা দিয়ে আয়াত শুরু হয়েছে তিনবার। ২৩:৬৪ আয়াতে বিত্তশালীরা ধরা পড়ে, আর সঙ্গে সঙ্গে সাহায্যের জন্য চিৎকার করে। ২৩:৯৯ আয়াতে তাদের একজনের কাছে মৃত্যু আসে, আর সে ফিরে যেতে চায়। মাঝখানে ২৩:৭৭, আর এখানে কারও গলা শোনা যায় না। কোনো চিৎকার নেই, কোনো আবেদন নেই। আয়াতটি শুধু একটা অবস্থার কথা জানায়: তারা তার ভেতরে, মুবলিসূন, সব আশা হারানো। তিনটি আয়াত পাশাপাশি রাখলে মাঝেরটির নীরবতা কানে বাজে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Opened Over Them, Four Times",
+          "bn": "চার আয়াতে একই খুলে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Fatahna 'alayhim baban: We opened over them a door. The door is left without a name. It is only described, dha 'adhabin shadid, one that holds severe punishment. The Muyassar turns the phrase into plain prose, a door of the severe punishment. Before anyone asks which door it was, the wording has already said that the punishment is there behind it and that the One who opens is Allah. The people of the verse do not break in and do not stumble in by accident. It is opened, and they are inside.",
+            "bn": "ফাতাহনা আলাইহিম বাবান: আমি তাদের উপর একটা দরজা খুলে দিলাম। দরজাটির নাম বলা হয়নি। শুধু পরিচয় দেওয়া হয়েছে, যা আযাবিন শাদীদ, যার ভেতরে কঠিন শাস্তি। মুয়াসসার সোজা গদ্যে বলে, কঠিন শাস্তির একটা দরজা। কোন দরজা, সে প্রশ্ন ওঠার আগেই শব্দগুলো জানিয়ে দেয়, শাস্তি তার ওপারে আছে, আর দরজা খোলেন আল্লাহ। আয়াতের মানুষগুলো দরজা ভেঙে ঢোকেনি, ভুল করেও ঢুকে পড়েনি। দরজা খোলা হয়েছে, আর তারা ভেতরে।"
+          },
+          {
+            "en": "The words fatahna 'alayhim, We opened over them, meet the reader in four verses. In 6:44 it is the doors of everything, which al-Qurtubi explains as blessings and good things that had been shut away from them. In 7:96 it is blessings from the sky and the earth, had the towns believed. In 15:14 it is a door in the sky, and al-Qurtubi says that even then they would persist in disbelief. Here it is severe punishment. The comparison is ours, not a commentator's, but it shows that every kind of door is His to open.",
+            "bn": "ফাতাহনা আলাইহিম, আমি তাদের উপর খুলে দিলাম, কথাটি পাঠক পান চারটি আয়াতে। ৬:৪৪ আয়াতে খোলে সবকিছুর দরজা। কুরতুবীর ব্যাখ্যায় তা সেসব নিয়ামত ও কল্যাণ, যা আগে তাদের জন্য বন্ধ ছিল। ৭:৯৬ আয়াতে আসমান-জমিনের বরকত, যদি জনপদগুলো ঈমান আনত। ১৫:১৪ আয়াতে আসমানের একটা দরজা। কুরতুবী বলেন, তা খুললেও তারা কুফরেই অটল থাকত। আর এখানে কঠিন শাস্তি। তুলনাটা আমাদের, কোনো তাফসীরকারের নয়। তবু এতে দেখা যায়, সব রকম দরজা খোলার মালিক তিনিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "It Has Passed, Said Ibn 'Abbas",
+          "bn": "ইবন আব্বাস বললেন, তা ঘটে গেছে"
+        },
+        "p": [
+          {
+            "en": "Which door was it? At-Tabari begins by saying that the interpreters differed. One group understood the door of fighting, and said that they were killed on the day of Badr. He carries this from Ibn 'Abbas (RA) through 'Ali ibn Abi Talha, in very few words: it has already passed, it was the day of Badr. He carries the same answer from Ibn Jurayj. Al-Qurtubi and al-Baghawi also give it from Ibn 'Abbas, and al-Qurtubi's wording names the sword: it is their being killed by the sword on the day of Badr.",
+            "bn": "দরজাটা কোনটি? তাবারী শুরুতেই বলেন, ব্যাখ্যাকারদের মধ্যে এ নিয়ে মতভেদ আছে। এক দল বুঝেছেন যুদ্ধের দরজা, বদরের দিন তারা নিহত হয়েছিল। আলী ইবন আবী তালহার সূত্রে তিনি ইবন আব্বাস (রাঃ)-এর কথাটি আনেন, খুব অল্প শব্দে: তা ঘটে গেছে, সেটা ছিল বদরের দিন। ইবন জুরাইজ থেকেও তিনি একই উত্তর আনেন। কুরতুবী ও বাগাভীও ইবন আব্বাসের এ মত উল্লেখ করেন। কুরতুবীর বর্ণনায় তরবারির কথা আছে: বদরের দিন তরবারির আঘাতে তাদের নিহত হওয়া।"
+          },
+          {
+            "en": "As-Sa'di keeps Badr but loosens it. He writes: like the killing on the day of Badr, and other than it. For him Badr is an example of the door rather than its only name. If the punishment of 23:76 was hunger, as Ibn Jurayj says there, the order becomes hunger first, then the sword. A similar order appears in the report of al-Bukhari (4821) told at 44:13, where a famine is lifted, the people go back to their ways, and Badr follows. That report explains verses of surah 44, though, and never mentions this one.",
+            "bn": "সা'দী বদরের কথা রাখেন, তবে একটু খোলা রেখে। তিনি লেখেন: যেমন বদরের দিনের হত্যা এবং অন্য কিছু। অর্থাৎ তাঁর কাছে বদর এ দরজার একটা উদাহরণ, একমাত্র নাম নয়। ২৩:৭৬ আয়াতের শাস্তি যদি ক্ষুধা হয়, যেমন ইবন জুরাইজ সেখানে বলেন, তবে ক্রমটা দাঁড়ায় এমন: আগে ক্ষুধা, তারপর তরবারি। কাছাকাছি একটা ক্রম আছে বুখারীর একটি বর্ণনায় (৪৮২১), যা ৪৪:১৩ আয়াতের আলোচনায় বলা হয়েছে। সেখানে দুর্ভিক্ষ কেটে যায়, মানুষ আগের পথে ফেরে, তারপর আসে বদর। তবে বর্ণনাটি ৪৪ নম্বর সূরার কয়েকটি আয়াতের ব্যাখ্যা, এ আয়াতের কথা তাতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why At-Tabari Chose Hunger",
+          "bn": "তাবারী কেন ক্ষুধার কথা বললেন"
+        },
+        "p": [
+          {
+            "en": "The second group in at-Tabari understood the door of famine and hardship. Mujahid says that it is hunger, for the disbelievers of Quraysh, and that what comes before it in the passage is about them too. Al-Qurtubi gives his view as the drought that struck them until, out of hunger, they ate al-'ilhiz, a food of wool and camel hair soaked in blood and roasted, which he describes under 23:76. Read this way, 23:76 and 23:77 can describe a single long hunger, with the door as its worst stage.",
+            "bn": "তাবারীর দ্বিতীয় দলটি বুঝেছেন দুর্ভিক্ষ ও দুর্দশার দরজা। মুজাহিদ বলেন, এটি কুরাইশের কাফেরদের ক্ষুধা, আর এর আগের কথাগুলোও তাদের নিয়েই। কুরতুবীর বর্ণনায় তাঁর মত হলো সেই খরা, যাতে ক্ষুধার জ্বালায় তারা ইলহিয পর্যন্ত খেয়েছিল। ২৩:৭৬ আয়াতের আলোচনায় কুরতুবী জানান, পশম আর উটের লোম রক্তে ভিজিয়ে আগুনে সেঁকে তা বানানো হতো। এভাবে পড়লে ২৩:৭৬ ও ২৩:৭৭ একই দীর্ঘ ক্ষুধার কথা হতে পারে, আর দরজাটা তার চরম অবস্থা।"
+          },
+          {
+            "en": "At-Tabari prefers this, and he says why. He relies on a report from Ibn 'Abbas, which he regards as sound, that the verse came down about the famine that struck Quraysh through the prayer of the Prophet ﷺ and the affair of Thumama ibn Uthal. Thumama, whose release is told at 47:4, had cut off the grain that reached Makkah from al-Yamama. That, at-Tabari writes, was without doubt after the battle of Badr. So his choice rests on that report and on its date.",
+            "bn": "তাবারী এ মতটিই বেছে নেন, আর কারণও বলেন। তাঁর ভিত্তি ইবন আব্বাসের একটি বর্ণনা, যাকে তিনি সহীহ মনে করেন। তাতে আছে, আয়াতটি নাজিল হয়েছিল কুরাইশের সেই দুর্ভিক্ষ নিয়ে, যা এসেছিল নবী ﷺ-এর দোয়ায় এবং সুমামা ইবন উসালের ঘটনায়। সুমামার মুক্তির কথা ৪৭:৪ আয়াতের আলোচনায় আছে। ইয়ামামা থেকে মক্কায় যে শস্য আসত, তিনি তা বন্ধ করে দিয়েছিলেন। তাবারী লেখেন, এ ঘটনা নিঃসন্দেহে বদর যুদ্ধের পরের। তাঁর পছন্দ তাই দাঁড়িয়ে আছে ওই বর্ণনা আর তার সময়ের উপর।"
+          },
+          {
+            "en": "Some loose ends should be left visible. Al-Baghawi gives the reading of Badr and adds that it is also the view of Mujahid, while at-Tabari's chains and al-Qurtubi have Mujahid saying hunger. And at-Tabari dates this famine after Badr, while the report told at 44:13 speaks of a famine before it. None of the commentaries read here explains how these fit together, or says whether there was a second famine. They are set down as the books give them.",
+            "bn": "কিছু অমীমাংসিত জায়গা চোখের সামনে রাখা ভালো। বাগাভী বদরের মতটি এনে বলেন, মুজাহিদেরও এই মত। অথচ তাবারীর সনদগুলোতে আর কুরতুবীর কাছে মুজাহিদ বলছেন ক্ষুধা। আবার তাবারী এ দুর্ভিক্ষকে বদরের পরের ঘটনা ধরেন, কিন্তু ৪৪:১৩ আয়াতের আলোচনায় বলা বর্ণনাটিতে দুর্ভিক্ষ এসেছে বদরের আগে। এগুলো কীভাবে মেলে, কিংবা দ্বিতীয় কোনো দুর্ভিক্ষ হয়েছিল কি না, এখানে পড়া কোনো তাফসীর তা বলে না। বইগুলোতে যেমন আছে তেমনই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Door Is Still Shut",
+          "bn": "যদি দরজাটা এখনো বন্ধ থাকে"
+        },
+        "p": [
+          {
+            "en": "Other readers look past this world. Al-Qurtubi reports from 'Ikrima that it is one of the gates of Hell, which Allah opens over them when they reach it. 'Ikrima also describes its keepers, but al-Qurtubi gives no chain for the saying, so those details are left where they are. Al-Baghawi lists two more views without naming anyone: that it is death, and that it is the coming of the Hour. The Muyassar places the door in the Hereafter. Al-Qurtubi's last unnamed view returns to history: the conquest of Makkah.",
+            "bn": "অন্য কয়েকজন তাকিয়েছেন এ দুনিয়ার ওপারে। কুরতুবী ইকরিমা থেকে বর্ণনা করেন, এটি জাহান্নামের একটি দরজা। তারা সেখানে পৌঁছালে আল্লাহ তাদের উপর তা খুলে দেবেন। ইকরিমা সেই দরজার প্রহরীদের বর্ণনাও দেন, তবে কুরতুবী কথাটির কোনো সনদ দেননি, তাই সেসব খুঁটিনাটি এখানে আনা হলো না। বাগাভী কারও নাম না করে আরও দুটি মত আনেন: এটি মৃত্যু, অথবা কিয়ামত কায়েম হওয়া। মুয়াসসার দরজাটিকে আখিরাতে রাখে। কুরতুবীর নামহীন শেষ মতটি আবার ইতিহাসে ফেরে: মক্কা জয়।"
+          },
+          {
+            "en": "Ibn Kathir describes how it comes. When the command of Allah reaches them, he writes, and the Hour comes to them suddenly, and there seizes them of Allah's punishment what they had not been reckoning on, then they despair of every good and every ease, and their hopes and expectations are cut off. He mentions neither Badr nor hunger here. What he adds is surprise. These are people who had been warned, by a recited message and then by hardship, and it still arrives as something they had not counted on.",
+            "bn": "ইবন কাসীর বলেন, তা কীভাবে আসে। তিনি লেখেন, যখন তাদের কাছে আল্লাহর হুকুম আসে, কিয়ামত আসে হঠাৎ, আর আল্লাহর এমন শাস্তি তাদের ধরে যা তারা হিসাবেই রাখেনি, তখন তারা সব কল্যাণ ও সব আরাম থেকে নিরাশ হয়ে যায়। তাদের আশা-ভরসা ছিঁড়ে যায়। এখানে তিনি বদরের কথাও বলেন না, ক্ষুধার কথাও না। তিনি যোগ করেন আকস্মিকতা। এ মানুষগুলোকে আগেই সতর্ক করা হয়েছিল, প্রথমে তিলাওয়াত করা বাণী দিয়ে, পরে কষ্ট দিয়ে। তবু তা এমনভাবে এল, যেন কথাটা তাদের হিসাবেই ছিল না।"
+          },
+          {
+            "en": "So the answers fall on two sides. Badr, hunger and Makkah are doors the first listeners could have seen with their own eyes. Hell, death and the Hour are doors that no one living has yet passed through. Ibn 'Abbas's phrase, it has already passed, belongs firmly to the first side, and the Muyassar's Hereafter to the second. The difference is real, and it is not settled here. What stays the same on every reading is how the verse ends: whatever the door was, or will be, those inside it are mublisun.",
+            "bn": "উত্তরগুলো তাই দুই দিকে ভাগ হয়ে যায়। বদর, ক্ষুধা আর মক্কা জয় এমন দরজা, যা প্রথম শ্রোতারা নিজের চোখে দেখতে পারতেন। জাহান্নাম, মৃত্যু আর কিয়ামত এমন দরজা, যা জীবিত কেউ এখনো পার হয়নি। ইবন আব্বাসের কথা, তা ঘটে গেছে, পুরোপুরি প্রথম দিকের। মুয়াসসারের আখিরাত দ্বিতীয় দিকের। মতভেদটা সত্যিকারের, আর এখানে তার মীমাংসা করা হচ্ছে না। সব মতেই আয়াতের শেষটুকু অবশ্য একই থাকে। দরজা যেটাই হোক, ভেতরের মানুষগুলো মুবলিসূন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Regret That Arrives Too Late",
+          "bn": "যে আফসোস দেরিতে আসে"
+        },
+        "p": [
+          {
+            "en": "Idha hum fihi mublisun. Al-Baghawi and as-Sa'di explain mublisun as despairing of every good, and as-Sa'di adds that evil and its causes have now come upon them. Al-Qurtubi says they are in despair and bewildered, not knowing what to do, like someone who has given up on relief and on everything good. At-Tabari hears something else in it. They are grieving, he says, and sorry for what they did before, in denying the signs of Allah, at a time when regret and grief do not help them.",
+            "bn": "ইযা হুম ফীহি মুবলিসূন। বাগাভী ও সা'দীর ব্যাখ্যায় মুবলিসূন মানে সব কল্যাণ থেকে নিরাশ। সা'দী যোগ করেন, অকল্যাণ আর তার কারণগুলো তখন তাদের সামনে হাজির। কুরতুবী বলেন, তারা হতাশ ও দিশাহারা, কী করবে জানে না, যেন মুক্তি আর সব ভালো কিছুর আশা ছেড়ে দেওয়া মানুষ। তাবারী শব্দটিতে আরেকটা দিক দেখেন। তিনি বলেন, তারা শোকার্ত, আগের কাজের জন্য অনুতপ্ত, কারণ তারা আল্লাহর আয়াতগুলো অস্বীকার করেছিল। কিন্তু সে এমন সময়, যখন অনুতাপ আর শোক কোনো কাজে আসে না।"
+          },
+          {
+            "en": "The same three words, hum fihi mublisun, return in 43:75, about a punishment that is never eased. There at-Tabari explains the word differently. In that place, he says, the mublis is the one who has despaired of rescue, lost hope and given himself up to the punishment. So one commentator hears regret in the word here and surrender in it there. The history of the word, and the question whether the name Iblis comes from it, are taken up in the reflection on 30:12.",
+            "bn": "একই তিনটি শব্দ, হুম ফীহি মুবলিসূন, আবার আসে ৪৩:৭৫ আয়াতে, এমন এক শাস্তির কথায় যা কখনো হালকা করা হয় না। সেখানে তাবারী শব্দটির ব্যাখ্যা দেন অন্যভাবে। তিনি বলেন, ওই জায়গায় মুবলিস সে, যে মুক্তির আশা ছেড়ে দিয়েছে, নিরাশ হয়ে শাস্তির হাতে নিজেকে সঁপে দিয়েছে। অর্থাৎ একই তাফসীরকার শব্দটিতে এখানে শোনেন অনুতাপ, আর সেখানে আত্মসমর্পণ। শব্দটির ইতিহাস, আর ইবলিস নামটি এ শব্দ থেকে এসেছে কি না, সে আলোচনা আছে ৩০:১২ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Blow That Still Spares",
+          "bn": "যে আঘাতে এখনো ছাড় আছে"
+        },
+        "p": [
+          {
+            "en": "The word mublisun also closes 6:44, and there at-Tabari records a remark of Ibn Zayd. The mublis, he says, is one on whom an evil has come down that he cannot push away, and it is worse than merely yielding; he recites 23:76. The first time held reproach and some sparing. Then came a matter with no sparing in it. Had they humbled themselves at the first, it would have been lifted. He is explaining 6:44 and does not mention 23:77. That 23:76 and 23:77 run in a similar order is our observation, not his.",
+            "bn": "৬:৪৪ আয়াতও শেষ হয় মুবলিসূন শব্দে, আর সেখানে তাবারী ইবন যায়েদের একটি কথা এনেছেন। তিনি বলেন, মুবলিস সে, যার উপর এমন অকল্যাণ নেমেছে যা সে ঠেকাতে পারে না। যে কেবল নত হয়েছে, তার চেয়ে মুবলিসের অবস্থা কঠিন। এ কথা বলে তিনি ২৩:৭৬ আয়াতটি পড়েন। প্রথমবার তাতে ছিল তিরস্কার আর কিছুটা ছাড়। তারপর এল এমন ব্যাপার, যাতে কোনো ছাড় নেই। প্রথমবারেই তারা কাকুতি-মিনতি করলে তা সরিয়ে নেওয়া হতো। তিনি ব্যাখ্যা করছেন ৬:৪৪, ২৩:৭৭ আয়াতের কথা বলেননি। ২৩:৭৬ ও ২৩:৭৭ আয়াতেও যে ক্রমটা কাছাকাছি, সেটা আমাদের নিজেদের লক্ষ করা, তাঁর কথা নয়।"
+          },
+          {
+            "en": "As-Sa'di draws a similar line under this very verse. Let them beware, he writes, before the severe punishment of Allah comes down, the one that is not turned back. Plain punishment is different, for it may be lifted from them, like the worldly punishments with which Allah disciplines His servants. He then quotes 30:41, where people are made to taste some of what they did so that perhaps they will return. One kind of pain still leaves a road back; the other does not.",
+            "bn": "সা'দী ঠিক এ আয়াতের ব্যাখ্যাতেই কাছাকাছি একটা রেখা টানেন। তিনি লেখেন, আল্লাহর যে কঠিন শাস্তি ফেরানো যায় না, তা নেমে আসার আগেই তারা যেন সাবধান হয়। সাধারণ শাস্তি আলাদা, কারণ তা হয়তো সরে যায়, যেমন দুনিয়ার সেসব শাস্তি যা দিয়ে আল্লাহ বান্দাদের শাসন করেন। এরপর তিনি আনেন ৩০:৪১ আয়াত। সেখানে মানুষকে তাদের কিছু কাজের স্বাদ দেওয়া হয়, যাতে তারা ফিরে আসে। এক ধরনের কষ্ট ফেরার পথ খোলা রাখে, অন্যটা রাখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Finger Pointed at Sufferers",
+          "bn": "বিপদগ্রস্তের দিকে আঙুল নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: people who denied the signs of Allah, whom the commentators name as the disbelievers of Quraysh or describe as those overtaken by the Hour. It licenses nothing against any living person or community. A famine, a war or a flood today is not a door that a reader may identify from a distance. As-Sa'di himself says that worldly hardship may be discipline, and may be lifted. The hungry are owed food, and a verse about hunger does not change that.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যাদের কথা বলে, তাদের কথাই বলে: যারা আল্লাহর আয়াত অস্বীকার করেছিল। তাফসীরকারেরা তাদের কুরাইশের কাফের বলেছেন, অথবা বলেছেন কিয়ামত যাদের হঠাৎ ধরবে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কোনো দুর্ভিক্ষ, যুদ্ধ বা বন্যাকে দূর থেকে দেখে সেই দরজা বলে দেওয়ার অধিকার পাঠকের নেই। সা'দী নিজেই বলেন, দুনিয়ার কষ্ট শাসন হতে পারে, আর তা কেটেও যেতে পারে। ক্ষুধার্তের পাওনা খাবার, ক্ষুধা নিয়ে একটি আয়াত তা বদলায় না।"
+          },
+          {
+            "en": "Nor is the word mublisun a name for someone in low spirits. A person worn down by illness, loss or fear may feel that every way out is closed, and that feeling is heavy enough without a verse being laid on top of it. The despair described here comes after the door has opened, and it falls on people who had refused to bend while bending could still help. Someone who is hurting and still says, my Lord, is doing the very thing that 23:76 says those people would not do.",
+            "bn": "মন ভেঙে পড়া মানুষকেও মুবলিস বলা চলে না। রোগে, শোকে বা ভয়ে ক্লান্ত কারও মনে হতে পারে সব পথ বন্ধ। সে অনুভূতি এমনিতেই ভারী, তার উপর একটি আয়াত চাপিয়ে দেওয়ার দরকার নেই। এখানে যে নিরাশার কথা, তা আসে দরজা খুলে যাওয়ার পরে। আসে এমন মানুষদের উপর, যারা নত হওয়া কাজে লাগার সময়ে নত হতে চায়নি। কষ্টের ভেতরেও যে বলে, হে আমার রব, সে ঠিক সেই কাজটাই করছে, যা ২৩:৭৬ আয়াতের মানুষগুলো করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While Asking Is Still Possible",
+          "bn": "চাওয়ার সময় থাকতে থাকতে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a saying of the Prophet ﷺ to this verse. What they carry for it are the words of Companions and of those after them. A general narration, not attached to the verse, speaks of the other side: Abu Musa (RA) relates from the Prophet ﷺ in Sahih Muslim (2759) that Allah holds out His hand, by night and by day, for those who did wrong to repent, until the sun rises from the west. Its wording is given in the reflection on 28:67. For the living, that is where things stand.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি। তারা এনেছে সাহাবী ও পরের যুগের মানুষদের কথা। একটি সাধারণ বর্ণনা, যা এ আয়াতের সঙ্গে যুক্ত নয়, উল্টো দিকের খবর দেয়। সহীহ মুসলিমে (২৭৫৯) আবু মূসা (রাঃ) নবী ﷺ থেকে বর্ণনা করেন, অন্যায়কারীরা যেন তওবা করে, সেজন্য আল্লাহ রাতে ও দিনে তাঁর হাত বাড়িয়ে রাখেন, যতক্ষণ না সূর্য পশ্চিম দিক থেকে ওঠে। হাদীসটির পূর্ণ কথা আছে ২৮:৬৭ আয়াতের আলোচনায়। যারা বেঁচে আছে, তাদের অবস্থা এখন এটাই।"
+          },
+          {
+            "en": "Al-Hasan once gave advice that fits the space before the door, and then recited 23:76. In at-Tabari's report he says: 'Do not meet Allah's retribution with hot pride, but meet it with seeking forgiveness, and humble yourselves before Allah' (our translation). The very next verse, 23:78, turns to hearing, sight and hearts, gifts that are still in use. So the practice here is small and immediate. Take one trouble that is pressing now, leave aside the argument about why it came, and ask forgiveness in the middle of it, today, before asking for it to end.",
+            "bn": "আল-হাসান একবার এমন একটা পরামর্শ দিয়েছিলেন, যা দরজা খোলার আগের সময়টুকুর জন্য মানানসই। তারপর তিনি ২৩:৭৬ আয়াতটি পড়েন। তাবারীর বর্ণনায় তিনি বলেন: 'আল্লাহর শাস্তির মোকাবিলা জেদ দিয়ে কোরো না, বরং ইস্তিগফার দিয়ে তার সামনে দাঁড়াও, আর আল্লাহর কাছে কাকুতি-মিনতি করো' (আমাদের অনুবাদ)। ঠিক পরের আয়াত ২৩:৭৮ বলে কান, চোখ আর অন্তরের কথা, যে নিয়ামতগুলো এখনো কাজ করছে। তাই করার কাজটা ছোট, আর এখনই করার মতো। আজ যে কষ্টটা চেপে আছে, সেটি ধরুন। কেন এল সে তর্ক সরিয়ে রাখুন। কষ্ট শেষ হোক, এ কথা চাওয়ার আগে তার মাঝখানেই আজ মাফ চান।"
+          }
+        ]
+      }
+    ]
+  },
   "23:78": {
     "sections": [
       {

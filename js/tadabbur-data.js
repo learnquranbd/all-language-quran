@@ -68623,6 +68623,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you defend a refusal, ask who gave the order, your reason or your pride; a mind trusted in worldly matters can still be put to work for the wrong master.",
     "lessonBn": "কোনো সত্য ফিরিয়ে দেওয়ার পক্ষে যুক্তি সাজানোর আগে দেখুন, হুকুমটা কার: বিবেকের, নাকি অহংকারের। দুনিয়ার কাজে যে বুদ্ধির সুনাম আছে, সেও ভুল মনিবের হয়ে খাটতে পারে।"
+  },
+  "23:77": {
+    "reflectionEn": "Relief would not have changed them. Hardship came, and still they would not bend. Then this verse says until. A door opens, Allah is the One who opens it, and behind it is severe punishment. Nobody in the verse argues any more, and nobody asks for anything. They are simply inside, with every hope gone. I read it from the outside, on a day when I can still ask. The trouble I have now is not that door. It may still be lifted, and I can still answer it by turning to Him. What frightens me is how long a person can go on postponing a small bow of the heart. What am I waiting for, before I say to my Lord that I was wrong?",
+    "reflectionBn": "স্বস্তি এলেও তারা বদলাত না। কষ্ট এল, তবু তারা নত হলো না। তারপর এ আয়াত বলে, অবশেষে। একটা দরজা খুলে যায়। খোলেন আল্লাহ, আর তার ওপারে কঠিন শাস্তি। আয়াতে তখন আর কেউ তর্ক করে না, কেউ কিছু চায়ও না। তারা শুধু ভেতরে, সব আশা শেষ। আমি আয়াতটি পড়ছি বাইরে দাঁড়িয়ে, এমন এক দিনে যখন এখনো চাওয়া যায়। আজ আমার যে কষ্ট, সেটা ওই দরজা নয়। এ কষ্ট কেটে যেতে পারে, আর এর জবাবে আমি এখনো তাঁর দিকে ফিরতে পারি। ভয় লাগে অন্য জায়গায়। মনটা একটু নত করার কাজ মানুষ কত দিন ধরে পিছিয়ে দিতে পারে! আমার ভুল হয়েছে, এ কথাটা রবকে বলতে আমি কিসের অপেক্ষায় আছি?",
+    "pointsEn": [
+      "When my last hardship came, did it bring me closer to Allah, or did I only wait for it to pass?",
+      "What have I been meaning to put right with Allah for so long that I have stopped noticing the delay?",
+      "Do I treat a trouble that can still be lifted as if all hope were already gone?",
+      "When I hear of people in disaster, is my first thought to help them, or to explain what they must have done?",
+      "If regret is coming for something I do now, what would it take to feel it today, while it can still change me?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন কষ্ট এসেছিল, তা কি আমাকে আল্লাহর কাছে এনেছিল, নাকি আমি শুধু সেটা কেটে যাওয়ার অপেক্ষায় ছিলাম?",
+      "আল্লাহর সঙ্গে কোন ব্যাপারটা ঠিক করে নেব বলে এত দিন ধরে ভাবছি যে দেরিটা এখন আর চোখেই পড়ে না?",
+      "যে কষ্ট এখনো কেটে যেতে পারে, তাকে কি আমি এমনভাবে দেখি যেন সব আশা শেষ?",
+      "কোথাও মানুষ বিপদে পড়েছে শুনলে আমার প্রথম চিন্তা কি তাদের সাহায্য করা, নাকি তারা কী দোষ করেছিল তার ব্যাখ্যা দেওয়া?",
+      "আজকের কোনো কাজের জন্য যদি একদিন আফসোস করতেই হয়, সেই আফসোস আজই কীভাবে জাগবে, যখন তা আমাকে এখনো বদলাতে পারে?"
+    ],
+    "lessonEn": "Turn to Allah while a hardship can still soften you and be lifted; do not leave humility for a day when regret no longer helps.",
+    "lessonBn": "কষ্ট যত দিন মনকে নরম করতে পারে আর কেটেও যেতে পারে, তত দিনেই আল্লাহর দিকে ফিরুন। নত হওয়ার কাজটা এমন দিনের জন্য ফেলে রাখবেন না, যেদিন আফসোস আর কাজে আসে না।"
   }
 };
 
