@@ -68465,6 +68465,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you speak about what Allah wants or what is hidden, ask yourself for the clear proof; where you have none, stay silent and go back to what He has sent down.",
     "lessonBn": "আল্লাহ কী চান বা গায়েবে কী আছে, তা নিয়ে মুখ খোলার আগে নিজের কাছে স্পষ্ট প্রমাণ চান। প্রমাণ না থাকলে চুপ থাকুন, আর ফিরে যান তাঁর নাযিল করা কথার কাছে।"
+  },
+  "39:61": {
+    "reflectionEn": "A rescue is promised here, and two things are promised to stay away: harm will not touch these people, and they will not grieve. I rarely have even one of those. Harm reaches me and I grieve; nothing reaches me and I worry that it will. The people of this verse are described by one thing only: they were careful with Allah while they lived. A few verses earlier a soul wished, too late, to have been one of them. I am still in the time when that wish can be acted on. Each duty kept, each wrong left alone, is something I will have with me on that Day. And whatever I gave up for His sake, I will not stand there missing it.",
+    "reflectionBn": "এখানে একটা উদ্ধারের ওয়াদা আছে। সঙ্গে আছে দুটো জিনিস দূরে থাকার ওয়াদা: ক্ষতি এঁদের ছোঁবে না, আর এঁরা দুঃখও করবেন না। এ দুটোর একটাও আমার জীবনে কমই জোটে। ক্ষতি এলে দুঃখ পাই, ক্ষতি না এলেও দুশ্চিন্তা করি, এই বুঝি এল। এ আয়াতের মানুষদের পরিচয় মাত্র একটাই: বেঁচে থাকতে তাঁরা আল্লাহর ব্যাপারে সাবধান ছিলেন। কয়েক আয়াত আগে এক প্রাণ আফসোস করেছিল, সে যদি এঁদের একজন হতো। তখন আর সময় ছিল না। আমি এখনো সেই সময়ের ভেতরে আছি, যখন ওই ইচ্ছাটা কাজে লাগানো যায়। যে ফরজ আদায় করলাম, যে অন্যায় ছেড়ে দিলাম, সেদিন তা আমার সঙ্গে থাকবে। আর তাঁর জন্য যা ছেড়েছি, সেদিন দাঁড়িয়ে তার জন্য মন কাঁদবে না।",
+    "pointsEn": [
+      "If I had to name what I am carrying towards that Day, what could I honestly put on the list this week?",
+      "What have I given up for Allah's sake that I still quietly mourn, and can I hand that loss to Him?",
+      "Which duty do I keep promising to begin once life is calmer?",
+      "When fear about the future grips me, does it push me towards obeying Allah or only towards worrying?",
+      "Which wrong have I left alone only because no chance came, and which because I was careful with Allah?"
+    ],
+    "pointsBn": [
+      "সেদিনের জন্য আমি কী নিয়ে যাচ্ছি, এ সপ্তাহের হিসাবে সৎভাবে কোন কোন জিনিস সেই তালিকায় লিখতে পারি?",
+      "আল্লাহর জন্য কী ছেড়েছি, যার জন্য মনে মনে এখনো কষ্ট পাই? সেই কষ্টটা কি তাঁর হাতে তুলে দিতে পারি?",
+      "কোন ফরজটা নিয়ে বারবার বলি, জীবনটা একটু গুছিয়ে নিয়ে শুরু করব?",
+      "ভবিষ্যতের ভয় যখন চেপে ধরে, তা কি আমাকে আল্লাহর কথা মানার দিকে ঠেলে, নাকি শুধু দুশ্চিন্তার দিকে?",
+      "কোন অন্যায় করিনি শুধু সুযোগ আসেনি বলে, আর কোনটা করিনি আল্লাহর ব্যাপারে সাবধান ছিলাম বলে?"
+    ],
+    "lessonEn": "Prepare for that Day now, with duties kept and wrongs left alone, and trust Allah to save you: what you gave up for Him will not grieve you there.",
+    "lessonBn": "ফরজ আদায় করে আর গুনাহ ছেড়ে এখনই সেদিনের প্রস্তুতি নিন, আর উদ্ধারের জন্য আল্লাহর উপর ভরসা রাখুন: তাঁর জন্য যা ছেড়েছেন, সেদিন তা নিয়ে কোনো দুঃখ থাকবে না।"
   }
 };
 

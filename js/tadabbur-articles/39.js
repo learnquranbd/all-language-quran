@@ -5271,6 +5271,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "39:61": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Regretful Soul Wanted",
+          "bn": "আফসোসের প্রাণ যা চেয়েছিল"
+        },
+        "p": [
+          {
+            "en": "Wa-yunajji Allahu alladhina ittaqaw bi-mafazatihim: and Allah will save those who feared Him, by their winning through. The verse before this one, 39:60, showed faces darkened and asked whether Hell does not hold a dwelling for the arrogant; that scene has its own reflection. As-Sa'di marks the turn in a single line: having mentioned the state of the arrogant, Allah mentions the state of the God-fearing. The whole verse is eleven Arabic words: one rescue, and two things that will not reach the rescued.",
+            "bn": "ওয়া ইউনাজ্জিল্লাহুল্লাযীনাত তাকাও বিমাফাযাতিহিম: আর যারা তাঁকে ভয় করেছে, আল্লাহ তাদের উদ্ধার করবেন তাদের সাফল্যসহ। আগের আয়াত ৩৯:৬০ দেখিয়েছিল কালো হয়ে যাওয়া মুখ, আর প্রশ্ন করেছিল, অহংকারীদের ঠিকানা কি জাহান্নামে নয়? সে দৃশ্যের আলোচনা আছে তার নিজের পাতায়। সা'দী এক লাইনেই মোড়টা ধরিয়ে দেন: অহংকারীদের অবস্থা বলার পর আল্লাহ মুত্তাকীদের অবস্থা বলছেন। পুরো আয়াতে আরবি শব্দ ১১টি। তাতে আছে একটি উদ্ধার, আর এমন দুটি জিনিস যা উদ্ধার পাওয়া মানুষদের কাছে পৌঁছাবে না।"
+          },
+          {
+            "en": "A reader who has followed the passage will recognise these people. In 39:57 a soul says, if only Allah had guided me, I would have been among the muttaqin, the God-fearing. Four verses later that very group appears, being saved. The commentaries read here do not draw the link; it lies in the surah's own wording. What that soul wished, too late, to have been is what these people were. The surah uses the phrase alladhina ittaqaw of them twice more: in 39:20 lofty chambers are theirs, and in 39:73 they are brought to Paradise in groups.",
+            "bn": "আগের আয়াতগুলো যিনি পড়ে এসেছেন, তিনি এই মানুষদের চিনতে পারবেন। ৩৯:৫৭ আয়াতে এক প্রাণ বলে, আল্লাহ যদি আমাকে পথ দেখাতেন, আমি মুত্তাকীদের একজন হতাম। চারটি আয়াত পরে ঠিক সেই দলটিই সামনে আসে, তাদের উদ্ধার করা হচ্ছে। এখানে পড়া তাফসীরগুলো এই যোগসূত্রের কথা বলে না। সূত্রটা আছে সূরার নিজের শব্দে। সেই প্রাণ যা হতে চেয়েছিল অনেক দেরিতে, এঁরা তা-ই ছিলেন। আল্লাযীনাত তাকাও কথাটি সূরায় এঁদের জন্য আরও দুবার এসেছে: ৩৯:২০ আয়াতে তাঁদের জন্য উঁচু উঁচু কক্ষ, আর ৩৯:৭৩ আয়াতে তাঁদের দলে দলে জান্নাতের দিকে নেওয়া হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fear Known by Its Deeds",
+          "bn": "কাজে চেনা যায় যে ভয়"
+        },
+        "p": [
+          {
+            "en": "Alladhina ittaqaw: those who feared, who guarded themselves. Two of the commentaries say what that fear consisted of. At-Tabari: they feared Him by carrying out what He made obligatory and by keeping away from disobedience to Him in this world. The Muyassar says nearly the same, duties performed and prohibitions avoided. Both also name what these people are saved from: Hell and its punishment. Neither describes a mood. In their words, this fear is told entirely through what a person did and what a person left alone.",
+            "bn": "আল্লাযীনাত তাকাও: যারা ভয় করেছে, নিজেদের বাঁচিয়ে চলেছে। সেই ভয়টা আসলে কী ছিল, দুটি তাফসীর তা বলে দেয়। তাবারীর কথায়, তারা দুনিয়ায় আল্লাহর ফরজগুলো আদায় করে আর তাঁর নাফরমানি থেকে দূরে থেকে তাঁকে ভয় করেছে। মুয়াসসারও প্রায় একই কথা বলে: ফরজ আদায় আর নিষেধ থেকে বেঁচে থাকা। কী থেকে তাদের উদ্ধার, দুটি তাফসীরই তা-ও বলে: জাহান্নাম ও তার আযাব থেকে। কোনোটিই মনের আবেগের বর্ণনা দেয় না। তাদের কথায় এই ভয়ের পুরো পরিচয় মানুষটি কী করল আর কী ছাড়ল, তার মধ্যে।"
+          },
+          {
+            "en": "As-Sa'di explains why such people come through. They have with them, he writes, the instrument of rescue, alat an-najah, and it is taqwa itself, the equipment for every terror and every hardship. The image is practical. Equipment is gathered before a journey; nobody puts it together in the middle of the danger. At-Tabari's phrase, in this world, places the gathering in the same stretch of time. The fear belongs to the life now being lived. What it is for belongs to the Day that 39:60 has just described.",
+            "bn": "এমন মানুষ কেন পার পেয়ে যান, সা'দী তা বুঝিয়ে বলেন। তাঁর কথায়, তাঁদের সঙ্গে থাকে উদ্ধারের হাতিয়ার, আলাতুন নাজাত। আর সেই হাতিয়ার হলো তাকওয়া, প্রতিটি ভয়াবহতা ও কষ্টের সময়ের সম্বল। ছবিটা একেবারে বাস্তব। সম্বল জোগাড় করতে হয় সফরের আগে। বিপদের মাঝখানে দাঁড়িয়ে কেউ তা গোছায় না। তাবারীর 'দুনিয়ায়' কথাটিও জোগাড়ের সময়টা ঠিক এখানেই রাখে। ভয়টা এই জীবনের, যা এখন চলছে। আর তা কাজে লাগবে সেই দিনে, যার বর্ণনা ৩৯:৬০ আয়াত এইমাত্র দিল।"
+          },
+          {
+            "en": "The surah has already shown someone arriving without it. In 39:24 it asks about one who will shield himself with his face, yattaqi bi-wajhihi, from the evil of the punishment, su' al-'adhab, on the Day of Resurrection. The reflection on 39:24 sets that verb beside 39:20. Here its noun returns as well: those who ittaqaw are not touched by as-su'. This is a reader's observation, not a commentator's. One man guards himself when a face is all he has left to guard with. The others had begun long before.",
+            "bn": "এই সম্বল ছাড়া যে পৌঁছায়, সূরা তাকে আগেই দেখিয়েছে। ৩৯:২৪ আয়াতে প্রশ্ন আসে এমন একজনকে নিয়ে, যে কিয়ামতের দিন নিজের মুখ দিয়ে আযাবের কষ্ট ঠেকাতে চাইবে: ইয়াত্তাকী বিওয়াজহিহী সূআল আযাব। ওই ক্রিয়াটিকে ৩৯:২০ আয়াতের পাশে রেখে দেখা হয়েছে ৩৯:২৪ আয়াতের পাতায়। এখানে ফিরে এসেছে তার বিশেষ্যটিও: যারা ইত্তাকাও, আস-সূ তাদের ছোঁবে না। এটা পাঠকের পর্যবেক্ষণ, কোনো তাফসীরকারের কথা নয়। একজন নিজেকে বাঁচাতে চায় এমন সময়, যখন মুখটুকু ছাড়া ঠেকানোর আর কিছু নেই। অন্যরা নিজেদের বাঁচানো শুরু করেছিলেন অনেক আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Mafaza Was Explained",
+          "bn": "মাফাযা শব্দের কয়েকটি ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Bi-mafazatihim is where the commentators linger. At-Tabari glosses it bi-fawzihim, by their winning, and says the word is built from fawz on the pattern maf'ala. Al-Baghawi quotes al-Mubarrad for the same derivation. The Qur'an uses this noun in one other verse, 3:188, where people who exult in what they have done are said to be in no mafaza from the punishment. A sister form, mafaz, stands in 78:31 for what the God-fearing will have. The reflection on 3:188 takes up why a desert was also called by this name.",
+            "bn": "তাফসীরকারেরা সবচেয়ে বেশি থামেন বিমাফাযাতিহিম শব্দে। তাবারী এর অর্থ করেন বিফাওযিহিম, তাদের সাফল্যের দ্বারা। তিনি বলেন, শব্দটি ফাওয থেকে মাফআলা ছাঁচে গড়া। বাগাভী মুবাররাদের বরাতে একই উৎসের কথা বলেন। কুরআনে এই বিশেষ্য আর একটি আয়াতেই আছে, ৩:১৮৮। সেখানে নিজেদের কাজ নিয়ে যারা উল্লাস করে, তাদের সম্পর্কে বলা হয়েছে, আযাব থেকে তারা কোনো মাফাযায় নেই। কাছাকাছি আরেকটি রূপ মাফায এসেছে ৭৮:৩১ আয়াতে, মুত্তাকীরা যা পাবে তা বোঝাতে। মরুভূমিকেও কেন এই নামে ডাকা হতো, সে আলোচনা আছে ৩:১৮৮ আয়াতের পাতায়।"
+          },
+          {
+            "en": "Winning by what? Early voices put it differently. As-Suddi said, by their virtues, fada'il. Ibn Zayd said, by their deeds. At-Tabari reports both and sees no quarrel: the interpreters said the like of what we have said, he writes, even if the wording of some differs from ours. Al-Baghawi joins the two ideas in one sentence: Allah saves them by their winning free of the Fire through their good deeds. As-Sa'di says simply, by their rescue, and finds its instrument in the taqwa they carry with them.",
+            "bn": "কিসের দ্বারা সাফল্য? প্রথম যুগের কথাগুলো একেকভাবে এসেছে। সুদ্দী বলেছেন, তাদের গুণাবলির দ্বারা, ফাযাইল। ইবন যায়দ বলেছেন, তাদের আমলের দ্বারা। তাবারী দুটোই বর্ণনা করেন, কিন্তু এতে কোনো বিরোধ দেখেন না। তিনি লেখেন, ব্যাখ্যাকারেরা আমাদের মতোই কথা বলেছেন, যদিও কারও কারও শব্দ আমাদের শব্দ থেকে আলাদা। বাগাভী দুটি ভাব একটি বাক্যে মেলান: নেক আমলের মাধ্যমে আগুন থেকে বেঁচে যাওয়ার যে সাফল্য, তা দিয়েই আল্লাহ তাদের উদ্ধার করেন। সা'দী সোজা কথায় বলেন, তাদের নাজাতের দ্বারা। আর সেই নাজাতের হাতিয়ার তিনি খুঁজে পান তাদের সঙ্গে থাকা তাকওয়ায়।"
+          },
+          {
+            "en": "Ibn Kathir looks further back. By their mafaza means, for him, by the happiness and the winning that had already gone ahead for them with Allah; the abridged English of his commentary calls it what Allah has decreed for them. The Muyassar looks forward: their winning and the coming true of their wish, which is to gain Paradise. So one phrase has been heard as pointing to what they did, to what Allah had already granted, and to what they finally reach. The commentaries leave these side by side, and so does this page.",
+            "bn": "ইবন কাসীর তাকান আরও পেছনে। তাঁর কাছে এর অর্থ, আল্লাহর কাছে তাদের জন্য আগে থেকেই যে সৌভাগ্য ও সাফল্য নির্ধারিত হয়ে আছে, তার দ্বারা। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ একে বলে, আল্লাহ তাদের জন্য যা ফয়সালা করে রেখেছেন। মুয়াসসার তাকায় সামনে: তাদের সাফল্য আর মনের আশা পূরণ হওয়া, অর্থাৎ জান্নাত লাভ। একটি কথাকে তাহলে তিনভাবে শোনা হয়েছে: তারা যা করেছে, আল্লাহ আগেই যা দিয়ে রেখেছেন, আর শেষে তারা যেখানে পৌঁছায়। তাফসীরগুলো এই অর্থগুলো পাশাপাশি রেখে দেয়, এ পাতাও তা-ই করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Winning, or Many",
+          "bn": "এক সাফল্য, নাকি অনেক"
+        },
+        "p": [
+          {
+            "en": "The word is recited in two ways. At-Tabari says that the reciters of Madinah in general, and some of those of Makkah and Basra, read it in the singular, bi-mafazatihim, while the reciters of Kufa in general read it in the plural, bi-mafazaatihim. Al-Baghawi names the readers of the plural: Hamza, al-Kisa'i and Abu Bakr. Al-Qurtubi calls the singular the reading of the majority and explains it by the word being a verbal noun. The plural is allowed too, he says, as you would say bi-sa'adaatihim, by their good fortunes.",
+            "bn": "শব্দটি দুইভাবে পড়া হয়। তাবারী বলেন, মদীনার ক্বারীরা সাধারণভাবে, আর মক্কা ও বসরার কেউ কেউ, একবচনে পড়েন: বিমাফাযাতিহিম। কুফার ক্বারীরা সাধারণভাবে পড়েন বহুবচনে: বিমাফাযা-তিহিম, 'যা' টেনে। বহুবচনে কারা পড়েন, বাগাভী তাঁদের নাম দেন: হামযা, কিসাঈ ও আবু বকর। কুরতুবী একবচনের পাঠকে বলেন অধিকাংশের পাঠ, আর কারণ দেখান যে শব্দটি ক্রিয়ামূল। তাঁর মতে বহুবচনও চলে, যেমন বলা যায় বিসাআদা-তিহিম, তাদের সৌভাগ্যগুলোর দ্বারা।"
+          },
+          {
+            "en": "At-Tabari's verdict is that both are widespread, each recited by learned readers, so whoever recites either is right, because the two meanings agree. The Arabs, he says, sometimes make such a word singular and sometimes plural with one sense: I heard the voice of the people, or I heard their voices. He finds the same habit in 31:19, where the most hateful of sounds is the voice of donkeys, one voice for many animals. Al-Baghawi gives the plural a shade of its own: the roads that bring them to winning and rescue.",
+            "bn": "তাবারীর ফয়সালা হলো, দুটি পাঠই বহুল প্রচলিত, দুটিই আলিম ক্বারীরা পড়েছেন। তাই যে যেটি পড়ুক, সে ঠিক পড়েছে, কারণ দুটির অর্থ মিলে যায়। তিনি বলেন, আরবরা এমন শব্দ কখনো একবচনে, কখনো বহুবচনে বলে, অর্থ একই থাকে: আমি লোকদের আওয়াজ শুনলাম, কিংবা তাদের আওয়াজগুলো শুনলাম। একই রীতি তিনি দেখান ৩১:১৯ আয়াতে, যেখানে সবচেয়ে অপ্রীতিকর আওয়াজ হলো গাধার আওয়াজ: প্রাণী অনেক, আওয়াজ শব্দটি একবচন। বাগাভী বহুবচনে একটু আলাদা অর্থ দেখেন: সেই পথগুলো, যা তাদের সাফল্য ও নাজাতে পৌঁছে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deeds for Some, Burdens for Others",
+          "bn": "কারও সঙ্গে আমল, কারও কাঁধে বোঝা"
+        },
+        "p": [
+          {
+            "en": "Ibn Zayd did not stop at by their deeds. In at-Tabari's report he went on: and the others will carry their burdens on the Day of Resurrection. Then he recited from 16:25, about those who also bear some of the burdens of the people they led astray without knowledge. Both parties arrive with what they did. For one it is bound up with their rescue. For the other it is a load, and part of it began in someone else's life.",
+            "bn": "ইবন যায়দ 'তাদের আমলের দ্বারা' বলেই থামেননি। তাবারীর বর্ণনায় তিনি আরও বলেন: আর অন্যরা কিয়ামতের দিন নিজেদের বোঝা বইবে। তারপর তিনি ১৬:২৫ আয়াত থেকে পড়েন, যেখানে সেই লোকদের কথা আছে, যারা জ্ঞান ছাড়া যাদের পথভ্রষ্ট করেছিল, তাদের বোঝারও কিছু অংশ বইবে। দুই দলই পৌঁছায় নিজের করা কাজ নিয়ে। এক দলের বেলায় তা জড়িয়ে আছে তাদের উদ্ধারের সঙ্গে। অন্য দলের বেলায় তা ভার, আর সেই ভারের একটা অংশ শুরু হয়েছিল অন্য কারও জীবনে।"
+          },
+          {
+            "en": "Al-Qurtubi relays, from Abu Hurayrah, a longer report raised to the Prophet ﷺ as an explanation of this verse, on the subject of a person's deeds at the Gathering. He names no collection for it and gives no grading, so its wording is left out here and nothing on this page rests on it. The other commentaries read here bring no hadith to the verse at all.",
+            "bn": "কুরতুবী আবু হুরায়রা (রাঃ) থেকে একটি দীর্ঘ বর্ণনা আনেন, যা এ আয়াতের ব্যাখ্যা হিসেবে নবী ﷺ-এর দিকে সম্বন্ধ করা হয়েছে। বিষয় হলো হাশরে মানুষের আমল। তিনি কোনো হাদীসগ্রন্থের নাম দেন না, মানও বলেন না। তাই এর কথাগুলো এখানে দেওয়া হলো না, আর এ পাতার কোনো কথাই এর উপর দাঁড়িয়ে নেই। এখানে পড়া অন্য তাফসীরগুলো এ আয়াতে কোনো হাদীসই আনে না।"
+          },
+          {
+            "en": "Do deeds alone save, then? The sentence itself names the one who saves: Allah. A general narration in Sahih al-Bukhari (6463), not tied to this verse, uses the same verb, yunajji. No one's deeds will save him, it teaches, not even the Prophet ﷺ, unless Allah covers him with mercy; and it tells people to keep working, steadily. The hadith stands whole in the reflection on 5:10. The deeds matter, and the rescue is still His.",
+            "bn": "তাহলে কি শুধু আমলই মানুষকে উদ্ধার করে? কে উদ্ধার করেন, বাক্যটি নিজেই তা বলে দিয়েছে: আল্লাহ। সহীহ বুখারীর একটি সাধারণ হাদীসে (৬৪৬৩), যা এ আয়াতের সঙ্গে যুক্ত নয়, ঠিক এই ক্রিয়াটিই এসেছে, ইউনাজ্জী। তার শিক্ষা হলো, কারও আমল তাকে উদ্ধার করবে না, নবী ﷺ-কেও নয়, যদি না আল্লাহ তাঁকে রহমতে ঢেকে নেন। সঙ্গে আছে নিয়মিত আমল করে যাওয়ার নির্দেশ। পুরো হাদীসটি আছে ৫:১০ আয়াতের পাতায়। আমলের দাম আছে, তবু উদ্ধারটা তাঁরই হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Harm That Cannot Reach Them",
+          "bn": "যে ক্ষতি আর ছুঁতে পারে না"
+        },
+        "p": [
+          {
+            "en": "La yamassuhumu as-su': evil will not touch them. At-Tabari takes the evil as something definite: nothing of the harm of Hell will touch the God-fearing, and that is the su' Allah says will not reach them. The Muyassar agrees. As-Sa'di hears the root in the word, the punishment that would grieve them, yasu'uhum. Al-Baghawi leaves it wider: nothing hateful will befall them. Ibn Kathir fixes the time rather than the thing: on the Day of Resurrection.",
+            "bn": "লা ইয়ামাসসুহুমুস সূ: মন্দ তাদের ছোঁবে না। তাবারী এই মন্দকে নির্দিষ্ট একটি জিনিস ধরেন: জাহান্নামের কোনো কষ্টই মুত্তাকীদের ছোঁবে না, আর এটাই সেই সূ, যা তাদের কাছে পৌঁছাবে না বলে আল্লাহ জানিয়েছেন। মুয়াসসারও একমত। সা'দী শব্দটির ভেতরে তার ধাতু শুনতে পান: সেই আযাব, যা তাদের কষ্ট দিত, ইয়াসূউহুম। বাগাভী অর্থটা খোলা রাখেন: অপ্রিয় কিছুই তাদের উপর আসবে না। ইবন কাসীর জিনিসটা নয়, সময়টা ঠিক করে দেন: কিয়ামতের দিন।"
+          },
+          {
+            "en": "The surah has used this verb, to touch, twice before, both times of life in this world. When harm touches man, he calls upon his Lord, says 39:8, and 39:49 repeats the opening almost word for word. That is the common human lot. Our verse takes the same verb and denies it. Whatever touched these people here, as it touches everyone, evil will not touch them there. The commentaries do not make this comparison; it comes from reading the surah's verses together.",
+            "bn": "ছোঁয়ার এই ক্রিয়াটি সূরায় আগেও দুবার এসেছে, দুবারই দুনিয়ার জীবন নিয়ে। ৩৯:৮ আয়াত বলে, মানুষকে যখন কষ্ট ছোঁয়, সে তার রবকে ডাকে। ৩৯:৪৯ আয়াতের শুরুটাও প্রায় হুবহু একই। এটা সব মানুষেরই ভাগ্যে আছে। আমাদের আয়াত সেই ক্রিয়াটিই নেয়, কিন্তু 'না' দিয়ে। এখানে আর সবার মতো এঁদেরও যা-ই ছুঁয়ে থাকুক, সেখানে মন্দ এঁদের ছোঁবে না। তাফসীরগুলো এই তুলনা করে না। সূরার আয়াতগুলো একসঙ্গে পড়লে তা চোখে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Grief Is Denied",
+          "bn": "কোন দুঃখের কথা নাকচ হলো"
+        },
+        "p": [
+          {
+            "en": "Wa la hum yahzanun: nor will they grieve. Over what? At-Tabari looks back at the world: they will not grieve over the things they wanted there and missed, now that they have come to Allah's honour and the bliss of the Gardens. The Muyassar reads it the same way. Ibn Kathir looks at the Day itself: the greatest terror will not grieve them, words that echo 21:103, and they are safe from every fright, moved away from every evil and hopeful of every good.",
+            "bn": "ওয়া লা হুম ইয়াহযানূন: আর তারা দুঃখও করবে না। কী নিয়ে? তাবারী তাকান পেছনে, দুনিয়ার দিকে: সেখানে যা চেয়ে পায়নি, তা নিয়ে তারা দুঃখ করবে না, কারণ তারা পৌঁছে গেছে আল্লাহর দেওয়া সম্মান আর জান্নাতের নিয়ামতে। মুয়াসসারও এভাবেই পড়ে। ইবন কাসীর তাকান খোদ সেই দিনটির দিকে: সবচেয়ে বড় আতঙ্কও তাদের দুঃখ দেবে না। কথাটা ২১:১০৩ আয়াতের প্রতিধ্বনি। তাঁর ভাষায়, তারা প্রতিটি আতঙ্ক থেকে নিরাপদ, প্রতিটি অনিষ্ট থেকে দূরে, আর প্রতিটি কল্যাণের আশায়।"
+          },
+          {
+            "en": "As-Sa'di reads the two clauses as a pair. The first denies that punishment reaches them, the second denies even the fear of it, and that, he says, is the utmost of safety. It keeps them company until it brings them to the Abode of Peace. There they say the words of 35:34, praise be to Allah who has removed grief from us, a sentence with its own reflection. So the grief denied here has three descriptions: over a lost world, at the terror of the Day, and in fear of what might come.",
+            "bn": "সা'দী বাক্য দুটিকে জোড়া হিসেবে পড়েন। প্রথমটি জানায়, আযাব তাদের কাছে পৌঁছাবে না। দ্বিতীয়টি জানায়, আযাবের ভয়টুকুও নয়। তাঁর কথায় এটাই নিরাপত্তার শেষ সীমা। এই নিরাপত্তা তাদের সঙ্গে সঙ্গে চলে, যতক্ষণ না তাদের শান্তির ঘরে পৌঁছে দেয়। সেখানে তারা বলে ৩৫:৩৪ আয়াতের কথা, সব প্রশংসা আল্লাহর, যিনি আমাদের থেকে দুঃখ দূর করেছেন। সে বাক্যের আলোচনা আছে তার নিজের পাতায়। যে দুঃখ এখানে নাকচ হলো, তার বর্ণনা তাহলে তিনটি: হারানো দুনিয়া নিয়ে, সেই দিনের আতঙ্কে, আর সামনে কী আসে সেই ভয়ে।"
+          },
+          {
+            "en": "A general narration, not attached to this verse, describes what lies past that door. Muslim records in his Sahih (2836) from Abu Hurayrah that the Prophet ﷺ said: \"He who would get into Paradise (would be made to enjoy such an everlasting) bliss that he would neither become destitute, nor would his clothes wear out, nor his youth would decline.\" Want, wear and ageing are among the ordinary losses people grieve over here. None of them follows the rescued inside.",
+            "bn": "একটি সাধারণ হাদীস, যা এ আয়াতের সঙ্গে যুক্ত নয়, সেই দরজার ওপারের কথা বলে। মুসলিম তাঁর সহীহ গ্রন্থে (২৮৩৬) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: \"যে জান্নাতে প্রবেশ করবে, সে নিয়ামতে থাকবে, অভাবে পড়বে না। তার পোশাক পুরোনো হবে না, তার যৌবনও ফুরাবে না।\" অভাব, ক্ষয় আর বার্ধক্য, এখানে মানুষ সাধারণত এসব হারানো নিয়েই দুঃখ করে। উদ্ধার পাওয়া মানুষদের পিছু পিছু এর কোনোটাই ভেতরে ঢোকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Equipment for a Coming Fright",
+          "bn": "সামনের ভয়ের জন্য সম্বল"
+        },
+        "p": [
+          {
+            "en": "The verse describes what Allah will do for those who feared Him. It licenses nothing against any living person or community, and it hands nobody a list of the saved. Much of what at-Tabari counts as this fear, a duty done, a sin left alone, is never seen by an onlooker. So the verse cannot be used to write off a neighbour, or to certify oneself. The soul in 39:57 was sure it would have been among the God-fearing. Allah knows who is.",
+            "bn": "আয়াতটি বলে, যারা আল্লাহকে ভয় করেছে, তাদের জন্য আল্লাহ কী করবেন। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না, আর উদ্ধার পাওয়া মানুষদের তালিকাও কারও হাতে তুলে দেয় না। তাবারী যাকে এই ভয় বলেন, একটা ফরজ আদায় বা একটা গুনাহ ছেড়ে দেওয়া, তার অনেকটাই অন্যের চোখে পড়ে না। তাই এ আয়াত দিয়ে প্রতিবেশীকে বাতিল করা যায় না, নিজেকেও সনদ দেওয়া যায় না। ৩৯:৫৭ আয়াতের প্রাণটি নিশ্চিত ছিল, সে মুত্তাকীদের একজন হতো। কে মুত্তাকী, তা আল্লাহই জানেন।"
+          },
+          {
+            "en": "What remains is work of an ordinary size. If taqwa is the equipment as-Sa'di describes, then a prayer kept on a tired night belongs to it, and so does a doubtful gain turned down. If the grief is as at-Tabari describes it, then what was given up for Allah's sake will not be mourned there. A reader can close the day with two questions: what did I add to that equipment today, and what am I still afraid of losing for Him?",
+            "bn": "এরপর যা থাকে, তা সাধারণ মাপের কাজ। তাকওয়া যদি সা'দীর বলা সেই সম্বল হয়, তবে ক্লান্ত রাতে আদায় করা নামাজটা তার অংশ, আর ফিরিয়ে দেওয়া সন্দেহের আয়টাও। দুঃখটা যদি তাবারীর বলা সেই দুঃখ হয়, তবে আল্লাহর জন্য যা ছাড়া হয়েছে, সেখানে তার জন্য কেউ শোক করবে না। দিনের শেষে নিজেকে দুটি প্রশ্ন করা যায়। আজ সেই সম্বলে কী যোগ করলাম? আর তাঁর জন্য কী হারাতে এখনো ভয় পাই?"
+          }
+        ]
+      }
+    ]
+  },
   "39:63": {
     "sections": [
       {
