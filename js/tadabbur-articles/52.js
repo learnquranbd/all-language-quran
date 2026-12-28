@@ -2831,6 +2831,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "52:35": {
+    "sections": [
+      {
+        "h": {
+          "en": "Now They Are the Subject",
+          "bn": "এবার প্রশ্ন তাদের নিয়েই"
+        },
+        "p": [
+          {
+            "en": "Am khuliqu min ghayri shay'in am humu al-khaliqun: or were they created from nothing, or are they the creators? Eight Arabic words hold two questions, each opening with am, or. In 52:30 to 52:34 the talk was of the Messenger ﷺ and of what he recited, and it ended in a challenge to bring something like it. Even 52:32, which weighs their minds, does so over what they said of him. Here the subject changes. The people who had been passing judgement on him are asked about themselves, and about something none of them saw happen: how they came to exist.",
+            "bn": "আম খুলিকূ মিন গাইরি শাইয়িন আম হুমুল খালিকূন: নাকি তারা কোনো কিছু ছাড়াই সৃষ্টি হয়েছে, নাকি তারাই স্রষ্টা? আরবিতে আটটি শব্দ, তার ভেতরে দুটি প্রশ্ন। দুটিরই শুরু আম দিয়ে, অর্থাৎ নাকি। ৫২:৩০ থেকে ৫২:৩৪ পর্যন্ত কথা চলছিল রাসূল ﷺ আর তাঁর তিলাওয়াত করা বাণী নিয়ে। শেষে এসেছিল চ্যালেঞ্জ: এর মতো কিছু নিয়ে এসো। ৫২:৩২ আয়াতে তাদের বুদ্ধির কথা ওঠে ঠিকই, তবে সেটাও তাঁর সম্পর্কে তারা যা বলছিল তা নিয়ে। এখানে এসে প্রসঙ্গ ঘুরে যায়। এতক্ষণ যারা তাঁকে বিচার করছিল, এবার প্রশ্ন তাদের নিজেদের নিয়ে। আর প্রশ্নটা এমন এক ঘটনার, যা তাদের কেউই ঘটতে দেখেনি: তারা এল কোথা থেকে?"
+          },
+          {
+            "en": "Ibn Kathir opens his comment by naming what the passage is for. It stands, he says, to establish that Allah is the Lord and that He alone is to be worshipped. Those are two claims, and the verse states neither of them. It only asks. The reflection on 52:36 counts the questions in this long run and takes up what comes next, about the heavens and the earth. This reflection stays with the eight words that come first, because the commentators hear several questions inside them.",
+            "bn": "এ অংশের কাজ কী, ইবন কাসীর তাঁর আলোচনা শুরুই করেন সে কথা দিয়ে। তিনি বলেন, আল্লাহই যে রব আর ইবাদত যে কেবল তাঁরই, এখানে তা-ই সাব্যস্ত হচ্ছে। দাবি এখানে দুটি, অথচ আয়াত মুখে কোনোটাই বলে না, শুধু প্রশ্ন করে। প্রশ্নের এই লম্বা সারিতে মোট কয়টি প্রশ্ন, তা গোনা আছে ৫২:৩৬ আয়াতের আলোচনায়। পরের প্রশ্নটি, আসমান ও যমীন নিয়ে, সেখানেই পাবেন। এ আলোচনা থাকছে তার আগের আটটি শব্দ নিয়ে, কারণ এর ভেতরে তাফসীরকারেরা একাধিক প্রশ্ন শুনতে পান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Without What, Exactly?",
+          "bn": "'কিছু ছাড়া' মানে কী ছাড়া"
+        },
+        "p": [
+          {
+            "en": "The first question turns on a short phrase, min ghayri shay'. Shay' is a thing, and the verse does not say what kind of thing would be missing. Were they created without a maker? Without parents? Without a purpose? The commentaries read here give all three answers, and names are attached to each. Every reading supplies a different missing thing, and so each one puts a slightly different question to the hearer: about his origin, about his ability to understand, or about what his life is for.",
+            "bn": "প্রথম প্রশ্নটা দাঁড়িয়ে আছে ছোট একটা কথার উপর: মিন গাইরি শাই। শাই মানে কিছু বা বস্তু। কোন জিনিসটা না থাকার কথা হচ্ছে, আয়াত তা খুলে বলেনি। স্রষ্টা ছাড়া? মা-বাবা ছাড়া? নাকি কোনো উদ্দেশ্য ছাড়া? এখানে পড়া তাফসীরগুলোতে তিনটি উত্তরই আছে, প্রতিটির সঙ্গে কারও না কারও নামও আছে। কী নেই, একেক ব্যাখ্যায় তার জবাব একেক রকম। তাই শ্রোতার সামনে প্রশ্নটাও একটু একটু বদলে যায়: কখনো তার উৎস নিয়ে, কখনো তার বোঝার ক্ষমতা নিয়ে, কখনো তার জীবনের উদ্দেশ্য নিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi clears the ground with a remark on the opening word. Am here is an added connective, he says, and the sense is simply: were they created from nothing? The question can then be heard on its own, with no earlier half to complete it. He goes on to record all three readings one after another, beginning with the one he gives from Ibn 'Abbas (RA), and he does not say which of them he prefers. The next three sections take them in that order.",
+            "bn": "শুরুর শব্দটা নিয়ে একটা কথা বলে কুরতুবী আগে পথ পরিষ্কার করে নেন। তাঁর মতে এখানে আম বাড়তি একটা সংযোগের শব্দ, কথাটা আসলে সোজা: তারা কি কোনো কিছু ছাড়াই সৃষ্টি হয়েছে? তাহলে প্রশ্নটা একাই শোনা যায়, আগের কোনো অর্ধেকের অপেক্ষায় থাকতে হয় না। এরপর তিনি একে একে তিনটি ব্যাখ্যাই আনেন। শুরু করেন ইবন আব্বাস (রাঃ)-এর নামে যেটি দিয়েছেন সেটি দিয়ে। কোনটি তাঁর বেশি পছন্দ, তা বলেন না। সামনের তিনটি অংশে সেই ক্রমেই ব্যাখ্যাগুলো আসছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made, With No Maker",
+          "bn": "সৃষ্টি আছে, স্রষ্টা নেই?"
+        },
+        "p": [
+          {
+            "en": "The first reading is the one al-Qurtubi and al-Baghawi both give from Ibn 'Abbas (RA): min ghayri rabb, without a Lord. In al-Qurtubi's wording the phrase runs on: a Lord who created them and determined their measure. Neither of them gives a chain for it here. The missing thing, on this reading, is the One who made them. The question asks whether a human being can be here, alive and speaking, with nobody having brought him into being.",
+            "bn": "প্রথম ব্যাখ্যাটি কুরতুবী আর বাগাভী দুজনেই এনেছেন ইবন আব্বাস (রাঃ) থেকে: মিন গাইরি রব, কোনো রব ছাড়া। কুরতুবীর বর্ণনায় কথাটা আরেকটু লম্বা: এমন কোনো রব ছাড়া, যিনি তাদের সৃষ্টি করেছেন আর তাদের পরিমাপ ঠিক করে দিয়েছেন। দুজনের কেউই এখানে এর সনদ দেননি। এ ব্যাখ্যায় যাঁর না থাকার কথা হচ্ছে, তিনি স্বয়ং স্রষ্টা। একজন মানুষ দিব্যি বেঁচে আছে, কথা বলছে, অথচ তাকে অস্তিত্বে আনেননি কেউ, এমন কি হতে পারে? প্রশ্নটা এটাই।"
+          },
+          {
+            "en": "Ibn Kathir and the Muyassar read it the same way without naming Ibn 'Abbas (RA). Were they brought into existence, Ibn Kathir asks, with no one to bring them into existence? His reply covers both halves of the verse: neither this nor that; it is Allah who created them and brought them forth after they had not been a thing mentioned. Those words echo 76:1, where man is reminded of a stretch of time when exactly that was true of him. The Muyassar calls both possibilities false and impossible.",
+            "bn": "ইবন কাসীর আর মুয়াসসারও একই অর্থ ধরেন, তবে ইবন আব্বাস (রাঃ)-এর নাম নেন না। ইবন কাসীরের ভাষায় প্রশ্নটা হলো: অস্তিত্ব দেওয়ার কেউ ছাড়াই কি তারা অস্তিত্ব পেয়ে গেল? তাঁর জবাব আয়াতের দুই অংশকেই ছুঁয়ে যায়: এটাও নয়, ওটাও নয়। আল্লাহই তাদের সৃষ্টি করেছেন, অস্তিত্বে এনেছেন, যখন তারা উল্লেখ করার মতো কিছুই ছিল না। কথাগুলোতে ৭৬:১ আয়াতের সুর বাজে। সেখানে মানুষকে মনে করিয়ে দেওয়া হয় ঠিক এমনই এক সময়ের কথা। আর মুয়াসসারের কথায়, দুটি সম্ভাবনাই বাতিল ও অসম্ভব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Father Nor Mother",
+          "bn": "বাবাও নেই, মাও নেই?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari hears something else. From nothing means, in his explanation, without fathers and without mothers. Were these idolaters created that way, he asks, so that they are like jamad, lifeless things? Such things do not reason. They understand no proof of Allah's, draw no lesson from any sign He gives, and take no admonition to heart. On this reading the question is about how they listen.",
+            "bn": "তাবারী শোনেন অন্য কথা। তাঁর ব্যাখ্যায় কোনো কিছু ছাড়া মানে বাবা ছাড়া, মা ছাড়া। এই মুশরিকেরা কি তেমনভাবেই সৃষ্টি হয়েছে, আর সে জন্যই কি তারা জামাদ, অর্থাৎ প্রাণহীন জড়বস্তুর মতো? জড়বস্তু ভাবতে পারে না। আল্লাহর কোনো প্রমাণ সে বোঝে না, তাঁর দেওয়া কোনো নিদর্শন থেকে শিক্ষা নেয় না, কোনো উপদেশও তার গায়ে লাগে না। এ ব্যাখ্যায় প্রশ্নটা তাদের শোনার ধরন নিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi gives the same reading, credits it to Ibn 'Ata', and includes the reply. They are not like that: were they not created from a drop, a clot and a morsel of flesh? Those are stages that 23:14 names as well. So they had parents, and they grew as every child grows. Against lifeless things, this reading says, no proof of Allah's can stand, because they do not reason. People who were carried and born, and who could argue as these did, cannot shelter behind that.",
+            "bn": "একই ব্যাখ্যা কুরতুবীও এনেছেন ইবন আতার নামে, সঙ্গে জবাবটাও আছে। না, তারা এমন নয়। তাদের কি নুতফা, আলাকা আর মুদগা থেকে, মানে শুক্রবিন্দু, জমাট রক্ত আর গোশতের টুকরা থেকে সৃষ্টি করা হয়নি? এই ধাপগুলোর নাম ২৩:১৪ আয়াতেও আছে। কাজেই তাদের মা-বাবা ছিল, আর দশটা শিশুর মতোই তারা বেড়ে উঠেছে। এ ব্যাখ্যা বলে, জড়বস্তুর বিরুদ্ধে আল্লাহর কোনো প্রমাণ দাঁড়ায় না, কারণ তার বোধ নেই। কিন্তু যারা মায়ের পেটে বড় হয়েছে, জন্মেছে, আর এদের মতো তর্কও করতে জানে, তারা এ আড়ালে লুকাতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For No Reason at All?",
+          "bn": "একেবারে বিনা কারণে?"
+        },
+        "p": [
+          {
+            "en": "The third reading changes the force of one small word. Min, from, stands here for li, for, in Ibn Kaysan's reading as al-Qurtubi reports it, so the question becomes: were they created for nothing? That is, created in vain, 'abathan, and left to themselves, suda. Al-Baghawi reports him too, adding neither commanded nor forbidden, and an everyday idiom comes with it: someone says, I did such and such from nothing, and means for no reason. At-Tabari records this meaning with the same idiom, but only under the words it has been said.",
+            "bn": "তৃতীয় ব্যাখ্যায় বদলে যায় ছোট একটা শব্দের জোর। কুরতুবী ইবন কায়সানের যে ব্যাখ্যা এনেছেন, তাতে মিন এখানে লি-এর অর্থে, মানে থেকে নয়, জন্য। প্রশ্নটা তখন দাঁড়ায়: তারা কি এমনিই সৃষ্টি হয়েছে, কোনো কিছুর জন্য নয়? অর্থাৎ আবাসান, অনর্থক, আর সুদা, নিজের মতো ছেড়ে দেওয়া। বাগাভীও তাঁর কথা এনেছেন, সঙ্গে আছে: কোনো আদেশও নেই, নিষেধও নেই। রোজকার একটা কথার উদাহরণও সেখানে আছে। কেউ বলে, কাজটা আমি কিছু ছাড়াই করেছি, মানে বিনা কারণে। তাবারীও একই উদাহরণসহ এ অর্থ উল্লেখ করেন, তবে শুধু 'বলা হয়েছে' বলে।"
+          },
+          {
+            "en": "Al-Baghawi sets az-Zajjaj beside him: were they created to no purpose, batilan, not to be called to account and not to be commanded? Ibn Kaysan's two words have verses of their own. 23:115 asks, did you think that We created you 'abathan, and 75:36 asks whether man thinks he will be left suda; the reflection on 75:36 explains that word at length. The commentaries read here do not cite either verse at this point. The link is ours, and it rests on the shared words.",
+            "bn": "বাগাভী তাঁর পাশে রাখেন যাজ্জাজকে। তাঁর মতে প্রশ্নটা হলো, তারা কি বাতিলান, মানে বৃথাই সৃষ্টি হয়েছে, যাদের হিসাবও নেওয়া হবে না, কোনো আদেশও দেওয়া হবে না? ইবন কায়সানের শব্দ দুটি কুরআনেও নিজ নিজ জায়গায় আছে। ২৩:১১৫ আয়াতে প্রশ্ন: তোমরা কি ভেবেছিলে, আমি তোমাদের আবাসান সৃষ্টি করেছি? আর ৭৫:৩৬ আয়াতে: মানুষ কি ভাবে, তাকে সুদা ছেড়ে দেওয়া হবে? সুদা শব্দের লম্বা ব্যাখ্যা ৭৫:৩৬ আয়াতের আলোচনায় পাবেন। এখানে পড়া তাফসীরগুলো এ জায়গায় আয়াত দুটির কথা তোলেনি। যোগসূত্রটা আমাদের, শব্দের মিল দেখে টানা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Creators of What?",
+          "bn": "কিসের স্রষ্টা তারা?"
+        },
+        "p": [
+          {
+            "en": "The second question is shorter still: or are they the creators? The verse does not say of what. Ibn Kathir supplies themselves: or did they bring themselves into existence? Al-Baghawi, as-Sa'di and the Muyassar supply the same word. At-Tabari's object is wider, the creators of this creation, and he ties it to obedience: is that why they neither follow Allah's command nor stop at what He forbade? Command and prohibition, he says, belong to the creator. The reflection on 52:36 shows how he carries that reasoning on to the heavens and the earth.",
+            "bn": "দ্বিতীয় প্রশ্নটা আরও ছোট: নাকি তারাই স্রষ্টা? কিসের স্রষ্টা, আয়াত বলে না। ইবন কাসীর বসান 'নিজেদের': নাকি তারা নিজেরাই নিজেদের অস্তিত্ব দিয়েছে? বাগাভী, সা'দী আর মুয়াসসারও একই শব্দ বসান। তাবারীর অর্থ আরও ছড়ানো: তারা কি এই সৃষ্টিজগতের স্রষ্টা? কথাটাকে তিনি আনুগত্যের সঙ্গে জুড়ে দেন। সে কারণেই কি তারা আল্লাহর আদেশ মানে না, তাঁর নিষেধেও থামে না? কেননা আদেশ আর নিষেধের অধিকার স্রষ্টার। এই যুক্তিকে তিনি কীভাবে আসমান-যমীন পর্যন্ত টেনে নেন, তা আছে ৫২:৩৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The two objects lead to the same point. Al-Baghawi ends his note, after Ibn Kaysan's reading, with the question put this way: or are they their own creators, so that no command of Allah is binding on them? Someone who had made himself would answer to nobody. 7:54 joins the two ideas in the case of Allah: His is the creation and the command. None of the commentaries read here cites that verse at this place. The link is ours: it names together the two things at-Tabari's argument joins.",
+            "bn": "কর্ম দুটি আলাদা, কিন্তু গিয়ে মেলে এক জায়গায়। ইবন কায়সানের ব্যাখ্যার পর বাগাভী তাঁর আলোচনা শেষ করেন প্রশ্নটা এভাবে রেখে: নাকি তারা নিজেরাই নিজেদের স্রষ্টা, তাই আল্লাহর কোনো আদেশ মানা তাদের উপর জরুরি নয়? নিজেকে যে নিজে বানিয়েছে, তার তো কারও কাছে জবাব দেওয়ার কথা নয়। ৭:৫৪ আয়াতে আল্লাহর বেলায় কথা দুটি পাশাপাশি এসেছে: সৃষ্টি তাঁর, হুকুমও তাঁর। এখানে পড়া কোনো তাফসীরে এ জায়গায় আয়াতটির উল্লেখ নেই। যোগসূত্রটা আমাদের: তাবারীর যুক্তি যে দুটি বিষয়কে জোড়ে, আয়াতটিতে সে দুটির নাম একসঙ্গে আছে।"
+          },
+          {
+            "en": "Al-Qurtubi then notes the obvious: they do not say that they made themselves. So he turns the question round. Once they admit that there is a creator other than themselves, what keeps them from acknowledging that worship is due to Him and not to the idols, and that He is able to raise the dead? 43:87 reports what they would say if asked who created them: Allah. The reflection on that verse follows where such an answer ought to lead.",
+            "bn": "এরপর কুরতুবী একটা সোজা কথা মনে করিয়ে দেন: তারা তো বলে না যে তারা নিজেরাই নিজেদের বানিয়েছে। তাই প্রশ্নটা তিনি ঘুরিয়ে দেন। নিজেরা ছাড়া অন্য একজন স্রষ্টা আছেন, এ কথা যখন তারা মেনেই নেয়, তখন বাধাটা কোথায়? মূর্তির বদলে তাঁর ইবাদত মেনে নিতে, আর তিনি যে মৃতকে আবার জীবিত করতে পারেন তা মানতে আটকাচ্ছে কিসে? কে তাদের সৃষ্টি করেছেন জিজ্ঞেস করলে তারা কী বলবে, ৪৩:৮৭ আয়াতে তা আছে: আল্লাহ। এমন উত্তরের পর কোথায় পৌঁছানোর কথা ছিল, সে আলোচনা ওই আয়াতেই পাবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As-Sa'di Counts the Cases",
+          "bn": "সা'দী সম্ভাবনাগুলো গোনেন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di treats the verse as a complete argument. It reasons with them, he says, through something that leaves them only two courses: to yield to the truth, or to step outside what reason and religion require. They were denying the oneness of Allah and calling His Messenger ﷺ a liar, and that, in his view, entails denying that Allah created them. So he goes back to the beginning and sets out the possibilities. It is settled in reason as well as in revelation, he writes, that there are three and no more.",
+            "bn": "সা'দীর কাছে আয়াতটি নিজেই এক পূর্ণ যুক্তি। তিনি বলেন, এখানে এমন এক বিষয় দিয়ে তাদের সঙ্গে যুক্তি করা হচ্ছে, যার পর পথ থাকে কেবল দুটি: হয় সত্য মেনে নেওয়া, নয়তো বিবেক আর দ্বীন যা দাবি করে তার বাইরে চলে যাওয়া। তারা আল্লাহর একত্ব অস্বীকার করছিল, তাঁর রাসূল ﷺ-কে মিথ্যাবাদী বলছিল। সা'দীর মতে, আল্লাহ যে তাদের সৃষ্টি করেছেন, এতে সে কথাও অস্বীকার করা হয়ে যায়। তাই তিনি একেবারে গোড়ায় ফিরে গিয়ে সম্ভাবনাগুলো সাজান। তিনি লেখেন, বিবেক আর শরীয়ত দুই দিক থেকেই এটা স্থির যে সম্ভাবনা মোটে তিনটি।"
+          },
+          {
+            "en": "First, that they were created from nothing: no creator made them, and they came to be without any bringing into being. This, he says, is impossibility itself. Second, that they are their own creators. This too is impossible, for it cannot be conceived that they should bring themselves into existence. Once those two are void, the third is the one that remains: Allah created them. And he does not stop there. When that is established, it is known that Allah alone is the One worshipped, and that worship is fitting for none but Him.",
+            "bn": "এক, তারা কোনো কিছু ছাড়াই সৃষ্টি হয়েছে। কোনো স্রষ্টা তাদের বানাননি, কেউ অস্তিত্ব না দিতেই তারা অস্তিত্ব পেয়ে গেছে। তাঁর কথায়, এ তো খাঁটি অসম্ভব। দুই, তারা নিজেরাই নিজেদের স্রষ্টা। এটাও অসম্ভব, কারণ নিজেকে নিজে অস্তিত্বে আনার কথা কল্পনাই করা যায় না। এ দুটি বাতিল হয়ে গেলে টিকে থাকে শুধু তৃতীয়টি: আল্লাহই তাদের সৃষ্টি করেছেন। এখানেও তিনি থামেন না। এ কথা যখন প্রমাণ হয়ে গেল, তখন জানা হয়ে গেল যে মাবুদ একমাত্র আল্লাহ, আর তিনি ছাড়া কারও ইবাদত সাজে না।"
+          },
+          {
+            "en": "The Muyassar reaches the same place in fewer words: both possibilities fail, so it is settled that Allah is the One who created them, and He alone is to be worshipped. Notice what the verse leaves unsaid. It names two of as-Sa'di's three cases and stops. The third is not announced; the hearer is left to arrive at it himself.",
+            "bn": "মুয়াসসার আরও কম কথায় একই জায়গায় পৌঁছায়: দুটি সম্ভাবনাই টেকে না, কাজেই নিশ্চিত হয়ে গেল যে আল্লাহই তাদের সৃষ্টি করেছেন, আর ইবাদতও কেবল তাঁরই প্রাপ্য। আয়াত কোন কথাটা না বলে ছেড়ে দিয়েছে, সেটাও খেয়াল করার মতো। সা'দীর তিনটি সম্ভাবনার দুটির নাম নিয়েই আয়াত থেমে যায়। তৃতীয়টি ঘোষণা করে না, শ্রোতাকে নিজে হেঁটে সেখানে পৌঁছাতে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Word Created Implies",
+          "bn": "সৃষ্ট বললেই স্রষ্টা আসেন"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi lays the argument out by another road, and says that Abu Sulayman al-Khattabi stated this meaning. It begins from a word. That they should be created and exist without a creator is something that cannot be, because creation is bound to a creator by the very necessity of the name. To call a thing created is already to speak of someone who created it. So even if they deny the Creator, the reasoning goes, they cannot have come to exist without one.",
+            "bn": "বাগাভী যুক্তিটা সাজান অন্য পথে, আর জানান যে এ অর্থ উল্লেখ করেছেন আবু সুলাইমান খাত্তাবী। শুরুটা একটা শব্দ থেকে। তারা সৃষ্টি হলো, অস্তিত্ব পেল, অথচ কোনো স্রষ্টা নেই, এমনটা হতেই পারে না। কারণ সৃষ্টি নামটাই স্রষ্টাকে ছাড়া দাঁড়ায় না। কোনো কিছুকে সৃষ্ট বলা মানেই তার একজন স্রষ্টার কথা বলে ফেলা। তাই যুক্তিটা বলে, স্রষ্টাকে তারা অস্বীকার করলেও স্রষ্টা ছাড়া তাদের অস্তিত্ব পাওয়া সম্ভব ছিল না।"
+          },
+          {
+            "en": "The second possibility, that they made themselves, is called even more plainly void: how can what has no existence create? When both ways fail, the proof stands against them that they have a creator, so let them believe in Him. As-Sa'di counted the cases and struck them out one by one; this reasoning asks what the words themselves can bear. And where as-Sa'di's argument closes on worship, this one closes on belief: fal-yu'minu bihi.",
+            "bn": "দ্বিতীয় সম্ভাবনা, অর্থাৎ নিজেকে নিজে বানানো, এ যুক্তিতে আরও বেশি বাতিল। যার অস্তিত্বই নেই, সে সৃষ্টি করবে কীভাবে? দুটি পথই যখন বন্ধ, তখন তাদের সামনে প্রমাণ দাঁড়িয়ে গেল যে তাদের একজন স্রষ্টা আছেন। কাজেই তারা যেন তাঁর উপর ঈমান আনে। সা'দী সম্ভাবনাগুলো গুনে একটি একটি করে বাদ দিয়েছিলেন, আর এ যুক্তি দেখে শব্দ নিজে কতটা ভার বইতে পারে। সা'দীর যুক্তি শেষ হয় ইবাদতে, এটি শেষ হয় ঈমানে: ফালইউমিনূ বিহি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question, Not a Weapon",
+          "bn": "এ প্রশ্ন হাতিয়ার নয়"
+        },
+        "p": [
+          {
+            "en": "The effect of this passage on one listener is on record. Al-Bukhari (4854) relates from Jubayr ibn Mut'im (RA) that he heard the Prophet ﷺ recite it in the Maghrib prayer, and that it shook his heart. Ibn Kathir brings the report under this verse. Jubayr was still an idolater then, he says, and had come after Badr over the ransom of the captives; hearing it was among the things that later led him into Islam. The reflection on 52:36 quotes the narration whole. It is not an occasion of revelation, and no commentary read here gives one.",
+            "bn": "এ আয়াতগুলো একজন শ্রোতার উপর কী প্রভাব ফেলেছিল, তার বর্ণনা আছে। বুখারী (৪৮৫৪) জুবাইর ইবন মুতইম (রাঃ) থেকে বর্ণনা করেন, তিনি নবী ﷺ-কে মাগরিবের নামাযে এগুলো পড়তে শুনেছিলেন, আর তাতে তাঁর অন্তর কেঁপে উঠেছিল। ইবন কাসীর এ আয়াতের আলোচনাতেই বর্ণনাটি আনেন। তিনি জানান, জুবাইর তখনো মুশরিক। বদরের পর এসেছিলেন বন্দীদের মুক্তিপণের ব্যাপারে। পরে তাঁর ইসলামে আসার পেছনে যা যা কাজ করেছিল, এই শোনা তার একটি। পুরো হাদীসটি ৫২:৩৬ আয়াতের আলোচনায় আছে। এটি নাযিলের প্রেক্ষাপট নয়, আর এখানে পড়া কোনো তাফসীরে তেমন কিছুর উল্লেখও নেই।"
+          },
+          {
+            "en": "At-Tabari and the Muyassar identify those questioned as the idolaters. The verse describes what it describes: people of that time who rejected the Messenger ﷺ and worshipped others beside Allah. It licenses nothing against any living person or community. Nor is it a stick for use on someone troubled by doubt. A person who wonders where he came from is asking something the Qur'an asks too, and deserves patience and an honest conversation, not a label.",
+            "bn": "প্রশ্নটা কাদের করা হচ্ছে? তাবারী আর মুয়াসসার বলেন, মুশরিকদের। আয়াত যাদের কথা বলছে, তাদের কথাই বলছে: সেই সময়ের কিছু মানুষ, যারা রাসূল ﷺ-কে প্রত্যাখ্যান করেছিল আর আল্লাহর পাশাপাশি অন্যের ইবাদত করত। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুরই অনুমতি দেয় না। সংশয়ে কষ্ট পাচ্ছে এমন কাউকে আঘাত করার লাঠিও এটি নয়। আমি এলাম কোথা থেকে, এ কথা যে ভাবে, সে এমন প্রশ্নই করছে যা কুরআনও করে। তার পাওনা ধৈর্য আর খোলামেলা আলাপ, কোনো তকমা নয়।"
+          },
+          {
+            "en": "For the reader, the questions work best in the first person. Did I come from nothing? Did I make myself? The answers come quickly, and the readings gathered here ask what follows from them. If I was made, as-Sa'di's argument asks whom I worship. If I was not made in vain, Ibn Kaysan's reading asks whether I live as someone under command. If I am not a lifeless thing, at-Tabari's asks whether an admonition still reaches me. Take one of the three today, and answer it with something you do.",
+            "bn": "পাঠকের জন্য প্রশ্নগুলো সবচেয়ে কাজে লাগে যখন তা নিজেকে করা হয়। আমি কি এমনি এমনি এসেছি? আমি কি নিজেকে নিজে বানিয়েছি? উত্তর আসতে দেরি হয় না। এরপর কী, এখানকার ব্যাখ্যাগুলো সেটাই জিজ্ঞেস করে। আমাকে যদি সৃষ্টি করা হয়ে থাকে, তবে আমি কার ইবাদত করি? এ প্রশ্ন সা'দীর যুক্তির। আমি যদি অনর্থক সৃষ্টি না হই, তবে কি আদেশ মেনে চলা মানুষের মতো বাঁচি? এ প্রশ্ন ইবন কায়সানের ব্যাখ্যার। আমি যদি জড়বস্তু না হই, তবে উপদেশ কি এখনো আমার মনে পৌঁছায়? এ প্রশ্ন তাবারীর ব্যাখ্যার। তিনটির যেকোনো একটি আজ বেছে নিন, আর উত্তরটা দিন কোনো কাজ দিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "52:36": {
     "sections": [
       {

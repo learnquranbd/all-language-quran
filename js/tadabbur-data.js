@@ -68923,6 +68923,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A false claim about God finds no witness on the Day it is tested, and no one to help. Check what you say of Him now, and worship Him alone.",
     "lessonBn": "আল্লাহর নামে মিথ্যা দাবি যেদিন যাচাই হবে, সেদিন তার কোনো সাক্ষী থাকবে না, সাহায্যকারীও না। তাঁর সম্পর্কে যা বলেন তা এখনই মিলিয়ে নিন, আর ইবাদত করুন শুধু তাঁরই।"
+  },
+  "52:35": {
+    "reflectionEn": "Put the question to yourself, slowly. Did I come from nothing, with no one behind it? No. Then did I make myself? Before I existed there was no me to do the making. Two answers fall away and one is left: I was made. The verse asked this of people who had turned away from the Messenger ﷺ, yet it needs no special learning to follow. I carry the evidence in my own hands and breath. And being made is not a fact to file away. If I did not make myself, then I am not my own master, and the One who made me may ask things of me. What would today look like if I lived it as someone who was made?",
+    "reflectionBn": "প্রশ্নটা ধীরে ধীরে নিজেকেই করুন। আমি কি এমনি এমনি এসে গেছি, পেছনে কেউ নেই? না। তাহলে কি নিজেকে নিজে বানিয়েছি? আমি যখন ছিলামই না, তখন বানানোর কাজটা করত কে? দুটি উত্তর ঝরে গেল, বাকি রইল একটাই: আমাকে কেউ সৃষ্টি করেছেন। আয়াতটি এ প্রশ্ন রেখেছিল সেই লোকদের সামনে, যারা রাসূল ﷺ থেকে মুখ ফিরিয়ে নিয়েছিল। তবু কথাটা বুঝতে আলাদা কোনো বিদ্যা লাগে না। প্রমাণ তো আমার নিজের হাতে, নিজের নিঃশ্বাসে। আর আমি সৃষ্ট, এ কথা শুধু জেনে তুলে রাখার নয়। নিজেকে যখন নিজে বানাইনি, তখন আমি নিজের মালিকও নই। যিনি বানিয়েছেন, তিনি আমার কাছে কিছু চাইতেই পারেন। এ কথা মনে রেখে চললে আমার আজকের দিনটা কেমন হতো?",
+    "pointsEn": [
+      "Which part of my life do I run as though I had made myself and owed no one an account?",
+      "When did I last think about my own beginning, and what did it stir in me?",
+      "If I was made for a purpose, what in this week's plans shows that I believe it?",
+      "When someone near me asks hard questions about faith, do I answer with patience or with a label?",
+      "Which verse have I heard so often that it no longer reaches me, and how could I hear it afresh?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন অংশটা আমি এমনভাবে চালাই, যেন নিজেকে নিজেই বানিয়েছি আর কারও কাছে জবাব দেওয়ার নেই?",
+      "নিজের শুরুটা নিয়ে শেষ কবে ভেবেছি? ভেবে মনের ভেতর কী নড়ে উঠেছিল?",
+      "আমাকে যদি কোনো উদ্দেশ্যেই সৃষ্টি করা হয়ে থাকে, এ সপ্তাহের পরিকল্পনার কোথায় সেই বিশ্বাসের ছাপ আছে?",
+      "কাছের কেউ ঈমান নিয়ে কঠিন প্রশ্ন করলে আমি কি ধৈর্য ধরে উত্তর দিই, নাকি তার গায়ে একটা তকমা সেঁটে দিই?",
+      "কোন আয়াতটা এতবার শুনেছি যে এখন আর মনে পৌঁছায় না? সেটা আবার নতুন করে শুনব কীভাবে?"
+    ],
+    "lessonEn": "You did not come from nothing and you did not make yourself; let that plain fact carry you past knowing your Maker to worshipping Him alone.",
+    "lessonBn": "আপনি এমনি এমনি আসেননি, নিজেকে নিজে বানানওনি। এই সোজা কথাটা যেন আপনাকে স্রষ্টাকে শুধু জানা থেকে একমাত্র তাঁরই ইবাদত পর্যন্ত নিয়ে যায়।"
   }
 };
 
