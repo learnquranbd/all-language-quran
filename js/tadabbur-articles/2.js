@@ -27815,6 +27815,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:280": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Verse for Empty Hands",
+          "bn": "খালি হাতের মানুষের আয়াত"
+        },
+        "p": [
+          {
+            "en": "Wa-in kana dhu 'usratin fa-naziratun ila maysara, wa-an tasaddaqu khayrun lakum in kuntum ta'lamun: and if someone is in hardship, then a delay until ease, and that you give it as charity is better for you, if you only knew. These fourteen Arabic words follow straight on from the lender's rights. 2:278 told believers to leave the riba still owed to them, and 2:279 left them their capital, no more and no less. This verse asks what happens when whoever owes that capital has nothing to pay it with.",
+            "bn": "ওয়া ইন কানা যূ উসরাতিন ফানাযিরাতুন ইলা মাইসারাহ, ওয়া আন তাসাদ্দাকূ খাইরুল লাকুম ইন কুনতুম তা'লামূন: আর কেউ যদি অভাবে থাকে, তবে সচ্ছলতা পর্যন্ত অবকাশ। আর সদকা করে দেওয়া তোমাদের জন্য আরও ভালো, যদি তোমরা জানতে। আরবি চৌদ্দটি শব্দ, এসেছে পাওনাদারের হকের কথার ঠিক পরেই। ২:২৭৮ মুমিনদের বলেছিল বাকি সুদ ছেড়ে দিতে। ২:২৭৯ তাদের হাতে রেখেছিল মূলধনটুকু, বেশিও না, কমও না। এবার প্রশ্ন হলো, মূলধনটা যার কাছে পাওনা, তার হাতে যদি দেওয়ার মতো কিছুই না থাকে?"
+          },
+          {
+            "en": "Al-Qurtubi reads the order the same way: once the lenders were granted their capital from those who have the means, Allah ruled that the person in hardship be given time until his ease. He links the verse to Banu al-Mughirah, who told Thaqif that they had nothing and asked to wait until their fruit came in. That story is told with 2:278 and 2:279. It reaches us here as a commentator's report, without a grading, and the verse itself gives no names.",
+            "bn": "কুরতুবীও ধারাবাহিকতাটা এভাবেই পড়েন। যাদের সামর্থ্য আছে, তাদের কাছ থেকে পাওনাদার মূলধন পাবে, এ ফয়সালা হয়ে গেল। তারপর আল্লাহ অভাবী মানুষটির জন্য ফয়সালা দিলেন: সচ্ছলতা পর্যন্ত তাকে সময় দেওয়া হবে। আয়াতটিকে তিনি যুক্ত করেন বনু মুগীরার সঙ্গে। তারা সাকীফকে বলেছিল, আমাদের হাতে কিছু নেই, ফল ওঠা পর্যন্ত সময় দাও। সে কাহিনি আছে ২:২৭৮ ও ২:২৭৯-এর আলোচনায়। এখানে তা এসেছে তাফসীরকারের বর্ণনা হিসেবে, কোনো মান উল্লেখ ছাড়া। আয়াত নিজে কারও নাম নেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Commentators Call Hardship",
+          "bn": "অভাব বলতে তাঁরা যা বোঝান"
+        },
+        "p": [
+          {
+            "en": "What counts as hardship? The commentaries answer in close words. For at-Tabari it is being in difficulty over the very capital that is owed. Al-Qurtubi defines al-'usra as tightness of circumstances through lack of wealth. Ibn Kathir and as-Sa'di describe a person who finds nothing to repay with, the Muyassar somebody who is not able to pay, and Ma'arif al-Qur'an a genuinely poor borrower. As they read it, the word is about means: a person who cannot pay, not a person who would rather not.",
+            "bn": "অভাব বলতে ঠিক কী বোঝায়? তাফসীরগুলোর উত্তর কাছাকাছি। তাবারীর কাছে এর মানে, যে মূলধন দেনা, সেটুকু দিতেই অপারগ হওয়া। কুরতুবীর সংজ্ঞায় উসরাহ হলো সম্পদ না থাকার কারণে অবস্থার টানাটানি। ইবন কাসীর ও সা'দী বলেন এমন মানুষের কথা, যে শোধ করার মতো কিছু খুঁজে পায় না। মুয়াসসার বলে, যে পরিশোধে সক্ষম নয়। মাআরিফুল কুরআন বলে, সত্যিকারের গরিব ঋণগ্রহীতা। তাঁদের পাঠে কথাটা সাধ্য নিয়ে: যে পারে না সে, যার দিতে ইচ্ছা করে না সে নয়।"
+          },
+          {
+            "en": "Nazira is delay, al-Qurtubi says, and maysara is ease. How far does the delay run? At-Tabari: until the person has the means to pay the debt. The Muyassar: until Allah makes provision easy for him and he pays you. The verse itself fixes no date. Hardship and ease meet again in 94:5 and 94:6, where Allah promises the one with the other. Here a lender is asked to wait for that ease in someone else's life.",
+            "bn": "কুরতুবী বলেন, নাযিরাহ মানে সময় দেওয়া, আর মাইসারাহ মানে সচ্ছলতা। সেই সময় কত দূর পর্যন্ত? তাবারী বলেন, যতক্ষণ না দেনা শোধের সামর্থ্য তার হয়। মুয়াসসার বলে, যতক্ষণ না আল্লাহ তার রিযিক সহজ করে দেন আর সে তোমাদের পাওনা দেয়। আয়াত নিজে কোনো তারিখ বেঁধে দেয়নি। কষ্ট আর স্বস্তি আবার পাশাপাশি এসেছে ৯৪:৫ ও ৯৪:৬ আয়াতে, সেখানে একটির সঙ্গে অন্যটির ওয়াদা দিয়েছেন আল্লাহ। এখানে পাওনাদারকে বলা হচ্ছে, অন্যের জীবনে সেই স্বস্তি আসার অপেক্ষা করো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Riba Debts, or Every Debt?",
+          "bn": "সুদের দেনা, নাকি সব দেনা?"
+        },
+        "p": [
+          {
+            "en": "Here the early authorities divide. One side reads the verse as speaking of riba debts alone. At-Tabari and al-Qurtubi both report this from Ibn Abbas (RA), from the judge Shurayh and from Ibrahim, and at-Tabari has one report of it from ad-Dahhak. The proof al-Qurtubi gives for the first three is 4:58, which commands that trusts be handed back to their owners. When someone pleaded this verse for a debtor Shurayh had ordered to be held, Shurayh answered that it was only about riba, and recited 4:58.",
+            "bn": "এখানে প্রথম যুগের আলেমরা দুই ভাগ হয়ে যান। এক পক্ষের মতে আয়াতটি শুধু সুদের দেনা নিয়ে। তাবারী ও কুরতুবী দুজনেই এ মত আনেন ইবন আব্বাস (রাঃ), বিচারক শুরাইহ ও ইবরাহীম থেকে। তাবারীর একটি বর্ণনায় দাহহাকের নামও আছে। প্রথম তিনজনের দলিল হিসেবে কুরতুবী জানান ৪:৫৮, যেখানে আমানত তার মালিকের কাছে ফিরিয়ে দেওয়ার হুকুম আছে। শুরাইহ এক ঋণীকে আটক রাখার আদেশ দিয়েছিলেন। একজন তার পক্ষে এই আয়াত তুলে ধরলে শুরাইহ জবাব দেন, এ তো শুধু সুদের বেলায়। তারপর ৪:৫৮ পড়ে শোনান।"
+          },
+          {
+            "en": "The other side reads it as covering anyone in hardship, whatever the debt. Al-Qurtubi names Abu Hurayra (RA), al-Hasan and the general body of jurists, and from an-Nahhas he adds 'Ata and ar-Rabi' ibn Khuthaym. At-Tabari gives it from ad-Dahhak, who says every debt owed by a Muslim is the same, and from Ibn Abbas, in a report that the verse came down about debt. So these last two names stand on both sides, through different reports.",
+            "bn": "অন্য পক্ষের মতে দেনা যেমনই হোক, অভাবে পড়া সবাই এর ভেতরে। কুরতুবী নাম নেন আবু হুরাইরা (রাঃ), হাসান ও সাধারণভাবে ফকীহদের, আর নাহহাসের সূত্রে যোগ করেন আতা ও রাবী ইবন খুসাইমকে। তাবারী এ মত আনেন দাহহাক থেকে, যিনি বলেন, মুসলিমের উপর থাকা প্রতিটি ঋণই এমন। আনেন ইবন আব্বাস থেকেও, এক বর্ণনায়, যেখানে আয়াতটি নাযিল হয়েছে ঋণ নিয়ে। তাই শেষের এই দুই নাম আলাদা আলাদা বর্ণনায় দুই পক্ষেই আছে।"
+          },
+          {
+            "en": "Al-Qurtubi passes on two attempts to bring the sides together. An-Nahhas calls the wider view the best thing said about this verse, and finds room in it for the other: the verse may have come down about riba, and the ruling for other debts then became like it. Ibn 'Atiyya holds that the narrower view applies where there is no crushing poverty; where a person plainly has nothing, the ruling is delay, of necessity.",
+            "bn": "দুই পক্ষকে কাছে আনার দুটি চেষ্টার কথা জানান কুরতুবী। নাহহাসের কাছে এ আয়াত নিয়ে সবচেয়ে ভালো কথা হলো ব্যাপক মতটি, আর অন্য মতটির জায়গাও তিনি এর ভেতরে পান: আয়াতটি সুদ নিয়ে নাযিল হয়ে থাকতে পারে, পরে অন্য দেনার হুকুমও তার মতো হয়ে গেছে। ইবন আতিয়্যার মতে, সংকীর্ণ মতটি খাটে যেখানে চরম দারিদ্র্য নেই। আর যেখানে মানুষটি স্পষ্টতই নিঃস্ব, সেখানে সময় দেওয়াই হুকুম, না দিয়ে উপায় নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari's Two Steps",
+          "bn": "তাবারীর দুই ধাপ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own preference is this: the verse came down about the debtors of lenders who entered Islam in the time of the Messenger of Allah ﷺ with riba still owed to them, yet the delay it orders is a binding ruling for everyone who owes a debt that has fallen due and is in hardship over paying it. He reasons that a debt rests on the debtor's liability, to be paid out of his wealth, and not on his person. So when the wealth is gone, he says, the creditor has no way to the person himself, by prison or by sale.",
+            "bn": "তাবারীর নিজের পছন্দের মতটি এই: আয়াতটি নাযিল হয়েছে সেই পাওনাদারদের ঋণীদের নিয়ে, যারা আল্লাহর রাসূল ﷺ-এর যুগে ইসলাম গ্রহণ করে অথচ তখনও মানুষের কাছে তাদের সুদ পাওনা ছিল, তবে সময় দেওয়ার এই হুকুম ওয়াজিব এমন প্রত্যেকের বেলায়, যার ঋণের মেয়াদ পূর্ণ হয়েছে কিন্তু শোধ করতে সে অপারগ। তাঁর যুক্তি হলো, ঋণ থাকে ঋণীর দায়িত্বে, শোধ হবে তার সম্পদ থেকে, তার শরীরের উপর ঋণ থাকে না। তাই তিনি বলেন, সম্পদ না থাকলে মানুষটির উপর পাওনাদারের আর কোনো পথ নেই, না জেলে দেওয়ার, না বিক্রি করার।"
+          },
+          {
+            "en": "This article takes no position between these views and gives no ruling. Jurists went on to discuss how hardship is established, whether a debtor may be held while it is looked into, and what he may keep, and they did not all agree. Whether a particular debt must be deferred, and what a particular person owes today, are questions for a qualified scholar who can hear the whole case. So are questions about any contract, loan or institution of our own time.",
+            "bn": "এ লেখা এসব মতের কোনোটির পক্ষ নিচ্ছে না, কোনো ফতোয়াও দিচ্ছে না। অভাব প্রমাণ হবে কীভাবে, যাচাইয়ের সময় ঋণীকে আটকে রাখা যাবে কি না, তার কাছে কী কী রেখে দেওয়া হবে, এসব নিয়ে ফকীহরা পরে আলোচনা করেছেন, আর সবাই একমত হননি। কোনো নির্দিষ্ট ঋণে সময় দেওয়া জরুরি কি না, কোনো নির্দিষ্ট মানুষের আজকের দায় কতটুকু, এ প্রশ্ন নিয়ে যেতে হবে যোগ্য আলেমের কাছে, যিনি পুরো ঘটনা শুনবেন। আমাদের যুগের যেকোনো চুক্তি, ঋণ বা প্রতিষ্ঠানের প্রশ্নও তেমনই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Riba for the Wait",
+          "bn": "অপেক্ষার বদলে সুদ নয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets the verse against the speech it replaced. In the Jahiliyya, when a debt fell due, a creditor would say to his debtor: either you pay, or you add riba (more on this with 2:275). Mujahid, in at-Tabari, says the lender now defers it and adds nothing, whereas before, when a debtor had nothing to give, the sum was raised and the date moved. This describes an old practice and licenses nothing against any people living today.",
+            "bn": "আয়াতটি কোন কথার জায়গা নিয়েছে, ইবন কাসীর তা পাশে রেখে দেখান। জাহিলিয়া যুগে ঋণের মেয়াদ ফুরালে পাওনাদার বলত: হয় শোধ করো, নয় সুদ বাড়াও (এ নিয়ে আরও আছে ২:২৭৫-এর আলোচনায়)। তাবারীতে মুজাহিদ বলেন, এখন পাওনাদার সময় পিছিয়ে দেবে, কিন্তু অঙ্ক বাড়াবে না। আগে ঋণীর হাতে দেওয়ার কিছু না থাকলে অঙ্ক বাড়ত, তারপর তারিখ পেছাত। এ বর্ণনা পুরনো এক রীতির, আজকের কোনো মানুষের বিরুদ্ধে কিছু করার অনুমতি এতে নেই।"
+          },
+          {
+            "en": "How strong is the order to wait? Al-Baghawi calls fa-naziratun a command in the form of a statement: upon him is a delay. At-Tabari reads it as, then you must give him time. Ad-Dahhak, in at-Tabari, calls the delay obligatory, and so does as-Sa'di. Ibn Kathir says Allah commands patience with the one who cannot pay, and then encourages releasing him from the debt. On his reading one verse holds two levels: a command to wait, and above it an invitation.",
+            "bn": "অপেক্ষার এই কথা কত জোরালো? বাগাভী বলেন, ফানাযিরাতুন শব্দটা বিবৃতির চেহারায় একটা হুকুম: তার উপর সময় দেওয়ার দায়িত্ব। তাবারী পড়েন, তোমাদের কর্তব্য তাকে সময় দেওয়া। তাবারীতে দাহহাক সময় দেওয়াকে ওয়াজিব বলেন, সা'দীও তা-ই বলেন। ইবন কাসীর বলেন, যে শোধ করতে পারছে না তার ব্যাপারে আল্লাহ ধৈর্যের হুকুম দেন, তারপর উৎসাহ দেন ঋণটা ছেড়ে দিতে। তাঁর পাঠে একই আয়াতে দুটি ধাপ: অপেক্ষা করার হুকুম, আর তার উপরে একটা আহ্বান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better Than Waiting",
+          "bn": "অপেক্ষার চেয়েও ভালো"
+        },
+        "p": [
+          {
+            "en": "Wa-an tasaddaqu khayrun lakum. Ma'arif al-Qur'an notices the word: letting a loan go is called sadaqa, an act of charity. Better than what? Ibn Zayd and ad-Dahhak, in at-Tabari, answer: better than the delay. How much? Ibn Kathir speaks of leaving the capital altogether, while as-Sa'di and the Muyassar allow for all of it or a part.",
+            "bn": "ওয়া আন তাসাদ্দাকূ খাইরুল লাকুম। মাআরিফুল কুরআন শব্দটা লক্ষ করায়: ঋণ ছেড়ে দেওয়াকে বলা হচ্ছে সদকা। কিসের চেয়ে ভালো? তাবারীতে ইবন যায়দ ও দাহহাকের উত্তর: সময় দেওয়ার চেয়ে ভালো। কতটুকু ছাড়বে? ইবন কাসীর বলেন মূলধন পুরোটাই ছেড়ে দেওয়ার কথা। সা'দী ও মুয়াসসারের কথায় পুরোটাও হতে পারে, কিছুটাও হতে পারে।"
+          },
+          {
+            "en": "Charity to whom? At-Tabari reports two answers. Under the first, that they give their capital up to rich and poor alike, he lists Qatada and Ibrahim. Under the second, that they give it up to the person in hardship, he lists as-Suddi, ad-Dahhak and Ibn Zayd among others. He prefers the second, because the clause comes right after the person in hardship, and he would rather join it to what is near than to what is far. Al-Qurtubi calls this the sound view and says the rich have no place in the verse.",
+            "bn": "সদকাটা কাকে? তাবারী দুটি উত্তর আনেন। প্রথমটি হলো, ধনী-গরিব সবার জন্যই মূলধন ছেড়ে দেওয়া। এর নিচে তিনি রাখেন কাতাদা ও ইবরাহীমকে। দ্বিতীয়টি হলো, ছেড়ে দেওয়া হবে অভাবী মানুষটির জন্য। এর নিচে আছেন সুদ্দী, দাহহাক, ইবন যায়দ ও আরও কেউ কেউ। তাবারীর পছন্দ দ্বিতীয়টি, কারণ কথাটা এসেছে অভাবী মানুষের কথার ঠিক পরেই। দূরের কথার সঙ্গে না জুড়ে কাছের কথার সঙ্গে জোড়াই তাঁর বেশি পছন্দ। কুরতুবীও একেই সঠিক বলেন, আর বলেন, এ আয়াতে ধনীর কোনো জায়গা নেই।"
+          },
+          {
+            "en": "In kuntum ta'lamun: if you only knew. At-Tabari supplies what is to be known: the merit in this charity, and the reward Allah has set for whoever lifts a debt from someone in hardship. The Muyassar adds that it is better in this world and the next. Ma'arif al-Qur'an admits that it looks like total loss, first the riba and then the capital. It answers with the lasting blessings of Paradise, and with a blessing that may enter what the giver keeps; 2:276 says Allah makes charities grow. That is a hope to hold, not a return to calculate.",
+            "bn": "ইন কুনতুম তা'লামূন: যদি তোমরা জানতে। কী জানার কথা, তাবারী তা বলে দেন: এ সদকার ফযীলত, আর অভাবী ঋণীর বোঝা যে নামিয়ে দেয়, আল্লাহ তার জন্য যে সওয়াব রেখেছেন। মুয়াসসার যোগ করে, এটা দুনিয়াতেও ভালো, আখিরাতেও ভালো। মাআরিফুল কুরআন মেনে নেয়, দেখতে এটা পুরোটাই লোকসান, আগে সুদ গেল, এবার মূলধনও। জবাবে সে বলে জান্নাতের স্থায়ী নেয়ামতের কথা। আরও বলে, যা হাতে থেকে যায় তাতেও বরকত আসতে পারে। ২:২৭৬ বলে, আল্লাহ সদকাকে বাড়িয়ে দেন। এ হলো মনে রাখার মতো আশা, লাভের হিসাব কষার জিনিস নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Debtor Who Hid",
+          "bn": "যে ঋণী লুকিয়ে ছিল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi brings Abu Qatada's (RA) narration here; al-Baghawi and Ibn Kathir have other wordings. Muslim records it (1563): \"Abdullah b. Abu Qatada reported that Abu Qatada (Allah be pleased with him) demanded (the payment of his debt) from his debtor but he disappeared; later on he found him and he said: I am hard up financially, whereupon he said: (Do you state it) by God? He said: By God. Upon this he (Qatada) said: I heard Allah's Messenger (ﷺ) as saying: He who loves that Allah saves him from the torments of the Day of Resurrection should give respite to the insolvent or remit (his debt).\"",
+            "bn": "এ আয়াতের নিচে কুরতুবী আনেন আবু কাতাদা (রাঃ)-এর বর্ণনা। বাগাভী ও ইবন কাসীর আনেন তার অন্য ভাষ্য। মুসলিম তাঁর সহীহ গ্রন্থে (১৫৬৩) বর্ণনা করেন: \"আবদুল্লাহ ইবন আবু কাতাদা জানান, আবু কাতাদা (রাঃ) তাঁর এক ঋণীর কাছে পাওনা চাইলেন, কিন্তু সে গা ঢাকা দিল। পরে তিনি তাকে পেলেন। সে বলল, আমি অভাবে আছি। তিনি বললেন, আল্লাহর কসম? সে বলল, আল্লাহর কসম। তখন তিনি বললেন, আমি আল্লাহর রাসূল ﷺ-কে বলতে শুনেছি: যে চায় আল্লাহ তাকে কিয়ামতের দিনের কষ্ট থেকে বাঁচান, সে যেন অভাবীকে সময় দেয় অথবা তার ঋণ ছেড়ে দেয়।\""
+          },
+          {
+            "en": "In al-Qurtubi's view, Abu Qatada's narration shows that once a creditor knows, or thinks, that his debtor is in hardship, demanding the money is forbidden to him, even if no judge has established it. Sahih Muslim (3006) has a similar story of Abu al-Yasar (RA), who erased the record of a debt with his own hand and told the man to pay if he found the means, and otherwise he was free. Al-Qurtubi notes that he joined delay and release together for his debtor.",
+            "bn": "কুরতুবীর মতে আবু কাতাদার বর্ণনা থেকে বোঝা যায়, ঋণী অভাবে আছে, এটা জানলে বা ধারণা হলেই পাওনাদারের জন্য তাগাদা দেওয়া হারাম, কোনো বিচারকের কাছে তা প্রমাণ না হলেও। সহীহ মুসলিমে (৩০০৬) আবুল ইয়াসার (রাঃ)-এর কাছাকাছি একটি ঘটনা আছে। তিনি নিজের হাতে ঋণের লেখাটা মুছে দিয়ে লোকটিকে বললেন, সামর্থ্য হলে দিয়ো, না হলে তুমি মুক্ত। কুরতুবী বলেন, নিজের ঋণীর জন্য তিনি দুটোই একসঙ্গে করলেন, সময় দেওয়া আর ছেড়ে দেওয়া।"
+          },
+          {
+            "en": "Al-Bukhari (2078) has the merchant who told his men to overlook debtors in difficulty, hoping Allah would overlook his own faults; the wording is given with 46:16. The commentaries carry more on this theme from Ahmad, at-Tabarani and others, and at-Tirmidhi (1306) has a narration on it that he grades hasan sahih gharib. These are mentioned here, not quoted. Muslim's text does not name this verse; the commentators make the link.",
+            "bn": "বুখারীতে (২০৭৮) আছে সেই ব্যবসায়ীর কথা, যিনি কর্মচারীদের বলতেন অভাবী ঋণীদের ছাড় দিতে, এই আশায় যে আল্লাহ তাঁকেও ছাড় দেবেন। তার ভাষ্য আছে ৪৬:১৬-এর আলোচনায়। এ বিষয়ে তাফসীরগুলোতে আহমাদ, তাবারানী ও অন্যদের আরও বর্ণনা আছে। তিরমিযীতেও (১৩০৬) একটি আছে, যাকে তিনি বলেছেন হাসান সহীহ গারীব। এগুলোর শুধু উল্লেখ করা হলো, উদ্ধৃত করা হলো না। মুসলিমের বর্ণনায় এ আয়াতের নাম নেই, যোগসূত্রটা টেনেছেন তাফসীরকারেরা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "On Either Side of the Door",
+          "bn": "দরজার দুই পাশে দুজন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari preserves, through ash-Sha'bi, how ar-Rabi' ibn Khuthaym collected a debt. He would come, stand at the man's door and say: so-and-so, if you have the means, then pay; and if you are in hardship, then until ease (our translation). If you are the creditor, stand there with him. Your capital is yours, and the verse does not deny it. But ask how the person is before you press. If they truly cannot pay, wait, add nothing, and do not treat empty hands as defiance.",
+            "bn": "রাবী ইবন খুসাইম কীভাবে পাওনা চাইতেন, শা'বীর সূত্রে তাবারী তা জানান। তিনি লোকটির দরজায় এসে দাঁড়িয়ে বলতেন: ওহে অমুক, সামর্থ্য থাকলে দিয়ে দাও, আর অভাবে থাকলে সচ্ছলতা পর্যন্ত (আমাদের অনুবাদ)। আপনি পাওনাদার হলে তাঁর পাশে গিয়ে দাঁড়ান। মূলধন আপনারই, আয়াত তা অস্বীকার করেনি। তবে তাগাদা দেওয়ার আগে জিজ্ঞেস করুন মানুষটা কেমন আছে। সে সত্যিই না পারলে অপেক্ষা করুন, অঙ্ক বাড়াবেন না, আর খালি হাতকে অবাধ্যতা ভাববেন না।"
+          },
+          {
+            "en": "If you are the one behind the door, this verse has you in it. Allah names your state without a word of blame and tells the other side to wait. When a man's fruit failed and his debts mounted, the Prophet ﷺ asked people to give to him; Muslim records it (1556), and it is told with 56:67. So being short of money is no disgrace, and you need not carry it alone. Say honestly where you stand, and keep your intention to repay. When ease comes, pay: al-Qurtubi says whoever withholds a debt while able to settle it does wrong.",
+            "bn": "আর আপনি যদি দরজার ওপাশের মানুষটি হন, তবে এ আয়াতে আপনিও আছেন। আল্লাহ আপনার অবস্থার নাম নিয়েছেন, দোষ দেওয়ার একটা শব্দও বলেননি, অপেক্ষা করতে বলেছেন অন্য পক্ষকে। এক লোকের ফল নষ্ট হয়ে ঋণ বেড়ে গিয়েছিল, নবী ﷺ মানুষকে বললেন তাকে দান করতে। মুসলিম তা বর্ণনা করেছেন (১৫৫৬), ঘটনাটি আছে ৫৬:৬৭-এর আলোচনায়। তাই হাতে টাকা না থাকা লজ্জার কিছু নয়, আর এ বোঝা একা বইতে হবে এমনও নয়। নিজের অবস্থা সত্যি করে বলুন, শোধ করার নিয়ত ধরে রাখুন। সচ্ছলতা এলে দিয়ে দিন। কুরতুবী বলেন, সামর্থ্য থাকতে যে দেনা আটকে রাখে, সে অন্যায় করে।"
+          },
+          {
+            "en": "The next verse, 2:281, turns to the Day when every soul is paid in full, and 2:282 to writing debts down fairly. Between them a few questions remain. Whose hardship do I know only as a late payment? Is there a debt, whole or in part, that I could turn into charity? And when I stand before Allah with my own account, how much time and how much release will I be hoping for?",
+            "bn": "পরের আয়াত ২:২৮১ নিয়ে যায় সেই দিনের কথায়, যেদিন প্রত্যেকে পুরো পাওনা বুঝে পাবে। আর ২:২৮২ বলে ঋণ ন্যায্যভাবে লিখে রাখতে। এর মাঝে কয়েকটি প্রশ্ন থেকে যায়। কার অভাবকে আমি শুধু 'দেরিতে টাকা দেওয়া' বলে চিনি? কোনো পাওনা, বা তার একটু অংশ, কি সদকায় বদলে দিতে পারি? আর যেদিন নিজের হিসাব নিয়ে আল্লাহর সামনে দাঁড়াব, সেদিন আমি কতটা সময় আর কতটা ছাড়ের আশা করব?"
+          }
+        ]
+      }
+    ]
+  },
   "2:281": {
     "sections": [
       {

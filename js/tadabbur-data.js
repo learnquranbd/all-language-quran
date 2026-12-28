@@ -71023,6 +71023,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Everything belongs to Allah and He is Witness to all of it: take comfort when no one saw your hurt, and take care when no one sees what you do.",
     "lessonBn": "সব কিছু আল্লাহর, আর সব কিছুর সাক্ষী তিনি। আপনার কষ্ট কেউ না দেখলে এতে সান্ত্বনা নিন, আর আপনার কাজ কেউ না দেখলে সাবধান হোন।"
+  },
+  "2:280": {
+    "reflectionEn": "Someone owes you money and cannot pay. The sum is rightly yours, and the verse just before this one says so. Then this verse asks you to look at the person as well as the sum. If they are in hardship, wait until things ease for them. And if you let the debt go as charity, that is better for you, if you only knew. The debt is not brushed aside: whoever is able to pay should pay. But empty hands are not a crime, and a person is worth more than a balance. If you are the one who owes, read it again slowly. Your Lord spoke of your hardship without a word of blame, and He told the other side to wait.",
+    "reflectionBn": "কারও কাছে আপনার টাকা পাওনা, কিন্তু তার শোধ করার সাধ্য নেই। টাকাটা আপনারই হক, ঠিক আগের আয়াতই তা বলে দিয়েছে। এবার এই আয়াত বলছে, অঙ্কটার সঙ্গে মানুষটার দিকেও তাকান। সে যদি অভাবে থাকে, তবে তার সচ্ছলতা আসা পর্যন্ত অপেক্ষা করুন। আর যদি পাওনাটা সদকা করে ছেড়ে দেন, তা আপনার জন্যই ভালো, যদি জানতেন! ঋণকে এখানে হালকা করে দেখা হয়নি, যার সাধ্য আছে সে শোধ করবেই। তবে হাত খালি থাকা কোনো অপরাধ নয়, আর হিসাবের অঙ্কের চেয়ে মানুষের দাম বেশি। ঋণটা যদি আপনার কাঁধেই থাকে, আয়াতটা আরেকবার ধীরে ধীরে পড়ুন। আপনার রব আপনার অভাবের কথা বলেছেন, একটাও দোষারোপের শব্দ ছাড়া। আর অপেক্ষা করতে বলেছেন অন্য পক্ষকে।",
+    "pointsEn": [
+      "Who owes me something right now, and do I actually know how they are living?",
+      "Have I ever treated someone who could not pay as if they simply would not?",
+      "If I cannot let a whole debt go, is there a part of it I could release for Allah's sake?",
+      "Is there anything I owe and could pay today, but keep putting off?",
+      "When money is short for me, do I hide from people, or tell them honestly where I stand?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে কার কাছে আমার পাওনা আছে? তার দিন কীভাবে কাটছে, তা কি আমি আসলেই জানি?",
+      "যে দিতে পারছে না, তার সঙ্গে কি কখনো এমন আচরণ করেছি, যেন সে ইচ্ছা করেই দিচ্ছে না?",
+      "পুরো পাওনা ছাড়তে না পারলে, আল্লাহর জন্য তার কিছুটা কি ছেড়ে দিতে পারি?",
+      "এমন কোনো দেনা কি আছে, যা আজই শোধ করতে পারি, অথচ বারবার পিছিয়ে দিচ্ছি?",
+      "হাতে টাকা না থাকলে আমি কি মানুষের কাছ থেকে লুকাই, নাকি নিজের অবস্থাটা খোলাখুলি বলি?"
+    ],
+    "lessonEn": "Give time to the one who cannot pay, and let go of what you can as charity; and if you are able to pay what you owe, do not make anyone wait for it.",
+    "lessonBn": "যার শোধ করার সাধ্য নেই, তাকে সময় দিন, আর যতটুকু পারেন সদকা হিসেবে ছেড়ে দিন। আর নিজের দেনা শোধ করার সাধ্য থাকলে কাউকে অপেক্ষায় রাখবেন না।"
   }
 };
 
