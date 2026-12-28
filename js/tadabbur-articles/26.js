@@ -4919,6 +4919,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:67": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Water, a Sentence",
+          "bn": "পানি মিলে যাওয়ার পর একটি বাক্য"
+        },
+        "p": [
+          {
+            "en": "Inna fi dhalika la-ayah, wa-ma kana aktharuhum mu'minin: indeed in that is a sign, but most of them were not believers. The verse before has just drowned the others. Now the telling leaves the shore. It describes nothing more of the sea, the staff or the army. It turns round and tells the listener what the whole account was: a sign. Then it adds a sober count of how such a sign was received.",
+            "bn": "ইন্না ফী যালিকা লাআয়াহ, ওয়া মা কানা আকসারুহুম মু'মিনীন: এতে অবশ্যই নিদর্শন আছে, কিন্তু তাদের অধিকাংশই মুমিন ছিল না। আগের আয়াতে অপর দলটি সবে ডুবেছে। এ আয়াত আর তীরে দাঁড়িয়ে থাকে না। সমুদ্র, লাঠি বা বাহিনীর নতুন কোনো বর্ণনা দেয় না। শ্রোতার দিকে ফিরে জানিয়ে দেয় পুরো ঘটনাটা আসলে কী ছিল: নিদর্শন। তারপর সংযত ভাষায় বলে, এমন নিদর্শন মানুষ কীভাবে নিয়েছিল।"
+          },
+          {
+            "en": "These eight words have been heard once already, at 26:8, where they followed the earth and all that grows from it. Here, for the first time in the surah, they follow a story. The account of Musa (AS) that began at 26:10 has run for fifty-seven verses, the longest telling in ash-Shu'ara'. All of it now stands behind one small word, dhalika, that. The reflections on 26:174 and 26:139 follow the same sentence over Lut's people and over 'Ad.",
+            "bn": "এই আটটি শব্দ আগে একবার শোনা গেছে, ২৬:৮ আয়াতে। সেখানে কথাটা এসেছিল জমিন আর তা থেকে যা জন্মায় তার পরে। কাহিনির শেষে কথাটা এ সূরায় এই প্রথম এল। ২৬:১০ আয়াতে শুরু হওয়া মূসা (আঃ)-এর বর্ণনা চলেছে সাতান্ন আয়াত ধরে, সূরা শুআরার সবচেয়ে লম্বা কাহিনি। তার সবটুকু এখন ছোট্ট একটা শব্দের পেছনে দাঁড়িয়ে: যালিকা, ওটা। লূত (আঃ)-এর কওম আর আদ জাতির বেলায় এই একই বাক্যের কথা আছে ২৬:১৭৪ ও ২৬:১৩৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sign of What, Exactly",
+          "bn": "ঠিক কীসের নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "A sign points at something, and the verse does not say at what. The commentators answer, and they do not all point the same way. Al-Qurtubi's answer is the shortest: a sign of the power of Allah Most High. Al-Muyassar agrees and lets some wonder into the line. In what happened, it says, there is a wondrous lesson that points to Allah's power. Both look at the event from above.",
+            "bn": "নিদর্শন কোনো কিছুর দিকে ইশারা করে। কীসের দিকে, আয়াত তা বলেনি। তাফসীরকারেরা জবাব দেন, তবে সবার আঙুল এক দিকে নয়। কুরতুবীর জবাব সবচেয়ে ছোট: আল্লাহ তাআলার কুদরতের নিদর্শন। মুয়াসসারও একই কথা বলে, সঙ্গে একটু বিস্ময় মিশিয়ে: যা ঘটেছে তাতে আছে এক আশ্চর্য শিক্ষা, যা আল্লাহর কুদরতের প্রমাণ দেয়। দুজনেই ঘটনাটা দেখেন উপর থেকে।"
+          },
+          {
+            "en": "As-Sa'di looks at the dispute that the sea settled. It is a great sign, he writes, of the truth of what Musa (AS) brought, and of the falsehood of what Pharaoh and his people were upon. The story had opened with an argument over who is Lord. Pharaoh had asked what the Lord of the worlds was (26:23) and had threatened prison for anyone who took a god other than him (26:29). On as-Sa'di's reading, the ending is the answer to that argument.",
+            "bn": "সা'দীর চোখ সেই বিতর্কের দিকে, সমুদ্র যার মীমাংসা করে দিয়েছে। তিনি লেখেন, এ এক বিরাট নিদর্শন: মূসা (আঃ) যা এনেছিলেন তা সত্য, আর ফেরাউন ও তার কওম যার উপর ছিল তা বাতিল। কাহিনির শুরুতেই তো তর্ক ছিল, রব কে। ফেরাউন জিজ্ঞেস করেছিল, রাব্বুল আলামীন আবার কী (২৬:২৩)। তাকে ছাড়া অন্য কাউকে ইলাহ মানলে জেলে পোরার হুমকিও দিয়েছিল (২৬:২৯)। সা'দীর ব্যাখ্যায় কাহিনির শেষটাই সেই তর্কের জবাব।"
+          },
+          {
+            "en": "Ibn Kathir looks at the people on the far shore. In this story, he says, with its wonders and with the victory and support given to Allah's believing servants, there is an indication, a decisive proof and a far-reaching wisdom. For him the sign is not only that the powerful fell. It is that the believers were helped. Al-Baghawi, for his part, says nothing about what the sign is and goes straight to the second half of the verse.",
+            "bn": "ইবন কাসীরের চোখ ওপারে পৌঁছে যাওয়া মানুষগুলোর দিকে। তিনি বলেন, এ কাহিনিতে, এর বিস্ময়কর ঘটনাগুলোতে আর আল্লাহর মুমিন বান্দাদের দেওয়া সাহায্য ও সমর্থনে আছে দলীল, অকাট্য প্রমাণ আর গভীর হিকমত। তাঁর কাছে নিদর্শন শুধু এটুকু নয় যে শক্তিমানেরা পড়ে গেছে। মুমিনেরা সাহায্য পেয়েছে, নিদর্শন সেটাও। বাগাভী নিদর্শনটা কী তা নিয়ে কিছু বলেন না, সোজা চলে যান আয়াতের দ্বিতীয় অংশে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Warning for Quraysh",
+          "bn": "কুরাইশের জন্য সতর্কবাণী"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's comment is the longest, and he hears the sign spoken to two listeners. The first is Quraysh. In what I did to Pharaoh and those with him, he paraphrases, drowning them in the sea when they denied My messenger Musa and went against My command, there is a clear indication for your people, O Muhammad, that this is My way with those who walk their path in denying My messengers. He adds when it came: after they had been left no excuse and had been warned.",
+            "bn": "তাবারীর ব্যাখ্যা সবচেয়ে লম্বা। তাঁর কানে এ নিদর্শনের শ্রোতা দুজন। প্রথম শ্রোতা কুরাইশ। আল্লাহর কথাটা তিনি নিজের ভাষায় খুলে বলেন: ফেরাউন ও তার সঙ্গীরা আমার রসূল মূসাকে মিথ্যাবাদী বলেছিল, আমার হুকুম অমান্য করেছিল, তাই আমি তাদের সমুদ্রে ডুবিয়েছি। হে মুহাম্মাদ, এতে তোমার কওমের জন্য পরিষ্কার প্রমাণ আছে, আমার রসূলদের অস্বীকার করার পথে যারা তাদের মতো চলে, তাদের বেলায় এটাই আমার নিয়ম। কখন তা ঘটেছিল, সেটাও তিনি বলে দেন: তাদের ওজরের সুযোগ শেষ করে দেওয়ার পর, সতর্ক করার পর।"
+          },
+          {
+            "en": "It is also, he says, an admonition and a lesson, so that they remember and take heed not to do as those people did, denying you in spite of the proof and the signs you have brought them, lest a punishment like theirs come down on them. The point of telling it is that it should not have to happen again. Another surah closes the same drowning with the same aim. It calls Pharaoh's people a precedent and an example for those who come later (43:56). That pairing is made here, not by the commentaries.",
+            "bn": "তিনি বলেন, এটা তাদের জন্য উপদেশ আর শিক্ষাও। তারা যেন মনে রাখে, সাবধান হয়, ওই লোকেরা যা করেছিল তা না করে। তুমি যে প্রমাণ ও নিদর্শন এনেছ, তা দেখেও তোমাকে অস্বীকার না করে, নইলে ওদের মতো শাস্তি তাদের উপরও নেমে আসতে পারে। কাহিনিটা শোনানোই হচ্ছে, যাতে তা আর ঘটার দরকার না পড়ে। একই ডুবে যাওয়ার কথা আরেক সূরাও একই লক্ষ্যে শেষ করে। ফেরাউনের কওমকে সেখানে বলা হয়েছে অতীতের নজির, আর পরে যারা আসবে তাদের জন্য দৃষ্টান্ত (৪৩:৫৬)। এখানে পড়া কোনো তাফসীর সে আয়াতটি আনেনি, পাশে রাখা হলো এ আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Prophet Was Promised",
+          "bn": "নবী ﷺ যে ভরসা পেলেন"
+        },
+        "p": [
+          {
+            "en": "Then at-Tabari turns to the second listener: and for you there is a sign. It lies in what I did for Musa, saving him after his long struggle with Pharaoh and his people, making him prevail, and causing him and his people to inherit their pursuers' homes, land and wealth. The same sea, read from the other side, is no longer a threat. It is news for a messenger whose own people are refusing him. I am taking you along his path, the paraphrase continues, and I will make you prevail over those who deny you and raise you above them.",
+            "bn": "এরপর তাবারী দ্বিতীয় শ্রোতার দিকে ফেরেন: আর তোমার জন্যও এতে নিদর্শন আছে। মূসাকে নিয়ে আমি যা করেছি, তাতেই সে নিদর্শন। ফেরাউন ও তার কওমের সঙ্গে দীর্ঘ লড়াইয়ের পর তাকে বাঁচিয়েছি, তাকে বিজয়ী করেছি, তাদের ঘরবাড়ি, জমি আর সম্পদের ওয়ারিশ বানিয়েছি তাকে ও তার কওমকে। একই সমুদ্র ওপার থেকে দেখলে আর হুমকি থাকে না। যে রসূলকে তাঁর নিজের কওম ফিরিয়ে দিচ্ছে, তাঁর জন্য এ এক সুখবর। তাবারীর ভাষায় কথা এগোয়: তোমাকেও আমি তার পথেই নিয়ে চলেছি। যারা তোমাকে অস্বীকার করে, তাদের উপর তোমাকে জয়ী করব, তাদের উপরে তুলব।"
+          },
+          {
+            "en": "The promise carries a condition, and at-Tabari does not hurry past it: if you are patient with the patience he had, and if you stand to deliver the message to those I sent you to as he stood. So what is held up as a model in Musa (AS) is not the staff. It is the patience of a long struggle and the steady delivering of a message to people who did not want it. The Qur'an gives the Prophet ﷺ the same instruction in its own words at 46:35, to be patient as the messengers of firm resolve were patient.",
+            "bn": "এ প্রতিশ্রুতির সঙ্গে শর্ত আছে, আর তাবারী সেটা পাশ কাটিয়ে যান না: যদি তুমি তার মতো ধৈর্য ধরো, আর যাদের কাছে তোমাকে পাঠিয়েছি তাদের কাছে বাণী পৌঁছে দিতে তার মতোই দাঁড়িয়ে থাকো। তাহলে মূসা (আঃ)-এর যে জিনিসটা নমুনা হিসেবে তুলে ধরা হলো, তা তাঁর লাঠি নয়। তা হলো দীর্ঘ লড়াইয়ের ধৈর্য, আর যারা শুনতে চায় না তাদের কাছেও অবিচলভাবে বাণী পৌঁছে দেওয়া। কুরআন নিজের ভাষায় নবী ﷺ-কে একই নির্দেশ দেয় ৪৬:৩৫ আয়াতে: দৃঢ় সংকল্পের রসূলেরা যেমন ধৈর্য ধরেছিলেন, তেমনই ধৈর্য ধরতে।"
+          },
+          {
+            "en": "This surah began with his grief. In 26:3 he was all but destroying himself because they would not be mu'minin, believers. That word comes back here as the last word of the verse: most of them were not mu'minin. The refusal that weighed on him is named again, but now a whole story stands in front of it, of a messenger who was also refused and was not abandoned. The link between the two verses is drawn here, not by the commentators.",
+            "bn": "এ সূরা শুরুই হয়েছিল তাঁর দুঃখের কথা দিয়ে। ২৬:৩ আয়াতে তারা মু'মিনীন হচ্ছে না বলে তিনি যেন নিজেকে শেষ করে ফেলছিলেন। সেই শব্দটাই এখানে ফিরে আসে আয়াতের শেষ শব্দ হয়ে: তাদের অধিকাংশই মু'মিনীন ছিল না। যে প্রত্যাখ্যান তাঁর বুকে ভার হয়ে ছিল, তার কথা আবার বলা হলো। তবে এবার তার সামনে দাঁড়িয়ে আছে আস্ত এক কাহিনি, এমন এক রসূলের, যাঁকেও ফিরিয়ে দেওয়া হয়েছিল, কিন্তু একা ছেড়ে দেওয়া হয়নি। দুই আয়াতের এ যোগ তাফসীরকারদের নয়, এ আলোচনার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Most of Which People",
+          "bn": "কোন লোকদের অধিকাংশ"
+        },
+        "p": [
+          {
+            "en": "Who are the most of them? The answers fall on two sides. At-Tabari stays with the people he has just addressed: most of your people, O Muhammad, were not believers in the clear truth Allah has brought you, for it was already in My knowledge that they would not believe. He says no more about that knowledge. On his reading, the story is about Pharaoh, and the closing clause is about the people to whom the story is being told.",
+            "bn": "তাদের অধিকাংশ বলতে কারা? জবাব দুই দিকে ভাগ হয়ে যায়। তাবারী যাদের কথা এইমাত্র বলছিলেন, তাদের সঙ্গেই থাকেন: হে মুহাম্মাদ, আল্লাহ তোমাকে যে স্পষ্ট সত্য দিয়েছেন, তোমার কওমের অধিকাংশই তাতে বিশ্বাসী ছিল না। কারণ তারা যে ঈমান আনবে না, তা আমার জ্ঞানে আগে থেকেই ছিল। সে জ্ঞান নিয়ে তিনি আর কিছু বলেন না। তাঁর ব্যাখ্যায় কাহিনিটা ফেরাউনের, আর শেষ কথাটা তাদের নিয়ে, যাদের কাহিনিটা শোনানো হচ্ছে।"
+          },
+          {
+            "en": "The others keep the clause inside the story. Al-Baghawi's gloss is short: of the people of Egypt. Al-Muyassar says that most of Pharaoh's followers did not become believers in spite of this dazzling sign. Al-Qurtubi speaks of Pharaoh's people and counts the exceptions. As-Sa'di does not say which people he means. Neither side answers the other, and neither is chosen here. Al-Qurtubi's reading and al-Baghawi's do, however, raise a question the first does not: if most of Egypt did not believe, who did?",
+            "bn": "অন্যরা কথাটাকে কাহিনির ভেতরেই রাখেন। বাগাভীর ব্যাখ্যা ছোট: মিসরের লোকদের মধ্যে। মুয়াসসার বলে, এত উজ্জ্বল নিদর্শনের পরও ফেরাউনের অনুসারীদের অধিকাংশই মুমিন হয়নি। কুরতুবী ফেরাউনের কওমের কথা বলেন, আর কারা ব্যতিক্রম ছিল তা গুনে দেখান। সা'দী কোন লোকদের কথা বলছেন, তা জানান না। এক পক্ষ অন্য পক্ষের জবাব দেয়নি, এখানেও কোনোটি বেছে নেওয়া হলো না। তবে কুরতুবী আর বাগাভীর ব্যাখ্যা এমন এক প্রশ্ন তোলে, যা প্রথম ব্যাখ্যায় ওঠে না: মিসরের অধিকাংশ যদি ঈমান না আনে, তাহলে এনেছিল কারা?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Few Who Are Counted",
+          "bn": "হাতে গোনা কয়েকজন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives three. None of Pharaoh's people believed, he says, except the believer of Pharaoh's family, whose name he gives as Hizqil; Asiya, the wife of Pharaoh, whom his text calls that man's daughter; and an old woman named Maryam, who pointed out the grave of Yusuf (AS). Al-Baghawi has the same three, with the man's name as Hizbil, no word of Asiya being his daughter, and a different name for Maryam's parent. He opens the list with qila, it is said.",
+            "bn": "কুরতুবী তিনজনের কথা বলেন। তাঁর ভাষায়, ফেরাউনের কওম থেকে ঈমান এনেছিল কেবল ফেরাউন-পরিবারের সেই মুমিন, যার নাম তিনি বলেন হিযকীল; ফেরাউনের স্ত্রী আসিয়া, তাঁর পাঠে যিনি ওই লোকেরই মেয়ে; আর মারইয়াম নামের এক বৃদ্ধা, যে ইউসুফ (আঃ)-এর কবর দেখিয়ে দিয়েছিল। বাগাভীর তালিকাতেও এই তিনজন। সেখানে লোকটির নাম হিযবীল, আসিয়া তার মেয়ে এমন কথা নেই, আর মারইয়ামের পিতা বা মাতার নামটাও আলাদা। তবে তিনি তালিকা শুরু করেন কীলা, অর্থাৎ বলা হয়, এই কথা দিয়ে।"
+          },
+          {
+            "en": "Two of the three stand in the Qur'an, though without these names. The believing man of Pharaoh's family, who hid his faith, speaks in 40:28. Pharaoh's wife prays in 66:11 for a house near her Lord in Paradise. The old woman is known only from reports. Al-Qurtubi tells her story here at length and adds a narration about her raised to the Prophet ﷺ, naming no collection and giving no grading. The reflection on 26:52 sets out what Ibn Kathir thought of that narration, and nothing is built on it here.",
+            "bn": "তিনজনের দুজনের কথা কুরআনে আছে, তবে এসব নাম ছাড়া। ফেরাউন-পরিবারের যে মুমিন নিজের ঈমান গোপন রেখেছিল, সে কথা বলে ৪০:২৮ আয়াতে। ফেরাউনের স্ত্রী ৬৬:১১ আয়াতে দোয়া করেন, তাঁর রবের কাছে জান্নাতে একটা ঘরের জন্য। বৃদ্ধার কথা জানা যায় শুধু বর্ণনা থেকে। কুরতুবী এখানে তার কাহিনি বিস্তারিত বলেন। তাকে নিয়ে নবী ﷺ-এর নামে একটি বর্ণনাও আনেন, তবে কোনো হাদীসগ্রন্থের নাম বা মান জানান না। সে বর্ণনা নিয়ে ইবন কাসীরের মত আছে ২৬:৫২ আয়াতের আলোচনায়। এখানে তার উপর কিছু দাঁড় করানো হলো না।"
+          },
+          {
+            "en": "The surah itself has shown others believing. The magicians Pharaoh had summoned said, in front of him, we believe in the Lord of the worlds (26:47), and the reflection on 26:51 gives Ibn Kathir's view that they were the first of the Egyptians to do so. Neither al-Qurtubi nor al-Baghawi says here how his list of three sits beside them. What can be said safely is what the verse says. The word is most. It leaves room for a wife in the palace, a man at court and magicians in the arena.",
+            "bn": "সূরা নিজেই তো আরও কিছু মানুষকে ঈমান আনতে দেখিয়েছে। ফেরাউনের ডেকে আনা জাদুকরেরা তার সামনেই বলেছিল, আমরা রাব্বুল আলামীনের প্রতি ঈমান আনলাম (২৬:৪৭)। মিসরীয়দের মধ্যে তারাই প্রথম ঈমান এনেছিল, ইবন কাসীরের এ মত আছে ২৬:৫১ আয়াতের আলোচনায়। তাদের পাশে তিনজনের এই তালিকা কীভাবে খাপ খায়, কুরতুবী বা বাগাভী কেউই এখানে তা বলেন না। নিশ্চিন্তে বলা যায় ততটুকুই, যতটুকু আয়াত বলেছে। শব্দটা অধিকাংশ। তাতে জায়গা থেকে যায় প্রাসাদের এক স্ত্রীর, দরবারের এক লোকের, আর ময়দানের জাদুকরদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Enough to See, Not to Yield",
+          "bn": "দেখেও যারা মানেনি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di says why such a sign left most people where they were. They were not believers, he writes, in spite of these signs that call for faith, because of the corruption of hearts. The verse speaks of a sign; his sentence has signs, in the plural. He does not list them here. His point is where the failure lay: not in the signs, which called for an answer, but in those who saw them.",
+            "bn": "এমন নিদর্শনের পরও অধিকাংশ মানুষ যেখানে ছিল সেখানেই রইল কীভাবে, সা'দী তার জবাব দেন। তিনি লেখেন, এসব নিদর্শন ঈমানের দাবি রাখে, তবু তারা মুমিন ছিল না, অন্তরের নষ্ট অবস্থার কারণে। আয়াতে নিদর্শন শব্দটা একবচনে, তাঁর বাক্যে বহুবচনে। সেগুলো কী কী, তিনি এখানে গুনে দেন না। তাঁর কথা হলো, ঘাটতিটা কোথায় ছিল। নিদর্শন তো সাড়া চেয়েছিল, কমতি সেখানে ছিল না। কমতি ছিল যারা দেখেছিল তাদের ভেতরে।"
+          },
+          {
+            "en": "The Qur'an describes such unwillingness elsewhere. In 7:132 Pharaoh's people say that whatever sign Musa (AS) brings, they will not believe him. In 27:14 they reject the signs while their own souls are convinced of them, out of injustice and haughtiness. These verses are placed here by this article, not by as-Sa'di. They are hard reading for anyone who tells himself that he would obey if only the proof were stronger. The people in this story had proof. What they kept back was themselves.",
+            "bn": "এই অনিচ্ছার ছবি কুরআন অন্য জায়গায়ও আঁকে। ৭:১৩২ আয়াতে ফেরাউনের লোকেরা বলে, মূসা (আঃ) যে নিদর্শনই আনুন, তারা তাঁকে বিশ্বাস করবে না। ২৭:১৪ আয়াতে তারা অন্যায় আর অহংকারে নিদর্শনগুলো ফিরিয়ে দেয়, অথচ তাদের মন সেগুলো নিশ্চিত জানত। আয়াত দুটি এখানে এনেছে এ আলোচনা, সা'দী নন। যে নিজেকে বোঝায়, প্রমাণটা আরেকটু জোরালো হলেই আমি মেনে নিতাম, তার জন্য কথাটা কঠিন। এ কাহিনির লোকদের হাতে প্রমাণ ছিল। তারা আটকে রেখেছিল নিজেদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Story That Accuses No Neighbour",
+          "bn": "এ কাহিনি প্রতিবেশীকে আসামি করে না"
+        },
+        "p": [
+          {
+            "en": "This must be said plainly. The verse describes what the text describes: Pharaoh and those who followed him, who denied a messenger after clear warning and were drowned by Allah's act. It licenses nothing against any living person or community. Egyptians today are not Pharaoh's people, and no one may be given that name because of birth, land or faith. The promise at-Tabari hears in the verse is spoken to a messenger of Allah about his mission. It is no pledge of victory that a group today can claim over people it dislikes.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তা-ই বর্ণনা করে, যা পাঠে আছে: ফেরাউন ও তার অনুসারীরা পরিষ্কার সতর্কবাণীর পরও এক রসূলকে অস্বীকার করেছিল, আর আল্লাহর কাজেই ডুবে গিয়েছিল। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুরই অনুমতি দেয় না। আজকের মিসরীয়রা ফেরাউনের কওম নয়। জন্ম, দেশ বা ধর্মের কারণে কাউকে সে নাম দেওয়া যায় না। তাবারী আয়াতে যে প্রতিশ্রুতি শোনেন, তা আল্লাহর এক রসূলকে তাঁর দায়িত্ব নিয়ে বলা। আজকের কোনো দল অপছন্দের মানুষদের উপর বিজয়ের ওয়াদা হিসেবে তা দাবি করতে পারে না।"
+          },
+          {
+            "en": "Nor does the word most give anyone leave to count. The verse does not hand the reader a list of who believes, and of the two commentators who offer three names, one gives them only as something said. A flood or a drowning in our own time is not a sentence passed on its victims, and grief and help are what we owe them. As for narrations, apart from the ungraded one already mentioned, none of the commentaries read here attaches a hadith to this verse.",
+            "bn": "অধিকাংশ শব্দটাও কাউকে মাথা গোনার অনুমতি দেয় না। কে মুমিন আর কে নয়, তার কোনো তালিকা আয়াত পাঠকের হাতে দেয়নি। যে দুজন তাফসীরকার তিনজনের কথা বলেছেন, তাঁদের একজন তা এনেছেন কেবল শোনা কথা হিসেবে। আমাদের সময়ের কোনো বন্যা বা ডুবে মৃত্যুর ঘটনা তার শিকার মানুষদের বিরুদ্ধে কোনো রায় নয়। তাদের কাছে আমাদের যা দেনা, তা হলো সমবেদনা আর সাহায্য। বর্ণনার কথা বললে, আগে উল্লেখ করা যে বর্ণনার মান জানানো হয়নি, সেটি ছাড়া এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Ways to Carry One Sea",
+          "bn": "এক সমুদ্র, বয়ে নেওয়ার দুই পথ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's two listeners give a reader two ways to take this verse home, and most of us need both. There are places where we stand nearer to the first. A duty has been clear for months, the reminder has come more than once, and we are still discussing it. There the story is a warning, told while there is time. Pick the one matter where you have run out of honest excuses, and move on it before the day ends.",
+            "bn": "তাবারীর দুই শ্রোতা পাঠককে এ আয়াত ঘরে নেওয়ার দুটি পথ দেখান, আর আমাদের বেশির ভাগেরই দুটোই দরকার। কিছু জায়গায় আমরা প্রথম শ্রোতার কাছাকাছি দাঁড়িয়ে। একটা দায়িত্ব মাসের পর মাস পরিষ্কার, মনে করিয়ে দেওয়াও হয়েছে কয়েকবার, অথচ আমরা এখনো তা নিয়ে আলোচনাই করছি। সেখানে এ কাহিনি সতর্কবাণী, সময় থাকতেই শোনানো। যে ব্যাপারে সৎ অজুহাত আর একটাও বাকি নেই, সেটা বেছে নিন। দিন ফুরানোর আগেই কাজে নামুন।"
+          },
+          {
+            "en": "There are other places where we are tired. A mother has taught the same good habit for years and sees little of it. Someone tells the truth at work and is quietly left out. The promise to the Prophet ﷺ was his, but the patience it was tied to is open to everyone, and the Lord who saw it is our Lord too. Musa (AS) was not asked to make most people believe. He was asked to deliver and to endure, and the sea was never his to open. Do your part again tomorrow, and leave the counting to Allah.",
+            "bn": "আবার কিছু জায়গায় আমরা ক্লান্ত। কোনো মা বছরের পর বছর একই ভালো অভ্যাস শেখাচ্ছেন, ফল দেখছেন সামান্যই। কেউ অফিসে সত্য কথা বলে চুপচাপ একঘরে হয়ে যাচ্ছেন। নবী ﷺ-কে দেওয়া প্রতিশ্রুতি তাঁরই ছিল। কিন্তু যে ধৈর্যের সঙ্গে তা বাঁধা, সে ধৈর্যের দরজা সবার জন্য খোলা, আর সে ধৈর্য যিনি দেখেছেন তিনি আমাদেরও রব। অধিকাংশ মানুষকে মুমিন বানানোর ভার মূসা (আঃ)-কে দেওয়া হয়নি। তাঁর কাজ ছিল পৌঁছে দেওয়া আর সয়ে যাওয়া। সমুদ্র খোলা কখনো তাঁর হাতে ছিল না। আপনার কাজটুকু আগামীকাল আবার করুন, গোনার ভার আল্লাহর হাতে ছেড়ে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "26:69": {
     "sections": [
       {

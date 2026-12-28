@@ -68425,6 +68425,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Receive water as a gift sent to land, animals and people alike: thank Allah for it, do not waste it, and help it reach whoever is still thirsty.",
     "lessonBn": "পানিকে জমিন, পশু ও মানুষ সবার জন্য পাঠানো দান হিসেবে গ্রহণ করুন: এর জন্য আল্লাহর শোকর করুন, অপচয় করবেন না, আর যে এখনো তৃষ্ণার্ত তার কাছে পানি পৌঁছাতে সাহায্য করুন।"
+  },
+  "26:67": {
+    "reflectionEn": "The sea has closed, and the longest story in this surah is over. The next words do not describe the water. They say: in that is a sign, but most of them were not believers. One event is now asked to do two things. It warns whoever is refusing a messenger, and it steadies whoever is carrying a true word and tired of being refused. The rescue shows that the wait was seen. The drowning shows that the warning was meant. And the word most tells me that a clear sign can pass in front of a crowd and leave it as it was. So which half of this story do I need today, the warning or the comfort, and am I willing to take it?",
+    "reflectionBn": "সমুদ্র আবার মিলে গেছে, এ সূরার সবচেয়ে লম্বা কাহিনি শেষ। এর পরের কথাগুলো পানির বর্ণনা দেয় না। বলে: এতে অবশ্যই নিদর্শন আছে, কিন্তু তাদের অধিকাংশই মুমিন ছিল না। একই ঘটনার কাঁধে এবার দুটি কাজ। যে রসূলকে ফিরিয়ে দিচ্ছে, তাকে সে সাবধান করে। আর যে সত্য কথা পৌঁছে দিতে দিতে প্রত্যাখ্যানে ক্লান্ত, তাকে সে শক্ত করে। উদ্ধার দেখায়, অপেক্ষাটা আল্লাহর চোখের আড়ালে ছিল না। ডুবে যাওয়া দেখায়, সতর্কবাণী কথার কথা ছিল না। আর অধিকাংশ শব্দটা বলে দেয়, পরিষ্কার নিদর্শনও ভিড়ের সামনে দিয়ে চলে যেতে পারে, ভিড় যেমন ছিল তেমনই থাকে। আজ এ কাহিনির কোন অর্ধেক আমার দরকার, সতর্কবাণী নাকি সান্ত্বনা? আর আমি কি তা নিতে রাজি?",
+    "pointsEn": [
+      "Which true word have I stopped passing on because few people listened to it?",
+      "What has Allah already brought me through that I now remember as luck?",
+      "Where am I waiting for a bigger sign before doing what I already know is right?",
+      "When I read of Pharaoh, do I look for him in other people before I look at my own refusals?",
+      "If most people around me shrugged at a truth, would I still be found among the few?"
+    ],
+    "pointsBn": [
+      "কম মানুষ কান দিয়েছে বলে কোন সত্য কথাটা আমি আর কাউকে বলি না?",
+      "আল্লাহ আমাকে কোন বিপদ পার করে এনেছেন, যাকে এখন আমি কপালের জোর বলে মনে রাখি?",
+      "যা ঠিক বলে জানি, তা করার আগে কোথায় আমি আরও বড় কোনো নিদর্শনের অপেক্ষায় বসে আছি?",
+      "ফেরাউনের কথা পড়লে আমি কি নিজের না-মানাগুলো দেখার আগে অন্যদের মধ্যে তাকে খুঁজি?",
+      "আশপাশের বেশির ভাগ মানুষ কোনো সত্যকে পাত্তা না দিলে আমাকে কি তবু সেই অল্প কজনের মধ্যে পাওয়া যাবে?"
+    ],
+    "lessonEn": "Let one story do both its works in you: take its warning where you are refusing, and its comfort where you are patient and few are listening.",
+    "lessonBn": "একই কাহিনির দুটি কাজই নিজের ভেতরে হতে দিন: যেখানে মানতে চাইছেন না সেখানে সতর্কবাণী নিন, আর যেখানে ধৈর্য ধরে আছেন অথচ শোনার লোক কম, সেখানে সান্ত্বনা।"
   }
 };
 
