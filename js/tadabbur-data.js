@@ -70103,6 +70103,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When the truth becomes clear, say it to your Lord without excuses, I have wronged myself, and take your place beside those who submit to Him alone.",
     "lessonBn": "সত্য স্পষ্ট হয়ে গেলে অজুহাত ছাড়াই রবকে বলুন, আমি নিজের উপর জুলুম করেছি; আর দাঁড়ান তাঁদের পাশে, যাঁরা কেবল তাঁর কাছেই আত্মসমর্পণ করেন।"
+  },
+  "97:5": {
+    "reflectionEn": "The surah that began with a Book coming down ends with one word laid over a whole night: peace. No hour of it is singled out. The word covers the first dark after sunset and the last minutes before the light, so the one who comes late still comes to peace. Some hear in it safety from every evil. Some hear angels greeting those who believe. Either way it is given; nobody in the verse earns it or guards it. Then dawn comes, and the verse stops there. I step back into a day of errands, messages and old arguments. What do I carry out with me? If I was met with peace all night, can the first person I meet in the morning find some of it in me?",
+    "reflectionBn": "যে সূরা শুরু হয়েছিল কিতাব নেমে আসার কথা দিয়ে, তা শেষ হয় গোটা একটা রাতের উপর একটিমাত্র শব্দ রেখে: শান্তি। কোনো প্রহরকে আলাদা করা হয়নি। সূর্য ডোবার পর প্রথম আঁধার থেকে আলো ফোটার আগের শেষ কয়েক মিনিট, সবটাই এ শব্দের ভেতরে। তাই যে দেরিতে আসে, সেও শান্তির মধ্যেই আসে। কেউ এতে শোনেন সব অনিষ্ট থেকে নিরাপত্তার কথা। কেউ শোনেন মুমিনদের প্রতি ফেরেশতাদের সালাম। যেভাবেই শুনি, এ এক দান। আয়াতে কেউ একে অর্জন করে না, পাহারাও দেয় না। তারপর ভোর ফোটে, আয়াতও সেখানে থামে। আমি ফিরে যাই কাজ, মেসেজ আর পুরোনো ঝগড়ার দিনে। সঙ্গে কী নিয়ে বেরোই? সারা রাত যদি শান্তিই পেয়ে থাকি, সকালে প্রথম যার সঙ্গে দেখা হবে, সে কি আমার মধ্যে তার একটু ছোঁয়া পাবে?",
+    "pointsEn": [
+      "Whom do I need to make peace with before the last ten nights of Ramadan begin?",
+      "When I wake late in a blessed night, do I use the hours that are left, or give up because I missed the start?",
+      "If angels greeted the people of my home tonight, what would they find us saying to one another?",
+      "When I say salam to someone, do I mean that they are safe from my tongue and my hand?",
+      "What do I usually do in the first hour after dawn, and does it keep or spend the calm of the night?"
+    ],
+    "pointsBn": [
+      "রমজানের শেষ দশ রাত শুরু হওয়ার আগে কার সঙ্গে আমার মিটমাট করে নেওয়া দরকার?",
+      "বরকতের রাতে দেরিতে ঘুম ভাঙলে আমি কি বাকি সময়টুকু কাজে লাগাই, নাকি শুরুটা পাইনি বলে হাল ছেড়ে দিই?",
+      "আজ রাতে ফেরেশতারা আমার ঘরের মানুষদের সালাম দিলে আমাদের একে অন্যকে কী বলতে শুনত?",
+      "কাউকে সালাম দেওয়ার সময় আমি কি সত্যিই বোঝাই যে আমার জিহ্বা ও হাত থেকে সে নিরাপদ?",
+      "ভোরের পর প্রথম এক ঘণ্টা আমি সাধারণত কী করি? তাতে রাতের প্রশান্তি থাকে, নাকি ফুরিয়ে যায়?"
+    ],
+    "lessonEn": "The Night of Decree is peace to its last moment before dawn; come to it even if you come late, and leave it as someone others are safe with.",
+    "lessonBn": "কদরের রাত ভোরের আগের শেষ মুহূর্ত পর্যন্ত শান্তি। দেরি হলেও সে রাতে হাজির হোন, আর বেরিয়ে আসুন এমন মানুষ হয়ে, যার কাছে অন্যরা নিরাপদ।"
   }
 };
 

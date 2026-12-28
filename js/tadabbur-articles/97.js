@@ -466,5 +466,161 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "97:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Surah That Ends on Peace",
+          "bn": "শান্তিতে শেষ হওয়া সূরা"
+        },
+        "p": [
+          {
+            "en": "Salamun hiya hatta matla'i al-fajr: peace it is, until the rising of dawn. Five Arabic words close Surah al-Qadr. The surah opened on a Book sent down (97:1), asked what the night is (97:2), weighed it against a thousand months (97:3) and filled it with angels (97:4). Those verses tell us what the night received, what it outweighs and who comes down in it. This one gives the night a word of its own, salam, sets that word first, and then says when it ends.",
+            "bn": "সালামুন হিয়া হাত্তা মাতলাইল ফাজর: তা শান্তি, ভোর ফোটা পর্যন্ত। পাঁচটি আরবি শব্দে শেষ হয় সূরা আল-কদর। সূরাটি শুরু হয়েছিল কিতাব নাজিলের কথা দিয়ে (৯৭:১)। তারপর প্রশ্ন এল, রাতটি কী (৯৭:২)। এরপর তাকে তোলা হলো হাজার মাসের পাল্লায় (৯৭:৩), আর ফেরেশতায় ভরে উঠল সে রাত (৯৭:৪)। রাতটি কী পেল, কীসের চেয়ে ভারী, কারা তাতে নামে, এসব ওই আয়াতগুলোই জানিয়ে দেয়। এ আয়াত রাতটিকে দেয় তার নিজের একটি শব্দ, সালাম। শব্দটি আসে সবার আগে, আর শেষে বলা হয় তার সীমা কোথায়।"
+          },
+          {
+            "en": "The commentaries read here hear that word in two main ways. For some it is safety: a night with no evil in it. For others it is speech: the salam that angels say to believers. Al-Qurtubi and al-Baghawi record both and do not choose. The commentators also ask where the sentence begins, since salam can be read with the last words of 97:4, and how the word for the rising of dawn is vowelled. Which night this is belongs to 97:3, and the blessed night of 44:3 to its own verse.",
+            "bn": "এখানে পড়া তাফসীরগুলো শব্দটিকে মূলত দুইভাবে বোঝে। কারও কাছে এটি নিরাপত্তা: এমন রাত, যাতে কোনো অনিষ্ট নেই। কারও কাছে এটি মুখের কথা: মুমিনদের উদ্দেশে ফেরেশতাদের সালাম। কুরতুবী ও বাগাভী দুটোই আনেন, কোনোটিকে বেছে নেন না। তাফসীরকারেরা আরও দুটি প্রশ্ন তোলেন। বাক্যটা শুরু কোথায়, কারণ সালাম শব্দটি ৯৭:৪ আয়াতের শেষ কথার সঙ্গে মিলিয়েও পড়া যায়। আর ভোর ফোটার শব্দটিতে কোন স্বরচিহ্ন বসবে। রাতটি কোন রাত, সে আলোচনা ৯৭:৩ আয়াতের, আর ৪৪:৩ আয়াতের বরকতময় রাতের কথা সেই আয়াতেরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "All Good, With No Evil",
+          "bn": "পুরোটাই কল্যাণ, অনিষ্ট নেই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari states the meaning in one line: the Night of Decree is safe from all evil, from its beginning until dawn rises. Then he brings early voices who say much the same. Qatadah, through Ma'mar, explains salamun hiya with a single word, khayr, good. Through Sa'id he says it is all good until the rising of dawn. Ibn Zayd says there is nothing in it; it is all good. Ibn Kathir joins both names and words it more fully: it is all good, with no evil in it.",
+            "bn": "তাবারী এক বাক্যেই অর্থটা বলে দেন: কদরের রাত শুরু থেকে ভোর ফোটা পর্যন্ত সব অনিষ্ট থেকে নিরাপদ। তারপর তিনি প্রথম যুগের কয়েকজনের কথা আনেন, যাঁরা প্রায় একই কথা বলেছেন। মা'মারের সূত্রে কাতাদা সালামুন হিয়া-র ব্যাখ্যা দেন একটিমাত্র শব্দে: খাইর, কল্যাণ। সাঈদের সূত্রে তাঁর কথা, ভোর ফোটা পর্যন্ত রাতটির সবটুকুই কল্যাণ। ইবন যায়দ বলেন, তাতে কিছু নেই, পুরোটাই কল্যাণ। ইবন কাসীর কাতাদা ও ইবন যায়দকে একসঙ্গে এনে কথাটা আরেকটু খুলে বলেন: পুরোটাই কল্যাণ, তাতে কোনো অনিষ্ট নেই।"
+          },
+          {
+            "en": "Later commentaries keep to this line. The Muyassar calls the night all security, with no evil in it. Al-Qurtubi calls it all safety and good. As-Sa'di calls it safe from every affliction and evil, and adds the cause: its good is so abundant. On as-Sa'di's reading the peace follows from the plenty. The word carries the sense of safety elsewhere too, as the reflection on 21:69 shows from the fire that did Ibrahim (AS) no harm.",
+            "bn": "পরের তাফসীরগুলোও এ পথেই থাকে। মুয়াসসার বলে, রাতটি পুরোটাই নিরাপত্তা, তাতে কোনো অনিষ্ট নেই। কুরতুবী বলেন, পুরোটাই নিরাপত্তা আর কল্যাণ। সা'দী বলেন, সব বিপদ ও অনিষ্ট থেকে নিরাপদ। কারণটাও তিনি জুড়ে দেন: রাতটিতে কল্যাণ এত বেশি বলেই এমন। সা'দীর পাঠে প্রাচুর্য থেকেই শান্তি আসে। অন্য জায়গাতেও শব্দটি নিরাপত্তা বোঝায়। ২১:৬৯ আয়াতের আলোচনায় তা দেখা যায়, যেখানে আগুন ইবরাহীম (আঃ)-এর কোনো ক্ষতি করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Night Keeps Out",
+          "bn": "এ রাত যা ঠেকিয়ে রাখে"
+        },
+        "p": [
+          {
+            "en": "Mujahid is more exact about what the night is safe from: the devil cannot work any evil or harm in it. The reflection on 97:4 has his saying through Ibn Kathir; al-Qurtubi and al-Baghawi bring it here. Al-Qurtubi first gives the sense without a name: safety from any devil affecting a believing man or woman. He adds that Mujahid's saying has also been related as words raised to the Prophet ﷺ. That form was not confirmed in a hadith collection for this reflection, so it is only mentioned, and the saying is left as Mujahid's own.",
+            "bn": "রাতটি ঠিক কী থেকে নিরাপদ, মুজাহিদ তা আরও স্পষ্ট করেন: শয়তান এতে কোনো মন্দ করতে বা কষ্ট দিতে পারে না। ইবন কাসীরের সূত্রে তাঁর কথাটি ৯৭:৪ আয়াতের আলোচনায় আছে; কুরতুবী ও বাগাভী তা আনেন এ আয়াতে। কুরতুবী আগে অর্থটা কারও নাম ছাড়াই দেন: কোনো মুমিন পুরুষ বা নারীর উপর শয়তানের প্রভাব থেকে নিরাপত্তা। তিনি জানান, মুজাহিদের কথাটি নবী ﷺ-এর কথা হিসেবেও বর্ণিত হয়েছে। এ আলোচনার জন্য কোনো হাদিসগ্রন্থে সে রূপটি নিশ্চিত করা যায়নি। তাই শুধু উল্লেখটুকু থাকল, আর কথাটি রইল মুজাহিদেরই।"
+          },
+          {
+            "en": "Ad-Dahhak looks at what is decreed. On that night, he says, Allah decrees only safety, while on other nights He decrees both trials and safety. Al-Qurtubi gives al-Farra' a similar saying: happiness and blessings are decreed on this night, trials and punishments on others. 'Abd ar-Rahman ibn Abi Layla puts it briefly: la yahduthu fiha amr, no matter comes about in it. At-Tabari sets this among the sayings that agree with his own, that the night is safe from all evil. Ibn Kathir relays it too, and neither of them explains it further.",
+            "bn": "দাহহাক তাকান কী ফয়সালা হয় সেদিকে। তিনি বলেন, সে রাতে আল্লাহ শুধু নিরাপত্তাই নির্ধারণ করেন, আর অন্য রাতে বিপদ ও নিরাপত্তা দুটোই। কুরতুবী ফাররা থেকেও কাছাকাছি কথা আনেন: এ রাতে নির্ধারিত হয় সৌভাগ্য ও নেয়ামত, অন্য রাতে বিপদ ও শাস্তি। আবদুর রহমান ইবন আবী লায়লা বলেন সংক্ষেপে: লা ইয়াহদুসু ফীহা আমর, এ রাতে কোনো বিষয় ঘটে না। তাবারী কথাটি রাখেন সেসব কথার সঙ্গে, যেগুলো তাঁর নিজের কথার সঙ্গে মেলে: রাতটি সব অনিষ্ট থেকে নিরাপদ। ইবন কাসীরও কথাটি আনেন, তবে দুজনের কেউই তা আর খুলে বলেননি।"
+          },
+          {
+            "en": "All these sayings describe the night, not the people living through it. None of the commentaries read here speaks of someone who is ill, bereaved or afraid on that very night, and none says that such a person has been shut out of its peace. No reader should say so either. What they name is the safety and the good of the night itself, spread over it until dawn.",
+            "bn": "এসব কথা রাতটির বর্ণনা, সে রাত যারা কাটায় তাদের নয়। যে মানুষ ঠিক সেই রাতে অসুস্থ, শোকার্ত বা ভীত, তার কথা এখানে পড়া কোনো তাফসীর তোলেনি। সে এ শান্তি থেকে বাদ পড়েছে, এমন কথাও কেউ বলেননি। কোনো পাঠকেরও তা বলা উচিত নয়। তাঁরা যার কথা বলেন, তা রাতটিরই নিরাপত্তা ও কল্যাণ, ভোর পর্যন্ত ছড়ানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Salam on the Angels' Lips",
+          "bn": "ফেরেশতাদের মুখে সালাম"
+        },
+        "p": [
+          {
+            "en": "Ash-Sha'bi hears the word as something said aloud: the angels' greeting to the people of the mosques on this night, until dawn rises, as the reflection on 97:4 has it from Ibn Kathir. Al-Baghawi and al-Qurtubi add when it starts, at the setting of the sun. Al-Qurtubi's version gives the words themselves: the angels pass by every believer and say, peace be upon you, O believer. On this reading the night is peace because a greeting runs through it from sunset to dawn.",
+            "bn": "শা'বীর কাছে শব্দটি মুখে উচ্চারিত কথা: এ রাতে মসজিদের মানুষদের উদ্দেশে ফেরেশতাদের সালাম, ভোর ফোটা পর্যন্ত। ইবন কাসীর থেকে কথাটি ৯৭:৪ আয়াতের আলোচনায় আছে। শুরুটা কখন, তা যোগ করেন বাগাভী ও কুরতুবী: সূর্য ডোবার সময় থেকে। কুরতুবীর বর্ণনায় সালামের কথাগুলোও আছে। ফেরেশতারা প্রত্যেক মুমিনের পাশ দিয়ে যায় আর বলে, হে মুমিন, তোমার উপর সালাম। এ পাঠে রাতটি শান্তি, কারণ সূর্যাস্ত থেকে ভোর পর্যন্ত সালাম চলতে থাকে।"
+          },
+          {
+            "en": "Al-Kalbi, in al-Baghawi, does not limit it to mosques. The angels come down, and whenever they meet a believing man or woman they greet them from their Lord, until dawn rises. 'Ata' says only whom the peace is upon, not who speaks it: the friends of Allah and the people who obey Him. Al-Qurtubi adds another view, under it is said: the angels greeting each other. So the accounts differ over who is greeted: worshippers in the mosque, any believer, the obedient, or the angels themselves. Neither writer ranks them.",
+            "bn": "বাগাভীর বর্ণনায় কালবী একে মসজিদে সীমিত রাখেন না। ফেরেশতারা নামে, আর যখনই কোনো মুমিন পুরুষ বা নারীর দেখা পায়, তার রবের পক্ষ থেকে তাকে সালাম দেয়, ভোর ফোটা পর্যন্ত। আতা শুধু বলেন সালাম কাদের উপর, কে বলে তা বলেন না: আল্লাহর বন্ধুদের উপর, আর যারা তাঁর আনুগত্য করে তাদের উপর। কুরতুবী 'বলা হয়' বলে আরেকটি মত যোগ করেন: ফেরেশতাদের একে অন্যকে সালাম। তাহলে সালাম কাকে, তা নিয়ে বর্ণনা কয়েক রকম: মসজিদের ইবাদতকারী, যেকোনো মুমিন, অনুগত বান্দা, কিংবা ফেরেশতারা নিজেরাই। দুই লেখকের কেউই এগুলোর মধ্যে কোনোটিকে এগিয়ে রাখেননি।"
+          },
+          {
+            "en": "The Qur'an has angels say salam in other places. At 16:32 they say it to good people as they take them in death, and at 13:24 to the patient as they enter the Garden; the reflection on 33:44 gathers such verses. The commentaries do not bring them here, so they are offered only as a parallel. If ash-Sha'bi's reading is right, this verse adds an earlier meeting: a greeting for people still in this life, sitting in a mosque, with their work unfinished and their end not yet known.",
+            "bn": "কুরআনের অন্য জায়গাতেও ফেরেশতারা সালাম বলে। ১৬:৩২ আয়াতে নেক মানুষদের মৃত্যু দেওয়ার সময়, আর ১৩:২৪ আয়াতে ধৈর্যশীলরা জান্নাতে ঢোকার সময়। ৩৩:৪৪ আয়াতের আলোচনায় এমন আয়াতগুলো একসঙ্গে আছে। তাফসীরকারেরা এখানে সেগুলো আনেননি, তাই কথাটা শুধু মিল হিসেবে রাখা হলো। শা'বীর পাঠ ঠিক হলে এ আয়াত আরও আগের এক সাক্ষাতের কথা বলে। সে সালাম এমন মানুষদের জন্য, যারা এখনো দুনিয়ায়, মসজিদে বসা। তাদের আমল শেষ হয়নি, আর শেষটা কেমন হবে তাও তারা জানে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Does the Sentence Begin?",
+          "bn": "বাক্যটা শুরু কোথায়?"
+        },
+        "p": [
+          {
+            "en": "The last words of 97:4 are min kulli amr, from every matter, and salam is the next word a reciter meets. Does it finish that sentence or begin a new one? Al-Qurtubi reports from Nafi' and others that the statement is complete at min kulli amr, and salam then opens afresh: the night is all safety and good. Al-Baghawi gives the same pause under it is said. This agrees with at-Tabari's choice at 97:4, where the angels bring down every matter decreed for the year and the statement ends there.",
+            "bn": "৯৭:৪ আয়াতের শেষ কথা মিন কুল্লি আমর, প্রতিটি বিষয় থেকে। এর ঠিক পরেই তিলাওয়াতকারীর সামনে আসে সালাম। শব্দটি কি আগের বাক্যের শেষ, নাকি নতুন বাক্যের শুরু? কুরতুবী নাফি' ও অন্যদের থেকে জানান, কথা পূর্ণ হয় মিন কুল্লি আমর-এ। সালাম দিয়ে নতুন কথা শুরু: রাতটি পুরোটাই নিরাপত্তা ও কল্যাণ। বাগাভী 'বলা হয়' বলে একই থামার জায়গা দেখান। ৯৭:৪ আয়াতে তাবারীর পছন্দও এর সঙ্গে মেলে। সেখানে ফেরেশতারা বছরের জন্য স্থির করা প্রতিটি বিষয় নিয়ে নামে, আর কথাটা ওখানেই শেষ হয়।"
+          },
+          {
+            "en": "Others let the words run on. Mujahid does: from every matter, peace. The reflection on 97:4 gives his reading, a night safe from every harm. Ma'arif al-Qur'an, on this verse, relays another way of joining them from Mazhari: the angels come with every matter that is good and peace. Ash-Sha'bi's greeting, in Ibn Kathir, is also given on the two phrases read together. So the join between the verses yields several senses, and each leaves the same word, salam, standing over the night.",
+            "bn": "অন্যরা কথাটা একটানা পড়েন। মুজাহিদ তা-ই করেন: প্রতিটি বিষয় থেকে শান্তি। তাঁর এ পাঠ, অর্থাৎ সব অনিষ্ট থেকে নিরাপদ এক রাত, ৯৭:৪ আয়াতের আলোচনায় আছে। এ আয়াতে মাআরিফুল কুরআন মাযহারী থেকে জোড়া লাগানোর আরেকটি ধরন আনে: ফেরেশতারা আসে এমন প্রতিটি বিষয় নিয়ে, যা কল্যাণ ও শান্তি। ইবন কাসীরের বর্ণনায় শা'বীর সালামের কথাটিও এসেছে দুই বাক্যাংশ একসঙ্গে পড়ে। দুই আয়াতের এই জোড় থেকে তাই কয়েকটি অর্থ বেরিয়ে আসে। তবে প্রতিটি অর্থেই রাতটির উপর থেকে যায় সেই একই শব্দ, সালাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Vowel Before the Dawn",
+          "bn": "ভোরের আগে একটি স্বরচিহ্ন"
+        },
+        "p": [
+          {
+            "en": "Matla' is recited in two ways. At-Tabari says the readers of the cities in general have matla', with a fatha on the lam, meaning until the rising of dawn, since the Arabs say the sun rose, tulu'an and matla'an. Yahya ibn Waththab, al-A'mash and al-Kisa'i read matli', with a kasra. Al-Baghawi names al-Kisa'i for the kasra and gives the fatha to the other readers, and al-Qurtubi names Ibn Muhaysin beside him. The difference is one short vowel.",
+            "bn": "মাতলা' শব্দটি পড়া হয় দুইভাবে। তাবারী বলেন, সাধারণভাবে শহরগুলোর কারীরা লামে ফাতহা দিয়ে পড়েন মাতলা', অর্থ ভোর ফোটা পর্যন্ত। কারণ আরবরা সূর্য ওঠা বোঝাতে তুলূ'আন যেমন বলে, মাতলা'আনও বলে। ইয়াহইয়া ইবন ওয়াসসাব, আ'মাশ ও কিসাঈ লামে কাসরা দিয়ে পড়েন মাতলি'। বাগাভী কাসরার পাঠে কিসাঈর নাম নেন, আর বাকি কারীদের দেন ফাতহা। কুরতুবী কিসাঈর পাশে ইবন মুহাইসিনের নামও আনেন। পার্থক্য ছোট্ট একটি স্বরচিহ্নের।"
+          },
+          {
+            "en": "What does the kasra do? At-Tabari says those who read it use a noun in place of the verbal noun and still intend the rising. He prefers the fatha: matla' is the rising, while matli' is the place a thing rises from, and a place has no meaning here. Al-Baghawi also calls the fatha the choice and explains the kasra as the place. Al-Qurtubi treats both as forms of the verbal noun, the fatha regular and the kasra an exception like mashriq and maghrib. However it is explained, the peace runs until dawn.",
+            "bn": "কাসরায় অর্থের কী হয়? তাবারী বলেন, যাঁরা এভাবে পড়েন তাঁরা ক্রিয়ামূলের জায়গায় একটি বিশেষ্য আনেন, তবে বোঝান ভোর ফোটাকেই। তাঁর পছন্দ ফাতহা। তাঁর যুক্তি, মাতলা' মানে উদয়, আর মাতলি' মানে উদয়ের জায়গা, এখানে জায়গার কোনো অর্থ হয় না। বাগাভীও ফাতহাকেই পছন্দের পাঠ বলেন, আর কাসরার অর্থ করেন উদয়ের জায়গা। কুরতুবীর কাছে দুটিই ক্রিয়ামূলের রূপ। ফাতহা চলে নিয়ম মেনে, আর কাসরা মাশরিক ও মাগরিবের মতো ব্যতিক্রম। ব্যাখ্যা যেটিই হোক, শান্তি চলে ভোর পর্যন্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Sunset, Every Hour of It",
+          "bn": "সূর্যাস্ত থেকে রাতের প্রতিটি প্রহর"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the closing phrase as a boundary with two ends: the night begins at the setting of the sun and finishes at the rising of dawn. Ma'arif al-Qur'an draws out what this means for a worshipper. The blessings are not restricted to any particular part of the night; they start descending at nightfall and continue until the break of dawn. Someone who wakes late has missed some hours, but not the night. As long as it is still dark, the word salam covers whatever is left.",
+            "bn": "সা'দী শেষ বাক্যাংশটিকে দুই প্রান্তের এক সীমা হিসেবে পড়েন: রাতের শুরু সূর্য ডোবায়, শেষ ভোর ফোটায়। ইবাদতকারীর জন্য এর মানে কী, মাআরিফুল কুরআন তা বুঝিয়ে দেয়। বরকত রাতের কোনো একটি অংশে আটকে নেই। রাত নামতেই তা নামতে শুরু করে, আর চলে ভোর হওয়া পর্যন্ত। যার ঘুম দেরিতে ভাঙল, সে কয়েক ঘণ্টা হারিয়েছে, রাতটা হারায়নি। যতক্ষণ আঁধার আছে, বাকি সময়টুকুও সালাম শব্দের ভেতরেই।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an also answers a practical worry. Because places differ in time, the Night of Decree does not come to every region at once. It sees no problem in this: the people of each place reckon the night where they are and receive its blessings there. Al-Qurtubi keeps a saying of ash-Sha'bi that its night is like its day and its day like its night. That is ash-Sha'bi's own saying. The limit this verse names is the rising of dawn.",
+            "bn": "মাআরিফুল কুরআন একটি বাস্তব প্রশ্নেরও জবাব দেয়। একেক জায়গায় সময় একেক রকম, তাই কদরের রাত সব অঞ্চলে একই মুহূর্তে আসে না। এতে সে কোনো সমস্যা দেখে না। প্রত্যেক জায়গার মানুষ নিজেদের অবস্থান ধরে রাতটির হিসাব করবে, আর সেখানেই তার বরকত পাবে। অন্যদিকে কুরতুবী শা'বীর একটি কথা ধরে রেখেছেন: এর রাত এর দিনের মতো, আর এর দিন এর রাতের মতো। কথাটি শা'বীর নিজের। এ আয়াত যে সীমার নাম নেয়, তা ভোর ফোটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Quarrel Took Away",
+          "bn": "এক ঝগড়ায় যা হারিয়ে গেল"
+        },
+        "p": [
+          {
+            "en": "On this surah Ibn Kathir brings a hadith of 'Ubadah ibn as-Samit (RA). The Prophet ﷺ came out to tell people when the night was, and two Muslim men quarrelled. In al-Bukhari (6049) he said: \"I came out to inform you about the Night of Al-Qadr, but as so-and-so and so-and-so quarrelled, so the news about it had been taken away; and may be it was better for you.\" Ibn Kathir explains that what was taken was the knowledge of its date, not the night itself. The rest of the hadith concerns that date, which belongs to 97:3.",
+            "bn": "এ সূরার আলোচনায় ইবন কাসীর উবাদা ইবনুস সামিত (রাঃ)-এর একটি হাদিস আনেন। নবী ﷺ রাতটি কবে, তা মানুষকে জানাতে বেরিয়ে এলেন, আর দুজন মুসলিম ঝগড়ায় জড়ালেন। বুখারীর (৬০৪৯) বর্ণনায় তিনি বললেন: \"আমি তোমাদের জানাতে বেরিয়েছিলাম, কিন্তু অমুক আর অমুক ঝগড়ায় জড়াল, আর তা তুলে নেওয়া হলো। হতে পারে এটাই তোমাদের জন্য ভালো।\" (আমাদের অনুবাদ) ইবন কাসীর বুঝিয়ে দেন, তুলে নেওয়া হয়েছে তারিখের জ্ঞান, রাতটি নয়। হাদিসের বাকি অংশ সেই তারিখ নিয়ে, যার আলোচনা ৯৭:৩ আয়াতে।"
+          },
+          {
+            "en": "The commentaries read here do not tie this hadith to the word salam; that link is this reflection's own. News of the night called peace was withheld when two people quarrelled. The report names neither man, so it gives no one a target. It leaves a question for us instead: with whom should I make peace before those nights begin?",
+            "bn": "এখানে পড়া তাফসীরগুলো হাদিসটিকে সালাম শব্দের সঙ্গে জোড়েনি। যোগসূত্রটি এ আলোচনার নিজের ভাবনা। যে রাতের নাম শান্তি, দুজন মানুষের ঝগড়ায় তার খবর আড়ালে চলে গেল। বর্ণনায় কারও নাম নেই, তাই কাউকে দোষারোপের সুযোগও নেই। বরং প্রশ্নটা আমাদের দিকেই ফেরে: সেই রাতগুলো শুরু হওয়ার আগে কার সঙ্গে আমার মিটমাট করা দরকার?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Awake Until the Light Comes",
+          "bn": "আলো ফোটা পর্যন্ত জেগে থাকা"
+        },
+        "p": [
+          {
+            "en": "The verse ends at dawn, and Ibn Kathir's commentary on it recalls how the Prophet ﷺ spent such nights. Al-Bukhari (2024) records from 'A'ishah (RA): \"With the start of the last ten days of Ramadan, the Prophet (ﷺ) used to tighten his waist belt (i.e. work hard) and used to pray all the night, and used to keep his family awake for the prayers.\" This was his practice through all of the last ten nights, so following it does not wait on knowing which night it is.",
+            "bn": "আয়াতটি শেষ হয় ভোরে। আর এর তাফসীরে ইবন কাসীর মনে করিয়ে দেন, নবী ﷺ এমন রাতগুলো কীভাবে কাটাতেন। বুখারী (২০২৪) আয়িশা (রাঃ) থেকে বর্ণনা করেন: \"রমজানের শেষ ১০ দিন শুরু হলে নবী ﷺ কোমর বেঁধে নিতেন, রাত জেগে ইবাদত করতেন আর পরিবারকে জাগিয়ে দিতেন।\" (আমাদের অনুবাদ) শেষ দশকের সব রাতেই এ ছিল তাঁর আমল। তাই রাতটি কোনটি, তা না জেনেও এ আমল ধরা যায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an ends with something nearer to everyone's reach: 'Isha and Fajr in congregation. Whoever prays both this way, it says, receives the blessings of the night, and it cites the hadith in Muslim (656) quoted at 25:64. The more worship a person does in the night, it adds, the more of its blessings they receive. One prayer comes after nightfall, the other after dawn, and between them lies peace.",
+            "bn": "মাআরিফুল কুরআন শেষ করে এমন এক আমল দিয়ে, যা প্রায় সবার নাগালে: জামাতে ইশা ও ফজর। তাদের কথায়, যে এ দুই নামাজ জামাতে পড়ে, সে রাতটির বরকত পায়। এর ভিত্তি হিসেবে আসে মুসলিমের (৬৫৬) হাদিস, যা ২৫:৬৪ আয়াতের আলোচনায় উদ্ধৃত আছে। সঙ্গে যোগ করা হয়, এ রাতে যে যত বেশি ইবাদত করে, সে তত বেশি বরকত পায়। একটি নামাজ রাত নামার পরে, অন্যটি ভোর ফোটার পরে। দুইয়ের মাঝখানে শান্তি।"
+          }
+        ]
+      }
+    ]
   }
 });
