@@ -4763,6 +4763,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:53": {
+    "sections": [
+      {
+        "h": {
+          "en": "Their Own Words, Recorded",
+          "bn": "তাদের নিজের মুখের কথা"
+        },
+        "p": [
+          {
+            "en": "The preceding verse says of certain people, given the Scripture earlier, that they believe in the Qur'an. Here they say it themselves. In fifteen Arabic words the verse gives the moment, when it is recited to them, and then a reply in three parts: we have believed in it; it is the truth from our Lord; we were Muslims even before it. The first part states their faith. The second gives the ground for it. The third looks back at who they were before the recitation reached them.",
+            "bn": "আগের আয়াত কিছু মানুষের কথা বলেছে, যাদেরকে আগেই কিতাব দেওয়া হয়েছিল। তারা কুরআনে ঈমান আনে। এখানে কথাটা তারা নিজেরাই বলছে। পনেরোটি আরবি শব্দে আয়াতটি প্রথমে মুহূর্তটি দেখায়, যখন তাদের সামনে তা পড়া হয়। তারপর আসে জবাব, তিনটি ভাগে: আমরা এতে ঈমান এনেছি; এ আমাদের রবের পক্ষ থেকে সত্য; এর আগেও আমরা মুসলিম ছিলাম। প্রথম ভাগে তাদের ঈমান, দ্বিতীয় ভাগে সেই ঈমানের ভিত্তি। আর তৃতীয় ভাগ পেছনে তাকায়: এই তিলাওয়াত কানে আসার আগে তারা কী ছিল।"
+          },
+          {
+            "en": "What is recited is the Qur'an, as at-Tabari, al-Baghawi and al-Qurtubi all say. The listeners, at-Tabari says, are those who were given the Book before the Qur'an came down; Ibn Kathir calls them the devout scholars among the People of the Book. The verse names no one, and the reports about who they were are set out in the reflections on 28:51 and 28:54. None of the commentaries read here explains this verse by a saying of the Prophet ﷺ. This page stays with the reply itself, and above all with its last part.",
+            "bn": "যা পড়া হচ্ছে তা কুরআন, তাবারী, বাগাভী ও কুরতুবী তিনজনই তা বলেন। শ্রোতা কারা? তাবারী বলেন, কুরআন নাযিলের আগে যাদেরকে কিতাব দেওয়া হয়েছিল। ইবন কাসীর তাদের বলেন আহলে কিতাবের আল্লাহভক্ত আলেম। আয়াতে কারও নাম নেই। তারা কারা ছিল, সে বিষয়ের বর্ণনাগুলো আছে ২৮:৫১ ও ২৮:৫৪ আয়াতের আলোচনায়। এখানে পড়া তাফসীরগুলোর কোনোটিই নবী ﷺ-এর কোনো হাদীস দিয়ে এ আয়াতের ব্যাখ্যা করেনি। এই আলোচনা থাকবে জবাবটি নিয়েই, বিশেষ করে তার শেষ অংশ নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Listening to Assent",
+          "bn": "শোনা থেকে মেনে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "The verse mentions a recitation and a reply. As-Sa'di fills in what lies between them: they listened to it attentively and yielded to it, and then they spoke. On his reading the words come out of attention and surrender. The reply opens with amanna bihi, we have believed in it, and the glosses on it are close but not identical. At-Tabari has them say: we have affirmed it as true. Al-Qurtubi has: we have affirmed what is in it, so the assent reaches the contents and not only the Book as a whole.",
+            "bn": "আয়াতে আছে একটি তিলাওয়াত আর একটি জবাব। এ দুইয়ের মাঝখানে কী ঘটল, সা'দী তা বলে দেন: তারা মন দিয়ে শুনল, নত হলো, তারপর মুখ খুলল। অর্থাৎ কথাগুলো এসেছে মনোযোগ আর সমর্পণ থেকে। জবাবের শুরু আমান্না বিহী দিয়ে: আমরা এতে ঈমান এনেছি। এ কথার ব্যাখ্যাগুলো কাছাকাছি, তবে হুবহু এক নয়। তাবারীর ব্যাখ্যায় তারা বলছে: আমরা একে সত্য বলে মেনেছি। কুরতুবীর ব্যাখ্যায়: এতে যা আছে, আমরা তা সত্য বলে মেনেছি। তাহলে স্বীকৃতিটা শুধু গোটা কিতাবের নয়, ভেতরের কথাগুলোরও।"
+          },
+          {
+            "en": "Al-Muyassar adds a second verb: we have affirmed it and acted by what it contains. Placed after the other two, it completes a movement from the Book, to what the Book says, to what a person does about it. That order is this page's own arrangement; none of the three commentaries presents it as a sequence. Still, on al-Muyassar's gloss the reply is not complete when the sentence ends.",
+            "bn": "মুয়াসসার আরেকটি ক্রিয়া যোগ করে: আমরা একে সত্য বলে মেনেছি এবং এতে যা আছে সে অনুযায়ী আমল করেছি। আগের দুটির পরে একে রাখলে দেখা যায়, কথা এগোচ্ছে কিতাব থেকে তার বক্তব্যে, আর বক্তব্য থেকে মানুষের কাজে। এই সাজানোটা এই আলোচনার নিজের; তিনটি তাফসীরের কোনোটিই একে ধারাবাহিক ধাপ হিসেবে দেখায়নি। তবে মুয়াসসারের ব্যাখ্যা ধরলে, বাক্য ফুরালেই জবাব ফুরায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reasons for Calling It True",
+          "bn": "সত্য বলার পেছনের কারণ"
+        },
+        "p": [
+          {
+            "en": "Then they say why: it is the truth from our Lord. At-Tabari takes this simply, that it came down from their Lord. As-Sa'di says what made it the truth for them, and gives three grounds. It agreed with what the messengers had brought. It matched what was mentioned in the Books. And it held truthful reports, with commands and prohibitions that accord with the utmost wisdom. The first two are comparisons, and they need someone who already knows an earlier revelation. The third is open to any careful reader, whatever he has or has not read before.",
+            "bn": "এরপর তারা কারণ বলে: এ আমাদের রবের পক্ষ থেকে সত্য। তাবারী সহজভাবে নেন, এটি তাদের রবের কাছ থেকে নাযিল হয়েছে। কিন্তু তারা তা বুঝল কী দেখে? সা'দী তিনটি কারণ দেন। রাসূলগণ যা এনেছিলেন, এর সঙ্গে তার মিল আছে। কিতাবগুলোতে যা উল্লেখ আছে, এ তার সঙ্গে মিলে যায়। আর এতে আছে সত্য সংবাদ, আছে এমন আদেশ-নিষেধ যা পরিপূর্ণ হিকমতের সঙ্গে মানানসই। প্রথম দুটি মিলিয়ে দেখার ব্যাপার, তাই আগের কোনো ওহী জানা থাকা লাগে। তৃতীয়টি যেকোনো মনোযোগী পাঠকের জন্য খোলা, আগে তার কিছু পড়া থাকুক বা না থাকুক।"
+          },
+          {
+            "en": "Al-Baghawi gives one reason, and it is concrete: mention of the Prophet ﷺ was written with them in the Torah and the Gospel. The reflection on 7:157 takes up that subject. Ibn Kathir lists no reasons, but among the verses he sets beside this one is 5:83, with its phrase about what people recognised of the truth; the reflection on that verse tells the scene. Read next to as-Sa'di's grounds, both notes sit closest to his first two. The reply comes from people who had something with which to compare what they were hearing.",
+            "bn": "বাগাভী দেন একটিমাত্র কারণ, আর তা খুব নির্দিষ্ট: তাওরাত ও ইনজীলে নবী ﷺ-এর উল্লেখ তাদের কাছে লেখা ছিল। সে প্রসঙ্গের আলোচনা আছে ৭:১৫৭ আয়াতে। ইবন কাসীর কারণের কোনো তালিকা দেন না। তবে এ আয়াতের পাশে তিনি যেসব আয়াত রাখেন, তার একটি ৫:৮৩, যেখানে মানুষের সত্যকে চিনতে পারার কথা আছে। সেই দৃশ্যের বিবরণ আছে ওই আয়াতের আলোচনায়। সা'দীর কারণগুলোর পাশে রাখলে এ দুটি কথা তাঁর প্রথম দুই কারণেরই সবচেয়ে কাছাকাছি। জবাবটি এসেছে এমন মানুষের কাছ থেকে, যা শুনছে তা মিলিয়ে দেখার মতো কিছু যাদের হাতে আগেই ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What 'Before It' Points To",
+          "bn": "‘এর আগে’ মানে কিসের আগে"
+        },
+        "p": [
+          {
+            "en": "The last part of the reply turns on a small phrase, min qablihi, before it. Before what? At-Tabari says before this Qur'an came down, and Ibn Kathir and al-Baghawi likewise say before the Qur'an. Al-Qurtubi leaves two possibilities open: before its descent, or before the sending of Muhammad ﷺ. He joins them with an or and does not choose. The first dates their earlier faith from the Book, the second from the Messenger who brought it. The same phrase describes them in 28:52, where the Scripture was given to them before it.",
+            "bn": "জবাবের শেষ অংশ দাঁড়িয়ে আছে ছোট্ট একটি কথার উপর: মিন কাবলিহী, এর আগে। কিসের আগে? তাবারী বলেন, এই কুরআন নাযিলের আগে। ইবন কাসীর ও বাগাভীও বলেন, কুরআনের আগে। কুরতুবী দুটি সম্ভাবনা খোলা রাখেন: কুরআন নাযিলের আগে, অথবা মুহাম্মাদ ﷺ-কে পাঠানোর আগে। মাঝখানে তিনি বসান ‘অথবা’, কোনোটি বেছে নেন না। প্রথমটিতে তাদের আগের ঈমানের সময় মাপা হয় কিতাব দিয়ে, দ্বিতীয়টিতে সেই কিতাব নিয়ে আসা রাসূলকে দিয়ে। ২৮:৫২ আয়াতেও তাদের পরিচয়ে একই কথা আছে: এর আগে যাদেরকে কিতাব দেওয়া হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Muslims They Had Been",
+          "bn": "কোন অর্থে তারা মুসলিম ছিল"
+        },
+        "p": [
+          {
+            "en": "What could it mean to be Muslims before the Qur'an? At-Tabari answers from their Books. They believed in what the prophets had brought before our Prophet Muhammad ﷺ came, and in the Books given to them. Those Books carried his description, so they affirmed him, his being sent and his Book before the Qur'an came down. That, he says, is why they said it. On this reading their earlier faith was already turned toward something still to come, and the recitation reached people who had already affirmed it.",
+            "bn": "কুরআন আসার আগেই মুসলিম, এ কথার মানে কী? তাবারী উত্তর দেন তাদের কিতাব থেকে। আমাদের নবী মুহাম্মাদ ﷺ আসার আগে নবীগণ যা এনেছিলেন, আর তাদের যে কিতাব দেওয়া হয়েছিল, তারা তাতে ঈমান রাখত। সেই কিতাবে তাঁর গুণের বর্ণনা ছিল। তাই কুরআন নাযিলের আগেই তারা তাঁকে, তাঁর প্রেরিত হওয়াকে এবং তাঁর কিতাবকে সত্য বলে মানত। তাবারী বলেন, এ কারণেই তারা কথাটা বলেছে। এই ব্যাখ্যায় তাদের আগের ঈমান সামনের দিকেই মুখ করে ছিল। তিলাওয়াত পৌঁছাল এমন মানুষের কাছে, যারা একে আগেই সত্য বলে মেনেছিল।"
+          },
+          {
+            "en": "Others explain the word through their relation to Allah. Ibn Kathir: affirming His oneness, sincere to Him, responding to Him. Al-Muyassar: Muslims who affirmed His oneness. Al-Qurtubi records two senses side by side, that they affirmed the oneness of Allah, or that they believed Muhammad ﷺ would be sent and the Qur'an sent down to him. Al-Baghawi holds both in a single sentence: they were sincere to Allah in affirming His oneness, and they believed that Muhammad ﷺ is a true prophet.",
+            "bn": "অন্যেরা শব্দটি ব্যাখ্যা করেন আল্লাহর সঙ্গে তাদের সম্পর্ক দিয়ে। ইবন কাসীর বলেন, তারা ছিল আল্লাহর একত্বে বিশ্বাসী, তাঁর প্রতি একনিষ্ঠ, তাঁর ডাকে সাড়া দেওয়া মানুষ। মুয়াসসার বলে, তারা ছিল তাওহীদে বিশ্বাসী মুসলিম। কুরতুবী দুটি অর্থ পাশাপাশি রাখেন। হয় তারা আল্লাহকে এক বলে মানত, অথবা তারা বিশ্বাস করত যে মুহাম্মাদ ﷺ-কে পাঠানো হবে এবং তাঁর উপর কুরআন নাযিল হবে। বাগাভী এক বাক্যেই দুটো ধরেন: তারা তাওহীদে আল্লাহর প্রতি একনিষ্ঠ ছিল, আর মুহাম্মাদ ﷺ যে সত্য নবী, তাতে তাদের ঈমান ছিল।"
+          },
+          {
+            "en": "So one reading looks up, to the One they worshipped, and the other looks ahead, to the prophet they expected. None of these commentators calls another's reading wrong, and this page gives no verdict either. It is worth noticing what both readings share. Each explains the word by faith, by what these people held to be true about Allah and about what He would send. Neither explains it by ancestry, or by the group they had been counted in.",
+            "bn": "একটি ব্যাখ্যার দৃষ্টি উপরে, যাঁর ইবাদত তারা করত তাঁর দিকে। অন্যটির দৃষ্টি সামনে, যে নবীর আসার কথা তারা জানত তাঁর দিকে। এঁদের কেউ অন্যের ব্যাখ্যাকে ভুল বলেননি, এই আলোচনাও কোনো রায় দিচ্ছে না। তবে দুই ব্যাখ্যার মিলটুকু চোখে পড়ার মতো। দুটোই শব্দটিকে বোঝায় ঈমান দিয়ে: আল্লাহ সম্পর্কে আর তিনি যা পাঠাবেন সে সম্পর্কে তারা কী সত্য বলে মানত। বংশ দিয়ে নয়, কোন দলে তাদের গোনা হতো তা দিয়েও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Description or a Title",
+          "bn": "গুণের কথা, নাকি উপাধি"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an raises a question the others leave alone. Is the word Muslim restricted to the community of Muhammad ﷺ, or common to all the communities before it? It sees two ways to hear this verse. Taken literally, as submissive or obedient, the word refers to the faith these people already had in the Qur'an and the Prophet ﷺ because of their own books. Taken as the name by which this community is known, the verse would show that the name is not this community's alone, but belongs to the communities of all the prophets.",
+            "bn": "মাআরিফুল কুরআন এমন এক প্রশ্ন তোলে, যা অন্যেরা তোলেননি। মুসলিম শব্দটি কি শুধু মুহাম্মাদ ﷺ-এর উম্মাহর জন্য, নাকি আগের সব উম্মাহর জন্যও? আয়াতটি তাহলে দুইভাবে শোনা যায়। শব্দটিকে আভিধানিক অর্থে, অর্থাৎ অনুগত বা সমর্পিত অর্থে নিলে এখানে বোঝানো হচ্ছে সেই ঈমান, যা নিজেদের কিতাবের কারণে কুরআন ও নবী ﷺ-এর প্রতি তাদের আগেই ছিল। আর যে নামে এই উম্মাহ পরিচিত, সেই নাম হিসেবে নিলে আয়াতটি দেখাবে যে নামটি একা এই উম্মাহর নয়, সব নবীর উম্মাহই এর অংশীদার।"
+          },
+          {
+            "en": "Against that second conclusion Ma'arif sets some verses that suggest the name is special to this community, and its example is 22:78, He named you Muslims. It says that as-Suyuti favoured this argument and wrote a book in support of it. He therefore read the present verse in another way: we were ready and prepared to accept Islam even before. On his reading the speakers are describing their readiness, not a title they had already carried. Who is meant by He in 22:78 is a separate dispute, and the reflection on that verse sets out both sides.",
+            "bn": "দ্বিতীয় সিদ্ধান্তটির বিপরীতে মাআরিফ এমন কিছু আয়াতের কথা বলে, যা থেকে মনে হয় নামটি এই উম্মাহরই বিশেষ নাম। উদাহরণ হিসেবে আনে ২২:৭৮ আয়াত: তিনি তোমাদের নাম রেখেছেন মুসলিম। মাআরিফ জানায়, সুয়ূতী এই যুক্তির পক্ষে ছিলেন এবং এর সমর্থনে একটি বইও লিখেছেন। তাই এ আয়াতটি তিনি পড়েন অন্যভাবে: আমরা আগে থেকেই ইসলাম গ্রহণের জন্য তৈরি ও প্রস্তুত ছিলাম। এই ব্যাখ্যায় তারা নিজেদের প্রস্তুতির কথা বলছে, আগে থেকে পাওয়া কোনো উপাধির কথা নয়। ২২:৭৮ আয়াতে ‘তিনি’ কে, তা আলাদা এক মতভেদ। ওই আয়াতের আলোচনায় দুই পক্ষের কথাই আছে।"
+          },
+          {
+            "en": "Ma'arif then says that, looked at deeply, the two positions do not conflict. In its literal sense Islam can be the shared quality of the religion of all the prophets, and at the same time the special title of the community of Muhammad ﷺ. It offers a comparison. Within this community Siddiq and Faruq are titles exclusive to Abu Bakr and 'Umar (RA), yet as descriptions the words can apply to others who fit their meaning. That reconciliation is Ma'arif's own. This page reports it beside as-Suyuti's reading and does not rule between them.",
+            "bn": "এরপর মাআরিফ বলে, গভীরভাবে দেখলে দুই মতে কোনো বিরোধ নেই। আভিধানিক অর্থে ইসলাম সব নবীর দ্বীনের সাধারণ গুণ হতে পারে, আবার একই সঙ্গে মুহাম্মাদ ﷺ-এর উম্মাহর বিশেষ উপাধিও হতে পারে। একটি তুলনাও দেয়। এই উম্মাহর ভেতরে সিদ্দীক ও ফারূক শুধু আবু বকর ও উমর (রাঃ)-এরই উপাধি। কিন্তু গুণ হিসেবে শব্দ দুটি এমন অন্য কারও বেলায়ও বলা যায়, যার মধ্যে সেই অর্থ পাওয়া যায়। এই সমন্বয় মাআরিফের নিজের। এই আলোচনা সুয়ূতীর ব্যাখ্যার পাশে একে তুলে ধরছে, দুইয়ের মধ্যে কোনো রায় দিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word on Earlier Lips",
+          "bn": "আগের যুগের মুখেও এই শব্দ"
+        },
+        "p": [
+          {
+            "en": "The Qur'an itself puts the word on earlier lips. Nuh (AS) says in 10:72 that he was commanded to be of the Muslims. Musa (AS) tells his people in 10:84 to rely on Allah, if they are Muslims. Yusuf (AS) asks in 12:101 to die a Muslim. The disciples of 'Isa (AS) ask in 3:52 for witness that they are Muslims. Gathering these four verses is this page's own link; the commentaries read here do not list them under 28:53. They fit the wider, descriptive sense that Ma'arif allows, and they leave its discussion of the title where it stands.",
+            "bn": "কুরআন নিজেই আগের যুগের মানুষের মুখে এই শব্দ শুনিয়েছে। ১০:৭২ আয়াতে নূহ (আঃ) বলেন, তাঁকে মুসলিমদের একজন হতে আদেশ করা হয়েছে। ১০:৮৪ আয়াতে মূসা (আঃ) নিজের জাতিকে বলেন, মুসলিম হয়ে থাকলে আল্লাহর উপরই ভরসা করো। ১২:১০১ আয়াতে ইউসুফ (আঃ) চান মুসলিম অবস্থায় মৃত্যু। ৩:৫২ আয়াতে ঈসা (আঃ)-এর হাওয়ারীরা সাক্ষী থাকতে বলেন যে তাঁরা মুসলিম। এই চারটি আয়াতকে একসঙ্গে আনা এই আলোচনার নিজের সংযোগ; এখানে পড়া তাফসীরগুলো ২৮:৫৩ আয়াতের ব্যাখ্যায় এগুলোর উল্লেখ করেনি। মাআরিফ শব্দটির যে ব্যাপক, গুণবাচক অর্থ মেনে নেয়, এগুলো তার সঙ্গে মেলে। উপাধি নিয়ে তার আলোচনা এতে যেমন ছিল তেমনই থাকে।"
+          },
+          {
+            "en": "Al-Muyassar closes its comment on this verse with the principle beneath all this: the religion of Allah is one, and it is Islam. A narration in Sahih al-Bukhari (3443), which none of these commentaries attaches to the verse, has the same theme, that the prophets are like brothers through one father and share one religion. Its wording is given in the reflection on 42:13, and the one on 5:48 explains how one religion went with differing laws. Seen this way, the speakers have not changed their Lord. They have taken the next step on a road they were already walking.",
+            "bn": "এ আয়াতের ব্যাখ্যা মুয়াসসার শেষ করে সেই মূলনীতি দিয়ে, যা এসব কথার নিচে আছে: আল্লাহর দ্বীন একটাই, আর তা ইসলাম। সহীহ বুখারীর (৩৪৪৩) একটি হাদীসের বিষয়ও তা-ই, যদিও এই তাফসীরগুলোর কোনোটি একে এ আয়াতের সঙ্গে জোড়েনি। তার সারকথা, নবীগণ যেন এক পিতার সূত্রে ভাই, আর তাঁদের দ্বীন এক। হাদীসের পুরো কথা আছে ৪২:১৩ আয়াতের আলোচনায়। আর এক দ্বীনের সঙ্গে ভিন্ন ভিন্ন শরীয়ত কীভাবে ছিল, তার ব্যাখ্যা আছে ৫:৪৮ আয়াতের আলোচনায়। এভাবে দেখলে এরা রব বদলায়নি। যে পথে হাঁটছিল, সেই পথেই পরের কদমটা ফেলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Testimony That Carries Weight",
+          "bn": "যে সাক্ষ্যের ওজন আছে"
+        },
+        "p": [
+          {
+            "en": "Why does the Qur'an let us hear these people at all? As-Sa'di says that theirs is the testimony that is of use and theirs the word that benefits, because they say what they say only from knowledge and insight. They know the field, and they know the Books. He cites 17:107, on those given knowledge before it who fall down in prostration when it is recited to them. Rejection, he adds, does not even show that there is a doubt, let alone a proof, when it comes from someone who does not know the matter or who feigns not to know it.",
+            "bn": "কুরআন আমাদেরকে এদের কথা শোনায় কেন? সা'দী বলেন, এদের সাক্ষ্যই কাজে লাগে, এদের কথাই উপকার দেয়। কারণ এরা যা বলে, জ্ঞান ও অন্তর্দৃষ্টি থেকেই বলে। এ বিষয় এরা জানে, কিতাবও এরা জানে। তিনি ১৭:১০৭ আয়াত আনেন, যেখানে আগে জ্ঞান পাওয়া মানুষেরা কুরআন পড়া হলে সিজদায় লুটিয়ে পড়ে। তিনি আরও বলেন, যে বিষয়টা জানে না, কিংবা জেনেও না জানার ভান করে, তার প্রত্যাখ্যান থেকে কোনো সংশয়ই প্রমাণ হয় না, দলিল তো দূরের কথা।"
+          },
+          {
+            "en": "That is a rule for weighing testimony, not a licence to sort our neighbours. The verse praises particular people for what they heard and said. It gives no verdict on any Jewish or Christian person or community living today, and it permits no contempt, pressure or harm toward anyone. Nor does it tell us who around us has not understood and who has understood and turned away; that knowledge is not ours. Three verses later, 28:56 tells the Prophet ﷺ himself that he does not guide whom he loves. Allah guides whom He wills, and He knows best who is guided.",
+            "bn": "এটি সাক্ষ্য যাচাইয়ের নিয়ম, আশপাশের মানুষকে ভাগ করার ছাড়পত্র নয়। আয়াতটি নির্দিষ্ট কিছু মানুষের প্রশংসা করে, তারা যা শুনেছে আর যা বলেছে তার জন্য। আজকের কোনো ইহুদি বা খ্রিস্টান ব্যক্তি বা সম্প্রদায়ের উপর এ আয়াত কোনো রায় দেয় না। কাউকে তুচ্ছ করা, চাপ দেওয়া বা কষ্ট দেওয়ার অনুমতিও দেয় না। আমাদের চারপাশে কে বোঝেনি আর কে বুঝেও সরে গেছে, তা-ও বলে দেয় না। সেই জ্ঞান আমাদের নেই। তিনটি আয়াত পরে ২৮:৫৬ স্বয়ং নবী ﷺ-কে বলছে, আপনি যাকে ভালোবাসেন তাকে হিদায়াত দিতে পারেন না। আল্লাহ যাকে চান হিদায়াত দেন, আর কারা হিদায়াতপ্রাপ্ত তা তিনিই ভালো জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Being Ready for the Next Verse",
+          "bn": "পরের আয়াতের জন্য তৈরি থাকা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di hears a cause inside the closing words. Because we were Muslims before it, he has them say, we stayed firm on the faith Allah had favoured us with, and so we affirmed this Qur'an; we believed in the first Book and in the last. Two things stand out. The earlier faith did not make them defensive. It kept them steady long enough to take in more. And they do not present that steadiness as their own cleverness. In his paraphrase it is a favour from Allah, received before the recitation began.",
+            "bn": "আয়াতের শেষ কথাটির ভেতরে সা'দী একটি কারণ শুনতে পান। তাঁর ব্যাখ্যায় তারা যেন বলছে: এর আগে আমরা মুসলিম ছিলাম, তাই আল্লাহ অনুগ্রহ করে যে ঈমান দিয়েছিলেন তাতে অটল থেকেছি, আর সে কারণেই এই কুরআনকে সত্য বলে মেনেছি। প্রথম কিতাবেও ঈমান এনেছি, শেষ কিতাবেও। দুটি বিষয় চোখে পড়ে। আগের ঈমান তাদের আত্মরক্ষায় ব্যস্ত করে তোলেনি, বরং স্থির রেখেছে, যাতে আরও সত্য গ্রহণ করতে পারে। আর এই স্থিরতাকে তারা নিজের বুদ্ধির ফল বলে দেখায় না। সা'দীর ব্যাখ্যায় তা আল্লাহর অনুগ্রহ, তিলাওয়াত শুরু হওয়ার আগেই পাওয়া।"
+          },
+          {
+            "en": "Many readers of this page have never lived a day before the Qur'an. For us the question shifts: what was I before today's recitation? If I have been submitting to Allah in prayer, in fasting, in what I refuse to earn, it should show in how I receive the next verse that asks something of me. Al-Muyassar's gloss gives a plain exercise. When a passage is recited, say inwardly that it is the truth from my Lord, then choose one thing in it to act on before the day ends.",
+            "bn": "এই লেখার অনেক পাঠকের জীবনে কুরআনের আগের কোনো দিন নেই। তাই আমাদের জন্য প্রশ্নটা একটু বদলে যায়: আজকের তিলাওয়াতের আগে আমি কী ছিলাম? নামাযে, রোযায়, যে রোজগার আমি ফিরিয়ে দিই তাতে যদি সত্যিই আল্লাহর কাছে সমর্পিত থাকি, তবে তার ছাপ পড়বে পরের আয়াতটি গ্রহণ করার মধ্যে, যে আয়াত আমার কাছে কিছু চায়। মুয়াসসারের ব্যাখ্যা থেকে সহজ এক অনুশীলন পাওয়া যায়। কোনো অংশ পড়া হলে মনে মনে বলুন, এ আমার রবের পক্ষ থেকে সত্য। তারপর তার একটি কথা বেছে নিন, দিন শেষ হওয়ার আগেই যা আমলে আনবেন।"
+          }
+        ]
+      }
+    ]
+  },
   "28:54": {
     "sections": [
       {

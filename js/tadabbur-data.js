@@ -69063,6 +69063,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your patience have an address: hold on for your Lord's sake, in duty, in giving and under hurt, and it will not depend on who notices.",
     "lessonBn": "সবর কার জন্য, তা আগে ঠিক করে নিন। দায়িত্বে, দানে আর কষ্টে রবের জন্য টিকে থাকুন, তাহলে কে দেখল আর কে দেখল না, তার উপর আপনার সবর নির্ভর করবে না।"
+  },
+  "28:53": {
+    "reflectionEn": "The recitation reaches them, and their answer is short. We have believed in it. It is the truth from our Lord. We had submitted to Him even before it came. There is no wounded pride here, no complaint that something new asks them to think again. They held an earlier Scripture, and what they had learned from it made them quicker to say yes, because they knew whose voice they had been listening for. Submission, for them, was never loyalty to their own past. It was readiness for whatever their Lord would send. I have been hearing these verses for years. When one of them corrects me, does my long familiarity make me quicker to accept it, or better at explaining why it means somebody else?",
+    "reflectionBn": "তিলাওয়াত তাদের কানে পৌঁছায়, আর তাদের জবাবটা ছোট। আমরা এতে ঈমান এনেছি। এ আমাদের রবের পক্ষ থেকে সত্য। এ আসার আগেও আমরা তাঁর কাছে সমর্পিত ছিলাম। কোনো আহত অহংকার নেই, নতুন কিছু এসে আবার ভাবতে বলছে বলে কোনো অভিযোগও নেই। তাদের হাতে আগের কিতাব ছিল। সেখান থেকে যা শিখেছিল, তা-ই তাদের দ্রুত হ্যাঁ বলতে সাহায্য করেছে, কারণ কার কথার অপেক্ষায় আছে তা তারা জানত। সমর্পণ মানে তাদের কাছে নিজের অতীত আঁকড়ে থাকা ছিল না। রব যা পাঠাবেন, তার জন্য তৈরি থাকাই ছিল সমর্পণ। আমি তো বছরের পর বছর এসব আয়াত শুনছি। কোনো আয়াত যখন আমার ভুল ধরিয়ে দেয়, এত দিনের চেনাজানা কি আমাকে তা মানতে এগিয়ে দেয়, নাকি কথাটা অন্য কারও জন্য, এই ব্যাখ্যা দিতে পাকা করে তোলে?",
+    "pointsEn": [
+      "When a verse I know well is recited, do I still answer it in my heart, or has it become a familiar sound?",
+      "Which part of the Qur'an do I accept as true but have not yet begun to live by?",
+      "What have I learned over the years that should make me quicker to accept correction, and has it?",
+      "If someone asked why I believe this is the truth from my Lord, what could I say from knowledge and not only from habit?",
+      "Can I be glad when someone from a very different background recognises the truth, without using them to look down on others?"
+    ],
+    "pointsBn": [
+      "খুব চেনা কোনো আয়াত পড়া হলে আমি কি এখনো মনে মনে তার জবাব দিই, নাকি তা শুধু পরিচিত সুর হয়ে গেছে?",
+      "কুরআনের কোন কথাটা আমি সত্য বলে মানি, অথচ এখনো সে অনুযায়ী চলা শুরু করিনি?",
+      "এত বছরে যা শিখেছি, তাতে ভুল ধরিয়ে দিলে আমার আরও সহজে মেনে নেওয়ার কথা। তা কি হয়েছে?",
+      "কেউ যদি জানতে চায়, এ যে আমার রবের পক্ষ থেকে সত্য তা আমি কেন বিশ্বাস করি, শুধু অভ্যাস থেকে নয়, জেনে-বুঝে কী বলতে পারব?",
+      "একেবারে ভিন্ন পরিবেশের কেউ সত্যকে চিনে নিলে আমি কি খুশি হতে পারি, তাকে দেখিয়ে অন্যদের ছোট না করে?"
+    ],
+    "lessonEn": "Let what you already know of Allah make you quicker to accept what He says next. When His words are recited, answer with belief, and then with a deed.",
+    "lessonBn": "আল্লাহ সম্পর্কে যা জানেন, তা যেন তাঁর পরের কথাটি মানতে আপনাকে আরও এগিয়ে দেয়। তাঁর বাণী পড়া হলে জবাব দিন ঈমান দিয়ে, তারপর আমল দিয়ে।"
   }
 };
 
