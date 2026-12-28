@@ -4503,6 +4503,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:61": {
+    "sections": [
+      {
+        "h": {
+          "en": "Each in the Other's Sight",
+          "bn": "দুই দল চোখাচোখি"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma tara'a al-jam'an: and when the two gatherings saw each other. Al-Qurtubi notes that the verb tara'a is on the pattern tafa'ul, from ru'yah, seeing, and he explains the scene it draws: the two gatherings came face to face, so that each party could see the other. Al-Baghawi says the same in nearly the same words. Ibn Kathir and as-Sa'di say simply that each of the two saw its counterpart, and at-Tabari uses a verb of mutual looking, tanazara. The seeing runs in both directions.",
+            "bn": "ফালাম্মা তারাআল জাম'আন: তারপর যখন দুই দল একে অন্যকে দেখল। কুরতুবী বলেন, তারাআ ক্রিয়াটি এসেছে রু'ইয়াহ থেকে, যার মানে দেখা, আর এর গঠন তাফাউল। দৃশ্যটাও তিনি খুলে বলেন: দুই দল এমনভাবে মুখোমুখি হলো যে প্রত্যেকে অপরকে দেখতে পাচ্ছিল। বাগাভীর কথাও প্রায় হুবহু এক। ইবন কাসীর ও সা'দী সোজাসুজি বলেন, প্রত্যেক দল তার বিপরীত দলকে দেখল। তাবারী বেছে নেন তানাযারা, অর্থাৎ পরস্পরের দিকে তাকানো। দেখাটা তাই দুই দিক থেকেই।"
+          },
+          {
+            "en": "At-Tabari names the two sides: the gathering of Musa (AS), who are the Children of Israel, and the gathering of Pharaoh, who are the Copts. The verse itself puts both under one dual noun, al-jam'an. In 26:54 Pharaoh's side had called these people a small band, and in 26:56 it had called itself a host on its guard. Here no size is set beside either of them. And although both sides see, only one is heard. The verse passes over whatever the army said and keeps the words of the people it was chasing.",
+            "bn": "দল দুটির পরিচয় দেন তাবারী। একটি মূসা (আঃ)-এর দল, অর্থাৎ বনী ইসরাঈল। অন্যটি ফেরাউনের দল, অর্থাৎ কিবতিরা। আয়াত কিন্তু দুটিকেই ধরেছে এক দ্বিবচন শব্দে, আল-জাম'আন। ২৬:৫৪ আয়াতে ফেরাউনের পক্ষ এই মানুষগুলোকে বলেছিল ছোট্ট এক দল, আর ২৬:৫৬ আয়াতে নিজেদের বলেছিল সদা সতর্ক এক বাহিনী। এখানে কারও পাশেই কোনো মাপ বসানো নেই। দেখছে দুই দলই, অথচ শোনা যাচ্ছে শুধু এক দলের কথা। বাহিনী কী বলেছিল, আয়াত তা এড়িয়ে যায়। রেখে দেয় তাদের কথা, যাদের পেছনে ধাওয়া চলছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Being Caught Meant",
+          "bn": "ধরা পড়া মানে কী"
+        },
+        "p": [
+          {
+            "en": "Inna la-mudrakun: we are surely overtaken. The cry is short, and it does not say by whom or to what end. The commentators fill that in. At-Tabari explains the word as la-mulhaqun, we are caught up with, and goes on in the people's voice: now Pharaoh and his soldiers will reach us and kill us. Al-Muyassar has them say that Pharaoh's gathering is overtaking us and destroying us. For both, more is at stake than a lost race or a forced return. The people on the shore are speaking about their deaths.",
+            "bn": "ইন্না লামুদরাকূন: আমরা তো ধরা পড়েই গেলাম। ছোট্ট এক চিৎকার। কে ধরবে, ধরে কী করবে, তা এতে বলা নেই। সেটুকু পূরণ করেন তাফসীরকারেরা। তাবারী শব্দটার অর্থ করেন লামুলহাকূন, আমাদের নাগাল পেয়ে গেল। তারপর তাদের মুখেই বলেন: এখনই ফেরাউন আর তার সৈন্যরা আমাদের ধরে ফেলবে, আমাদের মেরে ফেলবে। মুয়াসসারে তাদের কথাটা এমন: ফেরাউনের দল আমাদের ধরে ফেলছে, আমাদের ধ্বংস করে দিচ্ছে। দুজনের কাছেই ব্যাপারটা দৌড়ে হেরে যাওয়া বা ফিরে যেতে বাধ্য হওয়ার চেয়ে অনেক বড়। তীরে দাঁড়ানো মানুষগুলো নিজেদের মৃত্যুর কথা বলছে।"
+          },
+          {
+            "en": "Al-Baghawi and al-Qurtubi hear helplessness in it too. Al-Baghawi: Pharaoh's people will overtake us, and we have no strength against them. Al-Qurtubi: the enemy has come near us, and we have no strength against him. The timing shifts a little between the texts. For al-Baghawi the catching is still to come; for al-Qurtubi the enemy is near; Ibn Kathir writes that Pharaoh and his soldiers had already reached them. The next verse denies the outcome they feared, and the reflection on 6:103 shows how al-Baghawi used this scene to separate seeing from overtaking.",
+            "bn": "বাগাভী ও কুরতুবী এ কথায় অসহায়ত্বও শোনেন। বাগাভীর ভাষায়: ফেরাউনের লোকেরা আমাদের ধরে ফেলবে, আর তাদের সঙ্গে পেরে ওঠার শক্তি আমাদের নেই। কুরতুবীর ভাষায়: শত্রু আমাদের কাছে এসে গেছে, আর তার সঙ্গে পেরে ওঠার শক্তি আমাদের নেই। সময়টা একেক জনের কথায় একটু একেক রকম। বাগাভীর কাছে ধরা পড়া এখনো বাকি। কুরতুবীর কাছে শত্রু কাছাকাছি। আর ইবন কাসীর লেখেন, ফেরাউন তার সৈন্যদের নিয়ে ততক্ষণে তাদের নাগাল পেয়ে গেছে। তারা যে পরিণতির ভয় করছিল, পরের আয়াত সেটাই নাকচ করে। দেখা আর নাগাল পাওয়া যে এক নয়, এ দৃশ্য দিয়ে বাগাভী তা কীভাবে বুঝিয়েছেন, সে কথা আছে ৬:১০৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Water Ahead, Pharaoh Behind",
+          "bn": "সামনে পানি, পেছনে ফেরাউন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains the cry by the ground it was spoken on. Their march had brought them to the edge of the sea, which he names as the sea of al-Qulzum, the Red Sea in the English abridgement of his work. The sea was now in front of them, and Pharaoh had reached them with his soldiers. Ma'arif al-Qur'an, which speaks of a river rather than a sea, weighs the position in the same way: water before them, an enormous army behind them, and little doubt that they would be caught.",
+            "bn": "কথাটা কেন মুখে এল, ইবন কাসীর তা বোঝান জায়গাটা দেখিয়ে। চলতে চলতে তারা সমুদ্রের কিনারায় এসে ঠেকেছিল। তিনি এর নাম বলেন কুলযুম সাগর, তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে যা লোহিত সাগর। সামনে তখন সমুদ্র, আর ফেরাউন সৈন্য নিয়ে তাদের কাছে পৌঁছে গেছে। মাআরিফুল কুরআন সমুদ্রের বদলে নদীর কথা বলে, তবে অবস্থাটা মাপে একইভাবে: সামনে পানি, পেছনে বিশাল বাহিনী, ধরা পড়া নিয়ে সন্দেহ প্রায় ছিল না।"
+          },
+          {
+            "en": "At-Tabari carries early reports that draw the same trap. In as-Suddi's, the people say it themselves: the sea is in front of us and Pharaoh is behind us. In one from Ibn 'Abbas (RA), through Shahr ibn Hawshab, a storm wind rises as Musa (AS) reaches the sea, and his companions look back at the wind and ahead at the water. In another from Ibn 'Abbas (RA), through 'Ikrimah, which at-Tabari places under 7:129, they turn round and see the dust of Pharaoh's mounts. He gives no grading for any of them, and they are passed on here as reports.",
+            "bn": "একই ফাঁদের ছবি আঁকে তাবারীর আনা কয়েকটি প্রাচীন বর্ণনা। সুদ্দীর বর্ণনায় লোকেরা নিজেরাই বলে: সমুদ্র আমাদের সামনে, ফেরাউন আমাদের পেছনে। শাহর ইবন হাওশাবের সূত্রে ইবন আব্বাস (রাঃ)-এর এক বর্ণনায়, মূসা (আঃ) সমুদ্রে পৌঁছাতেই ঝোড়ো হাওয়া ওঠে। তাঁর সঙ্গীরা পেছনে তাকিয়ে দেখে সেই হাওয়া, সামনে দেখে পানি। ইকরিমার সূত্রে ইবন আব্বাস (রাঃ)-এর আরেক বর্ণনা তাবারী এনেছেন ৭:১২৯ আয়াতের অধীনে। সেখানে তারা ঘুরে তাকাতেই দেখে, ফেরাউনের বাহনগুলোর পায়ে ওড়া ধুলো। কোনোটিরই মান তিনি বলেননি। এখানেও এগুলো বর্ণনা হিসেবেই তুলে ধরা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In What Tone They Spoke",
+          "bn": "কোন সুরে বলা কথা"
+        },
+        "p": [
+          {
+            "en": "The verse says qala, they said, and leaves the tone unmarked. The commentators supply it, and they do not agree. At-Tabari passes on that the people said this to Musa (AS) because they saw an ill omen in him, and he brings that explanation from 'Abd ar-Rahman, who was asked about the verse. Heard this way, the sentence is more than fear of the army. It ties the trouble to the man who had led them out. That is passed on as what they thought; at-Tabari does not say it was true of him.",
+            "bn": "আয়াতে আছে শুধু কালা, তারা বলল। কোন সুরে বলল, তা বলা নেই। সেটা যোগ করেন তাফসীরকারেরা, আর এখানে তাঁরা একমত নন। তাবারী জানান, লোকেরা মূসা (আঃ)-কে কথাটা বলেছিল তাঁকে অশুভ লক্ষণ মনে করে। এ ব্যাখ্যা তিনি আনেন আবদুর রহমান থেকে, যাঁকে আয়াতটি নিয়ে জিজ্ঞেস করা হয়েছিল। এভাবে শুনলে বাক্যটায় বাহিনীর ভয়ের চেয়ে বেশি কিছু আছে। যিনি তাদের বের করে এনেছেন, বিপদটা তাঁর সঙ্গেই জুড়ে দেওয়া হচ্ছে। তবে এটা তাদের ধারণা হিসেবেই বর্ণিত। মূসা (আঃ) সম্পর্কে তা সত্য ছিল, এমন কথা তাবারী বলেন না।"
+          },
+          {
+            "en": "Al-Qurtubi, commenting on the next verse, stands close to this. When the Children of Israel saw a strong enemy and the sea before them, he writes, their thoughts turned bad, and they spoke to Musa (AS) by way of reproach and harshness. As-Sa'di hears a different note: they were complaining to Musa, and they were grieving. Where he retells the scene under 20:77, he quotes this same cry and adds that they were anxious and afraid. He does not mention an omen.",
+            "bn": "পরের আয়াতের ব্যাখ্যায় কুরতুবী এর কাছাকাছি কথাই বলেন। শক্তিশালী শত্রু আর সামনের সমুদ্র দেখে বনী ইসরাঈলের মনে মন্দ ধারণা এল। তখন তারা মূসা (আঃ)-এর সঙ্গে কথা বলল তিরস্কার আর রূঢ়তার সুরে। সা'দী শোনেন অন্য সুর: তারা মূসার কাছে অভিযোগ জানাচ্ছিল, আর তারা ছিল দুঃখে কাতর। ২০:৭৭ আয়াতে দৃশ্যটা আবার বলতে গিয়ে তিনি এই কথাটাই উদ্ধৃত করেন, সঙ্গে যোগ করেন যে তারা অস্থির হয়েছিল, ভয় পেয়েছিল। অশুভ লক্ষণের কথা তিনি তোলেন না।"
+          },
+          {
+            "en": "Ibn Kathir and Ma'arif al-Qur'an say nothing about the tone. One describes the shore and the army, the other says that capture looked close to certain, and both leave the sentence there. Read beside them, the words could be a plain reckoning of what anyone standing there could see. An ill omen, a reproach, a grief, or a reckoning: each has its place in the texts, and this reflection does not choose between them.",
+            "bn": "ইবন কাসীর আর মাআরিফুল কুরআনে সুরের কথা কিছুই নেই। প্রথম জন তীর আর বাহিনীর বর্ণনা দেন, অন্যটি বলে ধরা পড়া প্রায় নিশ্চিত মনে হচ্ছিল। দুটিই সেখানে থেমে যায়। এগুলোর পাশে রেখে পড়লে কথাটা হতে পারে সোজা হিসাব, সেখানে দাঁড়ালে যে কেউ যা দেখত। অশুভ লক্ষণ, তিরস্কার, দুঃখ কিংবা সোজা হিসাব: প্রতিটিরই জায়গা আছে তাফসীরে। এ আলোচনা তার কোনো একটিকে বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Older Hurt Beneath It",
+          "bn": "কথার নিচে পুরোনো ক্ষত"
+        },
+        "p": [
+          {
+            "en": "Both 'Abd ar-Rahman and as-Suddi join the cry to the words of 7:129, where the people of Musa (AS) tell him that they were harmed before he came to them and after. At-Tabari explains the two halves there. Before, Pharaoh had been killing their sons. After, once his magicians had been defeated, he meant to begin again, killing the sons and keeping the women alive. As-Suddi, in a report at-Tabari gives under both verses, finishes the thought on the shore: today Pharaoh will catch us and kill us.",
+            "bn": "আবদুর রহমান ও সুদ্দী দুজনেই এ চিৎকারের সঙ্গে আরেকটি কথা জুড়ে দেন। সেটি ৭:১২৯ আয়াতের কথা, যেখানে মূসা (আঃ)-এর লোকেরা তাঁকে বলে, আপনি আসার আগেও আমরা কষ্ট পেয়েছি, আসার পরেও। দুই অংশের ব্যাখ্যা তাবারী সেখানেই দেন। আগে ফেরাউন তাদের ছেলেদের হত্যা করত। পরে জাদুকররা হেরে গেলে সে আবার তা শুরু করতে চাইল: ছেলেদের হত্যা, নারীদের বাঁচিয়ে রাখা। তাবারী সুদ্দীর বর্ণনাটি দুই আয়াতের অধীনেই এনেছেন। সেখানে তীরে দাঁড়িয়ে কথাটা শেষ হয় এভাবে: আজ ফেরাউন আমাদের ধরে ফেলবে, মেরে ফেলবে।"
+          },
+          {
+            "en": "When that complaint was spoken is itself disputed in the commentaries on 7:129. At-Tabari first treats it as the people's answer when Musa (AS) told them to seek Allah's help and be patient, and then records, under the words it was said, that it came when the two gatherings saw each other. The report through 'Ikrimah also sets it at the sea, and al-Qurtubi mentions that setting as something narrated. As-Sa'di ties it to weariness from their long stay under Pharaoh's torment, and says nothing of the shore.",
+            "bn": "সেই অভিযোগ কখন করা হয়েছিল, ৭:১২৯ আয়াতের তাফসীরে তা নিয়েও মতভেদ আছে। তাবারী প্রথমে একে ধরেন তখনকার জবাব হিসেবে, যখন মূসা (আঃ) তাদের আল্লাহর কাছে সাহায্য চাইতে আর সবর করতে বলেছিলেন। তারপর 'বলা হয়েছে' কথাটি দিয়ে জানান, দুই দল একে অন্যকে দেখার সময়ই তা বলা। ইকরিমার সূত্রের বর্ণনাও কথাটাকে সমুদ্রের ধারে বসায়, আর কুরতুবী সেই স্থানটির কথা আনেন বর্ণিত বিষয় হিসেবে। সা'দী একে জোড়েন ফেরাউনের নির্যাতনে দীর্ঘদিন থাকার ক্লান্তির সঙ্গে, তীরের কথা তোলেন না।"
+          },
+          {
+            "en": "Either way, these were people with a memory. The army coming up behind them belonged to the ruler who had killed their children, and they knew from their own homes what he did to those in his power. A stranger looking at the same dust would have seen horsemen. They saw a return to what they had just escaped. That does not settle the tone of their words, but it does show their weight.",
+            "bn": "যা-ই হোক, এ মানুষগুলোর স্মৃতি ছিল। পেছনে যে বাহিনী এগিয়ে আসছিল, তা সেই শাসকের, যে তাদের সন্তানদের হত্যা করেছে। হাতের মুঠোয় পেলে সে কী করে, নিজেদের ঘরেই তারা তা দেখেছে। একই ধুলো দেখে অচেনা কেউ ভাবত, ঘোড়সওয়ার আসছে। তারা দেখছিল, সবে যেখান থেকে বেরিয়ে এসেছে, সেখানেই আবার ফিরে যাওয়া। এতে তাদের কথার সুর ঠিক হয়ে যায় না, তবে কথাটার ভার কতখানি ছিল তা কিছুটা বোঝা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Fear, Named and Lifted",
+          "bn": "যে ভয়, তারই অভয়"
+        },
+        "p": [
+          {
+            "en": "The pursuit had been announced. The command to leave by night, in 26:52, came with the words you will be pursued, and the reflection on that verse gathers what the commentators draw from them. This verse does not say whether anyone on the shore was thinking of that notice. Hearing at home that an army will follow is not the same as turning round to see its dust, with water at your feet.",
+            "bn": "ধাওয়ার খবর আগেই দেওয়া ছিল। ২৬:৫২ আয়াতে রাতে বেরিয়ে পড়ার হুকুমের সঙ্গেই এসেছিল, তোমাদের পিছু নেওয়া হবে। তাফসীরকারেরা এ থেকে কী বোঝেন, সে কথা ওই আয়াতের আলোচনায় আছে। তীরে দাঁড়িয়ে কারও সেই খবর মনে পড়ছিল কি না, এ আয়াত তা বলে না। তবে ঘরে বসে শোনা যে বাহিনী পিছু নেবে, আর পায়ের কাছে পানি রেখে ঘুরে তাকিয়ে সেই বাহিনীর ধুলো দেখা, দুটো কখনো সমান নয়।"
+          },
+          {
+            "en": "In 20:77 the command to strike a dry path carries the phrase la takhafu darakan, fearing no overtaking, and darak shares its root with mudrakun. Al-Qurtubi explains it as being caught by Pharaoh and his soldiers. He cites Ibn Jurayj: the companions of Musa said, here is Pharaoh, he has reached us, and here is the sea, it has come over us, and so Allah sent down these words. Al-Baghawi, under the words it is said, divides them in two: no fear that Pharaoh will overtake you from behind, nor that the sea will drown you in front.",
+            "bn": "২০:৭৭ আয়াতে শুকনো পথ তৈরির হুকুমের সঙ্গে আছে লা তাখাফু দারাকান, ধরা পড়ার ভয় থাকবে না। দারাক আর মুদরাকূন একই মূলের শব্দ। কুরতুবী এর অর্থ করেন, ফেরাউন ও তার সৈন্যদের হাতে ধরা পড়া। তিনি ইবন জুরাইজের কথা আনেন: মূসার সঙ্গীরা বলেছিল, এই যে ফেরাউন, আমাদের ধরে ফেলেছে, আর এই যে সমুদ্র, আমাদের ওপর এসে পড়েছে। তখন আল্লাহ এ কথা নাযিল করেন। বাগাভী 'বলা হয়' কথাটি দিয়ে একে দুই ভাগ করেন: পেছন থেকে ফেরাউন ধরে ফেলবে সে ভয় নেই, সামনে সমুদ্র ডুবিয়ে দেবে সে ভয়ও নেই।"
+          },
+          {
+            "en": "So the fear on the shore and the reassurance in Ta-Ha are built on the same root. What Musa (AS) said back belongs to 26:62 and is only pointed to here: at-Tabari reads his no as you will not be overtaken, and as-Sa'di says that he was making them firm. The word returns once more at 10:90, where it is Pharaoh whom the drowning overtakes, and the reflection on that verse tells that part of the story.",
+            "bn": "তীরের ভয় আর সূরা ত্ব-হার অভয়, দুটোই তাই একই মূল থেকে গড়া। মূসা (আঃ) জবাবে কী বললেন, তা ২৬:৬২ আয়াতের কথা, এখানে শুধু ইশারা থাকল। তাঁর 'কখনোই না' কথাটির অর্থ তাবারী করেন, তোমাদের ধরা হবে না। আর সা'দী বলেন, তিনি তাদের মন শক্ত করছিলেন। শব্দটা আরেকবার ফিরে আসে ১০:৯০ আয়াতে। সেখানে ডুবে যাওয়া যাকে ধরে ফেলে, সে ফেরাউন নিজে। কাহিনির সেই অংশ ওই আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Still Called His Companions",
+          "bn": "তবু মূসারই সঙ্গী"
+        },
+        "p": [
+          {
+            "en": "At the very moment it records their fear, the verse calls them ashab Musa, the companions of Musa. It does not say some of them, or those who doubted, and it adds no rebuke of its own. A few verses on, 26:65 says that Allah saved Musa and those with him, all together. Whatever the tone of their sentence, nobody is left on the shore because of it. The Qur'an keeps what they said, and then tells of their rescue.",
+            "bn": "যে মুহূর্তে তাদের ভয়ের কথা বলা হচ্ছে, ঠিক তখনই আয়াত তাদের ডাকছে আসহাবু মূসা, মূসার সঙ্গী। তাদের কেউ কেউ, কিংবা যারা সন্দেহ করেছিল, এমন কিছু বলেনি। নিজের তরফ থেকে কোনো ভর্ৎসনাও যোগ করেনি। কয়েক আয়াত পরে ২৬:৬৫ জানায়, আল্লাহ মূসাকে আর তাঁর সঙ্গে যারা ছিল সবাইকে বাঁচিয়ে দিলেন। তাদের কথায় যে সুরই শোনা যাক, সে জন্য কাউকে তীরে ফেলে আসা হয়নি। কুরআন তাদের কথাটা রেখেছে, তারপর উদ্ধারের কথাও বলেছে।"
+          },
+          {
+            "en": "Nor are they the only people of faith whose fear the Qur'an records. In 33:10, believers besieged in Madinah are reminded of the day their eyes swerved and their hearts reached their throats. In 20:67, Musa (AS) himself feels fear within him before the magicians' ropes. Set beside them, this verse gives a reader on dry land no reason to look down on people who had the sea in front of them. It reports that they were afraid. It does not call their fear disbelief.",
+            "bn": "ঈমানদারদের ভয়ের কথা কুরআনে শুধু এখানেই আসেনি। ৩৩:১০ আয়াতে মদীনায় অবরুদ্ধ মুমিনদের মনে করিয়ে দেওয়া হয় সেই দিনের কথা, যখন চোখ স্থির থাকছিল না, প্রাণ উঠে এসেছিল গলায়। ২০:৬৭ আয়াতে জাদুকরদের দড়ির সামনে মূসা (আঃ) নিজেই মনে ভয় অনুভব করেন। এগুলোর পাশে রাখলে দেখা যায়, সমুদ্রের সামনে আটকে পড়া মানুষগুলোকে ছোট করে দেখার কোনো কারণ এ আয়াত শুকনো মাটিতে দাঁড়ানো পাঠককে দেয় না। আয়াত জানায় তারা ভয় পেয়েছিল। সেই ভয়কে কুফর বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Shore, No Living Target",
+          "bn": "এক তীরের কথা, আজকের কারও নয়"
+        },
+        "p": [
+          {
+            "en": "This has to be said plainly. At-Tabari's two names, the Children of Israel and the Copts, belong to one shore on one day. The verse describes what those two gatherings saw and what one of them said. It licenses nothing against any living person or community: no one today may be called faint-hearted or ungrateful on the strength of this cry, and no one today answers for Pharaoh's army. Pharaoh and those who marched with him are judged by Allah for what they did.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। তাবারীর বলা নাম দুটি, বনী ইসরাঈল আর কিবতি, এক দিনের এক তীরের মানুষের নাম। দুই দল কী দেখেছিল আর তাদের একটি কী বলেছিল, আয়াত সেটুকুই জানায়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। এ চিৎকারের দোহাই দিয়ে আজ কাউকে ভীরু বা অকৃতজ্ঞ বলা যায় না। ফেরাউনের বাহিনীর দায়ও আজকের কারও ওপর বর্তায় না। ফেরাউন আর তার সঙ্গে যারা বেরিয়েছিল, তাদের কাজের বিচার আল্লাহর হাতে।"
+          },
+          {
+            "en": "The sources also have a limit worth naming. None of the commentaries read here attaches a sound hadith to this verse, and none gives a cause of revelation for it. The explanations at-Tabari brings come from 'Abd ar-Rahman, as-Suddi and Ibn 'Abbas (RA), and none of them is raised to the Prophet ﷺ. What the people felt as they spoke therefore stays a matter of explanation, and the verse itself passes no verdict on them.",
+            "bn": "উৎসেরও একটা সীমা আছে, সেটা বলে রাখা ভালো। এখানে যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে সহীহ কোনো হাদীস জুড়ে দেয়নি, নাযিলের কোনো কারণও বলেনি। তাবারীর আনা ব্যাখ্যাগুলো আবদুর রহমান, সুদ্দী ও ইবন আব্বাস (রাঃ)-এর। কোনোটিই নবী ﷺ পর্যন্ত পৌঁছানো হয়নি। কথাটা বলার সময় তাদের মনে কী চলছিল, তা তাই ব্যাখ্যার বিষয় হয়েই থাকে। আয়াত নিজে তাদের ওপর কোনো রায় দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Both Sides Close",
+          "bn": "দুই দিকই যখন বন্ধ"
+        },
+        "p": [
+          {
+            "en": "Most of us will never stand between an army and a sea, but the sentence is familiar. The debt is due and the work has stopped. The illness has returned and the treatment is used up. We look back, we look ahead, and we announce the end: we are caught. The people of this verse had counted correctly everything in front of their eyes. Their count was missing what Musa (AS) says in the next verse: that his Lord was with him.",
+            "bn": "বাহিনী আর সমুদ্রের মাঝখানে আমরা বেশির ভাগই কোনো দিন দাঁড়াব না। তবু কথাটা চেনা। দেনা শোধের দিন এসে গেছে, এদিকে কাজ বন্ধ। অসুখ আবার ফিরে এসেছে, অথচ চিকিৎসার আর কিছু বাকি নেই। পেছনে তাকাই, সামনে তাকাই, তারপর নিজেই শেষ কথা শুনিয়ে দিই: ধরা পড়ে গেছি। এ আয়াতের মানুষগুলো চোখের সামনের সবকিছু ঠিকই গুনেছিল। হিসাবে বাদ পড়েছিল সেই কথাটা, যা পরের আয়াতে মূসা (আঃ) বলেন: তাঁর রব তাঁর সঙ্গে আছেন।"
+          },
+          {
+            "en": "The verse also asks how I carry another person's fear. Someone in the family says it is over, and says it badly, perhaps with blame in it. I can argue with the tone, or I can hear the old hurt under it and help them stand. And when the fear is mine, I can say so without dressing it up, take it first to Allah, and leave the last word open. They said we are overtaken, and in the end they stood on the far side.",
+            "bn": "অন্যের ভয় আমি কীভাবে সামলাই, এ আয়াত সে প্রশ্নও তোলে। ঘরের কেউ বলে বসল, সব শেষ। বলল খারাপভাবে, হয়তো তাতে দোষারোপও মিশে আছে। আমি তার সুর নিয়ে তর্ক করতে পারি। আবার নিচে চাপা পুরোনো ক্ষতটা শুনে তাকে উঠে দাঁড়াতেও সাহায্য করতে পারি। আর ভয়টা যখন আমার নিজের, তখন রং না চড়িয়ে সেটা স্বীকার করতে পারি, সবার আগে আল্লাহকে জানাতে পারি, আর শেষ কথাটা নিজে না বলে ছেড়ে রাখতে পারি। তারা বলেছিল, আমরা ধরা পড়ে গেলাম। অথচ শেষ পর্যন্ত তারা পৌঁছেছিল ওপারে।"
+          }
+        ]
+      }
+    ]
+  },
   "26:63": {
     "sections": [
       {

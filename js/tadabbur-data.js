@@ -69023,6 +69023,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Sound judgement and knowledge are Allah's gifts; ask Him for both, above all where wrong has become ordinary, and trust Him to bring you out.",
     "lessonBn": "সঠিক বিচারবোধ আর জ্ঞান আল্লাহর দান। দুটোই তাঁর কাছে চান, বিশেষ করে যেখানে অন্যায় স্বাভাবিক হয়ে গেছে, আর ভরসা রাখুন, বের করে আনার মালিকও তিনি।"
+  },
+  "26:61": {
+    "reflectionEn": "The two sides come into each other's sight. Behind are the riders of a ruler who had killed their sons; in front is only water. The people with Musa say what their eyes tell them: we are surely caught. The verse does not hide the sentence, and it does not take back the name it gives them, his companions. They were afraid, and they were still his people. A few verses later they are all brought across. What they said was true to everything they could see. It left out only what they could not see. When something closes in on me from both sides, I too will speak. Who hears me, and do I treat my own view of the road as the whole of it?",
+    "reflectionBn": "দুই দল এখন একে অন্যের চোখের সামনে। পেছনে সেই শাসকের ঘোড়সওয়ার বাহিনী, যে তাদের ছেলেদের হত্যা করেছিল। সামনে শুধু পানি। মূসার সঙ্গীরা চোখে যা দেখছে তা-ই বলল: আমরা তো ধরা পড়েই গেলাম। আয়াত কথাটা লুকায়নি। আবার যে নামে তাদের ডাকছে, মূসার সঙ্গী, সেই নামও ফিরিয়ে নেয়নি। তারা ভয় পেয়েছিল, তবু তারা তাঁরই লোক ছিল। কয়েক আয়াত পরে তারা সবাই পার হয়ে গেল। যতটুকু দেখা যাচ্ছিল, তাদের কথা ততটুকুর সঙ্গে মিলে যায়। বাদ পড়েছিল শুধু সেটুকু, যা চোখে ধরা পড়ে না। দুই দিক থেকে বিপদ যখন আমাকে চেপে ধরে, আমিও কিছু না কিছু বলি। সে কথা কে শোনে? আর নিজের চোখে দেখা পথটুকুকেই কি আমি পুরো পথ ধরে নিই?",
+    "pointsEn": [
+      "When I last said there was no way out, what was I counting, and what was I leaving out?",
+      "In a frightening hour, do I bring my fear to Allah, or do I first look for a person to blame for it?",
+      "Is there an old hurt that makes a present danger look larger to me than it is?",
+      "When someone near me panics, do I steady them, or do I shame them for being afraid?",
+      "Whom do I still call my own, even after hearing the worst sentence fear drew out of them?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন বলেছিলাম আর কোনো পথ নেই, তখন কোন জিনিসগুলো হিসাবে ধরেছিলাম, আর কোনটা বাদ দিয়েছিলাম?",
+      "ভয়ের মুহূর্তে আমি কি ভয়টা আল্লাহর কাছে নিয়ে যাই, নাকি আগে দোষ দেওয়ার মতো কাউকে খুঁজি?",
+      "পুরোনো কোনো আঘাত কি আজকের বিপদকে আমার চোখে আরও বড় করে তুলছে?",
+      "কাছের কেউ আতঙ্কে ভেঙে পড়লে আমি কি তাকে সাহস দিই, নাকি ভয় পাওয়ার জন্য লজ্জা দিই?",
+      "ভয়ের মাথায় কেউ সবচেয়ে কঠিন কথাটা বলে ফেলার পরও কাকে আমি আপন বলেই ডাকি?"
+    ],
+    "lessonEn": "Say honestly that you are afraid, but do not take what you can see for all there is; and when fear speaks in others, steady them rather than despise them.",
+    "lessonBn": "ভয় পেলে সৎভাবে বলুন, তবে চোখে যা দেখছেন তাকেই সবটুকু ভাববেন না। আর অন্যের মুখে ভয় কথা বললে তাকে তুচ্ছ না করে সাহস দিন।"
   }
 };
 
