@@ -1132,8 +1132,8 @@ Object.assign(TADABBUR_ARTICLES, {
             "bn": "সা'দী এই জোড়টা থেকেই শিক্ষাটা টেনে বের করেন। সে যা চেয়েছিল, জবাবে পেল ঠিক তার উল্টোটা, আর রায়টা এমনভাবে গড়া যে শাস্তিই অপরাধের নাম বলে দেয়। এমন নয় যে বড়ত্ব দেওয়া হলো না আর বদলে সম্পর্কহীন অন্য কিছু দেওয়া হলো। তাকে দেওয়া হলো ছোট হওয়া, যা সে দাবি করেছিল ঠিক তার উল্টো, আর দেওয়া হলো ওই দাবির কারণেই।"
           },
           {
-            "en": "On what he was, the texts pull in one direction. 7:11 lists him as an exception to the angels, and 18:50 states that he was of the jinn and departed from the command of his Lord. Al-Hasan al-Basri held that he was never an angel for an instant; others among the early authorities held that he belonged to a tribe of them. Ibn Kathir sets out both, and 18:50 is the verse the first group rest on.",
-            "bn": "সে আসলে কী ছিল, এ নিয়ে আয়াতগুলো এক দিকেই টানে। ৭:১১ আয়াত তাকে ফেরেশতাদের ব্যতিক্রম হিসেবে দেখায়, আর ১৮:৫০ আয়াত সোজাসুজি বলে সে জিনদের একজন ছিল আর নিজের রবের হুকুম লঙ্ঘন করেছিল। হাসান বাসরী বলতেন, সে এক মুহূর্তের জন্যও ফেরেশতা ছিল না। আগের যুগের আরও কেউ কেউ বলেছেন, সে ফেরেশতাদের একটি গোত্রের ছিল। ইবনু কাসীর দুইটা মতই তুলে ধরেন, আর প্রথম দলের ভরসা ১৮:৫০ আয়াতটিই।"
+            "en": "The commentators differ on what he was. 7:11 lists him as an exception to the angels, and 18:50 states that he was of the jinn and departed from the command of his Lord. Al-Hasan al-Basri held that he was never an angel for an instant; others among the early authorities held that he belonged to a tribe of them. Ibn Kathir sets out both, and 18:50 is the verse the first group rest on.",
+            "bn": "সে আসলে কী ছিল, এ নিয়ে মুফাসসিরদের মত এক নয়। ৭:১১ আয়াত তাকে ফেরেশতাদের ব্যতিক্রম হিসেবে দেখায়, আর ১৮:৫০ আয়াত বলে সে ছিল জিনদের অন্তর্ভুক্ত আর নিজের রবের হুকুম লঙ্ঘন করেছিল। হাসান বাসরী বলতেন, সে এক মুহূর্তের জন্যও ফেরেশতা ছিল না। আগের যুগের আরও কেউ কেউ বলেছেন, সে ফেরেশতাদের একটি গোত্রের ছিল। ইবনু কাসীর দুইটা মতই তুলে ধরেন, আর প্রথম দলের ভরসা ১৮:৫০ আয়াতটিই।"
           }
         ]
       },

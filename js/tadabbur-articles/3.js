@@ -12012,7 +12012,7 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "In yansurkumu Allahu fala ghaliba lakum: if Allah helps you, there is none to overcome you. The verse follows 3:159, where the Prophet ﷺ is told to deal gently, to consult, and to rely on Allah once he has resolved; here the address widens from him to all the believers. Straight after it, 3:161 turns to the charge that a prophet might act unfaithfully over spoils. Between those two, eighteen Arabic words say who decides the outcome of a contest.",
+            "en": "In yansurkumu Allahu fala ghaliba lakum: if Allah helps you, there is none to overcome you. The verse follows 3:159, where the Prophet ﷺ is told to deal gently, to consult, and to rely on Allah once he has resolved; here the address widens from him to all the believers. Straight after it, 3:161 clears every prophet of acting unfaithfully over spoils. Between those two, eighteen Arabic words say who decides the outcome of a contest.",
             "bn": "ইন ইয়ানসুরকুমুল্লাহু ফালা গালিবা লাকুম: আল্লাহ যদি তোমাদের সাহায্য করেন, তবে তোমাদের উপর জয়ী হওয়ার কেউ নেই। আগের আয়াত ৩:১৫৯-এ নবী ﷺ-কে বলা হয়েছিল কোমল আচরণ করতে, পরামর্শ নিতে, আর সিদ্ধান্ত নেওয়ার পর আল্লাহর উপর ভরসা করতে। এখানে সম্বোধন তাঁর একার থেকে ছড়িয়ে পড়ে সব মুমিনের দিকে। ঠিক পরেই ৩:১৬১ আয়াত জবাব দেয় সেই অভিযোগের, যে কোনো নবী গনিমতের মালে খিয়ানত করতে পারেন। এ দুইয়ের মাঝে আঠারোটি আরবি শব্দ জানিয়ে দেয়, লড়াইয়ের ফল কে ঠিক করেন।"
           },
           {
