@@ -68883,6 +68883,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Live towards the day you meet Allah hoping for His word of peace, and until then give that word sincerely to the people around you.",
     "lessonBn": "আল্লাহর সঙ্গে সাক্ষাতের দিন তাঁর সালাম পাওয়ার আশা নিয়ে বাঁচুন, আর ততদিন চারপাশের মানুষকে মন থেকে সেই সালাম দিন।"
+  },
+  "55:4": {
+    "reflectionEn": "Before I had any say in it, I was taught to speak. The verse is two words in Arabic: He taught him al-bayan, the power to make clear what is inside. It comes straight after the Qur'an and the making of man, so the One who sent down words also gave me words. Some early readers heard speech in it, some the knowing of good from evil, some every people's own language, some writing too. I use this gift all day and rarely notice it: a message, an apology, a prayer, a question. I take it to belong as well to those who sign, or stammer, or struggle to begin a sentence. What have I made clear with it today, and what have I used it to hide?",
+    "reflectionBn": "আমার মতামত নেওয়ার আগেই আমাকে কথা বলা শেখানো হয়ে গেছে। আরবিতে আয়াতটি মাত্র দুটি শব্দ: তিনি তাকে শিখিয়েছেন বায়ান, মনের ভেতরের কথা খুলে বলার ক্ষমতা। কুরআন আর মানুষ সৃষ্টির কথার ঠিক পরেই এর জায়গা। যিনি কালাম নাযিল করেছেন, আমার মুখের ভাষাও তাঁরই দেওয়া। আগের যুগের কেউ এতে শুনেছেন কথা বলা, কেউ ভালো-মন্দ চেনা, কেউ প্রতিটি জাতির নিজের ভাষা, কেউ লেখাও। সারাদিন এই নিয়ামত খরচ করি, অথচ খেয়ালই করি না: একটা মেসেজ, একবার মাফ চাওয়া, একটা দোয়া, একটা প্রশ্ন। যাঁরা ইশারায় কথা বলেন, যাঁদের কথা আটকে যায়, বাক্য শুরু করতেই যাঁদের কষ্ট হয়, আমার বিশ্বাস এ দান তাঁদেরও। আজ আমি এ দিয়ে কী স্পষ্ট করলাম? আর কী আড়াল করলাম?",
+    "pointsEn": [
+      "When did I last thank Allah for being able to say what I mean, and to understand what is said to me?",
+      "Is there something true that I have kept unclear because clarity would cost me?",
+      "How much of my speech today went to reciting the Qur'an, and how much to things I would not repeat?",
+      "When someone struggles to find words, do I wait for them, or do I finish the sentence and move on?",
+      "I have been shown right from wrong in many things; which of them am I still treating as if it were unclear?"
+    ],
+    "pointsBn": [
+      "মনের কথা বলতে পারি, অন্যের কথা বুঝতে পারি: এ জন্য শেষ কবে আল্লাহর শুকরিয়া আদায় করেছি?",
+      "এমন কোনো সত্য কি আছে, যা আমি ইচ্ছা করেই ঝাপসা রেখেছি, কারণ খুলে বললে আমার ক্ষতি?",
+      "আজ আমার কথার কতটুকু গেছে কুরআন তিলাওয়াতে, আর কতটুকু এমন কথায় যা দ্বিতীয়বার বলতে লজ্জা পাব?",
+      "কেউ কথা খুঁজে না পেলে আমি কি অপেক্ষা করি, নাকি নিজেই তার বাক্য শেষ করে সামনে এগিয়ে যাই?",
+      "অনেক ব্যাপারেই ভালো-মন্দ আমাকে চিনিয়ে দেওয়া হয়েছে। তার কোনটিকে আমি এখনো অস্পষ্ট বলে চালিয়ে দিচ্ছি?"
+    ],
+    "lessonEn": "Treat your power to understand and be understood as something the Most Merciful taught you: thank Him for it, recite His Book with it, and use it to make truth clear.",
+    "lessonBn": "বোঝার আর বোঝানোর ক্ষমতাকে পরম দয়ালুর শেখানো জিনিস বলে জানুন: এর জন্য তাঁর শুকরিয়া করুন, এ দিয়ে তাঁর কিতাব তিলাওয়াত করুন, আর সত্যকে স্পষ্ট করুন।"
   }
 };
 

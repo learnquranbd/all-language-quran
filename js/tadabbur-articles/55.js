@@ -307,6 +307,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "55:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Second Thing He Taught",
+          "bn": "দ্বিতীয় যে শিক্ষা"
+        },
+        "p": [
+          {
+            "en": "'Allamahu al-bayan: He taught him al-bayan. The verse is two Arabic words, and its verb has already been heard. At 55:2 the Most Merciful taught the Qur'an. Here the same verb returns, and this time a learner is attached to it: He taught him. That learner is man, named in the verse between, and why the Book is mentioned ahead of him belongs to the reflection on 55:3. What is left for this verse is its last word. Al-bayan is what was taught, and the commentators do not all hear the same thing in it.",
+            "bn": "আল্লামাহুল বায়ান: তিনি তাকে বায়ান শিখিয়েছেন। আরবিতে আয়াতটি দুটি শব্দ, আর এর ক্রিয়াটি আমরা একটু আগেই শুনে এসেছি। ৫৫:২ আয়াতে পরম দয়ালু কুরআন শিখিয়েছেন। এখানে সেই একই ক্রিয়া ফিরে আসে, তবে এবার সঙ্গে আছে একজন শিক্ষার্থী: তিনি তাকে শিখিয়েছেন। শিক্ষার্থীটি মানুষ, মাঝের আয়াতে যার নাম এসেছে। তার আগে কেন কিতাবের কথা, সে আলোচনা ৫৫:৩ আয়াতের। এ আয়াতের জন্য থাকে শেষ শব্দটি। যা শেখানো হয়েছে তার নাম বায়ান, আর শব্দটিতে সব তাফসীরকার একই জিনিস শোনেন না।"
+          },
+          {
+            "en": "The two shortest commentaries read here start from what the gift does. The Muyassar says Allah taught man to make clear what is in himself, which sets him apart from others. As-Sa'di says nearly the same: al-bayan is making clear what is in a person's inner mind, and by it Allah distinguished human beings from the other animals. He then adds a judgement of its size. This bayan, he writes, is among the most splendid and the greatest of Allah's favours upon the human being.",
+            "bn": "এখানে পড়া সবচেয়ে ছোট দুটি তাফসীর শুরু করে এই দানের কাজ দিয়ে। মুয়াসসার বলে, মানুষের নিজের ভেতরে যা আছে তা খুলে বলতে আল্লাহ তাকে শিখিয়েছেন, আর এতেই সে অন্যদের থেকে আলাদা। সা'দীর কথাও প্রায় তা-ই। তাঁর কাছে বায়ান মানে মনের গভীরে যা আছে তা প্রকাশ করা, আর এ দিয়েই আল্লাহ মানুষকে অন্য সব প্রাণী থেকে আলাদা করেছেন। এরপর তিনি দানটির ওজনও বলে দেন: মানুষের উপর আল্লাহর সবচেয়ে মহান ও সবচেয়ে বড় নিয়ামতগুলোর মধ্যে এটি পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What to Take, What to Leave",
+          "bn": "কী নেব, কী ছাড়ব"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reports the disagreement as two camps. The first took al-bayan to be the clarifying of what is lawful and what is unlawful, and he brings three reports for it, all from Qatada. In the fullest, Allah taught man the bayan of this world and the next, its lawful and its unlawful, so as to hold that as an argument over His creation. In the last of them the wording is plainer: good and evil became clear to him, and what he should do and what he should leave.",
+            "bn": "তাবারী মতভেদটি দুই দলে ভাগ করে দেখান। প্রথম দলের কাছে বায়ান মানে হালাল-হারাম স্পষ্ট করে দেওয়া। এর পক্ষে তিনি তিনটি বর্ণনা আনেন, সবগুলোই কাতাদার। সবচেয়ে বিস্তারিত বর্ণনায় আছে, আল্লাহ মানুষকে দুনিয়া ও আখিরাতের বায়ান শিখিয়েছেন, তার হালাল ও তার হারাম, যাতে এ দিয়ে তিনি তাঁর সৃষ্টির উপর দলিল কায়েম করেন। শেষ বর্ণনার ভাষা আরও সোজা: ভালো আর মন্দ তার কাছে স্পষ্ট হয়ে গেছে, কী করবে আর কী ছাড়বে তা-ও।"
+          },
+          {
+            "en": "Ibn Kathir attributes good and evil to ad-Dahhak, Qatada and others, and al-Qurtubi gives it under ad-Dahhak's name. Al-Qurtubi then adds a neighbouring answer from ar-Rabi' ibn Anas, that al-bayan is what benefits man and what harms him, and says Qatada held this as well. In all these wordings the gift is discernment before it is eloquence. Qatada's reason also gives it weight, because a person who has been shown the difference can be asked about it. To be taught, on this reading, is to become answerable.",
+            "bn": "ভালো-মন্দের এই ব্যাখ্যা ইবন কাসীর এনেছেন দাহহাক, কাতাদা ও আরও অনেকের নামে, আর কুরতুবী এনেছেন দাহহাকের নামে। এরপর কুরতুবী রাবী' ইবন আনাসের কাছাকাছি একটি কথা যোগ করেন: মানুষের যাতে উপকার আর যাতে ক্ষতি, সেটাই বায়ান। তিনি জানান, কাতাদাও এ কথা বলেছেন। সব কটি ভাষ্যেই দানটি সুন্দর করে কথা বলার আগে ভালো-মন্দ চেনার ক্ষমতা। কাতাদার দেওয়া কারণটিও ভারী। যাকে পার্থক্যটা দেখিয়ে দেওয়া হয়েছে, তাকে সে বিষয়ে প্রশ্নও করা যায়। এই পাঠে শিক্ষা পাওয়া মানেই জবাবদিহির মধ্যে আসা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Speech, and Being Understood",
+          "bn": "কথা বলা, কথা বোঝানো"
+        },
+        "p": [
+          {
+            "en": "The other camp in at-Tabari has a single spokesman. Ibn Zayd said: al-bayan is speech, al-kalam. Ibn Kathir quotes al-Hasan to the same effect with the word an-nutq, utterance. Al-Baghawi names both of them, along with Abu l-'Aliya, for a fuller version. Man here means all people, and what they were taught is speaking, writing, understanding and making others understand, until a person knows what he is saying and what is being said to him.",
+            "bn": "তাবারীর বর্ণনায় অন্য দলের মুখপাত্র একজনই। ইবন যায়দ বলেছেন, বায়ান মানে কালাম, অর্থাৎ কথা। একই অর্থে ইবন কাসীর হাসানের উক্তি আনেন, সেখানে শব্দটি নুতক, মানে উচ্চারণ করে কথা বলা। বাগাভী এ দুজনের সঙ্গে আবুল আলিয়ার নামও নেন, আর তাঁদের কথাটা দেন আরও ভরাট করে। মানুষ বলতে এখানে সব মানুষ। তাদের শেখানো হয়েছে বলা, লেখা, বোঝা আর বোঝানো, যাতে মানুষ জানে সে নিজে কী বলছে আর তাকে কী বলা হচ্ছে।"
+          },
+          {
+            "en": "That last phrase widens the gift from the mouth to the whole exchange. A sentence has done its work only when somebody else has taken it in, so the listener holds a share of al-bayan too. Al-Qurtubi's version, given without a name, pairs the same two sides. If man is the whole kind, he writes, then al-bayan is speech and understanding, and it is among the things by which human beings were favoured over the other animals. On this reading the verse has in view both the person who finds the words and the person who grasps them.",
+            "bn": "শেষের ওই কথাটুকু দানটিকে মুখ থেকে টেনে গোটা আলাপ পর্যন্ত নিয়ে যায়। কেউ কথাটা বুঝে নিলে তবেই তো বলা সার্থক, তাই বায়ানে শ্রোতারও ভাগ আছে। কুরতুবী কারও নাম না নিয়ে যে ভাষ্য দেন, তাতেও এই দুই দিক পাশাপাশি। মানুষ বলতে গোটা মানবজাতি ধরলে বায়ান হলো কথা বলা ও বোঝা, আর যেসব জিনিস দিয়ে মানুষকে অন্য প্রাণীদের উপর মর্যাদা দেওয়া হয়েছে এটি তার মধ্যে পড়ে। এভাবে পড়লে আয়াতের নজরে দুজনেই আছেন: যিনি কথা খুঁজে পান, আর যিনি তা ধরতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Everything a Person Needs",
+          "bn": "মানুষের যা কিছু দরকার"
+        },
+        "p": [
+          {
+            "en": "Having set out both camps, at-Tabari settles on neither by itself. The right thing to say, he writes, is that Allah taught man what he needs for his religion and his worldly life: the lawful and the unlawful, ways of earning a living, speech, and whatever else he has need of. Qatada's answer is in that list, and so is Ibn Zayd's. Livelihood is there as well, which none of the reports he has just quoted mentions by name.",
+            "bn": "দুই দলের কথা সাজিয়ে তাবারী কোনো একটিতেই আটকে থাকেন না। তাঁর মতে সঠিক কথা হলো, দ্বীন ও দুনিয়ার কাজে মানুষের যা দরকার আল্লাহ তাকে তা শিখিয়েছেন: হালাল-হারাম, রুজি-রোজগারের উপায়, কথা বলা, আর এর বাইরেও যা কিছু তার লাগে। এই তালিকায় কাতাদার জবাব আছে, ইবন যায়দের জবাবও আছে। জীবিকার কথাও আছে, যার নাম তাঁর একটু আগে আনা কোনো বর্ণনাতেই নেই।"
+          },
+          {
+            "en": "His reason is the wording. In telling us this, he says, Allah did not specify that He taught man some of al-bayan and not the rest. He made it general and said that He taught him al-bayan, so it is as general as He made it. The argument teaches restraint. Where the verse sets no limit, a reader should not supply a limit, even with a true example. Speech is a true example, and so is knowing right from wrong, yet neither may shut the other out.",
+            "bn": "যুক্তিটা তিনি নেন শব্দ থেকেই। তিনি বলেন, এ খবর দেওয়ার সময় আল্লাহ এমন কোনো সীমা টানেননি যে বায়ানের কিছুটা শিখিয়েছেন, বাকিটা নয়। তিনি ব্যাপকভাবে বলেছেন, তাকে বায়ান শিখিয়েছেন। কাজেই তিনি যেমন ব্যাপক রেখেছেন, কথাটা তেমনই থাকবে। এ যুক্তি আমাদের সংযম শেখায়। আয়াত যেখানে সীমা দেয়নি, পাঠক সেখানে নিজের সীমা বসাবে না, উদাহরণটা সত্য হলেও না। কথা বলা সত্য উদাহরণ, ভালো-মন্দ চেনাও তা-ই। কিন্তু একটির জন্য অন্যটি বাদ পড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn Kathir Listens for Recitation",
+          "bn": "ইবন কাসীরের কানে তিলাওয়াত"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reaches a different result by a different test. He sets al-Hasan's utterance beside the good and evil of ad-Dahhak and Qatada, and says al-Hasan's view is here the better and the stronger. His reason is the setting. The passage is about Allah teaching the Qur'an, and that means the performing of its recitation. Recitation, he says, comes about only when Allah makes utterance easy for people and lets the letters come out smoothly from their places in the throat, the tongue and the two lips, with all their different kinds.",
+            "bn": "ইবন কাসীর অন্য মাপকাঠিতে মেপে অন্য ফলে পৌঁছান। একদিকে তিনি রাখেন হাসানের মত, কথা বলা। অন্যদিকে দাহহাক ও কাতাদার মত, ভালো-মন্দ। তারপর বলেন, এখানে হাসানের কথাই বেশি সুন্দর, বেশি শক্তিশালী। কারণ আগের-পরের কথা। আলোচনা চলছে আল্লাহর কুরআন শেখানো নিয়ে, আর তার মানে কুরআনের তিলাওয়াত আদায় করা। তিনি বলেন, তিলাওয়াত তখনই হয় যখন আল্লাহ মানুষের জন্য উচ্চারণ সহজ করে দেন। গলা, জিহ্বা আর দুই ঠোঁটের নিজ নিজ জায়গা থেকে নানা ধরনের হরফ তখন সহজে বেরিয়ে আসে।"
+          },
+          {
+            "en": "So the two judges part here, and both verdicts stand. At-Tabari looks at the noun and finds nothing that limits it. Ibn Kathir looks at the verses around it and hears the tongue being made ready for the Book. On his reading 55:4 turns back towards 55:2: the Qur'an was taught, and the body was given the means to say it aloud. Whoever recites the opening of this surah is using, at that very moment, the gift the fourth verse names.",
+            "bn": "দুই বিচারকের রায় এখানে আলাদা, আর দুটি রায়ই নিজের জায়গায় থাকে। তাবারী দেখেন শব্দটিকে, আর তাতে কোনো সীমা খুঁজে পান না। ইবন কাসীর দেখেন আশপাশের আয়াত, আর শুনতে পান জিহ্বাকে কিতাবের জন্য তৈরি করা হচ্ছে। তাঁর পাঠে ৫৫:৪ আবার ৫৫:২ আয়াতের দিকে মুখ ফেরায়। কুরআন শেখানো হলো, আর তা মুখে উচ্চারণ করার সামর্থ্যও শরীরকে দেওয়া হলো। যিনি এ সূরার শুরুটা তিলাওয়াত করছেন, চতুর্থ আয়াতে বলা দানটি তিনি ঠিক সেই মুহূর্তেই কাজে লাগাচ্ছেন।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse; the narrations Ibn Kathir gives at the head of the surah concern the surah as a whole. A general narration, which none of them ties to these words, still belongs beside his point. Al-Bukhari (4937) and Muslim (798) both record from 'A'isha (RA) that the Prophet ﷺ spoke of a double reward for the person who recites the Qur'an though it is hard for him. The wording is given in the reflections on 54:22 and 80:15. A tongue that labours over the Book has not been left out of the promise.",
+            "bn": "এখানে পড়া কোনো তাফসীরই এ আয়াতের সঙ্গে কোনো হাদীস জোড়ে না। সূরার শুরুতে ইবন কাসীর যেসব বর্ণনা আনেন, সেগুলো গোটা সূরা নিয়ে। তবে একটি সাধারণ হাদীস তাঁর কথাটির পাশে মানায়, যদিও এই আয়াতের সঙ্গে তাঁদের কেউ সেটি যুক্ত করেননি। বুখারী (৪৯৩৭) ও মুসলিম (৭৯৮) দুজনেই আয়িশা (রাঃ) থেকে বর্ণনা করেন, কুরআন পড়া যার জন্য কঠিন, তবু যে পড়ে, নবী ﷺ তার জন্য দ্বিগুণ সওয়াবের কথা বলেছেন। হাদীসের ভাষা আছে ৫৪:২২ ও ৮০:১৫ আয়াতের আলোচনায়। কিতাব পড়তে গিয়ে যে জিহ্বা হোঁচট খায়, সে এই সুসংবাদ থেকে বাদ পড়েনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Answer Follows the Learner",
+          "bn": "শিক্ষার্থী বদলালে জবাবও বদলায়"
+        },
+        "p": [
+          {
+            "en": "Much of the variety goes back to a question opened in the verse before: who is man here? In al-Baghawi each answer brings its own al-bayan. Where man is Adam (AS), he was taught the names of everything or, as is also said, all languages. Where man is everybody, it is speech, writing and understanding. And Ibn Kaysan took man to be Muhammad ﷺ. The reflection on 55:3 sets out Adam and mankind; the third answer is not told there, so it is given its place here.",
+            "bn": "এত রকম মতের পেছনে অনেকটাই আছে আগের আয়াতের একটি প্রশ্ন: এখানে মানুষ বলতে কে? বাগাভীর আলোচনায় প্রতিটি জবাব নিজের বায়ান সঙ্গে করে আনে। মানুষ যদি আদম (আঃ) হন, তবে তাঁকে শেখানো হয়েছে সব কিছুর নাম, কিংবা যেমনটা আরও বলা হয়, সব ভাষা। মানুষ যদি সবাই হয়, তবে বায়ান হলো বলা, লেখা আর বোঝা। আর ইবন কায়সানের মতে এই মানুষ মুহাম্মাদ ﷺ। আদম (আঃ) ও সব মানুষ, এ দুই মত ৫৫:৩ আয়াতের আলোচনায় আছে। তৃতীয় মতটি সেখানে নেই, তাই তার জায়গা এখানে।"
+          },
+          {
+            "en": "Al-Qurtubi relates that reading from Ibn 'Abbas as well as Ibn Kaysan, and in it al-bayan is making plain the lawful from the unlawful and guidance from misguidance. Al-Baghawi has Ibn Kaysan call it the bayan of what was and what will be, and explains the phrase: the Prophet ﷺ used to make plain the news of the first and the last peoples and of the Day of Judgement. Al-Qurtubi records that gloss too, without a name. Neither commentator ranks this answer above the others; it stands as one reading among them.",
+            "bn": "কুরতুবী এ মতটি ইবন কায়সানের সঙ্গে ইবন আব্বাস (রাঃ) থেকেও আনেন। তাতে বায়ান মানে হারাম থেকে হালালকে আর গোমরাহি থেকে হেদায়েতকে আলাদা করে দেখানো। বাগাভীর বর্ণনায় ইবন কায়সান বলেন, এটি যা হয়েছে আর যা হবে তার বায়ান। কারণটাও সেখানে আছে: নবী ﷺ আগের ও পরের মানুষদের কথা এবং বিচার দিনের কথা স্পষ্ট করে জানাতেন। এ ব্যাখ্যা কুরতুবীও এনেছেন, তবে কারও নাম ছাড়া। দুজনের কেউই এ জবাবকে অন্যগুলোর উপরে রাখেননি। বাকি মতগুলোর পাশে এটিও একটি মত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each People, Its Own Speech",
+          "bn": "যার যার জাতির ভাষা"
+        },
+        "p": [
+          {
+            "en": "As-Suddi's answer looks at peoples where the others look at persons. Al-Qurtubi and al-Baghawi both quote it: He taught every people their tongue, the one they speak with. The sentence ranks no language above another, and it leaves none out. Whatever words a family uses at its own table are covered, on this reading, by the verb He taught. Parents who pray for their children in the speech of the village draw on the same teaching as scholars at their desks.",
+            "bn": "অন্যরা যেখানে ব্যক্তির দিকে তাকান, সুদ্দী তাকান জাতির দিকে। কুরতুবী ও বাগাভী দুজনেই তাঁর কথাটি এনেছেন: প্রতিটি জাতিকে তিনি তাদের নিজেদের ভাষা শিখিয়েছেন, যে ভাষায় তারা কথা বলে। এ বাক্যে কোনো ভাষা অন্য ভাষার উপরে নয়, কোনো ভাষা বাদও নয়। ঘরের মানুষ খেতে বসে যে ভাষায় গল্প করে, এই পাঠে সেটিও আল্লাহর শেখানো। গ্রামের বুলিতে যিনি সন্তানের জন্য দোয়া করেন, আর টেবিলে বসে যে আলেম লেখেন, দুজনের পুঁজি একই শিক্ষা থেকে পাওয়া।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an makes room for this within a wider definition. The languages and dialects of the nations, in all the regions of the world, are in its words constituent parts of linguistic knowledge, and it links that knowledge to 2:31, where Allah taught Adam (AS) the names, all of them. What began as one man's lesson is still being worked out in the mouths of his descendants. The reflection on 30:22 tells how this variety is counted among Allah's signs. Here the same variety appears as something people were taught.",
+            "bn": "মাআরিফুল কুরআন আরও বড় এক সংজ্ঞার ভেতরে এ কথার জায়গা করে দেয়। তার মতে, দুনিয়ার নানা অঞ্চলে নানা জাতির যত ভাষা ও উপভাষা, সবই ভাষাজ্ঞানের অংশ। এ জ্ঞানকে সে মেলায় ২:৩১ আয়াতের সঙ্গে, যেখানে আল্লাহ আদম (আঃ)-কে সব কিছুর নাম শিখিয়েছেন। একজন মানুষের সেই পাঠ আজও চলছে তাঁর সন্তানদের মুখে মুখে। ভাষার এই বৈচিত্র্য কীভাবে আল্লাহর নিদর্শন, সে কথা আছে ৩০:২২ আয়াতের আলোচনায়। এখানে সেই একই বৈচিত্র্য আসছে মানুষকে শেখানো জিনিস হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the Tongue to the Page",
+          "bn": "জিহ্বা থেকে কাগজে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi ends his list with a reading from Yaman: al-bayan is writing, and script by the pen. The parallel is given at once, from 96:4 and 96:5: He taught by the pen, taught man what he did not know. The match is easy to hear, since there too the verb is taught and the learner is man. How the commentators read that pen is told in the reflection on 96:4. What Yaman's reading adds here is that a silent page can also be a way of making oneself clear.",
+            "bn": "কুরতুবীর তালিকার শেষে আছে ইয়ামানের মত: বায়ান মানে লেখা, কলম দিয়ে হরফ আঁকা। সঙ্গে সঙ্গেই আসে এর জোড়া, ৯৬:৪ ও ৯৬:৫ আয়াত থেকে: তিনি কলম দিয়ে শিখিয়েছেন, মানুষকে শিখিয়েছেন যা সে জানত না। মিলটা কানে সহজেই ধরা পড়ে। সেখানেও শেখানোর কথা, সেখানেও শিক্ষার্থী মানুষ। ওই কলম নিয়ে তাফসীরকারেরা কী বলেছেন, তা আছে ৯৬:৪ আয়াতের আলোচনায়। ইয়ামানের মত এখানে যা যোগ করে তা হলো, নীরব একটা পাতাও মনের কথা স্পষ্ট করার উপায় হতে পারে।"
+          },
+          {
+            "en": "Others decline to choose between mouth and hand. As-Sa'di says that making clear what is in the mind covers both the teaching of speech and the teaching of script. Ma'arif al-Qur'an says the word takes in all the means of communication Allah created, such as speech and writing. It adds why, among the gifts given to human beings alone, this one is named after the Qur'an: benefiting from the Book, and passing it on to others, both depend on the knowledge of expression. A verse said aloud reaches the people in the room. A verse written down can reach people the writer will never meet.",
+            "bn": "মুখ আর হাতের মধ্যে অন্যরা কোনো একটিকে বেছে নেন না। সা'দী বলেন, মনের কথা প্রকাশ করার এই শিক্ষায় মুখে বলার শিক্ষাও আছে, লেখার শিক্ষাও আছে। মাআরিফুল কুরআনের মতে শব্দটির ভেতরে পড়ে আল্লাহর সৃষ্টি করা যোগাযোগের সব মাধ্যম, যেমন কথা ও লেখা। শুধু মানুষকে দেওয়া দানগুলোর মধ্যে কুরআনের পরে এটির উল্লেখ কেন, তা-ও সে বলে: কুরআন থেকে উপকার পাওয়া আর তা অন্যের কাছে পৌঁছানো, দুটোই নির্ভর করে প্রকাশের জ্ঞানের উপর। মুখে বলা আয়াত পৌঁছায় ঘরে বসা মানুষের কাছে। লেখা আয়াত পৌঁছাতে পারে এমন মানুষের কাছেও, লেখক যাদের কোনোদিন দেখবেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Room for Every Voice",
+          "bn": "সবার জন্যই জায়গা আছে"
+        },
+        "p": [
+          {
+            "en": "Some people do not speak. Some sign, some stammer, some never learned to read, and some have lost the words they once had. No reader should use this verse to think less of any of them. When as-Sa'di and al-Qurtubi compare, they compare human beings with animals. They do not set a fluent person above a halting one, and nothing in the commentaries read here treats a person without speech as standing outside the favour.",
+            "bn": "কেউ কেউ কথা বলতে পারেন না। কেউ ইশারায় বলেন, কারও কথা আটকে যায়, কেউ কোনোদিন পড়তে শেখেননি, কেউ আবার একসময়ের চেনা শব্দগুলো হারিয়ে ফেলেছেন। এ আয়াত দেখিয়ে তাঁদের কাউকে ছোট ভাবার সুযোগ কোনো পাঠকের নেই। সা'দী ও কুরতুবী তুলনা করেছেন মানুষের সঙ্গে অন্য প্রাণীর। সাবলীল বক্তাকে তাঁরা এমন একজনের উপরে বসাননি, যার কথা বলতে কষ্ট হয়। এখানে পড়া তাফসীরগুলোর কোথাও নেই যে কথা বলতে না পারা মানুষ এই নিয়ামতের বাইরে।"
+          },
+          {
+            "en": "Two of them give good ground for saying the opposite, though the step from their words to this point is ours and not theirs. At-Tabari's reading covers whatever a person needs for religion and for life, without limiting it to sound. Ma'arif counts every means of communication that Allah created. A signing hand, a pointed finger, a slow sentence finished with effort while a listener waits: each makes clear what is inside, which is how as-Sa'di and the Muyassar describe al-bayan.",
+            "bn": "বরং দুটি তাফসীর থেকে উল্টো কথাটাই বলার ভালো ভিত্তি মেলে। তবে তাঁদের কথা থেকে এই সিদ্ধান্তে আসাটা আমাদের, তাঁদের নয়। তাবারীর পাঠে পড়ে দ্বীন ও জীবনের জন্য মানুষের যা কিছু দরকার, শুধু আওয়াজ নয়। মাআরিফ গোনে আল্লাহর সৃষ্টি করা যোগাযোগের প্রতিটি মাধ্যম। ইশারায় কথা বলা হাত, দেখিয়ে দেওয়া আঙুল, আর শ্রোতার অপেক্ষার মধ্যে কষ্ট করে শেষ করা ধীর একটি বাক্য: সবই ভেতরের কথা স্পষ্ট করে। আর সা'দী ও মুয়াসসার তো বায়ানকে এভাবেই বর্ণনা করেন।"
+          },
+          {
+            "en": "What is left is how to spend it. If al-bayan is good and evil made plain, spend it by acting on what is already clear. If it is speech, give the Qur'an the first share of the tongue, and keep the rest for what is true. If it is understanding, hear another person out before answering. The verse asks for nothing in return; it only says that He taught. A gift that came as teaching can be thanked in kind, with a verse taught to a child or a letter written for a neighbour who cannot write.",
+            "bn": "বাকি থাকে খরচের প্রশ্ন। বায়ান যদি হয় ভালো-মন্দ স্পষ্ট হওয়া, তবে যা স্পষ্ট হয়ে গেছে সে অনুযায়ী আমল করুন। বায়ান যদি হয় কথা, তবে জিহ্বার প্রথম ভাগটা দিন কুরআনকে, বাকিটা রাখুন সত্য কথার জন্য। আর যদি হয় বোঝা, তবে জবাব দেওয়ার আগে মানুষটির কথা শেষ পর্যন্ত শুনুন। আয়াতটি বিনিময়ে কিছু চায় না, শুধু বলে তিনি শিখিয়েছেন। শিক্ষা হয়ে যে দান এসেছে, তার শুকরিয়াও হতে পারে শিক্ষা দিয়ে: কোনো শিশুকে একটা আয়াত শিখিয়ে, কিংবা যে প্রতিবেশী লিখতে জানেন না তাঁর চিঠিটা লিখে দিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "55:5": {
     "sections": [
       {
