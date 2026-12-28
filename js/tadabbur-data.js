@@ -70723,6 +70723,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Say the gentle, honest word even when it looks useless: it clears you before your Lord, and someone you had given up on may yet come to fear Him.",
     "lessonBn": "লাভ নেই মনে হলেও নরম করে, সৎভাবে কথাটা বলুন। এতে আপনি রবের কাছে দায়মুক্ত হবেন, আর যার আশা ছেড়ে দিয়েছিলেন, সেও হয়তো একদিন তাঁকে ভয় করবে।"
+  },
+  "3:194": {
+    "reflectionEn": "They have looked at the sky, answered the call to faith and asked to be forgiven. One request is left, and it is a surprising one: give us what You promised. They do not doubt the promise. In the same breath they say, You do not break Your word. Still they ask, the way someone who loves and needs keeps asking. Then comes a quieter fear: do not disgrace us on that Day. I know what I have hidden, and so does He. I can spend my days guarding how I look to others, or I can bring the hidden things to Him tonight. A promise from Allah is no reason to stop praying. It is the reason I can pray with hope.",
+    "reflectionBn": "তারা আকাশের দিকে তাকিয়েছে, ঈমানের ডাকে সাড়া দিয়েছে, গুনাহের মাফ চেয়েছে। বাকি রইল একটা চাওয়া, আর সেটা শুনে একটু অবাক লাগে: তুমি যা ওয়াদা করেছ, তা আমাদের দাও। ওয়াদা নিয়ে তাদের মনে সন্দেহ নেই। একই নিঃশ্বাসে তারা বলে, তুমি কথার খেলাফ করো না। তবু তারা চায়, ভালোবাসা আর অভাব নিয়ে মানুষ যেভাবে চাইতেই থাকে। তারপর আসে আরেকটু চাপা এক ভয়: সেদিন আমাদের লাঞ্ছিত কোরো না। আমি কী লুকিয়ে রেখেছি তা আমি জানি, তিনিও জানেন। মানুষের চোখে আমাকে কেমন দেখায়, সেটা সামলাতেই আমার দিন কেটে যেতে পারে। আবার আজ রাতেই লুকানো কথাগুলো তাঁর কাছে নিয়ে যেতে পারি। আল্লাহর ওয়াদা আছে বলে দোয়া থামিয়ে দেওয়ার কিছু নেই। ওয়াদা আছে বলেই আশা নিয়ে দোয়া করা যায়।",
+    "pointsEn": [
+      "What has Allah promised those who believe that I have stopped asking Him for, as if it no longer concerned me?",
+      "When I pray, do I ask like someone who expects an answer, or like someone going through the words?",
+      "Which hidden fault would I most dread seeing uncovered on that Day, and have I asked Him to forgive it yet?",
+      "How much of today went into looking good before people, and how much into being right with Allah?",
+      "Whose hidden fault do I know, and am I keeping it covered as I hope mine will be?"
+    ],
+    "pointsBn": [
+      "ঈমানদারদের জন্য আল্লাহর এমন কোন ওয়াদা আছে, যা আমি তাঁর কাছে চাওয়া ছেড়ে দিয়েছি, যেন সেটা আর আমার জন্য নয়?",
+      "দোয়ার সময় আমি কি জবাবের আশা নিয়ে চাই, নাকি শুধু মুখের কথাগুলো শেষ করি?",
+      "কোন লুকানো দোষটা সেদিন প্রকাশ পেয়ে যাওয়ার ভয় আমার সবচেয়ে বেশি? সেটার জন্য কি মাফ চেয়েছি?",
+      "আজকের দিনের কতটা গেছে মানুষের সামনে ভালো দেখাতে, আর কতটা আল্লাহর কাছে ঠিক থাকতে?",
+      "কার লুকানো দোষ আমি জানি? নিজেরটা যেমন ঢাকা থাকুক চাই, তারটাও কি তেমনি ঢেকে রাখছি?"
+    ],
+    "lessonEn": "Keep asking Allah for what He has promised, sure that He never breaks His word, and ask Him now to cover and forgive what you would be ashamed of on that Day.",
+    "lessonBn": "আল্লাহ যা ওয়াদা করেছেন তা তাঁর কাছে চাইতে থাকুন, তিনি কখনো কথার খেলাফ করেন না। আর যা নিয়ে সেদিন লজ্জা পেতে হবে, তা ঢেকে দিতে ও মাফ করতে তাঁকে আজই বলুন।"
   }
 };
 

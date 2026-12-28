@@ -15983,6 +15983,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:194": {
+    "sections": [
+      {
+        "h": {
+          "en": "Safety First, Then the Gift",
+          "bn": "আগে নিরাপত্তা, তারপর দান"
+        },
+        "p": [
+          {
+            "en": "Rabbana wa-atina ma wa'adtana 'ala rusulik: our Lord, and give us what You promised us through Your messengers. With these words the prayer of the people of understanding comes to its last request. It began with a look at the heavens and the earth, in the reflection on 3:190 and 3:191, and passed through the call to faith in 3:193. Here they ask for two things, a gift and a protection: give us the promise, and do not disgrace us on the Day of Resurrection.",
+            "bn": "রাব্বানা ওয়া আতিনা মা ওয়াআদতানা আলা রুসুলিক: হে আমাদের রব, তোমার রাসূলদের মাধ্যমে আমাদের যে ওয়াদা দিয়েছ, তা আমাদের দাও। এই কথায় এসে বুদ্ধিমান বান্দাদের দোয়া শেষ আরজিতে পৌঁছায়। দোয়ার শুরু আসমান-জমিনের দিকে তাকানো দিয়ে, ৩:১৯০ ও ৩:১৯১ আয়াতের আলোচনায় তা আছে। তারপর ৩:১৯৩ আয়াতে এসেছে ঈমানের ডাক। এখানে তাঁরা চান দুটি জিনিস, একটা দান আর একটা রক্ষা: ওয়াদার জিনিস দাও, আর কিয়ামতের দিন আমাদের লাঞ্ছিত কোরো না।"
+          },
+          {
+            "en": "As-Sa'di describes the step they take here. They have mentioned that Allah enabled them to believe, and have made that a means of asking for the favour to be completed. Now they ask Him for the reward of it, and for what He promised to be carried out. Ma'arif al-Qur'an counts this as the fourth of their requests, for blessings after three for safety; the reflection on 3:193 gives that count.",
+            "bn": "সা'দী এখানকার ধাপটা এভাবে বোঝান। আল্লাহ তাঁদের ঈমানের তাওফীক দিয়েছেন, এ কথা তাঁরা আগেই বলেছেন, আর সেটাকেই নিয়ামত পূর্ণ হওয়ার আবেদনের অসিলা বানিয়েছেন। এবার তাঁরা তার সওয়াব চান, আর চান ওয়াদার জিনিস যেন তাঁদের দেওয়া হয়। মাআরিফুল কুরআনের হিসাবে এটা তাঁদের চতুর্থ চাওয়া। আগের তিনটি নিরাপত্তার জন্য, এটি নিয়ামতের জন্য। সেই হিসাব আছে ৩:১৯৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carried on Their Tongues",
+          "bn": "তাঁদের মুখে পৌঁছানো ওয়াদা"
+        },
+        "p": [
+          {
+            "en": "'Ala rusulik is, word for word, 'upon Your messengers'. At-Tabari, al-Baghawi and al-Qurtubi explain it as 'on the tongues of Your messengers': the promise came to us in their speech. Al-Qurtubi compares it with 'ask the town' in 12:82, where the people of the town are meant though the word is left unsaid. Ibn Kathir records two views. In one, the phrase means the promise made for believing in Your messengers. In the other, it means on their tongues, and this, he says, is the more apparent.",
+            "bn": "আলা রুসুলিক কথাটার শব্দে শব্দে অর্থ 'তোমার রাসূলদের উপর'। তাবারী, বাগাভী ও কুরতুবী এর ব্যাখ্যা করেন 'তোমার রাসূলদের মুখে', মানে ওয়াদাটা আমাদের কাছে এসেছে তাঁদের কথার ভেতর দিয়ে। কুরতুবী তুলনা দেন ১২:৮২ আয়াতের 'জনপদকে জিজ্ঞেস করুন' কথাটার সঙ্গে। সেখানে জনপদের মানুষকে বোঝানো হয়েছে, যদিও শব্দটা উহ্য। ইবন কাসীর দুটি মত লেখেন। একটিতে অর্থ, তোমার রাসূলদের উপর ঈমান আনার জন্য যে ওয়াদা। অন্যটিতে অর্থ, তাঁদের মুখে দেওয়া ওয়াদা। তাঁর মতে এই দ্বিতীয়টিই বেশি স্পষ্ট।"
+          },
+          {
+            "en": "What was promised? The verse leaves it open, and the commentaries fill it differently. At-Tabari: that Allah would raise the word of truth by supporting them. Ma'arif al-Qur'an: the blessings of Paradise. Al-Baghawi, explaining one of the views he lists, says grace and mercy. The Muyassar names victory, being firmly established, enabling and guidance. As-Sa'di joins the two worlds: victory and prominence in this life, and in the next the winning of Allah's good pleasure and His Garden.",
+            "bn": "কী সেই ওয়াদা? আয়াত তা খোলা রেখেছে, আর তাফসীরগুলো তা ভিন্ন ভিন্নভাবে পূরণ করেছে। তাবারী বলেন, আল্লাহ তাঁদের সাহায্য করে সত্যের কথাকে উঁচু করবেন। মাআরিফুল কুরআন বলে জান্নাতের নিয়ামতের কথা। বাগাভী তাঁর লেখা মতগুলোর একটির ব্যাখ্যায় বলেন, অনুগ্রহ আর রহমত। মুয়াসসার নাম নেয় সাহায্য, প্রতিষ্ঠা, তাওফীক আর হেদায়েতের। সা'দী দুই জগৎকে একসঙ্গে আনেন: দুনিয়ায় সাহায্য ও বিজয়, আর আখিরাতে আল্লাহর সন্তুষ্টি ও তাঁর জান্নাত লাভ।"
+          },
+          {
+            "en": "Al-Qurtubi has an answer of another kind. He takes the promise to be what has been mentioned of the prophets and the angels asking forgiveness for the believers: the supplication of Nuh (AS) for the believers, that of Ibrahim (AS), and the Prophet ﷺ seeking forgiveness for his community. He gives no verse numbers; 71:28, 14:41 and 40:7 carry such prayers.",
+            "bn": "কুরতুবীর জবাবটা অন্য ধরনের। তাঁর মতে এই ওয়াদা হলো মুমিনদের জন্য নবীদের আর ফেরেশতাদের ইস্তিগফার, যার কথা বর্ণিত হয়েছে: মুমিনদের জন্য নূহ (আঃ)-এর দোয়া, ইবরাহীম (আঃ)-এর দোয়া, আর নিজের উম্মতের জন্য নবী ﷺ-এর মাফ চাওয়া। আয়াতের নম্বর তিনি দেননি। এমন দোয়া আছে ৭১:২৮, ১৪:৪১ ও ৪০:৭ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Ask for a Promise",
+          "bn": "ওয়াদা আছে, তবু চাওয়া কেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, al-Baghawi and al-Qurtubi all stop at the same place. These people know that Allah does not break His promise; they say so themselves before the verse ends. Why, then, ask Him to keep it? At-Tabari says the people of inquiry differed, and he sets out three answers before giving his own. The first is that the words have the form of a request and the sense of a statement: forgive us, wipe away our misdeeds and take us with the righteous, so that You may give us what You promised.",
+            "bn": "তাবারী, বাগাভী ও কুরতুবী তিনজনই একই জায়গায় এসে থামেন। এই মানুষগুলো জানেন, আল্লাহ ওয়াদার খেলাফ করেন না। আয়াত শেষ হওয়ার আগে তাঁরা নিজেরাই তা বলেন। তাহলে ওয়াদা পূরণের কথা তাঁকে বলা কেন? তাবারী জানান, এ নিয়ে গবেষকদের মধ্যে মতভেদ আছে। নিজের মত দেওয়ার আগে তিনি তিনটি জবাব সাজিয়ে দেন। প্রথমটি হলো, কথাটার রূপ চাওয়ার, কিন্তু অর্থ বিবরণের: আমাদের মাফ করো, মন্দ মুছে দাও, নেককারদের সঙ্গে মৃত্যু দাও, যেন তুমি ওয়াদার জিনিস আমাদের দাও।"
+          },
+          {
+            "en": "Those who said this, at-Tabari reports, reasoned that what Allah promised on the tongues of His messengers is not given because someone asked for it. He began it Himself as a favour, and then He fulfils it. Al-Baghawi lists the same answer first, under 'it is said', in nearly the same terms: its wording is a supplication and its meaning a statement. Neither of them attaches a name to it. On this view the real asking lies in the verse before, in the plea for forgiveness and a good death.",
+            "bn": "তাবারীর বর্ণনায়, এ মতের লোকদের যুক্তি ছিল এই: রাসূলদের মুখে আল্লাহ যে ওয়াদা দিয়েছেন, তা কারও দোয়ার কারণে দেওয়া হয় না। তিনি নিজেই অনুগ্রহ করে তা শুরু করেছেন, তারপর তিনিই তা পূরণ করেন। বাগাভীও 'বলা হয়' বলে এই জবাবটিই সবার আগে আনেন, প্রায় একই ভাষায়: শব্দে এটা দোয়া, অর্থে বিবরণ। দুজনের কেউই এর সঙ্গে কারও নাম জোড়েননি। এ মতে আসল চাওয়াটা আগের আয়াতে, মাফ আর ভালো মৃত্যুর আরজিতে।"
+          },
+          {
+            "en": "The second answer hears a real request, but a humble one: make us among those to whom You give what You promised. To ask as people already entitled, its holders say in at-Tabari, would have been to praise themselves, and that is not the way of believers of virtue. Al-Baghawi has it too: unsure of deserving that honour, they asked to be made deserving. Al-Qurtubi's first answer is close: they asked to be among those promised the Garden, spared disgrace and punishment. Ma'arif al-Qur'an is similar: enable us to deserve the promise, and to stay firm in faith and good deeds until death.",
+            "bn": "দ্বিতীয় জবাবে এটা সত্যিকারের চাওয়া, তবে বিনয়ের চাওয়া: যাদের তুমি ওয়াদার জিনিস দেবে, আমাদের তাদের একজন করো। তাবারীর বর্ণনায় এ মতের লোকেরা বলেন, হকদার হিসেবে চাইলে সেটা হতো নিজেদের প্রশংসা করা, আর মর্যাদাবান মুমিনদের স্বভাব তা নয়। বাগাভীও মতটি আনেন: সেই সম্মানের যোগ্য হওয়ার ব্যাপারে তাঁরা নিশ্চিত ছিলেন না, তাই যোগ্য করে দেওয়ার দোয়া করেছেন। কুরতুবীর প্রথম জবাবও এর কাছাকাছি: যাদের জান্নাতের ওয়াদা দেওয়া হয়েছে, লাঞ্ছনা ও শাস্তি এড়িয়ে তাঁরা সেই দলে থাকতে চেয়েছেন। মাআরিফুল কুরআনও এই চাওয়ার উদ্দেশ্য কাছাকাছিভাবে বোঝায়: আমাদের এই ওয়াদার যোগ্য হওয়ার তাওফীক দাও, আর শেষ নিঃশ্বাস পর্যন্ত ঈমান ও নেক আমলে অটল রাখো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Hour Had Been Named",
+          "bn": "সময় বলে দেওয়া হয়নি"
+        },
+        "p": [
+          {
+            "en": "The third answer looks at time. They had been promised help against their enemies, but no hour had been set for it, so they asked for it to come soon. Its holders, in at-Tabari's report, say that people whom Allah describes in this way could not have doubted His word; what they longed for was the gladness of victory and rest for the body. Al-Baghawi and al-Qurtubi each list this view third. The speakers, al-Qurtubi adds, are the Prophet's ﷺ Companions, asking for the honour of the religion.",
+            "bn": "তৃতীয় জবাবের নজর সময়ের দিকে। শত্রুর বিরুদ্ধে সাহায্যের ওয়াদা তাঁরা পেয়েছিলেন, কিন্তু তার কোনো সময় বলে দেওয়া হয়নি। তাই তাঁরা চাইলেন, তা যেন তাড়াতাড়ি আসে। তাবারীর বর্ণনায় এ মতের লোকেরা বলেন, আল্লাহ যাঁদের এমন গুণের কথা বলেছেন, তাঁরা তাঁর কথায় সন্দেহ করতে পারেন না। তাঁরা চেয়েছিলেন বিজয়ের আনন্দ আর শরীরের একটু বিশ্রাম। বাগাভী ও কুরতুবী দুজনেই মতটি তিন নম্বরে আনেন। কুরতুবী যোগ করেন, কথাগুলো নবী ﷺ-এর সাহাবীদের, আর তাঁরা তা চেয়েছিলেন দ্বীনের সম্মানের জন্য।"
+          },
+          {
+            "en": "At-Tabari's own preference is close to this. These words, he says, belong to those who left their homes for Allah and His Messenger ﷺ, and to others who followed him: we know You do not break Your promise, but we have no patience to match Your forbearance with those enemies, so hasten Your help. His evidence is Allah's answer in 3:195, which names those who emigrated, were driven out and were harmed. It was the prayer of a wronged community about its own time, and it licenses nothing against any living person or community.",
+            "bn": "তাবারীর নিজের পছন্দ এর কাছাকাছি। তিনি বলেন, এ কথা তাঁদের, যাঁরা আল্লাহ ও তাঁর রাসূল ﷺ-এর জন্য ঘর ছেড়েছেন, আর তাঁর অন্য অনুসারীদের: আমরা জানি তুমি ওয়াদার খেলাফ করো না, কিন্তু ওই শত্রুদের ব্যাপারে তোমার যে সহনশীলতা, তার মতো ধৈর্য আমাদের নেই, তাই সাহায্য তাড়াতাড়ি দাও। তাঁর দলিল ৩:১৯৫ আয়াতে আল্লাহর জবাব। সেখানে তাঁদের কথাই আসে, যাঁরা হিজরত করেছেন, বিতাড়িত হয়েছেন, কষ্ট সয়েছেন। এটা ছিল মজলুম এক জামাতের নিজেদের সময় নিয়ে দোয়া। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না।"
+          },
+          {
+            "en": "He sets the first two answers aside on grounds of language. In Arabic speech, he argues, 'do such a thing for us' does not mean 'so that You may do it', just as 'come to me and speak to me' does not mean 'come to me so that you may speak to me'. Nor is 'give us what You promised' known in the sense of 'make us among those You gave it to', though he allows that the meaning may lead there. The preference is his; al-Baghawi and al-Qurtubi list the views without choosing, and this reflection takes no side.",
+            "bn": "প্রথম দুটি জবাব তিনি সরিয়ে রাখেন ভাষার যুক্তিতে। আরবদের কথায় 'আমাদের জন্য এটা করো' বলে 'যাতে তুমি এটা করো' বোঝানো হয় না। যেমন 'আমার কাছে এসো আর আমার সঙ্গে কথা বলো' মানে 'আমার কাছে এসো যাতে তুমি আমার সঙ্গে কথা বলো' নয়। 'ওয়াদার জিনিস আমাদের দাও' বলে 'যাদের দিয়েছ আমাদের তাদের দলে নাও' বোঝানোও প্রচলিত নয়। তবে তিনি মানেন, অর্থটা সেখানে গিয়ে পৌঁছাতে পারে। এ পছন্দ তাঁর নিজের। বাগাভী ও কুরতুবী মতগুলো লেখেন, কোনোটি বেছে নেন না। এই লেখাও কোনো পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Asking Is the Point",
+          "bn": "চাওয়াটাই যখন আসল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's second answer, found in none of the other commentaries read here, moves the question altogether. They made this supplication, he says, by way of worship and humility. He compares the prayer in 21:112, 'my Lord, judge with the truth', though Allah judges only with the truth. The reflection on 40:55 meets the same thought, and the reflection on 2:186 gives the hadith that du'a is worship.",
+            "bn": "কুরতুবীর দ্বিতীয় জবাব এখানে পড়া অন্য কোনো তাফসীরে নেই, আর সেটা প্রশ্নটাকেই অন্য জায়গায় নিয়ে যায়। তিনি বলেন, তাঁরা এ দোয়া করেছেন ইবাদত ও বিনয় হিসেবে। তুলনা দেন ২১:১১২ আয়াতের দোয়ার সঙ্গে, 'হে আমার রব, হক অনুযায়ী ফয়সালা করো', অথচ আল্লাহ হক ছাড়া ফয়সালা করেনই না। ৪০:৫৫ আয়াতের আলোচনায় একই ভাবনা এসেছে, আর দোয়াই যে ইবাদত, সেই হাদীস আছে ২:১৮৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "How should such a request sound? A narration that no commentary here attaches to this verse answers. In Sahih Muslim (2679), Abu Hurayrah (RA) reports that Allah's Messenger ﷺ said: \"When one of you makes a supplication (to his Lord) one should not say: O Allah, grant me pardon, if Thou so likest, but one should beg one's (Lord) with a will and full devotion, for there is nothing so great in the eye of Allah which He cannot grant.\" The speakers of this verse ask in just that way: give us, with no 'if'.",
+            "bn": "এমন চাওয়ার সুর কেমন হওয়া উচিত? একটি হাদীসে তার জবাব আছে, যদিও এখানকার কোনো তাফসীর সেটি এ আয়াতের সঙ্গে জোড়েনি। সহীহ মুসলিমে (২৬৭৯) আবু হুরায়রা (রাঃ) বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: \"তোমাদের কেউ যখন দোয়া করে, সে যেন না বলে: হে আল্লাহ, তুমি চাইলে আমাকে মাফ করো। বরং সে যেন দৃঢ়তার সঙ্গে চায় আর বড় আশা নিয়ে চায়। কারণ আল্লাহ যা দান করেন, তার কোনো কিছুই তাঁর কাছে বড় নয়।\" এই আয়াতের মানুষগুলো ঠিক এভাবেই চান: আমাদের দাও। মাঝখানে কোনো 'যদি' নেই।"
+          },
+          {
+            "en": "The Prophet ﷺ himself asked for something he had been promised. On the day of Badr he stretched out his hands and called on his Lord to fulfil His promise to him; the reflection on 8:9 gives the report. No commentary read here ties it to this verse; the link is ours. At-Tabari ends his own comment with a saying of Ibn Jurayj on 'give us what You promised us': he is seeking the fulfilment of Allah's promise.",
+            "bn": "নবী ﷺ নিজেও এমন জিনিস চেয়েছেন, যার ওয়াদা তাঁকে দেওয়া হয়েছিল। বদরের দিন তিনি দুহাত বাড়িয়ে রবকে ডেকেছেন, তাঁকে দেওয়া ওয়াদা পূরণ করতে বলেছেন। বর্ণনাটি আছে ৮:৯ আয়াতের আলোচনায়। এখানে পড়া কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি, মিলটা আমাদের টানা। আর তাবারী নিজের আলোচনা শেষ করেন ইবন জুরাইজের একটি কথা দিয়ে। 'আমাদের যে ওয়াদা দিয়েছ তা দাও', এ নিয়ে তিনি বলেন: সে আল্লাহর ওয়াদার পূরণ চাইছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Dread Being Shown",
+          "bn": "যা প্রকাশ পাওয়ার ভয়"
+        },
+        "p": [
+          {
+            "en": "Wa-la tukhzina yawma l-qiyamah: and do not disgrace us on the Day of Resurrection. Al-Baghawi unfolds the verb in four: do not punish us, do not destroy us, do not expose us, do not humiliate us. Al-Qurtubi has the same four and adds two: do not put us far from You, and do not hate us. Ibn Kathir names the place of it, before the eyes of all creation. The Muyassar and at-Tabari name its cause, our own sins: do not expose us by them, and at-Tabari continues, but wipe them away from us and forgive us them.",
+            "bn": "ওয়া লা তুখযিনা ইয়াওমাল কিয়ামাহ: আর কিয়ামতের দিন আমাদের লাঞ্ছিত কোরো না। বাগাভী ক্রিয়াটি চার ভাগে খুলে বলেন: আমাদের শাস্তি দিয়ো না, ধ্বংস কোরো না, আমাদের দোষ ফাঁস কোরো না, অপমান কোরো না। কুরতুবীও এই চারটি বলেন, সঙ্গে আরও দুটি: আমাদের দূরে সরিয়ে দিয়ো না, আর আমাদের ঘৃণা কোরো না। ইবন কাসীর বলেন জায়গাটার কথা, সব সৃষ্টির চোখের সামনে। মুয়াসসার ও তাবারী বলেন কারণের কথা, আমাদের নিজেদের গুনাহ: সেগুলো দিয়ে আমাদের অপদস্থ কোরো না। তাবারী আরও বলেন, বরং সেগুলো মুছে দাও, মাফ করে দাও।"
+          },
+          {
+            "en": "The word has already been heard. In 3:192 the same speakers said that whoever Allah admits to the Fire, He has disgraced, and the abridged English of Ibn Kathir explains that as being humiliated before all people on the Day of Gathering. The last plea turns that sentence into a request: let it not be us. Ma'arif al-Qur'an reads it as a wish to be spared a hard reckoning and the shame of their misdeeds, even where pardon follows: a prayer for outright forgiveness.",
+            "bn": "শব্দটা আগেই একবার শোনা গেছে। ৩:১৯২ আয়াতে এই মানুষেরাই বলেছিলেন, আল্লাহ যাকে আগুনে ঢোকান, তাকে তিনি লাঞ্ছিত করেছেন। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে এর ব্যাখ্যা, হাশরের দিন সব মানুষের সামনে অপমানিত হওয়া। শেষ আরজিতে সেই কথাটাই দোয়া হয়ে ফিরে আসে: আমরা যেন তাদের মধ্যে না পড়ি। মাআরিফুল কুরআনের পাঠে তাঁরা কঠিন হিসাব থেকে রেহাই চান। মন্দ কাজের লজ্জা থেকেও রেহাই চান, তার পরে মাফ মিললেও। এ দোয়া সরাসরি ক্ষমার, বলে মাআরিফ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word He Keeps",
+          "bn": "যে কথা তিনি রাখেন"
+        },
+        "p": [
+          {
+            "en": "Innaka la tukhlifu l-mi'ad: You do not break the promise. The surah said nearly this near its beginning, in 3:9, at the end of another prayer: Allah does not break the promise. There it is said about Him; here it is said to Him. Ibn Kathir ties al-mi'ad to one appointment above all, the one His messengers told of: people rising on the Day of Resurrection to stand before Him.",
+            "bn": "ইন্নাকা লা তুখলিফুল মীআদ: তুমি ওয়াদার খেলাফ করো না। সূরার শুরুর দিকে, ৩:৯ আয়াতে, আরেকটি দোয়ার শেষে প্রায় একই কথা এসেছে: আল্লাহ ওয়াদার খেলাফ করেন না। সেখানে কথাটা তাঁর সম্পর্কে, এখানে সরাসরি তাঁকে বলা। ইবন কাসীর আল-মীআদকে বিশেষ করে একটি নির্ধারিত সময়ের সঙ্গে জোড়েন, যার খবর রাসূলেরা দিয়েছেন: কিয়ামতের দিন তাঁর সামনে মানুষের দাঁড়ানো।"
+          },
+          {
+            "en": "The Muyassar hears generosity in the words: You are generous and do not break a promise You made to Your servants. As-Sa'di gives them as the reason behind the request, for Allah does not break the promise, and then he says that Allah answered their supplication and accepted their pleading. The answer begins with the very next words of the surah, and the reflection on 3:195 opens it.",
+            "bn": "মুয়াসসার কথাটায় উদারতা শোনে: তুমি মহানুভব, বান্দাদের যে ওয়াদা দিয়েছ তার খেলাফ করো না। সা'দীর কাছে এটাই চাওয়ার পেছনের কারণ, আল্লাহ তো ওয়াদার খেলাফ করেন না। এরপরই তিনি বলেন, আল্লাহ তাঁদের দোয়া কবুল করেছেন, তাঁদের কাকুতি গ্রহণ করেছেন। সূরার ঠিক পরের কথাতেই সেই জবাব শুরু। তার আলোচনা আছে ৩:১৯৫ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Prayer for the Waiting",
+          "bn": "অপেক্ষায় থাকা মানুষের দোয়া"
+        },
+        "p": [
+          {
+            "en": "No commentary read here attaches a sound hadith to this verse alone. Ibn Kathir brings two reports under it and voices a reservation about each, so their content is left out. He also says that the Prophet ﷺ used to recite these ten verses from the end of the surah when he rose at night to pray, and this prayer is among them. With that he quotes al-Bukhari's report of the night Ibn Abbas (RA) spent in the house of Maymunah (RA); it is in the reflection on 3:190 and 3:191.",
+            "bn": "এখানে পড়া কোনো তাফসীর শুধু এই আয়াতের সঙ্গে কোনো সহীহ হাদীস জোড়েনি। ইবন কাসীর এর নিচে দুটি বর্ণনা আনেন, কিন্তু দুটি নিয়েই নিজের আপত্তি জানান, তাই সেগুলোর বিষয়বস্তু বাদ রাখা হলো। তিনি আরও বলেন, নবী ﷺ রাতে নামাযের জন্য উঠলে সূরার শেষের এই দশটি আয়াত তিলাওয়াত করতেন। এই দোয়াও তার মধ্যে পড়ে। সঙ্গে তিনি বুখারীর সেই রাতের বর্ণনা আনেন, যে রাত ইবন আব্বাস (রাঃ) মায়মূনা (রাঃ)-এর ঘরে কাটিয়েছিলেন। বর্ণনাটি আছে ৩:১৯০ ও ৩:১৯১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "If you are in that stretch now, this prayer is yours to borrow. You need not feel worthy first; one of the answers above hears in it people unsure of exactly that. You need not explain what you are ashamed of; He knows it, and the verse asks Him to cover it. Say it in Arabic or in your own language, in the last part of the night or on the bus home: our Lord, give us what You promised, and do not shame us on that Day. Then rest on the words that close it: You do not break the promise.",
+            "bn": "আপনি যদি এখন সেই অপেক্ষার মধ্যে থাকেন, তবে দোয়াটা আপনারও। আগে নিজেকে যোগ্য মনে হতে হবে, এমন নয়। উপরের একটি জবাবে এ দোয়া এমন মানুষেরই কণ্ঠ, যাঁরা নিজেদের যোগ্যতা নিয়ে নিশ্চিত ছিলেন না। কী নিয়ে লজ্জা, তা বুঝিয়ে বলারও দরকার নেই। তিনি জানেন, আর এ আয়াত সেটা ঢেকে দেওয়ারই আরজি। আরবিতে বলুন বা নিজের ভাষায়, শেষ রাতে বা বাসে বাড়ি ফেরার পথে: হে আমাদের রব, যা ওয়াদা করেছ তা দাও, আর সেদিন আমাদের লজ্জায় ফেলো না। তারপর আয়াতের শেষ কথাটার উপর মনকে একটু জিরোতে দিন: তুমি ওয়াদার খেলাফ করো না।"
+          }
+        ]
+      }
+    ]
+  },
   "3:195": {
     "sections": [
       {
