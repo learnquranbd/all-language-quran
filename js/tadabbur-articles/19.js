@@ -6459,6 +6459,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:71": {
+    "sections": [
+      {
+        "h": {
+          "en": "Now the Word Is You",
+          "bn": "এবার সম্বোধন সরাসরি তোমরা"
+        },
+        "p": [
+          {
+            "en": "For three verses the speech has been about them. In 19:68 an oath says that the deniers will be gathered and brought round Hell on their knees, and in 19:70 Allah says He knows best who most deserves it. Then the pronoun turns. Wa in minkum illa wariduha: there is none of you but will come to it. The whole verse is nine Arabic words, and a listener who had been watching other people's end finds himself inside the sentence.",
+            "bn": "তিনটি আয়াত ধরে কথা চলছিল তাদের নিয়ে। ১৯:৬৮ আয়াতে কসম করে বলা হয়েছে, অস্বীকারকারীদের জড়ো করে জাহান্নামের চারপাশে নতজানু অবস্থায় আনা হবে। ১৯:৭০ আয়াতে আল্লাহ বলছেন, কে এর সবচেয়ে বেশি যোগ্য তা তিনিই ভালো জানেন। এরপর সর্বনামটা ঘুরে যায়। ওয়া ইম মিনকুম ইল্লা ওয়ারিদুহা: তোমাদের মধ্যে এমন কেউ নেই, যে সেখানে পৌঁছাবে না। গোটা আয়াত আরবিতে মাত্র নয়টি শব্দ। যে শ্রোতা এতক্ষণ অন্যদের পরিণতি দেখছিল, সে হঠাৎ দেখে বাক্যটার ভেতরে সে নিজেও আছে।"
+          },
+          {
+            "en": "Who is this you? At-Tabari paraphrases it as O people, and so does the Muyassar. As-Sa'di says it addresses all creatures, the righteous and the wicked, the believer and the disbeliever. Al-Qurtubi calls this the view of most: the whole world is addressed, and all must come. A narrower answer, that you means only the deniers, has its place further on.",
+            "bn": "এই 'তোমরা' কারা? তাবারী এর ব্যাখ্যায় বলেন, হে মানুষ। মুয়াসসারও তা-ই বলে। সা'দীর মতে সম্বোধনটি সমস্ত সৃষ্টির প্রতি: নেককার ও বদকার, মুমিন ও কাফির সবাই। কুরতুবী বলেন, এটাই অধিকাংশের মত: কথাটি গোটা জগতের উদ্দেশে, আর পৌঁছাতে হবে সবাইকেই। আরেকটি সংকীর্ণ উত্তরও আছে, যেখানে 'তোমরা' মানে শুধু অস্বীকারকারীরা। তা আসবে সামনে।"
+          },
+          {
+            "en": "This verse does not stand alone. The next words are: then We will save those who feared Allah, and leave the wrongdoers in it on their knees (19:72). It has its own reflection; here it only needs to stay in sight from the start, because whoever hears of the coming without the saving has stopped in the middle of what Allah said.",
+            "bn": "এ আয়াত একা দাঁড়িয়ে নেই। ঠিক পরের কথাটি হলো: তারপর যারা আল্লাহকে ভয় করেছে তাদের আমি রক্ষা করব, আর যালিমদের সেখানে নতজানু অবস্থায় রেখে দেব (১৯:৭২)। সে আয়াতের আলাদা আলোচনা আছে। এখানে শুধু চাই, শুরু থেকেই সেটা চোখের সামনে থাকুক। কারণ যে পৌঁছানোর কথা শুনল অথচ রক্ষা পাওয়ার কথা শুনল না, সে আল্লাহর কথার মাঝপথে থেমে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Oath Inside the Sentence",
+          "bn": "বাক্যের ভেতরে লুকানো কসম"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi hears an oath in these words, and al-Baghawi reports under it is said that the oath is left unspoken: by Allah, there is not one of you but will come to it. The verse closes, kana 'ala rabbika hatman maqdiyya. Mujahid and Ibn Jurayj, in at-Tabari, explain it as a decree; Ibn Mas'ud (RA) and Qatada as a binding oath. As-Sa'di says who is bound: Allah made it binding on Himself, so it must take effect.",
+            "bn": "কুরতুবী এই কথায় একটি কসম শুনতে পান। বাগাভী 'বলা হয়' বলে জানান, কসমটা এখানে উহ্য: আল্লাহর কসম, তোমাদের একজনও নেই যে সেখানে পৌঁছাবে না। আয়াত শেষ হয় এভাবে: কানা আলা রাব্বিকা হাতমাম মাকদিয়্যা। তাবারীর বর্ণনায় মুজাহিদ ও ইবন জুরাইজ এর অর্থ করেন ফয়সালা, আর ইবন মাসউদ (রাঃ) ও কাতাদা বলেন অবধারিত কসম। কার উপর অবধারিত, সা'দী তা বলে দেন: আল্লাহ নিজেই এটি নিজের উপর অবধারিত করেছেন, তাই তা ঘটবেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Entering, Then Brought Out",
+          "bn": "ভেতরে ঢোকা, তারপর বেরিয়ে আসা"
+        },
+        "p": [
+          {
+            "en": "The great dispute is over one word, wurud, the coming. The first answer is entering. At-Tabari reports it from Ibn 'Abbas (RA) through several chains, and in one report from Ibn Mas'ud (RA); al-Qurtubi adds Khalid ibn Ma'dan and Ibn Jurayj. When a man disputed it, Ibn 'Abbas recited two verses with the same root: 21:98, in which the idolaters are told they will come to Hell, and 11:98, in which Pharaoh leads his people into the Fire. In al-Baghawi's telling he asked, after the first: did these enter it, or not?",
+            "bn": "বড় মতভেদটা একটি শব্দ নিয়ে: উরূদ, অর্থাৎ পৌঁছানো। প্রথম উত্তর হলো প্রবেশ করা। তাবারী কয়েকটি সনদে ইবন আব্বাস (রাঃ) থেকে এ মত আনেন, আর এক বর্ণনায় ইবন মাসউদ (রাঃ) থেকেও। কুরতুবী এর সঙ্গে যোগ করেন খালিদ ইবন মা'দান ও ইবন জুরাইজের নাম। এক লোক এ নিয়ে তর্ক করলে ইবন আব্বাস (রাঃ) একই ধাতুর দুটি আয়াত পড়ে শোনান। একটি ২১:৯৮, যেখানে মুশরিকদের বলা হয়েছে তারা জাহান্নামে পৌঁছাবে। অন্যটি ১১:৯৮, যেখানে ফিরআউন নিজের কওমকে আগুনে নিয়ে নামায়। বাগাভীর বর্ণনায় প্রথমটি পড়ে তিনি জিজ্ঞেস করেছিলেন: এরা কি সেখানে ঢুকল, নাকি ঢুকল না?"
+          },
+          {
+            "en": "Al-Baghawi calls this the view of most and judges it sounder: all enter, then Allah brings out the people of faith. His argument from the next verse, with al-Qurtubi's, is in the reflection on 19:72. Al-Qurtubi too says the apparent sense is entering. As-Sa'di, listing the view, says the Fire is then cool and safe for the believers. Reports that put this meaning in the Prophet's ﷺ own words, through Jabir (RA), are only mentioned here; Ibn Kathir calls one of them gharib.",
+            "bn": "বাগাভী একে অধিকাংশের মত বলেন, আর নিজেও এটিকেই বেশি সঠিক মনে করেন: সবাই ঢুকবে, তারপর আল্লাহ ঈমানদারদের বের করে আনবেন। পরের আয়াত থেকে তিনি আর কুরতুবী যে যুক্তি দেন, তা আছে ১৯:৭২ আয়াতের আলোচনায়। কুরতুবীও বলেন, শব্দের বাহ্যিক অর্থ প্রবেশ করাই। সা'দী মতটি উল্লেখ করে বলেন, আগুন তখন মুমিনদের জন্য শীতল ও নিরাপদ হবে। জাবির (রাঃ)-এর সূত্রে কিছু বর্ণনায় এ অর্থ নবী ﷺ-এর নিজের কথা হিসেবে এসেছে। এখানে সেগুলোর শুধু উল্লেখ রইল, কারণ ইবন কাসীর এর একটিকে গরীব বলেছেন।"
+          },
+          {
+            "en": "How does this sit beside 21:101, where those for whom the best has gone before are kept far from it? The holders of this view answered, in al-Qurtubi: far from its torment, for whoever enters and feels no pain is in truth far from it. Al-Qurtubi finds that Khalid ibn Ma'dan's words, told in the reflection on 19:72, gather the scattered views: whoever comes to it and is not hurt has been kept far from it and saved. He prays that Allah save us from it by His favour, and make us among those who enter it safe and leave it having gained.",
+            "bn": "তাহলে ২১:১০১ আয়াতের কী হবে, যেখানে বলা হয়েছে যাদের জন্য আগেই কল্যাণ নির্ধারিত, তাদের আগুন থেকে দূরে রাখা হবে? কুরতুবীর বর্ণনায় এ মতের লোকেরা জবাব দেন: দূরে মানে তার আযাব থেকে দূরে। যে ঢুকল অথচ কোনো ব্যথা টের পেল না, সে তো আসলে দূরেই রইল। খালিদ ইবন মা'দানের কথাটি আছে ১৯:৭২ আয়াতের আলোচনায়। কুরতুবী বলেন, সে কথায় ছড়ানো মতগুলো এক জায়গায় এসে মেলে: যে আগুনের কাছে পৌঁছাল অথচ তাতে কষ্ট পেল না, তাকে দূরেই রাখা হলো, রক্ষা করা হলো। তারপর তিনি দোয়া করেন, আল্লাহ যেন নিজ অনুগ্রহে আমাদের তা থেকে বাঁচান, আর আমাদের তাদের দলে রাখেন যারা নিরাপদে ঢুকবে আর সফল হয়ে বেরিয়ে আসবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Basra, but Not In",
+          "bn": "বসরায় পৌঁছেছি, ভেতরে ঢুকিনি"
+        },
+        "p": [
+          {
+            "en": "The second answer is passing over it. Al-Hasan argued from ordinary speech: you say, I came to Basra, and I did not enter it. The coming, he said, is that they pass over the Sirat. At-Tabari reports the passing from Qatada, and from 'Abdullah (RA), whose description of the crossing is in the reflection on 19:72. In it the angels say, O Allah, keep safe, keep safe.",
+            "bn": "দ্বিতীয় উত্তর হলো তার উপর দিয়ে পার হওয়া। হাসান যুক্তি দেন মানুষের মুখের ভাষা থেকে: আপনি তো বলেন, বসরায় পৌঁছেছি, কিন্তু ভেতরে ঢুকিনি। তাঁর মতে পৌঁছানো মানে সিরাতের উপর দিয়ে পার হওয়া। তাবারী পার হওয়ার মতটি আনেন কাতাদা থেকে, আর আবদুল্লাহ (রাঃ) থেকেও। আবদুল্লাহর দেওয়া সেই বিবরণ আছে ১৯:৭২ আয়াতের আলোচনায়। তাতে ফেরেশতারা বলছেন, হে আল্লাহ, নিরাপদ রাখুন, নিরাপদ রাখুন।"
+          },
+          {
+            "en": "Al-Qurtubi lists Ibn 'Abbas and Ibn Mas'ud (RA) here too, with Ka'b al-Ahbar and as-Suddi, so the first two names stand on both sides. The Muyassar explains the verse this way. This side also argued, al-Qurtubi says, from a sound hadith of Abu Sa'id al-Khudri (RA) in Sahih Muslim (183), where the bridge is set up over Hell and intercession is allowed. It does not cite our verse, and its words on intercession are in the reflection on 21:28.",
+            "bn": "কুরতুবী এ মতেও ইবন আব্বাস ও ইবন মাসউদ (রাঃ)-এর নাম আনেন, সঙ্গে কা'ব আল-আহবার ও সুদ্দীর নাম। প্রথম দুটি নাম তাই দুই পাশেই আছে। মুয়াসসারও আয়াতটির এ ব্যাখ্যাই দেয়। কুরতুবী জানান, এ পক্ষ আবু সাঈদ খুদরী (রাঃ)-এর একটি সহীহ হাদীস থেকেও দলিল নেয়। সেটি আছে সহীহ মুসলিমে (১৮৩), যেখানে জাহান্নামের উপর সেতু বসানো হয় আর শাফাআতের অনুমতি দেওয়া হয়। তাতে আমাদের আয়াতের উল্লেখ নেই। শাফাআত নিয়ে এ হাদীসের কথাগুলো আছে ২১:২৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Near Enough to See It",
+          "bn": "দেখতে পাওয়ার মতো কাছে"
+        },
+        "p": [
+          {
+            "en": "A third answer keeps the word at the edge: the coming is nearness and sight. Al-Qurtubi reports a group who said that people will be reckoned close to Hell and will look at it; then Allah saves those who feared Him from what they looked at, and they are taken to the Garden. Al-Baghawi reports it too: presence and seeing, not entering. Both bring 28:23, where Musa (AS) came to the water of Madyan. He reached it without going in, as the reflection there explains.",
+            "bn": "তৃতীয় উত্তর শব্দটিকে কিনারাতেই রাখে: পৌঁছানো মানে কাছে আসা আর দেখা। কুরতুবী একদলের কথা আনেন, যাদের মতে মানুষের হিসাব হবে জাহান্নামের কাছেই, আর তারা সেদিকে তাকিয়ে থাকবে। তারপর যারা আল্লাহকে ভয় করেছে, তারা যা দেখছিল তা থেকে তিনি তাদের রক্ষা করবেন, আর তাদের জান্নাতে নেওয়া হবে। বাগাভীও মতটি আনেন: উপস্থিত হওয়া আর দেখা, প্রবেশ নয়। দুজনেই দলিল দেন ২৮:২৩ আয়াত, যেখানে মূসা (আঃ) মাদইয়ানের পানির কাছে পৌঁছান। তিনি পানির ধারে এসেছিলেন, পানিতে নামেননি। ২৮:২৩ আয়াতের আলোচনায় তা বলা আছে।"
+          },
+          {
+            "en": "Their proof is 21:101, on those kept far from it; some who followed al-Hasan argued from it too. Al-Baghawi has the holders of this third view say that no believer ever enters the Fire, and al-Qurtubi reports that az-Zajjaj preferred their view because of that verse. The answer Ibn 'Abbas (RA) gave to an objection from 21:102 is in the reflection there. Al-Qurtubi also mentions a claim that 21:101 abrogated our verse, and calls it weak: this is no place for abrogation.",
+            "bn": "তাদের দলিল ২১:১০১, যাদের আগুন থেকে দূরে রাখা হবে তাদের আয়াত। হাসানের মত যাঁরা নিয়েছেন, তাঁদের কেউ কেউও এ আয়াত থেকে যুক্তি দেন। বাগাভীর বর্ণনায় এই তৃতীয় মতের লোকেরা বলেন, কোনো মুমিন কখনো আগুনে ঢুকবে না। কুরতুবী জানান, যাজ্জাজ ওই আয়াতের কারণেই এ মতকে প্রাধান্য দিয়েছেন। পাশের আয়াত ২১:১০২ তুলে একবার ইবন আব্বাস (রাঃ)-এর কাছে আপত্তি করা হয়েছিল। তাঁর জবাব আছে ওই আয়াতের আলোচনায়। কেউ কেউ দাবি করেছে, ২১:১০১ আমাদের আয়াতকে মানসূখ করেছে। কুরতুবী সে দাবি উল্লেখ করে দুর্বল বলেন: এটা মানসূখ হওয়ার জায়গাই নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Only the Deniers, or a Fever",
+          "bn": "শুধু অস্বীকারকারী, নাকি জ্বর"
+        },
+        "p": [
+          {
+            "en": "Some did not take you to mean everyone. At-Tabari reports, through a man who is not named, that Ibn 'Abbas (RA) said it means the disbelievers and that no believer comes to it; so his name stands on this side too. He reports the same address from 'Ikrima. A group in al-Qurtubi explained the change of pronoun: Arabic may pass from they to you in mid-speech, as it does between 76:21 and 76:22. Ibn Zayd kept everyone in the address and divided the word; his answer is in the reflection on 19:72.",
+            "bn": "কেউ কেউ 'তোমরা' বলতে সবাইকে বোঝেননি। নাম না বলা এক ব্যক্তির সূত্রে তাবারী বর্ণনা করেন, ইবন আব্বাস (রাঃ) বলেছেন এখানে কাফিররা উদ্দেশ্য, কোনো মুমিন সেখানে পৌঁছাবে না। তাঁর নাম তাই এ পাশেও আছে। ইকরিমা থেকেও তাবারী একই সম্বোধনের কথা আনেন। সর্বনাম কেন বদলাল, কুরতুবীর বর্ণনায় একদল তার ব্যাখ্যা দেন: আরবিতে কথার মাঝখানেই 'তারা' থেকে 'তোমরা'-তে চলে যাওয়া যায়, যেমন হয়েছে ৭৬:২১ ও ৭৬:২২ আয়াতে। ইবন যায়দ সম্বোধনে সবাইকে রেখে শব্দটির অর্থ ভাগ করেন। তাঁর উত্তর আছে ১৯:৭২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Others looked elsewhere. Mujahid said that fever is every believer's share of the Fire, then recited this verse. A report on the same theme, raised to the Prophet ﷺ, is in at-Tabari and al-Qurtubi; Ibn Kathir calls it gharib, so it is only mentioned. Al-Qurtubi has a group who said the coming is a sight of the Fire from the grave. Al-Baghawi relays, as something narrated from Ibn Mas'ud (RA), that what all will come to is the Resurrection.",
+            "bn": "অন্যরা পৌঁছানোর অর্থ খুঁজেছেন অন্য জায়গায়। মুজাহিদ বলেন, জ্বর হলো আগুন থেকে প্রত্যেক মুমিনের ভাগ। তারপর তিনি এ আয়াত পড়েন। একই বিষয়ে নবী ﷺ-এর দিকে সম্পৃক্ত একটি বর্ণনা তাবারী ও কুরতুবীতে আছে। ইবন কাসীর সেটিকে গরীব বলেন, তাই এখানে কেবল উল্লেখ করা হলো। কুরতুবী আরেক দলের কথা আনেন, যাদের মতে পৌঁছানো মানে কবর থেকে আগুন দেখা। আর বাগাভী ইবন মাসউদ (রাঃ) থেকে বর্ণিত বলে জানান, সবাই যেখানে পৌঁছাবে তা হলো কিয়ামত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The View at-Tabari Chose",
+          "bn": "তাবারীর কাছে সবচেয়ে সঠিক মত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets out the views, then judges. The soundest, he writes, is that all come to it, then the believers come away, for Allah saves them, and the disbelievers fall into it. Their coming is what the reports from the Messenger of Allah ﷺ agree on: their passing over the Sirat laid over Hell. That is his own preference; this page weighs none of the views. His first proof is the exchange in which Hafsa (RA) raised this verse and the Prophet ﷺ answered by reciting the next. Sahih Muslim (2496) has it too, and the reflection on 19:72 tells it.",
+            "bn": "তাবারী একে একে সব মত সাজান, তারপর নিজের রায় দেন। তিনি লেখেন, সবচেয়ে সঠিক কথা হলো: সবাই সেখানে পৌঁছাবে, তারপর মুমিনরা সেখান থেকে ফিরে আসবে, আল্লাহ তাদের রক্ষা করবেন, আর কাফিররা তাতে পড়ে যাবে। তাদের পৌঁছানো বলতে তা-ই, যে বিষয়ে রাসূলুল্লাহ ﷺ-এর হাদীসগুলো একমত: জাহান্নামের উপর বসানো সিরাত দিয়ে পার হওয়া। এটি তাঁর নিজের পছন্দ। কোন মতের পাল্লা ভারী, তা মাপা এ লেখার কাজ নয়। তাঁর প্রথম দলিল সেই ঘটনা, যেখানে হাফসা (রাঃ) এ আয়াতের কথা তোলেন আর নবী ﷺ জবাবে পরের আয়াত পড়ে শোনান। সহীহ মুসলিমেও (২৪৯৬) তা আছে, আর ১৯:৭২ আয়াতের আলোচনায় তা বলা হয়েছে।"
+          },
+          {
+            "en": "One narration names the verse. Asked about it, Murrah al-Hamdani narrated from 'Abdullah ibn Mas'ud (RA) that the Messenger of Allah ﷺ said: \"The people will pass over the Fire, then they avert it based upon their deeds. The first of them (would pass over it) like a flash of lightening, then like the wind, then like a fleeing horse, then like a rider fleeing on a mount, then like a man fleeing, then like one walking.\" At-Tirmidhi (3159) grades it hasan and notes that Shu'bah did not raise it to the Prophet ﷺ. Where this English says pass over, the Arabic has yaridu, the verse's own verb.",
+            "bn": "একটি বর্ণনায় আয়াতটির নাম ধরেই কথা এসেছে। মুররা আল-হামদানীকে এ আয়াত নিয়ে জিজ্ঞেস করা হলে তিনি আবদুল্লাহ ইবন মাসউদ (রাঃ) থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: 'মানুষ আগুনের কাছে পৌঁছাবে, তারপর নিজ নিজ আমল নিয়ে সেখান থেকে ফিরে আসবে। তাদের প্রথম দল বিদ্যুৎ চমকের মতো, তারপর বাতাসের মতো, তারপর ছুটন্ত ঘোড়ার মতো, তারপর বাহনে বসা আরোহীর মতো, তারপর মানুষের দৌড়ের মতো, তারপর তার হাঁটার মতো' (আমাদের অনুবাদ)। তিরমিযী (৩১৫৯) একে হাসান বলেন, আর জানান যে শু'বা এটি নবী ﷺ পর্যন্ত পৌঁছাননি। এখানে আরবি ক্রিয়াটি ইয়ারিদু, আয়াতেরই নিজের ক্রিয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Parents Who Lost Their Children",
+          "bn": "যে বাবা-মা সন্তান হারিয়েছেন"
+        },
+        "p": [
+          {
+            "en": "The oath in this verse is remembered in a hadith of consolation. In Sahih al-Bukhari (6656) Abu Hurayrah (RA) narrates that the Messenger of Allah ﷺ said: \"Any Muslim who has lost three of his children will not be touched by the Fire except that which will render Allah's oath fulfilled.\" When al-Bukhari records the hadith elsewhere (1251), he sets the opening words of our verse straight after it.",
+            "bn": "এ আয়াতের কসমের কথা ফিরে এসেছে সান্ত্বনার এক হাদীসে। সহীহ বুখারীতে (৬৬৫৬) আবু হুরায়রা (রাঃ) বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: 'যে মুসলিমের তিনটি সন্তান মারা যায়, আগুন তাকে স্পর্শ করবে না, কেবল কসম পূর্ণ হওয়ার পরিমাণটুকু ছাড়া' (আমাদের অনুবাদ)। আরেক জায়গায় (১২৫১) হাদীসটি আনার পর বুখারী সঙ্গে সঙ্গেই আমাদের আয়াতের শুরুর কথাগুলো বসিয়ে দেন।"
+          },
+          {
+            "en": "Al-Qurtubi allows that the exception may stand apart from what precedes it. On that reading the Fire does not touch such a parent at all; only the oath must still be kept, by crossing the Sirat, or by seeing, or by an entering that is safe. He adds that the children of Muslims are in the Garden, and reasons that mercy could hardly come down on parents for the sake of a child who was not himself shown mercy. So a parent who carries this grief is met with comfort in the discussion of this verse.",
+            "bn": "কুরতুবীর মতে, হাদীসের ব্যতিক্রমের অংশটি আগের কথা থেকে আলাদাও হতে পারে। অর্থাৎ আগুন এমন বাবা-মাকে একেবারেই স্পর্শ করবে না, শুধু কসমটা পূর্ণ হতে হবে: সিরাত পার হয়ে, কিংবা দেখে, কিংবা নিরাপদে ঢুকে। তিনি আরও বলেন, মুসলিমদের শিশুসন্তানেরা জান্নাতে। তাঁর যুক্তি হলো, যে সন্তানের কারণে বাবা-মায়ের উপর রহমত নামে, সেই সন্তান নিজে রহমত পাবে না, এ হতে পারে না। এ শোক যে বাবা-মা বুকে বয়ে বেড়ান, এ আয়াতের আলোচনাতেই তাঁদের জন্য সান্ত্বনা রাখা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They Wept, and Still Hoped",
+          "bn": "তাঁরা কেঁদেছেন, আশাও ছাড়েননি"
+        },
+        "p": [
+          {
+            "en": "The early Muslims took the verse to heart. 'Abdullah ibn Rawaha (RA) lay with his head in his wife's lap and wept. He told her that he had remembered this verse, and did not know whether he would be saved from the Fire. Abu Maysara used to weep at bedtime: we have been told that we will come to it, and not that we will leave it. At-Tabari and Ibn Kathir carry both reports. Ibn 'Abbas (RA) told his questioner: you and I will come to it, so look whether we come out. In al-Baghawi's telling he says of himself that he hopes Allah will bring him out.",
+            "bn": "প্রথম যুগের মুসলিমরা আয়াতটি বুকে নিয়েছিলেন। আবদুল্লাহ ইবন রাওয়াহা (রাঃ) স্ত্রীর কোলে মাথা রেখে কাঁদছিলেন। স্ত্রীকে তিনি বলেন, এ আয়াতের কথা মনে পড়েছে, আর আগুন থেকে রক্ষা পাব কি না তা আমি জানি না। আবু মাইসারা রাতে বিছানায় গিয়ে কাঁদতেন: আমাদের জানানো হয়েছে যে আমরা সেখানে পৌঁছাব, কিন্তু জানানো হয়নি যে সেখান থেকে ফিরব। দুটি বর্ণনাই আছে তাবারী ও ইবন কাসীরে। ইবন আব্বাস (রাঃ) তাঁর প্রশ্নকারীকে বলেছিলেন: আমি আর তুমি দুজনেই সেখানে পৌঁছাব, এখন দেখো আমরা বেরিয়ে আসি কি না। বাগাভীর বর্ণনায় নিজের সম্পর্কে তিনি বলেন, তাঁর আশা, আল্লাহ তাঁকে সেখান থেকে বের করে আনবেন।"
+          },
+          {
+            "en": "That is fear for oneself, the fear this verse teaches. The verse describes a passage that Allah has decreed, and it licenses nothing against any living person or community. No one can say from it who will be saved and who will fall. Even those who wept did not say that they were lost; they said that they did not know. The verse puts every listener on the same road, and nobody on that road has a seat from which to judge the others.",
+            "bn": "এ হলো নিজের জন্য ভয়, আর এ আয়াত এই ভয়ই শেখায়। আয়াতটি এমন এক পথের কথা বলে, যার ফয়সালা আল্লাহ করে রেখেছেন। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই। কে রক্ষা পাবে আর কে পড়ে যাবে, এ আয়াত থেকে তা কেউ বলতে পারে না। যাঁরা কেঁদেছেন, তাঁরাও বলেননি যে তাঁরা শেষ হয়ে গেছেন। বলেছেন, জানি না। আয়াতটি সব শ্রোতাকে একই পথে দাঁড় করায়। সে পথে এমন কোনো আসন নেই, যেখানে বসে কেউ অন্যদের বিচার করবে।"
+          },
+          {
+            "en": "Nor does it leave the listener in fear. The next verse begins with then: then We will save those who feared Allah (19:72). In 66:8 the believers ask, our Lord, complete our light for us and forgive us, and the reflection there shows some commentators placing that light on the Sirat. So today's prayer, a wrong put right and a sin left behind already belong to the journey. I will come to it; that is decreed. What I can do now is ask Allah to bring me through, and live like someone who has asked.",
+            "bn": "আয়াতটি শ্রোতাকে ভয়ের মধ্যে ফেলেও রাখে না। পরের আয়াত শুরুই হয় 'তারপর' দিয়ে: তারপর যারা আল্লাহকে ভয় করেছে তাদের আমি রক্ষা করব (১৯:৭২)। ৬৬:৮ আয়াতে মুমিনরা চায়, হে আমাদের রব, আমাদের নূর পূর্ণ করে দিন আর আমাদের ক্ষমা করুন। সেখানকার আলোচনায় আছে, কোনো কোনো তাফসীরকার এ নূরকে সিরাতের উপর দেখেন। তাই আজকের নামাজ, শুধরে নেওয়া একটি অন্যায়, ছেড়ে আসা একটি গুনাহ এখনই সে সফরের অংশ। আমি সেখানে পৌঁছাব, এ ফয়সালা হয়ে গেছে। এখন আমি যা পারি তা হলো, আল্লাহর কাছে পার করে দেওয়ার দোয়া করা, আর এমনভাবে চলা যেন সত্যিই দোয়াটি করেছি।"
+          }
+        ]
+      }
+    ]
+  },
   "19:72": {
     "sections": [
       {

@@ -70663,6 +70663,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Enjoy what your Lord has provided and thank Him with your obedience while it is still in your hands; and in good days too, ask the forgiveness He offers.",
     "lessonBn": "রবের দেওয়া রিযক ভোগ করুন, আর তা হাতে থাকতেই আনুগত্য দিয়ে তাঁর শোকর করুন। সুদিনেও তাঁর কাছে মাফ চান, তিনি তো ক্ষমা করতেই চান।"
+  },
+  "19:71": {
+    "reflectionEn": "The verses before this one speak of other people. Then the word changes to you: there is none of you but will come to it. No one is let off by name, by family, or by a good opinion of himself. The commentators differ over what the coming means: going in and being brought out safe, crossing above it, or standing near enough to see. Whichever it is, the next verse follows at once: then We will save those who feared Allah. Some early believers wept here. They had not lost hope; they had been told of the coming and did not know their own leaving. So I hold both sentences together. I will come to that place. What am I carrying towards it today?",
+    "reflectionBn": "আগের আয়াতগুলোতে কথা চলছিল অন্যদের নিয়ে। তারপর শব্দটা বদলে হয়ে যায় 'তোমরা': তোমাদের মধ্যে এমন কেউ নেই, যে সেখানে পৌঁছাবে না। নাম দেখে, বংশ দেখে, কিংবা নিজের সম্পর্কে নিজের ভালো ধারণা দেখে কাউকে ছাড় দেওয়া হয়নি। পৌঁছানো বলতে কী বোঝায়, তা নিয়ে তাফসীরকারদের মতভেদ আছে: ভেতরে ঢুকে নিরাপদে বেরিয়ে আসা, উপর দিয়ে পার হওয়া, নাকি দেখতে পাওয়ার মতো কাছে দাঁড়ানো। অর্থ যেটাই হোক, পরের আয়াত আসে সঙ্গে সঙ্গে: তারপর যারা আল্লাহকে ভয় করেছে তাদের আমি রক্ষা করব। প্রথম যুগের কোনো কোনো মুসলিম এখানে এসে কেঁদেছেন। আশা হারিয়ে নয়; পৌঁছানোর খবর তাঁরা পেয়েছিলেন, নিজের ফিরে আসার খবর জানতেন না। তাই দুটি কথাই আমি একসঙ্গে ধরে রাখি। সেখানে আমি পৌঁছাব। আজ কী সঙ্গে নিয়ে এগোচ্ছি?",
+    "pointsEn": [
+      "When a verse of warning is recited, do I think first of someone else, or of myself?",
+      "If I were asked today what I have prepared for that crossing, what would I name first?",
+      "Do I stop at the verses that frighten me, or do I read on to the mercy that follows them?",
+      "Which wrong could I put right this week, before it becomes a weight I carry there?",
+      "When did I last ask Allah, in my own words, to bring me through safely?"
+    ],
+    "pointsBn": [
+      "সতর্কবাণীর আয়াত শুনলে আমার প্রথমে কার কথা মনে পড়ে, অন্য কারও, নাকি নিজের?",
+      "আজ যদি জিজ্ঞেস করা হয় সেই পথ পার হওয়ার জন্য কী জোগাড় করেছি, সবার আগে কোনটার নাম বলব?",
+      "ভয়ের আয়াতে এসে আমি কি থেমে যাই, নাকি তার পরে যে রহমতের কথা আছে সে পর্যন্ত পড়ি?",
+      "কোন অন্যায়টা এ সপ্তাহেই শুধরে নিতে পারি, বোঝা হয়ে সঙ্গে যাওয়ার আগেই?",
+      "নিরাপদে পার করে দেওয়ার জন্য শেষ কবে আল্লাহর কাছে নিজের ভাষায় চেয়েছি?"
+    ],
+    "lessonEn": "Every one of us will come to that place, and Allah saves those who feared Him. Leave the verdict on others to Him, and let today's prayer and repentance be what you bring.",
+    "lessonBn": "আমাদের প্রত্যেকেই সেখানে পৌঁছাবে, আর যারা আল্লাহকে ভয় করেছে তাদের তিনি রক্ষা করবেন। অন্যের বিচার তাঁর হাতে ছেড়ে দিন, আর আজকের নামাজ ও তওবাকে করুন নিজের পাথেয়।"
   }
 };
 
