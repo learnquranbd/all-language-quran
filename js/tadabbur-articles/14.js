@@ -3611,6 +3611,138 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "14:38": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Prayer That Stops Asking",
+          "bn": "চাওয়া থামিয়ে একটি কথা"
+        },
+        "p": [
+          {
+            "en": "Rabbana innaka ta'lamu ma nukhfi wa ma nu'lin: our Lord, You know what we conceal and what we declare. In the verse before, Ibrahim (AS) made his requests: that hearts lean towards the family he had settled in the valley, and that they be provided with fruits. That story is told in the reflection on 14:37. In the verse after, he praises Allah for the sons given to him in old age. Between the asking and the praise stands this sentence, which begins with the same call, our Lord, and then makes no request in so many words.",
+            "bn": "রাব্বানা ইন্নাকা তা'লামু মা নুখফী ওয়া মা নু'লিন: হে আমাদের রব, আমরা যা গোপন করি আর যা প্রকাশ করি, সবই তুমি জানো। আগের আয়াতে ইবরাহীম (আঃ) চেয়েছিলেন, উপত্যকায় বসিয়ে আসা পরিবারের দিকে যেন মানুষের অন্তর ঝোঁকে, আর তারা যেন ফলের রিযিক পায়। সেই কাহিনি ১৪:৩৭ আয়াতের আলোচনায় আছে। পরের আয়াতে তিনি বার্ধক্যে পাওয়া সন্তানদের জন্য আল্লাহর প্রশংসা করেন। চাওয়া আর প্রশংসার মাঝখানে এই বাক্য। শুরুটা একই ডাক দিয়ে, হে আমাদের রব। কিন্তু মুখ ফুটে এখানে কিছু চাওয়া হয়নি।"
+          },
+          {
+            "en": "What he says instead is something about his Lord. First comes a pair, the concealed and the declared. Then comes a sentence with no edge to it: wa ma yakhfa 'ala Allahi min shay'in fi al-ardi wa la fi as-sama', and nothing is hidden from Allah on the earth or in the heaven. The commentaries read here are brief on the verse, yet they leave two questions open. What did Ibrahim have in mind when he spoke of things concealed? And who speaks the closing sentence, Ibrahim or Allah? None of them attaches a hadith of the Prophet ﷺ to it.",
+            "bn": "চাওয়ার বদলে তিনি তাঁর রব সম্পর্কে একটি কথা বলেন। প্রথমে আসে এক জোড়া: যা গোপন, আর যা প্রকাশ্য। তারপর এমন এক বাক্য, যার কোনো সীমানা নেই: ওয়া মা ইয়াখফা আলাল্লাহি মিন শাইইন ফিল আরদি ওয়া লা ফিস সামা, যমীনে বা আসমানে কোনো কিছুই আল্লাহর কাছে গোপন নয়। এখানে যেসব তাফসীর দেখা হয়েছে, সেগুলো এ আয়াতে সংক্ষিপ্ত। তবু দুটি প্রশ্ন তারা খোলা রাখে। গোপন বিষয় বলতে ইবরাহীম (আঃ)-এর মনে কী ছিল? আর শেষ বাক্যটি কার, ইবরাহীমের, নাকি আল্লাহর? কোনো তাফসীরই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Allah as Witness to His Aim",
+          "bn": "নিয়তের সাক্ষী আল্লাহ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari hears testimony in the verse. It is, he says, Allah's report of how His Friend Ibrahim called on Him to witness what he had intended by his supplication, and he names the supplication he means, that of 14:35: make this city secure and keep me and my sons from worshipping idols. By it Ibrahim sought only that Allah be pleased with him, in his love that his children be people of obedience to Allah, and that they worship Him as sincerely as he did. The words had been spoken already. Here he points to what stood behind them.",
+            "bn": "তাবারী এ আয়াতে সাক্ষ্যের সুর শোনেন। তাঁর কথায়, আল্লাহ এখানে জানাচ্ছেন, তাঁর খলীল ইবরাহীম নিজের দোয়ার নিয়তের উপর তাঁকেই সাক্ষী মেনেছিলেন। কোন দোয়া, তা-ও তাবারী বলে দেন: ১৪:৩৫ আয়াতের দোয়া, এ নগরীকে নিরাপদ করো, আর আমাকে ও আমার ছেলেদের মূর্তিপূজা থেকে দূরে রাখো। সে দোয়ায় ইবরাহীম (আঃ) চেয়েছিলেন শুধু আল্লাহর সন্তুষ্টি। তাঁর ভালোবাসা ছিল এই যে, সন্তানেরা আল্লাহর অনুগত হোক, আর তাঁর নিজের মতোই খাঁটি মনে আল্লাহর ইবাদত করুক। কথাগুলো আগেই বলা হয়ে গেছে। এখানে তিনি দেখিয়ে দিচ্ছেন, কথার পেছনে কী ছিল।"
+          },
+          {
+            "en": "Ibn Kathir takes his comment on this verse from Ibn Jarir, who is at-Tabari, and gives it in Ibrahim's own voice: You know my purpose in my supplication, and what I wanted by praying for the people of this city; it is only to seek Your pleasure and to be sincere to You. The two wordings name different people, the children in one and the townspeople in the other, but the purpose is the same. On this reading a prayer for other people's safety and faith was, at its root, an act of devotion to Allah, and he asks Allah alone to vouch for that.",
+            "bn": "ইবন কাসীর এ আয়াতের ব্যাখ্যা নেন ইবন জারীর থেকে, অর্থাৎ তাবারী থেকেই। কথাটা তিনি সাজান ইবরাহীম (আঃ)-এর নিজের জবানিতে: আমার দোয়ার উদ্দেশ্য তুমি জানো, এ নগরীর মানুষের জন্য দোয়া করে আমি কী চেয়েছি তা-ও জানো; তা কেবল তোমার সন্তুষ্টি চাওয়া আর তোমার প্রতি একনিষ্ঠ থাকা। দুই ভাষ্যে মানুষ আলাদা, একটিতে সন্তানেরা, অন্যটিতে নগরবাসী। উদ্দেশ্য কিন্তু একই। এই পাঠে অন্যের নিরাপত্তা আর ঈমানের জন্য করা দোয়াও গোড়ায় ছিল আল্লাহরই ইবাদত। আর সে কথার সাক্ষী হিসেবে তিনি ডাকেন একা আল্লাহকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Heart While the Tongue Asks",
+          "bn": "মুখে দোয়া, মনে যা থাকে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then opens up each half of the pair. What we conceal is what our hearts hide at the moment we ask You for what we ask, and in our other states as well. What we declare is the supplication we say aloud, and the rest of our deeds besides. So the pair begins inside the prayer itself: one person asking has a voice that others can hear and a heart that they cannot. From there it spreads to everything else he does. The hidden half, on this reading, is no guilty secret. It is simply the part of a prayer that only Allah hears.",
+            "bn": "এরপর তাবারী জোড়াটির দুই দিক খুলে দেখান। আমরা যা গোপন করি, তা হলো তোমার কাছে চাওয়ার মুহূর্তে আমাদের অন্তর যা লুকিয়ে রাখে, আর অন্য সব অবস্থাতেও যা রাখে। আমরা যা প্রকাশ করি, তা হলো শব্দ করে করা দোয়া, আর আমাদের বাকি সব আমল। তার মানে জোড়াটির শুরু দোয়ার ভেতরেই। একজন মানুষ চাইছে; তার কণ্ঠ অন্যেরা শুনতে পায়, অন্তর পায় না। সেখান থেকে কথাটি ছড়িয়ে যায় তার বাকি সব কাজে। এ পাঠে গোপন অংশটি কোনো অপরাধের কথা নয়। দোয়ার যে অংশ শুধু আল্লাহ শোনেন, এ হলো সেটুকু।"
+          },
+          {
+            "en": "Others leave the pair as wide as the words are. Al-Baghawi's first gloss is two words long, of our affairs. Al-Qurtubi's first is that nothing of our states is hidden from You. Al-Muyassar has: You know all that we hide and all that we show. The same pair turns up elsewhere in the Qur'an with other listeners. At 2:77 it rebukes people who said one thing in company and another in private, and the reflection there follows that use. Here a prophet says it to his Lord in the plural, we, counting himself in, and he says it willingly.",
+            "bn": "অন্যরা জোড়াটিকে শব্দের মতোই খোলা রাখেন। বাগাভীর প্রথম ব্যাখ্যা মাত্র দুই শব্দের: আমাদের বিষয়গুলোর মধ্যে। কুরতুবীর প্রথম ব্যাখ্যা, আমাদের কোনো অবস্থাই তোমার কাছে গোপন নয়। মুয়াসসারে আছে: আমরা যা কিছু লুকাই আর যা কিছু দেখাই, সবই তুমি জানো। কুরআনের অন্য জায়গায় একই জোড়া এসেছে অন্য শ্রোতাদের সামনে। ২:৭৭ আয়াতে তা এমন লোকদের তিরস্কার, যারা সবার সামনে এক কথা বলত আর আড়ালে আরেক কথা; সেখানকার আলোচনায় তার বিবরণ আছে। এখানে একজন নবী কথাটি বলছেন তাঁর রবকে, 'আমরা' বলে নিজেকেও তার মধ্যে রেখে, আর বলছেন নিজে থেকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Feeling for the Two Left Behind",
+          "bn": "রেখে আসা দুজনের জন্য টান"
+        },
+        "p": [
+          {
+            "en": "A second reading gives the hidden thing a face. Al-Qurtubi and al-Baghawi both report from Ibn 'Abbas (RA) and Muqatil that it was wajd, what Ibrahim (AS) felt in his heart over Isma'il and his mother, when he had settled them in a valley without crops. In al-Qurtubi's wording the feeling fills both halves of the pair: You know all that I conceal and all that I declare of it. So some of it showed and some of it did not, and he counts neither part as unknown to Allah. Al-Baghawi gives the same gloss in fewer words.",
+            "bn": "দ্বিতীয় একটি পাঠ গোপন বিষয়টিকে একটা চেহারা দেয়। কুরতুবী ও বাগাভী দুজনেই ইবন আব্বাস (রাঃ) ও মুকাতিল থেকে বর্ণনা করেন, তা ছিল ওয়াজদ, অর্থাৎ ইসমাঈল ও তাঁর মায়ের জন্য ইবরাহীম (আঃ)-এর মনের ভেতরের টান, যখন তিনি তাঁদের শস্যহীন উপত্যকায় বসিয়ে এসেছিলেন। কুরতুবীর ভাষ্যে সেই অনুভূতি জোড়াটির দুই দিকেই আছে: এর যতটা আমি গোপন করি আর যতটা প্রকাশ করি, সবই তুমি জানো। তার মানে কিছুটা বাইরে ধরা পড়েছিল, কিছুটা পড়েনি। কোনোটাই যে আল্লাহর অজানা নয়, তিনি সেটাই বলছেন। বাগাভী একই ব্যাখ্যা দেন আরও কম কথায়।"
+          },
+          {
+            "en": "At-Tabari records something close to this, though under the previous verse and not here. It is a report from Sa'id ibn Jubayr from Ibn 'Abbas (RA), given with its chain and without a grading, and it explains what was concealed as grief. The reflection on 14:37 tells it. On 14:38 itself at-Tabari speaks only of the intention behind the prayer. None of the commentaries read here sets the two readings against each other, so this question stays open.",
+            "bn": "এর কাছাকাছি একটি কথা তাবারী এনেছেন, তবে এখানে নয়, আগের আয়াতের আলোচনায়। সেটি সাঈদ ইবন জুবাইর থেকে ইবন আব্বাস (রাঃ) সূত্রে একটি বর্ণনা। তাবারী সনদসহ তা দিয়েছেন, কিন্তু মান সম্পর্কে কিছু বলেননি। বর্ণনাটির ব্যাখ্যায় গোপন বিষয়টি হলো মনের দুঃখ। ১৪:৩৭ আয়াতের আলোচনায় তা বলা হয়েছে। আর ১৪:৩৮ আয়াতে এসে তাবারী শুধু দোয়ার পেছনের নিয়তের কথাই বলেন। এখানে দেখা কোনো তাফসীর দুই পাঠের একটিকে অন্যটির বিপক্ষে দাঁড় করায়নি। তাই প্রশ্নটি খোলাই থাকে।"
+          },
+          {
+            "en": "Nothing in these reports turns the feeling into a complaint. In the report under 14:37 Ibrahim had left them there at his Lord's command, and he had already turned to go when he said these words. What he does with the grief is to say that Allah knows it. On this reading, obeying Allah and feeling the cost of it were present in the same man at the same time.",
+            "bn": "এসব বর্ণনায় এমন কিছু নেই, যা সেই অনুভূতিকে অভিযোগ বানায়। ১৪:৩৭ আয়াতের অধীনে আনা বর্ণনায় ইবরাহীম (আঃ) তাঁদের সেখানে রেখেছিলেন তাঁর রবের আদেশে, আর কথাগুলো বলেছিলেন ফিরে যাওয়ার পথ ধরে। দুঃখটা নিয়ে তিনি যা করেন তা হলো, আল্লাহ তা জানেন, এটুকু বলা। এ পাঠে আল্লাহর হুকুম মানা আর তার কষ্ট টের পাওয়া, দুটোই একই মানুষের মধ্যে একই সময়ে ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Voice Closes the Verse?",
+          "bn": "শেষ বাক্যটি কার মুখের?"
+        },
+        "p": [
+          {
+            "en": "The second question is about the closing sentence, and nothing is hidden from Allah. The first half spoke to Him, You know; this half speaks about Him by name. Al-Qurtubi gives two views, each introduced only by it is said. These may still be Ibrahim's words. Or they may be Allah's: when Ibrahim said, our Lord, You know what we conceal and what we declare, Allah said, and nothing is hidden from Allah on the earth or in the heaven. Al-Qurtubi reports both and does not choose.",
+            "bn": "দ্বিতীয় প্রশ্নটি শেষ বাক্য নিয়ে: আর কোনো কিছুই আল্লাহর কাছে গোপন নয়। প্রথম অংশে কথা বলা হচ্ছিল সরাসরি তাঁকে, তুমি জানো। এ অংশে তাঁর নাম নিয়ে তাঁর সম্পর্কে বলা হচ্ছে। কুরতুবী দুটি মত আনেন, দুটির আগেই শুধু 'বলা হয়'। এক মতে এগুলো তখনো ইবরাহীম (আঃ)-এর কথা। অন্য মতে কথাটি আল্লাহর: ইবরাহীম যখন বললেন, হে আমাদের রব, আমরা যা গোপন করি আর যা প্রকাশ করি তুমি জানো, তখন আল্লাহ বললেন, যমীনে বা আসমানে কোনো কিছুই আল্লাহর কাছে গোপন নয়। কুরতুবী দুটিই জানান, কোনোটি বেছে নেন না।"
+          },
+          {
+            "en": "Al-Baghawi says where the majority stands. It is said, he writes, that this continues Ibrahim's speech, but most have said that Allah Himself says it. At-Tabari goes the other way without arguing the point: he keeps the whole sentence inside the prayer and turns it back into direct address, nothing is hidden from You, our Lord. Ibn Kathir, passing on his comment, keeps the same address. If Ibrahim is speaking, he moves from his own heart to the whole of creation. If Allah is speaking, a servant's trust is met at once with confirmation. The meaning stands either way, and the question is left open here.",
+            "bn": "বাগাভী জানান, বেশির ভাগ কোন মতে। তিনি লেখেন, বলা হয় এটি ইবরাহীমের কথারই বাকি অংশ, তবে বেশির ভাগের মতে কথাটি আল্লাহ নিজে বলছেন। তাবারী কোনো তর্কে না গিয়ে অন্য দিকে যান। পুরো বাক্যটিকে তিনি দোয়ার ভেতরে রাখেন, আর আবার সরাসরি সম্বোধনে ফিরিয়ে আনেন: হে আমাদের রব, তোমার কাছে কিছুই গোপন নয়। তাঁর ব্যাখ্যা তুলে ধরতে গিয়ে ইবন কাসীরও সেই সম্বোধনই রাখেন। বক্তা ইবরাহীম (আঃ) হলে তিনি নিজের অন্তর থেকে পৌঁছে যাচ্ছেন গোটা সৃষ্টিতে। বক্তা আল্লাহ হলে বান্দার আস্থার জবাবে সঙ্গে সঙ্গেই সমর্থন আসছে। দুভাবেই অর্থ ঠিক থাকে, আর প্রশ্নটি এখানে খোলাই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Maker Is Not Kept Out",
+          "bn": "যিনি গড়েছেন, তাঁর অজানা কী"
+        },
+        "p": [
+          {
+            "en": "Why can nothing be hidden from Him? At-Tabari gives the reason in the voice of the prayer: because all of it is open to You, plain and in full view, since You are the One who manages it and the One who created it, so how could it be hidden from You? A thing owes its existence to Allah and is kept in order by Him, and so it never had a side turned away from Him. The Qur'an puts a similar question at 67:14: does He who created not know?",
+            "bn": "তাঁর কাছে কেন কিছুই গোপন থাকতে পারে না? তাবারী কারণটা বলেন দোয়ার ভাষাতেই: এর সবকিছুই তোমার সামনে খোলা, স্পষ্ট, প্রকাশ্য। কারণ তুমিই এর পরিচালক, তুমিই এর স্রষ্টা। তাহলে তা তোমার কাছে গোপন থাকে কী করে? প্রতিটি জিনিস আছে আল্লাহর সৃষ্টিতে, চলছে তাঁরই ব্যবস্থাপনায়। তাই তার এমন কোনো দিক কখনো ছিলই না, যা তাঁর আড়ালে। কাছাকাছি একটি প্রশ্ন কুরআন তুলেছে ৬৭:১৪ আয়াতে: যিনি সৃষ্টি করেছেন, তিনি কি জানেন না?"
+          },
+          {
+            "en": "The reach of the sentence matches that reason. It says min shay', any thing at all, and names the earth and the heaven; al-Muyassar explains that nothing of all that exists, in either, is absent from Allah's knowledge. Nearly the same words stand at 3:5, just before the verse about being formed in the womb, and the reflection on 3:6 takes them up. Here they follow a father's prayer. A few lines later, at 14:42, the surah warns against thinking Allah unaware of what wrongdoers do. The knowledge that steadies one person is a warning to another.",
+            "bn": "বাক্যটির বিস্তারও সেই কারণের সঙ্গে মেলে। এখানে আছে মিন শাই, অর্থাৎ যেকোনো কিছু, আর নাম নেওয়া হয়েছে যমীন ও আসমানের। মুয়াসসার বুঝিয়ে বলে, এ দুইয়ে যা কিছু আছে তার কোনোটিই আল্লাহর জ্ঞানের বাইরে নয়। প্রায় একই কথা আছে ৩:৫ আয়াতে, মায়ের গর্ভে আকৃতি দেওয়ার আয়াতের ঠিক আগে; ৩:৬ আয়াতের আলোচনায় তা এসেছে। এখানে কথাটি এসেছে একজন বাবার দোয়ার পরে। কয়েক আয়াত পরেই, ১৪:৪২ আয়াতে, সূরাটি সাবধান করে: জালিমরা যা করে, আল্লাহকে সে ব্যাপারে বেখবর ভেবো না। যে জ্ঞান একজনকে স্থির রাখে, আরেকজনের জন্য সেটাই সতর্কবার্তা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking Beyond What We Know",
+          "bn": "যা জানি না, তা-ও চাওয়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di hears a request inside the statement after all. You know us better than we know ourselves, he paraphrases, so we ask You, in Your managing and nurturing of us, to make easy for us, among the matters we know and the matters we do not know, what Your knowledge and mercy call for. This is a prayer that admits its own limits. The one praying asks to be given according to what Allah knows, not according to what he has managed to name.",
+            "bn": "সা'দী কিন্তু এই বাক্যের ভেতরে একটা চাওয়াই শুনতে পান। তাঁর ব্যাখ্যা এ রকম: আমরা নিজেদের যতটা জানি, তুমি আমাদের তার চেয়ে বেশি জানো। তাই তোমার পরিচালনা ও প্রতিপালনের কাছে আমরা চাই, আমাদের জানা আর অজানা বিষয়গুলোর মধ্যে তোমার জ্ঞান ও রহমত যা দাবি করে, তা আমাদের জন্য সহজ করে দাও। এ দোয়া নিজের সীমা মেনে নেয়। যে চাইছে, সে চায় আল্লাহর জানা অনুযায়ী, নিজে যতটুকু বলতে পেরেছে ততটুকু অনুযায়ী নয়।"
+          },
+          {
+            "en": "He then brings the closing sentence back to the man who was praying. Among the things not hidden from Allah, as-Sa'di says, is this very supplication, by which the Friend of Allah intended nothing but good and abundant thanks to Allah, the Lord of all worlds. So as-Sa'di, like at-Tabari, ends at the intention, though he words it differently: at-Tabari speaks of Allah's pleasure and sincere worship, as-Sa'di of good and of thanks.",
+            "bn": "এরপর শেষ বাক্যটিকে তিনি ফিরিয়ে আনেন সেই মানুষটির কাছে, যিনি দোয়া করছিলেন। সা'দী বলেন, আল্লাহর কাছে যা যা গোপন নয়, এই দোয়াটিও তার মধ্যে পড়ে। খলীল এতে কল্যাণ আর বিশ্বজগতের রব আল্লাহর প্রচুর শুকরিয়া ছাড়া আর কিছুই চাননি। তাই তাবারীর মতো সা'দীও এসে থামেন নিয়তের কাছে, যদিও ভাষা আলাদা। তাবারী বলেন আল্লাহর সন্তুষ্টি আর খাঁটি ইবাদতের কথা, সা'দী বলেন কল্যাণ আর শুকরিয়ার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Left to Explain",
+          "bn": "বুঝিয়ে বলার কিছু বাকি নেই"
+        },
+        "p": [
+          {
+            "en": "The verse can be used as it was first used, in the middle of a prayer. After asking for a child, a parent or a town, stop and say it: our Lord, You know what we conceal and what we declare. It checks the intention, because Allah already knows whether the asking is for Him or for how it sounds. It also gives rest. A good motive that others misread, or a sorrow carried quietly while doing what is right, does not have to be proved to anyone before it counts as known.",
+            "bn": "আয়াতটি প্রথমে যেভাবে বলা হয়েছিল, সেভাবেই কাজে লাগানো যায়, দোয়ার মাঝখানে। সন্তান, মা-বাবা বা নিজের এলাকার জন্য চাওয়ার পর একটু থামুন, বলুন: হে আমাদের রব, আমরা যা গোপন করি আর যা প্রকাশ করি, সবই তুমি জানো। এতে নিয়তটা যাচাই হয়ে যায়। কারণ আল্লাহ আগেই জানেন এ চাওয়া তাঁর জন্য, নাকি লোকে শুনবে বলে। এতে মনও হালকা হয়। যে ভালো নিয়ত অন্যেরা ভুল বুঝেছে, কিংবা ঠিক কাজটা করতে গিয়ে যে কষ্ট চুপচাপ বয়ে বেড়াতে হচ্ছে, আল্লাহর কাছে তা জানা। আগে কারও কাছে প্রমাণ করতে হয় না।"
+          }
+        ]
+      }
+    ]
+  },
   "14:40-41": {
     "sections": [
       {

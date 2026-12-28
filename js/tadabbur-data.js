@@ -69503,6 +69503,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Weigh what you are told before you weigh who told you. A messenger's ordinariness, a guessed motive and an unfamiliar message are not answers to the truth.",
     "lessonBn": "কে বলল তা মাপার আগে কী বলল তা মেপে দেখুন। বক্তা সাধারণ মানুষ, তার মতলব সন্দেহের, কথাটা আগে শোনা যায়নি: এর কোনোটাই সত্যের জবাব নয়।"
+  },
+  "14:38": {
+    "reflectionEn": "In the middle of his prayer for his family, Ibrahim (AS) stops asking. He has named the valley, the House, the hearts and the fruit. Now he only says: our Lord, You know what we conceal and what we declare. Whatever lay behind his words, his hope for his children, his feeling for those he had left, needed no explaining. Then the verse widens to its limit: nothing on the earth or in the heaven is hidden from Allah. I spend so much effort arranging how I appear, even when I pray. I look for better words, or hold back until I feel worthy. This verse lets me put that down. What would I say to Allah tonight if I remembered that He already knows it?",
+    "reflectionBn": "পরিবারের জন্য দোয়া করতে করতে ইবরাহীম (আঃ) মাঝখানে চাওয়া থামিয়ে দেন। উপত্যকার কথা, ঘরের কথা, মানুষের অন্তর আর ফলমূলের কথা বলা হয়ে গেছে। এবার শুধু বলেন: হে আমাদের রব, আমরা যা গোপন করি আর যা প্রকাশ করি, সবই তুমি জানো। কথার পেছনে যা ছিল, সন্তানদের নিয়ে আশা, রেখে আসা মানুষদের জন্য মনের টান, কিছুই আর বুঝিয়ে বলতে হয়নি। এরপর আয়াতটি শেষ সীমা পর্যন্ত ছড়িয়ে যায়: আসমান ও যমীনের কিছুই আল্লাহর কাছে গোপন নয়। আমাকে কেমন দেখাচ্ছে, তা সাজাতেই আমার কত শক্তি চলে যায়, দোয়ার সময়ও। আরও সুন্দর শব্দ খুঁজি, কিংবা নিজেকে যোগ্য মনে না হওয়া পর্যন্ত চুপ করে থাকি। এ আয়াত সেই বোঝা নামিয়ে রাখতে দেয়। তিনি তো আগে থেকেই জানেন, এ কথা মনে থাকলে আজ রাতে আমি আল্লাহকে কী বলতাম?",
+    "pointsEn": [
+      "What am I carrying that I have never put into words before Allah, though He already knows it?",
+      "When I pray aloud for others, does what I want inside match what I am saying?",
+      "Is there a good intention of mine that people have misread, and can I leave it with the One who knows it?",
+      "What do I do differently when I am sure nobody will find out?",
+      "When I do not know what to ask for, can I tell Allah exactly that?"
+    ],
+    "pointsBn": [
+      "কোন কথাটা আমি বয়ে বেড়াচ্ছি, অথচ আল্লাহর সামনে কখনো মুখে আনিনি, যদিও তিনি তা জানেন?",
+      "অন্যদের জন্য যখন শব্দ করে দোয়া করি, তখন মুখের কথার সঙ্গে মনের চাওয়াটা কি মেলে?",
+      "আমার কোনো ভালো নিয়ত কি মানুষ ভুল বুঝেছে? যিনি তা জানেন, তাঁর কাছে কি আমি সেটা ছেড়ে দিতে পারি?",
+      "কেউ জানবে না, এ ব্যাপারে নিশ্চিত হলে আমি কোন কাজটা অন্যভাবে করি?",
+      "কী চাইব যখন বুঝতে পারি না, তখন ঠিক সেই কথাটাই কি আল্লাহকে বলতে পারি?"
+    ],
+    "lessonEn": "Bring Allah your prayer as it really is, the words and what lies beneath them, because He already knows both and nothing about you is hidden from Him.",
+    "lessonBn": "আপনার দোয়া যেমন, তেমনভাবেই আল্লাহর কাছে নিয়ে যান, মুখের কথা আর মনের কথা দুটোই। তিনি দুটোই জানেন, আপনার কিছুই তাঁর কাছে গোপন নয়।"
   }
 };
 
