@@ -69403,6 +69403,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Receive Allah's guidance as the favour it is and answer it with thanks, and remember that those who follow you will arrive where you lead them.",
     "lessonBn": "আল্লাহর হিদায়াতকে নিয়ামত বলেই গ্রহণ করুন, শুকরিয়া দিয়ে তার জবাব দিন। আর মনে রাখুন, যারা আপনার পেছনে হাঁটে, তারা সেখানেই পৌঁছাবে যেখানে আপনি তাদের নিয়ে যান।"
+  },
+  "33:11": {
+    "reflectionEn": "The verse looks back at the worst hour of a siege and says: there. There the believers were tested, and they were shaken hard. It does not say they stood like stone. It says they were shaken, and it calls them believers in the same breath. I tend to treat trembling as proof that my faith was never real, and I hide it from people who might have helped. Here the shaking is written down openly, as something that happened to people Allah names with honour. A test shows what is in me, and it can also leave me with more than I had. When I look back at my own there, what did it show, and what did it leave behind?",
+    "reflectionBn": "অবরোধের সবচেয়ে কঠিন মুহূর্তটার দিকে ফিরে তাকিয়ে আয়াত বলে: সেখানে। সেখানে মু’মিনদের পরীক্ষা হয়েছিল, আর তাঁরা প্রচণ্ড কেঁপে উঠেছিলেন। তাঁরা পাথরের মতো দাঁড়িয়ে ছিলেন, এমন কথা আয়াত বলে না। বলে, তাঁদের কাঁপিয়ে দেওয়া হয়েছিল, আর একই নিঃশ্বাসে তাঁদের ডাকে মু’মিন বলে। আমি কেঁপে উঠলেই ধরে নিই, আমার ঈমান বুঝি কোনোদিন খাঁটি ছিল না। যাঁরা সাহায্য করতে পারতেন, তাঁদের কাছ থেকেও লুকিয়ে রাখি। অথচ এখানে কাঁপুনির কথা খোলাখুলি লেখা আছে, আর তা এমন মানুষদের কথা, আল্লাহ যাঁদের সম্মানের নামে ডাকেন। পরীক্ষা আমার ভেতরে কী আছে তা দেখায়, আবার আগের চেয়ে বেশি কিছু দিয়েও যেতে পারে। নিজের জীবনের সেই ‘সেখানে’র দিকে তাকালে কী দেখি? কী দেখিয়েছিল সে, আর কী রেখে গেছে?",
+    "pointsEn": [
+      "Which hour of my life would I point back to and say: there I was tested?",
+      "When I was last shaken, did I take it as the end of my faith, or as something believers have gone through before me?",
+      "What did my hardest season show about me that easy days had kept hidden?",
+      "Who near me is shaking now, and have I judged them for it or stood beside them?",
+      "After the last trial passed, did I come away surer of Allah, or only relieved?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন সময়টার দিকে আঙুল তুলে আমি বলব, সেখানে আমার পরীক্ষা হয়েছিল?",
+      "শেষবার যখন কেঁপে উঠেছিলাম, সেটাকে কি ঈমানের শেষ ভেবেছি, নাকি ভেবেছি মু’মিনেরা আমার আগেও এ পথ পেরিয়ে গেছেন?",
+      "সহজ দিনগুলোতে নিজের যে দিকটা আড়ালে ছিল, সবচেয়ে কঠিন সময়টা তার কী দেখিয়ে দিয়েছে?",
+      "আমার কাছের কে এখন কাঁপছে? আমি কি তাকে বিচার করেছি, নাকি পাশে গিয়ে দাঁড়িয়েছি?",
+      "শেষ বিপদটা কেটে যাওয়ার পর আল্লাহর উপর আমার ইয়াকীন কি বেড়েছে, নাকি শুধু স্বস্তি পেয়েছি?"
+    ],
+    "lessonEn": "Being shaken in a hard hour does not cancel your faith; let the test show you what is there, and ask Allah to bring you out of it with more certainty.",
+    "lessonBn": "কঠিন সময়ে কেঁপে ওঠা মানে ঈমান শেষ হয়ে যাওয়া নয়। ভেতরে কী আছে পরীক্ষাকে তা দেখাতে দিন, আর আল্লাহর কাছে চান যেন আরও বেশি ইয়াকীন নিয়ে বেরিয়ে আসতে পারেন।"
   }
 };
 

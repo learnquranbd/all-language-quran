@@ -1231,6 +1231,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "A There Set Far Back",
+          "bn": "দূরের এক ‘সেখানে’"
+        },
+        "p": [
+          {
+            "en": "Hunalika ubtuliya-l-mu'minun: there the believers were tested. Al-Qurtubi begins with the pointing word. Arabic, he says, has huna for what is near, hunaka for what lies in between, and hunalika for what is far. The word points to a place, but he adds that it can also point to a time, and so he reads it here: at that, the believers were tested. At-Tabari and al-Baghawi gloss it the same way. The pointer gathers up everything 33:10 has just described and sets it at a distance. The reflection on 3:38 meets the same word.",
+            "bn": "হুনালিকাবতুলিয়াল মু’মিনূন: সেখানে মু’মিনদের পরীক্ষা করা হয়েছিল। কুরতুবী শুরু করেন ইশারার শব্দটি দিয়ে। তিনি বলেন, আরবিতে কাছের জন্য আছে হুনা, মাঝামাঝির জন্য হুনাকা, আর দূরের জন্য হুনালিকা। শব্দটি জায়গা দেখায়, তবে সময়ের দিকেও ইশারা করতে পারে। এখানে তিনি সেভাবেই পড়েন: ঠিক সেই সময়ে মু’মিনদের পরীক্ষা হলো। তাবারী ও বাগাভীও একই অর্থ করেন। ৩৩:১০ আয়াতে যা কিছু বলা হলো, এই এক শব্দ তার সবটা গুটিয়ে নিয়ে দূরে রেখে দেখায়। ৩:৩৮ আয়াতের আলোচনাতেও এ শব্দটি এসেছে।"
+          },
+          {
+            "en": "Where does a reciter pause? Al-Qurtubi allows two answers. If hunalika is governed by were tested, it belongs with what follows and there is no pause on it: there the believers were tested. If it is governed by the closing words of 33:10, and you were thinking thoughts about Allah, then the pause falls on hunalika: you were thinking those thoughts there. He calls both possible and prefers neither. Either way it is one siege.",
+            "bn": "পড়তে গিয়ে থামতে হবে কোথায়? কুরতুবী দুটি উত্তরেরই সুযোগ রাখেন। হুনালিকা যদি ‘পরীক্ষা করা হয়েছিল’ কথাটির সঙ্গে যুক্ত হয়, তবে তা পরের অংশের শব্দ, তার উপর থামা চলে না: সেখানে মু’মিনদের পরীক্ষা করা হয়েছিল। আর যদি যুক্ত হয় ৩৩:১০ আয়াতের শেষ কথার সঙ্গে, ‘তোমরা আল্লাহ সম্পর্কে নানা ধারণা করছিলে’, তবে থামতে হবে হুনালিকার উপর: সেখানেই তোমরা ওই ধারণাগুলো করছিলে। তিনি দুটোকেই সম্ভব বলেন, কোনোটিকে এগিয়ে রাখেন না। যেভাবেই পড়ুন, অবরোধ একটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Test Brought Out",
+          "bn": "পরীক্ষায় যা বেরিয়ে এল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains the first clause in three steps: at that, the faith of the believers was tested, the people were sifted, and the believer was known from the hypocrite. He supports this with Mujahid, whose whole comment is one word, muhhisu, they were sifted. The Muyassar follows him closely. In this reading, what the siege examined was faith. Sifting has its own discussion in the reflection on 3:154, where the same idea is spoken of Uhud.",
+            "bn": "প্রথম অংশটি তাবারী তিনটি ধাপে খুলে বলেন। সেই সময়ে মু’মিনদের ঈমানের পরীক্ষা হলো, লোকদের ছেঁকে নেওয়া হলো, আর কে মু’মিন কে মুনাফিক তা চেনা গেল। এর পক্ষে তিনি মুজাহিদের কথা আনেন। মুজাহিদের গোটা মন্তব্য একটিমাত্র শব্দ, মুহ্‌হিসূ: তাদের ছেঁকে নেওয়া হয়েছিল। মুয়াসসারও প্রায় একই কথা বলে। এ পাঠে অবরোধ যা যাচাই করেছিল তা ঈমান। ছেঁকে নেওয়ার আলোচনা আছে ৩:১৫৪ আয়াতের লেখায়, সেখানে কথাটা এসেছে উহুদ প্রসঙ্গে।"
+          },
+          {
+            "en": "The commentators state the purpose in two ways. Al-Qurtubi and al-Baghawi share one clause: so that the sincere might be made clear from the hypocrite. As-Sa'di keeps his eye on the believers alone: so that their faith might become clear and their certainty increase. The Muyassar has both, the sorting first and the growth after it. The difference is one of emphasis, yet it changes how a trial looks from inside. In the first account it tells people apart. In the second it does something for the one being tested, who comes out with more than he brought in.",
+            "bn": "উদ্দেশ্যটা তাফসীরকারেরা বলেন দুই ভাবে। কুরতুবী ও বাগাভীর কথা একই: যাতে মুনাফিক থেকে খাঁটি মানুষটি স্পষ্ট হয়ে যায়। সা’দীর নজর কেবল মু’মিনদের দিকে: যাতে তাঁদের ঈমান প্রকাশ পায় আর ইয়াকীন বাড়ে। মুয়াসসারে দুটোই আছে, আগে আলাদা করা, তারপর বেড়ে ওঠা। পার্থক্যটা জোর কোথায় পড়ছে তার। তবু এতে ভেতর থেকে পরীক্ষার চেহারা বদলে যায়। প্রথম ব্যাখ্যায় পরীক্ষা মানুষকে আলাদা করে চেনায়। দ্বিতীয় ব্যাখ্যায় পরীক্ষা তাঁকেই কিছু দেয় যিনি পরীক্ষায় পড়েছেন। যা নিয়ে তিনি ঢুকেছিলেন, বেরিয়ে আসেন তার চেয়ে বেশি নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Siege, Hunger and Worry",
+          "bn": "অবরোধ, ক্ষুধা আর দুশ্চিন্তা"
+        },
+        "p": [
+          {
+            "en": "The verse does not say what the trial was made of. The commentators fill that in, and their lists differ. Al-Baghawi names two things, the siege and the fighting. Al-Qurtubi names five: fear, fighting, hunger, siege and meeting the enemy in combat. As-Sa'di names three, fear, worry and hunger, and the Muyassar two, fear and worry. They attach them to different words as well. Al-Baghawi and al-Qurtubi are explaining were tested; as-Sa'di and the Muyassar are explaining were shaken.",
+            "bn": "পরীক্ষাটা কী দিয়ে তৈরি ছিল, আয়াত তা বলে না। সেই জায়গাটা পূরণ করেন তাফসীরকারেরা, আর তাঁদের তালিকা এক নয়। বাগাভী বলেন দুটি জিনিস, অবরোধ আর লড়াই। কুরতুবী বলেন পাঁচটি: ভয়, লড়াই, ক্ষুধা, অবরোধ আর শত্রুর মুখোমুখি মোকাবিলা। সা’দীর তালিকায় তিনটি, ভয়, দুশ্চিন্তা ও ক্ষুধা। মুয়াসসারে দুটি, ভয় ও দুশ্চিন্তা। কোন শব্দের ব্যাখ্যায় এগুলো আসছে, তা-ও আলাদা। বাগাভী ও কুরতুবী বোঝাচ্ছেন ‘পরীক্ষা করা হয়েছিল’, আর সা’দী ও মুয়াসসার বোঝাচ্ছেন ‘প্রকম্পিত করা হয়েছিল’।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, which treats this verse together with 33:10, adds the season: the time was hard winter, and the Muslims were very ill-equipped. It calls this battle the severest the Prophet ﷺ and his Companions faced when set beside the others. It lists three phrases in which the Qur'an conveys that severity: the eyes that were distracted, the hearts that reached the throats, and this one, they were shaken. The first two belong to the reflection on 33:10. The third alone names no single part of the body. It speaks of the whole person.",
+            "bn": "মাআরিফুল কুরআন এ আয়াতকে ৩৩:১০ আয়াতের সঙ্গে মিলিয়ে আলোচনা করে, আর জানায় ঋতুর কথা। তখন কঠিন শীত। মুসলমানদের হাতিয়ার-সরঞ্জামও খুব কম। মাআরিফ বলে, অন্য যুদ্ধগুলোর পাশে রাখলে নবী ﷺ ও তাঁর সাহাবীদের জন্য এটাই ছিল সবচেয়ে কঠিন। সেই কঠিনতা কুরআন যেসব কথায় ফুটিয়ে তোলে, মাআরিফ তার তিনটি তুলে ধরে: চোখ বিভ্রান্ত হওয়া, প্রাণ কণ্ঠে পৌঁছে যাওয়া, আর এই আয়াতের প্রকম্পিত হওয়া। প্রথম দুটির আলোচনা আছে ৩৩:১০ আয়াতের লেখায়। কেবল তৃতীয়টিতেই শরীরের কোনো একটি অঙ্গের নাম নেই। কথাটা গোটা মানুষকে নিয়ে।"
+          },
+          {
+            "en": "Ibn Kathir has one detail the other lists leave out. The Muslims were besieged, in the utmost strain and hardship, and the Messenger of Allah ﷺ was in their midst. It was not his absence that exposed them to the test. They were beside him, where they ought to have been, and the test reached them there. Being near him did not spare them the siege. It meant that he was inside it with them.",
+            "bn": "ইবন কাসীর এমন একটি কথা বলেন, যা অন্যদের তালিকায় নেই। মুসলমানেরা অবরুদ্ধ, কষ্ট আর সংকট চরমে, আর আল্লাহর রসূল ﷺ তাঁদেরই মাঝখানে। এই মু’মিনেরা নবীকে ছাড়া একা পড়ে গিয়েছিলেন বলে পরীক্ষায় পড়েননি। তাঁরা ছিলেন তাঁর পাশেই, যেখানে তাঁদের থাকার কথা। পরীক্ষা এল সেখানেই। তাঁর কাছে থাকা মানে অবরোধ থেকে রেহাই পাওয়া ছিল না। মানে ছিল এই যে, অবরোধের ভেতরে তিনিও তাঁদের সঙ্গে আছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Very Cold Morning",
+          "bn": "কনকনে শীতের এক সকাল"
+        },
+        "p": [
+          {
+            "en": "A general narration, not tied to this verse, shows the trench. Al-Bukhari (2834) records from Anas: \"Allah's Messenger (ﷺ) went towards the Khandaq (i.e. Trench) and saw the Emigrants and the Ansar digging in a very cold morning as they did not have slaves to do that for them. When he noticed their fatigue and hunger he said, 'O Allah! The real life is that of the Here-after, (so please) forgive the Ansar and the Emigrants.' In its reply the Emigrants and the Ansar said, 'We are those who have given a pledge of allegiance to Muhammad that we will carry on Jihad as long as we live.'\"",
+            "bn": "একটি সাধারণ বর্ণনায় সেই পরিখার দেখা মেলে, যদিও তা এ আয়াতের সঙ্গে যুক্ত নয়। বুখারী (২৮৩৪) আনাস (রাঃ) থেকে বর্ণনা করেন: “আল্লাহর রসূল ﷺ খন্দকের (অর্থাৎ পরিখার) দিকে গেলেন। দেখলেন, খুব ঠান্ডা এক সকালে মুহাজির ও আনসাররা মাটি খুঁড়ছেন, কারণ তাঁদের হয়ে এ কাজ করে দেওয়ার মতো কোনো দাস তাঁদের ছিল না। তাঁদের ক্লান্তি ও ক্ষুধা দেখে তিনি বললেন, ‘হে আল্লাহ! আখিরাতের জীবনই আসল জীবন, তাই আনসার ও মুহাজিরদের মাফ করে দিন।’ জবাবে মুহাজির ও আনসাররা বললেন, ‘আমরা তো তারাই, যারা মুহাম্মাদের হাতে বাইআত করেছি যে যতদিন বাঁচব জিহাদ করে যাব।’”"
+          },
+          {
+            "en": "None of the commentaries read here attaches a sound hadith to this verse. Yet the hunger that al-Qurtubi and as-Sa'di list is in this report, and so is the cold that Ma'arif al-Qur'an mentions. So is what was done about them: he saw how tired and hungry they were and prayed for them, and they answered with their pledge. The report belongs to the digging, before the siege closed in, and says nothing of anyone being shaken. These are the people the verse calls believers, already cold and hungry, with the hardest days still ahead.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। তবু কুরতুবী ও সা’দী যে ক্ষুধার কথা বলেন, এ বর্ণনায় তা আছে। মাআরিফুল কুরআন যে শীতের কথা বলে, আছে তা-ও। আর আছে সেই কষ্টের মুখে কী করা হলো তার কথা। তাঁরা কত ক্লান্ত আর ক্ষুধার্ত, নবী ﷺ তা দেখে তাঁদের জন্য দোয়া করলেন। তাঁরা জবাব দিলেন নিজেদের বাইআতের কথা বলে। বর্ণনাটি মাটি খোঁড়ার সময়ের, অবরোধ তখনো চেপে বসেনি। কারও কেঁপে ওঠার কথাও এতে নেই। এঁরাই সেই মানুষ, আয়াত যাঁদের মু’মিন বলে ডাকে। তখনই তাঁরা শীতে আর ক্ষুধায় কাতর, অথচ সবচেয়ে কঠিন দিনগুলো সামনে পড়ে আছে।"
+          },
+          {
+            "en": "A second general narration comes closer to the shaking itself. Al-Bara' ibn 'Azib saw the Prophet ﷺ carrying earth on the day of the trench, and heard him ask Allah to send down calm and to make their feet firm when they met the enemy. The reflection on 7:89 gives al-Bukhari's wording (6620). He asked for firm feet as something Allah gives, while carrying the earth himself. The shaking came all the same, and 33:25 tells how the siege ended.",
+            "bn": "দ্বিতীয় একটি সাধারণ বর্ণনা কেঁপে ওঠার প্রসঙ্গের আরও কাছে আসে। বারা ইবন আযিব (রাঃ) খন্দকের দিন নবী ﷺ-কে মাটি বইতে দেখেছেন। শুনেছেন, তিনি আল্লাহর কাছে চাইছেন প্রশান্তি নাযিল হোক, আর শত্রুর মুখোমুখি হলে তাঁদের পা যেন অবিচল থাকে। বুখারীর শব্দগুলো (৬৬২০) দেওয়া আছে ৭:৮৯ আয়াতের লেখায়। অবিচল পা তিনি চেয়েছেন আল্লাহর দান হিসেবে, আর তখন মাটি বইছেন নিজেই। তারপরও কাঁপুনি এসেছিল। অবরোধ কীভাবে শেষ হলো, তা বলে ৩৩:২৫ আয়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shaken in Which Sense?",
+          "bn": "কোন অর্থে কেঁপে ওঠা?"
+        },
+        "p": [
+          {
+            "en": "Wa-zulzilu zilzalan shadida: and they were shaken with a severe shaking. No commentator read here says that the ground moved, so what did? At-Tabari answers that they were moved hard by the trial, and adds that they were tried and put to the test; for him the second clause speaks of the same trial as the first. Al-Baghawi says only that they were moved with a severe movement. Ibn Sallam, whom al-Qurtubi quotes, names the cause: they were moved severely by fear.",
+            "bn": "ওয়া যুলযিলূ যিলযালান শাদীদা: আর তাদের প্রচণ্ড কাঁপুনিতে কাঁপিয়ে দেওয়া হয়েছিল। মাটি নড়েছিল, এমন কথা এখানে পড়া কোনো তাফসীরে নেই। তাহলে নড়ল কী? তাবারীর উত্তর, ফিতনা তাঁদের প্রবলভাবে নাড়া দিয়েছিল। সঙ্গে যোগ করেন, তাঁদের পরীক্ষা করা হয়েছিল, ফিতনায় ফেলা হয়েছিল। অর্থাৎ তাঁর কাছে দ্বিতীয় অংশটিও প্রথম অংশের সেই একই পরীক্ষার কথা। বাগাভী শুধু বলেন, তাঁদের প্রচণ্ডভাবে নাড়ানো হয়েছিল। কুরতুবী ইবন সাল্লামের কথা আনেন, তিনি কারণটাও বলেন: ভয় তাঁদের প্রবলভাবে নাড়িয়ে দিয়েছিল।"
+          },
+          {
+            "en": "Al-Qurtubi then relays two readings that go another way. Ad-Dahhak takes the shaking as a matter of place: they were driven from their positions until they had nothing left but the site of the trench. Al-Qurtubi also mentions, with only it is said and no name, a view that they were unsettled from the state they had been in, some in themselves and some in their religion. He does not choose among the readings.",
+            "bn": "এরপর কুরতুবী আরও দুটি ব্যাখ্যা আনেন, যেগুলোর পথ আলাদা। দাহহাকের কাছে কাঁপুনিটা জায়গার ব্যাপার। তাঁদের নিজেদের অবস্থান থেকে সরিয়ে দেওয়া হয়েছিল, শেষে পরিখার জায়গাটুকু ছাড়া তাঁদের আর কিছু রইল না। কুরতুবী আরও একটি মত উল্লেখ করেন, শুধু ‘বলা হয়’ বলে, কারও নাম না দিয়ে: তাঁরা আগে যে অবস্থায় ছিলেন তা টলে গিয়েছিল, কারও নিজের ভেতরে, কারও দ্বীনের দিকে। ব্যাখ্যাগুলোর মধ্যে কোনোটিকে তিনি বেছে নেন না।"
+          },
+          {
+            "en": "The two named readings can stand side by side. Ad-Dahhak's shaking could be seen from outside, as men losing ground. Ibn Sallam's was felt within, as fear. The verse does not say which it means, but it does say who was shaken. They are the believers of its first clause, and the second clause gives them no other name. What 33:22 reports of the believers in this same siege is an increase in faith and submission. The reflection on 33:10 shows how the passage records their fear without faulting it.",
+            "bn": "নাম জানা দুটি ব্যাখ্যা পাশাপাশি থাকতে পারে। দাহহাকের কাঁপুনি বাইরে থেকে দেখা যায়, মানুষ পায়ের নিচের জায়গা হারাচ্ছে। ইবন সাল্লামের কাঁপুনি টের পাওয়া যায় ভেতরে, ভয় হয়ে। আয়াত কোনটি বোঝাচ্ছে তা বলে না, তবে কারা কেঁপেছিলেন তা বলে। তাঁরা প্রথম অংশের সেই মু’মিনেরাই, দ্বিতীয় অংশ তাঁদের আর কোনো নাম দেয় না। এই একই অবরোধে মু’মিনদের সম্পর্কে ৩৩:২২ আয়াত জানায়, তাঁদের ঈমান ও আত্মসমর্পণ বেড়েছিল। এই আয়াতগুলো কীভাবে দোষ না দিয়ে তাঁদের ভয়ের কথা লিখে রাখে, তা আছে ৩৩:১০ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word Said Twice",
+          "bn": "একই শব্দ দুবার"
+        },
+        "p": [
+          {
+            "en": "The clause says its word twice, first as a verb and then as the noun that belongs to it: zulzilu, zilzalan. Then it adds shadidan, severe. When the commentators explain it, they keep the doubling. At-Tabari writes hurriku bi-l-fitnati tahrikan shadidan, moved by the trial with a severe moving, and al-Qurtubi and al-Baghawi double the same root in their own glosses. The same verb and the same noun open 99:1, where it is the earth that is shaken. The reflection on 22:1 follows the root itself.",
+            "bn": "এ অংশে শব্দটি আসে দুবার। একবার ক্রিয়া হয়ে, আরেকবার সেই ক্রিয়ারই বিশেষ্য হয়ে: যুলযিলূ, যিলযালান। তার সঙ্গে জোড়ে শাদীদান, প্রচণ্ড। ব্যাখ্যা করতে গিয়ে তাফসীরকারেরাও এই জোড়াটা ধরে রাখেন। তাবারী লেখেন হুর্‌রিকূ বিল-ফিতনাতি তাহরীকান শাদীদান, ফিতনায় ফেলে প্রচণ্ড নাড়ায় নাড়ানো হলো। কুরতুবী ও বাগাভীও নিজেদের ব্যাখ্যায় সেই একই মূল দুবার আনেন। ৯৯:১ আয়াত শুরু হয় এই একই ক্রিয়া আর একই বিশেষ্য দিয়ে, সেখানে কাঁপে পৃথিবী। শব্দের মূল নিয়ে আলোচনা আছে ২২:১ আয়াতের লেখায়।"
+          },
+          {
+            "en": "The verb is used of people in 2:214 too. That verse asks the believers whether they thought they would enter the Garden while nothing had yet come to them like what came to those before. Hardship touched those people, and they were shaken, until the messenger and those who believed with him said: when is the help of Allah? The answer comes at once: His help is near. The reflection on 33:21 reports the view of Ibn 'Abbas and Qatadah that this was the promise the believers recognised in 33:22. On that view, the shaking was itself among the things they had been told to expect.",
+            "bn": "মানুষের জন্য এই ক্রিয়াটি এসেছে ২:২১৪ আয়াতেও। সে আয়াত মু’মিনদের জিজ্ঞেস করে, তোমরা কি ভেবেছ জান্নাতে ঢুকে যাবে, অথচ আগের লোকদের উপর যেমন এসেছিল তেমন কিছু এখনো তোমাদের উপর আসেনি? সেই লোকদের কষ্ট ছুঁয়েছিল, তাদের কাঁপিয়ে দেওয়া হয়েছিল। শেষে রসূল ও তাঁর সঙ্গের মু’মিনেরা বলে উঠেছিলেন, আল্লাহর সাহায্য কখন? জবাব আসে সঙ্গে সঙ্গেই: তাঁর সাহায্য কাছেই। ৩৩:২১ আয়াতের লেখায় ইবন আব্বাস (রাঃ) ও কাতাদার মত দেওয়া আছে, ৩৩:২২ আয়াতে মু’মিনেরা এই ওয়াদাই চিনতে পেরেছিলেন। সেই মতে কেঁপে ওঠাটাও ছিল এমন এক বিষয়, যার কথা তাঁদের আগেই জানানো হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Certainty Before the Eye",
+          "bn": "ইয়াকীন যখন চোখের দেখা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not stop at the shaking. What appeared, he says, and praise belongs to Allah, was a faith and a strength of certainty in which they surpassed the first and the last. When the distress tightened and the hardships mounted, their faith became 'ayn al-yaqin, certainty as of a thing seen with the eye. For this he quotes 33:22: when the believers saw the confederates they said, this is what Allah and His Messenger promised us, and Allah and His Messenger spoke the truth, and it only increased them in faith and submission.",
+            "bn": "সা’দী কাঁপুনিতে এসে থেমে যান না। তিনি বলেন, প্রকাশ পেল এমন ঈমান আর এমন দৃঢ় ইয়াকীন, যাতে তাঁরা আগের ও পরের সবাইকে ছাড়িয়ে গেলেন। কথার মাঝখানেই তিনি বলে নেন, প্রশংসা আল্লাহরই। সংকট যখন চেপে বসল, বিপদ যখন একের পর এক বাড়তে লাগল, তাঁদের ঈমান হয়ে গেল আইনুল ইয়াকীন, চোখে দেখা জিনিসের মতো নিশ্চয়তা। এর জন্য তিনি তুলে আনেন ৩৩:২২ আয়াত। মু’মিনেরা সম্মিলিত বাহিনী দেখে বললেন, এ তো তা-ই, যার ওয়াদা আল্লাহ ও তাঁর রসূল আমাদের দিয়েছিলেন, আর আল্লাহ ও তাঁর রসূল সত্য বলেছেন। এতে তাঁদের ঈমান আর আত্মসমর্পণই কেবল বাড়ল।"
+          },
+          {
+            "en": "He writes this under the verse of the shaking itself. It is easy to suppose that certainty is what remains once the trembling has stopped. As-Sa'di puts the two in the same hour: it was when the distress tightened that faith became like sight. The army outside the trench was a cause of terror, and it was also the promised thing arriving. A person could be shaken by the first and sure of the second. The passage lets both stand, 33:11 and 33:22, and says believers of each.",
+            "bn": "কথাটা তিনি লেখেন কাঁপুনির আয়াতের নিচেই। আমরা সহজেই ভেবে নিই, কাঁপুনি থামলে তবেই ইয়াকীন আসে। সা’দী দুটোকে রাখেন একই মুহূর্তে। সংকট যখন চেপে বসল, ঈমান তখনই চোখে দেখার মতো হয়ে উঠল। পরিখার ওপারের বাহিনী ছিল আতঙ্কের কারণ, আবার সেটাই ছিল ওয়াদার জিনিস সামনে এসে দাঁড়ানো। প্রথমটায় কেঁপে উঠেও দ্বিতীয়টায় নিশ্চিত থাকা যায়। ৩৩:১১ আর ৩৩:২২, সূরা দুটোকেই থাকতে দেয়, আর দুই জায়গাতেই তাঁদের ডাকে মু’মিন বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Ours to Sift",
+          "bn": "ছেঁকে দেখা আমাদের কাজ নয়"
+        },
+        "p": [
+          {
+            "en": "The next verse shows what else came to the surface. Ibn Kathir joins the verses: in that state hypocrisy appeared, and those with a disease in their hearts spoke what was in themselves. As-Sa'di borrows this verse's own opening word: and there, hunalika, the hypocrisy of the hypocrites became plain, and what they had been hiding showed. The words spoken in 33:12 and the believers' words in 33:22 are about one promise, and the reflection on 33:21 sets them side by side.",
+            "bn": "আর কী ভেসে উঠল, তা দেখায় পরের আয়াত। ইবন কাসীর দুটোকে জুড়ে দেন: সেই অবস্থায় নিফাক প্রকাশ পেল, আর যাদের অন্তরে রোগ ছিল তারা মনের কথা মুখে আনল। সা’দী ধার নেন এ আয়াতেরই প্রথম শব্দটি: আর সেখানে, হুনালিকা, মুনাফিকদের নিফাক স্পষ্ট হয়ে গেল, যা তারা লুকিয়ে রাখত তা বেরিয়ে পড়ল। ৩৩:১২ আয়াতের কথা আর ৩৩:২২ আয়াতে মু’মিনদের কথা একই ওয়াদা নিয়ে, আর ৩৩:২১ আয়াতের লেখায় দুটো পাশাপাশি রাখা আছে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes one siege of Madinah, and what the sifting showed was disclosed by Allah in revelation. It licenses nothing against any living person or community. It gives no one the right to call another person a hypocrite, to devise tests of other people's faith, or to treat someone's panic, silence or tears in a crisis as proof of what the heart holds. If anything it warns against that, since the people it shows severely shaken are the ones it names believers.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি মদীনার একটি অবরোধের বর্ণনা, আর ছেঁকে নেওয়ার পর কী দেখা গেল তা আল্লাহ নিজে ওহীতে জানিয়েছেন। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কাউকে মুনাফিক বলার অধিকার দেয় না, অন্যের ঈমান মাপার পরীক্ষা বানানোর অধিকারও না। বিপদের সময় কারও আতঙ্ক, চুপ করে থাকা বা চোখের পানিকে তার অন্তরের প্রমাণ ধরে নেওয়ারও সুযোগ নেই। আয়াতটি বরং এ কাজে সাবধান করে। যাঁদের সে প্রচণ্ডভাবে কেঁপে উঠতে দেখায়, মু’মিন নামটা সে তাঁদেরই দেয়।"
+          },
+          {
+            "en": "What remains is for oneself. The commentators give the hardships of this verse ordinary names: fear, hunger, worry, being hemmed in. Most lives meet some of them with no army at the gate. The verse does not ask me to pretend I was steady. It lets me look back and say: I was tested there, and I was shaken hard. Then as-Sa'di's two purposes can be turned into questions. What did that hour show about my faith? And did my certainty grow in it, or was I only glad when it was over?",
+            "bn": "বাকিটা নিজের জন্য। এ আয়াতের কষ্টগুলোর যেসব নাম তাফসীরকারেরা দেন, সেগুলো খুব চেনা: ভয়, ক্ষুধা, দুশ্চিন্তা, চারদিক থেকে আটকে পড়া। দরজায় কোনো বাহিনী না থাকলেও বেশির ভাগ জীবনে এর কোনো না কোনোটা আসে। আমি অটল ছিলাম, এমন ভান করতে আয়াতটি আমাকে বলে না। পেছন ফিরে বলতে দেয়: সেখানে আমার পরীক্ষা হয়েছিল, আর আমি ভীষণ কেঁপে উঠেছিলাম। এরপর সা’দীর বলা দুই উদ্দেশ্য হয়ে যায় দুটি প্রশ্ন। সেই সময়টা আমার ঈমান সম্পর্কে কী দেখাল? আর তাতে কি আমার ইয়াকীন বেড়েছিল, নাকি শেষ হয়েছে দেখে আমি শুধু হাঁফ ছেড়ে বেঁচেছি?"
+          }
+        ]
+      }
+    ]
+  },
   "33:13": {
     "sections": [
       {
