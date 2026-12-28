@@ -68225,6 +68225,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Leave those who reject the truth to Allah and free your heart of them; when your own life runs smoothly, keep giving thanks and asking forgiveness.",
     "lessonBn": "যারা সত্য অস্বীকার করে তাদের আল্লাহর হাতে ছেড়ে দিন, মনকে ভারমুক্ত রাখুন। আর নিজের জীবন যখন মসৃণ চলে, তখন শোকর আর ইস্তিগফার জারি রাখুন।"
+  },
+  "72:25": {
+    "reflectionEn": "He is asked for a date, and he is told to say: I do not know. The words come with a command, qul, say, so the not-knowing is not a slip that escapes him. It is part of his message. The promise may be near, or his Lord may give it a term, and he leaves the choosing where it belongs. Nothing in the verse says it may never come. I often do the reverse. I speak confidently about what I was never told, and I treat as doubtful what I was told plainly. This verse puts the two back in order. When was the last time I said I do not know without shame? And what would I change today if I stopped waiting for a date?",
+    "reflectionBn": "তাঁর কাছে একটা তারিখ চাওয়া হচ্ছে, আর তাঁকে বলতে বলা হচ্ছে: আমি জানি না। কথাটা এসেছে আদেশ হয়ে, কুল, বলুন। তাই এই না-জানা মুখ ফসকে বেরোনো কিছু নয়, মানুষকে যা জানাতে তিনি এসেছেন, এটা তারই অংশ। প্রতিশ্রুত জিনিসটা কাছে হতে পারে, আবার তাঁর রব তার জন্য মেয়াদও ঠিক করতে পারেন। কোনটা হবে, সে ফয়সালা তিনি যাঁর কাজ তাঁর হাতেই রাখেন। কিন্তু সেটা কখনো আসবেই না, এমন কথা আয়াতের কোথাও নেই। আমি অনেক সময় উল্টোটা করি। যা আমাকে জানানো হয়নি, তা নিয়ে জোর গলায় কথা বলি, আর যা পরিষ্কার জানানো হয়েছে, তাতেই দ্বিধায় থাকি। আয়াতটি দুটোকে আবার জায়গামতো বসিয়ে দেয়। লজ্জা না পেয়ে শেষ কবে বলেছি, আমি জানি না? আর তারিখের অপেক্ষা ছেড়ে দিলে আজ আমি কী বদলাতাম?",
+    "pointsEn": [
+      "When someone asks me about the religion and I am not sure, what usually comes out of my mouth first?",
+      "What have I been putting off because I quietly assume there is plenty of time?",
+      "Do I treat what Allah has promised as certain, or only as something people say?",
+      "Have I ever passed on a prediction about the end of the world without asking where it came from?",
+      "If the long term is the one I am given, what do I want it to do to my heart?"
+    ],
+    "pointsBn": [
+      "দ্বীনের কোনো বিষয়ে কেউ প্রশ্ন করলে, আর আমি নিশ্চিত না থাকলে, সাধারণত আমার মুখ থেকে প্রথমে কী বের হয়?",
+      "হাতে অনেক সময় আছে, মনে মনে এটা ধরে নিয়ে কোন কাজটা আমি ফেলে রেখেছি?",
+      "আল্লাহর প্রতিশ্রুতিকে আমি কি নিশ্চিত বলে মানি, নাকি লোকমুখের কথার মতো করে দেখি?",
+      "দুনিয়া কবে শেষ হবে, এমন কোনো কথা উৎস না জেনেই কি কখনো অন্যকে শুনিয়েছি?",
+      "আমার ভাগে যদি লম্বা সময়টাই পড়ে, সে সময় আমার মনটাকে কেমন করে তুলুক বলে আমি চাই?"
+    ],
+    "lessonEn": "What Allah has promised is certain and its hour is His to know; say I do not know without shame, and prepare as if it were near.",
+    "lessonBn": "আল্লাহর প্রতিশ্রুতি নিশ্চিত, তার সময় জানা কেবল তাঁরই; না জানলে লজ্জা না করে বলুন আমি জানি না, আর এমনভাবে তৈরি হোন যেন তা কাছেই।"
   }
 };
 

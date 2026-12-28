@@ -2079,6 +2079,138 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "72:25": {
+    "sections": [
+      {
+        "h": {
+          "en": "Asked to Name a Day",
+          "bn": "দিন-তারিখের দাবি"
+        },
+        "p": [
+          {
+            "en": "Qul: say. The verse puts an answer in the mouth of the Prophet ﷺ, and as-Sa'di supplies the question behind it: say this to them if they ask you, when is this promise? Ma'arif al-Qur'an describes the request more fully. The disbelievers demanded that he show them the exact time and date on which the Resurrection would occur. At-Tabari names the listeners as the idolaters of his own people, and al-Muyassar also has him speak to these idolaters. Ibn Kathir hears a wider audience: Allah commands His Messenger ﷺ to say it to the people.",
+            "bn": "কুল: বলুন। আয়াতটি নবী ﷺ-এর মুখে একটা জবাব তুলে দেয়। জবাবের পেছনের প্রশ্নটা ধরিয়ে দেন সা'দী: তারা যদি আপনাকে জিজ্ঞেস করে, এই প্রতিশ্রুতি কবে, তাহলে এ কথা বলুন। মাআরিফুল কুরআনে দাবিটার বিবরণ আরেকটু খোলা। কিয়ামত ঠিক কোন সময়ে, কোন তারিখে হবে, কাফিররা চেয়েছিল তিনি তা দেখিয়ে দিন। তাবারীর মতে শ্রোতা তাঁর নিজের কওমের মুশরিকরা। মুয়াসসারেও কথাটা এই মুশরিকদেরই বলা হচ্ছে। ইবন কাসীর শ্রোতার পরিধি আরও বড় করে দেখেন: আল্লাহ তাঁর রাসূল ﷺ-কে আদেশ করছেন মানুষকে এ কথা জানিয়ে দিতে।"
+          },
+          {
+            "en": "The verse before it ended on a warning: when they see what they are promised, they will know whose helpers are weaker and whose number is smaller (72:24). As-Sa'di explains the seeing there as witnessing it with their own eyes and being certain that it is falling on them. A warning like that invites one question, and 72:25 meets it with eleven Arabic words that contain no date. The reason follows in the next verse, that Allah alone knows the unseen, and the reflection on 72:26 is given to it. This one stays with the answer.",
+            "bn": "আগের আয়াতটি শেষ হয়েছিল সতর্কবাণী দিয়ে। যার প্রতিশ্রুতি তাদের দেওয়া হচ্ছে, তা যখন তারা দেখবে, তখন জানতে পারবে কার সাহায্যকারী দুর্বল আর কার সংখ্যা কম (৭২:২৪)। সেখানে 'দেখা' কথাটার ব্যাখ্যায় সা'দী বলেন, তারা তা নিজের চোখে দেখবে আর নিশ্চিত হয়ে যাবে যে তা তাদের উপরেই পড়ছে। এমন সতর্কবাণী শুনলে একটাই প্রশ্ন মাথায় আসে। ৭২:২৫ তার জবাব দেয় ১১টি আরবি শব্দে, আর তাতে কোনো তারিখ নেই। কারণটা আসে পরের আয়াতে: অদৃশ্যের জ্ঞান একমাত্র আল্লাহর। সে আলোচনা আছে ৭২:২৬-এর লেখায়। এই লেখা জবাবটুকু নিয়েই থাকবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Words of Not Knowing",
+          "bn": "না জানার দুটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "In adri. The little word in often means if, and a reader moving fast might hear a condition. Al-Qurtubi says that here it carries the meaning of ma or la, the words of negation, and he glosses the phrase la adri: I do not know. Al-Baghawi writes ma adri, and at-Tabari and al-Muyassar use the same words in their paraphrases. So the sentence opens with a plain denial. A search of the Qur'an finds in adri in only two other verses, 21:109 and 21:111, and there too it is the Prophet ﷺ who is told to speak.",
+            "bn": "ইন আদরী। ছোট্ট শব্দ 'ইন' অনেক সময় 'যদি' বোঝায়। তাড়াহুড়া করে পড়লে এখানেও কেউ শর্ত ভেবে বসতে পারে। কুরতুবী বলেন, এখানে এর অর্থ মা অথবা লা, অর্থাৎ না-বাচক শব্দ। গোটা কথাটার অর্থ তিনি করেন লা আদরী: আমি জানি না। বাগাভী লেখেন মা আদরী, আর তাবারী ও মুয়াসসারও ব্যাখ্যায় ঠিক এই শব্দ দুটোই আনেন। বাক্যটা তাই শুরুই হয় সোজাসাপ্টা অস্বীকার দিয়ে। কুরআনে খুঁজলে ইন আদরী পাওয়া যায় আর মাত্র দুটি আয়াতে, ২১:১০৯ ও ২১:১১১। সেখানেও কথাটা বলতে বলা হয়েছে নবী ﷺ-কেই।"
+          },
+          {
+            "en": "Al-Qurtubi then widens the sentence, still in the first person. No one, he writes, knows the time when the punishment comes down or the time when the Hour stands except Allah; it is unseen, and I know nothing of it except what Allah makes known to me. The limit and the gift are stated together. At-Tabari's paraphrase keeps another distinction clear: I do not know whether what your Lord promises you is near. The one who speaks and the one who promises are not the same, and the time belongs with the promise.",
+            "bn": "এরপর কুরতুবী বাক্যটা আরও খুলে দেন, বক্তার মুখের ভাষাতেই। তিনি লেখেন, আযাব কখন নামবে আর কিয়ামত কখন কায়েম হবে, আল্লাহ ছাড়া কেউ তা জানে না। এ হলো গায়েব, আর আল্লাহ আমাকে যতটুকু জানান তার বাইরে এর কিছুই আমি জানি না। সীমা আর দান, দুটোর কথাই এক নিশ্বাসে বলা হলো। তাবারীর ব্যাখ্যায় আরেকটা তফাত পরিষ্কার থাকে: তোমাদের রব তোমাদের যার প্রতিশ্রুতি দিচ্ছেন, তা কাছে কি না আমি জানি না। কথা বলছেন একজন, প্রতিশ্রুতি আরেকজনের। আর সময়টা প্রতিশ্রুতি যাঁর, তাঁরই হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Promise Is Meant?",
+          "bn": "কোন প্রতিশ্রুতির কথা?"
+        },
+        "p": [
+          {
+            "en": "Ma tu'adun, what you are promised, is left without a name, and the commentators fill it differently. At-Tabari puts two things in it together: the punishment and the standing of the Hour. Al-Qurtubi gives the standing of the Hour, then adds, under the words it is said, the punishment of this world. Al-Baghawi has the punishment first and, under it is said, the Resurrection. Al-Muyassar speaks only of the punishment, and Ibn Kathir only of the time of the Hour. None of them argues against the others here, and this reflection does not choose for them.",
+            "bn": "মা তূআদূন, যার প্রতিশ্রুতি তোমাদের দেওয়া হচ্ছে। জিনিসটার নাম আয়াতে নেই, তাফসীরকারেরা তা একেকভাবে পূরণ করেন। তাবারী দুটি জিনিস একসঙ্গে রাখেন: আযাব আর কিয়ামত কায়েম হওয়া। কুরতুবী বলেন কিয়ামত কায়েম হওয়া, তারপর 'বলা হয়' কথাটি দিয়ে যোগ করেন দুনিয়ার আযাব। বাগাভী আগে আনেন আযাব, আর 'বলা হয়' দিয়ে আনেন কিয়ামত। মুয়াসসারে আছে শুধু আযাবের কথা, ইবন কাসীরে শুধু কিয়ামতের সময়ের কথা। এখানে কেউ কারও মতের বিরুদ্ধে যুক্তি দেননি, আর এ লেখাও তাঁদের হয়ে কোনোটা বেছে নিচ্ছে না।"
+          },
+          {
+            "en": "On 72:24, which speaks of the same promise in the third person, al-Qurtubi is more exact: the punishment of the Hereafter, or the punishment of this world, which is the killing at Badr. Al-Baghawi and Ibn Kathir, on that verse, both name the Day of Resurrection. The choice changes what near would mean. On one reading the listeners might live to see the day; on the other it is the end of the world itself. The answer given to the Prophet ﷺ fits either one, for al-Qurtubi places the time of both, the punishment and the Hour, with Allah alone.",
+            "bn": "৭২:২৪-এ একই প্রতিশ্রুতির কথা এসেছে 'তাদের' বলে। সেখানে কুরতুবী আরও নির্দিষ্ট করে বলেন: আখিরাতের আযাব, অথবা দুনিয়ার আযাব, আর তা হলো বদরে নিহত হওয়া। ওই আয়াতে বাগাভী ও ইবন কাসীর দুজনেই বলেন কিয়ামতের দিনের কথা। কোন অর্থটা নেওয়া হচ্ছে, তার উপর নির্ভর করে 'কাছে' মানে কী। এক অর্থে শ্রোতারা হয়তো বেঁচে থাকতেই দিনটা দেখবে। অন্য অর্থে সেটা খোদ দুনিয়ার শেষ। নবী ﷺ-কে শেখানো জবাব দুটোতেই খাটে। কারণ কুরতুবীর কথায় আযাব আর কিয়ামত, দুটোরই সময় জানেন একমাত্র আল্লাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Span That Has a Limit",
+          "bn": "যে মেয়াদের সীমা আছে"
+        },
+        "p": [
+          {
+            "en": "The other possibility is amad. Al-Qurtubi explains it as an end-point and a fixed term, ghaya and ajal; al-Baghawi has the same two words and adds that its length is drawn out. As-Sa'di says a long ghaya. Ibn Kathir and al-Muyassar say simply a long period. At-Tabari's gloss is the fullest: a known end-point whose span is long. Four of the six keep the word for an end inside their explanation. So even the far side of the question is not never. It is a long wait with a limit already set to it.",
+            "bn": "অন্য সম্ভাবনাটার নাম আমাদ। কুরতুবীর ব্যাখ্যায় এর মানে শেষ সীমা ও নির্ধারিত মেয়াদ, গায়াহ আর আজাল। বাগাভীও এই দুটি শব্দই আনেন, সঙ্গে বলেন এর দৈর্ঘ্য লম্বা। সা'দী বলেন লম্বা গায়াহ। ইবন কাসীর ও মুয়াসসার সোজা কথায় বলেন দীর্ঘ সময়। সবচেয়ে ভরাট অর্থ তাবারীর: জানা এক শেষ সীমা, যার সময়কাল দীর্ঘ। এই ৬ জনের মধ্যে ৪ জনই ব্যাখ্যার ভেতরে শেষ সীমার শব্দটা রেখেছেন। তাই প্রশ্নের দূরের দিকটাও 'কখনো না' নয়। সে অপেক্ষা লম্বা, কিন্তু তার সীমা আগেই বাঁধা।"
+          },
+          {
+            "en": "The wording has its own shape. In the twin clause at 21:109 the pair is near or far. Here the first half is near, and the second is a verb with a doer: or my Lord will set a term for it. If there is a delay, someone sets it. And the one who says he does not know calls Him rabbi, my Lord. Al-Qurtubi notes that most reciters read the word with a still ya, while the two reciters of the Haramayn and Abu 'Amr read it with a fatha, rabbiya. He mentions no change of meaning.",
+            "bn": "বাক্যের গড়নটাও খেয়াল করার মতো। ২১:১০৯-এ প্রায় একই কথায় জোড়াটা ছিল কাছে অথবা দূরে। এখানে প্রথম অর্ধেক 'কাছে', আর দ্বিতীয় অর্ধেকে আছে একটা কাজ আর তার কর্তা: নাকি আমার রব তার জন্য মেয়াদ ঠিক করবেন। দেরি যদি হয়, তা আপনা-আপনি হয় না, একজন তা ঠিক করেন। আর যিনি বলছেন জানি না, তিনিই তাঁকে ডাকছেন রাব্বী, আমার রব। কুরতুবী জানান, বেশির ভাগ কারী শব্দটি পড়েন সাকিন ইয়া দিয়ে। আর দুই হারামের দুই কারী ও আবু আমর পড়েন যবর দিয়ে, রাব্বিয়া। এতে অর্থ বদলায়, এমন কিছু তিনি বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Date Withheld, Coming Assured",
+          "bn": "তারিখ গোপন, আসা নিশ্চিত"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an sums the verse up in one line: it was not for him to say when the threatened punishment would come, \"but come it must.\" The verse itself bears this out by what it leaves open. The question it allows is whether the promise is near or has been given a term. It does not list, as a third possibility, that nothing will come. As-Sa'di ends his short note in the same place, that the knowledge of it is with Allah. An event whose time is known to Him is an event that has a time.",
+            "bn": "মাআরিফুল কুরআন আয়াতটির সার বলে এক লাইনে: যে আযাবের হুঁশিয়ারি দেওয়া হয়েছে তা কখন আসবে, সেটা বলা তাঁর কাজ নয়, তবে তা আসবেই। আয়াত কোন প্রশ্নটা খোলা রাখছে, সেদিকে তাকালেও এটা বোঝা যায়। প্রশ্ন শুধু এটুকু: জিনিসটা কাছে, নাকি তাকে মেয়াদ দেওয়া হয়েছে। কিছুই আসবে না, এমন তৃতীয় কোনো সম্ভাবনার নাম সেখানে নেই। সা'দীও তাঁর ছোট্ট টীকা শেষ করেন এ জায়গাতেই: এর জ্ঞান আল্লাহর কাছে। যে ঘটনার সময় তাঁর জানা, সে ঘটনার একটা সময় আছে।"
+          },
+          {
+            "en": "The same words, ma tu'adun, stand in three other verses with an assurance attached. What you are promised is surely coming, says 6:134. It is surely true, says 51:5. It is surely going to happen, says 77:7. The commentaries read here do not bring these verses in; setting the wording side by side is this article's own comparison. Read together, the three speak of whether and 72:25 speaks of when. The Prophet ﷺ is told to give a firm yes to the first and to leave the second with his Lord.",
+            "bn": "মা তূআদূন কথাটা আরও তিনটি আয়াতে এসেছে, প্রতিবার নিশ্চয়তা সঙ্গে নিয়ে। ৬:১৩৪ বলছে, তোমাদের যার প্রতিশ্রুতি দেওয়া হচ্ছে তা অবশ্যই আসছে। ৫১:৫ বলছে, তা অবশ্যই সত্য। ৭৭:৭ বলছে, তা অবশ্যই ঘটবে। এখানে পড়া তাফসীরগুলো এই আয়াতগুলো আনেনি। শব্দগুলো পাশাপাশি রেখে তুলনাটা এ লেখার নিজের। একসঙ্গে পড়লে দেখা যায়, ওই তিনটি বলছে হবে কি না, আর ৭২:২৫ বলছে কবে হবে। প্রথমটার জবাবে নবী ﷺ-কে শেখানো হয়েছে দৃঢ় হ্যাঁ। দ্বিতীয়টা তিনি ছেড়ে দেন তাঁর রবের কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rumour Tested by a Verse",
+          "bn": "আয়াতের কষ্টিপাথরে এক গুজব"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir puts the verse to work. He takes it as evidence against a report, passed around by many who did not know better, that set a limit on the time left, and he calls that report baseless. What he says of it is told in the reflection on 72:26, so it is not repeated here. One point belongs to this verse: the proof he offers is 72:25 itself. A saying that puts a ceiling on the time cannot come from the one told to say that he does not know.",
+            "bn": "ইবন কাসীর আয়াতটিকে কাজে লাগান। না-জানা অনেক লোকের মুখে মুখে একটা বর্ণনা ঘুরত, যা বাকি সময়ের একটা সীমা বেঁধে দেয়। এ আয়াতকে তিনি তার বিরুদ্ধে দলিল হিসেবে আনেন, আর বর্ণনাটিকে বলেন ভিত্তিহীন। এ নিয়ে তাঁর কথা আছে ৭২:২৬-এর লেখায়, তাই এখানে আর বলা হলো না। এ আয়াতের ভাগে পড়ে একটা কথাই: তাঁর দলিলটা খোদ ৭২:২৫। যাঁকে বলতে বলা হয়েছে আমি জানি না, সময়ের সীমা বেঁধে দেওয়া কথা তাঁর হতে পারে না।"
+          },
+          {
+            "en": "His method is worth keeping. He asks two things of the report: does it agree with what the Qur'an has the Prophet ﷺ say, and is it found in any of the books? It fails both. Nothing in this needs a specialist's tools to imitate. Whoever receives a message giving the year of the end can put the same two questions to it before sending it on. The verse has already told him what the Prophet ﷺ answered when people wanted exactly that kind of information.",
+            "bn": "তাঁর যাচাইয়ের ধরনটা মনে রাখার মতো। বর্ণনাটাকে তিনি দুটো প্রশ্ন করেন। কুরআন নবী ﷺ-কে দিয়ে যা বলিয়েছে, তার সঙ্গে এটা মেলে কি? আর কোনো কিতাবে এটা আছে কি? দুটোতেই এটা আটকে যায়। এভাবে যাচাই করতে বিশেষজ্ঞ হওয়া লাগে না। দুনিয়া কোন সালে শেষ হবে, এমন বার্তা কারও হাতে এলে পাঠানোর আগে সে-ও এই দুই প্রশ্ন করতে পারে। ঠিক এ ধরনের খবরই মানুষ চেয়েছিল, আর নবী ﷺ কী জবাব দিয়েছিলেন, আয়াতটি তা আগেই জানিয়ে রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What He Asked in Return",
+          "bn": "পাল্টা যে প্রশ্ন করেছিলেন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir says the Prophet ﷺ used to be asked about the time of the Hour and would not answer it, and he recalls two occasions. In the first Jibril (AS) came in the form of a bedouin, and the reply was that the one asked knew no more of it than the one asking. The narration is in al-Bukhari (50), and its wording is in the reflection on 41:47. The scene suits this verse closely. An angel puts the question, a messenger receives it, and the answer still comes to this: I do not know.",
+            "bn": "ইবন কাসীর বলেন, নবী ﷺ-কে কিয়ামতের সময় নিয়ে জিজ্ঞেস করা হতো, আর তিনি তার জবাব দিতেন না। এরপর তিনি দুটি ঘটনা মনে করিয়ে দেন। প্রথমটিতে জিবরীল (আঃ) এসেছিলেন এক বেদুইনের বেশে। জবাব ছিল, যাঁকে জিজ্ঞেস করা হচ্ছে তিনি এ বিষয়ে প্রশ্নকারীর চেয়ে বেশি জানেন না। বর্ণনাটি বুখারীতে আছে (৫০), পুরো ভাষ্য পাবেন ৪১:৪৭-এর লেখায়। দৃশ্যটা এ আয়াতের সঙ্গে খুব মেলে। প্রশ্ন করছেন একজন ফেরেশতা, শুনছেন একজন রাসূল, তবু জবাবের সারকথা সেই একই: আমি জানি না।"
+          },
+          {
+            "en": "In the second a man asked when the Hour would be, and the question came back to him changed: what had he made ready for it? He had little extra worship to offer, only that he loved Allah and His Messenger, and he was told he would be with those he loved. The wording is in the reflection on 42:17 (al-Bukhari 6171). Ibn Kathir ends the story with Anas (RA) recalling how nothing had gladdened the Muslims as this did, a joy al-Bukhari also records (3688, at 18:18). The man asked for a date and left with something better to hold.",
+            "bn": "দ্বিতীয় ঘটনায় এক লোক জানতে চেয়েছিল কিয়ামত কবে। প্রশ্নটা তার কাছেই ফিরে এল অন্য চেহারায়: এর জন্য সে কী তৈরি করেছে? দেখানোর মতো বাড়তি ইবাদত তার তেমন ছিল না, ছিল শুধু আল্লাহ ও তাঁর রাসূলের প্রতি ভালোবাসা। তাকে জানানো হলো, যাদের সে ভালোবাসে, সে তাদের সঙ্গেই থাকবে। পুরো ভাষ্য আছে ৪২:১৭-এর লেখায় (বুখারী ৬১৭১)। ইবন কাসীর ঘটনাটা শেষ করেন আনাস (রাঃ)-এর স্মৃতি দিয়ে: এ কথায় মুসলমানরা যত খুশি হয়েছিল, আর কিছুতে তত হয়নি। এ আনন্দের কথা বুখারীতেও আছে (৩৬৮৮, দেখুন ১৮:১৮)। লোকটা চেয়েছিল তারিখ, ফিরল তার চেয়ে দামি কিছু নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Today, Without a Calendar",
+          "bn": "তারিখ না জেনেই পথ চলা"
+        },
+        "p": [
+          {
+            "en": "This should be said plainly. In at-Tabari's reading the verse is addressed to the idolaters among the Prophet's ﷺ own people, and it describes the answer he was told to give them. It licenses nothing against any living person or community. No one may take it up to tell a neighbour, a town or a nation that their punishment is close, for that is the very knowledge he was told to say he did not have. The commentaries read here report no particular occasion for its revelation, so none is given.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। তাবারীর ব্যাখ্যায় আয়াতটি নবী ﷺ-এর নিজের কওমের মুশরিকদের উদ্দেশে, আর তাদের কী জবাব দিতে হবে, এতে তা-ই বলা আছে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এটা হাতে নিয়ে কেউ কোনো প্রতিবেশী, শহর বা জাতিকে বলতে পারে না যে তাদের আযাব কাছে এসে গেছে। কারণ ঠিক এই জ্ঞানটাই তাঁর নেই বলে তাঁকে জানাতে বলা হয়েছে। এখানে পড়া তাফসীরগুলোতে নাযিলের বিশেষ কোনো ঘটনার উল্লেখ নেই, তাই এখানেও দেওয়া হলো না।"
+          },
+          {
+            "en": "For the reader the verse leaves two habits. One is of the tongue: to say I do not know when that is the truth, as the best of people was commanded to say it aloud. The other is of the heart: not to let a long term do its slow damage. The word amad returns in 57:16, of people over whom the span grew long until their hearts hardened. Near or distant, the promise asks the same thing of today. What would I put right this evening if I stopped asking how long I have?",
+            "bn": "পাঠকের জন্য আয়াতটি দুটি অভ্যাস রেখে যায়। একটা জিহ্বার: সত্যিই না জানলে বলা, আমি জানি না। মানুষের মধ্যে যিনি সেরা, তাঁকেও এ কথা মুখ ফুটে বলতে আদেশ করা হয়েছিল। অন্যটা মনের: লম্বা মেয়াদ যেন ভেতরটা একটু একটু করে নষ্ট না করে। আমাদ শব্দটা আবার আসে ৫৭:১৬-তে, এমন লোকদের কথায় যাদের উপর সময় দীর্ঘ হতে হতে মন শক্ত হয়ে গিয়েছিল। প্রতিশ্রুতি কাছে হোক বা দূরে, আজকের কাছে তার দাবি একটাই। আর কত সময় আছে, এ প্রশ্ন ছেড়ে দিলে আজ সন্ধ্যায় আমি কোন জিনিসটা ঠিক করতাম?"
+          }
+        ]
+      }
+    ]
+  },
   "72:26": {
     "sections": [
       {
