@@ -69863,6 +69863,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Believe in every messenger Allah sent, answer His word with obedience, and finish your obedience by asking for His forgiveness.",
     "lessonBn": "আল্লাহর পাঠানো প্রত্যেক রাসূলের উপর ঈমান রাখুন, তাঁর কথার জবাব দিন মেনে নিয়ে, আর সেই আনুগত্যের শেষে তাঁর কাছে মাফ চান।"
+  },
+  "5:6": {
+    "reflectionEn": "I wash many times a day and hardly notice. This verse slows the water down. Before I stand in front of Allah, He names the parts of me that met the day: the face that looked and was looked at, the arms that worked, the head full of its worries, the feet that carried me here. Then He thinks of the one who is ill, the one on a road, the one with no water, and gives clean earth instead. And at the end He tells me why. Not to press me into a corner, but to make me clean and to finish His favour on me. How often have I taken as a burden what was sent as a gift, and hurried past the kindness inside it?",
+    "reflectionBn": "দিনে কতবার ওযু করি, প্রায় খেয়ালই থাকে না। এ আয়াত সেই পানির সামনে একটু থামতে শেখায়। আল্লাহর সামনে দাঁড়ানোর আগে তিনি আমার সেই অঙ্গগুলোর নাম ধরে ধরে বলেন, সারাদিন যেগুলো দুনিয়ার মুখোমুখি হয়েছে: যে মুখ দেখেছে আর যাকে মানুষ দেখেছে, যে হাত কাজ করেছে, দুশ্চিন্তায় ভরা যে মাথা, আর যে পা আমাকে এ পর্যন্ত এনেছে। তারপর তিনি অসুস্থের কথা বলেন, পথে থাকা মুসাফিরের কথা বলেন, যার কাছে পানি নেই তার কথা বলেন, আর তাদের জন্য দেন পবিত্র মাটি। শেষে জানিয়ে দেন কেন। আমাকে কোণঠাসা করতে নয়, আমাকে পাক-সাফ করতে আর আমার উপর তাঁর নিয়ামত পূর্ণ করতে। উপহার হয়ে আসা জিনিসকে কতবার বোঝা ভেবেছি? ভেতরের মমতাটুকু না দেখে কতবার তাড়াহুড়ায় পার হয়ে গেছি?",
+    "pointsEn": [
+      "When I wash for prayer, do I know that I am getting ready to stand before Allah, or am I only getting it over with?",
+      "What did my eyes, hands and feet do today that I would want washed away before I pray?",
+      "Which command of Allah do I secretly think of as a burden, and what kindness in it have I not looked for?",
+      "When I am ill or travelling, do I take the ease Allah offers with thanks, or drop the prayer altogether?",
+      "If water cleans my skin, what am I doing about what it cannot reach?"
+    ],
+    "pointsBn": [
+      "ওযুর সময় আমার কি মনে থাকে যে আল্লাহর সামনে দাঁড়ানোর জন্য তৈরি হচ্ছি, নাকি কোনোমতে কাজটা সেরে ফেলি?",
+      "আজ আমার চোখ, হাত আর পা এমন কী করেছে, যা নামাযের আগে ধুয়ে ফেলতে চাই?",
+      "আল্লাহর কোন হুকুমকে মনে মনে বোঝা ভাবি? তার ভেতরের কোন দয়াটা এখনো খুঁজে দেখিনি?",
+      "অসুস্থ হলে বা সফরে গেলে আল্লাহর দেওয়া সহজ পথটা কি শোকরের সঙ্গে নিই, নাকি নামাযটাই ছেড়ে দিই?",
+      "পানি তো চামড়া সাফ করে। পানি যেখানে পৌঁছায় না, সেখানকার জন্য আমি কী করছি?"
+    ],
+    "lessonEn": "Wash as someone being prepared to meet Allah, take His ease when you need it, and thank Him, because His commands are meant to purify you and not to press you down.",
+    "lessonBn": "ওযু করুন আল্লাহর সামনে দাঁড়ানোর প্রস্তুতি হিসেবে, প্রয়োজনে তাঁর দেওয়া সহজ পথ নিন, আর শোকর করুন। তাঁর হুকুম আপনাকে চেপে ধরতে নয়, পবিত্র করতে।"
   }
 };
 

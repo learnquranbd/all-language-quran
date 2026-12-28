@@ -787,6 +787,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Table to the Prayer",
+          "bn": "দস্তরখান থেকে নামাযের দিকে"
+        },
+        "p": [
+          {
+            "en": "The surah has been speaking of food, hunting and marriage. Now it turns to the prayer. Ma'arif al-Qur'an marks the change: the verses before gave rulings on worldly life, and now come rulings on worship. As-Sa'di listens to how it opens, O you who have believed, and hears a reason inside the address: act on what your faith requires, by doing what We have laid down for you.",
+            "bn": "সূরাটি এতক্ষণ খাবার, শিকার আর বিয়ের কথা বলছিল। এবার কথা ঘুরল নামাযের দিকে। মাআরিফুল কুরআন এই মোড়টা ধরিয়ে দেয়: আগের আয়াতগুলোতে ছিল দুনিয়ার জীবনের বিধান, এ আয়াতে ইবাদতের বিধান। সা'দী মন দেন শুরুর ডাকটার দিকে, হে মুমিনগণ। এই ডাকের ভেতরেই তিনি কারণটা শুনতে পান: তোমাদের জন্য যে বিধান দিয়েছি তা পালন করে ঈমানের দাবি পূরণ করো।"
+          },
+          {
+            "en": "Al-Qurtubi ties the verse to two earlier lines of the surah. What it contains, he says, falls under the command of 5:1 to fulfil contracts, and under the completing of the favour mentioned in 5:3, because the concession given here is part of that completion. The verse holds a great deal of law, and as-Sa'di alone draws fifty-one points from it. This reflection is not a manual and gives no ruling. How to wash is best learned from a qualified teacher. Here we ask what the verse says about being made clean.",
+            "bn": "কুরতুবী আয়াতটিকে সূরার আগের দুটি কথার সঙ্গে জুড়ে দেন। তিনি বলেন, এর বিষয়বস্তু ৫:১ আয়াতের অঙ্গীকার পূরণের হুকুমের মধ্যে পড়ে। আবার ৫:৩ আয়াতে যে নিয়ামত পূর্ণ করার কথা আছে, তার মধ্যেও পড়ে, কারণ এখানে দেওয়া ছাড়টুকু সেই পূর্ণতারই অংশ। আয়াতটিতে বিধান অনেক। সা'দী একাই এখান থেকে একান্নটি কথা বের করেছেন। এ লেখা কোনো মাসআলার বই নয়, কোনো ফতোয়াও দেয় না। ওযুর নিয়ম যোগ্য শিক্ষকের কাছে শেখাই ভালো। আমরা এখানে শুধু জানতে চাই, পবিত্র হওয়া নিয়ে আয়াতটি কী বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Washing With Someone in Mind",
+          "bn": "কার জন্য এই ওযু"
+        },
+        "p": [
+          {
+            "en": "When you rise to prayer means when you intend to rise, al-Baghawi says, and he compares 16:98, where when you recite means when you want to recite. Ibn Kathir reports that a group of scholars found intention in the wording too. The sense, they said, is: when you rise to prayer, wash your faces for it. The Arabs say, when you see the commander, stand, and they mean stand for him. Heard this way, the water already belongs to the meeting that follows it.",
+            "bn": "'যখন তোমরা নামাযে দাঁড়াও' মানে যখন দাঁড়ানোর ইচ্ছা করো। কথাটা বাগাভীর। তিনি মিলিয়ে দেখান ১৬:৯৮ আয়াতের সঙ্গে, সেখানেও 'যখন কুরআন পড়ো' মানে যখন পড়তে চাও। ইবন কাসীর জানান, একদল আলেম এই শব্দগুলোর ভেতরে নিয়তের কথাও পেয়েছেন। তাঁদের মতে অর্থটা এমন: নামাযে দাঁড়াতে চাইলে তার জন্য মুখ ধোও। আরবেরা বলে, আমীরকে দেখলে দাঁড়াও, অর্থাৎ তাঁর জন্য দাঁড়াও। এভাবে শুনলে ওযুর পানিটুকু পরের সাক্ষাতেরই অংশ হয়ে যায়।"
+          },
+          {
+            "en": "Must we wash for every prayer? At-Tabari reads the command as addressed to those who are not in a state of purity, and relays from Ibn 'Abbas (RA) that wudu is due only when it has been broken. Zayd ibn Aslam took it as rising from sleep. Others understood a fresh wudu at each prayer, and 'Ikrima reports that 'Ali (RA) used to do so and recite this verse. Others again said that this was once commanded, then lightened.",
+            "bn": "তাহলে কি প্রতি নামাযেই ওযু করতে হবে? তাবারীর মতে হুকুমটি তাদের জন্য, যাদের ওযু নেই। ইবন আব্বাস (রাঃ) থেকে তিনি বর্ণনা করেন, ওযু লাগে কেবল ওযু ভাঙলে। যায়দ ইবন আসলাম বুঝেছেন ঘুম থেকে উঠে নামাযে দাঁড়ানো। অন্যেরা বুঝেছেন প্রতি নামাযে নতুন ওযু। ইকরিমা জানান, আলী (রাঃ) তা-ই করতেন আর এ আয়াত পড়তেন। আবার কেউ কেউ বলেছেন, একসময় এমন হুকুম ছিল, পরে তা হালকা করা হয়েছে।"
+          },
+          {
+            "en": "At-Tabari's reports are full of small scenes. By the bank of the Tigris the call for 'Asr sounded, men got up to wash again, and Abu Musa (RA) told them that wudu is only for those who have broken it. A man asked Abu al-'Aliya whether he could keep one wudu, since he would not be home until night. La haraj, came the answer, no difficulty: the very word this verse uses near its close. In Sahih Muslim 277 the Prophet ﷺ prayed several prayers with one wudu on the day Makkah was opened, and told 'Umar (RA) that he had done it on purpose.",
+            "bn": "তাবারীর বর্ণনাগুলোতে ছোট ছোট অনেক দৃশ্য আছে। দজলার তীরে আসরের আযান হলো, কয়েকজন আবার ওযু করতে উঠলেন। আবু মূসা (রাঃ) তাঁদের বললেন, ওযু তো কেবল তার জন্য, যার ওযু ভেঙেছে। আরও একজন আবুল আলিয়াকে জিজ্ঞেস করলেন, রাতের আগে তো বাড়ি ফেরা হবে না, এই এক ওযুতেই কি নামায পড়া যাবে? উত্তর এল: লা হারাজ, কোনো অসুবিধা নেই। আয়াতের শেষ দিকেও ঠিক এই হারাজ শব্দটিই আছে। সহীহ মুসলিম ২৭৭-এ আছে, মক্কা বিজয়ের দিন নবী ﷺ এক ওযুতে কয়েক ওয়াক্ত নামায পড়েন, আর উমর (রাঃ)-কে বলেন, কাজটা তিনি ইচ্ছা করেই করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Parts That Met the Day",
+          "bn": "সারাদিনের সঙ্গী অঙ্গগুলো"
+        },
+        "p": [
+          {
+            "en": "The verse names four parts of the body: faces, arms to the elbows, heads, and feet to the ankles. Al-Qurtubi says that wajh, face, is taken from muwajaha, meeting someone face to face. As-Sa'di too describes the face as that by which the meeting happens. Why these four? What follows is only a reader's thought, not something taken from the commentaries. They are the parts most of us use to meet the world, and they are washed or wiped before we turn to its Lord.",
+            "bn": "আয়াতে শরীরের চারটি অংশের নাম এসেছে: মুখ, কনুই পর্যন্ত হাত, মাথা আর গোড়ালি পর্যন্ত পা। কুরতুবী বলেন, আরবি ওয়াজহ বা মুখ শব্দটি এসেছে মুওয়াজাহা থেকে, যার মানে মুখোমুখি হওয়া। সা'দীও মুখের পরিচয় দেন এভাবে: যা দিয়ে সামনাসামনি হওয়া যায়। ঠিক এই চারটিই কেন? পরের কথাটুকু শুধুই একজন পাঠকের ভাবনা, কোনো তাফসীর থেকে নেওয়া নয়। আমরা বেশির ভাগ মানুষ এগুলো দিয়েই দুনিয়ার মুখোমুখি হই। তারপর দুনিয়ার রবের দিকে ফেরার আগে এগুলোই ধুয়ে বা মুছে নিই।"
+          },
+          {
+            "en": "Under the close of the verse Ibn Kathir places a hadith from Abu Hurayra (RA), found in Sahih Muslim 244, in which the Prophet ﷺ speaks in turn of washing the face, the hands and the feet. It turns washing into something we can almost watch: what the eyes looked at, what the hands reached for, where the feet went. Each leaves with the water. The verse says that Allah wants to purify you, and the hadith shows how far that purifying can go. Its published English follows, whole.",
+            "bn": "আয়াতের শেষ অংশের নিচে ইবন কাসীর আবু হুরায়রা (রাঃ)-এর একটি হাদীস আনেন। হাদীসটি আছে সহীহ মুসলিম ২৪৪-এ। সেখানে নবী ﷺ একে একে মুখ, হাত আর পা ধোয়ার কথা বলেন। ওযু তখন প্রায় চোখের সামনে ঘটতে থাকে: চোখ যা দেখেছিল, হাত যা ধরেছিল, পা যেদিকে গিয়েছিল, সব পানির সঙ্গে বেরিয়ে যাচ্ছে। আয়াত বলছে, আল্লাহ তোমাদের পবিত্র করতে চান। সেই পবিত্রতা কত দূর পৌঁছাতে পারে, হাদীসটি তা দেখায়। পুরো হাদীসটি নিচে।"
+          },
+          {
+            "en": "\"When a bondsman-a Muslim or a believer-washes his face (in course of ablution), every sin he contemplated with his eyes, will be washed away from his face along with water, or with the last drop of water; when he washes his hands, every sin they wrought will be effaced from his hands with the water, or with the last drop of water; and when he washes his feet, every sin towards which his feet have walked will be washed away with the water or with the last drop of water with the result that he comes out pure from all sins.\"",
+            "bn": "\"মুসলিম অথবা মুমিন বান্দা যখন ওযু করে আর মুখ ধোয়, তখন চোখ দিয়ে সে যেসব গুনাহের দিকে তাকিয়েছিল, পানির সঙ্গে অথবা পানির শেষ ফোঁটার সঙ্গে তার সবগুলো মুখ থেকে বেরিয়ে যায়। যখন সে দুই হাত ধোয়, তখন হাত দিয়ে যেসব গুনাহ করেছিল, পানির সঙ্গে অথবা পানির শেষ ফোঁটার সঙ্গে তার সবগুলো হাত থেকে বেরিয়ে যায়। যখন সে দুই পা ধোয়, তখন পা যেসব গুনাহের দিকে হেঁটে গিয়েছিল, পানির সঙ্গে অথবা পানির শেষ ফোঁটার সঙ্গে তার সবগুলো বেরিয়ে যায়। শেষে সে গুনাহ থেকে পরিষ্কার হয়ে বের হয়।\" (আমাদের অনুবাদ)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Questions, No Verdict Here",
+          "bn": "মতভেদ আছে, রায় নয়"
+        },
+        "p": [
+          {
+            "en": "Careful people have read these words differently. The differences are given here briefly and without choosing, and none of this is a ruling. How much of the head must be wiped? Al-Baghawi lists three answers: all of it, according to Malik; a quarter, according to Abu Hanifa; and for ash-Shafi'i, whatever can be called wiping. Must the order of the verse be kept? Ash-Shafi'i and Ahmad held that it must. Al-Qurtubi names Abu Hanifa and ath-Thawri among those who did not require it. About Malik the texts differ: al-Baghawi lists him with those who require the order, while al-Qurtubi says that in most reports from him it is not required.",
+            "bn": "এই শব্দগুলো নিয়ে সতর্ক আলেমেরাও ভিন্ন ভিন্ন কথা বুঝেছেন। এখানে মতগুলো সংক্ষেপে দেওয়া হলো, কোনোটি বেছে নেওয়া হয়নি, আর এর কিছুই ফতোয়া নয়। মাথার কতটুকু মাসেহ করতে হবে? বাগাভী তিনটি উত্তর দেন: মালিকের মতে পুরো মাথা, আবু হানীফার মতে চার ভাগের এক ভাগ, আর শাফিঈর মতে যতটুকুকে মাসেহ বলা চলে। আয়াতের ক্রম কি মানতেই হবে? শাফিঈ ও আহমাদের মতে মানতে হবে। যাঁরা একে আবশ্যক বলেননি, কুরতুবী তাঁদের মধ্যে আবু হানীফা ও সাওরীর নাম করেন। মালিকের ব্যাপারে দুই তাফসীরের কথা আলাদা: বাগাভী তাঁকে রাখেন তাঁদের সঙ্গে, যাঁরা ক্রম মানা আবশ্যক বলেন। আর কুরতুবী বলেন, মালিক থেকে আসা বেশির ভাগ বর্ণনায় তা আবশ্যক নয়।"
+          },
+          {
+            "en": "For the feet there are two accepted recitations. Nafi', Ibn 'Amir and al-Kisa'i read wa-arjulakum, which joins the feet to what is washed. Ibn Kathir the reciter, Abu 'Amr and Hamza read wa-arjulikum, beside the wiped head. Al-Baghawi says that the scholars at large, from the Companions onward, hold washing to be required, while wiping is reported from Ibn 'Abbas (RA), 'Ikrima, Qatada and ash-Sha'bi. At-Tabari also relays from Ibn 'Abbas the reading that returns to washing. As-Sa'di gives each recitation its own case: washing for bare feet, wiping for feet covered by leather socks.",
+            "bn": "পায়ের ব্যাপারে স্বীকৃত কিরাআত দুটি। নাফি, ইবন আমির ও কিসাঈ পড়েছেন ওয়া আরজুলাকুম, তাতে পা যুক্ত হয় ধোয়ার অঙ্গগুলোর সঙ্গে। কারী ইবন কাসীর, আবু আমর ও হামযা পড়েছেন ওয়া আরজুলিকুম, মাসেহ করা মাথার পাশে। বাগাভী বলেন, সাহাবীদের থেকে শুরু করে আলেমদের সাধারণ মত হলো পা ধোয়া আবশ্যক। আর মাসেহের কথা বর্ণিত আছে ইবন আব্বাস (রাঃ), ইকরিমা, কাতাদা ও শাবী থেকে। তাবারী আবার ইবন আব্বাস থেকেই সেই কিরাআতও বর্ণনা করেন, যাতে হুকুম ধোয়ার দিকে ফেরে। সা'দী দুই কিরাআতকে দুই অবস্থায় রাখেন: খোলা পা হলে ধোয়া, চামড়ার মোজায় ঢাকা থাকলে মাসেহ।"
+          },
+          {
+            "en": "Then there is lamastum an-nisa', you have touched women. The Muyassar explains it as relations with one's wife. As-Sa'di, on this verse, draws from it that a touch with desire breaks wudu. The names of the Companions on each side are in the reflection on 4:43, where the same words come. A reader can follow the school or teacher he or she has learned from, and leave room for the neighbour in the row who learned otherwise. Both are trying to obey one verse.",
+            "bn": "এরপর লামাসতুমুন নিসা, তোমরা নারীদের স্পর্শ করেছ। মুয়াসসার এর অর্থ করে স্ত্রীর সঙ্গে সহবাস। আর সা'দী এ আয়াত থেকে বের করেন, কামনার সঙ্গে স্পর্শ করলে ওযু ভাঙে। কোন সাহাবী কোন মত দিয়েছেন, তা আছে ৪:৪৩ আয়াতের আলোচনায়, সেখানেও একই শব্দ এসেছে। যে মাযহাব বা শিক্ষকের কাছে শিখেছেন, পাঠক তা-ই মেনে চলতে পারেন। কাতারে পাশের মানুষটি অন্যভাবে শিখে থাকলে তাঁর জন্যও মনে জায়গা রাখুন। দুজনেই একই আয়াত মানতে চাইছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Earth in Place of Water",
+          "bn": "পানির বদলে মাটি"
+        },
+        "p": [
+          {
+            "en": "Then the verse thinks of people for whom water is a problem: the ill, the traveller, those who find none. Clean earth takes its place. In Sahih al-Bukhari 4608 'A'isha (RA) tells of the journey on which her necklace was lost, and there the words revealed are the opening of this verse; the story itself is told in the reflection on 4:43. Al-Qurtubi quotes Ibn 'Atiyya: wudu was already known and practised among them, so what this verse newly gave them was the concession of tayammum.",
+            "bn": "এরপর আয়াতটি তাদের কথা বলে, পানি যাদের জন্য সমস্যা: অসুস্থ, মুসাফির, আর যারা পানি পায় না। তাদের জন্য পানির জায়গা নেয় পবিত্র মাটি। সহীহ বুখারী ৪৬০৮-এ আয়েশা (রাঃ) সফরে তাঁর হার হারানোর কথা বলেন। সেখানে নাযিল হওয়া কথা হিসেবে এ আয়াতের শুরুর অংশই এসেছে। ঘটনাটি বলা আছে ৪:৪৩ আয়াতের আলোচনায়। কুরতুবী ইবন আতিয়্যার কথা আনেন: ওযু তাঁদের কাছে আগে থেকেই জানা ছিল, তাঁরা তা করতেনও। কাজেই এ আয়াতে তাঁদের নতুন পাওয়া ছিল তায়াম্মুমের ছাড়টুকু।"
+          },
+          {
+            "en": "Dust does not make a face look clean, and as-Sa'di faces that honestly. Tayammum, he says, has no cleanliness that the senses can detect, yet there is a purity of meaning in it, which comes from carrying out Allah's command. That is a comfort for anyone in a hospital bed whose worship looks poorer than it used to. He also notices the verse's manners. For relieving oneself it uses a polite, indirect phrase, and he draws from it that unpleasant things are better hinted at.",
+            "bn": "ধুলায় মুখ পরিষ্কার দেখায় না। সা'দী কথাটা সোজাসুজি মেনে নেন। তিনি বলেন, তায়াম্মুমে চোখে দেখার মতো কোনো পরিচ্ছন্নতা নেই, তবু এতে অর্থের দিক থেকে এক পবিত্রতা আছে, আর তা আসে আল্লাহর হুকুম পালন থেকে। হাসপাতালের বিছানায় শুয়ে যার মনে হয় ইবাদত আগের মতো হচ্ছে না, তার জন্য এ কথায় সান্ত্বনা আছে। আয়াতের আদবও তাঁর চোখে পড়ে। প্রাকৃতিক প্রয়োজন সারার কথাটা আয়াত আড়াল রেখে, ভদ্রভাবে বলে। তা থেকে তিনি শেখান, অরুচিকর কথা ইশারায় বলাই ভালো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Allah Does Not Want",
+          "bn": "আল্লাহ যা চান না"
+        },
+        "p": [
+          {
+            "en": "After the rules comes the reason, and it begins with a no. Allah does not want to place any haraj on you. Al-Baghawi explains haraj as tightness, and applies the promise to everything just imposed: wudu, the full bath and tayammum. So the ease is not only in the exception. As-Sa'di says that in what Allah has laid down for us there is no tightness, hardship or distress; it is only mercy from Him. Ibn Kathir adds that this is why He made things easy and allowed clean earth. The same promise, for the whole religion, is in 22:78.",
+            "bn": "বিধানের পরে আসে কারণ, আর তা শুরু হয় একটা 'না' দিয়ে। আল্লাহ তোমাদের উপর কোনো হারাজ চাপাতে চান না। বাগাভী হারাজের অর্থ করেন সংকীর্ণতা। যা কিছু এইমাত্র ফরয করা হলো, ওযু, গোসল, তায়াম্মুম, সবকিছুর বেলায় তিনি কথাটা খাটান। সহজতা তাহলে শুধু ছাড়ের জায়গাটুকুতে নয়। সা'দী বলেন, আল্লাহ আমাদের জন্য যে বিধান দিয়েছেন তাতে সংকীর্ণতা, কষ্ট বা কাঠিন্য নেই, আছে শুধু তাঁর রহমত। ইবন কাসীর যোগ করেন, এ কারণেই তিনি সহজ করেছেন, পবিত্র মাটির অনুমতি দিয়েছেন। গোটা দীনের জন্য একই আশ্বাস আছে ২২:৭৮ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clean Outside, Clean Within",
+          "bn": "বাইরে পবিত্র, ভেতরেও"
+        },
+        "p": [
+          {
+            "en": "But He wants to purify you. Purify from what? Al-Baghawi's answer moves inward in three steps: from the states that break wudu, from those that call for a bath, and from sins. As-Sa'di puts the two sides together. Outward purity, by water or by earth, completes the inward purity that comes through tawhid and sincere repentance. Water poured over an arm does not by itself settle a debt, end a grudge or undo a lie, and someone who washes well still has that work waiting.",
+            "bn": "বরং তিনি তোমাদের পবিত্র করতে চান। কী থেকে পবিত্র? বাগাভীর উত্তর তিনটি ধাপে ভেতরের দিকে যায়: ওযু ভাঙার অবস্থা থেকে, গোসল ফরয হওয়ার অবস্থা থেকে, আর গুনাহ থেকে। সা'দী দুই দিককে এক জায়গায় আনেন। পানি বা মাটি দিয়ে বাইরের যে পবিত্রতা, তা ভেতরের পবিত্রতাকে পূর্ণ করে। আর ভেতরের পবিত্রতা আসে তাওহীদ ও খাঁটি তওবা দিয়ে। হাতে পানি ঢাললেই কারও পাওনা শোধ হয় না, মনের বিদ্বেষ মেটে না, বলা মিথ্যাও মুছে যায় না। সুন্দর করে ওযু করার পরও সে কাজগুলো বাকি থাকে।"
+          },
+          {
+            "en": "2:222 sets the two side by side: Allah loves those who keep turning back to Him, and He loves those who purify themselves. The states that call for washing here belong to ordinary human life: the body's needs, marriage. The verse does not scold anyone for them. It names them calmly and gives the way back to prayer. Nor does it hand us a measure for judging how pure another person is. It speaks to you, and tells you what Allah wants for you.",
+            "bn": "২:২২২ আয়াতে দুটি কথা পাশাপাশি আছে: আল্লাহ তাদের ভালোবাসেন যারা বারবার তাঁর দিকে ফেরে, আর তাদের ভালোবাসেন যারা পবিত্র থাকে। যেসব অবস্থার জন্য এখানে পবিত্র হতে বলা হয়েছে, সেগুলো মানুষের স্বাভাবিক জীবনেরই অংশ: শরীরের প্রয়োজন, দাম্পত্য। এসবের জন্য আয়াতটি কাউকে বকা দেয় না। শান্তভাবে নাম নেয়, তারপর নামাযে ফেরার পথ দেখায়। অন্য কেউ কতটা পবিত্র, তা মাপার দাঁড়িপাল্লাও আমাদের হাতে দেয় না। কথা বলে আপনার সঙ্গে, জানায় আল্লাহ আপনার জন্য কী চান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Favour Made Whole",
+          "bn": "পূর্ণ নিয়ামত, তারপর শোকর"
+        },
+        "p": [
+          {
+            "en": "And to complete His favour upon you. The commentators fill this in from different sides. Muhammad ibn Ka'b al-Qurazi, quoted by al-Baghawi, says the completing is that sins are wiped out through wudu, and he points to 48:2, where forgiveness and completed favour are spoken of together. The Muyassar and al-Qurtubi look at the concession: being allowed clean earth is part of the favour's completion. One hears pardon in the phrase and the other hears ease, and a person at prayer needs both.",
+            "bn": "আর তোমাদের উপর তাঁর নিয়ামত পূর্ণ করতে চান। তাফসীরকারেরা কথাটা একেক দিক থেকে খুলে দেখান। বাগাভী মুহাম্মাদ ইবন কা'ব আল-কুরাযীর কথা আনেন: নিয়ামত পূর্ণ হওয়া মানে ওযুর মাধ্যমে গুনাহ মুছে যাওয়া। তিনি ইশারা করেন ৪৮:২ আয়াতের দিকে, সেখানে ক্ষমা আর নিয়ামত পূর্ণ করার কথা একসঙ্গে এসেছে। মুয়াসসার ও কুরতুবী তাকান ছাড়টুকুর দিকে: পবিত্র মাটির অনুমতি পাওয়াও নিয়ামত পূর্ণ হওয়ার অংশ। একজন এ কথায় শোনেন ক্ষমা, অন্যজন শোনেন সহজতা। নামাযে দাঁড়ানো মানুষের দুটোই লাগে।"
+          },
+          {
+            "en": "So that you may be grateful. Ibn Kathir says: grateful for the breadth, kindness, mercy and ease in what He laid down for you. The Muyassar says how such thanks is given, by obeying the Giver in what He commands and forbids. As-Sa'di ends his long list here. A servant should think over the wisdom in Allah's laws, in purity and elsewhere, and so grow in knowledge, in thanks and in love. The next verse, 5:7, goes on at once to say: remember the favour of Allah upon you.",
+            "bn": "যাতে তোমরা শোকর করো। ইবন কাসীর বলেন, শোকর সেই প্রশস্ততা, মমতা, রহমত আর সহজতার জন্য, যা তিনি তাঁর বিধানে রেখেছেন। সেই শোকর কীভাবে হয়, তা বলে মুয়াসসার: নিয়ামতদাতা যা করতে বলেছেন আর যা থেকে মানা করেছেন, দুটোতেই তাঁকে মেনে। সা'দীর লম্বা তালিকাও এখানে এসে শেষ হয়। তাঁর কথা, পবিত্রতা হোক বা অন্য কিছু, আল্লাহর বিধানের হিকমত নিয়ে বান্দার ভাবা উচিত। তাতে জ্ঞান বাড়ে, শোকর বাড়ে, ভালোবাসা বাড়ে। ঠিক পরের আয়াত ৫:৭ বলছে: তোমাদের উপর আল্লাহর নিয়ামতের কথা মনে করো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Next Time the Water Runs",
+          "bn": "পরের বার পানি ছাড়ার সময়"
+        },
+        "p": [
+          {
+            "en": "Near the end Ibn Kathir turns to what to say after washing. The Sunnah encourages a supplication then, he writes, so that a person may be among the purified who live out this verse. In Sahih Muslim 234 'Umar (RA) passes on to 'Uqba ibn 'Amir (RA) what the Prophet ﷺ had said. Whoever completes the wudu well, then testifies to the oneness of Allah and to Muhammad as His servant and Messenger, has the eight gates of Paradise opened for him, to enter by any he likes. The full wording is in the reflection on 38:50.",
+            "bn": "ওযুর পরে কী বলতে হয়, শেষ দিকে ইবন কাসীর সে কথায় আসেন। তিনি লেখেন, সুন্নাহ এ সময় দোয়া করতে উৎসাহ দেয়, যাতে মানুষ সেই পবিত্রদের একজন হয় যারা এ আয়াত মেনে চলে। সহীহ মুসলিম ২৩৪-এ উমর (রাঃ) উকবা ইবন আমির (রাঃ)-কে নবী ﷺ-এর একটি কথা পৌঁছে দেন। যে ভালোভাবে ওযু শেষ করে, তারপর আল্লাহর একত্বের আর মুহাম্মাদ ﷺ তাঁর বান্দা ও রাসূল হওয়ার সাক্ষ্য দেয়, তার জন্য জান্নাতের আটটি দরজাই খুলে দেওয়া হয়, যেটি দিয়ে ইচ্ছা সে ঢুকবে। পুরো কথাগুলো আছে ৩৮:৫০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Try it once today without hurry. As the water touches your face, ask what your eyes were given and where they rested. At the hands, think of what they took or gave. At the feet, of where they went. Ask forgiveness for what you find, and plan to put right what is owed to someone else. If you are ill or far from water, take the ease without shame. Then stand up to pray as someone Allah has wished to make clean, and let the first thing you bring Him be thanks.",
+            "bn": "আজ একবার তাড়াহুড়া না করে ওযু করে দেখুন। মুখে পানি লাগলে নিজেকে জিজ্ঞেস করুন, চোখ দুটো কী পেয়েছিল আর কোথায় গিয়ে থেমেছিল। হাত ধোয়ার সময় ভাবুন, এ হাত কী নিয়েছে, কী দিয়েছে। পায়ের বেলায় ভাবুন, কোথায় গিয়েছিল। যা মনে পড়ে তার জন্য মাফ চান, আর কারও পাওনা থাকলে তা মিটিয়ে দেওয়ার নিয়ত করুন। অসুস্থ হলে বা পানি থেকে দূরে থাকলে লজ্জা না পেয়ে সহজ পথটা নিন। তারপর নামাযে দাঁড়ান এমন একজন হয়ে, যাকে আল্লাহ পবিত্র করতে চেয়েছেন। তাঁর সামনে প্রথমেই নিয়ে যান শোকর।"
+          }
+        ]
+      }
+    ]
+  },
   "5:7": {
     "sections": [
       {
