@@ -68723,6 +68723,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No creature, however near to Allah, has any share in His divinity. Keep the place of a servant, and return to Him the worship and the praise that are His.",
     "lessonBn": "আল্লাহর যত কাছেরই হোক, তাঁর উলূহিয়াতে কোনো সৃষ্টির কোনো ভাগ নেই। বান্দার জায়গাটি ধরে রাখুন, আর যে ইবাদত ও প্রশংসা তাঁর, তা তাঁকেই ফিরিয়ে দিন।"
+  },
+  "10:107": {
+    "reflectionEn": "Something has hold of me: a debt, a diagnosis, a silence in the house. I make my calls and keep a list of people who might be able to end it. The verse does not tell me to tear up the list. It tells me who is behind every name on it. If the harm came with Allah's leave, no one lifts it but Him; and if He means good for me, no rival, no rumour and no closed office can send it back. Then, after all this about harm and good, the verse ends on pardon and mercy. The One I need for the relief is the One who forgives. So whom did I speak to first this morning, and whom have I left until last?",
+    "reflectionBn": "কিছু একটা আমাকে চেপে ধরেছে: ঋণ, রোগের রিপোর্ট, কিংবা ঘরের ভেতরের নীরবতা। আমি একে ওকে ফোন করি, কারা এর শেষ টানতে পারবে মনে মনে তার তালিকা করি। আয়াতটি সেই তালিকা ছিঁড়ে ফেলতে বলে না। শুধু জানিয়ে দেয়, তালিকার প্রতিটি নামের পেছনে কে আছেন। কষ্ট যদি আল্লাহর ইচ্ছায় এসে থাকে, তিনি ছাড়া কেউ তা সরাবে না। আর তিনি যদি আমার ভালো চান, কোনো প্রতিদ্বন্দ্বী, কোনো গুজব, কোনো বন্ধ দপ্তর তা ফেরাতে পারবে না। কষ্ট আর কল্যাণের এত কথার পর আয়াতটি শেষ হয় ক্ষমা আর দয়ায়। যাঁর কাছে আমার মুক্তি, ক্ষমাও তাঁরই কাছে। তাহলে আজ সকালে আমি সবার আগে কার সঙ্গে কথা বলেছি, আর কাকে রেখে দিয়েছি সবার শেষে?",
+    "pointsEn": [
+      "What am I carrying right now that I have described to several people and not yet to Allah?",
+      "Which good thing do I guard as if one person's envy or one office's refusal could cancel what Allah intends for me?",
+      "When help reaches me through someone's hands, do I thank them and also remember who sent it?",
+      "Have I ever looked at another person's illness or loss and quietly decided what it says about them?",
+      "The verse ends with forgiveness. What do I need to ask pardon for while I am asking for relief?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে কোন কষ্টের কথা আমি কয়েকজনকে বলেছি, অথচ আল্লাহকে এখনো বলিনি?",
+      "কোন ভালো জিনিস আমি এমন ভয়ে আগলে রাখি, যেন কারও হিংসা বা কোনো দপ্তরের একটা 'না' আল্লাহর ইচ্ছাকে বাতিল করে দিতে পারে?",
+      "কারও হাত দিয়ে যখন সাহায্য আসে, আমি কি তাঁকে ধন্যবাদ দিই, আর কে পাঠিয়েছেন সেটাও মনে রাখি?",
+      "অন্য কারও অসুখ বা ক্ষতি দেখে আমি কি কখনো মনে মনে ঠিক করে ফেলেছি, এটা তার সম্পর্কে কী বলে?",
+      "আয়াতটি শেষ হয় ক্ষমার কথায়। কষ্ট থেকে মুক্তি চাওয়ার সময় কোন ভুলের জন্য আমার মাফ চাওয়া দরকার?"
+    ],
+    "lessonEn": "Take the hardship to the only One who can lift it, use the help He sends through people, and do not fear that anyone can turn back the good He intends for you.",
+    "lessonBn": "কষ্ট নিয়ে তাঁর কাছেই যান, যিনি ছাড়া কেউ তা সরাতে পারে না। মানুষের হাত দিয়ে তিনি যে সাহায্য পাঠান তা কাজে লাগান, আর ভয় পাবেন না যে তাঁর চাওয়া কল্যাণ কেউ ফিরিয়ে দেবে।"
   }
 };
 

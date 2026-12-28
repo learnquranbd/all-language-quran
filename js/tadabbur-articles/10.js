@@ -9475,6 +9475,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:107": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Ifs After a Prohibition",
+          "bn": "নিষেধের পরে দুটি 'যদি'"
+        },
+        "p": [
+          {
+            "en": "10:106 forbids calling on anything besides Allah that can neither benefit nor harm. 10:107 turns to the One who can do both. Wa in yamsaska-llahu bi-durrin fa-la kashifa lahu illa huwa: and if Allah touches you with adversity, there is no remover of it except Him. Wa in yuridka bi-khayrin fa-la radda li-fadlih: and if He intends good for you, there is no one to turn back His bounty. Two short statements then close the verse, one about whom it reaches and one naming Him the Forgiving, the Merciful. In Arabic it is 24 words.",
+            "bn": "১০:১০৬ আল্লাহকে বাদ দিয়ে এমন কিছুকে ডাকতে নিষেধ করে, যা উপকারও করতে পারে না, ক্ষতিও না। ১০:১০৭ মুখ ফেরায় তাঁর দিকে, যিনি দুটোই পারেন। ওয়া ইয়ামসাসকাল্লাহু বিদুররিন ফালা কাশিফা লাহু ইল্লা হুয়া: আল্লাহ যদি তোমাকে কোনো কষ্ট ছোঁয়ান, তিনি ছাড়া তা সরানোর কেউ নেই। ওয়া ইয়ুরিদকা বিখাইরিন ফালা রাদ্দা লিফাদলিহ: আর তিনি যদি তোমার কল্যাণ চান, তাঁর অনুগ্রহ ফেরানোর কেউ নেই। তারপর ছোট দুটি বাক্যে আয়াত শেষ। একটি বলে তা কার কাছে পৌঁছায়, অন্যটি তাঁর নাম বলে: ক্ষমাশীল, দয়ালু। আরবিতে মোট ২৪টি শব্দ।"
+          },
+          {
+            "en": "At-Tabari hears the Prophet ﷺ addressed by name, ya Muhammad, and the Muyassar has O Messenger. Ibn Kathir, in his Arabic commentary, says the verse makes plain that good and evil, benefit and harm all go back to Allah alone, with no one sharing in that, so He alone deserves worship. As-Sa'di counts it among the greatest proofs of the same point: Allah is the One who benefits and harms, who gives and withholds. None of the commentaries read here reports an occasion of revelation for the verse, so its setting is the passage it stands in.",
+            "bn": "তাবারীর পাঠে সম্বোধন নবী ﷺ-কে, নাম ধরে: ইয়া মুহাম্মাদ। মুয়াসসার লেখে, হে রাসূল। ইবন কাসীর তাঁর আরবি তাফসীরে বলেন, আয়াতটি পরিষ্কার করে দেয় যে ভালো-মন্দ আর উপকার-ক্ষতি সবই ফেরে একমাত্র আল্লাহর দিকে, এতে কেউ তাঁর শরিক নয়। তাই ইবাদতের হকদারও একা তিনিই। সা'দী আয়াতটিকে এ কথার সবচেয়ে বড় দলিলগুলোর মধ্যে গোনেন: উপকার আর ক্ষতি আল্লাহর হাতে, দেওয়া আর না-দেওয়াও। এখানে পড়া তাফসীরগুলোর কোনোটিই আয়াতটি নাযিলের বিশেষ কোনো উপলক্ষ জানায়নি। তাই যে আলোচনার মধ্যে আয়াতটি এসেছে, সেটাই এর প্রেক্ষাপট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Harm Named, From Poverty to Illness",
+          "bn": "অভাব থেকে অসুখ, কষ্টের নাম"
+        },
+        "p": [
+          {
+            "en": "What does durr cover? At-Tabari glosses it as shidda or bala', hardship or trial, and al-Baghawi and the Muyassar use the same two words. As-Sa'di brings it down to the house and the sickroom: poverty, illness and the like. In place of touches you, at-Tabari, al-Qurtubi, al-Baghawi and the Muyassar put befalls you. None of them limits the harm to a particular kind or size. Whatever a person would call a hardship can stand in the sentence, and the answer that follows does not change with it.",
+            "bn": "দুর্র শব্দের ভেতরে কী কী পড়ে? তাবারী এর অর্থ করেন শিদ্দাহ বা বালা, অর্থাৎ কঠিন অবস্থা বা বিপদ। বাগাভী আর মুয়াসসারও এ দুটি শব্দই এনেছেন। সা'দী কথাটাকে নামিয়ে আনেন সংসার আর রোগীর ঘরে: অভাব, অসুখ আর এ ধরনের কষ্ট। আর 'ছোঁয়া'র জায়গায় তাবারী, কুরতুবী, বাগাভী ও মুয়াসসার বসান 'এসে পড়া'। কষ্টটা কোন ধরনের বা কত বড়, কেউ তা বেঁধে দেননি। মানুষ যাকেই কষ্ট বলে, তা এ বাক্যে বসতে পারে। তাতে পরের জবাবটা বদলায় না।"
+          },
+          {
+            "en": "One detail of the wording is our own observation, since these commentaries do not stop on it. The harm is something that touches; the good is something He intends. We meet a hardship when it is already on the skin, while a good may be willed for us long before we see any sign of it. This is a thought to sit with, no more. It cannot be made a rule of the Qur'an's language, because 6:17 uses the verb touch for the harm and for the good alike.",
+            "bn": "শব্দচয়নের একটি দিক আমাদের নিজেদের লক্ষ করা, এই তাফসীরগুলো সেখানে থামেনি। কষ্টের বেলায় ক্রিয়াটি 'ছোঁয়া', কল্যাণের বেলায় 'চাওয়া'। কষ্ট আমরা টের পাই গায়ে এসে লাগার পর। আর কোনো কল্যাণ হয়তো আমাদের জন্য চাওয়া হয়ে গেছে তার কোনো চিহ্ন চোখে পড়ার অনেক আগেই। এটুকু মনে মনে ভাবার মতো কথা, এর বেশি কিছু নয়। একে কুরআনের ভাষার নিয়ম বানানো যায় না, কারণ ৬:১৭ আয়াতে কষ্ট আর কল্যাণ দুটোর জন্যই 'ছোঁয়া' এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lifted Only by Its Sender",
+          "bn": "যিনি দিয়েছেন, সরাবেনও তিনি"
+        },
+        "p": [
+          {
+            "en": "A kashif is one who removes or takes away. Al-Qurtubi and al-Baghawi both explain the word here with dafi', one who repels. At-Tabari spells out the exception: no one removes it except your Lord, who struck you with it, and not the gods and rivals that these idolaters worship. In his sentence the One from whom the trial came and the One who can end it are the same. A person in trouble is therefore not sent looking for a second power strong enough to overrule the first.",
+            "bn": "কাশিফ মানে যে সরিয়ে দেয়, তুলে নেয়। কুরতুবী আর বাগাভী দুজনেই এখানে এর অর্থ করেন দাফি', যে ঠেকায়। 'তিনি ছাড়া' কথাটা তাবারী খুলে বলেন: তা সরাতে পারেন কেবল তোমার রব, যিনি তোমাকে এতে ফেলেছেন। এই মুশরিকরা যেসব উপাস্য আর সমকক্ষের ইবাদত করে, তারা নয়। তাঁর বাক্যে বিপদ যাঁর কাছ থেকে এসেছে আর বিপদ যিনি শেষ করতে পারেন, তিনি একই জন। তাই বিপদে পড়া মানুষকে এমন কোনো দ্বিতীয় শক্তি খুঁজতে হয় না, যে প্রথমটির উপর জোর খাটাবে।"
+          },
+          {
+            "en": "As-Sa'di gives the reason. If all creatures joined to bring some benefit, he writes, they would bring only what Allah had written; and if they joined to harm someone, they could do none of it unless Allah willed. He says this in his own words, without citing a narration. The counsel to the young Ibn 'Abbas (RA) that it recalls is given in the reflections on 7:192 and 8:29. Further on he adds a careful exception: no creature holds any of this in its hand, except what Allah causes to pass through that hand.",
+            "bn": "কারণটা বলেন সা'দী। তিনি লেখেন, সব সৃষ্টি মিলে কোনো উপকার করতে চাইলেও আল্লাহ যা লিখেছেন তার বাইরে কিছু করতে পারত না। আর সবাই মিলে কারও ক্ষতি করতে চাইলেও আল্লাহ না চাইলে কিছুই পারত না। কথাটা তিনি নিজের ভাষায় বলেছেন, কোনো হাদীসের উদ্ধৃতি দেননি। এতে কিশোর ইবন আব্বাস (রাঃ)-কে দেওয়া যে উপদেশ মনে পড়ে, তা আছে ৭:১৯২ ও ৮:২৯ আয়াতের আলোচনায়। একটু পরে তিনি সতর্কভাবে একটি ব্যতিক্রম জুড়ে দেন: এসবের কিছুই কোনো সৃষ্টির হাতে নেই, তবে আল্লাহ তার হাত দিয়ে যা ঘটান, সেটুকু ছাড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Bounty Nobody Sends Back",
+          "bn": "যে অনুগ্রহ কেউ ফেরাতে পারে না"
+        },
+        "p": [
+          {
+            "en": "The good is described as widely as the harm. At-Tabari lists ease, favour, well-being and joy; al-Baghawi has ease, favour and plenty. On the answer, fa-la radda li-fadlih, at-Tabari writes that no one is able to come between you and that good, to turn it away from you or to deprive you of it, because prosperity and adversity are in His hand. As-Sa'di explains the bounty as His favour and kindness, which no creature can turn back. Al-Baghawi reads it as provision, which no one can withhold.",
+            "bn": "কষ্টের মতো কল্যাণের পরিধিও বড়। তাবারী গোনেন সচ্ছলতা, নেয়ামত, সুস্থতা আর আনন্দ। বাগাভীর তালিকায় সচ্ছলতা, নেয়ামত আর প্রাচুর্য। জবাবের অংশ ফালা রাদ্দা লিফাদলিহ নিয়ে তাবারী লেখেন, সেই কল্যাণ আর তোমার মাঝখানে কেউ দাঁড়াতে পারে না। কেউ তা তোমার কাছ থেকে ফেরাতেও পারে না, তোমাকে বঞ্চিতও করতে পারে না। কারণ সুখ আর দুঃখ তাঁরই হাতে। সা'দীর কাছে এই ফাদল হলো আল্লাহর অনুগ্রহ আর ইহসান, কোনো সৃষ্টি যা রদ করতে পারে না। বাগাভী একে রিজিক হিসেবে পড়েন: তাঁর রিজিক আটকানোর কেউ নেই।"
+          },
+          {
+            "en": "Two more things can be seen in the wording, and again the observation is ours. The condition says khayr, good, but the answer calls it fadl, bounty: by the time it is guaranteed, it has been named a gift. And the answer about harm carries an exception, except Him, while the answer about bounty carries none. As-Sa'di places 35:2 beside this half. Whatever mercy Allah opens for people, none can withhold; and whatever He withholds, none can release after Him. That verse keeps both sides, the opening and the withholding, with Allah.",
+            "bn": "শব্দের দিকে তাকালে আরও দুটি বিষয় চোখে পড়ে। এটাও আমাদের নিজেদের দেখা। শর্তে আছে খাইর, কল্যাণ। অথচ জবাবে তার নাম হয়ে গেছে ফাদল, অনুগ্রহ। অর্থাৎ নিশ্চয়তা দেওয়ার সময় তাকে ডাকা হচ্ছে দান বলে। আবার কষ্টের জবাবে একটি ব্যতিক্রম আছে, 'তিনি ছাড়া', কিন্তু অনুগ্রহের জবাবে কোনো ব্যতিক্রম নেই। এই অংশের পাশে সা'দী রাখেন ৩৫:২ আয়াতকে। আল্লাহ মানুষের জন্য যে রহমত খুলে দেন, তা আটকানোর কেউ নেই। আর তিনি যা আটকে রাখেন, তাঁর পরে তা ছাড়ার কেউ নেই। খোলা আর আটকানো, দুই দিকই সেখানে আছে, আর দুটোই আল্লাহর কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Does Bihi Point To",
+          "bn": "বিহী বলতে কোনটা"
+        },
+        "p": [
+          {
+            "en": "Yusibu bihi man yasha'u min 'ibadih: He causes it to reach whom He wills of His servants. What is it? Most of the commentaries read here take it back to both halves. At-Tabari says He reaches whom He wills with ease and trial, prosperity and adversity. Al-Qurtubi says: with all that He wills of good and evil. Al-Baghawi says: with each of the harm and the good. The Muyassar has prosperity and adversity too. On this reading the sentence gathers up the whole verse, and no servant's state, easy or hard, falls outside it.",
+            "bn": "ইয়ুসীবু বিহী মাইঁ ইয়াশাউ মিন ইবাদিহ: তাঁর বান্দাদের মধ্যে যাকে চান, তার কাছে তিনি তা পৌঁছান। এই 'তা' কোনটা? এখানে পড়া তাফসীরগুলোর বেশির ভাগই একে আয়াতের দুই অংশের দিকেই ফেরায়। তাবারী বলেন, তিনি যাকে চান তাকে সচ্ছলতা ও বিপদ, সুখ ও দুঃখ পৌঁছান। কুরতুবী বলেন, ভালো আর মন্দের মধ্যে যা কিছু তিনি চান, তার সবই। বাগাভী বলেন, কষ্ট আর কল্যাণের প্রতিটিই। মুয়াসসারও বলে সুখ ও দুঃখ। এ পাঠে বাক্যটি গোটা আয়াতকে এক জায়গায় জড়ো করে। কোনো বান্দার সহজ বা কঠিন কোনো অবস্থাই এর বাইরে থাকে না।"
+          },
+          {
+            "en": "As-Sa'di words it differently: He singles out for His mercy whom He wills of His creation, and Allah is the possessor of great bounty. He does not discuss the pronoun, but his comment speaks only of the mercy, the thing the verse has just mentioned. The two readings are left here side by side, without choosing. They agree on what matters most to someone waiting: the choice is Allah's, and the people it reaches are called His servants.",
+            "bn": "সা'দীর কথা অন্য রকম: সৃষ্টির মধ্যে যাকে চান, তাকেই তিনি নিজের রহমতের জন্য বেছে নেন, আর আল্লাহ মহা অনুগ্রহের মালিক। সর্বনামটি নিয়ে তিনি আলাদা আলোচনা করেন না। তবে তাঁর মন্তব্যে আছে শুধু রহমতের কথা, আয়াতে যা ঠিক আগেই এসেছে। দুই পাঠ এখানে পাশাপাশি রইল, কোনোটি বেছে নেওয়া হলো না। যে মানুষ অপেক্ষায় আছে, তার কাছে সবচেয়ে জরুরি কথায় দুটোই এক: সিদ্ধান্ত আল্লাহর, আর যাদের কাছে তা পৌঁছায়, তাদের ডাকা হয়েছে তাঁর বান্দা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pardon at the Verse's End",
+          "bn": "আয়াতের শেষে মাগফিরাত"
+        },
+        "p": [
+          {
+            "en": "The verse closes: wa huwa al-ghafuru ar-rahim. At-Tabari says He forgives the sins of those servants who repent and turn from disbelief and shirk to faith and obedience, and is merciful to those who believe and obey, so that He does not punish them after their repentance. The Muyassar is close to this. Ibn Kathir's Arabic says He forgives whoever turns to Him in repentance and relies on Him, whatever the sin, even associating partners with Him, for He accepts that person's repentance. The way back is open even to someone who once called on a partner beside Him.",
+            "bn": "আয়াতের শেষ কথা: ওয়া হুয়াল গাফূরুর রাহীম। তাবারী বলেন, যে বান্দা তওবা করে কুফর ও শিরক ছেড়ে ঈমান আর আনুগত্যে ফিরে আসে, আল্লাহ তার গুনাহ মাফ করেন। আর যারা ঈমান এনে তাঁকে মানে, তাদের প্রতি তিনি দয়ালু, তওবার পরে তাদের আর শাস্তি দেন না। মুয়াসসারের কথাও এর কাছাকাছি। ইবন কাসীরের আরবি তাফসীর বলে, যে তাঁর কাছে তওবা করে আর তাঁর উপর ভরসা রাখে, তাকে তিনি মাফ করেন, গুনাহ যা-ই হোক, এমনকি শিরক হলেও। তিনি তার তওবা কবুল করেন। যে মানুষ আগে তাঁর সঙ্গে শরিক করত, ফেরার পথ খোলা তার জন্যও।"
+          },
+          {
+            "en": "Two others spread the names differently. Al-Qurtubi says: forgiving to His servants for their sins and errors, and merciful to His friends, awliya', in the Hereafter. As-Sa'di says He forgives every slip, and that He first enables His servant to take up the causes of forgiveness; when the servant does so, He forgives his sins, the great and the small. As for the Merciful, His mercy has taken in everything, and no creature can do without His kindness for the blink of an eye. One comment looks to the next life, the other to every living moment, and each is given here as its author left it.",
+            "bn": "অন্য দুজন নাম দুটিকে ভিন্নভাবে মেলে ধরেন। কুরতুবী বলেন, তিনি বান্দাদের গুনাহ আর ভুলের জন্য ক্ষমাশীল, আর আখিরাতে নিজের আউলিয়া, অর্থাৎ বন্ধুদের প্রতি দয়ালু। সা'দী বলেন, তিনি সব পদস্খলন মাফ করেন। তিনিই আগে বান্দাকে মাগফিরাতের উপায়গুলো ধরার তাওফীক দেন। বান্দা তা করলে তিনি তার ছোট-বড় গুনাহ মাফ করে দেন। আর দয়ালু নামটির ব্যাপারে তাঁর কথা, আল্লাহর রহমত সবকিছুকে ঘিরে আছে, এক পলকের জন্যও কোনো সৃষ্টি তাঁর ইহসান ছাড়া চলতে পারে না। একজনের চোখ পরকালের দিকে, অন্যজনের চোখ জীবনের প্রতিটি মুহূর্তে। যাঁর কথা যেমন, এখানে তেমনই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sentence Al-An'am Shares",
+          "bn": "আনআমেও যে বাক্য আছে"
+        },
+        "p": [
+          {
+            "en": "6:17 opens with exactly the same words, from and if Allah touches you to except Him. Then the two part. 6:17 goes on: and if He touches you with good, He is able to do all things. Our verse speaks of intending, of a bounty no one turns back, and of servants, and it closes on forgiveness and mercy where the other closes on power. 39:38 turns the thought into a question about whatever is called on besides Allah: if He intended harm for me, could they remove it, or if He intended mercy, could they hold it back? The reply it teaches is short: Allah is enough for me.",
+            "bn": "৬:১৭ শুরু হয় হুবহু একই শব্দে, 'আল্লাহ যদি তোমাকে ছোঁয়ান' থেকে 'তিনি ছাড়া' পর্যন্ত। এরপর দুই আয়াতের পথ আলাদা। ৬:১৭ বলে, আর তিনি যদি তোমাকে কল্যাণ ছোঁয়ান, তবে তিনি সবকিছুর উপর ক্ষমতাবান। আমাদের আয়াতে আসে চাওয়ার কথা, এমন অনুগ্রহের কথা যা কেউ ফেরাতে পারে না, আর বান্দাদের কথা। ওটি শেষ হয় ক্ষমতায়, এটি ক্ষমা আর দয়ায়। ৩৯:৩৮ একই ভাবনাকে প্রশ্ন বানায় তাদের নিয়ে, আল্লাহকে বাদ দিয়ে যাদের ডাকা হয়: তিনি আমার ক্ষতি চাইলে তারা কি তা সরাতে পারবে? কিংবা তিনি রহমত চাইলে তারা কি তা আটকাতে পারবে? যে জবাব সেখানে শেখানো হয়েছে তা ছোট: আল্লাহই আমার জন্য যথেষ্ট।"
+          },
+          {
+            "en": "Surah Yunus itself has already shown harm being removed, with a verb from the same root as kashif. In 10:12 a man in distress calls on Allah lying down, sitting or standing; when We removed his harm from him, he walks on as though he had never called. In 10:98 the people of Yunus (AS) believed, and We removed from them the punishment of disgrace in this life. One removal was forgotten and one met a town that had turned back. By the time 10:107 says that no one else removes harm, the surah's reader has watched it happen twice.",
+            "bn": "সূরা ইউনুস এর আগেই কষ্ট সরে যাওয়ার দৃশ্য দেখিয়েছে, কাশিফ শব্দের একই ধাতুর ক্রিয়া দিয়ে। ১০:১২ আয়াতে বিপদে পড়া মানুষ শুয়ে, বসে বা দাঁড়িয়ে আল্লাহকে ডাকে। আল্লাহ তার কষ্ট সরিয়ে দিলে সে এমনভাবে হেঁটে চলে যায়, যেন কখনো ডাকেইনি। ১০:৯৮ আয়াতে ইউনুস (আঃ)-এর কওম ঈমান আনল, আর আল্লাহ দুনিয়ার জীবনে তাদের উপর থেকে লাঞ্ছনার আযাব সরিয়ে নিলেন। এক জায়গায় কষ্ট সরল, মানুষটা ভুলে গেল। আরেক জায়গায় সরল এমন এক জনপদ থেকে, যারা ফিরে এসেছিল। ১০:১০৭ যখন বলে আর কেউ কষ্ট সরাতে পারে না, সূরার পাঠক ততক্ষণে দুইবার তা ঘটতে দেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What He Said Beside the Sick",
+          "bn": "রোগীর পাশে তিনি যা বলতেন"
+        },
+        "p": [
+          {
+            "en": "The commentaries read here attach only one narration to this verse, and it is in Ibn Kathir's Arabic. He relays it from Ibn 'Asakir, through Anas ibn Malik (RA), and mentions a second chain through Abu Hurayra (RA). Its subject is seeking good from Allah. Ibn Kathir gives it no grading, so its wording is not quoted here and nothing in this reflection rests on it. The narrations below are general ones, and none of these commentaries ties them to the verse.",
+            "bn": "এখানে পড়া তাফসীরগুলোর মধ্যে এ আয়াতের সঙ্গে বর্ণনা জোড়া হয়েছে একটিই, আর তা ইবন কাসীরের আরবি তাফসীরে। তিনি তা আনেন ইবন আসাকির থেকে, আনাস ইবন মালিক (রাঃ)-এর সূত্রে। আবু হুরায়রা (রাঃ)-এর সূত্রে দ্বিতীয় একটি সনদের কথাও বলেন। এর বিষয় আল্লাহর কাছে কল্যাণ চাওয়া। ইবন কাসীর এর কোনো মান জানাননি। তাই এর ভাষ্য এখানে দেওয়া হলো না, আর এ আলোচনার কিছুই এর উপর দাঁড়িয়ে নেই। নিচের বর্ণনাগুলো সাধারণ, এই তাফসীরগুলোর কেউ সেগুলোকে আয়াতটির সঙ্গে জোড়েননি।"
+          },
+          {
+            "en": "Sahih al-Bukhari 5675, from 'Aisha (RA), is a prayer the Prophet ﷺ made for the sick. He asked the Lord of mankind to take the illness away, and said that there is no healing but His: a denial, then an exception, like no remover of it except Him. The reflection on 3:49 gives it in full. Sahih al-Bukhari 5744, also from 'Aisha (RA), comes closer still. This ruqya of his ends, in Arabic, la kashifa lahu illa Anta, our verse's own words with You in place of Him. The reflection on 53:58 quotes it.",
+            "bn": "সহীহ বুখারী ৫৬৭৫, আয়েশা (রাঃ) থেকে, রোগীর জন্য নবী ﷺ-এর একটি দুআ। তিনি মানুষের রবের কাছে রোগ দূর করে দিতে বলতেন, আর বলতেন, তাঁর আরোগ্য ছাড়া কোনো আরোগ্য নেই। আগে অস্বীকার, তারপর ব্যতিক্রম, ঠিক 'তিনি ছাড়া তা সরানোর কেউ নেই' কথাটির মতো। পুরো দুআটি আছে ৩:৪৯ আয়াতের আলোচনায়। সহীহ বুখারী ৫৭৪৪, এটিও আয়েশা (রাঃ) থেকে, আরও কাছাকাছি। তাঁর এই রুকইয়া আরবিতে শেষ হয় লা কাশিফা লাহু ইল্লা আনতা দিয়ে। এ আমাদের আয়াতেরই শব্দ, শুধু 'তিনি'র জায়গায় 'আপনি'। ৫৩:৫৮ আয়াতের আলোচনায় দুআটি উদ্ধৃত আছে।"
+          },
+          {
+            "en": "Yet he prayed like this while visiting the sick, not in place of visiting them. In Sahih al-Bukhari 5678, from Abu Hurayra (RA), the Prophet ﷺ said: \"There is no disease that Allah has created, except that He also has created its treatment.\" The Arabic says sent down (anzala), not created, and names a cure (shifa'). So the verse gives no reason to refuse a doctor or turn down help. As-Sa'di does not mention treatment here, but we may place it under his exception, among what Allah causes to pass through a human hand. The reflection on 26:80 says more.",
+            "bn": "তবু এমন দুআ তিনি করতেন রোগীকে দেখতে গিয়ে, দেখতে যাওয়া বাদ দিয়ে নয়। সহীহ বুখারী ৫৬৭৮ নম্বরে আবু হুরায়রা (রাঃ) থেকে আছে, নবী ﷺ বলেছেন: \"আল্লাহ এমন কোনো রোগ নামাননি, যার জন্য আরোগ্যও নামাননি।\" (আমাদের অনুবাদ) প্রকাশিত ইংরেজি অনুবাদে আছে 'সৃষ্টি করেছেন', কিন্তু আরবি শব্দটি আনযালা, নামিয়েছেন। আর যা নামানো হয়েছে তা শিফা, আরোগ্য। তাই ডাক্তার না দেখানোর বা সাহায্য ফিরিয়ে দেওয়ার কোনো যুক্তি এ আয়াতে নেই। সা'দী এখানে চিকিৎসার কথা বলেননি। তবে তাঁর ব্যতিক্রমটির মধ্যে আমরা একে রাখতে পারি, আল্লাহ মানুষের হাত দিয়ে যা ঘটান তার একটি হিসেবে। আরও কথা আছে ২৬:৮০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never a Verdict on the Sufferer",
+          "bn": "কষ্টে থাকা মানুষের বিচার নয়"
+        },
+        "p": [
+          {
+            "en": "A plain word is needed here. The verse says who can remove harm; it does not say why a particular person has been touched by it. No one may read another's illness, poverty or bereavement as Allah's judgement on them, or their comfort as proof of His approval. It describes how benefit and harm lie with Allah, and it licenses nothing against any living person or community. The first person addressed is the Prophet ﷺ himself, told if Allah touches you with adversity. Words spoken to him cannot be used to look down on anyone who suffers.",
+            "bn": "এখানে একটা কথা সোজাসুজি বলা দরকার। কষ্ট কে সরাতে পারেন, আয়াতটি তা বলে। নির্দিষ্ট কোনো মানুষকে কেন কষ্ট ছুঁয়েছে, তা বলে না। অন্যের অসুখ, অভাব বা স্বজন হারানোকে তার উপর আল্লাহর রায় বলে পড়ার অধিকার কারও নেই। কারও আরামকেও আল্লাহর সন্তুষ্টির প্রমাণ ধরা যায় না। উপকার আর ক্ষতি যে আল্লাহর হাতে, আয়াতটি তারই বর্ণনা। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। 'আল্লাহ যদি তোমাকে কষ্ট ছোঁয়ান', এ কথা প্রথম শোনানো হয়েছে স্বয়ং নবী ﷺ-কে। তাঁকে যে বাক্য বলা হয়েছে, তা দিয়ে কোনো কষ্টে থাকা মানুষকে ছোট করা চলে না।"
+          },
+          {
+            "en": "For the one who is suffering, the verse sets an order of things. Ask Allah first, then take the treatment, make the call, accept the neighbour's meal, and see each of them as something He has sent. When a good thing seems to hang on one person's mood, remember that His bounty has no one to turn it back. And since the verse ends in pardon, let the asking include it. In our own words, built from the verse: O Allah, remove what has touched me, for no one removes it but You; let Your bounty reach me; and forgive me, for You are the Forgiving, the Merciful.",
+            "bn": "যিনি কষ্টে আছেন, আয়াতটি তাঁর জন্য কাজের একটা ক্রম ঠিক করে দেয়। আগে আল্লাহর কাছে চান। তারপর চিকিৎসা নিন, ফোনটা করুন, প্রতিবেশীর পাঠানো খাবারটুকু নিন, আর প্রতিটিকে তাঁর পাঠানো বলে চিনুন। কোনো ভালো জিনিস যখন কারও মর্জির উপর ঝুলে আছে মনে হয়, তখন মনে করুন, আল্লাহর অনুগ্রহ ফেরানোর কেউ নেই। আয়াত যেহেতু ক্ষমার কথায় শেষ, চাওয়ার মধ্যে ক্ষমাও থাকুক। আয়াতের কথা থেকে গড়া আমাদের নিজেদের ভাষায়: হে আল্লাহ, যে কষ্ট আমাকে ছুঁয়েছে তা সরিয়ে দিন, আপনি ছাড়া তা সরানোর কেউ নেই। আপনার অনুগ্রহ আমার কাছে পৌঁছে দিন। আর আমাকে মাফ করুন, আপনিই ক্ষমাশীল, দয়ালু।"
+          }
+        ]
+      }
+    ]
+  },
   "10:109": {
     "sections": [
       {
