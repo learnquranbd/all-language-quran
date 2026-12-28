@@ -70223,6 +70223,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Tend your own soul first, and count speaking up with care as part of being guided; once you have done that, another person's straying is not yours to carry.",
     "lessonBn": "আগে নিজেকে ঠিক রাখুন, আর দরদ দিয়ে সত্য কথা বলাকে হেদায়াতেরই অংশ মনে করুন। সেটুকু করার পর অন্যের পথ হারানোর বোঝা আপনার নয়।"
+  },
+  "38:3": {
+    "reflectionEn": "No figure is given, only how many. Generations before these had walls, numbers, names people feared, and one day each of them was calling out. The verse does not tell me their words. It tells me the hour: it was no longer a time for getting away. What stays with me is that they did call. The voice was there all along. It could have been used on any quiet morning, when nobody was running and nothing had fallen. I have a voice like that too. I keep it for emergencies. Yet the ordinary day is the one in which a call can still change where I am going. What would I say to my Lord tonight, if I did not wait to be frightened into it?",
+    "reflectionBn": "কোনো সংখ্যা বলা হয়নি, শুধু বলা হয়েছে: কত! এদের আগের প্রজন্মগুলোরও দেয়াল ছিল, লোকবল ছিল, এমন নাম ছিল যা শুনে মানুষ ভয় পেত। তারপর একদিন তারা সবাই চিৎকার করে ডাকছিল। কী বলে ডাকছিল, আয়াত তা জানায় না। জানায় শুধু সময়টা: তখন আর পালানোর সময় ছিল না। আমার মনে গেঁথে থাকে এই কথাটা যে, তারা ডেকেছিল ঠিকই। গলাটা তো সব সময়ই ছিল। যেকোনো শান্ত সকালে তা কাজে লাগানো যেত, যখন কেউ দৌড়াচ্ছে না, মাথার উপর কিছু ভেঙেও পড়েনি। তেমন একটা গলা আমারও আছে। আমি সেটা তুলে রাখি বিপদের জন্য। অথচ সাধারণ দিনের ডাকেই এখনো আমার পথ বদলাতে পারে। ভয় পেয়ে বাধ্য হওয়ার অপেক্ষা না করলে, আজ রাতে আমি আমার রবকে কী বলতাম?",
+    "pointsEn": [
+      "What do I only ever say to Allah when I am afraid, and could I say it today while I am calm?",
+      "Which protection do I quietly count on, my savings, my health, my people, as if it could never be got past?",
+      "When I last cried out for help, did I want to return to Allah, or only for the trouble to go away?",
+      "What have I been told more than once, clearly and kindly, that I am still treating as something for later?",
+      "Whose hardship have I explained as their punishment, when I had no right to say so?"
+    ],
+    "pointsBn": [
+      "কোন কথাটা আমি আল্লাহকে শুধু ভয় পেলেই বলি? আজ মন শান্ত থাকতে কি তা বলতে পারি?",
+      "সঞ্চয়, স্বাস্থ্য, আপনজন: এর কোনটার উপর আমি মনে মনে এমন ভরসা করে আছি, যেন তা ভেদ করে কিছুই আসতে পারে না?",
+      "শেষবার যখন সাহায্য চেয়ে কেঁদেছি, আমি কি আল্লাহর দিকে ফিরতে চেয়েছিলাম, নাকি শুধু চেয়েছিলাম বিপদটা কেটে যাক?",
+      "কোন কথাটা আমাকে একাধিকবার পরিষ্কার করে, মমতা দিয়ে বলা হয়েছে, অথচ আমি এখনো তা পরের জন্য তুলে রেখেছি?",
+      "কার কষ্টকে আমি তার শাস্তি বলে ব্যাখ্যা করেছি, অথচ তা বলার কোনো অধিকার আমার ছিল না?"
+    ],
+    "lessonEn": "Call on Allah in the calm, for help and for forgiveness, and do not save your most honest words for an hour when they can no longer change your direction.",
+    "lessonBn": "শান্ত সময়েই আল্লাহকে ডাকুন, সাহায্যের জন্য, মাফের জন্যও। সবচেয়ে খাঁটি কথাগুলো এমন সময়ের জন্য তুলে রাখবেন না, যখন তা আর আপনার পথ বদলাতে পারবে না।"
   }
 };
 

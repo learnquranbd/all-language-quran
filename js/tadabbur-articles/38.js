@@ -319,6 +319,138 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "38:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "Pride Answered With a Count",
+          "bn": "অহংকারের জবাবে এক হিসাব"
+        },
+        "p": [
+          {
+            "en": "Kam ahlakna min qablihim min qarnin fa-nadaw wa-lata hina manas: how many a generation We destroyed before them, and they called out, and it was no time for escape. In ten Arabic words the verse gives a count, a cry and an hour. The verse before it left the deniers in pride and dissension. This one does not argue with them. In it, Ibn Kathir says, Allah frightens them with the end of the nations before them. The reason he gives for that end is in the article on 38:2; this page stays with the cry.",
+            "bn": "কাম আহলাকনা মিন কাবলিহিম মিন কারনিন ফানাদাও ওয়ালাতা হীনা মানাস: এদের আগে আমি কত প্রজন্মকে ধ্বংস করেছি, তখন তারা ডেকেছিল, অথচ তা পালানোর সময় ছিল না। আরবিতে ১০টি শব্দ, তার মধ্যে একটা হিসাব, একটা আর্তনাদ আর একটা সময়। আগের আয়াতে অস্বীকারকারীদের দেখা গেছে অহংকার আর বিরোধিতায়। এ আয়াত তাদের সঙ্গে তর্কে যায় না। ইবন কাসীর বলেন, আগের জাতিগুলোর পরিণতির কথা তুলে আল্লাহ এখানে তাদের ভয় দেখাচ্ছেন। সেই পরিণতির যে কারণ তিনি বলেন, তা আছে ৩৮:২ আয়াতের লেখায়। এ লেখা থাকছে ডাকটা নিয়ে।"
+          },
+          {
+            "en": "Kam leaves the count open. At-Tabari paraphrases it with one word, many, and al-Qurtubi calls it a word for expressing a large number. Before them, at-Tabari explains, means before these idolaters of Quraysh who denied Allah's Messenger Muhammad ﷺ in the truth he brought them. How the verse sits in the opening of the surah was also discussed. Some took it as the answer to the oath, a view told under 38:1, and some as a parenthesis before the next verse, told under 38:4.",
+            "bn": "'কাম' শব্দটি হিসাবটা খোলা রেখে দেয়। তাবারী এক কথায় এর অর্থ করেন: অনেক। কুরতুবী বলেন, এ শব্দ আসে সংখ্যার আধিক্য বোঝাতে। 'এদের আগে' মানে কাদের আগে? তাবারীর ব্যাখ্যায় কুরাইশের এই মুশরিকদের আগে, যারা আল্লাহর রাসূল মুহাম্মাদ ﷺ-এর আনা সত্যকে মিথ্যা বলেছিল। সূরার শুরুতে আয়াতটি কীভাবে বসেছে, তা নিয়েও আলোচনা হয়েছে। কেউ একে কসমের জবাব ধরেছেন, সে মত আছে ৩৮:১ আয়াতের লেখায়। কেউ ধরেছেন পরের আয়াতের আগে মাঝখানের একটা কথা হিসেবে, তা আছে ৩৮:৪ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better Defended, Still Reached",
+          "bn": "বেশি সুরক্ষিত, তবু রেহাই নেই"
+        },
+        "p": [
+          {
+            "en": "Who were the generations? At-Tabari describes them by their conduct: the nations who came before these and took their path in denying their messengers. Ibn Kathir has a denying nation, and al-Baghawi the nations that have passed. Al-Qurtubi's remark that they were better protected than these is taken up under 38:2. Whatever made Quraysh feel safe, others had possessed more of it, and when the hour came it did not turn into a way out.",
+            "bn": "এই প্রজন্মগুলো কারা? তাবারী তাদের চেনান কাজ দিয়ে: এদের আগেকার সেই জাতিগুলো, যারা নিজেদের রাসূলদের মিথ্যা বলে এদের মতো একই পথে হেঁটেছিল। ইবন কাসীর বলেন মিথ্যারোপকারী জাতি, আর বাগাভী বলেন গত হয়ে যাওয়া জাতিগুলো। কুরতুবীর মন্তব্য, তারা ছিল এদের চেয়েও বেশি সুরক্ষিত। সে কথার আলোচনা আছে ৩৮:২ আয়াতের লেখায়। যে জিনিসের জোরে কুরাইশ নিজেদের নিরাপদ ভাবত, অন্যদের তা আরও বেশি ছিল। কিন্তু সময় যখন এল, তা দিয়ে বেরোনোর পথ খোলেনি।"
+          },
+          {
+            "en": "The verse names no people, and none of the commentaries read here supplies a name for these generations at this point. The surah gives its own list a little later, in 38:12 and 38:13, and the articles there stay with it. This needs saying plainly. The verse describes what the text describes, peoples of the past who denied their messengers, and it licenses nothing against any living person or community. No one may read a flood, a war or a neighbour's loss today as this verse coming true on them.",
+            "bn": "আয়াতে কোনো জাতির নাম নেই। এখানে পড়া কোনো তাফসীরও এ জায়গায় এই প্রজন্মগুলোর নাম বলে না। সূরা নিজেই একটু পরে একটা তালিকা দেয়, ৩৮:১২ ও ৩৮:১৩ আয়াতে, তার আলোচনা আছে সেখানকার লেখায়। একটা কথা পরিষ্কার বলা দরকার। আয়াতটি বলছে অতীতের কিছু জাতির কথা, যারা নিজেদের রাসূলদের মিথ্যা বলেছিল। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। এখনকার কোনো বন্যা, যুদ্ধ বা প্রতিবেশীর ক্ষতি দেখে কেউ বলতে পারে না যে এ আয়াত তাদের উপর ফলে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Cry Without Its Words",
+          "bn": "ডাক আছে, কথাগুলো নেই"
+        },
+        "p": [
+          {
+            "en": "Fa-nadaw: and they called out. The verse does not say whom they called or what they said. Al-Qurtubi explains nida' as raising the voice, so the first thing reported is the loudness. At-Tabari then fills in the scene. They cried aloud to their Lord, clamoured, and begged Him for help by repenting to Him, at the moment when Allah's might came down on them and they saw His punishment with their own eyes, running from His penalty and fleeing the pain of it.",
+            "bn": "ফানাদাও: তখন তারা ডেকে উঠল। কাকে ডাকল, কী বলে ডাকল, আয়াত তা বলে না। কুরতুবী বলেন, নিদা মানে গলা চড়ানো। তাই সবার আগে যা জানা গেল, তা হলো ডাকটা ছিল জোরালো। এরপর তাবারী দৃশ্যটা ভরে তোলেন। তারা রবের কাছে চিৎকার করে উঠল, শোরগোল তুলল, তওবা করে তাঁর সাহায্য চাইল। তখন আল্লাহর শাস্তি তাদের উপর নেমে এসেছে, নিজের চোখে তারা তাঁর আযাব দেখছে। সেই শাস্তি আর তার যন্ত্রণা থেকেই তারা পালাতে চাইছিল।"
+          },
+          {
+            "en": "Several early voices hear repentance in the cry. Al-Hasan, in al-Qurtubi, says they called out in repentance when it was not the time of repentance, nor a time when deeds are of use. Qatada, in at-Tabari, says they wanted to repent once they had seen Allah's punishment, and it was not accepted from them. Muhammad ibn Ka'b, in Ibn Kathir, is more specific. They called out the oneness of Allah when the world had turned away from them, and reached for repentance when the world had turned away.",
+            "bn": "প্রথম যুগের কয়েকজন এই ডাকের মধ্যে তওবা শুনতে পান। কুরতুবীর বর্ণনায় হাসান বলেন, তারা তওবার কথা বলে ডেকেছিল, অথচ তখন তওবার সময় ছিল না, আমল কাজে লাগার সময়ও না। তাবারীর বর্ণনায় কাতাদা বলেন, আল্লাহর আযাব চোখে দেখার পর তারা তওবা করতে চেয়েছিল, কিন্তু তাদের কাছ থেকে তা কবুল হয়নি। ইবন কাসীরের বর্ণনায় মুহাম্মাদ ইবন কাব আরও নির্দিষ্ট করে বলেন। দুনিয়া যখন তাদের দিক থেকে মুখ ফিরিয়ে নিয়েছে, তখন তারা তাওহীদের ডাক দিল, তখনই তওবার আশ্রয় খুঁজল।"
+          },
+          {
+            "en": "Others hear a call for help. Al-Baghawi says they sought aid when the punishment descended, and as-Sa'di that they called and pleaded for it to be turned away from them. Al-Qurtubi and the Muyassar put both in one line, help and repentance. No one here sets these up as rival readings, yet they are not the same wish. One wants the pain to stop. The other wants to go back to Allah. A frightened person can shout both in one breath without knowing which of them is meant.",
+            "bn": "অন্যরা এতে শোনেন সাহায্যের আবেদন। বাগাভী বলেন, আযাব নামার সময় তারা সাহায্য চেয়েছিল। সা'দী বলেন, তারা ডেকেছিল আর মিনতি করেছিল যেন আযাবটা তাদের উপর থেকে সরিয়ে দেওয়া হয়। কুরতুবী ও মুয়াসসার দুটোকে এক সঙ্গেই রাখেন: সাহায্য, আবার তওবাও। এখানে কেউ এগুলোকে পরস্পরবিরোধী মত হিসেবে দেখাননি, তবু চাওয়া দুটো এক নয়। একটায় মানুষ চায় কষ্টটা থামুক। আরেকটায় সে ফিরে যেতে চায় আল্লাহর কাছে। ভয় পাওয়া মানুষ এক নিঃশ্বাসে দুটোই চিৎকার করে বলতে পারে, কোনটা তার মনের কথা তা না বুঝেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Small Word for Not Now",
+          "bn": "ছোট্ট শব্দে 'এখন আর নয়'"
+        },
+        "p": [
+          {
+            "en": "Wa-lata is a small word, and the verse turns on it. Its sense here is simply not. Al-Baghawi says it has that meaning in the speech of the people of Yemen. Ibn Kathir explains it as the la of denial with a ta added, as Arabs also add one to the words for then and many a. At-Tabari notes that la takes this form only with words of time. The grammarians' long debate over where to pause on it is left to them.",
+            "bn": "ওয়ালাতা ছোট্ট একটা শব্দ, কিন্তু আয়াতের মোড়টা ঘোরে এর উপরেই। এখানে এর সোজা অর্থ: নয়। বাগাভী বলেন, ইয়ামানের মানুষের ভাষায় শব্দটি এই অর্থেই চলে। ইবন কাসীরের ব্যাখ্যায় এটি না-বোধক 'লা', যার সঙ্গে একটা 'তা' যোগ হয়েছে। আরবরা 'তারপর' আর 'কত যে' বোঝানোর শব্দেও এভাবে 'তা' জুড়ে দেয়। তাবারী জানান, 'লা' এই রূপ নেয় শুধু সময়বাচক শব্দের সঙ্গে। কোথায় থামতে হবে, তা নিয়ে ভাষাবিদদের লম্বা আলোচনা তাঁদের জন্যই থাকল।"
+          },
+          {
+            "en": "So what is being denied is an hour. Ibn Kathir closes his note with exactly that: the time is not a time of fleeing or of going away. Al-Jurjani, quoted by al-Qurtubi, ties the two halves of the sentence together. They called out at an hour when there was no deliverance and no slipping past. Heard this way, the verse does not say that nobody called, or that the call was too quiet. It grants the cry in full. Then it tells you what the clock said.",
+            "bn": "তাহলে নাকচ হচ্ছে একটা সময়। ইবন কাসীর ঠিক এই কথা দিয়েই আলোচনা শেষ করেন: সময়টা পালানোর সময় নয়, সরে যাওয়ার সময়ও নয়। কুরতুবীর উদ্ধৃতিতে জুরজানী বাক্যের দুই অংশকে এক সুতায় বাঁধেন। তারা ডেকেছিল এমন এক মুহূর্তে, যখন না ছিল মুক্তি, না ছিল ফসকে বেরিয়ে যাওয়ার উপায়। এভাবে শুনলে আয়াত বলছে না যে কেউ ডাকেনি, কিংবা ডাকটা খুব আস্তে ছিল। ডাকটা আয়াত পুরোপুরি মেনে নেয়। তারপর জানিয়ে দেয়, তখন বেলা কতটা গড়িয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Running Nor Asking",
+          "bn": "দৌড়েও নয়, চেয়েও নয়"
+        },
+        "p": [
+          {
+            "en": "And manas, the thing there was no time for? At-Tabari derives it from naws, which in the speech of the Arabs is drawing back, and explains it as a place to flee to. Al-Baghawi sums the phrase up as neither strength nor flight. Al-Qurtubi lists drawing back, fleeing and being released, and settles on this: they called out seeking release at a time when there was no release for them. As-Sa'di likewise writes that it was no time of release from what they had fallen into, and that there was no relief from what had struck them.",
+            "bn": "আর মানাস, যার সময় তখন ছিল না, সেটা কী? তাবারী শব্দটিকে আনেন 'নাওস' থেকে, আরবদের ভাষায় যার মানে পিছিয়ে যাওয়া। মানাসের অর্থ তিনি করেন পালানোর জায়গা। বাগাভী পুরো কথাটার সার দেন এভাবে: না শক্তি, না পলায়ন। কুরতুবী বলেন পিছিয়ে যাওয়া, পালানো আর ছাড়া পাওয়ার কথা। তারপর বলেন, তারা ছাড়া পেতে ডেকেছিল এমন সময়ে, যখন তাদের ছাড়া পাওয়ার উপায় নেই। সা'দীও লেখেন, যে বিপদে তারা পড়েছিল তা থেকে ছাড়া পাওয়ার সময় সেটা ছিল না, আর যা তাদের উপর এসে পড়েছিল তা থেকে কোনো স্বস্তিও ছিল না।"
+          },
+          {
+            "en": "Two reports, given without a chain in the commentaries read here, make manas itself the shout. Al-Kalbi, in al-Qurtubi, has hard-pressed fighters cry it to each other, meaning flee, and cry it again when the punishment came; al-Baghawi relays the like from Ibn 'Abbas (RA) about the disbelievers of Makkah at Badr. Al-Qushayri, also in al-Qurtubi, finds it far-fetched that every destroyed generation said that word, and nothing here is built on it.",
+            "bn": "দুটি বর্ণনায় মানাস শব্দটাই ছিল চিৎকার, তবে এখানে পড়া তাফসীরে এগুলোর কোনো সনদ দেওয়া নেই। কুরতুবীর উদ্ধৃতিতে কালবী বলেন, যুদ্ধে কোণঠাসা হলে তারা একে অন্যকে এ শব্দে ডাকত, মানে পালাও, আর আযাব এলেও তা-ই বলেছিল; বাগাভী ইবন আব্বাস (রাঃ) থেকে বদরে মক্কার কাফিরদের নিয়ে কাছাকাছি কথা আনেন। কুরতুবীরই উদ্ধৃতিতে কুশায়রীর আপত্তি: ধ্বংস হওয়া প্রতিটি প্রজন্মই এ শব্দ বলত, এমন কথা মেনে নেওয়া কঠিন। এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "The early glosses fall into two groups. Some shut the way of the feet. At-Tamimi asked Ibn 'Abbas (RA) about the phrase, and in at-Tabari the answer is that it was no time for leaping away or for flight. Ad-Dahhak too says flight, and Ibn Zayd speaks of a place of rescue. Others shut the way of the voice. Through 'Ali ibn Abi Talha, Ibn 'Abbas says it was no time for being helped, and Zayd ibn Aslam says there is no calling out when it is not the time for calling. Ibn Kathir's wording of at-Tamimi's report has both, calling and flight.",
+            "bn": "প্রথম যুগের ব্যাখ্যাগুলো দুই ভাগে পড়ে। কিছু ব্যাখ্যা পায়ের পথ বন্ধ করে। তামীমী কথাটা নিয়ে ইবন আব্বাস (রাঃ)-কে জিজ্ঞেস করেছিলেন। তাবারীর বর্ণনায় উত্তরটা হলো, সেটা লাফিয়ে সরে যাওয়ার সময় ছিল না, পালানোরও না। দাহহাকও বলেন পালানোর কথা, আর ইবন যায়দ বলেন বেঁচে যাওয়ার আশ্রয়ের কথা। অন্য কিছু ব্যাখ্যা বন্ধ করে গলার পথ। আলী ইবন আবি তালহার সূত্রে ইবন আব্বাস বলেন, সেটা সাহায্য পাওয়ার সময় ছিল না। যায়দ ইবন আসলাম বলেন, ডাকার সময় না হলে কোনো ডাক নেই। তামীমীর বর্ণনাটি ইবন কাসীর যে ভাষায় আনেন, তাতে ডাকা আর পালানো দুটোই আছে।"
+          },
+          {
+            "en": "As-Suddi puts the two side by side: when the punishment came down on them, they could neither go back to repentance nor flee from the punishment. Mujahid, in Ibn Kathir's wording, does the same with two nouns, neither fleeing nor being answered. At-Tabari gives the reason. The word of punishment had already come due upon them, so they repented when repentance would not help, and asked to be let off at an hour when nobody is. The grouping into feet and voice is this article's own. The glosses belong to the names beside them.",
+            "bn": "সুদ্দী দুটোকে পাশাপাশি আনেন: আযাব যখন তাদের উপর নেমে এল, তখন তারা না পারল তওবায় ফিরতে, না পারল আযাব থেকে পালাতে। ইবন কাসীরের বর্ণনায় মুজাহিদও দুই শব্দে তা-ই বলেন: না পালানো, না সাড়া পাওয়া। কারণটা দেন তাবারী। আযাবের ফয়সালা তাদের উপর আগেই অবধারিত হয়ে গেছে। তাই তারা তওবা করল এমন সময়ে, যখন তওবা কাজে আসে না। রেহাই চাইল এমন সময়ে, যখন রেহাই দেওয়া হয় না। পা আর গলা, এই ভাগটা এ লেখার নিজের। ব্যাখ্যাগুলো যাঁদের নামে বলা হয়েছে, তাঁদেরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Their Words Are Heard",
+          "bn": "যেখানে সেই কথাগুলো শোনা যায়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets 21:12 and 21:13 beside this verse, where a town's people sense Allah's might and run, and are told not to run. That scene shows the feet, as this verse gives the voice, and its details are in the articles on 21:11 and 21:14. As for hadith, none of the commentaries read here attaches a saying of the Prophet ﷺ to the meaning of 38:3.",
+            "bn": "ইবন কাসীর এ আয়াতের পাশে রাখেন ২১:১২ ও ২১:১৩ আয়াত। সেখানে এক জনপদের মানুষ আল্লাহর শাস্তি টের পেয়ে দৌড়াতে থাকে, আর তাদের বলা হয় না দৌড়াতে। ওই দৃশ্যে আছে পা, আর এখানে গলা। সেখানকার খুঁটিনাটি আছে ২১:১১ ও ২১:১৪ আয়াতের লেখায়। হাদীসের কথা বললে, এখানে পড়া কোনো তাফসীর ৩৮:৩ আয়াতের অর্থের সঙ্গে নবীজি ﷺ-এর কোনো বাণী যুক্ত করে না।"
+          },
+          {
+            "en": "Two other places, linked here by this article and not by the commentaries on 38:3, let the words be heard. In 40:84 nations facing Allah's might declare that they believe in Him alone, and 40:85 says it did not benefit them. In 10:90 Pharaoh speaks as the water closes over him, and 10:91 replies: now? Those stories are told under 40:85 and 10:90. The people of Yunus (AS), in 10:98, are the town whose faith did benefit it, and why is discussed there. Beside all of these, 38:3 is the barest. It keeps the sound and leaves out the sentence.",
+            "bn": "আরও দুটি জায়গায় কথাগুলো শোনা যায়। যোগসূত্রটা এ লেখার, ৩৮:৩ আয়াতের তাফসীরগুলোর নয়। ৪০:৮৪ আয়াতে কিছু জাতি আল্লাহর শাস্তির মুখে বলে ওঠে, তারা এক আল্লাহর উপর ঈমান আনল। ৪০:৮৫ জানায়, তাতে তাদের লাভ হয়নি। ১০:৯০ আয়াতে পানি যখন ফেরাউনকে গ্রাস করছে, তখন সে কথা বলে, আর ১০:৯১ জবাব দেয়: এখন? এ দুই ঘটনা আছে ৪০:৮৫ ও ১০:৯০ আয়াতের লেখায়। ১০:৯৮ আয়াতে আছে ইউনুস (আঃ)-এর কওম, যাদের ঈমান কাজে এসেছিল। কেন, সে আলোচনা সেখানেই। এগুলোর পাশে ৩৮:৩ সবচেয়ে সংক্ষিপ্ত। আওয়াজটা সে রেখে দেয়, কথাগুলো বাদ দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Voice, Used Early",
+          "bn": "একই গলা, সময় থাকতে"
+        },
+        "p": [
+          {
+            "en": "The article on 38:2 tells how as-Sa'di heard in this verse a warning to its first listeners, given while they could still heed it. The Muyassar's wording leans on the hour as well. It was not, it says, a time for repentance to be accepted, nor a time for flight and release. So the question the verse leaves with a reader is not how loudly those nations called. It is what an ordinary, quiet hour is being used for.",
+            "bn": "সা'দী কীভাবে এ আয়াতে প্রথম শ্রোতাদের জন্য সতর্কবাণী শুনেছেন, যা দেওয়া হয়েছিল মেনে চলার সময় থাকতেই, তা আছে ৩৮:২ আয়াতের লেখায়। মুয়াসসারের কথাতেও জোরটা পড়ে সময়ের উপর। তাতে আছে, সেটা তওবা কবুলের সময় ছিল না, পালানো বা ছাড়া পাওয়ার সময়ও না। তাই ওই জাতিগুলো কত জোরে ডেকেছিল, আয়াত পাঠকের সামনে সে প্রশ্ন রাখে না। প্রশ্নটা হলো, একটা সাধারণ, শান্ত সময় কী কাজে লাগছে।"
+          },
+          {
+            "en": "It also asks for care with others. The verse speaks of nations upon whom, in at-Tabari's words, the word of punishment had come due, and only Allah knows that of anyone. So it gives no one the right to say of another person's cry, in an earthquake, a hospital corridor or a sinking boat, that it came too late. What we can do for someone in distress is help, and call on Allah beside them.",
+            "bn": "অন্যদের ব্যাপারেও আয়াতটি আমাদের সাবধান হতে শেখায়। আয়াতে সেই জাতিগুলোর কথা, তাবারীর ভাষায় যাদের উপর আযাবের ফয়সালা অবধারিত হয়ে গিয়েছিল। কার বেলায় তা হয়েছে, জানেন শুধু আল্লাহ। তাই ভূমিকম্পে, হাসপাতালের বারান্দায় বা ডুবন্ত নৌকায় কারও আর্তনাদ শুনে সেটা দেরিতে এসেছে বলার অধিকার এ আয়াত কাউকে দেয় না। বিপন্ন মানুষের জন্য আমরা যা পারি তা হলো সাহায্য করা, আর তার পাশে দাঁড়িয়ে আল্লাহকে ডাকা।"
+          },
+          {
+            "en": "For ourselves, the two wishes inside that cry can be separated while things are quiet. Ask for help with what hurts, and ask, as a request of its own, to be brought back. Neither needs a raised voice. The article on 38:5 dwells on the One who hears every need at once. So choose an ordinary hour today, one with nothing falling, and say the sentence you would shout if something were. Then take one step in the direction it points, while there is still ground to walk on.",
+            "bn": "নিজেদের বেলায়, ওই আর্তনাদের ভেতরের দুই চাওয়াকে শান্ত সময়ে আলাদা করে নেওয়া যায়। যা কষ্ট দিচ্ছে তার জন্য সাহায্য চান। আর আলাদা করে চান, আল্লাহ যেন আপনাকে তাঁর দিকে ফিরিয়ে নেন। কোনোটার জন্যই গলা চড়াতে হয় না। যিনি একসঙ্গে সবার প্রয়োজন শোনেন, তাঁর কথা আছে ৩৮:৫ আয়াতের লেখায়। তাই আজ একটা সাধারণ মুহূর্ত বেছে নিন, যখন কিছুই ভেঙে পড়ছে না। বিপদে পড়লে যে কথাটা চিৎকার করে বলতেন, এখনই তা বলে ফেলুন। তারপর কথাটা যেদিকে ডাকে, সেদিকে এক পা এগিয়ে যান, পায়ের নিচে মাটি থাকতে থাকতে।"
+          }
+        ]
+      }
+    ]
+  },
   "38:4": {
     "sections": [
       {
