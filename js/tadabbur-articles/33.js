@@ -6395,6 +6395,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:71": {
+    "sections": [
+      {
+        "h": {
+          "en": "What Two Commands Bring",
+          "bn": "দুই আদেশের পর যা আসে"
+        },
+        "p": [
+          {
+            "en": "The sentence that began in 33:70 is finished here. There the believers were told to fear Allah and speak a straight word; here they are told what follows. Yuslih lakum a'malakum: He will set your deeds right for you. Wa-yaghfir lakum dhunubakum: and He will forgive you your sins. The Muyassar joins the verses with a plain condition: if you fear Allah and say a straight word, Allah sets your deeds right for you and forgives your sins.",
+            "bn": "৩৩:৭০ আয়াতে যে কথা শুরু হয়েছিল, তা এখানে এসে পূর্ণ হলো। সেখানে মুমিনদের বলা হয়েছিল আল্লাহকে ভয় করতে আর সোজা কথা বলতে। তাতে কী হবে, সেটা বলা হচ্ছে এখানে। ইউসলিহ লাকুম আ'মালাকুম: তিনি তোমাদের জন্য তোমাদের আমল শুধরে দেবেন। ওয়া ইয়াগফির লাকুম যুনূবাকুম: আর তোমাদের গুনাহ মাফ করে দেবেন। মুয়াসসার আয়াত দুটিকে জোড়ে সোজা এক শর্ত দিয়ে: তোমরা আল্লাহকে ভয় করলে আর সোজা কথা বললে আল্লাহ তোমাদের আমল শুধরে দেন এবং গুনাহ মাফ করে দেন।"
+          },
+          {
+            "en": "Al-Qurtubi calls this a promise. Allah, he writes, has promised to repay straight speech with the setting right of deeds and the forgiving of sins, and he adds a short remark: that is enough for you as a degree, an elevation and a standing. The word lakum, for you, comes twice in the Arabic, beside the deeds and again beside the sins. The gift is for the very people who were commanded, and it reaches both what they do and what they have done wrong.",
+            "bn": "কুরতুবী একে বলেন প্রতিশ্রুতি। তিনি লেখেন, আল্লাহ ওয়াদা করেছেন, সোজা কথার প্রতিদান দেবেন আমল শুধরে দিয়ে আর গুনাহ মাফ করে। তারপর ছোট একটি মন্তব্য জুড়ে দেন: মর্যাদা, উচ্চতা ও অবস্থান হিসেবে এটুকুই তোমার জন্য যথেষ্ট। আরবিতে লাকুম, অর্থাৎ তোমাদের জন্য, শব্দটি এসেছে দুইবার। একবার আমলের পাশে, আবার গুনাহের পাশে। যাদের আদেশ করা হয়েছে, উপহারও তাদেরই জন্য। তাদের কাজ আর তাদের অপরাধ, দুটোই এর আওতায় পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How a Deed Is Mended",
+          "bn": "আমল কীভাবে শুধরায়"
+        },
+        "p": [
+          {
+            "en": "What does it mean for Allah to set a deed right? At-Tabari answers with guidance: fear Allah and say what is right, and He will grant you success in righteous deeds, and so set your deeds right. Ibn Kathir says it in fewer words: He enables them to do righteous deeds. On this reading the gift comes ahead of the deed. Good works are opened to a person, and the repair shows in what he is now able to do.",
+            "bn": "আল্লাহ আমল শুধরে দেবেন, এর মানে কী? তাবারীর উত্তর তাওফীক: আল্লাহকে ভয় করো, সঠিক কথা বলো, তিনি তোমাদের নেক আমলের তাওফীক দেবেন, আর এভাবেই তোমাদের আমল শুধরে দেবেন। ইবন কাসীর আরও অল্প কথায় বলেন: তিনি তাদের নেক আমল করার তাওফীক দেন। এ ব্যাখ্যায় উপহারটা আসে আমলের আগে। মানুষের সামনে নেক কাজের পথ খুলে যায়। আগে যা পারত না, এখন তা পারে, আর তাতেই বোঝা যায় শুধরানো শুরু হয়েছে।"
+          },
+          {
+            "en": "Al-Baghawi reports two early answers that look at the deed once it is done. Ibn 'Abbas (RA) said: He accepts your good deeds. Muqatil said: He purifies your deeds. Here the works already exist, and what they need is to be received, or to be made clean. At-Tabari spoke of being led to the deed; these speak of what becomes of it with Allah. Al-Baghawi sets the sayings side by side and does not choose between them.",
+            "bn": "বাগাভী প্রথম যুগের দুটি উত্তর আনেন, যেখানে দৃষ্টি পড়ে করা হয়ে যাওয়া আমলের দিকে। ইবন আব্বাস (রাঃ) বলেছেন: তিনি তোমাদের নেকিগুলো কবুল করেন। মুকাতিল বলেছেন: তিনি তোমাদের আমল পবিত্র করেন। আমল এখানে আগে থেকেই আছে। দরকার শুধু তা কবুল হওয়া, কিংবা পরিচ্ছন্ন হওয়া। তাবারী বলেছিলেন আমল পর্যন্ত পৌঁছে দেওয়ার কথা। এঁরা বলছেন আল্লাহর কাছে গিয়ে আমলের কী হয়, সেই কথা। বাগাভী কথাগুলো পাশাপাশি রেখেছেন, কোনোটিকে বেছে নেননি।"
+          },
+          {
+            "en": "As-Sa'di holds several of these together. Taqwa and the straight word, he says, are a cause of deeds being sound and a road to their acceptance, and he quotes 5:27, that Allah accepts only from those who fear Him. A person is also guided to righteous work. And Allah sets deeds right by guarding them from what spoils them, and by keeping their reward and multiplying it. The reflection on 5:27 gives the commentators' readings.",
+            "bn": "সা'দী এর কয়েকটি অর্থ একসঙ্গে ধরেন। তাঁর মতে তাকওয়া আর সোজা কথা আমল শুদ্ধ হওয়ার কারণ, আর তা কবুল হওয়ার পথ। প্রমাণ হিসেবে তিনি ৫:২৭ আয়াত আনেন: আল্লাহ কবুল করেন কেবল মুত্তাকীদের কাছ থেকে। এতে মানুষ নেক আমলের তাওফীকও পায়। আবার আল্লাহ আমল শুধরে দেন যা তাকে নষ্ট করে তা থেকে বাঁচিয়ে রেখে, আর তার সওয়াব হেফাজত করে ও বাড়িয়ে দিয়ে। ৫:২৭ আয়াতটি মুফাসসিররা কীভাবে পড়েছেন, তা আছে সেই আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hard Command Made Easier",
+          "bn": "কঠিন আদেশ সহজ করার পথ"
+        },
+        "p": [
+          {
+            "en": "Why should a promise about deeds hang on speech? Ma'arif al-Qur'an offers an answer. Taqwa, it says, is total obedience, doing everything enjoined and leaving everything forbidden, and that is no easy task for human beings. So straight after the broad command comes a particular instruction, the correcting of speech. This too is only a part of taqwa, yet it is such a part that once it comes under control, the remaining parts begin to be achieved as well.",
+            "bn": "আমল নিয়ে প্রতিশ্রুতি, অথচ তা কথার সঙ্গে জোড়া কেন? মাআরিফুল কুরআনে এর উত্তর মেলে। সেখানে বলা হয়েছে, তাকওয়া মানে পুরোপুরি আনুগত্য: যা আদেশ করা হয়েছে সব করা, যা নিষেধ করা হয়েছে সব ছাড়া। মানুষের জন্য কাজটা সহজ নয়। তাই ব্যাপক আদেশটির ঠিক পরেই এল নির্দিষ্ট একটি নির্দেশ: কথা ঠিক করো। এটাও তাকওয়ারই অংশ। তবে এমন অংশ, যা আয়ত্তে এলে বাকি অংশগুলোও হাসিল হতে শুরু করে।"
+          },
+          {
+            "en": "It then adds a wider observation. Where the Qur'an commands taqwa, it generally sets beside the command something that makes it easier to carry out. Among its examples are the company of the truthful in 9:119, and looking at what a soul has sent ahead for tomorrow in 59:18. Here the help is the tongue. The believer who finds the whole of religion too much to mend in a day is given a place to start: hold back the wrong word, and grow used to the right one.",
+            "bn": "এরপর সেখানে আরও বড় একটি কথা বলা হয়েছে। কুরআন যেখানে তাকওয়ার আদেশ দেয়, সেখানে সাধারণত পাশেই এমন কিছু রাখে যা আদেশটি মানা সহজ করে। উদাহরণের মধ্যে আছে ৯:১১৯ আয়াতে সত্যবাদীদের সঙ্গ, আর ৫৯:১৮ আয়াতে আগামীকালের জন্য কে কী পাঠিয়েছে তা দেখা। এখানে সেই সহায় হলো জিভ। গোটা দ্বীন এক দিনে শুধরানো যার কাছে অসম্ভব মনে হয়, সে শুরু করার একটা জায়গা পেল: ভুল কথাটা আটকে রাখা, আর সঠিক কথায় অভ্যস্ত হওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Took Hold of His Tongue",
+          "bn": "নিজের জিভ ধরে দেখালেন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir brings two reports here about the Prophet ﷺ passing on the command of 33:70 or reciting that verse, through Ibn Abi Hatim from Abu Musa (RA) and through Ibn Abi ad-Dunya from 'A'isha (RA). They could not be confirmed for this page, so they are only named. No confirmed hadith explaining this promise was found in the commentaries read here. The narration that follows is general and was not said about this verse, but it shows how much rests on the tongue.",
+            "bn": "ইবন কাসীর এখানে দুটি বর্ণনা আনেন, যার বিষয় নবী ﷺ-এর ৩৩:৭০ আয়াতের আদেশ পৌঁছে দেওয়া বা আয়াতটি তিলাওয়াত করা। একটি ইবন আবী হাতিমের সূত্রে আবু মূসা (রাঃ) থেকে, অন্যটি ইবন আবিদ দুনিয়ার সূত্রে আয়িশা (রাঃ) থেকে। এ লেখার জন্য সেগুলো যাচাই করা যায়নি, তাই শুধু নামটুকু বলা হলো। এই প্রতিশ্রুতির ব্যাখ্যায় নিশ্চিত কোনো হাদীস এখানে পড়া তাফসীরগুলোতে পাওয়া যায়নি। নিচের বর্ণনাটি সাধারণ, এ আয়াত নিয়ে বলা নয়। তবু জিভের উপর কতখানি নির্ভর করে, তা এতে বোঝা যায়।"
+          },
+          {
+            "en": "At-Tirmidhi (2410) records it and calls it hasan sahih. Sufyan bin 'Abdullah Ath-Thaqafi said: I said: \"O Messenger of Allah! Inform me about a matter that I may hold fast to.\" He said: 'Say: My Lord is Allah, then be steadfast.' I said: \"O Messenger of Allah! What do you fear most for me?\" So he took hold of his tongue and said: 'This.' The second answer is a single word and a gesture, and it comes straight after the call to be steadfast.",
+            "bn": "তিরমিযী (২৪১০) এটি বর্ণনা করে বলেছেন, হাদীসটি হাসান সহীহ। সুফিয়ান ইবন আব্দুল্লাহ আস-সাকাফী (রাঃ) বলেন: আমি বললাম, \"হে আল্লাহর রাসূল! আমাকে এমন একটি বিষয় বলুন, যা আমি আঁকড়ে ধরে থাকব।\" তিনি বললেন, 'বলো: আমার রব আল্লাহ, তারপর অবিচল থাকো।' আমি বললাম, \"হে আল্লাহর রাসূল! আমার ব্যাপারে আপনি সবচেয়ে বেশি কিসের ভয় করেন?\" তখন তিনি নিজের জিভ ধরে বললেন, 'এটা।' দ্বিতীয় উত্তরটি একটিমাত্র শব্দ আর একটি ইশারা। আর তা এসেছে অবিচল থাকার আহ্বানের ঠিক পরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sharp Tongues, Emptied Deeds",
+          "bn": "ধারালো জিভ, নিষ্ফল আমল"
+        },
+        "p": [
+          {
+            "en": "Earlier in this surah stands an opposite picture. Setting it beside this verse is this page's own step, not a commentator's. 33:19, whose scene is told in the reflection on 33:18, speaks of people who are gripped by fear when danger comes, and who lash the believers with sharp tongues when it has passed. They did not believe, it says, so Allah made their deeds worthless. As-Sa'di explains their talk as cutting words and claims that were not true. The reason given is their lack of faith, not their speech alone. Still, false talk and emptied deeds meet there, as straight talk and mended deeds meet here.",
+            "bn": "এই সূরারই আগের দিকে আছে উল্টো এক ছবি। এ আয়াতের পাশে সেটি রাখা এই লেখার নিজের কাজ, এখানে পড়া কোনো মুফাসসির তা করেননি। ৩৩:১৯ আয়াতের দৃশ্যটি বলা আছে ৩৩:১৮ আয়াতের আলোচনায়। সেখানে এমন লোকদের কথা এসেছে, বিপদ এলে যারা ভয়ে জমে যায়, আর বিপদ কেটে গেলে ধারালো জিভে মুমিনদের বিঁধতে থাকে। আয়াত বলছে, তারা ঈমান আনেনি, তাই আল্লাহ তাদের আমল নিষ্ফল করে দিয়েছেন। সা'দীর ব্যাখ্যায় তাদের কথা ছিল ধারালো, আর দাবিগুলো ছিল অসত্য। কারণ হিসেবে বলা হয়েছে তাদের ঈমান না থাকা, শুধু কথা নয়। তবু সেই আয়াতে মিথ্যা কথা আর নিষ্ফল আমল পাশাপাশি এসেছে, যেমন এ আয়াতে পাশাপাশি এসেছে সোজা কথা আর শুধরানো আমল।"
+          },
+          {
+            "en": "On our verse as-Sa'di states the reverse side in general terms, without mentioning 33:19. Failing in taqwa and in the straight word, he says, is a cause of deeds being spoiled, not accepted, and left without their effects. In a search of the Arabic text, the verb aslaha, to set right, has Allah as its doer and people's work, 'amal, as its object in just two verses, here and at 10:81. There Musa (AS) tells the magicians that Allah does not set right the work of corrupters. What is withheld there is promised here.",
+            "bn": "আমাদের আয়াতের ব্যাখ্যায় সা'দী উল্টো দিকটা বলেন সাধারণভাবে, ৩৩:১৯ আয়াতের উল্লেখ না করে। তিনি বলেন, তাকওয়ায় আর সোজা কথায় ত্রুটি করা আমল নষ্ট হওয়ার, কবুল না হওয়ার আর ফল না মেলার একটি কারণ। আরবি পাঠে খুঁজলে দেখা যায়, আসলাহা, অর্থাৎ শুধরে দেওয়া, ক্রিয়াটি যেখানে কর্তা আল্লাহ আর কর্ম মানুষের আমল, এসেছে মাত্র দুটি আয়াতে: এখানে আর ১০:৮১ আয়াতে। সেখানে মূসা (আঃ) জাদুকরদের বলেন, আল্লাহ ফাসাদ সৃষ্টিকারীদের কাজ শুধরে দেন না। ওখানে যা দেওয়া হয়নি, এখানে তারই প্রতিশ্রুতি।"
+          },
+          {
+            "en": "33:19 speaks of people whose hearts Allah knew. It gives nobody leave to pin that description on a living person or community, or to announce that someone else's deeds are void. What it leaves a reader with is a question to ask in private. When the danger is over and it costs nothing to speak, does my tongue claim more than I did? The verse before us keeps the better answer open, since its promise is addressed to believers who still have words to set straight.",
+            "bn": "৩৩:১৯ আয়াত যাদের কথা বলছে, তাদের অন্তরের খবর আল্লাহ জানতেন। কোনো জীবিত মানুষ বা সম্প্রদায়ের গায়ে সেই বর্ণনা সেঁটে দেওয়ার অনুমতি এ আয়াত কাউকে দেয় না। অন্যের আমল বরবাদ হয়ে গেছে, এমন ঘোষণা দেওয়ার অনুমতিও দেয় না। পাঠকের জন্য থাকে শুধু একান্তে নিজেকে করার মতো প্রশ্ন। বিপদ কেটে গেলে, যখন কথা বলতে কোনো দাম লাগে না, আমার জিভ কি আমার কাজের চেয়ে বেশি দাবি করে? ভালো উত্তরের পথ আমাদের আয়াত খোলা রেখেছে। এর প্রতিশ্রুতি সেই মুমিনদের জন্য, যাদের কথা সোজা করার সুযোগ এখনো আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Does Daily Work Count Too?",
+          "bn": "দুনিয়ার কাজও কি এর মধ্যে?"
+        },
+        "p": [
+          {
+            "en": "Which deeds are meant? Ma'arif al-Qur'an relates that Shah 'Abdul-Qadir of Delhi translated the verse in a way that leads to a wide answer: the promise is not restricted to religious deeds, and what a person does in this world is included. It describes the one who gains it as someone who never lies, speaks with deliberation, deceives nobody and says nothing that would hurt. Such a person's deeds for the Hereafter come right, and worldly affairs turn for the better too.",
+            "bn": "কোন আমলের কথা বলা হচ্ছে? মাআরিফুল কুরআন জানায়, দিল্লির শাহ আব্দুল কাদির আয়াতটির এমন অনুবাদ করেছেন, যা থেকে বড় একটা উত্তর বেরিয়ে আসে। প্রতিশ্রুতিটা শুধু দ্বীনি আমলে আটকে নেই, দুনিয়ার কাজও এর ভেতরে পড়ে। কে এই প্রতিশ্রুতি পাবে, তার বর্ণনাও সেখানে আছে: যে কখনো মিথ্যা বলে না, ভেবেচিন্তে কথা বলে, কাউকে ঠকায় না, আর মনে আঘাত লাগে এমন কথা বলে না। এমন মানুষের আখিরাতের আমল ঠিক হয়ে যায়, দুনিয়ার কাজও ভালোর দিকে মোড় নেয়।"
+          },
+          {
+            "en": "A related promise uses the same verb. In 47:2 Allah removes the misdeeds of those who believe and do righteous deeds, and sets right their bal. At-Tabari reports Ibn 'Abbas (RA) explaining bal as their affair and Qatada as their state. As-Sa'di spreads it over their religion and their world, their hearts and their deeds. Al-Baghawi relates another saying of Ibn 'Abbas, that Allah guarded them all their lives, and explains that this mending comes back to their deeds, so that they do not disobey.",
+            "bn": "একই ক্রিয়া দিয়ে কাছাকাছি আরেকটি প্রতিশ্রুতি আছে ৪৭:২ আয়াতে। যারা ঈমান আনে ও নেক আমল করে, আল্লাহ তাদের মন্দ কাজ মুছে দেন, আর তাদের 'বাল' শুধরে দেন। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) বালের অর্থ বলেছেন তাদের বিষয়, আর কাতাদা বলেছেন তাদের অবস্থা। সা'দী একে ছড়িয়ে দেন তাদের দ্বীন ও দুনিয়ায়, অন্তর ও আমলে। বাগাভী ইবন আব্বাসের আরেকটি কথা আনেন: আল্লাহ সারা জীবন তাদের হেফাজত করেছেন। এর ব্যাখ্যা তিনি দেন এভাবে: এই শুধরানো ফিরে যায় তাদের আমলের দিকে, যাতে তারা নাফরমানি না করে।"
+          },
+          {
+            "en": "The wider reading should not be turned into a formula. None of the commentators read here says that an honest person will be paid in wealth, and a straight word can cost a sale, a friendship or a post. What the verse promises is that Allah will set the deeds right. When that is seen, and in what shape, is not stated. The believer is asked for the words and the fear of Allah behind them, and the outcome rests with Him.",
+            "bn": "তবে এই বড় অর্থকে কোনো সূত্র বানিয়ে ফেলা ঠিক হবে না। সৎ মানুষ টাকাপয়সায় প্রতিদান পাবে, এখানে পড়া কোনো মুফাসসির এমন কথা বলেননি। সোজা কথা বলতে গিয়ে বিক্রি হাতছাড়া হতে পারে, বন্ধুত্ব ভাঙতে পারে, পদও যেতে পারে। আয়াতের প্রতিশ্রুতি হলো, আল্লাহ আমল শুধরে দেবেন। সেটা কখন চোখে পড়বে, কী চেহারায় আসবে, তা বলা হয়নি। মুমিনের কাছে চাওয়া হয়েছে কথাটুকু, আর তার পেছনে আল্লাহর ভয়। ফল তাঁর হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sins That Would Have Ruined You",
+          "bn": "যে গুনাহ ধ্বংস ডেকে আনত"
+        },
+        "p": [
+          {
+            "en": "The second gift is forgiveness. At-Tabari explains it as pardon that reaches the penalty: He will pardon you your sins, and so will not punish you for them. Ibn Kathir's note about time, past sins forgiven and repentance inspired for later ones, is set out in the reflection on 33:70. Placed beside his reading of the first gift, it shows how close the two are. To be moved to repent is itself a righteous deed that a person has been enabled to do.",
+            "bn": "দ্বিতীয় উপহার মাগফিরাত। তাবারীর ব্যাখ্যায় এ এমন ক্ষমা, যা শাস্তিকেও সরিয়ে দেয়: তিনি তোমাদের গুনাহ মাফ করবেন, তাই সেগুলোর জন্য তোমাদের শাস্তি দেবেন না। সময় নিয়ে ইবন কাসীরের কথাটি, অর্থাৎ আগের গুনাহ মাফ আর পরের গুনাহের জন্য তওবার প্রেরণা, আছে ৩৩:৭০ আয়াতের আলোচনায়। প্রথম উপহার নিয়ে তাঁর ব্যাখ্যার পাশে একে রাখলে বোঝা যায়, দুটি কত কাছাকাছি। তওবার দিকে মন ফেরাও তো একটি নেক আমল, যার তাওফীক মানুষকে দেওয়া হয়েছে।"
+          },
+          {
+            "en": "As-Sa'di says why this gift is needed. Your sins, he writes, are the cause of your ruin. Then he gathers the promise together: by taqwa matters are put straight, and by it everything feared is driven away, and for this reason, he says, the verse goes on to speak of obedience and a great success. His sentence has two movements, putting right and keeping away. So has the promise. The deeds are mended, and the thing that would have destroyed their owner is taken off him.",
+            "bn": "এই উপহার কেন দরকার, সা'দী তা বলে দেন। তিনি লেখেন, গুনাহই তোমাদের ধ্বংসের কারণ। তারপর গোটা প্রতিশ্রুতিকে এক জায়গায় আনেন: তাকওয়ায় সব বিষয় সোজা হয়, আর তাকওয়াতেই সব আশঙ্কার জিনিস দূর হয়। তাঁর মতে এ কারণেই আয়াত এরপর আনুগত্য আর মহাসাফল্যের কথায় যায়। তাঁর বাক্যে দুটি দিক: ঠিক করা আর দূরে সরানো। প্রতিশ্রুতিতেও তাই। আমল শুধরে দেওয়া হয়, আর যা আমলের মালিককে ধ্বংস করত, তা তার উপর থেকে সরিয়ে নেওয়া হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From You to Whoever",
+          "bn": "'তোমরা' থেকে 'যে কেউ'"
+        },
+        "p": [
+          {
+            "en": "Now the address opens out. After the repeated for you, the verse says wa-man, and whoever: whoever obeys Allah and His Messenger has attained a great success. At-Tabari spells out the obeying. Such a person does what he was commanded, stops at what he was forbidden, and says what is straight. By naming speech again he ties this general sentence back to 33:70. Al-Qurtubi and the Muyassar keep to the broad line, obedience in what was commanded and what was forbidden.",
+            "bn": "এবার সম্বোধন ছড়িয়ে পড়ে। দুবার 'তোমাদের জন্য' বলার পর আয়াত বলে ওয়া মান, আর যে কেউ: যে আল্লাহ ও তাঁর রাসূলের আনুগত্য করে, সে মহাসাফল্য লাভ করেছে। আনুগত্য কী, তাবারী তা খুলে বলেন। যা আদেশ করা হয়েছে তা করে, যা নিষেধ করা হয়েছে তা থেকে থামে, আর সোজা কথা বলে। কথার প্রসঙ্গ আবার তুলে তিনি এই সাধারণ বাক্যকে ৩৩:৭০ আয়াতের সঙ্গে বেঁধে দেন। কুরতুবী ও মুয়াসসার থাকেন ব্যাপক অর্থে: আদেশ ও নিষেধ দুটিতেই আনুগত্য।"
+          },
+          {
+            "en": "What has such a person won? The greatest honour from Allah, says at-Tabari. All good, says al-Baghawi. Ibn Kathir says he is sheltered from the Fire and comes to lasting bliss. The Muyassar places that same greatest honour in this world and in the Hereafter. In 33:66 people in the Fire wish they had obeyed Allah and obeyed the Messenger; here, as the reflection on 33:66 notes, the same obedience can still be given. How often the Qur'an uses this closing phrase is counted in the reflection on 85:11.",
+            "bn": "এমন মানুষ কী পেল? তাবারী বলেন, আল্লাহর কাছ থেকে সবচেয়ে বড় সম্মান। বাগাভী বলেন, সব কল্যাণ। ইবন কাসীর বলেন, সে আগুন থেকে রক্ষা পায় আর পৌঁছে যায় চিরস্থায়ী নিয়ামতে। মুয়াসসার সেই সবচেয়ে বড় সম্মানকেই রাখে দুনিয়া ও আখিরাত দুই জায়গাতেই। ৩৩:৬৬ আয়াতে আগুনের মানুষেরা আফসোস করে, যদি আল্লাহকে মানতাম, যদি রাসূলকে মানতাম। সেই একই আনুগত্যের ডাক এখানে এমন সময়ে, যখন তা করার সুযোগ আছে। এই যোগসূত্রের কথা আছে ৩৩:৬৬ আয়াতের আলোচনায়। শেষের এই বাক্যাংশ কুরআনে কতবার এসেছে, সে হিসাব আছে ৮৫:১১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Recited Before a New Beginning",
+          "bn": "নতুন শুরুর আগে তিলাওয়াত"
+        },
+        "p": [
+          {
+            "en": "The verse also has a place in an address the Prophet ﷺ taught, the sermon of need, which the reflection on 4:1 says is recited at many marriage contracts. Abu Dawud (2118) and Ibn Majah (1892) relate it from 'Abdullah ibn Mas'ud (RA): praise of Allah, asking His help and forgiveness, the testimony of faith, then passages that command taqwa, the last of them 33:70 with this verse. Abu Dawud's narration mentions marriage and other occasions. Neither gives a grading there. In at-Tirmidhi's version (1105) three verses are recited, and Sufyan ath-Thawri names them, 33:70 among them. At-Tirmidhi calls it hasan and says both its routes are sound.",
+            "bn": "নবী ﷺ-এর শেখানো একটি খুতবাতেও এ আয়াতের জায়গা আছে। সেটি খুতবাতুল হাজাহ। ৪:১ আয়াতের আলোচনায় আছে, অনেক বিয়ের আকদে এটি পড়া হয়। আবু দাউদ (২১১৮) ও ইবন মাজাহ (১৮৯২) এটি বর্ণনা করেন আব্দুল্লাহ ইবন মাসউদ (রাঃ) থেকে: আল্লাহর প্রশংসা, তাঁর কাছে সাহায্য ও মাগফিরাত চাওয়া, শাহাদাতের সাক্ষ্য, তারপর তাকওয়ার আদেশ আছে এমন কয়েকটি আয়াত। সবশেষে ৩৩:৭০, তার সঙ্গে এ আয়াত। আবু দাউদের বর্ণনায় বিয়ে ও অন্যান্য উপলক্ষের উল্লেখ আছে। দুজনের কেউই সেখানে হাদীসটির মান বলেননি। তিরমিযীর (১১০৫) বর্ণনায় তিনটি আয়াত পড়ার কথা আছে। সুফিয়ান আস-সাওরী সেগুলোর নাম বলেছেন, তার মধ্যে ৩৩:৭০ আছে। তিরমিযী হাদীসটিকে হাসান বলেছেন, আর বলেছেন এর দুটি সূত্রই সহীহ।"
+          },
+          {
+            "en": "So a couple may hear this promise on the day their life together begins, when so much will depend on what they say to each other. It suits smaller beginnings too: a hard conversation, a report at work, an apology long delayed. The order is given. Fear Allah, make the sentence straight, and leave the mending to Him. Which of my deeds am I struggling to repair while the words around it are still bent? That may be the place to start today.",
+            "bn": "তাই নতুন সংসার শুরুর দিনেই স্বামী-স্ত্রী হয়তো এই প্রতিশ্রুতি শোনে। সামনের দিনগুলোর অনেক কিছুই তো নির্ভর করবে তারা একে অন্যকে কী বলে তার উপর। ছোট ছোট শুরুতেও এটি মানায়: একটা কঠিন আলাপ, অফিসের একটা প্রতিবেদন, অনেক দিন ফেলে রাখা ক্ষমা চাওয়া। ক্রমটা বলেই দেওয়া আছে। আল্লাহকে ভয় করুন, কথাটা সোজা করুন, শুধরে দেওয়ার ভার তাঁর উপর ছাড়ুন। আমার কোন আমলটা শুধরাতে গিয়ে হিমশিম খাচ্ছি, অথচ তাকে ঘিরে কথাগুলো এখনো বাঁকা? আজ শুরুটা হয়তো সেখান থেকেই।"
+          }
+        ]
+      }
+    ]
+  },
   "33:73": {
     "sections": [
       {

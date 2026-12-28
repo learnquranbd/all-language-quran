@@ -69103,6 +69103,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Set your heart, face and effort toward Allah's upright religion today, while beginning is still possible, because the Day that ends all beginnings cannot be turned back.",
     "lessonBn": "শুরু করার সুযোগ থাকতে আজই অন্তর, মুখ আর চেষ্টা আল্লাহর সোজা দ্বীনের দিকে ফেরান। যে দিন সব শুরুর সুযোগ শেষ করে দেবে, তাকে ফেরানো যাবে না।"
+  },
+  "33:71": {
+    "reflectionEn": "I keep a list of deeds I want repaired: the prayer that wanders, the temper at home, the work left half done. Usually I push at each of them in turn. This verse shows me another place to begin. The believers have just been told to fear Allah and to speak a straight word, and now comes the promise: He will set your deeds right for you, and forgive you your sins. The mending is His. What is asked of me is fear of Him and care over my next sentence. The verse does not say that honest words will never cost me anything. It says I am not left alone with my deeds. So before I try to fix everything, can I stop bending the truth?",
+    "reflectionBn": "নিজের যেসব আমল শুধরাতে চাই, তার একটা তালিকা আমার মনে থাকে: নামাজে মন ছুটে যাওয়া, ঘরে মেজাজ হারানো, আধাআধি করে ফেলে রাখা কাজ। সাধারণত একেকটার পেছনে আলাদা করে লেগে থাকি। এ আয়াত শুরু করার অন্য একটা জায়গা দেখায়। একটু আগেই মুমিনদের বলা হয়েছে আল্লাহকে ভয় করতে আর সোজা কথা বলতে। এবার এল প্রতিশ্রুতি: তিনি তোমাদের আমল শুধরে দেবেন, তোমাদের গুনাহ মাফ করে দেবেন। শুধরে দেওয়ার কাজটা তাঁর। আমার কাছে চাওয়া হয়েছে তাঁর ভয়, আর পরের কথাটায় একটু যত্ন। সৎ কথার জন্য কখনো কোনো দাম দিতে হবে না, আয়াত তা বলে না। বলে, নিজের আমল নিয়ে আমি একা পড়ে নেই। তাহলে সব ঠিক করতে নামার আগে সত্যকে বাঁকানোটা কি থামাতে পারি?",
+    "pointsEn": [
+      "Which deed have I been trying to repair for a long time, and what do my words around it sound like?",
+      "Where did I bend the truth this week, even slightly, to make things easier for myself?",
+      "When honesty costs me something, do I still trust Allah to set my deeds right?",
+      "Do I ask Allah to accept and guard my good deeds, or do I forget them once they are done?",
+      "Which command do I already know, and could obey today, before it becomes something I only wish I had done?"
+    ],
+    "pointsBn": [
+      "কোন আমলটা আমি অনেক দিন ধরে শুধরানোর চেষ্টা করছি? সেই আমলকে ঘিরে আমার কথাগুলো কেমন শোনায়?",
+      "এ সপ্তাহে নিজের সুবিধার জন্য কোথায় সত্যকে সামান্য হলেও বাঁকিয়েছি?",
+      "সৎ থাকতে গিয়ে যখন কিছু হারাই, তখনও কি ভরসা রাখি যে আল্লাহ আমার আমল শুধরে দেবেন?",
+      "নেক আমল কবুল হওয়ার আর নষ্ট না হওয়ার দোয়া কি করি, নাকি কাজ শেষ হলেই তা ভুলে যাই?",
+      "কোন আদেশটা আমার জানা আছে, আজই মানতে পারি, যাতে পরে শুধু আফসোস করতে না হয়?"
+    ],
+    "lessonEn": "Fear Allah and keep your words straight, trust Him to mend your deeds and forgive your sins, and look for success in obeying Him and His Messenger ﷺ.",
+    "lessonBn": "আল্লাহকে ভয় করুন, কথা সোজা রাখুন। আমল শুধরে দেওয়া আর গুনাহ মাফ করার ব্যাপারে তাঁর উপর ভরসা রাখুন, আর সাফল্য খুঁজুন তাঁর ও তাঁর রাসূল ﷺ-এর আনুগত্যে।"
   }
 };
 
