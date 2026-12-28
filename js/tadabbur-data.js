@@ -71483,6 +71483,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you call Allah to witness your sincerity, make sure your heart agrees with your tongue, and argue only for what you truly believe is right.",
     "lessonBn": "নিজের আন্তরিকতার পক্ষে আল্লাহকে সাক্ষী মানার আগে দেখে নিন মুখ আর মন এক আছে কি না। আর তর্ক করুন শুধু সেটুকুর জন্য, যা আপনি মন থেকে সত্য বলে জানেন।"
+  },
+  "46:9": {
+    "reflectionEn": "He is told to say two things most leaders would hide. I am not the first to bring this message, and I do not know what will be done with me or with you. Then comes the sentence that holds everything steady: I only follow what is revealed to me. He does not fill the gap with a guess, and the gap does not stop him. He was the most honoured of messengers ﷺ, and he left tomorrow with his Lord. I spend so much strength trying to read what is coming: the result, the reply, the diagnosis. What if that strength went into the next thing I already know Allah asks of me? Can I say I do not know, and still walk on?",
+    "reflectionBn": "তাঁকে এমন দুটি কথা বলতে বলা হলো, যা বেশির ভাগ নেতা লুকিয়ে রাখতেন। এই বার্তা নিয়ে আমিই প্রথম আসিনি। আর আমার সঙ্গে বা তোমাদের সঙ্গে কী করা হবে, আমি জানি না। তারপর আসে সেই কথা, যার উপর সব দাঁড়িয়ে আছে: আমার কাছে যা ওহী আসে, আমি শুধু তা-ই মেনে চলি। না-জানার জায়গাটা তিনি অনুমান দিয়ে ভরেন না, আবার তার জন্য থেমেও যান না। রাসূলদের মধ্যে সবচেয়ে সম্মানিত তিনি ﷺ, তবু আগামীকালটা রেখে দেন তাঁর রবের হাতে। অথচ আমি কত শক্তি খরচ করি সামনে কী আসছে তা আন্দাজ করতে: পরীক্ষার ফল, কারও উত্তর, ডাক্তারের রিপোর্ট। সেই শক্তিটুকু যদি এমন কাজে দিতাম, যা আল্লাহ আমার কাছে চান বলে আমি এখনই জানি? আমি কি 'জানি না' বলেও পথ চলতে পারি?",
+    "pointsEn": [
+      "What am I trying to guess about my future that I could leave with Allah today?",
+      "Which clear instruction from Allah am I putting off while I wait to feel certain about tomorrow?",
+      "When someone asks me something I do not know, do I say so, or do I cover it with a confident answer?",
+      "Have I ever announced where another person stands with Allah, in praise or in blame, as if I had been told?",
+      "Who walked this road before me, and what does it change to know I am not the first?"
+    ],
+    "pointsBn": [
+      "ভবিষ্যতের কোন বিষয়টা আমি আন্দাজ করার চেষ্টা করে যাচ্ছি, যা আজই আল্লাহর হাতে ছেড়ে দিতে পারি?",
+      "আগামীকাল নিয়ে নিশ্চিত হওয়ার অপেক্ষায় আল্লাহর কোন স্পষ্ট হুকুমটা আমি পিছিয়ে দিচ্ছি?",
+      "না-জানা কিছু কেউ জিজ্ঞেস করলে আমি কি সোজা বলে দিই যে জানি না, নাকি জোর গলার উত্তর দিয়ে তা ঢেকে ফেলি?",
+      "আল্লাহর কাছে কার অবস্থান কী, প্রশংসায় হোক বা নিন্দায়, আমি কি কখনো এমনভাবে বলে দিয়েছি যেন আমাকে জানানো হয়েছে?",
+      "এই পথে আমার আগে কারা হেঁটেছেন? আমিই প্রথম নই, এটা জানলে আমার কাছে কী বদলে যায়?"
+    ],
+    "lessonEn": "You are not asked to know tomorrow: follow what Allah has already made clear, admit honestly what you do not know, and leave every person's outcome to Him with hope.",
+    "lessonBn": "আগামীকাল জানার দায় আপনার নয়। আল্লাহ যা স্পষ্ট করে দিয়েছেন তা মেনে চলুন, যা জানেন না তা সৎভাবে স্বীকার করুন, আর প্রত্যেকের পরিণতি আশা নিয়ে আল্লাহর হাতে ছেড়ে দিন।"
   }
 };
 

@@ -903,6 +903,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "46:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "Many Came Before Him",
+          "bn": "তাঁর আগে এসেছেন অনেকে"
+        },
+        "p": [
+          {
+            "en": "Qul ma kuntu bid'an mina r-rusul: say, I am not something new among the messengers. In 46:8 the deniers said he had invented the Qur'an, and the reply goes on here. At-Tabari names the listeners as the idolaters of Quraysh and gives the sense: I was not the first messenger Allah sent to His creation; before me He had many, sent to communities before you. The word bid', he explains, is used of someone who is first in a matter. He carries this meaning from Ibn 'Abbas (RA), Mujahid and Qatadah.",
+            "bn": "কুল মা কুনতু বিদআম মিনার রুসুল: বলুন, রাসূলদের মধ্যে আমি নতুন কেউ নই। ৪৬:৮ আয়াতে অস্বীকারকারীরা বলেছিল, কুরআন তিনি নিজে বানিয়েছেন। সেই কথার জবাবই এখানে এগিয়ে চলেছে। তাবারী জানান, শ্রোতারা কুরাইশের মুশরিক। তিনি অর্থ করেন: আল্লাহ তাঁর সৃষ্টির কাছে যত রাসূল পাঠিয়েছেন, আমি তাঁদের প্রথম নই। আমার আগে তাঁর বহু রাসূল ছিলেন, তোমাদের আগের জাতিগুলোর কাছে তাঁরা এসেছেন। তাঁর ব্যাখ্যায় বিদ' বলা হয় তাকে, যে কোনো বিষয়ে প্রথম। এ অর্থ তিনি আনেন ইবন আব্বাস (রাঃ), মুজাহিদ ও কাতাদা থেকে।"
+          },
+          {
+            "en": "Ibn Kathir notes that at-Tabari and Ibn Abi Hatim relate no other meaning for the phrase, and he draws out its argument: I am not a thing without parallel, that you should find me strange and think it far-fetched that I was sent to you. As-Sa'di turns it into a question. Prophets and messengers have come before whose call agreed with mine, so on what ground do you reject my message? The reflection on 46:12 follows the line of messengers back to the Book of Musa (AS).",
+            "bn": "ইবন কাসীর বলেন, তাবারী ও ইবন আবী হাতিম এ কথার অন্য কোনো অর্থ বর্ণনা করেননি। তারপর তিনি যুক্তিটা খুলে দেখান: আমি এমন নজিরবিহীন কিছু নই যে আমাকে অচেনা মনে করবে, আর তোমাদের কাছে আমার আসাটাকে অসম্ভব ভাববে। সা'দী একে প্রশ্ন বানিয়ে দেন। আগেও নবী-রাসূল এসেছেন, তাঁদের দাওয়াত আর আমার দাওয়াত একই, তাহলে কোন যুক্তিতে আমার রিসালাত অস্বীকার করছ? ৪৬:১২-এর আলোচনা রাসূলদের এই ধারা ধরে পৌঁছে যায় মূসা (আঃ)-এর কিতাব পর্যন্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the News Came",
+          "bn": "সংবাদ আসার আগে"
+        },
+        "p": [
+          {
+            "en": "Wa ma adri ma yuf'alu bi wa la bikum: nor do I know what will be done with me or with you. At-Tabari says the interpreters differed here, and he sets out four answers. The first places the words in the Hereafter, before he ﷺ was informed: he was told to say this to those who believed in him, and then Allah made clear to him and to them their state there. Under it at-Tabari reports from Ibn 'Abbas (RA) that Allah sent down 48:2 after this, and from Qatadah that the Messenger ﷺ afterwards came to know what would be done with him.",
+            "bn": "ওয়া মা আদরী মা ইউফআলু বী ওয়া লা বিকুম: আর আমার সঙ্গে ও তোমাদের সঙ্গে কী করা হবে, আমি জানি না। তাবারী বলেন, এখানে ব্যাখ্যাকারীদের মতভেদ আছে, তারপর চারটি উত্তর সাজান। প্রথম উত্তরে কথাটা আখিরাত নিয়ে, আর তা নবী ﷺ-কে জানানোর আগের। যাঁরা তাঁর উপর ঈমান এনেছেন, তাঁদের এ কথা বলতে তাঁকে আদেশ করা হয়েছিল, পরে আল্লাহ সেখানে তাঁর ও তাঁদের অবস্থা স্পষ্ট করে দেন। এ মতের নিচে তাবারী ইবন আব্বাস (রাঃ) থেকে আনেন যে এরপর আল্লাহ ৪৮:২ নাযিল করেন, আর কাতাদা থেকে আনেন যে রাসূল ﷺ পরে জেনেছিলেন তাঁর সঙ্গে কী করা হবে।"
+          },
+          {
+            "en": "He adds a joint report from 'Ikrimah and al-Hasan al-Basri. Al-Baghawi's list of holders is Anas (RA), Qatadah, al-Hasan and 'Ikrimah; al-Qurtubi's also has Ibn 'Abbas (RA) and ad-Dahhak. Some of them say that 48:2 abrogated the sentence, while al-Qurtubi holds that it is not abrogated, since it is a report. In the joint report the believers congratulate the Prophet ﷺ and ask what there is for them. The reflection on 48:4 tells of that question, and the one on 48:2 of the gift.",
+            "bn": "এর সঙ্গে তিনি যোগ করেন ইকরিমা ও হাসান বসরীর যৌথ বর্ণনা। বাগাভীর তালিকায় এ মতের লোক আনাস (রাঃ), কাতাদা, হাসান ও ইকরিমা। কুরতুবীর তালিকায় আরও আছেন ইবন আব্বাস (রাঃ) ও দাহহাক। তাঁদের কেউ কেউ বলেন, ৪৮:২ এ কথাকে মানসূখ করেছে, আর কুরতুবীর মতে এটি মানসূখ নয়, কারণ এটি একটি খবর। যৌথ বর্ণনাটিতে মুমিনরা নবী ﷺ-কে মোবারকবাদ জানিয়ে জিজ্ঞেস করেন, তাঁদের জন্য কী আছে। সেই প্রশ্নের কথা আছে ৪৮:৪-এর আলোচনায়, আর দানটির কথা ৪৮:২-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What This World Might Bring",
+          "bn": "দুনিয়ায় সামনে কী আছে"
+        },
+        "p": [
+          {
+            "en": "The second answer keeps the words inside this life. At-Tabari reports it from al-Hasan through Abu Bakr al-Hudhali, so al-Hasan's name stands in reports of both views. He begins with emphasis: as for the Hereafter, Allah forbid! He knew that he was in the Garden when his covenant was taken among the messengers. The words speak, al-Hasan says, of this world: would he be driven out as prophets before him were driven out, or killed as prophets before him were killed?",
+            "bn": "দ্বিতীয় উত্তরে কথাটা এই দুনিয়া নিয়ে। তাবারী এটি আনেন আবু বকর হুযালীর সূত্রে হাসান থেকে। তাই দুই মতের বর্ণনাতেই হাসানের নাম আছে। তিনি শুরু করেন জোর দিয়ে: আখিরাতের কথা যদি বলো, আল্লাহর পানাহ! রাসূলদের মধ্যে যখন তাঁর অঙ্গীকার নেওয়া হয়, তখন থেকেই তিনি জানতেন যে তিনি জান্নাতে। হাসান বলেন, কথাটা দুনিয়ার ব্যাপারে: আগের নবীদের যেমন দেশছাড়া করা হয়েছে, তাঁকেও কি তেমনি বের করে দেওয়া হবে? নাকি আগের নবীদের মতো তাঁকেও হত্যা করা হবে?"
+          },
+          {
+            "en": "Or with you: al-Hasan fills that in too. Would they be a community that denied or believed, pelted with stones from the sky or swallowed by the earth? Then, he says, answers came. 17:60 told him that his Lord had encompassed the people, and he knew he would not be killed. 48:28 told him that his religion would be made to prevail. 8:33 told him that Allah would not punish them while he was among them, nor while they sought forgiveness.",
+            "bn": "'তোমাদের সঙ্গে' কথাটাও হাসান খুলে বলেন। তারা কি অস্বীকারকারী উম্মত হবে, নাকি বিশ্বাসী? আকাশ থেকে তাদের উপর পাথর পড়বে, নাকি মাটি তাদের গিলে নেবে? তারপর, তিনি বলেন, একে একে জবাব এলো। ১৭:৬০ আয়াতে জানলেন, তাঁর রব মানুষকে ঘিরে রেখেছেন, তখন তিনি বুঝলেন তাঁকে হত্যা করা হবে না। ৪৮:২৮ জানাল, তাঁর দ্বীনকে বিজয়ী করা হবে। ৮:৩৩ জানাল, তিনি তাদের মাঝে থাকতে আল্লাহ তাদের আযাব দেবেন না, আর তারা ইস্তিগফার করতে থাকলেও দেবেন না।"
+          },
+          {
+            "en": "Al-Baghawi gives a similar reading from as-Suddi. The Muyassar settles on it in two words, fi ad-dunya, in this world. Al-Qurtubi quotes an-Nahhas, who calls al-Hasan's view the soundest and best and brings it down to ordinary days: sickness and health, cheap prices and dear, wealth and poverty. An-Nahhas sets 7:188 beside it, and that verse has a reflection of its own.",
+            "bn": "বাগাভী সুদ্দী থেকে কাছাকাছি একটি ব্যাখ্যা আনেন। মুয়াসসার মাত্র দুটি শব্দে এ মত নেয়: ফিদ দুনিয়া, দুনিয়ায়। কুরতুবী নাহহাসের কথা আনেন। তাঁর চোখে হাসানের মতই সবচেয়ে সঠিক ও সুন্দর। নাহহাস একে নামিয়ে আনেন রোজকার জীবনে: অসুখ ও সুস্থতা, সস্তা ও চড়া দাম, সচ্ছলতা ও অভাব। এর পাশে তিনি রাখেন ৭:১৮৮ আয়াত, যার আলাদা আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighed by Who Is Addressed",
+          "bn": "কাকে বলা, সেই বিচারে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari states his own preference openly: the view nearest to being right, and most like what the revelation points to, is al-Hasan's. His reason is the company the sentence keeps. From the opening of the surah to this verse, he says, the speech addresses the idolaters, tells about them, rebukes them and argues against them for the Prophet ﷺ. Had he told them that he did not know his state in the Hereafter, they would have asked why they should follow him at all.",
+            "bn": "তাবারী নিজের পছন্দ খোলাখুলি বলেন: সবচেয়ে সঠিক মত, আর ওহীর ইঙ্গিতের সঙ্গে যা সবচেয়ে বেশি মেলে, তা হাসানের এই মতটিই। তাঁর যুক্তি কথাটার আশপাশ দেখে। সূরার শুরু থেকে এ আয়াত পর্যন্ত কথা চলছে মুশরিকদের সঙ্গে বা তাদের নিয়ে। তাতে আছে তাদের প্রতি তিরস্কার, আর নবী ﷺ-এর পক্ষে তাদের বিরুদ্ধে যুক্তি। তিনি যদি তাদের বলতেন যে আখিরাতে নিজের অবস্থা তাঁর জানা নেই, তারা বলত, তাহলে আপনার পেছনে চলব কেন?"
+          },
+          {
+            "en": "Ibn Kathir reports that Ibn Jarir relied on this view and allowed no other. He adds that it is without doubt what befits the Prophet ﷺ, who was certain about the Hereafter: he and those who followed him would go to the Garden. Al-Qurtubi likewise calls al-Hasan's reading sound. The first view keeps its own named holders, and at-Tabari sets them down with their chains. These judgements are theirs; this article adds none.",
+            "bn": "ইবন কাসীর জানান, ইবন জারীর এ মতের উপরই ভর করেছেন, অন্য কোনো মত জায়েয মনে করেননি। তিনি যোগ করেন, নিঃসন্দেহে এটাই নবী ﷺ-এর শানের উপযুক্ত। কারণ আখিরাত নিয়ে তিনি নিশ্চিত ছিলেন, তিনি আর তাঁর অনুসারীরা জান্নাতে যাবেন। কুরতুবীও হাসানের ব্যাখ্যাকে সঠিক বলেন। তবে প্রথম মতেরও নিজস্ব লোক আছেন, আর তাবারী সনদসহ তাঁদের কথা লিখে রেখেছেন। এই বিচারগুলো তাঁদেরই। এ লেখা নিজে থেকে কোনো রায় যোগ করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Commands Not Yet Sent Down",
+          "bn": "যে হুকুম তখনো নামেনি"
+        },
+        "p": [
+          {
+            "en": "The third answer in at-Tabari's list carries no name. It moves from events to duties: I do not know what will be made obligatory for me and for you, or what ruling will come down. Ibn Kathir supplies a holder. Ad-Dahhak explained the words as: I do not know what I shall be commanded and what I shall be forbidden after this. The fourth, also unnamed, is that he ﷺ was told to say this about a matter he was awaiting from Allah, something other than reward and punishment.",
+            "bn": "তাবারীর তালিকায় তৃতীয় উত্তরের সঙ্গে কোনো নাম নেই। এখানে কথাটা ঘটনা থেকে সরে আসে দায়িত্বে: আমার আর তোমাদের উপর কী ফরয করা হবে, কোন বিধান নামবে, আমি জানি না। ইবন কাসীর এ মতের একজনের নাম দেন। দাহহাকের ব্যাখ্যা ছিল: এরপর আমাকে কী আদেশ করা হবে আর কী নিষেধ করা হবে, তা আমি জানি না। চতুর্থ উত্তরও নামহীন: নবী ﷺ-কে এ কথা বলতে বলা হয়েছিল এমন এক বিষয়ে, যার জন্য তিনি আল্লাহর দিকে চেয়ে অপেক্ষা করছিলেন, আর তা সওয়াব বা শাস্তির বিষয় নয়।"
+          },
+          {
+            "en": "Al-Baghawi and al-Qurtubi also relay, in the name of Ibn 'Abbas (RA) and without any grading, a report about a dream of a land to migrate to; it is only mentioned here. As-Sa'di enters none of these questions. He hears in the sentence the voice of a servant: I am only a human being, nothing of the matter is in my hand; Allah disposes of me and of you, and He judges over me and over you.",
+            "bn": "বাগাভী ও কুরতুবী ইবন আব্বাস (রাঃ)-এর নামে আরও একটি বর্ণনা আনেন: হিজরতের এক ভূমি নিয়ে দেখা স্বপ্ন। তাঁরা এর কোনো মান উল্লেখ করেননি, তাই এখানে শুধু উল্লেখটুকুই থাকল। সা'দী এসব প্রশ্নে যান না। তিনি এ কথায় শোনেন এক বান্দার কণ্ঠ: আমি তো কেবল একজন মানুষ, কোনো কিছুই আমার হাতে নেই। আমার আর তোমাদের সব ব্যাপার চালান আল্লাহ, আমার আর তোমাদের উপর ফয়সালাও তাঁরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Umm al-'Ala's Testimony",
+          "bn": "উম্মুল আলার সাক্ষ্য"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi, al-Qurtubi and Ibn Kathir bring one narration to this verse; none of them says the verse came down about it. 'Uthman ibn Maz'un (RA), an emigrant, was lodged with the family of Umm al-'Ala' (RA), a woman of the Ansar, and there he fell ill and died. She testified over him that Allah had honoured him. The Prophet ﷺ asked her how she knew, hoped for good for him, and said that even as Allah's Messenger he did not know what would be done. The reflection on 15:99 gives the words from Sahih al-Bukhari (1243).",
+            "bn": "বাগাভী, কুরতুবী আর ইবন কাসীর এ আয়াতে একটি হাদীস আনেন। তবে আয়াতটি সে ঘটনায় নাযিল হয়েছে, এমন কথা তাঁদের কেউ বলেন না। মুহাজির উসমান ইবন মাযঊন (রাঃ)-এর থাকার ব্যবস্থা হয়েছিল আনসারদের একজন নারী উম্মুল আলা (রাঃ)-এর পরিবারে। সেখানেই তিনি অসুস্থ হয়ে ইন্তেকাল করেন। উম্মুল আলা তাঁর জন্য সাক্ষ্য দিলেন, আল্লাহ তাঁকে সম্মানিত করেছেন। নবী ﷺ জানতে চাইলেন, তিনি কী করে জানলেন। তারপর উসমানের জন্য কল্যাণের আশা করলেন, আর বললেন, আল্লাহর রাসূল হয়েও তিনি জানেন না কী করা হবে। সহীহ বুখারী (১২৪৩) থেকে কথাগুলো উদ্ধৃত আছে ১৫:৯৯-এর আলোচনায়।"
+          },
+          {
+            "en": "His closing words come down in more than one form, some with me, some with him, meaning 'Uthman, and al-Qurtubi and Ibn Kathir prefer the second. In another narration of al-Bukhari (7018), Umm al-'Ala' later saw in a dream a flowing spring for 'Uthman, and the Prophet ﷺ told her that it was his deeds. So nothing here lowers 'Uthman (RA). What was stopped was a verdict given on Allah's behalf, however loving. Ibn Kathir draws the rule that no particular person is declared to be in the Garden except those the Lawgiver has named, among whom he counts the ten, Ibn Salam, Bilal and Ja'far.",
+            "bn": "তাঁর শেষ কথাটি একাধিক রূপে এসেছে, কোথাও 'আমার সঙ্গে', কোথাও 'তাঁর সঙ্গে', মানে উসমানের সঙ্গে, আর কুরতুবী ও ইবন কাসীর দ্বিতীয়টিকেই অগ্রাধিকার দেন। বুখারীর আরেক বর্ণনায় (৭০১৮) উম্মুল আলা পরে স্বপ্নে দেখেন, উসমানের জন্য একটি ঝরনা বয়ে চলেছে। নবী ﷺ তাঁকে বলেন, ওটা তাঁর আমল। তাই এতে উসমান (রাঃ)-এর মর্যাদা একটুও কমে না। থামানো হয়েছে কেবল আল্লাহর হয়ে রায় দেওয়াকে, তা ভালোবাসা থেকে হলেও। ইবন কাসীর এখান থেকে নিয়ম বের করেন: শরীয়ত যাঁদের নাম বলে দিয়েছে, তাঁরা ছাড়া নির্দিষ্ট কাউকে জান্নাতি বলে ঘোষণা করা যায় না। সেই নামের মধ্যে তিনি গোনেন দশজন সাহাবী, ইবন সালাম, বিলাল ও জাফরকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told, Not Guessed",
+          "bn": "অনুমান নয়, ওহী"
+        },
+        "p": [
+          {
+            "en": "In attabi'u illa ma yuha ilayya: I only follow what is revealed to me. At-Tabari reads it broadly: in what I command you and in whatever I do, I follow nothing but Allah's revelation to me. The Muyassar says the same. Al-Baghawi puts it as: I follow nothing but the Qur'an, and I invent nothing from myself. He ﷺ delivers what he is given and says openly where it stops.",
+            "bn": "ইন আত্তাবিউ ইল্লা মা ইউহা ইলাইয়্যা: আমার কাছে যা ওহী করা হয়, আমি শুধু তারই অনুসরণ করি। তাবারী একে ব্যাপক অর্থে নেন: তোমাদের যা আদেশ করি আর নিজে যা-ই করি, সবকিছুতে আমি কেবল আমার কাছে আসা আল্লাহর ওহী মেনে চলি। মুয়াসসারও তাই বলে। বাগাভীর ভাষায়: আমি কুরআন ছাড়া কিছুর অনুসরণ করি না, নিজের থেকে কিছু বানাই না। তিনি ﷺ যা পেয়েছেন তা পৌঁছে দেন, আর কোথায় গিয়ে তা থামে, সেটাও খোলাখুলি বলেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an joins this clause to the previous sentence as an exception: I do not know anything except what is revealed to me. It takes the gist from ad-Dahhak and lets it cover this world and the Hereafter, himself, the believers and the deniers. For the unseen news that revelation did bring him it cites 11:49. Those who limit the sentence to this world, it suggests, have probably not taken the clause as an exception.",
+            "bn": "মাআরিফুল কুরআন এ অংশকে আগের কথার ব্যতিক্রম হিসেবে জোড়ে: আমার কাছে যা ওহী করা হয়, তা ছাড়া আমি কিছু জানি না। মূল কথাটা সে নেয় দাহহাক থেকে। তাতে দুনিয়া ও আখিরাত, তিনি নিজে, মুমিন ও অস্বীকারকারী, সবই পড়ে। ওহী গায়েবের যে খবর তাঁকে এনে দিয়েছে, তার জন্য সে আনে ১১:৪৯ আয়াত। যাঁরা কথাটাকে শুধু দুনিয়ায় সীমিত রাখেন, তার মতে তাঁরা সম্ভবত অংশটিকে ব্যতিক্রম হিসেবে ধরেননি।"
+          },
+          {
+            "en": "The same commentary adds a point of manners. Respect for him ﷺ asks us to say, rather than that he did not know the unseen, that Allah gave him a vast knowledge of unseen matters such as no other prophet was given. How he laid no claim to the unseen is treated at length in the reflections on 6:50 and 7:188; claiming no more than he was given is part of his truthfulness.",
+            "bn": "একই তাফসীর এখানে আদবের একটা কথা যোগ করে। নবী ﷺ-এর সম্মানের দাবি, আমরা এভাবে বলব না যে তিনি গায়েব জানতেন না। বরং বলব, আল্লাহ তাঁকে গায়েবের বিষয়ে এত বিপুল জ্ঞান দিয়েছেন, যা আর কোনো নবীকে দেননি। গায়েব জানার দাবি না করার প্রসঙ্গটি বিস্তারিত আছে ৬:৫০ ও ৭:১৮৮-এর আলোচনায়। যতটুকু পেয়েছেন তার বেশি দাবি না করাটা তাঁর সত্যবাদিতারই অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Share of the Work",
+          "bn": "তাঁর কাজ কতটুকু"
+        },
+        "p": [
+          {
+            "en": "Wa ma ana illa nadhirun mubin: and I am only a clear warner. At-Tabari paraphrases: I warn you of Allah's punishment for your disbelief in Him, and I have made that warning plain and shown you openly a call that holds your own good. As-Sa'di finishes the thought: accept my message, and that is your good fortune in this world and the next; turn it back, and your reckoning is with Allah. Whoever has warned has discharged his duty.",
+            "bn": "ওয়া মা আনা ইল্লা নাযীরুম মুবীন: আর আমি তো কেবল এক স্পষ্ট সতর্ককারী। তাবারী অর্থ করেন: আল্লাহকে অস্বীকার করার শাস্তি নিয়ে আমি তোমাদের সতর্ক করছি। সেই সতর্কবাণী আমি পরিষ্কার করে দিয়েছি, আর যে ডাকে তোমাদেরই কল্যাণ তা খোলাখুলি দেখিয়েছি। সা'দী কথাটা শেষ করেন: আমার বার্তা মেনে নিলে দুনিয়া ও আখিরাতে সেটা তোমাদেরই সৌভাগ্য। আর ফিরিয়ে দিলে তোমাদের হিসাব আল্লাহর কাছে। যে সতর্ক করেছে, সে তার দায়িত্ব আদায় করেছে।"
+          },
+          {
+            "en": "He was told to say this to the idolaters of Quraysh, as at-Tabari names them, in the argument this surah holds with them. The verse describes that exchange and licenses nothing against any living person or community. He ﷺ, with the best claim of all to be heard, left his listeners' end with Allah. The next verse, 46:10, turns to the same listeners and asks them to consider a witness.",
+            "bn": "তাবারীর ভাষায় কুরাইশের মুশরিকদের এ কথা বলতে তাঁকে আদেশ করা হয়েছিল, এই সূরায় তাদের সঙ্গে চলা যুক্তিতর্কের ভেতরে। আয়াতটি সেই কথোপকথনের বর্ণনা দেয়। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। তাঁর ﷺ কথা শোনার দাবি ছিল সবচেয়ে বেশি, তবু শ্রোতাদের পরিণতি তিনি আল্লাহর হাতেই ছেড়ে দিয়েছেন। পরের আয়াত ৪৬:১০ একই শ্রোতাদের এক সাক্ষীর কথা ভেবে দেখতে বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Walking Without a Forecast",
+          "bn": "আগাম খবর ছাড়া পথচলা"
+        },
+        "p": [
+          {
+            "en": "For a reader the verse is a relief and a restraint. We do not know what this year will do with us, and nobody has asked us to know. It leaves no room for fortune-tellers, horoscopes or confident announcements about someone else's end; the reflection on 31:34 treats that closed door. Beside I do not know stands I follow, and that half can be done today: the next prayer, the next honest word, the debt that is due.",
+            "bn": "পাঠকের জন্য আয়াতটি একদিকে স্বস্তি, অন্যদিকে লাগাম। এ বছর আমাদের সঙ্গে কী হবে, আমরা জানি না, আর তা জানতে কেউ আমাদের বলেওনি। গণক, রাশিফল কিংবা অন্যের পরিণতি নিয়ে জোর গলার ঘোষণা, কিছুরই জায়গা এখানে নেই। সেই বন্ধ দরজার কথা আছে ৩১:৩৪-এর আলোচনায়। 'আমি জানি না' কথাটার পাশেই আছে 'আমি অনুসরণ করি', আর এই অংশটা আজই করা যায়: সামনের নামায, একটা সত্য কথা, যে ঋণ শোধ করার সময় হয়েছে।"
+          },
+          {
+            "en": "The verse can be carried into a hard week. Others have stood where I stand. I do not know how this will turn out, and I can say so without shame, because the most honoured of messengers ﷺ was taught to say it. I will follow what has been made clear to me. And over those we have lost, we can do what he did at 'Uthman's side: hope for all good from Allah, and leave the rest with Him.",
+            "bn": "কঠিন একটা সপ্তাহেও আয়াতটি সঙ্গে রাখা যায়। আমি যেখানে দাঁড়িয়ে, সেখানে আগেও মানুষ দাঁড়িয়েছে। এর শেষ কী হবে আমি জানি না, আর তা বলতে লজ্জা নেই, কারণ সবচেয়ে সম্মানিত রাসূলকেই ﷺ এ কথা বলতে শেখানো হয়েছে। যা আমার কাছে স্পষ্ট, আমি তা মেনে চলব। আর যাঁদের আমরা হারিয়েছি, তাঁদের বেলায় করতে পারি তা-ই, যা তিনি করেছিলেন উসমান (রাঃ)-এর পাশে: আল্লাহর কাছে সব কল্যাণের আশা রাখা, বাকিটা তাঁর হাতে ছেড়ে দেওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "46:10": {
     "sections": [
       {
