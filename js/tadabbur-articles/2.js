@@ -16711,6 +16711,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:171": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Herdsman Raises His Voice",
+          "bn": "রাখাল যখন গলা তোলে"
+        },
+        "p": [
+          {
+            "en": "The verse before this one records an answer: rather, we follow what we found our fathers upon. 2:171 steps back and draws a picture of the people who gave it. Wa-mathalu alladhina kafaru ka-mathali alladhi yan'iqu bima la yasma'u illa du'a'an wa-nida'a: the likeness of those who disbelieve is as the likeness of one who calls out to what hears nothing but a call and a cry. As-Sa'di explains the link: Allah had shown how they turned away what the messengers brought by copying others, and now He tells what they are like when called to faith.",
+            "bn": "আগের আয়াতে একটা জবাব শোনা গিয়েছিল: বরং আমরা তারই অনুসরণ করি, যার উপর বাপ-দাদাদের পেয়েছি। ২:১৭১ একটু সরে দাঁড়িয়ে সেই জবাবদাতাদের ছবি আঁকে। ওয়া মাসালুল্লাযীনা কাফারূ কামাসালিল্লাযী ইয়ান'ইকু বিমা লা ইয়াসমাউ ইল্লা দু'আআন ওয়া নিদাআ: যারা কুফরি করেছে তাদের উদাহরণ সেই ব্যক্তির মতো, যে এমন কিছুকে ডাকে, যা ডাক আর হাঁক ছাড়া কিছুই শোনে না। যোগসূত্রটা ধরিয়ে দেন সা'দী। রাসূলদের আনা কথা তারা অন্যের দেখাদেখি ফিরিয়ে দিয়েছিল, আল্লাহ তা দেখিয়েছেন। এবার জানালেন, কেউ ঈমানের দিকে ডাকলে তাদের অবস্থা কেমন হয়।"
+          },
+          {
+            "en": "The picture hangs on one verb. Na'aqa is what a herdsman does with his voice: al-Qurtubi explains it as shouting at sheep to drive them, al-Baghawi as the herdsman's voice to his flock, and at-Tabari as sounding out to them. So the scene has two parties, a person with something to say and a creature that hears him. Which of the two are the disbelievers? The commentators divided over that. Whose fathers were meant, and what following them involved, is told in the reflection on 2:170.",
+            "bn": "পুরো ছবিটা দাঁড়িয়ে আছে একটি ক্রিয়ার উপর। না'আকা হলো রাখালের গলার কাজ। কুরতুবী বলেন, ভেড়ার পাল হাঁকাতে চিৎকার করা। বাগাভী বলেন, পালের দিকে রাখালের আওয়াজ। তাবারী বলেন, তাদের উদ্দেশে শব্দ করা। দৃশ্যে তাই দুই পক্ষ। একজনের কিছু বলার আছে, আর একটি প্রাণী তার গলা শুনছে। কাফিররা এ দুইয়ের কোনটি? তাফসীরকারেরা এখানে ভাগ হয়ে গেছেন। কাদের বাপ-দাদার কথা হচ্ছিল, তাদের অনুসরণ মানে কী, সে কথা আছে ২:১৭০ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Voice Heard, Words Missed",
+          "bn": "গলা চেনা, কথা অচেনা"
+        },
+        "p": [
+          {
+            "en": "In the first reading, the disbeliever is being called. In how little he understands from Allah of what is recited to him, at-Tabari writes, and how poorly he receives the call to Allah's oneness, he is like an animal that hears the voice and does not grasp what is said to it. At-Tabari relates this from Ibn 'Abbas (RA), 'Ikrimah, Mujahid, Qatadah, ar-Rabi', 'Ata' and as-Suddi. Ibn Kathir's list adds Abu al-'Aliyah, al-Hasan and 'Ata' al-Khurasani, and al-Qurtubi's adds Sibawayh, al-Farra' and az-Zajjaj.",
+            "bn": "প্রথম ব্যাখ্যায় কাফির হলো সে, যাকে ডাকা হচ্ছে। তাবারী লেখেন, তার সামনে যা তিলাওয়াত হয়, আল্লাহর সেই কথা সে বোঝে খুব কম, আর তাওহীদের ডাক গ্রহণ করে খুব খারাপভাবে। এ জায়গায় সে সেই পশুর মতো, যে আওয়াজ শোনে কিন্তু তাকে কী বলা হলো তা ধরতে পারে না। তাবারী মতটি বর্ণনা করেন ইবন আব্বাস (রাঃ), ইকরিমা, মুজাহিদ, কাতাদা, রাবী, আতা ও সুদ্দী থেকে। ইবন কাসীরের তালিকায় আরও আছেন আবুল আলিয়া, হাসান ও আতা আল-খুরাসানী। কুরতুবীর তালিকায় বাড়তি আছেন সীবাওয়াইহ, ফাররা ও যাজ্জাজ।"
+          },
+          {
+            "en": "One of the reports at-Tabari gives from Ibn 'Abbas brings the scene close. Say eat to a camel, a donkey or a sheep, and it does not know what you are saying; it only hears your voice. So it is, the report continues, when you tell the disbeliever to do good, forbid him a wrong or counsel him. Qatadah says the animal has no idea what was meant. For al-Qurtubi the herdsman's part belongs to the Prophet ﷺ, who admonishes them and invites them; al-Muyassar speaks of whoever calls them to guidance and faith.",
+            "bn": "ইবন আব্বাস থেকে তাবারীর আনা একটি বর্ণনায় দৃশ্যটা খুব চেনা লাগে। উট, গাধা বা ভেড়াকে বলুন, 'খাও'। কী বললেন সে জানে না, শুধু আপনার গলা শোনে। বর্ণনাটি এরপর বলে, কাফিরকে ভালো কাজের কথা বললে, মন্দ থেকে মানা করলে বা উপদেশ দিলেও তা-ই হয়। কাতাদা বলেন, আওয়াজটা দিয়ে কী বোঝানো হলো, পশুটির তা জানা নেই। কুরতুবীর কাছে রাখালের জায়গায় আছেন নবী ﷺ, যিনি তাদের উপদেশ দেন, দাওয়াত দেন। মুয়াসসার বলে সেই আহ্বানকারীর কথা, যিনি তাদের হিদায়াত ও ঈমানের দিকে ডাকেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Likeness Leaves Unsaid",
+          "bn": "উপমায় যেটুকু উহ্য"
+        },
+        "p": [
+          {
+            "en": "Here the wording needs a second look. It places those who disbelieve right beside the caller, while the first reading wants them beside the flock. Al-Qurtubi quotes Sibawayh on this very point: they were not likened to the caller, only to what is called. Al-Qurtubi then writes the thought out in full: you, Muhammad, and those who disbelieve are like a caller and the animals he calls, which do not understand. Part was left out because the meaning points to it, and he calls this the height of concision.",
+            "bn": "এখানে শব্দগুলো আরেকবার দেখতে হয়। আয়াতে কাফিরদের কথা এসেছে ঠিক যে ডাকে তার পাশে, অথচ প্রথম ব্যাখ্যায় তাদের থাকার কথা পালের পাশে। এ নিয়েই কুরতুবী সীবাওয়াইহের কথা আনেন: যে ডাকে তার সঙ্গে তাদের তুলনা হয়নি, তুলনা হয়েছে যাকে ডাকা হয় তার সঙ্গে। তারপর কুরতুবী পুরো কথাটা খুলে লেখেন: হে মুহাম্মাদ, আপনি আর এই কাফিররা হলেন সেই ব্যক্তি আর তার ডাকা পশুগুলোর মতো, যারা বোঝে না। অর্থ থেকেই ধরা যায় বলে কিছুটা উহ্য রাখা হয়েছে। তাঁর ভাষায় এ হলো সংক্ষেপের চূড়ান্ত।"
+          },
+          {
+            "en": "At-Tabari offers two ways to fill the gap. In the first, the act of admonishing is unsaid: admonishing the disbelievers is like a herdsman calling his flock. So people say, honour him with the honour of the ruler, meaning as you would honour the ruler. In the second, the words are fixed to the caller though the meaning belongs to the called. The Arabs say, show the trough to the she-camel, when it is the camel that is shown to the trough. Al-Baghawi's example is, so-and-so fears you like the fear of the lion, meaning as he fears a lion.",
+            "bn": "ফাঁকটা পূরণের দুটি পথ দেখান তাবারী। এক, উপদেশ দেওয়ার কথাটা উহ্য আছে। কাফিরদের উপদেশ দেওয়া যেন রাখালের পাল ডাকা। তিনি বলেন, লোকে এভাবেই বলে, তাকে সুলতানের সম্মান দিয়ো। বোঝায়, সুলতানকে যেমন সম্মান করো তেমন। দুই, শব্দ বসেছে আহ্বানকারীর সঙ্গে, কিন্তু অর্থটা যাকে ডাকা হচ্ছে তার। আরবরা বলে, হাউজটাকে উটনীর সামনে আনো। আসলে আনা হয় উটনীকেই, হাউজের সামনে। বাগাভীর উদাহরণ: অমুক তোমাকে ভয় পায় সিংহের ভয়ের মতো, মানে সিংহকে যেমন ভয় পায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shouting Into the Mountains",
+          "bn": "পাহাড়ের ফাঁকে এক চিৎকার"
+        },
+        "p": [
+          {
+            "en": "The second reading turns the picture round. Now the disbelievers do the calling, and what they call upon are their idols, which neither hear nor understand. At-Tabari gives this from Ibn Zayd. A man shouts in the hollow of the mountains and a voice comes back to him, which the Arabs call as-sada, the echo. Their gods are to them like whatever answers him with that sound, and it does him no good. In al-Qurtubi's version the shout comes in the depth of the night. Here it is the caller who hears nothing but a call and a cry, both his own.",
+            "bn": "দ্বিতীয় ব্যাখ্যা ছবিটাকে উল্টে দেয়। এবার ডাকছে কাফিররা নিজেরাই, আর ডাকছে তাদের মূর্তিগুলোকে, যারা শোনেও না, বোঝেও না। তাবারী এটি আনেন ইবন যায়দ থেকে। পাহাড়ের ভেতরে দাঁড়িয়ে একজন চিৎকার করে, আর একটা আওয়াজ তার কাছে ফিরে আসে। আরবরা একে বলে সাদা, প্রতিধ্বনি। ওই আওয়াজ দিয়ে যা তাকে জবাব দেয়, তাদের উপাস্যরা তাদের কাছে তেমনই, তাতে তার কোনো লাভ নেই। কুরতুবীর আনা ইবন যায়দের কথায় চিৎকারটা গভীর রাতে। এ ব্যাখ্যায় ডাক আর হাঁক ছাড়া কিছু শোনে না আহ্বানকারী নিজে, আর দুটোই তার নিজের গলা।"
+          },
+          {
+            "en": "A sister to this reading keeps the herdsman and takes away the flock. Al-Qurtubi gives it from Qutrub: a herdsman calls to his sheep without knowing where they are. At-Tabari records something close as a sense the verse could bear, naming no holder: a man calls sheep that cannot hear him from there, and all he gets is the weariness of calling. Al-Baghawi gives both the tired herdsman and the echo under the words it is said. Beside the herdsman he sets 35:14: if you call them, they do not hear your call.",
+            "bn": "এরই কাছাকাছি আরেকটি ব্যাখ্যায় রাখাল আছে, পাল নেই। কুরতুবী এটি আনেন কুতরুব থেকে: রাখাল তার ভেড়াগুলোকে ডাকছে, অথচ জানেই না সেগুলো কোথায়। তাবারীও এমন একটি অর্থ লেখেন, আয়াতটি যা বহন করতে পারে, তবে কারও নাম দেন না। একজন এমন পালকে ডাকছে, যেখান থেকে পাল তার গলা শুনতে পায় না। তার ভাগে জোটে শুধু ডাকার ক্লান্তি। ক্লান্ত রাখাল আর প্রতিধ্বনি, দুটিই বাগাভী আনেন 'বলা হয়েছে' বলে। রাখালের পাশে তিনি রাখেন ৩৫:১৪ আয়াত: তোমরা তাদের ডাকলে তারা তোমাদের ডাক শোনে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Reading At-Tabari Chose",
+          "bn": "তাবারী কোন ব্যাখ্যা বেছে নিলেন"
+        },
+        "p": [
+          {
+            "en": "Which does at-Tabari prefer? He says it himself: the interpretation he holds most fitting is the first, the one given by Ibn 'Abbas and those who agreed with him. He restates it with the unsaid word supplied, the admonishing of the disbeliever. His reason is whom he takes the verse to have come down about: a picture of people calling upon idols, he argues, would not fit them. A report he leans on, and other views of whom the passage addresses, are in the reflection on 2:170. Al-Qurtubi and Ibn Kathir report his view differently; this article follows his own text.",
+            "bn": "তাবারীর নিজের পছন্দ কোনটি? তিনি নিজেই বলে দেন: তাঁর কাছে আয়াতের সবচেয়ে উপযুক্ত ব্যাখ্যা প্রথমটি, যা ইবন আব্বাস ও তাঁর সঙ্গে একমত ব্যক্তিরা দিয়েছেন। উহ্য কথাটা, মানে কাফিরকে উপদেশ দেওয়ার কথাটা, বসিয়ে তিনি অর্থটা আবার লেখেন। তাঁর কারণ হলো, আয়াতটি কাদের প্রসঙ্গে নাযিল হয়েছে বলে তিনি মনে করেন। তাঁর যুক্তি, মূর্তিকে ডাকার ছবি তাদের সঙ্গে মেলে না। যেসব বর্ণনার উপর তিনি ভর করেন তার একটি, আর কথাটা কাদের নিয়ে সে ব্যাপারে অন্য মতগুলো, আছে ২:১৭০ আয়াতের লেখায়। কুরতুবী ও ইবন কাসীর তাঁর মত অন্যভাবে জানিয়েছেন; এ লেখা তাঁর নিজের পাঠ ধরেই চলেছে।"
+          },
+          {
+            "en": "Ibn Kathir prefers the first reading too, for a reason of his own. Idols hear nothing, understand nothing and see nothing, he says, and there is no life in them. The verse speaks of something that does hear a call and a cry, and that seems to be the point of his argument. So at-Tabari argues from the people meant, and Ibn Kathir from the thing called. Al-Baghawi and al-Qurtubi both open with the first reading and then lay out the others. Each reading stands here with its holders, and this article takes no side.",
+            "bn": "ইবন কাসীরও প্রথম ব্যাখ্যাকেই এগিয়ে রাখেন, তবে তাঁর কারণ আলাদা। তিনি বলেন, মূর্তি কিছুই শোনে না, বোঝে না, দেখে না, তাতে প্রাণও নেই। অথচ আয়াতে এমন কিছুর কথা আছে, যা ডাক আর হাঁকটুকু শোনে। তাঁর যুক্তির জোর সম্ভবত এখানেই। তাবারীর যুক্তি তাই যাদের নিয়ে কথা তাদের দিক থেকে, আর ইবন কাসীরের যুক্তি যাকে ডাকা হচ্ছে তার দিক থেকে। বাগাভী ও কুরতুবী দুজনেই প্রথম ব্যাখ্যা দিয়ে শুরু করে পরে বাকিগুলো আনেন। প্রতিটি মত এখানে থাকল, যাঁরা বলেছেন তাঁদের নামসহ। কোনো পক্ষ নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Call Near, a Cry Far",
+          "bn": "কাছের ডাক, দূরের হাঁক"
+        },
+        "p": [
+          {
+            "en": "Du'a' and nida', a call and a cry, are easily run together. Al-Qurtubi separates them by distance: du'a' is for someone near and nida' for someone far, and that is why the adhan is called a nida', since it is meant for people a long way off. As-Suddi, in at-Tabari, hears in the pair the whole of what reaches the animal: it is called and it comes, or it is cried at and it goes. It answers to the tone. Whatever else the sentence held, a reason, a warning, a promise, has gone past it.",
+            "bn": "দু'আ আর নিদা, ডাক আর হাঁক, সহজেই এক মনে হয়। কুরতুবী দুটিকে আলাদা করেন দূরত্ব দিয়ে। দু'আ কাছের জনের জন্য, নিদা দূরের জনের জন্য। আযানকে এ কারণেই নিদা বলা হয়, তা দূরের মানুষের উদ্দেশে। তাবারীর আনা সুদ্দীর কথায়, পশুর কাছে পৌঁছায় এ দুটিই: ডাকলে আসে, হাঁকলে সরে যায়। সে সাড়া দেয় সুরটুকুতে। বাক্যে আর যা ছিল, কোনো কারণ, কোনো সতর্কবাণী, কোনো ওয়াদা, তা তার পাশ দিয়ে চলে গেছে।"
+          },
+          {
+            "en": "So the verse does not say that they hear nothing. It says they hear nothing but this, and the exception matters. Ibn Jurayj put it to 'Ata' as a question: the animal does not understand, except that it hears the caller's call; are they like that, not understanding while they hear? Just so, he answered. As-Sa'di draws out what follows. They hear the bare sound, by which the proof is established against them, but they do not grasp it in a way that benefits them. The likeness to an animal is therefore no excuse.",
+            "bn": "আয়াত তাই বলে না যে তারা কিছুই শোনে না। বলে, এটুকু ছাড়া কিছু শোনে না। ব্যতিক্রমটুকু গুরুত্বপূর্ণ। ইবন জুরাইজ আতাকে প্রশ্ন করেছিলেন: পশু বোঝে না, শুধু আহ্বানকারীর ডাক শোনে, তারাও কি তেমন, শোনে অথচ বোঝে না? তিনি বললেন, তা-ই। এর ফল কী দাঁড়ায়, সা'দী তা খুলে বলেন। তারা কেবল আওয়াজটুকু শোনে, আর তাতেই তাদের উপর প্রমাণ কায়েম হয়ে যায়। কিন্তু এমনভাবে বোঝে না, যাতে তাদের উপকার হয়। পশুর সঙ্গে তুলনাটা তাই কোনো অজুহাত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Words About Refusal",
+          "bn": "ফিরিয়ে দেওয়ার তিনটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Summun bukmun 'umyun fa-hum la ya'qilun: deaf, mute, blind, so they do not reason. At-Tabari ties each word to something refused: deaf to the truth, so they do not hear it; mute when it comes to saying what is true and affirming what Allah told them to affirm; blind to guidance, so they do not see it. He relates the same from Qatadah, and as-Suddi, in his report, says of all three only this: to the truth. Al-Baghawi explains the idiom: of someone who neither listens nor reasons, the Arabs say it is as though he were deaf. Al-Muyassar says they stopped up their own ears against the truth.",
+            "bn": "সুম্মুন বুকমুন উমইউন ফাহুম লা ইয়া'কিলূন: বধির, মূক, অন্ধ, তাই তারা বোঝে না। তাবারী প্রতিটি শব্দকে বাঁধেন এমন কিছুর সঙ্গে, যা ফিরিয়ে দেওয়া হয়েছে। সত্যের ব্যাপারে বধির, তাই তা শোনে না। সত্য কথা বলায় আর আল্লাহ যা স্বীকার করতে বলেছেন তা স্বীকারে মূক। হিদায়াতের ব্যাপারে অন্ধ, তাই তা দেখে না। কাতাদা থেকেও তিনি একই কথা আনেন। আর তাঁর আনা সুদ্দীর বর্ণনায় তিনটি শব্দ নিয়েই শুধু এটুকু: সত্যের ব্যাপারে। বাগাভী বাগধারাটা বুঝিয়ে দেন: যে কথা শোনে না, বোঝেও না, আরবরা তার সম্পর্কে বলে, যেন সে বধির। মুয়াসসার বলে, সত্যের সামনে নিজেদের কান তারা নিজেরাই বন্ধ করেছে।"
+          },
+          {
+            "en": "This needs saying plainly. These words speak of refusing the truth. They do not speak of people who are deaf, mute or blind, and they hold nothing against them. If you are one of them, the verse is not describing your ears, your voice or your eyes. It describes a truth that reached someone and was turned away, which can happen with all three in working order. A truth read on a page, signed by hand or traced with a fingertip has been heard in the sense that matters here. 22:46 places blindness in hearts, not eyes, and the reflection on 8:22 draws the same line.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ শব্দগুলো সত্যকে ফিরিয়ে দেওয়ার কথা বলে। যাঁরা কানে শোনেন না, কথা বলতে পারেন না বা চোখে দেখেন না, তাঁদের কথা এখানে হচ্ছে না, তাঁদের বিরুদ্ধেও এখানে কিছু নেই। আপনি যদি তাঁদের একজন হন, আয়াতটি আপনার কান, কণ্ঠ বা চোখের বর্ণনা নয়। সত্য কারও কাছে পৌঁছাল আর সে তা ফিরিয়ে দিল, এ তারই বর্ণনা। তিনটিই ঠিকঠাক থাকার পরও তা হতে পারে। যে সত্য পাতায় পড়া হলো, হাতের ইশারায় বলা হলো বা আঙুলের ছোঁয়ায় চেনা হলো, এখানকার অর্থে তা শোনাই হলো। ২২:৪৬ আয়াত অন্ধত্বকে রাখে অন্তরে, চোখে নয়। ৮:২২ আয়াতের লেখাও একই সীমা টানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If I Hear It Every Day",
+          "bn": "আমি যদি রোজই শুনি"
+        },
+        "p": [
+          {
+            "en": "The verse describes those it describes, people who were called and refused. On either reading, it licenses nothing against any living person or community. Nobody may call a neighbour, a people or the followers of another faith animals, or deaf, on the strength of it. The comparison with livestock returns at 7:179, which has its own reflection. The same three words close the parable of the fire at 2:18, where they will not return comes next, and the reflection on 2:17 takes them up. Here the ending is they do not reason, so the question it leaves is what a person does with a call once it has reached them.",
+            "bn": "আয়াতটি যাদের বর্ণনা দেয়, তাদেরই দেয়: যাদের ডাকা হয়েছিল আর যারা ফিরিয়ে দিয়েছিল। দুই ব্যাখ্যার যেটিই ধরা হোক, আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এর জোরে কেউ প্রতিবেশীকে, কোনো জাতিকে বা অন্য ধর্মের মানুষকে পশু বা বধির বলতে পারে না। গবাদি পশুর সঙ্গে তুলনা আবার এসেছে ৭:১৭৯ আয়াতে, তার নিজের লেখা আছে। আগুনের উপমার শেষে, ২:১৮ আয়াতে, এই তিনটি শব্দের পরে আছে, তারা ফিরবে না। সে কথা ২:১৭ আয়াতের লেখায়। এখানে শেষটা হলো, তারা বোঝে না। তাই প্রশ্ন থেকে যায়, ডাক পৌঁছে যাওয়ার পর মানুষ তা নিয়ে কী করে।"
+          },
+          {
+            "en": "What follows is this article's own application. The picture may be needed most by a listener who hears the Qur'an every day. It plays in the car and in the kitchen, and it is recited in every prayer. The ear knows the reciter and where his voice will rise. Ask what the last page said, and there may be no answer. This is not the refusal the verse condemns, and nobody should despair over it. Yet the shape is familiar: the sound came in, and the meaning was left outside.",
+            "bn": "এর পরের কথাটা এ লেখার নিজের প্রয়োগ। ছবিটা যাঁর সবচেয়ে বেশি দরকার, তিনি হয়তো রোজই কুরআন শোনেন। গাড়িতে চলে, রান্নাঘরে চলে, প্রতি নামাযে তিলাওয়াত হয়। কান চেনে কারীকে, জানে কোথায় তাঁর গলা উঠবে। অথচ শেষ পৃষ্ঠায় কী বলা হলো জিজ্ঞেস করলে হয়তো জবাব নেই। আয়াত যে অস্বীকারের নিন্দা করে, এ তা নয়, এ নিয়ে কারও হতাশ হওয়ারও কারণ নেই। তবু চেহারাটা চেনা লাগে: আওয়াজ ভেতরে এল, অর্থ দাঁড়িয়ে রইল বাইরে।"
+          },
+          {
+            "en": "No commentary read here attaches a hadith to this verse, but a general narration shows what listening can be. The Prophet ﷺ once asked 'Abdullah ibn Mas'ud (RA) to recite to him, because he liked to hear the Qur'an from someone else, and at 4:41 his eyes were overflowing. Al-Bukhari records it (4582), and its wording is in the reflection on 28:75. Begin small: take one ayah you heard today and find out what it says. Then use the three things Ibn 'Abbas's report named: is there a good here I am told to do, a wrong I am told to leave, or counsel I have been walking past?",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে হাদিস জোড়েনি। তবে শোনা কেমন হতে পারে, একটি সাধারণ হাদিসে তা দেখা যায়। নবী ﷺ একবার আবদুল্লাহ ইবন মাসউদ (রাঃ)-কে তিলাওয়াত করে শোনাতে বলেছিলেন, কারণ অন্যের মুখে কুরআন শুনতে তাঁর ভালো লাগত। ৪:৪১ আয়াতে পৌঁছালে দেখা গেল, তাঁর দুই চোখ বেয়ে পানি পড়ছে। বুখারী এটি এনেছেন (৪৫৮২), পুরো ভাষ্য আছে ২৮:৭৫ আয়াতের লেখায়। শুরুটা ছোট হোক। আজ যা শুনলেন, তার একটি আয়াত নিন, জেনে নিন কী বলা হলো। তারপর ইবন আব্বাসের বর্ণনার তিনটি জিনিস মিলিয়ে দেখুন। এখানে কি আমাকে কোনো ভালো কাজ করতে বলা হলো? কোনো মন্দ ছাড়তে বলা হলো? নাকি এমন কোনো উপদেশ আছে, যার পাশ দিয়ে আমি রোজ হেঁটে যাই?"
+          }
+        ]
+      }
+    ]
+  },
   "2:172-173": {
     "sections": [
       {

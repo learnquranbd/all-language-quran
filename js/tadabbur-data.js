@@ -71643,6 +71643,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "He who raised one man in front of his people will raise us all; let that certainty hold you back from wrong today, not only comfort you.",
     "lessonBn": "যিনি একজনকে তার লোকদের সামনে জীবিত করেছেন, তিনি আমাদের সবাইকে ওঠাবেন। এই বিশ্বাস শুধু সান্ত্বনা হয়ে না থাকুক, আজই আপনাকে অন্যায় থেকে ফিরিয়ে রাখুক।"
+  },
+  "2:171": {
+    "reflectionEn": "A herdsman calls to his flock. The animals lift their heads. They know the voice, they may even come, but if he told them a story they would never know it. The verse uses that scene for people who were called to the truth and let only the sound of it in. It says deaf, mute and blind, and it is speaking of a truth refused. It is not speaking of anyone whose ears, voice or eyes do not work, and it gives me no name to throw at another person. It leaves me with my own listening. I hear the Qur'an nearly every day. How often do I hear a beautiful voice, and miss what it was telling me to do?",
+    "reflectionBn": "রাখাল তার পালকে ডাকে। পশুগুলো মাথা তোলে। গলাটা তারা চেনে, হয়তো কাছেও আসে। কিন্তু সে যদি তাদের কোনো গল্প শোনাত, তারা টেরও পেত না। যাদের সত্যের দিকে ডাকা হয়েছিল, অথচ তারা শুধু আওয়াজটুকুই ভেতরে নিয়েছিল, আয়াত তাদের জন্য এই দৃশ্য আনে। বলে বধির, মূক, অন্ধ। কথাটা সত্যকে ফিরিয়ে দেওয়া নিয়ে। যাঁর কান, কণ্ঠ বা চোখ কাজ করে না, কথাটা তাঁকে নিয়ে নয়। অন্য কারও দিকে ছুড়ে দেওয়ার মতো কোনো নামও আয়াত আমার হাতে দেয় না। রেখে যায় আমার নিজের শোনাটুকু। কুরআন তো প্রায় রোজই শুনি। কতবার শুধু সুন্দর একটা কণ্ঠ শুনেছি, আর আমাকে কী করতে বলা হলো তা খেয়ালই করিনি?",
+    "pointsEn": [
+      "Of the Qur'an I heard this week, which one ayah could I explain to a friend in my own words?",
+      "When a recitation moves me, is it the voice that moves me or the meaning, and what would help me reach the meaning?",
+      "Which piece of good advice have I heard so many times that it now passes me as a sound?",
+      "Have I ever used deaf, mute or blind as an insult, and whom might it have hurt?",
+      "What is one thing an ayah has asked of me that I understood well and still have not begun?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে যতটুকু কুরআন শুনেছি, তার কোন একটি আয়াত আমি নিজের ভাষায় কোনো বন্ধুকে বুঝিয়ে বলতে পারব?",
+      "তিলাওয়াত শুনে মন নরম হলে সেটা কি কণ্ঠের জন্য, নাকি অর্থের জন্য? অর্থ পর্যন্ত পৌঁছাতে আমার কী দরকার?",
+      "কোন ভালো উপদেশ এতবার শুনেছি যে এখন তা কেবল আওয়াজ হয়ে কানের পাশ দিয়ে চলে যায়?",
+      "বধির, বোবা বা অন্ধ শব্দগুলো কি কখনো গালি হিসেবে বলেছি? তাতে কে কষ্ট পেয়ে থাকতে পারেন?",
+      "কোনো আয়াত আমার কাছে কী চেয়েছে তা ভালো করেই বুঝেছি, অথচ আজও শুরু করিনি, এমন একটি কাজ কী?"
+    ],
+    "lessonEn": "Do not let the Qur'an pass you as a voice alone: stop at one ayah, find out what it says, and answer it with something you do.",
+    "lessonBn": "কুরআনকে শুধু একটা কণ্ঠ হয়ে কানের পাশ দিয়ে চলে যেতে দেবেন না। একটি আয়াতে থামুন, কী বলা হলো জেনে নিন, আর কোনো একটা কাজ দিয়ে তার জবাব দিন।"
   }
 };
 
