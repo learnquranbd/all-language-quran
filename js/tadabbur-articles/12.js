@@ -1079,6 +1079,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "They Come to Their Father",
+          "bn": "বাবার সামনে এসে দাঁড়ানো"
+        },
+        "p": [
+          {
+            "en": "Qalu ya abana ma laka la ta'manna 'ala Yusuf, wa-inna lahu la-nasihun: they said, O our father, why do you not entrust us with Yusuf, while we are truly his well-wishers? The verse has 11 Arabic words, and they are the first words in this surah that the brothers speak to their father's face. From 12:8 to 12:10 they were talking among themselves. There they called their father mistaken, spoke of killing Yusuf (AS) or casting him out, and heard the proposal of the well. Now the listener has changed, and the language has changed with him.",
+            "bn": "কালূ ইয়া আবানা মা লাকা লা তা'মান্না আলা ইউসুফ, ওয়া ইন্না লাহূ লানাসিহূন। তারা বলল, হে আমাদের পিতা, ইউসুফের ব্যাপারে আপনি আমাদের বিশ্বাস করেন না কেন, আমরা তো সত্যিই তার কল্যাণকামী? আয়াতে আরবি শব্দ ১১টি, আর এই সূরায় বাবার মুখোমুখি ভাইদের এটাই প্রথম কথা। ১২:৮ থেকে ১২:১০ পর্যন্ত তারা কথা বলছিল নিজেদের মধ্যে। সেখানে বাবাকে ভুলের মধ্যে আছেন বলেছে, ইউসুফ (আঃ)-কে মেরে ফেলা বা দূরে ফেলে আসার কথা তুলেছে, কূপের প্রস্তাবও শুনেছে। এখন শ্রোতা বদলেছে, সঙ্গে ভাষাও বদলে গেছে।"
+          },
+          {
+            "en": "The commentaries make sure we reach the sentence knowing what lies behind it. At-Tabari says the brothers spoke it after they had conspired together and resolved on parting Yusuf from his father. Ibn Kathir says it came after they had agreed to take him and throw him into the well, as their eldest brother Rubil had advised; the sources differ over who that adviser was, and the reflection on 12:10 sets the names out. Al-Muyassar says it came after they had agreed on removing him. As-Sa'di calls the words themselves a means: they spoke to their father in order to reach what they were after.",
+            "bn": "কথাটার পেছনে কী আছে, তাফসীরগুলো আগেই তা জানিয়ে দেয়। তাবারী বলেন, ভাইয়েরা এ কথা বলেছিল নিজেদের মধ্যে ষড়যন্ত্র করার পর, ইউসুফকে বাবার কাছ থেকে আলাদা করার সিদ্ধান্ত নেওয়ার পর। ইবন কাসীর বলেন, বড় ভাই রূবীলের পরামর্শ মতো তাকে নিয়ে গিয়ে কূপে ফেলার ব্যাপারে একমত হয়েই তারা এসেছিল। পরামর্শদাতার নাম নিয়ে অবশ্য একাধিক মত আছে, ১২:১০ আয়াতের আলোচনায় সেগুলো রয়েছে। মুয়াসসার বলে, তাকে সরিয়ে দেওয়ার ব্যাপারে একমত হওয়ার পর। সা'দীর চোখে কথাগুলোই ছিল উপায়, যা দিয়ে তারা বাবার কাছ থেকে নিজেদের উদ্দেশ্য হাসিল করতে চেয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Shaped Like Blame",
+          "bn": "প্রশ্নের ভেতরে অনুযোগ"
+        },
+        "p": [
+          {
+            "en": "They do not begin by asking for anything. They begin with ma laka, what is it with you. Al-Baghawi hears reproach in this: they opened by objecting to him for not sending Yusuf with them, as if they were saying, you do not send him with us; are you afraid of us over him? As-Sa'di gives the same edge to his paraphrase: for what reason does fear of us over Yusuf enter you, with no cause and nothing that calls for it? The words with no cause are the brothers' claim, as as-Sa'di voices it. They are not his judgement on the father.",
+            "bn": "তারা শুরুতেই কিছু চায় না। শুরু করে মা লাকা দিয়ে, মানে আপনার কী হলো। বাগাভী এতে অনুযোগের সুর শোনেন। তাঁর মতে, ইউসুফকে তাদের সঙ্গে না পাঠানোর জন্য বাবার উপর আপত্তি তুলেই তারা কথা শুরু করেছিল। যেন বলছে, আপনি তো ওকে আমাদের সঙ্গে পাঠান না, ওকে নিয়ে কি আমাদের ভয় পান? সা'দীর ভাষ্যেও একই ধার: ইউসুফের ব্যাপারে আমাদের নিয়ে আপনার মনে ভয় ঢোকে কেন, যখন তার কোনো কারণ নেই, কোনো উপলক্ষও নেই? 'কোনো কারণ নেই' কথাটা ভাইদের দাবি, সা'দী সেটা তাদের জবানিতে বলছেন। বাবা সম্পর্কে এটা তাঁর নিজের রায় নয়।"
+          },
+          {
+            "en": "Two more paraphrases show what the trust was meant to lead to. At-Tabari: why do you not trust us with Yusuf, so that you leave him with us when we go out of the town to the open country? Al-Muyassar: why do you not make us trustees over Yusuf, although he is our brother? The request itself comes only in 12:12. Here the ground is being prepared, and the method is worth noticing. A father who is asked for permission can simply say no. A father who is asked why he does not trust his own sons has to explain himself first.",
+            "bn": "এই বিশ্বাস চাওয়ার লক্ষ্য কী ছিল, আরও দুটি ভাষ্যে তা ধরা পড়ে। তাবারী: ইউসুফের ব্যাপারে আমাদের বিশ্বাস করেন না কেন, যাতে আমরা শহর ছেড়ে খোলা প্রান্তরে গেলে তাকে আমাদের সঙ্গে ছেড়ে দেন? মুয়াসসার: ইউসুফ তো আমাদেরই ভাই, তবু তার ব্যাপারে আমাদের আমানতদার বানান না কেন? আসল আবদারটা আসে পরে, ১২:১২ আয়াতে। এখানে শুধু জমি তৈরি হচ্ছে, আর কৌশলটা খেয়াল করার মতো। অনুমতি চাইলে বাবা সোজা না বলে দিতে পারেন। কিন্তু নিজের ছেলেদের কেন বিশ্বাস করেন না, এ প্রশ্ন উঠলে আগে তাঁকেই কৈফিয়ত দিতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Nuns Folded Together",
+          "bn": "এক নূনে মিশে যাওয়া আরেক নূন"
+        },
+        "p": [
+          {
+            "en": "The verb is la ta'manna, you do not trust us. In its original form the letter nun stands in it twice, and in recitation the first is merged into the second. Al-Qurtubi reports that Yazid ibn al-Qa'qa' was among those who merged it without ishmam, which he calls the regular pattern, and that the rest of the readers merge it with ishmam, to point to the state of the letter before merging. Al-Baghawi reports the reading without ishmam from Abu Ja'far, and as one transmission from Nafi'. None of the commentaries read here attaches a difference of meaning to these ways of reciting.",
+            "bn": "ক্রিয়াটি লা তা'মান্না, আপনি আমাদের বিশ্বাস করেন না। মূল রূপে এতে নূন আছে দুবার, তিলাওয়াতে প্রথমটি মিশে যায় পরেরটির সঙ্গে। কুরতুবী জানান, যাঁরা এটি ইশমাম ছাড়া মিলিয়ে পড়েছেন, ইয়াযীদ ইবনুল কা'কা' তাঁদের মধ্যে আছেন, আর তাঁর মতে নিয়মমাফিক এটাই। বাকি কারীরা মিলিয়ে পড়েন ইশমামসহ, যাতে মিশে যাওয়ার আগে হরফটির অবস্থার দিকে ইশারা থাকে। বাগাভী ইশমাম ছাড়া পড়ার কথা জানান আবূ জা'ফর থেকে, আর নাফি' থেকে আসা একটি বর্ণনা হিসেবে। পড়ার এই ধরনগুলোর মধ্যে অর্থের কোনো তফাত আছে, এখানে দেখা তাফসীরগুলোর কোনোটিই তা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Well-Wishers by Their Own Account",
+          "bn": "নিজেদের মুখে নিজেরাই কল্যাণকামী"
+        },
+        "p": [
+          {
+            "en": "Wa-inna lahu la-nasihun: and we are truly his well-wishers. The claim is firm in form, with inna at its head and a lam on its last word. The commentators fill it in from several sides. At-Tabari makes it a matter of protection: we will keep him safe and watch over him. Al-Qurtubi agrees and adds a promise: in guarding him and taking care of him, until we bring him back to you. Al-Muyassar gathers a wider range: we want good for him, feel tenderly towards him, look after him, and give him our unmixed sincerity.",
+            "bn": "ওয়া ইন্না লাহূ লানাসিহূন: আর আমরা তো সত্যিই তার কল্যাণকামী। দাবিটা জোর দিয়ে বলা, শুরুতে ইন্না, শেষ শব্দের গায়ে লাম। মুফাসসিরগণ কথাটাকে নানা দিক থেকে খুলে দেখান। তাবারীর কাছে এর মানে সুরক্ষা: আমরা তাকে আগলে রাখব, পাহারা দেব। কুরতুবীও তা-ই বলেন, সঙ্গে যোগ করেন এক ওয়াদা: তাকে হেফাজতে রাখব, দেখেশুনে রাখব, যতক্ষণ না আপনার কাছে ফিরিয়ে দিই। মুয়াসসার আরও বিস্তৃত: আমরা তার ভালো চাই, তার প্রতি মায়া রাখি, তার দেখাশোনা করি, তাকে দিই আমাদের খাঁটি আন্তরিকতা।"
+          },
+          {
+            "en": "Al-Baghawi asks what nush means here. It is attending to someone's interest, he says, and then he adds another view: it is kindness and affection. His paraphrase joins them: we feel affection for him, we attend to his good, we guard him until we return him to you. As-Sa'di speaks of tenderness and adds a measure: we are tender towards him, and we wish for him what we wish for ourselves. A brother could hardly claim more than that. Yet in 12:9 and 12:10 the same group had weighed death, banishment and a well for him.",
+            "bn": "এখানে নুসহ মানে কী, বাগাভী তা আলাদা করে বলেন। এর অর্থ কারও কল্যাণের দায়িত্ব পালন করা। এরপর আরেকটি মতও আনেন: এর অর্থ সদাচরণ আর মায়া। তাঁর ভাষ্যে দুটোই মিলে যায়: আমরা তার প্রতি স্নেহশীল, তার কল্যাণ দেখি, আপনার কাছে ফিরিয়ে দেওয়া পর্যন্ত তাকে হেফাজত করি। সা'দী বলেন মমতার কথা, সঙ্গে দেন এক মাপকাঠি: আমরা তাকে মায়া করি, নিজেদের জন্য যা চাই তার জন্যও তা-ই চাই। কোনো ভাই এর চেয়ে বড় দাবি আর কী করতে পারে! অথচ ১২:৯ ও ১২:১০ আয়াতে এই দলটিই তার জন্য ভেবেছিল মৃত্যু, নির্বাসন আর কূপের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Preface Hiding Its Opposite",
+          "bn": "ভূমিকার আড়ালে উল্টো উদ্দেশ্য"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's comment on the verse is short and direct. He calls the sentence tawti'a, salaf and da'wa: a smoothing of the way, something laid down in advance, and a claim. Then he says that they want the opposite of it, because of the envy in their hearts over their father's love for Yusuf. His English abridgement says the same: they started executing their plan with this introductory statement, though they really intended its opposite. On this reading the plot is already under way. It starts with a sentence spoken at home, before anyone has set out for the well.",
+            "bn": "আয়াতটি নিয়ে ইবন কাসীরের মন্তব্য ছোট, আর সোজাসাপটা। বাক্যটিকে তিনি বলেন তাওতিআ, সালাফ আর দা'ওয়া: পথ মসৃণ করা, আগেভাগে কিছু পেতে রাখা, আর একটা দাবি। এরপর বলেন, তারা চাইছিল এর উল্টোটা, কারণ ইউসুফের প্রতি বাবার ভালোবাসা দেখে তাদের মনে হিংসা জমেছিল। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও একই কথা: এই ভূমিকা দিয়েই তারা পরিকল্পনার কাজ শুরু করে, যদিও মনে ছিল ঠিক বিপরীত। এভাবে পড়লে ষড়যন্ত্র ততক্ষণে চালু হয়ে গেছে। কূপের দিকে কেউ পা বাড়ানোর আগেই, ঘরের ভেতরে বলা একটি বাক্য দিয়ে।"
+          },
+          {
+            "en": "Al-Baghawi explains the same word again at 28:12, and there his definition is sharper: nush is the opposite of ghish, deceit, and it means clearing a deed of anything that would taint it. Set that beside Ibn Kathir's remark, and the gap inside our verse can be measured. The brothers picked the word that names the opposite of deceit, and they used it to deceive. The Qur'an adds no comment of its own at this point. Its reader has already heard the plan, and in 12:15 will see the brothers take the boy and agree on the well.",
+            "bn": "একই শব্দের ব্যাখ্যা বাগাভী আবার দেন ২৮:১২ আয়াতে, আর সেখানে সংজ্ঞাটা আরও ধারালো: নুসহ হলো গিশ বা প্রতারণার বিপরীত, এর মানে কাজকে সব রকম খাদ থেকে মুক্ত করা। ইবন কাসীরের মন্তব্যের পাশে কথাটা রাখলে আমাদের আয়াতের ভেতরের ফাঁকটা মাপা যায়। যে শব্দ প্রতারণার ঠিক উল্টো জিনিসের নাম, ভাইয়েরা বেছে নিল সেটাই, আর তা দিয়েই প্রতারণা করল। কুরআন এ জায়গায় নিজে থেকে কোনো মন্তব্য করে না। পাঠক তো পরিকল্পনা আগেই শুনেছে। ১২:১৫ আয়াতে সে দেখবে, ভাইয়েরা ছেলেটিকে নিয়ে গেল আর কূপের ব্যাপারে একমত হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Had He Already Said No?",
+          "bn": "আগেও কি না বলেছিলেন?"
+        },
+        "p": [
+          {
+            "en": "Why raise trust before asking for anything? Some commentators infer an earlier request. Al-Qurtubi says there is evidence here that they had asked their father before this to let Yusuf go out with them, and that he had refused. Ma'arif al-Qur'an hears it in the tone: they had made such a request earlier and it was not accepted, so now they tried to assure their father with added effort and insistence. As-Sa'di draws a more general inference, that Ya'qub (AS) did not let Yusuf go with his brothers to the open country and places like it.",
+            "bn": "কিছু চাওয়ার আগেই বিশ্বাসের কথা কেন? কয়েকজন মুফাসসির এ থেকে আগের কোনো আবদারের আভাস পান। কুরতুবী বলেন, এতে প্রমাণ আছে যে ইউসুফকে সঙ্গে নিয়ে বেরোনোর কথা তারা আগেও বাবার কাছে তুলেছিল, আর তিনি রাজি হননি। মাআরিফুল কুরআন তা শোনে কথার সুরে: এমন আবদার তারা আগেও করেছিল, বাবা মানেননি, তাই এবার বাড়তি চেষ্টা আর পীড়াপীড়ি করে তাঁকে আশ্বস্ত করতে চাইল। সা'দীর সিদ্ধান্তটা আরও সাধারণ: ইয়াকুব (আঃ) ইউসুফকে ভাইদের সঙ্গে খোলা প্রান্তর বা এ ধরনের জায়গায় যেতে দিতেন না।"
+          },
+          {
+            "en": "This remains an inference. The verse itself mentions no earlier refusal, and none of these texts says when it took place. What the surah does record is the father's warning in 12:5, where he told Yusuf (AS) not to relate his dream to his brothers, in case they plotted against him. So the question, why do you not trust us, was not as empty of reasons as it sounded. The answer set down in 12:13 is his grief and his fear, with no charge against them. None of the commentaries read here blames him for holding back.",
+            "bn": "তবে এটা অনুমানই থেকে যায়। আয়াতে আগের কোনো প্রত্যাখ্যানের উল্লেখ নেই, আর তা কবে ঘটেছিল, এই তাফসীরগুলোর কোনোটিই বলে না। সূরায় যা আছে, তা ১২:৫ আয়াতে বাবার সতর্কবাণী। সেখানে তিনি ইউসুফ (আঃ)-কে বলেছিলেন স্বপ্নের কথা ভাইদের না জানাতে, পাছে তারা তাঁর বিরুদ্ধে চক্রান্ত করে। কাজেই 'আমাদের বিশ্বাস করেন না কেন' প্রশ্নটা শুনতে যতটা অকারণ লাগে, ততটা অকারণ ছিল না। ১২:১৩ আয়াতে তাঁর যে জবাব আছে, তা দুঃখ আর ভয়ের কথা, তাদের বিরুদ্ধে কোনো অভিযোগ নয়। বাবার এই দ্বিধার জন্য এখানে দেখা কোনো তাফসীরই তাঁকে দোষ দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Muqatil Hears a Reply",
+          "bn": "মুকাতিলের কানে এ এক জবাব"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi both record a different ordering from Muqatil. In this passage, he says, something has been put forward and something put back. The brothers first said, send him with us. Their father then said, it grieves me that you should take him. Only at that point did they answer: why do you not trust us with Yusuf, when we are truly his well-wishers? On this view the verse does not open the conversation. It is a reply, spoken by sons who have just been told that taking the boy away would sadden their father.",
+            "bn": "কুরতুবী আর বাগাভী দুজনেই মুকাতিলের কাছ থেকে ভিন্ন এক ক্রম তুলে ধরেন। তাঁর মতে এখানে কথার আগপিছ হয়েছে। ভাইয়েরা প্রথমে বলেছিল, ওকে আমাদের সঙ্গে পাঠিয়ে দিন। তখন বাবা বললেন, তোমরা ওকে নিয়ে যাবে, এতে আমার কষ্ট হয়। আর তখনই তারা জবাব দিল: ইউসুফের ব্যাপারে আমাদের বিশ্বাস করেন না কেন, আমরা তো সত্যিই তার কল্যাণকামী? এ মতে আয়াতটি দিয়ে আলাপ শুরু হয় না। এটা পাল্টা জবাব। ছেলেরা এইমাত্র শুনেছে, ছেলেটিকে নিয়ে গেলে বাবা দুঃখ পাবেন, আর তার পরেই এ কথা বলছে।"
+          },
+          {
+            "en": "Others read the lines in the order they stand. Ibn Kathir's phrase, a smoothing of the way, describes an opening. As-Sa'di is explicit at 12:12: once they had cleared themselves of the suspicion that kept him from sending Yusuf, they mentioned the boy's benefit and enjoyment, which his father loved for him. Neither of them mentions Muqatil's view here, and al-Qurtubi and al-Baghawi pass it on without a verdict. The question stays open. As an opening, the sentence puts a father on the defensive. As a reply, it meets his sorrow with a complaint.",
+            "bn": "অন্যরা কথাগুলো যে ক্রমে আছে সেভাবেই পড়েন। ইবন কাসীরের 'পথ মসৃণ করা' কথাটা শুরুর বর্ণনাই দেয়। ১২:১২ আয়াতে সা'দী আরও স্পষ্ট: যে সন্দেহের কারণে বাবা ইউসুফকে পাঠাচ্ছিলেন না, নিজেদের উপর থেকে তা সরানোর পর তারা তুলল ছেলেটির উপকার আর আনন্দের কথা, যা বাবা তার জন্য ভালোবাসতেন। এ দুজনের কেউ এখানে মুকাতিলের মত উল্লেখ করেন না। কুরতুবী আর বাগাভীও মতটি জানিয়ে দেন, কোনো রায় দেন না। প্রশ্নটা তাই খোলাই থাকে। কথাটা শুরুতে বলা হলে বাবাকে কৈফিয়তের মুখে ফেলে, আর জবাবে বলা হলে তাঁর দুঃখের উত্তর দেয় অনুযোগ দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Word, Other Speakers",
+          "bn": "একই শব্দ, অন্য বক্তা"
+        },
+        "p": [
+          {
+            "en": "The Qur'an places this word in other mouths too. The comparison that follows is a reader's, not the commentators'. In 28:12 the sister of Musa (AS) offers Pharaoh's household a family who will care for the baby, wa-hum lahu nasihun, and they will be his well-wishers. The brothers' phrase, lahu la-nasihun, is the same but for the added lam. There the promise was kept, and in 28:13 the child is returned to his mother. Here the promise is made so that a child can be taken from his father. The words match, and what stands behind them does not.",
+            "bn": "কুরআনে শব্দটি আরও অনেকের মুখে আসে। এখানে যে তুলনা করা হচ্ছে, তা পাঠকের, মুফাসসিরদের নয়। ২৮:১২ আয়াতে মূসা (আঃ)-এর বোন ফেরাউনের লোকদের এমন এক পরিবারের খোঁজ দেন, যারা শিশুটির যত্ন নেবে, ওয়া হুম লাহূ নাসিহূন, আর তারা হবে তার কল্যাণকামী। ভাইদের কথাটা লাহূ লানাসিহূন, বাড়তি লামটুকু ছাড়া হুবহু এক। সেখানে কথা রাখা হয়েছিল, আর ২৮:১৩ আয়াতে শিশু ফিরে যায় মায়ের কাছে। এখানে কথা দেওয়া হচ্ছে, যাতে বাবার কাছ থেকে ছেলেকে নিয়ে যাওয়া যায়। শব্দ মিলে যায়, শব্দের পেছনের মন মেলে না।"
+          },
+          {
+            "en": "In 7:68 Hud (AS) tells his people that he is to them nasihun amin, a trustworthy adviser. He joins good will to trustworthiness, and amin shares its root with the verb the brothers use when they ask to be trusted. This too is a reader's observation about words, and it ranks no one. Set beside our verse, it shows that saying the word does not settle the matter; the deeds that follow do. For the brothers, what follows includes 12:97, where they admit their wrong and ask their father to seek forgiveness for them. On their rank, the reflection on 12:10 sets out the views and takes no side.",
+            "bn": "৭:৬৮ আয়াতে হূদ (আঃ) নিজের কওমকে বলেন, আমি তোমাদের জন্য নাসিহুন আমীন, বিশ্বস্ত কল্যাণকামী। কল্যাণকামনার সঙ্গে তিনি জুড়ে দেন বিশ্বস্ততা। আমীন শব্দটির মূল আর ভাইয়েরা যে ক্রিয়া দিয়ে বিশ্বাস চায় তার মূল একই। এটাও শব্দ নিয়ে পাঠকের একটা লক্ষ করা কথা, এতে কারও মর্যাদা মাপা হচ্ছে না। আমাদের আয়াতের পাশে রাখলে বোঝা যায়, শব্দটা মুখে বললেই কথা চূড়ান্ত হয় না, তা ঠিক করে দেয় পরের কাজ। ভাইদের বেলায় সেই পরের কথার মধ্যে আছে ১২:৯৭ আয়াতও, যেখানে তারা নিজেদের ভুল স্বীকার করে আর বাবাকে তাদের জন্য ক্ষমা চাইতে বলে। তাদের মর্যাদা নিয়ে মতগুলো আছে ১২:১০ আয়াতের আলোচনায়, সেখানে কোনো পক্ষ নেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking for Trust, Keeping Trust",
+          "bn": "বিশ্বাস চাওয়া, বিশ্বাস রাখা"
+        },
+        "p": [
+          {
+            "en": "The verb of this verse returns in 12:64. When the brothers ask to take another son, their father answers with a question about how he had entrusted them with his brother before; the reflection on 12:64 tells that exchange. Read from there, our verse says something plain about trust. No one can be argued into it. A person who asks, why do you not trust me, may be sincere and hurt, or may only be pressing. In both cases it is better to point to what has been kept: an errand done, a secret held, a child brought home on time.",
+            "bn": "এ আয়াতের ক্রিয়াটি ফিরে আসে ১২:৬৪ আয়াতে। ভাইয়েরা যখন আরেক ছেলেকে নিয়ে যেতে চায়, বাবা জবাব দেন প্রশ্ন দিয়ে, আগে তার ভাইয়ের ব্যাপারে তাদের কীভাবে বিশ্বাস করেছিলেন। সেই কথোপকথন আছে ১২:৬৪ আয়াতের আলোচনায়। সেখান থেকে ফিরে তাকালে আমাদের আয়াত বিশ্বাস নিয়ে সোজা একটা কথা বলে। তর্ক করে কারও বিশ্বাস আদায় করা যায় না। যে জিজ্ঞেস করে, আমাকে বিশ্বাস করো না কেন, সে হয়তো সত্যিই আন্তরিক, মনে কষ্ট পেয়েছে। আবার হয়তো শুধুই চাপ দিচ্ছে। দুই ক্ষেত্রেই ভালো হলো যা রক্ষা করা হয়েছে তা দেখানো: সেরে আসা কাজ, গোপন রাখা কথা, সময়মতো ঘরে ফিরিয়ে আনা সন্তান।"
+          },
+          {
+            "en": "The verse describes what these brothers said inside their own family's story, and it licenses nothing against any living person or community: not against siblings or step-relatives, and not against any people who trace their descent to Ya'qub (AS). It is no reason to hear a plot in every offer of help. None of the commentaries read here attaches a hadith to the verse or reports an occasion for its revelation. What it leaves with us is a question about our own sentences. When I tell someone that I only want their good, would my plans say the same?",
+            "bn": "এই ভাইয়েরা তাদের নিজেদের পরিবারের কাহিনিতে কী বলেছিল, আয়াতটি তারই বর্ণনা। জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। ভাইবোন বা সৎ আত্মীয়দের বিরুদ্ধে নয়, ইয়াকুব (আঃ)-এর বংশধর বলে পরিচিত কোনো জনগোষ্ঠীর বিরুদ্ধেও নয়। সাহায্যের প্রতিটি প্রস্তাবে ষড়যন্ত্র খোঁজার কারণও এতে নেই। এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয় না, নাযিলের কোনো উপলক্ষও জানায় না। আয়াতটি আমাদের কাছে রেখে যায় নিজেদের কথা নিয়ে এক প্রশ্ন। কাউকে যখন বলি, আমি তো শুধু তোমার ভালোই চাই, আমার পরিকল্পনাগুলোও কি একই কথা বলবে?"
+          }
+        ]
+      }
+    ]
+  },
   "12:13": {
     "sections": [
       {

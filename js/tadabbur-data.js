@@ -68943,6 +68943,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You did not come from nothing and you did not make yourself; let that plain fact carry you past knowing your Maker to worshipping Him alone.",
     "lessonBn": "আপনি এমনি এমনি আসেননি, নিজেকে নিজে বানানওনি। এই সোজা কথাটা যেন আপনাকে স্রষ্টাকে শুধু জানা থেকে একমাত্র তাঁরই ইবাদত পর্যন্ত নিয়ে যায়।"
+  },
+  "12:11": {
+    "reflectionEn": "The plan is already made when the brothers come to their father. They do not start with a request. They ask why he does not trust them with Yusuf when, they say, they truly wish him well. The words speak of care, and behind them lies a well. Good words can cover a bad intention, and a question about trust can be used to press someone who has reason to hesitate. Most offers of help are honest, so this is no lesson in suspecting family. The mirror faces me. When I say I only want what is good for you, is that really what I want? And when someone is slow to trust me, do I complain, or do I point to something I have kept?",
+    "reflectionBn": "ভাইয়েরা যখন বাবার কাছে আসে, পরিকল্পনা তার আগেই তৈরি। তারা আবদার দিয়ে শুরু করে না। জানতে চায়, ইউসুফের ব্যাপারে আপনি আমাদের বিশ্বাস করেন না কেন, আমরা তো সত্যিই ওর ভালো চাই। কথায় যত্ন, আর কথার আড়ালে এক কূপ। ভালো কথা দিয়ে খারাপ নিয়ত ঢাকা যায়। যার দ্বিধা করার কারণ আছে, বিশ্বাসের প্রশ্ন তুলে তাকে চাপেও ফেলা যায়। তবে সাহায্যের বেশির ভাগ প্রস্তাবই সৎ, তাই আপনজনকে সন্দেহ করার শিক্ষা এখানে নেই। আয়নাটা আমার দিকে ফেরানো। যখন বলি, আমি তো শুধু তোমার ভালোই চাই, তখন কি সত্যিই তা চাই? আর কেউ আমাকে বিশ্বাস করতে সময় নিলে আমি কি অনুযোগ করি, নাকি আগে রক্ষা করা কোনো আমানত দেখাতে পারি?",
+    "pointsEn": [
+      "When did I last say I only want what is good for you, and what did I want for myself in that moment?",
+      "Have I ever used the words, do you not trust me, to stop someone from asking a fair question?",
+      "What have I been trusted with this month, and would the person who trusted me say I kept it?",
+      "When I hesitate over someone's request, can I say so kindly, without accusing them and without being pushed?",
+      "Whose good do I speak of warmly in public while I resent them in private?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কাউকে বলেছি, আমি তো শুধু তোমার ভালোই চাই? সেই মুহূর্তে নিজের জন্য কী চাইছিলাম?",
+      "আমাকে বিশ্বাস করো না, এ কথা বলে কি কখনো কারও ন্যায্য প্রশ্ন থামিয়ে দিয়েছি?",
+      "এ মাসে আমার হাতে কোন আমানত এসেছে? যিনি বিশ্বাস করে দিয়েছেন, তিনি কি বলবেন যে আমি তা রক্ষা করেছি?",
+      "কারও আবদারে দ্বিধা হলে আমি কি তা নরম করে বলতে পারি, দোষ না দিয়ে, আবার চাপের কাছে নতি না মেনেও?",
+      "কার কল্যাণের কথা সবার সামনে মিষ্টি করে বলি, অথচ মনে মনে তার উপর ক্ষোভ পুষে রাখি?"
+    ],
+    "lessonEn": "Let your intention match your kind words, and win trust by keeping what you are given rather than by complaining that you are not trusted.",
+    "lessonBn": "মুখের ভালো কথার সঙ্গে মনের নিয়ত মিলিয়ে নিন। বিশ্বাস না পাওয়ার অনুযোগ না করে হাতে পাওয়া আমানত রক্ষা করে বিশ্বাস অর্জন করুন।"
   }
 };
 
