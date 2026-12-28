@@ -4179,6 +4179,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "30:49": {
+    "sections": [
+      {
+        "h": {
+          "en": "Joy Told First, Despair After",
+          "bn": "আগে খুশি, পরে হতাশার কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-in kanu min qabli an yunazzala 'alayhim min qablihi la-mublisin: although they were, before it was sent down upon them, before that, in despair. The verse has ten Arabic words and leans wholly on the verse before it. It names no rain, no cloud and no people. They are the servants of 30:48, whom the rain has just reached and who are rejoicing. At-Tabari fills in both: these were those of His servants whom Allah had reached with this rain, before this rain was sent down upon them.",
+            "bn": "ওয়া ইন কানূ মিন কাবলি আন ইউনাযযালা আলাইহিম মিন কাবলিহী লামুবলিসীন: যদিও তাদের উপর তা নামার আগে, তারও আগে, তারা ছিল হতাশ। আয়াতটি দশটি আরবি শব্দের, আর পুরোটাই ভর দিয়ে আছে আগের আয়াতের উপর। এতে বৃষ্টির নাম নেই, মেঘের নাম নেই, মানুষেরও পরিচয় নেই। তারা ৩০:৪৮ আয়াতের সেই বান্দারা, যাদের কাছে এইমাত্র বৃষ্টি পৌঁছেছে, যারা খুশিতে ভরে উঠেছে। তাবারী দুটোই খুলে বলেন: এরা আল্লাহর সেই বান্দা, যাদের কাছে তিনি এই বৃষ্টি পৌঁছে দিয়েছেন, আর কথাটা এই বৃষ্টি তাদের উপর নামার আগের।"
+          },
+          {
+            "en": "The order is worth noticing. In life the despair came first and the rain after it. The telling reverses them: 30:48 ends with the people glad, and only then does this verse go back and say what they had been. The word for their despair, la-mublisin, is held to the very end. As-Sa'di reads the two states together: they had lost hope because the time of its coming was late, and when it came down in that condition it had a great effect, with joy and gladness.",
+            "bn": "কথার ক্রমটা খেয়াল করার মতো। জীবনে হতাশা এসেছিল আগে, বৃষ্টি পরে। বলার সময় ক্রমটা উল্টে গেছে। ৩০:৪৮ শেষ হয় মানুষের খুশি দিয়ে। তারপর এই আয়াত পেছনে ফিরে বলে, এর আগে তারা কেমন ছিল। হতাশার শব্দটি, লামুবলিসীন, তোলা থাকে একেবারে শেষের জন্য। সা'দী দুই অবস্থাকে একসঙ্গে পড়েন। বৃষ্টি আসার সময় পিছিয়ে যাওয়ায় তারা আশা হারিয়েছিল। সেই অবস্থায় যখন তা নামল, তার প্রভাব হলো বিরাট, সঙ্গে এল আনন্দ আর খুশি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Had Been, or Nothing But",
+          "bn": "ছিল, নাকি কেবল তা-ই ছিল"
+        },
+        "p": [
+          {
+            "en": "The verse opens with wa-in, and in is not the ordinary if here. Al-Baghawi gives two ways of hearing it. In the first, wa-in kanu means wa-qad kanu, and they had indeed been: the clause states a fact about the past and presses it. In the second, which he introduces with qila, it is said, the word works as a negative: wa-ma kanu illa mublisin, and they were nothing but despairing. He names no one for the second view and does not argue for either.",
+            "bn": "আয়াত শুরু হয় ওয়া ইন দিয়ে, আর এখানে ইন সাধারণ 'যদি' নয়। বাগাভী এটি পড়ার দুটি পথ দেখান। প্রথমটিতে ওয়া ইন কানূ মানে ওয়া কাদ কানূ, তারা সত্যিই ছিল। বাক্যটি অতীতের একটি ঘটনা জানায়, আর জোর দিয়ে জানায়। দ্বিতীয়টি তিনি আনেন কীলা, অর্থাৎ 'বলা হয়', কথাটি দিয়ে। সেখানে শব্দটি না-বাচক: ওয়া মা কানূ ইল্লা মুবলিসীন, তারা হতাশ ছাড়া আর কিছুই ছিল না। দ্বিতীয় মতটি কার, তিনি তা বলেন না। কোনোটির পক্ষে যুক্তিও দেন না।"
+          },
+          {
+            "en": "The two reach nearly the same place by different roads. The first affirms that the despair was real. The second leaves no room for anything beside it: whatever else these people were in the dry time, the verse sums them up in that one word. The other commentaries read here do not stop on the particle; at-Tabari's paraphrase simply begins wa-kana ha'ula'i, and these people were. On either hearing, the sentence is not a supposition. Nobody here treats the despair as something that might have been.",
+            "bn": "দুটি পথ আলাদা, কিন্তু পৌঁছায় প্রায় একই জায়গায়। প্রথমটি নিশ্চিত করে যে হতাশাটা সত্যি ছিল। দ্বিতীয়টি তার পাশে আর কিছুর জায়গা রাখে না। শুকনো দিনগুলোতে তারা আর যা-ই হোক, আয়াত ওই একটি শব্দেই তাদের পরিচয় দেয়। এখানে পড়া অন্য তাফসীরগুলো এই শব্দে থামে না। তাবারীর ব্যাখ্যা সোজা শুরু হয় ওয়া কানা হাউলায়ি দিয়ে, মানে 'আর এরা ছিল'। যেভাবেই শোনা হোক, বাক্যটি কোনো অনুমান নয়। হতাশাটা হয়তো ছিল, হয়তো ছিল না, এমন কথা এখানে কেউ বলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Grief You Could See",
+          "bn": "যে দুঃখ চোখে দেখা যায়"
+        },
+        "p": [
+          {
+            "en": "Mublisin is the word the whole verse waits for, and the commentaries do not all weigh it alike. Al-Baghawi gives one word, ayisin, having lost hope. As-Sa'di gives two, ayisin qanitin, and the Muyassar two nouns, ya's and qunut, both of them despair. Qatada, in a chain at-Tabari gives, says qanitin. All of these describe an expectation that has ended. The English abridgement of Ibn Kathir, commenting on 30:48 to 30:51 together, spells the thought out: they had come to think that rain would never fall.",
+            "bn": "পুরো আয়াত যে শব্দের অপেক্ষায় থাকে তা হলো মুবলিসীন। তাফসীরগুলো শব্দটিকে একই ওজনে মাপে না। বাগাভী দেন একটি শব্দ, আয়িসীন, যারা আশা হারিয়েছে। সা'দী দেন দুটি, আয়িসীন কানিতীন। মুয়াসসার দেয় দুটি বিশেষ্য, ইয়া'স আর কুনূত, দুটোর মানেই নিরাশা। তাবারীর আনা এক সনদে কাতাদা বলেন, কানিতীন। এ সবই এমন এক প্রত্যাশার কথা, যা ফুরিয়ে গেছে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ ৩০:৪৮ থেকে ৩০:৫১ একসঙ্গে আলোচনা করতে গিয়ে ভাবনাটা খুলে বলে: তারা ধরে নিয়েছিল, বৃষ্টি আর কখনো নামবে না।"
+          },
+          {
+            "en": "At-Tabari's own gloss leans another way: la-mukta'ibin hazinin bi-htibasihi 'anhum, dejected and grieving because it had been held back from them. He brings Qatada's word in support and sees no conflict, yet his own words are about the weight on the heart. Al-Qurtubi joins the two and adds what an onlooker would notice: ya'isin mukta'ibin, despairing and dejected, qad zahara al-huznu 'alayhim, grief had become visible on them. The despair of 30:49 had a face, then, as the gladness of 30:48 has one. The word's wider history is told on 30:12.",
+            "bn": "তাবারীর নিজের ব্যাখ্যা ঝোঁকে অন্য দিকে: লামুকতাইবীনা হাযিনীনা বিহতিবাসিহী আনহুম, তাদের কাছ থেকে বৃষ্টি আটকে রাখায় তারা ছিল বিষণ্ন ও দুঃখিত। কাতাদার কথাটি তিনি সমর্থনেই আনেন, কোনো বিরোধ দেখেন না। তবু তাঁর নিজের শব্দ দুটি মনের ভারের কথা বলে। কুরতুবী দুটোকে মেলান, আর যোগ করেন বাইরে থেকে যা চোখে পড়ত: ইয়া-ইসীনা মুকতাইবীন, নিরাশ ও বিষণ্ন, কাদ যাহারাল হুযনু আলাইহিম, দুঃখ তাদের উপর ফুটে উঠেছিল। ৩০:৪৮ আয়াতের খুশির যেমন একটা চেহারা আছে, ৩০:৪৯ আয়াতের হতাশারও তেমনি ছিল। শব্দটির বাকি ইতিহাস বলা আছে ৩০:১২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word, Opposite Directions",
+          "bn": "একই শব্দ, উল্টো যাত্রা"
+        },
+        "p": [
+          {
+            "en": "Set this verse beside 6:44. There a people forgot what they had been reminded of, the doors of every thing were opened to them, and when they rejoiced in what they had been given they were seized suddenly, and at once they were mublisun. Joy comes first in that scene and this word closes it. In ar-Rum the word belongs to the time before, and the joy comes after. Both passages put gladness and despair side by side, but they travel in opposite directions.",
+            "bn": "আয়াতটিকে ৬:৪৪ আয়াতের পাশে রাখুন। সেখানে এক জাতি তাদের দেওয়া উপদেশ ভুলে গিয়েছিল। তাদের জন্য সবকিছুর দরজা খুলে দেওয়া হলো। যা পেয়েছে তা নিয়ে যখন তারা আনন্দে মাতল, তখন হঠাৎ তাদের ধরা হলো, আর অমনি তারা মুবলিসূন। সে দৃশ্যে আনন্দ আসে আগে, আর এই শব্দ দিয়ে দৃশ্য শেষ হয়। সূরা রূমে শব্দটি আগের সময়ের, খুশি আসে পরে। দুই জায়গাতেই আনন্দ আর হতাশা পাশাপাশি আছে, কিন্তু তাদের যাত্রা উল্টো দিকে।"
+          },
+          {
+            "en": "At-Tabari lets each setting decide the shade. On 6:44 he explains mublisun as perishing, their arguments cut off, regretting that they had denied their messengers. On 43:75, about those in the punishment of Hell, he says the mublis in this passage is a person who has despaired of rescue and given in to the punishment. On 30:49 he mentions no argument, no regret and no surrender, only dejection and grief because rain was held back. Those verses describe the people they describe; they license nothing against anyone living, least of all people waiting for rain.",
+            "bn": "কোথায় শব্দটি বসেছে, তাবারী তা দেখেই তার রং ঠিক করেন। ৬:৪৪ আয়াতে তিনি মুবলিসূনের ব্যাখ্যা দেন: তারা ধ্বংস হচ্ছে, তাদের যুক্তি ফুরিয়ে গেছে, রাসূলদের অস্বীকার করেছিল বলে তারা অনুতপ্ত। ৪৩:৭৫ আয়াত জাহান্নামের শাস্তিতে থাকা লোকদের কথা। সেখানে তিনি বলেন, এই আয়াতে মুবলিস মানে সে, যে উদ্ধারের আশা ছেড়ে শাস্তির কাছে নিজেকে সঁপে দিয়েছে। ৩০:৪৯ আয়াতে তিনি যুক্তি, অনুতাপ বা আত্মসমর্পণের কথা তোলেন না। আছে শুধু বৃষ্টি আটকে থাকার বিষণ্নতা ও দুঃখ। ওই আয়াতগুলো যাদের কথা বলে, তাদেরই কথা বলে। জীবিত কারও বিরুদ্ধে তা কোনো কিছুর অনুমতি দেয় না, বৃষ্টির অপেক্ষায় থাকা মানুষের বিরুদ্ধে তো নয়ই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Say Before Twice",
+          "bn": "আগে কথাটা দুবার কেন"
+        },
+        "p": [
+          {
+            "en": "Now the small puzzle that takes up most of what the commentaries say here. The verse has min qabli an yunazzala 'alayhim, before it was sent down upon them, and then min qablihi, before it. Four of its ten words go to saying before twice. At-Tabari and Ibn Kathir both report that the scholars of Arabic differed over it. One answer is tawkid, emphasis. Al-Qurtubi gives it as the view of al-Akhfash and relays from an-Nahhas that most grammarians hold it; al-Baghawi states it in his own voice.",
+            "bn": "এবার সেই ছোট ধাঁধা, এ আয়াতে তাফসীরগুলোর বেশির ভাগ কথা যা নিয়ে। আয়াতে আছে মিন কাবলি আন ইউনাযযালা আলাইহিম, তাদের উপর তা নামার আগে। তারপর আবার মিন কাবলিহী, তার আগে। দশটি শব্দের চারটিই খরচ হয়েছে দুবার 'আগে' বলতে। তাবারী ও ইবন কাসীর দুজনেই জানান, আরবি ভাষার পণ্ডিতেরা এ নিয়ে ভিন্ন ভিন্ন মত দিয়েছেন। একটি উত্তর হলো তাওকীদ, অর্থাৎ জোর দেওয়া। কুরতুবী একে আখফাশের মত হিসেবে আনেন, আর নাহহাসের সূত্রে জানান, অধিকাংশ ব্যাকরণবিদ এ মতেই আছেন। বাগাভী কথাটা বলেন কারও নাম না নিয়ে, নিজের কথা হিসেবে।"
+          },
+          {
+            "en": "At-Tabari records how some grammarians of Basra defended it: the second phrase is brought back to stress the first, as in kulluhum ajma'un, all of them together, said of the angels' prostration in 15:30. Then he records an objection from someone else. The two phrases are not alike, because the first carries an element the second lacks, as if the verse said: before the sending down, before the rain. In kulluhum ajma'un, the objector adds, the second word does stress the first, since kull can be a noun as well as an emphasis.",
+            "bn": "বসরার কয়েকজন ব্যাকরণবিদ এ মতের পক্ষে কী বলতেন, তাবারী তা তুলে ধরেন। দ্বিতীয় অংশটি ফিরে আসে প্রথমটিতে জোর দিতে, যেমন ১৫:৩০ আয়াতে ফেরেশতাদের সিজদার বর্ণনায় কুল্লুহুম আজমাঊন, সবাই একসঙ্গে। এরপর তিনি আরেকজনের আপত্তি আনেন। অংশ দুটি এক নয়, কারণ প্রথমটিতে এমন একটি উপাদান আছে, যা দ্বিতীয়টিতে নেই। আয়াত যেন বলছে: নামানোর আগে, বৃষ্টির আগে। আপত্তিকারী আরও বলেন, কুল্লুহুম আজমাঊনে দ্বিতীয় শব্দটি সত্যিই প্রথমটিতে জোর দেয়, কারণ কুল্ল যেমন জোর দেওয়ার শব্দ হতে পারে, তেমনি বিশেষ্যও হতে পারে।"
+          },
+          {
+            "en": "Having set out both, at-Tabari gives his verdict in a line: wa-l-qawlu 'indi, the view I hold, is that min qablihi is there for emphasis. Ibn Kathir reports that verdict under his name. The commentaries do not say what the emphasis adds to the scene, but a reader can hear it. Before it came down on them, yes, before it: the sentence keeps the listener in the dry time a beat longer, and only then lets the word despair arrive.",
+            "bn": "দুই পক্ষের কথা সাজিয়ে তাবারী এক লাইনে রায় দেন: ওয়াল কাওলু ইনদী, আমার মতে, মিন কাবলিহী এসেছে জোর দেওয়ার জন্যই। ইবন কাসীর তাঁর নাম নিয়ে এই রায়ের কথা জানান। এই জোর দৃশ্যটিতে কী যোগ করে, তাফসীরগুলো তা বলে না। তবে পাঠক তা কানে শুনতে পান। তাদের উপর নামার আগে, হ্যাঁ, তারও আগে। বাক্যটি শ্রোতাকে শুকনো সময়টাতে আরও এক মুহূর্ত ধরে রাখে। তারপরই কেবল হতাশার শব্দটিকে আসতে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rain, Crop or Cloud",
+          "bn": "বৃষ্টি, ফসল, নাকি মেঘ"
+        },
+        "p": [
+          {
+            "en": "Others hear something new in the second before. Qutrub, in al-Qurtubi, said the first belongs to the sending down and the second to the rain: before the sending down, before the rain. That is the same wording as the objection at-Tabari records without a name. Ibn Kathir reports others who share the two out the other way: before the rain was sent down upon them, and min qablihi, before the sending down. In both, one before looks at the water and the other at the act of sending it.",
+            "bn": "অন্যরা দ্বিতীয় 'আগে'-তে নতুন কিছু শোনেন। কুরতুবীর উদ্ধৃতিতে কুতরুব বলেন, প্রথমটি নামানোর সঙ্গে, দ্বিতীয়টি বৃষ্টির সঙ্গে: নামানোর আগে, বৃষ্টির আগে। তাবারী নাম না বলে যে আপত্তি এনেছেন, তার ভাষাও এটাই। ইবন কাসীর আরও কয়েকজনের কথা জানান, যাঁরা ভাগটা করেন উল্টোভাবে: তাদের উপর বৃষ্টি নামার আগে, আর মিন কাবলিহী, মানে নামানোর আগে। দুই ব্যাখ্যাতেই একটি 'আগে' তাকিয়ে আছে পানির দিকে, অন্যটি তা পাঠানোর কাজের দিকে।"
+          },
+          {
+            "en": "Al-Qurtubi adds two more, each under qila, it is said. One sends the second before to the crops: before the rain was sent down upon them, before the crops. The verse does not mention crops, but the rain points to them, since it is through rain that they come to be. He finds another pointer two verses on, in 30:51, fa-ra'awhu musfarran, and they see it turned yellow. On this reading, the people in 30:49 were looking at an empty field as well as an empty sky.",
+            "bn": "কুরতুবী আরও দুটি মত যোগ করেন, দুটোই কীলা, 'বলা হয়', কথাটি দিয়ে। একটিতে দ্বিতীয় 'আগে' যায় ফসলের দিকে: তাদের উপর বৃষ্টি নামার আগে, ফসলের আগে। আয়াতে ফসলের কথা নেই, কিন্তু বৃষ্টিই ফসলের দিকে ইশারা করে, কারণ বৃষ্টির মাধ্যমেই ফসল হয়। আরেকটি ইশারা তিনি পান দুই আয়াত পরে, ৩০:৫১ আয়াতে: ফারাআওহু মুসফাররান, তারা তা হলদে হয়ে যেতে দেখে। এভাবে পড়লে ৩০:৪৯ আয়াতের মানুষগুলোর সামনে ছিল খালি আকাশ, আর সেই সঙ্গে খালি মাঠও।"
+          },
+          {
+            "en": "The other turns to the cloud: before the cloud, before the sight of it. An-Nahhas chose this one, al-Qurtubi says, though it was an-Nahhas who reported that most grammarians hold to emphasis. Al-Baghawi has a neighbouring view, again under qila: the first before goes back to the sending down of the rain, the second to the forming of the clouds. The despair then reaches back behind the first drop, to a time when nothing had yet gathered overhead. At-Tabari chose one answer and an-Nahhas another; this page takes neither side.",
+            "bn": "অন্য মতটি তাকায় মেঘের দিকে: মেঘের আগে, মেঘ চোখে দেখার আগে। কুরতুবী বলেন, নাহহাস এটিই বেছে নিয়েছেন। অথচ অধিকাংশ ব্যাকরণবিদ যে জোর দেওয়ার মতে আছেন, সে খবরও নাহহাসেরই দেওয়া। বাগাভীর কাছে কাছাকাছি একটি মত আছে, সেটিও 'বলা হয়' দিয়ে: প্রথমটি ফেরে বৃষ্টি নামানোর দিকে, দ্বিতীয়টি মেঘ সৃষ্টির দিকে। তাহলে হতাশাটা প্রথম ফোঁটারও পেছনে চলে যায়, এমন এক সময়ে যখন মাথার উপর কিছুই জমেনি। তাবারী বেছেছেন এক উত্তর, নাহহাস আরেকটি। এ লেখা কোনো পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Season That Kept Slipping",
+          "bn": "যে মৌসুম বারবার পিছিয়ে গেল"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir offers one more possibility, and in it the two befores become a story. It may be, he says, that the second phrase lays down a new meaning instead of stressing the old one. They were in need of the rain before it came down, and before that, too, its coming had passed them by, time after time. They watched for it in its season and it was late. A stretch went by, they watched for it again, and again it was late. Then it came to them suddenly, after they had lost hope of it.",
+            "bn": "ইবন কাসীর আরেকটি সম্ভাবনার কথা বলেন, আর তাতে দুটি 'আগে' মিলে একটা কাহিনি হয়ে ওঠে। তাঁর কথায়, হতে পারে দ্বিতীয় অংশটি পুরোনো অর্থে জোর না দিয়ে নতুন অর্থ দাঁড় করায়। বৃষ্টি নামার আগে তাদের তা দরকার ছিল। আর তারও আগে, একের পর এক সময় পেরিয়ে গেছে, বৃষ্টি আসেনি। মৌসুমে তারা পথ চেয়ে ছিল, বৃষ্টি দেরি করল। কিছুকাল গেল, আবার তারা পথ চেয়ে রইল, আবার দেরি হলো। তারপর যখন তারা আশা ছেড়ে দিয়েছে, তখন হঠাৎ তা এসে গেল।"
+          },
+          {
+            "en": "On this reading the despair has a history. It was built up by looking at the sky and being disappointed more than once. The word he uses for the season is ibban, the proper time of a thing, so these people were not foolish to expect rain when they did. When it came, he says, it came to them 'ala faqa, in the midst of need, and so it fell on them with great effect. Ground that had been shrivelled and lifeless stirred, swelled and put out every delightful kind, words that echo 22:5, and from there he passes to 30:50.",
+            "bn": "এভাবে পড়লে হতাশাটার একটা ইতিহাস আছে। আকাশের দিকে তাকিয়ে একাধিকবার নিরাশ হতে হতে তা জমেছে। মৌসুম বোঝাতে তিনি বলেন ইব্বান, মানে কোনো কিছুর ঠিক সময়। কাজেই ওই সময়ে বৃষ্টির আশা করা তাদের বোকামি ছিল না। তিনি বলেন, বৃষ্টি এল আলা ফাকাহ, অভাবের মাঝখানে, তাই তাদের উপর তার প্রভাব হলো বিরাট। যে মাটি ছিল কুঁকড়ে যাওয়া, নিষ্প্রাণ, তা নড়ে উঠল, ফুলে উঠল, আর সব রকম মনোরম উদ্ভিদ জন্মাল। কথাগুলোয় ২২:৫ আয়াতের প্রতিধ্বনি আছে। সেখান থেকে তিনি চলে যান ৩০:৫০ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reported, Not Recommended",
+          "bn": "বর্ণনা আছে, উৎসাহ নেই"
+        },
+        "p": [
+          {
+            "en": "What does the verse say about despairing itself? It reports it, with neither blame nor praise. The commentaries read here do not turn it into a reproach; where they give a cause, it is the rain, held back or late. Elsewhere the Qur'an does warn: in 12:87 Ya'qub (AS) tells his sons not to despair of relief from Allah. How losing hope of rain differs from losing hope in Him is taken up on 42:28. Nor does this verse say why the rain was delayed, so it gives no one grounds to read another people's drought as a verdict on them.",
+            "bn": "হতাশ হওয়া নিয়ে আয়াত নিজে কী বলে? শুধু জানায় যে তারা হতাশ ছিল। দোষও দেয় না, প্রশংসাও করে না। এখানে পড়া তাফসীরগুলোও একে তিরস্কার বানায় না। যেখানে কারণ বলা আছে, কারণটা বৃষ্টি: তা আটকে ছিল, কিংবা দেরি করছিল। কুরআন অন্য জায়গায় সাবধান করে। ১২:৮৭ আয়াতে ইয়াকূব (আঃ) ছেলেদের বলেন, আল্লাহর দেওয়া স্বস্তি থেকে নিরাশ হয়ো না। বৃষ্টির আশা হারানো আর আল্লাহর উপর আশা হারানো কোথায় আলাদা, সে কথা আছে ৪২:২৮ আয়াতের আলোচনায়। বৃষ্টি কেন দেরি করেছিল, এ আয়াত তা-ও বলে না। তাই অন্য কোনো জনপদের খরাকে তাদের বিরুদ্ধে রায় বলে পড়ার সুযোগ এখানে নেই।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. A general narration, not tied to it, tells what the Prophet ﷺ did when rain came. Al-Bukhari records it from Aisha (RA) in his Sahih (1032): on seeing rain, he used to ask Allah to make it a rain that does good. The words of the prayer are given with 6:99. It is a request made while the gift is already in sight. Rain that has arrived still has to do its good, and that too is asked of Allah.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। তবে একটি সাধারণ বর্ণনা আছে, যা এ আয়াতের সঙ্গে বাঁধা নয়। তাতে জানা যায়, বৃষ্টি এলে নবী ﷺ কী করতেন। বুখারী তাঁর সহীহ গ্রন্থে (১০৩২) আয়েশা (রাঃ) থেকে এনেছেন: বৃষ্টি দেখলে তিনি আল্লাহর কাছে চাইতেন, বৃষ্টিটা যেন উপকারী হয়। দোয়ার শব্দগুলো আছে ৬:৯৯ আয়াতের আলোচনায়। এই চাওয়া এমন সময়ের, যখন দান চোখের সামনে এসে গেছে। বৃষ্টি এসে গেলেও তার উপকারটুকু বাকি থাকে, আর সেটাও আল্লাহর কাছেই চাইতে হয়।"
+          },
+          {
+            "en": "What a reader can take from ten words is a habit of honest memory. Once relief comes, it is easy to speak as if it had never been in doubt. This verse sets the despair right beside the joy, so the gift keeps its true size. When something long awaited reaches you, recall the hour before it: what you had stopped expecting, perhaps what you had stopped asking for. And if you are still in that hour, notice what happened to these people. They had given up, and their giving up did not keep the rain away.",
+            "bn": "দশটি শব্দ থেকে পাঠক যা নিতে পারেন তা হলো সৎভাবে মনে রাখার অভ্যাস। স্বস্তি এসে গেলে এমনভাবে কথা বলা সহজ, যেন কোনোদিন সন্দেহই ছিল না। এ আয়াত হতাশাকে রাখে আনন্দের ঠিক পাশে, তাই দানটা যত বড়, তত বড়ই দেখায়। বহুদিনের চাওয়া কিছু হাতে এলে তার আগের সময়টা মনে করুন। কিসের আশা ছেড়ে দিয়েছিলেন? হয়তো চাওয়াটাও ছেড়ে দিয়েছিলেন। আর আপনি যদি এখনো সেই সময়েই থাকেন, এই মানুষগুলোর কী হয়েছিল দেখুন। তারা হাল ছেড়ে দিয়েছিল, কিন্তু তাতে বৃষ্টি আসা আটকায়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "30:50": {
     "sections": [
       {

@@ -68563,6 +68563,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A wrong becomes a way of life when you stop meaning to leave it; keep your return to Allah quick, and use this verse on your own heart, never on others.",
     "lessonBn": "ছেড়ে আসার ইচ্ছা মরে গেলে গুনাহ জীবনের অভ্যাস হয়ে যায়; আল্লাহর দিকে ফিরতে দেরি করবেন না, আর এ আয়াত দিয়ে নিজের অন্তর যাচাই করুন, অন্যকে নয়।"
+  },
+  "30:49": {
+    "reflectionEn": "The rain is already falling and the people are glad. Then the verse turns back and says what they were just before: in despair. It says before twice, before it was sent down on them, before that, as if to keep us standing in the dry hour a little longer. Relief has a way of wiping out what came ahead of it. Once the answer arrives, I tell the story as though I had always been sure. This verse does not let the glad crowd's despair be forgotten, nor does it shame them for it. What was I saying on the last dry day before things changed? And if I am in a dry season now, can I admit that I do not know how near the rain is?",
+    "reflectionBn": "বৃষ্টি নেমে গেছে, মানুষ খুশি। ঠিক তখনই আয়াত পেছনে ফিরে বলে দেয়, একটু আগেও তারা কী ছিল: হতাশ। আগে কথাটা আসে দুবার। তাদের উপর নামার আগে, তারও আগে। যেন সেই শুকনো সময়টায় আমাদের আরেকটু দাঁড় করিয়ে রাখা হচ্ছে। স্বস্তি এলে আগের দিনগুলো মন থেকে মুছে যায়। উত্তর পেয়ে গেলে আমি গল্পটা এমনভাবে বলি, যেন বরাবরই নিশ্চিত ছিলাম। এ আয়াত খুশি মানুষগুলোর সেই হতাশা ভুলতে দেয় না, আবার এ নিয়ে তাদের লজ্জাও দেয় না। অবস্থা বদলানোর আগে শেষ শুকনো দিনটায় আমি কী বলছিলাম? আর এখন যদি আমার শুকনো মৌসুম চলে, আমি কি মানতে পারি যে বৃষ্টি কত কাছে, তা আমি জানি না?",
+    "pointsEn": [
+      "Which relief in my life have I started to describe as if I had never doubted it would come?",
+      "What had I stopped asking Allah for just before He gave it?",
+      "Do I let people around me admit that they have lost hope, or do I rush to correct them?",
+      "When a good thing is late, what do I begin to believe about the One I am waiting on?",
+      "Whom do I know who is in a dry season now, and what could I do for them before the rain comes?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন স্বস্তির কথা আমি এখন এমনভাবে বলি, যেন তা আসবে কি না সে নিয়ে কখনো সন্দেহই ছিল না?",
+      "আল্লাহ দেওয়ার ঠিক আগে কোন জিনিসটা চাওয়া আমি ছেড়ে দিয়েছিলাম?",
+      "আশেপাশের কেউ আশা হারানোর কথা বললে আমি কি তা শুনি, নাকি তড়িঘড়ি তাকে শুধরে দিতে যাই?",
+      "ভালো কিছু আসতে দেরি হলে, যাঁর কাছ থেকে তা আসার কথা, তাঁর সম্পর্কে আমি কী ভাবতে শুরু করি?",
+      "আমার চেনা কার এখন শুকনো মৌসুম চলছে? বৃষ্টি আসার আগে তার জন্য আমি কী করতে পারি?"
+    ],
+    "lessonEn": "When relief comes, remember honestly how hopeless you felt just before it, and let that memory keep you thankful now and hopeful in the next dry season.",
+    "lessonBn": "স্বস্তি এলে মনে রাখুন, তার ঠিক আগে আপনি কতটা আশাহীন ছিলেন। সেই স্মৃতি আজ আপনাকে কৃতজ্ঞ রাখুক, আর পরের শুকনো মৌসুমে আশাবাদী রাখুক।"
   }
 };
 
