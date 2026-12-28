@@ -751,6 +751,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "82:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Answer Nobody Gave",
+          "bn": "যে জবাব কেউ দেয়নি"
+        },
+        "p": [
+          {
+            "en": "Kalla bal tukadhdhibuna bi-d-din: No, but you deny the Recompense. The verse is four Arabic words, and it arrives as a break. Since 82:6 the surah has been asking man what deceived him about his Lord, the Generous, and 82:7 and 82:8 have listed what that Lord gave him: a body created, proportioned, balanced and assembled. No reply from the man is recorded. What comes instead is kalla, a word that either pushes something away or drives something home, and after it a plain charge.",
+            "bn": "কাল্লা বাল তুকাযযিবূনা বিদ-দীন: না, বরং তোমরা প্রতিদানকে মিথ্যা বলো। আয়াতটি চারটি আরবি শব্দের, আর আসে কথার মাঝখানে ছেদ টেনে। ৮২:৬ থেকে সূরাটি মানুষকে জিজ্ঞেস করে আসছে, মহানুভব রবের ব্যাপারে কিসে সে ধোঁকায় পড়ল। ৮২:৭ আর ৮২:৮ শুনিয়েছে সেই রবের দানের কথা: সৃষ্টি করা, সুঠাম করা, ভারসাম্য দেওয়া, জুড়ে গড়ে তোলা এক শরীর। মানুষটির কোনো জবাব উল্লেখ নেই। তার বদলে আসে কাল্লা। এ শব্দ হয় কোনো কথাকে ঠেলে সরায়, নয়তো কোনো কথাকে জোর দিয়ে বসায়। তার পরেই সরাসরি অভিযোগ।"
+          },
+          {
+            "en": "The listener changes too. The question in 82:6 was put to al-insan, man, in the singular. The charge is put to a plural: tukadhdhibun, you all deny. At-Tabari supplies the people addressed, O disbelievers, and al-Qurtubi supplies O people of Makkah. The reflection on 82:6 has already gathered the commentators' answers to what deceived man, and the reflection on 82:8 covers the form he was given. This page stays with the words of 82:9, beginning with the opening word, on which al-Qurtubi records the most.",
+            "bn": "যাদের বলা হচ্ছে, তারাও বদলে যায়। ৮২:৬ আয়াতের প্রশ্ন ছিল আল-ইনসান অর্থাৎ মানুষকে, একবচনে। অভিযোগটি এসেছে বহুবচনে: তুকাযযিবূন, তোমরা মিথ্যা বলো। কাদের বলা হচ্ছে, তাবারী তা জুড়ে দেন: হে কাফেররা। কুরতুবী জুড়ে দেন: হে মক্কাবাসী। মানুষ কিসে ধোঁকায় পড়ল, তা নিয়ে তাফসীরকারদের জবাবগুলো ৮২:৬ আয়াতের আলোচনায় জড়ো করা আছে, আর তাকে দেওয়া আকৃতির কথা আছে ৮২:৮ আয়াতের আলোচনায়। এ পাতা থাকছে ৮২:৯ আয়াতের নিজের শব্দগুলো নিয়ে। শুরু হচ্ছে প্রথম শব্দটি দিয়ে, যা নিয়ে সবচেয়ে বেশি মত লিখেছেন কুরতুবী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not as You Say",
+          "bn": "তোমরা যা বলো, তা নয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari hears a refusal in kalla. The matter is not, O disbelievers, as you say, that you are upon the truth in your worship of other than Allah; rather, you deny reward and punishment, recompense and reckoning. The Muyassar gives nearly the same sentence: it is not as you say, that you are in the right in worshipping others besides Allah; rather, you deny the Day of Reckoning and Recompense. On this reading a claim to be right is swept aside, and what stood behind it is named.",
+            "bn": "তাবারী কাল্লা শব্দে শোনেন প্রত্যাখ্যান। হে কাফেররা, তোমরা যে বলো আল্লাহ ছাড়া অন্যের ইবাদতে তোমরা হকের উপর আছ, ব্যাপারটা তা নয়; বরং তোমরা সওয়াব ও শাস্তি, প্রতিদান ও হিসাবকে মিথ্যা বলো। মুয়াসসারের বাক্যও প্রায় একই: আল্লাহ ছাড়া অন্যের ইবাদত করে তোমরা সঠিক পথে আছ বলে যে দাবি করো, তা ঠিক নয়; বরং তোমরা হিসাব ও প্রতিদানের দিনকে মিথ্যা বলো। এ পড়ায় সঠিক হওয়ার দাবিটা সরিয়ে দেওয়া হয়, আর তার আড়ালে যা ছিল তার নাম বলে দেওয়া হয়।"
+          },
+          {
+            "en": "Al-Qurtubi records this sense as a permitted one: kalla may carry the meaning of la, no. He supports it from the passage itself, saying that the words what has deceived you about your Lord, the Generous point to it. In this sense the refusal reaches back past the verses on man's creation to the question that began the address. He then adds al-Farra', on whose view the meaning becomes: it is not as you were deceived. The verb there belongs to the same family as gharraka in 82:6.",
+            "bn": "কুরতুবী এ অর্থকে সম্ভব অর্থ হিসেবে লেখেন: কাল্লা শব্দটি লা অর্থাৎ 'না' অর্থে আসতে পারে। প্রমাণ তিনি নেন এই অংশ থেকেই। তাঁর কথায়, 'কিসে তোমাকে তোমার মহানুভব রবের ব্যাপারে ধোঁকায় ফেলল' বাক্যটিই এর ইঙ্গিত দেয়। এ অর্থে এই 'না' মানুষের সৃষ্টির আয়াতগুলো পেরিয়ে ফিরে যায় সেই প্রশ্নে, যা দিয়ে সম্বোধন শুরু হয়েছিল। এরপর তিনি ফাররার কথা আনেন, যাঁর মতে অর্থ দাঁড়ায়: তুমি যে ধোঁকায় পড়েছ, ব্যাপার তেমন নয়। সেখানকার ক্রিয়াটি ৮২:৬ আয়াতের গাররাকা শব্দের একই পরিবারের।"
+          },
+          {
+            "en": "A further view follows in al-Qurtubi under the words it is said: the matter is not as they say, that there is no raising. Now the thing refused is a statement about the end, not about worship. So one small word may be turning away a claim to be right, a deception about Allah, or a denial that the dead will rise. Al-Qurtubi gives no verdict between them, and this page gives none either. The verse itself does not quote what the deniers said; each reading supplies it.",
+            "bn": "কুরতুবী এরপর 'বলা হয়েছে' বলে আরেকটি মত আনেন: তারা যে বলে পুনরুত্থান নেই, ব্যাপার তেমন নয়। এখানে যা প্রত্যাখ্যান করা হচ্ছে তা ইবাদত নিয়ে নয়, শেষ পরিণতি নিয়ে বলা কথা। তাহলে ছোট্ট একটি শব্দ হয়তো ফিরিয়ে দিচ্ছে সঠিক হওয়ার দাবি, হয়তো আল্লাহর ব্যাপারে ধোঁকা, হয়তো মৃতদের ওঠার অস্বীকৃতি। কুরতুবী এগুলোর মধ্যে কোনো রায় দেন না, এ পাতাও দিচ্ছে না। অস্বীকারকারীরা ঠিক কী বলেছিল, আয়াত তা উদ্ধৃত করেনি। প্রতিটি ব্যাখ্যা সেটুকু নিজের মতো করে জুড়ে নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truly, or Stop There",
+          "bn": "সত্যিই, নাকি থামো"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's list actually opens somewhere else. Kalla, he says, may have the meaning of haqqan, truly, and of ala, the particle that calls for attention, and then speech begins with it. On this reading kalla refuses nothing. It leans forward: truly, you deny the Recompense. The charge stays the same, but the word looks ahead to what is coming, not back to what was said. The same senses are recorded for kalla in other surahs, and the reflections on 80:11 and 102:5 set them out there.",
+            "bn": "কুরতুবীর তালিকা আসলে শুরু হয় অন্য জায়গা থেকে। তিনি বলেন, কাল্লা আসতে পারে হাক্কান অর্থাৎ 'সত্যিই' অর্থে, আর আলা অর্থে, যে শব্দ শ্রোতার মনোযোগ টানে। তখন কথা শুরু হয় এ শব্দ দিয়েই। এ পড়ায় কাল্লা কিছুই প্রত্যাখ্যান করে না। শব্দটি সামনে ঝুঁকে থাকে: সত্যিই, তোমরা প্রতিদানকে মিথ্যা বলো। অভিযোগ একই থাকে, তবে শব্দটির চোখ তখন পেছনের কথায় নয়, সামনের কথায়। অন্য সূরাতেও কাল্লার এসব অর্থ লেখা হয়েছে। ৮০:১১ ও ১০২:৫ আয়াতের আলোচনায় সেগুলো আছে।"
+          },
+          {
+            "en": "His last entry is different again: kalla as rad' and zajr, restraint and rebuke. He spells it out: do not be deceived by Allah's forbearance and His generosity, so that you leave off reflecting on His signs. Tafsir al-Jalalayn takes the word the same way and uses the same term: rad', restraint, from being deceived by the generosity of Allah Most High. Here kalla neither denies nor confirms a statement. It stops a person in the middle of what he is doing.",
+            "bn": "তাঁর শেষ মতটি আবার আলাদা: কাল্লা এখানে রাদ' ও যাজর, অর্থাৎ বাধা দেওয়া আর ধমক। তিনি খুলে বলেন: আল্লাহর সহনশীলতা আর অনুগ্রহে ধোঁকা খেয়ো না, খেয়ে তাঁর নিদর্শন নিয়ে ভাবা ছেড়ে দিয়ো না। তাফসীরে জালালাইনও শব্দটিকে এভাবেই নেয়, আর একই শব্দ ব্যবহার করে: রাদ', অর্থাৎ আল্লাহ তাআলার অনুগ্রহে ধোঁকা খাওয়া থেকে বাধা দেওয়া। এখানে কাল্লা কোনো কথাকে অস্বীকারও করে না, সমর্থনও করে না। মানুষ যা করছে, তার মাঝখানেই তাকে থামিয়ে দেয়।"
+          },
+          {
+            "en": "Notice what that last reading finds fault with. The generosity named in 82:6 is not the problem, and neither is the forbearance that lets a wrongdoer go on unpunished for a while. The fault lies in what the listener makes of them. He was given time, and he used the time to stop thinking. Al-Qurtubi's sentence joins the two: being deceived by forbearance, and leaving off reflection. The rebuke, on this reading, is meant to start the thinking again.",
+            "bn": "শেষ ব্যাখ্যাটি দোষ ধরে কোথায়, সেটা খেয়াল করার মতো। ৮২:৬ আয়াতে যে মহানুভবতার নাম এসেছে, সমস্যা তাতে নয়। যে সহনশীলতা অপরাধীকে কিছুদিন শাস্তি ছাড়া চলতে দেয়, সমস্যা তাতেও নয়। দোষ হলো শ্রোতা এ থেকে কী বুঝে নিল। তাকে সময় দেওয়া হয়েছিল, আর সেই সময়ে সে ভাবাই বন্ধ করে দিল। কুরতুবীর বাক্যে দুটি জিনিস একসঙ্গে বাঁধা: সহনশীলতায় ধোঁকা খাওয়া, আর চিন্তা ছেড়ে দেওয়া। এ পড়ায় ধমকটার উদ্দেশ্য সেই চিন্তাকে আবার জাগানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pause, Then Bal",
+          "bn": "একটু থামা, তারপর বাল"
+        },
+        "p": [
+          {
+            "en": "After the meanings of kalla, al-Qurtubi turns to recitation. He quotes Ibn al-Anbari: the good pause is on ad-din, at the end of this verse, and on rakkabak, at the end of 82:8, while a pause on kalla is ugly. Followed as he states it, the reciter rests where 82:8 closes, begins again with kalla, and carries it through to ad-din without stopping. The word is never left standing alone before a silence.",
+            "bn": "কাল্লার অর্থগুলোর পর কুরতুবী আসেন তিলাওয়াতের কথায়। তিনি ইবনুল আম্বারীর কথা আনেন: ভালো থামা হলো আদ-দীন শব্দে, অর্থাৎ এ আয়াতের শেষে, আর রাক্কাবাক শব্দে, অর্থাৎ ৮২:৮ আয়াতের শেষে। কাল্লায় থামা অসুন্দর। তাঁর কথা মানলে তিলাওয়াতকারী ৮২:৮ যেখানে শেষ সেখানে থামেন, তারপর কাল্লা থেকে আবার শুরু করে না থেমে আদ-দীন পর্যন্ত যান। নীরবতার আগে শব্দটি কখনো একা পড়ে থাকে না।"
+          },
+          {
+            "en": "Al-Qurtubi passes this on without giving Ibn al-Anbari's reason, so none is offered here. What can be said is that the judgement belongs to this verse and is not a rule for every kalla. On 80:11 al-Qurtubi himself allows a pause on the word when it is a rebuke, and on 83:14, where kalla and bal again stand side by side, the stop he describes is on bal, made to keep its lam distinct and not for the sake of a pause. The reflections on those verses give the details.",
+            "bn": "কুরতুবী কথাটি পৌঁছে দেন, কিন্তু ইবনুল আম্বারীর যুক্তি উল্লেখ করেন না। তাই এখানেও কোনো যুক্তি দেওয়া হলো না। এটুকু বলা যায়, এই মত এ আয়াতের জন্য, সব কাল্লার জন্য কোনো বাঁধা নিয়ম নয়। ৮০:১১ আয়াতে শব্দটি ধমকের অর্থে হলে কুরতুবী নিজেই তাতে থামার সুযোগ রাখেন। আর ৮৩:১৪ আয়াতে কাল্লা আর বাল আবার পাশাপাশি এসেছে, সেখানে তিনি যে থামার কথা বলেন তা বাল শব্দে, আর তা বিরতির জন্য নয়, লাম হরফটি স্পষ্ট রাখার জন্য। বিস্তারিত আছে ওই আয়াতগুলোর আলোচনায়।"
+          },
+          {
+            "en": "Then bal, rather. Al-Qurtubi defines its work in a short phrase: it is for negating something that came before and establishing something else. That gives the verse its movement. Something is cleared from the table, whether a claim, a delusion or an excuse, and something is set down in its place. What is set down is not a new accusation about worship or manners. It is denial of the Recompense, and the verse ends as soon as that has been said.",
+            "bn": "এরপর বাল, অর্থাৎ বরং। কুরতুবী অল্প কথায় এর কাজ বলে দেন: আগের কোনো জিনিসকে নাকচ করা আর অন্য কিছুকে সাব্যস্ত করা। আয়াতের গতি আসে এখান থেকেই। দাবি হোক, ধোঁকা হোক কিংবা অজুহাত, আগে একটা কিছু সরানো হয়, তারপর তার জায়গায় আরেকটা কিছু রাখা হয়। যা রাখা হয় তা ইবাদত বা আচরণ নিয়ে নতুন কোনো অভিযোগ নয়। তা হলো প্রতিদানকে মিথ্যা বলা, আর কথাটি বলা হতেই আয়াত শেষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "You Deny, or They Deny",
+          "bn": "তোমরা বলো, নাকি তারা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi records two ways of reciting the verb. Abu Ja'far read it with ya', yukadhdhibun, they deny. The others read it with ta', tukadhdhibun, you deny, because of His saying in 82:10, wa-inna 'alaykum la-hafizin, and indeed over you are keepers. On the reading with ta', then, those charged with denial are the same people who are told that keepers are over them. Al-Baghawi gives no reason for Abu Ja'far's reading and raises no objection to it. The Arabic printed here has ta', and in both readings what is denied is the same: ad-din.",
+            "bn": "ক্রিয়াটি তিলাওয়াতের দুটি ধরন বাগাভী লিখে রেখেছেন। আবু জা'ফর পড়েছেন ইয়া দিয়ে, ইউকাযযিবূন, তারা মিথ্যা বলে। বাকিরা পড়েছেন তা দিয়ে, তুকাযযিবূন, তোমরা মিথ্যা বলো। কারণ ৮২:১০ আয়াতে আল্লাহ বলেছেন, ওয়া ইন্না আলাইকুম লাহাফিযীন, তোমাদের উপর তো তত্ত্বাবধায়ক আছেন। তাহলে তা দিয়ে পড়লে যাদের বিরুদ্ধে অস্বীকারের অভিযোগ, তাদেরই জানানো হচ্ছে যে তাদের উপর তত্ত্বাবধায়ক আছেন। আবু জা'ফরের পড়ার কোনো কারণ বাগাভী দেননি, আপত্তিও তোলেননি। এখানে ছাপা আরবি পাঠে আছে তা। দুই পড়াতেই যা অস্বীকার করা হচ্ছে তা একই: আদ-দীন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Called a Lie",
+          "bn": "যাকে তারা মিথ্যা বলেছিল"
+        },
+        "p": [
+          {
+            "en": "The early glosses on ad-din are short. At-Tabari relates from Mujahid, on this verse, the reckoning, and in a second report the Day of Reckoning. From Qatadah he relates a fuller phrase: a day of severity, a day on which Allah requites the servants for their deeds. Qatadah's verb for requiting, yadinu, comes from the same root as din, so his gloss explains the word by its own family. At-Tabari's own wording, given above, sets reward and punishment beside recompense and reckoning.",
+            "bn": "আদ-দীনের প্রাচীন ব্যাখ্যাগুলো ছোট ছোট। এ আয়াতে তাবারী মুজাহিদ থেকে বর্ণনা করেন: হিসাব, আর দ্বিতীয় এক বর্ণনায়: হিসাবের দিন। কাতাদা থেকে আনেন আরেকটু বড় কথা: কঠিন এক দিন, যেদিন আল্লাহ বান্দাদের তাদের আমলের বদলা দেবেন। বদলা দেওয়ার জন্য কাতাদা যে ক্রিয়া বলেছেন, ইয়াদীনু, তা দীন শব্দের একই ধাতু থেকে। শব্দটিকে তিনি বুঝিয়েছেন তার নিজের পরিবারের শব্দ দিয়েই। তাবারীর নিজের কথা আগেই এসেছে, সেখানে প্রতিদান আর হিসাবের পাশে আছে সওয়াব ও শাস্তি।"
+          },
+          {
+            "en": "The later commentaries stay close to this. Al-Qurtubi says the reckoning, al-Baghawi recompense and reckoning, as-Sa'di recompense, and Ibn Kathir names the Hereafter, recompense and reckoning together. Some of these name an act and some name a day, and none of the commentators argues with another over it. None of them explains the word here as religion, a sense the reflection on 107:1 records from Ma'arif al-Qur'an. The fuller study of the Day's name belongs to the reflection on 82:15, and 83:11 returns to the people who deny it.",
+            "bn": "পরের তাফসীরগুলোও এর কাছাকাছি থাকে। কুরতুবী বলেন হিসাব, বাগাভী বলেন প্রতিদান ও হিসাব, সা'দী বলেন প্রতিদান, আর ইবন কাসীর একসঙ্গে নাম নেন আখিরাত, প্রতিদান ও হিসাবের। কেউ বলেছেন কাজের নাম, কেউ দিনের নাম, আর এ নিয়ে তাঁদের মধ্যে কোনো তর্ক নেই। এখানে কেউ শব্দটিকে ধর্ম অর্থে ব্যাখ্যা করেননি। সে অর্থ মাআরিফুল কুরআন থেকে উল্লেখ করা আছে ১০৭:১ আয়াতের আলোচনায়। এই দিনের নাম নিয়ে বিস্তারিত আলোচনা আছে ৮২:১৫ আয়াতে, আর যারা একে অস্বীকার করে তাদের কথা আবার এসেছে ৮৩:১১ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Beneath the Disobedience",
+          "bn": "নাফরমানির নিচে যা থাকে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the verse as a diagnosis. What drives you to confront the Generous and to meet Him with acts of disobedience, he writes, is only a denial in your hearts of the Hereafter, the recompense and the reckoning. He keeps the word al-Karim from 82:6 inside his sentence, so the two verses become question and answer. He also names a place, the heart. What others see is the sin; what the verse uncovers, on his reading, is the disbelief in being answerable that lies under it.",
+            "bn": "ইবন কাসীর এ আয়াতে পড়েন ভেতরের কারণ। তিনি লেখেন, মহানুভব রবের মুখোমুখি হতে আর নাফরমানি নিয়ে তাঁর সামনে দাঁড়াতে তোমাদের উসকে দেয় কেবল তোমাদের অন্তরের অস্বীকৃতি: আখিরাতের, প্রতিদানের, হিসাবের। ৮২:৬ আয়াতের আল-কারীম শব্দটি তিনি নিজের বাক্যে ধরে রাখেন, ফলে দুই আয়াত হয়ে ওঠে প্রশ্ন আর জবাব। জায়গাটার নামও তিনি বলেন: অন্তর। মানুষ দেখে গুনাহ। আর তাঁর পড়ায় আয়াতটি দেখায় গুনাহের নিচে কী আছে: জবাব দিতে হবে, এ কথায় অবিশ্বাস।"
+          },
+          {
+            "en": "As-Sa'di hears something else, persistence. With all this admonition and reminding, he writes, you still do not cease to hold on to denying the recompense. Ibn Kathir's sentence looks beneath the deed; as-Sa'di's looks at the time that has passed. The questions have been asked and the gifts have been listed, and nothing has moved. Their emphases differ, a hidden cause and an open refusal to change, and neither commentator sets his against the other. A denial can be both.",
+            "bn": "সা'দীর কানে বাজে অন্য জিনিস: অনড় থাকা। তিনি লেখেন, এত উপদেশ আর স্মরণ করানোর পরও তোমরা প্রতিদানকে মিথ্যা বলায় অটল হয়ে আছ। ইবন কাসীরের বাক্য তাকায় কাজের নিচে, সা'দীর বাক্য তাকায় পেরিয়ে যাওয়া সময়ের দিকে। প্রশ্ন করা হয়ে গেছে, দানগুলো গুনে শোনানো হয়েছে, তবু কিছুই নড়েনি। একজন জোর দেন লুকানো কারণে, অন্যজন বদলাতে না চাওয়ার প্রকাশ্য জেদে। কেউ নিজের কথাকে অন্যের বিপরীতে দাঁড় করান না। অস্বীকার একসঙ্গে দুটোই হতে পারে।"
+          },
+          {
+            "en": "Al-Qurtubi answers a question a careful reader might raise. How can bal bring in this denial when the surah has not spoken of it? Their denial of the raising, he says, was known, even though no mention of it had been made in this surah. The opening lines do describe the graves overturned in 82:4 and each soul knowing its deeds in 82:5, but they do not say that anyone rejected this. The denial is named here for the first time.",
+            "bn": "মনোযোগী পাঠকের মনে যে প্রশ্ন জাগতে পারে, কুরতুবী তার জবাব দেন। সূরায় যে অস্বীকারের কথা আসেইনি, বাল শব্দটি তা হঠাৎ আনে কীভাবে? তাঁর কথায়, পুনরুত্থান নিয়ে তাদের অস্বীকৃতি জানা কথাই ছিল, যদিও এ সূরায় তার উল্লেখ হয়নি। শুরুর আয়াতগুলোতে ৮২:৪-এ কবর উল্টে দেওয়ার কথা আছে, ৮২:৫-এ আছে প্রত্যেকের নিজের আমল জেনে যাওয়ার কথা। কিন্তু কেউ যে তা মানেনি, সে কথা সেখানে নেই। অস্বীকারের নাম এখানেই প্রথম নেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spoken Then, Asked of Us",
+          "bn": "সেদিনের কথা, আমাদের প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The commentators say whom they take the words to address. Al-Qurtubi says the people of Makkah, at-Tabari the disbelievers, al-Jalalayn the disbelievers of Makkah. The verse describes what the text describes: people who called the Recompense a lie. It licenses nothing against any living person or community, in that city or in any other. Nor does it let anyone call a sinning neighbour a denier. Ibn Kathir places the denial in the heart, and no reader can look into another person's heart.",
+            "bn": "কথাগুলো কাদের বলা, তাফসীরকারেরা তা জানিয়েছেন। কুরতুবী বলেন মক্কাবাসী, তাবারী বলেন কাফেররা, জালালাইন বলে মক্কার কাফেররা। আয়াতটি কেবল তাদেরই বর্ণনা দেয়, যাদের কথা এর ভাষ্যে আছে: যারা প্রতিদানকে মিথ্যা বলেছিল। আজকের জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না, সে শহরের হোক বা অন্য কোথাকার। গুনাহ করতে দেখে প্রতিবেশীকে অস্বীকারকারী বলার সুযোগও দেয় না। ইবন কাসীর অস্বীকারের জায়গা বলেছেন অন্তরকে, আর অন্যের অন্তর দেখার সাধ্য কোনো পাঠকের নেই।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to 82:9, and none gives an occasion for its revelation. The narrations in Ibn Kathir's abridged English for this stretch stand under the surah's opening and the verses before it. Ma'arif al-Qur'an, in a passage that covers 82:8 to 82:12, does not comment on these words separately. What has been set out above therefore rests on short glosses, most of them a sentence or two long, and it claims no more than they do.",
+            "bn": "এখানে পড়া কোনো তাফসীর ৮২:৯ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি, নাযিলের কোনো প্রেক্ষাপটও দেয়নি। এ অংশে ইবন কাসীরের সংক্ষেপিত ইংরেজি অনুবাদে যেসব বর্ণনা আছে, সেগুলো সূরার শুরু আর এর আগের আয়াতগুলোর অধীনে। মাআরিফুল কুরআন ৮২:৮ থেকে ৮২:১২ পর্যন্ত একসঙ্গে আলোচনা করে, কিন্তু এ কথাগুলো নিয়ে আলাদা কিছু বলে না। উপরের আলোচনা তাই দাঁড়িয়ে আছে ছোট ছোট ব্যাখ্যার উপর, যার বেশির ভাগই এক-দুই বাক্যের। সেগুলো যতটুকু বলে, এখানেও দাবি ততটুকুই।"
+          },
+          {
+            "en": "The surah does not argue with the denial. It goes on to the keepers of 82:10, and as-Sa'di opens his comment there with the plain consequence: you must be called to account for what you have done. The reflection on 82:11 describes those who write. For someone who does believe in the Day, the verse still leaves work. Belief can be sound on the tongue and absent from a decision. Before the next one, it is worth asking: would I do this if I expected to be asked about it?",
+            "bn": "সূরাটি এই অস্বীকারের সঙ্গে তর্কে নামে না। সোজা চলে যায় ৮২:১০ আয়াতের তত্ত্বাবধায়কদের কথায়। সা'দী সেখানে তাঁর আলোচনা শুরু করেন সরল পরিণামটি দিয়ে: তোমরা যা করেছ, তার হিসাব তোমাদের দিতেই হবে। যাঁরা লেখেন, তাঁদের কথা আছে ৮২:১১ আয়াতের আলোচনায়। যে মানুষ সেই দিনে বিশ্বাস করে, তার জন্যও এ আয়াতে কাজ রয়ে যায়। মুখে বিশ্বাস ঠিকই থাকে, অথচ সিদ্ধান্ত নেওয়ার সময় তার দেখা মেলে না। পরের একটা সিদ্ধান্তের আগে তাই নিজেকে জিজ্ঞেস করা যায়: এর জবাব দিতে হবে জানলে আমি কি কাজটা করতাম?"
+          }
+        ]
+      }
+    ]
+  },
   "82:11": {
     "sections": [
       {

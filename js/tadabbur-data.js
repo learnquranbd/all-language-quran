@@ -68763,6 +68763,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not mistake delay for approval: Allah knows every wrong, so if you were hurt, take heart, and if you did the hurting, put it right while you have time.",
     "lessonBn": "দেরি দেখে সম্মতি ভেবে বসবেন না। প্রতিটি অন্যায় আল্লাহ জানেন। আপনি মাযলুম হলে মনে সাহস রাখুন, আর অন্যায় আপনার হাতে হয়ে থাকলে সময় থাকতেই তা শুধরে নিন।"
+  },
+  "82:9": {
+    "reflectionEn": "A question was put to me a few lines ago: what has deceived you about your generous Lord? I was still looking for a polite answer when this verse gave the real one. No. You deny the Recompense. It does not say I forgot, or was busy, or meant to do better. It goes underneath the excuses, to whether I truly expect to answer for anything. My tongue says the Day is coming. Then I put off a debt, or speak harshly at home, as though nobody will ever ask. These words were said to people who called that Day a lie. I am not told to go looking for them. I am left asking how much of my own day is lived as if they were right.",
+    "reflectionBn": "একটু আগেই প্রশ্ন এসেছিল: তোমার মহানুভব রবের ব্যাপারে কিসে তোমাকে ধোঁকায় ফেলল? আমি তখনো ভদ্র একটা জবাব খুঁজছি, এর মধ্যেই এ আয়াত আসল জবাবটা দিয়ে দিল। না, তোমরা তো প্রতিদানকেই মিথ্যা বলো। ভুলে গিয়েছিলাম, ব্যস্ত ছিলাম, পরে শুধরে নেব ভেবেছিলাম, এসব কথা এখানে নেই। সব অজুহাতের তলায় গিয়ে আয়াতটি জানতে চায়, জবাব দিতে হবে, এ কথা আমি আদৌ মানি কি না। মুখে বলি, সেই দিন আসবে। তারপর কারও পাওনা ফেলে রাখি, ঘরে কড়া কথা বলি, যেন কেউ কোনোদিন জিজ্ঞেস করবে না। কথাগুলো বলা হয়েছিল তাদের, যারা সেই দিনকে মিথ্যা বলত। তাদের খুঁজে বেড়ানোর দায়িত্ব আমাকে দেওয়া হয়নি। আমার জন্য রইল শুধু এই প্রশ্ন: আমার দিনের কতটা কাটে এমনভাবে, যেন তাদের কথাই ঠিক?",
+    "pointsEn": [
+      "If I were certain of being asked about today, which one thing would I have done differently?",
+      "Which excuse do I reach for most often, and what does it hide about how seriously I take the reckoning?",
+      "Where have I read Allah's patience with me as a sign that the matter was closed?",
+      "Whose right am I holding back because I assume it will never be brought up?",
+      "When I am reminded of the Hereafter, what actually changes by the next morning?"
+    ],
+    "pointsBn": [
+      "আজকের দিনটা নিয়ে আমাকে জিজ্ঞেস করা হবেই, এ কথা নিশ্চিত জানলে কোন একটি কাজ আমি অন্যভাবে করতাম?",
+      "কোন অজুহাতটা আমি সবচেয়ে বেশি দিই? হিসাবকে আমি কতটা গুরুত্ব দিই, সে ব্যাপারে ওই অজুহাত কী আড়াল করে?",
+      "আমার প্রতি আল্লাহর ধৈর্যকে কোথায় আমি ধরে নিয়েছি ব্যাপারটা চুকে যাওয়ার লক্ষণ হিসেবে?",
+      "কথাটা আর কোনোদিন উঠবে না ভেবে আমি কার হক আটকে রেখেছি?",
+      "আখিরাতের কথা মনে করিয়ে দেওয়া হলে পরদিন সকালে আমার ভেতরে সত্যিই কী বদলায়?"
+    ],
+    "lessonEn": "Live as someone who expects to be asked: let belief in the Recompense show in today's dealings, and never take Allah's patience for permission.",
+    "lessonBn": "এমনভাবে চলুন যেন জবাব দিতে হবে। প্রতিদানে বিশ্বাস আজকের লেনদেন আর আচরণেই ফুটে উঠুক, আর আল্লাহর ধৈর্যকে কখনো অনুমতি ভাববেন না।"
   }
 };
 
