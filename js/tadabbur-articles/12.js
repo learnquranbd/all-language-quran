@@ -9119,6 +9119,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:91": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nine Words in Reply",
+          "bn": "নয় শব্দের জবাব"
+        },
+        "p": [
+          {
+            "en": "In 12:90 Yusuf (AS) tells his brothers who he is, names Allah's favour, and gives them a rule about taqwa and patience. 12:91 is what they say back. It is nine Arabic words in two halves. Tallahi laqad atharaka Allahu 'alayna: by Allah, Allah has certainly preferred you over us. Wa-in kunna la-khati'in: and we were indeed in the wrong. The first half is about him and the second is about them. Nothing is placed between the two by way of explanation, and the verse does not say which brother spoke.",
+            "bn": "১২:৯০ আয়াতে ইউসুফ (আঃ) ভাইদের জানিয়ে দেন তিনি কে, আল্লাহর অনুগ্রহের কথা বলেন, আর তাকওয়া ও সবরের একটা নিয়ম শোনান। ১২:৯১ তাদের জবাব। আরবিতে মাত্র নয়টি শব্দ, দুই ভাগে। তাল্লাহি লাকাদ আসারাকাল্লাহু আলাইনা: আল্লাহর কসম, আল্লাহ অবশ্যই তোমাকে আমাদের উপর প্রাধান্য দিয়েছেন। ওয়া ইন কুন্না লাখাতিঈন: আর আমরা সত্যিই অপরাধী ছিলাম। প্রথম ভাগ তাঁকে নিয়ে, দ্বিতীয় ভাগ নিজেদের নিয়ে। মাঝখানে কোনো কৈফিয়ত নেই। কোন ভাই কথাটা বলেছিল, আয়াত তা-ও বলে না।"
+          },
+          {
+            "en": "How the word tallahi is formed is told in the reflection on 12:73, where the same brothers swear that they are no thieves. On 12:8, al-Qurtubi and al-Baghawi hear an unspoken oath behind the brothers' complaint: by Allah, Yusuf and his brother are dearer to our father than we are. Both oaths are about who has been placed above whom. The first was sworn in private, as a grievance. This one is sworn to his face, and it grants the point.",
+            "bn": "তাল্লাহি শব্দটি কীভাবে গড়া, সে কথা আছে ১২:৭৩ আয়াতের আলোচনায়। সেখানে এই ভাইয়েরাই কসম করে বলেছিল, তারা চোর নয়। আর ১২:৮ আয়াতে ভাইদের অভিযোগের আড়ালে কুরতুবী আর বাগাভী একটি না-বলা কসম শুনতে পান: আল্লাহর কসম, ইউসুফ আর তার ভাই আমাদের পিতার কাছে আমাদের চেয়ে বেশি প্রিয়। দুটি কসমই এক বিষয়ে, কাকে কার উপরে রাখা হলো। প্রথমটি ছিল আড়ালে, ক্ষোভের সুরে। এবারেরটি তাঁর মুখের সামনে, আর এবার তারা কথাটা মেনে নিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Atharaka, Set Before Others",
+          "bn": "আসারাকা মানে অগ্রাধিকার"
+        },
+        "p": [
+          {
+            "en": "The verb is athara. Al-Qurtubi traces its form: originally it has two hamzas, the second of which is lightened; the one who does it is mu'thir, and the act is ithar. He then separates it from two verbs that sound close to it. One is used of stirring up soil, the other of passing on a report. What the brothers say, he concludes, is that Allah has favoured you over us and has chosen you. Ithar is also the word for what the Ansar did in 59:9, where people put others before themselves. Here the one who prefers is Allah.",
+            "bn": "ক্রিয়াটি হলো আসারা। কুরতুবী এর গড়ন দেখান: মূলে দুটি হামযা, দ্বিতীয়টি হালকা করে পড়া হয়। যে কাজটি করে সে মু'সির, আর কাজটির নাম ঈসার। এরপর কাছাকাছি শোনায় এমন দুটি ক্রিয়া থেকে তিনি একে আলাদা করেন। একটি বলা হয় মাটি আলগা করে তোলার বেলায়, অন্যটি কোনো কথা বর্ণনা করার বেলায়। তাঁর মতে ভাইদের কথার অর্থ: আল্লাহ তোমাকে আমাদের উপর মর্যাদা দিয়েছেন, তোমাকে বেছে নিয়েছেন। ৫৯:৯ আয়াতে আনসাররা যা করেছিলেন, তার নামও ঈসার। সেখানে মানুষ অন্যকে নিজের আগে রাখে। এখানে যিনি আগে রাখছেন, তিনি আল্লাহ।"
+          },
+          {
+            "en": "The other glosses stay close to this. Al-Baghawi: Allah chose you and favoured you over us. Al-Muyassar: He favoured you over us and gave you honour. As-Sa'di draws out a contrast inside the sentence. We did you the worst of wrongs, he has them say, and were eager to bring harm to you and to put you far from your father; and Allah preferred you and gave you power over what you want. In his reading the verb answers their own effort. They had pushed him down, and Allah had raised him.",
+            "bn": "অন্যদের ব্যাখ্যাও এর কাছাকাছি। বাগাভী: আল্লাহ তোমাকে বেছে নিয়েছেন, আমাদের উপর মর্যাদা দিয়েছেন। মুয়াসসার: তিনি তোমাকে আমাদের উপর মর্যাদা দিয়েছেন, সম্মানিত করেছেন। সা'দী বাক্যটির ভেতরের একটা বৈপরীত্য খুলে দেখান। তাঁর ভাষ্যে ভাইয়েরা যেন বলছে: আমরা তোমার সঙ্গে চরম মন্দ আচরণ করেছি, তোমাকে কষ্ট দিতে আর পিতার কাছ থেকে দূরে সরাতে উঠেপড়ে লেগেছিলাম। অথচ আল্লাহ তোমাকেই প্রাধান্য দিলেন, যা চাও তার সামর্থ্য দিলেন। এই পাঠে ক্রিয়াটি তাদের নিজেদের চেষ্টারই জবাব। তারা তাঁকে নিচে ঠেলেছিল, আল্লাহ তাঁকে উপরে তুলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Gifts They Listed",
+          "bn": "কোন গুণে তিনি এগিয়ে"
+        },
+        "p": [
+          {
+            "en": "Preferred in what? The verse does not say, and the commentators fill the space differently. At-Tabari names knowledge, forbearance and excellence, and al-Muyassar repeats those three. Al-Qurtubi has knowledge, forbearance, judgement, intellect and kingship. As-Sa'di speaks only of character: noble morals and fine traits. Ibn Kathir's list is the widest: his form and his character, his plenty, his kingship, his authority to act, and prophethood too. None of these lists mentions a father's love, which was the heart of the complaint in 12:8.",
+            "bn": "কিসে প্রাধান্য? আয়াত তা বলে না, আর তাফসীরকারেরা জায়গাটা ভরেন নানাভাবে। তাবারী বলেন ইলম, সহনশীলতা আর শ্রেষ্ঠত্বের কথা, মুয়াসসারেও এই তিনটিই আছে। কুরতুবীর তালিকায় ইলম, সহনশীলতা, বিচারবুদ্ধি, আকল আর রাজত্ব। সা'দী বলেন শুধু চরিত্রের কথা: উন্নত আখলাক আর সুন্দর স্বভাব। ইবন কাসীরের তালিকা সবচেয়ে লম্বা: গড়ন ও চরিত্র, সচ্ছলতা, রাজত্ব, কর্তৃত্ব, সঙ্গে নবুয়তও। পিতার ভালোবাসার কথা কোনো তালিকায় নেই, অথচ ১২:৮ আয়াতে অভিযোগের মূলেই ছিল সেটা।"
+          },
+          {
+            "en": "Ibn Kathir attaches a condition to the last item. Prophethood belongs on the list, he writes, on the view of those who do not hold the brothers to have been prophets. That question is an old one, and it is set out in the reflections on 12:8 and 12:10; nothing in this verse settles it. What the brothers do in it is simpler. They look at the brother they had wronged and say that he was given more, and by whom.",
+            "bn": "শেষ গুণটির সঙ্গে ইবন কাসীর একটি শর্ত জুড়ে দেন। তিনি লেখেন, নবুয়ত এ তালিকায় আসে তাঁদের মত অনুযায়ী, যাঁরা ভাইদের নবী মনে করেন না। প্রশ্নটি পুরোনো, ১২:৮ আর ১২:১০ আয়াতের আলোচনায় তা এসেছে। এ আয়াত দিয়ে তার মীমাংসা হয় না। ভাইয়েরা এখানে যা করছে তা আরও সরল। যে ভাইয়ের উপর তারা অন্যায় করেছিল, তাঁর দিকে তাকিয়ে তারা বলছে, তাঁকে বেশি দেওয়া হয়েছে, আর কে দিয়েছেন তা-ও বলছে।"
+          },
+          {
+            "en": "One quality keeps returning: hilm, forbearance. At-Tabari, al-Qurtubi and al-Muyassar all include it, and Qatada, in at-Tabari's report, needs nothing else. He places the words after the recognition and explains them in one phrase: Allah made you a forbearing man. In that gloss the brothers praise the very quality their own position now depends on. They have come for grain, they have just learned who holds it, and they have not yet heard what he will do. His answer comes in 12:92, and it bears the description out.",
+            "bn": "একটি গুণ বারবার ফিরে আসে: হিলম, সহনশীলতা। তাবারী, কুরতুবী আর মুয়াসসার তিন জায়গাতেই এটি আছে। আর তাবারীর বর্ণনায় কাতাদা শুধু এটুকুই বলেন। তিনি কথাটিকে রাখেন পরিচয় প্রকাশের পরে, আর এক বাক্যে এর অর্থ দেন: আল্লাহ তোমাকে একজন সহনশীল মানুষ বানিয়েছেন। এই ব্যাখ্যায় ভাইয়েরা ঠিক সেই গুণটির প্রশংসা করছে, যার উপর এখন তাদের নিজেদের অবস্থা নির্ভর করছে। তারা এসেছে শস্যের জন্য। শস্য কার হাতে, তা এইমাত্র জেনেছে। তিনি কী করবেন, তা এখনো শোনেনি। তাঁর জবাব আসে ১২:৯২ আয়াতে, আর সে জবাব এই বর্ণনাকেই সত্য প্রমাণ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Khati'a Is Not Akhta'a",
+          "bn": "খাতিআ আর আখতাআ"
+        },
+        "p": [
+          {
+            "en": "Now the second half. Al-Qurtubi glosses khati'in as mudhnibin, people who have sinned, from khati'a, which is said of someone who commits a khati'ah, a wrong. Al-Baghawi gives two words, mukhti'in and mudhnibin, mistaken and sinful, and then marks a difference between two verbs. Khati'a is said when a person acts on purpose, akhta'a when it was not on purpose. The brothers' word comes from the first. On al-Baghawi's distinction, then, they are not calling the deed an accident.",
+            "bn": "এবার দ্বিতীয় ভাগ। কুরতুবী খাতিঈন শব্দের অর্থ দেন মুযনিবীন, গুনাহগার। শব্দটি এসেছে খাতিআ থেকে, কেউ খাতীআহ বা অন্যায় করলে তা বলা হয়। বাগাভী দুটি শব্দ দেন, মুখতিঈন আর মুযনিবীন, ভুলকারী আর গুনাহগার। তারপর দুটি ক্রিয়ার পার্থক্য দেখান। খাতিআ বলা হয় কেউ ইচ্ছা করে কাজটি করলে, আর আখতাআ বলা হয় ইচ্ছা করে না করলে। ভাইদের শব্দটি এসেছে প্রথমটি থেকে। বাগাভীর এই পার্থক্য ধরলে, তারা কাজটিকে দুর্ঘটনা বলে চালাচ্ছে না।"
+          },
+          {
+            "en": "At-Tabari handles the word differently. He explains it as mukhti'in, people in error, and lists the two verbs one after the other with their nouns, without drawing a line between them here. As evidence he cites a verse of Umayya ibn al-Askar in which khati'a is said of two emigrants. The distinction between the deliberate and the unintended does appear in his commentary on 17:31, and the reflection on that verse takes it up. On 12:91 itself, it is al-Baghawi who states it.",
+            "bn": "তাবারী শব্দটি নিয়ে এগোন অন্যভাবে। তিনি এর অর্থ দেন মুখতিঈন, যারা ভুল করেছে। এরপর দুটি ক্রিয়া তাদের বিশেষ্যসহ পরপর উল্লেখ করেন, এখানে দুটির মাঝে কোনো রেখা টানেন না। প্রমাণ হিসেবে আনেন উমাইয়া ইবনুল আসকারের একটি কবিতার লাইন, যেখানে দুজন মুহাজিরের ব্যাপারে খাতিআ ক্রিয়াটি এসেছে। ইচ্ছাকৃত আর অনিচ্ছাকৃতের পার্থক্যটি তাঁর তাফসীরে আসে ১৭:৩১ আয়াতে, ওই আয়াতের আলোচনায় তা বলা আছে। খোদ ১২:৯১ আয়াতে কথাটা স্পষ্ট করে বলেন বাগাভী।"
+          },
+          {
+            "en": "On the shape of the clause the two agree. Both turn it into a denial with a single exception: in what we did to you, we were nothing but people in the wrong. At-Tabari fills in the deed: our parting you from your father and your brother, and the rest of what we did to you. Read this way the sentence leaves no room for a part that was justified. It does not say that they were wrong in some things, or that there was fault on more than one side.",
+            "bn": "বাক্যটির গড়ন নিয়ে দুজনে একমত। দুজনেই একে সাজান অস্বীকার আর একটিমাত্র ব্যতিক্রম দিয়ে: তোমার সঙ্গে যা করেছি, তাতে আমরা অপরাধী ছাড়া আর কিছুই ছিলাম না। কাজটা কী, তাবারী তা-ও বলে দেন: তোমাকে তোমার পিতা আর ভাই থেকে আলাদা করা, আর তোমার সঙ্গে করা আমাদের বাকি সব আচরণ। এভাবে পড়লে এমন কোনো অংশ বাকি থাকে না, যেটুকু ঠিক ছিল বলে দাবি করা যায়। কিছু বিষয়ে ভুল ছিল, কিংবা দোষ একাধিক পক্ষের, এমন কথা বাক্যটি বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Intended, Yet Off the Path",
+          "bn": "ইচ্ছা করেই পথ হারানো"
+        },
+        "p": [
+          {
+            "en": "If the word can suggest a mistake, how could men who planned the thing use it? Al-Qurtubi reports that this was put to Ibn 'Abbas (RA): how did they say we were khati'in, when they had done it deliberately? His answer, as al-Qurtubi gives it without a chain, is that even though they meant to do it, they did not mean it until they had missed the truth. So it is, the answer goes on, with everyone who commits a sin: he steps off the path of truth he was bound to, until he falls into doubt and disobedience.",
+            "bn": "শব্দটিতে যদি ভুলের আভাস থাকে, তবে যারা ভেবেচিন্তে কাজটি করেছিল তারা এ শব্দ বলে কী করে? কুরতুবী জানান, প্রশ্নটি ইবন আব্বাস (রাঃ)-কে করা হয়েছিল: তারা তো ইচ্ছা করেই করেছিল, তাহলে নিজেদের খাতিঈন বলল কীভাবে? কুরতুবী তাঁর জবাবটি এনেছেন কোনো সনদ ছাড়া। জবাবটি হলো: ইচ্ছা করে করলেও, সত্য থেকে সরে যাওয়ার আগে তারা সে ইচ্ছা করেনি। জবাবে আরও আছে, গুনাহ যে-ই করে তার বেলায় একই কথা। যে সত্যের পথে তার থাকার কথা, সে তা ছেড়ে বেরিয়ে যায়, শেষে গিয়ে পড়ে সন্দেহ আর নাফরমানিতে।"
+          },
+          {
+            "en": "The answer does not make the deed smaller. The surah has already shown the plan being discussed in 12:9 and 12:10, and al-Muyassar puts the word deliberately into the brothers' own confession: we were in the wrong through what we did on purpose, to you and to your brother. What the report adds is where the wrong began. A person can choose an act with full intent and still, in that very choosing, have lost sight of what is true.",
+            "bn": "এ জবাব কাজটিকে ছোট করে না। পরিকল্পনা নিয়ে তাদের আলাপ সূরাটি আগেই দেখিয়েছে, ১২:৯ আর ১২:১০ আয়াতে। মুয়াসসার তো ইচ্ছাকৃত কথাটি ভাইদের স্বীকারোক্তির ভেতরেই বসিয়ে দেয়: তোমার আর তোমার ভাইয়ের সঙ্গে আমরা জেনেবুঝে যা করেছি, তাতে আমরা অপরাধী ছিলাম। বর্ণনাটি যা যোগ করে তা হলো, অন্যায়ের শুরুটা কোথায়। মানুষ পুরো ইচ্ছা নিয়ে একটা কাজ বেছে নিতে পারে, আর ঠিক সেই বেছে নেওয়ার মুহূর্তেই সত্যটা তার চোখের আড়ালে চলে যেতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Young Then, Silent Since",
+          "bn": "তখন অল্পবয়সী, পরে নীরব"
+        },
+        "p": [
+          {
+            "en": "Yusuf's (AS) question in 12:89 had ended with the words when you were ignorant, and the commentators there explain the ignorance in several ways. At-Tabari: you did not know how it would turn out, for him or for you. Ibn Kathir: you did not know how great a thing you were committing. Al-Baghawi reports from al-Hasan that they were young, with the ignorance of youth. As-Sa'di allows two opposite tones: the phrase may be a way of excusing them, or a rebuke for acting as the ignorant do.",
+            "bn": "১২:৮৯ আয়াতে ইউসুফ (আঃ)-এর প্রশ্ন শেষ হয়েছিল এই কথায়: যখন তোমরা অজ্ঞ ছিলে। ওই আয়াতে তাফসীরকারেরা এ অজ্ঞতার নানা ব্যাখ্যা দেন। তাবারী: এর পরিণতি তাঁর আর তোমাদের বেলায় কী দাঁড়াবে, তা তোমরা জানতে না। ইবন কাসীর: কত বড় কাজ করে বসছ, তা তোমরা জানতে না। বাগাভী হাসান থেকে বর্ণনা করেন, তারা ছিল অল্পবয়সী, তারুণ্যের অজ্ঞতা ছিল তাদের সঙ্গে। সা'দী দুটি উল্টো সুরের সম্ভাবনা রাখেন: কথাটি তাদের পক্ষে একরকম ওজর হতে পারে, আবার অজ্ঞদের মতো কাজ করার জন্য তিরস্কারও হতে পারে।"
+          },
+          {
+            "en": "Al-Qurtubi, on 12:89, carries the idea of youth forward into our verse. He takes ignorant as evidence that they were young when they took Yusuf, and says their state had since become good. But if the deed belonged to youth, what are they confessing as grown men? On this reading, he says, we were in the wrong refers to what came after: they grew up and still did not tell their father what they had done, out of shame and out of fear of him. He also records the other view, that they were ignorant of the outcome.",
+            "bn": "কুরতুবী ১২:৮৯ আয়াতের আলোচনায় অল্পবয়সের এই ধারণাকে আমাদের আয়াত পর্যন্ত টেনে আনেন। অজ্ঞ শব্দটিকে তিনি প্রমাণ ধরেন যে ইউসুফকে নিয়ে যাওয়ার সময় তারা অল্পবয়সী ছিল, আর বলেন, এরপর তাদের অবস্থা ভালো হয়ে গিয়েছিল। কিন্তু কাজটা যদি অল্পবয়সের হয়, বড় হয়ে তারা কী স্বীকার করছে? তিনি বলেন, এই পাঠে আমরা অপরাধী ছিলাম কথাটি পরের সময়টুকু নিয়ে: তারা বড় হলো, তবু লজ্জায় আর পিতার ভয়ে নিজেদের কাজের কথা তাঁকে জানাল না। অন্য মতটিও তিনি উল্লেখ করেন, পরিণতি কী হবে তা তারা জানত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Plea Folded Inside",
+          "bn": "কথার ভাঁজে মাফের আবেদন"
+        },
+        "p": [
+          {
+            "en": "Do they ask to be forgiven? Not in so many words. Al-Qurtubi hears it all the same: contained in this, he says, is a request for pardon. Al-Baghawi introduces the sentence with a single word, mu'tadhirin, apologising. As-Suddi, in at-Tabari's report, says that when Yusuf (AS) told them I am Yusuf and this is my brother, they apologised to him and spoke these words about what they had done. Ma'arif al-Qur'an says they had no choice left but to confess their wrongs and admit his excellence, and that they said it in one voice.",
+            "bn": "তারা কি মাফ চাইছে? সরাসরি নয়। তবু কুরতুবী কথাটা শুনতে পান। তিনি বলেন, এর ভেতরেই আছে মাফের আবেদন। বাগাভী বাক্যটির আগে একটি শব্দ বসান, মু'তাযিরীন, মানে ক্ষমাপ্রার্থী হয়ে। তাবারীর বর্ণনায় সুদ্দী বলেন, ইউসুফ (আঃ) যখন তাদের বললেন আমি ইউসুফ আর এ আমার ভাই, তখন তারা তাঁর কাছে ক্ষমাপ্রার্থী হলো, আর নিজেদের কাজের ব্যাপারে এ কথা বলল। মাআরিফুল কুরআন বলে, নিজেদের অন্যায় স্বীকার করা আর তাঁর শ্রেষ্ঠত্ব মেনে নেওয়া ছাড়া তাদের আর উপায় ছিল না, আর কথাটা তারা বলেছিল একসুরে।"
+          },
+          {
+            "en": "Compare this with 12:97, where they stand before their father with nearly the same confession and ask outright: seek forgiveness for us. Here the request stays folded inside the admission. They say what he has been given and what they have done, and they stop. Whether they stopped from shame or from courtesy, the verse does not tell us. The effect is that the decision is left with him. He is not pressed, and nothing they say treats his pardon as something already owed to them.",
+            "bn": "১২:৯৭ আয়াতের সঙ্গে মিলিয়ে দেখুন। সেখানে তারা প্রায় একই স্বীকারোক্তি নিয়ে পিতার সামনে দাঁড়ায়, আর সোজাসুজি চায়: আমাদের জন্য ক্ষমা চেয়ে দিন। এখানে আবেদনটা স্বীকারোক্তির ভাঁজেই থেকে যায়। তাঁকে কী দেওয়া হয়েছে আর তারা কী করেছে, এটুকু বলে তারা থেমে যায়। এই থেমে যাওয়া লজ্জায়, নাকি সৌজন্যে, আয়াত তা জানায় না। এর ফল হলো, সিদ্ধান্তটা তাঁর হাতেই থাকে। তাঁর উপর কোনো চাপ নেই। তাদের কথায় এমন কোনো সুরও নেই যে মাফ পাওয়াটা যেন তাদের পাওনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Admission to the Last Measure",
+          "bn": "স্বীকারে কোনো ফাঁক নেই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di calls the second half ghayat al-i'tiraf, the utmost admission of the crime they had committed against Yusuf (AS). He uses the same word, ghayah, for the wrong itself: we did you the utmost wrong. In his comment the one is as full as the other. The verse describes these brothers, in this story, admitting what they did; it licenses nothing against any living person or community.",
+            "bn": "সা'দী দ্বিতীয় ভাগটির নাম দেন গায়াতুল ই'তিরাফ, ইউসুফ (আঃ)-এর সঙ্গে করা অপরাধের চূড়ান্ত স্বীকারোক্তি। অন্যায়টির বেলাতেও তিনি একই শব্দ আনেন, গায়াহ: আমরা তোমার সঙ্গে চূড়ান্ত মন্দ করেছি। তাঁর ব্যাখ্যায় অন্যায় যত পূর্ণ, স্বীকারও তত পূর্ণ। আয়াতটি এই কাহিনির এই ভাইদের নিজেদের কাজ স্বীকার করার বর্ণনা দেয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই।"
+          },
+          {
+            "en": "None of the eight commentaries read here attaches a hadith to this verse. A general narration on admitting sin, not tied to it, is one sentence of the long account in Sahih al-Bukhari (2661) of the slander against 'A'isha (RA), whose innocence Allah then revealed. Before that revelation the Prophet ﷺ said to her, among other words: \"when a person confesses his sin and asks Allah for forgiveness, Allah accepts his repentance.\" The words before these are quoted at 12:18, from another entry. She had no such sin to confess. The rule he stated is general, and it speaks of what is between a servant and Allah.",
+            "bn": "এখানে পড়া আটটি তাফসীরের কোনোটিই এ আয়াতের সঙ্গে কোনো হাদিস জুড়ে দেয়নি। গুনাহ স্বীকার নিয়ে একটি সাধারণ বর্ণনা আছে সহীহ বুখারীতে (২৬৬১), এ আয়াতের সঙ্গে তা বাঁধা নয়। সেটি আয়েশা (রাঃ)-এর বিরুদ্ধে অপবাদের দীর্ঘ বিবরণের একটি বাক্য, পরে আল্লাহ যাঁর নির্দোষিতা নাযিল করেন। সেই ওহীর আগে নবী ﷺ অন্যান্য কথার সঙ্গে তাঁকে বলেছিলেন: \"কেউ যখন নিজের গুনাহ স্বীকার করে আর আল্লাহর কাছে ক্ষমা চায়, আল্লাহ তার তওবা কবুল করেন।\" এর আগের কথাগুলো অন্য একটি বর্ণনা থেকে ১২:১৮ আয়াতের আলোচনায় উদ্ধৃত আছে। আয়েশা (রাঃ)-এর স্বীকার করার মতো তেমন কোনো গুনাহ ছিল না। তবে নিয়মটি সাধারণ, আর তা বান্দা ও আল্লাহর মাঝের বিষয় নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Sentences Worth Practising",
+          "bn": "দুটি বাক্যের অনুশীলন"
+        },
+        "p": [
+          {
+            "en": "The brothers' reply holds two sentences that are hard to say, and each can be practised alone. The first is for the person I have envied: Allah gave you this. It is harder than a compliment, because it stops treating the gift as an unfairness done to me. A colleague is promoted, our parents lean on a sister, a friend's work is praised where mine was passed over. To name Allah as the giver, aloud and to them, takes away the ground the envy stood on.",
+            "bn": "ভাইদের জবাবে দুটি বাক্য আছে, দুটোই মুখে আনা কঠিন, আর দুটোই আলাদা করে চর্চা করা যায়। প্রথমটি তার জন্য, যাকে আমি হিংসা করেছি: আল্লাহ তোমাকে এটা দিয়েছেন। প্রশংসা করার চেয়ে এটা কঠিন, কারণ এ কথা বললে তার পাওয়াটাকে আর আমার উপর করা অবিচার ভাবা চলে না। সহকর্মীর পদোন্নতি হলো, মা-বাবা ভরসা করেন বোনের উপর, বন্ধুর কাজের প্রশংসা হলো আর আমারটা কেউ দেখলই না। তার সামনে মুখ ফুটে দাতা হিসেবে আল্লাহর নাম নিলে হিংসার পায়ের নিচের মাটি সরে যায়।"
+          },
+          {
+            "en": "The second is for the person I have hurt: I was in the wrong. Al-Qurtubi's reading on 12:89 suggests adding the part we usually leave out, not only what I did but how long I kept quiet about it. Then stop, as they stopped. Do not offer youth or ignorance unless the other person raises it, and do not ask for the pardon as if it were due. What comes next belongs to them, and to Allah, who accepts whoever turns back.",
+            "bn": "দ্বিতীয়টি তার জন্য, যাকে আমি কষ্ট দিয়েছি: দোষ আমারই ছিল। ১২:৮৯ আয়াতে কুরতুবীর পাঠ থেকে আরেকটু যোগ করা যায়, যেটুকু আমরা সাধারণত চেপে যাই। শুধু কী করেছি তা নয়, কত দিন চুপ করে ছিলাম তা-ও। তারপর থেমে যান, যেমন তারা থেমেছিল। ওপাশের মানুষটি নিজে না তুললে অল্পবয়স বা না জানার কথা টানবেন না। মাফটা পাওনা, এমন সুরেও চাইবেন না। এরপর যা হবে তা তাঁর হাতে, আর আল্লাহর হাতে, যিনি ফিরে আসা বান্দাকে কবুল করেন।"
+          }
+        ]
+      }
+    ]
+  },
   "12:92": {
     "sections": [
       {

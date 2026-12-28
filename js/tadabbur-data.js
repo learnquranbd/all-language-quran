@@ -68643,6 +68643,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Turn to Allah while a hardship can still soften you and be lifted; do not leave humility for a day when regret no longer helps.",
     "lessonBn": "কষ্ট যত দিন মনকে নরম করতে পারে আর কেটেও যেতে পারে, তত দিনেই আল্লাহর দিকে ফিরুন। নত হওয়ার কাজটা এমন দিনের জন্য ফেলে রাখবেন না, যেদিন আফসোস আর কাজে আসে না।"
+  },
+  "12:91": {
+    "reflectionEn": "The man who controls the grain has just told them his name. They planned against him, brought their father a false story, and lived with the silence for years. Now they answer in nine words. By Allah, He has preferred you over us, and we were in the wrong. Long ago they had counted his place in their father's heart as an injustice to them. Now they say the preference was Allah's, and they say it to his face. He had said, when you were ignorant, and they do not hide behind it. I know both silences: the envy I never named, and the wrong I never owned. Which of these two sentences do I still owe, and to whom?",
+    "reflectionBn": "শস্যভান্ডার যাঁর হাতে, তিনি এইমাত্র নিজের নাম বলেছেন। এই মানুষটির বিরুদ্ধেই তারা ফন্দি এঁটেছিল, পিতাকে শুনিয়েছিল মিথ্যা গল্প, তারপর বছরের পর বছর চুপ করে থেকেছে। এবার তারা জবাব দেয় নয়টি শব্দে। আল্লাহর কসম, তিনি তোমাকে আমাদের উপর প্রাধান্য দিয়েছেন, আর আমরাই ছিলাম অপরাধী। একদিন পিতার মনে তাঁর জায়গাটাকে তারা নিজেদের উপর অবিচার ভেবেছিল। আজ তারা বলছে, এ প্রাধান্য আল্লাহর দেওয়া, আর বলছে তাঁর মুখের সামনে। তিনি বলেছিলেন, যখন তোমরা অজ্ঞ ছিলে। তারা সে কথার আড়ালে লুকায় না। দুটি নীরবতাই আমার চেনা: যে হিংসার কথা কখনো বলিনি, আর যে অন্যায় কখনো স্বীকার করিনি। এ দুই বাক্যের কোনটা আমার এখনো বলা বাকি, আর কাকে?",
+    "pointsEn": [
+      "Whose gift from Allah have I been treating as an unfairness to me?",
+      "Could I tell that person, plainly and without a sting, that Allah has given them something I was not given?",
+      "Is there a wrong I stopped doing long ago but have never told the truth about?",
+      "When someone hands me an easy excuse, such as you were young or you did not know, do I take it before I have admitted anything?",
+      "When I apologise, do I leave the other person free to answer, or do I press them for a pardon on the spot?"
+    ],
+    "pointsBn": [
+      "আল্লাহ কাকে এমন কিছু দিয়েছেন, যেটাকে আমি নিজের উপর অবিচার বলে ধরে বসে আছি?",
+      "কোনো খোঁচা না রেখে আমি কি তাকে সোজাসুজি বলতে পারি, আল্লাহ তোমাকে এমন কিছু দিয়েছেন যা আমাকে দেননি?",
+      "এমন কোনো অন্যায় কি আছে, যা বহু আগেই ছেড়ে দিয়েছি, কিন্তু তার সত্যটা আজও কাউকে বলিনি?",
+      "কেউ যখন সহজ একটা অজুহাত হাতে তুলে দেয়, তখন বয়স কম ছিল বা জানতে না, আমি কি কিছু স্বীকার করার আগেই সেটা লুফে নিই?",
+      "মাফ চাওয়ার সময় আমি কি অন্যজনকে জবাব দেওয়ার স্বাধীনতা দিই, নাকি তখনই মাফ করে দেওয়ার জন্য চাপ দিই?"
+    ],
+    "lessonEn": "Tell the one you envied that Allah gave them what they have, and tell the one you wronged that the fault was yours, without reaching for an excuse.",
+    "lessonBn": "যাকে হিংসা করেছেন তাকে বলুন, তার যা আছে তা আল্লাহরই দেওয়া। আর যার উপর অন্যায় করেছেন তাকে বলুন, দোষ আপনারই ছিল, কোনো অজুহাত না টেনে।"
   }
 };
 
