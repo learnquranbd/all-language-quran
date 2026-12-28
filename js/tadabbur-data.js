@@ -69363,6 +69363,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Nothing false surrounds the coming of that Day, so stop treating it as one more promise that may slip, and do something today that only makes sense if it is true.",
     "lessonBn": "সেই দিনের আসায় মিথ্যার কিছু নেই। তাই একে আর দশটা নড়বড়ে কথার মতো ধরবেন না। আজ এমন একটি কাজ করুন, যার মানে হয় কেবল দিনটি সত্য বলেই।"
+  },
+  "51:50": {
+    "reflectionEn": "Most running is away from something: a debt, a phone call, a feeling I do not want to name. Here I am told to run, and for once I am told where. Not away from Allah, though He is the One whose punishment is feared, but towards Him. The warning and the refuge come in the same short verse, and the refuge comes first. So the sin that makes me want to hide is the very reason to go back. I do not have to arrive clean; I have to set out. And the running may look like very little from outside: a prayer on time, an honest word of repentance, a habit put down. When fear rises today, which way do my feet turn?",
+    "reflectionBn": "আমরা বেশির ভাগ সময় দৌড়াই কিছু একটা থেকে পালাতে: কোনো দেনা, কোনো ফোনকল, এমন কোনো অনুভূতি যার নাম নিতে চাই না। এখানেও আমাকে দৌড়াতে বলা হচ্ছে, তবে এবার বলে দেওয়া হচ্ছে কোথায়। শাস্তির ভয় যাঁর, তাঁর থেকে দূরে নয়, বরং তাঁরই দিকে। ছোট্ট এই আয়াতে সতর্কবাণীও আছে, আশ্রয়ও আছে, আর আশ্রয়ের কথাটাই এসেছে আগে। তাই যে গুনাহ আমাকে লুকিয়ে থাকতে বলে, ফিরে যাওয়ার আসল কারণ সেটাই। পবিত্র হয়ে তবে পৌঁছাতে হবে, এমন নয়; আমাকে শুধু রওনা হতে হবে। বাইরে থেকে সেই দৌড় হয়তো খুব সামান্য দেখাবে: সময়মতো এক ওয়াক্ত নামাজ, মন থেকে তওবার একটি কথা, ছেড়ে দেওয়া একটা অভ্যাস। আজ ভয় জাগলে আমার পা কোন দিকে ঘুরবে?",
+    "pointsEn": [
+      "When something frightens or shames me, where do I run first, and what do I find when I get there?",
+      "Is there a sin that has kept me away from Allah, when it should have sent me back to Him?",
+      "What am I leaving this week, and what good thing am I putting in its place?",
+      "Do I treat a warning as an insult, or as word from someone who wants me safe?",
+      "If fleeing to Allah had to begin with one small act today, what would mine be?"
+    ],
+    "pointsBn": [
+      "ভয় পেলে বা লজ্জায় পড়লে আমি সবার আগে কোথায় ছুটি? সেখানে পৌঁছে কী পাই?",
+      "এমন কোনো গুনাহ কি আছে, যা আমাকে আল্লাহর কাছ থেকে দূরে সরিয়ে রেখেছে, অথচ সেটাই আমাকে তাঁর কাছে ফিরিয়ে আনার কথা ছিল?",
+      "এ সপ্তাহে আমি কী ছাড়ছি, আর তার জায়গায় কোন ভালো কাজ রাখছি?",
+      "কেউ সতর্ক করলে আমি কি অপমান বোধ করি, নাকি ভাবি সে আমার নিরাপত্তাই চায়?",
+      "আল্লাহর দিকে দৌড়টা যদি আজই ছোট্ট একটা কাজ দিয়ে শুরু করতে হয়, আমার সেই কাজটা কী হবে?"
+    ],
+    "lessonEn": "When fear or guilt rises, run towards Allah and not away from Him: leave one wrong, put an obedience in its place, and set out before you feel ready.",
+    "lessonBn": "ভয় বা অপরাধবোধ জাগলে আল্লাহ থেকে দূরে নয়, তাঁর দিকেই দৌড়ান: একটা গুনাহ ছাড়ুন, তার জায়গায় একটা নেক আমল রাখুন, আর নিজেকে প্রস্তুত মনে হওয়ার আগেই রওনা দিন।"
   }
 };
 

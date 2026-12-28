@@ -4055,6 +4055,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "51:50": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the So Comes From",
+          "bn": "'তাই' শব্দটা এল কোথা থেকে"
+        },
+        "p": [
+          {
+            "en": "Fa-firru ila Allah: so flee to Allah. The verse has eight Arabic words, and the first begins with fa, so, which ties the command to something already said. As-Sa'di finds the tie in the verses just before. Allah called His servants to look at His signs, he writes, signs that call for fear of Him and for turning back to Him; then He commanded what that looking was meant to lead to, which is fleeing to Him. The sky, the earth and the pairs of 51:47 to 51:49 were leading here.",
+            "bn": "ফাফিররূ ইলাল্লাহ: তাই আল্লাহর দিকে পালাও। আয়াতে আরবি শব্দ ৮টি। প্রথম শব্দের শুরুতেই আছে ফা, অর্থাৎ তাই। আদেশটা তাহলে আগের কোনো কথার সঙ্গে বাঁধা। সা'দী সেই যোগসূত্র পান ঠিক আগের আয়াতগুলোয়। তিনি লেখেন, আল্লাহ বান্দাদের ডেকেছেন তাঁর নিদর্শনের দিকে তাকাতে, যে নিদর্শন দেখলে তাঁকে ভয় করতে হয়, তাঁর কাছে ফিরতে হয়। তারপর দেখার আসল উদ্দেশ্যটাই আদেশ করলেন, আর তা হলো তাঁর দিকে পালানো। ৫১:৪৭ থেকে ৫১:৪৯ আয়াতের আকাশ, জমিন আর জোড়াগুলো আমাদের এখানেই নিয়ে আসছিল।"
+          },
+          {
+            "en": "Al-Qurtubi ties the word further back. The surah has told how earlier peoples denied their prophets and were destroyed, and because of that, he writes, Allah told His Prophet ﷺ to say to his people: so flee to Allah. As-Sa'di hears the so after the signs, al-Qurtubi after the ruins. The surah places both before this verse, the peoples in 51:32 to 51:46 and the signs straight after them. A reader may come to the command from wonder or from warning; it is the same command.",
+            "bn": "কুরতুবী শব্দটাকে বাঁধেন আরও পেছনে। আগের জাতিগুলো কীভাবে তাদের নবীদের মিথ্যাবাদী বলেছিল আর ধ্বংস হয়েছিল, সূরা তা শুনিয়েছে। কুরতুবী লেখেন, এ কারণেই আল্লাহ তাঁর নবী ﷺ-কে বললেন নিজের জাতিকে জানিয়ে দিতে: তাই আল্লাহর দিকে পালাও। সা'দীর কানে 'তাই' আসে নিদর্শনের পরে, কুরতুবীর কানে ধ্বংসস্তূপের পরে। সূরায় দুটোই এ আয়াতের আগে আছে: ৫১:৩২ থেকে ৫১:৪৬ আয়াতে জাতিগুলোর কথা, তার ঠিক পরেই নিদর্শন। পাঠক বিস্ময় থেকেও এ আদেশে পৌঁছাতে পারেন, সতর্কবাণী থেকেও। আদেশ সেই একটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Voice That Says I",
+          "bn": "যে কণ্ঠ বলে 'আমি'"
+        },
+        "p": [
+          {
+            "en": "The verses before it speak as We: We built the sky, We spread the earth, We created pairs. This verse ends in another voice: inni lakum minhu nadhirun mubin, I am to you from Him a clear warner. Al-Qurtubi names the speaker. Allah is telling His Prophet ﷺ, say to them, O Muhammad, that is, say to your people. The verse has no written qul, say; he supplies it as the sense. The wording agrees with him, since the speaker calls himself a warner from Him.",
+            "bn": "আগের আয়াতগুলোয় কথা বলছিল 'আমরা': আমরা আকাশ বানিয়েছি, আমরা জমিন বিছিয়েছি, আমরা জোড়া সৃষ্টি করেছি। এ আয়াতের শেষে কণ্ঠ বদলে যায়: ইন্নী লাকুম মিনহু নাযীরুম মুবীন, আমি তোমাদের জন্য তাঁর পক্ষ থেকে স্পষ্ট সতর্ককারী। কথাটা কার, কুরতুবী তা বলে দেন। আল্লাহ তাঁর নবী ﷺ-কে বলছেন, হে মুহাম্মদ, তাদের বলুন, অর্থাৎ আপনার জাতিকে বলুন। আয়াতে 'কুল', বলুন, শব্দটি লেখা নেই; অর্থ বোঝাতে তিনি তা যোগ করেছেন। আয়াতের শব্দও তাঁর কথার সঙ্গে মেলে, কারণ বক্তা নিজের পরিচয় দিচ্ছেন তাঁর পক্ষ থেকে আসা সতর্ককারী বলে।"
+          },
+          {
+            "en": "Who is being told to run? Al-Qurtubi has the Prophet's ﷺ own people in view. At-Tabari and al-Muyassar explain the command with a wider address, ayyuha an-nas, O people. Either way the verb is plural and no kind of sinner is singled out. The person who prays and the person who has never prayed hear the same word. So the verse is poor material for pointing at a neighbour. Whoever hears it recited is among those being told to get up and go.",
+            "bn": "দৌড়াতে বলা হচ্ছে কাদের? কুরতুবীর চোখে আছে নবী ﷺ-এর নিজের জাতি। তাবারী ও মুয়াসসার আদেশটা বোঝান আরও বড় ডাক দিয়ে: আইয়ুহান নাস, হে মানুষ। যেভাবেই ধরা হোক, আদেশটা সবাইকে একসঙ্গে, কোনো বিশেষ ধরনের গুনাহগারকে আলাদা করে নয়। যিনি নামাজ পড়েন আর যিনি কখনো পড়েননি, দুজনের কানে একই শব্দ আসে। তাই এ আয়াত প্রতিবেশীর দিকে আঙুল তোলার জিনিস নয়। তিলাওয়াত যার কানে পৌঁছায়, উঠে রওনা হওয়ার কথা তাকেও বলা হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ten Verses, One Destination",
+          "bn": "দশ আয়াত, গন্তব্যের নাম একবার"
+        },
+        "p": [
+          {
+            "en": "Words from f-r-r, the root for fleeing, come in ten verses of the Qur'an. In the other nine the word tells of a flight from something, or of a wish to get away. Musa (AS) fled from Pharaoh's people when he feared them (26:21). People run from death (33:16, 62:8), from the call of Nuh (AS) (71:6), from a brother on the Last Day (80:34). Startled donkeys bolt in 74:51. The rest are 18:18, 33:13 and 75:10. In none of these nine is the word for fleeing followed by ila, to, and a place to flee to.",
+            "bn": "ফ-র-র ধাতু, যার অর্থ পালানো, কুরআনের দশটি আয়াতে এসেছে। বাকি নয়টি আয়াতে শব্দটি বলে কিছু একটা থেকে পালানোর কথা, কিংবা সরে পড়তে চাওয়ার কথা। মূসা (আঃ) ভয় পেয়ে ফেরাউনের লোকদের কাছ থেকে পালিয়েছিলেন (২৬:২১)। মানুষ পালায় মৃত্যু থেকে (৩৩:১৬, ৬২:৮), নূহ (আঃ)-এর ডাক থেকে (৭১:৬), শেষ দিনে নিজের ভাইয়ের কাছ থেকে (৮০:৩৪)। ৭৪:৫১ আয়াতে ছুটে পালায় ভয় পাওয়া গাধার পাল। বাকিগুলো ১৮:১৮, ৩৩:১৩ আর ৭৫:১০। এই নয়টির কোনোটিতেই পালানোর শব্দটির পরে 'ইলা', অর্থাৎ দিকে, বলে কোনো গন্তব্যের নাম আসেনি।"
+          },
+          {
+            "en": "Among these ten, only 51:50 has the word as a command, and only here is it given an address: ila Allah, to Allah. This is our own observation from the wording of the ten verses, not a point made by the commentaries read here. It matters most beside 75:10, where man asks on the Last Day, where is the escape? The answer in 75:11 is that there is no refuge, and that verse has its own reflection. The command in 51:50 reaches the listener before that question has to be asked, while running can still take a person somewhere.",
+            "bn": "এই দশটির মধ্যে শুধু ৫১:৫০ আয়াতেই শব্দটি আদেশ হয়ে এসেছে, আর শুধু এখানেই তার সঙ্গে ঠিকানা দেওয়া আছে: ইলাল্লাহ, আল্লাহর দিকে। এটি দশটি আয়াতের শব্দ পাশাপাশি রেখে আমাদের নিজেদের পর্যবেক্ষণ, এখানে পড়া তাফসীরগুলোর বক্তব্য নয়। এর গুরুত্ব সবচেয়ে বেশি টের পাওয়া যায় ৭৫:১০ আয়াতের পাশে। সেখানে শেষ দিনে মানুষ জিজ্ঞেস করে, পালানোর জায়গা কোথায়? ৭৫:১১ আয়াতের জবাব: কোনো আশ্রয় নেই। সে আয়াতের আলোচনা তার নিজের জায়গায় আছে। ৫১:৫০ আয়াতের আদেশ শ্রোতার কাছে পৌঁছে যায় সেই প্রশ্ন ওঠার আগেই, যখন দৌড়ালে এখনো কোথাও পৌঁছানো যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Away From What, Towards What",
+          "bn": "কী ছেড়ে, কিসের দিকে"
+        },
+        "p": [
+          {
+            "en": "The verse names the destination but not the danger, so the commentators supply it. At-Tabari: flee, O people, from Allah's punishment to His mercy, by believing in Him, following His command and acting in obedience to Him. Al-Muyassar says nearly the same and adds belief in His Messenger. Al-Baghawi has from Allah's punishment to His reward, by faith and obedience. On this reading the ground is covered by belief and deeds.",
+            "bn": "আয়াত গন্তব্যের নাম বলেছে, বিপদের নাম বলেনি। সেটা জানান তাফসীরকারেরা। তাবারীর ব্যাখ্যা: হে মানুষ, আল্লাহর শাস্তি থেকে তাঁর রহমতের দিকে পালাও, তাঁর উপর ঈমান এনে, তাঁর আদেশ মেনে, তাঁর আনুগত্যে আমল করে। মুয়াসসার প্রায় একই কথা বলে, সঙ্গে যোগ করে তাঁর রাসূলের উপর ঈমান। বাগাভীর কথায়, আল্লাহর শাস্তি থেকে তাঁর সওয়াবের দিকে, ঈমান ও আনুগত্যের পথে। এভাবে পড়লে পথটা পার হতে হয় ঈমান আর আমল দিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi's own gloss is from disobeying Him to obeying Him. He then relays two sayings from Ibn 'Abbas (RA), without a chain: flee to Allah by repenting of your sins; and, flee from Him to Him, and act in obedience to Him. Al-Baghawi has the second as well. Ma'arif al-Qur'an, commenting on 51:50 to 51:55 together, gives the first, with the added words take shelter in Allah. Ibn Kathir does not name a danger at all: take refuge with Him, he says, and rely on Him in your affairs.",
+            "bn": "কুরতুবীর নিজের ব্যাখ্যা: তাঁর নাফরমানি থেকে তাঁর আনুগত্যের দিকে। এরপর সনদ ছাড়াই তিনি ইবন আব্বাস (রাঃ)-এর দুটি কথা আনেন। এক, গুনাহ থেকে তওবা করে আল্লাহর দিকে পালাও। দুই, তাঁর থেকে তাঁরই দিকে পালাও, আর তাঁর আনুগত্যে আমল করো। দ্বিতীয় কথাটি বাগাভীতেও আছে। মাআরিফুল কুরআন ৫১:৫০ থেকে ৫১:৫৫ একসঙ্গে আলোচনা করে প্রথম কথাটি আনে, তাতে আল্লাহর কাছে আশ্রয় নেওয়ার কথাও যোগ হয়। ইবন কাসীর কোনো বিপদের নামই নেন না। তাঁর কথা: তাঁর কাছে আশ্রয় নাও, আর নিজেদের সব বিষয়ে তাঁর উপর ভরসা করো।"
+          },
+          {
+            "en": "One reading in al-Qurtubi names a place on the map. Muhammad ibn 'Abdullah ibn 'Amr ibn 'Uthman ibn 'Affan explained the words as go out to Makkah. Al-Qurtubi passes it on and adds nothing. It is one man's reported reading, and no ruling about travel is drawn from it here. So the answers stand side by side: from punishment to mercy, from sins by way of repentance, into His care, out to Makkah. None of these commentators says that another answer is mistaken, and this article does not rank them.",
+            "bn": "কুরতুবীর আনা একটি ব্যাখ্যায় মানচিত্রের এক জায়গার নামও আছে। মুহাম্মদ ইবন আবদুল্লাহ ইবন আমর ইবন উসমান ইবন আফফান কথাটা বুঝিয়েছেন এভাবে: মক্কার দিকে বেরিয়ে পড়ো। কুরতুবী তা শুধু উল্লেখ করেন, আর কিছু বলেন না। এ একজন মানুষের বর্ণিত ব্যাখ্যা, সফর নিয়ে কোনো বিধান এখানে এর থেকে টানা হচ্ছে না। উত্তরগুলো তাই পাশাপাশি থাকে: শাস্তি থেকে রহমতে, গুনাহ থেকে তওবার পথে, তাঁর আশ্রয়ে, মক্কার দিকে। এই তাফসীরকারদের কেউ অন্য উত্তরকে ভুল বলেননি, এ লেখাও কোনোটিকে আগে-পরে সাজায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Departures, Four Arrivals",
+          "bn": "চার জায়গা ছেড়ে চার ঠিকানায়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di gives the fullest map of the journey. Fleeing to Him means leaving what Allah dislikes, outwardly and inwardly, for what He loves, outwardly and inwardly. Then he sets out four flights: from ignorance to knowledge, from disbelief to faith, from disobedience to obedience, and from heedlessness to the remembrance of Allah. Whoever completes these, he says, has completed the whole of the religion; what he dreaded is gone from him, and he has gained the utmost of what is sought. Dhu an-Nun al-Misri, in al-Qurtubi, also starts from ignorance to knowledge.",
+            "bn": "এ সফরের সবচেয়ে পূর্ণ মানচিত্র দেন সা'দী। তাঁর দিকে পালানো মানে আল্লাহ যা অপছন্দ করেন, প্রকাশ্যে ও অন্তরে, তা ছেড়ে তিনি যা ভালোবাসেন, প্রকাশ্যে ও অন্তরে, তার দিকে যাওয়া। এরপর তিনি চারটি পালানোর কথা বলেন: অজ্ঞতা থেকে ইলমে, কুফর থেকে ঈমানে, নাফরমানি থেকে আনুগত্যে, গাফিলতি থেকে আল্লাহর জিকিরে। যে এগুলো পূর্ণ করল, সে গোটা দ্বীনই পূর্ণ করল। যা নিয়ে তার ভয় ছিল তা কেটে গেল, আর যা চাওয়ার ছিল তার শেষ সীমা সে পেয়ে গেল। কুরতুবীতে যুন-নূন মিসরীর কথাও শুরু হয় অজ্ঞতা থেকে ইলমের দিকে যাওয়া দিয়ে।"
+          },
+          {
+            "en": "Each pair has two ends, and that is easy to miss. A habit dropped with nothing put in its place is a departure without an arrival. The pairs are also directions for whoever hears them. From disbelief to faith is a road held open, not a verdict to hand to a living person, whose heart Allah knows. And the last pair finds even those who have long believed and long obeyed, because heedlessness can settle on someone in the middle of a prayer.",
+            "bn": "প্রতিটি জোড়ার দুটি মাথা আছে, কথাটা সহজেই চোখ এড়িয়ে যায়। বদভ্যাস ছাড়লাম, কিন্তু তার জায়গায় কিছু রাখলাম না, তাহলে রওনা হলাম ঠিকই, পৌঁছালাম না। জোড়াগুলো আবার শ্রোতার নিজের পথের নির্দেশনা। কুফর থেকে ঈমানে যাওয়ার কথাটা খোলা রাখা এক পথ, জীবিত কোনো মানুষের গায়ে সেঁটে দেওয়ার রায় নয়; তার অন্তরের খবর আল্লাহই জানেন। আর শেষ জোড়াটি তাদেরও খুঁজে নেয়, যারা বহুদিন ধরে ঈমান আর আনুগত্যে আছে। গাফিলতি তো নামাজের মাঝখানেও এসে বসতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Returning Is Called Fleeing",
+          "bn": "ফিরে আসার নাম কেন পালানো"
+        },
+        "p": [
+          {
+            "en": "Coming back to someone is not usually called running away, and as-Sa'di explains why the word is right here. In returning to anyone other than Allah there are all kinds of fears and things disliked; in returning to Him there are all kinds of things loved, with safety, happiness and success. A person flees when danger lies behind and shelter lies ahead, and on his account that is exactly how this return stands. He adds a measure: the flight to Him is in proportion to the fear of Him.",
+            "bn": "কারও কাছে ফিরে আসাকে সাধারণত পালানো বলা হয় না। এখানে শব্দটা কেন মানায়, সা'দী তা বুঝিয়ে দেন। আল্লাহ ছাড়া অন্য কারও কাছে ফিরে গেলে আছে নানা রকম ভয় আর অপছন্দের জিনিস। তাঁর কাছে ফিরলে আছে নানা রকম প্রিয় জিনিস, সঙ্গে নিরাপত্তা, সুখ আর সফলতা। মানুষ তো তখনই পালায় যখন বিপদ পেছনে আর আশ্রয় সামনে। সা'দীর কথা অনুযায়ী এই ফেরার অবস্থাও ঠিক তা-ই। তিনি একটা মাপকাঠিও দেন: তাঁকে ভয় যতখানি, তাঁর দিকে পালানোও ততখানি।"
+          },
+          {
+            "en": "Ibn 'Abbas's (RA) words, from Him to Him, put the same Lord at both ends of the road: the One whose punishment is feared is the One to run to. So being afraid is no reason to stay away; it can be what starts a person walking. Three men who lived this are met at 9:118. As-Sa'di also writes that the servant flees from His decree to His decree. 'Umar (RA) once answered a question about plague in much the same terms, and the reflection on 2:243 tells that story. The shelter, too, is something Allah has decreed.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর 'তাঁর থেকে তাঁরই দিকে' কথাটায় পথের দুই মাথায় একই রব: যাঁর শাস্তির ভয়, ছুটে যেতে হবে তাঁরই কাছে। তাই ভয় লাগা দূরে থাকার কারণ নয়; সেই ভয় থেকেই কারও পথচলা শুরু হতে পারে। এভাবে বেঁচেছেন এমন তিনজন মানুষের দেখা মেলে ৯:১১৮ আয়াতে। সা'দী আরও লেখেন, বান্দা তাঁর ফয়সালা থেকে তাঁরই ফয়সালার দিকে পালায়। প্লেগ নিয়ে এক প্রশ্নের জবাবে উমর (রাঃ) প্রায় এমন কথাই বলেছিলেন, সে ঘটনা আছে ২:২৪৩ আয়াতের আলোচনায়। আশ্রয়টাও যে আল্লাহরই ফয়সালা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sayings That Turn It Inward",
+          "bn": "ভেতরের দিকে ফেরানো কিছু কথা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also gathers sayings that move the danger inside a person. Abu Bakr al-Warraq: flee from obeying Satan to obeying the Most Merciful. Al-Junayd: Satan calls to falsehood, so flee to Allah and He will protect you from him. 'Amr ibn 'Uthman: flee from your own selves to your Lord. Ma'arif al-Qur'an, citing al-Qurtubi, words the first two as a single saying, in which the base self and the devil together invite a person to sin and deceive him, and his need is to take refuge in Allah.",
+            "bn": "কুরতুবী এমন কিছু কথাও জড়ো করেন, যেখানে বিপদটা মানুষের নিজের ভেতরে। আবু বকর ওয়াররাক: শয়তানের আনুগত্য থেকে দয়াময়ের আনুগত্যের দিকে পালাও। জুনাইদ: শয়তান বাতিলের দিকে ডাকে, তাই আল্লাহর দিকে পালাও, তিনি তোমাদের তার হাত থেকে রক্ষা করবেন। আমর ইবন উসমান: নিজেদের নফস থেকে তোমাদের রবের দিকে পালাও। মাআরিফুল কুরআন কুরতুবীর বরাতে প্রথম দুজনের কথা একটি বক্তব্যে মিলিয়ে দেয়: নফস আর শয়তান মিলে মানুষকে গুনাহের দিকে ডাকে, ধোঁকা দেয়, তাই তার দরকার আল্লাহর কাছে আশ্রয় নেওয়া।"
+          },
+          {
+            "en": "Others widen it to everything. Sahl ibn 'Abdullah, whom al-Baghawi quotes too: flee from all that is other than Allah to Allah. Al-Husayn ibn al-Fadl gives a reason: whoever flees to someone else is not protected from Him. And 'Amr ibn 'Uthman has a second saying that steadies the whole picture: flee to what has already gone ahead for you from Allah, and do not rely on your own movements. The runner has to run, yet it is not his speed that saves him. These are the sayings of individuals, given without chains.",
+            "bn": "অন্যরা কথাটাকে ছড়িয়ে দেন সবকিছুর উপর। সাহল ইবন আবদুল্লাহ, যাঁর কথা বাগাভীও আনেন: আল্লাহ ছাড়া যা কিছু আছে, সব থেকে আল্লাহর দিকে পালাও। হুসাইন ইবন ফাদল কারণটা বলেন: যে অন্য কারও দিকে পালায়, সে আল্লাহর হাত থেকে রক্ষা পায় না। আমর ইবন উসমানের আরেকটি কথা পুরো ছবিটাকে স্থির করে: আল্লাহর কাছ থেকে তোমাদের জন্য যা আগেই নির্ধারিত হয়ে আছে তার দিকে পালাও, নিজেদের নড়াচড়ার উপর ভরসা কোরো না। দৌড়াতে তো হবেই, তবে দৌড়ের গতি কাউকে বাঁচায় না। এগুলো ব্যক্তিবিশেষের কথা, সনদ ছাড়া বর্ণিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reason Given for Running",
+          "bn": "দৌড়াতে বলার কারণ"
+        },
+        "p": [
+          {
+            "en": "Inni lakum minhu nadhirun mubin gives the listener a reason to move. At-Tabari spells it out: I am a warner to you from Allah; I warn you of His punishment and make you fear the torment He brought down on these nations whose stories He has told you, and which He will make them taste in the Hereafter. Mubin, he says, means that he makes his warning plain to you. Al-Qurtubi has, I warn you of His punishment for disbelief and disobedience. The same clause closes 51:51, after the command to set up no other god.",
+            "bn": "ইন্নী লাকুম মিনহু নাযীরুম মুবীন: রওনা হওয়ার কারণটা শ্রোতা এখানে পেয়ে যান। তাবারী তা খুলে বলেন: আমি আল্লাহর পক্ষ থেকে তোমাদের সতর্ককারী; তোমাদের সতর্ক করছি তাঁর শাস্তি নিয়ে, ভয় দেখাচ্ছি সেই আযাবের, যা তিনি এসব জাতির উপর নামিয়েছেন, যাদের কাহিনি তোমাদের শুনিয়েছেন, আর যা আখিরাতেও তাদের ভোগ করাবেন। মুবীন মানে, তাঁর কথায়, তিনি তোমাদের কাছে সতর্কবাণী পরিষ্কার করে দেন। কুরতুবীর ব্যাখ্যা: কুফর ও নাফরমানির জন্য তাঁর শাস্তি নিয়ে তোমাদের সতর্ক করছি। আল্লাহর সঙ্গে আর কোনো ইলাহ না বানানোর আদেশের পর একই বাক্য দিয়ে শেষ হয় ৫১:৫১ আয়াতও।"
+          },
+          {
+            "en": "The nations at-Tabari has in mind are the ones this surah has just named. Their end is told so that the hearer will move. The verse describes what the text describes, and it licenses nothing against any living person or community. None of the commentaries read here attaches a hadith from a named collection to the verse or gives an occasion for its revelation. The order of the sentence is worth keeping, too. The refuge is named first and the warning second, so the listener learns where to go before being told what to fear.",
+            "bn": "তাবারী যে জাতিগুলোর কথা বলছেন, এ সূরা একটু আগেই তাদের কথা শুনিয়েছে। তাদের পরিণতি বলা হয়েছে যাতে শ্রোতা নিজে নড়ে ওঠে। আয়াত যা বর্ণনা করছে তা-ই বর্ণনা করছে; জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। এখানে পড়া তাফসীরগুলোর কোনোটি এ আয়াতের সঙ্গে কোনো সংকলনের নাম দিয়ে হাদিস যোগ করে না, নাযিলের কোনো উপলক্ষও জানায় না। বাক্যের ক্রমটাও মনে রাখার মতো। আগে আশ্রয়ের নাম, পরে সতর্কবাণী। কী নিয়ে ভয়, তা শোনার আগেই শ্রোতা জেনে যান কোথায় যেতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Way My Feet Turn",
+          "bn": "আমার পা কোন দিকে ঘোরে"
+        },
+        "p": [
+          {
+            "en": "Al-Muyassar closes with an example. It mentions that the Messenger of Allah ﷺ would turn to prayer when a matter weighed on him, and this, it says, is fleeing to Allah. It names no source or grading for the report; a narration on the same point, from Abu Dawud, is discussed at 18:10. What al-Muyassar adds is the link with this verse. Someone standing quite still in a corner of the house, hands folded, may be running as this verse means it, while someone who has been busy all day may not have set out.",
+            "bn": "মুয়াসসার শেষ করে এক উদাহরণ দিয়ে। সেখানে বলা হয়েছে, কোনো বিষয় ভারী হয়ে উঠলে আল্লাহর রাসূল ﷺ নামাজের দিকে ফিরতেন, আর মুয়াসসারের কথায় এটাই আল্লাহর দিকে পালানো। বর্ণনাটির কোনো উৎস বা মান সেখানে বলা নেই; একই বিষয়ে আবু দাউদের এক বর্ণনার আলোচনা আছে ১৮:১০ আয়াতে। মুয়াসসার যা যোগ করে, তা হলো এ আয়াতের সঙ্গে যোগসূত্র। ঘরের এক কোণে হাত বেঁধে একদম স্থির দাঁড়িয়ে থাকা মানুষটি হয়তো এ আয়াতের অর্থে দৌড়াচ্ছেন। আবার সারা দিন ছুটোছুটি করা মানুষটি হয়তো এখনো রওনাই হননি।"
+          },
+          {
+            "en": "Everyone has a first place to run when a day goes wrong: a screen, sleep, work, a friend's voice, an old quarrel. Some of these are harmless and some are not, but none is where the verse sends us. So take as-Sa'di's four roads and choose a step on whichever is nearest: a question about the religion finally asked, a sin left with repentance, a neglected duty done, a few minutes of remembrance in an idle hour. The step can be small. At the end of that road, in at-Tabari's words, is His mercy.",
+            "bn": "দিনটা খারাপ গেলে সবারই ছুটে যাওয়ার একটা প্রথম জায়গা থাকে: ফোনের পর্দা, ঘুম, কাজ, বন্ধুর গলা, পুরোনো কোনো ঝগড়া। এর কিছু নির্দোষ, কিছু নয়, তবে আয়াত আমাদের এর কোনোটির দিকে পাঠায় না। তাই সা'দীর চারটি পথ সামনে রেখে যেটা সবচেয়ে কাছে, সেটায় একটা কদম ফেলুন: দ্বীনের যে প্রশ্নটা করা হয়নি সেটা করে ফেলা, তওবা করে একটা গুনাহ ছাড়া, ফেলে রাখা কোনো দায়িত্ব পালন করা, অবসরে কয়েক মিনিট জিকির। কদমটা ছোট হলেও চলে। সে পথের শেষে আছে, তাবারীর ভাষায়, তাঁর রহমত।"
+          }
+        ]
+      }
+    ]
+  },
   "51:52": {
     "sections": [
       {
