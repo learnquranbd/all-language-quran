@@ -70923,6 +70923,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Thank Allah for the faults He has kept covered, use the time He has given you to turn back, and do not finish other people's stories for them.",
     "lessonBn": "আল্লাহ আপনার যে দোষ ঢেকে রেখেছেন, তার জন্য শোকর করুন, ফিরে আসার যে সময় দিয়েছেন তা কাজে লাগান, আর অন্যের কাহিনির শেষটা নিজে থেকে বানিয়ে নেবেন না।"
+  },
+  "2:235": {
+    "reflectionEn": "A woman has lost her husband and is counting her days of waiting. Nearby, a man begins to think of marrying her. Allah does not scold him for the thought. He knew it would come. Then He sets the edges: you may hint, you may keep it in your heart, but do not draw a promise from her in secret, and do not settle on marriage until her term is over. I notice whose peace is being guarded. She is allowed her grief, and nobody may hurry her. And I see what Allah asks of a wish that is not wrong in itself: patience, clean words, an honest heart. He knows what is in mine tonight. That makes me careful. Then He says He forgives, and I can breathe.",
+    "reflectionBn": "একজন নারী স্বামী হারিয়ে ইদ্দতের দিন গুনছেন। কাছেই কোথাও একজন পুরুষের মনে তাঁকে বিয়ে করার ভাবনা আসে। এই ভাবনার জন্য আল্লাহ তাকে ধমক দেন না। বলেন, এ ভাবনা যে আসবে তা তিনি জানতেন। তারপর সীমা টেনে দেন: ইশারা করতে পারো, মনে রাখতে পারো, কিন্তু গোপনে তাঁর কাছ থেকে কথা আদায় কোরো না, আর ইদ্দত শেষ হওয়ার আগে বিয়ে পাকা কোরো না। আমি খেয়াল করি, কার শান্তি এখানে আগলে রাখা হচ্ছে। শোকটুকু তাঁর নিজের, কেউ তাড়া দিয়ে তা থেকে তাঁকে বের করে আনবে না। আরও দেখি, যে ইচ্ছা নিজে দোষের নয়, তার কাছেও আল্লাহ কী চান: সবর, পরিষ্কার কথা, সৎ মন। আজ রাতে আমার মনে কী আছে, তিনি জানেন। তাই সাবধান হই। তারপর তিনি বলেন, তিনি ক্ষমা করেন। তখন বুকটা হালকা হয়।",
+    "pointsEn": [
+      "Is there someone near me who is grieving, and have I been hurrying them towards what suits me?",
+      "When I want something that is allowed, can I wait for its time without pressing anyone?",
+      "Have I ever asked someone for a promise in private because I would have been ashamed to ask for it openly?",
+      "If the people I care about could see my intention as Allah sees it, what would I want to change first?",
+      "After I have said too much too soon, do I turn back to the One who forgives, or do I only look for excuses?"
+    ],
+    "pointsBn": [
+      "আমার কাছের কেউ কি শোকে আছেন? নিজের সুবিধার জন্য আমি কি তাঁকে তাড়া দিচ্ছি?",
+      "হালাল কিছু চাইলেও আমি কি কাউকে চাপ না দিয়ে তার সময়ের অপেক্ষা করতে পারি?",
+      "খোলাখুলি চাইতে লজ্জা হতো বলে আমি কি কখনো কারও কাছ থেকে আড়ালে কথা আদায় করেছি?",
+      "আল্লাহ আমার নিয়ত যেমন দেখেন, আপনজনেরাও যদি তেমন দেখতে পেতেন, আমি সবার আগে কী বদলাতে চাইতাম?",
+      "সময়ের আগেই বেশি বলে ফেলার পর আমি কি ক্ষমাশীল রবের দিকে ফিরি, নাকি শুধু অজুহাত খুঁজি?"
+    ],
+    "lessonEn": "Let a grieving person's time belong to them: keep an honest hope patiently, never press for a promise in private, and remember that Allah knows your heart and forgives.",
+    "lessonBn": "শোকের সময়টুকু শোকার্ত মানুষের নিজের। সৎ আশা থাকলে ধৈর্য ধরে তা মনে রাখুন, আড়ালে কথা আদায়ের চাপ দেবেন না, আর মনে রাখুন, আল্লাহ মনের খবর জানেন এবং ক্ষমা করেন।"
   }
 };
 

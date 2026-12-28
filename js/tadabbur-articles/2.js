@@ -22851,6 +22851,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:235": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Man Outside Her Door",
+          "bn": "দরজার বাইরের মানুষটি"
+        },
+        "p": [
+          {
+            "en": "Wa-la junaha 'alaykum fi-ma 'arradtum bihi min khitbati n-nisa': there is no blame on you for what you hint of a proposal to women. The verse before, 2:234, gave the widow her term and cleared the people around her. Now the speech turns to a man who has begun to think of her. Al-Qurtubi says the address is to all people, but the ruling concerns the man who has it in mind to marry a woman still in her waiting. The verse asks nothing new of a grieving woman. It tells him what he may say, what he may keep to himself, and what must wait.",
+            "bn": "ওয়ালা জুনাহা আলাইকুম ফীমা আররাদতুম বিহী মিন খিতবাতিন নিসা: নারীদের বিয়ের প্রস্তাব নিয়ে তোমরা ইশারায় যা বলো, তাতে তোমাদের গুনাহ নেই। আগের আয়াত ২:২৩৪ বিধবার ইদ্দতের মেয়াদ বলে দিয়েছিল, আর তাঁর চারপাশের মানুষকে দায়মুক্ত করেছিল। এবার কথা ফেরে সেই পুরুষের দিকে, যার মনে তাঁকে নিয়ে ভাবনা এসেছে। কুরতুবী বলেন, সম্বোধন সব মানুষকে, তবে বিধানটা তার জন্য যে ইদ্দতে থাকা কোনো নারীকে বিয়ে করার কথা মনে রাখে। শোকে থাকা নারীর কাছে আয়াতটি নতুন কিছু চায় না। পুরুষকে জানিয়ে দেয় সে কী বলতে পারে, কী মনে রাখতে পারে, আর কোন কাজে অপেক্ষা করতেই হবে।"
+          },
+          {
+            "en": "Which women are meant? At-Tabari has in view those waiting after a husband's death. Al-Muyassar and as-Sa'di include women whose divorce cannot be taken back. For them al-Qurtubi calls hinting allowed, as the sound view; al-Baghawi reports two opinions on another man's hint where the former husband could still marry her by a new contract, as after khul'. While a divorce can still be taken back, no other man may even hint: al-Qurtubi and Ibn Kathir report agreement on it, and al-Qurtubi explains that she is like a wife. That taking back is told at 2:228, and the term of a pregnant woman at 65:4.",
+            "bn": "কোন নারীদের কথা হচ্ছে? তাবারীর চোখে তাঁরা স্বামীর মৃত্যুর পর ইদ্দতে থাকা নারী। মুয়াসসার ও সা'দী সেই নারীদেরও ধরেন, যাঁদের তালাক আর ফিরিয়ে নেওয়া যায় না। তাঁদের বেলায় ইশারা করা জায়েয, কুরতুবী এটাকেই সঠিক মত বলেন। তবে যেখানে আগের স্বামী নতুন করে বিয়ে করতে পারেন, যেমন খুলার পর, সেখানে অন্য পুরুষের ইশারা নিয়ে বাগাভী দুই রকম মত আনেন। আর তালাক যতদিন ফিরিয়ে নেওয়া যায়, ততদিন অন্য কারও ইশারা করাও চলে না। কুরতুবী ও ইবন কাসীর এতে সবার ঐকমত্যের কথা জানান, আর কুরতুবী কারণ বলেন, তিনি তখনো স্ত্রীর মতোই। ফিরিয়ে নেওয়ার কথা আছে ২:২২৮ আয়াতের আলোচনায়, গর্ভবতী নারীর ইদ্দত ৬৫:৪ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Circling the Matter in Words",
+          "bn": "কথার চারপাশে ঘোরা"
+        },
+        "p": [
+          {
+            "en": "What is a hint? Al-Qurtubi derives ta'rid from the word for a thing's side: the speaker circles the matter, as it were, without bringing it into view. Its opposite is tasrih, saying it outright. At-Tabari calls it an indirect turn of speech from which the listener understands what plain words would have told. As-Sa'di: plain words can mean nothing except marriage; a hint may mean that or something else. So the woman who hears a hint may let it pass; nobody has asked her for an answer. Or she may name it: Sukaynah bint Hanzalah, at-Tabari reports, asked a learned visitor during her waiting if he was proposing.",
+            "bn": "ইশারা কাকে বলে? কুরতুবী তা'রীদ শব্দের মূল খুঁজে পান কোনো জিনিসের পাশ বা কিনারার অর্থে। বক্তা যেন বিষয়টার চারপাশে ঘোরেন, সামনে আনেন না। এর উল্টো হলো তাসরীহ, সোজাসুজি বলা। তাবারীর ভাষায় এ হলো কথার এমন আড়াল, যা থেকে শ্রোতা সেটুকুই বুঝে নেন যা খোলা কথায় বুঝতেন। সা'দী এক কথায় রেখাটা টানেন: স্পষ্ট কথার মানে বিয়ে ছাড়া আর কিছু হয় না, ইশারার মানে বিয়েও হতে পারে, অন্য কিছুও হতে পারে। তাই যে নারী ইশারা শুনলেন, তিনি চাইলে তা পাশ কাটিয়ে যেতে পারেন। কেউ তো তাঁর কাছে জবাব চায়নি। আবার কথাটা ধরিয়েও দিতে পারেন: তাবারী বর্ণনা করেন, সুকায়না বিনতে হানযালা নিজের ইদ্দতের মধ্যে এক আলিম মেহমানকে সোজা জিজ্ঞেস করেছিলেন, আপনি কি আমাকে বিয়ের প্রস্তাব দিচ্ছেন?"
+          },
+          {
+            "en": "Al-Bukhari (5124) keeps early examples on this very phrase. Ibn 'Abbas (RA) has the man say: \"I wish to marry, and I would love a righteous woman to be made easy for me\" (our translation). Al-Qasim's example tells her that she is honoured, that he is interested, and that Allah is bringing her good. 'Ata' says the man hints and does not declare; she may say she hears him, and promises nothing. Nor, he adds, should her guardian promise anything without her knowledge. These are early teachers' words, not a hadith of the Prophet ﷺ. 'Ata' will not have her spoken for behind her back.",
+            "bn": "ঠিক এই কথাটি নিয়ে প্রথম যুগের কিছু উদাহরণ ধরে রেখেছেন বুখারী (৫১২৪)। ইবন আব্বাস (রাঃ)-এর উদাহরণে পুরুষ বলে: \"আমি বিয়ে করতে চাই। আমার বড় ইচ্ছা, আমার জন্য একজন নেককার নারী সহজে মিলে যাক\" (আমাদের অনুবাদ)। কাসিমের উদাহরণে নারীকে জানানো হয়, তিনি সম্মানিত, তাঁর প্রতি আগ্রহ আছে, আর আল্লাহ তাঁর কাছে কল্যাণ পৌঁছে দিচ্ছেন। আতা বলেন, পুরুষ ইশারা করবে, খুলে বলবে না। নারী বলতে পারেন, আপনার কথা শুনছি, তবে কোনো কথা দেবেন না। তাঁর অভিভাবকও তাঁকে না জানিয়ে কাউকে কথা দেবেন না। এগুলো প্রথম যুগের আলিমদের কথা, নবী ﷺ-এর হাদীস নয়। নারীর আড়ালে তাঁর হয়ে কেউ কথা দিয়ে ফেলুক, আতা তা চান না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known Before You Spoke",
+          "bn": "বলার আগেই তিনি জানেন"
+        },
+        "p": [
+          {
+            "en": "Aw aknantum fi anfusikum: or what you keep hidden within yourselves. At-Tabari explains it as what a man conceals of proposing to her and meaning to marry her while she waits; there is no blame in this either, so long as the marriage is not concluded before the term ends. He notes that Arabic uses akanna for hiding a matter in the heart and kanna for sheltering a thing in a house or in the ground, as in the sheltered eggs of 37:49. Mujahid describes it as mentioning the proposal to himself and not letting her see it.",
+            "bn": "আও আকনানতুম ফী আনফুসিকুম: কিংবা যা তোমরা মনের ভেতর লুকিয়ে রাখো। তাবারীর ব্যাখ্যায়, নারীর ইদ্দতের সময় তাঁকে প্রস্তাব দেওয়া ও বিয়ে করার যে ইচ্ছা পুরুষ মনে গোপন রাখে, তাতেও গুনাহ নেই, যদি মেয়াদ শেষের আগে বিয়ে পাকা করা না হয়। তিনি বলেন, আরবিতে মনের কথা লুকানোর জন্য বলা হয় আকান্না, আর ঘরে বা মাটিতে কিছু আগলে রাখার জন্য কান্না, যেমন ৩৭:৪৯ আয়াতের আগলে রাখা ডিম। মুজাহিদের কথায়, পুরুষ প্রস্তাবের কথাটা নিজের মনেই বলে, নারীর সামনে তা প্রকাশ করে না।"
+          },
+          {
+            "en": "'Alima llahu annakum sa-tadhkurunahunna: Allah knows that you will think of them. Mujahid took it as thinking of her in the heart, al-Hasan as the proposal itself; at-Tabari joins heart and tongue. Several commentators hear gentleness here. Al-Muyassar says Allah knew that men would not manage to keep silent about them, being weak, and so allowed the hint and the hidden wish. Al-Qurtubi, too, traces the allowance to His knowledge of how strongly the self pulls and how weak people are at holding it. The feeling is not called a sin. Then comes wa-lakin, but.",
+            "bn": "আলিমাল্লাহু আন্নাকুম সাতাযকুরূনাহুন্না: আল্লাহ জানেন, তোমরা তাদের কথা ভাববে। মুজাহিদ বোঝেন মনে মনে ভাবা, হাসান বোঝেন বিয়ের প্রস্তাবই। তাবারী মন আর মুখ দুটোকেই ধরেন। কয়েকজন তাফসীরকার এখানে কোমলতার সুর শোনেন। মুয়াসসার বলেন, আল্লাহ জানতেন পুরুষেরা দুর্বল, তাঁদের কথা না তুলে চুপ থাকতে পারবে না, তাই ইশারা আর মনের ইচ্ছাটুকুর অনুমতি দিলেন। কুরতুবীও এই ছাড়ের কারণ দেখেন আল্লাহর জ্ঞানে: তিনি জানেন মনের টান কত প্রবল আর তা সামলাতে মানুষ কত দুর্বল। অনুভূতিটাকে গুনাহ বলা হলো না। তারপরই এল ওয়ালাকিন, কিন্তু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Secret Is Meant?",
+          "bn": "কোন গোপন কথা?"
+        },
+        "p": [
+          {
+            "en": "La tuwa'iduhunna sirran: do not promise them secretly. What is the sirr, the secret? Many took it as a pledge: do not make her swear, while she waits, to marry nobody else. Ibn 'Abbas, through 'Ali ibn Abi Talhah, explains: do not tell her you are in love and that she must promise to marry no other. At-Tabari reports the same sense from Sa'id ibn Jubayr, ash-Sha'bi, 'Ikrimah, as-Suddi and Mujahid, who also gave the words as do not slip away from me, for I am going to marry you. Al-Qurtubi names Malik here, with most of the people of knowledge.",
+            "bn": "লা তুওয়াইদূহুন্না সিররান: গোপনে তাদের সঙ্গে ওয়াদা কোরো না। এই সির বা গোপন জিনিসটা কী? অনেকে বলেন, অঙ্গীকার আদায় করা। মানে, ইদ্দতের মধ্যে তাঁর কাছ থেকে কথা নিয়ো না যে তিনি আর কাউকে বিয়ে করবেন না। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বোঝান: তাঁকে বোলো না যে তুমি তাঁর প্রেমে পড়েছ, তাই তিনি যেন কথা দেন, অন্য কাউকে বিয়ে করবেন না। তাবারী একই অর্থ আনেন সাঈদ ইবন জুবায়র, শা'বী, ইকরিমা, সুদ্দী ও মুজাহিদ থেকে। মুজাহিদ কথাটা এভাবেও বলেছেন: আমার হাতছাড়া হয়ো না, আমিই তোমাকে বিয়ে করব। কুরতুবী এ মতে মালিক ও অধিকাংশ আলিমের নাম করেন।"
+          },
+          {
+            "en": "Others said the secret is unlawful intimacy: Jabir ibn Zayd, Abu Mijlaz, al-Hasan, Ibrahim an-Nakha'i, Qatadah and ad-Dahhak. A second route from Ibn 'Abbas points the same way, and Qatadah is reported for the pledge as well, as is ad-Dahhak in Ibn Kathir. This is the view at-Tabari prefers. The Arabs, he argues, call intimacy sirr because it is hidden from sight. And if only a secret pledge were banned, the same pledge made openly would have to be allowed, which he says would leave the position of the whole community.",
+            "bn": "অন্যরা বলেন, গোপন জিনিসটা হলো হারাম সম্পর্ক। এ মত জাবির ইবন যায়দ, আবু মিজলায, হাসান, ইবরাহীম নাখঈ, কাতাদা ও দাহহাকের। ইবন আব্বাস (রাঃ) থেকে আরেকটি সূত্রও এদিকেই যায়, আর কাতাদার নামে অঙ্গীকারের মতটিও বর্ণিত আছে, ইবন কাসীরের বর্ণনায় দাহহাকের নামেও। তাবারী নিজে এই ব্যাখ্যাই বেছে নেন। তাঁর যুক্তি, আরবেরা নারী-পুরুষের একান্ত সম্পর্ককে সির বলে, কারণ তা চোখের আড়ালে থাকে। তা ছাড়া নিষেধ যদি শুধু গোপন অঙ্গীকারের হতো, তবে প্রকাশ্যে একই অঙ্গীকার জায়েয হয়ে যেত। তাঁর মতে এমন কথা গোটা উম্মতের অবস্থানের বাইরে চলে যায়।"
+          },
+          {
+            "en": "Two further readings stand beside these. Ibn Zayd: do not marry her in secret during the term, keep it quiet, and announce it once she is free. Al-Qurtubi gives ash-Shafi'i's as a ban on winning her over with talk of intimacy, since such talk with someone who is not your wife is indecent; al-Baghawi has the like from al-Kalbi. Ibn Kathir allows that the verse may cover all of it. The views are set down here with their holders, and none is chosen. Under each of them, a woman in mourning is spared being cornered.",
+            "bn": "এর পাশে আরও দুটি ব্যাখ্যা আছে। ইবন যায়দ বলেন: ইদ্দতের মধ্যে গোপনে বিয়ে করে চেপে রেখো না, যাতে মেয়াদ ফুরালে তা প্রকাশ করবে। শাফেঈর মত কুরতুবী এভাবে আনেন: একান্ত সম্পর্কের কথা বলে তাঁর মন টানার চেষ্টা কোরো না, কারণ স্ত্রী নন এমন কারও সঙ্গে এ ধরনের কথা অশ্লীল। বাগাভী কাছাকাছি কথা আনেন কালবী থেকে। ইবন কাসীর বলেন, আয়াতটি এ সবকিছুকেই ধারণ করতে পারে। মতগুলো এখানে যাঁর যাঁর নামে তুলে রাখা হলো, কোনোটা বেছে নেওয়া হয়নি। তবে প্রতিটি ব্যাখ্যাতেই শোকে থাকা এক নারী কোণঠাসা হওয়া থেকে রেহাই পান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Near May Words Come?",
+          "bn": "কথা কত কাছে যেতে পারে"
+        },
+        "p": [
+          {
+            "en": "Illa an taqulu qawlan ma'rufa: at-Tabari takes illa here as but, so: but say a fair word. Mujahid and others explain it as the hint already allowed. When Muhammad ibn Sirin asked 'Abidah, Ibn Kathir relays, he pointed to the family: the man says to her guardian, do not give her in marriage until you let me know. Ad-Dahhak goes further. The man may ask her to keep herself for him, and she may say she feels the same. That, al-Qurtubi remarks, comes close to promising.",
+            "bn": "ইল্লা আন তাকূলূ কাওলাম মা'রূফা: তাবারী এখানে ইল্লা শব্দটিকে ধরেন 'তবে' অর্থে। মানে, তবে ভালো কথা বলো। মুজাহিদ ও অন্যরা বলেন, এ হলো আগেই অনুমতি দেওয়া সেই ইশারা। ইবন কাসীর জানান, মুহাম্মাদ ইবন সীরীন আবীদাকে কথাটার মানে জিজ্ঞেস করেছিলেন। আবীদা দেখালেন পরিবারের দিকে: পুরুষ তাঁর অভিভাবককে বলবে, আমাকে না জানিয়ে তাঁর বিয়ে দেবেন না। দাহহাক আরও এগিয়ে যান। পুরুষ তাঁকে নিজের জন্য অপেক্ষা করতে বলতে পারে, আর তিনিও বলতে পারেন তাঁর মনও তাই চায়। কুরতুবী মন্তব্য করেন, এ তো প্রায় ওয়াদার মতোই।"
+          },
+          {
+            "en": "One phrase divided them: do not go ahead without me. Ibn 'Abbas allowed it; Mujahid disliked it, counting it a secret promise. Words like it appear in Muslim (1480). To Fatimah bint Qays (RA), waiting after a final divorce, the Prophet ﷺ sent the message \"that she should not be hasty in making a decision about herself\". Ibn 'Atiyya, in al-Qurtubi, reads it as counsel about whom she would marry, not as seeking her for himself. When her term was over, he married her to Usamah ibn Zayd (RA). More of her story is at 65:6.",
+            "bn": "একটি কথা নিয়ে তাঁদের মত ভাগ হয়ে যায়: আমাকে না জানিয়ে এগিয়ে যেয়ো না। ইবন আব্বাস (রাঃ) এতে দোষ দেখেননি। মুজাহিদ অপছন্দ করেছেন, তাঁর চোখে এ গোপন ওয়াদারই শামিল। এর কাছাকাছি কথা আছে মুসলিমে (১৪৮০)। ফাতিমা বিনতে কায়স (রাঃ) চূড়ান্ত তালাকের পর ইদ্দতে ছিলেন। নবী ﷺ তাঁকে বলে পাঠালেন, \"তিনি যেন নিজের ব্যাপারে তাড়াহুড়া করে সিদ্ধান্ত না নেন\"। কুরতুবীর উদ্ধৃতিতে ইবন আতিয়্যা বলেন, এ ছিল কাকে বিয়ে করবেন সে বিষয়ে পরামর্শ, নিজের জন্য চাওয়া নয়। ইদ্দত শেষে নবী ﷺ তাঁর বিয়ে দেন উসামা ইবন যায়দ (রাঃ)-এর সঙ্গে। তাঁর আরও কথা আছে ৬৫:৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Knot Has to Wait",
+          "bn": "গিঁট বাঁধার আগে অপেক্ষা"
+        },
+        "p": [
+          {
+            "en": "Wa-la ta'zimu 'uqdata n-nikahi hatta yablugha l-kitabu ajalah: do not resolve on the knot of marriage until the writing reaches its term. At-Tabari explains: do not make the contract firm between you and them before the waiting is over. The writing, al-Qurtubi says, is the limit and measure of time that Allah's Book has fixed; al-Baghawi says it is called so because it is a duty from Allah. At-Tabari points to where it is written, in 2:234. Resolve, the word used of divorce in 2:227, is now used of marriage.",
+            "bn": "ওয়ালা তা'যিমূ উকদাতান নিকাহি হাত্তা ইয়াবলুগাল কিতাবু আজালাহ: লিখিত মেয়াদ পূর্ণ না হওয়া পর্যন্ত বিয়ের গিঁট বাঁধার সংকল্প কোরো না। তাবারী বোঝান: ইদ্দত ফুরানোর আগে তোমাদের আর তাদের মধ্যে বিয়ের চুক্তি পাকা কোরো না। কুরতুবীর মতে এখানে কিতাব হলো সময়ের সেই সীমা ও পরিমাণ, যা আল্লাহর কিতাব ঠিক করে দিয়েছে। বাগাভী বলেন, আল্লাহর ফরয বলেই এর এই নাম। কোথায় লেখা আছে, তাবারী তা দেখিয়ে দেন ২:২৩৪ আয়াতে। ২:২২৭ আয়াতে সংকল্পের কথা এসেছিল তালাক নিয়ে, এখানে এল বিয়ে নিয়ে।"
+          },
+          {
+            "en": "Here the voices come together. Ibn Kathir reports the scholars' agreement that a contract made during the waiting is not valid, and al-Qurtubi counts this among the clear verses whose meaning is agreed. What follows when a couple have already done it was disputed, and that is a matter for a scholar. As-Sa'di explains why plain proposals are held back: they might move her to haste, even to saying her term was over before it was, and the first husband has a right that she not be promised to another during it.",
+            "bn": "এখানে এসে সবার কথা এক হয়ে যায়। ইবন কাসীর জানান, ইদ্দতের মধ্যে করা বিয়ের চুক্তি যে শুদ্ধ নয়, তাতে আলিমরা একমত। কুরতুবীও একে সেই স্পষ্ট আয়াতগুলোর মধ্যে ধরেন, যার অর্থ নিয়ে সবাই একমত। কেউ এমন চুক্তি করে ফেললে কী হবে, তা নিয়ে মতভেদ আছে, আর তা আলিমের কাছে নেওয়ার বিষয়। খোলাখুলি প্রস্তাব কেন আটকানো হলো, সা'দী তা বোঝান। তাতে নারী তাড়াহুড়ায় পড়তে পারেন, এমনকি মেয়াদ শেষ না হতেই শেষ বলে ফেলতে পারেন। আর প্রথম স্বামীরও হক আছে যে এ সময়ে তাঁকে অন্য কারও জন্য কথা দেওয়া হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Beware, and Do Not Despair",
+          "bn": "সাবধান, তবু নিরাশা নয়"
+        },
+        "p": [
+          {
+            "en": "Wa-'lamu anna llaha ya'lamu ma fi anfusikum fa-hdharuh: know that Allah knows what is within yourselves, so beware of Him. The words fi anfusikum came earlier in the verse with no blame attached; now they return with a warning. At-Tabari names what to beware of: concluding the marriage, or promising the secret, while she waits. Ibn Kathir says Allah directs men to harbour good about women and not evil, and as-Sa'di says: intend good, in fear of His punishment and hope of His reward.",
+            "bn": "ওয়া'লামূ আন্নাল্লাহা ইয়া'লামু মা ফী আনফুসিকুম ফাহযারূহ: জেনে রাখো, তোমাদের মনে যা আছে আল্লাহ তা জানেন, তাই তাঁকে ভয় করো। 'তোমাদের মনে' কথাটা আয়াতের শুরুর দিকে এসেছিল, সেখানে কোনো গুনাহ ছিল না। এবার তা ফিরে এল সতর্কবাণী নিয়ে। কোন জিনিস থেকে সাবধান, তাবারী তা বলে দেন: নারীর ইদ্দতের মধ্যে বিয়ে পাকা করা, কিংবা সেই গোপন ওয়াদা। ইবন কাসীর বলেন, নারীদের ব্যাপারে মনে মন্দ নয়, ভালোটাই রাখতে আল্লাহ পথ দেখাচ্ছেন। সা'দী বলেন, নিয়ত ভালো রাখো, তাঁর শাস্তির ভয়ে আর তাঁর সওয়াবের আশায়।"
+          },
+          {
+            "en": "Then the close: wa-'lamu anna llaha ghafurun halim, and know that Allah is Forgiving, Forbearing. Having warned them, Ibn Kathir says, He did not leave them to despair of His mercy. For at-Tabari, Ghafur means that He covers His servants' sins, here what men's hearts hid about women in their waiting, and Halim that He does not hurry to punish. As-Sa'di speaks of whoever sinned, repented and came back to his Lord. A man who said too much too soon can stop, turn to Allah, and leave her in peace.",
+            "bn": "তারপর শেষ কথা: ওয়া'লামূ আন্নাল্লাহা গাফূরুন হালীম, জেনে রাখো, আল্লাহ ক্ষমাশীল, সহনশীল। ইবন কাসীর বলেন, সতর্ক করার পর তিনি তাদের নিজের রহমত থেকে নিরাশ করে ছেড়ে দেননি। তাবারীর ব্যাখ্যায় গাফূর তিনি, যিনি বান্দার গুনাহ ঢেকে দেন, এখানে ইদ্দতে থাকা নারীদের নিয়ে পুরুষের মনে যা লুকানো ছিল তা। আর হালীম তিনি, যিনি শাস্তি দিতে তাড়াহুড়া করেন না। সা'দী বলেন তার কথা, যে গুনাহ করে তওবা করেছে, রবের কাছে ফিরে এসেছে। সময়ের আগে বেশি বলে ফেলা মানুষটিও থামতে পারে, আল্লাহর দিকে ফিরতে পারে, আর তাঁকে শান্তিতে থাকতে দিতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Someone to Race For",
+          "bn": "তাঁকে নিয়ে কোনো দৌড় নয়"
+        },
+        "p": [
+          {
+            "en": "The views above belong to the scholars named; this reflection takes no side and gives no ruling. Whether a message is a hint or a proposal, whether a term has ended, what to do about a promise already made: such questions go to a scholar you trust. The verse licenses nobody to crowd a widow with messages, to race others for her, or to read her silence as a yes. Nor does it let anyone shame her if she later marries, or shame a man for an honest hope he kept to himself.",
+            "bn": "উপরের মতগুলো যে আলিমদের নাম বলা হলো তাঁদেরই। এ আলোচনা কোনো পক্ষ নেয় না, কোনো ফতোয়াও দেয় না। কোনো বার্তা ইশারা না প্রস্তাব, ইদ্দত শেষ হলো কি না, আগেই দিয়ে ফেলা কথার কী হবে, এসব প্রশ্ন নিয়ে যান আপনার আস্থাভাজন কোনো আলিমের কাছে। বিধবাকে একের পর এক বার্তা পাঠিয়ে ঘিরে ধরার, তাঁকে পাওয়ার দৌড়ে নামার, কিংবা তাঁর চুপ থাকাকে সম্মতি ধরে নেওয়ার অনুমতি এ আয়াত কাউকে দেয় না। পরে তিনি বিয়ে করলে তাঁকে লজ্জা দেওয়ার অনুমতিও দেয় না, আর যে সৎ আশা মনে চেপে রেখেছিল, তাকে লজ্জা দেওয়ারও নয়।"
+          },
+          {
+            "en": "The visitors have gone, his shoes are still by the door, and there are papers to sign. If you care about the widow, let your care ask for nothing back: help with the papers, have someone she is at ease with sit beside her, let her speak of him as long as she likes. When the term is over, whoever wishes to propose can do it openly and with honour, and her answer is hers. The next verse, 2:236, turns to another ending, a marriage over before it had begun.",
+            "bn": "আত্মীয়রা চলে গেছেন, দরজার পাশে স্বামীর জুতা তখনো রাখা, সই করার কাগজ পড়ে আছে। তাঁর জন্য সত্যিই মায়া থাকলে সেই মায়া যেন বদলে কিছু না চায়। কাগজপত্রের কাজে সাহায্য করুন। যাঁর সঙ্গে তিনি স্বচ্ছন্দ, এমন কাউকে পাশে বসতে বলুন। স্বামীর কথা যতক্ষণ বলতে চান, বলতে দিন। ইদ্দত শেষ হলে যে প্রস্তাব দিতে চায়, সে খোলাখুলি আর সম্মানের সঙ্গে দিতে পারবে, আর জবাবটা হবে তাঁর নিজের। পরের আয়াত ২:২৩৬ বলে আরেক সমাপ্তির কথা, যে বিয়ে শুরু হওয়ার আগেই শেষ হয়ে গেল।"
+          }
+        ]
+      }
+    ]
+  },
   "2:236": {
     "sections": [
       {
