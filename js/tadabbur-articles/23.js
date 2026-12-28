@@ -1963,6 +1963,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "Leaders With a Following to Lose",
+          "bn": "যাদের পেছনে আগে থেকেই লোক"
+        },
+        "p": [
+          {
+            "en": "Nuh (AS) had spoken to his whole people, and his sentence was about Allah: worship Him, you have no god but Him (23:23). The reply comes from one circle among them, al-mala'. At-Tabari explains the word as a group of the nobles of Nuh's people, who rejected the oneness of Allah and called Nuh a liar. Ibn Kathir says the chiefs and the great ones among them. As-Sa'di adds a word that matters for the rest of the verse: they were al-matbu'un, the ones who were followed.",
+            "bn": "নূহ (আঃ) কথা বলেছিলেন গোটা জাতির সঙ্গে, আর তাঁর কথাটা ছিল আল্লাহকে নিয়ে: তাঁর ইবাদত করো, তিনি ছাড়া তোমাদের কোনো ইলাহ নেই (২৩:২৩)। জবাব এল তাদের ভেতরের একটি মহল থেকে, আল-মালা'। তাবারীর ব্যাখ্যায় এরা নূহের জাতির একদল অভিজাত লোক, যারা আল্লাহর তাওহীদ মানেনি আর নূহকে মিথ্যাবাদী বলেছিল। ইবন কাসীর বলেন, তাদের সরদার ও বড় বড় লোকেরা। সা'দী একটা শব্দ যোগ করেন, আয়াতের বাকি অংশ বুঝতে যেটা কাজে লাগে: এরা ছিল আল-মাতবূঊন, লোকে যাদের পেছনে চলত।"
+          },
+          {
+            "en": "Their audience was not Nuh (AS). At-Tabari has them speak to their people, O people, what is Nuh but a human like you, and al-Muyassar says they addressed the common folk among them. As-Sa'di names what they were doing: opposing their prophet, and warning others away from following him. So this is less a reply than a campaign. The reflection on 23:26 lingers over how he is discussed as if absent. Here we follow the complaints themselves.",
+            "bn": "তাদের শ্রোতা নূহ (আঃ) ছিলেন না। তাবারীর বর্ণনায় তারা কথা বলছে নিজেদের লোকজনের সঙ্গে: ওহে লোকেরা, নূহ তো তোমাদের মতোই একজন মানুষ। মুয়াসসার বলে, কথাটা তারা বলেছিল সাধারণ লোকদের। তারা কী করছিল, সা'দী তা খুলে বলেন: নিজেদের নবীর বিরোধিতা, আর তাঁর পেছনে চলা থেকে অন্যদের সতর্ক করা। তাই এটা যতটা জবাব, তার চেয়ে বেশি প্রচারণা। তাঁকে নিয়ে এমনভাবে কথা হচ্ছে যেন তিনি সামনে নেই, ২৩:২৬-এর আলোচনায় সেদিকটা এসেছে। এখানে আমরা দেখব আপত্তিগুলোকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A True Premise, a False Verdict",
+          "bn": "কথা সত্য, রায় ভুল"
+        },
+        "p": [
+          {
+            "en": "Ma hadha illa basharun mithlukum: this is nothing but a human like you. At-Tabari has them repeat the point: he is only a man like you, and like any one of you. Al-Muyassar adds that nothing marks him out from you. Ibn Kathir supplies the question hidden underneath: he is a human like you, so how was revelation given to him and not to you? In this clause the leaders do not say what is wrong with the message. They ask why this man should be the one carrying it.",
+            "bn": "মা হাযা ইল্লা বাশারুম মিসলুকুম: এ তো তোমাদের মতো মানুষ ছাড়া কিছু নয়। তাবারীর বর্ণনায় তারা কথাটা আবারও বলে: সে তোমাদেরই মতো মানুষ, তোমাদের যে কোনো একজনের মতো। মুয়াসসার যোগ করে, তোমাদের থেকে তাকে আলাদা করার মতো কিছুই তার নেই। ভেতরের প্রশ্নটা ইবন কাসীর মুখে এনে দেন: সে তো তোমাদের মতোই মানুষ, তাহলে তোমাদের বাদ দিয়ে তার কাছে ওহী এল কীভাবে? বার্তায় ভুলটা কোথায়, এ অংশে নেতারা তা বলে না। তারা জানতে চায়, এই লোকটাই কেন তা বয়ে আনবে।"
+          },
+          {
+            "en": "Taken by itself, the statement is true. Nuh (AS) never claimed anything else: in 11:31 he tells his people, nor do I tell you that I am an angel. What goes wrong is the use the leaders make of it. They turn a fact about his nature into a verdict on his mission, as if being human left no room for being sent. That is why the messengers of 14:11 could say the same of themselves, we are only humans like you, and still refuse the conclusion.",
+            "bn": "আলাদা করে দেখলে কথাটা সত্য। নূহ (আঃ) কখনো অন্য কিছু দাবিও করেননি। ১১:৩১-এ তিনি নিজের জাতিকে বলেন, আমি এ কথাও বলি না যে আমি ফেরেশতা। ভুলটা হলো নেতারা কথাটা যে কাজে লাগায়, সেখানে। তাঁর স্বভাবের একটা সত্যকে তারা বানিয়ে ফেলে তাঁর দায়িত্বের উপর রায়, যেন মানুষ হলে আর রাসূল হওয়ার জায়গা থাকে না। এ কারণেই ১৪:১১-এর রাসূলগণ নিজেদের সম্পর্কে একই কথা বলতে পেরেছিলেন, আমরা তো তোমাদের মতোই মানুষ, অথচ সিদ্ধান্তটা মানেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Motive Handed to the Crowd",
+          "bn": "জনতার হাতে ধরানো মতলব"
+        },
+        "p": [
+          {
+            "en": "Next comes a motive: yuridu an yatafaddala 'alaykum, he wants to set himself above you. The verb is from the root of fadl, superiority or merit. At-Tabari explains it as wanting the superiority over you to become his, so that he is followed and you are his followers. Al-Baghawi says nearly the same, that he seeks honour by having merit over you. Al-Qurtubi puts it in terms of rank: he would be your lord and stand over you, by being the one who is followed.",
+            "bn": "এরপর একটা মতলব: ইউরীদু আই ইয়াতাফাদ্দালা আলাইকুম, সে তোমাদের উপরে উঠতে চায়। ক্রিয়াটি এসেছে ফাদল-এর ধাতু থেকে, যার অর্থ শ্রেষ্ঠত্ব বা মর্যাদা। তাবারীর ব্যাখ্যা: সে চায় তোমাদের উপর শ্রেষ্ঠত্বটা তার হোক, সে হবে অনুসৃত আর তোমরা তার অনুসারী। বাগাভীও প্রায় একই কথা বলেন, তোমাদের উপর মর্যাদা পেয়ে সে সম্মানিত হতে চায়। কুরতুবী কথাটা বলেন পদমর্যাদার ভাষায়: সে তোমাদের নেতা হবে, তোমাদের উপরে থাকবে, কারণ লোকে তার পেছনে চলবে।"
+          },
+          {
+            "en": "Others tie the charge to his claim. Ibn Kathir reads it as rising over you and making himself great by claiming prophethood. As-Sa'di has the leaders say that his aim, when he claimed to be a prophet, was to gain a merit over you so as to be followed; otherwise, what makes him better than you when he is of your own kind? Al-Muyassar gives the bluntest version: by what he says he wants only leadership and superiority over you. The commentators are explaining an accusation in all of this. None of them is describing Nuh (AS).",
+            "bn": "অন্যরা অভিযোগটা জুড়ে দেন তাঁর দাবির সঙ্গে। ইবন কাসীরের পাঠে এর মানে, নবুওয়াতের দাবি তুলে সে তোমাদের উপরে উঠছে আর নিজেকে বড় করছে। সা'দীর বর্ণনায় নেতারা বলছে, নবী হওয়ার দাবি করার পেছনে তার উদ্দেশ্য ছিল তোমাদের চেয়ে বাড়তি মর্যাদা পাওয়া, যাতে লোকে তার পেছনে চলে। নইলে সে তো তোমাদেরই জাতের, তোমাদের চেয়ে সে বড় হয় কীসে? মুয়াসসারের ভাষা সবচেয়ে সোজা: এ কথা বলে সে শুধু নেতৃত্ব আর তোমাদের উপর শ্রেষ্ঠত্বই চায়। এ সবই একটা অভিযোগের ব্যাখ্যা। নূহ (আঃ) কেমন ছিলেন, তাফসীরকারদের কেউ এখানে সে বর্ণনা দিচ্ছেন না।"
+          },
+          {
+            "en": "The Qur'an gives his own words on what he wanted. I have asked you for no payment, he says in 10:72; my reward is only from Allah. He says it again in 11:29 and in 26:109, where the reflection on that verse dwells on it. One observation is our own; as-Sa'di does not spell it out here. He calls the accusers chiefs who were followed, and their charge is that Nuh (AS) wants to be followed. What they accused him of seeking was a standing they already had. A similar charge is later laid on Musa and Harun (AS), and the reflection on 10:78 gives as-Sa'di's answer to it.",
+            "bn": "তিনি কী চেয়েছিলেন, কুরআন তা তাঁর নিজের মুখেই শোনায়। ১০:৭২-এ তিনি বলেন, আমি তোমাদের কাছে কোনো পারিশ্রমিক চাইনি, আমার পারিশ্রমিক কেবল আল্লাহর কাছে। ১১:২৯-এ আবার বলেন, ২৬:১০৯-এও বলেন, আর সে আয়াতের আলোচনায় কথাটা বিস্তারিত এসেছে। এখানে একটা পর্যবেক্ষণ আমাদের নিজেদের, সা'দী তা এখানে খুলে বলেননি। অভিযোগকারীদের তিনি বলেন এমন সরদার, যাদের পেছনে লোকে চলত। আর তাদের অভিযোগ হলো, নূহ (আঃ) চান লোকে তাঁর পেছনে চলুক। তিনি যা চাইছেন বলে তারা অভিযোগ করল, সে মর্যাদা তাদের নিজেদেরই আগে থেকে ছিল। কাছাকাছি একটা অভিযোগ পরে ওঠে মূসা ও হারূন (আঃ)-এর বিরুদ্ধে। সা'দী তার যে জবাব দেন, তা আছে ১০:৭৮-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No One Can Fence Off Grace",
+          "bn": "অনুগ্রহে বেড়া দেওয়া যায় না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not leave the objection in Nuh's time. This way of opposing, he says, has never stopped being found among those who deny the messengers, and Allah has answered it, on the tongues of His messengers, with an answer that fully satisfies. He then quotes the exchange in 14:10 and 14:11, where peoples tell their messengers that they are only humans, and the messengers reply that they are indeed humans like them, but Allah confers favour on whom He wills of His servants.",
+            "bn": "সা'দী আপত্তিটাকে নূহ (আঃ)-এর যুগে আটকে রাখেন না। তিনি বলেন, রাসূলদের যারা মিথ্যা বলে, তাদের মধ্যে এ ধরনের বিরোধিতা বরাবরই থেকে গেছে। আর আল্লাহ তাঁর রাসূলদের মুখ দিয়েই এর পূর্ণ ও সন্তোষজনক জবাব দিয়েছেন। তারপর তিনি উদ্ধৃত করেন ১৪:১০ ও ১৪:১১-এর কথোপকথন। সেখানে জাতিগুলো তাদের রাসূলদের বলে, তোমরা তো মানুষই। রাসূলগণ বলেন, হ্যাঁ, আমরা তোমাদের মতোই মানুষ, তবে আল্লাহ তাঁর বান্দাদের মধ্যে যাকে চান অনুগ্রহ করেন।"
+          },
+          {
+            "en": "His own summary of that answer is short. The messengers informed them that this is Allah's grace and His favour; so it is not for you to put a restriction on Allah and hold Him back from letting His grace reach us. Seen this way, the leaders' question had an answer all along. They asked what could raise a man above others of his own kind. On this answer it is nothing of his own; it was given. The reflection on 14:11 follows that reply word by word.",
+            "bn": "সে জবাবের সারকথা সা'দী বলেন অল্প কথায়। রাসূলগণ তাদের জানিয়ে দিলেন, এটা আল্লাহর অনুগ্রহ আর তাঁর দান। কাজেই আল্লাহর উপর বিধিনিষেধ চাপানো আর তাঁর অনুগ্রহ আমাদের কাছে পৌঁছাতে বাধা দেওয়া তোমাদের কাজ নয়। এভাবে দেখলে নেতাদের প্রশ্নের জবাব শুরু থেকেই ছিল। তারা জানতে চেয়েছিল, একই জাতের মানুষের মধ্যে একজন বড় হয় কীসে। এ জবাব অনুযায়ী তা তাঁর নিজের কিছু নয়, তাঁকে দেওয়া হয়েছে। ১৪:১১-এর আলোচনায় সেই জবাব শব্দ ধরে ধরে দেখা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Willed What, Exactly?",
+          "bn": "আল্লাহ ঠিক কী চাইলে?"
+        },
+        "p": [
+          {
+            "en": "Then the leaders reach for Allah's own will: wa-law sha'a llahu la-anzala mala'ikah, had Allah willed, He would have sent down angels. Willed what? The verse does not say, and the commentators fill the gap differently. At-Tabari reads: had Allah willed that we worship nothing besides Him, He would have sent angels with the call that Nuh is making, to deliver His message to you. Al-Qurtubi and al-Baghawi complete it the same way, had He willed that none but He be worshipped. On this reading the leaders are disputing the call to one God.",
+            "bn": "এবার নেতারা টেনে আনে খোদ আল্লাহর ইচ্ছাকে: ওয়া লাও শাআল্লাহু লাআনযালা মালাইকাহ, আল্লাহ চাইলে ফেরেশতা নামাতেন। কী চাইলে? আয়াতে তা বলা নেই। ফাঁকটা তাফসীরকারেরা সবাই একভাবে পূরণ করেন না। তাবারীর পাঠ: আল্লাহ যদি চাইতেন আমরা তাঁকে ছাড়া আর কিছুর ইবাদত না করি, তাহলে নূহ যে ডাক দিচ্ছে, সে ডাক দিয়ে তিনি ফেরেশতা পাঠাতেন, তারাই তোমাদের কাছে তাঁর বার্তা পৌঁছে দিত। কুরতুবী আর বাগাভীও বাক্যটা একইভাবে পূর্ণ করেন: তিনি যদি চাইতেন তাঁকে ছাড়া কারও ইবাদত না হোক। এ পাঠে নেতাদের আপত্তি এক আল্লাহর দিকে ডাকটা নিয়েই।"
+          },
+          {
+            "en": "Ibn Kathir completes it differently: had He wanted to send a prophet, He would have sent an angel from Himself, and it would not have been a human. Al-Muyassar agrees: had Allah willed to send us a messenger, He would have sent him from among the angels. Here the dispute is about the one who carries the call. On the first reading they deny that Allah willed this worship at all; on the second they deny that He would send a man. Both fit the words, and the commentaries read here do not argue the point with each other, so both are left standing.",
+            "bn": "ইবন কাসীর বাক্যটা পূর্ণ করেন অন্যভাবে: তিনি কোনো নবী পাঠাতে চাইলে নিজের কাছ থেকে একজন ফেরেশতা পাঠাতেন, সে মানুষ হতো না। মুয়াসসারও একমত: আল্লাহ আমাদের কাছে রাসূল পাঠাতে চাইলে ফেরেশতাদের মধ্য থেকেই পাঠাতেন। এখানে আপত্তি ডাকটা যিনি বয়ে আনছেন, তাঁকে নিয়ে। প্রথম পাঠে তারা মানতে চায় না যে আল্লাহ আদৌ এই ইবাদত চেয়েছেন। দ্বিতীয় পাঠে তারা মানতে চায় না যে তিনি একজন মানুষকে রাসূল করে পাঠাবেন। আয়াতের শব্দে দুটোই খাটে। এখানে পড়া তাফসীরগুলো এ নিয়ে একে অন্যের সঙ্গে তর্কও করে না। তাই দুটি পাঠই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Confusion Would Only Return",
+          "bn": "ধোঁয়াশা আবার ফিরে আসত"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di calls this an objection by way of Allah's will, and he calls it void. He grants the premise first: yes, had He willed, He would have sent down angels. But He is wise and merciful, and His wisdom and mercy require that the messenger be of the same kind as human beings. The leaders spoke as if whatever Allah could do is what He ought to have done, and as if His not doing it settled the matter against Nuh (AS). As-Sa'di answers that what Allah did choose has its own wisdom, and that the choice was a kindness to them.",
+            "bn": "সা'দী একে বলেন আল্লাহর ইচ্ছার দোহাই দিয়ে তোলা আপত্তি, আর একে বাতিল বলে দেন। প্রথমে তিনি মূল কথাটা মেনে নেন: হ্যাঁ, আল্লাহ চাইলে ফেরেশতা নামাতেন। কিন্তু তিনি প্রজ্ঞাময়, দয়ালু। তাঁর প্রজ্ঞা আর রহমতের দাবি হলো, রাসূল হবেন মানুষেরই জাতের। নেতারা এমনভাবে কথা বলছিল, যেন আল্লাহ যা করতে পারেন তা-ই তাঁর করা উচিত ছিল, আর তিনি তা করেননি বলে নূহ (আঃ)-এর বিরুদ্ধে ফয়সালা হয়ে গেছে। সা'দীর জবাব: আল্লাহ যা বেছে নিয়েছেন, তার ভেতরে তাঁর প্রজ্ঞা আছে, আর সেই বাছাই ছিল তাদের প্রতি দয়া।"
+          },
+          {
+            "en": "He gives the reason in two steps. People have no capacity to converse with an angel. So an angel sent to them could only come in the form of a man, and then the confusion would return to them just as it was. That is close to what Allah says in 6:9: had He made the messenger an angel, He would have made him a man. The demand circles back to where it started. The reflection on 17:95 sets out that argument, and the reflection on 6:8 the danger in the demand.",
+            "bn": "কারণটা তিনি বলেন দুই ধাপে। ফেরেশতার সঙ্গে কথাবার্তা বলার সামর্থ্য মানুষের নেই। তাই তাদের কাছে ফেরেশতা পাঠালে তাকে আসতে হতো মানুষের রূপেই, আর তখন ধোঁয়াশাটা ফিরে আসত ঠিক আগের মতো। ৬:৯-এ আল্লাহর কথাও এর কাছাকাছি: রাসূলকে ফেরেশতা বানালেও তিনি তাকে মানুষই বানাতেন। দাবিটা ঘুরে সেই শুরুর জায়গাতেই ফেরে। যুক্তিটা বিস্তারিত আছে ১৭:৯৫-এর আলোচনায়, আর এমন দাবির বিপদ কোথায়, তা আছে ৬:৮-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never Heard of Which Thing?",
+          "bn": "কোন কথাটা তারা শোনেনি?"
+        },
+        "p": [
+          {
+            "en": "Ma sami'na bi-hadha: we have not heard of this. Again a small word is left open. At-Tabari takes this as what Nuh calls us to, that we have no god but Allah. Al-Baghawi leads with the same, and al-Qurtubi glosses it as the like of his call. Ibn Kathir takes it as the sending of human beings, a view al-Qurtubi and al-Baghawi also record under the words it is said. As-Sa'di says only the sending of the messenger, without the word human. So what they had not heard of is either the message or the sending, and the disagreement stands.",
+            "bn": "মা সামি'না বিহাযা: আমরা এমন কথা শুনিনি। এখানেও ছোট একটা শব্দ খোলা থেকে যায়। তাবারীর মতে 'এ কথা' মানে নূহ যেদিকে আমাদের ডাকছে, অর্থাৎ আল্লাহ ছাড়া আমাদের কোনো ইলাহ নেই। বাগাভী এই মতটাই আগে আনেন, কুরতুবীর ব্যাখ্যা তাঁর ডাকের মতো কোনো ডাক। ইবন কাসীরের কাছে এর মানে মানুষকে রাসূল করে পাঠানো। এ মতটি কুরতুবী আর বাগাভীও উল্লেখ করেন, 'বলা হয়েছে' শব্দ দিয়ে। সা'দী বলেন শুধু রাসূল পাঠানোর কথা, 'মানুষ' শব্দটা তিনি আনেন না। তাহলে তারা যা শোনেনি তা হয় বার্তাটা, নয়তো রাসূল পাঠানো। মতভেদটা মতভেদ হিসেবেই থাকল।"
+          },
+          {
+            "en": "Fi aba'ina l-awwalin, among our first forefathers. Al-Qurtubi explains it as the nations of the past and attributes this to Ibn 'Abbas (RA). At-Tabari speaks of the generations gone by, who were their first forefathers. Ibn Kathir gathers their forebears, their grandfathers and the past nations into one gloss. The glosses differ in reach, and none of these texts argues for one over another. Pharaoh's people use the same words to Musa (AS) in 28:36, and in 38:7 the Prophet's ﷺ own opponents say they never heard of this in the latest religion. The reflection on 26:76 considers what such an appeal to the first fathers does.",
+            "bn": "ফী আবাইনাল আউওয়ালীন, আমাদের প্রথম দিকের বাপ-দাদাদের মধ্যে। কুরতুবীর ব্যাখ্যায় এর মানে অতীতের জাতিগুলো, আর কথাটা তিনি ইবন আব্বাস (রাঃ)-এর বলে উল্লেখ করেন। তাবারী বলেন বিগত প্রজন্মগুলোর কথা, যারা ছিল তাদের প্রথম পূর্বপুরুষ। ইবন কাসীর এক ব্যাখ্যাতেই ধরেন তাদের পূর্বসূরি, দাদা-পরদাদা আর অতীতের জাতিগুলোকে। ব্যাখ্যাগুলোর পরিধি এক নয়, আর এ তাফসীরগুলোর কোনোটাই একটিকে অন্যটির উপরে রাখে না। ২৮:৩৬-এ মূসা (আঃ)-কে ফিরাউনের লোকেরাও একই কথা বলে। ৩৮:৭-এ নবী ﷺ-এর বিরোধীরা বলে, সর্বশেষ ধর্মে তারা এমন কথা শোনেনি। প্রথম বাপ-দাদার দোহাই দিলে কী ঘটে, তা দেখা হয়েছে ২৬:৭৬-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Hearing Proves Nothing",
+          "bn": "না শোনা কোনো প্রমাণ নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di meets this last complaint with a question of his own: what argument is there in their not having heard that a messenger was sent among their first forefathers? They did not have full knowledge of what came before them, so let them not make their ignorance a proof in their favour. The leaders had reported something about themselves, we have not heard, and offered it as a fact about the past. As-Sa'di separates the two. A gap in what people remember shows where their knowledge stops. It cannot show what Allah did or did not do before them.",
+            "bn": "শেষ আপত্তিটার জবাবে সা'দী নিজেই একটা প্রশ্ন তোলেন: প্রথম দিকের বাপ-দাদাদের কাছে রাসূল পাঠানোর কথা তারা শোনেনি, এতে প্রমাণ হয় কী? আগে যা ঘটেছে তার সবটুকু তো তাদের জানা ছিল না। কাজেই নিজেদের অজ্ঞতাকে তারা যেন নিজেদের পক্ষের দলিল না বানায়। নেতারা আসলে জানিয়েছিল নিজেদের একটা অবস্থা, আমরা শুনিনি। অথচ সেটা তারা পেশ করল অতীতের সত্য হিসেবে। সা'দী দুটিকে আলাদা করে দেন। মানুষের স্মৃতির ফাঁক দেখায় তাদের জানার সীমা কোথায়। আল্লাহ আগে কী করেছেন বা করেননি, সে কথা তা বলতে পারে না।"
+          },
+          {
+            "en": "Then he supposes that they were right, and that no messenger had come to those fathers. Either the fathers were upon guidance, and there was no need to send a messenger then; or they were not, and in that case let these people praise their Lord and thank Him for singling them out with a blessing that never reached their fathers and that they had not been aware of. The lack of a favour to others, he says, should not become a reason to be ungrateful for the favour shown to them. The very newness they complained of was, on this view, a cause for thanks.",
+            "bn": "এরপর তিনি ধরে নেন, তাদের কথাই ঠিক, সেই বাপ-দাদার কাছে কোনো রাসূল আসেনি। তাহলে হয় তারা হেদায়েতের উপর ছিল, তখন রাসূল পাঠানোর দরকার ছিল না। নয়তো তারা হেদায়েতের উপর ছিল না। সে ক্ষেত্রে এই লোকদের উচিত রবের প্রশংসা করা আর শোকর আদায় করা, কারণ তিনি তাদের এমন এক নিয়ামতের জন্য বেছে নিয়েছেন, যা তাদের বাপ-দাদার কাছে আসেনি, যার কথা তারা টেরও পায়নি। সা'দী বলেন, অন্যেরা অনুগ্রহ পায়নি বলে নিজেরা পাওয়া অনুগ্রহের নাশোকরি করা চলে না। যে নতুনত্ব নিয়ে তাদের নালিশ, এ দৃষ্টিতে সেটাই ছিল শোকরের কারণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Words, Kept as Warning",
+          "bn": "তাদের কথা, আমাদের সতর্কতা"
+        },
+        "p": [
+          {
+            "en": "Every charge in this verse belongs to the people who spoke it. The Qur'an reports their words about Nuh (AS) and does not endorse them, and no reader should repeat them as a description of a prophet. The verse describes the leaders among his people who disbelieved, and it licenses nothing against any living person or community; nobody who asks an honest question about religion is to be labelled with it. None of the commentaries read here attaches a hadith to this verse, so none is quoted.",
+            "bn": "এ আয়াতের প্রতিটি অভিযোগ তাদেরই, যারা তা মুখে এনেছিল। নূহ (আঃ)-কে নিয়ে তাদের কথা কুরআন শুধু জানিয়ে দেয়, তাতে সায় দেয় না। কোনো পাঠকেরও উচিত নয় নবীর পরিচয় হিসেবে সেগুলো আওড়ানো। আয়াতটি বর্ণনা করে তাঁর জাতির সেই নেতাদের, যারা কুফর করেছিল। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। দ্বীন নিয়ে যে সৎভাবে প্রশ্ন করে, তার গায়ে এ আয়াতের তকমা লাগানো চলে না। এখানে পড়া কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই কোনো হাদীস উদ্ধৃত করা হলো না।"
+          },
+          {
+            "en": "What we can take from it is a way of checking ourselves. The leaders had four things to say, and each has a small household version. He is no better than me. He only wants to look good. If it mattered, someone greater would have told me. We never did it like this. Any of these may even be accurate, as the first of theirs was, and the truth we were told would be untouched. The honest order is to ask first whether what was said is true, and to thank Allah for whoever He sent to say it.",
+            "bn": "এখান থেকে আমরা নিতে পারি নিজেকে যাচাই করার একটা উপায়। নেতারা চারটি কথা বলেছিল, আর প্রতিটির একটা ঘরোয়া রূপ আমাদের মুখেও আছে। সে আমার চেয়ে ভালো কীসে? সে তো শুধু ভালো সাজতে চায়। জরুরি হলে আরও বড় কেউ আমাকে বলত। আমরা তো কখনো এভাবে করিনি। এর কোনোটা হয়তো ঠিকও হতে পারে, যেমন তাদের প্রথম কথাটা ঠিক ছিল। তবু যে সত্য আমাদের বলা হয়েছে, তাতে আঁচড়ও লাগে না। সৎ মানুষ আগে দেখে কথাটা সত্য কি না। তারপর আল্লাহর শোকর করে, যাঁকে দিয়ে তিনি কথাটা পৌঁছালেন তাঁর জন্য।"
+          }
+        ]
+      }
+    ]
+  },
   "23:26": {
     "sections": [
       {

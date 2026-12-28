@@ -69483,6 +69483,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You will answer for your own deeds and not for anyone else's; so never let another person's faults keep you from the truth, and keep wishing good for those who refuse it.",
     "lessonBn": "আপনাকে জবাব দিতে হবে নিজের আমলের, অন্যের নয়। তাই কারও দোষ যেন আপনাকে সত্য থেকে আটকে না রাখে, আর যে সত্য মানতে চায় না, তার জন্যও ভালো চাইতে থাকুন।"
+  },
+  "23:24": {
+    "reflectionEn": "Nuh asked his people for one thing: worship Allah alone. Their leaders turned to the crowd and talked about him. They said he was just a man like them, that he wanted to rise above them, that Allah would have sent angels had He willed, and that they had never heard this from their forefathers. Each line sounds like a reason, yet the call itself is never weighed. I know these moves from the inside. When advice stings, I look at who is giving it, I guess at what they want, I wish it had come from someone greater, or I say that nobody in my family ever did it that way. When I have finished talking, the truth I was told is still standing there, waiting for my answer.",
+    "reflectionBn": "নূহ (আঃ) তাঁর জাতির কাছে একটা জিনিসই চেয়েছিলেন: শুধু আল্লাহর ইবাদত করো। নেতারা তখন জনতার দিকে ফিরে কথা শুরু করল তাঁকে নিয়ে। তারা বলল, তিনি তো তাদের মতোই মানুষ, তিনি তাদের উপরে উঠতে চান, আল্লাহ চাইলে ফেরেশতা পাঠাতেন, আর বাপ-দাদার আমলে এমন কথা তারা শোনেনি। প্রতিটি কথা শুনতে যুক্তির মতো, অথচ ডাকটা কেউ একবার ওজন করেও দেখল না। এই কৌশলগুলো আমার নিজেরই চেনা। কারও উপদেশ গায়ে লাগলে আমি দেখি কে বলছে, আন্দাজ করি তার মতলব কী, ভাবি আরও বড় কেউ বললে শুনতাম, কিংবা বলি, আমাদের পরিবারে কেউ কখনো এমন করেনি। আমার সব কথা ফুরিয়ে গেলেও সত্যটা সেখানেই দাঁড়িয়ে থাকে, আমার জবাবের অপেক্ষায়।",
+    "pointsEn": [
+      "When did I last answer a piece of advice by talking about the person who gave it?",
+      "Whose motives have I been guessing at lately, and what did they actually say that I still have not answered?",
+      "Is there a truth I would accept from someone famous but brush aside from a sibling, a colleague or my own child?",
+      "What do I refuse only because I never heard it at home, and have I ever checked whether it is true?",
+      "If Allah has let me learn something my parents never had the chance to learn, how am I thanking Him for it?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কারও উপদেশের জবাবে আমি উপদেশটা বাদ দিয়ে মানুষটাকে নিয়ে কথা বলেছি?",
+      "ইদানীং কার মতলব নিয়ে আমি আন্দাজ করে চলেছি? সে আসলে কী বলেছিল, যার জবাব এখনো দিইনি?",
+      "এমন কোনো সত্য কি আছে, যা নামকরা কেউ বললে মেনে নিতাম, অথচ ভাই-বোন, সহকর্মী বা নিজের সন্তান বললে উড়িয়ে দিই?",
+      "কোন কথাটা আমি মানি না শুধু এই কারণে যে বাড়িতে কখনো শুনিনি? সেটা সত্য কি না, কখনো কি যাচাই করেছি?",
+      "আমার বাবা-মা যা শেখার সুযোগ পাননি, আল্লাহ যদি তা আমাকে শেখার সুযোগ দিয়ে থাকেন, আমি তার শোকর আদায় করছি কীভাবে?"
+    ],
+    "lessonEn": "Weigh what you are told before you weigh who told you. A messenger's ordinariness, a guessed motive and an unfamiliar message are not answers to the truth.",
+    "lessonBn": "কে বলল তা মাপার আগে কী বলল তা মেপে দেখুন। বক্তা সাধারণ মানুষ, তার মতলব সন্দেহের, কথাটা আগে শোনা যায়নি: এর কোনোটাই সত্যের জবাব নয়।"
   }
 };
 
