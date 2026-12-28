@@ -68305,6 +68305,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Whoever holds power over you is one of mankind, and mankind has one King. Take your fear to Him first; He needs nothing and directs everything.",
     "lessonBn": "আপনার উপর যার ক্ষমতা চলে, সে-ও মানুষেরই একজন, আর মানুষের অধিপতি একজনই। ভয়ের কথাটা আগে তাঁকেই বলুন। তাঁর কোনো কিছুর প্রয়োজন নেই, সব কিছু তাঁরই পরিচালনায়।"
+  },
+  "26:82": {
+    "reflectionEn": "A man is telling his people about his Lord. He made me, He guides me, He feeds me, He heals me, He will raise me after I die. Then his voice changes. He does not say, He will forgive me. He says, I hope He will. This is Ibrahim, whom Allah calls a man of truth, and he leaves forgiveness in the hands of the One who gives it. He brings no list of what he has done. He says what he hopes for, and names the Day he hopes for it. I find it easy to thank Allah for food and health. Do I ask just as plainly to be forgiven? And when I hope for it, am I leaning on Him, or on my own good record?",
+    "reflectionBn": "একজন মানুষ নিজের জাতিকে তাঁর রবের কথা বলছেন। তিনি আমাকে সৃষ্টি করেছেন, পথ দেখান, খাওয়ান, অসুখ সারান, মৃত্যুর পর আবার জীবন দেবেন। এরপর তাঁর কথার সুর বদলে যায়। তিনি বলেন না, তিনি আমাকে ক্ষমা করবেন। বলেন, আমি আশা করি তিনি ক্ষমা করবেন। ইনি ইবরাহীম (আঃ), আল্লাহ যাঁকে সিদ্দীক বলেছেন। ক্ষমা যাঁর হাতে, বিষয়টা তিনি তাঁর হাতেই রেখে দেন। নিজে কী কী করেছেন, সে তালিকা আনেন না। শুধু বলেন কিসের আশা করেন, আর কোন দিনের জন্য। খাবার আর সুস্থতার জন্য আল্লাহর শুকরিয়া আদায় করা আমার কাছে সহজ। ক্ষমা চাওয়ার কথাটা কি তেমনই সোজাসুজি বলি? আর যখন ক্ষমার আশা করি, তখন কি তাঁর উপর ভরসা করি, নাকি নিজের ভালো কাজের উপর?",
+    "pointsEn": [
+      "When did I last ask Allah to forgive me with the Last Day clearly in mind, and not only out of habit?",
+      "Which good deed of mine has quietly made me feel that I need forgiveness less?",
+      "Is there a fault I keep explaining to myself that I could simply name before my Lord tonight?",
+      "Has my hope in Allah turned into taking His pardon for granted, or thinned into despair?",
+      "After I thank Him for food, guidance and health, what do I still need to ask Him for?"
+    ],
+    "pointsBn": [
+      "শেষ কবে আখিরাতের দিনটাকে সামনে রেখে আল্লাহর কাছে ক্ষমা চেয়েছি, শুধু অভ্যাসের বশে নয়?",
+      "আমার কোন ভালো কাজটা চুপচাপ আমাকে ভাবতে শিখিয়েছে যে ক্ষমার দরকার আমার কম?",
+      "এমন কোনো ভুল কি আছে, যার সাফাই নিজেকে দিয়েই চলেছি, অথচ আজ রাতে রবের সামনে সোজাসুজি বলে ফেলা যায়?",
+      "আল্লাহর উপর আমার আশা কি এমন হয়ে গেছে যে তাঁর ক্ষমাকে ধরেই নিয়েছি, নাকি তা শুকিয়ে নিরাশা হয়ে গেছে?",
+      "খাবার, হেদায়েত আর সুস্থতার জন্য শুকরিয়া জানানোর পর তাঁর কাছে আমার আর কী চাওয়া বাকি?"
+    ],
+    "lessonEn": "Ask Allah for forgiveness with hope and without presumption: rest that hope on who He is, not on what you have done, and keep the Day you will need it in view.",
+    "lessonBn": "আশা নিয়ে আল্লাহর কাছে ক্ষমা চান, তবে তা নিজের পাওনা ভাববেন না। ভরসা রাখুন তিনি কে তার উপর, নিজের আমলের উপর নয়। আর যেদিন ক্ষমা দরকার হবে, সেই দিনটি চোখের সামনে রাখুন।"
   }
 };
 

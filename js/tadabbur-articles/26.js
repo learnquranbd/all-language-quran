@@ -5947,6 +5947,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:82": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Line That Hopes",
+          "bn": "যে বাক্যে আশার কথা"
+        },
+        "p": [
+          {
+            "en": "Walladhi atma'u an yaghfira li khati'ati yawma d-din: and He who, I hope, will forgive me my fault on the Day of Recompense. Eight Arabic words close the description Ibrahim (AS) began in 26:78. He has told his people who his Lord is: He who created him and guides him, feeds him and gives him drink, cures him when he is ill, causes him to die and then gives him life. This is the last thing he says about Him before he turns, in 26:83, and speaks to Him.",
+            "bn": "ওয়াল্লাযী আতমাউ আন ইয়াগফিরা লী খাতীআতী ইয়াওমাদ-দীন: আর যাঁর কাছে আমার আশা, প্রতিদানের দিন তিনি আমার ত্রুটি ক্ষমা করবেন। ২৬:৭৮ আয়াতে ইবরাহীম (আঃ) যে বর্ণনা শুরু করেছিলেন, আরবির আটটি শব্দে তা এখানে শেষ হয়। নিজের জাতিকে তিনি বলেছেন তাঁর রব কে: যিনি তাঁকে সৃষ্টি করেছেন ও পথ দেখান, খাওয়ান ও পান করান, অসুখে সারিয়ে তোলেন, মৃত্যু দেবেন, তারপর জীবন দেবেন। রব সম্পর্কে এটাই তাঁর শেষ কথা। এরপর ২৬:৮৩ আয়াতে তিনি সরাসরি রবের সঙ্গেই কথা বলতে শুরু করেন।"
+          },
+          {
+            "en": "The earlier acts are stated outright: He guides me, He feeds me, He cures me, He gives me life. Here the act is set inside a hope. Ibrahim (AS) does not say, and He will forgive me; he says, I hope that He will forgive me. The reflection on 26:80 takes the five verses together and follows the argument they make against the idols. The present page stays with the closing line and with three of its words: the hope, the fault, and the Day on which he looks for pardon.",
+            "bn": "এর আগের কাজগুলো সোজাসুজি বলা: তিনি পথ দেখান, তিনি খাওয়ান, তিনি সারিয়ে তোলেন, তিনি জীবন দেবেন। এখানে এসে কাজটা বসেছে আশার ভেতরে। ইবরাহীম (আঃ) বলেন না, তিনি আমাকে ক্ষমা করবেন। বলেন, আমি আশা করি তিনি আমাকে ক্ষমা করবেন। পাঁচটি আয়াত একসঙ্গে মূর্তির বিরুদ্ধে যে যুক্তি দাঁড় করায়, ২৬:৮০ আয়াতের আলোচনায় তা এসেছে। এখানকার আলোচনা শুধু শেষ বাক্যটি নিয়ে, আর তার তিনটি শব্দ নিয়ে: আশা, ত্রুটি, আর সেই দিন, যেদিন তিনি ক্ষমার অপেক্ষায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hope, or Something Surer",
+          "bn": "আশা, নাকি তার চেয়ে নিশ্চিত কিছু"
+        },
+        "p": [
+          {
+            "en": "What kind of hope is it? Al-Qurtubi and al-Baghawi both gloss the verb with a single word, arju, I hope. Al-Qurtubi then reports a second reading, introduced only by the words it was said: in the case of Ibrahim (AS) the verb has the sense of certainty, and in the case of other believers it has the sense of hope. He names no one for it. Commenting on 4:84, he says that Arabic can use this verb for what is certain, and gives our verse as his example; the reflection on 4:84 has the passage.",
+            "bn": "এ কেমন আশা? কুরতুবী আর বাগাভী দুজনেই ক্রিয়াটির অর্থ দেন এক শব্দে: আরজূ, আমি আশা করি। এরপর কুরতুবী আরেকটি মত আনেন, শুধু 'বলা হয়েছে' কথাটি দিয়ে। সে মতে ইবরাহীম (আঃ)-এর বেলায় শব্দটির অর্থ নিশ্চিত বিশ্বাস, আর অন্য মুমিনদের বেলায় আশা। মতটি কার, তিনি বলেননি। ৪:৮৪ আয়াতের আলোচনায় তিনি বলেন, আরবিতে নিশ্চিত বিষয়েও এই ক্রিয়া চলে, আর উদাহরণ দেন আমাদের এই আয়াত দিয়েই। কথাটি ৪:৮৪ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "A few lines later al-Qurtubi adds a remark of his own: this was Ibrahim's display of servitude, izhar lil-'ubudiyya, even though he knew that he was forgiven. The two comments fit side by side. If he already knew, then hoping aloud was no sign of doubt about his Lord. It was the way a servant speaks, one who does not announce as his due what is his Lord's to give. That last step is our reading of al-Qurtubi's phrase, not his own wording.",
+            "bn": "কয়েক লাইন পর কুরতুবী নিজের একটি কথা যোগ করেন: এ ছিল ইবরাহীম (আঃ)-এর বন্দেগির প্রকাশ, ইযহার লিল-উবূদিয়্যাহ, যদিও তিনি জানতেন যে তাঁকে ক্ষমা করা হয়েছে। দুটি কথা পাশাপাশি মিলে যায়। তিনি যদি আগে থেকেই জানতেন, তবে মুখে আশার কথা বলা রবের ব্যাপারে সংশয়ের চিহ্ন নয়। বান্দা এভাবেই কথা বলে। যা দেওয়ার মালিক তার রব, তাকে সে নিজের পাওনা বলে ঘোষণা করে না। শেষ কথাটুকু কুরতুবীর বাক্য থেকে আমাদের বোঝা, তাঁর নিজের ভাষা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word, One or Many",
+          "bn": "শব্দ একবচন, অর্থ কত"
+        },
+        "p": [
+          {
+            "en": "Khati'ati is singular: my fault. Al-Baghawi explains it with a plural, khatayaya, my faults. Al-Qurtubi gives the reasoning from the grammarian an-Nahhas, who says that khati'ah in the sense of khataya, faults, is well known in the speech of the Arabs. The example is 67:11, where people confess bi-dhanbihim, literally their sin, and the meaning is their sins. A second example is the command to establish the prayer, as-salah, whose meaning is the prayers.",
+            "bn": "খাতীআতী শব্দটি একবচন: আমার ত্রুটি। বাগাভী এর ব্যাখ্যা দেন বহুবচনে, খাতায়ায়া, আমার ত্রুটিগুলো। কুরতুবী এর যুক্তি আনেন ব্যাকরণবিদ নাহহাসের কাছ থেকে। নাহহাস বলেন, খাতীআহ বলে খাতায়া, অর্থাৎ একবচনে বহু ত্রুটি বোঝানো আরবদের কথায় সুপরিচিত। উদাহরণ ৬৭:১১ আয়াত। সেখানে মানুষ স্বীকার করে বি-যামবিহিম, আক্ষরিক অর্থে তাদের গুনাহ, অথচ মানে তাদের গুনাহগুলো। দ্বিতীয় উদাহরণ সালাত কায়েমের আদেশ। শব্দটি আস-সালাহ, একবচন, অথচ মানে সব সালাত।"
+          },
+          {
+            "en": "The passage then comes back to our verse with a condition: so too khati'ati, if they were many; and Allah knows best. It shows what the grammar allows and stops short of counting. The Muyassar also stays with a singular, dhanbi. So the form of the word settles nothing about number, and the commentators who go on to ask what Ibrahim (AS) had in mind do not answer from grammar. They answer from particular sentences that he spoke during his life.",
+            "bn": "এরপর আলোচনা একটি শর্ত নিয়ে আমাদের আয়াতে ফেরে: খাতীআতীও তেমনই, যদি সেগুলো একাধিক হয়ে থাকে; আর আল্লাহই ভালো জানেন। ব্যাকরণ কতটুকু জায়গা দেয়, তা দেখিয়ে কথাটি থেমে যায়, গুনতে বসে না। মুয়াসসারও একবচনেই থাকে, যামবী। শব্দের গড়ন তাই সংখ্যা নিয়ে কিছু ঠিক করে দেয় না। ইবরাহীম (আঃ) কী বোঝাতে চেয়েছিলেন, এ প্রশ্ন যে তাফসীরকারেরা তোলেন, তাঁরা উত্তর ব্যাকরণ থেকে দেন না। দেন তাঁর জীবনের নির্দিষ্ট কয়েকটি কথা থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Sayings, by Mujahid's Account",
+          "bn": "মুজাহিদের হিসাবে তিনটি কথা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, al-Qurtubi and al-Baghawi all carry one explanation from Mujahid. By khati'ati, he said, Ibrahim (AS) meant three things he had once said: I am ill, in 37:89; rather, this biggest of them did it, in 21:63; and his saying of Sarah that she was his sister. At-Tabari's report adds the setting of the third: one of the Pharaohs wanted to take her. He gives the explanation through more than one chain to Mujahid, and one of them carries it from Ikrimah too.",
+            "bn": "তাবারী, কুরতুবী আর বাগাভী তিনজনেই মুজাহিদের একটি ব্যাখ্যা এনেছেন। মুজাহিদ বলেন, খাতীআতী বলে ইবরাহীম (আঃ) নিজের বলা তিনটি কথা বুঝিয়েছেন: ৩৭:৮৯ আয়াতের 'আমি অসুস্থ', ২১:৬৩ আয়াতের 'বরং এদের এই বড়টাই তা করেছে', আর সারা সম্পর্কে তাঁর কথা যে তিনি তাঁর বোন। তৃতীয়টির পটভূমি তাবারীর বর্ণনায় আছে: ফেরাউনদের একজন সারাকে নিয়ে যেতে চেয়েছিল। ব্যাখ্যাটি তিনি মুজাহিদ পর্যন্ত একাধিক সূত্রে দেন, আর তার একটিতে ইকরিমার নামও আছে।"
+          },
+          {
+            "en": "At-Tabari does not put this forward as his own view. His own comment comes first and names no fault at all; then he writes wa qila, and it has been said, and sets out the reports, arguing neither for them nor against them. The three sayings are known from a narration in Sahih Muslim (2371), which does not mention our verse. The reflection on 37:88 takes it up, together with the commentators who explain such speech as indirect: words true in the sense the speaker intended.",
+            "bn": "তাবারী এটিকে নিজের মত হিসেবে পেশ করেন না। আগে আসে তাঁর নিজের কথা, আর সেখানে কোনো ত্রুটির নাম নেই। তারপর তিনি লেখেন ওয়া কীলা, 'আর বলা হয়েছে', এবং বর্ণনাগুলো তুলে দেন। পক্ষেও যুক্তি দেন না, বিপক্ষেও না। তিনটি কথা জানা যায় সহীহ মুসলিমের একটি হাদীস (২৩৭১) থেকে, যেখানে আমাদের আয়াতের উল্লেখ নেই। ৩৭:৮৮ আয়াতের আলোচনায় হাদীসটি এসেছে। সঙ্গে আছে সেই তাফসীরকারদের কথাও, যাঁরা এমন কথাকে বলেন ইঙ্গিতে বলা কথা: বক্তা যে অর্থে বলেছেন, সে অর্থে সত্য।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi then note that al-Hasan added one more: Ibrahim's words about the star, this is my lord, in 6:76. Those words are the subject of a disagreement of their own. The reflection on 6:76 sets out the commentators who read them as a step in his argument with his people and those who take them at face value. The addition is al-Hasan's, reported here under his name, and it does not decide that older question.",
+            "bn": "এরপর কুরতুবী ও বাগাভী জানান, হাসান আরেকটি কথা যোগ করেছেন: ৬:৭৬ আয়াতে তারা নিয়ে ইবরাহীম (আঃ)-এর কথা, 'এ আমার রব'। সেই কথা নিয়ে আলাদা মতভেদ আছে। কেউ একে পড়েন জাতির সঙ্গে তাঁর যুক্তিতর্কের একটি ধাপ হিসেবে, কেউ নেন সরাসরি অর্থে। ৬:৭৬ আয়াতের আলোচনায় দুই পক্ষের কথাই আছে। যোগটি হাসানের, এখানে তাঁর নামেই বলা হলো। পুরোনো সেই মতভেদের মীমাংসা এতে হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far the Commentaries Go",
+          "bn": "তাফসীরগুলো কত দূর যায়"
+        },
+        "p": [
+          {
+            "en": "Not every commentary asks what khati'ati refers to. Ibn Kathir and as-Sa'di leave the question unmentioned. The Muyassar puts the hope in its own words, an yatajawaza 'an dhanbi, that He pass over my sin, on the Day of Requital, and explains no further. Al-Qurtubi, once he has set out the reports, moves on to the Day and to the display of servitude described above. At-Tabari's own comment is about the Lord in whose hand lie benefit and harm. In remarks like these the attention rests on Him who forgives, and on the way His servant speaks of Him.",
+            "bn": "খাতীআতী বলে কী বোঝানো হয়েছে, সব তাফসীর সে প্রশ্ন তোলে না। ইবন কাসীর ও সা'দী এ নিয়ে কিছুই বলেননি। মুয়াসসার আশার কথাটি নিজের ভাষায় বলে: আন ইয়াতাজাওয়াযা আন যামবী, প্রতিদানের দিন তিনি যেন আমার গুনাহ মার্জনা করেন। এর বেশি ব্যাখ্যা সেখানে নেই। কুরতুবী বর্ণনাগুলো তুলে দেওয়ার পর চলে যান সেই দিনের কথায়, আর ওপরে বলা বন্দেগির প্রকাশের কথায়। তাবারীর নিজের মন্তব্য সেই রবকে নিয়ে, যাঁর হাতে লাভ ও ক্ষতি। এসব কথায় দৃষ্টি থাকে ক্ষমা যিনি করেন তাঁর দিকে, আর বান্দা তাঁর কথা কীভাবে বলে সেদিকে।"
+          },
+          {
+            "en": "That restraint is worth keeping. The word is Ibrahim's own, said of himself as he speaks of his Lord. It hands no reader a licence to go looking for faults in a prophet, and this page does not go looking either. The Qur'an calls him a man of truth and a prophet in 19:41, and says in 37:84 that he came to his Lord with a sound heart. What the verse shows plainly is that a man of that standing still speaks of forgiveness as something he hopes for.",
+            "bn": "এই সংযম ধরে রাখার মতো। শব্দটি ইবরাহীম (আঃ)-এর নিজের, রবের কথা বলতে গিয়ে নিজের সম্পর্কে বলা। কোনো নবীর দোষ খুঁজতে নামার অনুমতি এ শব্দ কোনো পাঠককে দেয় না, আর এই লেখাও সে খোঁজে নামে না। ১৯:৪১ আয়াতে কুরআন তাঁকে বলে সিদ্দীক ও নবী। ৩৭:৮৪ আয়াতে বলে, তিনি রবের কাছে এসেছিলেন সুস্থ অন্তর নিয়ে। আয়াতটি যা স্পষ্ট দেখায় তা হলো, এমন মর্যাদার মানুষও ক্ষমার কথা বলেন আশার ভাষায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pardon Has One Owner",
+          "bn": "ক্ষমার মালিক একজনই"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's whole comment is about Him who forgives. None but Him, he writes, is able to forgive sins in this world and the Hereafter; and who forgives sins except Allah? The question is the Qur'an's own. It stands in 3:135, among people who remember Allah after doing wrong and ask forgiveness for their sins. Then Ibn Kathir adds that He does whatever He wills.",
+            "bn": "ইবন কাসীরের পুরো মন্তব্যই ক্ষমা যিনি করেন তাঁকে নিয়ে। তিনি লেখেন, দুনিয়া ও আখিরাতে গুনাহ মাফ করার ক্ষমতা তিনি ছাড়া আর কারও নেই; আর আল্লাহ ছাড়া কে গুনাহ মাফ করে? প্রশ্নটি কুরআনেরই। এটি আছে ৩:১৩৫ আয়াতে। সেখানে কথা হচ্ছে তাদের নিয়ে, যারা অন্যায় করে ফেলার পর আল্লাহকে স্মরণ করে আর গুনাহের জন্য ক্ষমা চায়। তারপর ইবন কাসীর যোগ করেন, তিনি যা চান তা-ই করেন।"
+          },
+          {
+            "en": "As-Sa'di turns the same point on the idols. His list of what they cannot do ends with two things: they do not benefit their worshippers by lifting distress, nor by forgiving sins. At-Tabari's contrast is with one who does not hear when called; his Lord, by contrast, holds benefit and harm, and owns this world and the Hereafter. Of all the gifts in the passage, forgiveness is the one still needed when food, drink and medicine have done their work and life is over.",
+            "bn": "একই কথা সা'দী ঘুরিয়ে ধরেন মূর্তির দিকে। তারা কী কী পারে না, সেই তালিকা তিনি শেষ করেন দুটি জিনিস দিয়ে: পূজারিদের বিপদ দূর করে তারা কোনো উপকার করতে পারে না, গুনাহ মাফ করেও না। তাবারী তুলনা টানেন এমন কারও সঙ্গে, যে ডাকলে শোনে না। আর ইবরাহীম (আঃ)-এর রবের হাতে লাভ ও ক্ষতি, দুনিয়া ও আখিরাত তাঁরই। এই আয়াতগুলোর সব নিয়ামতের মধ্যে ক্ষমাই সেই নিয়ামত, খাবার, পানীয় আর ওষুধের কাজ ফুরিয়ে জীবন শেষ হলেও যার দরকার থেকে যায়।"
+          },
+          {
+            "en": "Then the Day. At-Tabari explains yawm ad-din as the Day of Reckoning, the Day of Requital. Al-Baghawi says the Day of Reckoning; al-Qurtubi says the Day of Requital, when the servants are repaid for their deeds. None of them asks why the hope is fixed on that Day, but their gloss suggests an answer: a day of repayment is the day on which pardon matters most. The line also follows 26:81, where the One who causes death gives life again.",
+            "bn": "এবার সেই দিনের কথা। তাবারী ইয়াওমুদ-দীনের ব্যাখ্যা দেন হিসাবের দিন, প্রতিদানের দিন। বাগাভী বলেন হিসাবের দিন। কুরতুবী বলেন প্রতিদানের দিন, যেদিন বান্দারা নিজেদের আমলের বদলা পাবে। আশাটা কেন ঠিক সেই দিনের সঙ্গে বাঁধা, এ প্রশ্ন তাঁরা কেউ তোলেননি। তবে তাঁদের ব্যাখ্যা থেকেই একটা উত্তরের আভাস মেলে: যেদিন সবকিছুর বদলা মিলবে, ক্ষমার দরকার সেদিনই সবচেয়ে বেশি। বাক্যটি এসেছেও ২৬:৮১ আয়াতের পর, যেখানে মৃত্যু যিনি দেন, তিনিই আবার জীবন দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sentence Never Once Spoken",
+          "bn": "যে কথা একদিনও বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi both bring a narration to this verse, and it is in Sahih Muslim (214). 'A'isha (RA) asked the Prophet ﷺ about Ibn Jud'an, who before Islam had kept up family ties and fed the poor: would that help him? The answer was no, and the reason was that he had never once asked his Lord for this forgiveness. In the Arabic, the reason carries the verse's own phrase, li khati'ati yawma d-din. The full wording is in the reflection on 14:18.",
+            "bn": "এ আয়াতের আলোচনায় কুরতুবী ও বাগাভী দুজনেই একটি হাদীস এনেছেন, যা সহীহ মুসলিমে আছে (২১৪)। আয়েশা (রাঃ) নবী ﷺ-কে জিজ্ঞেস করেছিলেন ইবন জুদআনের কথা। ইসলামের আগে লোকটি আত্মীয়তার সম্পর্ক রাখত, গরিবদের খাওয়াত। এসব কি তার কাজে আসবে? উত্তর ছিল, না। কারণ সে একদিনও রবের কাছে এই ক্ষমা চায়নি। আরবিতে সেই কারণের ভেতরে আয়াতের নিজের শব্দগুলোই আছে: লী খাতীআতী ইয়াওমাদ-দীন। পুরো ভাষ্য আছে ১৪:১৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The narration does not make feeding the poor a small thing. It answers a question about one man, and it says what was missing. Neither it nor Ibrahim's argument with his own people licenses a verdict on any living person or community, or any harm to them. What it leaves is a question for one's own prayers. Ibrahim (AS), with all that the Qur'an says of him, spoke these words aloud. Has a run of good deeds ever made me feel that I need not say them?",
+            "bn": "গরিবকে খাওয়ানো ছোট কাজ, হাদীসটি এমন কথা বলে না। একজন মানুষকে নিয়ে করা প্রশ্নের উত্তর দেয়, আর জানায় কিসের অভাব ছিল। এই হাদীস কিংবা নিজের জাতির সঙ্গে ইবরাহীম (আঃ)-এর যুক্তিতর্ক, কোনোটাই জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের উপর রায় দেওয়ার বা তাদের ক্ষতি করার অনুমতি দেয় না। যা রেখে যায় তা নিজের দোয়া নিয়ে এক প্রশ্ন। কুরআন যাঁর এত প্রশংসা করেছে, সেই ইবরাহীম (আঃ) কথাটি মুখে উচ্চারণ করেছেন। পরপর কিছু ভালো কাজ করে আমার কি কখনো মনে হয়েছে, এ কথা আমার না বললেও চলে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Hopes in One Surah",
+          "bn": "এক সূরায় দুই আশা"
+        },
+        "p": [
+          {
+            "en": "The root of atma'u appears in twelve places in the Qur'an, and in two of them the thing hoped for is forgiveness. Both are in this surah. In 26:51 Pharaoh's magicians, newly believing, say: inna natma'u an yaghfira lana rabbuna khatayana, we hope that our Lord will forgive us our faults. At-Tabari glosses their verb with narju, we hope, the plural of the same word al-Qurtubi and al-Baghawi use for Ibrahim's. The fault too is the same noun, theirs in the plural and his in the singular.",
+            "bn": "আতমাউ শব্দের মূলধাতু কুরআনে এসেছে ১২ জায়গায়। তার মধ্যে দুই জায়গায় আশার বিষয় হলো ক্ষমা, আর দুটিই এই সূরায়। ২৬:৫১ আয়াতে ফেরাউনের জাদুকরেরা সদ্য ঈমান এনে বলে: ইন্না নাতমাউ আন ইয়াগফিরা লানা রাব্বুনা খাতায়ানা, আমরা আশা করি আমাদের রব আমাদের ত্রুটিগুলো ক্ষমা করবেন। তাবারী তাদের ক্রিয়ার অর্থ দেন নারজূ, আমরা আশা করি। ইবরাহীম (আঃ)-এর ক্রিয়ার জন্য কুরতুবী ও বাগাভী যে শব্দ দেন, এটি তারই বহুবচন। ত্রুটির শব্দটিও এক, তাদের মুখে বহুবচন, তাঁর মুখে একবচন।"
+          },
+          {
+            "en": "The two hopes are not worded alike. The magicians speak as a group and give a reason: because we were the first of the believers. At-Tabari reports from Ibn Zayd that their faults were the sorcery and disbelief they had been in. Ibrahim (AS) speaks alone, gives no reason and mentions no deed of his own; he names only the Day. People in their first hour of faith and a prophet whom Allah took as a close friend, in 4:125, use one verb. The comparison is ours, drawn from the wording of the two verses.",
+            "bn": "দুই আশার ভাষা এক রকম নয়। জাদুকরেরা কথা বলে দল বেঁধে, আর একটা কারণও দেখায়: কারণ আমরা প্রথম ঈমান এনেছি। ইবন যায়দ থেকে তাবারী জানান, তাদের ত্রুটি ছিল জাদু আর কুফরি, যার মধ্যে তারা ছিল। ইবরাহীম (আঃ) কথা বলেন একা। কোনো কারণ দেখান না, নিজের কোনো আমলের কথাও তোলেন না। শুধু সেই দিনটির নাম নেন। একদিকে ঈমানের প্রথম প্রহরের মানুষ, অন্যদিকে সেই নবী, ৪:১২৫ আয়াতে যাঁকে আল্লাহ অন্তরঙ্গ বন্ধু করে নেওয়ার কথা আছে। দুই পক্ষের মুখে একই ক্রিয়া। তুলনাটি আমাদের, দুই আয়াতের শব্দ থেকে নেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking for the Same Gifts",
+          "bn": "একই নিয়ামত চেয়ে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "A narration in Sahih Muslim (2697), which no commentary read here attaches to this verse, asks for much of what Ibrahim (AS) lists: Abu Malik reported on the authority of his father that when a person embraced Islam, Allah's Messenger (ﷺ) used to teach him how to observe prayer and then commanded him to supplicate in these words: \" O Allah, grant me pardon, have mercy upon me, direct me to the path of righteousness, grant me protection and provide me sustenance.\" In the Arabic the fourth request is wa-'afini, keep me safe and well (our translation).",
+            "bn": "সহীহ মুসলিমের একটি হাদীসে (২৬৯৭) ইবরাহীম (আঃ)-এর তালিকার অনেক কিছুই চাওয়া হয়েছে। এখানে পড়া কোনো তাফসীর হাদীসটিকে এ আয়াতের সঙ্গে জোড়েনি। আবু মালিক তাঁর পিতা থেকে বর্ণনা করেন: কেউ ইসলাম গ্রহণ করলে আল্লাহর রাসূল ﷺ তাকে সালাত শেখাতেন, তারপর এই কথাগুলো দিয়ে দোয়া করতে আদেশ দিতেন: \"হে আল্লাহ, আমাকে ক্ষমা করুন, আমার উপর রহম করুন, আমাকে হেদায়েত দিন, আমাকে নিরাপদ ও সুস্থ রাখুন এবং আমাকে রিজিক দিন।\" (আমাদের অনুবাদ) আরবিতে চতুর্থ চাওয়াটি ওয়া আফিনী।"
+          },
+          {
+            "en": "Set beside the passage, four of the requests find their places: guidance in 26:78, provision in 26:79, health in 26:80, forgiveness here. Much of what Ibrahim (AS) told his people about his Lord, the Prophet ﷺ taught a new Muslim to ask of Him. The order differs. The prayer begins with pardon, and Ibrahim's description ends with it. This pairing is ours as well, and it offers a simple use for the passage: the gifts it names are gifts a listener can turn and ask Him for.",
+            "bn": "আয়াতগুলোর পাশে রাখলে চারটি চাওয়ার জায়গা মিলে যায়: হেদায়েত ২৬:৭৮ আয়াতে, রিজিক ২৬:৭৯ আয়াতে, সুস্থতা ২৬:৮০ আয়াতে, আর ক্ষমা এখানে। ইবরাহীম (আঃ) রবের যে পরিচয় নিজের জাতিকে দিয়েছিলেন, তার অনেক কিছুই নবী ﷺ নতুন মুসলিমকে রবের কাছে চাইতে শিখিয়েছেন। ক্রমটা আলাদা। দোয়াটি শুরু হয় ক্ষমা দিয়ে, ইবরাহীম (আঃ)-এর বর্ণনা শেষ হয় ক্ষমায়। এই মিলও আমাদের দেখা। এ থেকে সহজ একটা আমল পাওয়া যায়: আয়াতগুলো যেসব নিয়ামতের নাম নেয়, শ্রোতা ঘুরে দাঁড়িয়ে তাঁর কাছে সেগুলোই চাইতে পারে।"
+          },
+          {
+            "en": "The verse gives the asking its tone. Hope, as Ibrahim (AS) words it, makes no claim on Allah and does not despair of Him. It puts forward no record of service. It names what is needed, the only One who can give it, and the Day it will be needed. A person can end an ordinary day that way: thank Him for the food, the guidance and the health in it, and then, before sleep, say plainly what they still hope to be forgiven.",
+            "bn": "চাওয়ার সুরটা কেমন হবে, আয়াতটি তা-ও দেখিয়ে দেয়। ইবরাহীম (আঃ)-এর ভাষায় আশা আল্লাহর উপর কোনো দাবি তোলে না, তাঁর ব্যাপারে নিরাশও হয় না। নিজের আমলের কোনো ফিরিস্তি সামনে রাখে না। শুধু বলে কী দরকার, কে একমাত্র তা দিতে পারেন, আর কোন দিন তা দরকার হবে। সাধারণ একটা দিনও এভাবে শেষ করা যায়। দিনের খাবার, হেদায়েত আর সুস্থতার জন্য শুকরিয়া জানিয়ে, ঘুমের আগে সোজাসুজি বলা, কোন জিনিসের জন্য এখনো ক্ষমার আশা করে আছি।"
+          }
+        ]
+      }
+    ]
+  },
   "26:83-85": {
     "sections": [
       {
