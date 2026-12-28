@@ -2399,6 +2399,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "14:22": {
+    "sections": [
+      {
+        "h": {
+          "en": "Once Each Side Has Settled",
+          "bn": "দুই দল যার যার ঠিকানায়"
+        },
+        "p": [
+          {
+            "en": "Wa-qala sh-shaytanu lamma qudiya l-amr: and Satan will say, when the matter has been decided. In 14:21 the followers turned to their leaders and got nothing from them. Now the one behind the leaders speaks. At-Tabari names him as Iblis and fixes the time: when the people of the Garden have been admitted to the Garden and the people of the Fire to the Fire, and each group has settled in its place. Al-Qurtubi, al-Baghawi, as-Sa'di and al-Muyassar explain the decided matter in the same way. The speech comes after the verdict, so nothing in it can change the outcome.",
+            "bn": "ওয়া কালাশ শাইতানু লাম্মা কুদিয়াল আমর: আর ফায়সালা হয়ে গেলে শয়তান বলবে। ১৪:২১ আয়াতে অনুসারীরা নেতাদের কাছে গিয়েছিল, কিন্তু কিছুই পায়নি। এবার কথা বলছে নেতাদেরও পেছনে যে ছিল। তাবারী বলে দেন, এ হলো ইবলীস। সময়টাও তিনি ঠিক করে দেন: জান্নাতবাসীরা যখন জান্নাতে আর জাহান্নামবাসীরা জাহান্নামে প্রবেশ করেছে, আর প্রত্যেক দল নিজ নিজ ঠিকানায় থিতু হয়েছে। ফায়সালা হয়ে যাওয়ার এই একই ব্যাখ্যা দেন কুরতুবী, বাগাভী, সা'দী ও মুয়াসসার। ভাষণটা আসে রায়ের পরে, তাই এর কোনো কথায় পরিণাম আর বদলাবে না।"
+          },
+          {
+            "en": "Ibn Kathir says it twice. Iblis stands to address them then, he writes, to add grief to their grief; and later he notes that the apparent sense puts the address after their entry into the Fire. Al-Qurtubi draws a further point from the timing. He mentions a view on which the speech is addressed to the sinful believer as well as the denier, and finds it open to question. The words when the matter has been decided show, in his reading, that Satan is speaking to the disbelievers, not to sinners who held to Allah's oneness.",
+            "bn": "ইবন কাসীর কথাটা দুবার বলেন। তিনি লেখেন, ঠিক তখনই ইবলীস তাদের সামনে ভাষণ দিতে দাঁড়াবে, যাতে তাদের দুঃখের উপর দুঃখ বাড়ে। পরে আবার বলেন, আয়াতের ধারা থেকে বাহ্যত বোঝা যায়, ভাষণটি তাদের আগুনে প্রবেশের পরের। কুরতুবী এই সময় থেকে আরেকটি কথা বের করেন। একটি মত তিনি উল্লেখ করেন, যেখানে শয়তানের শ্রোতা অস্বীকারকারী কাফের আর গুনাহগার মুমিন দুজনেই। মতটি তাঁর কাছে প্রশ্নসাপেক্ষ। তাঁর মতে 'ফায়সালা হয়ে গেলে' কথাটাই দেখায়, শয়তান কথা বলছে কাফেরদের সঙ্গে, তাওহীদে বিশ্বাসী গুনাহগারদের সঙ্গে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reports Around the Speech",
+          "bn": "ভাষণটি ঘিরে যত বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "The early authorities picture the scene differently. 'Amir ash-Sha'bi, in at-Tabari's reports, says that two speakers will stand on the Day of Resurrection. Iblis stands among his own party and says these words; 'Isa (AS) gives the answer recorded in 5:116 to 5:118. Muhammad ibn Ka'b al-Qurazi, whom at-Tabari and Ibn Kathir both cite, ties the speech to the verse before it. When the people of Hell have said that panic and patience are the same for them, Iblis addresses them. Hearing him, they come to loathe themselves, and then they are called with the words of 40:10.",
+            "bn": "দৃশ্যটি আগের যুগের আলিমেরা একাধিকভাবে বর্ণনা করেছেন। তাবারীর আনা বর্ণনায় 'আমির শা'বী বলেন, কিয়ামতের দিন দুজন বক্তা দাঁড়াবেন। ইবলীস দাঁড়াবে নিজের দলের মাঝে, আর এই কথাগুলো বলবে। 'ঈসা (আঃ) দেবেন সেই জবাব, যা এসেছে ৫:১১৬ থেকে ৫:১১৮ আয়াতে। মুহাম্মাদ ইবন কা'ব কুরাযীর কথা তাবারী ও ইবন কাসীর দুজনেই এনেছেন। তিনি ভাষণটিকে জুড়ে দেন আগের আয়াতের সঙ্গে। জাহান্নামবাসীরা যখন বলে ফেলেছে যে অস্থিরতা আর সবর তাদের জন্য সমান, তখন ইবলীস তাদের উদ্দেশে কথা বলে। তা শুনে নিজেদের উপরই তাদের ঘৃণা ধরে যায়, আর তখন ৪০:১০ আয়াতের কথায় তাদের ডাক দেওয়া হয়।"
+          },
+          {
+            "en": "Some reports add a setting that the verse does not mention. Al-Hasan, in at-Tabari and al-Qurtubi, and Muqatil, in al-Baghawi, speak of a pulpit of fire, or in the Fire. These are the words of early commentators, not a hadith; they are named here without a grading, and nothing is built on them. At-Tabari, Ibn Kathir, al-Qurtubi and al-Baghawi also carry a narration about intercession, traced to the Prophet ﷺ through 'Uqba ibn 'Amir (RA), in which this verse appears. It too is only mentioned here, ungraded.",
+            "bn": "কিছু বর্ণনায় এমন দৃশ্যপট আছে, যার উল্লেখ আয়াতে নেই। তাবারী ও কুরতুবীতে হাসান, আর বাগাভীতে মুকাতিল এক মিম্বরের কথা বলেন, আগুনের তৈরি বা আগুনের ভেতরে। এগুলো আগের যুগের মুফাসসিরদের কথা, হাদীস নয়। এখানে শুধু নামসহ উল্লেখ করা হলো, মান বলা হলো না, এর উপর কোনো কথাও দাঁড় করানো হলো না। তাবারী, ইবন কাসীর, কুরতুবী ও বাগাভী শাফা'আত নিয়ে আরেকটি বর্ণনা আনেন, যা 'উকবা ইবন 'আমির (রাঃ)-এর সূত্রে নবী ﷺ পর্যন্ত পৌঁছানো। তাতে এ আয়াতটি আছে। সেটিও এখানে কেবল উল্লেখ করা হলো, মান বলা ছাড়াই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise Kept, a Promise Broken",
+          "bn": "এক ওয়াদা সত্য, আরেকটি ভাঙা"
+        },
+        "p": [
+          {
+            "en": "Inna llaha wa'adakum wa'da l-haqqi wa-wa'adtukum fa-akhlaftukum: Allah promised you the promise of truth, and I promised you and failed you. What had Allah promised? Ibn Kathir answers: safety and deliverance in following His messengers, spoken on their tongues, and it was a true promise. Al-Qurtubi lists the raising of the dead, the Garden, the Fire, the reward of the obedient and the punishment of the disobedient. At-Tabari reads it more narrowly, for the audience in front of Iblis: Allah promised you followers the Fire, and He has kept His word to you. As-Sa'di names what was lost: had you obeyed Him, you would have reached the great success.",
+            "bn": "ইন্নাল্লাহা ওয়া'আদাকুম ওয়া'দাল হাক্কি ওয়া ওয়া'আদতুকুম ফাআখলাফতুকুম: আল্লাহ তোমাদের সত্য ওয়াদা দিয়েছিলেন, আর আমিও ওয়াদা দিয়েছিলাম, কিন্তু তা রাখিনি। আল্লাহর ওয়াদাটা কী ছিল? ইবন কাসীরের জবাব: রাসূলদের অনুসরণে মুক্তি ও নিরাপত্তা, যা রাসূলদের মুখেই জানানো হয়েছিল, আর সে ওয়াদা ছিল সত্য। কুরতুবী গুনে দেন: পুনরুত্থান, জান্নাত, জাহান্নাম, অনুগতের সওয়াব আর অবাধ্যের শাস্তি। তাবারীর পাঠ আরও নির্দিষ্ট, ইবলীসের সামনের শ্রোতাদের জন্য: হে অনুসারীরা, আল্লাহ তোমাদের আগুনের ওয়াদা দিয়েছিলেন, আর তা পূর্ণ করেছেন। কী হাতছাড়া হলো, সা'দী সেটা বলেন: তাঁর কথা মানলে তোমরা মহাসাফল্য পেয়ে যেতে।"
+          },
+          {
+            "en": "Satan's own promise is described in different ways. At-Tabari says he promised them help and then failed them. Al-Qurtubi and al-Muyassar say he promised that there would be no raising and no requital; al-Baghawi also reports this, as something that is said. As-Sa'di puts it broadly: he promised them good, and the false hopes he gave them did not come about and never will. Ibn Kathir sets 4:120 beside the line, on Satan's promises as nothing but delusion; the reflections on 4:118 to 4:120 and on 17:64 take that up.",
+            "bn": "শয়তানের নিজের ওয়াদাটা কী ছিল, তার বর্ণনা একেক তাফসীরে একেক রকম। তাবারী বলেন, সে তাদের সাহায্যের ওয়াদা দিয়েছিল, পরে তা রাখেনি। কুরতুবী ও মুয়াসসার বলেন, তার ওয়াদা ছিল পুনরুত্থানও হবে না, প্রতিদানও হবে না। বাগাভীও কথাটা আনেন, তবে 'বলা হয়' বলে। সা'দী বলেন ব্যাপক অর্থে: সে তাদের ভালোর ওয়াদা দিয়েছিল, কিন্তু যে মিথ্যা আশা সে দেখিয়েছিল তা পূরণ হয়নি, হবেও না। ইবন কাসীর এর পাশে রাখেন ৪:১২০ আয়াত, যেখানে শয়তানের ওয়াদাকে ধোঁকা ছাড়া আর কিছু বলা হয়নি। সে কথা আছে ৪:১১৮ থেকে ৪:১২০ আর ১৭:৬৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Proof, No Compulsion",
+          "bn": "না ছিল দলিল, না ছিল জোর"
+        },
+        "p": [
+          {
+            "en": "Wa-ma kana liya 'alaykum min sultan: I had no authority over you. The commentators differ over what sultan means here. At-Tabari takes it as proof: I had no argument to show you that what I promised was true. Ibn Kathir agrees and adds a contrast, that the messengers had brought you proofs and sound evidence, and you went against them. As-Sa'di also reads it as argument. Others hear force: Ibn Zayd, in at-Tabari, explains it as power to compel you. Al-Muyassar joins both senses, no strength to force you and no proof either. Al-Baghawi first gives wilaya, charge over someone, then reports the sense of proof.",
+            "bn": "ওয়া মা কানা লিয়া 'আলাইকুম মিন সুলতান: তোমাদের উপর আমার কোনো সুলতান ছিল না। এখানে সুলতান মানে কী, তা নিয়ে মুফাসসিরদের মত এক নয়। তাবারীর মতে এর মানে দলিল: আমার ওয়াদা যে সত্য, তা প্রমাণ করার মতো কোনো যুক্তি আমার ছিল না। ইবন কাসীরও তাই বলেন, আর একটি তুলনা যোগ করেন: রাসূলেরা তো তোমাদের কাছে দলিল ও সঠিক প্রমাণ এনেছিলেন, তোমরা তাঁদের বিরোধিতা করেছ। সা'দীও একে যুক্তি অর্থেই নেন। অন্যরা এতে শোনেন জোরের কথা। তাবারীতে ইবন যায়দের ব্যাখ্যা: এমন ক্ষমতা, যা দিয়ে তোমাদের বাধ্য করব। মুয়াসসার দুটোকে এক করেন: আমার পেছনে চলতে বাধ্য করার শক্তিও ছিল না, দলিলও না। বাগাভী প্রথমে বলেন বিলায়াত, মানে কারও উপর কর্তৃত্ব, তারপর দলিলের অর্থটিও আনেন।"
+          },
+          {
+            "en": "As-Sa'di then sets this beside 16:100, where Satan's sultan is said to be over those who take him as an ally. The word, he explains, carries two meanings. Denied here is the authority of proof: he has no argument at all for what he calls to, only doubts and decoration. Affirmed there is his hold over his allies, a hold they gave him themselves. He has none over those who believe and rely on their Lord, as 16:99 says. The reflections on 15:42 and 16:100 follow the word further.",
+            "bn": "এরপর সা'দী কথাটিকে রাখেন ১৬:১০০ আয়াতের পাশে, যেখানে বলা হয়েছে, যারা শয়তানকে বন্ধু বানায় তাদের উপর তার সুলতান আছে। তাঁর ব্যাখ্যা, শব্দটির অর্থ দুই রকম। এখানে যা অস্বীকার করা হয়েছে তা দলিলের জোর। সে যেদিকে ডাকে, তার পক্ষে তার কোনো যুক্তিই নেই, আছে শুধু সন্দেহ আর সাজসজ্জা। ওখানে যা সাব্যস্ত হয়েছে তা নিজের বন্ধুদের উপর তার দখল, আর এ দখল তারা নিজেরাই তাকে দিয়েছে। যারা ঈমান আনে আর রবের উপর ভরসা করে, তাদের উপর তার কোনো সুলতান নেই, যেমন ১৬:৯৯ আয়াতে আছে। শব্দটি নিয়ে আরও কথা আছে ১৫:৪২ ও ১৬:১০০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Only That I Called You",
+          "bn": "আমি তো শুধু ডেকেছিলাম"
+        },
+        "p": [
+          {
+            "en": "Illa an da'awtukum fa-stajabtum li: except that I called you, and you answered me. At-Tabari, al-Baghawi and al-Qurtubi all note that this except does not carve anything out of what came before. It breaks away from it and means but. So the call is not a small authority he had after all; he had none, but he called. At-Tabari gives an everyday example: I did not hit him, except that he is a fool. He also fills in the content of the call: I called you to obey me and to disobey Allah.",
+            "bn": "ইল্লা আন দা'আওতুকুম ফাস্তাজাবতুম লী: তবে আমি তোমাদের ডেকেছি, আর তোমরা আমার ডাকে সাড়া দিয়েছ। তাবারী, বাগাভী ও কুরতুবী তিনজনেই বলেন, এই 'তবে' আগের কথা থেকে কিছু বাদ দিয়ে আলাদা করে না। এটি আগের কথা থেকে বিচ্ছিন্ন, এর মানে 'কিন্তু'। অর্থাৎ ডাকটা এমন নয় যে শেষমেশ তার সামান্য একটু ক্ষমতা ছিল। ক্ষমতা তার ছিলই না, কিন্তু সে ডেকেছিল। তাবারী রোজকার কথা থেকে উদাহরণ দেন: আমি তাকে মারিনি, তবে সে বোকা। ডাকটা কীসের ছিল, তাও তিনি বলে দেন: আমি তোমাদের ডেকেছি আমার আনুগত্যের দিকে আর আল্লাহর নাফরমানির দিকে।"
+          },
+          {
+            "en": "Al-Qurtubi describes how the call works: I called you by whispering, and you answered me by your own choice. As-Sa'di has Satan say that this was the most he had: I called you to what I wanted and made it look fair, and you answered, following your whims and appetites. Ibn Kathir stresses how little it took, for they answered on the bare call. In each explanation the step from hearing to doing belongs to the hearer; the reflection on 34:21 follows the same point.",
+            "bn": "ডাকটা কীভাবে কাজ করে, কুরতুবী তা বলেন: আমি তোমাদের ডেকেছি কুমন্ত্রণা দিয়ে, আর তোমরা সাড়া দিয়েছ নিজেদের ইচ্ছায়। সা'দীর ভাষায় শয়তান বলছে, আমার দৌড় এতটুকুই ছিল: আমি যা চাই সেদিকে ডেকেছি, তা সুন্দর করে সাজিয়েছি, আর তোমরা নিজেদের খেয়াল ও কামনার পেছনে চলে সাড়া দিয়েছ। কত অল্পেই কাজ হয়ে গিয়েছিল, ইবন কাসীর সেদিকে নজর টানেন: শুধু ডাকটুকু শুনেই তারা সাড়া দিয়েছিল। প্রতিটি ব্যাখ্যায় শোনা থেকে করা পর্যন্ত পা ফেলাটা শ্রোতার নিজের কাজ। ৩৪:২১ আয়াতের আলোচনাও এই কথাই ধরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Blame Is Sent",
+          "bn": "দোষের আঙুল কার দিকে"
+        },
+        "p": [
+          {
+            "en": "Fa-la talumuni wa-lumu anfusakum: so do not blame me, but blame yourselves. At-Tabari completes it: for your having answered me. Ibn Kathir gives the reason, that the fault is theirs, since they went against the proofs and followed him merely because he called them to falsehood. Al-Qurtubi: since you came to me without a proof. This explains why the followers must answer for themselves. It does not clear Satan, whom as-Sa'di calls, as he opens this verse, the cause of every evil that happens in the world. Of the two sides, as-Sa'di says, each has his share of the punishment.",
+            "bn": "ফালা তালূমূনী ওয়া লূমূ আনফুসাকুম: কাজেই আমাকে দোষ দিয়ো না, নিজেদেরই দোষ দাও। তাবারী কথাটা পূর্ণ করেন: তোমরা যে আমার ডাকে সাড়া দিয়েছ, সে জন্য। কারণটা বলেন ইবন কাসীর: দোষ তাদেরই, কারণ তারা দলিলের বিরোধিতা করেছে, আর সে বাতিলের দিকে ডেকেছে বলেই তার পেছনে চলেছে। কুরতুবী বলেন, কারণ তোমরা কোনো দলিল ছাড়াই আমার কাছে এসেছিলে। অনুসারীদের কেন নিজের জবাব নিজেকে দিতে হবে, এতে সেটাই বোঝা যায়। শয়তান এতে দায়মুক্ত হয় না। এ আয়াতের ব্যাখ্যার শুরুতেই সা'দী তাকে বলেন জগতে যত মন্দ ঘটে, তার সবকিছুর কারণ। সা'দী বলেন, দুই পক্ষের প্রত্যেকেরই আযাবে ভাগ আছে।"
+          },
+          {
+            "en": "One sound narration, which none of the commentaries read here attaches to this verse, speaks of the same blame while something can still be done. In Sahih Muslim (2577), Abu Dharr (RA) relates from the Prophet ﷺ that Allah tells His servants He forgives all sins, so let them ask His forgiveness; and at its end, that whoever finds other than good should blame only himself. Its closing words are quoted in the reflection on 41:46. There, pardon is offered first. Here, the speaker has nothing to offer.",
+            "bn": "একটি সহীহ বর্ণনা একই দোষের কথা বলে, তবে এমন সময়ে, যখন এখনো কিছু করার আছে। এখানে দেখা কোনো তাফসীর একে এ আয়াতের সঙ্গে জুড়ে দেয়নি। সহীহ মুসলিমে (২৫৭৭) আবু যার (রাঃ) নবী ﷺ থেকে বর্ণনা করেন, আল্লাহ তাঁর বান্দাদের বলেন যে তিনি সব গুনাহ মাফ করেন, তাই তারা যেন তাঁর কাছে মাফ চায়। আর শেষে বলেন, যে ভালো ছাড়া অন্য কিছু পাবে, সে যেন কেবল নিজেকেই দোষ দেয়। শেষের কথাগুলোর উদ্ধৃতি আছে ৪১:৪৬ আয়াতের আলোচনায়। সেখানে আগে আসে ক্ষমার কথা। আর এখানে যে বলছে, তার দেওয়ার মতো কিছুই নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Answers the Other's Cry",
+          "bn": "কেউ কারও ফরিয়াদে সাড়া দেবে না"
+        },
+        "p": [
+          {
+            "en": "Ma ana bi-musrikhikum wa-ma antum bi-musrikhiyya: I cannot answer your cry for help, nor can you answer mine. Al-Qurtubi sorts out the word family: the one who cries out is asking for help, and the musrikh is the one who comes to his aid. At-Tabari explains the verb in the same way. From Ibn 'Abbas he reports the sense as: you are of no benefit to me, and I am of none to you. Ibn Kathir spells out both sides: I cannot rescue you from what you are in, and you cannot rescue me from the punishment I am in.",
+            "bn": "মা আনা বিমুসরিখিকুম ওয়া মা আনতুম বিমুসরিখিয়্যা: আমি তোমাদের ফরিয়াদে সাড়া দিতে পারব না, তোমরাও আমার ফরিয়াদে পারবে না। শব্দটির পরিবার খুলে দেখান কুরতুবী: যে চিৎকার করে, সে সাহায্য চায়। আর মুসরিখ হলো সে, যে সাহায্য নিয়ে এগিয়ে আসে। তাবারীও ক্রিয়াটির একই অর্থ করেন। ইবন 'আব্বাস থেকে তিনি অর্থটা আনেন এভাবে: তোমরা আমার কোনো উপকারে আসবে না, আমিও তোমাদের কোনো উপকারে আসব না। ইবন কাসীর দুই দিকই খুলে বলেন: তোমরা যাতে আছ তা থেকে আমি তোমাদের উদ্ধার করতে পারব না, আর আমি যে আযাবে আছি তা থেকে তোমরাও আমাকে পারবে না।"
+          },
+          {
+            "en": "Two accepted recitations of the last word are given by al-Baghawi and al-Qurtubi, bi-musrikhiyya for most reciters and bi-musrikhiyyi for Hamza, both traced to the same original form. What the clause removes is the last thing an alliance might still offer. In 14:21 the weak asked their leaders whether they could avail them anything. Here Iblis, whom they obeyed, gives his answer though nobody in the verse has asked. On at-Tabari's reading he had promised them help; that promise ends here, with the helper in need of help.",
+            "bn": "শেষ শব্দটির দুটি স্বীকৃত কিরাআত বাগাভী ও কুরতুবী উল্লেখ করেন: অধিকাংশ কারীর পাঠে বিমুসরিখিয়্যা, হামযার পাঠে বিমুসরিখিয়্যি, আর দুটোরই মূল রূপ এক। জোট থেকে শেষ যেটুকু পাওয়ার আশা থাকতে পারত, এ বাক্য সেটুকুও সরিয়ে নেয়। ১৪:২১ আয়াতে দুর্বলরা নেতাদের জিজ্ঞেস করেছিল, তারা কোনো কাজে আসবে কি না। এখানে জবাব দিচ্ছে সে, যার কথা তারা মেনে চলত, অথচ আয়াতে কেউ তাকে জিজ্ঞেসও করেনি। তাবারীর পাঠে সে তাদের সাহায্যের ওয়াদা দিয়েছিল। সেই ওয়াদা এখানে এসে শেষ হয়, আর সাহায্যকারী নিজেই তখন সাহায্যের মুখাপেক্ষী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What He Says He Denied",
+          "bn": "সে কী অস্বীকার করছে"
+        },
+        "p": [
+          {
+            "en": "Inni kafartu bima ashraktumuni min qabl: I disbelieved in your associating me before. At-Tabari explains: I have denied being a partner to Allah in the worship you gave me, before, in the world. From Ibn 'Abbas he reports that the associating is the worship of him. Al-Baghawi has him disown being made a partner in Allah's worship, and as-Sa'di adds that obedience to him was never due. Al-Qurtubi and al-Muyassar speak of being made Allah's partner in obedience. From Ibn Jurayj, al-Qurtubi reports: today I disbelieve in the shirk you used to claim in the world.",
+            "bn": "ইন্নী কাফারতু বিমা আশরাকতুমূনি মিন কাবল: তোমরা যে আগে আমাকে শরীক করেছিলে, আমি তা অস্বীকার করি। তাবারীর ব্যাখ্যা: আগে, দুনিয়ায়, তোমরা যে ইবাদত আমাকে দিয়েছিলে, তাতে আমি আল্লাহর শরীক হওয়ার কথা অস্বীকার করেছি। ইবন 'আব্বাস থেকে তিনি আনেন, এই শরীক করা মানে তার ইবাদত করা। বাগাভীর ব্যাখ্যায় আল্লাহর ইবাদতে তাকে যে শরীক বানানো হয়েছিল, সে তার সঙ্গে সম্পর্ক ছিন্ন করে। সা'দী যোগ করেন, তার আনুগত্য কখনো কারও উপর ওয়াজিব ছিল না। কুরতুবী ও মুয়াসসার বলেন আনুগত্যে আল্লাহর শরীক বানানোর কথা। ইবন জুরাইজ থেকে কুরতুবী আনেন: দুনিয়ায় তোমরা যে শিরকের দাবি করতে, আজ আমি তা অস্বীকার করি।"
+          },
+          {
+            "en": "Qatada's view is reported in different forms. At-Tabari has from him an admission: I disobeyed Allah before you did. Al-Qurtubi has only: I disobeyed Allah. Ibn Kathir has: because of your having associated me before. Al-Hasan, in at-Tabari, and ath-Thawri, in al-Qurtubi, explain the associating as their obeying him in the world. Ibn Kathir gives more weight to at-Tabari's reading and supports it with 46:5, 46:6 and 19:82, where those who were worshipped deny that worship.",
+            "bn": "কাতাদার মত ভিন্ন ভিন্ন রূপে বর্ণিত হয়েছে। তাবারী তাঁর থেকে আনেন এক স্বীকারোক্তি: তোমাদের আগে আমিই আল্লাহর নাফরমানি করেছি। কুরতুবী আনেন শুধু এটুকু: আমি আল্লাহর নাফরমানি করেছি। ইবন কাসীর আনেন: কারণ তোমরা আগে আমাকে শরীক করেছিলে। তাবারীতে হাসান আর কুরতুবীতে সাওরীর ব্যাখ্যায় এই শরীক করা মানে দুনিয়ায় তাকে মেনে চলা। ইবন কাসীরের কাছে তাবারীর পাঠই বেশি ওজনদার। তিনি এর সমর্থনে আনেন ৪৬:৫, ৪৬:৬ ও ১৯:৮২ আয়াত, যেখানে যাদের ইবাদত করা হতো তারাই সে ইবাদত অস্বীকার করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard Now, While It Helps",
+          "bn": "কথাটা এখনই শোনার"
+        },
+        "p": [
+          {
+            "en": "Inna z-zalimina lahum 'adhabun alim: the wrongdoers have a painful punishment. At-Tabari reads them as those who disbelieve in Allah, Ibn Kathir as those who turned from truth to falsehood, as-Sa'di as those who wronged themselves by obeying Satan. This needs saying plainly. The verse describes people of the Hereafter, after Allah's judgement, only as the text describes them. It licenses nothing against any living person or community, and nobody alive may be named as one of them. Nor is blame yourselves a line to throw at someone who has been wronged; it is Satan's reply to those who chose to follow him.",
+            "bn": "ইন্নায যালিমীনা লাহুম 'আযাবুন আলীম: যালিমদের জন্য আছে যন্ত্রণাদায়ক আযাব। তাবারীর মতে এরা আল্লাহকে অস্বীকারকারী। ইবন কাসীরের মতে এরা সত্য থেকে মুখ ফিরিয়ে বাতিলের পেছনে চলা মানুষ। সা'দীর মতে এরা শয়তানের আনুগত্য করে নিজেদের উপর যুলুম করেছে। একটা কথা সোজাসুজি বলা দরকার। আয়াতটি আল্লাহর ফায়সালার পরের, আখিরাতের কিছু মানুষের বর্ণনা দেয়, আর তা ঠিক ততটুকুই, যতটুকু আয়াতে আছে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না, জীবিত কাউকে তাদের একজন বলে চিহ্নিতও করা যাবে না। 'নিজেদের দোষ দাও' কথাটাও যার উপর যুলুম হয়েছে তার দিকে ছুড়ে দেওয়ার নয়। এ হলো শয়তানের জবাব, তাদের প্রতি যারা নিজেরাই তার পেছনে চলেছিল।"
+          },
+          {
+            "en": "Ibn Zayd calls Iblis here an evil speaker who tells the truth, and asks whether anyone has seen a truthful speaker whom his truth did not help. Al-Qurtubi makes a like point: admitting the truth in the Fire is of no use, while in this world it is. He cites 9:102, where people who confessed their sins hear that perhaps Allah will turn to them, and says that perhaps, from Allah, is certain. As-Sa'di counts the warning as Allah's kindness. So while life lasts, ask a tempting call for its proof, seek refuge with Allah, and own your answer before Him.",
+            "bn": "ইবন যায়দ এখানে ইবলীসকে বলেন মন্দ অথচ সত্যবাদী বক্তা। তারপর জিজ্ঞেস করেন, এমন সত্যবাদী কি তোমরা দেখেছ, যার সত্য তার কোনো কাজে আসেনি? কুরতুবীর কথাও কাছাকাছি: আগুনে গিয়ে সত্য স্বীকার করে লাভ নেই, লাভ আছে দুনিয়ায় করলে। তিনি আনেন ৯:১০২ আয়াত, যেখানে নিজেদের গুনাহ স্বীকার করা কিছু মানুষ শোনে, হয়তো আল্লাহ তাদের তাওবা কবুল করবেন। তিনি বলেন, আল্লাহর পক্ষ থেকে এই 'হয়তো' নিশ্চিত। সা'দীর চোখে এই সতর্কবাণীটাই আল্লাহর দয়া। তাই জীবন থাকতেই লোভ দেখানো ডাকের কাছে প্রমাণ চান, আল্লাহর আশ্রয় নিন, আর তাঁর সামনে নিজের জবাবের দায় নিজে নিন।"
+          }
+        ]
+      }
+    ]
+  },
   "14:24-26": {
     "sections": [
       {

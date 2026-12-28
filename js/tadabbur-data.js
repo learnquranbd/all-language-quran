@@ -70263,6 +70263,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When fear sets you running, turn back to what the Messenger ﷺ called you to, and do not let sorrow over what slipped away become the place where you live.",
     "lessonBn": "ভয় যখন আপনাকে দৌড় করায়, রাসূল ﷺ যেদিকে ডেকেছেন সেদিকে ফিরে আসুন। যা হাতছাড়া হয়েছে, তার শোককে নিজের ঠিকানা বানাবেন না।"
+  },
+  "14:22": {
+    "reflectionEn": "When everything is settled, the one who promised so much finally tells the truth. Allah's promise to you was true, he says. Mine I broke. I never had power over you. I only called, and you answered. So blame yourselves, not me. He cannot help them, they cannot help him, and he disowns the worship they gave him. This is a scene of the Hereafter, and no one alive is mine to place in it. But Allah lets me hear it today, while my answer can still change. When a wrong comes to me as an easy promise, I can ask what stands behind it. And where I have already said yes, I can own it before Allah and turn back.",
+    "reflectionBn": "সব ফায়সালা হয়ে গেছে। এত ওয়াদা যে দিয়েছিল, সে এবার সত্যি কথাটা বলছে। আল্লাহ তোমাদের যে ওয়াদা দিয়েছিলেন, তা ছিল সত্য। আমারটা আমি ভেঙেছি। তোমাদের উপর আমার কোনো ক্ষমতা কখনো ছিল না। আমি শুধু ডেকেছি, তোমরা সাড়া দিয়েছ। তাই আমাকে নয়, নিজেদের দোষ দাও। সে তাদের বাঁচাতে পারে না, তারাও তাকে পারে না। তারা যে তার ইবাদত করেছিল, সেটাও সে অস্বীকার করে। দৃশ্যটা আখিরাতের, আর জীবিত কাউকে সেখানে বসানোর অধিকার আমার নেই। তবু আল্লাহ আজই আমাকে কথাগুলো শোনাচ্ছেন, যখন আমার জবাব বদলানোর সময় আছে। কোনো অন্যায় যখন সহজ ওয়াদার সাজে সামনে আসে, আমি জিজ্ঞেস করতে পারি এর পেছনে কী আছে। আর যেখানে আগেই হ্যাঁ বলে ফেলেছি, সেখানে আল্লাহর কাছে দোষ স্বীকার করে ফিরে আসতে পারি।",
+    "pointsEn": [
+      "Which wrong has been presenting itself to me lately as a promise, and what proof has it ever shown me?",
+      "When I last gave in to something I knew was wrong, whom did I blame first?",
+      "What small call do I keep answering out of habit, without noticing that I am the one who answers?",
+      "Whose help am I counting on in something Allah has forbidden, and could they stand by me before Him?",
+      "What do I need to own before Allah today, while turning back is still open to me?"
+    ],
+    "pointsBn": [
+      "ইদানীং কোন অন্যায়টা আমার সামনে ওয়াদার সাজে আসছে? সে কি কখনো কোনো প্রমাণ দেখিয়েছে?",
+      "শেষবার যখন জেনেশুনে কোনো ভুলে পা দিয়েছি, প্রথমে কাকে দোষ দিয়েছিলাম?",
+      "কোন ছোট্ট ডাকে আমি অভ্যাসবশে বারবার সাড়া দিই, আর খেয়ালও করি না যে সাড়াটা আমিই দিচ্ছি?",
+      "আল্লাহ যা নিষেধ করেছেন, এমন কোনো কাজে আমি কার ভরসায় আছি? আল্লাহর সামনে সে কি আমার পাশে দাঁড়াতে পারবে?",
+      "ফেরার পথ এখনো খোলা। আজ আল্লাহর কাছে কোন দোষটা আমার স্বীকার করা দরকার?"
+    ],
+    "lessonEn": "Temptation can only call; the answer is yours. Ask every tempting promise for its proof, seek refuge with Allah, and own your wrongs while you can still turn back.",
+    "lessonBn": "কুমন্ত্রণা শুধু ডাকতে পারে, সাড়া দেওয়াটা আপনার হাতে। লোভ দেখানো প্রতিটি ওয়াদার কাছে প্রমাণ চান, আল্লাহর আশ্রয় নিন, আর ফেরার সময় থাকতেই নিজের ভুল স্বীকার করুন।"
   }
 };
 
