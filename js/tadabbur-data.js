@@ -68485,6 +68485,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Prepare for that Day now, with duties kept and wrongs left alone, and trust Allah to save you: what you gave up for Him will not grieve you there.",
     "lessonBn": "ফরজ আদায় করে আর গুনাহ ছেড়ে এখনই সেদিনের প্রস্তুতি নিন, আর উদ্ধারের জন্য আল্লাহর উপর ভরসা রাখুন: তাঁর জন্য যা ছেড়েছেন, সেদিন তা নিয়ে কোনো দুঃখ থাকবে না।"
+  },
+  "21:23": {
+    "reflectionEn": "I ask for reasons all day. Why did you say that? Why was this not done? Between people the question is fair, because every one of us answers to someone. Then this verse draws a line across the whole creation. On one side is Allah, who is not questioned about what He does, because no one stands above Him and nothing in His work is out of place. On the other side is everyone else, and I am there too. When something hurts, my heart still says why, and I may carry that to Him in prayer. But the question I will surely face is about my own hours, words and choices. How much of today went into judging what He does, and how much into preparing my own answer?",
+    "reflectionBn": "সারা দিন আমি কারণ জানতে চাই। কথাটা কেন বললে? কাজটা কেন হলো না? মানুষে মানুষে এ প্রশ্ন ন্যায্য, কারণ আমরা প্রত্যেকেই কারও না কারও কাছে জবাবদিহি করি। এ আয়াত গোটা সৃষ্টির মাঝখানে একটা রেখা টেনে দেয়। এক পাশে আল্লাহ। তিনি যা করেন তা নিয়ে তাঁকে প্রশ্ন করা হয় না, কারণ তাঁর উপরে কেউ নেই, আর তাঁর কাজে কিছুই বেঠিক জায়গায় নেই। অন্য পাশে বাকি সবাই, সেখানে আমিও আছি। কষ্ট পেলে মন তবু বলে ওঠে, কেন? সেই ব্যথা নিয়ে আমি দোয়ায় তাঁর কাছে যেতে পারি। কিন্তু যে প্রশ্ন আমাকে নিশ্চিতভাবেই করা হবে, তা আমার নিজের সময়, কথা আর সিদ্ধান্ত নিয়ে। আজকের দিনের কতটা গেল তাঁর কাজের বিচার করতে, আর কতটা গেল নিজের জবাব তৈরি করতে?",
+    "pointsEn": [
+      "Which event in my life am I still putting on trial, and what would it be like to bring it to Allah as a prayer?",
+      "When I ask why, am I hoping to learn, or have I already decided that a wrong was done to me?",
+      "If I were asked tonight about one thing I said today, which would I least want to explain?",
+      "Where do I hold some authority, at home or at work, and act as if no one will ever ask me about it?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন ঘটনাকে আমি এখনো কাঠগড়ায় দাঁড় করিয়ে রেখেছি? সেটাকে দোয়া বানিয়ে আল্লাহর কাছে নিয়ে গেলে কেমন হতো?",
+      "আমি যখন 'কেন' বলি, তখন কি কিছু শিখতে চাই, নাকি আগেই ধরে নিয়েছি যে আমার উপর অন্যায় হয়েছে?",
+      "আজ বলা একটা কথা নিয়ে যদি রাতেই আমাকে প্রশ্ন করা হয়, কোন কথাটার জবাব দিতে সবচেয়ে বেশি বাধবে?",
+      "ঘরে বা কাজের জায়গায় কোথায় আমার কিছু ক্ষমতা আছে, অথচ আমি এমনভাবে চলি যেন কেউ কখনো আমাকে তা নিয়ে প্রশ্ন করবে না?"
+    ],
+    "lessonEn": "Allah answers to no one, and His wisdom leaves nothing out of place; bring Him your ache as a prayer, and spend your effort on the answers you yourself will have to give.",
+    "lessonBn": "আল্লাহ কারও কাছে জবাবদিহি করেন না, আর তাঁর প্রজ্ঞায় কিছুই বেঠিক জায়গায় থাকে না। মনের ব্যথা দোয়া করে তাঁর কাছে নিয়ে যান, আর নিজের পরিশ্রম দিন সেই জবাবগুলোর পেছনে, যা আপনাকেই দিতে হবে।"
   }
 };
 

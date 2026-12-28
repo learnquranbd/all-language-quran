@@ -1927,6 +1927,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:23": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words Between Two Challenges",
+          "bn": "দুই চ্যালেঞ্জের মাঝে ছয়টি শব্দ"
+        },
+        "p": [
+          {
+            "en": "La yus'alu 'amma yaf'alu wa-hum yus'alun: He is not questioned about what He does, but they will be questioned. The verse is six words long in Arabic, and it stands between two arguments. In 21:22 the ruin that other gods would have brought shows that there are none. In 21:24 those who took other gods are told to bring their proof. Between the two, one verb is used twice, first denied and then affirmed. He is not asked. They are asked. Everything that exists falls on one side of that line or the other.",
+            "bn": "লা ইউসআলু আম্মা ইয়াফআলু ওয়া হুম ইউসআলূন: তিনি যা করেন সে বিষয়ে তাঁকে প্রশ্ন করা হয় না, বরং তাদেরকেই প্রশ্ন করা হবে। আরবিতে আয়াতটিতে মাত্র ছয়টি শব্দ, আর তা দাঁড়িয়ে আছে দুই যুক্তির মাঝখানে। ২১:২২ দেখায়, আরও ইলাহ থাকলে সব ধ্বংস হয়ে যেত, কাজেই আর কেউ নেই। ২১:২৪ আয়াতে অন্য ইলাহ গ্রহণকারীদের বলা হয় প্রমাণ আনতে। এ দুয়ের মাঝে একই ক্রিয়া দুবার আসে, একবার না-বাচক, একবার হ্যাঁ-বাচক। তাঁকে প্রশ্ন করা হয় না। তাদের করা হয়। যা কিছু আছে, সবই এই রেখার কোনো এক পাশে পড়ে।"
+          },
+          {
+            "en": "The Muyassar reads the line as part of the argument around it. Among the proofs that Allah is alone in creating and alone in deserving worship, it says, is that He is not asked about His decree in His creation, while all His creatures are asked about their deeds. The reflection on 21:22 has already touched this verse and given at-Tabari's picture of the questions no one can put to the Lord of the Throne. What follows here stays with the verse itself: why He is not asked, what that does not mean, and who is.",
+            "bn": "মুয়াসসার এ বাক্যকে আশপাশের যুক্তিরই অংশ হিসেবে পড়ে। সেখানে বলা হয়েছে, আল্লাহ যে একাই স্রষ্টা আর একাই ইবাদতের যোগ্য, তার একটি প্রমাণ হলো নিজের সৃষ্টির ব্যাপারে তাঁর ফয়সালা নিয়ে তাঁকে প্রশ্ন করা হয় না, অথচ তাঁর সব সৃষ্টিকে নিজেদের কাজ নিয়ে প্রশ্ন করা হয়। ২১:২২ আয়াতের আলোচনায় এ আয়াতের কথা একবার এসেছে। আরশের রবকে কোন প্রশ্নগুলো কেউ করতে পারে না, তাবারীর সেই বর্ণনাও সেখানে আছে। এখানে আমরা আয়াতটির সঙ্গেই থাকব: কেন তাঁকে প্রশ্ন করা হয় না, এর মানে কী নয়, আর প্রশ্ন করা হবে কাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Because He Is the Lord",
+          "bn": "কারণ তিনিই রব"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi needs only a few words. Allah judges for His creation and is not asked about what He does, because He is the Lord. They are asked about their deeds, because they are servants. The whole difference lies in those two reasons. Al-Qurtubi has the second of them from Ibn Jurayj. At-Tabari's fuller statement of the same point is set out in the reflection on 21:22, and it comes down to this: nothing is above Him. A question of this kind can only come from above.",
+            "bn": "বাগাভীর লাগে মাত্র কয়েকটি শব্দ। আল্লাহ তাঁর সৃষ্টির ব্যাপারে হুকুম দেন, আর তিনি যা করেন তা নিয়ে তাঁকে প্রশ্ন করা হয় না, কারণ তিনি রব। তাদের কাজ নিয়ে তাদের প্রশ্ন করা হয়, কারণ তারা বান্দা। পুরো পার্থক্যটা এই দুই কারণের মধ্যেই। দ্বিতীয় কারণটি কুরতুবী এনেছেন ইবন জুরাইজ থেকে। একই কথা তাবারী আরও বিস্তারে বলেছেন, তা আছে ২১:২২ আয়াতের আলোচনায়। তার সারকথা হলো, তাঁর উপরে কিছুই নেই। আর এ ধরনের প্রশ্ন কেবল উপর থেকেই আসতে পারে।"
+          },
+          {
+            "en": "Al-Qurtubi also records another gloss, introduced with 'it is said': He is not taken to task for His acts, and they are taken to task. The first reading is about the asking, and this one is about what the asking leads to. When a person is called to explain himself, there is usually something that could follow, a blame or a penalty. On this gloss the verse says that no such thing stands over Allah. The two readings lie close together, and al-Qurtubi adds the second without arguing for it or against it.",
+            "bn": "কুরতুবী 'বলা হয়েছে' বলে আরেকটি ব্যাখ্যাও আনেন: নিজের কাজের জন্য তাঁকে পাকড়াও করা হয় না, আর তাদের পাকড়াও করা হয়। প্রথম ব্যাখ্যাটি প্রশ্ন করা নিয়ে, আর এটি প্রশ্নের পরিণাম নিয়ে। কাউকে যখন কৈফিয়ত দিতে ডাকা হয়, তার পেছনে সাধারণত কিছু একটা থাকে, তিরস্কার কিংবা শাস্তি। এ ব্যাখ্যা অনুযায়ী আয়াতটি বলছে, আল্লাহর উপর এমন কিছুই নেই। দুই ব্যাখ্যা একে অন্যের খুব কাছাকাছি। কুরতুবী দ্বিতীয়টি শুধু যোগ করেন, এর পক্ষে বা বিপক্ষে কিছু বলেন না।"
+          },
+          {
+            "en": "Ibn Kathir finds a likeness to this verse in 23:88, where it is said of Allah that He protects, and none can protect against Him. There too one verb comes twice, once affirmed and once denied, and there too the two sides are not equal. Shelter is given by Him and never held against Him, just as the questioning is done by Him and never turned on Him. Ibn Kathir only cites the words and does not explain the likeness, so the comparison drawn out here is ours. The reflection on 23:88 takes up that verse itself.",
+            "bn": "ইবন কাসীর এ আয়াতের মিল দেখান ২৩:৮৮ আয়াতের সঙ্গে। সেখানে আল্লাহ সম্পর্কে বলা হয়েছে, তিনি আশ্রয় দেন, আর তাঁর বিরুদ্ধে কেউ আশ্রয় দিতে পারে না। সেখানেও একই ক্রিয়া দুবার আসে, একবার হ্যাঁ-বাচক, একবার না-বাচক, আর সেখানেও দুই পাশ সমান নয়। আশ্রয় দেন তিনি, তাঁর বিরুদ্ধে আশ্রয় চলে না। তেমনি প্রশ্ন করেন তিনি, তাঁর দিকে প্রশ্ন ঘোরানো যায় না। ইবন কাসীর শুধু আয়াতের কথাগুলো আনেন, মিলটা কোথায় তা খুলে বলেন না। তাই এখানকার তুলনাটা আমাদের। ওই আয়াতের নিজের কথা আছে ২৩:৮৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Power Alone",
+          "bn": "শুধু ক্ষমতার কথা নয়"
+        },
+        "p": [
+          {
+            "en": "It would be easy to hear only force in this verse, as if no one asks because no one dares. As-Sa'di gives two reasons, as the reflection on 21:22 notes: a power no one can oppose, and a perfect wisdom. What deserves a longer look is how he describes that wisdom. Allah puts things in their places and makes them well, he says, the best that a mind could judge, and His creation has no flaw and nothing left wanting. So on his reading, no question is directed at Him partly because there is no fault for it to point to.",
+            "bn": "এ আয়াতে শুধু জোরের কথা শুনে ফেলা সহজ, যেন কেউ সাহস পায় না বলেই প্রশ্ন করে না। সা'দী কারণ বলেন দুটি, ২১:২২ আয়াতের আলোচনায় তা এসেছে: এমন ক্ষমতা যার বিরোধিতা কেউ করতে পারে না, আর পূর্ণ প্রজ্ঞা। সেই প্রজ্ঞার বর্ণনা তিনি যেভাবে দেন, তা একটু সময় নিয়ে দেখার মতো। তিনি বলেন, আল্লাহ প্রতিটি জিনিস তার নিজের জায়গায় রাখেন, নিখুঁত করে গড়েন, বুদ্ধি যতটা সুন্দর ভাবতে পারে ততটাই সুন্দর করে। তাঁর সৃষ্টিতে খুঁত নেই, ঘাটতিও নেই। তাই তাঁর পাঠে আল্লাহর দিকে প্রশ্ন না যাওয়ার একটি কারণ হলো, আঙুল তোলার মতো কোনো ত্রুটিই সেখানে নেই।"
+          },
+          {
+            "en": "Ibn Kathir keeps the same balance. He is the Judge whose judgment no one can reverse, and no one objects to Him, because of His greatness, His majesty, His grandeur and His exaltedness, and because of His wisdom, His justice and His gentleness. The list opens with words that make a person feel small and closes with words a person can lean on. The Qur'an says outright that Allah does not wrong people at all (10:44), and that your Lord does injustice to no one (18:49). The One who is not asked is the One who does no wrong.",
+            "bn": "ইবন কাসীরও একই ভারসাম্য রাখেন। তিনি সেই বিচারক যাঁর হুকুম কেউ পাল্টাতে পারে না, কেউ তাঁর উপর আপত্তিও তোলে না। কারণ তাঁর মহত্ত্ব, মর্যাদা, বড়ত্ব ও উচ্চতা, আর তাঁর প্রজ্ঞা, ন্যায়বিচার ও সূক্ষ্ম দয়া। তালিকার শুরুর শব্দগুলো মানুষকে নিজের ক্ষুদ্রতা মনে করিয়ে দেয়, শেষের শব্দগুলোর উপর মানুষ ভরসা করতে পারে। কুরআন সোজাসুজি বলে, আল্লাহ মানুষের উপর একটুও যুলম করেন না (১০:৪৪), আর তোমার রব কারও প্রতি অবিচার করেন না (১৮:৪৯)। যাঁকে প্রশ্ন করা হয় না, তিনিই সেই সত্তা যিনি কোনো অন্যায় করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Test for Every Claimed God",
+          "bn": "ইলাহ দাবির এক পরীক্ষা"
+        },
+        "p": [
+          {
+            "en": "The second half of the verse also settles something about the first. Ma'arif al-Qur'an says the verse probably reinforces the argument that anyone who is answerable to someone else for his actions cannot be God. Al-Qurtubi says it more firmly, in the line about the Messiah (AS) and the angels that the reflection on 21:22 has already given. The test is simple enough for anyone to use. Of whatever is worshipped beside Allah, ask whether it will have to answer to someone. If it will, it is a servant, however honoured.",
+            "bn": "আয়াতের দ্বিতীয় অংশ প্রথম অংশের একটা কথাও মীমাংসা করে দেয়। মাআরিফুল কুরআন বলে, আয়াতটি সম্ভবত এই যুক্তিকেই জোরদার করে যে, নিজের কাজের জন্য যে অন্যের কাছে জবাবদিহি করে, সে ইলাহ হতে পারে না। কুরতুবী কথাটা আরও জোর দিয়ে বলেন। মাসীহ (আঃ) ও ফেরেশতাদের নিয়ে তাঁর সেই কথা ২১:২২ আয়াতের আলোচনায় আগেই এসেছে। পরীক্ষাটা এত সহজ যে যে-কেউ করতে পারে। আল্লাহ ছাড়া যারই ইবাদত করা হয়, তার ব্যাপারে জিজ্ঞেস করুন, তাকে কি কারও কাছে জবাব দিতে হবে? দিতে হলে সে বান্দা, যত সম্মানিতই হোক।"
+          },
+          {
+            "en": "The Qur'an shows the asking itself. In 5:116 Allah asks Isa (AS) whether he told people to take him and his mother as gods, and he answers that he had no right to say such a thing. In 34:40 He asks the angels whether these people used to worship them, and their reply opens with subhanak, exalted are You. Even the messengers will be questioned (7:6). None of this lowers them. They are honoured servants, and they answer as servants do. It shows only that those who worshipped them had turned to someone who also stands before Allah.",
+            "bn": "সেই প্রশ্ন করার দৃশ্য কুরআন নিজেই দেখায়। ৫:১১৬ আয়াতে আল্লাহ ঈসা (আঃ)-কে জিজ্ঞেস করেন, তিনি কি মানুষকে বলেছিলেন তাঁকে ও তাঁর মাকে ইলাহ বানাতে? তিনি জবাব দেন, এমন কথা বলার কোনো অধিকার তাঁর ছিল না। ৩৪:৪০ আয়াতে ফেরেশতাদের জিজ্ঞেস করা হয়, এরা কি তোমাদেরই ইবাদত করত? তাঁদের জবাব শুরু হয় সুবহানাক দিয়ে, আপনি পবিত্র। রাসূলদেরও প্রশ্ন করা হবে (৭:৬)। এতে তাঁদের মর্যাদা একটুও কমে না। তাঁরা সম্মানিত বান্দা, বান্দার মতোই জবাব দেন। এতে শুধু এটুকু বোঝা যায়, যারা তাঁদের ইবাদত করেছিল, তারা এমন কারও দিকে ফিরেছিল যিনি নিজেও আল্লাহর সামনে দাঁড়ান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Question That Shook Abu al-Aswad",
+          "bn": "যে প্রশ্নে কেঁপে উঠলেন আবুল আসওয়াদ"
+        },
+        "p": [
+          {
+            "en": "A report in Sahih Muslim (2650) has the verse in the same kind of talk. 'Imran ibn Husayn (RA) asks Abu al-Aswad whether what people do has already been decreed for them, and then whether that would not be an injustice. Abu al-Aswad is badly shaken. Everything is Allah's creation and in His possession, he answers, and he goes on in the words of our verse. 'Imran prays for mercy on him and says he only wished to test his understanding. The reflection on 91:7 gives the exchange in full, with the hadith of the Prophet ﷺ that follows it.",
+            "bn": "সহীহ মুসলিমের এক বর্ণনায় (২৬৫০) একই ধরনের আলাপে আয়াতটি পাওয়া যায়। ইমরান ইবন হুসাইন (রাঃ) আবুল আসওয়াদকে জিজ্ঞেস করেন, মানুষ যা করে তা কি আগে থেকেই তাদের জন্য ঠিক করা? এরপর জিজ্ঞেস করেন, তাহলে কি এটা যুলম হবে না? আবুল আসওয়াদ ভীষণ ঘাবড়ে যান। তিনি জবাব দেন, সবকিছু আল্লাহর সৃষ্টি, তাঁরই মালিকানায়। এরপর এ আয়াতের কথাগুলোই বলেন। ইমরান (রাঃ) তাঁর জন্য রহমতের দোয়া করে বলেন, তিনি শুধু তাঁর বুঝ যাচাই করতে চেয়েছিলেন। ৯১:৭ আয়াতের আলোচনায় পুরো আলাপটি আছে, এর পরে আসা নবী ﷺ-এর হাদীসসহ।"
+          },
+          {
+            "en": "Al-Qurtubi brings a short report of the same kind about 'Ali (RA). He introduces it only with 'it is narrated' and gives no chain or grading, so it stands here as something he passes on and no more. A man asks about guidance being withheld from him. 'Ali separates a right that is owed from a favour that is freely given, says that Allah gives His favour to whom He wills, and then recites this verse. As it is told, the verse comes after a reason has been given, and not in place of one.",
+            "bn": "আলী (রাঃ) সম্পর্কে একই ধরনের একটি ছোট বর্ণনা আনেন কুরতুবী। তিনি শুধু 'বর্ণিত আছে' বলে শুরু করেন, কোনো সনদ বা মান বলেন না। তাই এখানে তা কেবল তাঁর আনা একটি বর্ণনা হিসেবেই থাকল, এর বেশি নয়। এক ব্যক্তি তার কাছ থেকে হেদায়াত আটকে রাখার প্রসঙ্গ তোলে। আলী (রাঃ) পাওনা হক আর নিজ থেকে দেওয়া অনুগ্রহকে আলাদা করেন, বলেন আল্লাহ তাঁর অনুগ্রহ যাকে চান তাকে দেন, তারপর এ আয়াত তিলাওয়াত করেন। বর্ণনাটি যেভাবে এসেছে, তাতে আয়াতটি আসে কারণ বলার পরে, কারণের বদলে নয়।"
+          },
+          {
+            "en": "He also brings a report from Ibn 'Abbas (RA) in which Musa (AS) raises the same subject with his Lord. It is only named here, because the comment gives neither a chain nor a grading for it. How the decree of Allah and the choice of a person meet is a deep matter. This reflection takes no side in it, and none of these reports is used here to settle it. What can be held on to is what the Qur'an says plainly: Allah wrongs no one, and each of us will be asked.",
+            "bn": "ইবন আব্বাস (রাঃ) থেকেও তিনি একটি বর্ণনা আনেন, যেখানে মূসা (আঃ) তাঁর রবের কাছে একই প্রসঙ্গ তোলেন। এখানে শুধু তার উল্লেখটুকু থাকল, কারণ সেখানে এর কোনো সনদ বা মান বলা হয়নি। আল্লাহর তাকদীর আর মানুষের নিজের ইচ্ছা কোথায় গিয়ে মেলে, তা গভীর বিষয়। এ আলোচনা তাতে কোনো পক্ষ নেয় না, আর এসব বর্ণনার কোনোটি দিয়ে এখানে তার মীমাংসাও করা হচ্ছে না। ধরে রাখার মতো কথা সেটাই, যা কুরআন পরিষ্কার বলে: আল্লাহ কারও উপর যুলম করেন না, আর আমাদের প্রত্যেককে জিজ্ঞেস করা হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking in Order to Learn",
+          "bn": "শেখার জন্য জিজ্ঞেস করা"
+        },
+        "p": [
+          {
+            "en": "Does the verse forbid us to wonder? The angels once asked. When Allah told them He would place a khalifah on the earth, they said: will You place there one who causes corruption and sheds blood (2:30)? Commenting on that verse, Ibn Kathir says this was not an objection to Allah. It was a question asked to learn and to uncover the wisdom in it. Al-Baghawi, on the same verse, records a similar view. They were answered, and they ended with an admission: we have no knowledge except what You have taught us (2:32). The reflection on 2:30 to 2:33 tells that scene.",
+            "bn": "তাহলে কি এ আয়াত আমাদের জানতে চাইতেও মানা করে? ফেরেশতারাও একবার জিজ্ঞেস করেছিলেন। আল্লাহ যখন জানালেন তিনি পৃথিবীতে খলীফা বানাবেন, তাঁরা বললেন, আপনি কি সেখানে এমন কাউকে বানাবেন যে ফাসাদ করবে আর রক্ত ঝরাবে (২:৩০)? ওই আয়াতের আলোচনায় ইবন কাসীর বলেন, এটা আল্লাহর উপর আপত্তি ছিল না। এ ছিল জানার জন্য, এর ভেতরের হিকমত বোঝার জন্য প্রশ্ন। একই আয়াতে বাগাভীও এর কাছাকাছি একটি মত উল্লেখ করেন। তাঁরা জবাব পেয়েছিলেন, আর শেষে স্বীকার করেছিলেন: আপনি যা শিখিয়েছেন তা ছাড়া আমাদের কোনো জ্ঞান নেই (২:৩২)। দৃশ্যটি আছে ২:৩০ থেকে ২:৩৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Arabic uses the same verb for another kind of asking too. Ask Allah of His bounty, says 4:32, and in 55:29 everyone in the heavens and the earth asks Him. So this verse does not close the door of du'a. What it rules out is a question that would sit above Him as a judge sits above the accused. A person in pain may say why with his forehead on the ground, hoping to be taught or simply to be held. That is a servant speaking to his Lord, and it is a long way from a summons.",
+            "bn": "আরেক ধরনের চাওয়ার জন্যও আরবিতে একই ক্রিয়া ব্যবহার হয়। ৪:৩২ বলে, আল্লাহর কাছে তাঁর অনুগ্রহ চাও। আর ৫৫:২৯ আয়াতে আসমান ও যমীনের সবাই তাঁরই কাছে চায়। কাজেই এ আয়াত দোয়ার দরজা বন্ধ করে না। আয়াতটি নাকচ করে সেই প্রশ্নকে, যা তাঁর উপরে গিয়ে বসতে চায়, যেমন আসামির উপরে বসেন বিচারক। কষ্টে থাকা মানুষ সিজদায় কপাল রেখে 'কেন' বলতে পারে। হয়তো সে কিছু শিখতে চায়, হয়তো শুধু একটু আশ্রয়। এ হলো রবের সঙ্গে বান্দার কথা, কৈফিয়ত তলব করা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every One of Them Asked",
+          "bn": "তাদের প্রত্যেককেই জিজ্ঞেস করা হবে"
+        },
+        "p": [
+          {
+            "en": "Then the verse turns to us: wa-hum yus'alun. At-Tabari leaves no one in the heavens or the earth outside that word they, and he adds that it is Allah Himself who asks. As-Sa'di includes words as well as deeds. He gives the reasons too: their weakness, their need, and that they are servants, who do not hold even an atom's weight of control over themselves or over anyone else. Ibn Kathir sets beside it the oath of 15:92 and 15:93, which has its own reflection.",
+            "bn": "এবার আয়াত আমাদের দিকে ফেরে: ওয়া হুম ইউসআলূন। তাবারী এই 'তারা' শব্দের বাইরে আসমান ও যমীনের কাউকেই রাখেন না। তিনি যোগ করেন, প্রশ্ন করবেন আল্লাহ নিজেই। সা'দী কাজের সঙ্গে কথাকেও ধরেন। কারণও বলেন: তাদের অক্ষমতা, তাদের অভাব, আর তারা যে বান্দা। নিজেদের উপর বা অন্য কারও উপর তাদের অণু পরিমাণ কর্তৃত্বও নেই। ইবন কাসীর এর পাশে রাখেন ১৫:৯২ ও ১৫:৯৩ আয়াতের কসম, যার আলাদা আলোচনা আছে।"
+          },
+          {
+            "en": "One verse elsewhere holds both halves together. In 16:93 Allah guides whom He wills and leaves astray whom He wills, and it ends: you will surely be questioned about what you used to do. His will does not cancel our answer. Nor are we left unwarned: He sent messengers so that people would have no argument against Him afterwards (4:165). None of the commentaries read here attaches a saying of the Prophet ﷺ to our verse. A general one in at-Tirmidhi (2417), which he grades hasan sahih, names what a person will be asked about: life, knowledge, wealth and body. Its wording is at 15:92.",
+            "bn": "অন্য এক আয়াতে দুই দিক একসঙ্গে আছে। ১৬:৯৩ আয়াতে আল্লাহ যাকে চান হেদায়াত দেন, যাকে চান পথহারা অবস্থায় ছেড়ে দেন, আর আয়াতের শেষে আছে: তোমরা যা করতে তা নিয়ে তোমাদের অবশ্যই জিজ্ঞেস করা হবে। তাঁর ইচ্ছা আমাদের জবাবদিহি বাতিল করে না। তিনি আমাদের সতর্ক না করে প্রশ্নের সামনে দাঁড়ও করাননি। রাসূল পাঠিয়েছেন, যাতে এরপর তাঁর সামনে মানুষের কোনো অজুহাত না থাকে (৪:১৬৫)। এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি। তিরমিযীর একটি সাধারণ হাদীস (২৪১৭), যাকে তিনি হাসান সহীহ বলেছেন, জানিয়ে দেয় মানুষকে কী নিয়ে প্রশ্ন করা হবে: জীবন, জ্ঞান, সম্পদ আর শরীর। পুরো কথাটি আছে ১৫:৯২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "On Which Side I Stand",
+          "bn": "আমি রেখার কোন পাশে"
+        },
+        "p": [
+          {
+            "en": "The first half of this verse belongs to Allah alone. No ruler, parent, teacher or scholar may borrow it and say, do not ask me. All of them are in the second half. A hadith in Sahih al-Bukhari (7138), general and not tied to this verse, says that everyone is a guardian and is answerable for those in his care; the reflection on 18:84 gives its wording. The verse answers a belief about gods beside Allah. It describes what the text describes and licenses nothing against any living person or community.",
+            "bn": "এ আয়াতের প্রথম অংশ শুধু আল্লাহর জন্য। কোনো শাসক, মা-বাবা, শিক্ষক বা আলেম সেটা ধার করে বলতে পারেন না, আমাকে প্রশ্ন কোরো না। তাঁরা সবাই দ্বিতীয় অংশের মানুষ। সহীহ বুখারীর একটি হাদীসে (৭১৩৮) আছে, প্রত্যেকেই দায়িত্বশীল, আর যারা তার দায়িত্বে আছে তাদের ব্যাপারে তাকে জবাব দিতে হবে। হাদীসটি সাধারণ, এ আয়াতের সঙ্গে বাঁধা নয়, এর পুরো কথা আছে ১৮:৮৪ আয়াতের আলোচনায়। আয়াতটি জবাব দেয় একটা বিশ্বাসের, আল্লাহর পাশে অন্য ইলাহ মানার বিশ্বাসের। আয়াত যা বর্ণনা করে তা-ই বর্ণনা করে, আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি দেয় না।"
+          },
+          {
+            "en": "There may be something in my life that I have kept on trial for years: an illness, a door that closed, a person taken early. The verse does not ask me to pretend it did not hurt. It tells me that the One who decided it is wise and just, and that I am not His judge. That can be a relief. A great deal of strength goes into a case I was never able to hear. The questions that are really mine are nearer and smaller, about what I said this morning and what I will do with this evening. Those I can still work on.",
+            "bn": "আমার জীবনে হয়তো এমন কিছু আছে, যাকে আমি বছরের পর বছর কাঠগড়ায় দাঁড় করিয়ে রেখেছি: একটা অসুখ, বন্ধ হয়ে যাওয়া একটা পথ, সময়ের আগে চলে যাওয়া কোনো আপনজন। আয়াতটি আমাকে বলে না যে ভান করো, কষ্ট হয়নি। বলে, এ ফয়সালা যাঁর, তিনি প্রজ্ঞাময় ও ন্যায়বিচারক, আর আমি তাঁর বিচারক নই। এতে মন হালকাও হতে পারে। যে মামলা শোনার সাধ্যই আমার ছিল না, তার পেছনে কত শক্তি চলে যায়। যে প্রশ্নগুলো সত্যিই আমার, সেগুলো আরও কাছের, আরও ছোট। আজ সকালে কী বলেছি, আজ সন্ধ্যাটা দিয়ে কী করব। এগুলোর জবাব নিয়ে এখনো কাজ করা যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "21:24": {
     "sections": [
       {
