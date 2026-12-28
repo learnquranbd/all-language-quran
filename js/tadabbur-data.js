@@ -70563,6 +70563,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You were lifeless and Allah gave you life; let that first gift settle your faith in the second, and use the time between them to turn back to Him.",
     "lessonBn": "আপনি প্রাণহীন ছিলেন, আল্লাহ আপনাকে জীবন দিয়েছেন। সেই প্রথম দান থেকেই দ্বিতীয় জীবনের উপর ঈমান মজবুত করুন, আর মাঝের এই সময়টুকু কাজে লাগান তাঁর দিকে ফিরে আসতে।"
+  },
+  "2:48": {
+    "reflectionEn": "Between a favour remembered and a rescue retold, one sentence asks me to fear a Day. It names the ways people usually come through trouble: someone settles it for them, someone speaks for them, someone pays, someone stands up for them. Then it says that on that Day none of these will come to the soul it warns. Elsewhere the Qur'an ties intercession to Allah's leave, so even that hope is something to ask of Him, never something to count on from people. It would be easy to leave this warning with those who heard it first. But I lean on things of my own: a family, a teacher, a good name. If every one of them stepped back, what would be left standing beside me?",
+    "reflectionBn": "একদিকে মনে করিয়ে দেওয়া অনুগ্রহ, অন্যদিকে রক্ষা পাওয়ার কাহিনি। মাঝখানে একটি বাক্য আমাকে এক দিনকে ভয় করতে বলে। বিপদ থেকে মানুষ সাধারণত যেভাবে বাঁচে, বাক্যটি তার নাম নেয়: কেউ তার দেনা মিটিয়ে দেয়, কেউ তার হয়ে কথা বলে, কেউ টাকা দেয়, কেউ পাশে দাঁড়ায়। তারপর বলে, যাকে সতর্ক করা হচ্ছে, সেদিন তার কাছে এর কোনোটাই আসবে না। কুরআন অন্যত্র সুপারিশকে বেঁধে দিয়েছে আল্লাহর অনুমতির সঙ্গে। তাই সেই আশাটুকুও তাঁর কাছেই চাওয়ার জিনিস, মানুষের ভরসায় ধরে রাখার জিনিস নয়। এ সতর্কবাণী যারা প্রথম শুনেছিল, তাদের জন্যই ভেবে নেওয়া সহজ। কিন্তু ভরসার জিনিস আমারও আছে: পরিবার, উস্তাদ, সুনাম। সবাই যদি এক পা পিছিয়ে যায়, আমার পাশে তখন কী থাকবে?",
+    "pointsEn": [
+      "Whose goodness am I quietly counting on to make up for what I have not done myself?",
+      "If I could settle only one due before tonight, to Allah or to a person, which would it be?",
+      "When I hope for intercession, do I ask Allah for it, or do I assume it is already mine?",
+      "Which trouble in my life have I always escaped through money or contacts, and what has that taught me to expect?",
+      "Do I hear a warning given to earlier people as a story about them, or as a question about me?"
+    ],
+    "pointsBn": [
+      "নিজে যা করিনি, তা পুষিয়ে দিতে মনে মনে আমি কার নেকির উপর ভরসা করে আছি?",
+      "আজ রাতের আগে যদি একটাই দেনা মেটাতে পারতাম, আল্লাহর হোক বা মানুষের, সেটা কোনটা হতো?",
+      "সুপারিশের আশা করার সময় আমি কি তা আল্লাহর কাছে চাই, নাকি ধরে নিই তা আমার পাওনা হয়েই আছে?",
+      "জীবনের কোন ঝামেলা থেকে আমি সব সময় টাকা বা চেনাজানা দিয়ে পার পেয়েছি, আর তা আমাকে কী আশা করতে শিখিয়েছে?",
+      "আগের মানুষদের দেওয়া সতর্কবাণী আমি কি তাদের কাহিনি হিসেবে শুনি, নাকি নিজের জন্য প্রশ্ন হিসেবে?"
+    ],
+    "lessonEn": "Fear the Day when no one can settle, plead, pay or stand up for another by his own power; ask Allah for His mercy, and settle what you owe today.",
+    "lessonBn": "সেই দিনকে ভয় করুন, যেদিন নিজের ক্ষমতায় কেউ কারও দেনা মেটাতে, সুপারিশ করতে, মূল্য দিতে বা পাশে দাঁড়াতে পারবে না। আল্লাহর কাছে রহমত চান, আর নিজের দেনা আজই মেটান।"
   }
 };
 

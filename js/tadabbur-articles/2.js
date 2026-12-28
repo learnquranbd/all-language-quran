@@ -4143,6 +4143,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:48": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Favours, a Day",
+          "bn": "অনুগ্রহের পরেই সেই দিন"
+        },
+        "p": [
+          {
+            "en": "Wa-ttaqu yawman: and fear a Day. The verse before this one, 2:47, calls the Children of Israel to remember a favour. The verse after it, 2:49, begins to tell how they were saved from Pharaoh's people. Between the gift and the story stands a warning. Ibn Kathir explains the join: having first reminded them of His blessings, Allah followed this with a caution against His punishment coming down on them on the Day of Resurrection. Al-Qurtubi names the tone. The verb is a command, he says, and its meaning is a threat.",
+            "bn": "ওয়াত্তাকূ ইয়াওমান: আর সেই দিনকে ভয় কর। ঠিক আগের আয়াত ২:৪৭ বানী ইসরাঈলকে একটি অনুগ্রহ মনে করতে বলে। ঠিক পরের আয়াত ২:৪৯ বলতে শুরু করে, ফেরাউনের লোকদের হাত থেকে তারা কীভাবে রক্ষা পেয়েছিল। অনুগ্রহ আর কাহিনির মাঝখানে দাঁড়িয়ে আছে এই সতর্কবাণী। ইবন কাসীর যোগসূত্রটা বুঝিয়ে দেন: আল্লাহ আগে তাদের নিয়ামতের কথা মনে করিয়েছেন, তারপর সাবধান করেছেন, কিয়ামতের দিন যেন তাঁর শাস্তি তাদের উপর নেমে না আসে। কুরতুবী সুরটা ধরিয়ে দেন। তাঁর কথায়, শব্দটি আদেশের, কিন্তু অর্থ ভয় দেখানোর।"
+          },
+          {
+            "en": "How does anyone fear a day? Al-Qurtubi says what is meant is its punishment and its terror, and al-Baghawi likewise: dread the punishment of a Day. The Arabic also leaves a word unsaid, and grammarians differed over which. Al-Qurtubi reports the Basrans supplying fihi, a Day in which no soul settles for another. Al-Kisa'i called that a mistake and supplied only a pronoun, tajzihi. Al-Farra' allowed either, and so does at-Tabari, since what the visible words already point to may be left out.",
+            "bn": "একটা দিনকে মানুষ ভয় করে কীভাবে? কুরতুবী বলেন, উদ্দেশ্য সেই দিনের শাস্তি আর তার বিভীষিকা। বাগাভীও তাই বলেন: এক দিনের শাস্তিকে ভয় কর। আরবি বাক্যে একটা শব্দ উহ্যও আছে, আর সেটা কোন শব্দ, তা নিয়ে ভাষাবিদদের মতভেদ ছিল। কুরতুবীর বর্ণনায় বসরার ভাষাবিদেরা ধরেন 'ফীহি', অর্থাৎ যে দিনে কেউ কারও হয়ে আদায় করবে না। কিসাঈ একে ভুল বলেন, তিনি ধরেন শুধু একটি সর্বনাম, 'তাজযীহি'। ফাররা দুটোই চলে বলে মত দেন। তাবারীর মতও তা-ই, কারণ সামনের শব্দ থেকেই যা বোঝা যায়, তা উহ্য রাখা চলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Glosses for Tajzi",
+          "bn": "তাজযী শব্দের তিন ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "La tajzi nafsun 'an nafsin shay'an. Al-Baghawi sets three glosses in a row. The first he gives as his own: no soul settles for another any due that was binding on it. Then, under the words it is said, no soul avails another; and again, no soul suffices another against any of the hardships. Al-Qurtubi puts the same three side by side: it does not settle, does not avail and does not suffice. Ibn Kathir and the Muyassar keep to the middle one: no one avails anyone.",
+            "bn": "লা তাজযী নাফসুন আন নাফসিন শাইআন। বাগাভী পরপর তিনটি ব্যাখ্যা রাখেন। প্রথমটি তাঁর নিজের ভাষায়: কারও উপর যে হক বর্তেছে, অন্য কেউ তার হয়ে তা আদায় করে দেবে না। এরপর 'বলা হয়েছে' দিয়ে দ্বিতীয়টি: কেউ কারও কাজে আসবে না। তারপর তৃতীয়টি: কঠিন বিপদগুলোর কোনোটির মুখে কেউ কারও জন্য যথেষ্ট হবে না। কুরতুবীও এই তিনটিকে পাশাপাশি রাখেন: আদায় করে দেয় না, কাজে আসে না, যথেষ্ট হয় না। ইবন কাসীর ও মুয়াসসার থাকেন একটিতেই, মাঝেরটিতে: কেউ কারও কোনো কাজে আসবে না।"
+          },
+          {
+            "en": "At-Tabari's tracing of the root to settling and compensating, and his picture of a father and a son, are told in the reflection on 2:123. Here he also hears the root in a common saying: jaza Allahu fulanan 'anni khayran, may Allah repay so-and-so with good on my behalf. It means, he says, may He settle for me what that person's deed made me owe. He records the language experts differing over jaza and ajza, some parting them as settling and sufficing, others hearing a single meaning in two dialects. His own sum joins two of the glosses: no soul settles anything for another, nor avails it at all.",
+            "bn": "শব্দটির মূলে আছে আদায় করা আর বদলা দেওয়া, তাবারীর এই ব্যাখ্যা, আর বাবা ও সন্তানকে নিয়ে তাঁর আঁকা ছবি, দুটোই আছে ২:১২৩ আয়াতের আলোচনায়। এখানে তিনি মানুষের মুখের একটি কথাতেও সেই মূল দেখান: জাযাল্লাহু ফুলানান আন্নী খাইরান, আল্লাহ আমার পক্ষ থেকে অমুককে উত্তম বদলা দিন। তাঁর মতে এর মানে, তার কাজের কারণে আমার উপর যে ঋণ চেপেছে, আল্লাহ আমার হয়ে তা শোধ করে দিন। জাযা আর আজযা নিয়ে ভাষাবিদদের মতভেদও তিনি আনেন। কারও মতে একটির মানে আদায় করা, অন্যটির মানে যথেষ্ট হওয়া। কারও মতে অর্থ একই, শুধু দুই অঞ্চলের ভাষা। তাঁর নিজের সারকথায় দুটি ব্যাখ্যা মিলে যায়: কেউ কারও হয়ে কিছু আদায় করবে না, কোনো কাজেও আসবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing at All, Not Even Little",
+          "bn": "বেশি নয়, সামান্যও নয়"
+        },
+        "p": [
+          {
+            "en": "One small word, shay'an, anything, settles an argument for at-Tabari. Some grammarians of Basra, he says, took the clause to mean that no soul will do in another's place, standing where the other stood. He rejects this. When Arabs mean that one thing will not do instead of another, they say la yajzi hadha min hadha, and they do not add shay'an. Had that been the sense, the verse would have ended before the word. That the word is there is, for him, the clearest evidence that settling a due is what is meant.",
+            "bn": "ছোট্ট একটা শব্দ, শাইআন, কিছুই। তাবারীর কাছে এ শব্দই এক বিতর্কের মীমাংসা করে দেয়। তিনি বলেন, বসরার কোনো কোনো ভাষাবিদ বাক্যটির অর্থ করেছেন এভাবে: কেউ অন্যের জায়গায় দাঁড়িয়ে তার বদলি হতে পারবে না। তাবারী এ মত মানেন না। এক জিনিস আরেক জিনিসের বদলে চলবে না, এ কথা বোঝাতে আরবরা বলে 'লা ইয়াজযী হাযা মিন হাযা', সঙ্গে শাইআন জোড়ে না। ওই অর্থ হলে আয়াতের বাক্য এ শব্দের আগেই থেমে যেত। শব্দটি যে আছে, তাঁর কাছে সেটাই সবচেয়ে স্পষ্ট প্রমাণ যে এখানে হক আদায়ের কথাই বলা হচ্ছে।"
+          },
+          {
+            "en": "As-Sa'di reads the same word for its size: nothing, neither large nor small. At-Tabari, summing up, says which dues are meant: no soul settles for another a right it owes, whether to Allah or to anyone else. Ibn Kathir sets beside the clause the Qur'an's words that no bearer of burdens will bear the burden of another. He also brings 31:33, on a father and his child, which the reflection on 2:123 takes up. So one small word leaves no corner of the account, in amount or in creditor, that another soul could quietly cover.",
+            "bn": "সা'দী একই শব্দকে পড়েন পরিমাণের দিক থেকে: কিছুই না, বড় কিছুও না, ছোট কিছুও না। কোন হকের কথা হচ্ছে, তাবারী সারকথায় তা বলে দেন: কারও উপর যে হক আছে, তা আল্লাহর হোক বা অন্য কারও, আরেকজন তার হয়ে তা আদায় করবে না। ইবন কাসীর এ বাক্যের পাশে রাখেন কুরআনের এই কথা: কোনো বোঝা বহনকারী অন্যের বোঝা বইবে না। পিতা ও সন্তানকে নিয়ে ৩১:৩৩ আয়াতও তিনি আনেন, তার কথা আছে ২:১২৩ আয়াতের আলোচনায়। তাই ছোট্ট এই শব্দ হিসাবের এমন কোনো কোণ বাকি রাখে না, যা অন্য কেউ চুপচাপ মিটিয়ে দিতে পারে: পরিমাণেও না, পাওনাদারেও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Denial and Permission Meet",
+          "bn": "নাকচ আর অনুমতি যেখানে মেলে"
+        },
+        "p": [
+          {
+            "en": "Wa la yuqbalu minha shafa'a: nor will intercession be accepted from it. At-Tabari explains the clause as he explains the first: Allah will accept no intercessor's plea for that soul, so as to let go of a right it owes. The root of the word is opened in the reflection on 4:85. The verb is recited in two ways, tuqbalu and yuqbalu. Al-Qurtubi names Ibn Kathir, the reciter, and Abu 'Amr for the first; al-Baghawi names Ibn Kathir and Ya'qub. One form, al-Baghawi says, follows the word and the other its sense.",
+            "bn": "ওয়ালা ইউকবালু মিনহা শাফাআহ: তার কাছ থেকে কোনো সুপারিশ কবুল হবে না। তাবারী এ বাক্যকেও প্রথমটির ধারায় বোঝান: কোনো সুপারিশকারীর সুপারিশ কবুল করে আল্লাহ সেই মানুষের উপর পাওনা কোনো হক ছেড়ে দেবেন না। শাফাআত শব্দের মূল খোলা হয়েছে ৪:৮৫ আয়াতের আলোচনায়। ক্রিয়াটি দুইভাবে পড়া হয়, তুকবালু আর ইউকবালু। প্রথমটির পাঠক হিসেবে কুরতুবী নাম নেন কারী ইবন কাসীর ও আবূ আমরের, আর বাগাভী নাম নেন ইবন কাসীর ও ইয়াকূবের। বাগাভী বলেন, একটি পাঠ চলে শব্দের রূপ ধরে, অন্যটি অর্থ ধরে।"
+          },
+          {
+            "en": "Other verses speak of intercession that is allowed: 2:255 asks who could intercede except by His leave, and in 21:28 the angels intercede only for one He approves. At-Tabari joins them by taking the denial to be for one who died in disbelief, as the reflection on 2:123 tells. His ground is many reports from the Prophet ﷺ, one of them about the prayer he kept back as intercession for whoever of his community associates nothing with Allah; Sahih Muslim has it (199), quoted in the reflection on 19:87. Through that intercession, at-Tabari says, Allah may pardon His believing servants much of the punishment for offences between them and Him.",
+            "bn": "আবার অন্য আয়াতে এমন সুপারিশের কথা আছে, যার অনুমতি আছে। ২:২৫৫ জিজ্ঞেস করে, তাঁর অনুমতি ছাড়া কে সুপারিশ করতে পারে? আর ২১:২৮ আয়াতে ফেরেশতারা সুপারিশ করেন শুধু তার জন্য, যার প্রতি তিনি সন্তুষ্ট। তাবারী কথাগুলো মেলান এভাবে: এখানে নাকচের কথাটি তার জন্য, যে কুফরের উপর মারা গেছে। তা বলা হয়েছে ২:১২৩ আয়াতের আলোচনায়। তাঁর ভিত্তি নবী ﷺ থেকে আসা বহু বর্ণনা। তার একটিতে আছে সেই দোয়ার কথা, যা তিনি সুপারিশ হিসেবে তুলে রেখেছেন উম্মতের তাদের জন্য, যারা আল্লাহর সঙ্গে কিছু শরীক করে না। এটি সহীহ মুসলিমে আছে (১৯৯), আর উদ্ধৃত হয়েছে ১৯:৮৭ আয়াতের আলোচনায়। তাবারী বলেন, এই সুপারিশের মাধ্যমে আল্লাহ তাঁর মুমিন বান্দাদের সেসব অপরাধের শাস্তির অনেকটাই মাফ করতে পারেন, যা তাদের আর তাঁর মধ্যকার।"
+          },
+          {
+            "en": "Al-Qurtubi argues from the verses themselves: Allah affirmed intercession for some and denied it for others. Of the disbelievers He said that no intercessors' plea will benefit them (74:48); elsewhere, that it benefits only the person for whom He gives leave (34:23). From these together, he says, we learn that it benefits the believers and not the disbelievers. Al-Baghawi likewise ties this clause to a soul that disbelieves. What Ibn Kathir, the Muyassar, as-Sa'di and Ma'arif al-Qur'an say on it is set out in the reflection on 2:123. The reconciling is theirs, and nothing is added to it here.",
+            "bn": "কুরতুবী যুক্তি নেন আয়াতগুলো থেকেই: আল্লাহ কারও জন্য সুপারিশ সাব্যস্ত করেছেন, কারও জন্য নাকচ করেছেন। কাফিরদের ব্যাপারে বলেছেন, সুপারিশকারীদের সুপারিশ তাদের কাজে আসবে না (৭৪:৪৮)। অন্যত্র বলেছেন, সুপারিশ কাজে আসে শুধু তার, যার জন্য তিনি অনুমতি দেন (৩৪:২৩)। তিনি বলেন, সব মিলিয়ে আমরা জানতে পারি, সুপারিশ মুমিনদের কাজে আসে, কাফিরদের নয়। বাগাভীও এ বাক্যকে কাফিরের ব্যাপারেই ধরেন। ইবন কাসীর, মুয়াসসার, সা'দী ও মাআরিফুল কুরআন এ নিয়ে যা বলেন, তা আছে ২:১২৩ আয়াতের আলোচনায়। এই মিলিয়ে দেখা তাঁদেরই, এখানে তাতে কিছু যোগ করা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Equal in Worth, or in Kind",
+          "bn": "দামে সমান, নাকি জাতে"
+        },
+        "p": [
+          {
+            "en": "Wa la yu'khadhu minha 'adl: nor will 'adl be taken from it. The commentaries read here explain it as ransom. The early voices behind that gloss, at-Tabari's reason for the name, and another reading that Ibn Kathir calls unusual here are given in the reflection on 2:123. What remains is at-Tabari's example from the market. A sheep that equals your sheep is its 'idl, with the vowel i: an equal of the same kind. Its value in dirhams is its 'adl, with the vowel a: an equal of another kind. Some Arabs, he notes, used the i for ransom too, because the two senses lie so close.",
+            "bn": "ওয়ালা ইউখাযু মিনহা আদল: তার কাছ থেকে কোনো আদল নেওয়া হবে না। এখানে দেখা তাফসীরগুলো একে মুক্তিপণ বলেই ব্যাখ্যা করে। এ ব্যাখ্যার পেছনে পূর্বসূরিদের কথা, এ নামের যে কারণ তাবারী বলেন, আর যে ভিন্ন মতটিকে ইবন কাসীর এখানে অপরিচিত বলেন, সবই আছে ২:১২৩ আয়াতের আলোচনায়। বাকি থাকে হাটবাজার থেকে তাবারীর দেওয়া উদাহরণ। আপনার ভেড়ার সমান আরেকটা ভেড়া হলো তার ইদল, যের দিয়ে: একই জাতের সমতুল্য। আর দিরহামে তার যে দাম, সেটা তার আদল, যবর দিয়ে: ভিন্ন জাতের সমতুল্য। তিনি জানান, কোনো কোনো আরব মুক্তিপণ অর্থেও যের দিয়ে বলত, কারণ দুই অর্থ খুব কাছাকাছি।"
+          },
+          {
+            "en": "Al-Qurtubi draws the same line: 'adl equals a thing in value and measure though it is not of its kind, and 'idl equals it in kind and in bulk. A ransom, then, is a price that claims to weigh as much as the person. The verse refuses the exchange, however high the price. The Muyassar: no ransom, though it were all the wealth of the earth. Ibn Kathir adds 57:15, so today no ransom will be taken from you. As-Sa'di recalls the offer itself, from 39:47: had the wrongdoers all that is on the earth and as much again, they would give it to escape.",
+            "bn": "কুরতুবীও একই রেখা টানেন: আদল হলো দামে ও পরিমাণে সমান, জাতে এক না হলেও। আর ইদল হলো জাতেও সমান, আকারেও সমান। তাহলে মুক্তিপণ মানে এমন এক দাম, যা দাবি করে যে সে মানুষটির সমান ভারী। দাম যত চড়াই হোক, আয়াত সেই বিনিময় ফিরিয়ে দেয়। মুয়াসসার বলে, গোটা পৃথিবীর সম্পদ হলেও মুক্তিপণ নেওয়া হবে না। ইবন কাসীর যোগ করেন ৫৭:১৫: তাই আজ তোমাদের কাছ থেকে কোনো মুক্তিপণ নেওয়া হবে না। আর সা'দী মনে করিয়ে দেন সেই প্রস্তাবের কথা, যা আছে ৩৯:৪৭ আয়াতে: জালিমদের কাছে যদি পৃথিবীর সবকিছু আর তার সঙ্গে সমপরিমাণ আরও থাকত, শাস্তি থেকে বাঁচতে তারা সবটাই দিয়ে দিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Requests Between Two Denials",
+          "bn": "দুই নাকচের মাঝে দুই আবেদন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di sees a design in the four clauses. The first, no soul avails another, denies the gaining of benefit. The last, nor will they be helped, denies the warding off of harm. Both, he says, concern what a benefactor would do by his own independent power. The two clauses between them deny another kind of help, the kind that is asked of someone who holds it: asked in return for something, as with ransom, or in return for nothing, as with intercession. Read this way, the verse is no list of four like things. It is a frame with two petitions inside it.",
+            "bn": "সা'দী চারটি বাক্যাংশের মধ্যে একটা বিন্যাস দেখেন। প্রথমটি, কেউ কারও কাজে আসবে না, উপকার পাওয়ার পথ নাকচ করে। শেষটি, তাদের সাহায্যও করা হবে না, ক্ষতি ঠেকানোর পথ নাকচ করে। তাঁর মতে এ দুটিতেই কথা হচ্ছে সেই উপকারের, যা কেউ নিজের স্বাধীন ক্ষমতায় করে দিত। মাঝের দুটি বাক্যাংশ নাকচ করে অন্য ধরনের সাহায্য, যা কারও হাতে আছে বলে তার কাছে চাইতে হয়। সেই চাওয়া কখনো কিছুর বিনিময়ে, যেমন মুক্তিপণ। কখনো বিনিময় ছাড়া, যেমন সুপারিশ। এভাবে পড়লে আয়াতটি একই রকম চারটি জিনিসের তালিকা থাকে না। দুই পাশে দুই নাকচ, আর তার ভেতরে দুই আবেদন।"
+          },
+          {
+            "en": "The middle pair changes places when the verse returns in 2:123, and the reflection there sets the two wordings side by side. Ibn Kathir, for his part, lets other verses speak to the same denials. In 26:100 and 26:101 the people of the Fire say it themselves: now we have no intercessors, and no close friend. 2:254 tells the believers to spend before a Day with no trade, no friendship and no intercession. And 86:10 says of man on that Day that he will have no strength and no helper. No relative and no one of rank, Ibn Kathir says, will turn to them in pity.",
+            "bn": "২:১২৩ আয়াতে কথাটি যখন ফিরে আসে, মাঝের জোড়াটি তখন জায়গা বদল করে। দুই আয়াতের ভাষা পাশাপাশি রাখা আছে সেখানকার আলোচনায়। ইবন কাসীর এখানে একই নাকচের কথা শোনান অন্য আয়াত থেকে। ২৬:১০০ ও ২৬:১০১ আয়াতে জাহান্নামের লোকেরা নিজেরাই বলে: এখন আমাদের কোনো সুপারিশকারী নেই, কোনো অন্তরঙ্গ বন্ধুও নেই। ২:২৫৪ মুমিনদের খরচ করতে বলে এমন দিন আসার আগে, যেদিন বেচাকেনা নেই, বন্ধুত্ব নেই, সুপারিশও নেই। আর ৮৬:১০ সেই দিনের মানুষের কথা বলে: তার কোনো শক্তি থাকবে না, কোনো সাহায্যকারীও না। ইবন কাসীর বলেন, কোনো আত্মীয় বা কোনো মর্যাদাবান মানুষ তাদের দিকে দয়া নিয়ে ফিরে তাকাবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No One Angry on Their Behalf",
+          "bn": "তাদের হয়ে রাগ করার কেউ নেই"
+        },
+        "p": [
+          {
+            "en": "Wa la hum yunsarun: nor will they be helped. Al-Baghawi: they will not be shielded from Allah's punishment. Al-Qurtubi: they will not be aided, for nasr is aid and ansar are those who give it, as in the words who are my helpers towards Allah (3:52, and again in 61:14). The Muyassar: no one that Day will be able to step forward to support them and save them. Ibn Kathir's gloss is the most human: no one will be angry for their sake, so as to help them and pull them out of the punishment. He cites 23:88, that Allah protects and none can be protected against Him.",
+            "bn": "ওয়ালা হুম ইউনসারূন: আর তাদের সাহায্যও করা হবে না। বাগাভী: আল্লাহর শাস্তি থেকে তাদের আড়াল করা হবে না। কুরতুবী: তাদের সহায়তা দেওয়া হবে না, কারণ নাসর মানে সহায়তা, আর আনসার হলো সহায়তাকারীরা, যেমন আছে এই কথায়, আল্লাহর পথে কারা আমার সাহায্যকারী (৩:৫২, আবার ৬১:১৪)। মুয়াসসার: সেদিন তাদের সাহায্য করতে আর বাঁচাতে এগিয়ে আসার সাধ্য কারও থাকবে না। সবচেয়ে মানবিক ইবন কাসীরের ব্যাখ্যা: তাদের হয়ে রাগ করার কেউ থাকবে না, যে তাদের সাহায্য করবে, শাস্তি থেকে টেনে বের করবে। তিনি ২৩:৮৮ উদ্ধৃত করেন: আল্লাহ আশ্রয় দেন, তাঁর বিরুদ্ধে কেউ আশ্রয় দিতে পারে না।"
+          },
+          {
+            "en": "At-Tabari records three readings. In the first, no helper helps them that Day. In the second, they have no champion to retaliate for them against Allah when He punishes them. In the third, they are not helped by anyone's pleading, intercession or ransom. He prefers the first and gives his reason: these ways were open to them in this world, and on that Day they are gone, with no road to them. He adds Ibn 'Abbas's gloss on the question in 37:25, why do you not help each other: why do you not hold out against Us? Far from it, that is not yours today.",
+            "bn": "তাবারী তিনটি ব্যাখ্যা আনেন। প্রথমটিতে, সেদিন কোনো সাহায্যকারী তাদের সাহায্য করবে না। দ্বিতীয়টিতে, আল্লাহ শাস্তি দিলে তাদের হয়ে তাঁর কাছ থেকে শোধ নেওয়ার মতো কেউ থাকবে না। তৃতীয়টিতে, কারও আবেদন, সুপারিশ বা মুক্তিপণ দিয়ে তাদের সাহায্য হবে না। তিনি প্রথমটিকেই এগিয়ে রাখেন, কারণটাও বলেন: দুনিয়ায় এসব পথ তাদের জন্য খোলা ছিল। সেদিন এসব আর থাকবে না, সেদিকে যাওয়ার কোনো রাস্তাও থাকবে না। এরপর তিনি ৩৭:২৫ আয়াতের প্রশ্ন, তোমরা একে অন্যকে সাহায্য করছ না কেন, এর উপর ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা আনেন: আমার বিরুদ্ধে তোমরা রুখে দাঁড়াচ্ছ না কেন? সে তো অনেক দূরের কথা, আজ সেই সাধ্য তোমাদের নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First Heard There, Heard Here",
+          "bn": "প্রথম শ্রোতা, আর আজকের শ্রোতা"
+        },
+        "p": [
+          {
+            "en": "Why name intercession to this audience? That its first listeners counted on their fathers, as at-Tabari relays with it is said, is told in the reflection on 2:123. Al-Qurtubi gives the same account as the occasion of the verse, but only under the words as they mention. Neither gives a chain here, so it is background they relay, not an established occasion. The opening of the claim, that they are the children of Allah and His beloved, is quoted in 5:18. At-Tabari puts the answer in terms of rights: no one's intercession is accepted for a soul that Day until every right against it is paid in full.",
+            "bn": "এই শ্রোতাদের কাছে সুপারিশের কথা কেন? তাবারী 'বলা হয়েছে' দিয়ে জানান, আয়াতের প্রথম শ্রোতারা পূর্বপুরুষদের উপর ভরসা করত; সে কথা আছে ২:১২৩ আয়াতের আলোচনায়। কুরতুবী একই কথাকে আয়াতের শানে নুযূল হিসেবে আনেন, তবে শুধু 'যেমনটা তারা উল্লেখ করেছেন' বলে। দুই তাফসীরকারের কেউই এখানে এর সনদ দেন না। তাই এটি তাঁদের জানানো এক প্রেক্ষাপট, প্রতিষ্ঠিত শানে নুযূল নয়। দাবির প্রথম অংশ, তারা আল্লাহর সন্তান ও তাঁর প্রিয়জন, ৫:১৮ আয়াতে উদ্ধৃত আছে। তাবারী উত্তরটা দেন হকের ভাষায়: সেদিন কারও ব্যাপারে কোনো সুপারিশ কবুল হবে না, যতক্ষণ না তার কাছে যার যা হক পাওনা, তা পুরোপুরি আদায় হয়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what it describes, a warning spoken first to the Children of Israel, and it licenses nothing against any living person or community. Nor does it stay with its first hearers. At-Tabari says Allah made what He laid down for them a pattern for everyone on a like path. A Muslim who counts on a surname, a teacher or a circle to carry him is leaning on the very thing the verse took away from others before him.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: এক সতর্কবাণী, যা প্রথমে বলা হয়েছিল বানী ইসরাঈলকে। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। আবার কথাটা প্রথম শ্রোতাদের কাছেই থেমে থাকে না। তাবারী বলেন, তাদের বেলায় আল্লাহ যে নিয়ম রাখলেন, একই পথে চলা প্রত্যেকের জন্য তা নমুনা করে দিলেন। যে মুসলিম বংশের নাম, উস্তাদ বা নিজের দলের উপর ভরসা করে ভাবে ওগুলোই তাকে পার করবে, সে ভর দিয়ে আছে ঠিক সেই জিনিসে, যা আয়াত আগেই অন্যদের হাত থেকে সরিয়ে নিয়েছে।"
+          },
+          {
+            "en": "So the first word becomes the practice: fear that Day now, while settling is still open. Al-Qurtubi points here to the report of the bankrupt in Sahih Muslim (2581), who arrives with prayer, fasting and zakat and sees them handed to the people he wronged; the reflection on 26:183 quotes it. It is a general report and does not mention this verse. 82:19 speaks of the same Day and ends with one line more: the command then is Allah's. Which of my dues, to Him or to a person I can name, have I left for someone else's goodness to cover?",
+            "bn": "তাই আয়াতের প্রথম শব্দটাই হয়ে ওঠে আমল: সেই দিনকে এখনই ভয় করুন, দেনা মেটানোর পথ যখন খোলা। কুরতুবী এখানে সহীহ মুসলিমের (২৫৮১) সেই নিঃস্ব মানুষের বর্ণনার দিকে ইঙ্গিত করেন। সে নামায, রোজা আর যাকাত নিয়ে হাজির হবে, আর দেখবে সেগুলো চলে যাচ্ছে তাদের হাতে, যাদের প্রতি সে জুলুম করেছিল। ২৬:১৮৩ আয়াতের আলোচনায় বর্ণনাটি উদ্ধৃত আছে। এটি সাধারণ বর্ণনা, এ আয়াতের কথা তাতে নেই। ৮২:১৯ একই দিনের কথা বলে, শেষে যোগ করে আরেকটি কথা: সেদিন সব কর্তৃত্ব আল্লাহর। আল্লাহর কাছে, কিংবা নাম ধরে চিনি এমন কারও কাছে, আমার কোন দেনাটা আমি অন্য কারও নেকির ভরসায় ফেলে রেখেছি?"
+          }
+        ]
+      }
+    ]
+  },
   "2:49-50": {
     "sections": [
       {
