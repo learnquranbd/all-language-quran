@@ -70823,6 +70823,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Lay your deeds on taqwa from the first day, and love being clean before Allah, in body and in heart, because He loves those who purify themselves.",
     "lessonBn": "প্রথম দিন থেকেই আমলের ভিত্তি রাখুন তাকওয়ার উপর, আর দেহে ও অন্তরে আল্লাহর সামনে পরিচ্ছন্ন থাকতে ভালোবাসুন। কারণ যারা নিজেদের পবিত্র রাখে, আল্লাহ তাদের ভালোবাসেন।"
+  },
+  "12:20": {
+    "reflectionEn": "A boy stands by while strangers count out coins. The price is low, the coins are few, and then the verse adds what may be the saddest part: the people who sold him hardly cared. He was free, and they put a price on him. He was dearly loved, and that did not slow them. He had a rank with Allah, and they did not know it. The handful of dirhams tells me nothing about Yusuf (AS). It tells me how little his sellers could see. When someone sets my worth low, I can remember that they are not the One who made me and knows me. And when I pass by a person who seems to matter little, what am I failing to see?",
+    "reflectionBn": "এক বালক দাঁড়িয়ে আছেন, আর পাশে গোনা হচ্ছে মুদ্রা। দাম কম, মুদ্রাও অল্প। তারপর আয়াত জানায় হয়তো সবচেয়ে কষ্টের কথাটা: যারা তাঁকে বেচল, তাঁকে নিয়ে তাদের তেমন কোনো টানই ছিল না। তিনি ছিলেন স্বাধীন, তবু তারা তাঁর গায়ে দাম বসাল। তিনি ছিলেন বড় আদরের, তাতেও তাদের হাত থামেনি। আল্লাহর কাছে তাঁর মর্যাদা ছিল, তারা তা জানত না। ওই কয়টা দিরহাম ইউসুফ (আঃ) সম্পর্কে আমাকে কিছুই বলে না। বলে শুধু এটুকু, বিক্রেতারা কত কম দেখতে পেয়েছিল। কেউ যখন আমার দাম কম ধরে, আমি মনে রাখতে পারি, যিনি আমাকে বানিয়েছেন, যিনি আমাকে জানেন, সে তিনি নয়। আর তুচ্ছ মনে হওয়া কোনো মানুষের পাশ দিয়ে যখন চলে যাই, তখন আমার চোখ কী এড়িয়ে যাচ্ছে?",
+    "pointsEn": [
+      "Whose low opinion of me have I been carrying as if it were the truth about me?",
+      "Is there someone in my home or at my work whom I would hardly miss, and what do I really know about them?",
+      "Have I ever let a person go cheaply, a friend, a relative, a worker, because keeping them was inconvenient?",
+      "Do I gain from anyone's labour or hardship without asking whether they were treated justly?",
+      "What would change today if I remembered that I do not know anyone's rank with Allah?"
+    ],
+    "pointsBn": [
+      "আমাকে নিয়ে কার ছোট করা ধারণাটা আমি এতদিন সত্যি ভেবে বয়ে বেড়াচ্ছি?",
+      "আমার ঘরে বা কাজের জায়গায় এমন কেউ কি আছে, যে না থাকলে আমি প্রায় টেরই পাব না? তার সম্পর্কে আমি আসলে কতটুকু জানি?",
+      "ধরে রাখা ঝামেলা মনে হয়েছে বলে আমি কি কখনো কাউকে সস্তায় ছেড়ে দিয়েছি, কোনো বন্ধু, আত্মীয় বা কর্মচারীকে?",
+      "কারও খাটুনি বা কষ্ট থেকে আমি কি লাভ পাচ্ছি, অথচ তার সঙ্গে ন্যায্য আচরণ হয়েছে কি না জিজ্ঞেস করিনি?",
+      "আল্লাহর কাছে কার মর্যাদা কতটুকু তা আমি জানি না, এ কথা মনে রাখলে আজ আমার কোন আচরণটা বদলাত?"
+    ],
+    "lessonEn": "A person's worth is not the price others put on them. Do not measure yourself by those who valued you little, nor look down on anyone whose rank with Allah you cannot see.",
+    "lessonBn": "মানুষ যে দাম ধরে, সেটা কারও আসল মূল্য নয়। যারা আপনাকে কম দাম দিয়েছে তাদের মাপে নিজেকে মাপবেন না, আর আল্লাহর কাছে যার মর্যাদা আপনি দেখতে পান না তাকে ছোট ভাববেন না।"
   }
 };
 

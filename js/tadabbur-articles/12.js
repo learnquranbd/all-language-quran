@@ -1975,6 +1975,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nine Words About a Sale",
+          "bn": "এক বেচাকেনার নয়টি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Nine Arabic words, and they read like an entry in a trader's book: an exchange, a price, a count, and a remark on how little anyone cared. Wa-sharawhu bi-thamanin bakhsin darahima ma'dudatin wa-kanu fihi mina z-zahidin: they sold him for a low price, a few counted dirhams, and they were indifferent about him. He is Yusuf (AS), whose shirt was brought to his father with false blood on it in 12:18. The verse names neither seller nor buyer, and gives no figure.",
+            "bn": "আরবিতে মাত্র নয়টি শব্দ। পড়তে লাগে ব্যবসায়ীর খাতার এক লাইনের মতো: একটা লেনদেন, একটা দাম, একটা গণনা, আর কারও যে তেমন টান ছিল না তার উল্লেখ। ওয়া শারাওহু বিসামানিম বাখসিন দারাহিমা মা'দূদাতিন ওয়া কানূ ফীহি মিনায যাহিদীন: তারা তাঁকে বেচে দিল কম দামে, গোনা কয়েকটা দিরহামে, আর তাঁর ব্যাপারে তারা ছিল নিরাসক্ত। তিনি ইউসুফ (আঃ)। ১২:১৮ আয়াতে তাঁরই জামা মিথ্যা রক্ত মেখে বাবার কাছে আনা হয়েছিল। আয়াতে বিক্রেতার নাম নেই, ক্রেতার নাম নেই, অঙ্কও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verb Facing Both Ways",
+          "bn": "এক ক্রিয়া, দুই দিকেই মুখ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes sharawhu as they sold him: Yusuf's brothers sold Yusuf. For bought, he notes, the word is ishtaraytu. For the sense of selling he cites the poet Ibn Mufarrigh al-Himyari, who says sharaytu Burdan, and he explains it: I sold Burd, a slave he had. He also relates that an early authority named Ibrahim (not the prophet) recited this verse and said: they sold him, and selling him was unlawful.",
+            "bn": "তাবারী শারাওহু শব্দের অর্থ নেন তারা তাঁকে বেচে দিল, অর্থাৎ ইউসুফের ভাইয়েরা ইউসুফকে বেচে দিল। তিনি বলেন, কেনার কথা বোঝাতে হলে শব্দটা হয় ইশতারাইতু। বেচার অর্থের পক্ষে তিনি কবি ইবন মুফাররিগ হিমইয়ারীর একটি চরণ আনেন। কবি বলেছেন শারাইতু বুরদান, আর তাবারী তা বুঝিয়ে দেন: আমি বুরদকে বেচে দিয়েছি। বুরদ ছিল তাঁর এক গোলাম। তিনি আরও বর্ণনা করেন, প্রথম যুগের এক আলেম, যাঁর নাম ইবরাহীম (নবী নন), এ আয়াত পড়ে বলেছিলেন: তারা তাঁকে বেচে দিল, আর তাঁকে বেচা ছিল হারাম।"
+          },
+          {
+            "en": "Al-Qurtubi records that the verb runs both ways: sharaytu is said for I bought and for I sold. Ma'arif al-Qur'an builds on this. If the pronoun goes back to the brothers, it says, they sold him; if to the people of the caravan, they bought him. The reflection on 4:74 to 4:76 meets the same verb, and there too at-Tabari hears selling. The verb alone, then, does not tell us who they were.",
+            "bn": "কুরতুবী জানান, ক্রিয়াটি দুই দিকেই চলে: শারাইতু বলে আমি কিনলাম বোঝানো হয়, আবার আমি বেচলামও বোঝানো হয়। মাআরিফুল কুরআন এই দুই অর্থ ধরেই এগোয়। সর্বনামটা ভাইদের দিকে ফিরলে অর্থ হবে, তারা তাঁকে বেচে দিল। কাফেলার লোকদের দিকে ফিরলে অর্থ হবে, তারা তাঁকে কিনে নিল। ৪:৭৪ থেকে ৪:৭৬ আয়াতের আলোচনায়ও এই ক্রিয়াটি আছে, সেখানেও তাবারী বেচার অর্থই নেন। তাই শুধু ক্রিয়া দেখে বলা যায় না, তারা কারা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Took the Dirhams?",
+          "bn": "দিরহামগুলো কারা নিল?"
+        },
+        "p": [
+          {
+            "en": "The first view is that the brothers sold him. At-Tabari brings it from Mujahid, who says the brothers, eleven men, sold him when the man with the bucket brought him out, and from Ibn 'Abbas (RA), that his brothers sold him for a low price. He places ad-Dahhak here too, with the words they sold him. Ibn Kathir names the same three. The Muyassar and as-Sa'di explain the verse this way as well.",
+            "bn": "প্রথম মত, তাঁকে বেচেছিল ভাইয়েরা। তাবারী এটি আনেন মুজাহিদ থেকে। মুজাহিদ বলেন, ইউসুফের ভাইয়েরা ছিল ১১ জন, বালতিওয়ালা লোকটি তাঁকে তুলে আনতেই তারা তাঁকে বেচে দেয়। ইবন আব্বাস (রাঃ) থেকেও আনেন, ভাইয়েরা তাঁকে কম দামে বেচেছিল। দাহহাককেও তিনি এখানে রাখেন, তাঁর কথাটা শুধু: তারা তাঁকে বেচে দিল। ইবন কাসীরও এ তিনজনেরই নাম নেন। মুয়াসসার আর সা'দীর ব্যাখ্যাও এ রকমই।"
+          },
+          {
+            "en": "The second view is Qatada's. At-Tabari reports from him that they are the caravan, the ones who sold him. Ad-Dahhak's name stands on this side as well, for another report from him in at-Tabari has the people of the caravan grow indifferent to the boy and sell him. Ibn al-'Arabi, whom al-Qurtubi quotes on the price, allows for either, the brothers or those who had come for the water.",
+            "bn": "দ্বিতীয় মত কাতাদার। তাবারী তাঁর থেকে বর্ণনা করেন, তারা হলো কাফেলার লোক, তারাই তাঁকে বেচেছিল। দাহহাকের নাম এ পাশেও আছে, কারণ তাবারীতে তাঁর আরেকটি বর্ণনায় কাফেলার লোকেরাই বালকটির প্রতি আগ্রহ হারিয়ে তাঁকে বেচে দেয়। দামের প্রসঙ্গে কুরতুবী ইবনুল আরাবীর কথা আনেন। তিনি দুটোই সম্ভব ধরেন, ভাইয়েরা অথবা পানির জন্য আসা লোকেরা।"
+          },
+          {
+            "en": "At-Tabari prefers the first view and argues from 12:19. The buyers, as he reads it, hid their purchase and called Yusuf merchandise, afraid that their companions would want a share. Had they been the indifferent ones, those words would have had no point, for no one of sound mind, unless forced, buys what he does not care for and then lies about it. Ibn Kathir also calls this view stronger, because the travellers had been glad to find him. The reflection on 12:19 sets out the other views of that hiding. This article reports the preference and takes no position.",
+            "bn": "তাবারী প্রথম মতটি বেছে নেন, আর যুক্তি দেন ১২:১৯ আয়াত থেকে। তাঁর মতে, সেখানে ক্রেতারা কেনার কথা লুকিয়েছিল, ইউসুফকে বলেছিল পণ্য, কারণ ভয় ছিল সঙ্গীরা ভাগ চাইবে। ক্রেতারাই যদি নিরাসক্ত হতো, তবে তাদের ওই কথার কোনো মানে থাকত না। সুস্থ মাথার কেউ, বাধ্য না হলে, যা চায় না তা কেনে না, আবার তা নিয়ে মিথ্যাও বলে না। ইবন কাসীরও এ মতকে বেশি শক্তিশালী বলেন, কারণ যাত্রীরা তাঁকে পেয়ে খুশি হয়েছিল। কারা লুকিয়েছিল তা নিয়ে অন্য মতগুলো আছে ১২:১৯ আয়াতের আলোচনায়। এ লেখা তাঁদের পছন্দটা জানাচ্ছে, নিজে কোনো পক্ষ নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Word Bakhs Holds",
+          "bn": "বাখস শব্দের ভেতরে যা আছে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains bakhs as naqs, a falling short. It comes, he says, from bakhastu fulanan haqqahu, said when you wrong a man by giving him less than he is owed, and he cites do not diminish people's things from 11:85. Here the noun stands for a price cut down, as the blood in 12:18 is called a lie when it is blood lied about; the reflection there explains that pattern. Ibn Kathir also gives deficiency, and points to 72:13. The reflection on 7:85 follows the root into the marketplace.",
+            "bn": "তাবারীর ব্যাখ্যায় বাখস মানে নাকস, কমতি। তিনি বলেন, শব্দটা এসেছে বাখাসতু ফুলানান হাক্কাহু কথাটি থেকে। কারও পুরো পাওনা না দিয়ে কম দিলে, তার উপর জুলুম করলে এ কথা বলা হয়। তিনি ১১:৮৫ আয়াতও আনেন: মানুষকে তাদের জিনিস কম দিয়ো না। এখানে শব্দটা বোঝাচ্ছে এমন দাম, যা কমিয়ে ফেলা হয়েছে। যেমন ১২:১৮ আয়াতে রক্তকেই মিথ্যা বলা হয়েছে, অথচ অর্থ হলো যে রক্ত নিয়ে মিথ্যা বলা হয়েছে; ওই আয়াতের আলোচনায় এই ধরনটা বোঝানো আছে। ইবন কাসীরও কমতির অর্থ দেন, সঙ্গে ৭২:১৩ আয়াতের দিকে ইশারা করেন। ৭:৮৫ আয়াতের আলোচনা এই ধাতুকে বাজারের ভেতরে নিয়ে যায়।"
+          },
+          {
+            "en": "The early explainers add shades of their own. Unlawful: so ad-Dahhak in at-Tabari, joined by Muqatil and as-Suddi in al-Baghawi, and by Ibn 'Ata' as well in al-Qurtubi. Beside ad-Dahhak at-Tabari sets a report from Ibn 'Abbas (RA) that it was not lawful for them to consume his price. Wrong, zulm: so Qatada, who adds that selling Yusuf, and his price, were forbidden to them. Little: so 'Ikrima, with Mujahid beside him in Ibn Kathir and ash-Sha'bi in al-Baghawi and al-Qurtubi. Bad coin: so Ibn 'Abbas and Ibn Mas'ud (RA) in al-Baghawi, and Ibn Hayyan in al-Qurtubi.",
+            "bn": "প্রথম যুগের ব্যাখ্যাকারেরা নিজেদের মতো করে আরও অর্থ যোগ করেন। হারাম: তাবারীতে দাহহাক, বাগাভীতে তাঁর সঙ্গে মুকাতিল ও সুদ্দী, আর কুরতুবীতে ইবন আতাও। দাহহাকের পাশে তাবারী ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা রাখেন: তাঁর দাম ভোগ করা তাদের জন্য হালাল ছিল না। জুলুম: কাতাদা। তিনি আরও বলেন, ইউসুফকে বেচা আর তাঁর দাম দুটোই তাদের জন্য হারাম ছিল। অল্প: ইকরিমা, ইবন কাসীরে তাঁর সঙ্গে মুজাহিদ, আর বাগাভী ও কুরতুবীতে শা'বী। খারাপ মুদ্রা: বাগাভীতে ইবন আব্বাস ও ইবন মাসউদ (রাঃ), কুরতুবীতে ইবন হাইয়ান।"
+          },
+          {
+            "en": "Ibn Kathir accepts that the price was unlawful and a wrong, but he does not think the word says that here. Everyone knows, he writes, that his price was unlawful in every case and for everyone, since he was a prophet, the son of a prophet, the son of a prophet, the son of the close friend of the Most Merciful. What is meant, in his view, is that it was deficient, or bad coin, or both: they were his brothers, and they sold him, and even so for the lowest of prices.",
+            "bn": "দামটা যে হারাম আর জুলুম ছিল, ইবন কাসীর তা মানেন। তবে তাঁর মতে শব্দটা এখানে সে কথা বলছে না। তিনি লেখেন, এ তো সবারই জানা যে তাঁর দাম সব অবস্থায় সবার জন্য হারাম। কারণ তিনি নবী, নবীর ছেলে, সেই নবীও নবীর ছেলে, আর তিনি দয়াময়ের খলীলের ছেলে। ইবন কাসীরের মতে এখানে উদ্দেশ্য হলো দামটা ছিল কম, অথবা মুদ্রা ছিল খারাপ, অথবা দুটোই। তারা তাঁর ভাই, তারা তাঁকে বেচল, তাও আবার সবচেয়ে কম দামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counted Out, Not Weighed",
+          "bn": "ওজন নয়, গুনে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Darahima ma'duda: counted dirhams. At-Tabari says they sold him for coins that were not weighed, short and not full, because they cared so little about him. He then passes on an explanation: in that age people did not weigh what came to less than forty dirhams, their smallest weight being the uqiyya of forty, so counted meant few. Al-Baghawi and al-Qurtubi relate the same custom, and Ibn Ishaq, in at-Tabari, says the price did not reach one uqiyya.",
+            "bn": "দারাহিমা মা'দূদাহ: গোনা দিরহাম। তাবারী বলেন, তারা তাঁকে বেচেছিল এমন দিরহামে যা ওজন করা হয়নি, যা ছিল কম, পুরো নয়। কারণ তাঁর প্রতি তাদের টান ছিল এতই সামান্য। এরপর তিনি একটি ব্যাখ্যা জানান: সে যুগে মানুষ চল্লিশ দিরহামের কম হলে ওজন করত না। তাদের সবচেয়ে ছোট ওজন ছিল উকিয়া, আর এক উকিয়া মানে চল্লিশ দিরহাম। তাই গোনা বলা মানেই অল্প বলা। বাগাভী ও কুরতুবীও এই রীতির কথা আনেন। তাবারীতে ইবন ইসহাক বলেন, দামটা এক উকিয়াতেও পৌঁছায়নি।"
+          },
+          {
+            "en": "How many were there? Twenty, according to Ibn Mas'ud and Ibn 'Abbas (RA), Nawf al-Bikali, as-Suddi, Qatada and 'Atiyya; twenty-two, according to Mujahid, and in al-Qurtubi also Abu al-'Aliya and Muqatil; forty, according to 'Ikrima. Al-Qurtubi ties the first two counts to the sharing out, two dirhams each for ten brothers or for eleven, and gives more weight to what is related from the Companions.",
+            "bn": "কয়টা ছিল? ইবন মাসউদ ও ইবন আব্বাস (রাঃ), নাওফ আল-বিকালী, সুদ্দী, কাতাদা ও আতিয়্যার মতে বিশ; মুজাহিদের মতে, আর কুরতুবীতে আবুল আলিয়া ও মুকাতিলের মতেও, বাইশ; ইকরিমার মতে চল্লিশ। কুরতুবী প্রথম দুই হিসাবকে ভাগাভাগির সঙ্গে মেলান: ভাই ১০ জন হোক বা ১১ জন, প্রত্যেকের ভাগে দুই দিরহাম। আর সাহাবীদের থেকে যা বর্ণিত, তিনি সেটাকেই বেশি গুরুত্ব দেন।"
+          },
+          {
+            "en": "At-Tabari declines to choose. Allah told us that they sold him for counted dirhams, he writes, and did not fix the amount by weight or number, nor place any sign of it in the Book or in a report from the Messenger ﷺ. Any of these counts, or some other, is possible. Knowing it brings no benefit in religion, and not knowing it does no harm. Believing the plain wording is an obligation, he says, and the burden of knowing the rest has been lifted from us.",
+            "bn": "তাবারী কোনোটাই বেছে নেন না। তিনি লেখেন, আল্লাহ আমাদের জানিয়েছেন তারা তাঁকে গোনা দিরহামে বেচেছিল। কিন্তু ওজনে বা সংখ্যায় পরিমাণটা বলে দেননি। কুরআনে বা রাসূল ﷺ-এর কোনো হাদিসে তার কোনো ইঙ্গিতও রাখেননি। এই সংখ্যাগুলোর যেকোনোটি হতে পারে, অন্য কিছুও হতে পারে। তা জানায় দ্বীনের কোনো ফায়দা নেই, না জানায় কোনো ক্ষতিও নেই। আয়াতের স্পষ্ট কথায় ঈমান আনা ফরজ, আর বাকিটা জানার কষ্ট আমাদের উপর থেকে তুলে নেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Indifferent to a Boy",
+          "bn": "এক বালকের প্রতি নিরাসক্তি"
+        },
+        "p": [
+          {
+            "en": "Wa-kanu fihi mina z-zahidin. Al-Qurtubi defines zuhd as having little desire for a thing. In usage, Ma'arif al-Qur'an notes, the word names a lack of interest in worldly wealth. Here it is no compliment, for what they had no desire for was a boy. Who were they? His brothers, say at-Tabari, al-Baghawi, Ibn Kathir, the Muyassar and as-Sa'di. Al-Qurtubi lists three answers, the brothers, the caravan, or those who came for the water, and does not choose between them.",
+            "bn": "ওয়া কানূ ফীহি মিনায যাহিদীন। কুরতুবী বলেন, যুহদ মানে কোনো কিছুর প্রতি আগ্রহ কম থাকা। মাআরিফুল কুরআন জানায়, দুনিয়ার সম্পদে অনাগ্রহ বোঝাতেই শব্দটা চলে। এখানে কিন্তু কথাটা প্রশংসার নয়। কারণ যাঁর প্রতি তাদের আগ্রহ ছিল না, তিনি এক বালক। তারা কারা? তাবারী, বাগাভী, ইবন কাসীর, মুয়াসসার ও সা'দীর মতে, তাঁর ভাইয়েরা। কুরতুবী তিনটি উত্তর রাখেন: ভাইয়েরা, কাফেলার লোক, অথবা পানির জন্য আসা লোকেরা। এর মধ্যে তিনি কোনোটা বেছে নেন না।"
+          },
+          {
+            "en": "He then shows how the phrase could fit each. The brothers wanted Yusuf gone from their father and were not after money. The caravan had been told by the brothers that he was a slave who had run away from them. Those at the water feared that their companions would claim a part, and thought a small price kept to themselves was better. None of these reasons looks at the boy himself. The runaway claim, which as-Sa'di also relates from the brothers, was false: he was their own brother.",
+            "bn": "এরপর তিনি দেখান, কথাটা কীভাবে প্রত্যেকের বেলায় খাটতে পারে। ভাইয়েরা চেয়েছিল ইউসুফ বাবার কাছ থেকে সরে যাক, টাকা তাদের লক্ষ্য ছিল না। কাফেলাকে ভাইয়েরা বলেছিল, এ আমাদের পালিয়ে যাওয়া গোলাম। আর পানির কাছের লোকেরা ভয় পাচ্ছিল সঙ্গীরা ভাগ বসাবে, তাই একা রেখে অল্প দাম পাওয়াই তাদের কাছে ভালো মনে হয়েছিল। এসব কারণের কোনোটিই বালকটির দিকে তাকায় না। পালিয়ে যাওয়া গোলামের কথাটা সা'দীও আনেন, ভাইদের দাবি হিসেবে। দাবিটা মিথ্যা: তিনি ছিলেন তাদেরই ভাই।"
+          },
+          {
+            "en": "Why so little care? At-Tabari answers that the brothers did not know his honour with Allah, and wanted to come between him and his father so that their father's attention would be theirs alone. Al-Baghawi passes on another view, and Ma'arif al-Qur'an explains the verse by it: it was the price they were indifferent to, since their aim was to part him from his father. Ibn Kathir puts it most painfully. Had they been asked to give him up for nothing, he says, they would have agreed.",
+            "bn": "টান এত কম কেন? তাবারী বলেন, আল্লাহর কাছে তাঁর সম্মান কতখানি, ভাইয়েরা তা জানত না। তারা চেয়েছিল তাঁর আর বাবার মাঝখানে দাঁড়াতে, যাতে বাবার মনোযোগ শুধু তাদের দিকেই থাকে। বাগাভী আরেকটি মতও জানান, আর মাআরিফুল কুরআন আয়াতটি সেভাবেই বোঝায়: তাদের অনাগ্রহ ছিল দামের প্রতি, কারণ তাদের উদ্দেশ্য ছিল তাঁকে বাবার কাছ থেকে আলাদা করা। সবচেয়ে কষ্টের কথাটা ইবন কাসীরের। তিনি বলেন, কেউ বিনা দামে চাইলেও তারা তাঁকে দিয়ে দিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Was Never Theirs to Sell",
+          "bn": "তাঁকে বেচার হক কারও ছিল না"
+        },
+        "p": [
+          {
+            "en": "In al-Qurtubi, Ibn al-'Arabi sees no ground for explaining bakhs as unlawful; it only indicates, he says, that the full value was not received. Al-Qurtubi objects. That would imply that taking the full value would have been allowed, and it is not so. They had made a sale of a person who may not be sold, and for that reason his price was not lawful for them. Al-Baghawi gives the same ground in fewer words: the price of a free person is unlawful.",
+            "bn": "কুরতুবী ইবনুল আরাবীর একটি কথা আনেন। বাখস মানে হারাম, এ ব্যাখ্যার কোনো ভিত্তি ইবনুল আরাবী দেখেন না। তাঁর কথা, শব্দটা শুধু ইশারা করে যে পুরো মূল্য পাওয়া যায়নি। কুরতুবী আপত্তি করেন। তাহলে তো মানে দাঁড়ায়, পুরো মূল্য নিলে কাজটা জায়েজ হয়ে যেত। অথচ তা নয়। তারা এমন একজনকে বেচেছিল, যাঁকে বেচাই জায়েজ নয়, আর সে কারণেই তাঁর দাম তাদের জন্য হালাল ছিল না। বাগাভী একই কারণ বলেন আরও অল্প কথায়: স্বাধীন মানুষের দাম হারাম।"
+          },
+          {
+            "en": "None of the commentaries read here cites a hadith on this point. The rule itself stands in a general narration, which al-Bukhari placed in his Sahih (2227). Abu Hurayrah (RA) narrates that the Prophet ﷺ said: \"Allah says, 'I will be against three persons on the Day of Resurrection: -1. One who makes a covenant in My Name, but he proves treacherous. -2. One who sells a free person (as a slave) and eats the price, -3. And one who employs a laborer and gets the full work done by him but does not pay him his wages.' \"",
+            "bn": "এখানে যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এ প্রসঙ্গে কোনো হাদিস আনে না। তবে বিধানটি আছে একটি সাধারণ বর্ণনায়, যা বুখারী তাঁর সহীহ গ্রন্থে রেখেছেন (২২২৭)। আবু হুরায়রা (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: \"আল্লাহ বলেন, কিয়ামতের দিন আমি তিন ব্যক্তির প্রতিপক্ষ হব। ১. যে আমার নামে অঙ্গীকার করে তারপর তা ভঙ্গ করল। ২. যে কোনো স্বাধীন মানুষকে বেচে তার দাম খেল। ৩. আর যে মজুর নিয়োগ করে তার কাছ থেকে পুরো কাজ আদায় করল, কিন্তু তার মজুরি দিল না।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "That hadith is not a comment on Yusuf (AS), nor is it brought here as a verdict on his brothers, who own their wrong in 12:97. It states the rule for everyone. Selling a free person is a grave wrong, whatever the price, and whoever does it and consumes the money has Allah Himself for an opponent. The reflection on 12:10 records that al-Hasan ibn 'Ali (RA) judged a foundling to be free, and that he recited this very verse as he did so.",
+            "bn": "হাদিসটি ইউসুফ (আঃ)-এর ঘটনার ব্যাখ্যা নয়। তাঁর ভাইদের বিরুদ্ধে রায় হিসেবেও এখানে তা আনা হয়নি। ১২:৯৭ আয়াতে তারা নিজেরাই নিজেদের অন্যায় মেনে নেয়। হাদিসটি সবার জন্য বিধানটা জানায়। স্বাধীন মানুষকে বেচা গুরুতর অন্যায়, দাম যা-ই হোক। যে তা করে আর সেই টাকা খায়, তার প্রতিপক্ষ স্বয়ং আল্লাহ। ১২:১০ আয়াতের আলোচনায় আছে, হাসান ইবন আলী (রাঃ) কুড়িয়ে পাওয়া শিশুকে স্বাধীন বলে রায় দিয়েছিলেন, আর তখন এই আয়াতটিই পড়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Worth No Buyer Can Set",
+          "bn": "যে মূল্য ক্রেতা ঠিক করে না"
+        },
+        "p": [
+          {
+            "en": "The dirhams did not measure Yusuf (AS). They measured what his sellers could see, and at-Tabari has told us what they could not: his honour with Allah. In the very next verse Allah says, thus We established Yusuf in the land, words the reflection on 12:21 follows. Nothing about him changed between the two verses.",
+            "bn": "ওই দিরহাম ইউসুফ (আঃ)-কে মাপেনি। মেপেছে বিক্রেতারা কতটুকু দেখতে পেয়েছিল। আর কী তারা দেখতে পায়নি, তাবারী তা বলে দিয়েছেন: আল্লাহর কাছে তাঁর সম্মান। ঠিক পরের আয়াতেই আল্লাহ বলেন, এভাবেই আমি ইউসুফকে সে দেশে প্রতিষ্ঠিত করলাম। ১২:২১ আয়াতের আলোচনা এ কথাটি নিয়েই এগোয়। দুই আয়াতের মাঝখানে তাঁর নিজের কিছুই বদলায়নি।"
+          },
+          {
+            "en": "Some who read this verse have been treated as if they were worth little: passed over, used, or given up by the very people who should have held on to them. The verse lets us see that the cheapness belonged to the deal, not to the boy. What others offer for you, or fail to give you, shows how much they know. It does not show what you are to your Maker.",
+            "bn": "এ আয়াত যাঁরা পড়েন, তাঁদের কারও কারও সঙ্গে এমন আচরণ হয়েছে যেন তাঁদের দাম নেই। কাউকে পাশ কাটিয়ে যাওয়া হয়েছে, কাউকে ব্যবহার করা হয়েছে, কাউকে ছেড়ে দিয়েছে তারাই, যাদের কথা ছিল আগলে রাখার। আয়াতটি দেখিয়ে দেয়, সস্তা ছিল ওই লেনদেন, বালকটি নন। অন্যেরা আপনার জন্য কী দেয় বা দেয় না, তাতে বোঝা যায় তারা কতটুকু জানে। যিনি আপনাকে বানিয়েছেন তাঁর কাছে আপনি কী, তা এতে বোঝা যায় না।"
+          },
+          {
+            "en": "The verse describes what particular people did in one family's story, and it licenses nothing against any living person or community. Nor does telling of a sale approve of it: no one can find permission here to buy or sell a human being. Think of someone it would cost you little to lose: a quiet child, a worker, an inconvenient relative. Do you know their standing with Allah? His sellers did not know Yusuf's. We do not know either, and that is reason enough to be gentle.",
+            "bn": "আয়াতটি বর্ণনা করে এক পরিবারের কাহিনিতে নির্দিষ্ট কিছু মানুষ কী করেছিল। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। বেচার ঘটনা বলা মানে তা সমর্থন করাও নয়। মানুষ কেনাবেচার কোনো অনুমতি এখানে কেউ খুঁজে পাবে না। এমন একজনের কথা ভাবুন, যাকে হারালে আপনার তেমন কিছু যায় আসে না। কোনো চুপচাপ শিশু, কোনো কর্মচারী, কিংবা এমন আত্মীয় যে না থাকলেই সুবিধা। আল্লাহর কাছে তার মর্যাদা কী, আপনি কি জানেন? বিক্রেতারা ইউসুফের মর্যাদা জানত না। আমরাও জানি না, আর কোমল হওয়ার জন্য এটুকুই যথেষ্ট।"
+          }
+        ]
+      }
+    ]
+  },
   "12:21": {
     "sections": [
       {
