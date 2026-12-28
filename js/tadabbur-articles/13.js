@@ -3003,6 +3003,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "13:30": {
+    "sections": [
+      {
+        "h": {
+          "en": "Thus, as Others Were Sent",
+          "bn": "আগে যেমন পাঠানো হয়েছিল"
+        },
+        "p": [
+          {
+            "en": "Kadhalika arsalnaka: thus have We sent you. The verse opens with a comparison and leaves one side of it unspoken. Al-Hasan, quoted by al-Qurtubi, supplies it: We sent you as We sent the prophets before you. Al-Baghawi fills it out in the same way: as We sent the prophets to the nations, so We sent you to this nation. The Muyassar reads it along this line too. The sending of Muhammad ﷺ is placed inside a long history from the first word.",
+            "bn": "কাযালিকা আরসালনাকা: এভাবেই আমি আপনাকে পাঠিয়েছি। আয়াতের শুরুতেই একটা তুলনা, কিন্তু তার এক পাশ মুখে বলা হয়নি। কুরতুবী হাসানের কথা এনে সেই পাশটা পূরণ করেন: আপনার আগে নবীদের যেমন পাঠিয়েছি, আপনাকেও তেমনি পাঠিয়েছি। বাগাভীও একইভাবে বলেন, নবীদের যেমন নানা জাতির কাছে পাঠিয়েছি, আপনাকে তেমনি পাঠিয়েছি এই জাতির কাছে। মুয়াসসারও এ পথেই হাঁটে। মুহাম্মাদ ﷺ-কে পাঠানোর কথাটা তাই প্রথম শব্দ থেকেই এক দীর্ঘ ইতিহাসের ভেতরে বসানো।"
+          },
+          {
+            "en": "Al-Qurtubi records a second way to hear the comparison, under the words it is said. On it, what is likened is the favour: the gift to those to whom Muhammad ﷺ was sent is compared with the gift to those to whom the earlier prophets were sent. The first reading looks at the messengers, the second at the people who received them. Al-Qurtubi sets both down without choosing.",
+            "bn": "তুলনাটা শোনার আরেকটা উপায় কুরতুবী লেখেন 'বলা হয়েছে' বলে। তাতে তুলনা হচ্ছে নেয়ামতের সঙ্গে নেয়ামতের। আগের নবীরা যাদের কাছে এসেছিলেন, তাদের উপর যে অনুগ্রহ হয়েছিল, মুহাম্মাদ ﷺ যাদের কাছে এলেন তাদের উপরও তেমনি অনুগ্রহ হলো। প্রথম অর্থে চোখ থাকে রাসূলদের দিকে, দ্বিতীয় অর্থে তাঁদের পাওয়া মানুষগুলোর দিকে। কুরতুবী দুটোই লেখেন, কোনোটা বেছে নেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nations That Came and Went",
+          "bn": "কত জাতি এল আর গেল"
+        },
+        "p": [
+          {
+            "en": "Fi ummatin qad khalat min qabliha umam: to a nation before which nations have passed. At-Tabari explains umma here as a group of people, and the earlier nations as groups who were upon the like of what these are upon, and then passed away. As-Sa'di draws out what this means for the Prophet ﷺ. We sent Our messengers among those nations, he writes, so you are no novelty among the messengers, that they should find your message strange.",
+            "bn": "ফী উম্মাতিন কাদ খালাত মিন কাবলিহা উমাম: এমন এক জাতির কাছে, যার আগে আরও বহু জাতি গত হয়েছে। তাবারী বলেন, এখানে উম্মত মানে একদল মানুষ। আগের জাতিগুলোও ছিল এমন নানা দল। এরা যার উপর আছে, তারাও ছিল তেমনি কিছুর উপর, তারপর তারা চলে গেছে। যাঁকে পাঠানো হলো তাঁর জন্য এর মানে কী, সা'দী তা খুলে বলেন। ওই জাতিগুলোর কাছেও আমি আমার রাসূলদের পাঠিয়েছি। তাই রাসূলদের মধ্যে আপনি নতুন কিছু নন যে আপনার রিসালাত তাদের কাছে অচেনা ঠেকবে।"
+          },
+          {
+            "en": "Ibn Kathir hears comfort and warning together. The messengers before you were called liars, he says, so in them you have an example; and as punishment fell on those nations, let these people beware of the same. He cites 16:63, on messengers sent to earlier nations, and 6:34, on messengers who bore denial with patience until Allah's help reached them. As-Sa'di turns the thought into a question: will they not take a lesson from the generations that denied before them? The reflections on 6:34 and 16:63 stay longer with those verses.",
+            "bn": "ইবন কাসীর এখানে সান্ত্বনা আর সতর্কতা দুটোই শোনেন। আপনার আগের রাসূলদেরও মিথ্যাবাদী বলা হয়েছে, তাই তাঁদের মধ্যে আপনার জন্য আদর্শ আছে। আর ওই জাতিগুলোর উপর যেমন শাস্তি নেমেছিল, এরাও যেন তেমন কিছু থেকে সাবধান হয়। তিনি আনেন ১৬:৬৩, যেখানে আগের জাতিগুলোর কাছে রাসূল পাঠানোর কথা। আনেন ৬:৩৪, যেখানে রাসূলেরা মিথ্যারোপ সয়ে সবর করেছেন, যতক্ষণ না আল্লাহর সাহায্য এসেছে। সা'দী কথাটা প্রশ্ন করে বলেন: আগে যারা অস্বীকার করেছিল, তাদের দেখে কি এরা শিক্ষা নেবে না? ওই দুই আয়াতের কথা বিস্তারিত আছে ৬:৩৪ ও ১৬:৬৩ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sent in Order to Recite",
+          "bn": "পাঠানো হলো তিলাওয়াতের জন্য"
+        },
+        "p": [
+          {
+            "en": "Li-tatluwa 'alayhimu lladhi awhayna ilayk: so that you may recite to them what We revealed to you. The purpose of the sending is given in one verb. Al-Baghawi explains it simply as to read to them, and al-Qurtubi says that what is recited is the Qur'an. At-Tabari and Ibn Kathir widen the word to its aim: to convey to them the message Allah sent him with. So the task has two sides in these comments, words read aloud and a message delivered.",
+            "bn": "লিতাতলুওয়া আলাইহিমুল্লাযী আওহাইনা ইলাইক: যাতে আপনি তাদের তিলাওয়াত করে শোনান, যা আমি আপনার কাছে ওহী করেছি। কেন পাঠানো হলো, একটি ক্রিয়াতেই তা বলা হয়ে গেল। বাগাভী সহজ করে বলেন, তাদের পড়ে শোনানোর জন্য। কুরতুবী বলেন, যা পড়া হবে তা কুরআন। তাবারী ও ইবন কাসীর শব্দটিকে তার উদ্দেশ্য পর্যন্ত নিয়ে যান: আল্লাহ যে বার্তা দিয়ে পাঠিয়েছেন, তা তাদের কাছে পৌঁছে দেওয়া। এ ব্যাখ্যাগুলোতে কাজটার তাই দুটি দিক, মুখে পড়ে শোনানো আর বার্তাটা পৌঁছে দেওয়া।"
+          },
+          {
+            "en": "As-Sa'di adds what the reciting does. You do not speak from yourself, he writes; you recite to them the verses Allah revealed to you, which purify hearts and cleanse souls. In 13:27 the people had asked why no sign was sent down to him. This verse, and the link is this article's own, names what was in fact sent: words to be recited. The wonders they wanted, mountains moved and the dead made to speak, belong to 13:31, which has its own reflection.",
+            "bn": "এই তিলাওয়াতে কী হয়, সা'দী তা বলে দেন। আপনি নিজের থেকে কিছু বলেন না। আপনি তাদের শোনান আল্লাহর ওহী করা আয়াত, যা অন্তরকে পবিত্র করে, নফসকে পরিশুদ্ধ করে। ১৩:২৭ আয়াতে লোকেরা জিজ্ঞেস করেছিল, তাঁর কাছে কোনো নিদর্শন নামে না কেন। এ আয়াত জানিয়ে দেয় আসলে কী নেমেছে: তিলাওয়াত করার মতো বাণী। এই যোগসূত্রটা এ লেখার নিজের। তারা যেসব বিস্ময় চেয়েছিল, পাহাড় সরে যাবে, মৃতেরা কথা বলবে, সেসব ১৩:৩১ আয়াতের বিষয়, তার আলাদা লেখা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Exactly They Refused",
+          "bn": "ঠিক কী মানতে চায়নি তারা"
+        },
+        "p": [
+          {
+            "en": "Wa hum yakfuruna bi-r-rahman: while they disbelieve in the Most Merciful. The Muyassar and as-Sa'di both read the clause as the state his people were in: he recites, and this is how they are. But what did they reject? For at-Tabari it is Allah's oneness; they deny it and call it a lie. The Muyassar too says that they rejected the oneness of ar-Rahman, and words the reply to match: ar-Rahman, whom you did not take as one God, is my Lord alone.",
+            "bn": "ওয়া হুম ইয়াকফুরূনা বির-রহমান: অথচ তারা পরম দয়াময়কে অস্বীকার করে। মুয়াসসার ও সা'দী দুজনের কাছেই এ হলো তাঁর কওমের তখনকার অবস্থা। তিনি শোনাচ্ছেন, আর তারা আছে এই হালে। কিন্তু তারা ঠিক কী অস্বীকার করছিল? তাবারীর মতে আল্লাহর একত্ব। তারা তা মানত না, মিথ্যা বলত। মুয়াসসারও বলে, তারা রহমানের একত্ব অস্বীকার করেছিল। জবাবটাও সে সেভাবেই সাজায়: যে রহমানকে তোমরা এক ইলাহ বলে মানোনি, একমাত্র তিনিই আমার রব।"
+          },
+          {
+            "en": "Ibn Kathir's answer turns on the name. They did not acknowledge ar-Rahman, he says, because they disdained to have Allah described as ar-Rahman ar-Rahim, the Most Merciful, the Ever-Merciful. Beside this he places 17:110, call upon Allah or call upon ar-Rahman, and a hadith of Sahih Muslim (2132) in which 'Abd ar-Rahman, servant of the Most Merciful, is one of the two names dearest to Allah; its wording is given with 7:190.",
+            "bn": "ইবন কাসীরের উত্তর ঘোরে নামটিকে ঘিরে। তিনি বলেন, তারা রহমানকে স্বীকার করত না, কারণ আল্লাহকে আর-রহমান আর-রহীম, পরম দয়াময় পরম দয়ালু বলে ডাকা তাদের আত্মসম্মানে লাগত। এর পাশে তিনি রাখেন ১৭:১১০, আল্লাহ বলে ডাকো বা রহমান বলে ডাকো। আরও রাখেন সহীহ মুসলিমের একটি হাদীস (২১৩২), যেখানে আল্লাহর সবচেয়ে প্রিয় দুটি নামের একটি আবদুর রহমান, পরম দয়াময়ের বান্দা। হাদীসটির ভাষ্য আছে ৭:১৯০ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy Met With Refusal",
+          "bn": "রহমতের জবাবে প্রত্যাখ্যান"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di looks at how they answered a kindness. They did not meet His mercy and His goodness with acceptance and thanks, he writes; they met them with denial and rejection. And he says what the greatest part of that goodness was: that We sent you to them as a messenger and sent down to you a Book. On his reading the two halves of the verse belong together. The sending was itself the mercy, and it came from Him whose name they refused.",
+            "bn": "সা'দী দেখেন, অনুগ্রহের জবাবে তারা কী দিল। তিনি লেখেন, আল্লাহর রহমত ও ইহসান তারা কবুল করে শোকর আদায় করেনি, বরং অস্বীকার করে ফিরিয়ে দিয়েছে। সেই অনুগ্রহের সবচেয়ে বড় অংশ কোনটা, তা-ও তিনি বলেন: আমি আপনাকে তাদের কাছে রাসূল করে পাঠিয়েছি, আর আপনার উপর কিতাব নাযিল করেছি। তাঁর এ ব্যাখ্যায় আয়াতের দুই অর্ধেক জোড়া লেগে যায়। রাসূল পাঠানোটাই ছিল রহমত। আর তা এসেছিল তাঁরই কাছ থেকে, যাঁর নাম তারা মানতে চায়নি।"
+          },
+          {
+            "en": "Why is Allah called ar-Rahman at this point, and not by another of His names? The reports in the next two sections point to events in which this very name was refused. As-Sa'di's comment hints at something more. What follows is this article's own thought, not a view from the commentaries: the name also says what was being turned away. What stood before them was mercy, and in 13:27 they had asked for something else.",
+            "bn": "এ জায়গায় আল্লাহকে অন্য কোনো নামে না ডেকে আর-রহমান বলা হলো কেন? পরের দুই অংশের বর্ণনাগুলো এমন ঘটনার কথা বলে, যেখানে লোকেরা ঠিক এ নামটিই মানতে চায়নি। সা'দীর কথায় আরও একটা ইশারা মেলে। এরপর যা বলা হচ্ছে তা এ লেখার নিজের ভাবনা, তাফসীরগুলোর মত নয়: তারা কী ফিরিয়ে দিচ্ছিল, নামটা তা-ও বলে দেয়। সামনে ছিল রহমত, আর ১৩:২৭ আয়াতে তারা চেয়েছিল অন্য কিছু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Treaty Was Written",
+          "bn": "সন্ধিপত্র লেখার সেই মুহূর্ত"
+        },
+        "p": [
+          {
+            "en": "When was this? Several early authorities connect the words with al-Hudaybiyah. At-Tabari reports it from Qatada and, through Ibn Jurayj, from Mujahid: when the treaty with Quraysh was being written, they would not have ar-Rahman in it and said they did not know it. Al-Qurtubi names Muqatil and Ibn Jurayj for the view that the verse came down there. Al-Baghawi names Qatada with those two, and says that on their view the verse is Madinan. Ibn Kathir mentions that day as a case of the disdain he describes.",
+            "bn": "ঘটনাটা কখনকার? প্রথম যুগের কয়েকজন কথাটা জুড়েছেন হুদায়বিয়ার সঙ্গে। তাবারী এটি বর্ণনা করেন কাতাদা থেকে, আর ইবন জুরাইজের সূত্রে মুজাহিদ থেকে। কুরাইশের সঙ্গে সন্ধিপত্র লেখার সময় তারা তাতে আর-রহমান রাখতে দেয়নি, বলেছিল এ নাম তারা চেনে না। আয়াতটি সেখানেই নাযিল হয়েছে, এ মত কুরতুবী আনেন মুকাতিল ও ইবন জুরাইজের নামে। বাগাভী এ দুজনের সঙ্গে কাতাদার নামও নেন, আর বলেন, তাঁদের মতে আয়াতটি মাদানী। ইবন কাসীর যে আত্মাভিমানের কথা বলেন, তারই নমুনা হিসেবে সেদিনের কথা আনেন।"
+          },
+          {
+            "en": "The scene is in Sahih al-Bukhari (2731), within a long narration from al-Miswar ibn Makhrama and Marwan: \"Suhail said, \"As for 'Beneficent,' by Allah, I do not know what it means. So write: By Your Name O Allah, as you used to write previously.\" The Muslims said, \"By Allah, we will not write except: By the Name of Allah, the most Beneficent, the most Merciful.\" The Prophet (ﷺ) said, \"Write: By Your Name O Allah.\"\" Beneficent is the published English for ar-Rahman.",
+            "bn": "দৃশ্যটা আছে সহীহ বুখারীতে (২৭৩১), মিসওয়ার ইবন মাখরামা ও মারওয়ানের এক দীর্ঘ বর্ণনার ভেতরে: \"সুহাইল বলল, 'আর-রহমানের কথা যদি বলেন, আল্লাহর কসম, তা কী আমি জানি না। আপনি বরং লিখুন: হে আল্লাহ, আপনার নামে, আগে যেমন লিখতেন।' মুসলিমরা বললেন, 'আল্লাহর কসম, আমরা বিসমিল্লাহির রহমানির রহীম ছাড়া অন্য কিছু লিখব না।' নবী ﷺ বললেন, 'লেখো: হে আল্লাহ, আপনার নামে।'\" (আমাদের অনুবাদ) প্রকাশিত ইংরেজি অনুবাদে আর-রহমান শব্দের জায়গায় আছে Beneficent।"
+          },
+          {
+            "en": "The narration does not mention this verse. When it comes, near its close, to their refusal to write those words, it does so beside verses of another surah, 48:24 to 48:26. The tie to 13:30 rests on the authorities named above. Muslim's account of the same treaty, and the remark about a man of al-Yamama that some versions add, are given in the reflection on 13:36.",
+            "bn": "বর্ণনাটিতে এ আয়াতের উল্লেখ নেই। শেষের দিকে যখন ওই কথাগুলো লিখতে না দেওয়ার প্রসঙ্গ আসে, তখন পাশে থাকে অন্য এক সূরার আয়াত, ৪৮:২৪ থেকে ৪৮:২৬। ১৩:৩০-এর সঙ্গে যোগটা দাঁড়িয়ে আছে উপরে যাঁদের নাম এল তাঁদের কথার উপর। একই সন্ধি নিয়ে মুসলিমের বর্ণনা, আর কোনো কোনো বর্ণনায় ইয়ামামার এক লোককে নিয়ে যে মন্তব্য আছে, দুটোই পাবেন ১৩:৩৬ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two More Occasions Reported",
+          "bn": "আরও দুটি উপলক্ষের বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Two other settings are reported. One is from Ibn 'Abbas (RA), in al-Qurtubi, and in al-Baghawi through ad-Dahhak: the verse came down about the disbelievers of Quraysh, who, when told to prostrate to ar-Rahman, asked what ar-Rahman was. Their question stands in the Qur'an at 25:60, and the reflection on 25:59 sets it beside the command there to ask about Him. Neither commentary gives a fuller chain or a grading.",
+            "bn": "আরও দুটি প্রেক্ষাপটের বর্ণনা আছে। একটি ইবন আব্বাস (রাঃ) থেকে, কুরতুবী তা আনেন, আর বাগাভী আনেন দাহহাকের সূত্রে। এতে আয়াতটি নাযিল হয়েছে কুরাইশের কাফিরদের নিয়ে। তাদের যখন আর-রহমানকে সিজদা করতে বলা হলো, তারা জিজ্ঞেস করল, আর-রহমান আবার কী? তাদের এ প্রশ্ন কুরআনে আছে ২৫:৬০ আয়াতে। তাঁর সম্পর্কে জিজ্ঞেস করার যে নির্দেশ ঠিক তার আগে, তার পাশে প্রশ্নটা রেখে দেখা হয়েছে ২৫:৫৯ আয়াতের লেখায়। দুই তাফসীরের কোনোটিতেই এর চেয়ে পূর্ণ সনদ নেই, মানও বলা নেই।"
+          },
+          {
+            "en": "The other concerns Abu Jahl. He heard the Prophet ﷺ in the Hijr calling on Allah and on ar-Rahman, and said that Muhammad was calling on two gods. Al-Qurtubi gives this under the words it is said. Al-Baghawi gives it as the occasion, after remarking that the verse is known to be Makkan. Both add that 17:110 came down with it, and the reflection on 17:110 gives the reports told with that verse. This article sets the three occasions side by side, each with the names that carry it. It ranks none and treats none as established.",
+            "bn": "অন্যটি আবু জাহলকে নিয়ে। সে শুনল, নবী ﷺ হিজরে আল্লাহকে ডাকছেন, আর-রহমানকেও ডাকছেন। শুনে বলল, মুহাম্মাদ তো দুই ইলাহকে ডাকছে। কুরতুবী এটি আনেন 'বলা হয়েছে' বলে। বাগাভী প্রথমে বলেন, আয়াতটি মাক্কী বলেই পরিচিত, তারপর এ ঘটনাকে নাযিলের কারণ হিসেবে আনেন। দুজনই যোগ করেন, এর সঙ্গে ১৭:১১০ আয়াতও নাযিল হয়েছিল। ওই আয়াতের সঙ্গে যেসব বর্ণনা আসে, সেগুলো আছে ১৭:১১০ আয়াতের লেখায়। এ লেখা তিনটি উপলক্ষ যার যার নামসহ পাশাপাশি রাখছে। কোনোটাকে উপরে-নিচে সাজাচ্ছে না, কোনোটাকে প্রমাণিত বলেও ধরছে না।"
+          },
+          {
+            "en": "In all of these reports the people meant are Quraysh of Makkah, in the Prophet's ﷺ own lifetime. The verse describes what they did when a name of Allah was put before them. It licenses nothing against any living person or community, and no one may point to a neighbour today and say that this verse is about him.",
+            "bn": "এ সব বর্ণনায় যাদের কথা, তারা মক্কার কুরাইশ, নবী ﷺ-এর নিজের জীবনকালের মানুষ। আল্লাহর একটি নাম সামনে এলে তারা কী করেছিল, আয়াত তারই বর্ণনা দেয়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে তা কোনো কিছুর অনুমতি দেয় না। পাশের কাউকে দেখিয়ে কেউ বলতে পারে না, এ আয়াত তাকে নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Whom You Deny Is Mine",
+          "bn": "যাঁকে মানো না, তিনিই আমার"
+        },
+        "p": [
+          {
+            "en": "Qul huwa rabbi la ilaha illa huwa: say, He is my Lord; there is no god but Him. At-Tabari shows the turn: if these people to whom I sent you disbelieve in ar-Rahman, then you say, Allah is my Lord. Ibn Kathir puts it in the first person: I believe in Him in whom you disbelieve, and I acknowledge His lordship and His godhood. Al-Baghawi has: ar-Rahman, whom you have refused to know, He is my Lord.",
+            "bn": "কুল হুওয়া রব্বী লা ইলাহা ইল্লা হুওয়া: বলুন, তিনিই আমার রব, তিনি ছাড়া কোনো ইলাহ নেই। কথার মোড়টা তাবারী দেখিয়ে দেন: যাদের কাছে আপনাকে পাঠিয়েছি তারা যদি রহমানকে অস্বীকার করে, তাহলে আপনি বলুন, আল্লাহই আমার রব। ইবন কাসীর কথাটা বলেন নবীজির মুখের ভাষায়: তোমরা যাঁকে অস্বীকার করছ, আমি তাঁর উপর ঈমান রাখি, তাঁকে রব ও ইলাহ বলে স্বীকার করি। বাগাভীর ভাষ্য: যে রহমানকে তোমরা চিনতে অস্বীকার করেছ, তিনিই আমার রব।"
+          },
+          {
+            "en": "Al-Qurtubi adds a line that meets the charge of two gods: He is one in Himself, even though the names of His attributes differ. As-Sa'di finds both sides of tawhid in the sentence, that He alone is Lord and that He alone is worshipped. He is my Lord, he writes, who has raised me with His favours ever since He brought me into being. So the reply does not stay with the quarrel over a word. It says who He is to the one speaking: rabbi, my Lord.",
+            "bn": "দুই ইলাহের অভিযোগের জবাব মেলে কুরতুবীর এক কথায়: তিনি সত্তায় এক, যদিও তাঁর গুণের নাম আলাদা আলাদা। সা'দী এ বাক্যে তাওহীদের দুটি দিকই পান, রব একমাত্র তিনি, ইবাদতও একমাত্র তাঁর। তিনি লেখেন, তিনিই আমার রব, যিনি আমাকে অস্তিত্ব দেওয়ার পর থেকে নিজের নেয়ামত দিয়ে লালন করছেন। জবাবটা তাই একটা শব্দ নিয়ে ঝগড়ায় আটকে থাকে না। যিনি বলছেন, তাঁর কাছে আল্লাহ কে, সেটাই সে জানিয়ে দেয়: রব্বী, আমার রব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Relied Upon, Returned To",
+          "bn": "তাঁতেই ভরসা, তাঁর কাছেই ফেরা"
+        },
+        "p": [
+          {
+            "en": "'Alayhi tawakkaltu: upon Him I rely. Ibn Kathir and as-Sa'di both add, in all my affairs. Al-Qurtubi joins the words to those that follow: my return is to Him tomorrow, and today too I have relied on Him, content with His decree and surrendering to His command. The two halves meet elsewhere, and the comparison is this article's own. Shu'ayb (AS) says in 11:88, upon Him I rely and to Him I turn, and 42:10 has the same words.",
+            "bn": "আলাইহি তাওয়াক্কালতু: তাঁর উপরই আমার ভরসা। ইবন কাসীর ও সা'দী দুজনেই যোগ করেন, আমার সব কাজে। কুরতুবী কথাটা জুড়ে দেন পরের কথার সঙ্গে: কাল আমার ফেরা তাঁর কাছে, আর আজও আমি তাঁর উপর ভরসা করেছি, তাঁর ফয়সালায় সন্তুষ্ট থেকে, তাঁর হুকুমের কাছে নিজেকে সঁপে দিয়ে। ভরসা আর ফেরা কুরআনের অন্য জায়গাতেও একসঙ্গে আসে, এ তুলনাটা এ লেখার নিজের। ১১:৮৮ আয়াতে শুআইব (আঃ) বলেন, তাঁর উপরই ভরসা করেছি আর তাঁর দিকেই ফিরি। ৪২:১০ আয়াতেও আছে একই কথা।"
+          },
+          {
+            "en": "Wa ilayhi matab: and to Him is my return. At-Tabari derives matab from the verb taba, to turn back in repentance, and explains it as my going back to Him. Al-Baghawi keeps both senses: my repentance and my return. Ibn Kathir adds that no one but He deserves this. As-Sa'di brings it into daily life: I return to Him in all my worship and in my needs. In 13:27 Allah guides to Himself whoever turns back; here, this article notes, the Prophet ﷺ is told to say it of himself.",
+            "bn": "ওয়া ইলাইহি মাতাব: আর তাঁর কাছেই আমার ফেরা। তাবারীর মতে মাতাব এসেছে তাবা ক্রিয়া থেকে, যার অর্থ তওবা করে ফেরা। তিনি এর ব্যাখ্যা করেন, তাঁর কাছেই আমার ফিরে যাওয়া। বাগাভী দুটি অর্থই রাখেন: আমার তওবা ও আমার ফেরা। ইবন কাসীর যোগ করেন, তিনি ছাড়া আর কেউ এর হকদার নয়। সা'দী কথাটাকে রোজকার জীবনে নিয়ে আসেন: আমার সব ইবাদতে, আমার সব প্রয়োজনে আমি তাঁর কাছেই ফিরি। ১৩:২৭ আয়াতে আছে, যে ফিরে আসে আল্লাহ তাকে নিজের পথ দেখান। এ লেখার চোখে পড়ে, এখানে নবী ﷺ-কে সেই ফেরার কথা নিজের সম্পর্কেই বলতে শেখানো হলো।"
+          },
+          {
+            "en": "These lines are for anyone who has seen something dear to them waved away. The verse does not ask the Prophet ﷺ to win the argument first. He recites, he meets refusal, and he says where he stands. The same can be done this week in a small way. Say bismillah ar-Rahman ar-Rahim slowly once a day and think about the name. Hand one worry to Him, calling Him by it. Then end the day with a short repentance, so that turning back to Him becomes a habit.",
+            "bn": "প্রিয় কোনো কিছুকে যিনি অন্যের হাতে উড়ে যেতে দেখেছেন, এ কথাগুলো তাঁর জন্য। আয়াত নবী ﷺ-কে আগে তর্কে জিততে বলেনি। তিনি তিলাওয়াত করেন, প্রত্যাখ্যানের মুখে পড়েন, তারপর বলে দেন নিজে কোথায় দাঁড়িয়ে আছেন। এ সপ্তাহে ছোট করে আমরাও তা করতে পারি। দিনে একবার ধীরে ধীরে বিসমিল্লাহির রহমানির রহীম পড়ুন, নামটা নিয়ে একটু ভাবুন। এ নামে ডেকে একটা দুশ্চিন্তা তাঁর হাতে তুলে দিন। আর দিন শেষ করুন ছোট একটা তওবা দিয়ে, যেন তাঁর কাছে ফেরাটা অভ্যাস হয়ে যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "13:31": {
     "sections": [
       {

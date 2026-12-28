@@ -70063,6 +70063,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When the Qur'an is recited, quiet your tongue and bring your heart to it; the verse ties the hope of Allah's mercy to that listening.",
     "lessonBn": "কুরআন তিলাওয়াত হলে মুখ চুপ রাখুন, অন্তরটাকেও হাজির করুন। এ আয়াত আল্লাহর রহমতের আশা জুড়ে দিয়েছে এই শোনার সঙ্গেই।"
+  },
+  "13:30": {
+    "reflectionEn": "He is sent to recite to people who will not even accept the name of the One who sent him. Messengers came before him with the same task, and nations before this one heard them and passed away. What he brings is mercy, and it is turned down under its own name. Look at the answer he is given to say. It carries no insult and no defence of himself: He is my Lord, there is no god but Him, on Him I rely, to Him I return. When something I love about my faith is mocked, my first wish is to win. This verse asks where I am standing. Do I lean on the One I speak for, and have I turned back to Him today?",
+    "reflectionBn": "যিনি তাঁকে পাঠিয়েছেন, লোকেরা তাঁর নামটুকুও মানতে রাজি নয়। তবু তাঁকে পাঠানো হলো তাদেরই কাছে, তিলাওয়াত করে শোনাতে। একই কাজ নিয়ে তাঁর আগেও রাসূলেরা এসেছেন। এ জাতির আগেও কত জাতি সে ডাক শুনেছে, তারপর চলে গেছে। তিনি এনেছেন রহমত, আর সেই রহমতকেই তার নিজের নামে ফিরিয়ে দেওয়া হলো। এবার দেখুন, জবাবে তাঁকে কী বলতে শেখানো হলো। তাতে কোনো কটু কথা নেই, নিজের সাফাইও নেই। তিনিই আমার রব, তিনি ছাড়া কোনো ইলাহ নেই, তাঁর উপরই আমার ভরসা, তাঁর কাছেই আমার ফেরা। দ্বীনের যে জিনিসটা আমি ভালোবাসি, কেউ তা নিয়ে ঠাট্টা করলে আমার প্রথম ইচ্ছা হয় জিততে। এ আয়াত জিজ্ঞেস করে, আমি নিজে কোথায় দাঁড়িয়ে আছি। যাঁর হয়ে কথা বলি, তাঁর উপর কি ভরসা রাখি? আজ কি একবারও তাঁর কাছে ফিরেছি?",
+    "pointsEn": [
+      "When I hear the name ar-Rahman, the Most Merciful, what do I actually picture, and has it changed how I speak to Him?",
+      "What good thing have I kept from sharing because I was sure it would be refused?",
+      "The last time my faith was mocked, did my reply show where I stand, or only how hurt I was?",
+      "Which worry this week am I carrying as if I had no one to rely on?",
+      "If to Him is my return, what small thing can I turn back from today, before the day closes?"
+    ],
+    "pointsBn": [
+      "আর-রহমান, পরম দয়াময়, নামটি শুনলে আমার মনে আসলে কী ভেসে ওঠে? তাঁর সঙ্গে আমার কথা বলার ধরন কি এতে একটুও বদলেছে?",
+      "ফিরিয়ে দেবে, এ কথা ধরে নিয়ে কোন ভালো কথাটা আমি কাউকে আর বলিইনি?",
+      "শেষবার যখন আমার দ্বীন নিয়ে কেউ ঠাট্টা করল, আমার জবাবে কি আমার অবস্থানটা ফুটেছিল, নাকি শুধু মনের কষ্টটা?",
+      "এ সপ্তাহে কোন দুশ্চিন্তাটা আমি এমনভাবে বয়ে বেড়াচ্ছি, যেন ভরসা করার মতো আমার কেউ নেই?",
+      "ফেরা যদি তাঁর কাছেই হয়, তাহলে আজ দিন ফুরানোর আগে ছোট কোন জিনিসটা থেকে আমি ফিরে আসতে পারি?"
+    ],
+    "lessonEn": "When what you hold dear is refused, keep sharing it gently, and answer by where you stand: rely on the Most Merciful in every affair and keep returning to Him.",
+    "lessonBn": "আপনার প্রিয় সত্যকে কেউ ফিরিয়ে দিলেও কোমলভাবে তা বলে যান। আর জবাব দিন নিজের অবস্থান দিয়ে: সব কাজে পরম দয়াময়ের উপর ভরসা রাখুন, বারবার তাঁর কাছেই ফিরুন।"
   }
 };
 
