@@ -71043,6 +71043,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give time to the one who cannot pay, and let go of what you can as charity; and if you are able to pay what you owe, do not make anyone wait for it.",
     "lessonBn": "যার শোধ করার সাধ্য নেই, তাকে সময় দিন, আর যতটুকু পারেন সদকা হিসেবে ছেড়ে দিন। আর নিজের দেনা শোধ করার সাধ্য থাকলে কাউকে অপেক্ষায় রাখবেন না।"
+  },
+  "9:114": {
+    "reflectionEn": "His father had threatened to stone him. He answered with peace, said he would ask his Lord to forgive him, and he did ask. The threat did not end that prayer. What ended it was knowledge: when it became clear to him that his father was an enemy of Allah, he let go, because Allah came first. Then the verse praises him, and not for hardness. It calls him tender in prayer and forbearing. So a heart can be soft and still know where its loyalty rests. This was one father, and something made clear to a prophet; it hands me no verdict on anyone I have loved or lost. It asks how I answer those who hurt me, and whether I keep my word.",
+    "reflectionBn": "পিতা তাঁকে পাথর মারার হুমকি দিয়েছিল। জবাবে তিনি শান্তির কথা বললেন, বললেন রবের কাছে তার জন্য মাগফিরাত চাইবেন। চাইলেনও। হুমকিতে সে দোয়া থামেনি। থেমেছে সত্য জানার পর। যখন তাঁর কাছে স্পষ্ট হলো যে পিতা আল্লাহর শত্রু, তিনি সরে এলেন, কারণ আল্লাহ সবার আগে। এরপর আয়াত তাঁর প্রশংসা করে, তবে কঠোরতার জন্য নয়। বলে, তিনি দোয়ায় কোমল, আর সহনশীল। মন নরম হয়েও তাহলে জানতে পারে তার আনুগত্য কার জন্য। এ ছিল একজন পিতার কথা, আর যা স্পষ্ট হয়েছিল তা একজন নবীর কাছে। আমি যাদের ভালোবেসেছি বা হারিয়েছি, তাদের কারও ব্যাপারে এ আয়াত আমার হাতে কোনো রায় তুলে দেয় না। সে শুধু জানতে চায়, যারা কষ্ট দেয় তাদের আমি কী জবাব দিই, আর নিজের কথা রাখি কি না।",
+    "pointsEn": [
+      "When someone close to me spoke harshly, did my answer leave any room for peace, or only for the next blow?",
+      "What promise have I made to a parent or relative that I have let slip because they were difficult?",
+      "Is there a person I stopped praying for because they hurt me, and not because of anything Allah asked of me?",
+      "When something becomes clear to me from Allah, how long do I hold on to what I wanted before I let it go?",
+      "Has standing firm in my faith made me gentler with people, or have I mistaken hardness for firmness?"
+    ],
+    "pointsBn": [
+      "কাছের কেউ কড়া কথা বললে আমার জবাবে কি শান্তির একটু জায়গা থাকে, নাকি শুধু পাল্টা আঘাত?",
+      "মা-বাবা বা কোনো আত্মীয়কে দেওয়া কোন কথাটা আমি রাখিনি, শুধু তাঁদের সঙ্গে চলা কঠিন বলে?",
+      "এমন কেউ কি আছেন, যাঁর জন্য দোয়া করা ছেড়েছি তিনি কষ্ট দিয়েছেন বলে, আল্লাহ কিছু চেয়েছেন বলে নয়?",
+      "আল্লাহর পক্ষ থেকে কোনো কিছু যখন আমার কাছে স্পষ্ট হয়, নিজের চাওয়াটা ছাড়তে আমার কত সময় লাগে?",
+      "দ্বীনের উপর অটল থাকা কি আমাকে মানুষের প্রতি আরও কোমল করেছে, নাকি কঠোরতাকেই আমি দৃঢ়তা ভেবে বসেছি?"
+    ],
+    "lessonEn": "Keep your word gently, even to those who hurt you; and when Allah makes a matter clear, put Him first without letting your heart grow hard.",
+    "lessonBn": "যারা কষ্ট দেয় তাদের সঙ্গেও কোমলভাবে কথা রাখুন। আর আল্লাহ যখন কোনো বিষয় স্পষ্ট করে দেন, তাঁকেই আগে রাখুন, তবে মনটাকে শক্ত হতে দেবেন না।"
   }
 };
 

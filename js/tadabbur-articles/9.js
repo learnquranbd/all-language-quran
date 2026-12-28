@@ -10927,6 +10927,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:114": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Excuse After the Ban",
+          "bn": "নিষেধের পরেই ওজর"
+        },
+        "p": [
+          {
+            "en": "Wa ma kana istighfaru Ibrahima li-abihi illa 'an maw'idatin wa'adaha iyyah: the asking of Ibrahim (AS) for his father's forgiveness was only from a promise. The verse before, 9:113, has just forbidden such asking for idolaters, and at-Tabari hears the objection coming: if they say that Ibrahim asked forgiveness for his father while he was an idolater, this is the reply. Al-Qurtubi and at-Tabari both bring 'Ali's report of the man who raised exactly that point. It is told, with the other occasions, in the reflection on 9:113.",
+            "bn": "ওয়া মা কানাসতিগফারু ইবরাহীমা লিআবীহি ইল্লা আম মাওইদাতিও ওয়াআদাহা ইয়্যাহ: পিতার জন্য ইবরাহীম (আঃ)-এর মাগফিরাত চাওয়া ছিল কেবল এক প্রতিশ্রুতির কারণে। ঠিক আগের আয়াত ৯:১১৩ মুশরিকদের জন্য এমন চাওয়া নিষেধ করেছে। তাবারী দেখেন, আপত্তিটা এখনই উঠবে। কেউ যদি বলে, ইবরাহীম তো তাঁর মুশরিক পিতার জন্য মাগফিরাত চেয়েছিলেন, তবে এটাই তার জবাব। এক ব্যক্তি ঠিক এ কথাটাই তুলেছিল, আলী (রাঃ)-এর সেই বর্ণনা কুরতুবী ও তাবারী দুজনেই আনেন। অন্য উপলক্ষগুলোর সঙ্গে সেটি বলা আছে ৯:১১৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Qatada, in at-Tabari and Ibn Kathir, names what the verse does: then Allah excused Ibrahim. Al-Qurtubi draws the result for the listeners: there is no argument for you, believers, in the asking of Ibrahim the Friend for his father, since it came only from a promise. At-Tabari records a gloss of the small word 'an in it as both after and because of, as when people say that a thing happened only from such a cause.",
+            "bn": "আয়াতটি কী করছে, কাতাদা তা এক কথায় বলেন, তাবারী ও ইবন কাসীর দুজনেই কথাটি এনেছেন: এরপর আল্লাহ ইবরাহীমের ওজর জানিয়ে দিলেন। শ্রোতাদের জন্য ফলটা টানেন কুরতুবী: হে মুমিনরা, পিতার জন্য খলিল ইবরাহীমের মাগফিরাত চাওয়ায় তোমাদের কোনো দলিল নেই, কারণ তা এসেছিল কেবল প্রতিশ্রুতি থেকে। এখানকার ছোট্ট শব্দ আন-এর একটি ব্যাখ্যা তাবারী উল্লেখ করেন: একই সঙ্গে পরে এবং কারণে। যেমন লোকে বলে, ব্যাপারটা অমুক কারণ থেকেই হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Promised Him: Who Promised?",
+          "bn": "কথা কে দিয়েছিলেন, কাকে"
+        },
+        "p": [
+          {
+            "en": "Wa'adaha iyyah: he promised it to him. Neither he nor him is named, and the commentators divide over the two pronouns. Al-Qurtubi relays from Ibn 'Abbas that the father had promised Ibrahim (AS) to believe in Allah and cast off the rivals set up beside Him. When he died in disbelief, Ibrahim knew that he was an enemy of Allah and left off praying for him. Al-Baghawi gives the same view from some, without naming them. On it he reads I will ask my Lord to forgive you, in 19:47, as meaning: if you accept Islam.",
+            "bn": "ওয়াআদাহা ইয়্যাহ: তিনি তাকে কথাটা দিয়েছিলেন। কে দিলেন, কাকে দিলেন, আয়াত নাম নেয়নি। এই দুই সর্বনাম নিয়েই তাফসীরকারেরা দুই দিকে যান। কুরতুবী ইবন আব্বাস (রাঃ) থেকে আনেন, কথা দিয়েছিল পিতা। ইবরাহীম (আঃ)-কে সে বলেছিল, আল্লাহর উপর ঈমান আনবে, আর তাঁর পাশে দাঁড় করানো শরিকদের ছুড়ে ফেলবে। সে যখন কুফরের উপর মারা গেল, ইবরাহীম জানলেন সে আল্লাহর শত্রু, আর তার জন্য দোয়া ছেড়ে দিলেন। বাগাভী একই মত আনেন কারও কারও থেকে, নাম না বলে। এ মতে ১৯:৪৭ আয়াতের কথাটি, আমি আমার রবের কাছে তোমার জন্য মাগফিরাত চাইব, এর মানে তিনি ধরেন: যদি তুমি ইসলাম গ্রহণ করো।"
+          },
+          {
+            "en": "On the other view the promise was Ibrahim's: he told his father that he would ask forgiveness for him. Al-Qurtubi gives this second, with it is said, and notes that 19:47 points to it. Al-Baghawi gives it from others, and adds that Ibrahim (AS) asked in the hope of his father's Islam. As-Sa'di, the Muyassar and Ma'arif al-Qur'an mention no other view and quote his words in 19:47 as the promise itself. At-Tabari reports no dispute over the pronouns here, but in his own words Ibrahim promised his father, and kept the promise.",
+            "bn": "অন্য মতে কথা দিয়েছিলেন ইবরাহীম নিজেই। পিতাকে তিনি বলেছিলেন, তার জন্য মাগফিরাত চাইবেন। কুরতুবী এটি আনেন দ্বিতীয় স্থানে, বলা হয় শব্দে, আর জানান যে ১৯:৪৭ আয়াত এদিকেই ইঙ্গিত করে। বাগাভী এটি আনেন অন্যদের থেকে, সঙ্গে যোগ করেন, ইবরাহীম (আঃ) চেয়েছিলেন পিতার ইসলাম গ্রহণের আশায়। সা'দী, মুয়াসসার ও মাআরিফুল কুরআন আর কোনো মতের কথা তোলে না, ১৯:৪৭ আয়াতে তাঁর কথাটিকেই প্রতিশ্রুতি হিসেবে উদ্ধৃত করে। সর্বনাম নিয়ে কোনো মতভেদের কথা তাবারী এখানে জানান না। তবে তাঁর নিজের ভাষায়, ইবরাহীম পিতাকে কথা দিয়েছিলেন, আর সে কথা রেখেছিলেন।"
+          },
+          {
+            "en": "Al-Baghawi sets out the argument for this second view from 60:4, where the believers are given an example in Ibrahim, except for his word to his father, I will surely ask forgiveness for you. That exception, he says, makes plain that Ibrahim (AS) is not the pattern in this one asking, and that he asked while his father was still an idolater, because of the promise. The reflections on 60:4 and 26:86 follow the exception and the pronouns further. Both views stand here as they were given, and this page does not choose.",
+            "bn": "দ্বিতীয় মতের পক্ষে দলিলটা বাগাভী সাজান ৬০:৪ আয়াত থেকে। সেখানে মুমিনদের জন্য ইবরাহীমের মধ্যে আদর্শ রাখা হয়েছে, কেবল পিতাকে বলা তাঁর একটি কথা বাদে: আমি অবশ্যই তোমার জন্য মাগফিরাত চাইব। বাগাভী বলেন, এই ব্যতিক্রম পরিষ্কার করে দেয় যে এই একটি চাওয়ায় ইবরাহীম (আঃ) অনুসরণের নমুনা নন, আর তিনি চেয়েছিলেন পিতা মুশরিক থাকা অবস্থাতেই, প্রতিশ্রুতির কারণে। ব্যতিক্রম আর সর্বনামের কথা আরও আছে ৬০:৪ ও ২৬:৮৬ আয়াতের আলোচনায়। দুটি মত যেভাবে এসেছে, এখানে সেভাবেই রইল। এ লেখা কোনোটি বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hope for a Living Father",
+          "bn": "জীবিত পিতার জন্য আশা"
+        },
+        "p": [
+          {
+            "en": "What was he hoping for? Ad-Dahhak, in at-Tabari, says that Ibrahim (AS) hoped his father would believe for as long as he lived. As-Sa'di places the asking before he knew how his father would end. Ma'arif al-Qur'an explains that at first he did not know his father would hold to disbelief until death. It reads his prayers for him elsewhere in the Qur'an in the same light: that Allah might grant the father faith, and so forgive him. Two such prayers have their own reflections, on 14:41 and 26:86.",
+            "bn": "তিনি কিসের আশায় ছিলেন? তাবারীর বর্ণনায় দাহহাক বলেন, পিতা যতদিন বেঁচে ছিল, ইবরাহীম (আঃ) আশা করতেন সে ঈমান আনবে। সা'দীর কথায়, এই চাওয়া পিতার পরিণাম জানার আগের। মাআরিফুল কুরআন বুঝিয়ে বলে, পিতা যে মৃত্যু পর্যন্ত কুফর আঁকড়ে থাকবে, শুরুতে তিনি তা জানতেন না। কুরআনের অন্য জায়গায় পিতার জন্য তাঁর দোয়াগুলোকেও এ তাফসীর একই আলোয় পড়ে: আল্লাহ যেন পিতাকে ঈমানের তাওফিক দেন, আর সেভাবে তাকে মাফ করেন। এমন দুটি দোয়ার আলাদা আলোচনা আছে, ১৪:৪১ ও ২৬:৮৬ আয়াতে।"
+          },
+          {
+            "en": "At-Tabari sets the promise beside the father's threat in 19:46, an exchange the reflection on 19:47 follows word by word. What he adds here is how the promise was carried: Ibrahim (AS) was faithful to his father in asking forgiveness for him, until it became clear to him that he was an enemy of Allah. Qatada's word was excuse; at-Tabari's word is faithfulness. Neither speaks of a fault.",
+            "bn": "তাবারী এই প্রতিশ্রুতিকে রাখেন ১৯:৪৬ আয়াতে পিতার হুমকির পাশে। সেই কথোপকথন শব্দ ধরে ধরে এসেছে ১৯:৪৭ আয়াতের আলোচনায়। এখানে তিনি যোগ করেন, কথাটা কীভাবে রাখা হলো: ইবরাহীম (আঃ) পিতার জন্য মাগফিরাত চেয়ে নিজের কথা রেখেছেন, যতক্ষণ না তাঁর কাছে স্পষ্ট হলো যে সে আল্লাহর শত্রু। কাতাদার শব্দ ছিল ওজর, তাবারীর শব্দ কথা রাখা। কেউই কোনো দোষের কথা বলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At His Death, or That Day",
+          "bn": "মৃত্যুর সময়, নাকি সেই দিন"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma tabayyana lahu annahu 'aduwwun li-llahi tabarra'a minh: then when it became clear to him that he was an enemy of Allah, he declared himself free of him. When was that? At-Tabari opens with those who say it was at the father's death. Sa'id ibn Jubayr carries it from Ibn 'Abbas: Ibrahim (AS) went on asking forgiveness for his father until he died, and when he died it became clear to him. At-Tabari has the same from Mujahid, al-Hakam, 'Amr ibn Dinar, ad-Dahhak and Qatada, and al-Baghawi gives it as his own gloss.",
+            "bn": "ফালাম্মা তাবাইয়ানা লাহু আন্নাহু আদুউউল লিল্লাহি তাবাররাআ মিনহ: তারপর যখন তাঁর কাছে স্পষ্ট হলো যে সে আল্লাহর শত্রু, তিনি তার সঙ্গে সম্পর্ক ছিন্ন করলেন। কখন স্পষ্ট হলো? তাবারী শুরু করেন তাঁদের দিয়ে, যাঁরা বলেন পিতার মৃত্যুর সময়। ইবন আব্বাস (রাঃ) থেকে এটি বর্ণনা করেন সাঈদ ইবন জুবাইর: ইবরাহীম (আঃ) পিতার জন্য মাগফিরাত চেয়ে গেছেন তার মৃত্যু পর্যন্ত, আর সে মারা গেলে বিষয়টা তাঁর কাছে স্পষ্ট হলো। তাবারী একই কথা আনেন মুজাহিদ, হাকাম, আমর ইবন দীনার, দাহহাক ও কাতাদা থেকে। বাগাভী এটি দেন নিজের ব্যাখ্যা হিসেবে।"
+          },
+          {
+            "en": "Others, at-Tabari goes on, said that it becomes clear to him in the Hereafter. He brings this from Sa'id ibn Jubayr and 'Ubayd ibn 'Umayr, and Ibn Kathir gives the same two names; al-Baghawi has it with it is said. On this reading, al-Baghawi explains, the past verb he declared himself free means that he will do so. Sa'id ibn Jubayr therefore appears on both sides: in the first he hands on the words of Ibn 'Abbas, and in the second the words are his own. Ibn Kathir sets the two views down in turn and does not weigh them.",
+            "bn": "তাবারী এরপর জানান, অন্যরা বলেছেন, বিষয়টা তাঁর কাছে স্পষ্ট হবে আখিরাতে। এ মত তিনি আনেন সাঈদ ইবন জুবাইর ও উবাইদ ইবন উমাইর থেকে। ইবন কাসীরও এই দুটি নামই দেন, আর বাগাভী আনেন বলা হয় শব্দে। বাগাভী বুঝিয়ে দেন, এ মতে সম্পর্ক ছিন্ন করলেন, এই অতীতের ক্রিয়ার মানে দাঁড়ায় তিনি তা করবেন। সাঈদ ইবন জুবাইর তাই দুই দিকেই আছেন। প্রথমটিতে তিনি পৌঁছে দেন ইবন আব্বাস (রাঃ)-এর কথা, দ্বিতীয়টিতে কথা তাঁর নিজের। ইবন কাসীর দুটি মত পরপর রেখে দেন, কোনোটিকে ওজন করেন না।"
+          },
+          {
+            "en": "As-Sa'di and the Muyassar word it a little differently. It became clear to Ibrahim (AS), they say, that his father was an enemy of Allah who would die in disbelief, and that counsel and reminder had not helped him. Their sentence looks ahead to the death rather than back on it, and neither of them names an earlier authority for it or mentions a disagreement. Ma'arif al-Qur'an says that the father had remained a disbeliever right through to the end, and that Ibrahim then stopped asking.",
+            "bn": "সা'দী ও মুয়াসসারের ভাষা একটু আলাদা। তাঁদের কথায়, ইবরাহীম (আঃ)-এর কাছে স্পষ্ট হলো যে তাঁর পিতা আল্লাহর শত্রু, সে কুফরের উপরেই মারা যাবে, আর উপদেশ ও নসিহত তার কোনো কাজে আসেনি। এ বাক্য মৃত্যুর দিকে সামনে তাকায়, পেছন ফিরে নয়। এর পক্ষে আগের যুগের কারও নাম তাঁরা নেন না, কোনো মতভেদের কথাও তোলেন না। মাআরিফুল কুরআন বলে, পিতা একেবারে শেষ পর্যন্ত কুফরেই থেকে গিয়েছিল, আর তখন ইবরাহীম তার জন্য চাওয়া বন্ধ করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which View At-Tabari Preferred",
+          "bn": "তাবারী কোন মত বেছে নিলেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari closes the question with a preference. The most correct of the views, he says, is Allah's own word: He reports of Ibrahim (AS) that when it became clear to him that his father was an enemy of Allah, he disowned him. And that, at-Tabari explains, was when he knew it and was certain of it, with his father an idolater, which is to say when his father died upon his shirk. So he sides with the first view, which came from Ibn 'Abbas. The preference is his; the other view keeps its holders, and this page adds no verdict.",
+            "bn": "প্রশ্নটা তাবারী শেষ করেন নিজের পছন্দ জানিয়ে। তাঁর কথায়, মতগুলোর মধ্যে সবচেয়ে সঠিক হলো আল্লাহর নিজের কথা। আল্লাহ ইবরাহীম (আঃ) সম্পর্কে জানিয়েছেন, পিতা যে আল্লাহর শত্রু তা যখন তাঁর কাছে স্পষ্ট হলো, তিনি তার সঙ্গে সম্পর্ক ছিন্ন করলেন। তাবারী বুঝিয়ে দেন, এ হলো সেই সময়, যখন তিনি তা জানলেন ও নিশ্চিত হলেন, আর পিতা তখন মুশরিক। মানে, পিতা যখন শিরকের উপর মারা গেল। তাই তিনি প্রথম মতের পক্ষে, যেটি এসেছে ইবন আব্বাস (রাঃ) থেকে। এ পছন্দ তাঁর নিজের। অন্য মতটিও তার প্রবক্তাদের নিয়ে রইল, আর এ লেখা কোনো রায় যোগ করে না।"
+          },
+          {
+            "en": "To the second view al-Baghawi attaches a hadith, narrated through al-Bukhari from Abu Hurayra: the meeting of Ibrahim (AS) with his father Azar on the Day of Resurrection. It is in al-Bukhari's Sahih (3350), and its full wording is in the reflection on 6:74. In it the father who once refused says that today he will not disobey, and the son turns to his Lord with a promise he had been given. Al-Bukhari's wording does not itself mention the disowning of 9:114; the link is al-Baghawi's. At-Tabari, preferring the first view, does not cite it here.",
+            "bn": "দ্বিতীয় মতের সঙ্গে বাগাভী একটি হাদীস জোড়েন, বুখারীর সূত্রে, আবু হুরায়রা (রাঃ) থেকে: কিয়ামতের দিন পিতা আযরের সঙ্গে ইবরাহীম (আঃ)-এর দেখা হওয়া। এটি আছে বুখারীর সহীহ গ্রন্থে (৩৩৫০), আর তার পুরো ভাষ্য আছে ৬:৭৪ আয়াতের আলোচনায়। তাতে যে পিতা একদিন কথা মানেনি, সে বলে আজ আর অবাধ্য হবে না। আর ছেলে তাঁর রবের দিকে ফেরেন, তাঁকে দেওয়া এক প্রতিশ্রুতির কথা নিয়ে। ৯:১১৪ আয়াতের সম্পর্ক ছিন্ন করার কথাটা বুখারীর ভাষ্যে নেই। যোগসূত্রটা বাগাভীর। তাবারী প্রথম মত পছন্দ করেন, এখানে তিনি হাদীসটি আনেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What He Let Go Of",
+          "bn": "তিনি যা ছেড়ে দিলেন"
+        },
+        "p": [
+          {
+            "en": "Tabarra'a minh is a strong phrase, and the commentators explain it by what stopped. At-Tabari: he let him go and left off asking forgiveness for him, and he put Allah and His command before him. The Muyassar: he left him, and left asking forgiveness for him. As-Sa'di gives the spirit in which it was done: in agreement with his Lord, and out of courtesy toward Him. What came to an end was a prayer, and what ended it, as at-Tabari and as-Sa'di tell it, was loyalty to Allah.",
+            "bn": "তাবাররাআ মিনহ কথাটা জোরালো। তাফসীরকারেরা এর অর্থ করেন কী থেমে গেল তা দিয়ে। তাবারী বলেন: তিনি তাকে ছেড়ে দিলেন, তার জন্য মাগফিরাত চাওয়া বন্ধ করলেন, আর তার চেয়ে আল্লাহ ও আল্লাহর হুকুমকে আগে রাখলেন। মুয়াসসার বলে: তিনি তাকে ছাড়লেন, তার জন্য মাগফিরাত চাওয়াও ছাড়লেন। কোন মন নিয়ে তা করলেন, সা'দী সেটি বলেন: রবের সঙ্গে একমত হয়ে, তাঁর প্রতি আদব রেখে। যা শেষ হলো, তা এক দোয়া। আর তাবারী ও সা'দীর কথায়, তা শেষ করল আল্লাহর প্রতি আনুগত্য।"
+          },
+          {
+            "en": "The words of the verse are exact. It says enemy of Allah; it does not say enemy of Ibrahim, although this father had threatened him, and the threat had not ended the asking. As-Sa'di ends on what is left for the reader: follow Ibrahim (AS), and keep to his way in everything except that one word to his father, as Allah has pointed out in 60:4. In his telling, the patience and the peaceful answer stay inside the example.",
+            "bn": "আয়াতের শব্দ মাপা। বলা হয়েছে আল্লাহর শত্রু, ইবরাহীমের শত্রু বলা হয়নি, যদিও এই পিতাই তাঁকে হুমকি দিয়েছিল, আর সে হুমকিতে তাঁর চাওয়া থামেনি। পাঠকের জন্য কী থাকল, সা'দী শেষে তা বলেন: ইবরাহীম (আঃ)-কে অনুসরণ করুন, সব বিষয়ে তাঁর পথে চলুন, কেবল পিতাকে বলা ওই একটি কথা বাদে। আল্লাহ নিজেই তা ধরিয়ে দিয়েছেন ৬০:৪ আয়াতে। সা'দীর বর্ণনায় ধৈর্য আর শান্তির জবাব আদর্শের ভেতরেই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sigh Inside a Name",
+          "bn": "এক নামের ভেতরে দীর্ঘশ্বাস"
+        },
+        "p": [
+          {
+            "en": "Inna Ibrahima la-awwahun halim. At-Tabari gathers many glosses of awwah, among them: praying much (Ibn Mas'ud, 'Ubayd ibn 'Umayr), merciful (Ibn Mas'ud again, al-Hasan, Qatada), certain in faith (Ibn 'Abbas, 'Ata', 'Ikrima, Mujahid, ad-Dahhak), believing (Ibn 'Abbas, Ibn Jurayj), glorifying Allah (Sa'id ibn Jubayr) or remembering Him often ('Uqba ibn 'Amir), and sighing at the mention of the Fire (Ka'b). He prefers the first, because the word follows the mention of Ibrahim's praying for his father, and he traces it to ta'awwuh: pleading in sorrow and tender concern.",
+            "bn": "ইন্না ইবরাহীমা লাআউওয়াহুন হালীম। আউওয়াহ শব্দের অনেক অর্থ তাবারী জড়ো করেন, তার মধ্যে আছে: যিনি বেশি বেশি দোয়া করেন (ইবন মাসউদ, উবাইদ ইবন উমাইর), দয়ালু (আবার ইবন মাসউদ, হাসান, কাতাদা), দৃঢ় বিশ্বাসী (ইবন আব্বাস, আতা, ইকরিমা, মুজাহিদ, দাহহাক), মুমিন (ইবন আব্বাস, ইবন জুরাইজ), যিনি আল্লাহর তাসবীহ করেন (সাঈদ ইবন জুবাইর) বা তাঁকে বেশি স্মরণ করেন (উকবা ইবন আমির), আর আগুনের কথা উঠলে যিনি আহ্ করে ওঠেন (কা'ব)। তাঁর পছন্দ প্রথমটি, কারণ শব্দটি এসেছে পিতার জন্য ইবরাহীমের দোয়ার কথার পরেই। এর মূল তিনি ধরেন তাআউউহ: দুঃখ আর মমতা নিয়ে কাকুতি করা।"
+          },
+          {
+            "en": "Halim, forbearing, is explained from the same story. For at-Tabari it means forbearing with those who insulted him and did him harm; for al-Baghawi, one who pardons whoever reviles him. As-Sa'di says that the ignorance of the ignorant did not unsettle him, and that he did not repay an offender for his offence; his example is the peace Ibrahim gave back to his father. The two words stand together again in 11:75, with a third, munib; the reflection on 11:76 reads the two places side by side.",
+            "bn": "হালীম, মানে সহনশীল। এর ব্যাখ্যাও আসে একই কাহিনি থেকে। তাবারীর কাছে এর মানে, যারা তাঁকে গালি দিয়েছে, কষ্ট দিয়েছে, তাদের প্রতি যিনি সহনশীল। বাগাভীর কাছে, যে গালমন্দ করে তাকে যিনি মাফ করে দেন। সা'দী বলেন, মূর্খদের মূর্খতা তাঁকে অস্থির করত না, আর অপরাধীকে তিনি তার অপরাধের বদলা দিতেন না। সা'দীর উদাহরণ, পিতাকে ইবরাহীমের ফিরিয়ে দেওয়া শান্তির কথা। শব্দ দুটি আবার একসঙ্গে আছে ১১:৭৫ আয়াতে, সঙ্গে তৃতীয় একটি, মুনীব। ১১:৭৬ আয়াতের আলোচনা দুই জায়গাকে পাশাপাশি রেখে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "With a Parent in Mind",
+          "bn": "মা-বাবার কথা মনে রেখে"
+        },
+        "p": [
+          {
+            "en": "Some will read this verse thinking of a mother or father who died without sharing their faith. This page gives no ruling and passes no verdict on anyone. The verse speaks of one father, and of what became clear to a prophet; it names no one else's parent. What a son or daughter may ask after such a death is a question to take to a trusted scholar, and the rule itself belongs to 9:113. How any heart met its end, Allah knows and we do not.",
+            "bn": "কেউ কেউ এ আয়াত পড়বেন এমন মা বা বাবার কথা ভেবে, যিনি তাঁদের ঈমানের অংশীদার না হয়েই চলে গেছেন। এ লেখা কোনো মাসআলা দেয় না, কারও উপর কোনো রায়ও দেয় না। আয়াতটি বলে একজন পিতার কথা, আর যা একজন নবীর কাছে স্পষ্ট হয়েছিল তার কথা। আর কারও মা-বাবার নাম সে নেয় না। এমন মৃত্যুর পর সন্তান কী চাইতে পারে, সে প্রশ্ন নিয়ে যান কোনো নির্ভরযোগ্য আলেমের কাছে। মূল বিধানের জায়গা ৯:১১৩। কার অন্তর কোন অবস্থায় শেষ হয়েছে, তা আল্লাহ জানেন, আমরা জানি না।"
+          },
+          {
+            "en": "Nothing in the verse blames a child's love. At-Tabari notes that those who read awwah as merciful saw in it Ibrahim's tenderness toward his father, and his mercy to him and to others. The parting is told first and the tender name comes after it. The verse describes what it describes and licenses nothing against any living person or community: no contempt for a relative of another faith, no cutting off, no announcing of anyone's end. Someone who still aches for a parent will find in it a prophet praised for a heart that sighed.",
+            "bn": "সন্তানের ভালোবাসাকে এ আয়াত কোথাও দোষ দেয় না। তাবারী জানান, যাঁরা আউওয়াহ শব্দের অর্থ দয়ালু ধরেছেন, তাঁরা এতে দেখেছেন পিতার প্রতি ইবরাহীমের কোমলতা, আর পিতা ও অন্য মানুষের প্রতি তাঁর দয়া। আগে এসেছে বিচ্ছেদের কথা, কোমল নামটি এসেছে তার পরে। আয়াত যা বর্ণনা করে তা-ই বর্ণনা করে, কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না। ভিন্ন ধর্মের আত্মীয়কে তুচ্ছ করা, সম্পর্ক কেটে ফেলা, কারও পরিণাম ঘোষণা করা, কোনোটিরই না। মা-বাবার জন্য যাঁর বুক এখনো পোড়ে, তিনি এখানে পাবেন এমন এক নবীকে, যাঁর দীর্ঘশ্বাস ফেলা অন্তরের প্রশংসা করা হয়েছে।"
+          },
+          {
+            "en": "For those whose parents are living, ad-Dahhak's phrase is worth keeping: he hoped for as long as his father lived. Hope of that kind has daily work to do. It keeps a promise made to a difficult person, answers harsh words with peace, and goes on asking Allah to guide. The next verse, 9:115, turns to the believers who had prayed for their dead before the prohibition came, and to what Allah does not hold against a people until He has made it clear to them.",
+            "bn": "যাঁদের মা-বাবা বেঁচে আছেন, তাঁদের জন্য দাহহাকের কথাটা মনে রাখার মতো: পিতা যতদিন বেঁচে ছিল, তিনি আশা রেখেছিলেন। এমন আশার প্রতিদিন কিছু কাজ থাকে। কঠিন মানুষকে দেওয়া কথাও সে রাখে, কড়া কথার জবাব দেয় শান্ত কথায়, আর আল্লাহর কাছে হিদায়াত চেয়েই যায়। পরের আয়াত ৯:১১৫ ফেরে সেই মুমিনদের দিকে, যাঁরা নিষেধ আসার আগে নিজেদের মৃতদের জন্য দোয়া করেছিলেন। আর বলে, কোনো বিষয় স্পষ্ট করে দেওয়ার আগে আল্লাহ কোনো কওমকে তার জন্য ধরেন না।"
+          }
+        ]
+      }
+    ]
+  },
   "9:115": {
     "sections": [
       {
