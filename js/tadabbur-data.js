@@ -69583,6 +69583,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a true word is refused, stand beside the one who carries it. And when the same reminder reaches you from a second and a third voice, stop and listen.",
     "lessonBn": "সত্য কথা কেউ ফিরিয়ে দিলে, যিনি তা বয়ে এনেছেন তাঁর পাশে দাঁড়ান। আর একই নসিহত যখন দ্বিতীয় ও তৃতীয় মুখেও শোনেন, তখন থেমে কান দিন।"
+  },
+  "37:129-130": {
+    "reflectionEn": "His people had called him a liar. That is where their part in the account stops, and Allah has the last word on his name: good praise among people not yet born, and then peace. The greeting ends on a word that reciters have passed down in two ways. Many have heard in it the prophet himself. Others have heard those who belonged to him as well. I do not have to settle that to feel its weight. The crowd's verdict on a truthful person is loud, and it passes. What Allah leaves with a name stays. So whose verdict am I living for? And when a truthful person stands almost alone, am I near enough to be counted beside them?",
+    "reflectionBn": "তাঁর কওম তাঁকে মিথ্যাবাদী বলেছিল। কাহিনিতে তাদের কথা ওখানেই শেষ। তাঁর নাম নিয়ে শেষ কথাটা বলেন আল্লাহ: যারা তখনো জন্মায়নি তাদের মুখে সুনাম, তারপর শান্তি। সালামটি যে শব্দে গিয়ে থামে, কারিরা তা দুইভাবে পড়ে এসেছেন। অনেকে তাতে শুনেছেন নবীরই নাম। কেউ কেউ শুনেছেন তাঁর আপনজনদের কথাও। কোনটা ঠিক, তার ফয়সালা না করেও কথাটার ভার টের পাই। সত্যবাদী মানুষকে নিয়ে ভিড়ের রায় খুব চড়া গলায় শোনা যায়, তারপর মিলিয়ে যায়। আল্লাহ কোনো নামের সঙ্গে যা রেখে দেন, তা থেকে যায়। তাহলে আমি কার রায়ের জন্য বাঁচছি? আর সত্যবাদী কেউ যখন প্রায় একা দাঁড়িয়ে, আমি কি এতটা কাছে আছি যে তাঁর পাশের মানুষ বলে গোনা হব?",
+    "pointsEn": [
+      "Whose opinion of me did I work hardest for this week, and will it matter once I am gone?",
+      "Is there someone telling the truth nearly alone whom I agree with only in private?",
+      "When I say peace be upon him after a prophet's name, do I mean it as a prayer or let it pass as a habit?",
+      "What good am I ready to do even if the people around me never admit that it was good?",
+      "When learned people differ over a word, can I hear each side fairly without rushing to win?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কার চোখে ভালো হতে আমি সবচেয়ে বেশি খেটেছি? আমি চলে যাওয়ার পর সেই মতামতের কোনো দাম থাকবে কি?",
+      "এমন কেউ কি আছেন যিনি প্রায় একা সত্য বলছেন, অথচ আমি তাঁর সঙ্গে একমত হই কেবল আড়ালে?",
+      "নবীর নামের পর যখন 'আলাইহিস সালাম' বলি, তা কি মন থেকে দোয়া, নাকি মুখের অভ্যাস?",
+      "কোন ভালো কাজটা আমি করতে রাজি, আশপাশের মানুষ তাকে কোনোদিন ভালো বলে না মানলেও?",
+      "একটা শব্দ নিয়ে আলেমদের মতভেদ হলে আমি কি জেতার তাড়া ছাড়া প্রত্যেকের কথা ইনসাফের সঙ্গে শুনতে পারি?"
+    ],
+    "lessonEn": "People's verdict on a truthful person fades; the good name and the peace Allah gives remain. Live for His verdict, and stand close to those who carry the truth.",
+    "lessonBn": "সত্যবাদী মানুষকে নিয়ে লোকের রায় মুছে যায়, থেকে যায় আল্লাহর দেওয়া সুনাম আর শান্তি। তাঁর রায়ের জন্যই বাঁচুন, আর যারা সত্য বহন করে তাদের পাশে থাকুন।"
   }
 };
 

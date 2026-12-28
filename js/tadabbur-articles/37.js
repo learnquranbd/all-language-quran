@@ -9419,6 +9419,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:129-130": {
+    "sections": [
+      {
+        "h": {
+          "en": "Praise First, Then a Greeting",
+          "bn": "আগে সুনাম, পরে সালাম"
+        },
+        "p": [
+          {
+            "en": "Two short verses say what Allah left for Ilyas (AS). Wa-tarakna 'alayhi fi l-akhirin: and We left for him among later generations. Then salamun 'ala Il Yasin: peace upon Il Yasin. The first is a line this surah repeats, and its meaning is taken up in the reflections on 37:119 and 37:79. The notes on it here are a line each, and they agree. At-Tabari: We kept good praise of him among the nations after him. Ibn Kathir: beautiful praise. As-Sa'di: good praise, upon Ilyas.",
+            "bn": "আল্লাহ ইলিয়াস (আঃ)-এর জন্য কী রেখে দিলেন, ছোট দুটি আয়াতে তার কথা। ওয়া তারাকনা আলাইহি ফিল আখিরীন: আর পরবর্তীদের মাঝে আমি তাঁর জন্য রেখে দিলাম। তারপর সালামুন আলা ইল ইয়াসীন: ইল ইয়াসীনের উপর শান্তি। প্রথম বাক্যটি এ সূরায় ঘুরে ঘুরে আসে, তার অর্থের আলোচনা আছে ৩৭:১১৯ ও ৩৭:৭৯ আয়াতের ভাবনায়। এখানে তাফসীরকারেরা এক লাইন করে লিখেছেন, আর সবার কথা এক। তাবারী: তাঁর পরের জাতিগুলোর মধ্যে আমি তাঁর সুনাম বাকি রাখলাম। ইবন কাসীর: সুন্দর প্রশংসা। সা'দী: ইলিয়াসের উপর উত্তম প্রশংসা।"
+          },
+          {
+            "en": "The greeting is a refrain as well, and the reflection on 37:120 follows what salam carries and who says it. On this verse the notes are brief. At-Tabari explains it as amana, a security from Allah. Al-Muyassar calls it a greeting from Allah and praise for Ilyas. As-Sa'di names two givers: it is a greeting upon him from Allah and from His servants. What the longer notes discuss is the last word. Who is Il Yasin?",
+            "bn": "সালামের বাক্যটিও এ সূরার ধুয়া। সালাম শব্দে কী কী আছে আর কে তা বলে, ৩৭:১২০ আয়াতের ভাবনায় সে কথা এসেছে। এ আয়াতে তাফসীরগুলোর কথা সংক্ষিপ্ত। তাবারী এর অর্থ করেন আমানাহ, আল্লাহর পক্ষ থেকে নিরাপত্তা। মুয়াসসার বলে, আল্লাহর পক্ষ থেকে অভিবাদন আর ইলিয়াসের প্রশংসা। সা'দী দুই দিক থেকে আসা সালামের কথা বলেন: আল্লাহর পক্ষ থেকে, আবার তাঁর বান্দাদের পক্ষ থেকেও। লম্বা আলোচনা হয়েছে শেষ শব্দটি নিয়ে। ইল ইয়াসীন আসলে কে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Ending, Two Recitations",
+          "bn": "শেষ শব্দের দুই কিরাআত"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi sets out two recitations. Nafi' and Ibn 'Amir read Al Yasin, with the opening vowel drawn out and the lam cut off from what follows. The others read the lam silent and joined, so that the ear hears a single word, Ilyasin. At-Tabari sorts them by city: most reciters of Makkah, Basra and Kufa read the joined form, those of Madinah the separated one. On the joined side al-Qurtubi names 'Ikrima, Abu 'Amr, Hamza, al-Kisa'i and Ibn Kathir, who here is the reciter and not the commentator.",
+            "bn": "বাগাভী দুটি কিরাআতের কথা বলেন। নাফি ও ইবন আমির পড়েছেন আলে ইয়াসীন: শুরুর স্বর টেনে, আর লাম-কে পরের অংশ থেকে আলাদা করে। বাকিরা লাম সাকিন করে জুড়ে পড়েছেন, তাই কানে আসে একটাই শব্দ, ইলইয়াসীন। তাবারী ভাগ করেন শহর ধরে: মক্কা, বসরা ও কুফার বেশির ভাগ কারি জুড়ে পড়েছেন, মদীনার কারিরা আলাদা করে। জুড়ে পড়ার দলে কুরতুবী নাম নেন ইকরিমা, আবু আমর, হামযা, কিসাঈ আর ইবন কাসীরের। এই ইবন কাসীর কারি, তাফসীরকার নন।"
+          },
+          {
+            "en": "Al-Baghawi says those who cut the lam off did so because the word is written in the mushaf in two parts, and a reader can see it there: il stands apart from yasin. The joined form he calls the well-known reading. Each then raises its own question. If it is a single word, is it a name or a plural? If it is two, who is Yasin, and who are his al, his people? This reflection gives the answers with their names and does not choose between them.",
+            "bn": "বাগাভী বলেন, যাঁরা লাম আলাদা করে পড়েছেন, তাঁদের কারণ হলো মুসহাফে শব্দটি দুই ভাগে লেখা। পাঠকও তা দেখতে পান: ইল এক জায়গায়, ইয়াসীন আরেক জায়গায়। জুড়ে পড়াকে তিনি বলেন সুপরিচিত কিরাআত। এরপর প্রতিটি পাঠ নিজের প্রশ্ন তোলে। শব্দটি একটাই হলে তা কি নাম, নাকি বহুবচন? আর দুটি হলে ইয়াসীন কে, আর তাঁর 'আল', মানে তাঁর লোকজন, কারা? এ লেখায় উত্তরগুলো থাকবে যাঁর যাঁর নামসহ, কোনোটিকে বেছে নেওয়া হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ilyas Under a Longer Name",
+          "bn": "ইলিয়াস নামেরই দীর্ঘ রূপ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reports that some who read the joined form took it as the prophet's own name: he was called both Ilyas and Ilyasin, as Ibrahim is also called Ibraham. He carries the same answer from as-Suddi, who explained the word simply as Ilyas. Al-Qurtubi has it from Ibn Abi Ishaq and from as-Suhayli, who calls Ilyasin a dialect form of Ilyas. Al-Qurtubi himself writes that Ilyas (AS) is meant and the greeting falls on him, but the name is foreign.",
+            "bn": "তাবারী জানান, যাঁরা জুড়ে পড়েন তাঁদের কেউ কেউ একে নবীরই নাম ধরেছেন। তাঁকে ইলিয়াসও বলা হতো, ইলইয়াসীনও, যেমন ইবরাহীমকে ইবরাহামও বলা হয়। সুদ্দী থেকেও তিনি একই উত্তর আনেন; সুদ্দী শব্দটির ব্যাখ্যায় শুধু বলেছেন, ইলিয়াস। কুরতুবী কথাটি আনেন ইবন আবী ইসহাক থেকে, আনেন সুহাইলী থেকেও, যাঁর মতে ইলইয়াসীন হলো ইলিয়াস নামের আরেক উচ্চারণ। কুরতুবী নিজেও লেখেন: উদ্দেশ্য ইলিয়াস (আঃ), সালাম তাঁর উপরেই, তবে নামটি অনারব।"
+          },
+          {
+            "en": "Ibn Kathir shows what Arabic did with names from outside it: Isma'il becomes Isma'in in the speech of Banu Asad, Mikal is also Mika'il and Mika'in, Isra'il is also Isra'in, and all of it, he says, is acceptable. Ibn Jinni, quoted by al-Qurtubi, says the Arabs play freely with foreign names, so that Yasin, Ilyas and Ilyasin are the same thing. Ma'arif al-Qur'an explains the ending in the same way: the letters ya and nun were often added to names that were not Arabic.",
+            "bn": "বাইরের নাম আরবদের মুখে কেমন বদলাত, ইবন কাসীর তার নমুনা দেন। বনু আসাদের ভাষায় ইসমাঈল হয়ে যায় ইসমাঈন। মীকাল আবার মীকাঈল, আবার মীকাঈন। ইসরাঈল হয় ইসরাঈন। তিনি বলেন, এর সবই চলে। কুরতুবী ইবন জিন্নীর কথা তুলে ধরেন: অনারব নাম নিয়ে আরবরা ইচ্ছেমতো খেলা করে, তাই ইয়াসীন, ইলিয়াস আর ইলইয়াসীন একই জিনিস। মাআরিফুল কুরআনও শেষের অংশটা এভাবেই বোঝায়: অনারব নামের সঙ্গে ইয়া আর নূন জুড়ে দেওয়া আরবদের চেনা অভ্যাস।"
+          },
+          {
+            "en": "The Qur'an supplies an example of its own. In 23:20 a tree comes out of Tur Sayna', and in 95:2 the oath is by Tur Sinin. At-Tabari sets the two side by side and says it is a single place, named in both ways; Ibn Kathir and Ma'arif al-Qur'an use the same comparison. On this explanation, the verse does with a prophet's name what the Qur'an does elsewhere with a mountain's.",
+            "bn": "কুরআনের ভেতরেও এর নমুনা আছে। ২৩:২০ আয়াতে গাছ জন্মায় তূরে সাইনা থেকে, আর ৯৫:২ আয়াতে কসম করা হয়েছে তূরে সীনীনের। তাবারী দুটিকে পাশাপাশি রেখে বলেন, জায়গা একটাই, নাম এসেছে দুইভাবে। ইবন কাসীর আর মাআরিফুল কুরআনও একই তুলনা টানেন। এই ব্যাখ্যায় কুরআন অন্য জায়গায় পাহাড়ের নামে যা করেছে, এখানে নবীর নামে তা-ই করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name His Followers Share",
+          "bn": "অনুসারীরাও যে নামে শামিল"
+        },
+        "p": [
+          {
+            "en": "A second explanation keeps the joined form but hears a plural in it. Al-Baghawi gives it from al-Farra': what is meant is Ilyas and the believers who followed him. At-Tabari reports it from a scholar of Arabic he does not name, with a comparison: when a people's chief is al-Muhallab, they are called al-Mahaliba, and so the companions of Ilyas come in under his name. 'Ali ibn Sulayman, in al-Qurtubi, describes the same habit.",
+            "bn": "দ্বিতীয় ব্যাখ্যাটিও জুড়ে পড়ার উপর, তবে শব্দটিকে ধরে বহুবচন। বাগাভী এটি আনেন ফাররা থেকে: উদ্দেশ্য ইলিয়াস আর তাঁর অনুসারী মুমিনেরা। তাবারী কথাটি আনেন আরবি ভাষার এক পণ্ডিত থেকে, নাম বলেন না, তবে তুলনাটা দেন। কোনো গোত্রের নেতা মুহাল্লাব হলে গোটা দলকে বলা হয় মাহালিবা। তেমনি ইলিয়াসের সঙ্গীরাও তাঁর নামের ভেতরে এসে যান। কুরতুবীতে আলী ইবন সুলাইমানও একই রীতির কথা বলেন।"
+          },
+          {
+            "en": "Abu 'Ubayda, in al-Qurtubi, also hears a plural: the greeting is gathered over the prophet and the people of his house together, and he quotes a line of poetry in which the by-name of 'Abdullah ibn az-Zubayr is made plural to take in those who held to his way. Al-Mahdawi says the word is the plural of Ilyasi, a person who belongs to Ilyas, with the ending that marks belonging dropped, and that Ilyas himself is inside it.",
+            "bn": "কুরতুবীতে আবু উবাইদাও একে বহুবচন ধরেন: সালামটি নবী আর তাঁর ঘরের মানুষ সবাইকে একসঙ্গে নিয়ে। প্রমাণ হিসেবে তিনি কবিতার এক লাইন আনেন, যেখানে আবদুল্লাহ ইবন যুবাইরের উপনাম বহুবচন করা হয়েছে, যাতে তাঁর পথের লোকেরাও ধরা পড়ে। মাহদাবীর মতে শব্দটি ইলিয়াসী-র বহুবচন, মানে ইলিয়াসের লোক। সম্পর্ক বোঝানোর শেষ অক্ষরটি এখানে পড়ে গেছে। তাঁর হিসাবেও ইলিয়াস নিজে এই বহুবচনের ভেতরে আছেন।"
+          },
+          {
+            "en": "As-Suhayli answers that this is not sound, and his reason is a rule of Arabic. A personal name, once made plural, stops being definite until the article is put before it. Nobody says peace upon Zayds; people say peace upon the Zayds. Had the followers been meant, he argues, the verse would have read 'ala l-Ilyasin, with the article. So he keeps to the first explanation, a form of the name Ilyas.",
+            "bn": "সুহাইলী বলেন, এ কথা টেকে না। তাঁর যুক্তি আরবি ভাষার এক নিয়ম। কারও নাম বহুবচন করলে তা আর নির্দিষ্ট থাকে না, সামনে আলিফ-লাম বসালে তবেই আবার নির্দিষ্ট হয়। তাই 'সালামুন আলা যাইদীন' কেউ বলে না, বলে 'আলায যাইদীন'। অনুসারীরা উদ্দেশ্য হলে, তাঁর মতে, আয়াতে আলিফ-লাম থাকত। তিনি তাই প্রথম ব্যাখ্যাতেই থাকেন: এ ইলিয়াস নামেরই এক রূপ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Yasin Has a People",
+          "bn": "ইয়াসীনের আপনজন বলতে কারা"
+        },
+        "p": [
+          {
+            "en": "The separated form asks something else: who are the al of Yasin? An-Nahhas, quoted by al-Qurtubi, answers with care, adding and Allah knows best. It is as though the prophet had both names, Ilyas and Yasin, and the peace was then given to his al, the people of his religion and whoever held to his way. And since they are greeted for his sake, he is himself within the greeting. Al-Baghawi reports a shorter form of this under the words it is said: the al of Ilyas is meant.",
+            "bn": "আলাদা করে পড়লে প্রশ্নটা বদলে যায়: ইয়াসীনের 'আল' কারা? কুরতুবীতে নাহহাসের উত্তর আসে সাবধানে, সঙ্গে 'আল্লাহই ভালো জানেন' কথাটি জুড়ে। যেন নবীর নাম ছিল ইলিয়াসও, ইয়াসীনও। তারপর সালাম দেওয়া হলো তাঁর আল-কে, অর্থাৎ তাঁর দ্বীনের মানুষ আর তাঁর পথের অনুসারীদের। আর যেহেতু তাঁর খাতিরেই তাদের সালাম, তিনি নিজেও সেই সালামের ভেতরে। বাগাভী 'বলা হয়েছে' বলে এরই ছোট এক রূপ আনেন: উদ্দেশ্য ইলিয়াসের আল।"
+          },
+          {
+            "en": "An-Nahhas supports this with two uses of the word al. The Prophet ﷺ prayed for the al of Abu Awfa; al-Bukhari records it (1497), and the wording is in the reflection on 9:103. And 40:46 says: make the al of Fir'awn enter the severest punishment. An-Nahhas brings both to show that when a group is named through a man, the man is included with them. The narration is not about this verse; he cites it for how a word is used.",
+            "bn": "এর পক্ষে নাহহাস আল শব্দের দুটি ব্যবহার দেখান। নবী ﷺ আবু আওফার আল-এর জন্য দোয়া করেছিলেন। বুখারী তা বর্ণনা করেছেন (1497), আর তার ভাষ্য আছে ৯:১০৩ আয়াতের ভাবনায়। আবার ৪০:৪৬ আয়াতে আছে, ফিরআউনের আল-কে কঠিনতম আযাবে ঢোকাও। দুটি দিয়ে নাহহাস দেখাতে চান, কারও নাম ধরে তাঁর দলের কথা বলা হলে মানুষটি নিজেও তাতে থাকেন। হাদিসটি এ আয়াত নিয়ে নয়, তিনি এনেছেন শুধু শব্দের ব্যবহার বোঝাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Another Yasin, and the Replies",
+          "bn": "অন্য এক ইয়াসীন, আর জবাব"
+        },
+        "p": [
+          {
+            "en": "Another explanation of Al Yasin looks beyond the story of Ilyas (AS): it takes the words to mean the family of Muhammad ﷺ. At-Tabari says some who recited the Madinan way explained it so. Ibn Kathir gives it as the sense of that recitation, without comment. Al-Baghawi has it under the words it is said. As-Suhayli, in al-Qurtubi, reports it from some who spoke on the meanings of the Qur'an, and says they leaned on a view that Ya Sin, the opening of 36:1, is an address to Muhammad ﷺ.",
+            "bn": "আলে ইয়াসীনের আরেকটি ব্যাখ্যা ইলিয়াস (আঃ)-এর কাহিনির বাইরে তাকায়। তাতে কথাটির অর্থ মুহাম্মাদ ﷺ-এর পরিবার। তাবারী বলেন, মদীনার কিরাআতে যাঁরা পড়তেন তাঁদের কেউ কেউ এমন ব্যাখ্যা করতেন। ইবন কাসীর সেই কিরাআতের অর্থ হিসেবে এটি লেখেন, মন্তব্য করেন না। বাগাভী আনেন 'বলা হয়েছে' বলে। কুরতুবীতে সুহাইলী এটি আনেন কুরআনের অর্থ নিয়ে যাঁরা কথা বলেছেন তাঁদের কারও কারও থেকে। তিনি জানান, তাঁরা ভর করেছেন আরেকটি মতের উপর: ৩৬:১ আয়াতের ইয়াসীন মুহাম্মাদ ﷺ-কে সম্বোধন।"
+          },
+          {
+            "en": "Al-Baghawi calls the explanation unlikely, ba'id, since the Prophet ﷺ has not been mentioned before it. As-Suhayli rejects it on several grounds. The greeting belongs to the prophet whose story is being told, as with Nuh, Ibrahim, Musa and Harun (AS). Ya Sin is a pair of separate letters, like Ha Mim. It is absent when the Prophet ﷺ speaks of having five names, a narration in al-Bukhari (3532) noted at 61:6. And a name being called would end in the vowel heard on Yusuf in 12:46. So for him the greeting falls on Ilyas (AS).",
+            "bn": "এর জবাবও আছে। বাগাভী ব্যাখ্যাটিকে বলেন বাঈদ, মানে দূরবর্তী, কারণ এর আগে নবী ﷺ-এর উল্লেখ আসেনি। সুহাইলী কয়েকটি যুক্তিতে এটি মানেন না। যাঁর কাহিনি চলছে সালাম তাঁরই, যেমন নূহ, ইবরাহীম, মূসা ও হারূন (আঃ)-এর বেলায়। ইয়াসীন হা-মীমের মতোই আলাদা আলাদা হরফ। নবী ﷺ যেখানে নিজের পাঁচটি নাম থাকার কথা বলেন, সেখানে এটি নেই; বুখারীর সেই বর্ণনার (3532) কথা ৬১:৬ আয়াতের ভাবনায় আছে। আর নাম ধরে ডাকা হলে শেষে সেই স্বর থাকত, যা ১২:৪৬ আয়াতে ইউসুফ নামে শোনা যায়। তাই তাঁর মতে সালাম ইলিয়াস (আঃ)-এর উপরেই।"
+          },
+          {
+            "en": "The explanation and the replies stand here as the sources give them. At-Tabari, who reports the explanation, prefers a different answer, and his reasons come in the next section. It helps to keep the size of the question in view: whom a single word in a single verse refers to. None of the answers, and none of the objections, is a statement about any group living today. The verse gives no one a claim over others, and no one a charge against them.",
+            "bn": "ব্যাখ্যা আর জবাব, দুটোই এখানে রইল উৎসে যেমন আছে তেমন। তাবারী ব্যাখ্যাটির কথা জানান, তবে নিজে পছন্দ করেন অন্য উত্তর। তাঁর যুক্তি আসছে পরের অংশে। প্রশ্নটা কত বড়, সেটাও মাথায় রাখা ভালো: একটিমাত্র আয়াতের একটিমাত্র শব্দে কার কথা বলা হচ্ছে, এটুকুই। এসব উত্তর বা আপত্তির কোনোটিই আজকের কোনো দল বা গোষ্ঠী নিয়ে কথা নয়। আয়াতটি কাউকে অন্যের উপর দাবি তোলার সুযোগ দেয় না, কারও বিরুদ্ধে অভিযোগ তোলারও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Surah's Pattern Proves",
+          "bn": "সূরার ধারা কতটুকু প্রমাণ করে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does choose. He prefers the joined form, as the name of Ilyas, and his main reason is the surah itself. Wherever a prophet's account in it closes with peace, the peace is on the prophet and not on his family: Nuh at 37:79, Ibrahim at 37:109, Musa and Harun at 37:120. So, he reasons, it should be here. Al-Qurtubi, through an-Nahhas, reports the same argument from Abu 'Ubayd: no other prophet in the surah is greeted through his al. An-Nahhas traces its origin to Abu 'Amr.",
+            "bn": "তাবারী কিন্তু একটি মত বেছে নেন। তাঁর পছন্দ জুড়ে পড়া, আর অর্থ ইলিয়াসেরই নাম। প্রধান যুক্তিটা তিনি নেন সূরা থেকেই। এ সূরায় যে নবীর কাহিনি সালাম দিয়ে শেষ হয়েছে, সালাম পড়েছে নবীর উপর, তাঁর পরিবারের উপর নয়: ৩৭:৭৯ আয়াতে নূহ, ৩৭:১০৯ আয়াতে ইবরাহীম, ৩৭:১২০ আয়াতে মূসা ও হারূন। এখানেও তা-ই হওয়ার কথা। কুরতুবী নাহহাসের সূত্রে একই যুক্তি আনেন আবু উবাইদ থেকে: এ সূরায় আর কোনো নবীকে তাঁর আল-এর মাধ্যমে সালাম দেওয়া হয়নি। নাহহাস বলেন, যুক্তিটির গোড়া আবু আমর।"
+          },
+          {
+            "en": "An-Nahhas is not persuaded that this settles it. The argument is not binding, he says, because peace given to a man's people for his sake is peace on the man. Yet to say that the prophet's name was Ilyasin also needs evidence and a transmitted report. Then comes a plain admission, that a difficulty has entered the matter. A reader can learn from that candour as much as from an answer.",
+            "bn": "নাহহাসের কাছে এতে ফয়সালা হয়ে যায় না। তিনি বলেন, যুক্তিটি মানতে বাধ্য করে না, কারণ কারও খাতিরে তাঁর লোকদের সালাম দিলে তা তাঁকেও দেওয়া হয়। অন্য দিকটাকেও তিনি ছাড় দেন না: নবীর নাম ইলইয়াসীন ছিল বলতে হলে দলিল লাগবে, বর্ণনা লাগবে। তারপর সোজা স্বীকারোক্তি, বিষয়টিতে জটিলতা এসে গেছে। একটা উত্তর থেকে পাঠক যতটা শেখেন, এই সততা থেকেও ততটাই শেখার আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Answers, Side by Side",
+          "bn": "পাশাপাশি রাখা কয়েকটি উত্তর"
+        },
+        "p": [
+          {
+            "en": "Set side by side, the answers part over one question: whom does the peace reach? If the word is the prophet's name, it is his. If it is a plural, it is his and his followers'. If Al Yasin is his own people, an-Nahhas counts him among them. If it is the family of Muhammad ﷺ, the peace is on them. Each answer has scholars who gave it, and each has met an objection. This reflection reports them and does not choose.",
+            "bn": "পাশাপাশি রাখলে দেখা যায়, উত্তরগুলো আলাদা হয় একটি প্রশ্নে: সালামটি কার কাছে পৌঁছায়? শব্দটি নবীর নাম হলে সালাম তাঁর। বহুবচন হলে তাঁর আর তাঁর অনুসারীদের। আলে ইয়াসীন তাঁর নিজের লোকজন হলে নাহহাস তাঁকেও তাদের মধ্যে গোনেন। আর মুহাম্মাদ ﷺ-এর পরিবার হলে সালাম তাঁদের উপর। প্রতিটি উত্তরের পক্ষে আলেম আছেন, আবার প্রতিটির সামনে আপত্তিও এসেছে। এ লেখা সেগুলো শুধু জানায়, বেছে নেয় না।"
+          },
+          {
+            "en": "None of the commentaries read here gives an occasion of revelation for these two verses, or a hadith that explains them. The people who denied Ilyas (AS) belong to the account at 37:123, 37:125 and 37:127, in their own time. These verses describe what the text describes, a good name and a peace given to a messenger, and they license nothing against any living person or community.",
+            "bn": "এ দুই আয়াতের নাযিলের কোনো উপলক্ষ, বা এর ব্যাখ্যায় কোনো হাদিস, এখানে পড়া তাফসীরগুলোতে নেই। যারা ইলিয়াস (আঃ)-কে মিথ্যাবাদী বলেছিল, তাদের কথা আছে ৩৭:১২৩, ৩৭:১২৫ ও ৩৭:১২৭ আয়াতের আলোচনায়, তারা তাদের সময়ের মানুষ। এ দুই আয়াতে যা আছে তা-ই বলা হয়েছে: একজন রাসূলকে দেওয়া সুনাম আর শান্তি। আজকের কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এতে নেই।"
+          },
+          {
+            "en": "For a reader the greeting is easier than its grammar. As-Sa'di says it comes from Allah and from His servants, so whoever recites the verse and means it has joined in. And if those are right who hear the followers in the word, then people whose names we do not have are being wished peace, because they stood with a man his people had denied. It leaves me asking where I would have been standing.",
+            "bn": "ব্যাকরণ যত কঠিনই হোক, সালামটা পাঠকের জন্য সহজ। সা'দী বলেন, এ সালাম আল্লাহর পক্ষ থেকে, তাঁর বান্দাদের পক্ষ থেকেও। তাই যে মন থেকে আয়াতটি পড়ে, সে-ও এতে শরিক হয়ে যায়। আর যাঁরা এ শব্দে অনুসারীদেরও শুনতে পান, তাঁদের কথা ঠিক হলে শান্তির দোয়া যাচ্ছে এমন মানুষদের কাছেও, যাদের নাম আমাদের জানা নেই। কওম যাঁকে মিথ্যাবাদী বলেছিল, তারা তাঁর পাশে দাঁড়িয়েছিল। শুধু প্রশ্নটা থেকে যায়: সেদিন আমি কোথায় দাঁড়াতাম?"
+          }
+        ]
+      }
+    ]
+  },
   "37:131": {
     "sections": [
       {
