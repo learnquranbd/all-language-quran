@@ -9260,7 +9260,7 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "The people beside the two mountain-walls could barely follow speech, as the previous verse says (18:93). al-Baghawi records that an interpreter spoke on their behalf, citing Ibn Mas'ud's reading, 'those below them said, O Dhul-Qarnayn.' al-Qurtubi identifies the speakers as a righteous nation of humankind. However their words reached him, they addressed him by the very title the Qur'an uses and set out a single, concrete fear.",
+            "en": "The people beside the two mountain-walls could barely follow speech, as the previous verse says (18:93). Al-Baghawi records that an interpreter spoke on their behalf, citing Ibn Mas'ud's reading, 'those below them said, O Dhul-Qarnayn.' Al-Qurtubi identifies the speakers as a righteous nation of humankind. However their words reached him, they addressed him by the very title the Qur'an uses and set out a single, concrete fear.",
             "bn": "আগের আয়াতে বলা হয়েছে, দুই পাহাড়ের মাঝের এই জাতি কথাবার্তা তেমন বুঝত না (১৮:৯৩)। বাগভী বলেন, তাদের হয়ে একজন দোভাষী কথা বলেছিল, আর দলিল হিসেবে আনেন ইবন মাসঊদের কিরাআত: ‘তাদের নিচের লোকেরা বলল, হে যুলকারনায়ন।’ কুরতুবীর মতে যারা কথা বলছিল তারা ছিল মানুষের এক সৎ জাতি। কথা যেভাবেই তাঁর কাছে পৌঁছে থাকুক, তারা তাঁকে ডাকল কুরআনের দেওয়া সেই উপাধিতেই আর সামনে রাখল একটিমাত্র সুনির্দিষ্ট ভয়।"
           },
           {
@@ -9268,7 +9268,7 @@ Object.assign(TADABBUR_ARTICLES, {
             "bn": "তাদের কথা আরজি, বিলাপ নয়। তারা ক্ষতিটা সোজা করে বলে দেয়, ইয়াজূজ ও মাজূজ পৃথিবীতে বিপর্যয় ছড়াচ্ছে, আর তারপর সমাধানও পেশ করে: তাদের ও হামলাকারীদের মাঝে একটা বাঁধ। তারা তাঁকে তাদের হয়ে যুদ্ধ করতে বা তাদের শাসন করতে বলে না। তারা চায় একটা প্রাচীর, স্থায়ী এক আড়াল, আর নিজেদের সম্পদ থেকে তার দাম দিতে চায়। আবেদনটা মাপা, বাস্তব আর নিজেদের সীমা সম্পর্কে সচেতন।"
           },
           {
-            "en": "al-Qurtubi notes that the appeal opens with courteous address, 'O Dhul-Qarnayn,' the manners of someone asking a favour rather than demanding a right. These people had watched this ruler pass through the earth and judged, rightly, that here was a man able to do what they could not. Their instinct was sound: bring the right need to the right person, and ask well.",
+            "en": "Al-Qurtubi notes that the appeal opens with courteous address, 'O Dhul-Qarnayn,' the manners of someone asking a favour rather than demanding a right. These people had watched this ruler pass through the earth and judged, rightly, that here was a man able to do what they could not. Their instinct was sound: bring the right need to the right person, and ask well.",
             "bn": "কুরতুবী বলেন, আবেদনটা শুরু হয় ভদ্র সম্বোধনে, ‘হে যুলকারনায়ন’। এ হলো অনুগ্রহ চাওয়ার আদব, অধিকার দাবি করার ভঙ্গি নয়। এই মানুষগুলো শাসকটিকে পৃথিবীজুড়ে চলতে দেখেছিল, আর ঠিকই বুঝেছিল, ইনি এমন কাজ পারেন, যা তারা নিজেরা পারে না। তাদের ভাবনা ঠিকই ছিল: সঠিক প্রয়োজন নিয়ে সঠিক মানুষের কাছে যাওয়া, আর সুন্দর করে চাওয়া।"
           }
         ]
@@ -9280,11 +9280,11 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "The verse names Gog and Magog but does not describe them; the commentators supply only what the sound sources allow. They are a human people, the progeny of Adam. al-Qurtubi cites a report from Abu Hurayrah that Nuh (AS) had sons, Sam, Ham and Yafith, and that Gog and Magog descend from the line of Yafith, as others do; al-Baghawi and the historians say the same. Ma'arif adds that the Qur'an's own words make all humankind after the Flood the progeny of Nuh (37:77).",
+            "en": "The verse names Gog and Magog but does not describe them; the commentators supply only what the sound sources allow. They are a human people, the progeny of Adam. Al-Qurtubi cites a report from Abu Hurayrah that Nuh (AS) had sons, Sam, Ham and Yafith, and that Gog and Magog descend from the line of Yafith, as others do; al-Baghawi and the historians say the same. Ma'arif adds that the Qur'an's own words make all humankind after the Flood the progeny of Nuh (37:77).",
             "bn": "আয়াত ইয়াজূজ ও মাজূজের নাম নেয়, কিন্তু তাদের বর্ণনা দেয় না; তাফসিরকারেরা কেবল ততটুকু জোগান দেন যতটুকু নির্ভরযোগ্য সূত্র অনুমোদন করে। তারা মানুষেরই এক জাতি, আদম (আঃ)-এর বংশধর। কুরতুবী আবু হুরায়রা থেকে বর্ণনা আনেন যে নূহ (আঃ)-এর ছেলে ছিল সাম, হাম ও ইয়াফিস, আর ইয়াজূজ ও মাজূজ নেমে এসেছে ইয়াফিসের ধারা থেকে, যেমন আরও অনেকে। বাগভী ও ঐতিহাসিকেরাও একই কথা বলেন। মাআরিফ যোগ করে, কুরআনের নিজের কথাই প্লাবনের পরের সব মানুষকে নূহ (আঃ)-এর বংশধর বানিয়ে দেয় (৩৭:৭৭)।"
           },
           {
-            "en": "al-Qurtubi records, then rejects, a stranger report. Ka'b said they sprang from soil mingled with a discharge of Adam, so that they are kin to us through the father alone. al-Qurtubi answers that the prophets have no such discharge, and that Gog and Magog are simply of the line of Yafith, as Muqatil and others held. It is worth keeping the exchange, because it shows the early commentators sifting their own material and setting aside what would not stand.",
+            "en": "Al-Qurtubi records, then rejects, a stranger report. Ka'b said they sprang from soil mingled with a discharge of Adam, so that they are kin to us through the father alone. Al-Qurtubi answers that the prophets have no such discharge, and that Gog and Magog are simply of the line of Yafith, as Muqatil and others held. It is worth keeping the exchange, because it shows the early commentators sifting their own material and setting aside what would not stand.",
             "bn": "কুরতুবী একটি অদ্ভুত বর্ণনা তুলে ধরেন, আর তারপর তা বাতিল করেন। কাব বলেছিলেন, আদম (আঃ)-এর এক স্খলনের সঙ্গে মাটি মিশে তারা জন্ম নেয়, তাই তারা কেবল বাবার দিক থেকে আমাদের আত্মীয়। কুরতুবী জবাব দেন, নবীদের এমন স্খলন হয় না, আর ইয়াজূজ ও মাজূজ কেবল ইয়াফিসের ধারার লোক, যেমন মুকাতিল ও অন্যরা বলেছেন। এই আলোচনাটা রাখা দরকার, কারণ তা দেখায় আদি তাফসিরকারেরা নিজেদের উপাদান যাচাই করে যা টেকে না তা সরিয়ে রাখতেন।"
           },
           {
@@ -9300,11 +9300,11 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "The people call Gog and Magog 'corrupters in the land,' and the commentators differ over what the corruption was. as-Sa'di reads it as killing, the seizing of wealth and the like. al-Muyassar glosses it as the ruin of crops and offspring. al-Baghawi transmits from al-Kalbi that they would come out each spring, eat every green thing, carry off everything dry into their own country, and that the neighbouring people met from them severe harm and killing.",
+            "en": "The people call Gog and Magog 'corrupters in the land,' and the commentators differ over what the corruption was. As-Sa'di reads it as killing, the seizing of wealth and the like. Al-Muyassar glosses it as the ruin of crops and offspring. Al-Baghawi transmits from al-Kalbi that they would come out each spring, eat every green thing, carry off everything dry into their own country, and that the neighbouring people met from them severe harm and killing.",
             "bn": "লোকেরা ইয়াজূজ ও মাজূজকে বলেছে ‘পৃথিবীতে বিপর্যয় সৃষ্টিকারী’, তবে বিপর্যয়টা আসলে কী ছিল, তা নিয়ে তাফসিরকারদের মত আলাদা। সাদীর মতে তা হলো হত্যা, সম্পদ লুট আর এ জাতীয় কাজ। মুয়াসসার বলে, ফসল আর বংশ ধ্বংস করা। বাগভী কালবি থেকে বর্ণনা করেন, তারা প্রতি বসন্তে বেরিয়ে আসত, সবুজ যা পেত খেয়ে ফেলত, শুকনো যা পেত নিজেদের দেশে নিয়ে যেত, আর প্রতিবেশী জাতি তাদের হাতে ভয়ানক ক্ষতি আর হত্যার শিকার হতো।"
           },
           {
-            "en": "al-Qurtubi widens the range further. Sa'id ibn Abd al-Aziz held that their corruption was the devouring of human beings; another group held it was not yet present but expected, that they would corrupt the land at their emergence, so the people sought to guard against it before it fell. al-Qurtubi lays these views side by side without deciding between them, and closes with the scholar's habit, 'and Allah knows best.'",
+            "en": "Al-Qurtubi widens the range further. Sa'id ibn Abd al-Aziz held that their corruption was the devouring of human beings; another group held it was not yet present but expected, that they would corrupt the land at their emergence, so the people sought to guard against it before it fell. Al-Qurtubi lays these views side by side without deciding between them, and closes with the scholar's habit, 'and Allah knows best.'",
             "bn": "কুরতুবী পরিসরটা আরও বাড়ান। সাঈদ ইবন আবদুল আজিজের মত ছিল, তাদের বিপর্যয় ছিল মানুষ খেয়ে ফেলা; আরেক দল বলেন, তা তখনো ঘটেনি বরং আশঙ্কার বিষয় ছিল, বেরিয়ে এলে তারা পৃথিবীতে বিপর্যয় ছড়াবে, তাই লোকেরা তা নেমে আসার আগেই বাঁচার পথ খুঁজেছিল। কুরতুবী মতগুলো পাশাপাশি রাখেন, কোনোটির পক্ষে রায় না দিয়ে, আর শেষ করেন আলিমদের অভ্যাস অনুযায়ী, ‘আল্লাহই ভালো জানেন।’"
           },
           {
@@ -9320,7 +9320,7 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "A single sound narration bears directly on who these people are. al-Bukhari records from Abu Sa'id al-Khudri, and Muslim reports its like, that on the Day of Resurrection Allah will tell Adam to send forth the people of the Fire; of every thousand, the crushing majority are sent, and the Prophet said, 'from you but a lone soul, and from Gog and Magog a thousand.' The report is Bukhari's own, and sound.",
+            "en": "A single sound narration bears directly on who these people are. Al-Bukhari records from Abu Sa'id al-Khudri, and Muslim reports its like, that on the Day of Resurrection Allah will tell Adam to send forth the people of the Fire; of every thousand, the crushing majority are sent, and the Prophet said, 'from you but a lone soul, and from Gog and Magog a thousand.' The report is Bukhari's own, and sound.",
             "bn": "একটি সহিহ বর্ণনা সরাসরি বলে দেয় এই জাতি আসলে কারা। বুখারী আবু সাঈদ খুদরি থেকে বর্ণনা করেন, আর মুসলিমও তার অনুরূপ আনেন, কিয়ামতের দিন আল্লাহ আদম (আঃ)-কে বলবেন জাহান্নামের দল বের করে দিতে; প্রতি হাজারে বিপুল সংখ্যাগরিষ্ঠ অংশ পাঠানো হবে, আর নবী ﷺ বলেছেন, ‘তোমাদের থেকে কেবল একটি প্রাণ, আর ইয়াজূজ ও মাজূজ থেকে হাজার।’ বর্ণনাটি খোদ বুখারীর, আর সহিহ।"
           },
           {
@@ -9344,11 +9344,11 @@ Object.assign(TADABBUR_ARTICLES, {
             "bn": "লোকেরা এক ‘খরজ’ দেওয়ার প্রস্তাব করে। ইবন জুরাইজ থেকে আতা হয়ে ইবন আব্বাসের সূত্রে ইবন কাসীর শব্দটির অর্থ বলেন বড় পারিশ্রমিক: তারা নিজেদের মধ্যে চাঁদা তুলে তাঁকে দিতে চেয়েছিল, যাতে তিনি তাদের আর ইয়াজূজ-মাজূজের মাঝে একটা বাঁধ গড়ে দেন। প্রস্তাবটা তাদের নিজেদের থেকেই এসেছিল, আর এসেছিল সবার পক্ষ থেকে: গোটা এক জনগোষ্ঠী নিজেদের সম্পদ এক করে নিজেদের নিরাপত্তা কিনতে চাইছে।"
           },
           {
-            "en": "The word itself carries a fine distinction. al-Baghawi and al-Qurtubi note the reading 'kharaj' beside 'kharj,' and record Abu Amr's difference: kharj is what you give of your own accord, kharaj what is imposed on you; al-Azhari glosses kharaj as a levy, tribute or tax. Whichever reading is taken, the people are offering payment from their own wealth for a service to be rendered, a lawful transaction and not a bribe to bend a ruler.",
+            "en": "The word itself carries a fine distinction. Al-Baghawi and al-Qurtubi note the reading 'kharaj' beside 'kharj,' and record Abu Amr's difference: kharj is what you give of your own accord, kharaj what is imposed on you; al-Azhari glosses kharaj as a levy, tribute or tax. Whichever reading is taken, the people are offering payment from their own wealth for a service to be rendered, a lawful transaction and not a bribe to bend a ruler.",
             "bn": "শব্দটার ভেতরেই একটা সূক্ষ্ম পার্থক্য আছে। বাগভী ও কুরতুবী ‘খরজ’-এর পাশাপাশি ‘খারাজ’ কিরাআতের কথাও বলেন, আর আবু আমরের করা পার্থক্যটা তুলে ধরেন: খরজ হলো যা মানুষ নিজের ইচ্ছায় দেয়, আর খারাজ হলো যা তার ওপর চাপিয়ে দেওয়া হয়। আজহারি খারাজের অর্থ বলেন কর, রাজস্ব বা খাজনা। যে কিরাআতই ধরা হোক, লোকেরা নিজেদের সম্পদ থেকে একটা কাজের বিনিময়ে দাম দিতে চাইছে। এটা বৈধ লেনদেন, শাসককে বাঁকানোর জন্য ঘুষ নয়।"
           },
           {
-            "en": "as-Sa'di reads the offer as a quiet confession. By proposing to pay, the people admitted that they could not raise the barrier themselves, and recognised that this ruler could; so they set out the reason that drove them, the corruption in the land, and offered him wages to act. Their request is humble, exact, and honest about its own limits.",
+            "en": "As-Sa'di reads the offer as a quiet confession. By proposing to pay, the people admitted that they could not raise the barrier themselves, and recognised that this ruler could; so they set out the reason that drove them, the corruption in the land, and offered him wages to act. Their request is humble, exact, and honest about its own limits.",
             "bn": "সাদী এই প্রস্তাবকে পড়েন এক নীরব স্বীকারোক্তি হিসেবে। দাম দিতে চেয়ে লোকেরা মেনে নিল যে বাঁধটা তারা নিজেরা গড়তে পারবে না, আর বুঝল এই শাসক তা পারেন; তাই তারা যে কারণ তাদের তাড়িয়ে এনেছে তা খুলে বলল, পৃথিবীতে ছড়ানো বিপর্যয়, আর কাজটা করার জন্য তাঁকে পারিশ্রমিক সাধল। তাদের আবেদন বিনয়ী, মেপে বলা, আর নিজের সীমা নিয়ে সৎ।"
           }
         ]
@@ -9360,11 +9360,11 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "The request reaches a particular kind of ruler, and the next verse (18:95) records his answer; here we stay with what the appeal itself assumes. as-Sa'di describes Dhul-Qarnayn as a man neither greedy nor covetous of the world, and not a man to neglect the welfare of those under his hand. His aim was reform. The people, in choosing him, had read that character correctly.",
+            "en": "The request reaches a particular kind of ruler, and the next verse (18:95) records his answer; here we stay with what the appeal itself assumes. As-Sa'di describes Dhul-Qarnayn as a man neither greedy nor covetous of the world, and not a man to neglect the welfare of those under his hand. His aim was reform. The people, in choosing him, had read that character correctly.",
             "bn": "আবেদনটা পৌঁছায় বিশেষ ধরনের এক শাসকের কাছে, আর তাঁর জবাব আছে পরের আয়াতে (১৮:৯৫)। এখানে আমরা শুধু দেখব, আবেদনের ভেতরেই কী ধরে নেওয়া হয়েছে। সাদী যুলকারনায়নের পরিচয় দেন এভাবে: তিনি লোভী নন, দুনিয়ার প্রতি লালায়িতও নন, আর নিজের অধীন মানুষের কল্যাণে উদাসীন থাকার মানুষও নন। তাঁর লক্ষ্য ছিল সংশোধন। লোকেরা তাঁকে বেছে নিয়ে তাঁর এই চরিত্র ঠিকই চিনেছিল।"
           },
           {
-            "en": "Ibn Kathir notes that he would answer them with kindness, righteousness and good intention. as-Sa'di supplies the ground of it: what his Lord had established him in was better for him than any tribute they could gather, and he thanked his Lord for that empowerment and ability. The strength a just ruler leans on is a trust he holds, not a prize he puts up for sale.",
+            "en": "Ibn Kathir notes that he would answer them with kindness, righteousness and good intention. As-Sa'di supplies the ground of it: what his Lord had established him in was better for him than any tribute they could gather, and he thanked his Lord for that empowerment and ability. The strength a just ruler leans on is a trust he holds, not a prize he puts up for sale.",
             "bn": "ইবন কাসীর বলেন, তিনি তাদের জবাব দিতেন দয়া, সততা আর সৎ নিয়ত নিয়ে। সাদী তার ভিত্তিটা জোগান দেন: তাঁর রব তাঁকে যে সামর্থ্যে প্রতিষ্ঠিত করেছেন তা তাদের জড়ো করা যেকোনো করের চেয়ে তাঁর জন্য উত্তম, আর সেই ক্ষমতা ও সামর্থ্যের জন্য তিনি রবের শুকরিয়া আদায় করেছিলেন। ন্যায়পরায়ণ শাসক যে শক্তির ওপর ভর করেন, তা এক আমানত যা তিনি বহন করেন, বিক্রির জন্য তোলা কোনো পণ্য নয়।"
           },
           {

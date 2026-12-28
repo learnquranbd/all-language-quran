@@ -1072,15 +1072,15 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "The sentence just before this one has the deniers of Quraysh telling the believers, follow our way and we will carry your sins (29:12 and 29:13). at-Tabari reads what comes next as both a warning to them and a comfort to the Prophet: do not let their rejection grieve you, for I once gave Noah's people a long rope and still their end was ruin. Ma'arif al-Qur'an sees the same purpose, that the stories of earlier messengers were set down to steady the Prophet and the believers under a harassment that was nothing new.",
+            "en": "The sentence just before this one has the deniers of Quraysh telling the believers, follow our way and we will carry your sins (29:12 and 29:13). At-Tabari reads what comes next as both a warning to them and a comfort to the Prophet: do not let their rejection grieve you, for I once gave Noah's people a long rope and still their end was ruin. Ma'arif al-Qur'an sees the same purpose, that the stories of earlier messengers were set down to steady the Prophet and the believers under a harassment that was nothing new.",
             "bn": "ঠিক আগের আয়াতেই কুরাইশের অস্বীকারকারীরা মু'মিনদের বলছে, আমাদের পথে চল, তোমাদের গুনাহ আমরা বয়ে নেব (২৯:১২ ও ২৯:১৩)। তাবারী এর পরের কথাকে পড়েন দুইভাবে, তাদের জন্য হুঁশিয়ারি আর নবী ﷺ-এর জন্য সান্ত্বনা। যেন বলা হচ্ছে, এদের অস্বীকার আপনাকে যেন কষ্ট না দেয়, কারণ নূহ (আঃ)-এর সম্প্রদায়কে আমি দীর্ঘ ঢিল দিয়েছিলাম, তবু তাদের পরিণতি হয়েছিল ধ্বংস। মাআরিফুল কুরআন একই উদ্দেশ্য দেখে, আগের নবীদের কাহিনি এখানে এসেছে নবী ﷺ আর মু'মিনদের অন্তর শক্ত রাখতে, কারণ এই উৎপীড়ন নতুন কিছু নয়।"
           },
           {
-            "en": "al-Qurtubi asks why Noah of all the prophets, and answers that he was the first messenger sent to the people of the earth, and that no prophet ever suffered from his people what Noah suffered. He cites a report from Anas that the Prophet named Noah the first messenger sent. So the surah reaches back past every later struggle to the longest and loneliest mission of them all, and lays it beside the Prophet's own trial.",
+            "en": "Al-Qurtubi asks why Noah of all the prophets, and answers that he was the first messenger sent to the people of the earth, and that no prophet ever suffered from his people what Noah suffered. He cites a report from Anas that the Prophet named Noah the first messenger sent. So the surah reaches back past every later struggle to the longest and loneliest mission of them all, and lays it beside the Prophet's own trial.",
             "bn": "কুরতুবী প্রশ্ন তোলেন, এত নবী থাকতে নূহ (আঃ) কেন? জবাবে বলেন, তিনিই ছিলেন পৃথিবীবাসীর কাছে পাঠানো প্রথম রাসূল, আর নিজের সম্প্রদায়ের হাতে নূহ (আঃ) যত কষ্ট পেয়েছেন, অন্য কোনো নবী তত কষ্ট পাননি। তিনি আনাস থেকে একটি বর্ণনা আনেন যে, নবী ﷺ নূহ (আঃ)-কে প্রথম প্রেরিত রাসূল বলেছেন। তাই সূরাটি পরের সব সংগ্রাম পেরিয়ে ফিরে যায় সবচেয়ে দীর্ঘ আর সবচেয়ে নিঃসঙ্গ দাওয়াতের কাছে, আর সেটিকে রাখে নবী ﷺ-এর নিজের পরীক্ষার পাশে।"
           },
           {
-            "en": "at-Tabari sets the comfort in a balance. God may grant the deniers a long respite, he says, drawing it out as He did for Noah's people, yet their affair ends in ruin, while the Prophet and those with him end in triumph and in rescue from what befalls the deniers. Ibn Kathir reads the same promise into the verse: know that God will aid you and make you prevail, and will humble and bring low your enemies. The Noah story is told to a man under pressure as a map of how such pressure ends.",
+            "en": "At-Tabari sets the comfort in a balance. God may grant the deniers a long respite, he says, drawing it out as He did for Noah's people, yet their affair ends in ruin, while the Prophet and those with him end in triumph and in rescue from what befalls the deniers. Ibn Kathir reads the same promise into the verse: know that God will aid you and make you prevail, and will humble and bring low your enemies. The Noah story is told to a man under pressure as a map of how such pressure ends.",
             "bn": "তাবারী সান্ত্বনাটিকে দুই পাল্লায় রেখে দেখান। তিনি বলেন, আল্লাহ অস্বীকারকারীদের লম্বা অবকাশ দিতে পারেন, যেমন দিয়েছিলেন নূহ (আঃ)-এর সম্প্রদায়কে; তবু তাদের শেষ পরিণাম ধ্বংস। আর নবী ﷺ ও তাঁর সঙ্গীদের পরিণাম বিজয়, আর অস্বীকারকারীদের ওপর নেমে আসা আজাব থেকে মুক্তি। ইবন কাসীরও আয়াতে একই প্রতিশ্রুতি দেখেন: জেনে রাখুন, আল্লাহ আপনাকে সাহায্য করবেন, বিজয়ী করবেন, আর আপনার শত্রুদের লাঞ্ছিত ও নত করবেন। চাপের মধ্যে থাকা এক মানুষকে নূহ (আঃ)-এর কাহিনি শোনানো হচ্ছে, যেন তিনি দেখতে পান এমন চাপ শেষে কোথায় গিয়ে থামে।"
           }
         ]
@@ -1092,7 +1092,7 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "The verse measures his stay in a strange arithmetic: he remained among them a thousand years less fifty, which comes to 950. The Qur'an does not give the round smaller figure; it says a thousand, then subtracts. al-Qurtubi pauses on the wording and asks why it was not simply put as the smaller total, when that would have been shorter to say.",
+            "en": "The verse measures his stay in a strange arithmetic: he remained among them a thousand years less fifty, which comes to 950. The Qur'an does not give the round smaller figure; it says a thousand, then subtracts. Al-Qurtubi pauses on the wording and asks why it was not simply put as the smaller total, when that would have been shorter to say.",
             "bn": "আয়াতটি তাঁর অবস্থানের সময় মাপে এক অদ্ভুত হিসাবে: তিনি তাদের মাঝে ছিলেন হাজার বছর থেকে পঞ্চাশ কম, অর্থাৎ ৯৫০ বছর। কুরআন ছোট সংখ্যাটা সরাসরি বলেনি; বলেছে হাজার, তারপর বিয়োগ করেছে। কুরতুবী এই শব্দচয়নে এসে থামেন। তাঁর প্রশ্ন: সরাসরি ছোট সংখ্যাটা বলাই তো সংক্ষিপ্ত হতো, তবু এভাবে কেন?"
           },
           {
@@ -1128,15 +1128,15 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "as-Sa'di draws the texture of those years. Noah never slackened in the call and never tired of sincere counsel, pressing it night and day, in secret and in the open, with a patience and forbearance the words can barely hold. Ibn Kathir says the same, that he called them night and day, openly and in private, and that for all of it only a handful believed with him. The verse hands us the length; these readings hand us the daily weight inside it.",
+            "en": "As-Sa'di draws the texture of those years. Noah never slackened in the call and never tired of sincere counsel, pressing it night and day, in secret and in the open, with a patience and forbearance the words can barely hold. Ibn Kathir says the same, that he called them night and day, openly and in private, and that for all of it only a handful believed with him. The verse hands us the length; these readings hand us the daily weight inside it.",
             "bn": "সাদী সেই বছরগুলোর বুনোট এঁকে দেন। নূহ (আঃ) দাওয়াতে কখনো ঢিল দেননি, আন্তরিক নসিহতে কখনো ক্লান্ত হননি, চালিয়ে গেছেন রাতে ও দিনে, গোপনে ও প্রকাশ্যে, এমন ধৈর্য আর সহনশীলতা নিয়ে যা ভাষায় ধরা কঠিন। ইবন কাসীরও একই কথা বলেন, তিনি তাদের ডেকেছেন রাত-দিন, প্রকাশ্যে ও গোপনে, আর এত কিছুর পরও হাতে গোনা কয়েকজন তাঁর সঙ্গে ঈমান এনেছিল। আয়াত আমাদের দেয় দৈর্ঘ্যটা, আর এই বর্ণনাগুলো দেয় তার ভেতরের প্রতিদিনের ভার।"
           },
           {
-            "en": "at-Tabari adds the bitter result: the more he called them to God and to leaving their idols, the more it increased them only in flight from him. as-Sa'di notes that it was after all this, worn down but not broken, that Noah at last prayed against them, my Lord, leave not a single disbeliever on the earth (71:26). The plea came at the end of centuries, not in the heat of a bad day.",
+            "en": "At-Tabari adds the bitter result: the more he called them to God and to leaving their idols, the more it increased them only in flight from him. As-Sa'di notes that it was after all this, worn down but not broken, that Noah at last prayed against them, my Lord, leave not a single disbeliever on the earth (71:26). The plea came at the end of centuries, not in the heat of a bad day.",
             "bn": "তাবারী তিক্ত ফলাফলটাও জানান: তিনি যত তাদের আল্লাহর দিকে আর মূর্তি ছাড়ার দিকে ডেকেছেন, তারা ততই তাঁর কাছ থেকে দূরে পালিয়েছে। সাদী উল্লেখ করেন, এতকিছুর পরেই, ক্লান্ত হয়েও ভেঙে না পড়ে, নূহ (আঃ) শেষমেশ তাদের বিরুদ্ধে দোয়া করেন: হে আমার রব, জমিনে কোনো কাফিরকে অবশিষ্ট রাখবেন না (৭১:২৬)। এই দোয়া এসেছিল শত শত বছরের শেষে, কোনো খারাপ দিনের রাগের মাথায় নয়।"
           },
           {
-            "en": "al-Qurtubi notes that even the name carries the labour. Noah, Nuh in Arabic, is tied to nawh, to wail or lament; he was called Nuh, the commentator reports, because he lamented over his people across those long years, weeping for them whenever they turned away, and in another account because he wept long over his own fault until the name settled on him. Either way the name fastens the man to grief that was sustained, not grief spent in a single outburst and done.",
+            "en": "Al-Qurtubi notes that even the name carries the labour. Noah, Nuh in Arabic, is tied to nawh, to wail or lament; he was called Nuh, the commentator reports, because he lamented over his people across those long years, weeping for them whenever they turned away, and in another account because he wept long over his own fault until the name settled on him. Either way the name fastens the man to grief that was sustained, not grief spent in a single outburst and done.",
             "bn": "কুরতুবী লক্ষ করেন, এমনকি নামটাও এই শ্রমের ভার বয়ে বেড়ায়। নূহ শব্দটি জড়িয়ে আছে আরবি নাওহ, অর্থাৎ বিলাপ বা কান্নার সঙ্গে। তাঁকে নূহ বলা হয়েছিল, তাফসীরকার জানান, কারণ তিনি এই দীর্ঘ বছরগুলোজুড়ে তাঁর সম্প্রদায়ের জন্য বিলাপ করেছেন, তারা মুখ ফিরিয়ে নিলেই তাদের জন্য কেঁদেছেন, আর আরেক বর্ণনায়, কারণ তিনি নিজের ত্রুটির জন্য দীর্ঘ কান্না কেঁদেছেন যতক্ষণ না নামটা তাঁর উপর থিতু হলো। যেভাবেই হোক, নামটি মানুষটিকে বেঁধে রাখে টিকে থাকা শোকের সঙ্গে, এক ঝলকে ফুরিয়ে যাওয়া শোকের সঙ্গে নয়।"
           }
         ]
@@ -1148,11 +1148,11 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "Then the flood seized them. al-Qurtubi gathers the readings of al-tufan: Ibn Abbas, Sa'id bin Jubayr and Qatadah take it as the rain that was loosed on them, ad-Dahhak as the drowning itself, and others as death in the broad sense. The word in Arabic, he notes through the grammarians, names anything that comes in overwhelming abundance and sweeps over a whole people, whether water, killing, or death.",
+            "en": "Then the flood seized them. Al-Qurtubi gathers the readings of al-tufan: Ibn Abbas, Sa'id bin Jubayr and Qatadah take it as the rain that was loosed on them, ad-Dahhak as the drowning itself, and others as death in the broad sense. The word in Arabic, he notes through the grammarians, names anything that comes in overwhelming abundance and sweeps over a whole people, whether water, killing, or death.",
             "bn": "তারপর মহাপ্লাবন তাদের গ্রাস করল। কুরতুবী আত-তূফান শব্দের পাঠগুলো জড়ো করেন, ইবন আব্বাস, সাঈদ বিন জুবায়ের আর কাতাদা একে ধরেন সেই বৃষ্টি হিসেবে যা তাদের উপর ছাড়া হয়েছিল, দাহহাক ধরেন ডুবে মরা হিসেবে, আর কেউ কেউ ব্যাপক অর্থে মৃত্যু হিসেবে। আরবিতে শব্দটি, ব্যাকরণবিদদের সূত্রে তিনি বলেন, এমন যেকোনো কিছুকে বোঝায় যা অপ্রতিরোধ্য প্রাচুর্যে এসে গোটা জনগোষ্ঠীকে ঢেকে ফেলে, তা পানি হোক, হত্যা হোক বা মৃত্যু।"
           },
           {
-            "en": "as-Sa'di fills in the picture: water that came down from the sky in torrents and burst up from the earth with force, until it closed over them. The two senses meet in a single word. What began as rain they might have read as mere weather became, by its measure and its reach, a judgement that left no high ground. The verse does not linger on the horror; it states the seizing and moves on.",
+            "en": "As-Sa'di fills in the picture: water that came down from the sky in torrents and burst up from the earth with force, until it closed over them. The two senses meet in a single word. What began as rain they might have read as mere weather became, by its measure and its reach, a judgement that left no high ground. The verse does not linger on the horror; it states the seizing and moves on.",
             "bn": "সাদী ছবিটা পূর্ণ করেন: আকাশ থেকে মুষলধারে নেমে আসা আর জমিন ফুঁড়ে প্রবল বেগে উথলে ওঠা পানি, যতক্ষণ না তা তাদের পুরোপুরি ঢেকে ফেলে। দুই অর্থ এক শব্দেই মিলে যায়। শুরুতে যা ছিল বৃষ্টি, যাকে তারা হয়তো নিছক আবহাওয়া ভেবেছিল, তার মাত্রা আর বিস্তার তাকে বানিয়ে দিল এমন এক বিচার, যা কোনো উঁচু জায়গাও বাকি রাখেনি। আয়াত ভয়াবহতার বর্ণনায় থামে না; গ্রাস করার কথা বলেই এগিয়ে যায়।"
           }
         ]
@@ -1164,7 +1164,7 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "The verse ends on a condition, not a verdict on a people as such: the flood took them while they were wrongdoers. al-Baghawi relays from Ibn Abbas that the wrongdoing here is shirk; at-Tabari glosses it as wronging themselves by their disbelief; al-Muyassar joins their disbelief to open tyranny. The sequence matters. The seizing followed a full age of warning and fell only on those who had, by then, settled into wrong. It was a sentence passed, not a disaster at random.",
+            "en": "The verse ends on a condition, not a verdict on a people as such: the flood took them while they were wrongdoers. Al-Baghawi relays from Ibn Abbas that the wrongdoing here is shirk; at-Tabari glosses it as wronging themselves by their disbelief; al-Muyassar joins their disbelief to open tyranny. The sequence matters. The seizing followed a full age of warning and fell only on those who had, by then, settled into wrong. It was a sentence passed, not a disaster at random.",
             "bn": "আয়াত শেষ হয় তাদের তখনকার অবস্থা জানিয়ে, গোটা জাতির ওপর ঢালাও রায় দিয়ে নয়: মহাপ্লাবন তাদের ধরল এমন অবস্থায় যে তারা ছিল সীমালঙ্ঘনকারী। বাগভী ইবন আব্বাস থেকে আনেন, এখানে সীমালঙ্ঘন মানে শিরক; তাবারী ব্যাখ্যা করেন, কুফরির মাধ্যমে নিজেদের ওপর জুলুম; মুয়াসসার তাদের কুফরের সঙ্গে যোগ করেন প্রকাশ্য জুলুম-অত্যাচার। ক্রমটা খেয়াল করার মতো। আজাব এসেছিল পুরো এক যুগ সতর্ক করার পর, আর তা পড়েছিল কেবল তাদের ওপর, যারা ততদিনে অন্যায়ে থিতু হয়ে গিয়েছিল। এ ছিল ঘোষিত দণ্ড, এলোমেলো কোনো দুর্যোগ নয়।"
           },
           {
@@ -1180,7 +1180,7 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "The verse opens, We certainly sent Noah to his people, and a sound hadith lets us see him at the far end of time. al-Bukhari records that on the Day of Resurrection the crowds will go to Noah pleading for intercession and say, you are the first of the messengers to the people of the earth, and God named you a thankful slave. That last title echoes the Qur'an's own word for him, a thankful slave (17:3).",
+            "en": "The verse opens, We certainly sent Noah to his people, and a sound hadith lets us see him at the far end of time. Al-Bukhari records that on the Day of Resurrection the crowds will go to Noah pleading for intercession and say, you are the first of the messengers to the people of the earth, and God named you a thankful slave. That last title echoes the Qur'an's own word for him, a thankful slave (17:3).",
             "bn": "আয়াত শুরু হয়, আমি নূহকে তার সম্প্রদায়ের কাছে পাঠিয়েছিলাম, আর একটি সহিহ হাদিস আমাদের তাঁকে দেখায় সময়ের শেষ প্রান্তে। বুখারী বর্ণনা করেন, কিয়ামতের দিন মানুষের ভিড় শাফাআতের আকুতি নিয়ে নূহ (আঃ)-এর কাছে যাবে আর বলবে, আপনি পৃথিবীবাসীর কাছে পাঠানো প্রথম রাসূল, আর আল্লাহ আপনাকে কৃতজ্ঞ বান্দা নাম দিয়েছেন। শেষ উপাধিটি কুরআনের নিজের শব্দেরই প্রতিধ্বনি, কৃতজ্ঞ বান্দা (১৭:৩)।"
           },
           {
