@@ -68445,6 +68445,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let one story do both its works in you: take its warning where you are refusing, and its comfort where you are patient and few are listening.",
     "lessonBn": "একই কাহিনির দুটি কাজই নিজের ভেতরে হতে দিন: যেখানে মানতে চাইছেন না সেখানে সতর্কবাণী নিন, আর যেখানে ধৈর্য ধরে আছেন অথচ শোনার লোক কম, সেখানে সান্ত্বনা।"
+  },
+  "52:38": {
+    "reflectionEn": "The questions in this surah have asked who made the heavens and who holds the treasuries. Now comes another: have they a stairway on which they climb and listen? If so, let the one who listened come forward with clear proof. It is a fair demand. Anyone can say that heaven is on their side; the verse asks to see what they brought back. None of them had been up, and none could show a thing. Then the question reaches me. I speak about what Allah wants, whom He will forgive, why a hardship came to someone, sometimes as if I had been listening at the sky. I need no ladder. His words have come down to me. Do I speak from them, or past them?",
+    "reflectionBn": "এ সূরার প্রশ্নগুলো জিজ্ঞেস করেছে আসমান কে বানিয়েছে, ভান্ডার কার হাতে। এবার এল আরেকটি: তাদের কি কোনো সিঁড়ি আছে, যাতে চড়ে তারা শোনে? থাকলে যে শুনেছে সে স্পষ্ট প্রমাণ নিয়ে সামনে আসুক। দাবিটা ন্যায্য। আসমান আমার পক্ষে, এ কথা যে কেউ বলতে পারে। আয়াত দেখতে চায় সে সঙ্গে করে কী এনেছে। তাদের কেউ উপরে যায়নি, কেউ কিছু দেখাতেও পারেনি। তারপর প্রশ্নটা আমার কাছে এসে দাঁড়ায়। আল্লাহ কী চান, কাকে মাফ করবেন, কার উপর কেন বিপদ এল, এসব নিয়ে আমি মাঝে মাঝে এমনভাবে বলি যেন আসমানে কান পেতে এসেছি। আমার কোনো সিঁড়ি লাগে না। তাঁর কথা আমার কাছে নেমে এসেছে। আমি কি সেখান থেকে বলি, নাকি তা ছাড়িয়ে বলি?",
+    "pointsEn": [
+      "When did I last tell someone why Allah let a thing happen to them, and what did I actually have to go on?",
+      "Which belief or habit of mine would struggle if someone kindly asked me for its proof?",
+      "Do I ask for evidence from people I disagree with, and forget to ask it of people I like?",
+      "Have I ever used an excuse as a ladder to reach a decision I had already made?",
+      "His words are already within my reach; how much of this week did I spend listening to them?"
+    ],
+    "pointsBn": [
+      "কারও জীবনে কোনো কিছু আল্লাহ কেন ঘটতে দিলেন, শেষ কবে তাকে তা বুঝিয়েছি? আসলে কিসের ভিত্তিতে বলেছিলাম?",
+      "আমার কোন বিশ্বাস বা অভ্যাস মুশকিলে পড়বে, যদি কেউ নরম গলায় তার প্রমাণ চায়?",
+      "যাদের সঙ্গে আমার মতে মেলে না তাদের কাছে প্রমাণ চাই, আর পছন্দের মানুষের বেলায় কি চাইতে ভুলে যাই?",
+      "আগেই নিয়ে ফেলা কোনো সিদ্ধান্তে পৌঁছাতে আমি কি কখনো অজুহাতকে সিঁড়ি বানিয়েছি?",
+      "তাঁর কথা তো আমার হাতের নাগালেই। এ সপ্তাহের কতটা সময় তা শুনে কাটিয়েছি?"
+    ],
+    "lessonEn": "Before you speak about what Allah wants or what is hidden, ask yourself for the clear proof; where you have none, stay silent and go back to what He has sent down.",
+    "lessonBn": "আল্লাহ কী চান বা গায়েবে কী আছে, তা নিয়ে মুখ খোলার আগে নিজের কাছে স্পষ্ট প্রমাণ চান। প্রমাণ না থাকলে চুপ থাকুন, আর ফিরে যান তাঁর নাযিল করা কথার কাছে।"
   }
 };
 

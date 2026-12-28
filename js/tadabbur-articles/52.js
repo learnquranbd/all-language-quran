@@ -2819,6 +2819,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "52:38": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Question About Hearing",
+          "bn": "শোনা নিয়ে এক প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Surah at-Tur puts fifteen questions to those who rejected the Messenger ﷺ, each opening with am, or. This is the tenth. The questions just before it were about making and owning: did they create the heavens and the earth (52:36), do they hold the treasuries of your Lord, or control them (52:37)? Now the subject moves from power to knowledge. Am lahum sullamun yastami'una fihi: or have they a stairway on which they listen? If nothing in the heavens is theirs, have they at least been up there to hear?",
+            "bn": "যারা রাসূল ﷺ-কে মানতে চায়নি, সূরা আত-তূর তাদের সামনে পনেরোটি প্রশ্ন রাখে। প্রতিটির শুরুতে আম, মানে নাকি। এটি দশম। ঠিক আগের প্রশ্নগুলো ছিল সৃষ্টি আর মালিকানা নিয়ে: আসমান-জমিন কি তারা বানিয়েছে (৫২:৩৬), তোমার রবের ভান্ডার কি তাদের কাছে, নাকি তারাই এর নিয়ন্ত্রক (৫২:৩৭)? এবার প্রসঙ্গ ক্ষমতা থেকে জ্ঞানে সরে আসে। আম লাহুম সুল্লামুন ইয়াসতামিঊনা ফীহি: নাকি তাদের কোনো সিঁড়ি আছে, যাতে চড়ে তারা শোনে? আসমানের কিছুই যদি তাদের না হয়, অন্তত সেখানে উঠে কিছু শুনে এসেছে কি?"
+          },
+          {
+            "en": "The verse has nine Arabic words in two parts. The first part asks; the second makes a demand: fal-ya'ti mustami'uhum bi-sultanin mubin, then let their listener bring a clear authority. Only twice does the run of questions dare the rejecters to bring something. In 52:34 it is a text: fal-ya'tu bi-hadithin mithlihi, let them bring a discourse like it. Here it is proof that anyone among them has heard from heaven at all.",
+            "bn": "আয়াতটিতে আরবি শব্দ নয়টি, ভাগ দুটি। প্রথম ভাগে প্রশ্ন, পরের ভাগে দাবি: ফালইয়াতি মুসতামিউহুম বিসুলতানিম মুবীন, তাহলে তাদের শ্রোতা স্পষ্ট প্রমাণ নিয়ে আসুক। এই সারিতে কিছু একটা এনে দেখানোর চ্যালেঞ্জ আছে মাত্র দুই জায়গায়। ৫২:৩৪ আয়াতে চাওয়া হয়েছে কালাম: ফালইয়াতূ বিহাদীসিম মিসলিহি, এর মতো একটা কথা তারা আনুক। আর এখানে চাওয়া হয়েছে প্রমাণ, তাদের কেউ আদৌ আসমান থেকে কিছু শুনেছে কি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rungs, Stirrups and Pretexts",
+          "bn": "ধাপ, রেকাব আর অজুহাত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains the word with two others. In the speech of the Arabs, he says, as-sullam is as-sabab wa-l-mirqat, the means and the thing one climbs by. He quotes a line of Ibn Muqbil, given here in our paraphrase: the far corners of the land do not keep a man safe, nor are ladders built for him in the heavens. Then he gives an everyday idiom: ja'altu fulanan sullaman li-hajati, I made so-and-so a ladder to my need, said when you have made him a means to it.",
+            "bn": "শব্দটা তাবারী বোঝান আরও দুটি শব্দ দিয়ে। তিনি বলেন, আরবদের ভাষায় সুল্লাম মানে সাবাব ও মিরকাত, অর্থাৎ মাধ্যম আর উপরে ওঠার জিনিস। ইবন মুকবিলের একটি পঙ্‌ক্তি তিনি আনেন, ভাবানুবাদ আমাদের: দেশের দূর প্রান্তগুলো মানুষকে বাঁচাতে পারে না, তার জন্য আসমানে সিঁড়িও গড়া হয় না। তারপর দেন মুখের চলতি কথা: জাআলতু ফুলানান সুল্লামান লিহাজাতী, অমুককে আমি আমার প্রয়োজনের সিঁড়ি বানিয়েছি। কাউকে কাজ হাসিলের মাধ্যম বানালে আরবরা এভাবে বলে।"
+          },
+          {
+            "en": "Al-Qurtubi adds more. The word is the singular of salalim, the ladders people climb, and a camel's stirrup has at times been called by it. Among his lines of verse, one poet, left unnamed, complains, in our paraphrase, to someone who has charged him with a fault he never committed, in order to take an excuse as a ladder to parting. As we read that line, the ladder is a pretext, a way of arriving where one had already decided to go.",
+            "bn": "কুরতুবী আরও কিছু যোগ করেন। তিনি বলেন, শব্দটি সালালীমের একবচন, মানে যেসব সিঁড়ি বেয়ে ওঠা হয়। উটের রেকাবকেও কখনো কখনো এ নামে ডাকা হয়েছে। তাঁর আনা কবিতার মধ্যে একজন কবির নাম তিনি বলেন না। সেই কবি একজনকে অনুযোগ করছেন, ভাবানুবাদ আমাদের: যে দোষ আমি করিনি তা আমার ঘাড়ে চাপিয়েছ, যাতে একটা অজুহাতকে বিচ্ছেদের সিঁড়ি বানাতে পার। আমরা যেভাবে পড়ি, সেখানে সিঁড়ি মানে ছুতো। মন আগেই যেখানে যাওয়ার কথা ঠিক করে রেখেছে, সেখানে পৌঁছানোর একটা পথ।"
+          },
+          {
+            "en": "The Qur'an uses the word in one other place, 6:35, and there it is the Prophet ﷺ who is addressed, when the turning away of his people weighed on him: if you are able to seek a tunnel into the earth or a ladder into the sky, and bring them a sign. In his comment on 6:35, at-Tabari explains the ladder as a way up, like a flight of steps. Set the two verses side by side, which is our own doing, and nobody in either of them climbs.",
+            "bn": "কুরআনে শব্দটি আর এক জায়গায় আছে, ৬:৩৫ আয়াতে। সেখানে সম্বোধন নবী ﷺ-কে, যখন তাঁর কওমের মুখ ফিরিয়ে নেওয়া তাঁর কাছে ভারী হয়ে উঠেছিল: যদি পার জমিনে কোনো সুড়ঙ্গ বা আসমানে কোনো সিঁড়ি খুঁজে নিতে, আর তাদের জন্য একটা নিদর্শন আনতে। ৬:৩৫ আয়াতের ব্যাখ্যায় তাবারী সিঁড়ির অর্থ করেন উপরে ওঠার পথ, ধাপের মতো। আয়াত দুটি আমরা নিজেরা পাশাপাশি রাখলে দেখি, কোনোটিতেই কেউ সিঁড়ি বেয়ে ওঠে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Listening On It, or By It",
+          "bn": "সিঁড়িতে চড়ে, নাকি সিঁড়ি দিয়ে"
+        },
+        "p": [
+          {
+            "en": "The Arabic says yastami'una fihi, word for word they listen in it, and two of the commentators stop at the small word, since a person stands on a ladder and not inside it. Al-Baghawi reads fihi as 'alayhi, on it. He sets beside it Pharaoh's threat in 20:71 to crucify the magicians fi judhu'i n-nakhl, literally in the trunks of palm trees, which means on them. Al-Qurtubi gives the same explanation with the same example and credits it to al-Akhfash. At-Tabari writes 'alayhi in his paraphrase and does not discuss it.",
+            "bn": "আরবিতে আছে ইয়াসতামিঊনা ফীহি, শব্দ ধরে বললে তারা এর ভেতরে শোনে। ছোট্ট শব্দটায় এসে দুজন মুফাসসির থামেন, কারণ মানুষ সিঁড়ির উপরে দাঁড়ায়, ভেতরে নয়। বাগাভীর মতে এখানে ফীহি মানে আলাইহি, অর্থাৎ এর উপরে। পাশে তিনি রাখেন ২০:৭১ আয়াতে জাদুকরদের প্রতি ফিরআউনের হুমকি: ফী জুযূইন নাখল, আক্ষরিক অর্থে খেজুরগাছের কাণ্ডের ভেতরে, আসলে কাণ্ডের উপরে শূলে চড়ানো। কুরতুবী একই উদাহরণসহ একই ব্যাখ্যা দেন এবং তা আখফাশের কথা বলে জানান। তাবারী নিজের ব্যাখ্যায় আলাইহি লিখে এগিয়ে যান, আলাদা আলোচনা করেন না।"
+          },
+          {
+            "en": "Al-Qurtubi then records another view. Abu 'Ubayda said the sense is yastami'una bihi, they listen by means of it. On the first reading the ladder is where the listener stands; on the second it is what makes the listening possible. Al-Qurtubi's own opening paraphrase says 'alayhi, on it, and he sets Abu 'Ubayda's view down without arguing against it. The question hardly changes: do these people have any access at all? A related point about fi and climbing arises at 17:93, where the people demand that the Prophet ﷺ go up into the sky, and the reflection on that verse follows it further.",
+            "bn": "এরপর কুরতুবী আরেকটি মত আনেন। আবু উবাইদা বলেছেন, এর অর্থ ইয়াসতামিঊনা বিহি, তারা এর সাহায্যে শোনে। প্রথম অর্থে সিঁড়ি হলো শ্রোতার দাঁড়ানোর জায়গা, দ্বিতীয় অর্থে শোনার উপায়। কুরতুবীর নিজের শুরুর ব্যাখ্যায় আছে আলাইহি, এর উপরে। আবু উবাইদার মতটি তিনি লিখে রাখেন, খণ্ডন করেন না। মূল প্রশ্ন তাতে তেমন বদলায় না: এদের কি আদৌ কোনো নাগাল আছে? ফী আর উপরে ওঠা নিয়ে কাছাকাছি একটা কথা আসে ১৭:৯৩ আয়াতে, যেখানে লোকেরা দাবি করে নবী ﷺ আসমানে উঠে দেখান। ওই আয়াতের আলোচনায় তা আরও খুলে বলা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Would They Have Heard?",
+          "bn": "কী শুনে আসত তারা?"
+        },
+        "p": [
+          {
+            "en": "The verse does not say what the listening is for, so the commentators supply it. At-Tabari says revelation: have they a ladder by which they climb to heaven and listen to revelation, so that they claim to have heard there, from Allah, that what they follow is true, and hold on to it for that reason? Al-Baghawi and the Muyassar say much the same in fewer words. On this reading the thing in question is a confirmation of their own path, a voice from above telling them they were right all along.",
+            "bn": "কী শোনার কথা, আয়াতে তা বলা নেই। মুফাসসিররা তাই সেটা জুড়ে দেন। তাবারী বলেন ওহি: তাদের কি এমন সিঁড়ি আছে, যা বেয়ে তারা আসমানে উঠে ওহি শোনে, আর তারপর দাবি করে যে সেখানে আল্লাহর কাছ থেকেই শুনেছে তাদের পথ সত্য, তাই তা আঁকড়ে আছে? বাগাভী আর মুয়াসসার অল্প কথায় প্রায় একই কথা বলেন। এ ব্যাখ্যায় প্রশ্নটা তাদের নিজেদের পথের সমর্থন নিয়ে: উপর থেকে কোনো আওয়াজ কি তাদের বলেছে, তোমরাই ঠিক?"
+          },
+          {
+            "en": "Al-Qurtubi's gloss is wider. They would listen to reports, he says, and arrive by it at knowledge of the unseen, as Muhammad ﷺ arrives at it by way of revelation. As-Sa'di asks whether they have a view of the unseen and a hearing of it among the highest assembly, so that they tell of matters nobody else knows. Ibn Kathir names only the destination: a stair to that highest assembly. So some ask about a confirmation of their creed, others about hidden news in general. The second can hold the first, and none of them argues against the other.",
+            "bn": "কুরতুবীর ব্যাখ্যা আরও প্রশস্ত। তিনি বলেন, তারা শুনত নানা খবর, আর তা দিয়ে গায়েবের জ্ঞানে পৌঁছাত, যেমন মুহাম্মাদ ﷺ ওহির পথে সেখানে পৌঁছান। সা'দীর প্রশ্ন: তাদের কি গায়েবের খোঁজ জানা আছে, ঊর্ধ্বজগতের সভায় কি তারা তা শুনেছে, যে এমন সব বিষয় জানাচ্ছে যা আর কেউ জানে না? ইবন কাসীর শুধু গন্তব্যটা বলেন: সেই ঊর্ধ্বসভা পর্যন্ত ওঠার সিঁড়ি। কেউ তাহলে জিজ্ঞেস করছেন নিজ বিশ্বাসের সমর্থন নিয়ে, কেউ গায়েবের খবর নিয়ে। পরেরটার ভেতরে আগেরটাও ধরে যায়, আর তাঁদের কেউ অন্যের কথা খণ্ডন করেন না।"
+          },
+          {
+            "en": "Az-Zajjaj, quoted by al-Qurtubi, sets the climbing aside. The meaning, he says, is: do they have someone like Jibril (AS), who comes to the Prophet ﷺ with revelation? Put that way, the question is about a messenger from above and no longer about a route from below. The contrast is ours, but his wording invites it. A ladder is raised from the ground up by those who want to climb. The revelation was brought to the Prophet ﷺ.",
+            "bn": "কুরতুবী যাজ্জাজের কথাও উদ্ধৃত করেন, আর তাতে বেয়ে ওঠার ছবিটাই সরে যায়। যাজ্জাজ বলেন, অর্থ হলো: জিবরীল (আঃ) যেমন নবী ﷺ-এর কাছে ওহি নিয়ে আসেন, তাদের কি তেমন কেউ আছে? এভাবে বললে প্রশ্নটা আর নিচ থেকে ওঠার পথ নিয়ে থাকে না, দাঁড়ায় উপর থেকে আসা দূতকে নিয়ে। তুলনাটা আমাদের, তবে তাঁর কথাতেই এর ইশারা আছে। সিঁড়ি মাটি থেকে উপরে তোলে তারাই, যারা চড়তে চায়। আর ওহি নবী ﷺ-এর কাছে নিয়ে আসা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Listener, Clear Proof",
+          "bn": "একজন শ্রোতা, স্পষ্ট প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "Then the grammar narrows. The listening was plural, yastami'una, they listen; the one called forward is singular, mustami'uhum, their listener. At-Tabari describes him as whoever claims to have listened to that and heard it, and as-Sa'di as the one who makes the claim. The commentaries do not comment on the singular, but its effect is easy to feel. A crowd can carry a belief for years without anyone asking where it came from. The verse asks for the person who was there. One witness would do, provided he brought his proof.",
+            "bn": "এরপর শব্দের গড়ন সরু হয়ে আসে। শোনার ক্রিয়াটি ছিল বহুবচন, ইয়াসতামিঊনা, তারা শোনে। যাকে সামনে ডাকা হলো সে একবচন, মুসতামিউহুম, তাদের শ্রোতা। তাবারীর ভাষায় সে ওই ব্যক্তি, যে দাবি করে যে সে তা শুনেছে। সা'দীর ভাষায় সে এ দাবির দাবিদার। একবচন নিয়ে তাফসীরগুলো আলাদা কিছু বলে না, তবে এর প্রভাব সহজেই টের পাওয়া যায়। একটা ভিড় বছরের পর বছর কোনো বিশ্বাস বয়ে বেড়াতে পারে, কেউ জিজ্ঞেসও করে না তা এল কোথা থেকে। আয়াত ডাকছে সেই মানুষটাকে, যে সেখানে ছিল। একজন সাক্ষী হলেই চলত, শুধু প্রমাণটা সঙ্গে আনতে হতো।"
+          },
+          {
+            "en": "Sultan can suggest rule and power, but the commentators who gloss it here all say hujja, a proof. For at-Tabari it is a proof that makes plain that the thing is true; for al-Baghawi and the Muyassar, clear evidence. Ibn Kathir says what it would have to prove: the soundness of what they are upon, min al-fi'al wa-l-maqal, in deeds and in words. That last phrase widens the demand. A practice, on his reading, has to answer for itself as much as a statement does.",
+            "bn": "সুলতান শব্দটা শুনলে রাজত্ব আর ক্ষমতার কথা মনে আসতে পারে। এখানে যে মুফাসসিররা এর অর্থ লিখেছেন, সবাই বলেন হুজ্জত, মানে প্রমাণ। তাবারীর কাছে তা এমন প্রমাণ, যা বিষয়টির সত্যতা পরিষ্কার করে দেয়। বাগাভী আর মুয়াসসারের কাছে সুস্পষ্ট দলিল। কী প্রমাণ করতে হবে, ইবন কাসীর তা বলেন: তারা যার উপর আছে তার শুদ্ধতা, মিনাল ফিআলি ওয়াল মাকাল, কাজেও, কথাতেও। শেষ কথাটা দাবিকে বড় করে দেয়। তাঁর ব্যাখ্যায় মুখের কথার মতো কাজকেও নিজের জবাব দিতে হয়।"
+          },
+          {
+            "en": "Could anyone have met the demand? As-Sa'di asks how he possibly could. Ibn Kathir answers that they have no way to it, and so they stand on nothing and hold no evidence. The verse itself stops short of that. It names what would settle the matter, leaves the space open, and moves to another question. The people addressed are told what an answer would look like, and nothing prevents them from giving it except that they do not have it.",
+            "bn": "এ দাবি কি কেউ পূরণ করতে পারত? সা'দী জিজ্ঞেস করেন, সে তা পাবে কোথায়? ইবন কাসীরের জবাব: সে পথ তাদের নেই, তাই তারা কোনো কিছুর উপর দাঁড়িয়ে নেই, তাদের কোনো দলিলও নেই। আয়াত নিজে তার আগেই থামে। কী আনলে বিষয়টা মিটে যেত তা বলে দেয়, জায়গাটা খালি রাখে, আর পরের শব্দেই আরেক প্রশ্ন শুরু হয়। জবাব কেমন হওয়া চাই, যাদের প্রশ্ন করা হচ্ছে তাদের তা জানিয়ে দেওয়া হয়েছে। জবাব দিতে কোনো বাধা নেই, শুধু দেওয়ার মতো জবাবটাই তাদের কাছে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Informant to Believe",
+          "bn": "কোন সংবাদদাতার কথা মানব"
+        },
+        "p": [
+          {
+            "en": "At-Tabari adds a comparison that keeps the test honest. Let their listener bring a proof, he writes, as Muhammad ﷺ brought one for the truth of what he said and for his truthfulness in what he brought them from Allah. The Prophet ﷺ too told people that he received word from heaven. The standard held up to his opponents is therefore one that, in at-Tabari's reading, he had already met before them. Nobody is asked here to believe a claim about heaven merely because someone makes it with confidence.",
+            "bn": "তাবারী এখানে একটা তুলনা জুড়ে দেন, আর তাতে মাপকাঠিটা দুই পক্ষের জন্য এক হয়ে যায়। তিনি লেখেন, তাদের শ্রোতা প্রমাণ আনুক, যেমন মুহাম্মাদ ﷺ প্রমাণ এনেছেন নিজের কথার সত্যতার পক্ষে, আর আল্লাহর কাছ থেকে যা এনেছেন তাতে তাঁর সত্যবাদিতার পক্ষে। আসমান থেকে বাণী পাওয়ার কথা তো নবী ﷺ-ও মানুষকে বলেছেন। বিরোধীদের সামনে যে মাপকাঠি ধরা হলো, তাবারীর ব্যাখ্যায় তিনি তা তাদের আগেই পূরণ করেছেন। কেউ জোর গলায় বলছে, শুধু এ কারণে আসমানের নামে কোনো কথা মেনে নিতে এখানে কাউকে বলা হয়নি।"
+          },
+          {
+            "en": "As-Sa'di turns this into a question about whom to trust. Allah knows the unseen and the seen, he writes, and discloses His unseen to no one except a messenger He is pleased with, words that echo 72:26 and 72:27. On one side stands Muhammad ﷺ, the best of the messengers, telling of Allah's oneness, His promise and His warning, with proofs established for all of it. On the other are deniers who had not raised even a semblance of an argument for their claim, let alone a proof. Which of the two informants, he asks, has more right to be accepted?",
+            "bn": "সা'দী এখান থেকে প্রশ্ন তোলেন, ভরসা করব কার উপর? তিনি লেখেন, আল্লাহ দৃশ্য-অদৃশ্য সব জানেন, আর নিজের গায়েব কারও কাছে প্রকাশ করেন না, কেবল তাঁর পছন্দের কোনো রাসূল ছাড়া। কথাটায় ৭২:২৬ ও ৭২:২৭ আয়াতের সুর। এক দিকে মুহাম্মাদ ﷺ, রাসূলদের মধ্যে শ্রেষ্ঠ, যিনি জানাচ্ছেন আল্লাহর একত্ব, তাঁর ওয়াদা ও সতর্কবাণীর কথা, আর এর পক্ষে প্রমাণও দাঁড় করিয়েছেন। অন্য দিকে অস্বীকারকারীরা, যারা নিজেদের দাবির পক্ষে প্রমাণ দূরে থাক, যুক্তির একটা আভাসও দেখাতে পারেনি। তাঁর প্রশ্ন, এই দুই সংবাদদাতার মধ্যে কার কথা গ্রহণের হক বেশি?"
+          },
+          {
+            "en": "On 72:26 the Muyassar adds that Allah sends angels before and behind the messenger to guard him from the jinn, so that they do not steal the message and whisper it to soothsayers. The jinn's own seats for listening belong to 72:9, and the reflection on that verse tells their story. None of the commentaries read here brings the jinn into 52:38. The listener called forward in this verse is simply theirs, whoever, as Ibn Kathir puts it, listens for them, and he is asked for a proof that others could examine.",
+            "bn": "৭২:২৬ আয়াতে মুয়াসসার আরও জানায়, আল্লাহ রাসূলের সামনে ও পেছনে ফেরেশতা পাঠান, যাঁরা তাঁকে জিনদের থেকে পাহারা দেন, যাতে তারা ওহি চুরি করে গণকদের কানে ফিসফিস করে পৌঁছে দিতে না পারে। আড়ি পেতে শোনার জন্য জিনদের নিজেদের বসার জায়গার কথা আছে ৭২:৯ আয়াতে, আর ওই আয়াতের আলোচনায় সে কাহিনি বলা হয়েছে। এখানে পড়া তাফসীরগুলোর কোনোটিই ৫২:৩৮ আয়াতে জিনদের প্রসঙ্গ আনে না। এ আয়াতে যে শ্রোতাকে ডাকা হচ্ছে, সে তাদেরই শ্রোতা, ইবন কাসীরের ভাষায় যে তাদের হয়ে শোনে। তার কাছে চাওয়া হচ্ছে এমন প্রমাণ, যা অন্যরা যাচাই করে দেখতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After the Arguments Failed",
+          "bn": "যুক্তি ফুরানোর পরে"
+        },
+        "p": [
+          {
+            "en": "In the English Ma'arif al-Qur'an a note by Muhammad Taqi Usmani explains why this question comes where it does. Their arguments against Islam had failed on rational grounds, it says, so the only possibility left was a direct link with Allah by which they had made sure that their faith was true; and no one could bring any proof of having such a link. The run itself shows the same order. In 52:32 it asked whether their own minds told them to say this. Here it asks whether heaven did.",
+            "bn": "ইংরেজি মাআরিফুল কুরআনে মুহাম্মাদ তাকী উসমানীর একটি টীকা আছে। প্রশ্নটা ঠিক এ জায়গায় কেন এল, তা সেখানে বোঝানো হয়েছে। ইসলামের বিরুদ্ধে তাদের যুক্তি বুদ্ধির বিচারে টেকেনি। বাকি ছিল একটাই সম্ভাবনা: আল্লাহর সঙ্গে তাদের সরাসরি যোগাযোগ আছে, আর সেভাবেই তারা নিশ্চিত হয়েছে যে তাদের বিশ্বাস সত্য। কিন্তু এমন যোগাযোগের প্রমাণ কেউ আনতে পারেনি। প্রশ্নের সারিতেও এই ক্রম দেখা যায়। ৫২:৩২ আয়াতে জিজ্ঞেস করা হয়েছিল, তাদের বুদ্ধি কি তাদের এ কথা বলতে বলে? এখানে জিজ্ঞেস করা হচ্ছে, আসমান কি বলেছে?"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse or reports an occasion for it, so none is given. The people questioned are those who rejected the Messenger ﷺ in this surah. The verse describes a proof they would have needed and did not have. It licenses nothing against any living person or community, and it is no permission to sneer at what someone else believes. It asks for evidence, and that request falls just as heavily on a Muslim who speaks in Allah's name without any.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদিস জোড়ে না, নাযিলের কোনো উপলক্ষও জানায় না। তাই এখানেও তা দেওয়া হলো না। যাদের প্রশ্ন করা হচ্ছে, তারা এ সূরার সেই লোকেরা, যারা রাসূল ﷺ-কে প্রত্যাখ্যান করেছিল। যে প্রমাণ তাদের দরকার ছিল অথচ ছিল না, আয়াত সেটার কথাই বলছে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। অন্যের বিশ্বাস নিয়ে বিদ্রূপ করার ছাড়পত্রও এটা নয়। আয়াত চায় প্রমাণ। যে মুসলিম প্রমাণ ছাড়া আল্লাহর নামে কথা বলে, এ দাবির ভার তার উপরেও সমান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Ladders I Lean On",
+          "bn": "যে সিঁড়িতে আমার ভরসা"
+        },
+        "p": [
+          {
+            "en": "It is easy to talk as though we had listened at the sky. That illness was a punishment. Allah will never forgive him. This dream means you must marry her. Each of these is a report about the unseen, and the verse's demand suits it exactly: who heard this, and where is the clear proof? A believer has a Book and the teaching of the Messenger ﷺ to speak from. What rests on them can be shown to anyone who asks. What cannot be shown can be left unsaid.",
+            "bn": "আসমানে কান পেতে এসেছি, এমন ভঙ্গিতে কথা বলা খুব সহজ। ওই অসুখটা ছিল শাস্তি। আল্লাহ তাকে কখনো মাফ করবেন না। এ স্বপ্নের মানে, ওকেই তোমার বিয়ে করতে হবে। এর প্রতিটিই গায়েবের খবর, আর আয়াতের দাবি এখানে হুবহু খাটে: কে শুনেছে এ কথা, স্পষ্ট প্রমাণ কোথায়? মুমিনের কথা বলার ভিত্তি আছে: আল্লাহর কিতাব আর রাসূল ﷺ-এর শিক্ষা। যে কথা এর উপর দাঁড়ায়, কেউ চাইলে তাকে তা দেখানো যায়। যা দেখানো যায় না, তা না বলাই থাক।"
+          },
+          {
+            "en": "The question can also be turned on what I hold in silence. At-Tabari pictures people clinging to their way because they think heaven has approved it. Clinging is a virtue when the thing held is true. Some of my certainties I have examined; others I keep because everyone near me does, or because letting go would cost me, and then an excuse becomes my ladder. I can take one of them this week and ask it for its proof. And I can be grateful that no climb is required of me. The words have already come down, and they are within my reach.",
+            "bn": "মনে মনে যা আঁকড়ে আছি, প্রশ্নটা সেদিকেও ফেরানো যায়। তাবারী এমন মানুষের ছবি আঁকেন, যারা নিজেদের পথ আঁকড়ে থাকে এই ভেবে যে আসমান তাতে সায় দিয়েছে। যা আঁকড়ে আছি তা সত্য হলে আঁকড়ে থাকা গুণ। আমার কিছু বিশ্বাস আমি যাচাই করেছি। কিছু ধরে রেখেছি আশপাশের সবাই ধরে আছে বলে, কিংবা ছাড়লে কিছু হারাতে হবে বলে। তখন অজুহাতই হয়ে যায় আমার সিঁড়ি। এ সপ্তাহে তার একটা হাতে নিয়ে জিজ্ঞেস করতে পারি, তোমার প্রমাণ কী? আর শোকর করতে পারি যে আমাকে কোথাও চড়তে হয়নি। কথাগুলো আগেই নেমে এসেছে, আছে আমার হাতের নাগালে।"
+          }
+        ]
+      }
+    ]
+  },
   "52:39": {
     "sections": [
       {
