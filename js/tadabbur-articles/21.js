@@ -5591,6 +5591,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:65": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words, Then Five",
+          "bn": "চার শব্দ, তারপর পাঁচ"
+        },
+        "p": [
+          {
+            "en": "Thumma nukisu 'ala ru'usihim, laqad 'alimta ma ha'ula'i yantiqun: then they were turned over upon their heads, you know well that these do not speak. The verse is nine Arabic words long. Four describe what happened to the crowd, and five are what the crowd said. The verse before it left these people telling one another that they were the wrongdoers, and the reflection on 21:64 stays with that moment. This verse opens with thumma, then, and gives the next thing that happened to the same people.",
+            "bn": "সুম্মা নুকিসূ আলা রুঊসিহিম, লাকাদ আলিমতা মা হাউলাই ইয়ানতিকূন: তারপর তাদের মাথার উপর উল্টে দেওয়া হল, তুমি তো ভালো করেই জানো এরা কথা বলে না। আরবিতে আয়াতটিতে নয়টি শব্দ। চারটি শব্দে আছে ভিড়টার কী হল, আর পাঁচটিতে ভিড়টা কী বলল। আগের আয়াতে এই লোকগুলোই একে অপরকে বলছিল, তোমরাই যালিম। সেই মুহূর্তের কথা আছে ২১:৬৪ আয়াতের আলোচনায়। এ আয়াত শুরু হয় সুম্মা, অর্থাৎ 'তারপর' দিয়ে, আর জানায় ওই একই মানুষদের এরপর কী হল।"
+          },
+          {
+            "en": "Between the two halves the Arabic has no \"they said\". The verse passes straight from the overturning to the words in their mouths. The commentators supply the verb: at-Tabari, Ibn Kathir and al-Qurtubi write fa-qalu, so they said, and as-Sa'di writes that they said it to Ibrahim (AS). The words are aimed at one man, since 'alimta is you in the singular. They end on yantiqun, speak, the same word on which his own sentence had ended in 21:63: ask them, if they should speak. The crowd hands his word back to him with a no in front of it.",
+            "bn": "দুই অংশের মাঝখানে আরবিতে 'তারা বলল' কথাটা নেই। উল্টে যাওয়ার কথা বলেই আয়াত সোজা চলে যায় তাদের মুখের কথায়। ক্রিয়াটা জুড়ে দেন তাফসীরকারেরা। তাবারী, ইবন কাসীর ও কুরতুবী লেখেন ফাকালূ, তখন তারা বলল। সা'দী লেখেন, তারা কথাটা বলল ইবরাহীম (আঃ)-কে। কথাটা একজনকেই লক্ষ্য করে বলা, কারণ আলিমতা মানে 'তুমি জানো', একবচনে। আর শেষ শব্দ ইয়ানতিকূন, কথা বলে। ২১:৬৩ আয়াতে তাঁর বাক্যও শেষ হয়েছিল এই শব্দেই: ওদের জিজ্ঞেস করো, যদি ওরা কথা বলে। ভিড়টা তাঁর শব্দই তাঁকে ফিরিয়ে দিল, শুধু সামনে একটা 'না' বসিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Top Made the Bottom",
+          "bn": "উপরটা চলে গেল নিচে"
+        },
+        "p": [
+          {
+            "en": "The verb comes from the root n-k-s. At-Tabari gives its plain sense: to do this to a thing upon its head is to turn it over on its head and make its top its bottom. The root appears in only two other verses of the Qur'an. In 32:12 the criminals hang their heads before their Lord, and in 36:68 a person given long life is reversed in creation. Here the verb is passive. The verse does not name what turned these people over; it says only that they were turned.",
+            "bn": "ক্রিয়াটি এসেছে ন-ক-স ধাতু থেকে। তাবারী এর সোজা অর্থটা বলে দেন: কোনো জিনিসকে মাথার উপর উল্টে দেওয়া, তার উপরের দিককে নিচের দিক বানিয়ে ফেলা। কুরআনে এ ধাতু এসেছে আর মাত্র দুটি আয়াতে। ৩২:১২ আয়াতে অপরাধীরা তাদের রবের সামনে মাথা নিচু করে আছে। ৩৬:৬৮ আয়াতে যাকে দীর্ঘ জীবন দেওয়া হয়, সৃষ্টিতে তাকে উল্টো দিকে ফেরানো হয়। এখানে ক্রিয়াটি কর্মবাচ্যে। কীসে এই মানুষগুলোকে উল্টে দিল, আয়াত তার নাম করে না। শুধু জানায়, তারা উল্টে গেল।"
+          },
+          {
+            "en": "At-Tabari then reasons from what plainly did not happen. It is known, he writes, that these people were not flipped onto their own heads. What was overturned was their argument, hujjatuhum, and the statement about them stands in for a statement about it. His meaning in brief is thumma ghulibu fi l-hujja: then they were defeated in the argument, and they argued against Ibrahim (AS) with what was Ibrahim's proof against them. He calls this the reading he has chosen, and he answers two other views in turn.",
+            "bn": "এরপর তাবারী যুক্তি দেন এমন একটা জিনিস থেকে, যা স্পষ্টতই ঘটেনি। তিনি লেখেন, এ তো জানা কথা যে লোকগুলোকে সত্যি সত্যি মাথার উপর উল্টে দেওয়া হয়নি। উল্টে গিয়েছিল তাদের যুক্তি, হুজ্জাতুহুম। যুক্তির খবরটাই এখানে এসেছে মানুষগুলোর খবর হয়ে। তাঁর কাছে সংক্ষেপে অর্থ দাঁড়ায় সুম্মা গুলিবূ ফিল হুজ্জাহ: তারপর তারা যুক্তিতে হেরে গেল, আর ইবরাহীম (আঃ)-এর বিরুদ্ধে এমন কথা দিয়ে তর্ক করল যা আসলে তাদের বিরুদ্ধে ইবরাহীমেরই প্রমাণ। তিনি বলেন, এ ব্যাখ্যাই তিনি বেছে নিয়েছেন। তারপর আরও দুটি মতের জবাব দেন একে একে।"
+          },
+          {
+            "en": "What does it look like when an argument stands on its head? At-Tabari defines it: a disputant argues against his opponent with what is really his opponent's proof. The crowd wanted to show that Ibrahim's (AS) demand was unreasonable. To show it, they had to say that the things they worshipped cannot speak. The sentence is true, and all of its truth works for him. The Muyassar describes the scene in nearly the same words: they argued against Ibrahim with what was a proof for him against them.",
+            "bn": "যুক্তি মাথার উপর উল্টে দাঁড়ালে দেখতে কেমন হয়? তাবারী সংজ্ঞাটা দিয়ে দেন: তর্ককারী প্রতিপক্ষের বিরুদ্ধে এমন কথা আনে, যা আসলে প্রতিপক্ষেরই দলিল। ভিড়টা দেখাতে চেয়েছিল, ইবরাহীম (আঃ)-এর দাবিটা অযৌক্তিক। কিন্তু সেটা দেখাতে গিয়ে তাদের বলতে হল, যাদের তারা পূজা করে তারা কথা বলতে পারে না। কথাটা সত্য, আর সেই সত্যের পুরোটাই কাজ করে তাঁর পক্ষে। মুয়াসসারও দৃশ্যটা প্রায় একই ভাষায় বলে: তারা ইবরাহীমের বিরুদ্ধে এমন কথা দিয়ে তর্ক করল, যা তাদের বিরুদ্ধে তাঁরই প্রমাণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Voice and No Hand",
+          "bn": "মুখও নেই, হাতও নেই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari supports his reading with a report from Ibn Ishaq, which spells out what the crowd meant. Ibrahim's (AS) people, it says, had recognised that their gods do not harm, do not benefit and do not strike. So their sentence means: these do not talk, to tell us who did this to them, and they do not strike with their hands, for us to believe you. The verse itself mentions only speech. Ibn Ishaq's paraphrase adds the hand, and so takes from the idols the power to act as well as the power to answer.",
+            "bn": "নিজের ব্যাখ্যার পক্ষে তাবারী আনেন ইবন ইসহাকের একটি বর্ণনা। ভিড়টা কী বোঝাতে চেয়েছিল, সেখানে তা খুলে বলা আছে। বর্ণনাটি বলে, ইবরাহীম (আঃ)-এর কওম বুঝে গিয়েছিল যে তাদের উপাস্যরা ক্ষতিও করে না, উপকারও করে না, আঘাতও করে না। তাই তাদের কথার মানে: এরা কথা বলে না যে আমাদের জানাবে কে তাদের এ দশা করল, হাত দিয়ে আঘাতও করে না যে আমরা তোমার কথা বিশ্বাস করব। আয়াতে আছে শুধু কথা বলার প্রসঙ্গ। ইবন ইসহাকের ব্যাখ্যা তার সঙ্গে হাতটাও যোগ করে। ফলে মূর্তিগুলোর জবাব দেওয়ার ক্ষমতার সঙ্গে কাজ করার ক্ষমতাও চলে যায়।"
+          },
+          {
+            "en": "That addition fits the scene. In 21:63 Ibrahim (AS) had pointed to the largest idol, and on this paraphrase the crowd answers him on that point too: a thing with no striking hand cannot have done it. To turn down his words they had to deny their gods strength along with voice. The report then places the overturning fi l-hujja, in the argument, at the time he disputed with them. It adds that Ibrahim spoke his next words when the proof had come out against them through their own saying.",
+            "bn": "এই বাড়তি কথাটা দৃশ্যের সঙ্গে মানিয়ে যায়। ২১:৬৩ আয়াতে ইবরাহীম (আঃ) সবচেয়ে বড় মূর্তিটির দিকে ইশারা করেছিলেন। এ ব্যাখ্যায় ভিড়টা সে কথারও জবাব দিচ্ছে: যার আঘাত করার হাতই নেই, সে এ কাজ করতে পারে না। তাঁর কথা ফিরিয়ে দিতে গিয়ে নিজেদের উপাস্যদের মুখের সঙ্গে শক্তিটুকুও তাদের অস্বীকার করতে হল। বর্ণনাটি এরপর বলে, উল্টে যাওয়াটা ঘটেছিল ফিল হুজ্জাহ, যুক্তির ময়দানে, তিনি যখন তাদের সঙ্গে বিতর্ক করছিলেন। আরও বলে, তাদের নিজেদের কথাতেই যখন প্রমাণটা তাদের বিরুদ্ধে বেরিয়ে এল, ইবরাহীম তখন তাঁর পরের কথাটি বললেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qatada's Evil Bewilderment",
+          "bn": "কাতাদার 'মন্দ দিশেহারা ভাব'"
+        },
+        "p": [
+          {
+            "en": "Qatada's explanation is only a few words long, and both at-Tabari and Ibn Kathir carry it: hayratu su', an evil bewilderment, overtook them. He speaks of a state of mind, people who no longer know which way to turn. Ibn Kathir weighs this against two other brief sayings. As-Suddi said they were overturned fi l-fitna, in the trial, and Ibn Zayd said fi r-ra'y, in their opinion. Ibn Kathir finds Qatada's saying clearer in meaning, because, he says, they did what they did only out of bewilderment and helplessness.",
+            "bn": "কাতাদার ব্যাখ্যা মাত্র কয়েক শব্দের। তাবারী ও ইবন কাসীর দুজনেই তা এনেছেন: হাইরাতু সূ', এক মন্দ দিশেহারা ভাব তাদের পেয়ে বসল। তিনি বলছেন মনের একটা অবস্থার কথা, যখন মানুষ বুঝে উঠতে পারে না কোন দিকে যাবে। ইবন কাসীর এর পাশে আরও দুটি ছোট উক্তি রেখে তুলনা করেন। সুদ্দী বলেছেন, তারা উল্টে গিয়েছিল ফিল ফিতনা, ফিতনার মধ্যে। ইবন যাইদ বলেছেন ফির রায়, মতামতের মধ্যে। ইবন কাসীরের কাছে কাতাদার কথাটাই অর্থের দিক থেকে বেশি স্পষ্ট। কারণ তাঁর মতে, তারা যা করেছিল তা কেবল দিশেহারা আর অক্ষম হয়েই করেছিল।"
+          },
+          {
+            "en": "These sayings put the overturning in different places: in the mind's footing, in the trial, in the judgement. All three are very short. None of them describes how the crowd looked or names who spoke for it, and it is better not to build a scene on them that they do not contain. Ibn Zayd's words are found here only in Ibn Kathir; at-Tabari does not list them. At-Tabari gives Qatada's words first and only then turns to as-Suddi with \"others said\", so he does not mark Qatada's saying as a rival to his own.",
+            "bn": "উক্তিগুলো উল্টে যাওয়াটাকে আলাদা আলাদা জায়গায় দেখায়: মনের স্থিরতায়, ফিতনায়, মতামতে। তিনটিই খুব ছোট। ভিড়টাকে তখন কেমন দেখাচ্ছিল, বা তার হয়ে কে কথা বলেছিল, কোনোটিতেই তা নেই। তাই এগুলোর উপর এমন কোনো দৃশ্য দাঁড় না করানোই ভালো, যা এদের মধ্যে নেই। ইবন যাইদের কথাটি এখানে পাওয়া যায় শুধু ইবন কাসীরের লেখায়, তাবারী তা উল্লেখ করেননি। তাবারী আগে কাতাদার কথা আনেন, তারপর 'অন্যরা বলেছেন' বলে যান সুদ্দীর কথায়। অর্থাৎ কাতাদার উক্তিকে তিনি নিজের মতের বিরোধী বলে দেখাননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like a Patient Who Relapses",
+          "bn": "সেরে উঠে আবার অসুখে"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi hears a relapse. The people of tafsir said, he writes, that Allah made the truth run on their tongues in what they said first, and then wretchedness overtook them. They were returned to disbelief after they had admitted wrong against themselves. He explains the verb from ordinary speech: it is said of a sick man, nukisa l-marid, when he goes back to his first condition. It is a sad image. For a moment the fever had lifted and they had spoken sense, and then the old illness took hold of them again.",
+            "bn": "বাগাভী এখানে শোনেন রোগ ফিরে আসার কথা। তিনি লেখেন, তাফসীরবিদরা বলেছেন, প্রথম কথাটিতে আল্লাহ তাদের জিহ্বায় সত্য জারি করে দিয়েছিলেন, তারপর দুর্ভাগ্য তাদের ধরে ফেলল। নিজেদের বিরুদ্ধে জুলুম স্বীকার করার পর তারা আবার কুফরে ফিরে গেল। ক্রিয়াটা তিনি বোঝান রোজকার ভাষা থেকে। অসুস্থ মানুষ আবার আগের অবস্থায় ফিরে গেলে আরবিতে বলে নুকিসাল মারীদ। ছবিটা কষ্টের। কিছুক্ষণের জন্য জ্বরটা ছেড়েছিল, মুখে বোধের কথা এসেছিল। তারপর পুরনো অসুখটাই আবার চেপে ধরল।"
+          },
+          {
+            "en": "Al-Qurtubi's first gloss runs the same way: they returned to their ignorance and their worship. He relays from Ibn 'Abbas that wretchedness overtook them and they went back to their disbelief. As-Sa'di puts the damage in the mind: the matter was overturned on them, their minds were turned upside down, and their understanding went astray. The Muyassar names what came back as stubbornness, and says how quickly it came, right after they had been silenced. Al-Qurtubi, Ibn 'Abbas and the Muyassar speak of something returning; as-Sa'di speaks of minds that gave way.",
+            "bn": "কুরতুবীর প্রথম ব্যাখ্যাও এই পথেই চলে: তারা নিজেদের মূর্খতা আর পূজায় ফিরে গেল। তিনি ইবন আব্বাস (রাঃ) থেকে আনেন, দুর্ভাগ্য তাদের ধরে ফেলল, তাই তারা নিজেদের কুফরে ফিরে গেল। সা'দী ক্ষতিটা দেখেন বুদ্ধির মধ্যে: ব্যাপারটা তাদের উপরেই উল্টে পড়ল, তাদের বিবেক উল্টে গেল, বোধ পথ হারাল। মুয়াসসার বলে, ফিরে এসেছিল তাদের জেদ, আর এসেছিল খুব দ্রুত, তারা নিরুত্তর হওয়ার পরপরই। কুরতুবী, ইবন আব্বাস (রাঃ) ও মুয়াসসার বলছেন কিছু একটা ফিরে আসার কথা। সা'দী বলছেন বুদ্ধি হার মানার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Were Their Heads Bowed?",
+          "bn": "মাথা কি নিচু হয়েছিল?"
+        },
+        "p": [
+          {
+            "en": "There is also a more literal picture. Ibn Kathir's opening gloss is thumma atraqu fi l-ard, then they looked down at the ground, and said what they said. Al-Qurtubi records something close to it as a view that is said: they lowered their heads in shame before Ibrahim (AS). But he is not satisfied with it. Fihi nazar, he writes, this is open to question, because Allah did not say nakasu ru'usahum, they lowered their heads. He said nukisu 'ala ru'usihim, and al-Qurtubi takes that to mean they were returned to what they had been upon at first.",
+            "bn": "আরও আক্ষরিক একটা ছবিও আছে। ইবন কাসীরের প্রথম ব্যাখ্যাই হল সুম্মা আতরাকূ ফিল আরদ, তারপর তারা মাটির দিকে তাকিয়ে রইল, আর কথাটা বলল। কাছাকাছি একটা মত কুরতুবীও আনেন 'বলা হয়' বলে: ইবরাহীম (আঃ)-এর সামনে লজ্জায় তারা মাথা নিচু করেছিল। কিন্তু মতটা তাঁর মন ভরায় না। তিনি লেখেন ফীহি নাযার, এতে আপত্তির জায়গা আছে। কারণ আল্লাহ বলেননি নাকাসূ রুঊসাহুম, তারা মাথা নিচু করল। তিনি বলেছেন নুকিসূ আলা রুঊসিহিম। কুরতুবীর কাছে এর মানে, শুরুতে তারা যে অবস্থায় ছিল সেখানেই তাদের ফিরিয়ে দেওয়া হল।"
+          },
+          {
+            "en": "His point about wording can be seen beside 32:12, where the criminals are nakisu ru'usihim, hanging their heads, with no 'ala, upon, in between. That comparison is made here and is not al-Qurtubi's own. The two commentators are also not speaking of quite the same thing. Ibn Kathir mentions eyes on the ground and says nothing of shame; he goes on to explain the moment by bewilderment. Al-Qurtubi's doubt is about heads lowered in shame. Whether anyone's head was bowed that day is a question these texts leave without an agreed answer.",
+            "bn": "শব্দ নিয়ে তাঁর এই কথাটা ৩২:১২ আয়াতের পাশে রাখলে চোখে পড়ে। সেখানে অপরাধীরা নাকিসূ রুঊসিহিম, মাথা নিচু করে আছে, আর মাঝখানে 'আলা', অর্থাৎ 'উপর' শব্দটি নেই। তুলনাটা এই লেখার, কুরতুবীর নিজের নয়। দুই তাফসীরকার আবার ঠিক একই জিনিসের কথাও বলছেন না। ইবন কাসীর বলেন মাটির দিকে তাকানোর কথা, লজ্জার কথা তোলেন না, আর মুহূর্তটা ব্যাখ্যা করেন দিশেহারা ভাব দিয়ে। কুরতুবীর আপত্তি লজ্জায় মাথা নোয়ানো নিয়ে। সেদিন কারও মাথা সত্যিই নিচু হয়েছিল কি না, এ লেখাগুলোতে তার কোনো সর্বসম্মত জবাব নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Retreat or a Confession",
+          "bn": "পিছু হটা, নাকি স্বীকারোক্তি"
+        },
+        "p": [
+          {
+            "en": "Under all this lies one question: is their sentence a step back from the truth, or an admission of it? Some scholars of Arabic, whom at-Tabari does not name, said the crowd went back on what they had recognised of Ibrahim's (AS) proof. He finds that far from what is understood. Had they gone back on it, he says, they would have told him: it is you we ask, so tell us who did this, for we have heard that you did. Instead they spoke the truth. That, he concludes, is no retreat from what they knew; it is iqrar, an acknowledgement of it.",
+            "bn": "এসবের তলায় একটাই প্রশ্ন: তাদের কথাটা কি সত্য থেকে পিছু হটা, নাকি সত্যেরই স্বীকৃতি? কয়েকজন আরবি ভাষাবিদ, তাবারী যাঁদের নাম নেননি, বলেছেন ইবরাহীম (আঃ)-এর যুক্তির যতটুকু তারা বুঝেছিল, তা থেকেই তারা ফিরে গিয়েছিল। তাবারীর কাছে কথাটা বোধগম্য অর্থ থেকে দূরে। তিনি বলেন, ফিরেই যদি যেত, তবে তারা তাঁকে বলত: আমরা জিজ্ঞেস করছি তোমাকেই, বলো এ কাজ কে করেছে, আমরা তো শুনেছি তুমিই করেছ। অথচ তারা সত্য কথাটাই বলল। তাই তাঁর সিদ্ধান্ত, যা তারা জানত তা থেকে এ পিছু হটা নয়। এ হল ইকরার, সেই জানারই স্বীকৃতি।"
+          },
+          {
+            "en": "He answers as-Suddi as well: these people had not left the fitna before this, so they could not be turned back into it. Al-Baghawi and al-Qurtubi speak of a return, to disbelief, to ignorance and worship. The two sides seem to be looking at different things, at-Tabari at what the sentence says, the others at where its speakers went. The Muyassar has something of both: they turned over to falsehood, and what they argued with was Ibrahim's (AS) proof. The commentators do not settle it between them, and neither does this reflection.",
+            "bn": "সুদ্দীর কথারও তিনি জবাব দেন: এর আগে লোকগুলো তো ফিতনা থেকে বেরই হয়নি, তাহলে আবার তাতে উল্টে পড়বে কীভাবে? বাগাভী ও কুরতুবী বলেন ফিরে যাওয়ার কথা, কুফরের দিকে, মূর্খতা আর পূজার দিকে। মনে হয় দুই পক্ষ তাকিয়ে আছে দুই জিনিসের দিকে। তাবারী দেখছেন বাক্যটা কী বলছে, অন্যরা দেখছেন যারা বলছে তারা কোথায় গেল। মুয়াসসারে দুটোরই কিছু আছে: তারা বাতিলের দিকে উল্টে গেল, আর তর্কে আনল ইবরাহীম (আঃ)-এরই প্রমাণ। তাফসীরকারেরা নিজেদের মধ্যে এর মীমাংসা করেননি, এ লেখাও করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Grievance in Their Reply",
+          "bn": "জবাবের ভেতরে অভিযোগ"
+        },
+        "p": [
+          {
+            "en": "In what tone was it said? The commentators carry the sentence on in their own words. Al-Baghawi and the Muyassar have: so how can we ask them? Ibn Kathir has: so how can you tell us to ask them, if they speak, when you know that they do not? As-Sa'di's wording is the sharpest: how can you mock us and make fun of us, and order us to ask them, when you know they do not speak? In each of them the complaint is against the man who asked, and the silence of the idols passes as something everyone already knew.",
+            "bn": "কথাটা বলা হয়েছিল কোন সুরে? তাফসীরকারেরা বাক্যটাকে নিজের নিজের ভাষায় টেনে নিয়ে যান। বাগাভী ও মুয়াসসারের ভাষায়: তাহলে আমরা ওদের জিজ্ঞেস করি কীভাবে? ইবন কাসীরের ভাষায়: তুমি আমাদের কীভাবে বলো, ওরা কথা বললে ওদের জিজ্ঞেস করো, অথচ তুমি জানো ওরা কথা বলে না? সবচেয়ে তীক্ষ্ণ সা'দীর ভাষা: তুমি আমাদের নিয়ে ঠাট্টা-বিদ্রূপ করছ কীভাবে, ওদের জিজ্ঞেস করতে বলছ কীভাবে, যখন তুমি জানো ওরা কথা বলে না? সবার লেখাতেই অভিযোগটা প্রশ্নকারীর বিরুদ্ধে। আর মূর্তিদের নীরবতা পার হয়ে যায় সবার জানা কথা হিসেবে।"
+          },
+          {
+            "en": "The silence they brushed past is what Ibrahim (AS) asks about elsewhere in the Qur'an. In 26:72 he asks his people whether the idols hear them when they call. In 37:92 he turns to the idols themselves: what is the matter with you, that you do not speak? Here it is the worshippers who answer, though they mean only to be rid of the question. Al-Baghawi ends his note with the proof now on Ibrahim's side. What he builds from their sentence is told in 21:66, and it belongs to the reflection there.",
+            "bn": "যে নীরবতাকে তারা পাশ কাটিয়ে গেল, কুরআনের অন্য জায়গায় ইবরাহীম (আঃ) প্রশ্ন তোলেন ঠিক সেটা নিয়েই। ২৬:৭২ আয়াতে তিনি কওমকে জিজ্ঞেস করেন, তোমরা ডাকলে ওরা কি শোনে? ৩৭:৯২ আয়াতে তিনি মূর্তিগুলোকেই বলেন, তোমাদের কী হল যে কথা বলছ না? এখানে জবাবটা দিচ্ছে পূজারিরা নিজেরাই, যদিও তারা চায় শুধু প্রশ্নটা ঝেড়ে ফেলতে। বাগাভী তাঁর কথা শেষ করেন এভাবে যে প্রমাণ এখন ইবরাহীমের পক্ষে। তাদের এই বাক্য থেকে তিনি কী দাঁড় করান, তা আছে ২১:৬৬ আয়াতে, আর সে কথা সেখানকার আলোচনার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hearing My Own Excuse",
+          "bn": "নিজের অজুহাত নিজে শোনা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse, so none is offered. One thing needs saying plainly. The verse describes a particular crowd, Ibrahim's (AS) own idol-worshipping people, on the day they questioned him, and it describes only what the text describes. It licenses nothing against any living person or community. The hard words the commentators use, wretchedness, ignorance, stubbornness, are said about that crowd. They are not labels for a neighbour of another faith, or for whoever happens to be losing an argument with us.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদিস জোড়েনি, তাই এখানেও কোনো হাদিস আনা হল না। একটা কথা সোজাসুজি বলা দরকার। আয়াতটি নির্দিষ্ট এক ভিড়ের বর্ণনা দেয়: ইবরাহীম (আঃ)-এর নিজের মূর্তিপূজারি কওম, যেদিন তারা তাঁকে জেরা করছিল। আয়াতের পাঠে যা আছে, বর্ণনা ততটুকুই। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। তাফসীরকারদের কঠিন শব্দগুলো, দুর্ভাগ্য, মূর্খতা, জেদ, ওই ভিড়টাকে নিয়েই বলা। অন্য ধর্মের প্রতিবেশী, বা আমাদের সঙ্গে তর্কে যে হেরে যাচ্ছে, তার গায়ে সাঁটার তকমা এগুলো নয়।"
+          },
+          {
+            "en": "The verse is more useful turned toward oneself. When I am cornered I also reach for true sentences to guard a false position. Everyone knows it does me no good, I say, about something I have no plan to leave. The words are honest and the use I make of them is not. At-Tabari's picture of an argument standing on its head gives me a test: whose case does my defence really prove? And al-Baghawi's patient gives a warning, that feeling better for an hour is not yet being well. If my own excuse has told me the truth, I can stop there and act on it.",
+            "bn": "আয়াতটা বেশি কাজে লাগে নিজের দিকে ফেরালে। কোণঠাসা হলে আমিও ভুল অবস্থান বাঁচাতে সত্য কথা হাতড়াই। যে জিনিস ছাড়ার কোনো ইচ্ছা নেই, সেটা নিয়েই বলি, এতে যে আমার কোনো লাভ নেই তা তো সবাই জানে। কথাটা সৎ, কিন্তু যে কাজে লাগাচ্ছি তা সৎ নয়। যুক্তি মাথার উপর উল্টে দাঁড়ানোর যে ছবি তাবারী দেন, তা থেকে একটা পরীক্ষা পাই: আমার সাফাই আসলে কার কথা প্রমাণ করছে? বাগাভীর রোগী দেয় একটা সতর্কতা: এক ঘণ্টা ভালো লাগা মানেই সেরে ওঠা নয়। আমার অজুহাতই যদি আমাকে সত্যটা বলে দেয়, তবে সেখানেই থেমে সে অনুযায়ী কাজ শুরু করা যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "21:66": {
     "sections": [
       {

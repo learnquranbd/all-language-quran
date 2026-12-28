@@ -68823,6 +68823,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give from what Allah has given you, and guard yourself from what He forbids; let neither one become your excuse for leaving out the other.",
     "lessonBn": "আল্লাহ যা দিয়েছেন তা থেকে দিন, আর তিনি যা নিষেধ করেছেন তা থেকে নিজেকে বাঁচান। একটিকে অজুহাত বানিয়ে অন্যটি ছেড়ে দেবেন না।"
+  },
+  "21:65": {
+    "reflectionEn": "They have been told to ask their gods, and they cannot. A moment ago they had blamed themselves. Now the picture turns over, and out comes a sentence meant as a defence: you know very well that these do not speak. It is true, every word of it, and it is the whole case against them. They think they are answering Ibrahim, and they are agreeing with him. I recognise that sentence. I have defended a habit by explaining how little it gives me. I have answered a fair question by complaining that it was asked. The truth was already in my mouth; I was only using it to protect the wrong thing. What would change if I listened to my own excuses as carefully as I speak them?",
+    "reflectionBn": "তাদের বলা হয়েছে নিজেদের দেবতাদের জিজ্ঞেস করতে, আর তারা তা পারছে না। একটু আগেই তারা নিজেদের দোষ দিয়েছিল। এখন ছবিটা উল্টে গেল। আত্মপক্ষ সমর্থনে মুখ থেকে বেরোল একটা কথা: তুমি তো ভালো করেই জানো, এরা কথা বলে না। কথাটার প্রতিটি শব্দ সত্য, আর তাদের বিরুদ্ধে পুরো মামলাটাও ওখানেই। তারা ভাবছে ইবরাহীম (আঃ)-কে জবাব দিচ্ছে, অথচ তাঁর কথাতেই সায় দিচ্ছে। এমন কথা আমার চেনা। কোনো অভ্যাসের পক্ষ নিতে গিয়ে আমি নিজেই বলে ফেলেছি, ওটা আমাকে কত কম দেয়। ন্যায্য প্রশ্নের জবাবে অভিযোগ করেছি, প্রশ্নটা করা হলো কেন। সত্যটা আমার মুখেই ছিল, শুধু তা দিয়ে আগলে রাখছিলাম ভুল জিনিসকে। নিজের অজুহাতগুলো যত যত্নে বলি, তত যত্নে যদি শুনতাম, কী বদলে যেত?",
+    "pointsEn": [
+      "Which excuse of mine, if I heard it from someone else, would I take as proof that they should stop?",
+      "When a fair question corners me, do I answer it, or do I complain about the person who asked?",
+      "What have I already said aloud about a habit of mine that my actions still ignore?",
+      "After I last admitted a fault, how long did it take me to slide back to where I was, and what pulled me?",
+      "Whom could I ask to remind me of my own honest words when I start arguing against them?"
+    ],
+    "pointsBn": [
+      "আমার কোন অজুহাতটা অন্য কারও মুখে শুনলে আমি ভাবতাম, এবার তো তার থেমে যাওয়াই উচিত?",
+      "ন্যায্য কোনো প্রশ্নে আটকে গেলে আমি কি জবাব দিই, নাকি যে প্রশ্ন করেছে তার নামে অভিযোগ তুলি?",
+      "নিজের কোনো অভ্যাস নিয়ে আমি মুখে কী স্বীকার করেছি, যা আমার কাজকর্ম এখনো কানে তোলেনি?",
+      "শেষবার দোষ মেনে নেওয়ার পর আগের জায়গায় ফিরে যেতে আমার কতদিন লেগেছিল? কীসে টেনেছিল?",
+      "আমি যখন নিজের সৎ কথার বিরুদ্ধেই তর্ক শুরু করি, তখন কথাটা মনে করিয়ে দিতে কাকে বলে রাখতে পারি?"
+    ],
+    "lessonEn": "Listen to the defence you give when you are cornered. If your own words prove the other side right, stop defending and follow the truth you have just spoken.",
+    "lessonBn": "কোণঠাসা হলে নিজের পক্ষে যা বলেন, তা মন দিয়ে শুনুন। নিজের কথাই যদি অপর পক্ষকে সঠিক প্রমাণ করে, তবে তর্ক থামিয়ে এইমাত্র বলা সত্যটার পথ ধরুন।"
   }
 };
 
