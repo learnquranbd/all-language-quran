@@ -21471,6 +21471,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:214": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Or That Joins a Conversation",
+          "bn": "'নাকি' দিয়ে শুরু যে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Am hasibtum an tadkhulu-l-jannah: or did you think that you would enter the Garden? At-Tabari stops at the first small word. Nobody, he says, opens a conversation with am. To ask a man out of nowhere, or is your brother with you?, would mean nothing. But say to him, are you a man sure of your own strength, or is your brother with you to help you?, and the question stands, because something came before it. So the verse opens in the middle of a conversation.",
+            "bn": "আম হাসিবতুম আন তাদখুলুল জান্নাহ: নাকি তোমরা ভেবেছ, জান্নাতে ঢুকে যাবে? প্রথম ছোট শব্দটাতেই তাবারী থামেন। তিনি বলেন, আম দিয়ে কেউ কথা শুরু করে না। হঠাৎ কাউকে 'নাকি তোমার ভাই তোমার কাছে আছে?' জিজ্ঞেস করলে তার কোনো মানে দাঁড়ায় না। কিন্তু যদি বলা হয়, 'তুমি কি নিজের শক্তির উপর ভরসা করা মানুষ, নাকি তোমার ভাই তোমার সঙ্গে আছে, যে সাহায্য করবে?', তখন কথাটা ঠিক হয়, কারণ আগে কিছু বলা হয়েছে। আয়াতটি তাই শুরু হয় এক কথার মাঝখানে।"
+          },
+          {
+            "en": "What came before it? Ma'arif al-Qur'an answers from the run of the surah. The previous verse, it says, showed the hostility prophets and believers had met, and so comforted Muslims hurt by mockery. This one recounts the suffering those earlier people went through, and it too is meant to console. At-Tabari hears the address as you who believe in Allah and His messengers. The question corrects an assumption, but the people it corrects are believers. The reflection on 3:142 studies the same opening words, asked there after Uhud.",
+            "bn": "আগে কী ছিল? মাআরিফুল কুরআন জবাব দেয় সূরার ধারা থেকে। আগের আয়াত দেখিয়েছে, নবী ও মুমিনেরা কত শত্রুতার মুখে পড়েছেন। বিদ্রূপে আহত মুসলমানদের জন্য সেটা ছিল সান্ত্বনা। এ আয়াত আরও এগিয়ে আগের মানুষদের কষ্টের কথা বলে, আর এর উদ্দেশ্যও সান্ত্বনা দেওয়া। তাবারীর ব্যাখ্যায় সম্বোধনটা এই: হে আল্লাহ ও তাঁর রাসূলদের প্রতি ঈমান আনা মানুষেরা। প্রশ্নটা একটা ধারণা শুধরে দেয়, তবে যাদের শুধরে দেয় তারা মুমিন। একই শুরুর কথা উহুদের পরে আবার এসেছে, তার আলোচনা আছে ৩:১৪২ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Like of Those Before",
+          "bn": "আগের মানুষদের মতো"
+        },
+        "p": [
+          {
+            "en": "Wa lamma ya'tikum mathalu-lladhina khalaw min qablikum: while there has not yet come to you the like of what came to those who passed on before you. Mathal here means likeness, say at-Tabari and al-Qurtubi. You have not been tested, al-Qurtubi explains, with the like of what they were tested with, so as to be patient as they were patient. Ibn Kathir's word for it is sunnah, their way. At-Tabari describes them as followers of the prophets and messengers; al-Baghawi counts the prophets themselves among them.",
+            "bn": "ওয়া লাম্মা ইয়া'তিকুম মাসালুল্লাযীনা খালাও মিন কাবলিকুম: অথচ তোমাদের আগে যারা চলে গেছে, তাদের উপর যা এসেছিল তার মতো কিছু এখনো তোমাদের কাছে আসেনি। তাবারী ও কুরতুবী বলেন, মাসাল এখানে সাদৃশ্য। কুরতুবীর ব্যাখ্যা: তারা যেভাবে পরীক্ষিত হয়েছিল, তোমরা এখনো তেমন পরীক্ষায় পড়োনি যে তাদের মতো সবর করবে। ইবন কাসীর এর জন্য বলেন সুন্নাহ, অর্থাৎ তাদের রীতি। তাবারীর বর্ণনায় তারা নবী-রাসূলদের অনুসারী। বাগাভী স্বয়ং নবীদেরও তাদের মধ্যে ধরেন।"
+          },
+          {
+            "en": "Does this mean that nobody reaches the Garden without great suffering? Ma'arif al-Qur'an raises that very question. It answers that the Qur'an and the sayings of the Prophet ﷺ show many sinners entering by Allah's grace, mercy and forgiveness. Hardship, it explains, has levels. The lowest is to resist the self's desires and Satan, or to strengthen faith against what works against it, and that is within every Muslim's reach. So nobody is left wholly untried, and nothing here sends anyone out looking for pain.",
+            "bn": "তাহলে কি বড় কষ্ট ছাড়া কেউ জান্নাতে যাবে না? মাআরিফুল কুরআন নিজেই প্রশ্নটা তোলে। তার জবাব: কুরআন ও নবী ﷺ-এর বাণী থেকে জানা যায়, বহু গুনাহগার আল্লাহর অনুগ্রহ, রহমত ও মাগফিরাতে জান্নাতে যাবে। কষ্টেরও স্তর আছে। সবচেয়ে নিচের স্তর হলো নিজের খেয়ালখুশি আর শয়তানের বিরুদ্ধে দাঁড়ানো, কিংবা ঈমানের বিরুদ্ধে যা কাজ করে তার সামনে ঈমানকে মজবুত করা। এটুকু প্রত্যেক মুসলিমের সাধ্যে আছে। তাই পরীক্ষার পুরো বাইরে কেউ নয়, আবার কষ্ট খুঁজে বেড়াতেও এখানে কাউকে বলা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Want, Sickness, Then Fear",
+          "bn": "অভাব, অসুখ, তারপর ভয়"
+        },
+        "p": [
+          {
+            "en": "Massathumu-l-ba'sa'u wa-d-darra': want and hardship touched them. Ibn Kathir lists twelve early names, from Ibn Mas'ud and Ibn 'Abbas (RA) to as-Suddi and Muqatil ibn Hayyan, who explained al-ba'sa' as poverty, and he gives ad-darra' from Ibn 'Abbas as sickness. At-Tabari says much the same: severe need, then illnesses and ailments. Al-Baghawi adds to the second word zamanah, an infirmity that stays. So the list begins with things that happen inside ordinary homes: money that runs out, and a body that fails.",
+            "bn": "মাসসাতহুমুল বা'সাউ ওয়াদ দাররা: অভাব আর কষ্ট তাদের ছুঁয়েছিল। ইবন কাসীর প্রথম যুগের ১২ জনের নাম দেন, ইবন মাসউদ ও ইবন আব্বাস (রাঃ) থেকে সুদ্দী ও মুকাতিল ইবন হাইয়ান পর্যন্ত। তাঁদের সবার কাছে বা'সা মানে দারিদ্র্য। আর দাররার অর্থ তিনি ইবন আব্বাস থেকে আনেন: অসুস্থতা। তাবারীর কথাও প্রায় একই: চরম অভাব, তারপর রোগব্যাধি। দ্বিতীয় শব্দে বাগাভী যোগ করেন যামানা, যে অক্ষমতা আর ছেড়ে যায় না। তালিকাটা তাই শুরু হয় সাধারণ ঘরের ভেতরের ঘটনা দিয়ে: টাকা ফুরিয়ে যাওয়া, শরীর ভেঙে পড়া।"
+          },
+          {
+            "en": "Then wa zulzilu: and they were shaken. In this place, at-Tabari says, the shaking is fear of the enemy, not an earthquake. Al-Qurtubi notes that the word is used of people's circumstances as well as their bodies. As-Sa'di fills the fear with threats, exile, and the loss of wealth and of loved ones. Here Allah names it all openly, the need, the sickness and the fear, and no word of the verse finds fault with those who felt it.",
+            "bn": "তারপর ওয়া যুলযিলু: আর তাদের কাঁপিয়ে দেওয়া হয়েছিল। তাবারী বলেন, এ জায়গায় কম্পন মানে শত্রুর ভয়, ভূমিকম্প নয়। কুরতুবী জানান, শব্দটা মানুষের শরীরের বেলায় যেমন, তার অবস্থার বেলায়ও তেমনি চলে। সা'দী এই ভয়ের ভেতরে দেখান হুমকি, দেশছাড়া হওয়া, সম্পদ হারানো আর প্রিয়জন হারানো। এখানে অভাব, অসুখ, ভয়, সবকিছুর নাম আল্লাহ খোলাখুলি নেন, আর যারা তা অনুভব করেছিল আয়াতের কোনো শব্দ তাদের দোষ ধরে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Settings for One Verse",
+          "bn": "এক আয়াতের তিন পটভূমি"
+        },
+        "p": [
+          {
+            "en": "When did the verse come down? At-Tabari records one setting, as what the people of interpretation hold: the day of the Trench, when the believers met fear, cold and want together. He carries it by his chains from as-Suddi and Qatadah. Al-Baghawi names the same two men, and al-Qurtubi adds that most commentators say so. The reflections on 33:10 and 33:11 tell of that siege, and of how the believers were shaken in it.",
+            "bn": "আয়াতটি কখন নেমেছিল? তাবারী একটি পটভূমিই লেখেন, তাফসীরের আলিমদের মত হিসেবে: খন্দকের দিন। সেদিন মুমিনদের উপর একসঙ্গে এসেছিল ভয়, ঠান্ডা আর অভাব। নিজের সনদে তিনি কথাটি আনেন সুদ্দী ও কাতাদা থেকে। বাগাভীও এই দুজনের নাম নেন। কুরতুবী যোগ করেন, বেশিরভাগ মুফাসসিরের মত এটাই। সেই অবরোধের কথা, আর তাতে মুমিনেরা কীভাবে কেঁপে উঠেছিলেন, তা আছে ৩৩:১০ ও ৩৩:১১ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Two other views are recorded. Under the words it was said, naming nobody, al-Qurtubi and al-Baghawi mention Uhud. The third looks to the emigrants; al-Baghawi gives it from 'Ata' and al-Qurtubi from a group. They had left their homes and wealth in the hands of the idolaters, choosing the pleasure of Allah and His Messenger ﷺ, and the verse came to soothe their hearts. These commentaries grade none of the three, and no choice is made here. Each places the words among people already hurting.",
+            "bn": "আরও দুটি মত লেখা আছে। কারও নাম না নিয়ে, শুধু 'বলা হয়েছে' বলে, কুরতুবী ও বাগাভী উহুদের কথা আনেন। তৃতীয় মতটি মুহাজিরদের নিয়ে। বাগাভী তা আনেন আতা থেকে, কুরতুবী একদল থেকে। আল্লাহ ও তাঁর রাসূল ﷺ-এর সন্তুষ্টি বেছে নিয়ে তাঁরা ঘরবাড়ি ও সম্পদ মুশরিকদের হাতে ফেলে এসেছিলেন, আর আয়াতটি এসেছিল তাঁদের মন জুড়াতে। এই তাফসীরগুলোতে তিন মতের কোনোটির মান বলা হয়নি, এখানেও কোনোটি বেছে নেওয়া হচ্ছে না। তিনটিই কথাগুলোকে বসায় আগে থেকেই কষ্টে থাকা মানুষের মাঝে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Endings to Yaqul",
+          "bn": "ইয়াকূলের দুই পাঠ"
+        },
+        "p": [
+          {
+            "en": "Hatta yaqula-r-rasul: until the messenger says. The verb is recited in two accepted ways. Nafi' read yaqulu, with u at the end, and al-Qurtubi says the rest read yaqula, with a. Al-Baghawi explains that the a follows the outward form of the word, since hatta gives that ending to a verb still to come, while the u is there because the sense is already past: until the messenger said. Either way it is the same people and the same question.",
+            "bn": "হাত্তা ইয়াকূলার রাসূল: শেষে রাসূল বলে ওঠেন। ক্রিয়াটি দুইভাবে পড়া হয়, আর দুটিই গৃহীত কিরাআত। নাফি' পড়েছেন ইয়াকূলু, শেষে পেশ দিয়ে। কুরতুবী জানান, বাকিরা পড়েছেন ইয়াকূলা, যবর দিয়ে। বাগাভী বুঝিয়ে দেন, যবর এসেছে শব্দের বাইরের রূপ ধরে, কারণ সামনে ঘটবে এমন ক্রিয়ায় হাত্তা যবর দেয়। আর পেশ এসেছে কারণ অর্থের দিক থেকে ঘটনাটা অতীত: শেষে রাসূল বলেছিলেন। যেভাবেই পড়া হোক, মানুষগুলো একই, প্রশ্নও একই।"
+          },
+          {
+            "en": "The commentators differ on which ending is stronger. At-Tabari holds the a to be the more correct and more eloquent here, because the shaking was drawn out over time. Al-Qurtubi quotes an-Nahhas the other way: the u is clearer and sounder in meaning, because the saying arose from the shaking and was not cut off from it. He also quotes Makki, who chose the a because the body of readers is upon it. This is a discussion of grammar, and whoever recites either is reciting the Qur'an.",
+            "bn": "কোন পাঠ বেশি জোরালো, তা নিয়ে তাফসীরকারদের মত আলাদা। তাবারীর কাছে এখানে যবরই বেশি সঠিক ও বেশি সাবলীল, কারণ কম্পনটা চলেছিল লম্বা সময় ধরে। কুরতুবী নাহহাসের উল্টো মত উদ্ধৃত করেন: পেশের পাঠ অর্থের দিক থেকে বেশি স্পষ্ট ও বেশি ঠিক, কারণ কথাটা কম্পন থেকেই উঠে এসেছিল, তা থেকে আলাদা ছিল না। তিনি মাক্কীর কথাও আনেন, যিনি যবর বেছে নিয়েছেন, কারণ কারীদের বড় অংশ তা-ই পড়েন। আলোচনাটা ব্যাকরণের। যে যেটাই পড়ুক, সে কুরআনই পড়ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Voice Says Near",
+          "bn": "'কাছেই' কথাটা কার?"
+        },
+        "p": [
+          {
+            "en": "Who is the messenger here? Al-Qurtubi gives three answers. Muqatil said he is Sha'ya (AS), whom al-Qurtubi's text also calls al-Yasa' (AS). Al-Kalbi said it is every messenger who was strained among his people until he asked this. From ad-Dahhak it is related that he is Muhammad ﷺ; the occasion points to that, al-Qurtubi remarks, and Allah knows best. Al-Qurtubi also says the word names the whole kind. Ibn Jurayj, in at-Tabari, says only: the best of them and the most knowing of Allah.",
+            "bn": "এখানে রাসূল কে? কুরতুবী তিনটি জবাব আনেন। মুকাতিল বলেছেন, তিনি শা'ইয়া (আঃ), কুরতুবীর লেখায় যাঁর আরেক নাম আল-ইয়াসাআ (আঃ)। কালবী বলেছেন, কথাটি প্রত্যেক রাসূলের বেলায়, যিনি নিজের উম্মতের মাঝে কষ্ট সইতে সইতে শেষে এ প্রশ্ন করেছেন। দাহহাক থেকে বর্ণিত, তিনি মুহাম্মাদ ﷺ। কুরতুবী মন্তব্য করেন, আয়াত নাযিলের ঘটনা সেদিকেই ইশারা করে, আর আল্লাহই ভালো জানেন। তিনি এ-ও বলেন, শব্দটি জাতিবাচক। তাবারীতে ইবন জুরাইজ শুধু বলেন: তিনি তাদের মধ্যে সেরা, আল্লাহকে সবচেয়ে বেশি জানেন।"
+          },
+          {
+            "en": "And who speaks the last sentence, ala inna nasra-llahi qarib? Al-Qurtubi reports that most interpreters take the speech, to the end of the verse, as the words of the messenger and the believers. Yet the gloss he joins to this runs: they found the help slow, so Allah said, surely the help of Allah is near. He also allows that it may be a fresh announcement from Allah once the quotation is complete. In their own paraphrases at-Tabari, al-Baghawi, Ibn Kathir and as-Sa'di give the sentence to Allah.",
+            "bn": "আর শেষ বাক্যটি কার, আলা ইন্না নাসরাল্লাহি কারীব? কুরতুবী জানান, বেশিরভাগ ব্যাখ্যাকারের মতে আয়াতের শেষ পর্যন্ত পুরো কথাটাই রাসূল ও মুমিনদের। তবে এর সঙ্গে যে ব্যাখ্যা তিনি জোড়েন তা এ রকম: সাহায্য আসতে দেরি হচ্ছে বলে তাঁদের মনে হলো, তখন আল্লাহ বললেন, নিশ্চয়ই আল্লাহর সাহায্য কাছেই। তিনি এ-ও সম্ভব মনে করেন যে উদ্ধৃতি শেষ হওয়ার পর এটি আল্লাহর পক্ষ থেকে নতুন এক ঘোষণা। তাবারী, বাগাভী, ইবন কাসীর ও সা'দী নিজেদের ব্যাখ্যায় বাক্যটি আল্লাহর কথা হিসেবেই আনেন।"
+          },
+          {
+            "en": "Another group hears two voices: the believers ask when the help of Allah will come, and the messenger answers that it is near. On this view he is named first for his rank, and their words come first because they were spoken first. Al-Qurtubi then quotes Ibn 'Atiyyah, who calls this arbitrary, since the words can be taken as they stand without difficulty. Each view is left here with those who held it.",
+            "bn": "আরেক দল শোনেন দুটি কণ্ঠ। মুমিনেরা জিজ্ঞেস করেন আল্লাহর সাহায্য কখন, আর রাসূল জবাব দেন, তা কাছেই। এ মতে মর্যাদার কারণে রাসূলের নাম আগে এসেছে, আর মুমিনদের কথা আগে এসেছে কারণ তা আগে বলা হয়েছিল। এরপর কুরতুবী ইবন আতিয়্যার কথা উদ্ধৃত করেন। তাঁর মতে এ ব্যাখ্যা দলিল ছাড়া চাপানো, কারণ কথাগুলো যেভাবে আছে সেভাবে নিতে কোনো অসুবিধা নেই। প্রতিটি মত এখানে যাঁর, তাঁর নামেই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They Asked When, Not Whether",
+          "bn": "প্রশ্ন ছিল কখন, সংশয় নয়"
+        },
+        "p": [
+          {
+            "en": "Mata nasru-llah: when is the help of Allah? On one point the commentators are firm. From the messenger, al-Qurtubi says, this seeks to hasten the help; it is not doubt or suspicion. As-Sa'di says they felt the help slow in coming while they were certain of it, and spoke because the matter was so severe and so tight. The Muyassar too reads it as asking Allah to hasten His help. Ibn Kathir hears prayer in it: they were asking for victory, and for relief to come near.",
+            "bn": "মাতা নাসরুল্লাহ: আল্লাহর সাহায্য কখন? একটি কথা তাফসীরকারেরা জোর দিয়ে বলেন। কুরতুবী বলেন, রাসূলের মুখে এ কথা সাহায্য তাড়াতাড়ি চাওয়ার জন্য, সন্দেহ বা সংশয় থেকে নয়। সা'দী বলেন, সাহায্য আসতে দেরি হচ্ছে বলে তাঁদের মনে হয়েছিল, অথচ তা নিয়ে তাঁদের ইয়াকীন ছিল পুরোপুরি। অবস্থা এত কঠিন আর এত সংকীর্ণ ছিল বলেই কথাটা মুখে এসেছিল। মুয়াসসারও বলে, আল্লাহর সাহায্য তাড়াতাড়ি চেয়েই তাঁরা এ কথা বলেছিলেন। ইবন কাসীর এতে দুআ শোনেন: তাঁরা বিজয় চাইছিলেন, চাইছিলেন মুক্তি কাছে আসুক।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an gives the fullest account. The cry did not come from doubt, which would not befit their station. Allah had promised help and left its time and place unstated, and so these words, said in distress, showed a longing for it to come early. Such a prayer, it says, goes against neither trust in Allah nor the rank of prophethood, for Allah favours the earnest supplication of His servants. Their when was itself a way of turning to Him. In the reflection on 12:110, on another long delay, 'A'ishah (RA) refuses the idea that messengers ever suspected their Lord of failing them.",
+            "bn": "সবচেয়ে খোলাসা করে বলে মাআরিফুল কুরআন। এ আর্তি সন্দেহ থেকে আসেনি। সন্দেহ তাঁদের মর্যাদার সঙ্গে মানায় না। আল্লাহ সাহায্যের ওয়াদা দিয়েছিলেন, কিন্তু সময় ও জায়গা বলে দেননি। তাই কষ্টের মধ্যে বলা এ কথায় ছিল সাহায্য তাড়াতাড়ি আসার আকুলতা। মাআরিফ বলে, এমন দুআ তাওয়াক্কুলের বিরুদ্ধে যায় না, নবুওয়াতের মর্যাদার বিরুদ্ধেও নয়। কারণ বান্দার আকুল মিনতি আল্লাহ পছন্দ করেন। তাঁদের 'কখন' ছিল তাঁর দিকেই ফেরা। আরেক দীর্ঘ বিলম্বের কথা আছে ১২:১১০ আয়াতের লেখায়। রব তাঁদের নিরাশ করবেন, রাসূলগণ কখনো এমন ধারণা করেছেন, এ কথা আয়েশা (রাঃ) সেখানে স্পষ্ট নাকচ করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Khabbab Asks for Help",
+          "bn": "খাব্বাব সাহায্য চাইলেন"
+        },
+        "p": [
+          {
+            "en": "Beside the shaking Ibn Kathir sets a report from Khabbab ibn al-Aratt (RA). Al-Bukhari has it (3612), and its wording is in the reflection on 29:2 and 29:3; this is the gist. The Prophet ﷺ was resting in the shade of the Ka'bah when his Companions asked him to seek help and pray for them. He told them of people before them who suffered gravely and kept their religion. He swore that this matter would be completed, and told them they were hasty. They had asked out of pain, and his answer carried a promise.",
+            "bn": "কম্পনের কথার পাশে ইবন কাসীর আনেন খাব্বাব ইবনুল আরাত (রাঃ)-এর একটি বর্ণনা। এটি আছে বুখারীতে (৩৬১২)। এর পুরো কথা ২৯:২ ও ২৯:৩ আয়াতের লেখায় দেওয়া আছে, তাই এখানে শুধু সারকথা। নবী ﷺ কা'বার ছায়ায় বিশ্রাম নিচ্ছিলেন। সাহাবীরা বললেন, তিনি যেন তাঁদের জন্য সাহায্য চান, দুআ করেন। তিনি শোনালেন আগের মানুষদের কথা, যারা কঠিন কষ্ট সয়েও দীন ছাড়েনি। তারপর কসম করে বললেন, এ বিষয় পূর্ণ হবেই। আর বললেন, তাঁরা তাড়াহুড়া করছেন। তাঁরা চেয়েছিলেন কষ্ট থেকে, আর তাঁর জবাবে ছিল একটি ওয়াদা।"
+          },
+          {
+            "en": "Under this verse Ibn Kathir also recalls Heraclius questioning Abu Sufyan, who was then still an opponent of the Prophet ﷺ. In al-Bukhari (2804), through Ibn 'Abbas (RA), Heraclius says to him: \"I asked you how your fighting with him went, and you said that war goes by turns and changes hands. So it is with the messengers: they are tried, and then the outcome is theirs.\" (our translation) These are a ruler's words, not a hadith of the Prophet ﷺ.",
+            "bn": "এ আয়াতের ব্যাখ্যায় ইবন কাসীর আবু সুফিয়ানকে করা হিরাক্লিয়াসের প্রশ্নও মনে করিয়ে দেন। আবু সুফিয়ান তখনো নবী ﷺ-এর বিরোধী পক্ষে। বুখারীতে (২৮০৪) ইবন আব্বাস (রাঃ)-এর সূত্রে আছে, হিরাক্লিয়াস তাঁকে বলেন: \"আমি তোমাকে জিজ্ঞেস করেছিলাম তাঁর সঙ্গে তোমাদের যুদ্ধ কেমন গেছে। তুমি বললে, যুদ্ধ চলে পালা করে, হাত বদলায়। রাসূলদের বেলায়ও এমনই: তাঁদের পরীক্ষা করা হয়, তারপর শেষ পরিণতি হয় তাঁদেরই।\" (আমাদের অনুবাদ) এ কথা এক শাসকের, নবী ﷺ-এর হাদীস নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Someone Still Waiting",
+          "bn": "এখনো যিনি অপেক্ষায়"
+        },
+        "p": [
+          {
+            "en": "Surely the help of Allah is near. Ibn Kathir reads this beside 94:5 and 94:6, ease with hardship, and says that as hardship comes, help like it comes down. As-Sa'di says that whenever a matter tightens it widens, and that for whoever stays patient and holds on, the trial turns into a gift. The verse says near and gives no date.",
+            "bn": "নিশ্চয়ই আল্লাহর সাহায্য কাছেই। ইবন কাসীর এ কথা পড়েন ৯৪:৫ ও ৯৪:৬ আয়াতের পাশে, যেখানে কষ্টের সঙ্গে আছে স্বস্তি। তিনি বলেন, কষ্ট যেমন আসে, তার মতো সাহায্যও নামে। সা'দী বলেন, ব্যাপার যতবার সংকীর্ণ হয়, ততবার প্রশস্তও হয়। যে সবর করে আর লেগে থাকে, তার জন্য পরীক্ষা হয়ে যায় উপহার। আয়াত বলে কাছেই, কোনো তারিখ দেয় না।"
+          },
+          {
+            "en": "Perhaps you have been tired for a long time: an illness that stays, a debt, a grief, a house where nothing seems to change. This verse does not say why it came to you, and nobody else can claim to know. It does not blame you for asking. A messenger and the believers with him were shaken, and they asked when, and the commentators call that prayer and longing. You may ask it too. You may also weep, rest, and let someone carry part of the load with you.",
+            "bn": "হয়তো আপনি অনেক দিন ধরে ক্লান্ত। যে অসুখ সারে না, ঋণ, শোক, এমন এক ঘর যেখানে কিছুই বদলায় না। এ আয়াত বলে না কেন তা আপনার উপর এল, আর অন্য কেউও তা জানার দাবি করতে পারে না। জিজ্ঞেস করার জন্য আয়াত আপনাকে দোষও দেয় না। একজন রাসূল ও তাঁর সঙ্গের মুমিনেরা কেঁপে উঠেছিলেন, জিজ্ঞেস করেছিলেন কখন। তাফসীরকারেরা একে বলেন দুআ আর আকুলতা। আপনিও জিজ্ঞেস করতে পারেন। কাঁদতে পারেন, বিশ্রাম নিতে পারেন, বোঝার একটা ভাগ কাউকে বইতে দিতে পারেন।"
+          },
+          {
+            "en": "The verse speaks of earlier communities and of the first Muslims in a hard season. It licenses nothing against any living person or community, and it hands nobody the right to call another person's pain a test they are failing. For company on such days there is the reflection on 94:5 and 94:6, which speaks also to the one whose ease has not yet come. Tonight a line in your own words may be enough: my Lord, You know how long this has been; bring Your help near.",
+            "bn": "আয়াতটি বলে আগের উম্মতদের কথা, আর কঠিন সময়ে থাকা প্রথম মুসলমানদের কথা। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। অন্যের কষ্ট দেখে 'তুমি পরীক্ষায় হেরে যাচ্ছ' বলার অধিকারও কাউকে দেয় না। এমন দিনে সঙ্গ দিতে পারে ৯৪:৫ ও ৯৪:৬ আয়াতের লেখা, যেখানে তার কথাও আছে যার স্বস্তি এখনো আসেনি। আজ রাতে নিজের ভাষায় একটি লাইনই যথেষ্ট হতে পারে: হে আমার রব, আপনি জানেন কত দিন হয়ে গেল, আপনার সাহায্য কাছে এনে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "2:215": {
     "sections": [
       {

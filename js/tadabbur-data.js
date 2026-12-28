@@ -71663,6 +71663,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not let the Qur'an pass you as a voice alone: stop at one ayah, find out what it says, and answer it with something you do.",
     "lessonBn": "কুরআনকে শুধু একটা কণ্ঠ হয়ে কানের পাশ দিয়ে চলে যেতে দেবেন না। একটি আয়াতে থামুন, কী বলা হলো জেনে নিন, আর কোনো একটা কাজ দিয়ে তার জবাব দিন।"
+  },
+  "2:214": {
+    "reflectionEn": "There are nights when the question comes out before I can tidy it: when? When will this lift, when will help arrive? I used to treat the question itself as a failure. Then I read that a messenger, and the believers standing with him, touched by want and illness and shaken by fear, said those very words: when is the help of Allah? They did not ask whether. They turned to the only One who could answer, and He has kept their words in His Book. The reply comes at once: the help of Allah is near. It names no date, and it does not tell me why this came to me. But it lets me ask, and it shows me which way to face while I wait.",
+    "reflectionBn": "কোনো কোনো রাতে প্রশ্নটা গুছিয়ে নেওয়ার আগেই মুখে চলে আসে: কখন? কখন এ কষ্ট সরবে, কখন সাহায্য আসবে? একসময় প্রশ্নটাকেই আমি নিজের ব্যর্থতা ভাবতাম। তারপর পড়লাম, একজন রাসূল আর তাঁর সঙ্গের মুমিনেরা, অভাব ও অসুখ যাদের ছুঁয়েছিল, ভয় যাদের কাঁপিয়ে দিয়েছিল, ঠিক এই কথাই বলেছিলেন: আল্লাহর সাহায্য কখন? সাহায্য আসবে কি না, সে প্রশ্ন তাঁরা করেননি। জবাব যাঁর হাতে, তাঁর দিকেই ফিরেছিলেন, আর তিনি তাঁদের কথা নিজের কিতাবে রেখে দিয়েছেন। জবাব আসে সঙ্গে সঙ্গে: আল্লাহর সাহায্য কাছেই। কোনো তারিখ বলা হয়নি, আমার উপর এ কষ্ট কেন এল তা-ও নয়। তবু আয়াত আমাকে জিজ্ঞেস করতে দেয়, আর দেখিয়ে দেয় অপেক্ষার সময় মুখ কোন দিকে রাখব।",
+    "pointsEn": [
+      "What have I been waiting for so long that I have quietly stopped asking Allah about it?",
+      "When I picture the road to the Garden, have I assumed it would cost me nothing?",
+      "Can I say 'when?' to Allah honestly and still hold on to His promise?",
+      "Who near me is worn out by a long trial, and could I sit with them without explaining it to them?",
+      "Which help from Allah reached me later than I wanted, and yet did reach me?"
+    ],
+    "pointsBn": [
+      "কোন জিনিসের অপেক্ষা এত লম্বা হয়েছে যে আল্লাহর কাছে তা চাওয়াই আমি চুপচাপ ছেড়ে দিয়েছি?",
+      "জান্নাতের পথটা ভাবতে গিয়ে আমি কি ধরে নিয়েছি, এতে আমার কোনো কষ্টই হবে না?",
+      "আমি কি মন খুলে আল্লাহকে 'কখন?' বলতে পারি, আবার তাঁর ওয়াদাও আঁকড়ে থাকতে পারি?",
+      "আমার কাছের কে লম্বা পরীক্ষায় ক্লান্ত? তাকে কারণ বোঝাতে না গিয়ে আমি কি শুধু পাশে বসতে পারি?",
+      "আল্লাহর কোন সাহায্য আমার চাওয়ার চেয়ে দেরিতে এসেছিল, তবু এসেছিল?"
+    ],
+    "lessonEn": "When a trial runs long, ask Allah 'when?' without shame and without letting go of His promise, for His Book says that His help is near.",
+    "lessonBn": "পরীক্ষা লম্বা হলে লজ্জা না করে আল্লাহকে 'কখন?' জিজ্ঞেস করুন, তবে তাঁর ওয়াদা ছাড়বেন না। তাঁর কিতাবই বলে, তাঁর সাহায্য কাছে।"
   }
 };
 
