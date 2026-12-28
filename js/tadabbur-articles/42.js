@@ -2535,6 +2535,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "42:27": {
+    "sections": [
+      {
+        "h": {
+          "en": "Had Provision Been Spread Wide",
+          "bn": "রিযক যদি ঢালাও হতো"
+        },
+        "p": [
+          {
+            "en": "Wa-law basata Allahu r-rizqa li-'ibadihi la-baghaw fi l-ard: and had Allah spread provision wide for His servants, they would have transgressed on the earth. Al-Qurtubi glosses basata as widened, and adds that to do this to a thing is to spread it out. The surah has used the verb already: 42:12 says that He extends provision for whom He wills and restricts it. What is new here is the condition. The verse says what would have followed, then turns, with wa-lakin, but, to what He does instead.",
+            "bn": "ওয়ালাও বাসাতাল্লাহুর রিযকা লিইবাদিহী লাবাগাও ফিল আরদ: আল্লাহ যদি তাঁর বান্দাদের জন্য রিযক ছড়িয়ে দিতেন, তারা যমীনে সীমালঙ্ঘন করত। কুরতুবী 'বাসাতা'র অর্থ করেন প্রশস্ত করা, আর যোগ করেন, কোনো জিনিসকে 'বাসত' করা মানে তা মেলে দেওয়া। ক্রিয়াটি এ সূরায় আগেও এসেছে। ৪২:১২ বলেছে, তিনি যার জন্য চান রিযক প্রশস্ত করেন, আবার সীমিতও করেন। এখানে নতুন হলো শর্তটা। ঢালাও দিলে কী হতো, আয়াত আগে তা বলে। তারপর 'ওয়ালাকিন', অর্থাৎ 'কিন্তু' বলে ফেরে সেদিকে, যা তিনি আসলে করেন।"
+          },
+          {
+            "en": "The verse before it promised the believers an answer and an increase, and the reflection on 42:26 tells that promise. Ma'arif al-Qur'an hears a question rising from it: a Muslim prays for some worldly need and does not see it met. This verse, it says, removes that doubt. It does not do so by calling the prayer worthless or the person undeserving; it speaks of a good that only Allah knows in full. A close relative is 17:30, where He extends provision and restricts it, and where the closing pair of names is the same: concerning His servants, Aware and Seeing.",
+            "bn": "আগের আয়াতে মুমিনদের জন্য ছিল সাড়া আর বাড়তি দানের ওয়াদা। সে কথা আছে ৪২:২৬ আয়াতের আলোচনায়। মাআরিফুল কুরআন সেখান থেকে একটা প্রশ্ন উঠতে দেখে: একজন মুসলিম দুনিয়ার কোনো প্রয়োজনে দোয়া করে, অথচ তা পূরণ হতে দেখে না। মাআরিফ বলে, এ আয়াত সেই খটকা দূর করে। তবে দোয়াকে মূল্যহীন বা মানুষটাকে অযোগ্য বলে নয়। কথাটা এমন এক কল্যাণের, যার পুরোটা শুধু আল্লাহ জানেন। এর কাছাকাছি আয়াত ১৭:৩০। সেখানেও তিনি রিযক প্রশস্ত করেন ও সীমিত করেন, আর শেষে আসে একই দুটি নাম: বান্দাদের ব্যাপারে তিনি খবর রাখেন, তিনি দেখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Overstepping Called Baghy",
+          "bn": "বাগয়: কোন সীমা পেরোনো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives one reading of la-baghaw and sets no rival beside it. Had Allah widened provision and made it plentiful among them, they would have passed beyond the limit He set for them into what He did not set for them, in His lands, by doing on the earth what He had forbidden. Baghy, for him, is a crossing of bounds. Al-Baghawi uses two verbs, they would have overstepped and grown insolent; al-Qurtubi also uses two, they would have overstepped and disobeyed. In these glosses no people and no class is singled out. The verse's own subject is simply His servants.",
+            "bn": "'লাবাগাও' শব্দের একটাই অর্থ দেন তাবারী, পাশে অন্য কোনো মত রাখেন না। আল্লাহ যদি রিযক প্রশস্ত করতেন, তাদের হাতে প্রচুর করে দিতেন, তবে তারা তাঁর বেঁধে দেওয়া সীমা ছাড়িয়ে এমন জায়গায় চলে যেত, যা তিনি তাদের জন্য রাখেননি। তাঁরই যমীনে তারা করত সেই কাজ, যা তিনি নিষেধ করেছেন। তাঁর কাছে বাগয় মানে সীমা পেরোনো। বাগাভী বলেন দুটি ক্রিয়ায়: তারা সীমালঙ্ঘন করত, উদ্ধত হতো। কুরতুবীও দুটি বলেন: তারা সীমালঙ্ঘন করত, নাফরমানি করত। এসব ব্যাখ্যায় কোনো জাতি বা শ্রেণিকে আলাদা করা হয়নি। আয়াতের নিজের কথাও শুধু এই: তাঁর বান্দারা।"
+          },
+          {
+            "en": "Others say where the harm would land. Ibn Kathir: had He given them provision above their need, it would have driven them to transgress and tyrannise, some of them against others, out of insolence and exultation. The Muyassar says much the same. As-Sa'di looks inward first: they would have grown heedless of obeying Allah and bent over whatever their souls craved, even if it were disobedience and wrong. In one account the first to suffer is a neighbour. In the other the first loss is the obedience that a person owes his Lord. Both are left standing here.",
+            "bn": "ক্ষতিটা কার উপর গিয়ে পড়ত, সে কথা বলেন অন্যরা। ইবন কাসীর: প্রয়োজনের চেয়ে বেশি রিযক দিলে তা তাদের একে অন্যের উপর জুলুম আর বাড়াবাড়ির দিকে ঠেলে দিত, দম্ভ আর উল্লাসের বশে। মুয়াসসারের কথাও প্রায় একই। সা'দী আগে তাকান ভেতরের দিকে: তারা আল্লাহর আনুগত্য ভুলে মন যা চায় তাতেই ঝুঁকে থাকত, তা নাফরমানি আর জুলুম হলেও। এক ব্যাখ্যায় প্রথমে ভোগে পাশের মানুষটি। অন্যটিতে প্রথমে হারায় আনুগত্য, যা বান্দার কাছে রবের হক। দুটি কথাই এখানে পাশাপাশি রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Mount, Then Another",
+          "bn": "এক বাহনের পর আরেক বাহন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi both relay a saying of Ibn 'Abbas (RA) that brings the word down to daily life. Their baghy, he says, is their seeking one station after another, one mount after another, one garment after another. There is no violence in the picture, only a wanting that does not know where to stop. The reflection on 96:7 has a similar description from al-Kalbi.",
+            "bn": "কুরতুবী আর বাগাভী দুজনেই ইবন আব্বাস (রাঃ)-এর একটি কথা আনেন, যা শব্দটাকে রোজকার জীবনে নামিয়ে আনে। তিনি বলেন, তাদের বাগয় হলো এক মর্যাদার পর আরেক মর্যাদা, এক বাহনের পর আরেক বাহন, এক পোশাকের পর আরেক পোশাক চাওয়া। এ ছবিতে মারামারি নেই। আছে এমন এক চাওয়া, যা থামতে জানে না। ৯৬:৭ আয়াতের আলোচনায় কালবী থেকে কাছাকাছি একটা বর্ণনা আছে।"
+          },
+          {
+            "en": "Al-Qurtubi records, under it was said, that given much they would have sought more, and cites the saying about two valleys of gold, naming no collection. Al-Bukhari has a wording of it in his Sahih (6436), from Ibn 'Abbas (RA), who heard the Prophet ﷺ saying: \"If the son of Adam (the human being) had two valleys of money, he would wish for a third, for nothing can fill the belly of Adam's son except dust, and Allah forgives him who repents to Him.\" A similar narration, from Anas (RA), is in the reflection on 102:1 and 102:2. Both speak of the son of Adam, not only of the rich.",
+            "bn": "এরপর 'বলা হয়েছে' বলে কুরতুবী আরেকটি মত আনেন: তাদের অনেক দিলেও তারা আরও বেশি চাইত। এর পক্ষে তিনি আনেন দুই উপত্যকা সোনার কথাটি, তবে কোনো সংকলনের নাম নেন না। বুখারীর সহীহে (৬৪৩৬) ইবন আব্বাস (রাঃ) থেকে তা এসেছে এভাবে, তিনি নবী ﷺ-কে বলতে শুনেছেন: 'আদমসন্তানের যদি দুই উপত্যকা সম্পদ থাকত, সে তৃতীয়টি চাইত। মাটি ছাড়া কিছুই আদমসন্তানের পেট ভরায় না। আর যে তওবা করে, আল্লাহ তার তওবা কবুল করেন।' (আমাদের অনুবাদ) আনাস (রাঃ) থেকে এমনই আরেকটি বর্ণনা আছে ১০২:১ ও ১০২:২ আয়াতের আলোচনায়। দুটি কথাই আদমসন্তানকে নিয়ে, শুধু ধনীকে নিয়ে নয়।"
+          },
+          {
+            "en": "Qatada, in at-Tabari, passes on something that used to be said: the best provision is what neither makes you transgress nor distracts you. Ibn Kathir has it as the best living. The saying names no amount, large or small. Qatada then relays, with only it was mentioned to us, a report of the Prophet ﷺ on the splendour of this world and a man's question whether good can bring evil. A sound narration of that exchange, from Abu Sa'id al-Khudri (RA), is in the reflection on 72:17, so it is not retold here.",
+            "bn": "তাবারীর কাছে কাতাদা একটি প্রচলিত কথা শোনান: সেরা রিযক সেটাই, যা আপনাকে সীমালঙ্ঘনে ঠেলে দেয় না, ভুলিয়েও রাখে না। ইবন কাসীরের কাছে কথাটা এসেছে 'সেরা জীবনযাপন' হিসেবে। এতে কোনো পরিমাণ বলা নেই, বেশিও না, কমও না। তারপর কাতাদা শুধু 'আমাদের কাছে উল্লেখ করা হয়েছে' বলে নবী ﷺ-এর একটি বর্ণনা আনেন। তার বিষয় দুনিয়ার জৌলুস, আর এক ব্যক্তির প্রশ্ন: ভালো কি মন্দ নিয়ে আসতে পারে? আবু সাঈদ খুদরী (রাঃ) থেকে সেই কথোপকথনের সহীহ বর্ণনা আছে ৭২:১৭ আয়াতের আলোচনায়, তাই এখানে তা আর বলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Readings Without a Name",
+          "bn": "নাম ছাড়া কয়েকটি মত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi has further explanations, again under it was said, with no holder named. Two of them turn on the land and its yield. In one, provision here means rain, which is its cause; had rain been constant, people would have been too busy with it to call on Him, so He withholds at times that they may plead, and gives at times that they may thank. The other recalls people who raided one another whenever their land was fertile, and adds that reading baghy by this is not far-fetched. They are passed on here as reported views, and they explain no one's drought or harvest today.",
+            "bn": "কুরতুবীর কাছে আরও কিছু ব্যাখ্যা আছে, আবারও 'বলা হয়েছে' বলে, কার মত তা না জানিয়ে। তার দুটি জমি আর ফসল নিয়ে। একটিতে রিযক মানে বৃষ্টি, কারণ রিযক আসে বৃষ্টি থেকে। বৃষ্টি সবসময় থাকলে মানুষ তা নিয়েই ব্যস্ত হয়ে দোয়া ছেড়ে দিত। তাই তিনি কখনো আটকে রাখেন যেন তারা মিনতি করে, কখনো দেন যেন শোকর করে। অন্যটিতে আসে এমন মানুষের কথা, যারা জমি ফসলে ভরলেই একে অন্যের উপর হামলা করত। বাগয়কে এ অর্থে নেওয়াও দূরের কথা নয়, বলা হয় সেখানে। এগুলো উদ্ধৃত মত, এখানেও সেভাবেই রইল। আজকের কারও খরা বা ফসলের ব্যাখ্যা এতে নেই।"
+          },
+          {
+            "en": "One explanation does carry a name. Az-Zamakhshari, as al-Qurtubi relays him, allows the word two senses. It may be baghy as injustice: this one would wrong that one and that one this, because wealth is an occasion for insolence, and Qarun is lesson enough. Or it may be baghy as haughtiness and pride: they would have grown proud on the earth and done what follows pride, seeking to stand above others and spreading corruption. Qarun's story, and why it is no case against wealth itself, is told in the reflection on 28:76. Between injustice, pride, endless wanting and forgotten obedience, this article does not choose.",
+            "bn": "একটি ব্যাখ্যার সঙ্গে অবশ্য নাম আছে। কুরতুবীর উদ্ধৃতিতে যামাখশারী শব্দটির দুটি অর্থের সুযোগ রাখেন। বাগয় হতে পারে জুলুম: এ ওর উপর জুলুম করত, ও এর উপর, কারণ সম্পদ দম্ভের উপলক্ষ হয়, আর শিক্ষার জন্য কারূনই যথেষ্ট। অথবা বাগয় হতে পারে অহংকার আর বড়াই: তারা যমীনে অহংকারী হয়ে উঠত, আর অহংকারের পিছু পিছু যা আসে তা-ই করত, অন্যের উপরে থাকতে চাইত, ফাসাদ ছড়াত। কারূনের কাহিনি, আর তা কেন সম্পদের বিরুদ্ধে কোনো দলিল নয়, সে কথা আছে ২৮:৭৬ আয়াতের আলোচনায়। জুলুম, অহংকার, অন্তহীন চাওয়া, ভুলে যাওয়া আনুগত্য: এসবের মধ্যে কোনটি ঠিক, এ লেখা তা বেছে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sent Down by Measure",
+          "bn": "নামে মেপে, যতটুকু তিনি চান"
+        },
+        "p": [
+          {
+            "en": "Wa-lakin yunazzilu bi-qadar, but He sends down in a measure, ma yasha', what He wills. At-Tabari explains: He sends their provision down in a measure, for their sufficiency, as He wills of it, and the Muyassar and al-Qurtubi also speak of sufficiency. Al-Baghawi says it is done out of regard for His servants; as-Sa'di, as His kindness and wisdom require. Muqatil, in al-Qurtubi, says simply that He makes whom He wills rich and whom He wills poor. The same verb sends the rain in the next verse, as the reflection on 42:28 shows.",
+            "bn": "ওয়ালাকিন ইউনাযযিলু বিকাদার, কিন্তু তিনি নামান এক পরিমাপে, মা ইয়াশাউ, যা তিনি চান। তাবারীর ব্যাখ্যা, তিনি তাদের রিযক মেপে নামান, তাদের প্রয়োজন মেটার মতো, যতটুকু তিনি চান। মুয়াসসার আর কুরতুবীও প্রয়োজন মেটার কথা বলেন। বাগাভী বলেন, এ তাঁর বান্দাদের প্রতি খেয়াল থেকে। সা'দী বলেন, তাঁর দয়া আর হিকমত যেমন চায়, তেমন। কুরতুবীর উদ্ধৃতিতে মুকাতিলের কথা একেবারে সাদামাটা: তিনি যাকে চান ধনী করেন, যাকে চান দরিদ্র করেন। পরের আয়াতে এই একই ক্রিয়ায় নামে বৃষ্টি, সে কথা আছে ৪২:২৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The word sufficiency needs care. These commentators are describing the Lord's giving; they are not standing before a family with an empty pot and telling it that it has enough, and neither is the verse. The Qur'an that speaks of measured provision also says, of those who keep up their prayer, that in their wealth is a known right for the one who asks and the one deprived (70:24 and 70:25). So a share that is due to one person may be in another's keeping, and whoever has something to spare has a reason to look for its owner.",
+            "bn": "'প্রয়োজন মেটার মতো' কথাটা সাবধানে নিতে হয়। তাফসীরকারেরা বলছেন রব কীভাবে দেন, সে কথা। খালি হাঁড়ি নিয়ে বসে থাকা কোনো পরিবারের সামনে দাঁড়িয়ে তাঁরা বলছেন না যে তোমাদের তো যথেষ্টই আছে। আয়াতও তা বলছে না। যে কুরআন মেপে দেওয়া রিযকের কথা বলে, সেই কুরআনই নামাযে লেগে থাকা মানুষদের সম্পর্কে বলে, তাদের সম্পদে নির্দিষ্ট হক আছে যে চায় তার, আর যে বঞ্চিত তার (৭০:২৪ ও ৭০:২৫)। একজনের পাওনা তাই আরেকজনের কাছে থাকতে পারে। যার হাতে বাড়তি কিছু আছে, হকদারকে খুঁজে দেখার একটা কারণও তার আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Guests of Islam",
+          "bn": "ইসলামের মেহমান ছিলেন যাঁরা"
+        },
+        "p": [
+          {
+            "en": "Two reports give the verse an occasion. At-Tabari and al-Qurtubi relay one about the people of the Suffa, which at-Tabari brings from 'Amr ibn Hurayth. Al-Qurtubi and al-Baghawi relay another from Khabbab ibn al-Aratt (RA), about his own group. Both concern a wish for more of this world. None of the commentaries read here gives a grading for either, so they are mentioned by topic only and nothing is built on them.",
+            "bn": "আয়াতটি নাযিলের উপলক্ষ নিয়ে দুটি বর্ণনা আছে। একটি আহলে সুফফাকে নিয়ে। তাবারী ও কুরতুবী তা আনেন, তাবারীর কাছে তা এসেছে আমর ইবন হুরাইস থেকে। আরেকটি খাব্বাব ইবনুল আরাত (রাঃ) থেকে, তাঁর নিজের দলটির সম্পর্কে। সেটি আনেন কুরতুবী ও বাগাভী। দুটিরই বিষয় দুনিয়ার আরও কিছু পাওয়ার ইচ্ছা। এখানে পড়া তাফসীরগুলোর কোনোটিতেই এ দুটির মান বলা নেই। তাই শুধু বিষয়টির উল্লেখ রইল, এর উপর কিছু দাঁড় করানো হলো না।"
+          },
+          {
+            "en": "Whatever the standing of those reports, these Companions are named with honour. In al-Bukhari's Sahih (6452), in a narration that does not mention this verse, Abu Hurayrah (RA) calls the people of the Suffa the guests of Islam, people without family, property or anybody to lean on. He himself is so hungry that he sits by the road hoping to be noticed. The Prophet ﷺ sees it in his face, smiles, and later sends him to call them all; a bowl of milk goes round until each has drunk his fill. The narration does not say what their hunger meant. It tells how they were fed.",
+            "bn": "বর্ণনা দুটির মান যা-ই হোক, এই সাহাবীদের নাম নিতে হয় সম্মানের সঙ্গে। বুখারীর সহীহে (৬৪৫২) একটি বর্ণনা আছে, যাতে এ আয়াতের উল্লেখ নেই। সেখানে আবু হুরায়রা (রাঃ) আহলে সুফফাকে বলেন ইসলামের মেহমান, যাঁদের পরিবার ছিল না, সম্পদ ছিল না, ভরসা করার মতো কেউ ছিল না। তিনি নিজেও এত ক্ষুধার্ত যে পথের ধারে বসে আছেন, কেউ যদি বুঝতে পারে। নবী ﷺ তাঁর চেহারা দেখেই বুঝলেন, মুচকি হাসলেন, পরে তাঁকে পাঠালেন সবাইকে ডেকে আনতে। এক পেয়ালা দুধ হাতে হাতে ঘুরল, একে একে সবাই পেট ভরে খেলেন। তাঁদের ক্ষুধার মানে কী, বর্ণনাটি তা বলে না। বলে, কীভাবে তাঁদের খাওয়ানো হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known to Him, Not Us",
+          "bn": "তিনি জানেন, আমরা জানি না"
+        },
+        "p": [
+          {
+            "en": "Innahu bi-'ibadihi khabirun basir: of His servants He is Aware and Seeing. At-Tabari explains that Allah knows what sets them right and what spoils them, of riches and poverty, ease and tightness, and that He sees how He directs them. The Muyassar says nearly the same. Here Ibn Kathir, al-Baghawi, al-Qurtubi and as-Sa'di also relay a report in divine speech on wealth and poverty; none of them grades it, so only its topic is named. The knowing in this clause is His. Nothing in it tells a reader why his own share is what it is.",
+            "bn": "ইন্নাহূ বিইবাদিহী খাবীরুম বাসীর: বান্দাদের ব্যাপারে তিনি খবর রাখেন, তিনি দেখেন। তাবারী বুঝিয়ে বলেন, ধন ও দারিদ্র্য, স্বচ্ছলতা ও টানাটানি, এসবের কোনটিতে তাদের ভালো হয় আর কোনটিতে ক্ষতি, আল্লাহ তা জানেন। তাদের তিনি কীভাবে চালান, তা-ও দেখেন। মুয়াসসারের কথাও প্রায় একই। এখানে ইবন কাসীর, বাগাভী, কুরতুবী ও সা'দী আল্লাহর বাণী হিসেবে সম্পদ ও দারিদ্র্য নিয়ে একটি বর্ণনাও আনেন। কেউই এর মান জানান না, তাই শুধু বিষয়টির নাম রইল। এ বাক্যে যে জানার কথা, তা তাঁর জানা। কোনো পাঠকের নিজের ভাগ কেন এতটুকু, তা এতে বলা নেই।"
+          },
+          {
+            "en": "Al-Qurtubi passes on a line drawn by his fellow scholars. Allah may know that plenty would lead some servant to corruption, and so hold it back for his good. Yet tightness of provision is no disgrace, they say, and breadth of provision is no merit; Allah has given to people while knowing they would use it for corruption. The matter as a whole is left to His will. So the size of a share proves nothing, in either direction. Ma'arif al-Qur'an adds that we need not understand the wisdom behind each person's case, since all His wisdom cannot be gauged.",
+            "bn": "কুরতুবী তাঁর সহ-আলেমদের টানা একটা সীমারেখা তুলে ধরেন। আল্লাহ হয়তো জানেন, প্রাচুর্য কোনো বান্দাকে ফাসাদের দিকে নেবে, তাই তার ভালোর জন্যই তা সরিয়ে রাখেন। তবু তাঁরা বলেন, রিযকের টানাটানি কোনো লাঞ্ছনা নয়, রিযকের প্রশস্ততাও কোনো শ্রেষ্ঠত্ব নয়। এমন লোকদেরও আল্লাহ দিয়েছেন, যারা তা ফাসাদে লাগাবে বলে তিনি জানতেন। মোটের উপর ব্যাপারটা তাঁর ইচ্ছার হাতেই ছেড়ে দেওয়া। তাই ভাগ বড় না ছোট, তা দিয়ে কোনো দিকেই কিছু প্রমাণ হয় না। মাআরিফুল কুরআন যোগ করে, প্রত্যেকের ব্যাপারে ভেতরের হিকমত আমাদের বুঝতেই হবে এমন নয়, কারণ তাঁর সব হিকমত মাপা যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never Said to the Needy",
+          "bn": "অভাবী মানুষকে যা বলা যাবে না"
+        },
+        "p": [
+          {
+            "en": "The limits should be stated plainly. The verse describes what it describes, and licenses nothing against any living person or community, poor or rich. No one in need may be told from it that their need is a punishment, or that they were kept short because they would have gone wrong. The verse speaks of His servants together and names no one; He is Aware, and we have not been told. In 89:16 a man says of his own lean days that his Lord has humiliated him, and the reflection there shows how the next verse answers: kalla, no.",
+            "bn": "সীমাটা সোজাসুজি বলে রাখা দরকার। আয়াত যা বর্ণনা করে তা-ই বর্ণনা করে। গরিব হোক বা ধনী, জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। এ আয়াত দেখিয়ে অভাবী কাউকে বলা যাবে না যে তার অভাব একটা শাস্তি, কিংবা বেশি পেলে সে বিগড়ে যেত বলেই তাকে কম দেওয়া হয়েছে। আয়াত বলছে সব বান্দার কথা একসঙ্গে, কারও নাম নিচ্ছে না। খবর রাখেন তিনি, আমাদের তা জানানো হয়নি। ৮৯:১৬ আয়াতে এক মানুষ নিজের টানাটানির দিন নিয়ে বলে, রব আমাকে লাঞ্ছিত করেছেন। পরের আয়াতের জবাব 'কাল্লা', না, কখনো নয়। সে কথা আছে ওই আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Nor does the verse say a word against asking, or against working for more. In 93:10 the one who asks is not to be driven away, and 62:10 sends people out after the prayer to seek Allah's bounty. Whoever has little can pray for more, ask for help and work for better, and nothing here shames them for it. Whoever has much stands accused of nothing here either; how livelihoods are apportioned is taken up in the reflection on 43:32. What remains is a question to put to oneself: when more is given to me, which limit do I start to lean on?",
+            "bn": "চাওয়ার বিরুদ্ধে, কিংবা বেশি পাওয়ার জন্য খাটার বিরুদ্ধেও আয়াতে একটি কথা নেই। ৯৩:১০ বলে, যে চায় তাকে তাড়িয়ে দেওয়া যাবে না। ৬২:১০ নামাযের পর মানুষকে পাঠায় আল্লাহর অনুগ্রহ খুঁজতে। যার কম আছে, সে আরও চেয়ে দোয়া করতে পারে, সাহায্য চাইতে পারে, অবস্থা ভালো করতে খাটতে পারে। এখানে তাকে লজ্জা দেওয়ার মতো কিছু নেই। যার বেশি আছে, তার বিরুদ্ধেও এখানে কোনো অভিযোগ নেই। জীবিকা কীভাবে বণ্টিত হয়, সে কথা ৪৩:৩২ আয়াতের আলোচনায়। বাকি থাকে নিজেকে করার একটা প্রশ্ন: আমাকে যখন বেশি দেওয়া হয়, কোন সীমার গায়ে আমি হেলান দিতে শুরু করি?"
+          }
+        ]
+      }
+    ]
+  },
   "42:28": {
     "sections": [
       {

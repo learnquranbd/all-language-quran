@@ -71983,6 +71983,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your deepest gladness rest on Allah's guidance and mercy. Earn and save with thanks, know which gift is better, and be gentle with a heart that cannot feel joy yet.",
     "lessonBn": "মনের সবচেয়ে গভীর আনন্দটা রাখুন আল্লাহর হিদায়াত আর রহমতে। শুকরিয়ার সঙ্গে রোজগার করুন, সঞ্চয় করুন, তবে কোন দানটা উত্তম তা মনে রাখুন। যে মন এখনো আনন্দ পাচ্ছে না, তার প্রতি কোমল হোন।"
+  },
+  "42:27": {
+    "reflectionEn": "I am often sure that a little more would settle everything: one more rise, one more room, one more thing paid off. This verse asks me to look at what more does to a heart that keeps receiving it. If provision were spread wide for His servants, it says, they would overstep on the earth, so He sends it down in the measure He wills. It does not tell me why my share is what it is, and it gives me no right to explain anyone else's. A neighbour's empty cupboard is not a sentence for me to read out. It is a door to knock on, with something in my hand. I can ask Him for more, work for it, and ask Him to keep me safe with it.",
+    "reflectionBn": "কতবার ভেবেছি, আর সামান্য একটু হলেই সব ঠিক হয়ে যাবে। বেতনটা একটু বাড়ুক, আরেকটা ঘর হোক, আরেকটা দেনা শোধ হোক। এ আয়াত আমাকে অন্য দিকে তাকাতে বলে: যে মন পেয়েই চলেছে, বেশি পাওয়া তার কী করে? আয়াত বলছে, বান্দাদের জন্য রিযক ঢালাও করে দেওয়া হলে তারা যমীনে সীমা ছাড়াত। তাই তিনি নামান মেপে, যতটুকু চান। আমার ভাগ কেন এতটুকু, আয়াত তা বলে না। অন্যের ভাগের ব্যাখ্যা দেওয়ার অধিকারও আমাকে দেয় না। পড়শির খালি হাঁড়ি আমার পড়ে শোনানোর কোনো রায় নয়। ওটা এক দরজা, যেখানে হাতে কিছু নিয়ে গিয়ে কড়া নাড়তে হয়। আমি তাঁর কাছে আরও চাইতে পারি, তার জন্য খাটতে পারি, আর চাইতে পারি যেন সেই পাওয়া আমাকে নষ্ট না করে।",
+    "pointsEn": [
+      "What did I do with the last increase I was given, and who besides me felt it?",
+      "Which 'one more' am I chasing now, and what do I expect it to settle?",
+      "Have I ever explained someone's hardship to them when they needed help from me instead?",
+      "Is there something I need and am too ashamed to ask for, from Allah or from people who could help?",
+      "If my share grew tomorrow, which limit would I find hardest to keep?"
+    ],
+    "pointsBn": [
+      "শেষ যেবার আমার প্রাপ্তি বেড়েছিল, তা দিয়ে আমি কী করেছি? আমি ছাড়া আর কে তার ছোঁয়া পেয়েছে?",
+      "এখন কোন 'আর একটু'র পেছনে ছুটছি? সেটা পেলে কী মিটে যাবে বলে ভাবছি?",
+      "কারও দরকার ছিল আমার সাহায্য, আর আমি তাকে শুনিয়েছি তার কষ্টের ব্যাখ্যা, এমন কি কখনো হয়েছে?",
+      "এমন কী আছে যা আমার দরকার, অথচ আল্লাহর কাছে বা সাহায্য করতে পারে এমন মানুষের কাছে চাইতে লজ্জা পাচ্ছি?",
+      "কাল যদি আমার ভাগ বেড়ে যায়, কোন সীমাটা রক্ষা করা আমার জন্য সবচেয়ে কঠিন হবে?"
+    ],
+    "lessonEn": "Ask Allah for what you need and work for it, ask Him to keep you within His limits when it comes, and never explain another person's need to them; help with it.",
+    "lessonBn": "যা দরকার আল্লাহর কাছে চান, তার জন্য খাটুন, আর পেলে যেন তাঁর সীমার ভেতরে থাকতে পারেন সেই দোয়াও করুন। অন্যের অভাবের ব্যাখ্যা তাকে শোনাতে যাবেন না, পাশে দাঁড়ান।"
   }
 };
 
