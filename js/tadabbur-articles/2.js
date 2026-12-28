@@ -12875,6 +12875,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:129": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Prayer's Third Our Lord",
+          "bn": "তৃতীয়বার 'হে আমাদের রব'"
+        },
+        "p": [
+          {
+            "en": "Rabbana wa-b'ath fihim rasulan minhum: our Lord, and send among them a messenger from themselves. Three times in a row the prayer calls out, our Lord. In 2:127 Ibrahim and Isma'il (AS) asked for their work to be accepted. In 2:128 they asked to be made submitters, with a submitting community from their offspring. The third time, in sixteen Arabic words, they ask for a person. The building and the community have their own reflections, on 2:127 and 2:128. Here the question is what such a community would need.",
+            "bn": "রব্বানা ওয়াবআস ফীহিম রাসূলাম মিনহুম: হে আমাদের রব, তাদের মধ্যে তাদেরই একজনকে রাসূল করে পাঠান। পরপর তিনবার এ দু'আ ডেকে ওঠে, হে আমাদের রব। ২:১২৭ আয়াতে ইবরাহীম ও ইসমাঈল (আঃ) চেয়েছেন, তাঁদের কাজ যেন কবুল হয়। ২:১২৮ আয়াতে চেয়েছেন, আল্লাহ যেন তাঁদের অনুগত রাখেন, আর তাঁদের বংশ থেকে অনুগত এক উম্মত গড়ে দেন। তৃতীয়বারে, আরবিতে ষোলো শব্দে, তাঁরা চান একজন মানুষ। ঘর তোলা আর সেই উম্মতের কথা আছে ২:১২৭ ও ২:১২৮ আয়াতের আলোচনায়। এখানে প্রশ্ন হলো, এমন এক উম্মতের কী দরকার হবে।"
+          },
+          {
+            "en": "Ibn Kathir calls this request the completion of Ibrahim's prayer for the people of the Sacred Precinct. He adds that it agreed with what Allah had already decreed: the appointing of Muhammad ﷺ as a messenger. At-Tabari says this is the prayer of Ibrahim and Isma'il for our Prophet ﷺ in particular, and he reports the same from as-Suddi and ar-Rabi': he is Muhammad ﷺ. As-Sa'di gives the outcome: Allah answered the two of them, and sent this noble Messenger.",
+            "bn": "ইবন কাসীরের ভাষায় এ আবেদন হারামের অধিবাসীদের জন্য ইবরাহীম (আঃ)-এর দু'আর পূর্ণতা। তিনি যোগ করেন, আল্লাহ আগেই যা নির্ধারণ করে রেখেছিলেন, এ দু'আ তার সঙ্গে মিলে গেছে: মুহাম্মাদ ﷺ-কে রাসূল হিসেবে ঠিক করা। তাবারী বলেন, এটি বিশেষভাবে আমাদের নবী ﷺ-এর জন্য ইবরাহীম ও ইসমাঈল (আঃ)-এর দু'আ। সুদ্দী ও রাবী' থেকেও তিনি একই কথা আনেন: তিনি মুহাম্মাদ ﷺ। ফলটা জানান সা'দী: আল্লাহ দুজনের ডাকে সাড়া দিলেন, আর এই সম্মানিত রাসূলকে পাঠালেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Prayer Had in View",
+          "bn": "দু'আটি কাদের কথা ভেবে"
+        },
+        "p": [
+          {
+            "en": "Fihim, among them: who are they? Al-Baghawi first gives the submitting community from the offspring of Ibrahim and Isma'il, and then, with the words it is said, the people of Makkah. As-Sa'di explains it as among our offspring. Ibn Kathir speaks of the people of the Sacred Precinct, and takes from themselves to mean from Ibrahim's offspring. The Muyassar has a messenger from the line of Isma'il, sent in this community.",
+            "bn": "ফীহিম, তাদের মধ্যে। এই 'তারা' কারা? বাগাভী প্রথমে বলেন, ইবরাহীম ও ইসমাঈল (আঃ)-এর বংশের অনুগত উম্মত। তারপর 'বলা হয়' বলে যোগ করেন, মক্কার অধিবাসীরা। সা'দীর ব্যাখ্যা: আমাদের বংশধরদের মধ্যে। ইবন কাসীর বলেন হারামের অধিবাসীদের কথা, আর 'তাদেরই একজন' মানে তাঁর কাছে ইবরাহীম (আঃ)-এর বংশের একজন। মুয়াসসারের কথায়, এই উম্মতের মধ্যে ইসমাঈল (আঃ)-এর বংশ থেকে একজন রাসূল।"
+          },
+          {
+            "en": "Naming one people here shuts no one else out. Ibn Kathir says in the same passage that Muhammad ﷺ was sent to the unlettered and to all other peoples, human and jinn. As-Sa'di says that through him Allah showed mercy to the offspring of those two in particular and to the rest of creation in general. The reflection on 62:2 follows that point further. The verse itself is a prayer and passes judgement on nobody. It ranks no people above another, and it licenses nothing against any living person or community.",
+            "bn": "এখানে এক জাতির কথা আছে বলে আর কেউ বাদ পড়ে না। ইবন কাসীর একই জায়গায় বলেন, মুহাম্মাদ ﷺ-কে পাঠানো হয়েছে উম্মীদের কাছে, আর বাকি সব জাতির কাছেও, মানুষ ও জিন সবার কাছে। সা'দী বলেন, তাঁর মাধ্যমে আল্লাহ বিশেষভাবে ওই দুজনের বংশধরদের প্রতি আর সাধারণভাবে গোটা সৃষ্টির প্রতি রহম করেছেন। এ কথাটি আরও এগিয়েছে ৬২:২ আয়াতের আলোচনায়। আয়াতটি নিজে একটি দু'আ, কারও বিরুদ্ধে রায় নয়। এতে এক জাতিকে আরেক জাতির ওপরে বসানো হয়নি। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Face and Lineage They Knew",
+          "bn": "চেনা মুখ, চেনা বংশ"
+        },
+        "p": [
+          {
+            "en": "The request adds one word: minhum, from themselves. Qatadah, in at-Tabari, describes what Allah then did. He sent among them a messenger from their own people, whose face and lineage they knew, who brought them out of darkness into light and guided them to the path of the Mighty, the Praiseworthy. As-Sa'di gives three purposes: that it should raise the rank of the two who prayed, that their offspring should follow him, and that they should truly know him.",
+            "bn": "আবেদনে একটি কথা বাড়তি আছে: মিনহুম, তাদেরই একজন। এরপর আল্লাহ কী করলেন, তাবারীর বর্ণনায় কাতাদা তা বলেন। তিনি তাদের মধ্যে তাদেরই একজনকে রাসূল করে পাঠালেন, যাঁর মুখ আর বংশ তারা চিনত। তিনি তাদের অন্ধকার থেকে আলোয় বের করে আনলেন, পরাক্রমশালী ও প্রশংসিত সত্তার পথ দেখালেন। সা'দী তিনটি উদ্দেশ্য বলেন: এতে দু'আকারী দুজনের মর্যাদা আরও উঁচু হবে, তাঁদের বংশধরেরা তাঁকে মেনে চলবে, আর তাঁকে সত্যিকারভাবে চিনবে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an comes to two reasons. A prophet from among them would in itself be an honour and a blessing. And since they would be thoroughly familiar with his past and present and with his ways, they would find it easy to trust him and to profit from his guidance. The reflections on 3:164 and 62:2 say more about a messenger from one's own people. What belongs to this verse is that the nearness was asked for long before it was given.",
+            "bn": "মাআরিফুল কুরআন দুটি কারণে পৌঁছায়। তাদের মধ্য থেকে একজন নবী আসা নিজেই এক সম্মান ও বরকত। আর তাঁর অতীত, বর্তমান ও চালচলন তাদের খুব ভালো করে জানা থাকবে, তাই তাঁর ওপর ভরসা করা আর তাঁর পথনির্দেশ থেকে উপকার নেওয়া সহজ হবে। নিজেদের মধ্য থেকে আসা রাসূলের কথা আরও আছে ৩:১৬৪ ও ৬২:২ আয়াতের আলোচনায়। এ আয়াতের নিজস্ব কথাটা হলো, এই কাছের সম্পর্কটুকু পাওয়ার বহু আগেই তা চেয়ে রাখা হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words Read Out, Meanings Taught",
+          "bn": "শব্দ পড়ে শোনানো, অর্থ শেখানো"
+        },
+        "p": [
+          {
+            "en": "Yatlu 'alayhim ayatika: who recites Your verses to them. At-Tabari explains: he reads to them Your Book, which You reveal to him. Then wa-yu'allimuhumu l-kitab: and teaches them the Book. At-Tabari says the Book is the Qur'an, citing Ibn Zayd, and Ibn Kathir, al-Baghawi and al-Qurtubi say the same. If both phrases concern the Qur'an, what separates them? For as-Sa'di, the reciting concerns the wording: saying it, memorising it and having others memorise it. The teaching concerns meaning.",
+            "bn": "ইয়াতলূ আলাইহিম আয়াতিকা: যিনি তাদের আপনার আয়াত পড়ে শোনাবেন। তাবারীর ব্যাখ্যা: আপনি তাঁর কাছে যে কিতাব ওহী করেন, তা তিনি তাদের পড়ে শোনাবেন। তারপর ওয়া ইউআল্লিমুহুমুল কিতাব: আর তাদের কিতাব শেখাবেন। ইবন যাইদের কথা এনে তাবারী বলেন, কিতাব মানে কুরআন। ইবন কাসীর, বাগাভী ও কুরতুবীও তা-ই বলেন। দুটো কথাই যদি কুরআন নিয়ে হয়, তবে তফাত কোথায়? সা'দীর কাছে তিলাওয়াত হলো শব্দের ব্যাপার: উচ্চারণ করা, মুখস্থ করা, অন্যকে মুখস্থ করানো। আর শেখানো হলো অর্থের ব্যাপার।"
+          },
+          {
+            "en": "Al-Qurtubi passes on a similar division, introduced with it is said: the verses are the reciting of the outward words, the Book is the meanings of those words, and wisdom is the ruling Allah intends by them. Ma'arif al-Qur'an draws two conclusions from the separate mention. Reciting the words is worship in its own right, even for someone who cannot yet understand them, though that person should keep trying to. And even for listeners whose own language was Arabic, hearing was not enough; they needed the Prophet ﷺ to teach them what the Book means.",
+            "bn": "কুরতুবী 'বলা হয়' বলে কাছাকাছি আরেকটি ভাগ তুলে ধরেন: আয়াত মানে বাইরের শব্দগুলোর তিলাওয়াত, কিতাব মানে সেই শব্দগুলোর অর্থ, আর হিকমাহ মানে সেই হুকুম, যা আল্লাহ ওই কথাগুলো দিয়ে বোঝাতে চান। দুটোকে আলাদা করে বলা থেকে মাআরিফুল কুরআন দুটি সিদ্ধান্ত টানে। শব্দের তিলাওয়াত নিজেই ইবাদত, যে এখনো অর্থ বোঝে না তার জন্যও, যদিও বোঝার চেষ্টা তাকে চালিয়ে যেতে হবে। আর আরবি যাদের মাতৃভাষা, তাদের জন্যও শুধু শোনা যথেষ্ট ছিল না। কিতাবের অর্থ শেখাতে নবী ﷺ-কে তাদের দরকার ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many Answers to One Word",
+          "bn": "এক শব্দ, অনেক উত্তর"
+        },
+        "p": [
+          {
+            "en": "Al-hikmah, wisdom: at-Tabari reports that the interpreters differed over it. Some said it is the Sunnah; he has that from Qatadah. Ibn Kathir names al-Hasan, Qatadah, Muqatil ibn Hayyan and Abu Malik for it, and the Muyassar adopts it. Others said it is knowledge of the religion. Ibn Wahb asked Malik what wisdom is, and he said: knowing the religion, understanding it and following it. Ibn Zayd called it the religion they could know only through the Prophet ﷺ, and also reason applied to religion, something Allah places in the heart to give it light.",
+            "bn": "আল-হিকমাহ, প্রজ্ঞা। তাবারী জানান, এর অর্থ নিয়ে ব্যাখ্যাকারদের মধ্যে মতভেদ আছে। কেউ বলেন, এ হলো সুন্নাহ; কথাটি তিনি আনেন কাতাদা থেকে। ইবন কাসীর এ মতে নাম নেন হাসান, কাতাদা, মুকাতিল ইবন হাইয়ান ও আবূ মালিকের। মুয়াসসারও এটাই নেয়। অন্যরা বলেন, হিকমাহ মানে দ্বীনের জ্ঞান। ইবন ওয়াহব মালিককে জিজ্ঞেস করেছিলেন, হিকমাহ কী? তিনি বললেন, দ্বীনকে জানা, তা বোঝা আর তা মেনে চলা। ইবন যাইদ বলেন, এ সেই দ্বীন, যা নবী ﷺ ছাড়া আর কারও মাধ্যমে তারা জানতে পারত না। তিনি আরও বলেন, এ হলো দ্বীনের ব্যাপারে আকল, এমন কিছু যা আল্লাহ অন্তরে রেখে তাকে আলোকিত করেন।"
+          },
+          {
+            "en": "Al-Baghawi sets out a longer row. Mujahid: understanding the Qur'an. Muqatil: the admonitions of the Qur'an and the rulings in it. Ibn Qutaybah: knowledge and action, for a man is not wise until he joins them. Then, with no names, the Sunnah, or rulings and judgement, or fiqh. Ibn Durayd: every word that admonishes you, calls you to something noble or keeps you from something ugly is wisdom. The answers given at 2:269 are set out in the reflection on that verse.",
+            "bn": "বাগাভীর তালিকা আরও লম্বা। মুজাহিদ: কুরআন বোঝা। মুকাতিল: কুরআনের উপদেশ আর তাতে যেসব বিধান আছে। ইবন কুতাইবাহ: ইলম ও আমল, কারণ এ দুটো এক না করা পর্যন্ত কেউ প্রজ্ঞাবান হয় না। তারপর কারও নাম ছাড়া আসে: সুন্নাহ, অথবা বিধান ও বিচার, অথবা ফিকহ। ইবন দুরাইদ: যে কথা আপনাকে উপদেশ দেয়, কোনো মহৎ কাজে ডাকে বা কোনো মন্দ থেকে ফেরায়, তার প্রতিটিই হিকমাহ। ২:২৬৯ আয়াতে এ শব্দের যেসব উত্তর এসেছে, তা আছে সে আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "At-Tabari gives his own preference. Wisdom, he holds, is knowledge of those rulings of Allah that can be reached only through the Messenger's explanation ﷺ, together with what they point to in similar cases. He derives the word from hukm, deciding between truth and falsehood. Must the views clash? Ibn Kathir sees no contradiction between the Sunnah and understanding of the religion, al-Qurtubi calls the meanings he lists close, and Ma'arif al-Qur'an holds that in substance they all come to the Sunnah. No side is taken here.",
+            "bn": "তাবারী তাঁর নিজের পছন্দের মতটিও জানান। তাঁর কাছে হিকমাহ হলো আল্লাহর সেসব বিধানের জ্ঞান, যা রাসূল ﷺ-এর ব্যাখ্যা ছাড়া জানা যায় না, আর একই ধরনের বিষয়ে সেগুলো যেদিকে পথ দেখায় তার জ্ঞান। শব্দটিকে তিনি আনেন 'হুকম' থেকে, যার মানে সত্য ও মিথ্যার মধ্যে ফয়সালা। মতগুলো কি তাহলে একে অন্যের বিরোধী? ইবন কাসীর সুন্নাহ আর দ্বীনের বুঝের মধ্যে কোনো বিরোধ দেখেন না। কুরতুবী তাঁর আনা অর্থগুলোকে কাছাকাছি বলেন। মাআরিফুল কুরআনের মতে সব কথার সারমর্ম সুন্নাহ। এখানে কোনো পক্ষ নেওয়া হয়নি।"
+          },
+          {
+            "en": "A narration in Sahih al-Bukhari (3756) puts the word into another prayer. It is a general one; the commentaries read here do not attach it to this verse. Ibn 'Abbas (RA) says that the Prophet ﷺ held him to his chest and said: \"O Allah, teach him wisdom.\" (our translation) The version beside it there has the Book in place of wisdom. Side by side, the two versions give the same pair of words that this verse joins: the Book and wisdom.",
+            "bn": "সহীহ বুখারীর একটি হাদীসে (৩৭৫৬) শব্দটি আসে আরেক দু'আয়। হাদীসটি সাধারণ, এখানে পড়া তাফসীরগুলো একে এ আয়াতের সঙ্গে জোড়ে না। ইবন আব্বাস (রাঃ) বলেন, নবী ﷺ তাঁকে বুকে জড়িয়ে ধরলেন আর বললেন: \"হে আল্লাহ, তাকে হিকমাহ শিক্ষা দিন।\" (আমাদের অনুবাদ) সেখানে পাশের বর্ণনাটিতে হিকমাহর জায়গায় আছে কিতাব। দুই বর্ণনা পাশাপাশি রাখলে সেই দুটি শব্দই পাওয়া যায়, যা এ আয়াতে একসঙ্গে এসেছে: কিতাব ও হিকমাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cleansed, and Made to Grow",
+          "bn": "পরিশুদ্ধ করা, বাড়িয়ে তোলা"
+        },
+        "p": [
+          {
+            "en": "Wa-yuzakkihim: and purify them. At-Tabari joins two senses: tazkiyah is cleansing, and zakah is growth and increase. So the Messenger cleanses them of associating partners with Allah and of worshipping idols, and makes them grow and increase through obedience to Allah. From Ibn 'Abbas (RA) he relays: obedience to Allah and sincerity. From Ibn Jurayj: he cleanses them of shirk and frees them from it; al-Qurtubi gives that too. Al-Baghawi says shirk and sins, the Muyassar shirk and bad character. As-Sa'di describes the method: training them in righteous deeds and in leaving the bad ones.",
+            "bn": "ওয়া ইউযাক্কীহিম: আর তাদের পরিশুদ্ধ করবেন। তাবারী দুটি অর্থ এক করেন: তাযকিয়া মানে পবিত্র করা, আর যাকাত মানে বৃদ্ধি ও বাড়তি। তাই রাসূল তাদের শিরক আর মূর্তিপূজা থেকে পবিত্র করবেন, আর আল্লাহর আনুগত্যে তাদের বাড়িয়ে তুলবেন। ইবন আব্বাস (রাঃ) থেকে তিনি আনেন: আল্লাহর আনুগত্য ও ইখলাস। ইবন জুরাইজ থেকে: তিনি তাদের শিরক থেকে পবিত্র ও মুক্ত করবেন; কুরতুবীও কথাটি আনেন। বাগাভী বলেন শিরক ও গুনাহ থেকে, মুয়াসসার বলে শিরক ও মন্দ চরিত্র থেকে। সা'দী বলেন পদ্ধতিটা: নেক আমলে গড়ে তোলা, আর মন্দ আমল ছাড়তে শেখানো।"
+          },
+          {
+            "en": "Al-Baghawi records two further readings. With it is said: he takes the zakah from their wealth. From Ibn Kaysan, who takes tazkiyah as vouching for a witness: on the Day of Rising he will testify that they are upright, when they testify that the prophets delivered their message. Ma'arif al-Qur'an counts outward and inward uncleanness, the inward including false belief, pride, envy and love of the world, and says that understanding a principle is not yet living by it.",
+            "bn": "বাগাভী আরও দুটি অর্থ লিখে রাখেন। একটি আসে 'বলা হয়' বলে: তিনি তাদের সম্পদ থেকে যাকাত নেবেন। অন্যটি ইবন কাইসানের। সেখানে তাযকিয়া মানে সাক্ষীর সততার পক্ষে সাক্ষ্য দেওয়া: কিয়ামতের দিন তারা যখন সাক্ষ্য দেবে যে নবীরা বার্তা পৌঁছে দিয়েছেন, তখন তিনি তাদের ন্যায়পরায়ণতার সাক্ষ্য দেবেন। মাআরিফুল কুরআন বাইরের ও ভেতরের দুই রকম অপবিত্রতার কথাই বলে। ভেতরেরগুলোর মধ্যে আছে ভুল বিশ্বাস, অহংকার, হিংসা আর দুনিয়ার মোহ। তার কথায়, কোনো নীতি বোঝা আর তা মেনে চলা এক জিনিস নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Purifying Stands",
+          "bn": "পরিশুদ্ধির কথা কোথায় বসে"
+        },
+        "p": [
+          {
+            "en": "This comparison is our own, checked against the text. In 2:151, 3:164 and 62:2, where the messenger has been sent, he recites, then purifies, then teaches the Book and wisdom. Here in the prayer he recites, then teaches, and purifying comes last. What Ma'arif al-Qur'an says about the order is told in the reflection on 62:2, and we add nothing to it. On this verse Ma'arif notes that the words of the prayer return in Al 'Imran and in al-Jumu'ah, in passages about Muhammad ﷺ, and takes this as showing that he is the prophet Ibrahim (AS) prayed for.",
+            "bn": "এ তুলনাটি আমাদের নিজেদের, আয়াতগুলোর সঙ্গে মিলিয়ে দেখা। ২:১৫১, ৩:১৬৪ ও ৬২:২ আয়াতে রাসূল এসে গেছেন। সেখানে তিনি তিলাওয়াত করেন, তারপর পরিশুদ্ধ করেন, তারপর কিতাব ও হিকমাহ শেখান। এখানে, দু'আর মধ্যে, আগে তিলাওয়াত, তারপর শেখানো, আর পরিশুদ্ধি সবার শেষে। ক্রমটি নিয়ে মাআরিফুল কুরআন যা বলে, তা আছে ৬২:২ আয়াতের আলোচনায়, আমরা তাতে কিছু যোগ করছি না। এ আয়াতের আলোচনায় মাআরিফুল কুরআন জানায়, দু'আর কথাগুলো আবার আসে আলে ইমরান ও জুমুআ সূরায়, মুহাম্মাদ ﷺ-কে নিয়ে বলা কথার মধ্যে। তার মতে এতেই বোঝা যায়, ইবরাহীম (আঃ) যে নবীর জন্য দু'আ করেছিলেন, তিনি মুহাম্মাদ ﷺ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Two Names They Closed With",
+          "bn": "যে দুই নামে দু'আ শেষ"
+        },
+        "p": [
+          {
+            "en": "Innaka anta l-'azizu l-hakim: indeed You are the Mighty, the Wise. On al-'Aziz, al-Baghawi cites Ibn 'Abbas (RA): He whose like is not found. Al-Qurtubi cites Ibn Kaysan, He whom nothing can frustrate, with 35:44 as the proof, and al-Kisa'i, He who prevails. On al-Hakim, Ibn Kathir, as-Sa'di and the Muyassar agree: He puts things in their proper places.",
+            "bn": "ইন্নাকা আনতাল আযীযুল হাকীম: নিশ্চয়ই আপনি পরাক্রমশালী, প্রজ্ঞাময়। আল-আযীয নামের ব্যাখ্যায় বাগাভী আনেন ইবন আব্বাস (রাঃ)-এর কথা: যাঁর মতো কাউকে পাওয়া যায় না। কুরতুবী আনেন ইবন কাইসানের কথা, যাঁকে কোনো কিছুই অক্ষম করতে পারে না, প্রমাণ ৩৫:৪৪। কিসাঈর কথাও আনেন: যিনি বিজয়ী। আল-হাকীম নামে ইবন কাসীর, সা'দী ও মুয়াসসার একমত: তিনি প্রতিটি জিনিস তার ঠিক জায়গায় রাখেন।"
+          },
+          {
+            "en": "At-Tabari shows how the names carry the request. Nothing You will is beyond Your power, so do for us and our offspring what we have asked. Your planning has no flaw or slip, so give us what benefits us and them; it takes nothing from You or from Your treasuries. As-Sa'di hears one appeal: by Your might and Your wisdom, send this messenger among them. An echo we notice ourselves: they ask al-Hakim for a teacher of hikmah.",
+            "bn": "নাম দুটি কীভাবে আবেদনটিকে বয়ে নেয়, তাবারী তা দেখান। আপনি যা চান, তাতে কিছুই আপনাকে ঠেকাতে পারে না, তাই আমাদের ও আমাদের বংশধরদের জন্য যা চেয়েছি তা করে দিন। আপনার ব্যবস্থাপনায় কোনো খুঁত বা ভুল নেই, তাই আমাদের ও তাদের যাতে উপকার, তা-ই দিন। এতে আপনার বা আপনার ভাণ্ডারের কিছুই কমবে না। সা'দীর কানে এ একটিই মিনতি: আপনার পরাক্রম ও প্রজ্ঞায় এ রাসূলকে তাদের মধ্যে পাঠান। আমাদের নিজেদের চোখে আরেকটি মিল পড়ে। তাঁরা চাইছেন হিকমাহর একজন শিক্ষক, আর চাইছেন আল-হাকীমের কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praying Past Your Own Lifetime",
+          "bn": "নিজের জীবনের ওপারের জন্য দু'আ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari relays from ar-Rabi', and Ibn Kathir from Abu l-'Aliyah, that this reply was given: the prayer has been answered, and he will come at the end of time. Both give it as a saying of these men, with no chain to the Prophet ﷺ. That the Prophet ﷺ himself linked his mission to this prayer is reported too, and the reflection on 61:6 covers those reports.",
+            "bn": "তাবারী রাবী' থেকে, আর ইবন কাসীর আবুল আলিয়াহ থেকে আনেন, জবাবে বলা হয়েছিল: এ দু'আ কবুল হয়েছে, আর তিনি আসবেন শেষ যুগে। দুজনেই একে এঁদের নিজেদের কথা হিসেবে আনেন, নবী ﷺ পর্যন্ত কোনো সনদ দেন না। নবী ﷺ নিজেও তাঁর নবুওয়াতকে এ দু'আর সঙ্গে জুড়েছেন, এমন বর্ণনাও আছে; সেগুলোর কথা আছে ৬১:৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "What follows is our own reflection, not a commentator's. The two builders asked for someone they would not meet, to teach people they would not see. They asked for guidance in its working parts: someone to recite, to explain and to help people change. The reflection on 59:10 looks at believers praying for those who went before them. This prayer looks the other way, towards those still to come.",
+            "bn": "এরপরের কথাগুলো আমাদের নিজেদের ভাবনা, কোনো তাফসীরকারের নয়। দুই নির্মাতা এমন একজনকে চেয়েছেন, যাঁর সঙ্গে তাঁদের দেখা হবে না, আর তিনি শেখাবেন এমন মানুষদের, যাদের তাঁরা দেখবেন না। হেদায়াতকে তাঁরা চেয়েছেন কাজের ভাগে ভাগে: কেউ পড়ে শোনাবেন, বুঝিয়ে দেবেন, মানুষকে বদলাতে সাহায্য করবেন। ৫৯:১০ আয়াতের আলোচনায় মুমিনরা দু'আ করেন তাঁদের আগে চলে যাওয়া মানুষদের জন্য। এ দু'আর মুখ উল্টো দিকে, যারা এখনো আসেনি তাদের দিকে।"
+          },
+          {
+            "en": "So pray for people you will never meet: your grandchildren's grandchildren, and the children who will one day fill your mosque. Ask for them what was asked here, that they hear the Qur'an, that someone teach them what it means, and that it make them clean. Then do one small thing towards it. Teach a child a verse, or help someone who teaches. The two who made this prayer had stones in their hands as well.",
+            "bn": "তাই এমন মানুষদের জন্য দু'আ করুন, যাদের সঙ্গে আপনার কোনোদিন দেখা হবে না: নাতি-নাতনিদেরও নাতি-নাতনি, আর সেই শিশুরা, যারা একদিন আপনার মসজিদ ভরে তুলবে। এখানে যা চাওয়া হয়েছে, তাদের জন্য তা-ই চান: তারা যেন কুরআন শোনে, কেউ যেন তাদের অর্থ শেখায়, আর তা যেন তাদের পরিশুদ্ধ করে। তারপর সেদিকে ছোট একটি কাজ করুন। কোনো শিশুকে একটি আয়াত শেখান, কিংবা যিনি শেখান তাঁকে সাহায্য করুন। যে দুজন এ দু'আ করেছিলেন, তাঁদের হাতেও তখন পাথর ছিল।"
+          }
+        ]
+      }
+    ]
+  },
   "2:130": {
     "sections": [
       {

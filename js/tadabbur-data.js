@@ -71883,6 +71883,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Read the Qur'an as one being spoken to: take what it makes plain, turn the way it points, and stop where it warns you.",
     "lessonBn": "কুরআন পড়ুন এমনভাবে, যেন কথাটা আপনাকেই বলা হচ্ছে: যা সে স্পষ্ট করে তা গ্রহণ করুন, যে দিকে দেখায় সে দিকে ফিরুন, আর যেখানে সাবধান করে সেখানে থামুন।"
+  },
+  "2:129": {
+    "reflectionEn": "The walls were still going up, and the two builders were already thinking of people they would never see. They did not ask that their own names be remembered. They asked for someone who would recite Allah's words to those people, teach them the Book and wisdom, and make them clean. They asked that he be one of their own, a person they could know. Then they left it with the Mighty, the Wise. Most of my prayers reach no further than this month. Whom have I prayed for who is not yet born? And of the gifts asked for here, hearing the words, understanding them and being changed by them, which one have I stopped looking for?",
+    "reflectionBn": "দেয়াল তখনো উঠছে। এর মধ্যেই দুই নির্মাতা ভাবছেন এমন মানুষদের কথা, যাদের তাঁরা কোনোদিন দেখবেন না। নিজেদের নাম মনে রাখার কথা তাঁরা চাননি। চেয়েছেন এমন একজনকে, যিনি ওই মানুষগুলোকে আল্লাহর কথা পড়ে শোনাবেন, কিতাব ও হিকমাহ শেখাবেন, আর তাদের পরিশুদ্ধ করবেন। চেয়েছেন, তিনি যেন তাদেরই একজন হন, যাঁকে তারা চিনতে পারে। তারপর সবটা ছেড়ে দিয়েছেন পরাক্রমশালী, প্রজ্ঞাময়ের হাতে। আমার বেশিরভাগ দু'আ এ মাসটুকুও পেরোয় না। এখনো জন্ম নেয়নি, এমন কার জন্য আমি দু'আ করেছি? আর এখানে যা যা চাওয়া হলো, কথাগুলো শোনা, বোঝা আর তাতে বদলে যাওয়া, এর কোনটা খোঁজা আমি ছেড়ে দিয়েছি?",
+    "pointsEn": [
+      "Who will live after me that I have never once prayed for, and what would I ask Allah to give them?",
+      "When did I last hear the Qur'an recited and stay with it to the end?",
+      "Whom do I ask when I do not understand a verse, and have I asked lately?",
+      "What has my knowledge of the religion actually cleaned out of me this year?",
+      "If guidance came to me through someone I know well, would I listen, or would I find that harder?"
+    ],
+    "pointsBn": [
+      "আমার পরে যারা বাঁচবে, তাদের মধ্যে কার জন্য আমি একবারও দু'আ করিনি? তাদের জন্য আল্লাহর কাছে কী চাইতাম?",
+      "শেষ কবে কুরআন তিলাওয়াত শুনতে বসে শেষ পর্যন্ত মন দিয়ে শুনেছি?",
+      "কোনো আয়াত না বুঝলে আমি কাকে জিজ্ঞেস করি? ইদানীং কি জিজ্ঞেস করেছি?",
+      "দ্বীনের যতটুকু জানি, তা এ বছর আমার ভেতর থেকে সত্যিই কোন ময়লাটা সরিয়েছে?",
+      "খুব চেনা কারও মুখ থেকে হেদায়াতের কথা এলে আমি কি শুনতাম, নাকি সেটাই আমার জন্য বেশি কঠিন হতো?"
+    ],
+    "lessonEn": "Pray for the guidance of people you will never meet, and seek for yourself what was asked here: to hear Allah's words, understand them and be made cleaner by them.",
+    "lessonBn": "যাদের কোনোদিন দেখবেন না, তাদের হেদায়াতের জন্যও দু'আ করুন। আর এখানে যা চাওয়া হয়েছে তা নিজের জন্যও খুঁজুন: আল্লাহর কথা শোনা, বোঝা আর তাতে পরিশুদ্ধ হওয়া।"
   }
 };
 
