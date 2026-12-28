@@ -69043,6 +69043,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Say honestly that you are afraid, but do not take what you can see for all there is; and when fear speaks in others, steady them rather than despise them.",
     "lessonBn": "ভয় পেলে সৎভাবে বলুন, তবে চোখে যা দেখছেন তাকেই সবটুকু ভাববেন না। আর অন্যের মুখে ভয় কথা বললে তাকে তুচ্ছ না করে সাহস দিন।"
+  },
+  "74:7": {
+    "reflectionEn": "The run of commands has been brisk: rise, warn, magnify, purify, leave, give without counting. Then comes the one that will take the longest. For your Lord, be patient. The verse does not say what the patience is for, so I can bring my own load to it: the hurtful word, the duty that repeats every day, the kindness nobody thanked me for. It does say whom the patience is for, and it says that first. That changes what I am doing when I hold on. I am not proving how strong I am, or waiting for people to notice, or simply stuck. I am giving something to the One who raised me and owns me. If He is the reason, their silence cannot empty it.",
+    "reflectionBn": "আদেশগুলো আসছিল দ্রুত তালে: ওঠো, সতর্ক করো, বড়ত্ব ঘোষণা করো, পবিত্র রাখো, ছেড়ে দাও, হিসাব না কষে দাও। তারপর এলো সেই আদেশ, যা পালন করতে সবচেয়ে বেশি সময় লাগে। তোমার রবের জন্য সবর করো। কীসের উপর সবর, আয়াত তা বলে না। তাই নিজের বোঝাটা আমি এখানে এনে রাখতে পারি: কারও কষ্ট দেওয়া কথা, প্রতিদিন ফিরে আসা দায়িত্ব, যে উপকারের জন্য কেউ ধন্যবাদ দেয়নি। তবে সবর কার জন্য, আয়াত তা বলে, আর সেটাই বলে সবার আগে। এতে আমার টিকে থাকার মানেই বদলে যায়। আমি কত শক্ত, তা দেখাচ্ছি না। মানুষের নজরে পড়ার অপেক্ষাও করছি না। নিরুপায় হয়ে আটকেও নেই। যিনি আমাকে লালন করেছেন, আমি যাঁর মালিকানায়, তাঁকেই কিছু দিচ্ছি। কারণ যদি তিনিই হন, তবে মানুষের নীরবতা একে শূন্য করতে পারে না।",
+    "pointsEn": [
+      "What am I holding on through right now, and if someone asked me who it is for, what would my honest answer be?",
+      "Which good deed have I begun to resent because nobody noticed or thanked me for it?",
+      "Which daily duty needs patience from me more than any hardship does?",
+      "When I say I am being patient, am I still doing the work, or have I quietly stopped?",
+      "Do I ever tell someone who is hurting to be patient, when what they need from me is help?"
+    ],
+    "pointsBn": [
+      "এখন আমি কোন জিনিসটা দাঁতে দাঁত চেপে সয়ে যাচ্ছি? কেউ যদি জিজ্ঞেস করে এটা কার জন্য, আমার সৎ উত্তর কী হবে?",
+      "কেউ দেখেনি বা ধন্যবাদ দেয়নি বলে কোন ভালো কাজটার উপর আমার বিরক্তি জমতে শুরু করেছে?",
+      "কোন দৈনন্দিন দায়িত্বে আমার যতটা সবর লাগে, কোনো বিপদেও ততটা লাগে না?",
+      "যখন বলি আমি সবর করছি, তখন কি কাজটা চালিয়ে যাচ্ছি, নাকি চুপচাপ থেমে গেছি?",
+      "কষ্টে থাকা কাউকে কি আমি শুধু সবর করতে বলি, যখন আমার কাছে তার দরকার আসলে সাহায্য?"
+    ],
+    "lessonEn": "Let your patience have an address: hold on for your Lord's sake, in duty, in giving and under hurt, and it will not depend on who notices.",
+    "lessonBn": "সবর কার জন্য, তা আগে ঠিক করে নিন। দায়িত্বে, দানে আর কষ্টে রবের জন্য টিকে থাকুন, তাহলে কে দেখল আর কে দেখল না, তার উপর আপনার সবর নির্ভর করবে না।"
   }
 };
 

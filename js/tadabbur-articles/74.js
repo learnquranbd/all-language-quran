@@ -623,6 +623,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "74:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words to Close the Charge",
+          "bn": "দুই শব্দে শেষ আদেশ"
+        },
+        "p": [
+          {
+            "en": "Wa-li-rabbika fa-sbir: and for your Lord, be patient. In Arabic the verse is two words long, and it closes the run of short commands that began with arise and warn in 74:2. Those before it told the Prophet ﷺ what to proclaim, what to keep clean, what to leave and how to give. This last command tells him how to endure. After it the commands pause, and 74:8 turns to the sounding of the Horn.",
+            "bn": "ওয়া লিরব্বিকা ফাসবির: আর তোমার রবের জন্য সবর করো। আরবিতে আয়াতটি মাত্র দুই শব্দের। ৭৪:২-এর 'ওঠো, সতর্ক করো' দিয়ে যে ছোট ছোট আদেশ শুরু হয়েছিল, এখানে তার শেষ। আগের আদেশগুলো নবী ﷺ-কে জানিয়েছে কী ঘোষণা করতে হবে, কী পবিত্র রাখতে হবে, কী ছাড়তে হবে আর কীভাবে দিতে হবে। এটি জানায় কীভাবে টিকে থাকতে হবে। এরপর আদেশ থামে, আর ৭৪:৮ চলে যায় শিঙ্গা বেজে ওঠার কথায়।"
+          },
+          {
+            "en": "The order of the words is worth hearing. The One for whom it is done comes first, and the act comes second. The same order was heard in 74:3: your Lord, then magnify. Something is also left out. The verse does not say what he is to be patient with. Most of what the commentators write here answers one of two questions: what does for your Lord add to be patient, and patient over what?",
+            "bn": "শব্দের ক্রমটা খেয়াল করার মতো। যাঁর জন্য কাজ, তাঁর কথা আগে, কাজটা পরে। ৭৪:৩ আয়াতেও ক্রম এমনই ছিল: আগে তোমার রব, তারপর বড়ত্ব ঘোষণা করো। আবার একটা কথা এখানে বলা হয়নি। কীসের উপর সবর করতে হবে, আয়াত তা জানায় না। তাফসীরকারেরা এখানে যা লেখেন, তার বেশির ভাগই দুটি প্রশ্নের জবাব। 'তোমার রবের জন্য' কথাটি সবরের আদেশে কী যোগ করে? আর সবরটা কীসের উপর?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "On Whose Account He Endures",
+          "bn": "কার খাতিরে এই সবর"
+        },
+        "p": [
+          {
+            "en": "On the first question, Ibn Kathir relays the answer of Mujahid: make your patience with their harm for the face of your Lord. As-Sa'di puts it as two acts of the heart: ihtasib bi-sabrika, look to Allah for the reward of your patience, and intend by it the face of Allah Most High. Al-Muyassar, which explains 74:1 to 74:7 as one passage, says: for the good pleasure of your Lord. In all three the phrase gives patience an aim.",
+            "bn": "প্রথম প্রশ্নে ইবন কাসীর মুজাহিদের জবাব আনেন: তাদের দেওয়া কষ্টে তোমার সবরকে করো তোমার রবের চেহারার উদ্দেশে। সা'দী একে মনের দুটি কাজ হিসেবে দেখান। ইহতাসিব বিসাবরিকা, অর্থাৎ তোমার সবরের প্রতিদান আল্লাহর কাছে আশা করো, আর এর দ্বারা আল্লাহ তাআলার চেহারাই চাও। মুয়াসসার ৭৪:১ থেকে ৭৪:৭ পর্যন্ত একসঙ্গে ব্যাখ্যা করে, সেখানে কথাটি এসেছে এভাবে: তোমার রবের সন্তুষ্টির জন্য। তিনটি ব্যাখ্যাতেই সবর একটা লক্ষ্য পায়।"
+          },
+          {
+            "en": "Al-Baghawi, reporting a view with the words it is said, names the aim as Allah's reward. Al-Qurtubi looks instead at the word rabb. For your Lord means for your Master and your Owner, he says, so be patient in carrying out what He has made obligatory and in worshipping Him. The other glosses look at where patience is heading. This one looks at whom the patient person already belongs to. Heard that way, endurance is not a favour done to Allah; it is what a servant owes.",
+            "bn": "বাগাভী 'বলা হয়' কথাটি দিয়ে একটি মত আনেন, সেখানে লক্ষ্য হলো আল্লাহর সওয়াব। কুরতুবী তাকান রব শব্দটির দিকে। তিনি বলেন, তোমার রবের জন্য মানে তোমার মনিব ও মালিকের জন্য; তাই তাঁর ফরজগুলো আদায়ে এবং তাঁর ইবাদতে সবর করো। অন্য ব্যাখ্যাগুলো দেখায় সবর কোন দিকে যাচ্ছে। এটি দেখায়, যে সবর করছে সে আগে থেকেই কার। এভাবে শুনলে টিকে থাকা আল্লাহর প্রতি কোনো অনুগ্রহ নয়, বান্দার কাছে তাঁর পাওনা।"
+          },
+          {
+            "en": "These glosses do not cancel one another. His face, His pleasure, His reward and His ownership all keep the reason for patience with Him, and away from the people who are watching. That matters because much endurance has another reason behind it: pride, habit, or having no way out. As-Sa'di draws that line in his comment on 13:22, where patience is also tied to seeking the face of the Lord, and the reflection on that verse sets it out in full.",
+            "bn": "এ ব্যাখ্যাগুলোর একটি আরেকটিকে বাতিল করে না। তাঁর চেহারা, তাঁর সন্তুষ্টি, তাঁর সওয়াব, তাঁর মালিকানা: চারটিই সবরের কারণকে তাঁর কাছে রাখে, যারা তাকিয়ে আছে সেই মানুষদের কাছে নয়। কথাটা জরুরি, কারণ মানুষ অনেক সময় টিকে থাকে অন্য কারণে। কখনো অহংকারে, কখনো অভ্যাসে, কখনো নিরুপায় হয়ে। ১৩:২২ আয়াতেও সবর এসেছে রবের চেহারা চাওয়ার সঙ্গে। সা'দী সেখানে এই পার্থক্য টানেন, আর সে আয়াতের আলোচনায় তা পুরো বলা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Harm Met Along the Way",
+          "bn": "পথে নেমে পাওয়া কষ্ট"
+        },
+        "p": [
+          {
+            "en": "On the second question, at-Tabari gives his own reading first: for your Lord, be patient over the hateful things you have met with on His account. His comment on 74:6 shows how he hears the whole passage. There he describes these verses as Allah's command to His Prophet ﷺ to strive in calling people to Him and to be patient with the harm he meets in doing so. For at-Tabari, then, patience belongs to the calling from the start, as part of the same work.",
+            "bn": "দ্বিতীয় প্রশ্নে তাবারী আগে নিজের ব্যাখ্যা দেন: তাঁর কারণে তুমি অপছন্দের যা কিছুর মুখে পড়েছ, তোমার রবের জন্য তার উপর সবর করো। পুরো অংশটি তিনি কীভাবে শোনেন, তা বোঝা যায় ৭৪:৬-এর আলোচনায়। সেখানে তিনি বলেন, এ আয়াতগুলোতে আল্লাহ তাঁর নবী ﷺ-কে আদেশ দিয়েছেন তাঁর দিকে ডাকার কাজে পরিশ্রম করতে, আর তা করতে গিয়ে যে কষ্ট আসে তাতে সবর করতে। তাবারীর কাছে সবর তাই শুরু থেকেই দাওয়াতের সঙ্গে জড়ানো, একই কাজের অংশ।"
+          },
+          {
+            "en": "Mujahid is the early voice most often named for this reading, though his words do not reach us in one form. In al-Qurtubi and al-Baghawi he says: over the harm that has been done to you. Ibn Kathir reports the same sense, patience with their harm. The text of at-Tabari read here has a different verb: over what you have been given. The books are left as they stand, and nothing here is built on the difference.",
+            "bn": "এ অর্থে প্রথম যুগের যাঁর নাম সবচেয়ে বেশি আসে, তিনি মুজাহিদ। তবে তাঁর কথা সব কিতাবে এক রূপে আসেনি। কুরতুবী ও বাগাভীর কিতাবে তিনি বলেন: তোমাকে যে কষ্ট দেওয়া হয়েছে তার উপর। ইবন কাসীরও একই অর্থ আনেন, তাদের দেওয়া কষ্টে সবর। তাবারীর যে পাঠ এখানে পড়া হয়েছে, তাতে ক্রিয়াটি আলাদা: তোমাকে যা দেওয়া হয়েছে তার উপর। কিতাবগুলোতে যেমন আছে তেমনই রাখা হলো, এই পার্থক্যের উপর এখানে কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Weight Ibn Zayd Heard",
+          "bn": "ইবন যায়দের চোখে ভারটা"
+        },
+        "p": [
+          {
+            "en": "Ibn Zayd hears something larger than insult or injury. In al-Qurtubi's wording he says: you have been made to carry a tremendous matter, fighting the Arabs and the non-Arabs, so be patient over it for Allah. Al-Baghawi has nearly the same words, and at-Tabari has the two in sequence, the Arabs and then the non-Arabs after them. At-Tabari's own reading looks at the hateful things met on the way; Ibn Zayd looks at the size of the task. The patience he means is that of someone carrying a load.",
+            "bn": "ইবন যায়দ এখানে গালমন্দ বা আঘাতের চেয়ে বড় কিছু শোনেন। কুরতুবীর ভাষ্যে তিনি বলেন: তোমার উপর এক বিরাট বিষয়ের ভার দেওয়া হয়েছে, আরব ও অনারবদের সঙ্গে লড়াই; তাই আল্লাহর জন্য তার উপর সবর করো। বাগাভীর কিতাবে কথাটা প্রায় একই। তাবারীর বর্ণনায় দুটি আসে পরপর: আগে আরব, তাদের পরে অনারব। তাবারীর নিজের ব্যাখ্যা তাকায় পথে পাওয়া অপছন্দের বিষয়গুলোর দিকে, আর ইবন যায়দ তাকান কাজটা কত বড় সেদিকে। তাঁর বোঝানো সবর হলো বোঝা বয়ে চলা মানুষের সবর।"
+          },
+          {
+            "en": "This needs saying plainly. Ibn Zayd describes what he understood to have been laid on one Messenger ﷺ. His words license nothing against any living person, people or community, and the verse itself gives a single order, which is to be patient. What a reader can carry away is smaller and closer. Some duties really are heavier than the one who holds them. This verse does not pretend the load is light. It names the One for whom it is carried.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। একজন রাসূল ﷺ-এর উপর কী ভার দেওয়া হয়েছিল, ইবন যায়দ নিজের বুঝ থেকে তার বর্ণনা দিচ্ছেন। তাঁর কথা জীবিত কোনো মানুষ, জাতি বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। আর আয়াতটির নিজের আদেশ একটাই: সবর করো। পাঠক এখান থেকে যা নিতে পারেন, তা আরও ছোট, আরও কাছের। কিছু দায়িত্ব সত্যিই মানুষের কাঁধের চেয়ে ভারী। আয়াতটি বোঝাকে হালকা বলে দেখায় না। বোঝাটা কার জন্য বওয়া হচ্ছে, সেটাই জানিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Staying Firm Over a Gift",
+          "bn": "দেওয়ার পরেও অবিচল থাকা"
+        },
+        "p": [
+          {
+            "en": "Ibrahim an-Nakha'i takes the verse somewhere quieter. At-Tabari sets his view apart under the words others said, and gives it through three chains: be patient over your gift. One of the three adds, for Allah. Ibn Kathir reports the same saying: be patient with your giving for the sake of Allah Most High. On this reading the test does not come from an enemy at all. It comes from the giver's own hand, after it has opened.",
+            "bn": "ইবরাহীম নাখঈ আয়াতটিকে নিয়ে যান আরও নিরিবিলি এক জায়গায়। তাবারী তাঁর মতটি আলাদা করে রাখেন 'অন্যরা বলেছেন' শিরোনামে, আর তিনটি সূত্রে তা আনেন: তোমার দানের উপর সবর করো। তিনটির একটিতে বাড়তি আছে: আল্লাহর জন্য। ইবন কাসীরও একই কথা আনেন: আল্লাহ তাআলার জন্য তোমার দানে সবর করো। এ ব্যাখ্যায় পরীক্ষাটা কোনো শত্রুর কাছ থেকে আসে না। আসে দাতার নিজের হাত থেকেই, দান করা হয়ে যাওয়ার পর।"
+          },
+          {
+            "en": "The verse just before makes this easy to follow. On 74:6, at-Tabari reports the same Ibrahim saying: do not give something in order to take more than it. Set side by side, his two comments follow a gift through its life. First it is given without a hook in it, and then the giver is patient over it. Among the readings al-Qurtubi collects on 74:6 is one from Zayd ibn Aslam that sounds close to our verse: when you give a gift, give it for your Lord.",
+            "bn": "ঠিক আগের আয়াতটি পাশে রাখলে কথাটা সহজ হয়। ৭৪:৬ আয়াতে তাবারী এই ইবরাহীমেরই কথা আনেন: বেশি ফেরত নেওয়ার জন্য কিছু দিয়ো না। তাঁর দুই ব্যাখ্যা পাশাপাশি রাখলে একটা দানের পুরো পথ দেখা যায়। প্রথমে দান করা হয় ফেরত পাওয়ার ফাঁদ না পেতে, তারপর দাতা তার উপর সবর করেন। ৭৪:৬ আয়াতে কুরতুবী যেসব ব্যাখ্যা জড়ো করেছেন, তার একটি যায়দ ইবন আসলামের। সেটি আমাদের আয়াতের খুব কাছাকাছি শোনায়: যখন কোনো দান করো, তোমার রবের জন্য করো।"
+          },
+          {
+            "en": "Another reading in that same list, given without a name, uses the very word of our verse: do not do an act of obedience and seek its reward, but be patient until Allah Himself rewards you for it. Whoever has given knows why patience is needed there. The gift takes a moment. Then come the days when no thanks arrives, or the person forgets, or does well and never mentions it. Patience over a gift is leaving it where it was placed, with Allah.",
+            "bn": "ওই তালিকারই আরেকটি ব্যাখ্যায় কারও নাম নেই, কিন্তু তাতে আছে আমাদের আয়াতের শব্দটিই: নেক কাজ করে তার প্রতিদান খুঁজো না, বরং সবর করো, যতক্ষণ না আল্লাহ নিজেই তোমাকে তার প্রতিদান দেন। যিনি কখনো কাউকে কিছু দিয়েছেন, তিনি জানেন সেখানে সবর কেন লাগে। দিতে লাগে এক মুহূর্ত। তারপর আসে সেই দিনগুলো, যখন ধন্যবাদ আসে না, মানুষটি ভুলে যায়, কিংবা ভালো থেকেও কথাটা আর তোলে না। দানের উপর সবর মানে, যাঁর কাছে তা রাখা হয়েছে, সেই আল্লাহর কাছেই তা থাকতে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left Open, Then Filled In",
+          "bn": "কীসের উপর, তার নানা জবাব"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's comment on this verse is short, yet it holds the widest list. After his own gloss about obligations and worship, and after Mujahid and Ibn Zayd, he adds four more answers, each introduced with it is said and no name. Be patient beneath what the decree brings, for the sake of Allah. Be patient under trial, since He tests His friends and His chosen ones. Be patient over His commands and prohibitions. Be patient over parting from family and homeland.",
+            "bn": "এ আয়াতে কুরতুবীর আলোচনা ছোট, অথচ সবচেয়ে লম্বা তালিকাটি তাঁরই। প্রথমে ফরজ ও ইবাদত নিয়ে তাঁর নিজের ব্যাখ্যা, তারপর মুজাহিদ ও ইবন যায়দ। এরপর তিনি আরও চারটি জবাব যোগ করেন, প্রতিটির আগে শুধু 'বলা হয়', কারও নাম নেই। তাকদীর যা নিয়ে আসে, আল্লাহর জন্য তার নিচে সবর করো। পরীক্ষায় সবর করো, কারণ তিনি তাঁর বন্ধু ও বাছাই করা বান্দাদের পরীক্ষা করেন। তাঁর আদেশ ও নিষেধের উপর সবর করো। পরিবার ও স্বদেশ ছেড়ে যাওয়ার কষ্টে সবর করো।"
+          },
+          {
+            "en": "The others choose from the same field. Al-Baghawi opens with obedience, commands and prohibitions, and closes with the decree. Al-Muyassar names only commands and prohibitions. So even the first choices differ: at-Tabari begins with harm, al-Qurtubi with worship. None of them argues the others down, and no single answer is settled on here either. What the list shows is how much a person may have to be patient with: what people do, what Allah decrees, what He asks, and what one has given away.",
+            "bn": "অন্যরাও এই একই পরিসর থেকে বেছে নেন। বাগাভী শুরু করেন আনুগত্য, আদেশ ও নিষেধ দিয়ে, শেষ করেন তাকদীর দিয়ে। মুয়াসসার শুধু আদেশ ও নিষেধের কথা বলে। তাই প্রথম পছন্দেই পার্থক্য আছে: তাবারী শুরু করেন কষ্ট দিয়ে, কুরতুবী ইবাদত দিয়ে। কেউ অন্যদের কথা খণ্ডন করেন না, এখানেও কোনো একটি জবাবকে চূড়ান্ত ধরা হচ্ছে না। তালিকাটি দেখায়, মানুষকে কত কিছুর উপর সবর করতে হতে পারে: মানুষের আচরণ, আল্লাহর ফয়সালা, তাঁর আদেশ, আর নিজের দিয়ে দেওয়া জিনিস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Holding Oneself, Not Holding Back",
+          "bn": "নিজেকে ধরে রাখা, থেমে যাওয়া নয়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an explains why a single word can stretch so far. Sabr, it says, literally means to restrain oneself, and in the Qur'an its scope is very wide: binding oneself to Allah's laws, keeping from what He has made unlawful, and holding back, as far as one can, from needless complaint in hardship. The injunction, it concludes, takes in almost the entire religion. As-Sa'di names the same three sides on this verse, and the reflections on 21:85 and 76:12 follow them further.",
+            "bn": "একটি শব্দ কীভাবে এত দূর যায়, মাআরিফুল কুরআন তা বুঝিয়ে বলে। সবরের মূল অর্থ নিজেকে সংযত রাখা, আর কুরআনে এর পরিসর খুব বড়। আল্লাহর বিধানে নিজেকে বেঁধে রাখা, তিনি যা হারাম করেছেন তা থেকে নিজেকে ফেরানো, আর বিপদে যতটা সম্ভব অকারণ অভিযোগ ও বিলাপ থেকে বিরত থাকা। তার সিদ্ধান্ত, এই আদেশ প্রায় গোটা দ্বীনকেই ধারণ করে। সা'দীও এ আয়াতে এই তিনটি দিকের কথাই বলেন। ২১:৮৫ ও ৭৬:১২ আয়াতের আলোচনায় তা আরও খুলে বলা আছে।"
+          },
+          {
+            "en": "Notice what the restraint is not. The person told to be patient has just been told to arise and warn, so this patience cannot mean stepping back from the work. Ma'arif ties it to the opposition such a call would bring, a point the reflections on 74:8 and 74:11 take up. One gentle reminder here is this article's own, not taken from the commentaries: the verse is not for silencing someone who is hurt. It asks for patience for the Lord's sake; it does not excuse whoever does the harm, or the neighbour who could help.",
+            "bn": "এই সংযম কী নয়, সেটাও দেখার। যাঁকে সবর করতে বলা হচ্ছে, একটু আগেই তাঁকে বলা হয়েছে ওঠো, সতর্ক করো। তাই এ সবরের মানে কাজ থেকে সরে আসা হতে পারে না। এমন ডাক যে বিরোধিতা ডেকে আনে, মাআরিফুল কুরআন সবরকে তার সঙ্গে জোড়ে; ৭৪:৮ ও ৭৪:১১-এর আলোচনায় সে কথা আছে। এখানে একটা কোমল অনুরোধ এই লেখার নিজের, কোনো তাফসীর থেকে নেওয়া নয়: কষ্টে থাকা মানুষকে চুপ করানোর জন্য এ আয়াত নয়। আয়াতটি রবের জন্য সবর চায়। যে কষ্ট দিচ্ছে, তাকে এটি দায়মুক্ত করে না। যে প্রতিবেশী সাহায্য করতে পারত, তাকেও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Him, and By Him",
+          "bn": "তাঁর জন্য, তাঁরই সাহায্যে"
+        },
+        "p": [
+          {
+            "en": "The same command returns in other surahs with small changes. In 52:48 and 68:48 the Prophet ﷺ is told to be patient li-hukmi rabbika, for the judgement of your Lord. What that judgement means is explained in more than one way, and the reflections on those two verses set the readings out. For our verse the difference lies in the wording. There, patience is tied to a ruling of the Lord. Here no ruling is named between the command and the Lord Himself: simply, for your Lord.",
+            "bn": "একই আদেশ অন্য সূরাতেও ফিরে আসে, সামান্য বদলে। ৫২:৪৮ ও ৬৮:৪৮ আয়াতে নবী ﷺ-কে সবর করতে বলা হয় লিহুকমি রব্বিকা, তোমার রবের ফয়সালার জন্য। সেই ফয়সালা বলতে কী বোঝায়, তার একাধিক ব্যাখ্যা আছে; ওই দুই আয়াতের আলোচনায় সেগুলো বলা হয়েছে। আমাদের আয়াতের পার্থক্যটা শব্দে। সেখানে সবর জড়ানো রবের ফয়সালার সঙ্গে। এখানে আদেশ আর স্বয়ং রবের মাঝখানে কোনো ফয়সালার নাম নেই, সোজা তোমার রবের জন্য।"
+          },
+          {
+            "en": "Then 16:127 says: be patient, and your patience is only by Allah. At-Tabari's gloss, given more fully in the reflection on that verse, is that if you are patient, it is only through Allah's help and His enabling you to it. Placed together, the two verses answer two different needs. This verse tells the patient person for whom, and that verse tells him by whose strength. Someone who has the first without the second will wear himself out trying to be loyal. The strength to endure for Allah is also something to ask Him for.",
+            "bn": "তারপর ১৬:১২৭ বলে: সবর করো, আর তোমার সবর তো কেবল আল্লাহরই সাহায্যে। তাবারীর ব্যাখ্যা হলো, তুমি যদি সবর করো, তা কেবল আল্লাহর সাহায্যে, আর তিনি তোমাকে তার তাওফীক দেন বলেই; ওই আয়াতের আলোচনায় কথাটা আরও খুলে বলা আছে। দুটি আয়াত পাশাপাশি রাখলে দুটি আলাদা প্রয়োজনের জবাব মেলে। এ আয়াত জানায় সবর কার জন্য, ওই আয়াত জানায় কার শক্তিতে। যার কাছে শুধু প্রথমটি আছে, দ্বিতীয়টি নেই, আন্তরিক থাকতে গিয়েই সে ক্লান্ত হয়ে পড়বে। আল্লাহর জন্য টিকে থাকার শক্তিটাও তাই তাঁর কাছেই চাইতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How the Commands Were Lived",
+          "bn": "আদেশগুলো যেভাবে পালিত হলো"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di uses this last command to look back over them all. The Messenger of Allah ﷺ, he says, carried out his Lord's order and hastened to it. He warned people and made matters clear to them, magnified Allah and called others to magnify Him, purified his deeds, outward and inward, and left the idols and evil. He did people great good without asking them for repayment or thanks. And he was patient for Allah with the most complete patience. The commands are read here as a life already lived.",
+            "bn": "এই শেষ আদেশে এসে সা'দী পেছন ফিরে সব কটি আদেশের দিকে তাকান। তিনি বলেন, রাসূলুল্লাহ ﷺ তাঁর রবের আদেশ পালন করেছেন, আর তাতে দেরি করেননি। মানুষকে সতর্ক করেছেন, সব কথা স্পষ্ট করে দিয়েছেন। আল্লাহর বড়ত্ব ঘোষণা করেছেন, অন্যদেরও সেদিকে ডেকেছেন। ভেতরের ও বাইরের আমল পবিত্র রেখেছেন, মূর্তি ও মন্দ ছেড়েছেন। মানুষের বিরাট উপকার করেছেন, বিনিময় বা কৃতজ্ঞতা চাননি। আর আল্লাহর জন্য সবর করেছেন পরিপূর্ণ সবর। এ পাঠে আদেশগুলো এক যাপিত জীবনের ছবি।"
+          },
+          {
+            "en": "In their comments on this verse, the commentaries read here bring no saying of the Prophet ﷺ. What they leave the reader with is the verse's own phrase. They give many answers to what the patience is over: harm, a heavy charge, a gift, a duty, a decree, a parting. To the question of whom it is for, the verse has already given the answer, and gives only one: li-rabbika, for your Lord. The loads differ from person to person. The One they are carried for does not.",
+            "bn": "এ আয়াতের আলোচনায় এখানে পড়া তাফসীরগুলো নবী ﷺ-এর কোনো হাদীস আনেনি। পাঠকের হাতে তারা রেখে যায় আয়াতের নিজের কথাটিই। সবরটা কীসের উপর, তার অনেক জবাব তারা দেয়: কষ্ট, ভারী দায়িত্ব, দান, ফরজ, তাকদীর, বিচ্ছেদ। আর সবরটা কার জন্য, সে প্রশ্নের জবাব আয়াত আগেই দিয়ে রেখেছে, এবং তা একটাই: লিরব্বিকা, তোমার রবের জন্য। একেক মানুষের বোঝা একেক রকম। যাঁর জন্য বওয়া, তিনি একজনই।"
+          },
+          {
+            "en": "For the rest of us the verse can be kept as a short question, asked at the moment patience starts to run out: for whom? If the answer is for them, to be seen or repaid, it will end when they disappoint us. If the answer is for my Lord, a hard duty, an unthanked kindness and an undeserved word can all be carried under the same two Arabic words. The verse does not promise that the load will be short. It says for whom it is carried: for your Lord.",
+            "bn": "আমাদের জন্য আয়াতটি ছোট একটা প্রশ্ন হয়ে থাকতে পারে, যা করতে হয় ঠিক সবর ফুরিয়ে আসার মুহূর্তে: কার জন্য? জবাব যদি হয় মানুষের জন্য, তাদের চোখে পড়া বা বিনিময় পাওয়ার জন্য, তবে তারা হতাশ করলেই সবর শেষ। আর জবাব যদি হয় আমার রবের জন্য, তবে কঠিন দায়িত্ব, ধন্যবাদহীন উপকার আর অন্যায় কথা, সবই বহন করা যায় আরবির এই দুই শব্দের নিচে। বোঝাটা অল্প দিনের, এমন কথা আয়াত দেয় না। বোঝাটা কার জন্য বওয়া, সেটাই বলে দেয়: তোমার রবের জন্য।"
+          }
+        ]
+      }
+    ]
+  },
   "74:8": {
     "sections": [
       {
