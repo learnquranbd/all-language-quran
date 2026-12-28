@@ -68025,6 +68025,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Pass on what you truly know without seeking a return, add nothing of your own to it, and where your knowledge ends, say that Allah knows best.",
     "lessonBn": "যা সত্যিই জানেন তা প্রতিদানের আশা ছাড়া পৌঁছে দিন, নিজের থেকে কিছু জুড়বেন না, আর জানা যেখানে শেষ সেখানে বলুন, আল্লাহই ভালো জানেন।"
+  },
+  "38:2": {
+    "reflectionEn": "The surah has just sworn by a Book full of reminder. The next thing it tells us is why some who heard it gained nothing from it. It does not say the words were unclear. It says the people were inside something: pride, and a quarrel. I know that place. Someone tells me a true thing and I feel smaller, so I straighten up and pick a side. Soon I am defending the side and have stopped asking whether they were right. These words describe people of another time, and they hand me no one to accuse. They ask me where I am standing when a reminder comes, and whether I would rather win than be put right.",
+    "reflectionBn": "সূরাটি সবে কসম করেছে উপদেশে ভরা এক কিতাবের। তার পরেই জানিয়ে দেয়, কিছু মানুষ তা শুনেও কেন কিছুই পেল না। কথাগুলো অস্পষ্ট ছিল, এমন বলে না। বলে, মানুষগুলোই একটা জিনিসের ভেতরে আটকে ছিল: অহংকার, আর ঝগড়া। জায়গাটা আমার চেনা। কেউ একটা সত্যি কথা বলল, নিজেকে ছোট মনে হলো, অমনি আমি সোজা হয়ে দাঁড়িয়ে একটা পক্ষ নিলাম। একটু পরে শুধু সেই পক্ষটাই বাঁচাচ্ছি, কথাটা ঠিক ছিল কি না তা আর ভাবছি না। এ আয়াত অন্য এক সময়ের মানুষের কথা বলে, কাউকে দোষ দেওয়ার জন্য আমার হাতে তুলে দেয় না। শুধু জিজ্ঞেস করে, উপদেশ যখন আসে তখন আমি কোথায় দাঁড়িয়ে থাকি? আমি কি শুধরে যেতে চাই, নাকি জিততে?",
+    "pointsEn": [
+      "What true thing have I been told lately that I still have not admitted, and what am I afraid of losing if I do?",
+      "When I disagree with someone, do I stay with the matter, or do I begin listing that person's faults?",
+      "Which quarrel in my life am I keeping alive only because ending it would look like defeat?",
+      "When I open the Qur'an, do I come ready to be corrected, or only to be confirmed?",
+      "Where do I look for my worth, so that being wrong feels like such a threat?"
+    ],
+    "pointsBn": [
+      "সম্প্রতি কোন সত্য কথাটা শুনেছি, যা এখনো স্বীকার করিনি? স্বীকার করলে কী হারানোর ভয় পাই?",
+      "কারও সঙ্গে মত না মিললে আমি কি বিষয়টা নিয়েই থাকি, নাকি তার দোষের তালিকা বানাতে শুরু করি?",
+      "জীবনের কোন ঝগড়াটা আমি টিকিয়ে রেখেছি শুধু এ কারণে যে মিটিয়ে ফেললে হার মনে হবে?",
+      "কুরআন খুলে আমি কি শুধরে যাওয়ার জন্য তৈরি থাকি, নাকি শুধু নিজের কথার সমর্থন খুঁজি?",
+      "নিজের দাম আমি কোথায় খুঁজি যে ভুল প্রমাণিত হলেই এত ভয় লাগে?"
+    ],
+    "lessonEn": "When a reminder is true, let it in before pride takes a side; ask whether it is right, not whether you will look defeated.",
+    "lessonBn": "উপদেশ সত্য হলে অহংকার পক্ষ নেওয়ার আগেই তাকে মনে জায়গা দিন। কথাটা ঠিক কি না তা-ই ভাবুন, হেরে গেলেন কি না তা নয়।"
   }
 };
 

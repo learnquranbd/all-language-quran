@@ -159,6 +159,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "38:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Turn After the Oath",
+          "bn": "কসমের পরেই মোড়"
+        },
+        "p": [
+          {
+            "en": "Bal alladhina kafaru fi 'izzatin wa shiqaq: rather, those who disbelieve are in pride and dissension. The verse is six Arabic words, and it arrives in the middle of a thought. The verse before it swore by the Qur'an, full of reminder, and stopped without saying what the oath was for. Where that answer lies, and why at-Tabari prefers to find it here, is set out in the article on 38:1. This page stays with the words of the verse itself.",
+            "bn": "বালিল্লাযীনা কাফারূ ফী ইজ্জাতিওঁ ওয়া শিকাক: বরং যারা কুফরি করেছে, তারা আছে অহংকার আর বিরোধিতার মধ্যে। আরবিতে আয়াতটি ৬ শব্দের, আর তা এসেছে একটা কথার মাঝখানে। আগের আয়াতে উপদেশভরা কুরআনের কসম করা হয়েছে, কিন্তু কসমটা কীসের জন্য তা বলা হয়নি। সেই জবাব কোথায়, আর তাবারী কেন এই আয়াতেই তা খুঁজে পান, সে আলোচনা আছে ৩৮:১ আয়াতের লেখায়। এখানে আমরা থাকব এই আয়াতের নিজের শব্দগুলো নিয়ে।"
+          },
+          {
+            "en": "The turn is bal, rather. Al-Qurtubi, in his note on 38:1, gives al-Qutabi's account of it: the word negates a matter that came before and affirms another. Al-Baghawi, who writes the name al-Qutaybi, has him say that bal is for setting a statement right and denying a different one. The entry then gives the sense: Allah swore by Sad and the Qur'an that those who disbelieved among the people of Makkah are in this state. It does not show whether that sentence is still al-Qutaybi's. Al-Baghawi also relays, without a name, a view that the order is reversed: first this statement, then the oath.",
+            "bn": "মোড়টা আসে 'বাল' শব্দে, মানে বরং। ৩৮:১ আয়াতের আলোচনায় কুরতুবী এ বিষয়ে কুতাবীর কথা আনেন: শব্দটি আগের একটা বিষয় নাকচ করে, আর অন্য একটা বিষয় সাব্যস্ত করে। বাগাভী নামটি লেখেন কুতাইবী। এ আয়াতে তাঁর বরাতে তিনি বলেন, 'বাল' আসে একটা কথা শুধরে দিতে আর অন্য একটা কথা অস্বীকার করতে। এরপর বাগাভীর আলোচনায় অর্থটা আসে এভাবে: আল্লাহ সোয়াদ ও কুরআনের কসম করে বলছেন, মক্কাবাসীর মধ্যে যারা কুফরি করেছে তারা এই অবস্থায় আছে। এই কথাটাও কুতাইবীর কি না, সেখান থেকে তা বোঝা যায় না। বাগাভী কারও নাম না নিয়ে আরেকটি মতও জানান: এখানে ক্রম উল্টে আছে, আগে এই কথা, তারপর কসম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not for Lack of Knowing",
+          "bn": "না জানার কারণে নয়"
+        },
+        "p": [
+          {
+            "en": "If bal sets something aside, what is it? At-Tabari answers in his paraphrase. The idolaters of Quraysh were in partisan heat, in breach with Muhammad ﷺ and hostile to him, and what ailed them was not that they did not know he was neither a sorcerer nor a liar. Al-Qurtubi, on 38:1, words a possible answer to the oath in much the same way: the matter is not as they say, that you are a sorcerer and a liar, for they know you for truthfulness and trustworthiness; rather, they are too proud to accept the truth.",
+            "bn": "'বরং' যদি কিছু একটা সরিয়ে দেয়, তবে কী সরায়? তাবারীর ব্যাখ্যায় তার জবাব আছে। কুরাইশের মুশরিকরা ছিল দলীয় জেদে, মুহাম্মাদ ﷺ-এর সঙ্গে বিচ্ছেদ আর শত্রুতায়। তিনি যে জাদুকরও নন, মিথ্যাবাদীও নন, তা তাদের অজানা ছিল, সমস্যা এটা নয়। ৩৮:১ আয়াতে কসমের একটি সম্ভাব্য জবাব কুরতুবী প্রায় এভাবেই সাজান: তারা যে বলে আপনি জাদুকর, মিথ্যাবাদী, ব্যাপার তা নয়; কারণ তারা আপনাকে সত্যবাদী ও আমানতদার বলেই চেনে। বরং সত্য মেনে নিতে তাদের অহংকারে বাধে।"
+          },
+          {
+            "en": "At-Tabari uses this frame elsewhere too. On 50:2 the real cause is wonder that a warner came from among them; on 38:8 it is doubt about the revelation; here it is pride and breach. Each time, ignorance of the Prophet's honesty is ruled out first. What 38:2 adds is not a further argument. It is a posture, and the surah names it before it quotes a single word of theirs.",
+            "bn": "এই ছাঁচ তাবারী অন্য জায়গাতেও ব্যবহার করেন। ৫০:২ আয়াতে আসল কারণ বিস্ময়, তাদেরই মধ্য থেকে একজন সতর্ককারী এলেন বলে। ৩৮:৮ আয়াতে তা ওহী নিয়ে সন্দেহ। আর এখানে অহংকার ও বিচ্ছেদ। প্রতিবারই তিনি আগে বাদ দেন এই সম্ভাবনা যে নবীজি ﷺ-এর সততা তাদের জানা ছিল না। পাশাপাশি রাখলে দেখা যায়, ৩৮:২ অস্বীকারকারীদের নতুন কোনো যুক্তি যোগ করে না। এটি তাদের ভঙ্গিটা দেখায়, আর সূরা সেই ভঙ্গির নাম বলে দেয় তাদের একটা কথাও উদ্ধৃত করার আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pride by Several Names",
+          "bn": "এক অহংকারের নানা নাম"
+        },
+        "p": [
+          {
+            "en": "'Izza can be a fine word, so it matters which 'izza this is. Qatada glosses it as hamiyya, partisan heat, and at-Tabari uses the same word. In al-Baghawi it is the hamiyya of the age of ignorance, with arrogance towards the truth. Ibn Kathir pairs arrogance, istikbar, with hamiyya. Al-Qurtubi has takabbur, arrogance, and imtina', refusing to accept the truth, and as-Sa'di too speaks of holding back from faith in the Qur'an.",
+            "bn": "ইজ্জত শব্দটা ভালো অর্থেও আসে, তাই এখানে কোন ইজ্জতের কথা, তা জানা দরকার। কাতাদা এর অর্থ করেন হামিয়্যা, মানে নিজের পক্ষ নিয়ে গরম হয়ে ওঠা, আর তাবারীও এই শব্দই নেন। বাগাভীর আলোচনায় এ হলো জাহেলি যুগের হামিয়্যা, সঙ্গে সত্যের সামনে অহংকার। ইবন কাসীর হামিয়্যার পাশে রাখেন ইসতিকবার, অর্থাৎ বড়াই। কুরতুবী বলেন তাকাব্বুর, অহংকার, আর ইমতিনা, সত্য মানতে না চাওয়া। সা'দীও বলেন কুরআনে ঈমান আনা থেকে নিজেকে সরিয়ে রাখার কথা।"
+          },
+          {
+            "en": "Al-Qurtubi goes on to what 'izza means among the Arabs: winning and overpowering. He supports it with a line of Jarir in which the verb means to overcome, with a proverb, and with the complaint in 38:23 of a man overpowered in speech. The proverb and the complaint are treated in the article on 38:23. He also sets 2:206 here, the man whom 'izza seizes when he is told to fear Allah, and the article on that verse stays with him. In this sense pride is more than a feeling about oneself. It wants to win.",
+            "bn": "এরপর কুরতুবী বলেন, আরবদের কাছে ইজ্জত মানে জেতা আর কাবু করা। প্রমাণ হিসেবে আনেন জারীরের একটি পঙ্‌ক্তি, যেখানে ক্রিয়াটির অর্থ পরাস্ত করা। আনেন একটি প্রবাদ, আর ৩৮:২৩ আয়াতে সেই লোকের নালিশ, যাকে কথায় হারিয়ে দেওয়া হয়েছিল। প্রবাদ ও নালিশের আলোচনা আছে ৩৮:২৩ আয়াতের লেখায়। তিনি ২:২০৬ আয়াতও এখানে আনেন। সেখানে একজনকে বলা হয় আল্লাহকে ভয় করো, আর ইজ্জত তাকে পেয়ে বসে। তার কথা আছে সেই আয়াতের লেখায়। এই অর্থে অহংকার শুধু নিজেকে নিয়ে একটা অনুভূতি নয়। সে জিততে চায়।"
+          },
+          {
+            "en": "Mujahid explains the phrase with a single word from the same root, mu'azzin. At-Tabari and al-Baghawi both relay it, and neither adds a gloss. Heard beside al-Qurtubi's sense of winning, it suggests people pressing for the upper hand, though that link is this page's own. Taken so, the word describes a question that has quietly changed. It is no longer whether what was recited is true. It is who will come out on top if anyone admits it.",
+            "bn": "মুজাহিদ কথাটা বোঝান একই মূলের মাত্র একটা শব্দে: মুআয্যীন। তাবারী ও বাগাভী দুজনেই তা বর্ণনা করেন, কিন্তু কেউ এর আলাদা ব্যাখ্যা দেন না। কুরতুবীর বলা 'জেতা' অর্থের পাশে রাখলে মনে হয়, এরা এমন লোক যারা উপরে থাকার জন্য জোর খাটাচ্ছে। তবে এই যোগসূত্র এ লেখার নিজের। এভাবে নিলে বোঝা যায়, প্রশ্নটাই চুপচাপ বদলে গেছে। যা তিলাওয়াত হলো তা সত্য কি না, সে প্রশ্ন আর নেই। এখন প্রশ্ন, কেউ তা মেনে নিলে কার জিত হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "This Side and That Side",
+          "bn": "এ এক পাশে, ও আরেক পাশে"
+        },
+        "p": [
+          {
+            "en": "Shiqaq is the second noun. Al-Qurtubi explains it as showing opposition and separation, and takes it from shiqq, a side: as though this party is on a side and that party on a side. He says he has dealt with it fully in al-Baqarah. There, on 2:137, he adds a derivation that some gave, from doing what is hard on someone, as though each party is eager for whatever will be hard on the other. The first derivation describes a distance. The other describes an effort, the wish to make things difficult.",
+            "bn": "পরের শব্দটি শিকাক। কুরতুবীর ব্যাখ্যায় এর মানে বিরোধ আর আলাদা হওয়া প্রকাশ করা। শব্দটি এসেছে শিক্ক থেকে, মানে পাশ, যেন এ এক পাশে, আর ও আরেক পাশে। তিনি জানান, সূরা বাকারায় এ নিয়ে পুরো আলোচনা করেছেন। সেখানে ২:১৩৭ আয়াতে তিনি কারও কারও দেওয়া আরেকটি উৎসের কথাও বলেন: কারও জন্য যা কষ্টকর তা করা, যেন প্রত্যেক পক্ষ খুঁজে বেড়ায় কোন কাজটা অন্য পক্ষের জন্য কঠিন হবে। প্রথম উৎসে আছে দূরত্ব। অন্যটিতে আছে চেষ্টা, কারও পথ কঠিন করে তোলার ইচ্ছা।"
+          },
+          {
+            "en": "At-Tabari preserves a small exchange. Ibn Wahb reports that Ibn Zayd said of this verse: they show enmity to Allah's command, His messengers and His Book, and they set themselves against them; that is 'izza and shiqaq. Ibn Wahb said to him, shiqaq is disagreement, and he answered, yes. Qatada's word is firaq, parting. Al-Baghawi's entry has disagreement and enmity. Ibn Kathir gives a chain of nouns, each about the Qur'an: going against it, resisting it stubbornly, and parting from it.",
+            "bn": "তাবারী একটা ছোট্ট কথোপকথন ধরে রেখেছেন। ইবন ওয়াহব জানান, ইবন যায়দ এ আয়াত নিয়ে বলেছেন: তারা আল্লাহর নির্দেশ, তাঁর রাসূলগণ ও তাঁর কিতাবের সঙ্গে শত্রুতা করে, আর এসবের বিরুদ্ধে দাঁড়ায়; এটাই ইজ্জত ও শিকাক। ইবন ওয়াহব তাঁকে বললেন, শিকাক মানে মতবিরোধ। তিনি বললেন, হ্যাঁ। কাতাদার শব্দ ফিরাক, মানে বিচ্ছেদ। বাগাভীর আলোচনায় আছে মতবিরোধ ও শত্রুতা। ইবন কাসীর পরপর কয়েকটি শব্দ দেন, সবই কুরআনকে ঘিরে: তার বিরোধিতা, তার সামনে একগুঁয়েমি, আর তা থেকে আলাদা হয়ে যাওয়া।"
+          },
+          {
+            "en": "As-Sa'di shows the word at work. It is contending and quarrelling in order to reject the Qur'an and make it void, and in finding fault with the Prophet ﷺ who brought it. His description is narrower than disagreement alone. People can differ and still listen to each other. The quarrel he describes has its end fixed before it starts: the message is to be brought down, and the man who carries it is to be brought down with it.",
+            "bn": "সা'দী দেখান, শিকাক কাজ করে কীভাবে। এ হলো কুরআনকে প্রত্যাখ্যান করতে আর বাতিল প্রমাণ করতে ঝগড়া-বিবাদ করা, আর যিনি তা নিয়ে এসেছেন তাঁর দোষ ধরা। শুধু মতের অমিলের চেয়ে তাঁর বর্ণনা আরও নির্দিষ্ট। মানুষের মধ্যে অমিল থাকতে পারে, তবু তারা একে অন্যের কথা শোনে। সা'দীর বলা ঝগড়ায় শেষটা শুরুর আগেই ঠিক করা: বাণীকে নামাতে হবে, আর সেই সঙ্গে নামাতে হবে বাণীর বাহককেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proud Toward What, Exactly",
+          "bn": "অহংকারটা কীসের সামনে"
+        },
+        "p": [
+          {
+            "en": "The verse does not name what these people were too proud for, or whom they opposed. It says only that they are in pride and in dissension. The commentators supply the object, and not all in the same place. For Ibn Kathir it is the Qur'an itself. For at-Tabari the breach and the hostility are with Muhammad ﷺ. Al-Baghawi's entry divides the pair, with arrogance towards the truth and dissension towards the Prophet ﷺ. Ibn Zayd's list is the widest: the command of Allah, His messengers and His Book.",
+            "bn": "কোন জিনিসের সামনে তাদের অহংকার, বা কার সঙ্গে তাদের বিরোধ, আয়াত তা বলেনি। শুধু বলেছে, তারা অহংকার আর বিরোধিতার মধ্যে আছে। মুফাসসিররা সেই জায়গা পূরণ করেন, তবে সবাই এক জিনিস দিয়ে নয়। ইবন কাসীরের কাছে তা খোদ কুরআন। তাবারীর কাছে বিচ্ছেদ ও শত্রুতা মুহাম্মাদ ﷺ-এর সঙ্গে। বাগাভীর আলোচনায় জোড়াটা ভাগ হয়ে যায়: অহংকার সত্যের সামনে, আর বিরোধ নবীজি ﷺ-এর সঙ্গে। ইবন যায়দের তালিকা সবচেয়ে বড়: আল্লাহর নির্দেশ, তাঁর রাসূলগণ ও তাঁর কিতাব।"
+          },
+          {
+            "en": "As-Sa'di brings them together: those who disbelieved in the Qur'an and in the One who sent it down refused it, and they found fault with the one who brought it. No commentator read here presents these as rival readings. Side by side they show how such a quarrel can travel, and this is a reflection rather than a gloss. Someone may begin by resenting the messenger and end up shut to the message. Someone else may dislike the message first and then turn on its bearer.",
+            "bn": "সা'দী সবগুলোকে এক জায়গায় আনেন: যারা কুরআনকে আর যিনি তা নাযিল করেছেন তাঁকে অস্বীকার করেছে, তারা এটি মানেনি, আর যিনি তা নিয়ে এসেছেন তাঁরও দোষ ধরেছে। এখানে পড়া কোনো মুফাসসির এগুলোকে পরস্পরবিরোধী মত হিসেবে দেখাননি। পাশাপাশি রাখলে দেখা যায়, এমন ঝগড়া কীভাবে এক জায়গা থেকে আরেক জায়গায় গড়ায়। এটা অবশ্য তাফসীর নয়, একটা ভাবনা। কেউ হয়তো শুরু করে বাহকের উপর বিরক্তি দিয়ে, শেষে বাণীর জন্যও মন বন্ধ করে ফেলে। আবার কারও আগে বাণীটাই ভালো লাগে না, পরে সে বাহকের পেছনে লাগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reminder Was Not Lacking",
+          "bn": "উপদেশে কোনো কমতি ছিল না"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reads the verse as the explanation of a failure. In this Qur'an, he says, there is a reminder for whoever takes a reminder and a lesson for whoever takes a lesson; the disbelievers did not benefit from it only because they were in pride and dissension. As-Sa'di begins from guidance: Allah guided to it those whom He guided, and those who disbelieved in it refused. In both accounts the same Book reaches its hearers, and what differs is how it is met.",
+            "bn": "ইবন কাসীরের কাছে এ আয়াত একটা না-পাওয়ার ব্যাখ্যা। তিনি বলেন, এই কুরআনে উপদেশ আছে তার জন্য যে উপদেশ নেয়, শিক্ষা আছে তার জন্য যে শিক্ষা নেয়। কাফিররা যে এ থেকে উপকার পায়নি, তার কারণ একটাই: তারা ছিল অহংকার আর বিরোধিতায়। সা'দী শুরু করেন হিদায়াত দিয়ে: আল্লাহ যাদের হিদায়াত দিলেন তারা এর দিশা পেল, আর যারা একে অস্বীকার করল তারা মানল না। দুই বর্ণনাতেই শ্রোতাদের কাছে পৌঁছায় একই কিতাব, তফাত হয় তাকে গ্রহণ করার ধরনে।"
+          },
+          {
+            "en": "So the order of the opening verses teaches something. The surah first says what the Qur'an is, and only then what stands in the way of it. It does not say that the reminder was unclear, or that it came from too far off. After that the refusal is heard speaking: the charge against the messenger in 38:4, the leading men urging each other to hold to their gods in 38:6, the objection to his rank in 38:8. Each has its own article. Read after 38:2, they sound like pride and dissension finding their voice.",
+            "bn": "তাই সূরার শুরুর আয়াতগুলোর ক্রমেও শেখার আছে। সূরা আগে বলে কুরআন কী, তারপর বলে তার পথে কোন জিনিস বাধা হয়ে দাঁড়ায়। উপদেশটা অস্পষ্ট ছিল, কিংবা অনেক দূরের কোনো জায়গা থেকে এসেছিল, এমন কথা সূরা বলে না। এরপর শোনা যায় প্রত্যাখ্যানের নিজের মুখের কথা: ৩৮:৪ আয়াতে রাসূলের বিরুদ্ধে অভিযোগ, ৩৮:৬ আয়াতে নেতাদের একে অন্যকে নিজেদের উপাস্য আঁকড়ে থাকতে বলা, ৩৮:৮ আয়াতে তাঁর মর্যাদা নিয়ে আপত্তি। প্রতিটির আলাদা লেখা আছে। ৩৮:২ আয়াতের পরে পড়লে মনে হয়, অহংকার আর বিরোধিতাই এবার মুখ খুলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Might Followed Through the Surah",
+          "bn": "সূরাজুড়ে ইজ্জতের খোঁজ"
+        },
+        "p": [
+          {
+            "en": "The root of 'izza comes back in this surah. Linking 38:2 to the four verses below is this page's own observation, though al-Qurtubi cites 38:23 here for the word's sense. In 38:9 the deniers are asked whether they hold the treasuries of the mercy of your Lord, al-'Aziz, the Mighty. In 38:23 a man complains that he was overpowered in speech. In 38:66 the Lord of the heavens and the earth is al-'Aziz again, and with that name comes al-Ghaffar, the Ever-Forgiving. In 38:82 Iblis swears by Allah's might, and the article there gives Qatada's remark that he knew he had none himself.",
+            "bn": "ইজ্জত শব্দের মূলটা এ সূরায় বারবার ফিরে আসে। নিচের চারটি আয়াতের সঙ্গে ৩৮:২ আয়াতের যোগসূত্র এ লেখার নিজের, যদিও শব্দটার অর্থ বোঝাতে কুরতুবী এখানে ৩৮:২৩ আয়াত এনেছেন। ৩৮:৯ আয়াতে অস্বীকারকারীদের প্রশ্ন করা হয়, আপনার রবের রহমতের ভান্ডার কি তাদের কাছে? সেই রব আল-আযীয, পরাক্রমশালী। ৩৮:২৩ আয়াতে একজন নালিশ করে যে তাকে কথায় কাবু করা হয়েছে। ৩৮:৬৬ আয়াতে আসমান ও জমিনের রব আবার আল-আযীয, আর এই নামের সঙ্গে আসে আল-গাফফার, পরম ক্ষমাশীল। ৩৮:৮২ আয়াতে ইবলীস কসম করে আল্লাহর ইজ্জতের। সেখানকার লেখায় আছে কাতাদার মন্তব্য: সে জানত, তার নিজের কোনো ইজ্জত নেই।"
+          },
+          {
+            "en": "Beside those verses, the 'izza of 38:2 looks like something claimed and not owned. Other surahs say so directly: in 35:10 all might belongs to Allah, and in 63:8 it belongs to Allah, His Messenger and the believers. A narration not attached to this verse, Sahih Muslim 2620, warns whoever contends with Allah over might and grandeur; its wording is in the article on 10:78. So honour is not what is being blamed. The fault lies in guarding it by turning away what is true.",
+            "bn": "ওই আয়াতগুলোর পাশে ৩৮:২ আয়াতের ইজ্জতকে মনে হয় দাবি করা জিনিস, নিজের জিনিস নয়। অন্য সূরায় কথাটা সোজাসুজি আছে: ৩৫:১০ আয়াতে সব ইজ্জত আল্লাহর, আর ৬৩:৮ আয়াতে ইজ্জত আল্লাহর, তাঁর রাসূলের ও মুমিনদের। সহীহ মুসলিমের ২৬২০ নম্বর হাদীস এ আয়াতের সঙ্গে যুক্ত নয়। তাতে সতর্ক করা হয়েছে তাকে, যে ইজ্জত ও বড়ত্ব নিয়ে আল্লাহর সঙ্গে টানাটানি করে। এর ভাষ্য আছে ১০:৭৮ আয়াতের লেখায়। তাই দোষটা সম্মানের নয়। দোষ হলো সত্যকে ফিরিয়ে দিয়ে সেই সম্মান আগলে রাখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Warning Given in Time",
+          "bn": "সময় থাকতেই সাবধানবাণী"
+        },
+        "p": [
+          {
+            "en": "The next verse answers this pride with history: how many a generation Allah destroyed before them, and they called out when it was no longer a time for escape. Al-Qurtubi's gloss there is pointed. Those generations, he says, were people harder to assail than these. Ibn Kathir says that Allah frightened them with what He destroyed the earlier nations for: going against the messengers and denying the Books. His word for that, mukhalafa, is the first he used for shiqaq here.",
+            "bn": "এই অহংকারের জবাব পরের আয়াত দেয় ইতিহাস দিয়ে: এদের আগে আল্লাহ কত প্রজন্মকে ধ্বংস করেছেন, তারা তখন আর্তনাদ করেছিল, কিন্তু সেটা আর পালানোর সময় ছিল না। সেখানে কুরতুবীর কথাটা বেশ ধারালো। তিনি বলেন, সেই প্রজন্মগুলোকে কাবু করা ছিল এদের চেয়েও কঠিন। ইবন কাসীর বলেন, আগের জাতিগুলো কেন ধ্বংস হয়েছিল তা দিয়ে আল্লাহ এদের ভয় দেখালেন: রাসূলদের বিরোধিতা আর কিতাব অস্বীকার করা। বিরোধিতা বোঝাতে তাঁর শব্দ মুখালাফা, আর এখানে শিকাকের অর্থেও তিনি প্রথমে এই শব্দই দেন।"
+          },
+          {
+            "en": "As-Sa'di comes back to the pair of words by name. Having told how relief did not come to those peoples, he writes: so let these beware of continuing in their pride and dissension, lest what struck those strike them. The word to notice is continuing. A person is told not to go on with something only while stopping is still possible. On his reading, then, 38:2 tells where these people stood when it came down, and 38:3 gives them a reason to move, with the time to do it.",
+            "bn": "সা'দী এই জোড়া শব্দের কাছে ফিরে আসেন নাম ধরেই। ওই জাতিগুলোর বিপদ যে কাটেনি, সে কথা বলে তিনি লেখেন: তাই এরা যেন নিজেদের অহংকার ও বিরোধিতায় লেগে থাকা থেকে সাবধান হয়, নইলে তাদের উপর যা এসেছিল তা এদের উপরও আসবে। খেয়াল করার মতো কথা হলো 'লেগে থাকা'। কোনো কিছু চালিয়ে যেতে মানা করা হয় তখনই, যখন থামার সুযোগ আছে। তাঁর এই ব্যাখ্যায় ৩৮:২ জানায়, আয়াত নাযিলের সময় তারা কোথায় দাঁড়িয়ে ছিল। আর ৩৮:৩ তাদের সরে আসার কারণ দেয়, সময়ও দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Pride Is Mine",
+          "bn": "অহংকারটা যদি আমার হয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari names the people of this verse as the idolaters of Quraysh. Ma'arif al-Qur'an ties the surah's opening to the visit their chiefs paid Abu Talib in his illness, told under 38:4; no commentary read here brings a hadith on the words of 38:2 themselves. This needs saying plainly. The verse describes what the text describes, and it licenses nothing against any living person or community. No one may call a neighbour arrogant on the strength of it, or treat an honest question as dissension.",
+            "bn": "তাবারীর মতে এ আয়াতের লোকেরা কুরাইশের মুশরিক। আবু তালিবের অসুখের সময় তাদের নেতারা তাঁর কাছে গিয়েছিল। মাআরিফুল কুরআন সূরার শুরুটাকে সেই ঘটনার সঙ্গে মেলায়, যার বিবরণ আছে ৩৮:৪ আয়াতের লেখায়। এখানে পড়া কোনো তাফসীর ৩৮:২ আয়াতের কথাগুলো নিয়ে আলাদা কোনো হাদীস আনে না। একটা কথা পরিষ্কার বলা দরকার। আয়াতে যাদের কথা আছে, বর্ণনাটা তাদেরই, আর আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। এর জোরে কেউ প্রতিবেশীকে অহংকারী বলতে পারে না, কারও সৎ প্রশ্নকেও বিরোধিতা বলে ধরে নিতে পারে না।"
+          },
+          {
+            "en": "What the verse can do is help us look at ourselves. A correction reaches us at home or at work. It is sound, but it comes from the wrong person, or in front of others. First we feel that our standing is in danger. Then we take a side, and then we defend the side. An hour later we are still arguing over something we knew to be true in the first minute, and by then we are talking about the other person's faults.",
+            "bn": "এ আয়াত আমাদের সাহায্য করতে পারে নিজেদের দিকে তাকাতে। ঘরে বা কাজের জায়গায় কেউ একটা ভুল ধরিয়ে দিল। কথাটা ঠিক, কিন্তু বলল এমন কেউ যার মুখে শুনতে চাইনি, কিংবা বলল সবার সামনে। প্রথমে মনে হয়, মান-সম্মান গেল। তারপর আমরা একটা পক্ষ নিই, তারপর সেই পক্ষ বাঁচাতে নামি। এক ঘণ্টা পরেও তর্ক চলছে এমন কিছু নিয়ে, যা প্রথম মিনিটেই সত্য বলে জানতাম। আর ততক্ষণে কথা চলে গেছে ওই মানুষটার দোষের দিকে।"
+          },
+          {
+            "en": "The commentators' glosses can be turned into questions. Am I refusing this because it is false, or because accepting it would feel like losing? Have I left the matter itself and begun finding fault with whoever raised it? If the point is true, say, you are right, while it is still a small thing to say. And ask Allah for a heart that would rather be corrected than win.",
+            "bn": "মুফাসসিরদের ব্যাখ্যাগুলোকে নিজের জন্য প্রশ্ন বানানো যায়। আমি কি এটা মানছি না কথাটা ভুল বলে, নাকি মানলে হেরে গেছি মনে হবে বলে? আসল বিষয় ছেড়ে আমি কি এখন যে কথাটা তুলেছে তার দোষ খুঁজছি? কথাটা সত্য হলে 'আপনার কথাই ঠিক', এটুকু বলে ফেলুন, যতক্ষণ বলাটা সহজ আছে। আর আল্লাহর কাছে এমন একটা মন চান, যে মন জেতার চেয়ে শুধরে যাওয়াকে বেশি ভালোবাসে।"
+          }
+        ]
+      }
+    ]
+  },
   "38:4": {
     "sections": [
       {
