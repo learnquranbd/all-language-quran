@@ -71823,6 +71823,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your eyes come back from what others were given to enjoy; it is a passing flower and a test, and what your Lord provides is better and lasts longer.",
     "lessonBn": "অন্যকে ভোগের জন্য যা দেওয়া হয়েছে, তা থেকে চোখ ফিরিয়ে আনুন। ওটা ক্ষণিকের ফুল, আর পরীক্ষা। আপনার রবের রিযিকই উত্তম, আর তা-ই টিকে থাকে।"
+  },
+  "31:16": {
+    "reflectionEn": "A father wants his son to know something, so he picks the smallest thing he can: a mustard seed. Put it inside a rock. Lose it somewhere in the sky, or anywhere in the earth. Allah will bring it out. He does not open with a threat. He opens with my dear son. I think of the small things I have buried: an unkind word no one traced to me, a hurt I never admitted, a little good that was never thanked. Not one has slipped past Him. He is Subtle, and He is Aware. That checks me before a hidden wrong, and it comforts me over a hidden good. How do I pass this on to a child as something to lean on, and not only something to fear?",
+    "reflectionBn": "এক বাবা ছেলেকে একটা কথা বোঝাতে চান। তাই বেছে নেন সবচেয়ে ছোট জিনিসটা: সরিষার দানা। দানাটা পাথরের ভেতরে থাকুক, আসমানের কোথাও হারিয়ে যাক, কিংবা যমীনের যেকোনো জায়গায় পড়ে থাকুক, আল্লাহ তা বের করে আনবেন। বাবা হুমকি দিয়ে শুরু করেন না, শুরু করেন ‘হে আমার বাছা’ বলে। আমার নিজের চাপা দেওয়া ছোট ছোট জিনিসগুলোর কথা মনে পড়ে। একটা কটু কথা, যা আমার বলে কেউ ধরতে পারেনি। একটা কষ্ট, যা আমি দিয়েছি কিন্তু স্বীকার করিনি। সামান্য একটু ভালো কাজ, যার জন্য কেউ ধন্যবাদ দেয়নি। একটাও তাঁর নজর এড়ায়নি। তিনি সূক্ষ্মদর্শী, তিনি সব খবর রাখেন। গোপন অন্যায়ের আগে এ কথা আমাকে থামায়, আর গোপন ভালো কাজের বেলায় সান্ত্বনা দেয়। কোনো শিশুকে কথাটা আমি কীভাবে শেখাব, যাতে সে শুধু ভয় না পেয়ে ভরসাও পায়?",
+    "pointsEn": [
+      "Which small wrong have I told myself does not count because nobody saw it?",
+      "What good have I done that no one noticed, and can I be content that Allah did?",
+      "When I speak to a child about Allah, what do they hear first: tenderness or threat?",
+      "If I was taught about Allah through fear alone, what changes when I hear these words begin with my dear son?",
+      "Is there a small hurt I caused that I could put right this week, before it is brought out?"
+    ],
+    "pointsBn": [
+      "কোন ছোট অন্যায়কে আমি হিসাবের বাইরে রেখেছি, শুধু কেউ দেখেনি বলে?",
+      "আমার কোন ভালো কাজটা কারও চোখে পড়েনি? আল্লাহ দেখেছেন, এতেই কি আমি খুশি থাকতে পারি?",
+      "কোনো শিশুকে আল্লাহর কথা বলার সময় সে আগে কী শোনে, মমতা নাকি হুমকি?",
+      "আমাকে যদি শুধু ভয় দেখিয়ে আল্লাহর কথা শেখানো হয়ে থাকে, তাহলে ‘হে আমার বাছা’ দিয়ে শুরু হওয়া এ কথাগুলো শুনে কী বদলায়?",
+      "আমার দেওয়া এমন কোনো ছোট কষ্ট কি আছে, যা সামনে আনা হওয়ার আগে এ সপ্তাহেই মিটিয়ে ফেলতে পারি?"
+    ],
+    "lessonEn": "Nothing you do is too small or too hidden for Allah to bring out: leave the secret wrong, keep up the secret good, and teach this to children with tenderness.",
+    "lessonBn": "আপনার কোনো কাজই এত ছোট বা এত গোপন নয় যে আল্লাহ তা বের করে আনবেন না। তাই গোপন অন্যায় ছাড়ুন, গোপন ভালো কাজ চালিয়ে যান, আর শিশুদের কথাটা শেখান মমতা দিয়ে।"
   }
 };
 

@@ -1047,6 +1047,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "31:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Father Speaks Again",
+          "bn": "বাবা আবার কথা বলেন"
+        },
+        "p": [
+          {
+            "en": "Ya bunayya innaha in taku mithqala habbatin min khardal: my dear son, if it should be the weight of a grain of mustard seed. Luqman's first counsel, in 31:13, warned his son against shirk. Then came Allah's own words about parents, and the reflection on 31:14 explains why they stand there. Now the father resumes with the words he began with, ya bunayya, and he will say them once more in 31:17.",
+            "bn": "ইয়া বুনাইয়্যা ইন্নাহা ইন তাকু মিসকালা হাব্বাতিন মিন খারদাল: হে আমার বাছা, তা যদি সরিষার একটা দানার ওজনেরও হয়। ৩১:১৩ আয়াতে লুকমানের প্রথম নসীহত ছিল শিরকের ব্যাপারে সতর্কতা। এরপর এসেছে পিতা-মাতা নিয়ে আল্লাহর নিজের কথা। তা মাঝখানে কেন, ৩১:১৪ আয়াতের আলোচনায় বলা আছে। এবার বাবা আবার শুরু করেন সেই একই ডাকে, ইয়া বুনাইয়্যা। ৩১:১৭ আয়াতে তিনি আরও একবার এভাবে ডাকবেন।"
+          },
+          {
+            "en": "What he says next is a single picture: something no heavier than a mustard seed, inside a rock, or anywhere in the heavens or the earth, and Allah will bring it out. No command is given here; the commands begin in the next verse. Luqman gives his son something to know before he gives him something to do. Al-Qurtubi says he meant to teach his son the extent of Allah's power, and that this was the furthest point he could make him understand.",
+            "bn": "এরপর তিনি যা বলেন, তা একটামাত্র ছবি। একটা জিনিস, ওজনে সরিষার দানার বেশি নয়। সেটা পাথরের ভেতরে থাকতে পারে, আসমান বা যমীনের যেকোনো জায়গায় থাকতে পারে। আল্লাহ তা বের করে আনবেন। এখানে কোনো আদেশ নেই, আদেশ শুরু হবে পরের আয়াতে। করার কিছু দেওয়ার আগে লুকমান ছেলেকে জানার কিছু দেন। কুরতুবী বলেন, উদ্দেশ্য ছিল ছেলেকে আল্লাহর ক্ষমতার পরিমাণ জানানো, আর ছেলেকে তিনি সর্বোচ্চ এ পর্যন্তই বোঝাতে পারতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Pronoun Stands For",
+          "bn": "সর্বনামটা কীসের বদলে"
+        },
+        "p": [
+          {
+            "en": "Much turns on a small pronoun in innaha, it. At-Tabari reports that the scholars of Arabic differed over it. Some grammarians of Basra said it stands for the sin or the wrong: my son, if the sin should be the weight of a mustard seed. Al-Baghawi also refers it to the sin. Ibn Kathir glosses it as the injustice or the sin. He notes that some allowed it to be a pronoun that only introduces the statement, and he calls the first view more fitting.",
+            "bn": "ইন্নাহা শব্দের ছোট্ট সর্বনামটার উপর অনেক কিছু নির্ভর করে। ‘তা’ বলতে কী? তাবারী জানান, আরবি ভাষার পণ্ডিতরা এ নিয়ে একমত হননি। বসরার কোনো কোনো ব্যাকরণবিদ বলেছেন, এর মানে গুনাহ বা অন্যায়: বাছা, গুনাহটা যদি সরিষার দানার ওজনেরও হয়। বাগাভীও সর্বনামটাকে গুনাহের দিকে ফেরান। ইবন কাসীরের ব্যাখ্যায় এ হলো জুলুম বা গুনাহ। তিনি জানান, কেউ কেউ একে এমন সর্বনামও ধরেছেন যা শুধু বাক্যের সূচনা করে। তবে তাঁর কাছে প্রথম মতটাই বেশি মানানসই।"
+          },
+          {
+            "en": "Some grammarians of Kufa said the pronoun is only a support that opens the sentence, and the verb is feminine because the seed is meant. At-Tabari prefers this view. Allah, he argues, did not promise to repay His servants for their bad deeds and not their good ones; He promised to repay both. So he reads: if the matter be the weight of a mustard seed, of good or evil that you have done, Allah will bring it on the Day of Resurrection, to pay you its recompense in full.",
+            "bn": "কুফার কোনো কোনো ব্যাকরণবিদ বলেছেন, সর্বনামটা শুধু বাক্য শুরু করার খুঁটি। আর ক্রিয়াটি স্ত্রীলিঙ্গে এসেছে, কারণ উদ্দেশ্য দানাটা। তাবারী এই মতকেই অগ্রাধিকার দেন। তাঁর যুক্তি, আল্লাহ বান্দাদের এমন ওয়াদা দেননি যে শুধু মন্দ কাজের বদলা দেবেন, ভালো কাজের দেবেন না। তিনি দুটোরই বদলা দেওয়ার ওয়াদা করেছেন। তাই তাবারীর পাঠ এই: তোমার করা ভালো বা মন্দ কোনো বিষয় যদি সরিষার দানার ওজনেরও হয়, আল্লাহ কিয়ামতের দিন তা এনে হাযির করবেন, যাতে তোমাকে তার পুরো বদলা দেন।"
+          },
+          {
+            "en": "At-Tabari cites Qatada for the words of good or evil, and the Muyassar likewise has the bad deed or the good deed. Al-Qurtubi takes the pronoun in innaha as standing for the matter as a whole, and records, under the words it is said, that deeds are meant, disobedience and obedience. Ibn Kathir, who refers it to the wrong, still writes that Allah will repay it, good with good and evil with evil. The views stand side by side.",
+            "bn": "‘ভালো বা মন্দ’ কথাটার জন্য তাবারী কাতাদার বক্তব্য আনেন। মুয়াসসারেও আছে মন্দ কাজ অথবা ভালো কাজ। কুরতুবী ইন্নাহা শব্দের সর্বনামটাকে ধরেন গোটা বিষয়টার বদলে। আর ‘বলা হয়’ বলে একটি মত তুলে ধরেন: এখানে উদ্দেশ্য আমল, নাফরমানি আর আনুগত্য দুটোই। ইবন কাসীর সর্বনামটাকে অন্যায়ের দিকে ফেরালেও লেখেন, আল্লাহ এর বদলা দেবেন, ভালো হলে ভালো, মন্দ হলে মন্দ। মতগুলো পাশাপাশি রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Seed Is Provision",
+          "bn": "দানাটা যখন রিযিক"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi begins with a different reading, before he comes to deeds. If a person had provision the weight of a mustard seed in any of these places, he says, Allah would bring it and drive it to whoever it belongs to. He draws the lesson at once: do not be so concerned for provision that it takes you away from the obligatory duties, and from following the way of those who turn to Allah, the way named in 31:15.",
+            "bn": "আমলের কথায় আসার আগে কুরতুবী শুরু করেন অন্য এক ব্যাখ্যা দিয়ে। তিনি বলেন, এসব জায়গার কোথাও যদি কারও সরিষার দানা পরিমাণ রিযিকও থাকত, আল্লাহ তা এনে যার রিযিক তার কাছেই পৌঁছে দিতেন। শিক্ষাটাও তিনি সঙ্গে সঙ্গে বলে দেন। রিযিকের চিন্তায় এত ডুবে যেয়ো না যে ফরয আদায় ছুটে যায়, ছুটে যায় আল্লাহর দিকে ফিরে আসা মানুষদের পথে চলা। সে পথের কথা আছে ৩১:১৫ আয়াতে।"
+          },
+          {
+            "en": "He also notices how the two readings differ in tone. If deeds are meant, he says, the counsel gathers hope and warning together, added to its showing of Allah's power. If provision is meant, there is neither hope nor warning in it. Of the commentaries read here, his alone brings provision into the verse, and he gives it first, without naming who held it.",
+            "bn": "দুই ব্যাখ্যার সুর যে আলাদা, কুরতুবী তাও খেয়াল করেন। তিনি বলেন, আমল উদ্দেশ্য হলে এ নসীহতে আল্লাহর ক্ষমতার বর্ণনার সঙ্গে আশা আর সতর্কতা দুটোই জড়ো হয়। রিযিক উদ্দেশ্য হলে এতে আশার কথাও নেই, সতর্কতার কথাও নেই। এখানে যেসব তাফসীর পড়া হয়েছে, তার মধ্যে রিযিকের কথা এনেছেন শুধু তিনিই। তিনি এটিই আগে বলেন, তবে মতটি কার, সে নাম দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Weight, Two Recitations",
+          "bn": "এক ওজন, দুই কিরাআত"
+        },
+        "p": [
+          {
+            "en": "The word for weight is recited in two ways, as al-Qurtubi reports. The majority of reciters, he says, read mithqala, the predicate of the verb, whose subject is left unsaid. Nafi' read mithqalu; the verb here, he explains, has the sense of occurs, and so needs no predicate. At-Tabari sets out the grammar of both forms and names no reciter. Neither of them draws a different counsel from the vowel.",
+            "bn": "ওজন বোঝানো শব্দটা দুইভাবে পড়া হয়, কুরতুবী তা জানান। তাঁর কথায়, বেশির ভাগ কারী পড়েন মিসকালা। তখন এটি ক্রিয়ার বিধেয়, আর উদ্দেশ্যটা উহ্য। নাফি' পড়েছেন মিসকালু। কুরতুবী বোঝান, ক্রিয়াটি এখানে ‘ঘটা’ অর্থে, তাই তার বিধেয় লাগে না। তাবারী দুই রূপেরই ব্যাকরণ খুলে দেখান, কোনো কারীর নাম বলেন না। হরকতের এ তফাত থেকে দুজনের কেউই আলাদা কোনো নসীহত বের করেন না।"
+          },
+          {
+            "en": "The phrase a seed's weight, al-Qurtubi says, suits solid things, as the measure of a seed, and it suits deeds too, as whatever would weigh, by way of likeness, as much as a seed. Of the mustard seed he reports the saying that the senses find no heaviness in it, since it does not tip a scale. The same seed returns in 21:47, and the reflection there says more about it.",
+            "bn": "কুরতুবী বলেন, ‘একটা দানার ওজন’ কথাটা বস্তুর বেলায় খাটে, মানে দানার সমান পরিমাণ। আমলের বেলায়ও খাটে, মানে উপমা হিসেবে যা ওজনে একটা দানার সমান হতো। সরিষার দানা নিয়ে তিনি একটি কথা উদ্ধৃত করেন: ইন্দ্রিয় এর কোনো ভার টের পায় না, কারণ এতে দাঁড়িপাল্লা ঝোঁকে না। ২১:৪৭ আয়াতেও এই একই দানার কথা আছে। সেখানকার আলোচনায় দানাটা নিয়ে আরও বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rock, the Heavens, the Earth",
+          "bn": "পাথর, আসমান আর যমীন"
+        },
+        "p": [
+          {
+            "en": "Fa-takun fi sakhratin: and it be in a rock. Qatada, cited by at-Tabari and al-Baghawi, says a mountain, and the Muyassar says inside a mountain. As-Sa'di says in the middle of the rock. Ibn Kathir takes the evident sense to be that this grain, paltry as it is, would be shown and brought to light by Allah's subtle knowledge even from inside a rock. Al-Qurtubi records the view that the wording goes to the furthest limit to make the point understood: His power reaches what lies in the folds of a rock.",
+            "bn": "ফাতাকুন ফী সাখরাতিন: আর তা থাকে কোনো পাথরের ভেতরে। তাবারী ও বাগাভী কাতাদার কথা আনেন, এর মানে পাহাড়। মুয়াসসার বলে, পাহাড়ের ভেতরে। সা'দী বলেন, পাথরের মাঝখানে। ইবন কাসীরের কাছে বাহ্যিক অর্থ এই: দানাটা যত তুচ্ছই হোক, পাথরের ভেতরে থাকলেও আল্লাহ তাঁর সূক্ষ্ম জ্ঞানে তা প্রকাশ করে দেবেন, সামনে নিয়ে আসবেন। কুরতুবী একটি মত জানান, কথাটা ভালো করে বোঝাতে এখানে একেবারে শেষ সীমা পর্যন্ত যাওয়া হয়েছে। পাথরের ভাঁজে যা আছে, আল্লাহর ক্ষমতা সেখানেও পৌঁছায়।"
+          },
+          {
+            "en": "Several commentaries also relay reports that one particular rock is meant. The reports exist, but these commentators do not rest the verse on them. At-Tabari sets them beside Qatada's mountain and states no preference. Al-Baghawi passes them on without comment. Ibn Kathir mentions them, then gives the evident sense quoted above. Al-Qurtubi allows one such idea as possible, and says the phrase may also be there for emphasis. The reflection on 6:59 follows Allah's knowledge to a falling leaf and a grain in the earth's darkness.",
+            "bn": "কয়েকটি তাফসীরে এমন বর্ণনাও আছে যে এখানে বিশেষ একটা পাথরের কথা বলা হয়েছে। এমন বর্ণনা আছে, তবে এই তাফসীরকাররা আয়াতের অর্থকে সেগুলোর উপর দাঁড় করান না। তাবারী সেগুলোকে কাতাদার ‘পাহাড়’ মতের পাশে রাখেন, কোনোটাকে অগ্রাধিকার দেন না। বাগাভী কোনো মন্তব্য ছাড়াই তা উল্লেখ করেন। ইবন কাসীর সেগুলোর কথা বলে তারপর উপরে বলা বাহ্যিক অর্থটা দেন। কুরতুবী এমন একটি ধারণাকে সম্ভব বলেন, আবার বলেন, কথাটা জোর দেওয়ার জন্যও আসতে পারে। আল্লাহর জ্ঞান কীভাবে ঝরা পাতা আর যমীনের অন্ধকারের দানা পর্যন্ত পৌঁছায়, ৬:৫৯ আয়াতের আলোচনায় তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Only Known, but Brought",
+          "bn": "শুধু জানা নয়, হাযির করা"
+        },
+        "p": [
+          {
+            "en": "Ya'ti biha Allah: Allah will bring it. Abu Malik, cited by at-Tabari, explained this as Allah knows it. At-Tabari answers that he does not know bring it to mean know it, unless the speaker intended that Luqman described Allah this way because Allah knows where each thing is and no place of it is hidden from Him. Then, he grants, the reading has a point. His own keeps the verb at full strength: Allah brings the thing itself on the Day of Resurrection.",
+            "bn": "ইয়া'তি বিহাল্লাহ: আল্লাহ তা এনে হাযির করবেন। তাবারী আবু মালিকের ব্যাখ্যা আনেন, এর মানে আল্লাহ তা জানেন। তাবারীর জবাব, ‘এনে হাযির করা’ মানে ‘জানা’, এমন ব্যবহার তাঁর জানা নেই। তবে বক্তার উদ্দেশ্য যদি এই হয় যে, প্রতিটি জিনিস কোথায় আছে আল্লাহ তা জানেন, কোনো জায়গা তাঁর কাছে গোপন নয়, আর লুকমান সে কারণেই আল্লাহর এমন বর্ণনা দিয়েছেন, তাহলে কথাটার একটা ভিত্তি থাকে। তাঁর নিজের ব্যাখ্যায় ক্রিয়াটি পুরো অর্থেই থাকে: আল্লাহ কিয়ামতের দিন জিনিসটাকেই এনে হাযির করবেন।"
+          },
+          {
+            "en": "When will this be? Ibn Kathir says on the Day of Resurrection, when Allah sets up the just scales. He cites 21:47, which has Luqman's very measure, mithqala habbatin min khardal, and 99:7 and 99:8, on the speck of good and the speck of evil. What a father says here to his son, Allah says there about every soul. The scales and the speck are taken up in the reflections on those verses.",
+            "bn": "এটা কখন হবে? ইবন কাসীর বলেন, কিয়ামতের দিন, আল্লাহ যখন ন্যায়ের পাল্লা বসাবেন। তিনি ২১:৪৭ আয়াত আনেন, যেখানে হুবহু লুকমানের মাপটাই আছে, মিসকালা হাব্বাতিন মিন খারদাল। আনেন ৯৯:৭ ও ৯৯:৮ আয়াতও, অণু পরিমাণ ভালো আর অণু পরিমাণ মন্দের কথা। এখানে বাবা যে কথা ছেলেকে বলছেন, সেখানে আল্লাহ তা বলছেন প্রত্যেক মানুষের ব্যাপারে। পাল্লা আর অণুর কথা আছে সেসব আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "As-Sa'di rests the bringing on three things together: the breadth of Allah's knowledge, the completeness of His awareness, and the perfection of His power. Ma'arif al-Qur'an, which treats the verse as Luqman's second counsel on belief, says much the same. Allah's knowledge surrounds every particle, and He can, when He wills, cause a thing to be present where He wills. It counts this among the basic beliefs of Islam and calls it a great proof of the oneness of Allah.",
+            "bn": "এই হাযির করার পেছনে সা'দী একসঙ্গে তিনটি বিষয় দেখেন: আল্লাহর জ্ঞানের ব্যাপ্তি, তাঁর খবর রাখার পূর্ণতা, আর তাঁর ক্ষমতার পরিপূর্ণতা। মাআরিফুল কুরআন এ আয়াতকে দেখে আকীদা নিয়ে লুকমানের দ্বিতীয় নসীহত হিসেবে, আর তার কথাও অনেকটা এমন। আল্লাহর জ্ঞান প্রতিটি কণাকে ঘিরে আছে। তিনি যখন চান, যেখানে চান, কোনো জিনিসকে সেখানে হাযির করতে পারেন। এ তাফসীরে এটি ইসলামের মৌলিক বিশ্বাসগুলোর একটি, আর আল্লাহর একত্বের বড় এক প্রমাণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Latif, Khabir, and the Grain",
+          "bn": "লাতীফ, খাবীর আর সেই দানা"
+        },
+        "p": [
+          {
+            "en": "The verse closes on two names: inna Allaha latifun khabir. At-Tabari reads both through the picture just drawn. Allah is Latif in drawing the grain out of its place, wherever it is, and Khabir of that place. He cites Qatada to the same effect: subtle in bringing it out, aware of where it rests. Al-Baghawi gives these two glosses as well, and then quotes al-Hasan, who took the meaning of the whole verse to be that Allah encompasses all things, the small and the large.",
+            "bn": "আয়াতটি শেষ হয় দুটি নামে: ইন্নাল্লাহা লাতীফুন খাবীর। তাবারী দুটি নামকেই এইমাত্র আঁকা ছবিটার ভেতর দিয়ে পড়েন। দানাটা যেখানেই থাকুক, সেখান থেকে তা বের করে আনায় আল্লাহ লাতীফ, আর জায়গাটা সম্পর্কে তিনি খাবীর। একই অর্থে তিনি কাতাদার কথা আনেন: তা বের করে আনায় সূক্ষ্ম, তা কোথায় আছে সে খবর রাখেন। বাগাভীও এ দুটি ব্যাখ্যা দেন। তারপর আনেন হাসানের কথা, যাঁর মতে গোটা আয়াতের অর্থ হলো, ছোট-বড় সব কিছু আল্লাহর আয়ত্তে।"
+          },
+          {
+            "en": "Ibn Kathir and as-Sa'di place the subtlety in the knowledge itself. For Ibn Kathir, nothing is hidden from Him however fine and slight, and He is aware of the creeping of ants in the pitch-dark night. For as-Sa'di, He is so subtle in knowledge and awareness that He sees inner things and secrets, and what deserts and seas conceal. The Muyassar turns the names toward people: kind to His servants, aware of their deeds. The same pair closes 22:63, and the reflections there and on 67:14 follow the names further.",
+            "bn": "ইবন কাসীর ও সা'দী সূক্ষ্মতাকে দেখেন জ্ঞানের মধ্যেই। ইবন কাসীরের কথায়, জিনিস যত মিহি আর যত সামান্যই হোক, তাঁর কাছে গোপন থাকে না। ঘুটঘুটে অন্ধকার রাতে পিঁপড়ার হেঁটে চলার খবরও তিনি রাখেন। সা'দীর কথায়, জ্ঞানে ও খবর রাখায় তিনি এতই সূক্ষ্ম যে ভেতরের বিষয় আর গোপন কথা, মরুভূমি আর সমুদ্রের আড়ালের জিনিস, সবই তিনি দেখেন। মুয়াসসার নাম দুটিকে মানুষের দিকে ফেরায়: তিনি বান্দাদের প্রতি দয়ালু, তাদের আমলের খবর রাখেন। ২২:৬৩ আয়াতও এই জোড়া নামে শেষ হয়। সেখানকার আর ৬৭:১৪ আয়াতের আলোচনায় নাম দুটির কথা আরও আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Care in a Father's Voice",
+          "bn": "বাবার গলায় মমতা"
+        },
+        "p": [
+          {
+            "en": "Two commentaries pass on a question from the son. In al-Baghawi, with no chain, and in al-Qurtubi, who names Muqatil, he asks his father: if I do a wrong where no one sees me, how will Allah know it? Al-Qurtubi also relays, without a chain, that he asked about a seed fallen to the bottom of the sea. These are passed on as reports only. The father's answer, as the verse gives it, names no punishment. It tells his son about Allah.",
+            "bn": "দুটি তাফসীরে ছেলের একটি প্রশ্নের কথা আছে। বাগাভী তা আনেন সনদ ছাড়া, কুরতুবী আনেন মুকাতিলের নাম করে। ছেলে জিজ্ঞেস করে, বাবা, আমি যদি এমন জায়গায় অন্যায় করি যেখানে কেউ আমাকে দেখে না, আল্লাহ তা কীভাবে জানবেন? কুরতুবী সনদ ছাড়া আরও আনেন, ছেলে জিজ্ঞেস করেছিল সমুদ্রের তলায় পড়া একটা দানার কথা। এগুলো শুধু বর্ণনা হিসেবেই এসেছে। আয়াতে বাবার যে জবাব আছে, তাতে কোনো শাস্তির নাম নেই। আছে আল্লাহর পরিচয়।"
+          },
+          {
+            "en": "The caution is real, and it is not the whole. As-Sa'di finds here an urging to live mindful that Allah watches and to obey Him as far as one can, with a deterrent from ugly deeds, few or many. Al-Qurtubi, on the reading of deeds, hears hope beside the warning. On at-Tabari's reading the seed may be a good deed; to give our own examples, a sweet shared, or a truth told when a lie was easier.",
+            "bn": "সতর্কতাটা সত্যি, তবে সেটুকুই সব নয়। সা'দী এখানে তাগিদ দেখেন, মানুষ যেন মনে রাখে আল্লাহ দেখছেন, আর সাধ্যমতো তাঁর আনুগত্য করে। সঙ্গে দেখেন মন্দ কাজের ব্যাপারে ভয় দেখানো, তা কম হোক বা বেশি। আমলের ব্যাখ্যায় কুরতুবী সতর্কতার পাশে আশাও শোনেন। তাবারীর ব্যাখ্যায় দানাটা হতে পারে কোনো ভালো কাজ। আমাদের দেওয়া উদাহরণ: ভাগ করে খাওয়া একটা মিষ্টি, কিংবা মিথ্যা বলা সহজ ছিল এমন সময়ে বলা একটা সত্য কথা।"
+          },
+          {
+            "en": "None of the commentaries read here ties a hadith from al-Bukhari or Muslim to this verse. A general narration, not attached to it, speaks to how such things are taught. Muslim (2593) records from 'A'isha (RA) that the Messenger of Allah ﷺ said: \"'A'isha, verily Allah is kind and He loves kindness and confers upon kindness which he does not confer upon severity and does not confer upon anything else besides it (kindness).\" The Arabic word is rifq, gentleness. Muslim gives no separate grading beyond placing it in his Sahih.",
+            "bn": "এখানে যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই বুখারী বা মুসলিমের কোনো হাদীসকে এ আয়াতের সঙ্গে জোড়েনি। তবে এমন কথা কীভাবে শেখাতে হয়, সে বিষয়ে একটি সাধারণ হাদীস আছে, যা এ আয়াতের সঙ্গে যুক্ত নয়। মুসলিম (২৫৯৩) আয়েশা (রাঃ) থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: ‘হে আয়েশা! নিশ্চয়ই আল্লাহ কোমল, তিনি কোমলতা ভালোবাসেন। কোমলতার জন্য তিনি যা দেন, কঠোরতার জন্য তা দেন না, কোমলতা ছাড়া অন্য কিছুর জন্যও তা দেন না।’ (আমাদের অনুবাদ) আরবি শব্দটি রিফক, মানে কোমলতা। নিজের সহীহ গ্রন্থে রাখা ছাড়া মুসলিম আলাদা করে এর কোনো মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "What follows is our own reflection, not the commentators'. Some readers first met this truth as a threat held over their heads. The verse describes what Allah knows and brings. It gives no parent leave to frighten, spy on or strike a child in its name, and no one leave to dig for another's hidden faults; the bringing out here is Allah's. A child can be told it the way Luqman tells it, with affection first, as something to lean on.",
+            "bn": "এরপরের কথাগুলো আমাদের নিজেদের ভাবনা, তাফসীরকারদের নয়। কোনো কোনো পাঠকের কাছে এ সত্য প্রথম এসেছিল মাথার উপর ঝোলানো হুমকি হয়ে। আয়াতটি বলছে আল্লাহ কী জানেন, কী হাযির করেন। এর নাম করে শিশুকে ভয় দেখানো, তার পেছনে গোয়েন্দাগিরি করা বা তাকে মারার অনুমতি কোনো বাবা-মাকে এ আয়াত দেয় না। অন্যের গোপন দোষ খুঁড়ে বের করার অনুমতিও কাউকে দেয় না। এখানে বের করে আনার কাজটা আল্লাহর। শিশুকে কথাটা বলা যায় লুকমানের মতো করেই, আগে মমতা দিয়ে, ভরসা করার মতো একটা কথা হিসেবে।"
+          },
+          {
+            "en": "This too is our own word, for anyone who was hurt in secret as a child. What was done to you was never hidden from Allah, and it was not your fault. If you are being harmed now, child or adult, please tell someone safe: a relative you trust, a teacher, a doctor, or a helpline where you live. If the first person does not listen, tell another. Asking for help is not digging up someone's faults. And if the verse still tightens your chest, go back to how it begins: my dear son.",
+            "bn": "এ কথাটাও আমাদের নিজেদের, ছোটবেলায় যাকে গোপনে কষ্ট দেওয়া হয়েছে তার জন্য। আপনার সঙ্গে যা করা হয়েছে, আল্লাহর কাছে তা কখনো গোপন ছিল না, আর তাতে আপনার কোনো দোষ ছিল না। এখনো যদি কেউ আপনার ক্ষতি করে, আপনি শিশু হোন বা বড়, নিরাপদ কাউকে বলুন: বিশ্বাস করেন এমন কোনো আত্মীয়, শিক্ষক, ডাক্তার, কিংবা আপনার এলাকার কোনো হেল্পলাইন। প্রথমজন না শুনলে আরেকজনকে বলুন। সাহায্য চাওয়া মানে কারও দোষ খুঁড়ে বের করা নয়। আয়াতটা শুনে এখনো যদি বুক ভার হয়ে আসে, তবে শুরুটায় ফিরে যান: হে আমার বাছা।"
+          }
+        ]
+      }
+    ]
+  },
   "31:17-19": {
     "sections": [
       {
