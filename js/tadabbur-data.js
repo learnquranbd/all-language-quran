@@ -71163,6 +71163,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let what Allah has given you make you thankful, not argumentative; speak about Him calmly and clearly, and when the truth becomes plain, accept it instead of only falling silent.",
     "lessonBn": "আল্লাহ যা দিয়েছেন তা যেন আপনাকে কৃতজ্ঞ করে, তর্কপ্রিয় না করে। তাঁর কথা বলুন শান্তভাবে, পরিষ্কার করে। আর সত্য স্পষ্ট হয়ে গেলে শুধু চুপ করে যাবেন না, মেনে নিন।"
+  },
+  "2:90": {
+    "reflectionEn": "The verse before this one says they recognised what had come to them. This one says why they still refused it. It calls the refusal a sale: they gave away their own selves and got disbelief in return. Then it names the cause in one word, envy, and names what they envied: that Allah should send down His bounty on whom He wills. So the quarrel was not really with the one who received. It was with the One who gave. The verse speaks about people of that time, yet its question can rise in any heart, and mine is the one I can search. When good reaches someone else, do I ask whether it is true and good, or only why it did not come to me?",
+    "reflectionBn": "আগের আয়াত বলেছে, যা এসেছিল তা তারা চিনতে পেরেছিল। এ আয়াত বলছে, তারপরও কেন মানল না। না মানাটাকে আয়াত দেখায় বেচাকেনার চেহারায়: নিজেদেরই তারা দিয়ে দিল, আর বদলে পেল শুধু কুফর। তারপর এক শব্দে কারণটা বলে দেয়, হিংসা। কীসের হিংসা, তাও বলে: আল্লাহ যাকে চান তাঁর উপর নিজের অনুগ্রহ নাযিল করেন, এটাই তাদের সইল না। তাই ঝগড়াটা আসলে যিনি পেয়েছেন তাঁর সঙ্গে ছিল না, ছিল যিনি দিয়েছেন তাঁর সঙ্গে। আয়াতটি সে সময়ের কিছু মানুষের কথা বলছে। কিন্তু এর ভেতরের প্রশ্নটা যেকোনো মনে জাগতে পারে, আর আমি খুঁজে দেখতে পারি কেবল নিজের মন। ভালো কিছু অন্যের কাছে পৌঁছালে আমি কি দেখি জিনিসটা সত্য ও ভালো কি না, নাকি শুধু ভাবি, আমার কাছে এল না কেন?",
+    "pointsEn": [
+      "Whose good news did I find hardest to welcome lately, and what exactly did I wish had been different?",
+      "Have I ever turned down something true because of who was chosen to bring it?",
+      "What am I giving of myself, day after day, and would I call what I get back a fair price?",
+      "When I feel passed over, do I remember who does the giving, or do I argue with the choice?",
+      "Which gift in my own life did Allah send without my having earned it?"
+    ],
+    "pointsBn": [
+      "ইদানীং কার সুখবর মন থেকে মেনে নিতে আমার সবচেয়ে কষ্ট হয়েছে? ঠিক কী অন্যরকম হলে আমি খুশি হতাম?",
+      "যাঁকে দিয়ে সত্যটা এসেছে তাঁকে পছন্দ হয়নি বলে আমি কি কখনো সত্যটাই ফিরিয়ে দিয়েছি?",
+      "দিনের পর দিন আমি নিজের কী দিয়ে চলেছি? বদলে যা পাচ্ছি, তাকে কি ন্যায্য দাম বলা যায়?",
+      "নিজেকে বাদ পড়া মনে হলে আমি কি মনে রাখি দেওয়ার মালিক কে, নাকি তাঁর বাছাই নিয়েই তর্ক জুড়ি?",
+      "আমার জীবনের কোন নিয়ামতটি আল্লাহ এমনিই দিয়েছেন, আমি তা অর্জন করিনি?"
+    ],
+    "lessonEn": "Envy can make a person refuse what they know is true; when Allah gives to someone else, remember who gave it, and ask Him instead of arguing with His choice.",
+    "lessonBn": "হিংসা মানুষকে জানা সত্যও অস্বীকার করাতে পারে; আল্লাহ অন্য কাউকে দিলে মনে রাখুন কে দিয়েছেন, আর তাঁর বাছাই নিয়ে তর্ক না করে তাঁর কাছেই চান।"
   }
 };
 

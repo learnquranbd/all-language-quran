@@ -8355,6 +8355,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:90": {
+    "sections": [
+      {
+        "h": {
+          "en": "Blame Comes First",
+          "bn": "নিন্দা দিয়েই শুরু"
+        },
+        "p": [
+          {
+            "en": "When another person's good news stings me, this verse has something to tell me about the price. Bi'sama-shtaraw bihi anfusahum: wretched is that for which they sold themselves. The verse opens with its verdict. Al-Qurtubi says bi'sa in Arabic gives blame in full, just as ni'ma gives praise in full. Only then does the verse say what is being blamed: that they disbelieve in what Allah has sent down. At-Tabari prefers to read that clause as the explanation of bi'sama, so the wretched thing is the disbelief itself.",
+            "bn": "অন্যের সুখবর যখন আমার মনে বিঁধে, তখন তার দাম কত পড়তে পারে, সে কথা এ আয়াতে আছে। বি'সামাশতারাও বিহী আনফুসাহুম: কতই না নিকৃষ্ট তা, যার বিনিময়ে তারা নিজেদের বিক্রি করেছে। আয়াত শুরুই হয় রায় দিয়ে। কুরতুবী বলেন, আরবিতে বি'সা পুরোপুরি নিন্দা বোঝায়, যেমন নি'মা বোঝায় পুরোপুরি প্রশংসা। এর পরেই আয়াত জানায় নিন্দাটা কীসের: আল্লাহ যা নাযিল করেছেন তা তারা অস্বীকার করছে। তাবারী এই অংশকে বি'সামার ব্যাখ্যা হিসেবে পড়াই পছন্দ করেন। তাই নিকৃষ্ট জিনিসটা ওই কুফরই।"
+          },
+          {
+            "en": "In 2:89 a Book comes which they recognise, and they refuse it; in 2:91 they give their refusal in their own words. What 2:90 adds is the inside of the matter: what the refusal cost them, what drove it, and what they carried away. I read it to look for the same thing in myself.",
+            "bn": "২:৮৯ আয়াতে তাদের কাছে এমন এক কিতাব আসে যা তারা চিনতে পারে, তবু ফিরিয়ে দেয়। ২:৯১ আয়াতে সেই অস্বীকারের কথা শোনা যায় তাদের নিজেদের মুখে। ২:৯০ যোগ করে ভেতরের খবর: অস্বীকারের দাম কত পড়ল, কীসে তাদের সেদিকে ঠেলল, আর তারা কী নিয়ে ফিরল। আমি এটি পড়ি ওই একই জিনিস নিজের ভেতরে খুঁজতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ishtaraw: Sold or Bought",
+          "bn": "ইশতারাও: বেচা, নাকি কেনা"
+        },
+        "p": [
+          {
+            "en": "Ishtara is the everyday verb for buying, yet at-Tabari glosses it here as selling, and brings as-Suddi's words: they sold themselves. The Arabs, he explains, usually say sharaytu for I sold and ishtaraytu for I bought, though each is sometimes used for the other; here ishtaraw is built from sharaytu in the sense of selling. Al-Qurtubi says plainly that the verb can mean both. Al-Baghawi gives the two readings in turn: wretched is what they chose for themselves when they took falsehood in exchange for truth; and, introduced with it is said, wretched is that for which they sold their own souls' share.",
+            "bn": "ইশতারা সাধারণত কেনার ক্রিয়া। তবু তাবারী এখানে এর অর্থ করেন বিক্রি করা, আর সুদ্দীর কথা আনেন: তারা নিজেদের বিক্রি করেছে। তিনি বোঝান, আরবরা সাধারণত 'বেচলাম' বলতে শারাইতু আর 'কিনলাম' বলতে ইশতারাইতু বলে, যদিও কখনো কখনো একটির জায়গায় অন্যটিও চলে। এখানে ইশতারাও গড়া হয়েছে বিক্রি অর্থের শারাইতু থেকে। কুরতুবী সোজাসুজি বলেন, ক্রিয়াটি দুই অর্থই দেয়। বাগাভী দুটি পাঠই পরপর আনেন। এক, সত্যের বদলে মিথ্যা নিয়ে তারা নিজেদের জন্য যা বেছে নিল তা কতই না নিকৃষ্ট। দুই, 'বলা হয়' কথাটি দিয়ে: যার বিনিময়ে তারা নিজেদের প্রাপ্য অংশ বেচে দিল তা কতই না নিকৃষ্ট।"
+          },
+          {
+            "en": "How did they sell themselves by disbelief, at-Tabari then asks, and can anything be bought with disbelief? Selling, he answers, is an owner passing what he owns to another for a return. The Arabs then used the word for anyone who gets a return for what he does, good or bad: how excellent, or how wretched, is that for which so-and-so sold himself. In place of the reward they would have had by believing, he says, they settled for the Fire.",
+            "bn": "তাবারী এরপর প্রশ্ন তোলেন, কুফর দিয়ে তারা নিজেদের বিক্রি করল কীভাবে? কুফর দিয়ে কি কিছু কেনা যায়? তাঁর জবাব, বেচা মানে মালিক নিজের জিনিস কোনো কিছুর বিনিময়ে অন্যের হাতে তুলে দেয়। আরবরা পরে কথাটা চালিয়েছে এমন সবার বেলায়, যে নিজের কাজের বদলে ভালো বা মন্দ কিছু পায়: অমুক যার বিনিময়ে নিজেকে বেচেছে তা কত উত্তম, কিংবা কত নিকৃষ্ট। ঈমান আনলে যে সওয়াব পেত, তাবারী বলেন, তার বদলে তারা আগুনেই রাজি হয়ে গেল।"
+          },
+          {
+            "en": "Mujahid, in at-Tabari and Ibn Kathir, names the goods on each side: they sold the truth for falsehood, and for hiding what Muhammad ﷺ brought instead of making it plain. Al-Qurtubi says it in a similar way: they took falsehood in place of truth, and disbelief in place of faith. The idiom returns in 2:102, and the reflection there takes it up. What went into this sale was anfusahum, their own selves.",
+            "bn": "তাবারী ও ইবন কাসীরে মুজাহিদ বলে দেন কোন দিকে কী ছিল: তারা সত্য বেচে মিথ্যা নিল, আর মুহাম্মাদ ﷺ যা এনেছেন তা স্পষ্ট করে বলার বদলে গোপন করল। কুরতুবীর কথাও কাছাকাছি: সত্যের জায়গায় বাতিল, ঈমানের জায়গায় কুফর। বাগধারাটা ফিরে আসে ২:১০২ আয়াতে, সেখানকার আলোচনায় এর কথা আছে। এ বেচাকেনায় যা গেল তা আনফুসাহুম, তারা নিজেরাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Baghyan, Like a Festering Wound",
+          "bn": "বাগইয়ান: পচে ওঠা ক্ষতের মতো"
+        },
+        "p": [
+          {
+            "en": "One word gives the cause: baghyan. Qatadah glosses it as hasadan, out of envy. As-Suddi says they transgressed against Muhammad ﷺ and envied him. At-Tabari joins the two senses in his own gloss, transgression and envy, and the Muyassar has wrongdoing and envy. Ibn Kathir names three things that drove them to it, baghy, envy and dislike, and adds a line of his own: there is no envy greater than this.",
+            "bn": "কারণটা আয়াত বলে এক শব্দে: বাগইয়ান। কাতাদা এর অর্থ করেন হাসাদান, হিংসাবশত। সুদ্দী বলেন, তারা মুহাম্মাদ ﷺ-এর উপর সীমা ছাড়িয়েছিল আর তাঁকে হিংসা করেছিল। তাবারীর নিজের ব্যাখ্যায় দুই অর্থই আছে, সীমালঙ্ঘন ও হিংসা। মুয়াসসার বলে জুলুম ও হিংসা। ইবন কাসীর তিনটি জিনিসের নাম করেন যা তাদের এদিকে ঠেলেছে: বাগই, হিংসা আর অপছন্দ। তারপর নিজের একটি কথা যোগ করেন: এর চেয়ে বড় হিংসা আর নেই।"
+          },
+          {
+            "en": "Where does the word come from? Al-Qurtubi quotes al-Asma'i, who takes it from what is said of a wound when it goes bad, and adds another view, that its root is seeking. Al-Baghawi gives both, then ties them to envy: the envier wrongs the envied person as far as he is able, seeking to have the blessing of Allah removed from him. What envy is, and how it differs from wishing for the same good, is set out at 2:109 and 113:5.",
+            "bn": "শব্দটা এল কোথা থেকে? কুরতুবী আসমাঈর কথা আনেন, তাঁর মতে ক্ষত পচে গেলে যা বলা হয়, সেখান থেকেই এটি নেওয়া। সঙ্গে আরেকটি মতও দেন, এর মূল অর্থ খোঁজা বা চাওয়া। বাগাভী দুটোই আনেন, তারপর হিংসার সঙ্গে মিলিয়ে দেন: হিংসুক যাকে হিংসা করে, সাধ্যমতো তার উপর জুলুম করে, কারণ সে চায় আল্লাহর নিয়ামত তার কাছ থেকে সরে যাক। হিংসা কী, আর একই ভালো জিনিস নিজের জন্য চাওয়ার সঙ্গে তার তফাত কোথায়, সে আলোচনা আছে ২:১০৯ ও ১১৩:৫ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Bounty, on Whom He Wills",
+          "bn": "তাঁর অনুগ্রহ, যাকে তিনি চান"
+        },
+        "p": [
+          {
+            "en": "What they could not bear comes next: an yunazzila Allahu min fadlihi 'ala man yasha'u min 'ibadih, that Allah should send down of His bounty on whom He wills among His servants. At-Tabari explains the bounty as His wisdom, His signs and His prophethood; al-Baghawi, as prophethood and the Book; the Muyassar, as the Qur'an. All three take the servant meant as Muhammad ﷺ. Elders of the Ansar, in at-Tabari, and Ibn 'Abbas (RA), in Ibn Kathir, put the grievance in one line: Allah had placed it in someone who was not of them.",
+            "bn": "এরপর আয়াত বলে দেয় কোন জিনিসটা তাদের সইছিল না: আইঁ ইউনাযযিলাল্লাহু মিন ফাদলিহী আলা মাইঁ ইয়াশাউ মিন ইবাদিহ, আল্লাহ তাঁর বান্দাদের মধ্যে যাকে চান তাঁর উপর নিজের অনুগ্রহ নাযিল করেন। তাবারীর ব্যাখ্যায় সেই অনুগ্রহ তাঁর হিকমত, তাঁর নিদর্শন আর নবুওয়াত। বাগাভীর মতে নবুওয়াত ও কিতাব, মুয়াসসারের মতে কুরআন। তিনজনের কাছেই সেই বান্দা মুহাম্মাদ ﷺ। তাবারীতে আনসারদের কয়েকজন প্রবীণ, আর ইবন কাসীরে ইবন আব্বাস (রাঃ), অভিযোগটা এক কথায় বলেন: আল্লাহ তা দিয়েছেন এমন একজনকে, যিনি তাদের কেউ নন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws out what that grievance amounts to. Prophethood is not earned by a person's effort or merit; it is a special grace that Allah gives to whom He likes. To deny a prophet out of spite over the choice, it says, was to question the will of Allah Himself. The verse's own wording already answers them, since the bounty is His, the sending is His, and those who receive it are His servants. At-Tabari sets beside it the passage in an-Nisa that ends at 4:54, on the same envy.",
+            "bn": "এই অভিযোগ আসলে কোথায় গিয়ে ঠেকে, মাআরিফুল কুরআন তা খুলে বলে। নবুওয়াত কেউ নিজের চেষ্টায় বা যোগ্যতায় অর্জন করে না। এ বিশেষ অনুগ্রহ, আল্লাহ যাকে পছন্দ করেন তাঁকে দেন। বাছাই নিয়ে বিদ্বেষ থেকে একজন নবীকে অস্বীকার করা মানে খোদ আল্লাহর ইচ্ছা নিয়েই প্রশ্ন তোলা। জবাবটা আয়াতের শব্দেই আছে: অনুগ্রহ তাঁর, নাযিল করাও তাঁর কাজ, আর যাঁরা পান তাঁরাও তাঁরই বান্দা। তাবারী এর পাশে রাখেন সূরা নিসার সেই অংশ, যা শেষ হয় ৪:৫৪ আয়াতে। সেখানেও কথা এই হিংসা নিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Reports Describe",
+          "bn": "বর্ণনাগুলো কাদের কথা বলে"
+        },
+        "p": [
+          {
+            "en": "Who were they? The early reports in at-Tabari speak of Jews of that time; how they had known him, and still refused, is told at 2:89. As-Suddi puts their complaint as a question: the messengers were only ever from the children of Isra'il, so why is he from the children of Isma'il? These are reports about certain people who met the Prophet ﷺ in his own lifetime, and they must be left there. The verse describes what those people did. It licenses nothing against any living person or community, and it does not make envy the mark of a people.",
+            "bn": "তারা কারা ছিল? তাবারীর আনা আগের যুগের বর্ণনাগুলো সে সময়ের ইহুদিদের কথা বলে। তারা কীভাবে নবী ﷺ-কে চিনত আর তবু মানল না, সে কথা আছে ২:৮৯ আয়াতের আলোচনায়। সুদ্দী তাদের অভিযোগটা আনেন প্রশ্নের আকারে: রাসূলরা তো বরাবর বনী ইসরাঈল থেকেই এসেছেন, তাহলে ইনি বনী ইসমাঈল থেকে কেন? এগুলো এমন কিছু মানুষের কথা, যারা নবী ﷺ-কে তাঁর জীবদ্দশায় পেয়েছিল। কথাটা সেখানেই রাখতে হবে। আয়াতটি বর্ণনা করে তারা কী করেছিল। আজকের কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। হিংসাকে এ আয়াত কোনো জাতির পরিচয়ও বানায় না।"
+          },
+          {
+            "en": "The last line of the verse names no lineage. It speaks of al-kafirin, the disbelievers, and at-Tabari and al-Baghawi both explain them as those who deny the prophethood of Muhammad ﷺ from among all people. What is blamed is a deed, whoever does it, and not a birth. The envy behind the deed is no one people's either. It can rise in any heart, and the closing sections look for it in the reader's own.",
+            "bn": "আয়াতের শেষ বাক্যে কোনো বংশের নাম নেই। সেখানে আছে আল-কাফিরীন, অস্বীকারকারীরা। তাবারী ও বাগাভী দুজনেই এর ব্যাখ্যায় বলেন, সব মানুষের মধ্যে যারাই মুহাম্মাদ ﷺ-এর নবুওয়াত অস্বীকার করে। নিন্দা এখানে কাজের, তা যে-ই করুক, জন্মের নয়। কাজের পেছনের হিংসাও কোনো এক জাতির নিজস্ব জিনিস নয়। তা যেকোনো মনে জাগতে পারে। শেষের অংশগুলো তাকে খোঁজে পাঠকের নিজের মনেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Anger Upon Another",
+          "bn": "এক ক্রোধের উপর আরেক ক্রোধ"
+        },
+        "p": [
+          {
+            "en": "Fa-ba'u bi-ghadabin 'ala ghadab: so they came back with anger upon anger. At-Tabari, al-Qurtubi and al-Baghawi read ba'u as they returned. Ibn Kathir takes it as they came to deserve it and settled in it. At-Tabari makes the return a turning back: when the prophet they had spoken of was sent, they went back on their own words. The later anger, he says, was for disbelieving in Muhammad ﷺ; it came on top of an anger already there.",
+            "bn": "ফাবাঊ বিগাদাবিন আলা গাদাব: অতএব তারা ফিরল ক্রোধের উপর ক্রোধ নিয়ে। তাবারী, কুরতুবী ও বাগাভী বাঊ শব্দের অর্থ করেন 'তারা ফিরল'। ইবন কাসীরের মতে এর অর্থ, তারা তার উপযুক্ত হলো আর তাতেই স্থির হয়ে গেল। তাবারীর কাছে এই ফেরা মানে পিছু হটা। যে নবীর কথা তারা নিজেরাই বলত, তিনি প্রেরিত হতেই তারা নিজেদের কথা থেকে ফিরে গেল। তাবারীর কথায়, পরের ক্রোধ মুহাম্মাদ ﷺ-কে অস্বীকার করার জন্য, আর তা এসে পড়ল আগে থেকেই থাকা এক ক্রোধের উপর।"
+          },
+          {
+            "en": "What was the earlier anger for? Ibn 'Abbas (RA) is reported on two sides: for what they had neglected of the Torah, in at-Tabari and Ibn Kathir, and for the calf, in al-Qurtubi. As-Suddi also says the calf. Mujahid, in at-Tabari, says altering the Torah, and so does the Muyassar; al-Baghawi gives neglect and altering together from Ibn 'Abbas and Mujahid. Qatadah and Abu l-'Aliyah say disbelief in 'Isa (AS) and the Injil; 'Ikrimah names 'Isa, and ash-Sha'bi uses the phrase in the same way. Ibn Jurayj, 'Ata' and 'Ubayd ibn 'Umayr say altering and disbelief before the Prophet ﷺ came.",
+            "bn": "আগের ক্রোধটা কীসের জন্য? ইবন আব্বাস (রাঃ) থেকে দুই রকম বর্ণনা আছে। তাবারী ও ইবন কাসীরে, তাওরাতের যা তারা অবহেলায় হারিয়েছিল তার জন্য। কুরতুবীতে, বাছুরপূজার জন্য। সুদ্দীও বাছুরপূজার কথাই বলেন। তাবারীতে মুজাহিদ বলেন তাওরাত বদলানোর জন্য, মুয়াসসারও তা-ই বলে। বাগাভী ইবন আব্বাস ও মুজাহিদের নামে অবহেলা আর বদলানো দুটোই একসঙ্গে আনেন। কাতাদা ও আবুল আলিয়া বলেন, ঈসা (আঃ) ও ইনজীলকে অস্বীকার করার জন্য। ইকরিমা ঈসা (আঃ)-এর নাম করেন, আর শা'বীও কথাটা একই অর্থে ব্যবহার করেন। ইবন জুরাইজ, আতা ও উবাইদ ইবন উমাইর বলেন, নবী ﷺ আসার আগে তাদের বদলানো ও কুফরের জন্য।"
+          },
+          {
+            "en": "Two further readings do not look for an older sin. Al-Qurtubi reports from some people that the phrase means lasting and severe anger, not two angers each tied to its own offence. Ma'arif al-Qur'an counts two causes within this very act: denying a true prophet, and the envy behind the denial. At-Tabari prefers none of the earlier causes. He lists their disbelief before the time of 'Isa ibn Maryam (AS), or their worship of the calf, or other past sins, joining them with or. This page does not rule between these views.",
+            "bn": "আরও দুটি ব্যাখ্যা পুরোনো কোনো গুনাহ খোঁজে না। কুরতুবী কিছু লোকের মত আনেন: কথাটার অর্থ স্থায়ী ও কঠিন ক্রোধ, আলাদা দুই অপরাধের জন্য আলাদা দুই ক্রোধ নয়। মাআরিফুল কুরআন এই এক কাজের ভেতরেই দুটি কারণ গোনে: একজন সত্য নবীকে অস্বীকার, আর সেই অস্বীকারের পেছনের হিংসা। তাবারী আগের কারণগুলোর কোনোটিকেই প্রাধান্য দেন না। ঈসা ইবন মারইয়াম (আঃ)-এর আগের কুফর, কিংবা বাছুরপূজা, কিংবা অতীতের অন্য গুনাহ, এগুলো তিনি 'অথবা' দিয়ে পাশাপাশি রাখেন। এ লেখা এসব মতের কোনোটির পক্ষে রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Punishment Humbles",
+          "bn": "শাস্তি কেন অপমানের"
+        },
+        "p": [
+          {
+            "en": "Wa-lil-kafirina 'adhabun muhin: and for the disbelievers is a humiliating punishment. At-Tabari explains muhin as what abases a person, disgraces him and clothes him in lowness. He asks whether any punishment is not like that, and answers that what cleanses a believer of his sins, and then brings him to honour, is not called muhin; al-Qurtubi and Ma'arif al-Qur'an make the same distinction. As-Sa'di adds that because they refused with knowledge and certainty, their punishment is the greater.",
+            "bn": "ওয়া লিলকাফিরীনা আযাবুম মুহীন: আর অস্বীকারকারীদের জন্য আছে অপমানকর শাস্তি। তাবারীর ব্যাখ্যায় মুহীন তা-ই, যা মানুষকে হেয় করে, লাঞ্ছিত করে, তার গায়ে হীনতা জড়িয়ে দেয়। তিনি প্রশ্ন তোলেন, এমন শাস্তিও কি আছে যা অপমানের নয়? জবাবও দেন: যে শাস্তি মুমিনকে গুনাহ থেকে সাফ করে, তারপর সম্মানের জায়গায় পৌঁছে দেয়, তাকে মুহীন বলা হয় না। কুরতুবী আর মাআরিফুল কুরআনও এই পার্থক্য করেন। সা'দী যোগ করেন, তারা জেনেশুনে, নিশ্চিত হয়েও অস্বীকার করেছে, তাই তাদের শাস্তি আরও বড়।"
+          },
+          {
+            "en": "Why humiliation in particular? Ibn Kathir traces it back step by step: their disbelief came from baghy and envy, those came from arrogance, and so they were met with lowness in this world and the next. He cites 40:60 on those too proud to worship Allah, and a general hadith from Ahmad on how the proud will be gathered, made small, on the Day of Resurrection. At-Tirmidhi records it (2492) and grades it hasan; the reflection on 40:60 gives its wording.",
+            "bn": "অপমানই বা কেন? ইবন কাসীর ধাপে ধাপে গোড়ায় যান। তাদের কুফর এসেছে বাগই আর হিংসা থেকে, সেগুলো এসেছে অহংকার থেকে, তাই দুনিয়া ও আখিরাতে তাদের সামনে আসে হীনতা। তিনি ৪০:৬০ আয়াত আনেন, যেখানে আল্লাহর ইবাদতে অহংকার করা লোকদের কথা আছে। আর আহমাদ থেকে আনেন একটি সাধারণ হাদীস, কিয়ামতের দিন অহংকারীদের কীভাবে ছোট করে জড়ো করা হবে তা নিয়ে। তিরমিযী এটি সংকলন করেছেন (২৪৯২), আর একে হাসান বলেছেন। এর ভাষ্য আছে ৪০:৬০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Question Envy Asks",
+          "bn": "হিংসা যে প্রশ্ন তোলে"
+        },
+        "p": [
+          {
+            "en": "In Qatadah's account, told at 2:89, they were not short of knowledge; they knew, and envy still decided. That is where the verse reaches a reader who would never refuse a prophet. Envy seldom says this is false. It says why him, why her, and lets that question hide the real question. So a relative's sound advice is waved off because of who gave it. This has to be looked for in my own heart before anywhere else. I can see into no other, and none is mine to accuse.",
+            "bn": "কাতাদার বর্ণনা ২:৮৯ আয়াতের আলোচনায় আছে। সেখানে তাদের জ্ঞানের অভাব ছিল না। তারা জানত, তবু সিদ্ধান্তটা নিল হিংসা। যে পাঠক কখনো কোনো নবীকে অস্বীকার করবেন না, আয়াতটি তাঁর কাছে পৌঁছায় ঠিক এখানেই। হিংসা সচরাচর বলে না 'এটা মিথ্যা'। সে বলে 'ও কেন?', আর এই প্রশ্ন দিয়েই আসল প্রশ্নটাকে আড়াল করে। তখন আত্মীয়ের ভালো পরামর্শও উড়ে যায় শুধু কে দিয়েছে তা দেখে। এ রোগ সবার আগে খুঁজতে হবে নিজের মনে। কারণ দেখতে পাই শুধু নিজেরটাই, আর অন্যের মনকে দোষী করার কাজ আমার নয়।"
+          },
+          {
+            "en": "No commentary read here ties a hadith on envy to this verse. What follows is general, not about this verse. Al-Bukhari (6065) records from Anas ibn Malik (RA) that Allah's Messenger ﷺ said: \"Do not hate one another, and do not be jealous of one another, and do not desert each other, and O, Allah's worshipers! Be brothers. Lo! It is not permissible for any Muslim to desert (not talk to) his brother (Muslim) for more than three days.\" Envy stands there between hatred and turning away, and brotherhood replaces all three.",
+            "bn": "এখানে পড়া কোনো তাফসীর হিংসা নিয়ে কোনো হাদীস এ আয়াতের সঙ্গে জুড়ে দেয়নি। এখানে আনা হলো একটি সাধারণ হাদীস, যা এ আয়াত নিয়ে নয়। বুখারী (৬০৬৫) আনাস ইবন মালিক (রাঃ) থেকে সংকলন করেছেন, আল্লাহর রাসূল ﷺ বলেছেন: \"তোমরা একে অন্যকে ঘৃণা করো না, একে অন্যকে হিংসা করো না, একে অন্যের দিক থেকে মুখ ফিরিয়ে নিয়ো না। আল্লাহর বান্দারা, ভাই ভাই হয়ে যাও। কোনো মুসলিমের জন্য তার ভাইকে তিন দিনের বেশি ছেড়ে থাকা হালাল নয়।\" (আমাদের অনুবাদ) হিংসা এখানে আছে ঘৃণা আর মুখ ফেরানোর মাঝখানে। তিনটির জায়গায় যা বসানো হলো, তা ভ্রাতৃত্ব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sold Again Each Morning",
+          "bn": "প্রতি সকালের বেচাকেনা"
+        },
+        "p": [
+          {
+            "en": "The sale in this verse has a wider echo. In a hadith in Sahih Muslim (223), quoted in full at 17:41, the Prophet ﷺ says in closing that everyone sets out in the morning and sells himself, and so either frees himself or ruins himself. It too is general, not about this verse, yet it leaves a daily question. If I spend the day resenting what Allah gave to another, I have paid with my own self and taken home nothing I would want to keep.",
+            "bn": "এ আয়াতের বেচাকেনার প্রতিধ্বনি আরও দূরে শোনা যায়। সহীহ মুসলিমের একটি হাদীসে (২২৩), যা ১৭:৪১ আয়াতের আলোচনায় পুরো দেওয়া আছে, নবী ﷺ শেষে বলেন, প্রতিটি মানুষ সকালে বের হয়ে নিজেকে বেচে দেয়, আর তাতে হয় নিজেকে মুক্ত করে, নয় ধ্বংস করে। এটিও সাধারণ কথা, এ আয়াত নিয়ে নয়। তবু রোজকার একটা প্রশ্ন রেখে যায়। আল্লাহ অন্যকে যা দিয়েছেন তা নিয়ে মন পুড়িয়ে যদি দিনটা কাটে, তবে দাম দিলাম নিজেকে দিয়ে, আর ঘরে ফিরলাম রাখার মতো কিছু না নিয়ে।"
+          },
+          {
+            "en": "If the bounty is His and goes to whom He wills, then it can also be asked for, and 4:32 tells believers to do so: ask Allah of His bounty. So when news of another's gift stings, remember whose gift it is, and ask Him for your own need. A prayer composed from this verse's words, not a narrated one: O Allah, You send down Your bounty on whom You will. Make me content with Your choosing, and do not let me sell myself for envy.",
+            "bn": "অনুগ্রহ যদি তাঁর হয়, আর তিনি যাকে চান দেন, তাহলে তা চাওয়াও যায়। ৪:৩২ আয়াত মুমিনদের সেটাই বলে: আল্লাহর কাছে তাঁর অনুগ্রহ চাও। তাই অন্যের পাওয়ার খবর মনে বিঁধলে মনে করুন এ কার দান, আর নিজের প্রয়োজনটুকু তাঁর কাছেই চান। এ আয়াতের শব্দ দিয়ে সাজানো একটি দোয়া, বর্ণিত দোয়া নয়: হে আল্লাহ, আপনি যাকে চান তাঁর উপর নিজের অনুগ্রহ নাযিল করেন। আপনার বাছাইয়ে আমাকে সন্তুষ্ট রাখুন, হিংসার দামে আমাকে নিজেকে বেচতে দেবেন না।"
+          }
+        ]
+      }
+    ]
+  },
   "2:91": {
     "sections": [
       {
