@@ -68265,6 +68265,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The world is looked after by servants who act only on Allah's command; trust Him with what is not in your hands, and handle what is in them as a trust.",
     "lessonBn": "এ জগতের দেখাশোনা করেন এমন বান্দারা, যাঁরা চলেন কেবল আল্লাহর হুকুমে। যা আপনার হাতে নেই, তা তাঁর উপর ছেড়ে দিন; আর যা হাতে আছে, আমানত মনে করে সামলান।"
+  },
+  "78:36": {
+    "reflectionEn": "The list is finished: gardens, vines, companions, a full cup, talk with no lie in it. Now one short verse says what all of it is. It is a reward, so the deeds were seen and answered. It is also a gift, so the answer is far more than the deeds could ask for. Both words come from your Lord. I tend to lean to one side. Some days I count what I have done and feel I am owed. Other days I look at how little it is and wonder why I should bother. This verse corrects both moods. Nothing small I do for Him is lost, and nothing large I do puts Him in my debt. I can work with care and still ask with empty hands.",
+    "reflectionBn": "তালিকা শেষ হলো: বাগান, আঙুরলতা, সঙ্গী, ভরা পেয়ালা, মিথ্যাহীন কথাবার্তা। এবার ছোট্ট এক আয়াত বলে দিচ্ছে, এ সবকিছু আসলে কী। এ হলো প্রতিদান, অর্থাৎ আমলগুলো দেখা হয়েছে, তার জবাবও এসেছে। আবার এ হলো দান, অর্থাৎ আমল যতটুকু চাইতে পারত, জবাব এসেছে তার চেয়ে অনেক বেশি। দুটোই আপনার রবের কাছ থেকে। আমি সাধারণত একদিকে হেলে পড়ি। কোনো দিন নিজের আমল গুনে মনে হয়, আমার তো পাওনা আছে। আবার কোনো দিন আমলের সামান্যতা দেখে ভাবি, করে আর কী হবে। এ আয়াত দুই মনোভাবই শুধরে দেয়। তাঁর জন্য করা ছোট কাজও হারায় না, আর বড় কাজ করেও আমি তাঁকে ঋণী করতে পারি না। তাই যত্ন করে আমল করি, আর চাই খালি হাতে।",
+    "pointsEn": [
+      "Which good deed have I been quietly treating as something Allah owes me for?",
+      "What small act have I given up because it seemed too little to matter?",
+      "Who or what made it possible for me to do the last good thing I did?",
+      "When did I last say that Allah is enough for me, and mean it?",
+      "If Paradise is a gift, how often do I actually ask for it?"
+    ],
+    "pointsBn": [
+      "কোন নেক আমলটাকে আমি মনে মনে আল্লাহর কাছে পাওনা বলে ধরে রেখেছি?",
+      "কোন ছোট আমল ছেড়ে দিয়েছি শুধু এই ভেবে যে এতে আর কী হবে?",
+      "শেষ যে ভালো কাজটা করেছি, সেটা করার সুযোগ আর সামর্থ্য আমাকে কে দিয়েছিল?",
+      "আল্লাহই আমার জন্য যথেষ্ট, এ কথা মন থেকে শেষ কবে বলেছি?",
+      "জান্নাত যদি দানই হয়, তবে আমি তা চাই কতবার?"
+    ],
+    "lessonEn": "Paradise is called both a reward and a gift. Do good with care because it is counted, and ask for the Garden with humility because it is given.",
+    "lessonBn": "জান্নাতকে বলা হয়েছে প্রতিদান, আবার দানও। আমল গোনা হয়, তাই যত্ন করে নেক কাজ করুন। জান্নাত দেওয়া হয়, তাই বিনয়ের সঙ্গে তা চেয়ে নিন।"
   }
 };
 

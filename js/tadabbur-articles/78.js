@@ -2639,6 +2639,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "78:36": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Words Over the List",
+          "bn": "পুরো তালিকার উপর পাঁচ শব্দ"
+        },
+        "p": [
+          {
+            "en": "Jaza'an min rabbika 'ata'an hisaba: a reward from your Lord, a gift, hisaba. The verse is five Arabic words, and it brings nothing new to see or taste. Everything promised since 78:31 has already been named: the winning, the gardens and grapevines, the companions, the full cup, the talk with no lie in it. Now the passage pauses to say what all of that is. Ibn Kathir's comment begins the same way: this that We have mentioned is what Allah has repaid them with and given them.",
+            "bn": "জাযাআম মির রব্বিকা আতাআন হিসাবা: আপনার রবের কাছ থেকে প্রতিদান, দান, হিসাবা। আয়াতটি আরবিতে পাঁচ শব্দের। দেখার বা স্বাদ নেওয়ার মতো নতুন কিছু এতে নেই। ৭৮:৩১ থেকে যা যা দেওয়ার কথা, সবই বলা হয়ে গেছে: সাফল্য, বাগান আর আঙুরলতা, সঙ্গী, ভরা পেয়ালা, মিথ্যাহীন কথাবার্তা। এবার একটু থেমে বলা হচ্ছে, এ সবকিছু আসলে কী। ইবন কাসীরের কথাও শুরু হয় এভাবেই: এতক্ষণ যা বললাম, আল্লাহ তা-ই তাদের প্রতিদান দিয়েছেন, তা-ই তাদের দান করেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi explains how two nouns can stand here with no verb beside them. Jaza'an is a verbal noun, because the sense is that He repaid them, for what was mentioned before, with His repayment. 'Ata'an works the same way, because giving them and repaying them, he says, come to one meaning: He gave them a gift. Al-Baghawi supplies both verbs in a single line, He repaid them a repayment and gave them a gift. Between the two nouns stands the One who does both: from your Lord.",
+            "bn": "পাশে কোনো ক্রিয়া নেই, তবু দুটি বিশেষ্য এখানে দাঁড়িয়ে আছে। কীভাবে, তা বুঝিয়ে দেন কুরতুবী। জাযাআন এসেছে ক্রিয়ার অর্থ বহন করে: আগে যা বলা হলো তা দিয়ে তিনি তাদের প্রতিদান দিয়েছেন। আতাআন শব্দটিও তেমনই। কারণ তাঁর মতে তাদের দান করা আর প্রতিদান দেওয়া এখানে একই অর্থে মেলে: তিনি তাদের দান করেছেন। বাগাভী এক লাইনেই দুটি ক্রিয়া বসিয়ে দেন: তিনি তাদের প্রতিদান দিয়েছেন, আর দান করেছেন। দুই শব্দের মাঝখানে আছেন তিনি, যিনি দুটোই করেন: আপনার রবের কাছ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wages, or a Present?",
+          "bn": "মজুরি, নাকি উপহার?"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an stops at this pair because the two words seem to pull apart. A reward is received in return for some service; a grant is given for nothing. How can one Garden be both? Its answer is that the blessings are a reward \"only apparently, and in reality they are a Divine grant given to them gratis\". Human deeds, it reasons, could not repay even the blessings a person received in this world, let alone those of the next. On this reading the second word teaches us how to hear the first.",
+            "bn": "মাআরিফুল কুরআন এই জোড়ার সামনে থামে, কারণ শব্দ দুটি যেন দুদিকে টানে। প্রতিদান মেলে কোনো কাজের বদলে, আর দান আসে কোনো বিনিময় ছাড়াই। একই জান্নাত তবে দুটোই হয় কী করে? তার জবাব: নেয়ামতগুলো প্রতিদান কেবল বাহ্যিক দৃষ্টিতে, আসলে তা আল্লাহর বিনামূল্যের দান। যুক্তিটা এই, মানুষ দুনিয়াতে যেসব নেয়ামত পেয়েছে, তার আমল সেগুলোরই বদলা হতে পারে না, আখিরাতের নেয়ামত তো দূরের কথা। এ ব্যাখ্যায় দ্বিতীয় শব্দটিই শিখিয়ে দেয় প্রথমটিকে কীভাবে বুঝতে হবে।"
+          },
+          {
+            "en": "At-Tabari gives both words their full weight and finds the gift in a particular place. The jaza' is a reward for their deeds, for obeying Him in the world. The 'ata' is Allah's favour to them in that same reward, because He repaid one with ten in some cases, and one with 700 in others. That increase, he writes, even though it is a reward, is a gift from Allah. So the deed is truly answered, and the answer is many times larger than the deed.",
+            "bn": "তাবারী দুই শব্দকেই পূর্ণ ওজন দেন, আর দানটাকে খুঁজে পান একটা নির্দিষ্ট জায়গায়। জাযা হলো তাদের আমলের সওয়াব, দুনিয়াতে তাঁর আনুগত্য করার বদলা। আর আতা হলো সেই প্রতিদানের ভেতরেই তাদের উপর আল্লাহর অনুগ্রহ। কারণ কোথাও তিনি একের বদলে দিয়েছেন দশটি, কোথাও একের বদলে ৭০০। তিনি লেখেন, এই বাড়তিটুকু প্রতিদান হলেও তা আল্লাহর দান। আমলের জবাব তাই সত্যিই আসে, আর সে জবাব আমলের চেয়ে বহু গুণ বড়।"
+          },
+          {
+            "en": "As-Sa'di brings the deeds forward, but with something added. They are given this, he says, because of their deeds, which Allah enabled them to do and made a price for His Garden. He uses the word thaman, a price, plainly. Yet both actions in his sentence belong to Allah: He gave the ability to do the deed, and He made it count as a price. The three commentators do not say quite the same thing, and none of them answers the others. In all three, the giving begins with Him.",
+            "bn": "সা'দী আমলকে সামনে আনেন, তবে সঙ্গে আরও একটু কথা জুড়ে দেন। তাঁর ভাষায়, তারা এ দান পেয়েছে তাদের আমলের কারণে। সেই আমলের তাওফীক আল্লাহই দিয়েছেন, আর তিনিই তাকে তাঁর জান্নাতের মূল্য বানিয়েছেন। সামান, অর্থাৎ মূল্য, শব্দটি তিনি সোজাসুজিই ব্যবহার করেন। অথচ তাঁর বাক্যে দুটি কাজই আল্লাহর: আমলের সামর্থ্য তিনি দিয়েছেন, তাকে মূল্য হিসেবে ধরেছেনও তিনি। তিন তাফসীরকার হুবহু এক কথা বলেন না, কেউ কারও জবাবও দেন না। তবে তিনজনের কাছেই দেওয়ার শুরুটা তাঁর দিক থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They Asked: Not Even You?",
+          "bn": "সাহাবীদের প্রশ্ন: আপনিও নন?"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an supports its reading with a saying of the Prophet ﷺ about entering Paradise, and names no collection for it. Muslim records it in his Sahih (2816), from Abu Hurayra (RA), in several wordings. In one of them the Prophet ﷺ says that nobody's deeds alone would bring him into Paradise. He is asked whether that holds even for him, and he answers that it does, unless his Lord wraps him in mercy. A closely related wording from al-Bukhari stands whole in the reflection on 5:10.",
+            "bn": "মাআরিফুল কুরআন তার ব্যাখ্যার পক্ষে জান্নাতে প্রবেশ নিয়ে নবী ﷺ-এর একটি বাণী আনে, তবে কোন কিতাবের তা বলে না। ইমাম মুসলিম তাঁর সহীহ গ্রন্থে (২৮১৬) আবু হুরায়রা (রাঃ) থেকে হাদিসটি কয়েকটি শব্দরূপে এনেছেন। তার একটিতে নবী ﷺ জানান, শুধু আমলের জোরে কেউ জান্নাতে যাবে না। জিজ্ঞেস করা হলো, তাঁর বেলাতেও কি তা-ই? তিনি জানালেন, তাঁর বেলাতেও তা-ই, যদি না তাঁর রব তাঁকে রহমতে ঢেকে নেন। বুখারীর কাছাকাছি এক বর্ণনা পুরোটা আছে ৫:১০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The ending sits close to this verse: in that wording he says my Lord, where the verse says from your Lord. The hadith is not a report of why the verse came down; Ma'arif brings it to show how a reward can still be a gift. Nor does it tell anyone to stop working. Another wording under the same number adds an instruction to keep to a sound and moderate course. What the hadith denies is that deeds alone could carry anyone in.",
+            "bn": "হাদিসের শেষটা এ আয়াতের খুব কাছাকাছি। আয়াতে আছে আপনার রবের কাছ থেকে, আর ওই শব্দরূপে নবী ﷺ বলছেন আমার রব। হাদিসটি আয়াত নাযিলের কারণ নয়। প্রতিদান কীভাবে দানও হতে পারে, মাআরিফ তা বোঝাতেই এটি এনেছে। আমল ছেড়ে দিতেও এখানে বলা হয়নি। একই নম্বরের আরেক শব্দরূপে সঠিক ও মধ্যম পথে থাকার নির্দেশ আছে। হাদিস যা নাকচ করে তা হলো, শুধু আমলের জোরে কেউ জান্নাতে পৌঁছে যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Until He Says, Enough",
+          "bn": "যতক্ষণ না সে বলে, যথেষ্ট"
+        },
+        "p": [
+          {
+            "en": "The last word, hisaba, is where the commentators part. One line hears sufficiency in it. Ibn Kathir glosses it as sufficient, ample, comprehensive and plentiful, and gives the Arabs' phrase, he gave to me and ahsabani, meaning he gave me enough. From this, he adds, comes hasbiyallah, Allah is enough for me. Al-Baghawi says enough and in full: you say ahsabtu of someone when you gave him what suffices, until he said hasbi, that is enough for me. The Muyassar joins two senses, a gift both plentiful and sufficient.",
+            "bn": "শেষ শব্দ হিসাবা নিয়েই তাফসীরকারদের পথ আলাদা হয়। এক দল এতে শোনেন যথেষ্ট হওয়ার অর্থ। ইবন কাসীর বলেন, এর মানে যথেষ্ট, পরিপূর্ণ, সবকিছু জুড়ে থাকা আর প্রচুর। তিনি আরবদের একটি কথা আনেন: সে আমাকে দিল, ফা আহসাবানী, অর্থাৎ আমার জন্য যথেষ্ট দিল। তিনি বলেন, হাসবিয়াল্লাহ কথাটাও এখান থেকেই, আল্লাহই আমার জন্য যথেষ্ট। বাগাভীর মতে অর্থ যথেষ্ট ও পুরোপুরি। কাউকে এতটা দিলে আহসাবতু বলা হয়, যাতে সে নিজেই বলে ওঠে হাসবী, আমার হয়ে গেছে। মুয়াসসার দুই অর্থ মিলিয়ে দেয়: প্রচুর আর যথেষ্ট দান।"
+          },
+          {
+            "en": "Al-Qurtubi gathers more voices for this line. Qatada said hisaban means much, as he does in at-Tabari too. Az-Zajjaj said it is what suffices them, and al-Akhfash agreed. Al-Qutabi thought the root of the usage was to give a man until he says, enough. Al-Qurtubi also quotes a line of verse about a clan's child, where the same verb is used of giving him his fill even when he is not hungry. The picture is of a giver who goes on until the receiver himself calls a halt.",
+            "bn": "এ মতের পক্ষে কুরতুবী আরও কয়েকজনের কথা আনেন। কাতাদা বলেছেন, হিসাবান মানে প্রচুর। তাবারীতেও তাঁর একই কথা আছে। যাজ্জাজের মতে, যতটুকু তাদের জন্য যথেষ্ট। আখফাশও তা-ই বলেছেন। কুতাবীর ধারণা, শব্দটির মূলে আছে কাউকে দিতেই থাকা, যতক্ষণ না সে বলে যথেষ্ট। কুরতুবী এক কবিতার চরণও আনেন। সেখানে গোত্রের এক শিশু ক্ষুধার্ত না থাকলেও তাকে মন ভরে দেওয়ার কথা বলতে এই ক্রিয়াই এসেছে। ছবিটা এমন এক দাতার, যিনি দিয়েই চলেন, থামতে বলে গ্রহীতা নিজে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counted Against a Promise",
+          "bn": "ওয়াদার মাপে গোনা"
+        },
+        "p": [
+          {
+            "en": "Others hear the word's more familiar sense, reckoning. At-Tabari takes it himself: a reckoning for them by the deeds they did for Allah in the world. He supports it from Mujahid, who said, a gift from Him, hisaban for what they did. Al-Baghawi passes on something similar under the words it is said: a reward to the measure of their deeds. At-Tabari sets Qatada's gloss, much, beside Mujahid's without remarking on any difference, and Ma'arif al-Qur'an simply lists sufficiency and the balancing of an account as meanings of the word.",
+            "bn": "অন্য দল শোনেন শব্দটির বেশি চেনা অর্থ, হিসাব। তাবারী নিজে এ মতই নেন: দুনিয়াতে তারা আল্লাহর জন্য যে আমল করেছে, সে অনুযায়ী তাদের হিসাব। দলিল হিসেবে তিনি মুজাহিদের কথা আনেন: তাঁর পক্ষ থেকে দান, তাদের আমলের হিসাবে। বাগাভীও 'বলা হয়' বলে কাছাকাছি একটি মত জানান: আমলের পরিমাণ অনুযায়ী প্রতিদান। কাতাদার 'প্রচুর' অর্থটি তাবারী মুজাহিদের কথার পাশেই রাখেন, কোনো অমিলের কথা তোলেন না। আর মাআরিফুল কুরআন যথেষ্ট হওয়া আর হিসাব মেলানো, দুটোকেই শব্দটির অর্থ হিসেবে পাশাপাশি রাখে।"
+          },
+          {
+            "en": "Does an account shrink a gift? Al-Qurtubi's explanation of Mujahid suggests not. Hisab here is counting, he says, by the measure of what is due to a person in the Lord's promise. And it is the promise that is generous. Allah promised ten for a good deed, promised some people 700 times, and promised others a reward with no end and no measure. For the last he quotes 39:10, where the patient are paid without account. Al-Kalbi, whom he also cites, says it shortly: He reckoned with them, and gave them ten for each good deed.",
+            "bn": "হিসাবের কথা এলে কি দান ছোট হয়ে যায়? মুজাহিদের কথার যে ব্যাখ্যা কুরতুবী দেন, তাতে তা মনে হয় না। তিনি বলেন, হিসাব এখানে গোনা, আর গোনার মাপ হলো রবের ওয়াদায় যার যা পাওনা। সেই ওয়াদাটাই উদার। একটি নেকির বদলে আল্লাহ দশটির ওয়াদা করেছেন, কাউকে দিয়েছেন ৭০০ গুণের ওয়াদা, আবার কাউকে এমন প্রতিদানের, যার শেষ নেই, পরিমাণও নেই। শেষেরটির জন্য তিনি আনেন ৩৯:১০ আয়াত, যেখানে ধৈর্যশীলদের দেওয়া হয় বেহিসাব। কালবীর কথাও তিনি আনেন, এক লাইনে: তিনি তাদের হিসাব নিলেন, আর প্রতি নেকিতে দিলেন দশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ten Done, a Hundred Given",
+          "bn": "করল দশ, পেল একশ"
+        },
+        "p": [
+          {
+            "en": "The longest early comment in at-Tabari comes from Ibn Zayd, and he builds it out of other verses. He recited this passage from 78:31 down to our verse. Then he recited 6:160, whoever brings a good deed has ten like it, and then 2:261, the grain that grows seven ears with a hundred grains in each. They did one deed for Him, he said, and He repaid them with ten. What the commentators say about those two verses is told in the reflections on 6:160 and 2:261.",
+            "bn": "তাবারীর তাফসীরে এ আয়াতের সবচেয়ে লম্বা প্রাচীন ব্যাখ্যাটি ইবন যায়দের, আর তিনি তা গড়েন অন্য আয়াত দিয়ে। প্রথমে তিনি ৭৮:৩১ থেকে এ আয়াত পর্যন্ত পড়লেন। তারপর পড়লেন ৬:১৬০, যে একটি নেকি নিয়ে আসবে তার জন্য আছে তার মতো দশটি। এরপর ২:২৬১, সেই শস্যদানা, যা থেকে সাতটি শীষ গজায় আর প্রতি শীষে থাকে একশ দানা। তিনি বললেন, তারা তাঁর জন্য করেছিল একটি আমল, তিনি প্রতিদান দিলেন দশটির। ওই দুই আয়াত নিয়ে তাফসীরকারদের কথা আছে ৬:১৬০ ও ২:২৬১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Then he turns to the part they never did. All of this was a gift, he says, and not deeds of theirs to be counted; yet He repaid them for it until it was as if they had done it for Him. They did ten and He gave them a hundred. They did a hundred and He gave them a thousand. The first part is the deed, and all the rest is gift. Then Allah counted that too, as though they had worked for it, and repaid them as He repaid what they had really done.",
+            "bn": "এরপর তিনি আসেন সেই অংশে, যা তারা কখনো করেইনি। তাঁর কথায়, এর সবটাই ছিল দান, তাদের এমন কোনো আমল নয় যা গোনা যায়। তবু তিনি এর প্রতিদান দিলেন এমনভাবে, যেন তারা তাঁর জন্য কাজটা করেছে। তারা করল দশটি, তিনি দিলেন একশ। তারা করল একশ, তিনি দিলেন হাজার। আমল হলো প্রথমটুকু, বাকি সবই দান। তারপর আল্লাহ সেটুকুও হিসাবে ধরলেন, যেন তারা সত্যিই তা করেছে। আর যা তারা সত্যি করেছিল তার মতোই এরও প্রতিদান দিলেন।"
+          },
+          {
+            "en": "Read this way, gift and reckoning are no longer rivals. What the servant never did is entered beside what he did, and he is paid for the whole. Qatada, who takes hisaban as much, arrives at a similar place by a shorter road: for a little work, he says in at-Tabari, Allah repaid them with immense good that has no interruption. The reflection on 11:108 stays with another verse that calls the Garden's reward a gift, never cut off.",
+            "bn": "এভাবে পড়লে দান আর হিসাবের মধ্যে কোনো বিরোধ থাকে না। বান্দা যা করেছে তার পাশে লেখা হয় যা সে করেনি, তারপর পুরোটার প্রতিদান দেওয়া হয়। কাতাদা হিসাবান শব্দের অর্থ নেন প্রচুর, তবু ছোট পথে তিনি পৌঁছান কাছাকাছি জায়গাতেই। তাবারীতে তাঁর কথা: সামান্য আমলের বদলে আল্লাহ তাদের দিলেন বিশাল কল্যাণ, যার কোনো ছেদ নেই। আরেকটি আয়াতও জান্নাতের পুরস্কারকে দান বলে, আর জানায় তা কখনো কেটে দেওয়া হবে না। সেই ওয়াদার কথা আছে ১১:১০৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word Others Did Not Expect",
+          "bn": "যে শব্দের আশা অন্যেরা করেনি"
+        },
+        "p": [
+          {
+            "en": "Both jaza' and hisaba were heard earlier, among the verses on the Fire. 78:26 also opens with jaza'an: jaza'an wifaqa, a recompense that fits. Then 78:27 ends on the same word as our verse: they were not expecting hisaba, a reckoning. Al-Qurtubi explains it there as being held to account for their deeds, and Ibn Kathir says they did not believe in an abode where they would be repaid and reckoned with. None of the commentaries read here draws this link; it is this article's own observation, from the shared wording alone: a word those people ignored closes the description of the righteous people's gift.",
+            "bn": "জাযা আর হিসাবা, দুটি শব্দই আগে শোনা গেছে, জাহান্নামের আয়াতগুলোর মধ্যে। ৭৮:২৬ আয়াতও শুরু হয় জাযাআন দিয়ে: জাযাআও বিফাকা, মানানসই প্রতিফল। এরপর ৭৮:২৭ শেষ হয় ঠিক এ আয়াতের শেষ শব্দে: তারা হিসাবা, অর্থাৎ হিসাবের আশা করত না। কুরতুবী সেখানে এর অর্থ করেন আমলের জন্য জবাবদিহি। ইবন কাসীর বলেন, এমন কোনো ঘর আছে যেখানে তাদের প্রতিফল দেওয়া হবে আর হিসাব নেওয়া হবে, তা তারা বিশ্বাস করত না। এখানে পড়া কোনো তাফসীর দুই জায়গাকে এভাবে মেলায় না। মিলটা এই লেখার নিজের পর্যবেক্ষণ, শুধু একই শব্দ দেখে: তারা যে শব্দকে পাত্তা দেয়নি, তা দিয়েই শেষ হয় মুত্তাকীদের দানের কথা।"
+          },
+          {
+            "en": "The two repayments are not described alike. Beside jaza' in 78:26 stands the word fitting, and Ibn Kathir explains that the punishment accords with their corrupt deeds. Beside jaza' here stands the word gift. This must be said plainly: 78:26 and 78:27 describe the people the surah describes, by their own denial, and license nothing against any living person or community. The contrast is not a tool for deciding who belongs on which side. Each person's end is with Allah, and the reader's own account is still open.",
+            "bn": "দুই প্রতিফলের বর্ণনা এক রকম নয়। ৭৮:২৬ আয়াতে জাযার পাশে আছে মানানসই শব্দটি। ইবন কাসীর বোঝান, সেই শাস্তি তাদের নষ্ট আমলের সঙ্গে মিলিয়ে। আর এখানে জাযার পাশে আছে দান। একটা কথা পরিষ্কার বলা দরকার। ৭৮:২৬ ও ৭৮:২৭ আয়াত তাদেরই কথা বলে, সূরা যাদের বর্ণনা দিয়েছে তাদের নিজেদের অস্বীকার দিয়ে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াতগুলো কিছুরই অনুমতি দেয় না। কে কোন দলে, তা ঠিক করার হাতিয়ারও এ তুলনা নয়। প্রত্যেকের পরিণতি আল্লাহর কাছে, আর পাঠকের নিজের আমলনামা এখনো খোলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Gift It Is",
+          "bn": "দানটা কার"
+        },
+        "p": [
+          {
+            "en": "Between reward and gift stand the words min rabbika, from your Lord, and the next verse carries straight on from them: Lord of the heavens and the earth and all between them, the Most Merciful. At-Tabari reads the two verses together, a reward from your Lord, the Lord of the seven heavens and the earth. Readers differed, he reports, over whether rabb in 78:37 follows on from this verse in its ending or starts afresh. He holds both to be sound, and prefers the first because the word stands so near to from your Lord.",
+            "bn": "প্রতিদান আর দানের মাঝখানে আছে মির রব্বিকা, আপনার রবের কাছ থেকে। পরের আয়াত ঠিক এখান থেকেই এগোয়: আকাশমণ্ডলী, পৃথিবী আর এ দুয়ের মাঝের সবকিছুর রব, পরম করুণাময়। তাবারী দুই আয়াত একসঙ্গে পড়েন: আপনার রবের কাছ থেকে প্রতিদান, যিনি সাতটি আসমান ও পৃথিবীর রব। তিনি জানান, ৭৮:৩৭ আয়াতের রব শব্দের শেষ হরকত এ আয়াতের সঙ্গে মিলবে, নাকি কথা নতুন করে শুরু হবে, তা নিয়ে কারীদের মধ্যে পার্থক্য আছে। তাঁর কাছে দুটিই সঠিক। তবে প্রথমটিই তাঁর বেশি পছন্দ, কারণ শব্দটি 'আপনার রবের কাছ থেকে' কথার খুব কাছে।"
+          },
+          {
+            "en": "Al-Qurtubi describes the joined reading in the same way: the Lord of 78:37 describes the Lord named here. This Giver owns the sky, the ground and everything between. He is also the Most Merciful, whose mercy, Ibn Kathir says on 78:37, takes in every thing. On our verse Ibn Kathir had already named where the reward comes from: Allah gave it to them by His favour, His kindness, His goodness and His mercy.",
+            "bn": "মিলিয়ে পড়ার কথাটা কুরতুবীও এভাবেই বোঝান: এখানে যে রবের কথা এসেছে, ৭৮:৩৭ তাঁরই পরিচয় দেয়। এই দাতা আকাশ, মাটি আর মাঝখানের সবকিছুর মালিক। তিনি পরম করুণাময়ও। ৭৮:৩৭ আয়াতে ইবন কাসীর বলেন, তাঁর রহমত সবকিছু জুড়ে আছে। আর এ আয়াতে তিনি আগেই জানিয়ে দিয়েছেন পুরস্কারটা কোথা থেকে এল: আল্লাহ তাদের তা দিয়েছেন নিজের ফযলে, অনুগ্রহে, ইহসানে আর রহমতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Working for Something Given",
+          "bn": "যা দান, তার জন্যই আমল"
+        },
+        "p": [
+          {
+            "en": "What can a person do with a verse that calls the same Garden a reward and a gift? One use is against despair. A deed that looks too small is not repaid at its own size. Ma'arif al-Qur'an adds that the gift will be in keeping with a person's sincerity, and recalls the hadith in which a little spent by a Companion outweighs a mountain spent by others; its wording is in the reflection on 57:10. So the thing to guard is the sincerity inside a deed, more than how large it looks.",
+            "bn": "যে আয়াত একই জান্নাতকে প্রতিদান বলে, আবার দানও বলে, তা নিয়ে মানুষ কী করবে? প্রথমত, হতাশা থেকে বাঁচবে। যে আমল দেখতে খুব ছোট, তার প্রতিদান ওই ছোট মাপে আসে না। মাআরিফুল কুরআন যোগ করে, দান হবে মানুষের ইখলাস অনুযায়ী। এ প্রসঙ্গে সে এক হাদিস মনে করিয়ে দেয়, যেখানে এক সাহাবীর সামান্য খরচ অন্যদের পাহাড় পরিমাণ খরচের চেয়ে ভারী। হাদিসটির শব্দ আছে ৫৭:১০ আয়াতের আলোচনায়। তাই আমল কত বড় দেখায় তার চেয়ে বেশি আগলে রাখার জিনিস হলো ভেতরের ইখলাস।"
+          },
+          {
+            "en": "The other use is against pride. If as-Sa'di is right that even the ability to do good was given, then someone who has prayed, or fed a guest, or forgiven a hurt has a reason to give thanks, not a bill to present. And the phrase Ibn Kathir finds inside this word can be said today: hasbiyallah, Allah is enough for me. Do the next good deed carefully, because it is counted. Then ask for the Garden the way people ask for a gift, from the Lord who gives more than was worked for.",
+            "bn": "দ্বিতীয়ত, অহংকার থেকে বাঁচবে। সা'দীর কথামতো নেক কাজের সামর্থ্যটাও যদি আল্লাহরই দেওয়া হয়, তাহলে যে নামায পড়ল, মেহমানকে খাওয়াল বা কারও দেওয়া কষ্ট মাফ করে দিল, তার শোকর করার কারণ আছে, পাওনা দাবি করার নয়। আর ইবন কাসীর এ শব্দের ভেতরে যে কথাটি খুঁজে পান, তা আজই বলা যায়: হাসবিয়াল্লাহ, আল্লাহই আমার জন্য যথেষ্ট। পরের নেক কাজটা যত্ন করে করুন, কারণ তা গোনা হচ্ছে। তারপর জান্নাত চান যেভাবে মানুষ উপহার চায়, সেই রবের কাছে, যিনি আমলের চেয়ে অনেক বেশি দেন।"
+          }
+        ]
+      }
+    ]
+  },
   "78:38": {
     "sections": [
       {
