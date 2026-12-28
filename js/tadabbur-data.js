@@ -69723,6 +69723,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "This fire is described as reaching the hearts, so do not stop at guarding tongue and hand: clear your heart of contempt and of trust in wealth while you can.",
     "lessonBn": "এ আগুন হৃদয় পর্যন্ত পৌঁছায় বলে বর্ণিত। তাই শুধু জিহ্বা আর হাত সামলে থেমে যাবেন না। সময় থাকতে হৃদয় থেকে তাচ্ছিল্য আর সম্পদের উপর ভরসা সরিয়ে ফেলুন।"
+  },
+  "37:4": {
+    "reflectionEn": "Allah has sworn three oaths by the angels at their service, and then comes what He swore for: your God is One. He had no need to swear. He could have said it plainly, and it would have been just as true. The oath is for the one who hears it. And the witnesses He named are servants who do not disobey Him for the blink of an eye. I say that He is One without hesitating. Yet my love runs to several places, my fear to several more, and my hope follows whoever seems able to help me today. The word your will not let me listen from the side. If my God is One, who else has been receiving what belongs to Him?",
+    "reflectionBn": "ইবাদতে রত ফেরেশতাদের নামে তিনটি শপথ হলো। তারপর এল সেই কথা, যার জন্য এত শপথ: তোমাদের ইলাহ একজনই। শপথের কোনো দরকার তাঁর ছিল না। সোজাসুজি বললেও কথাটা সমান সত্য থাকত। শপথ করা হয়েছে শ্রোতার জন্য। আর সাক্ষী হিসেবে যাদের নাম নিলেন, তারা এক পলকের জন্যও তাঁর অবাধ্য হয় না। তিনি এক, এ কথা আমি নির্দ্বিধায় বলি। অথচ আমার ভালোবাসা ছোটে নানা দিকে, ভয় আরও নানা দিকে, আর আশা ঘোরে তার পেছনে, আজ যাকে কাজে লাগবে মনে হয়। 'তোমাদের' শব্দটা আমাকে পাশে দাঁড়িয়ে শুনতে দেয় না। আমার ইলাহ যদি একজনই হন, তবে তাঁর পাওনা আমি আর কাকে দিয়ে আসছি?",
+    "pointsEn": [
+      "When I say that God is One, which part of my day would show it to someone who could not hear me?",
+      "What do I love, fear or hope for in a way that leaves Allah in second place?",
+      "When two voices ask for my obedience at the same time, whose do I usually follow first?",
+      "Allah swore an oath for the sake of those who hear Him. How closely do I listen when His words are recited?",
+      "Which act of worship could I do this week that nobody but Him would know about?"
+    ],
+    "pointsBn": [
+      "আমি বলি আল্লাহ এক। যে আমার কথা শুনতে পায় না, সে আমার দিনের কোন অংশ দেখে তা বুঝতে পারবে?",
+      "কোন জিনিসকে আমি এমনভাবে ভালোবাসি, ভয় করি বা তার আশায় থাকি যে আল্লাহ দ্বিতীয় স্থানে চলে যান?",
+      "একই সময়ে দুই দিক থেকে আনুগত্যের ডাক এলে আমি সাধারণত কার কথা আগে শুনি?",
+      "যারা শোনে তাদের জন্যই আল্লাহ শপথ করেছেন। তাঁর কালাম তিলাওয়াত হলে আমি কতটা মন দিয়ে শুনি?",
+      "এ সপ্তাহে কোন ইবাদতটা করতে পারি, যার কথা তিনি ছাড়া আর কেউ জানবে না?"
+    ],
+    "lessonEn": "Your God is One, and He swore to it for your sake. Let your love, fear, hope and obedience all go to the One you already say you worship.",
+    "lessonBn": "আপনার ইলাহ একজনই, আর আপনার ভালোর জন্যই তিনি এ কথায় শপথ করেছেন। মুখে যাঁর ইবাদতের কথা বলেন, আপনার ভালোবাসা, ভয়, আশা ও আনুগত্যও শুধু তাঁরই হোক।"
   }
 };
 

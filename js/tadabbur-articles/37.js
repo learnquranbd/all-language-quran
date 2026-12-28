@@ -331,6 +331,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Sentence Three Oaths Serve",
+          "bn": "যে বাক্যের জন্য তিনটি শপথ"
+        },
+        "p": [
+          {
+            "en": "Inna ilahakum la-wahid: indeed your God is One. The verse is three words in Arabic, and the surah has been moving towards it since its first line. It has sworn by those ranged in rows (37:1), those who drive (37:2) and those who recite a reminder (37:3), whom most commentators take to be angels. Each time the listener is left waiting to hear what the oath is for. Here it is. Al-Qurtubi calls this sentence the jawab al-qasam, the answer of the oath.",
+            "bn": "ইন্না ইলাহাকুম লা-ওয়াহিদ: নিশ্চয়ই তোমাদের ইলাহ একজন। আরবিতে আয়াতটি তিনটি শব্দের। প্রথম লাইন থেকেই সূরা এ কথার দিকে এগোচ্ছিল। শপথ হয়েছে তাদের নামে, যারা কাতারবন্দী (৩৭:১), যারা তাড়িয়ে নেয় (৩৭:২), যারা জিকির পাঠ করে (৩৭:৩)। বেশির ভাগ তাফসীরকার এদের ফেরেশতা বলেই ধরেন। প্রতিবার শ্রোতা অপেক্ষায় থাকে, শপথটা কীসের জন্য? উত্তর এল এখানে। কুরতুবী এ বাক্যকে বলেন জাওয়াবুল কাসাম, অর্থাৎ শপথের জবাব।"
+          },
+          {
+            "en": "Al-Baghawi agrees that this is where the oath falls. Then, under the words it is said, he records another way of hearing it. Something is left unspoken, and the sense is: by the Lord of those ranged in rows, of those who drive and of those who recite. Al-Qurtubi passes on a remark from Ibn al-Anbari that helps a reciter: this is a good place to pause. The next verse opens out what One means, and the reflection on 37:5 follows it there. This page stays with the three words themselves.",
+            "bn": "শপথ যে এখানে এসেই পড়েছে, বাগাভীও তা বলেন। এরপর 'বলা হয়' কথাটি দিয়ে তিনি আরেকটি ব্যাখ্যা আনেন। সেই মতে একটা শব্দ উহ্য আছে, আর অর্থ দাঁড়ায়: কাতারবন্দীদের, তাড়িয়ে নেওয়াদের ও পাঠকারীদের রবের শপথ। তিলাওয়াতকারীর কাজে লাগে এমন একটি কথা কুরতুবী এনেছেন ইবনুল আনবারী থেকে: এখানে থামা সুন্দর। এক বলতে কী বোঝায়, পরের আয়াত তা খুলে বলে, আর ৩৭:৫-এর আলোচনা সেদিকেই গেছে। এ পাতা থাকছে এই তিনটি শব্দ নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answering a Makkan Objection",
+          "bn": "মক্কার এক আপত্তির জবাবে"
+        },
+        "p": [
+          {
+            "en": "What called for the oath? Al-Qurtubi, bringing Muqatil's report, gives a setting. The disbelievers in Makkah had said: has he made the gods one god? And how could a single god be enough for all this creation? The text goes on: so Allah swore by these, to honour them, and the verse came down. It does not mark where Muqatil's words end. Al-Baghawi tells it more briefly and names no one as his source: the disbelievers of Makkah asked whether he had made the gods one god, and Allah swore by these that your God is One.",
+            "bn": "এ শপথ এল কেন? মুকাতিলের বর্ণনা এনে কুরতুবী একটি প্রেক্ষাপট দেন। মক্কার কাফেররা বলেছিল: সে কি সব উপাস্যকে এক উপাস্য বানিয়ে ফেলল? এত সৃষ্টির জন্য একজন উপাস্যে কুলাবে কীভাবে? এরপর লেখা আছে: তখন আল্লাহ এদের নামে শপথ করলেন, এদের সম্মান জানাতে, আর আয়াতটি নাযিল হলো। মুকাতিলের কথা ঠিক কোথায় শেষ, তা সেখানে চিহ্নিত নেই। বাগাভী ঘটনাটা আরও সংক্ষেপে বলেন, কার কাছ থেকে পেয়েছেন তা বলেন না। মক্কার কাফেররা জিজ্ঞেস করেছিল, সে কি সব উপাস্যকে এক বানিয়ে ফেলল? জবাবে আল্লাহ এদের নামে শপথ করে বললেন, তোমাদের ইলাহ একজনই।"
+          },
+          {
+            "en": "Neither commentator gives a chain, so this stands as their report of the setting, not as an established occasion. The objection itself is quoted in the Qur'an at 38:5, and the reflection there looks at what those men found so strange. Beside their two questions, the reply is strikingly short. It does not take the questions up one by one. It says that God is One and puts an oath behind the statement. The report concerns what those people said in their own day, and it licenses nothing against any living person or community.",
+            "bn": "দুজনের কেউই সনদ দেননি, তাই একে তাঁদের বর্ণনা করা প্রেক্ষাপট হিসেবেই রাখতে হয়, প্রমাণিত শানে নুযূল হিসেবে নয়। আপত্তিটা অবশ্য কুরআনেই উদ্ধৃত আছে ৩৮:৫ আয়াতে। কথাটা তাদের কাছে এত অদ্ভুত লেগেছিল কেন, সেখানকার আলোচনায় তা আছে। তাদের দুই প্রশ্নের পাশে জবাবটা আশ্চর্য রকম ছোট। প্রশ্ন ধরে ধরে উত্তর দেওয়া হয়নি। বলা হয়েছে ইলাহ একজন, আর কথাটার পেছনে রাখা হয়েছে শপথ। বর্ণনাটি সেই যুগের ওই লোকদের কথা নিয়ে। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Your God, O People",
+          "bn": "হে মানুষ, তোমাদের ইলাহ"
+        },
+        "p": [
+          {
+            "en": "The report is about Makkah, but two of the commentators open the word your much wider. At-Tabari explains the verse as speech to people at large: the one you worship, who is owed worship from you, O people, and sincere obedience to Him, is One, with no second and no partner. The Muyassar uses the same address: the one you worship, O people, is One and has no partner.",
+            "bn": "বর্ণনাটি মক্কার, কিন্তু 'তোমাদের' শব্দটাকে দুই তাফসীরকার অনেক বড় করে শোনেন। তাবারীর ব্যাখ্যায় কথাটা বলা হচ্ছে সব মানুষকে: হে মানুষ, তোমাদের মাবুদ, যিনি তোমাদের ইবাদত ও একনিষ্ঠ আনুগত্যের হকদার, তিনি এক। তাঁর দ্বিতীয় কেউ নেই, শরিকও নেই। মুয়াসসারের সম্বোধনও একই: হে মানুষ, তোমাদের মাবুদ এক, তাঁর কোনো শরিক নেই।"
+          },
+          {
+            "en": "At-Tabari then turns the statement into an instruction: so make your worship sincere, single Him out for obedience, and set up no partner for Him in it. He draws much the same command from 16:22, and his gloss on the word ilah is told there. What is particular here is the oath. His paraphrase repeats it, by those ranged in rows, before it says that the one you worship is One, so the command that follows rests on something sworn. Three words that inform become something to do. How wahid itself has been explained is told at 2:163.",
+            "bn": "এরপর খবরটাকে তাবারী নির্দেশে বদলে দেন: তাই ইবাদত খাঁটি করো, আনুগত্য শুধু তাঁকেই দাও, তাতে তাঁর কোনো শরিক বানিয়ো না। ১৬:২২ থেকেও তিনি প্রায় একই নির্দেশ বের করেন, আর ইলাহ শব্দের যে অর্থ তিনি করেন, তা আছে সেখানকার আলোচনায়। এখানে আলাদা যা, তা হলো শপথ। নিজের ব্যাখ্যায় তিনি আগে কাতারবন্দীদের শপথটা আবার আনেন, তারপর বলেন তোমাদের মাবুদ এক। তাই পরের নির্দেশটা দাঁড়ায় শপথ করে বলা এক কথার উপর। যে তিনটি শব্দ খবর দিচ্ছিল, তা-ই হয়ে গেল করণীয়। ওয়াহিদ শব্দের ব্যাখ্যাগুলো আছে ২:১৬৩-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never for a Blink",
+          "bn": "এক পলকের জন্যও নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ties the verse back to the ones sworn by. Because the angels are devoted to their Lord, busy worshipping in His service, and do not disobey Him for the blink of an eye, He swore by them to His own divinity. The truth sworn to is that worship is owed to One. The beings named in the oath are those whose worship already goes to One, without a break.",
+            "bn": "সা'দী আয়াতটিকে জুড়ে দেন যাদের নামে শপথ, তাদের সঙ্গে। ফেরেশতারা তাদের রবের প্রতি নিবেদিত, তাঁর খেদমতে ইবাদতে মগ্ন, এক পলকের জন্যও তাঁর নাফরমানি করে না। সে কারণেই আল্লাহ নিজের উলুহিয়্যাতের কথায় তাদের নামে শপথ করলেন। শপথ করে যে সত্যটা বলা হচ্ছে, তা হলো ইবাদতের হক একজনের। আর যাদের নাম নেওয়া হলো, তাদের ইবাদত আগে থেকেই সেই একজনের দিকে, কোনো ছেদ ছাড়া।"
+          },
+          {
+            "en": "Then he says what the sentence asks of us. Allah has no partner in divinity, so make love, fear and hope purely His, along with every other kind of worship. Look at where that list begins. Its first three items are movements of the heart, which nobody else can see. A person may bow to no idol and still find that what he loves most, dreads most and counts on most lies somewhere else. That last remark is ours, but it follows the line as-Sa'di draws from the word One to the inside of a person.",
+            "bn": "এরপর তিনি বলেন, বাক্যটা আমাদের কাছে কী চায়। উলুহিয়্যাতে আল্লাহর কোনো শরিক নেই। তাই ভালোবাসা, ভয় ও আশা খাঁটি করে তাঁকেই দাও, সব রকম ইবাদতও। তালিকাটা কোথা থেকে শুরু, খেয়াল করুন। প্রথম তিনটিই অন্তরের আমল, বাইরের কেউ তা দেখে না। কোনো মূর্তির সামনে মাথা না নুইয়েও কেউ টের পেতে পারে, তার সবচেয়ে বড় ভালোবাসা, সবচেয়ে বড় ভয় আর সবচেয়ে বড় ভরসা অন্য কোথাও পড়ে আছে। শেষ কথাটা আমাদের। তবে 'তোমাদের ইলাহ একজন', এ কথা থেকে মানুষের ভেতর পর্যন্ত যে রেখা সা'দী টেনেছেন, কথাটা সেই রেখা ধরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Does Allah Need an Oath?",
+          "bn": "আল্লাহর কি শপথ লাগে?"
+        },
+        "p": [
+          {
+            "en": "A careful reader may stop here. Allah depends on no one, so why should He strengthen His word with an oath to make someone believe it? Ma'arif al-Qur'an raises exactly this question under our verse, and answers it from Abu al-Qasim al-Qushayri. Allah has no need to swear before anyone. It was compassion for His servants that called for it, in the hope that, hearing the truth sworn to, they would lean towards accepting it and save themselves from punishment. The need is on the hearer's side.",
+            "bn": "মন দিয়ে পড়লে এখানে একটা প্রশ্ন জাগে। আল্লাহ তো কারও মুখাপেক্ষী নন। কাউকে বিশ্বাস করাতে নিজের কথায় তিনি শপথের জোর দেবেন কেন? মাআরিফুল কুরআন এ আয়াতের নিচেই প্রশ্নটা তোলে, আর জবাব দেয় আবুল কাসিম কুশাইরীর কথা দিয়ে। কারও সামনে শপথ করার কোনো দরকার আল্লাহর নেই। বান্দাদের প্রতি মমতা থেকেই এ শপথ। আশা এই যে, শপথ করে বলা সত্যটা শুনে তারা তা মেনে নেওয়ার দিকে ঝুঁকবে, আর শাস্তি থেকে বাঁচবে। দরকারটা শ্রোতার।"
+          },
+          {
+            "en": "It adds a story, without saying where it comes from. A bedouin heard 51:22 and 51:23, where Allah swears by the Lord of the heaven and the earth that what people are promised is true, and he asked who had vexed the Almighty so far that He swore an oath. Ma'arif brings the story back to the same point, divine compassion. Something similar can be said of our verse. That God is One should have needed no oath. One was given all the same, because there were listeners who had not accepted it.",
+            "bn": "এরপর আসে একটি ঘটনা, কোথা থেকে নেওয়া তা বলা নেই। ৫১:২২ ও ৫১:২৩ আয়াতে আল্লাহ আসমান ও যমীনের রবের শপথ করে বলেন, মানুষকে যা ওয়াদা করা হয়েছে তা সত্য। এক বেদুইন তা শুনে জিজ্ঞেস করল, মহান আল্লাহকে কে এতটা বিরক্ত করল যে তাঁকে শপথ করতে হলো? মাআরিফুল কুরআন ঘটনাটাকে সেই একই কথায় ফিরিয়ে আনে: আল্লাহর মমতা। আমাদের আয়াত নিয়েও প্রায় একই কথা বলা চলে। ইলাহ একজন, এ কথায় তো শপথ লাগার কথাই নয়। তবু শপথ এল, কারণ এমন শ্রোতা ছিল যারা তখনো কথাটা মেনে নেয়নি।"
+          },
+          {
+            "en": "Ma'arif gives another reason, taken from the way people settle a dispute. A claim is backed by a witness, and where there is no witness, by an oath. Allah chose to speak to people in this manner they already know. Sometimes He uses the word for witness, as in 3:18, where Allah bears witness that there is no god but He. Sometimes He uses an oath, as in 10:53: yes, by my Lord, it is true. We may add that 3:18 testifies to the very truth sworn to here, and that it too names the angels.",
+            "bn": "মাআরিফুল কুরআন আরেকটি কারণ দেয়, মানুষের বিবাদ মেটানোর রীতি থেকে। দাবির পক্ষে সাক্ষী আনা হয়, সাক্ষী না থাকলে শপথ। মানুষের এই চেনা রীতিতেই আল্লাহ তাদের সঙ্গে কথা বলেছেন। কখনো এনেছেন সাক্ষ্যের শব্দ, যেমন ৩:১৮ আয়াতে আল্লাহ সাক্ষ্য দেন যে তিনি ছাড়া কোনো ইলাহ নেই। কখনো এনেছেন শপথ, যেমন ১০:৫৩ আয়াতে: হ্যাঁ, আমার রবের শপথ, তা সত্য। এর সঙ্গে আমরা একটা কথা যোগ করতে পারি। এখানে যে সত্যের উপর শপথ, ৩:১৮ আয়াতের সাক্ষ্যও ঠিক সেই সত্যের, আর সেখানেও ফেরেশতাদের নাম আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sworn by Those Beneath Him",
+          "bn": "তাঁর চেয়ে নিচের কারও নামে"
+        },
+        "p": [
+          {
+            "en": "The next question comes just as naturally. People usually swear by someone greater than themselves, and the angels are creatures, beneath their Lord in every way. Why swear by them? Ma'arif answers first that nothing is greater than Allah, nor can be, so His oath cannot work the way ours does. Sometimes He swears by Himself, sometimes by His acts, sometimes by things He made. Most such oaths, it says, citing Ibn al-Qayyim, are by created things, and these lead back to Him, because they are a means of knowing Him.",
+            "bn": "পরের প্রশ্নটাও সহজেই আসে। মানুষ সাধারণত নিজের চেয়ে বড় কারও নামে শপথ করে। অথচ ফেরেশতারা সৃষ্টি, সব দিক থেকেই তাদের রবের নিচে। তাহলে তাদের নামে শপথ কেন? মাআরিফুল কুরআনের প্রথম জবাব: আল্লাহর চেয়ে বড় কেউ নেই, হতেও পারে না। কাজেই তাঁর শপথ আমাদের শপথের মতো হওয়ার উপায় নেই। কখনো তিনি শপথ করেন নিজের নামে, কখনো নিজের কাজের, কখনো নিজের সৃষ্টির। ইবনুল কাইয়্যিমের বরাতে সেখানে বলা হয়েছে, এমন শপথের বেশির ভাগই সৃষ্টির নামে, আর তা ফিরে যায় তাঁরই দিকে, কারণ সৃষ্টি তাঁকে চেনার উপায়।"
+          },
+          {
+            "en": "It then lists what such an oath can do. It may show the worth of the thing named, or the good that people draw from it, or the power that made it. Which of these fits here? Al-Qurtubi, bringing Muqatil's report, has already given one answer: Allah swore by these to honour them. The reflection on 37:3 gathers further answers to the same question.",
+            "bn": "এমন শপথে কী কী উদ্দেশ্য থাকতে পারে, এরপর তার তালিকা আসে। যার নামে শপথ, কখনো তার মর্যাদা দেখানো হয়। কখনো দেখানো হয় মানুষ তা থেকে কী উপকার পায়, কখনো তার স্রষ্টার কুদরত। এখানে কোনটা খাটে? মুকাতিলের বর্ণনা আনতে গিয়ে কুরতুবী একটা জবাব আগেই দিয়েছেন: আল্লাহ এদের নামে শপথ করেছেন এদের সম্মান জানাতে। একই প্রশ্নের আরও জবাব আছে ৩৭:৩-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Servants Who Settle the Claim",
+          "bn": "দাবির ফয়সালা করে বান্দারাই"
+        },
+        "p": [
+          {
+            "en": "Ma'arif makes one more point, and it fits this verse closely. In most cases, it says, the thing sworn by helps to prove the thing sworn to, and a little thought brings this out wherever it occurs. Here the thing sworn to is that God is One, and the ones sworn by are His servants. How their servitude answers the Makkan claim that the angels are daughters of Allah is told at 37:3. It is enough here to keep the tie Ma'arif names: servants, and their Master.",
+            "bn": "মাআরিফুল কুরআন আরও একটি কথা বলে, যা এ আয়াতের সঙ্গে খুব মেলে। যার নামে শপথ, বেশির ভাগ ক্ষেত্রে সে নিজেই শপথের কথাটা প্রমাণে সাহায্য করে, আর যেখানেই এমন হয়, একটু ভাবলেই তা ধরা পড়ে। এখানে শপথের কথাটা হলো ইলাহ একজন, আর যাদের নামে শপথ, তারা তাঁরই বান্দা। ফেরেশতারা আল্লাহর কন্যা, মক্কার এ দাবির জবাব তাদের দাসত্ব কীভাবে দেয়, তা আছে ৩৭:৩-এর আলোচনায়। এখানে শুধু সেই সম্পর্কটা মনে রাখাই যথেষ্ট, মাআরিফুল কুরআন যার কথা বলে: একদিকে বান্দা, অন্যদিকে তাদের মালিক।"
+          },
+          {
+            "en": "So the oaths carry more than emphasis. Ma'arif says that the qualities named in them, considered even a little, turn out to be first proofs of Allah's oneness, and that the six verses which follow supply a standing proof. Our verse sits between the two. Behind it are servants at their work; ahead of it are the heavens, the earth and their Lord. The claim about daughters is taken up directly much later in the surah, from 37:149 onward, and it is left to that place.",
+            "bn": "কাজেই শপথগুলো শুধু জোর দেওয়ার জন্য নয়। মাআরিফুল কুরআনের কথায়, এগুলোতে ফেরেশতাদের যে গুণ এসেছে, তা নিয়ে সামান্য ভাবলেও তাওহীদের প্রাথমিক প্রমাণ পাওয়া যায়। আর পরের ছয়টি আয়াতে আসে এক স্থায়ী প্রমাণ। আমাদের আয়াত এই দুইয়ের মাঝখানে। পেছনে নিজেদের কাজে রত বান্দারা, সামনে আসমান, যমীন আর তাদের রব। কন্যার দাবিটা সরাসরি ধরা হয়েছে সূরার অনেক পরে, ৩৭:১৪৯ থেকে। সে আলোচনা সেখানেই থাক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His to Swear, Not Ours",
+          "bn": "এমন শপথ তাঁর, আমাদের নয়"
+        },
+        "p": [
+          {
+            "en": "If Allah swears by angels, may we? Ma'arif asks this third, and answers with words of al-Hasan al-Basri that it takes from Ibn Abi Hatim by way of Tafsir Mazhari. Allah swears by whatever He wills of His creation, but nobody else may swear by anything except Allah. To argue from what He does to what we may do, it says, is to measure oneself against Him, and that is wrong. The Prophet's ﷺ instruction to swear by Allah or stay silent is quoted at 9:62.",
+            "bn": "আল্লাহ ফেরেশতাদের নামে শপথ করলে আমরাও কি করতে পারি? মাআরিফুল কুরআনের তৃতীয় প্রশ্ন এটাই। জবাবে আসে হাসান বসরীর কথা, তাফসীরে মাযহারীর মাধ্যমে ইবন আবী হাতিম থেকে নেওয়া। আল্লাহ তাঁর সৃষ্টির যার নামে ইচ্ছা শপথ করেন, কিন্তু আল্লাহ ছাড়া আর কিছুর নামে শপথ করা অন্য কারও জন্য চলে না। তিনি যা করেন তা দেখিয়ে নিজের জন্য অনুমতি বের করা মানে নিজেকে তাঁর সঙ্গে মাপা, আর সেটা ভুল। শপথ করলে আল্লাহর নামে, নইলে চুপ থাকা, নবী ﷺ-এর এ নির্দেশ উদ্ধৃত আছে ৯:৬২-এর আলোচনায়।"
+          },
+          {
+            "en": "That is the answer Ma'arif relays, and this page adds no ruling to it. Its sense sits close to the verse. We swear by what we hold to be great, so keeping our oaths for Allah is a small, daily way of saying what these three words say. It is a guard for one's own tongue, and no measure for judging another person's faith. As for narrations, none of the commentaries read here attaches a hadith to this verse itself. Those that Ibn Kathir brings nearby concern the rows of the first oath and the reciting of the surah in prayer, and they are told at 37:1.",
+            "bn": "এটুকু মাআরিফুল কুরআনের আনা জবাব, এ পাতা এতে নিজের কোনো হুকুম যোগ করছে না। তবে কথাটার মর্ম এ আয়াতের খুব কাছের। আমরা যাকে বড় মনে করি, তার নামেই শপথ করি। তাই শপথটুকু শুধু আল্লাহর জন্য রেখে দেওয়া মানে এই তিনটি শব্দের কথাটাই রোজকার জীবনে ছোট একটা আমলে বলা। এ হলো নিজের জিভের পাহারা, অন্যের ঈমান মাপার কাঠি নয়। আর হাদীসের কথা বললে, এখানে পড়া কোনো তাফসীর ঠিক এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি। ইবন কাসীর কাছাকাছি যেগুলো এনেছেন, সেগুলো প্রথম শপথের কাতার আর নামাজে এ সূরা পড়া নিয়ে। সেসব আছে ৩৭:১-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where One Becomes a Practice",
+          "bn": "এক মানা যেখানে আমল হয়"
+        },
+        "p": [
+          {
+            "en": "The three oaths describe their witnesses by what they do: they stand in rows, they drive, they recite. Then Allah names what all of it supports. A life can give the same kind of support. The prayer offered when no one is watching, the help asked of Him before it is asked of anyone else, the wrong left alone because He forbade it: each is a small act, and each agrees with the verse that the One we worship is One.",
+            "bn": "তিনটি শপথে সাক্ষীদের পরিচয় এসেছে তাদের কাজ দিয়ে: তারা কাতারে দাঁড়ায়, তাড়িয়ে নেয়, পাঠ করে। তারপর আল্লাহ বলে দেন, এ সবকিছু কোন কথার পক্ষে। মানুষের জীবনও এভাবে পক্ষে দাঁড়াতে পারে। কেউ দেখছে না, তখনো পড়া নামাজ। কারও কাছে চাওয়ার আগে তাঁর কাছে চাওয়া। তিনি নিষেধ করেছেন বলে একটা অন্যায় ছেড়ে দেওয়া। প্রতিটিই ছোট আমল, আর প্রতিটিই আয়াতের সঙ্গে সুর মিলিয়ে বলে, আমরা যাঁর ইবাদত করি তিনি একজনই।"
+          }
+        ]
+      }
+    ]
+  },
   "37:5": {
     "sections": [
       {
