@@ -71403,6 +71403,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep at the work Allah has asked of you while others laugh, and do not mock them back. The prophet's warning rested on what Allah had told him; it is no licence for us.",
     "lessonBn": "আল্লাহ যে কাজ চেয়েছেন, লোকে হাসলেও তা চালিয়ে যান, পাল্টা ঠাট্টা করবেন না। নবীর সতর্কবাণীর ভিত্তি ছিল আল্লাহর জানানো খবর। আমাদের জন্য তা ঠাট্টার অনুমতি নয়।"
+  },
+  "15:2": {
+    "reflectionEn": "A time is coming when people who turned Allah's guidance away will wish for one thing: that they had surrendered to Him while they could. The verse names no lost money and no lost fame. They will want what a believer may be carrying right now without noticing. Allah lets us hear that wish early, while it can still be granted. So this verse is no chance to look at someone else and guess how they will end; that knowledge was given to nobody. It is a chance to look at my own hands. If faith is in them, who put it there, and when did I last thank Him? And if I have been putting off my return, what am I waiting for?",
+    "reflectionBn": "এমন এক সময় আসছে, যখন আল্লাহর হিদায়াত ফিরিয়ে দেওয়া মানুষগুলো একটা জিনিসই চাইবে: সময় থাকতে যদি তাঁর কাছে নিজেকে সঁপে দিত। আয়াতে হারানো টাকার কথা নেই, নামডাকের কথাও নেই। তারা চাইবে সেই জিনিস, যা একজন মুমিন হয়তো এই মুহূর্তে নিজের অজান্তেই বয়ে বেড়াচ্ছে। আল্লাহ সেই আকাঙ্ক্ষার কথা আমাদের আগেভাগে শুনিয়ে দিচ্ছেন, যখন তা এখনো পূরণ হতে পারে। তাই এ আয়াত অন্যের দিকে তাকিয়ে তার শেষ পরিণতি আন্দাজ করার সুযোগ নয়। সে জ্ঞান কাউকেই দেওয়া হয়নি। এ বরং নিজের হাতের দিকে তাকানোর সুযোগ। সেখানে যদি ঈমান থাকে, কে তা দিলেন? শেষ কবে তাঁর শোকর করেছি? আর যদি ফিরে আসাটা কেবল পিছিয়েই দিতে থাকি, তবে আমি কীসের অপেক্ষায় আছি?",
+    "pointsEn": [
+      "When did I last thank Allah for my faith itself, and not only for health, income or family?",
+      "If I knew my time to turn back would close tonight, what would I wish I had already done?",
+      "Is there a good step I keep calling 'later', as if later had been promised to me?",
+      "When I think of someone who does not share my faith, do I feel hope and concern for them, or a quiet satisfaction?",
+      "What am I doing this week to protect the faith I hope to die with?"
+    ],
+    "pointsBn": [
+      "স্বাস্থ্য, রোজগার বা পরিবারের জন্য তো শোকর করি। শুধু ঈমানটুকুর জন্য আল্লাহর শোকর শেষ কবে করেছি?",
+      "যদি জানতাম আজ রাতেই ফিরে আসার সুযোগ শেষ, তাহলে কোন কাজটা আগেই করে রাখিনি বলে আফসোস হতো?",
+      "এমন কোন ভালো কাজকে আমি বারবার 'পরে' বলে সরিয়ে রাখছি, যেন পরের সময়টা আমাকে দেওয়াই আছে?",
+      "যে আমার ঈমানের সঙ্গী নয়, তার কথা ভাবলে আমার মনে কি আশা আর দরদ জাগে, নাকি চাপা এক আত্মতৃপ্তি?",
+      "যে ঈমান নিয়ে মরতে চাই, তা আগলে রাখতে এ সপ্তাহে আমি কী করছি?"
+    ],
+    "lessonEn": "Thank Allah today for the faith others will one day long for, guard it to the end, and if you have been away, turn back while the door is open.",
+    "lessonBn": "যে ঈমানের জন্য মানুষ একদিন আফসোস করবে, তার জন্য আজই আল্লাহর শোকর করুন, শেষ পর্যন্ত তা আগলে রাখুন। আর দূরে সরে গিয়ে থাকলে দরজা খোলা থাকতেই ফিরে আসুন।"
   }
 };
 

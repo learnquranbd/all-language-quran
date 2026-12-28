@@ -155,6 +155,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Wish Told in Advance",
+          "bn": "আগেই জানিয়ে দেওয়া এক আকাঙ্ক্ষা"
+        },
+        "p": [
+          {
+            "en": "Rubama yawaddu alladhina kafaru law kanu muslimin: perhaps those who disbelieved will wish that they had been Muslims. In seven words the surah lets its reader hear a wish before it is made. The verse before, 15:1, presents a clear Qur'an; the verse after, 15:3, leaves the deniers to eat, enjoy and be kept busy by hope. Each has its own reflection. Between the gift and the long distraction stands this sentence of regret.",
+            "bn": "রুবামা ইয়াওয়াদ্দুল্লাযীনা কাফারূ লাও কানূ মুসলিমীন: হয়তো কাফিররা কামনা করবে, হায়, যদি তারা মুসলিম হতো। মাত্র সাতটি শব্দ। আকাঙ্ক্ষাটা জাগার আগেই সূরা পাঠককে তা শুনিয়ে দিচ্ছে। আগের আয়াত ১৫:১ সামনে এনেছে সুস্পষ্ট কুরআন। পরের আয়াত ১৫:৩ অস্বীকারকারীদের ছেড়ে দেয় খাওয়া, ভোগ আর আশার ব্যস্ততায়। দুটি আয়াতেরই আলাদা লেখা আছে। একদিকে এত বড় দান, অন্যদিকে লম্বা এক ভুলে থাকা। মাঝখানে আফসোসের এই বাক্য।"
+          },
+          {
+            "en": "At-Tabari fills in what the wish leaves unsaid. Those who disbelieved in Allah and denied His oneness, he says, will wish that they had been Muslims fi dar ad-dunya, in the abode of this world. Ibn Kathir reads it alike: they will regret the disbelief they were in, and wish they had been with the Muslims in the worldly life. The wish looks back at a place already left. The commentators go on to ask how often it comes, and when.",
+            "bn": "আকাঙ্ক্ষায় যেটুকু উহ্য, তাবারী তা ভরে দেন। যারা আল্লাহকে অস্বীকার করেছে, তাঁর একত্ব মানেনি, তারা কামনা করবে, যদি দুনিয়ার ঘরে থাকতেই মুসলিম হতো। ইবন কাসীরও এভাবেই পড়েন। যে কুফরিতে তারা ছিল তার জন্য তারা আফসোস করবে, আর চাইবে, দুনিয়ার জীবনে যদি মুসলিমদের সঙ্গে থাকত। যে ঘর ছেড়ে আসা হয়ে গেছে, চাওয়াটা সেই ঘর নিয়ে। তাফসীরকারেরা এরপর জানতে চান, এ আকাঙ্ক্ষা কতবার আসে, আর কখন আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word, Recited Two Ways",
+          "bn": "এক শব্দ, দুই কিরাআত"
+        },
+        "p": [
+          {
+            "en": "The first word is recited in two ways. Al-Qurtubi names Nafi' and 'Asim for rubama, with a light ba', and says the rest read rubbama, with the ba' doubled; al-Baghawi adds Abu Ja'far to the light reading. At-Tabari describes the split by region: most reciters of Madinah and some of the Kufans read it light, most of Kufah and Basrah doubled.",
+            "bn": "প্রথম শব্দটির দুই রকম পাঠ আছে। কুরতুবী জানান, নাফি ও আসিম পড়েন রুবামা, বা হরফটি হালকা করে। বাকিরা পড়েন রুব্বামা, বা-তে তাশদীদ দিয়ে। বাগাভী হালকা পাঠে আবু জা'ফরের নামও যোগ করেন। তাবারী ভাগটা দেখান অঞ্চল ধরে: মদীনার অধিকাংশ কারী ও কুফার কেউ কেউ হালকা পড়েছেন, আর কুফা ও বসরার অধিকাংশ কারী পড়েছেন তাশদীদ দিয়ে।"
+          },
+          {
+            "en": "Nothing in the meaning turns on the choice. Al-Qurtubi and al-Baghawi call the two forms two dialects, and at-Tabari gives his judgement outright: they are two well-known recitations with the same meaning, leading reciters have read with each, and whichever of them a person recites, he is right. The small ma joined to the word is explained in two ways in al-Qurtubi. Either it makes room for a verb to follow, or it means a thing: something they will wish.",
+            "bn": "কোনটি পড়া হলো, তাতে অর্থ বদলায় না। কুরতুবী ও বাগাভী বলেন, এ দুটি দুই আঞ্চলিক রূপ। তাবারী নিজের রায়ও সরাসরি দেন: দুটিই প্রসিদ্ধ কিরাআত, অর্থ একই। বড় বড় কারী দুভাবেই পড়েছেন, তাই যে যেটিই পড়ুক, সে ঠিক পড়েছে। শব্দের সঙ্গে জোড়া ছোট্ট মা নিয়ে কুরতুবীতে দুটি ব্যাখ্যা আছে। হয় মা এসেছে যাতে এরপর ক্রিয়া বসতে পারে, নয়তো মা মানে কোনো কিছু, যা তারা চাইবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seldom, or Time and Again",
+          "bn": "কদাচিৎ, নাকি বারবার"
+        },
+        "p": [
+          {
+            "en": "Perhaps sounds thin for so great a regret, and al-Baghawi puts the question himself. Rubba is for few and kam is for many, so how can the verse say rubama of a wish the disbelievers will make so often? He offers two answers. The word is sometimes used for many. Or the sense is that the punishment keeps them too occupied to be free for remorse, and the wish crosses their minds only now and then.",
+            "bn": "এত বড় আফসোসের জন্য 'হয়তো' শব্দটা হালকা শোনায়। প্রশ্নটা বাগাভী নিজেই তোলেন। রুব্বা আসে অল্প বোঝাতে, কাম আসে অনেক বোঝাতে। কাফিররা যে কামনা এত বেশি করবে, তার বেলায় আয়াত তাহলে রুবামা বলে কেন? তিনি দুটি জবাব দেন। এক, শব্দটি কখনো কখনো অনেক বোঝাতেও আসে। দুই, আযাব তাদের এমন ব্যস্ত রাখবে যে আফসোস করার ফুরসতই মিলবে না। কথাটা মনে উঁকি দেবে শুধু মাঝে মাঝে।"
+          },
+          {
+            "en": "Al-Qurtubi records both sides. In origin, he says, the word is used for little, and it may be used for much. The Kufans take it as much here: at many times the disbelievers will wish they had been Muslims. Others, whom he leaves unnamed, keep it as little, because the wish is spoken in some situations and not in all, since the punishment occupies them. They differ over how often it comes, not over whether it comes.",
+            "bn": "কুরতুবী দুই পক্ষের কথাই লেখেন। তাঁর মতে শব্দটির মূল ব্যবহার অল্পের জন্য, তবে অনেকের জন্যও আসতে পারে। কুফীরা এখানে অনেক অর্থই ধরেন: বহু সময়েই কাফিররা চাইবে, যদি মুসলিম হতো। আরেক দল, যাদের নাম তিনি বলেননি, এখানে অল্প অর্থেই থাকেন। কারণ আযাবে ব্যস্ত থাকায় তারা কথাটা বলবে কোনো কোনো অবস্থায়, সব অবস্থায় নয়। মতভেদ শুধু এই নিয়ে যে আকাঙ্ক্ষাটা কত ঘন ঘন আসবে। আসবে যে, তাতে কোনো পক্ষেরই সন্দেহ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Future in a Past Voice",
+          "bn": "অতীতের সুরে ভবিষ্যতের কথা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari passes on a second puzzle from al-Kisa'i and al-Farra'. The Arabs, they say, hardly ever set this word before something still to come. They use it of what has happened: rubama I did such a thing. Yet here it stands before yawaddu, will wish. Their answer is that the promise and warning in the Qur'an are true as though seen with the eye, so what has not yet been is spoken of like what has been.",
+            "bn": "আরেকটা ধাঁধা তাবারী আনেন কিসাঈ ও ফাররা থেকে। তাঁরা বলেন, আরবেরা এ শব্দ ভবিষ্যতের কোনো কিছুর আগে প্রায় বসায়ই না। তারা এটি বলে ঘটে যাওয়া বিষয়ে: রুবামা আমি এমন করেছি। অথচ এখানে তার পরে এসেছে ইয়াওয়াদ্দু, চাইবে। তাঁদের জবাব, কুরআনের ওয়াদা আর সতর্কবাণী এতটাই সত্য যে তা যেন চোখে দেখা। তাই যা এখনো হয়নি, তার কথাও বলা হয় হয়ে যাওয়া ঘটনার ভঙ্গিতে।"
+          },
+          {
+            "en": "They add an example from ordinary life. Someone gives an order, is disobeyed, and says: by Allah, many a regret awaits you in which you will remember my words. He says it knowing that the other will be sorry, and Allah's promise is truer than the speech of creatures. A warning like that is spoken while the listener can still turn round. The reflection on 6:27 meets the same certainty in another scene of the Day.",
+            "bn": "তাঁরা রোজকার জীবন থেকে একটা উদাহরণও দেন। কেউ কোনো আদেশ দিল, অন্যজন শুনল না। তখন সে বলে: আল্লাহর কসম, এমন কত আফসোস তোমার সামনে আছে, যখন আমার কথা মনে পড়বে। বক্তা জানে, ওই লোক একদিন পস্তাবেই। আর আল্লাহর ওয়াদা তো সৃষ্টির যেকোনো কথার চেয়ে সত্য। এমন সতর্কবাণী উচ্চারণ করা হয় তখনই, যখন শ্রোতা চাইলে এখনো ফিরে আসতে পারে। কিয়ামাতের আরেক দৃশ্যে এই একই নিশ্চয়তার কথা আছে ৬:২৭ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Hour of the Wish",
+          "bn": "আকাঙ্ক্ষার সময় কোনটি"
+        },
+        "p": [
+          {
+            "en": "When does the wish come? Al-Baghawi says plainly that they differed over it. The first answer is at death. In al-Baghawi, ad-Dahhak says it is the state of mu'ayanah, seeing with one's own eyes; in al-Qurtubi he places that seeing in this world, when guidance has become clear to them from error. Ibn Kathir relays, naming no one, that every disbeliever wishes at his dying that he had been a believer. In at-Tabari, ad-Dahhak reports this as only the first of two explanations people give.",
+            "bn": "আকাঙ্ক্ষাটা আসবে কখন? বাগাভী সোজাই বলেন, এ নিয়ে মতভেদ আছে। প্রথম উত্তর, মৃত্যুর সময়। বাগাভীতে দাহহাক বলেন, এ হলো মুআয়ানার অবস্থা, নিজের চোখে দেখার মুহূর্ত। কুরতুবীতে তিনি সেই দেখাকে রাখেন দুনিয়াতেই, যখন গোমরাহি থেকে হিদায়াত তাদের কাছে আলাদা হয়ে ধরা দেয়। ইবন কাসীর কারও নাম না নিয়ে একটি মত আনেন: প্রত্যেক কাফির মরণকালে চায়, যদি মুমিন হতো। আর তাবারীতে দাহহাক এটিকে বলেন মানুষের দেওয়া দুই ব্যাখ্যার প্রথমটি মাত্র।"
+          },
+          {
+            "en": "The second answer is the Day of Resurrection. In at-Tabari Ibn 'Abbas (RA) says that on that Day those who disbelieved will long to have been people of tawhid. Qatadah swears to it: by Allah, that is the Day, when they wished they had been Muslims in the world. Mujahid says the same in a word. Al-Qurtubi relays from al-Hasan that they wish it on seeing the Muslims in Paradise and their own refuge in the Fire, and from others, unnamed, on seeing the honour given to the believers.",
+            "bn": "দ্বিতীয় উত্তর, কিয়ামাতের দিন। তাবারীতে ইবন আব্বাস (রাঃ) বলেন, সেদিন কাফিররা চাইবে, যদি তারা তাওহীদের মানুষ হতো। কাতাদা কসম করে বলেন: আল্লাহর কসম, এ সেই দিনের কথা, তারা চাইবে যদি দুনিয়ায় মুসলিম হতো। মুজাহিদও অল্প কথায় তা-ই বলেন। কুরতুবী হাসান থেকে আনেন, এ চাওয়া জাগবে যখন তারা দেখবে মুসলিমরা জান্নাতে, আর তাদের নিজেদের ঠিকানা আগুন। নাম না নিয়ে তিনি আরেকটি মতও দেন: যখন তারা মুমিনদের পাওয়া সম্মান দেখবে।"
+          },
+          {
+            "en": "Beside the view that it is the Day, Ibn Kathir sets 6:27, where people held at the Fire say, would that we were sent back. He also relays, through as-Suddi, from Ibn 'Abbas, Ibn Mas'ud and other Companions that they wished it when brought before the Fire. At-Tabari has another report from Ibn 'Abbas, in his own words and not raised to the Prophet ﷺ: Allah goes on admitting people to the Garden, showing mercy and granting intercession, until every Muslim is called in, and then the wish is made. There the hour is measured by how far mercy reaches.",
+            "bn": "কিয়ামাতের মতটির পাশে ইবন কাসীর বসান ৬:২৭ আয়াত। সেখানে আগুনের কাছে আটকে রাখা মানুষ বলে, হায়, যদি আমাদের ফেরত পাঠানো হতো। সুদ্দীর একটি বর্ণনাও তিনি আনেন, ইবন আব্বাস, ইবন মাসউদ (রাঃ) ও আরও সাহাবি থেকে: আগুনের সামনে পেশ করা হলে তারা এ কামনা করেছে। তাবারীতে ইবন আব্বাসের আরেকটি বর্ণনা আছে। কথাটা তাঁর নিজের, নবী ﷺ পর্যন্ত পৌঁছানো হাদীস নয়। আল্লাহ মানুষকে জান্নাতে ঢোকাতে থাকবেন, রহম করতে থাকবেন, সুপারিশের সুযোগ দিতে থাকবেন, শেষে প্রত্যেক মুসলিমের ডাক পড়বে। আকাঙ্ক্ষাটা জাগবে তখনই। এখানে সময়টা মাপা হচ্ছে রহমত কতদূর পৌঁছায়, তা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Sinners Are Brought Out",
+          "bn": "গুনাহগার মুমিনদের মুক্তির ক্ষণে"
+        },
+        "p": [
+          {
+            "en": "The third answer picks out a moment: when believers who sinned, and were punished, are brought out of the Fire. 'Abdullah says the verse is about the Jahannamiyyun, when the disbelievers see them coming out. Ibn 'Abbas and Anas ibn Malik (RA) explained it with a taunt: the idolaters tell the Muslims held with them that what they worshipped has done them no good. Then Allah is angry on their behalf, by the grace of His mercy, and brings them out. That is when the verse's wish is made.",
+            "bn": "তৃতীয় উত্তর বেছে নেয় একটি বিশেষ মুহূর্ত: যে মুমিনরা গুনাহ করে শাস্তি পেয়েছে, তাদের যখন আগুন থেকে বের করে আনা হবে। আবদুল্লাহ বলেন, আয়াতটি জাহান্নামিয়্যূনদের নিয়ে, কাফিররা যখন তাদের বেরিয়ে আসতে দেখবে। ইবন আব্বাস ও আনাস ইবন মালিক (রাঃ) ব্যাখ্যাটা শুরু করতেন এক খোঁটা দিয়ে। আগুনে আটকে থাকা মুসলিমদের মুশরিকরা বলবে, তোমরা যাঁর ইবাদত করতে, তা তো তোমাদের কোনো কাজে এলো না। তখন আল্লাহ তাঁর রহমতের অনুগ্রহে তাদের পক্ষ নিয়ে রাগ করবেন, তাদের বের করে আনবেন। তাঁদের মতে, আয়াতের আকাঙ্ক্ষাটা ঠিক তখনকার।"
+          },
+          {
+            "en": "At-Tabari reports the same from Ibrahim, who in one chain says he was told it, and from Mujahid in other chains than the one above. Abu al-'Aliyah says only that the verse came down about those who come out of the Fire. Ibn Kathir says it is also reported from ad-Dahhak and Qatadah, so several names stand under more than one answer. Al-Baghawi calls this the well-known view. Al-Muyassar explains the verse by it alone: they will wish it on seeing the disobedient among the believers leave the Fire, so as to leave too.",
+            "bn": "তাবারী একই কথা আনেন ইবরাহীম থেকে; এক সনদে তিনি বলেন, কথাটা তাঁকে শোনানো হয়েছে। আনেন মুজাহিদ থেকেও, তবে উপরের বর্ণনার চেয়ে আলাদা সনদে। আবুল আলিয়া শুধু বলেন, যারা আগুন থেকে বেরিয়ে আসবে, আয়াতটি তাদের নিয়ে নাযিল হয়েছে। ইবন কাসীর বলেন, দাহহাক ও কাতাদা থেকেও এমন বর্ণনা আছে। অর্থাৎ কয়েকজনের নাম একাধিক উত্তরের নিচে পাওয়া যায়। বাগাভীর কথায় এটিই প্রসিদ্ধ মত। মুয়াসসার আয়াতের ব্যাখ্যায় শুধু এটিই দেয়: গুনাহগার মুমিনদের আগুন থেকে বেরোতে দেখে তারা এ কামনা করবে, যাতে তারাও বেরোতে পারে।"
+          },
+          {
+            "en": "At-Tabari states no preference. His own sentence names no hour. He then sets out the reports, beginning with the third scene in a report from Abu Musa and giving that scene the most room, yet he adds no verdict on the time. As-Sa'di does not divide the moments. The wish comes when the cover is lifted and the first signs of the Hereafter and of death appear, and it stays through every state of the Hereafter. This reflection takes no side.",
+            "bn": "তাবারী কোনো মতকে এগিয়ে রাখার কথা বলেননি। তাঁর নিজের বাক্যে কোনো সময়ের কথা নেই। এরপর তিনি বর্ণনাগুলো সাজান। শুরু করেন আবু মূসার এক বর্ণনায় আসা তৃতীয় দৃশ্যটি দিয়ে, সবচেয়ে বেশি জায়গাও দেন সেটিকে। তবু সময় নিয়ে কোনো রায় যোগ করেন না। সা'দী মুহূর্তগুলো আলাদাই করেন না। পর্দা যখন সরে যাবে, আখিরাতের শুরু আর মৃত্যুর পূর্বলক্ষণ যখন দেখা দেবে, তখনই এ চাওয়া জাগবে। আখিরাতের প্রতিটি অবস্থায় তা তাদের সঙ্গে থাকবে। এই লেখা কোনো পক্ষ নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Sound Narrations Say",
+          "bn": "সহীহ বর্ণনায় যা আছে"
+        },
+        "p": [
+          {
+            "en": "Several reports raised to the Prophet ﷺ tie the third scene to this very verse. Al-Baghawi brings one from Abu Musa al-Ash'ari (RA), Ibn Kathir gathers others from at-Tabarani and Ibn Abi Hatim, and al-Qurtubi has one from at-Tabarani through Jabir ibn 'Abdullah (RA). The commentaries read here state no grading for any of these, so they are mentioned and no more, and nothing here is built on them.",
+            "bn": "নবী ﷺ পর্যন্ত পৌঁছানো কয়েকটি বর্ণনা তৃতীয় দৃশ্যটিকে সরাসরি এ আয়াতের সঙ্গে জোড়ে। বাগাভী একটি আনেন আবু মূসা আশআরী (রাঃ) থেকে। ইবন কাসীর আরও কয়েকটি জড়ো করেন তাবারানী ও ইবন আবী হাতিম থেকে। কুরতুবী তাবারানী থেকে একটি আনেন জাবির ইবন আবদুল্লাহ (রাঃ)-এর সূত্রে। এখানে পড়া তাফসীরগুলো এসব বর্ণনার কোনোটিরই মান বলেনি। তাই শুধু উল্লেখটুকু থাকল, এর উপর এ লেখার কিছুই দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "That some people will come out of the Fire stands in sound narrations of its own, which do not mention 15:2. Al-Bukhari records in his Sahih (6559), from the Prophet ﷺ through Anas (RA), that some will leave it after its touch, enter Paradise, and be called there by the name 'Abdullah used for this verse. He also records (44), from Anas, that whoever said there is no god but Allah, with even a speck's weight of good in the heart, will come out. Its wording is in the reflection on 2:80. When Ibn 'Abbas and Anas explained the verse, they traced the rescue to the grace of Allah's mercy.",
+            "bn": "কিছু মানুষ যে আগুন থেকে বেরিয়ে আসবে, তা আলাদা সহীহ হাদীসেই আছে, আর সেগুলোতে ১৫:২ আয়াতের কথা নেই। বুখারী তাঁর সহীহ গ্রন্থে (৬৫৫৯) আনাস (রাঃ)-এর সূত্রে নবী ﷺ থেকে আনেন: আগুনের ছোঁয়া লাগার পর কিছু লোক সেখান থেকে বেরোবে, জান্নাতে ঢুকবে। আবদুল্লাহ এ আয়াতের ব্যাখ্যায় যে নাম নিয়েছেন, জান্নাতে তাদের সেই নামেই ডাকা হবে। আনাস থেকেই তিনি আরও আনেন (৪৪): যে লা ইলাহা ইল্লাল্লাহ বলেছে, আর যার অন্তরে এক কণার ওজনেরও কল্যাণ আছে, সে বেরিয়ে আসবে। হাদীসটির ভাষ্য আছে ২:৮০ আয়াতের লেখায়। আর আয়াতটির ব্যাখ্যায় ইবন আব্বাস ও আনাস (রাঃ) এ মুক্তির উৎস দেখেছেন আল্লাহর রহমতের অনুগ্রহে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Verse to Gloat Over",
+          "bn": "কাউকে খোঁটা দেওয়ার আয়াত নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes those who disbelieved, as its text describes them, at an hour that Allah knows. It licenses nothing against any living person or community, and it gives no one the right to say which neighbour, colleague or relative will be found wishing. Every answer above places the wish at death or after it. How any living person's story will end has not been told to us.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। যারা কুফরি করেছে, আয়াত তাদের কথা বলে ঠিক ততটুকুই, যতটুকু এর পাঠে আছে, আর সময়টা আল্লাহই জানেন। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। কোন প্রতিবেশী, সহকর্মী বা আত্মীয় একদিন এ কামনা করবে, তা বলার অধিকারও কাউকে দেয় না। উপরের প্রতিটি উত্তরে আকাঙ্ক্ষাটা আসে মৃত্যুর সময় বা তার পরে। জীবিত কারও শেষটা কেমন হবে, আমাদের তা জানানো হয়নি।"
+          },
+          {
+            "en": "Notice, too, who does the mocking in what Ibn 'Abbas and Anas described. It is the idolaters in the Fire, and Allah's answer is to bring the mocked ones out. To enjoy the thought of someone else's ruin is to borrow the wrong voice from that scene. Nor does the rescue make sin a light matter: the people brought out had first been punished. Whoever hopes for that mercy has every reason to want it for others too.",
+            "bn": "ইবন আব্বাস ও আনাস (রাঃ) যে দৃশ্যের কথা বলেছেন, সেখানে খোঁটা কে দিচ্ছে, সেটাও খেয়াল করার মতো। দিচ্ছে আগুনে থাকা মুশরিকরা। আর আল্লাহর জবাব হলো, যাদের খোঁটা দেওয়া হলো তাদেরই বের করে আনা। অন্যের সর্বনাশের কথা ভেবে খুশি হওয়া মানে ওই দৃশ্যের ভুল কণ্ঠটা নিজের মুখে তুলে নেওয়া। আবার এ মুক্তির কারণে গুনাহ হালকা হয়ে যায় না। যাদের বের করা হলো, আগে তারা শাস্তি পেয়েছে। নিজের জন্য যে এই রহমতের আশা করে, অন্যের জন্যও তা চাওয়ার সব কারণ তার আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Already Holding What They Want",
+          "bn": "তারা যা চাইবে, তা আজ হাতেই"
+        },
+        "p": [
+          {
+            "en": "What do they wish they had been? Ibn 'Abbas and al-Muyassar say people of tawhid. As-Sa'di opens the word muslimin itself: people who yield to His rulings. The verse names no lost wealth and no famous name. It names what the poorest believer in the world already has, and may be carrying today without a thought. So the first answer to this verse is thanks.",
+            "bn": "ঠিক কী হতে চাইবে তারা? ইবন আব্বাস (রাঃ) ও মুয়াসসারের ভাষায়, তাওহীদের মানুষ। সা'দী মুসলিম শব্দটাই খুলে ধরেন: যারা তাঁর বিধানের কাছে নত হয়। আয়াতে হারানো সম্পদের কথা নেই, নামডাকের কথাও নেই। আছে সেই জিনিসের কথা, যা দুনিয়ার সবচেয়ে গরিব মুমিনের কাছেও এখনই আছে, আর হয়তো সে খেয়াল না করেই তা বয়ে বেড়াচ্ছে। তাই এ আয়াতের প্রথম জবাব হলো শোকর।"
+          },
+          {
+            "en": "The second answer is care, since such a gift must be carried to the end. Two other verses help here; the links are ours, not the commentators'. Yusuf (AS), with authority in his hands, asked in 12:101 to be taken as a Muslim. And 39:54, coming right after the call not to despair of Allah's mercy, uses the same root as muslimin: submit to Him before the punishment comes. One is the prayer of a man guarding what he has. The other is a door held open for anyone who has stayed away.",
+            "bn": "দ্বিতীয় জবাব হলো যত্ন, কারণ এমন দান শেষ পর্যন্ত আগলে রাখতে হয়। এখানে আরও দুটি আয়াত কাজে লাগে; এই যোগসূত্র আমাদের, তাফসীরকারদের নয়। ইউসুফ (আঃ)-এর হাতে তখন ক্ষমতা। তবু ১২:১০১ আয়াতে তিনি চাইলেন, যেন মুসলিম অবস্থায় তাঁর মৃত্যু হয়। আর ৩৯:৫৪ এসেছে আল্লাহর রহমত থেকে নিরাশ না হওয়ার ডাকের ঠিক পরেই। মুসলিমীন যে ধাতু থেকে এসেছে, সেই ধাতুর শব্দেই তা বলছে: আযাব আসার আগেই তাঁর কাছে নিজেকে সঁপে দাও। একটি এমন মানুষের দোয়া, যিনি নিজের পাওয়া জিনিস আগলে রাখছেন। অন্যটি দূরে সরে থাকা যে কারও জন্য খোলা রাখা দরজা।"
+          },
+          {
+            "en": "That hour has not come for anyone reading this. As-Sa'di says the wish is made when the time for it has gone; for us the time is still here. Whoever has never said the words of faith can say them tonight. Whoever has said them for years can pray the next prayer as someone already given what others will long for.",
+            "bn": "এ লেখা যিনি পড়ছেন, তাঁর জন্য সেই সময় এখনো আসেনি। সা'দী বলেন, তারা এ কামনা করবে যখন সুযোগের সময় পেরিয়ে গেছে। আমাদের হাতে সময়টা এখনো আছে। যিনি কখনো ঈমানের কালেমা বলেননি, তিনি আজ রাতেই বলতে পারেন। যিনি বহু বছর ধরে বলছেন, তিনি পরের নামাজটা পড়তে পারেন এমন একজনের মতো, যাঁকে সেই জিনিস আগেই দেওয়া হয়েছে, যা অন্যরা একদিন চেয়ে আফসোস করবে।"
+          }
+        ]
+      }
+    ]
+  },
   "15:3": {
     "sections": [
       {
