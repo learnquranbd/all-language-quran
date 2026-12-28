@@ -71523,6 +71523,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When your courage slips, do not take the slip for the end: ask Allah to hold your heart, use the means you have, and take the next step relying on Him.",
     "lessonBn": "সাহস টলে গেলে সেটাকেই শেষ ভাববেন না। আল্লাহর কাছে চান তিনি যেন মনটা ধরে রাখেন, হাতে যা উপায় আছে কাজে লাগান, আর তাঁর উপর ভরসা করে পরের পা ফেলুন।"
+  },
+  "22:29": {
+    "reflectionEn": "A pilgrim has gone for days with hair uncut and dust on the skin, because Allah asked for it. Now three commands come in a row: finish what is left and let the dust go, keep what you promised, then circle the House. The dust was obedience, and so is the washing. What gave each its worth was whose word was being followed. And the promise stands between the two, so that I am asked about my word before I am sent to His House. I may never have been there. I may never go. Still I can ask what I began for Allah and left half done, and which promise of mine is waiting to be kept.",
+    "reflectionBn": "হাজী কয়েক দিন ধরে চুল কাটেননি, গায়ে ধুলো জমেছে, কারণ আল্লাহ তা-ই চেয়েছেন। এবার পরপর তিনটি আদেশ আসে: যা বাকি আছে শেষ করো আর ধুলো ঝেড়ে ফেলো, যে কথা দিয়েছ তা রাখো, তারপর ঘরটি তাওয়াফ করো। ধুলো মেখে থাকা ছিল আনুগত্য, ধুয়ে ফেলাও আনুগত্য। কার কথা মানা হচ্ছে, দাম সেখানেই। আর দুইয়ের মাঝখানে আছে ওয়াদা। তাঁর ঘরের দিকে পাঠানোর আগে আমাকে আমার দেওয়া কথার খবর নিতে বলা হচ্ছে। হয়তো আমি কখনো সেখানে যাইনি, হয়তো যাওয়া হবেও না। তবু নিজেকে জিজ্ঞেস করতে পারি, আল্লাহর জন্য কী শুরু করে আধখানা ফেলে রেখেছি, আর আমার কোন ওয়াদা এখনো পূরণের অপেক্ষায়।",
+    "pointsEn": [
+      "What did I begin for Allah's sake and leave unfinished, and what is the next small piece of it?",
+      "Is there a promise I made to Allah in a hard hour and forgot once the hour passed?",
+      "Can I leave a thing for Allah's sake, and take it up again for His sake, without clinging to either?",
+      "If I have never seen the House, do I let that longing turn into du'a, or into a feeling that I have been left out?",
+      "When I face the House in prayer today, what do I want my heart to be turning around?"
+    ],
+    "pointsBn": [
+      "আল্লাহর জন্য কোন কাজ শুরু করে আমি শেষ করিনি? তার পরের ছোট ধাপটা কী?",
+      "কঠিন সময়ে আল্লাহকে কি এমন কোনো কথা দিয়েছিলাম, সময়টা পার হতেই যা ভুলে গেছি?",
+      "আল্লাহর জন্য কিছু ছেড়ে দেওয়া, আবার তাঁর জন্যই তা হাতে নেওয়া, কোনোটাকে আঁকড়ে না ধরে আমি কি দুটোই পারি?",
+      "ঘরটি যদি কখনো না দেখে থাকি, সেই টান কি আমার দোয়া হয়ে ওঠে, নাকি মনে হয় আমি বাদ পড়ে গেছি?",
+      "আজ নামাযে যখন কাবার দিকে মুখ করি, আমার মন কাকে ঘিরে ঘুরুক, আমি তা চাই?"
+    ],
+    "lessonEn": "Finish what you began for Allah and keep the word you gave Him. Let your heart's road end with Him, whether or not your feet ever reach His House.",
+    "lessonBn": "আল্লাহর জন্য যা শুরু করেছেন তা শেষ করুন, তাঁকে দেওয়া কথা রাখুন। পা তাঁর ঘরে পৌঁছাক বা না পৌঁছাক, মনের পথ যেন তাঁর কাছে গিয়েই শেষ হয়।"
   }
 };
 

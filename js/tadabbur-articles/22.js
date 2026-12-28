@@ -2707,6 +2707,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "22:29": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Offering, Three Commands",
+          "bn": "কুরবানীর পরে তিন আদেশ"
+        },
+        "p": [
+          {
+            "en": "Thumma l-yaqdu tafathahum: then let them complete their tafath. The word then follows on from 22:28, where Allah's name is spoken over the livestock and the poor are fed. Al-Qurtubi explains: after the offerings, let them finish what is still left of the Hajj. Two more commands come with it, let them fulfil their vows and let them circle the House. The call went out in 22:27; here those who answered it reach the last stretch, and 22:30 looks back over it all with a single word, that.",
+            "bn": "সুম্মাল ইয়াকদূ তাফাসাহুম: তারপর তারা যেন তাদের তাফাস শেষ করে। 'তারপর' কথাটি ২২:২৮ আয়াতের পিছু ধরে আসে, যেখানে পশুর উপর আল্লাহর নাম নেওয়া হয় আর অভাবীকে খাওয়ানো হয়। কুরতুবী বুঝিয়ে বলেন, কুরবানীর পরে হজের যা বাকি রইল, তারা তা শেষ করুক। সঙ্গে আসে আরও দুটি আদেশ: তারা মানত পূরণ করুক, আর ঘরটি তাওয়াফ করুক। ডাক দেওয়া হয়েছিল ২২:২৭ আয়াতে। যাঁরা সাড়া দিয়েছিলেন, এখানে তাঁরা পথের শেষ অংশে। এরপর ২২:৩০ আয়াত 'এটাই' বলে পুরোটার দিকে ফিরে তাকায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word the Linguists Searched For",
+          "bn": "ভাষাবিদেরা যে শব্দ খুঁজেছেন"
+        },
+        "p": [
+          {
+            "en": "What is tafath? Even the masters of Arabic had to search. In al-Baghawi, az-Zajjaj says that we know tafath and its meaning only from the Qur'an. In al-Qurtubi, al-Azhari says it is not known in the speech of the Arabs except from what Ibn 'Abbas (RA) and the people of tafsir said. Ibn al-'Arabi, also quoted there, calls it a rare word for which the scholars of the language found no poetry, and then sets out what he traced himself.",
+            "bn": "তাফাস কী? আরবি ভাষার ওস্তাদদেরও এর খোঁজ করতে হয়েছে। বাগাভীর তাফসীরে যাজ্জাজ বলেন, তাফাস আর তার অর্থ আমরা কুরআন ছাড়া আর কোথাও থেকে জানি না। কুরতুবীর তাফসীরে আযহারী বলেন, আরবদের কথায় শব্দটির পরিচয় মেলে কেবল ইবন আব্বাস (রাঃ) ও তাফসীরকারদের বক্তব্য থেকে। সেখানেই ইবনুল আরাবী একে বিরল শব্দ বলেন, যার পক্ষে ভাষার পণ্ডিতেরা কোনো কবিতা পাননি। এরপর নিজে খুঁজে যা পেয়েছেন, তা তুলে ধরেন।"
+          },
+          {
+            "en": "One trail leads to dirt. Qutrub said the verb is used of a man when his grime has built up, and Ibn al-'Arabi says Ibn Wahb related the like from Malik and that this is the sound view. Ath-Tha'labi calls dirt the root sense: the Arabs say to someone they find unclean, ma atfathaka, how grimy you are. Al-Baghawi has the same saying, and Ma'arif al-Qur'an also begins from dirt. On this path, to complete the tafath is to be rid of it.",
+            "bn": "একটি সূত্র নিয়ে যায় ময়লার দিকে। কুতরুব বলেন, কারও গায়ে ময়লা জমে গেলে ক্রিয়াটি তার জন্য বলা হয়। ইবনুল আরাবী জানান, ইবন ওয়াহব মালিক থেকে এমন কথাই বর্ণনা করেছেন, আর তাঁর মতে এটিই সঠিক। সা'লাবীর মতে শব্দটির মূল অর্থ ময়লা। কাউকে অপরিচ্ছন্ন দেখলে আরবরা বলে, মা আতফাসাকা, কী ময়লা তুমি! বাগাভীও কথাটি এনেছেন, মাআরিফুল কুরআনও শুরু করে ময়লা থেকে। এ পথে তাফাস শেষ করা মানে তা গা থেকে সরানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Rite, or the Razor",
+          "bn": "সব আমল, নাকি শুধু চুল-নখ"
+        },
+        "p": [
+          {
+            "en": "The early authorities explain the phrase in different ways. Some hear the whole Hajj in it. At-Tabari has Ibn 'Umar (RA) saying that tafath is all the rites, and Ibn Kathir has Ibn 'Abbas (RA), through 'Ikrima, saying that it is the rites. Al-Baghawi gives this from both Companions. Ibn al-'Arabi, in al-Qurtubi, adds a condition: were it soundly established from the two of them, it would be a proof, given their companionship and their grasp of the language.",
+            "bn": "কথাটির ব্যাখ্যা প্রথম যুগের আলেমেরা নানাভাবে করেছেন। কেউ এতে গোটা হজের কথা শোনেন। তাবারীর বর্ণনায় ইবন উমর (রাঃ) বলেন, তাফাস হলো হজের সব আমল। ইবন কাসীরের বর্ণনায় ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) বলেন, তা হজের আমল। বাগাভী দুই সাহাবী থেকেই মতটি আনেন। কুরতুবীর তাফসীরে ইবনুল আরাবী একটি শর্ত জোড়েন: তাঁদের দুজন থেকে এটি সহীহভাবে প্রমাণিত হলে তা দলিল হতো, কারণ তাঁরা সাহাবী হওয়ার মর্যাদা পেয়েছেন আর ভাষাটাও গভীরভাবে জানতেন।"
+          },
+          {
+            "en": "Others hear the body being cared for again. 'Ikrima's own answer in at-Tabari is hair and nails. Al-Hasan and ad-Dahhak say shaving the head. Through 'Ali ibn Abi Talha, Ibn 'Abbas (RA) explains it as putting off ihram: shaving the head, wearing one's clothes, cutting the nails and the like. Ibn Kathir reports that explanation too, and al-Muyassar describes the same release: the dirt removed, the nails cut, the hair shaved.",
+            "bn": "অন্যেরা শোনেন, শরীরের যত্ন আবার শুরু হচ্ছে। তাবারীর বর্ণনায় ইকরিমার নিজের জবাব: চুল আর নখ। হাসান ও দাহহাক বলেন, মাথা মুণ্ডানো। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) একে বলেন ইহরাম ছেড়ে আসা: মাথা মুণ্ডানো, নিজের কাপড় পরা, নখ কাটা আর এ ধরনের কাজ। ইবন কাসীরও এ ব্যাখ্যা এনেছেন। মুয়াসসার একই মুক্তির ছবি আঁকেন: ময়লা দূর হলো, নখ কাটা হলো, চুল মুণ্ডানো হলো।"
+          },
+          {
+            "en": "Other answers join the rites and the grooming. Ibn 'Abbas (RA), through 'Ata', lists the grooming together with the stoning and the standing at 'Arafa and Muzdalifa. Mujahid and Ibn Jurayj name grooming and the stoning; Muhammad ibn Ka'b adds the slaughter, the tawaf, and Safa and Marwa. Al-Baghawi mentions a view, without a name, that here it is the stoning. At-Tabari's own wording is the rites they still owe: shaving, trimming the moustache, stoning and tawaf. Ibn 'Abbas is reported on every side, and this reflection does not choose.",
+            "bn": "আরও কিছু জবাব হজের আমল আর শরীরের যত্ন একসঙ্গে মেলায়। আতার সূত্রে ইবন আব্বাস (রাঃ) চুল-নখের সঙ্গে গোনেন কঙ্কর মারা আর আরাফা ও মুযদালিফায় অবস্থান। মুজাহিদ ও ইবন জুরাইজ বলেন চুল-নখ আর কঙ্কর মারার কথা। মুহাম্মাদ ইবন কা'ব যোগ করেন জবাই, তাওয়াফ আর সাফা-মারওয়া। বাগাভী নাম না করে একটি মত আনেন, এখানে এর মানে কঙ্কর মারা। তাবারীর নিজের কথায় এ হলো হজের বাকি আমল: চুল মুণ্ডানো, গোঁফ ছাঁটা, কঙ্কর মারা ও তাওয়াফ। ইবন আব্বাসের নাম সব দিকেই আছে। এ লেখা কোনোটি বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dust Worn for His Sake",
+          "bn": "তাঁর জন্য গায়ে মাখা ধুলো"
+        },
+        "p": [
+          {
+            "en": "The dust in this verse is no disgrace. Ma'arif al-Qur'an explains how it came: in ihram the pilgrim does not shave, trim the nails or use perfume, so grime gathers. Al-Qurtubi quotes al-Mawardi, who tells of a righteous man asked what the pilgrim's unkempt state means. He said: \"So that Allah, exalted is He, may witness you turning away from care for yourself, and so know that you are truthful in spending yourself in obedience to Him\" (our translation).",
+            "bn": "এ আয়াতের ধুলোয় কোনো লজ্জা নেই। তা কীভাবে জমল, মাআরিফুল কুরআন বুঝিয়ে বলে: ইহরামে হাজী চুল কাটেন না, নখ কাটেন না, সুগন্ধি মাখেন না, তাই ময়লা জমে। কুরতুবী মাওয়ার্দীর একটি কথা আনেন। এক নেক মানুষকে জিজ্ঞেস করা হয়েছিল, ইহরামকারীর এই এলোমেলো দশার মানে কী? তিনি বলেছিলেন, \"যাতে আল্লাহ তাআলা দেখেন, তুমি নিজের যত্ন থেকে মুখ ফিরিয়েছ, আর জানেন যে তাঁর আনুগত্যে নিজেকে বিলিয়ে দিতে তুমি সত্যবাদী\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "Then the same Lord tells them to let it go. Nothing in the dust was holy by itself, and nothing in the clean clothes is worldly by itself; that thought is ours, drawn from the turn the verse makes. The reflection on 2:196 speaks of the pilgrim who is hemmed in on the way. How the rites are ordered, and what follows if the order slips, is not taken up here: a question about your own Hajj belongs with a qualified scholar.",
+            "bn": "তারপর সেই রবই বলেন, এবার ধুলো ঝেড়ে ফেলো। ধুলো নিজে থেকে পবিত্র ছিল না, পরিষ্কার কাপড়ও নিজে থেকে দুনিয়াদারি নয়। আয়াতের এই মোড় থেকে ভাবনাটি আমাদের। পথে বাধা পাওয়া হাজীর কথা আছে ২:১৯৬ আয়াতের আলোচনায়। হজের কাজগুলো কোন ক্রমে হবে, ক্রম এদিক-ওদিক হলে কী হবে, সে আলোচনা এখানে করা হচ্ছে না। নিজের হজ নিয়ে প্রশ্ন থাকলে যোগ্য আলেমের কাছে যান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Had Promised Him",
+          "bn": "তাঁকে দেওয়া কথার পালা"
+        },
+        "p": [
+          {
+            "en": "Wal-yufu nudhurahum: and let them fulfil their vows. At-Tabari explains it as paying Allah what they vowed, offerings, camels and other things. Ibn 'Abbas (RA) says it is slaughtering the camels they had vowed. Mujahid makes it wider: a vow of Hajj, of an offering, and whatever a person vows to be done in the Hajj. Ibn Kathir has two more reports from him, one saying the slaughtered animals, the other every vow made for a set term.",
+            "bn": "ওয়ালইয়ূফূ নুযূরাহুম: আর তারা যেন তাদের মানত পূরণ করে। তাবারী বলেন, আল্লাহর জন্য হাদী, উট বা অন্য যা মানত করেছে, তা যেন তাঁকে আদায় করে দেয়। ইবন আব্বাস (রাঃ) বলেন, মানত করা উট জবাই করা। মুজাহিদ পরিধিটা বড় করেন: হজের মানত, হাদীর মানত, আর হজের মধ্যে করবে বলে মানুষ যা কিছু মানত করে। ইবন কাসীর তাঁর আরও দুটি কথা আনেন। একটিতে তা জবাইয়ের পশু, অন্যটিতে মেয়াদ বেঁধে করা প্রতিটি মানত।"
+          },
+          {
+            "en": "Must it be a vow in the strict sense? Al-Baghawi also reports a view that it means discharging whatever is due, vowed or not, since the Arabs say of anyone who meets an obligation that he has fulfilled his vow. Ma'arif al-Qur'an gives 'Ikrima a similar reading: the duties that become binding in the course of the Hajj. As-Sa'di and al-Muyassar speak of what pilgrims have made binding on themselves, Hajj, 'Umrah and offerings. Al-Qurtubi keeps the command open to every vow, except a vow to disobey Allah.",
+            "bn": "এ কি শুধু প্রকৃত অর্থের মানত? বাগাভী আরেকটি মতও আনেন: যা কিছু পাওনা, মানত হোক বা না হোক, তা চুকিয়ে দেওয়া। কারণ কেউ দায়িত্ব পালন করলে আরবরা বলে, সে তার মানত পূরণ করেছে। মাআরিফুল কুরআন ইকরিমা থেকে কাছাকাছি ব্যাখ্যা দেয়: হজ করতে গিয়ে যেসব কাজ আবশ্যক হয়ে পড়ে। সা'দী ও মুয়াসসার বলেন, হাজীরা নিজেদের উপর যা আবশ্যক করে নিয়েছেন: হজ, উমরা, হাদী। কুরতুবী আদেশটিকে সব মানতের জন্য খোলা রাখেন, শুধু আল্লাহর নাফরমানির মানত বাদে।"
+          },
+          {
+            "en": "For that exception al-Qurtubi cites the Prophet's ﷺ words on vowing to obey Allah and vowing to disobey Him. Al-Bukhari records them from 'A'ishah (RA) (6696), and the reflection on 76:7 gives the wording. But why do vows stand here among the rites? Ma'arif al-Qur'an suggests that someone setting out for Hajj feels moved to do as much good as possible, and so makes many vows. The warmth of the road makes promises easily. The verse asks for them before it sends the pilgrim to the House.",
+            "bn": "এই ব্যতিক্রমের পক্ষে কুরতুবী নবী ﷺ-এর সেই কথা আনেন, যেখানে আল্লাহর আনুগত্যের মানত আর নাফরমানির মানত আলাদা করা হয়েছে। বুখারী তা আয়িশা (রাঃ) থেকে বর্ণনা করেছেন (৬৬৯৬)। পুরো কথাটি আছে ৭৬:৭ আয়াতের আলোচনায়। কিন্তু হজের কাজের মাঝখানে মানতের কথা কেন? মাআরিফুল কুরআনের একটি ব্যাখ্যা হলো, হজে বেরোনো মানুষের মন যত বেশি পারা যায় নেক কাজ করতে চায়, তাই সে অনেক মানত করে ফেলে। পথের আবেগে কথা দেওয়া সহজ। আয়াতটি ঘরের দিকে পাঠানোর আগে সেই কথাগুলোর খোঁজ নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Circling Is Meant",
+          "bn": "কোন তাওয়াফের কথা"
+        },
+        "p": [
+          {
+            "en": "Wal-yattawwafu bil-bayti l-'atiq: and let them circle the Ancient House. At-Tabari says this is the tawaf of ifada, made after 'Arafa, on the Day of Sacrifice or later, and that the interpreters do not differ over it. Al-Hasan calls it the tawaf of visiting, 'Ata' the tawaf of the Day of Sacrifice. Al-Baghawi, al-Qurtubi and Ma'arif al-Qur'an read it the same way, and Ibn Kathir has it from Mujahid. Yet at-Tabari's own list ends with Zuhayr, who, when asked, said it was the farewell tawaf.",
+            "bn": "ওয়ালইয়াত্তাওওয়াফূ বিলবাইতিল আতীক: আর তারা যেন প্রাচীন ঘরটি তাওয়াফ করে। তাবারী বলেন, এ হলো ইফাদার তাওয়াফ, আরাফার পরে কুরবানীর দিনে বা তার পরে যা করা হয়, আর এ নিয়ে তাফসীরকারদের মতভেদ নেই। হাসান একে বলেন যিয়ারতের তাওয়াফ, আতা বলেন কুরবানীর দিনের তাওয়াফ। বাগাভী, কুরতুবী ও মাআরিফুল কুরআনও তা-ই বোঝেন, ইবন কাসীর মুজাহিদ থেকে একই কথা আনেন। তবু তাবারীর নিজের তালিকা শেষ হয় যুহাইরকে দিয়ে। জিজ্ঞেস করা হলে তিনি বলেছিলেন, এটি বিদায়ী তাওয়াফ।"
+          },
+          {
+            "en": "Ibn Kathir and al-Baghawi both bring a report about that farewell here. Al-Bukhari records it from Ibn 'Abbas (RA) (1755): it is about people making the House the last thing they came to before they left. It does not say which tawaf this verse intends. How each tawaf is made, who is excused from one, and what is owed when one is missed are matters for a qualified scholar; the commentaries report differences, and nothing is decided here.",
+            "bn": "বিদায়ের সেই তাওয়াফ নিয়ে একটি বর্ণনা ইবন কাসীর ও বাগাভী দুজনেই এখানে এনেছেন। বুখারী তা ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেছেন (১৭৫৫)। তার বিষয়, মক্কা ছাড়ার আগে মানুষের শেষ কাজটি যেন হয় এই ঘরের কাছে আসা। এ আয়াতে কোন তাওয়াফ বোঝানো হয়েছে, বর্ণনাটি তা বলে না। কোন তাওয়াফ কীভাবে করতে হয়, কে কোনটি থেকে ছাড় পান, কোনোটি ছুটে গেলে কী করণীয়, তা যোগ্য আলেমের কাছে জানার বিষয়। তাফসীরগুলোতে মতভেদের কথা আছে, এখানে কোনো ফয়সালা দেওয়া হচ্ছে না।"
+          },
+          {
+            "en": "Why name the tawaf by itself, when the rites had already been commanded together? As-Sa'di answers: for its merit and honour, and because it is the goal, while what comes before it is a means to it. Perhaps, he adds, and Allah knows best, there is another benefit: tawaf is prescribed at every time, whether it follows a rite or stands alone. Those who circle the House are also named first among its worshippers in 22:26, and in the charge that the reflection on 2:125 and 2:126 takes up.",
+            "bn": "হজের কাজগুলোর আদেশ তো একসঙ্গে দেওয়াই হয়েছে, তাহলে তাওয়াফের কথা আলাদা করে কেন? সা'দী জবাব দেন: এর ফযীলত ও মর্যাদার জন্য, আর এটিই আসল লক্ষ্য বলে। এর আগের সবকিছু সেখানে পৌঁছানোর উপায়। তিনি যোগ করেন, হয়তো আরও একটি ফায়দা আছে, আল্লাহই ভালো জানেন: তাওয়াফ সব সময়ের ইবাদত, কোনো আমলের সঙ্গে হোক বা আলাদাভাবে। ২২:২৬ আয়াতেও ঘরের ইবাদতকারীদের মধ্যে সবার আগে আসে তাওয়াফকারীদের নাম, আসে সেই আদেশেও, যার কথা আছে ২:১২৫ ও ২:১২৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ancient, Freed, or Never Owned",
+          "bn": "প্রাচীন, মুক্ত, নাকি মালিকহীন"
+        },
+        "p": [
+          {
+            "en": "Why 'atiq? One answer is age. Ibn Zayd says in at-Tabari that it is ancient, as one speaks of an old sword, because it is the first House set down for people. Al-Baghawi and Ibn Kathir give this from al-Hasan too, and al-Qurtubi from Mujahid and al-Hasan. Al-Qurtubi finds it sounder, by reasoning and by the sound hadith on the first mosque on earth, which the reflection on 22:26 quotes. The one on 3:96 and 3:97 asks in what sense the House was first. The name returns in 22:33.",
+            "bn": "আতীক কেন? একটি জবাব হলো বয়স। তাবারীর বর্ণনায় ইবন যায়দ বলেন, ঘরটি প্রাচীন, যেমন পুরোনো তলোয়ারকে আতীক বলা হয়। কারণ মানুষের জন্য বসানো প্রথম ঘর এটিই। বাগাভী ও ইবন কাসীর মতটি হাসান থেকেও আনেন, আর কুরতুবী আনেন মুজাহিদ ও হাসান থেকে। যুক্তির দিক থেকে এবং পৃথিবীর প্রথম মসজিদ নিয়ে সহীহ হাদীসের কারণে কুরতুবীর কাছে এ মতই বেশি শুদ্ধ। হাদীসটি আছে ২২:২৬ আয়াতের আলোচনায়। ঘরটি কোন অর্থে প্রথম, সে কথা আছে ৩:৯৬ ও ৩:৯৭ আয়াতের আলোচনায়। নামটি ২২:৩৩ আয়াতে আবার আসে।"
+          },
+          {
+            "en": "Another answer is freedom. Ibn az-Zubayr (RA), Mujahid and Qatada say that Allah freed it from tyrants; al-Baghawi adds Ibn 'Abbas (RA), and Ibn Kathir has a like saying from Khusayf. Mujahid is also reported in at-Tabari as saying that no one has any share in it, and al-Baghawi has Sufyan ibn 'Uyayna saying it was never owned. 'Ikrima, in Ibn Kathir, and Ibn Jubayr, in al-Qurtubi, say it was freed from the drowning of the Flood. Al-Qurtubi adds two views without names: that Allah frees sinners there from punishment, and that 'atiq means noble.",
+            "bn": "আরেকটি জবাব হলো মুক্তি। ইবনুয যুবাইর (রাঃ), মুজাহিদ ও কাতাদা বলেন, আল্লাহ একে অত্যাচারী শাসকদের হাত থেকে মুক্ত রেখেছেন। বাগাভী ইবন আব্বাস (রাঃ)-এর নামও যোগ করেন, আর ইবন কাসীর খুসাইফ থেকে কাছাকাছি কথা আনেন। তাবারীতে মুজাহিদের আরেক কথা, এতে কারও কোনো অংশ নেই। বাগাভীর বর্ণনায় সুফিয়ান ইবন উয়াইনা বলেন, এর মালিক কেউ কখনো হয়নি। ইবন কাসীরে ইকরিমা আর কুরতুবীতে ইবন জুবাইর বলেন, মহাপ্লাবনে ডোবা থেকে একে মুক্ত রাখা হয়েছে। কুরতুবী নাম ছাড়া আরও দুটি মত আনেন: আল্লাহ সেখানে গুনাহগারদের আযাব থেকে মুক্তি দেন, আর আতীক মানে সম্মানিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where at-Tabari Leans",
+          "bn": "তাবারীর ঝোঁক কোন দিকে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not throw any of the answers he lists away: each has a sound face. Ibn Zayd's, he says, is the meaning the word most often carries on its surface. Yet what is related from Ibn az-Zubayr (RA) has the better claim to being right, if the report that raises it to the Prophet ﷺ is sound. So his preference hangs on a condition, and he says so. Al-Muyassar and as-Sa'di put the two senses side by side: ancient, and freed from the grip of tyrants. This reflection takes no side.",
+            "bn": "যে মতগুলো তাবারী এনেছেন, তার কোনোটিই তিনি ফেলে দেন না। তাঁর মতে প্রতিটির সঠিক একটি দিক আছে। ইবন যায়দের কথাটিই শব্দের বাহ্যিক অর্থে সবচেয়ে বেশি চলে। তবে ইবনুয যুবাইর (রাঃ) থেকে যা বর্ণিত, সেটিই সঠিক হওয়ার বেশি হকদার, যদি নবী ﷺ পর্যন্ত পৌঁছানো বর্ণনাটি সহীহ হয়। অর্থাৎ তাঁর পছন্দ একটি শর্তের উপর দাঁড়িয়ে, আর তিনি তা খোলাখুলিই বলেন। মুয়াসসার ও সা'দী দুটি অর্থ পাশাপাশি রাখেন: প্রাচীন, আর অত্যাচারীর দখল থেকে মুক্ত। এ লেখা কোনো পক্ষ নেয় না।"
+          },
+          {
+            "en": "That report is in at-Tirmidhi (3170), on why the House has this name. His book grades it hasan sahih, though Ibn Kathir quotes him as saying hasan gharib. At-Tirmidhi adds that it also comes from az-Zuhri as mursal, without the Companion's name. It is only mentioned here, and nothing is built on it. Nor is freed from tyrants a label to hang on any living ruler or people: it describes the House.",
+            "bn": "বর্ণনাটি আছে তিরমিযীতে (৩১৭০), ঘরের এ নামের কারণ নিয়ে। তাঁর কিতাবে এর মান দেওয়া আছে হাসান সহীহ, তবে ইবন কাসীর তাঁর কথা উদ্ধৃত করেন হাসান গরীব বলে। তিরমিযী আরও জানান, যুহরী থেকে এটি মুরসাল হিসেবেও এসেছে, অর্থাৎ সাহাবীর নাম ছাড়া। এখানে এর শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না। আর অত্যাচারী থেকে মুক্ত কথাটি ঘরটির বর্ণনা, আজকের কোনো শাসক বা জাতির গায়ে সেঁটে দেওয়ার তকমা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If You Have Never Stood There",
+          "bn": "আপনার যদি কখনো যাওয়া না হয়"
+        },
+        "p": [
+          {
+            "en": "Perhaps you have read this far with an ache, because the House is far and the way has never opened. The duty was laid on whoever is able to find a way (3:97), and Allah knows what stands between you and the road. To be far from the House is not to be far from its Lord, who says of Himself that He is near (2:186). The reflection on 22:27 speaks to those still at home, and the one on 9:91 to those whom an excuse held back.",
+            "bn": "হয়তো বুকে একটা কষ্ট নিয়ে এতদূর পড়েছেন, কারণ ঘরটি অনেক দূরে, আর পথ কখনো খোলেনি। দায়িত্ব দেওয়া হয়েছে তাকেই, যে সেখানে পৌঁছানোর সামর্থ্য রাখে (৩:৯৭)। আপনার আর সেই পথের মাঝখানে কী আছে, আল্লাহ তা জানেন। ঘর থেকে দূরে থাকা মানে ঘরের রব থেকে দূরে থাকা নয়, তিনি নিজেই বলেছেন তিনি কাছে (২:১৮৬)। যাঁরা এখনো ঘরে আছেন, তাঁদের কথা আছে ২২:২৭ আয়াতের আলোচনায়, আর ওজর যাঁদের আটকে রেখেছিল, তাঁদের কথা ৯:৯১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The rites of this verse belong to the pilgrim, and nobody at home needs to imitate them. But the promise in its middle can be kept in any town, if you ever vowed Allah some good. The House that pilgrims circle is where you turn in prayer. And if tears come when others set out, let them become du'a: for them, for yourself, for a road He may yet open. Whatever He writes for you, is there something you promised Him that you could begin to keep tonight?",
+            "bn": "এ আয়াতের আমলগুলো হাজীর জন্য, ঘরে বসে কারও সেগুলো নকল করার দরকার নেই। তবে মাঝখানের ওয়াদাটি যেকোনো শহরে থেকেই রাখা যায়, যদি কখনো আল্লাহর জন্য কোনো নেক কাজের মানত করে থাকেন। হাজীরা যে ঘর তাওয়াফ করেন, নামাযে আপনি সেদিকেই মুখ ফেরান। অন্যেরা যখন রওনা হন, তখন চোখে পানি এলে তা দোয়া হয়ে উঠুক: তাঁদের জন্য, নিজের জন্য, এমন এক পথের জন্য যা তিনি হয়তো এখনো খুলে দেবেন। তিনি আপনার জন্য যা-ই লিখে রাখুন, তাঁকে দেওয়া এমন কোনো কথা কি আছে, যা আজ রাত থেকেই রাখতে শুরু করা যায়?"
+          }
+        ]
+      }
+    ]
+  },
   "22:30": {
     "sections": [
       {
