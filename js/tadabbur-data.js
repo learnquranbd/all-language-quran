@@ -68245,6 +68245,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What Allah has promised is certain and its hour is His to know; say I do not know without shame, and prepare as if it were near.",
     "lessonBn": "আল্লাহর প্রতিশ্রুতি নিশ্চিত, তার সময় জানা কেবল তাঁরই; না জানলে লজ্জা না করে বলুন আমি জানি না, আর এমনভাবে তৈরি হোন যেন তা কাছেই।"
+  },
+  "79:5": {
+    "reflectionEn": "The oaths so far have been full of motion: pulling, loosening, swimming, racing. The fifth ends in something quieter: by those who arrange a matter. The angels do not only hurry. They arrive with a task, and they see it through as they were told. Rain, wind, a seed opening, a child forming in the dark: so much is being looked after that I never think about, and I sleep while it goes on. Yet none of those servants acts on a plan of its own. The command comes from their Lord, and the arranging is their obedience. I also have a few matters placed in my hands: a home, a job, a promise. Do I arrange them as someone entrusted, or as if I owned them?",
+    "reflectionBn": "এতক্ষণ শপথগুলো ছিল চলাফেরায় ভরা: টেনে আনা, খুলে নেওয়া, সাঁতরে চলা, এগিয়ে যাওয়া। পঞ্চম শপথে এসে সুরটা শান্ত হয়: শপথ তাদের, যারা কাজের ব্যবস্থা করে। ফেরেশতারা শুধু ছোটেন না। তাঁরা দায়িত্ব নিয়ে আসেন, আর যেমন বলা হয়েছে তেমনই তা শেষ করেন। বৃষ্টি, বাতাস, বীজ ফেটে অঙ্কুর বেরোনো, অন্ধকারে একটা শিশুর গড়ে ওঠা: কত কিছুর দেখাশোনা চলছে, আমি ভাবিও না, আমি ঘুমাই আর কাজ চলতে থাকে। অথচ সেই বান্দাদের কেউ নিজের পরিকল্পনায় চলেন না। হুকুম আসে তাঁদের রবের কাছ থেকে, আর ব্যবস্থা করাটাই তাঁদের আনুগত্য। আমার হাতেও কয়েকটা কাজ দেওয়া আছে: সংসার, চাকরি, একটা কথা রাখা। আমি কি সেগুলো আমানত মনে করে সামলাই, নাকি নিজের সম্পত্তি ভেবে?",
+    "pointsEn": [
+      "Which matter in my care right now was handed to me as a trust, and am I handling it the way its Owner asked?",
+      "What am I losing sleep over that was never mine to arrange?",
+      "Do I finish what I am given, or do I enjoy the rushing and leave the matter half done?",
+      "What reached me today, food, weather, breath, that I took without once thinking of the One who commanded it?",
+      "When I am put in charge of people, do I remember that I am under command myself?"
+    ],
+    "pointsBn": [
+      "এখন আমার জিম্মায় থাকা কোন কাজটা আসলে আমানত? যিনি এর মালিক, তিনি যেভাবে চেয়েছেন আমি কি সেভাবেই তা সামলাচ্ছি?",
+      "কোন চিন্তায় আমার ঘুম নষ্ট হচ্ছে, যার ব্যবস্থা করার ভার আমার উপর ছিলই না?",
+      "হাতে নেওয়া কাজ কি আমি শেষ করি, নাকি ছোটাছুটিটাই উপভোগ করি আর কাজ পড়ে থাকে আধাআধি?",
+      "খাবার, আবহাওয়া, নিঃশ্বাস: আজ কোন জিনিসটা আমি পেয়েছি, অথচ যাঁর হুকুমে তা এল তাঁর কথা একবারও ভাবিনি?",
+      "মানুষের দায়িত্ব যখন আমাকে দেওয়া হয়, আমার কি মনে থাকে যে আমি নিজেও হুকুমের অধীন?"
+    ],
+    "lessonEn": "The world is looked after by servants who act only on Allah's command; trust Him with what is not in your hands, and handle what is in them as a trust.",
+    "lessonBn": "এ জগতের দেখাশোনা করেন এমন বান্দারা, যাঁরা চলেন কেবল আল্লাহর হুকুমে। যা আপনার হাতে নেই, তা তাঁর উপর ছেড়ে দিন; আর যা হাতে আছে, আমানত মনে করে সামলান।"
   }
 };
 

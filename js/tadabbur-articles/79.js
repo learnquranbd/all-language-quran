@@ -467,6 +467,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "79:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Moving to Arranging",
+          "bn": "ছুটে চলা থেকে ব্যবস্থাপনায়"
+        },
+        "p": [
+          {
+            "en": "Fa-l-mudabbirati amra: then by those who arrange a matter. The fifth and last oath of the opening is again two Arabic words, a plural participle and the noun amr, a matter or a command. At-Tabari puts it plainly: the angels who arrange what they have been commanded of Allah's affair. Al-Muyassar says much the same at more length: the angels who carry out their Lord's command in what He has entrusted to them of the running of the universe. In both sentences the arranging begins with an order received.",
+            "bn": "ফাল-মুদাব্বিরাতি আমরা: তারপর শপথ তাদের, যারা কাজের ব্যবস্থা করে। সূরার শুরুর পঞ্চম ও শেষ শপথ এটি। এ আয়াতও আরবিতে দুই শব্দের: বহুবচনের একটি কর্তাবাচক শব্দ, আর আমর, যার অর্থ কাজ বা হুকুম। তাবারী সহজ করে বলেন: সেই ফেরেশতারা, আল্লাহর কাজের যেটুকুর হুকুম পেয়েছেন, তার ব্যবস্থা করেন। মুয়াসসার প্রায় একই কথা একটু খুলে বলে: সেই ফেরেশতারা, যাঁরা রবের হুকুম কার্যকর করেন, জগতের যেসব কাজের ব্যবস্থাপনা তিনি তাঁদের হাতে দিয়েছেন সেসব ক্ষেত্রে। দুই বাক্যেই ব্যবস্থাপনার শুরু হুকুম পাওয়া থেকে।"
+          },
+          {
+            "en": "The oaths before this one are heard mostly as movement: drawing out in 79:1, loosening in 79:2, swimming in 79:3, racing in 79:4. Here the movement arrives at a piece of work. That is this article's observation, not a commentator's. What the whole series is sworn for is discussed under 79:1, and how the oaths tie to the Day that follows is discussed under 79:6. This page keeps to three questions: who arranges, what they arrange, and whose the arranging really is.",
+            "bn": "এর আগের শপথগুলোতে মূলত চলার শব্দ শোনা যায়: ৭৯:১ আয়াতে টেনে বের করা, ৭৯:২ আয়াতে খুলে নেওয়া, ৭৯:৩ আয়াতে সাঁতার, ৭৯:৪ আয়াতে এগিয়ে যাওয়া। এখানে এসে সেই চলা একটা কাজে পৌঁছায়। কথাটা এ প্রবন্ধের নিজের, কোনো তাফসীরকারের নয়। পুরো শপথমালা কিসের জন্য, তা আছে ৭৯:১ আয়াতের আলোচনায়। পরের দিনটির সঙ্গে শপথগুলোর যোগ আছে ৭৯:৬ আয়াতের আলোচনায়। এ পাতা থাকবে তিনটি প্রশ্ন নিয়ে: কারা ব্যবস্থা করে, কিসের ব্যবস্থা করে, আর ব্যবস্থাপনাটা আসলে কার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Readers Come Together",
+          "bn": "যেখানে মতগুলো কাছে আসে"
+        },
+        "p": [
+          {
+            "en": "On the earlier oaths the commentators spread out among angels, death, stars, bows and ships. Here they draw close. Ibn Kathir names eight early authorities, Ali (RA), Mujahid, Ata, Abu Salih, al-Hasan, Qatada, ar-Rabi' ibn Anas and as-Suddi, who all said: they are the angels. He adds that they did not differ over this. At-Tabari says the people of interpretation held the same, and gives it from Qatada by two chains. Al-Qurtubi opens with al-Qushayri, who goes as far as to report a consensus that angels are meant.",
+            "bn": "আগের শপথগুলোতে তাফসীরকারদের মত ছড়িয়ে গিয়েছিল ফেরেশতা, মৃত্যু, তারকা, ধনুক আর জাহাজের মধ্যে। এখানে এসে তাঁরা কাছাকাছি। ইবন কাসীর প্রথম যুগের আটজনের নাম নেন: আলী (রাঃ), মুজাহিদ, আতা, আবু সালিহ, হাসান, কাতাদা, রাবী ইবন আনাস ও সুদ্দী। সবার কথা একটাই: এঁরা ফেরেশতা। তিনি যোগ করেন, এ নিয়ে তাঁদের মতভেদ হয়নি। তাবারী বলেন, ব্যাখ্যাকারেরাও এ কথাই বলেছেন, আর কাতাদা থেকে দুই সনদে তা আনেন। কুরতুবী শুরু করেন কুশাইরীকে দিয়ে, যিনি এখানে ফেরেশতা উদ্দেশ্য হওয়ার উপর ইজমার কথাই জানান।"
+          },
+          {
+            "en": "Two details belong beside this. Al-Qurtubi follows al-Qushayri at once with al-Mawardi, who counts two views and gives the angels as the view of the majority. And Ibn Kathir remarks that Ibn Jarir, that is at-Tabari, did not settle what is meant in any of these oaths; on this verse he only related that they are angels, neither affirming nor denying it. At-Tabari's own text on this verse opens with the gloss given in the first section, the angels who arrange what they have been commanded, and then brings the reports from Qatada. Both are set down here as they stand, and this article does not rule between them.",
+            "bn": "এর পাশে দুটি খুঁটিনাটি রাখা দরকার। কুশাইরীর পরপরই কুরতুবী আনেন মাওয়ার্দীর কথা। মাওয়ার্দী গোনেন দুটি মত, আর ফেরেশতার মতটিকে বলেন অধিকাংশের মত। ওদিকে ইবন কাসীর মন্তব্য করেন, ইবন জারীর, মানে তাবারী, এসব শপথের কোনোটিতেই উদ্দেশ্য কী তা চূড়ান্ত করে বলেননি। এ আয়াতে তিনি কেবল জানিয়েছেন যে এঁরা ফেরেশতা, নিজে সাব্যস্তও করেননি, নাকচও করেননি। এ আয়াতে তাবারীর নিজের লেখা শুরু হয় প্রথম অংশে দেওয়া ব্যাখ্যাটি দিয়ে: সেই ফেরেশতারা, যাঁরা হুকুম পাওয়া কাজের ব্যবস্থা করেন। এরপর আসে কাতাদার বর্ণনাগুলো। দুটি কথাই যেমন আছে তেমন রাখা হলো, এ প্রবন্ধ এর মধ্যে কোনো রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Second View, the Seven Planets",
+          "bn": "দ্বিতীয় মত, সাতটি গ্রহ"
+        },
+        "p": [
+          {
+            "en": "The other view in al-Mawardi's count is al-kawakib as-sab'a, the seven planets. Khalid ibn Ma'dan related it from Mu'adh ibn Jabal (RA), al-Qurtubi reports, without giving a fuller chain. How could planets arrange anything? He records two answers. One is that they arrange their own rising and setting. The other is that what they arrange is what Allah has decreed in them of the turning of conditions. On either answer the bodies in the sky are not masters of anything: they keep to a course, or they carry a decree.",
+            "bn": "মাওয়ার্দীর গোনা অন্য মতটি হলো আল-কাওয়াকিব আস-সাবআ, সাতটি গ্রহ। কুরতুবী জানান, খালিদ ইবন মাদান এটি বর্ণনা করেছেন মুআয ইবন জাবাল (রাঃ) থেকে। পুরো সনদ তিনি দেননি। কিন্তু গ্রহ আবার ব্যবস্থা করবে কী করে? তিনি দুটি জবাব লিখেছেন। এক, তারা ব্যবস্থা করে নিজেদের উদয় আর অস্তের। দুই, অবস্থার যে পালাবদল আল্লাহ তাদের মধ্যে ফয়সালা করে রেখেছেন, সেটাই তাদের ব্যবস্থাপনা। যে জবাবই নিন, আকাশের এই বস্তুগুলো কোনো কিছুর মালিক নয়। তারা হয় নিজের পথে চলে, নয়তো একটা ফয়সালা বয়ে নেয়।"
+          },
+          {
+            "en": "Al-Qushayri also relates this view in his commentary, al-Qurtubi says, with the thought that Allah has tied much of the arranging of the world's affairs to the movements of the stars. The arranging is then ascribed to them although it is from Allah, just as a thing may be called by the name of what lies next to it. So even the reading that gives the word to the planets takes care to say that the act is not theirs. It is a manner of speaking, and al-Qurtubi's passage explains it as one.",
+            "bn": "কুরতুবী বলেন, কুশাইরীও নিজের তাফসীরে এ মতটি এনেছেন। সঙ্গে আছে এই ভাবনা: জগতের কাজকর্মের ব্যবস্থাপনার অনেকখানি আল্লাহ তারকাদের চলাচলের সঙ্গে জুড়ে দিয়েছেন। তাই ব্যবস্থাপনার কথাটা তাদের দিকে সম্বন্ধ করা হয়, যদিও তা আল্লাহর পক্ষ থেকেই। পাশের জিনিসের নামে কোনো জিনিসকে যেমন ডাকা হয়, এ-ও তেমনি। অর্থাৎ যে মত শব্দটা গ্রহদের দেয়, সে মতও সাবধানে বলে দেয় যে কাজটা তাদের নয়। এ হলো কথা বলার একটা ধরন, আর কুরতুবীর আলোচনায় সেভাবেই এর ব্যাখ্যা এসেছে।"
+          },
+          {
+            "en": "Nothing here opens a door to horoscopes; that conclusion is this article's own. In 16:12 the stars are subjected, by His command. A general narration in Sahih al-Bukhari (846), not attached to this verse, draws the line for rain: the one who credits it to Allah's bounty and mercy is set against the one who credits it to a star. Its wording is in the article on 10:21. A birth date or a planet's place tells nobody what has been arranged for them.",
+            "bn": "এখানে রাশিফলের কোনো দরজা খোলে না। এ সিদ্ধান্ত এ প্রবন্ধের নিজের। ১৬:১২ আয়াতে তারকারা অধীন, তাঁরই হুকুমে। সহীহ বুখারীর (৮৪৬) একটি সাধারণ বর্ণনা বৃষ্টির বেলায় সীমারেখাটা টেনে দেয়, যদিও তা এ আয়াতের সঙ্গে যুক্ত নয়। সেখানে একদিকে সেই মানুষ, যে বৃষ্টিকে আল্লাহর অনুগ্রহ ও রহমত বলে; অন্যদিকে সে, যে বলে অমুক তারকার কারণে বৃষ্টি হয়েছে। হাদীসটির শব্দ আছে ১০:২১ আয়াতের প্রবন্ধে। কারও জন্য কী ঠিক করা আছে, জন্মতারিখ বা গ্রহের অবস্থান তা বলে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bringing the Lawful and Unlawful",
+          "bn": "হালাল-হারাম নিয়ে নেমে আসা"
+        },
+        "p": [
+          {
+            "en": "If the arrangers are angels, what is their arranging? Al-Qurtubi's first answer is not about weather at all. It is their coming down with the lawful and the unlawful and the details of it, a view he gives to Ibn Abbas (RA), Qatada and others. He then guards the point: this belongs to Allah, exalted be His praise, but since the angels came down with it they were named for it. On this reading a rule of halal and haram, learned at a kitchen table, is one of the matters the verse has in view.",
+            "bn": "ব্যবস্থাকারীরা যদি ফেরেশতা হন, তবে তাঁদের ব্যবস্থাপনাটা কী? কুরতুবীর প্রথম জবাবে ঝড়বৃষ্টির কথা নেই। তা হলো হালাল-হারাম ও তার বিস্তারিত নিয়ে তাঁদের নেমে আসা। এ মত তিনি দেন ইবন আব্বাস (রাঃ), কাতাদা ও আরও অনেকের নামে। তারপর কথাটা আগলে দেন: এ কাজ আসলে মহান আল্লাহর, তবে ফেরেশতারা তা নিয়ে নেমেছেন বলে তাঁদের এ নাম দেওয়া হয়েছে। এ ব্যাখ্যায়, রান্নাঘরে বসে শেখা হালাল-হারামের একটা মাসআলাও এ আয়াতের নজরে থাকা বিষয়গুলোর একটি।"
+          },
+          {
+            "en": "He supports it with two verses that speak the same way. In 26:193 the Trustworthy Spirit came down with it, and in 2:97 he brought it down upon your heart. Al-Qurtubi explains the second: Jibril (AS) brought it down upon the heart of Muhammad ﷺ, and Allah is the One who sent it down. One descent, then, can be told of the messenger who carried it and of the Lord who sent it, with no rivalry between them. The first of the two has its own article, on 26:193.",
+            "bn": "এর পক্ষে তিনি এমন দুটি আয়াত আনেন, যেখানে কথার ধরন একই। ২৬:১৯৩ আয়াতে বিশ্বস্ত রূহ তা নিয়ে নেমেছেন, আর ২:৯৭ আয়াতে তিনি তা আপনার হৃদয়ে নামিয়েছেন। দ্বিতীয়টি কুরতুবী বুঝিয়ে দেন: জিবরীল (আঃ) তা মুহাম্মাদ ﷺ-এর হৃদয়ে নামিয়েছেন, আর নাযিল করেছেন আল্লাহই। একই নেমে আসার কথা তাই বাহকের নামেও বলা যায়, আবার যিনি পাঠিয়েছেন সেই রবের নামেও বলা যায়। দুইয়ের মধ্যে কোনো রেষারেষি নেই। দুটির প্রথমটি নিয়ে আলাদা প্রবন্ধ আছে, ২৬:১৯৩ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wind, Rain and Growing Things",
+          "bn": "বাতাস, বৃষ্টি আর যা কিছু বাড়ে"
+        },
+        "p": [
+          {
+            "en": "A second answer looks at the ground under us. Ata related from Ibn Abbas (RA), in al-Qurtubi, that the angels were put in charge of arranging the conditions of the earth, in winds, rains and other things. As-Sa'di's list is the longest: Allah has charged them with arranging many of the affairs of the upper world and the lower, among them rains, plants, trees, winds, seas, unborn children, animals, the Garden and the Fire. He says many of the affairs, not all, and he does not say which angel has which.",
+            "bn": "দ্বিতীয় জবাব তাকায় আমাদের পায়ের নিচের মাটির দিকে। কুরতুবীতে আতা ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, পৃথিবীর অবস্থার ব্যবস্থাপনা ফেরেশতাদের হাতে দেওয়া হয়েছে: বাতাস, বৃষ্টি ও এমন আরও কিছু। সবচেয়ে লম্বা তালিকা সাদীর। উপরের ও নিচের জগতের অনেক কাজের ব্যবস্থাপনা আল্লাহ তাঁদের দিয়েছেন। তার মধ্যে আছে বৃষ্টি, উদ্ভিদ, গাছপালা, বাতাস, সাগর, গর্ভের শিশু, প্রাণীকুল, জান্নাত ও জাহান্নাম। তিনি বলেন অনেক কাজ, সব কাজ নয়। কোন ফেরেশতার ভাগে কোনটি, তা-ও তিনি বলেন না।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi both add here the saying of Abd ar-Rahman ibn Sabit about four who arrange the world's affairs: Jibril, Mika'il, the angel of death and Israfil. Al-Qurtubi brings the same saying to 32:5, and its list is given in that article. In Mika'il's share one word differs. On 32:5 al-Qurtubi gives him the rain and the water; on this verse both books give him the rain and the plants. It is Ibn Sabit's own saying in both places, and neither book presents it as a hadith.",
+            "bn": "আবদুর রহমান ইবন সাবিতের একটি কথা কুরতুবী ও বাগাভী দুজনেই এখানে আনেন। দুনিয়ার কাজের ব্যবস্থা করেন চারজন: জিবরীল, মীকাঈল, মালাকুল মউত ও ইসরাফীল। একই কথা কুরতুবী ৩২:৫ আয়াতেও এনেছেন, আর কার কী কাজ তার তালিকা আছে সেই প্রবন্ধে। মীকাঈলের ভাগে একটা শব্দের ফারাক আছে। ৩২:৫ আয়াতে কুরতুবী তাঁকে দেন বৃষ্টি ও পানি, আর এ আয়াতে দুই কিতাবেই বৃষ্টি ও উদ্ভিদ। দুই জায়গাতেই এটি ইবন সাবিতের নিজের কথা। কোনো কিতাবই একে হাদীস বলে পেশ করেনি।"
+          },
+          {
+            "en": "Al-Baghawi puts one more line first, from Ibn Abbas (RA): they are the angels, put in charge of matters that Allah, Mighty and Majestic, made known to them how to carry out. Al-Qurtubi has nearly the same words with no name attached. The line is short, but it adds something the lists leave out. The angels were given the knowledge along with the charge. Nobody in this picture was handed a task and left to guess at it.",
+            "bn": "বাগাভী সবার আগে রাখেন ইবন আব্বাস (রাঃ)-এর একটি কথা: এঁরা ফেরেশতা, যাঁদের এমন সব কাজের ভার দেওয়া হয়েছে, যা কীভাবে করতে হবে মহান আল্লাহ তাঁদের জানিয়ে দিয়েছেন। কুরতুবীতেও প্রায় একই কথা আছে, তবে কারও নাম ছাড়া। বাক্যটা ছোট, কিন্তু তালিকাগুলোতে যা নেই এমন একটা কথা এতে আছে। দায়িত্বের সঙ্গে ফেরেশতারা জ্ঞানটুকুও পেয়েছেন। এ ছবিতে কাউকে কাজ ধরিয়ে দিয়ে আন্দাজের উপর ছেড়ে দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Angel Who Keeps Asking",
+          "bn": "যে ফেরেশতা জিজ্ঞেস করতে থাকেন"
+        },
+        "p": [
+          {
+            "en": "One item in as-Sa'di's list, unborn children, has a narration in Sahih al-Bukhari (318) that shows such a charge at work: Narrated Anas bin Malik: The Prophet (ﷺ) said, \"At every womb Allah appoints an angel who says, 'O Lord! A drop of semen, O Lord! A clot. O Lord! A little lump of flesh.\" Then if Allah wishes (to complete) its creation, the angel asks, (O Lord!) Will it be a male or female, a wretched or a blessed, and how much will his provision be? And what will his age be?' So all that is written while the child is still in the mother's womb.\"",
+            "bn": "সাদীর তালিকার একটি বিষয় গর্ভের শিশু। এমন দায়িত্ব কীভাবে পালিত হয়, সহীহ বুখারীর (৩১৮) একটি বর্ণনায় তা দেখা যায়। আনাস ইবন মালিক (রাঃ) থেকে বর্ণিত, নবী ﷺ বলেছেন: \"আল্লাহ প্রতিটি গর্ভে একজন ফেরেশতা নিযুক্ত করেছেন। তিনি বলেন: হে রব, শুক্রবিন্দু! হে রব, জমাট রক্ত! হে রব, মাংসপিণ্ড! তারপর আল্লাহ যখন তার সৃষ্টি পূর্ণ করতে চান, ফেরেশতা জিজ্ঞেস করেন: ছেলে, না মেয়ে? দুর্ভাগা, না সৌভাগ্যবান? তার রিজিক কতটুকু? তার আয়ু কত? এভাবে মায়ের পেটে থাকতেই তা লেখা হয়ে যায়।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "None of the commentaries read here attaches this narration to the verse, or any other from the standard collections; it is a general one, set here beside as-Sa'di's word. What it shows is an angel with a real charge who settles nothing. At each stage he reports to his Lord, and on every point that matters he asks. The answers are Allah's. What was written for a particular child is known to Him, and the narration gives no one a way to read it in another person's face, body or fortunes.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ বর্ণনাকে আয়াতটির সঙ্গে যুক্ত করেনি, প্রসিদ্ধ হাদীসগ্রন্থের অন্য কোনো বর্ণনাকেও নয়। এটি সাধারণ বর্ণনা, সাদীর একটা শব্দের পাশে রাখা হলো। এতে আমরা এমন এক ফেরেশতাকে দেখি, যাঁর দায়িত্ব সত্যিকারের, অথচ ফয়সালা একটাও তাঁর নয়। প্রতিটি ধাপে তিনি রবকে জানান, আর গুরুত্বের প্রতিটি বিষয়ে জিজ্ঞেস করেন। জবাব আল্লাহর। কোন শিশুর জন্য কী লেখা হয়েছে, তা তিনিই জানেন। কারও চেহারা, শরীর বা অবস্থা দেখে সে লেখা পড়ে ফেলার কোনো উপায় এ বর্ণনা কাউকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Is Prepared After Death",
+          "bn": "মৃত্যুর পরের আয়োজন"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an keeps this oath with the angels of death and calls the arranging their last task. Those commanded to comfort the deserving souls gather the means of comfort, and those commanded to punish organise the means of that. From this it concludes that the verses show reward and punishment in the grave, or barzakh, with recompense still to come on the Day of Judgment. For the details it refers to a long narration of al-Bara' ibn Azib (RA) from the Musnad of Ahmad, which is only mentioned here.",
+            "bn": "মাআরিফুল কুরআন এ শপথকে মৃত্যুর ফেরেশতাদের সঙ্গেই রাখে, আর এই ব্যবস্থাপনাকে বলে তাঁদের শেষ কাজ। যাঁরা যোগ্য রূহকে আরাম দেওয়ার হুকুম পেয়েছেন, তাঁরা আরামের উপকরণ জোগাড় করেন। যাঁরা শাস্তির হুকুম পেয়েছেন, তাঁরা তার আয়োজন করেন। এ থেকে তাফসীরটির সিদ্ধান্ত, আয়াতগুলো কবর বা বরযখের পুরস্কার ও শাস্তির কথা দেখায়, আর কিয়ামতের দিনের প্রতিদান তখনো বাকি থাকে। বিস্তারিতের জন্য সেখানে মুসনাদে আহমাদ থেকে বারা ইবন আযিব (রাঃ)-এর একটি দীর্ঘ বর্ণনার কথা বলা হয়েছে। এখানে তার শুধু উল্লেখ রইল।"
+          },
+          {
+            "en": "This is a narrower field than as-Sa'di's rain and seas, and the two are not rivals: he too ends his list with the Garden and the Fire. The verse itself says only that a matter is arranged. It names no person and no group, and it licenses nothing against any living person or community. No one may say of a neighbour, or of someone already buried, which kind of angel was sent to them. That was arranged by a command we did not hear.",
+            "bn": "সাদীর বৃষ্টি আর সাগরের তুলনায় এ ক্ষেত্রটা ছোট, তবে দুটির মধ্যে বিরোধ নেই। তাঁর তালিকাও শেষ হয় জান্নাত ও জাহান্নামে। আয়াত নিজে শুধু বলে, একটা কাজের ব্যবস্থা হয়। কোনো ব্যক্তির নাম নেয় না, কোনো দলেরও না, আর জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। প্রতিবেশী হোক বা কবরে চলে যাওয়া কেউ, তার কাছে কেমন ফেরেশতা পাঠানো হয়েছিল তা বলার অধিকার কারও নেই। সে ব্যবস্থা হয়েছে এমন এক হুকুমে, যা আমরা শুনিনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verb, Two Subjects",
+          "bn": "এক ক্রিয়া, দুই কর্তা"
+        },
+        "p": [
+          {
+            "en": "Al-Hasan, in Ibn Kathir, added a phrase to the common answer: the angels arrange the matter from the heaven to the earth. Ibn Kathir at once supplies what is meant: by the command of their Lord, Mighty and Majestic. A listener may recall 32:5, where the same verb and the same two ends appear, He arranges the matter from the heaven to the earth, and there the One who arranges is Allah. The commentaries read here do not make that comparison at this verse; it is this article's own.",
+            "bn": "সবার দেওয়া জবাবের সঙ্গে হাসান একটা কথা যোগ করেন, ইবন কাসীর তা এনেছেন: ফেরেশতারা আসমান থেকে জমিন পর্যন্ত কাজের ব্যবস্থা করেন। সঙ্গে সঙ্গে ইবন কাসীর বুঝিয়ে দেন, এর মানে তাঁদের মহান রবের হুকুমে। শ্রোতার মনে পড়তে পারে ৩২:৫ আয়াতের কথা। সেখানেও একই ক্রিয়া, একই দুই প্রান্ত: তিনি আসমান থেকে জমিন পর্যন্ত কাজের ব্যবস্থা করেন। আর সেখানে ব্যবস্থা করেন আল্লাহ। এখানে পড়া তাফসীরগুলো এ আয়াতে সেই তুলনা টানেনি, তুলনাটা এ প্রবন্ধের।"
+          },
+          {
+            "en": "The two do not compete. Of the same verb in 10:3 Mujahid said that He decrees it alone, as that article reports. The angels here arrange what they were commanded, in at-Tabari's words, and carry out what was entrusted to them, in al-Muyassar's. Nearly every writer read for this verse says something of the kind, each in his own way. So an oath that honours these servants gives no reason to call on them. Whoever needs a matter arranged asks the One whose command they carry out.",
+            "bn": "দুইয়ের মধ্যে কোনো টানাটানি নেই। ১০:৩ আয়াতের একই ক্রিয়া নিয়ে মুজাহিদ বলেছিলেন, তিনি একাই ফয়সালা করেন; সে প্রবন্ধে তা আছে। আর এখানে ফেরেশতারা, তাবারীর কথায়, যার হুকুম পেয়েছেন তার ব্যবস্থা করেন। মুয়াসসারের কথায়, তাঁদের হাতে যা দেওয়া হয়েছে তা কার্যকর করেন। এ আয়াতে যাঁদের লেখা পড়া হলো, তাঁদের প্রায় সবাই নিজের মতো করে এমন কথা বলেছেন। তাই যে শপথ এই বান্দাদের সম্মান দেয়, তা তাঁদের কাছে চাওয়ার কারণ হয় না। কোনো কাজের ব্যবস্থা দরকার হলে চাইতে হয় তাঁরই কাছে, যাঁর হুকুম তাঁরা পালন করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Work Done Under Command",
+          "bn": "হুকুমের অধীনে কাজ"
+        },
+        "p": [
+          {
+            "en": "What follows is this article's own reflection. Most worry is a kind of arranging that never ends: the exam, the visa, the test result, the child who has not called. Some of it is ours to do, and the rest was never in our hands. The verse lets a tired person put that second part down. The world was being looked after last night while they slept, by servants acting on the command of a Lord who does not sleep.",
+            "bn": "এরপরের কথাগুলো এ প্রবন্ধের নিজের ভাবনা। দুশ্চিন্তার বেশির ভাগই এমন এক ব্যবস্থাপনা, যার শেষ নেই: পরীক্ষা, ভিসা, রিপোর্টের ফল, যে সন্তান এখনো ফোন করেনি। এর কিছুটা আমাদের করার, বাকিটা কখনোই আমাদের হাতে ছিল না। ক্লান্ত মানুষকে এ আয়াত সেই বাকিটুকু নামিয়ে রাখতে দেয়। গত রাতে সে যখন ঘুমিয়ে ছিল, তখনো জগতের দেখাশোনা চলছিল। তা করছিলেন এমন বান্দারা, যাঁরা চলেন সেই রবের হুকুমে, যাঁর ঘুম নেই।"
+          },
+          {
+            "en": "The first part remains, and here the angels are an example as well as a comfort. They are given a matter, they are taught it, and they carry it out as commanded. A mother dividing a small income, a clerk with a stranger's file, a son settling his late father's debts: each has been handed an amr. It can be done carelessly because no one is watching, or done as a thing entrusted. The question to take away is which matter is on my desk today, and whose command I am doing it under.",
+            "bn": "করার অংশটা তবু থেকে যায়, আর সেখানে ফেরেশতারা সান্ত্বনার সঙ্গে আদর্শও। তাঁদের একটা কাজ দেওয়া হয়, শিখিয়ে দেওয়া হয়, আর হুকুমমতো তাঁরা তা পালন করেন। যে মা অল্প আয় ভাগ করে সংসার চালান, যে কেরানির টেবিলে অচেনা মানুষের ফাইল, যে ছেলে মৃত বাবার দেনা শোধ করছে, প্রত্যেকের হাতে একটা আমর এসেছে। কেউ দেখছে না বলে তা হেলাফেলায় করা যায়, আবার আমানত মনে করেও করা যায়। প্রশ্নটা তাই এই: আজ আমার সামনে কোন কাজ, আর তা আমি করছি কার হুকুমে?"
+          }
+        ]
+      }
+    ]
+  },
   "79:6": {
     "sections": [
       {
