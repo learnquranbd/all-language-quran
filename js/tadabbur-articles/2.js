@@ -21651,6 +21651,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:220": {
+    "sections": [
+      {
+        "h": {
+          "en": "Finishing the Thought About Reflection",
+          "bn": "আগের আয়াতের অসমাপ্ত কথা"
+        },
+        "p": [
+          {
+            "en": "Fi d-dunya wa-l-akhira: about this world and the Hereafter. The verse opens in the middle of a sentence that began at the close of 2:219, so that you may reflect. The reflection there gives what Ibn 'Abbas (RA), Qatada and Ibn Jurayj said about it, and the reading that ties it to spending. Al-Baghawi says most commentators join the words like this: Allah makes clear to you the signs about this world and the Hereafter, so that you may reflect on how this world passes and want less of it, and on how the next comes and stays, and long for it.",
+            "bn": "ফিদ দুনইয়া ওয়াল আখিরাহ: দুনিয়া ও আখিরাত নিয়ে। আয়াতটি শুরু হয়েছে এক বাক্যের মাঝখান থেকে। বাক্যের প্রথম অংশ, 'যাতে তোমরা চিন্তা করো', রয়ে গেছে ২:২১৯ আয়াতের শেষে। এ নিয়ে ইবন আব্বাস (রাঃ), কাতাদা ও ইবন জুরাইজের কথা সেখানকার আলোচনায় আছে, দান-খরচের সঙ্গে জোড়া পাঠটিও আছে। বাগাভী বলেন, অধিকাংশ মুফাসসির শব্দগুলোকে এভাবে জোড়েন: আল্লাহ দুনিয়া ও আখিরাতের ব্যাপারে নিদর্শনগুলো তোমাদের কাছে স্পষ্ট করেন, যাতে তোমরা চিন্তা করো। দুনিয়া যে ফুরিয়ে যায় তা ভেবে তার মোহ কমাবে, আর আখিরাত যে আসছে ও থেকে যাবে তা ভেবে তার দিকে ঝুঁকবে।"
+          },
+          {
+            "en": "Ibn Kathir takes the signs widely: Allah's rulings, His promise and His warning. As-Sa'di hears two things to think about: the wisdom inside Allah's law, whose commands hold the good of both worlds, and how fast this world runs out, while the Hereafter stays and is the home of recompense. The verse then turns to a child's food and money, where both worlds meet. That last link is this reflection's own.",
+            "bn": "ইবন কাসীর নিদর্শন কথাটাকে বড় করে ধরেন: আল্লাহর বিধান, তাঁর ওয়াদা আর তাঁর সতর্কবাণী। সা'দীর মতে ভাবার বিষয় দুটি। প্রথমটি আল্লাহর শরীয়তের ভেতরের হিকমত, যার প্রতিটি হুকুমে দুনিয়া-আখিরাত দুয়েরই কল্যাণ আছে। দ্বিতীয়টি হলো, দুনিয়া কত তাড়াতাড়ি ফুরায়, অথচ আখিরাত থেকে যায় আর সেটাই প্রতিদানের ঘর। এরপরই আয়াত চলে আসে এক শিশুর খাবার আর টাকাপয়সার কথায়। দুই জগৎ এখানে এসে মেলে। এই শেষ যোগসূত্রটি আমাদের নিজেদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Plates Kept Apart From Fear",
+          "bn": "ভয়ে আলাদা করা থালা"
+        },
+        "p": [
+          {
+            "en": "Wa-yas'alunaka 'ani l-yatama: and they ask you about orphans. The Muyassar describes them as those whose fathers died before they came of age, and the question as how to deal with them in daily life and in their wealth. Why ask now? Most of the reports at-Tabari gathers say that other verses had frightened people: the order not to approach an orphan's property except in the best way, in 6:152 and 17:34, and the threat in 4:10. 'Abd ar-Rahman ibn Abi Layla says they grew wary of everything, even the water. The reflection on 17:34 gives Qatada's account.",
+            "bn": "ওয়া ইয়াসআলূনাকা আনিল ইয়াতামা: তারা আপনাকে এতিমদের কথা জিজ্ঞেস করে। মুয়াসসারের ভাষায় এতিম তারা, বালেগ হওয়ার আগেই যাদের বাবা মারা গেছেন। আর প্রশ্নটা ছিল, রোজকার জীবনে ও সম্পদের ব্যাপারে তাদের সঙ্গে কীভাবে চলতে হবে। প্রশ্নটা তখন উঠল কেন? তাবারীর জড়ো করা বেশির ভাগ বর্ণনা বলে, অন্য কিছু আয়াত মানুষের মনে ভয় ধরিয়ে দিয়েছিল। ৬:১৫২ ও ১৭:৩৪ আয়াতে হুকুম এসেছিল, সবচেয়ে ভালো পন্থা ছাড়া এতিমের সম্পদের কাছেও না যেতে। আর ৪:১০ আয়াতে ছিল কঠিন হুঁশিয়ারি। আবদুর রহমান ইবন আবি লায়লা বলেন, তাঁরা সবকিছুতেই সাবধান হয়ে গেলেন, এমনকি পানিতেও। কাতাদার বর্ণনাটি আছে ১৭:৩৪-এর আলোচনায়।"
+          },
+          {
+            "en": "Ibn 'Abbas (RA) tells it in Abu Dawud (2871), given here only in gist. After those verses, anyone caring for an orphan began to keep the child's food and drink away from his own, and the child's leftovers were put by until he ate them or they went bad. It became a burden, they told the Prophet ﷺ, this verse came down, and the two shares were joined again. An-Nasa'i has shorter forms (3669 and 3670). Neither collector states a grading.",
+            "bn": "আবু দাউদে (২৮৭১) ঘটনাটি বলেছেন ইবন আব্বাস (রাঃ)। এখানে শুধু তার সারকথা দেওয়া হলো। ওই আয়াতগুলোর পর যার কাছে এতিম ছিল, সে তার খাবার-পানীয় নিজের খাবার-পানীয় থেকে সরিয়ে রাখতে লাগল। শিশুটির খাবার থেকে যা বাঁচত, তা তোলা থাকত, যতক্ষণ না সে খায় বা তা নষ্ট হয়। এতে তারা কষ্টে পড়ে গেল, নবী ﷺ-কে জানাল। তখন এ আয়াত নাযিল হলো, আর দুই ভাগ আবার এক হলো। নাসাঈতে এর ছোট দুটি রূপ আছে (৩৬৬৯ ও ৩৬৭০)। দুই সংকলকের কেউই এর মান বলেননি।"
+          },
+          {
+            "en": "Others told the background differently. As-Suddi, in at-Tabari, says the strictness was an Arab habit: they would not eat with an orphan from one bowl, ride a camel of his or use a servant of his, so they came and asked. Ad-Dahhak also places the scruple in the days before Islam, until hardship made people need the orphans' wealth. Al-Qurtubi relays, only as 'it is said', that the Arabs feared bad luck in sharing meals from orphans' wealth. At-Tabari lists the accounts and goes on to the meaning without choosing one.",
+            "bn": "পেছনের ঘটনা অন্যরা বলেছেন অন্যভাবে। তাবারীতে সুদ্দী বলেন, এই কড়াকড়ি ছিল আরবদের পুরোনো অভ্যাস। এতিমের সঙ্গে তারা এক পাত্রে খেত না, তার উটে চড়ত না, তার খাদেমকেও কাজে লাগাত না। তাই তারা এসে জিজ্ঞেস করল। দাহহাকও এই সংকোচকে ইসলামের আগের সময়ের বলেন, পরে অভাবে পড়ে মানুষের এতিমের সম্পদের দরকার হয়ে পড়ে। কুরতুবী শুধু 'বলা হয়' বলে জানান, এতিমের সম্পদ থেকে একসঙ্গে খাওয়াকে আরবরা অশুভ ভাবত। তাবারী বর্ণনাগুলো পরপর সাজিয়ে অর্থের আলোচনায় চলে যান, কোনো একটি বেছে নেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Good, Named First",
+          "bn": "সবার আগে তাদের ভালো"
+        },
+        "p": [
+          {
+            "en": "Qul islahun lahum khayr: say, setting things right for them is best. At-Tabari explains: when you do them the favour of putting their wealth in order, taking nothing from it and no return for your trouble, that is better for you with Allah and greater in reward, and better for them in this life, because their wealth stays whole. As-Sa'di describes the work itself: keeping their wealth, guarding it and trading with it. The Muyassar makes it a standing instruction: always do what is most useful for them.",
+            "bn": "কুল ইসলাহুল লাহুম খাইর: বলুন, তাদের জন্য সবকিছু ঠিকঠাক করে দেওয়াই উত্তম। তাবারী বুঝিয়ে বলেন, আপনি যদি দয়া করে তাদের সম্পদ গুছিয়ে দেন, সেখান থেকে কিছু না নেন, খাটুনির বদলাও না চান, তবে আল্লাহর কাছে তা আপনার জন্য উত্তম, তার সওয়াবও বড়। আর এ দুনিয়ায় তা তাদের জন্যও ভালো, কারণ তাদের সম্পদ পুরোটাই থেকে যায়। কাজটা কী, সা'দী তা বলে দেন: তাদের সম্পদ হেফাজত করা, আগলে রাখা, তা দিয়ে ব্যবসা করা। মুয়াসসার একে বানায় সব সময়ের নির্দেশ: তাদের জন্য যা সবচেয়ে উপকারী, সর্বদা তা-ই করো।"
+          },
+          {
+            "en": "How does this clause stand beside the next, on mixing? Ibn Kathir reads it as setting right 'ala hida, with the orphan's share kept separate, and then finds no harm in joining the two. As-Suddi says that setting the orphan's wealth and affairs in order is good, and that mixing is better still: eating with him and feeding him, riding his animal and giving him a ride, using his servant and serving him. At-Tabari reads this clause as help that takes nothing in return, and the next as leave to share.",
+            "bn": "ঠিক পরেই আছে মেলামেশার কথা। তার পাশে এ অংশটি কীভাবে বসে? ইবন কাসীর এর অর্থ করেন 'আলা হিদাহ', অর্থাৎ এতিমের ভাগ আলাদা রেখে তা ঠিকঠাক করা। তারপর দুই ভাগ মিলিয়ে নেওয়াতেও তিনি কোনো দোষ দেখেন না। সুদ্দী বলেন, এতিমের সম্পদ ও বিষয়-আশয় গুছিয়ে দেওয়া ভালো। আর মিলেমিশে থাকা আরও ভালো: তার সঙ্গে খাওয়া, তাকে খাওয়ানো, তার বাহনে চড়া, তাকেও চড়ানো, তার খাদেমকে কাজে লাগানো, তার সেবাও করা। তাবারীর পাঠে এ অংশের অর্থ এমন সাহায্য, যা বিনিময়ে কিছু নেয় না, আর পরের অংশে আছে শরিক হওয়ার অনুমতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Went Into One Pot",
+          "bn": "এক হাঁড়িতে কী কী উঠল"
+        },
+        "p": [
+          {
+            "en": "Wa-in tukhalituhum: and if you mix with them. Mix what? The early readers answered from the households they knew. Mujahid spoke of grazing the animals and of what is eaten with bread. Ibn 'Abbas, as Ibn Jurayj relates it, spoke of milk, a servant's work and riding animals, and Ibn Jurayj added the home, saying that homes were hard to come by in those days. Ar-Rabi' said there is no harm if the guardian in charge of the orphans rides the animal, drinks the milk or is served by the servant, and ad-Dahhak names the same three.",
+            "bn": "ওয়া ইন তুখালিতূহুম: আর যদি তোমরা তাদের সঙ্গে মিলেমিশে থাকো। কী মেলানোর কথা হচ্ছে? প্রথম যুগের ব্যাখ্যাকারেরা উত্তর দিয়েছেন নিজেদের চেনা সংসার থেকে। মুজাহিদ বলেছেন পশু চরানো আর রুটির সঙ্গে খাওয়ার তরকারির কথা। ইবন জুরাইজের বর্ণনায় ইবন আব্বাস (রাঃ) বলেছেন দুধ, খাদেমের কাজ আর বাহনের কথা। ইবন জুরাইজ নিজে যোগ করেছেন বসতঘর, কারণ সে সময় ঘর পাওয়া কঠিন ছিল। রাবী' বলেছেন, এতিমের দায়িত্ব যার হাতে, সে তার পশুতে চড়লে, দুধ খেলে বা খাদেমের সেবা নিলে দোষ নেই। দাহহাকও এ তিনটির কথাই বলেছেন।"
+          },
+          {
+            "en": "At-Tabari's own reading is wide. You become partners with them in spending, food, drink and housing, and receive something from their wealth in return for seeing to their affairs, looking on them as a caring brother does, within what Allah has made binding. That, he says, is lawful for you, because you are brothers to one another. Al-Baghawi reads it much the same way, adding that you repay what you take, and quotes Mujahid on the clause before: the guardian is generous to them with his own food, not with the orphan's. As-Sa'di extends the permission to contracts too, on condition that the orphans are not harmed.",
+            "bn": "তাবারীর নিজের পাঠ বেশ প্রশস্ত। খরচে, খাবারে, পানীয়ে আর বসবাসে তোমরা তাদের শরিক হলে। তাদের কাজকর্ম দেখাশোনার বদলে তাদের সম্পদ থেকে কিছু সুবিধাও পেলে। তবে তাদের দিকে তাকাবে মমতাময় ভাই যেভাবে ভাইয়ের দিকে তাকায়, আর থাকবে আল্লাহ যা আবশ্যক করেছেন তার ভেতরে। তাবারী বলেন, এটা তোমাদের জন্য হালাল, কারণ তোমরা একে অন্যের ভাই। বাগাভীর পাঠও প্রায় তাই। তিনি যোগ করেন, তাদের সম্পদ থেকে যা পেলে, তার প্রতিদানও তাদের দেবে। আগের অংশে তিনি মুজাহিদের একটি কথাও আনেন: অভিভাবক দরাজ হাতে খাওয়াবে নিজের খাবার থেকে, এতিমের খাবার থেকে নয়। সা'দী এ অনুমতিকে লেনদেনের চুক্তি পর্যন্ত নিয়ে যান, শর্ত একটাই, এতিমের যেন ক্ষতি না হয়।"
+          },
+          {
+            "en": "Abu 'Ubayd, in al-Qurtubi, describes the everyday difficulty. An orphan has money, and whoever raises him finds it hard to keep his food apart. So he takes from it what he carefully judges to be enough, and adds it to his family's spending. Sometimes that will be too much and sometimes too little, and the verse leaves room for it. Al-Qurtubi also sets out what jurists dispute about dealing in an orphan's wealth. Those questions belong to scholars, and no ruling is given here.",
+            "bn": "কুরতুবীর কিতাবে আবু উবাইদ রোজকার অসুবিধাটা তুলে ধরেন। এতিমের নিজের টাকা আছে, কিন্তু যে তাকে পালছে তার পক্ষে আলাদা রান্না করা কষ্টকর। তাই সে সাবধানে আন্দাজ করে যতটুকু এতিমের জন্য যথেষ্ট, ততটুকু নেয়, আর নিজের সংসারের খরচের সঙ্গে মিলিয়ে দেয়। এতে কখনো একটু বেশি হবে, কখনো একটু কম। আয়াত সেই জায়গাটুকু ছেড়ে দিয়েছে। এতিমের সম্পদে লেনদেন নিয়ে ফকীহদের মতভেদও কুরতুবী আলোচনা করেন। সেসব প্রশ্ন আলেমদের জন্য, এখানে কোনো ফতোয়া দেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Already Brothers Before the Meal",
+          "bn": "একসঙ্গে খাওয়ার আগেই ভাই"
+        },
+        "p": [
+          {
+            "en": "Fa-ikhwanukum: they are your brothers. At-Tabari pauses over the grammar. The word is nominative, with 'they are' left unspoken. Had it been accusative, he says, the sense would have been: then mix with your brothers. As it is recited, it states what is already so. The orphans of the believers are brothers of the believers who look after them, whether they mix with them or not. In his reading the shared meal does not create the bond.",
+            "bn": "ফা ইখওয়ানুকুম: তারা তোমাদের ভাই। তাবারী এখানে ব্যাকরণের কাছে একটু থামেন। শব্দটি এসেছে রফা অবস্থায়, 'তারা' কথাটি উহ্য। তিনি বলেন, নসব হলে অর্থ দাঁড়াত: তবে তোমাদের ভাইদের সঙ্গে মেশো। যেভাবে পড়া হয়, তাতে বলা হচ্ছে এমন কথা যা আগে থেকেই সত্য। মুমিনদের এতিমেরা তাদের দেখাশোনা করা মুমিনদের ভাই, তারা মেলামেশা করুক বা না করুক। তাঁর পাঠে একসঙ্গে খাওয়া থেকে সম্পর্কটা জন্মায় না।"
+          },
+          {
+            "en": "What do brothers do? They help and shelter each other, at-Tabari says: the wealthy help the needy, the strong help the weak. Ibn Kathir and the Muyassar call it brotherhood in religion. 'A'isha (RA), as at-Tabari and Ibn Kathir both relate, disliked having an orphan's wealth in her care until she had mixed his food with hers and his drink with hers.",
+            "bn": "ভাই ভাইয়ের জন্য কী করে? তাবারী বলেন, তারা একে অন্যকে সাহায্য করে, আগলে রাখে। যার সম্পদ আছে সে অভাবীকে সাহায্য করে, যার গায়ে জোর আছে সে দুর্বলকে। ইবন কাসীর ও মুয়াসসার একে বলেন দ্বীনি ভ্রাতৃত্ব। তাবারী ও ইবন কাসীর দুজনেই আয়েশা (রাঃ)-এর কথা আনেন। এতিমের সম্পদ তাঁর কাছে থাকুক, এটা তাঁর অপছন্দ ছিল, যতক্ষণ না তার খাবার-পানীয় তিনি নিজের খাবার-পানীয়ের সঙ্গে মিলিয়ে নিতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Same Table, Different Intentions",
+          "bn": "দস্তরখান এক, নিয়ত আলাদা"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu ya'lamu l-mufsida mina l-muslih: and Allah knows who spoils from who sets right. The permission carries a warning, at-Tabari says: your Lord has allowed the mixing, so fear Him, and do not make it a road to eating their wealth without right. He knows what each person who shares food, home and servants with his orphan is aiming at. Ash-Sha'bi made it practical. Whoever mixes with an orphan, let him be open-handed with him; whoever mixes in order to eat from his wealth, let him not do it.",
+            "bn": "ওয়াল্লাহু ইয়ালামুল মুফসিদা মিনাল মুসলিহ: কে নষ্ট করে আর কে ঠিক করে, আল্লাহ তা জানেন। তাবারী বলেন, অনুমতির সঙ্গে সতর্কবার্তাও আছে। তোমাদের রব মেলামেশার অনুমতি দিয়েছেন, তাই তাঁকে ভয় করো, আর একে অন্যায়ভাবে এতিমের সম্পদ খাওয়ার রাস্তা বানিয়ো না। যে তার এতিমের সঙ্গে খাবার, ঘর আর খাদেম ভাগ করে নেয়, তার আসল উদ্দেশ্য কী, আল্লাহ তা জানেন। শা'বী কথাটাকে কাজের ভাষায় বলেন: যে এতিমের সঙ্গে মিলেমিশে থাকে, সে যেন তার জন্য হাত খুলে খরচ করে। আর যে তার সম্পদ খাওয়ার জন্যই মিশতে চায়, সে যেন তা না করে।"
+          },
+          {
+            "en": "As-Sa'di says it comes back to intention and deed. Someone who means the orphan well and has no greed for his wealth is not blamed for what reaches him without his intending it; someone who uses the mixing to get at the wealth has sinned. Al-Qurtubi brings here two notes that al-Bukhari (2767) records from early Muslims. Ibn Sirin liked best that those who wish the orphan well meet and look for what is better for him. Tawus, asked about anything to do with orphans, would recite this very clause.",
+            "bn": "সা'দী বলেন, ব্যাপারটা ফিরে যায় নিয়ত আর কাজের কাছে। যে এতিমের ভালো চায়, তার সম্পদে যার লোভ নেই, অনিচ্ছায় কিছু তার কাছে চলে এলে তার দোষ হয় না। আর যে মেলামেশাকে সম্পদ হাতানোর উপায় বানায়, সে গুনাহগার। প্রথম যুগের মুসলিমদের দুটি কথা কুরতুবী এখানে আনেন, বুখারীতে (২৭৬৭) সেগুলো আছে। ইবন সীরীনের সবচেয়ে পছন্দ ছিল, এতিমের হিতাকাঙ্ক্ষীরা একসঙ্গে বসে দেখবেন তার জন্য কোনটা বেশি ভালো। আর তাউসকে এতিমদের কোনো বিষয়ে জিজ্ঞেস করা হলে তিনি আয়াতের ঠিক এ অংশটিই পড়তেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Hardship He Did Not Will",
+          "bn": "যে কষ্ট তিনি চাননি"
+        },
+        "p": [
+          {
+            "en": "Wa-law sha'a llahu la-a'natakum: and had Allah willed, He could have made it hard for you. Some glosses speak of strain. Ibn 'Abbas, through 'Ali ibn Abi Talha: He would have put you in a tight place, but He made it wide and easy; and he cites 4:6. Mujahid: He would have forbidden you the shared grazing and food. Qatada: you would have been too worn out to discharge a duty. Others speak of ruin. Ibn 'Abbas, through Miqsam: He would have made what you took of orphans' wealth your destruction; at-Tabari lists that report with both groups. Al-Qurtubi names az-Zajjaj and Abu 'Ubayda for: He would have destroyed you.",
+            "bn": "ওয়া লাও শাআল্লাহু লা আনাতাকুম: আল্লাহ চাইলে তোমাদের জন্য কঠিন করে দিতে পারতেন। কিছু ব্যাখ্যায় আছে কষ্টের কথা। আলী ইবন আবি তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন, তিনি তোমাদের সংকটে ফেলতেন, কিন্তু তিনি প্রশস্ত ও সহজ করে দিয়েছেন। সঙ্গে তিনি ৪:৬ আয়াতটি আনেন। মুজাহিদ বলেন, একসঙ্গে পশু চরানো আর খাওয়া তিনি হারাম করে দিতেন। কাতাদা বলেন, তোমরা এমন কাহিল হয়ে পড়তে যে ফরজও আদায় করতে পারতে না। অন্য ব্যাখ্যায় আছে ধ্বংসের কথা। মিকসামের সূত্রে ইবন আব্বাস (রাঃ) বলেন, এতিমদের সম্পদ থেকে তোমরা যা নিয়েছ, তিনি তাকেই তোমাদের ধ্বংসের কারণ বানিয়ে দিতেন। এ বর্ণনাটি তাবারী দুই দলেই রেখেছেন। কুরতুবী যাজ্জাজ ও আবু উবাইদার নামে আনেন: তিনি তোমাদের ধ্বংস করে দিতেন।"
+          },
+          {
+            "en": "At-Tabari argues from the language that the word means hardship and distress, as in 9:128 and 4:25: He would have forbidden the mixing, and you could not have met what was due, but He eased it out of mercy. Al-Qurtubi notes that the verb is used when something strikes a mended bone and breaks it again. He also gives Ibn al-Anbari's view that making hard is the root sense, later carried over to destruction. The verse ends on two names, 'azizun hakim. As-Sa'di says His might does not contradict His wisdom: He commands only what is wholly or mostly good.",
+            "bn": "তাবারী ভাষা থেকে যুক্তি দেন, শব্দটির মানে কষ্ট ও কঠিনতা, যেমন ৯:১২৮ ও ৪:২৫ আয়াতে। তাঁর কথায়, আল্লাহ মেলামেশা হারাম করে দিলে তোমরা নিজেদের দায়িত্ব পালন করে উঠতে পারতে না, কিন্তু দয়া করে তিনি সহজ করে দিয়েছেন। কুরতুবী একটা ছবি যোগ করেন। জোড়া লাগা হাড়ে আবার চোট লেগে তা ভেঙে গেলে আরবরা এ ক্রিয়াটিই ব্যবহার করে। ইবনুল আম্বারীর মতও তিনি আনেন: মূল অর্থ কঠিন করে দেওয়া, পরে শব্দটি ধ্বংসের অর্থেও চলে গেছে। আয়াত শেষ হয় দুটি নামে, আযীযুন হাকীম। সা'দী বলেন, তাঁর পরাক্রম তাঁর হিকমতের বিরোধী নয়। তিনি শুধু তারই হুকুম দেন, যা পুরোপুরি কিংবা বেশির ভাগটাই কল্যাণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If That Child Was You",
+          "bn": "সেই শিশুটি যদি আপনি হন"
+        },
+        "p": [
+          {
+            "en": "If you grew up without a father or a mother, notice how you were spoken of here. People asked about children like you, and the answer began with their good and went on to say: they are your brothers. The Prophet ﷺ was himself found an orphan and given shelter, in 93:6, and 93:9 forbids treating the orphan harshly, as the reflection on 93:11 recalls. If what was yours was taken, or you were made to feel like a guest at the table, it was not hidden from Allah, who knows who spoils, even if nobody ever admitted it.",
+            "bn": "আপনি যদি বাবা কিংবা মাকে ছাড়া বড় হয়ে থাকেন, তবে দেখুন এখানে আপনার কথা কীভাবে বলা হয়েছে। মানুষ জানতে চেয়েছিল আপনার মতো শিশুদের কথা। উত্তর শুরু হয়েছে তাদের ভালো দিয়ে, তারপর বলেছে: তারা তোমাদের ভাই। নবী ﷺ নিজেও ছিলেন এতিম, আল্লাহ তাঁকে আশ্রয় দিয়েছেন, ৯৩:৬ আয়াতে সে কথা আছে। আর ৯৩:৯ আয়াতে এতিমের প্রতি কঠোর হতে নিষেধ করা হয়েছে। ৯৩:১১-এর আলোচনায় সে কথাও আছে। আপনার প্রাপ্য যদি কেউ নিয়ে থাকে, কিংবা খেতে বসে যদি আপনার নিজেকে মেহমান মনে হয়ে থাকে, কেউ তা কোনোদিন স্বীকার না করলেও, আল্লাহর কাছে তা গোপন ছিল না। কে নষ্ট করে, তিনি জানেন।"
+          },
+          {
+            "en": "And if you hold another person's money, hear it plainly. Ask who is better off for the mixing, the child or you. Be generous from your own side of the pot, and be able to say what is his. Loving a child does not settle the account. 4:2 forbids swallowing orphans' wealth into your own; the reflection on 4:5 and 4:6 covers testing, handover and witnesses, and that on 4:10 the threat. Where a case is unclear, take it to a scholar who can look into it.",
+            "bn": "আর অন্যের টাকা যদি আপনার হাতে থাকে, তবে সোজা কথাটা শুনুন। নিজেকে জিজ্ঞেস করুন, এই মেলানোতে লাভ কার, শিশুটির না আপনার? দরাজ হোন নিজের ভাগ থেকে, আর তার ভাগ কতটুকু, তা যেন বলতে পারেন। শিশুকে ভালোবাসলেই হিসাব চুকে যায় না। এতিমের সম্পদ নিজের সম্পদের সঙ্গে গিলে ফেলতে ৪:২ আয়াত নিষেধ করে। যাচাই, বুঝিয়ে দেওয়া আর সাক্ষী রাখার কথা আছে ৪:৫ ও ৪:৬-এর আলোচনায়, আর হুঁশিয়ারির কথা ৪:১০-এর আলোচনায়। কোনো ব্যাপার পরিষ্কার না হলে এমন আলেমের কাছে যান, যিনি তা খতিয়ে দেখতে পারবেন।"
+          },
+          {
+            "en": "The verse licenses nothing against any living person. It gives no ground to suspect guardians, step-parents or relatives as a group, and none to pity orphans as a lesser kind of people. What al-Bukhari records about the one who looks after an orphan is in the reflection on 6:152; the commentaries read here do not tie it to this verse. This verse leaves a simple picture: one meal, an honest account, and a child who belongs.",
+            "bn": "এ আয়াত কোনো জীবিত মানুষের বিরুদ্ধে কিছুরই অনুমতি দেয় না। অভিভাবক, সৎ বাবা-মা বা আত্মীয়দের ঢালাওভাবে সন্দেহ করার সুযোগ এখানে নেই। এতিমদের খাটো চোখে দেখে করুণা করার সুযোগও নেই। এতিমের দেখাশোনা যে করে, তাকে নিয়ে বুখারীর একটি হাদীস আছে ৬:১৫২-এর আলোচনায়। এখানে দেখা তাফসীরগুলো সেটিকে এ আয়াতের সঙ্গে জোড়েনি। আয়াতটি রেখে যায় সাদামাটা এক ছবি: একসঙ্গে খাওয়া, পরিষ্কার হিসাব, আর এমন এক শিশু যে এ ঘরেরই একজন।"
+          }
+        ]
+      }
+    ]
+  },
   "2:221": {
     "sections": [
       {

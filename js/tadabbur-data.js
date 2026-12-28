@@ -71323,6 +71323,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Fill your heart now with the remembrance of Allah and turn back to Him today, while your eyes, your steps and your choices are still yours.",
     "lessonBn": "চোখ, পা আর সিদ্ধান্ত যত দিন আপনার হাতে, তত দিনেই আল্লাহর স্মরণে অন্তর ভরে নিন, আর আজই তাঁর দিকে ফিরে আসুন।"
+  },
+  "2:220": {
+    "reflectionEn": "They ask about orphans, and the answer begins with the children: setting things right for them is best. Only then does it turn to the household, and it does not order separate plates. If you mix with them, they are your brothers. The meal and the home can be shared, and those who share them are told that Allah knows who spoils and who sets right. Other people often cannot see that difference. He could have made it hard, and He did not. Whoever holds what belongs to another can hear both halves: come close, and keep your hands honest. Whose share is mixed with mine today, and which of us is better off for it?",
+    "reflectionBn": "তারা এতিমদের কথা জিজ্ঞেস করে, আর উত্তর শুরু হয় শিশুদের দিয়েই: তাদের জন্য সবকিছু ঠিকঠাক করে দেওয়াই উত্তম। তারপর আসে সংসারের কথা, সেখানে থালা আলাদা করার হুকুম নেই। তাদের সঙ্গে মিলেমিশে থাকলে তারা তোমাদের ভাই। খাবার আর ঘর ভাগ করে নেওয়া যায়। তবে যারা ভাগ করে নেয়, তাদের জানিয়ে দেওয়া হয়, কে নষ্ট করে আর কে ঠিক করে, আল্লাহ তা জানেন। এ তফাত অনেক সময় মানুষের চোখে পড়ে না। তিনি চাইলে কঠিন করে দিতে পারতেন, করেননি। অন্যের জিনিস যার হাতে আছে, সে দুটো কথাই শুনতে পারে: কাছে এসো, আর হাত পরিষ্কার রাখো। আজ কার ভাগ আমার ভাগের সঙ্গে মিশে আছে, আর তাতে ভালো থাকছে কে, সে না আমি?",
+    "pointsEn": [
+      "Is there money or property in my hands that belongs to someone who cannot ask me for an account, and could I show that account today?",
+      "Have I kept my distance from someone who needed me because I was afraid of getting it wrong?",
+      "When I share a home or a meal with someone who depends on me, do they feel like family or like a guest who is being counted?",
+      "What would change in how I handle a shared purse if I remembered that Allah knows what I meant by it?",
+      "Where has Allah left something easy for me that He could have made hard, and have I thanked Him for it?"
+    ],
+    "pointsBn": [
+      "আমার হাতে কি এমন কারও টাকা বা সম্পদ আছে, যে আমার কাছে হিসাব চাইতে পারে না? আজই চাইলে কি সে হিসাব দেখাতে পারব?",
+      "ভুল হয়ে যাওয়ার ভয়ে আমি কি এমন কারও থেকে দূরে সরে আছি, যার আমাকে দরকার ছিল?",
+      "যে আমার উপর নির্ভর করে, তার সঙ্গে এক ঘরে থাকি, এক সঙ্গে খাই। সে কি নিজেকে পরিবারের একজন ভাবে, নাকি এমন এক মেহমান যার প্রতিটি লোকমা গোনা হচ্ছে?",
+      "সবার মিলিত টাকা খরচ করার সময় যদি মনে রাখি যে আমার নিয়ত আল্লাহ জানেন, তাহলে কোন জায়গাটায় বদল আসবে?",
+      "আল্লাহ চাইলে যা কঠিন করতে পারতেন, এমন কোন জিনিস তিনি আমার জন্য সহজ রেখেছেন? আমি কি তার শুকরিয়া আদায় করেছি?"
+    ],
+    "lessonEn": "Bring the orphan close and keep the account honest: do what is best for those in your care, and remember that Allah knows who spoils and who sets right.",
+    "lessonBn": "এতিমকে কাছে টানুন, আর হিসাবটা রাখুন পরিষ্কার। যারা আপনার দায়িত্বে আছে, তাদের জন্য যা সবচেয়ে ভালো তা-ই করুন। মনে রাখুন, কে নষ্ট করে আর কে ঠিক করে, আল্লাহ তা জানেন।"
   }
 };
 
