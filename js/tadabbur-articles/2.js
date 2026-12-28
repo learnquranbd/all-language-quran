@@ -25419,6 +25419,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:258": {
+    "sections": [
+      {
+        "h": {
+          "en": "Someone Worth Wondering At",
+          "bn": "অবাক হয়ে দেখার মতো একজন"
+        },
+        "p": [
+          {
+            "en": "Alam tara ila lladhi hajja Ibrahima fi rabbihi: have you not considered the man who argued with Ibrahim (AS) about his Lord? At-Tabari and Ibn Kathir explain it to the Prophet ﷺ as seeing with the heart. At-Tabari hears wonder in the phrase. The small word ila is there, he explains, because the Arabs speak this way when a man's deed amazes them: what do you make of him? The Muyassar opens the same way: have you seen anything stranger than this man's case?",
+            "bn": "আলাম তারা ইলাল্লাযী হাজ্জা ইবরাহীমা ফী রাব্বিহ: আপনি কি তার কথা ভেবে দেখেননি, যে ইবরাহীম (আঃ)-এর সঙ্গে তাঁর রব নিয়ে তর্ক করেছিল? তাবারী ও ইবন কাসীর বোঝান, নবী ﷺ-কে এখানে অন্তর দিয়ে দেখতে বলা হচ্ছে। তাবারী কথাটির ভেতরে বিস্ময় শুনতে পান। ছোট্ট ইলা শব্দটি এসেছে এ কারণেই, তিনি বোঝান। কারও কাজে অবাক হলে আরবরা এভাবেই বলে: এই লোকটাকে দেখেছ? মুয়াসসারের শুরুটাও এমন: এই লোকের অবস্থার চেয়ে অদ্ভুত কিছু কি দেখেছেন?"
+          },
+          {
+            "en": "Hajja, at-Tabari and al-Baghawi say, means that he disputed and quarrelled. The subject was fi rabbihi, about his Lord, and the commentators describe it differently. For Ibn Kathir it was the existence of Ibrahim's Lord, since the man denied that there was any god but himself. As-Sa'di says it was Allah's lordship: he claimed to do as Allah does. The Muyassar names both His oneness and His lordship. The question runs on into 2:259, whose reflection explains the join.",
+            "bn": "তাবারী ও বাগাভী বলেন, হাজ্জা মানে সে বিবাদ করেছিল, তর্ক জুড়েছিল। বিষয় ছিল ফী রাব্বিহ, তাঁর রব। তবে তর্কটা ঠিক কী নিয়ে, সে কথা তাফসীরকারেরা একভাবে বলেন না। ইবন কাসীরের মতে তা ছিল ইবরাহীম (আঃ)-এর রবের অস্তিত্ব নিয়ে, কারণ লোকটি নিজেকে ছাড়া আর কোনো ইলাহ মানত না। সা'দী বলেন, আল্লাহর রুবুবিয়্যাত নিয়ে: তার দাবি ছিল, আল্লাহ যা করেন সে-ও তা করে। মুয়াসসার তাওহীদ ও রুবুবিয়্যাত দুটোই বলে। প্রশ্নটি গড়ায় ২:২৫৯ পর্যন্ত। দুটি আয়াত কীভাবে জোড়া, তা বলা আছে সেই আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name Only the Reports Give",
+          "bn": "নামটা আছে শুধু বর্ণনায়"
+        },
+        "p": [
+          {
+            "en": "The verse gives this man no name. The reports do: Nimrod. At-Tabari brings it from Mujahid, Qatada, ar-Rabi', as-Suddi, Ibn Zayd and Ibn Ishaq, among others, and al-Qurtubi adds Ibn 'Abbas (RA). At-Tabari himself introduces it with it was said. Ibn Kathir calls him the king of Babil. How wide his rule was, how long it lasted and how he died are also told as reports, and this article builds nothing on them.",
+            "bn": "আয়াতে লোকটির কোনো নাম নেই। নাম দেয় বর্ণনাগুলো: নমরূদ। তাবারী এ নাম আনেন মুজাহিদ, কাতাদা, রাবী', সুদ্দী, ইবন যায়দ, ইবন ইসহাক ও আরও কারও কারও কাছ থেকে। কুরতুবী যোগ করেন ইবন আব্বাস (রাঃ)-এর নাম। তাবারী নিজে কথাটা শুরু করেন 'বলা হয়েছে' দিয়ে। ইবন কাসীর তাকে বলেন বাবিলের রাজা। তার রাজত্ব কত বড় ছিল, কতদিন টিকেছে, সে কীভাবে মরেছে, সেসবও এসেছে বর্ণনা হিসেবেই। এ লেখার কোনো কথা সেগুলোর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "When did they meet? Muqatil, in al-Baghawi, places it before the fire: Ibrahim (AS) had broken the idols and been imprisoned, and was questioned when he was brought out to be burned. As-Suddi, in at-Tabari and Ibn Kathir, places it after: he had come out of the fire, and had never spoken with the king before that day. Zayd ibn Aslam, in the same two books, tells of people coming to the king for food and being asked who their lord was. The fire has its own reflection, on 21:69. The verse gives only the words that passed between them.",
+            "bn": "দুজনের দেখা হয়েছিল কখন? বাগাভীর উদ্ধৃতিতে মুকাতিল বলেন, আগুনের আগে: ইবরাহীম (আঃ) মূর্তি ভাঙার পর বন্দী হন, আর পোড়ানোর জন্য বের করে আনার সময় তাঁকে প্রশ্নটা করা হয়। তাবারী ও ইবন কাসীরে সুদ্দীর মত, আগুনের পরে: তিনি আগুন থেকে বেরিয়ে এসেছেন, আর সেদিনের আগে রাজার সঙ্গে তাঁর কোনো কথাই হয়নি। ওই দুই কিতাবেই যায়দ ইবন আসলামের বর্ণনায় লোকেরা খাবারের জন্য রাজার কাছে আসত, আর তাদের জিজ্ঞেস করা হতো তাদের রব কে। আগুনের কথা আছে ২১:৬৯ আয়াতের আলোচনায়। এ আয়াত শুধু দুজনের কথাবার্তাটুকু শোনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Gift He Argued From",
+          "bn": "যে দান পেয়ে সে তর্কে নামল"
+        },
+        "p": [
+          {
+            "en": "An atahu llahu l-mulk: because Allah had given him the kingdom. The commentaries read here take him to be the king who argued, and none of them gives this kingdom to Ibrahim (AS). Al-Qurtubi draws a point about speech from it: a disbeliever may be called a king when Allah has given him kingship and standing in this world.",
+            "bn": "আন আতাহুল্লাহুল মুলক: কারণ আল্লাহ তাকে রাজত্ব দিয়েছিলেন। এখানে পড়া তাফসীরগুলো 'তাকে' বলতে তর্ক করা সেই রাজাকেই বোঝে, কোনোটিই এই রাজত্বকে ইবরাহীম (আঃ)-এর বলে না। কুরতুবী এখান থেকে কথা বলার একটি নিয়ম বের করেন: আল্লাহ কোনো কাফিরকে দুনিয়ায় রাজত্ব ও মর্যাদা দিলে তাকে রাজা বলা চলে।"
+          },
+          {
+            "en": "The verse states a cause, and it is painful. The arguing, al-Baghawi says, came from the insolence and excess of kingship. As-Sa'di says the man overstepped, saw himself set above his subjects, and was carried by that into disputing about Allah. Ma'arif al-Qur'an says he should have been grateful, but power filled him with pride. The kingdom itself was given, as 3:26 says of all kingship: Allah gives it to whom He wills and takes it from whom He wills. A gift is not proof that its holder is right.",
+            "bn": "আয়াত তাহলে একটা কারণ জানাচ্ছে, আর কারণটা কষ্টের। বাগাভী বলেন, এই তর্কের জন্ম রাজত্বের দেমাগ আর বাড়াবাড়ি থেকে। সা'দী বলেন, লোকটি সীমা ছাড়িয়েছিল, নিজেকে দেখেছিল প্রজাদের মাথার উপরে, আর সেটাই তাকে টেনে নিয়ে গেছে আল্লাহকে নিয়ে তর্কে। মাআরিফুল কুরআন বলে, তার উচিত ছিল শোকর করা, অথচ ক্ষমতা তাকে অহংকারে ভরে দিল। রাজত্বটা কিন্তু দেওয়া জিনিস। সব রাজত্ব নিয়েই ৩:২৬ এ কথা বলে: আল্লাহ যাকে চান দেন, যার কাছ থেকে চান কেড়ে নেন। হাতে দান থাকলেই মানুষ সঠিক হয়ে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Claims to Life and Death",
+          "bn": "জীবন-মৃত্যু নিয়ে দুই দাবি"
+        },
+        "p": [
+          {
+            "en": "Rabbiya lladhi yuhyi wa-yumit: my Lord is the One who gives life and causes death. In the Muyassar this answers a question the king had asked: who is your Lord? Ibn Kathir unfolds the proof. Things we see come to be after they were not, and cease after they were; they did not make themselves, so there is One who made them. As-Sa'di adds that these two are the greatest acts of governing: one begins this life, the other opens the next.",
+            "bn": "রাব্বিয়াল্লাযী ইউহয়ী ওয়া ইউমীত: আমার রব তিনি, যিনি জীবন দেন ও মৃত্যু ঘটান। মুয়াসসারের মতে এটি রাজার এক প্রশ্নের জবাব: তোমার রব কে? দলিলটা খুলে দেখান ইবন কাসীর। চোখের সামনের জিনিসগুলো আগে ছিল না, পরে হলো; আবার ছিল, পরে নেই হয়ে গেল। এরা নিজেকে নিজে বানায়নি, কাজেই এদের একজন স্রষ্টা আছেন। সা'দী যোগ করেন, পরিচালনার কাজগুলোর মধ্যে এ দুটিই সবচেয়ে বড়: একটি দিয়ে দুনিয়ার জীবন শুরু, অন্যটি দিয়ে আখিরাতের।"
+          },
+          {
+            "en": "The king answered, ana uhyi wa-umit: I give life and cause death. Qatada, ar-Rabi', Ibn Jurayj and Ibn Ishaq, in at-Tabari, say he meant putting one man to death and sparing another; as-Suddi says, giving food to some and withholding it from others. At-Tabari notes that the Arabs do call sparing a life giving life, and cites 5:32. Al-Qurtubi relays from writers on legal theory that the words can be literal or figurative. Ibrahim (AS) meant the reality; the king fled to the figure, and misled his people.",
+            "bn": "রাজা বলল, আনা উহয়ী ওয়া উমীত: আমিও জীবন দিই, মৃত্যু ঘটাই। তাবারীতে কাতাদা, রাবী', ইবন জুরায়জ ও ইবন ইসহাক বলেন, সে বুঝিয়েছিল একজনকে মৃত্যুদণ্ড দেওয়া আর আরেকজনকে ছেড়ে দেওয়া। সুদ্দী বলেন, কাউকে খাবার দেওয়া আর কাউকে না দেওয়া। তাবারী জানান, কারও প্রাণ রক্ষা করাকে আরবরা সত্যিই জীবন দেওয়া বলে, আর তিনি ৫:৩২ উল্লেখ করেন। উসূলবিদেরা এখানে যা দেখেছেন, কুরতুবী তা আনেন: শব্দ দুটি আসল অর্থেও চলে, রূপক অর্থেও। ইবরাহীম (আঃ) বলেছিলেন আসল অর্থে। রাজা পালাল রূপকের আড়ালে, আর তা দিয়ে নিজের লোকদের ধোঁকা দিল।"
+          },
+          {
+            "en": "Ibn Kathir doubts that the two men were the point. That would be no answer to what Ibrahim (AS) had said, he argues; the king was claiming the station itself, out of stubbornness, pretending that life and death were his doing. As-Sa'di reads the claim as smaller. The man did not say, it is I who give life, because he was not claiming to act alone, only to do the like of what Allah does. Both readings are kept here. Either way, a creature has put his own act beside his Creator's.",
+            "bn": "দুজন লোকের ব্যাপারটাই আসল কথা ছিল, ইবন কাসীর তা মনে করেন না। তাঁর যুক্তি, তাতে তো ইবরাহীম (আঃ)-এর কথার জবাব হয় না। রাজা জেদের বশে ওই মর্যাদাটাই দাবি করছিল, ভান করছিল যে জীবন-মৃত্যু সে-ই ঘটায়। সা'দীর চোখে দাবিটা এর চেয়ে ছোট। লোকটি বলেনি, আমিই সেই, যে জীবন দেয়। কারণ সে একা সব করার দাবি করছিল না, বলছিল আল্লাহ যেমন করেন সে-ও তেমন করে। এখানে দুটি ব্যাখ্যাই রাখা হলো। যেটাই ধরুন, এক সৃষ্টি নিজের কাজকে বসিয়েছে তার স্রষ্টার কাজের পাশে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Life to the Sunrise",
+          "bn": "জীবনের কথা থেকে সূর্যোদয়ে"
+        },
+        "p": [
+          {
+            "en": "Ibrahim (AS) then said: Allah brings the sun from the east, so bring it from the west. Why the sun? Al-Baghawi answers first that it was not for any inability. His argument already held, since by giving life he meant giving life to the dead, and he could have replied: then revive the man you put to death, if you are truthful. He moved to an argument clearer than the first. The legal theorists al-Qurtubi cites say he let the king's word pass, as debaters do, and brought a matter that has no figurative sense.",
+            "bn": "এরপর ইবরাহীম (আঃ) বললেন, আল্লাহ সূর্যকে আনেন পূর্ব দিক থেকে, তুমি আনো পশ্চিম দিক থেকে। সূর্যের কথা কেন? বাগাভী আগেই বলে দেন, কোনো অক্ষমতার কারণে নয়। তাঁর যুক্তি তো অটলই ছিল। জীবন দেওয়া বলতে তিনি বুঝিয়েছিলেন মৃতকে জীবিত করা। তিনি বলতেই পারতেন, সত্যবাদী হলে যাকে মেরেছ তাকে জীবিত করো। তিনি গেলেন আরও স্পষ্ট এক যুক্তিতে। কুরতুবীর উদ্ধৃত উসূলবিদেরা বলেন, বিতর্কে যেমন হয়, তিনি রাজার কথাটা আপাতত ছেড়ে দিলেন, আর আনলেন এমন বিষয় যার কোনো রূপক অর্থ নেই।"
+          },
+          {
+            "en": "Ibn Kathir does not accept that he left one proof for a clearer one, as many of the logicians said. The first statement, he says, is like a premise for the second. Whoever gives life and causes death is the One who governs all existence, its stars and their movements; so if you are that one, bring the sun from the west. Both of the king's claims fall together. As-Sa'di is close to this: seeing the man quibble, Ibrahim (AS) carried the same proof forward and held him to his own claim.",
+            "bn": "এক যুক্তি ছেড়ে আরও স্পষ্ট যুক্তিতে যাওয়ার কথাটা ইবন কাসীর মানেন না। মতটি তিনি আনেন অনেক যুক্তিবিদের কাছ থেকে। তিনি বলেন, প্রথম কথাটি দ্বিতীয়টির ভূমিকার মতো। যিনি জীবন দেন ও মৃত্যু ঘটান, গোটা অস্তিত্ব চলে তাঁরই হুকুমে, তারাগুলো আর তাদের চলাফেরাও। তুমি যদি সেই জন হও, তবে সূর্যকে পশ্চিম থেকে আনো। রাজার দুই দাবিই একসঙ্গে ভেঙে পড়ে। সা'দীর কথাও এর কাছাকাছি: লোকটিকে কথার প্যাঁচ খেলতে দেখে ইবরাহীম (আঃ) একই দলিল সামনে এগিয়ে নিলেন, আর তাকে তার নিজের দাবিতেই আটকালেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an puts the cause in the listener: Ibrahim (AS) felt that the king could not understand what giving life and bringing death really are, so he turned to another argument. The explanations differ, and all are kept here. None of them says that the first argument had failed. As-Suddi, in at-Tabari, ties this debate to the words in 6:83, that was Our argument, which We gave to Ibrahim against his people; the reflection that opens at 6:80 takes up that verse.",
+            "bn": "মাআরিফুল কুরআন কারণটা খোঁজে শ্রোতার মধ্যে। ইবরাহীম (আঃ) বুঝেছিলেন, জীবন দেওয়া আর মৃত্যু ঘটানো আসলে কী, রাজা তা ধরতে পারছে না, তাই তিনি অন্য যুক্তিতে গেলেন। ব্যাখ্যাগুলো আলাদা, আর এ লেখা কোনো একটিকে বেছে নেয় না। তবে প্রথম যুক্তিটি বিফল হয়েছিল, এমন কথা কেউই বলেন না। তাবারীতে সুদ্দী এই বিতর্ককে মেলান ৬:৮৩ আয়াতের সঙ্গে: এ ছিল আমার দলিল, যা আমি ইবরাহীমকে দিয়েছিলাম তাঁর জাতির মোকাবিলায়। সেই আয়াতের কথা আছে ৬:৮০ থেকে শুরু হওয়া আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reply He Never Gave",
+          "bn": "যে পাল্টা কথা সে বলেনি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di remarks that everyone sees the sunrise and admits it, even that disbeliever. Could the king have said, it is I who bring it from the east? Al-Qurtubi says no: people of sense would have called him a liar. As-Sa'di also quotes Ibn al-Qayyim, who saw both proofs working together. A living being that dies cannot be a god, and the sun, the greatest of the lights our senses know, is itself ruled: its Lord brings it from its east, and it yields to His command.",
+            "bn": "সা'দী খেয়াল করিয়ে দেন, সূর্য ওঠা সবার চোখের সামনের ঘটনা। সবাই তা মানে, ওই কাফিরও মানত। রাজা কি বলতে পারত, পূর্ব থেকে তো আমিই একে আনি? কুরতুবী বলেন, না, বুদ্ধিমান মানুষেরা তাকে মিথ্যাবাদী বলত। সা'দী ইবনুল কায়্যিমের কথাও আনেন, যিনি দুই দলিলকে একসঙ্গে কাজ করতে দেখেছেন। যে প্রাণী মরে যায়, সে ইলাহ হতে পারে না। আর আমাদের চোখে সবচেয়ে বড় আলো যে সূর্য, সে নিজেই অন্যের অধীন: তার রব তাকে পূর্ব থেকে আনেন, আর সে তাঁর হুকুম মেনে চলে।"
+          },
+          {
+            "en": "Then why did he not turn the demand round: ask your Lord to bring it from the west? Al-Baghawi gives one answer, that he feared Ibrahim (AS) would pray for it and his disgrace would only grow. The sounder answer, in his view, is that Allah turned the man away from that reply, to make the proof plain against him, or as a miracle for Ibrahim. Ma'arif al-Qur'an says the king had understood that this was God's work, and feared that a prophet's prayer would be answered.",
+            "bn": "তাহলে সে উল্টে বলল না কেন, তোমার রবকেই বলো পশ্চিম থেকে আনতে? বাগাভী একটি জবাব দেন: তার ভয় ছিল, ইবরাহীম (আঃ) দোয়া করে বসলে তার লজ্জা আরও বাড়বে। তবে তাঁর মতে বেশি সঠিক জবাব হলো, আল্লাহই লোকটিকে ওই কথা থেকে ফিরিয়ে রেখেছিলেন, যাতে তার বিরুদ্ধে দলিল প্রকাশ্য হয়, অথবা ইবরাহীম (আঃ)-এর মুজিযা হিসেবে। মাআরিফুল কুরআন বলে, রাজা বুঝে গিয়েছিল এ কাজ আল্লাহর, আর ভয় পেয়েছিল যে নবীর দোয়া কবুল হয়ে যাবে।"
+          },
+          {
+            "en": "The commentaries read here do not tie a sound hadith to this debate. A general one, not attached to this verse, does touch its last demand. Al-Bukhari (4635) records from Abu Hurayra (RA), from the Prophet ﷺ, that the sun will rise from the west before the Hour comes, and that faith which begins only then will not help its owner; its wording is given in the reflection on 36:40. What no king could do, the sun's Lord will do when He wills.",
+            "bn": "এখানে পড়া তাফসীরগুলো এই বিতর্কের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয় না। তবে সাধারণ একটি হাদীস, যা এ আয়াতের সঙ্গে যুক্ত নয়, শেষ দাবিটির কাছাকাছি আসে। বুখারী (৪৬৩৫) আবু হুরায়রা (রাঃ)-এর সূত্রে নবী ﷺ থেকে বর্ণনা করেন, কিয়ামতের আগে সূর্য পশ্চিম দিক থেকে উঠবে, আর কেবল তখন যে ঈমান আনবে, সেই ঈমান তার কাজে আসবে না। পুরো কথাগুলো আছে ৩৬:৪০ আয়াতের আলোচনায়। কোনো রাজা যা পারেনি, সূর্যের রব যখন চাইবেন তখন তা করবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bewildered, Yet Unmoved",
+          "bn": "হতভম্ব, তবু অনড়"
+        },
+        "p": [
+          {
+            "en": "Fa-buhita lladhi kafar: so he who disbelieved was confounded. At-Tabari: he was cut short and his argument came to nothing. Al-Qurtubi, from an-Nahhas and others: he stopped and fell silent, bewildered. Ibn Kathir: he was struck dumb, and the proof stood against him. The verse does not call him the king here; it names him by his disbelief. Ma'arif al-Qur'an adds the saddest part, that even after the truth became clear to him he did not accept it. An answer can be missing while the heart stays where it was.",
+            "bn": "ফাবুহিতাল্লাযী কাফার: তখন যে কুফরী করেছিল, সে হতভম্ব হয়ে গেল। তাবারী বলেন, তার কথা বন্ধ হলো, যুক্তি বাতিল হয়ে গেল। নাহহাস ও অন্যদের থেকে কুরতুবী বলেন, সে থেমে গেল, দিশেহারা হয়ে চুপ করল। ইবন কাসীর বলেন, সে বোবা হয়ে গেল, আর তার বিরুদ্ধে দলিল দাঁড়িয়ে গেল। আয়াত এখানে তাকে রাজা বলে না, চেনায় তার কুফরী দিয়ে। সবচেয়ে দুঃখের কথাটা বলে মাআরিফুল কুরআন: সত্য স্পষ্ট হওয়ার পরও সে তা মানেনি। মুখে জবাব না থাকলেও অন্তর আগের জায়গাতেই থেকে যেতে পারে।"
+          },
+          {
+            "en": "Wa-llahu la yahdi l-qawma z-zalimin: and Allah does not guide the wrongdoing people. At-Tabari, like Ibn Ishaq before him, takes this of argument: He does not guide them to a proof that could defeat the people of truth. Wrong, he recalls, is putting a thing where it does not belong. The Muyassar takes it of guidance to the truth itself. As-Sa'di says He leaves them in what they chose for themselves; had they been seeking truth and guidance, He would have guided them and made the way to it easy.",
+            "bn": "ওয়াল্লাহু লা ইয়াহদিল কাওমায যালিমীন: আর আল্লাহ যালিম লোকদের পথ দেখান না। তাবারী, আর তাঁর আগে ইবন ইসহাক, একে নেন যুক্তির বেলায়: সত্যের লোকদের হারানোর মতো কোনো দলিল আল্লাহ তাদের দেখিয়ে দেন না। তাবারী মনে করিয়ে দেন, যুলুম মানে কোনো জিনিসকে ভুল জায়গায় রাখা। মুয়াসসার একে নেয় খোদ সত্যের পথ দেখানোর অর্থে। সা'দী বলেন, তারা নিজেরা যা বেছে নিয়েছে, আল্লাহ তাদের তাতেই ছেড়ে দেন। সত্য আর হেদায়েতই যদি তাদের লক্ষ্য হতো, তিনি পথ দেখাতেন, সে পথ সহজও করে দিতেন।"
+          },
+          {
+            "en": "The verse describes one man in one ancient argument, and it licenses nothing against any living person or community. It does not let a reader pin the word wrongdoing on someone who disagrees with him, or announce that Allah will never guide some neighbour. As-Sa'di's condition points the other way, towards the reader: am I seeking the truth? That is a question I can answer only about myself.",
+            "bn": "আয়াতটি বহুকাল আগের এক তর্কে একজন মানুষের বর্ণনা দেয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। ভিন্ন মতের কাউকে যালিম তকমা দেওয়া, কিংবা কোনো প্রতিবেশীকে আল্লাহ কখনো হেদায়েত দেবেন না বলে ঘোষণা করা, কোনোটার সুযোগই এখানে নেই। সা'দীর শর্তটি বরং ঘুরে আসে পাঠকের দিকে: আমি কি সত্য খুঁজছি? এ প্রশ্নের জবাব আমি দিতে পারি কেবল নিজের বেলায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Debate That Accepts the Truth",
+          "bn": "যে বিতর্ক সত্য মেনে নেয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi finds in this verse a basis for debate and for setting out proof; the Qur'an, he says, has much of it, all teaching from Allah. He then quotes al-Muzani on what a debate is owed: that Allah be the aim of it, and that whatever becomes clear in it be accepted. Others he cites want the two sides near each other in religion, reason, understanding and fairness; otherwise it is only wrangling. For the manner, 16:125 says to argue in the way that is best.",
+            "bn": "কুরতুবী এ আয়াতে বিতর্ক করা ও দলিল পেশ করার ভিত্তি খুঁজে পান। তিনি বলেন, কুরআনে এমন উদাহরণ অনেক, আর তার সবই আল্লাহর শেখানো। তারপর তিনি মুযানীর কথা আনেন, বিতর্কের হক কী: তা হবে আল্লাহর জন্য, আর তাতে যা পরিষ্কার হয়ে যায় তা মেনে নিতে হবে। তাঁর উদ্ধৃত অন্যরা চান, দুই পক্ষ যেন দীন, বুদ্ধি, বোঝাপড়া আর ইনসাফে কাছাকাছি হয়। নইলে তা নিছক ঝগড়া। আর ধরনটা কেমন হবে, তা বলে ১৬:১২৫: বিতর্ক করুন সবচেয়ে সুন্দর পন্থায়।"
+          },
+          {
+            "en": "Look at what Ibrahim (AS) says in the verse. There are two statements, and both are about his Lord. He says nothing about the king's character, returns no insult, and does not stop to quarrel over a twisted word. Whoever speaks about Allah with someone today can do the same: stay courteous, keep to the point, and leave the other person's faults out of it. What he told his own people about death and life is in the reflection on 26:80. The giving of life to the dead goes on in 2:259 and 2:260, each with its own reflection.",
+            "bn": "আয়াতে ইবরাহীম (আঃ) কী কী বলেছেন, খেয়াল করুন। কথা মোটে দুটি, আর দুটিই তাঁর রবকে নিয়ে। রাজার স্বভাব নিয়ে তিনি কিছু বলেন না, অপমান ফিরিয়ে দেন না, ঘুরিয়ে দেওয়া কথাটা নিয়ে ঝগড়াতেও আটকে থাকেন না। আজ যিনি কারও সঙ্গে আল্লাহকে নিয়ে কথা বলেন, তিনিও এমন করতে পারেন: ভদ্র থাকুন, আসল কথায় থাকুন, অন্যজনের দোষত্রুটি টেনে আনবেন না। নিজের জাতিকে তিনি মৃত্যু ও জীবন নিয়ে কী বলেছিলেন, তা আছে ২৬:৮০ আয়াতের আলোচনায়। মৃতকে জীবন দেওয়ার প্রসঙ্গ চলতে থাকে ২:২৫৯ ও ২:২৬০ আয়াতে, দুটিরই আলাদা আলোচনা আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "2:259": {
     "sections": [
       {

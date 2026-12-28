@@ -71143,6 +71143,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Listen to those responsible for you in all that is right, obey no one in a sin, and when you disagree, take the matter back to Allah and His Messenger ﷺ.",
     "lessonBn": "যাঁদের উপর আপনার দায়িত্ব, সঠিক কাজে তাঁদের কথা শুনুন, গুনাহের কাজে কাউকে মানবেন না, আর মতভেদ হলে বিষয়টি আল্লাহ ও তাঁর রাসূল ﷺ-এর কাছে ফিরিয়ে নিন।"
+  },
+  "2:258": {
+    "reflectionEn": "A man has been given a kingdom, and he uses it to argue about the One who gave it. Ibrahim says: my Lord is the One who gives life and causes death. The king answers that he does the same. Ibrahim neither shouts nor mocks. He points to the sun: Allah brings it from the east, so bring it from the west. The argument ends there, and the king has no answer. Yet silence is not faith, and the verse does not say that he believed. I may never sit on a throne, but I have been given things. Do they make me thankful, or do they make me argue? And when a truth leaves me without an answer, do I accept it, or only stop talking?",
+    "reflectionBn": "এক লোককে রাজত্ব দেওয়া হয়েছে, আর সেই রাজত্বের জোরে সে তর্ক জুড়েছে তাঁকে নিয়েই, যিনি তা দিয়েছেন। ইবরাহীম (আঃ) বলেন, আমার রব তিনি, যিনি জীবন দেন ও মৃত্যু ঘটান। রাজা বলে, সে-ও তা-ই করে। ইবরাহীম (আঃ) গলা চড়ান না, ঠাট্টাও করেন না। তিনি সূর্যের কথা তোলেন: আল্লাহ একে পূর্ব দিক থেকে আনেন, তুমি পশ্চিম দিক থেকে আনো। তর্ক সেখানেই শেষ। রাজার মুখে আর কথা নেই। কিন্তু চুপ হয়ে যাওয়া আর ঈমান আনা এক নয়, আর সে ঈমান এনেছিল, এমন কথা আয়াতে নেই। আমি হয়তো কোনোদিন সিংহাসনে বসব না, তবু আমাকেও অনেক কিছু দেওয়া হয়েছে। সেসব কি আমাকে কৃতজ্ঞ করে, নাকি তর্কে নামায়? আর সত্যের সামনে যখন জবাব ফুরিয়ে যায়, তখন কি আমি তা মেনে নিই, নাকি শুধু চুপ করে যাই?",
+    "pointsEn": [
+      "Which gift of Allah has made me harder to correct: my position, my money, my education or my skill?",
+      "When I lost an argument recently, did I accept what had become clear, or did I only go quiet and stay as I was?",
+      "Do I ever answer a serious point by playing on a word, when I know very well what the other person meant?",
+      "When someone twists what I say about my faith, can I stay calm and find a clearer way to say it?",
+      "The sun came up this morning without my help. What else in my day do I treat as mine, though I could not bring it about?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোন দান আমাকে এমন করে তুলেছে যে কেউ ভুল ধরিয়ে দিলে আর সহ্য হয় না: পদ, টাকা, পড়াশোনা, নাকি দক্ষতা?",
+      "শেষ যে তর্কে হেরেছি, সেখানে যা পরিষ্কার হয়ে গিয়েছিল তা কি মেনে নিয়েছি, নাকি শুধু চুপ করেছি আর যেমন ছিলাম তেমনই রয়ে গেছি?",
+      "অন্যজন কী বোঝাতে চেয়েছেন তা ভালো করে জেনেও আমি কি কখনো শব্দের মারপ্যাঁচে তাঁর কথা এড়িয়ে যাই?",
+      "আমার ঈমানের কথা কেউ ঘুরিয়ে পেঁচিয়ে দিলে আমি কি শান্ত থেকে আরও পরিষ্কার করে বলার পথ খুঁজতে পারি?",
+      "আজ সকালে সূর্য উঠেছে আমার কোনো সাহায্য ছাড়াই। দিনের আর কোন কোন জিনিসকে আমি নিজের কৃতিত্ব ভাবি, অথচ তা ঘটানোর সাধ্য আমার নেই?"
+    ],
+    "lessonEn": "Let what Allah has given you make you thankful, not argumentative; speak about Him calmly and clearly, and when the truth becomes plain, accept it instead of only falling silent.",
+    "lessonBn": "আল্লাহ যা দিয়েছেন তা যেন আপনাকে কৃতজ্ঞ করে, তর্কপ্রিয় না করে। তাঁর কথা বলুন শান্তভাবে, পরিষ্কার করে। আর সত্য স্পষ্ট হয়ে গেলে শুধু চুপ করে যাবেন না, মেনে নিন।"
   }
 };
 
