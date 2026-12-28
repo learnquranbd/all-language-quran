@@ -71183,6 +71183,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Envy can make a person refuse what they know is true; when Allah gives to someone else, remember who gave it, and ask Him instead of arguing with His choice.",
     "lessonBn": "হিংসা মানুষকে জানা সত্যও অস্বীকার করাতে পারে; আল্লাহ অন্য কাউকে দিলে মনে রাখুন কে দিয়েছেন, আর তাঁর বাছাই নিয়ে তর্ক না করে তাঁর কাছেই চান।"
+  },
+  "9:102": {
+    "reflectionEn": "Some lives do not sort neatly. There is the prayer I kept and the promise I broke, the kindness of the morning and the cruelty of the evening, all poured into one glass. This verse speaks of people like that. It does not call them clean, and it does not throw them away. It says they acknowledged their sins, that they had mixed a righteous deed with a bad one, and then it says: perhaps Allah will turn to them. The hope is given while the mixture is still there. And the verse closes on two names, Forgiving and Merciful. If my life is mixed, there is room for me in this sentence, and the way in is to tell Him the truth.",
+    "reflectionBn": "সব জীবন পরিষ্কার দুই ভাগে ভাগ হয় না। যে নামাজ পড়েছি আর যে কথা রাখিনি, সকালের উপকার আর সন্ধ্যার রূঢ়তা, সবই যেন এক গ্লাসে ঢালা। এ আয়াত তেমন মানুষদের কথাই বলে। তাদের একেবারে নিষ্পাপও বলে না, আবার দূরে ছুড়েও ফেলে না। বলে, তারা নিজেদের গুনাহ স্বীকার করেছে, একটি নেক আমলের সঙ্গে আরেকটি মন্দ আমল মিশিয়ে ফেলেছে। তারপরই বলে, আশা করা যায় আল্লাহ তাদের তওবা কবুল করবেন। ভালো-মন্দ তখনো মিশেই আছে, তবু আশার কথা এসে গেছে। আয়াত শেষ হয় দুই নামে: তিনি ক্ষমাশীল, তিনি দয়ালু। আমার জীবনও যদি এমন মেশানো হয়, এ বাক্যে আমার জন্য জায়গা আছে। ঢোকার পথ একটাই, তাঁর কাছে সত্যটা বলা।",
+    "pointsEn": [
+      "Which sin do I still describe to myself in softer words than it deserves, and can I name it plainly to Allah tonight?",
+      "Looking back on this week, what good did I do that my guilt has made me forget?",
+      "Am I waiting to become better before I turn to Allah, when I could turn to Him as I am?",
+      "When I hear that perhaps Allah will turn to them, do I lean toward hope or toward doubt, and why?",
+      "Whom do I remember only by the worst thing they did, though their life is as mixed as mine?"
+    ],
+    "pointsBn": [
+      "কোন গুনাহের কথা এখনো নিজের কাছে নরম করে বলি? আজ রাতে কি আল্লাহর কাছে সোজাসুজি তার নাম নিতে পারি?",
+      "এই সপ্তাহে কোন ভালো কাজটা করেছি, অপরাধবোধের ভারে যার কথা ভুলেই গেছি?",
+      "আগে ভালো হব, তারপর আল্লাহর দিকে ফিরব, আমি কি এই অপেক্ষায় আছি? অথচ যেমন আছি তেমনই কি ফেরা যেত না?",
+      "'আশা করা যায় আল্লাহ তাদের তওবা কবুল করবেন', এ কথা শুনলে মন কোন দিকে ঝোঁকে, আশায় নাকি সংশয়ে? কেন?",
+      "কাকে আমি শুধু তার সবচেয়ে খারাপ কাজটা দিয়েই মনে রেখেছি, যদিও তার জীবনও আমার মতোই ভালো-মন্দে মেশানো?"
+    ],
+    "lessonEn": "If your life is a mixture of good and bad, do not despair and do not pretend: own your sins before Allah, keep doing good, and hope in Him.",
+    "lessonBn": "জীবন যদি ভালো-মন্দে মেশানো হয়, নিরাশ হবেন না, আবার ভানও করবেন না। আল্লাহর সামনে নিজের গুনাহ মেনে নিন, নেক আমল চালিয়ে যান, আর তাঁর কাছেই আশা রাখুন।"
   }
 };
 

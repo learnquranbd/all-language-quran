@@ -9715,6 +9715,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:102": {
+    "sections": [
+      {
+        "h": {
+          "en": "Others, Who Owned Up",
+          "bn": "আরেক দল, যারা মেনে নিল"
+        },
+        "p": [
+          {
+            "en": "Wa akharuna i'tarafu bi-dhunubihim: and others who have acknowledged their sins. The verse before it, 9:101, spoke of people who had grown used to hypocrisy. At-Tabari ties the two together: among the people of Madinah are hypocrites, and among them are others, who admitted their sins. The word others opens a door in a hard passage. The first group is known by what it hides. The second is known by what it says about itself.",
+            "bn": "ওয়া আখারূনা'তারাফূ বিযুনূবিহিম: আর আরেক দল, যারা নিজেদের গুনাহ স্বীকার করেছে। আগের আয়াত ৯:১০১ বলেছিল এমন লোকদের কথা, যারা মুনাফিকিতে অভ্যস্ত হয়ে গেছে। তাবারী দুটিকে জুড়ে দেন: মদীনাবাসীদের মধ্যে মুনাফিক আছে, আবার তাদের মধ্যে আরেক দলও আছে, যারা গুনাহ মেনে নিয়েছে। কঠিন এক আলোচনার মাঝে 'আরেক দল' কথাটুকু যেন দরজা খুলে দেয়। প্রথম দলকে চেনা যায় তারা যা লুকায় তা দিয়ে। এই দলকে চেনা যায় নিজেদের ব্যাপারে তারা যা মেনে নেয় তা দিয়ে।"
+          },
+          {
+            "en": "Were they believers all along? Al-Baghawi says the word others does not go back to the hypocrites. Ibn Kathir sees sinners who held back from the campaign while they had faith, not out of denial or doubt. Al-Qurtubi leaves two possibilities open: they may have been hypocrites who had not hardened in it, or they may have been believers. On each of these readings, the verse remembers them for owning what they had done.",
+            "bn": "তারা কি বরাবরই মুমিন ছিল? বাগাভী বলেন, 'আরেক দল' কথাটি মুনাফিকদের দিকে ফেরে না। ইবন কাসীরের চোখে এরা গুনাহগার, তবে ঈমানদার। অভিযানে তারা যায়নি ঠিকই, কিন্তু তার পেছনে অস্বীকার বা সংশয় ছিল না। কুরতুবী দুটি সম্ভাবনাই খোলা রাখেন: হতে পারে তারা মুনাফিক ছিল কিন্তু তাতে পাকাপোক্ত হয়ে যায়নি, আবার হতে পারে তারা মুমিনই ছিল। যে মতই ধরা হোক, আয়াত তাদের মনে রেখেছে নিজের কাজের দায় নিজে নেওয়ার জন্য।"
+          },
+          {
+            "en": "The verb i'tarafu is explained by the commentators with aqarru, they admitted. Ibn Kathir adds to whom: they owned it between themselves and their Lord. As-Sa'di adds what came with it: they regretted their sins, and set about repenting and cleansing themselves of the stain. So the word holds more than a sentence on the tongue. In as-Sa'di's account it already carries regret, and a first step back.",
+            "bn": "ই'তারাফূ ক্রিয়াটি তাফসীরকারেরা বোঝান 'আকাররূ' দিয়ে, মানে তারা মেনে নিল। কার কাছে? ইবন কাসীর বলেন, তাদের আর তাদের রবের মাঝে। সঙ্গে আর কী ছিল, তা বলেন সা'দী: তারা গুনাহের জন্য অনুতপ্ত হলো, তওবার চেষ্টায় নামল, আর সেই ময়লা থেকে নিজেদের পরিষ্কার করতে লাগল। তাই শব্দটি শুধু মুখের একটা কথা নয়। সা'দীর বর্ণনায় এর ভেতরেই আছে অনুতাপ, আর ফেরার পথে প্রথম পা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Many, and Which Men",
+          "bn": "কতজন, আর কারা কারা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari collects the reports on who they were and grades none of them. In one from Ibn 'Abbas (RA), ten men had stayed behind from the Tabuk campaign, Abu Lubabah (RA) among them, and seven tied themselves to the pillars of the mosque; when this verse came down, the Prophet ﷺ sent to them, released them and excused them. The tying is no example for a reader to follow. None of the commentaries read here asks anyone to repeat it, and what the verse itself names is the admission, which needs no pillar.",
+            "bn": "তারা কারা, সে বিষয়ের বর্ণনাগুলো তাবারী একত্র করেন, কোনোটির মান উল্লেখ করেন না। ইবন আব্বাস (রাঃ)-এর এক বর্ণনায়, তাবুক অভিযানে ১০ জন পেছনে থেকে যান, আবু লুবাবা (রাঃ) তাঁদের একজন। তাঁদের ৭ জন নিজেদের মসজিদের খুঁটির সঙ্গে বেঁধে রাখেন। এ আয়াত নাযিল হলে নবী ﷺ লোক পাঠিয়ে তাঁদের বাঁধন খুলে দেন এবং ওজর মেনে নেন। নিজেকে এভাবে বাঁধা পাঠকের জন্য অনুসরণের নমুনা নয়। এখানে দেখা কোনো তাফসীরই কাউকে এ কাজ আবার করতে বলে না। আয়াত নিজে যার নাম নেয় তা হলো স্বীকার করা, আর তার জন্য কোনো খুঁটি লাগে না।"
+          },
+          {
+            "en": "The counts differ. Another report from Ibn 'Abbas in at-Tabari has six. Al-Baghawi gives five by another route from him, eight from Sa'id ibn Jubayr and Zayd ibn Aslam, and seven from ad-Dahhak and Qatada; all of them, he says, name Abu Lubabah. Others hold that the verse is about Abu Lubabah alone, and then part over his sin: Mujahid takes it as his gesture to Banu Qurayzah, told at 8:27, and az-Zuhri as his staying behind from Tabuk. A further report in at-Tabari, also from Ibn 'Abbas, says they were bedouins.",
+            "bn": "সংখ্যা নিয়ে বর্ণনায় ফারাক আছে। তাবারীতে ইবন আব্বাসের আরেক বর্ণনায় তাঁরা ৬ জন। বাগাভী তাঁর থেকেই অন্য এক সূত্রে আনেন ৫ জন, সাঈদ ইবন জুবায়র ও যায়দ ইবন আসলাম থেকে ৮ জন, দাহহাক ও কাতাদা থেকে ৭ জন। তিনি বলেন, আবু লুবাবার নামে সবাই একমত। আবার কারও মতে আয়াতটি শুধু আবু লুবাবাকে নিয়ে। তবে গুনাহটি কী, তাতে তাঁরা দুই ভাগ। মুজাহিদ বলেন, বনু কুরাইযার প্রতি তাঁর সেই ইশারা, যার কথা ৮:২৭ আয়াতের আলোচনায় আছে। যুহরী বলেন, তাবুকে না যাওয়া। তাবারীতে ইবন আব্বাসেরই আরও এক বর্ণনায়, তারা ছিল বেদুঈন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Argues From the Plural",
+          "bn": "বহুবচন থেকে তাবারীর যুক্তি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then says which view he finds most fitting. The verse came down about people who admitted their wrong in staying behind from the Messenger of Allah ﷺ when he set out for Tabuk, and they were a group, one of them Abu Lubabah. His argument rests on the wording: Allah tells of a group who acknowledged their sins. At the siege of Qurayzah the man who confessed in this way was Abu Lubabah, alone. The only group reported to have done the same is the one from Tabuk.",
+            "bn": "এরপর তাবারী জানান, তাঁর কাছে কোন মতটি সবচেয়ে সঙ্গত। রাসূলুল্লাহ ﷺ যখন তাবুকের পথে বেরোলেন, তখন যাঁরা পেছনে থেকে গিয়ে পরে সেই ভুল মেনে নিয়েছিলেন, আয়াতটি তাঁদের নিয়ে। তাঁরা ছিলেন একটি দল, আবু লুবাবা তাঁদের একজন। তাঁর যুক্তি দাঁড়িয়ে আছে আয়াতের শব্দের উপর: আল্লাহ জানাচ্ছেন এক দল মানুষের গুনাহ স্বীকারের কথা। কুরাইযার অবরোধের সময় এভাবে দোষ মেনে নিয়েছিলেন একা আবু লুবাবা। একটি দলের এমন করার বর্ণনা আছে শুধু তাবুকের লোকদের বেলায়।"
+          },
+          {
+            "en": "Al-Qurtubi says the majority also place it with those who stayed behind from Tabuk, and he records Mujahid's view beside theirs. From al-Hasan and Qatada, al-Baghawi notes that these are not the three who were left behind; those three are met at 9:118. The preference above is at-Tabari's own, and we add none. The disagreement is over who first heard these words. What the words describe is the same on every view: someone did wrong, and said so.",
+            "bn": "কুরতুবী বলেন, অধিকাংশ আলিমও আয়াতটিকে তাবুকে পেছনে থেকে যাওয়া লোকদের ব্যাপারেই ধরেন। পাশে তিনি মুজাহিদের মতও লিখে রাখেন। হাসান ও কাতাদা থেকে বাগাভী জানান, এঁরা সেই তিনজন নন, যাঁদের ব্যাপার পিছিয়ে দেওয়া হয়েছিল। তাঁদের কথা আছে ৯:১১৮ আয়াতের আলোচনায়। উপরের পছন্দটি তাবারীর নিজের, আমরা কোনো পক্ষ নিচ্ছি না। মতভেদটা হলো, কথাগুলো প্রথম কাদের নিয়ে এসেছিল। কিন্তু কথাগুলো যা বলে, সব মতেই তা এক: কেউ ভুল করেছে, আর তা মেনেও নিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like Water Into Milk",
+          "bn": "দুধে যেমন পানি মেশে"
+        },
+        "p": [
+          {
+            "en": "Khalatu 'amalan salihan wa akhara sayyi'a: they mixed a righteous deed and another that was bad. At-Tabari asks why the Arabic says and, where a listener might expect with. He reports a dispute among the grammarians, then settles on a familiar phrase: I mixed the water and the milk, meaning I mixed it with the milk. Al-Baghawi gives the same example. Al-Qurtubi relays from the Kufans that in this verse the second deed could just as well have been named first.",
+            "bn": "খালাতূ আমালান সালিহান ওয়া আখারা সায়্যিআ: তারা মিশিয়েছে একটি নেক আমল আর আরেকটি মন্দ আমল। শ্রোতা হয়তো 'সঙ্গে' শব্দটির অপেক্ষায় ছিল, আরবিতে এল 'আর'। কেন, সে প্রশ্ন তোলেন তাবারী। ব্যাকরণবিদদের মতভেদ জানিয়ে তিনি থামেন চেনা এক কথায়: আমি পানি আর দুধ মেশালাম, মানে পানিকে দুধের সঙ্গে মেশালাম। বাগাভীর উদাহরণও এটিই। কুফার ব্যাকরণবিদদের কথা এনে কুরতুবী বলেন, এ আয়াতে দ্বিতীয় আমলটির নাম আগেও আসতে পারত।"
+          },
+          {
+            "en": "The picture suits a life. Once water is in the milk, nobody can lift out the one and leave the other. Many of us look back on a day, or on a decade, in the same way: a prayer kept and a promise broken, a kindness and a cruelty within one hour. If either could have come first, it is worth noticing that the verse names the righteous deed first. That observation is ours, not the commentators'. No one here is reduced to the worst thing he did.",
+            "bn": "ছবিটা জীবনের সঙ্গে মেলে। দুধে পানি একবার মিশে গেলে একটিকে তুলে নিয়ে অন্যটিকে রেখে দেওয়া যায় না। নিজের একটা দিন, কিংবা গোটা এক দশকের দিকে ফিরে তাকালে আমরা অনেকেই এমনই দেখি। নামাজ পড়েছি, আবার কথা দিয়ে কথা রাখিনি। একই ঘণ্টার মধ্যে কারও উপকার করেছি, কাউকে কষ্টও দিয়েছি। দুটির যেকোনোটির নাম যদি আগে আসতে পারত, তবে খেয়াল করার মতো কথা হলো, আয়াত আগে বলেছে নেক আমলটির কথা। এটুকু আমাদের নিজেদের চোখে পড়া, তাফসীরকারদের কথা নয়। নিজের সবচেয়ে খারাপ কাজটাই এখানে কারও একমাত্র পরিচয় হয়ে যায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Deed Was the Righteous One",
+          "bn": "নেক আমলটি কোনটি ছিল"
+        },
+        "p": [
+          {
+            "en": "Those who read the verse of Tabuk agree, says al-Qurtubi, that the bad deed was staying behind. Over the good deed they differ. At-Tabari and others say it was their admission, repentance and regret. Another view counts what they did at the mosque. A third group says it was the campaigns they had joined with the Prophet ﷺ before. Ma'arif al-Qur'an gathers several together: faith, prayer and fasting, the earlier battles, and then their shame and repentance.",
+            "bn": "কুরতুবী বলেন, যাঁরা আয়াতটিকে তাবুকের ঘটনায় ধরেন, তাঁরা একমত যে মন্দ আমলটি ছিল পেছনে থেকে যাওয়া। নেক আমলটি নিয়ে মতভেদ আছে। তাবারী ও আরও কেউ কেউ বলেন, তা হলো তাঁদের স্বীকার করা, তওবা আর অনুতাপ। আরেক মতে, মসজিদে তাঁরা যা করেছিলেন সেটি। তৃতীয় এক দল বলেন, এর আগে নবী ﷺ-এর সঙ্গে যেসব অভিযানে তাঁরা গিয়েছিলেন, সেগুলো। মাআরিফুল কুরআন কয়েকটি একসঙ্গে আনে: ঈমান, নামাজ, রোজা, আগের যুদ্ধগুলো, তারপর তাঁদের লজ্জা ও তওবা।"
+          },
+          {
+            "en": "At-Tabari's answer deserves a pause. On his reading, the righteous deed in the mixture is the confession itself, with the repentance. The Muyassar says nearly the same: repentance, regret, admitting the sin, and other good works besides. So someone who feels he has nothing good to bring may already be holding it, if he can say truthfully to Allah: I did this, and I am sorry. As-Sa'di names the ground under it. No deed is righteous unless the servant has the root of faith and tawhid.",
+            "bn": "তাবারীর জবাবটির কাছে একটু থামা দরকার। তাঁর পাঠে, মেশানো দুই আমলের নেকটি হলো এই স্বীকার করা আর তওবা করা। মুয়াসসারও প্রায় একই কথা বলে: তওবা, অনুতাপ, গুনাহ মেনে নেওয়া, আর অন্য নেক আমল। তাই যার মনে হয় আল্লাহর সামনে নেওয়ার মতো ভালো কিছুই তার নেই, সে হয়তো তা হাতে নিয়েই দাঁড়িয়ে আছে। শুধু সত্যি মন থেকে আল্লাহকে বলতে পারা চাই: আমি এ কাজ করেছি, আমি অনুতপ্ত। এর নিচের ভিতটা দেখিয়ে দেন সা'দী। বান্দার মধ্যে ঈমান ও তাওহীদের মূল না থাকলে কোনো আমলই নেক হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Perhaps That Is Allah's",
+          "bn": "আল্লাহ যখন বলেন 'আসা'"
+        },
+        "p": [
+          {
+            "en": "'Asa Allahu an yatuba 'alayhim: perhaps Allah will turn to them. At-Tabari first gives the word its sense in Arab speech, la'alla, perhaps. Then he says that from Allah 'asa is binding, and that its meaning here is: Allah will turn to them. The same clause stands in the two reports from Ibn 'Abbas above and in one from ad-Dahhak. The rule is given here as at-Tabari states it; the reflection on 28:67 looks at it more closely.",
+            "bn": "আসাল্লাহু আইঁ ইয়াতূবা আলাইহিম: আশা করা যায়, আল্লাহ তাদের তওবা কবুল করবেন। আরবদের কথায় শব্দটির যে অর্থ, তাবারী আগে সেটাই দেন: লাআল্লা, হয়তো। তারপর বলেন, আল্লাহর পক্ষ থেকে 'আসা' অবধারিত, এখানে এর অর্থ: আল্লাহ তাদের তওবা কবুল করবেন। উপরে ইবন আব্বাসের যে দুটি বর্ণনার কথা এল, আর দাহহাকের একটি বর্ণনা, সেগুলোতেও কথাটি আছে। নিয়মটি এখানে তাবারীর কথা হিসেবেই দেওয়া হলো। এ নিয়ে আরও কথা আছে ২৮:৬৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "As-Sa'di explains the turning itself. Allah turns to a servant in two ways: He enables him to repent, and He accepts the repentance once it is made. The Muyassar's paraphrase holds both. So the wish to come back, if I find it in me, may be the first of the two. Then come the closing names, Forgiving, Merciful. At-Tabari explains that He pardons whoever repents of his sins and covers them for him, and is too merciful to punish him for them.",
+            "bn": "আল্লাহর এই ফেরা কেমন, তা খুলে বলেন সা'দী। বান্দার দিকে তিনি ফেরেন দুইভাবে: তাকে তওবার তাওফীক দেন, আর তওবা করলে তা কবুল করেন। মুয়াসসারের কথাতেও দুটিই আছে। তাই ফিরে আসার ইচ্ছাটা যদি নিজের ভেতরে টের পাই, হতে পারে সেটিই এ দুইয়ের প্রথমটি। তারপর আসে শেষের দুই নাম, গাফূর ও রাহীম। তাবারী বোঝান, যে গুনাহ থেকে তওবা করে, আল্লাহ তাকে মাফ করেন, তার গুনাহ ঢেকে দেন, আর তাঁর রহমত এমন যে সে গুনাহের জন্য তাকে আর শাস্তি দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Did It Stop With Them?",
+          "bn": "কথাটা কি তাদের পর্যন্তই?"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir says that although the verse came down about particular people, it is general to all sinners who mix good with bad. Al-Qurtubi, who says here that it came down about bedouins, calls it general until the Day of Resurrection for whoever has righteous and bad deeds, and Ma'arif al-Qur'an follows him. As-Sa'di takes others as people in Madinah, around it, and in all the lands of Islam.",
+            "bn": "ইবন কাসীর বলেন, আয়াতটি নির্দিষ্ট কিছু মানুষকে নিয়ে নাযিল হলেও ভালো-মন্দ মিশিয়ে ফেলা সব গুনাহগারের জন্যই তা ব্যাপক। কুরতুবী এখানে বলেন, আয়াতটি নাযিল হয়েছে বেদুঈনদের নিয়ে, তবু যার নেক আমলও আছে মন্দ আমলও আছে, কিয়ামত পর্যন্ত তা তার জন্য ব্যাপক। মাআরিফুল কুরআন তাঁর কথাই অনুসরণ করে। সা'দীর কাছে 'আরেক দল' মানে মদীনা ও তার আশপাশের, এমনকি সব মুসলিম দেশের মানুষ।"
+          },
+          {
+            "en": "As-Sa'di's hope is a careful one. Whoever has mixed his deeds, admits it and regrets it, but has not yet repented sincerely, stands between fear and hope, and is nearer to safety. His great fear is for the one who admits nothing and keeps on. At-Tabari and al-Qurtubi carry a saying of Abu 'Uthman: to me, no verse in the Qur'an is more hopeful for this ummah than this one. That is his own judgement, not a hadith, and others gave the title to other verses, as 39:53 shows.",
+            "bn": "সা'দীর আশা একটু সাবধানী। যে ভালো-মন্দ মিশিয়েছে, তা মেনে নিয়ে অনুতপ্তও হয়েছে, কিন্তু এখনো খাঁটি তওবা করেনি, সে আছে ভয় আর আশার মাঝে, আর নিরাপত্তারই বেশি কাছে। তাঁর বড় ভয় তার জন্য, যে কিছুই মানে না, গুনাহও ছাড়ে না। তাবারী ও কুরতুবী আবু উসমানের একটি কথা আনেন: আমার কাছে এই উম্মতের জন্য কুরআনে এর চেয়ে বেশি আশার আয়াত আর নেই। এটি তাঁর নিজের মূল্যায়ন, হাদিস নয়। অন্যরা এ মর্যাদা দিয়েছেন অন্য আয়াতকে, যেমন দেখা যায় ৩৯:৫৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Half Beautiful, Half Ugly",
+          "bn": "অর্ধেক সুন্দর, অর্ধেক কুৎসিত"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and al-Qurtubi both bring a hadith here from Sahih al-Bukhari (4674), and Ibn Kathir notes that al-Bukhari gave it in this short form in explaining this very verse. Samurah ibn Jundub (RA) narrates it from the Messenger of Allah ﷺ. It tells of a night when two came to him, and near its end it uses the verse's own phrase, word for word: they mixed a righteous deed and another that was bad.",
+            "bn": "ইবন কাসীর ও কুরতুবী দুজনেই এখানে সহীহ বুখারীর একটি হাদিস আনেন (৪৬৭৪)। ইবন কাসীর জানান, এই সংক্ষিপ্ত রূপে বুখারী তা এনেছেন ঠিক এ আয়াতের তাফসীরেই। রাসূলুল্লাহ ﷺ থেকে এটি বর্ণনা করেন সামুরা ইবন জুনদুব (রাঃ)। এতে আছে এমন এক রাতের কথা, যখন দুজন তাঁর কাছে এসেছিলেন। শেষ দিকে আসে হুবহু এ আয়াতেরই কথা: তারা মিশিয়েছে একটি নেক আমল আর আরেকটি মন্দ আমল।"
+          },
+          {
+            "en": "\"Two came to me tonight and roused me, and we reached a city built of gold bricks and silver bricks. Men met us, half of their form like the most beautiful you could see, and half like the ugliest you could see. The two told them: Go, plunge into that river. They plunged in, then returned to us, that ugliness gone from them, now in the most beautiful form. The two told me: This is the Garden of Eden, and that is your dwelling. They said: As for the people half beautiful and half ugly, they mixed a righteous deed and another that was bad; Allah pardoned them.\" (our translation)",
+            "bn": "\"আজ রাতে দুজন আমার কাছে এলেন এবং আমাকে জাগিয়ে তুললেন। তারপর আমরা পৌঁছালাম এক শহরে, যা সোনার ইট আর রুপার ইট দিয়ে গড়া। সেখানে কিছু লোক আমাদের সামনে এল। তাদের গড়নের অর্ধেক তোমার দেখা সবচেয়ে সুন্দরের মতো, আর অর্ধেক তোমার দেখা সবচেয়ে কুৎসিতের মতো। দুজন তাদের বললেন, যাও, ওই নদীতে ঝাঁপিয়ে পড়ো। তারা তাতে ঝাঁপিয়ে পড়ল। তারপর আমাদের কাছে ফিরে এল, সেই কুৎসিত ভাব তাদের থেকে চলে গেছে, তারা হয়ে গেছে সবচেয়ে সুন্দর চেহারার। দুজন আমাকে বললেন, এটি জান্নাতু আদন, আর ওটি আপনার ঘর। তাঁরা বললেন, আর যে লোকদের অর্ধেক ছিল সুন্দর, অর্ধেক কুৎসিত, তারা মিশিয়েছে একটি নেক আমল আর আরেকটি মন্দ আমল। আল্লাহ তাদের মাফ করে দিয়েছেন।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "They came to meet him as they were, with both halves showing. The reason given at the end is not that the bad deed was small, or that the good one outweighed it. It is that Allah pardoned them. What the river stands for, this wording does not say, and we leave it there. But the ugliness does not have the last word. When they came back, it was gone.",
+            "bn": "তারা যেমন ছিল তেমনই সামনে এসেছিল, দুই অর্ধেক নিয়েই। শেষে যে কারণ বলা হলো, তা এই নয় যে মন্দ আমলটি ছোট ছিল, কিংবা নেক আমলটির ওজন বেশি ছিল। কারণ একটাই, আল্লাহ তাদের মাফ করে দিয়েছেন। নদীটি কিসের প্রতীক, এ বর্ণনায় তা বলা নেই, আমরাও আর এগোচ্ছি না। তবে সেই কুৎসিত অর্ধেকটা শেষ পর্যন্ত থাকেনি। তারা যখন ফিরে এল, তা আর নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Owned Before Him, While There's Time",
+          "bn": "সময় থাকতে, তাঁর সামনে"
+        },
+        "p": [
+          {
+            "en": "The verse speaks of people in the Prophet's ﷺ own time. It gives no ground for blaming those Companions, and it licenses nothing against any living person or community. Nor does it call anyone to confess to people. Ibn Kathir places the admission between them and their Lord, and a hadith quoted at 31:12 warns against telling others of a sin that Allah has screened. What is owed to another person is different: it has to go back, as the reflection on 66:8 explains.",
+            "bn": "আয়াতটি নবী ﷺ-এর নিজের সময়ের মানুষদের কথা বলে। সেই সাহাবিদের দোষ দেওয়ার কোনো সুযোগ এতে নেই, কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কোনো কিছুর অনুমতিও নেই। মানুষের কাছে গুনাহ স্বীকার করতেও এ আয়াত কাউকে ডাকে না। ইবন কাসীর এই স্বীকার করাকে রাখেন তাদের আর তাদের রবের মাঝে। আর আল্লাহ যে গুনাহ ঢেকে রেখেছেন তা অন্যকে বলে বেড়ানো নিয়ে যে হাদিস সতর্ক করে, তা আছে ৩১:১২ আয়াতের আলোচনায়। তবে অন্যের হকের কথা আলাদা। তা ফিরিয়ে দিতেই হয়, যেমন ৬৬:৮ আয়াতের আলোচনায় বলা হয়েছে।"
+          },
+          {
+            "en": "In 67:11 the people of the Blaze admit their sin too, when it no longer helps. Here the admission comes in time. After it come hope, a charity that purifies (9:103), and a question in 9:104: do they not know that Allah accepts repentance from His servants? So if my life is mixed, and I am willing to say so to Him, I am not outside this verse; mine is the kind of life it describes. Tonight I can tell Him what I mixed, without excuses, and ask Him to turn to me.",
+            "bn": "৬৭:১১ আয়াতে জাহান্নামের লোকেরাও গুনাহ স্বীকার করে, তবে তখন আর তা কাজে আসে না। এখানে স্বীকারটা এসেছে সময় থাকতে। তার পরেই আসে আশা, তারপর এমন এক সদাকাহ যা পবিত্র করে (৯:১০৩), তারপর ৯:১০৪ আয়াতের প্রশ্ন: তারা কি জানে না, আল্লাহই তাঁর বান্দাদের তওবা কবুল করেন? তাই আমার জীবন যদি ভালো-মন্দে মেশানো হয়, আর তাঁর কাছে সে কথা মেনে নিতে আমি রাজি থাকি, তবে আমি এ আয়াতের বাইরে নই। এমন জীবনের কথাই তো আয়াতটি বলছে। আজ রাতেই তাঁকে বলতে পারি কী কী মিশিয়েছি, কোনো অজুহাত ছাড়া, আর চাইতে পারি, তিনি যেন আমার দিকে ফেরেন।"
+          }
+        ]
+      }
+    ]
+  },
   "9:103": {
     "sections": [
       {
