@@ -71943,6 +71943,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When worship feels far away, begin again from the plainest reason: Allah made you, and all those before you. Take one small step today, and let worship itself make you mindful.",
     "lessonBn": "ইবাদত দূরের মনে হলে সবচেয়ে সোজা কারণটা দিয়ে আবার শুরু করুন: আল্লাহ আপনাকে সৃষ্টি করেছেন, আপনার আগের সবাইকেও। আজ ছোট একটা পা ফেলুন। ইবাদতই আপনাকে সজাগ করে তুলবে।"
+  },
+  "21:88": {
+    "reflectionEn": "Eight Arabic words follow the call from the dark. We answered him. We saved him from the distress. Then the sentence turns and looks at everyone else: and thus do We save the believers. The prayer in the verse before named no request, yet the answer came to the very thing that hurt. One man's rescue is told as good news for many. The verse does not say how the saving comes, or when. When he reached land he was still ill, and a plant was made to grow over him there. So if my own distress has not lifted, this verse passes no judgement on my faith. It invites me to call again tonight, and to let someone near me know how heavy it has become.",
+    "reflectionBn": "অন্ধকার থেকে আসা ডাকের পরে আরবি শব্দ মাত্র আটটি। আমি তার ডাকে সাড়া দিলাম। দুশ্চিন্তা থেকে তাকে উদ্ধার করলাম। তারপর বাক্যটা ঘুরে তাকায় বাকি সবার দিকে: আর এভাবেই আমি মুমিনদের উদ্ধার করি। আগের আয়াতের দোয়ায় মুখ ফুটে কিছু চাওয়া হয়নি, তবু যেখানে কষ্ট, সাড়া এল ঠিক সেখানেই। একজনের উদ্ধারের কথা অনেকের জন্য সুসংবাদ হয়ে রইল। উদ্ধার কীভাবে আসবে, কবে আসবে, আয়াত তা বলে না। ডাঙায় পৌঁছেও তিনি অসুস্থ ছিলেন, সেখানেই তাঁর উপর গাছ গজিয়ে দেওয়া হলো। আমার কষ্ট যদি এখনো না কাটে, এ আয়াত তাই আমার ঈমানের উপর কোনো রায় দেয় না। বরং ডাকে: আজ রাতে আবার আল্লাহকে ডাকি, আর ভার কতটা বেড়েছে, কাছের কাউকে তা জানাই।",
+    "pointsEn": [
+      "What distress am I carrying now that I have not yet put into words before Allah?",
+      "Have I been treating the delay in relief as a verdict on my faith, when this verse gives no such verdict?",
+      "Who near me could I tell, this week, how heavy things have really become?",
+      "Looking back, which rescue in my life came in a way I had not asked for or expected?",
+      "When someone tells me their grief has not lifted, do I sit with them, or do I start explaining it to them?"
+    ],
+    "pointsBn": [
+      "এখন কোন কষ্টটা বয়ে বেড়াচ্ছি, যার কথা আল্লাহর সামনে এখনো মুখে আনিনি?",
+      "স্বস্তি আসতে দেরি হচ্ছে বলে কি ধরে নিয়েছি আমার ঈমানেই গলদ, অথচ এ আয়াতে এমন কোনো রায় নেই?",
+      "ভার আসলে কতটা বেড়েছে, এ সপ্তাহে কাছের কাকে তা বলতে পারি?",
+      "পেছনে তাকালে আমার জীবনের কোন উদ্ধারটা এমনভাবে এসেছিল, যা আমি চাইনি বা ভাবিনি?",
+      "কেউ যখন বলে তার দুঃখ এখনো কাটেনি, আমি কি তার পাশে বসি, নাকি তাকে কারণ বোঝাতে শুরু করি?"
+    ],
+    "lessonEn": "Call on Allah from inside your distress, for He saves the believers in the way and at the time He knows; and while you wait, let people near you help you carry it.",
+    "lessonBn": "কষ্টের ভেতর থেকেই আল্লাহকে ডাকুন। মুমিনদের তিনি উদ্ধার করেন, কীভাবে আর কখন তা তিনিই জানেন। আর অপেক্ষার দিনগুলোতে কাছের মানুষকে আপনার ভার ভাগ করে নিতে দিন।"
   }
 };
 

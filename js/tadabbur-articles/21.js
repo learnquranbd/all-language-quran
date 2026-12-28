@@ -8259,6 +8259,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:88": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Reply After the Call",
+          "bn": "ডাকের পরে যে সাড়া"
+        },
+        "p": [
+          {
+            "en": "Fa-stajabna lahu wa-najjaynahu mina-l-ghamm, wa-kadhalika nunji-l-mu'minin: so We answered him and saved him from the distress, and thus do We save the believers. The verse has eight Arabic words, and it answers the call that 21:87 records from within the darknesses. That reflection takes the call phrase by phrase, and this article stays with the reply. In 21:87 a servant speaks to his Lord. Here his Lord speaks, and He begins by saying that the call was answered.",
+            "bn": "ফাসতাজাবনা লাহু ওয়া নাজ্জাইনাহু মিনাল গাম্ম, ওয়া কাযালিকা নুনজিল মুমিনীন: তখন আমি তার ডাকে সাড়া দিলাম, দুশ্চিন্তা থেকে তাকে উদ্ধার করলাম, আর এভাবেই আমি মুমিনদের উদ্ধার করি। আয়াতে আরবি শব্দ আটটি। অন্ধকারের ভেতর থেকে যে ডাক ২১:৮৭ আয়াতে এসেছে, এ তারই জবাব। ডাকের প্রতিটি অংশের কথা আছে ওই আয়াতের আলোচনায়, এখানে কথা শুধু সাড়া নিয়ে। ২১:৮৭ আয়াতে বান্দা কথা বলেন তাঁর রবের সঙ্গে। এখানে কথা বলেন রব, আর শুরুতেই জানান, ডাকের সাড়া দেওয়া হয়েছে।"
+          },
+          {
+            "en": "The words fa-stajabna lahu come four times in this surah: for Nuh (AS) in 21:76, for Ayyub (AS) in 21:84, here, and for Zakariyya (AS) in 21:90. After the same opening, each answer goes to a different need. Nuh (AS) is saved with his family from the great distress, Ayyub (AS) has his harm removed, and Zakariyya (AS) is given a son. For Yunus (AS) the gift is a way out. Only here, among the four, does the surah go on to say that believers are saved in the same way.",
+            "bn": "ফাসতাজাবনা লাহু কথাটা এ সূরায় এসেছে চারবার: ২১:৭৬ আয়াতে নূহ (আঃ)-এর জন্য, ২১:৮৪ আয়াতে আইয়ুব (আঃ)-এর জন্য, এখানে, আর ২১:৯০ আয়াতে যাকারিয়া (আঃ)-এর জন্য। শুরুটা এক, কিন্তু সাড়া পৌঁছায় যার যেখানে দরকার সেখানে। নূহ (আঃ) পরিবারসহ মহাসংকট থেকে উদ্ধার পান, আইয়ুব (আঃ)-এর কষ্ট দূর হয়, যাকারিয়া (আঃ) পান সন্তান। ইউনুস (আঃ)-এর জন্য দান হলো বেরিয়ে আসার পথ। চারটির মধ্যে শুধু এখানেই এরপর বলা হয়েছে, মুমিনদেরও এভাবে উদ্ধার করা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Ghamm Was",
+          "bn": "গাম্ম বলতে কী বোঝায়"
+        },
+        "p": [
+          {
+            "en": "What was the ghamm he was saved from? Some of the commentaries read here name a place. Al-Qurtubi puts it in a few words: from the ghamm means from the belly of the fish. Al-Baghawi says from those darknesses. Ibn Kathir joins them: We brought him out of the belly of the fish and those darknesses. On this reading the distress is where he was, and to be saved is to be taken out.",
+            "bn": "কোন গাম্ম থেকে তাঁকে উদ্ধার করা হলো? এখানে পড়া তাফসীরগুলোর কয়েকটি একটা জায়গার নাম বলে। কুরতুবীর কথা অল্প: গাম্ম থেকে মানে মাছের পেট থেকে। বাগাভী বলেন, সেই অন্ধকারগুলো থেকে। ইবন কাসীর একসঙ্গে বলেন: আমি তাকে মাছের পেট আর সেই অন্ধকার থেকে বের করে আনলাম। এ পাঠে তিনি যেখানে ছিলেন, সেটাই তাঁর সংকট। উদ্ধার মানে সেখান থেকে বের করে আনা।"
+          },
+          {
+            "en": "At-Tabari starts from the place and adds the heart. It was, he says, the ghamm he was in through Our confining him in the belly of the fish, together with the grief he felt within. He lists no rival views here and gives this as his own gloss. Others describe the distress without saying where it lay: al-Muyassar has the ghamm of this hardship, as-Sa'di the hardship into which he fell, and Ma'arif al-Qur'an his misery and distress. None of them argues against another, and no reading is preferred here.",
+            "bn": "তাবারী জায়গার কথা দিয়ে শুরু করেন, তার সঙ্গে যোগ করেন মনের কথা। তাঁর ব্যাখ্যায় এ হলো সেই গাম্ম, আল্লাহ তাঁকে মাছের পেটে আটকে রাখায় ইউনুস (আঃ) যাতে ছিলেন, আর তার সঙ্গে তাঁর মনের ভেতরের দুঃখ। এখানে তিনি ভিন্ন কোনো মত আনেন না, এটি তাঁর নিজের ব্যাখ্যা। অন্যরা সংকটের কথা বলেন, তবে তা কোথায় ছিল বলেন না। মুয়াসসারের ভাষায় এই বিপদের গাম্ম, সা'দীর ভাষায় যে কঠিন অবস্থায় তিনি পড়েছিলেন, আর মাআরিফুল কুরআন বলে তাঁর কষ্ট ও দুর্দশার কথা। কেউ কারও মত খণ্ডন করেন না, আমরাও কোনোটিকে এগিয়ে রাখছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said Once Before, to Musa",
+          "bn": "আগে বলা হয়েছিল মূসাকে"
+        },
+        "p": [
+          {
+            "en": "The phrase mina-l-ghamm stands in only one other verse of the Qur'an, with the same verb. In 20:40 Allah reminds Musa (AS) of his early life: fa-najjaynaka mina-l-ghamm, and We saved you from the distress. What lay behind it is told in the reflection on 20:40. Musa (AS) was on the open road, running for his life. Yunus (AS) was shut in and could go nowhere. The two griefs were unlike, and one phrase tells the way out of both.",
+            "bn": "মিনাল গাম্ম কথাটা কুরআনে আর মাত্র এক আয়াতে আছে, ক্রিয়াটিও সেখানে একই। ২০:৪০ আয়াতে আল্লাহ মূসা (আঃ)-কে তাঁর আগের জীবনের কথা মনে করিয়ে দেন: ফানাজ্জাইনাকা মিনাল গাম্ম, আর আমি তোমাকে দুশ্চিন্তা থেকে উদ্ধার করলাম। তার পেছনের কথা আছে ওই আয়াতের আলোচনায়। মূসা (আঃ) ছিলেন খোলা পথে, প্রাণ বাঁচাতে পালাচ্ছিলেন। ইউনুস (আঃ) ছিলেন বন্দি, কোথাও যাওয়ার উপায় নেই। দুজনের দুঃখ দুই রকম, অথচ বেরিয়ে আসার কথা বলা হলো একই ভাষায়।"
+          },
+          {
+            "en": "The Qur'an does not hide that prophets knew grief. In 68:48 Yunus (AS) is described, as he calls, by the word makzum, and the reflection there gathers what it means. In 21:76 the distress of Nuh (AS) is called karb, which the commentators explain as severe ghamm. This verse adds no reproach to the grief it names. It says that he was in it, that he called, and that Allah brought him out. A believer weighed down by sorrow is not in a place where no prophet has been.",
+            "bn": "নবীরাও যে দুঃখ পেয়েছেন, কুরআন তা আড়াল করে না। ৬৮:৪৮ আয়াতে ডাকার মুহূর্তে ইউনুস (আঃ)-এর অবস্থা বলা হয়েছে মাকযূম শব্দে। শব্দটির অর্থ নিয়ে কথা আছে ওই আয়াতের আলোচনায়। ২১:৭৬ আয়াতে নূহ (আঃ)-এর সংকটের নাম কারব, তাফসীরকারদের ব্যাখ্যায় যা কঠিন গাম্ম। এ আয়াত যে দুঃখের নাম নেয়, তার সঙ্গে কোনো তিরস্কার জোড়ে না। শুধু জানায়, তিনি দুঃখে ছিলেন, ডেকেছিলেন, আর আল্লাহ তাঁকে বের করে আনলেন। দুঃখে নুয়ে পড়া মুমিন এমন কোথাও পৌঁছাননি, যেখানে কোনো নবী কখনো ছিলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Single Nun in Writing",
+          "bn": "লেখায় একটিমাত্র নূন"
+        },
+        "p": [
+          {
+            "en": "The last verb, nunji, is commonly recited with two nuns but written in the mushaf with one. At-Tabari explains the spelling: the second nun carries no vowel and does not show on the tongue, so it was left out of the writing, as the nun of in was left out in illa. Al-Baghawi gives the same reason with the same example. A second accepted recitation is nujji, with a single nun and a doubled jim; al-Baghawi gives it from Ibn 'Amir and from 'Asim as Abu Bakr transmits him. Both recitations are sound, and in both it is the believers who are saved.",
+            "bn": "শেষ ক্রিয়া নুনজী সাধারণত পড়া হয় দুই নূনে, অথচ মুসহাফে লেখা হয় এক নূন দিয়ে। বানানটির কারণ বলেন তাবারী: দ্বিতীয় নূনটি সাকিন, জিহ্বায় স্পষ্ট হয় না, তাই লেখায় তা বাদ গেছে, যেমন ইল্লা শব্দে বাদ গেছে ইন-এর নূন। বাগাভীও একই উদাহরণ দিয়ে একই কারণ বলেন। গৃহীত দ্বিতীয় কিরাআত হলো নুজ্জী, এক নূন আর তাশদীদওয়ালা জীমে। বাগাভী এটি আনেন ইবন আমির থেকে, আর আবু বকরের বর্ণনায় আসিম থেকে। দুটি কিরাআতই সহীহ, আর দুটিতেই উদ্ধার পায় মুমিনরা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Word Thus Takes In",
+          "bn": "'এভাবেই' কথাটা কাদের জন্য"
+        },
+        "p": [
+          {
+            "en": "Wa-kadhalika, and thus, carries the rescue past Yunus (AS). At-Tabari unfolds it: just as We saved Yunus from the anguish of being confined in the belly of the fish when he called on Us, so We save the believers from their anguish when they seek Our help and call on Us. Al-Baghawi widens it to every anguish, with the same condition. Ibn Kathir words it as when they are in hardships and call on Us, turning back to Us, above all when they use this supplication in a time of trial.",
+            "bn": "ওয়া কাযালিকা, আর এভাবেই। শব্দটি উদ্ধারের কথাকে ইউনুস (আঃ)-এর পরেও এগিয়ে নেয়। তাবারী খুলে বলেন: ইউনুস আমাকে ডাকলে যেমন তাকে মাছের পেটে আটকে থাকার যন্ত্রণা থেকে উদ্ধার করেছি, মুমিনরা সাহায্য চাইলে আর ডাকলে তাদেরও তেমনি যন্ত্রণা থেকে উদ্ধার করি। বাগাভী একে ছড়িয়ে দেন সব যন্ত্রণার উপর, শর্ত একই। ইবন কাসীরের ভাষায়, যখন তারা কঠিন বিপদে থাকে আর আমার দিকে ফিরে এসে আমাকে ডাকে, বিশেষ করে পরীক্ষার সময় এই দোয়া দিয়ে।"
+          },
+          {
+            "en": "Other commentators put the weight on who the believers are. Al-Muyassar describes them as those who affirm the truth and act by Our law. Ma'arif al-Qur'an speaks of believers who turn to Allah in sincere repentance. As-Sa'di calls the clause a promise and good news for every believer who falls into hardship and grief: Allah will save him from it, lift it from him and lighten it, because of his faith, as He did with Yunus (AS).",
+            "bn": "অন্য তাফসীরকারেরা জোর দেন মুমিন কারা, তার উপর। মুয়াসসারের ভাষায় তারা সত্যকে মেনে নেয় আর আমার শরীয়ত অনুযায়ী আমল করে। মাআরিফুল কুরআন বলে সেই মুমিনদের কথা, যারা খাঁটি তওবা নিয়ে আল্লাহর দিকে ফেরে। সা'দী এ অংশকে বলেন ওয়াদা আর সুসংবাদ, বিপদে ও দুঃখে পড়া প্রত্যেক মুমিনের জন্য: ঈমানের কারণে আল্লাহ তাকে তা থেকে উদ্ধার করবেন, তার কষ্ট সরিয়ে দেবেন, হালকা করবেন, যেমন করেছিলেন ইউনুস (আঃ)-এর বেলায়।"
+          },
+          {
+            "en": "Calling, turning back, faith, deeds: each holds up a different part, and none denies the others. The verse says simply al-mu'minin, the believers. In 10:103, in the surah that carries the name of Yunus (AS), almost the same words come with a stronger one added: thus, as a right upon Us, We save the believers. How his own people believed and were spared is told in the reflection on 10:98.",
+            "bn": "ডাকা, ফিরে আসা, ঈমান, আমল: একেকজন একেকটা দিক তুলে ধরেন, কেউ অন্যটাকে অস্বীকার করেন না। আয়াতে শুধু আছে আল-মুমিনীন, মুমিনরা। ইউনুস (আঃ)-এর নামে যে সূরা, তার ১০:১০৩ আয়াতে প্রায় একই কথা এসেছে আরও জোর দিয়ে: এভাবেই, আমার উপর হক হিসেবে, আমি মুমিনদের উদ্ধার করি। তাঁর কওম কীভাবে ঈমান এনে রেহাই পেয়েছিল, তা আছে ১০:৯৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seventy Years Beside a Few Days",
+          "bn": "কয়েক দিনের পাশে সত্তর বছর"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi reads the clause through earlier worship. We free them from their worry, he says, by the deeds that went before, and he points to 37:143 and 37:144, where Yunus (AS) is counted among those who glorify. In this he sees Allah guarding His servant and honouring the obedience he had already shown. Whether that glorifying came before the fish or inside it is disputed, and the reflection on 37:144 sets out the sides.",
+            "bn": "কুরতুবী অংশটি পড়েন আগের ইবাদতের আলোয়। তাঁর কথায়, আগে করা আমলের কারণে আমি তাদের দুশ্চিন্তা থেকে মুক্ত করি। তিনি দেখান ৩৭:১৪৩ ও ৩৭:১৪৪ আয়াত, যেখানে ইউনুস (আঃ)-কে তাসবীহকারীদের একজন ধরা হয়েছে। এতে তিনি দেখেন বান্দার প্রতি আল্লাহর হেফাজত। তাঁর আগের আনুগত্যের মর্যাদা আল্লাহ রক্ষা করেছেন। সেই তাসবীহ মাছের আগের, না মাছের পেটের ভেতরের, তা নিয়ে মতভেদ আছে। দুই পক্ষের কথা আছে ৩৭:১৪৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "He then quotes a teacher, Abu Ishaq, who argues from a name. Dhun-Nun kept company with the fish for only a few days, and until the Day of Resurrection he is called Dhun-Nun. What then do you think of a servant who has worshipped Him for seventy years: will that come to nothing with Him? Such a thing, he answers, is not to be thought of Him. A short stay marked a name for good. Long years of worship are not lost with the One they were offered to.",
+            "bn": "এরপর তিনি আবু ইসহাক নামে এক উস্তাদের কথা আনেন, যাঁর যুক্তি একটা নাম নিয়ে। যুন-নূন মাছের সঙ্গী ছিলেন অল্প কয়েক দিন, অথচ কিয়ামত পর্যন্ত তাঁকে বলা হবে যুন-নূন, মাছের সঙ্গী। তাহলে যে বান্দা সত্তর বছর তাঁর ইবাদত করেছে, তার ব্যাপারে কী ভাবেন? সেই ইবাদত কি তাঁর কাছে বৃথা যাবে? জবাবও তিনিই দেন: আল্লাহ সম্পর্কে এমন ধারণা করা যায় না। কয়েক দিনের থাকা একটা নামে চিরদিনের ছাপ রেখে গেল। বছরের পর বছরের ইবাদতও যাঁর জন্য করা, তাঁর কাছে হারায় না।"
+          },
+          {
+            "en": "This is meant as comfort, not as a measure to hold against anyone. It does not say that a person with few prayers behind them has no way out. At-Tabari and Ibn Kathir speak here of calling on Allah, and that can begin in the middle of the trouble. A believer who looks back and finds little can start from where they are, with the words of 21:87, which lay claim to no merit at all.",
+            "bn": "এ কথা সান্ত্বনার জন্য, কাউকে মাপার জন্য নয়। যার পেছনে ইবাদত অল্প, তার বেরোনোর পথ নেই, এমন কথা এতে নেই। তাবারী ও ইবন কাসীর এখানে বলেন আল্লাহকে ডাকার কথা, আর সে ডাক শুরু হতে পারে বিপদের মাঝখানেও। যে মুমিন পেছনে তাকিয়ে তেমন কিছু খুঁজে পান না, তিনি যেখানে আছেন সেখান থেকেই শুরু করতে পারেন, ২১:৮৭ আয়াতের কথাগুলো দিয়ে। সে কথায় নিজের কোনো যোগ্যতার দাবি নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reports on His Supplication",
+          "bn": "তাঁর দোয়া নিয়ে যেসব বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and Ma'arif al-Qur'an both bring a hadith here on calling with the words of Yunus (AS). At-Tirmidhi (3505) has it from Sa'd (RA); no grading is shown with it, and the reflection on 21:87 quotes the wording. Its gist is that a Muslim who supplicates with these words, about anything, is answered by Allah. It names no number of repetitions, no hour and no ritual. At-Tabari and Ibn Kathir carry other reports on this supplication, which are only mentioned here. On what an answer looks like, and on the haste that gives up asking, see the reflection on 2:186.",
+            "bn": "ইউনুস (আঃ)-এর কথাগুলো দিয়ে দোয়া করা নিয়ে একটি হাদীস এখানে আনেন ইবন কাসীর ও মাআরিফুল কুরআন, দুজনেই। তিরমিযী (৩৫০৫) এটি বর্ণনা করেছেন সা'দ (রাঃ) থেকে। সঙ্গে কোনো মান দেখানো নেই, আর পুরো কথাটা উদ্ধৃত আছে ২১:৮৭ আয়াতের আলোচনায়। সারকথা হলো, কোনো মুসলিম যে বিষয়েই এ কথাগুলো দিয়ে দোয়া করুক, আল্লাহ সাড়া দেন। কতবার পড়তে হবে, কোন সময়ে, কী নিয়মে, তাতে তার কিছুই নেই। এ দোয়া নিয়ে তাবারী ও ইবন কাসীর আরও কিছু বর্ণনা আনেন, এখানে সেগুলোর শুধু উল্লেখ করা হলো। সাড়া কেমন হয়, আর তাড়াহুড়ো করে চাওয়া ছেড়ে দেওয়ার কথা আছে ২:১৮৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answered, and Still Unwell",
+          "bn": "সাড়া পেলেন, তবু অসুস্থ"
+        },
+        "p": [
+          {
+            "en": "The promise says that Allah saves the believers. It does not say how, and it does not say when. The story holds a quiet detail beside it: in 37:145 Yunus (AS) is cast onto open ground wa-huwa saqim, and he was ill. He had been answered, he was out, and he was still unwell; in the next verse a plant is made to grow over him. As-Sa'di's wording leaves room for this, since he speaks of lifting and also of lightening. For some people the first mercy may be a lighter load, while the trouble itself is still there.",
+            "bn": "ওয়াদায় আছে, আল্লাহ মুমিনদের উদ্ধার করেন। কীভাবে, তা নেই। কবে, তা-ও নেই। কাহিনির একটা ছোট কথা এর পাশে রাখা যায়। ৩৭:১৪৫ আয়াতে ইউনুস (আঃ) খোলা প্রান্তরে এসে পড়লেন ওয়া হুয়া সাকীম, তখন তিনি অসুস্থ। ডাকের সাড়া পেয়েছেন, বেরিয়েও এসেছেন, তবু শরীর তখনো ভালো নয়। পরের আয়াতে তাঁর উপর গাছ গজিয়ে দেওয়া হলো। সা'দীর কথাতেও এর জায়গা আছে, কারণ তিনি কষ্ট সরানোর সঙ্গে হালকা করার কথাও বলেন। কারও কারও বেলায় প্রথম রহমত হতে পারে ভার একটু হালকা হওয়া, কষ্টটা তখনো থাকলেও।"
+          },
+          {
+            "en": "So nobody may turn this verse on someone still suffering. If distress has not lifted, that is no proof that the faith is weak, that the prayer was wrong, or that Allah has refused. The verse says none of this, and we have not been told why another person's grief goes on. The believer who has been asking for years stands inside this promise, not outside it.",
+            "bn": "তাই যে মানুষ এখনো কষ্টে আছে, এ আয়াত তার বিরুদ্ধে দাঁড় করানোর অধিকার কারও নেই। কষ্ট কাটেনি মানেই ঈমান দুর্বল, দোয়ায় ভুল ছিল, বা আল্লাহ ফিরিয়ে দিয়েছেন, এর কোনোটাই প্রমাণ হয় না। আয়াত এমন কিছু বলে না। আরেকজনের দুঃখ কেন ফুরায় না, আমাদের কাউকে তা জানানোও হয়নি। যে মুমিন বছরের পর বছর চেয়ে যাচ্ছেন, তিনি এ ওয়াদার ভেতরেই আছেন, বাইরে নন।"
+          },
+          {
+            "en": "You do not have to carry distress alone. If the weight makes it hard to sleep, eat or get through the day, tell someone near you and see a doctor. If thoughts of ending your life come, please tell someone you trust today and stay near people. If your life is in danger, call the emergency services now. Asking for help takes nothing away from trust in Allah. The reflection on 21:83 records that there is no harm in a sick person telling a friend or a doctor how they are. Someone who sits with you may be one of the ways Allah helps you.",
+            "bn": "কষ্ট আপনাকে একা বইতে হবে না। ভারের কারণে ঘুমানো, খাওয়া বা দিন পার করা কঠিন হয়ে গেলে কাছের কাউকে বলুন, আর ডাক্তার দেখান। নিজের জীবন শেষ করে দেওয়ার চিন্তা এলে দয়া করে আজই বিশ্বাস করেন এমন কাউকে জানান, মানুষের কাছাকাছি থাকুন। আপনার জীবন বিপদে থাকলে এখনই জরুরি সেবায় ফোন করুন। সাহায্য চাইলে আল্লাহর উপর ভরসা একটুও কমে না। অসুস্থ মানুষ নিজের অবস্থা বন্ধু বা ডাক্তারকে জানালে দোষ নেই, এ কথা আছে ২১:৮৩ আয়াতের আলোচনায়। যে মানুষটি আপনার পাশে বসবেন, তিনিও হতে পারেন আল্লাহর সাহায্যের একটি পথ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tonight, From Where I Am",
+          "bn": "আজ রাতে, যেখানে আছি সেখান থেকেই"
+        },
+        "p": [
+          {
+            "en": "A prayer in our own words, not a transmitted du'a: O Allah, You answered Yunus in a place no one else could reach. Hear me in mine. Save me from what I can name and from what I cannot, lighten what has not yet lifted, and put near me people who will stay. Then two questions. What would I say to Allah tonight if I stopped waiting to feel worthy of being heard? And who around me has gone quiet lately, and might need me to be the one who asks?",
+            "bn": "আমাদের নিজের ভাষায় একটি দোয়া, এটি বর্ণিত কোনো দোয়া নয়: হে আল্লাহ, তুমি ইউনুসের ডাকে সাড়া দিয়েছিলে এমন জায়গায়, যেখানে আর কেউ পৌঁছাতে পারত না। আমার জায়গাতেও আমার ডাক শোনো। যে কষ্টের নাম জানি আর যার নাম জানি না, দুটো থেকেই উদ্ধার করো। যা এখনো কাটেনি তা হালকা করো, আর এমন মানুষ কাছে দাও যারা পাশে থাকবে। তারপর দুটি প্রশ্ন। শোনার যোগ্য হওয়ার অপেক্ষা ছেড়ে দিলে আজ রাতে আল্লাহকে কী বলতাম? আর আশপাশে কে ইদানীং চুপ হয়ে গেছে, যার খোঁজ হয়তো আমাকেই নিতে হবে?"
+          }
+        ]
+      }
+    ]
+  },
   "21:89": {
     "sections": [
       {
