@@ -1795,6 +1795,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:19": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Rebuke Changes Direction",
+          "bn": "ভর্ৎসনার মুখ ঘুরে গেল"
+        },
+        "p": [
+          {
+            "en": "The scene opened in 25:17 with a question put to those who had been worshipped, and 25:18 gave their answer; the reflection on those two verses tells both. Now the address swings round. Fa-qad kadhdhabukum bima taqulun: so they have denied you in what you say. The verse does not pause to announce who is speaking or to whom. At-Tabari supplies the setting: Allah is telling what He will say to the idolaters when those they used to worship in this world disown them.",
+            "bn": "২৫:১৭ আয়াতে প্রশ্ন করা হয়েছিল তাদের, যাদের ইবাদত করা হতো। ২৫:১৮ আয়াতে এসেছে তাদের জবাব। দুটির কথাই ওই দুই আয়াতের আলোচনায় আছে। এবার কথার মুখ ঘুরে যায়। ফাকাদ কাযযাবূকুম বিমা তাকূলূন: তোমরা যা বলতে, তারা তো তা মিথ্যা প্রমাণ করল। কে বলছেন, কাকে বলছেন, আয়াত থেমে তা জানায় না। প্রেক্ষাপটটা তাবারী ধরিয়ে দেন। দুনিয়ায় মুশরিকরা যাদের ইবাদত করত, তারা যখন সম্পর্ক অস্বীকার করবে, তখন আল্লাহ মুশরিকদের কী বলবেন, এখানে তিনি সেই খবরই দিচ্ছেন।"
+          },
+          {
+            "en": "As-Sa'di hears the tone in it. Once the worshipped had cleared themselves, he says, Allah spoke these words as rebuke and reproach to the worshippers. Al-Baghawi is brief: this is address to the idolaters, and the ones who denied them are those they worshipped. The Muyassar writes the unspoken link back in: so it will be said to the idolaters. The order deserves notice. The ones they relied on are heard first, and only then are the worshippers told what that testimony means for them.",
+            "bn": "সা'দী এর ভেতরের সুরটা ধরেন। পূজিতরা নিজেদের দায়মুক্ত করার পর আল্লাহ পূজারিদের ধমক ও তিরস্কার করে এ কথা বললেন। বাগাভী অল্প কথায় সারেন: এ সম্বোধন মুশরিকদের প্রতি, আর তাদের মিথ্যাবাদী বলেছে তাদেরই মাবুদরা। মুয়াসসার না-বলা সংযোগটুকু জুড়ে দেয়: তখন মুশরিকদের বলা হবে। ক্রমটাও খেয়াল করার মতো। যাদের উপর তারা ভরসা করেছিল, আগে তাদের কথা শোনা হলো। সেই সাক্ষ্যের ফল পূজারিদের জানানো হলো তার পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Claim Fell Apart",
+          "bn": "কোন দাবিটা ভেঙে পড়ল"
+        },
+        "p": [
+          {
+            "en": "These commentators agree that a claim was denied, and each describes the claim a little differently. Al-Baghawi and al-Qurtubi put it most simply: your saying that they are gods. Ibn Kathir ties it to the purpose behind the worship: you claimed that they were your protectors, and that you took them as a means of drawing near to Allah. On that reading what collapses is the reason they gave for their worship, the hope that someone besides Allah would carry them closer to Him.",
+            "bn": "একটা দাবি যে মিথ্যা প্রমাণিত হলো, এতে এই তাফসীরকারেরা একমত। দাবিটা কী ছিল, তা একেকজন একটু একেকভাবে বলেন। বাগাভী ও কুরতুবীর কথা সবচেয়ে সোজা: তোমরা যে বলতে, এরা ইলাহ। ইবন কাসীর তাকান ইবাদতের পেছনের উদ্দেশ্যের দিকে। তোমরা দাবি করতে এরা তোমাদের অভিভাবক, আর আল্লাহর কাছে পৌঁছানোর উপায় হিসেবেই এদের গ্রহণ করেছ। এ ব্যাখ্যায় ভেঙে পড়ে তাদের ইবাদতের অজুহাতটাই। তাদের আশা ছিল, আল্লাহ ছাড়া অন্য কেউ তাদের তাঁর কাছে এগিয়ে দেবে।"
+          },
+          {
+            "en": "At-Tabari connects the denial to the question in 25:17. The disbelievers claimed that the worshipped had led them astray and called them to their worship, and that is what is now denied; he glosses bima taqulun as by your saying, that is, by your lie. As-Sa'di joins several strands: you claimed that they commanded you to worship them, that they were pleased with what you did, and that they would intercede for you with your Lord. In that claim they denied you, he says, and became among your greatest enemies.",
+            "bn": "তাবারী এ অস্বীকারকে ২৫:১৭ আয়াতের প্রশ্নের সঙ্গে জোড়েন। কাফিরদের দাবি ছিল, পূজিতরাই তাদের পথ ভুলিয়েছে, নিজেদের ইবাদতের দিকে ডেকেছে। এখন সেটাই মিথ্যা প্রমাণিত হচ্ছে। বিমা তাকূলূন কথাটির অর্থ তিনি করেন: তোমাদের কথায়, মানে তোমাদের মিথ্যায়। সা'দী কয়েকটি দাবি একসঙ্গে আনেন। তোমরা বলতে, এরা তোমাদের ইবাদতের হুকুম দিয়েছে, তোমাদের কাজে এরা রাজি ছিল, আর তোমাদের রবের কাছে এরা সুপারিশ করবে। এই দাবিতে তারা তোমাদের মিথ্যাবাদী বলল, আর হয়ে গেল তোমাদের বড় শত্রুদের দলে।"
+          },
+          {
+            "en": "Ibn Kathir sets 46:5 and 46:6 beside this verse. Who is further astray than the person who calls, besides Allah, on those who will not answer him until the Day of Resurrection, and who are unaware of the calling? When people are gathered, those they called on will be their enemies and will deny their worship. The reflections on 46:5 and 46:6 take those verses up in full. Nobody had ever answered, and the Day makes that plain.",
+            "bn": "ইবন কাসীর এ আয়াতের পাশে রাখেন ৪৬:৫ ও ৪৬:৬ আয়াত। তার চেয়ে বেশি পথহারা আর কে, যে আল্লাহকে ছেড়ে এমন কাউকে ডাকে যে কিয়ামাতের দিন পর্যন্ত সাড়া দেবে না, এমনকি সেই ডাকের খবরও রাখে না? মানুষকে যখন জড়ো করা হবে, যাদের ডাকা হতো তারাই হবে তাদের শত্রু, আর তাদের ইবাদত অস্বীকার করবে। ৪৬:৫ ও ৪৬:৬ আয়াতের আলোচনায় এগুলো বিস্তারিত আছে। কোনোদিন কেউ সাড়া দেয়নি, সেদিন কথাটা প্রকাশ হয়ে পড়বে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Could the You Be Believers?",
+          "bn": "সম্বোধন কি মুমিনদের প্রতি?"
+        },
+        "p": [
+          {
+            "en": "One early voice hears the sentence differently. At-Tabari relays from Ibn Zayd that the denial concerns what came from Allah, which the prophets brought and the believers accepted, while these people denied it. At-Tabari unfolds the view: they have denied you, O believers, in the truth you speak, the message Muhammad ﷺ brought from Allah. Al-Qurtubi reports Ibn Zayd in the same sense. The you is now the faithful, the deniers are the disbelievers, and what you say is no longer a false claim but the truth.",
+            "bn": "প্রথম যুগের একজন বাক্যটি অন্যভাবে শুনেছেন। তাবারী ইবন যায়দ থেকে বর্ণনা করেন, অস্বীকার করা হয়েছে সেই জিনিস যা আল্লাহর কাছ থেকে এসেছে। নবীরা তা এনেছেন, মুমিনরা তাতে ঈমান এনেছে, আর এরা তাকে মিথ্যা বলেছে। তাবারী মতটি খুলে বলেন: হে মুমিনরা, তোমরা যে সত্য বল, মুহাম্মাদ ﷺ আল্লাহর কাছ থেকে যা এনেছেন, তাতে এরা তোমাদের মিথ্যাবাদী বলেছে। কুরতুবীও ইবন যায়দের কথা এই অর্থেই আনেন। তখন তোমরা মানে ঈমানদাররা, অস্বীকারকারী হলো কাফিররা, আর তোমরা যা বল তা মিথ্যা দাবি নয়, সত্য।"
+          },
+          {
+            "en": "At-Tabari does not adopt it. He judges Mujahid's reading closer and more deserving, because the words stand in the flow of a report about the worshipped, who deny the disbelievers' claim that they had called them to error. Mujahid, quoted through two chains, names 'Isa, 'Uzayr and the angels as the ones who deny the idolaters. Ibn Kathir, al-Baghawi, as-Sa'di and the Muyassar all take the address as spoken to the worshippers, and in their comments on this verse they mention no other view.",
+            "bn": "তাবারী এ মত গ্রহণ করেননি। তাঁর বিচারে মুজাহিদের ব্যাখ্যাই বেশি মানানসই ও অগ্রগণ্য। কারণ কথাগুলো এসেছে পূজিতদের বর্ণনার ধারাবাহিকতায়, আর কাফিরদের যে দাবি ছিল তারাই ভুল পথে ডেকেছে, পূজিতরা সেটাই অস্বীকার করছে। মুজাহিদের কথা তিনি দুটি সনদে এনেছেন। সেখানে মুশরিকদের মিথ্যাবাদী বলছেন ঈসা, উযাইর ও ফেরেশতারা। ইবন কাসীর, বাগাভী, সা'দী ও মুয়াসসার সবাই কথাটিকে পূজারিদের প্রতি সম্বোধন ধরেন। এ আয়াতের আলোচনায় তাঁরা অন্য কোনো মতের কথা বলেননি।"
+          },
+          {
+            "en": "After Ibn Zayd's view al-Qurtubi gives a fuller sense from Abu 'Ubayd, also addressed to the believers: they cannot turn you from the truth to which Allah has guided you, nor help themselves against the punishment that comes on them for denying you. Heard this way, the clause about turning and helping is a comfort to the faithful. On the reading at-Tabari prefers, it says that those who worshipped others have nothing to shield them. Both readings stay here with their owners.",
+            "bn": "ইবন যায়দের মতের পর কুরতুবী আবু উবাইদ থেকে আরেকটু পূর্ণ একটি অর্থ আনেন। সেটিও মুমিনদের উদ্দেশে: আল্লাহ তোমাদের যে সত্যের হিদায়াত দিয়েছেন তা থেকে এরা তোমাদের ফেরাতে পারবে না। আর তোমাদের মিথ্যাবাদী বলায় যে আযাব এদের উপর নামবে, তাতে নিজেদের সাহায্যও করতে পারবে না। এভাবে শুনলে ফেরানো ও সাহায্যের কথাটি ঈমানদারদের জন্য সান্ত্বনা। তাবারী যে ব্যাখ্যাকে অগ্রাধিকার দেন, তাতে এর অর্থ, যারা অন্যের ইবাদত করেছে তাদের বাঁচানোর মতো কিছুই নেই। দুটি ব্যাখ্যাই এখানে যাঁর যাঁর নামে রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "You Cannot, They Cannot",
+          "bn": "তোমরা পারবে না, তারা পারবে না"
+        },
+        "p": [
+          {
+            "en": "The next clause has two well-known readings. Al-Baghawi reports that Hafs read fa-ma tastati'una, you cannot, with the letter ta', meaning the worshippers. The other readers have fa-ma yastati'una, they cannot, with ya', and he explains that as the gods. A single letter moves the helplessness from one side of the scene to the other. In one reading those who worshipped have no power to escape; in the other, those they worshipped have no power to rescue them.",
+            "bn": "পরের অংশে দুটি প্রসিদ্ধ কিরাআত আছে। বাগাভী জানান, হাফস তা অক্ষর দিয়ে পড়েছেন ফামা তাসতাতীঊনা, তোমরা পারবে না, অর্থাৎ পূজারিরা। অন্য কারীরা ইয়া দিয়ে পড়েছেন ফামা ইয়াসতাতীঊনা, তারা পারবে না। তাঁর ব্যাখ্যায় এই তারা হলো মাবুদরা। একটিমাত্র অক্ষর অসহায়ত্বকে দৃশ্যের এক পাশ থেকে অন্য পাশে নিয়ে যায়। এক কিরাআতে পূজারিদের পালানোর ক্ষমতা নেই। অন্য কিরাআতে যাদের পূজা করা হতো, তাদের উদ্ধার করার ক্ষমতা নেই।"
+          },
+          {
+            "en": "Al-Qurtubi opens his comment from the side of the ya': the gods cannot turn the punishment away from you, nor can they help you. He then adds, with it is said, that the ones who cannot are the disbelievers themselves: once the worshipped have denied them, they can neither turn the punishment aside nor find help from Allah. Al-Baghawi likewise records, under it is said, that the gods cannot help you, the worshippers, by driving the punishment off.",
+            "bn": "কুরতুবী আলোচনা শুরু করেন ইয়া-র দিক থেকে: মাবুদরা তোমাদের উপর থেকে আযাব ফেরাতে পারবে না, তোমাদের সাহায্যও করতে পারবে না। তারপর 'বলা হয়' দিয়ে তিনি আরেকটি অর্থ আনেন। যারা পারবে না তারা এই কাফিররাই। পূজিতরা তাদের মিথ্যাবাদী বলার পর তারা না পারবে আযাব সরাতে, না পাবে আল্লাহর সাহায্য। বাগাভীও 'বলা হয়' দিয়ে লেখেন, আযাব ঠেকিয়ে মাবুদরা তোমাদের, মানে পূজারিদের, সাহায্য করতে পারবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sarf: Nothing Turned Aside",
+          "bn": "সারফ: ফেরানোর উপায় নেই"
+        },
+        "p": [
+          {
+            "en": "Sarfan is the first thing ruled out, and most of these commentators take it as turning punishment away. At-Tabari says these disbelievers cannot turn Allah's punishment from themselves when it comes down on them, and he transmits the same sense from Ibn Jurayj and Ibn Zayd. Ibn Kathir and the Muyassar agree in a short phrase each. As-Sa'di considers how a person might try, and closes every way: not by anything you do, not by a ransom, and not by any other means.",
+            "bn": "প্রথমে যা নাকচ হলো তা সারফ। এই তাফসীরকারদের বেশির ভাগ এর অর্থ করেন আযাব ফিরিয়ে দেওয়া। তাবারী বলেন, আল্লাহর আযাব যখন এই কাফিরদের উপর নেমে আসবে, তারা নিজেদের থেকে তা ফেরাতে পারবে না। ইবন জুরাইজ ও ইবন যায়দ থেকেও তিনি একই অর্থ বর্ণনা করেন। ইবন কাসীর ও মুয়াসসার ছোট এক বাক্যে একই কথা বলেন। মানুষ কীভাবে চেষ্টা করতে পারে, সা'দী তা ভাবেন, আর প্রতিটি পথ বন্ধ করে দেন। নিজের কোনো কাজ দিয়ে নয়, মুক্তিপণ দিয়ে নয়, অন্য কোনোভাবেও নয়।"
+          },
+          {
+            "en": "Al-Baghawi records another meaning under it is said: sarf is a device, a way of contriving. He supports it from the speech of the Arabs, who say innahu la-yasrif of a man who contrives. On this sense the clause denies them even a scheme, some clever way round what has been decided. A further sense belongs to the reading about believers described above, where Abu 'Ubayd takes the turning as a turning from the truth.",
+            "bn": "বাগাভী 'বলা হয়' দিয়ে আরেকটি অর্থ লেখেন: সারফ মানে কৌশল, ফন্দি। এর পক্ষে তিনি আরবদের কথা আনেন। যে লোক ফন্দি আঁটে, তার সম্পর্কে তারা বলে ইন্নাহু লাইয়াসরিফ। এ অর্থে আয়াত তাদের হাত থেকে কৌশলটুকুও কেড়ে নেয়। যে ফয়সালা হয়ে গেছে, চালাকি করে তা এড়ানোর পথ নেই। আরেকটি অর্থ আসে মুমিনদের নিয়ে উপরের ব্যাখ্যায়। সেখানে আবু উবাইদের মতে ফেরানো মানে সত্য থেকে ফেরানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nor Any Help",
+          "bn": "সাহায্যও মিলবে না"
+        },
+        "p": [
+          {
+            "en": "Wa-la nasra: nor any help. At-Tabari explains that they cannot help themselves against Allah when He punishes them, and Ibn Kathir that they cannot come to their own aid. As-Sa'di gives two reasons: their own weakness, and the absence of anyone to help them. The pair of words covers what a person in trouble usually hopes for. Either the harm is turned aside before it lands, or someone strong enough stands beside him when it does. The verse rules out both.",
+            "bn": "ওয়ালা নাসরা: আর সাহায্যও নয়। তাবারীর ব্যাখ্যায়, আল্লাহ যখন তাদের শাস্তি দেবেন, তখন তাঁর মোকাবিলায় তারা নিজেদের সাহায্য করতে পারবে না। ইবন কাসীরও বলেন, নিজেদের রক্ষায় তারা কিছুই করতে পারবে না। সা'দী দুটি কারণ দেখান: তারা নিজেরা অক্ষম, আর তাদের কোনো সাহায্যকারীও নেই। বিপদে পড়া মানুষ সাধারণত যা আশা করে, এ দুটি শব্দে তার সবটাই এসে যায়। হয় ক্ষতিটা আসার আগেই সরে যাবে, নয়তো এলে শক্তিশালী কেউ পাশে দাঁড়াবে। আয়াত দুটোই নাকচ করে দেয়।"
+          },
+          {
+            "en": "Ibn Zayd, as at-Tabari relays him, pictures the moment through other verses. When creatures are gathered a caller will cry the question of 37:25: what is wrong with you, that you do not help each other? Whoever was worshipped besides Allah, he says, will not help his worshipper that Day. He follows it with 37:26, that they are in surrender that Day, and with 77:39: if you have a plan, then plan against Me. These are Ibn Zayd's own words around the verses; he does not trace the scene to the Prophet ﷺ.",
+            "bn": "তাবারীর বর্ণনায় ইবন যায়দ অন্য কয়েকটি আয়াত দিয়ে মুহূর্তটার ছবি আঁকেন। সব সৃষ্টি যখন জড়ো হবে, এক ঘোষক ৩৭:২৫ আয়াতের প্রশ্নটি হেঁকে বলবে: তোমাদের কী হলো, একে অন্যকে সাহায্য করছ না কেন? তিনি বলেন, আল্লাহকে ছেড়ে যার ইবাদত করা হতো, সেদিন সে তার পূজারিকে সাহায্য করবে না। এরপর তিনি আনেন ৩৭:২৬ আয়াত, সেদিন তারা আত্মসমর্পণ করে থাকবে। তারপর ৭৭:৩৯: তোমাদের কোনো কৌশল থাকলে আমার বিরুদ্ধে তা চালাও। আয়াতগুলো ঘিরে কথাগুলো ইবন যায়দের নিজের। এ দৃশ্যকে তিনি নবী ﷺ-এর বর্ণনা বলে উল্লেখ করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Wrong Means Here",
+          "bn": "এখানে জুলুম মানে কী"
+        },
+        "p": [
+          {
+            "en": "The verse closes with a condition: wa-man yazlim minkum nudhiqhu 'adhaban kabira, and whoever among you does wrong, We shall make him taste a great punishment. Which wrong is meant? At-Tabari answers: whoever associates partners with Allah and so wrongs himself. He relays the same from Ibn Jurayj, and from al-Hasan, who says simply that it is shirk. Ibn Kathir and al-Baghawi gloss the verb likewise. Al-Qurtubi reports a fuller phrase from Ibn 'Abbas: whoever among you associates partners and then dies upon it.",
+            "bn": "আয়াত শেষ হয় একটি শর্ত দিয়ে: ওয়ামাই ইয়াযলিম মিনকুম নুযিকহু আযাবান কাবীরা, তোমাদের মধ্যে যে জুলুম করে, আমি তাকে বড় আযাবের স্বাদ দেব। কোন জুলুম? তাবারীর জবাব: যে আল্লাহর সঙ্গে শরিক করে, আর এভাবে নিজের উপরই জুলুম করে। ইবন জুরাইজ থেকেও তিনি একই কথা আনেন। হাসানের কথা আরও ছোট: এ হলো শিরক। ইবন কাসীর ও বাগাভীও ক্রিয়াটির এই অর্থই করেন। কুরতুবী ইবন আব্বাস (রাঃ) থেকে আরেকটু পূর্ণ কথা আনেন: তোমাদের মধ্যে যে শিরক করে, তারপর তার উপরই মারা যায়।"
+          },
+          {
+            "en": "That last phrase carries weight, and the Muyassar has it too: and dies upon that. Read so, the warning concerns whoever holds to it until the end, and a living person still has room to turn back. The Qur'an calls shirk a wrong elsewhere as well: in 31:13 Luqman tells his son that it is a tremendous wrong. That pairing is ours; the commentaries do not make it here. At-Tabari's wording also shows where the injury falls. It harms the very person who does it.",
+            "bn": "শেষ কথাটুকুর ওজন আছে। মুয়াসসারেও তা আছে: আর এর উপরই মারা যায়। এভাবে পড়লে সতর্কবাণীটি তার জন্য, যে শেষ পর্যন্ত এতেই আটকে থাকে। যে এখনো বেঁচে আছে, তার ফেরার সুযোগ আছে। কুরআন অন্য জায়গাতেও শিরককে জুলুম বলেছে। ৩১:১৩ আয়াতে লুকমান তাঁর ছেলেকে বলেন, শিরক এক বিরাট জুলুম। দুই আয়াতকে পাশাপাশি রাখাটা আমাদের, এখানে তাফসীরগুলো তা করেনি। তাবারীর কথা থেকে আরও বোঝা যায় আঘাতটা কোথায় গিয়ে লাগে। এ জুলুম যে করে, ক্ষতি তারই হয়।"
+          },
+          {
+            "en": "As-Sa'di divides the verse between two kinds of people. What came before, he says, is the judgement on those who went astray through imitation and ignorance. The closing words are for the stubborn one who knew the truth and turned from it: whoever among you does wrong, by leaving the truth out of injustice and obstinacy. As for kabir, great, al-Qurtubi explains it as severe and compares the same word in 17:4, while as-Sa'di says the measure of this punishment cannot be reckoned.",
+            "bn": "সা'দী আয়াতটিকে দুই ধরনের মানুষের মধ্যে ভাগ করেন। তাঁর মতে আগের অংশটুকু তাদের ব্যাপারে ফয়সালা, যারা অন্যের দেখাদেখি আর না জেনে পথ হারিয়েছে। শেষের কথাগুলো সেই জেদি লোকের জন্য, যে সত্য চিনেও মুখ ফিরিয়ে নিয়েছে। তোমাদের মধ্যে যে জুলুম করে, মানে অন্যায় আর জেদের বশে সত্য ছেড়ে দেয়। কাবীর শব্দের অর্থ বড়। কুরতুবী এর ব্যাখ্যা করেন কঠিন বলে, আর ১৭:৪ আয়াতের একই শব্দের সঙ্গে মিলিয়ে দেখান। সা'দী বলেন, এ আযাবের পরিমাণ মাপা যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Among You, O Believers",
+          "bn": "হে মুমিনরা, তোমাদের মধ্যে"
+        },
+        "p": [
+          {
+            "en": "Who, then, is the you in among you? At-Tabari's answer comes as a surprise after a rebuke of idolaters: Allah says this to those who believe in Him, whoever among you, O believers. He adds that the punishment is like the one already mentioned for those who denied the Hour, which takes the reader back to 25:11. On his reading the passage does not end by pointing at other people. It turns to the ones who are listening, and warns them that the same wrong would earn the same end.",
+            "bn": "তাহলে তোমাদের মধ্যে বলতে কারা? মুশরিকদের ধমকের পর তাবারীর জবাব পাঠককে একটু চমকে দেয়। তিনি বলেন, আল্লাহ এ কথা বলছেন যারা তাঁর উপর ঈমান এনেছে তাদের: হে মুমিনরা, তোমাদের মধ্যে যে-ই। তিনি আরও বলেন, কিয়ামাত অস্বীকারকারীদের যে আযাবের কথা আগে বলা হয়েছে, এ আযাব তারই মতো। এতে পাঠক ফিরে যায় ২৫:১১ আয়াতে। তাঁর ব্যাখ্যায় আয়াতের শেষ কথা অন্যদের দিকে আঙুল তোলা নয়। যারা শুনছে, কথা ঘুরে আসে তাদেরই দিকে। একই জুলুম করলে তাদের পরিণামও একই হবে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what will be said to those who stand in this scene, and it licenses nothing against any living person or community. Nor does it blame 'Isa (AS), the angels, or anyone worshipped without consent; in 25:18 they declared Allah exalted and disowned what was done in their name. The sentence is Allah's, on that Day, and no reader has been given it to pass on a neighbour. None of the commentaries read here attaches a hadith to this verse.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ দৃশ্যে যারা দাঁড়িয়ে থাকবে তাদের কী বলা হবে, আয়াত সেটুকুই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। ঈসা (আঃ), ফেরেশতারা, কিংবা যার সম্মতি ছাড়াই তার ইবাদত করা হয়েছে, তাদের কারও উপর এ আয়াত দোষ চাপায় না। ২৫:১৮ আয়াতে তারা আল্লাহর পবিত্রতা ঘোষণা করেছে, আর তাদের নামে যা করা হয়েছে তা থেকে নিজেদের মুক্ত বলেছে। সেদিনের ফয়সালা আল্লাহর। প্রতিবেশীর উপর তা জারি করার ভার কোনো পাঠককে দেওয়া হয়নি। এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Checking My Own Account",
+          "bn": "নিজের কথাটা যাচাই করা"
+        },
+        "p": [
+          {
+            "en": "The first sentence rests on bima taqulun, what you say. These people had an account of their religion: who had asked for it, who approved of it, who would speak up for them. When the ones named in it were asked, none confirmed it. A believer can put the same question to his or her own life while the answer can still help. When I say that Allah is pleased with some habit of mine, or that a good person would approve, have I checked it against what He revealed, or only repeated it?",
+            "bn": "প্রথম বাক্যটি দাঁড়িয়ে আছে বিমা তাকূলূন কথাটার উপর, তোমরা যা বলতে। নিজেদের দ্বীন নিয়ে এই লোকদের একটা ব্যাখ্যা ছিল। কে এটা চেয়েছে, কে এতে খুশি, কে তাদের হয়ে কথা বলবে, সবই তারা বলত। যাদের নাম নেওয়া হয়েছিল তাদের জিজ্ঞেস করতেই দেখা গেল, কেউ সায় দিচ্ছে না। জবাব যখন এখনো কাজে লাগবে, তখনই মুমিন এ প্রশ্ন নিজেকে করতে পারে। আমি যখন বলি আল্লাহ আমার এই অভ্যাসে খুশি, কিংবা অমুক নেক মানুষ এটা সমর্থন করতেন, তখন কি তাঁর ওহির সঙ্গে মিলিয়ে দেখেছি? নাকি শুধু বলেই গেছি?"
+          },
+          {
+            "en": "The second question is about help. Everyone leans on people and means in hard times, and the verse does not forbid that; it speaks of those who gave worship to others besides Allah and found no help in them. What makes it useful now is that the Day has not yet come. A claim can still be corrected, and worship can still be made for Him alone. Heard as at-Tabari hears its last words, addressed to believers, the warning is also a kindness: we are told where a road ends while we can still leave it.",
+            "bn": "দ্বিতীয় প্রশ্নটা সাহায্য নিয়ে। কঠিন সময়ে সবাই মানুষের উপর, নানা উপায়ের উপর ভর দেয়। আয়াত তা নিষেধ করছে না। এখানে কথা হচ্ছে তাদের নিয়ে, যারা আল্লাহকে ছেড়ে অন্যদের ইবাদত করেছে, আর শেষে তাদের পাশে পায়নি। কথাটা আজ কাজে লাগে, কারণ সেই দিন এখনো আসেনি। ভুল দাবি এখনো শুধরে নেওয়া যায়, ইবাদত এখনো শুধু তাঁর জন্য করা যায়। তাবারী শেষের কথাগুলো শোনেন মুমিনদের প্রতি বলা কথা হিসেবে। সেভাবে শুনলে এ সতর্কবাণীর মধ্যে দয়াও আছে। পথটা কোথায় গিয়ে শেষ হয়, তা আমাদের জানানো হচ্ছে পথ ছেড়ে আসার সময় থাকতেই।"
+          }
+        ]
+      }
+    ]
+  },
   "25:20": {
     "sections": [
       {

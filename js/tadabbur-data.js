@@ -68903,6 +68903,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Treat your power to understand and be understood as something the Most Merciful taught you: thank Him for it, recite His Book with it, and use it to make truth clear.",
     "lessonBn": "বোঝার আর বোঝানোর ক্ষমতাকে পরম দয়ালুর শেখানো জিনিস বলে জানুন: এর জন্য তাঁর শুকরিয়া করুন, এ দিয়ে তাঁর কিতাব তিলাওয়াত করুন, আর সত্যকে স্পষ্ট করুন।"
+  },
+  "25:19": {
+    "reflectionEn": "They had an account of what they did. These we worship are gods; they will bring us near; they were pleased with us. Then the ones they named are asked, and not one of them backs the story. So the word comes to the worshippers: they have denied you in what you say. After that there is no turning the punishment aside, and no help. The verse then widens to whoever among you does wrong, and I am among those who hear it. I too say things about God that I have not checked: that He is pleased with this habit, that someone will speak up for me. What would be left of my account if everyone I named in it were asked?",
+    "reflectionBn": "নিজেদের কাজের একটা ব্যাখ্যা তাদের ছিল। আমরা যাদের ইবাদত করি তারা ইলাহ, তারা আমাদের আল্লাহর কাছে পৌঁছে দেবে, তারা আমাদের উপর খুশি। তারপর যাদের নাম তারা নিয়েছিল, তাদেরই জিজ্ঞেস করা হলো। একজনও সে কথায় সায় দিল না। তখন পূজারিদের বলা হলো: তোমরা যা বলতে, তারা তো তা মিথ্যা প্রমাণ করল। এরপর শাস্তি ফেরানোর উপায় নেই, সাহায্যও নেই। আয়াত তারপর আরও ছড়িয়ে যায়: তোমাদের মধ্যে যে-ই জুলুম করে। এ কথা যারা শুনছে, আমিও তাদের একজন। আল্লাহর নামে আমিও এমন অনেক কথা বলি যা যাচাই করিনি। বলি, আমার এই অভ্যাসে তিনি খুশি, আমার হয়ে কেউ না কেউ কথা বলবে। আমার ব্যাখ্যায় যাদের নাম আছে, সবাইকে যদি জিজ্ঞেস করা হয়, তার কতটুকু টিকবে?",
+    "pointsEn": [
+      "What do I say about God's pleasure with me that I have never checked against what He revealed?",
+      "Whose approval do I quote to defend a habit, and would that person really stand by it?",
+      "When trouble comes, whom do I turn to first, and where does God come in that order?",
+      "Do I hear a warning like this one as meant for other people, or for me as well?",
+      "Is there an act of worship I need to make for God alone again, starting today?"
+    ],
+    "pointsBn": [
+      "আল্লাহ আমার উপর খুশি, এমন কোন কথা আমি বলি যা তাঁর ওহির সঙ্গে কখনো মিলিয়ে দেখিনি?",
+      "নিজের কোনো অভ্যাস ঠিক প্রমাণ করতে আমি কার সমর্থনের কথা বলি? তিনি কি সত্যিই এর পক্ষে দাঁড়াবেন?",
+      "বিপদ এলে আমি প্রথমে কার কাছে ছুটে যাই? সেই তালিকায় আল্লাহর জায়গা কোথায়?",
+      "এমন সতর্কবাণী কি আমি অন্যদের জন্য ভেবে শুনি, নাকি নিজের জন্যও?",
+      "আমার কোন ইবাদতটা আজ থেকে আবার শুধু আল্লাহর জন্য করা দরকার?"
+    ],
+    "lessonEn": "A false claim about God finds no witness on the Day it is tested, and no one to help. Check what you say of Him now, and worship Him alone.",
+    "lessonBn": "আল্লাহর নামে মিথ্যা দাবি যেদিন যাচাই হবে, সেদিন তার কোনো সাক্ষী থাকবে না, সাহায্যকারীও না। তাঁর সম্পর্কে যা বলেন তা এখনই মিলিয়ে নিন, আর ইবাদত করুন শুধু তাঁরই।"
   }
 };
 
