@@ -71743,6 +71743,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A heart emptied by fear for someone loved is not a heart Allah has left. Ask Him to hold it firm, and be gentle with anyone who is grieving.",
     "lessonBn": "প্রিয়জনের চিন্তায় অন্তর খালি হয়ে গেলেই আল্লাহ তাকে ছেড়ে দিয়েছেন, এমন নয়। তাঁর কাছে চান, তিনি যেন অন্তর শক্ত করে ধরে রাখেন। আর যে শোকে আছে, তার সঙ্গে কোমল হোন।"
+  },
+  "10:25": {
+    "reflectionEn": "The verse before this one left a field bare, as if nothing had grown there yesterday. This one is an invitation. Allah calls to the Home of Peace: a home with no sickness in it, no grief, no fear of losing what you have. He does not say who is being called, so I cannot tell myself that the words were meant for someone better. Then He says that He guides whom He wills to a straight path, and I remember that I will not find the way by being clever. I have to ask. An invitation waits for a reply, and the reply is more than a feeling. It is a prayer prayed, a wrong put right, a step taken today, while I still have days to answer from.",
+    "reflectionBn": "আগের আয়াতে একটা মাঠ এমন ফাঁকা হয়ে গেল, যেন গতকালও সেখানে কিছু ছিল না। আর এ আয়াত এক দাওয়াত। আল্লাহ ডাকছেন শান্তির ঘরের দিকে। সেখানে অসুখ নেই, দুঃখ নেই, হাতের জিনিস হারানোর ভয় নেই। কাকে ডাকছেন, তা তিনি আলাদা করে বলেননি। তাই নিজেকে বোঝাতে পারি না যে কথাটা আমার চেয়ে ভালো কারও জন্য ছিল। তারপর তিনি বলেন, যাকে চান তাকে সরল পথ দেখান। তখন মনে পড়ে, নিজের বুদ্ধির জোরে এ পথ আমি পাব না, আমাকে চাইতে হবে। দাওয়াত উত্তরের অপেক্ষায় থাকে, আর সে উত্তর শুধু মনের আবেগ নয়। উত্তর হলো এক ওয়াক্ত সালাত, শুধরে নেওয়া একটা অন্যায়, আজই ফেলা একটা কদম, সাড়া দেওয়ার মতো দিন হাতে থাকতেই।",
+    "pointsEn": [
+      "What has been calling me loudest this week, and where does it lead if I keep following it?",
+      "Have I ever decided that Allah's invitation was for better people than me? What in this verse says so?",
+      "When did I last ask for the straight path and mean it, instead of only reciting the words?",
+      "Which one deed, done today, would be my honest reply to this call?",
+      "Is there someone I have quietly written off, though the call reached them just as it reached me?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কোন জিনিসের ডাক আমার কানে সবচেয়ে জোরে বেজেছে? সে ডাকের পেছনে চলতে থাকলে আমি কোথায় গিয়ে পৌঁছাব?",
+      "আমি কি কখনো ধরে নিয়েছি, আল্লাহর দাওয়াত আমার চেয়ে ভালো মানুষদের জন্য? এ আয়াতের কোথায় সে কথা আছে?",
+      "শুধু মুখে আওড়ানো নয়, শেষ কবে মন থেকে সরল পথ চেয়েছি?",
+      "আজকের কোন একটা কাজ হতে পারে এ ডাকের প্রতি আমার খাঁটি সাড়া?",
+      "এমন কেউ কি আছে, যার আশা আমি মনে মনে ছেড়ে দিয়েছি, অথচ ডাকটা আমার মতো তার কাছেও পৌঁছেছে?"
+    ],
+    "lessonEn": "Allah is calling you to the Home of Peace, and the call is still open. Ask Him for the straight path, and answer with something you do today.",
+    "lessonBn": "আল্লাহ আপনাকে শান্তির ঘরের দিকে ডাকছেন, আর সে ডাক এখনো খোলা। তাঁর কাছে সরল পথ চান, আর আজকের একটা কাজ দিয়ে সাড়া দিন।"
   }
 };
 

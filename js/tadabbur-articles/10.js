@@ -2443,6 +2443,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:25": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Field Falls Silent",
+          "bn": "ফসলের মাঠ ফাঁকা হওয়ার পর"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu yad'u ila dari s-salam: and Allah calls to the Home of Peace. Just before this, the surah was standing in a ruined field whose owners had felt sure of the harvest; the reflection on 10:24 walks through that scene. Ibn Kathir joins the two verses, as that reflection notes at its close: when Allah had spoken of this world and how quickly it passes, He made the Garden something to long for, and called people to it.",
+            "bn": "ওয়াল্লাহু ইয়াদঊ ইলা দারিস সালাম: আর আল্লাহ ডাকেন শান্তির ঘরের দিকে। এর ঠিক আগেই সূরাটি দাঁড়িয়ে ছিল এক উজাড় মাঠে, যার মালিকেরা ফসল নিয়ে নিশ্চিন্ত ছিল। সে দৃশ্যের কথা আছে ১০:২৪ আয়াতের আলোচনায়। ইবন কাসীর দুই আয়াতকে জুড়ে দেন, সে আলোচনার শেষেও যা বলা হয়েছে: দুনিয়া আর তার দ্রুত ফুরিয়ে যাওয়ার কথা বলে আল্লাহ জান্নাতের আগ্রহ জাগালেন, আর সেদিকেই ডাকলেন।"
+          },
+          {
+            "en": "At-Tabari turns that join into advice for everyone. People, he has the verse say, do not go after this world and its finery, for it is heading to its end just as those plants were. Go after the life to come, which lasts; work for it, and look for what is with Allah by obeying Him, because Allah is calling you to His home. Al-Qurtubi puts it as a contrast: Allah does not call you to gather up this world. He calls you to obedience, so that you may come to the Home of Peace.",
+            "bn": "তাবারী এই যোগসূত্রকে সবার জন্য উপদেশ বানিয়ে দেন। তাঁর ব্যাখ্যায় আয়াতটি যেন বলছে: হে মানুষ, দুনিয়া আর তার সাজসজ্জার পেছনে ছুটো না, ওই গাছপালার মতো এরও শেষ আছে। আখিরাত চাও, যা টিকে থাকবে। তার জন্য কাজ করো, আর আল্লাহর কাছে যা আছে তা খোঁজো তাঁর আনুগত্য দিয়ে, কারণ আল্লাহ তোমাদের ডাকছেন তাঁর ঘরের দিকে। কুরতুবী বলেন দুই দিক পাশাপাশি রেখে: আল্লাহ তোমাদের দুনিয়া জমা করতে ডাকেন না, ডাকেন আনুগত্যের দিকে, যাতে তোমরা শান্তির ঘরে পৌঁছাতে পারো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Name on the Invitation",
+          "bn": "দাওয়াতে কারও নাম লেখা নেই"
+        },
+        "p": [
+          {
+            "en": "The first clause leaves something unsaid. It tells us that Allah calls, and where He calls to, but not whom. At-Tabari takes the words as spoken to Allah's servants and opens his paraphrase with O people. The Muyassar writes that Allah calls you to His gardens, which He has prepared for those close to Him. As-Sa'di says that Allah made the call to the Home of Peace general to His servants, and that urging and encouragement came along with it.",
+            "bn": "প্রথম বাক্যে একটা কথা না বলাই রয়ে গেছে। আল্লাহ ডাকেন, তা জানা গেল। কোথায় ডাকেন, তা-ও জানা গেল। কিন্তু কাকে, সে কথা আয়াতে নেই। তাবারীর কাছে কথাগুলো আল্লাহর বান্দাদের বলা, আর তাঁর ব্যাখ্যা শুরু হয় 'হে মানুষ' দিয়ে। মুয়াসসার লেখে, আল্লাহ তোমাদের ডাকেন তাঁর জান্নাতের দিকে, যা তিনি তাঁর ঘনিষ্ঠ বান্দাদের জন্য তৈরি রেখেছেন। সা'দী বলেন, শান্তির ঘরের ডাক আল্লাহ তাঁর সব বান্দার জন্য রেখেছেন, আর সঙ্গে দিয়েছেন তাগিদ আর উৎসাহ।"
+          },
+          {
+            "en": "The same opening, Allah calls, stands in 2:221, where the call is to the Garden and to forgiveness; the reflection on 2:221 sets it beside another call that leads elsewhere. Hurry, says 3:133, to forgiveness from your Lord and to a Garden, and 57:21 says race. Putting these verses together is our own reading, not a commentator's, but the picture is simple. He calls, and people are told not to answer slowly. The reflection on 3:133 and 3:134 takes up that hurry.",
+            "bn": "'আল্লাহ ডাকেন', ঠিক এ কথাটাই আছে ২:২২১ আয়াতে। সেখানে ডাক জান্নাত আর মাগফিরাতের দিকে, আর সেই আয়াতের আলোচনায় তার পাশে রাখা হয়েছে আরেকটা ডাক, যা অন্য দিকে নিয়ে যায়। ৩:১৩৩ বলে, রবের মাগফিরাত আর জান্নাতের দিকে ছুটে যাও। ৫৭:২১ বলে, প্রতিযোগিতা করো। আয়াতগুলোকে পাশাপাশি রাখা আমাদের নিজেদের পাঠ, কোনো তাফসীরকারের নয়। তবে ছবিটা সহজ। তিনি ডাকছেন, আর মানুষকে বলা হচ্ছে সাড়া দিতে দেরি না করতে। সেই ছুটে যাওয়ার কথা আছে ৩:১৩৩ ও ৩:১৩৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Salam, Heard Three Ways",
+          "bn": "সালাম শব্দে তিনটি অর্থ"
+        },
+        "p": [
+          {
+            "en": "Why the Home of Peace? The commentaries on this verse keep three answers. The first hears a name of Allah in the word: as-Salam is Allah, and His home is the Garden. At-Tabari and al-Baghawi give this from Qatada, and al-Qurtubi gives it from both Qatada and al-Hasan, adding that as-Salam is one of Allah's names. On this answer the home takes its name from the One it belongs to.",
+            "bn": "নামটা শান্তির ঘর কেন? এ আয়াতের তাফসীরগুলোতে তিনটি উত্তর আছে। প্রথম উত্তরে শব্দটি আল্লাহর নাম: আস-সালাম হলেন আল্লাহ, আর তাঁর ঘর জান্নাত। তাবারী ও বাগাভী এ কথা এনেছেন কাতাদা থেকে, কুরতুবী এনেছেন কাতাদা ও হাসান দুজনের কাছ থেকে। কুরতুবী যোগ করেন, আস-সালাম আল্লাহর নামগুলোর একটি। এ উত্তরে ঘরটি নাম পেয়েছে যাঁর ঘর তাঁর কাছ থেকে।"
+          },
+          {
+            "en": "The second answer hears safety. Ibn Kathir says the Garden is called this because it is safe from harms, defects and calamities; as-Sa'di says the same of harms and defects, because its bliss is complete, lasting, and good from every side. Al-Baghawi brings this answer under it is said: whoever enters is safe from harms. Al-Qurtubi gives that reason too, then, under it is said, adds from az-Zajjaj that salam and salama, safety, carry one meaning. Ma'arif al-Qur'an also puts peace and security first.",
+            "bn": "দ্বিতীয় উত্তরে শব্দটির অর্থ নিরাপত্তা। ইবন কাসীর বলেন, জান্নাতের এ নাম, কারণ তা বিপদ, খুঁত আর দুর্যোগ থেকে মুক্ত। সা'দীও বিপদ আর খুঁত না থাকার কথা বলেন, কারণ সেখানকার নেয়ামত পূর্ণ, স্থায়ী আর সব দিক থেকে সুন্দর। বাগাভী উত্তরটি আনেন 'বলা হয়' বলে: যে সেখানে ঢোকে, সে বিপদ থেকে নিরাপদ। কুরতুবীও এ কারণ দেন, তারপর 'বলা হয়' বলে যাজ্জাজ থেকে যোগ করেন যে সালাম আর সালামা, অর্থাৎ নিরাপত্তা, একই অর্থের দুটি শব্দ। মাআরিফুল কুরআনও শান্তি আর নিরাপত্তার কথাই প্রথমে রাখে।"
+          },
+          {
+            "en": "The third answer hears a greeting. Al-Baghawi, again under it is said, has the people of the Garden greet one another with peace while the angels greet them, and quotes 13:23. Al-Qurtubi, in the same way, says that they receive the greeting from Allah and from the angels, and cites al-Hasan: peace is never cut off from the people of the Garden, for it is their greeting, as 10:10 says. Ma'arif lists this second. None of these books argues against another's answer. The reflection on 6:127, where the same name appears, follows these meanings further.",
+            "bn": "তৃতীয় উত্তরে শব্দটি এক অভিবাদন। বাগাভী এটিও আনেন 'বলা হয়' বলে: জান্নাতবাসীরা একে অন্যকে সালাম দেবে, ফেরেশতারাও তাদের সালাম দেবেন। তিনি উদ্ধৃত করেন ১৩:২৩ আয়াত। কুরতুবীও একইভাবে 'বলা হয়' বলে জানান, তারা সালাম পাবে আল্লাহর কাছ থেকে, ফেরেশতাদের কাছ থেকেও। তিনি হাসানের কথা আনেন: জান্নাতবাসীদের কাছে সালাম কখনো থামবে না, কারণ এটাই তাদের অভিবাদন, যেমন ১০:১০ আয়াতে আছে। মাআরিফুল কুরআনে এটি দ্বিতীয় কারণ। এক কিতাব অন্যের উত্তরের বিপক্ষে যুক্তি তোলে না। একই নাম আছে ৬:১২৭ আয়াতেও, আর এসব অর্থের কথা সেখানকার আলোচনায় আরও বিশদে পাওয়া যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How at-Tabari Words It",
+          "bn": "তাবারী কথাটা যেভাবে সাজান"
+        },
+        "p": [
+          {
+            "en": "What does at-Tabari himself prefer? On this verse he states no preference. In his own paraphrase Allah calls you to His home, which is His gardens, prepared for those close to Him, where you will be safe from worries and sorrows and need not fear that its bliss and honour will end. So the home is Allah's, and it is safe. The one early voice he then brings on the name is Qatada's, with as-Salam as Allah. The reflection on 6:127 records what he says there in his own voice.",
+            "bn": "তাবারী নিজে কোনটা পছন্দ করেন? এ আয়াতে তিনি কোনো পছন্দের কথা জানান না। তাঁর নিজের ব্যাখ্যায় আল্লাহ তোমাদের ডাকেন তাঁর ঘরের দিকে। তা হলো তাঁর জান্নাত, তাঁর ঘনিষ্ঠ বান্দাদের জন্য তৈরি। সেখানে তোমরা দুশ্চিন্তা আর দুঃখ থেকে নিরাপদ থাকবে, নেয়ামত আর সম্মান ফুরিয়ে যাওয়ার ভয়ও থাকবে না। অর্থাৎ ঘরটি আল্লাহর, আর তা নিরাপদ। এরপর নামটি নিয়ে শুরুর যুগের একজনের কথাই তিনি আনেন, কাতাদার, যাঁর কাছে আস-সালাম মানে আল্লাহ। ৬:১২৭ আয়াতে তাবারী নিজের কথায় কী বলেন, তা সেখানকার আলোচনায় আছে।"
+          },
+          {
+            "en": "Whichever answer a reader leans towards, the contrast with the ruined field holds. Ma'arif al-Qur'an draws it out: a home with no pain or sorrow, no danger of disease, no worry about a change for the worse or a sudden end. A sudden end is just what met the field in 10:24, whose owners had felt so sure. Al-Qurtubi also passes on from Ibn 'Abbas (RA) that Dar as-Salam is the name of one of seven gardens; the reflection on 37:43 lists them.",
+            "bn": "পাঠকের মন যে উত্তরের দিকেই ঝুঁকুক, উজাড় মাঠের সঙ্গে তফাতটা থেকেই যায়। মাআরিফুল কুরআন তা খুলে বলে: এমন ঘর, যেখানে কষ্ট নেই, দুঃখ নেই, রোগের ভয় নেই, অবস্থা খারাপ হয়ে যাওয়ার বা হঠাৎ সব শেষ হওয়ার চিন্তাও নেই। ১০:২৪ আয়াতের মাঠটা ঠিক এভাবেই হঠাৎ শেষ হয়ে গিয়েছিল, অথচ মালিকেরা কত নিশ্চিন্ত ছিল। কুরতুবী ইবন আব্বাস (রাঃ) থেকে আরেকটা কথা আনেন: জান্নাত সাতটি, আর দারুস সালাম তার একটির নাম। পুরো তালিকাটি আছে ৩৭:৪৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Call Wide, the Guiding His",
+          "bn": "ডাক সবার জন্য, হেদায়েত তাঁর হাতে"
+        },
+        "p": [
+          {
+            "en": "Wa-yahdi man yasha'u ila siratin mustaqim: and He guides whom He wills to a straight path. This clause has words the first one did not: whom He wills. Al-Baghawi and al-Qurtubi describe the difference in almost the same sentence. Allah made the call general, to make His proof plain, and made the guiding particular, because He has no need of His creation. For as-Sa'di too the call goes to all His servants, and the guidance to those He wills to choose for Himself; this, he says, is His favour and kindness, and it is His justice and wisdom.",
+            "bn": "ওয়া ইয়াহদী মাইঁ ইয়াশাউ ইলা সিরাতিম মুস্তাকীম: আর তিনি যাকে চান সরল পথ দেখান। এ বাক্যে এমন কথা আছে যা প্রথমটিতে ছিল না: যাকে চান। বাগাভী ও কুরতুবী প্রায় একই বাক্যে তফাতটা বলেন। আল্লাহ ডাককে সবার জন্য রেখেছেন, যাতে তাঁর প্রমাণ স্পষ্ট হয়। আর হেদায়েতকে রেখেছেন বিশেষ করে, কারণ সৃষ্টির কাছে তাঁর কোনো প্রয়োজন নেই। সা'দীর কাছেও ডাক তাঁর সব বান্দার জন্য, আর হেদায়েত তাদের জন্য, যাদের তিনি নিজের জন্য বেছে নিতে চান। তাঁর কথায়, এ আল্লাহর অনুগ্রহ আর দয়া, আবার তাঁর ইনসাফ আর হিকমতও।"
+          },
+          {
+            "en": "At-Tabari explains the guiding as help: Allah guides whom He wills of His creation, and so grants them success in reaching the straight road. The Muyassar says nearly the same. Understood this way, guidance is something a person is given, and what is given can be asked for. The words for asking are already in every rak'ah, guide us to the straight path, and the reflection on 1:6 sets that prayer beside this verse.",
+            "bn": "তাবারী হেদায়েতের ব্যাখ্যা করেন সাহায্য হিসেবে: আল্লাহ তাঁর সৃষ্টির মধ্যে যাকে চান পথ দেখান, অর্থাৎ সরল পথে পৌঁছানোর তাওফীক দেন। মুয়াসসারও প্রায় একই কথা বলে। এভাবে বুঝলে হেদায়েত এমন জিনিস, যা মানুষকে দেওয়া হয়। আর যা দেওয়া হয়, তা চাওয়াও যায়। চাওয়ার কথাগুলো প্রতি রাকাতেই আছে: আমাদের সরল পথ দেখাও। সেই দোয়াকে এ আয়াতের পাশে রাখা হয়েছে ১:৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The verse names nobody. It does not say who has been guided and who has not, and it gives no one leave to say so about a relative, a neighbour or a whole people. It is no reason to give up on oneself either. The first thing it tells any listener is that Allah is calling, and whoever hears these words has been reached by that call. Where each person's road will end is known to Allah, and this verse is no licence against any living person or community.",
+            "bn": "আয়াতে কারও নাম নেই। কে হেদায়েত পেয়েছে আর কে পায়নি, তা এখানে বলা হয়নি। কোনো আত্মীয়, প্রতিবেশী বা গোটা কোনো জনগোষ্ঠী নিয়ে সে রায় দেওয়ার অনুমতিও আয়াত কাউকে দেয় না। নিজের ব্যাপারে হাল ছেড়ে দেওয়ার কারণও এতে নেই। শ্রোতাকে আয়াত সবার আগে জানায়, আল্লাহ ডাকছেন। যে এ কথা শুনল, তার কাছে ডাকটা পৌঁছে গেছে। কার পথ কোথায় গিয়ে শেষ হবে, তা আল্লাহ জানেন। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াতকে ব্যবহার করার সুযোগ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Islam, the Book, the Truth",
+          "bn": "ইসলাম, কিতাব, সত্য"
+        },
+        "p": [
+          {
+            "en": "What is the straight path here? At-Tabari, the Muyassar and al-Baghawi say it is Islam. Al-Qurtubi lists four answers, each under it is said, and does not choose: the Book of Allah, and Islam, for which he cites narrations not quoted here; the truth, from Qatada and Mujahid; and the Messenger of Allah ﷺ with his two companions after him, Abu Bakr and 'Umar (RA). How such answers agree is taken up in the reflection on 1:6.",
+            "bn": "এখানে সরল পথ কী? তাবারী, মুয়াসসার আর বাগাভী বলেন, ইসলাম। কুরতুবী চারটি উত্তর গোনেন, প্রতিটি 'বলা হয়' বলে, আর কোনোটি বেছে নেন না: আল্লাহর কিতাব, আর ইসলাম, যে দুটির পক্ষে তাঁর আনা বর্ণনা এখানে উদ্ধৃত হলো না; সত্য, কাতাদা ও মুজাহিদ থেকে; আর রাসূলুল্লাহ ﷺ ও তাঁর পরে তাঁর দুই সঙ্গী, আবু বকর ও উমর (রাঃ)। এমন উত্তরগুলো কীভাবে মিলে যায়, তা আছে ১:৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "At-Tabari also says what this path is for. Allah made Islam a means of reaching His pleasure, he writes, and a road that brings those who keep to it to His gardens and His honour. Those gardens are the very home that the first clause calls to. Beside this picture, the two clauses need not be read as separate offers. The home is where the call leads, and walking the road is how the invitation is accepted.",
+            "bn": "এ পথ কীসের জন্য, তাবারী তা-ও বলেন। তাঁর কথায়, আল্লাহ ইসলামকে বানিয়েছেন তাঁর সন্তুষ্টি পর্যন্ত পৌঁছানোর উপায়, আর এমন রাস্তা, যা ধরে চললে তাঁর জান্নাত আর সম্মানে গিয়ে পৌঁছানো যায়। প্রথম বাক্যের ডাক তো সেই জান্নাতের দিকেই। এ ছবির পাশে আয়াতের দুই অংশকে আলাদা দুটি প্রস্তাব ভাবার দরকার হয় না। ডাক নিয়ে যায় ওই ঘরের দিকে, আর পথ ধরে হাঁটাই দাওয়াত কবুল করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A House, a Feast, an Inviter",
+          "bn": "ঘর, ভোজ আর আহ্বানকারী"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi places a narration from Jabir ibn 'Abdullah (RA) under this verse, and al-Bukhari records it in his Sahih (7281). Some angels came to the Prophet ﷺ while he was sleeping. Some said that he was asleep, and others that his eyes slept while his heart was awake. They said that there was a likeness for him, and that it should be told. The next lines carry that likeness, in the published English.",
+            "bn": "এ আয়াতের নিচে বাগাভী জাবির ইবন আবদুল্লাহ (রাঃ)-এর একটি বর্ণনা রাখেন। বুখারী তাঁর সহীহ গ্রন্থে (৭২৮১) তা এনেছেন। নবী ﷺ ঘুমিয়ে ছিলেন, এমন সময় কয়েকজন ফেরেশতা তাঁর কাছে এলেন। কেউ বললেন, তিনি ঘুমিয়ে আছেন। কেউ বললেন, চোখ ঘুমিয়ে আছে, কিন্তু অন্তর জেগে। তাঁরা বললেন, তাঁর একটা দৃষ্টান্ত আছে, সেটা বলা হোক। দৃষ্টান্তটি নিচে দেওয়া হলো।"
+          },
+          {
+            "en": "\"His example is that of a man who has built a house and then offered therein a banquet and sent an inviter (messenger) to invite the people. So whoever accepted the invitation of the inviter, entered the house and ate of the banquet, and whoever did not accept the invitation of the inviter, did not enter the house, nor did he eat of the banquet.\" Then they explain it, in gist: the house is the Garden, and he himself is the inviter in it, Muhammad ﷺ. To obey him is to obey Allah, and to disobey him is to disobey Allah.",
+            "bn": "\"তাঁর দৃষ্টান্ত এমন এক ব্যক্তির মতো, যে একটি ঘর বানাল, তারপর সেখানে ভোজের আয়োজন করল, আর লোকদের দাওয়াত দিতে একজন আহ্বানকারী (দূত) পাঠাল। যে আহ্বানকারীর দাওয়াত কবুল করল, সে ঘরে ঢুকল আর ভোজ থেকে খেল। আর যে আহ্বানকারীর দাওয়াত কবুল করল না, সে ঘরে ঢুকল না, ভোজ থেকেও খেল না।\" (আমাদের অনুবাদ) এরপর তাঁরা এর ব্যাখ্যা দেন, যার সারকথা এই: ঘরটি জান্নাত, আর এতে তিনি নিজে হলেন আহ্বানকারী, মুহাম্মাদ ﷺ। তাঁর কথা মানা মানে আল্লাহর কথা মানা, আর তাঁর অবাধ্য হওয়া মানে আল্লাহর অবাধ্য হওয়া।"
+          },
+          {
+            "en": "Set beside the verse, the likeness answers a practical question. Allah calls, but how does His call reach a person's own street? It came through a man whose life can be learned and followed. Look too at what separates the two groups in those lines. Nothing is said of their wealth, their family or their past. Some accepted the invitation and some did not. The link to the verse is al-Baghawi's; al-Bukhari's text does not quote the verse.",
+            "bn": "আয়াতের পাশে রাখলে দৃষ্টান্তটি একটা বাস্তব প্রশ্নের জবাব দেয়। আল্লাহ ডাকেন, কিন্তু সে ডাক মানুষের নিজের গলি পর্যন্ত পৌঁছায় কীভাবে? পৌঁছেছে এমন একজনের মাধ্যমে, যাঁর জীবন জানা যায়, মেনে চলা যায়। ওই লাইনগুলোতে দুই দলের তফাতটাও দেখুন। কার কত সম্পদ, কে কোন বংশের, কার অতীত কেমন, সে কথা নেই। কেউ দাওয়াত কবুল করেছে, কেউ করেনি। আয়াতের সঙ্গে যোগসূত্রটা বাগাভীর। বুখারীর বর্ণনায় এ আয়াতের উল্লেখ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answering While You Can",
+          "bn": "সময় থাকতে সাড়া দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi keeps a saying of Yahya ibn Mu'adh: \"Son of Adam, Allah has called you to the Home of Peace, so look at where you will answer Him from. If you answer Him from your world, you will enter it, and if you answer Him from your grave, you will be kept from it.\" (our translation) Ma'arif al-Qur'an passes on the same advice with its reason: the grave is not a place for deeds. This is Yahya's own counsel, not a hadith. Whoever is reading it is still in time.",
+            "bn": "কুরতুবী ইয়াহইয়া ইবন মুআযের একটি কথা রেখেছেন: \"হে আদম সন্তান, আল্লাহ তোমাকে শান্তির ঘরের দিকে ডেকেছেন। এবার দেখো, কোথা থেকে তুমি তাঁর ডাকে সাড়া দেবে। দুনিয়া থেকে সাড়া দিলে তুমি তাতে ঢুকবে, আর কবর থেকে সাড়া দিলে তা থেকে তোমাকে ফিরিয়ে রাখা হবে।\" (আমাদের অনুবাদ) মাআরিফুল কুরআনও একই উপদেশ শোনায়, কারণটাও বলে: কবর আমলের জায়গা নয়। এ ইয়াহইয়ার নিজের নসিহত, হাদীস নয়। আর যে এখন এ কথা পড়ছে, তার হাতে এখনো সময় আছে।"
+          },
+          {
+            "en": "The next verse starts with those who did good, and the reflection on 10:26 describes the deeds that lead to this home. A reply can begin small. Pray the next prayer as an answer, and when you reach guide us to the straight path, ask for it as someone who has been invited. Then do one thing before night that you've been putting off: a debt, an apology, a page of the Qur'an. What else has been calling you this week, and is its house one that lasts?",
+            "bn": "পরের আয়াত শুরু হয় তাদের কথা দিয়ে, যারা ভালো কাজ করেছে। কোন আমল এ ঘরে নিয়ে যায়, তা আছে ১০:২৬ আয়াতের আলোচনায়। সাড়া দেওয়া ছোট করেও শুরু করা যায়। পরের সালাতটা পড়ুন ডাকের জবাব হিসেবে। 'আমাদের সরল পথ দেখাও' পর্যন্ত এসে তা চান দাওয়াত পাওয়া মানুষের মতো করে। তারপর রাত নামার আগে এমন একটা কাজ সেরে ফেলুন, যা ফেলে রেখেছেন: একটা দেনা, একবার মাফ চাওয়া, কুরআনের একটা পৃষ্ঠা। এ সপ্তাহে আর কী কী আপনাকে ডেকেছে? তাদের ঘর কি টিকে থাকার মতো?"
+          }
+        ]
+      }
+    ]
+  },
   "10:26": {
     "sections": [
       {
