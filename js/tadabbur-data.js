@@ -70703,6 +70703,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What sets people apart in this verse is Allah's mercy, not their own cleverness or side. Ask Him for it, follow the truth He shows you, and leave everyone's end to Him.",
     "lessonBn": "এ আয়াতে মানুষকে আলাদা করে আল্লাহর রহমত, নিজের বুদ্ধি বা দল নয়। তাঁর কাছে সেই রহমত চান, তিনি যে সত্য দেখান তা মেনে চলুন, আর কার শেষ কী হবে তা তাঁর হাতে ছেড়ে দিন।"
+  },
+  "7:164": {
+    "reflectionEn": "Someone looks at people who will not stop, and asks the ones still warning them: why bother? Allah is going to destroy them, or punish them severely. I know that question. I have asked it about a relative, a friend, sometimes a whole street, and it sounded like wisdom. The answer is short: to be free of blame before your Lord, and perhaps they may fear Him. The first half frees me from needing to succeed. The second half stops me from giving up on anyone. I do not have to know how their story ends before I speak. I only have to speak honestly and gently, and keep that perhaps open, for them and for me.",
+    "reflectionBn": "কিছু মানুষ কিছুতেই থামছে না। তাদের দেখে একজন উপদেশদাতাদের জিজ্ঞেস করে: কেন মিছে কষ্ট করছ? আল্লাহ তো এদের ধ্বংস করবেন, নয়তো কঠিন শাস্তি দেবেন। প্রশ্নটা আমার চেনা। কোনো আত্মীয়, কোনো বন্ধু, কখনো গোটা একটা পাড়া নিয়ে আমিও এটা করেছি, আর তখন কথাটা বেশ বিচক্ষণ শুনিয়েছে। জবাবটা ছোট: তোমাদের রবের কাছে দায়মুক্ত হতে, আর হয়তো তারা তাঁকে ভয় করবে। প্রথম কথাটা আমাকে সফল হওয়ার চাপ থেকে মুক্তি দেয়। দ্বিতীয় কথাটা কারও আশা ছেড়ে দিতে দেয় না। কার শেষ কেমন হবে, তা জেনে নিয়ে আমাকে মুখ খুলতে হবে না। আমার কাজ সৎভাবে, নরম করে বলা, আর ওই 'হয়তো'টুকু খোলা রাখা, তাদের জন্য, নিজের জন্যও।",
+    "pointsEn": [
+      "About whom have I quietly decided that there is no use talking to them any more?",
+      "When I fall silent about a wrong, am I tired from trying, or have I never yet tried?",
+      "If nothing changed after I spoke, would it still have been worth saying for the sake of my Lord?",
+      "Do I advise people hoping they will turn back, or hoping to be proved right about them?",
+      "Who kept hoping for me when others had stopped, and have I thanked them?"
+    ],
+    "pointsBn": [
+      "কার ব্যাপারে আমি মনে মনে ঠিক করে ফেলেছি যে তাকে আর বলে লাভ নেই?",
+      "কোনো অন্যায় দেখে যখন চুপ হয়ে যাই, তখন কি চেষ্টা করে করে ক্লান্ত, নাকি এখনো চেষ্টাই করিনি?",
+      "আমার কথায় কিছুই না বদলালেও, শুধু আমার রবের জন্য কথাটা বলা কি সার্থক হতো?",
+      "মানুষকে উপদেশ দিই কি তাদের ফিরে আসার আশায়, নাকি তাদের ব্যাপারে আমার ধারণা ঠিক প্রমাণ করার আশায়?",
+      "অন্যরা যখন হাল ছেড়ে দিয়েছিল, তখন কে আমার ব্যাপারে আশা ছাড়েননি? তাঁকে কি ধন্যবাদ জানিয়েছি?"
+    ],
+    "lessonEn": "Say the gentle, honest word even when it looks useless: it clears you before your Lord, and someone you had given up on may yet come to fear Him.",
+    "lessonBn": "লাভ নেই মনে হলেও নরম করে, সৎভাবে কথাটা বলুন। এতে আপনি রবের কাছে দায়মুক্ত হবেন, আর যার আশা ছেড়ে দিয়েছিলেন, সেও হয়তো একদিন তাঁকে ভয় করবে।"
   }
 };
 

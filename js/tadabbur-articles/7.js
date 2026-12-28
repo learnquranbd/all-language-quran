@@ -15275,6 +15275,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:164": {
+    "sections": [
+      {
+        "h": {
+          "en": "Talk Inside a Troubled Town",
+          "bn": "বিপদে পড়া জনপদের ভেতরের কথা"
+        },
+        "p": [
+          {
+            "en": "The reflection on 7:163 tells the story of the town by the sea: the Sabbath, the fish and the trick. How it ended belongs to 7:165 and 7:166. Between them stands this verse of nineteen Arabic words, and it contains nothing but talk. Some of its people ask others: why do you admonish a people whom Allah is about to destroy, or to punish severely? The answer gives two short reasons: to be free of blame before your Lord, and that perhaps they may fear Him.",
+            "bn": "সমুদ্রপাড়ের জনপদটির কাহিনি আছে ৭:১৬৩ আয়াতের আলোচনায়: শনিবার, মাছ আর সেই কৌশল। শেষটা কেমন হয়েছিল, তা ৭:১৬৫ ও ৭:১৬৬ আয়াতের কথা। মাঝখানে উনিশটি আরবি শব্দের এই আয়াত, আর এতে আছে শুধুই কথাবার্তা। একদল আরেক দলকে জিজ্ঞেস করছে: আল্লাহ যাদের ধ্বংস করবেন বা কঠিন শাস্তি দেবেন, তাদের উপদেশ দিচ্ছ কেন? জবাবে আসে ছোট দুটি কারণ: তোমাদের রবের কাছে দায়মুক্ত হতে, আর হয়তো তারা তাঁকে ভয় করবে।"
+          },
+          {
+            "en": "Al-Muyassar has the Prophet ﷺ told to remember it: a group among them said this to another group, which used to admonish those who transgressed on the Sabbath and forbid them to disobey Allah. On the reading of most commentators, then, neither side of this conversation is defending the wrong. They differ over whether there is any use in speaking against it. Who began the argument is the commentators' first question, and they do not all answer alike.",
+            "bn": "মুয়াসসারের ভাষায় নবী ﷺ-কে ঘটনাটি স্মরণ করতে বলা হচ্ছে: তাদের একদল কথাটা বলেছিল আরেক দলকে, যারা শনিবারের সীমালঙ্ঘনকারীদের উপদেশ দিত আর আল্লাহর নাফরমানি করতে নিষেধ করত। তাই অধিকাংশ মুফাসসিরের পাঠে এ কথোপকথনের কোনো পক্ষই অন্যায়টার সাফাই গাইছে না। তাদের মতভেদ অন্য জায়গায়: এর বিরুদ্ধে কথা বলে আদৌ কোনো লাভ আছে কি না। মুফাসসিরেরা আগে জানতে চান, তর্কটা তুলেছিল কে। সবার জবাব এক নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Groups, or Three",
+          "bn": "দল দুটি, নাকি তিনটি"
+        },
+        "p": [
+          {
+            "en": "Most commentators, al-Qurtubi says, count three groups: one that disobeyed and fished, one that forbade them, and one that withdrew, neither forbidding nor disobeying. The third asked the second about the first. Ibn Kathir and as-Sa'di tell it the same way, and al-Baghawi calls it the sounder view. Qatadah, in at-Tabari, also counts three kinds of people, and he says of the one that did not forbid that it held back from what Allah had made sacred out of awe of Him.",
+            "bn": "কুরতুবী বলেন, অধিকাংশ মুফাসসিরের হিসাবে দল তিনটি। একটি দল নাফরমানি করে মাছ ধরেছিল, একদল তাদের নিষেধ করেছিল, আর একদল সরে ছিল, নিষেধও করেনি, নাফরমানিও করেনি। তৃতীয় দল প্রশ্নটা করেছিল দ্বিতীয় দলকে, প্রথম দলের ব্যাপারে। ইবন কাসীর আর সা'দীও ঘটনাটা এভাবেই বলেন, আর বাগাভী এ মতকেই বেশি সঠিক বলেন। তাবারীর বর্ণনায় কাতাদাও তিন ধরনের মানুষের কথা বলেন। যারা নিষেধ করেনি, তাদের ব্যাপারে তাঁর কথা: আল্লাহর ভয়ে তারা তাঁর হারাম করা জিনিস থেকে হাত গুটিয়ে রেখেছিল।"
+          },
+          {
+            "en": "In at-Tabari, al-Kalbi counts only two: those who admonished, and those who asked why, who were themselves the people being admonished. Al-Qurtubi, who gives this view from Ibn al-Kalbi, spells out what it means: if you know that Allah will destroy us, why admonish us? Al-Baghawi records it too, with the words it is said. Told to stop before punishment came down on them, the wrongdoers handed the warning back as a question. Heard this way, it is no sigh from a bystander. It is a retort.",
+            "bn": "তাবারীর বর্ণনায় কালবীর হিসাবে দল মাত্র দুটি। একদল উপদেশ দিয়েছিল, আর যারা 'কেন' বলে প্রশ্ন তুলেছিল, উপদেশ দেওয়া হচ্ছিল তাদেরই। কুরতুবী মতটি দেন ইবনুল কালবীর নামে, আর এর অর্থ খুলে বলেন: তোমরা যদি জানোই আল্লাহ আমাদের ধ্বংস করবেন, তবে আমাদের উপদেশ দিচ্ছ কেন? বাগাভীও 'বলা হয়' কথাটি দিয়ে মতটি উল্লেখ করেন। শাস্তি নামার আগেই থামতে বলা হলে অন্যায়কারীরা সেই সাবধানবাণীই প্রশ্ন বানিয়ে ফিরিয়ে দিয়েছিল। এভাবে শুনলে এ কোনো দর্শকের দীর্ঘশ্বাস নয়, মুখের উপর পাল্টা জবাব।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi both test that view against one pronoun. The warners say la'allahum yattaqun, perhaps they may fear Him. Had they been answering the wrongdoers to their faces, the two commentators say, the word would have been la'allakum, perhaps you may. Al-Qurtubi adds that three groups is the apparent sense of the pronouns in the verse. On this reading they are the people at fault, talked about but not talking, and your Lord is said to the ones who asked.",
+            "bn": "কুরতুবী আর বাগাভী দুজনেই মতটি যাচাই করেন একটি সর্বনাম দিয়ে। উপদেশদাতারা বলেন লাআল্লাহুম ইয়াত্তাকূন, হয়তো তারা তাঁকে ভয় করবে। দুজনেরই কথা, জবাবটা সরাসরি অন্যায়কারীদের দেওয়া হলে শব্দটা হতো লাআল্লাকুম, হয়তো তোমরা ভয় করবে। কুরতুবী আরও বলেন, আয়াতের সর্বনামগুলোর বাহ্যিক অর্থে তিনটি দলই বোঝা যায়। এ পাঠে 'তারা' মানে অন্যায়কারীরা, যারা কথোপকথনে নেই, যাদের নিয়ে কথা হচ্ছে। আর 'তোমাদের রব' বলা হয়েছে প্রশ্নকারীদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tired Warners, or Silent Watchers",
+          "bn": "ক্লান্ত উপদেশদাতা, নাকি নীরব দর্শক"
+        },
+        "p": [
+          {
+            "en": "Among those who keep the askers apart from the wrongdoers, one more difference remains. Had the askers ever warned anyone themselves? In al-Qurtubi's and Ibn Kathir's account they had not. Several reports in at-Tabari say that they had. Ibn 'Abbas (RA), through 'Ali ibn Abi Talhah, says the question came from a party of those who forbade, once the matter had dragged on, and that they were angrier for Allah's sake than the others. As-Suddi puts it as fatigue: you have admonished them, and they did not obey you.",
+            "bn": "প্রশ্নকারীদের যাঁরা অন্যায়কারীদের থেকে আলাদা রাখেন, তাঁদের মধ্যেও আরেকটা মতভেদ থেকে যায়। প্রশ্নকারীরা নিজেরা কি কখনো কাউকে সাবধান করেছিল? কুরতুবী আর ইবন কাসীরের বর্ণনায়, না। তাবারীর কয়েকটি বর্ণনায়, হ্যাঁ। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন, ব্যাপারটা অনেক দিন গড়ানোর পর প্রশ্নটা এসেছিল নিষেধকারীদেরই একটা অংশ থেকে, আর আল্লাহর জন্য তাদের রাগ ছিল অন্যদের চেয়ে বেশি। সুদ্দীর কথায় শোনা যায় ক্লান্তি: তোমরা তো তাদের উপদেশ দিয়েছ, তারা তোমাদের কথা মানেনি।"
+          },
+          {
+            "en": "Ibn Zayd draws the line more finely still. One group forbade the wrong and then left off; the other forbade it and would not leave off; and the first put the question to the second. So the same sentence, what is the use, may come from someone who has not begun and from someone who is worn out. The reports do not agree on which it was in this town, and the verse does not say.",
+            "bn": "ইবন যায়দ রেখাটা আরও সূক্ষ্ম করে টানেন। একটি দল অন্যায়ে নিষেধ করে পরে থেমে গিয়েছিল। আরেক দল নিষেধ করেছিল আর থামতে রাজি হয়নি। প্রথম দল প্রশ্নটা করেছিল দ্বিতীয় দলকে। তাই 'লাভ কী' কথাটা এমন মানুষের মুখেও আসতে পারে যে এখনো শুরুই করেনি, আবার এমন মানুষের মুখেও যে বলে বলে ক্লান্ত। এই জনপদে কোনটা ঘটেছিল, তা নিয়ে বর্ণনাগুলো একমত নয়, আয়াতও তা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Destroyed Here, or Punished Later",
+          "bn": "এখানে ধ্বংস, নাকি পরে শাস্তি"
+        },
+        "p": [
+          {
+            "en": "The askers name two ends. At-Tabari and al-Muyassar place the first in this world, destruction for their disobedience, and the second in the Hereafter, a severe punishment. As-Sa'di does not divide them by place. He has the askers mean that people who rush into the forbidden and ignore advice must be punished, in this way or that. Al-Qurtubi explains how the askers could speak so firmly. They went by strong likelihood, and by what was known at that time of Allah's way with disobedient nations.",
+            "bn": "প্রশ্নকারীরা দুটি পরিণতির কথা বলে। তাবারী আর মুয়াসসারের মতে প্রথমটি দুনিয়ায়, নাফরমানির কারণে ধ্বংস। দ্বিতীয়টি আখিরাতে, কঠিন শাস্তি। সা'দী দুনিয়া আর আখিরাতে ভাগ করেন না। তাঁর ব্যাখ্যায় প্রশ্নকারীরা যেন বলছে, যারা হারাম কাজে ঝাঁপিয়ে পড়ে আর উপদেশ কানে তোলে না, আল্লাহ তাদের শাস্তি দেবেনই, হয় এভাবে, নয় ওভাবে। প্রশ্নকারীরা এত জোর দিয়ে বলল কীভাবে, কুরতুবী তা বুঝিয়ে দেন। তারা বলেছিল প্রবল ধারণা থেকে, আর সে যুগে নাফরমান জাতিগুলোর সঙ্গে আল্লাহর যে রীতি জানা ছিল তা থেকে।"
+          },
+          {
+            "en": "Ibn Kathir fills in the conclusion they drew: you know that these people are ruined and have earned punishment from Allah, so there is no benefit in forbidding them. The warners do not dispute the forecast. Their reply stands on other ground, on what is owed to Allah and on what may still happen in a heart. However likely the forecast was, it cancelled neither of those.",
+            "bn": "এ থেকে তারা কী সিদ্ধান্ত টেনেছিল, ইবন কাসীর তা খুলে বলেন: তোমরা তো জানো এরা ধ্বংস হয়ে গেছে, আল্লাহর শাস্তির উপযুক্ত হয়ে গেছে, তাই এদের নিষেধ করে কোনো ফায়দা নেই। উপদেশদাতারা এ অনুমান নিয়ে তর্কে যাননি। তাঁদের জবাব দাঁড়িয়ে আছে অন্য জায়গায়: আল্লাহর কাছে তাঁদের কী দায়, আর একটা অন্তরে এখনো কী ঘটতে পারে। অনুমান যত জোরালোই হোক, এ দুটির কোনোটাই তাতে বাতিল হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ma'dhirah, Recited Two Ways",
+          "bn": "মা'যিরাহ, দুই রকম পাঠে"
+        },
+        "p": [
+          {
+            "en": "The first reason is a single word, ma'dhirah, and it is recited in two accepted ways. Hafs, from 'Asim, recites it in the accusative, ma'dhiratan: we do this to be excused before your Lord. The rest, al-Qurtubi says, have the nominative, ma'dhiratun: our admonition is an excuse before your Lord. At-Tabari records both, giving the nominative, in the sense he has just explained, to most reciters of the Hijaz, Kufah and Basrah, and the accusative to some in Kufah.",
+            "bn": "প্রথম কারণটি একটিমাত্র শব্দ, মা'যিরাহ। শব্দটির স্বীকৃত পাঠ দুটি। আসিম থেকে হাফস পড়েন যবর দিয়ে, মা'যিরাতান: তোমাদের রবের কাছে দায়মুক্ত হতে আমরা এ কাজ করি। কুরতুবী বলেন, বাকিরা পড়েন পেশ দিয়ে, মা'যিরাতুন: আমাদের উপদেশই তোমাদের রবের কাছে আমাদের ওজর। তাবারী দুটি পাঠই উল্লেখ করেন। তিনি বলেন, হিজায, কুফা আর বসরার অধিকাংশ কারী পেশ দিয়ে পড়েন, যে অর্থ তিনি একটু আগেই বুঝিয়েছেন সেই অর্থে। আর কুফার কেউ কেউ পড়েন যবর দিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi calls the nominative the preferred choice and gives an argument for which he names Sibawayh. The warners were not offering a fresh apology for something they had been blamed for. They were asked why they admonish, and they answered: our admonition is an excuse. On either reading the substance is the same. At-Tabari explains it as carrying out Allah's obligation upon us to command right and forbid wrong; al-Baghawi likewise calls that duty binding on us.",
+            "bn": "কুরতুবী পেশের পাঠটিকে পছন্দের পাঠ বলেন। এর পক্ষে তিনি যে যুক্তি দেন, তাতে সীবাওয়াইহের নাম নেন। উপদেশদাতারা কোনো দোষের জন্য নতুন করে মাফ চাইছিলেন না। তাঁদের জিজ্ঞেস করা হয়েছিল কেন উপদেশ দিচ্ছেন, আর তাঁরা জবাব দিয়েছিলেন: আমাদের উপদেশই আমাদের ওজর। দুই পাঠেই মূল কথা এক। তাবারীর ব্যাখ্যায় এ হলো সৎকাজের আদেশ আর মন্দ কাজে নিষেধের যে ফরয আল্লাহ আমাদের উপর রেখেছেন, তা আদায় করা। বাগাভীও এ দায়িত্বকে আমাদের উপর ওয়াজিব বলেন।"
+          },
+          {
+            "en": "Two reports from Ibn 'Abbas (RA) in at-Tabari say more about this excuse. One explains it in a few words: because of our displeasure at their deeds. In the other the believers say the words of the verse to one another and look at both ways it could end. If destruction comes, perhaps we shall be saved; and if these people stop, there will be a reward for us. In that report, whichever way the town goes, the speaking has not been wasted.",
+            "bn": "এই ওজর নিয়ে তাবারীতে ইবন আব্বাস (রাঃ)-এর দুটি বর্ণনায় আরও কিছু কথা আছে। একটিতে ব্যাখ্যা মাত্র কয়েক শব্দের: তাদের কাজে আমাদের অসন্তোষের কারণে। অন্যটিতে মুমিনেরা আয়াতের কথাগুলো বলে একে অন্যকে, আর দুই রকম শেষের কথাই ভাবে। যদি ধ্বংস আসে, হয়তো আমরা বেঁচে যাব। আর যদি এরা থেমে যায়, আমাদের জন্য থাকবে সওয়াব। সে বর্ণনায় জনপদের শেষ যেমনই হোক, বলাটা বৃথা যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What 'Ikrimah Told Ibn 'Abbas",
+          "bn": "ইবন আব্বাসকে ইকরিমা যা বলেছিলেন"
+        },
+        "p": [
+          {
+            "en": "What became of those who asked? The reflection on 7:165 sets out the answers and who held them: that they perished, that they were saved, that it is not known. In at-Tabari, under this verse, all three are reported from Ibn 'Abbas (RA). In a report there he says he does not know whether they were saved, and 'Ikrimah continues: I kept on with him until I made him see that they had been saved, and he clothed me in a suit of garments. Al-Qurtubi says that this is al-Hasan's view. At-Tabari states no preference here, and neither do we.",
+            "bn": "প্রশ্নকারীদের কী হয়েছিল? জবাবগুলো আর কে কোন মতের, তা সাজানো আছে ৭:১৬৫ আয়াতের আলোচনায়: তারা ধ্বংস হয়েছিল, তারা রক্ষা পেয়েছিল, কিংবা তা জানা নেই। এ আয়াতের আলোচনায় তাবারী তিনটি কথাই এনেছেন ইবন আব্বাস (রাঃ) থেকে। এক বর্ণনায় তিনি বলেন, তারা বেঁচেছিল কি না তিনি জানেন না। এরপর ইকরিমা বলেন, আমি তাঁকে বোঝাতেই থাকলাম, শেষে তাঁকে বুঝিয়ে দিলাম যে তারা বেঁচে গিয়েছিল, আর তিনি আমাকে এক জোড়া পোশাক পরালেন। কুরতুবী বলেন, এটাই হাসানের মত। তাবারী এখানে কোনো মতকে নিজের পছন্দ বলেন না, আমরাও বলছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Perhaps, Said With Hope",
+          "bn": "হয়তো শব্দের ভেতরের আশা"
+        },
+        "p": [
+          {
+            "en": "The second reason is la'allahum yattaqun, perhaps they may fear Him. Ibn Zayd explains: that they leave this deed they are engaged in. At-Tabari's paraphrase goes deeper: that they fear Allah, turn back to obeying Him and repent of their transgression. Ibn Kathir carries it to its end. Perhaps through this objection they will give it up and return to Allah in repentance, and if they repent, Allah accepts their repentance and has mercy on them. What the warners hoped for, on his account, was mercy for the people they were correcting.",
+            "bn": "দ্বিতীয় কারণটি লাআল্লাহুম ইয়াত্তাকূন, হয়তো তারা তাঁকে ভয় করবে। ইবন যায়দ ব্যাখ্যা করেন: যে কাজে তারা লেগে আছে তা যেন ছেড়ে দেয়। তাবারীর ব্যাখ্যা আরও ভেতরে যায়: তারা আল্লাহকে ভয় করবে, তাঁর আনুগত্যে ফিরবে, সীমালঙ্ঘন থেকে তওবা করবে। ইবন কাসীর কথাটাকে শেষ পর্যন্ত নিয়ে যান। এই নিষেধের ফলে হয়তো তারা কাজটা ছেড়ে তওবা করে আল্লাহর দিকে ফিরবে, আর তওবা করলে আল্লাহ তা কবুল করবেন, তাদের রহম করবেন। তাঁর বর্ণনায় উপদেশদাতারা যাদের শোধরাচ্ছিলেন, তাদের জন্য চেয়েছিলেন রহমত।"
+          },
+          {
+            "en": "As-Sa'di hears a refusal to despair: we do not give up on their guidance, for the admonition may work on them and the blame may leave its mark. Then he names what he calls the greatest purpose of objecting to a wrong: that it be an excuse, that it establish the proof upon the one being told, and that perhaps Allah will guide him to act on it. In a longer report from Ibn 'Abbas (RA), through a man at-Tabari's chain leaves unnamed, the warners say they would rather these people stopped than were struck and destroyed.",
+            "bn": "সা'দী এখানে শোনেন নিরাশ না হওয়ার কথা। তাদের হেদায়েতের আশা আমরা ছাড়ি না, উপদেশ হয়তো তাদের মনে ধরবে, তিরস্কার হয়তো দাগ কাটবে। তারপর তিনি অন্যায়ে বাধা দেওয়ার সবচেয়ে বড় উদ্দেশ্যটি বলেন: তা যেন ওজর হয়, যাকে বলা হচ্ছে তার উপর যেন প্রমাণ কায়েম হয়, আর হয়তো আল্লাহ তাকে হেদায়েত দেবেন, সে কথাটা মেনে চলবে। ইবন আব্বাস (রাঃ)-এর একটি লম্বা বর্ণনা তাবারী এনেছেন এমন সূত্রে, যাতে একজনের নাম বলা নেই। সেখানে উপদেশদাতারা বলেন, এরা আযাবে পড়ে ধ্বংস হওয়ার চেয়ে থেমে যাওয়াটাই তাঁদের বেশি প্রিয়।"
+          },
+          {
+            "en": "The two reasons hold each other up. The first can be met today, whatever the listener does. The second lies outside the speaker's power, and so it is said with perhaps. The Qur'an uses the same la'alla in 20:44, when Musa and Harun (AS) are sent to Pharaoh with a gentle word, that perhaps he may take heed or fear. Duty without hope turns cold, and hope without duty waits for a better moment.",
+            "bn": "কারণ দুটি একে অন্যকে ধরে রাখে। প্রথমটি আজই পূরণ করা যায়, শ্রোতা যা-ই করুক। দ্বিতীয়টি বক্তার হাতে নেই, তাই তা বলা হয়েছে 'হয়তো' দিয়ে। ২০:৪৪ আয়াতেও আছে এই একই লাআল্লা। সেখানে মূসা ও হারূন (আঃ)-কে ফেরাউনের কাছে নরম কথা নিয়ে পাঠানো হচ্ছে, হয়তো সে উপদেশ নেবে বা ভয় করবে। আশা না থাকলে দায়িত্ব শুকনো হয়ে যায়। আর দায়িত্ববোধ না থাকলে আশা কেবল ভালো সময়ের অপেক্ষায় বসে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Speaking Without a Guarantee",
+          "bn": "ফলের নিশ্চয়তা ছাড়াই বলা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. Other reflections carry the rest of this duty: 5:78 and 5:79, on people who did not restrain each other; 5:105, on when a person may turn to his own self; 11:116, on the few in past generations who forbade corruption. This verse adds how to go on when even decent people around you are sure that it is useless. Say what is true, gently, and to the person concerned. Know that you are saying it for your Lord. Then let perhaps stay perhaps, without pressing it into a promise or a verdict.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি। এ দায়িত্বের বাকি কথা আছে অন্য আয়াতের আলোচনায়। ৫:৭৮ ও ৫:৭৯ আয়াতে সেই লোকদের কথা, যারা একে অন্যকে বাধা দিত না। ৫:১০৫ আয়াতে আছে, মানুষ কখন নিজেকে নিয়ে থাকতে পারে। ১১:১১৬ আয়াতে আছে আগের প্রজন্মগুলোর সেই অল্প কজনের কথা, যারা ফাসাদে বাধা দিত। এ আয়াত যোগ করে আরেকটা কথা: চারপাশের ভালো মানুষেরাও যখন নিশ্চিত যে বলে লাভ নেই, তখন কীভাবে চালিয়ে যেতে হয়। সত্যটা বলুন নরম করে, যাকে বলার তাকেই। মনে রাখুন, বলছেন আপনার রবের জন্য। তারপর 'হয়তো'কে হয়তোই থাকতে দিন, তাকে প্রতিশ্রুতি বা রায় বানাবেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Words, Not Our Verdict",
+          "bn": "তাদের কথা, আমাদের রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes a conversation in one town of the past, and it licenses nothing against any Jewish person or community today, or against any living people, whether for their silence or for their speech. Those who warned and went on hoping were from that same town. Nor does the verse lend us the askers' sentence. No one may point at a neighbour, a relative or a community and announce that Allah is about to destroy them. The verse reports those words as the askers' own, and how anyone living will end is known to Allah alone.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি অতীতের এক জনপদের একটি কথোপকথনের বর্ণনা দেয়। আজকের কোনো ইহুদি মানুষ বা সম্প্রদায়ের বিরুদ্ধে, কিংবা জীবিত কোনো জনগোষ্ঠীর বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না, তাদের নীরবতার জন্যও না, কথার জন্যও না। যাঁরা উপদেশ দিয়েছিলেন আর আশা ছাড়েননি, তাঁরাও ছিলেন ওই জনপদেরই মানুষ। প্রশ্নকারীদের বাক্যটাও আয়াত আমাদের হাতে তুলে দেয় না। কোনো প্রতিবেশী, আত্মীয় বা সম্প্রদায়ের দিকে আঙুল তুলে কেউ ঘোষণা করতে পারে না যে আল্লাহ এদের ধ্বংস করবেন। আয়াত কথাগুলো এনেছে প্রশ্নকারীদের নিজেদের কথা হিসেবে। আর জীবিত কার শেষ কেমন হবে, তা শুধু আল্লাহ জানেন।"
+          },
+          {
+            "en": "So the verse can be read at home. Is there someone I stopped speaking to about a wrong because I had already decided how their story ends? Was I tired, or had I never begun? The warners' answer leaves room for tiredness, since it does not measure them by results. It asks only that the word be said for Allah, and that hope for the other person be kept alive. Someone, after all, may once have said perhaps about me, and gone on speaking.",
+            "bn": "তাই আয়াতটা নিজের ঘরে বসে পড়া যায়। এমন কেউ কি আছে, যাকে কোনো অন্যায় নিয়ে বলা আমি ছেড়ে দিয়েছি, কারণ তার শেষটা কেমন হবে তা মনে মনে ঠিক করে ফেলেছি? আমি কি ক্লান্ত ছিলাম, নাকি শুরুই করিনি? উপদেশদাতাদের জবাবে ক্লান্ত মানুষেরও জায়গা আছে, কারণ সে জবাব ফল দিয়ে কাউকে মাপে না। শুধু এটুকু চায়, কথাটা যেন আল্লাহর জন্য বলা হয়, আর মানুষটার জন্য আশা যেন বেঁচে থাকে। আমার ব্যাপারেও হয়তো কেউ একদিন 'হয়তো' বলেছিল, আর বলা থামায়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "7:165": {
     "sections": [
       {
