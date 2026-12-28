@@ -4199,6 +4199,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "14:43": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Strokes of One Picture",
+          "bn": "এক ছবির চার টান"
+        },
+        "p": [
+          {
+            "en": "Muhti'ina muqni'i ru'usihim, la yartaddu ilayhim tarfuhum, wa-af'idatuhum hawa': hastening, their heads raised, their glance not returning to them, and their hearts empty. The verse has nine Arabic words and does not begin a new sentence. 14:42 ended on a Day when eyes will stare, and these words go on describing the people in that scene: how they move, then the head, then the glance, then the heart. For three of the four, the commentators give more than one sense.",
+            "bn": "মুহতিঈনা মুকনিঈ রুঊসিহিম, লা ইয়ারতাদ্দু ইলাইহিম তারফুহুম, ওয়া আফইদাতুহুম হাওয়া: তারা ছুটছে, মাথা উপরে তোলা, দৃষ্টি নিজেদের দিকে ফিরছে না, আর তাদের অন্তর শূন্য। আরবিতে আয়াতটি ৯ শব্দের, আর এখানে নতুন কোনো বাক্য শুরু হয়নি। ১৪:৪২ আয়াত শেষ হয়েছিল সেই দিনের কথায়, যেদিন চোখ স্থির হয়ে যাবে। সেই দৃশ্যের মানুষগুলোর কথাই এখানে এগোয়: প্রথমে তাদের চলা, তারপর মাথা, তারপর দৃষ্টি, শেষে অন্তর। এই চারটির তিনটিতেই তাফসীরকারেরা একটির বেশি অর্থ দিয়েছেন।"
+          },
+          {
+            "en": "Who are they? The verse has only pronouns, their heads, their glance, their hearts, and names no one. Al-Muyassar supplies the word from 14:42: the Day the wrongdoers, az-zalimun, rise from their graves, hastening to answer the caller. Ibn Kathir says that Allah now mentions how they rise from their graves and come to the standing of the gathering. Whose wrong that word covers, and what the delay means, is discussed in the reflection on 14:42.",
+            "bn": "এরা কারা? আয়াতে আছে শুধু সর্বনাম: তাদের মাথা, তাদের দৃষ্টি, তাদের অন্তর। কারও নাম নেই। মুয়াসসার শব্দটা নিয়ে আসে ১৪:৪২ আয়াত থেকে: যেদিন আয-যালিমূন, অর্থাৎ যালিমরা, কবর থেকে উঠবে, আহ্বানকারীর ডাকে সাড়া দিতে ছুটবে। ইবন কাসীর বলেন, তারা কীভাবে কবর থেকে উঠে হাশরের ময়দানে দাঁড়াতে আসবে, আল্লাহ এবার সে কথা বলছেন। যালিম বলতে কাদের বোঝায়, আর অবকাশেরই বা অর্থ কী, সে আলোচনা ১৪:৪২ আয়াতের লেখায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Running, or Staring?",
+          "bn": "ছুটছে, নাকি তাকিয়ে আছে?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens by saying that the people of interpretation differed over muhti'in. Some said: hurrying. He brings this from Sa'id ibn Jubayr, who named a gait, nasalan, a trot or something short of a trot, the narrator being unsure which, and who added that they trot while looking. Qatada said it in a single word, hurrying, and in another report: setting off, making for the caller. Al-Qurtubi lists al-Hasan together with these two. Ibn Kathir, as-Sa'di and al-Muyassar explain the word as hurrying as well.",
+            "bn": "তাবারী শুরুতেই জানিয়ে দেন, মুহতিঈন শব্দের অর্থ নিয়ে তাফসীরকারদের মধ্যে মতভেদ আছে। একদল বলেছেন: তারা ছুটছে। তাবারী এ কথা আনেন সাঈদ ইবন জুবাইর থেকে। তিনি নাসালান নামে এক রকম চলনের কথা বলেন, যা দুলকি চালে দৌড়, কিংবা তার চেয়ে একটু ধীর। কোনটি, তা নিয়ে বর্ণনাকারীর সন্দেহ ছিল। সাঈদ আরও বলেন, তারা দৌড়াবে তাকিয়ে থাকা অবস্থায়। কাতাদা এক শব্দে বলেছেন, ছুটছে। আরেক বর্ণনায় বলেছেন, রওনা দিয়েছে আহ্বানকারীকে লক্ষ্য করে। কুরতুবী এই দুজনের সঙ্গে হাসানের নামও রাখেন। ইবন কাসীর, সা'দী আর মুয়াসসারও শব্দটির অর্থ করেন ছুটে চলা।"
+          },
+          {
+            "en": "Others said: keeping the gaze fixed. At-Tabari reports from Ibn 'Abbas (RA) that ihta' is looking without blinking, from ad-Dahhak that it is an intense look that does not blink, and from Mujahid that their gaze is constant. The reports from Abu d-Duha and Tamim ibn Hadhlam use a rarer word, tahmij, and the first adds that it is lasting and unblinking. Al-Qurtubi records a gloss of the muhti' as one who looks in lowliness and humility, again without blinking, and names Ibn 'Abbas (RA) for it.",
+            "bn": "অন্যরা বলেছেন: তারা একটানা তাকিয়ে আছে। তাবারী ইবন আব্বাস (রাঃ) থেকে আনেন, ইহতা মানে পলক না ফেলে তাকানো। দাহহাক বলেন, এমন তীব্র দৃষ্টি যাতে পলক পড়ে না। মুজাহিদ বলেন, তাদের দৃষ্টি একটানা। আবুদ দুহা আর তামীম ইবন হাযলামের বর্ণনায় এসেছে কম চেনা একটি শব্দ, তাহমীজ। প্রথম বর্ণনায় সঙ্গে আছে, তা একটানা, তাতে পলক পড়ে না। কুরতুবী একটি ব্যাখ্যা আনেন, যেখানে মুহতি সেই ব্যক্তি, যে হীন ও বিনীত হয়ে তাকায়। এখানেও পলক পড়ে না, আর কথাটির সঙ্গে তিনি ইবন আব্বাস (রাঃ)-এর নাম বলেন।"
+          },
+          {
+            "en": "A third reading has a single holder in the commentaries read here. Ibn Zayd said the muhti' is the one who does not raise his head; at-Tabari and al-Qurtubi both report it from him. The next two words of the verse speak of heads raised, and at-Tabari reports from the same Ibn Zayd that the muqni' is the one who does raise his head. Neither commentator explains how the two sayings fit together.",
+            "bn": "তৃতীয় ব্যাখ্যাটি এখানে পড়া তাফসীরগুলোতে একজনেরই। ইবন যায়দ বলেন, মুহতি সেই ব্যক্তি, যে মাথা তোলে না। তাবারী ও কুরতুবী দুজনেই তাঁর নামে এ কথা আনেন। আয়াতের পরের দুই শব্দে আছে মাথা তোলার কথা। তাবারী সেই ইবন যায়দ থেকেই আনেন, মুকনি হলো যে মাথা তোলে। দুটি কথা কীভাবে মেলে, দুই তাফসীরকারের কেউ তা বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighed by Arab Usage",
+          "bn": "আরবদের ব্যবহারে যাচাই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not settle this first dispute with the formal verdict he gives later in the verse. He makes a remark about usage: in the speech of the Arabs, ihta' in the sense of hurrying is better known, ashhar, than in the sense of a constant gaze, and he cites two lines of poetry for hurrying. Al-Qurtubi relays something close from an-Nahhas: what is known in the language is that ahta'a is said of someone who hurries.",
+            "bn": "আয়াতের শেষ দিকে তাবারী যেমন স্পষ্ট রায় দেন, এই প্রথম মতভেদে তেমন কিছু দেননি। তিনি বলেন শব্দের ব্যবহারের কথা: আরবদের ভাষায় ইহতা শব্দটি একটানা তাকিয়ে থাকার চেয়ে ছুটে চলার অর্থেই বেশি পরিচিত, আশহার। ছুটে চলার পক্ষে তিনি দুটি কবিতার চরণও আনেন। কুরতুবী নাহহাস থেকে কাছাকাছি একটি কথা আনেন: ভাষায় চেনা ব্যবহার হলো, কেউ ছুটলে তাকে বলা হয় আহতাআ।"
+          },
+          {
+            "en": "Al-Qurtubi then gives Abu 'Ubayd's view that both may be meant at once, hurrying with a constant gaze. Sa'id ibn Jubayr's words had already joined them. Al-Baghawi, after quoting both glosses, describes the sense of ihta' through what such people miss: they do not turn right or left, and do not know where their feet are falling. The word occurs in 54:8 and 70:36 too. The reflection on 54:8 follows the root further.",
+            "bn": "কুরতুবী এরপর আবূ উবাইদের মত আনেন: দুটো অর্থ একসঙ্গেও হতে পারে, অর্থাৎ একটানা তাকিয়ে থেকে ছুটে চলা। সাঈদ ইবন জুবাইরের কথায় দুটো আগেই মিলে গিয়েছিল। বাগাভী দুটি ব্যাখ্যা উদ্ধৃত করে ইহতার অর্থ বোঝান অন্যভাবে, তাদের কী খেয়াল থাকে না তা দিয়ে: তারা ডানে-বাঁয়ে ফেরে না, পা কোথায় পড়ছে তা-ও জানে না। শব্দটি ৫৪:৮ আর ৭০:৩৬ আয়াতেও আছে। ৫৪:৮ আয়াতের আলোচনা এর ধাতু নিয়ে আরও এগোয়।"
+          },
+          {
+            "en": "The verse does not say what they are hurrying towards. Qatada, as-Sa'di and al-Muyassar supply the caller, and Ibn Kathir brings other verses beside it: 54:8, 20:108 to 20:111, and 70:43. Each of those scenes has its own reflection, as does 54:7, where the eyes are lowered. What belongs to 14:43 is its order: it begins with movement and ends, two short phrases later, at the heart.",
+            "bn": "কিসের দিকে তারা ছুটছে, আয়াত তা বলে না। কাতাদা, সা'দী আর মুয়াসসার সেখানে আহ্বানকারীর কথা বলেন। ইবন কাসীর পাশে রাখেন অন্য কয়েকটি আয়াত: ৫৪:৮, ২০:১০৮ থেকে ২০:১১১, আর ৭০:৪৩। প্রতিটি দৃশ্যের নিজের আলোচনা আছে, ৫৪:৭ আয়াতেরও, যেখানে চোখ নত। ১৪:৪৩ আয়াতের নিজস্ব দিক হলো এর ক্রম: শুরু চলা দিয়ে, তারপর ছোট দুটি কথা পেরিয়ে শেষ অন্তরে এসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Aqna'a, Up or Down",
+          "bn": "আকনাআ: উপরে, না নিচে"
+        },
+        "p": [
+          {
+            "en": "Muqni'i ru'usihim: raising their heads. At-Tabari gives only this meaning, and brings it from Ibn 'Abbas (RA), Mujahid, ad-Dahhak, Qatada, Sa'id ibn Jubayr and Ibn Zayd. He supports it with two lines of poetry. Al-Qurtubi and al-Baghawi add al-Qutabi's definition, in which the muqni' raises his head and turns his gaze to what is in front of him.",
+            "bn": "মুকনিঈ রুঊসিহিম: মাথা উপরে তুলে। তাবারী শুধু এই অর্থটিই দেন, আর তা আনেন ইবন আব্বাস (রাঃ), মুজাহিদ, দাহহাক, কাতাদা, সাঈদ ইবন জুবাইর ও ইবন যায়দ থেকে। পক্ষে তিনি দুটি কবিতার চরণও আনেন। কুরতুবী ও বাগাভী কুতাবীর সংজ্ঞা যোগ করেন: মুকনি সেই ব্যক্তি, যে মাথা তোলে আর সামনে যা আছে তার দিকে দৃষ্টি ফেরায়।"
+          },
+          {
+            "en": "Al-Qurtubi also records, under the words it is said, the opposite: lowering their heads. He quotes al-Mahdawi that aqna'a is said of raising the head and also of bending it down in abasement and submission, and that the verse can bear both. He names al-Mubarrad for this as well, and then notes that the first view is better known in the language. Both senses are left here as he reports them.",
+            "bn": "কুরতুবী 'বলা হয়' কথাটি দিয়ে উল্টো অর্থটাও লেখেন: মাথা নিচু করে। তিনি মাহদাবীর কথা আনেন, আকনাআ বলা হয় মাথা তুললে, আবার হীন ও অনুগত হয়ে মাথা নোয়ালেও, আর আয়াতে দুটো অর্থই চলে। এ মতের সঙ্গে তিনি মুবাররাদের নামও নেন। তারপর জানান, ভাষায় প্রথম মতটিই বেশি চেনা। দুটি অর্থই এখানে তাঁর বর্ণনামতো রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Tarf Means a Look",
+          "bn": "তারফ মানে দৃষ্টি কেন"
+        },
+        "p": [
+          {
+            "en": "La yartaddu ilayhim tarfuhum: their glance does not come back to them. At-Tabari explains that their sight does not return to them because of the intensity of the looking, and reports from Ibn 'Abbas (RA) that their eyes are fixed. Al-Qurtubi explains the noun: tarafa is said when a man closes one eyelid upon the other, and looking came to be called tarf because it happens with that. Ibn Kathir's gloss suits the definition, for he says they go on looking and do not blink for a moment.",
+            "bn": "লা ইয়ারতাদ্দু ইলাইহিম তারফুহুম: তাদের দৃষ্টি তাদের দিকে ফিরে আসে না। তাবারী বলেন, এত তীব্রভাবে তাকিয়ে থাকে যে চোখ আর তাদের দিকে ফেরে না। ইবন আব্বাস (রাঃ) থেকে তিনি আনেন, তাদের চোখ স্থির হয়ে আছে। কুরতুবী শব্দটা খুলে বলেন। এক পাতা আরেক পাতার উপর বন্ধ করলে বলা হয় তারাফা। তাকানোর সঙ্গে পলকের এই ওঠানামা থাকে বলেই দৃষ্টির নাম হয়েছে তারফ। ইবন কাসীরের ব্যাখ্যা এর সঙ্গে মেলে। তিনি বলেন, তারা একটানা তাকিয়ে থাকবে, এক মুহূর্তের জন্যও পলক ফেলবে না।"
+          },
+          {
+            "en": "What does such a gaze take in? Al-Muyassar says they see nothing, because of the terror of that standing. Al-Baghawi says that what lies before them has occupied them. Al-Hasan, quoted by at-Tabari, al-Qurtubi and al-Baghawi, speaks of people in general: on the Day of Resurrection their faces are towards the sky, and no one looks at anyone else. Hadiths on the gathering say something close to that last clause. The reflection on 80:37 quotes them, and none of the commentaries read here attaches one to this verse.",
+            "bn": "এমন দৃষ্টিতে কী ধরা পড়ে? মুয়াসসার বলে, সেই দাঁড়ানোর ভয়ে তারা কিছুই দেখবে না। বাগাভী বলেন, সামনে যা আছে তা-ই তাদের ব্যস্ত করে রেখেছে। তাবারী, কুরতুবী আর বাগাভী তিনজনই হাসানের একটি উক্তি আনেন, যাতে কথাটা সাধারণভাবে মানুষকে নিয়ে: কিয়ামতের দিন মানুষের মুখ থাকবে আকাশের দিকে, কেউ কারও দিকে তাকাবে না। হাশরের কিছু হাদীসে এই শেষ কথাটির কাছাকাছি বক্তব্য আছে। ৮০:৩৭ আয়াতের আলোচনায় সেগুলো উদ্ধৃত হয়েছে। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে সেগুলোর একটিও জুড়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hawa' in Three Accounts",
+          "bn": "হাওয়া নিয়ে তিন কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-af'idatuhum hawa': and their hearts are hawa'. Here at-Tabari records a second dispute, with three answers. The first is emptiness. Murra said the hearts are torn through and retain nothing; one version adds, of good. Ibn 'Abbas (RA) said there is nothing of good in them, so they are like a ruin. Mujahid compared them to a house with nothing in it, of which people say, it is only hawa'. Ibn Zayd said there is no reason in them and no benefit, and Abu Salih said, nothing of good.",
+            "bn": "ওয়া আফইদাতুহুম হাওয়া: আর তাদের অন্তর হাওয়া। এখানে তাবারী দ্বিতীয় একটি মতভেদ লেখেন, তাতে তিনটি উত্তর। প্রথমটি শূন্যতা। মুররা বলেন, সেই অন্তর ছিদ্র হয়ে গেছে, কিছুই ধরে রাখে না। এক বর্ণনায় আছে, ভালো কিছুই ধরে রাখে না। ইবন আব্বাস (রাঃ) বলেন, তাতে ভালো বলতে কিছু নেই, তাই তা পোড়ো জায়গার মতো। মুজাহিদ তুলনা দেন এমন ঘরের সঙ্গে, যাতে কিছুই নেই। লোকে সে ঘর নিয়ে বলে, এ তো শুধু হাওয়া। ইবন যায়দ বলেন, তাতে না আছে বুদ্ধি, না কোনো উপকার। আবূ সালিহ বলেন, ভালো কিছুই নেই।"
+          },
+          {
+            "en": "The second answer is restlessness. Sa'id ibn Jubayr said the hearts move about inside them, with no place where they can settle, and al-Baghawi carries his words too. The third is that the hearts have left their places and risen to the throat. At-Tabari reports it from Abu d-Duha and Qatada, and al-Qurtubi from as-Suddi. The Qur'an itself speaks of hearts at the throats in 33:10 and 40:18, and the reflections there ask whether it is literal. In this verse the phrase is the commentators', not the text's.",
+            "bn": "দ্বিতীয় উত্তর অস্থিরতা। সাঈদ ইবন জুবাইর বলেন, অন্তর তাদের ভেতরে এদিক-ওদিক করবে, স্থির হওয়ার জায়গা পাবে না। বাগাভীও তাঁর এ কথা আনেন। তৃতীয় উত্তর হলো, অন্তর নিজের জায়গা ছেড়ে গলা পর্যন্ত উঠে এসেছে। তাবারী এটি আনেন আবুদ দুহা আর কাতাদা থেকে, কুরতুবী আনেন সুদ্দী থেকে। অন্তর গলায় উঠে আসার কথা কুরআন নিজেই বলেছে ৩৩:১০ আর ৪০:১৮ আয়াতে। কথাটা আক্ষরিক কি না, সে প্রশ্ন ওই দুই আয়াতের আলোচনায় আছে। আর এ আয়াতে কথাটা তাফসীরকারদের, আয়াতের নিজের শব্দ নয়।"
+          },
+          {
+            "en": "This time at-Tabari chooses openly. The first of these sayings, he writes, is the most correct: the hearts are empty, with nothing of good in them, and understand nothing, because the Arabs call every hollow, empty thing hawa'. Two lines of poetry follow as evidence. Al-Baghawi has the same usage from al-Akhfash, and his text adds that the space between sky and earth is called hawa' because it is empty. The preference is his own; this article takes no side.",
+            "bn": "এবার তাবারী খোলাখুলি একটি মত বেছে নেন। তাঁর কাছে প্রথম কথাটিই সবচেয়ে সঠিক: অন্তর শূন্য, তাতে ভালো কিছু নেই, আর তা কিছুই বোঝে না। কারণ আরবরা ফাঁপা ও খালি সব জিনিসকেই হাওয়া বলে। প্রমাণ হিসেবে তিনি দুটি কবিতার চরণ আনেন। বাগাভী এই একই ব্যবহার আনেন আখফাশ থেকে। তাঁর লেখায় আরও আছে, আকাশ আর পৃথিবীর মাঝের জায়গাটাকেও হাওয়া বলা হয়, কারণ তা খালি। এ পছন্দ তাবারীর নিজের। এ লেখা কোনো পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Empty of What, Full of What",
+          "bn": "কী নেই, কী আছে"
+        },
+        "p": [
+          {
+            "en": "Others join what at-Tabari keeps apart. Ibn Kathir says the hearts are empty, with nothing in them, from so much fear, and then brings Qatada and a group for the view that their places are vacant because the hearts have risen. As-Sa'di agrees that they have risen, but adds something no one else here says: they are full, of every worry, grief, sorrow and unease. On his reading, then, hawa' is not numbness.",
+            "bn": "তাবারী যা আলাদা রাখেন, অন্যরা তা মিলিয়ে দেন। ইবন কাসীর বলেন, প্রচণ্ড ভয়ে অন্তর খালি, তাতে কিছুই নেই। তারপর কাতাদা ও আরও কয়েকজনের মত আনেন: অন্তর উপরে উঠে গেছে বলেই তার জায়গাটা ফাঁকা। সা'দীও বলেন অন্তর উঠে এসেছে, তবে এমন একটি কথা যোগ করেন যা এখানে আর কেউ বলেননি: সেই অন্তর সব রকম দুশ্চিন্তা, দুঃখ, শোক আর অস্থিরতায় ভরা। তাঁর ব্যাখ্যা ধরলে হাওয়া মানে অনুভূতি হারানো নয়।"
+          },
+          {
+            "en": "Al-Qurtubi places another heart beside these. In 28:10 the heart of the mother of Musa (AS) became farigh, empty, which he explains as empty of everything except concern for Musa. That verse goes on to say that Allah made her heart firm. So an emptied heart is not, by itself, a verdict on anyone. A person whose heart feels bare from grief, illness or fear for a child is not being described by 14:43.",
+            "bn": "কুরতুবী এর পাশে আরেকটি অন্তরের কথা রাখেন। ২৮:১০ আয়াতে মূসা (আঃ)-এর মায়ের অন্তর হয়ে গিয়েছিল ফারিগ, খালি। কুরতুবীর ব্যাখ্যায়, মূসার চিন্তা ছাড়া আর সবকিছু থেকে খালি। সেই আয়াতেই এরপর আছে, আল্লাহ তাঁর অন্তরকে দৃঢ় করে দিয়েছিলেন। তাই অন্তর খালি হয়ে যাওয়া মানেই কারও বিরুদ্ধে রায় নয়। শোকে, অসুখে বা সন্তানের চিন্তায় যার অন্তর ফাঁকা লাগে, ১৪:৪৩ আয়াত তার বর্ণনা দিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hearts That Can Still Lean",
+          "bn": "যে অন্তর এখনো ঝুঁকতে পারে"
+        },
+        "p": [
+          {
+            "en": "The surah has spoken of af'ida before. In 14:37 Ibrahim (AS) prays that the hearts of some people lean, tahwi, towards his offspring. Explaining that verb there, al-Qurtubi mentions a she-camel running so hard that she seems to be in the hawa', the hollow, of a well. Setting his remark beside the hawa' of this verse is our own step, not a commentator's, and we claim no shared meaning. There, hearts lean towards something. Here, they are called hawa'. In the life between, a heart learns what to lean towards.",
+            "bn": "আফইদা, অর্থাৎ অন্তরের কথা এ সূরায় আগেও এসেছে। ১৪:৩৭ আয়াতে ইবরাহীম (আঃ) দোয়া করেন, কিছু মানুষের অন্তর যেন তাঁর বংশধরদের দিকে ঝোঁকে, তাহওয়ী। সেখানে ক্রিয়াটি বোঝাতে কুরতুবী এমন এক উটনীর কথা বলেন, যে এত জোরে ছোটে যেন সে কুয়ার হাওয়ায়, অর্থাৎ কুয়ার ফাঁকা গহ্বরে আছে। তাঁর এ কথা এই আয়াতের হাওয়া শব্দের পাশে রাখা আমাদের নিজেদের কাজ, কোনো তাফসীরকারের নয়। দুটির অর্থ এক, এমন দাবিও আমরা করছি না। সেখানে অন্তর কোনো কিছুর দিকে ঝোঁকে। এখানে অন্তরকে বলা হলো হাওয়া। মাঝখানের এই জীবনে অন্তর শেখে কোন দিকে ঝুঁকতে হয়।"
+          },
+          {
+            "en": "This has to be said plainly. The verse describes wrongdoers on the Day of Resurrection, and it licenses nothing against any living person or community. It gives no one the right to look at a neighbour's face, fear or confusion and read a judgement there. The commentaries read here attach no hadith of the Prophet ﷺ to it and give no occasion for its revelation.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি কিয়ামতের দিনে যালিমদের অবস্থার বর্ণনা। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। প্রতিবেশীর মুখ, ভয় বা দিশেহারা ভাব দেখে তার ভেতর রায় পড়ে নেওয়ার অধিকারও কাউকে দেয় না। এখানে পড়া তাফসীরগুলো এর সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি, নাযিল হওয়ার কোনো উপলক্ষও বলেনি।"
+          },
+          {
+            "en": "The next verse, 14:44, opens with a command to warn people, and a warning is given to those who can still act on it. Whoever is reading this has that time now. In 39:53 Allah tells His servants who have gone to excess against themselves not to despair of His mercy, for He forgives all sins. So a heart that seems empty tonight can still be brought to Him, with a prayer, a wrong put right, and a plain request to be forgiven.",
+            "bn": "পরের আয়াত ১৪:৪৪ শুরু হয় মানুষকে সতর্ক করার আদেশ দিয়ে। আর সতর্ক তো তাকেই করা হয়, যার এখনো কিছু করার আছে। যিনি এ লেখা পড়ছেন, তাঁর হাতে সেই সময় এখন আছে। ৩৯:৫৩ আয়াতে আল্লাহ তাঁর সেই বান্দাদের ডাকেন, যারা নিজেদের উপর বাড়াবাড়ি করেছে। বলেন, তাঁর রহমত থেকে নিরাশ না হতে, কারণ তিনি সব গুনাহ মাফ করেন। তাই আজ রাতে যে অন্তর খালি মনে হয়, তাকেও তাঁর কাছে আনা যায়: নামাযে দাঁড়িয়ে, একটা অন্যায় শুধরে নিয়ে, আর সোজা কথায় মাফ চেয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "14:44": {
     "sections": [
       {

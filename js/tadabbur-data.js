@@ -71303,6 +71303,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Treat other people's children as you would beg others to treat yours if you were gone: be mindful of Allah, and say only what is right and fair.",
     "lessonBn": "আপনি না থাকলে নিজের সন্তানের সঙ্গে মানুষের যেমন আচরণ চাইতেন, অন্যের সন্তানের সঙ্গে তেমনই করুন। আল্লাহকে ভয় করুন, আর ন্যায্য ও সঠিক কথাই বলুন।"
+  },
+  "14:43": {
+    "reflectionEn": "The verse before this one ends with eyes that stare. This one stays with the same people and describes them from the outside in: they hurry, their heads are raised, their glance does not come back to them, and their hearts are empty. Nothing is said here of what they own or whom they know. What is left is a heart, and there is nothing in it to hold on to. I read this while my own heart can still be filled. My eyes still obey me, and I can still choose the direction I hurry in. What do I run towards on an ordinary day? And when everything around me goes quiet, what do I find in my heart: something that remembers Allah, or only noise that has stopped?",
+    "reflectionBn": "আগের আয়াত শেষ হয়েছিল স্থির হয়ে যাওয়া চোখের কথায়। এ আয়াত সেই একই মানুষদের কথা বলে, বাইরে থেকে শুরু করে ভেতর পর্যন্ত। তারা ছুটছে, মাথা উপরে তোলা, দৃষ্টি আর নিজেদের দিকে ফেরে না, আর অন্তর শূন্য। তাদের কী ছিল, কাকে তারা চিনত, এসবের কোনো কথা নেই। বাকি আছে শুধু অন্তর, আর তাতে আঁকড়ে ধরার মতো কিছু নেই। আমি এ আয়াত পড়ছি এমন সময়ে, যখন নিজের অন্তরটা এখনো ভরে তোলা যায়। চোখ এখনো আমার কথা শোনে, কোন দিকে ছুটব তা-ও এখনো আমিই ঠিক করি। সাধারণ একটা দিনে আমি কিসের দিকে ছুটি? আর চারপাশ যখন চুপ হয়ে যায়, অন্তরে কী খুঁজে পাই: আল্লাহর স্মরণ, নাকি থেমে যাওয়া কোলাহলের পর শুধু ফাঁকা জায়গা?",
+    "pointsEn": [
+      "What did I hurry towards today, and would I be glad to be found hurrying towards it?",
+      "When I am alone and nothing is distracting me, what is my heart actually full of?",
+      "Which habit leaves my heart emptier each time, and what could I put in its place this week?",
+      "Where do my eyes go when they are free, and do they bring back anything that does me good?",
+      "Is there a wrong I have done that I could begin to put right today, while turning back is still open to me?"
+    ],
+    "pointsBn": [
+      "আজ আমি কিসের দিকে ছুটেছি? সেই ছোটার মাঝখানে আমার ডাক এলে কি আমি খুশি হতাম?",
+      "একা থাকলে, মন টানার মতো কিছু না থাকলে, আমার অন্তর আসলে কী দিয়ে ভরা থাকে?",
+      "কোন অভ্যাসটা প্রতিবার আমার অন্তরকে আরও ফাঁকা করে দেয়? এ সপ্তাহে তার জায়গায় কী আনতে পারি?",
+      "চোখ যখন স্বাধীন, তখন কোথায় যায়? ফেরার সময় ভালো কিছু কি সঙ্গে আনে?",
+      "আমার করা এমন কোনো অন্যায় কি আছে, যা আজই শুধরাতে শুরু করতে পারি, ফেরার পথ খোলা থাকতে থাকতে?"
+    ],
+    "lessonEn": "Fill your heart now with the remembrance of Allah and turn back to Him today, while your eyes, your steps and your choices are still yours.",
+    "lessonBn": "চোখ, পা আর সিদ্ধান্ত যত দিন আপনার হাতে, তত দিনেই আল্লাহর স্মরণে অন্তর ভরে নিন, আর আজই তাঁর দিকে ফিরে আসুন।"
   }
 };
 
