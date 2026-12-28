@@ -2491,6 +2491,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:29": {
+    "sections": [
+      {
+        "h": {
+          "en": "Not Even by Claiming It",
+          "bn": "দাবি করলেও ভাগ মেলে না"
+        },
+        "p": [
+          {
+            "en": "Wa man yaqul minhum inni ilahun min dunihi: and whoever of them should say, I am a god besides Him. The verse closes an answer that began at 21:26, where the idolaters say that the Most Merciful has taken offspring and are told that the angels are honoured servants. Verse 21:27 describes how they wait for His word. Verse 21:28 says that they intercede only for those He approves, and that they fear Him; its own reflection treats this at length. Now one of these servants is supposed to speak up for himself.",
+            "bn": "ওয়া মাইঁ ইয়াকুল মিনহুম ইন্নী ইলাহুম মিন দূনিহী: আর তাদের মধ্যে যে বলবে, তিনি ছাড়া আমিও ইলাহ। একটা লম্বা জবাব এ আয়াতে এসে শেষ হয়। তার শুরু ২১:২৬ আয়াতে। মুশরিকরা সেখানে বলে, দয়াময় সন্তান গ্রহণ করেছেন, আর জবাব আসে, ফেরেশতারা তাঁর সম্মানিত বান্দা। ২১:২৭ জানায়, তারা তাঁর কথার অপেক্ষায় থাকে। ২১:২৮ জানায়, তিনি যার প্রতি সন্তুষ্ট তার জন্য ছাড়া তারা সুপারিশ করে না, আর তারা তাঁকে ভয় করে। সে আয়াতের আলোচনায় এসব বিস্তারিত আছে। এবার ধরে নেওয়া হচ্ছে, এই বান্দাদেরই একজন নিজের হয়ে মুখ খুলল।"
+          },
+          {
+            "en": "As-Sa'di explains what this adds. The earlier descriptions, he says, made clear that the angels have no right to divinity and deserve nothing of worship. This verse mentions as well that they have no share in it, not even by bare claim. A listener might grant that the angels never asked to be worshipped, and still wonder what would follow if one of them did. The claim would bring its speaker no rank at all, only recompense.",
+            "bn": "এতে নতুন কী যোগ হলো, সা'দী তা বুঝিয়ে দেন। তাঁর কথায়, আগের বর্ণনাগুলোই পরিষ্কার করেছে যে উলূহিয়াতে ফেরেশতাদের কোনো হক নেই, ইবাদতের কিছুই তাদের প্রাপ্য নয়। এ আয়াত আরও জানায়, তাতে তাদের কোনো অংশও নেই, শুধু মুখের দাবিতেও নয়। কেউ হয়তো মেনে নিল, ফেরেশতারা কখনো ইবাদত চায়নি। তবু তার মনে প্রশ্ন থাকতে পারে, একজন যদি চাইত? দাবি করে সে কোনো মর্যাদা পেত না, পেত কেবল প্রতিফল।"
+          },
+          {
+            "en": "Earlier, in 21:24, those who took other gods were told to produce their proof. Here the case is made as strong as it could be. It is no longer a worshipper speaking about an angel; it is the angel himself making the claim. Even that would establish nothing. And if an angel's own word would count for nothing in this matter, the word of people who only spoke about the angels counts for less.",
+            "bn": "আগে ২১:২৪ আয়াতে, যারা অন্য ইলাহ ধরেছিল তাদের বলা হয়েছিল প্রমাণ আনতে। এখানে তাদের পক্ষের কথাটাকেই সবচেয়ে জোরালো করে ধরা হলো। কোনো পূজারি আর ফেরেশতার হয়ে বলছে না, দাবি করছে ফেরেশতা নিজে। তাতেও কিছুই প্রমাণ হতো না। এ ব্যাপারে খোদ ফেরেশতার কথারই যদি কোনো দাম না থাকে, তাহলে যারা দূর থেকে ফেরেশতাদের নিয়ে কথা বানিয়েছে, তাদের কথার দাম আরও কম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If an Angel Should Speak",
+          "bn": "ফেরেশতাদের কেউ যদি বলত"
+        },
+        "p": [
+          {
+            "en": "Who is meant by minhum, of them? At-Tabari's own paraphrase follows the verses before it: whoever of the angels says, I am a god besides Allah, that one among them who says it We requite with Hell for his saying it. Al-Muyassar reads it the same way, as whoever of the angels claims to be a god with Allah, and inserts a short phrase, 'ala sabil al-fard, by way of supposition. On this reading no particular angel is pointed to, and none is accused.",
+            "bn": "মিনহুম, তাদের মধ্যে, বলতে কাদের বোঝানো হয়েছে? তাবারীর নিজের ব্যাখ্যা চলে আগের আয়াতগুলোর ধারায়: ফেরেশতাদের মধ্যে যে বলবে, আল্লাহ ছাড়া আমিও ইলাহ, তাদের সেই বক্তাকে আমি এ কথার বদলা দেব জাহান্নাম। মুয়াসসারও এভাবেই পড়ে: ফেরেশতাদের মধ্যে যে দাবি করবে সে আল্লাহর সঙ্গে ইলাহ। তবে মাঝখানে ছোট একটা কথা বসিয়ে দেয়, আলা সাবীলিল ফারদ, অর্থাৎ ধরে নেওয়ার খাতিরে। এ ব্যাখ্যায় আঙুল কোনো নির্দিষ্ট ফেরেশতার দিকে নয়, কারও নামে অভিযোগও নেই।"
+          },
+          {
+            "en": "As-Sa'di uses a fuller form of that phrase, 'ala sabil al-fard wa at-tanazzul: by way of supposing, and of granting a point for the sake of argument. Al-Qurtubi records this wider view as well, under the words 'it is said': the reference is to all of the angels, so that whoever said it would be recompensed in this way. He places it second and names nobody for it. The view he gives first is different, and it comes with names.",
+            "bn": "সা'দীর কাছে কথাটা আরেকটু পূর্ণ: আলা সাবীলিল ফারদি ওয়াত তানাযযুল, মানে ধরে নেওয়ার খাতিরে, আর তর্কের প্রয়োজনে এক ধাপ ছাড় দিয়ে। কুরতুবীও এই ব্যাপক মতটি উল্লেখ করেন ‘বলা হয়’ শব্দে: ইঙ্গিতটা সব ফেরেশতার দিকে, অর্থাৎ যে-ই এ কথা বলত, তার প্রতিফল হতো এটাই। মতটি তিনি রাখেন দ্বিতীয় স্থানে, কার মত তা বলেন না। যে মত তিনি প্রথমে আনেন সেটি আলাদা, আর তার সঙ্গে নামও আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reading That Names Iblis",
+          "bn": "যে ব্যাখ্যায় ইবলিসের নাম"
+        },
+        "p": [
+          {
+            "en": "At-Tabari relays it after his own paraphrase: it was said that Iblis is meant by this verse. Those who held this gave their reason, that none of the angels had said 'I am a god besides Allah' except him. Ibn Jurayj puts it directly in at-Tabari's report: only Iblis said it, he called to the worship of himself, and so this came down about Iblis. Qatada, reported through both Sa'id and Ma'mar, says that the verse is specific to Iblis.",
+            "bn": "নিজের ব্যাখ্যার পর তাবারী আরেকটি মত আনেন: বলা হয়েছে, এ আয়াতে উদ্দেশ্য ইবলিস। যাঁরা এ কথা বলেছেন তাঁরা কারণও দিয়েছেন। ‘আল্লাহ ছাড়া আমিও ইলাহ’, ফেরেশতাদের মধ্যে এ কথা সে ছাড়া আর কেউ বলেনি। তাবারীর বর্ণনায় ইবন জুরাইজ কথাটা বলেন সোজাসুজি: এ কথা বলেছে কেবল ইবলিস, সে নিজের ইবাদতের দিকে ডেকেছে, তাই এটি নাযিল হয়েছে ইবলিসের ব্যাপারে। কাতাদার মত এসেছে সাঈদ ও মা'মার দুজনের সূত্রে। তিনিও বলেন, আয়াতটি বিশেষভাবে ইবলিসের জন্য।"
+          },
+          {
+            "en": "Al-Qurtubi names Qatada, ad-Dahhak and others for this reading, and describes Iblis as having claimed partnership and called to his own worship. Al-Baghawi gives it from Qatada alone, with a further detail: Iblis also commanded obedience to himself. Al-Baghawi records no other view. At-Tabari passes the reading on without saying whether he accepts it, and neither he nor al-Qurtubi argues against either side. Both are left standing here as well.",
+            "bn": "কুরতুবী এ মতের পক্ষে কাতাদা, দাহহাক ও আরও কয়েকজনের কথা বলেন। তাঁর বর্ণনায় ইবলিস শরীক হওয়ার দাবি তুলেছিল আর নিজের ইবাদতের দিকে ডেকেছিল। বাগাভী মতটি আনেন শুধু কাতাদার কাছ থেকে, সঙ্গে আরেকটু তথ্য: ইবলিস নিজের আনুগত্যেরও হুকুম দিয়েছিল। অন্য কোনো মত বাগাভী উল্লেখ করেন না। তাবারী মতটি পৌঁছে দেন, নিজে মানেন কি না বলেন না। তিনি বা কুরতুবী কেউই কোনো পক্ষের বিরুদ্ধে যুক্তি দেন না। এখানেও ব্যাখ্যা দুটি পাশাপাশিই থাকল।"
+          },
+          {
+            "en": "The reading raises a further question: was Iblis himself one of the angels? That is an old disagreement. The reflection on 18:50 sets out both sides, and nothing is decided about it here. The Qur'an speaks elsewhere of Satan's call and of those who answer it. 36:60 speaks of worshipping Satan, and in 14:22 he tells his followers, 'I invited you, and you responded to me.' Neither of those verses settles who is meant in this one.",
+            "bn": "এ ব্যাখ্যা থেকে আরেকটা প্রশ্ন ওঠে: ইবলিস নিজে কি ফেরেশতাদের একজন ছিল? এ নিয়ে মতভেদ পুরোনো। ১৮:৫০ আয়াতের আলোচনায় দুই পক্ষের কথাই আছে, এখানে তার কোনো ফয়সালা করা হচ্ছে না। শয়তানের ডাক আর সে ডাকে সাড়া দেওয়া মানুষের কথা কুরআনের অন্য জায়গাতেও আছে। ৩৬:৬০ আয়াতে শয়তানের ইবাদতের কথা এসেছে। আর ১৪:২২ আয়াতে সে তার অনুসারীদের বলে, আমি তোমাদের ডেকেছিলাম, তোমরা সাড়া দিয়েছিলে। তবে এ আয়াতে কাকে বোঝানো হয়েছে, ওই দুই আয়াতের কোনোটি তার ফয়সালা করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Verse Says If",
+          "bn": "আয়াত যখন বলে ‘যদি’"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir comments on the form of the sentence. This is a condition, he says, and a condition need not come about. He sets two verses beside it. One is 43:81, which begins 'If the Most Merciful had a son'; the other is 39:65, which warns that if you should associate others with Allah, your work would come to nothing. Each has its own reflection, where its wording is discussed. What they share with this verse is the shape: something is supposed, and then its result is stated.",
+            "bn": "ইবন কাসীর নজর দেন বাক্যের গঠনে। তিনি বলেন, এটি শর্ত, আর শর্ত থাকলেই তা ঘটতে হবে এমন নয়। পাশে তিনি দুটি আয়াত রাখেন। একটি ৪৩:৮১, যেখানে বলা হয়েছে, দয়াময়ের যদি কোনো সন্তান থাকত। অন্যটি ৩৯:৬৫, যার সতর্কবাণী: আপনি যদি আল্লাহর সঙ্গে শরীক করেন, আপনার আমল নিষ্ফল হয়ে যাবে। দুটি আয়াতেরই আলাদা আলোচনা আছে, শব্দের খুঁটিনাটি সেখানে। এ আয়াতের সঙ্গে তাদের মিল কাঠামোয়: আগে একটা কিছু ধরে নেওয়া হয়, তারপর বলা হয় তার ফল কী।"
+          },
+          {
+            "en": "The shape by itself accuses no angel. To say what would happen if an angel claimed godhood is not to say that any of them did, or came close. The verses just before describe them quite differently: they do not precede Him in speech, they act by His command, and they are wary out of fear of Him. As al-Baghawi reports it from Qatada, the reading that names Iblis does not accuse them either: its reason is that none of the angels said, 'I am a god besides Allah.'",
+            "bn": "শুধু এই কাঠামো কোনো ফেরেশতাকে অভিযুক্ত করে না। কোনো ফেরেশতা ইলাহ হওয়ার দাবি করলে কী হতো, এ কথা বলা মানে এই নয় যে কেউ তা করেছে, বা করতে যাচ্ছিল। ঠিক আগের আয়াতগুলোতে তাদের ছবি একেবারে আলাদা: তারা তাঁর আগে কথা বলে না, তাঁর হুকুমেই কাজ করে, তাঁর ভয়ে সতর্ক থাকে। কাতাদা থেকে বাগাভী যেভাবে বর্ণনা করেন, তাতে ইবলিসের নাম নেওয়া ব্যাখ্যাটিও ফেরেশতাদের অভিযুক্ত করে না। তার কারণটাই হলো, ‘আল্লাহ ছাড়া আমিও ইলাহ’, এ কথা ফেরেশতাদের কেউ বলেনি।"
+          },
+          {
+            "en": "Set side by side, the two readings meet this 'if' differently. If the whole company of angels is in view, the condition stays unmet, and its work is to show what such a claim would be worth. If Iblis is in view, as Ibn Jurayj and Qatada held, then someone did make the call, and the verse states what he has earned. The comparison is ours, not the commentators'. On both readings the words that follow are the same, and they contain no exception.",
+            "bn": "দুই ব্যাখ্যা পাশাপাশি রাখলে দেখা যায়, এই ‘যদি’ দুই জায়গায় দুভাবে কাজ করে। কথাটা সব ফেরেশতাকে নিয়ে হলে শর্তটি কখনো পূরণ হয় না। তার কাজ শুধু দেখানো, এমন দাবির দাম কতটুকু। আর ইবন জুরাইজ ও কাতাদার মতো ইবলিসকে উদ্দেশ্য ধরলে, ডাকটা সত্যিই কেউ দিয়েছিল, আয়াত বলছে সে কী কামিয়েছে। এ তুলনা আমাদের, তাফসীরকারদের নয়। তবে দুই ব্যাখ্যাতেই পরের কথাগুলো এক, আর তাতে কারও জন্য কোনো ছাড় নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Share Is Already Too Much",
+          "bn": "সামান্য ভাগের দাবিও সীমা ছাড়ায়"
+        },
+        "p": [
+          {
+            "en": "The published English renders min dunihi as 'besides Him'. Ibn Kathir explains the phrase in two steps: a god other than Allah, meaning, together with Allah. Al-Muyassar also has a god with Allah, and al-Qurtubi's word for what Iblis claimed is ash-shirka, partnership. So the claim condemned here does not have to deny Allah or push Him aside. It is enough for a creature to say that there is room beside Him, and that he can fill it.",
+            "bn": "মিন দূনিহী কথাটির চলতি অনুবাদ ‘তিনি ব্যতীত’। ইবন কাসীর এর অর্থ খোলেন দুই ধাপে: আল্লাহ ছাড়া অন্য ইলাহ, অর্থাৎ আল্লাহর সঙ্গে আরেকজন। মুয়াসসারেও আছে, আল্লাহর সঙ্গে ইলাহ। ইবলিসের দাবি বোঝাতে কুরতুবীর শব্দ আশ-শিরকাহ, অংশীদারি। তার মানে, যে দাবির নিন্দা এখানে, তার জন্য আল্লাহকে অস্বীকার করা বা সরিয়ে দেওয়া জরুরি নয়। তাঁর পাশে আরও জায়গা আছে, আর সে জায়গা আমার, কোনো সৃষ্টির এটুকু বলাই যথেষ্ট।"
+          },
+          {
+            "en": "As-Sa'di puts it as a question. What wrong is greater, he asks, than for a created being, deficient and in need of Allah in every respect, to claim a share with Him in what is exclusive to Him as God and as Lord? His question turns on need. Whoever depends on Allah for everything cannot be what others finally depend on. The higher a creature is raised, the more it has been given, and the more it owes.",
+            "bn": "সা'দী কথাটা তোলেন প্রশ্নের আকারে। সৃষ্টি তো অসম্পূর্ণ, সব দিক দিয়ে আল্লাহর মুখাপেক্ষী। সে যদি ইলাহ ও রব হিসেবে যা একান্তই আল্লাহর, তাতে ভাগ দাবি করে, এর চেয়ে বড় যুলুম আর কী আছে? প্রশ্নের ভার এই মুখাপেক্ষিতার উপর। সবকিছুর জন্য যে নিজেই আল্লাহর দিকে চেয়ে থাকে, সে অন্যদের শেষ ভরসা হয় কী করে? যাকে যত উঁচুতে তোলা হয়েছে, সে তত বেশি পেয়েছে, তার ঋণও তত বেশি।"
+          },
+          {
+            "en": "The Qur'an lets us hear such a claim from a human mouth. Pharaoh told his people, 'I am your most exalted lord' (79:24), and told his chiefs that he knew of no god for them other than himself (28:38). The angels speak quite differently. In 34:40 they are asked, on the Day all are gathered, whether these people used to worship them. Their reply in 34:41 begins by declaring Allah's perfection, and says that He is their protector, not those who worshipped.",
+            "bn": "এমন দাবি মানুষের মুখে কেমন শোনায়, কুরআন তা আমাদের শুনিয়েছে। ফেরাউন তার লোকদের বলেছিল, আমিই তোমাদের সর্বশ্রেষ্ঠ রব (৭৯:২৪)। সভাসদদের বলেছিল, আমি ছাড়া তোমাদের কোনো ইলাহ আছে বলে আমার জানা নেই (২৮:৩৮)। ফেরেশতাদের ভাষা একেবারে আলাদা। ৩৪:৪০ আয়াতে, সবাইকে জড়ো করার দিন তাদের জিজ্ঞেস করা হবে, এরা কি তোমাদেরই ইবাদত করত? ৩৪:৪১ আয়াতে তাদের জবাব শুরু হয় আল্লাহর পবিত্রতা ঘোষণা দিয়ে। তারপর তারা বলে, আমাদের অভিভাবক আপনি, ওরা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Honoured, Yet Under Command",
+          "bn": "সম্মানিত, তবু হুকুমের অধীন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws a lesson about the angels themselves. This is evidence, he writes, that although they have been honoured with protection from sin, they are charged with worship and are not forced into it. The protection is an honour, in keeping with the word mukramun, honoured, in 21:26. The worship is still a duty laid on them. He states this in a single sentence and does not explain how he draws it from the verse.",
+            "bn": "কুরতুবী এখান থেকে খোদ ফেরেশতাদের ব্যাপারে একটি শিক্ষা টানেন। তিনি লেখেন, এ আয়াত প্রমাণ করে, গুনাহ থেকে সুরক্ষা দিয়ে তাদের সম্মানিত করা হলেও ইবাদতের দায়িত্ব তাদের উপর আছে, আর সে ইবাদত তারা নিরুপায় হয়ে করে না। সুরক্ষাটা সম্মান, ২১:২৬ আয়াতের মুকরামূন, সম্মানিত, শব্দের সঙ্গে তা মেলে। আর ইবাদত তবু তাদের উপর অর্পিত দায়িত্ব। কথাটা তিনি এক বাক্যেই সারেন। আয়াত থেকে কীভাবে তা বের করলেন, খুলে বলেন না।"
+          },
+          {
+            "en": "The conclusion is his, and the other commentaries read here do not take it up, so it is given here as his. What the Qur'an says plainly, in several places, is that the angels obey. In 21:27 they act by His command. In 66:6 the angels set over the Fire do not disobey Allah in what He commands them. In 4:172 the angels near to Him would never disdain to be His servants. Al-Qurtubi does not cite these verses here.",
+            "bn": "সিদ্ধান্তটি তাঁর নিজের, এখানে পড়া অন্য তাফসীরগুলো এ প্রসঙ্গে যায় না, তাই এখানে তা তাঁর মত হিসেবেই রইল। ফেরেশতারা যে আনুগত্য করে, কুরআন সে কথা কয়েক জায়গায় স্পষ্ট করে বলে। ২১:২৭ আয়াতে তারা কাজ করে তাঁর হুকুমে। ৬৬:৬ আয়াতে জাহান্নামের দায়িত্বে থাকা ফেরেশতারা আল্লাহর হুকুম অমান্য করে না। ৪:১৭২ আয়াতে তাঁর কাছের ফেরেশতারা তাঁর বান্দা হওয়াকে কখনো ছোট মনে করে না। কুরতুবী এখানে এ আয়াতগুলো আনেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Rule, Without Exception",
+          "bn": "নিয়ম একটাই, ছাড় নেই কারও"
+        },
+        "p": [
+          {
+            "en": "Kadhalika najzi az-zalimin: thus do We recompense the wrongdoers. The verb of recompense comes twice, first for whoever makes the claim and then for wrongdoers in general. At-Tabari explains the link. Just as We recompense with Hell any of the angels who said 'I am a god besides Allah', so We recompense everyone who wronged himself, disbelieved in Allah and worshipped another. Ibn Kathir says briefly, everyone who says that. Al-Muyassar has every wrongdoer who associates partners with Allah.",
+            "bn": "কাযালিকা নাজযিয যালিমীন: যালিমদের আমি এভাবেই প্রতিফল দিই। প্রতিফলের ক্রিয়াটি এসেছে দুবার। প্রথমবার যে এ দাবি করে তার জন্য, পরেরবার সব যালিমের জন্য। তাবারী দুটোকে জুড়ে দেন। ফেরেশতাদের মধ্যে যে বলত ‘আল্লাহ ছাড়া আমিও ইলাহ’, তাকে আমি যেমন জাহান্নাম দিয়ে প্রতিফল দিতাম, তেমনি প্রতিফল দিই তাদের সবাইকে, যারা নিজের উপর যুলুম করেছে, আল্লাহকে অস্বীকার করেছে আর অন্যের ইবাদত করেছে। ইবন কাসীর সংক্ষেপে বলেন, যে-ই এ কথা বলে। মুয়াসসারের ভাষায়, প্রত্যেক যালিম, যে শিরক করে।"
+          },
+          {
+            "en": "Why are they called wrongdoers? Al-Qurtubi and al-Baghawi answer in nearly the same words: they are those who put divinity and worship where they do not belong. Read this way, the wrong can be done from either side. One who claims to be a god puts divinity in the wrong place, in himself. One who bows to him puts worship in the wrong place. In 31:13 Luqman tells his son that associating others with Allah is a great zulm, a word from the same root as zalimin.",
+            "bn": "তাদের যালিম বলা হলো কেন? কুরতুবী ও বাগাভী জবাব দেন প্রায় একই শব্দে: তারা উলূহিয়াত আর ইবাদতকে এমন জায়গায় রাখে, যা তার জায়গা নয়। এভাবে বুঝলে যুলুমটা দুই দিক থেকেই হতে পারে। যে নিজেকে ইলাহ বলে, সে উলূহিয়াতকে বসায় ভুল জায়গায়, নিজের মধ্যে। যে তার সামনে মাথা নোয়ায়, সে ইবাদতকে রাখে ভুল জায়গায়। ৩১:১৩ আয়াতে লুকমান তাঁর ছেলেকে বলেন, আল্লাহর সঙ্গে শরীক করা বিরাট যুলুম। শব্দটি যালিমীন-এর একই ধাতুর।"
+          },
+          {
+            "en": "The verse goes first to the most honoured beings the idolaters could name and says that even there no exception would be made. Then it states the rule for everyone. No nearness, title or long record of worship could make this claim acceptable. None of the commentaries read here attaches a hadith of the Prophet ﷺ to the verse, and apart from Ibn Jurayj's remark about Iblis none of them gives an occasion for its revelation.",
+            "bn": "মুশরিকরা যাদের নাম নিতে পারত, আয়াত আগে যায় তাদের মধ্যে সবচেয়ে সম্মানিতদের কাছে। বলে, সেখানেও কোনো ছাড় হতো না। তারপর শোনায় সবার জন্য একই নিয়ম। কাছের হওয়া, বড় উপাধি, দীর্ঘ ইবাদতের খাতা, কোনো কিছুই এ দাবিকে গ্রহণযোগ্য করতে পারে না। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি। আর ইবলিসকে নিয়ে ইবন জুরাইজের ওই মন্তব্য ছাড়া নাযিলের কোনো উপলক্ষও কেউ উল্লেখ করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Place of a Servant",
+          "bn": "বান্দার জায়গাটুকু"
+        },
+        "p": [
+          {
+            "en": "A plain word about scope. The passage answers the idolaters of that time who called the angels daughters of Allah; Ibn Kathir says that some of the Arabs believed this, and Ma'arif al-Qur'an, commenting on 21:27, names the pagans of Makkah. The verse describes a claim and its recompense, and that recompense belongs to Allah alone. It licenses nothing against any living person or community, and it gives nobody the right to announce who among the people around us is bound for Hell.",
+            "bn": "আয়াতের সীমা নিয়ে সোজা একটা কথা বলা দরকার। এ জবাব সেই সময়ের মুশরিকদের, যারা ফেরেশতাদের আল্লাহর কন্যা বলত। ইবন কাসীর বলেন, আরবদের কিছু লোকের বিশ্বাস ছিল এমন। মাআরিফুল কুরআন ২১:২৭ আয়াতের আলোচনায় মক্কার মুশরিকদের কথা বলে। আয়াতটি একটি দাবি আর তার প্রতিফলের কথা জানায়, আর সে প্রতিফল দেওয়ার মালিক একমাত্র আল্লাহ। আজকের কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুরই অনুমতি দেয় না। আশপাশের কে জাহান্নামী, সে ঘোষণা দেওয়ার অধিকারও কাউকে দেয় না।"
+          },
+          {
+            "en": "Few readers will ever say 'I am a god'. One detail in al-Baghawi's report brings the verse nearer all the same: Iblis wanted himself obeyed. Most of us know some small form of that wish. We want to be beyond question at home, we are hurt when our advice is not followed, we enjoy praise for a gift we did not make. That is not the crime this verse describes, and nobody should be accused of it on such grounds. It is still worth noticing in ourselves.",
+            "bn": "‘আমি ইলাহ’, এ কথা মুখে আনবেন এমন পাঠক কমই আছেন। তবু বাগাভীর বর্ণনার একটা টুকরো আয়াতকে আমাদের কাছে নিয়ে আসে: ইবলিস চেয়েছিল তার নিজের আনুগত্য হোক। এ ইচ্ছার ছোটখাটো চেহারা আমাদের প্রায় সবার চেনা। ঘরে কেউ যেন আমাকে প্রশ্ন না করে। পরামর্শ না শুনলে মনে লাগে। যে গুণ নিজে বানাইনি, তার প্রশংসা শুনতে ভালো লাগে। আয়াতে যে অপরাধের কথা, এ তা নয়। এমন কারণে কাউকে সে অপরাধে দোষী করাও চলে না। তবু নিজের ভেতরে এটুকু খেয়াল করা ভালো।"
+          },
+          {
+            "en": "The angels show another way to be honoured. They have the nearness the idolaters admired, and the passage describes them waiting for His word, acting by His command and fearing Him. Being called servants takes nothing from them; it is said in the same breath as their honour. There is relief in that for a tired person. I am not asked to be needed by everyone or to be always right. I am asked to worship, to obey, and to pass the praise back to the One who gave the gift.",
+            "bn": "সম্মান পাওয়ার আরেক পথ দেখায় ফেরেশতারা। যে নৈকট্য দেখে মুশরিকরা মুগ্ধ ছিল, তা তাদের আছে। অথচ আয়াতগুলোতে তারা তাঁর কথার অপেক্ষায় থাকে, তাঁর হুকুমে কাজ করে, তাঁকে ভয় করে। বান্দা বলায় তাদের কিছুই কমে না, সম্মানের কথাটা তো আসে একই নিঃশ্বাসে। ক্লান্ত মানুষের জন্য এতে স্বস্তি আছে। সবার কাছে অপরিহার্য হওয়ার দায় আমার নয়, সব সময় ঠিক হওয়ার দায়ও নয়। আমার কাজ ইবাদত করা, মেনে চলা, আর যিনি গুণটা দিয়েছেন প্রশংসা তাঁর দিকেই ফিরিয়ে দেওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "21:30": {
     "sections": [
       {

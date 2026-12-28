@@ -68703,6 +68703,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Come to know Allah so well that no custom, crowd or bargain can order your worship away from Him, and refuse such orders firmly, without contempt for anyone.",
     "lessonBn": "আল্লাহকে এমনভাবে চিনুন যেন কোনো রেওয়াজ, ভিড় বা আপসের প্রস্তাব আপনার ইবাদত তাঁর কাছ থেকে সরিয়ে নিতে না পারে। এমন হুকুম শক্তভাবে ফিরিয়ে দিন, তবে কাউকে তুচ্ছ না করে।"
+  },
+  "21:29": {
+    "reflectionEn": "Some people called the angels daughters of God. This verse supposes that one of the angels himself stepped forward and said, I am a god besides Him. What would happen? No throne, no share, no exception for past worship: only Hell, the same recompense every such wrongdoer receives. The sentence says 'whoever should say' and accuses no angel by name. It shows that divinity is not a rank a creature can climb to, however near it stands to Allah. I will never say those words. Yet I know the smaller wish to be obeyed without question, to be thanked for what I was only given. The honoured ones are honoured as servants. That is the place I want to keep.",
+    "reflectionBn": "কিছু লোক ফেরেশতাদের আল্লাহর কন্যা বলত। এ আয়াতে ধরে নেওয়া হচ্ছে, খোদ ফেরেশতাদেরই একজন সামনে এসে বলল, তিনি ছাড়া আমিও ইলাহ। তখন কী হতো? কোনো আসন নয়, কোনো ভাগ নয়, আগের ইবাদতের খাতিরে কোনো ছাড়ও নয়। শুধু জাহান্নাম, এমন প্রতিটি যালিমের যা প্রতিফল। আয়াত বলে ‘যে বলবে’, নাম ধরে কোনো ফেরেশতাকে অভিযুক্ত করে না। এ দেখিয়ে দেয়, ইলাহ হওয়া এমন কোনো পদ নয় যেখানে সৃষ্টি উঠে যেতে পারে, সে আল্লাহর যত কাছেরই হোক। ও কথা আমি কোনোদিন মুখে আনব না। তবু ছোট ছোট কিছু ইচ্ছা আমার চেনা: বিনা প্রশ্নে সবাই আমার কথা মানুক, যা আমাকে দেওয়া হয়েছে তার বাহবা আমিই পাই। সম্মানিতরা সম্মান পেয়েছে বান্দা হয়েই। আমিও সেই জায়গাটুকু ধরে রাখতে চাই।",
+    "pointsEn": [
+      "Where do I expect to be obeyed without question, and what happens in me when someone asks why?",
+      "Which ability or success do I speak of as my own making, when it was given to me?",
+      "Is there a person whose word I follow even when it goes against what Allah has asked of me?",
+      "Do I ever treat my past worship as if it had earned me an exception?",
+      "What would change in my home or my work this week if I carried myself as a servant of Allah first?"
+    ],
+    "pointsBn": [
+      "কোথায় আমি চাই যে সবাই বিনা প্রশ্নে আমার কথা মানুক? কেউ ‘কেন’ জিজ্ঞেস করলে আমার ভেতরে কী ঘটে?",
+      "কোন যোগ্যতা বা সাফল্যের কথা আমি এমনভাবে বলি যেন তা আমারই গড়া, অথচ তা আমাকে দেওয়া হয়েছে?",
+      "এমন কেউ কি আছে যার কথা আমি মেনে চলি, আল্লাহর হুকুমের বিপরীতে গেলেও?",
+      "আগের ইবাদতের কথা ভেবে আমি কি কখনো নিজের জন্য আলাদা ছাড় ধরে নিই?",
+      "এ সপ্তাহে ঘরে বা কাজে আমি যদি সবার আগে আল্লাহর বান্দা হয়ে চলি, তাহলে কী কী বদলাবে?"
+    ],
+    "lessonEn": "No creature, however near to Allah, has any share in His divinity. Keep the place of a servant, and return to Him the worship and the praise that are His.",
+    "lessonBn": "আল্লাহর যত কাছেরই হোক, তাঁর উলূহিয়াতে কোনো সৃষ্টির কোনো ভাগ নেই। বান্দার জায়গাটি ধরে রাখুন, আর যে ইবাদত ও প্রশংসা তাঁর, তা তাঁকেই ফিরিয়ে দিন।"
   }
 };
 
