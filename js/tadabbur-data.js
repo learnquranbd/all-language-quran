@@ -71583,6 +71583,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask in order to act, be content with what Allah has chosen to tell, and whatever strength you hold, name the One who gave it to you.",
     "lessonBn": "আমল করার জন্য প্রশ্ন করুন, আল্লাহ যতটুকু জানিয়েছেন তাতে সন্তুষ্ট থাকুন, আর যে শক্তিই হাতে থাকুক, যিনি দিয়েছেন তাঁর নাম নিন।"
+  },
+  "9:35": {
+    "reflectionEn": "The gold and silver were kept so carefully, and on that Day they are the very thing that is heated. The words spoken are short: this is what you hoarded for yourselves, so taste what you used to hoard. Nothing foreign is brought in; what was held back returns to the one who held it. The verse speaks of wealth hoarded and held back, and it tells me now, while the Day has not yet come. It hands me nobody else's accounts to judge. It asks about mine. What have I put away for myself, and who was waiting for a share of it? A due can still be paid today, a hand can still open, and what I send ahead for myself I will find with Allah.",
+    "reflectionBn": "কত যত্নে আগলে রাখা সোনা-রুপা, অথচ সেদিন উত্তপ্ত করা হবে ঠিক সেগুলোই। বলা হবে অল্প কটি কথা: এ-ই তা, যা তোমরা নিজেদের জন্য জমা করেছিলে, এখন স্বাদ নাও যা জমাতে তার। বাইরে থেকে কিছু আনা হয় না। যা আটকে রাখা হয়েছিল, তা-ই ফিরে আসে যে আটকে রেখেছিল তার কাছে। আয়াতটি বলছে জমিয়ে আটকে রাখা সম্পদের কথা। আর বলছে এখনই, যখন সেই দিন আসেনি। অন্য কারও হিসাব বিচার করার ভার এ আয়াত আমার হাতে দেয় না, জিজ্ঞেস করে আমার হিসাবের কথা। নিজের জন্য আমি কী তুলে রেখেছি, আর তার ভাগের অপেক্ষায় কে বসে ছিল? পাওনা আজও মেটানো যায়, মুঠো আজও খোলা যায়। আর নিজের জন্য যা আগে পাঠাব, তা আল্লাহর কাছে পাব।",
+    "pointsEn": [
+      "Is there something due from what I own that I keep meaning to pay and keep putting off?",
+      "When someone in need comes towards me, what do my face and shoulders say before I speak?",
+      "What have I been storing for myself, and what have I sent ahead for myself?",
+      "Do I use verses about wealth to measure other people, or to look at my own hands?",
+      "If I began today, what is the first small thing I would put right?"
+    ],
+    "pointsBn": [
+      "আমার সম্পদে কি এমন কোনো পাওনা আছে, যা দেব দেব করেও বারবার পিছিয়ে দিচ্ছি?",
+      "অভাবী কেউ আমার দিকে এগিয়ে এলে, মুখ খোলার আগেই আমার চেহারা আর কাঁধ তাকে কী বলে দেয়?",
+      "নিজের জন্য আমি কী জমিয়ে রেখেছি, আর নিজের জন্য আগে কী পাঠিয়েছি?",
+      "সম্পদের আয়াতগুলো দিয়ে আমি কি অন্যদের মাপি, নাকি নিজের হাতের দিকে তাকাই?",
+      "আজ যদি শুরু করি, সবার আগে কোন ছোট জিনিসটা ঠিক করব?"
+    ],
+    "lessonEn": "What is withheld from its due comes back to the one who withheld it; settle what you owe while the Day is still ahead, and send something on for yourself.",
+    "lessonBn": "পাওনা আটকে রাখলে তা ফিরে আসে যে আটকে রেখেছে তার কাছেই। সেই দিন আসার আগেই দেনা মিটিয়ে দিন, আর নিজের জন্য কিছু আগে পাঠিয়ে রাখুন।"
   }
 };
 

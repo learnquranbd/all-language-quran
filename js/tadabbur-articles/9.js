@@ -3471,6 +3471,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:35": {
+    "sections": [
+      {
+        "h": {
+          "en": "Tidings Now, a Day Later",
+          "bn": "খবর এখন, দিনটি পরে"
+        },
+        "p": [
+          {
+            "en": "The verse opens in the middle of a thought. 9:34 closed with a command to give tidings of a painful punishment to those who hoard gold and silver and do not spend them in the way of Allah. Yawma yuhma 'alayha fi nari jahannam: on the Day when it will be heated in the fire of Hell. Ma'arif al-Qur'an calls our verse the detail of that painful punishment. Who the hoarders are, and what two Companions said about it, is told in the reflection on 9:34.",
+            "bn": "আয়াতটি শুরু হয় আগের কথার মাঝখান থেকে। ৯:৩৪ শেষ হয়েছিল এক আদেশে: যারা সোনা-রুপা জমা করে রাখে আর আল্লাহর পথে খরচ করে না, তাদের যন্ত্রণাদায়ক শাস্তির খবর দাও। ইয়াওমা ইউহমা আলাইহা ফী নারি জাহান্নাম: যেদিন তা জাহান্নামের আগুনে উত্তপ্ত করা হবে। মাআরিফুল কুরআনের মতে, সেই যন্ত্রণাদায়ক শাস্তির বিবরণই এ আয়াত। জমাকারী কারা, আর এ নিয়ে দুজন সাহাবি কী বলেছিলেন, তা আছে ৯:৩৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "To what does the Day belong? At-Tabari ties it to the painful punishment: give them tidings of a punishment with which Allah will punish them on a Day when these things are heated. Al-Qurtubi supplies a verb, they will be punished on the Day, and rules out another construction, that the tidings themselves are to be given on that Day, because tidings are not given then. For a reader the news comes now and the Day comes later, with time still in between.",
+            "bn": "'যেদিন' কথাটা কিসের সঙ্গে জোড়া? তাবারী একে জুড়ে দেন যন্ত্রণাদায়ক শাস্তির সঙ্গে: তাদের এমন শাস্তির খবর দাও, যা আল্লাহ তাদের দেবেন সেই দিন, যেদিন এগুলো উত্তপ্ত করা হবে। কুরতুবী একটা ক্রিয়া ধরে নেন: সেদিন তাদের শাস্তি দেওয়া হবে। 'খবরটাই দেওয়া হবে সেদিন', এমন অর্থ তিনি বাদ দেন, কারণ তখন আর খবর দেওয়ার সময় নয়। পাঠকের কাছে খবর আসছে এখন, দিনটি আসবে পরে। মাঝখানে এখনো সময় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Metal Comes Back",
+          "bn": "জমানো ধাতুই ফিরে আসে"
+        },
+        "p": [
+          {
+            "en": "What is heated? The verse says only 'alayha, over it, and then biha, with it. At-Tabari explains the pronoun as the gold and silver they hoarded, al-Baghawi as the treasures, as-Sa'di as their wealth. Al-Qurtubi pauses at the preposition. Arabic says ahmaytu of iron, I heated it, without 'ala; here 'ala is used because heating carries the sense of kindling.",
+            "bn": "উত্তপ্ত করা হবে কী? আয়াত শুধু বলে আলাইহা, তার উপর, তারপর বিহা, তা দিয়ে। তাবারীর ব্যাখ্যায় সর্বনামটি তাদের জমানো সোনা-রুপা, বাগাভীর ব্যাখ্যায় ধনভাণ্ডার, সা'দীর ব্যাখ্যায় তাদের সম্পদ। কুরতুবী থামেন অব্যয়টির কাছে। আরবিতে লোহা গরম করলে বলা হয় আহমাইতু, 'আলা' ছাড়াই। এখানে 'আলা' এসেছে, কারণ উত্তপ্ত করার ভেতরে আগুন জ্বালানোর অর্থ আছে।"
+          },
+          {
+            "en": "Some of the commentaries carry further reports of how this happens. This reflection leaves those with them and keeps to the verse's own few words. Nothing foreign is brought in. Ma'arif al-Qur'an puts it in one line: \"The return of a deed is the deed itself.\" Ibn Kathir recalls a saying, that whoever loves a thing and puts it before obedience to Allah is punished by it. Gathering this wealth was dearer to them than Allah's pleasure, he says, and so the dearest of things became the most harmful.",
+            "bn": "কীভাবে এটা ঘটবে, কোনো কোনো তাফসীরে তার আরও বর্ণনা আছে। এ লেখা সেগুলো সেখানেই রেখে আয়াতের কথাটুকুতে থাকছে, আর সে কথা অল্পই। বাইরে থেকে কিছু আনা হয় না। মাআরিফুল কুরআন এক লাইনে বলে: \"আমলের প্রতিদান আমলটি নিজেই\" (আমাদের অনুবাদ)। ইবন কাসীর একটা প্রচলিত কথা মনে করিয়ে দেন: যে কোনো কিছুকে ভালোবেসে আল্লাহর আনুগত্যের আগে রাখে, তাকে তা দিয়েই শাস্তি দেওয়া হয়। তিনি বলেন, এ সম্পদ জমানো তাদের কাছে আল্লাহর সন্তুষ্টির চেয়েও প্রিয় ছিল। তাই সবচেয়ে প্রিয় জিনিসই হয়ে গেল সবচেয়ে ক্ষতির।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brow, Side, and Turned Back",
+          "bn": "কপাল, পাশ আর ফেরানো পিঠ"
+        },
+        "p": [
+          {
+            "en": "Fa-tukwa biha jibahuhum wa junubuhum wa zuhuruhum: and with it their foreheads, their sides and their backs will be branded. Why these three? The verse gives no reason. In al-Baghawi, Abu Bakr al-Warraq is asked exactly this and answers from an ordinary scene: when the rich owner of a hoard saw a poor man, he drew in his face and knitted his brow, turned his back on him, and swung his side away from him. On his answer, the places named are the ones that did the refusing.",
+            "bn": "ফাতুকওয়া বিহা জিবাহুহুম ওয়া জুনূবুহুম ওয়া যুহূরুহুম: তা দিয়ে দাগ দেওয়া হবে তাদের কপালে, পাশে ও পিঠে। এই তিনটি জায়গা কেন? আয়াত কারণ বলে না। বাগাভীর তাফসীরে আবু বকর আল-ওয়াররাককে ঠিক এই প্রশ্নই করা হয়। তিনি জবাব দেন রোজকার এক দৃশ্য দিয়ে। জমানো ধনের মালিক গরিব কাউকে দেখলে মুখ গোমড়া করত, ভ্রু কুঁচকাত, তার দিকে পিঠ ফেরাত, পাশ ঘুরিয়ে সরে যেত। তাঁর জবাব অনুযায়ী, যে অঙ্গগুলো দিয়ে ফিরিয়ে দেওয়া হয়েছিল, নাম এসেছে সেগুলোরই।"
+          },
+          {
+            "en": "Al-Qurtubi sets down three explanations. The first, in his own voice, turns on disgrace and pain, and is left with him here. The second he quotes from a group of scholars: they sought wealth and standing, they turned their side from the poor man who sat with them, and they leaned their backs on their wealth, trusting in it. The third, from others, follows the poor man's request step by step: a frown at the sight of him, a side turned when he asks, a back when he presses.",
+            "bn": "কুরতুবী তিনটি ব্যাখ্যা দেন। প্রথমটি তাঁর নিজের ভাষায়, অপমান আর কষ্ট নিয়ে। সেটি এখানে তাঁর কাছেই রইল। দ্বিতীয়টি তিনি একদল আলিমের কথা হিসেবে আনেন: তারা চেয়েছিল সম্পদ আর মর্যাদা, গরিব মানুষ পাশে বসলে পাশ ফিরিয়ে নিত, আর সম্পদের উপর ভরসা করে তাতেই পিঠ ঠেকিয়ে রাখত। তৃতীয়টি অন্যদের কথা, আর তা চলে গরিবের চাওয়ার ধাপে ধাপে: তাকে দেখেই ভ্রু কোঁচকানো, সে চাইলে পাশ ফেরানো, আর বারবার চাইলে পিঠ দেখানো।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an offers two possibilities. Either the whole body is meant, or the three are singled out because a miser meets a needy visitor with a wrinkled forehead, turns right or left to avoid him, and at last shows him his back. It adds a \"Perhaps\". At-Tabari, Ibn Kathir and as-Sa'di name the three parts here without asking why. So these stay explanations, each under its own name. The verse leaves the reason unsaid, and it is not settled here.",
+            "bn": "মাআরিফুল কুরআন দুটি সম্ভাবনার কথা বলে। হয় পুরো শরীরই উদ্দেশ্য, নয়তো তিনটি অঙ্গ আলাদা করে এসেছে এ কারণে: কৃপণ লোক অভাবী কেউ এলে কপাল কুঁচকায়, এড়াতে ডানে বা বাঁয়ে ঘোরে, শেষে পিঠ দেখায়। সঙ্গে জুড়ে দেয় একটা 'সম্ভবত'। তাবারী, ইবন কাসীর আর সা'দী এখানে তিন অঙ্গের নাম নেন, কেন তা জিজ্ঞেস করেন না। এগুলো তাই আলিমদের দেওয়া ব্যাখ্যা, যার যার নামে। আয়াত নিজে কারণটা বলেনি, এখানেও তার ফয়সালা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Each Calls a Kanz",
+          "bn": "কানয বলতে কে কী বোঝেন"
+        },
+        "p": [
+          {
+            "en": "The verse uses the root k-n-z twice, kanaztum and taknizun. What counts as such hoarding is disputed, and the reflection on 9:34 sets out the views at-Tabari lists. In brief, the first is wealth on which zakah was due and was not paid. He reports it from Ibn 'Umar, 'Ikrima, as-Suddi and 'Amir. He also reports from Ibn 'Abbas a comment that runs to the last words of our verse: these are the people who do not pay the zakah of their wealth, and wealth whose zakah is paid is no kanz, whether on the ground or inside it.",
+            "bn": "এ আয়াতে ক-ন-য ধাতু এসেছে দুবার: কানাযতুম আর তাকনিযূন। কোন জমানোকে কানয বলা হবে, তা নিয়ে মতভেদ আছে। তাবারীর আনা মতগুলো সাজানো আছে ৯:৩৪ আয়াতের আলোচনায়। সংক্ষেপে, প্রথম মত হলো সেই সম্পদ, যার যাকাত ফরজ হয়েছিল অথচ দেওয়া হয়নি। তিনি এটি বর্ণনা করেন ইবন উমর (রাঃ), ইকরিমা, সুদ্দী ও আমির থেকে। ইবন আব্বাস (রাঃ)-এরও একটি কথা তিনি আনেন, যা আমাদের আয়াতের শেষ শব্দ পর্যন্ত বিস্তৃত: এরা তারাই, যারা সম্পদের যাকাত দেয় না। আর যে সম্পদের যাকাত দেওয়া হয়েছে তা কানয নয়, মাটির উপরে থাক বা ভেতরে।"
+          },
+          {
+            "en": "The second, reported from 'Ali, draws the line at a fixed sum. The third is whatever exceeds its owner's need. At-Tabari introduces it only as what others said; al-Qurtubi says it is related from Abu Dharr, and on our verse calls it a position of his own. Al-Qurtubi also records, unnamed, the view that it is wealth from which the dues that arise have not been met, such as freeing a captive or feeding the hungry. For as-Sa'di it is holding back any spending that is obligatory, zakah included.",
+            "bn": "দ্বিতীয় মতটি আলী (রাঃ) থেকে বর্ণিত। তাতে সীমা টানা হয় একটা নির্দিষ্ট অঙ্কে। তৃতীয় মত, মালিকের প্রয়োজনের বাড়তি সবটাই কানয। তাবারী এটি আনেন শুধু 'অন্যরা বলেছেন' বলে। কুরতুবী বলেন, এটি আবু যার (রাঃ) থেকে বর্ণিত, আর আমাদের আয়াতে একে বলেন তাঁর নিজস্ব মত। কুরতুবী নাম ছাড়া আরেকটি মতও আনেন: যে সম্পদ থেকে সময়ে সময়ে আসা হক আদায় করা হয়নি, যেমন বন্দি মুক্ত করা বা ক্ষুধার্তকে খাওয়ানো। সা'দীর কাছে তা হলো ফরজ যেকোনো খরচ আটকে রাখা, যাকাতও তার মধ্যে।"
+          },
+          {
+            "en": "At-Tabari prefers Ibn 'Umar's view, on which wealth whose zakah is paid is not a forbidden kanz, however much it is. His argument is told in the reflection on 9:34. This reflection reports the views and takes no side. Whether zakah is due from you, on what and how much, is a question for someone qualified who knows your situation. Nothing here is a ruling or financial advice.",
+            "bn": "তাবারী বেছে নেন ইবন উমর (রাঃ)-এর মত। সে মতে যে সম্পদের যাকাত দেওয়া হয়েছে, তা যত বেশিই হোক, নিষিদ্ধ কানয নয়। তাঁর যুক্তি আছে ৯:৩৪ আয়াতের আলোচনায়। এ লেখা মতগুলো শুধু জানাচ্ছে, কোনো পক্ষ নিচ্ছে না। আপনার উপর যাকাত ফরজ কি না, কিসের উপর, কতটা, তা জিজ্ঞেস করুন এমন যোগ্য কাউকে, যিনি আপনার অবস্থা জানেন। এখানকার কোনো কথা ফতোয়া বা আর্থিক পরামর্শ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Road Shown After Judgment",
+          "bn": "ফয়সালার পরে যে পথ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and al-Qurtubi both bring a hadith here from Sahih Muslim (987), reported by Abu Hurayra (RA). It is long; in gist, the Prophet ﷺ spoke of an owner of gold or silver who does not pay what is due on it. He named the same three places as our verse, and said that once judgment is given among the servants the man sees his road, either to Paradise or to the Fire. The hadith goes on to livestock and ends with the words of 99:7 and 99:8.",
+            "bn": "ইবন কাসীর ও কুরতুবী দুজনেই এখানে সহীহ মুসলিমের একটি হাদিস আনেন (৯৮৭), আবু হুরায়রা (রাঃ)-এর বর্ণনা। হাদিসটি দীর্ঘ, তাই শুধু সারকথা দেওয়া হলো। সোনা বা রুপার যে মালিক তার হক আদায় করে না, নবী ﷺ তার কথা বলেছেন। আমাদের আয়াতের তিনটি অঙ্গের নামই সেখানে আছে। তিনি বলেছেন, বান্দাদের মধ্যে ফয়সালা হয়ে গেলে লোকটি তার পথ দেখবে, হয় জান্নাতের দিকে, নয় আগুনের দিকে। এরপর হাদিসটি গবাদি পশুর কথায় যায়, আর শেষ হয় ৯৯:৭ ও ৯৯:৮ আয়াতের কথা দিয়ে।"
+          },
+          {
+            "en": "The fault named there is not owning gold or silver but leaving its due unpaid. And the account does not end in a verdict we could pass on a person: the road may still lead to Paradise. At-Tabari leaves room too. Stating his preferred view, he writes that whoever withheld deserves the threat unless Allah favours him with His pardon. Another hadith that al-Qurtubi recalls here is told in the reflection on 3:180.",
+            "bn": "সেখানে দোষ সোনা-রুপা থাকায় নয়, দোষ তার হক না দেওয়ায়। আর বর্ণনাটি এমন কোনো রায়ে শেষ হয় না, যা আমরা কারও উপর চাপাতে পারি। সেই পথ জান্নাতের দিকেও যেতে পারে। তাবারীও ঠিক এখানে জায়গা খোলা রাখেন। নিজের পছন্দের মত বলতে গিয়ে তিনি লেখেন, যে আটকে রেখেছে সে হুঁশিয়ারির যোগ্য, তবে আল্লাহ যদি অনুগ্রহ করে তাকে ক্ষমা করেন সে কথা আলাদা। কুরতুবী এখানে আরেকটি হাদিস মনে করিয়ে দেন, সেটি বলা আছে ৩:১৮০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hoarded or Sent Ahead",
+          "bn": "জমিয়ে রাখা, না আগে পাঠানো"
+        },
+        "p": [
+          {
+            "en": "Hadha ma kanaztum li-anfusikum: this is what you hoarded for yourselves. At-Tabari, al-Baghawi and al-Qurtubi all supply the unstated words, it will be said to them. Ibn Kathir hears rebuke, reproach and mockery in it, and sets 44:49 beside it. In the last clause, taste what you used to hoard, al-Qurtubi understands the punishment of what you hoarded. At-Tabari adds the motive: you withheld Allah's dues from your wealth and hoarded it to outdo each other and to boast. The man who gathers and counts is met in the reflection on 104:2.",
+            "bn": "হাযা মা কানাযতুম লিআনফুসিকুম: এ-ই তা, যা তোমরা নিজেদের জন্য জমা করেছিলে। তাবারী, বাগাভী ও কুরতুবী তিনজনই না-বলা কথাটুকু জুড়ে দেন: তাদের বলা হবে। ইবন কাসীর এতে শোনেন ধমক, তিরস্কার আর বিদ্রূপ, আর পাশে রাখেন ৪৪:৪৯ আয়াত। শেষ অংশ, স্বাদ নাও যা জমাতে তার, কুরতুবীর কাছে মানে জমানোর শাস্তি। তাবারী উদ্দেশ্যটাও বলেন: তোমরা সম্পদ থেকে আল্লাহর হক আটকে রেখেছিলে, আর জমিয়েছিলে একে অন্যকে ছাড়িয়ে যেতে ও বড়াই করতে। যে লোক জমায় আর গোনে, তার কথা আছে ১০৪:২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "As-Sa'di turns the words toward justice: Allah did not wrong you; you wronged yourselves with this hoard. Li-anfusikum, for yourselves, is a phrase the Qur'an also uses in hope. In 2:110 and again in 73:20, whatever good you send ahead for yourselves you will find with Allah. The pairing with our verse is this reflection's own. Both people save for themselves: one by keeping back what was due, the other by sending good on. The reflection on 2:110 follows the second.",
+            "bn": "সা'দী কথাটাকে নিয়ে যান ইনসাফের দিকে: আল্লাহ তোমাদের উপর জুলুম করেননি, এই জমানো ধন দিয়ে তোমরাই নিজেদের উপর জুলুম করেছ। লিআনফুসিকুম, নিজেদের জন্য, এ কথা কুরআন আশার বেলায়ও বলে। ২:১১০ আয়াতে, আবার ৭৩:২০ আয়াতে, নিজেদের জন্য যে ভালো কাজ তোমরা আগে পাঠাও, তা আল্লাহর কাছে পাবে। আমাদের আয়াতের পাশে এগুলো রাখা এ লেখার নিজের কাজ। দুজনেই সঞ্চয় করে নিজের জন্য। একজন যা দেওয়ার ছিল তা আটকে রেখে, অন্যজন ভালো কিছু আগে পাঠিয়ে। দ্বিতীয় পথের কথা আছে ২:১১০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Ways Wealth Goes Wrong",
+          "bn": "সম্পদ যে দুভাবে বিপথে যায়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes the two verses with a summary. A person goes astray with wealth in one of two ways. He spends it on what is false and brings him only harm, such as sins, desires that do not help him obey Allah, or keeping people from Allah's way. Or he holds it back from what is obligatory. Al-Qurtubi guards the other side. If keeping wealth were forbidden, he says, all of it would have to be given out, and nobody in the community holds that to be binding; he points to the Companions and the wealth they had.",
+            "bn": "দুই আয়াতের শেষে সা'দী একটা সারকথা দেন। সম্পদ নিয়ে মানুষ বিপথে যায় দুভাবের একভাবে। হয় সে তা খরচ করে বাতিল কাজে, যাতে ক্ষতি ছাড়া কিছু নেই: গুনাহ, এমন খায়েশ যা আল্লাহর আনুগত্যে সাহায্য করে না, কিংবা মানুষকে আল্লাহর পথ থেকে ফেরানো। নয়তো ফরজ খরচ থেকে হাত গুটিয়ে রাখে। অন্য দিকটা সামলান কুরতুবী। তিনি বলেন, সম্পদ রাখাই যদি নিষেধ হতো, তবে সবটাই দিয়ে দিতে হতো, অথচ উম্মতের কেউ তা বাধ্যতামূলক বলেন না। তিনি দেখান সাহাবিদের আর তাঁদের সম্পদের দিকে।"
+          },
+          {
+            "en": "What moved Abu Dharr to the view he held? Ibn Kathir thinks it was one hadith, and adds, Allah knows best. Al-Bukhari (6444) records it from Abu Dharr himself. In gist, with Uhud in sight, the Prophet ﷺ told him that he would not like to own its like in gold and have a single dinar of it left after three days, except what he kept for a debt; he would give it out among Allah's servants, to his right, to his left and behind him. Even there, what is owed is set aside first.",
+            "bn": "আবু যার (রাঃ) তাঁর মতে পৌঁছেছিলেন কী থেকে? ইবন কাসীরের ধারণা, একটি হাদিস থেকেই। সঙ্গে তিনি বলেন, আল্লাহই ভালো জানেন। বুখারী (৬৪৪৪) হাদিসটি আবু যার (রাঃ)-এর নিজের মুখেই এনেছেন। সারকথা হলো, উহুদ পাহাড় সামনে রেখে নবী ﷺ তাঁকে বলেছিলেন, উহুদের সমান সোনা তাঁর হোক আর তিনটি দিন পরেও তার একটি দিনার রয়ে যাক, এটা তাঁর পছন্দ নয়, শুধু ঋণ শোধের জন্য রাখা অংশ ছাড়া। তিনি তা আল্লাহর বান্দাদের মধ্যে বিলিয়ে দিতেন ডানে, বাঁয়ে আর পেছনে। সেখানেও দেনার অংশ আলাদা করে রাখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Act Named, Not a People",
+          "bn": "নাম কাজের, কোনো জাতির নয়"
+        },
+        "p": [
+          {
+            "en": "Who is being spoken to? Al-Baghawi notes that some Companions took this verse to be about the People of the Book, while most said it is general, for them and for the Muslims, as told in the reflection on 9:34. At-Tabari's own gloss here has the words said to disbelievers who withheld Allah's dues from their wealth, and under 9:34 he applies the threat also to Muslims who withhold their zakah. However read, it describes an act and those who did it. It licenses nothing against any living person or community: not Jews or Christians, not the wealthy as a class, not a neighbour whose accounts you cannot see.",
+            "bn": "কথাগুলো বলা হচ্ছে কাকে? বাগাভী বলেন, কোনো কোনো সাহাবি আয়াতটিকে আহলে কিতাবের ব্যাপারে ধরেছেন। তবে অধিকাংশের মতে তা সাধারণ, তাদের জন্যও, মুসলিমদের জন্যও। সে আলোচনা আছে ৯:৩৪ আয়াতের লেখায়। তাবারীর নিজের ব্যাখ্যায় এখানে কথাগুলো বলা হচ্ছে সেই কাফিরদের, যারা সম্পদ থেকে আল্লাহর হক আটকে রেখেছিল। আর ৯:৩৪ আয়াতে তিনি হুঁশিয়ারিটা সেই মুসলিমদের বেলায়ও ধরেন, যারা যাকাত দেয় না। যেভাবেই পড়া হোক, আয়াতটি বর্ণনা করে একটা কাজ আর সে কাজ যারা করেছে তাদের। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। ইয়াহুদি বা খ্রিস্টানদের বিরুদ্ধে নয়, ধনীদের গোটা শ্রেণির বিরুদ্ধে নয়, এমন প্রতিবেশীর বিরুদ্ধেও নয় যার হিসাব আপনি দেখতে পান না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Hand That Opens Today",
+          "bn": "যে হাত আজ খোলে"
+        },
+        "p": [
+          {
+            "en": "Someone may read this with years of unpaid dues in mind. The same surah asks, in 9:104, whether they do not know that it is Allah who accepts repentance from His servants and takes their charities. There repentance and giving stand side by side. That what we hold is held in trust, and can still be passed on well, is told in the reflection on 57:7. Begin with what is owed, and let someone qualified help you work out the past. Whoever opens a hand today, even a little, is answering this verse while its Day is still ahead.",
+            "bn": "কেউ হয়তো এ আয়াত পড়ছেন বহু বছরের না-দেওয়া হক মনে নিয়ে। এই সূরাতেই ৯:১০৪ আয়াত জিজ্ঞেস করে, তারা কি জানে না যে আল্লাহই তাঁর বান্দাদের তওবা কবুল করেন আর তাদের দান গ্রহণ করেন? তওবা আর দান সেখানে পাশাপাশি। আমাদের হাতের সম্পদ যে আমানত, আর তা এখনো ভালো পথে এগিয়ে দেওয়া যায়, সে কথা আছে ৫৭:৭ আয়াতের আলোচনায়। শুরু করুন যা পাওনা তা দিয়ে, আর পুরোনো হিসাব মেলাতে যোগ্য কারও সাহায্য নিন। আজ যে মুঠো খোলে, অল্প হলেও, সে এ আয়াতের জবাব দিচ্ছে সেই দিন আসার আগেই।"
+          },
+          {
+            "en": "Al-Warraq's answer leaves a small exercise. The next time someone in need comes near, notice the brow, the shoulder and the back before the wallet. An empty pocket can still meet a person with an open face, and the reflection on 17:28 is about the easy word to say then. Then ask quietly: what have I put away that already belongs, in part, to someone else? Whom have I been avoiding? If I sent one thing ahead for myself today, what would it be?",
+            "bn": "ওয়াররাকের জবাব থেকে ছোট একটা অনুশীলন পাওয়া যায়। এরপর অভাবী কেউ কাছে এলে মানিব্যাগের আগে খেয়াল করুন নিজের ভ্রু, কাঁধ আর পিঠ। পকেট খালি থাকলেও হাসিমুখে মানুষের সামনে দাঁড়ানো যায়। তখন কোন সহজ কথাটা বলা যায়, ১৭:২৮ আয়াতের আলোচনা তা নিয়েই। তারপর চুপচাপ নিজেকে কয়েকটা প্রশ্ন করুন। আমি যা তুলে রেখেছি, তার কোন অংশ আসলে অন্য কারও? কাকে আমি এড়িয়ে চলছি? আজ নিজের জন্য একটা জিনিস আগে পাঠালে, সেটা কী হবে?"
+          }
+        ]
+      }
+    ]
+  },
   "9:36": {
     "sections": [
       {
