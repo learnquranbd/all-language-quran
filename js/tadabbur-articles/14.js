@@ -3619,6 +3619,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "14:42": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Ibrahim's Prayer to Makka",
+          "bn": "ইবরাহীমের দোয়া থেকে মক্কায়"
+        },
+        "p": [
+          {
+            "en": "Wa-la tahsabanna llaha ghafilan 'amma ya'malu az-zalimun, innama yu'akhkhiruhum li-yawmin tashkhasu fihi al-absar: and never think that Allah is unaware of what the wrongdoers do; He only delays them for a Day when eyes will stare. The verse has thirteen Arabic words. Seven forbid a thought, and the remaining six explain the delay that could have given rise to it. In 14:41 Ibrahim (AS) was asking forgiveness for himself, his parents and the believers on the Day the account stands. That Day stays in view, but the people spoken of are now those who do wrong.",
+            "bn": "ওয়া লা তাহসাবান্নাল্লাহা গাফিলান আম্মা ইয়া'মালুয যালিমূন, ইন্নামা ইউআখখিরুহুম লিইয়াওমিন তাশখাসু ফীহিল আবসার: যালিমরা যা করছে, আল্লাহ সে ব্যাপারে বেখবর, এমনটা কখনো মনে করবেন না। তিনি তাদের সময় দিচ্ছেন শুধু সেই দিন পর্যন্ত, যেদিন চোখ স্থির হয়ে যাবে। আরবিতে আয়াতটি ১৩ শব্দের। ৭টি শব্দ একটা ভাবনাকে নিষেধ করে, আর বাকি ৬টি বুঝিয়ে দেয় সেই অবকাশের কথা, যা দেখে ভাবনাটা মাথায় আসতে পারত। ১৪:৪১ আয়াতে ইবরাহীম (আঃ) হিসাবের দিনে নিজের জন্য, মা-বাবার জন্য আর মুমিনদের জন্য ক্ষমা চাইছিলেন। সেই দিনটা এখনো চোখের সামনেই আছে, তবে কথা এবার যালিমদের নিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi still hears Ibrahim (AS) in the background. The verse, he says, consoles the Prophet ﷺ after he had been struck by what the idolaters did and by how they went against the religion of Ibrahim. He draws an instruction from it: be patient as Ibrahim was patient. Then he adds something for the idolaters themselves to be told: the punishment is not delayed because Allah is pleased with their deeds. It is Allah's way, rather, to give the disobedient respite for a time.",
+            "bn": "কুরতুবী এখানেও ইবরাহীম (আঃ)-এর রেশ শুনতে পান। মুশরিকদের কাজকর্ম আর ইবরাহীমের দ্বীনের বিরুদ্ধে তাদের চলা দেখে নবী ﷺ বিস্মিত হয়েছিলেন। কুরতুবী বলেন, এ আয়াত তারপর তাঁকে সান্ত্বনা দেয়। সেখান থেকে তিনি একটা নির্দেশও বের করেন: ইবরাহীম যেমন সবর করেছিলেন, আপনিও তেমনি সবর করুন। এরপর মুশরিকদের জানিয়ে দেওয়ার মতো একটা কথা যোগ করেন: আযাব পিছিয়ে আছে বলে আল্লাহ তাদের কাজে সন্তুষ্ট, তা নয়। বরং নাফরমানদের কিছুকাল অবকাশ দেওয়াই আল্লাহর রীতি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an sets the verse at the head of the surah's last section. The surah had told of prophets and their peoples, of the evil end of those who opposed them, and of Ibrahim (AS), who built the House and whose children were settled around it in peace and plenty. Now, it says, the same people of Makka are urged to take a lesson from what happened to earlier peoples, and are warned of the Day of Resurrection if they do not come to their senses.",
+            "bn": "মাআরিফুল কুরআন আয়াতটিকে দেখে সূরার শেষ অংশের শুরু হিসেবে। সূরায় এর আগে এসেছে নবীদের আর তাঁদের জাতিগুলোর কথা, বিরোধিতাকারীদের মন্দ পরিণতির কথা। এসেছে ইবরাহীম (আঃ)-এর কথাও, যিনি কাবাঘর নির্মাণ করেছিলেন, আর যাঁর সন্তানেরা সেই ঘরের চারপাশে শান্তি ও সচ্ছলতায় বসতি পেয়েছিল। মাআরিফ বলে, এবার সেই মক্কাবাসীদেরই ডাকা হচ্ছে আগের জাতিগুলোর পরিণতি থেকে শিক্ষা নিতে। হুঁশ না ফিরলে কিয়ামতের দিনের জন্য তৈরি থাকতে বলা হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Thought He Never Had",
+          "bn": "যে ভাবনা তাঁর ছিল না"
+        },
+        "p": [
+          {
+            "en": "To whom is la tahsabanna said? At-Tabari and Ibn Kathir both supply the name, O Muhammad, and al-Muyassar writes, O Messenger. At-Tabari keeps that address in the second half as well: your Lord, O Muhammad, only delays these wrongdoers who call you a liar and deny your prophethood. Heard this way, the verse is spoken to the very man they were wronging. Al-Qurtubi and al-Muyassar name its purpose with the same word, tasliya, consolation. The prohibition is there to steady him, not to correct him.",
+            "bn": "লা তাহসাবান্না কথাটা কাকে বলা? তাবারী আর ইবন কাসীর দুজনেই সম্বোধনটা খুলে লেখেন: হে মুহাম্মাদ। মুয়াসসার লেখে: হে রাসূল। তাবারী আয়াতের পরের অংশেও এই সম্বোধন ধরে রাখেন: হে মুহাম্মাদ, এই যে যালিমরা আপনাকে মিথ্যাবাদী বলছে, আপনার নবুয়ত অস্বীকার করছে, আপনার রব তাদের কেবল সময় দিচ্ছেন। এভাবে শুনলে কথাটা বলা হচ্ছে ঠিক তাঁকেই, যাঁর উপর তারা যুলম করছিল। কুরতুবী আর মুয়াসসার আয়াতের উদ্দেশ্য বোঝান একই শব্দে: তাসলিয়া, সান্ত্বনা। নিষেধটা এসেছে তাঁর মন শক্ত রাখতে, তাঁকে শুধরে দিতে নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an begins elsewhere. The address, it says, is obviously to every person whom his own negligence and Shaytan have tricked into believing such a thing. If the Prophet ﷺ himself is the one addressed, the purpose is still to let the negligent among his community hear it and be warned, because there is no possibility that he would ever think Allah unaware of, or indifferent to, what is happening. It should be said just as plainly here: these words do not report a thought of his. He never held it.",
+            "bn": "মাআরিফুল কুরআন শুরু করে অন্য জায়গা থেকে। তার মতে, সম্বোধনটা স্পষ্টতই এমন প্রত্যেক মানুষের প্রতি, যাকে নিজের গাফিলতি আর শয়তান মিলে এ রকম একটা কথা বিশ্বাস করিয়ে ফেলেছে। আর যদি নবী ﷺ-কেই সম্বোধন করা হয়ে থাকে, তবু উদ্দেশ্য একটিই: উম্মতের গাফেল লোকেরা যেন শোনে আর সাবধান হয়। কারণ যা ঘটছে আল্লাহ তা জানেন না বা তাতে তাঁর কিছু আসে যায় না, নবী ﷺ এমন ভাববেন, তার কোনো সম্ভাবনাই নেই। এখানেও কথাটা ততটাই সোজাসুজি বলা দরকার: আয়াত তাঁর মনের কোনো ভাবনার খবর দিচ্ছে না। এমন ভাবনা তাঁর কখনো ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Sentence, Two Hearers",
+          "bn": "এক বাক্য, দুই শ্রোতা"
+        },
+        "p": [
+          {
+            "en": "Two of the commentaries read here carry the same short saying. At-Tabari brings it with a chain, through Ja'far ibn Burqan from Maymun ibn Mihran, and al-Qurtubi gives it from Maymun without one. Of this verse Maymun said: it is a threat to the wrongdoer and a comfort to the wronged, wa'idun li-z-zalim wa-ta'ziyatun li-l-mazlum. It is his own explanation, not a hadith of the Prophet ﷺ. It tells no story and adds no detail. It only points out that a single sentence is being heard by two people.",
+            "bn": "এখানে পড়া তাফসীরগুলোর মধ্যে দুটিতে একই ছোট্ট একটা উক্তি আছে। তাবারী সেটি আনেন সনদসহ, জা'ফর ইবন বুরকানের মাধ্যমে মাইমূন ইবন মিহরান থেকে। কুরতুবী আনেন মাইমূনের নামেই, তবে সনদ ছাড়া। আয়াতটি সম্পর্কে মাইমূন বলেছিলেন: এ হলো যালিমের জন্য হুমকি আর মাযলুমের জন্য সান্ত্বনা, ওয়াঈদুন লিযযালিম ওয়া তা'যিয়াতুন লিলমাযলূম। কথাটা তাঁর নিজের ব্যাখ্যা, নবী ﷺ-এর হাদীস নয়। এতে কোনো ঘটনা নেই, বাড়তি কোনো তথ্যও নেই। শুধু এটুকু ধরিয়ে দেয় যে একটি বাক্য একসঙ্গে দুজন মানুষ শুনছে।"
+          },
+          {
+            "en": "Others say much the same in their own words. Al-Baghawi puts the wronged first: the verse is to console the wronged and to threaten the wrongdoer. As-Sa'di calls it a severe threat to the wrongdoers and a consolation for the wronged. Ma'arif al-Qur'an widens the circle of those comforted to the Prophet ﷺ and the oppressed of the world. The verse then releases its threat, it says, against all oppressors, so that they do not grow carefree because Allah has given them respite.",
+            "bn": "অন্যরাও প্রায় একই কথা বলেন নিজের নিজের ভাষায়। বাগাভী মাযলুমকে আগে আনেন: আয়াতটি মাযলুমকে সান্ত্বনা দিতে আর যালিমকে ভয় দেখাতে। সা'দীর কথায়, এ হলো যালিমদের জন্য কঠিন হুমকি আর মাযলুমদের জন্য সান্ত্বনা। মাআরিফুল কুরআন সান্ত্বনার পরিধিটা বড় করে: তা নবী ﷺ-এর জন্য, আর দুনিয়ার সব নিপীড়িত মানুষের জন্যও। তারপর হুমকিটা যায় সব নিপীড়কের দিকে, যাতে আল্লাহ অবকাশ দিয়েছেন বলে তারা নিশ্চিন্ত হয়ে না পড়ে।"
+          },
+          {
+            "en": "How can the same words do both? The sentence promises the wronged no date and describes to the wrongdoer no particular penalty. It states a fact: Allah is not unaware. To someone whose complaint was never believed, that fact says that what happened was seen. To someone relying on nobody having noticed, it says exactly the same thing. Nothing in the wording has to change for comfort to become threat. What changes is where the hearer stands, and each hearer may learn something about himself from the way it lands.",
+            "bn": "একই কথা দুই কাজ করে কীভাবে? বাক্যটি মাযলুমকে কোনো তারিখ দেয় না, যালিমকেও নির্দিষ্ট কোনো শাস্তির বিবরণ শোনায় না। একটা সত্য জানায় শুধু: আল্লাহ বেখবর নন। যার অভিযোগ কেউ বিশ্বাস করেনি, তাকে এ সত্য বলে, যা ঘটেছে তা দেখা হয়েছে। আর যে ভরসা করে আছে কেউ টের পায়নি, তাকেও হুবহু এই কথাই বলে। সান্ত্বনা থেকে হুমকি হতে একটা শব্দও বদলাতে হয় না। বদলায় শুধু শ্রোতার দাঁড়ানোর জায়গা। কথাটা কার মনে কীভাবে বাজল, তা থেকে প্রত্যেকে নিজের সম্পর্কেও কিছু জেনে নিতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never Unaware, Never Neglectful",
+          "bn": "বেখবর নন, উদাসীনও নন"
+        },
+        "p": [
+          {
+            "en": "The word denied of Allah is ghafil. Al-Baghawi defines the noun: ghafla is something that keeps a person from grasping the reality of matters. At-Tabari glosses ghafil here as sahi, inattentive, and then says what is true instead. Allah knows them and knows their deeds. He keeps count of those deeds against them, to repay them at the time in which, by His prior knowledge, He is to repay them. On this explanation the delay is itself something known. Its end was settled in His knowledge, even when nobody on earth could see it coming.",
+            "bn": "আল্লাহর ব্যাপারে যে শব্দটা নাকচ করা হচ্ছে তা হলো গাফিল। বাগাভী এর মূল বিশেষ্যটির সংজ্ঞা দেন: গাফলাত এমন কিছু, যা মানুষকে বিষয়ের আসল রূপ ধরতে দেয় না। তাবারী এখানে গাফিলের অর্থ করেন সাহী, অমনোযোগী। তারপর বলেন আসল কথাটা কী। আল্লাহ তাদের জানেন, তাদের কাজও জানেন। তিনি সেসব কাজ তাদের বিরুদ্ধে গুনে রাখছেন, যাতে তাঁর জ্ঞানে আগে থেকেই ঠিক হয়ে থাকা সময়ে তার বদলা দেন। এ ব্যাখ্যায় দেরিটাও আল্লাহর জানা জিনিস। পৃথিবীর কেউ যখন শেষটা দেখতে পাচ্ছিল না, তখনও তাঁর জ্ঞানে তা স্থির ছিল।"
+          },
+          {
+            "en": "Ibn Kathir shows that the forbidden thought has two layers. Do not suppose, he explains, because He has given them respite and put off their term, that He is ghafil of them, or that He is neglecting them and will not punish them for what they do. The first would be not knowing. The second would be knowing and letting it go. He answers both with the picture of a tally: rather, He keeps account of it against them and counts it out in full.",
+            "bn": "ইবন কাসীর দেখান, নিষিদ্ধ ভাবনাটার দুটি স্তর আছে। তাঁর ব্যাখ্যা এ রকম: আল্লাহ তাদের অবকাশ দিয়েছেন, মেয়াদ পিছিয়ে দিয়েছেন, তাই বলে ভাববেন না যে তিনি তাদের ব্যাপারে গাফিল। এ-ও ভাববেন না যে তিনি তাদের এমনিই ছেড়ে রেখেছেন, কাজের কোনো শাস্তি দেবেন না। প্রথমটা হতো না জানা। দ্বিতীয়টা হতো জেনেও ছেড়ে দেওয়া। দুটোরই জবাব তিনি দেন হিসাবের ছবি দিয়ে: বরং আল্লাহ তাদের বিরুদ্ধে সব হিসাব রাখছেন, একে একে পুরোটা গুনে রাখছেন।"
+          },
+          {
+            "en": "Al-Baghawi's definition speaks of a human being, and that is worth staying with. People miss things. We sleep, we forget, we are told half a story, and a wrong done in a closed room may never reach anyone who could put it right. It is easy to carry that experience upward and imagine that what escaped us escaped Him. The verse stops the thought at its first step. It does not say that Allah will find out in the end. It says that He is not unaware now, while the wrong is being done.",
+            "bn": "বাগাভীর সংজ্ঞায় কথাটা মানুষকে নিয়ে, আর এখানে একটু থামা দরকার। মানুষের চোখ এড়িয়ে যায় অনেক কিছু। আমরা ঘুমাই, ভুলে যাই, অর্ধেক কাহিনি শুনি। বন্ধ ঘরের ভেতরে হওয়া অন্যায়ের খবর হয়তো এমন কারও কাছে পৌঁছায়ই না, যে তার প্রতিকার করতে পারত। নিজেদের এই অভিজ্ঞতা আল্লাহর উপর চাপিয়ে দেওয়া সহজ: আমাদের চোখ এড়িয়েছে যা, তা বুঝি তাঁরও চোখ এড়িয়েছে। আয়াত ভাবনাটাকে গোড়াতেই থামিয়ে দেয়। বলে না যে আল্লাহ একদিন জেনে যাবেন। বলে, অন্যায়টা যখন হচ্ছে, তখনই তিনি বেখবর নন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Wrong Is Meant Here?",
+          "bn": "এখানে কার যুলমের কথা?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari names them by where they stood: these idolaters of your people, he has the verse say to the Prophet ﷺ, who call you a liar and reject your prophethood. Al-Qurtubi reads the pronoun of yu'akhkhiruhum the same way, the idolaters of Makka, whose punishment He puts off. Al-Muyassar lists the deeds: denying him and the other messengers, harming the believers, and other sins besides. These readings tie the verse to the people who first opposed him.",
+            "bn": "তাবারী তাদের চিনিয়ে দেন তাদের অবস্থান দিয়ে। তাঁর ব্যাখ্যায় নবী ﷺ-কে বলা হচ্ছে, এরা আপনার কওমের মুশরিক, যারা আপনাকে মিথ্যাবাদী বলে আর আপনার নবুয়ত মানে না। ইউআখখিরুহুম শব্দের 'তাদের' বলতে কুরতুবীও বোঝেন মক্কার মুশরিকদের, যাদের আযাব আল্লাহ পিছিয়ে দিচ্ছেন। মুয়াসসার কাজগুলোর তালিকা দেয়: তাঁকে আর অন্য রাসূলদের অস্বীকার করা, মুমিনদের কষ্ট দেওয়া, সেই সঙ্গে আরও গুনাহ। এসব ব্যাখ্যা আয়াতটিকে জুড়ে দেয় সেই লোকদের সঙ্গে, যারা প্রথম তাঁর বিরোধিতা করেছিল।"
+          },
+          {
+            "en": "As-Sa'di opens the word out. Zulm here, he says, covers the wrong between a servant and his Lord and the wrong he does to Allah's servants. Ma'arif al-Qur'an, though it places the passage among the people of Makka, also speaks of all oppressors. Both readings are left standing. The verse itself says only az-zalimun, those who do wrong, and names no town. On as-Sa'di's reading, a wage held back or a good name damaged in conversation would come under its second kind. Those examples are ours; he gives the category.",
+            "bn": "সা'দী শব্দটাকে ছড়িয়ে দেন। তাঁর মতে, এখানে যুলমের মধ্যে পড়ে বান্দা আর তার রবের মধ্যকার যুলম, আবার আল্লাহর বান্দাদের উপর করা যুলমও। মাআরিফুল কুরআন অংশটিকে মক্কাবাসীদের প্রসঙ্গে রাখলেও সব নিপীড়কের কথাই বলে। দুই ব্যাখ্যাই এখানে নিজ নিজ জায়গায় থাকল। আয়াত নিজে শুধু বলে আয-যালিমূন, যারা যুলম করে। কোনো শহরের নাম নেয় না। সা'দীর ব্যাখ্যা ধরলে কারও মজুরি আটকে রাখা, কিংবা কথায় কথায় কারও সুনাম নষ্ট করা পড়বে দ্বিতীয় ধরনের মধ্যে। উদাহরণগুলো আমাদের, তিনি দিয়েছেন শুধু শ্রেণিটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Time Given Is Not Approval",
+          "bn": "সময় পাওয়া মানে সম্মতি নয়"
+        },
+        "p": [
+          {
+            "en": "Innama yu'akhkhiruhum: He only delays them. At-Tabari says what is delayed: their punishment, and the sending down of torment on them, until the Day of Resurrection. As-Sa'di describes how the delay looks from outside. Allah gives them respite, pours out provision for them, and leaves them to move about the lands safe and at ease. Nothing in this, he says, shows that their condition is good.",
+            "bn": "ইন্নামা ইউআখখিরুহুম: তিনি তাদের কেবল সময় দিচ্ছেন। কী পিছিয়ে দেওয়া হচ্ছে, তাবারী তা বলে দেন: তাদের শাস্তি, তাদের উপর আযাব নামানো, কিয়ামতের দিন পর্যন্ত। বাইরে থেকে এই অবকাশ কেমন দেখায়, তার বর্ণনা দেন সা'দী। আল্লাহ তাদের সময় দেন, অঢেল রিযিক দেন, নিরাপদে নিশ্চিন্তে দেশে দেশে ঘুরে বেড়াতে দেন। তিনি বলেন, এর কোনোটাই প্রমাণ করে না যে তাদের অবস্থা ভালো।"
+          },
+          {
+            "en": "What is the respite for? As-Sa'di says Allah gives the wrongdoer time so that he increases in sin, until, when He seizes him, He does not let him escape, and he recites 11:102 on the painful, severe seizure of towns that do wrong. Ma'arif al-Qur'an says that Allah gives them respite in His mercy and wisdom. The two explanations are set side by side here without weighing them. The reflection on 3:178 deals with the first at length.",
+            "bn": "এই অবকাশ কিসের জন্য? সা'দী বলেন, আল্লাহ যালিমকে সময় দেন যাতে তার গুনাহ বাড়ে। শেষে যখন পাকড়াও করেন, তখন আর পালাতে দেন না। এরপর তিনি তিলাওয়াত করেন ১১:১০২, যেখানে আছে যালিম জনপদের উপর বেদনাদায়ক, কঠিন পাকড়াওয়ের কথা। মাআরিফুল কুরআন বলে, আল্লাহ তাদের অবকাশ দেন তাঁর রহমত আর হিকমত থেকে। দুটি ব্যাখ্যা এখানে পাশাপাশি রাখা হলো, কোনোটাকে ওজন করা হলো না। প্রথমটি নিয়ে বিস্তারিত কথা আছে ৩:১৭৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse, and none gives an occasion for its revelation. As-Sa'di's words about no escape are close to a hadith in al-Bukhari, number 4686, which says that Allah gives the wrongdoer respite and does not release him once He takes him. That hadith ends with 11:102, not with this verse. Its full wording is in the reflection on 11:20.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটি এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি। নাযিল হওয়ার কোনো উপলক্ষও কেউ উল্লেখ করেনি। পালাতে না দেওয়ার যে কথা সা'দী বলেছেন, তা বুখারীর একটি হাদীসের কাছাকাছি, নম্বর ৪৬৮৬। তাতে আছে, আল্লাহ যালিমকে অবকাশ দেন, আর একবার ধরলে তাকে ছাড়েন না। সেই হাদীস শেষ হয়েছে ১১:১০২ আয়াত দিয়ে, এ আয়াত দিয়ে নয়। পুরো ভাষ্যটি আছে ১১:২০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eyes Lifted and Held Open",
+          "bn": "উপরে তোলা, খোলা চোখ"
+        },
+        "p": [
+          {
+            "en": "Li-yawmin tashkhasu fihi al-absar: for a Day when eyes will stare. Al-Qurtubi gives al-Farra's gloss, that they do not close, from the terror of what they see that Day, and then explains the usage: when a gaze does this, it rises and strains upward. Al-Baghawi has both senses, first that the eyes do not close, then, under the words it is said, that they rise and leave their places. Al-Muyassar joins them: their eyes rise and do not shut. As-Sa'di says they do not blink.",
+            "bn": "লিইয়াওমিন তাশখাসু ফীহিল আবসার: সেই দিন পর্যন্ত, যেদিন চোখ স্থির হয়ে যাবে। কুরতুবী ফাররার ব্যাখ্যা আনেন: সেদিন যা দেখবে তার আতঙ্কে চোখ বন্ধ হবে না। তারপর শব্দটার ব্যবহার বুঝিয়ে দেন: দৃষ্টির বেলায় এ কথা বললে বোঝায়, তা উপরে উঠে গেছে, টান টান হয়ে আছে। বাগাভীর কাছে দুটি অর্থই আছে। প্রথমে বলেন চোখ বন্ধ হবে না, তারপর 'বলা হয়' বলে আনেন, চোখ উপরে উঠে নিজের জায়গা থেকে সরে যাবে। মুয়াসসার দুটোকে এক করে: তাদের চোখ উপরে উঠবে, আর বুজবে না। সা'দী বলেন, পলক পড়বে না।"
+          },
+          {
+            "en": "Whose eyes? The verse says only al-absar, the eyes. At-Tabari says the eyes of creation, and al-Qurtubi relays from Ibn 'Abbas (RA) that the eyes of all creatures will be fixed on the air that Day in their intense bewilderment. Qatada, in at-Tabari, says by Allah, their eyes stared, and al-Muyassar too has their eyes. The difference is left as it is. The reflection on 75:7 follows that dazzled sight further, and the rest of the scene belongs to 14:43.",
+            "bn": "কার চোখ? আয়াত শুধু বলে আল-আবসার, চোখগুলো। তাবারী বলেন, সৃষ্টির চোখ। কুরতুবী ইবন আব্বাস (রাঃ) থেকে আনেন, সেদিন প্রচণ্ড দিশেহারা অবস্থায় সব সৃষ্টির চোখ শূন্যের দিকে স্থির হয়ে থাকবে। তাবারীর বর্ণনায় কাতাদা আল্লাহর কসম খেয়ে বলেন, তাদের চোখ স্থির হয়ে গেছে। মুয়াসসারও বলে তাদের চোখ। পার্থক্যটা যেমন আছে তেমনই রাখা হলো। ধাঁধিয়ে যাওয়া সেই দৃষ্টির কথা আরও আছে ৭৫:৭ আয়াতের আলোচনায়, আর দৃশ্যের বাকি অংশ ১৪:৪৩ আয়াতের।"
+          },
+          {
+            "en": "One observation here is our own; the commentaries read here do not make it. In 21:97, too, eyes are staring, the eyes of those who disbelieved, and they cry out that they had been in ghafla of this, then add: rather, we were wrongdoers. Two more roots of 14:42 return there, that of ghafil in ghafla and that of az-zalimun in zalimin. The heedlessness that must never be supposed of Allah is what those people say of themselves. The reflection on 21:97 takes up their confession.",
+            "bn": "এখানে একটা পর্যবেক্ষণ আমাদের নিজেদের, এখানে পড়া তাফসীরগুলো এ কথা বলে না। ২১:৯৭ আয়াতেও চোখ স্থির হয়ে আছে, যারা কুফরি করেছিল তাদের চোখ। তারা আর্তনাদ করে বলে, এ ব্যাপারে তারা গাফলাতে ছিল। তারপর যোগ করে: বরং আমরা যালিমই ছিলাম। ১৪:৪২ আয়াতের আরও দুটি ধাতু সেখানে ফিরে আসে: গাফিলের ধাতু গাফলাত শব্দে, আর আয-যালিমূনের ধাতু যালিমীন শব্দে। যে গাফলাতের কথা আল্লাহ সম্পর্কে কখনো ভাবাই যাবে না, ওই লোকেরা নিজেদের সম্পর্কে সেটাই বলে। তাদের সেই স্বীকারোক্তি নিয়ে কথা আছে ২১:৯৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While the Delay Still Runs",
+          "bn": "অবকাশ ফুরানোর আগে"
+        },
+        "p": [
+          {
+            "en": "This must be said plainly. The verse describes wrongdoers, their respite and the Day they are kept for, and it licenses nothing against any living person or community. No one may point at a neighbour's comfort and call it the delay, or at someone's ruin and call it the seizure. As-Sa'di says that ease does not prove a person's state is good. He does not say it proves the opposite, and neither does the verse.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যালিমদের কথা, তাদের পাওয়া অবকাশের কথা আর যে দিনের জন্য তাদের রেখে দেওয়া হচ্ছে তার কথা বলে। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। প্রতিবেশীর আরাম দেখিয়ে কেউ বলতে পারে না, এ সেই অবকাশ। কারও সর্বনাশ দেখিয়েও বলতে পারে না, এ সেই পাকড়াও। সা'দী বলেছেন, আরামে থাকা ভালো অবস্থার প্রমাণ নয়। উল্টোটার প্রমাণ, এ কথা তিনি বলেননি, আয়াতও বলে না।"
+          },
+          {
+            "en": "To the wronged, the verse gives what Maymun called comfort: the wrong is known, and it is counted. None of these commentaries turns that into a reason to stay silent or to give up a right. To the wrongdoer, the threat is spoken while there is still time. In 14:44 people beg on that Day for a little more of it. Whoever hears this verse today can return what was taken, ask pardon of the person who was hurt, and turn back to Allah.",
+            "bn": "মাযলুমকে আয়াতটি দেয় সেই জিনিস, মাইমূন যাকে বলেছিলেন সান্ত্বনা: অন্যায়টা জানা আছে, আর তা গোনা হচ্ছে। এই তাফসীরগুলোর কোনোটিই একে চুপ করে থাকার বা নিজের হক ছেড়ে দেওয়ার কারণ বানায়নি। আর যালিমকে হুমকিটা শোনানো হচ্ছে সময় থাকতেই। ১৪:৪৪ আয়াতে মানুষ সেদিন আর একটু সময়ের জন্য মিনতি করবে। আজ যে এ আয়াত শুনছে, সে এখনো পারে যা নিয়েছিল তা ফিরিয়ে দিতে, যাকে কষ্ট দিয়েছিল তার কাছে মাফ চাইতে, আর তওবা করে আল্লাহর দিকে ফিরতে।"
+          }
+        ]
+      }
+    ]
+  },
   "14:44": {
     "sections": [
       {

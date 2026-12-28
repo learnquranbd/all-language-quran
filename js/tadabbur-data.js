@@ -68743,6 +68743,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take the hardship to the only One who can lift it, use the help He sends through people, and do not fear that anyone can turn back the good He intends for you.",
     "lessonBn": "কষ্ট নিয়ে তাঁর কাছেই যান, যিনি ছাড়া কেউ তা সরাতে পারে না। মানুষের হাত দিয়ে তিনি যে সাহায্য পাঠান তা কাজে লাগান, আর ভয় পাবেন না যে তাঁর চাওয়া কল্যাণ কেউ ফিরিয়ে দেবে।"
+  },
+  "14:42": {
+    "reflectionEn": "Someone does wrong, and nothing happens. Days pass, business goes on, the person who was hurt lies awake, and a quiet thought forms: perhaps nobody saw. This verse forbids that thought. Never think that Allah is unaware of what the wrongdoers do; He only delays them, for a Day when eyes will stare in terror. The same words reach two people. To the wronged they say: it was seen, and it is counted. To the wrongdoer they say: the quiet you are enjoying is time, not approval. I have stood in both places. So before I ask when others will be called to account, let me ask what in my own life I treat as unseen, only because nothing has happened yet.",
+    "reflectionBn": "কেউ অন্যায় করল, অথচ কিছুই হলো না। দিন যায়, কাজকারবার চলে, আর যার উপর অন্যায় হয়েছে সে রাত জেগে থাকে। তখন মনের ভেতর চুপচাপ একটা ভাবনা দানা বাঁধে: কেউ হয়তো দেখেনি। এ আয়াত সেই ভাবনাটাই নিষেধ করে। যালিমরা যা করছে, আল্লাহ সে ব্যাপারে বেখবর, এমনটা কখনো ভাববেন না। তিনি তাদের শুধু সময় দিচ্ছেন সেই দিন পর্যন্ত, যেদিন আতঙ্কে চোখ স্থির হয়ে যাবে। একই কথা পৌঁছায় দুজনের কানে। মাযলুমকে বলে: সব দেখা হয়েছে, সব গোনা হচ্ছে। যালিমকে বলে: যে নীরবতায় তুমি আরামে আছ, তা কেবল সময়, সম্মতি নয়। আমি নিজে দুই জায়গাতেই দাঁড়িয়েছি। তাই অন্যদের হিসাব কবে হবে, সে প্রশ্নের আগে নিজেকে জিজ্ঞেস করি: এখনো কিছু ঘটেনি বলেই নিজের জীবনের কোন কাজটাকে আমি অদেখা ধরে নিয়েছি?",
+    "pointsEn": [
+      "When have I taken the quiet that followed a wrong I did as a sign that it did not matter?",
+      "When I was hurt and nobody believed me, what did I begin to think about Allah, and how does this verse answer it?",
+      "Do I judge how people stand with Allah by how comfortable or how troubled their lives look to me?",
+      "Whose right am I still holding on to: money, an apology, or a good name I damaged?",
+      "If the time I have now is a delay, what do I want to put right before it ends?"
+    ],
+    "pointsBn": [
+      "নিজের কোনো অন্যায়ের পর কিছু ঘটেনি দেখে আমি কবে ধরে নিয়েছি যে ব্যাপারটা তেমন কিছু নয়?",
+      "আমি যখন কষ্ট পেয়েছি আর কেউ আমার কথা বিশ্বাস করেনি, তখন আল্লাহ সম্পর্কে মনে কী ভাবনা এসেছিল? এ আয়াত তার কী জবাব দেয়?",
+      "কার জীবন কত আরামের বা কত কষ্টের দেখাচ্ছে, তা দিয়ে কি আমি আল্লাহর কাছে তার অবস্থান মেপে ফেলি?",
+      "কার হক এখনো আমার কাছে আটকে আছে: টাকা, একটা ক্ষমা চাওয়া, নাকি আমার কথায় নষ্ট হওয়া কারও সুনাম?",
+      "আজ হাতে যে সময়টা আছে, তা যদি একটা অবকাশই হয়, তবে ফুরানোর আগে আমি কোন জিনিসটা ঠিক করে নিতে চাই?"
+    ],
+    "lessonEn": "Do not mistake delay for approval: Allah knows every wrong, so if you were hurt, take heart, and if you did the hurting, put it right while you have time.",
+    "lessonBn": "দেরি দেখে সম্মতি ভেবে বসবেন না। প্রতিটি অন্যায় আল্লাহ জানেন। আপনি মাযলুম হলে মনে সাহস রাখুন, আর অন্যায় আপনার হাতে হয়ে থাকলে সময় থাকতেই তা শুধরে নিন।"
   }
 };
 
