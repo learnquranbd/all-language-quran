@@ -6027,6 +6027,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "39:68": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Horn Between Two Scenes",
+          "bn": "দুই দৃশ্যের মাঝে শিঙ্গা"
+        },
+        "p": [
+          {
+            "en": "Wa-nufikha fi-s-sur: and the Horn is blown. The verse stands between two scenes these reflections have already visited. In 39:67 the whole earth is His grip and the heavens are folded in His right hand; in 39:69 the earth shines and the record is set in place. Al-Qurtubi gives this verse its position in that order: it makes clear what comes after the gripping of the earth and the folding of the heaven, and that is the blowing in the Horn.",
+            "bn": "ওয়া নুফিখা ফিস সূর: আর শিঙ্গায় ফুঁ দেওয়া হবে। আয়াতটি দাঁড়িয়ে আছে এমন দুই দৃশ্যের মাঝে, যেগুলো নিয়ে আগেই লেখা হয়েছে। ৩৯:৬৭ আয়াতে গোটা পৃথিবী তাঁর মুঠোয়, আসমানগুলো তাঁর ডান হাতে গুটানো। ৩৯:৬৯ আয়াতে পৃথিবী আলোকিত হয়, আমলনামা রাখা হয়। এই ধারায় আয়াতটির জায়গা কোথায়, কুরতুবী তা দেখিয়ে দেন। পৃথিবী মুঠোয় নেওয়া আর আসমান গুটিয়ে ফেলার পর কী হবে, এ আয়াত তা-ই খুলে বলে। সেটা হলো শিঙ্গায় ফুঁ।"
+          },
+          {
+            "en": "As-Sa'di links it to what came before in another way. Having made people fear His greatness, he writes, Allah made them fear the states of the Day of Resurrection, and stirred hope in them along with dread. That pairing is a guide for reading. The verse names two blowings, what each one does, and one exception. It gives no date, and no sign from which to work one out, and this article looks for neither.",
+            "bn": "আগের কথার সঙ্গে সা'দী আয়াতটিকে জোড়েন আরেকভাবে। তিনি লেখেন, আল্লাহ মানুষকে নিজের মহত্ত্বের ভয় দেখানোর পর কিয়ামতের দিনের অবস্থার ভয় দেখালেন, আর ভয়ের সঙ্গে আশাও জাগালেন। আয়াতটি পড়ার পথ এতেই মেলে। এখানে আছে দুটি ফুঁ, কোন ফুঁতে কী হবে, আর একটিমাত্র ব্যতিক্রম। কোনো তারিখ নেই, হিসাব কষে তারিখ বের করার মতো কোনো আলামতও নেই। এ লেখাও সেসব খুঁজতে যায় না।"
+          },
+          {
+            "en": "The verb is passive and names no blower. At-Tabari, al-Qurtubi and as-Sa'di name Israfil (AS); al-Muyassar says the angel. At-Tabari glosses the Sur as al-qarn, the horn. As-Sa'di calls it a tremendous horn whose greatness no one knows but its Creator and those He has informed. Al-Qurtubi relays a view that Jibril (AS) is with Israfil, resting it on reports in Ibn Majah (4273) and Abu Dawud (3999). Neither collector states a grading there, so they are only mentioned.",
+            "bn": "ক্রিয়াটি কর্মবাচ্যে, কে ফুঁ দেবেন তা বলা নেই। তাবারী, কুরতুবী ও সা'দী ইসরাফীল (আঃ)-এর নাম নেন, মুয়াসসার বলে শুধু ফেরেশতা। তাবারীর ভাষায় সূর মানে কার্‌ন, শিং। সা'দী বলেন, এ এক বিশাল শিঙ্গা। তা কত বড়, সে কথা জানেন কেবল তার স্রষ্টা, আর তিনি যাদের জানিয়েছেন তারা। কুরতুবী একটি মত উদ্ধৃত করেন যে ইসরাফীলের সঙ্গে জিবরীল (আঃ)-ও থাকবেন। এর ভিত্তি ইবন মাজাহ (৪২৭৩) ও আবু দাউদের (৩৯৯৯) দুটি বর্ণনা। সেখানে দুই সংকলকের কেউই কোনো মান উল্লেখ করেননি, তাই এখানে শুধু নামটুকু নেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fainting, Death, or Both",
+          "bn": "জ্ঞান হারানো, মৃত্যু, নাকি দুটোই"
+        },
+        "p": [
+          {
+            "en": "Fa-sa'iqa man fi-s-samawati wa-man fi-l-ard. At-Tabari explains sa'iqa with one word, mata, died, and reports the same from as-Suddi. Al-Baghawi says they died of terror; al-Muyassar and Ibn Kathir also read it as death. As-Sa'di leaves the word open: they fainted or died, according to the two views. Ma'arif al-Qur'an joins them. All will first fall unconscious and then die, it says, and the spirits of those already dead will become unconscious.",
+            "bn": "ফাসা'ইকা মান ফিস সামাওয়াতি ওয়া মান ফিল আর্‌দ। তাবারী সা'ইকার অর্থ করেন এক শব্দে: মাতা, মারা গেল। সুদ্দী থেকেও তিনি একই কথা আনেন। বাগাভী বলেন, তারা আতঙ্কে মারা যায়। মুয়াসসার ও ইবন কাসীরও মৃত্যু অর্থেই পড়েন। সা'দী শব্দটা খোলা রাখেন: দুই মত অনুযায়ী তারা বেহুঁশ হলো, অথবা মারা গেল। মাআরিফুল কুরআন দুটোকে মিলিয়ে দেয়। প্রথমে সবাই জ্ঞান হারাবে, তারপর মারা যাবে, আর যারা আগেই মারা গেছে তাদের রূহ বেহুঁশ হয়ে পড়বে।"
+          },
+          {
+            "en": "Al-Qurtubi relays from al-Qushayri that the strike may be a loss of reason or may be death, and that what will in fact happen waits on a truthful report. He then cites a narration in Muslim (2373) in which the Prophet ﷺ says he will be the first to come round. Coming round, al-Qurtubi remarks, is from a faint, not from death; and he adds, Allah knows best. The same word is weighed under 7:143, where Musa (AS) fell at the mountain.",
+            "bn": "কুরতুবী কুশায়রী থেকে আনেন: এই আঘাত জ্ঞান হারানো হতে পারে, মৃত্যুও হতে পারে। আসলে কী ঘটবে, তা নির্ভর করে সত্য কোনো খবরের উপর। এরপর তিনি মুসলিমের একটি বর্ণনা (২৩৭৩) আনেন, যেখানে নবী ﷺ বলেন, সবার আগে তাঁরই হুঁশ ফিরবে। কুরতুবীর মন্তব্য, হুঁশ ফেরে বেহুঁশ অবস্থা থেকে, মৃত্যু থেকে নয়। শেষে তিনি জুড়ে দেন, আল্লাহই ভালো জানেন। একই শব্দ নিয়ে আলোচনা আছে ৭:১৪৩ আয়াতের লেখায়, যেখানে মূসা (আঃ) পাহাড়ের কাছে লুটিয়ে পড়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Blast, Two Numbers",
+          "bn": "একই ফুঁ, দুই গণনা"
+        },
+        "p": [
+          {
+            "en": "The verse itself names two blowings, joined by thumma, then. Does another come before them? Al-Qurtubi is firm: they are only two; creation dies in the first and lives in the second. As-Sa'di counts the same way, and calls the first both the blast of striking down and the blast of terror. Al-Muyassar calls the raising a second blowing, and al-Baghawi calls the death blast the first. At-Tabari calls it the first here as well, though on 36:53 he numbers the raising the third.",
+            "bn": "আয়াত নিজে দুটি ফুঁয়ের কথা বলে, মাঝখানে সুম্মা, তারপর। এ দুটির আগে কি আরও একটি আছে? কুরতুবীর কথা স্পষ্ট: ফুঁ কেবল দুটি। প্রথমটিতে সৃষ্টি মারা যায়, দ্বিতীয়টিতে জীবিত হয়। সা'দীর গণনাও তা-ই। প্রথমটিকে তিনি একই সঙ্গে লুটিয়ে পড়ার ফুঁ আর আতঙ্কের ফুঁ বলেন। মুয়াসসার জীবিত হওয়ার ফুঁকে বলে দ্বিতীয় ফুঁ। আর বাগাভী মৃত্যুর ফুঁকে বলেন প্রথম। তাবারীও এখানে সেটিকে প্রথম বলেন, তবে ৩৬:৫৩ আয়াতে জীবিত হওয়ার ফুঁকে তিনি গণনা করেন তৃতীয় হিসেবে।"
+          },
+          {
+            "en": "Ibn Kathir numbers them differently. The blowing that opens this verse is the second, he says, and the blowing that raises is the third; before both he places the terror of 27:87. The arguments are set out under that verse, and the count returns under 36:49, 36:51, 36:53 and 69:13. This article takes no side. The commentaries read here agree that creation is struck down at the opening sound here and raised at the other. 'Ikrima, in at-Tabari, says it without a number: the first belongs to this world, and the last to the Hereafter.",
+            "bn": "ইবন কাসীরের গণনা আলাদা। তিনি বলেন, এ আয়াতের শুরুতে যে ফুঁ, সেটি দ্বিতীয়, আর যে ফুঁতে সবাই জীবিত হবে সেটি তৃতীয়। এ দুটির আগে তিনি রাখেন ২৭:৮৭ আয়াতের আতঙ্কের ফুঁ। দুই পক্ষের যুক্তি ওই আয়াতের লেখায় আছে, আর গণনার কথা ফিরে আসে ৩৬:৪৯, ৩৬:৫১, ৩৬:৫৩ ও ৬৯:১৩ আয়াতে। এ লেখা কোনো পক্ষ নেয় না। এখানকার এক আওয়াজে সৃষ্টি লুটিয়ে পড়বে, আরেকটিতে উঠে দাঁড়াবে, তাতে এখানে পড়া তাফসীরগুলো একমত। তাবারীতে ইকরিমা কথাটা বলেন সংখ্যা ছাড়াই: প্রথমটি দুনিয়ার, শেষেরটি আখিরাতের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names Offered for the Spared",
+          "bn": "কারা রেহাই পাবে, কে কী বলেছেন"
+        },
+        "p": [
+          {
+            "en": "Illa man sha'a Allah: except whom Allah wills. The verse gives no names; its early readers offered several. As-Suddi, in at-Tabari, says Jibril, Mika'il, Israfil and the angel of death. Ma'arif al-Qur'an gives the same four from narrations, adds that some include the bearers of the Throne, and explains that the blast does not kill them but they too die later. Ibn Kathir likewise says the souls of those who remain are then taken, the angel of death last.",
+            "bn": "ইল্লা মান শাআল্লাহ: তবে আল্লাহ যাকে চান সে ছাড়া। আয়াত কারও নাম বলে না, প্রথম যুগের পাঠকেরা বলেছেন কয়েকটি। তাবারীতে সুদ্দী বলেন, জিবরীল, মীকাঈল, ইসরাফীল ও মালাকুল মাউত। মাআরিফুল কুরআন বর্ণনার সূত্রে একই চারজনের কথা আনে, আর জানায়, কোনো কোনো বর্ণনায় আরশ বহনকারীরাও আছেন। এর ব্যাখ্যায় বলে, ফুঁতে তাঁদের মৃত্যু হবে না, তবে পরে তাঁরাও মারা যাবেন। ইবন কাসীরও বলেন, বাকিদের রূহ এরপর নেওয়া হবে, সবার শেষে মালাকুল মাউতের।"
+          },
+          {
+            "en": "Others say the martyrs. At-Tabari has it here from Sa'id ibn Jubayr, whose picture of them is given under 27:87, as is ad-Dahhak's list of keepers, which al-Qurtubi repeats on this verse. As-Sa'di says those Allah kept firm, such as the martyrs or some of them, and others. Al-Qurtubi also relays, with no name attached, that the exception means those who had already died before the first blast. And he brings al-Qushayri's remark on applying it to Musa (AS) and the martyrs: they have died, yet they are alive with Allah.",
+            "bn": "অন্যেরা বলেন শহীদদের কথা। তাবারী এখানে এ মত আনেন সাঈদ ইবন জুবায়র থেকে। তিনি শহীদদের যে ছবি আঁকেন তা আছে ২৭:৮৭ আয়াতের লেখায়। দাহহাক যে প্রহরীদের নাম নেন, তা-ও সেখানেই আছে, আর কুরতুবী এ আয়াতেও তা আনেন। সা'দী বলেন, আল্লাহ যাদের অবিচল রেখেছেন তারা, যেমন শহীদেরা বা তাঁদের কেউ কেউ, এবং তাঁরা ছাড়া অন্যেরাও। কারও নাম না নিয়ে কুরতুবী আরেকটি মতও আনেন: ব্যতিক্রম বলতে তারা, যারা প্রথম ফুঁয়ের আগেই মারা গেছে। ব্যতিক্রমটি মূসা (আঃ) ও শহীদদের বেলায় ধরলে কী দাঁড়ায়, সে বিষয়ে তিনি কুশায়রীর কথাও আনেন: তাঁরা মারা গেছেন, তবু আল্লাহর কাছে জীবিত।"
+          },
+          {
+            "en": "At-Tabari records a view that divides the answer. For the terror, the spared are the martyrs; for the striking down, they are Jibril, the angel of death and the bearers of the Throne. This is the one he prefers, tying it to the long report of the Horn mentioned below, and he gives his reason. The strike here is death. The martyrs, though alive with Allah, had tasted death before it, and the dead are not given another death at that moment. The exception must then be from those the blast would otherwise have struck.",
+            "bn": "তাবারী এমন একটি মতও আনেন, যা উত্তরটাকে দুই ভাগ করে। আতঙ্কের বেলায় রেহাই পাবেন শহীদেরা, আর লুটিয়ে পড়ার বেলায় জিবরীল, মালাকুল মাউত ও আরশ বহনকারীরা। তাবারীর পছন্দ এটিই। মতটিকে তিনি জোড়েন শিঙ্গার সেই দীর্ঘ বর্ণনার সঙ্গে, যার কথা নিচে আসছে, আর কারণও বলেন। এখানে আঘাত মানে মৃত্যু। শহীদেরা আল্লাহর কাছে জীবিত হলেও মৃত্যুর স্বাদ আগেই পেয়েছেন, আর যে মারা গেছে তাকে তখন নতুন করে মৃত্যু দেওয়া হয় না। কাজেই ব্যতিক্রম হবে তাদের মধ্য থেকেই, যারা নইলে ওই ফুঁতে মারা যেত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Qatada Stopped",
+          "bn": "কাতাদা যেখানে থেমেছেন"
+        },
+        "p": [
+          {
+            "en": "Al-Hasan reads the phrase in another way. In al-Baghawi he says it means Allah alone; in al-Qurtubi, that He is the One, the Subduer, who leaves no one in heaven or earth without a taste of death. Qatada, having passed on al-Hasan's words in at-Tabari, says: Allah has made an exception, and Allah knows best what His exception came to. Al-Qurtubi has it shorter still: Allah knows best whom He excepted.",
+            "bn": "হাসান কথাটা পড়েন অন্যভাবে। বাগাভীতে তিনি বলেন, এর অর্থ একমাত্র আল্লাহ। কুরতুবীতে তাঁর কথা: তিনিই আল্লাহ, এক, পরাক্রমশালী, আসমান ও যমীনের কাউকেই তিনি মৃত্যুর স্বাদ না দিয়ে ছাড়েন না। তাবারীতে হাসানের কথা পৌঁছে দিয়ে কাতাদা নিজে বলেন: আল্লাহ একটা ব্যতিক্রম রেখেছেন, আর সেই ব্যতিক্রম কোথায় গিয়ে দাঁড়িয়েছে তা আল্লাহই ভালো জানেন। কুরতুবীতে কথাটা আরও ছোট: কাকে তিনি বাদ রেখেছেন, আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "Reports raised to the Prophet ﷺ are also brought here to name the spared: one from Anas (RA) on the angels, in at-Tabari and al-Qurtubi; the long report of the Horn from Abu Hurayra (RA), in at-Tabari; and one on the martyrs, also from him, which Ibn Kathir takes from Abu Ya'la. None was confirmed on a hadith collection's own page for this article, so only their topics are given and nothing rests on them. The narration that follows was confirmed, and it leaves the question open.",
+            "bn": "কারা রেহাই পাবে, তা বলতে নবী ﷺ পর্যন্ত পৌঁছানো কিছু বর্ণনাও এখানে আনা হয়। ফেরেশতাদের নিয়ে একটি আনাস (রাঃ) থেকে, তাবারী ও কুরতুবীতে। শিঙ্গার দীর্ঘ বর্ণনাটি আবু হুরায়রা (রাঃ) থেকে, তাবারীতে। শহীদদের নিয়ে আরেকটিও তাঁর থেকেই, যা ইবন কাসীর নেন আবু ইয়া'লা থেকে। এ লেখার জন্য হাদীসগ্রন্থের নিজস্ব পাতায় এগুলোর কোনোটি মিলিয়ে দেখা যায়নি। তাই শুধু বিষয়টুকু বলা হলো, এগুলোর উপর কোনো কথা দাঁড় করানো হয়নি। এরপর যে বর্ণনা আসছে তা মিলিয়ে দেখা হয়েছে, আর সেটি প্রশ্নটা খোলাই রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Musa at the Throne's Support",
+          "bn": "আরশের খুঁটি ধরে মূসা (আঃ)"
+        },
+        "p": [
+          {
+            "en": "One hadith is told around this very verse, and al-Qurtubi and at-Tabari both bring it here. At-Tirmidhi records it (3245) from Abu Hurayra (RA) and grades it hasan sahih. It begins with a quarrel in the market of Madinah: a Jew swears by the One who chose Musa, a man of the Ansar strikes him, and the Prophet ﷺ recites this verse in answer. Al-Bukhari's fuller account (3414) is told under 17:55. There the struck man speaks of his covenant of protection, and the Prophet's ﷺ anger shows when he hears what was done. Nothing in it licenses harm to a Jewish neighbour or to anyone else.",
+            "bn": "একটি হাদীস ঠিক এই আয়াতকে ঘিরেই, আর কুরতুবী ও তাবারী দুজনেই এখানে তার বর্ণনা আনেন। তিরমিযী এটি আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেছেন (৩২৪৫), মান বলেছেন হাসান সহীহ। শুরুতে মদীনার বাজারে একটা ঝগড়া। এক ইহুদি কসম করে সেই সত্তার, যিনি মূসাকে বেছে নিয়েছেন। আনসারদের একজন তাকে আঘাত করে। জবাবে নবী ﷺ এই আয়াত তিলাওয়াত করেন। ঝগড়াটির আরও বিস্তারিত বর্ণনা বুখারীতে (৩৪১৪), তা বলা আছে ১৭:৫৫ আয়াতের লেখায়। সেখানে মার খাওয়া লোকটি নিজের নিরাপত্তা-চুক্তির কথা বলে, আর কী ঘটেছে তা শুনে নবী ﷺ-এর চেহারায় রাগ ফুটে ওঠে। কোনো ইহুদি প্রতিবেশী বা অন্য কারও ক্ষতি করার কোনো অনুমতি এখানে নেই।"
+          },
+          {
+            "en": "After the recitation he goes straight on, in at-Tirmidhi's wording: \"So I shall be the first to raise his head and there will be Musa holding on to one of the supports of the Throne. So I will not know if he raised his head before me, or if he was one of those whom Allah made the exception for.\" The one who recited the exception leaves open whether Musa (AS) was in it. The reflection on 27:87 stays with that I will not know, in al-Bukhari's wording. The hadith closes with a word on Yunus ibn Matta (AS); al-Bukhari's version of it is quoted under 17:55.",
+            "bn": "তিলাওয়াতের পর কথা চলতে থাকে, তিরমিযীর বর্ণনায় এভাবে: \"তখন আমিই হব প্রথম, যে মাথা তুলবে। দেখব, মূসা আরশের খুঁটিগুলোর একটি ধরে আছেন। আমি জানব না, তিনি কি আমার আগে মাথা তুলেছেন, নাকি তিনি তাদের একজন, আল্লাহ যাদের বাদ রেখেছেন।\" (আমাদের অনুবাদ) ব্যতিক্রমের কথাটা যিনি তিলাওয়াত করলেন, মূসা (আঃ) তার মধ্যে ছিলেন কি না, তা তিনিই খোলা রাখলেন। বুখারীর বর্ণনায় আসা এই 'আমি জানব না' নিয়ে কথা আছে ২৭:৮৭ আয়াতের লেখায়। হাদীসটি শেষ হয় ইউনুস ইবন মাত্তা (আঃ)-কে নিয়ে একটি কথায়। বুখারীতে সে কথা যেভাবে এসেছে, তা উদ্ধৃত আছে ১৭:৫৫ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Gap Left Without a Unit",
+          "bn": "যে ব্যবধানের একক বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "Thumma, then, leaves a space between the two sounds. Ibn Kathir, at-Tabari and al-Baghawi bring here Abu Hurayra's (RA) report of forty between the blasts, in which he is asked whether days, months or years and declines each time. Its wording is quoted under 78:18. Qatada, in at-Tabari, relays that the Companions asked no further and were told no more, though they held it, as their own opinion, to be forty years. The opinion is labelled as an opinion.",
+            "bn": "সুম্মা, তারপর: শব্দটা দুই আওয়াজের মাঝে একটা ফাঁক রেখে দেয়। ইবন কাসীর, তাবারী ও বাগাভী এখানে আনেন আবু হুরায়রা (রাঃ)-এর সেই বর্ণনা, দুই ফুঁয়ের মাঝে চল্লিশ। তাঁকে জিজ্ঞেস করা হয় দিন, মাস, নাকি বছর, আর প্রতিবার তিনি বলতে অস্বীকার করেন। কথাগুলো উদ্ধৃত আছে ৭৮:১৮ আয়াতের লেখায়। তাবারীতে কাতাদা জানান, সাহাবীরা এর বেশি জিজ্ঞেস করেননি, তাঁদের এর বেশি বলাও হয়নি। তবে নিজেদের মত হিসেবে তাঁরা চল্লিশ বছর মনে করতেন। মতকে মত বলেই জানানো হয়েছে।"
+          },
+          {
+            "en": "Ibn Kathir also brings the narration of 'Abdullah ibn 'Amr (RA) in Muslim (2940), parts of which are quoted under 27:87 and 7:57. Two things in it belong here. In Arabic, its second blowing is told in this verse's own closing words, fa-idha hum qiyamun yanzurun. And it opens with a man saying that 'Abdullah gives a time for the Hour, which he denies: he had only said that they would see a grave matter after a while.",
+            "bn": "ইবন কাসীর মুসলিমে থাকা আবদুল্লাহ ইবন আমর (রাঃ)-এর বর্ণনাটিও (২৯৪০) আনেন, যার কিছু অংশ উদ্ধৃত আছে ২৭:৮৭ ও ৭:৫৭ আয়াতের লেখায়। তার দুটি কথা এখানে প্রাসঙ্গিক। আরবিতে দ্বিতীয় ফুঁয়ের কথা সেখানে বলা হয়েছে এ আয়াতেরই শেষ শব্দগুলোয়: ফাইযা হুম কিয়ামুন ইয়ানযুরূন। আর বর্ণনার শুরুতে একজন বলে, আবদুল্লাহ নাকি কিয়ামতের সময় বলে দেন। তিনি তা অস্বীকার করেন। তিনি শুধু বলেছিলেন, কিছুকাল পর তারা একটা গুরুতর ব্যাপার দেখবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "On Their Feet, Eyes Open",
+          "bn": "উঠে দাঁড়ানো, খোলা চোখ"
+        },
+        "p": [
+          {
+            "en": "Fa-idha hum qiyamun yanzurun: and at once they are standing, looking on. At-Tabari says these are the ones struck by the earlier blowing and all others who had died before it, risen from their graves and their places in the earth, alive in the form they had before death. Ibn Kathir recalls that they had been bones and dust. Beside this he sets 79:13 and 79:14, 17:52 and 30:25, where a single cry or call is enough.",
+            "bn": "ফাইযা হুম কিয়ামুন ইয়ানযুরূন: আর তখনই তারা দাঁড়িয়ে তাকিয়ে আছে। তাবারী বলেন, এরা আগের ফুঁতে লুটিয়ে পড়া মানুষ, আর তারও আগে যারা মারা গিয়েছিল তারা সবাই। মৃত্যুর আগে যেমন ছিল ঠিক তেমন চেহারায় জীবিত হয়ে তারা কবর থেকে, মাটির যার যার জায়গা থেকে উঠে দাঁড়িয়েছে। ইবন কাসীর মনে করিয়ে দেন, এরা ছিল হাড় আর ধুলা। পাশে তিনি রাখেন ৭৯:১৩ ও ৭৯:১৪, ১৭:৫২ এবং ৩০:২৫ আয়াত, যেখানে একটি আওয়াজ বা একটি ডাকই যথেষ্ট।"
+          },
+          {
+            "en": "What are they looking for? At-Tabari says Allah's command concerning them, and al-Baghawi that they are waiting for it. Al-Muyassar and as-Sa'di say they look to see what Allah will do with them, and as-Sa'di adds that their eyes are fixed. For Ibn Kathir they look at the terrors of the Day. Al-Qurtubi lists the choices: what they will be ordered, the raising they had been promised, or looking in the sense of waiting. What they say on waking is told in 36:52, and what comes into view in 39:69.",
+            "bn": "তারা কিসের দিকে তাকিয়ে? তাবারী বলেন, তাদের ব্যাপারে আল্লাহর আদেশের দিকে। বাগাভী বলেন, তারা সেই আদেশের অপেক্ষায়। মুয়াসসার ও সা'দী বলেন, আল্লাহ তাদের সঙ্গে কী করবেন, তা-ই তারা দেখছে। সা'দী যোগ করেন, তাদের চোখ স্থির হয়ে আছে। ইবন কাসীরের মতে তারা দেখছে সেদিনের ভয়াবহতা। কুরতুবী কয়েকটি অর্থ পাশাপাশি রাখেন: তাদের কী আদেশ দেওয়া হবে, যে পুনরুত্থানের কথা দেওয়া হয়েছিল তা, অথবা তাকানো মানে অপেক্ষা করা। উঠে তারা কী বলবে, তা আছে ৩৬:৫২ আয়াতে। আর চোখের সামনে কী আসবে, তা বলে ৩৯:৬৯ আয়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ready Without Knowing When",
+          "bn": "কবে, তা না জেনেও প্রস্তুত"
+        },
+        "p": [
+          {
+            "en": "The verse leaves two questions unanswered, who is spared and when it will be, and it settles one thing: people will stand. The work lies in the settled part. A debt can be returned today, a prayer offered in its time, a quarrel ended while both people can still speak. None of this needs a date for the Horn, and no guess about the date does any of it for us.",
+            "bn": "আয়াতটি দুটি প্রশ্নের উত্তর দেয় না: কারা রেহাই পাবে, আর কবে এসব হবে। একটা কথা সে নিশ্চিত করে দেয়: মানুষ উঠে দাঁড়াবে। আমাদের কাজ ওই নিশ্চিত কথাটা নিয়ে। ঋণ আজই শোধ করা যায়, নামায সময়মতো পড়া যায়, দুজনেরই মুখে কথা থাকতে ঝগড়া মিটিয়ে নেওয়া যায়। এর কোনোটার জন্য শিঙ্গার তারিখ জানতে হয় না। আর তারিখ নিয়ে আন্দাজ করলে এর একটা কাজও আপনাআপনি হয়ে যায় না।"
+          },
+          {
+            "en": "The unanswered part has its own adab. The Prophet ﷺ said of Musa (AS), I will not know, and Qatada handed the exception back to the One who made it. To say Allah knows best about the unseen is to walk behind them. The next verse opens with light and closes with a promise that no one will be wronged. So the first sound may be feared and the second hoped for in the same heart, and both can become deeds before either is heard.",
+            "bn": "যে প্রশ্নের উত্তর নেই, তারও আদব আছে। মূসা (আঃ)-এর ব্যাপারে নবী ﷺ বলেছেন, আমি জানব না। আর কাতাদা ব্যতিক্রমের কথাটা ফিরিয়ে দিয়েছেন তাঁরই কাছে, যিনি তা রেখেছেন। গায়েবের ব্যাপারে আল্লাহই ভালো জানেন বলা মানে তাঁদের পথেই হাঁটা। পরের আয়াত শুরু হয় আলো দিয়ে, শেষ হয় এই কথা দিয়ে যে কারও উপর যুলম করা হবে না। তাই একই অন্তরে প্রথম আওয়াজের ভয় আর দ্বিতীয় আওয়াজের আশা দুটোই থাকতে পারে। আর কোনোটা শোনার আগেই দুটোকে আমলে বদলে নেওয়া যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "39:69": {
     "sections": [
       {

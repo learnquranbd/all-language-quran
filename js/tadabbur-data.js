@@ -70303,6 +70303,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give for Allah's pleasure with a settled heart, whether you have much or little, because a gift that stands on that ground does not fail.",
     "lessonBn": "সামর্থ্য বেশি হোক বা কম, থিতু মন নিয়ে আল্লাহর সন্তুষ্টির জন্য দান করুন। সে জমিতে দাঁড়ানো দান বিফলে যায় না।"
+  },
+  "39:68": {
+    "reflectionEn": "One sound, and whoever is in the heavens and on the earth falls. Another sound, and they are on their feet, looking. Between the two the verse leaves a small opening: except whom Allah wills. It does not say who they are, and it does not say when any of this will be. What it does say is enough. Every voice that seemed loud to me will go quiet, every plan will stop half-finished, and the One who wills will still be there. Then I will be standing too, eyes open, with nothing left to arrange. I cannot choose the moment of either sound. I can choose what I am busy with today, and whether my heart can rest with what He has not told me.",
+    "reflectionBn": "একটা আওয়াজ, আর আসমান ও যমীনের সবাই লুটিয়ে পড়ে। আরেকটা আওয়াজ, আর সবাই উঠে দাঁড়িয়ে তাকিয়ে আছে। দুটোর মাঝখানে আয়াত ছোট্ট একটু ফাঁক রেখে দেয়: তবে আল্লাহ যাকে চান সে ছাড়া। তারা কারা, আয়াত বলে না। এসব কবে হবে, তা-ও বলে না। যেটুকু বলে, সেটুকুই যথেষ্ট। যেসব গলা আমার কাছে এত জোরালো মনে হতো, সব চুপ হয়ে যাবে। সব পরিকল্পনা আধখানা পড়ে থাকবে। থাকবেন শুধু তিনি, যাঁর ইচ্ছায় সব হয়। তারপর আমিও দাঁড়িয়ে থাকব খোলা চোখে, তখন আর কিছু গুছিয়ে নেওয়ার থাকবে না। কোন আওয়াজ কখন আসবে, তা আমার হাতে নেই। আজ আমি কী নিয়ে ব্যস্ত থাকব, সেটা আমার হাতে। আর তিনি যা জানাননি, তা তাঁর হাতে ছেড়ে দিয়ে মন শান্ত রাখাও।",
+    "pointsEn": [
+      "If everything stopped in the middle of what I am doing this week, what would I be glad to be found doing, and what would I be ashamed of?",
+      "Whose voice or power feels so great to me now that I forget it too will fall silent at one sound?",
+      "Do I spend more time asking when the Hour will come than getting ready to stand before Allah?",
+      "When I do not know something about the unseen, can I say Allah knows best and be at peace, or do I need to fill the gap?",
+      "What have I left half-finished with another person that I would want settled before I am standing and looking on?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে আমি যা করছি তার মাঝখানেই যদি সব থেমে যেত, কোন কাজে ধরা পড়লে আমি খুশি হতাম, আর কোন কাজে লজ্জা পেতাম?",
+      "কার গলা বা কার ক্ষমতা এখন আমার কাছে এত বড় মনে হয় যে ভুলে যাই, একটা আওয়াজে সে-ও চুপ হয়ে যাবে?",
+      "আল্লাহর সামনে দাঁড়ানোর প্রস্তুতির চেয়ে কিয়ামত কবে হবে, সেই প্রশ্নেই কি আমার বেশি সময় যায়?",
+      "গায়েবের কোনো কথা জানা না থাকলে আমি কি শান্ত মনে বলতে পারি, আল্লাহই ভালো জানেন? নাকি ফাঁকটা কিছু একটা দিয়ে ভরতেই হয়?",
+      "কার সঙ্গে কোন ব্যাপারটা আধখানা ফেলে রেখেছি, যা সেদিন উঠে দাঁড়ানোর আগেই মিটিয়ে ফেলতে চাই?"
+    ],
+    "lessonEn": "One sound will strike down everyone except whom Allah wills, and another will raise them: leave to Him what He has not told us, and prepare today for that standing.",
+    "lessonBn": "এক আওয়াজে আল্লাহ যাকে চান সে ছাড়া সবাই লুটিয়ে পড়বে, আরেক আওয়াজে উঠে দাঁড়াবে: তিনি যা জানাননি তা তাঁর উপর ছেড়ে দিন, আর সেই দাঁড়ানোর প্রস্তুতি আজই নিন।"
   }
 };
 
