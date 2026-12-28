@@ -903,6 +903,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "35:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "Dust for the Father, for Us",
+          "bn": "আদম থেকে আমাদের মাটি"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu khalaqakum min turabin: and Allah created you from dust. The verse before, 35:10, told anyone who wants honour where all honour lies; now people hear what they were made from. At-Tabari explains how the word you fits listeners who were never dust themselves: Allah created their father Adam (AS) from dust, and so made the creating of their father a creating of them.",
+            "bn": "ওয়াল্লাহু খালাকাকুম মিন তুরাব: আল্লাহ তোমাদের সৃষ্টি করেছেন মাটি থেকে। আগের আয়াত ৩৫:১০ সম্মানের খোঁজে থাকা মানুষকে জানিয়েছিল, সব সম্মান কার কাছে। এ আয়াত মানুষকে জানায়, সে কী থেকে তৈরি। শ্রোতারা তো নিজেরা কখনো মাটি ছিল না, তাহলে ‘তোমাদের’ কেন? তাবারী বুঝিয়ে দেন: আল্লাহ তাদের পিতা আদম (আঃ)-কে মাটি থেকে সৃষ্টি করেছেন, আর পিতার সেই সৃষ্টিকেই সন্তানদেরও সৃষ্টি বানিয়েছেন।"
+          },
+          {
+            "en": "Thumma min nutfatin: then from a drop. Qatada, in at-Tabari, divides the two words between father and children: the dust is Adam (AS), the drop is his offspring. As-Sa'di hears movement in the line, people carried through stages, from dust to a drop and what comes after it. The later stages are gone through in the reflection on 22:5.",
+            "bn": "সুম্মা মিন নুতফাহ: তারপর এক ফোঁটা থেকে। তাবারীর বর্ণনায় কাতাদা শব্দ দুটি পিতা আর সন্তানদের মধ্যে ভাগ করে দেন: মাটি হলেন আদম (আঃ), ফোঁটা তাঁর বংশধর। সা'দী এ কথায় চলার গতি শোনেন: মানুষ ধাপে ধাপে এগোয়, মাটি থেকে ফোঁটায়, তারপর আরও সামনে। পরের ধাপগুলোর নাম আছে ২২:৫ আয়াতে, সেখানকার আলোচনায় সেগুলো একে একে এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Then He Paired You",
+          "bn": "তারপর তিনি জোড়া মেলালেন"
+        },
+        "p": [
+          {
+            "en": "Thumma ja'alakum azwajan: then He made you pairs. Qatada says He married some of you to others, and al-Baghawi hears simply males and females. Ibn Kathir keeps both senses and adds a reason: it was a kindness and a mercy from Him that He gave you spouses of your own kind, so that you may find rest in them. Al-Qurtubi adds that by this pairing life in this world goes on until its span runs out.",
+            "bn": "সুম্মা জাআলাকুম আযওয়াজা: তারপর তিনি তোমাদের জোড়া জোড়া করেছেন। কাতাদা বলেন, তোমাদের একজনকে আরেকজনের সঙ্গে বিয়েতে জুড়ে দিয়েছেন। বাগাভী সহজ অর্থটি নেন: নর আর নারী। ইবন কাসীর দুটি অর্থই রাখেন, সঙ্গে কারণটাও বলেন: নিজেদেরই জাতি থেকে সঙ্গী দেওয়া তাঁর দয়া ও রহমত, যাতে তোমরা তাদের কাছে প্রশান্তি পাও। কুরতুবী যোগ করেন, এই জোড়ার মধ্য দিয়েই মেয়াদ ফুরানো পর্যন্ত দুনিয়ার জীবন চলতে থাকে।"
+          },
+          {
+            "en": "As-Sa'di takes the marriage here to mean children and descendants. Marriage is a means to them, he says, yet it goes together with Allah's decree and knowledge. The you of this clause is mankind, so a reader who has never married, or whose marriage has brought no child, is not being measured by it. The reflection on 42:50 shows why no one may be blamed for a home without children.",
+            "bn": "সা'দীর মতে, এখানে বিয়ে বলতে সন্তান ও বংশধর বোঝানো হয়েছে। বিয়ে তার উপায়, তবে তা আল্লাহর ফয়সালা ও জ্ঞানের সঙ্গেই বাঁধা। এখানে ‘তোমরা’ মানে মানবজাতি। তাই যাঁর বিয়ে হয়নি, কিংবা বিয়ের পরও সন্তান আসেনি, এ কথা দিয়ে তাঁকে মাপা হচ্ছে না। ঘরে সন্তান না এলে কাউকে কেন দোষ দেওয়া চলে না, ৪২:৫০ আয়াতের আলোচনায় তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What She Carries, He Knows",
+          "bn": "যা সে বয়, তিনি জানেন"
+        },
+        "p": [
+          {
+            "en": "Wa-ma tahmilu min untha wa-la tada'u illa bi-'ilmih: and no female carries, and none gives birth, except with His knowledge. At-Tabari makes it exact: no female among you carries anything, not even a drop, without His knowing that she carries it, that she delivers it, and what it is, male or female. Al-Qurtubi ties the clause to the pairs just named: their marrying and their children are with Allah's knowledge, and nothing falls outside His arranging. Ibn Kathir sets 6:59 and 13:8 beside it. The reflection on 13:8 gathers what the early commentators said there, and 41:47 has this clause again, beside the knowledge of the Hour.",
+            "bn": "ওয়ামা তাহমিলু মিন উনসা ওয়ালা তাদাউ ইল্লা বিইলমিহ: তাঁর জ্ঞান ছাড়া কোনো নারী গর্ভ ধারণ করে না, প্রসবও করে না। তাবারী কথাটা খুঁটিয়ে বলেন। তোমাদের কোনো নারী যা-ই বহন করুক, হোক তা কেবল এক ফোঁটা, আল্লাহ জানেন সে তা বহন করছে, জানেন তার প্রসবের কথা, জানেন তা ছেলে না মেয়ে। কুরতুবী কথাটিকে জুড়ে দেন আগের জোড়ার সঙ্গে: তাদের বিয়ে, তাদের সন্তান, সবই আল্লাহর জানা, কিছুই তাঁর ব্যবস্থাপনার বাইরে নয়। ইবন কাসীর এর পাশে রাখেন ৬:৫৯ ও ১৩:৮। প্রথম যুগের তাফসীরকারেরা সেখানে কী বলেছেন, তা আছে ১৩:৮ আয়াতের আলোচনায়। আর এই বাক্যটি আবার এসেছে ৪১:৪৭ আয়াতে, কিয়ামতের জ্ঞানের পাশে।"
+          },
+          {
+            "en": "For some readers this line touches a grief: a child carried and not born alive, a child who lived an hour, a longing still unanswered. The verse does not explain these. It says that nothing about that carrying or that birth went unseen. When a daughter of the Prophet ﷺ sent word that her child was dying, he answered her with words that the reflection on 13:8 quotes from Sahih al-Bukhari (1284). The same narration, which is general and not tied to this verse, tells how the child was then brought to him, and he wept, and called those tears mercy.",
+            "bn": "কোনো কোনো পাঠকের জন্য এ কথা এক শোকের জায়গা ছুঁয়ে যায়: গর্ভের যে সন্তান জীবিত জন্মায়নি, যে সন্তান এক ঘণ্টা বেঁচেছিল, কিংবা যে চাওয়া আজও পূরণ হয়নি। আয়াত এর কোনোটির ব্যাখ্যা দেয় না। আয়াত বলে, সেই গর্ভ বা সেই জন্মের কিছুই অদেখা থাকেনি। নবী ﷺ-এর এক কন্যা খবর পাঠিয়েছিলেন, তাঁর সন্তান মৃত্যুর মুখে। জবাবে তিনি যা বলে পাঠিয়েছিলেন, ১৩:৮ আয়াতের আলোচনায় তা সহীহ বুখারী (১২৮৪) থেকে উদ্ধৃত হয়েছে। হাদীসটি সাধারণ, এ আয়াতের সঙ্গে বাঁধা নয়। তাতে আছে, পরে শিশুটিকে তাঁর কাছে আনা হলে তিনি কেঁদেছিলেন, আর সেই অশ্রুকে বলেছিলেন রহমত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named for Years Not Yet Lived",
+          "bn": "না-বাঁচা বছরের নামে নাম"
+        },
+        "p": [
+          {
+            "en": "Wa-ma yu'ammaru min mu'ammarin wa-la yunqasu min 'umurihi illa fi kitab: no long-lived person is given long life, nor is anything lessened of his life, except that it is in a Book. The wording calls a man long-lived before his years have been given; al-Qurtubi explains that he is named by what he is heading towards. He also notes that a group of reciters, Ya'qub among them, read yanqusu for yunqasu: nothing of his life grows less.",
+            "bn": "ওয়ামা ইউআম্মারু মিন মুআম্মারিন ওয়ালা ইউনকাসু মিন উমুরিহি ইল্লা ফী কিতাব: কোনো দীর্ঘজীবী যে দীর্ঘ আয়ু পায়, আর তার আয়ু থেকে যা কমানো হয়, সবই কিতাবে আছে। বছরগুলো পাওয়ার আগেই মানুষটিকে এখানে দীর্ঘজীবী বলা হচ্ছে। কুরতুবী বুঝিয়ে দেন, সে যা হতে চলেছে, সেই নামেই তাকে ডাকা হয়েছে। তিনি আরও জানান, একদল কারী, তাঁদের মধ্যে ইয়াকুব আছেন, ইউনকাসু শব্দটি পড়েছেন ইয়ানকুসু: তার আয়ুর কিছুই কমে না।"
+          },
+          {
+            "en": "The difficulty sits in the small word his. If it means the long-lived man, how can the same life be lengthened and lessened? If it means somebody else, who is he? At-Tabari reports that the commentators differed. They part over a pronoun. On what the sentence affirms they stand together: whatever the length of a life, it is in a Book with Allah.",
+            "bn": "জটটা ছোট্ট একটা শব্দে: ‘তার’। যদি তা সেই দীর্ঘজীবীর কথাই হয়, তাহলে একই আয়ু বাড়ে আবার কমে কীভাবে? আর যদি অন্য কারও কথা হয়, তাহলে সে কে? তাবারী জানান, এ নিয়ে তাফসীরকারদের মধ্যে মতভেদ হয়েছে। তাঁদের ভিন্নতা একটি সর্বনাম নিয়ে। বাক্যটি যা জানায়, তাতে তাঁরা একসঙ্গে: আয়ু যত লম্বাই হোক, তা আল্লাহর কাছে এক কিতাবে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Somebody Else's Shorter Years",
+          "bn": "অন্য কারও অল্প বছর"
+        },
+        "p": [
+          {
+            "en": "The first answer is that his means another man's. At-Tabari reports it from Ibn 'Abbas (RA), in whose words everyone for whom long life is decreed reaches what was measured for him, and no one for whom a short life is decreed goes on to a long one. He reports it from Ibn Zayd too, who pointed to what people see: one person lives a hundred years and another dies at birth. Ibn Kathir says ad-Dahhak spoke as Ibn 'Abbas did.",
+            "bn": "প্রথম জবাব: ‘তার’ মানে অন্য একজনের। তাবারী এ মত বর্ণনা করেন ইবন আব্বাস (রাঃ) থেকে। তাঁর কথায়, যার জন্য দীর্ঘ আয়ুর ফয়সালা হয়েছে, সে তার জন্য মাপা সীমায় পৌঁছাবেই। আর যার জন্য অল্প আয়ুর ফয়সালা, সে দীর্ঘ আয়ুতে পৌঁছাবে না। তাবারী ইবন যায়দ থেকেও এটি বর্ণনা করেন, যিনি দেখিয়েছেন সবার চোখের সামনের বাস্তবতা: একজন একশো বছর বাঁচে, আরেকজন জন্মের সময়ই মারা যায়। ইবন কাসীর বলেন, দাহহাকের কথাও ইবন আব্বাসের মতোই।"
+          },
+          {
+            "en": "How can his point to another? At-Tabari answers with a saying of the Arabs: I have a garment and its half, meaning half of another garment. Al-Qurtubi gives the same explanation as al-Farra's, and al-Baghawi puts this reading first. Ibn Kathir says the pronoun returns to the kind and not to the individual, since a long life written in Allah's knowledge is not cut short. Ma'arif al-Qur'an calls this the view of most commentators and, through al-Jassas, adds al-Hasan al-Basri.",
+            "bn": "‘তার’ বলে অন্য কাউকে বোঝানো যায় কীভাবে? তাবারী আরবদের একটি কথা দিয়ে জবাব দেন: আমার কাছে একটি কাপড় আছে আর তার অর্ধেক। মানে আরেকটি কাপড়ের অর্ধেক। কুরতুবী ফাররার মত হিসেবে একই ব্যাখ্যা দেন। বাগাভী এ পাঠটিই আগে রাখেন। ইবন কাসীর বলেন, সর্বনামটি ফেরে মানুষ জাতির দিকে, নির্দিষ্ট ব্যক্তির দিকে নয়, কারণ আল্লাহর জ্ঞানে যে দীর্ঘ আয়ু লেখা, তা কমে না। মাআরিফুল কুরআন একে অধিকাংশ তাফসীরকারের মত বলে, আর জাসসাসের সূত্রে হাসান বসরীর নামও যোগ করে।"
+          },
+          {
+            "en": "Others describe the two groups. For Qatada, in al-Qurtubi, the long-lived is whoever reaches sixty, and the other dies before it. Mujahid, in Ibn Kathir, says that each person's life is written in the mother's womb, and that people were not all created for one span: one has his length of life and another has less. Zayd ibn Aslam, as his son relates from him, heard in the second half the children lost before term.",
+            "bn": "কেউ কেউ দুই দলের পরিচয়ও দিয়েছেন। কুরতুবীর বর্ণনায় কাতাদার মত, দীর্ঘজীবী সে, যে ষাট বছরে পৌঁছায়, আর যার আয়ু কম, সে তার আগেই মারা যায়। ইবন কাসীরের বর্ণনায় মুজাহিদ বলেন, মায়ের গর্ভেই প্রত্যেকের জন্য তা লেখা হয়। সবাইকে একই আয়ু দিয়ে সৃষ্টি করা হয়নি, একজনের যতটুকু, আরেকজনের তার চেয়ে কম। আর যায়দ ইবন আসলামের কাছ থেকে তাঁর ছেলে বর্ণনা করেন, পরের অংশে তিনি সেই সন্তানদের কথা শুনেছেন, সময় পূর্ণ হওয়ার আগেই যাদের হারাতে হয়।"
+          },
+          {
+            "en": "At-Tabari weighs this answer against the next and prefers it, as the more apparent of the two meanings and the closer to the plain wording of the revelation. Ibn Kathir agrees with him. An-Nahhas, in al-Qurtubi, claims the same ground for a slightly different form: the long-lived is the person grown frail with age, and no other falls short of that age except by Allah's decree. The sense of that is related from ad-Dahhak, and something like it from Ibn 'Abbas.",
+            "bn": "তাবারী এ জবাবকে পরেরটির সঙ্গে মিলিয়ে দেখেন আর এটিকেই বেছে নেন। তাঁর যুক্তি, দুই অর্থের মধ্যে এটিই বেশি প্রকাশ্য, ওহীর সরাসরি ভাষারও বেশি কাছের। ইবন কাসীর তাঁর সঙ্গে একমত। কুরতুবীর বর্ণনায় নাহহাসও একই যুক্তি দেন, তবে কিছুটা আলাদা এক অর্থের পক্ষে: দীর্ঘজীবী মানে বয়সের ভারে দুর্বল মানুষ, আর আল্লাহর ফয়সালা ছাড়া অন্য কেউ সেই বয়সের আগে থেমে যায় না। এর মর্ম দাহহাক থেকে বর্ণিত, কাছাকাছি কথা ইবন আব্বাস থেকেও এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Day Gone, Two Days Gone",
+          "bn": "এক দিন গেল, দুই দিন গেল"
+        },
+        "p": [
+          {
+            "en": "The second answer keeps the pronoun on the man already named. The life lessened is his own, and what lessens it is the passing of his days. At-Tabari reports this from Abu Malik: whatever passes of the days counted out for him is in a Book. Ibn Kathir adds as-Suddi and 'Ata' al-Khurasani, and spells it out: year after year, month after month, day after day, hour after hour. Ma'arif al-Qur'an adds ash-Sha'bi and Ibn 'Atiyya.",
+            "bn": "দ্বিতীয় জবাবে সর্বনামটি থাকে আগে বলা মানুষটির সঙ্গেই। কমে তার নিজেরই আয়ু, আর কমে দিন পার হতে হতে। তাবারী এটি বর্ণনা করেন আবু মালিক থেকে: তার জন্য গোনা দিনগুলোর যা-ই পার হয়, তা কিতাবে আছে। ইবন কাসীর সুদ্দী আর আতা আল-খুরাসানীর নাম যোগ করেন, আর কথাটা খুলে বলেন: বছরের পর বছর, মাসের পর মাস, দিনের পর দিন, ঘণ্টার পর ঘণ্টা। মাআরিফুল কুরআন এ দলে শা'বী ও ইবন আতিয়্যার নামও রাখে।"
+          },
+          {
+            "en": "Sa'id ibn Jubayr gave this answer its picture. In the Mother of the Book, al-Baghawi relates from him, a person's life is written as so many years; then beneath it is written, a day has gone, two days have gone, and so on until that life ends. In al-Qurtubi he adds that what has passed of the term is the lessening, and what lies ahead is the life still being given. Al-Qurtubi relates the like from Ibn 'Abbas (RA), so his name stands on both sides.",
+            "bn": "সাঈদ ইবন জুবাইর এ জবাবের একটা ছবি এঁকে দেন। বাগাভী তাঁর কথা বর্ণনা করেন: উম্মুল কিতাবে কারও আয়ু লেখা থাকে এত বছর। তারপর তার নিচে লেখা হয়, এক দিন গেল, দুই দিন গেল, এভাবে সেই আয়ু শেষ হওয়া পর্যন্ত। কুরতুবীর বর্ণনায় তিনি আরও বলেন, মেয়াদের যেটুকু পার হয়ে গেছে, সেটাই কমা, আর যেটুকু সামনে আছে, সেটাই তাকে দেওয়া আয়ু। ইবন আব্বাস (রাঃ) থেকেও কুরতুবী এমন কথা আনেন। ফলে তাঁর নাম প্রশ্নটির দুই পাশেই পাওয়া যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Kinship Comes In",
+          "bn": "আত্মীয়তার কথা যেখানে আসে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a third answer without naming who gave it: Allah wrote a man's life as a hundred years if he obeys and ninety if he disobeys, and whichever he reaches is in a Book. He likens it to the hadith in which the Prophet ﷺ links keeping family ties with wider provision and a longer life. Al-Bukhari (5986) and Muslim (2557) record it in their Sahihs from Anas ibn Malik (RA), and the reflection on 17:26 quotes it. Ibn Kathir notes that an-Nasa'i related it when explaining this verse.",
+            "bn": "কুরতুবী তৃতীয় একটি জবাব আনেন, কার মত তা না বলেই: আল্লাহ মানুষের আয়ু লিখেছেন আনুগত্য করলে একশো বছর, নাফরমানি করলে নব্বই। সে যেটাতেই পৌঁছাক, তা কিতাবে আছে। তিনি একে মেলান সেই হাদীসের সঙ্গে, যেখানে নবী ﷺ আত্মীয়তা রক্ষাকে জুড়ে দেন প্রশস্ত রিযিক আর দীর্ঘ আয়ুর সঙ্গে। বুখারী (৫৯৮৬) ও মুসলিম (২৫৫৭) তাঁদের সহীহ গ্রন্থে এটি আনাস ইবন মালিক (রাঃ) থেকে এনেছেন, আর ১৭:২৬ আয়াতের আলোচনায় তা উদ্ধৃত আছে। ইবন কাসীর জানান, নাসাঈ এ আয়াতের তাফসীরেই তা বর্ণনা করেছেন।"
+          },
+          {
+            "en": "How can a written term be lengthened? On al-Qurtubi's account, the Preserved Tablet says that a man's life is so many years, and more if he keeps his family ties; elsewhere on the same Tablet it is made clear that he will keep them. Whoever saw only the first line would take it for a change. As-Sa'di also allows another sense: what is lessened of the life a person was heading for, through things he did, such as cutting off relatives. All of it is in the Book.",
+            "bn": "মেয়াদ লেখা থাকলে তা আবার বাড়ে কীভাবে? কুরতুবীর বিবরণে, লাওহে মাহফূযে লেখা থাকে অমুকের আয়ু এত বছর, আত্মীয়তা রক্ষা করলে আরও এত। আবার সেই ফলকেরই অন্য জায়গায় স্পষ্ট করা থাকে যে সে আত্মীয়তা রক্ষা করবে। যে শুধু প্রথম লেখাটা দেখবে, তার মনে হবে বদল হলো। সা'দীর কাছে কথাটার আরেকটি অর্থও হতে পারে: মানুষ যে আয়ুর দিকে এগোচ্ছিল, নিজের কোনো কাজের কারণে তা থেকে যা কমে, যেমন আত্মীয়তা ছিন্ন করা। এর সবই কিতাবে আছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an understands the increase as blessing within a life. The hadith itself names no number of years, and nobody can read his own span off it or count on a figure. What it gives is a reason to keep family ties. What Allah erases and what He confirms is the subject of 13:39, to which al-Qurtubi himself points, and its reflection sets out those views.",
+            "bn": "মাআরিফুল কুরআনের মতে এ বৃদ্ধি মানে আয়ুর ভেতরের বরকত। হাদীসটি কোনো বছরের সংখ্যা বলে না। তা দেখে কেউ নিজের আয়ু হিসাব করতে পারে না, কোনো সংখ্যার ভরসায়ও থাকতে পারে না। তা দেয় আত্মীয়তা রক্ষা করার একটি কারণ। আল্লাহ কী মুছে দেন আর কী বহাল রাখেন, তা ১৩:৩৯ আয়াতের বিষয়। কুরতুবী নিজেও সেদিকে ইশারা করেন, আর মতগুলো সেখানকার আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Verdict on a Short Life",
+          "bn": "অল্প আয়ু কোনো রায় নয়"
+        },
+        "p": [
+          {
+            "en": "If you have lost someone whose years were few, or have longed for a child who has not come, the verse gives no reason, and this reflection offers none. The causes as-Sa'di names are for a person to weigh in his own conduct. They may not be read back onto anyone's grave or anyone's home. No one may tell a family that a sin, theirs or the dead person's, took the years away, and no parent should turn that thought on himself. The verse licenses no such judgement against any living person or community, or against anyone who has died.",
+            "bn": "আপনি হয়তো এমন কাউকে হারিয়েছেন, যে অল্প কটা বছর পেয়েছিল। হয়তো যে সন্তানের আশায় ছিলেন, সে আসেনি। কেন, আয়াত তা বলে না, এ আলোচনাও কোনো কারণ দেখায় না। সা'দী যে কারণগুলোর কথা বলেন, মানুষ সেগুলো নিজের আচরণে মিলিয়ে দেখতে পারে। কারও কবর বা কারও ঘরের দিকে তাকিয়ে সেগুলো খাটানো চলে না। কোনো পরিবারকে কেউ বলতে পারে না যে তাদের বা মৃত মানুষটির গুনাহ এ বছরগুলো কেড়ে নিয়েছে। কোনো মা-বাবাও যেন নিজের দিকে এ কথা না ঘোরান। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে, কিংবা মৃত কারও বিরুদ্ধে, এমন রায় দেওয়ার অনুমতি এ আয়াত দেয় না।"
+          },
+          {
+            "en": "This reflection prefers none of the three answers, and each leaves something to do. If the shorter life is another person's, I need not envy anyone's years, nor feel guilty for outliving someone I loved. If it is my own, a day has gone from my count since yesterday, and it is written. If family ties belong here, there is a relative I could ring tonight.",
+            "bn": "এ আলোচনা তিনটি জবাবের কোনোটিকে এগিয়ে রাখে না, তবে প্রতিটিই কিছু করার পথ দেখায়। কম আয়ুটা যদি অন্যের হয়, তাহলে কারও বছর দেখে হিংসা করার কিছু নেই। প্রিয় কেউ চলে গেছে আর আমি রয়ে গেছি, এ নিয়ে অপরাধবোধেরও কিছু নেই। যদি তা আমার নিজের হয়, তাহলে গতকাল থেকে আমার হিসাবের একটা দিন চলে গেছে, আর তা লেখা হয়ে গেছে। আর যদি আত্মীয়তা রক্ষার কথা এখানে আসে, তাহলে আজ রাতেই কোনো আত্মীয়কে ফোন করা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Long or Short, Easy for Him",
+          "bn": "দীর্ঘ বা ছোট, তাঁর জন্য সহজ"
+        },
+        "p": [
+          {
+            "en": "Inna dhalika 'ala Allahi yasir: that is easy for Allah. What is that? For at-Tabari it is the counting of His creatures' lives, the long and the short, none of it beyond Him. For al-Qurtubi and al-Baghawi it is the writing of terms and deeds. The reflection on 22:70 follows the same closing words elsewhere in the Qur'an.",
+            "bn": "ইন্না যালিকা আলাল্লাহি ইয়াসীর: তা আল্লাহর জন্য সহজ। কী সহজ? তাবারীর কাছে তা হলো সৃষ্টির আয়ুর হিসাব রাখা, দীর্ঘ হোক বা ছোট, কোনোটাই তাঁর সাধ্যের বাইরে নয়। কুরতুবী ও বাগাভীর কাছে তা হলো মেয়াদ আর আমল লিখে রাখা। একই সমাপ্তি কুরআনের আর কোথায় কোথায় এসেছে, ২২:৭০ আয়াতের আলোচনায় তা আছে।"
+          },
+          {
+            "en": "As-Sa'di takes the ease a step further. In 35:9 dead land brought to life was a likeness of the raising. Here he counts more proofs of it: a human being moved from stage to stage, and a knowledge that takes in the unborn and the length of lives. If all this is easy for Him, he says, bringing back the dead is easier still.",
+            "bn": "সা'দী এই সহজতাকে আরেক ধাপ এগিয়ে নেন। ৩৫:৯ আয়াতে মৃত জমিন জীবিত হওয়া ছিল পুনরুত্থানের দৃষ্টান্ত। এখানে তিনি তার আরও দলিল গোনেন: মানুষের এক ধাপ থেকে আরেক ধাপে যাওয়া, আর এমন এক জ্ঞান, যার ভেতরে আছে মায়ের গর্ভের সন্তান আর আয়ুর কমা-বাড়া। তিনি বলেন, এ সবই যাঁর জন্য সহজ, মৃতদের ফিরিয়ে আনা তাঁর জন্য আরও সহজ।"
+          },
+          {
+            "en": "The verse says easy for Allah, not easy for us. How long someone was given, and why it was not longer, may be the heaviest question a person carries, and nothing here asks him to find it light. The One who knew a life in the womb also knew its last hour, and lost none of what came between. Of every life, the long and the short, the verse has the same last word: that is easy for Allah.",
+            "bn": "আয়াত বলছে, আল্লাহর জন্য সহজ। আমাদের জন্য সহজ, তা বলছে না। কেউ কতটুকু সময় পেল, কেন আরও পেল না, এ হয়তো মানুষের বয়ে বেড়ানো সবচেয়ে ভারী প্রশ্ন। তা হালকা ভাবতে এখানে কেউ বলছে না। মায়ের গর্ভে যিনি সেই জীবনকে জানতেন, তার শেষ মুহূর্তও তিনি জানতেন, মাঝখানের কিছুই তাঁর কাছে হারায়নি। দীর্ঘ হোক বা ছোট, প্রতিটি জীবনের বেলায় আয়াতের শেষ কথা একটাই: তা আল্লাহর জন্য সহজ।"
+          }
+        ]
+      }
+    ]
+  },
   "35:12": {
     "sections": [
       {

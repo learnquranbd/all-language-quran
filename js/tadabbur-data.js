@@ -71063,6 +71063,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep your word gently, even to those who hurt you; and when Allah makes a matter clear, put Him first without letting your heart grow hard.",
     "lessonBn": "যারা কষ্ট দেয় তাদের সঙ্গেও কোমলভাবে কথা রাখুন। আর আল্লাহ যখন কোনো বিষয় স্পষ্ট করে দেন, তাঁকেই আগে রাখুন, তবে মনটাকে শক্ত হতে দেবেন না।"
+  },
+  "35:11": {
+    "reflectionEn": "I did not choose when I would arrive, and I have not been told when I will leave. Between those two hidden points I plan as if the years were mine to count. This verse goes back to dust, then a drop, then people made into pairs, and then says that no womb carries or delivers unseen, and no life runs long or short outside a Book. Some of us have buried someone who was given very few days. The verse gives no reason for that, and I should not invent one. It says that nothing about that life was unknown. What weighs so much on me is easy for Him to hold. So I can stop guessing at the number, and look after the day that is here.",
+    "reflectionBn": "কবে আসব, তা আমি ঠিক করিনি। কবে যাব, তা-ও আমাকে জানানো হয়নি। এই দুই অজানার মাঝখানে বসে এমনভাবে পরিকল্পনা করি, যেন বছরগুলো আমারই গোনা। আয়াতটি ফিরে যায় মাটিতে, তারপর একটি ফোঁটায়, তারপর জোড়ায় জোড়ায় গড়া মানুষের কাছে। তারপর বলে, কোনো গর্ভধারণ বা প্রসব তাঁর অগোচরে হয় না, আর কারও জীবন দীর্ঘ বা ছোট হয় না কিতাবের বাইরে। আমাদের কেউ কেউ এমন মানুষকে মাটি দিয়েছি, যে খুব অল্প কটা দিন পেয়েছিল। কেন, আয়াত তা বলে না, আমারও বানিয়ে বলা উচিত নয়। আয়াত বলে, সেই জীবনের কিছুই অজানা ছিল না। যে ভার আমার কাছে এত ভারী, তা ধরে রাখা তাঁর জন্য সহজ। তাই সংখ্যাটা আন্দাজ করা ছেড়ে আজকের দিনটার যত্ন নিতে পারি।",
+    "pointsEn": [
+      "If a day has gone from my count since this time yesterday, what did I do with it that I would be glad to find written?",
+      "Which plan of mine quietly assumes that I know how many years I have?",
+      "Is there someone whose short life I have tried to explain, when I could simply have sat with the family?",
+      "Which relative have I not spoken to for a long while, and what would it take to call this week?",
+      "What feels too heavy for me today that I can hand over to the One for whom it is easy?"
+    ],
+    "pointsBn": [
+      "গতকাল এই সময়ের পর আমার হিসাব থেকে একটা দিন চলে গেছে। সেই দিনে এমন কী করেছি, যা লেখা দেখলে খুশি হব?",
+      "আমার কোন পরিকল্পনা চুপচাপ ধরে নিয়েছে যে আমি জানি আর কত বছর বাঁচব?",
+      "এমন কেউ কি আছে, যার অল্প দিনের জীবনের ব্যাখ্যা দিতে গেছি, অথচ পরিবারটির পাশে চুপ করে বসলেই হতো?",
+      "কোন আত্মীয়ের সঙ্গে অনেক দিন কথা হয়নি? এ সপ্তাহে তাকে একটা ফোন করতে কী লাগবে?",
+      "আজ কোন ভার আমার কাছে বেশি ভারী লাগছে, যা তাঁর হাতে তুলে দিতে পারি, যাঁর জন্য তা সহজ?"
+    ],
+    "lessonEn": "Every life, long or short, is known to Allah and written; leave the number to Him, judge no one by it, and use well the day you have been given.",
+    "lessonBn": "দীর্ঘ হোক বা ছোট, প্রতিটি জীবন আল্লাহর জানা আর লেখা। সংখ্যাটা তাঁর কাছে ছেড়ে দিন, তা দিয়ে কাউকে বিচার করবেন না, আর হাতে পাওয়া দিনটি ভালো কাজে লাগান।"
   }
 };
 
