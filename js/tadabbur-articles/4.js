@@ -4683,6 +4683,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:48": {
+    "sections": [
+      {
+        "h": {
+          "en": "Unforgiven Only When Unrepented",
+          "bn": "তওবা না করলে তবেই"
+        },
+        "p": [
+          {
+            "en": "Inna Allaha la yaghfiru an yushraka bihi: Allah does not forgive that a partner be associated with Him. Wa yaghfiru ma duna dhalika li-man yasha': and He forgives what is less than that for whom He wills. The verse follows 4:47, whose reflection tells how people given the Scripture were called to believe while there was time. At-Tabari reads the verses as joined: believe in what We have sent down, for Allah does not forgive shirk and disbelief, and He forgives what is less than shirk for whom He wills among people who have sinned.",
+            "bn": "ইন্নাল্লাহা লা ইয়াগফিরু আঁই ইউশরাকা বিহী: আল্লাহ তাঁর সঙ্গে শরিক করা ক্ষমা করেন না। ওয়া ইয়াগফিরু মা দূনা যালিকা লিমাইঁ ইয়াশা: আর এর নিচে যা আছে, যাকে চান তাকে ক্ষমা করেন। কথাটা এসেছে ৪:৪৭ আয়াতের ঠিক পরে। কিতাব পাওয়া লোকদের কীভাবে সময় থাকতে ঈমান আনতে ডাকা হয়েছিল, তা সেখানকার আলোচনায় আছে। তাবারী আয়াতগুলো জুড়ে পড়েন: আমি যা নাযিল করেছি তাতে ঈমান আনো, কারণ আল্লাহ শিরক ও কুফর ক্ষমা করেন না। আর শিরকের চেয়ে ছোট গুনাহ গুনাহগারদের মধ্যে যাকে চান তাকে ক্ষমা করেন।"
+          },
+          {
+            "en": "A frightened reader should hear at once how the commentators limit the first clause. As-Sa'di says this verse is about whoever does not repent; whoever repents is forgiven shirk and whatever is less than it, and he quotes 39:53 for this. Ibn Kathir limits it the same way, to a servant who meets Allah in that state; the reflection on 4:116 dwells on his words. The clause speaks, then, of someone who dies upon shirk without having turned back. The door of repentance is open to everyone alive, whatever they have done, and nothing in this verse closes it.",
+            "bn": "ভয়ে থাকা পাঠকের সবার আগে জানা দরকার, তাফসীরকারেরা প্রথম কথাটার সীমা কোথায় টেনেছেন। সা'দী বলেন, এ আয়াত তার ব্যাপারে, যে তওবা করেনি। যে তওবা করে, তার শিরকও মাফ হয়, শিরকের চেয়ে ছোট গুনাহও মাফ হয়। দলিল হিসেবে তিনি ৩৯:৫৩ আয়াত আনেন। ইবন কাসীরও একই সীমা টানেন: কথাটা সেই বান্দার ব্যাপারে, যে ওই অবস্থায় আল্লাহর সামনে হাজির হয়। তাঁর এ কথার আলোচনা আছে ৪:১১৬-তে। কথাটা তাই তার ব্যাপারে, যে ফিরে না এসে শিরকের উপরই মারা যায়। বেঁচে থাকা প্রতিটি মানুষের জন্য তওবার দরজা খোলা, সে যা-ই করে থাকুক। এ আয়াতের কোনো শব্দ সে দরজা বন্ধ করে না।"
+          },
+          {
+            "en": "There is a limit on our side as well. The verse describes an act, and what Allah does about it. It gives no verdict on any living person, any community or any group of Muslims, and no reader can use it to announce who will be forgiven and who will not. None of us knows how another person's life will end, or our own. The same sentence returns almost word for word in 4:116, and the reflection there weighs its two halves against despair and against carelessness.",
+            "bn": "সীমা আছে আমাদের দিকেও। আয়াতটি বলছে একটা কাজের কথা, আর সে কাজের ব্যাপারে আল্লাহ কী করেন সে কথা। জীবিত কোনো ব্যক্তি, কোনো সম্প্রদায় বা মুসলমানদের কোনো দলের উপর এটি রায় দেয় না। কে মাফ পাবে আর কে পাবে না, এ আয়াত দেখিয়ে কেউ সে ঘোষণা দিতে পারে না। অন্যের জীবন কীভাবে শেষ হবে আমরা জানি না, নিজেরটাও না। প্রায় একই বাক্য আবার আসে ৪:১১৬ আয়াতে। হতাশা আর বেপরোয়া ভাব, দুইয়ের বিপরীতে বাক্যটির দুই অংশ কীভাবে দাঁড়ায়, তা সেখানকার আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read Beside the Wider Call",
+          "bn": "আরও বড় এক ডাকের পাশে"
+        },
+        "p": [
+          {
+            "en": "39:53 tells servants who went to excess against themselves that Allah forgives all sins. How, then, can one sin be left out here? Ibn Kathir answers that the verse in az-Zumar is tied to repentance: whoever repents of any sin, even one he has repeated, Allah turns to him. If that condition were not there, he says, shirk would fall inside that promise too, and that cannot be, because here Allah has ruled that He does not forgive it. Several reports tell who first heard this verse and how it stands beside that call. The commentaries read here grade none, so none is preferred; the reflection on 39:53 gathers some.",
+            "bn": "নিজের উপর বাড়াবাড়ি করা বান্দাদের ৩৯:৫৩ আয়াত বলে, আল্লাহ সব গুনাহ মাফ করেন। তাহলে এখানে একটা গুনাহ বাদ থাকে কী করে? ইবন কাসীর বলেন, সূরা যুমারের আয়াতটি তওবার শর্তে বাঁধা। যে কোনো গুনাহ থেকে যে তওবা করে, গুনাহটা বারবার হয়ে থাকলেও, আল্লাহ তার তওবা কবুল করেন। এই শর্ত না থাকলে শিরকও সেই ওয়াদার ভেতরে পড়ে যেত। তা ঠিক হতে পারে না, কারণ আল্লাহ এখানে ফয়সালা দিয়েছেন যে তিনি শিরক ক্ষমা করেন না। এ আয়াত প্রথমে কারা শুনেছিল আর ওই ডাকের সঙ্গে এর সম্পর্ক কী, তা নিয়ে কয়েকটি বর্ণনা আছে। এখানে পড়া তাফসীরগুলোতে সেগুলোর মান বলা নেই, তাই কোনোটিকে এগিয়ে রাখা হলো না। কয়েকটি আছে ৩৯:৫৩-এর আলোচনায়।"
+          },
+          {
+            "en": "He then takes the comparison further. On his reading, what Allah forgives here for whom He wills can include, by that will alone, a sin below shirk whose doer has not repented; from this angle, he says, this verse holds more hope than the other, and Allah knows best. That is no leave to put repentance off. The verse does not say whom He wills, so nobody can count himself in and wait. Whoever turns back has the open promise of 39:53, and the time to take it is now.",
+            "bn": "এরপর তিনি তুলনাটা আরও এগিয়ে নেন। তাঁর পাঠে, আল্লাহ এখানে যাকে চান তাকে যা মাফ করেন, তার মধ্যে শিরকের নিচের এমন গুনাহও থাকতে পারে, যার জন্য গুনাহগার তওবা করেনি, আর তা কেবল তাঁর ইচ্ছাতেই। এই দিক থেকে, তিনি বলেন, এ আয়াতে ওই আয়াতের চেয়েও বেশি আশা, আর আল্লাহই ভালো জানেন। এর মানে তওবা পিছিয়ে দেওয়ার অনুমতি নয়। তিনি কাকে চান, আয়াত তা বলে না। তাই নিজেকে সেই দলে ধরে নিয়ে কেউ বসে থাকতে পারে না। যে ফিরে আসে, তার জন্য আছে ৩৯:৫৩-এর খোলা ওয়াদা, আর তা ধরার সময় এখনই।"
+          },
+          {
+            "en": "Al-Qurtubi records that some interpreters held this verse to abrogate the one at the end of al-Furqan, and quotes Zayd ibn Thabit (RA) that an-Nisa' came down six months after al-Furqan. The sound view, he says, is that there is no abrogation, because abrogation cannot apply to statements of fact. The verses are to be brought together, not set against each other. The passage in al-Furqan counts shirk among the gravest deeds and then excepts whoever repents, as the reflections on 25:68 and 25:70 show.",
+            "bn": "কুরতুবী জানান, কোনো কোনো ব্যাখ্যাকার মনে করতেন এ আয়াত সূরা ফুরকানের শেষ দিকের আয়াতটিকে মানসূখ করেছে। তিনি যায়েদ ইবন সাবিত (রাঃ)-এর কথা আনেন: সূরা নিসা নাযিল হয়েছে সূরা ফুরকানের ৬ মাস পরে। তবে কুরতুবীর মতে সঠিক কথা হলো, এখানে কোনো নাসখ নেই, কারণ সংবাদমূলক কথায় নাসখ হতে পারে না। আয়াতগুলো মিলিয়ে পড়তে হবে, একটাকে আরেকটার বিপক্ষে দাঁড় করিয়ে নয়। ফুরকানের ওই অংশ সবচেয়ে ভারী গুনাহের মধ্যে শিরককে গোনে, তারপর তওবাকারীকে আলাদা করে দেয়। ২৫:৬৮ ও ২৫:৭০-এর আলোচনায় তা দেখা যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Much Lies Beneath It",
+          "bn": "এর নিচে কতটা পড়ে"
+        },
+        "p": [
+          {
+            "en": "Ma duna dhalik, what is less than that, covers a great deal. As-Sa'di explains it as the sins short of shirk, the small and the great, forgiven when Allah wills it, as His wisdom requires. At-Tabari draws a rule from the verse: everyone who has done a major sin is within Allah's will. If He wills, He pardons him, and if He wills, He punishes him for it, so long as the major sin is not associating partners with Allah. The pledge reported by 'Ubadah ibn as-Samit (RA), told at 60:12, ends on the same two possibilities.",
+            "bn": "মা দূনা যালিক, অর্থাৎ এর চেয়ে যা কম, কথাটার পরিধি বিরাট। সা'দীর ব্যাখ্যায় এ হলো শিরকের নিচের সব গুনাহ, ছোটও, বড়ও। আল্লাহ চাইলে, তাঁর হিকমত যেমন দাবি করে, তা মাফ হয়। তাবারী আয়াত থেকে নিয়মটা বের করেন: যে কেউ কবীরা গুনাহ করেছে, সে আল্লাহর ইচ্ছার অধীন। চাইলে তিনি মাফ করবেন, চাইলে সে গুনাহের শাস্তি দেবেন, যদি না সেই কবীরা গুনাহটা হয় আল্লাহর সঙ্গে শরিক করা। উবাদা ইবন সামিত (রাঃ) যে বাইআতের কথা বর্ণনা করেছেন, তা-ও শেষ হয় এই দুই সম্ভাবনায়। ৬০:১২-এর আলোচনায় সেটি আছে।"
+          },
+          {
+            "en": "Al-Qurtubi separates the clauses. The first, he says, is among the clear verses on which the ummah has no disagreement. The second is among those whose meaning scholars have discussed. He quotes at-Tabari's rule, then the view of some others, who find Allah's own explanation in 4:31: avoid the great sins you are forbidden, and He will cover your misdeeds. On their view, He wills to forgive small sins for whoever keeps away from the great ones, and not for whoever commits them. Both views stand here as he reports them, and the reflection on 4:31 looks at that promise.",
+            "bn": "কুরতুবী দুটো কথাকে আলাদা করেন। প্রথমটি, তাঁর ভাষায়, স্পষ্ট আয়াতের অন্তর্ভুক্ত, যা নিয়ে উম্মতের মধ্যে কোনো মতভেদ নেই। দ্বিতীয়টির অর্থ নিয়ে আলেমরা আলোচনা করেছেন। তিনি প্রথমে তাবারীর নিয়মটি আনেন, তারপর আনেন আরও কারও কারও মত। তাঁরা বলেন, আল্লাহ নিজেই এর ব্যাখ্যা দিয়েছেন ৪:৩১ আয়াতে: নিষেধ করা বড় গুনাহ এড়িয়ে চলো, তিনি তোমাদের মন্দ কাজ ঢেকে দেবেন। তাঁদের মতে, বড় গুনাহ থেকে যে দূরে থাকে, তার ছোট গুনাহ তিনি মাফ করতে চান। যে বড় গুনাহ করে, তার বেলায় নয়। দুটো মতই এখানে তাঁর বর্ণনামতো রাখা হলো। ওই ওয়াদার কথা ৪:৩১-এর আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verdict They Stopped Giving",
+          "bn": "যে সাক্ষ্য তাঁরা থামিয়ে দিলেন"
+        },
+        "p": [
+          {
+            "en": "'Abdullah ibn 'Umar (RA) tells what the verse changed among the Companions. At-Tabari carries his words: they used not to doubt about the killer, the consumer of an orphan's wealth, the false witness and the breaker of family ties, until this verse came down, and then they held back from testifying. In al-Baghawi's wording, when a man died upon a major sin they would testify that he was of the people of the Fire, until the verse came. The reports are not graded there. The deeds stayed as grave; what stopped was naming the person's end.",
+            "bn": "আয়াতটি সাহাবীদের মধ্যে কী বদলে দিয়েছিল, তা বলেন আবদুল্লাহ ইবন উমর (রাঃ)। তাবারী তাঁর কথা আনেন: হত্যাকারী, এতিমের মাল আত্মসাৎকারী, মিথ্যা সাক্ষ্যদাতা আর আত্মীয়তা ছিন্নকারীর ব্যাপারে তাঁদের মনে কোনো সন্দেহ ছিল না। তারপর এ আয়াত নাযিল হলো, আর তাঁরা সাক্ষ্য দেওয়া থেকে বিরত হলেন। বাগাভীর বর্ণনায়, কেউ কবীরা গুনাহ নিয়ে মারা গেলে তাঁরা সাক্ষ্য দিতেন সে জাহান্নামী, আয়াতটি আসা পর্যন্ত। সেখানে বর্ণনাগুলোর মান বলা নেই। কাজগুলো আগের মতোই ভয়ংকর রইল। থামল শুধু মানুষটার শেষ ঠিকানা নিয়ে কথা বলা।"
+          },
+          {
+            "en": "Ibn Kathir sets a warning beside it, which Abu Dawud also records (4901), giving no grading. Abu Hurayrah (RA) reports it from the Prophet ﷺ: of two men among the Children of Israel, one worked hard at worship and kept seeing the other in sin, until he swore that Allah would not forgive him. Before their Lord, the worshipper was asked whether he had knowledge of Him or power over what is in His hand, and the sinner was sent into Paradise by His mercy. Abu Hurayrah said that word ruined both worlds for the man who swore it. Muslim's narration on such an oath is at 7:49.",
+            "bn": "এর পাশে ইবন কাসীর একটি সতর্কবাণী রাখেন। আবু দাউদও তা এনেছেন (৪৯০১), মান উল্লেখ করেননি। আবু হুরায়রা (রাঃ) নবী ﷺ থেকে বর্ণনা করেন বনী ইসরাঈলের দুজন লোকের কথা। একজন ইবাদতে খুব পরিশ্রমী, সে অন্যজনকে বারবার গুনাহে দেখত। শেষে কসম করে বসল, আল্লাহ তাকে মাফ করবেন না। রবের সামনে ইবাদতকারীকে জিজ্ঞেস করা হলো, সে কি তাঁর সম্পর্কে জ্ঞান রাখত, নাকি তাঁর হাতে যা আছে তার উপর ক্ষমতা রাখত? আর গুনাহগারকে তাঁর রহমতে জান্নাতে পাঠানো হলো। আবু হুরায়রা বলেন, ওই একটা কথা কসমকারীর দুনিয়া ও আখিরাত দুটোই নষ্ট করে দিয়েছে। এমন কসম নিয়ে মুসলিমের ছোট বর্ণনাটি ৭:৪৯-এর আলোচনায় উদ্ধৃত আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many Means to One Mercy",
+          "bn": "রহমতে পৌঁছানোর নানা উপায়"
+        },
+        "p": [
+          {
+            "en": "How does forgiveness reach a sin that is less than shirk? As-Sa'di says Allah has made many means for it: good deeds that erase, hardships that expiate in this world, in the grave-life and on the Day of Resurrection, the prayers of believers for each other, and the intercession of those who intercede. Above all of these, he says, is His mercy, and the people of faith and tawhid have the greatest claim to it.",
+            "bn": "শিরকের চেয়ে ছোট গুনাহের কাছে ক্ষমা পৌঁছায় কী করে? সা'দী বলেন, আল্লাহ এর জন্য অনেক উপায় রেখেছেন। নেক আমল গুনাহ মুছে দেয়। দুনিয়ায়, বরযখে আর কিয়ামতের দিনে কষ্ট গুনাহের কাফফারা হয়। মুমিনরা একে অন্যের জন্য দোয়া করে। সুপারিশকারীরা সুপারিশ করে। আর এসবের উপরে আছে তাঁর রহমত, যার সবচেয়ে বেশি হকদার ঈমান ও তাওহীদের মানুষ।"
+          },
+          {
+            "en": "Shirk differs in his account because whoever holds to it has shut the gates of forgiveness on himself: without tawhid, acts of obedience do not help him and hardships bring him no benefit. Yet he ends with the one who turns back, for whom shirk itself is forgiven. As practice, his list can fill an ordinary week: a good deed set after a bad one, patience through an illness, a du'a for another believer by name.",
+            "bn": "শিরকের বেলায় ব্যাপারটা আলাদা কেন, সা'দী তা-ও বলেন। যে শিরক আঁকড়ে থাকে, সে নিজেই নিজের উপর ক্ষমার দরজা বন্ধ করে দেয়। তাওহীদ ছাড়া তার ইবাদত কাজে আসে না, কষ্টও কোনো উপকার দেয় না। তবু তিনি কথা শেষ করেন ফিরে আসা মানুষকে দিয়ে, যার শিরকও মাফ হয়। তাঁর তালিকাটা আমলের চোখে দেখলে সাধারণ একটা সপ্তাহ ভরে যায়: মন্দ কাজের পরে ভালো কাজ, অসুখে সবর, আরেকজন মুমিনের জন্য নাম ধরে দোয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wrong Built on Untruth",
+          "bn": "অসত্যের উপর দাঁড়ানো জুলুম"
+        },
+        "p": [
+          {
+            "en": "Fa-qadi iftara ithman 'azima: he has forged a tremendous sin. At-Tabari glosses iftara as ikhtalaqa, to make something up, and explains why the word fits. Such a person has spoken falsehood, denying the oneness of Allah and affirming that He has a partner from His creation, or a consort, or a child. Every liar, he adds, is a forger in the same way. The verse closes on truth as well as guilt: shirk says about Allah what is not so. 4:116 closes instead on straying far.",
+            "bn": "ফাকাদিফতারা ইসমান আযীমা: সে এক মহা গুনাহ বানিয়ে নিল। তাবারী ইফতারা শব্দের অর্থ করেন ইখতালাকা, মানে মনগড়া কিছু বানানো। শব্দটা কেন মানায়, তা-ও বলেন। এমন মানুষ মিথ্যা বলেছে। সে আল্লাহর একত্ব অস্বীকার করেছে, আর দাবি করেছে তাঁর সৃষ্টির মধ্যে তাঁর শরিক আছে, কিংবা স্ত্রী বা সন্তান আছে। প্রত্যেক মিথ্যাবাদীই, তিনি যোগ করেন, এভাবে বানিয়ে বলে। আয়াতের শেষটা তাই গুনাহের সঙ্গে সত্যের কথাও তোলে: শিরক আল্লাহ সম্পর্কে এমন কথা বলে, যা সত্য নয়। ৪:১১৬ শেষ হয় অন্যভাবে, বহু দূরে পথ হারানোর কথায়।"
+          },
+          {
+            "en": "As-Sa'di looks at it as injustice. Who does greater wrong, he asks, than whoever makes a creature of dust, lacking in every way and owning neither benefit nor harm, equal to the Creator of all things, from whom every blessing comes? Ibn Kathir likewise joins this close to 31:13, where Luqman tells his son that shirk is a great wrong.",
+            "bn": "সা'দী একে দেখেন জুলুম হিসেবে। তাঁর প্রশ্ন, তার চেয়ে বড় জালিম কে, যে মাটির তৈরি এক সৃষ্টিকে সবকিছুর স্রষ্টার সমান বানায়? সেই সৃষ্টি সব দিক থেকে অপূর্ণ, উপকার বা ক্ষতি কিছুই তার হাতে নেই। আর স্রষ্টার কাছ থেকেই আসে প্রতিটি নেয়ামত। ইবন কাসীরও আয়াতের এই শেষ অংশকে মেলান ৩১:১৩-এর সঙ্গে, যেখানে লুকমান ছেলেকে বলেন, শিরক বিরাট জুলুম।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an names three places where shirk can enter: knowledge, as when someone asks a fortune-teller about the unseen; power, as when gain and loss are thought to lie with someone besides Allah; and worship, as in prostrating to another. Such a list has one good use, which is to check my own heart with it. It is not given so that I can put a label on a neighbour.",
+            "bn": "মাআরিফুল কুরআন তিনটি জায়গার নাম নেয়, যেখানে শিরক ঢুকতে পারে। জ্ঞানে, যেমন গায়েবের খবর জানতে গণকের কাছে যাওয়া। ক্ষমতায়, যেমন লাভ-ক্ষতি আল্লাহ ছাড়া অন্য কারও হাতে ভাবা। আর ইবাদতে, যেমন অন্য কাউকে সিজদা করা। এমন তালিকার একটাই ভালো ব্যবহার: তা দিয়ে নিজের অন্তর যাচাই করা। পাশের মানুষটার গায়ে তকমা লাগানোর জন্য এ তালিকা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked About the Deciding Two",
+          "bn": "ফয়সালা করা দুটি বিষয়"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi closes his comment with two narrations. Muslim records the first (93). Jabir (RA) tells of a man who came to the Prophet ﷺ and said: \"Messenger of Allah, what are the two binding things? He said: Whoever dies not associating anything with Allah enters Paradise, and whoever dies associating anything with Allah enters the Fire.\" (our translation) Both halves turn on the same word, dies, and so on the state a person carries to the end. Until then the way back stays open.",
+            "bn": "বাগাভী তাঁর আলোচনা শেষ করেন দুটি হাদীস দিয়ে। প্রথমটি মুসলিম এনেছেন (৯৩)। জাবির (রাঃ) বলেন, এক লোক নবী ﷺ-এর কাছে এসে বলল: \"হে আল্লাহর রাসূল, অবধারিতকারী বিষয় দুটি কী? তিনি বললেন: যে আল্লাহর সঙ্গে কোনো কিছু শরিক না করে মারা যায়, সে জান্নাতে প্রবেশ করে। আর যে আল্লাহর সঙ্গে কোনো কিছু শরিক করে মারা যায়, সে আগুনে প্রবেশ করে।\" (আমাদের অনুবাদ) দুটো অংশই দাঁড়িয়ে আছে একটা শব্দের উপর: মারা যায়। অর্থাৎ মানুষ শেষ পর্যন্ত কোন অবস্থা সঙ্গে নিয়ে যায়, তার উপর। তার আগে পর্যন্ত ফেরার পথ খোলা।"
+          },
+          {
+            "en": "The second is in al-Bukhari (5827). Abu Dharr (RA) heard the Prophet ﷺ say that no servant says there is no god but Allah and dies upon it without entering Paradise, and asked three times about a person who had committed zina and stolen. The answer did not change. Al-Bukhari's own note there ties it to repentance and regret, at death or before it. A sister narration from Abu Dharr (RA) is told at 6:151.",
+            "bn": "দ্বিতীয়টি আছে বুখারীতে (৫৮২৭)। আবু যর (রাঃ) নবী ﷺ-কে বলতে শুনলেন, যে বান্দা লা ইলাহা ইল্লাল্লাহ বলে এবং তার উপরই মারা যায়, সে জান্নাতে যাবেই। তিনি তিনবার জিজ্ঞেস করলেন, সে যদি যিনা আর চুরি করে থাকে? জবাব বদলায়নি। সেখানে বুখারীর নিজের মন্তব্য কথাটাকে জুড়ে দেয় তওবা ও অনুশোচনার সঙ্গে, মৃত্যুর সময়ে বা তার আগে। আবু যর (রাঃ)-এর কাছাকাছি আরেকটি বর্ণনার কথা ৬:১৫১-এর আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Someone Still Afraid",
+          "bn": "যার ভয় এখনো কাটেনি"
+        },
+        "p": [
+          {
+            "en": "Perhaps you carry something from years ago and have quietly placed it beyond pardon. If it is less than shirk, this verse names it among what Allah forgives for whom He wills, and repentance is still open to you besides. If it was shirk itself, and you have left it, as-Sa'di's words are for you: whoever turns back is forgiven that too. 4:110 promises that whoever does wrong and then seeks Allah's forgiveness finds Him Forgiving, Merciful, as its reflection explains.",
+            "bn": "হয়তো বহু বছর আগের কোনো কিছু আপনি বয়ে বেড়াচ্ছেন, আর মনে মনে ধরে নিয়েছেন এর মাফ নেই। তা যদি শিরকের চেয়ে ছোট হয়, এ আয়াত তাকে রেখেছে সেই গুনাহের মধ্যে, যা আল্লাহ যাকে চান তাকে মাফ করেন। তার উপর তওবার পথও আপনার জন্য খোলা। আর যদি তা শিরকই হয়ে থাকে, আর আপনি তা ছেড়ে এসে থাকেন, তবে সা'দীর কথা আপনার জন্য: যে ফিরে আসে, তার সেটাও মাফ হয়। ৪:১১০ আয়াত ওয়াদা দেয়, মন্দ কাজ করে যে আল্লাহর কাছে ক্ষমা চায়, সে তাঁকে পাবে ক্ষমাশীল, দয়ালু। ওই আয়াতের আলোচনায় এর ব্যাখ্যা আছে।"
+          },
+          {
+            "en": "Al-Baghawi reports it as related from 'Ali (RA) that this is the most hopeful verse in the Qur'an. At-Tirmidhi (3037) also records a saying of his about this verse and grades it hasan gharib, so only its topic is mentioned. Tonight, then, name the thing you fear to Allah and ask Him. Keep your worship for Him alone. And leave the end of every other person with the One who knows it.",
+            "bn": "বাগাভী আলী (রাঃ) থেকে বর্ণিত বলে জানান, এটি কুরআনের সবচেয়ে আশার আয়াত। এ আয়াত নিয়ে তাঁর একটি কথা তিরমিযীও এনেছেন (৩০৩৭), মান বলেছেন হাসান গরীব। তাই এখানে শুধু বিষয়টুকু বলা হলো। আজ রাতে তাহলে যে জিনিসটাকে ভয় পান, আল্লাহর কাছে তার নাম নিন, আর মাফ চান। ইবাদত রাখুন শুধু তাঁর জন্য। আর অন্য প্রত্যেক মানুষের শেষটা ছেড়ে দিন তাঁর হাতে, যিনি তা জানেন।"
+          }
+        ]
+      }
+    ]
+  },
   "4:49-52": {
     "sections": [
       {

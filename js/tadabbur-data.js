@@ -71083,6 +71083,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every life, long or short, is known to Allah and written; leave the number to Him, judge no one by it, and use well the day you have been given.",
     "lessonBn": "দীর্ঘ হোক বা ছোট, প্রতিটি জীবন আল্লাহর জানা আর লেখা। সংখ্যাটা তাঁর কাছে ছেড়ে দিন, তা দিয়ে কাউকে বিচার করবেন না, আর হাতে পাওয়া দিনটি ভালো কাজে লাগান।"
+  },
+  "4:48": {
+    "reflectionEn": "One sentence holds the heaviest warning and one of the widest hopes. Allah does not forgive that anything be set beside Him, when a person carries it to the grave and never turns back. And everything below that, the sins I can name and the ones I have forgotten, He forgives for whom He wills. So I have no reason to give up on myself, and no right to give up on anyone else. While I am breathing, I can still return, whatever lies behind me. What I must guard is the one trust that matters most: that my worship, my deepest fear and my deepest hope belong to Him alone. The rest I bring to Him tonight, by name, and ask.",
+    "reflectionBn": "একই বাক্যে সবচেয়ে কঠিন সতর্কবাণী, আবার বিরাট এক আশা। কেউ যদি আল্লাহর পাশে অন্য কিছু বসিয়ে রাখে আর না ফিরে তা নিয়েই কবরে যায়, আল্লাহ তা ক্ষমা করেন না। আর এর নিচে যা আছে, যে গুনাহ আমার মনে আছে আর যা ভুলে গেছি, যাকে চান তাকে তিনি মাফ করেন। তাই নিজের ব্যাপারে হাল ছেড়ে দেওয়ার কারণ নেই, অন্যের ব্যাপারে হাল ছাড়ার অধিকারও নেই। যতক্ষণ শ্বাস চলছে, পেছনে যা-ই থাকুক, আমি ফিরতে পারি। আমাকে আগলে রাখতে হবে সবচেয়ে দামি আমানতটা: আমার ইবাদত, আমার গভীরতম ভয় আর গভীরতম আশা যেন শুধু তাঁরই থাকে। বাকি সব আজ রাতে নাম ধরে ধরে তাঁর কাছে নিয়ে যাব, আর মাফ চাইব।",
+    "pointsEn": [
+      "Which old sin have I quietly decided is beyond pardon, and have I ever asked forgiveness for it by name?",
+      "When I am most afraid, whom does my heart run to first, and what does that show me about my trust?",
+      "Have I ever spoken as if I knew that Allah would not forgive a certain person?",
+      "Do I use His mercy as a reason to return, or as a reason to put off returning?",
+      "Whose forgiveness could I ask Allah for tonight, besides my own?"
+    ],
+    "pointsBn": [
+      "পুরোনো কোন গুনাহকে আমি মনে মনে ক্ষমার বাইরে ধরে নিয়েছি? সেটার নাম ধরে কি কখনো মাফ চেয়েছি?",
+      "সবচেয়ে বেশি ভয় পেলে আমার মন প্রথমে কার কাছে ছোটে? তাতে আমার ভরসার কী চেহারা ধরা পড়ে?",
+      "আমি কি কখনো এমনভাবে কথা বলেছি, যেন জানি আল্লাহ অমুককে মাফ করবেন না?",
+      "তাঁর রহমত কি আমাকে ফিরিয়ে আনে, নাকি ফেরাটা পিছিয়ে দেওয়ার অজুহাত হয়ে দাঁড়ায়?",
+      "নিজের পাশাপাশি আজ রাতে আর কার জন্য আল্লাহর কাছে মাফ চাইতে পারি?"
+    ],
+    "lessonEn": "Keep your worship for Allah alone, turn back to Him while you live from whatever you have done, and leave the verdict on every other soul to Him.",
+    "lessonBn": "ইবাদত শুধু আল্লাহর জন্য রাখুন, যা-ই করে থাকুন বেঁচে থাকতে তাঁর কাছে ফিরে আসুন, আর অন্য সবার ফয়সালা তাঁর হাতেই ছেড়ে দিন।"
   }
 };
 
