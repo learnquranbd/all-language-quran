@@ -4431,6 +4431,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:51": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Favour in Two Halves",
+          "bn": "এক নিয়ামতের দুই ভাগ"
+        },
+        "p": [
+          {
+            "en": "Wa-idh waa'adna Musa arba'ina laylah: and when We made an appointment with Musa (AS) for forty nights. The Children of Israel have been told to remember Allah's favour (2:47), and the commentators hear another favour here. As-Sa'di says Allah mentions His kindness to them in promising Musa (AS) forty nights, so as to send down to them the Torah, with its great blessings and wide benefits. The Muyassar adds what the Torah was for: guidance and light for you.",
+            "bn": "ওয়া ইয ওয়া-আদনা মূসা আরবাঈনা লাইলাহ: আর যখন আমি মূসার জন্য চল্লিশ রাতের সময় ঠিক করেছিলাম। বনী ইসরাঈলকে আল্লাহর নিয়ামত মনে করতে বলা হয়েছে (২:৪৭), আর তাফসীরকারেরা এখানে শোনেন আরেকটা নিয়ামতের কথা। সা'দী বলেন, আল্লাহ তাদের প্রতি তাঁর অনুগ্রহের কথা তুলছেন: মূসা (আঃ)-কে তিনি চল্লিশ রাতের ওয়াদা দিয়েছিলেন, যাতে তাদের জন্য তাওরাত নাযিল করেন, যে তাওরাতে আছে বিরাট নিয়ামত আর ব্যাপক কল্যাণ। তাওরাত কিসের জন্য, মুয়াসসার সেটুকু যোগ করে: তোমাদের হিদায়াত আর আলো হিসেবে।"
+          },
+          {
+            "en": "Five Arabic words tell what Allah arranged, and seven tell what was done with the time: then you took the calf after him, while you were wrongdoers. This reflection stays with the appointment: who made it, how long it ran, why it is counted in nights, and what the wait did to those below. How the calf came about is told at 7:148, 20:87 and 20:88. The pardon has its own place at 2:52, and the call to repent at 2:54.",
+            "bn": "আল্লাহ কী ব্যবস্থা করেছিলেন, তা বলে আরবি পাঁচটি শব্দ। সেই সময়টা কীভাবে কাটল, তা বলে সাতটি: তারপর তাঁর চলে যাওয়ার পর তোমরা বাছুরকে গ্রহণ করলে, আর তোমরা ছিলে যালিম। এ লেখা থাকবে নির্ধারিত সময়টুকুর সঙ্গে: কে তা ঠিক করলেন, কত দিনের, রাত দিয়ে গোনা কেন, আর অপেক্ষাটা নিচের মানুষদের কী করল। বাছুর কীভাবে এল, সে কথা আছে ৭:১৪৮, ২০:৮৭ ও ২০:৮৮ আয়াতে। ক্ষমার কথা ২:৫২ আয়াতে, আর তওবার ডাক ২:৫৪ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Vowel, Two Recitations",
+          "bn": "একটি স্বর, দুই কিরাআত"
+        },
+        "p": [
+          {
+            "en": "The first verb is recited in two accepted ways. With a long a, waa'adna, it is the form used when two sides fix a meeting. Al-Qurtubi names for it Mujahid, al-A'raj, al-A'mash, Nafi', Hamza, al-Kisa'i and the reciter Ibn Kathir, who is not the commentator. Without the long a, wa'adna, it is a plain promise. For this he names Abu 'Amr, Abu Ja'far, al-Hasan, Qatada and others, and al-Baghawi says the people of Basra read it so.",
+            "bn": "আয়াতের প্রথম ক্রিয়াটি দুইভাবে পড়া হয়, দুটিই স্বীকৃত কিরাআত। টেনে পড়লে ওয়া-আদনা, দুই পক্ষ মিলে সাক্ষাতের সময় ঠিক করলে যে রূপটি বসে। এ পাঠে কুরতুবী নাম নেন মুজাহিদ, আ'রাজ, আ'মাশ, নাফি, হামযা, কিসাঈ আর কারী ইবন কাসীরের। এই ইবন কাসীর তাফসীরকার ইবন কাসীর নন। না টেনে পড়লে ওয়াআদনা, অর্থাৎ সোজা ওয়াদা। এ পাঠে তিনি নাম নেন আবু আমর, আবু জা'ফর, হাসান, কাতাদা ও আরও কয়েকজনের। বাগাভী বলেন, বসরার লোকেরা এভাবে পড়েন।"
+          },
+          {
+            "en": "Those who preferred wa'adna had a reason. Abu 'Ubayd, in al-Qurtubi, says that fixing a promise from both sides belongs to human beings, while Allah alone gives the promise and the threat. So the Qur'an speaks elsewhere, he says, and he cites 14:22, 48:29 and 8:7. Abu Hatim adds that the two-sided form is mostly used between creatures who are equals, each giving the other his word. The care behind this is easy to respect. No servant stands level with his Lord.",
+            "bn": "যাঁরা ওয়াআদনা বেছে নিয়েছেন, তাঁদের যুক্তি আছে। কুরতুবীর বর্ণনায় আবু উবাইদ বলেন, দুই পক্ষের ওয়াদা মানুষের মধ্যে হয়। ওয়াদা আর সতর্কবাণী দেওয়ার মালিক একা আল্লাহ। তাঁর কথায়, কুরআন অন্য জায়গায়ও এভাবেই বলে, আর তিনি দেখান ১৪:২২, ৪৮:২৯ ও ৮:৭ আয়াত। আবু হাতিম যোগ করেন, দুই পক্ষের রূপটি বেশির ভাগ সময় বসে সমানে সমানে, যেখানে সৃষ্টির একজন আরেকজনকে কথা দেয়। এই সাবধানতার পেছনের আদবটুকু বোঝা যায়। কোনো বান্দাই তার রবের সমান কাতারে দাঁড়ায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Musa Gave in Return",
+          "bn": "মূসা (আঃ)-এর দিক থেকে সাড়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari answers that the community has handed down both recitations, that neither cancels the meaning of the other, and that whoever recites either is right. His reason deserves a slow reading. Allah did not promise Musa (AS) the mountain without Musa being glad of it, for he was content with all that Allah commanded and quick towards what He loves. So Allah promised him intimate speech on the mountain, and Musa promised to come. That Allah alone holds reward and punishment, at-Tabari says, does not change what ordinary words mean.",
+            "bn": "তাবারীর জবাব, দুটি কিরাআতই উম্মত পৌঁছে দিয়েছে, একটির অর্থ আরেকটিকে বাতিল করে না, আর যে যেটাই পড়ুক, সে ঠিক পড়ে। তাঁর কারণটা ধীরে পড়ার মতো। মূসা (আঃ)-এর খুশিমনে সায় ছাড়া আল্লাহ তাঁকে পাহাড়ের ওয়াদা দেননি। কারণ আল্লাহর সব হুকুমেই তিনি রাজি ছিলেন, আর আল্লাহ যা ভালোবাসেন তার দিকে ছুটে যেতেন। তাই আল্লাহ তাঁকে ওয়াদা দিলেন পাহাড়ে একান্ত আলাপের, আর মূসা কথা দিলেন হাজির হওয়ার। তাবারী বলেন, পুরস্কার আর শাস্তি একা আল্লাহর হাতে, তবে তাতে মানুষের সাধারণ কথার অর্থ বদলে যায় না।"
+          },
+          {
+            "en": "Others arrive by shorter roads. Az-Zajjaj, in al-Qurtubi, says that from Allah came the promise and from Musa (AS) the acceptance, and that accepting with obedience stands in the place of a promise in return. As al-Baghawi has it, what came from Allah was the command. An-Nahhas calls waa'adna the better reading, and hears in it nothing of promise and threat: it is like saying, your appointment is on Friday. On az-Zajjaj's reading the meeting is Allah's gift, and still the servant's yes is counted in it.",
+            "bn": "অন্যরা একই জায়গায় পৌঁছান ছোট পথে। কুরতুবীর বর্ণনায় যাজ্জাজ বলেন, আল্লাহর দিক থেকে এসেছিল ওয়াদা, আর মূসা (আঃ)-এর দিক থেকে কবুল করা। আনুগত্যের সঙ্গে কবুল করাটাই পাল্টা ওয়াদার জায়গা নেয়। বাগাভীর বর্ণনায় আল্লাহর দিক থেকে যা এসেছিল, তা হুকুম। নাহহাসের কাছে টেনে পড়াটাই বেশি ভালো। তিনি এতে ওয়াদা বা সতর্কবাণীর কিছু শোনেন না। এ যেন বলা, তোমার সঙ্গে দেখা হবে শুক্রবার। যাজ্জাজের কথা ধরলে সাক্ষাৎটা আল্লাহর দান, তবু বান্দার হ্যাঁ বলাটুকুও তাতে ধরা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Whole Forty, or Its End",
+          "bn": "পুরো চল্লিশ, নাকি তার শেষ"
+        },
+        "p": [
+          {
+            "en": "Does forty nights mean the whole stretch, or the point where it was complete? At-Tabari holds to the whole: all forty nights are inside the appointment. A grammarian of Basra, he reports without naming him, took it as the end of the forty, the way people say, today is forty since so-and-so left. At-Tabari rejects this. It goes against what is related from the early commentators and against the plain wording, and nobody may turn the plain sense into a hidden sense without proof.",
+            "bn": "চল্লিশ রাত মানে কি পুরো সময়টা, নাকি যেখানে তা পূর্ণ হলো সেই মুহূর্ত? তাবারী পুরো সময়ের পক্ষে: চল্লিশের প্রতিটি রাতই নির্ধারিত সময়ের ভেতরে। বসরার এক ব্যাকরণবিদের কথা তিনি নাম না নিয়ে জানান। তাঁর মতে কথাটার মানে চল্লিশের শেষ মাথা, লোকে যেমন বলে, অমুক গেছে আজ চল্লিশ দিন। তাবারী এটা মানেন না। প্রথম যুগের তাফসীরকারদের থেকে যা বর্ণিত, এ তার উল্টো, আয়াতের সোজা কথারও উল্টো। আর দলিল ছাড়া সোজা অর্থকে লুকানো অর্থে ঘুরিয়ে দেওয়ার অধিকার কারও নেই।"
+          },
+          {
+            "en": "Al-Baghawi glosses it the other way, as the passing of the forty, and al-Qurtubi relays from al-Akhfash that a word is left out: the completion of forty nights, as in ask the town (12:82). Yet al-Qurtubi adds at once that all the forty are inside the appointed time. On a calendar the difference is slight. For someone waiting it is not, and this is our own remark: if only the last day counts, the nights before it are empty; if all forty count, each night already belongs to the meeting.",
+            "bn": "বাগাভীর ব্যাখ্যা অন্য দিকে: চল্লিশ রাত পার হওয়া। কুরতুবী আখফাশ থেকে আনেন, এখানে একটা শব্দ উহ্য আছে, চল্লিশ রাতের পূর্ণতা, যেমন 'জনপদকে জিজ্ঞেস করুন' কথাটায় (১২:৮২)। তবে সঙ্গে সঙ্গেই কুরতুবী যোগ করেন, চল্লিশের সবটাই নির্ধারিত সময়ের ভেতরে। ক্যালেন্ডারে এ পার্থক্য সামান্য। যে অপেক্ষা করছে, তার কাছে সামান্য নয়। কথাটা আমাদের নিজেদের: শুধু শেষ দিনটাই গোনায় এলে আগের রাতগুলো ফাঁকা। আর সবগুলো গোনায় এলে প্রতিটি রাতই সেই সাক্ষাতের অংশ।"
+          },
+          {
+            "en": "Which nights they were, the verse does not say. In at-Tabari, Abu al-'Aliya names Dhul-Qa'dah and ten of Dhul-Hijjah. Al-Baghawi writes the same in his own gloss, al-Qurtubi calls it the view of most commentators, and Ibn Kathir passes it on only under the words, it is said. None of them brings a saying of the Prophet ﷺ for it here, so it stays a report and not something settled. How thirty nights became forty is told in the reflection on 7:142.",
+            "bn": "কোন রাতগুলো, আয়াত তা বলে না। তাবারীর বর্ণনায় আবুল আলিয়া বলেন, যুলকা'দা মাস আর যুলহিজ্জার দশটি রাত। বাগাভী নিজের ব্যাখ্যায় তা-ই লেখেন, কুরতুবী একে বলেন বেশির ভাগ তাফসীরকারের মত, আর ইবন কাসীর কথাটা আনেন শুধু 'বলা হয়' বলে। এর পক্ষে এখানে তাঁদের কেউ নবী ﷺ-এর কোনো হাদীস আনেন না। তাই এটি বর্ণনা হয়েই থাকে, চূড়ান্ত কিছু নয়। ত্রিশ রাত কীভাবে চল্লিশ হলো, সে কথা আছে ৭:১৪২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named by Its Nights",
+          "bn": "রাতের নামে গোনা"
+        },
+        "p": [
+          {
+            "en": "A wait like this could have been given in days, and Ibn Kathir does say forty days in his paraphrase. The verse says nights. Al-Qurtubi asks why, and answers that the night comes before the day, so dates are kept by it; the reflection on 7:142 takes that further. Al-Baghawi ties it to the Arabs, whose months follow the moon, and the crescent appears at night. Under the words, it is said, he adds another answer: darkness is older than light, and night was created before day, and he cites 36:37. He does not choose between the two, and the verse itself gives no reason.",
+            "bn": "এমন অপেক্ষার হিসাব দিনেও দেওয়া যেত। ইবন কাসীর তাঁর ব্যাখ্যায় চল্লিশ দিনই বলেন। আয়াত কিন্তু বলে রাত। কুরতুবী প্রশ্ন তোলেন, কেন? তাঁর জবাব, রাত আসে দিনের আগে, তাই তারিখের হিসাব চলে রাত ধরে। এ কথা আরও আছে ৭:১৪২ আয়াতের আলোচনায়। বাগাভী বিষয়টা জোড়েন আরবদের সঙ্গে: তাদের মাস চলত চাঁদ ধরে, আর নতুন চাঁদ ওঠে রাতে। 'বলা হয়' বলে তিনি আরেকটা জবাব আনেন: অন্ধকার আলোর চেয়ে পুরোনো, আর রাত সৃষ্টি হয়েছে দিনের আগে। এর সঙ্গে তিনি আনেন ৩৬:৩৭ আয়াত। দুটির কোনোটিকে তিনি বেছে নেন না, আর আয়াত নিজে কোনো কারণ জানায় না।"
+          },
+          {
+            "en": "An-Naqqash, in al-Qurtubi, finds in the word nights a hint that Musa (AS) fasted through them without a break, and one group of scholars, al-Qurtubi notes, argued from this for joined fasting. That is an inference from one word. The verse mentions no fast, and nothing here is a practice for us. The believers are told to complete the fast until the night (2:187), and the Prophet ﷺ forbade joining one fast to the next: Sahih al-Bukhari (1964), a general hadith not tied to this verse, whose wording is in the reflection on 6:42.",
+            "bn": "কুরতুবীর বর্ণনায় নাক্কাশ রাত শব্দটায় একটা ইঙ্গিত পান: মূসা (আঃ) রাতেও না ভেঙে একটানা রোযা রেখেছিলেন। কুরতুবী জানান, আলিমদের একটি দল এ থেকে একটানা রোযার পক্ষে দলিল টেনেছেন। এটি একটা শব্দ থেকে টানা সিদ্ধান্ত। আয়াতে রোযার কোনো কথা নেই, আর এখানে আমাদের জন্য আমলের কোনো নিয়মও নেই। মুমিনদের বলা হয়েছে রাত পর্যন্ত রোযা পূর্ণ করতে (২:১৮৭), আর নবী ﷺ এক রোযার সঙ্গে পরের রোযা জুড়ে দিতে নিষেধ করেছেন: সহীহ বুখারী (১৯৬৪)। হাদীসটি সাধারণ, এ আয়াতের সঙ্গে বাঁধা নয়। এর ভাষ্য আছে ৬:৪২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Twenty Days Counted as Forty",
+          "bn": "বিশ দিনকে চল্লিশ গোনা"
+        },
+        "p": [
+          {
+            "en": "What did the wait do to those below? As-Suddi, in at-Tabari, gives a detail that al-Baghawi and al-Qurtubi also carry, without his name: the people counted each day as one and each night as another, so that twenty days made up their forty. In al-Qurtubi they then say that Musa (AS) had failed to keep his appointment with them. Al-Baghawi also records a different account, in which the trouble came in the ten added nights; that one is told at 7:142. These are reports. The verse itself mentions no such counting.",
+            "bn": "অপেক্ষা নিচের মানুষদের কী করল? তাবারীতে সুদ্দী একটা খুঁটিনাটি জানান, বাগাভী আর কুরতুবীও তা আনেন তাঁর নাম না নিয়ে: লোকেরা প্রতিটি দিনকে ধরল এক, প্রতিটি রাতকে ধরল আরেক। ফলে বিশ দিনেই তাদের চল্লিশ পুরে গেল। কুরতুবীর বর্ণনায় এরপর তারা বলে, মূসা (আঃ) তাদের সঙ্গে ঠিক করা সময় রাখেননি। বাগাভী ভিন্ন আরেকটা বর্ণনাও আনেন, তাতে বিপদটা আসে বাড়তি দশটি রাতে। সে কথা আছে ৭:১৪২ আয়াতের আলোচনায়। এগুলো বর্ণনা। আয়াত নিজে এমন কোনো গোনার কথা বলে না।"
+          },
+          {
+            "en": "As-Sa'di keeps to what the verse shows: they did not hold out until the term was complete. The Muyassar is sharper: you seized the chance of his being away for this short while. One describes impatience, the other an opening. Both are easy to recognise. Some days the wait is too long for me; on others I am relieved that nobody is looking. And whatever the report is worth, its arithmetic is familiar. I change how I count until the time seems to be up, and then I blame the one I was waiting for.",
+            "bn": "সা'দী থাকেন আয়াত যা দেখায় তার সঙ্গে: মেয়াদ পূর্ণ হওয়া পর্যন্ত তারা সবর করতে পারেনি। মুয়াসসারের কথা আরও ধারালো: তাঁর এই অল্প সময়ের অনুপস্থিতিকে তোমরা সুযোগ হিসেবে নিলে। একটায় অধৈর্যের ছবি, অন্যটায় সুযোগ নেওয়ার। দুটোই আমাদের চেনা। কোনো দিন অপেক্ষা আমার কাছে বড্ড লম্বা, আবার কোনো দিন কেউ দেখছে না ভেবে আমি হালকা বোধ করি। বর্ণনাটার ওজন যা-ই হোক, এর হিসাবটা পরিচিত। গোনার নিয়ম বদলাতে থাকি, যতক্ষণ না মনে হয় সময় ফুরিয়েছে। তারপর যাঁর অপেক্ষায় ছিলাম, দোষ দিই তাঁকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After Him, Already Wrongdoers",
+          "bn": "তাঁর পরে, যুলমের ভেতরেই"
+        },
+        "p": [
+          {
+            "en": "Thumma ittakhadhtumu l-'ijla min ba'dihi: then you took the calf after him. Took it as what? The sentence does not say, and at-Tabari, al-Baghawi and al-Qurtubi supply the answer: as a god. At-Tabari refers the pronoun in after him to Musa (AS): after he had parted from you on his way to the meeting, in the very days of the appointment. On this reading the verse's two halves fall in the same days, one on the mountain and one below it. Another way to hear the phrase is weighed at 2:92.",
+            "bn": "ছুম্মাত তাখাযতুমুল ইজলা মিম বা'দিহী: তারপর তাঁর চলে যাওয়ার পর তোমরা বাছুরকে গ্রহণ করলে। কী হিসেবে গ্রহণ করলে? বাক্যে তা বলা নেই। তাবারী, বাগাভী আর কুরতুবী জবাবটা বসিয়ে দেন: ইলাহ হিসেবে। 'তাঁর পরে' কথাটার সর্বনাম তাবারী ফেরান মূসা (আঃ)-এর দিকে: তিনি সাক্ষাতের দিকে রওনা হয়ে তোমাদের ছেড়ে যাওয়ার পর, সেই নির্ধারিত দিনগুলোর মধ্যেই। এভাবে পড়লে আয়াতের দুই ভাগ ঘটছে একই দিনগুলোতে, একটা পাহাড়ে, আরেকটা তার নিচে। কথাটা শোনার আরেকটা উপায় আছে ২:৯২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Wa antum zalimun: while you were wrongdoers. Al-Qurtubi reads it as a clause of state, so it describes them as they were in the act. At-Tabari explains the word from its root, putting a thing where it does not belong: worship is due to none but Allah, and you put it elsewhere. Al-Baghawi says the same and joins to it, harming yourselves by disobedience. What as-Sa'di hears in the phrase, about knowing the wrong, is told at 2:52.",
+            "bn": "ওয়া আনতুম যালিমূন: আর তোমরা ছিলে যালিম। কুরতুবী একে পড়েন অবস্থার বর্ণনা হিসেবে, অর্থাৎ কাজটা করার সময়ই তারা এমন ছিল। তাবারী শব্দটা বোঝান তার মূল থেকে: কোনো জিনিসকে এমন জায়গায় রাখা, যা তার জায়গা নয়। ইবাদত আল্লাহ ছাড়া আর কারও পাওনা নয়, অথচ তোমরা তা রাখলে অন্যখানে। বাগাভীও এ কথা বলেন, সঙ্গে জুড়ে দেন: নাফরমানি করে তোমরা নিজেদেরই ক্ষতি করছিলে। জেনেশুনে অন্যায় করার যে কথা সা'দী এখানে শোনেন, তা আছে ২:৫২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The you is spoken to later ears. At-Tabari says Allah is telling those of the Children of Israel who opposed the Prophet ﷺ in his time what their forefathers had done, though favour had followed favour. This needs saying plainly. The verse describes what some people did in the time of Musa (AS). It licenses nothing against any living person or community, Jewish neighbours included. Nor did everyone below join in: Harun (AS) warned them, and his words are at 20:90.",
+            "bn": "'তোমরা' বলে ডাকা হচ্ছে পরের যুগের মানুষকে। তাবারী বলেন, নবী ﷺ-এর সময়ে বনী ইসরাঈলের যারা তাঁর বিরোধিতা করেছিল, আল্লাহ তাদের জানাচ্ছেন তাদের পূর্বপুরুষেরা কী করেছিল, অথচ নিয়ামতের পর নিয়ামত আসছিল। একটা কথা সোজাসুজি বলা দরকার। মূসা (আঃ)-এর যুগের কিছু মানুষ যা করেছিল, আয়াত তারই বর্ণনা দেয়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে তা কিছুরই অনুমতি দেয় না, ইহুদি প্রতিবেশীর বিরুদ্ধেও নয়। নিচের সবাই যে এতে যোগ দিয়েছিল, তা-ও নয়। হারূন (আঃ) তাদের সাবধান করেছিলেন, তাঁর কথা আছে ২০:৯০ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Guide Is Away",
+          "bn": "পথ দেখানো মানুষটি যখন দূরে"
+        },
+        "p": [
+          {
+            "en": "Musa (AS) was away by Allah's own appointment, and he was to come back with a Book for them. The absence was for their sake. Most believers know some version of it. A teacher moves, a parent dies, Ramadan ends, the friend who woke me for Fajr changes cities, and part of what I took for faith turns out to have been their company. The verse lets me ask what is left before the day comes when I have to find out.",
+            "bn": "মূসা (আঃ) দূরে ছিলেন আল্লাহরই ঠিক করা সময়ে, আর তাঁর ফেরার কথা তাদের জন্য কিতাব নিয়ে। দূরে থাকাটা ছিল তাদেরই জন্য। এমন কিছু বেশির ভাগ মুমিনেরই চেনা। শিক্ষক চলে যান, মা বা বাবা মারা যান, রমযান শেষ হয়, ফজরে ডেকে দেওয়া বন্ধুটি অন্য শহরে চলে যায়। তখন দেখা যায়, যাকে নিজের ঈমান ভাবতাম তার একটা অংশ ছিল তাদের সঙ্গ। কী বাকি থাকে, তা ঠেকে জানার দিন আসার আগেই এ আয়াত আমাকে প্রশ্নটা করতে দেয়।"
+          },
+          {
+            "en": "This community has known the greatest such parting. On the day the Prophet ﷺ died, Abu Bakr (RA) reminded the people that Allah, whom they worshipped, does not die, and recited 3:144. Al-Bukhari (4452) records it, and the reflection on that verse gives the words. The pairing is ours; the commentaries read here attach no saying of the Prophet ﷺ to 2:51 and give no occasion for its revelation. Guides are sent, and they leave. Worship was never owed to them.",
+            "bn": "এমন বিদায়ের সবচেয়ে বড়টা এই উম্মত দেখেছে। যেদিন নবী ﷺ ইন্তেকাল করেন, আবু বকর (রাঃ) মানুষকে মনে করিয়ে দিয়েছিলেন, যাঁর ইবাদত তারা করে, তাঁর মৃত্যু নেই। তারপর পড়েছিলেন ৩:১৪৪ আয়াত। বুখারী (৪৪৫২) তা বর্ণনা করেছেন, কথাগুলো আছে ওই আয়াতের আলোচনায়। দুটোকে পাশাপাশি রাখাটা আমাদের কাজ। এখানে দেখা তাফসীরগুলো ২:৫১ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জোড়ে না, নাযিলের কোনো উপলক্ষও জানায় না। পথ দেখানোর মানুষ আসেন, আবার চলেও যান। ইবাদত কোনো দিনই তাঁদের পাওনা ছিল না।"
+          },
+          {
+            "en": "So prepare for the gap before it opens. Choose one act of worship this week that no person reminds me of, and keep it small enough to last. When an answer is late, say only what I know, that it is late. When nobody is watching, ask what I am leaning on just now, and whether it could ever hear me. Then, in words of our own and not a narrated prayer: O Allah, keep me with You when those who taught me are away.",
+            "bn": "তাই ফাঁকটা তৈরি হওয়ার আগেই প্রস্তুতি নিই। এ সপ্তাহে এমন একটা ইবাদত বেছে নিই, যার কথা কোনো মানুষ আমাকে মনে করিয়ে দেয় না। সেটা এমন ছোট রাখি, যেন টিকে থাকে। কোনো জবাব আসতে দেরি হলে শুধু যা জানি তা-ই বলি: দেরি হচ্ছে। কেউ যখন দেখছে না, নিজেকে জিজ্ঞেস করি, এ মুহূর্তে কিসের উপর ভর দিয়ে আছি, আর তা কি কোনো দিন আমার কথা শুনতে পাবে? তারপর নিজেদের ভাষায় বলি, এটি বর্ণিত কোনো দোয়া নয়: হে আল্লাহ, যাঁরা আমাকে শিখিয়েছেন তাঁরা যখন দূরে, তখনও আমাকে আপনার সঙ্গে রাখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "2:52": {
     "sections": [
       {

@@ -70943,6 +70943,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let a grieving person's time belong to them: keep an honest hope patiently, never press for a promise in private, and remember that Allah knows your heart and forgives.",
     "lessonBn": "শোকের সময়টুকু শোকার্ত মানুষের নিজের। সৎ আশা থাকলে ধৈর্য ধরে তা মনে রাখুন, আড়ালে কথা আদায়ের চাপ দেবেন না, আর মনে রাখুন, আল্লাহ মনের খবর জানেন এবং ক্ষমা করেন।"
+  },
+  "2:51": {
+    "reflectionEn": "Someone who kept them on the path has gone up a mountain, by an appointment Allah made, to bring them back a Book. It is forty nights. Below, the waiting begins to feel like being left. Before the nights are over, the worship they owed to Allah has been given to a calf, and the verse says it without decoration: after him, while you were wrongdoers. He was away for their sake, and they used his absence. I know smaller versions of this. The teacher moves away, the month of fasting ends, the one who used to wake me for prayer is gone, and something I called faith goes quiet. What in me was for Allah, and what was only for the company?",
+    "reflectionBn": "যিনি তাদের পথে ধরে রাখতেন, তিনি পাহাড়ে গেছেন। সময়টা আল্লাহরই ঠিক করা, আর তিনি ফিরবেন তাদের জন্য কিতাব নিয়ে। চল্লিশ রাতের জন্য। কিন্তু নিচে যারা রয়ে গেল, অপেক্ষাটা তাদের কাছে ফেলে যাওয়ার মতো লাগতে শুরু করল। রাতগুলো ফুরানোর আগেই আল্লাহর পাওনা ইবাদত চলে গেল এক বাছুরের কাছে। আয়াত কথাটা বলে কোনো সাজগোজ ছাড়া: তাঁর চলে যাওয়ার পর, আর তোমরা ছিলে যালিম। তিনি দূরে ছিলেন তাদেরই জন্য, আর তারা সেই দূরে থাকাটাকেই কাজে লাগাল। এর ছোট ছোট রূপ আমার চেনা। শিক্ষক অন্য শহরে চলে যান, রোযার মাস শেষ হয়, যিনি নামাযের জন্য ডেকে দিতেন তিনি আর নেই। তখন যাকে ঈমান ভাবতাম, তার কিছুটা চুপ হয়ে যায়। আমার ভেতরে কোনটুকু ছিল আল্লাহর জন্য, আর কোনটুকু শুধু সঙ্গের জন্য?",
+    "pointsEn": [
+      "Who keeps me close to Allah right now, and what would I still do if that person were away for forty nights?",
+      "Which act of worship did I drop when no one was left to notice it?",
+      "Where have I decided that a delay means a broken promise, when all I really know is that it is late?",
+      "When something I trusted leaves a gap, what do I reach for first to fill it?",
+      "Is there someone whose absence is for my good, whom I have been quietly blaming for it?"
+    ],
+    "pointsBn": [
+      "এ মুহূর্তে কে আমাকে আল্লাহর কাছাকাছি রাখছেন? তিনি চল্লিশ রাত না থাকলে আমি নিজে থেকে কোন আমলগুলো চালিয়ে যেতাম?",
+      "দেখার কেউ ছিল না বলে কোন ইবাদতটা আমি ছেড়ে দিয়েছি?",
+      "কোথায় আমি দেরিকে ওয়াদা ভাঙা বলে ধরে নিয়েছি, অথচ আমার জানা শুধু এটুকু যে দেরি হচ্ছে?",
+      "ভরসার কিছু সরে গিয়ে ফাঁকা জায়গা তৈরি হলে তা ভরতে আমি সবার আগে কিসের দিকে হাত বাড়াই?",
+      "এমন কেউ কি আছেন, যিনি আমারই ভালোর জন্য দূরে, অথচ মনে মনে আমি তাঁকেই দোষ দিচ্ছি?"
+    ],
+    "lessonEn": "When the one who reminds you of Allah is away, wait with what you were taught, and let neither the delay nor the empty place hand your worship to anything else.",
+    "lessonBn": "যিনি আল্লাহর কথা মনে করিয়ে দেন, তিনি দূরে থাকলে যা শিখেছেন তা নিয়েই অপেক্ষা করুন। দেরি বা শূন্যতা যেন আপনার ইবাদত অন্য কিছুর হাতে তুলে না দেয়।"
   }
 };
 
