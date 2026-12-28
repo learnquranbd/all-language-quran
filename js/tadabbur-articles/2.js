@@ -5047,6 +5047,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:57": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Thunderbolt, Shade",
+          "bn": "বজ্রের পরে এল ছায়া"
+        },
+        "p": [
+          {
+            "en": "Wa zallalna 'alaykumu l-ghamama wa anzalna 'alaykumu l-manna wa s-salwa: and We shaded you with the cloud, and sent down to you the manna and the quails. Ibn Kathir marks the turn. Having recalled the harms He held off from them, Allah begins to recall the favours He poured over them. The verses just before told of a thunderbolt and a return from death; the reflection on 2:55 and 2:56 has that story. Here nothing strikes.",
+            "bn": "ওয়া যাল্লালনা আলাইকুমুল গামামা ওয়া আনযালনা আলাইকুমুল মান্না ওয়াস সালওয়া: আর আমি তোমাদের উপর মেঘের ছায়া দিলাম, তোমাদের কাছে নামালাম মান্না ও সালওয়া। কথা যে এখানে মোড় নিল, ইবন কাসীর তা ধরিয়ে দেন। যেসব বিপদ আল্লাহ তাদের থেকে সরিয়েছেন, সেগুলো বলা হলো; এবার শুরু হলো যে নিয়ামত তিনি ঢেলে দিয়েছেন তার কথা। ঠিক আগে ছিল বজ্র, আর মৃত্যুর পর ফিরে আসা; সে কাহিনি আছে ২:৫৫ ও ২:৫৬ আয়াতের আলোচনায়। এখানে কোনো আঘাত নেই।"
+          },
+          {
+            "en": "At-Tabari ties the two scenes together. He joins We shaded you to the words before it, We raised you after your death, so that both lead to the purpose named in 2:56: that perhaps you would give thanks. On his reading the cloud and the food are further items in one count of favours, and thanks is what the count is for. As-Sa'di adds where they were: in the wandering, in open land empty of shade and of ample provision.",
+            "bn": "তাবারী দুই দৃশ্যকে এক সুতায় গাঁথেন। তাঁর মতে 'আমি তোমাদের ছায়া দিলাম' কথাটি জুড়ে আছে আগের কথার সঙ্গে: মৃত্যুর পর আমি তোমাদের আবার জীবিত করলাম। তাই দুটোরই লক্ষ্য এক, যা ২:৫৬ আয়াতে বলা: যাতে তোমরা শুকরিয়া আদায় করো। এভাবে পড়লে মেঘ আর খাবার নিয়ামতের একই তালিকার পরের দুটি নাম, আর তালিকাটা শোনানো হচ্ছে শোকরের জন্যই। তারা তখন কোথায় ছিল, সা'দী তা যোগ করেন: পথ হারিয়ে ঘুরছিল এমন খোলা প্রান্তরে, যেখানে ছায়া নেই, রিযিকের প্রাচুর্যও নেই।"
+          },
+          {
+            "en": "How did the gifts come? At-Tabari says the scholars differed. In Ibn Ishaq's account Musa (AS) called on his Lord when the heat hurt the people, and the cloud shaded them; he prayed for provision, and the manna and quails came down. In as-Suddi's account the people ask about water and food first, and about shade only later. The verse settles no order; it says who gave. Why they were in that wilderness is told in the reflection on 5:25 and 5:26.",
+            "bn": "দানগুলো এল কীভাবে? তাবারী জানান, আলেমদের বর্ণনা এক নয়। ইবন ইসহাকের বর্ণনায় গরমে কওম কষ্ট পেলে মূসা (আঃ) রবকে ডাকলেন, আর মেঘ তাদের ছায়া দিল। তিনি রিযিকের জন্য দোয়া করলেন, নেমে এল মান্না ও সালওয়া। সুদ্দীর বর্ণনায় লোকেরা আগে পানি ও খাবারের কথা তোলে, ছায়ার কথা আসে পরে। আয়াত কোনো ক্রম ঠিক করে দেয় না; শুধু বলে দেয়, দিয়েছেন কে। তারা ওই প্রান্তরে কেন ছিল, তা আছে ৫:২৫ ও ৫:২৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Hung Over Them",
+          "bn": "মাথার উপরে কী ছিল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes the word ghamam back to covering. It is whatever covers the sky and hides it from those who look, cloud or dark dust or anything else, and the Arabs call every covered thing maghmum. Al-Qurtubi gives the same root for a crescent that is hidden by cloud. The verb he explains as: We made it over you like a canopy.",
+            "bn": "গামাম শব্দটিকে তাবারী ফিরিয়ে নেন ঢেকে রাখার অর্থে। আকাশকে যা ঢেকে দেয়, দর্শকের চোখ থেকে আড়াল করে, তা-ই গামাম: মেঘ হোক, কালো ধুলা হোক বা অন্য কিছু। আরবরা ঢাকা পড়া যেকোনো জিনিসকে বলে মাগমূম। মেঘে ঢাকা নতুন চাঁদের বেলায়ও এ ধাতু চলে, কুরতুবী তা দেখান। ক্রিয়াটির অর্থ তিনি করেন: আমি একে তোমাদের উপর ছাউনির মতো করে দিলাম।"
+          },
+          {
+            "en": "Was it ordinary cloud? As-Suddi, in al-Qurtubi, says white cloud, which kept off the sun by day and cleared at the end so that they had moonlight by night. Al-Baghawi has thin white cloud, better than rain cloud. Mujahid, in at-Tabari, says it was not cloud, though another chain from him says it was in the place of cloud. Ibn Abbas, through Ibn Jurayj, calls it cooler and better than this cloud of ours.",
+            "bn": "এ কি সাধারণ মেঘ ছিল? কুরতুবীর আনা কথায় সুদ্দী বলেন, সাদা মেঘ। দিনে তা রোদ ঠেকাত, শেষে সরে যেত, যেন রাতে তারা চাঁদের আলো পায়। বাগাভী বলেন পাতলা সাদা মেঘ, বৃষ্টির মেঘের চেয়ে ভালো। তাবারীর বর্ণনায় মুজাহিদ বলেন, তা মেঘ ছিল না; তবে তাঁর থেকেই আরেক সূত্রে আছে, তা ছিল মেঘের জায়গায়। ইবন জুরাইজের সূত্রে ইবন আব্বাস বলেন, তা আমাদের এই মেঘের চেয়ে শীতল ও উত্তম।"
+          },
+          {
+            "en": "The reports from both men also tie it to the cloud of the Day of Resurrection; the reflection on 2:210 treats that cloud, and nothing is added here. Ibn Kathir thinks Mujahid means that it was not of the kind we know, but finer. At-Tabari declines to choose: since the word fits anything that veils the sky, it makes cloud no likelier than something else. The shade is certain from the verse. What it was made of stays open.",
+            "bn": "দুজনের বর্ণনাতেই একে জোড়া হয়েছে কিয়ামতের দিনের মেঘের সঙ্গেও। সে মেঘের কথা আছে ২:২১০ আয়াতের আলোচনায়, এখানে কিছু যোগ করা হলো না। ইবন কাসীর মনে করেন, মুজাহিদ বোঝাতে চান, তা আমাদের চেনা মেঘের জাতের নয়, আরও সুন্দর। তাবারী কোনোটি বেছে নেন না। আকাশ ঢাকে এমন সবকিছুতেই শব্দটি খাটে, তাই মেঘ হওয়ার সম্ভাবনা অন্য কিছুর চেয়ে বেশি নয়। ছায়াটুকু আয়াত থেকেই নিশ্চিত। কী দিয়ে তা গড়া, সে প্রশ্ন খোলা থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gum, Honey, Syrup or Bread",
+          "bn": "আঠা, মধু, সিরাপ, না রুটি"
+        },
+        "p": [
+          {
+            "en": "What was the manna? At-Tabari opens by saying that the interpreters differed. Mujahid said a gum. Qatada said it came down on them like snow, and in Ibn Kathir he adds: whiter than milk, sweeter than honey. Ikrima, also in Ibn Kathir, said something like dew, resembling thick syrup. Ar-Rabi' ibn Anas said a drink like honey, which they mixed with water. Ibn Zayd said honey that came down from the sky. Wahb ibn Munabbih said thin bread.",
+            "bn": "মান্না কী ছিল? তাবারী শুরুতেই জানান, তাফসীরবিদদের মত এক নয়। মুজাহিদ বলেন, আঠা। কাতাদা বলেন, তা তাদের উপর নামত বরফের মতো; ইবন কাসীরে তাঁর কথায় আরও আছে, দুধের চেয়ে সাদা, মধুর চেয়ে মিষ্টি। ইবন কাসীরেই ইকরিমা বলেন, শিশিরের মতো কিছু, ঘন সিরাপের সঙ্গে যার মিল। রাবী ইবন আনাস বলেন, মধুর মতো পানীয়, তারা পানিতে মিশিয়ে খেত। ইবন যায়দ বলেন, আকাশ থেকে নামা মধু। ওয়াহব ইবন মুনাব্বিহ বলেন, পাতলা রুটি।"
+          },
+          {
+            "en": "Others say where it was found. Ibn Abbas said it came down on their trees, and they went out to it in the morning and ate what they wished. Ash-Sha'bi said it is what falls on trees; at-Tabari also has from him that the honey people know is one part in seventy of the manna. Al-Baghawi and al-Qurtubi both report that most commentators take it as turanjabin, and Ma'arif al-Qur'an, in its English, writes honeydew.",
+            "bn": "কেউ কেউ বলেন তা কোথায় মিলত। ইবন আব্বাস বলেন, তা নামত তাদের গাছের উপর; সকালে তারা সেখানে যেত, আর যত ইচ্ছা খেত। শা'বী বলেন, গাছের উপর যা পড়ে, তা-ই মান্না। তাবারী তাঁর আরেকটি কথাও আনেন: মানুষের চেনা এই মধু মান্নার সত্তর ভাগের একটি ভাগ। বাগাভী ও কুরতুবী দুজনেই জানান, অধিকাংশ তাফসীরবিদের মতে তা ছিল তুরুনজাবীন। মাআরিফুল কুরআনের ইংরেজি পাঠে আছে হানিডিউ।"
+          },
+          {
+            "en": "A third group listens to the word itself, which Ma'arif al-Qur'an explains as a gift or favour. Az-Zajjaj, in al-Baghawi, says manna as a whole is what Allah bestows without toil, and as-Sa'di calls it a comprehensive name for every good provision that comes that way. Ibn Kathir finds the descriptions near to each other. What seems to him the meaning, and he adds that Allah knows best, is all the food, drink and other things Allah favoured them with that took no work of theirs.",
+            "bn": "তৃতীয় একদল কান দেন খোদ শব্দটিতে; মাআরিফুল কুরআন এর মানে বলে দান বা অনুগ্রহ। বাগাভীর আনা কথায় যাজ্জাজ বলেন, আল্লাহ বিনা কষ্টে যা দান করেন, সব মিলিয়ে তা-ই মান্না। সা'দীর কাছেও এটি এক ব্যাপক নাম, বিনা কষ্টে পাওয়া প্রতিটি ভালো রিযিকের নাম। ইবন কাসীর দেখেন, বর্ণনাগুলো কাছাকাছি। তাঁর কাছে যা স্পষ্ট মনে হয়, আর সঙ্গে তিনি বলেন আল্লাহই ভালো জানেন, তা হলো: তাদের কোনো মেহনত ছাড়া আল্লাহ যত খাবার, পানীয় ও অন্য জিনিস দিয়েছেন, সবই এর মধ্যে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truffles in the Same Family",
+          "bn": "একই পরিবারে কামআহ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir rests that view on a hadith, which at-Tabari, al-Baghawi and al-Qurtubi also bring here. Sa'id ibn Zayd (RA) narrates that the Prophet ﷺ counted truffles as part of the manna, and spoke of their water and the eye. It is in al-Bukhari (4478) and Muslim (2049), and some of Muslim's wordings add: the manna that Allah sent down on the Children of Israel. At-Tirmidhi (2067) grades it hasan sahih. The full wording is in the reflection on 20:80.",
+            "bn": "এই মতের ভিত্তি হিসেবে ইবন কাসীর একটি হাদীস আনেন। তাবারী, বাগাভী ও কুরতুবীও এখানে তা এনেছেন। সাঈদ ইবন যায়দ (রাঃ) বর্ণনা করেন, নবী ﷺ কামআহ নামের ছত্রাককে মান্নার মধ্যে গুনেছেন, আর তার পানি ও চোখের কথা বলেছেন। হাদীসটি আছে বুখারী (৪৪৭৮) ও মুসলিমে (২০৪৯)। মুসলিমের কোনো কোনো ভাষ্যে বাড়তি আছে: সেই মান্না, যা আল্লাহ বনী ইসরাঈলের উপর নামিয়েছিলেন। তিরমিযী (২০৬৭) একে বলেছেন হাসান সহীহ। পুরো কথাগুলো আছে ২০:৮০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Why would something that grows in the ground be counted with something sent down? Al-Qurtubi gives two answers. Scholars he calls ours take it to show that truffles were among the things Allah created for them in that wilderness. Abu 'Ubayd says the likeness is in the ease: no seed, no watering, no tending. The hadith is mentioned here only for what it says of the manna, and nothing here is medical guidance.",
+            "bn": "মাটিতে যা জন্মায়, তাকে আকাশ থেকে নামা জিনিসের সঙ্গে গোনা হলো কেন? কুরতুবী দুটি জবাব দেন। যাঁদের তিনি 'আমাদের আলেমগণ' বলেন, তাঁদের মতে এতে বোঝা যায়, ওই প্রান্তরে আল্লাহ তাদের জন্য যা সৃষ্টি করেছিলেন, কামআহ তার মধ্যে ছিল। আবু উবাইদ বলেন, মিলটা সহজে পাওয়ায়: বীজ লাগে না, সেচ লাগে না, যত্ন লাগে না। হাদীসটি এখানে এসেছে শুধু মান্না সম্পর্কে তার কথাটুকুর জন্য; এখানকার কোনো কথা চিকিৎসার পরামর্শ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Bird Was the Salwa",
+          "bn": "সালওয়া কোন পাখি"
+        },
+        "p": [
+          {
+            "en": "As-salwa, says at-Tabari, is the name of a bird that resembles the quail, and one word serves for a single bird and for many. Ash-Sha'bi and ad-Dahhak said it is the quail. Ibn Abbas is reported both ways: the quail, and a bird like it. Ar-Rabi' ibn Anas said a bird like the quail that used to come to them. As-Suddi said larger than the quail, Qatada a bird that the south wind gathered to them, and Wahb a fat bird like the pigeon.",
+            "bn": "তাবারী বলেন, সালওয়া এমন এক পাখির নাম, যা দেখতে বটের পাখির মতো; একটি পাখি হোক বা অনেক, শব্দ একটিই। শা'বী ও দাহহাক বলেন, এ বটের পাখিই। ইবন আব্বাস থেকে দুই রকমই বর্ণিত: বটের পাখি, আবার বটেরের মতো এক পাখি। রাবী ইবন আনাস বলেন, বটেরের মতো পাখি, যা তাদের কাছে আসত। সুদ্দী বলেন, বটেরের চেয়ে বড়। কাতাদা বলেন, দক্ষিণা বাতাস এ পাখিদের তাদের কাছে জড়ো করত। ওয়াহব বলেন, কবুতরের মতো মোটাসোটা পাখি।"
+          },
+          {
+            "en": "One reading leaves birds behind. Ibn 'Atiyya held that the commentators agree on a bird, and that a poet of Hudhayl was mistaken when he used the word for honey. Al-Qurtubi replies that this claim of agreement is not sound. Al-Mu'arrij, a scholar of language and tafsir, said it is honey, and that the tribe of Kinana speak so; al-Jawhari gives honey too, and calls no one mistaken. The verse itself adds no detail.",
+            "bn": "একটি মত পাখি ছেড়ে অন্য দিকে যায়। ইবন আতিয়্যার দাবি, তাফসীরবিদরা একমত যে এ পাখি, আর হুযাইল গোত্রের যে কবি শব্দটি মধু অর্থে এনেছেন, তিনি ভুল করেছেন। কুরতুবীর জবাব, একমত হওয়ার এই দাবি ঠিক নয়। ভাষা ও তাফসীরের আলেম মুআররিজ বলেছেন, এর মানে মধু, কিনানা গোত্র এভাবেই বলে। জাওহারীও মধু অর্থ দিয়েছেন, কাউকে ভুল বলেননি। আয়াত নিজে থেকে কোনো বিবরণ যোগ করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good Things, and Permission to Enjoy",
+          "bn": "ভালো জিনিস, উপভোগের অনুমতি"
+        },
+        "p": [
+          {
+            "en": "Kulu min tayyibati ma razaqnakum: eat of the good things We have provided you. At-Tabari points out that the words and We said to you are left unspoken, because the address already shows them. Ibn Kathir hears three things in the command: permission, guidance, and a reminder of favour. Al-Muyassar adds what went with it: and do not go against your religion.",
+            "bn": "কুলূ মিন তায়্যিবাতি মা রাযাকনাকুম: আমি তোমাদের যে রিযিক দিয়েছি, তার ভালো জিনিসগুলো খাও। তাবারী ধরিয়ে দেন, 'আর আমি তোমাদের বললাম' কথাটা উহ্য, কারণ সম্বোধন থেকেই তা বোঝা যায়। ইবন কাসীর এ হুকুমে তিনটি জিনিস শোনেন: অনুমতি, পথনির্দেশ আর অনুগ্রহ মনে করিয়ে দেওয়া। মুয়াসসার সঙ্গের কথাটাও বলে: আর তোমাদের দ্বীনের বিরুদ্ধে যেয়ো না।"
+          },
+          {
+            "en": "What makes them good? Al-Baghawi says they are the lawful things. At-Tabari reports that reading and prefers another, what people enjoy eating, since the verse describes the pleasant living they had been given, and delight suits that better than the ruling that it was allowed. Al-Qurtubi holds both: here the word brings together the lawful and the delicious. Enjoyment, then, is part of what was given.",
+            "bn": "ভালো বলা হলো কেন? বাগাভী বলেন, এগুলো হালাল জিনিস। তাবারী এ মত জানিয়ে অন্যটিকে এগিয়ে রাখেন: যা খেতে ভালো লাগে, সুস্বাদু। কারণ আয়াত বলছে তাদের দেওয়া আরামের জীবনের কথা, আর সেখানে হালাল হওয়ার খবরের চেয়ে স্বাদের কথাই বেশি মানায়। কুরতুবী দুটোই রাখেন: এখানে শব্দটি হালাল ও সুস্বাদু, দুই অর্থকে এক করেছে। উপভোগটাও তাহলে দানেরই অংশ।"
+          },
+          {
+            "en": "Around this command the commentaries place a rule that the verse does not state. Qatada, in Ibn Kathir, says each took enough for the day, and more than that spoiled, except on the sixth day, when they took for the seventh as well. Ibn Jurayj, in at-Tabari, says much the same. Al-Baghawi and Ma'arif al-Qur'an say they were told not to store the food, and did. These are reports. The limit the Qur'an itself sets is in 20:81: do not transgress in it.",
+            "bn": "এই হুকুমের পাশে তাফসীরগুলো এমন এক নিয়ম রাখে, যা আয়াতে নেই। ইবন কাসীরে কাতাদা বলেন, প্রত্যেকে দিনের দরকারটুকু নিত, বেশি নিলে নষ্ট হয়ে যেত। শুধু ষষ্ঠ দিনে তারা সপ্তম দিনের জন্যও নিত। তাবারীর বর্ণনায় ইবন জুরাইজের কথাও প্রায় এমন। বাগাভী ও মাআরিফুল কুরআন বলে, খাবার জমাতে মানা ছিল, তবু তারা জমিয়েছিল। এগুলো বর্ণনা। কুরআন নিজে যে সীমা টেনেছে, তা আছে ২০:৮১ আয়াতে: এতে সীমা ছাড়িয়ো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Loss Was Never His",
+          "bn": "ক্ষতিটা কখনো তাঁর নয়"
+        },
+        "p": [
+          {
+            "en": "Wa ma zalamuna: and they did not wrong Us. Something happened between the command and this sentence, and the verse leaves it unsaid. At-Tabari supplies it: they went against what We commanded, and disobeyed their Lord and then Our messenger to them. Al-Qurtubi says they disobeyed and did not meet the favours with thanks. Al-Muyassar names ingratitude. As-Sa'di says they did not give thanks for this favour, and went on with hard hearts and many sins.",
+            "bn": "ওয়া মা যালামূনা: আর তারা আমার উপর জুলুম করেনি। হুকুম আর এ বাক্যের মাঝখানে কিছু একটা ঘটেছে, আয়াত তা খুলে বলেনি। তাবারী ফাঁকটা পূরণ করেন: আমি যা হুকুম দিয়েছিলাম তারা তার উল্টো করল, নাফরমানি করল তাদের রবের, তারপর তাদের কাছে পাঠানো আমার রাসূলের। কুরতুবী বলেন, তারা নাফরমানি করল, নিয়ামতের জবাবে শোকর করল না। মুয়াসসার বলে নিয়ামতের নাশোকরির কথা। সা'দী বলেন, তারা এ নিয়ামতের শোকর করেনি; শক্ত অন্তর আর বহু গুনাহ নিয়েই চলতে থেকেছে।"
+          },
+          {
+            "en": "Who was hurt by it? For at-Tabari zulm is putting a thing where it does not belong. Their act, he says, did not land where it could harm or lessen Us; it landed on themselves. Then he widens it: no sinner's sin harms our Lord, and no obedience benefits Him. Whoever wrongs, wrongs himself; whoever obeys, benefits himself. 7:160 closes on this same sentence, and the reflection there sets beside it a hadith in which Allah tells His servants that they can never harm Him.",
+            "bn": "তাহলে ক্ষতি হলো কার? তাবারীর কাছে জুলুম মানে কোনো জিনিসকে ভুল জায়গায় রাখা। তিনি বলেন, তাদের কাজ এমন কোথাও পড়েনি যেখানে আমার ক্ষতি বা কমতি হয়; পড়েছে তাদের নিজেদের উপর। এরপর তিনি কথাটা বড় করেন: কোনো গুনাহগারের গুনাহ আমাদের রবের ক্ষতি করে না, কারও আনুগত্যেও তাঁর লাভ নেই। জালিম নিজের উপরই জুলুম করে, আর যে মানে, সে নিজেরই উপকার করে। ৭:১৬০ আয়াতও শেষ হয় এই একই বাক্যে। ওই আয়াতের আলোচনায় এর পাশে একটি হাদীস আছে, যেখানে আল্লাহ বান্দাদের বলেন, তারা কখনো তাঁর ক্ষতি করতে পারবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said to You, Said of Them",
+          "bn": "তোমাদের বলা, তাদের কথা"
+        },
+        "p": [
+          {
+            "en": "7:160 has the same cloud, the same food, the same command and the same closing sentence. From the cloud onward only the pronoun differs: here the shade and food come 'alaykum, to you, and there 'alayhim, to them. Why the two surahs address them differently is something Ibn Kathir explains under 2:60, and the reflection on that verse has his answer. The place in the story differs too. There the tribes and their springs come first; here the water waits until 2:60.",
+            "bn": "৭:১৬০ আয়াতে সেই একই মেঘ, একই খাবার, একই হুকুম, শেষ বাক্যটিও একই। মেঘের কথা থেকে শেষ পর্যন্ত তফাত শুধু সর্বনামে: এখানে ছায়া ও খাবার আসে আলাইকুম, তোমাদের উপর; সেখানে আলাইহিম, তাদের উপর। দুই সূরার সম্বোধন কেন আলাদা, ইবন কাসীর তা ২:৬০ আয়াতের ব্যাখ্যায় বলেছেন; তাঁর জবাব আছে ওই আয়াতের আলোচনায়। কাহিনিতে জায়গাটাও আলাদা। সেখানে আগে আসে গোত্র আর তাদের ঝর্ণা; এখানে পানির কথা আসে ২:৬০ আয়াতে গিয়ে।"
+          },
+          {
+            "en": "Our verse also turns within itself: We shaded you, We provided you, and then, they were wronging themselves. This remark is ours, not the commentators': the gifts are put to the listeners directly, and the wrong is told of people already gone. Those people lived in the time of Musa (AS). The verse describes what they did. No living community is meant, and it licenses nothing against any living person or community. How they grew tired of this same food is told in the reflection on 2:61.",
+            "bn": "আমাদের আয়াত নিজের ভেতরেও মোড় নেয়: আমি তোমাদের ছায়া দিলাম, তোমাদের রিযিক দিলাম; তারপর, তারা নিজেদের উপরই জুলুম করছিল। এই মন্তব্য আমাদের, তাফসীরকারদের নয়: দানের কথা সরাসরি শ্রোতাদের বলা, আর অন্যায়ের কথা বলা হচ্ছে বিদায় নেওয়া মানুষদের সম্পর্কে। তারা ছিল মূসা (আঃ)-এর যুগের মানুষ। আয়াত জানায় তারা কী করেছিল। আজকের কোনো সম্প্রদায় এখানে উদ্দেশ্য নয়, আর জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। এই খাবারেই তারা পরে কীভাবে বিরক্ত হলো, তা আছে ২:৬১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Table Am I At",
+          "bn": "কার দেওয়া খাবার খাচ্ছি"
+        },
+        "p": [
+          {
+            "en": "The manna took no work. My food takes some, and the work makes the Giver easy to miss. Yet much of every meal is still what as-Sa'di called manna: good provision that came without my toil. A general hadith in Muslim (2734), from Anas (RA) and not tied to this verse, says that Allah is pleased with a servant who praises Him over food and drink; the reflection on 36:34 has it.",
+            "bn": "মান্নায় কোনো মেহনত লাগেনি। আমার খাবারে লাগে। সেই মেহনতের আড়ালে দাতাকে ভুলে যাওয়া সহজ। অথচ সা'দী যাকে মান্না বলেছেন, বিনা কষ্টে আসা ভালো রিযিক, প্রতি বেলার খাবারের অনেকটাই আসলে তা-ই। মুসলিমে (২৭৩৪) আনাস (রাঃ) থেকে একটি সাধারণ হাদীস আছে, এ আয়াতের সঙ্গে বাঁধা নয়: খেয়ে বা পান করে যে বান্দা আল্লাহর প্রশংসা করে, আল্লাহ তার উপর সন্তুষ্ট হন। তা আছে ৩৬:৩৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "So at the next meal I can follow the verse's own order. Notice the shade first: the roof, the tree, the person who stood between me and some harm. Then eat, and enjoy it, because on at-Tabari's reading the command itself speaks of what is enjoyed. Then say whose it is. If I forget, nothing has been taken from Allah. I have only eaten a gift without knowing that it was a gift.",
+            "bn": "তাই পরের বেলার খাবারে আয়াতের ক্রমটাই ধরতে পারি। আগে ছায়াটা খেয়াল করি: মাথার উপরের ছাদ, পথের গাছ, কিংবা সেই মানুষ, যে কোনো বিপদ আর আমার মাঝখানে দাঁড়িয়েছিল। তারপর খাই, তৃপ্তি নিয়েই খাই, কারণ তাবারীর ব্যাখ্যায় হুকুমটাই সুস্বাদু জিনিস খাওয়ার। তারপর বলি এ কার দান। ভুলে গেলে আল্লাহর কিছু কমে না। আমিই শুধু উপহার খেয়ে উঠলাম, অথচ জানলাম না যে তা উপহার।"
+          }
+        ]
+      }
+    ]
+  },
   "2:58-59": {
     "sections": [
       {

@@ -70863,6 +70863,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Even a little from Allah is better than anything we would trade our faith for; let that decide the choice while it is still open.",
     "lessonBn": "আল্লাহর কাছ থেকে পাওয়া সামান্যও সেসব কিছুর চেয়ে উত্তম, যার জন্য মানুষ ঈমান বিকিয়ে দেয়। বাছাইয়ের সুযোগ থাকতেই কথাটা মনে রেখে সিদ্ধান্ত নিন।"
+  },
+  "2:57": {
+    "reflectionEn": "Out in open land, with no roof and no market, a people were given shade over their heads and food they had not grown. Then came the gentlest of commands: eat of the good things We have provided you. Yet the verse ends on a loss. They did not wrong Us, Allah says; it was themselves they were wronging. Thanklessness takes nothing from the One who gives. It takes something from me: I can sit under a gift, eat from it, and never know that it is one. Today I had shade somewhere, and a meal that many hands and many mercies carried to me. Did I enjoy it as a gift? And whose loss is it if I finish it without a word of thanks?",
+    "reflectionBn": "খোলা প্রান্তর। ছাদ নেই, বাজার নেই। সেখানে একদল মানুষের মাথার উপর দেওয়া হলো ছায়া, আর এমন খাবার যা তারা ফলায়নি। তারপর এল বড় কোমল এক হুকুম: আমি যে ভালো রিযিক দিয়েছি, তা থেকে খাও। অথচ আয়াত শেষ হয় এক ক্ষতির কথায়। আল্লাহ বলেন, তারা আমার উপর জুলুম করেনি, জুলুম করছিল নিজেদেরই উপর। নাশোকরি দাতার কিছু কমায় না, কমায় আমার। উপহারের ছায়ায় বসে, উপহার খেয়েও আমি টের না পেতে পারি যে এ উপহার। আজ কোথাও না কোথাও আমার মাথার উপর ছায়া ছিল, আর ছিল এক বেলার খাবার, যা কত হাত আর কত রহমত ঘুরে আমার কাছে এসেছে। আমি কি তা উপহার বলে উপভোগ করেছি? আর শোকরের একটি কথাও না বলে উঠে গেলে ক্ষতিটা কার?",
+    "pointsEn": [
+      "What shade was over me today that I did not arrange, and did not notice?",
+      "When did I last enjoy a meal and say, in words, who provided it?",
+      "Which good and lawful thing do I refuse myself out of guilt, though Allah told people to eat of the good things?",
+      "When I forget to thank Allah, do I see that the loss is mine and not His?",
+      "Which gift has come so regularly that I have begun to treat it as something owed to me?"
+    ],
+    "pointsBn": [
+      "আজ আমার মাথার উপর কোন ছায়া ছিল, যার ব্যবস্থা আমি করিনি, খেয়ালও করিনি?",
+      "শেষ কবে তৃপ্তি নিয়ে খেয়েছি আর মুখে বলেছি, এ কে দিলেন?",
+      "কোন ভালো ও হালাল জিনিস আমি অকারণ অপরাধবোধে নিজেকে দিই না, অথচ আল্লাহ মানুষকে ভালো জিনিস খেতে বলেছেন?",
+      "আল্লাহর শোকর করতে ভুলে গেলে আমি কি দেখি যে ক্ষতিটা আমার, তাঁর নয়?",
+      "কোন নিয়ামত এত নিয়মিত আসে যে আমি তাকে নিজের পাওনা ভাবতে শুরু করেছি?"
+    ],
+    "lessonEn": "Enjoy the good things Allah provides and thank Him for them in words, because thanklessness takes nothing from Him and only leaves you poorer.",
+    "lessonBn": "আল্লাহর দেওয়া ভালো জিনিস উপভোগ করুন আর মুখে তাঁর শোকর করুন, কারণ নাশোকরি তাঁর কিছুই কমায় না, শুধু আপনাকেই গরিব করে।"
   }
 };
 
