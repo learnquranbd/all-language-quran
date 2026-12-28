@@ -70683,6 +70683,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every one of us will come to that place, and Allah saves those who feared Him. Leave the verdict on others to Him, and let today's prayer and repentance be what you bring.",
     "lessonBn": "আমাদের প্রত্যেকেই সেখানে পৌঁছাবে, আর যারা আল্লাহকে ভয় করেছে তাদের তিনি রক্ষা করবেন। অন্যের বিচার তাঁর হাতে ছেড়ে দিন, আর আজকের নামাজ ও তওবাকে করুন নিজের পাথেয়।"
+  },
+  "11:119": {
+    "reflectionEn": "People will go on differing, the verse before says, and this one opens with the only way out it names: except those your Lord has mercy on. It does not say except the clever, or except my side. It says mercy, and mercy belongs to the One who gives it. Then comes a warning, that Hell will be filled with jinn and people, and it is meant to be heard. But notice what I do with it. Do I hear it and look at my own road, or do I hear it and start sorting other people? The verse hands me no list of names. It gives me something to ask for today, before my next argument: Lord, let me be someone You have mercy on.",
+    "reflectionBn": "আগের আয়াত বলেছে, মানুষ মতভেদ করতেই থাকবে। আর এই আয়াত শুরু হয় তার থেকে বেরোনোর একমাত্র যে পথের নাম সে নেয়, তা দিয়ে: তবে আপনার রব যাদের প্রতি রহম করেন। বলা হয়নি, তবে বুদ্ধিমানেরা, কিংবা তবে আমার দলের লোকেরা। বলা হয়েছে রহমতের কথা, আর রহমত তাঁরই হাতে, যিনি তা দেন। তারপর আসে সতর্কবাণী: জাহান্নাম ভরা হবে জিন আর মানুষ দিয়ে। কথাটা কানে তোলার জন্যই বলা। কিন্তু শুনে আমি কী করি? নিজের পথের দিকে তাকাই, নাকি অন্যদের ভাগ করতে বসে যাই? এ আয়াত আমার হাতে নামের কোনো তালিকা দেয় না। দেয় আজকের একটি চাওয়া, পরের তর্কটা শুরু হওয়ার আগেই: হে রব, আমাকে তাদের একজন করুন, যাদের প্রতি আপনি রহম করেন।",
+    "pointsEn": [
+      "When I hear a warning about Hell, whose face comes to my mind first, mine or someone else's?",
+      "Which disagreement in my life has begun to do harm, and what would I have to give up to stop the harm?",
+      "When did I last ask Allah for mercy as something I need, and not as something I already have?",
+      "Do I ever say this is how I was made, to avoid changing something I could change?",
+      "Is there a truth I already know and agree with, but have not yet acted on?"
+    ],
+    "pointsBn": [
+      "জাহান্নামের সতর্কবাণী শুনলে সবার আগে কার মুখ মনে আসে, আমার নিজের, নাকি অন্য কারও?",
+      "আমার জীবনের কোন মতভেদটা ক্ষতি করতে শুরু করেছে? সেই ক্ষতি থামাতে আমাকে কী ছাড়তে হবে?",
+      "শেষ কবে আল্লাহর কাছে রহমত চেয়েছি এমনভাবে, যেন তা আমার দরকার, আগে থেকেই পেয়ে গেছি এমন নয়?",
+      "যা বদলাতে পারি তা না বদলানোর জন্য আমি কি কখনো বলি, আমাকে তো এভাবেই বানানো হয়েছে?",
+      "এমন কোনো সত্য কি আছে যা আমি জানি, মানিও, কিন্তু এখনো সেই মতো আমল শুরু করিনি?"
+    ],
+    "lessonEn": "What sets people apart in this verse is Allah's mercy, not their own cleverness or side. Ask Him for it, follow the truth He shows you, and leave everyone's end to Him.",
+    "lessonBn": "এ আয়াতে মানুষকে আলাদা করে আল্লাহর রহমত, নিজের বুদ্ধি বা দল নয়। তাঁর কাছে সেই রহমত চান, তিনি যে সত্য দেখান তা মেনে চলুন, আর কার শেষ কী হবে তা তাঁর হাতে ছেড়ে দিন।"
   }
 };
 

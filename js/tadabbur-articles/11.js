@@ -11239,6 +11239,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:119": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Exception Closes the Sentence",
+          "bn": "ব্যতিক্রম দিয়ে বাক্যের শেষ"
+        },
+        "p": [
+          {
+            "en": "11:118 stops in the middle of a thought: people will not cease to differ. This verse finishes it: illa man rahima rabbuk, except those your Lord has mercy on. Three more clauses follow. And for that He created them. And the word of your Lord is fulfilled. I will surely fill Jahannam with jinn and people, all together. Without the pause marks, the four clauses take four, two, three and six Arabic words, fifteen in all.",
+            "bn": "১১:১১৮ আয়াত কথার মাঝখানে থামে: মানুষ মতভেদ করতেই থাকবে। এই আয়াত কথাটা শেষ করে: ইল্লা মান রাহিমা রব্বুক, তবে আপনার রব যাদের প্রতি রহম করেন তারা নয়। এরপর আসে আরও তিনটি বাক্যাংশ। আর এরই জন্য তিনি তাদের সৃষ্টি করেছেন। আর আপনার রবের কথা পূর্ণ হয়েছে। আমি অবশ্যই জাহান্নাম ভরে দেব জিন আর মানুষ দিয়ে, সবাইকে একসঙ্গে। বিরামচিহ্ন বাদ দিয়ে গুনলে চারটি অংশে আরবি শব্দ আসে চার, দুই, তিন ও ছয়টি, মোট পনেরোটি।"
+          },
+          {
+            "en": "The first half of the thought, the one community Allah did not will and the differing that does not stop, has its own reflection at 11:118. So does the report of Tawus correcting a man who used these words to excuse a quarrel. This page stays with what 11:119 adds: who is excepted, what the small word that points to, and what the word of your Lord is. The order is worth noticing too. Mercy is named first, and the warning comes last.",
+            "bn": "কথার প্রথম অর্ধেক, অর্থাৎ যে একটিমাত্র উম্মত আল্লাহ চাননি আর যে মতভেদ থামে না, তার আলোচনা আছে ১১:১১৮ আয়াতের লেখায়। এক লোক এই কথাগুলোকে ঝগড়ার অজুহাত বানিয়েছিল, আর তাউস তাকে শুধরে দিয়েছিলেন; সেই বর্ণনাও সেখানে। এই লেখা থাকবে ১১:১১৯ আয়াতের নিজের কথায়: কারা ব্যতিক্রম, 'এরই জন্য' বলে ছোট্ট শব্দটি কোন দিকে ইশারা করছে, আর রবের কথাটি কী। ক্রমটাও খেয়াল করার মতো। রহমতের নাম আসে সবার আগে, সতর্কবাণী আসে সবার শেষে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Described by What They Were Given",
+          "bn": "যা পেয়েছে, তা-ই তাদের পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi calls the exception a detached one, so that illa carries the sense of but: but whomever your Lord has mercy on, through faith and guidance, has not differed. Al-Baghawi reads it the same way: but those your Lord has mercy on, He guided to the truth, so they do not differ. Al-Muyassar says they believed in Him and followed His messengers, and so do not differ over the oneness of Allah and what the messengers brought from Him. In the verse's own words they are known by one thing only, that He had mercy on them.",
+            "bn": "কুরতুবীর মতে এখানকার ব্যতিক্রমটি বিচ্ছিন্ন ধরনের, তাই 'ইল্লা' এখানে 'কিন্তু' অর্থ দেয়: কিন্তু আপনার রব ঈমান ও হেদায়েত দিয়ে যার প্রতি রহম করেছেন, সে মতভেদ করেনি। বাগাভীও এভাবেই পড়েন: কিন্তু আপনার রব যাদের প্রতি রহম করেছেন, তাদের তিনি সত্যের পথ দেখিয়েছেন, তাই তারা মতভেদ করে না। মুয়াসসার বলে, তারা তাঁর উপর ঈমান এনেছে ও তাঁর রাসূলদের অনুসরণ করেছে, তাই আল্লাহর একত্ব আর রাসূলেরা তাঁর কাছ থেকে যা এনেছেন তা নিয়ে তারা মতভেদ করে না। আয়াতের নিজের শব্দে তাদের পরিচয় একটাই: তিনি তাদের প্রতি রহম করেছেন।"
+          },
+          {
+            "en": "As-Sa'di finds three gifts inside that mercy: Allah guided them to know the truth, to act on it, and to agree upon it. A report from al-Hasan al-Basri in at-Tabari puts the last of these with care: as for the people of Allah's mercy, they do not differ in a way that harms them. The wording is narrower than saying they never disagree, though the report does not go on to say what counts as harm.",
+            "bn": "সাদী সেই রহমতের ভেতরে তিনটি দান দেখেন: আল্লাহ তাদের সত্য জানার, সেই মতো আমল করার, আর তার উপর একমত হওয়ার পথ দেখিয়েছেন। শেষ কথাটি তাবারীতে হাসান বসরীর এক বর্ণনায় খুব মেপে বলা: আল্লাহর রহমতের মানুষেরা এমন মতভেদ করে না যা তাদের ক্ষতি করে। তারা কখনোই দ্বিমত করে না, এ কথার চেয়ে এই বাক্য সীমিত। তবে কোনটা ক্ষতি, বর্ণনাটি তা খুলে বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Mercy Is Contentment",
+          "bn": "রহমত যখন অল্পে তুষ্টি"
+        },
+        "p": [
+          {
+            "en": "What people differ over, religion or livelihood, is told at 11:118. What belongs here is how the answer changes the exception. Al-Hasan al-Basri is reported on both sides: people are upon various religions, except those shown mercy, who do not differ; or they differ in provision, some made to serve others. On the second, al-Qurtubi relays from him that the exception is those your Lord has mercy on with contentment. At-Tabari also notes, without a name, a view that they differ in forgiveness and mercy. He himself prefers differing in religions and desires, and his evidence is the closing clause of this very verse.",
+            "bn": "মানুষ কী নিয়ে মতভেদ করে, ধর্ম না রিযিক, সে আলোচনা আছে ১১:১১৮ আয়াতের লেখায়। এখানে দেখার বিষয়, জবাব বদলালে ব্যতিক্রমের অর্থ কীভাবে বদলায়। হাসান বসরীর নামে দুই রকম কথাই বর্ণিত আছে। একটিতে মানুষ নানা ধর্মের উপর আছে, তবে যাদের প্রতি রহম করা হয়েছে তারা মতভেদ করে না। অন্যটিতে তারা রিযিকে ভিন্ন ভিন্ন, একজনকে আরেকজনের কাজে লাগানো হয়েছে। দ্বিতীয় অর্থে কুরতুবী তাঁর থেকেই ব্যতিক্রমটি আনেন এভাবে: তবে আপনার রব যাদের প্রতি অল্পে তুষ্টি দিয়ে রহম করেছেন তারা নয়। নাম না করে তাবারী আরেকটি মতও লেখেন: তারা ভিন্ন ভিন্ন মাগফিরাত ও রহমতে। তাঁর নিজের পছন্দ ধর্ম ও প্রবৃত্তি নিয়ে মতভেদের অর্থটি, আর তাঁর দলিল এ আয়াতেরই শেষ বাক্যাংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Answers About One Pointer",
+          "bn": "এক ইশারা, তিন জবাব"
+        },
+        "p": [
+          {
+            "en": "Wa-li-dhalika khalaqahum: and for that He created them. The first answer is that the pointer reaches the differing. At-Tabari reports it from al-Hasan; al-Qurtubi names al-Hasan, Muqatil, 'Ata and Yaman, and al-Baghawi names al-Hasan and 'Ata. Under the same heading at-Tabari sets reports that speak of two parties. Ibn 'Abbas (RA): one party is shown mercy and does not differ, one is not shown mercy and differs. 'Ata and al-A'mash: believer and disbeliever. Malik: so that they would be two parties, one in the Garden and one in the Blaze.",
+            "bn": "ওয়া লিযালিকা খালাকাহুম: আর এরই জন্য তিনি তাদের সৃষ্টি করেছেন। প্রথম জবাব, ইশারাটা মতভেদের দিকে। তাবারী এটি বর্ণনা করেন হাসান থেকে। কুরতুবী নাম নেন হাসান, মুকাতিল, আতা ও ইয়ামানের, আর বাগাভী নাম নেন হাসান ও আতার। একই শিরোনামের নিচে তাবারী এমন কিছু বর্ণনাও রাখেন, যেখানে দুই দলের কথা আছে। ইবনু আব্বাস (রাঃ): এক দলের প্রতি রহম করা হয়, তারা মতভেদ করে না; আরেক দলের প্রতি রহম করা হয় না, তারা মতভেদ করে। আতা ও আমাশ: মুমিন আর কাফির। মালিক: যাতে তারা দুই দল হয়, এক দল জান্নাতে আর এক দল জ্বলন্ত আগুনে।"
+          },
+          {
+            "en": "The second answer is mercy. At-Tabari reports it from Mujahid, Qatada and ad-Dahhak, and from 'Ikrima, who says it of the people of truth and whoever follows it. The fullest wording comes from Ibn 'Abbas (RA) by way of 'Ikrima: for mercy He created them, and He did not create them for punishment. Al-Qurtubi and al-Baghawi both name Ibn 'Abbas, Mujahid, Qatada and ad-Dahhak, and al-Baghawi adds a limit: meaning those on whom He had mercy. Ibn Kathir says the sense of this view goes back to 51:56, that jinn and humankind were created only to worship Him.",
+            "bn": "দ্বিতীয় জবাব রহমত। তাবারী এটি বর্ণনা করেন মুজাহিদ, কাতাদা ও দাহহাক থেকে, আর ইকরিমা থেকেও, যিনি কথাটা বলেন হকের লোক ও হকের অনুসারীদের ব্যাপারে। সবচেয়ে পূর্ণ কথাটি আসে ইকরিমার সূত্রে ইবনু আব্বাস (রাঃ) থেকে: রহমতের জন্যই তিনি তাদের সৃষ্টি করেছেন, আযাবের জন্য সৃষ্টি করেননি। কুরতুবী ও বাগাভী দুজনেই নাম নেন ইবনু আব্বাস, মুজাহিদ, কাতাদা ও দাহহাকের, আর বাগাভী একটি সীমাও জুড়ে দেন: অর্থাৎ যাদের প্রতি তিনি রহম করেছেন। ইবনু কাসীর বলেন, এই মতের অর্থ ফিরে যায় ৫১:৫৬ আয়াতে, যেখানে বলা হয়েছে জিন ও মানুষকে সৃষ্টি করা হয়েছে কেবল তাঁর ইবাদতের জন্য।"
+          },
+          {
+            "en": "The third answer is both. Al-Qurtubi explains Malik's reply to Ashhab this way: the people of differing were created for differing, and the people of mercy for mercy. Al-Baghawi has nearly the same from al-Farra', and has Abu 'Ubayda choosing one party for His mercy and one for His punishment. Ibn Kathir places here another report from al-Hasan, these for His Garden and those for His Fire, with 'Ata ibn Abi Rabah and al-A'mash. So several names stand under more than one answer, and Ibn Kathir relays mercy from Malik as well.",
+            "bn": "তৃতীয় জবাব, দুটোই। মালিক আশহাবকে যে উত্তর দিয়েছিলেন, কুরতুবী তার ব্যাখ্যা করেন এভাবে: মতভেদের লোকদের সৃষ্টি মতভেদের জন্য, আর রহমতের লোকদের সৃষ্টি রহমতের জন্য। বাগাভী প্রায় একই কথা আনেন ফাররা থেকে। তিনি আরও জানান, আবু উবাইদার পছন্দ ছিল: এক দল তাঁর রহমতের জন্য, আরেক দল তাঁর আযাবের জন্য। ইবনু কাসীর এখানে রাখেন হাসানের আরেকটি বর্ণনা, এরা তাঁর জান্নাতের জন্য আর ওরা তাঁর আগুনের জন্য, সঙ্গে আতা ইবনু আবী রাবাহ ও আমাশের নাম। কাজেই কয়েকজনের নাম একাধিক জবাবের নিচে আছে। মালিক থেকে রহমতের কথাটিও ইবনু কাসীর বর্ণনা করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far 'That' Can Stretch",
+          "bn": "'এরই' শব্দের নাগাল কত দূর"
+        },
+        "p": [
+          {
+            "en": "The pointer dhalika is masculine, and rahmah, mercy, is feminine. Al-Qurtubi answers for those who read it as mercy: rahmah is a verbal noun, its feminine is not a real one, and it is carried on the meaning of fadl, bounty. For those who read it as both, he shows that one dhalika can cover two opposites: a cow neither old nor young but between that (2:68), spending neither wasteful nor tight (25:67), a voice in prayer neither loud nor hushed (17:110).",
+            "bn": "ইশারার শব্দ 'যালিকা' পুংলিঙ্গ, অথচ 'রহমাহ' স্ত্রীলিঙ্গ। যারা রহমত অর্থ নেন, তাঁদের পক্ষে কুরতুবী জবাব দেন: রহমাহ একটি ক্রিয়ামূল, এর স্ত্রীলিঙ্গ প্রকৃত নয়, আর একে ধরা হয়েছে 'ফাদল' বা অনুগ্রহের অর্থে। যারা দুটোই অর্থ নেন, তাঁদের পক্ষে তিনি দেখান, একটি 'যালিকা' দুই বিপরীত জিনিসকে ধরতে পারে: এমন গাভি যা বুড়িও নয়, বাচ্চাও নয়, এর মাঝামাঝি (২:৬৮); এমন খরচ যা অপচয়ও নয়, কৃপণতাও নয় (২৫:৬৭); নামাযে এমন স্বর যা উঁচুও নয়, একেবারে নিচুও নয় (১৭:১১০)।"
+          },
+          {
+            "en": "Two commentators state a preference. Al-Qurtubi calls the reading that covers both the best of the views, Allah willing, because it is general. At-Tabari words his choice as: for differing, in wretchedness and in felicity, He created them. His reason is that Allah mentioned two classes, the people of differing and falsehood and the people of truth, and then said for that He created them of both together, so each is eased to what it was created for. Ibn Kathir counts him with those who read a party in the Garden and a party in the Blaze. This page reports these choices and adds none.",
+            "bn": "দুজন তাফসীরকার নিজের পছন্দ জানিয়ে দেন। যে ব্যাখ্যা দুটোকেই ধরে, কুরতুবী তাকে বলেন সবচেয়ে সুন্দর মত, ইনশাআল্লাহ, কারণ তা ব্যাপক। তাবারী তাঁর পছন্দ বলেন এই ভাষায়: দুর্ভাগ্য ও সৌভাগ্যে ভিন্ন হওয়ার জন্যই তিনি তাদের সৃষ্টি করেছেন। তাঁর যুক্তি, আল্লাহ দুই শ্রেণির কথা বলেছেন, মতভেদ ও বাতিলের লোক আর হকের লোক। তারপর 'এরই জন্য তিনি তাদের সৃষ্টি করেছেন' বলেছেন দুই শ্রেণিকে একসঙ্গে নিয়ে। তাই যাকে যার জন্য সৃষ্টি করা হয়েছে, তা তার জন্য সহজ করা হয়। ইবনু কাসীর তাঁকে রাখেন তাঁদের দলে, যাঁরা বলেন এক দল জান্নাতে আর এক দল জ্বলন্ত আগুনে। এই লেখা পছন্দগুলো শুধু জানায়, নিজের কোনো মত যোগ করে না।"
+          },
+          {
+            "en": "At-Tabari then meets the listener's question: if they were created for it, why are they blamed? His answer, which turns on the sense of the li in li-dhalika, is told at 11:118. Al-Qurtubi also records two other readings, each under it is said. One ties the phrase to the witnessed Day of 11:103: He created them to be present at that Day. The other ties it to the wretched and the happy of 11:105: for happiness and wretchedness He created them.",
+            "bn": "এরপর তাবারী শ্রোতার মনের প্রশ্নটি তোলেন: এর জন্যই যদি তাদের সৃষ্টি, তবে তাদের দোষ দেওয়া হয় কেন? তাঁর জবাব দাঁড়িয়ে আছে লিযালিকা-র 'লি' হরফটির অর্থের উপর, আর তা বলা আছে ১১:১১৮ আয়াতের লেখায়। কুরতুবী 'বলা হয়' কথাটি জুড়ে আরও দুটি মত লেখেন। একটিতে বাক্যাংশটি ফেরে ১১:১০৩ আয়াতের সেই উপস্থিতির দিনের দিকে: সেই দিনে হাজির হওয়ার জন্যই তিনি তাদের সৃষ্টি করেছেন। অন্যটিতে ফেরে ১১:১০৫ আয়াতের হতভাগা ও সৌভাগ্যবানের দিকে: সৌভাগ্য ও দুর্ভাগ্যের জন্যই তিনি তাদের সৃষ্টি করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word Beyond Alteration",
+          "bn": "যে কথার আর বদল নেই"
+        },
+        "p": [
+          {
+            "en": "Wa-tammat kalimatu rabbik. At-Tabari takes the phrase as an oath, like a man saying my oath, I will surely visit you, which is why the lam of swearing answers it in la-amla'anna. Al-Qurtubi explains tammat as: it stood firm as He informed and decreed, for a word is complete when it accepts no change. What does it rest on? At-Tabari says His prior knowledge that they would earn the Fire by disbelieving in Allah and opposing His command. Ibn Kathir says His complete knowledge and piercing wisdom, and adds that the conclusive argument is His.",
+            "bn": "ওয়া তাম্মাত কালিমাতু রব্বিক। তাবারী বাক্যাংশটিকে কসম হিসেবে নেন, যেমন কেউ বলে, আমার কসম, আমি অবশ্যই তোমার সঙ্গে দেখা করব। তাই লা-আমলাআন্না শব্দে কসমের লাম দিয়ে তার জবাব এসেছে। কুরতুবী 'তাম্মাত' বোঝান এভাবে: তিনি যেমন জানিয়েছেন ও নির্ধারণ করেছেন, কথাটি তেমনই স্থির হয়ে গেছে; কথা পূর্ণ হয় তখনই, যখন তা আর বদল মানে না। কথাটি দাঁড়িয়ে আছে কিসের উপর? তাবারী বলেন, তাঁর আগে থেকে থাকা জ্ঞানের উপর, যে তারা আল্লাহকে অস্বীকার করে আর তাঁর হুকুমের বিরোধিতা করে আগুনের উপযুক্ত হবে। ইবনু কাসীর বলেন, তাঁর পূর্ণ জ্ঞান আর অব্যর্থ হিকমতের উপর, আর যোগ করেন, চূড়ান্ত দলিল তাঁরই।"
+          },
+          {
+            "en": "As-Sa'di looks at purpose. Allah's wisdom, he says, called for creating them so that among them would be the happy and the wretched, those who agree and those who differ, so that His justice and wisdom become plain to His servants, and the good and evil hidden in human nature come to light. In at-Tabari, Ibn Kathir and as-Sa'di alike, the decree stands beside knowledge, wisdom or justice, never alone.",
+            "bn": "সাদী তাকান উদ্দেশ্যের দিকে। তিনি বলেন, আল্লাহর হিকমতই চেয়েছে তাদের এমনভাবে সৃষ্টি করতে, যাতে তাদের মধ্যে সৌভাগ্যবান ও হতভাগা থাকে, একমত ও মতভেদকারী থাকে। তাতে বান্দাদের সামনে তাঁর ইনসাফ ও হিকমত স্পষ্ট হয়, আর মানুষের স্বভাবে লুকিয়ে থাকা ভালো ও মন্দ বেরিয়ে আসে। তাবারী, ইবনু কাসীর ও সাদী, তিনজনের ব্যাখ্যাতেই ফয়সালার পাশে জ্ঞান, হিকমত বা ইনসাফ আছে; ফয়সালা কোথাও একা দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom All Together Gathers",
+          "bn": "'সবাইকে' বলতে কারা"
+        },
+        "p": [
+          {
+            "en": "Does all together mean every jinn and every person? Al-Qurtubi says min here states the kind, from the kind of the jinn and the kind of people, and ajma'in is for emphasis. Al-Muyassar names who is meant: those of the jinn and humankind who followed Iblis and his troops and were not guided to faith. The verse itself has just set apart those your Lord has mercy on, so its last words cannot be read as though its first were missing.",
+            "bn": "'সবাইকে একসঙ্গে' মানে কি প্রতিটি জিন আর প্রতিটি মানুষ? কুরতুবী বলেন, এখানে 'মিন' জাতি বোঝায়, জিন জাতি ও মানুষ জাতি থেকে, আর 'আজমাঈন' এসেছে জোর দেওয়ার জন্য। কারা উদ্দেশ্য, মুয়াসসার তা বলে দেয়: জিন ও মানুষের মধ্যে যারা ইবলীস ও তার বাহিনীর পিছু নিয়েছে আর ঈমানের পথ পায়নি। আয়াত নিজেই একটু আগে তাদের আলাদা করেছে যাদের প্রতি আপনার রব রহম করেন। কাজেই শুরুর কথা বাদ দিয়ে শেষের কথা পড়া চলে না।"
+          },
+          {
+            "en": "The same words, from la-amla'anna to ajma'in, stand in 32:13, where they are the word from Me that has fallen due; the reflection there gives at-Tabari's gloss on who is meant. In 50:30 Jahannam is asked, are you filled?, and the reflection on it shows at-Tabari and Ibn Kathir tracing that question back to this promise. The reflection on 38:85 follows the oath spoken to Iblis.",
+            "bn": "লা-আমলাআন্না থেকে আজমাঈন পর্যন্ত হুবহু একই শব্দ আছে ৩২:১৩ আয়াতে, সেখানে এটি 'আমার পক্ষ থেকে অবধারিত হয়ে যাওয়া কথা'। কারা উদ্দেশ্য, সে বিষয়ে তাবারীর ব্যাখ্যা আছে সেই আয়াতের লেখায়। ৫০:৩০ আয়াতে জাহান্নামকে জিজ্ঞেস করা হয়, তুমি কি ভরেছ? তাবারী ও ইবনু কাসীর প্রশ্নটিকে কীভাবে এই ওয়াদার সঙ্গে জুড়ে দেন, তা দেখানো হয়েছে ওই আয়াতের লেখায়। ইবলীসকে শোনানো কসমের কথা আছে ৩৮:৮৫ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Garden Was Promised Its Fill",
+          "bn": "জান্নাতও ভরার ওয়াদা পেয়েছে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes his comment on this verse with a narration from Abu Hurayra (RA) that he says is in the two Sahihs. Al-Qurtubi points to it too, through al-Bukhari, and says why: just as Allah has informed us that He will fill His Fire, He has informed us, on the tongue of His Prophet ﷺ, that He will fill His Garden.",
+            "bn": "এ আয়াতের ব্যাখ্যা ইবনু কাসীর শেষ করেন আবু হুরায়রা (রাঃ)-এর একটি বর্ণনা দিয়ে, যা তাঁর কথায় দুই সহীহ গ্রন্থেই আছে। কুরতুবীও বুখারীর সূত্রে সেদিকে ইশারা করেন, আর কারণটাও বলেন: আল্লাহ যেমন জানিয়েছেন যে তিনি তাঁর আগুন ভরে দেবেন, তেমনি তাঁর নবী ﷺ-এর জবানে জানিয়েছেন যে তিনি তাঁর জান্নাতও ভরে দেবেন।"
+          },
+          {
+            "en": "Sahih Muslim (2846) has a short wording: \"There was a dispute between the Hell and the Paradise and it (the Hell) said: The haughty and the proud would find abode in me. And the Paradise said: The meek and the humble would find their abode in me. Thereupon Allah, the Exalted and Glorious, (addressing the Hell) said: You are (the means) of My punishment by which I punish those of My servants whom I wish. (And addressing the Paradise) He said: You are only My Mercy by means of which I shall show mercy to those whom I wish, but each one of you would be full.\"",
+            "bn": "সহীহ মুসলিমে (২৮৪৬) এর একটি সংক্ষিপ্ত রূপ আছে: \"জাহান্নাম ও জান্নাতের মধ্যে বিতর্ক হলো। জাহান্নাম বলল: আমার মধ্যে ঢুকবে দাপুটে আর অহংকারীরা। জান্নাত বলল: আমার মধ্যে ঢুকবে দুর্বল আর মিসকীনরা। তখন মহান আল্লাহ জাহান্নামকে বললেন: তুমি আমার আযাব, তোমাকে দিয়ে আমি যাকে চাই আযাব দিই। আর জান্নাতকে বললেন: তুমি আমার রহমত, তোমাকে দিয়ে আমি যাকে চাই রহম করি। আর তোমাদের প্রত্যেকেই পূর্ণ হবে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The longer wording in al-Bukhari (4850), retold in the reflection on 50:30 and quoted in part in the one on 50:31, adds that Allah will not wrong any of those He created. So the filling this verse speaks of is one of two, and neither place is filled unjustly. In both wordings the Garden is called by what 11:119 opens with: mercy.",
+            "bn": "বুখারীর (৪৮৫০) দীর্ঘ রূপটির সারকথা আছে ৫০:৩০ আয়াতের লেখায়, আর একাংশ উদ্ধৃত আছে ৫০:৩১ আয়াতের লেখায়। এই রূপে আরও আছে, আল্লাহ তাঁর সৃষ্টির কারও উপর জুলুম করবেন না। তাই এ আয়াত যে ভরে দেওয়ার কথা বলে, তা দুটির একটি, আর কোনোটিই অন্যায়ভাবে ভরা হবে না। দুই রূপেই জান্নাতকে সেই নাম দেওয়া হয়েছে, যা দিয়ে ১১:১১৯ আয়াতের শুরু: রহমত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy to Ask For, Not Assign",
+          "bn": "রহমত চাওয়ার, বিলি করার নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse tells what Allah willed, knew and promised. It names no nation, group or family, and it licenses nothing against any living person or community. No reader can use it to say who has been shown mercy and who has not, or to win an argument between scholars by placing one side outside the exception. Nor does it excuse anyone from acting; 11:105 has the narration on that question.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জানায় আল্লাহ কী চেয়েছেন, কী জেনেছেন আর কী ওয়াদা করেছেন। কোনো জাতি, দল বা পরিবারের নাম এতে নেই, আর কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এ আয়াত দেয় না। কে রহমত পেয়েছে আর কে পায়নি, এ আয়াত দিয়ে কোনো পাঠক তা বলতে পারেন না। আলেমদের মতপার্থক্যে একটি পক্ষকে ব্যতিক্রমের বাইরে ঠেলে দিয়ে তর্ক জেতার হাতিয়ারও এটি নয়। আবার আমল ছেড়ে দেওয়ার অজুহাতও নয়; সেই প্রশ্নের হাদিস আছে ১১:১০৫ আয়াতের লেখায়।"
+          },
+          {
+            "en": "What it leaves me is a request and a check. The next time I disagree with a brother over money or with a colleague over a plan, I can turn al-Hasan's words on myself: is this differing doing harm? The commentaries read here attach no supplication to the verse, so these words are only drawn from it: O Allah, have mercy on me and guide me to the truth, let me act on it and agree with those who hold it, and by Your mercy make me one of those with whom You fill Your Garden.",
+            "bn": "আমার জন্য এতে থাকে একটি চাওয়া আর একটি যাচাই। পরের বার ভাইয়ের সঙ্গে টাকা নিয়ে, বা সহকর্মীর সঙ্গে কোনো পরিকল্পনা নিয়ে দ্বিমত হলে হাসানের কথাটা দিয়ে নিজেকে যাচাই করতে পারি: এই মতভেদ কি ক্ষতি করছে? এখানে দেখা কোনো তাফসীর আয়াতটির সঙ্গে কোনো দোয়া জোড়েনি, তাই নিচের কথাগুলো কেবল আয়াতের ভাব থেকে নেওয়া। হে আল্লাহ, আমার প্রতি রহম করুন, আমাকে সত্যের পথ দেখান। সেই মতো আমল করার আর সত্যের মানুষদের সঙ্গে একমত থাকার তাওফীক দিন। আর যাদের দিয়ে আপনি আপনার জান্নাত ভরবেন, আপনার রহমতে আমাকে তাদের একজন করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "11:120": {
     "sections": [
       {
