@@ -70003,6 +70003,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What you have been trusted with is heavier than it looks. Carry it with care, most of all where no one but Allah can see, and ask His help to deliver it whole.",
     "lessonBn": "আপনার হাতে যে আমানত, তা দেখতে যত হালকা, আসলে তত হালকা নয়। যত্ন নিয়ে তা বয়ে চলুন, বিশেষ করে যেখানে আল্লাহ ছাড়া কেউ দেখে না। আর পুরোটা আদায় করার জন্য তাঁরই সাহায্য চান।"
+  },
+  "24:36": {
+    "reflectionEn": "A verse about light has just ended, and the next one gives that light an address: houses that Allah has given leave to raise, where His name is mentioned and He is glorified in the morning and the evening. The verse says nothing about domes or carpets. It speaks of raising, of His name, and of two ends of an ordinary day. I think of the mosque nearest to me. I may know its colour, its parking and its faults. Do I know it as a place where His name is being said right now? And what do I bring to it? Perhaps a little care, a lowered voice, a paper picked up from the floor, and a heart that came to remember Him.",
+    "reflectionBn": "আলোর আয়াতটা সবে শেষ হলো। পরের আয়াত সেই আলোর ঠিকানা দেয়: এমন সব ঘর, যেগুলো উঁচু করার অনুমতি আল্লাহ দিয়েছেন, যেখানে তাঁর নাম নেওয়া হয়, সকাল-সন্ধ্যায় তাঁর তাসবীহ পড়া হয়। গম্বুজ বা গালিচার কথা এখানে নেই। আছে উঁচু করার কথা, তাঁর নামের কথা, আর সাধারণ একটা দিনের দুই প্রান্তের কথা। আমার সবচেয়ে কাছের মসজিদটার কথা ভাবি। তার রং, গাড়ি রাখার জায়গা, দোষত্রুটি হয়তো আমার জানা। কিন্তু এই মুহূর্তে সেখানে তাঁর নাম নেওয়া হচ্ছে, সেভাবে কি তাকে চিনি? আর আমি সেখানে কী নিয়ে যাই? হয়তো একটু যত্ন, নিচু গলা, মেঝে থেকে তুলে নেওয়া একটুকরো কাগজ, আর তাঁকে স্মরণ করতে আসা একটা মন।",
+    "pointsEn": [
+      "When I last walked into a mosque, what did I come for, and what was I still carrying in my head?",
+      "What small thing could I do this week to leave a mosque cleaner or calmer than I found it?",
+      "How do I treat someone who does not yet know how to behave there: do I teach, or do I embarrass?",
+      "Which end of my day has no remembrance of Allah in it, the morning or the evening?",
+      "If my own home were known for what is said inside it, what would it be known for?"
+    ],
+    "pointsBn": [
+      "শেষবার মসজিদে ঢোকার সময় কীসের জন্য গিয়েছিলাম? আর মাথায় তখনো কী ঘুরছিল?",
+      "এ সপ্তাহে ছোট কোন কাজটা করলে মসজিদটা আগের চেয়ে একটু পরিষ্কার বা শান্ত হবে?",
+      "মসজিদের আদব যে এখনো জানে না, তার সঙ্গে আমি কেমন আচরণ করি: শেখাই, নাকি লজ্জা দিই?",
+      "আমার দিনের কোন প্রান্তে আল্লাহর জিকির নেই, সকালে না সন্ধ্যায়?",
+      "ভেতরে কী কথা হয়, তা দিয়ে যদি আমার ঘরকে চেনা যেত, লোকে তাকে কী বলে চিনত?"
+    ],
+    "lessonEn": "Honour the houses where Allah's name is mentioned: help to keep them clean and calm, and bring your own remembrance to them, morning and evening.",
+    "lessonBn": "যেসব ঘরে আল্লাহর নাম নেওয়া হয়, সেগুলোর সম্মান রাখুন। পরিষ্কার ও শান্ত রাখতে হাত লাগান, আর সকাল-সন্ধ্যায় নিজের জিকিরটুকুও সেখানে নিয়ে যান।"
   }
 };
 

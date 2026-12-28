@@ -3607,6 +3607,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "24:36": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Address for the Lamp",
+          "bn": "প্রদীপের ঠিকানা"
+        },
+        "p": [
+          {
+            "en": "Fi buyutin adhina llahu an turfa'a: in houses that Allah has permitted to be raised. The verse opens with the word in, so it leans on something said before or after it. At-Tabari joins it to 24:35: the likeness of His light is a niche with a lamp in it, in houses Allah permitted to be raised. He also allows it to hang on the kindling: that lamp is lit from a blessed tree, in these houses. What the lamp pictures is told in the reflection on 24:35.",
+            "bn": "ফী বুয়ূতিন আযিনাল্লাহু আন তুরফাআ: এমন সব ঘরে, যেগুলো উঁচু করার অনুমতি আল্লাহ দিয়েছেন। আয়াতের প্রথম শব্দটাই 'মধ্যে'। কাজেই কথাটা আগের বা পরের কিছুর সঙ্গে জুড়ে আছে। তাবারী একে ২৪:৩৫ আয়াতের সঙ্গে মেলান: তাঁর আলোর দৃষ্টান্ত এক তাক, তাতে প্রদীপ, আর তা সেই ঘরগুলোতে, আল্লাহ যেগুলো উঁচু করার অনুমতি দিয়েছেন। জ্বালানোর কথাটার সঙ্গেও একে জোড়া যায় বলে তিনি মনে করেন: বরকতময় গাছ থেকে প্রদীপটি জ্বলে এসব ঘরে। প্রদীপ কীসের ছবি, তা আছে ২৪:৩৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi lists the ways of attaching it: to the lamp, to the kindling, or forward to the glorifying in this same verse. On the last, a reciter may stop at the end of 24:35 and begin afresh here. He also asks why houses is plural when the niche is single. Among the answers he records: some speech opens in the singular and closes in the plural, as 65:1 does when it calls the Prophet ﷺ and then speaks to many; or each one of the houses is meant.",
+            "bn": "কথাটা কোথায় কোথায় জোড়া যায়, কুরতুবী তার তালিকা দেন: প্রদীপের সঙ্গে, জ্বালানোর সঙ্গে, অথবা সামনে এগিয়ে এই আয়াতেরই তাসবীহের সঙ্গে। শেষ মতে তিলাওয়াতকারী ২৪:৩৫ আয়াতের শেষে থেমে এখান থেকে নতুন করে শুরু করতে পারেন। একটা প্রশ্নও তিনি তোলেন: তাকটা একবচন, তাহলে 'ঘরগুলো' কেন? তাঁর আনা জবাবগুলোর মধ্যে আছে: কোনো কোনো কথা একবচনে শুরু হয়ে বহুবচনে শেষ হয়। যেমন ৬৫:১ আয়াতে ডাকা হয় নবী ﷺ-কে, তারপর কথা চলে অনেকের সঙ্গে। অথবা ঘরগুলোর প্রতিটিই এখানে উদ্দেশ্য।"
+          },
+          {
+            "en": "Ibn Kathir explains the order by its meaning. Allah likened the believer's heart, with the guidance and knowledge in it, to a lamp in clear glass, and then named its place, the mosques. Ma'arif al-Qur'an ties the houses to the words Allah guides to His light whom He wills, so the light is found where He is remembered. It finds this more fitting than the link to the glorifying. The Muyassar agrees: this light is in mosques.",
+            "bn": "ইবন কাসীর ক্রমটা বোঝান অর্থ দিয়ে। আল্লাহ মুমিনের অন্তর আর তার ভেতরের হেদায়েত ও ইলমকে স্বচ্ছ কাঁচের প্রদীপের সঙ্গে তুলনা করলেন, তারপর বলে দিলেন তার জায়গা কোথায়: মসজিদে। মাআরিফুল কুরআন ঘরগুলোকে জোড়ে 'আল্লাহ যাকে চান তাঁর আলোর দিকে পথ দেখান' কথাটার সঙ্গে। আলোটা তাই মেলে সেখানে, যেখানে তাঁর জিকির হয়। তাসবীহের সঙ্গে জোড়ার চেয়ে এটাই তার কাছে বেশি মানানসই। মুয়াসসারও বলে, এ আলো মসজিদে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Houses Are Meant",
+          "bn": "কোন ঘরগুলোর কথা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari finds two answers among the early commentators. Most of those he quotes say mosques, among them Abu Salih, Mujahid, al-Hasan, Ibn Zayd, and Ibn 'Abbas, in whose words it is every mosque that is prayed in, congregational or otherwise. 'Ikrima says all houses. At-Tabari chooses the mosques, and he takes his evidence from the passage itself. Allah is glorified there morning and evening by men whom neither trade nor sale distracts from His remembrance, and that points to houses built for prayer.",
+            "bn": "প্রথম যুগের তাফসীরকারদের কাছ থেকে তাবারী দুটি জবাব পান। যাঁদের কথা তিনি আনেন, তাঁদের বেশির ভাগই বলেন মসজিদ। তাঁদের মধ্যে আছেন আবু সালিহ, মুজাহিদ, হাসান, ইবন যায়দ আর ইবন আব্বাস। ইবন আব্বাসের ভাষায়, নামায হয় এমন প্রতিটি মসজিদ, জামে মসজিদ হোক বা না হোক। ইকরিমা বলেন, সব ঘরই। তাবারী মসজিদের মতটি বেছে নেন, আর দলিল নেন এ অংশের ভেতর থেকেই। সেখানে সকাল-সন্ধ্যায় তাসবীহ পড়ে এমন মানুষ, ব্যবসা বা বেচাকেনা যাদের আল্লাহর জিকির থেকে ভুলিয়ে রাখে না। তাঁর মতে, এ থেকেই বোঝা যায় ঘরগুলো নামাযের জন্য বানানো।"
+          },
+          {
+            "en": "Al-Qurtubi counts five views. They are the mosques set apart for worship, from Ibn 'Abbas, Mujahid and al-Hasan; the houses of Bayt al-Maqdis, also from al-Hasan; the houses of the Prophet ﷺ, also from Mujahid; all houses, from 'Ikrima; and four mosques that only prophets built, from Ibn Burayda. Al-Baghawi names those four as the Ka'ba, Bayt al-Maqdis, the mosque of Madina and Quba', while al-Qurtubi's text has the house of Ariha in the second place. Al-Qurtubi finds the first view the most apparent.",
+            "bn": "কুরতুবী পাঁচটি মত গোনেন। এক, ইবাদতের জন্য আলাদা করা মসজিদ, ইবন আব্বাস, মুজাহিদ ও হাসান থেকে। দুই, বায়তুল মাকদিসের ঘরগুলো, এটাও হাসান থেকে। তিন, নবী ﷺ-এর ঘরগুলো, এটাও মুজাহিদ থেকে। চার, সব ঘর, ইকরিমা থেকে। পাঁচ, কেবল নবীদের হাতে গড়া চারটি মসজিদ, ইবন বুরায়দা থেকে। বাগাভীর তালিকায় সেই চারটি হলো কাবা, বায়তুল মাকদিস, মদিনার মসজিদ ও কুবা। কুরতুবীর পাঠে দ্বিতীয়টির জায়গায় আছে আরীহার ঘর। কুরতুবীর কাছে প্রথম মতটিই সবচেয়ে স্পষ্ট।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an speaks of agreement that the houses are mosques, though the older works keep the other views beside it. Yet it relays from Abu Hayyan a wider sense, taking in houses for teaching the Qur'an. At-Tabari relays from 'Amr ibn Maymun that he met Companions of the Messenger of Allah ﷺ who used to say that the mosques are the houses of Allah, and that it is a right upon Allah to honour whoever visits Him there.",
+            "bn": "মাআরিফুল কুরআনের কথায়, ঘরগুলো যে মসজিদ, এ নিয়ে তাফসীরকারেরা একমত। তবে পুরোনো কিতাবগুলো পাশে অন্য মতগুলোও রেখে দিয়েছে। আবু হাইয়ানের আরও চওড়া একটি অর্থও সেখানে আছে: কুরআন শেখানোর ঘরও এর মধ্যে পড়ে। তাবারী আমর ইবন মায়মূনের কথা আনেন। তিনি রাসূলুল্লাহ ﷺ-এর সাহাবীদের পেয়েছিলেন, তাঁরা বলতেন, মসজিদ আল্লাহর ঘর, আর সেখানে যে তাঁর সাক্ষাতে আসে, তাকে সম্মান করা আল্লাহর উপর হক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leave That Is Also a Command",
+          "bn": "অনুমতির ভেতরে আদেশ"
+        },
+        "p": [
+          {
+            "en": "Adhina is the ordinary word for giving leave. Ma'arif al-Qur'an says so, and then says that here it means enjoined. Ibn Kathir and the Muyassar gloss it as Allah commanded, and as-Sa'di writes commanded and enjoined. Al-Qurtubi has commanded and decreed, and he explains how the word can bear it. At its root idhn is knowledge and enabling, with nothing standing in the way. When a command and its carrying out are joined to that, the word grows stronger.",
+            "bn": "আযিনা শব্দটার সাধারণ অর্থ অনুমতি দেওয়া। মাআরিফুল কুরআন সে কথা বলেই জানায়, এখানে এর মানে আদেশ করা। ইবন কাসীর ও মুয়াসসারের ব্যাখ্যা, আল্লাহ আদেশ করেছেন। সা'দী লেখেন, আদেশ ও তাকিদ করেছেন। কুরতুবীর ভাষায়, আদেশ ও ফয়সালা করেছেন। শব্দটা এত ভার নেয় কীভাবে, সেটাও তিনি বোঝান। ইযনের গোড়ার অর্থ জানা এবং সুযোগ করে দেওয়া, যেখানে কোনো বাধা নেই। তার সঙ্গে আদেশ ও তা কার্যকর করা যোগ হলে শব্দটা আরও জোরালো হয়।"
+          },
+          {
+            "en": "Why, then, choose the softer word? Ma'arif al-Qur'an passes on a thought from Ruh al-Ma'ani. The believers are being trained to stand so ready for whatever pleases Allah that they hardly need an order. They wait only for leave, and once it comes they hurry. This is a reflection on the choice of word, not another meaning for it. Still, the picture is familiar. Some people go to the mosque because they must, and some because the door is open.",
+            "bn": "তাহলে নরম শব্দটা কেন? মাআরিফুল কুরআন এখানে রূহুল মাআনীর একটি ভাবনা শোনায়। মুমিনদের এমনভাবে গড়া হচ্ছে, যেন আল্লাহ খুশি হন এমন কাজের জন্য তারা সব সময় তৈরি থাকে, হুকুমের দরকারই না পড়ে। শুধু অনুমতির অপেক্ষা, আর তা পাওয়ামাত্র ছুটে যাওয়া। এটা শব্দচয়ন নিয়ে এক ভাবনা, শব্দের আলাদা কোনো অর্থ নয়। তবু ছবিটা আমাদের চেনা। কেউ মসজিদে যায় যেতে হবে বলে, আবার কেউ যায় দরজা খোলা আছে বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raised in Walls or in Honour",
+          "bn": "দেয়ালে উঁচু, না মর্যাদায়"
+        },
+        "p": [
+          {
+            "en": "What does raising a house mean? Mujahid says building it. Al-Qurtubi gives this to 'Ikrima too, and he and al-Baghawi set 2:127 beside it, where Ibrahim (AS) raises the foundations of the House. At-Tabari uses the same verse and prefers this reading, because that is what raising mostly means when houses and structures are spoken of. On the builder's reward, Ibn Kathir cites a hadith of 'Uthman (RA) from the two Sahihs; see the reflection on 9:18.",
+            "bn": "ঘর উঁচু করা মানে কী? মুজাহিদ বলেন, তা নির্মাণ করা। কুরতুবী ইকরিমার নামেও এ মত দেন। তিনি ও বাগাভী পাশে রাখেন ২:১২৭ আয়াত, যেখানে ইবরাহীম (আঃ) কাবাঘরের ভিত উঁচু করছেন। তাবারীও এ আয়াত দিয়েই দলিল দেন এবং এ মতটিকে এগিয়ে রাখেন, কারণ ঘর ও দালানের বেলায় উঁচু করা বলতে বেশির ভাগ সময় এটাই বোঝায়। নির্মাতার সওয়াব নিয়ে ইবন কাসীর দুই সহীহ থেকে উসমান (রাঃ)-এর একটি হাদীস আনেন। সেটি আছে ৯:১৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Hasan hears honour. In at-Tabari his words are that they be magnified for His remembrance, and al-Baghawi explains him: no foul speech is to be uttered there. Ibn 'Abbas, through 'Ali ibn Abi Talha, says the mosques are to be honoured, and idle talk in them is forbidden. Ibn Kathir opens with this side of the word: Allah commanded that they be kept pure of dirt, of idle talk, and of words and deeds that do not suit them. Beside Ibn 'Abbas he names 'Ikrima, Abu Salih, ad-Dahhak and others.",
+            "bn": "হাসান শোনেন সম্মানের কথা। তাবারীর বর্ণনায় তাঁর ভাষ্য হলো, আল্লাহর জিকিরের জন্য এগুলোকে বড় মর্যাদা দেওয়া হবে। বাগাভী তাঁর কথার ব্যাখ্যা দেন: সেখানে কোনো অশ্লীল কথা বলা হবে না। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস বলেন, মসজিদকে সম্মান করতে হবে, আর সেখানে অসার কথা নিষেধ। ইবন কাসীর শব্দটার এই দিক দিয়েই শুরু করেন: ময়লা, অসার কথা আর বেমানান কথা ও কাজ থেকে মসজিদকে পবিত্র রাখার আদেশ দিয়েছেন আল্লাহ। ইবন আব্বাসের পাশে তিনি ইকরিমা, আবু সালিহ, দাহহাক ও আরও কয়েকজনের নাম নেন।"
+          },
+          {
+            "en": "Others let the word carry everything at once. Qatada, in Ibn Kathir, says Allah commanded that the mosques be built and raised, kept up and purified. The Muyassar joins their standing and their building. As-Sa'di counts under raising them their building, their sweeping, their cleaning from impurity and harm, and their protection from idle talk and from voices raised in anything but remembrance. Ma'arif al-Qur'an says the word holds both building and veneration.",
+            "bn": "আবার কেউ কেউ শব্দটার মধ্যে সবটাই একসঙ্গে ধরেন। ইবন কাসীরের উদ্ধৃতিতে কাতাদা বলেন, আল্লাহ মসজিদ বানাতে ও উঁচু করতে বলেছেন, আবাদ রাখতে ও পাক রাখতেও বলেছেন। মুয়াসসার মর্যাদা আর নির্মাণ দুটোকেই মেলায়। সা'দীর হিসাবে উঁচু করার মধ্যে পড়ে মসজিদ বানানো, ঝাড়ু দেওয়া, নাপাকি ও কষ্টদায়ক জিনিস সরানো, আর অসার কথা ও জিকির ছাড়া অন্য কিছুতে গলা চড়ানো থেকে তাকে বাঁচিয়ে রাখা। মাআরিফুল কুরআন বলে, শব্দটায় নির্মাণ ও সম্মান দুটোই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Bucket of Water",
+          "bn": "এক বালতি পানি"
+        },
+        "p": [
+          {
+            "en": "Two narrations that the commentators bring here show what this care looked like. Abu Dawud (455) records from 'A'isha (RA) that the Messenger of Allah ﷺ commanded that mosques be built in the various localities and that they be kept clean and perfumed. Ibn Kathir and al-Qurtubi both cite it under this verse, and Abu Dawud adds no grading. On decorating mosques, al-Qurtubi notes that some disliked it and others allowed it.",
+            "bn": "এ যত্ন কেমন ছিল, তাফসীরকারদের আনা দুটি বর্ণনায় তা দেখা যায়। আবু দাউদ (৪৫৫) আয়িশা (রাঃ) থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ মহল্লায় মহল্লায় মসজিদ বানাতে আর সেগুলো পরিষ্কার ও সুগন্ধময় রাখতে আদেশ দিয়েছেন। ইবন কাসীর ও কুরতুবী দুজনেই এ আয়াতের নিচে এটি এনেছেন। আবু দাউদ নিজে এর কোনো মান বলেননি। মসজিদ সাজানো নিয়ে কুরতুবী জানান, কেউ তা অপছন্দ করেছেন, কেউ অনুমতি দিয়েছেন।"
+          },
+          {
+            "en": "The second is in Sahih Muslim (285), from Anas ibn Malik (RA). A desert Arab stood up in the mosque and began to urinate. The Companions called out to stop him, but the Prophet ﷺ told them to leave him until he had finished. Then he called him and said: \"These mosques are not the places meant for urine and filth, but are only for the remembrance of Allah, prayer and the recitation of the Qur'an\". The narrator adds, or something like that. Then a bucket of water was brought and poured over the place.",
+            "bn": "দ্বিতীয়টি সহীহ মুসলিমে (২৮৫), আনাস ইবন মালিক (রাঃ) থেকে। এক বেদুইন মসজিদে দাঁড়িয়ে পেশাব করতে শুরু করলেন। সাহাবীরা তাঁকে থামাতে চেঁচিয়ে উঠলেন, কিন্তু নবী ﷺ বললেন, শেষ না হওয়া পর্যন্ত তাঁকে ছেড়ে দিতে। তারপর তাঁকে ডেকে বললেন: \"এই মসজিদগুলো পেশাব বা নোংরা কোনো কিছুর জায়গা নয়। এগুলো তো শুধু আল্লাহর জিকির, নামায আর কুরআন তিলাওয়াতের জন্য\" (আমাদের অনুবাদ)। বর্ণনাকারী যোগ করেন, অথবা এমনই কিছু বলেছিলেন। তারপর এক বালতি পানি এনে সেখানে ঢেলে দেওয়া হলো।"
+          },
+          {
+            "en": "Al-Qurtubi cites this hadith on what mosques are to be guarded from, and says the Qur'an points the same way in the words and His name be mentioned in them. The floor was washed. The man was allowed to finish, then called and taught in a few words. Nothing in this narration has him blamed or driven out. A house can be kept in honour without humiliating the person who did not yet know how.",
+            "bn": "মসজিদকে কী কী থেকে বাঁচিয়ে রাখতে হবে, তা বলতে গিয়ে কুরতুবী হাদীসটি আনেন। তাঁর মতে কুরআনের 'আর সেখানে তাঁর নাম স্মরণ করা হবে' কথাটাও সেদিকেই ইশারা করে। মেঝে ধুয়ে ফেলা হলো। মানুষটাকে শেষ করতে দেওয়া হলো, তারপর ডেকে অল্প কথায় শিখিয়ে দেওয়া হলো। এ বর্ণনায় কোথাও তাঁকে দোষ দেওয়া বা তাড়িয়ে দেওয়ার কথা নেই। যে মানুষ এখনো আদব জানে না, তাকে অপমান না করেও ঘরের সম্মান রাখা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Name Within the Walls",
+          "bn": "চার দেয়ালে তাঁর নাম"
+        },
+        "p": [
+          {
+            "en": "Wa yudhkara fiha smuh: and that His name be mentioned in them. Ibn 'Abbas says: His Book is recited in them. At-Tabari takes it more widely, that Allah permitted His servants to mention His name there. He calls the meanings close, because reciting the Book of Allah is part of remembering Him, and he keeps the wider sense as the more apparent.",
+            "bn": "ওয়া ইউযকারা ফীহাসমুহ: আর সেখানে তাঁর নাম স্মরণ করা হবে। ইবন আব্বাস বলেন, সেখানে তাঁর কিতাব তিলাওয়াত করা হবে। তাবারী অর্থটা আরও চওড়া করে নেন: আল্লাহ তাঁর বান্দাদের সেখানে তাঁর নাম নেওয়ার অনুমতি দিয়েছেন। তাঁর চোখে অর্থগুলো কাছাকাছি, কারণ আল্লাহর কিতাব তিলাওয়াতও তো জিকিরেরই এক রূপ। তবে চওড়া অর্থটাই তাঁর কাছে বেশি স্পষ্ট।"
+          },
+          {
+            "en": "As-Sa'di gives a long list: every prayer, obligatory and voluntary, recitation, words of praise, learning and teaching, studying together, and staying in the mosque for i'tikaf. From this he draws two ways of keeping a mosque alive. One is building it and looking after it. The other is filling it with the remembrance of Allah, and he calls that the nobler of the two. The reflection on 9:18 goes further into this. Ibn Kathir sets 7:29, 7:31 and 72:18 beside this clause.",
+            "bn": "সা'দী লম্বা এক তালিকা দেন: ফরয ও নফল সব নামায, তিলাওয়াত, তাসবীহ-তাহলীল, ইলম শেখা ও শেখানো, একসঙ্গে বসে আলোচনা, আর ইতিকাফ। এ থেকে তিনি মসজিদ আবাদের দুটি পথ বের করেন। একটি হলো মসজিদ বানানো আর তার দেখাশোনা করা। অন্যটি আল্লাহর জিকিরে তাকে ভরে রাখা। দ্বিতীয়টিই তাঁর কাছে বেশি মর্যাদার। আবাদ করার কথাটা আরও খুলে বলা আছে ৯:১৮ আয়াতের আলোচনায়। ইবন কাসীর এ অংশের পাশে রাখেন ৭:২৯, ৭:৩১ ও ৭২:১৮।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Vowel, Two Pauses",
+          "bn": "এক হরকত, দুই বিরতি"
+        },
+        "p": [
+          {
+            "en": "Some read yusabbahu, with a fatha on the ba: He is glorified there. Al-Baghawi names Ibn 'Amir and Abu Bakr. Al-Qurtubi names Ibn 'Amir, 'Asim as Abu Bakr transmits him, and al-Hasan. At-Tabari names 'Asim and Ibn 'Amir. The others, al-Baghawi says, read yusabbihu, with a kasra, and make the glorifying the act of the men in 24:37. With the fatha a reciter may stop at the end of 24:36. Ibn Kathir hears a question in that silence, who glorifies Him there? The next word answers: men. With the kasra the verb is still waiting for its doer, so the reading runs on.",
+            "bn": "কেউ কেউ পড়েন ইউসাব্বাহু, বা অক্ষরে যবর দিয়ে: সেখানে তাঁর তাসবীহ পড়া হয়। বাগাভী নাম নেন ইবন আমির ও আবু বকরের। কুরতুবী নাম নেন ইবন আমির, আবু বকরের বর্ণনায় আসিম, আর হাসানের। তাবারী বলেন আসিম ও ইবন আমিরের কথা। বাগাভী বলেন, অন্য কারীরা যের দিয়ে পড়েন ইউসাব্বিহু, অর্থাৎ তাসবীহ পড়ে ২৪:৩৭ আয়াতের সেই পুরুষেরা। যবর দিয়ে পড়লে ২৪:৩৬ আয়াতের শেষে থামা যায়। সেই নীরবতায় ইবন কাসীর যেন এক প্রশ্ন শোনেন: কে সেখানে তাঁর তাসবীহ পড়ে? পরের শব্দেই জবাব: পুরুষেরা। যের দিয়ে পড়লে ক্রিয়াটি তখনো কর্তার অপেক্ষায়, তাই পড়া এগিয়ে চলে।"
+          },
+          {
+            "en": "Al-Qurtubi adds a second way to parse the fatha: men is the subject and in houses is what is said of it, so the sense is, in houses Allah permitted to be raised there are men. On that parsing there is no pause at the end of 24:36. At-Tabari prefers the kasra. Ibn Kathir, al-Baghawi and al-Qurtubi explain both readings and reject neither.",
+            "bn": "যবরের পাঠটা বোঝার আরেকটা পথ কুরতুবী দেখান। 'পুরুষেরা' কর্তা, আর 'ঘরগুলোতে' তাদেরই খবর। অর্থ দাঁড়ায়: আল্লাহ যেসব ঘর উঁচু করার অনুমতি দিয়েছেন, সেখানে আছে কিছু পুরুষ। এভাবে ধরলে ২৪:৩৬ আয়াতের শেষে থামা যায় না। তাবারী যেরের পাঠকে এগিয়ে রাখেন। ইবন কাসীর, বাগাভী ও কুরতুবী দুটি পাঠই ব্যাখ্যা করেন, কোনোটাই বাদ দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mornings and Late Afternoons",
+          "bn": "ভোর আর পড়ন্ত বেলা"
+        },
+        "p": [
+          {
+            "en": "Bil-ghuduwwi wal-asal: in the mornings and the evenings. Asal, Ibn Kathir says, is the plural of asil, the end of the day. Ibn 'Abbas takes glorifying as prayer throughout the Qur'an, as the reflection on 76:25 also reports. In at-Tabari he names the two: the morning is the dawn prayer and the evening is 'Asr, the first prayers Allah made obligatory, so He loved to mention them. Al-Qurtubi gives most commentators another count, all five prayers, with the dawn prayer in the morning and the other four gathered under asal.",
+            "bn": "বিল গুদুউয়ি ওয়াল আসাল: সকালে ও সন্ধ্যায়। ইবন কাসীর বলেন, আসাল হলো আসীলের বহুবচন, মানে দিনের শেষ ভাগ। ইবন আব্বাসের কাছে এখানে তাসবীহ মানে নামায, গোটা কুরআনেই তিনি তা-ই ধরেন। এ নিয়মের কথা ৭৬:২৫ আয়াতের আলোচনাতেও আছে। তাবারীর বর্ণনায় তিনি দুটির নামও বলেন: সকাল মানে ফজর, সন্ধ্যা মানে আসর। এ দুটোই আল্লাহর প্রথম ফরয করা নামায, তাই আল্লাহ এদের কথা উল্লেখ করতে পছন্দ করেছেন। কুরতুবী বেশির ভাগ তাফসীরকারের নামে অন্য হিসাব দেন: পাঁচ ওয়াক্তই। সকালে ফজর, আর বাকি চারটি আসাল শব্দের ভেতরে।"
+          },
+          {
+            "en": "Al-Baghawi gives the same two counts, and beside the dawn prayer and 'Asr he places a hadith through his own chain. Al-Bukhari (574) records it from Abu Bakr ibn Abi Musa, from his father, that the Messenger of Allah ﷺ said: \"Whoever prays the two cool prayers (`Asr and Fajr) will go to Paradise.\" As-Sa'di says these times are singled out for their honour and because the journey to Allah is easy in them. He includes the remembrances of morning and evening too.",
+            "bn": "বাগাভীও এই দুই হিসাব দেন। ফজর ও আসরের পাশে নিজের সনদে তিনি একটি হাদীস আনেন। বুখারীতে (৫৭৪) সেটি আবু বকর ইবন আবী মূসা তাঁর পিতা থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"যে দুই ঠান্ডা সময়ের নামায পড়ে, সে জান্নাতে যাবে\" (আমাদের অনুবাদ)। প্রকাশিত ইংরেজি অনুবাদে বন্ধনীতে নাম দুটি আছে: আসর ও ফজর। সা'দী বলেন, এ দুই সময়ের কথা আলাদা করে এসেছে এদের মর্যাদার জন্য, আর এ সময়ে আল্লাহর দিকে চলা সহজ বলে। নামাযের বাইরের তাসবীহও তিনি এর মধ্যে ধরেন, সকাল-সন্ধ্যার জিকিরগুলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Noticed for a Broom",
+          "bn": "ঝাড়ু হাতে যে মানুষটি"
+        },
+        "p": [
+          {
+            "en": "The verse ends before its worshippers are named; they come in 24:37. As-Sa'di and Ibn Kathir call the mosques the places Allah loves most, and Ibn Kathir adds that they are His houses, where He is worshipped and His oneness affirmed. A general narration from Abu Hurayra (RA) in Sahih Muslim (671), which these commentaries do not attach to the verse, also calls mosques the places dearest to Allah. As-Sa'di hears the closing words as praise beginning for those who keep the mosques alive with worship.",
+            "bn": "আয়াতটা শেষ হয়ে যায়, অথচ ইবাদতকারীদের কথা তখনো আসেনি। তা আসে ২৪:৩৭ আয়াতে। সা'দী ও ইবন কাসীর মসজিদকে বলেন আল্লাহর সবচেয়ে প্রিয় জায়গা। ইবন কাসীর আরও বলেন, এগুলো আল্লাহর ঘর, যেখানে তাঁর ইবাদত হয়, তাঁর একত্ব ঘোষণা করা হয়। সহীহ মুসলিমে (৬৭১) আবু হুরায়রা (রাঃ)-এর একটি সাধারণ হাদীসেও মসজিদকে আল্লাহর সবচেয়ে প্রিয় জায়গা বলা হয়েছে। এই তাফসীরগুলোর কোনোটি অবশ্য হাদীসটিকে এ আয়াতের সঙ্গে জোড়েনি। আয়াতের শেষ কথাগুলোতে সা'দী তাদের প্রশংসার শুরু দেখেন, যারা ইবাদত দিয়ে মসজিদ আবাদ রাখে।"
+          },
+          {
+            "en": "The honour in this verse belongs to the houses and to the name mentioned in them. It licenses no one to look down on a person who comes, or to judge one who stays away. What it asks is within anyone's reach. Al-Bukhari (458) tells of someone who used to sweep the mosque and died. The Prophet ﷺ asked, heard of the death, asked why he had not been told, and went to pray at the grave. That narration too is general. Raising a house of Allah can begin with a broom.",
+            "bn": "এ আয়াতের সম্মানটা ঘরগুলোর, আর সেখানে যাঁর নাম নেওয়া হয় তাঁর। যে আসে তাকে ছোট করার, কিংবা যে আসে না তার বিচার করার অনুমতি এ আয়াত কাউকে দেয় না। এ আয়াত যা চায়, তা সবার নাগালে। বুখারীতে (৪৫৮) এমন একজনের কথা আছে, যে মসজিদ ঝাড়ু দিত। সে মারা গেল। নবী ﷺ খোঁজ নিয়ে মৃত্যুর কথা জানলেন, জিজ্ঞেস করলেন তাঁকে কেন জানানো হয়নি, তারপর কবরের কাছে গিয়ে জানাযা পড়লেন। এ হাদীসও সাধারণ, এ আয়াতের সঙ্গে জোড়া নয়। আল্লাহর ঘর উঁচু করা শুরু হতে পারে একটা ঝাড়ু থেকেই।"
+          }
+        ]
+      }
+    ]
+  },
   "24:37": {
     "sections": [
       {
