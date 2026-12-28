@@ -5491,6 +5491,174 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:65": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Tidings, a Word of Comfort",
+          "bn": "সুসংবাদের পরে সান্ত্বনার কথা"
+        },
+        "p": [
+          {
+            "en": "Wa la yahzunka qawluhum: and let not their speech grieve you. The verse before it, 10:64, gave good news to the allies of Allah and said that His words do not change. The verse after it, 10:66, declares that whoever is in the heavens and on the earth belongs to Him. Between them stand ten Arabic words spoken to the Prophet ﷺ. They name something that hurts him, give him a reason to set the hurt down, and end with two names of Him who heard it all.",
+            "bn": "ওয়া লা ইয়াহযুনকা কাওলুহুম: ওদের কথা যেন আপনাকে দুঃখ না দেয়। ঠিক আগের আয়াত ১০:৬৪ আল্লাহর বন্ধুদের সুসংবাদ দিয়েছে, আর জানিয়েছে তাঁর কথার কোনো হেরফের হয় না। পরের আয়াত ১০:৬৬ জানায়, আসমানে আর যমীনে যে-ই আছে সবাই তাঁর। মাঝখানে নবী ﷺ-কে বলা দশটি আরবি শব্দ। কোন জিনিস তাঁকে কষ্ট দিচ্ছে, শব্দগুলো তার নাম নেয়। কষ্টটা নামিয়ে রাখার কারণ দেয়। শেষে আনে সেই সত্তার দুটি নাম, যিনি সবই শুনেছেন।"
+          },
+          {
+            "en": "The order is worth noticing, though the link drawn here is this article's own. 10:62 promised that the allies of Allah will not grieve. Three verses later a word of the same root is spoken to the Prophet ﷺ himself, as comfort in a real hurt and not as a fault found in him. 10:64 said that the words of Allah do not change, and now the subject is the words of people. None of the commentaries read here reports an occasion of revelation for this verse, and none attaches a hadith to it.",
+            "bn": "ক্রমটা খেয়াল করার মতো, যদিও এই যোগসূত্র এ লেখার নিজের। ১০:৬২ ওয়াদা দিয়েছে, আল্লাহর বন্ধুরা দুঃখিত হবে না। তিনটি আয়াত পরে একই মূলের শব্দ আসে স্বয়ং নবী ﷺ-এর উদ্দেশে। আসে সত্যিকার কষ্টে সান্ত্বনা হয়ে, তাঁর কোনো দোষ ধরতে নয়। ১০:৬৪ বলেছে আল্লাহর কথা বদলায় না, আর এখন প্রসঙ্গ মানুষের কথা। এখানে যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই এ আয়াত নাযিলের আলাদা কোনো ঘটনা জানায় না, এর সঙ্গে কোনো হাদীসও জুড়ে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Speech, and About Whom",
+          "bn": "কাদের কথা, কাকে নিয়ে"
+        },
+        "p": [
+          {
+            "en": "The verse says only qawluhum, their speech, without saying what was said, and the commentators fill the space differently. For at-Tabari it is what these idolaters say about their Lord, and their giving Him idols and statues as partners. Al-Muyassar keeps to the same ground: their speech about their Lord, their inventions against Him, their joining idols to Him. On this reading the words are about Allah, and the grief is that of a servant who hears his Lord spoken of falsely.",
+            "bn": "আয়াতে আছে শুধু কাওলুহুম, ওদের কথা। কী কথা, তা বলা নেই। তাফসীরকারেরা জায়গাটা ভরেছেন ভিন্ন ভিন্নভাবে। তাবারীর মতে, এ হলো মুশরিকরা নিজেদের রব সম্পর্কে যা বলে, আর তাঁর সঙ্গে মূর্তি ও প্রতিমাকে শরীক করা। মুয়াসসারও একই জায়গায় থাকে: রব সম্পর্কে তাদের কথা, তাঁর নামে তাদের বানানো মিথ্যা, তাঁর সঙ্গে মূর্তিকে শরীক করা। এ ব্যাখ্যায় কথাগুলো আল্লাহকে নিয়ে। দুঃখটাও সেই বান্দার, যে নিজের রবের নামে মিথ্যা শুনছে।"
+          },
+          {
+            "en": "Al-Qurtubi hears something aimed at the Prophet ﷺ: let not their fabrication, and their calling you a liar, grieve you. As-Sa'di describes the purpose of such talk. The deniers say things about you, he explains, as a way to discredit you and your religion. Here the target is the messenger, and through him the message. Al-Baghawi and Ibn Kathir say only that this is the speech of the idolaters, and leave its content as open as the verse does.",
+            "bn": "কুরতুবী শোনেন নবী ﷺ-এর দিকে ছোড়া কথা: তাদের মিথ্যা রটনা আর আপনাকে মিথ্যাবাদী বলা যেন আপনাকে দুঃখ না দেয়। এমন কথার উদ্দেশ্য কী, সা'দী তা খুলে বলেন। অস্বীকারকারীরা আপনার নামে নানা কথা বলে, যাতে সে পথে আপনাকে আর আপনার দ্বীনকে খাটো করা যায়। এখানে নিশানা রাসূল, আর তাঁর মাধ্যমে তাঁর বার্তা। বাগাভী আর ইবন কাসীর শুধু বলেন, কথাটা মুশরিকদের। কথার বিষয় তাঁরা আয়াতের মতোই খোলা রাখেন।"
+          },
+          {
+            "en": "Both kinds of speech appear in this surah. 10:68 quotes a claim about Allah, that He has taken a son, and 10:41 tells the Prophet ﷺ what to say if they deny him. Since the verse itself names neither, both readings can stand here without a verdict between them. A believer may be hurt by words against the One he worships, or by words against himself for worshipping. The wounds differ. The reason given for setting them down is the same.",
+            "bn": "দুই ধরনের কথাই এ সূরায় আছে। ১০:৬৮ আল্লাহ সম্পর্কে একটা দাবি তুলে ধরে, তিনি নাকি সন্তান গ্রহণ করেছেন। আর ১০:৪১ নবী ﷺ-কে শেখায়, তারা তাঁকে অস্বীকার করলে কী বলতে হবে। আয়াত নিজে কোনোটার নাম নেয়নি। তাই দুটি ব্যাখ্যাই পাশাপাশি থাকতে পারে, রায় দেওয়ার দরকার পড়ে না। মুমিন কষ্ট পেতে পারে তার মাবুদের বিরুদ্ধে বলা কথায়, আবার ইবাদত করে বলে নিজের বিরুদ্ধে বলা কথায়। আঘাত আলাদা, কিন্তু তা নামিয়ে রাখার কারণ একটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Their Words End",
+          "bn": "ওদের কথা যেখানে শেষ"
+        },
+        "p": [
+          {
+            "en": "Right after qawluhum, the sentence is over. Al-Baghawi says so: the speech is complete here, then He began anew and said, inna l-'izzata lillah, honour belongs to Allah. Al-Qurtubi marks the same break with two words, thumma ibtada'a, then He began. The printed Arabic text carries a small pause sign at this very point. The break matters, because a listener who ran the line together might take the clause about honour to be the very thing those people were saying.",
+            "bn": "কাওলুহুম বলার পরেই বাক্য শেষ। বাগাভী সোজাসুজি বলেন, কথা এখানেই পূর্ণ হলো, তারপর নতুন করে শুরু করে আল্লাহ বললেন, ইন্নাল ইযযাতা লিল্লাহ, সম্মান আল্লাহরই। কুরতুবী একই বিরতি দেখান দুই শব্দে, ছুম্মাবতাদাআ, তারপর তিনি শুরু করলেন। ছাপা আরবি পাঠেও ঠিক এ জায়গায় ছোট একটি বিরতিচিহ্ন আছে। বিরতিটা জরুরি। কেউ একটানা শুনে গেলে ভাবতে পারে, সম্মানের কথাটাই বুঝি ওই লোকেরা বলছিল।"
+          },
+          {
+            "en": "At-Tabari explains the same break through one vowel. Inna is read here with a kasra, he says, because the clause is a fresh statement from Allah. The word qawl does not govern it: their speech means the speech of the idolaters, and that all honour is Allah's was neither something they said nor a report that they had said it. So two voices meet in one line. Theirs is mentioned but never quoted. Allah's is the one we actually hear.",
+            "bn": "একই বিরতি তাবারী বোঝান একটি স্বরচিহ্ন দিয়ে। তিনি বলেন, এখানে ইন্না পড়া হয় যের দিয়ে, কারণ বাক্যটি আল্লাহর পক্ষ থেকে নতুন করে শুরু হওয়া একটা খবর। আগের কাওল শব্দটি এর উপর প্রভাব ফেলে না। ওদের কথা মানে মুশরিকদের কথা, আর সব সম্মান আল্লাহর, এ কথা তারা বলেনি, তারা বলেছে এমন খবরও এটি নয়। এক লাইনে তাই দুটি কণ্ঠ। ওদের কণ্ঠের উল্লেখ আছে, উদ্ধৃতি নেই। আমরা আসলে শুনি আল্লাহর কথাটাই।"
+          },
+          {
+            "en": "That silence can be read as part of the comfort, though this is a reflection and not a commentator's point. The hurtful words are not repeated. They are called their speech, the sentence closes, and a new one begins about Allah. A person wounded by words tends to do the opposite and let the sentence run on: what was said, what was meant, what should have been answered.",
+            "bn": "এই নীরবতাকেও সান্ত্বনার অংশ হিসেবে পড়া যায়, তবে এটি কোনো তাফসীরকারের কথা নয়, একটা ভাবনা মাত্র। কষ্টের কথাগুলো আবার শোনানো হয়নি। শুধু বলা হয়েছে ওদের কথা, তারপর বাক্য শেষ, আর নতুন বাক্য শুরু আল্লাহকে নিয়ে। কথায় আহত মানুষ সাধারণত উল্টোটা করে, বাক্যটা চলতেই থাকে মনের ভেতর: কী বলল, কী বোঝাল, কী জবাব দেওয়া উচিত ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Comfort, Two Different Reasons",
+          "bn": "একই সান্ত্বনা, দুই রকম কারণ"
+        },
+        "p": [
+          {
+            "en": "In this form, let it not grieve you, the Qur'an speaks five times. In 3:176 and 5:41 the cause is people who hasten into disbelief, and in 31:23 it is a person's disbelief. Only here and in 36:76 is it speech, and the opening is almost the same: so let not their speech grieve you. Then the reasons part. 36:76 goes on: We know what they conceal and what they declare. 10:65 goes on: honour belongs to Allah entirely.",
+            "bn": "যেন আপনাকে দুঃখ না দেয়, ঠিক এই গড়নে কুরআন কথা বলেছে পাঁচ জায়গায়। ৩:১৭৬ আর ৫:৪১ আয়াতে কারণ সেই লোকেরা, যারা কুফরীর দিকে ছুটে যায়। ৩১:২৩ আয়াতে কারণ কারও কুফরী। কেবল এখানে আর ৩৬:৭৬ আয়াতে কারণ হলো কথা, আর শুরুটাও প্রায় হুবহু এক: কাজেই ওদের কথা যেন আপনাকে দুঃখ না দেয়। এরপর কারণ আলাদা হয়ে যায়। ৩৬:৭৬ বলে, তারা যা গোপন করে আর যা প্রকাশ করে, আমি জানি। ১০:৬৫ বলে, সব সম্মান আল্লাহরই।"
+          },
+          {
+            "en": "So one ache is met from two sides. In 36:76 the comfort is that Allah knows. Here it is first that honour is His, and only afterwards that He hears and knows. The comparison is this article's own, but it shows what 10:65 adds. Words meant to belittle work by seeming to take a person's honour away. The verse does not argue with the words. It says where honour is kept, and that is a place no speech can reach.",
+            "bn": "একই ব্যথায় তাই দুই দিক থেকে হাত রাখা হলো। ৩৬:৭৬ আয়াতে সান্ত্বনা এই যে, আল্লাহ জানেন। এখানে আগে আসে সম্মান তাঁরই, তারপর আসে তিনি শোনেন ও জানেন। তুলনাটা এ লেখার নিজের, তবে ১০:৬৫ বাড়তি কী দিচ্ছে তা এতে ধরা পড়ে। ছোট করার কথা কাজ করে এভাবে: মনে হয়, মানুষটার সম্মান বুঝি কেড়ে নেওয়া হলো। আয়াত ওই কথার সঙ্গে তর্ক করে না। জানিয়ে দেয় সম্মান কোথায় রাখা আছে, আর সেখানে কারও কথা পৌঁছায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Word 'Izza Holds",
+          "bn": "ইযযত শব্দে যা আছে"
+        },
+        "p": [
+          {
+            "en": "The commentators explain al-'izza with words of strength more than of reputation. Al-Baghawi says prevailing and ability. Al-Qurtubi makes each complete: perfect strength, dominance over all and full ability belong to Allah alone. Al-Muyassar says that He alone has complete strength and full ability, in this world and the Hereafter. So the word reaches further than being well spoken of. It is the standing of One who cannot be overcome.",
+            "bn": "তাফসীরকারেরা আল-ইযযাহ বোঝান সুনামের চেয়ে বেশি শক্তির ভাষায়। বাগাভী বলেন, প্রাধান্য ও ক্ষমতা। কুরতুবী প্রতিটিকে পূর্ণ করে দেন: পূর্ণ শক্তি, সবকিছুর উপর প্রাধান্য আর পরিপূর্ণ ক্ষমতা একা আল্লাহর। মুয়াসসার বলে, দুনিয়া ও আখিরাতে পূর্ণ শক্তি আর পরিপূর্ণ ক্ষমতা একমাত্র তাঁরই। শব্দটার নাগাল তাই লোকমুখের প্রশংসার চেয়ে অনেক দূর। এ সেই সত্তার মর্যাদা, যাঁকে কেউ হারাতে পারে না।"
+          },
+          {
+            "en": "At-Tabari writes that Allah alone holds the 'izza of this world and the next, with no partner in it. He then ties this to the speech. It is Allah who takes retribution from those who say such falsehood about Him, and no one will help them when He does, for nothing can contend with Him in might. The idolaters had given Allah partners in what they said. In might, the verse answers, He has none.",
+            "bn": "তাবারী লেখেন, দুনিয়া ও আখিরাতের ইযযত একা আল্লাহর, এতে তাঁর কোনো শরীক নেই। তারপর তিনি এটিকে ওদের কথার সঙ্গে জুড়ে দেন। যারা আল্লাহর নামে এমন মিথ্যা বলে, তাদের শাস্তি দেওয়ার মালিক তিনিই। তিনি যখন ধরবেন, কেউ তাদের সাহায্য করবে না, কারণ শক্তিতে তাঁর সঙ্গে পাল্লা দেওয়ার কিছুই নেই। মুশরিকরা মুখের কথায় আল্লাহর শরীক বানিয়েছিল। আয়াত জবাব দেয়, ইযযতে তাঁর কোনো শরীক নেই।"
+          },
+          {
+            "en": "What does this mean for the one being consoled? Al-Qurtubi: He is your helper, your supporter and your defender. Al-Baghawi: He is your helper and the helper of your religion. As-Sa'di: He gives honour to whom He wills and withholds it from whom He wills. Al-Baghawi relays a similar gloss from Sa'id ibn al-Musayyib, that Allah honours whom He wills. As-Sa'di says of the deniers that their words bring them no honour, and do you no harm at all.",
+            "bn": "যাঁকে সান্ত্বনা দেওয়া হচ্ছে, তাঁর জন্য এর অর্থ কী? কুরতুবী বলেন, তিনিই আপনার সাহায্যকারী, আপনার সহায়, আপনার রক্ষক। বাগাভী বলেন, তিনি আপনার সাহায্যকারী, আপনার দ্বীনেরও সাহায্যকারী। সা'দী বলেন, তিনি যাকে চান সম্মান দেন, যাকে চান তা থেকে বঞ্চিত রাখেন। বাগাভী কাছাকাছি একটা ব্যাখ্যা আনেন সাঈদ ইবনুল মুসাইয়িব থেকে: আল্লাহ যাকে চান সম্মানিত করেন। অস্বীকারকারীদের নিয়ে সা'দীর কথা, তাদের কথা তাদের সম্মান বাড়ায় না, আপনারও কোনো ক্ষতি করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Entirely His, Yet Given",
+          "bn": "সবটুকু তাঁর, তবু দান করেন"
+        },
+        "p": [
+          {
+            "en": "Jami'an, entirely, raises a question. 63:8 says that honour belongs to Allah, and to His Messenger, and to the believers. How is all of it His if others have it too? Al-Qurtubi answers that the two verses do not conflict: every honour is through Allah, so all of it is His, and he cites 37:180, which calls Him the Lord of might. Al-Baghawi reasons the same way. The honour of the Messenger and the believers is through Allah, so it is all Allah's.",
+            "bn": "জামীআন, মানে সবটুকু। এখানে একটা প্রশ্ন ওঠে। ৬৩:৮ বলে, সম্মান আল্লাহর, তাঁর রাসূলের আর মুমিনদের। অন্যদেরও যদি থাকে, তবে সবটুকু তাঁর হয় কীভাবে? কুরতুবীর জবাব, দুই আয়াতে কোনো বিরোধ নেই। সব সম্মান আসে আল্লাহরই মাধ্যমে, তাই সবটুকুই তাঁর। দলিল হিসেবে তিনি আনেন ৩৭:১৮০, যেখানে আল্লাহকে বলা হয়েছে ইযযতের রব। বাগাভীর যুক্তিও এক। রাসূল আর মুমিনদের সম্মান আল্লাহর মাধ্যমে, কাজেই তার সবটুকু আল্লাহরই।"
+          },
+          {
+            "en": "Ibn Kathir says it in a single breath: all of it is His, His Messenger's and the believers'. As-Sa'di cites 35:10, whoever wants honour, all honour is Allah's, and explains: let him seek it by obeying Him, since that verse goes on to the good word that rises and the righteous deed. Then he turns to the Prophet ﷺ. It is well known, he says, that you are upon obedience to Allah, and that honour is yours and your followers', from Allah.",
+            "bn": "ইবন কাসীর কথাটা এক নিঃশ্বাসে বলেন: সবটুকু তাঁর, তাঁর রাসূলের আর মুমিনদের। সা'দী আনেন ৩৫:১০, যে সম্মান চায়, সব সম্মান তো আল্লাহরই। তিনি বোঝান, সে যেন আল্লাহর আনুগত্য করে তা চায়, কারণ ওই আয়াতেই এরপর আসে উপরে ওঠা পবিত্র কথা আর নেক আমলের প্রসঙ্গ। তারপর তিনি ফেরেন নবী ﷺ-এর দিকে। বলেন, জানা কথা যে আপনি আল্লাহর আনুগত্যের উপর আছেন, আর সম্মান আপনার ও আপনার অনুসারীদের, আল্লাহর পক্ষ থেকে।"
+          },
+          {
+            "en": "The reflection on 35:10 follows that rising word, and the one on 4:139 asks why people look for honour among others. All three verses say that honour is Allah's entirely. The contrast drawn here between them is this article's own: each speaks to a different need. In 4:139 it meets people looking in the wrong place, and in 35:10 anyone who wants it. In 10:65 it meets someone hurt by what people said.",
+            "bn": "উপরে ওঠা সেই কথার আলোচনা আছে ৩৫:১০ আয়াতের লেখায়। মানুষ কেন অন্যের কাছে সম্মান খোঁজে, সে প্রশ্ন আছে ৪:১৩৯ আয়াতের লেখায়। তিনটি আয়াতই বলে সম্মান পুরোটা আল্লাহর। তবে এদের মধ্যে যে পার্থক্য এখানে টানা হলো, তা এ লেখার নিজের: প্রতিটি কথা বলে আলাদা প্রয়োজনে। ৪:১৩৯ আয়াতে সামনে আছে ভুল জায়গায় খোঁজা মানুষ, ৩৫:১০ আয়াতে যে কেউ সম্মান চায়। আর ১০:৬৫ আয়াতে সামনে আছেন এমন একজন, মানুষের কথায় যিনি কষ্ট পেয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard on Both Sides",
+          "bn": "দুই পক্ষের কথাই শোনা হচ্ছে"
+        },
+        "p": [
+          {
+            "en": "Huwa s-sami'u l-'alim: He is the Hearing, the Knowing. Several commentators turn these names towards the speakers. At-Tabari says He hears the lies they tell against Him and knows what they hide and what they show; all of it is counted, and He is watching them. Al-Qurtubi says He hears their words and voices and knows their deeds and every movement. Al-Muyassar adds their intentions.",
+            "bn": "হুওয়াস সামীউল আলীম: তিনি সব শোনেন, সব জানেন। কয়েকজন তাফসীরকার এ দুটি নাম ফেরান বক্তাদের দিকে। তাবারী বলেন, তাঁর নামে তারা যে মিথ্যা বলে তিনি তা শোনেন, যা তারা মনে লুকায় আর যা প্রকাশ করে তা-ও জানেন। সবই গোনা হচ্ছে, আর তিনি তাদের উপর নজর রাখছেন। কুরতুবী বলেন, তিনি শোনেন তাদের কথা ও আওয়াজ, জানেন তাদের কাজ আর প্রতিটি নড়াচড়া। মুয়াসসার এর সঙ্গে যোগ করে তাদের নিয়তও।"
+          },
+          {
+            "en": "Ibn Kathir opens the names wider: He hears the words of His servants and knows their conditions. As-Sa'di says His hearing surrounds every voice and His knowledge everything outward and inward, so that not an atom's weight escapes Him in the heavens or the earth, nor anything smaller or greater. He does not name 10:61, but his words run close to that verse; the link is this article's own. There such words told people that their deeds were witnessed. Here they steady someone who has been spoken against.",
+            "bn": "ইবন কাসীর নাম দুটিকে আরও ছড়িয়ে দেন: তিনি তাঁর বান্দাদের কথা শোনেন, তাদের অবস্থা জানেন। সা'দী বলেন, তাঁর শোনা ঘিরে আছে সব আওয়াজ, তাঁর জানা ঘিরে আছে ভেতর-বাহির সবকিছু। আসমানে বা যমীনে অণু পরিমাণ জিনিসও তাঁর আড়ালে থাকে না, তার চেয়ে ছোটও না, বড়ও না। তিনি ১০:৬১ আয়াতের নাম নেননি, তবে তাঁর কথা ওই আয়াতের ভাষার খুব কাছাকাছি। এই যোগসূত্র এ লেখার নিজের। সেখানে এমন কথায় মানুষ জেনেছিল, তাদের কাজের সাক্ষী আছেন। এখানে তা স্থির করে এমন একজনকে, যাঁর বিরুদ্ধে কথা বলা হয়েছে।"
+          },
+          {
+            "en": "Then as-Sa'di names both sides. Allah hears what you say, and what your enemies say about you, and knows it in detail; so let Allah's knowledge and His sufficiency be enough for you, for whoever is mindful of Him, He is enough for him. A painful exchange has two halves: what was said, and what the hurt person answered, or only whispered afterwards. On this reading neither half is lost.",
+            "bn": "এরপর সা'দী দুই পক্ষের কথাই তোলেন। আপনি যা বলেন আল্লাহ তা শোনেন, আপনার শত্রুরা আপনার নামে যা বলে তা-ও শোনেন, আর সব জানেন খুঁটিনাটিসহ। তাই আল্লাহর জানা আর তাঁর যথেষ্ট হওয়াই আপনার জন্য যথেষ্ট হোক। যে আল্লাহকে ভয় করে চলে, তার জন্য তিনিই যথেষ্ট। কষ্টের আলাপে দুটি অর্ধেক থাকে: যা বলা হলো, আর আহত মানুষটা যা জবাব দিল, কিংবা পরে শুধু ফিসফিস করে বলল। এ ব্যাখ্যায় কোনো অর্ধেকই হারায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Comfort, and Never a Rebuke",
+          "bn": "সান্ত্বনা, কোনো তিরস্কার নয়"
+        },
+        "p": [
+          {
+            "en": "The verse consoles; it does not scold. Nothing in it calls the Prophet's ﷺ grief a fault, and none of the commentators read here says that it was. Elsewhere Allah tells him that He knows their words sadden him (6:33) and that his chest tightens at what they say (15:97). Ibn Kathir adds what to do with the weight: seek Allah's help against them, and rely on Him.",
+            "bn": "আয়াতটি সান্ত্বনা দেয়, বকে না। নবী ﷺ-এর দুঃখকে এখানে কোথাও দোষ বলা হয়নি। এখানে পড়া তাফসীরকারদের কেউও তা বলেননি। অন্য জায়গায় আল্লাহ তাঁকে জানান, ওদের কথা যে তাঁকে কষ্ট দেয় তা তিনি জানেন (৬:৩৩), ওরা যা বলে তাতে যে তাঁর বুক সংকুচিত হয় তা-ও জানেন (১৫:৯৭)। এই ভার নিয়ে কী করতে হবে, ইবন কাসীর তা যোগ করেন: ওদের মোকাবিলায় আল্লাহর সাহায্য চান, আর তাঁর উপর ভরসা করুন।"
+          },
+          {
+            "en": "One thing needs saying plainly. The verse describes the speech of those who denied the Prophet ﷺ in his time, and it comforts him. It licenses nothing against any living person or community: no insult, no threat, no harm. The retribution that at-Tabari and al-Baghawi mention belongs to Allah, and the verse hands none of it to the listener. What the listener receives is a reason not to be ruled by other people's words.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর যুগে যারা তাঁকে অস্বীকার করেছিল তাদের কথার বর্ণনা দেয়, আর তাঁকে সান্ত্বনা দেয়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না: গালি নয়, হুমকি নয়, ক্ষতি নয়। তাবারী আর বাগাভী যে শাস্তির কথা বলেন, তা আল্লাহর হাতে। তার কোনো অংশই আয়াত শ্রোতার হাতে তুলে দেয় না। শ্রোতা পায় অন্যের কথার দাস না হওয়ার একটা কারণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Remark I Carry Home",
+          "bn": "যে মন্তব্য নিয়ে ঘরে ফিরি"
+        },
+        "p": [
+          {
+            "en": "No reader is a prophet, and no critic of mine becomes an idolater of that time because he criticised me. Still, words do follow a person home: a joke about prayer, a relative's remark, a comment left under a photograph. They stay because they seem to settle what I am worth. The verse speaks to exactly that. If people handed out honour, their speech could take it back. It is Allah's, and as-Sa'di has said how it is sought: by obeying Him.",
+            "bn": "কোনো পাঠক নবী নন। আমার সমালোচনা করেছে বলেই কেউ সে যুগের মুশরিক হয়ে যায় না। তবু কিছু কথা মানুষের পিছু পিছু ঘর পর্যন্ত আসে: সালাত নিয়ে একটা ঠাট্টা, কোনো আত্মীয়ের মন্তব্য, ছবির নিচে লেখা এক লাইন। কথাগুলো মনে থেকে যায়, কারণ মনে হয় এগুলোই আমার দাম ঠিক করে দিল। আয়াত কথা বলে ঠিক এ জায়গাতেই। সম্মান যদি মানুষ বিলাত, তবে তাদের কথায় তা ফেরতও যেত। কিন্তু সম্মান আল্লাহর। কীভাবে তা চাইতে হয়, সা'দী বলে দিয়েছেন: তাঁর আনুগত্য করে।"
+          },
+          {
+            "en": "The verse is no shield against fair criticism; a true correction deserves a hearing. For the rest, its own order can become a habit. Let their sentence end where it ended. Begin another: honour is Allah's, all of it. Then remember that He heard them and hears me, and ask Him for help. The remark may still sting tomorrow, but it does not decide my worth.",
+            "bn": "ন্যায্য সমালোচনা ঠেকানোর ঢাল এ আয়াত নয়। কেউ সত্যিই ভুল ধরিয়ে দিলে তা শোনা উচিত। বাকি কথার বেলায় আয়াতের ক্রমটাই অভ্যাস হতে পারে। ওদের বাক্য যেখানে শেষ হয়েছে, সেখানেই শেষ হোক। শুরু করুন নতুন বাক্য: সম্মান আল্লাহর, সবটুকু। তারপর মনে করুন, তিনি ওদের কথা শুনেছেন, আমার কথাও শুনছেন। তাঁর কাছেই সাহায্য চান। মন্তব্যটা কাল হয়তো আবার বিঁধবে, কিন্তু আমার দাম তা ঠিক করে দেয় না।"
+          }
+        ]
+      }
+    ]
+  },
   "10:66": {
     "sections": [
       {

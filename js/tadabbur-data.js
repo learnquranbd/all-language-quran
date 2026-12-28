@@ -68963,6 +68963,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your intention match your kind words, and win trust by keeping what you are given rather than by complaining that you are not trusted.",
     "lessonBn": "মুখের ভালো কথার সঙ্গে মনের নিয়ত মিলিয়ে নিন। বিশ্বাস না পাওয়ার অনুযোগ না করে হাতে পাওয়া আমানত রক্ষা করে বিশ্বাস অর্জন করুন।"
+  },
+  "10:65": {
+    "reflectionEn": "Something was said, and it hurt. The verse does not repeat the words. It calls them their speech, closes the sentence, and begins another: honour belongs to Allah, all of it. That is the comfort given to the Prophet ﷺ when people spoke falsely. Nothing in it blames him for feeling the pain. It only moves the question. If honour were in people's hands, their words could take it away. It is in Allah's hands, and He gives it to whom He wills. Then come two names: the Hearing, the Knowing. He heard what they said, and He hears what I say when I am alone with it. When a remark follows me home, whose sentence do I keep repeating, theirs or His?",
+    "reflectionBn": "কিছু একটা বলা হয়েছিল, আর তাতে কষ্ট লেগেছিল। আয়াত কথাগুলো আবার শোনায় না। শুধু বলে ওদের কথা, বাক্যটা শেষ করে, তারপর আরেকটা শুরু করে: সম্মান আল্লাহর, সবটুকু। মানুষ যখন মিথ্যা বলছিল, নবী ﷺ-কে দেওয়া সান্ত্বনা ছিল এটাই। কষ্ট পাওয়ার জন্য তাঁকে এখানে কোনো দোষ দেওয়া হয়নি। শুধু প্রশ্নটা সরে গেছে অন্য জায়গায়। সম্মান মানুষের হাতে থাকলে তাদের কথায় তা চলে যেতে পারত। কিন্তু তা আল্লাহর হাতে, তিনি যাকে চান দেন। এরপর আসে দুটি নাম: সব শোনেন, সব জানেন। ওরা যা বলেছে তিনি শুনেছেন। একলা বসে আমি যা বলি, তা-ও তিনি শোনেন। কোনো মন্তব্য যখন আমার সঙ্গে ঘর পর্যন্ত আসে, আমি মনে মনে কার বাক্যটা বারবার আওড়াই, ওদের, নাকি তাঁর?",
+    "pointsEn": [
+      "Which sentence that someone said about me am I still carrying, and what would it mean to let it end where it ended?",
+      "When my faith is mocked, am I hurt because Allah was spoken of wrongly, or because I looked small?",
+      "From whom do I usually try to collect my honour, and have I looked for it in obeying Allah?",
+      "Have I told Allah about the words that hurt me, knowing that He heard them before I did?",
+      "Whose heart might be heavy today because of something I said?"
+    ],
+    "pointsBn": [
+      "আমাকে নিয়ে কারও বলা কোন কথাটা আমি এখনো বয়ে বেড়াচ্ছি? কথাটা যেখানে শেষ হয়েছিল, সেখানেই শেষ হতে দিলে কেমন হয়?",
+      "আমার দ্বীন নিয়ে ঠাট্টা হলে আমি কেন কষ্ট পাই? আল্লাহ সম্পর্কে অন্যায় কথা বলা হলো বলে, নাকি আমি ছোট হয়ে গেলাম বলে?",
+      "সম্মান আমি সাধারণত কার কাছে খুঁজি? আল্লাহর আনুগত্যের মধ্যে কি তা খুঁজে দেখেছি?",
+      "যে কথা আমাকে কষ্ট দিয়েছে, তা কি আল্লাহকে বলেছি? আমার আগেই তো তিনি তা শুনেছেন।",
+      "আমার বলা কোনো কথায় আজ কার মন ভারী হয়ে আছে?"
+    ],
+    "lessonEn": "Do not let hurtful words decide your worth. Honour is Allah's, all of it; seek it by obeying Him, and leave what was said with the One who heard it.",
+    "lessonBn": "কষ্টের কথাকে আপনার দাম ঠিক করতে দেবেন না। সম্মান পুরোটাই আল্লাহর। তাঁর আনুগত্য করে তা চান, আর যা বলা হয়েছে তা ছেড়ে দিন তাঁর কাছে, যিনি সব শুনেছেন।"
   }
 };
 
