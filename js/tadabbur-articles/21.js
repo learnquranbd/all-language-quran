@@ -6779,6 +6779,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:74": {
+    "sections": [
+      {
+        "h": {
+          "en": "Lut, and First His Gifts",
+          "bn": "লূত, আর আগে তাঁর পাওয়া দান"
+        },
+        "p": [
+          {
+            "en": "Wa-Lutan ataynahu hukman wa-'ilman: and Lut, We gave him judgement and knowledge. Three verses earlier his name came second, in the rescue of Ibrahim (AS) in 21:71. Now it comes first, and the sentence is his own. Ibn Kathir recalls who he was: he had believed in Ibrahim, followed him and emigrated with him, as 29:26 says. The reflection on 21:71 tells of that journey. What this verse adds is what Allah gave to the man who had made it.",
+            "bn": "ওয়া লূতান আতাইনাহু হুকমাও ওয়া ইলমা: আর লূত, তাঁকে আমি দিয়েছিলাম বিচারবোধ ও জ্ঞান। তিনটি আয়াত আগে, ২১:৭১ আয়াতে, ইবরাহীম (আঃ)-এর উদ্ধারের কথায় তাঁর নাম এসেছিল পরে। এবার নামটা সবার আগে, আর বাক্যটা তাঁরই। তিনি কে ছিলেন, ইবন কাসীর তা মনে করিয়ে দেন। ২৯:২৬ আয়াত যেমন বলে, তিনি ইবরাহীমের কথায় ঈমান এনেছিলেন, তাঁকে অনুসরণ করেছিলেন, তাঁর সঙ্গে হিজরত করেছিলেন। সে যাত্রার কথা আছে ২১:৭১ আয়াতের আলোচনায়। যিনি সেই পথ পাড়ি দিয়েছিলেন, আল্লাহ তাঁকে কী দিলেন, এ আয়াত সেটাই জানায়।"
+          },
+          {
+            "en": "Three other verses open with the same word, wa-Lutan: 7:80, 27:54 and 29:28. Each goes straight on to what he said to his people, and so to their wrong. This one turns first to what his Lord gave him; the town and its deeds wait until afterwards. The comparison is this page's own, made from the Qur'an's wording and not taken from the commentaries, but as-Sa'di hears a tone that suits it. This, he says, is praise from Allah for His messenger Lut. We learn what he carried before we learn what surrounded him.",
+            "bn": "আরও তিনটি আয়াত শুরু হয়েছে এই একই শব্দে, ওয়া লূতান: ৭:৮০, ২৭:৫৪ আর ২৯:২৮। তিনটিতেই এর পরপর আসে তিনি তাঁর সম্প্রদায়কে কী বলেছিলেন, আর সেই সূত্রে তাদের অন্যায়ের কথা। এ আয়াত আগে বলে তাঁর রব তাঁকে কী দিয়েছিলেন। জনপদ আর তার কাজের কথা আসে পরে। এই তুলনা এই লেখার নিজের, কুরআনের শব্দ মিলিয়ে করা, তাফসীর থেকে নেওয়া নয়। তবে সা'দী যে সুর শুনতে পান, তা এর সঙ্গে মেলে। তিনি বলেন, এ হলো আল্লাহর পক্ষ থেকে তাঁর রাসূল লূতের প্রশংসা। তাঁর চারপাশে কী ছিল, তার আগেই আমরা জেনে যাই তাঁর কাছে কী ছিল।"
+          },
+          {
+            "en": "The name stands in the accusative before any verb is heard, and the commentators explain this in two ways. At-Tabari allows both: the and ties the name to the verb of giving, so that it means and We gave Lut; or a verb is left unspoken, and remember Lut. Al-Qurtubi puts the first in the grammarians' terms, a hidden verb to which the later one points, and adds the second under it is said. Al-Baghawi has the same pair in the same order. On the first reading the opening tells of a gift. On the second it also asks us to call a man to mind.",
+            "bn": "কোনো ক্রিয়া শোনার আগেই লূতের নামটা এসেছে কর্মের রূপে, লূতান। তাফসীরকারেরা এর ব্যাখ্যা দেন দুইভাবে। তাবারী দুটিকেই সম্ভব মনে করেন। এক, শুরুর 'আর' শব্দটি নামকে দেওয়ার ক্রিয়ার সঙ্গে জুড়ে দেয়, অর্থ দাঁড়ায়: আর আমি লূতকে দিয়েছিলাম। দুই, একটি ক্রিয়া উহ্য আছে: আর লূতকে স্মরণ করো। কুরতুবী প্রথমটিকে বলেন ব্যাকরণের ভাষায়, উহ্য এক ক্রিয়া, পরের ক্রিয়াটি যার ইশারা দেয়। দ্বিতীয়টি তিনি আনেন 'বলা হয়' বলে। বাগাভীও একই ক্রমে এ দুটি কথাই বলেন। প্রথম পাঠে শুরুটা এক দানের খবর। দ্বিতীয় পাঠে তা একজন মানুষকে মনে করার ডাকও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Between Two Who Disagree",
+          "bn": "বিবাদের দুই পক্ষের মাঝে"
+        },
+        "p": [
+          {
+            "en": "What is hukm here? At-Tabari answers in a phrase: fasl al-qada' bayna al-khusum, deciding the case between people in dispute. Al-Baghawi says the same and adds one word, bi-l-haqq, with truth. As-Sa'di describes it as judging between people rightly and soundly. In these three the gift is a practical one. People come with a quarrel, each with a claim, and someone is needed who can see where the right lies and will say so.",
+            "bn": "এখানে হুকম মানে কী? তাবারীর জবাব ছোট: ফাসলুল কাদা বাইনাল খুসূম, বিবদমান পক্ষগুলোর মধ্যে ফয়সালা করা। বাগাভীও তা-ই বলেন, সঙ্গে জুড়ে দেন একটি শব্দ, বিল-হাক্ক, সত্য অনুসারে। সা'দীর বর্ণনায় এ হলো মানুষের মধ্যে সঠিক ও যথাযথ বিচার করা। এ তিনজনের কথায় দানটা একেবারে কাজের জিনিস। মানুষ ঝগড়া নিয়ে আসে, প্রত্যেকের নিজের দাবি থাকে। তখন এমন কাউকে দরকার হয়, যিনি হক কোন দিকে তা দেখতে পান, আর তা মুখ ফুটে বলেনও।"
+          },
+          {
+            "en": "None of them tells of a case that Lut (AS) actually judged, and none is supplied here. The field and the sheep come a few verses later, in 21:78, and 21:79 gives Dawud and Sulayman (AS) this same pair of words. There the gift is seen at work in a hearing. Of Lut the verse says only that he had it. What the Qur'an does tell elsewhere is how his people met his counsel: stop, they said, or you will be driven out (26:167). So far as the story goes, a man given sound judgement lived among people who did not want it.",
+            "bn": "লূত (আঃ) সত্যিই কোনো মামলার বিচার করেছিলেন কি না, এঁদের কেউ তা বলেন না। তাই এখানেও তেমন কোনো ঘটনা জুড়ে দেওয়া হলো না। খেত আর ভেড়ার ঘটনা আসে কয়েক আয়াত পরে, ২১:৭৮ আয়াতে। আর ২১:৭৯ আয়াতে দাঊদ ও সুলায়মান (আঃ)-এর জন্যও আসে এই একই শব্দজোড়া। সেখানে দানটাকে এক বিচারের আসরে কাজ করতে দেখা যায়। লূতের বেলায় আয়াত শুধু জানায়, এ দান তাঁর ছিল। তাঁর উপদেশের জবাবে সম্প্রদায় কী বলেছিল, কুরআন তা অন্য জায়গায় জানায়: থামো, নইলে তোমাকে বের করে দেওয়া হবে (২৬:১৬৭)। কাহিনি যতটুকু বলে, তাতে সঠিক বিচারবোধ পাওয়া এক মানুষ থাকতেন এমন লোকদের মাঝে, যারা তা চায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Prophethood, or a Judge's Gift",
+          "bn": "নবুয়ত, নাকি বিচারকের গুণ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi reads the word differently: al-hukm is prophethood. He does not leave judging out, though. It moves to the second word, for knowledge, he says, is knowing the religion and what judgement between disputants rests on. So for at-Tabari deciding between people is the first gift, while for al-Qurtubi it belongs with the second. The Muyassar puts everything into its paraphrase: We gave Lut prophethood, and deciding between disputants, and knowledge of Allah's command and His religion.",
+            "bn": "কুরতুবী শব্দটি পড়েন অন্যভাবে: হুকম হলো নবুয়ত। তবে বিচারের কথা তিনি বাদ দেন না, সেটা চলে যায় দ্বিতীয় শব্দে। তাঁর কথায় ইলম হলো দ্বীনের বিষয় জানা, আর যার ভিত্তিতে বিবদমান লোকদের মধ্যে ফয়সালা হয় তা জানা। তাই মানুষের মধ্যে ফয়সালা তাবারীর কাছে প্রথম দান, কুরতুবীর কাছে তা দ্বিতীয়টির অংশ। মুয়াসসার সবটাই নিজের ব্যাখ্যায় একসঙ্গে রাখে: আমি লূতকে দিয়েছিলাম নবুয়ত, বিবদমান লোকদের মধ্যে ফয়সালা, আর আল্লাহর আদেশ ও তাঁর দ্বীনের জ্ঞান।"
+          },
+          {
+            "en": "Ibn Kathir does not define the two words. He repeats them and goes on: Allah revealed to him, made him a prophet, and sent him to Sodom and its districts. As-Sa'di too calls him Allah's messenger, sent to call his people to the worship of Allah. So nobody here disputes that Lut (AS) was a prophet. The difference is whether the word hukm is what says it. At-Tabari and al-Baghawi hear in it the settling of disputes, al-Qurtubi hears prophethood, and the two readings are left side by side.",
+            "bn": "ইবন কাসীর এ দুই শব্দের সংজ্ঞা দেন না। শব্দ দুটি আবার বলে তিনি এগিয়ে যান: আল্লাহ তাঁর কাছে ওহী পাঠালেন, তাঁকে নবী বানালেন, আর পাঠালেন সাদূম ও তার আশপাশের এলাকায়। সা'দীও তাঁকে আল্লাহর রাসূল বলেন, যাঁকে পাঠানো হয়েছিল নিজের সম্প্রদায়কে আল্লাহর ইবাদতের দিকে ডাকতে। তাই লূত (আঃ) যে নবী, তা নিয়ে এখানে কারও দ্বিমত নেই। মতভেদ হলো, হুকম শব্দটাই সে কথা বলছে কি না। তাবারী ও বাগাভী এতে শোনেন বিবাদের মীমাংসা, কুরতুবী শোনেন নবুয়ত। দুটি পাঠই এখানে পাশাপাশি রইল।"
+          },
+          {
+            "en": "The reflection on 12:22 lists where else the Qur'an joins these two words. Said of Yusuf (AS) there, and of Musa (AS) in 28:14, the gift comes with a time, when each reached his full strength, and with a closing rule, thus do We reward those who do good. For Lut (AS) neither is stated. The verse gives no age and no reason. The comparison is this page's own; the commentaries read here do not remark on it, so no explanation is offered. What is left is the gift, and the One who says We gave him.",
+            "bn": "কুরআন আর কোথায় এ দুই শব্দ একসঙ্গে এনেছে, তার তালিকা আছে ১২:২২ আয়াতের আলোচনায়। সেখানে ইউসুফ (আঃ) আর ২৮:১৪ আয়াতে মূসা (আঃ)-এর বেলায় দানের সঙ্গে একটা সময়ের উল্লেখ আছে: যখন তাঁরা পূর্ণ শক্তিতে পৌঁছালেন। শেষে একটা নিয়মও আছে: এভাবেই আমি সৎকর্মশীলদের প্রতিদান দিই। লূত (আঃ)-এর বেলায় এর কোনোটিই বলা হয়নি। আয়াত বয়স জানায় না, কারণও জানায় না। এ তুলনাও এই লেখার নিজের। এখানে পড়া তাফসীরগুলো এ নিয়ে কিছু বলে না, তাই কোনো ব্যাখ্যাও দেওয়া হলো না। থাকে শুধু দানটা, আর তিনি, যিনি বলছেন: আমি তাঁকে দিয়েছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowledge That Begins With Duty",
+          "bn": "যে জ্ঞানের শুরু নিজের ফরজে"
+        },
+        "p": [
+          {
+            "en": "And 'ilm? At-Tabari's gloss is worth reading slowly: knowledge of the matter of his religion, and of the obligations he owed to Allah. Described like this, knowledge starts with the one who has it. Before it is about anyone else's faults, it is a servant knowing what is due from himself. As-Sa'di calls it al-'ilm ash-shar'i, knowledge of what Allah has laid down. Al-Qurtubi adds, under it is said, that 'ilm here is fahm, understanding, and remarks that the meaning is one.",
+            "bn": "আর ইলম? তাবারীর ব্যাখ্যাটা ধীরে পড়ার মতো: নিজের দ্বীনের বিষয়ে জ্ঞান, আর আল্লাহর প্রতি তাঁর যেসব ফরজ দায়িত্ব ছিল তার জ্ঞান। এভাবে দেখলে জ্ঞানের শুরু হয় যার জ্ঞান তাকে দিয়েই। অন্যের দোষ চেনার আগে বান্দা জানে, তার নিজের কাছে কী পাওনা আছে। সা'দী একে বলেন আল-ইলমুশ শারঈ, আল্লাহ যে বিধান দিয়েছেন তার জ্ঞান। কুরতুবী 'বলা হয়' বলে আরও একটি কথা যোগ করেন: এখানে ইলম মানে ফাহম, বুঝ। তারপর মন্তব্য করেন, অর্থ আসলে একই।"
+          },
+          {
+            "en": "Set side by side, the two words seem to need each other. Someone may know the rule and still misjudge the people in front of him; someone else may read people well and not know what Allah requires. That thought is this page's own, not a commentator's. The commentaries read here attach no hadith to the verse, so none is quoted. They give a line or two on each word, and it is enough to show how Lut (AS) was equipped for a hard place: he knew what was owed to Allah, and he could tell where the right lay between people.",
+            "bn": "পাশাপাশি রাখলে মনে হয়, শব্দ দুটির একটির আরেকটিকে দরকার। কেউ বিধান জানে, তবু সামনের মানুষটাকে ভুল বিচার করে বসে। আবার কেউ মানুষ চেনে ভালো, কিন্তু আল্লাহ কী চান তা জানে না। এ ভাবনা এই লেখার নিজের, কোনো তাফসীরকারের নয়। এখানে পড়া তাফসীরগুলো এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয় না, তাই কোনো হাদীস আনা হলো না। প্রতিটি শব্দ নিয়ে তাঁরা বলেন এক-দুই লাইন। কঠিন এক জায়গার জন্য লূত (আঃ)-কে কী দিয়ে তৈরি করা হয়েছিল, তা বুঝতে এটুকুই যথেষ্ট: আল্লাহর কী পাওনা তিনি জানতেন, আর মানুষের মধ্যে হক কোন দিকে তা চিনতে পারতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brought Out Before It Fell",
+          "bn": "আযাব নামার আগেই বাইরে"
+        },
+        "p": [
+          {
+            "en": "Wa-najjaynahu mina l-qaryati: and We saved him from the town. Saved from what, exactly? From Our punishment, at-Tabari answers, which We brought down on the people of the town. As-Sa'di tells it as a journey: Allah commanded Lut to set out with his household by night, so that they would be far from the town; they went and were saved, by Allah's favour to them and His kindness. The orders of that night are in the reflection on 15:65.",
+            "bn": "ওয়া নাজ্জাইনাহু মিনাল কারইয়াহ: আর আমি তাঁকে উদ্ধার করেছিলাম সেই জনপদ থেকে। ঠিক কী থেকে উদ্ধার? তাবারীর জবাব: আমার আযাব থেকে, যা আমি ওই জনপদের লোকদের উপর নামিয়েছিলাম। সা'দী বলেন এক সফরের কথা। আল্লাহ লূতকে আদেশ দিলেন পরিবার নিয়ে রাতে বেরিয়ে পড়তে, যাতে তাঁরা জনপদ থেকে দূরে চলে যেতে পারেন। তাঁরা চললেন, বেঁচেও গেলেন, আর তা আল্লাহর অনুগ্রহ ও দয়ায়। সে রাতের আদেশগুলোর কথা আছে ১৫:৬৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "At-Tabari adds where he was taken: to ash-Sham, when Allah willed to destroy them. He carries this by his chain from as-Suddi, who says that those brought out were Lut and his two daughters. The verse itself is briefer. Two verbs hold up its first half, We gave him and We saved him, and Allah is the doer of both. It does not say that Lut's judgement found the way out, or that his knowledge earned it. As-Sa'di's word for the rescue, favour, fits that well.",
+            "bn": "তাঁকে কোথায় নেওয়া হয়েছিল, তাবারী তা-ও বলেন: শামে, যখন আল্লাহ তাদের ধ্বংস করতে চাইলেন। কথাটি তিনি নিজের সনদে সুদ্দী থেকে আনেন। সুদ্দীর বর্ণনায় বের করে আনা হয়েছিল লূত আর তাঁর দুই মেয়েকে। আয়াত নিজে আরও সংক্ষিপ্ত। এর প্রথম অংশ দাঁড়িয়ে আছে দুটি ক্রিয়ার উপর, আমি তাঁকে দিলাম আর আমি তাঁকে বাঁচালাম। দুটিরই কর্তা আল্লাহ। লূতের বিচারবোধ পথ খুঁজে বের করেছিল, কিংবা তাঁর জ্ঞানের জোরে এ উদ্ধার মিলেছিল, আয়াত তা বলে না। উদ্ধারকে সা'দী যে অনুগ্রহ বলেছেন, তা এর সঙ্গে ভালোই মেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sodom and the Towns Around",
+          "bn": "সাদূম ও তার আশপাশের জনপদ"
+        },
+        "p": [
+          {
+            "en": "The verse says al-qarya, the town, and gives no name. The commentators who name it say Sodom. Al-Qurtubi then reports from Ibn 'Abbas that there were seven towns: Jibril (AS) turned six of them over and left one for Lut and his household, Zughar. Ma'arif al-Qur'an cites the same report from al-Qurtubi but words it differently, as seven other townships under Sodom, all overturned except one, left for Lut and his followers. Al-Qurtubi gives neither a chain nor a grading, so it is passed on here as a report and no more.",
+            "bn": "আয়াত বলে আল-কারইয়াহ, জনপদটি, নাম বলে না। যে তাফসীরকারেরা নাম বলেন, তাঁরা বলেন সাদূম। এরপর কুরতুবী ইবন আব্বাস থেকে বর্ণনা করেন, জনপদ ছিল সাতটি। জিবরাঈল (আঃ) তার ছয়টি উল্টে দেন, আর একটি রেখে দেন লূত ও তাঁর পরিবারের জন্য, তার নাম যুগার। মাআরিফুল কুরআন কুরতুবী থেকেই এ বর্ণনা আনে, তবে কথাটা একটু অন্যরকম: সাদূমের অধীনে আরও সাতটি জনপদ ছিল, একটি ছাড়া সবগুলো উল্টে দেওয়া হয়, আর সেই একটি রাখা হয় লূত ও তাঁর অনুসারীদের জন্য। কুরতুবী এর কোনো সনদ দেন না, মানও জানান না। তাই এখানে তা শুধু একটি বর্ণনা হিসেবেই রইল।"
+          },
+          {
+            "en": "What the verse says is closer to hand. The town, it says, used to do these things, kanat ta'malu, though streets and walls do nothing. At-Tabari and the Muyassar supply what is meant: its people. A reader may still hear something in the wording, and this is reflection, not report. A wrong can spread until it is no longer this person's or that person's but the habit of the place, and the place itself is named as its doer.",
+            "bn": "আয়াত যা বলে, তা আমাদের আরও কাছের। জনপদটি এসব কাজ করত, কানাত তা'মালু, অথচ রাস্তা আর দেয়াল তো কিছু করে না। তাবারী ও মুয়াসসার বলে দেন কাদের কথা হচ্ছে: সেখানকার অধিবাসীদের। তবু এ শব্দচয়নে পাঠক কিছু একটা শুনতে পারেন, আর এটা ভাবনা, কোনো বর্ণনা নয়। অন্যায় ছড়াতে ছড়াতে একসময় আর এর বা ওর কাজ থাকে না, হয়ে যায় জায়গাটার অভ্যাস। তখন জায়গাটার নামেই কাজটার পরিচয় হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Foul Deeds, in the Plural",
+          "bn": "নোংরা কাজ, বহুবচনে"
+        },
+        "p": [
+          {
+            "en": "What the town did is called al-khaba'ith, foul things. In this plural form with al- the word comes in one other verse, 7:157, where the Prophet ﷺ forbids people what is foul. At-Tabari lists several deeds under it here: the act for which 7:81 rebukes them, throwing pebbles at people, and coarse behaviour in their gatherings, with other wrongs besides. Al-Baghawi's list is close to his, without the pebbles. Those charges are taken up in the reflections on 7:80, 27:54, 29:28 and 29:29.",
+            "bn": "জনপদটি যা করত, তার নাম আল-খাবাইস, নোংরা সব কাজ। আল-সহ এই বহুবচন রূপে শব্দটি আর একটি আয়াতেই আছে, ৭:১৫৭, যেখানে নবী ﷺ মানুষের জন্য নোংরা জিনিস হারাম করেন। তাবারী এখানে এর মধ্যে কয়েকটি কাজ ধরেন: যে কাজের জন্য ৭:৮১ আয়াতে তাদের তিরস্কার করা হয়েছে, মানুষের দিকে কাঁকর ছোড়া, আর মজলিসে অশোভন আচরণ, সঙ্গে আরও কিছু অন্যায়। বাগাভীর তালিকাও প্রায় একই, শুধু কাঁকরের কথা নেই। এসব অভিযোগের কথা আছে ৭:৮০, ২৭:৫৪, ২৯:২৮ ও ২৯:২৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Must the plural mean many deeds? Al-Qurtubi reports two views, and each names a single thing: the act of 7:81, or the coarseness of their gatherings. A further view, under it is said, adds the pebbles to the latter. Ma'arif al-Qur'an says the plural may point to one deed because it was so grave, as some commentators explain, and then gives another explanation, that they had other bad habits too. The verse itself supplies no list.",
+            "bn": "বহুবচন মানেই কি অনেক কাজ? কুরতুবী দুটি মত আনেন, আর প্রতিটিতে আছে একটি করে জিনিস: ৭:৮১ আয়াতের কাজটি, অথবা মজলিসের অশোভন আচরণ। 'বলা হয়' বলে আনা আরেক মতে শেষেরটির সঙ্গে কাঁকর ছোড়াও যোগ হয়। মাআরিফুল কুরআন বলে, কাজ একটি হলেও তা এত গুরুতর ছিল যে বহুবচন এসে থাকতে পারে, কোনো কোনো তাফসীরকার এমন ব্যাখ্যা দিয়েছেন। তারপর আসে অন্য ব্যাখ্যা: তাদের আরও কিছু মন্দ অভ্যাস ছিল। আয়াত নিজে কোনো তালিকা দেয় না।"
+          },
+          {
+            "en": "This must be said plainly. The verse describes what the text describes: a town of the past, deeds the Qur'an calls foul, a prophet his people denied, and a punishment that came from Allah. It licenses nothing against any living person or community. It sets out no ruling and no penalty, and no one may use it to threaten, shame or harm anybody. Both the rescue and the punishment were Allah's doing, and the reader is handed no part in either.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি কেবল তা-ই বর্ণনা করে, যা পাঠে আছে: অতীতের এক জনপদ, এমন কিছু কাজ যাকে কুরআন নোংরা বলেছে, এক নবী যাঁকে তাঁর সম্প্রদায় মানেনি, আর আল্লাহর পক্ষ থেকে আসা এক শাস্তি। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুরই অনুমতি দেয় না। এখানে কোনো বিধান বা দণ্ডের কথা নেই। কাউকে হুমকি দিতে, অপমান করতে বা ক্ষতি করতে এ আয়াত ব্যবহার করা চলে না। উদ্ধার আর শাস্তি, দুটোই ছিল আল্লাহর কাজ। পাঠকের হাতে এর কোনোটির ভার দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "People Who Had Stepped Outside",
+          "bn": "যারা বেরিয়ে গিয়েছিল"
+        },
+        "p": [
+          {
+            "en": "Innahum kanu qawma saw'in fasiqin: they were a people of evil, fasiqin. Al-Qurtubi gives the root sense of the last word: fusuq is going out, and they had gone out of obedience to Allah. At-Tabari says they opposed Allah's command and stood outside obedience to Him and the deeds that please Him. The Muyassar ties the first phrase to conduct as well: it was because of the foul and wrong things they committed that they were people of evil.",
+            "bn": "ইন্নাহুম কানূ কাওমা সাওইন ফাসিকীন: তারা ছিল এক মন্দ সম্প্রদায়, ফাসিক। শেষ শব্দটির মূল অর্থ বলেন কুরতুবী: ফুসূক মানে বেরিয়ে যাওয়া, আর তারা বেরিয়ে গিয়েছিল আল্লাহর আনুগত্য থেকে। তাবারী বলেন, তারা আল্লাহর আদেশের বিরোধিতা করত, আর ছিল তাঁর আনুগত্য ও তাঁর পছন্দের আমলের বাইরে। মুয়াসসার প্রথম কথাটিকেও তাদের আচরণের সঙ্গে জুড়ে দেয়: যেসব নোংরা ও অন্যায় কাজ তারা করত, সে কারণেই তারা ছিল মন্দ লোক।"
+          },
+          {
+            "en": "As-Sa'di fills the words with what they did to their prophet. He stayed among them, calling, and they did not respond; they denied the one who called them and threatened to drive him out. The phrase qawma saw'in returns three verses later, in 21:77, for those who denied Nuh (AS). Neither time does the verse trace it to their ancestry. On these readings the name rests on what people chose when they were called.",
+            "bn": "সা'দী কথাটিকে ভরে দেন নবীর সঙ্গে তাদের আচরণ দিয়ে। তিনি তাদের মাঝে থেকে ডেকেই গেলেন, তারা সাড়া দিল না। যিনি ডাকছিলেন তাঁকে তারা মিথ্যাবাদী বলল, আর তাড়িয়ে দেওয়ার হুমকি দিল। কাওমা সাওইন কথাটি আবার আসে আরও তিনটি আয়াত পরে, ২১:৭৭ আয়াতে, যারা নূহ (আঃ)-কে অস্বীকার করেছিল তাদের বেলায়। কোনোবারই আয়াত এর কারণ হিসেবে তাদের বংশের কথা তোলে না। এসব পাঠে নামটার ভিত্তি একটাই: ডাক আসার পর মানুষ কী বেছে নিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Wrong Becomes the Custom",
+          "bn": "অন্যায় যখন রেওয়াজ হয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "What did judgement and knowledge change in that town? As far as this story tells, very little. As-Sa'di says that he went on calling them and they did not answer. Yet the verse praises him without counting followers. That can steady anyone who has given honest counsel and watched it ignored. Sound judgement does not become less sound because nobody took it, and its Giver knows where He placed it.",
+            "bn": "সেই জনপদে এ বিচারবোধ আর জ্ঞান কী বদলাতে পেরেছিল? কাহিনি যতটুকু বলে, খুব সামান্যই। সা'দী বলেন, তিনি ডেকেই গেছেন, তারা সাড়া দেয়নি। তবু আয়াত তাঁর প্রশংসা করে, কতজন তাঁকে মেনেছিল সে হিসাব না তুলেই। আন্তরিক পরামর্শ দিয়ে যে দেখেছে কেউ তা কানে তোলেনি, সে এতে ভরসা পেতে পারে। কেউ নেয়নি বলে সঠিক বিচার বেঠিক হয়ে যায় না। আর যিনি তা দিয়েছেন, তিনি জানেন কোথায় দিয়েছেন।"
+          },
+          {
+            "en": "No reader is given prophethood, but the commentators' plainer glosses describe things we can ask for: to be fair when two people bring us their quarrel, and to know what we owe Allah before we look at what others owe. Both are hardest where a wrong has become the custom and nobody remarks on it. There we can ask for clear sight, and for a way out when we need it, from Him who says of Lut (AS), We gave him, and We saved him.",
+            "bn": "কোনো পাঠক নবুয়ত পান না। তবে তাফসীরকারদের সহজ ব্যাখ্যাগুলোতে এমন জিনিস আছে, যা আমরাও চাইতে পারি: দুজন মানুষ বিবাদ নিয়ে এলে যেন ন্যায্য থাকি, আর অন্যের কাছে কী পাওনা তা দেখার আগে যেন জানি আমার কাছে আল্লাহর কী পাওনা। অন্যায় যেখানে রেওয়াজ হয়ে গেছে, কেউ আর কিছু বলে না, সেখানে এ দুটোই সবচেয়ে কঠিন। সেখানে চাইতে পারি পরিষ্কার দৃষ্টি, আর দরকার হলে বেরিয়ে আসার পথ। চাইব তাঁরই কাছে, যিনি লূত (আঃ) সম্পর্কে বলেছেন: আমি তাঁকে দিয়েছি, আর আমি তাঁকে বাঁচিয়েছি।"
+          }
+        ]
+      }
+    ]
+  },
   "21:76": {
     "sections": [
       {

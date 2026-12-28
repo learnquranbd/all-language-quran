@@ -69003,6 +69003,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Garden is promised by the Most Merciful, and His promise is always reached. Believe in it unseen, and let today's worship be a step towards it.",
     "lessonBn": "জান্নাতের ওয়াদা দিয়েছেন দয়াময়, আর তাঁর ওয়াদায় পৌঁছানো যায়ই। না দেখেই তাতে ঈমান রাখুন, আর আজকের ইবাদতকে সেদিকে এগোনোর একটা পা বানান।"
+  },
+  "21:74": {
+    "reflectionEn": "A whole town had grown used to foul deeds. In the middle of it lived a man to whom Allah had given two things: judgement and knowledge. The verse names those gifts first, and only then the town. It does not say that the town listened to him. It says that Allah saved him from it. I think of the places where I live and work, where something wrong can become so common that nobody notices it any more. Do I still notice? Do I ask Allah to show me what is right, or do I look around to see what everyone else is doing? This story gives me no one to despise. It gives me something to ask for: a clear eye, a fair word, and a way out.",
+    "reflectionBn": "গোটা এক জনপদ নোংরা কাজে অভ্যস্ত হয়ে গিয়েছিল। তার মাঝখানে থাকতেন এমন একজন মানুষ, যাঁকে আল্লাহ দুটি জিনিস দিয়েছিলেন: বিচারবোধ আর জ্ঞান। আয়াত আগে সেই দানের কথা বলে, তারপর জনপদের কথা। জনপদ তাঁর কথা শুনেছিল, এমন কথা আয়াতে নেই। আছে, আল্লাহ তাঁকে সেখান থেকে বাঁচিয়ে নিয়েছিলেন। আমি যেখানে থাকি, যেখানে কাজ করি, সেসব জায়গার কথা ভাবি। সেখানেও কোনো অন্যায় এতটাই স্বাভাবিক হয়ে যেতে পারে যে কারও চোখেই আর পড়ে না। আমার চোখে কি এখনো পড়ে? কোনটা ঠিক, তা কি আল্লাহর কাছে জানতে চাই, নাকি চারপাশে তাকিয়ে দেখি সবাই কী করছে? এ কাহিনি আমাকে ঘৃণা করার মতো কাউকে দেয় না। দেয় চাওয়ার মতো কিছু: পরিষ্কার দৃষ্টি, ন্যায্য কথা, আর বেরিয়ে আসার পথ।",
+    "pointsEn": [
+      "What wrong around me has become so ordinary that I have stopped noticing it?",
+      "When two people bring me their quarrel, do I listen for the truth, or for the side I already like?",
+      "Do I know what I owe Allah as clearly as I know other people's faults?",
+      "When my honest advice is ignored, do I lose heart, or leave the result with Allah?",
+      "Which place, habit or company should I ask Allah to bring me out of?"
+    ],
+    "pointsBn": [
+      "আমার চারপাশের কোন অন্যায়টা এত স্বাভাবিক হয়ে গেছে যে আমার চোখেই আর পড়ে না?",
+      "দুজন মানুষ যখন তাদের বিবাদ নিয়ে আমার কাছে আসে, আমি কি সত্যটা খুঁজি, নাকি যাকে আগে থেকেই পছন্দ করি তার কথাই শুনি?",
+      "অন্যের দোষ আমি যত ভালো জানি, আমার কাছে আল্লাহর কী পাওনা, তা কি ততটা ভালো জানি?",
+      "আন্তরিক পরামর্শ কেউ কানে না তুললে আমি কি ভেঙে পড়ি, নাকি ফলটা আল্লাহর হাতে ছেড়ে দিই?",
+      "কোন জায়গা, অভ্যাস বা সঙ্গ থেকে আমাকে বের করে আনার জন্য আল্লাহর কাছে চাওয়া দরকার?"
+    ],
+    "lessonEn": "Sound judgement and knowledge are Allah's gifts; ask Him for both, above all where wrong has become ordinary, and trust Him to bring you out.",
+    "lessonBn": "সঠিক বিচারবোধ আর জ্ঞান আল্লাহর দান। দুটোই তাঁর কাছে চান, বিশেষ করে যেখানে অন্যায় স্বাভাবিক হয়ে গেছে, আর ভরসা রাখুন, বের করে আনার মালিকও তিনি।"
   }
 };
 
