@@ -70583,6 +70583,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Fear the Day when no one can settle, plead, pay or stand up for another by his own power; ask Allah for His mercy, and settle what you owe today.",
     "lessonBn": "সেই দিনকে ভয় করুন, যেদিন নিজের ক্ষমতায় কেউ কারও দেনা মেটাতে, সুপারিশ করতে, মূল্য দিতে বা পাশে দাঁড়াতে পারবে না। আল্লাহর কাছে রহমত চান, আর নিজের দেনা আজই মেটান।"
+  },
+  "108:2": {
+    "reflectionEn": "A gift has just been named, an abundance of good from Allah. The next words could have been: rest, or, tell them. Instead they are: pray to your Lord, and sacrifice. Thanks here is not a feeling that visits and leaves. It takes the body, which has to stand and bow, and it takes something I own, which has to leave my hand. And between the two commands sit the words that decide their worth: for your Lord. The same prayer can be for Him or for the people behind me. The same gift can be for Him or for my name. So when something good reaches me, where do I go first? And who is it for, when I get there?",
+    "reflectionBn": "এইমাত্র এক দানের কথা শোনা গেল, আল্লাহর পক্ষ থেকে অঢেল কল্যাণ। এরপর বলা যেত: এবার বিশ্রাম নাও, কিংবা, ওদের জানিয়ে দাও। বলা হলো অন্য কথা: তোমার রবের জন্য নামাজ পড়ো, আর কুরবানী করো। এখানে শোকর এমন কোনো অনুভূতি নয়, যা আসে আর চলে যায়। তাতে শরীর লাগে, দাঁড়াতে হয়, নত হতে হয়। তাতে নিজের কিছু লাগে, যা হাত ছেড়ে যায়। আর দুই আদেশের মাঝখানে বসে আছে সেই কথা, যা দিয়ে দুটোরই দাম ঠিক হয়: তোমার রবের জন্য। একই নামাজ তাঁর জন্য হতে পারে, আবার পেছনের মানুষগুলোর জন্যও। একই দান তাঁর জন্য হতে পারে, আবার নিজের নামের জন্যও। তাহলে ভালো কিছু হাতে এলে আমি প্রথমে কোথায় যাই? আর সেখানে পৌঁছে, কার জন্য?",
+    "pointsEn": [
+      "What good has reached me lately, and what did I do in the first hour after it came?",
+      "Which of my prayers would change if I were certain that nobody could see it?",
+      "What do I own that I find hardest to let go of, and when did I last give some of it for Allah's sake?",
+      "When I give, how much of it is for Him and how much for what people will say?",
+      "Do I ask Allah more often than I thank Him, and what would one act of thanks look like today?"
+    ],
+    "pointsBn": [
+      "সম্প্রতি কোন ভালো জিনিস আমার কাছে এসেছে? আসার পর প্রথম এক ঘণ্টায় আমি কী করেছি?",
+      "কেউ দেখছে না জানলে আমার কোন নামাজটা বদলে যেত?",
+      "নিজের কোন জিনিস ছাড়তে আমার সবচেয়ে কষ্ট হয়? শেষ কবে আল্লাহর জন্য তার কিছুটা দিয়েছি?",
+      "আমি যখন দিই, তার কতটা তাঁর জন্য, আর কতটা মানুষ কী বলবে সেই ভেবে?",
+      "আমি কি শোকরের চেয়ে চাই বেশি? আজ একটা কাজ দিয়ে শোকর করতে হলে সেটা কী হতো?"
+    ],
+    "lessonEn": "Answer Allah's gifts with worship that costs you something, your body in prayer and your wealth in giving, and keep both for Him alone.",
+    "lessonBn": "আল্লাহর দানের জবাব দিন এমন ইবাদতে, যাতে নিজের কিছু লাগে: নামাজে শরীর, আর দানে সম্পদ। দুটোই রাখুন শুধু তাঁর জন্য।"
   }
 };
 

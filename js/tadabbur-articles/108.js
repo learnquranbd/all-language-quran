@@ -167,6 +167,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "108:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "Thanks in Two Commands",
+          "bn": "শোকরের দুটি আদেশ"
+        },
+        "p": [
+          {
+            "en": "Fa-salli li-rabbika wa-nhar: so pray to your Lord and sacrifice. The verse before it gave: We have granted you al-Kawthar. What that gift is, 108:1 tells. At-Tabari explains how the two verses are joined. Allah told His Prophet ﷺ what He had honoured him with, he says, then followed it with this command, and so it is known that the prayer and the sacrifice are asked of him as thanks for the favour he had just been told of.",
+            "bn": "ফাসাল্লি লিরাব্বিকা ওয়ানহার: সুতরাং তোমার রবের জন্য নামাজ পড়ো আর কুরবানী করো। আগের আয়াতে দানের কথা: আমি তোমাকে কাওসার দিয়েছি। সে দান কী, তা ১০৮:১ আয়াতের আলোচনায় আছে। দুই আয়াত কীভাবে জোড়া লাগে, তাবারী তা খুলে বলেন। আল্লাহ তাঁর নবী ﷺ-কে কী সম্মান দিয়েছেন, আগে তা জানালেন, তারপরই দিলেন এই আদেশ। এ থেকেই বোঝা যায়, নামাজ আর কুরবানী চাওয়া হয়েছে সদ্য শোনানো সেই নেয়ামতের শোকর হিসেবে।"
+          },
+          {
+            "en": "As-Sa'di says the same in one line: when Allah mentioned His favour to him, He commanded him to give thanks for it. Ma'arif al-Qur'an reads the verse as showing the Prophet ﷺ the way to express gratitude for the good news, first by prayer and then by sacrifice. The verse itself does not use the word thanks. It names two things to do, and the commentators part over two questions: which prayer is meant, and what the last word, wa-nhar, asks for.",
+            "bn": "সা'দী একই কথা বলেন এক বাক্যে: আল্লাহ তাঁর প্রতি নিজের অনুগ্রহের কথা বললেন, তারপর তার শোকর আদায়ের আদেশ দিলেন। মাআরিফুল কুরআনের মতে, এই সুসংবাদের জন্য কৃতজ্ঞতা কীভাবে জানাতে হয়, আয়াতটি নবী ﷺ-কে সেই পথ দেখাচ্ছে: প্রথমে নামাজ, তারপর কুরবানী। আয়াতে 'শোকর' শব্দটি নেই। আছে দুটি কাজের নাম। তাফসীরকারদের পথ আলাদা হয় দুটি প্রশ্নে: কোন নামাজের কথা বলা হচ্ছে, আর শেষ শব্দ 'ওয়ানহার' আসলে কী করতে বলছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Daily, Dawn, or 'Id",
+          "bn": "পাঁচ ওয়াক্ত, ফজর, নাকি ঈদ"
+        },
+        "p": [
+          {
+            "en": "Some heard the prescribed prayer in general. At-Tabari reports it from Mujahid, and by one chain from Ibn 'Abbas; al-Qurtubi has it from Ibn 'Abbas through ad-Dahhak: establish the prayer made obligatory on you. Others heard one prayer, the dawn. In at-Tabari, 'Ata' and al-Hakam call it the fajr prayer, while Sa'id ibn Jubayr and Hajjaj make it the morning prayer at Jam', which is Muzdalifa, with the camels sacrificed at Mina. Al-Baghawi gives Sa'id and Mujahid a wording close to that one: the prescribed prayers at Jam', and the camels at Mina.",
+            "bn": "কেউ কেউ এতে সাধারণভাবে ফরজ নামাজ বুঝেছেন। তাবারী এ কথা আনেন মুজাহিদ থেকে, আর এক সনদে ইবন আব্বাস (রাঃ) থেকে। কুরতুবীও দাহহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকে আনেন: তোমার উপর যে নামাজ ফরজ, তা কায়েম করো। অন্যরা বুঝেছেন একটিমাত্র নামাজ, ভোরের নামাজ। তাবারীর বর্ণনায় আতা ও হাকাম বলেন ফজরের নামাজ। সাঈদ ইবন জুবাইর ও হাজ্জাজ বলেন জাম' অর্থাৎ মুযদালিফায় সকালের নামাজ, আর মিনায় উট কুরবানী। বাগাভী সাঈদ ও মুজাহিদের নামে কাছাকাছি কথা আনেন: জাম'-এ ফরজ নামাজগুলো, আর মিনায় উট কুরবানী।"
+          },
+          {
+            "en": "A third group heard the 'Id prayer. In at-Tabari, Qatada says the prayer of Adha and the slaughter of the camels, and ar-Rabi' says: when you have prayed on the day of Adha, sacrifice. Al-Qurtubi and al-Baghawi both name Qatada, 'Ata' and 'Ikrima for it. Al-Qurtubi also carries Malik's candid answer: I have heard nothing about it, but what settles in my mind is the prayer of the day of sacrifice, and the sacrifice after it.",
+            "bn": "তৃতীয় দল বুঝেছেন ঈদের নামাজ। তাবারীর বর্ণনায় কাতাদা বলেন, আযহার নামাজ আর উট কুরবানী। রাবী বলেন, আযহার দিন নামাজ পড়া হলে কুরবানী করো। কুরতুবী ও বাগাভী দুজনেই এ মতে কাতাদা, আতা ও ইকরিমার নাম নেন। ইমাম মালিকের খোলামেলা জবাবটিও কুরতুবী আনেন: এ বিষয়ে আমি কিছু শুনিনি, তবে আমার মনে যা বসে, তা হলো কুরবানীর দিনের নামাজ, আর তারপর কুরবানী।"
+          },
+          {
+            "en": "Two smaller readings complete the list. Sa'id ibn Jubayr is also reported, with no grading given, as tying the verse to the day of al-Hudaybiya. Ad-Dahhak, in at-Tabari, hears no animal at all: pray to your Lord, and ask; yet Ibn Kathir counts him for the slaughter. The names do not form tidy camps: Sa'id stands under dawn and al-Hudaybiya, 'Ata' under dawn and 'Id. This article lists the readings and chooses none.",
+            "bn": "আরও দুটি ছোট মত দিয়ে তালিকা শেষ হয়। সাঈদ ইবন জুবাইর থেকে আরেকটি বর্ণনা আয়াতটিকে জোড়ে হুদাইবিয়ার দিনের সঙ্গে, তবে তার কোনো মান বলা হয়নি। তাবারীতে দাহহাক কোনো পশুর কথাই শোনেন না: রবের জন্য নামাজ পড়ো, আর চাও। অথচ ইবন কাসীর তাঁকে যবেহের মতের পক্ষেই গোনেন। নামগুলো দিয়ে পরিপাটি দল গড়া যায় না। সাঈদ আছেন ভোরের নামাজে, আবার হুদাইবিয়াতেও। আতা আছেন ফজরে, আবার ঈদেও। এই লেখা মতগুলো পাশাপাশি রাখে, কোনোটি বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb Made for Camels",
+          "bn": "উটের জন্য যে ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an explains the last word. Inhar comes from nahr, slaughter by a stab into the throat, the way camels are slaughtered, as opposed to other cattle. The Arabs generally sacrificed camels, it says, and so the verse uses this verb; at times nahr also serves for sacrifice in general. The Muyassar takes the general sense: slaughter your animal for Him and in His name alone. Al-Hasan, in two reports at-Tabari gives, needs a single word for the whole command: slaughter.",
+            "bn": "শেষ শব্দটি বুঝিয়ে দেয় মাআরিফুল কুরআন। 'ইনহার' এসেছে 'নাহর' থেকে, মানে গলায় ছুরি বিঁধিয়ে যবেহ। এভাবে উট যবেহ করা হয়, অন্য গবাদি পশু নয়। আরবরা সাধারণত উটই কুরবানী করত, তাই আয়াতে এই ক্রিয়াটি এসেছে। কখনো কখনো নাহর শব্দটি সাধারণভাবে কুরবানী বোঝাতেও চলে। মুয়াসসার সেই সাধারণ অর্থই নেয়: তোমার পশু যবেহ করো তাঁরই জন্য, কেবল তাঁর নামে। তাবারীর আনা দুটি বর্ণনায় হাসান গোটা আদেশটি বুঝিয়ে দেন এক শব্দে: যবেহ।"
+          },
+          {
+            "en": "Many names stand behind the slaughter. At-Tabari has it as the slaughter of the camels from Mujahid, 'Ata', Qatada and Ibn Zayd, the sacrificial offering from 'Ikrima, and from Ibn 'Abbas: slaughter on the day of sacrifice. Ibn Kathir lists Ibn 'Abbas, 'Ata', Mujahid, 'Ikrima and al-Hasan, then Qatada, Muhammad ibn Ka'b, ad-Dahhak, ar-Rabi', 'Ata' al-Khurasani, al-Hakam and Isma'il ibn Abi Khalid. He calls it the sound view that nahr here is the slaughter of the rites. Whether budn, the word many of them use, means camels only or cattle too is discussed under 22:36.",
+            "bn": "যবেহের মতের পেছনে অনেক নাম। তাবারী উট কুরবানীর কথা আনেন মুজাহিদ, আতা, কাতাদা ও ইবন যায়দ থেকে, আর ইকরিমা থেকে আনেন কুরবানীর পশু যবেহের কথা। ইবন আব্বাস (রাঃ) থেকে আনেন: কুরবানীর দিন যবেহ করো। ইবন কাসীরের তালিকায় আছেন ইবন আব্বাস (রাঃ), আতা, মুজাহিদ, ইকরিমা ও হাসান; তারপর কাতাদা, মুহাম্মাদ ইবন কা'ব, দাহহাক, রাবী, আতা খুরাসানী, হাকাম ও ইসমাঈল ইবন আবু খালিদ। তাঁর মতে সঠিক কথা হলো, এখানে নাহর মানে কুরবানীর পশু যবেহ। তাঁদের অনেকের মুখের শব্দ 'বুদন'-এ শুধু উট, নাকি গরুও পড়ে, সে আলোচনা ২২:৩৬ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Word Turns Toward Prayer",
+          "bn": "শব্দটি যখন নামাজের ভেতরে"
+        },
+        "p": [
+          {
+            "en": "Nahr is also a word for the upper chest, and some heard in wa-nhar an act within the prayer. Some early reports take it of the hands, a matter left here to the books of fiqh. Another reading is to face the qibla with your chest. Al-Qurtubi gives it from Ibn 'Abbas through Abu Salih, and from al-Farra', al-Kalbi and Abu al-Ahwas. At-Tabari credits it to some of the scholars of Arabic.",
+            "bn": "নাহর বলতে বুকের উপরের অংশও বোঝায়। তাই কেউ কেউ 'ওয়ানহার' শব্দে নামাজের ভেতরের কোনো কাজ বুঝেছেন। প্রথম যুগের কিছু বর্ণনায় কথাটি হাত নিয়ে, সে আলোচনা এখানে ফিকহের কিতাবের জন্যই রেখে দেওয়া হলো। আরেকটি অর্থ, বুক সোজা রেখে কিবলামুখী হওয়া। কুরতুবী এটি আনেন আবু সালিহের সূত্রে ইবন আব্বাস (রাঃ) থেকে, আর ফাররা, কালবী ও আবুল আহওয়াস থেকে। তাবারী এ অর্থটি বলেন কিছু আরবি ভাষাবিদের নামে।"
+          },
+          {
+            "en": "The evidence for that reading is a turn of speech. Al-Farra', in al-Qurtubi, heard an Arab say: our dwellings tatanahar, meaning that they stand facing, the front of this to the front of that. Two more views belong here, and both are about posture. 'Ata', in al-Qurtubi, has the worshipper sit up between the two prostrations until his chest shows. 'Ata' al-Khurasani, in Ibn Kathir, has him straighten his back after bowing and let his chest show.",
+            "bn": "এ অর্থের দলিল মানুষের মুখের ভাষা। কুরতুবীর বর্ণনায় ফাররা এক আরবকে বলতে শুনেছেন, আমাদের ঘরগুলো 'তাতানাহার', মানে মুখোমুখি দাঁড়ানো, এর সামনের দিক ওর সামনের দিকে। এখানে আরও দুটি মত আছে, দুটিই শরীরের ভঙ্গি নিয়ে। কুরতুবীতে আতা বলেন, দুই সিজদার মাঝে সোজা হয়ে বসা, যাতে বুক দেখা যায়। ইবন কাসীরে আতা খুরাসানী বলেন, রুকুর পর পিঠ সোজা করে দাঁড়ানো, যাতে বুক প্রকাশ পায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why At-Tabari Will Not Narrow It",
+          "bn": "তাবারী কেন সীমা টানেন না"
+        },
+        "p": [
+          {
+            "en": "After setting out the reports, at-Tabari gives his own preference, and it is wider than most of them. The view most deserving to be called correct, to him, is this: make all your prayer purely for your Lord, apart from the rivals and gods set up beside Him, and make your sacrifice likewise for Him and not for idols, in thanks for the honour and the good without equal that He gave you, singling you out with it, when He gave you al-Kawthar. The stress falls on the word all, and on whom it is for.",
+            "bn": "সব বর্ণনা সাজিয়ে তাবারী নিজের পছন্দের কথা বলেন, আর তা বেশির ভাগ মতের চেয়ে চওড়া। তাঁর কাছে সবচেয়ে সঠিক কথা হলো: তোমার সব নামাজ খাঁটিভাবে তোমার রবের জন্য করো, তাঁর পাশে দাঁড় করানো শরিক ও উপাস্যদের জন্য নয়। তোমার কুরবানীও তেমনি তাঁর জন্য করো, মূর্তির জন্য নয়। এ হবে সেই তুলনাহীন সম্মান ও কল্যাণের শোকর, যা তিনি কাওসার দিয়ে বিশেষভাবে তোমাকেই দিয়েছেন। জোরটা পড়ে 'সব' কথাটির উপর, আর কার জন্য, সেই কথার উপর।"
+          },
+          {
+            "en": "He gives his reason. The command was an urging to give thanks for favours, so there is no ground for singling out some prayer and not other prayer, or some sacrifice and not other sacrifice. Ibn Kathir copies this verdict into his own commentary and calls it excellent in the extreme, adding that Muhammad ibn Ka'b and 'Ata' had reached the meaning before him. The Muyassar follows the same line.",
+            "bn": "কারণও তিনি বলেন। আদেশটি এসেছে নেয়ামতের শোকরে উৎসাহ দিতে। তাই কিছু নামাজ ধরে বাকিগুলো বাদ দেওয়ার, বা কিছু কুরবানী ধরে বাকিগুলো ছেড়ে দেওয়ার কোনো যুক্তি থাকে না। ইবন কাসীর এই রায় নিজের তাফসীরে তুলে আনেন, একে বলেন অত্যন্ত চমৎকার, আর যোগ করেন, তাঁর আগে মুহাম্মাদ ইবন কা'ব ও আতা এ অর্থে পৌঁছেছিলেন। মুয়াসসারও একই পথে।"
+          },
+          {
+            "en": "Ibn al-'Arabi, quoted by al-Qurtubi, comes to a similar place by weighing the gift. He first gives reasons for the other readings, then his own view: worship your Lord and sacrifice for Him, and let your deeds be only for the One who singled you out with al-Kawthar. It is fitting that all one's deeds should answer such a gift. That one day's prayer and the slaughter of a ram, a cow or a camel should match it he finds far-fetched.",
+            "bn": "কুরতুবীর উদ্ধৃত ইবনুল আরাবী কাছাকাছি জায়গায় পৌঁছান দানটির ওজন মেপে। আগে তিনি অন্য মতগুলোর পক্ষের যুক্তি দেন, তারপর নিজের কথা: তোমার রবের ইবাদত করো, তাঁর জন্য কুরবানী করো, আর তোমার আমল হোক শুধু তাঁর জন্য, যিনি কাওসার দিয়ে তোমাকে বিশেষ করেছেন। এমন দানের জবাবে সব আমলই দাঁড়ানো মানায়। এক দিনের নামাজ আর একটা দুম্বা, গরু বা উট যবেহ তার সমান হবে, এ কথা তাঁর কাছে দূরের কল্পনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word That Says for Whom",
+          "bn": "কার জন্য, বলে যে শব্দ"
+        },
+        "p": [
+          {
+            "en": "Between the two commands stands li-rabbika, for your Lord, and one early voice builds the whole verse on it. Muhammad ibn Ka'b al-Qurazi, in at-Tabari, says: there were people who prayed to other than Allah and sacrificed to other than Allah; so now that We have given you al-Kawthar, Muhammad, let your prayer and your sacrifice be for none but Me. Al-Baghawi opens his comment on the verse with the same report, and al-Qurtubi carries it too. On this hearing the verse does not introduce two new acts. It settles whom they are for.",
+            "bn": "দুই আদেশের মাঝখানে আছে 'লিরাব্বিকা', তোমার রবের জন্য। প্রথম যুগের একজন গোটা আয়াতটিকে দাঁড় করান এই শব্দের উপর। তাবারীর বর্ণনায় মুহাম্মাদ ইবন কা'ব কুরাযী বলেন: কিছু মানুষ আল্লাহ ছাড়া অন্যের জন্য নামাজ পড়ত, অন্যের জন্য কুরবানী করত। হে মুহাম্মাদ, আমি যখন তোমাকে কাওসার দিলাম, তোমার নামাজ আর কুরবানী যেন আমি ছাড়া আর কারও জন্য না হয়। বাগাভী আয়াতের আলোচনা শুরুই করেন এ বর্ণনা দিয়ে, কুরতুবীও এটি আনেন। এভাবে শুনলে আয়াতটি নতুন দুটি কাজ শেখাচ্ছে না। কাজ দুটি কার জন্য, সেটাই ঠিক করে দিচ্ছে।"
+          },
+          {
+            "en": "Ibn Kathir reads the verse as a call to sincerity: make your prayer, prescribed and voluntary, and your sacrifice purely for your Lord, and worship Him alone. He sets 6:162 and 6:163 beside it, and Ma'arif al-Qur'an cites 6:162 as well. What is commanded here is declared there, and the words are taken up under 6:162 and 6:163. Ibn Kathir then names the contrast: the idolaters of that time prostrated to other than Allah and slaughtered in a name other than His.",
+            "bn": "ইবন কাসীর আয়াতটিকে পড়েন ইখলাসের ডাক হিসেবে: তোমার ফরজ ও নফল নামাজ আর তোমার কুরবানী খাঁটিভাবে তোমার রবের জন্য করো, ইবাদত করো কেবল তাঁরই। এর পাশে তিনি রাখেন ৬:১৬২ ও ৬:১৬৩ আয়াত, মাআরিফুল কুরআনও ৬:১৬২ আয়াত আনে। এখানে যা আদেশ, সেখানে তা ঘোষণা। সে কথাগুলোর আলোচনা আছে ৬:১৬২ ও ৬:১৬৩ আয়াতের লেখায়। এরপর ইবন কাসীর বিপরীত ছবিটা দেখান: সে সময়ের মুশরিকরা আল্লাহ ছাড়া অন্যকে সিজদা করত, যবেহ করত অন্যের নামে।"
+          },
+          {
+            "en": "This needs saying plainly. The commentators describe the idol worship of that time, and the command that sets the Prophet's ﷺ worship apart from it. The verse gives nobody a tool for judging another Muslim's prayer or sacrifice, and it licenses nothing against any living person or community. Whom an act is for is known to Allah, and to whoever does it. Readers can put the question of li-rabbika only to themselves: when I stand, and when I give, who is it for?",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। তাফসীরকারেরা বলছেন সে সময়ের মূর্তিপূজার কথা, আর সেই আদেশের কথা, যা নবী ﷺ-এর ইবাদতকে তা থেকে আলাদা করে। অন্য মুসলিমের নামাজ বা কুরবানী বিচার করার কোনো হাতিয়ার আয়াতটি কারও হাতে তুলে দেয় না। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও দেয় না। কাজটা কার জন্য, তা জানেন আল্লাহ, আর জানে যে কাজটা করে। 'লিরাব্বিকা' যে প্রশ্ন তোলে, পাঠক তা করতে পারেন কেবল নিজেকেই: আমি যখন দাঁড়াই, যখন দিই, তখন কার জন্য?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Prayer Came First That Day",
+          "bn": "সেদিন আগে নামাজ"
+        },
+        "p": [
+          {
+            "en": "Ibn al-'Arabi, in al-Qurtubi, notes that the verse begins with prayer, and Ibn Kathir says that for this reason the Messenger of Allah ﷺ would pray the 'Id prayer and then slaughter his offering. Both quote words he spoke that day. Sahih al-Bukhari 951 has a short form, in the published English: Narrated Al-Bara': I heard the Prophet (p.b.u.h) delivering a Khutba saying, \"The first thing to be done on this day (first day of `Id ul Adha) is to pray; and after returning from the prayer we slaughter our sacrifices (in the name of Allah) and whoever does so, he acted according to our Sunna (traditions).\"",
+            "bn": "কুরতুবীর উদ্ধৃতিতে ইবনুল আরাবী খেয়াল করান, আয়াত শুরু হয়েছে নামাজ দিয়ে, কুরবানী এসেছে পরে। ইবন কাসীর বলেন, এ কারণেই রাসূলুল্লাহ ﷺ ঈদের নামাজ পড়তেন, তারপর নিজের কুরবানীর পশু যবেহ করতেন। দুজনেই সেদিনের বলা তাঁর কথা আনেন। সহীহ বুখারীর ৯৫১ নম্বরে তা সংক্ষেপে আছে। বারা (রাঃ) বলেন, আমি নবী ﷺ-কে খুতবায় বলতে শুনেছি: 'আমাদের এই দিনে আমরা প্রথম যা দিয়ে শুরু করি তা হলো নামাজ পড়া, তারপর ফিরে গিয়ে কুরবানী করা। যে তা করল, সে আমাদের সুন্নাহ অনুযায়ী করল' (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "A fuller account, Sahih al-Bukhari 955, is close to the one Ibn Kathir relates. In gist, Abu Burda ibn Niyar, the uncle of al-Bara', had slaughtered his sheep before the prayer. He was told that it counted as meat and not as the rite, and he was allowed a young goat in its place, an allowance for him alone. The same order is discussed under 49:1. The narration belongs to the day of 'Id in general; it is not presented as the occasion of this verse. Who is asked to sacrifice, and with what animal, are questions for a scholar who can be consulted.",
+            "bn": "আরও বিস্তারিত বর্ণনা আছে সহীহ বুখারীর ৯৫৫ নম্বরে, ইবন কাসীরের আনা বর্ণনাটি তার কাছাকাছি। সারকথা এই: বারা (রাঃ)-এর মামা আবু বুরদা ইবন নিয়ার (রাঃ) নামাজের আগেই তাঁর ভেড়া যবেহ করে ফেলেছিলেন। তাঁকে জানানো হলো, ওটা গোশত হয়েছে, কুরবানী হয়নি। তার বদলে একটা কমবয়সী ছাগল দেওয়ার অনুমতি তিনি পেলেন, তবে সে অনুমতি কেবল তাঁরই জন্য। আগে নামাজ, পরে কুরবানী, এই ক্রমের কথা ৪৯:১ আয়াতের আলোচনাতেও আছে। বর্ণনাটি সাধারণভাবে ঈদের দিনের, এ আয়াত নাযিলের উপলক্ষ হিসেবে একে আনা হয়নি। কুরবানী কার উপর, কোন পশু দিয়ে, এসব প্রশ্ন এমন আলেমের কাছে, যাঁকে জিজ্ঞেস করা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Two Acts Cost",
+          "bn": "কাজ দুটির দাম কী"
+        },
+        "p": [
+          {
+            "en": "Why these two out of all worship? As-Sa'di answers that they are among the best acts of worship and the greatest means of nearness. Prayer holds the humbling of heart and limbs before Allah, and moves them through the many forms of servitude. Sacrifice draws near to Allah with the best animal the servant has, and brings out wealth, which souls are made to love and to hold back. The first asks for the self; the second, for what the self would rather keep.",
+            "bn": "এত ইবাদতের মধ্যে এ দুটিই কেন? সা'দীর জবাব, এ দুটি শ্রেষ্ঠ ইবাদতগুলোর মধ্যে পড়ে, নৈকট্য পাওয়ার সবচেয়ে বড় উপায়গুলোর মধ্যেও। নামাজে অন্তর আর অঙ্গপ্রত্যঙ্গ আল্লাহর সামনে নত হয়, আর বন্দেগির নানা রূপের ভেতর দিয়ে এগোয়। কুরবানীতে বান্দা তার সেরা পশুটি দিয়ে আল্লাহর নৈকট্য খোঁজে। সেই সঙ্গে বের করে দেয় সম্পদ, যা ভালোবাসা আর আঁকড়ে রাখা মনের স্বভাব। প্রথমটি চায় মানুষটাকে। দ্বিতীয়টি চায় তা, যা সে নিজের কাছেই রেখে দিতে চাইত।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an divides them in a similar way: prayer is the highest form of bodily worship and sacrifice the highest form of worship through wealth. It adds that sacrifice in Allah's name stands against idolatry, since idolaters sacrificed in the names of their idols. The naming over the animal, whom its meat feeds, and what of it reaches Allah belong to Surat al-Hajj, and are taken up under 22:34, 22:36 and 22:37.",
+            "bn": "মাআরিফুল কুরআনও প্রায় একইভাবে ভাগ করে: শরীরের ইবাদতের সবচেয়ে উঁচু রূপ নামাজ, আর সম্পদের ইবাদতের সবচেয়ে উঁচু রূপ কুরবানী। সেখানে আরও আছে, আল্লাহর নামে কুরবানী মূর্তিপূজার বিপরীতে দাঁড়ায়, কারণ মূর্তিপূজকেরা কুরবানী করত তাদের মূর্তির নামে। পশুর উপর আল্লাহর নাম নেওয়া, গোশত কারা খাবে, আর তার কী আল্লাহর কাছে পৌঁছায়, এসব কথা সূরা হজের। সেগুলোর আলোচনা আছে ২২:৩৪, ২২:৩৬ ও ২২:৩৭ আয়াতে।"
+          },
+          {
+            "en": "The surah then moves on. The next verse, 108:3, turns to whoever hates the Prophet ﷺ. What is asked of the Prophet ﷺ between the gift and that verdict is neither a reply to his enemy nor a display of what he was given. It is to stand before his Lord and to give for His sake. A reader who has been handed any good at all can begin in the same place, with a prayer nobody needs to see and a gift that is not kept back.",
+            "bn": "এরপর সূরা এগিয়ে যায়। পরের আয়াত ১০৮:৩ ফেরে তার দিকে, যে নবী ﷺ-কে ঘৃণা করে। দান আর সেই রায়ের মাঝখানে নবী ﷺ-এর কাছে শত্রুর জবাব চাওয়া হয়নি, যা পেয়েছেন তা লোককে দেখাতেও বলা হয়নি। চাওয়া হয়েছে রবের সামনে দাঁড়ানো, আর তাঁরই জন্য দেওয়া। যে পাঠক জীবনে কোনো ভালো কিছু পেয়েছেন, তিনিও শুরু করতে পারেন এখান থেকেই: এমন এক নামাজ, যা কারও দেখার দরকার নেই, আর এমন এক দান, যা হাতে আটকে থাকে না।"
+          }
+        ]
+      }
+    ]
+  },
   "108:3": {
     "sections": [
       {
