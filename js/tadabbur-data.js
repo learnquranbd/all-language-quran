@@ -69983,6 +69983,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Fast the numbered days when you are able, take Allah's leave without shame when you are ill or travelling, and let someone in need eat because of you.",
     "lessonBn": "সক্ষম থাকলে গোনা দিনগুলোর রোজা রাখুন। অসুস্থ হলে বা সফরে থাকলে আল্লাহর দেওয়া ছাড় বিনা লজ্জায় নিন, আর আপনার উসিলায় অভাবী কারও মুখে খাবার উঠুক।"
+  },
+  "33:72": {
+    "reflectionEn": "Picture who stood there when the offer was made: the heavens, the earth, the mountains. Little that we know is larger or steadier. They were offered a trust, with room to decline, and they were afraid of it. This was no rebellion; they feared holding such a thing and failing it. Then the human being, small and soon tired, took it up. The verse adds two words that are hard to hear: unjust, ignorant. I can point them at someone else, or I can ask where they fit me. Today the trust looks ordinary. It is a prayer nobody checks, money that is not mine, a secret, a promise. The mountains felt its weight. Do I?",
+    "reflectionBn": "একবার ভাবুন, প্রস্তাবটা রাখা হয়েছিল কাদের সামনে: আসমান, যমীন, পাহাড়। এদের চেয়ে বিশাল আর অটল কিছু আমাদের খুব একটা জানা নেই। তাদের সামনে এক আমানত রাখা হল, না বলার সুযোগও ছিল, আর তারা ভয় পেয়ে গেল। এ অবাধ্যতা নয়। এমন জিনিস হাতে নিয়ে তার হক নষ্ট করার ভয়। তারপর মানুষ, যে এত ছোট, এত তাড়াতাড়ি ক্লান্ত হয়, সে তা তুলে নিল। আয়াত তার সঙ্গে জুড়ে দিল এমন দুটি শব্দ, যা শুনতে কষ্ট হয়: বড় জালিম, বড় অজ্ঞ। শব্দ দুটি আমি অন্যের দিকে ছুঁড়ে দিতে পারি, আবার খুঁজেও দেখতে পারি আমার জীবনের কোথায় তা মিলে যায়। আজ সেই আমানত দেখতে খুব সাধারণ: কেউ খোঁজ নেয় না এমন এক ওয়াক্ত নামাজ, অন্যের টাকা, কারও গোপন কথা, একটা ওয়াদা। পাহাড় এর ভার টের পেয়েছিল। আমি কি পাই?",
+    "pointsEn": [
+      "What has been left in my keeping that only Allah could check, and in what state is it today?",
+      "Which duty have I stopped feeling the weight of, simply because I have carried it for so long?",
+      "Before I say yes to a responsibility, do I stop to ask whether I can fulfil it?",
+      "When I hear the words unjust and ignorant, whose face comes to my mind first, and why is it not my own?",
+      "Is there something I am holding for another person, money, a secret or a promise, that I should return or honour this week?"
+    ],
+    "pointsBn": [
+      "আমার কাছে এমন কী গচ্ছিত আছে, যার খোঁজ আল্লাহ ছাড়া কেউ নিতে পারবে না? আজ তা কী অবস্থায় আছে?",
+      "কোন দায়িত্ব এতদিন ধরে বয়ে চলেছি যে তার ভারটাই আর টের পাই না?",
+      "কোনো দায়িত্বে হ্যাঁ বলার আগে আমি কি একটু থেমে ভাবি, এর হক আদায় করতে পারব তো?",
+      "বড় জালিম, বড় অজ্ঞ কথাগুলো শুনলে সবার আগে কার মুখ মনে আসে? সেই মুখ আমার নিজের নয় কেন?",
+      "কারও টাকা, গোপন কথা বা কাউকে দেওয়া ওয়াদা কি আমার কাছে পড়ে আছে, যা এ সপ্তাহেই ফিরিয়ে দেওয়া বা রক্ষা করা দরকার?"
+    ],
+    "lessonEn": "What you have been trusted with is heavier than it looks. Carry it with care, most of all where no one but Allah can see, and ask His help to deliver it whole.",
+    "lessonBn": "আপনার হাতে যে আমানত, তা দেখতে যত হালকা, আসলে তত হালকা নয়। যত্ন নিয়ে তা বয়ে চলুন, বিশেষ করে যেখানে আল্লাহ ছাড়া কেউ দেখে না। আর পুরোটা আদায় করার জন্য তাঁরই সাহায্য চান।"
   }
 };
 

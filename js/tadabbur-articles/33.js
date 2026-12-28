@@ -6863,6 +6863,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:72": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Weight Named After Success",
+          "bn": "সাফল্যের পরেই ভারের কথা"
+        },
+        "p": [
+          {
+            "en": "The verse before this one, 33:71, closes on a promise: whoever obeys Allah and His Messenger has attained a great success. Its own reflection reads that promise. Now the surah says what such obedience weighs. \"Indeed, We offered the Trust to the heavens and the earth and the mountains, and they declined to bear it and feared it; but man [undertook to] bear it. Indeed, he was unjust and ignorant.\" One offer, two answers and a closing judgement, all in a single sentence.",
+            "bn": "আগের আয়াত ৩৩:৭১ শেষ হয়েছে এক সুসংবাদে: যে আল্লাহ ও তাঁর রাসূলের আনুগত্য করে, সে মহাসাফল্য পেয়ে গেছে। সে সুসংবাদের কথা আছে ওই আয়াতের আলোচনায়। এবার সূরা জানাচ্ছে, সেই আনুগত্যের ওজন কত। \"আমি আমানত পেশ করেছিলাম আসমান, যমীন ও পাহাড়ের সামনে। তারা তা বইতে রাজি হল না, তাতে ভয় পেল। আর মানুষ তা বহন করল। সে তো বড় জালিম, বড় অজ্ঞ।\" প্রস্তাব একটাই, জবাব দুটি, শেষে এক রায়। সবটুকু ধরে গেছে এক বাক্যে।"
+          },
+          {
+            "en": "Two commentators explain the placing. Al-Qurtubi says that once Allah had made clear in this surah the rulings He made clear, He commanded people to hold to His orders. Ma'arif al-Qur'an sees the surah's stress on honouring and obeying the Messenger ﷺ carried further here: the rank of that obedience is shown by giving it another name, amanah, trust. The sentence is also not finished. What follows from the bearing is told in 33:73, and the reflection on that verse explains how the two are joined.",
+            "bn": "আয়াতটি এখানে কেন, দুটি তাফসীরে তার ব্যাখ্যা মেলে। কুরতুবী বলেন, এ সূরায় আল্লাহ যেসব বিধান জানানোর তা জানালেন, তারপর নিজের আদেশ আঁকড়ে ধরার হুকুম দিলেন। মাআরিফুল কুরআন বলে, পুরো সূরা জোর দিয়েছে রাসূল ﷺ-এর সম্মান আর আনুগত্যের উপর, আর সেই আনুগত্যের মর্যাদা কত উঁচু তা দেখানো হল এখানে, তাকে নতুন এক নাম দিয়ে: আমানত। কথাটা অবশ্য এখানে ফুরায়নি। এই বহনের পরিণতি আছে ৩৩:৭৩ আয়াতে, আর দুই আয়াত কীভাবে জোড়া লেগেছে তা আছে সেখানকার আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Answers in at-Tabari",
+          "bn": "তাবারীর পাতায় তিন জবাব"
+        },
+        "p": [
+          {
+            "en": "What was the trust? At-Tabari says the people of interpretation differed, and he sets out three camps. The first says it is obedience to Allah and the duties He laid down, offered on the terms that doing well would be rewarded and neglect would be punished. He gives this from Ibn 'Abbas (RA), Sa'id ibn Jubayr, ad-Dahhak, Ibn Zayd and Qatada, whose words are the religion, the duties and the limits. Ibn Kathir's gathering of these early sayings is set out in the reflection on 33:73.",
+            "bn": "আমানতটা আসলে কী ছিল? তাবারী বলেন, তাফসীরের আলেমরা এ নিয়ে একমত হননি। তিনি তিনটি দলের কথা আনেন। প্রথম দলের মতে আমানত হল আল্লাহর আনুগত্য আর তাঁর দেওয়া ফরজগুলো। শর্ত ছিল, ভালোভাবে করলে পুরস্কার, নষ্ট করলে শাস্তি। এ মত তিনি এনেছেন ইবন আব্বাস (রাঃ), সাঈদ ইবন জুবাইর, দাহহাক, ইবন যায়দ ও কাতাদা থেকে। কাতাদার ভাষায় তা হল দ্বীন, ফরজ আর সীমারেখাগুলো। পূর্বসূরিদের এসব কথা ইবন কাসীর যেভাবে একত্র করেছেন, তা আছে ৩৩:৭৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The second camp says the trusts meant here are those between people. At-Tabari supports it with a narration through Ibn Mas'ud (RA) about trusts left undelivered; he gives no grading, so it is only named here. Al-Qurtubi reports Ibn Mas'ud's view as trusts of property, such as deposits. Al-Baghawi gives a longer list from him: prayer, zakat, the fast of Ramadan, the pilgrimage, truthful speech, paying debts, fairness in measure and scale, and, more severe than all of this, things left in one's keeping.",
+            "bn": "দ্বিতীয় দল বলে, এখানে মানুষের কাছে মানুষের রাখা আমানতের কথাই বলা হয়েছে। এর পক্ষে তাবারী ইবন মাসউদ (রাঃ)-এর সূত্রে একটি বর্ণনা আনেন, যার বিষয় আদায় না করা আমানত। তিনি এর কোনো মান বলেননি, তাই এখানে শুধু উল্লেখ করা হল। কুরতুবীর বিবরণে ইবন মাসউদের মত হল সম্পদের আমানত, যেমন গচ্ছিত জিনিস। বাগাভী তাঁর থেকে আনেন লম্বা এক তালিকা: নামাজ, যাকাত, রমজানের রোজা, হজ, সত্য কথা, ঋণ শোধ, মাপে ও ওজনে ইনসাফ, আর এ সবকিছুর চেয়ে কঠিন হল গচ্ছিত রাখা জিনিস।"
+          },
+          {
+            "en": "The third camp ties the verse to one household. In a long account from as-Suddi, Adam (AS) is about to travel and asks the heaven, the earth and the mountains to look after his children; each declines, his son Qabil agrees, and Qabil then kills his brother. At-Tabari records it and goes on to his own choice. The soundest view, he says, is that the trust here means every kind of trust, those of religion and those of people, because Allah did not single out some of its meanings when He said, \"We offered the Trust.\"",
+            "bn": "তৃতীয় দল আয়াতটিকে একটি পরিবারের ঘটনার সঙ্গে জোড়ে। সুদ্দীর এক দীর্ঘ বিবরণে আদম (আঃ) সফরে বেরোবেন, তাই সন্তানদের দেখে রাখতে বলেন আসমান, যমীন আর পাহাড়কে। কেউ রাজি হয় না। রাজি হয় তাঁর ছেলে কাবীল, আর পরে সে-ই নিজের ভাইকে হত্যা করে। বিবরণটি তুলে ধরে তাবারী এবার নিজের পছন্দের কথা বলেন। তাঁর কাছে সবচেয়ে সঠিক মত হল, এখানে আমানত মানে সব রকমের আমানত, দ্বীনের আমানত আর মানুষের আমানত দুটোই। কারণ \"আমি আমানত পেশ করেছিলাম\" বলার সময় আল্লাহ কোনো একটি অর্থকে আলাদা করে বেছে নেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word, Every Duty",
+          "bn": "এক শব্দে সব দায়িত্ব"
+        },
+        "p": [
+          {
+            "en": "Others arrive at much the same breadth. Al-Qurtubi says that on the sound view the trust covers all the duties of religion, and that this is what the majority hold. Ma'arif al-Qur'an quotes Abu Hayyan to the same effect: everything a person is trusted with, command or prohibition, in religion or in worldly life. It adds a view of some early commentators, that the trust is the capacity itself, the reason and awareness on which being answerable depends.",
+            "bn": "অন্যরাও প্রায় একই বিস্তারে পৌঁছান। কুরতুবী বলেন, সঠিক মতে আমানত দ্বীনের সব দায়িত্বকেই ঘিরে রাখে, আর অধিকাংশ আলেমের মতও এটাই। মাআরিফুল কুরআন আবু হাইয়ানের কথা তুলে ধরে, তার সুরও একই: আদেশ হোক বা নিষেধ, দ্বীনের ব্যাপার হোক বা দুনিয়ার, মানুষের উপর যা কিছু ভরসা করে ছাড়া হয়েছে সবই আমানত। সেখানে পূর্বসূরি কয়েকজন তাফসীরকারের আরেকটি মতও আছে। তাঁদের কাছে আমানত হল সেই যোগ্যতা, সেই বুদ্ধি আর বোধ, যা থাকলে তবেই কারও কাছে জবাব চাওয়া চলে।"
+          },
+          {
+            "en": "So the early sayings that name a single duty can be heard as examples of the whole. One of them comes with a hadith. At-Tabari brings it under this verse with his own chain, from Abu ad-Darda' (RA), and Ibn Kathir notes that Abu Dawud recorded it too. Abu Dawud gives no grading there. It lists five things, and the last of them is fulfilling the trust. The listeners then ask the question every reader of this verse asks: what is that?",
+            "bn": "পূর্বসূরিদের কেউ কেউ শুধু একটি দায়িত্বের নাম নিয়েছেন। সেসব কথাকে তাই পুরোটার উদাহরণ হিসেবে শোনা যায়। তার একটির সঙ্গে হাদীসও আছে। তাবারী এ আয়াতের আলোচনায় নিজের সনদে আবু দারদা (রাঃ) থেকে তা আনেন, আর ইবন কাসীর জানান, আবু দাউদও এটি বর্ণনা করেছেন। আবু দাউদ সেখানে কোনো মান বলেননি। হাদীসে পাঁচটি জিনিসের কথা আছে, শেষটি আমানত আদায়। শুনে লোকেরা সেই প্রশ্নই করে, যা এ আয়াতের প্রত্যেক পাঠকের মনে জাগে: সেটা আবার কী?"
+          },
+          {
+            "en": "Abu Dawud (429) has it so: \"Abu al-Darda' reported the Messenger of Allah (ﷺ) as saying: There are five thing, if anyone observe them with faith, he will enter Paradise. He who prays the five times prayer regularly, with the ablution for them, with their bowing, with their prostration and their (right) times ; keeps fast during Ramadan ; performs Hajj (pilgrimage) to the House (Ka'bah), provided he has the ability for its passage; pays Zakat happily ; and fulfills the trust (he will enter Paradise). People said: Abu al-Darda', what is fulfilling the trust ? He replied: Washing because of sexual defilement.\"",
+            "bn": "আবু দাউদের (৪২৯) বর্ণনায় আবু দারদা (রাঃ) বলেন, আল্লাহর রাসূল ﷺ বলেছেন: \"পাঁচটি জিনিস, ঈমানের সঙ্গে যে এগুলো নিয়ে আসবে সে জান্নাতে যাবে। যে পাঁচ ওয়াক্ত নামাজের হেফাজত করে, তার ওযু, রুকু, সিজদা আর সময়সহ; রমজানের রোজা রাখে; পথের সামর্থ্য থাকলে বায়তুল্লাহর হজ করে; খুশিমনে যাকাত দেয়; আর আমানত আদায় করে।\" লোকেরা বলল, \"আবু দারদা, আমানত আদায় মানে কী?\" তিনি বললেন, \"জানাবাতের গোসল।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The explanation at the end is Abu ad-Darda's own. Why would he choose that act? Perhaps because no one else can check it. A related saying comes from 'Abdullah ibn 'Amr ibn al-'As (RA), in al-Baghawi and al-Qurtubi: the private parts are a trust, and so are the ear, the eye, the hand and the foot. Al-Qurtubi's text also names the tongue and the belly. On this saying, the very body I call mine is a trust, limb by limb.",
+            "bn": "শেষের ব্যাখ্যাটুকু আবু দারদা (রাঃ)-এর নিজের। এত কিছু থাকতে তিনি এই আমলটির কথা বললেন কেন? হয়তো এজন্য যে, আর কেউ তা যাচাই করতে পারে না। কাছাকাছি একটি কথা বাগাভী ও কুরতুবী আনেন আবদুল্লাহ ইবন আমর ইবনুল আস (রাঃ) থেকে: লজ্জাস্থান আমানত, কান আমানত, চোখ আমানত, হাত আমানত, পা আমানত। কুরতুবীর বর্ণনায় জিভ আর পেটের নামও আছে। যে শরীরকে আমি নিজের বলি, এ কথা ধরলে তার প্রতিটি অঙ্গই আমানত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Free to Say No",
+          "bn": "না বলার সুযোগ ছিল"
+        },
+        "p": [
+          {
+            "en": "Fa-abayna an yahmilnaha: they declined to bear it. Can creation refuse its Lord? The commentators answer that this was an offer and not an order. Al-Baghawi calls it a giving of choice, not an imposing, and says that had He imposed it they would not have held back. Al-Qurtubi and as-Sa'di also call it an offer of choice. Ma'arif al-Qur'an sets 41:11 beside it, where heaven and earth were told to come willingly or unwillingly, and came in obedience. That was a command. Here they were asked.",
+            "bn": "ফাআবাইনা আই ইয়াহমিলনাহা: তারা তা বইতে রাজি হল না। সৃষ্টি কি তার রবকে না বলতে পারে? তাফসীরকারদের জবাব, এটা ছিল প্রস্তাব, হুকুম নয়। বাগাভী বলেন, তাদের বেছে নিতে দেওয়া হয়েছিল, চাপিয়ে দেওয়া হয়নি। চাপিয়ে দিলে তারা বইতে পিছপা হত না। কুরতুবী আর সা'দীও একে বেছে নেওয়ার প্রস্তাবই বলেন। মাআরিফুল কুরআন পাশে রাখে ৪১:১১ আয়াত। সেখানে আসমান ও যমীনকে বলা হয়েছিল ইচ্ছায় হোক বা অনিচ্ছায়, এসো। তারা অনুগত হয়েই এসেছিল। সেটা ছিল আদেশ। এখানে তাদের জিজ্ঞেস করা হয়েছে।"
+          },
+          {
+            "en": "Then wa-ashfaqna minha: they feared it. Ibn 'Abbas (RA), in the report of 'Ali ibn Abi Talha that at-Tabari carries, says they shrank back without any disobedience, out of reverence for Allah's religion, lest they fail to uphold it. As-Sa'di closes off a second misunderstanding too: it was not rebellion against their Lord, nor was it a lack of interest in His reward. Al-Baghawi puts the fear simply. They were afraid of not delivering the trust, and of the punishment that would then reach them.",
+            "bn": "তারপর ওয়া আশফাকনা মিনহা: তারা তাতে ভয় পেল। তাবারী আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা আনেন: তারা পিছিয়ে গিয়েছিল কোনো নাফরমানি ছাড়াই, আল্লাহর দ্বীনকে বড় জেনে, পাছে তার হক আদায় করতে না পারে। সা'দী আরেকটি ভুল ধারণাও দূর করে দেন। এ তাদের রবের অবাধ্যতা ছিল না, আবার তাঁর সওয়াবের প্রতি অনীহাও ছিল না। বাগাভী ভয়টাকে সহজ কথায় বলেন: তারা ভয় পেয়েছিল, আমানত আদায় করতে পারবে না, আর তখন শাস্তি এসে পড়বে।"
+          },
+          {
+            "en": "At-Tabari relates from Ibn Zayd what they said: no, we are made subject to Your command, and we want neither reward nor punishment. From Qatada he relates a shorter reply, that they were not able for it. These are early commentators explaining the verse, not words of the Qur'an. Still, they mark a difference worth noticing. The mountain already obeys. What it feared was an obedience that could also go wrong, with a reckoning at the end of it.",
+            "bn": "তারা কী বলেছিল, তাবারী তা আনেন ইবন যায়দ থেকে: না, আমরা তো আপনার হুকুমেরই অধীন, আমরা সওয়াবও চাই না, শাস্তিও চাই না। কাতাদা থেকে আনেন আরও ছোট জবাব: এ আমাদের সাধ্যে নেই। এগুলো আয়াতের ব্যাখ্যায় পূর্বসূরি তাফসীরকারদের কথা, কুরআনের শব্দ নয়। তবু একটা তফাত এখানে চোখে পড়ে। পাহাড় তো এমনিতেই অনুগত। সে ভয় পেয়েছিল এমন আনুগত্যকে, যাতে ভুল হওয়ার পথও খোলা, আর শেষে আছে হিসাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Did the Mountains Truly Answer?",
+          "bn": "পাহাড় কি সত্যিই জবাব দিয়েছিল?"
+        },
+        "p": [
+          {
+            "en": "Here the commentators part. Al-Baghawi holds that the offer was made to the heavens, the earth and the mountains themselves, and names Ibn 'Abbas (RA), a group of the Successors and most of the early generations for it. Some scholars, he says, explain that Allah placed reason and understanding in them, so that they grasped the address and answered. All lifeless things, he adds, are humble and obedient to Allah, and he cites 41:11, 2:74 and 22:18.",
+            "bn": "এখানে এসে তাফসীরকারদের পথ আলাদা হয়ে যায়। বাগাভীর মতে প্রস্তাবটা রাখা হয়েছিল খোদ আসমান, যমীন আর পাহাড়ের সামনেই। এ মতের পক্ষে তিনি ইবন আব্বাস (রাঃ), একদল তাবেয়ী আর সালাফের বেশির ভাগের কথা বলেন। তিনি জানান, কোনো কোনো আলেমের ব্যাখ্যায় আল্লাহ তখন এদের ভেতরে বুদ্ধি আর বোধ দিয়েছিলেন, তাই এরা কথাটা বুঝে জবাব দিতে পেরেছিল। তিনি আরও বলেন, সব জড় বস্তুই আল্লাহর সামনে বিনীত ও অনুগত। দলিল হিসেবে আনেন ৪১:১১, ২:৭৪ ও ২২:১৮।"
+          },
+          {
+            "en": "Others read a picture. Al-Qurtubi reports al-Qaffal and others saying that the offer is a likeness: the heavens and earth, for all their size, would have found the law too heavy, had they been such as could be made answerable. Al-Qaffal compares 59:21, with its mountain under the Qur'an and its likenesses struck for people. Another group hears a weighing of strengths, as when one says, I offered the load to the camel and it refused, meaning that its strength fell short of the load.",
+            "bn": "অন্যরা এখানে একটি উপমা দেখেন। কুরতুবী কাফফাল ও আরও কয়েকজনের কথা আনেন: এই পেশ করা এক দৃষ্টান্ত। আসমান-যমীন এত বিশাল, তবু তাদের উপর যদি শরীয়তের দায় দেওয়া চলত, তাদের কাছেও তা ভারী ঠেকত। কাফফাল তুলনা টানেন ৫৯:২১ আয়াতের সঙ্গে, যেখানে আছে পাহাড়ের উপর কুরআন নামার কথা আর মানুষের জন্য দেওয়া দৃষ্টান্তের কথা। আরেক দল এতে শক্তির মাপজোখ দেখেন। যেমন লোকে বলে, উটের সামনে বোঝাটা রাখলাম, সে নিল না। মানে, বোঝার তুলনায় তার শক্তি কম পড়ল।"
+          },
+          {
+            "en": "A third path says their inhabitants were meant, as \"ask the town\" in 12:82 means its people; al-Baghawi reports this and calls the first view sounder. Ma'arif al-Qur'an sides with the majority for a real offer: 59:21 begins with \"if\", it argues, while this verse reports an event, and by 17:44 everything glorifies Him. Al-Qurtubi sets the views side by side, and this page leaves them so. Whether as event or as picture, the trust is more than mountains could bear.",
+            "bn": "তৃতীয় পথে বলা হয়, উদ্দেশ্য এদের বাসিন্দারা, যেমন ১২:৮২ আয়াতে \"জনপদকে জিজ্ঞেস করো\" মানে তার লোকদের। বাগাভী মতটি উল্লেখ করেন, তবে প্রথমটিকেই বেশি সঠিক বলেন। মাআরিফুল কুরআন অধিকাংশের সঙ্গে থেকে একে সত্যিকারের প্রস্তাব বলে। তার যুক্তি, ৫৯:২১ শুরু হয়েছে 'যদি' দিয়ে, আর এ আয়াত একটি ঘটনার খবর দিচ্ছে। তাছাড়া ১৭:৪৪ অনুযায়ী সবকিছুই তাঁর তাসবীহ পড়ে। কুরতুবী মতগুলো পাশাপাশি রেখে দেন, এখানেও সেভাবেই থাকল। ঘটনা হোক বা উপমা, এ আমানত পাহাড়ের সাধ্যের চেয়ে ভারী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Human Took It Up?",
+          "bn": "কোন মানুষ তা তুলে নিল?"
+        },
+        "p": [
+          {
+            "en": "Wa-hamalaha l-insan: and the human being bore it. Which human? Ibn 'Abbas (RA) and ad-Dahhak, in at-Tabari, say Adam (AS), who was offered it after the others and accepted it with all that it held. Al-Baghawi takes it so too. As-Suddi says Qabil, in line with his story. Al-Qurtubi reports that some take the word as the whole of humankind, and he calls that good, since it fits the wide meaning of the trust.",
+            "bn": "ওয়া হামালাহাল ইনসান: আর মানুষ তা বহন করল। কোন মানুষ? তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) ও দাহহাক বলেন, আদম (আঃ)। অন্যদের পরে তাঁর সামনে তা রাখা হয়, আর ভেতরে যা আছে সবসহ তিনি তা কবুল করেন। বাগাভীও এভাবেই নেন। সুদ্দী নিজের বিবরণের সঙ্গে মিলিয়ে বলেন, কাবীল। কুরতুবী জানান, কারও কারও মতে শব্দটি গোটা মানবজাতিকে বোঝায়। এ মতকে তিনি সুন্দর বলেন, কারণ আমানতের ব্যাপক অর্থের সঙ্গে এটি মিলে যায়।"
+          },
+          {
+            "en": "Al-Hasan heard the line differently, as al-Qurtubi and al-Baghawi both report. For him the human is the disbeliever and the hypocrite, and to bear the trust is to betray it, to carry its sin, as 29:13 speaks of people carrying their loads. On that hearing the heavens and earth declined only the betrayal. Al-Baghawi closes by keeping to the view of the early generations. There, bearing is an acceptance: the Muyassar says that man committed himself to the trust in spite of his weakness.",
+            "bn": "হাসান বাক্যটি অন্যভাবে বুঝেছেন, কুরতুবী ও বাগাভী দুজনেই তা জানান। তাঁর কাছে মানুষ বলতে এখানে কাফির আর মুনাফিক। আর আমানত বহন করা মানে তার খেয়ানত করা, সেই গুনাহের বোঝা তোলা, যেমন ২৯:১৩ আয়াতে মানুষের নিজ নিজ বোঝা বহনের কথা আছে। এভাবে শুনলে আসমান-যমীন না বলেছিল শুধু খেয়ানতকে। শেষে বাগাভী সালাফের মতেই থাকেন। সেখানে বহন করা মানে কবুল করা। মুয়াসসারের ভাষায়, মানুষ নিজের দুর্বলতা নিয়েই আমানতের দায় মেনে নিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Hard Words, Carefully Placed",
+          "bn": "কঠিন দুটি শব্দ, কার জন্য"
+        },
+        "p": [
+          {
+            "en": "The verse ends on zalum and jahul, which the Muyassar renders as severe in injustice and ignorance. Qatada, in at-Tabari, explains: unjust to the trust, ignorant of its due. As-Suddi says it of Qabil, who took charge of the family and did not guard it for his father. Al-Hasan, in al-Qurtubi, says it of the disbeliever and the hypocrite: unjust to himself, ignorant of his Lord. The answers differ, and each stands under its holder's own name. Nothing on this page lays the two words on Adam (AS).",
+            "bn": "আয়াত শেষ হয় জালূম আর জাহূল দিয়ে। মুয়াসসার এর অর্থ করে জুলুম ও অজ্ঞতায় প্রবল। তাবারীর বর্ণনায় কাতাদার ব্যাখ্যা: আমানতের উপর জুলুমকারী, তার হক সম্পর্কে অজ্ঞ। সুদ্দী কথাটা বলেন কাবীলকে নিয়ে, যে পরিবারের ভার নিয়েও বাবার হয়ে তার হেফাজত করেনি। কুরতুবীর বর্ণনায় হাসান বলেন কাফির ও মুনাফিককে নিয়ে: নিজের উপর জুলুমকারী, নিজের রব সম্পর্কে অজ্ঞ। জবাবগুলো এক নয়, প্রতিটি রইল যিনি দিয়েছেন তাঁর নামে। এ আলোচনার কোথাও শব্দ দুটি আদম (আঃ)-এর উপর চাপানো হয়নি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an says why they do not fall on him. Adam was a prophet, protected by Allah, and he duly carried what he had taken up. Nor do they blame all of mankind, which includes the prophets and the righteous and which 17:70 calls honoured; they describe the many who did not fulfil the trust. Ibn Kathir likewise excepts those whom Allah helps. So the verse describes what people do with a trust. It licenses nothing against any living person or community, and gives nobody a label for a neighbour.",
+            "bn": "শব্দ দুটি কেন তাঁর উপর পড়ে না, মাআরিফুল কুরআন তা বুঝিয়ে দেয়। আদম (আঃ) নবী, আল্লাহ তাঁকে হেফাজত করেছেন, আর যে ভার তিনি নিয়েছিলেন তা ঠিকমতোই বহন করেছেন। গোটা মানবজাতিও এখানে দোষী নয়। তাদের মধ্যে নবীরা আছেন, নেককাররা আছেন, আর ১৭:৭০ আয়াত মানুষকে সম্মানিত বলেছে। কথাটা সেই বহু মানুষের, যারা আমানতের হক আদায় করেনি। ইবন কাসীরও আল্লাহ যাদের সাহায্য করেন তাদের আলাদা রাখেন। আয়াতটি তাই জানায়, মানুষ আমানতের সঙ্গে কী করে। এতে জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি নেই, প্রতিবেশীর গায়ে লাগানোর তকমাও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carried Home Whole Tonight",
+          "bn": "আজ রাতে অক্ষত ফিরিয়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di describes the trust as carrying out the commands and keeping away from what is forbidden, in secret just as in public. That brings the verse down from the sky into a room with the door closed. It reaches conversation too. At-Tirmidhi (1959) records a general narration, not about this verse, and grades it hasan. Jabir bin Abdullah (RA) narrated that the Messenger of Allah ﷺ said: \"When a man narrates a narration, then he looks around, then it is a trust.\" A glance over the shoulder is enough.",
+            "bn": "সা'দীর ভাষায় আমানত হল আদেশ মানা আর হারাম থেকে দূরে থাকা, প্রকাশ্যে যেমন, গোপনেও তেমন। আয়াতটি তখন আসমান থেকে নেমে আসে দরজা বন্ধ করা এক ঘরে। মানুষের কথাবার্তাও এর বাইরে নয়। তিরমিযী (১৯৫৯) একটি সাধারণ হাদীস এনেছেন, যা এ আয়াত নিয়ে বলা নয়, আর একে হাসান বলেছেন। জাবির ইবন আবদুল্লাহ (রাঃ) বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: \"কেউ যখন কোনো কথা বলে, তারপর এদিক-ওদিক তাকায়, তখন তা আমানত।\" (আমাদের অনুবাদ) ঘাড় ফিরিয়ে একবার তাকানোই যথেষ্ট।"
+          },
+          {
+            "en": "How trust drains out of hearts is told in Hudhayfa's narration, quoted in the reflection on 33:73, and the hadith on authority given to the undeserving is in the reflection on 47:18. What is left here is smaller and nearer. Greater things than I were afraid of this. What is in my keeping today that only Allah could check? A prayer, a wage, a key, a secret. Let me choose one, ask His help with it, and deliver it whole.",
+            "bn": "আমানত কীভাবে অন্তর থেকে উঠে যায়, হুযাইফা (রাঃ)-এর সেই বর্ণনা আছে ৩৩:৭৩ আয়াতের আলোচনায়। অযোগ্যের হাতে দায়িত্ব তুলে দেওয়ার হাদীসটি আছে ৪৭:১৮ আয়াতের আলোচনায়। এখানে যা রইল, তা আরও ছোট, আরও কাছের। আমার চেয়ে বিশাল সব সৃষ্টি এর সামনে ভয় পেয়েছিল। আজ আমার কাছে এমন কী আছে, যার খোঁজ শুধু আল্লাহই নিতে পারেন? এক ওয়াক্ত নামাজ, কারও মজুরি, একটা চাবি, একটা গোপন কথা। এর একটা বেছে নিই, তাঁর কাছে সাহায্য চাই, তারপর পুরোটাই আদায় করে দিই।"
+          }
+        ]
+      }
+    ]
+  },
   "33:73": {
     "sections": [
       {
