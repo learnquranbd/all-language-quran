@@ -151,6 +151,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "114:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Second Name Arrives",
+          "bn": "এবার আসে দ্বিতীয় নাম"
+        },
+        "p": [
+          {
+            "en": "Malik an-nas: the King of mankind. The verse is two words in Arabic, and it is not a sentence of its own. It goes on describing Him whose refuge is asked for in 114:1, so the plea runs: say, I seek refuge in the Lord of mankind, the King of mankind. The reflection on 114:1 stays with the command, the verb of refuge and the first name, and leaves the second name to its own verse. Here the question is what the word King adds, once the word Lord has been said.",
+            "bn": "মালিকিন নাস: মানুষের অধিপতি। আরবিতে আয়াতটি মাত্র দুই শব্দের, আর এটি আলাদা কোনো বাক্যও নয়। ১১৪:১ আয়াতে যাঁর কাছে আশ্রয় চাওয়া হয়েছে, এখানে তাঁরই পরিচয় এগিয়ে চলে। পুরো আবেদনটা তাই দাঁড়ায় এমন: বলো, আমি আশ্রয় চাই মানুষের রবের কাছে, মানুষের অধিপতির কাছে। আদেশ, আশ্রয় চাওয়ার ক্রিয়া আর প্রথম নামটির কথা আছে ১১৪:১ আয়াতের আলোচনায়, দ্বিতীয় নামটি সেখানে তোলা ছিল এই আয়াতের জন্য। এখানে প্রশ্ন হলো, রব বলার পর অধিপতি শব্দটি নতুন কী যোগ করে।"
+          },
+          {
+            "en": "The commentaries read here are brief on these two words. Al-Baghawi only repeats them. Al-Qurtubi and Ma'arif al-Qur'an treat them together with 114:3, the God of mankind, and at-Tabari reads them together with 114:1. Yet these last three each give a reason for the word King, and the reasons are not the same. One looks at what the word Lord leaves open, one at the kings people have, and one at the people whom others venerate. None of them argues against another, and this article does not rank them.",
+            "bn": "এই দুই শব্দ নিয়ে এখানে পড়া তাফসীরগুলোর কথা অল্প। বাগাভী শুধু শব্দ দুটি আবার লেখেন। কুরতুবী আর মাআরিফুল কুরআন এগুলোর আলোচনা করে ১১৪:৩ আয়াতের সঙ্গে মিলিয়ে, যেখানে আছে মানুষের ইলাহ। তাবারী পড়েন ১১৪:১ আয়াতের সঙ্গে মিলিয়ে। তবু শেষের এই তিনজনের প্রত্যেকেই অধিপতি শব্দটির একটা কারণ দেন, আর কারণগুলো এক নয়। একজন দেখেন রব শব্দটি কোথায় ফাঁক রেখে যায়, একজন দেখেন মানুষের রাজাদের, আরেকজন দেখেন তাদের, যাদের অন্যরা বড় করে তোলে। কেউ কারও কথা কাটেন না, এই লেখাও কোনোটিকে আগে-পরে সাজায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Every Owner Rules",
+          "bn": "মালিক হলেই রাজা নয়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an begins from a gap in the first name. The word rabb, when it is attached to a particular thing, can be used of someone other than Allah. It gives two examples from ordinary Arabic: rabb ad-dar, the landlord, and rabb al-mal, the owner of wealth. A man can be called the rabb of a house or of his money in this sense, and the word then says that he owns it and no more. Heard alone, the first name could still be taken in that smaller meaning.",
+            "bn": "মাআরিফুল কুরআন শুরু করে প্রথম নামের একটা ফাঁক থেকে। রব শব্দটি যখন নির্দিষ্ট কোনো জিনিসের সঙ্গে জুড়ে বসে, তখন আল্লাহ ছাড়া অন্য কারও বেলায়ও তা বলা যায়। সাধারণ আরবি থেকে সে দুটি উদাহরণ দেয়: রাব্বুদ দার, মানে বাড়িওয়ালা, আর রাব্বুল মাল, মানে সম্পদের মালিক। এই অর্থে একজন মানুষকেও ঘরের বা টাকার রব বলা চলে। তখন শব্দটি শুধু মালিকানার কথাই জানায়, তার বেশি কিছু নয়। প্রথম নামটি একা শুনলে কেউ সেই ছোট অর্থেই থেমে যেতে পারত।"
+          },
+          {
+            "en": "Then comes the step this verse takes. Not every master or owner is a king, Ma'arif says, and that is why the name malik was added: to show that He is not only the Lord of mankind but also the King of mankind. The same reasoning carries on into 114:3, since not every king is worthy of worship. In this reading the three names climb. Each says something the one before it did not guarantee, and this verse is the middle step: more than owning, with one name still to come.",
+            "bn": "এরপর আসে এই আয়াতের ধাপ। মাআরিফ বলে, প্রত্যেক মনিব বা মালিক তো রাজা নন। মালিক, অর্থাৎ অধিপতি, নামটি যোগ হয়েছে সে কারণেই। এতে জানা গেল, তিনি শুধু মানুষের রব নন, মানুষের অধিপতিও। একই যুক্তি গড়িয়ে যায় ১১৪:৩ আয়াতে, কারণ প্রত্যেক রাজাও ইবাদতের যোগ্য নন। এভাবে পড়লে তিনটি নাম সিঁড়ির মতো উপরে ওঠে। আগের নামে যা নিশ্চিত হয়নি, পরের নাম তা বলে দেয়। এই আয়াত তার মাঝের ধাপ: শুধু মালিকানার চেয়ে বেশি, তবে আরও একটি নাম আসা বাকি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kings Are People Too",
+          "bn": "রাজারাও তো মানুষই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives another reason, and it takes him a single clause. Allah said the King of mankind, he writes, because among people there are kings, and so He mentions that He is their King. Whether the word their points to those kings or to people at large, the kings are inside it. People look up at a throne and think that matters end there. The verse counts the one on the throne among an-nas, people, with a King over him like everyone else.",
+            "bn": "কুরতুবী আরেকটি কারণ দেন, আর তাতে তাঁর লাগে মাত্র একটি বাক্যাংশ। তিনি লেখেন, আল্লাহ মানুষের অধিপতি বলেছেন, কারণ মানুষের মধ্যে রাজা-বাদশাহ আছে। তাই তিনি জানিয়ে দেন, তিনি তাদের অধিপতি। 'তাদের' বলতে ওই রাজাদেরই বোঝানো হোক বা সব মানুষকে, রাজারা এর ভেতরেই পড়েন। মানুষ সিংহাসনের দিকে তাকিয়ে ভাবে, সব কিছুর শেষ কথা বুঝি ওখানেই। আয়াতটি সিংহাসনে বসা লোকটিকেও গোনে আন-নাস, অর্থাৎ মানুষের দলে। আর সবার মতো তার উপরেও একজন অধিপতি আছেন।"
+          },
+          {
+            "en": "He explains the next name in the same shape: among people are those who worship other than Him, so He mentions that He is their God. Then he draws the conclusion, and it is about where to run. Allah is the One in whom refuge must be sought and to whom one must turn, he says, and not kings and the great. The sentence does not claim that kings have no power. It says to whom the plea of this surah is addressed, so that the one asking does not stop at a lesser door.",
+            "bn": "পরের নামটিও তিনি একই ছাঁচে বোঝান: মানুষের মধ্যে এমন লোক আছে, যারা আল্লাহ ছাড়া অন্যের ইবাদত করে, তাই তিনি জানিয়ে দেন তিনিই তাদের ইলাহ। তারপর আসে তাঁর সিদ্ধান্ত, আর সেটা হলো ছুটে যাব কোথায়, তা নিয়ে। তিনি বলেন, আশ্রয় চাইতে হবে আল্লাহর কাছেই, ফিরতে হবে তাঁরই দিকে, রাজা-বাদশাহ আর বড় মানুষদের দিকে নয়। রাজাদের কোনো ক্ষমতা নেই, এমন দাবি এ বাক্যে নেই। এই সূরার আবেদন কার কাছে যাচ্ছে, বাক্যটি শুধু সেটাই বলে, যাতে প্রার্থী ছোট কোনো দরজায় এসে থেমে না যায়।"
+          },
+          {
+            "en": "At-Tabari's reason is told in the reflection on 114:1, because he reads the two verses as a single sentence. Only the difference between the two men matters here. Al-Qurtubi's clause begins from kings, while at-Tabari's is about anyone whom others venerate, crowned or not. So on at-Tabari's reading the name King speaks to admiration as well as to rule. Al-Qurtubi's own closing words, kings and the great, leave room for both.",
+            "bn": "তাবারীর দেওয়া কারণটি আছে ১১৪:১ আয়াতের আলোচনায়, কারণ তিনি দুই আয়াতকে এক বাক্যে পড়েন। এখানে শুধু দুজনের পার্থক্যটুকু দরকার। কুরতুবীর কথা শুরু হয় রাজাদের দিয়ে। তাবারীর কথা এমন যে কাউকে নিয়ে, যাকে অন্যরা বড় করে তোলে, মাথায় মুকুট থাকুক বা না থাকুক। তাবারীর পাঠে অধিপতি নামটি তাই শুধু শাসনের নয়, ভক্তির প্রসঙ্গেও কথা বলে। কুরতুবীর শেষ কথা, রাজা-বাদশাহ আর বড় মানুষ, দুটোকেই জায়গা দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Directing All, Needing None",
+          "bn": "সব চালান, কারও মুখাপেক্ষী নন"
+        },
+        "p": [
+          {
+            "en": "Al-Muyassar explains the verse in a single line: the King of mankind, who directs all their affairs and has no need of them. The first half says that this is no empty title, for every affair of theirs is under His direction. The second half sets Him apart from any king people have known. An earthly king needs subjects, to pay, to serve and to obey him; take the people away and the crown means nothing. The kingship named in this verse does not lean on the people it covers.",
+            "bn": "মুয়াসসার আয়াতটি বোঝায় এক লাইনে: মানুষের অধিপতি, যিনি তাদের সব ব্যাপার পরিচালনা করেন, আর তাদের কাছে যাঁর কোনো প্রয়োজন নেই। প্রথম অংশ জানায়, এ কোনো ফাঁকা উপাধি নয়, মানুষের প্রতিটি ব্যাপার তাঁরই পরিচালনায়। দ্বিতীয় অংশ তাঁকে আলাদা করে দেয় মানুষের চেনা সব রাজা থেকে। দুনিয়ার রাজার প্রজা লাগে। প্রজা কর দেয়, সেবা করে, হুকুম মানে। প্রজা না থাকলে মুকুটের কোনো মানে থাকে না। এই আয়াতে যে রাজত্বের কথা, তা প্রজার উপর ভর দিয়ে দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "Ibn Kathir and as-Sa'di speak of this kingship together with the lordship of the first name, and what they say is in the reflection on 114:1. One detail belongs here. Listing the surah's three names, as-Sa'di words the second as malikihim with a long first vowel, their owner, where the verse has malik, king. He does not explain the choice, and a little later he pairs lordship with mulk, dominion. In his sentences owning and ruling stand close together. Ma'arif al-Qur'an, as seen above, keeps them apart, because an owner may be no king.",
+            "bn": "ইবন কাসীর আর সা'দী এই রাজত্বের কথা বলেন প্রথম নামের রুবূবিয়্যাতের সঙ্গে মিলিয়ে, আর তাঁদের সেই কথা আছে ১১৪:১ আয়াতের আলোচনায়। একটা খুঁটিনাটি শুধু এখানকার। সূরার তিনটি নাম গোনার সময় দ্বিতীয়টিকে সা'দী লেখেন প্রথম স্বর টেনে, মা-লিকিহিম, অর্থাৎ তাদের মালিক। আয়াতে আছে মালিক, স্বর না টেনে, অর্থাৎ রাজা। কেন এমন লিখলেন, তা তিনি বলেন না। একটু পরে তিনি রুবূবিয়্যাতের পাশে রাখেন মুলক, মানে রাজত্ব। তাঁর বাক্যে মালিকানা আর রাজত্ব তাই কাছাকাছি দাঁড়ায়। মাআরিফুল কুরআন, যেমন উপরে দেখা গেল, দুটোকে আলাদা রাখে, কারণ মালিক হলেই কেউ রাজা হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Run to a King?",
+          "bn": "রাজার কাছে আশ্রয় কেন?"
+        },
+        "p": [
+          {
+            "en": "A king can sound like someone to fear more than someone to run to. Ma'arif al-Qur'an hears the word differently. The wisdom in joining the three attributes, it says, is that each of them is a reason for protection. A master has servants and takes care of them. A king has subjects and looks after them. That the God who is worshipped protects His worshipper is more obvious still. On this reading the second name is there for the sake of the person asking. It tells him that he lives in a realm whose King looks after those within it.",
+            "bn": "রাজা শব্দটা শুনলে আশ্রয়ের চেয়ে ভয়ের কথাই আগে মনে আসতে পারে। মাআরিফুল কুরআন শব্দটিকে শোনে অন্যভাবে। তার মতে তিনটি গুণ একসঙ্গে আনার হিকমত হলো, প্রতিটি গুণই সুরক্ষা দেওয়ার কারণ। মনিবের চাকর থাকে, তিনি তাদের দেখভাল করেন। রাজার প্রজা থাকে, তিনি তাদের খোঁজ রাখেন। আর যাঁর ইবাদত করা হয়, তিনি যে নিজের বান্দাকে রক্ষা করবেন, সে তো আরও স্পষ্ট। এভাবে পড়লে দ্বিতীয় নামটি এসেছে প্রার্থীর জন্যই। নামটি তাকে জানায়, সে এমন এক রাজ্যে আছে, যার অধিপতি নিজের প্রজাদের খেয়াল রাখেন।"
+          },
+          {
+            "en": "Ma'arif adds that only Allah has all three attributes at once. A person may own without ruling, and may rule without being worthy of worship. So seeking protection by calling on these attributes is, it says, the greatest protection, and such a call is readily accepted. It cites no narration for that remark here, so it is passed on as the commentator's view and not as a promise from a hadith. Even so, it shows what saying the verse amounts to. The one who recites it is also giving the reason he hopes to be heard.",
+            "bn": "মাআরিফ আরও বলে, তিনটি গুণ একসঙ্গে আছে শুধু আল্লাহরই। মানুষ মালিক হয়েও রাজা না হতে পারে, রাজা হয়েও ইবাদতের যোগ্য হয় না। তাই এই গুণগুলো ধরে ডেকে আশ্রয় চাওয়াই তার মতে সবচেয়ে বড় সুরক্ষা, আর এমন ডাক সহজেই কবুল হয়। এ কথার পক্ষে সে এখানে কোনো হাদীস আনে না। কথাটি তাই তাফসীরকারের মত হিসেবেই তুলে দেওয়া হলো, হাদীসের ওয়াদা হিসেবে নয়। তবু আয়াতটি মুখে আনার মানে কী, তা এতে বোঝা যায়। যে পড়ছে, সে কেন সাড়া পাওয়ার আশা রাখে, সেই কারণটাও একই সঙ্গে বলে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Not Just Their King?",
+          "bn": "'তাদের অধিপতি' বললেই তো হতো"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an stops at something easily missed. People have just been named in 114:1, so this verse could have used a pronoun: malikihim, their King. Instead the word an-nas is said again, and once more in 114:3. Its explanation is that this is an occasion of supplication and praise, and repetition here is deliberate: it adds force and clarity, and gives the lines their rhyme and rhythm. A person pleading does not hurry to shorten his words. Each time, those in need are named beside Him who is asked.",
+            "bn": "সহজে চোখ এড়িয়ে যায় এমন এক জায়গায় মাআরিফুল কুরআন থামে। ১১৪:১ আয়াতে মানুষের নাম এইমাত্র এসেছে। এখানে তাই সর্বনাম দিয়েই বলা যেত: মালিকিহিম, তাদের অধিপতি। তা না করে আন-নাস শব্দটি আবার এল, ১১৪:৩ আয়াতে এল আরও একবার। তার ব্যাখ্যা হলো, এ দোয়া আর প্রশংসার জায়গা, এখানে পুনরাবৃত্তি ইচ্ছা করেই। এতে কথায় জোর আসে, স্পষ্টতা আসে, আর লাইনগুলো পায় মিল ও ছন্দ। যে মিনতি করছে, সে কথা ছোট করার তাড়ায় থাকে না। প্রতিবার তাই অভাবী মানুষের নাম আসে তাঁর নামের পাশে, যাঁর কাছে চাওয়া হচ্ছে।"
+          },
+          {
+            "en": "Ma'arif then records another explanation, from some scholars it does not name. Nas comes five times in the surah, and they take each as pointing to a different group. Beside Lord it points to children, who need nurturing most. Here, beside King, it points to the young, since kingship has a political sense that suits them. Beside God it points to the old, who turn from the world to Allah alone. The fourth is the righteous, whom the whisperer works against, and the fifth is those who make mischief, from whom protection is sought.",
+            "bn": "এরপর মাআরিফ আরেকটি ব্যাখ্যা তুলে আনে কিছু আলেমের কাছ থেকে, যাঁদের নাম সে বলে না। সূরায় নাস শব্দটি এসেছে পাঁচবার, আর তাঁরা প্রতিবারে আলাদা এক দলকে দেখেন। রব নামের পাশে নাস মানে শিশু, লালনপালন যাদের সবচেয়ে বেশি দরকার। এখানে অধিপতি নামের পাশে নাস মানে তরুণ, কারণ রাজত্বের ভেতরে যে রাজনৈতিক সুর আছে, তা তাদের সঙ্গে মানায়। ইলাহ নামের পাশে নাস মানে বৃদ্ধ, যারা দুনিয়া ছেড়ে শুধু আল্লাহর দিকে ফেরে। চতুর্থটি নেককার বান্দা, কুমন্ত্রণাদাতা যাদের পেছনে লাগে। পঞ্চমটি অনিষ্টকারী, যাদের থেকে আশ্রয় চাওয়া হয়।"
+          },
+          {
+            "en": "The count itself can be checked: an-nas closes 114:1, 114:2, 114:3, 114:5 and 114:6. The division into groups is another matter. Ma'arif passes it on as what some scholars say, after giving its own explanation first, and none of the other commentaries read here brings it up on this verse. It can be kept as a reflection without being made the meaning of the word. At-Tabari and Ibn Kathir read this kingship as covering all creation, so no age of life falls outside it.",
+            "bn": "গোনাটা নিজেই মিলিয়ে দেখা যায়: ১১৪:১, ১১৪:২, ১১৪:৩, ১১৪:৫ আর ১১৪:৬ আয়াত শেষ হয় আন-নাস দিয়ে। দলে দলে ভাগ করার ব্যাপারটা আলাদা। মাআরিফ আগে নিজের ব্যাখ্যা দেয়, তারপর এটি তুলে দেয় কিছু আলেমের কথা হিসেবে। এখানে পড়া অন্য কোনো তাফসীর এই আয়াতে কথাটি তোলে না। ভাবনার খোরাক হিসেবে একে রাখা যায়, শব্দটির অর্থ বানিয়ে ফেলার দরকার নেই। তাবারী আর ইবন কাসীরের পাঠে এই রাজত্ব গোটা সৃষ্টি জুড়ে, তাই জীবনের কোনো বয়সই এর বাইরে পড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Kings Cannot Answer",
+          "bn": "যে প্রশ্নে রাজারা নিরুত্তর"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here brings a narration on the word King in this verse, so none is quoted. The Qur'an itself, though, lets us hear a human king speak of his kingdom. In 43:51 Pharaoh asks his people whether the kingdom of Egypt is not his, and the reflection on that verse follows his speech. Setting him beside this verse is this article's own comparison. He too was one of an-nas, people, and the King named here was his King as well.",
+            "bn": "এই আয়াতের অধিপতি শব্দ নিয়ে এখানে পড়া কোনো তাফসীর হাদীস আনে না, তাই এখানেও কোনো হাদীস উদ্ধৃত হলো না। তবে নিজের রাজত্ব নিয়ে এক মানুষ-রাজার কথা কুরআন নিজেই আমাদের শোনায়। ৪৩:৫১ আয়াতে ফিরআউন তার জাতিকে জিজ্ঞেস করে, মিসরের রাজত্ব কি তার নয়? সে ভাষণের কথা আছে ওই আয়াতের আলোচনায়। এই আয়াতের পাশে তাকে রাখা এই লেখার নিজের তুলনা। সে-ও ছিল আন-নাস, অর্থাৎ মানুষেরই একজন, আর এখানে যে অধিপতির নাম এসেছে, তিনি তারও অধিপতি।"
+          },
+          {
+            "en": "In 40:16 comes a question no king can answer with his own name. On the Day people come forth, with nothing about them hidden from Allah, it is asked to whom the kingdom belongs today, and the answer is: to Allah, the One, the Prevailing. Whoever recites this verse names that King today, while there is still time to ask Him for shelter. For al-Malik as a name of Allah, see 62:1; for the hadith that asks where the kings of the earth are, see 39:67.",
+            "bn": "৪০:১৬ আয়াতে আসে এমন এক প্রশ্ন, যার জবাবে কোনো রাজা নিজের নাম বলতে পারবে না। যেদিন মানুষ বেরিয়ে আসবে, তাদের কিছুই আল্লাহর কাছে গোপন থাকবে না, সেদিন প্রশ্ন হবে: আজ রাজত্ব কার? জবাব: আল্লাহর, যিনি একমাত্র, যিনি মহাপরাক্রমশালী। যে এই আয়াত পড়ে, সে সেই অধিপতির নাম নেয় আজই, যখন তাঁর কাছে আশ্রয় চাওয়ার সময় আছে। আল্লাহর নাম হিসেবে আল-মালিক নিয়ে দেখুন ৬২:১। পৃথিবীর রাজারা কোথায়, এই প্রশ্নের হাদীসটি আছে ৩৯:৬৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One King Over Us Both",
+          "bn": "আমাদের দুজনেরই এক অধিপতি"
+        },
+        "p": [
+          {
+            "en": "One thing needs saying plainly. When al-Qurtubi mentions kings and at-Tabari mentions people who are venerated, neither names anyone here, and the verse passes no verdict on any of them. It describes Allah's kingship and teaches a request. It licenses nothing against any living person or community, whether they govern or are governed. Al-Qurtubi's point is where refuge is to be sought, and nothing in these commentaries turns it into contempt for those who hold office.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। কুরতুবী রাজাদের কথা বলেন, তাবারী বলেন মানুষের চোখে বড়দের কথা, কিন্তু এখানে কেউই কারও নাম নেন না। আয়াতটিও তাদের কারও ব্যাপারে রায় দেয় না। আয়াতটি আল্লাহর রাজত্বের কথা জানায় আর একটি আবেদন শেখায়। কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই, তারা শাসক হোক বা শাসিত। কুরতুবীর কথাটা হলো আশ্রয় কোথায় চাইতে হবে, তা নিয়ে। দায়িত্বে থাকা মানুষদের তুচ্ছ করার কোনো কথা এই তাফসীরগুলোতে নেই।"
+          },
+          {
+            "en": "What the verse changes is the size of things. Someone may hold my job, my papers or my good name in his hands, and I may lie awake over what he will decide. The verse puts him and me into one word, an-nas, and sets one King over us both. The evil the surah flees has not been named yet; that comes in 114:4. Before naming it, the plea reminds me where I stand: in the kingdom of One who needs nothing from me and directs every affair that frightens me.",
+            "bn": "আয়াতটি বদলে দেয় জিনিসের মাপ। আমার চাকরি, আমার কাগজপত্র বা আমার সুনাম হয়তো কারও হাতে। সে কী সিদ্ধান্ত নেবে, সেই চিন্তায় হয়তো আমার রাতের ঘুম নেই। আয়াতটি তাকে আর আমাকে একই শব্দের ভেতরে রাখে, আন-নাস, আর দুজনের উপরে রাখে একজনই অধিপতি। সূরা যে অনিষ্ট থেকে পালাচ্ছে, তার নাম এখনো আসেনি, আসবে ১১৪:৪ আয়াতে। সে নাম আসার আগেই আবেদনটি মনে করিয়ে দেয় আমি কোথায় দাঁড়িয়ে আছি। আমি আছি তাঁর রাজত্বে, আমার কাছে যাঁর কোনো প্রয়োজন নেই, আর যেসব ব্যাপার আমাকে ভয় দেখায়, সবই যাঁর পরিচালনায়।"
+          }
+        ]
+      }
+    ]
+  },
   "114:4": {
     "sections": [
       {

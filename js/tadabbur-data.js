@@ -68285,6 +68285,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Paradise is called both a reward and a gift. Do good with care because it is counted, and ask for the Garden with humility because it is given.",
     "lessonBn": "জান্নাতকে বলা হয়েছে প্রতিদান, আবার দানও। আমল গোনা হয়, তাই যত্ন করে নেক কাজ করুন। জান্নাত দেওয়া হয়, তাই বিনয়ের সঙ্গে তা চেয়ে নিন।"
+  },
+  "114:2": {
+    "reflectionEn": "The second name in this surah is two words long: the King of mankind. The first name said that He owns us and tends us. This one says that He rules. Every king people have known was one of the people, born among them, needing them, ruled by a power he did not see. This King needs nothing from anyone, and every affair of ours is in His hands. That matters when I am afraid of someone who can decide things about my life. He and I are both inside the word mankind, and the same King is over us both. Do I live as though that were true? Or do I lower my voice before people and forget to raise my hands to the One who rules them?",
+    "reflectionBn": "এই সূরার দ্বিতীয় নামটি মাত্র দুই শব্দের: মানুষের অধিপতি। প্রথম নাম জানিয়েছিল, তিনি আমাদের মালিক, আমাদের লালন করেন। এই নাম জানায়, রাজত্বও তাঁরই। মানুষ যত রাজা দেখেছে, সবাই ছিল মানুষেরই একজন। মানুষের ঘরে জন্ম, মানুষের উপরেই নির্ভর, আর নিজেও এমন এক ক্ষমতার অধীন, যা সে চোখে দেখেনি। এই অধিপতির কারও কাছে কোনো প্রয়োজন নেই, অথচ আমাদের প্রতিটি ব্যাপার তাঁর হাতে। আমার জীবনের সিদ্ধান্ত যার হাতে, তাকে যখন ভয় পাই, তখন কথাটা খুব কাজে লাগে। সে আর আমি দুজনেই মানুষ শব্দটির ভেতরে, দুজনের উপরে একই অধিপতি। আমি কি সেভাবে চলি? নাকি মানুষের সামনে গলা নামাই, আর যিনি তাদেরও অধিপতি, তাঁর কাছে হাত তুলতে ভুলে যাই?",
+    "pointsEn": [
+      "Whose decision about my life am I most afraid of right now, and have I spoken to that person's King about it?",
+      "Is there someone I admire so much that I have stopped noticing they are under Allah's power just as I am?",
+      "When I need shelter, which human door do I knock on first, and what does that order say about me?",
+      "Where do I have a little authority over others, and do I use it as someone who also has a King above him?",
+      "What would I say differently in my next prayer if I believed the King of mankind looks after those in His realm?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে আমার জীবন নিয়ে কার সিদ্ধান্তকে আমি সবচেয়ে বেশি ভয় পাচ্ছি? সেই মানুষটির অধিপতিকে কি কথাটা জানিয়েছি?",
+      "কাউকে কি এতটাই বড় করে দেখি যে সে-ও আমার মতোই আল্লাহর ক্ষমতার অধীন, সেটা আর খেয়ালই করি না?",
+      "আশ্রয় দরকার হলে আমি মানুষের কোন দরজায় আগে কড়া নাড়ি? সেই ক্রম আমার সম্পর্কে কী বলে?",
+      "কোথায় অন্যদের উপর আমার সামান্য কর্তৃত্ব আছে? সেটা কি আমি এমনভাবে খাটাই, যেন আমার উপরেও একজন অধিপতি আছেন?",
+      "মানুষের অধিপতি নিজের রাজ্যের মানুষদের খেয়াল রাখেন, এ কথা মন থেকে বিশ্বাস করলে পরের দোয়ায় আমি কী অন্যভাবে বলতাম?"
+    ],
+    "lessonEn": "Whoever holds power over you is one of mankind, and mankind has one King. Take your fear to Him first; He needs nothing and directs everything.",
+    "lessonBn": "আপনার উপর যার ক্ষমতা চলে, সে-ও মানুষেরই একজন, আর মানুষের অধিপতি একজনই। ভয়ের কথাটা আগে তাঁকেই বলুন। তাঁর কোনো কিছুর প্রয়োজন নেই, সব কিছু তাঁরই পরিচালনায়।"
   }
 };
 
