@@ -70043,6 +70043,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask Allah to accept your good work while your hands are still in it; the size of a deed never makes the asking unnecessary.",
     "lessonBn": "ভালো কাজে হাত থাকতে থাকতেই আল্লাহর কাছে তা কবুলের দু'আ করুন। কাজ যত বড়ই হোক, চাওয়ার দরকার ফুরায় না।"
+  },
+  "7:204": {
+    "reflectionEn": "The verse before this one called the Qur'an a mercy. This one says how to stand where that mercy falls: listen, and be silent. They are two acts. The tongue can be still while the mind is planning tomorrow, and the ear can catch every sound while nothing reaches the heart. Silence clears the room; listening opens the door. The promise is gentle: so that you may be shown mercy. It does not ask for a beautiful voice or years of study. It asks for a few minutes in which I stop talking, stop scrolling, stop rehearsing my reply, and let Allah's words be the only ones being spoken. When did I last hear a passage through to its end, and what did it say to me?",
+    "reflectionBn": "আগের আয়াতে কুরআনকে বলা হয়েছে রহমত। সেই রহমত যেখানে নামে, সেখানে দাঁড়াতে হয় কীভাবে, এ আয়াত তা শেখায়: মন দিয়ে শোনো, আর চুপ থাকো। কাজ দুটি আলাদা। মুখ বন্ধ, অথচ মন কাল সকালের হিসাব কষছে, এমন হতে পারে। কানে প্রতিটি শব্দ আসছে, অথচ অন্তরে কিছুই পৌঁছাচ্ছে না, এমনও হয়। চুপ থাকা ঘরটা খালি করে, আর মন দিয়ে শোনা দরজাটা খুলে দেয়। ওয়াদাটা বড় কোমল: যাতে তোমাদের উপর রহম করা হয়। এর জন্য সুন্দর কণ্ঠ লাগে না, বছরের পর বছর পড়াশোনাও লাগে না। লাগে কয়েকটা মিনিট, যখন আমি কথা থামাই, ফোন ঘাঁটা থামাই, মনে মনে জবাব সাজানো থামাই, আর শুধু আল্লাহর কথাটুকু চলতে দিই। শেষ কবে একটা অংশ শেষ পর্যন্ত শুনেছি? সেটি আমাকে কী বলেছিল?",
+    "pointsEn": [
+      "When the imam recites aloud, how much of what he read could I name after the prayer?",
+      "Which is harder for me, quieting my tongue or quieting my thoughts, and what usually fills the gap?",
+      "Do I play the Qur'an as background sound at times when I could have sat and heard it?",
+      "Has my own recitation, or my phone, ever disturbed someone who was resting, working or praying?",
+      "What mercy do I need most today, and have I given the Qur'an a quiet chance to bring it?"
+    ],
+    "pointsBn": [
+      "ইমাম যখন আওয়াজ করে পড়েন, নামাজ শেষে তার কতটুকু আমি বলতে পারব?",
+      "আমার জন্য কোনটা বেশি কঠিন, মুখ চুপ রাখা নাকি ভাবনা চুপ রাখা? ফাঁকটা সাধারণত কী দিয়ে ভরে যায়?",
+      "যে সময়টা বসে শুনতে পারতাম, তখনও কি আমি কুরআন চালিয়ে রাখি শুধু পেছনের আওয়াজ হিসেবে?",
+      "আমার তিলাওয়াত বা আমার ফোন কি কখনো এমন কাউকে কষ্ট দিয়েছে, যে বিশ্রাম নিচ্ছিল, কাজ করছিল বা নামাজ পড়ছিল?",
+      "আজ কোন রহমতটা আমার সবচেয়ে দরকার? কুরআনকে কি চুপচাপ একটু সুযোগ দিয়েছি তা বয়ে আনার?"
+    ],
+    "lessonEn": "When the Qur'an is recited, quiet your tongue and bring your heart to it; the verse ties the hope of Allah's mercy to that listening.",
+    "lessonBn": "কুরআন তিলাওয়াত হলে মুখ চুপ রাখুন, অন্তরটাকেও হাজির করুন। এ আয়াত আল্লাহর রহমতের আশা জুড়ে দিয়েছে এই শোনার সঙ্গেই।"
   }
 };
 

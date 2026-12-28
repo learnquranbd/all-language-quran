@@ -19999,6 +19999,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:204": {
+    "sections": [
+      {
+        "h": {
+          "en": "How to Receive a Mercy",
+          "bn": "রহমত নেওয়ার আদব"
+        },
+        "p": [
+          {
+            "en": "Wa idha quri'a-l-Qur'anu fa-stami'u lahu wa ansitu la'allakum turhamun: and when the Qur'an is recited, listen to it and be silent, so that you may be shown mercy. The verse just before, 7:203, closed by calling the Qur'an insight, guidance and mercy for a people who believe. These eight Arabic words say what to do while that mercy is being read aloud. Ma'arif al-Qur'an makes the link openly: the Qur'an has come as a mercy for believers, but benefiting from it has conditions and manners, and this verse gives them as a general address.",
+            "bn": "ওয়া ইযা কুরিআল কুরআনু ফাসতামিঊ লাহূ ওয়া আনসিতূ লাআল্লাকুম তুরহামূন: আর যখন কুরআন পড়া হয়, তা মন দিয়ে শোনো এবং চুপ থাকো, যাতে তোমাদের উপর রহম করা হয়। ঠিক আগের আয়াত ৭:২০৩ শেষ হয়েছে কুরআনকে মুমিনদের জন্য অন্তর্দৃষ্টি, হিদায়াত ও রহমত বলে। সেই রহমত যখন পড়ে শোনানো হচ্ছে, তখন কী করতে হবে, আটটি আরবি শব্দে তা বলে দেওয়া হলো। মাআরিফুল কুরআন যোগসূত্রটা খোলাখুলি দেখায়: কুরআন মুমিনদের জন্য রহমত হয়ে এসেছে, তবে তা থেকে উপকার পাওয়ার কিছু শর্ত ও আদব আছে, আর এ আয়াত সবার উদ্দেশে সেগুলো জানিয়ে দেয়।"
+          },
+          {
+            "en": "Who is being addressed? At-Tabari says Allah is speaking to those who believe in Him and affirm His Book, the people for whom the Qur'an is guidance and mercy. The Muyassar words it more widely: listen to it, O people. Ibn Kathir gives the reason for the order. Silence at its recitation is honour and reverence for it, unlike the way of the disbelievers of Quraysh in 41:26, who told each other not to listen. Al-Qurtubi quotes a writer who sets that verse beside this one, together with 46:29, where a band of jinn come to listen. Each has its own reflection.",
+            "bn": "কথাটা বলা হচ্ছে কাদের? তাবারী বলেন, যারা আল্লাহর উপর ঈমান এনেছে, তাঁর কিতাবকে সত্য বলে মেনেছে, কুরআন যাদের জন্য হিদায়াত ও রহমত, আল্লাহ তাদেরই বলছেন। মুয়াসসারের কথা আরও ব্যাপক: হে মানুষ, তা মন দিয়ে শোনো। হুকুমের কারণটা দেন ইবন কাসীর। তিলাওয়াতের সময় চুপ থাকা মানে কুরআনকে সম্মান ও মর্যাদা দেওয়া। ৪১:২৬ আয়াতে কুরাইশের কাফিররা এর উল্টোটা করেছিল, একে অন্যকে বলেছিল না শুনতে। কুরতুবী এক লেখকের কথা আনেন, যিনি সেই আয়াতকে এ আয়াতের পাশে রাখেন, সঙ্গে রাখেন ৪৬:২৯, যেখানে জিনদের একটি দল শুনতে আসে। দুটিরই আলাদা আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Ear and the Tongue",
+          "bn": "কানের কাজ, মুখের কাজ"
+        },
+        "p": [
+          {
+            "en": "The verse gives two commands, and as-Sa'di explains the difference between them. Insat, he says, is outward: leaving off talk, and leaving off being busy with whatever distracts from hearing. Istima' goes further in. It is to lend the ear, make the heart present and ponder what is being heard. A person can manage the first without the second, sitting in a silent room with a mind somewhere else. As-Sa'di praises whoever keeps to both, and he says the verse makes mercy follow from the two together.",
+            "bn": "আয়াতে হুকুম দুটি, আর দুটির তফাত বুঝিয়ে দেন সা'দী। তিনি বলেন, ইনসাত বাইরের ব্যাপার: কথা বন্ধ করা, আর যে ব্যস্ততা শোনা থেকে সরিয়ে দেয় তা ছেড়ে দেওয়া। ইসতিমা আরও ভেতরের ব্যাপার। তাতে কান পাততে হয়, অন্তরকে হাজির রাখতে হয়, যা শোনা হচ্ছে তা নিয়ে ভাবতে হয়। দ্বিতীয়টি ছাড়াও প্রথমটি হতে পারে: ঘর নীরব, অথচ মন অন্য কোথাও। সা'দী প্রশংসা করেন তার, যে দুটিই ধরে রাখে। তিনি বলেন, আয়াতে রহমত আসে এই দুটির পিছু পিছু।"
+          },
+          {
+            "en": "Al-Qurtubi draws the two closer. Insat, he says, is silence for the sake of listening, giving ear and being attentive. At-Tabari gives each verb its purpose. Listen means: lend it your hearing, so that you understand its verses and take a lesson from its admonitions. Be silent means: so that you grasp it and ponder it, and do not talk idly over it and so fail to grasp it. In his explanation neither the listening nor the silence is an end in itself. Both of them lead to understanding.",
+            "bn": "কুরতুবী দুটিকে আরও কাছাকাছি আনেন। তাঁর কথায় ইনসাত হলো শোনার জন্য, কান পাতার জন্য, খেয়াল রাখার জন্য চুপ থাকা। তাবারী দুটি ক্রিয়ারই উদ্দেশ্য বলে দেন। শোনো মানে: তার দিকে কান দাও, যাতে তার আয়াতগুলো বুঝতে পারো আর তার উপদেশ থেকে শিক্ষা নিতে পারো। চুপ থাকো মানে: যাতে তা মাথায় নিতে পারো ও তা নিয়ে ভাবতে পারো, তার উপর বাজে কথা বলে না বোঝার অবস্থায় না পড়ো। তাঁর ব্যাখ্যায় শোনা বা চুপ থাকা কোনোটিই শেষ কথা নয়। দুটিই নিয়ে যায় বোঝার দিকে।"
+          },
+          {
+            "en": "Al-Qurtubi also passes on a wider sense from az-Zajjaj, as something the words may mean: act by what is in it and do not go beyond it. Ma'arif al-Qur'an says in the same spirit that lending an ear includes obeying the Qur'an and making the effort to act on it. The reflection on 20:13 follows that thread from hearing to keeping to doing, and the one on 75:18 shows the Prophet ﷺ himself listening while Jibril (AS) recited to him.",
+            "bn": "কুরতুবী যাজ্জাজ থেকে আরও ব্যাপক একটি অর্থ আনেন, শব্দগুলোর সম্ভাব্য মানে হিসেবে: এতে যা আছে তার উপর আমল করো, তার সীমা পেরিয়ো না। একই সুরে মাআরিফুল কুরআন বলে, কান দেওয়ার মধ্যে কুরআন মেনে চলা আর সে অনুযায়ী কাজ করার চেষ্টাও পড়ে। শোনা থেকে মনে রাখা, মনে রাখা থেকে কাজে নামানো, এ সূত্র ধরে এগোয় ২০:১৩ আয়াতের আলোচনা। আর ৭৫:১৮ আয়াতের আলোচনায় দেখা যায়, জিবরীল (আঃ) পড়ছেন আর নবী ﷺ নিজে মন দিয়ে শুনছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Greetings Exchanged Mid-Prayer",
+          "bn": "নামাজের মাঝে সালাম বিনিময়"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi says plainly that they differed over the occasion of this verse, and the reports are several. Abu Hurayra (RA): people used to speak during the prayer, and then they were commanded to be silent. Ibn Mas'ud (RA): we used to greet each other in the prayer, peace be upon so-and-so, until the Qur'an brought this. Qatada: a man would arrive while they were praying and ask them how much they had prayed and how much was left, and so Allah sent it down.",
+            "bn": "বাগাভী সোজাসুজি বলেন, এ আয়াত নাযিলের উপলক্ষ নিয়ে তাঁদের মতভেদ আছে। বর্ণনাও কয়েকটি। আবু হুরায়রা (রাঃ) বলেন, লোকে নামাজের মধ্যে কথা বলত, পরে তাদের চুপ থাকতে বলা হলো। ইবন মাসঊদ (রাঃ) বলেন, আমরা নামাজের মধ্যে একে অন্যকে সালাম দিতাম, অমুকের উপর সালাম, শেষে কুরআন এ কথা নিয়ে এল। কাতাদা বলেন, তারা নামাজে থাকতেই কেউ এসে জিজ্ঞেস করত, কতটুকু পড়লে, কতটুকু বাকি? তখন আল্লাহ এটি নাযিল করলেন।"
+          },
+          {
+            "en": "Other reports speak of voices joining the recitation. Az-Zuhri says the verse came down about a young man of the Ansar who would recite whatever the Prophet ﷺ recited. Muhammad ibn Ka'b al-Qurazi, in al-Qurtubi, says that those behind the Prophet ﷺ used to repeat his words after him, until he finished al-Fatiha and the surah. Sa'id ibn al-Musayyab looks outward instead: in Makkah the idolaters would come while he prayed and tell each other not to listen, and this was sent down in answer to them.",
+            "bn": "অন্য কিছু বর্ণনায় আছে তিলাওয়াতের সঙ্গে গলা মেলানোর কথা। যুহরী বলেন, আয়াতটি নাযিল হয় এক আনসারি তরুণকে নিয়ে, নবী ﷺ যা পড়তেন সে-ও তা-ই পড়ত। কুরতুবীর তাফসীরে মুহাম্মাদ ইবন কাব আল-কুরাযী বলেন, নবী ﷺ-এর পেছনের লোকেরা তাঁর কথাগুলো তাঁর পরপর বলে যেত, ফাতিহা আর সূরা শেষ হওয়া পর্যন্ত। সাঈদ ইবনুল মুসাইয়াবের দৃষ্টি বাইরের দিকে: মক্কায় তিনি নামাজ পড়ার সময় মুশরিকরা এসে একে অন্যকে বলত না শুনতে, তাদের জবাবেই এটি নাযিল হয়।"
+          },
+          {
+            "en": "The commentaries read here set these accounts down without grading them, so none is presented as the settled occasion. How talk in the prayer came to an end has a report in al-Bukhari, tied there to a different verse, and the reflection on 2:238 gives it. What the accounts above have in common is their setting. Each is placed in the prayer, with some other voice running alongside it or over it.",
+            "bn": "এখানে পড়া তাফসীরগুলো এসব বর্ণনা এনেছে কোনো মান উল্লেখ না করে। তাই কোনোটিকেই নিশ্চিত উপলক্ষ হিসেবে পেশ করা হলো না। নামাজে কথা বলা কীভাবে বন্ধ হলো, তা নিয়ে বুখারীতে একটি বর্ণনা আছে, তবে সেখানে তা অন্য এক আয়াতের সঙ্গে যুক্ত। ২:২৩৮ আয়াতের আলোচনায় তা পাবেন। উপরের বর্ণনাগুলোর মিল পটভূমিতে। প্রতিটিই নামাজের ভেতরের দৃশ্য, আর নামাজের পাশে বা উপর দিয়ে চলছে অন্য কোনো কণ্ঠ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Imam Recites",
+          "bn": "ইমাম যখন পড়ছেন"
+        },
+        "p": [
+          {
+            "en": "When does this listening fall due? At-Tabari sets out three answers. The first is the prayer: the worshipper stands behind an imam he is following, hears him recite, and must listen. Among those he lists for it are Ibn Mas'ud, Abu Hurayra and Ibn 'Abbas (RA), who says the obligatory prayer, and after them Sa'id ibn al-Musayyab, Mujahid, ad-Dahhak, Ibrahim, Qatada, az-Zuhri, as-Suddi and Ibn Zayd. Al-Baghawi calls this view the most fitting, since the verse is Makkan and the Friday prayer became obligatory in Madinah.",
+            "bn": "এই শোনা কখন জরুরি? তাবারী তিনটি জবাব সাজিয়ে দেন। প্রথমটি নামাজ: মুসল্লি যে ইমামের পেছনে দাঁড়িয়েছেন, তাঁর পড়া শুনতে পাচ্ছেন, তখন তাঁকে মন দিয়ে শুনতে হবে। এ মতে তাবারী যাঁদের নাম আনেন, তাঁদের মধ্যে আছেন ইবন মাসঊদ, আবু হুরায়রা ও ইবন আব্বাস (রাঃ), যিনি বলেন ফরজ নামাজ। তারপর সাঈদ ইবনুল মুসাইয়াব, মুজাহিদ, দাহহাক, ইবরাহীম, কাতাদা, যুহরী, সুদ্দী ও ইবন যাইদ। বাগাভীর কাছে এ মতটিই সবচেয়ে উপযুক্ত, কারণ আয়াতটি মাক্কী, আর জুমা ফরজ হয়েছে মদিনায়।"
+          },
+          {
+            "en": "One report shows how firmly some held to it. Talha ibn 'Ubaydillah ibn Kariz saw 'Ubayd ibn 'Umayr and 'Ata' ibn Abi Rabah talking to each other while a storyteller was preaching. Would they not listen to the reminder, he asked, and earn what was promised? They looked at him and went back to their talk. When he had asked a third time, they answered that this is only in the prayer, and cited the verse.",
+            "bn": "কেউ কেউ এ মতে কতটা দৃঢ় ছিলেন, একটি বর্ণনায় তা দেখা যায়। তালহা ইবন উবাইদুল্লাহ ইবন কারীয দেখলেন, এক কাহিনিকার ওয়াজ করছেন আর উবাইদ ইবন উমাইর ও আতা ইবন আবী রাবাহ নিজেদের মধ্যে কথা বলছেন। তিনি জিজ্ঞেস করলেন, আপনারা কি এ উপদেশ শুনে ওয়াদা করা জিনিসটা অর্জন করবেন না? তাঁরা তাঁর দিকে তাকিয়ে আবার কথায় ফিরে গেলেন। তৃতীয়বার বলার পর তাঁরা জবাব দিলেন, ওটা কেবল নামাজের ব্যাপারে, আর এই আয়াতটি বললেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Sermon Is Given",
+          "bn": "খুতবা যখন চলছে"
+        },
+        "p": [
+          {
+            "en": "The second answer is the sermon. At-Tabari gives it from Mujahid: silence for the imam on Friday. Al-Baghawi names Sa'id ibn Jubayr, 'Ata' and Mujahid for it, so the same names can stand under more than one view. Al-Qurtubi records two objections. Ibn al-'Arabi called it weak, because there is little Qur'an in a sermon while silence is due through all of it. An-Naqqash said that the verse is Makkan, and Makkah had neither sermon nor Friday prayer.",
+            "bn": "দ্বিতীয় জবাব খুতবা। তাবারী এটি আনেন মুজাহিদ থেকে: জুমার দিন ইমামের জন্য চুপ থাকা। বাগাভী এ মতে নাম নেন সাঈদ ইবন জুবাইর, আতা ও মুজাহিদের। বোঝা যায়, একই নাম একাধিক মতের নিচে আসতে পারে। কুরতুবী দুটি আপত্তি তুলে ধরেন। ইবনুল আরাবী একে দুর্বল বলেছেন, কারণ খুতবায় কুরআন থাকে অল্প, অথচ চুপ থাকতে হয় পুরোটা জুড়ে। নাক্কাশ বলেছেন, আয়াতটি মাক্কী, আর মক্কায় খুতবাও ছিল না, জুমাও ছিল না।"
+          },
+          {
+            "en": "Silence during the sermon is itself agreed, al-Baghawi says, whatever this verse refers to. He cites a hadith that al-Bukhari also records (934), quoted in the reflection on 78:35. Another, not attached to 7:204 by the commentaries read here, pairs the same two verbs in its Arabic. Muslim records (857) from Abu Hurayra (RA): “He who performed ablution well, then came to Friday prayer, listened (to the sermon), kept silence all (his sins) between that time and the next Friday would be forgiven with three days extra, and he who touched pebbles caused an interruption.”",
+            "bn": "আয়াতটি যা নিয়েই হোক, খুতবার সময় চুপ থাকতে হবে, এতে সবাই একমত, বলেন বাগাভী। তিনি যে হাদীসটি আনেন, তা বুখারীতেও আছে (৯৩৪), আর ৭৮:৩৫ আয়াতের আলোচনায় তা উদ্ধৃত হয়েছে। আরেকটি হাদীসের আরবিতে এই দুটি ক্রিয়াই পাশাপাশি আছে, তবে এখানে পড়া তাফসীরগুলো সেটিকে ৭:২০৪-এর সঙ্গে জোড়েনি। মুসলিম (৮৫৭) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন: “যে ভালোভাবে ওযু করল, তারপর জুমায় এল, মন দিয়ে শুনল এবং চুপ থাকল, তার সেই সময় থেকে পরের জুমা পর্যন্ত, সঙ্গে আরও ৩ দিনের গুনাহ মাফ করা হয়। আর যে নুড়ি নাড়াচাড়া করল, সে অনর্থক কাজ করল।”"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where at-Tabari Joins the Two",
+          "bn": "তাবারী যেখানে দুটি মেলান"
+        },
+        "p": [
+          {
+            "en": "The third answer joins the prayer and the sermon. 'Ata' and Mujahid are both reported as saying that silence is due in those two places, al-Hasan names the prayer and the reminder, and Sa'id ibn Jubayr counted Adha, Fitr, Friday and whatever the imam recites aloud in prayer. This is the view at-Tabari himself calls most correct. His reasons: a report he holds sound orders silence when the imam recites; all agree that those bound to the Friday prayer must listen to the sermon they hear; and he finds no other time when listening to a reciter is an obligation.",
+            "bn": "তৃতীয় জবাব নামাজ আর খুতবাকে এক করে। আতা ও মুজাহিদ দুজনের থেকেই বর্ণিত, চুপ থাকা জরুরি এই দুই জায়গায়। হাসান বলেন নামাজ ও উপদেশের সময়ের কথা। সাঈদ ইবন জুবাইর গুনেছেন ঈদুল আযহা, ঈদুল ফিতর, জুমা, আর নামাজে ইমাম যা আওয়াজ করে পড়েন। তাবারী নিজে এ মতকেই সবচেয়ে সঠিক বলেন। তাঁর যুক্তি: তাঁর কাছে সহীহ একটি বর্ণনায় ইমাম পড়লে চুপ থাকার হুকুম আছে। যাদের উপর জুমা ফরজ, খুতবা কানে এলে তাদের তা শুনতেই হবে, এতে সবাই একমত। এর বাইরে এমন কোনো সময় তিনি পান না, যখন তিলাওয়াতকারীর পড়া শোনা ওয়াজিব।"
+          },
+          {
+            "en": "Muslim's Sahih (404) carries such words as an addition in one chain of a long narration: “When (the Qur'an) is recited (in prayer), you should observe silence”. Asked there about Abu Hurayra's version, Muslim said he held it sound. Abu Dawud, recording that version (604), gives his own judgement: the addition is not preserved. Each speaks for himself, and both judgements are left standing. At-Tabari himself notes that the case behind an imam is disputed; whether the follower still recites quietly is a matter for the jurists, and it is not taken up here.",
+            "bn": "মুসলিমের সহীহ গ্রন্থে (৪০৪) একটি দীর্ঘ বর্ণনার এক সনদে বাড়তি অংশ হিসেবে এমন কথা আছে: “যখন তিনি (ইমাম) পড়েন, তখন তোমরা চুপ থাকো”। সেখানেই আবু হুরায়রার বর্ণনাটি নিয়ে প্রশ্ন করা হলে মুসলিম বলেন, তাঁর কাছে তা সহীহ। আবু দাঊদ সেই বর্ণনা (৬০৪) এনে নিজের রায় দেন: বাড়তি অংশটুকু সংরক্ষিত নয়। যাঁর রায় তাঁরই, দুটিই যেমন আছে তেমন রাখা হলো। ইমামের পেছনের ক্ষেত্রটি নিয়ে যে মতভেদ আছে, তাবারী নিজেই তা জানিয়ে দেন। মুক্তাদি তবু নিচু স্বরে পড়বে কি না, সেটি ফকীহদের আলোচনার বিষয়, এখানে তাতে যাওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Wherever It Is Heard",
+          "bn": "নাকি যেখানেই শোনা যায়"
+        },
+        "p": [
+          {
+            "en": "Others take the verse as general. As-Sa'di: the command covers everyone who hears the Book of Allah recited, and the prayer recited aloud is one of its most emphatic cases. Al-Qurtubi too prefers the general reading. The promise is open, so that you may be shown mercy, and narrowing it needs a proof; he is answering some who confined the order to the Prophet's ﷺ own recitation. Ma'arif says most commentators hold the wording general, some occasions excepted. 'Umar ibn 'Abd al-'Aziz, in al-Baghawi, asks for silence at the words of any preacher.",
+            "bn": "অন্যরা আয়াতটিকে ব্যাপক অর্থে নেন। সা'দী বলেন, আল্লাহর কিতাব পড়া হচ্ছে, এমন যে কেউ শোনে, হুকুমটি তার জন্য। এর তাগিদ সবচেয়ে বেশি যেসব জায়গায়, আওয়াজ করে পড়া নামাজ তার একটি। কুরতুবীও ব্যাপক অর্থটিই বেছে নেন। ওয়াদাটি খোলা, যাতে তোমাদের উপর রহম করা হয়, একে সংকীর্ণ করতে হলে দলিল লাগবে। কেউ কেউ হুকুমটিকে কেবল নবী ﷺ-এর নিজের তিলাওয়াতে সীমিত করেছিলেন, এ কথা তাঁদের জবাবে। মাআরিফুল কুরআন বলে, কিছু ক্ষেত্র বাদে বেশির ভাগ মুফাসসির শব্দগুলোকে ব্যাপক ধরেন। বাগাভীর তাফসীরে উমর ইবন আব্দুল আযীয বলেন, যেকোনো উপদেশদাতার কথাতেই চুপ থাকতে হবে।"
+          },
+          {
+            "en": "What of a recitation heard outside both prayer and sermon? Mujahid saw no harm in talking then. Ma'arif reports that jurists differed: some held listening obligatory there too, others only where the Qur'an is recited in order to be heard, and all thought it better to listen. Al-Hasan, in Ibn Kathir, says: when you sit down to the Qur'an, be silent for it. These views are set out with their holders, and none is chosen. This is not a ruling; whoever needs a ruling should ask a qualified scholar.",
+            "bn": "নামাজ আর খুতবা, দুটির বাইরে তিলাওয়াত কানে এলে? মুজাহিদ তখন কথা বলায় দোষ দেখেননি। মাআরিফুল কুরআন জানায়, ফকীহদের মধ্যে এ নিয়ে মতভেদ আছে। কেউ বলেন, সেখানেও শোনা ওয়াজিব। কেউ বলেন, ওয়াজিব শুধু সেখানে, যেখানে শোনানোর জন্যই পড়া হচ্ছে। তবে শোনা যে উত্তম, তা সবাই মানেন। ইবন কাসীরের তাফসীরে হাসান বলেন, কুরআনের কাছে বসলে তার জন্য চুপ থাকো। মতগুলো যাঁর যাঁর নামে তুলে ধরা হলো, কোনোটি বেছে নেওয়া হলো না। এটি কোনো ফতোয়া নয়। কারও ফতোয়া দরকার হলে যোগ্য আলেমকে জিজ্ঞেস করবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Reciter Owes Others",
+          "bn": "তিলাওয়াতকারীরও দায় আছে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif turns to the reciter. Where people are resting or working, it says, a loud recitation is not fitting, and it names radios at full volume and mosque loudspeakers late at night. To show that listeners outside the prayer were given some latitude, it recalls the Ash'ari companions, whose voices the Prophet ﷺ recognised as they recited by night; he did not tell the sleepers to get up and listen. Al-Bukhari (4232) and Muslim (2499) record his words about those voices.",
+            "bn": "মাআরিফুল কুরআন এবার তাকায় যিনি পড়ছেন তাঁর দিকে। যেখানে মানুষ বিশ্রামে বা কাজে, সেখানে জোরে তিলাওয়াত করা ঠিক নয়, বলে এ তাফসীর। উদাহরণ দেয় পুরো আওয়াজে ছাড়া রেডিও আর গভীর রাতে মসজিদের মাইকের। নামাজের বাইরে শ্রোতাদের যে কিছুটা ছাড় ছিল, তা দেখাতে আনে আশআরী সাহাবীদের কথা। রাতে তাঁদের তিলাওয়াতের কণ্ঠ নবী ﷺ চিনতে পারতেন, অথচ ঘুমন্তদের উঠে শুনতে বলেননি। সেই কণ্ঠ নিয়ে তাঁর কথাটি আছে বুখারী (৪২৩২) ও মুসলিমে (২৪৯৯)।"
+          },
+          {
+            "en": "A general hadith, not attached to this verse, asks the same courtesy. Abu Dawud records (1332), with no grading there, from Abu Sa'id al-Khudri (RA): “The Messenger of Allah (ﷺ) retired to the mosque. He heard them (the people) reciting the Qur'an in a loud voice. He removed the curtain and said: Lo! every one of you is calling his Lord quietly. One should not trouble the other and one should not raise the voice in recitation or in prayer over the voice of the other.”",
+            "bn": "একটি সাধারণ হাদীসও একই সৌজন্য শেখায়, যদিও তা এ আয়াতের সঙ্গে যুক্ত নয়। আবু দাঊদ (১৩৩২) আবু সাঈদ খুদরী (রাঃ) থেকে এটি বর্ণনা করেন, সেখানে কোনো মান উল্লেখ করেননি: “রাসূলুল্লাহ ﷺ মসজিদে ইতিকাফে ছিলেন। তিনি শুনলেন, লোকেরা জোরে জোরে কুরআন পড়ছে। তিনি পর্দা সরিয়ে বললেন: শোনো, তোমরা প্রত্যেকেই তোমাদের রবের সঙ্গে চুপিচুপি কথা বলছ। তাই একে অন্যকে কষ্ট দিয়ো না, আর তিলাওয়াতে, অথবা তিনি বললেন নামাজে, একজন আরেকজনের উপর আওয়াজ উঁচু কোরো না।”"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Within Reach of His Mercy",
+          "bn": "তাঁর রহমতের নাগালে"
+        },
+        "p": [
+          {
+            "en": "La'allakum turhamun. At-Tabari explains: so that your Lord may have mercy on you, because you took His admonitions to heart, learned from His lessons, and put into practice the duties He made clear in His verses. The Muyassar words it as hope, that Allah may have mercy on you by it. As-Sa'di counts what reaches whoever keeps to both commands: much good, abundant knowledge, faith constantly renewed, guidance that grows, and insight in his religion.",
+            "bn": "লাআল্লাকুম তুরহামূন। তাবারীর ব্যাখ্যা: যাতে তোমাদের রব তোমাদের উপর রহম করেন। কারণ তোমরা তাঁর উপদেশ মনে গেঁথেছ, তাঁর দেওয়া শিক্ষা থেকে শিখেছ, আর তাঁর আয়াতে যে ফরজগুলো তিনি স্পষ্ট করেছেন তা পালন করেছ। মুয়াসসার একে বলে আশার কথা: এর মাধ্যমে আল্লাহ যেন তোমাদের উপর রহম করেন। যে দুটি হুকুমই ধরে রাখে, তার কাছে কী কী পৌঁছায়, সা'দী তা গুনে দেন: অনেক কল্যাণ, অঢেল জ্ঞান, বারবার তাজা হওয়া ঈমান, বাড়তে থাকা হিদায়াত আর দ্বীনের অন্তর্দৃষ্টি।"
+          },
+          {
+            "en": "As-Sa'di adds that whoever does neither has missed his share of that mercy. That is a line to read over oneself: the verse names no offender and licenses nothing against any living person or community. Its neighbours 7:205 and 7:206 go on to quiet remembrance and to those near their Lord. Ma'arif remarks that some worshippers do not even know which surah the imam recited. So here is a small test: after the next prayer recited aloud, name the surah, and one thing it said to you.",
+            "bn": "সা'দী যোগ করেন, যে দুটির কোনোটিই করে না, সে ঐ রহমতে নিজের ভাগ হারাল। কথাটা নিজের দিকে তাকিয়ে পড়ার। আয়াতটি কোনো অপরাধীর নাম নেয় না, জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুর অনুমতিও দেয় না। পাশের দুই আয়াত ৭:২০৫ ও ৭:২০৬ এগিয়ে যায় চুপচাপ জিকির আর রবের নিকটে যারা আছে তাদের কথায়। মাআরিফুল কুরআন বলে, কিছু মুসল্লি জানেনই না ইমাম কোন সূরা পড়লেন। তাহলে ছোট্ট একটা পরীক্ষা হোক: আওয়াজ করে পড়া পরের নামাজটির শেষে সূরার নামটা বলুন, আর বলুন সেটি আপনাকে কী বলল।"
+          }
+        ]
+      }
+    ]
+  },
   "7:205": {
     "sections": [
       {
