@@ -70143,6 +70143,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Book reached you as an inheritance, not a wage. Look honestly at what you do with your share, take a step ahead in good, and thank Allah for the leave to take it.",
     "lessonBn": "কিতাব আপনার হাতে এসেছে উত্তরাধিকার হয়ে, মজুরি হয়ে নয়। নিজের অংশ নিয়ে কী করছেন, সৎভাবে দেখুন। নেক কাজে এক ধাপ এগোন, আর সেই তাওফিকের জন্য আল্লাহর শুকরিয়া করুন।"
+  },
+  "3:42": {
+    "reflectionEn": "Angels call a young woman by her name and tell her three things, and each one is something Allah has done. Allah chose you. He purified you. He chose you above the women of the worlds. The hard part of her life has not yet begun. There is no child yet, no lonely journey, no crowd pointing at her. The honour comes first, from the One who knows her best, before anyone has accused her. I spend so much effort on how I am seen. This verse asks me to care about something quieter: how I am known to Allah when no one is watching. The surah has already shown her in her place of prayer. Where would I be found?",
+    "reflectionBn": "ফেরেশতারা এক তরুণীকে নাম ধরে ডাকছেন। তিনটি কথা বলছেন তাঁকে, আর তিনটিই আল্লাহর কাজের কথা। আল্লাহ তোমাকে বেছে নিয়েছেন। তোমাকে পবিত্র করেছেন। জগতের নারীদের উপর তোমাকে বেছে নিয়েছেন। জীবনের কঠিন অংশটা তখনও শুরু হয়নি। তখনও কোলে সন্তান নেই, একাকী পথচলা নেই, আঙুল তোলা ভিড়ও নেই। কেউ অপবাদ দেওয়ার আগেই সম্মানটা এসে গেছে তাঁর কাছ থেকে, যিনি তাঁকে সবচেয়ে ভালো চেনেন। লোকে আমাকে কেমন দেখে, তা নিয়ে আমি কত খাটি! আয়াতটি আমাকে আরও নীরব একটা ভাবনায় ডাকে: কেউ যখন দেখে না, তখন আল্লাহর কাছে আমার পরিচয় কী? সূরাটি আগেই তাঁকে দেখিয়েছে তাঁর নামাযের কক্ষে। আমাকে খুঁজলে কোথায় পাওয়া যেত?",
+    "pointsEn": [
+      "Which part of my worship does nobody know about, and am I at peace with leaving it that way?",
+      "What do I need Allah to clean in me first: a doubt, a habit, or the way I speak to people?",
+      "When I hear that someone else has been honoured, do I feel glad for them, or do I start comparing?",
+      "How do I speak about women whose honour is being questioned, when I know nothing for certain?",
+      "Which gift from Allah have I enjoyed lately without giving any worship back?"
+    ],
+    "pointsBn": [
+      "আমার কোন ইবাদতের কথা কেউ জানে না? সেটা অজানাই থাকুক, এতে কি আমার মন শান্ত?",
+      "আমার ভেতরে আল্লাহ আগে কোনটা পরিষ্কার করে দিন বলে চাই: কোনো সংশয়, কোনো অভ্যাস, নাকি মানুষের সঙ্গে কথা বলার ধরন?",
+      "অন্য কেউ সম্মান পেয়েছে শুনলে আমি কি খুশি হই, নাকি মনে মনে তুলনা শুরু করি?",
+      "কোনো নারীর সম্মান নিয়ে কথা উঠলে, আর আমি নিশ্চিত কিছু না জানলে, তখন আমি কীভাবে কথা বলি?",
+      "ইদানীং আল্লাহর কোন নিয়ামত ভোগ করেছি, অথচ বদলে কোনো ইবাদত করিনি?"
+    ],
+    "lessonEn": "Seek the honour that Allah gives: ask Him to purify you, worship Him where no one sees, and never use one person's honour to belittle another.",
+    "lessonBn": "যে সম্মান আল্লাহ দেন, তা-ই চান: তাঁর কাছে পবিত্রতা চান, লোকচক্ষুর আড়ালে তাঁর ইবাদত করুন, আর একজনের মর্যাদা দেখিয়ে আরেকজনকে ছোট করবেন না।"
   }
 };
 

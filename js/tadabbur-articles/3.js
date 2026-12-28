@@ -2891,6 +2891,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:42": {
+    "sections": [
+      {
+        "h": {
+          "en": "Called Again, Now by Angels",
+          "bn": "এবার ডাকলেন ফেরেশতারা"
+        },
+        "p": [
+          {
+            "en": "Wa idh qalati al-mala'ikatu ya Maryam: and when the angels said, O Maryam. Twelve Arabic words make up the verse, and at its heart are three verbs, each with Allah as the doer: He chose you, He purified you, He chose you. At-Tabari ties its opening back to 3:35. Allah was Hearing and Knowing when the wife of 'Imran vowed what was in her womb, and when the angels said this. The child of that vow is now being addressed herself. Her birth and upbringing are told in the reflection on 3:33 to 3:37.",
+            "bn": "ওয়া ইয কালাতিল মালাইকাতু ইয়া মারইয়াম: আর যখন ফেরেশতারা বললেন, হে মারইয়াম। আয়াতটিতে আরবি শব্দ বারোটি। তার মাঝখানে তিনটি ক্রিয়া, আর তিনটিরই কর্তা আল্লাহ: তিনি তোমাকে বেছে নিয়েছেন, তোমাকে পবিত্র করেছেন, তোমাকে বেছে নিয়েছেন। তাবারী শুরুর অংশটিকে জুড়ে দেন ৩:৩৫ আয়াতের সঙ্গে। ইমরানের স্ত্রী যখন গর্ভের সন্তানকে মানত করলেন, তখন আল্লাহ সব শুনছিলেন, সব জানতেন। ফেরেশতারা যখন এ কথা বললেন, তখনও। সেই মানতের সন্তানই আজ সম্বোধনের মানুষ। তাঁর জন্ম আর বেড়ে ওঠার কথা আছে ৩:৩৩ থেকে ৩:৩৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Who was speaking? The verse says the angels, and al-Baghawi explains that Jibril is meant. At-Tabari cites Ibn Ishaq that they said it to her directly, by word of mouth. Ibn Ishaq also has a scene, which reaches us as his telling and not as words of the Prophet ﷺ. Maryam lived in the place of worship, dedicated to its service, and went out to fetch water when hers ran out. All the while the angels turned to her with this very sentence. When Zakariyya (AS) heard it he would say: the daughter of 'Imran surely has some great matter before her.",
+            "bn": "কথাটা বলছিলেন কে? আয়াত বলছে ফেরেশতারা। বাগাভীর ব্যাখ্যায় এখানে উদ্দেশ্য জিবরীল (আঃ)। তাবারী ইবন ইসহাকের সূত্রে জানান, কথাটা তাঁকে সরাসরি মুখে বলা হয়েছিল। ইবন ইসহাকের বর্ণনায় একটা দৃশ্যও আছে। এ তাঁর নিজের বলা কাহিনি, নবী ﷺ-এর কথা নয়। মারইয়াম থাকতেন ইবাদতখানায়, তার সেবায় উৎসর্গিত হয়ে। পানি ফুরালে আনতে বেরোতেন। এর মধ্যেই ফেরেশতারা তাঁর দিকে ফিরে ঠিক এই বাক্যটি বলতেন। যাকারিয়া (আঃ) শুনে বলতেন: ইমরানের মেয়ের সামনে নিশ্চয়ই বড় কোনো ব্যাপার আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Chosen, With No One Compared",
+          "bn": "প্রথম বাছাইয়ে তুলনা নেই"
+        },
+        "p": [
+          {
+            "en": "Inna Allaha-stafaki: Allah has chosen you. The first choosing stands alone, with no one set beside her. At-Tabari explains it as: He picked you and selected you for obeying Him, and for the honour He set apart for you. The Muyassar says He chose you to obey Him, and al-Qurtubi says that this first choosing was for His worship. So these three look forward. They hear in the word a task as much as a title, a life picked out to be spent in devotion. The verb itself is opened up in the reflection on 3:33 to 3:37.",
+            "bn": "ইন্নাল্লাহাসতাফাকি: আল্লাহ তোমাকে বেছে নিয়েছেন। প্রথম বাছাইটি একা দাঁড়িয়ে আছে, পাশে কারও সঙ্গে তুলনা নেই। তাবারীর ব্যাখ্যা: তিনি তোমাকে মনোনীত করেছেন তাঁর আনুগত্যের জন্য, আর সেই সম্মানের জন্য যা তিনি বিশেষভাবে তোমাকে দিয়েছেন। মুয়াসসার বলে, তিনি তোমাকে বেছেছেন তাঁর আনুগত্য করার জন্য। কুরতুবী বলেন, এই প্রথম বাছাই ছিল তাঁর ইবাদতের জন্য। এই তিনজনের দৃষ্টি তাই সামনের দিকে। শব্দটিতে তাঁরা যেমন মর্যাদা শোনেন, তেমনি শোনেন দায়িত্ব: ইবাদতে কাটানোর জন্য বেছে নেওয়া এক জীবন। ক্রিয়াটির অর্থ খুলে বলা আছে ৩:৩৩ থেকে ৩:৩৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Two others look at what was already there. Ibn Kathir says Allah chose her for the abundance of her worship, her detachment from the world, her nobility, and her being clear of blemishes and whispered doubts. As-Sa'di says the first choosing refers to praiseworthy qualities and upright deeds. The earlier voices tell us what she was chosen to do, these tell us what kind of person was chosen. A reader may feel that the two belong together, since worship stands on both sides of the choosing. That last thought is this reflection's own, not the commentators'.",
+            "bn": "আরও দুজন তাকান তাঁর মধ্যে আগে থেকেই যা ছিল, সেদিকে। ইবন কাসীর বলেন, আল্লাহ তাঁকে বেছে নিয়েছেন তাঁর প্রচুর ইবাদত, দুনিয়াবিমুখতা ও আভিজাত্যের জন্য, আর মলিনতা ও কুমন্ত্রণা থেকে তাঁর পবিত্র থাকার জন্য। সাদী বলেন, প্রথম বাছাইয়ের সম্পর্ক প্রশংসনীয় গুণ আর সঠিক আমলের সঙ্গে। আগের তাফসীরকারেরা জানান তাঁকে কোন কাজের জন্য বাছা হলো, আর এঁরা জানান কেমন মানুষকে বাছা হলো। পাঠকের মনে হতে পারে, দুটো কথা একসঙ্গেই চলে, কারণ বাছাইয়ের আগে ও পরে দুদিকেই ইবাদত। শেষের এই ভাবনাটুকু এ আলোচনার নিজের, তাফসীরকারদের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Purified, but From What?",
+          "bn": "পবিত্র করলেন, কী থেকে?"
+        },
+        "p": [
+          {
+            "en": "Wa tahharaki: and purified you. The verse does not say from what, and the commentators fill the space differently. Most look inward. At-Tabari says Allah cleansed her religion of doubt and of the stains found in the religion of other women, and he reports Mujahid's words: He made you pure in faith. Al-Qurtubi has it from Mujahid and al-Hasan as purity from disbelief. The Muyassar says from low character, and as-Sa'di from the defects that make a person less. Among the views al-Baghawi lists is purity from sins.",
+            "bn": "ওয়া তাহহারাকি: আর তোমাকে পবিত্র করেছেন। কী থেকে, আয়াত তা বলে না। তাফসীরকারেরা জায়গাটা একেকভাবে পূরণ করেন। বেশির ভাগই তাকান ভেতরের দিকে। তাবারী বলেন, আল্লাহ তাঁর দ্বীনকে পবিত্র করেছেন সংশয় থেকে, আর অন্য নারীদের দ্বীনে যে মলিনতা থাকে তা থেকে। তিনি মুজাহিদের কথাও আনেন: তিনি তোমাকে ঈমানে পবিত্র করেছেন। কুরতুবী মুজাহিদ ও হাসান থেকে জানান, কুফর থেকে পবিত্র। মুয়াসসার বলে নিচু স্বভাব থেকে, আর সাদী বলেন সেসব ত্রুটি থেকে যা মানুষকে খাটো করে। বাগাভী যে মতগুলো তুলে ধরেন, তার একটি হলো গুনাহ থেকে পবিত্র।"
+          },
+          {
+            "en": "Others include the body. Al-Qurtubi quotes az-Zajjaj: from every kind of impurity, menstruation, the bleeding after birth and the rest. Al-Baghawi gives as separate views that she was kept from the touch of men, and that she was kept from menstruation and the bleeding after birth, with as-Suddi saying that Maryam did not menstruate. He introduces each with it is said, and he prefers none of them. So the purity named here may be of faith, of conduct or of body, and the verse's one open word leaves room for all of these readings.",
+            "bn": "অন্যরা শরীরকেও এর মধ্যে আনেন। কুরতুবী যাজ্জাজের কথা উদ্ধৃত করেন: হায়েয, নিফাসসহ সব রকম অপবিত্রতা থেকে। বাগাভী আলাদা আলাদা মত হিসেবে জানান, পুরুষের স্পর্শ থেকে তাঁকে দূরে রাখা হয়েছিল, আবার হায়েয ও নিফাস থেকেও। এর সঙ্গে আছে সুদ্দীর কথা, মারইয়ামের হায়েয হতো না। প্রতিটি মত তিনি শুরু করেন 'বলা হয়' দিয়ে, কোনোটিকে এগিয়ে রাখেন না। এখানকার পবিত্রতা তাই ঈমানের হতে পারে, চরিত্রের হতে পারে, শরীরেরও হতে পারে। আয়াতের একটিমাত্র খোলা শব্দে এই সব পাঠেরই জায়গা আছে।"
+          },
+          {
+            "en": "The bodily reading needs one word of care. It is a report about Maryam alone, and it is no judgement on any other woman. A general narration, not attached to this verse, says how the Prophet ﷺ spoke of the matter. When 'A'ishah (RA) wept because her period had come on the way to Hajj, he told her that this is something Allah has ordained for the daughters of Adam, and that she should do all that the pilgrims do except circle the House (al-Bukhari 294). No woman is further from Allah because of it.",
+            "bn": "শরীরের পাঠটি নিয়ে একটু সতর্ক থাকা দরকার। এ বর্ণনা কেবল মারইয়াম (আঃ)-কে নিয়ে। অন্য কোনো নারী সম্পর্কে এ কোনো রায় নয়। নবী ﷺ বিষয়টি নিয়ে কীভাবে কথা বলেছেন, তা জানা যায় একটি সাধারণ বর্ণনায়, যা এ আয়াতের সঙ্গে যুক্ত নয়। হজের পথে হায়েয শুরু হওয়ায় আয়েশা (রাঃ) কাঁদছিলেন। নবী ﷺ তাঁকে জানালেন, আদমের কন্যাদের জন্য আল্লাহই এটা নির্ধারণ করেছেন। আরও বললেন, কাবা ঘরের তাওয়াফ ছাড়া হাজীরা যা করে তার সবই তিনি করবেন (বুখারী ২৯৪)। এ কারণে কোনো নারী আল্লাহ থেকে দূরে সরে যান না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Second Choosing Adds 'Over'",
+          "bn": "দ্বিতীয় বাছাইয়ে যোগ হলো 'উপরে'"
+        },
+        "p": [
+          {
+            "en": "Wa-stafaki 'ala nisa'i al-'alamin: and chose you over the women of the worlds. The same verb returns, now with 'ala, over. Why say it twice? Al-Qurtubi answers that the first choosing means for His worship and the second means for giving birth to 'Isa (AS). As-Sa'di divides it another way: the first refers to her qualities and deeds, the second to her being preferred over other women. Ibn Kathir hears repetition as honour. Allah chose her a second time, time after time, over the women of the worlds, because of her greatness.",
+            "bn": "ওয়াসতাফাকি আলা নিসাইল আলামীন: আর জগতের নারীদের উপর তোমাকে বেছে নিয়েছেন। একই ক্রিয়া ফিরে এল, এবার সঙ্গে 'আলা', অর্থাৎ উপরে। দুবার বলা কেন? কুরতুবীর জবাব: প্রথম বাছাই তাঁর ইবাদতের জন্য, দ্বিতীয়টি ঈসা (আঃ)-কে জন্ম দেওয়ার জন্য। সাদী ভাগ করেন অন্যভাবে: প্রথমটির সম্পর্ক তাঁর গুণ ও আমলের সঙ্গে, দ্বিতীয়টির সম্পর্ক অন্য নারীদের উপর তাঁর শ্রেষ্ঠত্বের সঙ্গে। ইবন কাসীর এই পুনরাবৃত্তিতে শোনেন সম্মান। তাঁর মহিমার কারণে আল্লাহ তাঁকে জগতের নারীদের উপর দ্বিতীয়বার বেছে নিয়েছেন, একবারের পর আরেকবার।"
+          },
+          {
+            "en": "What, then, set her over them? At-Tabari's answer is her obedience: Allah preferred her because she obeyed Him. Al-Baghawi reports two others. One is that she bore a child without a father, which happened to no other woman. The other is that she was dedicated to the service of the mosque, though no other female was dedicated. One answer points to her daily devotion, one to her mother's vow in 3:35, and one to news that the angels will not bring until 3:45. On that last view, she is honoured for something she has not yet been told.",
+            "bn": "তাহলে কোন জিনিস তাঁকে তাঁদের উপরে তুলল? তাবারীর জবাব তাঁর আনুগত্য: তিনি আল্লাহর আনুগত্য করেছেন বলেই আল্লাহ তাঁকে মর্যাদা দিয়েছেন। বাগাভী আরও দুটি মত জানান। একটি হলো, তিনি পিতা ছাড়া সন্তান জন্ম দিয়েছেন, যা আর কোনো নারীর বেলায় ঘটেনি। অন্যটি হলো, তাঁকে মসজিদের সেবায় উৎসর্গ করা হয়েছিল, অথচ আর কোনো মেয়েকে এভাবে উৎসর্গ করা হয়নি। একটি জবাব দেখায় তাঁর প্রতিদিনের ইবাদত, একটি ৩:৩৫ আয়াতে তাঁর মায়ের মানত, আর একটি এমন সুসংবাদ, যা ফেরেশতারা আনবেন ৩:৪৫ আয়াতে গিয়ে। এই শেষ মতে তিনি এমন কিছুর জন্য সম্মান পাচ্ছেন, যা তাঁকে এখনো জানানোই হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Her Own Age, or Every Age?",
+          "bn": "তাঁর যুগ, না সব যুগ?"
+        },
+        "p": [
+          {
+            "en": "Nisa' al-'alamin, the women of the worlds: which women are these? Many take it to mean those of her own age. At-Tabari glosses it as the women of the worlds in your time, and cites Ibn Jurayj: that was for the worlds of that day. Al-Qurtubi names al-Hasan as well for this view. The Muyassar and Ma'arif al-Qur'an read it the same way, and Ma'arif adds that the verse therefore does not clash with a narration honouring Fatimah (RA). The reflection on 44:32 meets the same question about another people.",
+            "bn": "নিসাউল আলামীন, জগতের নারীরা: এঁরা কোন নারী? অনেকের মতে তাঁর নিজের যুগের নারীরা। তাবারী অর্থ করেন, তোমার সময়কার জগতের নারীরা। তিনি ইবন জুরাইজের কথাও আনেন: সেটা ছিল সেদিনের জগতের জন্য। কুরতুবী এ মতে হাসানের নামও নেন। মুয়াসসার আর মাআরিফুল কুরআন একইভাবে পড়ে। মাআরিফ যোগ করে, তাই ফাতিমা (রাঃ)-এর মর্যাদা নিয়ে যে বর্ণনা আছে, তার সঙ্গে আয়াতটির কোনো বিরোধ নেই। আরেক জাতিকে নিয়ে একই প্রশ্ন ওঠে ৪৪:৩২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Others take the words without a limit. Al-Qurtubi reports the view that it means all the women of the worlds until the Trumpet is blown, calls it the sound one, and names az-Zajjaj among those who held it. Al-Baghawi sets down both readings without choosing, and ties the second to her bearing a child without a father. As-Sa'di leaves both open too: over the women of her time, or without restriction. Then he adds something gentle. If a few women share this with her, such as Khadijah, 'A'ishah and Fatimah (RA), that does not take away from the choosing spoken of here.",
+            "bn": "অন্যরা কথাটাকে কোনো সীমায় বাঁধেন না। কুরতুবী এই মত জানান যে, এর অর্থ শিঙায় ফুঁক দেওয়া পর্যন্ত জগতের সব নারী। তিনি একেই সঠিক বলেন, আর এ মতের লোকদের মধ্যে যাজ্জাজের নাম নেন। বাগাভী দুটি পাঠই লেখেন, কোনোটি বেছে নেন না। দ্বিতীয়টিকে তিনি জোড়েন পিতা ছাড়া সন্তান জন্ম দেওয়ার সঙ্গে। সাদীও দুটোই খোলা রাখেন: তাঁর যুগের নারীদের উপর, অথবা কোনো সীমা ছাড়াই। তারপর একটা কোমল কথা যোগ করেন। খাদীজা, আয়েশা ও ফাতিমা (রাঃ)-এর মতো কয়েকজন নারী যদি এতে তাঁর শরিক হন, তাতে এখানে বলা বাছাইটির কোনো হানি হয় না।"
+          },
+          {
+            "en": "Some writers go on to arrange these honoured women in an order. This reflection does not. It gives the two readings with those who held them, and leaves the measure of each woman to Allah, who honoured them all. One more question belongs to the scholars: al-Qurtubi, on this verse, calls it the sound view that Maryam was a prophet, while Ibn Kathir, on 5:75, says that her being called siddiqah shows she was not, and the reflections on 5:75 and 12:109 set out both sides. Her honour in this verse does not wait for that question to be settled.",
+            "bn": "কেউ কেউ এরপর এই সম্মানিত নারীদের একটা ক্রমে সাজান। এ আলোচনা তা করে না। এখানে দুটি পাঠ আর সেগুলো কার, এটুকুই বলা হলো। কার মর্যাদা কতটুকু, তা আল্লাহর কাছেই থাক, যিনি তাঁদের সম্মান দিয়েছেন। আলেমদের আরেকটি প্রশ্নও আছে। এ আয়াতের আলোচনায় কুরতুবী বলেন, সঠিক মত হলো মারইয়াম নবী ছিলেন, আর ৫:৭৫ আয়াতের আলোচনায় ইবন কাসীর বলেন, তাঁকে সিদ্দীকা বলা থেকেই বোঝা যায় তিনি নবী ছিলেন না। দুই পক্ষের কথাই আছে ৫:৭৫ ও ১২:১০৯ আয়াতের আলোচনায়। সে প্রশ্নের মীমাংসা হোক বা না হোক, এ আয়াতে তাঁর সম্মান পুরোপুরি অটুট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Phrase for Two Women",
+          "bn": "দুই নারীর জন্য একই কথা"
+        },
+        "p": [
+          {
+            "en": "The commentators set several narrations beside this verse, though none is reported as the occasion of its revelation. At-Tabari, al-Baghawi and Ibn Kathir all bring one from 'Ali (RA). In at-Tirmidhi's wording (3877) the Messenger of Allah ﷺ said: \"The best of its women is Khadijah bint Khuwailid, and the best of its women is Mariam bint 'Imran.\" At-Tirmidhi grades it hasan sahih. Al-Bukhari (3432) and Muslim (2430) record it too, and there Maryam is named first.",
+            "bn": "তাফসীরকারেরা এ আয়াতের পাশে কয়েকটি বর্ণনা রাখেন, তবে কোনোটিকেই নাযিলের প্রেক্ষাপট বলা হয়নি। তাবারী, বাগাভী ও ইবন কাসীর তিনজনেই আনেন আলী (রাঃ)-এর একটি বর্ণনা। তিরমিযীর (৩৮৭৭) শব্দে রাসূলুল্লাহ ﷺ বলেছেন: \"এর নারীদের মধ্যে শ্রেষ্ঠ খাদীজা বিনতে খুওয়াইলিদ, আর এর নারীদের মধ্যে শ্রেষ্ঠ মারইয়াম বিনতে ইমরান।\" (আমাদের অনুবাদ) তিরমিযী একে হাসান সহীহ বলেছেন। বুখারী (৩৪৩২) ও মুসলিমও (২৪৩০) এটি এনেছেন, সেখানে মারইয়ামের নাম আগে।"
+          },
+          {
+            "en": "Who are meant by its women? At-Tabari takes it as the women of Paradise. Muslim's published English has the women of her time, for each of the two. Muslim also preserves a gesture: when Waki', one of the narrators, passed the hadith on, he pointed to the sky and the earth. What can be seen without settling this is the shape of the sentence. Each woman is given the same words, the best of its women, and nothing in it says that one is better than the other.",
+            "bn": "'এর নারী' বলতে কার নারী? তাবারীর মতে জান্নাতবাসী নারীরা। সহীহ মুসলিমের ছাপা ইংরেজি অনুবাদে দুজনের বেলাতেই আছে, তাঁর নিজের যুগের নারীরা। মুসলিম একটা ইশারাও ধরে রেখেছেন: বর্ণনাকারী ওয়াকী হাদীসটি শোনানোর সময় আকাশ ও মাটির দিকে ইশারা করেছিলেন। এর মীমাংসা না করেও বাক্যটির গড়ন চোখে পড়ে। দুজনের জন্যই একই কথা, এর নারীদের মধ্যে শ্রেষ্ঠ। একজন অন্যজনের চেয়ে বড়, এমন কিছু এতে নেই।"
+          },
+          {
+            "en": "Two other narrations placed here, one naming Asiyah, Maryam and 'A'ishah (RA) (al-Bukhari 3411), the other naming Maryam, Khadijah (RA), Fatimah (RA) and Asiyah (at-Tirmidhi 3878), are quoted in the reflection on 66:12. Ibn Kathir also brings Abu Hurayrah's report, found in al-Bukhari (3434), in which the Prophet ﷺ praised the women of Quraysh as the best of those who rode camels, for their tenderness to children and their care of a husband's property. Abu Hurayrah then added a remark of his own: Maryam never rode a camel. He seems to be keeping her outside that comparison.",
+            "bn": "এখানে আনা আরও দুটি বর্ণনার একটিতে আছে আসিয়া, মারইয়াম ও আয়েশা (রাঃ)-এর নাম (বুখারী ৩৪১১), অন্যটিতে মারইয়াম, খাদীজা (রাঃ), ফাতিমা (রাঃ) ও আসিয়ার নাম (তিরমিযী ৩৮৭৮)। দুটিরই শব্দ পাবেন ৬৬:১২ আয়াতের আলোচনায়। ইবন কাসীর আবূ হুরায়রা (রাঃ)-এর একটি বর্ণনাও আনেন, যা বুখারীতে আছে (৩৪৩৪)। তাতে নবী ﷺ কুরাইশের নারীদের প্রশংসা করেন। উটে চড়া নারীদের মধ্যে তাঁরাই শ্রেষ্ঠ, কারণ তাঁরা শিশুর প্রতি মমতাময়ী আর স্বামীর সম্পদের যত্ন নেন। এরপর আবূ হুরায়রা নিজের একটা কথা জুড়ে দেন: মারইয়াম কখনো উটে চড়েননি। মনে হয়, তিনি মারইয়ামকে ওই তুলনার বাইরে রাখছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praised Before She Was Accused",
+          "bn": "অপবাদের আগেই প্রশংসা"
+        },
+        "p": [
+          {
+            "en": "Look at where the praise falls. The news of a son comes in 3:45, her question in 3:47, and her people's shocked words in 19:27 and 19:28. In the order this surah tells it, the purifying is announced before the news, and so before all the rest. Against what people said of her stands what Allah said of her, and the reflection on 4:156 gathers those verses. As-Sa'di sees what the honour asked in return: so great a favour called for thanks, and that is why the angels' next words, in 3:43, are a command to worship.",
+            "bn": "প্রশংসাটা কোথায় এসেছে, খেয়াল করুন। পুত্রের সুসংবাদ আসে ৩:৪৫ আয়াতে, তাঁর প্রশ্ন ৩:৪৭ আয়াতে, আর নিজের লোকদের হতবাক কথাগুলো ১৯:২৭ ও ১৯:২৮ আয়াতে। এ সূরার বর্ণনাক্রমে পবিত্র করার ঘোষণা আসে সুসংবাদের আগে, তাই বাকি সবকিছুরও আগে। মানুষ তাঁকে নিয়ে যা বলেছে, তার সামনে দাঁড়িয়ে আছে আল্লাহ তাঁকে নিয়ে যা বলেছেন। ৪:১৫৬ আয়াতের আলোচনায় সেই আয়াতগুলো একসঙ্গে আছে। সম্মানটা বিনিময়ে কী চায়, সাদী তা দেখিয়ে দেন। এত বড় নিয়ামতের শোকর আদায় করা জরুরি। তাই ৩:৪৩ আয়াতে ফেরেশতাদের পরের কথাটাই ইবাদতের আদেশ।"
+          },
+          {
+            "en": "Two of the verse's verbs return elsewhere. In 7:144 Allah tells Musa (AS) that He has chosen him over the people, with the same 'over', and at once tells him to be among the grateful. In 5:6, after the rules of wudu, every believer hears that Allah wants to purify you. This choosing was Maryam's. The hope of being made clean is held out to all who stand for prayer. Setting these verses side by side is this reflection's own step, not something taken from the commentaries.",
+            "bn": "আয়াতের দুটি ক্রিয়া কুরআনের অন্য জায়গাতেও ফিরে আসে। ৭:১৪৪ আয়াতে আল্লাহ মূসা (আঃ)-কে বলেন, তিনি তাঁকে মানুষের উপর বেছে নিয়েছেন। সেখানেও সেই একই 'উপর', আর সঙ্গে সঙ্গেই শোকরকারীদের একজন হওয়ার আদেশ। ৫:৬ আয়াতে ওযুর বিধানের পর প্রত্যেক মুমিন শোনে, আল্লাহ তোমাদের পবিত্র করতে চান। এই বাছাই ছিল মারইয়ামের। কিন্তু পবিত্র হওয়ার আশা খোলা আছে নামাযে দাঁড়ানো প্রত্যেকের জন্য। আয়াতগুলো পাশাপাশি রাখা এ আলোচনার নিজের কাজ, তাফসীর থেকে নেওয়া নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Honour Belittles No One",
+          "bn": "যে সম্মান কাউকে ছোট করে না"
+        },
+        "p": [
+          {
+            "en": "The verse praises one woman, and it was not given to us for belittling another. It is no ground for telling a wife, a daughter or a sister that she falls short of Maryam (AS), and no ground for contempt towards any living person or community. Many Christians love her too, and a Muslim can speak of her to them with open warmth. What she was given was Allah's to give. What is ours is the way we answer His gifts, and the way we guard other people's honour when they are talked about.",
+            "bn": "আয়াতটি একজন নারীর প্রশংসা করে। অন্য কাউকে ছোট করার জন্য এ আয়াত আমাদের দেওয়া হয়নি। স্ত্রী, মেয়ে বা বোনকে 'তুমি মারইয়ামের মতো নও' বলে খোঁটা দেওয়ার সুযোগ এখানে নেই। জীবিত কোনো মানুষ বা সম্প্রদায়কে তুচ্ছ করার অনুমতিও নেই। অনেক খ্রিস্টানও তাঁকে ভালোবাসেন, আর একজন মুসলিম তাঁদের কাছে মন খুলেই তাঁর কথা বলতে পারেন। তাঁকে যা দেওয়া হয়েছে, তা দেওয়ার মালিক আল্লাহ। আমাদের হাতে আছে তাঁর নিয়ামতের জবাব কীভাবে দিই, আর কারও নামে কথা উঠলে তার সম্মান কীভাবে বাঁচাই।"
+          },
+          {
+            "en": "In an ordinary week this can be small. Keep one act of worship that no one hears about. When talk turns to someone's reputation and you do not know the facts, stop it or leave it. If you are raising a girl, tell her this story early, so that she knows whom the angels called by name. And ask, in words drawn from the verse and not from any narration: O Allah, purify my faith and my conduct, choose me for Your obedience, and make me thankful for what You give.",
+            "bn": "সাধারণ একটা সপ্তাহে কাজটা ছোটই হতে পারে। এমন একটা ইবাদত ধরে রাখুন যার কথা কেউ জানবে না। কারও সুনাম নিয়ে কথা উঠলে, আর আসল ঘটনা আপনার জানা না থাকলে, কথাটা থামান, নয়তো সরে আসুন। ঘরে মেয়ে থাকলে তাকে ছোটবেলাতেই এ কাহিনি শোনান, যেন সে জানে ফেরেশতারা কাকে নাম ধরে ডেকেছিলেন। আর দোয়া করুন, শব্দগুলো আয়াত থেকে নেওয়া, কোনো বর্ণনার দোয়া নয়: হে আল্লাহ, আমার ঈমান ও আচরণ পবিত্র করে দিন, আপনার আনুগত্যের জন্য আমাকে বেছে নিন, আর আপনি যা দেন তার জন্য আমাকে শোকরগুজার বানান।"
+          }
+        ]
+      }
+    ]
+  },
   "3:43": {
     "sections": [
       {
