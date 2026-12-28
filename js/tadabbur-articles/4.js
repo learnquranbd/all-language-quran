@@ -14503,6 +14503,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:164": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Name Held for Last",
+          "bn": "শেষে রাখা একটি নাম"
+        },
+        "p": [
+          {
+            "en": "Fourteen Arabic words make up this verse, and it does not begin a new thought. The sentence has been running since 4:163, where Allah tells the Prophet ﷺ that He revealed to him as He revealed to Nuh (AS) and the prophets after him, and then gives a line of names. Harun (AS) is in that line. His brother Musa (AS) is not. The name comes here, at the end of 4:164, in a clause of its own: wa-kallama Allahu Musa taklima, and Allah spoke to Musa with speech.",
+            "bn": "চৌদ্দটি আরবি শব্দের এ আয়াত নতুন কোনো কথা শুরু করে না। বাক্যটি চলছে ৪:১৬৩ থেকে। সেখানে আল্লাহ নবী ﷺ-কে জানান, নূহ (আঃ) ও তাঁর পরের নবীদের কাছে যেমন ওহী পাঠানো হয়েছিল, তাঁর কাছেও তেমনি ওহী পাঠানো হয়েছে। এরপর আসে এক সারি নাম। সেই সারিতে হারূন (আঃ) আছেন, কিন্তু তাঁর ভাই মূসা (আঃ) নেই। নামটি এল এখানে, ৪:১৬৪ আয়াতের শেষে, নিজের আলাদা বাক্যে: ওয়া কাল্লামাল্লাহু মূসা তাকলীমা, আর আল্লাহ মূসার সঙ্গে কথা বলেছেন, সত্যিই কথা বলেছেন।"
+          },
+          {
+            "en": "Between the list and that closing clause stand two groups, each introduced by the word rusulan, messengers. At-Tabari reads them as part of the revelation just described: We revealed to you as We revealed to Nuh, and to messengers We have told you of, and to messengers We have not. He asks why the word is in the accusative and gives two answers. It may follow the sense of the names before it, as if to say We sent you as We sent them; or a verb of telling is understood. Al-Qurtubi gives the same pair, We sent and We told.",
+            "bn": "নামের সারি আর শেষের ওই বাক্যের মাঝখানে আছে দুটি দল। দুটিরই শুরু রুসুলান শব্দে, মানে রাসূলগণ। তাবারী এঁদের আগের ওহীর কথারই অংশ ধরেন: আমি আপনার কাছে ওহী পাঠিয়েছি, যেমন পাঠিয়েছি নূহের কাছে, আর সেই রাসূলদের কাছে যাঁদের কথা আপনাকে বলেছি, এবং সেই রাসূলদের কাছে যাঁদের কথা বলিনি। শব্দটির শেষে যবর কেন, সে প্রশ্ন তুলে তিনি দুটি জবাব দেন। হয় তা আগের নামগুলোর অর্থের অনুসারী, যেন বলা হলো, আপনাকে পাঠিয়েছি যেমন তাঁদের পাঠিয়েছি। নয়তো এখানে বর্ণনা করার একটি ক্রিয়া ঊহ্য আছে। কুরতুবীও এই দুটি কথাই বলেন: আমি পাঠিয়েছি, অথবা আমি বর্ণনা করেছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told Before, in Which Surahs",
+          "bn": "আগে বলা হয়েছে, কোন সূরায়"
+        },
+        "p": [
+          {
+            "en": "Qad qasasnahum 'alayka min qabl: We have already told you of them before. Before what? Ibn Kathir answers, before this verse, and he explains that he means in the Makkan surahs and others. Al-Qurtubi is shorter: he takes it to mean in Makkah. The Muyassar says, in the Qur'an, before this verse. 11:120 says what those stories were told to the Prophet ﷺ for: to make his heart firm.",
+            "bn": "কাদ কাসাসনাহুম আলাইকা মিন কাবল: যাঁদের কথা আমি আপনাকে আগেই বলেছি। কিসের আগে? ইবন কাসীর বলেন, এ আয়াতের আগে, আর ব্যাখ্যা করেন, অর্থাৎ মাক্কী সূরাগুলোতে ও অন্যত্র। কুরতুবীর কথা আরও ছোট: মানে মক্কায়। মুয়াসসার বলে, কুরআনে, এ আয়াতের আগে। নবী ﷺ-কে সেই কাহিনিগুলো কেন শোনানো হয়েছিল, তা বলে দেয় ১১:১২০: তাঁর অন্তর মজবুত করার জন্য।"
+          },
+          {
+            "en": "Ibn Kathir then writes out the prophets whom the Qur'an names, a list the reflection on 4:163 only touches: Adam, Idris, Nuh, Hud, Salih, Ibrahim, Lut, Isma'il, Ishaq, Ya'qub, Yusuf, Ayyub, Shu'ayb, Musa, Harun, Yunus, Dawud, Sulayman, Ilyas, al-Yasa', Zakariya, Yahya and 'Isa, and Muhammad ﷺ, peace be upon them all. He adds that many commentators hold the same of Dhul-Kifl; that question is taken up in the reflection on 21:85.",
+            "bn": "এরপর ইবন কাসীর সেই নবীদের নাম লেখেন, কুরআন যাঁদের নাম বলেছে। ৪:১৬৩ আয়াতের তাদাব্বুর এ তালিকা শুধু ছুঁয়ে গেছে। নামগুলো হলো: আদম, ইদরীস, নূহ, হূদ, সালিহ, ইবরাহীম, লূত, ইসমাঈল, ইসহাক, ইয়াকূব, ইউসুফ, আইয়ূব, শুআইব, মূসা, হারূন, ইউনুস, দাউদ, সুলাইমান, ইলইয়াস, আল-ইয়াসাআ, যাকারিয়া, ইয়াহইয়া ও ঈসা, এবং মুহাম্মাদ ﷺ। তাঁদের সবার উপর শান্তি বর্ষিত হোক। তিনি যোগ করেন, অনেক মুফাসসিরের মতে যুলকিফলও তাঁদের একজন। সে আলোচনা আছে ২১:৮৫ আয়াতের তাদাব্বুরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Messengers Without a Story",
+          "bn": "যাঁদের কাহিনি শোনানো হয়নি"
+        },
+        "p": [
+          {
+            "en": "Then the second group: wa-rusulan lam naqsushum 'alayk, and messengers We have not told you of. Ibn Kathir explains them as others who are not mentioned in the Qur'an. The Muyassar gives a reason without opening it: for a wisdom We willed. As-Sa'di hears something else in the words. That some were told and some were not shows that they were many.",
+            "bn": "তারপর দ্বিতীয় দল: ওয়া রুসুলান লাম নাকসুসহুম আলাইক, আর এমন রাসূলগণ যাঁদের কথা আপনাকে বলিনি। ইবন কাসীরের ব্যাখ্যায় এঁরা অন্য রাসূলগণ, কুরআনে যাঁদের উল্লেখ নেই। মুয়াসসার একটি কারণ জানায়, তবে তা খুলে বলে না: আমার ইচ্ছাকৃত এক হিকমতের জন্য। সাদী কথাটির মধ্যে আরেকটি ইঙ্গিত শোনেন। কারও কথা বলা হয়েছে, কারও কথা বলা হয়নি, এতেই বোঝা যায় তাঁরা ছিলেন অনেক।"
+          },
+          {
+            "en": "Not being told of is not the same as being overlooked. The verse uses one word, rusulan, for both groups. As-Sa'di describes them together, the told and the untold: Allah sent them with good news of happiness in this world and the next for whoever obeyed Him and followed them, and with a warning of misery in both for whoever disobeyed Him and opposed them. A messenger whose name we never hear carried that same trust, and the One who sent him knows him.",
+            "bn": "কারও কথা না বলা মানে তাঁকে ভুলে যাওয়া নয়। দুই দলের জন্যই আয়াতে একই শব্দ, রুসুলান। সাদী তাঁদের একসঙ্গেই বর্ণনা করেন, যাঁদের কথা বলা হয়েছে আর যাঁদের কথা বলা হয়নি। যে আল্লাহর আনুগত্য করে ও রাসূলদের অনুসরণ করে, তার জন্য তাঁরা এনেছেন দুনিয়া ও আখিরাতের সুখের সুসংবাদ। আর যে আল্লাহর অবাধ্য হয় ও তাঁদের বিরোধিতা করে, তাকে সতর্ক করেছেন দুই জগতের দুর্ভাগ্য সম্পর্কে। যে রাসূলের নাম আমরা কোনোদিন শুনব না, তিনিও এই একই আমানত বহন করেছেন। আর যিনি তাঁকে পাঠিয়েছেন, তিনি তাঁকে জানেন।"
+          },
+          {
+            "en": "The same division appears in 40:78, and the reflection there sets it among the comforts given to the Prophet ﷺ. The reflection on 35:24 asks us not to fix the unnamed warners to particular peoples or lands, and the same restraint belongs here. When someone suggests that a famous sage of some land must have been one of the untold messengers, this verse cannot be used to prove it. It says only that we were not told.",
+            "bn": "একই ভাগ আছে ৪০:৭৮ আয়াতে। সেখানকার তাদাব্বুর একে নবী ﷺ-কে দেওয়া সান্ত্বনাগুলোর মধ্যে রাখে। আর ৩৫:২৪ আয়াতের তাদাব্বুর বলে, নাম না জানা সতর্ককারীদের কোনো নির্দিষ্ট জাতি বা দেশের সঙ্গে জুড়ে না দিতে। এখানেও সেই সংযম দরকার। কেউ যদি বলেন, অমুক দেশের বিখ্যাত জ্ঞানী মানুষটি নিশ্চয়ই না-বলা রাসূলদের একজন, তবে এ আয়াত দিয়ে তা প্রমাণ করা যায় না। আয়াত শুধু বলে, আমাদের জানানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Total in the Verse",
+          "bn": "আয়াতে কোনো মোট সংখ্যা নেই"
+        },
+        "p": [
+          {
+            "en": "People naturally ask how many there were. The verse mentions two groups and gives no total. Reports that give a number exist, and they are not set out here; no figure is offered as settled. A parent asked by a child can answer just as simply as the verse does: Allah told us about some of them, He did not tell us about others, and He knows them all.",
+            "bn": "তাঁরা মোট কতজন ছিলেন, এ প্রশ্ন মানুষের মনে আসেই। আয়াত দুটি দলের কথা বলে, মোট সংখ্যা বলে না। সংখ্যা জানায় এমন কিছু বর্ণনা আছে, তবে সেগুলো এখানে তুলে ধরা হলো না। কোনো সংখ্যাকেই এখানে চূড়ান্ত বলে দেখানো হচ্ছে না। সন্তান জিজ্ঞেস করলে মা-বাবাও আয়াতের মতো সহজ করেই বলতে পারেন: আল্লাহ কারও কারও কথা আমাদের জানিয়েছেন, কারও কারও কথা জানাননি, আর তিনি তাঁদের সবাইকে জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb and Its Echo",
+          "bn": "ক্রিয়া আর তার প্রতিধ্বনি"
+        },
+        "p": [
+          {
+            "en": "Wa-kallama Allahu Musa taklima. Arabic can strengthen a verb by following it with its own noun, and that is what happens here: kallama, He spoke, then taklima, a speaking. The noun taklim occurs in the Qur'an only in this verse. Al-Qurtubi says that its meaning here is emphasis. At-Tabari paraphrases the clause in the same pattern, a verb and then its noun: Allah addressed Musa, with His speech, an address.",
+            "bn": "ওয়া কাল্লামাল্লাহু মূসা তাকলীমা। আরবিতে ক্রিয়ার পরে তারই বিশেষ্য এনে কথাটিকে জোরালো করা যায়। এখানে তা-ই হয়েছে: কাল্লামা, তিনি কথা বললেন, তারপর তাকলীমা, কথা বলা। তাকলীম শব্দটি কুরআনে শুধু এ আয়াতেই এসেছে। কুরতুবী বলেন, এখানে এর অর্থ তাকীদ, অর্থাৎ জোর দেওয়া। তাবারীও বাক্যটি বুঝিয়ে বলেন একই ছাঁদে, আগে ক্রিয়া, পরে তার বিশেষ্য: আল্লাহ তাঁর কালাম দিয়ে মূসাকে সম্বোধন করেছেন, সত্যিকার সম্বোধন।"
+          },
+          {
+            "en": "What does the echo do? Al-Baghawi cites al-Farra': the Arabs call whatever reaches a person speech, by whatever road it came, but they do not confirm it with the verbal noun; once that is added, only real speech is meant. His parallel is the verb to want. A wall may be said to want, but not to want with a wanting, because that is a figure of speech. Al-Qurtubi cites an-Nahhas, who reports agreement among the grammarians that a verb confirmed in this way is not figurative.",
+            "bn": "এই পুনরুক্তি কী কাজ করে? বাগাভী আনেন ফাররার কথা: মানুষের কাছে যা-ই পৌঁছায়, যে পথেই পৌঁছাক, আরবরা তাকে কালাম বলে। কিন্তু ক্রিয়ার বিশেষ্য দিয়ে তাকে পাকা করে না। তা যোগ হলে কেবল প্রকৃত কথাই বোঝায়। তাঁর উদাহরণ 'চাওয়া' ক্রিয়াটি। দেয়াল চাইল, এমন বলা যায়। কিন্তু দেয়াল চাওয়ার মতো চাইল, এমন বলা যায় না, কারণ দেয়ালের বেলায় কথাটা রূপক। কুরতুবী আনেন নাহহাসের কথা। তিনি জানান, ব্যাকরণবিদেরা একমত যে এভাবে জোর দেওয়া ক্রিয়া রূপক হয় না।"
+          },
+          {
+            "en": "The Muyassar states the meaning in few words: Allah spoke to His prophet Musa (AS) truly, without an intermediary, and the verse affirms speech as an attribute of Allah, as befits His majesty. It adds no description, and none is added here. The clause itself is very short in Arabic: a verb, the name of Allah, the name of Musa, and the echo.",
+            "bn": "মুয়াসসার অল্প কথায় অর্থটি বলে দেয়: আল্লাহ তাঁর নবী মূসা (আঃ)-এর সঙ্গে সত্যিই কথা বলেছেন, কোনো মাধ্যম ছাড়া। আর আয়াতটি আল্লাহর কালামের সিফাত সাব্যস্ত করে, যেমনটা তাঁর মহিমার উপযুক্ত। এর বেশি কোনো বর্ণনা সেখানে নেই, এখানেও যোগ করা হলো না। আরবিতে বাক্যটি খুবই ছোট: একটি ক্রিয়া, আল্লাহর নাম, মূসার নাম, আর সেই প্রতিধ্বনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Description Has to Stop",
+          "bn": "বর্ণনার সীমা যেখানে"
+        },
+        "p": [
+          {
+            "en": "What was it like? At-Tabari and Ibn Kathir both relay reports that try to answer, several of them going back to Ka'b al-Ahbar, and their content is not repeated here. Ibn Kathir himself remarks that Ka'b was telling from earlier books containing the news of the Children of Israel, and that in them there is lean and fat. A matter about Allah cannot rest on that. The verse says that He spoke and that Musa (AS) was spoken to. It says nothing about the manner.",
+            "bn": "সেই কথা কেমন ছিল? তাবারী ও ইবন কাসীর দুজনেই এমন কিছু বর্ণনা এনেছেন, যেগুলো এর জবাব দিতে চায়। সেগুলোর কয়েকটির উৎস কাব আল-আহবার। কী আছে তাতে, এখানে তা বলা হলো না। ইবন কাসীর নিজেই মন্তব্য করেন, কাব বলছিলেন আগের কিতাব থেকে, যেখানে বনী ইসরাঈলের খবর আছে, আর তাতে ভালো-মন্দ দুই-ই মেশানো। আল্লাহ সম্পর্কে কোনো কথা এর উপর দাঁড়াতে পারে না। আয়াত বলে, তিনি কথা বলেছেন, আর মূসা (আঃ)-এর সঙ্গে সে কথা হয়েছে। ধরন নিয়ে কিছুই বলে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, commenting on 7:144, says the nature of that speech cannot be ascertained by anyone but Allah, and that the best practice is that of the Companions and those who followed them, who left such matters to Allah. The believer affirms what the verse affirms and stops where it stops. 42:11 sets the boundary for every verse of this kind: there is nothing like Him. So no voice we know and no picture we can form is brought in to explain what happened. The request of Musa (AS) to look at his Lord, and the answer he was given, belong to the reflection on 7:143.",
+            "bn": "৭:১৪৪ আয়াতের তাফসীরে মাআরিফুল কুরআন বলে, সেই কথার প্রকৃতি কী ছিল, তা আল্লাহ ছাড়া কেউ নিশ্চিত জানতে পারে না। এ ক্ষেত্রে সবচেয়ে ভালো পথ সাহাবী ও তাঁদের অনুসারীদের পথ। তাঁরা এমন বিষয় আল্লাহর উপর ছেড়ে দিতেন। আয়াত যা সাব্যস্ত করে, মুমিন তা মেনে নেয়, আর আয়াত যেখানে থামে, সেও সেখানে থামে। এ ধরনের সব আয়াতের সীমারেখা টেনে দেয় ৪২:১১: তাঁর মতো কিছুই নেই। তাই কী ঘটেছিল তা বোঝাতে আমাদের চেনা কোনো আওয়াজ বা মনগড়া কোনো ছবি এখানে আনা হয় না। মূসা (আঃ) যে তাঁর রবকে দেখতে চেয়েছিলেন, সে কথা আর তার জবাবের আলোচনা আছে ৭:১৪৩ আয়াতের তাদাব্বুরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Honour, Not a Contest",
+          "bn": "সম্মান, প্রতিযোগিতা নয়"
+        },
+        "p": [
+          {
+            "en": "Why is Musa (AS) mentioned apart? Ibn Kathir answers in a line: this is an honouring of Musa by this description, and it is why he is called al-Kalim. The Muyassar also calls it an honouring. As-Sa'di, who treats this clause in his comment on 4:163, explains the order: after what the prophets share, Allah's revelation, the passage mentions what some were given in particular, the Zabur for Dawud (AS) and speech for Musa (AS), who became known as Kalim ar-Rahman, he to whom the Most Merciful spoke.",
+            "bn": "মূসা (আঃ)-এর কথা আলাদা করে কেন? ইবন কাসীরের জবাব এক লাইনের: এ বর্ণনা দিয়ে মূসা (আঃ)-কে সম্মানিত করা হয়েছে, আর এ কারণেই তাঁকে আল-কালীম বলা হয়। মুয়াসসারও একে সম্মান দেওয়া বলে। সাদী এ বাক্যের আলোচনা করেছেন ৪:১৬৩ আয়াতের তাফসীরে, আর সেখানে কথার ক্রমটি বুঝিয়ে দেন। আগে এসেছে নবীদের সবার যা আছে, আল্লাহর ওহী। তারপর এসেছে কাউকে কাউকে বিশেষভাবে যা দেওয়া হয়েছে: দাউদ (আঃ)-কে যাবূর, আর মূসা (আঃ)-এর সঙ্গে কথা বলা। তাই তিনি কালীমুর রাহমান নামে পরিচিত হন, যাঁর সঙ্গে দয়াময় আল্লাহ কথা বলেছেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an finds the purpose in the setting. They are all prophets, it says, and revelation comes to prophets in different ways: an angel with a message, a written book, or Allah speaking to His messenger directly. Whatever the way, acting on it is obligatory. That answers the demand in 4:153 for a book from the sky. It answers a demand made then, and licenses nothing against any living person or community. Its question reaches everyone who sets terms for how guidance must arrive.",
+            "bn": "মাআরিফুল কুরআন উদ্দেশ্যটি খুঁজে পায় প্রসঙ্গের মধ্যে। তাঁরা সবাই নবী, আর নবীদের কাছে ওহী আসে নানাভাবে: কখনো ফেরেশতা বার্তা নিয়ে আসেন, কখনো আসে লিখিত কিতাব, কখনো আল্লাহ তাঁর রাসূলের সঙ্গে সরাসরি কথা বলেন। যেভাবেই আসুক, সে অনুযায়ী আমল করা ফরয। ৪:১৫৩ আয়াতে আকাশ থেকে কিতাব নামিয়ে আনার যে দাবি, এ তার জবাব। কথাটি সেই সময়ের একটি দাবির জবাব। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। হেদায়াত কীভাবে আসতে হবে, তার শর্ত যে-ই বেঁধে দেয়, প্রশ্নটা তার কাছেও পৌঁছায়।"
+          },
+          {
+            "en": "An honour given to one is no slight to another. 2:253 says that among the messengers are those to whom Allah spoke, and the reflection there gathers what the commentators say about preference, and about not ranking the prophets ourselves. We love Musa (AS) for what Allah gave him, and with the believers of 2:285 we say that we make no distinction between any of His messengers.",
+            "bn": "একজনকে সম্মান দেওয়া মানে আরেকজনকে ছোট করা নয়। ২:২৫৩ বলে, রাসূলদের মধ্যে এমনও আছেন যাঁদের সঙ্গে আল্লাহ কথা বলেছেন। শ্রেষ্ঠত্ব নিয়ে, আর নিজেরা নবীদের মধ্যে তুলনা না করা নিয়ে তাফসীরকারদের কথা সেখানকার তাদাব্বুরে একসঙ্গে আছে। আল্লাহ যা দিয়েছেন তার জন্য আমরা মূসা (আঃ)-কে ভালোবাসি। আবার ২:২৮৫ আয়াতের মুমিনদের সঙ্গে বলি, আমরা তাঁর রাসূলদের কারও মধ্যে পার্থক্য করি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Called by Name at the Fire",
+          "bn": "আগুনের পাশে নাম ধরে ডাক"
+        },
+        "p": [
+          {
+            "en": "The Qur'an tells of that speech in other places, and some have reflections of their own: the call and the nearness in 19:52, the speaking at the appointed time in 7:143. In 20:11 and 28:30 Musa (AS) comes to the fire and is called by his name. In 7:144 the honour comes with an instruction: I have chosen you over the people with My messages and My words, so take what I have given you and be among the grateful.",
+            "bn": "সেই কথা বলার বিবরণ কুরআনের অন্য জায়গাতেও আছে। কয়েকটির আলাদা তাদাব্বুর আছে: ১৯:৫২ আয়াতের ডাক ও নৈকট্য, আর ৭:১৪৩ আয়াতে নির্ধারিত সময়ে কথা বলা। ২০:১১ ও ২৮:৩০ আয়াতে মূসা (আঃ) আগুনের কাছে আসেন, আর তাঁকে নাম ধরে ডাকা হয়। আর ৭:১৪৪ আয়াতে সম্মানের সঙ্গে এসেছে নির্দেশ: আমার বার্তা ও আমার কালাম দিয়ে আমি তোমাকে মানুষের উপর বেছে নিয়েছি, তাই যা দিয়েছি তা ধরো, আর শোকরকারীদের একজন হও।"
+          },
+          {
+            "en": "The narrations that Ibn Kathir brings under this clause could not be confirmed for this article, so they are left out. Two in Sahih al-Bukhari touch its subject in a general way, not as comments on it. In one (6614), the Prophet ﷺ tells how Adam (AS) addressed Musa (AS) as the one Allah favoured with His speech; its wording is in the reflection on 7:145. In the other (7443), from 'Adi ibn Hatim (RA), he ﷺ says that each of us will be spoken to by his Lord, with no interpreter between; its wording is in the reflection on 7:7. That conversation is still ahead of every reader.",
+            "bn": "এ বাক্যের আলোচনায় ইবন কাসীর যেসব বর্ণনা এনেছেন, এ লেখার জন্য সেগুলো যাচাই করা যায়নি, তাই বাদ রাখা হলো। তবে সহীহ বুখারীর দুটি হাদীস সাধারণভাবে বিষয়টি ছুঁয়ে যায়; সেগুলো এ আয়াতের ব্যাখ্যা হিসেবে আসেনি। একটিতে (৬৬১৪) নবী ﷺ জানান, আদম (আঃ) মূসা (আঃ)-কে সম্বোধন করেছিলেন এমন একজন হিসেবে, যাঁকে আল্লাহ তাঁর কালাম দিয়ে অনুগ্রহ করেছেন। এর পুরো কথা আছে ৭:১৪৫ আয়াতের তাদাব্বুরে। অন্যটিতে (৭৪৪৩) আদী ইবন হাতিম (রাঃ)-এর বর্ণনায় নবী ﷺ বলেন, আমাদের প্রত্যেকের সঙ্গে তার রব কথা বলবেন, মাঝে কোনো দোভাষী থাকবে না। এর কথাগুলো আছে ৭:৭ আয়াতের তাদাব্বুরে। সেই আলাপ প্রত্যেক পাঠকের সামনে এখনো বাকি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faith in Those I Cannot Name",
+          "bn": "যাঁদের নাম জানি না, তাঁদেরও মানি"
+        },
+        "p": [
+          {
+            "en": "What does a line about untold messengers do for an ordinary believer? It teaches faith to be larger than information. We believe in messengers whose names and lands we do not know, because Allah says He sent them. It also quiets a certain hunger to be known. People whom Allah chose lived, warned and were patient, and no story of theirs has reached us. If that is no loss to them, then the kindness I did last week that nobody mentioned is no loss to me.",
+            "bn": "না-বলা রাসূলদের নিয়ে একটি লাইন সাধারণ একজন মুমিনের কী কাজে লাগে? এটি শেখায়, ঈমান জানার চেয়ে বড়। যাঁদের নাম জানি না, দেশ জানি না, তাঁদের উপরও আমরা ঈমান আনি, কারণ আল্লাহ বলেছেন তিনি তাঁদের পাঠিয়েছেন। মানুষের কাছে পরিচিত হওয়ার যে ক্ষুধা, সেটিকেও আয়াতটি শান্ত করে। আল্লাহর বেছে নেওয়া মানুষেরা জীবন কাটিয়েছেন, সতর্ক করেছেন, সবর করেছেন, অথচ তাঁদের কোনো কাহিনি আমাদের কাছে পৌঁছায়নি। এতে যদি তাঁদের কোনো ক্ষতি না হয়, তবে গত সপ্তাহে আমার করা যে উপকারের কথা কেউ বলেনি, তাতে আমারও ক্ষতি নেই।"
+          },
+          {
+            "en": "The verse also sends me back to the stories that were told. Out of so many, these were chosen for us. Do I read them as news sent to me, or hurry past because I already know how they end? And when my recitation reaches Musa (AS), can I pause at what was asked of him, to hold what he was given and be grateful? Allah's words have reached me too. What have I done with them today?",
+            "bn": "যে কাহিনিগুলো শোনানো হয়েছে, আয়াতটি আমাকে সেগুলোর কাছেও ফেরত পাঠায়। এত জনের মধ্য থেকে এগুলোই আমাদের জন্য বাছাই করা। আমি কি এগুলো আমার কাছে পাঠানো খবর হিসেবে পড়ি, নাকি শেষটা জানা আছে বলে তাড়াতাড়ি পার হয়ে যাই? আর তিলাওয়াতে যখন মূসা (আঃ)-এর কথা আসে, তাঁর কাছে যা চাওয়া হয়েছিল, সেখানে কি একটু থামতে পারি: যা পেয়েছ তা ধরো, আর শোকর করো? আল্লাহর কালাম আমার কাছেও পৌঁছেছে। আজ আমি তার সঙ্গে কী করেছি?"
+          }
+        ]
+      }
+    ]
+  },
   "4:165": {
     "sections": [
       {

@@ -71363,6 +71363,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Whatever stage you are in, ease or hardship, hold it as a stage and not as home: turn to the One who moves you through it, and prepare for the stages after death.",
     "lessonBn": "স্বস্তি হোক বা কষ্ট, যে ধাপেই থাকুন, তাকে ধাপ হিসেবেই নিন, স্থায়ী ঘর ভাববেন না। যিনি আপনাকে এর ভেতর দিয়ে নিয়ে চলেছেন তাঁর দিকে ফিরুন, আর মৃত্যুর পরের ধাপগুলোর প্রস্তুতি নিন।"
+  },
+  "4:164": {
+    "reflectionEn": "Allah tells His Prophet ﷺ that there were messengers whose stories he had been told, and messengers whose stories he had not. Then one name is lifted out, Musa, to whom Allah spoke. I like knowing everything, and this verse teaches me to believe beyond what I know. Somewhere a messenger warned his people, was patient, and died, and no line about him has reached me. Allah knows him. That is enough. It also humbles me about my own small work, which I so want someone to notice. And the honour given to Musa makes me ask how I treat the words of Allah that have reached me. I was not called at the fire. But I do have His Book, open or closed, within reach of my hand.",
+    "reflectionBn": "আল্লাহ তাঁর নবী ﷺ-কে জানাচ্ছেন, কিছু রাসূলের কাহিনি তাঁকে শোনানো হয়েছে, আর কিছু রাসূলের কাহিনি শোনানো হয়নি। তারপর একটি নাম আলাদা করে তুলে ধরলেন, মূসা (আঃ), যাঁর সঙ্গে আল্লাহ কথা বলেছেন। সবকিছু জেনে ফেলতে আমার ভালো লাগে। এ আয়াত শেখায়, আমার জানার বাইরেও ঈমান আনতে হয়। কোথাও কোনো রাসূল নিজের জাতিকে সতর্ক করেছেন, সবর করেছেন, দুনিয়া ছেড়ে গেছেন, অথচ তাঁর সম্পর্কে একটি কথাও আমার কাছে পৌঁছায়নি। আল্লাহ তাঁকে জানেন, এটুকুই যথেষ্ট। নিজের ছোট কাজগুলো কেউ দেখুক, এই যে আমার এত চাওয়া, আয়াতটি সেখানেও আমাকে নত করে। আর মূসা (আঃ)-এর সম্মান দেখে নিজেকে জিজ্ঞেস করি, আল্লাহর যে কালাম আমার কাছে পৌঁছেছে, তার সঙ্গে আমার আচরণ কেমন? আগুনের পাশে আমাকে ডাকা হয়নি। কিন্তু তাঁর কিতাব আমার হাতের নাগালেই আছে, খোলা হোক বা বন্ধ।",
+    "pointsEn": [
+      "Which messenger named in the Qur'an do I know only by name, and when will I read his story?",
+      "Can I say 'Allah did not tell us' calmly, or do I rush to fill the silence with a guess?",
+      "What good work of mine would I still do if no one ever heard of it?",
+      "Do I honour all the messengers with the same warmth, or only the ones whose stories I grew up with?",
+      "If Allah's words are the gift, what does the way I treat His Book this week say about my gratitude?"
+    ],
+    "pointsBn": [
+      "কুরআনে নাম আসা কোন রাসূলকে আমি শুধু নামেই চিনি? তাঁর কাহিনি কবে পড়ব?",
+      "'আল্লাহ আমাদের জানাননি', কথাটা কি আমি শান্ত মনে বলতে পারি, নাকি অনুমান দিয়ে ফাঁকটা ভরতে ছুটি?",
+      "কেউ কোনোদিন জানবে না জেনেও আমার কোন নেক কাজটা আমি চালিয়ে যেতাম?",
+      "সব রাসূলের প্রতি কি আমার ভালোবাসা সমান উষ্ণ, নাকি ছোটবেলা থেকে যাঁদের কাহিনি শুনেছি শুধু তাঁদের প্রতি?",
+      "আল্লাহর কালামই যদি উপহার হয়, তবে এ সপ্তাহে তাঁর কিতাবের সঙ্গে আমার আচরণ আমার শোকরের কী পরিচয় দেয়?"
+    ],
+    "lessonEn": "Believe in every messenger Allah sent, the ones you were told of and the ones you were not, and treasure the words of Allah that have reached you.",
+    "lessonBn": "আল্লাহর পাঠানো সব রাসূলের উপর ঈমান রাখুন, যাঁদের কথা আপনাকে জানানো হয়েছে আর যাঁদের কথা জানানো হয়নি। আর আল্লাহর যে কালাম আপনার কাছে পৌঁছেছে, তার কদর করুন।"
   }
 };
 
