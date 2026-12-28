@@ -69283,6 +69283,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Qur'an warns everyone, but its warning takes hold in a living heart. Ask Allah to keep yours alive, and let each verse you hear change something.",
     "lessonBn": "কুরআন সবাইকে সতর্ক করে, কিন্তু সেই সতর্কবাণী শিকড় গাড়ে জীবিত অন্তরে। আল্লাহর কাছে চান, তিনি যেন আপনার অন্তরকে জীবিত রাখেন, আর প্রতিটি আয়াত শুনে নিজের কিছু একটা বদলান।"
+  },
+  "62:4": {
+    "reflectionEn": "Something had just been described: a Messenger sent among people who had no Book, reciting to them, purifying them, teaching them, and others still to come who would be counted with them. Then comes one short sentence about all of it. That is the bounty of Allah, and He gives it to whom He wills. No one in the story is told that they earned it, and no one is told that they came too late. I did not choose the century I was born in, or the first person who taught me to say Allah's name. Someone carried this faith until it reached me. If it is a gift, then pride in it makes no sense, and neither does taking it for granted.",
+    "reflectionBn": "একটু আগেই একটা ঘটনার কথা বলা হয়েছে। যাদের কাছে কোনো কিতাব ছিল না, তাদের মাঝে এলেন এক রাসূল। তিনি তাদের আয়াত পড়ে শোনান, পবিত্র করেন, শিক্ষা দেন। আরও মানুষ আসবে, তারাও এদের সঙ্গেই গণ্য হবে। তারপর পুরোটা নিয়ে ছোট্ট একটা বাক্য: এ আল্লাহর অনুগ্রহ, তিনি যাকে ইচ্ছা দেন। এখানে কাউকে বলা হয়নি যে এটা তোমার কামাই, কাউকে বলা হয়নি যে তুমি দেরি করে ফেলেছ। কোন শতাব্দীতে জন্মাব, তা আমি ঠিক করিনি। কার মুখে প্রথম আল্লাহর নাম শিখব, তা-ও না। কেউ একজন এই ঈমান বয়ে এনেছেন, তাই তা আমার কাছে পৌঁছেছে। এ যদি উপহারই হয়, তবে এ নিয়ে অহংকার সাজে না, একে হেলাফেলা করাও সাজে না।",
+    "pointsEn": [
+      "When I list what Allah has given me, how far down the list does my faith appear?",
+      "Who carried this religion to me, and have I ever thanked them or prayed for them?",
+      "Do I treat someone new to the faith as a guest in my house, or as a person given the same gift I was given?",
+      "Whose gift have I been resenting, as if Allah had taken it from my share?",
+      "If my faith was given and not earned, what would looking after it properly mean this week?"
+    ],
+    "pointsBn": [
+      "আল্লাহ আমাকে যা যা দিয়েছেন তার তালিকা করতে বসলে ঈমানের নাম আসে কত নম্বরে?",
+      "এই দ্বীন কার হাত ধরে আমার কাছে পৌঁছেছে? তাঁকে কি কখনো কৃতজ্ঞতা জানিয়েছি, তাঁর জন্য দোয়া করেছি?",
+      "দ্বীনে নতুন আসা মানুষটিকে আমি কি নিজের ঘরের মেহমান ভাবি, নাকি এমন একজন, যিনি আমার মতোই একই উপহার পেয়েছেন?",
+      "কার পাওয়া নিয়ামত দেখে আমার মন খারাপ হচ্ছে, যেন আল্লাহ সেটা আমার ভাগ থেকে কেটে দিয়েছেন?",
+      "ঈমান যদি আমার কামাই না হয়ে তাঁর দান হয়, তবে এ সপ্তাহে তার ঠিকমতো যত্ন নেওয়া মানে কী?"
+    ],
+    "lessonEn": "Count your faith first among the gifts Allah has given you: thank Him for it, take no pride in it over anyone, and be glad when He gives it to someone else.",
+    "lessonBn": "আল্লাহর দেওয়া নিয়ামতের তালিকায় ঈমানকে রাখুন সবার আগে। এর জন্য শোকর করুন, এ নিয়ে কারও উপর বড়াই করবেন না, আর অন্য কেউ তা পেলে খুশি হোন।"
   }
 };
 

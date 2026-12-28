@@ -307,6 +307,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "62:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "Ten Words, One Pointing Word",
+          "bn": "দশ শব্দ, একটি ইশারা"
+        },
+        "p": [
+          {
+            "en": "Dhalika fadlu llahi yu'tihi man yasha'u wa-llahu dhu l-fadli l-'azim: that is the bounty of Allah, which He gives to whom He wills, and Allah is the possessor of great bounty. The verse is ten Arabic words in two short statements, and the word fadl, bounty, stands in both. The first statement opens by pointing backwards. Something has just been described, and the verse says of it only this: it is Allah's, it is a gift, and He chooses who receives it.",
+            "bn": "যালিকা ফাদলুল্লাহি ইউ'তীহি মাই ইয়াশাউ, ওয়াল্লাহু যুল ফাদলিল আযীম: এ আল্লাহর অনুগ্রহ, তিনি যাকে ইচ্ছা তা দেন, আর আল্লাহ মহা অনুগ্রহের মালিক। আরবিতে দশটি শব্দ, ছোট ছোট দুটি বাক্য, আর দুটিতেই আছে ফাদল শব্দটি, যার অর্থ অনুগ্রহ। প্রথম বাক্য শুরুই হয় পেছনের দিকে আঙুল তুলে। একটু আগে কিছু একটা বলা হয়েছে। আয়াত তার সম্পর্কে শুধু এটুকু জানায়: তা আল্লাহর, তা দান, আর কে পাবে তা ঠিক করেন তিনিই।"
+          },
+          {
+            "en": "What has just been described is the sending of a Messenger among the unlettered (62:2) and its reach to others who had not yet joined them (62:3). The reflection on 62:2 covers that sending. None of the commentaries read here reports an occasion of revelation for 62:4. They spend their few lines mostly on one question: what does the word that point to?",
+            "bn": "একটু আগে বলা হয়েছে নিরক্ষরদের মাঝে রাসূল পাঠানোর কথা (৬২:২), আর যারা তখনো তাদের সঙ্গে মেলেনি, তাদের পর্যন্ত সেই রিসালাত পৌঁছানোর কথা (৬২:৩)। রাসূল পাঠানোর আলোচনা ৬২:২ আয়াতের লেখায় আছে। এখানে পড়া কোনো তাফসীর ৬২:৪ নাযিলের আলাদা কোনো উপলক্ষ জানায় না। তাদের অল্প কয়েক লাইনের বেশির ভাগই একটা প্রশ্ন নিয়ে: 'এ' বলে কোন জিনিসটা বোঝানো হলো?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Messenger Himself as Gift",
+          "bn": "রাসূল ﷺ নিজেই যখন উপহার"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir answers with what the passage has just told. The bounty, he says, is the great prophethood that Allah gave to Muhammad ﷺ, and what He singled out his community with by sending him to them. It is one event seen from two sides: the man who was given prophethood, and the people to whom he was sent. It is a gift to both, and the verse credits it to neither of them.",
+            "bn": "ইবন কাসীর উত্তর খোঁজেন ঠিক আগের কথাতেই। তাঁর মতে এই অনুগ্রহ হলো সেই মহান নবুওয়াত, যা আল্লাহ মুহাম্মাদ ﷺ-কে দিয়েছেন। সেই সঙ্গে তাঁকে পাঠিয়ে তাঁর উম্মতকে যে বিশেষ মর্যাদা দিয়েছেন, সেটাও। ঘটনা একটাই, তবে দেখা যায় দুই দিক থেকে: যাঁকে নবুওয়াত দেওয়া হলো, আর যাদের কাছে তাঁকে পাঠানো হলো। দুই পক্ষই উপহার পেয়েছে, অথচ আয়াত এর কৃতিত্ব দুই পক্ষের কাউকেই দেয় না।"
+          },
+          {
+            "en": "The Muyassar writes the reach of the gift into its paraphrase: that sending of the Messenger ﷺ, in the community of the Arabs and others, is a bounty from Allah, which He gives to whom He wills of His servants. On this reading the it in He gives it is the sending itself. A people who had no Book found a teacher standing among them, and the verse calls it bounty, not wage.",
+            "bn": "উপহারটা কত দূর পৌঁছেছে, মুয়াসসার তা নিজের ভাষ্যেই লিখে দেয়: আরব জাতি ও অন্যদের মাঝে রাসূল ﷺ-কে এই যে পাঠানো, এ আল্লাহর পক্ষ থেকে অনুগ্রহ, তিনি তাঁর বান্দাদের মধ্যে যাকে ইচ্ছা তা দেন। এভাবে পড়লে 'তিনি তা দেন' কথার 'তা' হলো রাসূল পাঠানোর ঘটনাটাই। যাদের কোনো কিতাব ছিল না, তারা হঠাৎ দেখল তাদের মাঝেই একজন শিক্ষক দাঁড়িয়ে আছেন। আয়াত এর নাম দিয়েছে অনুগ্রহ, পারিশ্রমিক নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In One Word, the Religion",
+          "bn": "এক শব্দে উত্তর: দ্বীন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari carries a single report on the first statement, with a chain running through 'Ikrimah to Ibn 'Abbas (RA), and its answer is one word long: the bounty is the religion. Al-Baghawi says nearly the same: Islam and guidance. The gift here is not only the sending of the Prophet ﷺ but what he was sent with, the part that stays with a person who never saw him.",
+            "bn": "প্রথম বাক্যটি নিয়ে তাবারী একটিই বর্ণনা আনেন। সূত্রটি ইকরিমা হয়ে ইবন আব্বাস (রাঃ) পর্যন্ত পৌঁছেছে, আর উত্তরটা এক শব্দের: অনুগ্রহ মানে দ্বীন। বাগাভীর কথাও প্রায় তা-ই: ইসলাম ও হিদায়াত। উপহার তাহলে শুধু নবী ﷺ-কে পাঠানো নয়, তিনি যা নিয়ে এসেছেন সেটাও। যে মানুষ তাঁকে কখনো দেখেনি, তার কাছেও এই অংশটুকু থেকে যায়।"
+          },
+          {
+            "en": "Al-Qurtubi opens with a word of Ibn 'Abbas (RA): the bounty is in that Allah joined the non-Arabs to Quraysh. That ties it to the verse just before. Next come the words meaning Islam, and after them, al-Kalbi said this. Either al-Kalbi is passing on the view of Ibn 'Abbas, or Islam is al-Kalbi's own answer. Al-Qurtubi does not say which, and he passes no judgement on the report, so the credit is left open here too.",
+            "bn": "কুরতুবী শুরু করেন ইবন আব্বাস (রাঃ)-এর একটি কথা দিয়ে: আল্লাহ অনারবদের কুরাইশের সঙ্গে মিলিয়ে দিয়েছেন, অনুগ্রহটা সেখানেই। এতে কথাটা জুড়ে যায় ঠিক আগের আয়াতের সঙ্গে। এরপর আছে 'অর্থাৎ ইসলাম', আর তার পরে 'কথাটি কালবী বলেছেন'। হয় কালবী ইবন আব্বাসের মতটিই পৌঁছে দিচ্ছেন, নয়তো 'ইসলাম' উত্তরটি কালবীর নিজের। কোনটি ঠিক, কুরতুবী তা বলেননি। বর্ণনাটি নিয়ে কোনো রায়ও দেননি। তাই কথাটা কার, এখানেও তা খোলা রাখা হলো।"
+          },
+          {
+            "en": "This needs careful hearing. To say that some were joined to others in Islam does not rank Arab above non-Arab, or the reverse, and the verse licenses nothing against any living person or community. The passage names a people who received first and others who would come later, and this verse gives both the same explanation: the bounty of Allah. A gift explained only by the Giver's will leaves nobody a lineage to boast of, and nobody an ancestry to be ashamed of. That is a reader's inference from the wording, not a commentator's statement.",
+            "bn": "কথাটা সাবধানে শোনা দরকার। ইসলামে কিছু মানুষকে অন্যদের সঙ্গে মিলিয়ে দেওয়া হয়েছে মানে এই নয় যে আরব অনারবের চেয়ে বড়, কিংবা অনারব আরবের চেয়ে। জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতিও দেয় না। এখানে এক দল আগে পেয়েছে, আরেক দল পরে আসবে। আর দুই দলের বেলাতেই আয়াতের ব্যাখ্যা এক: আল্লাহর অনুগ্রহ। যে উপহারের কারণ কেবল দাতার ইচ্ছা, তা পেয়ে কারও বংশ নিয়ে গর্ব করার কিছু থাকে না, পূর্বপুরুষ নিয়ে লজ্জা পাওয়ারও কিছু থাকে না। এটা আয়াতের শব্দ থেকে পাঠকের বোঝা, কোনো তাফসীরকারের উক্তি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Revelation, Wealth, Willing Hearts",
+          "bn": "ওহী, সম্পদ আর অনুগত মন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi lists more answers than anyone else read here. Muqatil said the bounty is revelation and prophethood, which stands near Ibn Kathir's reading. Another view, which al-Qurtubi calls the sense of Abu Salih's words, is that it is wealth spent in obedience. The last, given without a name, is people's yielding to affirm the Prophet ﷺ, their entering his religion and their supporting him. He ends with Allah knows best, and prefers none of them.",
+            "bn": "এখানে পড়া তাফসীরগুলোর মধ্যে সবচেয়ে বেশি উত্তর জড়ো করেছেন কুরতুবী। মুকাতিল বলেছেন, এই অনুগ্রহ হলো ওহী ও নবুওয়াত। কথাটা ইবন কাসীরের ব্যাখ্যার কাছাকাছি। আরেকটি মত, কুরতুবীর ভাষায় যা আবু সালিহের কথার মর্ম: এ হলো সেই সম্পদ, যা আল্লাহর আনুগত্যে খরচ হয়। শেষ মতটি তিনি আনেন কারও নাম না নিয়ে: মানুষ যে নবী ﷺ-কে সত্য বলে মেনে নিল, তাঁর দ্বীনে ঢুকল, তাঁকে সাহায্য করল, সেটাই অনুগ্রহ। তিনি শেষ করেন 'আল্লাহই ভালো জানেন' বলে, কোনোটিকে এগিয়ে রাখেন না।"
+          },
+          {
+            "en": "Set side by side, the answers can look like one gift followed along its road: revelation comes to the Prophet ﷺ, he is sent to a people, the religion reaches them, hearts yield to it, and hands spend in obedience. No commentator read here draws that line, and the views should not be melted into one, since each names something different. This article prefers none of them. Whatever that points to, the verse says it is from Allah, and whoever has it was given it.",
+            "bn": "পাশাপাশি রাখলে মনে হয়, উত্তরগুলো যেন একই উপহারের পথ ধরে হাঁটছে। ওহী এলো নবী ﷺ-এর কাছে। তাঁকে পাঠানো হলো মানুষের কাছে। দ্বীন তাদের কাছে পৌঁছাল, মন তা মেনে নিল, তারপর হাত খুলে গেল আল্লাহর আনুগত্যে খরচ করতে। এখানে পড়া কোনো তাফসীরকার অবশ্য এভাবে রেখা টানেননি। মতগুলোকে গুলিয়ে এক করে ফেলাও ঠিক নয়, কারণ প্রতিটি আলাদা জিনিসের নাম নেয়। এই লেখাও কোনোটিকে এগিয়ে রাখে না। 'এ' বলে যা-ই বোঝানো হোক, আয়াত বলে তা আল্লাহর কাছ থেকে, আর যার কাছে আছে, তাকে তা দেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Complaint Met With These Words",
+          "bn": "অভিযোগের জবাবে এই কথাই"
+        },
+        "p": [
+          {
+            "en": "Under the view about wealth, al-Qurtubi brings a report that Muslim records in his Sahih (595), from Abu Salih from Abu Hurayrah (RA). Poor emigrants told the Prophet ﷺ that the wealthy prayed and fasted as they did, and also gave charity and freed slaves. He taught them words of remembrance to say after each prayer. The rest is told by Abu Salih: the poor came back saying the wealthy had heard and done the same, and the Prophet ﷺ answered with the first statement of this verse. Muslim notes another route that folds this part into Abu Hurayrah's own report. The reflection on 50:40 quotes that answer.",
+            "bn": "সম্পদের মতটির সঙ্গে কুরতুবী একটি হাদিস আনেন। মুসলিম তা তাঁর সহীহ গ্রন্থে (৫৯৫) সংকলন করেছেন আবু সালিহের সূত্রে, আবু হুরায়রা (রাঃ) থেকে। গরিব মুহাজিররা নবী ﷺ-কে জানালেন, ধনীরা তাঁদের মতোই নামাজ-রোজা করেন, তার উপর দান করেন, দাসও মুক্ত করেন। তিনি তাঁদের শেখালেন প্রতি নামাজের পরে পড়ার কিছু জিকির। বাকিটুকু আবু সালিহের বলা: গরিবেরা ফিরে এসে জানালেন, ধনীরাও শুনে একই কাজ শুরু করেছেন, আর নবী ﷺ জবাব দিলেন এই আয়াতের প্রথম বাক্যটি দিয়ে। মুসলিম আরেকটি সূত্রের কথাও জানান, যেখানে এই অংশটুকু আবু হুরায়রা (রাঃ)-এর বর্ণনার ভেতরেই মিলিয়ে দেওয়া হয়েছে। জবাবটি ৫০:৪০ আয়াতের লেখায় উদ্ধৃত আছে।"
+          },
+          {
+            "en": "The report does not explain the verse; it shows its words in use. The poor in it are not blamed for coming. They wanted a way to do more good, and they were given one. Nor are the wealthy praised for having money. What was said of them is that they gave and freed, and then they took up the same remembrance. The view itself says wealth spent in obedience, and wealth held back is no part of it.",
+            "bn": "হাদিসটি আয়াতের ব্যাখ্যা দেয় না, আয়াতের কথাগুলো কোথায় কাজে লেগেছে সেটা দেখায়। গরিব সাহাবিরা এসেছিলেন বলে এখানে তাঁদের দোষ ধরা হয়নি। তাঁরা আরও নেকি করার পথ চেয়েছিলেন, পথ পেয়েছেনও। আবার টাকা আছে বলে ধনীদেরও প্রশংসা করা হয়নি। তাঁদের সম্পর্কে বলা হয়েছে, তাঁরা দান করেন, দাস মুক্ত করেন। পরে তাঁরা একই জিকিরও ধরলেন। মতটির ভাষাই হলো, যে সম্পদ আনুগত্যে খরচ হয়। যে সম্পদ আটকে রাখা হয়, তার কথা এখানে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Meant by 'Whom'",
+          "bn": "'যাকে ইচ্ছা' বলতে কাকে"
+        },
+        "p": [
+          {
+            "en": "Man yasha', whom He wills, shows a different face under each reading, though no commentary read here sets it out this way. If the bounty is prophethood, the receiver is Muhammad ﷺ. If it is his being sent, it is the community he was sent to. If it is Islam, it is everyone guided to it; and if it is wealth spent in obedience, it is the person whose hand was opened to give. The verse supplies no list and no name.",
+            "bn": "মাই ইয়াশা, অর্থাৎ যাকে তিনি ইচ্ছা করেন। একেক ব্যাখ্যায় এই 'যাকে'-র চেহারা একেক রকম, যদিও এখানে পড়া কোনো তাফসীর এভাবে সাজিয়ে বলেনি। অনুগ্রহ যদি নবুওয়াত হয়, তবে তিনি মুহাম্মাদ ﷺ। যদি হয় তাঁকে পাঠানো, তবে সেই উম্মত, যাদের কাছে তিনি এলেন। যদি হয় ইসলাম, তবে হিদায়াত পাওয়া প্রত্যেক মানুষ। আর যদি হয় আনুগত্যে খরচ করা সম্পদ, তবে সেই মানুষ, দেওয়ার জন্য যার হাত খুলে দেওয়া হয়েছে। আয়াত কোনো তালিকা দেয় না, কারও নামও নেয় না।"
+          },
+          {
+            "en": "57:21 ends with this whole verse, word for word, after telling people to race toward forgiveness and a Garden prepared for those who believed. 5:54 has the first statement, after describing people whom Allah loves and who love Him, and who strive in His way. So the Qur'an can command the race, and still call the outcome a gift. The effort is asked for, and it does not turn the gift into a debt. Resenting what another was given is treated at 3:73, 4:54, 4:55 and 40:56.",
+            "bn": "৫৭:২১ আয়াতের শেষে এই পুরো আয়াতটিই আছে, হুবহু একই শব্দে। তার আগে মানুষকে বলা হয়েছে ক্ষমা আর জান্নাতের দিকে ছুটতে, যে জান্নাত ঈমানদারদের জন্য তৈরি। ৫:৫৪ আয়াতে আছে প্রথম বাক্যটি। তার আগে আছে এমন মানুষদের কথা, যাদের আল্লাহ ভালোবাসেন, যারা আল্লাহকে ভালোবাসে এবং তাঁর পথে চেষ্টা করে। কুরআন তাহলে দৌড়াতেও বলে, আবার ফলটাকে উপহারও বলে। চেষ্টা চাওয়া হয়েছে ঠিকই, তবে চেষ্টা করলেই উপহারটা পাওনা হয়ে যায় না। অন্যের পাওয়া দেখে মন পোড়ার আলোচনা আছে ৩:৭৩, ৪:৫৪ ও ৪:৫৫, আর ৪০:৫৬ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Saw Him, Those After",
+          "bn": "যারা দেখেছেন, যারা পরে এসেছেন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di looks at the first receivers. Those among whom Allah sent His Messenger, who saw him and met his call at first hand, gained distinctions and virtues in which no one can catch up with them. He ties this to the might and wisdom named at the end of 62:3. Allah did not leave His servants neglected and without purpose; He sent messengers among them, commanded them and forbade them, and that is from His great bounty. On his reading, being told what to do is itself part of the gift.",
+            "bn": "সা'দীর নজর যায় প্রথম দিকের মানুষদের দিকে। যাদের মাঝে আল্লাহ তাঁর রাসূলকে পাঠিয়েছেন, যারা তাঁকে দেখেছেন, তাঁর দাওয়াত সরাসরি পেয়েছেন, তাঁরা এমন বৈশিষ্ট্য ও ফজিলত পেয়েছেন, যাতে আর কেউ তাঁদের নাগাল পাবে না। একে তিনি জোড়েন ৬২:৩ আয়াতের শেষে বলা পরাক্রম ও হিকমতের সঙ্গে। আল্লাহ তাঁর বান্দাদের অবহেলায়, উদ্দেশ্যহীন ছেড়ে দেননি। তাদের মাঝে রাসূল পাঠিয়েছেন, আদেশ করেছেন, নিষেধ করেছেন। এ-ও তাঁর মহা অনুগ্রহেরই অংশ। সা'দীর কথা মানলে, কী করতে হবে তা জানিয়ে দেওয়াটাও উপহারের ভেতরেই পড়ে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, commenting on 62:3 and 62:4 together, turns to those who came later. The others in 62:3 are all the Muslims who will enter Islam until the Last Hour, and their being joined to the first generation is, it says, great good news for those who follow. The first believers have a nearness nobody after them can reach, and the later ones have not been left outside. The report it brings about faith and the Pleiades belongs to 62:3.",
+            "bn": "মাআরিফুল কুরআন ৬২:৩ ও ৬২:৪ একসঙ্গে ব্যাখ্যা করতে গিয়ে পরের মানুষদের কথা বলে। ৬২:৩ আয়াতের 'অন্যরা' হলো কিয়ামত পর্যন্ত যত মানুষ ইসলামে আসবে, সবাই। প্রথম প্রজন্মের সঙ্গে তাদের জুড়ে দেওয়া হয়েছে, আর এই তাফসীরের ভাষায় পরের প্রজন্মের জন্য এ বিরাট সুসংবাদ। প্রথম যুগের মুমিনরা যে নৈকট্য পেয়েছেন, পরে আর কেউ তা পাবে না। আবার পরের লোকদেরও বাইরে ফেলে রাখা হয়নি। ঈমান ও সুরাইয়া নক্ষত্র নিয়ে যে বর্ণনা এতে আছে, সেটি ৬২:৩ আয়াতের আলোচনার অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Beside It, Every Bounty Is Small",
+          "bn": "এর পাশে সব অনুগ্রহই ছোট"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu dhu l-fadli l-'azim: and Allah is the possessor of great bounty. At-Tabari explains its breadth first. Allah is bountiful to His servants, the doer of good among them and the doer of evil, those among whom the Messenger was sent and others besides. Then he explains its size: it is so great that the bounty of everyone who has any is little beside it. After whom He wills comes a bounty that already reaches every servant in some way.",
+            "bn": "ওয়াল্লাহু যুল ফাদলিল আযীম: আর আল্লাহ মহা অনুগ্রহের মালিক। তাবারী আগে বলেন এর বিস্তারের কথা। আল্লাহ তাঁর সব বান্দার উপর অনুগ্রহ করেন, যে ভালো করে তার উপর, যে মন্দ করে তার উপরও। রাসূলকে যাদের মাঝে পাঠানো হয়েছে তাদের উপর, অন্যদের উপরও। তারপর বলেন এর বিশালতার কথা: এ এত বড় যে, যার যত অনুগ্রহই থাকুক, এর পাশে তা সামান্য। 'যাকে ইচ্ছা' বলার পরেই আসে এমন অনুগ্রহের কথা, যা কোনো না কোনোভাবে প্রতিটি বান্দার কাছে আগেই পৌঁছে গেছে।"
+          },
+          {
+            "en": "The Muyassar stresses who owns it: He alone is the possessor of kindness and abundant giving. The same closing words end six verses of the Qur'an: 2:105, 3:74, 8:29, 57:21, 57:29 and this one. What stands before them varies. It may be His choosing for His mercy, the wiping away of misdeeds, a Garden, or the bounty that is in His hand.",
+            "bn": "মালিক কে, মুয়াসসার জোর দেয় সেখানে: একমাত্র তিনিই ইহসান ও অঢেল দানের মালিক। ঠিক এই শেষ কথাগুলো দিয়ে কুরআনের ছয়টি আয়াত শেষ হয়েছে: ২:১০৫, ৩:৭৪, ৮:২৯, ৫৭:২১, ৫৭:২৯ আর এই আয়াত। আগের কথাগুলো একেক জায়গায় একেক রকম। কোথাও রহমতের জন্য তাঁর বেছে নেওয়া, কোথাও গুনাহ মুছে দেওয়া, কোথাও জান্নাত, কোথাও তাঁর হাতে থাকা অনুগ্রহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Greater Than Health and Income",
+          "bn": "সুস্থতা ও রিযিকেরও উপরে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di then weighs this gift against the ones people usually count. It is better, he writes, than Allah's favour to them of sound bodies, ample provision and the other blessings of this world. No blessing is greater than the religion, which is the substance of success and everlasting happiness. He does not belittle health or income; he calls them blessings too. He puts them in order, and many of us, asked to write our own list, would put it the other way round.",
+            "bn": "মানুষ সাধারণত যেসব নিয়ামত গোনে, সা'দী এবার সেগুলোর পাশে এই উপহারকে রাখেন। তিনি লেখেন, শরীরের সুস্থতা, রিযিকের প্রশস্ততা আর দুনিয়ার অন্য সব নিয়ামতের চেয়ে এ উত্তম। দ্বীনের চেয়ে বড় কোনো নিয়ামত নেই, কারণ সফলতা আর চিরস্থায়ী সুখের মূল উপাদান এটাই। সুস্থতা বা আয়-রোজগারকে তিনি ছোট করেননি, সেগুলোকেও নিয়ামতই বলেছেন। তিনি শুধু ক্রমটা ঠিক করে দিয়েছেন। নিজের তালিকা লিখতে বসলে আমাদের অনেকেই হয়তো ক্রমটা উল্টো করে লিখতাম।"
+          },
+          {
+            "en": "Six verses later the surah uses the word again: once the prayer is over, seek from the bounty of Allah (62:10), which many commentators there take as provision. When I last thanked Allah, did I mention the religion, or only the provision? And when someone new to this faith stands beside me in prayer, do I see a guest in my house, or a person given what I was given?",
+            "bn": "ছয়টি আয়াত পরে সূরাটি শব্দটা আবার ব্যবহার করে: নামাজ শেষ হলে আল্লাহর অনুগ্রহ খোঁজো (৬২:১০)। সেখানে অনেক তাফসীরকার এর অর্থ করেছেন রিযিক। শেষবার যখন আল্লাহর শোকর করেছি, দ্বীনের কথা কি বলেছিলাম, নাকি শুধু রিযিকের? আর দ্বীনে নতুন আসা কেউ যখন নামাজে আমার পাশে দাঁড়ায়, আমি কি তাকে নিজের ঘরের মেহমান ভাবি, নাকি এমন একজন, যে আমার মতোই একই উপহার পেয়েছে?"
+          }
+        ]
+      }
+    ]
+  },
   "62:5": {
     "sections": [
       {
