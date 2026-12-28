@@ -9167,6 +9167,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:98": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Sign Is Now You",
+          "bn": "এবার নিদর্শন আপনি নিজে"
+        },
+        "p": [
+          {
+            "en": "So far the signs in this passage have stood outside the listener: the split seed of 6:95, the daybreak of 6:96, the stars of 6:97. Now a sentence opens as 6:97 did, wa huwa alladhi, and it is He who, and the word that follows is ansha'akum, produced you. The listener, who was being shown things, is now among the things shown. That observation is this article's own. The closing words of 6:97, 6:98 and 6:99 are compared in the reflection on 6:99.",
+            "bn": "এ পর্যন্ত নিদর্শনগুলো ছিল শ্রোতার বাইরে: ৬:৯৫ আয়াতে ফেটে যাওয়া বীজ, ৬:৯৬ আয়াতে ভোর, ৬:৯৭ আয়াতে তারকা। এবার বাক্য শুরু হয় ৬:৯৭ আয়াতের মতোই, ওয়া হুওয়াল্লাযী, আর তিনিই সেই সত্তা যিনি। তার পরের শব্দ আনশাআকুম, তোমাদের সৃষ্টি করেছেন। এতক্ষণ যাকে দেখানো হচ্ছিল, সে নিজেই এখন দেখার জিনিস। পর্যবেক্ষণটা এই লেখার নিজের। ৬:৯৭, ৬:৯৮ আর ৬:৯৯ আয়াতের শেষ শব্দগুলো পাশাপাশি দেখা হয়েছে ৬:৯৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "At-Tabari hears a particular audience in the verse. He opens his comment like this: your God, O you who make others equal to Allah, is He who produced you. So before the words describe anything, they argue. The surah began with those who set up equals to their Lord (6:1), and 6:100 will come to the partners people made for Him out of the jinn. Between the two, this verse asks them to look at themselves. In this article's words: who began you, and did anyone share in it?",
+            "bn": "তাবারী এই আয়াতে নির্দিষ্ট একদল শ্রোতার উদ্দেশে কথা শোনেন। তাঁর ব্যাখ্যার শুরু এভাবে: আল্লাহর সমকক্ষ বানাও যারা, শোনো, তোমাদের ইলাহ তিনিই যিনি তোমাদের সৃষ্টি করেছেন। তাই কথাটা বর্ণনা হওয়ার আগে যুক্তি। সূরার শুরুতেই আছে তাদের কথা, যারা নিজেদের রবের সমকক্ষ দাঁড় করায় (৬:১)। আর ৬:১০০ আয়াতে আসবে জিনদের মধ্য থেকে বানানো শরিকদের কথা। দুইয়ের মাঝখানে এই আয়াত তাদের বলে নিজেদের দিকে তাকাতে। এই লেখার ভাষায় প্রশ্নটা হলো: তোমাদের শুরু করেছেন কে, আর তাতে কি কারও ভাগ ছিল?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Begun From One, Grown to Multitudes",
+          "bn": "একজন থেকে শুরু, তারপর অগণিত"
+        },
+        "p": [
+          {
+            "en": "Ansha'a looks to the start of a thing. At-Tabari explains ansha'akum as: He began your creation out of nothing, and brought you into being after you had been nothing. The Muyassar says He began your creation from Adam (AS), whom He made of clay, and you were then a line descending from him. In 4:1, 7:189 and 39:6 the words are khalaqakum, He created you, from one soul. Here alone, with that phrase, the Qur'an says ansha'akum.",
+            "bn": "আনশাআ শব্দের নজর থাকে জিনিসের শুরুর দিকে। তাবারী আনশাআকুমের অর্থ করেন: কোনো কিছু ছাড়াই তিনি তোমাদের সৃষ্টির সূচনা করেছেন, তোমরা কিছুই ছিলে না, তারপর তোমাদের অস্তিত্ব দিয়েছেন। মুয়াসসার বলে, আল্লাহ তোমাদের সৃষ্টি শুরু করেছেন আদম (আঃ) থেকে, যাঁকে তিনি বানিয়েছেন মাটি দিয়ে। এরপর তোমরা ছিলে তাঁরই বংশধারা। ৪:১, ৭:১৮৯ আর ৩৯:৬ আয়াতে একটি প্রাণ থেকে সৃষ্টির কথায় শব্দটি হলো খালাকাকুম, তোমাদের সৃষ্টি করেছেন। এই কথার সঙ্গে আনশাআকুম কুরআনে এসেছে কেবল এখানে।"
+          },
+          {
+            "en": "Who is the one soul? Every commentary read here answers Adam (AS), and at-Tabari has it from as-Suddi and Qatada. Ibn Kathir sets 4:1 beside it, where the mate and the many men and women come next; the reflections on 4:1 and 7:189 tell that part. As-Sa'di dwells on what came of the beginning. From Adam, he says, Allah produced this human stock, which has filled the earth and has not stopped growing, and whose members differ in character, build and qualities so widely that the difference can be neither measured nor fully described.",
+            "bn": "এই একটি প্রাণ কে? এখানে পড়া প্রতিটি তাফসীরের উত্তর আদম (আঃ), আর তাবারী কথাটা আনেন সুদ্দী ও কাতাদা থেকে। ইবন কাসীর পাশে রাখেন ৪:১ আয়াত, যেখানে এরপর আসে তাঁর সঙ্গিনী আর বহু নারী-পুরুষের কথা। সে অংশ আছে ৪:১ ও ৭:১৮৯ আয়াতের আলোচনায়। সেই শুরু থেকে কী হলো, সা'দী সেদিকে তাকান। তাঁর কথায়, আদম থেকে আল্লাহ এই মানবজাতিকে বের করে এনেছেন, যারা পৃথিবী ভরে ফেলেছে, আর এখনো বেড়েই চলেছে। স্বভাবে, গড়নে আর গুণে তারা একে অন্যের থেকে এত আলাদা যে সেই তফাত মেপে শেষ করা যায় না, পুরোপুরি বর্ণনাও করা যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Nouns Without an Address",
+          "bn": "দুটি শব্দ, ঠিকানা বলা নেই"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an explains the two words by their roots. Mustaqarr comes from qarar, and names a place where someone or something rests and stays. Mustawda' comes from wadi'a, a thing left with someone for a few days, and so names a place where something is put for a short time. One word leans towards staying, the other towards being kept until called for. The two stand together in only two verses of the Qur'an, here and in 11:6.",
+            "bn": "মাআরিফুল কুরআন শব্দ দুটি বোঝায় মূল ধরে। মুস্তাকার এসেছে কারার থেকে, মানে এমন জায়গা যেখানে কেউ বা কিছু স্থির হয়ে থাকে। মুস্তাওদা' এসেছে ওয়াদীআ থেকে, অর্থাৎ কারও কাছে কয়েক দিনের জন্য রেখে যাওয়া জিনিস, আমানত। তাই মুস্তাওদা' এমন জায়গা, যেখানে কিছু অল্প সময়ের জন্য রাখা হয়। একটি শব্দের ঝোঁক থেকে যাওয়ার দিকে, অন্যটির ঝোঁক ডাক আসা পর্যন্ত গচ্ছিত থাকার দিকে। কুরআনে শব্দ দুটি পাশাপাশি এসেছে মাত্র দুই আয়াতে, এখানে আর ১১:৬ আয়াতে।"
+          },
+          {
+            "en": "And there the verse stops. Fa-mustaqarrun wa mustawda': it does not say in the womb, or on the earth, or in the grave. In 11:6 the pair is said of every moving creature, and the reflection on that verse gathers the early views of it there. Here it is said of human beings, straight after the soul they came from, and the commentators ask which settling and which keeping are meant.",
+            "bn": "আয়াত সেখানেই থেমে যায়। ফামুস্তাকাররুন ওয়া মুস্তাওদা': গর্ভে, না মাটির উপরে, না কবরে, কিছুই বলা নেই। ১১:৬ আয়াতে এই জোড়া এসেছে প্রতিটি চলমান প্রাণী সম্পর্কে। সেখানে পূর্বসূরিরা কী বলেছেন, তা আছে ওই আয়াতের আলোচনায়। এখানে কথাটা মানুষকে নিয়ে, আর এসেছে ঠিক সেই প্রাণের পরে, যাঁর থেকে সবাই এসেছে। তাফসীরকারদের প্রশ্ন তাই, কোন থিতু হওয়া আর কোন গচ্ছিত থাকার কথা বলা হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Settled One, or Settling Place",
+          "bn": "যে থিতু, নাকি থিতুর জায়গা"
+        },
+        "p": [
+          {
+            "en": "The first word is recited in two ways, and both are reported by the commentaries on this verse. With a fatha on the qaf it is mustaqarr, with a kasra mustaqirr. Al-Baghawi gives the kasra to Ibn Kathir, the reciter and not the commentator, and to the people of Basra, and the fatha to the others. Al-Qurtubi lists eight names for the kasra, among them Ibn Abbas (RA), Sa'id ibn Jubayr, al-Hasan and Abu Amr. At-Tabari puts the reciters of Madinah and Kufa in general behind the fatha, and some of Madinah and some of Basra behind the kasra.",
+            "bn": "প্রথম শব্দটি দুইভাবে পড়া হয়, আর এই আয়াতের তাফসীরগুলোতে দুটি পাঠই আছে। কাফে যবর দিলে মুস্তাকার, যের দিলে মুস্তাকির। বাগাভী যেরের পাঠ দেন কারী ইবন কাসীরকে, যিনি তাফসীরকার ইবন কাসীর নন, আর বসরাবাসীকে। অন্যরা পড়েন যবর দিয়ে। যের দিয়ে যাঁরা পড়েছেন, কুরতুবী তাঁদের আটজনের নাম দেন। তাঁদের মধ্যে আছেন ইবন আব্বাস (রাঃ), সাঈদ ইবন জুবাইর, হাসান ও আবু আমর। তাবারীর হিসাবে মদীনা ও কুফার সাধারণ কারীরা পড়েন যবর দিয়ে, আর মদীনার কেউ কেউ ও বসরার কেউ কেউ যের দিয়ে।"
+          },
+          {
+            "en": "What changes is whether the words name people or places. Al-Baghawi explains the kasra as: among you is one who is settled, and among you one who is deposited. With the fatha it is: you have a settling place and a place of deposit. At-Tabari keeps to people in both. With the fatha it is someone whom Allah has settled, with the kasra someone who has settled. He says each has a sound sense, and he holds the fatha to be the better of the two, because it matches mustawda' and refers both acts to Allah. That preference is his; this article takes no side.",
+            "bn": "তফাতটা হলো, শব্দ দুটি মানুষ বোঝায়, নাকি জায়গা। বাগাভীর ব্যাখ্যায় যের দিয়ে পড়লে অর্থ: তোমাদের একজন থিতু, আরেকজন গচ্ছিত। যবর দিয়ে পড়লে: তোমাদের জন্য আছে থিতু হওয়ার জায়গা আর গচ্ছিত থাকার জায়গা। তাবারী দুই পাঠেই মানুষ বোঝেন। যবর দিলে যাকে আল্লাহ থিতু করেছেন, যের দিলে যে থিতু হয়েছে। তিনি বলেন, দুটিরই সঠিক অর্থ আছে। তবে দুটির মধ্যে যবরকেই তিনি বেশি সঠিক মনে করেন, কারণ তা মুস্তাওদা' শব্দের সঙ্গে মেলে, আর দুটি কাজই তখন আল্লাহর দিকে ফেরে। পছন্দটা তাঁর নিজের। এই লেখা কোনো পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In the Womb, in the Loins",
+          "bn": "মায়ের গর্ভে, পিতার পিঠে"
+        },
+        "p": [
+          {
+            "en": "The early views are many. To make them easier to follow, this article groups them by stage: before birth, up to the grave, and beyond it. The first has the most names behind it: the mustaqarr is in the wombs, the mustawda' in the loins of fathers. At-Tabari carries it from Ibn Abbas by several chains, and from Ikrimah, Sa'id ibn Jubayr, Mujahid, Ata', Ibrahim an-Nakha'i, Qatada, ad-Dahhak, as-Suddi and Ibn Zayd. Al-Qurtubi says most of the commentators hold it, and it is the only view the Muyassar gives.",
+            "bn": "পূর্বসূরিদের মত অনেক। বুঝতে সহজ হবে বলে এই লেখা সেগুলো ভাগ করেছে ধাপ ধরে: জন্মের আগে, কবর পর্যন্ত, আর কবরের পরে। প্রথম ব্যাখ্যার পেছনে নাম সবচেয়ে বেশি: মুস্তাকার মায়ের গর্ভে, মুস্তাওদা' পিতার পৃষ্ঠদেশে। তাবারী এটি আনেন ইবন আব্বাস থেকে কয়েকটি সনদে। আরও আনেন ইকরিমা, সাঈদ ইবন জুবাইর, মুজাহিদ, আতা, ইবরাহীম নাখাঈ, কাতাদা, দাহহাক, সুদ্দী ও ইবন যায়দ থেকে। কুরতুবী বলেন, বেশির ভাগ তাফসীরকারের মত এটাই। মুয়াসসার এ ছাড়া অন্য কোনো মত দেয় না।"
+          },
+          {
+            "en": "Ibn Kathir has most of the same names for the womb and adds Ibn Mas'ud (RA), Abu Abd ar-Rahman as-Sulami, Qays ibn Abi Hazim and Ata' al-Khurasani. All or most of them, he says, took the loins for the second word, and he calls this view the most apparent. Others turn the pair around: settled in the loins, deposited in the womb. Ibn Kathir has this from Ibn Mas'ud and a group, and al-Baghawi relays it too. Another report from Ibn Abbas, which al-Qurtubi takes from al-Mawardi, names no place: the mustaqarr is whoever has been created, the mustawda' whoever has not.",
+            "bn": "গর্ভের অর্থে ইবন কাসীর এঁদের বেশির ভাগের নামই নেন, সঙ্গে যোগ করেন ইবন মাসউদ (রাঃ), আবু আবদুর রহমান সুলামী, কায়স ইবন আবী হাযিম ও আতা খুরাসানীর নাম। তিনি জানান, দ্বিতীয় শব্দে তাঁদের সবাই বা বেশির ভাগই পৃষ্ঠদেশ বুঝেছেন, আর এই মতটিই সবচেয়ে স্পষ্ট। কেউ কেউ জোড়াটা উল্টে দেন: থিতু হওয়া পৃষ্ঠদেশে, গচ্ছিত থাকা গর্ভে। ইবন কাসীর এটি আনেন ইবন মাসউদ ও একদল থেকে, বাগাভীও কথাটা বর্ণনা করেন। ইবন আব্বাসের আরেকটি বর্ণনায় জায়গার কথাই নেই। কুরতুবী তা আনেন মাওয়ার্দী থেকে: মুস্তাকার সে, যাকে সৃষ্টি করা হয়েছে, আর মুস্তাওদা' সে, যাকে সৃষ্টি করা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Earth, Grave, and Last Home",
+          "bn": "মাটি, কবর আর শেষ ঠিকানা"
+        },
+        "p": [
+          {
+            "en": "A second group follows the words on to the grave. In at-Tabari, Ibn Mas'ud says the mustaqarr is the womb and the mustawda' the place where you die, and Ibrahim says the same of the pair in 11:6. Al-Baghawi has Ibn Mas'ud's view as in the womb until birth, and in the grave until the raising. Al-Qurtubi remarks that this explanation points to the fatha. Sa'id ibn Jubayr draws the line elsewhere: people are deposited while in men's loins, and once they come to rest in wombs, on the earth or inside it, they have settled.",
+            "bn": "দ্বিতীয় ভাগের মতগুলো শব্দ দুটিকে কবর পর্যন্ত নিয়ে যায়। তাবারীতে ইবন মাসউদ বলেন, মুস্তাকার গর্ভ, আর মুস্তাওদা' সেই জায়গা যেখানে তুমি মারা যাবে। ১১:৬ আয়াতের জোড়াটি নিয়ে ইবরাহীমও তা-ই বলেন। বাগাভীতে ইবন মাসউদের কথাটা এমন: জন্ম পর্যন্ত গর্ভে, আর আবার ওঠানো পর্যন্ত কবরে। কুরতুবী বলেন, এই ব্যাখ্যা যবরের পাঠের দিকে ইঙ্গিত করে। সাঈদ ইবন জুবাইর রেখাটা টানেন অন্য জায়গায়। পুরুষের পৃষ্ঠদেশে থাকা অবস্থায় মানুষ গচ্ছিত। গর্ভে, মাটির উপরে বা মাটির ভেতরে এসে স্থির হলে সে থিতু।"
+          },
+          {
+            "en": "In another view the settling is on the earth and the deposit is with Allah. At-Tabari gives this from Ibn Abbas and Mujahid, and al-Baghawi supports Mujahid's words with 2:36, where the earth is a settling place for a while. Al-Hasan puts the settling in the grave and the deposit in this world. He used to say, al-Baghawi tells us, that the son of Adam is a deposit with his family and will soon join his companion.",
+            "bn": "আরেক মতে থিতু হওয়া পৃথিবীতে, আর গচ্ছিত থাকা আল্লাহর কাছে। তাবারী এটি আনেন ইবন আব্বাস ও মুজাহিদ থেকে। মুজাহিদের কথার পক্ষে বাগাভী আনেন ২:৩৬ আয়াত, যেখানে পৃথিবী কিছুকালের জন্য থাকার জায়গা। হাসানের মতে থিতু হওয়া কবরে, আর গচ্ছিত থাকা দুনিয়ায়। বাগাভী জানান, তিনি বলতেন, আদম সন্তান তার পরিবারের কাছে আমানত, শিগগিরই সে তার সঙ্গীর সঙ্গে গিয়ে মিলবে।"
+          },
+          {
+            "en": "The third group looks past the grave. One view, which al-Baghawi leaves unnamed, makes the grave the deposit and the Garden or the Fire the settling, citing 25:76 and 25:66. As-Sa'di's own reading is close to it. The mustaqarr is the Home beyond which there is no other, and people were brought into this world to work for it. Loins, wombs, the world and the barzakh are all a deposit, which does not stay fixed but is moved on until it is brought there. Ma'arif reports the same choice from Qadi Thana'ullah Panipati's Tafsir Mazhari.",
+            "bn": "তৃতীয় ভাগের দৃষ্টি কবরের পরে। একটি মত বাগাভী আনেন কারও নাম না নিয়ে: কবর হলো গচ্ছিত থাকার জায়গা, আর জান্নাত বা জাহান্নাম থিতু হওয়ার, ২৫:৭৬ ও ২৫:৬৬ আয়াতের ভিত্তিতে। সা'দীর নিজের ব্যাখ্যা এর কাছাকাছি। মুস্তাকার সেই ঘর, যার পরে আর কোনো ঘর নেই, আর মানুষকে দুনিয়ায় আনা হয়েছে তার জন্যই কাজ করতে। পৃষ্ঠদেশ, গর্ভ, দুনিয়া আর বারযাখ, সবই আমানত হিসেবে রাখা। সেখানে কেউ স্থায়ী হয় না, একটি থেকে আরেকটিতে সরতে সরতে শেষে ওই ঘরে পৌঁছায়। কাজী সানাউল্লাহ পানিপতীর তাফসীর মাযহারী থেকে মাআরিফুল কুরআন একই পছন্দের কথা জানায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When No Single Meaning Is Named",
+          "bn": "যখন একটি অর্থ বেঁধে দেওয়া নেই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own preference is not to single out any of these. Allah, he says, meant by the two words all the creation He produced from one soul, settled and deposited, and did not single out one sense. Some people are settled in the womb and deposited in the loins, some settled on the earth or within it, some settled in the grave. Each comes under the general wording, unless a report arrives that must be accepted and that narrows it. On 11:6 he does prefer one sense, as the reflection on it explains.",
+            "bn": "তাবারীর নিজের পছন্দ হলো, এগুলোর কোনো একটিকে আলাদা করে বেছে না নেওয়া। তাঁর কথায়, এক প্রাণ থেকে যত মানুষ আল্লাহ সৃষ্টি করেছেন, থিতু আর গচ্ছিত, দুই শব্দে তিনি তাদের সবাইকে বুঝিয়েছেন। কোনো একটি অর্থ আলাদা করে দেননি। কেউ গর্ভে থিতু আর পৃষ্ঠদেশে গচ্ছিত, কেউ মাটির উপরে বা ভেতরে থিতু, কেউ থিতু কবরে। সবাই এই ব্যাপক শব্দের আওতায় পড়ে, যদি না এমন কোনো বর্ণনা আসে যা মেনে নেওয়া জরুরি আর যা অর্থটাকে সীমিত করে। ১১:৬ আয়াতে তিনি অবশ্য একটি অর্থকেই এগিয়ে রাখেন। সে কথা আছে সেখানকার আলোচনায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an also finds room in the words for all these sayings; the wording allows many possibilities, it says, and that is why the commentators differ. After the view of the Mazhari, with 84:19, stage after stage, in its support, it draws a picture of its own. Until people reach the Hereafter they are travellers all their lives, and even when they seem at rest they are passing through the stages of a long journey. This article takes no side between the views.",
+            "bn": "মাআরিফুল কুরআনও বলে, শব্দগুলোতে এই সব মতেরই জায়গা হয়। শব্দে অনেক অর্থের সম্ভাবনা আছে, তাফসীরকারদের কথাও তাই আলাদা আলাদা। মাযহারীর মতের সমর্থনে সেখানে আছে ৮৪:১৯ আয়াত, এক ধাপের পর আরেক ধাপ। তারপর মাআরিফ নিজের ভাষায় একটা ছবি আঁকে। আখিরাতে পৌঁছানোর আগে মানুষ সারা জীবনই মুসাফির। যখন তাকে স্থির মনে হয়, তখনো সে এক দীর্ঘ সফরের ধাপ পেরোচ্ছে। মতগুলোর মধ্যে এই লেখা কোনো পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Family Older Than Another",
+          "bn": "কোনো বংশ অন্যটির চেয়ে পুরোনো নয়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here turns this verse against pride in ancestry. The thought is this article's own. If everyone was begun from one soul, then no family line reaches back further than any other. A surname can be loved, but it cannot be a rank. The reflection on 4:1 sets 49:13 beside this shared origin, where honour goes by taqwa.",
+            "bn": "এখানে পড়া কোনো তাফসীর এই আয়াতকে বংশগর্বের জবাব হিসেবে আনেনি। ভাবনাটা এই লেখার নিজের। সবার শুরু যদি এক প্রাণ থেকে হয়, তাহলে কোনো বংশের শিকড় অন্য বংশের চেয়ে পুরোনো হতে পারে না। বংশের নামকে ভালোবাসা যায়, তাকে মর্যাদার মাপকাঠি বানানো যায় না। ৪:১ আয়াতের আলোচনায় এই একই উৎসের পাশে রাখা হয়েছে ৪৯:১৩ আয়াত, যেখানে সম্মানের মাপ তাকওয়া।"
+          },
+          {
+            "en": "The verse argues with people who set up equals to Allah, and it describes how all human beings were made, those people included. It licenses nothing against any living person or community, over belief, colour, descent or anything else. At-Tabari's closing remark points the other way: the marvels of colour and form that Allah made from the one soul are there to be learned from. Difference, read like that, tells about the Maker and gives nobody a reason to look down.",
+            "bn": "আয়াতটি যুক্তি দেয় তাদের সামনে, যারা আল্লাহর সমকক্ষ দাঁড় করায়। আর বর্ণনা দেয় সব মানুষের সৃষ্টির, তারাও যার মধ্যে আছে। বিশ্বাস, রং, বংশ বা অন্য কিছুর অজুহাতে জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। তাবারীর শেষ কথাটা বরং উল্টো দিকে নেয়: একটি প্রাণ থেকে আল্লাহ রং আর চেহারার যত বিস্ময় বানিয়েছেন, সেগুলো শিক্ষা নেওয়ার জন্য। এভাবে দেখলে মানুষে মানুষে তফাত তাদের স্রষ্টার কথা বলে। কাউকে ছোট করে দেখার কারণ তা কারও হাতে তুলে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For People Who Take It In",
+          "bn": "যারা কথাটা মনে গেঁথে নেয়"
+        },
+        "p": [
+          {
+            "en": "Li-qawmin yafqahun: for a people who understand. At-Tabari says they grasp where the proofs fall and where the lessons lie. Ibn Kathir says they understand Allah's speech and its meaning and hold on to it, and as-Sa'di that they understand His signs and His proofs from Him. At-Tabari adds where it leads: they come to know that this is the work of One who has no like and no partner, to be joined with Him in worship. 6:97 ended with those who know; none of the commentaries read here explains the change of word.",
+            "bn": "লিকাওমিন ইয়াফকাহূন: সেই মানুষদের জন্য, যারা বোঝে। তাবারীর কথায়, তারা ধরতে পারে প্রমাণ কোথায় আর শিক্ষা কোথায়। ইবন কাসীর বলেন, তারা আল্লাহর কালাম ও তার অর্থ বোঝে আর মনে ধরে রাখে। সা'দী বলেন, তারা আল্লাহর কাছ থেকে তাঁর নিদর্শন আর প্রমাণ বুঝে নেয়। বোঝার ফল কী, তাবারী সেটাও জানান: তারা জেনে যায়, এ কাজ এমন একজনের যাঁর কোনো তুলনা নেই, কোনো শরিকও নেই যাকে ইবাদতে তাঁর সঙ্গে জোড়া যায়। ৬:৯৭ শেষ হয়েছিল যারা জানে তাদের কথায়। শব্দটা কেন বদলাল, এখানে পড়া কোনো তাফসীর তা বলেনি।"
+          },
+          {
+            "en": "None of these commentaries attaches a hadith of the Prophet ﷺ to the verse, so none is quoted. What remains is a small exercise, this article's own. Look at the place where you are now, the house, the work, the people at the table, and hold it as something kept with you for a time. Then greet the next stranger as someone who began where you did.",
+            "bn": "এই তাফসীরগুলোর কোনোটি আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি, তাই কোনো হাদীস উদ্ধৃত হলো না। বাকি থাকে ছোট একটা অনুশীলন, সেটা এই লেখার নিজের প্রস্তাব। তাকান এখনকার জায়গাটার দিকে: ঘর, কাজ, খাবার টেবিলের মানুষগুলো। ভাবুন, এসব কিছুদিনের জন্য আপনার কাছে রাখা। এরপর যে অচেনা মানুষটির সঙ্গে দেখা হবে, তাকে সালাম দিন এমন একজন ভেবে, যার শুরু আপনার শুরুর জায়গাতেই।"
+          }
+        ]
+      }
+    ]
+  },
   "6:99": {
     "sections": [
       {

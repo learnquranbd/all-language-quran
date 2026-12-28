@@ -71203,6 +71203,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "If your life is a mixture of good and bad, do not despair and do not pretend: own your sins before Allah, keep doing good, and hope in Him.",
     "lessonBn": "জীবন যদি ভালো-মন্দে মেশানো হয়, নিরাশ হবেন না, আবার ভানও করবেন না। আল্লাহর সামনে নিজের গুনাহ মেনে নিন, নেক আমল চালিয়ে যান, আর তাঁর কাছেই আশা রাখুন।"
+  },
+  "6:98": {
+    "reflectionEn": "I did not choose where I began. Before I could speak, before I had a name, I was being kept somewhere, and then moved on to somewhere else. The verse says all of us were produced from one soul, and then it gives only two words: a place of settling, and a place of being stored. It does not tell me which of my addresses is which. The house I am sitting in feels like the first. It may well be the second. A thing left in storage is looked after, and one day it is collected. So I look at the people around me, all of us from one beginning, all of us on the way somewhere, and I ask how I would live today if I remembered both.",
+    "reflectionBn": "আমার শুরু কোথায় হবে, তা আমি ঠিক করিনি। মুখে কথা ফোটার আগে, নাম পাওয়ারও আগে কোথাও আমাকে রাখা হয়েছিল। তারপর সেখান থেকে সরিয়ে আনা হয়েছে আরেক জায়গায়। আয়াত বলে, আমরা সবাই এক প্রাণ থেকে এসেছি। তারপর দেয় মাত্র দুটি শব্দ: থিতু হওয়ার জায়গা, আর গচ্ছিত থাকার জায়গা। আমার কোন ঠিকানা কোনটি, তা বলে দেয় না। যে ঘরে বসে আছি, সেটাকে প্রথমটি মনে হয়। হতে পারে সেটা আসলে দ্বিতীয়টি। গচ্ছিত জিনিসের যত্ন নেওয়া হয়, আবার একদিন তা ফিরিয়েও নেওয়া হয়। তাই চারপাশের মানুষগুলোর দিকে তাকাই। সবার শুরু এক, সবাই কোথাও না কোথাও যাচ্ছি। এই দুটি কথা মনে থাকলে আজকের দিনটা আমি কীভাবে কাটাতাম?",
+    "pointsEn": [
+      "Which place in my life do I treat as permanent, though I know I will be moved on from it?",
+      "When I feel proud of my family name, do I remember that every other family goes back to the same single soul?",
+      "Whom do I look down on, quietly, as if they had come from somewhere else?",
+      "If my body, my time and my loved ones were left with me for safekeeping, what would I handle more gently this week?",
+      "What have I seen about my own beginnings that should have made me understand, and not only know?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন জায়গাটাকে আমি চিরস্থায়ী ধরে বসে আছি, অথচ জানি সেখান থেকে আমাকে সরতে হবে?",
+      "বংশের নাম নিয়ে গর্ব হলে কি মনে পড়ে, অন্য সব পরিবারও ওই একই প্রাণে গিয়ে মেলে?",
+      "মনে মনে কাকে আমি ছোট করে দেখি, যেন সে অন্য কোথাও থেকে এসেছে?",
+      "আমার শরীর, সময় আর প্রিয় মানুষগুলো যদি আমার কাছে আমানত হয়ে থাকে, এ সপ্তাহে কোনটির যত্ন আরও কোমল হাতে নেব?",
+      "নিজের শুরু সম্পর্কে এমন কী দেখেছি, যা শুধু জানার নয়, বোঝারও ছিল?"
+    ],
+    "lessonEn": "Remember that you and everyone you meet began from one soul, and live in this world as someone kept here for a while, not as someone who has arrived.",
+    "lessonBn": "মনে রাখুন, আপনি আর আপনার দেখা প্রতিটি মানুষ এক প্রাণ থেকে এসেছেন। দুনিয়ায় এমনভাবে থাকুন যেন কিছুদিনের জন্য এখানে রাখা হয়েছে, পৌঁছে যাননি।"
   }
 };
 
