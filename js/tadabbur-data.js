@@ -71383,6 +71383,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Believe in every messenger Allah sent, the ones you were told of and the ones you were not, and treasure the words of Allah that have reached you.",
     "lessonBn": "আল্লাহর পাঠানো সব রাসূলের উপর ঈমান রাখুন, যাঁদের কথা আপনাকে জানানো হয়েছে আর যাঁদের কথা জানানো হয়নি। আর আল্লাহর যে কালাম আপনার কাছে পৌঁছেছে, তার কদর করুন।"
+  },
+  "11:38": {
+    "reflectionEn": "A man is building a ship on dry ground, because his Lord told him to. The great men of his people stroll past, and each time they pass, they laugh. He has no water to show them and no proof they would accept. He has the next plank. His answer is short: the laughing will not always run in this direction. That is a prophet warning about an end Allah had told him of, and nobody else has been handed that sentence to use on people. What is left for me is the other half of the scene: the work that did not stop. Some good things look foolish until the day they are needed. Can I keep building one while people smile?",
+    "reflectionBn": "শুকনো মাটিতে একজন মানুষ নৌকা বানাচ্ছেন, কারণ তাঁর রব তাঁকে হুকুম দিয়েছেন। জাতির বড় মানুষেরা পাশ দিয়ে হেঁটে যায়, আর যতবার যায়, ততবার হাসে। দেখানোর মতো পানি তাঁর কাছে নেই, তারা মেনে নেবে এমন প্রমাণও নেই। আছে শুধু পরের তক্তাটা। তাঁর জবাব ছোট: হাসি চিরকাল এক দিকেই বইবে না। এ এক নবীর সতর্কবাণী, এমন এক পরিণতি নিয়ে, যা আল্লাহ তাঁকে জানিয়েছিলেন। মানুষের উপর চালানোর জন্য এ বাক্য আর কারও হাতে দেওয়া হয়নি। আমার জন্য থাকে দৃশ্যের অন্য দিকটা: যে কাজ থামেনি। কিছু ভালো কাজ দরকারের দিনটা আসার আগ পর্যন্ত বোকামি মনে হয়। লোকে মুচকি হাসলেও আমি কি তেমন একটা কাজ চালিয়ে যেতে পারি?",
+    "pointsEn": [
+      "Which good work have I slowed down or hidden because somebody laughed at it?",
+      "When I am mocked, do I spend my strength on a clever reply or on the next piece of the work?",
+      "Whom have I smiled at this year for an effort whose reason I never asked about?",
+      "Is there honest work I look down on, or would be embarrassed to be seen doing?",
+      "Do I need others to see the point before I obey, or is it enough that Allah has asked it?"
+    ],
+    "pointsBn": [
+      "কেউ হেসেছিল বলে কোন ভালো কাজটা আমি ধীর করে ফেলেছি, কিংবা লুকিয়ে রেখেছি?",
+      "আমাকে নিয়ে ঠাট্টা হলে আমার শক্তি যায় কোথায়, চোখা জবাব খুঁজতে, নাকি কাজের পরের ধাপে?",
+      "এ বছর কার চেষ্টা দেখে মুচকি হেসেছি, অথচ কেন সে তা করছে একবারও জিজ্ঞেস করিনি?",
+      "এমন কোনো সৎ কাজ কি আছে যাকে আমি ছোট চোখে দেখি, কিংবা যা করতে গিয়ে কেউ দেখে ফেললে লজ্জা পেতাম?",
+      "আল্লাহর কথা মানার আগে কি আমার চাই যে অন্যরাও এর মানে বুঝুক, নাকি তিনি চেয়েছেন, এটুকুই যথেষ্ট?"
+    ],
+    "lessonEn": "Keep at the work Allah has asked of you while others laugh, and do not mock them back. The prophet's warning rested on what Allah had told him; it is no licence for us.",
+    "lessonBn": "আল্লাহ যে কাজ চেয়েছেন, লোকে হাসলেও তা চালিয়ে যান, পাল্টা ঠাট্টা করবেন না। নবীর সতর্কবাণীর ভিত্তি ছিল আল্লাহর জানানো খবর। আমাদের জন্য তা ঠাট্টার অনুমতি নয়।"
   }
 };
 

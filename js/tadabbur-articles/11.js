@@ -3687,6 +3687,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:38": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Order Becomes a Workshop",
+          "bn": "হুকুম থেকে কাজের ময়দানে"
+        },
+        "p": [
+          {
+            "en": "Verse 11:37 gave the order: construct the ship. Verse 11:38 opens with the order being carried out, in the same verb: wa yasna'u al-fulk, and he constructs the ship. As-Sa'di marks the join in a few words: so he complied with his Lord's command and set about making the ship. Al-Qurtubi says the same: he began to make it. In 19 Arabic words the verse then gives the laughter that met the work and the first half of the reply. The rest of that reply is 11:39.",
+            "bn": "১১:৩৭ আয়াতে হুকুম এসেছিল: নৌকা তৈরি কর। ১১:৩৮ শুরুই হয় সেই হুকুম পালনের দৃশ্য দিয়ে, একই ক্রিয়ায়: ওয়া ইয়াসনাউল ফুলক, আর তিনি নৌকা তৈরি করছেন। সা'দী অল্প কথায় জোড়টা ধরিয়ে দেন: তিনি তাঁর রবের হুকুম মানলেন, আর নৌকা বানাতে লেগে গেলেন। কুরতুবীও বলেন, তিনি বানাতে শুরু করলেন। আরবিতে ১৯ শব্দের এই আয়াতে এরপর আসে কাজ দেখে তাদের হাসি, আর জবাবের প্রথম অর্ধেক। জবাবের বাকিটা ১১:৩৯ আয়াতে।"
+          },
+          {
+            "en": "Al-Baghawi fills in the workshop. When Allah commanded him, Nuh (AS) turned to the work of the ship and was taken up with it, away from his people; he cut the wood, beat the iron and prepared the pitch and whatever else a ship needs, while his people kept passing him at it. At-Tabari carries nearly the same picture through Ibn Ishaq. It is a report about the scene, not a saying of the Prophet ﷺ. The reports on the ship's size, wood and years do not agree and none is established here; the reflection on 11:37 sets several of them out.",
+            "bn": "কাজের ময়দানের ছবিটা বাগাভী ভরিয়ে দেন। আল্লাহ হুকুম দিলে নূহ (আঃ) নৌকার কাজে মন দিলেন, জাতির দিক থেকে মন সরিয়ে তাতেই মগ্ন হলেন। কাঠ কাটেন, লোহা পেটান, আলকাতরা আর নৌকার বাকি সরঞ্জাম জোগাড় করেন। তাঁর জাতি পাশ দিয়ে যায় আর তাঁকে এই কাজেই দেখে। তাবারী ইবন ইসহাকের সূত্রে প্রায় একই ছবি আনেন। এটি দৃশ্যটির এক বর্ণনা, নবী ﷺ-এর বাণী নয়। নৌকার মাপ, কাঠ আর কত বছর লেগেছিল, এ নিয়ে বর্ণনাগুলো পরস্পর মেলে না, এখানে এর কোনোটিই প্রতিষ্ঠিত তথ্য নয়। কয়েকটি বর্ণনা সাজানো আছে ১১:৩৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Time They Walked Past",
+          "bn": "যতবার পাশ দিয়ে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "The laughter has a rhythm, and one word carries it: kullama, whenever, every time. Kullama marra 'alayhi mala'un min qawmihi sakhiru minhu: every time an assembly of his people passed by him, they mocked him. At-Tabari explains the mala' as a group of the great men of his people, and al-Muyassar uses nearly the same words. So the mockers here are the men others look to. At 11:27 the same word, al-mala', names those who first told him he was only a man like themselves.",
+            "bn": "এ হাসির একটা তাল আছে, আর তা ধরে রেখেছে একটি শব্দ: কুল্লামা, যখনই, যতবার। কুল্লামা মাররা আলাইহি মালাউম মিন কাওমিহী সাখিরূ মিনহু: তাঁর জাতির নেতাদের কোনো দল যতবার তাঁর পাশ দিয়ে যেত, ততবার তাঁকে নিয়ে ঠাট্টা করত। তাবারীর ব্যাখ্যায় মালা হলো জাতির বড় মানুষদের এক দল। মুয়াসসারও প্রায় একই শব্দে বলে। তাহলে ঠাট্টা করছে তারাই, অন্যরা যাদের দিকে তাকিয়ে থাকে। ১১:২৭ আয়াতেও এই মালা শব্দেই এসেছে তাদের কথা, যারা প্রথমে তাঁকে বলেছিল, তুমি তো আমাদের মতোই একজন মানুষ।"
+          },
+          {
+            "en": "Set this beside 71:7, where Nuh (AS) speaks of his years of calling: every time I called them so that You might forgive them, they put their fingers in their ears. The word there is kullama too. Every time he called, they stopped their ears; every time they pass, they find something to laugh at. They would not listen to him, yet they did not leave him alone. The verse records no plank put down on account of it. It only says that he builds, and that they mock.",
+            "bn": "এর পাশে রাখুন ৭১:৭, যেখানে নূহ (আঃ) নিজের দাওয়াতের বছরগুলোর কথা বলছেন: আমি যতবার তাদের ডেকেছি, যাতে আপনি তাদের ক্ষমা করেন, তারা কানে আঙুল দিয়েছে। সেখানেও শব্দটি কুল্লামা। তিনি যতবার ডেকেছেন, তারা কান বন্ধ করেছে। তারা যতবার পাশ দিয়ে যায়, হাসির কিছু একটা পেয়ে যায়। তাঁর কথা শুনতে তারা রাজি নয়, আবার তাঁকে শান্তিতে থাকতেও দেয় না। এর জন্য একটি তক্তাও তিনি নামিয়ে রেখেছেন, আয়াতে এমন কথা নেই। আছে শুধু এটুকু: তিনি বানাচ্ছেন, আর তারা ঠাট্টা করছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Exactly Was So Funny",
+          "bn": "হাসির কারণটা কী ছিল"
+        },
+        "p": [
+          {
+            "en": "The verse does not say why they laughed; the commentators do, each in his own way. At-Tabari has them ask: have you turned carpenter after prophethood, and do you build the ship on land? Al-Baghawi has them say: this man who claims to be a prophet has become a carpenter. Al-Qurtubi sets out two views and chooses neither. The first is this: they saw him building his ship on dry land, so they made fun of him and said, Nuh, after prophethood you have become a carpenter.",
+            "bn": "তারা কেন হাসত, আয়াত তা বলে না। বলেন তাফসীরকারেরা, যে যাঁর মতো করে। তাবারীর বর্ণনায় তারা জিজ্ঞেস করে: নবুয়তের পরে কি কাঠমিস্ত্রি হয়ে গেলে, আর নৌকা বানাচ্ছ ডাঙায়? বাগাভীর বর্ণনায় তারা বলে: এই যে লোক নিজেকে নবী বলে দাবি করে, সে তো কাঠমিস্ত্রি হয়ে গেছে। কুরতুবী দুটি মত তুলে ধরেন, কোনোটি বেছে নেন না। প্রথমটি এটাই: তারা তাঁকে শুকনো ডাঙায় নৌকা বানাতে দেখে বিদ্রূপ করত আর বলত, হে নূহ, নবুয়তের পরে তুমি কাঠমিস্ত্রি হলে।"
+          },
+          {
+            "en": "Al-Qurtubi's second view is about the thing itself. They had never seen a ship built, so they asked what he was making. He said: I am building a house that walks on water. They were astonished at his words and mocked him. Al-Baghawi carries the same exchange with the words it is reported, and there they laugh. Al-Qurtubi adds a statement from Ibn 'Abbas (RA), that before the flood there was no river or sea on the earth, and that this was why they mocked. It is given here as his report.",
+            "bn": "কুরতুবীর দ্বিতীয় মতটি খোদ জিনিসটা নিয়ে। তারা আগে কখনো নৌকা বানানো দেখেনি, তাই জিজ্ঞেস করল, কী বানাচ্ছ? তিনি বললেন, এমন একটা ঘর বানাচ্ছি যা পানির উপর হাঁটে। কথা শুনে তারা অবাক হলো, আর তাঁকে নিয়ে ঠাট্টা করল। বাগাভীও 'বর্ণিত আছে' বলে একই কথোপকথন আনেন, সেখানে তারা হাসে। কুরতুবী এর সঙ্গে ইবন আব্বাস (রাঃ)-এর একটি বক্তব্য জোড়েন: তুফানের আগে পৃথিবীতে কোনো নদী বা সাগর ছিল না, আর এ কারণেই তারা ঠাট্টা করত। এখানে তা তাঁর আনা বর্ণনা হিসেবেই থাকল।"
+          },
+          {
+            "en": "Ibn Kathir looks past the ship to the warning behind it: they made fun of him and called false the drowning he threatened them with. Al-Muyassar puts the cause into the reply itself: if you mock us today, because of your ignorance of the truth of Allah's promise. Ma'arif al-Qur'an has them say there is not even water to drink here. Taken together, the trade, the dry land, the strange object and the disbelieved warning all come to one thing. They judged the work by what they could see from the road.",
+            "bn": "ইবন কাসীরের চোখ নৌকা ছাড়িয়ে পেছনের সতর্কবাণীতে: তারা তাঁকে নিয়ে বিদ্রূপ করত, আর যে ডুবে মরার ভয় তিনি দেখাতেন তাকে মিথ্যা বলত। মুয়াসসার কারণটা জবাবের ভেতরেই বসিয়ে দেয়: আল্লাহর ওয়াদা যে সত্য, তা না জানার কারণে তোমরা যদি আজ আমাদের নিয়ে ঠাট্টা কর। মাআরিফুল কুরআনে তারা বলে, এখানে তো খাওয়ার পানিও নেই। কাঠের কাজ, শুকনো ডাঙা, অচেনা জিনিস আর অবিশ্বাস করা সতর্কবাণী, সব মিলিয়ে কথা একটাই। পথ থেকে যেটুকু দেখা যায়, তা দিয়েই তারা কাজটার বিচার করেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Trade No Prophet Is Beneath",
+          "bn": "হাতের কাজে নবীদের মান কমে না"
+        },
+        "p": [
+          {
+            "en": "The taunt of carpenter assumes that wood and iron are a step down for a prophet. Yet the work came to him from his Lord: 11:37 gave the command to construct the ship, so the tools in his hands were part of his obedience. A sound hadith, though not attached to this verse, points the same way. Muslim (2379) records that Zakariyya (AS) was a carpenter, as the reflection on 19:2 tells. The trade the chiefs were laughing at was the trade of another prophet too.",
+            "bn": "কাঠমিস্ত্রি বলে খোঁটা দেওয়ার পেছনে একটা ধারণা আছে: কাঠ আর লোহার কাজ নবীর জন্য মানহানির। অথচ কাজটা তাঁর কাছে এসেছিল তাঁর রবের কাছ থেকে। নৌকা তৈরির হুকুম এসেছিল ১১:৩৭ আয়াতে, তাই তাঁর হাতের যন্ত্রপাতিও ছিল আনুগত্যেরই অংশ। একটি সহীহ হাদীসও একই দিকে ইশারা করে, যদিও তা এই আয়াতের সঙ্গে জোড়া নয়। মুসলিমে (২৩৭৯) আছে, যাকারিয়্যা (আঃ) কাঠমিস্ত্রি ছিলেন, ১৯:২ আয়াতের আলোচনায় তা এসেছে। নেতারা যে পেশা নিয়ে হাসছিল, তা আরেক নবীরও পেশা ছিল।"
+          },
+          {
+            "en": "Two reports raised to the Prophet ﷺ do stand beside this verse in the commentaries, and both are only mentioned here. At-Tabari relays one through 'A'ishah (RA), about the building of the ship and a mother in the flood. Al-Qurtubi takes another from Ibn 'Asakir, about words to say in the evening. Neither commentator grades what he relays, so nothing in this reflection rests on them. No occasion of revelation is reported in these commentaries either; the verse belongs to the story it is telling.",
+            "bn": "নবী ﷺ-এর নামে দুটি বর্ণনা অবশ্য তাফসীরে এ আয়াতের পাশে এসেছে। এখানে দুটিরই শুধু উল্লেখ থাকল। একটি তাবারী আনেন আয়েশা (রাঃ)-এর সূত্রে, নৌকা তৈরি আর তুফানে এক মায়ের প্রসঙ্গে। অন্যটি কুরতুবী নেন ইবন আসাকির থেকে, সন্ধ্যায় পড়ার কিছু কথা নিয়ে। দুজনের কেউই নিজের আনা বর্ণনার মান জানান না, তাই এ আলোচনার কোনো কথা এগুলোর উপর দাঁড়িয়ে নেই। এসব তাফসীরে নাযিলের কোনো উপলক্ষও আসেনি। আয়াতটি যে কাহিনি বলছে, তারই অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mocking, on a Prophet's Lips",
+          "bn": "নবীর মুখে ঠাট্টার কথা"
+        },
+        "p": [
+          {
+            "en": "In taskharu minna fa-inna naskharu minkum kama taskharun: if you mock us, then we mock you, just as you mock. Al-Baghawi raises the question a reader would ask: how can mockery be allowed from a prophet? He gives two answers. The first is that the speech is paired, a phrase answering its like: if you count me ignorant, I count you ignorant when the punishment comes down on you. The second, introduced with it is said, is this: if you mock us, you will see the outcome of your mockery.",
+            "bn": "ইন তাসখারূ মিন্না ফাইন্না নাসখারু মিনকুম কামা তাসখারূন: তোমরা যদি আমাদের নিয়ে ঠাট্টা কর, তবে আমরাও তোমাদের নিয়ে ঠাট্টা করব, যেমন তোমরা করছ। পাঠকের মনে যে প্রশ্ন আসে, বাগাভী সেটাই তোলেন: নবীর পক্ষ থেকে ঠাট্টা কীভাবে চলে? উত্তর দেন দুটি। প্রথমত, এখানে কথার পিঠে জোড়া মিলিয়ে কথা: তোমরা যদি আমাকে অজ্ঞ ভাব, তবে তোমাদের উপর আযাব নামলে আমিও তোমাদের অজ্ঞ গণ্য করব। দ্বিতীয়টি তিনি আনেন 'বলা হয়' বলে: আমাদের নিয়ে ঠাট্টা করলে নিজেদের ঠাট্টার পরিণাম তোমরা দেখতে পাবে।"
+          },
+          {
+            "en": "Al-Qurtubi states the first sense outright: what is meant by mockery here is istijhal, counting someone ignorant. If you count us ignorant, we count you ignorant as you do us. On that reading the word names a judgement about who has failed to understand, not a jeer. Ma'arif al-Qur'an reads the words as telling them what their own mockery would lead to; its explanation is given in full in the reflection on 11:39.",
+            "bn": "কুরতুবী প্রথম অর্থটিই সোজাসুজি বলেন: এখানে ঠাট্টা বলতে বোঝানো হয়েছে ইসতিজহাল, অর্থাৎ কাউকে অজ্ঞ গণ্য করা। তোমরা আমাদের অজ্ঞ গণ্য করলে আমরাও তোমাদের অজ্ঞ গণ্য করব, যেমন তোমরা আমাদের করছ। এভাবে পড়লে শব্দটি টিটকারি নয়, বরং কে বুঝতে ভুল করেছে সে বিষয়ে এক রায়। মাআরিফুল কুরআন কথাটিকে পড়ে তাদের নিজেদের ঠাট্টার পরিণাম জানানো হিসেবে। সেই ব্যাখ্যা পুরোটা আছে ১১:৩৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "At-Tabari does not swap the word. He keeps mocking for mocking, and moves it out of this world: if you make fun of us today, we shall make fun of you in the Hereafter, as you make fun of us in the world. Ibn Kathir takes the sentence together with the opening of 11:39 and names its tone: a severe warning and a firm threat. So the sentence is heard as paired speech, as a judgement of ignorance, as an answer kept for the next life, and as a threat.",
+            "bn": "তাবারী শব্দটা বদলান না। ঠাট্টাকে ঠাট্টাই রাখেন, তবে তাকে সরিয়ে নেন এ দুনিয়ার বাইরে: আজ তোমরা আমাদের নিয়ে বিদ্রূপ করলে আমরা আখিরাতে তোমাদের নিয়ে বিদ্রূপ করব, যেমন তোমরা দুনিয়ায় আমাদের নিয়ে করছ। ইবন কাসীর বাক্যটিকে ১১:৩৯ আয়াতের শুরুর সঙ্গে মিলিয়ে নেন, আর এর সুরটা ধরিয়ে দেন: কঠোর সতর্কবাণী আর জোরালো হুমকি। তাহলে কেউ শোনেন কথার পিঠে কথা, কেউ অজ্ঞতার রায়, কেউ পরকালের জন্য তোলা এক জবাব, কেউ এক হুমকি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Today's Laugh, Tomorrow's Answer",
+          "bn": "আজকের হাসি, আগামীকালের জবাব"
+        },
+        "p": [
+          {
+            "en": "The Arabic does not date the second half of the sentence, but several commentators do. For al-Qurtubi it is today against tomorrow: you mock what we do today, at the building of the ship, and we mock you tomorrow, at the drowning. Al-Muyassar says the same, today and tomorrow at the drowning. Al-Baghawi has when you see the punishment of Allah. Of the commentaries read here, only at-Tabari's names the Hereafter. As-Sa'di puts now beside their mocking and leaves the time of the answer unsaid. The difference stands as they left it.",
+            "bn": "বাক্যের দ্বিতীয় অর্ধেক কখন ঘটবে, আরবি শব্দে তা বলা নেই। বলেন কয়েকজন তাফসীরকার। কুরতুবীর কাছে তা আজ আর আগামীকালের কথা: আজ নৌকা তৈরির সময় তোমরা আমাদের কাজ নিয়ে ঠাট্টা করছ, আগামীকাল ডুবে যাওয়ার সময় আমরা করব তোমাদের নিয়ে। মুয়াসসারও তা-ই বলে, আজ, আর আগামীকাল ডোবার সময়। বাগাভী বলেন, যখন তোমরা আল্লাহর আযাব দেখবে। এখানে পড়া তাফসীরগুলোর মধ্যে আখিরাতের নাম নেন কেবল তাবারী। সা'দী তাদের ঠাট্টার পাশে বসান 'এখন', আর জবাবের সময়টা বলেন না। মতভেদটা তাঁরা যেমন রেখেছেন, তেমনই থাকল।"
+          },
+          {
+            "en": "At-Tabari carries the paraphrase a step further, into the opening words of 11:39: when you see the punishment of Allah, you will know which of us was doing wrong to himself. The chiefs had already settled that question by laughing. In his wording it stays open until the day it is shown to them, and it is about harm to oneself. The mocker, on this account, takes nothing from the man he mocks; whatever he is doing, he is doing to himself. That last step is our reflection on at-Tabari's words, not his own statement.",
+            "bn": "তাবারী ব্যাখ্যাটাকে আরও এক ধাপ এগিয়ে ১১:৩৯ আয়াতের শুরুর কথা পর্যন্ত নিয়ে যান: আল্লাহর আযাব যখন দেখবে, তখন জানতে পারবে, আমাদের মধ্যে কে নিজের উপর অন্যায় করছিল। নেতারা হেসেই এ প্রশ্নের মীমাংসা করে ফেলেছিল। তাবারীর কথায় প্রশ্নটা খোলা থাকে সেই দিন পর্যন্ত, যেদিন তাদের তা দেখিয়ে দেওয়া হবে। আর প্রশ্নটা নিজের ক্ষতি নিয়ে। সে হিসেবে যে ঠাট্টা করে, সে যাকে নিয়ে ঠাট্টা করছে তার কিছুই কেড়ে নিতে পারে না। যা করছে, নিজেরই সঙ্গে করছে। শেষের এই কথাটুকু তাবারীর বক্তব্য নিয়ে আমাদের ভাবনা, তাঁর নিজের কথা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Warning, Not Our Weapon",
+          "bn": "তাঁর সতর্কবাণী, আমাদের অস্ত্র নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse gives no reader a licence to mock anyone, not even someone who mocked first. Nuh (AS) spoke as a prophet who had been told by revelation, in 11:36 and 11:37, who would believe and what was coming. No one today holds such news about another person. The chiefs belong to a people long drowned; the verse describes them and licenses nothing against any living person or community. For us the rule is 49:11: let no people mock another people, who may be better than they are.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ আয়াত কোনো পাঠককে কারও সঙ্গে ঠাট্টা করার অনুমতি দেয় না, আগে যে ঠাট্টা করেছে তার সঙ্গেও না। নূহ (আঃ) কথা বলেছিলেন নবী হিসেবে। কারা ঈমান আনবে আর সামনে কী আসছে, ১১:৩৬ ও ১১:৩৭ আয়াতে ওহীর মাধ্যমে তাঁকে তা জানানো হয়েছিল। অন্য কারও সম্পর্কে এমন খবর আজ কারও হাতে নেই। সেই নেতারা বহু আগে ডুবে যাওয়া এক জাতির লোক। আয়াত তাদের কথা বর্ণনা করে, জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো অনুমতি দেয় না। আমাদের নিয়ম ৪৯:১১: কোনো সম্প্রদায় যেন অন্য সম্প্রদায়কে নিয়ে ঠাট্টা না করে, হতে পারে তারা এদের চেয়ে উত্তম।"
+          },
+          {
+            "en": "Surah al-Mutaffifin shows the same two halves at full length. In 83:29 and 83:30 the criminals laugh at the believers and wink when they pass by, and passing is again the moment for it. In 83:34 the laughter turns, and the day of its turning is the Day of Judgement, not a day of our choosing. The reflection on 83:34 says why that verse lets no believer start laughing now. Whoever takes up mockery to answer mockery has only changed places with the men on the road.",
+            "bn": "সূরা মুতাফফিফীনে এই দুই অর্ধেকই খুলে দেখানো হয়েছে। ৮৩:২৯ ও ৮৩:৩০ আয়াতে অপরাধীরা মুমিনদের নিয়ে হাসে, আর পাশ দিয়ে যাওয়ার সময় চোখ টিপে ইশারা করে। এখানেও ঠাট্টার মুহূর্ত সেই পাশ দিয়ে যাওয়া। ৮৩:৩৪ আয়াতে হাসি উল্টে যায়, আর তা উল্টানোর দিন কিয়ামতের দিন, আমাদের বেছে নেওয়া কোনো দিন নয়। সে আয়াত কেন মুমিনকে আজ হাসতে শুরু করার সুযোগ দেয় না, তা আছে ৮৩:৩৪ আয়াতের আলোচনায়। ঠাট্টার জবাব দিতে যে ঠাট্টাকেই তুলে নেয়, সে আসলে পথের সেই লোকদের সঙ্গে জায়গা বদল করেছে মাত্র।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Next Plank",
+          "bn": "পরের তক্তাটা"
+        },
+        "p": [
+          {
+            "en": "What the verse leaves in our hands is its opening: he is building. They laughed at a ship on dry land because there was no water in sight, and he went on building before the water came. Obedience often looks like that from the road. Prayer kept in a busy office, a debt repaid that nobody was chasing, a dishonest profit turned down, a relative visited who never returns the visit: each can look pointless to those passing by, and each is prepared before the day it is needed.",
+            "bn": "আয়াতটি আমাদের হাতে তুলে দেয় তার শুরুটা: তিনি বানাচ্ছেন। পানির চিহ্ন নেই বলে শুকনো ডাঙার নৌকা দেখে তারা হাসত, আর তিনি পানি আসার আগেই তা বানিয়ে চললেন। পথ থেকে দেখলে আনুগত্য প্রায়ই এমন লাগে। ব্যস্ত অফিসে নামায ধরে রাখা, কেউ তাগাদা না দিলেও ঋণ শোধ করা, অসৎ লাভ ফিরিয়ে দেওয়া, যে আত্মীয় কখনো আসে না, তাকেও দেখতে যাওয়া: পাশ দিয়ে যাওয়া মানুষের কাছে এর প্রতিটি অর্থহীন মনে হতে পারে। অথচ এর প্রতিটির প্রস্তুতি নিতে হয় দরকারের দিনটা আসার আগেই।"
+          },
+          {
+            "en": "So take two things from the workshop. When you are the one being laughed at, give a short answer if one is needed, and then go back to the work; do not let the passers-by set its pace. And when you are the one walking past, slow down before you smile at someone's effort. You may be looking at a thing whose use you have not yet been shown. Ask Allah to keep your hands steady in what pleases Him, and your tongue clean of contempt.",
+            "bn": "কাজের সেই ময়দান থেকে তাই দুটি জিনিস সঙ্গে নিন। হাসি যখন আপনাকে নিয়ে, দরকার হলে ছোট একটা জবাব দিন, তারপর কাজে ফিরে যান। কাজের গতি পথচারীদের ঠিক করতে দেবেন না। আর পাশ দিয়ে হেঁটে যাওয়া মানুষটি যখন আপনি, কারও চেষ্টা দেখে হাসার আগে একটু থামুন। হয়তো এমন কিছু দেখছেন, যার দরকারটা এখনো আপনার সামনে আসেনি। আল্লাহর কাছে চান, তিনি যেন তাঁর পছন্দের কাজে আপনার হাত স্থির রাখেন, আর জিহ্বাকে তাচ্ছিল্য থেকে পরিষ্কার রাখেন।"
+          }
+        ]
+      }
+    ]
+  },
   "11:39": {
     "sections": [
       {
