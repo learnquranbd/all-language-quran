@@ -68365,6 +68365,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Worship and follow the One who hears and guides, and when you yourself are called to what is right, let the call make a difference in you.",
     "lessonBn": "ইবাদত ও অনুসরণ করুন তাঁর, যিনি শোনেন ও পথ দেখান। আর আপনাকে যখন সঠিক কিছুর দিকে ডাকা হয়, সেই ডাক যেন আপনার ভেতরে কিছু একটা বদলায়।"
+  },
+  "34:50": {
+    "reflectionEn": "They kept telling him he was lost. He is not told to shout back. He is told to take up their word and place an if in front of it: suppose I were astray, the loss would be mine alone. Then comes the other half, and it does not match. If I am guided, the credit is not mine; it is what my Lord reveals to me. No one had more right to speak of his own guidance, and he hands it back in one breath. I tend to do the reverse. What goes well I call my judgement, and what goes wrong I lay on someone else. The verse closes quietly: He hears, and He is near.",
+    "reflectionBn": "তারা বারবার বলছিল, তিনি পথ হারিয়েছেন। জবাবে গলা চড়াতে বলা হয়নি তাঁকে। বলা হয়েছে তাদের কথাটাই তুলে নিয়ে সামনে একটা 'যদি' বসাতে: ধরা যাক আমি পথহারা, তবে সে ক্ষতি তো একা আমারই। এরপর আসে বাকি অর্ধেক, আর সেটা প্রথম অর্ধেকের মতো নয়। আমি যদি সঠিক পথে থাকি, তার কৃতিত্ব আমার নয়; আমার রব আমার কাছে যে ওহী পাঠান, তারই। নিজের হিদায়াত নিয়ে কথা বলার হক তাঁর চেয়ে বেশি কারও ছিল না, অথচ এক নিঃশ্বাসে তিনি তা ফিরিয়ে দিলেন। আমি করি উল্টোটা। যা ভালো হয়, বলি আমার বুদ্ধিতে হয়েছে; যা খারাপ হয়, চাপাই অন্যের ঘাড়ে। আয়াত শেষ হয় শান্ত গলায়: তিনি শোনেন, তিনি কাছেই।",
+    "pointsEn": [
+      "When something in my life goes right, whose name do I mention first?",
+      "The last time I was told I was wrong, could I have said 'suppose I am' and looked at it calmly?",
+      "Which of my mistakes am I still describing as somebody else's fault?",
+      "If what guides me is what was revealed, how much of it did I actually read or listen to this week?",
+      "Would I have worded my last argument differently had I remembered that He was near and hearing both of us?"
+    ],
+    "pointsBn": [
+      "জীবনে কিছু ভালো হলে আমি সবার আগে কার নাম নিই?",
+      "শেষবার যখন কেউ বলল আমি ভুল করছি, তখন কি 'ধরা যাক তাই' বলে ঠান্ডা মাথায় ব্যাপারটা দেখতে পারতাম?",
+      "আমার কোন ভুলটাকে আমি এখনো অন্যের দোষ বলে চালিয়ে যাচ্ছি?",
+      "যে ওহী আমাকে পথ দেখায়, এ সপ্তাহে তার কতটুকু আমি সত্যিই পড়েছি বা শুনেছি?",
+      "তিনি কাছেই আছেন আর আমাদের দুজনের কথাই শুনছেন, এটা মনে থাকলে শেষ তর্কটায় আমার কথাগুলো কি অন্য রকম হতো?"
+    ],
+    "lessonEn": "Own your mistakes as yours and trace your guidance to what Allah has revealed; He hears what you say about both, and He is near.",
+    "lessonBn": "ভুলকে নিজের বলে স্বীকার করুন, আর হিদায়াতের কৃতিত্ব দিন আল্লাহর নাযিল করা ওহীকে। দুটো নিয়েই আপনি যা বলেন, তিনি শোনেন, আর তিনি কাছেই আছেন।"
   }
 };
 

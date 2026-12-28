@@ -4143,6 +4143,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "34:50": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Charge Behind the Sentence",
+          "bn": "কথাটির পেছনের অভিযোগ"
+        },
+        "p": [
+          {
+            "en": "Qul in dalaltu fa-innama adillu 'ala nafsi: say, if I go astray, I go astray only against myself. A sentence like this needs its setting, and two commentators supply it. Al-Baghawi says the disbelievers of Makkah used to tell the Prophet ﷺ: you went astray when you left the religion of your fathers. Al-Qurtubi reports the same charge in nearly the same words. So the word astray enters the conversation from their side. The verse takes it up because they had thrown it, and answers them in the term they chose.",
+            "bn": "কুল ইন দালালতু ফাইন্নামা আদিল্লু আলা নাফসী: বলো, আমি যদি পথ হারাই, তবে তা কেবল আমার নিজেরই বিরুদ্ধে। এমন কথা বুঝতে হলে পেছনের ঘটনাটা জানা চাই, আর দুজন তাফসীরকার তা জানিয়ে দেন। বাগাভী বলেন, মক্কার কাফেররা নবী ﷺ-কে বলত: বাপ-দাদার ধর্ম ছেড়ে তুমি পথ হারিয়েছ। কুরতুবীও প্রায় একই ভাষায় অভিযোগটি আনেন। তাহলে 'পথহারা' শব্দটা আলাপে ঢুকেছে তাদের দিক থেকে। শব্দটা তারা ছুঁড়েছিল বলেই আয়াত তা হাতে তুলে নেয়, আর তাদের বেছে নেওয়া শব্দ দিয়েই জবাব দেয়।"
+          },
+          {
+            "en": "The charge fits its place in the surah. In 34:43 he was called a man bent on turning people from what their fathers worshipped. As-Sa'di reads our verse against that kind of talk. The truth of the call had become clear, he says, while those who denied it kept accusing the Messenger ﷺ of straying. So they were told the truth and shown that they could not resist it, and told that this accusation harms the truth in nothing and pushes back nothing of what he brought. Neither al-Baghawi nor al-Qurtubi gives a chain for the taunt; they offer it as background.",
+            "bn": "সূরার ভেতরে অভিযোগটির জায়গাও মেলে। ৩৪:৪৩ আয়াতে তাঁকে বলা হয়েছিল এমন এক লোক, যে মানুষকে বাপ-দাদার উপাস্য থেকে সরাতে চায়। সা'দী আয়াতটি পড়েন এ ধরনের কথারই জবাব হিসেবে। তিনি বলেন, দাওয়াতের সত্যতা তখন পরিষ্কার হয়ে গেছে, তবু অস্বীকারকারীরা রাসূল ﷺ-কে পথহারা বলেই যাচ্ছিল। তাই তাদের সামনে সত্য খুলে ধরা হলো, দেখিয়ে দেওয়া হলো যে তা ঠেকানোর সাধ্য তাদের নেই। জানিয়ে দেওয়া হলো, এই অপবাদে সত্যের কোনো ক্ষতি হয় না, তাঁর আনা কোনো কিছুও আটকে যায় না। বাগাভী বা কুরতুবী কেউই কটাক্ষটির কোনো সনদ দেননি; তাঁরা তা এনেছেন পটভূমি হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Supposed, Never Admitted",
+          "bn": "ধরে নেওয়া, মেনে নেওয়া নয়"
+        },
+        "p": [
+          {
+            "en": "Does the if concede anything? As-Sa'di closes that door himself. In the middle of his paraphrase he stops to say wa-hashahu min dhalik, far be that from him, and names what the sentence is doing: it speaks 'ala sabil at-tanazzul fi l-mujadala, by way of coming down to the opponent's ground in an argument. A false premise is allowed to stand for a moment, only so that the listener can see how little it would give him. The Prophet ﷺ is granting them a line of reasoning, not a fact about himself.",
+            "bn": "'যদি' বলায় কি কিছু মেনে নেওয়া হলো? সা'দী নিজেই সে দরজা বন্ধ করে দেন। আয়াতের অর্থ বলতে বলতে মাঝপথে থেমে তিনি বলেন, ওয়া হাশাহু মিন যালিক: এ থেকে তিনি বহু দূরে, পবিত্র। তারপর বলে দেন বাক্যটি আসলে কী করছে। এ কথা বলা হচ্ছে আলা সাবীলিত তানাযযুলি ফিল মুজাদালাহ, অর্থাৎ তর্কে প্রতিপক্ষের জায়গায় নেমে এসে। একটা ভুল কথাকে মুহূর্তের জন্য দাঁড়াতে দেওয়া হয়, যাতে শ্রোতা দেখতে পায় তা থেকে তার কত কম লাভ। নবী ﷺ এখানে তাদের যুক্তির খাতিরে একটা কথা ধরে নিচ্ছেন, নিজের সম্পর্কে কোনো তথ্য দিচ্ছেন না।"
+          },
+          {
+            "en": "Al-Qurtubi makes the same point with two words. His paraphrase runs: say, Muhammad, if I have gone astray as you claim, then I go astray only against myself. Kama taz'umun, as you claim, keeps the claim in their mouths. At-Tabari and the Muyassar explain the condition without a remark of this kind; at-Tabari spells it out as straying from guidance and travelling a road other than the truth, and he too leaves it inside the if. The reflection on 6:15 looks at another condition that the Prophet ﷺ was told to speak about himself.",
+            "bn": "কুরতুবী একই কথা বলেন মাত্র দুটি শব্দে। তাঁর ভাষায় অর্থ দাঁড়ায়: বলো, হে মুহাম্মদ, তোমাদের দাবিমতো আমি যদি পথ হারিয়ে থাকি, তবে তা কেবল আমার নিজেরই বিরুদ্ধে। কামা তাযউমূন, 'তোমরা যেমন দাবি করো', কথাটা দাবিটিকে তাদের মুখেই রেখে দেয়। তাবারী আর মুয়াসসার শর্তটির অর্থ বলেন এমন কোনো মন্তব্য ছাড়াই। তাবারী খুলে বলেন: হিদায়াত থেকে সরে গিয়ে সত্য ছাড়া অন্য পথে চলা। তবে তিনিও কথাটিকে 'যদি'র ভেতরেই রাখেন। নবী ﷺ-কে নিজের সম্পর্কে আরেকটি শর্তের কথা বলতে বলা হয়েছিল, ৬:১৫ আয়াতের আলোচনায় তা এসেছে।"
+          },
+          {
+            "en": "The plain statement stands elsewhere, and it uses the same verb. Ma dalla sahibukum wa-ma ghawa, says 53:2: your companion has not strayed, nor has he erred. At-Tabari explains there that he has not swerved from the truth or left it, but is upon uprightness and soundness; Ibn Kathir calls the verse a testimony for the Messenger ﷺ that he follows the truth and is not astray. So the supposition of 34:50 has to be read beside a denial that carries an oath. The reflection on 53:2 follows that verse word by word.",
+            "bn": "সোজাসুজি কথাটা আছে অন্য জায়গায়, আর সেখানে ক্রিয়াটিও একই। ৫৩:২ আয়াতে বলা হয়েছে, মা দাল্লা সাহিবুকুম ওয়ামা গাওয়া: তোমাদের সঙ্গী পথ হারাননি, বিপথেও যাননি। সেখানে তাবারী বোঝান, তিনি সত্য থেকে সরেননি, তা ছেড়েও যাননি; তিনি আছেন সরল ও সঠিক পথে। ইবন কাসীর আয়াতটিকে বলেন রাসূল ﷺ-এর পক্ষে এক সাক্ষ্য: তিনি সত্যের অনুসারী, পথহারা নন। তাই ৩৪:৫০ আয়াতের ধরে নেওয়া কথাটি পড়তে হবে শপথ দিয়ে করা সেই অস্বীকৃতির পাশে রেখে। ৫৩:২ আয়াতের আলোচনায় সেটির প্রতিটি শব্দ ধরে কথা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Loss It Would Be",
+          "bn": "ক্ষতিটা হতো কার"
+        },
+        "p": [
+          {
+            "en": "'Ala nafsi, against myself: what would fall on him in the case supposed? Two answers are given. At-Tabari says harm: the damage of straying from guidance would be on my own self. Al-Baghawi, al-Qurtubi and the Muyassar say sin: the ithm of my straying would be on my own self. The first looks at what a wrong road does to the one who walks it, the second at what he must answer for. None of them argues against the other gloss, and on either one the weight rests on a single person.",
+            "bn": "আলা নাফসী, আমার নিজের বিরুদ্ধে। যে অবস্থাটা ধরে নেওয়া হলো, তাতে তাঁর উপর কী এসে পড়ত? উত্তর এসেছে দুই রকম। তাবারী বলেন ক্ষতি: হিদায়াত থেকে সরে যাওয়ার ক্ষতি পড়ত আমার নিজেরই উপর। বাগাভী, কুরতুবী আর মুয়াসসার বলেন গুনাহ: পথ হারানোর গুনাহ পড়ত আমার নিজেরই উপর। প্রথম অর্থ দেখে, ভুল পথ পথিকের কী দশা করে। দ্বিতীয় অর্থ দেখে, তাকে কিসের জবাব দিতে হয়। কেউই অন্য অর্থটির বিরুদ্ধে কিছু বলেননি। দুই অর্থেই বোঝাটা থাকে একজন মানুষের কাঁধে।"
+          },
+          {
+            "en": "The measure is not peculiar to him. In 39:41 it is laid on everyone: whoever is guided, it is for his own self, and whoever strays, strays only against it. At-Tabari says there that such a person drives ruin and destruction towards himself, and as-Sa'di that he harms Allah in nothing. The reflections on 17:15 and 27:92 follow the same rule. What 34:50 adds is the speaker. The Messenger ﷺ, who announces this measure to others, is told to state it about himself too, and to do so in front of the people accusing him.",
+            "bn": "এই মাপকাঠি শুধু তাঁর জন্য নয়। ৩৯:৪১ আয়াতে তা রাখা হয়েছে সবার উপর: যে সঠিক পথ ধরে, সে তা ধরে নিজেরই জন্য; আর যে পথ হারায়, সে হারায় কেবল নিজেরই বিরুদ্ধে। সেখানে তাবারী বলেন, এমন মানুষ ধ্বংস আর বিনাশকে নিজের দিকেই টেনে আনে। সা'দী বলেন, সে আল্লাহর কোনো ক্ষতি করে না। ১৭:১৫ ও ২৭:৯২ আয়াতের আলোচনায় এই নিয়মটিই এসেছে। ৩৪:৫০ এতে যোগ করে বক্তাকে। যে রাসূল ﷺ অন্যদের এই মাপকাঠি শোনান, তাঁকেই বলা হলো কথাটা নিজের বেলায়ও বলতে, তাও তাঁকে যারা দোষ দিচ্ছে, তাদেরই সামনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proof That Does Not Lean",
+          "bn": "যে প্রমাণ কারও মুখাপেক্ষী নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di says how far such straying would reach. Were it so, it would be confined to himself and not pass over to anyone else. The rest of this paragraph is our own inference from his words, not his. The reply leaves the accusers with very little. Even if everything they said about him were granted, it would give them no reason to refuse the truth they had been shown, and the message would still be standing in front of them, unanswered. They had been talking about the man; the sentence leaves them facing what he brought.",
+            "bn": "সেই পথ হারানো কত দূর গড়াত, সা'দী তা বলে দেন। তেমন কিছু হলেও তা তাঁর নিজের মধ্যেই আটকে থাকত, অন্য কারও দিকে যেত না। এই অনুচ্ছেদের বাকিটুকু তাঁর কথা থেকে আমাদের নিজেদের বোঝা, তাঁর বক্তব্য নয়। জবাবটির পর অভিযোগকারীদের হাতে আর তেমন কিছু থাকে না। তাঁর সম্পর্কে তাদের সব কথা মেনে নিলেও, যে সত্য তাদের দেখানো হয়েছে তা ফিরিয়ে দেওয়ার কোনো কারণ তাতে মেলে না। বার্তাটি তখনো তাদের সামনে দাঁড়িয়ে, জবাবহীন। তারা কথা বলছিল মানুষটিকে নিয়ে; বাক্যটি তাদের দাঁড় করিয়ে দেয় তাঁর আনা বার্তার মুখোমুখি।"
+          },
+          {
+            "en": "Al-Qurtubi also passes on another way to connect the verse, opening it with qila, it is said. It ties our verse not to the taunt but to 34:48, where the Lord hurls the truth. The sense is then: say, my Lord casts the truth and makes the proof clear, and the straying of whoever strays does not cancel the proof. Had I strayed, I would have harmed myself; it would not have cancelled Allah's proof. And if I am guided, that is Allah's favour, since He made me firm upon the proof.",
+            "bn": "আয়াতটিকে আগের কথার সঙ্গে জোড়ার আরেকটি পথও কুরতুবী জানান, শুরু করেন 'কীলা', অর্থাৎ 'বলা হয়েছে' দিয়ে। এখানে সংযোগটা কটাক্ষের সঙ্গে নয়, ৩৪:৪৮ আয়াতের সঙ্গে, যেখানে রব সত্যকে ছুঁড়ে মারেন। তখন অর্থ দাঁড়ায়: বলো, আমার রব সত্য ছুঁড়ে দেন, প্রমাণ পরিষ্কার করে দেন, আর কারও পথ হারানোয় সেই প্রমাণ বাতিল হয় না। আমি পথ হারালে নিজের ক্ষতি করতাম, আল্লাহর প্রমাণ তাতে বাতিল হতো না। আর আমি যদি সঠিক পথে থাকি, তবে তা আল্লাহর অনুগ্রহ, কারণ তিনিই আমাকে প্রমাণের উপর অটল রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Second Half Changes Shape",
+          "bn": "দ্বিতীয় অর্ধেকের গড়ন আলাদা"
+        },
+        "p": [
+          {
+            "en": "Wa-ini htadaytu fa-bima yuhi ilayya rabbi: and if I am guided, it is by what my Lord reveals to me. After the first half a listener might expect a mirror: if I stray, against myself; if I am guided, for myself. That is how 39:41 is balanced. Here the two halves do not match. Straying is traced to the self, guidance to the Lord. As-Sa'di fills in what is being disowned: that is not from myself, nor from my might and my strength; my guidance is only by what my Lord reveals to me.",
+            "bn": "ওয়া ইনিহতাদাইতু ফাবিমা ইউহী ইলাইয়া রাব্বী: আর আমি যদি সঠিক পথে থাকি, তবে তা আমার রব আমার কাছে যে ওহী পাঠান তারই কারণে। প্রথম অর্ধেক শুনে শ্রোতা হয়তো ভাববে, পরেরটাও হবে তারই আয়না: পথ হারালে নিজের বিরুদ্ধে, পথ পেলে নিজের জন্য। ৩৯:৪১ আয়াতে দুই দিক এভাবেই মেলানো। এখানে দুই অর্ধেক সেভাবে মেলে না। পথ হারানোর দায় যায় নিজের দিকে, হিদায়াতের কৃতিত্ব যায় রবের দিকে। কোন দাবি ছেড়ে দেওয়া হচ্ছে, সা'দী তা বলে দেন: এ আমার নিজের থেকে নয়, আমার শক্তি-সামর্থ্য থেকেও নয়; আমার হিদায়াত কেবল রবের পাঠানো ওহীর মাধ্যমে।"
+          },
+          {
+            "en": "Ibn Kathir gathers the whole verse under one rule. All good is from Allah; in the revelation and clear truth that He has sent down lie guidance, clarity and right direction; and whoever goes astray does so from his own self. He words this for people in general, whoever they may be, and does not turn it into a remark about the Prophet ﷺ. The reflection on 4:79 studies a verse built on a similar contrast, where good is from Allah and harm from oneself, along with the questions that contrast raises.",
+            "bn": "ইবন কাসীর পুরো আয়াতকে একটি নিয়মের নিচে আনেন। সব কল্যাণ আল্লাহর কাছ থেকে। তিনি যে ওহী আর স্পষ্ট সত্য নাযিল করেছেন, তাতেই আছে হিদায়াত, ব্যাখ্যা আর সঠিক দিশা। আর যে পথ হারায়, সে হারায় নিজের দিক থেকেই। কথাটা তিনি বলেন সাধারণভাবে, যে কোনো মানুষের জন্য; নবী ﷺ সম্পর্কে মন্তব্য বানান না। ৪:৭৯ আয়াতেও কাছাকাছি একটা বৈপরীত্য আছে, যেখানে কল্যাণ আল্লাহর কাছ থেকে আর অকল্যাণ নিজের থেকে। তা থেকে যেসব প্রশ্ন ওঠে, সেই আয়াতের আলোচনায় সেগুলো আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Revelation and the Strength to Follow",
+          "bn": "ওহী, আর তা মেনে চলার শক্তি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di adds a line that opens the verse to its readers. The revelation is the substance of my guidance, he paraphrases, just as it is the substance of the guidance of others. What follows is our own reflection on that line. Revelation comes to the Messenger ﷺ and to no one else in that audience, yet what guides him is the very thing he recites to all of them. He claims no private store of insight that he is keeping back. Whoever wants to be guided as he was is being pointed to the same source, already spoken aloud in their hearing.",
+            "bn": "সা'দী এমন একটি কথা যোগ করেন, যা আয়াতটিকে পাঠকের জন্যও খুলে দেয়। তাঁর ভাষায়, ওহীই আমার হিদায়াতের উপাদান, যেমন তা অন্যদের হিদায়াতেরও উপাদান। এর পরের কথাগুলো ওই বাক্য নিয়ে আমাদের নিজেদের ভাবনা। ওই শ্রোতাদের মধ্যে ওহী আসে কেবল রাসূল ﷺ-এর কাছে। অথচ যা তাঁকে পথ দেখায়, ঠিক সেটাই তিনি সবাইকে পড়ে শোনান। নিজের কাছে গোপন কোনো জ্ঞান জমিয়ে রেখেছেন, এমন দাবি তিনি করেন না। তাঁর মতো হিদায়াত যে পেতে চায়, তাকে দেখিয়ে দেওয়া হচ্ছে সেই একই উৎস, যা তাদের সামনেই উঁচু গলায় পড়া হয়ে গেছে।"
+          },
+          {
+            "en": "What is it that his Lord reveals? Al-Baghawi answers: of the Qur'an and wisdom. Al-Qurtubi says: of wisdom and clear explanation. At-Tabari keeps the general word, Allah's revelation which He reveals to me, and sets a second gift beside it: His tawfiq, the success He grants, in staying upright upon the road of truth and the path of guidance. He has already explained being guided as having gone straight upon the truth. So in his account the message shows the road, and walking it straight is also something given.",
+            "bn": "তাঁর রব কী ওহী করেন? বাগাভী উত্তর দেন: কুরআন ও হিকমাহ। কুরতুবী বলেন: হিকমাহ ও স্পষ্ট বর্ণনা। তাবারী কথাটা সাধারণই রাখেন, আল্লাহর ওহী যা তিনি আমার কাছে পাঠান। তারপর এর পাশে বসান আরেকটি দান: তাঁর তাওফীক, সত্যের রাস্তা আর হিদায়াতের পথে সোজা থাকার সামর্থ্য। হিদায়াত পাওয়ার অর্থও তিনি আগেই বলেছেন: সত্যের উপর সোজা হয়ে চলা। তাঁর ব্যাখ্যায় তাহলে বার্তা পথ দেখায়, আর সেই পথে সোজা হাঁটতে পারাটাও পাওয়া জিনিস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn Mas'ud Marks His Opinion",
+          "bn": "ইবন মাসঊদ নিজের মতকে চিনিয়ে দেন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir illustrates the verse with a Companion's habit of speech. 'Abdullah ibn Mas'ud (RA) was asked about a wife whose dower had never been fixed. He said he would answer by his own opinion: if it was correct it was from Allah, and if it was a mistake it was from himself and from the Shaytan, with Allah and His Messenger free of it. The sentence is built like the verse, with credit sent upward and error kept at home. These are the words of Ibn Mas'ud, not a hadith of the Prophet ﷺ.",
+            "bn": "আয়াতটি বোঝাতে ইবন কাসীর আনেন একজন সাহাবীর কথা বলার ধরন। আবদুল্লাহ ইবন মাসঊদ (রাঃ)-কে এমন এক স্ত্রীর ব্যাপারে জিজ্ঞেস করা হয়, যার মোহর ঠিক করা হয়নি। তিনি বলেন, এ নিয়ে তিনি নিজের মত দেবেন। তা ঠিক হলে আল্লাহর পক্ষ থেকে, ভুল হলে তাঁর নিজের আর শয়তানের পক্ষ থেকে; আল্লাহ ও তাঁর রাসূল তা থেকে মুক্ত। বাক্যটির গড়ন আয়াতের মতোই: কৃতিত্ব যায় উপরের দিকে, ভুল থাকে নিজের কাছে। এ কথা ইবন মাসঊদের, নবী ﷺ-এর হাদীস নয়।"
+          },
+          {
+            "en": "Sunan Abi Dawud (2116) carries the event at more length. People kept coming to him about it for a month, or many times, before he gave his view. Then, in the published English, he said: \"If it is erroneous, that is from me and from Satan. Allah and His Apostle are free from its responsibility.\" Some men of Ashja' stood up and testified that the Prophet ﷺ had judged a case among them in the same way, and Ibn Mas'ud was very pleased. The entry shows no grading from Abu Dawud.",
+            "bn": "সুনানে আবু দাউদে (২১১৬) ঘটনাটি আরও বিস্তারিত আছে। মত দেওয়ার আগে লোকে এ নিয়ে তাঁর কাছে এক মাস ধরে, কিংবা বহুবার, আসা-যাওয়া করেছিল। শেষে তিনি বলেন: \"আর যদি ভুল হয়, তবে তা আমার আর শয়তানের পক্ষ থেকে; আল্লাহ ও তাঁর রাসূল তা থেকে মুক্ত\" (আমাদের অনুবাদ)। তখন আশজা গোত্রের কয়েকজন দাঁড়িয়ে সাক্ষ্য দেন, তাঁদের এক ঘটনায় নবী ﷺ ঠিক এমন ফয়সালাই দিয়েছিলেন। শুনে ইবন মাসঊদ ভীষণ খুশি হন। বর্ণনাটির সঙ্গে আবু দাউদের কোনো মান উল্লেখ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hearing Both Sides, Near to Each",
+          "bn": "দুই পক্ষই শোনেন, দুজনেরই কাছে"
+        },
+        "p": [
+          {
+            "en": "Innahu sami'un qarib: He is Hearing, Near. At-Tabari keeps the ending inside the dispute. My Lord hears what I say to you and preserves it, and it is He who will repay me for my truthfulness in it. Nor is He far from me, so that hearing what I say, what you say and what others say should be hard for Him. He is near to every speaker and hears all that he utters, nearer to him than the jugular vein, the phrase of 50:16. The accusation and the answer were both heard.",
+            "bn": "ইন্নাহু সামীউন কারীব: তিনি সব শোনেন, তিনি কাছেই। তাবারী শেষ কথাটিকেও রাখেন ওই বিতর্কের ভেতরে। আমি তোমাদের যা বলি, আমার রব তা শোনেন ও সংরক্ষণ করেন, আর এতে আমার সত্যবাদিতার প্রতিদান তিনিই দেবেন। তিনি আমার থেকে দূরেও নন যে আমার কথা, তোমাদের কথা আর অন্যদের কথা শোনা তাঁর জন্য কঠিন হবে। প্রত্যেক বক্তার তিনি কাছে, সে যা উচ্চারণ করে সবই শোনেন; তার ঘাড়ের শিরার চেয়েও তিনি কাছে, যে কথা আছে ৫০:১৬ আয়াতে। অভিযোগ আর জবাব, দুটোই তাহলে শোনা হচ্ছিল।"
+          },
+          {
+            "en": "Others turn towards the one who calls on Him. Al-Qurtubi: He hears whoever calls Him and is near in answering. As-Sa'di: He hears all words and sounds, and is near to whoever calls Him, asks Him and worships Him. The Muyassar joins both: He hears what I say to you, and is near to whoever calls and asks. Ibn Kathir recalls here a report of Abu Musa (RA), found in the two Sahihs, in which travellers raising their voices are told that the One they call is neither deaf nor absent. Its wording is in the reflection on 2:186.",
+            "bn": "অন্যরা মুখ ফেরান তাঁকে যে ডাকে তার দিকে। কুরতুবী বলেন, যে তাঁকে ডাকে তার কথা তিনি শোনেন, আর সাড়া দিতে তিনি কাছেই। সা'দী বলেন, সব কথা, সব আওয়াজ তিনি শোনেন; আর যে তাঁকে ডাকে, তাঁর কাছে চায়, তাঁর ইবাদত করে, তিনি তার কাছে। মুয়াসসার দুটোকে মেলায়: আমি তোমাদের যা বলি তা তিনি শোনেন, আর যে ডাকে ও চায় তার তিনি কাছে। ইবন কাসীর এখানে আবু মূসা (রাঃ)-এর একটি বর্ণনা মনে করিয়ে দেন, যা দুই সহীহ গ্রন্থেই আছে। সেখানে উঁচু গলায় ডাকতে থাকা মুসাফিরদের জানানো হয়, যাঁকে তারা ডাকছে তিনি বধিরও নন, অনুপস্থিতও নন। বর্ণনাটির ভাষা আছে ২:১৮৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Someone Calls Me Lost",
+          "bn": "কেউ যখন আমাকে পথহারা বলে"
+        },
+        "p": [
+          {
+            "en": "These words were given to the Prophet ﷺ for a particular exchange, with the people of Makkah who denied him. They record what was said to them and license nothing against any living person or community. Nor do they hand anyone a phrase for brushing off advice, as if my mistakes were nobody's concern. It was he who was advising them, and he was answering an accusation. A believer who is corrected borrows the calm of the sentence, not an excuse from it.",
+            "bn": "কথাগুলো নবী ﷺ-কে দেওয়া হয়েছিল নির্দিষ্ট এক আলাপের জন্য, মক্কার যে লোকেরা তাঁকে অস্বীকার করছিল তাদের সঙ্গে। তাদের কী বলা হয়েছিল, আয়াত তা জানায়; আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। নসীহত উড়িয়ে দেওয়ার বুলিও এতে নেই, যেন আমার ভুল নিয়ে কারও কিছু বলার নেই। নসীহত তো করছিলেন তিনিই, আর জবাব দিচ্ছিলেন এক অপবাদের। কেউ ভুল ধরিয়ে দিলে মুমিন এই বাক্য থেকে নেবে এর শান্ত ভাবটা, অজুহাত নয়।"
+          },
+          {
+            "en": "So the verse leaves some work to do. When I am told that I am wrong, can I say suppose I am, and look, before I defend myself? When I give a view on a matter of religion, do I say clearly that it is only my view? When something in my worship goes well, do I remember by what I was guided to it, and go back to that revelation for more? And when an argument grows loud, do I speak as if I knew that He who hears is near to both of us?",
+            "bn": "আয়াতটি তাই আমার হাতে কিছু কাজ দিয়ে যায়। কেউ যখন বলে আমি ভুল করছি, নিজের পক্ষে দাঁড়ানোর আগে আমি কি বলতে পারি, ধরা যাক তা-ই, আর একবার ফিরে দেখতে পারি? দ্বীনের কোনো বিষয়ে মত দিলে আমি কি পরিষ্কার করে বলি যে এটা শুধু আমার মত? ইবাদতে কিছু ভালো হলে কি মনে রাখি কিসের মাধ্যমে সেই পথ পেয়েছিলাম, আর আরও পাওয়ার জন্য সেই ওহীর কাছেই ফিরে যাই? আর তর্ক যখন চড়া হয়ে ওঠে, আমি কি এমন মানুষের মতো কথা বলি, যে জানে সর্বশ্রোতা আমাদের দুজনেরই কাছে?"
+          }
+        ]
+      }
+    ]
+  },
   "34:52": {
     "sections": [
       {
