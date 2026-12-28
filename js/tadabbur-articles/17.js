@@ -2087,6 +2087,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:22": {
+    "sections": [
+      {
+        "h": {
+          "en": "The List Begins Here",
+          "bn": "তালিকার শুরু এখানেই"
+        },
+        "p": [
+          {
+            "en": "La taj'al ma'a'llahi ilahan akhara fa-taq'uda madhmuman makhdhula: do not set up with Allah another god, so that you sit blamed and forsaken. These nine Arabic words open a run of commands that closes at 17:39. The verse just before, 17:21, told the reader to look at how shares differ in this world, and how much wider the difference is in the Hereafter. Now the looking gives way to a command, and the first thing it settles is who is to be worshipped.",
+            "bn": "লা তাজআল মাআল্লাহি ইলাহান আখারা ফাতাকউদা মাযমূমান মাখযূলা: আল্লাহর সঙ্গে অন্য কোনো ইলাহ দাঁড় করিও না, তাহলে নিন্দিত ও সহায়হারা হয়ে বসে থাকবে। আরবিতে নয়টি শব্দ। এখান থেকেই শুরু হয় আদেশের এক দীর্ঘ সারি, যা শেষ হয় ১৭:৩৯ আয়াতে। ঠিক আগের আয়াত ১৭:২১ বলেছিল চেয়ে দেখতে: দুনিয়ায় মানুষের ভাগে কত কমবেশি, আর আখিরাতে সেই ফারাক আরও কত বড়। এবার দেখার পালা শেষ, আদেশের পালা শুরু। আর সবার আগে ঠিক হয়ে যায়, ইবাদত হবে কার।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains why this comes first. The previous verses, it says, mentioned conditions for deeds to be accepted, and one of them is that a deed must come with faith and agree with the Shari'ah and the Sunnah. The verses from here on give instructions about some of those deeds. Since faith is the most important of the conditions, the very first injunction is belief in the oneness of Allah, and the rights of people come after it. The article on 17:19 takes up the condition of faith itself.",
+            "bn": "এই আদেশ সবার আগে কেন, মাআরিফুল কুরআন তা বুঝিয়ে দেয়। আগের আয়াতগুলোতে আমল কবুল হওয়ার কিছু শর্তের কথা এসেছে। তার একটি হলো, আমলের সঙ্গে ঈমান থাকতে হবে, আর আমলটি হতে হবে শরীয়ত ও সুন্নাহ মোতাবেক। এখান থেকে আসছে সেরকম কিছু আমলের নির্দেশ। শর্তগুলোর মধ্যে ঈমানই সবচেয়ে জরুরি, তাই প্রথম আদেশটিও আল্লাহর একত্বে বিশ্বাসের। বান্দার হকের কথা আসে তার পরে। ঈমানের শর্তটি নিয়ে আলাদা আলোচনা আছে ১৭:১৯ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Warning Is For",
+          "bn": "সতর্কবাণীটি কার জন্য"
+        },
+        "p": [
+          {
+            "en": "The verse speaks to a single \"you\", and the commentators ask who that is. At-Tabari paraphrases it as speech to the Prophet ﷺ, then adds at the end of his note that although the words went out in the form of an address to Allah's Prophet, everyone among Allah's servants who is bound by accountability is meant by them. Al-Qurtubi says the address is to the Prophet ﷺ and what is meant is his community. Al-Baghawi says the address is with him and what is meant is others.",
+            "bn": "আয়াতে সম্বোধন একজনকেই, 'তুমি'। তিনি কে, তাফসীরকারেরা সে প্রশ্ন তোলেন। তাবারী কথাটিকে নবী ﷺ-এর প্রতি সম্বোধন ধরেই ব্যাখ্যা করেন। তারপর আলোচনার শেষে যোগ করেন, কথাটি আল্লাহর নবীকে সম্বোধনের ঢঙে এলেও এর উদ্দেশ্য আল্লাহর সেইসব বান্দা, যাদের উপর শরীয়তের দায়িত্ব বর্তায়, তাদের সবাই। কুরতুবী বলেন, সম্বোধন নবী ﷺ-কে, উদ্দেশ্য তাঁর উম্মত। বাগাভী বলেন, সম্বোধন তাঁর সঙ্গে, উদ্দেশ্য অন্যরা।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi each record a second view, introduced with \"it is said\": the address is to the human being. Al-Muyassar words its paraphrase that way, O human. Ibn Kathir goes straight to those who are meant, the accountable members of the community, and writes: do not, O you who are accountable, make a partner for your Lord in your worship of Him. None of them reads the words as a report of anything the Prophet ﷺ did, and on 17:39, where the same words return, Ibn Kathir calls him ma'sum, protected. Every route brings the warning to the ordinary reader.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই 'বলা হয়েছে' বলে আরেকটি মত আনেন: সম্বোধনটি মানুষের প্রতি। মুয়াসসারের ভাষ্যও সেভাবেই লেখা, হে মানুষ। ইবন কাসীর সরাসরি চলে যান যাদের উদ্দেশ্যে কথাটি বলা, উম্মতের দায়িত্বপ্রাপ্ত মানুষদের কাছে। তিনি লেখেন: হে দায়িত্বপ্রাপ্ত, তোমার রবের ইবাদতে তাঁর কোনো শরীক বানিয়ো না। নবী ﷺ কিছু করেছিলেন, এমন খবর হিসেবে কথাটিকে কেউই পড়েননি। একই কথা আবার আসে ১৭:৩৯ আয়াতে, আর সেখানে ইবন কাসীর তাঁকে বলেন মাসূম, সুরক্ষিত। প্রতিটি পথেই সতর্কবাণীটি এসে পৌঁছায় সাধারণ পাঠকের কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Worship, and the Belief Beneath It",
+          "bn": "ইবাদত, আর তার নিচের বিশ্বাস"
+        },
+        "p": [
+          {
+            "en": "What exactly is forbidden? Al-Muyassar and Ibn Kathir answer in nearly the same words: making a partner for Allah in worship. At-Tabari names two things, a partner in His divinity and in His worship. As-Sa'di begins further in, with what a person holds to be true: do not believe that any created being deserves anything of worship, and do not associate any of them with Allah. His phrase, anything of worship, leaves no small portion that could be set aside for someone else.",
+            "bn": "ঠিক কোন জিনিসটি নিষেধ করা হলো? মুয়াসসার আর ইবন কাসীরের উত্তর প্রায় একই: ইবাদতে আল্লাহর শরীক বানানো। তাবারী দুটি জিনিসের নাম নেন: তাঁর ইলাহ হওয়ার মধ্যে শরীক, আর তাঁর ইবাদতে শরীক। সা'দী শুরু করেন আরও ভেতর থেকে, মানুষ মনে মনে কী বিশ্বাস করে সেখান থেকে। তিনি বলেন, সৃষ্টির কেউ ইবাদতের সামান্য কিছুরও হকদার, এমন বিশ্বাস রেখো না, আর তাদের কাউকে আল্লাহর সঙ্গে শরীক কোরো না। 'সামান্য কিছুরও' বলার পর অন্য কারও জন্য তুলে রাখার মতো ছোট্ট কোনো অংশও আর বাকি থাকে না।"
+          },
+          {
+            "en": "At-Tabari does not leave the prohibition standing alone. Rather, he writes, make worship purely for Him and single Him out in divinity, for there is no god other than He. The two halves of that sentence answer the two partners he had just ruled out, one in worship and one in divinity. Read with him, the prohibition also asks for something: that the place which is Allah's alone be filled with worship of Him.",
+            "bn": "তাবারী শুধু নিষেধটুকু বলে থামেন না। তিনি লেখেন: বরং ইবাদতকে তাঁর জন্য খাঁটি করো, ইলাহ হিসেবে তাঁকেই একক জানো, কারণ তিনি ছাড়া কোনো ইলাহ নেই। একটু আগে তিনি দুই রকম শরীককে নাকচ করেছিলেন, একটি ইবাদতে, অন্যটি ইলাহ হওয়ার মধ্যে। এই বাক্যের দুই ভাগ সেই দুটিরই জবাব। তাঁর সঙ্গে পড়লে বোঝা যায়, নিষেধটির ভেতরে একটা চাওয়াও আছে: যে জায়গা কেবল আল্লাহর, তা তাঁর ইবাদতে ভরে উঠুক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sitting, Becoming, Remaining",
+          "bn": "বসা, হয়ে যাওয়া, থেকে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Fa-taq'uda: so that you sit. The abridged English Ibn Kathir keeps the picture, \"you will sit down reproved\". Others explain it by what it comes to. At-Tabari glosses it as tasiru, you become. Al-Qurtubi says tabqa, you remain. Al-Muyassar writes that you come away with blame and forsaking. None of them says why the verse chose sitting, so no reason is offered here.",
+            "bn": "ফাতাকউদা: ফলে তুমি বসে থাকবে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ বসার ছবিটাই ধরে রাখে, তিরস্কৃত হয়ে বসে পড়বে। অন্যরা বলেন এর ফল কী দাঁড়ায়। তাবারীর ব্যাখ্যা তাসীরু, তুমি হয়ে যাবে। কুরতুবী বলেন তাবকা, তুমি থেকে যাবে। মুয়াসসার লেখে, তুমি ফিরবে নিন্দা আর সহায়হীনতা নিয়ে। বসার ছবিটাই কেন এল, তা কেউ বলেননি। তাই এখানেও কোনো কারণ দেখানো হলো না।"
+          },
+          {
+            "en": "As-Sa'di supplies the link between the act and its end: associating others with Allah, he says, calls forth blame and forsaking. The first of those two words was already heard at 17:18, where the one who wants the hasty world will burn in Hell madhmuman madhura, blamed and driven off. Here madhmum returns with a different companion, makhdhul, forsaken. One word tells how such a person is regarded, the other what help is left to him. The link with 17:18 is this article's own; none of the commentaries read here makes it.",
+            "bn": "কাজ আর পরিণতির মাঝের যোগসূত্রটা ধরিয়ে দেন সা'দী: আল্লাহর সঙ্গে শরীক করা নিন্দা আর সহায়হীনতাকে ডেকে আনে। এ দুটির প্রথম শব্দটি আগেই শোনা গেছে ১৭:১৮ আয়াতে। সেখানে যে নগদ দুনিয়া চায়, সে জাহান্নামে জ্বলবে মাযমূমান মাদহূরা, নিন্দিত ও বিতাড়িত হয়ে। এখানে মাযমূম ফিরে এসেছে, তবে সঙ্গী বদলে গেছে: মাখযূল, সহায়হারা। একটি শব্দ বলে মানুষটিকে কী চোখে দেখা হয়, অন্যটি বলে তার পাশে দাঁড়ানোর মতো কে রইল। ১৭:১৮ আয়াতের সঙ্গে এই যোগসূত্র এ লেখার নিজের; এখানে পড়া কোনো তাফসীরে তা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thanks Sent to the Wrong Address",
+          "bn": "ভুল ঠিকানায় পাঠানো কৃতজ্ঞতা"
+        },
+        "p": [
+          {
+            "en": "Blamed for what? Ibn Kathir's answer is the shortest: for your associating others with Him. At-Tabari explains the blame through gratitude, on three grounds. The person is blamed for wasting the thanks due to Allah for the favours He bestowed, then for turning thanks away from the giver of the good to someone else, and then for giving a share in the praise to someone who had no share with Allah in the favour.",
+            "bn": "কিসের জন্য নিন্দিত? ইবন কাসীরের উত্তর সবচেয়ে ছোট: আল্লাহর সঙ্গে শরীক করার জন্য। তাবারী নিন্দাটাকে বোঝান কৃতজ্ঞতা দিয়ে, আর কারণ দেখান তিনটি। প্রথমত, আল্লাহ যেসব নেয়ামত দিয়েছেন তার শোকর মানুষটি নষ্ট করেছে। দ্বিতীয়ত, যিনি উপকার করলেন তাঁকে ছেড়ে সে শোকর দিয়েছে অন্যকে। তৃতীয়ত, নেয়ামত দেওয়ায় আল্লাহর সঙ্গে যার কোনো অংশ ছিল না, প্রশংসায় সে তাকে ভাগ দিয়েছে।"
+          },
+          {
+            "en": "Qatada, whom at-Tabari cites through Sa'id, says it in a phrase: madhmuman fi ni'mati'llah, blamed in regard to the favour of Allah. The favour in that phrase recalls 17:20, where all are given from your Lord's gift, and 17:21, where the shares are seen to differ. That link is this article's own; neither Qatada nor at-Tabari draws it here. Nor is at-Tabari speaking of thanking people for a kindness they really did. His subject is a partner in worship and in what Allah alone bestowed, and his note should not be stretched to forbid such thanks.",
+            "bn": "সাঈদের সূত্রে তাবারী কাতাদার কথা আনেন, ছোট্ট একটি বাক্যাংশ: মাযমূমান ফী নি'মাতিল্লাহ, আল্লাহর নেয়ামতের ব্যাপারে নিন্দিত। এই নেয়ামতের কথা মনে করিয়ে দেয় ১৭:২০ আয়াত, যেখানে রবের দান থেকে সবাই পায়, আর ১৭:২১ আয়াত, যেখানে দেখা যায় ভাগগুলো সমান নয়। এই যোগসূত্র এ লেখার নিজের, কাতাদা বা তাবারী কেউই এখানে তা টানেননি। মানুষ সত্যিই কোনো উপকার করলে তাকে ধন্যবাদ দেওয়ার কথাও তাবারী এখানে বলছেন না। তাঁর বিষয় ইবাদতে শরীক করা, আর যা একা আল্লাহ দিয়েছেন তাতে শরীক করা। তাঁর কথা টেনে সেই ধন্যবাদকে নিষেধ বানানো ঠিক হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Blamed, and No Praise Beside It",
+          "bn": "নিন্দা আছে, প্রশংসা নেই"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi reads each word by what is missing from it: blamed, without any praise; forsaken, without any help. Set beside at-Tabari's note, the first gloss is striking. Someone gave a share of Allah's praise to another, and is left with no praise at all. That connection is this article's own, made by laying the two notes together; al-Baghawi himself gives only the short gloss.",
+            "bn": "বাগাভী দুটি শব্দকেই বোঝান কী নেই তা দিয়ে: নিন্দিত, যার সঙ্গে কোনো প্রশংসা নেই; সহায়হারা, যার সঙ্গে কোনো সাহায্য নেই। তাবারীর কথার পাশে রাখলে প্রথম ব্যাখ্যাটি মনে দাগ কাটে। আল্লাহর প্রশংসায় যে অন্যকে ভাগ দিল, তার নিজের জন্য কোনো প্রশংসাই রইল না। দুজনের কথা পাশাপাশি রেখে এই যোগসূত্রটি টেনেছে এ লেখা নিজে। বাগাভী দিয়েছেন শুধু ছোট ব্যাখ্যাটুকু।"
+          },
+          {
+            "en": "Who does the blaming? At-Tabari names no one here. As-Sa'di does: Allah, His angels and His messengers forbade associating partners with Him, blamed most severely whoever did it, and tied to it names of blame and descriptions of ugliness. On his account, then, this blame is not a matter of public opinion. The article on 17:39 sets out whom the commentators name there, where the person's own self is among the blamers.",
+            "bn": "নিন্দা করে কে? তাবারী এখানে কারও নাম নেন না। সা'দী নেন: আল্লাহ, তাঁর ফেরেশতারা আর তাঁর রাসূলেরা শিরক করতে নিষেধ করেছেন, যে করেছে তার কঠোরতম নিন্দা করেছেন, আর এ কাজের সঙ্গে জুড়ে দিয়েছেন নিন্দার নাম ও কদর্য সব বিশেষণ। তাঁর কথা ধরলে এ নিন্দা লোকমুখের ব্যাপার নয়। ১৭:৩৯ আয়াতে তাফসীরকারেরা কাদের নাম নেন, তা আছে সেই আয়াতের লেখায়; সেখানে নিন্দাকারীদের মধ্যে মানুষের নিজের মনও আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left With the Helper You Picked",
+          "bn": "নিজের বাছা সহায়ের হাতে"
+        },
+        "p": [
+          {
+            "en": "Makhdhul: forsaken. The root and its noun are explained in the article on 3:160; the question here is what being forsaken looks like for this person. Ibn Kathir answers: the Lord does not help you, but leaves you to what you worshipped along with Him, which holds neither harm nor benefit for you. His reason follows at once: the Owner of harm and benefit is Allah alone, with no partner. The person is handed over to the very helper he picked, and finds that helper empty-handed.",
+            "bn": "মাখযূল: সহায়হারা। শব্দটির ধাতু আর বিশেষ্যরূপ নিয়ে কথা আছে ৩:১৬০ আয়াতের লেখায়। এখানে প্রশ্ন হলো, এই মানুষটির বেলায় সহায়হারা হওয়া দেখতে কেমন। ইবন কাসীর বলেন: রব তোমাকে সাহায্য করবেন না, বরং তাঁর সঙ্গে যার ইবাদত করেছ তার হাতেই তোমাকে ছেড়ে দেবেন, আর সে তোমার কোনো ক্ষতি বা উপকারের মালিক নয়। কারণটাও তিনি সঙ্গে সঙ্গে জানান: ক্ষতি ও উপকারের মালিক একা আল্লাহ, তাঁর কোনো শরীক নেই। মানুষটিকে তুলে দেওয়া হয় তারই বেছে নেওয়া সহায়ের হাতে, আর গিয়ে সে দেখে, সেই সহায়ের হাত খালি।"
+          },
+          {
+            "en": "At-Tabari looks at the scene from another side, at those who wish the person ill. Your Lord, he writes, has given you up to whoever seeks evil for you; and when your Lord, who is the Helper of His friends, gives you up, you have no protector besides Him to help you and defend you. Al-Qurtubi compresses the same loss into a few words: no helper for you and no protector.",
+            "bn": "তাবারী দৃশ্যটা দেখেন আরেক দিক থেকে, যারা মানুষটির অমঙ্গল চায় তাদের দিক থেকে। তিনি লেখেন: যে তোমার ক্ষতি চায়, তোমার রব তোমাকে তারই হাতে ছেড়ে দিয়েছেন। আর তোমার রব, যিনি তাঁর বন্ধুদের সাহায্যকারী, তিনিই যখন তোমাকে ছেড়ে দেন, তখন তাঁকে বাদ দিয়ে তোমার এমন কোনো অভিভাবক নেই যে তোমাকে সাহায্য করবে, তোমার হয়ে রুখে দাঁড়াবে। একই কথা কুরতুবী বলেন অল্প শব্দে: তোমার কোনো সাহায্যকারী নেই, অভিভাবকও নেই।"
+          },
+          {
+            "en": "Ibn Kathir then brings a narration from 'Abdullah ibn Mas'ud (RA), through Imam Ahmad, about a person in need and where he takes that need, and says that Abu Dawud and at-Tirmidhi recorded it too. At-Tirmidhi (2326) grades it hasan sahih gharib. It is only mentioned here: Ibn Kathir does not present it as said about this verse, its text is not quoted, and nothing in this article rests on it. The other commentaries read here attach no hadith to the verse, and none of them reports an occasion for its revelation.",
+            "bn": "এরপর ইবন কাসীর ইমাম আহমাদের সূত্রে আবদুল্লাহ ইবন মাসউদ (রাঃ)-এর একটি বর্ণনা আনেন, আর জানান যে আবু দাউদ ও তিরমিযীও তা সংকলন করেছেন। বর্ণনাটির বিষয় অভাবে পড়া মানুষ, সে তার অভাব নিয়ে কার কাছে যায়। তিরমিযী (২৩২৬) একে হাসান সহীহ গরীব বলেছেন। এখানে শুধু উল্লেখটুকু থাকল। এ আয়াত সম্পর্কেই কথাটি বলা হয়েছিল, ইবন কাসীর এমন দাবি করেন না। এর ভাষ্য এখানে উদ্ধৃত হলো না, এ লেখার কোনো কথাও এর উপর দাঁড়িয়ে নেই। এখানে পড়া অন্য তাফসীরগুলো আয়াতটির সঙ্গে কোনো হাদীস আনে না, নাযিলের কোনো বিশেষ ঘটনার কথাও কেউ বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "By the Measure of Letting Go",
+          "bn": "যতটা ছাড়া, ততটাই হারানো"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di adds something the others do not say here: forsaking comes in degrees. A person meets it, in his religion and in his worldly affairs, in proportion to how far he has let go of holding on to his Lord. Whoever holds on to another is forsaken, left to the one he held on to, and no one in creation benefits anyone except by Allah's leave.",
+            "bn": "সা'দী এমন একটি কথা যোগ করেন, যা এখানে অন্যরা বলেননি: সহায়হীনতারও কমবেশি আছে। মানুষ তার রবকে আঁকড়ে থাকা যতটা ছেড়ে দেয়, দীন ও দুনিয়ার ব্যাপারে ততটাই সে সহায়হারা হয়। যে অন্যকে আঁকড়ে ধরে সে সহায়হারা, যাকে ধরেছে তার হাতেই তাকে ছেড়ে দেওয়া হয়। অথচ আল্লাহর অনুমতি ছাড়া সৃষ্টির কেউ কারও উপকার করতে পারে না।"
+          },
+          {
+            "en": "Then he turns the verse over. Just as blame and forsaking belong to whoever sets up another god with Allah, so whoever affirms His oneness, keeps his religion purely for Him and holds on to Him and no other is mahmud, praised, and mu'an, helped, in all his states. Each word of the warning has its opposite in that sentence: praised against blamed, helped against forsaken. The verse itself states only the warning; the good news is what as-Sa'di draws out of it.",
+            "bn": "তারপর তিনি আয়াতটিকে উল্টে ধরেন। আল্লাহর সঙ্গে যে আরেক ইলাহ দাঁড় করায়, তার জন্য যেমন নিন্দা আর সহায়হীনতা, তেমনি যে তাঁকে এক বলে মানে, দীনকে তাঁর জন্য খাঁটি রাখে আর অন্য কাউকে নয়, তাঁকেই আঁকড়ে থাকে, সে সব অবস্থায় মাহমূদ ও মুআন, প্রশংসিত ও সাহায্যপ্রাপ্ত। সতর্কবাণীর প্রতিটি শব্দের বিপরীত এই বাক্যে আছে: নিন্দিতের বিপরীতে প্রশংসিত, সহায়হারার বিপরীতে সাহায্যপ্রাপ্ত। আয়াতে সরাসরি আছে শুধু সতর্কবাণী। তার ভেতর থেকে সুখবরটা বের করে আনেন সা'দী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question for One's Own Heart",
+          "bn": "নিজের মনকে করা প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the end of setting up another god beside Allah, as the text describes it, and at-Tabari and Ibn Kathir explain it as meant for all who are accountable. It licenses nothing against any living person or community: no contempt, no harm, no naming of anyone as blamed and forsaken. Nor does it make someone's hardship a sign that Allah has left them. As-Sa'di's words about holding on to another are a question for the reader's own heart, not a charge to lay against fellow Muslims.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আল্লাহর পাশে অন্য ইলাহ দাঁড় করানোর পরিণতি আয়াতটি নিজের ভাষায় জানায়, আর তাবারী ও ইবন কাসীর বলেন, এর উদ্দেশ্য দায়িত্বপ্রাপ্ত মানুষেরা। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না: তাচ্ছিল্যের নয়, ক্ষতি করার নয়, কাউকে নিন্দিত ও সহায়হারা বলে দাগিয়ে দেওয়ারও নয়। কারও কষ্ট দেখে আল্লাহ তাকে ছেড়ে দিয়েছেন, এমন কথাও এ আয়াত থেকে বলা যায় না। অন্যকে আঁকড়ে ধরা নিয়ে সা'দীর কথাটি পাঠকের নিজের মনের কাছে প্রশ্ন, অন্য মুসলিমের বিরুদ্ধে অভিযোগ নয়।"
+          },
+          {
+            "en": "The question fits an ordinary evening. When something good arrived this week, a recovery, a wage, a door that opened, did the thanks travel as far as Allah? When something went wrong, was there a person or a post to which the heart ran as though harm and benefit were owned there? At-Tabari's note asks about the thanks, and Ibn Kathir's about the owner of harm and benefit. Answered honestly, they clear the ground for the commands that follow, beginning at 17:23 with worship and parents.",
+            "bn": "প্রশ্নটা সাধারণ কোনো সন্ধ্যাতেও করা যায়। এ সপ্তাহে যখন ভালো কিছু এল, অসুখ সারল, বেতন মিলল, কোনো দরজা খুলল, কৃতজ্ঞতা কি আল্লাহ পর্যন্ত পৌঁছেছিল? আর যখন কিছু বিগড়ে গেল, মন কি ছুটে গিয়েছিল কোনো মানুষ বা পদের কাছে, যেন ক্ষতি-উপকারের মালিকানা সেখানেই? তাবারীর কথা জিজ্ঞেস করে কৃতজ্ঞতা নিয়ে, ইবন কাসীরের কথা ক্ষতি-উপকারের মালিক নিয়ে। সৎভাবে উত্তর দিলে পরের আদেশগুলোর জন্য জমি তৈরি হয়ে যায়, যার শুরু ১৭:২৩ আয়াতে, ইবাদত আর মা-বাবাকে দিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "17:23-24": {
     "sections": [
       {

@@ -69423,6 +69423,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Being shaken in a hard hour does not cancel your faith; let the test show you what is there, and ask Allah to bring you out of it with more certainty.",
     "lessonBn": "কঠিন সময়ে কেঁপে ওঠা মানে ঈমান শেষ হয়ে যাওয়া নয়। ভেতরে কী আছে পরীক্ষাকে তা দেখাতে দিন, আর আল্লাহর কাছে চান যেন আরও বেশি ইয়াকীন নিয়ে বেরিয়ে আসতে পারেন।"
+  },
+  "17:22": {
+    "reflectionEn": "The verse before this one told me to look at how differently we have all been given. This one asks who I think did the giving. Do not set up another god beside Allah, it says, or you will sit blamed and forsaken. I may never have bowed to an idol, so it is easy to read on. But I know how quickly my thanks go to the one who signed the letter, and how late they reach the One who opened the way. I know whose face comes to mind first when I am afraid. The verse is not handing me a word to use about others. It asks me to keep one place in my heart for Allah alone, before every other command begins.",
+    "reflectionBn": "আগের আয়াত বলেছিল, চেয়ে দেখো কাকে কত রকম দেওয়া হয়েছে। এই আয়াত জিজ্ঞেস করে, দিয়েছেন কে বলে আমি মনে করি? আল্লাহর সঙ্গে আর কোনো ইলাহ দাঁড় করিও না, নইলে নিন্দিত আর সহায়হারা হয়ে বসে থাকবে। মূর্তির সামনে হয়তো কোনোদিন মাথা নোয়াইনি, তাই পাতা উল্টে যাওয়া সহজ। কিন্তু আমি তো জানি, চিঠিতে যিনি সই করেছেন তাঁর কাছে আমার কৃতজ্ঞতা কত তাড়াতাড়ি পৌঁছায়, আর পথ যিনি খুলে দিয়েছেন তাঁর কাছে পৌঁছায় কত দেরিতে। ভয় পেলে সবার আগে কার মুখ মনে পড়ে, তাও জানি। অন্যকে বলার জন্য কোনো শব্দ এ আয়াত আমার হাতে তুলে দেয় না। সে চায়, বাকি সব আদেশ শুরু হওয়ার আগে মনের একটা জায়গা শুধু আল্লাহর জন্য থাকুক।",
+    "pointsEn": [
+      "When something good reached me this week, whom did I thank first, and did my thanks ever get as far as Allah?",
+      "Whose approval or anger do I treat as though my benefit and harm were in their hands?",
+      "When I am in trouble, how long does it take before I turn to Allah, and what do I try first?",
+      "Is there any part of my worship that I do for the eyes of someone other than Allah?",
+      "Do I read a warning like this one with my own heart in view, or with other people in mind?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে যখন ভালো কিছু পেয়েছি, সবার আগে কাকে ধন্যবাদ দিয়েছি? সেই কৃতজ্ঞতা কি আল্লাহ পর্যন্ত পৌঁছেছে?",
+      "কার খুশি বা রাগকে আমি এমনভাবে দেখি, যেন আমার লাভ-ক্ষতি তারই হাতে?",
+      "বিপদে পড়লে আল্লাহর দিকে ফিরতে আমার কত সময় লাগে? তার আগে আমি কী কী চেষ্টা করে দেখি?",
+      "আমার ইবাদতের কোনো অংশ কি আল্লাহ ছাড়া আর কারও চোখে পড়ার জন্য করা?",
+      "এমন সতর্কবাণী পড়ার সময় আমার চোখ কি নিজের মনের দিকে থাকে, নাকি অন্য মানুষের দিকে?"
+    ],
+    "lessonEn": "Keep your worship and your deepest thanks for Allah alone; whatever else the heart leans on as a god can neither help you nor harm you.",
+    "lessonBn": "ইবাদত আর অন্তরের গভীরতম কৃতজ্ঞতা শুধু আল্লাহর জন্য রাখুন; মন আর যাকেই ইলাহ বানিয়ে ভর দিক, সে না পারে উপকার করতে, না পারে ক্ষতি করতে।"
   }
 };
 
