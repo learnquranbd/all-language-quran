@@ -70203,6 +70203,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give while you can, never give up on Allah's mercy or on your own safety, and whatever good you do, do it well, because Allah loves those who do good.",
     "lessonBn": "সামর্থ্য থাকতে খরচ করুন, আল্লাহর রহমতের আশা আর নিজের নিরাপত্তা কোনোটাই ছেড়ে দেবেন না, আর যে ভালো কাজই করুন সুন্দর করে করুন। যারা ভালো কাজ করে, আল্লাহ তাদের ভালোবাসেন।"
+  },
+  "5:105": {
+    "reflectionEn": "Someone close to me takes a wrong turn, and this verse arrives like a steadying hand: look after yourselves; the one who strays cannot harm you when you are guided. It would be easy to hear only permission in that, to shrug, say nothing, and call my silence peace. But the promise carries a condition: when you are guided. A guided person does not watch a wrong and look away. He says what he can, with care, and then he is free of what he could not change. So there are two ways to miss this verse: carrying everyone's choices until they crush me, or setting down a duty that was mine. We all return to Allah together, and each of us will be told what we ourselves did.",
+    "reflectionBn": "কাছের কেউ ভুল পথে পা বাড়িয়েছে। তখন এ আয়াত যেন কাঁধে হাত রেখে বলে: নিজেদের সামলাও, তোমরা হেদায়াতের উপর থাকলে যে পথ হারিয়েছে সে তোমাদের ক্ষতি করতে পারবে না। এতে শুধু ছাড় খুঁজে নেওয়া সহজ। কাঁধ ঝাঁকিয়ে চুপ থাকলাম, আর সেই চুপ থাকাকেই শান্তি বলে চালিয়ে দিলাম। কিন্তু প্রতিশ্রুতির সঙ্গে শর্ত আছে: যদি তোমরা হেদায়াতের উপর থাকো। হেদায়াতের উপর থাকা মানুষ অন্যায় দেখে মুখ ফিরিয়ে নেয় না। যতটুকু পারে, দরদ দিয়ে বলে। তারপর যা বদলাতে পারেনি, তার ভার আর তার উপর থাকে না। তাই এ আয়াত দুভাবে হাতছাড়া হতে পারে। সবার সিদ্ধান্তের বোঝা একা বইতে বইতে ভেঙে পড়লে, আবার নিজের দায়িত্বটাই নামিয়ে রাখলে। আমরা সবাই একসঙ্গে আল্লাহর কাছে ফিরব, আর প্রত্যেককে জানানো হবে সে নিজে কী করেছে।",
+    "pointsEn": [
+      "Have I ever used the words 'it is not my business' to step around something I knew I should have said?",
+      "Whose choices am I carrying as if I would be asked about them, after I have already said what was mine to say?",
+      "What part of my own self have I left untended while I was busy watching someone else's?",
+      "When I speak to someone about a wrong, do they hear care in it, or a verdict on who they are?",
+      "If I were told today what I used to do, which of my silences would I be sorry to hear about?"
+    ],
+    "pointsBn": [
+      "'এটা আমার দেখার বিষয় নয়' বলে আমি কি কখনো এমন কথা এড়িয়ে গেছি, যা বলা দরকার ছিল বলে জানতাম?",
+      "আমার যা বলার ছিল তা বলে দেওয়ার পরও কার সিদ্ধান্তের বোঝা এমনভাবে বয়ে চলেছি, যেন তার হিসাব আমাকেই দিতে হবে?",
+      "অন্যের দিকে নজর রাখতে রাখতে নিজের কোন দিকটা অযত্নে ফেলে রেখেছি?",
+      "কারও ভুল নিয়ে তার সঙ্গে কথা বললে সে কি তাতে দরদ শোনে, নাকি শোনে মানুষটাকে নিয়েই একটা রায়?",
+      "আমি কী করতাম তা যদি আজই জানিয়ে দেওয়া হয়, আমার কোন কোন চুপ থাকার কথা শুনে আফসোস হবে?"
+    ],
+    "lessonEn": "Tend your own soul first, and count speaking up with care as part of being guided; once you have done that, another person's straying is not yours to carry.",
+    "lessonBn": "আগে নিজেকে ঠিক রাখুন, আর দরদ দিয়ে সত্য কথা বলাকে হেদায়াতেরই অংশ মনে করুন। সেটুকু করার পর অন্যের পথ হারানোর বোঝা আপনার নয়।"
   }
 };
 

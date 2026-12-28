@@ -10159,6 +10159,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:105": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Their Fathers to Yourselves",
+          "bn": "বাপ-দাদার কথা থেকে নিজের কথায়"
+        },
+        "p": [
+          {
+            "en": "The preceding verse, 5:104, records people who were called to what Allah sent down and to His Messenger, and who answered that what they found their fathers upon was enough. Then, in nineteen Arabic words, 5:105 turns to the believers: upon you is yourselves; whoever has gone astray will not harm you when you are guided; to Allah is your return, all of you, and He will inform you of what you used to do. How al-Qurtubi links the two verses is told in the reflection on 5:104.",
+            "bn": "আগের আয়াত, ৫:১০৪, এমন লোকদের কথা জানায় যাদের ডাকা হয়েছিল আল্লাহর নাযিল করা বাণী ও তাঁর রাসূলের দিকে। তারা জবাব দিয়েছিল, বাপ-দাদাকে যার উপর পেয়েছি সেটাই যথেষ্ট। এরপর উনিশটি আরবি শব্দে ৫:১০৫ মুমিনদের দিকে ফেরে: তোমাদের দায়িত্ব তোমাদের নিজেদের উপর। তোমরা হেদায়াতের উপর থাকলে যে পথভ্রষ্ট হয়েছে সে তোমাদের ক্ষতি করবে না। তোমাদের সবার ফেরা আল্লাহরই কাছে, তখন তিনি জানিয়ে দেবেন তোমরা কী করতে। দুই আয়াতের যোগসূত্র কুরতুবী কীভাবে দেখান, তা ৫:১০৪ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an hears comfort in it. Muslims who gave much to reforming others are told that they have done their duty, and that those who cling to error will bring them no loss. Yet the opening clause, heard alone, can sound like leave to mind only your own affairs. Al-Qurtubi admits that the outward sense points that way, and says it would stand so, were it not for how the Sunnah and the sayings of the Companions and Successors explained the verse.",
+            "bn": "মাআরিফুল কুরআন এতে সান্ত্বনা শুনতে পায়। মানুষকে শোধরাতে যে মুসলিমরা অনেক কিছু দিয়েছেন, তাঁদের বলা হচ্ছে: তোমাদের দায়িত্ব তোমরা পালন করেছ। যারা নিজেদের ভুল আঁকড়ে থাকবে, তারা তোমাদের কোনো ক্ষতি করতে পারবে না। তবে শুধু প্রথম অংশটুকু শুনলে মনে হতে পারে, নিজেরটা দেখলেই চলবে, আর কিছু লাগবে না। কুরতুবীও মানেন যে আয়াতের বাহ্যিক অর্থ সেদিকেই যায়। তাঁর কথা, অর্থটা তেমনই থাকত, যদি সুন্নাহ আর সাহাবী ও তাবেয়ীদের বক্তব্যে এর ব্যাখ্যা না আসত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hold Fast to Your Own Selves",
+          "bn": "নিজেকে আঁকড়ে থাকার হুকুম"
+        },
+        "p": [
+          {
+            "en": "'Alaykum anfusakum is, word for word, upon you, yourselves. At-Tabari and Ibn Kathir explain the grammar as ighra', an urging towards something, and al-Qurtubi gives the everyday pattern: 'alayka Zaydan means keep to Zayd. So the phrase does not merely say where responsibility lies. It tells the believers to take hold of something. Al-Qurtubi puts its sense as guard yourselves from sins.",
+            "bn": "আলাইকুম আনফুসাকুম কথাটির শব্দে শব্দে অর্থ: তোমাদের উপর, তোমাদের নিজেদের। তাবারী ও ইবন কাসীর এর ব্যাকরণ বোঝান ইগরা দিয়ে, মানে কোনো কিছুর দিকে তাগিদ দেওয়া। কুরতুবী চলতি কথার নমুনা দেন: আলাইকা যাইদান মানে যায়েদকে ধরে থাকো। কাজেই দায়িত্ব কার, কথাটা শুধু সেটুকু জানিয়ে থামে না। মুমিনদের একটা জিনিস আঁকড়ে ধরতে বলে। কুরতুবীর ভাষায় এর মানে, গুনাহ থেকে নিজেদের বাঁচিয়ে রাখো।"
+          },
+          {
+            "en": "At-Tabari: set your selves right, work to free them from Allah's punishment, and look for what brings them near to their Lord. As-Sa'di: strive to reform and perfect them and to keep them on the straight path. The Muyassar adds a phrase worth stopping at: bind yourselves to obeying Allah and avoiding disobedience, and keep on with it even if people do not respond to you. People who do not respond are people to whom something has been said.",
+            "bn": "এই আঁকড়ে ধরার মানে তাবারীর কথায়: নিজেদের শুধরে নাও, আল্লাহর শাস্তি থেকে নিজেদের ছাড়ানোর জন্য আমল করো, আর দেখো কোন জিনিস তোমাদের রবের কাছে নিয়ে যায়। সা'দী বলেন, নিজেদের সংশোধন ও পূর্ণতার চেষ্টা করো, নিজেদের সরল পথে ধরে রাখো। মুয়াসসার এমন একটা কথা যোগ করে যেখানে একটু থামতে হয়: আল্লাহর আনুগত্য করা আর নাফরমানি থেকে দূরে থাকায় নিজেদের বেঁধে রাখো, মানুষ তোমাদের ডাকে সাড়া না দিলেও তা চালিয়ে যাও। সাড়া না দেওয়ার কথা তো তখনই ওঠে, যখন তাদের কিছু বলা হয়েছে।"
+          },
+          {
+            "en": "Ibn al-Mubarak, whom al-Qurtubi quotes, takes the word itself another way. The address is to all the believers, he says, and yourselves means the people of your religion, as in 4:29, do not kill yourselves. It is as though Allah said: let some of you command others, and let some of you forbid others. Read like this, the verse is itself a proof that commanding right and forbidding wrong is binding.",
+            "bn": "কুরতুবী ইবনুল মুবারকের একটি কথা আনেন, যেখানে শব্দটাকেই অন্যভাবে নেওয়া হয়েছে। তিনি বলেন, সম্বোধন সব মুমিনকে, আর 'তোমাদের নিজেদের' মানে তোমাদের দ্বীনের মানুষ। ৪:২৯ আয়াতে যেমন আছে, তোমরা নিজেদের হত্যা কোরো না। আল্লাহ যেন বলছেন, তোমরা একে অন্যকে ভালো কাজের আদেশ দাও, একে অন্যকে মন্দ কাজ থেকে বারণ করো। এভাবে পড়লে আয়াতটিই ভালো কাজের আদেশ আর মন্দ কাজে নিষেধ ওয়াজিব হওয়ার দলিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Abu Bakr Corrects a Reading",
+          "bn": "আবু বকর (রাঃ) ভুলটি শুধরে দিলেন"
+        },
+        "p": [
+          {
+            "en": "Qays ibn Abi Hazim reports that Abu Bakr (RA) praised Allah and told the people that they recite this verse; in Abu Dawud's version (4338) he adds that they put it where it does not belong. He then said he had heard the Prophet ﷺ warn that when people see a wrongdoer and do not restrain him, a punishment from Allah may soon take in all of them. The wording in Ibn Majah (4005) is quoted in the reflection on 11:116.",
+            "bn": "কাইস ইবন আবী হাযিম জানান, আবু বকর (রাঃ) আল্লাহর প্রশংসা করে লোকদের বললেন, তোমরা এ আয়াত পড়ে থাকো। আবু দাউদের বর্ণনায় (৪৩৩৮) আরও আছে, তোমরা একে এমন জায়গায় বসাও যা এর জায়গা নয়। তারপর তিনি জানান, নবী ﷺ-কে তিনি সতর্ক করতে শুনেছেন: মানুষ যালিমকে দেখেও না ঠেকালে অচিরেই আল্লাহর শাস্তি তাদের সবাইকে ঘিরে ফেলতে পারে। ইবন মাজাহর (৪০০৫) শব্দগুলো ১১:১১৬ আয়াতের আলোচনায় উদ্ধৃত আছে।"
+          },
+          {
+            "en": "At-Tirmidhi records the report twice. At 2168 he calls it sahih, and at 3057 hasan sahih. In both places he notes that those who pass it on from Isma'il ibn Abi Khalid differ: some raise the warning to the Prophet ﷺ, while others stop at Abu Bakr (RA) as his own words. Abu Dawud and Ibn Majah give no grading.",
+            "bn": "তিরমিযী বর্ণনাটি দুই জায়গায় এনেছেন। ২১৬৮ নম্বরে একে বলেছেন সহীহ, আর ৩০৫৭ নম্বরে হাসান সহীহ। দুই জায়গাতেই তিনি জানান, ইসমাঈল ইবন আবী খালিদ থেকে যারা এটি বর্ণনা করেছেন তাঁদের মধ্যে পার্থক্য আছে। কেউ সতর্কবাণীটি নবী ﷺ পর্যন্ত পৌঁছিয়েছেন, কেউ আবু বকর (রাঃ)-এর নিজের কথা হিসেবে সেখানেই থেমেছেন। আবু দাউদ ও ইবন মাজাহ কোনো মান জানাননি।"
+          },
+          {
+            "en": "Al-Baghawi passes on Abu 'Ubayd's explanation of why he spoke: he feared that people would give the verse a meaning it does not have, and that this would lead them to abandon commanding right. Ibn Kathir states the result: nothing in the verse is evidence for leaving that duty when it can be done. The duty itself is set out in 3:104, and the reflections on 3:110 and on 5:78 and 5:79 take it up.",
+            "bn": "তিনি কেন মুখ খুলেছিলেন, বাগাভী তা আবু উবাইদের কথায় জানান। তাঁর ভয় ছিল, লোকে আয়াতটির এমন অর্থ করবে যা এর অর্থ নয়, আর তাতে তারা ভালো কাজের আদেশ দেওয়াই ছেড়ে দেবে। ইবন কাসীর ফলটা সোজা করে বলেন: কাজটা যখন করা সম্ভব, তখন তা ছেড়ে দেওয়ার কোনো দলিল এ আয়াতে নেই। দায়িত্বটি এসেছে ৩:১০৪ আয়াতে। ৩:১১০ আয়াতের আলোচনায়, আর ৫:৭৮ ও ৫:৭৯ আয়াতের আলোচনাতেও তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Condition Within the Promise",
+          "bn": "প্রতিশ্রুতির ভেতরেই শর্ত আছে"
+        },
+        "p": [
+          {
+            "en": "La yadurrukum man dalla idha ihtadaytum: whoever has gone astray will not harm you when you are guided. The promise is real, and it hangs on its last two words. At-Tabari reports how two early voices filled them. Hudhayfa (RA) said: when you have commanded and forbidden. Sa'id ibn al-Musayyib said: if you have commanded right and forbidden wrong, whoever strays will not harm you when you are guided. For them the duty is not set aside by the condition. It is part of it.",
+            "bn": "লা ইয়াদুররুকুম মান দাল্লা ইযাহতাদাইতুম: তোমরা হেদায়াতের উপর থাকলে যে পথভ্রষ্ট হয়েছে সে তোমাদের ক্ষতি করবে না। প্রতিশ্রুতিটা সত্যি, তবে তা ঝুলে আছে শেষের শর্তটুকুর উপর। প্রথম যুগের দুজন সেই শর্তকে কীভাবে বুঝেছেন, তাবারী তা জানান। হুযাইফা (রাঃ) বলেন, যখন তোমরা আদেশ ও নিষেধ করেছ। সাঈদ ইবনুল মুসাইয়িব বলেন, তুমি ভালো কাজের আদেশ আর মন্দ কাজে নিষেধ করে থাকলে, হেদায়াতের উপর থাকা অবস্থায় পথভ্রষ্ট কেউ তোমার ক্ষতি করবে না। তাঁদের কাছে এ শর্ত দায়িত্বকে সরিয়ে দেয় না। দায়িত্বটা শর্তেরই অংশ।"
+          },
+          {
+            "en": "As-Sa'di argues the same from the word guided. The verse does not show that neglecting to command right does a servant no harm, he says, because his guidance is not complete until he does what is obligatory on him of it. Ma'arif al-Qur'an turns the sentence round: if safety belongs to those on the right path, then a person who has abandoned this duty is plainly not on it.",
+            "bn": "হেদায়াত শব্দটি ধরেই সা'দী একই কথা প্রমাণ করেন। তিনি বলেন, ভালো কাজের আদেশ ছেড়ে দিলে বান্দার কোনো ক্ষতি নেই, আয়াতটি তা বোঝায় না। কারণ এ কাজের যতটুকু তার উপর ওয়াজিব, তা আদায় না করা পর্যন্ত তার হেদায়াতই পূর্ণ হয় না। মাআরিফুল কুরআন বাক্যটিকে উল্টো দিক থেকে দেখায়: নিরাপত্তা যদি সঠিক পথে থাকা মানুষের জন্য হয়, তাহলে এ দায়িত্ব যে ছেড়ে দিয়েছে সে যে সেই পথে নেই, তা তো পরিষ্কার।"
+          },
+          {
+            "en": "The condition does not ask for the impossible. As-Sa'di says that whoever cannot object with hand or tongue, and objects in his heart, is not harmed by another's straying; the hadith of hand, tongue and heart is told in the reflection on 5:78 and 5:79. Al-Qurtubi holds the duty binding while acceptance is hoped for, unless the speaker fears harm to himself or a strife that would fall on the Muslims. Where that is feared, he says, upon you is yourselves is a firm ruling, and stopping there is obligatory.",
+            "bn": "এ শর্ত অসাধ্য কিছু চায় না। সা'দী বলেন, হাত বা মুখ দিয়ে বাধা দেওয়ার সামর্থ্য যার নেই, কিন্তু মনে মনে যে তা ঘৃণা করে, অন্যের পথ হারানো তার ক্ষতি করে না। হাত, মুখ ও অন্তরের হাদীসটি আছে ৫:৭৮ ও ৫:৭৯ আয়াতের আলোচনায়। কুরতুবীর মতে, কথা মেনে নেওয়ার আশা থাকলে দায়িত্বটি অবধারিত। তবে নিজের ক্ষতির ভয় থাকলে, কিংবা মুসলিমদের উপর ফিতনা নেমে আসার ভয় থাকলে আলাদা কথা। তিনি বলেন, তেমন ভয় থাকলে 'তোমাদের দায়িত্ব তোমাদের নিজেদের উপর' এক অটল বিধান, সেখানে থেমে যাওয়া ওয়াজিব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Its Time Has Not Come",
+          "bn": "যে আয়াতের সময় আসেনি"
+        },
+        "p": [
+          {
+            "en": "The first group in at-Tabari ties the verse to a time when you have commanded and forbidden and it is not accepted from you. When it was recited to Ibn Mas'ud (RA), al-Hasan reports, he said that this was not its time: speak as long as it is accepted from you, and when it is turned back on you, then upon you is yourselves. In another report two men quarrelled near him. A man sitting there wanted to counsel them; another recited this verse and told him to mind himself. Ibn Mas'ud stopped him: its meaning has not come yet.",
+            "bn": "তাবারীর উল্লেখ করা প্রথম দলের মতে, আয়াতটি এমন সময়ের জন্য, যখন তোমরা আদেশ ও নিষেধ করেছ, অথচ তা মেনে নেওয়া হয়নি। হাসান জানান, ইবন মাসঊদ (রাঃ)-এর সামনে আয়াতটি পড়া হলে তিনি বলেন, এটা এর সময় নয়। যতক্ষণ তোমাদের কথা মেনে নেওয়া হয়, বলে যাও। যখন তা ফিরিয়ে দেওয়া হবে, তখন তোমাদের দায়িত্ব তোমাদের নিজেদের উপর। আরেক বর্ণনায় তাঁর কাছেই দুজন লোক ঝগড়ায় জড়াল। মজলিসের এক লোক তাদের বোঝাতে চাইলেন। পাশের জন এ আয়াত পড়ে বললেন, নিজেরটা দেখো। ইবন মাসঊদ তাঁকে থামিয়ে দিলেন: এর মর্ম এখনো আসেনি।"
+          },
+          {
+            "en": "While your hearts are united and you are not split into factions, he went on, command and forbid; when hearts and desires part, then each person and his own self. Ibn 'Umar (RA) was asked why he did not sit back in those days and stop commanding and forbidding. The verse, he answered, was not for him or his companions, since the Prophet ﷺ had charged those present to inform those absent, words quoted in the reflection on 16:35. It was for people to come, whose speaking would not be accepted.",
+            "bn": "তিনি আরও বলেন, যতদিন তোমাদের অন্তর এক আছে আর তোমরা দলে দলে ভাগ হওনি, ততদিন আদেশ করো, নিষেধ করো। অন্তর ও চাওয়া যখন আলাদা হয়ে যাবে, তখন প্রত্যেকে নিজেকে নিয়ে থাকবে। ইবন উমর (রাঃ)-কে জিজ্ঞেস করা হয়েছিল, সেই দিনগুলোতে তিনি আদেশ-নিষেধ ছেড়ে চুপচাপ বসে থাকেন না কেন। তিনি বলেন, এ আয়াত তাঁর বা তাঁর সঙ্গীদের জন্য নয়। নবী ﷺ তো উপস্থিতদের দায়িত্ব দিয়েছেন অনুপস্থিতদের কাছে পৌঁছে দিতে। সেই কথাগুলো ১৬:৩৫ আয়াতের আলোচনায় উদ্ধৃত আছে। আয়াতটি পরে আসা এমন মানুষের জন্য, যাদের কথা মেনে নেওয়া হবে না।"
+          },
+          {
+            "en": "Jubayr ibn Nufayr, the youngest in a circle of Companions, once raised this verse while they spoke of commanding right. With one voice they told him he had pulled out a verse whose meaning he did not know, and he wished he had kept quiet. Before leaving they added that he might live to see its time. A hadith from Abu Tha'laba (RA) also concerns this verse. At-Tirmidhi (3058) calls it hasan gharib, and Abu Dawud (4341) and Ibn Majah (4014) give no grading, so it is only named here.",
+            "bn": "সাহাবীদের এক মজলিসে সবচেয়ে ছোট ছিলেন জুবাইর ইবন নুফাইর। ভালো কাজের আদেশ নিয়ে কথা চলছিল, তিনি এ আয়াত তুললেন। সবাই একসঙ্গে বলে উঠলেন, তুমি এমন এক আয়াত টেনে আনলে যার মর্ম তুমি জানো না। তাঁর মনে হলো, কথাটা না বললেই ভালো হতো। ওঠার আগে তাঁরা বললেন, হয়তো তুমি সেই সময়টা পাবে। আবু সা'লাবা (রাঃ)-এর একটি হাদীসও এ আয়াত নিয়ে। তিরমিযী (৩০৫৮) একে হাসান গরীব বলেছেন, আবু দাউদ (৪৩৪১) ও ইবন মাজাহ (৪০১৪) কোনো মান জানাননি। তাই এখানে শুধু নামটুকুই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Answers on Record",
+          "bn": "আরও যেসব জবাব লেখা আছে"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Abbas (RA), in at-Tabari, reads it as a plain assurance: when a servant obeys Allah in what He made lawful and unlawful, whoever strays after him does him no harm. Sa'id ibn Jubayr says it concerns those of the People of the Book who strayed, and al-Baghawi reports the same direction from Mujahid. Their reading belongs to its own setting, and this article applies it to nobody today.",
+            "bn": "তাবারীতে ইবন আব্বাস (রাঃ) একে সোজা আশ্বাস হিসেবে পড়েন: হালাল ও হারামে বান্দা আল্লাহর আনুগত্য করলে, তার পরে যে পথ হারায় সে তার কোনো ক্ষতি করে না। সাঈদ ইবন জুবাইর বলেন, কথাটি আহলে কিতাবের মধ্যে যারা পথভ্রষ্ট হয়েছে তাদের নিয়ে। বাগাভী মুজাহিদ থেকেও একই দিকের কথা জানান। তাঁদের এই ব্যাখ্যা নিজের প্রেক্ষাপটের, এ লেখা আজকের কারও উপর তা প্রয়োগ করে না।"
+          },
+          {
+            "en": "Ibn Zayd takes it of everyone who strayed from Allah's true religion, and recalls the new Muslim taunted for calling his fathers misguided; a similar report is discussed at 5:104. Al-Qurtubi also records a claim, found in al-Mahdawi, that commanding right abrogated the verse, and Ibn 'Atiyya's reply that this is weak and its author unknown. Abu 'Ubayd held that no other verse joins the abrogating and the abrogated. Someone else explained: the abrogating part is when you are guided, and guidance here is commanding right and forbidding wrong.",
+            "bn": "ইবন যায়দের মতে, আল্লাহর সত্য দ্বীন থেকে যে-ই পথ হারিয়েছে, কথাটি তাদের সবাইকে নিয়ে। তিনি মনে করিয়ে দেন সেই নতুন মুসলিমের কথা, যাকে খোঁটা দেওয়া হতো যে সে বাপ-দাদাকে পথভ্রষ্ট বলেছে। এমন একটি বর্ণনার আলোচনা আছে ৫:১০৪ আয়াতে। কুরতুবী আরও একটি দাবি জানান, যা মাহদাবীর কাছে পাওয়া: ভালো কাজের আদেশ এ আয়াতকে রহিত করেছে। ইবন আতিয়্যার জবাব, দাবিটি দুর্বল, কে বলেছেন তা-ও জানা নেই। আবু উবাইদ মনে করতেন, রহিতকারী আর রহিত অংশ একসঙ্গে আছে এমন আয়াত আর নেই। অন্য একজন তা খুলে বলেন: রহিতকারী অংশ হলো 'যদি তোমরা হেদায়াতের উপর থাকো', আর এখানে হেদায়াত মানে ভালো কাজের আদেশ ও মন্দ কাজে নিষেধ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What at-Tabari Prefers, and Why",
+          "bn": "তাবারী যে মতটি বেছে নেন"
+        },
+        "p": [
+          {
+            "en": "Having listed the views, at-Tabari prefers what is reported from Abu Bakr (RA). Hold to obeying Allah, he explains, and the straying of others will not harm you, once you have given them what Allah bound you to give: commanding right, forbidding wrong, and holding back the hand of anyone who means to wrong a Muslim or a person under covenant. If he refuses to stop, his persistence does you no harm. What Hudhayfa (RA) and Ibn al-Musayyib said, at-Tabari adds, falls within the meaning of when you are guided.",
+            "bn": "সব মত গুনে শেষ করে তাবারী বেছে নেন আবু বকর (রাঃ) থেকে যা বর্ণিত হয়েছে সেটি। তিনি বোঝান, আল্লাহর আনুগত্যে লেগে থাকো, তাহলে অন্যের পথ হারানো তোমাদের ক্ষতি করবে না। তবে আগে তাদের ব্যাপারে আল্লাহ যা তোমাদের উপর আবশ্যক করেছেন তা আদায় করতে হবে: ভালো কাজের আদেশ, মন্দ কাজে নিষেধ, আর কেউ কোনো মুসলিম বা চুক্তিবদ্ধ মানুষের উপর যুলুম করতে চাইলে তার হাত থামিয়ে দেওয়া। সে যদি তবুও না থামে, তার গোঁয়ার্তুমিতে তোমাদের কোনো ক্ষতি নেই। তাবারী যোগ করেন, হুযাইফা (রাঃ) ও ইবনুল মুসাইয়িব যা বলেছেন, তা-ও 'যদি তোমরা হেদায়াতের উপর থাকো' কথার অর্থের ভেতরে পড়ে।"
+          },
+          {
+            "en": "His reasons come from the Quran's wider commands. Allah told the believers to stand up for justice, and restraining a wrongdoer is part of that; He told them to help each other in righteousness and taqwa (5:2), and commanding right is part of that. If people were free to leave it, the command would mean nothing, except where a person is unable and meets the duty in his heart. That preference is his; the other views stand with their holders, and this article chooses none of them.",
+            "bn": "তাঁর যুক্তি আসে কুরআনের বৃহত্তর আদেশগুলো থেকে। আল্লাহ মুমিনদের ইনসাফ কায়েম করতে বলেছেন, আর যালিমকে ঠেকানো তারই অংশ। তিনি নেকি ও তাকওয়ার কাজে একে অন্যকে সাহায্য করতে বলেছেন (৫:২), আর ভালো কাজের আদেশ তারই অংশ। মানুষ ইচ্ছা করলেই যদি এটা ছেড়ে দিতে পারত, তাহলে আদেশটির কোনো অর্থই থাকত না। ব্যতিক্রম শুধু সে, যার সামর্থ্য নেই, যে অন্তর দিয়ে দায়িত্বটি আদায় করে। এই পছন্দ তাঁর নিজের। অন্য মতগুলো যাঁদের, তাঁদের নামেই রইল, এ লেখা কোনোটি বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Six Who Had Read the Quran",
+          "bn": "কুরআন পড়া ছয়জন মানুষ"
+        },
+        "p": [
+          {
+            "en": "Sawwar ibn Shabib was with Ibn 'Umar (RA) when a man described six people who had all read the Quran and strove hard, yet testified against each other that they were guilty of shirk. Ibn 'Umar answered: perhaps you think I will tell you to go and kill them? Counsel them and forbid them, and if they disobey you, then look to yourself. Then he recited this verse to its end. He gave the man neither a sword nor an excuse for silence.",
+            "bn": "সাওয়ার ইবন শাবীব তখন ইবন উমর (রাঃ)-এর কাছে বসা। এক লোক এসে ৬ জনের কথা বলল। তারা সবাই কুরআন পড়েছে, চেষ্টায় কমতি রাখে না, অথচ একে অন্যের বিরুদ্ধে শিরকের সাক্ষ্য দেয়। ইবন উমর বললেন, তুমি কি ভাবছ, আমি তোমাকে গিয়ে তাদের হত্যা করতে বলব? তাদের উপদেশ দাও, নিষেধ করো। তারা না মানলে নিজেকে সামলাও। তারপর তিনি আয়াতটি শেষ পর্যন্ত পড়লেন। লোকটির হাতে তিনি তলোয়ারও দিলেন না, চুপ থাকার অজুহাতও দিলেন না।"
+          },
+          {
+            "en": "The verse says whoever has gone astray and names nobody. It describes what the text describes and licenses nothing against any living person or community: no contempt, no harm, and no verdict that this neighbour or that group are the astray it means. Its command is addressed to the believers, and it begins with yourselves.",
+            "bn": "আয়াতটি বলে 'যে পথভ্রষ্ট হয়েছে', কারও নাম নেয় না। আয়াতটি যা বর্ণনা করে শুধু তা-ই বর্ণনা করে। আজকের কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছুরই অনুমতি এটি দেয় না। কাউকে ঘৃণা করার নয়, কারও ক্ষতি করার নয়, অমুক প্রতিবেশী বা তমুক দলই এখানে বলা পথভ্রষ্ট, এমন রায় দেওয়ারও নয়। এর হুকুম মুমিনদের প্রতি। আর সেই হুকুম শুরু হয় নিজেকে দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Return for Everyone",
+          "bn": "সবার ফেরা একই জায়গায়"
+        },
+        "p": [
+          {
+            "en": "To Allah is your return, all of you: the straying and the guided, says al-Baghawi. At-Tabari paraphrases the close as Allah's address to the believers: command the people of deviation to do right and forbid them wrong; if they accept, it is for them and for you, and if they persist, the return of all of you is to Me. Ibn Kathir adds that each is repaid for his deeds, good for good and evil for evil.",
+            "bn": "তোমাদের সবার ফেরা আল্লাহরই কাছে। বাগাভী বলেন, যে পথ হারিয়েছে আর যে পথ পেয়েছে, দুজনেরই। তাবারী শেষ অংশটি সাজান মুমিনদের প্রতি আল্লাহর সম্বোধন হিসেবে: যারা বিচ্যুত, তাদের ভালো কাজের আদেশ দাও, মন্দ কাজে নিষেধ করো। তারা মেনে নিলে তাতে তাদেরও লাভ, তোমাদেরও। আর তারা গোঁ ধরে থাকলে, তোমাদের সবার ফেরা আমারই কাছে। ইবন কাসীর যোগ করেন, প্রত্যেকে তার আমলের প্রতিদান পাবে, ভালোর বদলে ভালো, মন্দের বদলে মন্দ।"
+          },
+          {
+            "en": "So when someone I love keeps to a wrong road, the verse gives me two questions. Have I told them, kindly and in private, what I know to be true? If not, I cannot shelter behind these words. If I have, then what still weighs on me may be grief, and it may be the wish to control. The first I can carry to Allah in du'a; the second I can put down. What remains is the self I was told to hold.",
+            "bn": "তাই ভালোবাসার কেউ যখন ভুল পথেই থেকে যায়, এ আয়াত আমাকে দুটি প্রশ্ন দেয়। যা সত্য বলে জানি, আমি কি তা তাকে দরদ দিয়ে, আড়ালে ডেকে বলেছি? না বলে থাকলে এ কথার আড়ালে আমার লুকানোর জায়গা নেই। আর বলে থাকলে, এখনো যা বুকে চেপে আছে তা হয়তো কষ্ট, হয়তো অন্যকে নিজের ইচ্ছেমতো চালানোর ইচ্ছা। প্রথমটি দোয়ায় আল্লাহর কাছে নিয়ে যেতে পারি, দ্বিতীয়টি নামিয়ে রাখতে পারি। তারপর বাকি থাকে নিজেকে সামলানো, যার হুকুম আমাকে দেওয়া হয়েছে।"
+          }
+        ]
+      }
+    ]
+  },
   "5:106": {
     "sections": [
       {
