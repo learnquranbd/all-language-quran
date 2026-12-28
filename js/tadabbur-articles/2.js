@@ -2767,6 +2767,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:34": {
+    "sections": [
+      {
+        "h": {
+          "en": "Another When in the List",
+          "bn": "নেয়ামতের তালিকায় আরেকটি স্মরণ"
+        },
+        "p": [
+          {
+            "en": "Wa-idh qulna lil-mala'ikati sjudu li-Adam: and when We said to the angels, prostrate to Adam. The verse has thirteen Arabic words, and it opens with a joining wa. At-Tabari ties it back to 2:30, when your Lord said to the angels. He hears both as items in one list of favours, counted out to the Children of Israel who lived near the Prophet ﷺ in Madina: I created for you all that is on the earth, I honoured your father Adam (AS) with knowledge and excellence from Me, and I had My angels prostrate to him.",
+            "bn": "ওয়া ইয কুলনা লিল মালাইকাতিসজুদূ লি আদাম: আর যখন আমি ফেরেশতাদের বললাম, আদমকে সিজদা করো। আয়াতটিতে তেরোটি আরবি শব্দ, শুরু হয়েছে সংযোগের 'ওয়া' দিয়ে। তাবারী একে জোড়েন ২:৩০ আয়াতের সঙ্গে, যেখানে আছে: যখন আপনার রব ফেরেশতাদের বললেন। তাঁর মতে দুটোই নেয়ামতের একই তালিকার অংশ। মদিনায় নবী ﷺ-এর আশপাশে থাকা বনী ইসরাঈলকে তা একে একে মনে করিয়ে দেওয়া হচ্ছে: জমিনের সবকিছু তোমাদের জন্য সৃষ্টি করেছি, তোমাদের পিতা আদম (আঃ)-কে আমার পক্ষ থেকে জ্ঞান ও মর্যাদা দিয়ে সম্মানিত করেছি, আর আমার ফেরেশতাদের দিয়ে তাঁকে সিজদা করিয়েছি।"
+          },
+          {
+            "en": "Al-Qurtubi supplies the verb left unsaid: and remember. He turns down Abu 'Ubayda's view that idh is an extra word here, since it is a word of time. In 2:30 the words were your Lord said; here they are We said, and he explains why it is not I said: the Mighty speaks of His own act in the plural to show its greatness. Ibn Kathir says whose favour this is. The prostration was a great honour from Allah to Adam, and by telling it He reminds Adam's descendants of His kindness to them.",
+            "bn": "যে ক্রিয়াটি উহ্য, কুরতুবী তা বসিয়ে দেন: আর স্মরণ করুন। আবু উবায়দা বলেছিলেন, এখানে 'ইয' বাড়তি শব্দ। কুরতুবী তা মানেন না, কারণ এটি সময় বোঝায়। ২:৩০ আয়াতে ছিল 'আপনার রব বললেন', এখানে এসেছে 'আমরা বললাম'। 'আমি বললাম' কেন নয়, তার কারণও তিনি বলেন: মহাপরাক্রমশালী আল্লাহ নিজের কাজের কথা বহুবচনে বলেন তার মহিমা বোঝাতে। এ অনুগ্রহ কার উপর, তা বলেন ইবন কাসীর। সিজদাটি ছিল আদমের জন্য আল্লাহর দেওয়া বিরাট সম্মান। সে কথা শুনিয়ে তিনি আদমের সন্তানদের নিজের অনুগ্রহ মনে করিয়ে দিচ্ছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowledge First, Then the Honour",
+          "bn": "আগে জ্ঞান, তারপর সম্মান"
+        },
+        "p": [
+          {
+            "en": "In this surah the command comes straight after the names. Adam was taught them, the angels said they knew only what they had been taught, and he told them; the reflection on 2:30 tells that scene. As-Sa'di links these: Allah ordered the prostration in his honour once the excellence of his knowledge had become clear. Ma'arif al-Qur'an agrees that what the naming had shown, the prostration now displayed in a visible form. In other tellings the order is given before Adam is made, as the reflection on 15:29 explains. Here the surah sets honour beside knowledge.",
+            "bn": "এ সূরায় নামের ঘটনার ঠিক পরেই হুকুমটি এসেছে। আদমকে নামগুলো শেখানো হলো। ফেরেশতারা বললেন, যা শেখানো হয়েছে তার বাইরে তাঁরা কিছু জানেন না। তখন আদম তাঁদের জানিয়ে দিলেন। সেই দৃশ্য ২:৩০ আয়াতের আলোচনায় আছে। সা'দী দুটোকে জুড়ে দেন: আদমের জ্ঞানের মর্যাদা যখন স্পষ্ট হলো, তখন তাঁর সম্মানে আল্লাহ সিজদার হুকুম দিলেন। মাআরিফুল কুরআনও বলে, নাম বলায় যা প্রকাশ পেয়েছিল, সিজদায় তা চোখে দেখা রূপ পেল। অন্য বর্ণনায় হুকুমটি আসে আদমের সৃষ্টির আগেই, ১৫:২৯ আয়াতের আলোচনায় তা বলা হয়েছে। এখানে সূরাটি জ্ঞানের পাশেই সম্মানকে রেখেছে।"
+          },
+          {
+            "en": "Why give the angels such an order? Al-Qurtubi raises the question and passes on several answers. Allah may have been showing them that He has no need of them or of their worship. Some said they had not known what was special in His making of Adam, so they were told to prostrate to him as an honour. A third answer, which he calls only possible, ties it to their words in 2:30. Ibn Kathir points instead to reports that recall the honour, among them one where Musa (AS) meets Adam and mentions the angels' prostration. Abu Dawud records a version of it (4702), giving no grading.",
+            "bn": "ফেরেশতাদের এমন হুকুম দেওয়া হলো কেন? প্রশ্নটা তুলে কুরতুবী কয়েকটি উত্তর শোনান। হয়তো আল্লাহ তাঁদের দেখিয়েছেন, তাঁদের বা তাঁদের ইবাদতের কোনো প্রয়োজন তাঁর নেই। কেউ কেউ বলেছেন, আদমের সৃষ্টিতে কী বিশেষত্ব আছে তা তাঁরা জানতেন না, তাই সম্মান জানাতে তাঁদের সিজদা করতে বলা হলো। তৃতীয় উত্তরটি ২:৩০ আয়াতে তাঁদের কথার সঙ্গে যুক্ত, আর সেটিকে তিনি কেবল সম্ভাবনা হিসেবে বলেন। ইবন কাসীর বরং সেসব বর্ণনার কথা তোলেন, যেখানে এই সম্মানের উল্লেখ আছে। তার একটিতে মূসা (আঃ) আদমের দেখা পেয়ে ফেরেশতাদের সিজদার কথা বলেন। আবু দাউদ এর একটি রূপ এনেছেন (৪৭০২), কোনো মান উল্লেখ করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Some Angels, or Every Angel",
+          "bn": "কিছু ফেরেশতা, নাকি সবাই"
+        },
+        "p": [
+          {
+            "en": "The verse says the angels, and the commentators asked which ones. Al-Baghawi reports that some took the address to be only for those who lived on the earth. The sounder view, he says, is that it was for all of them, because 15:30 says that the angels prostrated, all of them together. Ibn Kathir also records two views, the angels of the earth or those of heaven and earth alike, each preferred by a group. For him the plain sense is general, and he counts four things in the wording of 15:30 and 15:31 that strengthen it.",
+            "bn": "আয়াতে শুধু বলা হয়েছে ফেরেশতাদের। তাফসীরকারেরা জানতে চেয়েছেন, কোন ফেরেশতা? বাগাভী জানান, কারও মতে কথাটা ছিল শুধু জমিনে বাস করা ফেরেশতাদের উদ্দেশে। তবে তাঁর কাছে বেশি সঠিক মত হলো, হুকুমটি ছিল সবার জন্য। কারণ ১৫:৩০ আয়াতে আছে, ফেরেশতারা সবাই একসঙ্গে সিজদা করলেন। ইবন কাসীরও দুটি মত আনেন: শুধু জমিনের ফেরেশতা, অথবা আসমান ও জমিনের সব ফেরেশতা। দুটি মতেরই সমর্থক আছেন। তাঁর কাছে আয়াতের সোজা অর্থ ব্যাপক। ১৫:৩০ ও ১৫:৩১ আয়াতের শব্দে তিনি এর পক্ষে চারটি দিক গুনে দেখান।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an widens it further. The words name only the angels, yet Iblis is excepted from those who obeyed, and this suggests that every creature then living and able to understand was included, the jinn as well. Why then mention the angels alone? If the higher were told to honour Adam, it reasons, it goes without saying that the lower were told too. The response in the verse is a single word, fa-sajadu, so they prostrated. No question is reported between the order and the act. As-Sa'di writes that they all hurried to it.",
+            "bn": "মাআরিফুল কুরআন পরিধিটা আরও বাড়ায়। আয়াতে নাম আছে শুধু ফেরেশতাদের, অথচ যারা মানল তাদের থেকে আলাদা করা হয়েছে ইবলীসকে। এতে বোঝা যায়, তখনকার বোধসম্পন্ন সব সৃষ্টিই হুকুমের ভেতরে ছিল, জিনেরাও। তাহলে শুধু ফেরেশতাদের কথা কেন? যুক্তিটা এমন: উঁচু মর্যাদার যাঁরা, তাঁদেরই যখন আদমকে সম্মান জানাতে বলা হলো, তখন নিচের স্তরের যারা, তাদের কথা আলাদা করে বলার দরকার পড়ে না। আয়াতে সাড়াটা এক শব্দে: ফাসাজাদূ, তখন তাঁরা সিজদা করলেন। হুকুম আর কাজের মাঝে কোনো প্রশ্নের উল্লেখ নেই। সা'দী লেখেন, তাঁরা সবাই সিজদায় ছুটে গেলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Bow That Was Not Worship",
+          "bn": "যে সিজদা ইবাদত ছিল না"
+        },
+        "p": [
+          {
+            "en": "The word needs care, since worship belongs to Allah alone. In the speech of the Arabs, al-Qurtubi says, sujud means lowering oneself and submitting, and its furthest point is placing the face on the ground. People differed over how the angels prostrated, he reports, but only after agreeing on one thing: it was not a prostration of worship. At-Tabari says it in his own words: it was an honour for Adam and obedience to Allah, not worship of Adam. He cites Qatada: the obedience was to Allah, and the prostration was to Adam.",
+            "bn": "শব্দটি বুঝতে সাবধান হতে হয়, কারণ ইবাদত একমাত্র আল্লাহর। কুরতুবী বলেন, আরবদের ভাষায় সিজদা মানে নিজেকে নত করা, বশ মানা; আর তার শেষ সীমা মাটিতে মুখ রাখা। ফেরেশতারা কীভাবে সিজদা করেছিলেন, তা নিয়ে মতভেদ আছে। কিন্তু তার আগে একটি বিষয়ে সবাই একমত বলে তিনি জানান: এ সিজদা ইবাদতের ছিল না। তাবারী নিজের ভাষায় বলেন, এ ছিল আদমের সম্মান আর আল্লাহর আনুগত্য, আদমের ইবাদত নয়। এর পক্ষে তিনি কাতাদার কথা আনেন: আনুগত্য ছিল আল্লাহর, আর সিজদা ছিল আদমের প্রতি।"
+          },
+          {
+            "en": "Al-Baghawi calls it a prostration of esteem and greeting, and compares the brothers of Yusuf (AS) falling down before him in 12:100. As-Sa'di puts both sides together: honour and esteem for Adam, servitude to Allah. Another reading makes Adam only a direction, as the Ka'ba is for prayer, with the prostration itself to Allah. Al-Qurtubi argues for it, while al-Baghawi and Ibn Kathir prefer the first. The reflection on 15:29 follows that debate, and the question of foreheads or bending. On either reading the angels worshipped only Him who had commanded them.",
+            "bn": "বাগাভী একে বলেন সম্মান ও অভিবাদনের সিজদা। তুলনা দেন ১২:১০০ আয়াতের সঙ্গে, যেখানে ইউসুফ (আঃ)-এর ভাইয়েরা তাঁর সামনে সিজদায় পড়েছিলেন। সা'দী দুই দিক এক কথায় বলেন: আদমের জন্য সম্মান ও মর্যাদা, আল্লাহর জন্য বন্দেগি। আরেক ব্যাখ্যায় আদম ছিলেন শুধু দিক, নামাজে যেমন কাবা; সিজদা ছিল আল্লাহরই জন্য। কুরতুবী এর পক্ষে যুক্তি দেন, আর বাগাভী ও ইবন কাসীর প্রথম মতকে এগিয়ে রাখেন। এই আলোচনা, আর কপাল মাটিতে নাকি শুধু ঝোঁকা সে প্রশ্ন, ১৫:২৯ আয়াতের আলোচনায় আছে। যে ব্যাখ্যাই নেওয়া হোক, ফেরেশতারা ইবাদত করেছেন কেবল তাঁরই, যিনি হুকুম দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Bowing to Salam",
+          "bn": "সিজদার জায়গায় এল সালাম"
+        },
+        "p": [
+          {
+            "en": "Could anyone be greeted that way afterwards? Al-Qurtubi reports a difference. Some held that it was for Adam alone, others that it stayed allowed until the time of Ya'qub (AS), because of 12:100. Most, he says, held that it was permitted down to the age of the Prophet ﷺ. Ibn Kathir, setting out the view he prefers, says it was lawful in past communities and was abrogated in ours. Ibn Majah also has a report on the question (1853), from the time Mu'adh ibn Jabal came back from Sham. He gives no grading, and it is only mentioned here.",
+            "bn": "এরপর কি আর কাউকে এভাবে অভিবাদন করা যেত? কুরতুবী মতভেদ জানান। কারও মতে এটি ছিল শুধু আদমের জন্য। কারও মতে ইয়াকুব (আঃ)-এর সময় পর্যন্ত তা জায়েয ছিল, দলিল ১২:১০০। আর বেশির ভাগের মতে নবী ﷺ-এর যুগ পর্যন্ত এর অনুমতি ছিল। ইবন কাসীর নিজের পছন্দের মত বলতে গিয়ে জানান, আগের উম্মতদের মধ্যে এটি বৈধ ছিল, আমাদের শরিয়তে রহিত হয়েছে। এ প্রশ্নে ইবন মাজাহরও একটি বর্ণনা আছে (১৮৫৩), মুআয ইবন জাবালের শাম থেকে ফেরার সময়ের। তিনি এর কোনো মান উল্লেখ করেননি, আর এখানে শুধু উল্লেখটুকুই থাকল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains the wisdom. A bow of respect is not shirk in itself, but over time people slid from it into worshipping others besides Allah. This law is the last, to stay until the end of time, so it closed the doors through which that could return. What took its place? Al-Baghawi answers in a few words: when Islam came, it annulled that with the salam. A general narration in al-Bukhari (3326), which none of these commentators ties to the verse, has Adam himself sent to greet a group of angels with peace, which became his offspring's greeting; the reflection on 89:6 quotes it.",
+            "bn": "এর হিকমত বোঝায় মাআরিফুল কুরআন। সম্মানের সিজদা নিজে শিরক নয়। কিন্তু সময়ের সঙ্গে মানুষ সেখান থেকে আল্লাহ ছাড়া অন্যের ইবাদতে গড়িয়ে পড়েছে। এই শরিয়ত শেষ শরিয়ত, কিয়ামত পর্যন্ত থাকবে। তাই যে দরজা দিয়ে শিরক আবার ঢুকতে পারে, তা বন্ধ করে দেওয়া হয়েছে। তার জায়গায় কী এল? বাগাভীর উত্তর ছোট: ইসলাম এসে সালাম দিয়ে তা বাতিল করেছে। বুখারীর একটি সাধারণ বর্ণনায় আছে (৩৩২৬), আদমকেই পাঠানো হয়েছিল একদল ফেরেশতাকে সালাম দিতে, আর সেটাই হয়ে গেল তাঁর সন্তানদের অভিবাদন; পুরো কথাটি ৮৯:৬ আয়াতের আলোচনায় আছে। এই তাফসীরকারদের কেউ বর্ণনাটিকে এ আয়াতের সঙ্গে জোড়েননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Exception That Divided Scholars",
+          "bn": "যে ব্যতিক্রমে আলেমরা দুই ভাগ"
+        },
+        "p": [
+          {
+            "en": "Illa Iblis: except Iblis. Was he, then, one of the angels? Al-Qurtubi says the majority held that he was, naming Ibn Abbas, Ibn Mas'ud, Ibn Jurayj, Ibn al-Musayyab and Qatada, and calls it the apparent sense of the verse. Al-Baghawi gives it as the view of Ibn Abbas and most commentators, and as the sounder one. At-Tabari argues for it here: by excepting him from them, Allah showed that he was of them and was commanded with them, as 7:12 says, when I commanded you.",
+            "bn": "ইল্লা ইবলীস: ইবলীস ছাড়া। তাহলে সে কি ফেরেশতাদের একজন ছিল? কুরতুবী বলেন, অধিকাংশের মতে ছিল। তিনি নাম নেন ইবন আব্বাস, ইবন মাসউদ, ইবন জুরাইজ, ইবনুল মুসাইয়াব ও কাতাদার, আর একেই বলেন আয়াতের বাহ্যিক অর্থ। বাগাভীও একে ইবন আব্বাস ও অধিকাংশ তাফসীরকারের মত এবং বেশি সঠিক মত বলে উল্লেখ করেন। তাবারী এখানে এর পক্ষে যুক্তি দেন: ফেরেশতাদের থেকে তাকে ব্যতিক্রম করে আল্লাহ বুঝিয়েছেন, সে তাঁদেরই একজন ছিল, হুকুমও পেয়েছিল তাঁদের সঙ্গে। ৭:১২ আয়াতে তো বলাই আছে: যখন আমি তোমাকে হুকুম দিলাম।"
+          },
+          {
+            "en": "The other side is just as clearly named. Al-Hasan al-Basri said that Iblis was never an angel, and that he is the origin of the jinn as Adam is of humankind. Ibn Zayd called him the father of the jinn. Al-Qurtubi lists Qatada here as well, and a similar report from Ibn Abbas, so both names stand on both sides. Those who hold this point to 18:50, he was of the jinn, to his creation from fire and to his offspring. Ibn Kathir says he was not of the angels' element, but had come to resemble them and act as they did, so the command took him in.",
+            "bn": "অন্য পক্ষের নামও সমান স্পষ্ট। হাসান বসরী বলেন, ইবলীস কখনোই ফেরেশতা ছিল না। আদম যেমন মানুষের মূল, সে তেমনি জিনদের মূল। ইবন যায়দ তাকে বলেন জিনদের পিতা। কুরতুবী এখানে কাতাদার নামও আনেন, আর ইবন আব্বাস থেকে এমন একটি বর্ণনাও। তাই এ দুজনের নাম দুই পক্ষেই আছে। এ মতের লোকেরা দলিল দেন ১৮:৫০ আয়াত, 'সে ছিল জিনদের একজন'। আরও বলেন, সে আগুনের সৃষ্টি, আর তার সন্তানসন্ততি আছে। ইবন কাসীর বলেন, উপাদানে সে ফেরেশতাদের একজন ছিল না। তবে তাঁদের মতো হয়ে উঠেছিল, তাঁদের মতো কাজও করত। তাই হুকুমের ভেতরে সেও পড়ে গেল।"
+          },
+          {
+            "en": "At-Tabari does not accept this reasoning. Angels may be made of more than one thing, he replies; having offspring does not shut Iblis out from them; and jinn can name whatever is hidden from sight. The reflection on 18:50 follows that word; no side is taken here. The long stories about his earlier life are left out. Ibn Kathir calls one such account strange, with points open to question, and says another contains many Israelite reports. The verse tells none of this.",
+            "bn": "তাবারী এ যুক্তি মানেন না। তাঁর জবাব: ফেরেশতারা একাধিক উপাদানে সৃষ্টি হতে পারেন; সন্তানসন্ততি থাকলেই ইবলীস তাঁদের বাইরে পড়ে যায় না; আর চোখের আড়ালে থাকা যেকোনো কিছুকেই জিন বলা যায়। শব্দটির আলোচনা ১৮:৫০ আয়াতে আছে; এখানে কোনো পক্ষ নেওয়া হচ্ছে না। তার আগের জীবনের লম্বা কাহিনিগুলো এখানে বাদ রাখা হলো। এমন একটি বর্ণনাকে ইবন কাসীর বলেন অদ্ভুত, তাতে আপত্তির জায়গা আছে। আরেকটি সম্পর্কে বলেন, তাতে অনেক ইসরাঈলি বর্ণনা ঢুকেছে। আয়াত এসবের কিছুই বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Verbs for One Refusal",
+          "bn": "এক অস্বীকার, দুই ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Aba wa-stakbara: he refused and was arrogant. Elsewhere the two verbs come apart: in 20:116 he refused, in 38:74 he was arrogant. This verse keeps both. Al-Qurtubi explains aba as holding back from what he was ordered to do. Istakbara, for at-Tabari, is holding himself too great to obey Allah in prostrating to Adam. As-Sa'di looks beneath both: the refusal and the arrogance, he says, came out of a disbelief already folded up inside him, and with them his enmity to Allah and to Adam came into the open. The two directions of that pride are followed in the reflection on 38:74.",
+            "bn": "আবা ওয়াসতাকবারা: সে অস্বীকার করল আর অহংকার করল। অন্য জায়গায় ক্রিয়া দুটি আলাদা: ২০:১১৬ আয়াতে সে অস্বীকার করল, ৩৮:৭৪ আয়াতে অহংকার করল। এ আয়াত দুটোই রেখেছে। কুরতুবীর ব্যাখ্যায় 'আবা' মানে যা করতে বলা হলো তা থেকে বিরত থাকা। তাবারীর কাছে 'ইসতাকবারা' মানে নিজেকে এত বড় ভাবা যে, আদমকে সিজদা করে আল্লাহর আনুগত্য করতে বাধে। সা'দী দুটোরই নিচে তাকান: এই অস্বীকার আর অহংকার এসেছে সেই কুফর থেকে, যা সে আগে থেকেই ভেতরে লুকিয়ে রেখেছিল। আর তখনই আল্লাহ ও আদমের প্রতি তার শত্রুতা প্রকাশ হয়ে পড়ল। এ অহংকারের মুখ যে দুই দিকে, সে আলোচনা ৩৮:৭৪ আয়াতে আছে।"
+          },
+          {
+            "en": "Qatada names what fed it. The enemy of Allah envied Adam for the honour Allah had given him, and said: I am of fire, and this is of clay. Malik, in al-Qurtubi, had heard that the first disobedience was envy and pride. These are sayings of early scholars, not of the Prophet ﷺ. Under these two verbs al-Qurtubi places two narrations from Muslim: Satan weeping when a son of Adam prostrates (81), and the definition of pride (91). Their wording is in the reflections on 7:11 and 15:33.",
+            "bn": "অহংকারের খোরাক কী ছিল, কাতাদা তা বলেন। আল্লাহ আদমকে যে সম্মান দিলেন, আল্লাহর দুশমন তাতে হিংসা করল। বলল: আমি আগুনের, আর এ তো মাটির। কুরতুবীর বর্ণনায় মালিকের কাছে পৌঁছেছিল যে, প্রথম নাফরমানি ছিল হিংসা ও অহংকার। এগুলো আগের যুগের আলেমদের কথা, নবী ﷺ-এর হাদিস নয়। এ দুই ক্রিয়ার নিচে কুরতুবী মুসলিমের দুটি হাদিস আনেন: আদম সন্তানের সিজদা দেখে শয়তানের কান্না (৮১), আর অহংকারের সংজ্ঞা (৯১)। কথাগুলো আছে ৭:১১ ও ১৫:৩৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counted With Those Who Deny",
+          "bn": "অস্বীকারকারীদের দলে গোনা হলো"
+        },
+        "p": [
+          {
+            "en": "Wa-kana mina l-kafirin, and he was of the disbelievers. Whether kana means he became one, or was one in Allah's knowledge, is set out in the reflection on 38:74. At-Tabari adds here that he denied Allah's favours by going against His command, and is counted with the disbelievers for sharing their denial, though he differs from them in kind, much as 9:67 says the hypocrites are of one another. Ma'arif al-Qur'an says his disbelief did not come from the bare act of disobeying. It came from challenging the command, as if Adam did not deserve it.",
+            "bn": "ওয়া কানা মিনাল কাফিরীন: আর সে ছিল কাফিরদের একজন। 'কানা' মানে সে কাফির হয়ে গেল, নাকি আল্লাহর জ্ঞানে আগে থেকেই তা-ই ছিল, সে আলোচনা ৩৮:৭৪ আয়াতে আছে। তাবারী এখানে যোগ করেন, হুকুম অমান্য করে সে আল্লাহর নেয়ামত অস্বীকার করেছে। জাতে আলাদা হলেও অস্বীকারে মিল আছে বলে তাকে কাফিরদের সঙ্গে গোনা হয়েছে, যেমন ৯:৬৭ আয়াতে মুনাফিকদের বলা হয়েছে একে অন্যের অংশ। মাআরিফুল কুরআন বলে, শুধু কাজে অবাধ্য হওয়া থেকে তার কুফর আসেনি। এসেছে হুকুমটাকেই চ্যালেঞ্জ করা থেকে, যেন আদম এর যোগ্যই নন।"
+          },
+          {
+            "en": "At-Tabari hears a rebuke in the report as well. It falls on all who are too proud to yield to what Allah commands, and to grant others the rights He has given them; he applies it to some in Madina who knew the Prophet ﷺ was true and still held back. That is said of people of that time. The verse describes Iblis, and it licenses nothing against any living person or community. The verdict on him is Allah's own, and no reader may borrow it for a rival.",
+            "bn": "এ খবরের ভেতর তাবারী একটা ধমকও শোনেন। আল্লাহর হুকুমের সামনে নত হতে যাদের অহংকারে বাধে, আর আল্লাহ অন্যকে যে হক দিয়েছেন তা মানতে যারা নারাজ, ধমকটা তাদের সবার জন্য। মদিনার এমন কিছু লোকের কথাও তিনি বলেন, যারা নবী ﷺ-কে সত্য জেনেও দূরে থেকেছিল। সে কথা ওই সময়ের মানুষদের নিয়ে। আয়াতটি ইবলীসের বর্ণনা দেয়; আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। তার ব্যাপারে রায়টা আল্লাহর নিজের। কোনো পাঠক তা ধার নিয়ে নিজের প্রতিপক্ষের গায়ে বসাতে পারেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Down Before the Reasons Come",
+          "bn": "কারণ জানার আগেই সিজদায়"
+        },
+        "p": [
+          {
+            "en": "The angels asked in 2:30. By 2:34 they are in prostration. As-Sa'di draws a rule from these verses: when the wisdom in something Allah has created or commanded is hidden from a servant, his duty is to submit, to suspect his own understanding, and to grant that Allah is wise. That is no ban on asking; the angels asked, and were taught. But they did not make the answer the price of obeying. Iblis stood under the same order, and what he brought to it was a comparison.",
+            "bn": "২:৩০ আয়াতে ফেরেশতাদের একটা প্রশ্ন ছিল। ২:৩৪ আয়াতে এসে তাঁরা সিজদায়। এই আয়াতগুলো থেকে সা'দী একটা নিয়ম বের করেন। আল্লাহর কোনো সৃষ্টি বা হুকুমের হিকমত বান্দার চোখে ধরা না পড়লে তার কাজ হলো মেনে নেওয়া, নিজের বুদ্ধিকেই সন্দেহ করা, আর স্বীকার করা যে আল্লাহ প্রজ্ঞাময়। এতে প্রশ্ন করা বন্ধ হয় না; ফেরেশতারা প্রশ্ন করেছেন, শিখেছেনও। কিন্তু উত্তর পেলে তবেই মানব, এমন শর্ত তাঁরা দেননি। ইবলীসের সামনেও ছিল একই হুকুম। সে নিয়ে এল একটা তুলনা।"
+          },
+          {
+            "en": "The test can come on any day. A younger colleague is honoured, a relative is praised, someone I had placed below me turns out to be right. Something in me knows at once whether it wants to bow or to stiffen. Then the next prayer arrives, and the forehead goes down before Allah alone. It is a good moment to lay the comparison down as well, to thank Him for what He gave the other person, and to ask Him to keep my heart clear of envy and pride.",
+            "bn": "পরীক্ষাটা যেকোনো দিন আসতে পারে। বয়সে ছোট সহকর্মী সম্মান পেল, কোনো আত্মীয়ের প্রশংসা হলো, যাকে নিজের নিচে ভেবেছি দেখা গেল সে-ই ঠিক। মন তখনই টের পায়, সে নরম হবে নাকি শক্ত হয়ে যাবে। তারপর পরের নামাজের সময় হয়, কপাল নেমে যায় একমাত্র আল্লাহর সামনে। তুলনাটাও তখনই নামিয়ে রাখার ভালো সময়। অন্যজনকে তিনি যা দিয়েছেন, তার জন্য শুকরিয়া জানানো যায়। আর চাওয়া যায়, তিনি যেন আমার অন্তরকে হিংসা ও অহংকার থেকে পরিষ্কার রাখেন।"
+          }
+        ]
+      }
+    ]
+  },
   "2:35-39": {
     "sections": [
       {

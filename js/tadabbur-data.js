@@ -69923,6 +69923,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Finish what Allah has asked of you before you hope to be followed, and pray for your descendants' uprightness, because His covenant passes by character and not by blood.",
     "lessonBn": "মানুষ আপনাকে অনুসরণ করবে, এ আশার আগে আল্লাহ যা করতে বলেছেন তা পুরো করুন। আর বংশধরদের সততার জন্য দু'আ করুন, কারণ তাঁর অঙ্গীকার রক্তের সূত্রে নয়, চরিত্রের সূত্রে পৌঁছায়।"
+  },
+  "2:34": {
+    "reflectionEn": "The angels had asked about this new creature, and they had been answered. Then came an order: prostrate to Adam. They went down. It was no worship of a man; it was honour for him, and obedience to the One who gave the order. One stood apart. He refused, and pride was what held him up. Nothing in the order was too hard for him. What he could not bear was someone else being honoured. I know that stiffness. It comes when another person is praised, or when the right word reaches me from someone I had placed beneath me. Every prayer gives me a floor to put it down on. Will I bring only my forehead there, or my comparisons too?",
+    "reflectionBn": "নতুন এই সৃষ্টি নিয়ে ফেরেশতারা প্রশ্ন করেছিলেন, উত্তরও পেয়েছিলেন। তারপর হুকুম এল: আদমকে সিজদা করো। তাঁরা সিজদায় চলে গেলেন। এ কোনো মানুষের ইবাদত ছিল না। এ ছিল তাঁর সম্মান, আর যিনি হুকুম দিয়েছেন তাঁর আনুগত্য। একজন আলাদা দাঁড়িয়ে রইল। সে অস্বীকার করল, অহংকারই তাকে খাড়া করে রাখল। হুকুমের মধ্যে তার সাধ্যের বাইরে কিছু ছিল না। সে সইতে পারেনি অন্য কারও সম্মান। এই শক্ত হয়ে যাওয়াটা আমি চিনি। অন্য কেউ প্রশংসা পেলে এটা আসে। যাকে নিজের নিচে ভেবেছি, তার মুখে ঠিক কথাটা শুনলেও আসে। প্রতিটি নামাজ আমাকে এমন এক জায়গা দেয়, যেখানে এটা নামিয়ে রাখা যায়। আমি কি সেখানে শুধু কপালটা রাখব, নাকি তুলনাগুলোও?",
+    "pointsEn": [
+      "Whose honour do I find hardest to be glad about, and what do I tell myself when I hear them praised?",
+      "Which command of Allah do I keep waiting to understand before I will act on it?",
+      "When I last said no to something right, was it truly too hard, or did it only feel beneath me?",
+      "The angels asked, listened and then obeyed. At which of those three steps do I usually stop?",
+      "What comparison could I leave on the ground in my next prostration?"
+    ],
+    "pointsBn": [
+      "কার সম্মানে খুশি হতে আমার সবচেয়ে কষ্ট হয়? তার প্রশংসা শুনলে মনে মনে আমি নিজেকে কী বোঝাই?",
+      "আল্লাহর কোন হুকুমটা আমি ফেলে রেখেছি এই বলে যে, আগে বুঝি, তারপর মানব?",
+      "শেষবার যখন কোনো ভালো কাজে না বলেছি, কাজটা কি সত্যিই কঠিন ছিল, নাকি শুধু মনে হয়েছিল ওটা আমার মানের নিচে?",
+      "ফেরেশতারা প্রশ্ন করলেন, শুনলেন, তারপর মানলেন। এই তিন ধাপের কোনটিতে এসে আমি সাধারণত থেমে যাই?",
+      "পরের সিজদায় কোন তুলনাটা আমি মাটিতে রেখে উঠতে পারি?"
+    ],
+    "lessonEn": "Bow when Allah commands, even before you see the reason, and be glad when He honours someone else, for pride begins with refusing to do either.",
+    "lessonBn": "কারণ চোখে না পড়লেও আল্লাহর হুকুমে মাথা নত করুন, আর তিনি অন্য কাউকে সম্মান দিলে খুশি হোন। এ দুটোর যেকোনোটিতে না বলা থেকেই অহংকারের শুরু।"
   }
 };
 
