@@ -70743,6 +70743,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep asking Allah for what He has promised, sure that He never breaks His word, and ask Him now to cover and forgive what you would be ashamed of on that Day.",
     "lessonBn": "আল্লাহ যা ওয়াদা করেছেন তা তাঁর কাছে চাইতে থাকুন, তিনি কখনো কথার খেলাফ করেন না। আর যা নিয়ে সেদিন লজ্জা পেতে হবে, তা ঢেকে দিতে ও মাফ করতে তাঁকে আজই বলুন।"
+  },
+  "2:60": {
+    "reflectionEn": "The people were thirsty, and one man asked for them. The answer came as an instruction: strike the stone with your staff. Twelve springs burst out, and every people knew where to drink, so nobody had to push. Then came two short lines that belong together. Eat and drink from what Allah provides. And do not spread ruin on the earth. The first opens the hand; the second watches what the hand does next. I ask for water, work, health and time, and much of it reaches me through someone else's prayer and by ways I never planned. When my own thirst has gone, do I remember those still waiting? And what do I do with the strength that His provision puts back into me?",
+    "reflectionBn": "তৃষ্ণা ছিল সবার, আর সবার হয়ে চাইলেন একজন। জবাব এল এক নির্দেশ হয়ে: তোমার লাঠি দিয়ে পাথরে আঘাত করো। বারোটি ঝর্ণা ফেটে বেরোল, আর প্রত্যেক দল জানল তার পানের জায়গা কোনটি। কাউকে ঠেলাঠেলি করতে হলো না। তারপর এল ছোট দুটি কথা, একটি আরেকটির সঙ্গে জোড়া। আল্লাহ যা দেন তা থেকে খাও, পান করো। আর জমিনে ফাসাদ ছড়িয়ো না। প্রথম কথাটি হাত খুলে দেয়, দ্বিতীয়টি নজর রাখে সেই হাত এরপর কী করে। আমিও পানি চাই, কাজ চাই, সুস্থতা চাই, সময় চাই। তার অনেকটাই আমার কাছে আসে অন্য কারও দোয়ায়, এমন পথে যা আমি ভাবিইনি। নিজের তৃষ্ণা মিটে গেলে কি যারা এখনো অপেক্ষায় আছে তাদের কথা মনে থাকে? আর তাঁর রিযিক আমাকে যে শক্তি ফিরিয়ে দেয়, তা দিয়ে আমি কী করি?",
+    "pointsEn": [
+      "Whose need did I last carry to Allah by name, when it was not my own?",
+      "Which provision reached me this week with no effort of mine, and did I name the One who gave it?",
+      "What small step has been put in front of me, while I wait for the whole answer to arrive first?",
+      "Where am I crowding someone at a place that is theirs, when I already have enough of my own?",
+      "After I have eaten and rested, what does my strength go into: something that mends, or something that spoils?"
+    ],
+    "pointsBn": [
+      "নিজের নয়, অন্য কারও প্রয়োজন নাম ধরে শেষ কবে আমি আল্লাহর কাছে তুলে ধরেছি?",
+      "এ সপ্তাহে কোন রিযিক আমার চেষ্টা ছাড়াই এসেছে? যিনি দিলেন, তাঁর নাম কি নিয়েছি?",
+      "কোন ছোট পদক্ষেপ আমার সামনে রাখা আছে, অথচ আমি বসে আছি পুরো জবাবটা আগে আসার অপেক্ষায়?",
+      "নিজের যথেষ্ট থাকতেও কোথায় আমি অন্যের জায়গায় গিয়ে ভিড় করছি?",
+      "খাওয়া আর বিশ্রামের পর আমার শক্তিটা যায় কোথায়: কিছু গড়তে, নাকি কিছু নষ্ট করতে?"
+    ],
+    "lessonEn": "Ask Allah for others as well as yourself, take the step He sets before you, enjoy what He provides, and never turn the strength it gives you to spreading harm.",
+    "lessonBn": "নিজের সঙ্গে অন্যদের জন্যও আল্লাহর কাছে চান, তিনি যে পদক্ষেপ সামনে রাখেন তা নিন, তাঁর রিযিক ভোগ করুন, আর সেই রিযিকের শক্তি কখনো ক্ষতি ছড়ানোর কাজে লাগাবেন না।"
   }
 };
 

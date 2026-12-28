@@ -5195,6 +5195,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:60": {
+    "sections": [
+      {
+        "h": {
+          "en": "Water Asked For Others",
+          "bn": "অন্যদের জন্য পানি চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa-idhi stasqa Musa li-qawmihi: and when Musa (AS) asked for water for his people. Al-Baghawi glosses the verb as seeking to be given drink, and al-Qurtubi says its letter sin is the sin of asking, as in the Arabic words for seeking knowledge and seeking help. The thirst was theirs; the asking was his. Al-Baghawi tells how it came about: they grew thirsty in the wilderness and asked Musa (AS) to pray for water for them, he did so, and Allah revealed to him what comes next.",
+            "bn": "ওয়া ইযিসতাসকা মূসা লিকাওমিহী: আর যখন মূসা (আঃ) তাঁর কওমের জন্য পানি চাইলেন। বাগাভীর কাছে ক্রিয়াটির মানে পান করানোর আবেদন। কুরতুবী বলেন, এর সীন হরফটি চাওয়ার সীন, আরবিতে জ্ঞান চাওয়া বা সাহায্য চাওয়ার শব্দেও যা থাকে। তৃষ্ণা ছিল কওমের, চাওয়াটা ছিল তাঁর। কীভাবে ঘটল, বাগাভী তা জানান: প্রান্তরে তারা তৃষ্ণার্ত হয়ে মূসা (আঃ)-কে বলল তাদের জন্য পানির দোয়া করতে। তিনি করলেন, আর আল্লাহ তাঁকে ওহী পাঠালেন সেই কথা, যা আয়াতে এরপর আসে।"
+          },
+          {
+            "en": "At-Tabari sets the scene in the Tih, the wilderness of their wandering, and cites Ibn Abbas, Mujahid, Ibn Zayd and as-Suddi for it. Qatadah says they were in open desert and complained of thirst to their prophet. Ibn Abbas puts the water beside the cloud, the manna and the quails, the favours of 2:57. So this verse adds drink to shade and food.",
+            "bn": "তাবারী ঘটনাটিকে রাখেন তীহে, যে প্রান্তরে তারা ঘুরে বেড়াচ্ছিল। এর পক্ষে তিনি আনেন ইবন আব্বাস, মুজাহিদ, ইবন যায়দ ও সুদ্দীর কথা। কাতাদাহ বলেন, তারা ছিল খোলা মরুতে, আর নবীর কাছে তৃষ্ণার অভিযোগ করেছিল। ইবন আব্বাস এই পানিকে রাখেন মেঘ, মান্না ও সালওয়ার পাশে, যে নিয়ামতগুলোর কথা ২:৫৭ আয়াতে। ছায়া আর খাবারের সঙ্গে এ আয়াত তাই যোগ করে পানি।"
+          },
+          {
+            "en": "7:160 tells the same event from its other end: there his people ask him for drink, here he asks for them. Ibn Kathir notes a further difference. Al-A'raf is Makkan, so Allah tells His Messenger ﷺ about them in the third person; al-Baqarah is Madinan, so the address turns to them directly. He hears it saying: remember My favour in answering your prophet Musa (AS) when he asked Me for water for you. The reflection on 7:160 follows the order in which that surah counts the favours.",
+            "bn": "৭:১৬০ একই ঘটনা বলে অন্য প্রান্ত থেকে: সেখানে কওম তাঁর কাছে পানি চায়, এখানে তিনি তাদের জন্য চান। ইবন কাসীর আরেকটি পার্থক্য দেখান। আল-আ'রাফ মক্কী সূরা, তাই সেখানে আল্লাহ তাঁর রাসূল ﷺ-কে তাদের কথা শোনান নাম পুরুষে। আল-বাকারাহ মাদানী, তাই এখানে কথা সরাসরি তাদের দিকে ফেরানো। তিনি এতে শোনেন: আমার সেই নিয়ামত স্মরণ করো, যখন তোমাদের নবী মূসা (আঃ) তোমাদের জন্য আমার কাছে পানি চাইলেন আর আমি সাড়া দিলাম। ওই সূরা কোন ক্রমে নিয়ামতগুলো গোনে, তা আছে ৭:১৬০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Sentence Leaves Out",
+          "bn": "বাক্যে যা উহ্য রইল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the verse as a chain of things left unsaid, because what is said already shows them. Whom did Musa (AS) ask, and for what? The sense is that he asked Us to give his people water. Did he strike? The sense is: so he struck it, and it gushed. Which people knew their place? Every people among them. And who hears eat and drink? It was said to them. In four places the listener is trusted to supply the missing link.",
+            "bn": "তাবারীর পাঠে এ আয়াতে বেশ কিছু কথা উহ্য, কারণ যা বলা হয়েছে তাতেই সেগুলো বোঝা যায়। মূসা (আঃ) কার কাছে চাইলেন, কী চাইলেন? অর্থ হলো, তিনি আমার কাছে চাইলেন যেন আমি তাঁর কওমকে পানি দিই। তিনি কি আঘাত করেছিলেন? অর্থ হলো, তিনি আঘাত করলেন, ফলে পানি ফেটে বেরোল। কোন দল নিজের জায়গা চিনল? তাদের মধ্যকার প্রত্যেক দল। আর খাও ও পান করো কথাটা কাকে বলা? তাদেরই বলা হলো। এমন চারটি জায়গায় বাদ পড়া সংযোগ জুড়ে নেওয়ার ভার শ্রোতার উপর।"
+          },
+          {
+            "en": "26:63 is built the same way. There too the command is to strike with the staff, there too the blow itself goes unmentioned, and the very next word is the result. The two commands match except for what is struck: there al-bahr, the sea, and here al-hajar, the stone. The reflection on 26:63 has what the commentators say about the staff there.",
+            "bn": "২৬:৬৩ আয়াতের গড়নও এমন। সেখানেও হুকুম লাঠি দিয়ে আঘাত করার, সেখানেও আঘাতের কথাটা আলাদা করে বলা নেই, ঠিক পরের শব্দেই এসে যায় ফল। দুই হুকুম হুবহু এক, তফাত শুধু কীসে আঘাত তা নিয়ে: ওই আয়াতে আল-বাহর, সমুদ্র, আর এ আয়াতে আল-হাজার, পাথর। সমুদ্রের সেই লাঠি নিয়ে তাফসীরকারেরা যা বলেন তা আছে ২৬:৬৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Why a blow at all? Al-Qurtubi answers that Allah was able to make the water burst and the stone split without any striking. He willed to tie effects to their causes, as a wisdom for His servants in how they reach what they seek, and so that their reward and punishment in the Hereafter would be built on it. On that reading the staff is a means, and the water is Allah's doing.",
+            "bn": "আঘাতের দরকারই বা কী ছিল? কুরতুবীর জবাব, কোনো আঘাত ছাড়াই পানি বের করতে ও পাথর ফাটাতে আল্লাহ সক্ষম ছিলেন। তবে তিনি চাইলেন ফলকে কারণের সঙ্গে বেঁধে দিতে। এতে আছে তাঁর হিকমত: বান্দা কোন পথে লক্ষ্যে পৌঁছাবে, আর আখিরাতে কীসের উপর তার পুরস্কার ও শাস্তি দাঁড়াবে। এই পাঠে লাঠি এক মাধ্যম, আর পানি আল্লাহর কাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "That Stone, or Any Stone",
+          "bn": "সেই পাথর, নাকি যেকোনো পাথর"
+        },
+        "p": [
+          {
+            "en": "The stone comes with the definite article, al-hajar. Does that mean one particular stone? Al-Baghawi reports a disagreement. Wahb said it was no specified stone: Musa (AS) would strike whichever stone was there, and it burst into springs. Others said it was a specified stone, and took the article as their evidence. Al-Qurtubi lists both among the things said, and calls the view that he could strike any stone he wished the stronger as a miracle. As-Sa'di leaves it open, as he does at 7:160.",
+            "bn": "পাথর শব্দটি এসেছে নির্দিষ্টতার আলিফ-লাম নিয়ে, আল-হাজার। তার মানে কি বিশেষ একটি পাথর? বাগাভী এ নিয়ে মতভেদ জানান। ওয়াহব বলেন, নির্দিষ্ট কোনো পাথর নয়; মূসা (আঃ) সামনে যে পাথর পেতেন তাতেই আঘাত করতেন, আর তা ফেটে ঝর্ণা বেরোত। অন্যরা বলেন, পাথরটি নির্দিষ্ট ছিল, আর আলিফ-লামই তাঁদের দলিল। কুরতুবী দুটোকেই বলা হয়েছে এমন মতের তালিকায় রাখেন, আর যেকোনো পাথরে আঘাতের মতটিকে মুজিযা হিসেবে বেশি জোরালো বলেন। সা'দী পথ খোলা রাখেন, যেমন রাখেন ৭:১৬০ আয়াতেও।"
+          },
+          {
+            "en": "What it looked like is known only from reports, and they differ: square, in a report from Ibn Abbas; a stone from Mount Tur, from Qatadah; like a sheep's head, from Ibn Zayd; like a bull's head, from 'Atiyyah al-'Awfi. The verse establishes none of this. It names a stone, a blow and twelve springs, and gives no size, no shape and no place of origin.",
+            "bn": "দেখতে কেমন ছিল, তা জানা যায় শুধু বর্ণনা থেকে, আর বর্ণনাগুলো এক নয়: ইবন আব্বাসের এক বর্ণনায় চারকোনা, কাতাদাহর কথায় তূর পাহাড়ের পাথর, ইবন যায়দের কথায় ভেড়ার মাথার মতো, আতিয়্যাহ আল-আওফীর কথায় ষাঁড়ের মাথার মতো। এর কোনোটিই আয়াত দিয়ে প্রমাণিত নয়। আয়াত বলে একটি পাথর, এক আঘাত আর বারোটি ঝর্ণার কথা; মাপ বলে না, আকার বলে না, কোথাকার পাথর তা-ও বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Verbs for One Water",
+          "bn": "এক পানির দুই ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Fa-nfajarat minhu thnata 'ashrata 'aynan: and there burst from it twelve springs. Al-Qurtubi explains infijar as splitting open, and hears the same root when dawn, fajr, breaks. In 7:160 the verb for this event is inbajasat. He records two views on the pair. In one, inbijas is narrower than infijar, since the water starts as the first and then becomes the second. In the other, which he gives from al-Harawi and others under it was said, the two verbs and their like carry a single meaning.",
+            "bn": "ফানফাজারাত মিনহুসনাতা আশরাতা আইনা: আর তা থেকে ফেটে বেরোল বারোটি ঝর্ণা। কুরতুবী ইনফিজারের অর্থ বলেন ফেটে খুলে যাওয়া। ভোরের আলো ফোটা, ফজর, তাতেও তিনি এই একই ধাতু শোনেন। ৭:১৬০ আয়াতে এ ঘটনার ক্রিয়াটি ইনবাজাসাত। দুই শব্দ নিয়ে তিনি দুটি মত আনেন। এক মতে ইনবিজাস ইনফিজারের চেয়ে সরু, কারণ পানি প্রথমে ইনবিজাস হয়ে শুরু হয়, পরে ইনফিজার হয়ে যায়। অন্য মতটি তিনি আনেন 'বলা হয়েছে' বলে, হারাবী ও অন্যদের থেকে: এই দুই ক্রিয়া আর এদের মতো শব্দগুলোর অর্থ একই।"
+          },
+          {
+            "en": "Ibn Kathir takes the first road. Al-A'raf, he says, tells the beginning of the outflow, and our verse tells what it came to in the end, so each verb suits its own place; he closes by saying that Allah knows best. Al-Baghawi reports that most of the people of tafsir hold the two to be one, and quotes Abu 'Amr ibn al-'Ala' that both mean it flowed. At-Tabari's gloss is in the reflection on 7:160. Either way, the two surahs describe one event and do not clash.",
+            "bn": "ইবন কাসীর চলেন প্রথম পথে। তাঁর কথায়, আল-আ'রাফ বলে পানি বেরোনোর শুরুটা, আর আমাদের আয়াত বলে শেষ পর্যন্ত তা কী রূপ নিল। তাই যেখানে যে ক্রিয়া মানায়, সেখানে সেটিই এসেছে। শেষে তিনি বলেন, আল্লাহই ভালো জানেন। বাগাভী জানান, বেশির ভাগ তাফসীরবিদের কাছে দুই শব্দ একই। আবু আমর ইবনুল আলা থেকে তিনি উদ্ধৃত করেন, দুটোরই মানে পানি বয়ে গেল। অন্য ক্রিয়াটি নিয়ে তাবারীর ব্যাখ্যা আছে ৭:১৬০ আয়াতের আলোচনায়। যে মতই নিন, দুই সূরা একই ঘটনা বলে, একটি আরেকটির বিরোধী নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Tribe at Another's Spring",
+          "bn": "কেউ কারও ঝর্ণায় নয়"
+        },
+        "p": [
+          {
+            "en": "Qad 'alima kullu unasin mashrabahum: every people knew its drinking place. Al-Qurtubi takes mashrab as the place of drinking, and mentions that some said it means the drink itself. The springs, al-Baghawi says, were twelve to match the number of the tribes. Ma'arif al-Qur'an traces that number to the twelve sons of Ya'qub (AS); how the tribes were set apart is told in the reflection on 7:160.",
+            "bn": "কাদ আলিমা কুল্লু উনাসিম মাশরাবাহুম: প্রত্যেক দল নিজের পানের জায়গা জেনে নিল। কুরতুবীর কাছে মাশরাব মানে পান করার জায়গা; কেউ কেউ যে একে পানীয় অর্থে নিয়েছেন, সেটাও তিনি জানান। বাগাভী বলেন, ঝর্ণা ছিল গোত্রের সংখ্যা মিলিয়ে, বারোটি। মাআরিফুল কুরআন এই সংখ্যার উৎস দেখায় ইয়াকুব (আঃ)-এর বারো ছেলের মধ্যে। গোত্রগুলো কীভাবে আলাদা করা হলো, তা আছে ৭:১৬০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "At-Tabari explains why Allah tells us this about them in particular. Water that comes from mountains and open land, owned by no one but Allah, is shared: people are partners in its sources and its channels. These people were different. Each tribe had one spring of the stone to itself, flowing from a spot on the stone that it had come to recognise, and no tribe entered on the drink of another. That is why, he says, they are singled out with the report that each knew its own drinking place.",
+            "bn": "এ কথা বিশেষ করে তাদের সম্পর্কেই কেন বলা হলো, তাবারী তা ব্যাখ্যা করেন। পাহাড় আর খোলা জমিনের যে পানির মালিক আল্লাহ ছাড়া কেউ নয়, তাতে সবার ভাগ আছে; তার উৎসে আর স্রোতে মানুষ একে অপরের শরিক। এদের ব্যাপারটা ছিল আলাদা। পাথরের একটি করে ঝর্ণা ছিল একেক গোত্রের একার। পাথরের কোন জায়গা থেকে তা বেরোয়, সেটাও তারা চিনে নিয়েছিল। এক গোত্র আরেক গোত্রের পানিতে ঢুকত না। তাঁর কথায়, এ জন্যই আলাদা করে তাদের খবর দেওয়া হলো যে প্রত্যেকে নিজের পানের জায়গা জানত।"
+          },
+          {
+            "en": "What was the knowing for? So that they would not dispute, says al-Muyassar. As-Sa'di says that none crowded another, and they drank with enjoyment, not with their peace spoiled. Ibn Kathir relays one account, from Juwaybir, of how they learned it: a man from each tribe stood by, a spring sprayed on him, and he called his tribe to it. That is a report, and the verse does not say how they knew. It says only that they did.",
+            "bn": "এই জানা কীসের জন্য? মুয়াসসার বলে, যাতে তারা ঝগড়া না করে। সা'দী বলেন, কেউ কারও উপর ভিড় করত না; তারা পান করত তৃপ্তি নিয়ে, মন বিষিয়ে নয়। কীভাবে জানল, তার একটি বিবরণ ইবন কাসীর আনেন জুওয়াইবির থেকে: প্রত্যেক গোত্রের একজন দাঁড়াত, একটি ঝর্ণার পানি তার গায়ে ছিটে আসত, আর সে নিজের গোত্রকে সেই ঝর্ণার দিকে ডাকত। এটি বর্ণনা মাত্র; তারা কীভাবে জানল, আয়াত তা বলে না। শুধু বলে, তারা জানত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Full Table and a Ban",
+          "bn": "ভরা দস্তরখান, পাশে নিষেধ"
+        },
+        "p": [
+          {
+            "en": "Kulu wa-shrabu min rizqi llah: eat and drink from the provision of Allah. Al-Qurtubi and al-Baghawi fill in the table: the manna and quails to eat, the water of the stone to drink. Then the commentators stress how it arrived. Al-Baghawi calls it provision that comes to you without hardship; as-Sa'di, given without effort or fatigue. Ibn Kathir says the water was made to spring up with no striving or toil on your part, and draws the conclusion: worship Him who put it at your service. How the people later grew tired of this food is the story of 2:61, told in its own reflection.",
+            "bn": "কুলূ ওয়াশরাবূ মির রিযকিল্লাহ: আল্লাহর রিযিক থেকে খাও ও পান করো। কুরতুবী ও বাগাভী জানিয়ে দেন কী ছিল সেই আয়োজনে: খাওয়ার জন্য মান্না ও সালওয়া, পান করার জন্য পাথরের পানি। এরপর তাফসীরকারেরা জোর দেন কীভাবে তা এল তার উপর। বাগাভীর ভাষায়, এ এমন রিযিক যা তোমাদের কাছে আসে বিনা কষ্টে। সা'দীর ভাষায়, কোনো চেষ্টা বা ক্লান্তি ছাড়াই দেওয়া। ইবন কাসীর বলেন, তোমাদের কোনো দৌড়ঝাঁপ বা মেহনত ছাড়াই এ পানি বের করা হয়েছে। এরপর তিনি আসল কথায় আসেন: যিনি একে তোমাদের কাজে লাগিয়ে দিলেন, তাঁর ইবাদত করো। এই খাবারে পরে তারা কীভাবে অধৈর্য হলো, সে কাহিনি ২:৬১ আয়াতের; তা আছে ওই আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Wa la ta'thaw fi al-ardi mufsidin. At-Tabari gathers the early glosses. Abu al-'Aliyah: do not strive in the land for corruption. Qatadah: do not go about in the land as corrupters. Ibn Zayd: do not overstep all bounds. From Ibn Abbas, through a chain he opens with I was told: do not strive in the land. At-Tabari's own reading joins overstepping and striving as corrupters. The root meaning, he says, is severe corruption, indeed the severest, used of someone who goes in it to the very limit.",
+            "bn": "ওয়া লা তা'সাও ফিল আরদি মুফসিদীন। তাবারী আগের যুগের ব্যাখ্যাগুলো একত্র করেন। আবুল আলিয়াহ: জমিনে ফাসাদের জন্য ছুটে বেড়িয়ো না। কাতাদাহ: ফাসাদকারী হয়ে জমিনে চলাফেরা কোরো না। ইবন যায়দ: সীমা ছাড়িয়ে যেয়ো না। ইবন আব্বাস থেকে, এমন এক সূত্রে যা তিনি শুরু করেন 'আমাকে বলা হয়েছে' দিয়ে: জমিনে ছুটে বেড়িয়ো না। তাবারীর নিজের পাঠে সীমা ছাড়ানো আর ফাসাদকারী হয়ে ছুটে বেড়ানো, দুটোই আছে। তিনি বলেন, শব্দটির মূল অর্থ কঠিন ফাসাদ, বরং সবচেয়ে কঠিন ফাসাদ; যে এতে শেষ সীমা পর্যন্ত যায়, তার বেলায় বলা হয়।"
+          },
+          {
+            "en": "If the verb already means corrupting, why add mufsidin? Al-Qurtubi says the word describes their state, and the meaning is repeated in different wording for emphasis. Ma'arif al-Qur'an says corruption here means disobeying Allah and crossing His commands. At-Tabari notices the order: having allowed them what He allowed and favoured them with a pleasant living, Allah then forbade corruption and arrogance on the earth. Ibn Kathir adds the danger: do not answer favours with disobedience, or they will be stripped from you.",
+            "bn": "ক্রিয়াটির মানেই যখন ফাসাদ করা, তখন আবার মুফসিদীন কেন? কুরতুবী বলেন, শব্দটি তাদের অবস্থা বোঝায়, আর একই অর্থ ভিন্ন শব্দে ফিরে এসেছে জোর দেওয়ার জন্য। ফাসাদটা কেমন, তা নিয়ে মাআরিফুল কুরআন বলে, এখানে এর মানে আল্লাহর নাফরমানি আর তাঁর হুকুম লঙ্ঘন। তাবারী খেয়াল করান ক্রমটা: আল্লাহ যা হালাল করার তা করলেন, আরামের জীবন দিয়ে অনুগ্রহ করলেন, তারপর জমিনে ফাসাদ ও অহংকার নিষেধ করলেন। ইবন কাসীর বিপদটাও বলে দেন: নিয়ামতের জবাব নাফরমানি দিয়ে দিয়ো না, দিলে তা তোমাদের থেকে কেড়ে নেওয়া হবে।"
+          },
+          {
+            "en": "The same clause is spoken to other peoples, by Salih (AS) in 7:74 and by Shu'ayb (AS) in 11:85, 26:183 and 29:36. In our verse it is a command, and the verse does not report here that anyone broke it. It speaks of a people in the time of Musa (AS), whose descendants are being reminded of a favour. It licenses nothing against any living person or community. Whoever eats from Allah's provision can hear the ban as addressed to himself.",
+            "bn": "হুবহু এই বাক্য অন্য কওমকেও বলা হয়েছে: ৭:৭৪ আয়াতে সালিহ (আঃ)-এর মুখে, ১১:৮৫, ২৬:১৮৩ ও ২৯:৩৬ আয়াতে শুআইব (আঃ)-এর মুখে। আমাদের আয়াতে এটি হুকুম; কেউ তা ভেঙেছিল, এমন খবর আয়াতটি এখানে দেয় না। এখানে বলা হচ্ছে মূসা (আঃ)-এর যুগের এক কওমের কথা, যাদের বংশধরদের এক নিয়ামত মনে করিয়ে দেওয়া হচ্ছে। আজকের জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। আল্লাহর রিযিক যে-ই খায়, সে এই নিষেধকে নিজের জন্য বলা কথা হিসেবে শুনতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Rain Is Held Back",
+          "bn": "বৃষ্টি যখন আটকে থাকে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi turns from this asking to ours. People ask for water when there is none and the rain is held back, he says, and what the moment calls for is to show servanthood, poverty, need and lowliness, with sincere repentance. Al-Muyassar puts that note into Musa's (AS) own prayer: he called on Us imploringly. Our Prophet ﷺ asked for rain too, al-Qurtubi continues, and went out humble and pleading. How will it go with us, he wonders, who bring no repentance with us?",
+            "bn": "কুরতুবী এই চাওয়া থেকে ফেরেন আমাদের চাওয়ার দিকে। তিনি বলেন, মানুষ পানি চায় যখন পানি থাকে না, বৃষ্টি আটকে থাকে। তখনকার দাবি হলো বান্দার দাসত্ব, অভাব, অসহায়তা ও বিনয় প্রকাশ করা, সঙ্গে খাঁটি তওবা। মুয়াসসার এই সুর শোনে মূসা (আঃ)-এর দোয়াতেও: তিনি কাতর হয়ে আমাকে ডাকলেন। কুরতুবী এগিয়ে বলেন, আমাদের নবী ﷺ-ও বৃষ্টি চেয়েছেন, বেরিয়েছেন বিনয়ী হয়ে, মিনতি করতে করতে। তাহলে আমাদের কী হবে, তিনি ভাবেন, যাদের সঙ্গে তওবাই নেই?"
+          },
+          {
+            "en": "He cites 'Abdullah ibn Zayd al-Mazini (RA) from Muslim. Sahih Muslim 894 has the report in several wordings; the first reads: \"The Messenger of Allah (ﷺ) went to the place of prayer and prayed for rain and turned round his mantle while facing the Qibla.\" Al-Qurtubi and Ma'arif al-Qur'an also point to Anas's (RA) account of the Friday when the Prophet ﷺ asked for rain during the sermon and it came; the reflection on 42:28 tells it. How the rain prayer is performed is a question of law, left here to the scholars.",
+            "bn": "মুসলিম থেকে তিনি আনেন আবদুল্লাহ ইবন যায়দ আল-মাযিনী (রাঃ)-এর হাদীস। সহীহ মুসলিমে (৮৯৪) তা কয়েকটি ভাষ্যে আছে; প্রথমটি এই: \"আল্লাহর রাসূল (ﷺ) নামাজের জায়গায় গেলেন, বৃষ্টির জন্য দোয়া করলেন, আর কিবলার দিকে মুখ করার সময় নিজের চাদর উল্টে নিলেন।\" এক জুমার খুতবায় নবী ﷺ বৃষ্টি চাইলেন আর বৃষ্টি এল, আনাস (রাঃ)-এর সেই বর্ণনার কথাও কুরতুবী ও মাআরিফুল কুরআন তোলে। তা আছে ৪২:২৮ আয়াতের আলোচনায়। বৃষ্টির নামাজ কীভাবে পড়তে হয়, সে ফিকহের প্রশ্ন, এখানে তা আলেমদের জন্যই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked For, Given, Kept Clean",
+          "bn": "চাওয়া, পাওয়া, পরিষ্কার রাখা"
+        },
+        "p": [
+          {
+            "en": "The verse does not give the words of Musa's (AS) prayer, only for whom he prayed. That leaves room for me to begin with a name: someone thirsty for work, for health, for peace at home, whom I can carry to Allah tonight. Then comes the step that is mine to take, however small it looks beside the need. And when the answer arrives, the last line waits. Whatever strength this meal gives me, will my family, my street and my work be better for it, or worse?",
+            "bn": "মূসা (আঃ)-এর দোয়ার শব্দগুলো আয়াতে নেই, আছে শুধু কাদের জন্য তিনি চাইলেন। তাই আমি শুরু করতে পারি একটি নাম দিয়ে: এমন কেউ, যে কাজের জন্য, সুস্থতার জন্য, ঘরের শান্তির জন্য তৃষ্ণার্ত। আজ রাতে তার কথা আমি আল্লাহর কাছে তুলে ধরতে পারি। তারপর আসে আমার নিজের করার কাজটুকু, প্রয়োজনের পাশে তা যত ছোটই দেখাক। আর জবাব যখন এসে যায়, তখনো শেষ কথাটি বাকি থাকে। এই খাবার আমাকে যে শক্তি দিল, তাতে আমার পরিবার, আমার পাড়া, আমার কাজ কি আরও ভালো হবে, নাকি আরও খারাপ?"
+          }
+        ]
+      }
+    ]
+  },
   "2:61": {
     "sections": [
       {
