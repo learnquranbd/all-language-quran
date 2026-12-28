@@ -68543,6 +68543,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask Allah for a place in the Garden where room is already spread for you, and make room today for someone who is still looking for a place to sit.",
     "lessonBn": "যে জান্নাতে আগে থেকেই জায়গা বিছানো আছে, আল্লাহর কাছে সেখানে একটু ঠাঁই চান। আর আজ যে মানুষটি বসার জায়গা খুঁজছে, তার জন্য জায়গা করে দিন।"
+  },
+  "56:46": {
+    "reflectionEn": "Five words describe a whole way of living: they used to persist in the great violation. The verse does not say they slipped. It says they stayed. Everyone who has tried to live well knows the difference. A slip stings, and the sting sends you back. Staying is quieter. The sting fades, the wrong becomes ordinary, and one day there is no plan to leave it. The greatest wrong named here is setting others beside Allah, and even that door of return stood open to them while they lived. So this is not a verse for measuring other people. It asks me something smaller and closer: what have I stopped feeling sorry for, and what would it take to turn from it today?",
+    "reflectionBn": "পাঁচটি শব্দে গোটা একটা জীবনযাপনের ছবি: তারা মহা গুনাহের উপর অটল থাকত। আয়াত বলছে না যে তারা একবার পিছলে পড়েছিল। বলছে, তারা সেখানেই থেকে গিয়েছিল। যে ভালোভাবে বাঁচতে চেষ্টা করেছে, সে এ তফাত চেনে। পা পিছলালে বুকে বেঁধে, আর সেই বেঁধাটাই মানুষকে ফিরিয়ে আনে। থেকে যাওয়াটা অনেক চুপচাপ। বেঁধাটা কমে আসে, অন্যায়টা স্বাভাবিক হয়ে যায়, একদিন দেখা যায় ছেড়ে আসার কোনো ইচ্ছাই আর নেই। এখানে সবচেয়ে বড় যে অন্যায়ের কথা, তা হলো আল্লাহর পাশে অন্যকে বসানো। বেঁচে থাকতে তাদের জন্য সেখান থেকেও ফেরার দরজা খোলা ছিল। তাই এ আয়াত অন্যকে মাপার জন্য নয়। প্রশ্নটা আরও ছোট, আরও কাছের: কোন কাজের জন্য আমার আর খারাপ লাগে না? আজই সেখান থেকে ফিরতে আমার কী দরকার?",
+    "pointsEn": [
+      "Which wrong in my life have I stopped calling a wrong, simply because it has been there so long?",
+      "When I last said I was sorry to Allah, did I also mean to leave the thing I was sorry for?",
+      "Is there an oath or a promise I made knowing it was not true, and whom do I need to set it right with?",
+      "What do I lean on, fear or obey in a way that belongs to Allah alone?",
+      "If I catch myself thinking of someone else while reading this verse, can I bring the question back to me?"
+    ],
+    "pointsBn": [
+      "আমার জীবনের কোন অন্যায়কে আমি আর অন্যায় বলি না, শুধু অনেক দিন ধরে আছে বলে?",
+      "শেষবার যখন আল্লাহর কাছে মাফ চেয়েছি, তখন কি কাজটা ছেড়ে দেওয়ার ইচ্ছাও ছিল?",
+      "এমন কোনো কসম বা ওয়াদা কি আছে, যা মিথ্যা জেনেও করেছি? কার কাছে গিয়ে তা ঠিক করা দরকার?",
+      "কোন জিনিসের উপর আমি এমনভাবে ভরসা করি, এমনভাবে ভয় পাই বা মেনে চলি, যা শুধু আল্লাহর প্রাপ্য?",
+      "আয়াতটি পড়তে গিয়ে যদি অন্য কারও কথা মনে আসে, আমি কি প্রশ্নটা নিজের দিকে ফিরিয়ে আনতে পারি?"
+    ],
+    "lessonEn": "A wrong becomes a way of life when you stop meaning to leave it; keep your return to Allah quick, and use this verse on your own heart, never on others.",
+    "lessonBn": "ছেড়ে আসার ইচ্ছা মরে গেলে গুনাহ জীবনের অভ্যাস হয়ে যায়; আল্লাহর দিকে ফিরতে দেরি করবেন না, আর এ আয়াত দিয়ে নিজের অন্তর যাচাই করুন, অন্যকে নয়।"
   }
 };
 

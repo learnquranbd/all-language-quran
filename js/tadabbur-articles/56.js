@@ -3855,6 +3855,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:46": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between Comfort and Denial",
+          "bn": "আয়েশ আর অস্বীকারের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Wa-kanu yusirruna 'ala l-hinthi l-'azim: and they used to persist in the great violation. The verse has five Arabic words, and it is the middle of three that look back on the companions of the left. 56:45 said they had lived in ease. 56:47 will report what they used to say about being raised. Between the comfort and the denial stands this verse, naming what they did: a wrong, called great, and a refusal to let go of it.",
+            "bn": "ওয়া কানূ ইউসিররূনা আলাল হিনসিল আযীম: আর তারা মহা গুনাহের উপর অটল থাকত। আয়াতটিতে আরবি শব্দ পাঁচটি। বাম দিকের দলের পেছনের জীবনের কথা বলে তিনটি আয়াত, এটি তার মাঝেরটি। ৫৬:৪৫ আয়াত বলেছে, তারা আরাম-আয়েশে ছিল। পুনরুত্থান নিয়ে তারা কী বলত, তা আসবে ৫৬:৪৭ আয়াতে। আয়েশ আর অস্বীকারের মাঝখানে এই আয়াত। তারা কী করত, সেটার নাম নেয় এটিই: এমন এক অন্যায়, যাকে বলা হয়েছে মহা, আর তা না ছাড়ার জেদ।"
+          },
+          {
+            "en": "Two words carry the weight, and the commentators spend their notes on them. The first is the verb, yusirrun, they persist. On this they speak almost with one voice. The second is the noun, al-hinth, and here they divide. Most hear in it the sin of setting up partners with Allah. One early voice, ash-Sha'bi, hears a false oath. The sections below take the verb first, then the noun with both of its readings, and leave the difference where the commentators leave it.",
+            "bn": "আয়াতের ভার দুটি শব্দের উপর, তাফসীরকারদের আলোচনাও এ দুটি নিয়ে। প্রথমটি ক্রিয়া, ইউসিররূন, তারা অটল থাকে। এ নিয়ে তাঁদের কথা প্রায় এক। দ্বিতীয়টি বিশেষ্য, আল-হিনস, আর এখানে এসে তাঁরা ভাগ হয়ে যান। বেশির ভাগের কাছে এর মানে আল্লাহর সঙ্গে শরিক করার গুনাহ। প্রথম যুগের একজন, শা'বী, এতে শোনেন মিথ্যা কসমের কথা। নিচে আগে ক্রিয়াটির আলোচনা, তারপর বিশেষ্যটির দুই ব্যাখ্যা। তাফসীরকারেরা মতভেদটা যেখানে রেখেছেন, সেখানেই তা থাকবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Settled In, Not Passing Through",
+          "bn": "পথ চলতে নয়, বসত গেড়ে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari paraphrases the verb with yuqimun: they used to stay upon the great sin. Al-Baghawi and al-Qurtubi use the same word, and so does al-Muyassar. All four notes choose a word for staying. From Mujahid, at-Tabari relays yudminun, they do it habitually, without leaving off; a second report from him hesitates between that word and one that sounds close to it. The picture in these glosses is of people who have settled in a wrong, not of people who once passed through it.",
+            "bn": "তাবারী ক্রিয়াটি বোঝান ইউকীমূন দিয়ে: তারা মহা গুনাহের উপর অবস্থান করত। বাগাভী ও কুরতুবীও একই শব্দ আনেন, মুয়াসসারও তাই। চারটি টীকাই থেকে যাওয়ার শব্দ বেছে নিয়েছে। মুজাহিদ থেকে তাবারী আনেন ইউদমিনূন, অর্থাৎ তারা এতে অভ্যস্ত ছিল, ছাড়ত না। তাঁর থেকে আরেক বর্ণনায় এই শব্দ আর এর কাছাকাছি উচ্চারণের আরেকটি শব্দের মধ্যে দ্বিধা আছে। এসব ব্যাখ্যায় যে ছবি ফোটে, তা অন্যায়ের পথে একবার হেঁটে যাওয়া মানুষের নয়, সেখানে বসত গেড়ে ফেলা মানুষের।"
+          },
+          {
+            "en": "Ibn Zayd, also in at-Tabari, defines the verb by what is missing: la yatubuna wa-la yastaghfirun, they do not repent and they do not ask forgiveness. A sentence on Arabic usage follows. Persistence in a sin, among the Arabs, is to stay in it and to leave off withdrawing from it. So two absences make up the word. There is no turning back to Allah, and there is no pulling away from the deed. Where either of those begins, this description begins to loosen; that last remark is this article's own inference.",
+            "bn": "তাবারীতেই ইবন যায়দ ক্রিয়াটি বোঝান কী নেই, তা দিয়ে: লা ইয়াতূবূনা ওয়ালা ইয়াসতাগফিরূন, তারা তওবা করে না, ক্ষমাও চায় না। এরপর আসে আরবদের ভাষা নিয়ে একটি বাক্য। তাদের কাছে গুনাহের উপর ইসরার মানে তাতে থেকে যাওয়া, আর তা থেকে সরে আসা ছেড়ে দেওয়া। তাহলে শব্দটি গড়া দুটি না-থাকা দিয়ে। আল্লাহর দিকে ফেরা নেই, কাজটা থেকে সরে আসাও নেই। এর যেকোনো একটা শুরু হলেই এই বর্ণনার বাঁধন আলগা হতে থাকে। শেষ কথাটি এ প্রবন্ধের নিজের অনুমান।"
+          },
+          {
+            "en": "Ibn Kathir moves the matter inward. They were resolved, yusammimun, he writes, and did not intend repentance, la yanwuna tawba. Al-Muyassar ends its note on the same point: they did not intend to repent of that. Both speak of intention, not only of conduct. As-Sa'di adds feeling. They did the great sins and did not repent of them, wa-la yandamuna 'alayha, nor did they regret them. Deed, intention and regret: read together, the three notes describe a heart in which nothing was pulling the other way.",
+            "bn": "ইবন কাসীর কথাটা নিয়ে যান মনের ভেতরে। তিনি লেখেন, তারা ছিল দৃঢ়সংকল্প, ইউসাম্মিমূন, আর তওবার নিয়ত করত না, লা ইয়ানউনা তাওবাহ। মুয়াসসারও শেষ করে একই কথায়: তা থেকে তওবা করার নিয়ত তাদের ছিল না। দুজনেই শুধু কাজের নয়, নিয়তের কথা বলছেন। সা'দী যোগ করেন অনুভূতি। তারা বড় বড় গুনাহ করত, তা থেকে তওবা করত না, ওয়ালা ইয়ানদামূনা আলাইহা, তার জন্য অনুতপ্তও হতো না। কাজ, নিয়ত, অনুতাপ: তিনটি টীকা একসঙ্গে পড়লে এমন এক অন্তর দেখা যায়, যেখানে উল্টো দিকে টানার মতো কিছুই ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sin Most Commentators Name",
+          "bn": "অধিকাংশের চোখে গুনাহটি কী"
+        },
+        "p": [
+          {
+            "en": "What is al-hinth? At-Tabari begins with the plain sense, al-dhanb, sin, and then says which sin: wa-huwa sh-shirku bi-llah, and it is associating partners with Allah. His reports fall on both sides of that sentence. Mujahid is quoted for sin and for the great sin. Ad-Dahhak is quoted for shirk. Ibn Zayd joins the two: the great violation is the great sin, and that great sin is shirk. In at-Tabari's hands these are not rivals. One tells what the word means, the other what it points to here.",
+            "bn": "আল-হিনস কী? তাবারী শুরু করেন সোজা অর্থ দিয়ে, আয-যাম্ব, গুনাহ। তারপর বলেন কোন গুনাহ: ওয়া হুয়াশ শিরকু বিল্লাহ, আর তা হলো আল্লাহর সঙ্গে শরিক করা। তাঁর আনা বর্ণনাগুলো এই বাক্যের দুই পাশেই পড়ে। মুজাহিদ থেকে আসে গুনাহ, আবার মহা গুনাহ। দাহহাক থেকে আসে শিরক। ইবন যায়দ দুটিকে জুড়ে দেন: আল-হিনসুল আযীম মানে মহা গুনাহ, আর সেই মহা গুনাহ হলো শিরক। তাবারীর হাতে এ দুটি পরস্পরের প্রতিদ্বন্দ্বী নয়। একটি বলে শব্দের মানে কী, অন্যটি বলে এখানে তা কিসের দিকে ইশারা করছে।"
+          },
+          {
+            "en": "The names are not sorted the same way everywhere. Al-Qurtubi gives shirk from al-Hasan, ad-Dahhak and Ibn Zayd, and sets Qatadah and Mujahid beside them with a wider gloss, the great sin of which they do not repent. Ibn Kathir gives shirk from Ibn 'Abbas (RA), then from Mujahid, 'Ikrimah, ad-Dahhak, Qatadah, as-Suddi and others. At-Tabari shows how both lists could arise for Qatadah: one chain from him says only sin, and another says it is shirk.",
+            "bn": "কে কোন কথা বলেছেন, তা সব জায়গায় একভাবে সাজানো নেই। কুরতুবী শিরক অর্থটি আনেন হাসান, দাহহাক ও ইবন যায়দ থেকে। তাঁদের পাশে কাতাদা ও মুজাহিদের নামে রাখেন আরও প্রশস্ত একটি ব্যাখ্যা: সেই মহা গুনাহ, যা থেকে তারা তওবা করে না। ইবন কাসীর শিরক অর্থটি আনেন ইবন আব্বাস (রাঃ) থেকে, তারপর মুজাহিদ, ইকরিমা, দাহহাক, কাতাদা, সুদ্দী ও অন্যদের থেকে। কাতাদার বেলায় দুই তালিকা কীভাবে এল, তাবারীতে তার আভাস মেলে। তাঁর থেকে এক সনদে আছে শুধু গুনাহ, আরেক সনদে আছে, তা হলো শিরক।"
+          },
+          {
+            "en": "Ibn Kathir also spells out what the word covers in his own voice: disbelief in Allah, and making idols and rivals into lords besides Allah. Al-Muyassar widens the circle a little, naming disbelief in Allah, associating others with Him, and disobeying Him. As-Sa'di widens it further and does not name shirk at all in this note. He writes of al-dhunub al-kibar, the great sins, in the plural, and of persisting in what angers their Lord. The narrower and the broader readings stand side by side, and none of these writers argues against another.",
+            "bn": "শব্দটির ভেতরে কী কী পড়ে, ইবন কাসীর তা নিজের ভাষাতেও খুলে বলেন: আল্লাহকে অস্বীকার করা, আর আল্লাহকে ছেড়ে মূর্তি ও সমকক্ষদের রব বানানো। মুয়াসসার বৃত্তটা একটু বড় করে। সেখানে আছে আল্লাহকে অস্বীকার, তাঁর সঙ্গে শরিক করা, আর তাঁর নাফরমানি। সা'দী আরও বড় করেন, এই টীকায় শিরকের নামই নেন না। তিনি বহুবচনে লেখেন আয-যুনূবুল কিবার, বড় বড় গুনাহ, আর এমন কিছুর উপর অটল থাকার কথা, যা তাদের রবকে অসন্তুষ্ট করে। সরু আর প্রশস্ত, দুই ব্যাখ্যাই পাশাপাশি আছে। এঁদের কেউ অন্য কারও বিরুদ্ধে যুক্তি দেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ash-Sha'bi Hears an Oath",
+          "bn": "শা'বীর কানে কসমের শব্দ"
+        },
+        "p": [
+          {
+            "en": "Three of the commentaries, Ibn Kathir, al-Baghawi and al-Qurtubi, keep another reading from ash-Sha'bi: the great violation is al-yamin al-ghamus, the oath sworn on a lie. Al-Qurtubi adds that such an oath is among the major sins, and he shows the path from the word to the meaning. It is said, hanitha fi yaminihi, when a man does not keep his oath and goes back on it. So hinth already lived in the language of swearing, and ash-Sha'bi's reading takes the word in that sense.",
+            "bn": "ইবন কাসীর, বাগাভী ও কুরতুবী, এই তিনটি তাফসীরে শা'বী থেকে আরেকটি ব্যাখ্যা আছে: মহা গুনাহটি হলো আল-ইয়ামীনুল গামূস, মিথ্যার উপর করা কসম। কুরতুবী যোগ করেন, এমন কসম কবীরা গুনাহের একটি। শব্দ থেকে এই অর্থে পৌঁছানোর পথটাও তিনি দেখান। কেউ কসম পূরণ না করে তা থেকে ফিরে গেলে বলা হয়, হানিসা ফী ইয়ামীনিহী। অর্থাৎ কসমের ভাষায় হিনস শব্দটি আগে থেকেই ছিল। শা'বীর ব্যাখ্যা শব্দটিকে সেই অর্থেই নেয়।"
+          },
+          {
+            "en": "But which oath did the companions of the left swear? Al-Baghawi answers: the meaning is that they used to swear they would not be raised, and they lied in that. Al-Qurtubi says the same and adds a second oath, that the idols were rivals to Allah; that, he says, was their hinth. Then he quotes the Qur'an's own report of the swearing, from 16:38: they swore by Allah their strongest oaths that Allah will not raise anyone who dies. The reflection on 16:38 tells that oath and its answer in full.",
+            "bn": "কিন্তু বাম দিকের দল কোন কসম করেছিল? বাগাভীর জবাব: এর অর্থ, তারা কসম করে বলত যে তাদের পুনরুত্থিত করা হবে না, আর এ কথায় তারা মিথ্যা বলেছিল। কুরতুবীও তা-ই বলেন, সঙ্গে যোগ করেন আরেকটি কসম: মূর্তিগুলো আল্লাহর সমকক্ষ। তাঁর কথায়, এটাই ছিল তাদের হিনস। এরপর তিনি কুরআন থেকেই সেই কসমের খবর আনেন, ১৬:৩৮ আয়াত থেকে: তারা আল্লাহর নামে সবচেয়ে শক্ত কসম করে বলেছিল, যে মারা যায় আল্লাহ তাকে আর ওঠাবেন না। সেই কসম আর তার জবাবের পুরো কথা আছে ১৬:৩৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Read this way, the verse leans forward. The next one, 56:47, quotes them asking whether dust and bones will be raised, and on ash-Sha'bi's reading they had already sworn their answer. Al-Qurtubi's second oath also draws the two readings nearer, since swearing that idols are Allah's rivals is shirk put into an oath. Neither he nor al-Baghawi says that one reading cancels the other. Noticing how close they come is this article's observation; the commentators simply report shirk from many and the false oath from one.",
+            "bn": "এভাবে পড়লে আয়াতটি সামনের দিকে ঝুঁকে থাকে। পরের আয়াত, ৫৬:৪৭, তাদের প্রশ্ন উদ্ধৃত করে: মাটি আর হাড়কে কি আবার ওঠানো হবে? শা'বীর ব্যাখ্যায় এর উত্তর তারা আগেই কসম করে দিয়ে রেখেছিল। কুরতুবীর বলা দ্বিতীয় কসমটি দুই ব্যাখ্যাকে আরও কাছে আনে। মূর্তিকে আল্লাহর সমকক্ষ বলে কসম করা মানে তো শিরককেই কসমে বসানো। তিনি বা বাগাভী কেউই বলেন না যে একটি ব্যাখ্যা অন্যটিকে বাতিল করে। দুটি কত কাছাকাছি, তা লক্ষ করা এ প্রবন্ধের কাজ। তাফসীরকারেরা শুধু জানান, শিরকের কথা বলেছেন অনেকে, মিথ্যা কসমের কথা একজন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Glosses in One Hadith",
+          "bn": "এক হাদিসে দুই ব্যাখ্যাই"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse as its explanation. One general narration still deserves a place beside it. In Sahih al-Bukhari (6675), 'Abdullah ibn 'Amr (RA) reports the Prophet ﷺ naming the gravest sins, and the short list includes both associating others with Allah and the ghamus oath. The wording is quoted in the reflection on 4:31. It does not mention 56:46, so it cannot settle which reading is meant. It shows only that each wrong named by the commentators is grave in its own right.",
+            "bn": "এখানে পড়া কোনো তাফসীরই এ আয়াতের ব্যাখ্যা হিসেবে কোনো হাদিস আনেনি। তবু সাধারণ একটি বর্ণনা এর পাশে রাখার মতো। সহীহ বুখারীতে (৬৬৭৫) আবদুল্লাহ ইবন আমর (রাঃ) জানান, নবী ﷺ সবচেয়ে বড় গুনাহগুলোর নাম বলেছেন। ছোট সেই তালিকায় আল্লাহর সঙ্গে শরিক করাও আছে, গামূস কসমও আছে। হাদিসের কথাগুলো উদ্ধৃত আছে ৪:৩১ আয়াতের আলোচনায়। সেখানে ৫৬:৪৬ আয়াতের উল্লেখ নেই, তাই কোন ব্যাখ্যাটি উদ্দেশ্য, তা এ দিয়ে ঠিক করা যায় না। এটুকুই বোঝা যায়, তাফসীরকারেরা যে দুটি অন্যায়ের নাম নিয়েছেন, তার প্রতিটিই নিজের জায়গায় গুরুতর।"
+          },
+          {
+            "en": "There is a small detail in its chain. The man who relates it from 'Abdullah ibn 'Amr is ash-Sha'bi, the same early scholar whose name stands behind the reading of the false oath here. He therefore passed on a report that counts shirk and the ghamus oath together, and he is also the one remembered for explaining the great violation by the second of them. No commentator read here says that the hadith led him to his reading, and this article does not claim it either. It only sets the two facts side by side.",
+            "bn": "এর সনদে একটা ছোট বিষয় চোখে পড়ে। আবদুল্লাহ ইবন আমর (রাঃ) থেকে হাদিসটি যিনি বর্ণনা করেন, তিনি শা'বী। এখানে মিথ্যা কসমের ব্যাখ্যাটিও তাঁরই নামে। অর্থাৎ তিনি এমন একটি বর্ণনা পৌঁছে দিয়েছেন, যেখানে শিরক আর গামূস কসম একসঙ্গে গোনা হয়েছে। আবার মহা গুনাহের ব্যাখ্যায় দ্বিতীয়টির কথা বলেছেন বলেও তাঁকেই স্মরণ করা হয়। হাদিসটি থেকেই তিনি এ ব্যাখ্যায় পৌঁছেছেন, এমন কথা এখানে পড়া কোনো তাফসীরকার বলেননি। এ প্রবন্ধও সে দাবি করছে না, শুধু দুটি তথ্য পাশাপাশি রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Root, a Cave and Ayyub",
+          "bn": "একই ধাতু, হেরা গুহা, আইয়ুব (আঃ)"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi ends his note with a report in which a word from this same root appears: kana yatahannathu fi Hira', the Prophet ﷺ used to practise tahannuth in Hira. Sahih al-Bukhari (3) has the word in 'A'ishah's (RA) account of how revelation began, and the narration explains it on the spot: wa-huwa t-ta'abbud, and that is worship. So the word names his devotion, in seclusion in the cave for many nights, before the angel came to him there with the first words of revelation.",
+            "bn": "কুরতুবী তাঁর টীকা শেষ করেন একটি বর্ণনা দিয়ে, যাতে এই একই ধাতুর একটি শব্দ আছে: কানা ইয়াতাহান্নাসু ফী হিরা, নবী ﷺ হেরায় তাহান্নুস করতেন। ওহি শুরুর বিবরণে আয়েশা (রাঃ)-এর হাদিসে শব্দটি আছে, সহীহ বুখারীতে (৩)। বর্ণনার ভেতরেই তার অর্থ বলে দেওয়া: ওয়া হুয়াত তাআব্বুদ, আর তা হলো ইবাদত। তাহলে শব্দটি তাঁর ইবাদতেরই নাম। হেরা গুহার নির্জনতায় বহু রাত তিনি সেই ইবাদতে কাটাতেন, তারপর সেখানেই ফেরেশতা এলেন ওহির প্রথম কথাগুলো নিয়ে।"
+          },
+          {
+            "en": "In the Qur'an itself the root appears in only one other verse. In 38:44 Ayyub (AS) is told wa-la tahnath, do not break your oath, the very sense of the root that al-Qurtubi used to explain ash-Sha'bi. The reflection on 38:44 tells that story. So one family of letters serves a prophet kept from breaking his oath, a people who stayed in the great violation, and, in the hadith, nights of worship in a cave. Setting the three together is this article's own gathering, offered as a help to memory and not as a proof for either reading.",
+            "bn": "কুরআনে এই ধাতু আর মাত্র একটি আয়াতে আছে। ৩৮:৪৪ আয়াতে আইয়ুব (আঃ)-কে বলা হয়, ওয়ালা তাহনাস, কসম ভেঙো না। শা'বীর কথা বোঝাতে কুরতুবী ধাতুটির ঠিক এই অর্থই এনেছিলেন। সেই ঘটনা আছে ৩৮:৪৪ আয়াতের আলোচনায়। তাহলে একই ধাতুর শব্দ এসেছে তিন জায়গায়। এক নবী, যাঁকে কসম ভাঙা থেকে বাঁচানো হলো। এক দল মানুষ, যারা মহা গুনাহে থেকে গেল। আর হাদিসে, গুহার ভেতরে ইবাদতের রাতগুলো। তিনটিকে একসঙ্গে রাখা এ প্রবন্ধের নিজের কাজ। এটি মনে রাখার সুবিধার জন্য, কোনো ব্যাখ্যার পক্ষে প্রমাণ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Verse Says Great",
+          "bn": "আয়াত কেন বলল মহা"
+        },
+        "p": [
+          {
+            "en": "The noun does not stand alone. It is al-hinth al-'azim, the great violation, and most of the commentators hear shirk in the pair. The Qur'an uses the same adjective for that sin elsewhere. In 31:13 Luqman tells his son that associating others with Allah is a great injustice, zulm 'azim. In 4:48 whoever associates others with Allah has invented a great sin, ithm 'azim. The commentaries read here do not bring these verses to 56:46; this article does, because the shared word makes the majority's reading easier to follow.",
+            "bn": "বিশেষ্যটি একা আসেনি। কথাটা আল-হিনসুল আযীম, মহা গুনাহ, আর এই জোড়া শব্দে অধিকাংশ তাফসীরকার শোনেন শিরকের কথা। কুরআন অন্য জায়গাতেও এই গুনাহের জন্য একই বিশেষণ আনে। ৩১:১৩ আয়াতে লুকমান তাঁর ছেলেকে বলেন, আল্লাহর সঙ্গে শরিক করা বিরাট জুলুম, যুলমুন আযীম। ৪:৪৮ আয়াতে আছে, যে আল্লাহর সঙ্গে শরিক করে, সে মহা পাপ রচনা করে, ইসমান আযীমা। এখানে পড়া তাফসীরগুলো ৫৬:৪৬ আয়াতের আলোচনায় এ দুটি আয়াত আনেনি। এ প্রবন্ধ আনছে, কারণ একই শব্দ থাকায় অধিকাংশের ব্যাখ্যাটি বোঝা সহজ হয়।"
+          },
+          {
+            "en": "As-Sa'di looks at the greatness from the other end, from what it leaves a person carrying. They persisted, he writes, in what angers their Lord, and so they came before Him with many burdens, awzar kathira. In his sentence the weight is not only in the size of one deed. It is also in the number, one added to another with no repentance between them to lighten the load. This is where the verb and the noun of the verse meet: a grave wrong, and a life that never set it down.",
+            "bn": "সা'দী এই বিশালতাকে দেখেন অন্য দিক থেকে: মানুষকে শেষে কী বয়ে নিতে হয়। তিনি লেখেন, যা তাদের রবকে অসন্তুষ্ট করে তারা তার উপর অটল থাকত, তাই তাঁর সামনে হাজির হলো অনেক বোঝা নিয়ে, আওযার কাসীরা। তাঁর বাক্যে ভারটা শুধু একটা কাজের আকারে নয়, সংখ্যাতেও। একটার উপর আরেকটা জমেছে, মাঝখানে তওবা এসে বোঝা হালকা করেনি। আয়াতের ক্রিয়া আর বিশেষ্য এখানে এসে মেলে: গুরুতর এক অন্যায়, আর এমন এক জীবন, যা সেটাকে কখনো নামিয়ে রাখেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Did Not Persist",
+          "bn": "যারা অটল থাকেনি"
+        },
+        "p": [
+          {
+            "en": "The Qur'an uses this verb for persisting in four verses, and one of them turns it around. In 45:8 a man hears Allah's verses and persists in pride. In 71:7 Nuh's (AS) people persist with their fingers in their ears. But 3:135 describes people who do wrong, remember Allah, ask forgiveness for their sins, wa-lam yusirru, and do not persist in what they have done while they know. They too had sinned. What they did not do was stay. The comparison is this article's own, and it is the most hopeful light in which to read 56:46.",
+            "bn": "অটল থাকা অর্থে এই ক্রিয়াটি কুরআনে আছে চারটি আয়াতে, আর তার একটিতে কথাটা উল্টে যায়। ৪৫:৮ আয়াতে একজন আল্লাহর আয়াত শোনে, তারপর অহংকারে অটল থাকে। ৭১:৭ আয়াতে নূহ (আঃ)-এর কওম কানে আঙুল দিয়ে অটল থাকে। কিন্তু ৩:১৩৫ আয়াতে আছে এমন মানুষের কথা, যারা অন্যায় করে ফেললে আল্লাহকে স্মরণ করে, গুনাহের জন্য মাফ চায়, ওয়ালাম ইউসিররূ, আর জেনেশুনে নিজেদের কাজের উপর অটল থাকে না। গুনাহ তারাও করেছিল। তারা শুধু সেখানে থেকে যায়নি। তুলনাটি এ প্রবন্ধের নিজের, আর ৫৬:৪৬ আয়াত পড়ার সবচেয়ে আশার আলো এটাই।"
+          },
+          {
+            "en": "One thing must be said plainly. The verse describes what the text describes, the companions of the left and what they used to do, looked back upon after their end. It licenses nothing against any living person or community. It gives no reader the right to call a neighbour, a relative or a group people of the great violation, or to decide that someone alive will never turn back. The commentators explain the persisting by the absence of repentance, and whether another heart has repented is not ours to see.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াত তা-ই বর্ণনা করে, যা তার কথায় আছে: বাম দিকের দল, আর তারা কী করত, তাদের পরিণতির পর পেছন ফিরে দেখা। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। কোনো প্রতিবেশী, আত্মীয় বা দলকে মহা গুনাহের লোক বলার অধিকার এতে কেউ পায় না। বেঁচে থাকা কেউ আর কখনো ফিরবে না, এমন রায় দেওয়ার অধিকারও না। তাফসীরকারেরা অটল থাকার মানে বলেছেন তওবা না থাকা। আর অন্যের অন্তরে তওবা এসেছে কি না, তা দেখার সাধ্য আমাদের নেই।"
+          },
+          {
+            "en": "What the notes give a reader is a way to examine a single life, one's own. Ibn Zayd's two absences can be turned into two acts: ask Allah's forgiveness, and step away from the thing. Ibn Kathir's word can be turned into a question about intention: do I mean to leave this? As-Sa'di's can be turned into a question about regret: does it still trouble me? And ash-Sha'bi's reading sends us back to our own tongues, to anything sworn in Allah's name that we knew was untrue. Each of these can be begun today.",
+            "bn": "এই টীকাগুলো পাঠকের হাতে তুলে দেয় একটিমাত্র জীবন যাচাই করার উপায়, সেটা নিজের। ইবন যায়দের বলা দুটি না-থাকাকে দুটি কাজে বদলে নেওয়া যায়: আল্লাহর কাছে মাফ চাওয়া, আর কাজটা থেকে সরে আসা। ইবন কাসীরের কথা হয়ে উঠতে পারে নিয়তের প্রশ্ন: আমি কি এটা ছাড়তে চাই? সা'দীর কথা হতে পারে অনুতাপের প্রশ্ন: এতে কি আমার এখনো খারাপ লাগে? আর শা'বীর ব্যাখ্যা আমাদের ফিরিয়ে আনে নিজের জিহ্বার কাছে, মিথ্যা জেনেও আল্লাহর নামে যা কসম করেছি তার কাছে। এর প্রতিটিই আজ শুরু করা যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "56:47": {
     "sections": [
       {
