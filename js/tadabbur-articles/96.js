@@ -451,6 +451,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "96:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Verbs, Each Said Twice",
+          "bn": "দুটি ক্রিয়া, দুবার করে"
+        },
+        "p": [
+          {
+            "en": "'Allama al-insana ma lam ya'lam: He taught man what he did not know. The verse is five Arabic words, and it steps forward from the one before it. 96:4 says that He taught by the pen. 96:5 takes up the same verb and says whom: taught man. The surah has already made this move once, with the word created, as the reflection on 96:2 shows. So its opening names two acts of the Lord, creating and teaching, and each time the second mention sets a human being beside the verb.",
+            "bn": "আল্লামাল ইনসানা মা লাম ইয়া'লাম: তিনি মানুষকে শিখিয়েছেন, যা সে জানত না। আরবিতে আয়াতটি পাঁচ শব্দের, আর এটি এগোয় ঠিক আগের আয়াত থেকে। ৯৬:৪ বলে, তিনি কলম দিয়ে শিখিয়েছেন। ৯৬:৫ সেই একই ক্রিয়া আবার তুলে নিয়ে জানায়, কাকে: মানুষকে শিখিয়েছেন। 'সৃষ্টি করেছেন' কথাটি নিয়ে সূরায় একবার এমন হয়ে গেছে, ৯৬:২ আয়াতের আলোচনায় তা আছে। সূরার শুরুতে তাই রবের দুটি কাজের কথা পাই, সৃষ্টি করা আর শেখানো। দুবারই দ্বিতীয় উল্লেখে ক্রিয়ার পাশে এসে দাঁড়ায় মানুষ।"
+          },
+          {
+            "en": "The two teaching verses also divide the work between them. 96:4 has an instrument, the pen, and leaves the learner unnamed. This verse names the learner and drops the instrument. As for the lesson, it is described only from the pupil's side, as what he did not know. That leaves two questions, and the commentators take up both: which man is this, and what was he taught? How the passage first came down is told in the reflection on 96:1, and the story of the pen in that on 96:4. Here the five words are enough.",
+            "bn": "শেখানোর আয়াত দুটি নিজেদের মধ্যে কাজও ভাগ করে নিয়েছে। ৯৬:৪ আয়াতে উপকরণ আছে, কলম; কিন্তু কে শিখল তা বলা নেই। এ আয়াতে শিক্ষার্থীর নাম আছে, উপকরণটি নেই। আর পাঠটা কী, তা বলা হয়েছে কেবল ছাত্রের দিক থেকে: যা সে জানত না। তাতে দুটি প্রশ্ন থেকে যায়, আর তাফসীরকারেরা দুটিই তোলেন। এ মানুষ কে? তাকে কী শেখানো হয়েছিল? এ আয়াতগুলো প্রথম কীভাবে নাযিল হলো, তা আছে ৯৬:১ আয়াতের আলোচনায়। কলমের কথা আছে ৯৬:৪ আয়াতের আলোচনায়। এখানে এই পাঁচটি শব্দই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Lesson With No Limit Set",
+          "bn": "যে পাঠের সীমা টানা হয়নি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the verse through the one before it. Allah taught man script by the pen, he writes, when man had no knowledge of it, along with other things that He taught him and he had not known. He then brings one early voice in support, Ibn Zayd, who keeps to the first half: He taught man to write with the pen. At-Tabari's own sentence is the wider of the two. Writing is the example nearest to hand, because 96:4 has just named it, and the words along with other things leave room for the rest.",
+            "bn": "তাবারী আয়াতটি পড়েন আগের আয়াতের সঙ্গে মিলিয়ে। তিনি লেখেন, আল্লাহ মানুষকে কলম দিয়ে লিখতে শিখিয়েছেন, যা সে জানত না। সেই সঙ্গে শিখিয়েছেন আরও অনেক কিছু, যা-ও তার জানা ছিল না। এর সমর্থনে তিনি প্রথম যুগের একজনের কথা আনেন, ইবন যায়দ। তিনি শুধু প্রথম অংশটুকুই বলেন: মানুষকে কলম দিয়ে লেখা শিখিয়েছেন। দুজনের মধ্যে তাবারীর নিজের বাক্যটিই বেশি প্রশস্ত। লেখা হলো সবচেয়ে কাছের উদাহরণ, কারণ ৯৬:৪ এইমাত্র কলমের নাম নিয়েছে। আর 'সেই সঙ্গে আরও অনেক কিছু' কথাটি বাকি সবকিছুর জন্য জায়গা রেখে দেয়।"
+          },
+          {
+            "en": "Others name other contents. Al-Baghawi says the teaching was of the kinds of guidance and clear expression. As-Sa'di puts it in order. Allah brought man out of his mother's womb knowing nothing, gave him hearing, sight and a heart, and made the means of knowledge easy for him; then He taught him the Qur'an, taught him wisdom, and taught him by the pen. The Muyassar's line on this verse, about darkness and light, is given in the reflection on 96:1.",
+            "bn": "অন্যেরা অন্য বিষয়ের নাম করেন। বাগাভী বলেন, শেখানো হয়েছে নানা রকমের হেদায়েত আর স্পষ্ট করে বলার ক্ষমতা। সা'দী ব্যাপারটা ধাপে ধাপে সাজান। আল্লাহ মানুষকে মায়ের পেট থেকে বের করেছেন এমন অবস্থায় যে সে কিছুই জানে না। তাকে দিয়েছেন কান, চোখ আর অন্তর, আর জ্ঞানের পথগুলো তার জন্য সহজ করেছেন। তারপর তাকে কুরআন শিখিয়েছেন, হিকমত শিখিয়েছেন, কলম দিয়ে শিখিয়েছেন। এ আয়াত নিয়ে মুয়াসসারের কথাটি অন্ধকার আর আলো নিয়ে, তা আছে ৯৬:১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "These answers do not push one another out. Script, guidance, clear speech, the Qur'an and wisdom can all stand under what he did not know, and the verse gives no list that would close the matter. At 55:4 at-Tabari argues openly that a gift stated without a limit should not be given one, and the reflection there sets out his reasoning. He does not repeat the argument here. Still, his added phrase does the same work, and a reader may place under it whatever he has truly been taught.",
+            "bn": "এই জবাবগুলো একটি আরেকটিকে সরিয়ে দেয় না। লেখা, হেদায়েত, স্পষ্ট ভাষা, কুরআন, হিকমত: সবই 'যা সে জানত না' কথাটির নিচে জায়গা পায়। আয়াতে এমন কোনো তালিকা নেই যা বিষয়টা ওখানেই শেষ করে দেবে। ৫৫:৪ আয়াতে তাবারী খোলাখুলি যুক্তি দেন, যে দানের সীমা বলা হয়নি তাতে সীমা বসানো ঠিক নয়। সে আলোচনায় তাঁর যুক্তিটি বিস্তারিত আছে। এখানে তিনি যুক্তিটা আবার বলেননি। তবু তাঁর বাড়তি কথাটুকু একই কাজ করে। পাঠক সত্যিই যা কিছু শিখেছেন, তার সবই এর নিচে রাখতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Adam Handed On",
+          "bn": "আদম (আঃ) যা দিয়ে গেলেন"
+        },
+        "p": [
+          {
+            "en": "Who, then, is the man of this verse? Al-Qurtubi records three answers and introduces each with the words it is said. The first is Adam (AS), whom Allah taught the names of all things, as 2:31 tells. Al-Baghawi passes on the same answer, also as something said. Ma'arif al-Qur'an gives it from some scholars together with a reason: he was the first human being to whom knowledge was imparted. Ibn Kathir does not say that the word man here means Adam, though he too brings him in, and the reflection on 96:1 gives his remark.",
+            "bn": "তাহলে এ আয়াতের মানুষটি কে? কুরতুবী তিনটি জবাব লিখেছেন, আর প্রতিটির আগে বলেছেন 'বলা হয়'। প্রথম জবাব আদম (আঃ), যাঁকে আল্লাহ সবকিছুর নাম শিখিয়েছিলেন, যেমনটা আছে ২:৩১ আয়াতে। বাগাভীও এই জবাব এনেছেন, সেটিও 'বলা হয়' বলে। মাআরিফুল কুরআন কয়েকজন আলেমের বরাতে কথাটি দেয়, সঙ্গে কারণও: তিনিই প্রথম মানুষ, যাঁকে জ্ঞান দেওয়া হয়েছিল। ইবন কাসীর বলেননি যে এখানে মানুষ মানে আদম (আঃ)। তবে তাঁর প্রসঙ্গ তিনিও এনেছেন, আর সে কথাটি আছে ৯৬:১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi stays with this first answer longest. Allah taught Adam (AS), he writes, the name of every single thing in every language, and by this his merit appeared and his rank became clear. The scene with the angels belongs to the reflection that covers 2:31. What al-Qurtubi adds after it is the part that touches this verse most closely. Then his descendants inherited that knowledge, generation after generation, and people passed it on to people.",
+            "bn": "এই প্রথম জবাবের কাছেই কুরতুবী সবচেয়ে বেশি সময় থামেন। তিনি লেখেন, আল্লাহ আদম (আঃ)-কে প্রতিটি জিনিসের নাম প্রতিটি ভাষায় শিখিয়েছিলেন। এতে তাঁর শ্রেষ্ঠত্ব প্রকাশ পায়, তাঁর মর্যাদা স্পষ্ট হয়। ফেরেশতাদের সঙ্গে সেই ঘটনার কথা আছে ২:৩১ আয়াতের আলোচনায়। এর পরে কুরতুবী যা যোগ করেন, এ আয়াতের সবচেয়ে কাছের কথা সেটাই। তারপর তাঁর সন্তানেরা এক প্রজন্মের পর আরেক প্রজন্ম সেই জ্ঞানের উত্তরাধিকার পেয়েছে, মানুষ তা তুলে দিয়েছে মানুষের হাতে।"
+          },
+          {
+            "en": "On that reading the lesson was given once and is still being delivered. A child who learns the word for water from her grandmother stands at the near end of a very long line, and the grandmother once stood where the child stands now. The picture is ours, but the inheritance is al-Qurtubi's. It means that a verse about one man, far back at the beginning, does not leave the rest of us outside. We received what he was taught, and we received it by being taught.",
+            "bn": "এই পাঠ অনুযায়ী শিক্ষাটা দেওয়া হয়েছিল একবার, কিন্তু আজও তা পৌঁছে চলেছে। যে শিশু দাদির মুখে শুনে পানি শব্দটা শেখে, সে দাঁড়িয়ে আছে বহু লম্বা এক সারির এ মাথায়। দাদিও একদিন ঠিক ওই জায়গাতেই দাঁড়িয়ে ছিলেন। ছবিটা আমাদের আঁকা, তবে উত্তরাধিকারের কথাটা কুরতুবীর। তাই আয়াতটি যদি একেবারে শুরুর একজন মানুষের কথাও বলে, আমরা কেউ বাইরে পড়ে থাকি না। তাঁকে যা শেখানো হয়েছিল আমরা তা পেয়েছি, আর পেয়েছি শেখার মধ্য দিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Teaching Still on Its Way",
+          "bn": "যে শিক্ষা তখনো আসার পথে"
+        },
+        "p": [
+          {
+            "en": "The second answer brings the verse to its first hearer: man here is the Messenger Muhammad ﷺ. Al-Qurtubi and al-Baghawi both relate it, and both support it from 4:113, and He taught you what you did not know. Ma'arif al-Qur'an reports the view as well. The likeness is easy to hear in Arabic, 'allamaka ma lam takun ta'lam there and 'allama al-insana ma lam ya'lam here. What is said there to him directly would, on this reading, be said here about him.",
+            "bn": "দ্বিতীয় জবাব আয়াতটিকে নিয়ে আসে তাঁর কাছে, যিনি এটি সবার আগে শুনেছিলেন: এখানে মানুষ মানে রাসূল মুহাম্মদ ﷺ। কুরতুবী ও বাগাভী দুজনেই কথাটি এনেছেন, আর দুজনেরই দলিল ৪:১১৩ আয়াত: আর তিনি আপনাকে শিখিয়েছেন, যা আপনি জানতেন না। মাআরিফুল কুরআনেও মতটির উল্লেখ আছে। আরবিতে মিলটা কানে ধরা পড়ে। ওখানে আল্লামাকা মা লাম তাকুন তা'লাম, এখানে আল্লামাল ইনসানা মা লাম ইয়া'লাম। এই পাঠ অনুযায়ী ওখানে যা সরাসরি তাঁকে বলা হয়েছে, এখানে তা বলা হচ্ছে তাঁর সম্পর্কে।"
+          },
+          {
+            "en": "Al-Qurtubi then notices the timing. On this view, he says, what is meant by He taught you is the future, because this is among the first of what was revealed. The verb looks back, while the teaching it speaks of was still ahead. He says no more than that. To hear in the line a promise given at the threshold is our own step, not his. Almost all of the Qur'an had yet to come down when it was spoken, and a listener who knows the whole Book can hear in these five words how much was about to be taught.",
+            "bn": "এরপর কুরতুবী সময়টার দিকে নজর দেন। তিনি বলেন, এই মত অনুযায়ী 'তিনি আপনাকে শিখিয়েছেন' কথাটির উদ্দেশ্য ভবিষ্যৎ, কারণ এটি একেবারে প্রথম দিকে নাযিল হওয়া অংশের মধ্যে পড়ে। ক্রিয়াটি পেছনের দিকে তাকায়, অথচ যে শিক্ষার কথা বলছে তা তখনো সামনে। তিনি এটুকুই বলেছেন। বাক্যটিকে দোরগোড়ায় দাঁড়িয়ে দেওয়া এক প্রতিশ্রুতি হিসেবে শোনা আমাদের নিজেদের ভাবনা, তাঁর নয়। কথাটি যখন বলা হয়, কুরআনের প্রায় সবটুকুই তখনো নাযিল হওয়া বাকি। পুরো কিতাব যিনি জানেন, তিনি এই পাঁচ শব্দে শুনতে পান কত কিছু শেখানো হতে চলেছে।"
+          },
+          {
+            "en": "Nothing in this reading lowers him. 4:113 names the teaching beside the Book and the wisdom, and closes by saying that Allah's favour upon him has been great. To be taught by Allah is the honour itself. The reflection on 96:4 tells what the commentators say about his not writing, and that on 20:114 tells of the prayer he was given, my Lord, increase me in knowledge. The best of teachers among people was himself taught, and he was told to keep asking for more.",
+            "bn": "এই পাঠে তাঁর মর্যাদা একটুও কমে না। ৪:১১৩ আয়াতে এই শেখানোর কথা এসেছে কিতাব আর হিকমতের পাশে। আয়াতটি শেষ হয় এই বলে যে তাঁর উপর আল্লাহর অনুগ্রহ অনেক বড়। আল্লাহর কাছ থেকে শেখা, এটাই তো সম্মান। তাঁর না লেখা নিয়ে তাফসীরকারেরা কী বলেন, তা আছে ৯৬:৪ আয়াতের আলোচনায়। আর তাঁকে যে দোয়া শেখানো হয়েছে, 'হে আমার রব, আমার জ্ঞান বাড়িয়ে দিন', তা আছে ২০:১১৪ আয়াতের আলোচনায়। মানুষের মধ্যে সেরা শিক্ষক যিনি, তাঁকেও শেখানো হয়েছে, আর আরও চাইতে বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Everyone Who Was Once Newborn",
+          "bn": "একদিন যারা নবজাতক ছিল"
+        },
+        "p": [
+          {
+            "en": "The third answer in al-Qurtubi is the widest: the word is general, because of 16:78, Allah brought you out of the wombs of your mothers knowing nothing. As-Sa'di opens his comment with the same thought, and Ma'arif al-Qur'an quotes the same verse. On this reading the proof is every birth. No one has arrived already knowing, whatever they later became. The hearing, sight and hearts that 16:78 goes on to name have their own reflection there, and so does the newborn whom no person taught to cry or to feed.",
+            "bn": "কুরতুবীর তৃতীয় জবাবটি সবচেয়ে ব্যাপক: শব্দটি সবার জন্য। দলিল ১৬:৭৮ আয়াত, আল্লাহ তোমাদের মায়েদের পেট থেকে বের করেছেন এমন অবস্থায় যে তোমরা কিছুই জানতে না। সা'দী তাঁর আলোচনা শুরু করেন এই একই ভাবনা দিয়ে, মাআরিফুল কুরআনও এ আয়াতটি উদ্ধৃত করে। এই পাঠে প্রতিটি জন্মই প্রমাণ। পরে যে যত বড়ই হোক, জেনে-শুনে কেউ দুনিয়ায় আসেনি। ১৬:৭৮ আয়াতে এরপর যে কান, চোখ আর অন্তরের কথা আছে, তার আলোচনা সেখানেই। যে নবজাতক কোনো মানুষের কাছে না শিখেই কাঁদে আর দুধ খায়, তার কথাও সেখানে।"
+          },
+          {
+            "en": "Al-Qurtubi gives no verdict among the three, and al-Baghawi, who begins with the general wording, adds Adam (AS) and the Prophet ﷺ as things that are said. Each answer leans on a verse of its own: 2:31 for the first man, 4:113 for the last Messenger ﷺ, 16:78 for everybody. This page does not choose either. In all three the order of events is the same. First there is someone who does not know, then Allah teaches, and only after that is there anyone who knows.",
+            "bn": "তিনটির মধ্যে কোনটি ঠিক, কুরতুবী সে রায় দেননি। বাগাভী শুরু করেন সাধারণ অর্থ দিয়ে, তারপর আদম (আঃ) আর নবী ﷺ-এর কথা যোগ করেন 'বলা হয়' বলে। প্রতিটি জবাবের পেছনে নিজস্ব আয়াত আছে: প্রথম মানুষের জন্য ২:৩১, শেষ রাসূল ﷺ-এর জন্য ৪:১১৩, আর সবার জন্য ১৬:৭৮। এ লেখাও কোনো একটিকে বেছে নিচ্ছে না। তিনটিতেই ঘটনার ধারা এক। আগে এমন কেউ, যে জানে না। তারপর আল্লাহ শেখান। জানা মানুষের দেখা মেলে কেবল এরও পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Instrument Is Mentioned",
+          "bn": "কোনো মাধ্যমের নাম নেই"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an stops at what the verse leaves out. The verse before it named a particular means of teaching, the pen; this verse names none. The reason it gives is that the real teacher is Allah, whose ways of teaching are beyond counting, and that man is being taught from the very start of his life. It mentions the intellect, which it calls the greatest means of receiving knowledge, then the world around us with its signs of Allah's power, then revelation and inspiration, and then what a person knows by intuition, with no need of tongue or pen.",
+            "bn": "আয়াতটি কী বলেনি, মাআরিফুল কুরআন সেখানে থামে। আগের আয়াতে শেখানোর নির্দিষ্ট এক মাধ্যমের নাম ছিল, কলম। এ আয়াতে কোনোটির নাম নেই। কারণ হিসেবে সেখানে বলা হয়, আসল শিক্ষক আল্লাহ, তাঁর শেখানোর পথ গুনে শেষ করা যায় না, আর মানুষ শিখছে জীবনের একেবারে শুরু থেকে। এরপর আসে কয়েকটি পথের কথা। আছে বুদ্ধি, যাকে বলা হয়েছে জ্ঞান পাওয়ার সবচেয়ে বড় মাধ্যম। আছে চারপাশের জগৎ, যেখানে আল্লাহর কুদরতের নিদর্শন ছড়ানো। আছে ওহী ও ইলহাম। আর আছে সহজাত জ্ঞান, যার জন্য মুখও লাগে না, কলমও লাগে না।"
+          },
+          {
+            "en": "That silence is kind to many people. If 96:4 stood alone, someone who never learned to read might feel that the favour had passed them by. The next line does not mention the pen. The farmer who can tell from the soil when to sow, the midwife whose hands know what to do, the old man who has the Fatiha by ear and no letters at all: each was taught what they did not know. This step is ours and not Ma'arif's, but its list of means leaves ample room for it.",
+            "bn": "এই না-বলাটুকু অনেক মানুষের জন্য মমতার। শুধু ৯৬:৪ আয়াতটি থাকলে যিনি কোনোদিন পড়তে শেখেননি, তাঁর মনে হতে পারত অনুগ্রহটা তাঁকে পাশ কাটিয়ে গেল। কিন্তু পরের আয়াতে কলমের কথা নেই। যে কৃষক মাটি দেখেই বোঝেন কখন বীজ বুনতে হবে, যে দাইয়ের হাত জানে কী করতে হবে, যে বৃদ্ধ একটি অক্ষরও চেনেন না অথচ শুনে শুনে সূরা ফাতিহা মুখস্থ করেছেন: তাঁরা প্রত্যেকেই শিখেছেন যা জানতেন না। এ কথাটুকু আমাদের, মাআরিফের নয়। তবে সেখানে মাধ্যমের যে তালিকা আছে, তাতে এর জন্য যথেষ্ট জায়গা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Add What He Knew Not?",
+          "bn": "না জানার কথাটা কেন বলা"
+        },
+        "p": [
+          {
+            "en": "Only what is unknown can be taught, so the last three words of the verse seem to say nothing new. Ma'arif al-Qur'an raises the point itself and answers it, drawing on Mazhari. The words are there, probably, so that man will not suppose that the knowledge and skills Allah gave him came from his own effort. They make him recall a time when he knew nothing. Knowledge, it concludes, is not an excellence rooted in the person. It is the gift of the Creator and Master.",
+            "bn": "যা অজানা, কেবল সেটাই তো শেখানো যায়। তাহলে আয়াতের শেষ তিনটি শব্দে নতুন কিছু বলা হলো কি? মাআরিফুল কুরআন নিজেই প্রশ্নটা তোলে, আর মাযহারীর সূত্রে জবাব দেয়। সম্ভবত কথাটা বলা হয়েছে এজন্য যে, আল্লাহর দেওয়া জ্ঞান আর দক্ষতাকে মানুষ যেন নিজের চেষ্টার ফল মনে না করে। শব্দগুলো তাকে সেই সময়টা মনে করিয়ে দেয়, যখন সে কিছুই জানত না। শেষ কথা হলো, জ্ঞান মানুষের ভেতরে গেঁথে থাকা নিজস্ব কোনো গুণ নয়। এ হলো স্রষ্টা ও মালিকের দান।"
+          },
+          {
+            "en": "None of the commentaries read here ties a hadith to these words themselves, and the two unsourced sayings Ibn Kathir closes with are noted in the reflection on 96:4. A general narration, not attached to the verse, shows how far its point reaches. In al-Bukhari (122), Ubayy ibn Ka'b (RA) relates from the Prophet ﷺ that al-Khidr told Musa (AS) that each of them held knowledge Allah had taught him which the other did not know. The reflection on 18:68 gives the words, as another of al-Bukhari's routes (3401) has them. Even there, between two such servants, what each knew had been taught.",
+            "bn": "এখানে পড়া কোনো তাফসীরই ঠিক এই শব্দগুলোর সঙ্গে কোনো হাদীস জুড়ে দেয়নি। ইবন কাসীর শেষে সূত্র ছাড়া যে দুটি কথা আনেন, তার উল্লেখ আছে ৯৬:৪ আয়াতের আলোচনায়। সাধারণ এক বর্ণনা, যা এ আয়াতের সঙ্গে যুক্ত নয়, দেখায় কথাটা কত দূর পৌঁছায়। বুখারীতে (১২২) উবাই ইবন কা'ব (রাঃ) নবী ﷺ থেকে বর্ণনা করেন, খিযির মূসা (আঃ)-কে বলেছিলেন, তাঁদের দুজনের কাছেই আল্লাহর শেখানো এমন জ্ঞান আছে যা অন্যজন জানেন না। কথাগুলো আছে ১৮:৬৮ আয়াতের আলোচনায়, বুখারীর আরেকটি সূত্রে (৩৪০১) যেভাবে এসেছে। এমন দুই বান্দার মধ্যেও, যে যা জানতেন তা শেখানো হয়েছিল বলেই জানতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "More Than Thanks Can Cover",
+          "bn": "যে নিয়ামতের শোকর ফুরায় না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends with what the pen does for ordinary life. By it the sciences are preserved and rights are recorded, and what it writes goes to people as a messenger, standing in for speech. Then he turns to praise: to Allah belong praise and favour, for giving His servants blessings they can neither repay nor thank Him for enough. After these, he adds, Allah favoured them with sufficiency and ample provision. The surah itself turns next, at 96:6 and 96:7, to man overstepping when he thinks himself in need of nothing.",
+            "bn": "সা'দী শেষ করেন সাধারণ জীবনে কলম কী কাজে লাগে তা দিয়ে। কলমে জ্ঞান সংরক্ষিত থাকে, মানুষের হক লেখা থাকে। কলমের লেখা মানুষের কাছে দূত হয়ে যায়, মুখের কথার জায়গা নেয়। তারপর তিনি প্রশংসায় ফেরেন: সব প্রশংসা ও অনুগ্রহ আল্লাহর, যিনি বান্দাদের এমন সব নিয়ামত দিয়েছেন যার প্রতিদান দেওয়ার সাধ্য তাদের নেই, শোকর করে শেষ করার সাধ্যও নেই। তিনি আরও বলেন, এর পরে আল্লাহ তাদের দিয়েছেন সচ্ছলতা আর প্রশস্ত রিযিক। সূরাটিও এরপর, ৯৬:৬ ও ৯৬:৭ আয়াতে, সেই মানুষের কথায় যায় যে নিজেকে অভাবমুক্ত ভেবে সীমা ছাড়ায়।"
+          },
+          {
+            "en": "So the verse can be kept close at two moments. The first is when we are praised for what we know. Someone who remembers not knowing can accept a kind word and pass the credit upward. The second is when we teach. The slow pupil, the parent who cannot work the new telephone, the friend who has only begun to pray: each stands where we stood. Allah taught us from there. To explain a thing again, without a sigh, is a small way of thanking Him for having been taught.",
+            "bn": "দুটি মুহূর্তে আয়াতটি কাছে রাখা যায়। প্রথমটি, যখন জ্ঞানের জন্য কেউ আমাদের প্রশংসা করে। না জানার দিনগুলো যার মনে আছে, সে ভালো কথাটুকু হাসিমুখে নেয়, আর কৃতিত্বটা ফিরিয়ে দেয় আল্লাহর দিকে। দ্বিতীয়টি, যখন আমরা কাউকে শেখাই। যে ছাত্রের বুঝতে সময় লাগে, যে মা-বাবা নতুন ফোনটা চালাতে পারেন না, যে বন্ধু সবে নামায ধরেছে: প্রত্যেকে দাঁড়িয়ে আছে ঠিক সেখানে, যেখানে একদিন আমরা ছিলাম। আল্লাহ আমাদের সেখান থেকেই শিখিয়েছেন। বিরক্ত না হয়ে আরেকবার বুঝিয়ে বলা, শেখার সুযোগ পাওয়ার জন্য এ-ও তাঁর এক ছোট্ট শোকর।"
+          }
+        ]
+      }
+    ]
+  },
   "96:7": {
     "sections": [
       {

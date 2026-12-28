@@ -69223,6 +69223,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Thank Allah for every mouthful that goes down with ease, and let the warning of a food that never does turn you to Him while there is time.",
     "lessonBn": "যে লোকমা সহজে গলা দিয়ে নামে, তার জন্য আল্লাহর শোকর করুন। আর যে খাবার কখনো নামে না, তার সতর্কবাণী শুনে সময় থাকতেই তাঁর দিকে ফিরুন।"
+  },
+  "96:5": {
+    "reflectionEn": "There was a day when I could not name my own hand. Someone said the word, I said it back, and it became mine. Everything I know has a day like that behind it, a line between not knowing and knowing, and this verse places Allah at that line. It mentions no school, no book, no clever pupil. It says that He taught, and that man did not know. The second half is the part I like to forget. I remember the work I put in and call the result my own. But the mind that worked was given, and so were the voices that explained. What would change in the way I speak today if I remembered how recently I did not know?",
+    "reflectionBn": "এমন একদিন ছিল, যখন নিজের হাতটাকে কী বলে তা-ও আমি জানতাম না। কেউ একজন শব্দটা বলল, আমি শুনে শুনে বললাম, তারপর শব্দটা আমার হয়ে গেল। আমার জানা প্রতিটি জিনিসের পেছনে এমন একটা দিন আছে। না-জানা আর জানার মাঝখানে একটা রেখা, আর এ আয়াত সেই রেখায় আল্লাহর নাম বসিয়ে দেয়। এখানে কোনো মাদরাসার কথা নেই, বইয়ের কথা নেই, মেধাবী ছাত্রের কথাও নেই। আছে শুধু এটুকু: তিনি শেখালেন, আর মানুষ জানত না। শেষের কথাটাই আমি ভুলে থাকতে ভালোবাসি। নিজের খাটুনিটা মনে রাখি, আর ফলটাকে বলি আমার অর্জন। অথচ যে মাথা খাটল সেটাও দেওয়া, যারা বুঝিয়ে দিল তারাও দেওয়া। ক'দিন আগেও যে জানতাম না, সেটা মনে রাখলে আজ আমার কথা বলার ধরন কতটা বদলে যেত?",
+    "pointsEn": [
+      "Which thing that I now find easy did I once find impossible, and have I ever thanked Allah for the difference?",
+      "When I explain something to a person who does not understand it yet, does my voice remember that I was once in the same place?",
+      "What do I speak of as my own achievement that was, from the first step, something I was taught?",
+      "Whom do I look down on because they cannot read, and what has Allah taught them that I have never learned?",
+      "What do I still not know that I should be asking Him to teach me?"
+    ],
+    "pointsBn": [
+      "আজ যে কাজটা আমার কাছে সহজ, একসময় কোনটা অসম্ভব মনে হতো? এই বদলটুকুর জন্য কি কখনো আল্লাহর শোকর করেছি?",
+      "যে এখনো বোঝেনি তাকে বোঝানোর সময় আমার গলার স্বরে কি থাকে যে একদিন আমিও ঠিক ওখানেই ছিলাম?",
+      "কোন জিনিসটাকে আমি নিজের কৃতিত্ব বলে বেড়াই, যা আসলে প্রথম ধাপ থেকেই আমাকে শেখানো হয়েছে?",
+      "পড়তে পারে না বলে কাকে আমি ছোট করে দেখি? আর আল্লাহ তাকে এমন কী শিখিয়েছেন, যা আমি কোনোদিন শিখিনি?",
+      "কোন জিনিসটা আমি আজও জানি না, অথচ তাঁর কাছে শেখার জন্য চাওয়া উচিত ছিল?"
+    ],
+    "lessonEn": "Remember that you did not know until Allah taught you; let that keep you thankful for what you know and gentle with whoever is still learning.",
+    "lessonBn": "মনে রাখুন, আল্লাহ শেখানোর আগে আপনি জানতেন না। এ কথাটা আপনাকে নিজের জ্ঞানের জন্য শোকরগুজার রাখুক, আর যে এখনো শিখছে তার প্রতি কোমল রাখুক।"
   }
 };
 
