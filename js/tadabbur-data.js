@@ -69143,6 +69143,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask your Lord now to show you the fault you have stopped noticing, while the answer can still change you, and use the sight He gave you to see His signs.",
     "lessonBn": "যে দোষ আর আপনার চোখে পড়ে না, তা দেখিয়ে দিতে রবের কাছে এখনই চান, যখন জবাব পেয়ে বদলানোর সময় আছে। আর তাঁর দেওয়া দৃষ্টি দিয়ে তাঁর নিদর্শনগুলো দেখুন।"
+  },
+  "33:8": {
+    "reflectionEn": "The people in this verse already have their name: the truthful. Allah calls them that, and still He will ask them about their truth. I tend to treat honesty as something I either have or lack, a label nobody needs to check. Here it is something I will be asked about. Was the message passed on as it was given? Was the promise kept? Did my heart stand behind what my mouth said? If those He Himself calls truthful are questioned, I cannot rest on a good name. Yet the question is no trap. It comes from One who already knows, and honest effort that people missed is not lost with Him. So tonight, before I am asked, I can ask myself.",
+    "reflectionBn": "এ আয়াতের মানুষগুলো নাম আগেই পেয়ে গেছেন: সত্যবাদী। আল্লাহ নিজেই তাঁদের এ নামে ডাকছেন, তারপরও তাঁদের সত্যবাদিতা নিয়ে তিনি জিজ্ঞেস করবেন। সততাকে আমি প্রায়ই এমন এক তকমা ভাবি, যা একবার গায়ে লাগলে আর যাচাই করতে হয় না। অথচ এখানে তা এমন জিনিস, যার জবাব দিতে হবে। যে কথা পৌঁছাতে দেওয়া হয়েছিল, তা কি ঠিকঠাক পৌঁছেছে? কথা কি রেখেছি? মুখ যা বলেছে, অন্তর কি তার সঙ্গে ছিল? আল্লাহ যাঁদের সত্যবাদী বলেছেন, তাঁরাই যখন জিজ্ঞাসিত হবেন, তখন সুনামের ভরসায় আমি নিশ্চিন্ত থাকতে পারি না। তবে এ প্রশ্ন কোনো ফাঁদ নয়। যিনি জিজ্ঞেস করবেন, তিনি সব জানেন। মানুষের চোখ এড়িয়ে যাওয়া খাঁটি চেষ্টাও তাঁর কাছে হারায় না। তাই আমাকে জিজ্ঞেস করার আগে, আজ রাতেই আমি নিজেকে জিজ্ঞেস করতে পারি।",
+    "pointsEn": [
+      "What was I trusted to pass on, a message, a lesson or an apology, that is still sitting with me?",
+      "Which promise to Allah would I least like to be asked about today, and what would it take to keep it?",
+      "When did my words last sound more sincere than my heart was, and who believed them?",
+      "Where am I leaning on a good name instead of on what I actually do?",
+      "Which honest effort of mine has nobody noticed, and can I leave it with Allah without bitterness?"
+    ],
+    "pointsBn": [
+      "কোন কথা, কোন শিক্ষা বা কার কাছে ক্ষমা চাওয়া আমার পৌঁছে দেওয়ার ছিল, অথচ এখনো আমার কাছেই পড়ে আছে?",
+      "আল্লাহকে দেওয়া কোন কথাটি নিয়ে আজ জিজ্ঞাসিত হতে আমার সবচেয়ে বেশি ভয়? সেটা রাখতে আমাকে কী করতে হবে?",
+      "শেষ কবে আমার মুখের কথা অন্তরের চেয়ে বেশি আন্তরিক শুনিয়েছিল? কে তা বিশ্বাস করেছিল?",
+      "নিজের আমলের বদলে সুনামের উপর আমি কোথায় ভর দিয়ে আছি?",
+      "আমার কোন খাঁটি চেষ্টা কারও চোখে পড়েনি? মনে তিক্ততা না রেখে তা কি আল্লাহর কাছে ছেড়ে দিতে পারি?"
+    ],
+    "lessonEn": "Live so that your truth can bear being asked about: deliver what you were trusted with, keep your word to Allah, and let your heart stand behind your tongue.",
+    "lessonBn": "এমনভাবে বাঁচুন, যেন আপনার সত্যবাদিতা জিজ্ঞাসার মুখে টিকে যায়: আমানত পৌঁছে দিন, আল্লাহকে দেওয়া কথা রাখুন, আর মুখের কথার পেছনে অন্তরকেও রাখুন।"
   }
 };
 

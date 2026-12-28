@@ -783,6 +783,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Covenant Was For",
+          "bn": "অঙ্গীকার কেন নেওয়া হয়েছিল"
+        },
+        "p": [
+          {
+            "en": "Li-yas'ala s-sadiqina 'an sidqihim: that He may ask the truthful about their truth. The verse opens with li, so that, and leans on the verse before it. In 33:7 Allah took from the prophets their covenant; 33:8 says what the taking was for. At-Tabari joins the two in one sentence: We took their covenant from these prophets so that I may ask the messengers how their nations answered them. Al-Muyassar has the same link, and al-Baghawi restates it briefly: We took their covenant so that We may ask the truthful about their truth.",
+            "bn": "লিয়াসআলাস সাদিকীনা আন সিদকিহিম: যাতে তিনি সত্যবাদীদের জিজ্ঞেস করেন তাঁদের সত্যবাদিতা সম্পর্কে। আয়াতের শুরুতেই 'লি', মানে 'যাতে'। তাই আয়াতটি দাঁড়িয়ে আছে আগের আয়াতের উপর ভর দিয়ে। ৩৩:৭ আয়াতে আল্লাহ নবীদের কাছ থেকে অঙ্গীকার নিলেন, আর ৩৩:৮ জানায় কেন নিলেন। তাবারী দুটিকে একটি বাক্যে জুড়ে দেন: এই নবীদের কাছ থেকে আমি অঙ্গীকার নিয়েছি, যাতে রাসূলদের জিজ্ঞেস করি তাঁদের উম্মত তাঁদের কী জবাব দিয়েছিল। মুয়াসসারেও একই যোগসূত্র। বাগাভী ছোট করে বলেন: আমি তাঁদের অঙ্গীকার নিয়েছি সত্যবাদীদের তাঁদের সত্যবাদিতা সম্পর্কে জিজ্ঞেস করার জন্য।"
+          },
+          {
+            "en": "The verse is eight words in Arabic, in two halves. The first faces the truthful and speaks of a question; the second faces the disbelievers and speaks of a punishment. Who gave the covenant, and why it is called solemn, belongs to 33:7. What 33:8 adds is that the trust was given with its questioning already in view. The commentaries read here attach no occasion of revelation and no hadith to this verse itself, so this article rests on its words and on what the commentators say about them.",
+            "bn": "আরবিতে আয়াতটি আটটি শব্দের, আর তার দুটি অংশ। প্রথম অংশের মুখ সত্যবাদীদের দিকে, সেখানে আছে জিজ্ঞাসা। দ্বিতীয় অংশের মুখ কাফিরদের দিকে, সেখানে আছে শাস্তি। কারা অঙ্গীকার দিয়েছিলেন, আর কেন তাকে দৃঢ় বলা হলো, সে আলোচনা ৩৩:৭ আয়াতের। ৩৩:৮ যোগ করে এই কথা: আমানত দেওয়ার সময়ই তার জবাবদিহি সামনে রাখা ছিল। এখানে পড়া তাফসীরগুলো এ আয়াতের সঙ্গে আলাদা কোনো নাযিলের ঘটনা বা হাদিস জুড়ে দেয়নি। তাই এ লেখা দাঁড়িয়ে আছে আয়াতের শব্দ আর তা নিয়ে তাফসীরকারদের কথার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named Truthful Before Being Asked",
+          "bn": "প্রশ্নের আগেই নাম সত্যবাদী"
+        },
+        "p": [
+          {
+            "en": "Who are as-sadiqin, the truthful? At-Tabari records Mujahid's answer in three reports: those of the messengers who convey and deliver, or, in the third, the messengers who deliver and convey. Ibn Kathir words his answer differently: those who convey from the messengers. Al-Baghawi says the prophets are meant, asked about their conveying of the message. In the first three of the four meanings al-Qurtubi lists, it is again the prophets who are asked. On this reading their truth is a task carried out: what they were given to say to people, they said.",
+            "bn": "আস-সাদিকীন, সত্যবাদীরা, কারা? তাবারী তিনটি বর্ণনায় মুজাহিদের জবাব এনেছেন: রাসূলদের মধ্যে যাঁরা পৌঁছে দেন ও আদায় করেন। তৃতীয় বর্ণনায় কথাটি এভাবে এসেছে: সেই রাসূলগণ, যাঁরা আদায় করেন ও পৌঁছে দেন। ইবন কাসীরে মুজাহিদের কথাটি এসেছে অন্যভাবে: যাঁরা রাসূলদের পক্ষ থেকে পৌঁছে দেন। বাগাভী বলেন, উদ্দেশ্য নবীগণ, তাঁদের জিজ্ঞেস করা হবে রিসালাত পৌঁছানো সম্পর্কে। কুরতুবী যে চারটি অর্থ গুনেছেন, তার প্রথম তিনটিতেও জিজ্ঞাসিত হচ্ছেন নবীরাই। এ ব্যাখ্যায় তাঁদের সত্যবাদিতা মানে পালন করা দায়িত্ব: মানুষকে যা বলতে দেওয়া হয়েছিল, তাঁরা তা বলেছেন।"
+          },
+          {
+            "en": "As-Sa'di draws a wider circle. Allah will ask the prophets and their followers about this weighty covenant, he says: did they keep it, and were they true? Then he recites from 33:23, of the believers: men who were true to what they pledged to Allah. The verb there, sadaqu, comes from the same root as our verse's sadiqin and sidq. On his reading, a believer who was never sent with a message still stands inside this verse, with a pledge to answer for.",
+            "bn": "সা'দী বৃত্তটা আরও বড় করেন। তিনি বলেন, এই ভারী অঙ্গীকার নিয়ে আল্লাহ নবীদের জিজ্ঞেস করবেন, তাঁদের অনুসারীদেরও: তাঁরা কি তা রেখেছেন, তাঁরা কি সত্য ছিলেন? এরপর তিনি মুমিনদের নিয়ে ৩৩:২৩ থেকে পড়েন: এমন পুরুষ, যারা আল্লাহকে দেওয়া কথায় সত্য প্রমাণিত হয়েছে। সেখানকার ক্রিয়া সাদাকূ আর আমাদের আয়াতের সাদিকীন ও সিদক একই ধাতুর শব্দ। তাঁর ব্যাখ্যায় যে মুমিন কখনো রাসূল হয়ে আসেননি, তিনিও এ আয়াতের ভেতরে আছেন, নিজের অঙ্গীকারের জবাব নিয়ে।"
+          },
+          {
+            "en": "Notice the order of the words. The people here are called truthful before any question reaches them. Al-Baghawi says it outright: Allah asks them while knowing that they are truthful. So the asking casts no doubt on the messengers. The name comes first, from Him who will ask, and the question goes to people He has already described. That is a gentler scene than the word questioning may first bring to mind.",
+            "bn": "শব্দের ক্রমটা খেয়াল করুন। কোনো প্রশ্ন পৌঁছানোর আগেই এ মানুষদের সত্যবাদী বলা হয়ে গেছে। বাগাভী কথাটা সোজাসুজি বলেন: তাঁরা সত্যবাদী, এ কথা জেনেই আল্লাহ তাঁদের জিজ্ঞেস করবেন। কাজেই এ জিজ্ঞাসা রাসূলদের উপর কোনো সন্দেহের ছায়া ফেলে না। যিনি প্রশ্ন করবেন, নামটা আগে তিনিই দিয়েছেন। প্রশ্ন যাচ্ছে তাঁদের কাছে, যাঁদের পরিচয় তিনি আগেই জানিয়ে দিয়েছেন। জিজ্ঞাসাবাদ শুনলে প্রথমে যে ছবি মনে আসে, এ দৃশ্য তার চেয়ে অনেক কোমল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked About What, Exactly",
+          "bn": "ঠিক কী জিজ্ঞেস করা হবে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi counts four meanings here and names a source for three. From an-Naqqash: He asks the prophets about conveying the message to their people. From Ali ibn Isa: He asks the prophets what their people answered them. From Ibn Shajarah: He asks the prophets, peace be upon them, about keeping the covenant He took from them. The fourth he gives without a name. It turns from prophets to mouths and hearts, and the next section takes it up.",
+            "bn": "কুরতুবী এখানে চারটি অর্থ গোনেন, তার তিনটির সূত্রের নামও দেন। নাক্কাশ থেকে: তিনি নবীদের জিজ্ঞেস করবেন নিজ নিজ কওমের কাছে রিসালাত পৌঁছানো নিয়ে। আলী ইবন ঈসা থেকে: তিনি নবীদের জিজ্ঞেস করবেন, তাঁদের কওম কী জবাব দিয়েছিল। ইবন শাজারা থেকে: তিনি নবীদের (আঃ) জিজ্ঞেস করবেন, যে অঙ্গীকার তিনি নিয়েছিলেন তা রক্ষা করা নিয়ে। চতুর্থ অর্থটি তিনি কারও নাম ছাড়াই বলেন। সেটি নবীদের থেকে ঘুরে যায় মুখ আর অন্তরের দিকে, পরের অংশে সে কথা আসছে।"
+          },
+          {
+            "en": "The other commentaries fall along these lines. Al-Baghawi puts the conveying first. At-Tabari takes the reply: how the nations answered, and what their people did with the message brought to them from their Lord. Al-Muyassar takes the reply too. As-Sa'di's question, whether they kept the covenant, stands close to the third meaning. Al-Baghawi adds one more under the words it is said: He asks the truthful about their work for Allah, Mighty and Majestic.",
+            "bn": "অন্য তাফসীরগুলোও এসব রেখা ধরেই চলে। বাগাভী আগে রাখেন পৌঁছে দেওয়ার কথা। তাবারী নেন জবাবের দিকটা: উম্মতেরা কী জবাব দিয়েছিল, আর রবের কাছ থেকে আনা বার্তা নিয়ে তাদের কওম কী করেছিল। মুয়াসসারও জবাবের দিকটাই নেয়। সা'দীর প্রশ্ন, তাঁরা অঙ্গীকার রেখেছেন কি না, তৃতীয় অর্থের কাছাকাছি। 'বলা হয়েছে' কথার অধীনে বাগাভী আরও একটি অর্থ যোগ করেন: তিনি সত্যবাদীদের জিজ্ঞেস করবেন মহান আল্লাহর জন্য করা তাঁদের আমল সম্পর্কে।"
+          },
+          {
+            "en": "These are different questions. One looks at the delivery, one at the listener's reply, one at loyalty to the pledge, one at the work and whom it was for. Al-Qurtubi sets his four side by side without choosing, and this article does the same. In each of them truth is more than an opinion held inside. It has left something behind that can be asked about: a message delivered, an answer received, a promise kept, a deed done for Allah.",
+            "bn": "প্রশ্নগুলো আলাদা আলাদা। একটি দেখে পৌঁছে দেওয়া, একটি শ্রোতার জবাব, একটি অঙ্গীকারের প্রতি বিশ্বস্ততা, আর একটি দেখে আমল ও তা কার জন্য ছিল। কুরতুবী তাঁর চারটি অর্থ পাশাপাশি রেখেছেন, কোনোটি বেছে নেননি। এ লেখাও তা-ই করছে। প্রতিটিতেই সত্য মানে মনের ভেতরে ধরে রাখা মতের চেয়ে বেশি কিছু। সে এমন কিছু রেখে গেছে, যা নিয়ে জিজ্ঞেস করা যায়: পৌঁছানো বার্তা, পাওয়া জবাব, রাখা কথা, আল্লাহর জন্য করা কাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the Mouth to the Heart",
+          "bn": "মুখ থেকে অন্তর পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's fourth meaning turns the question inward: He asks the truthful mouths about the sincere hearts. Al-Baghawi, again under it is said, words it this way: He asks those who are truthful with their mouths about their truth in their hearts. Both wordings leave the tongue's truth standing. The question goes to what lay beneath it, and whether the heart held what the mouth was saying.",
+            "bn": "কুরতুবীর চতুর্থ অর্থে প্রশ্নটা ভেতরের দিকে ঘুরে যায়: তিনি সত্যবাদী মুখগুলোকে জিজ্ঞেস করবেন একনিষ্ঠ অন্তরগুলো সম্পর্কে। বাগাভী এটিও 'বলা হয়েছে' কথার অধীনে এনেছেন, তাঁর ভাষায়: যারা মুখে সত্যবাদী, তিনি তাদের জিজ্ঞেস করবেন তাদের অন্তরের সত্যতা নিয়ে। দুই বর্ণনাতেই মুখের সত্য নিজের জায়গায় ঠিক থাকে। প্রশ্ন যায় তার নিচে কী ছিল সেদিকে: মুখ যা বলছিল, অন্তরও কি তা ধারণ করছিল?"
+          },
+          {
+            "en": "The surah has already touched this distance. In 33:4 Allah says of certain claims, that is your saying by your mouths, and then, Allah says the truth. Those words had nothing behind them; the reflection on 33:4 follows them. Here, on the fourth reading, the words are true and the question still goes further in. A person may say every right sentence about faith or regret and be asked how deep it went. Setting the two verses together is our own observation, not a comment quoted from the commentaries.",
+            "bn": "এই দূরত্বের কথা সূরাটি আগেই ছুঁয়ে গেছে। ৩৩:৪ আয়াতে কিছু দাবি নিয়ে আল্লাহ বলেন, এগুলো তোমাদের মুখের কথা, তারপর বলেন, আল্লাহ সত্য বলেন। সেসব কথার পেছনে কিছুই ছিল না, ৩৩:৪ আয়াতের আলোচনায় তা এসেছে। আর এখানে, চতুর্থ অর্থে, মুখের কথা সত্য, তবু প্রশ্ন আরও ভেতরে যায়। ঈমান বা অনুতাপ নিয়ে কেউ সব ঠিক কথাই বলতে পারে, তারপরও তাকে জিজ্ঞেস করা হতে পারে কথাটা কত গভীরে নেমেছিল। দুই আয়াতকে পাশাপাশি রাখা আমাদের নিজেদের পর্যবেক্ষণ, তাফসীর থেকে তোলা মন্তব্য নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question That Silences Others",
+          "bn": "যে প্রশ্ন অন্যদের চুপ করিয়ে দেয়"
+        },
+        "p": [
+          {
+            "en": "If Allah knows they are truthful, why ask them? Al-Baghawi raises this and answers it: the wisdom in asking, though He knows, is a silencing rebuke of those they were sent to. Al-Qurtubi passes on a similar answer under the words it is said: the benefit of asking them is to rebuke the disbelievers. He compares 5:116, where Isa (AS) is asked, did you say to the people. The question is put to the truthful, and the rebuke in it falls on others.",
+            "bn": "তাঁরা সত্যবাদী, আল্লাহ যখন তা জানেনই, তবে জিজ্ঞেস করা কেন? বাগাভী প্রশ্নটা তুলে নিজেই জবাব দেন: জেনেও জিজ্ঞেস করার হিকমত হলো, যাদের কাছে তাঁদের পাঠানো হয়েছিল, তাদের এমন ভর্ৎসনা করা যাতে তারা নির্বাক হয়ে যায়। কুরতুবীও 'বলা হয়েছে' কথার অধীনে কাছাকাছি জবাব আনেন: তাঁদের জিজ্ঞেস করার ফায়দা কাফিরদের ভর্ৎসনা করা। তিনি ৫:১১৬ আয়াতের সঙ্গে মিলিয়ে দেখান, যেখানে ঈসা (আঃ)-কে জিজ্ঞেস করা হয়, তুমি কি মানুষকে বলেছিলে। প্রশ্ন করা হয় সত্যবাদীকে, আর তার ভেতরের ভর্ৎসনা গিয়ে পড়ে অন্যদের উপর।"
+          },
+          {
+            "en": "Al-Qurtubi also recites 7:6 here: We will surely ask those to whom a message was sent, and We will surely ask the messengers. So two parties are questioned. Other reflections carry this further: 7:7 on asking without needing to know, 5:109 on the reply the messengers give, and 5:116 on the question put to Isa (AS). What 33:8 adds to them is a name. In this verse the ones being asked are called neither messengers nor prophets, but the truthful.",
+            "bn": "কুরতুবী এখানে ৭:৬ আয়াতও পড়েন: যাদের কাছে রাসূল পাঠানো হয়েছিল তাদের আমি অবশ্যই জিজ্ঞেস করব, আর রাসূলদেরও অবশ্যই জিজ্ঞেস করব। তাহলে জিজ্ঞাসিত হবে দুই পক্ষই। অন্য কয়েকটি আলোচনায় এ কথা আরও এগিয়েছে: ৭:৭ আয়াতে জানা বিষয় জিজ্ঞেস করা নিয়ে, ৫:১০৯ আয়াতে রাসূলদের জবাব নিয়ে, আর ৫:১১৬ আয়াতে ঈসা (আঃ)-কে করা প্রশ্ন নিয়ে। ৩৩:৮ তার সঙ্গে যোগ করে নাম। এ আয়াতে যাঁদের জিজ্ঞেস করা হচ্ছে, তাঁদের রাসূল বা নবী বলে ডাকা হয়নি, ডাকা হয়েছে সত্যবাদী বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Even Prophets Are Asked",
+          "bn": "নবীরাও যদি জিজ্ঞাসিত হন"
+        },
+        "p": [
+          {
+            "en": "Beside the first of his four meanings al-Qurtubi sets a short remark. In this, he says, is an alert: if the prophets are asked, then what of those besides them? He leaves it there, and the sentence does its own work. The most faithful carriers of Allah's message will be asked about what they carried. No one below them can suppose that a good name, a long record or a respected place will excuse them from the question.",
+            "bn": "চারটি অর্থের প্রথমটির পাশে কুরতুবী ছোট্ট এক মন্তব্য রাখেন। তিনি বলেন, এতে সতর্ক হওয়ার কথা আছে: নবীরাই যখন জিজ্ঞাসিত হবেন, তখন বাকিদের কী অবস্থা? এর বেশি তিনি বলেন না, বাক্যটা নিজেই নিজের কাজ করে। আল্লাহর বার্তার সবচেয়ে বিশ্বস্ত বাহকদেরও জিজ্ঞেস করা হবে তাঁরা যা বহন করেছেন তা নিয়ে। তাঁদের নিচের কেউ ভাবতে পারে না যে সুনাম, বহু বছরের আমল বা সম্মানের আসন তাকে এ প্রশ্ন থেকে রেহাই দেবে।"
+          },
+          {
+            "en": "The remark needs to be kept in its right direction. It does not lower the prophets; it measures the rest of us. They are asked about a trust they delivered. We will be asked about smaller trusts with less certainty in our answer: a message we promised to pass on, a child we were meant to teach, money kept for someone else, knowledge we had and never shared. These examples are ours, not al-Qurtubi's, but his question leaves room for each reader to fill in their own.",
+            "bn": "মন্তব্যটা কোন দিকে যাচ্ছে, তা ঠিক রাখা দরকার। এতে নবীদের মর্যাদা কমে না, মাপা হয় আমাদের। তাঁদের জিজ্ঞেস করা হবে এমন আমানত নিয়ে, যা তাঁরা পৌঁছে দিয়েছেন। আমাদের জিজ্ঞেস করা হবে আরও ছোট আমানত নিয়ে, অথচ জবাবে আমাদের ভরসা কম: যে কথা পৌঁছে দেব বলেছিলাম, যে সন্তানকে শেখানোর কথা ছিল, অন্যের যে টাকা আমার কাছে রাখা, যে ইলম জেনেও কাউকে জানাইনি। উদাহরণগুলো আমাদের, কুরতুবীর নয়। তবে তাঁর প্রশ্নে এতটা জায়গা আছে যে প্রত্যেক পাঠক নিজের উদাহরণ বসিয়ে নিতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked, Rewarded, Benefited",
+          "bn": "জিজ্ঞাসা, প্রতিদান, উপকার"
+        },
+        "p": [
+          {
+            "en": "The truthful and their own truth, as-sadiqin and sidq, are named together in three verses of the Qur'an. In 5:119 it is the Day when their truth will benefit the truthful. In 33:24, later in this surah, it is so that Allah may reward the truthful for their truth. In ours it is so that He may ask them about it. The pair of words stays the same and the verb changes: asking, rewarding, benefiting. Who the truthful are is for each verse's own setting to say; the shared words do not make them one group.",
+            "bn": "সত্যবাদী আর তাঁদের নিজেদের সত্যবাদিতা, সাদিকীন আর সিদক, কুরআনের তিনটি আয়াতে একসঙ্গে এসেছে। ৫:১১৯ আয়াতে সেটা এমন দিন, যেদিন সত্যবাদীদের সত্যবাদিতা তাঁদের উপকারে আসবে। এই সূরারই পরের দিকে ৩৩:২৪ আয়াতে, যাতে আল্লাহ সত্যবাদীদের তাঁদের সত্যবাদিতার প্রতিদান দেন। আর আমাদের আয়াতে, যাতে তিনি সে সম্পর্কে তাঁদের জিজ্ঞেস করেন। শব্দজোড়া একই থাকে, বদলায় ক্রিয়া: জিজ্ঞেস করা, প্রতিদান দেওয়া, উপকারে আসা। সত্যবাদী কারা, তা বলে দেয় প্রতিটি আয়াতের নিজের প্রসঙ্গ। শব্দ এক বলেই সবখানে একই দল বোঝায় না।"
+          },
+          {
+            "en": "The two verses of this surah even begin alike: li-yas'ala, that He may ask, and li-yajziya, that He may reward. Between them comes the siege, and the men of 33:23 whom as-Sa'di recites under our verse. Read in order, the surah says that truth will be asked about, shows believers being true when it was hard, and then says that truth will be rewarded. The reflection on 33:23 tells of those men. This reading of the order is ours, not the commentators', and it does not settle whether the truthful of 33:8 are the prophets alone.",
+            "bn": "এ সূরার দুটি আয়াতের শুরুটাও একই রকম: লিয়াসআলা, যাতে তিনি জিজ্ঞেস করেন, আর লিয়াজযিয়া, যাতে তিনি প্রতিদান দেন। মাঝখানে আছে অবরোধের কাহিনি, আর ৩৩:২৩ আয়াতের সেই মানুষেরা, যাঁদের কথা সা'দী আমাদের আয়াতের নিচে পড়েন। পরপর পড়লে দেখা যায়, সূরাটি আগে বলে সত্যবাদিতা নিয়ে জিজ্ঞেস করা হবে। তারপর দেখায়, কঠিন সময়ে মুমিনেরা সত্য থেকেছেন। শেষে বলে, সত্যবাদিতার প্রতিদান মিলবে। ৩৩:২৩ আয়াতের আলোচনায় সেই মানুষদের কথা আছে। এই ক্রমের পাঠ আমাদের নিজেদের, তাফসীরকারদের নয়। ৩৩:৮ আয়াতের সত্যবাদীরা শুধু নবীগণ কি না, এতে তার মীমাংসা হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Has Been Made Ready",
+          "bn": "যা প্রস্তুত করে রাখা হয়েছে"
+        },
+        "p": [
+          {
+            "en": "The second half turns: wa-a'adda lil-kafirina 'adhaban alima, and He has prepared for the disbelievers a painful punishment. At-Tabari takes them as those of the nations who disbelieved in Allah, and Ibn Kathir as those from the messengers' nations. Al-Qurtubi says it is the punishment of Hell. Ibn Kathir then bears witness: the messengers conveyed their Lord's messages, advised the nations, and made plain to them the clear truth, in which there is no confusion and no doubt.",
+            "bn": "দ্বিতীয় অংশে কথা ঘুরে যায়: ওয়া আআদ্দা লিল কাফিরীনা আযাবান আলীমা, আর তিনি কাফিরদের জন্য প্রস্তুত রেখেছেন যন্ত্রণাদায়ক শাস্তি। তাবারীর মতে এরা উম্মতগুলোর সেইসব লোক, যারা আল্লাহকে অস্বীকার করেছে। ইবন কাসীরও বলেন, রাসূলদের উম্মতের কাফিরেরা। কুরতুবী বলেন, এটি জাহান্নামের শাস্তি। এরপর ইবন কাসীর সাক্ষ্য দেন: রাসূলগণ তাঁদের রবের বার্তা পৌঁছে দিয়েছেন, উম্মতদের কল্যাণ চেয়ে উপদেশ দিয়েছেন, আর তাদের সামনে স্পষ্ট সত্য খুলে ধরেছেন, যাতে কোনো অস্পষ্টতা নেই, কোনো সন্দেহও নেই।"
+          },
+          {
+            "en": "The verse names only this outcome. Al-Muyassar supplies the other: Allah repays the believers with Paradise. As-Sa'di too speaks of gardens of bliss for those who kept the covenant and were true. The surah itself holds both. The verb a'adda, He has prepared, comes in it six times in exactly this form: three times for punishment, in 33:8, 33:57 and 33:64, and three times for reward, in 33:29, 33:35 and 33:44. Truthful men and truthful women are among those for whom 33:35 says forgiveness and a great reward are prepared.",
+            "bn": "আয়াতে শুধু এই পরিণতির কথাই আছে। অন্যটি জানিয়ে দেয় মুয়াসসার: আল্লাহ মুমিনদের প্রতিদান দেবেন জান্নাত। সা'দীও নেয়ামতভরা জান্নাতের কথা বলেন তাদের জন্য, যারা অঙ্গীকার রেখেছে এবং সত্য থেকেছে। সূরাটি নিজেও দুই দিকই ধরে রাখে। আআদ্দা, তিনি প্রস্তুত রেখেছেন, ক্রিয়াটি ঠিক এই রূপে এ সূরায় ছয়টি জায়গায় এসেছে। তিনটি শাস্তির জন্য: ৩৩:৮, ৩৩:৫৭ ও ৩৩:৬৪। আর তিনটি প্রতিদানের জন্য: ৩৩:২৯, ৩৩:৩৫ ও ৩৩:৪৪। ৩৩:৩৫ আয়াতে যাদের জন্য ক্ষমা আর মহাপ্রতিদান প্রস্তুত, তাদের মধ্যে আছেন সত্যবাদী পুরুষ ও সত্যবাদী নারী।"
+          },
+          {
+            "en": "This should be said plainly. The verse describes those who disbelieved after messengers had brought them the truth, and it leaves their case with Allah, who asks and who judges. It licenses nothing against any living person or community: no insult, no harm, and no verdict from us on where anyone will end. A reader who turns its second half into a weapon has forgotten the first half, in which the reader too may be waiting to be asked.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বর্ণনা করছে তাদের কথা, যাদের কাছে রাসূলগণ সত্য নিয়ে আসার পরও যারা কুফরি করেছে। তাদের ফয়সালা আয়াতটি ছেড়ে দেয় আল্লাহর হাতে, যিনি জিজ্ঞেস করবেন, যিনি বিচার করবেন। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না: অপমান নয়, ক্ষতি নয়, কার শেষ কোথায় হবে সে রায়ও নয়। যে পাঠক দ্বিতীয় অংশকে অস্ত্র বানায়, সে প্রথম অংশ ভুলে গেছে। সেখানে সে নিজেও হয়তো জিজ্ঞাসার অপেক্ষায় দাঁড়িয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer Worth Carrying",
+          "bn": "সঙ্গে নেওয়ার মতো জবাব"
+        },
+        "p": [
+          {
+            "en": "What can a person do with a question that is certain to come? The readings above can be turned into a short list and asked tonight. Did I pass on what I was trusted to pass on? Did I keep what I pledged to Allah? Was the work for Him, or for the people watching? Did my heart stand behind my words? As-Sa'di reads the asking as reaching the prophets' followers too, so the list is fairly ours.",
+            "bn": "যে প্রশ্ন আসবেই, তা নিয়ে মানুষ কী করতে পারে? উপরের ব্যাখ্যাগুলো থেকে ছোট এক তালিকা বানিয়ে আজ রাতেই নিজেকে জিজ্ঞেস করা যায়। যা পৌঁছে দেওয়ার ভার আমার ছিল, তা কি পৌঁছে দিয়েছি? আল্লাহকে যে কথা দিয়েছি, তা কি রেখেছি? কাজটা কি তাঁর জন্য ছিল, নাকি যারা দেখছিল তাদের জন্য? মুখের কথার পেছনে কি অন্তর ছিল? সা'দীর ব্যাখ্যায় এই জিজ্ঞাসা নবীদের অনুসারীদের কাছেও পৌঁছায়। তাই তালিকাটা আমাদেরও।"
+          },
+          {
+            "en": "There is comfort in this as well as weight. The One who will ask already knows. A person whose honest effort was doubted, or was never noticed, has not lost it: 33:8 says truth is asked about, and 33:24 says it is rewarded. Nobody is asked here to be a messenger. What the verse leaves with us is smaller and daily: to keep what we say and what we are close together, so that the question, when it comes, finds them in one place.",
+            "bn": "এতে যেমন ভার আছে, তেমনি সান্ত্বনাও আছে। যিনি জিজ্ঞেস করবেন, তিনি আগে থেকেই জানেন। যার খাঁটি চেষ্টাকে মানুষ সন্দেহ করেছে, বা কেউ খেয়ালই করেনি, তার সে চেষ্টা হারিয়ে যায়নি। ৩৩:৮ বলে, সত্যবাদিতা নিয়ে জিজ্ঞেস করা হবে, আর ৩৩:২৪ বলে, তার প্রতিদান দেওয়া হবে। এখানে কাউকে রাসূল হতে বলা হচ্ছে না। আয়াতটি আমাদের হাতে যা রেখে যায় তা আরও ছোট, রোজকার কাজ: মুখে যা বলি আর ভেতরে যা আছি, দুটিকে কাছাকাছি রাখা। যাতে প্রশ্ন যখন আসবে, দুটিকে একই জায়গায় পায়।"
+          }
+        ]
+      }
+    ]
+  },
   "33:9": {
     "sections": [
       {
