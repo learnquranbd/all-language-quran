@@ -24355,6 +24355,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:265": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Marks of Lasting Giving",
+          "bn": "টিকে থাকা দানের দুই চিহ্ন"
+        },
+        "p": [
+          {
+            "en": "The verse opens on people, not on the garden: wa mathalu lladhina yunfiquna amwalahum, the likeness of those who spend their wealth. Allah had described charity that brings its givers no share of good, al-Qurtubi explains, and forbidden the believers anything like it; now He follows with those whose charity grows, because it was given as the law sets out. The seed of 2:261, the bare rock of 2:264 and the burned garden of 2:266 have reflections of their own. This verse names two things found in a gift that lasts.",
+            "bn": "আয়াতটি শুরু হয় মানুষ দিয়ে, বাগান দিয়ে নয়। ওয়া মাসালুল্লাযীনা ইউনফিকূনা আমওয়ালাহুম: যারা নিজেদের সম্পদ খরচ করে, তাদের দৃষ্টান্ত। আয়াতটি কেন এখানে, কুরতুবী তা বুঝিয়ে দেন। যাদের দানে তাদের কোনো কল্যাণ জোটে না, আল্লাহ আগে তাদের কথা বলেছেন, আর তার সঙ্গে মিল আছে এমন সবকিছু থেকে মুমিনদের নিষেধ করেছেন। এবার আসে তাদের কথা, যাদের দান বাড়ে, কারণ তা শরীয়তের পথ মেনে দেওয়া। ২:২৬১ আয়াতের বীজ, ২:২৬৪ আয়াতের ন্যাড়া পাথর আর ২:২৬৬ আয়াতের পোড়া বাগান নিয়ে আলাদা আলোচনা আছে। যে দান টিকে থাকে, তার ভেতরে কী থাকে? এ আয়াত দুটি জিনিসের নাম নেয়।"
+          },
+          {
+            "en": "The first is ibtigha'a mardat Allah, seeking the pleasure of Allah. As-Sa'di explains it as their aim: they intend by it their Lord's pleasure and the gain of being near Him. The same phrase describes the one who sells his own self in 2:207, and whoever urges charity, kindness or peace between people in 4:114. At-Tabari's list of such spending covers charity, mounts and support for fighters in need, and other acts of obedience to Allah. None of the commentaries read here gives an occasion for the verse.",
+            "bn": "প্রথমটি ইবতিগাআ মারদাতিল্লাহ, আল্লাহর সন্তুষ্টি খোঁজা। সা'দীর ব্যাখ্যায় এটাই তাদের উদ্দেশ্য: দান করে তারা চায় রবের সন্তুষ্টি আর তাঁর কাছাকাছি হওয়ার সৌভাগ্য। একই কথা এসেছে ২:২০৭ আয়াতে, যে নিজেকেই বিকিয়ে দেয় তার বেলায়। এসেছে ৪:১১৪ আয়াতেও, যে দান, ভালো কাজ বা মানুষের মধ্যে মীমাংসার তাগিদ দেয় তার বেলায়। এমন খরচের তালিকায় তাবারী রাখেন সদকা, আল্লাহর পথে বাহন জোগানো, অভাবী যোদ্ধাদের সাহায্য, আর আল্লাহর আনুগত্যের অন্য কাজ। এখানে পড়া কোনো তাফসীরেই আয়াতটির শানে নুযূল নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Soul That Steadies Its Owner",
+          "bn": "যে মন মানুষকে স্থির রাখে"
+        },
+        "p": [
+          {
+            "en": "The second needs more care: wa tathbitan min anfusihim, a making-firm from their own souls. At-Tabari takes it from the expression \"I made so-and-so firm in this matter\", meaning I made his resolve sound and strengthened his judgement in it. The souls of these givers, he says, were certain of Allah's promise and held it true, so they steadied their owners in spending, without reminders or hurt. That is why, he says, some explained the word as belief and certainty: ash-Sha'bi, Qatadah in one report, and Abu Salih. Ibn Kathir adds Ibn Zayd, and notes that this is at-Tabari's choice. Al-Qurtubi gives it from Ibn 'Abbas and as-Suddi too.",
+            "bn": "দ্বিতীয়টি বুঝতে একটু বেশি যত্ন লাগে। ওয়া তাসবীতাম মিন আনফুসিহিম: নিজেদের মন থেকে আসা দৃঢ়তা। তাবারী শব্দটি নেন আরবদের এই কথা থেকে, \"আমি অমুককে এ ব্যাপারে দৃঢ় করলাম\", অর্থাৎ তার সংকল্প ঠিক করে দিলাম, তার মত মজবুত করলাম। তিনি বলেন, এই দাতাদের মন আল্লাহর ওয়াদায় নিশ্চিত ছিল, তা সত্য বলে মানত। তাই মনই তাদের খরচের পথে স্থির রাখত, খোঁটাও থাকত না, কষ্ট দেওয়াও না। তাঁর মতে, এ কারণেই কেউ কেউ শব্দটির অর্থ করেছেন সত্য বলে মানা ও ইয়াকীন: শা'বী, একটি বর্ণনায় কাতাদা, আর আবু সালিহ। ইবন কাসীর এঁদের সঙ্গে ইবন যায়দের নাম যোগ করেন এবং জানান, তাবারী এ মতটিই বেছে নিয়েছেন। কুরতুবী একই অর্থ ইবন আব্বাস (রাঃ) ও সুদ্দী থেকেও আনেন।"
+          },
+          {
+            "en": "Ibn Kathir words it this way: they are sure that Allah will repay them for it with the fullest reward. He then brings a parallel in meaning, a hadith about fasting and not about this verse. Al-Bukhari records it (38) from Abu Hurayrah (RA): \"Whoever observes fasts during the month of Ramadan out of sincere faith, and hoping to attain Allah's rewards, then all his past sins will be forgiven.\" Ibn Kathir explains the two conditions: he believes that Allah laid the fast down, and he looks to Allah for its reward.",
+            "bn": "ইবন কাসীর কথাটি বলেন এভাবে: তারা নিশ্চিত যে আল্লাহ এর জন্য তাদের পুরোপুরি প্রতিদান দেবেন। এরপর অর্থের মিল দেখাতে তিনি একটি হাদীস আনেন, যা রোজা নিয়ে, এ আয়াত নিয়ে নয়। বুখারী (৩৮) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন: \"যে ব্যক্তি ঈমানের সঙ্গে ও সওয়াবের আশায় রমজানের রোজা রাখে, তার আগের সব গুনাহ মাফ করে দেওয়া হয়।\" শর্ত দুটি ইবন কাসীর বুঝিয়ে দেন। সে বিশ্বাস করে রোজার বিধান আল্লাহর দেওয়া, আর তার সওয়াব সে আল্লাহর কাছেই আশা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pausing Before the Gift",
+          "bn": "দেওয়ার আগে একটু থামা"
+        },
+        "p": [
+          {
+            "en": "Mujahid and al-Hasan heard something else in the word: they make sure where they place their charity. Al-Baghawi names 'Ata' beside Mujahid. Asked directly what this tathbit is, Mujahid gave that answer. Two explanations come from al-Hasan. One agrees with Mujahid, and the report adds that zakah is meant. The other describes a habit: when a man intended a charity he would pause; if it was for Allah he went ahead, and if some doubt was mixed into it he held back. Here the firmness is a check, on the place or on the motive.",
+            "bn": "মুজাহিদ ও হাসান শব্দটিতে অন্য কিছু শোনেন: দান কোথায় দিচ্ছে, তারা তা যাচাই করে নেয়। বাগাভী মুজাহিদের সঙ্গে আতার নামও নেন। মুজাহিদকে সরাসরি জিজ্ঞেস করা হয়েছিল, এই তাসবীত কী? তিনি এ জবাবই দেন। হাসান থেকে ব্যাখ্যা এসেছে দুটি। একটি মুজাহিদের মতোই, আর বর্ণনায় যোগ করা আছে যে উদ্দেশ্য যাকাত। অন্যটি এক অভ্যাসের কথা। কেউ দানের ইচ্ছা করলে আগে থামত। দানটা আল্লাহর জন্য হলে এগিয়ে যেত, আর তাতে কোনো সন্দেহ মিশে থাকলে হাত গুটিয়ে নিত। এ পাঠে দৃঢ়তা মানে যাচাই, হয় জায়গার, নয় নিয়তের।"
+          },
+          {
+            "en": "At-Tabari calls this far from the plain wording; for that sense, he argues, the verse would have said tathabbutan. He raises 73:8 against himself, where the noun also differs from its verb, and answers that there the verb comes first and shows what is left unsaid. Al-Baghawi explains the reading by that same verse. Qatadah, in another report, said ihtisaban, counting on the reward, and al-Qurtubi gives this too from Ibn 'Abbas. At-Tabari finds that far as well, unless it means their souls steadied them while counting on reward. Al-Qurtubi ranks the other explanations above that of Mujahid and al-Hasan. The views are set out here without choosing among them.",
+            "bn": "তাবারী বলেন, আয়াতের সরল শব্দ থেকে এ অর্থ দূরের। এ অর্থ হলে আয়াতে থাকত তাসাব্বুতান। ৭৩:৮ আয়াত দিয়ে আপত্তিটা তিনি নিজেই তোলেন, সেখানেও বিশেষ্যটি ক্রিয়ার সঙ্গে হুবহু মেলে না। জবাবে বলেন, সেখানে ক্রিয়াটি আগে এসে অনুক্ত কথাটি ধরিয়ে দেয়। বাগাভী আবার ওই আয়াত দিয়েই পাঠটি বোঝান। আরেক বর্ণনায় কাতাদা বলেন, ইহতিসাবান, অর্থাৎ সওয়াবের আশায়। কুরতুবী এ অর্থটিও ইবন আব্বাস (রাঃ) থেকে আনেন। তাবারীর কাছে এটিও দূরের, তবে মন সওয়াবের আশা রেখে মানুষকে স্থির রেখেছে, এমন অর্থ হলে ভিন্ন কথা। কুরতুবী মুজাহিদ ও হাসানের মতের চেয়ে বাকি ব্যাখ্যাগুলোকে বেশি সঠিক বলেন। মতগুলো এখানে শুধু তুলে ধরা হলো, কোনোটি বেছে নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Blights on a Gift",
+          "bn": "দানের দুই রোগ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the phrase through the state of the giver. The spending came from a soul that was open to it and generous with it, without wavering and without weakness in letting it go. Two blights, he says, can reach what a person spends. Either he wants people's praise and admiration by it, which is showing off, or he brings it out feebly, with a weak resolve and in hesitation. The people of this verse are safe from both. They spend for Allah's pleasure and no other aim, and with firmness.",
+            "bn": "সা'দী কথাটি পড়েন দাতার মনের অবস্থা দিয়ে। এ দান এসেছে এমন মন থেকে, যা দিতে পেরে খুশি, যার হাত খোলা। তাতে দোনামনা নেই, ছাড়তে গিয়ে দুর্বলতাও নেই। তিনি বলেন, খরচের গায়ে দুটি রোগ লাগতে পারে। হয় মানুষ তা দিয়ে লোকের প্রশংসা আর বাহবা চায়, সেটাই রিয়া। নয়তো সে দেয় দুর্বলভাবে, নড়বড়ে সংকল্পে, ইতস্তত করে। এ আয়াতের মানুষেরা দুটি থেকেই নিরাপদ। তারা খরচ করে আল্লাহর সন্তুষ্টির খোঁজে, অন্য কোনো উদ্দেশ্যে নয়। আর খরচ করে নিজের মনের দৃঢ়তা নিয়ে।"
+          },
+          {
+            "en": "Al-Baghawi's paraphrase runs close to this. They give the zakah with contented souls, certain of the reward, believing Allah's promise, and knowing that what they gave out is better for them than what they kept. He adds a view without naming its holder: certain that Allah will replace it for them. All of this is a mirror for the giver, not a test to run on others. The verse gives nobody leave to call another person's small or slow gift insincere. What lies in the soul it leaves to Allah, and it closes by saying that He sees.",
+            "bn": "বাগাভীর ব্যাখ্যাও এর কাছাকাছি। তারা যাকাত দেয় খুশি মনে, সওয়াবে নিশ্চিত হয়ে, আল্লাহর ওয়াদাকে সত্য জেনে। তারা জানে, যা দিয়ে দিল তা রেখে দেওয়া সম্পদের চেয়ে তাদের জন্য ভালো। কার মত তা না বলে তিনি আরেকটি কথা যোগ করেন: আল্লাহ এর বদলে আবার দেবেন, এ বিষয়ে তারা নিশ্চিত। এসব কথা দাতার নিজের জন্য আয়না, অন্যকে মাপার কাঠি নয়। কারও দান ছোট হলে বা দিতে দেরি হলে তাকে কপট বলার অনুমতি এ আয়াত কাউকে দেয় না। মনের খবর আয়াতটি আল্লাহর হাতেই ছেড়ে দেয়, আর শেষ করে এ কথা বলে যে তিনি দেখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Garden Stands High",
+          "bn": "বাগানটি উঁচুতে কেন"
+        },
+        "p": [
+          {
+            "en": "The garden is bi-rabwatin, on a rise. The name comes from raba, to swell and grow, at-Tabari says, because such ground has thickened and risen. He defines it as land that stands up clear of the flood. Mujahid calls it raised, level ground; Qatadah and ar-Rabi' call it a rise in the land. Al-Qurtubi says it is slightly raised and usually has thick soil. The word is recited in two ways with one meaning: rabwah, as 'Asim and Ibn 'Amir read it, and rubwah, as the others read it in al-Baghawi's account.",
+            "bn": "বাগানটি বি-রাবওয়াতিন, উঁচু জমিতে। তাবারী বলেন, নামটি এসেছে রাবা থেকে, যার অর্থ ফুলে ওঠা ও বেড়ে যাওয়া, কারণ এমন মাটি পুরু হয়ে উপরে উঠেছে। তাঁর সংজ্ঞায় এটি সেই জমি, যা ঢলের নাগালের উপরে জেগে থাকে। মুজাহিদের কথায় উঁচু ও সমতল জমি। কাতাদা ও রাবী'র কথায় জমির উঁচু অংশ। কুরতুবী বলেন, জায়গাটা অল্প উঁচু, আর সাধারণত সেখানে মাটি পুরু থাকে। শব্দটির পাঠ দুটি, অর্থ একই। আসিম ও ইবন আমির পড়েন রাবওয়াহ, আর বাগাভীর বিবরণে বাকিরা পড়েন রুবওয়াহ।"
+          },
+          {
+            "en": "What does the height give? At-Tabari answers that ground above the channels and valleys is firmer, and gardens on firm ground bear better and purer fruit. Al-Qurtubi says plants do better there, and that this is why a rise is mentioned; al-Baghawi says the same. As-Sa'di thinks of light and air: the place lies open to the sun at the start of the day, at its middle and at its end, and is not sunk away from wind and sun.",
+            "bn": "উঁচু হওয়ায় লাভ কী? তাবারীর জবাব, নালা আর উপত্যকার উপরের মাটি বেশি শক্ত, আর শক্ত মাটির বাগানে ফল হয় আরও ভালো, আরও উৎকৃষ্ট। কুরতুবী বলেন, সেখানে গাছপালা ভালো হয়, উঁচু জমির কথা বিশেষ করে বলার কারণও এটাই। বাগাভীও তা-ই বলেন। সা'দী ভাবেন আলো-হাওয়ার কথা। জায়গাটা দিনের শুরুতে, মাঝখানে ও শেষে রোদ পায়, নিচু জমির মতো রোদ-বাতাস থেকে আড়ালে পড়ে থাকে না।"
+          },
+          {
+            "en": "Does water run on such a rise? The reports differ, even over what Ibn 'Abbas said of it. Al-Qurtubi's own definition leaves room for both: in the known speech of the Arabs, a rabwah is whatever stands higher than the ground around it, whether water runs in it or not. The Qur'an uses the word in 23:50 too, for a height with a settled place and flowing water. Here the verse names only the water that falls from above, a downpour or something lighter.",
+            "bn": "এমন উঁচু জমিতে কি পানি বয়? এ নিয়ে বর্ণনাগুলো একরকম নয়, এমনকি ইবন আব্বাস (রাঃ) কী বলেছেন তা নিয়েও। কুরতুবীর নিজের সংজ্ঞায় দুটিরই জায়গা আছে। আরবদের চেনা ভাষায় আশপাশের জমির চেয়ে যা উঁচু তা-ই রাবওয়াহ, সেখানে পানি বয়ে যাক বা না যাক। শব্দটি ২৩:৫০ আয়াতেও এসেছে, এমন এক উঁচু জমির জন্য যেখানে থাকার জায়গা আছে, বহমান পানিও আছে। এ আয়াত শুধু উপর থেকে ঝরা পানির কথা বলে, মুষলধারা কিংবা তার চেয়ে হালকা কিছু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fruit Twice Over",
+          "bn": "দ্বিগুণ ফলের হিসাব"
+        },
+        "p": [
+          {
+            "en": "When the downpour strikes, fa-atat ukulaha di'fayn: the garden gives its fruit twofold. Ukul is the fruit that is eaten, says al-Qurtubi, and he compares the good tree of 14:25, which gives its ukul at every season. But twice what? The answers differ. At-Tabari: the garden doubled its fruit when the downpour reached it. Ma'arif al-Qur'an: double its usual yield. Ibn Kathir: double when set against other gardens. Al-Qurtubi: twice the fruit of other lands.",
+            "bn": "মুষলধারা নামলে ফাআতাত উকুলাহা দি'ফাইন: বাগানটি দ্বিগুণ ফল দেয়। কুরতুবী বলেন, উকুল হলো সেই ফল যা খাওয়া হয়। তুলনায় তিনি আনেন ১৪:২৫ আয়াতের ভালো গাছটিকে, যা সব মৌসুমে তার উকুল দেয়। কিন্তু কিসের দ্বিগুণ? জবাব একরকম নয়। তাবারী বলেন, মুষলধারা পেয়ে বাগানটি তার ফল দ্বিগুণ করল। মাআরিফুল কুরআন বলে, তার স্বাভাবিক ফলনের দ্বিগুণ। ইবন কাসীর বলেন, অন্য বাগানের তুলনায় দ্বিগুণ। কুরতুবী বলেন, অন্য জমির ফলের দ্বিগুণ।"
+          },
+          {
+            "en": "Others counted in harvests. 'Ikrimah said it bore twice in the year; 'Ata' said it bore in one year what others bear in two. Al-Qurtubi also reports the view of two crops a year, and says more scholars hold the other. As-Suddi carries the picture to the giver: as the fruit of that garden was doubled, so is the fruit of this spender. Al-Qurtubi sets beside it a hadith in Muslim from Abu Hurayrah (RA), of a single date from clean earnings that Allah rears as a person rears a foal, until it is like a mountain. One wording of it is quoted in the reflection on 30:39.",
+            "bn": "কেউ কেউ হিসাব করেছেন ফসল দিয়ে। ইকরিমা বলেন, বাগানটি বছরে দুবার ফল দিল। আতা বলেন, অন্য বাগান দুই বছরে যা দেয়, এটি এক বছরেই তা দিল। বছরে দুই ফসলের মতটি কুরতুবীও আনেন, তবে বলেন, অন্য মতটির পক্ষেই বেশি আলেম। সুদ্দী ছবিটিকে দাতার কাছে নিয়ে আসেন: ওই বাগানের ফল যেমন দ্বিগুণ হলো, এই দাতার ফলও তেমনি দ্বিগুণ হয়। কুরতুবী এর পাশে রাখেন মুসলিমের একটি হাদীস, আবু হুরায়রা (রাঃ) থেকে। হালাল উপার্জনের একটি খেজুরকে আল্লাহ লালন করেন, যেমন মানুষ তার ঘোড়ার বাচ্চাকে লালন করে, শেষে তা পাহাড়ের মতো হয়ে যায়। হাদীসটির একটি পাঠ উদ্ধৃত আছে ৩০:৩৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Downpour, Drizzle or Dew",
+          "bn": "মুষলধারা, ঝিরিঝিরি, নাকি শিশির"
+        },
+        "p": [
+          {
+            "en": "Then the other case: fa-in lam yusibha wabilun fa-tall, and if no downpour strikes it, a tall. Al-Mubarrad supplies the unspoken words: a tall is enough for it. As-Suddi says it is dew, and so does one report from Ibn 'Abbas in at-Tabari. Ad-Dahhak says a light spray of rain; Qatadah and ar-Rabi' say a light shower. At-Tabari's own gloss holds both, dew and gentle rain. Al-Qurtubi gives thin, weak rain from Ibn 'Abbas and others and calls it the well-known usage; dew he gives from Mujahid, and quotes Ibn 'Atiyyah that this is a loose use of the word.",
+            "bn": "এরপর অন্য অবস্থাটি। ফাইল লাম ইউসিবহা ওয়াবিলুন ফাতাল্ল: মুষলধারা না নামলে তাল্ল। না-বলা কথাটুকু মুবাররাদ জুড়ে দেন: তাল্লই তার জন্য যথেষ্ট। তাল্ল কী? সুদ্দী বলেন শিশির, তাবারীতে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনাও তা-ই বলে। দাহহাক বলেন হালকা ছিটেফোঁটা বৃষ্টি, কাতাদা ও রাবী' বলেন হালকা এক পশলা। তাবারীর নিজের ব্যাখ্যায় দুটিই আছে, শিশির ও মৃদু বৃষ্টি। কুরতুবী ইবন আব্বাস (রাঃ) ও অন্যদের থেকে আনেন মিহি, দুর্বল বৃষ্টির অর্থ, আর বলেন ভাষায় এটাই সুপরিচিত। শিশিরের অর্থ আনেন মুজাহিদ থেকে, সঙ্গে ইবন আতিয়্যার মন্তব্য: এটি শব্দটির ঢিলেঢালা ব্যবহার।"
+          },
+          {
+            "en": "Can so little replace a downpour? Al-Qurtubi says it does: the tall stands in for the heavy rain in bringing out the double fruit, because the land is generous and good. Al-Baghawi's reason is time, for a drizzle that keeps on does the work of a hard rain. Al-Mawardi, whom al-Qurtubi quotes, is more sparing: a crop raised on drizzle is weaker and yields less, though even so it holds together. Al-Muyassar says plainly that the light rain is enough for the doubled fruit.",
+            "bn": "এত অল্প কি মুষলধারার জায়গা নিতে পারে? কুরতুবী বলেন, পারে। দ্বিগুণ ফল ফলানোর কাজে তাল্লই ভারী বৃষ্টির জায়গা নেয়, কারণ জমিটা উর্বর ও ভালো। বাগাভীর যুক্তি সময়ের। ঝিরিঝিরি বৃষ্টি চলতেই থাকলে তা জোর বৃষ্টির কাজ করে দেয়। কুরতুবীর উদ্ধৃতিতে মাওয়ার্দী একটু হিসেবি: তাল্লের ফসল বৃষ্টির ফসলের চেয়ে দুর্বল, ফলনও কম, তবে অল্প হলেও তা টিকে থাকে। মুয়াসসার সোজাসুজি বলে, দ্বিগুণ ফলের জন্য হালকা বৃষ্টিই যথেষ্ট।"
+          },
+          {
+            "en": "What do the two rains stand for? At-Tabari reads amounts: whether the spending was little or much, it is not lost, just as this garden's good does not fail whether its rain was little or much. Al-Baghawi and al-Muyassar read it so too. As-Sa'di sees people, those who spend a great deal and those who spend a little, each according to his situation. Qatadah speaks of the believer's deeds as a whole, whose good never fails, and Ibn Kathir says such work never goes barren. Ma'arif al-Qur'an draws out the comfort: even a little, spent with a sincere intention, is enough.",
+            "bn": "দুই বৃষ্টি তাহলে কিসের ছবি? তাবারী দেখেন পরিমাণ। দান অল্প হোক বা বেশি, তা বৃথা যায় না, যেমন বৃষ্টি অল্প হোক বা বেশি, এ বাগানের ফলন মার খায় না। বাগাভী ও মুয়াসসারও এভাবেই পড়ে। সা'দী দেখেন মানুষ: কেউ অনেক খরচ করে, কেউ অল্প, যার যেমন অবস্থা। কাতাদা বলেন মুমিনের গোটা আমলের কথা, যার কল্যাণ কখনো ফুরিয়ে যায় না। ইবন কাসীরও বলেন, এমন আমল কখনো নিষ্ফলা হয় না। মাআরিফুল কুরআন সান্ত্বনাটুকু খুলে বলে: খাঁটি নিয়তে খরচ করলে সামান্যও যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen by the One Who Repays",
+          "bn": "যিনি দেখেন, তিনিই প্রতিদান দেন"
+        },
+        "p": [
+          {
+            "en": "The verse ends by turning to its listeners: wallahu bima ta'maluna basir, and Allah sees what you do. At-Tabari applies it to the spending itself. Allah knows who among you gives with reminders and hurt and who gives seeking His pleasure, and keeps count until He repays you all. He hears a warning in these words; al-Qurtubi hears a promise and a threat together. As-Sa'di says He knows the deed of everyone who works and the source that deed came from.",
+            "bn": "আয়াতটি শেষ হয় শ্রোতাদের দিকে ফিরে। ওয়াল্লাহু বিমা তা'মালূনা বাসীর: তোমরা যা করো আল্লাহ তা দেখেন। তাবারী কথাটি লাগান দানের বেলাতেই। তোমাদের কে খোঁটা আর কষ্ট দিয়ে দান করে, কে তাঁর সন্তুষ্টি খুঁজে দান করে, আল্লাহ জানেন। তিনি হিসাব রাখেন, শেষে তোমাদের সবাইকে প্রতিদান দেন। তাবারী এ কথায় শোনেন সতর্কবাণী। কুরতুবী শোনেন ওয়াদা ও হুঁশিয়ারি দুটোই। সা'দী বলেন, তিনি প্রত্যেকের আমল জানেন, আর জানেন সে আমল কোথা থেকে এল।"
+          },
+          {
+            "en": "As-Sa'di then puts a question to us. If a garden like this could be found in this world, people would hurry to it, crowd around it and even fight over it, though this world ends and is full of trouble. The reward Allah describes lasts, and yet souls sleep through it. Is that indifference to the Hereafter, or weak faith in Allah's promise? So choose a gift that fits your means, heavy rain or light. Ask whom it is for. Then give it with a steady heart.",
+            "bn": "এরপর সা'দী আমাদের সামনে একটি প্রশ্ন রাখেন। এমন একটি বাগান এই দুনিয়ায় পাওয়া গেলে মানুষ ছুটে যেত, ভিড় করত, এমনকি তা নিয়ে লড়াইও বাধাত। অথচ এ দুনিয়া ফুরিয়ে যায়, আর তা কষ্টে ভরা। আল্লাহ যে প্রতিদানের কথা বলেন তা থেকে যায়, তবু মন ঘুমিয়ে থাকে। এ কি আখিরাতের প্রতি অনাগ্রহ, নাকি আল্লাহর ওয়াদায় ঈমানের দুর্বলতা? তাই সামর্থ্যে যা কুলায় তেমন একটি দান বেছে নিন, ভারী বৃষ্টি হোক বা হালকা। নিজেকে জিজ্ঞেস করুন, এটা কার জন্য। তারপর স্থির মনে দিয়ে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "2:266": {
     "sections": [
       {

@@ -70283,6 +70283,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Temptation can only call; the answer is yours. Ask every tempting promise for its proof, seek refuge with Allah, and own your wrongs while you can still turn back.",
     "lessonBn": "কুমন্ত্রণা শুধু ডাকতে পারে, সাড়া দেওয়াটা আপনার হাতে। লোভ দেখানো প্রতিটি ওয়াদার কাছে প্রমাণ চান, আল্লাহর আশ্রয় নিন, আর ফেরার সময় থাকতেই নিজের ভুল স্বীকার করুন।"
+  },
+  "2:265": {
+    "reflectionEn": "Two people stand before the same charity box. One glances at the faces around him before his hand goes in. The other's hand slows, then closes again, because he is not sure he can spare it. This verse describes a third. He gives because he wants Allah to be pleased, and something inside him has already settled, so the hand does not shake. His giving is like a garden on high ground: heavy rain doubles its fruit, and when only a little falls, that little is enough. I often worry that what I have is too small to matter. The verse does not demand a downpour from me. It makes me ask what ground my gift is standing on.",
+    "reflectionBn": "একই দানবাক্সের সামনে দুজন মানুষ। একজন হাত বাড়ানোর আগে চারপাশের মুখগুলো একবার দেখে নেয়। অন্যজনের হাত মাঝপথে ধীর হয়ে আসে, তারপর মুঠো আবার বন্ধ হয়ে যায়, কারণ দিলে নিজের চলবে কি না সে নিশ্চিত নয়। এ আয়াত তৃতীয় একজনের কথা বলে। সে দেয় আল্লাহ খুশি হবেন বলে। তার ভেতরে সিদ্ধান্তটা আগেই থিতু হয়ে গেছে, তাই হাত কাঁপে না। তার দান উঁচু জমির এক বাগানের মতো। ভারী বৃষ্টিতে ফল দ্বিগুণ হয়, আর সামান্য ঝরলে সেই সামান্যই যথেষ্ট। আমি প্রায়ই ভাবি, আমার যা আছে তা এত অল্প যে তাতে কী আসে যায়। আয়াতটি আমার কাছে মুষলধারা দাবি করে না। আমাকে শুধু ভাবায়, আমার দান কোন জমিতে দাঁড়িয়ে আছে।",
+    "pointsEn": [
+      "When I last gave, whose approval was I hoping for before anyone else's?",
+      "What makes my hand hesitate: a real need at home, or doubt that Allah will keep His promise?",
+      "Do I wait to give until I have a large amount, and what small gift have I put off because of that?",
+      "Before my next gift, can I pause long enough to be honest with myself about why I am giving it?",
+      "Which small, regular act of giving could I keep up even in a lean month?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন দান করেছি, সবার আগে কার খুশির আশা করছিলাম?",
+      "আমার হাত থমকে যায় কেন? ঘরে সত্যিই অভাব আছে, নাকি আল্লাহ তাঁর কথা রাখবেন কি না তা নিয়ে মনে সন্দেহ?",
+      "বড় অঙ্ক হাতে আসার অপেক্ষায় কি আমি দান পিছিয়ে দিই? সে অপেক্ষায় কোন ছোট দানটা আটকে আছে?",
+      "পরের দানটির আগে কি একটু থেমে নিজেকে সৎভাবে জিজ্ঞেস করতে পারি, কেন দিচ্ছি?",
+      "টানাটানির মাসেও চালিয়ে যেতে পারি, এমন ছোট নিয়মিত দান কোনটি?"
+    ],
+    "lessonEn": "Give for Allah's pleasure with a settled heart, whether you have much or little, because a gift that stands on that ground does not fail.",
+    "lessonBn": "সামর্থ্য বেশি হোক বা কম, থিতু মন নিয়ে আল্লাহর সন্তুষ্টির জন্য দান করুন। সে জমিতে দাঁড়ানো দান বিফলে যায় না।"
   }
 };
 
