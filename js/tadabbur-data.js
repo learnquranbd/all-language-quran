@@ -69763,6 +69763,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hand over the good that others are waiting for, keep your tongue and your hand within their limits, and take your doubts to where they can be answered, while there is still time.",
     "lessonBn": "অন্যেরা আপনার কাছে যে কল্যাণের অপেক্ষায় আছে তা পৌঁছে দিন, মুখ ও হাতকে সীমার ভেতরে রাখুন, আর মনের সন্দেহ নিয়ে যান এমন কারও কাছে যিনি উত্তর দিতে পারেন; সময় এখনো আছে।"
+  },
+  "16:105": {
+    "reflectionEn": "They had called him a forger. The answer looks at who does such a thing. A lie told in God's name weighs on a person who expects to answer for it; to someone who expects nothing, it can seem to cost nothing. The one they accused lived by those signs. They were the ones who had pushed the signs away. Then the verse moves from what they did to what they had become: they are the liars. A repeated act works like that. One day it stops being something I did and becomes something I am. I would rather be known by the other name. So before I speak, and before I accuse, let me ask: what am I hoping for, and whom do I fear?",
+    "reflectionBn": "তারা তাঁকে বলেছিল মিথ্যা রচনাকারী। জবাবে আয়াতটি তাকায় এমন কাজ কে করে, তার দিকে। আল্লাহর নামে মিথ্যা বলা সেই মানুষের কাছেই ভারী, যে জানে একদিন এর হিসাব দিতে হবে। যে কোনো হিসাবের আশা করে না, তার মনে হতে পারে এতে কিছুই যায় আসে না। যাঁকে তারা দোষ দিল, তিনি আল্লাহর নিদর্শন আঁকড়ে বাঁচতেন। আর সেই নিদর্শন ঠেলে সরিয়ে দিয়েছিল তারাই। এরপর আয়াতটি তাদের কাজ থেকে চলে যায় তাদের পরিচয়ে: তারাই মিথ্যাবাদী। বারবার করা কাজ এমনই। একদিন তা আর আমার করা কোনো কাজ থাকে না, হয়ে যায় আমার নাম। আমি তো চাই লোকে আমাকে অন্য নামটায় চিনুক। তাই মুখ খোলার আগে, কাউকে দোষ দেওয়ার আগে নিজেকে জিজ্ঞেস করি: আমি কীসের আশা করছি, আর ভয় করছি কাকে?",
+    "pointsEn": [
+      "Is there a small untruth I have told so often that it is close to becoming a habit?",
+      "When no one could ever check my words, what keeps them honest?",
+      "Have I ever said \"God wants this\" or \"this is what Islam says\" without knowing that it was true?",
+      "Have I accused someone of a fault that I have not yet faced in myself?",
+      "If the people who have known me longest were asked about my honesty, what would they say?"
+    ],
+    "pointsBn": [
+      "এমন কোনো ছোট মিথ্যা কি আছে, যা এতবার বলেছি যে এখন অভ্যাস হতে বসেছে?",
+      "আমার কথা যাচাই করার কেউ যখন থাকে না, তখন কী আমাকে সত্যের উপর ধরে রাখে?",
+      "ঠিকমতো না জেনেই কি কখনো বলে ফেলেছি, \"আল্লাহ এটাই চান\" বা \"ইসলাম এ কথাই বলে\"?",
+      "যে দোষ নিজের ভেতরে এখনো স্বীকার করিনি, সেই দোষ কি অন্যের ঘাড়ে চাপিয়েছি?",
+      "যারা আমাকে সবচেয়ে বেশি দিন ধরে চেনে, আমার সততা নিয়ে তাদের জিজ্ঞেস করলে তারা কী বলবে?"
+    ],
+    "lessonEn": "Speak as someone who hopes for a reward for the truth and fears the cost of a lie, most of all when you speak about Allah.",
+    "lessonBn": "কথা বলুন এমন মানুষের মতো, যে সত্যের পুরস্কার আশা করে আর মিথ্যার পরিণামকে ভয় করে। সবচেয়ে বেশি সতর্ক থাকুন আল্লাহর ব্যাপারে কিছু বলার সময়।"
   }
 };
 

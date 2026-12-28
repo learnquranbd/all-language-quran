@@ -9735,6 +9735,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:105": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Answer Built Like the Charge",
+          "bn": "অভিযোগের ছাঁচেই জবাব"
+        },
+        "p": [
+          {
+            "en": "In 16:101 the deniers tell the Prophet ﷺ: innama anta muftar, you are only a forger. This verse opens innama yaftari l-kadhib, they only forge lies who do not believe in the signs of Allah. The opening word is theirs, and so is the verb behind their insult. Al-Qurtubi states the link plainly: this is the answer to their describing the Prophet ﷺ with forgery. Al-Baghawi finishes the sentence for the listener: not Muhammad ﷺ.",
+            "bn": "১৬:১০১ আয়াতে অস্বীকারকারীরা নবী ﷺ-কে বলেছিল: ইন্নামা আনতা মুফতার, তুমি তো কেবল মিথ্যা রচনাকারী। এ আয়াতের শুরু: ইন্নামা ইয়াফতারিল কাযিব, মিথ্যা তো কেবল তারাই রচনা করে যারা আল্লাহর নিদর্শনে ঈমান রাখে না। শুরুর শব্দটি তাদেরই, আর যে ক্রিয়া থেকে তারা গালিটা বানিয়েছিল সেটিও এখানে ফিরে এসেছে। কুরতুবী এক কথায় বলেন, তারা নবী ﷺ-কে মিথ্যা রচনার দোষ দিয়েছিল, এটি তারই জবাব। বাগাভী শ্রোতার জন্য বাক্যটি পুরো করে দেন: মুহাম্মাদ ﷺ নন।"
+          },
+          {
+            "en": "At-Tabari comments on this verse inside his entry on 16:104, and he hears two acts in the reply. Allah tells the idolaters who said \"you are only a forger\" that they themselves are the people of forgery and lying, and He clears His Prophet ﷺ of it, and his companions too. The charge had been thrown at one man; the clearing covers those who believed him as well. The verses between had answered from other sides: 16:102 said who brought the Qur'an down, and 16:103 pointed to its clear Arabic. This one turns to the accusers.",
+            "bn": "তাবারী এ আয়াতের ব্যাখ্যা দিয়েছেন ১৬:১০৪ আয়াতের আলোচনার ভেতরেই। এ জবাবে তিনি দুটি কাজ দেখেন। যে মুশরিকরা বলেছিল \"তুমি তো কেবল মিথ্যা রচনাকারী\", আল্লাহ জানিয়ে দেন যে মিথ্যা রচনার লোক তারা নিজেরাই। সেই সঙ্গে তিনি তাঁর নবী ﷺ-কে এ দোষ থেকে মুক্ত ঘোষণা করেন, তাঁর সাহাবীদেরও। অভিযোগ ছোড়া হয়েছিল একজনের দিকে, অথচ নির্দোষ ঘোষণায় জায়গা পেলেন তাঁকে যাঁরা বিশ্বাস করেছিলেন তাঁরাও। মাঝের আয়াতগুলো জবাব দিয়েছিল অন্য দিক থেকে। ১৬:১০২ জানিয়েছে কুরআন কে নিয়ে এসেছেন, ১৬:১০৩ দেখিয়েছে এর স্পষ্ট আরবি। এ আয়াত মুখ ফেরায় অভিযোগকারীদের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Lie Is Meant",
+          "bn": "কোন মিথ্যার কথা"
+        },
+        "p": [
+          {
+            "en": "Kadhib, a lie, stands in the verse without saying what the lie is about. Ibn Kathir supplies the object: they forge lies against Allah and against His Messenger. The Muyassar ties the closing words to one statement, calling them liars in that saying of theirs. On these readings the verse is speaking of a particular offence, false speech about God and about the one He sent.",
+            "bn": "আয়াতে কাযিব, মিথ্যা শব্দটি এসেছে, কিন্তু মিথ্যাটা কী নিয়ে তা বলা হয়নি। ইবন কাসীর সেটা জুড়ে দেন: তারা মিথ্যা রচনা করে আল্লাহর নামে আর তাঁর রাসূলের নামে। মুয়াসসার শেষের কথাটিকে বাঁধে একটি নির্দিষ্ট উক্তির সঙ্গে: তারা তাদের ওই কথায় মিথ্যাবাদী। এভাবে পড়লে আয়াতটি বিশেষ এক অপরাধের কথা বলছে, আল্লাহ আর তাঁর পাঠানো রাসূলকে নিয়ে মিথ্যা বলা।"
+          },
+          {
+            "en": "The commentators also choose telling words for the act. At-Tabari says such people make up lies and yataqawwalu l-batil, put about false sayings. As-Sa'di uses the same verb for what the Prophet ﷺ could never do, attribute to Allah what He did not say, and the Muyassar makes the point with the plain verb to say. The link to 69:44 is this article's own: the same verb, taqawwala, stands there, where the Qur'an supposes, only to rule it out, that the Messenger had attributed some sayings to Allah. Read this way, forgery here means putting words where God has not spoken them.",
+            "bn": "কাজটা বোঝাতে তাফসীরকারেরা যে শব্দ বেছেছেন, তা-ও খেয়াল করার মতো। তাবারী বলেন, এরা মিথ্যা বানায় আর ইয়াতাকাওওয়ালুল বাতিল, বাতিল কথা রটায়। সা'দী একই ক্রিয়া আনেন এমন কাজের জন্য যা নবী ﷺ-এর পক্ষে অসম্ভব: আল্লাহ যা বলেননি, তাঁর নামে তা চালানো। মুয়াসসার কথাটা বলে সাধারণ 'বলা' শব্দ দিয়ে। ৬৯:৪৪ আয়াতের সঙ্গে মিলটা এ লেখার নিজের: একই ক্রিয়া, তাকাওওয়ালা, সেখানেও আছে। সেখানে রাসূল আল্লাহর নামে কিছু কথা বানিয়েছেন, এমনটা ধরে নেওয়া হয়েছে কেবল তা নাকচ করার জন্য। এভাবে পড়লে এখানে মিথ্যা রচনা মানে আল্লাহ যা বলেননি, সেটাকে তাঁর কথা বলে চালানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same People, Named Twice",
+          "bn": "দুই আয়াতে একই পরিচয়"
+        },
+        "p": [
+          {
+            "en": "The people described here have just been described. Verse 16:104 speaks of those who do not believe in the signs of Allah and says that He will not guide them and that a painful punishment is theirs. The next verse repeats the phrase word for word and tells what such people do. At-Tabari explains the signs both times as Allah's proofs, and not believing as refusing to affirm them, and to accept what they point to. The refusal comes first in the order of the verses; the forging follows it.",
+            "bn": "এখানে যাদের কথা, তাদের পরিচয় একটু আগেই দেওয়া হয়েছে। যারা আল্লাহর নিদর্শনে ঈমান রাখে না, ১৬:১০৪ তাদের সম্পর্কে বলে, আল্লাহ তাদের পথ দেখাবেন না, আর তাদের জন্য আছে যন্ত্রণাদায়ক শাস্তি। পরের আয়াত হুবহু সেই কথাটিই আবার আনে, তারপর বলে এমন লোকেরা কী করে। দুই জায়গাতেই তাবারীর কাছে নিদর্শন মানে আল্লাহর প্রমাণ। আর ঈমান না রাখা মানে সেই প্রমাণকে, আর প্রমাণ যা দেখিয়ে দেয় তাকে, সত্য বলে না মানা। আয়াতের ক্রমে প্রত্যাখ্যান এসেছে আগে, মিথ্যা রচনা তার পরে।"
+          },
+          {
+            "en": "As-Sa'di gives an example of who is meant: those who stubbornly opposed His Messenger after the clear proofs had come to them. Ibn Kathir describes people who were known to others as liars. Both portraits are drawn from conduct. This article adds a link that none of the commentaries read here makes: 6:21 sets the same two wrongs side by side. Who does greater wrong than one who forges a lie about Allah or denies His signs?",
+            "bn": "কারা উদ্দেশ্য, সা'দী তার উদাহরণ দেন: যারা স্পষ্ট প্রমাণ এসে যাওয়ার পরও জেদ করে আল্লাহর রাসূলের বিরোধিতা করেছে। ইবন কাসীর বর্ণনা দেন এমন লোকের, যাদের মানুষ মিথ্যাবাদী বলে চিনত। দুটি ছবিই আঁকা আচরণ দেখে। এর সঙ্গে এ লেখা নিজে থেকে একটি মিল যোগ করছে, যা এখানে দেখা কোনো তাফসীরে নেই: ৬:২১ আয়াতেও এ দুই অন্যায় পাশাপাশি এসেছে। যে আল্লাহর নামে মিথ্যা রচনা করে কিংবা তাঁর নিদর্শনকে অস্বীকার করে, তার চেয়ে বড় জালিম আর কে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Reward Hoped, No Penalty Feared",
+          "bn": "আশা নেই, ভয়ও নেই"
+        },
+        "p": [
+          {
+            "en": "Why should denying the signs and forging lies go together? At-Tabari gives a reason. They forge, he says, \"because they hope for no reward for truthfulness, and fear no punishment for lying\" (our translation). Against them he sets another kind of person, who hopes for Allah's abundant reward for telling the truth and fears His painful punishment for telling a lie. Such a person, he says, does not belong to the people of forgery.",
+            "bn": "নিদর্শন অস্বীকার আর মিথ্যা রচনা একসঙ্গে চলে কেন? কারণটা বলেন তাবারী। তাঁর কথায়, তারা মিথ্যা রচনা করে \"কারণ সত্য বলার জন্য তারা কোনো সওয়াবের আশা করে না, আর মিথ্যা বলার জন্য কোনো শাস্তির ভয় করে না\" (আমাদের অনুবাদ)। তাদের বিপরীতে তিনি দাঁড় করান অন্য এক মানুষকে। সত্য বললে সে আল্লাহর কাছে বিপুল সওয়াবের আশা রাখে, আর মিথ্যা বললে তাঁর যন্ত্রণাদায়ক শাস্তির ভয় করে। তাবারী বলেন, এমন মানুষ মিথ্যা রচনার দলে পড়ে না।"
+          },
+          {
+            "en": "The reason fits the kind of lie in question. When someone claims that God has spoken, no neighbour can go and check. What holds the tongue back is the speaker's own expectation of meeting Him. This article, not at-Tabari, sets 10:15 beside his reason, because there the Prophet ﷺ speaks from that same fear. Asked to bring a different Qur'an or to change it, he is told to answer that he has no right to alter it of his own accord, and that he fears, should he disobey his Lord, the punishment of a tremendous Day.",
+            "bn": "যে মিথ্যার কথা হচ্ছে, কারণটা তার সঙ্গে মিলে যায়। কেউ যখন দাবি করে আল্লাহ এ কথা বলেছেন, পাশের লোকটির তা গিয়ে যাচাই করার উপায় নেই। জিভ আটকে রাখে বক্তার নিজের বিশ্বাস যে একদিন তাঁর সামনে দাঁড়াতে হবে। তাবারীর দেওয়া কারণটির পাশে ১০:১৫ আয়াত রাখছে এ লেখা, তাবারী নন। কারণ সেখানে নবী ﷺ সেই ভয় থেকেই কথা বলেন। তাঁর কাছে দাবি করা হয় অন্য কোনো কুরআন আনতে, নয়তো এটাই বদলে দিতে। তাঁকে বলতে শেখানো হয়, নিজের থেকে এটা বদলানোর কোনো অধিকার তাঁর নেই, আর রবের অবাধ্য হলে তিনি এক মহাদিনের শাস্তিকে ভয় করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From a Deed to a Name",
+          "bn": "কাজ থেকে নামে"
+        },
+        "p": [
+          {
+            "en": "The verse has already said that they forge lies. What does it add by ending, and it is they who are the liars? Al-Baghawi puts the question himself and answers it. The first statement reports what they did. The second is a description that stays with them. He compares it to one man telling another, \"you lied, and you are a liar\": you lied in this statement, and lying is your habit. The deed belongs to a moment, and the name covers the person who keeps returning to it.",
+            "bn": "তারা মিথ্যা রচনা করে, এ কথা তো আয়াতে বলাই হয়ে গেছে। তাহলে শেষে \"আর তারাই মিথ্যাবাদী\" বলে নতুন কী যোগ হলো? প্রশ্নটা বাগাভী নিজেই তোলেন, উত্তরও দেন। প্রথম কথাটি জানায় তারা কী করেছে। দ্বিতীয়টি এমন এক পরিচয়, যা তাদের সঙ্গে লেগে থাকে। তিনি উদাহরণ দেন: একজন আরেকজনকে বলল, \"তুমি মিথ্যা বলেছ, আর তুমি মিথ্যাবাদী।\" মানে, এই কথাটায় তুমি মিথ্যা বলেছ, আর মিথ্যা বলা তোমার অভ্যাস। কাজটা এক মুহূর্তের, কিন্তু যে বারবার সে কাজে ফেরে, নামটা তার গায়ে বসে যায়।"
+          },
+          {
+            "en": "Al-Qurtubi passes on a similar point from al-Qushayri. One may say that a person lied without saying that he is a liar, because an act may cling to someone or may not, while a description does cling. When both are said together, the speech is being made stronger. The distinction is a mercy as well as a warning. A single lie is a wrong to be repented of, and by this account it does not yet give anyone the right to fix the name on the one who told it.",
+            "bn": "কাছাকাছি একটি কথা কুরতুবী এনেছেন কুশাইরী থেকে। কেউ মিথ্যা বলেছে, এটুকু বলা যায় তাকে মিথ্যাবাদী না বলেও। কারণ কোনো কাজ মানুষের সঙ্গে লেগে থাকতেও পারে, না-ও পারে, কিন্তু পরিচয় লেগেই থাকে। দুটো একসঙ্গে বলা হলে কথার জোর বাড়ে। এ পার্থক্যে যেমন সতর্কতা আছে, তেমনি রহমতও আছে। একবারের মিথ্যা গুনাহ, তা থেকে তওবা করতে হবে। তবে এ ব্যাখ্যা অনুযায়ী শুধু সেটুকুর জন্য কারও গায়ে মিথ্যাবাদী নামটা সেঁটে দেওয়ার হক কারও জন্মায় না।"
+          },
+          {
+            "en": "Al-Baghawi closes with a report from 'Abdullah ibn Jarad about whether a believer lies. He gives its chain but no grading, so it is only mentioned here. A general narration, which none of the commentaries read here attaches to this verse, describes the same movement from deed to name. In al-Bukhari (6094), from 'Abdullah (RA), the Prophet ﷺ speaks of where truthfulness and lying each lead, and of the person who goes on lying until that is how he is recorded with Allah. Its wording is given in the reflection on 12:16.",
+            "bn": "বাগাভী শেষ করেন আবদুল্লাহ ইবন জারাদের একটি বর্ণনা দিয়ে, যার বিষয় মুমিন মিথ্যা বলে কি না। তিনি সনদ দেন, কিন্তু মান জানান না। তাই এখানে শুধু উল্লেখ করা হলো। কাজ থেকে নামে পৌঁছানোর এই পথের কথাই বলে একটি সাধারণ হাদীস, যা এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে যুক্ত করেনি। বুখারীতে (৬০৯৪) আবদুল্লাহ (রাঃ) থেকে বর্ণিত, নবী ﷺ জানান সত্য কোথায় নিয়ে যায় আর মিথ্যা কোথায়। আর যে মিথ্যা বলতেই থাকে, শেষে আল্লাহর কাছে সেভাবেই তার নাম লেখা হয়। হাদীসটির পূর্ণ ভাষ্য আছে ১২:১৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Other Lie Looks Small",
+          "bn": "অন্য সব মিথ্যা যেখানে ছোট"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi hears intensity in the closing words, and he measures it: every lie is small in relation to theirs. He does not say why. The reason offered here is this article's own, built on Ibn Kathir's gloss that the lie is told about Allah and His Messenger. A lie takes some of its weight from whoever it is told about, and a person deceived by this lie may be turned from the very words sent to guide him.",
+            "bn": "শেষের কথাটিতে কুরতুবী শোনেন জোর, আর সেই জোরের মাপও দেন: তাদের মিথ্যার পাশে অন্য সব মিথ্যাই ছোট। কেন, তা তিনি বলেন না। এখানে যে কারণ দেওয়া হচ্ছে তা এ লেখার নিজের। এর ভিত্তি ইবন কাসীরের ব্যাখ্যা: মিথ্যাটা আল্লাহ আর তাঁর রাসূলের নামে। মিথ্যা কতটা ভারী, তার কিছুটা নির্ভর করে মিথ্যাটা কার নামে। আর এ মিথ্যায় যে ঠকে, যে বাণী তাকে পথ দেখাতে এসেছিল, সেটা থেকেই সে সরে যেতে পারে।"
+          },
+          {
+            "en": "As-Sa'di reads the same words as a boundary. Lying is confined to them, he says, and they deserve the word more than anyone else does. So the commentators explain one short ending in different ways: al-Baghawi by habit, al-Qurtubi by degree, and as-Sa'di by who has the best claim to the name. None of them rejects what another says. At-Tabari keeps it plainest of all: those who do not believe in Allah's signs are the people of lying, and the believers are not.",
+            "bn": "একই কথাকে সা'দী পড়েন সীমারেখা হিসেবে। তিনি বলেন, মিথ্যা তাদের মধ্যেই সীমাবদ্ধ, আর অন্য যে কারও চেয়ে এ নাম তাদেরই বেশি মানায়। ছোট্ট এই সমাপ্তির ব্যাখ্যা তাই একেকজন দেন একেক দিক থেকে। বাগাভী দেখেন অভ্যাস, কুরতুবী দেখেন মাত্রা, আর সা'দী দেখেন নামটা সবচেয়ে বেশি কাকে মানায়। কেউ কারও কথা নাকচ করেন না। সবচেয়ে সরল কথাটি তাবারীর: আল্লাহর নিদর্শনে যারা ঈমান রাখে না তারাই মিথ্যার লোক, মুমিনেরা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Own Trait, Thrown at Him",
+          "bn": "নিজেদের দোষ তাঁর গায়ে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di then turns to what the accusation shows about those who made it. The Prophet's ﷺ enemies, he writes, threw at him the lying that was their own description, so Allah brought their disgrace into the open and laid bare their scandals. He ends with praise: to Him, the Exalted, belongs all praise. The Prophet ﷺ did not have to clear his own name here. His Lord did it for him.",
+            "bn": "এরপর সা'দী দেখান, অভিযোগটা অভিযোগকারীদের সম্পর্কেই কী বলে দেয়। তিনি লেখেন, নবী ﷺ-এর শত্রুরা তাঁর দিকে ছুড়েছিল মিথ্যার দোষ, যা আসলে ছিল তাদের নিজেদেরই পরিচয়। তাই আল্লাহ তাদের লাঞ্ছনা প্রকাশ করে দিলেন, তাদের কেলেঙ্কারি খুলে দেখালেন। শেষে আসে প্রশংসা: সব প্রশংসা মহান আল্লাহরই। এখানে নবী ﷺ-কে নিজের সুনাম নিজে ফেরাতে হয়নি, তাঁর রবই তা করে দিয়েছেন।"
+          },
+          {
+            "en": "He and the Muyassar also draw the conclusion the verse leaves open. Forging comes from those who do not believe in the signs. Muhammad ﷺ believes in his Lord and submits to Him. For him to lie about Allah, both say, is muhal, an impossibility. As-Sa'di words the first part to match the verse, calling him the believer in the signs of Allah. The accusers had looked for the forger exactly where, by this reasoning, he could not be found.",
+            "bn": "আয়াত যে সিদ্ধান্তটা শ্রোতার হাতে ছেড়ে দেয়, সা'দী ও মুয়াসসার সেটা মুখে বলে দেন। মিথ্যা রচনা আসে তাদের কাছ থেকে, যারা নিদর্শনে ঈমান রাখে না। আর মুহাম্মাদ ﷺ তাঁর রবের উপর ঈমান রাখেন, তাঁর সামনে নত থাকেন। দুজনেই বলেন, আল্লাহর নামে তাঁর মিথ্যা বলা মুহাল, অসম্ভব। সা'দী কথাটা সাজান আয়াতের শব্দের সঙ্গে মিলিয়ে, তাঁকে বলেন আল্লাহর নিদর্শনে ঈমানদার। এই যুক্তিতে, অভিযোগকারীরা মিথ্যা রচনাকারীকে খুঁজেছিল ঠিক সেখানে, যেখানে তাকে পাওয়া অসম্ভব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What His City Already Knew",
+          "bn": "শহরের মানুষ যা জানত"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir reaches the same end by another road, from what people had seen. The Messenger ﷺ, he says, was the most truthful of people and the most righteous, the most complete in knowledge and deeds, in faith and certainty. His people knew him for his truthfulness and not one of them doubted it, so that among them he was called nothing but al-Amin, the trustworthy, Muhammad. As-Sa'di's argument asks the listener to consider his faith. This one asks the Makkans to consult their own memory.",
+            "bn": "ইবন কাসীর একই জায়গায় পৌঁছান অন্য পথে, মানুষ নিজের চোখে যা দেখেছে তা ধরে। তিনি বলেন, রাসূল ﷺ ছিলেন মানুষের মধ্যে সবচেয়ে সত্যবাদী ও সবচেয়ে নেককার। ইলম আর আমলে, ঈমান আর ইয়াকীনে তিনিই ছিলেন সবচেয়ে পূর্ণ। তাঁর সত্যবাদিতার কথা কওমের সবাই জানত, একজনেরও তাতে সন্দেহ ছিল না। তারা তাঁকে ডাকতই আল-আমীন মুহাম্মাদ, অর্থাৎ বিশ্বস্ত মুহাম্মাদ বলে। সা'দীর যুক্তি শ্রোতাকে তাঁর ঈমানের দিকে তাকাতে বলে। আর এ যুক্তি মক্কার মানুষকে বলে নিজেদের স্মৃতির কাছে ফিরে যেতে।"
+          },
+          {
+            "en": "As his witness Ibn Kathir brings the exchange between Heraclius and Abu Sufyan, in which the emperor reasons that a man who would not lie about people would hardly go on to lie about Allah. It is in al-Bukhari (7), and the reflections on 10:15 and 26:125 tell it more fully. What matters for this verse is who was answering. Abu Sufyan was not yet a Muslim and was no friend of the message, and still, when he was asked whether they had ever suspected this man of lying, he said no.",
+            "bn": "সাক্ষী হিসেবে ইবন কাসীর আনেন হিরাক্লিয়াস আর আবু সুফিয়ানের কথোপকথন। সেখানে সম্রাটের যুক্তি ছিল, যে মানুষের নামে মিথ্যা বলে না, সে আল্লাহর নামে মিথ্যা বলতে যাবে, তা হয় না। ঘটনাটি আছে বুখারীতে (৭), আর ১০:১৫ ও ২৬:১২৫ আয়াতের আলোচনায় তা আরও বিস্তারিত এসেছে। এ আয়াতের জন্য বড় কথা হলো উত্তরটা কে দিচ্ছিলেন। আবু সুফিয়ান তখনো মুসলিম হননি, এ দাওয়াতের বন্ধুও ছিলেন না। তবু যখন জিজ্ঞেস করা হলো, এ মানুষটিকে তারা কখনো মিথ্যার সন্দেহ করেছে কি না, তিনি বললেন, না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far the Verdict Reaches",
+          "bn": "এ রায়ের সীমা কতটুকু"
+        },
+        "p": [
+          {
+            "en": "That answer also guards against a misreading. The verse replies to a charge made against the Prophet ﷺ, and it describes those who denied Allah's signs and forged lies about Him. It does not say that everyone outside Islam is a liar; Abu Sufyan told the truth that day before accepting Islam. Nor does it say that a believer who has told a lie has left the faith. At-Tabari's people of lying are those who do not believe in Allah's signs, and al-Qushayri keeps the one who lied apart from the one called a liar. The verse licenses no insult, suspicion or harm against any living person or community.",
+            "bn": "ওই উত্তরটি একটা ভুল বোঝাবুঝি থেকেও বাঁচায়। আয়াতটি নবী ﷺ-এর বিরুদ্ধে তোলা একটি অভিযোগের জবাব। এর বর্ণনা তাদের নিয়ে, যারা আল্লাহর নিদর্শন অস্বীকার করেছিল আর তাঁর নামে মিথ্যা রচনা করেছিল। ইসলামের বাইরের সবাই মিথ্যাবাদী, এ কথা আয়াতে নেই। আবু সুফিয়ান তো ইসলাম গ্রহণের আগেই সেদিন সত্য বলেছিলেন। কোনো মুমিন মিথ্যা বলে ফেললে সে ঈমান থেকে বেরিয়ে গেছে, এ কথাও আয়াতে নেই। তাবারীর কাছে মিথ্যার লোক তারাই, যারা আল্লাহর নিদর্শনে ঈমান রাখে না। আর যে মিথ্যা বলেছে আর যাকে মিথ্যাবাদী বলা হয়, কুশাইরী এ দুজনকে আলাদা রাখেন। আজকের কোনো মানুষ বা সম্প্রদায়কে অপমান করার, সন্দেহ করার বা ক্ষতি করার অনুমতি এ আয়াত দেয় না।"
+          },
+          {
+            "en": "What it does ask, it asks of the reader. At-Tabari's reason can be turned into two questions to carry into any conversation: do I hope for anything from Allah for telling the truth here, and do I fear anything from Him if I do not? They matter most when His name is in the sentence, when we say that He has commanded a thing or that His Messenger ﷺ said it. The reflection on 16:116 takes up the rulings people give in His name.",
+            "bn": "আয়াতটি যা চায়, তা চায় পাঠকের কাছে। তাবারীর বলা কারণটাকে দুটি প্রশ্ন বানিয়ে যেকোনো আলাপে সঙ্গে রাখা যায়। এখানে সত্য বললে আমি কি আল্লাহর কাছে কিছু আশা করি? আর সত্য না বললে তাঁর কাছ থেকে কিছু ভয় করি? প্রশ্ন দুটি সবচেয়ে জরুরি তখন, যখন কথার মধ্যে তাঁর নাম থাকে, যখন আমরা বলি আল্লাহ এই হুকুম দিয়েছেন বা তাঁর রাসূল ﷺ এ কথা বলেছেন। মানুষ আল্লাহর নামে যে হালাল-হারামের রায় দেয়, তার কথা আছে ১৬:১১৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      }
+    ]
+  },
   "16:106": {
     "sections": [
       {
