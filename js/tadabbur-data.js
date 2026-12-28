@@ -67805,6 +67805,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you speak about Allah, His Messenger ﷺ or the unseen, check what your words stand on, and say \"I do not know\" sooner than pass on a guess as knowledge.",
     "lessonBn": "আল্লাহ, তাঁর রাসূল ﷺ বা গায়েব নিয়ে কথা বলার আগে দেখে নিন কথাটা কিসের উপর দাঁড়িয়ে, আর আন্দাজকে জ্ঞান বলে চালানোর চেয়ে 'আমি জানি না' বলুন।"
+  },
+  "26:139": {
+    "reflectionEn": "'Ad have had their say. They told Hud that his advice and his silence were the same to them, and that no punishment would come. The answer takes two Arabic words: they denied him, so We destroyed them. The first word is short, but it holds a long refusal. A person turns a true word away once and finds it easy. He does it again, and with time refusing is no longer something he does; it is who he is. The verse calls the end of 'Ad a sign, and a sign asks to be read. So I look at my own small refusals: the advice I wave off, the duty I keep postponing. Which of them is still a choice, and which is becoming my character?",
+    "reflectionBn": "‘আদের যা বলার ছিল, বলা হয়ে গেছে। হূদ (আঃ)-কে তারা জানিয়ে দিয়েছে, তাঁর উপদেশ আর নীরবতা তাদের কাছে সমান, আর শাস্তি তাদের হবে না। জবাব এল আরবির দুটি শব্দে: তারা তাঁকে মিথ্যাবাদী বলল, তাই আমি তাদের ধ্বংস করে দিলাম। প্রথম শব্দটি ছোট, কিন্তু তার ভেতরে আছে লম্বা এক প্রত্যাখ্যান। মানুষ একবার সত্য কথা ফিরিয়ে দেয়, দেখে কাজটা সহজ। আবার ফিরিয়ে দেয়। একসময় প্রত্যাখ্যান আর তার কাজ থাকে না, সেটাই হয়ে যায় তার স্বভাব। আয়াতটি ‘আদের পরিণতিকে বলছে নিদর্শন, আর নিদর্শন চায় কেউ তাকে পড়ুক। তাই নিজের ছোট ছোট প্রত্যাখ্যানের দিকে তাকাই: যে উপদেশ হাত নেড়ে উড়িয়ে দিই, যে দায়িত্ব বারবার পিছিয়ে দিই। এর কোনটা এখনো আমার হাতে, আর কোনটা স্বভাব হয়ে যাচ্ছে?",
+    "pointsEn": [
+      "Which piece of good advice have I turned away so often that I no longer notice myself doing it?",
+      "What was hard for me to neglect a year ago and is easy to neglect now?",
+      "When I hear how a people of the past ended, do I look for my own habits in the story, or only for someone else's?",
+      "Is there someone who keeps telling me the truth, and have I begun to treat their words and their silence alike?",
+      "Which one refusal could I reverse this week, while it is still small?"
+    ],
+    "pointsBn": [
+      "কোন ভালো উপদেশ এতবার ফিরিয়ে দিয়েছি যে, এখন ফিরিয়ে দেওয়ার সময় আর টেরই পাই না?",
+      "এক বছর আগে কোন কাজে অবহেলা করতে কষ্ট হত, অথচ এখন অনায়াসে করে ফেলি?",
+      "অতীতের কোনো জাতির পরিণতির কথা শুনলে আমি কি তাতে নিজের অভ্যাস খুঁজি, নাকি শুধু অন্যের দোষ?",
+      "এমন কেউ কি আছে, যে আমাকে বারবার সত্য কথাটা বলে, আর আমি তার কথা ও নীরবতাকে এক করে দেখতে শুরু করেছি?",
+      "কোন একটা প্রত্যাখ্যান এ সপ্তাহেই শুধরে নিতে পারি, ছোট থাকতে থাকতেই?"
+    ],
+    "lessonEn": "A refusal repeated becomes a nature. Answer the true word while saying no to it is still a choice, before it hardens into who you are.",
+    "lessonBn": "বারবার ফিরিয়ে দিতে দিতে প্রত্যাখ্যানই স্বভাব হয়ে যায়। সত্য কথায় সাড়া দিন এখনই, যখন মুখ ফেরানো না-ফেরানো আপনার হাতে আছে।"
   }
 };
 

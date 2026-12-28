@@ -9747,6 +9747,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:139": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Word, Eight Sequels",
+          "bn": "একই শব্দ, আট পরিণতি"
+        },
+        "p": [
+          {
+            "en": "Fa-kadhdhabuhu fa-ahlaknahum: so they denied him, and so We destroyed them. At-Tabari fills in the pronouns: 'Ad denied Hud, the messenger of their Lord, and the him goes back to the mention of Hud. Then come inna fi dhalika la-ayah, indeed in that is a sign, and wa-ma kana aktharuhum mu'minin, and most of them were not believers. The passage opened at 26:123 with 'Ad denying the messengers, in the plural, and that verse has its own reflection. It closes on the one man who stood in front of them.",
+            "bn": "ফাকাযযাবূহু ফাআহলাকনাহুম: তারা তাঁকে মিথ্যাবাদী বলল, তাই আমি তাদের ধ্বংস করে দিলাম। সর্বনামগুলো কার, তাবারী তা খুলে দেন: ‘আদ অস্বীকার করেছিল তাদের রবের রসূল হূদ (আঃ)-কে, আর ‘তাঁকে’ শব্দটি ফিরে গেছে হূদের উল্লেখের দিকে। এরপর আসে ইন্না ফী যালিকা লাআয়াহ, নিশ্চয় এতে নিদর্শন আছে। তারপর ওয়ামা কানা আকসারুহুম মু'মিনীন, আর তাদের অধিকাংশ ঈমানদার ছিল না। কাহিনির শুরুতে, ২৬:১২৩ আয়াতে, ‘আদ অস্বীকার করেছিল রসূলগণকে, বহুবচনে। সে আয়াতের আলাদা আলোচনা আছে। শেষটা এসে থামে সেই একজন মানুষে, যিনি তাদের সামনে দাঁড়িয়ে ছিলেন।"
+          },
+          {
+            "en": "That first word, with its joining fa and its singular him, stands eight times in the Qur'an, and what follows it changes. When Nuh (AS) is denied, the next word is a rescue: so We saved him (7:64 and 10:73). In 16:113, 26:189 and 29:37 a punishment or a quake seizes the deniers. In 37:127 it is said that they will be brought for punishment, and in 91:14 they go on to hamstring the she-camel. Only here is the next word fa-ahlaknahum, so We destroyed them.",
+            "bn": "শুরুর ‘ফা’ আর একবচনের ‘তাঁকে’ সহ এই প্রথম শব্দটি কুরআনে আছে আটটি জায়গায়, আর তার পরের কথাটা একেক জায়গায় একেক রকম। নূহ (আঃ)-কে অস্বীকার করার পর আসে উদ্ধারের কথা: তাই আমি তাঁকে বাঁচালাম (৭:৬৪ ও ১০:৭৩)। ১৬:১১৩, ২৬:১৮৯ ও ২৯:৩৭ আয়াতে অস্বীকারকারীদের পাকড়াও করে আযাব বা ভূমিকম্প। ৩৭:১২৭ আয়াতে বলা হয় শাস্তির জন্য তাদের হাজির করা হবে, আর ৯১:১৪ আয়াতে তারা এরপর উটনিটির পা কেটে দেয়। শুধু এখানেই পরের শব্দ ফাআহলাকনাহুম: তাই আমি তাদের ধ্বংস করে দিলাম।"
+          },
+          {
+            "en": "Fa-ahlaknahum, in that exact form, stands in two other verses, 6:6 and 8:54. Both go straight on to give the ground for it: bi-dhunubihim, for their sins. Here no such phrase follows, and at-Tabari writes the ground in himself: We destroyed 'Ad for their denial of Our messenger. On his reading the two verbs are not two events that happen to stand in order. The first is the reason for the second.",
+            "bn": "ফাআহলাকনাহুম শব্দটি ঠিক এই রূপে আছে আরও দুটি আয়াতে, ৬:৬ ও ৮:৫৪। দুই জায়গাতেই সঙ্গে সঙ্গে কারণটা বলা হয়েছে: বিযুনূবিহিম, তাদের গুনাহের কারণে। এখানে তেমন কোনো কথা নেই। তাবারী নিজেই কারণটা লিখে দেন: আমার রসূলকে অস্বীকার করায় আমি ‘আদকে ধ্বংস করেছি। তাঁর পাঠে ক্রিয়া দুটি এমন দুই ঘটনা নয়, যা কাকতালে পরপর বসেছে। প্রথমটিই দ্বিতীয়টির কারণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Denial Settled Into a Nature",
+          "bn": "অস্বীকার যখন স্বভাব হয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "What kind of denial was it? As-Sa'di does not treat it as one answer given on one day. Denial, he writes, had become for them a sajiyya and a khuluq, a disposition and a character, and nothing that might restrain them held them back from it. Ibn Kathir says they continued in denying Allah's prophet Hud, in opposing him and in obstinacy against him. The Muyassar, which explains this verse and the next together, also says that they continued in it. All three hear a stretch of time inside the first verb.",
+            "bn": "কেমন ছিল সেই অস্বীকার? সা'দী একে একদিনের একটা জবাব হিসেবে দেখেন না। তিনি লেখেন, অস্বীকার করাটা তাদের সাজিয়্যা আর খুলুক হয়ে গিয়েছিল, মানে মজ্জাগত স্বভাব ও চরিত্র। কোনো বাধাই তাদের তা থেকে ফেরাতে পারেনি। ইবন কাসীর বলেন, তারা আল্লাহর নবী হূদ (আঃ)-কে অস্বীকার করতেই থাকল, তাঁর বিরোধিতা আর তাঁর সঙ্গে জেদও চালিয়ে গেল। মুয়াসসার এ আয়াত আর পরের আয়াতের ব্যাখ্যা একসঙ্গে করে। সেখানেও আছে, তারা এতেই লেগে থাকল। তিনটি তাফসীরই তাহলে প্রথম ক্রিয়াটির ভেতরে লম্বা একটা সময়ের আওয়াজ শুনছে।"
+          },
+          {
+            "en": "Khuluq is a word this story has used already. In 26:137 'Ad set the warning aside with it: this is nothing but the khuluq of the ancients. What they meant by it is discussed in the reflection on 26:138. As-Sa'di does not say that he is echoing them; the link is drawn here, not by him. They had spoken of a character handed down from others. He uses the same word for what denial had made of them.",
+            "bn": "খুলুক শব্দটি এ কাহিনিতে আগেও এসেছে। ২৬:১৩৭ আয়াতে ‘আদ এই শব্দ দিয়েই সতর্কবাণী সরিয়ে রেখেছিল: এ তো আগের লোকদের খুলুক ছাড়া আর কিছু নয়। কথাটায় তারা কী বুঝিয়েছিল, তার আলোচনা আছে ২৬:১৩৮ আয়াতের প্রবন্ধে। সা'দী বলেননি যে তিনি তাদের কথারই প্রতিধ্বনি করছেন। যোগসূত্রটা এই প্রবন্ধের, তাঁর নয়। তারা বলেছিল অন্যদের কাছ থেকে পাওয়া স্বভাবের কথা। তিনি একই শব্দে বলেন, অস্বীকার তাদের নিজেদের কী বানিয়ে ফেলেছিল।"
+          },
+          {
+            "en": "Among the verses Ibn Kathir gathers here is 41:15, where 'Ad ask who is mightier than they are. It ends by saying that they were rejecting Our signs. The same is said of them in 46:26, which adds what they had been given: hearing, sight and hearts, none of which availed them, since they were rejecting the signs of Allah. They did not lack the means to take in a warning. They had them, and went on refusing.",
+            "bn": "ইবন কাসীর এখানে যেসব আয়াত একত্র করেছেন, তার একটি ৪১:১৫। সেখানে ‘আদ জিজ্ঞেস করে, তাদের চেয়ে শক্তিশালী আর কে আছে। আয়াতটির শেষ কথা, তারা আমার নিদর্শনগুলো অস্বীকার করত। ৪৬:২৬ আয়াতেও তাদের সম্পর্কে একই কথা, সঙ্গে বলা আছে তাদের কী কী দেওয়া হয়েছিল: কান, চোখ আর হৃদয়। কোনোটাই কাজে আসেনি, কারণ তারা আল্লাহর নিদর্শন অস্বীকার করত। সতর্কবাণী বোঝার সামর্থ্যের অভাব তাদের ছিল না। সামর্থ্য ছিল, তবু তারা ফিরিয়েই দিয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Wind Kept for Elsewhere",
+          "bn": "বাতাসের কথা অন্য সূরায়"
+        },
+        "p": [
+          {
+            "en": "The verse says that 'Ad were destroyed and does not say how. The commentators fill that space in different measure. At-Tabari gives the cause and leaves out the means. The Muyassar says a cold, severe wind. Al-Qurtubi says a furious, violent wind, and refers to what is to come in Surah al-Haqqah. As-Sa'di runs the words of 69:6 and 69:7 straight on from this verse: the seven nights and eight days, the people fallen like hollow palm trunks. Al-Baghawi quotes the verse and adds nothing.",
+            "bn": "আয়াতটি বলে ‘আদ ধ্বংস হয়েছে, কীভাবে হয়েছে তা বলে না। এই ফাঁকটা তাফসীরকারেরা পূরণ করেন কেউ কম, কেউ বেশি। তাবারী কারণটা বলেন, উপায়টা বলেন না। মুয়াসসার বলে ঠান্ডা, প্রবল বাতাস। কুরতুবী বলেন প্রচণ্ড, উদ্দাম এক বাতাস, আর বিস্তারিত রেখে দেন সূরা আল-হাক্কাহর জন্য। সা'দী এ আয়াতের সঙ্গে টানা জুড়ে দেন ৬৯:৬ ও ৬৯:৭ আয়াতের কথা: ৭ রাত ও ৮ দিন, আর ফাঁপা খেজুর কাণ্ডের মতো পড়ে থাকা মানুষ। বাগাভী শুধু আয়াতটি উদ্ধৃত করেন, কিছু যোগ করেন না।"
+          },
+          {
+            "en": "Ibn Kathir says that the cause of their destruction is made clear in more than one place in the Qur'an. The wind is told in 41:16, in 46:24 and 46:25, in 51:41, in 54:19 and 54:20, and in 69:6 and 69:7, and most of those verses have reflections of their own. A saying of the Prophet ﷺ, narrated by Ibn 'Abbas (RA) in Sahih al-Bukhari (1035), names it the dabur, the westerly wind; its wording is given under 41:16. None of the commentaries read here brings it to this verse, which keeps only the link between the denial and the end.",
+            "bn": "ইবন কাসীর বলেন, তাদের ধ্বংস কিসে হয়েছিল, কুরআনের একটির বেশি জায়গায় তা স্পষ্ট করা আছে। বাতাসের বর্ণনা আছে ৪১:১৬, ৪৬:২৪ ও ৪৬:২৫, ৫১:৪১, ৫৪:১৯ ও ৫৪:২০, আর ৬৯:৬ ও ৬৯:৭ আয়াতে। এর বেশির ভাগেরই আলাদা আলোচনা আছে। সহীহ বুখারীতে (১০৩৫) ইবন আব্বাস (রাঃ)-এর বর্ণনায় নবী ﷺ-এর একটি বাণী আছে, তাতে বাতাসটির নাম দাবূর, পশ্চিমা বাতাস। বর্ণনাটির পুরো কথা আছে ৪১:১৬ আয়াতের প্রবন্ধে। এখানে পড়া কোনো তাফসীর সেটি এ আয়াতের সঙ্গে আনেনি। এ আয়াত ধরে রেখেছে শুধু অস্বীকার আর পরিণতির যোগটুকু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Circling Back to Two Verbs",
+          "bn": "ঘুরে আবার দুটি ক্রিয়ায়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's comment is the longest, and it ends where it began. It opens with the two verbs. It passes through the wind, through Iram in Surah al-Fajr, and through the caves and trenches in which 'Ad had sought shelter; the reflection on 26:140 sets out what he says of each. And for this reason, he closes, He said; and he quotes this verse again. So everything he has gathered from other surahs is brought back, at the end, to the two verbs it started from: they denied him, and We destroyed them.",
+            "bn": "ইবন কাসীরের ব্যাখ্যা সবচেয়ে লম্বা, আর তা যেখানে শুরু, শেষও সেখানেই। শুরু ক্রিয়া দুটি দিয়ে। তারপর আসে বাতাসের কথা, সূরা আল-ফাজরের ইরামের কথা, আর সেই গুহা ও গর্তের কথা, যেখানে ‘আদ আশ্রয় খুঁজেছিল। এগুলো নিয়ে তিনি কী বলেন, তা আছে ২৬:১৪০ আয়াতের প্রবন্ধে। শেষে তিনি বলেন, এ কারণেই আল্লাহ বলেছেন, আর এই আয়াতটিই আবার উদ্ধৃত করেন। অন্য সূরা থেকে যা কিছু তিনি জড়ো করেছেন, শেষে তার সবই ফিরে আসে শুরুর সেই দুটি ক্রিয়ায়: তারা তাঁকে অস্বীকার করল, আর আমি তাদের ধ্বংস করলাম।"
+          },
+          {
+            "en": "Set beside the story, those shelters look like effort spent in the wrong place. Hud had asked his people twice for the same two things: fear Allah and obey me (26:126 and 26:131). No cave or trench could stand in for either. Just before his closing line Ibn Kathir quotes 71:4, that Allah's term is not delayed when it comes. In its own surah that sentence belongs to Nuh (AS), and it follows a promise: Allah will forgive you and give you time. The time was offered for answering in.",
+            "bn": "কাহিনির পাশে রাখলে মনে হয়, ওই আশ্রয়গুলোর পেছনে খাটুনিটা গেছে ভুল জায়গায়। হূদ (আঃ) তাঁর কওমের কাছে দুবার একই দুটি জিনিস চেয়েছিলেন: আল্লাহকে ভয় করো, আর আমার কথা মানো (২৬:১২৬ ও ২৬:১৩১)। কোনো গুহা বা গর্ত এর কোনোটারই বিকল্প হতে পারে না। শেষ কথার ঠিক আগে ইবন কাসীর ৭১:৪ উদ্ধৃত করেন: আল্লাহর নির্ধারিত সময় এসে গেলে তা আর পেছায় না। নিজের সূরায় কথাটি নূহ (আঃ)-এর, আর তার আগে আছে এক ওয়াদা: আল্লাহ তোমাদের মাফ করবেন, তোমাদের সময় দেবেন। সেই সময় দেওয়া হয়েছিল সাড়া দেওয়ার জন্যই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sign of Whose Truth",
+          "bn": "কার সত্যতার নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "Inna fi dhalika la-ayah: in that is a sign. A sign of what, and for whom? At-Tabari answers the second question. In Our destroying 'Ad for denying their messenger there is a lesson and an admonition for your people, O Muhammad, those who deny you in what you have brought them from your Lord. He uses the same root for both peoples: the denial of 'Ad, and the deniers among the Prophet's ﷺ own. What joins them in his sentence is not descent or land or strength, but one act towards a messenger.",
+            "bn": "ইন্না ফী যালিকা লাআয়াহ: নিশ্চয় এতে নিদর্শন আছে। কিসের নিদর্শন, আর কার জন্য? দ্বিতীয় প্রশ্নের জবাব দেন তাবারী। রসূলকে অস্বীকার করায় ‘আদকে যে ধ্বংস করলাম, হে মুহাম্মাদ, তাতে শিক্ষা ও উপদেশ আছে তোমার কওমের জন্য, যারা তোমার রবের কাছ থেকে তোমার আনা কথাকে মিথ্যা বলছে। দুই জাতির বেলায় তিনি একই ধাতুর শব্দ আনেন: ‘আদের অস্বীকার, আর নবী ﷺ-এর কওমের অস্বীকারকারীরা। তাঁর বাক্যে এই দুইকে মেলায় বংশ, দেশ বা শক্তি নয়। মেলায় রসূলের সঙ্গে করা একই আচরণ।"
+          },
+          {
+            "en": "As-Sa'di answers the first question. It is a sign of the truthfulness of our prophet Hud, of the soundness of what he brought, and of the falsehood of what his people were upon, their idolatry and their tyranny. Here the sign faces Hud (AS) before it faces anyone else. His people had told him that his preaching and his silence were alike to them (26:136), and that they were not going to be punished (26:138). On this reading the outcome speaks for him. The man they had waved away was telling them the truth.",
+            "bn": "প্রথম প্রশ্নের জবাব দেন সা'দী। এ নিদর্শন আমাদের নবী হূদ (আঃ)-এর সত্যবাদিতার, তিনি যা এনেছিলেন তার বিশুদ্ধতার, আর তাঁর কওম যে শিরক ও দাপটের উপর ছিল, তার অসারতার। এখানে নিদর্শনটি সবার আগে তাকিয়ে আছে হূদ (আঃ)-এর দিকে। তাঁর কওম তাঁকে বলেছিল, তাঁর উপদেশ আর নীরবতা তাদের কাছে সমান (২৬:১৩৬), আর তাদের কোনো শাস্তি হবে না (২৬:১৩৮)। এই পাঠে পরিণতিই তাঁর হয়ে কথা বলে। যাঁকে তারা হাত নেড়ে সরিয়ে দিয়েছিল, তিনি তাদের সত্যিটাই বলছিলেন।"
+          },
+          {
+            "en": "The Muyassar opens the sign widest: a lesson for those who came after them. That takes in the Prophet's ﷺ first hearers and everyone since. None of the three is argued against another. At-Tabari names the people who heard it first, as-Sa'di the messenger it bears out, and the Muyassar all who are left to hear. A reader today stands in the third group, and what reaches him is not a ruin to look at but a sentence to weigh.",
+            "bn": "মুয়াসসার নিদর্শনটিকে সবচেয়ে বেশি ছড়িয়ে দেয়: তাদের পরে যারা এসেছে, তাদের জন্য শিক্ষা। এর মধ্যে নবী ﷺ-এর প্রথম শ্রোতারা আছেন, আছে তারপরের সবাই। তিনটি জবাবের কোনোটি অন্যটির বিরুদ্ধে যুক্তি দেয় না। তাবারী বলেন তাদের কথা, যারা প্রথম শুনেছিল। সা'দী বলেন সেই রসূলের কথা, যাঁকে এ নিদর্শন সত্য প্রমাণ করে। আর মুয়াসসার বলে শোনার জন্য যারা রয়ে গেছে, তাদের সবার কথা। আজকের পাঠক এই তৃতীয় দলে। তার কাছে যা পৌঁছায়, তা চেয়ে দেখার মতো কোনো ধ্বংসস্তূপ নয়, ভেবে দেখার মতো একটা বাক্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "'Ad, or Their Later Hearers",
+          "bn": "‘আদ, নাকি পরের শ্রোতারা"
+        },
+        "p": [
+          {
+            "en": "Who are the most of them who were not believers? At-Tabari writes: most of those We destroyed were not such as would believe, in Allah's prior knowledge. When he explains the same clause at 26:8, 26:67 and 26:121, he takes it of the Prophet's ﷺ own people. Here he has just named those people as the ones the lesson is for, and yet he gives the clause back to 'Ad. He does not say why, and no reason is supplied for him here.",
+            "bn": "যে ‘অধিকাংশ’ ঈমানদার ছিল না, তারা কারা? তাবারী লেখেন: যাদের আমি ধ্বংস করেছি, আল্লাহর পূর্বজ্ঞানে তাদের অধিকাংশ ঈমান আনার ছিল না। ২৬:৮, ২৬:৬৭ ও ২৬:১২১ আয়াতে একই কথার ব্যাখ্যায় তিনি ধরেন নবী ﷺ-এর নিজের কওমকে। এখানে তিনি এইমাত্র বললেন শিক্ষাটা ওই কওমের জন্য, তবু ‘অধিকাংশ’ কথাটা ফিরিয়ে দিলেন ‘আদের দিকে। কেন, তা তিনি বলেননি। তাঁর হয়ে কোনো কারণ এখানে বানানোও হলো না।"
+          },
+          {
+            "en": "The Muyassar reads it the other way: most of those who heard their story were not believers in you. The you is the Prophet ﷺ, and the reflection on 26:140 follows that reading further. Whichever people is meant, the word is most, and most is not all. In 11:58 there are those who believed with Hud (AS) and were saved with him, and among those who heard the story later there have been believers too. This last remark is drawn here, not by either commentator.",
+            "bn": "মুয়াসসার পড়ে উল্টো দিক থেকে: যারা তাদের কাহিনি শুনেছে, তাদের অধিকাংশ তোমার উপর ঈমান আনেনি। ‘তোমার’ বলতে এখানে নবী ﷺ। এই পাঠ নিয়ে আরও কথা আছে ২৬:১৪০ আয়াতের প্রবন্ধে। যে জাতিই বোঝানো হোক, শব্দটা ‘অধিকাংশ’, আর অধিকাংশ মানে সবাই নয়। ১১:৫৮ আয়াতে এমন মানুষের কথা আছে, যারা হূদ (আঃ)-এর সঙ্গে ঈমান এনেছিল আর তাঁর সঙ্গেই রক্ষা পেয়েছিল। পরে যারা এ কাহিনি শুনেছে, তাদের মধ্যেও ঈমানদার ছিলেন। শেষ কথাটা এই প্রবন্ধের, দুই তাফসীরের কারও নয়।"
+          },
+          {
+            "en": "As-Sa'di names neither people. He adds a circumstance: they were not believers although there were signs that called for belief. So the difference stays as it is, with 'Ad on at-Tabari's side and the later hearers on the Muyassar's, and neither is chosen here. Elsewhere the Qur'an speaks of this people's end without the word most. In 7:72 Hud and those with him are saved first, and of those cut off it says: and they were not believers. None of the commentaries read here brings that verse in, or says how it meets this one.",
+            "bn": "সা'দী কোনো জাতিরই নাম নেন না। তিনি যোগ করেন একটা অবস্থার কথা: ঈমানের দিকে ডাকে এমন নিদর্শন থাকার পরও তারা ঈমান আনেনি। মতভেদটা তাই যেমন আছে তেমনই থাকুক। তাবারীর দিকে ‘আদ, মুয়াসসারের দিকে পরের শ্রোতারা। কোনোটাকে এখানে বেছে নেওয়া হয়নি। অন্য জায়গায় কুরআন এ জাতির পরিণতি বলে ‘অধিকাংশ’ শব্দটি ছাড়াই। ৭:৭২ আয়াতে আগে হূদ (আঃ) ও তাঁর সঙ্গীদের বাঁচানোর কথা, তারপর যাদের শিকড় কেটে দেওয়া হলো তাদের সম্পর্কে বলা হয়: তারা ঈমানদার ছিল না। এখানে পড়া কোনো তাফসীর আয়াতটি আনেনি, দুই আয়াত কীভাবে মেলে তা-ও বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Ending Not Ours to Assign",
+          "bn": "যে পরিণতি আমরা বণ্টন করি না"
+        },
+        "p": [
+          {
+            "en": "This must be said plainly. The verse describes what the text describes: one people of the past, 'Ad, who denied the prophet sent to them and were destroyed. It licenses nothing against any living person or community. The one who says We destroyed them is Allah, and He says it of a people whose case He knew. No storm or disaster of our time may be read from this verse as His verdict on those it strikes, and no one may hand the ending of 'Ad to a neighbour who does not believe.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তা-ই বর্ণনা করে, যা পাঠে আছে: অতীতের একটি জাতি, ‘আদ, যারা তাদের কাছে পাঠানো নবীকে অস্বীকার করেছিল আর ধ্বংস হয়েছিল। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। ‘আমি তাদের ধ্বংস করলাম’ কথাটি আল্লাহর, আর তিনি তা বলেছেন এমন এক জাতি সম্পর্কে, যাদের সব খবর তাঁর জানা। আমাদের সময়ের কোনো ঝড় বা দুর্যোগকে এ আয়াত দেখিয়ে আক্রান্তদের উপর আল্লাহর রায় বলা যায় না। যে প্রতিবেশী ঈমান আনেনি, ‘আদের পরিণতি তার ঘাড়ে চাপানোর অধিকারও কারও নেই।"
+          },
+          {
+            "en": "The verse also leaves things unsaid, and they are left unsaid here. It does not mention what became of Hud (AS); 7:72 and 11:58 tell of his rescue with those who believed, and the reflection on 26:140 takes it up. It gives no number, no place and no date. None of the commentaries read here attaches a hadith to it or reports an occasion for its coming down. What it does give is very bare: a denial, an end, a sign, and a majority that did not believe.",
+            "bn": "আয়াতটি কিছু কথা না বলেও রেখে দেয়, এখানেও সেগুলো না-বলাই থাকল। হূদ (আঃ)-এর কী হলো, তার উল্লেখ নেই। তাঁর ও ঈমানদারদের উদ্ধারের কথা আছে ৭:৭২ ও ১১:৫৮ আয়াতে, আর সে আলোচনা আছে ২৬:১৪০ আয়াতের প্রবন্ধে। সংখ্যা নেই, জায়গার নাম নেই, সময়ও নেই। এখানে পড়া কোনো তাফসীর এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি, নাযিলের কোনো প্রেক্ষাপটও জানায়নি। আয়াতে যা আছে, তা একেবারে নিরাভরণ: এক অস্বীকার, এক পরিণতি, এক নিদর্শন, আর ঈমান না আনা এক সংখ্যাগরিষ্ঠ দল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While Refusing Is Still a Choice",
+          "bn": "ফেরানো যখন এখনো নিজের হাতে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's word is the one to carry away. A disposition is not made in a day. A person puts off a duty and nothing happens. He is told of a fault and finds that it can be shrugged off. The next time costs him less, and after enough times it costs nothing, and no longer feels like refusing at all. He does not spell this out; it is drawn here from his phrase. But it is why the verse deserves a slow reading from those who believe, and not only from those who do not.",
+            "bn": "সঙ্গে নিয়ে যাওয়ার মতো শব্দটি সা'দীর। স্বভাব একদিনে গড়ে ওঠে না। মানুষ একটা দায়িত্ব পিছিয়ে দেয়, দেখে কিছুই হলো না। কেউ একটা দোষ ধরিয়ে দেয়, সে দেখে কাঁধ ঝাঁকিয়ে কথাটা ঝেড়ে ফেলা যায়। পরের বার কষ্ট আরও কম। এভাবে চলতে চলতে একসময় আর কোনো কষ্টই হয় না, মনেও হয় না যে কিছু ফিরিয়ে দিচ্ছে। সা'দী এত কথা খুলে বলেননি, তাঁর কথা থেকে এখানে তা টানা হলো। তবে এ কারণেই আয়াতটি ধীরে পড়া দরকার ঈমানদারদেরও, শুধু যারা ঈমান আনেনি তাদের নয়।"
+          },
+          {
+            "en": "A habit of refusing is easiest to break while it is small. Take one piece of advice this week that would usually be waved away. Give one apology that is owed. Bring one prayer back to its time. The verse ends with most of them, and on the Muyassar's reading that phrase looks towards those who hear the story. We have now heard it. What is still open to us is something 'Ad let pass: an ordinary day on which a true word is spoken and we let it change something.",
+            "bn": "ফিরিয়ে দেওয়ার অভ্যাস ভাঙা সবচেয়ে সহজ, যখন তা ছোট থাকে। যে উপদেশ অন্য সময় উড়িয়ে দিতেন, এ সপ্তাহে তার একটা মেনে নিন। যার কাছে মাফ চাওয়া বাকি, তার কাছে চেয়ে নিন। এক ওয়াক্ত নামাজ ফিরিয়ে আনুন তার সময়ে। আয়াতের শেষে আছে ‘তাদের অধিকাংশ’, আর মুয়াসসারের পাঠে কথাটা তাকায় কাহিনির শ্রোতাদের দিকে। কাহিনিটা এখন আমরাও শুনলাম। ‘আদ যা হাতছাড়া করেছিল, আমাদের জন্য তা এখনো খোলা: এমন এক সাধারণ দিন, যেদিন কেউ একটা সত্য কথা বলে আর আমরা সেই কথায় কিছু একটা বদলাই।"
+          }
+        ]
+      }
+    ]
+  },
   "26:140": {
     "sections": [
       {
