@@ -70603,6 +70603,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer Allah's gifts with worship that costs you something, your body in prayer and your wealth in giving, and keep both for Him alone.",
     "lessonBn": "আল্লাহর দানের জবাব দিন এমন ইবাদতে, যাতে নিজের কিছু লাগে: নামাজে শরীর, আর দানে সম্পদ। দুটোই রাখুন শুধু তাঁর জন্য।"
+  },
+  "22:27": {
+    "reflectionEn": "A House stands ready in a bare valley, and one command goes out: call the people to it. He is told to call, and he is told that they will come. On foot, and on mounts the road has worn thin, out of every far pass. The verse sees their feet, and it sees the tired animal under them. People are still answering. Some are packing tonight. Others have wanted it for years and cannot go, because of money, or illness, or someone at home who needs them. The call names no season of life as too late to long for it. If I can go, what am I waiting for? If I cannot, whose journey can I lighten, and what have I kept ready in my heart?",
+    "reflectionBn": "শূন্য এক উপত্যকায় একটি ঘর তৈরি হয়ে আছে, আর হুকুম এলো: মানুষকে সেদিকে ডাকো। তাঁকে ডাকতে বলা হলো, আর বলে দেওয়া হলো যে তারা আসবে। আসবে পায়ে হেঁটে, আসবে পথের ধকলে শীর্ণ বাহনের পিঠে, দূরের প্রতিটি গিরিপথ বেয়ে। আয়াতটি তাদের পা দুটোও দেখে, তাদের নিচের ক্লান্ত পশুটাকেও দেখে। মানুষ আজও সাড়া দিচ্ছে। কেউ আজ রাতেই ব্যাগ গোছাচ্ছে। কেউ আবার বহু বছর ধরে চাইছে, অথচ যেতে পারছে না। হয়তো টাকা নেই, হয়তো শরীর সায় দেয় না, হয়তো ঘরে এমন কেউ আছে যাকে ফেলে যাওয়া যায় না। জীবনের কোনো বয়সকেই এ ডাক বলে না যে আকুল হওয়ার সময় পেরিয়ে গেছে। আমি যেতে পারলে কিসের অপেক্ষায় আছি? না পারলে কার সফর একটু সহজ করে দিতে পারি? আর মনের ভেতর কী প্রস্তুত রেখেছি?",
+    "pointsEn": [
+      "If I am able to go and have not gone, what is the honest reason, and is it still a good one?",
+      "Whom could I help on their way this year, with money, with care for their family, or simply by carrying a bag?",
+      "When someone tells me they long to go and cannot, do I offer them comfort, or only advice?",
+      "What good thing have I been told to call people to, and stayed quiet because I doubted anyone would come?",
+      "Which hard road have I walked out of love, and which have I walked only so that others would see me walking?"
+    ],
+    "pointsBn": [
+      "আমার যাওয়ার সামর্থ্য আছে, অথচ যাইনি। আসল কারণটা কী? সে কারণ কি এখনো টেকে?",
+      "এ বছর কার যাত্রায় আমি সাহায্য করতে পারি? টাকা দিয়ে, তার পরিবারের খোঁজ রেখে, নাকি শুধু একটা ব্যাগ বয়ে দিয়ে?",
+      "কেউ যখন বলে মন খুব চায় কিন্তু যেতে পারছি না, আমি কি তাকে সান্ত্বনা দিই, নাকি শুধু উপদেশ?",
+      "কোন ভালো কাজের দিকে মানুষকে ডাকার কথা ছিল আমার, অথচ কেউ আসবে না ভেবে চুপ করে থেকেছি?",
+      "কোন কঠিন পথ হেঁটেছি ভালোবাসার টানে, আর কোনটা হেঁটেছি শুধু অন্যেরা দেখবে বলে?"
+    ],
+    "lessonEn": "Answer Allah's call to His House with whatever road is open to you, and if none is open yet, keep the longing alive and ease the way for someone who can go.",
+    "lessonBn": "আল্লাহর ঘরের ডাকে সাড়া দিন, যে পথটুকু খোলা আছে সে পথেই। এখনো কোনো পথ খোলা না থাকলে মনের টানটা বাঁচিয়ে রাখুন, আর যে যেতে পারছে তার যাত্রা সহজ করে দিন।"
   }
 };
 

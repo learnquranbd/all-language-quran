@@ -2415,6 +2415,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "22:27": {
+    "sections": [
+      {
+        "h": {
+          "en": "A House, Then a Call",
+          "bn": "আগে ঘর, তারপর ডাক"
+        },
+        "p": [
+          {
+            "en": "Wa-adhdhin fi n-nasi bi-l-hajj: and proclaim the Hajj to the people. The verse before showed Ibrahim (AS) the site of the House and told him to keep it pure for those who circle, stand, bow and prostrate; the reflection on 22:26 follows that charge. Now the House needs its worshippers, and this verse sends for them. Ma'arif al-Qur'an counts it as the third command given to him: associate nothing with Allah, purify the House, and announce the Hajj.",
+            "bn": "ওয়া আযযিন ফিন্নাসি বিলহাজ্জ: আর মানুষের মাঝে হজের ঘোষণা দাও। আগের আয়াতে ইবরাহীম (আঃ)-কে ঘরের জায়গা দেখিয়ে দেওয়া হয়েছে। বলা হয়েছে, যারা তাওয়াফ করে, দাঁড়ায়, রুকু করে আর সিজদা করে, তাদের জন্য ঘরটি পবিত্র রাখতে হবে। ২২:২৬ আয়াতের আলোচনায় সে কথা আছে। এবার ঘরের চাই ইবাদতকারী, আর এ আয়াত তাদের ডেকে আনে। মাআরিফুল কুরআন একে গোনে তাঁকে দেওয়া তৃতীয় হুকুম হিসেবে: আল্লাহর সঙ্গে শরীক কোরো না, ঘর পবিত্র রাখো, আর হজের ঘোষণা দাও।"
+          },
+          {
+            "en": "At-Tabari and al-Baghawi explain adhdhin with the same pair of words, a'lim wa-nadi: inform, and call out. As-Sa'di unfolds it: tell people of the Hajj, call them to it, and carry to the near and the far both its obligation and its merit. The obligation tells people what they owe; the merit gives them a reason to want it. Who owes that duty, and what counts as being able, belongs to 3:97, and the reflection there takes it up.",
+            "bn": "আযযিন শব্দের ব্যাখ্যায় তাবারী আর বাগাভী একই দুটি শব্দ বলেন, আ'লিম ওয়া নাদি: জানিয়ে দাও, আর ডাক দাও। সা'দী কথাটি খুলে দেখান: মানুষকে হজের কথা জানাও, এর দিকে ডাকো, আর কাছের ও দূরের সবার কাছে পৌঁছে দাও এর ফরয হওয়ার কথা এবং এর ফযিলত। ফরযের কথা শুনে মানুষ জানে তার দায় কী। ফযিলতের কথা শুনে তার মনে চাওয়া জাগে। এ দায় কার উপর, আর সামর্থ্য বলতে কী বোঝায়, সে কথা ৩:৯৭ আয়াতের। সেখানকার আলোচনায় তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Voice Is Commanded",
+          "bn": "ডাক দেবেন কে"
+        },
+        "p": [
+          {
+            "en": "Who is being told to call? At-Tabari, Ibn Kathir, al-Muyassar and Ma'arif al-Qur'an read it as Ibrahim (AS), and al-Baghawi and al-Qurtubi also open with him before they turn to other views. At-Tabari ties the words to the verse before: We charged him as well, proclaim the Hajj to the people. He goes on to list differences over how Ibrahim made the call and mentions no other addressee, so his own reading is plain. Ibn Kathir explains it as calling people to \"this House which We have commanded you to build\".",
+            "bn": "ডাকতে বলা হচ্ছে কাকে? তাবারী, ইবন কাসীর, মুয়াসসার ও মাআরিফুল কুরআনের পাঠে তিনি ইবরাহীম (আঃ)। বাগাভী আর কুরতুবীও শুরু করেন তাঁকে দিয়েই, অন্য মতগুলো আনেন তার পরে। তাবারী কথাটিকে আগের আয়াতের সঙ্গে জুড়ে দেন: আমি তাকে এ দায়িত্বও দিয়েছি যে মানুষের মাঝে হজের ঘোষণা দাও। এরপর তিনি ইবরাহীম (আঃ) কীভাবে ডেকেছিলেন, তা নিয়ে মতভেদ আনেন। অন্য কাউকে এ হুকুম দেওয়া হয়েছে, এমন মত তিনি উল্লেখই করেন না। তাই তাঁর নিজের পাঠ স্পষ্ট। ইবন কাসীরের ব্যাখ্যা: মানুষকে ডাকো \"এই ঘরের দিকে, যা বানাতে আমি তোমাকে হুকুম দিয়েছি\"।"
+          },
+          {
+            "en": "Others hear it spoken to the Prophet Muhammad ﷺ. Al-Baghawi reports from al-Hasan that a new statement begins here, and that Muhammad ﷺ is the one commanded, to do this at the Farewell Hajj. Al-Qurtubi gives the same division under \"it is said\": the address to Ibrahim (AS) ends with those who prostrate, and then Allah speaks to Muhammad ﷺ. Next to al-Hasan's view al-Baghawi sets the Prophet's ﷺ own announcement that Hajj has been made obligatory. Muslim records it from Abu Hurayrah (1337), and the reflection on 2:108 gives the wording.",
+            "bn": "অন্যেরা এখানে নবী মুহাম্মদ ﷺ-কে সম্বোধন শোনেন। বাগাভী হাসান থেকে বর্ণনা করেন যে এখান থেকে নতুন কথা শুরু, আর হুকুমটি মুহাম্মদ ﷺ-এর প্রতি, বিদায় হজে তিনি যেন এ ঘোষণা দেন। কুরতুবী 'বলা হয়' কথাটি দিয়ে একই ভাগ দেখান: ইবরাহীম (আঃ)-এর প্রতি সম্বোধন শেষ হয় সিজদাকারীদের কথায়, তারপর আল্লাহ মুহাম্মদ ﷺ-কে বলছেন। হাসানের মতের পাশে বাগাভী নবী ﷺ-এর নিজের ঘোষণাটি রাখেন যে হজ ফরয করা হয়েছে। মুসলিম তা আবূ হুরাইরা (রাঃ) থেকে বর্ণনা করেছেন (১৩৩৭)। এর ভাষ্য আছে ২:১০৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi records a third view, which starts the address to the Prophet ﷺ earlier, at \"associate nothing with Me\" in 22:26; the reflection there takes up that question. He credits it to people of reasoning and gives their argument: the Qur'an was sent down to him, so its addresses are his unless decisive evidence shows otherwise, and Ibrahim (AS) was not present to be addressed. As-Sa'di raises no dispute, yet he says that both of them called people to the Hajj of this House, the Khalil first and after him his descendant Muhammad ﷺ, again and again. This article takes no side.",
+            "bn": "কুরতুবী তৃতীয় একটি মতও লিখে রাখেন। সে মতে নবী ﷺ-এর প্রতি সম্বোধন শুরু হয়েছে আরও আগে, ২২:২৬ আয়াতের \"আমার সঙ্গে কিছু শরীক কোরো না\" থেকেই। সে প্রশ্নের কথা আছে ওই আয়াতের আলোচনায়। কুরতুবী একে বলেন যুক্তি-বিচারের মানুষদের মত, তাদের যুক্তিও দেন: কুরআন নাজিল হয়েছে তাঁর উপর, তাই অকাট্য দলিল না থাকলে সব সম্বোধন তাঁরই প্রতি। আর ইবরাহীম (আঃ) তো সামনে উপস্থিত ছিলেন না। সা'দী কোনো বিতর্ক তোলেন না। তবে তিনি বলেন, দুজনেই মানুষকে এ ঘরের হজের দিকে বারবার ডেকেছেন, আগে খলীল (আঃ), তারপর তাঁর বংশধর মুহাম্মদ ﷺ। এ লেখা কোনো পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise Inside the Order",
+          "bn": "হুকুমের ভেতরেই ওয়াদা"
+        },
+        "p": [
+          {
+            "en": "One man, in one valley, is told to call the people. How he called, and how far his call reached, is the subject of a body of early reports. At-Tabari gathers them at length, from Ibn 'Abbas (RA), Sa'id ibn Jubayr, Mujahid and 'Ikrima ibn Khalid, and they differ among themselves. The commentaries read here give none of them a grading, so this article names the subject and leaves the details aside. What the verse itself states is enough: the call was commanded, and the people would come.",
+            "bn": "এক উপত্যকায় একজন মানুষ, আর তাঁকে বলা হচ্ছে সব মানুষকে ডাকতে। তিনি কীভাবে ডেকেছিলেন, সে ডাক কতদূর পৌঁছেছিল, তা নিয়ে আগের যুগের অনেক বর্ণনা আছে। তাবারী সেগুলো লম্বা করে জড়ো করেছেন ইবন আব্বাস (রাঃ), সাঈদ ইবন জুবাইর, মুজাহিদ আর ইকরিমা ইবন খালিদ থেকে। বর্ণনাগুলো নিজেদের মধ্যে এক নয়। এখানে পড়া তাফসীরগুলো এসবের কোনোটিরই মান জানায় না। তাই এ লেখা শুধু বিষয়টুকু জানায়, খুঁটিনাটি আনে না। আয়াত নিজে যা বলে, সেটুকুই যথেষ্ট: ডাকার হুকুম হয়েছে, আর মানুষ আসবে।"
+          },
+          {
+            "en": "Ya'tuka: they will come to you. The verse passes straight from the order to its outcome. Al-Qurtubi calls this a promise that people would answer the call to the House, some walking and some riding. As-Sa'di writes: when you call them, they will come to you, for Hajj and for 'Umrah. Then he says that what Allah promised has come about: people have come to it on foot and riding, from the east of the earth and from its west. Ma'arif al-Qur'an adds that thousands of years have passed, and people still come as they did in the earliest times.",
+            "bn": "ইয়া'তূকা: তারা তোমার কাছে আসবে। হুকুমের পরেই আয়াত চলে যায় তার ফলে। কুরতুবী একে বলেন ওয়াদা, মানুষ এ ঘরের হজের ডাকে সাড়া দেবে, কেউ হেঁটে, কেউ সওয়ার হয়ে। সা'দী লেখেন, তুমি ডাকলেই তারা তোমার কাছে আসবে, হজ করতে, উমরা করতে। তারপর তিনি বলেন, আল্লাহ যা ওয়াদা করেছিলেন তা ঘটে গেছে। দুনিয়ার পূর্ব আর পশ্চিম থেকে মানুষ এসেছে, পায়ে হেঁটে আর সওয়ার হয়ে। মাআরিফুল কুরআন যোগ করে, হাজার হাজার বছর পেরিয়ে গেছে, মানুষ আজও আসে ঠিক প্রথম যুগের মতোই।"
+          },
+          {
+            "en": "Yet pilgrims come to the Ka'bah. Why does the verse say to you? Al-Qurtubi answers on the reading that the caller is Ibrahim (AS): whoever comes to the Ka'bah as a pilgrim is as if he had come to Ibrahim, because he has answered his call, and there is honour for Ibrahim in that. The honour is a servant's. The worship is for Allah alone, and 22:26 settled that at the start, when the first instruction about the House was to associate nothing with Him.",
+            "bn": "কিন্তু হাজীরা তো আসেন কাবায়। তাহলে আয়াত 'তোমার কাছে' বলল কেন? আহ্বানকারী ইবরাহীম (আঃ), এ পাঠ ধরে কুরতুবী জবাব দেন: যে হজ করতে কাবায় এলো, সে যেন ইবরাহীম (আঃ)-এর কাছেই এলো, কারণ সে তাঁর ডাকে সাড়া দিয়েছে। এতে ইবরাহীম (আঃ)-এর সম্মান আছে। তবে এ সম্মান একজন বান্দার। ইবাদত শুধু আল্লাহর জন্য। ২২:২৬ আয়াত শুরুতেই তা ঠিক করে দিয়েছে, কারণ ঘর নিয়ে প্রথম নির্দেশই ছিল তাঁর সঙ্গে কিছু শরীক না করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Walkers Come First",
+          "bn": "আগে এলো হাঁটা মানুষ"
+        },
+        "p": [
+          {
+            "en": "Rijalan looks like the common word for men, but the commentaries read it as people on foot. At-Tabari says walking on their feet, and al-Baghawi makes it the plural of rajil, a walker. Al-Qurtubi mentions that some took it as men, since it was mostly men who set out for Hajj, and he finds that far-fetched: the next words mean riders, and men and women are both included there. The same word stands in 2:239, for prayer made on foot in time of fear.",
+            "bn": "রিজালান শব্দটি দেখতে পুরুষ বোঝানো চেনা শব্দের মতোই। কিন্তু তাফসীরকারেরা এর অর্থ করেন পায়ে হাঁটা মানুষ। তাবারী বলেন, নিজের পায়ে হেঁটে। বাগাভী একে ধরেন রাজিল, অর্থাৎ পথচারীর বহুবচন। কুরতুবী জানান, কেউ কেউ এর অর্থ করেছেন পুরুষ, কারণ হজে বেশির ভাগ পুরুষেরাই বের হতো। তাঁর চোখে এ অর্থ দূরের, কারণ পরের কথাটি সওয়ারদের নিয়ে, আর তাতে নারী-পুরুষ সবাই আছে। একই শব্দ আছে ২:২৩৯ আয়াতে, ভয়ের সময় পায়ে হেঁটে নামাজের কথায়।"
+          },
+          {
+            "en": "Why are walkers named before riders? Because walking tires them more, says al-Qurtubi. As-Sa'di adds what keeps them moving: they come on their feet min ash-shawq, out of longing. In at-Tabari's report Ibn 'Abbas (RA) says that nothing he had missed grieved him, except that he had not made Hajj on foot, for he had heard Allah say, they will come to you on foot. At-Tabari also has Mujahid saying that Ibrahim and Isma'il (AS) made the Hajj walking. Both are sayings of early Muslims, given here without a grading.",
+            "bn": "সওয়ারদের আগে হাঁটা মানুষের নাম কেন? কুরতুবী বলেন, হাঁটায় তাদের কষ্ট বেশি, তাই। কোন জিনিস তাদের পা চালু রাখে, সা'দী তা যোগ করেন: তারা হেঁটে আসে মিনাশ শাওক, মনের টানে। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, যা কিছু হাতছাড়া হয়েছে তার কোনোটার জন্য তাঁর আফসোস নেই, শুধু এটুকু ছাড়া যে তিনি হেঁটে হজ করেননি। কারণ তিনি আল্লাহকে বলতে শুনেছেন, তারা তোমার কাছে আসবে পায়ে হেঁটে। তাবারী মুজাহিদের কথাও আনেন যে ইবরাহীম ও ইসমাঈল (আঃ) হেঁটে হজ করেছেন। দুটোই আগের যুগের মানুষের কথা, এখানে মান জানা ছাড়াই দেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mounts Thinned by Distance",
+          "bn": "দূরের পথে শীর্ণ বাহন"
+        },
+        "p": [
+          {
+            "en": "Wa-'ala kulli damir: and on every lean mount. At-Tabari says riders on lean camels, and al-Baghawi describes a camel gone thin. Al-Qurtubi gives the reason: the journey has worn it out, so Allah describes the animal by the state in which it reaches Makkah, and the words about the far road explain how it came to be so. Ma'arif al-Qur'an also puts the leanness down to the long distances crossed. Al-Muyassar shades it differently: light of flesh from travel and work, not from emaciation.",
+            "bn": "ওয়া আলা কুল্লি দামির: আর প্রতিটি শীর্ণ বাহনে। তাবারী বলেন, শুকিয়ে যাওয়া উটের পিঠে সওয়ার হয়ে। বাগাভীর বর্ণনায় এমন উট, যা রোগা হয়ে গেছে। কারণটা কুরতুবী বলেন: সফর তাকে ক্লান্ত করে ফেলেছে। মক্কায় পৌঁছার সময় পশুটির যে দশা, আল্লাহ সেই দশাই বর্ণনা করেছেন। আর দূরের পথের কথাটি জানিয়ে দেয়, কেন এমন হলো। মাআরিফুল কুরআনও বলে, লম্বা পথ পাড়ি দিয়েই বাহনগুলো শীর্ণ হয়। মুয়াসসারের পাঠ একটু আলাদা: চলা আর খাটুনিতে শরীর হালকা, হাড্ডিসার নয়।"
+          },
+          {
+            "en": "Then ya'tina, they come, in a form that goes back to the camels. At-Tabari and al-Baghawi explain that every carries a plural sense and that she-camels are intended. Al-Qurtubi finds courtesy in it: the animals are honoured because they set out for the Hajj with their owners, just as 100:1, by the panting runners, honours the horses that run in Allah's way. As-Sa'di pictures her crossing desert after desert without a break, until she reaches the noblest of places.",
+            "bn": "এরপর ইয়া'তীনা, তারা আসে। শব্দের রূপটি ফিরে যায় উটগুলোর দিকে। তাবারী ও বাগাভী বোঝান, 'প্রতিটি' কথার ভেতরে বহুবচনের অর্থ আছে, আর উদ্দেশ্য উটনীরা। কুরতুবী এতে সৌজন্য দেখেন: মালিকের সঙ্গে হজের পথে বেরিয়েছে বলে পশুগুলোকে সম্মান দেওয়া হলো। ঠিক যেমন ১০০:১ আয়াতে হাঁপাতে হাঁপাতে ছোটা ঘোড়ার কসম আল্লাহর পথে দৌড়ানো ঘোড়াদের সম্মান দেয়। সা'দী আঁকেন সেই উটনীর ছবি, একের পর এক মরুভূমি পেরিয়ে না থেমে চলছে, যতক্ষণ না সবচেয়ে সম্মানিত জায়গায় পৌঁছায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Feet or Saddle, No Verdict",
+          "bn": "হাঁটা নাকি সওয়ারি"
+        },
+        "p": [
+          {
+            "en": "Walking and riding are both allowed, al-Qurtubi says, and no one disputes it; scholars differed over which is better, and this article gives no ruling. The verse names them side by side and promises both. The Prophet ﷺ himself rode. Al-Bukhari records it (1514): \"Narrated Ibn `Umar: I saw that Allah's Messenger (ﷺ) used to ride on his Mount at Dhul Hulaifa and used to start saying, 'Labbaik' when the Mount stood upright.\" The commentaries do not attach this narration to the verse, but it lets us see a rider, his mount and the labbayk together.",
+            "bn": "হাঁটা আর সওয়ার হওয়া দুটোই জায়েয, কুরতুবী বলেন, এতে কারও দ্বিমত নেই। কোনটি উত্তম, তা নিয়ে আলেমরা ভিন্ন মত দিয়েছেন, এ লেখা কোনো ফতোয়া দেয় না। আয়াত দুটোর নাম পাশাপাশি নেয়, দুটোরই ওয়াদা করে। নবী ﷺ নিজে সওয়ার হয়েছিলেন। বুখারীতে আছে (১৫১৪), ইবন উমার (রাঃ) বলেন, \"আমি রসূলুল্লাহ ﷺ-কে দেখেছি, তিনি যুল হুলাইফায় তাঁর বাহনে চড়তেন। তারপর বাহন তাঁকে নিয়ে সোজা দাঁড়ালে তিনি উঁচু আওয়াজে লাব্বাইক বলতেন।\" (আমাদের অনুবাদ) তাফসীরগুলো এ বর্ণনাকে আয়াতের সঙ্গে জোড়ে না। তবে এতে একসঙ্গে দেখা যায় সওয়ার, তাঁর বাহন আর লাব্বাইক।"
+          },
+          {
+            "en": "Nor does naming the walkers first ask anyone for pain. Al-Bukhari has a general narration from Anas (RA) (1865), also not tied to this verse. The Prophet ﷺ saw an old man walking, held up between his two sons. He asked about him and was told that the man had vowed to go on foot. He said that Allah had no need for this man to torment himself, and told him to ride. As-Sa'di remembers the walkers of this verse for their longing; hardship sought for its own sake is another matter.",
+            "bn": "হাঁটা মানুষের নাম আগে এসেছে বলে কারও কাছে কষ্ট চাওয়া হয়নি। বুখারীতে আনাস (রাঃ) থেকে একটি সাধারণ বর্ণনা আছে (১৮৬৫), সেটিও এ আয়াতের সঙ্গে জোড়া নয়। নবী ﷺ দেখলেন, এক বৃদ্ধ তাঁর দুই ছেলের মাঝে ভর দিয়ে হাঁটছেন। তিনি জানতে চাইলেন, কী হয়েছে। লোকেরা জানাল, তিনি হেঁটে যাওয়ার মানত করেছেন। নবী ﷺ বললেন, এ মানুষটি নিজেকে কষ্ট দেবে, আল্লাহর তা কোনো দরকার নেই। তাঁকে তিনি সওয়ার হতে বললেন। সা'দী এ আয়াতের হাঁটা মানুষদের মনে রাখেন তাদের মনের টানের জন্য। শুধু কষ্টের জন্য কষ্ট করা আলাদা কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Out of Every Deep Pass",
+          "bn": "গভীর গিরিপথ পেরিয়ে"
+        },
+        "p": [
+          {
+            "en": "Min kulli fajjin 'amiq: from every deep pass. A fajj, al-Qurtubi says, is a wide road, and Ibn Kathir compares 21:31, where the plural fijaj is used of roads on the earth. 'Amiq is the word for depth, yet here the early authorities read it as far. At-Tabari has this from Ibn 'Abbas (RA) and Qatada, and explains the whole phrase as every road, place and way that is distant. Al-Qurtubi joins the two senses: a well is called 'amiqa when its bottom is far away. As-Sa'di says simply, from every distant land.",
+            "bn": "মিন কুল্লি ফাজ্জিন আমীক: প্রতিটি গভীর গিরিপথ থেকে। কুরতুবী বলেন, ফাজ্জ মানে চওড়া রাস্তা। ইবন কাসীর মিলিয়ে দেখান ২১:৩১ আয়াতের সঙ্গে, যেখানে এর বহুবচন ফিজাজ এসেছে জমিনের পথ বোঝাতে। আমীক শব্দটি গভীরতার, তবু এখানে আগের যুগের আলেমরা এর অর্থ করেছেন দূর। তাবারী এটি বর্ণনা করেন ইবন আব্বাস (রাঃ) ও কাতাদা থেকে। পুরো কথাটির অর্থ তিনি করেন, দূরের প্রতিটি রাস্তা, জায়গা আর পথ থেকে। কুরতুবী দুটি অর্থ মিলিয়ে দেন: যে কুয়ার তলা অনেক দূরে, তাকেই বলে আমীকা। সা'দী সোজা কথায় বলেন, দূরের প্রতিটি দেশ থেকে।"
+          },
+          {
+            "en": "Some scholars noticed that the verse has walkers and mounts but no mention of the sea. The answer in al-Qurtubi's commentary is that Makkah does not lie on a shore where people could arrive by ship. Whoever crosses a sea must still come the last stretch on foot or on a lean mount, so the verse names only the two ways of arriving. Every route, by land or by water, is gathered at the same final approach to the House.",
+            "bn": "কোনো কোনো আলেম খেয়াল করেছেন, আয়াতে হাঁটা মানুষ আছে, বাহন আছে, কিন্তু সমুদ্রের কথা নেই। কুরতুবীর তাফসীরে এর জবাব আছে: মক্কা এমন কোনো সমুদ্রতীরে নয় যে মানুষ জাহাজে করে সেখানে পৌঁছাবে। যে সমুদ্র পাড়ি দেয়, তাকেও শেষ পথটুকু আসতে হয় পায়ে হেঁটে বা শীর্ণ বাহনে চড়ে। তাই আয়াত শুধু পৌঁছানোর দুটি ধরনের নাম নিয়েছে। স্থলের হোক বা পানির, সব পথ শেষে এসে মেলে ঘরের দিকে যাওয়া একই পথে।"
+          },
+          {
+            "en": "Ibn Kathir sets this verse beside Ibrahim's (AS) prayer in 14:37, that hearts among the people be made to incline towards his family at the House. There is no one among the people of Islam, he says, who does not long to see the Ka'bah and circle it. The prayer asked for hearts, and here come the feet and the mounts; the reflection on 14:37 stays with the prayer. The sentence then runs on into 22:28, which says what the travellers come to witness.",
+            "bn": "ইবন কাসীর এ আয়াতকে রাখেন ১৪:৩৭ আয়াতে ইবরাহীম (আঃ)-এর দোয়ার পাশে। সেখানে তিনি চেয়েছিলেন, কিছু মানুষের অন্তর যেন ঘরের কাছে রেখে যাওয়া তাঁর পরিবারের দিকে ঝুঁকে পড়ে। ইবন কাসীর বলেন, মুসলিমদের মধ্যে এমন কেউ নেই, কাবা দেখার আর তাওয়াফ করার জন্য যার মন কাঁদে না। দোয়ায় চাওয়া হয়েছিল অন্তর, এখানে চলে এলো পা আর বাহন। দোয়াটির কথা আছে ১৪:৩৭ আয়াতের আলোচনায়। এরপর বাক্যটি গড়িয়ে যায় ২২:২৮ আয়াতে। মুসাফিরেরা কী দেখতে আসে, সেখানে তা বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Those Still at Home",
+          "bn": "যাঁরা ঘরেই রয়ে গেলেন"
+        },
+        "p": [
+          {
+            "en": "Not everyone who longs to go can go. Al-Bukhari (1782) has a narration from Ibn 'Abbas (RA), general and not tied to this verse. The Prophet ﷺ asked a woman of the Ansar what had kept her from making Hajj with them. Her husband and son had ridden off on one camel, she said, and the other was left behind for drawing water. He told her to make 'Umrah when Ramadan came, for 'Umrah in Ramadan equals a Hajj in reward, or words close to that. It is given here for its gentleness, not as a ruling on a Hajj still owed.",
+            "bn": "যেতে মন চায়, এমন সবার যাওয়া হয় না। বুখারীতে (১৭৮২) ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা আছে। সেটি সাধারণ, এ আয়াতের সঙ্গে জোড়া নয়। নবী ﷺ আনসারদের এক মহিলাকে জিজ্ঞেস করলেন, তাঁদের সঙ্গে হজ করতে তাঁর বাধা কী ছিল। তিনি জানালেন, এক উটে চড়ে গেছেন তাঁর স্বামী ও ছেলে, আরেকটা রেখে গেছেন পানি টানার জন্য। নবী ﷺ তাঁকে বললেন রমযান এলে উমরা করতে, কারণ রমযানের উমরা সওয়াবে হজের সমান, অথবা এর কাছাকাছি কিছু। বর্ণনাটি এখানে এর কোমলতার জন্য আনা, বাকি থাকা কোনো হজের ফতোয়া হিসেবে নয়।"
+          },
+          {
+            "en": "If you are one of those who cannot go, your longing is not hidden from the One who commanded this call. The duty itself rests on whoever is able to find a way (3:97). The reflection on 2:197 takes up the pilgrim's provision, the one on 2:196 being stopped on the road, and the one on 9:91 those held back by an excuse. Someone setting out can carry another person's name in their du'a, and someone staying behind can ease a traveller's way.",
+            "bn": "আপনি যদি তাদের একজন হন যারা যেতে পারছেন না, তবে জেনে রাখুন, এ ডাকের হুকুম যিনি দিয়েছেন, আপনার মনের টান তাঁর কাছে গোপন নয়। দায়টা তার উপর, যে সেখানে পৌঁছার সামর্থ্য রাখে (৩:৯৭)। হাজীর পাথেয়ের কথা আছে ২:১৯৭ আয়াতের আলোচনায়, পথে আটকে যাওয়ার কথা ২:১৯৬ আয়াতের আলোচনায়, আর ওজর যাদের আটকে রাখে তাদের কথা ৯:৯১ আয়াতের আলোচনায়। যে রওনা হচ্ছে, সে দোয়ায় আরেকজনের নাম সঙ্গে নিতে পারে। যে রয়ে গেল, সে কোনো মুসাফিরের পথ সহজ করে দিতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "22:28": {
     "sections": [
       {
