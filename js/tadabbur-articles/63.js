@@ -895,6 +895,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "63:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words They Chose",
+          "bn": "বেছে নেওয়া দুটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Yaquluna la'in raja'na ila al-Madinati la-yukhrijanna al-a'azzu minha al-adhall: they say, if we return to al-Madinah, the more honoured will surely expel from it the more humble. Of the verse's 17 Arabic words, the first part repeats a sentence spoken on a journey, the second is Allah's reply, and the last tells what the speakers did not know. It follows directly on 63:7, where the same people said not to spend on those around the Messenger ﷺ. There the plan was hunger. Here it is expulsion.",
+            "bn": "ইয়াকূলূনা লাইন রাজা'না ইলাল মাদীনাতি লাইউখরিজান্নাল আআযযু মিনহাল আযাল্ল: তারা বলে, আমরা মদীনায় ফিরলে সম্মানীরা হীনদের সেখান থেকে বের করে দেবেই। আরবিতে ১৭ শব্দের এই আয়াতের শুরুতে আছে সফরের পথে বলা একটা কথা, তারপর আল্লাহর জবাব, আর শেষে আছে বক্তারা কী জানত না। ঠিক আগের আয়াত ৬৩:৭-এ এই লোকেরাই বলেছিল, রসূল ﷺ-এর কাছে যারা আছে তাদের পেছনে খরচ কোরো না। সেখানে ফন্দি ছিল না খাইয়ে রাখার। এখানে ফন্দি বের করে দেওয়ার।"
+          },
+          {
+            "en": "At-Tabari takes the speakers to be the hypocrites described earlier, and relays from Ibn 'Abbas (RA) that 'Abdullah ibn Ubayy said it, with some of the hypocrites alongside him. Al-Qurtubi says that the speaker is Ibn Ubayy. The verse gives no name. Commenting on 21:57, al-Qurtubi points to this very verse as a case where one man's words are told in the plural because others approved of them. A sentence can belong to those who nod at it as well.",
+            "bn": "তাবারী বলেন, কথাটা সেই মুনাফিকদের, সূরার শুরু থেকে যাদের বর্ণনা চলছে। ইবন আব্বাস (রাঃ) থেকে তিনি আনেন, কথাটা বলেছিল আবদুল্লাহ ইবন উবাই, আর তার সঙ্গে ছিল কিছু মুনাফিক। কুরতুবীও বলেন, বক্তা ইবন উবাই। আয়াত কিন্তু কারও নাম নেয় না। ২১:৫৭ আয়াতের আলোচনায় কুরতুবী এই আয়াতকেই নজির হিসেবে আনেন: একজনের কথাও বহুবচনে বলা হয়, যখন অন্যরা তাতে সায় দেয়। কথা তাহলে শুধু যে বলে তার নয়, যারা মাথা নাড়ে তাদেরও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Boast Without Names",
+          "bn": "নাম না নিয়ে বড়াই"
+        },
+        "p": [
+          {
+            "en": "The sentence names neither side. Ma'arif al-Qur'an says the words were ambiguous, though the intention was clear: he called himself and the natives of Madinah honourable, and the Prophet ﷺ and the Emigrants the opposite. As-Sa'di draws the first circle smaller: in the man's claim the honoured ones were himself and his brothers among the hypocrites, and the humbled were the Messenger of Allah ﷺ and those with him. The Muyassar speaks of two parties: our party, the more honoured, will drive out the party of the believers.",
+            "bn": "কথাটায় কোনো পক্ষের নাম নেই। মাআরিফুল কুরআন বলে, শব্দগুলো ছিল অস্পষ্ট, কিন্তু মতলব ছিল পরিষ্কার। সে সম্মানী বলেছিল নিজেকে আর মদীনার আদি বাসিন্দাদের, আর নবী ﷺ ও মুহাজিরদের বলেছিল তার উল্টোটা। সা'দী প্রথম দলটাকে আরও ছোট করে আনেন। তাঁর মতে, লোকটার দাবিতে সম্মানী ছিল সে নিজে আর তার মুনাফিক ভাইয়েরা, আর হীন ছিলেন আল্লাহর রসূল ﷺ ও তাঁর সঙ্গীরা। মুয়াসসার বলে দুই দলের কথা: আমাদের সম্মানী দল মুমিনদের দলকে বের করে দেবে।"
+          },
+          {
+            "en": "The difference matters for fairness. Ma'arif al-Qur'an says he was provoking the Helpers, the Ansar, against the Emigrants. That is one man using a people's name, not a people speaking. In Ibn Ishaq's account, which at-Tabari carries without a grading, the boy who took these words to the Prophet ﷺ had been sitting among Ibn Ubayy's own people, and Usayd ibn Hudayr, who answered them, was himself of the Ansar. The verse then places honour with the believers, and draws no line between Ansar and Emigrant.",
+            "bn": "ইনসাফের খাতিরে এই পার্থক্যটা খেয়াল রাখা দরকার। মাআরিফুল কুরআন বলে, সে আনসারদের উসকে দিচ্ছিল মুহাজিরদের বিরুদ্ধে। মানে একজন লোক একটা জনগোষ্ঠীর নাম ভাঙাচ্ছিল, জনগোষ্ঠী নিজে কথা বলছিল না। ইবন ইসহাকের বর্ণনাটি তাবারী আনেন, তবে কোনো মান উল্লেখ করেন না। সেখানে যে কিশোর কথাটা নবী ﷺ-এর কাছে পৌঁছে দেয়, সে বসে ছিল ইবন উবাইয়ের নিজের লোকদের মাঝেই। আর এ কথার জবাব দেন যে উসাইদ ইবন হুদাইর, তিনিও আনসারী। এরপর আয়াত সম্মান রাখে মুমিনদের কাছে, আনসার আর মুহাজিরের মাঝে কোনো দাগ টানে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Set the Words Loose",
+          "bn": "কথাটা উঠল যেভাবে"
+        },
+        "p": [
+          {
+            "en": "The setting is told at 63:7, and its last scene at 63:5: on a campaign, a quarrel broke out between one of the Emigrants and one of the Ansar, and Ibn Ubayy spoke. What touches this verse directly is that two sound reports in al-Bukhari carry its very sentence as his, one from Jabir ibn 'Abdullah (RA) (4905) and one from Zayd ibn Arqam (RA) (4901). In Zayd's report the revelation runs from the opening of the surah down to these words.",
+            "bn": "প্রেক্ষাপটটা বলা আছে ৬৩:৭ আয়াতের আলোচনায়, আর তার শেষ দৃশ্য ৬৩:৫-এ: এক অভিযানে একজন মুহাজির আর একজন আনসারীর ঝগড়া বাধে, আর তখন মুখ খোলে ইবন উবাই। এই আয়াতের সঙ্গে সরাসরি যা জড়িত তা হলো, বুখারীর দুটি সহীহ বর্ণনায় ঠিক এই বাক্যটাই তার মুখের কথা হিসেবে এসেছে। একটি জাবির ইবন আবদুল্লাহ (রাঃ) থেকে (৪৯০৫), অন্যটি যায়দ ইবন আরকাম (রাঃ) থেকে (৪৯০১)। যায়দের বর্ণনায় আছে, ওহি নেমেছিল সূরার শুরু থেকে এই কথাগুলো পর্যন্ত।"
+          },
+          {
+            "en": "Which campaign it was, the sources do not agree. Al-Baghawi reads if we return as returning from the campaign against Banu al-Mustaliq. As-Sa'di names al-Muraysi', the water where that campaign was fought. In at-Tirmidhi's version of Jabir's report (3315), the narrator Sufyan says that people hold it was Banu al-Mustaliq. But in another report there, from Zayd (3314), the sentence was spoken during the campaign of Tabuk. At-Tirmidhi grades both hasan sahih. The two routes of al-Bukhari named above give no campaign, and this article does not choose.",
+            "bn": "সফরটা কোন অভিযানের, তা নিয়ে উৎসগুলো এক নয়। বাগাভী 'আমরা ফিরলে' কথাটার মানে করেন বনু মুস্তালিকের অভিযান থেকে ফেরা। সা'দী নাম নেন মুরাইসির, এ সেই পানির ঘাট যেখানে ওই অভিযানের লড়াই হয়। জাবিরের বর্ণনাটি তিরমিযীতেও আছে (৩৩১৫)। সেখানে বর্ণনাকারী সুফিয়ান বলেন, লোকদের মতে এটা বনু মুস্তালিকের অভিযান। কিন্তু তিরমিযীতেই যায়দের আরেক বর্ণনায় (৩৩১৪) কথাটা বলা হয় তাবুক অভিযানে। দুটিকেই তিরমিযী হাসান সহীহ বলেছেন। উপরে বুখারীর যে দুটি সনদের কথা এলো, তাতে অভিযানের নাম নেই। এ লেখাও কোনো একটা বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Son and Two Words",
+          "bn": "এক ছেলে আর সেই দুটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Ibn Ubayy had a son, also named 'Abdullah. In at-Tirmidhi (3315), when Jabir's report is over, one more line follows. It is introduced only as the words of someone other than 'Amr, who had narrated the rest: \"So his son, Abdullah bin Abdullah, said: ‘By Allah! You shall not return until you say that you are the mean and that the Messenger of Allah is the honorable.’ So he did so.\" At-Tirmidhi grades the hadith hasan sahih, but the person who passed on this closing line is not named.",
+            "bn": "ইবন উবাইয়ের এক ছেলে ছিলেন, তাঁর নামও আবদুল্লাহ। তিরমিযীতে (৩৩১৫) জাবিরের বর্ণনা শেষ হওয়ার পর আরও একটি বাক্য আছে। বাকি বর্ণনাটা আমরের, কিন্তু এই বাক্যের আগে শুধু বলা হয়েছে, এটা আমর ছাড়া অন্য কারও কথা: \"তখন তার ছেলে আবদুল্লাহ ইবন আবদুল্লাহ তাকে বললেন: আল্লাহর কসম, আপনি ফিরতে পারবেন না, যতক্ষণ না স্বীকার করেন যে আপনিই হীন আর আল্লাহর রসূল ﷺ-ই সম্মানী। সে তা-ই করল।\" (আমাদের অনুবাদ) তিরমিযী হাদীসটিকে হাসান সহীহ বলেছেন। তবে শেষ বাক্যটি কার কাছ থেকে পাওয়া, তার নাম নেই।"
+          },
+          {
+            "en": "Other commentaries give the scene in other forms, none of them with a grading. Al-Qurtubi, under the words it is reported, has the son swear that his father would not enter Madinah until he said that the Messenger of Allah ﷺ was the more honoured and he himself the more humble, and the father said it. In Ibn Kathir, from 'Ikrimah, Ibn Zayd and others, the son waits at the city's entrance until the Messenger of Allah ﷺ gives his father leave to pass.",
+            "bn": "অন্য তাফসীরে দৃশ্যটা অন্যভাবে আসে, আর কোনোটির সঙ্গেই মান উল্লেখ নেই। কুরতুবী 'বর্ণিত আছে' বলে আনেন, ছেলে কসম করে বাবাকে বলেন, 'আল্লাহর রসূল ﷺ-ই বেশি সম্মানী আর আমিই বেশি হীন', এ কথা না বলা পর্যন্ত আপনি মদীনায় ঢুকতে পারবেন না। বাবা তা বলেছিল। ইবন কাসীর ইকরিমা, ইবন যায়দ ও অন্যদের থেকে আনেন, ছেলে মদীনার প্রবেশপথে দাঁড়িয়ে থাকেন, যতক্ষণ না আল্লাহর রসূল ﷺ তাঁর বাবাকে ঢোকার অনুমতি দেন।"
+          },
+          {
+            "en": "One reported line keeps this from being read as contempt. In Ibn Ishaq's account, which at-Tabari and Ibn Kathir carry with no grading, the son says that all of Khazraj knew no man more dutiful to his father than he was. What the reports share is small: he wanted two words put back where they belonged. It was one son, in one crisis, over one sentence, and it hands nobody a licence to shame a parent.",
+            "bn": "একটি বর্ণনার কারণে এটাকে বাবার প্রতি অবজ্ঞা বলে পড়া যায় না। তাবারী ও ইবন কাসীর ইবন ইসহাকের যে বর্ণনা আনেন, কোনো মান উল্লেখ না করে, সেখানে ছেলে বলেন, গোটা খাযরাজ জানে, বাবার প্রতি তাঁর চেয়ে বেশি অনুগত ছেলে তাদের মাঝে আর নেই। সব বর্ণনায় যেটুকু মেলে তা সামান্যই: তিনি চেয়েছিলেন দুটি শব্দ ঠিক জায়গায় ফিরে যাক। এক ছেলে, এক সংকট, একটা কথা। বাবা-মাকে অপমান করার কোনো ছাড়পত্র এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Boast Turned Back",
+          "bn": "বড়াই ফিরল বক্তার দিকেই"
+        },
+        "p": [
+          {
+            "en": "Wa lillahi al-'izzatu wa li-rasulihi wa lil-mu'minin: and to Allah belongs honour, and to His Messenger, and to the believers. Ma'arif al-Qur'an sees the boast turned back on the man who made it. If the truly honoured are to drive out the truly humbled, the sentence goes against its own speaker, because all honour belongs to Allah, His Messenger and the believers. As-Sa'di says the matter was the reverse of what this hypocrite said.",
+            "bn": "ওয়া লিল্লাহিল ইযযাতু ওয়া লিরাসূলিহী ওয়া লিলমু'মিনীন: অথচ সম্মান আল্লাহর, তাঁর রসূলের আর মুমিনদের। মাআরিফুল কুরআন দেখায়, বড়াইটা এখানে ফিরে গেছে যে করেছিল তার দিকেই। সত্যিকার সম্মানীরাই যদি সত্যিকার হীনদের বের করে, তাহলে কথাটা যায় বক্তার নিজের বিরুদ্ধে। কারণ সব সম্মান আল্লাহর, তাঁর রসূলের আর মুমিনদের। সা'দী বলেন, ব্যাপারটা ছিল এই মুনাফিক যা বলেছে তার ঠিক উল্টো।"
+          },
+          {
+            "en": "In Ibn Ishaq's account, which at-Tabari gives with a chain and no grading, Usayd ibn Hudayr (RA) heard what had been said and told the Messenger of Allah ﷺ: he is the humbled, and you are the honoured. Then he asked him to be gentle with the man. Ibn Ubayy's people had been stringing beads to crown him, Usayd said, and he felt that a kingdom had been taken from him. Usayd set the words right and still left room for pity.",
+            "bn": "তাবারী ইবন ইসহাকের বর্ণনাটি সনদসহ আনেন, তবে মান উল্লেখ করেন না। সেখানে উসাইদ ইবন হুদাইর (রাঃ) কথাটা শুনে আল্লাহর রসূল ﷺ-কে বলেন: হীন তো সে, আর সম্মানী আপনি। এরপর তিনি অনুরোধ করেন লোকটার সঙ্গে নরম হতে। উসাইদ বলেন, ইবন উবাইয়ের লোকেরা তাকে মুকুট পরানোর জন্য পুঁতি গাঁথছিল, তাই তার মনে হয়, তার রাজত্ব কেড়ে নেওয়া হয়েছে। উসাইদ শব্দ দুটো ঠিক জায়গায় বসালেন, আবার মায়ার জায়গাটুকুও রাখলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Honour, in Each One's Words",
+          "bn": "কার ভাষায় সম্মান কী"
+        },
+        "p": [
+          {
+            "en": "What is 'izza here? At-Tabari takes it as power. By al-a'azz, he says, they meant the stronger and the mightier, and the 'izza that belongs to Allah is shidda and quwwa, might and strength. His examples of the root from everyday Arabic are in the reflection on 4:139. Al-Qurtubi, too, sets 'izza beside protection and strength when he says that all three belong to Allah.",
+            "bn": "ইযযত বলতে এখানে কী বোঝায়? তাবারীর কাছে এর মানে শক্তি। তিনি বলেন, আল-আআযয বলে তারা বোঝাতে চেয়েছিল যে বেশি শক্ত, বেশি ক্ষমতাবান। আর আল্লাহর যে ইযযত, তা হলো শিদ্দা ও কুওয়া, প্রতাপ আর শক্তি। শব্দটির মূল বোঝাতে রোজকার আরবি থেকে তিনি যে উদাহরণ দেন, তা আছে ৪:১৩৯-এর আলোচনায়। কুরতুবীও ইযযতের পাশে রাখেন সুরক্ষা আর শক্তিকে, আর বলেন, তিনটিই আল্লাহর।"
+          },
+          {
+            "en": "Al-Baghawi gives a separate meaning each time. Allah's 'izza is His subduing of all that is beneath Him. His Messenger's is the raising of his religion above all religions. The believers' is Allah's help to them against their enemies. The Muyassar stresses the limit: it belongs to Allah, to His Messenger ﷺ and to those who believe in Allah and His Messenger, and not to others. As-Sa'di says whose it is: the believers are the honoured ones.",
+            "bn": "বাগাভী প্রতিবার ইযযতের আলাদা মানে দেন। আল্লাহর ইযযত হলো তাঁর নিচে যা কিছু আছে সবকিছুর উপর তাঁর প্রবল কর্তৃত্ব। তাঁর রসূলের ইযযত হলো তাঁর দ্বীনকে সব দ্বীনের উপরে তুলে ধরা। আর মুমিনদের ইযযত হলো শত্রুর বিরুদ্ধে আল্লাহর সাহায্য পাওয়া। মুয়াসসার জোর দেয় সীমার উপর: এ সম্মান আল্লাহর, তাঁর রসূল ﷺ-এর, আর যারা আল্লাহ ও তাঁর রসূলে ঈমান রাখে তাদের, অন্য কারও নয়। সা'দী বলেন সম্মানটা কার: মুমিনরাই সম্মানী।"
+          },
+          {
+            "en": "So the emphasis shifts from one commentary to the next, and this article takes no side between them. Two neighbouring questions have their own places. How honour can be wholly Allah's and yet be given to others is taken up at 10:65. How a person should go about seeking it is the subject of 35:10. What this verse adds is the scene: honour claimed aloud by someone who did not have it.",
+            "bn": "একেক তাফসীরে জোরটা তাহলে একেক জায়গায়, আর এ লেখা এগুলোর মাঝে কোনো পক্ষ নেয় না। কাছাকাছি দুটি প্রশ্নের জবাব আছে অন্য জায়গায়। সব সম্মান আল্লাহর হয়েও তা অন্যরা কীভাবে পায়, সে আলোচনা ১০:৬৫-এ। আর মানুষ সম্মান খুঁজবে কোন পথে, সেটা ৩৫:১০-এর বিষয়। এই আয়াত যোগ করে একটা দৃশ্য: যার কাছে সম্মান ছিল না, সে-ই গলা তুলে তার দাবি করছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sure of His Rank, and Wrong",
+          "bn": "নিজের মর্যাদা নিয়ে ভুল হিসাব"
+        },
+        "p": [
+          {
+            "en": "Wa lakinna al-munafiqina la ya'lamun: but the hypocrites do not know. At-Tabari supplies the object: they do not know that. Al-Baghawi adds that had they known, they would not have said such a thing. The Muyassar traces it to the extremity of their ignorance. As-Sa'di says they claimed to be the honoured ones because they were deceived by the falsehood they were upon.",
+            "bn": "ওয়া লাকিন্নাল মুনাফিকীনা লা ইয়া'লামূন: কিন্তু মুনাফিকরা জানে না। কী জানে না? তাবারী বলেন, এ কথাটাই। বাগাভী যোগ করেন, জানলে তারা এমন কথা বলত না। মুয়াসসার এর কারণ দেখায় তাদের চরম অজ্ঞতা। সা'দী বলেন, যে বাতিলের উপর তারা ছিল, তা-ই তাদের ধোঁকায় ফেলেছিল, তাই তারা নিজেদের সম্মানী বলে দাবি করেছিল।"
+          },
+          {
+            "en": "63:7 ended with a different verb, la yafqahun, they do not understand, and the reflection there left the change unexplained. Ma'arif al-Qur'an, on this verse, offers a reason. To think oneself the provider of others is irrational, so it shows a lack of understanding. Honour and dishonour, on the other hand, can fall to anyone's lot, so a mistake about them is ignorance of the facts. The other commentaries read here do not raise the question.",
+            "bn": "৬৩:৭ শেষ হয়েছিল অন্য ক্রিয়ায়: লা ইয়াফকাহূন, তারা বোঝে না। শব্দ কেন বদলাল, সেখানকার আলোচনায় তা খোলা রাখা হয়েছিল। এই আয়াতে মাআরিফুল কুরআন একটা কারণ দেখায়। কেউ যদি ভাবে সে-ই অন্যদের রিজিক দেয়, তা একেবারেই যুক্তিহীন, তাই সেটা বোঝার অভাব। কিন্তু সম্মান বা অসম্মান যে কারও ভাগেই আসতে পারে। তাই এ নিয়ে ভুল করা মানে আসল অবস্থাটা না জানা। এখানে পড়া অন্য তাফসীরগুলো প্রশ্নটা তোলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If You Were the One Belittled",
+          "bn": "যাকে ছোট করা হয়েছে, তার জন্য"
+        },
+        "p": [
+          {
+            "en": "Some readers know this sentence from the other side. Someone weighed your money, your family, your accent or your address, and let you know that you were the one who should go. The Emigrants had already lost a great deal: 59:8 says they were driven out of their homes and their property. Now a man spoke of driving them out once more. This verse answers for them, and counts them among the honoured.",
+            "bn": "কোনো কোনো পাঠক এ কথাটা চেনেন উল্টো দিক থেকে। কেউ আপনার টাকা, বংশ, কথার টান বা ঠিকানা মেপে বুঝিয়ে দিয়েছে, এখানে আপনার জায়গা নেই। মুহাজিররা এর আগেই অনেক কিছু হারিয়েছিলেন। ৫৯:৮ বলছে, নিজেদের ঘরবাড়ি আর সম্পদ থেকে তাঁদের বের করে দেওয়া হয়েছিল। এবার একজন বলল তাঁদের আরও একবার তাড়ানোর কথা। এই আয়াত তাঁদের হয়ে জবাব দেয়, আর তাঁদের গোনে সম্মানীদের মাঝে।"
+          },
+          {
+            "en": "Al-Qurtubi names the false measure: they imagined that honour came with much wealth and many followers. The verse's own list mentions neither, and it says nothing of lineage or birthplace. It names Allah, His Messenger and the believers, and a believer with an empty purse stands in that last word as fully as a chief. That last step is this article's own reflection. Whoever wrote you off was measuring with something this verse does not use.",
+            "bn": "মাপকাঠিটা কোথায় ভুল, কুরতুবী তা বলে দেন: তারা ভেবেছিল, সম্মান আসে অনেক সম্পদ আর অনেক অনুসারী থেকে। আয়াতের তালিকায় এ দুটির একটিও নেই। বংশের কথা নেই, জন্মস্থানের কথাও নেই। আছে আল্লাহ, তাঁর রসূল আর মুমিনরা। যে মুমিনের পকেট খালি, শেষ শব্দটার ভেতরে সেও ঠিক ততখানি আছে, যতখানি আছে কোনো সরদার। শেষের এই কথাটুকু এ লেখার নিজের ভাবনা। যে আপনাকে বাতিলের খাতায় ফেলেছে, সে মেপেছে এমন কিছু দিয়ে, যা এই আয়াত ব্যবহারই করে না।"
+          },
+          {
+            "en": "One sound narration, not tied to this verse, holds the same measure. In al-Bukhari (6447) two men pass by the Prophet ﷺ, one from the nobles and one a poor Muslim whom people would not listen to. The Prophet ﷺ ranks the poor man far above the other; the wording is at 26:111. So you do not have to win an argument about your worth. Nor do you need to find someone lower than yourself to send away.",
+            "bn": "একটি সহীহ হাদীসে একই মাপকাঠি আছে, যদিও সেটি এই আয়াতের সঙ্গে বাঁধা নয়। বুখারীতে (৬৪৪৭) দুজন মানুষ নবী ﷺ-এর পাশ দিয়ে যান। একজন অভিজাত, অন্যজন এমন এক গরিব মুসলিম, যাঁর কথা লোকে শুনবে না। নবী ﷺ গরিব মানুষটিকেই অনেক উপরে রাখেন। হাদীসটির ভাষা আছে ২৬:১১১-এর আলোচনায়। নিজের মূল্য প্রমাণ করতে আপনাকে তাই তর্কে জিততে হবে না। তাড়িয়ে দেওয়ার জন্য নিজের চেয়ে নিচু কাউকে খুঁজতেও হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pointed at No One Living",
+          "bn": "জীবিত কারও দিকে আঙুল নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what its text describes: words spoken by hypocrites in the Prophet's ﷺ lifetime, whose hearts Allah disclosed. Nobody may call a living person a hypocrite by this verse. It licenses nothing against any person, tribe, people or community, whatever their faith, and it is no warrant for driving anyone from a home, a mosque or a country. 63:1 and 63:4 carry the same limit. What settled this matter was revelation, and no reader holds that knowledge.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি সেটুকুরই বর্ণনা, যা তার শব্দে আছে: নবী ﷺ-এর জীবদ্দশায় মুনাফিকদের বলা একটা কথা, যাদের অন্তরের খবর আল্লাহ নিজে জানিয়ে দিয়েছিলেন। এই আয়াত দিয়ে জীবিত কোনো মানুষকে মুনাফিক বলার অধিকার কারও নেই। কোনো ব্যক্তি, গোত্র, জাতি বা সম্প্রদায়ের বিরুদ্ধে, তাদের ধর্ম যা-ই হোক, এ আয়াত কোনো অনুমতি দেয় না। কাউকে ঘর, মসজিদ বা দেশ থেকে তাড়ানোর দলিলও এটা নয়। ৬৩:১ ও ৬৩:৪-এর আলোচনাতেও এই একই সীমা টানা আছে। এ ঘটনার মীমাংসা করেছিল ওহি, আর সে জ্ঞান কোনো পাঠকের হাতে নেই।"
+          },
+          {
+            "en": "What stays with the reader is how easy the trick is. Two words are laid out, and the listeners work out which is his. It is still done with a tone, a seating plan, a joke about where someone comes from. Before I rank myself above another person, I can ask who gave me the scale. The next verse, 63:9, turns to the believers and names wealth and children, two things people often rank each other by, as what may divert them from remembering Allah.",
+            "bn": "পাঠকের জন্য যা থেকে যায় তা হলো, কৌশলটা কত সহজ। দুটি শব্দ সামনে রেখে দেওয়া হয়, কোনটা বক্তার নিজের তা শ্রোতারাই বুঝে নেয়। আজও এমন হয় গলার সুরে, কাকে কোথায় বসানো হলো তাতে, কারও বাড়ি কোথায় তা নিয়ে ঠাট্টায়। কাউকে নিজের নিচে রাখার আগে নিজেকে জিজ্ঞেস করা যায়, এই দাঁড়িপাল্লা আমাকে কে দিল? পরের আয়াত ৬৩:৯ ফেরে মুমিনদের দিকে। সেখানে নাম আসে সম্পদ আর সন্তানের, যা দিয়ে মানুষ প্রায়ই একে অন্যকে মাপে। সাবধান করা হয়, এগুলো যেন আল্লাহর স্মরণ থেকে সরিয়ে না দেয়।"
+          }
+        ]
+      }
+    ]
+  },
   "63:9": {
     "sections": [
       {

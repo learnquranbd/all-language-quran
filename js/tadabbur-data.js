@@ -71423,6 +71423,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Thank Allah today for the faith others will one day long for, guard it to the end, and if you have been away, turn back while the door is open.",
     "lessonBn": "যে ঈমানের জন্য মানুষ একদিন আফসোস করবে, তার জন্য আজই আল্লাহর শোকর করুন, শেষ পর্যন্ত তা আগলে রাখুন। আর দূরে সরে গিয়ে থাকলে দরজা খোলা থাকতেই ফিরে আসুন।"
+  },
+  "63:8": {
+    "reflectionEn": "They were on the road when someone said it: once we are home, the honoured will throw out the lowly. He did not say which one he was. Everyone was meant to guess. Then the answer came, and it did not argue about wealth, numbers or who had lived in the town longest. Honour belongs to Allah, and to His Messenger, and to the believers. I have stood on both sides of that sentence. I have been made to feel I did not belong in a room, and I have let someone else feel it with no more than a look. When I am belittled, do I remember who holds honour? And when I feel important, who told me so?",
+    "reflectionBn": "সফরের পথে কেউ একজন বলে উঠল: একবার বাড়ি ফিরি, সম্মানীরা হীনদের বের করে দেবে। সে নিজে কোনটা, তা বলল না। সবাই বুঝে নেবে, এটাই ছিল মতলব। তারপর জবাব এলো। সে জবাব সম্পদ নিয়ে তর্ক করল না, দলের সংখ্যা নিয়েও না, কে কতদিন শহরে আছে তা নিয়েও না। সম্মান আল্লাহর, তাঁর রসূলের আর মুমিনদের। এ কথাটার দুই পাশেই আমি দাঁড়িয়েছি। কোনো ঘরে আমাকে বোঝানো হয়েছে, এখানে আমার জায়গা নেই। আবার শুধু একটা চাহনি দিয়ে আমিও কাউকে তা বুঝিয়ে দিয়েছি। আমাকে যখন ছোট করা হয়, সম্মান কার হাতে তা কি আমার মনে থাকে? আর নিজেকে যখন বড় মনে হয়, কথাটা আমাকে কে বলেছে?",
+    "pointsEn": [
+      "Who made me feel that I did not belong, and whose measure of my worth have I been carrying since?",
+      "When I enter a gathering, what do I quietly use to rank the people in it: money, family, education, accent?",
+      "Have I ever hinted that I was the better one and left others to work it out?",
+      "When people around me belittle someone, do I nod along, stay silent, or say a word for them?",
+      "If I truly believed that honour is Allah's to give, whose approval would I stop chasing this week?"
+    ],
+    "pointsBn": [
+      "কে আমাকে বুঝিয়েছিল যে এখানে আমার জায়গা নেই? সেই মাপে নিজেকে আমি কতদিন ধরে মাপছি?",
+      "কোনো মজলিসে ঢুকে মনে মনে মানুষকে আমি কী দিয়ে সাজাই: টাকা, বংশ, পড়াশোনা, নাকি কথার টান?",
+      "আমিই যে ভালো, এমন ইঙ্গিত দিয়ে বাকিটা কি কখনো অন্যদের বুঝে নিতে দিয়েছি?",
+      "আমার সামনে কাউকে ছোট করা হলে আমি কি মাথা নাড়ি, চুপ থাকি, নাকি তার হয়ে একটা কথা বলি?",
+      "সম্মান দেওয়ার মালিক আল্লাহ, এ কথা সত্যিই বিশ্বাস করলে এ সপ্তাহে কার বাহবার পেছনে ছোটা বন্ধ করতাম?"
+    ],
+    "lessonEn": "Look for your worth with Allah, who owns all honour, and never raise yourself by making another person feel that they do not belong.",
+    "lessonBn": "নিজের মূল্য খুঁজুন আল্লাহর কাছে, সব সম্মানের মালিক তিনিই। আর কাউকে 'এখানে তোমার জায়গা নেই' বুঝিয়ে নিজেকে বড় করবেন না।"
   }
 };
 
