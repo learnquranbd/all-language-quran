@@ -68385,6 +68385,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Own your mistakes as yours and trace your guidance to what Allah has revealed; He hears what you say about both, and He is near.",
     "lessonBn": "ভুলকে নিজের বলে স্বীকার করুন, আর হিদায়াতের কৃতিত্ব দিন আল্লাহর নাযিল করা ওহীকে। দুটো নিয়েই আপনি যা বলেন, তিনি শোনেন, আর তিনি কাছেই আছেন।"
+  },
+  "58:5": {
+    "reflectionEn": "It rarely begins with a declaration. A person knows where Allah has drawn a line, finds it in the way, and quietly draws another further out. Then the new line has to be defended, and the one who points to the old line starts to feel like an opponent. This verse speaks of people who went all the way down that road and set themselves against Allah and His Messenger. They were brought low, as others had been before them, though the signs were clear. I have no right to put a name on that description. I can look at my own small lines, the exceptions I keep for myself, and move back while moving back is still easy. Stopping where He says stop has never lowered anyone.",
+    "reflectionBn": "শুরুটা সাধারণত ঘোষণা দিয়ে হয় না। আল্লাহ কোথায় সীমা টেনেছেন, মানুষ তা জানে। সীমাটা তার পথে বাধা হয়, তাই চুপচাপ একটু দূরে সে আরেকটা দাগ টেনে নেয়। এরপর সেই নতুন দাগের পক্ষে যুক্তি দাঁড় করাতে হয়। তখন যে আসল সীমাটা মনে করিয়ে দেয়, তাকেই প্রতিপক্ষ মনে হতে থাকে। এ আয়াত তাদের কথা বলে, যারা এ পথের শেষ পর্যন্ত গিয়ে আল্লাহ ও তাঁর রসূলের বিরুদ্ধে দাঁড়িয়েছে। নিদর্শন স্পষ্ট ছিল, তবু তারা লাঞ্ছিত হয়েছে, যেমন হয়েছিল তাদের আগের লোকেরা। এ বর্ণনার গায়ে কারও নাম বসানোর অধিকার আমার নেই। আমি পারি নিজের টানা ছোট ছোট দাগগুলো দেখতে, নিজের জন্য রেখে দেওয়া ছাড়গুলো দেখতে, আর ফেরা সহজ থাকতে থাকতেই ফিরে আসতে। তিনি যেখানে থামতে বলেছেন, সেখানে থেমে কেউ কখনো ছোট হয়নি।",
+    "pointsEn": [
+      "Which of Allah's limits have I quietly redrawn to suit myself, and what did I tell myself when I did it?",
+      "When someone reminds me of a rule I would rather forget, do I weigh the reminder or turn against the person?",
+      "Have I looked down on someone for their faith, without knowing how dear they may be to Allah?",
+      "What clear sign have I already understood, and am still waiting to act on?",
+      "Where does pride make it hard for me to say, I was wrong and I will go back?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোন সীমাটা আমি নিজের সুবিধামতো চুপচাপ সরিয়ে নিয়েছি? তখন নিজেকে কী বুঝিয়েছিলাম?",
+      "যে বিধান আমি ভুলে থাকতে চাই, কেউ তা মনে করিয়ে দিলে আমি কি কথাটা ভেবে দেখি, নাকি মানুষটার উপরই চটে যাই?",
+      "কারও দ্বীনদারি দেখে কি তাকে ছোট করে দেখেছি, অথচ জানিই না আল্লাহর কাছে সে কত প্রিয় হতে পারে?",
+      "কোন স্পষ্ট নিদর্শন আমি বুঝে ফেলেছি, অথচ আমল করতে এখনো দেরি করছি?",
+      "'আমার ভুল হয়েছে, আমি ফিরে আসছি', এ কথা বলতে কোথায় আমার অহংকার বাধা দেয়?"
+    ],
+    "lessonEn": "Stop where Allah has drawn the line instead of drawing your own, and let His clear signs humble you now by choice; use this verse to check yourself, never to label others.",
+    "lessonBn": "নিজে আলাদা সীমা না টেনে আল্লাহর টানা সীমায় থামুন, তাঁর স্পষ্ট নিদর্শনের সামনে আজই স্বেচ্ছায় নত হোন। এ আয়াত দিয়ে নিজেকে যাচাই করুন, অন্যের গায়ে তকমা দেবেন না।"
   }
 };
 

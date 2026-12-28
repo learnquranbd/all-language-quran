@@ -459,6 +459,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "58:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Those Who Keep the Limits",
+          "bn": "সীমা মানার পর সীমার বিরোধিতা"
+        },
+        "p": [
+          {
+            "en": "The verse before this one closed the rules on zihar by calling them the limits of Allah (58:4). This verse turns to people who stand against Him. Al-Qurtubi explains the join in one sentence: having mentioned the believers who stop at His limits, Allah mentioned those who set themselves against Him and go against those limits. Ma'arif al-Qur'an reads the same order. The preceding verse stressed keeping to the divine limits and the sacred laws, it says, and the current one warns those who oppose or reject them.",
+            "bn": "আগের আয়াত জিহারের বিধান শেষ করেছে একটি কথা বলে: এগুলো আল্লাহর সীমা (৫৮:৪)। এ আয়াত ফিরে তাকায় তাদের দিকে, যারা তাঁর বিরুদ্ধে দাঁড়ায়। দুইয়ের যোগসূত্র কুরতুবী এক বাক্যে বলে দেন। যে মুমিনরা আল্লাহর সীমায় এসে থামে, আগে তাদের কথা এসেছে। এবার এসেছে তাদের কথা, যারা তাঁর বিরোধী হয় আর সেই সীমা অমান্য করে। মাআরিফুল কুরআনও ক্রমটা এভাবেই পড়ে। আগের আয়াতে জোর ছিল আল্লাহর সীমা ও শরীয়তের বিধান মেনে চলার উপর। এ আয়াত সতর্ক করে তাদের, যারা সেসবের বিরোধিতা করে বা তা প্রত্যাখ্যান করে।"
+          },
+          {
+            "en": "The verse has eighteen Arabic words and moves in four steps. It names the people by what they do: alladhina yuhadduna Allaha wa rasulahu, those who oppose Allah and His Messenger. It tells what became of them: kubitu, they were brought low, as those before them were. It says that clear signs had already been sent down. And it ends on a humiliating punishment for the disbelievers. The Day on which that punishment falls opens the next verse (58:6).",
+            "bn": "আয়াতটিতে আরবি শব্দ আঠারোটি, আর কথা এগিয়েছে চারটি ধাপে। প্রথমে মানুষগুলোর পরিচয়, তাদের কাজ দিয়ে: আল্লাযীনা ইউহাদ্দূনাল্লাহা ওয়া রসূলাহু, যারা আল্লাহ ও তাঁর রসূলের বিরোধিতা করে। তারপর তাদের পরিণতি: কুবিতূ, তাদের লাঞ্ছিত করা হয়েছে, যেমন করা হয়েছিল আগের লোকদের। তারপর জানানো হলো, স্পষ্ট নিদর্শন আগেই নাযিল হয়েছে। শেষে আছে কাফিরদের জন্য অপমানজনক শাস্তির কথা। সে শাস্তি যেদিন নামবে, পরের আয়াত শুরু হয়েছে সেই দিনটি দিয়ে (৫৮:৬)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Boundary of One's Own",
+          "bn": "নিজের টানা আলাদা সীমানা"
+        },
+        "p": [
+          {
+            "en": "Much rests on the verb yuhadduna. At-Tabari explains it as going against Allah in His limits and His obligations, so that people set up limits other than His; that, he says, is muhadda against Allah and His Messenger. He then turns to Qatada, whose words he gives through a chain of his own: they show enmity to Allah and His Messenger. The first explanation describes what these people do with the law. The second describes how they stand towards its Giver.",
+            "bn": "অনেক কিছু দাঁড়িয়ে আছে ইউহাদ্দূনা ক্রিয়াটির উপর। তাবারী এর অর্থ বলেন: আল্লাহর সীমা ও ফরজ বিধানের ক্ষেত্রে তাঁর বিরুদ্ধে যাওয়া, ফলে তাঁর সীমার জায়গায় অন্য সীমা বানিয়ে নেওয়া। তাঁর কথায়, আল্লাহ ও তাঁর রসূলের সঙ্গে মুহাদ্দা মানে এটাই। এরপর তিনি নিজের সনদে কাতাদার কথা আনেন: তারা আল্লাহ ও তাঁর রসূলের সঙ্গে শত্রুতা করে। প্রথম ব্যাখ্যা বলে, এই লোকেরা বিধানের সঙ্গে কী করে। দ্বিতীয়টি বলে, বিধান যিনি দিয়েছেন তাঁর প্রতি তাদের অবস্থান কী।"
+          },
+          {
+            "en": "Al-Qurtubi holds the two together: enmity, and opposition in the limits. Then he reports az-Zajjaj, for whom muhadda is to be in a hadd, a boundary, that differs from your companion's. Beneath the word al-Qurtubi places a root sense of holding back. From it, he says, comes hadid, iron, and haddad as a name for the doorkeeper. Ibn Kathir draws a similar picture when the same words return in 58:20: such people are in one boundary and the law in another, they on one side and the guidance on another.",
+            "bn": "কুরতুবী দুটি অর্থই একসঙ্গে ধরেন: শত্রুতা, আর সীমার ক্ষেত্রে বিরোধিতা। তারপর আনেন যাজ্জাজের কথা। তাঁর মতে মুহাদ্দা হলো এমন এক হদ বা সীমানায় থাকা, যা আপনার সঙ্গীর সীমানা থেকে আলাদা। শব্দটির মূলে কুরতুবী দেখেন আটকে রাখার অর্থ। তিনি বলেন, সেখান থেকেই এসেছে হাদীদ, মানে লোহা, আর দারোয়ানের এক নাম হাদ্দাদ। একই কথা যখন ৫৮:২০ আয়াতে ফিরে আসে, ইবন কাসীর কাছাকাছি একটা ছবি আঁকেন: তারা এক সীমানায়, শরীয়ত আরেক সীমানায়; তারা এক পাশে, হেদায়েত আরেক পাশে।"
+          },
+          {
+            "en": "The other commentators fill in the stance. Al-Baghawi speaks of enmity, of breaking away, and of going against the command of Allah and His Messenger. Ibn Kathir speaks of those who broke with them and stubbornly resisted His law. As-Sa'di defines the word as opposing and disobeying them, especially in grave matters, and gives two examples: doing so through disbelief, and through enmity to the allies of Allah. His definition is broad, since disobedience is a broad word. Yet both of his examples are sides that a person has taken, not slips that a person regrets.",
+            "bn": "অবস্থানটা কেমন, অন্য তাফসীরকারেরা তা খুলে বলেন। বাগাভীর কথায় আছে শত্রুতা, সম্পর্ক ছিন্ন করা, আর আল্লাহ ও তাঁর রসূলের আদেশ অমান্য করা। ইবন কাসীর বলেন তাদের কথা, যারা আল্লাহ ও রসূলের সঙ্গে সম্পর্ক ছিন্ন করেছে আর জেদ ধরে তাঁর শরীয়ত ঠেকিয়েছে। সা'দীর সংজ্ঞা: তাঁদের বিরোধিতা ও নাফরমানি, বিশেষ করে গুরুতর বিষয়ে। উদাহরণ দেন দুটি: কুফরির মাধ্যমে বিরোধিতা, আর আল্লাহর ওলীদের সঙ্গে শত্রুতা। সংজ্ঞাটা চওড়া, কারণ নাফরমানি শব্দটাই চওড়া। তবে তাঁর দুটি উদাহরণেই মানুষ জেনেবুঝে একটা পক্ষ নিয়েছে। পা পিছলে গিয়ে পরে অনুতপ্ত হওয়ার কথা সেখানে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Enmity That Lands on His Friends",
+          "bn": "যে শত্রুতা তাঁর ওলীদের উপর পড়ে"
+        },
+        "p": [
+          {
+            "en": "How does anyone show enmity to Allah, whom no one can reach or harm? Al-Qurtubi passes on one answer, introduced only with qila, it is said: they oppose Allah means they oppose the allies of Allah, awliya' Allah. On this reading the hostility is aimed at people, and the verse names the One to whom those people belong. Al-Qurtubi supports it with a report about demeaning an ally of Allah. He names no collector for it there and gives no grading, so its wording is not repeated here.",
+            "bn": "আল্লাহর কাছে কেউ পৌঁছাতে পারে না, তাঁর কোনো ক্ষতিও করতে পারে না। তাহলে তাঁর সঙ্গে শত্রুতা হয় কীভাবে? কুরতুবী একটি উত্তর জানান, শুধু 'কীলা' বা 'বলা হয়েছে' বলে: আল্লাহর বিরোধিতা করে মানে আল্লাহর ওলীদের বিরোধিতা করে। এ অর্থে শত্রুতাটা মানুষের দিকে ছোঁড়া, আর সেই মানুষেরা যাঁর, আয়াত তাঁরই নাম নিয়েছে। এর সমর্থনে কুরতুবী আল্লাহর ওলীকে অপমান করা নিয়ে একটি বর্ণনা আনেন। সেখানে তিনি কোনো সংকলকের নাম বলেননি, বর্ণনাটির মানও জানাননি। তাই এর কথাগুলো এখানে তোলা হলো না।"
+          },
+          {
+            "en": "A narration on the same subject is in Sahih al-Bukhari (6502), from Abu Hurayra (RA): the Prophet ﷺ relates that Allah declares war on whoever shows hostility to an ally of His. The reflection on 10:62 gives its wording. None of the commentaries read here attaches al-Bukhari's narration to this verse, so it stands beside al-Qurtubi's note as a general one. The thought is reason enough to be careful with people whose standing before Allah we cannot see.",
+            "bn": "একই বিষয়ে একটি বর্ণনা আছে সহীহ বুখারীতে (৬৫০২), আবু হুরায়রা (রাঃ)-এর সূত্রে। নবী ﷺ সেখানে জানান, আল্লাহর কোনো ওলীর সঙ্গে যে শত্রুতা করে, আল্লাহ তার বিরুদ্ধে যুদ্ধ ঘোষণা করেন। কথাগুলো পাওয়া যাবে ১০:৬২ আয়াতের আলোচনায়। এখানে পড়া কোনো তাফসীরই বুখারীর বর্ণনাটিকে এ আয়াতের সঙ্গে জোড়েনি। তাই কুরতুবীর কথার পাশে এটি থাকল একটি সাধারণ বর্ণনা হিসেবে। আল্লাহর কাছে কার মর্যাদা কতটুকু, আমরা দেখতে পাই না। মানুষের সঙ্গে আচরণে সাবধান থাকার জন্য এটুকুই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kubitu, From Rage to Ruin",
+          "bn": "কুবিতূ: ক্ষোভ থেকে ধ্বংস পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "What befell them is told in one word, kubitu. The same root appears in 3:127, and the reflection on that verse gathers what was said of it there. Here at-Tabari explains it with a pair, ghizu wa ukhzu: they were filled with rage and disgraced. For Qatada, in his chain, it is disgrace alone: they were disgraced as those before them were disgraced. At-Tabari then adds a different sense from someone he describes only as learned in the speech of the Arabs: they were destroyed.",
+            "bn": "তাদের কী হলো, তা বলা হয়েছে এক শব্দে: কুবিতূ। একই ধাতু এসেছে ৩:১২৭ আয়াতে, সেখানকার ব্যাখ্যাগুলো ওই আয়াতের আলোচনায় জড়ো করা আছে। এখানে তাবারী শব্দটি বোঝান জোড়া শব্দে, গীযূ ওয়া উখযূ: তারা ক্ষোভে জ্বলেছে আর লাঞ্ছিত হয়েছে। তাঁর সনদে কাতাদা শুধু লাঞ্ছনার কথাই বলেন: আগের লোকেরা যেমন লাঞ্ছিত হয়েছিল, এরাও তেমনি লাঞ্ছিত হয়েছে। এরপর তাবারী আরেকটি অর্থ জানান। যাঁর কথা, তাঁর নাম বলেন না, শুধু বলেন তিনি আরবদের ভাষা জানা একজন: তাদের ধ্বংস করা হয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi's list is longer and carries names. Abu 'Ubayda and al-Akhfash: they were destroyed. Qatada: they were disgraced. Ibn Zayd: they were punished. As-Suddi: they were cursed. Al-Farra': they were filled with rage on the day of the Trench. He also passes on, without a name, that the word belongs to the dialect of Madhhij. Al-Baghawi folds three senses into a single line, humbled, disgraced and destroyed, and Ibn Kathir folds three as well: demeaned, cursed and disgraced.",
+            "bn": "কুরতুবীর তালিকা আরও লম্বা, নামসহ। আবু উবাইদা ও আখফাশ: তাদের ধ্বংস করা হয়েছে। কাতাদা: তাদের লাঞ্ছিত করা হয়েছে। ইবন যায়দ: তাদের শাস্তি দেওয়া হয়েছে। সুদ্দী: তাদের লানত করা হয়েছে। ফাররা: খন্দকের দিন তারা ক্ষোভে জ্বলেছে। কারও নাম না নিয়ে তিনি এ-ও জানান যে শব্দটি মাযহিজের ভাষার। বাগাভী এক লাইনে তিনটি অর্থ রাখেন: তাদের হেয়, লাঞ্ছিত ও ধ্বংস করা হয়েছে। ইবন কাসীরও রাখেন তিনটি: তাদের অপমানিত, অভিশপ্ত ও লাঞ্ছিত করা হয়েছে।"
+          },
+          {
+            "en": "The Muyassar adds a shade that the others leave out, khudhilu: they were abandoned, left without help, and demeaned. Laid together, the glosses look at one fall from several sides. Destroyed and punished speak of what is done to people. Disgraced and demeaned speak of the standing they lose. Rage speaks of what is left burning inside them. Al-Qurtubi ranks none of these above another.",
+            "bn": "মুয়াসসার এমন একটি দিক যোগ করে, যা অন্যরা বলেননি। শব্দটি খুযিলূ: তাদের সাহায্যহীন অবস্থায় ছেড়ে দেওয়া হয়েছে, আর অপমানিত করা হয়েছে। অর্থগুলো পাশাপাশি রাখলে একটাই পতন কয়েক দিক থেকে দেখা যায়। ধ্বংস আর শাস্তি বলে, মানুষগুলোর সঙ্গে কী করা হলো। লাঞ্ছনা আর অপমান বলে, তারা কোন মর্যাদা হারাল। ক্ষোভ বলে, তাদের ভেতরে কী জ্বলতে থাকল। কুরতুবী এগুলোর কোনোটিকে অন্যটির উপরে রাখেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Past Tense That Looks Ahead",
+          "bn": "অতীতের ক্রিয়ায় আগামীর খবর"
+        },
+        "p": [
+          {
+            "en": "The verse says they were brought low, as something already done. When? One answer points to a battle. At-Tabari reports from another scholar of the language, unnamed, that they were filled with rage and disgraced on the day of the Trench. Al-Qurtubi gives that reading under the name of al-Farra', and adds that it is also said to be the day of Badr. He does not decide between them. On either one, the humiliation belongs to a particular day that can be named.",
+            "bn": "আয়াত বলছে তাদের লাঞ্ছিত করা হয়েছে, যেন কাজটা হয়েই গেছে। কবে? একটি উত্তর যুদ্ধের দিকে ইশারা করে। তাবারী ভাষাবিদদের আরেকজনের কথা জানান, নাম না বলে: খন্দকের দিন তারা ক্ষোভে জ্বলেছে আর লাঞ্ছিত হয়েছে। কুরতুবী এ মতটি দেন ফাররার নামে। সঙ্গে জানান, এমনও বলা হয়েছে যে দিনটি বদরের। তিনি কোনো একটিকে বেছে নেননি। যেটিই ধরা হোক, লাঞ্ছনাটা একটা নির্দিষ্ট দিনের, যার নাম বলা যায়।"
+          },
+          {
+            "en": "The other answer looks forward. It is said, al-Qurtubi reports, that kubitu means they will be brought low, and that this is good news from Allah to the believers that they will be helped. The past tense is used, the explanation goes on, to bring the thing foretold near. Ma'arif al-Qur'an also speaks of what is coming: their designs shall be foiled, they shall be humiliated in this world, and punishment follows in the Hereafter. One reading makes the sentence a memory, the other a promise, and al-Qurtubi leaves both standing.",
+            "bn": "আরেকটি উত্তর তাকায় সামনের দিকে। কুরতুবী জানান, বলা হয়েছে কুবিতূ মানে তাদের লাঞ্ছিত করা হবে। এটি মুমিনদের জন্য আল্লাহর পক্ষ থেকে সাহায্যের সুসংবাদ। তাহলে অতীতের ক্রিয়া কেন? এ ব্যাখ্যায়, যে ঘটনার খবর দেওয়া হচ্ছে, তাকে কাছে এনে দেখানোর জন্য। মাআরিফুল কুরআনও আগামীর কথা বলে: তাদের চক্রান্ত ব্যর্থ হবে, দুনিয়ায় তারা লাঞ্ছিত হবে, আর আখিরাতে আছে শাস্তি। একটি পাঠে বাক্যটি স্মৃতি, অন্য পাঠে ওয়াদা। কুরতুবী দুটোই রেখে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Walked It Earlier",
+          "bn": "এ পথে আগে যারা হেঁটেছে"
+        },
+        "p": [
+          {
+            "en": "Kama kubita alladhina min qablihim: as those before them were brought low. At-Tabari takes these to be the earlier nations who opposed Allah and His Messenger, and the Muyassar says much the same. The unnamed scholar of the language whom at-Tabari quotes is narrower: the ones who fought the prophets before them. Ibn Kathir's phrase is man ashbahahum, those who resembled them among the people before. What links the two groups in all these readings is conduct. The verse names no nation, tribe or land for either of them.",
+            "bn": "কামা কুবিতাল্লাযীনা মিন কাবলিহিম: যেমন লাঞ্ছিত করা হয়েছিল তাদের আগের লোকদের। তাবারীর মতে এরা আগের সেই সব জাতি, যারা আল্লাহ ও তাঁর রসূলের বিরোধিতা করেছিল। মুয়াসসারও প্রায় একই কথা বলে। তাবারী যে ভাষাবিদের নাম বলেননি, তাঁর কথা আরও নির্দিষ্ট: আগে যারা নবীদের সঙ্গে লড়াই করেছিল। ইবন কাসীরের শব্দ মান আশবাহাহুম, আগের লোকদের মধ্যে যারা এদের মতো ছিল। সব ব্যাখ্যাতেই দুই দলকে যা মেলায়, তা হলো আচরণ। কোনো দলের বেলাতেই আয়াত জাতি, গোত্র বা দেশের নাম নেয়নি।"
+          },
+          {
+            "en": "Who, then, are the people of the first clause? Al-Qurtubi says the polytheists are meant, and records that it is also said the hypocrites are meant. As-Sa'di does not name a group at all. His interest is in the measure: they were humbled and demeaned as was done to those before them, jaza'an wifaqa, a recompense that fits. Read that way, the word kama, as, does more than recall old stories. It says that the same stance was met in the same way twice, so the outcome was no accident.",
+            "bn": "তাহলে আয়াতের শুরুতে যাদের কথা, তারা কারা? কুরতুবী বলেন, উদ্দেশ্য মুশরিকরা। তিনি এ-ও জানান, কারও কারও কথায় উদ্দেশ্য মুনাফিকরা। সা'দী কোনো দলের নামই নেন না। তাঁর নজর প্রতিদানের মাপে: আগের লোকদের যেমন করা হয়েছিল, এদেরও তেমনি হেয় ও অপমানিত করা হয়েছে, জাযাআন উইফাকা, কাজের সঙ্গে মানানসই প্রতিদান। এভাবে পড়লে কামা বা 'যেমন' শব্দটি শুধু পুরোনো কাহিনি মনে করায় না। একই অবস্থানের জবাব দুবার একইভাবে এসেছে, তাই পরিণতিটা হঠাৎ ঘটে যাওয়া কিছু নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Evidence Came Before the Sentence",
+          "bn": "শাস্তির আগে এসেছে প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "Between the fall and the punishment stands a short clause: wa qad anzalna ayatin bayyinat, and We have sent down clear signs. Signs of what? At-Tabari's answer leads back to the limits: detailed indications and firm signs that point to the truths of Allah's limits. The Muyassar follows the same line, calling them verses clear in argument, which show that Allah's law and His limits are true. On this reading the limits of 58:4 were never bare commands. They came with their evidence, and whoever set up other limits had that evidence in front of him.",
+            "bn": "লাঞ্ছনা আর শাস্তির মাঝখানে আছে ছোট একটি বাক্য: ওয়া কাদ আনযালনা আয়াতিম বায়্যিনাত, আমি তো স্পষ্ট নিদর্শন নাযিল করেছি। কীসের নিদর্শন? তাবারীর উত্তর ফিরিয়ে নেয় সীমার কথায়: বিস্তারিত প্রমাণ ও মজবুত আলামত, যা আল্লাহর সীমাগুলোর সত্যতা দেখিয়ে দেয়। মুয়াসসারও এ পথেই যায়: এমন আয়াত, যার যুক্তি স্পষ্ট, আর যা প্রমাণ করে আল্লাহর শরীয়ত ও সীমা সত্য। এ অর্থে ৫৮:৪ আয়াতের সীমাগুলো শুধু হুকুম ছিল না, সঙ্গে প্রমাণও ছিল। যে অন্য সীমা বানিয়েছে, সেই প্রমাণ তার সামনেই ছিল।"
+          },
+          {
+            "en": "Al-Qurtubi ties the clause to the words just before it instead. The clear signs, he writes, concern those of the earlier people who opposed Allah and His Messenger, in what We did to them. For him the evidence is history: the record of what became of others who took this stand. So the one phrase is read in two directions. At-Tabari and the Muyassar find the proof in the law itself, and al-Qurtubi finds it in the fate of those who fought it.",
+            "bn": "কুরতুবী বাক্যটিকে জোড়েন ঠিক আগের কথার সঙ্গে। তিনি লেখেন, স্পষ্ট নিদর্শনগুলো আগের সেই লোকদের বিষয়ে, যারা আল্লাহ ও তাঁর রসূলের বিরোধিতা করেছিল, আর আল্লাহ তাদের সঙ্গে যা করেছেন সে বিষয়ে। তাঁর কাছে প্রমাণ হলো ইতিহাস: এ অবস্থান নিয়ে অন্যদের কী হয়েছিল, তার বিবরণ। একই বাক্য তাই দুই দিকে পড়া হয়েছে। তাবারী ও মুয়াসসার প্রমাণ খুঁজে পান বিধানের ভেতরেই। কুরতুবী পান তাদের পরিণতিতে, যারা সেই বিধানের বিরুদ্ধে লড়েছে।"
+          },
+          {
+            "en": "As-Sa'di draws out what the clause is doing in the argument. These people have no case against Allah, he says, because His conclusive proof stands over all creation; He has sent down signs and proofs that make the truths plain and the aims clear. Then he turns to the reader who responds: whoever follows them and acts on them is among the guided, the successful. The same signs that leave the opponent without an excuse are a road for anyone willing to walk it.",
+            "bn": "যুক্তির ভেতরে বাক্যটির কাজ কী, সা'দী তা খুলে বলেন। আল্লাহর বিরুদ্ধে এদের কোনো অজুহাত নেই, কারণ সৃষ্টির উপর তাঁর চূড়ান্ত প্রমাণ কায়েম হয়ে গেছে। তিনি এমন নিদর্শন ও দলিল নাযিল করেছেন, যা সত্যকে খুলে দেয়, উদ্দেশ্যকে পরিষ্কার করে। তারপর তিনি ফেরেন সেই মানুষের দিকে, যে সাড়া দেয়: যে এগুলো মেনে চলে আর সে অনুযায়ী আমল করে, সে হেদায়েতপ্রাপ্ত ও সফলদের একজন। যে নিদর্শন বিরোধীর অজুহাত কেড়ে নেয়, সেটাই আবার চলতে রাজি মানুষের পথ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Refusing to Bow, Then Brought Down",
+          "bn": "নত হতে অস্বীকার, তারপর অপমান"
+        },
+        "p": [
+          {
+            "en": "The verse closes: wa lil-kafirina 'adhabun muhin, and for the disbelievers is a humiliating punishment. At-Tabari says who is meant: those who deny the clear signs sent down to Muhammad ﷺ. He says when and where: on the Day of Resurrection, a punishment that abases in Hell. Why this quality and not another? Ibn Kathir answers that it is in return for their being too proud to follow Allah's law, to yield to Him and to be humble before Him. As-Sa'di matches the two as well: as they were too proud for Allah's signs, Allah humiliated and abased them.",
+            "bn": "আয়াতের শেষ কথা: ওয়া লিলকাফিরীনা আযাবুম মুহীন, কাফিরদের জন্য আছে অপমানজনক শাস্তি। কারা, তাবারী তা বলেন: মুহাম্মদ ﷺ-এর উপর নাযিল হওয়া স্পষ্ট নিদর্শনগুলো যারা অস্বীকার করে। কখন আর কোথায়, তা-ও বলেন: কিয়ামতের দিন, জাহান্নামে, হেয় করে দেওয়া শাস্তি। কিন্তু শাস্তির এই গুণটিই কেন? ইবন কাসীরের উত্তর: তারা অহংকার করে আল্লাহর শরীয়ত মানেনি, তাঁর অনুগত হয়নি, তাঁর সামনে বিনয়ী হয়নি, এ তারই বদলা। সা'দীও দুটি জিনিস মেলান: তারা আল্লাহর নিদর্শনের সামনে অহংকার করেছে, আল্লাহ তাদের অপমানিত ও হেয় করেছেন।"
+          },
+          {
+            "en": "The verse before ended on a punishment called alim, painful, and this one ends on muhin, humiliating. The commentaries read here do not remark on the change; it is simply there to be noticed. As this page reads it, the word suits the people described. They would not lower themselves before a limit, and lowering is what they meet, first in kubitu and then in muhin.",
+            "bn": "আগের আয়াত শেষ হয়েছিল আলীম বা যন্ত্রণাদায়ক শাস্তির কথায়। এ আয়াত শেষ হলো মুহীন বা অপমানজনক শাস্তিতে। এখানে পড়া তাফসীরগুলো এ বদল নিয়ে কিছু বলেনি, তবে তা চোখে পড়ে। আমাদের পাঠে শব্দটি এই মানুষগুলোর সঙ্গে মিলে যায়। একটা সীমার সামনে তারা নিচু হতে চায়নি, আর তাদের জুটেছে নিচু হওয়াই, প্রথমে কুবিতূ শব্দে, পরে মুহীন শব্দে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "My Own Side of the Line",
+          "bn": "সীমারেখার কোন পাশে আমি"
+        },
+        "p": [
+          {
+            "en": "The verse speaks of those who oppose Allah and His Messenger. It describes what the text describes, and it licenses nothing against any living person or community. This page draws from it no judgement on anyone's faith. Even the commentators differ over whom the words first meant, polytheists or hypocrites, and over which day they had in view. None of the commentaries read here gives an occasion for its revelation. A reader who supplies a name from his own time is adding something that the verse did not say.",
+            "bn": "আয়াতটি তাদের কথা বলে, যারা আল্লাহ ও তাঁর রসূলের বিরোধিতা করে। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে সে কোনো কিছুর অনুমতি দেয় না। কারও ঈমান নিয়ে কোনো রায়ও এ লেখা এখান থেকে টানে না। কথাগুলো প্রথমে কাদের নিয়ে, মুশরিক না মুনাফিক, তাফসীরকারেরাই সেখানে একমত নন। কোন দিনের কথা, তা নিয়েও ভিন্ন মত আছে। এখানে পড়া কোনো তাফসীর নাযিলের উপলক্ষও জানায়নি। যে পাঠক নিজের সময়ের কারও নাম এখানে বসান, তিনি এমন কিছু যোগ করেন যা আয়াত বলেনি।"
+          },
+          {
+            "en": "What remains is the line itself, and where I stand by it. In al-Qurtubi's sentence the believers are known by one thing: they stop at His limits. That can be tested in an ordinary week, over a debt, a promise, a word said in anger at home. A private exception is not the stance this verse condemns. It is still a good place to stop and turn round, while the signs are clear and the turning costs only a little pride.",
+            "bn": "বাকি থাকে সীমারেখাটা, আর তার কোন পাশে আমি দাঁড়িয়ে। কুরতুবীর বাক্যে মুমিনদের পরিচয় একটাই: তারা আল্লাহর সীমায় এসে থামে। সাধারণ একটা সপ্তাহেই এর পরীক্ষা হয়ে যায়: একটা ঋণে, একটা ওয়াদায়, ঘরের ভেতরে রাগের মাথায় বলা একটা কথায়। নিজের জন্য গোপনে একটু ছাড় রাখা আর এ আয়াতে নিন্দিত অবস্থান এক জিনিস নয়। তবু থেমে ঘুরে দাঁড়ানোর জন্য জায়গাটা ভালো। নিদর্শন স্পষ্ট, আর ফিরতে খরচ শুধু একটুখানি অহংকার।"
+          }
+        ]
+      }
+    ]
+  },
   "58:6": {
     "sections": [
       {
