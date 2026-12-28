@@ -3387,6 +3387,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:38": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Certainty Ends",
+          "bn": "যেখানে নিশ্চয়তা ফুরায়"
+        },
+        "p": [
+          {
+            "en": "Hatta idha ja'ana qala ya layta bayni wa-baynaka bu'da l-mashriqayni fa-bi'sa l-qarin: until, when he comes to Us, he says: would that between me and you were the distance of the two easts; what a wretched companion. The verse has eleven Arabic words, and the first is until. Something has been going on, and here it stops. Who the companion is and what he did are the subject of the reflections on 43:36 and 43:37. This one begins at the meeting.",
+            "bn": "হাত্তা ইযা জাআনা কালা ইয়া লাইতা বাইনী ওয়া বাইনাকা বু'দাল মাশরিকাইনি ফাবি'সাল কারীন: শেষে সে যখন আমার কাছে আসবে, তখন বলবে, হায়, তোমার আর আমার মাঝে যদি দুই পূর্বের দূরত্ব থাকত! কত মন্দ সঙ্গী! আয়াতে আরবি শব্দ ১১টি, আর প্রথমটিই 'হাত্তা', অর্থাৎ যে পর্যন্ত না। একটা কিছু এত দিন চলছিল, এখানে এসে তা থামে। সঙ্গীটি কে আর সে কী করেছিল, তা আছে ৪৩:৩৬ ও ৪৩:৩৭ আয়াতের আলোচনায়। এখানকার আলোচনা শুরু সাক্ষাতের মুহূর্ত থেকে।"
+          },
+          {
+            "en": "The verse does not explain how he found out. It gives an arrival and then a sentence from his own mouth. As-Sa'di describes his state when he comes to his Lord: the worst of states, a showing of regret and anguish, a grief whose loss cannot be mended, and a disowning of his companion. Ibn Kathir uses one verb for it, yatabarramu: he is weary of the devil who was put in charge of him.",
+            "bn": "কীভাবে তার ভুল ভাঙল, আয়াত তা বলে না। আছে শুধু তার পৌঁছানো, তারপর তার নিজের মুখের একটি বাক্য। রবের কাছে আসার সময় তার অবস্থা কেমন, সা'দী তা লিখেছেন: সবচেয়ে খারাপ অবস্থা। অনুতাপ আর আফসোসের প্রকাশ, এমন দুঃখ যার ক্ষতি আর পূরণ হয় না, আর নিজের সঙ্গীর দায় অস্বীকার। ইবন কাসীর একটি ক্রিয়াতেই কথাটা সারেন, ইয়াতাবাররামু: যে শয়তানকে তার উপর লাগিয়ে দেওয়া হয়েছিল, তাকে নিয়ে সে এখন অতিষ্ঠ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ja'ana, or Ja'aana",
+          "bn": "জাআনা, নাকি জাআআনা"
+        },
+        "p": [
+          {
+            "en": "The verb is recited in two accepted ways. Ja'ana has one subject: he comes to Us. Ja'aana is dual: the two of them come to Us. Al-Qurtubi and al-Baghawi both state this, and both explain the first as the disbeliever and the second as the disbeliever together with his companion. For the singular al-Qurtubi names Abu 'Amr, Hamza, al-Kisa'i and Hafs, and he gives the dual to the rest. Al-Baghawi gives the singular to the people of Iraq, apart from a reciter he calls Abu Bakr, and the dual to the others.",
+            "bn": "ক্রিয়াটির দুটি স্বীকৃত কিরাআত আছে। জাআনা পড়লে কর্তা একজন: সে আমার কাছে আসবে। জাআআনা দ্বিবচন: তারা দুজন আমার কাছে আসবে। কুরতুবী আর বাগাভী দুজনেই কথাটা স্পষ্ট করে লেখেন। তাঁদের ব্যাখ্যায় প্রথমটির অর্থ কাফির ব্যক্তি, দ্বিতীয়টির অর্থ কাফির ও তার সঙ্গী। একবচনের জন্য কুরতুবী নাম নেন আবু আমর, হামযা, কিসাঈ আর হাফসের। বাকিরা, তাঁর কথায়, দ্বিবচনে পড়েন। বাগাভী বলেন, একবচনে পড়েন ইরাকের কারীরা, শুধু আবু বকর নামের একজন কারী ছাড়া। অন্যরা পড়েন দ্বিবচনে।"
+          },
+          {
+            "en": "At-Tabari also reports two readings. He explains one as the man who was dim-eyed to the remembrance of the Most Merciful and the companion assigned to him, and the other as the man alone. He calls the two close in meaning and both widespread among the reciters of the great cities, so whichever a person recites, he is right. When you are told how one of the pair arrives, he reasons, you already know about the other. He also relays Qatada's gloss: he and his companion together.",
+            "bn": "তাবারীও দুটি কিরাআতের কথা জানান। একটির ব্যাখ্যায় তিনি রাখেন দয়াময়ের স্মরণ থেকে চোখ ফিরিয়ে নেওয়া লোকটিকে আর তার জন্য নিয়োজিত সঙ্গীকে, অন্যটির ব্যাখ্যায় শুধু লোকটিকে। তাঁর মতে দুটির অর্থ কাছাকাছি, দুটিই বড় বড় শহরের কারীদের মধ্যে সুপ্রচলিত। তাই যে যেটাই পড়ুক, ঠিক পড়েছে। তাঁর যুক্তি হলো, দুজনের একজন কীভাবে এল তা শুনলেই শ্রোতা অন্যজনের কথাও বুঝে নেয়। তিনি কাতাদার ব্যাখ্যাও বর্ণনা করেন: সে আর তার সঙ্গী, দুজন একসঙ্গে।"
+          },
+          {
+            "en": "Al-Qurtubi comes to the same point from the wording. The singular, he says, is single only on its surface, and the sense takes in both, because what follows makes that known. He does not say which words he has in mind. But what follows is the man's own sentence, and it has a you in it: between me and you. Even where the verb counts one arrival, the wish is spoken to a second.",
+            "bn": "কুরতুবী একই কথায় পৌঁছান শব্দের দিক থেকে। তাঁর মতে একবচনটা কেবল বাইরের চেহারায়, অর্থে দুজনই আছে, কারণ পরের কথা থেকেই তা জানা যায়। পরের কোন শব্দ, তা তিনি বলেন না। তবে এরপরই আসে লোকটির নিজের বাক্য, আর তাতে একজন 'তুমি' আছে: তোমার আর আমার মাঝে। ক্রিয়া যেখানে একজনের আসার কথা বলে, সেখানেও আফসোসটা শোনানো হচ্ছে দ্বিতীয় একজনকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Voice Out of Two",
+          "bn": "দুজনের মধ্যে কার গলা"
+        },
+        "p": [
+          {
+            "en": "Two may arrive, but the verse has one speaker: qala, he says. Al-Qurtubi takes him to be the disbeliever, and al-Baghawi adds the listener, his companion the devil. The Muyassar has the one who turned away from the remembrance of the Most Merciful come for reckoning and recompense and say this to his companion. At-Tabari words it more loosely: one of these two companions said to his fellow. In that line he does not say which of the two it was.",
+            "bn": "আসতে পারে দুজন, কিন্তু আয়াতে কথা বলে একজনই: কালা, সে বলবে। কুরতুবীর মতে বক্তা সেই কাফির। বাগাভী শ্রোতার পরিচয়ও দেন: তার সঙ্গী, শয়তান। মুয়াসসারের ভাষায়, দয়াময়ের স্মরণ থেকে যে মুখ ফিরিয়েছিল, সে হিসাব আর প্রতিদানের জন্য আসবে, আর তার সঙ্গীকে এ কথা বলবে। তাবারী কথাটা একটু খোলা রাখেন: এই দুই সঙ্গীর একজন অন্যজনকে বলল। কোনজন, তা তিনি সেই বাক্যে বলেন না।"
+          },
+          {
+            "en": "The commentaries also carry sayings about the rising from the grave. At-Tabari and Ibn Kathir have one through Ma'mar from Sa'id al-Jurayri, who says only that it reached him and names nobody he had it from. Al-Qurtubi and al-Baghawi have one from Abu Sa'id al-Khudri (RA), and neither of them gives a chain or a grading for it. These are matters of the unseen, so the sayings are mentioned here by subject alone and nothing is built on them. The verse itself says that he comes and that he speaks.",
+            "bn": "তাফসীরগুলোতে কবর থেকে ওঠার সময় নিয়ে কিছু কথাও আছে। তাবারী আর ইবন কাসীর মা'মারের সূত্রে সাঈদ আল-জুরাইরীর একটি কথা আনেন। জুরাইরী শুধু বলেন কথাটা তাঁর কাছে পৌঁছেছে, কার কাছ থেকে তা বলেন না। কুরতুবী আর বাগাভী আনেন আবু সাঈদ খুদরী (রাঃ)-এর একটি কথা, তবে দুজনের কেউই এর সনদ বা মান উল্লেখ করেন না। এগুলো গায়েবের বিষয়। তাই এখানে শুধু প্রসঙ্গটুকু বলা হলো, এর উপর কিছু দাঁড় করানো হলো না। খোদ আয়াত বলে শুধু এটুকু: সে আসবে, আর সে কথা বলবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "East and West Under One Name",
+          "bn": "এক নামে পূর্ব ও পশ্চিম"
+        },
+        "p": [
+          {
+            "en": "Why two easts? The first answer is that the phrase means the east and the west. At-Tabari explains it so in his own voice: the distance between the east and the west, with the name of one prevailing over the other. Ibn Kathir says the same and ascribes it to Ibn Jarir, who is at-Tabari, and to others. The Muyassar simply writes the east and the west. Al-Baghawi puts this view first and calls it the more correct. Al-Qurtubi reports it from al-Farra'.",
+            "bn": "পূর্ব দুটি কেন? প্রথম উত্তর: কথাটির মানে পূর্ব আর পশ্চিম। তাবারী নিজের ভাষায় এ ব্যাখ্যাই দেন: পূর্ব ও পশ্চিমের মাঝে যত দূরত্ব, সেখানে একটির নাম অন্যটির উপর প্রাধান্য পেয়েছে। ইবন কাসীরও তা-ই বলেন, আর মতটি উল্লেখ করেন ইবন জারীর, অর্থাৎ তাবারী, ও অন্যদের নামে। মুয়াসসার সোজা লেখে পূর্ব ও পশ্চিম। বাগাভী এ মতটিকেই আগে আনেন এবং বলেন এটিই বেশি সঠিক। কুরতুবী মতটি বর্ণনা করেন ফাররা থেকে।"
+          },
+          {
+            "en": "Ibn Kathir's word for this habit of speech is taghlib, letting one of a pair lend its name to both. The commentators show how ordinary it was. The sun and the moon are called the two moons. Abu Bakr and 'Umar (RA) are the two 'Umars. Al-Qurtubi adds the two Basras, for Kufa and Basra. He and at-Tabari both quote a poet's boast about the horizons of the sky, ours are its two moons and the rising stars (our translation), where one of the two moons is the sun.",
+            "bn": "কথা বলার এই রীতিকে ইবন কাসীর বলেন তাগলীব: জোড়ার একটির নাম দিয়ে দুটিকেই ডাকা। রীতিটি কত স্বাভাবিক ছিল, তাফসীরকারেরা তা উদাহরণ দিয়ে দেখান। সূর্য আর চাঁদকে একসঙ্গে বলা হয় দুই চাঁদ। আবু বকর ও উমর (রাঃ)-কে বলা হয় দুই উমর। কুরতুবী যোগ করেন দুই বসরা, মানে কুফা ও বসরা। তিনি আর তাবারী দুজনেই আকাশের দিগন্ত নিয়ে এক কবির গর্বের পঙক্তি আনেন: তার দুই চাঁদ আর উদীয়মান তারারা আমাদেরই (আমাদের অনুবাদ)। সেখানে দুই চাঁদের একটি আসলে সূর্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Winter's East, Summer's East",
+          "bn": "শীতের পূর্ব, গ্রীষ্মের পূর্ব"
+        },
+        "p": [
+          {
+            "en": "The second answer keeps both easts in the east. Al-Qurtubi opens with it as his own gloss: the east of winter and the east of summer, as in 55:17, Lord of the two easts and Lord of the two wests. Muqatil's view, he says, is like it, and he quotes it: the disbeliever wishes that between them lay the distance from where the sun rises on the longest day of the year to where it rises on the shortest. At-Tabari and al-Baghawi also record this view, each under the words it has been said.",
+            "bn": "দ্বিতীয় উত্তরে দুই পূর্বই পূর্ব দিকে। কুরতুবী নিজের ব্যাখ্যা হিসেবে এটি দিয়েই শুরু করেন: শীতের পূর্ব আর গ্রীষ্মের পূর্ব, যেমন ৫৫:১৭ আয়াতে আছে, দুই পূর্বের রব আর দুই পশ্চিমের রব। তাঁর কথায়, মুকাতিলের মতও এর কাছাকাছি। মুকাতিলের কথাটি তিনি উদ্ধৃত করেন: কাফির চাইবে, বছরের সবচেয়ে বড় দিনে সূর্য যেখানে ওঠে আর সবচেয়ে ছোট দিনে যেখানে ওঠে, দুজনের মাঝে যেন ততটা দূরত্ব থাকে। তাবারী আর বাগাভীও মতটি লিখেছেন, তবে দুজনেই 'বলা হয়েছে' বলে।"
+          },
+          {
+            "en": "At-Tabari's preference shows in how he writes. The east and the west is what he says the words mean; the seasons come afterwards as something said. Al-Baghawi ranks the two openly, while al-Qurtubi sets down both without a ruling. On 55:17, as its own reflection tells, at-Tabari takes the two easts to be winter's and summer's. So he does not read the same dual the same way in both places. This article reports the two views and takes no side between them.",
+            "bn": "তাবারী কোনটিকে এগিয়ে রাখেন, তা তাঁর লেখার ধরনেই ধরা পড়ে। কথাটির অর্থ হিসেবে তিনি বলেন পূর্ব আর পশ্চিম। দুই ঋতুর কথা আসে পরে, লোকে যা বলেছে তা হিসেবে। বাগাভী খোলাখুলিই একটিকে বেশি সঠিক বলেন। কুরতুবী দুটিই লেখেন, রায় দেন না। ৫৫:১৭ আয়াতে, যেমনটা তার নিজস্ব আলোচনায় আছে, তাবারী দুই পূর্ব বলতে শীত ও গ্রীষ্মের পূর্বই বোঝেন। অর্থাৎ একই দ্বিবচন তিনি দুই জায়গায় একভাবে পড়েন না। এ লেখা দুটি মতই জানায়, কোনো পক্ষ নেয় না।"
+          },
+          {
+            "en": "Either way the wish itself does not change. At-Tabari and the Muyassar both turn ya layta into wadidtu, I would have loved. And what would he have loved? In this sentence he does not ask to go back, or to be forgiven, or to see the other punished. He asks for space. The nearest thing in his life has become the thing he wants farthest off, and to measure how far, he reaches for the edges of the sky.",
+            "bn": "দুই মতেই চাওয়াটা একই থাকে। 'ইয়া লাইতা' কথাটিকে তাবারী আর মুয়াসসার দুজনেই বদলে বলেন 'ওয়াদিদতু', আমার কত ইচ্ছা হয়। কিসের ইচ্ছা? এই বাক্যে সে ফিরে যেতে চায় না, মাফ চায় না, অন্যজনের শাস্তিও দেখতে চায় না। চায় শুধু দূরত্ব। জীবনে যে ছিল সবচেয়ে কাছে, তাকেই সে এখন সবচেয়ে দূরে দেখতে চায়। আর কতটা দূরে, তা বোঝাতে তাকে হাত বাড়াতে হয় আকাশের দুই প্রান্তের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qarin, This Time With Blame",
+          "bn": "কারীন, এবার নিন্দার সুরে"
+        },
+        "p": [
+          {
+            "en": "Fa-bi'sa l-qarin: what a wretched companion. The word qarin closed 43:36 as a plain fact, and here the man himself says it again with bi'sa, a word of blame, in front of it. Al-Qurtubi hears it spoken to the devil's face, how bad a companion you are, and gives the reason: because he leads him to the Fire. The Muyassar gives another: how bad a companion you are to me, since you misled me. One judges the companion by where he takes a person, the other by what he did to him.",
+            "bn": "ফাবি'সাল কারীন: কত মন্দ সঙ্গী! ৪৩:৩৬ আয়াত শেষ হয়েছিল এই 'কারীন' শব্দেই, নিছক এক তথ্য হিসেবে। এখানে লোকটি নিজেই শব্দটি আবার বলে, তবে সামনে জুড়ে দেয় নিন্দার শব্দ 'বি'সা'। কুরতুবীর ব্যাখ্যায় কথাটা শয়তানের মুখের উপর বলা: কত খারাপ সঙ্গী তুমি! কারণও তিনি দেন, সে তো তাকে আগুনে নিয়ে যায়। মুয়াসসার দেয় আরেক কারণ: তুমি আমার কত খারাপ সঙ্গী, তুমিই তো আমাকে বিপথে নিয়েছ। একটি ব্যাখ্যা সঙ্গীকে মাপে সে কোথায় নিয়ে যায় তা দিয়ে, অন্য ব্যাখ্যাটি মাপে সে কী করেছে তা দিয়ে।"
+          },
+          {
+            "en": "The blame is deserved, and still it does not carry the man's own share away. The answer in 43:39 includes the words since you did wrong, and the reflection there follows what that reply denies him. Nor does a charge like this go unanswered: in 50:27 a companion denies it before Allah, and the reflection there sets out who the commentators take him to be. Calling a bad companion bad is true here, and it comes too late to help the speaker.",
+            "bn": "নিন্দাটা প্রাপ্য, তবু তাতে লোকটির নিজের দায় মুছে যায় না। ৪৩:৩৯ আয়াতে সে যে জবাব শোনে, তাতেই আছে: তোমরা তো জুলুম করেছিলে। সে জবাব তাকে কী থেকে বঞ্চিত করে, তা ওই আয়াতের আলোচনায় আছে। এমন অভিযোগ বিনা জবাবেও থাকে না। ৫০:২৭ আয়াতে এক সঙ্গী আল্লাহর সামনে তা অস্বীকার করে। তাফসীরকারদের মতে সে কে, তা আছে সেখানকার আলোচনায়। মন্দ সঙ্গীকে মন্দ বলা এখানে সত্য কথাই, কিন্তু যে বলছে, তার আর কোনো উপকারে আসে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Wishes on That Day",
+          "bn": "সেদিনের আরও কিছু আফসোস"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di sets 25:27 to 25:29 beside this verse, where a wrongdoer regrets a close friend; the reflections on 25:27 and 25:29 tell that scene. The wish there is that a friendship had never begun. Here it is that the companion were not still so near. A third wish is in 3:30, where every soul would love a far distance between itself and the evil it did, and the reflection there records that Ibn Kathir and as-Sa'di both join it to 43:38. There a person wants to be far from the deed; here, from the companion. Both ask for a distance that used to be within reach.",
+            "bn": "এ আয়াতের পাশে সা'দী রাখেন ২৫:২৭ থেকে ২৫:২৯, যেখানে এক জালিম তার অন্তরঙ্গ বন্ধুকে নিয়ে আফসোস করে। দৃশ্যটির কথা আছে ২৫:২৭ ও ২৫:২৯ আয়াতের আলোচনায়। সেখানে আফসোস, বন্ধুত্বটা যদি শুরুই না হতো। এখানে আফসোস, সঙ্গীটি যদি এখনো এত কাছে না থাকত। আরেকটি আফসোস আছে ৩:৩০ আয়াতে: প্রত্যেক প্রাণ চাইবে, তার আর তার করা মন্দ কাজের মাঝে অনেক দূরের ব্যবধান থাকুক। ওই আয়াতের আলোচনায় আছে, ইবন কাসীর ও সা'দী দুজনেই একে ৪৩:৩৮ আয়াতের সঙ্গে মিলিয়েছেন। সেখানে মানুষ দূরে থাকতে চায় কাজটা থেকে, আর এখানে সঙ্গীর কাছ থেকে। দুই জায়গাতেই চাওয়া হচ্ছে এমন দূরত্ব, যা একদিন হাতের নাগালেই ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Distance Is Cheaper Today",
+          "bn": "দূরত্ব আজ অনেক সস্তা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes one who turned away from the remembrance of the Most Merciful, on the Day he comes before Allah. It describes what it describes, and it licenses nothing against any living person or community. No reader can say of a neighbour, a relative or a former friend that this is his scene, or call another person someone's devil. Who will stand there is known to Allah. The commentaries read here report no occasion of revelation for the verse, and none attaches to it a hadith of the Prophet ﷺ, so none is quoted.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি এমন একজনের কথা বলে, যে দয়াময়ের স্মরণ থেকে মুখ ফিরিয়েছিল, আর সেটা আল্লাহর সামনে তার হাজির হওয়ার দিনের কথা। যা বর্ণনা করার, আয়াত তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। প্রতিবেশী, আত্মীয় বা পুরোনো বন্ধুকে দেখিয়ে কেউ বলতে পারে না, এ তো তারই দৃশ্য। কাউকে অন্য কারও শয়তান বলারও সুযোগ নেই। সেখানে কে দাঁড়াবে, তা আল্লাহ জানেন। এখানে দেখা তাফসীরগুলো আয়াতটির কোনো শানে নুযূল জানায় না, এর সঙ্গে নবী ﷺ-এর কোনো হাদীসও জুড়ে দেয় না। তাই কোনো হাদীস উদ্ধৃত করা হলো না।"
+          },
+          {
+            "en": "What is left for a reader is his own company. Ma'arif al-Qur'an, commenting on 43:36 to 43:38 together, says that turning from Allah's remembrance is punished already in this world with bad company, which keeps diverting a person from good to wrong. That is said about the turning away, and it gives nobody a way to judge another person's friendships. It does give me a test for my own. After an hour with this friend, this feed or this habit, is the remembrance of Allah easier for me or heavier? The answer is about me, and I can act on it.",
+            "bn": "পাঠকের জন্য থাকে তার নিজের সঙ্গের হিসাব। ৪৩:৩৬ থেকে ৪৩:৩৮ একসঙ্গে ব্যাখ্যা করতে গিয়ে মাআরিফুল কুরআন বলে, আল্লাহর স্মরণ থেকে মুখ ফেরানোর এক শাস্তি দুনিয়াতেই মেলে, আর তা হলো খারাপ সঙ্গ, যা মানুষকে ভালো থেকে মন্দের দিকে সরাতে থাকে। কথাটা মুখ ফেরানো নিয়ে। এ দিয়ে অন্যের বন্ধুত্ব বিচার করার পথ কারও জন্য খোলে না। তবে আমার নিজের জন্য একটা পরীক্ষা মেলে। এই বন্ধু, মোবাইলের এই পর্দা বা এই অভ্যাসের সঙ্গে এক ঘণ্টা কাটানোর পর আল্লাহর স্মরণ আমার কাছে সহজ লাগে, নাকি ভারী? উত্তরটা আমাকে নিয়ে, আর সে অনুযায়ী আমি কিছু করতেও পারি।"
+          },
+          {
+            "en": "The man in the verse needed the width of the sky and could not have a step of it. Today a step is often enough: a chat left unanswered, a seat taken elsewhere, an evening given to other people, and tawbah for what the old closeness led to. None of that calls for cruelty or for announcing what someone else is. It only asks that I move while moving still counts, and fill the empty place with the remembrance of Allah, since the whole trouble in this passage began with turning away from it.",
+            "bn": "আয়াতের লোকটির দরকার ছিল আকাশজোড়া দূরত্ব, অথচ তার এক কদমও সে পায়নি। আজ অনেক সময় এক কদমই যথেষ্ট। একটা আড্ডার ডাকে সাড়া না দেওয়া, অন্য কোথাও গিয়ে বসা, একটা সন্ধ্যা অন্য মানুষদের দেওয়া, আর পুরোনো ঘনিষ্ঠতা যেখানে নিয়ে গিয়েছিল তার জন্য তওবা করা। এর জন্য কারও সঙ্গে নিষ্ঠুর হতে হয় না, কে কেমন তা ঘোষণাও করতে হয় না। শুধু সরে আসতে হয়, সরে আসার দাম থাকতে থাকতেই। আর খালি জায়গাটা ভরে নিতে হয় আল্লাহর স্মরণে, কারণ এ অংশের সব বিপদের শুরু ওই স্মরণ থেকে মুখ ফেরানোয়।"
+          }
+        ]
+      }
+    ]
+  },
   "43:39": {
     "sections": [
       {

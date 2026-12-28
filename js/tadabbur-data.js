@@ -71223,6 +71223,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Remember that you and everyone you meet began from one soul, and live in this world as someone kept here for a while, not as someone who has arrived.",
     "lessonBn": "মনে রাখুন, আপনি আর আপনার দেখা প্রতিটি মানুষ এক প্রাণ থেকে এসেছেন। দুনিয়ায় এমনভাবে থাকুন যেন কিছুদিনের জন্য এখানে রাখা হয়েছে, পৌঁছে যাননি।"
+  },
+  "43:38": {
+    "reflectionEn": "For years he had a companion and never minded. The company was close, the road felt right, and nothing seemed wrong with either. Then he comes before his Lord, and his words are a wish: if only there were the distance of the two easts between me and you! What a wretched companion! He asks for the whole width of the sky, and by then he cannot have one step of it. The verse names no one, and I have no right to put a face to it. It asks about my own nearness. Who or what sits so close to me that I no longer notice where it is taking me? The distance he begged for is still mine to take, today, on foot.",
+    "reflectionBn": "বছরের পর বছর তার এক সঙ্গী ছিল, তাতে কোনো আপত্তিও ছিল না। সঙ্গটা ছিল কাছের, পথটাও ঠিক মনে হতো, কোথাও কোনো গোলমাল চোখে পড়েনি। তারপর সে তার রবের সামনে আসে, আর তার মুখে শুধু আফসোস: হায়, তোমার আর আমার মাঝে যদি দুই পূর্বের দূরত্ব থাকত! কত মন্দ সঙ্গী! সে চায় আকাশজোড়া দূরত্ব, অথচ তখন এক কদম সরার উপায়ও নেই। আয়াতটি কারও নাম নেয় না, আর সেখানে কারও মুখ বসানোর অধিকারও আমার নেই। প্রশ্নটা আমার নিজের ঘনিষ্ঠতা নিয়ে। কে বা কী আমার এত কাছে বসে আছে যে আমাকে কোথায় নিয়ে যাচ্ছে, তা আর খেয়ালই করি না? যে দূরত্বের জন্য সে আকুল হয়েছিল, তা আজও আমার নাগালে, পায়ে হেঁটেই।",
+    "pointsEn": [
+      "What is so close to me now, a friend, a screen or a habit, that I have stopped asking where it leads?",
+      "After time in that company, is remembering Allah easier for me or heavier?",
+      "Which small step of distance could I take this week, without being cruel to anyone?",
+      "When something goes wrong, do I name only the one who influenced me, or my own part as well?",
+      "What kind of companion am I to others: would anyone be glad, on that Day, to have been near me?"
+    ],
+    "pointsBn": [
+      "কোনো বন্ধু, কোনো পর্দা বা কোনো অভ্যাস, এখন কোনটা আমার এত কাছে যে সে আমাকে কোথায় নিচ্ছে তা আর জিজ্ঞেস করি না?",
+      "সেই সঙ্গে সময় কাটানোর পর আল্লাহকে স্মরণ করা আমার জন্য সহজ হয়, নাকি ভারী?",
+      "কারও সঙ্গে নিষ্ঠুর না হয়েও এ সপ্তাহে আমি কোন ছোট দূরত্বটুকু তৈরি করতে পারি?",
+      "কিছু ভুল হলে আমি কি শুধু যে আমাকে প্রভাবিত করেছে তার নাম নিই, নাকি নিজের অংশটুকুও স্বীকার করি?",
+      "অন্যদের কাছে আমি কেমন সঙ্গী? সেদিন কেউ কি খুশি হবে যে সে আমার কাছাকাছি ছিল?"
+    ],
+    "lessonEn": "Step away from company that pulls you from Allah's remembrance while one step is still enough; a day comes when even the width of the sky is wished for in vain.",
+    "lessonBn": "যে সঙ্গ আল্লাহর স্মরণ থেকে টেনে সরায়, এক কদমই যথেষ্ট থাকতে তার কাছ থেকে সরে আসুন। একদিন আকাশজোড়া দূরত্ব চেয়েও লাভ হবে না।"
   }
 };
 
