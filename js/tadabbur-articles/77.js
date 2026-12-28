@@ -307,6 +307,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "77:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "Named Only by Their Parting",
+          "bn": "শুধু আলাদা করার কাজেই পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Fa-l-fariqati farqa: then by those that separate, a separating. The verse is two words long in Arabic, and both grow from one root, f-r-q, to part one thing from another. The first names the doers by what they do; the second names the deed itself. No noun stands beside them. So a listener learns that a parting takes place and that Allah swears by it, and two questions stay open. Who does the parting? And what is parted from what?",
+            "bn": "ফাল ফারিকাতি ফারকা: তারপর শপথ তাদের, যারা আলাদা করে দেয়। আরবিতে আয়াতটি মাত্র দুই শব্দের, আর দুটিই এসেছে এক ধাতু থেকে: ফ-র-ক, এক জিনিসকে আরেকটা থেকে আলাদা করা। প্রথম শব্দ কর্তাদের চেনায় তাদের কাজ দিয়ে, দ্বিতীয়টি খোদ কাজটির নাম। পাশে আর কোনো বিশেষ্য নেই। শ্রোতা তাই জানতে পারে যে আলাদা করার একটা ঘটনা ঘটে, আর আল্লাহ তার শপথ করছেন। খোলা থেকে যায় দুটি প্রশ্ন। আলাদা করে কে? আর কী থেকে কী আলাদা হয়?"
+          },
+          {
+            "en": "The commentators answer both, and the second answer shifts with the first. If the separators are angels, what they part may be truth and falsehood, or it may be people's provisions and the lengths of their lives. If they are winds, it is cloud. The page on 77:1 follows all five oaths to their answer in 77:7, and the page on 77:3 looks at the small letters that link them. This page keeps to the fourth oath.",
+            "bn": "তাফসীরকারেরা দুটিরই জবাব দেন, আর প্রথম জবাব বদলালে দ্বিতীয়টিও বদলে যায়। আলাদাকারীরা ফেরেশতা হলে তারা আলাদা করতে পারে হক ও বাতিল, আবার হতে পারে মানুষের রিজিক আর আয়ু। তারা বাতাস হলে আলাদা হয় মেঘ। পাঁচটি শপথ কীভাবে ৭৭:৭ আয়াতের জবাবে পৌঁছায়, তা আছে ৭৭:১ আয়াতের পাতায়। যে ছোট ছোট হরফ শপথগুলোকে জোড়ে, তার আলোচনা ৭৭:৩ আয়াতের পাতায়। এ পাতা থাকছে চতুর্থ শপথটি নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Coming Down With the Difference",
+          "bn": "পার্থক্য নিয়ে যাঁরা নামেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens by saying that the people of interpretation differed. The first group he records said: the angels, who separate truth from falsehood. He brings two witnesses. Abu Salih's answer is listed three times, each time through a narrator called Isma'il, and it is a single word: the angels. Ibn 'Abbas (RA) is reported with the same word. The phrase about truth and falsehood is at-Tabari's own description of the view.",
+            "bn": "তাবারী শুরুতেই বলেন, এর অর্থ নিয়ে ব্যাখ্যাকারদের মতভেদ আছে। প্রথম যে দলের কথা তিনি আনেন, তাঁরা বলেছেন: এরা ফেরেশতা, যারা হক ও বাতিলকে আলাদা করে। সাক্ষী আনেন দুজন। আবু সালিহের জবাব এসেছে তিনবার, প্রতিবার ইসমাঈল নামের এক বর্ণনাকারীর সূত্রে, আর জবাবটা এক শব্দের: ফেরেশতা। ইবন আব্বাস (রাঃ) থেকেও একই শব্দ বর্ণিত। হক ও বাতিলের কথাটা তাবারীর নিজের, মতটিকে তিনি এভাবেই তুলে ধরেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi give a longer form. In al-Qurtubi the angels descend with al-farq, the difference, between truth and falsehood, and he names Ibn 'Abbas (RA), Mujahid, ad-Dahhak and Abu Salih for it. In al-Baghawi, who names the first three, the angels bring what separates truth from falsehood. At-Tabari has the angels themselves separating; in these two the dividing line is something they carry.",
+            "bn": "কুরতুবী ও বাগাভীতে কথাটা আরেকটু লম্বা। কুরতুবীর ভাষায় ফেরেশতারা হক ও বাতিলের মধ্যকার আল-ফারক, অর্থাৎ পার্থক্য, নিয়ে নেমে আসে। এ মতের পক্ষে তিনি নাম নেন ইবন আব্বাস (রাঃ), মুজাহিদ, দাহহাক ও আবু সালিহের। বাগাভী প্রথম তিনজনের নাম নিয়ে বলেন, ফেরেশতারা এমন কিছু নিয়ে আসে যা হক ও বাতিলকে আলাদা করে। তাবারীর কথায় ফেরেশতারা নিজেরাই আলাদা করে, আর এই দুজনের কথায় সীমারেখাটা তাদের বয়ে আনা জিনিস।"
+          },
+          {
+            "en": "Ibn Kathir widens the list of what is parted. The angels, he says, come down by Allah's command upon the messengers, separating truth from falsehood, guidance from error, and the lawful from the forbidden. The Muyassar keeps the first and third pairs: angels who descend from Allah with what separates them. Ma'arif al-Qur'an says how it is done, by bringing down the revelation. On this reading, then, the angels are not judges issuing verdicts of their own. The line is Allah's, and they deliver it.",
+            "bn": "কী কী আলাদা হয়, ইবন কাসীর সে তালিকা বড় করেন। তিনি বলেন, ফেরেশতারা আল্লাহর হুকুমে রাসূলগণের কাছে নামে, আর আলাদা করে হক থেকে বাতিল, হেদায়েত থেকে গোমরাহি, হালাল থেকে হারাম। মুয়াসসার প্রথম আর তৃতীয় জোড়াটি রাখে: ফেরেশতারা আল্লাহর কাছ থেকে নামে এমন কিছু নিয়ে, যা এগুলোকে আলাদা করে। কাজটা কীভাবে হয়, মাআরিফুল কুরআন তা জানায়: ওহি নিয়ে আসার মাধ্যমে। তাই এই পাঠে ফেরেশতারা নিজেদের রায় শোনানো বিচারক নয়। রেখাটা আল্লাহর, তারা সেটা পৌঁছে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Provisions and Spans of Life",
+          "bn": "রিজিক আর আয়ুর ভাগ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi follows this with a second report, and it gives the angels other work. Ad-Dahhak relates from Ibn 'Abbas (RA): what the angels separate of foods, provisions and terms of life. The Arabic nouns are aqwat, the food people live on, arzaq, provisions, and ajal, the appointed terms of their lives. What is parted here is not true from false, but one person's share from another's. Al-Qurtubi sets this beside the first report and does not choose.",
+            "bn": "এরপর কুরতুবী দ্বিতীয় আরেকটি বর্ণনা আনেন, আর তাতে ফেরেশতাদের কাজ অন্য। ইবন আব্বাস (রাঃ) থেকে দাহহাকের বর্ণনা: ফেরেশতারা যা আলাদা করে, অর্থাৎ খাদ্য, রিজিক আর আয়ু। আরবি শব্দগুলো হলো আকওয়াত, যে খাবারে মানুষ বাঁচে; আরযাক, রিজিক; আর আজাল, জীবনের বেঁধে দেওয়া মেয়াদ। এখানে সত্য থেকে মিথ্যা নয়, আলাদা হচ্ছে একজনের ভাগ থেকে আরেকজনের ভাগ। কুরতুবী এটিকে প্রথম বর্ণনার পাশে রাখেন, কোনোটি বেছে নেন না।"
+          },
+          {
+            "en": "The Qur'an puts the same root to a similar use in 44:4: therein every wise matter is separated, yufraqu. Al-Baghawi reports there from Ibn 'Abbas (RA) that the year's good and evil, provisions and terms are written on the Night of Decree. The page on 44:4 tells this in full, and the page on 51:4 treats the angels who distribute a matter. No commentator read here cites 44:4. Setting it beside 77:4 is this page's own step, a parallel and not a proof.",
+            "bn": "কুরআন একই ধাতু কাছাকাছি অর্থে ব্যবহার করেছে ৪৪:৪ আয়াতে: সে রাতে প্রতিটি হিকমতপূর্ণ বিষয় আলাদা করা হয়, ইউফরাকু। সেখানে বাগাভী ইবন আব্বাস (রাঃ) থেকে আনেন, বছরের ভালো-মন্দ, রিজিক আর আয়ু লেখা হয় কদরের রাতে। পুরো আলোচনা আছে ৪৪:৪ আয়াতের পাতায়, আর যে ফেরেশতারা বিষয় বণ্টন করে তাদের কথা ৫১:৪ আয়াতের পাতায়। এখানে পড়া কোনো তাফসীরকার ৪৪:৪ আয়াতটি আনেননি। ৪৪:৪ আর ৭৭:৪ পাশাপাশি রাখা এ পাতার নিজের কাজ। এটা মিল দেখানো, প্রমাণ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Book That Draws Lines",
+          "bn": "যে কিতাব সীমারেখা টানে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's second group said the Qur'an is meant. He brings one report, through Sa'id from Qatada: it means the Qur'an, what Allah separated in it between truth and falsehood. Al-Qurtubi has the saying by the same route with another noun. The fariqat, in his wording, are al-Furqan, in which Allah separated truth from falsehood and the forbidden from the lawful. He adds that al-Hasan and Ibn Kaysan said this as well. In both wordings it is Allah who separates, and the Book is where the line is found. The name al-Furqan is from the same root, and the page on 25:1 explains it.",
+            "bn": "তাবারীর আনা দ্বিতীয় দলের মতে এখানে কুরআনের কথা বলা হয়েছে। তিনি একটিই বর্ণনা আনেন, কাতাদা থেকে সাঈদের সূত্রে: এর অর্থ কুরআন, আল্লাহ তাতে হক ও বাতিলের মধ্যে যা আলাদা করেছেন। কুরতুবীও একই সূত্রে কথাটা এনেছেন, তবে শব্দটা অন্য। তাঁর ভাষায় ফারিকাত হলো আল-ফুরকান, যাতে আল্লাহ হক থেকে বাতিল আর হালাল থেকে হারাম আলাদা করেছেন। তিনি আরও জানান, হাসান ও ইবন কাইসানও এ কথা বলেছেন। দুই বর্ণনাতেই আলাদা করেছেন আল্লাহ, আর রেখাটা পাওয়া যায় কিতাবে। আল-ফুরকান নামটিও এই ধাতুরই, তার আলোচনা আছে ২৫:১ আয়াতের পাতায়।"
+          },
+          {
+            "en": "Al-Baghawi reports Qatada and al-Hasan in another form: they are the verses of the Qur'an, ay al-Qur'an, which separate the lawful from the forbidden. That wording helps with a question a reader may have, since the oath speaks of separators in the plural and the Qur'an is one Book. Al-Baghawi does not raise the point; the observation is this page's own. On his wording, each verse can be heard as a separator, marking its own line as it is recited.",
+            "bn": "বাগাভী কাতাদা ও হাসানের কথা আনেন আরেক ভাষায়: এরা কুরআনের আয়াতসমূহ, আয়ুল কুরআন, যা হালাল ও হারামকে আলাদা করে। পাঠকের মনে একটা প্রশ্ন আসতে পারে: শপথে আলাদাকারী অনেক, অথচ কুরআন তো এক কিতাব। বাগাভীর এই ভাষা সেখানে কাজে লাগে। তিনি নিজে প্রসঙ্গটা তোলেননি, লক্ষ করাটা এ পাতার। তাঁর কথা ধরে নিলে প্রতিটি আয়াতকেই একেকটি আলাদাকারী হিসেবে শোনা যায়, তিলাওয়াতের সঙ্গে সঙ্গে যা নিজের রেখাটা চিনিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Winds That Scatter the Cloud",
+          "bn": "যে বাতাস মেঘ ছিন্নভিন্ন করে"
+        },
+        "p": [
+          {
+            "en": "The next reading leaves speech behind and looks up. Ibn Abi Najih relates from Mujahid, in al-Qurtubi: the fariqat are the winds, which separate the clouds and scatter them. Al-Baghawi has nearly the same sentence from Mujahid, introduced with the words it was reported. At-Tabari does not record this view in his comment on the verse.",
+            "bn": "পরের পাঠটি বাণীর কথা ছেড়ে আকাশের দিকে তাকায়। কুরতুবীতে মুজাহিদ থেকে ইবন আবি নাজীহের বর্ণনা: ফারিকাত হলো বাতাস, যা মেঘকে আলাদা করে আর ছড়িয়ে ছিটিয়ে দেয়। বাগাভীতেও মুজাহিদের প্রায় একই বাক্য, শুরুতে শুধু 'বর্ণিত আছে' কথাটি জোড়া। এ আয়াতের ব্যাখ্যায় তাবারী এ মতের উল্লেখ করেননি।"
+          },
+          {
+            "en": "Set beside 77:3, the picture turns round. There, for those who read winds, the winds spread cloud across the sky; here they pull it apart. No commentator read here draws that contrast; it is this page's own. Ma'arif al-Qur'an, for its part, finds the winds at home in the first three oaths, and says that to apply the fourth and fifth to them stretches the imagination far.",
+            "bn": "৭৭:৩ আয়াতের পাশে রাখলে ছবিটা উল্টে যায়। সেখানে যাঁরা বাতাস বলেছেন, তাঁদের কাছে বাতাস আকাশজুড়ে মেঘ ছড়ায়। এখানে বাতাস সেই মেঘ ছিঁড়ে আলাদা করে। এখানে পড়া কোনো তাফসীরকার অবশ্য এ তুলনা টানেননি, এটা এ পাতার নিজের। মাআরিফুল কুরআন প্রথম তিনটি শপথে বাতাসকে মানানসই মনে করে। তবে চতুর্থ আর পঞ্চমে বাতাস ধরতে গেলে, তার মতে, কল্পনাকে অনেক দূর টানতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Cloud Like a Lone Camel",
+          "bn": "দলছুট উটনীর মতো মেঘ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records one more reading of the sky, under it was said and with no name: the rain-bearing clouds, likened to a naqa fariq. That, he explains, is a pregnant she-camel that goes out and wanders off across the land when she gives birth. People sometimes likened to her, he says, the single cloud that draws apart from the other clouds. He closes with a line by the poet Dhu ar-Rumma about a muzna fariq, a rain cloud standing apart, its upper parts lit up by flashes of lightning against black darkness. In this image the one that parts is itself the thing that moves away.",
+            "bn": "কুরতুবী আকাশের আরও একটি পাঠ আনেন, 'বলা হয়েছে' বলে, কারও নাম ছাড়া: এরা বৃষ্টিভরা মেঘ, যাদের তুলনা নাকা ফারিকের সঙ্গে। তিনি বুঝিয়ে বলেন, নাকা ফারিক হলো সেই গর্ভবতী উটনী, যে বাচ্চা দেওয়ার সময় বেরিয়ে দূরে কোথাও চলে যায়। যে মেঘ অন্য মেঘ থেকে সরে একা হয়ে যায়, তাকে লোকে কখনো কখনো এই উটনীর সঙ্গে তুলনা করত। শেষে তিনি কবি যুর রুম্মার একটি পঙ্ক্তি আনেন। তাতে আছে এক মুযনা ফারিক, দল থেকে সরে যাওয়া বৃষ্টির মেঘ, ঘন কালো অন্ধকারে বিদ্যুতের ঝলকে যার উপরের অংশ আলো হয়ে ওঠে। এই ছবিতে যে আলাদা হচ্ছে, সে নিজেই সরে যাচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Messengers, and Ibn Kathir's Words",
+          "bn": "রাসূলগণ, আর ইবন কাসীরের কথা"
+        },
+        "p": [
+          {
+            "en": "One reading remains, also under it was said in al-Qurtubi: the messengers are meant, for they separated what Allah commanded from what He forbade. He explains the verb at once: that is, they made it clear. On this view the separators are the human bearers of the message, who make the line plain to people.",
+            "bn": "আর একটি পাঠ বাকি, কুরতুবীতে সেটিও এসেছে 'বলা হয়েছে' বলে: এরা রাসূলগণ, কারণ আল্লাহ যা আদেশ করেছেন আর যা নিষেধ করেছেন, তাঁরা তা আলাদা করে দিয়েছেন। ক্রিয়াটির অর্থও তিনি সঙ্গে সঙ্গে বলে দেন: অর্থাৎ তাঁরা তা স্পষ্ট করেছেন। এই মতে আলাদাকারী হলেন বার্তার মানুষ বাহকেরা, রেখাটা তাঁরাই মানুষকে স্পষ্ট করে বুঝিয়ে দেন।"
+          },
+          {
+            "en": "Ibn Kathir's sentence stands beside these reports. The angels are meant, he says, and he names Ibn Mas'ud, Ibn 'Abbas, Masruq, Mujahid, Qatada, ar-Rabi' ibn Anas, as-Suddi and ath-Thawri. Then he adds, in his own words: there is no disagreement here. He is speaking of 77:4, 77:5 and 77:6 together. At-Tabari, for his part, opens his comment on this verse by saying that the interpreters differed, and al-Qurtubi and al-Baghawi each record other answers beside the angels.",
+            "bn": "এসব বর্ণনার পাশে আছে ইবন কাসীরের বাক্যটি। তিনি বলেন, এরা ফেরেশতা। এ কথা যাঁরা বলেছেন, তাঁদের নামও দেন: ইবন মাসঊদ, ইবন আব্বাস, মাসরূক, মুজাহিদ, কাতাদা, রাবী ইবন আনাস, সুদ্দী ও সাওরী। তারপর নিজের ভাষায় যোগ করেন: এখানে কোনো মতভেদ নেই। কথাটা তিনি বলছেন ৭৭:৪, ৭৭:৫ ও ৭৭:৬ আয়াত একসঙ্গে ধরে। তাবারী এ আয়াতের ব্যাখ্যা শুরু করেন মতভেদের কথা দিয়ে, আর কুরতুবী ও বাগাভী দুজনেই ফেরেশতার পাশে অন্য জবাবও আনেন।"
+          },
+          {
+            "en": "Two names stand in two places. Qatada is on Ibn Kathir's list for the angels, while at-Tabari, al-Qurtubi and al-Baghawi all report him for the Qur'an. Mujahid is on the same list, and al-Qurtubi and al-Baghawi give him both for the angels and for the winds. None of these commentaries says how the reports fit together or how they stand with Ibn Kathir's sentence, and this page does not settle it.",
+            "bn": "দুটি নাম দুই জায়গায় দেখা যায়। ইবন কাসীরের তালিকায় কাতাদা ফেরেশতার পক্ষে, অথচ তাবারী, কুরতুবী ও বাগাভী তিনজনই তাঁর থেকে এনেছেন কুরআনের কথা। মুজাহিদও ওই তালিকায় আছেন। আবার কুরতুবী ও বাগাভী তাঁর থেকে ফেরেশতা আর বাতাস দুটোই এনেছেন। বর্ণনাগুলো কীভাবে মেলে, কিংবা ইবন কাসীরের বাক্যটির সঙ্গে কীভাবে যায়, এই তাফসীরগুলোর কোনোটিই তা বলে না, এ পাতাও মীমাংসা করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Oath Over Every Separator",
+          "bn": "প্রতিটি আলাদাকারীর নামে শপথ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives his verdict after the two views he recorded, the angels and the Qur'an. Our Lord, he says, swore by the fariqat, and they are al-fasilat, those that divide truth from falsehood. He did not single out some of them to the exclusion of others. So it is an oath by every separator between truth and falsehood, whether an angel, or Qur'an, or something other than that. Who separates is left open; what is separated is named. The pages on 77:1 and 77:3 show him keeping the first and third oaths wide in the same way.",
+            "bn": "ফেরেশতা আর কুরআন, এ দুই মত আনার পর তাবারী নিজের রায় দেন। তিনি বলেন, আমাদের রব শপথ করেছেন ফারিকাতের, আর তারা হলো আল-ফাসিলাত, যারা হক ও বাতিলকে আলাদা করে। তাদের কিছুকে রেখে কিছুকে তিনি বাদ দেননি। তাই এ শপথ হক ও বাতিলের মধ্যে প্রতিটি আলাদাকারীর: ফেরেশতা হোক, কুরআন হোক, বা এ ছাড়া অন্য কিছু। কে আলাদা করে, তা খোলা থাকে; কী আলাদা হয়, তা বলা আছে। প্রথম আর তৃতীয় শপথকেও তিনি একইভাবে প্রশস্ত রেখেছেন, তা আছে ৭৭:১ ও ৭৭:৩ আয়াতের পাতায়।"
+          },
+          {
+            "en": "No commentator read here attaches a hadith to this verse. Ma'arif al-Qur'an says that no traceable hadith gives the exact meaning of these five descriptions, and that this is why the Companions and their students explained them differently. What stands above is their understanding and that of the commentators after them. The reports about the revelation and recitation of the surah are on the page for 77:1.",
+            "bn": "এখানে পড়া কোনো তাফসীরকার এ আয়াতের সঙ্গে কোনো হাদীস আনেননি। মাআরিফুল কুরআন বলে, এই পাঁচটি গুণের সুনির্দিষ্ট অর্থ জানায় এমন কোনো হাদীস পাওয়া যায় না, তাই সাহাবী ও তাঁদের ছাত্রদের ব্যাখ্যা ভিন্ন ভিন্ন হয়েছে। উপরে যা এসেছে তা তাই তাঁদের আর পরের তাফসীরকারদের বোঝা। সূরাটি নাযিল হওয়া আর তিলাওয়াতের বর্ণনাগুলো আছে ৭৭:১ আয়াতের পাতায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Line Meets Us",
+          "bn": "রেখাটা যেখানে আমাদের ছোঁয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's gloss, al-fasilat, shares its root with a name that comes further on in the surah: yawm al-fasl, the Day of Decision, in 77:13 and 77:14. None of the commentators points to this here; the link is this page's own. In this life the parting comes to us as teaching: this is true and that is false, this is lawful and that is not. On that Day, as the page on 77:13 explains, people themselves are parted by their deeds. The first is given while there is still time to prepare for the second.",
+            "bn": "তাবারীর ব্যাখ্যার শব্দ আল-ফাসিলাত যে ধাতুর, এ সূরারই একটু পরের একটি নামও সেই ধাতুর: ইয়াওমুল ফাসল, ফয়সালার দিন, ৭৭:১৩ ও ৭৭:১৪ আয়াতে। তাফসীরকারদের কেউ এখানে এ মিলের কথা বলেননি, যোগটা এ পাতার। এ জীবনে আলাদা করার কাজটা আমাদের কাছে আসে শিক্ষা হয়ে: এটা সত্য, ওটা মিথ্যা; এটা হালাল, ওটা হারাম। আর সেই দিন আলাদা করা হবে খোদ মানুষকে, তাদের আমল দিয়ে, যেমনটা আছে ৭৭:১৩ আয়াতের পাতায়। দ্বিতীয়টির প্রস্তুতির সময় থাকতেই প্রথমটি দেওয়া হয়েছে।"
+          },
+          {
+            "en": "One limit belongs here. The commentaries give this parting to angels, to the Qur'an, to messengers, to winds and clouds, and at-Tabari gives it to whatever divides truth from falsehood. None of them hands it to an ordinary person as a title. The verse gives nobody leave to set up as the separator over other people, sorting them into the saved and the lost. What a believer can do is recognise the line Allah has drawn and move to the right side of it.",
+            "bn": "একটা সীমার কথা এখানে বলা দরকার। তাফসীরগুলো আলাদা করার এ কাজ দেয় ফেরেশতাকে, কুরআনকে, রাসূলগণকে, বাতাস আর মেঘকে। তাবারী দেন হক ও বাতিলকে আলাদা করে এমন সবকিছুকে। সাধারণ কোনো মানুষের হাতে কেউ এটা উপাধি হিসেবে তুলে দেননি। অন্যদের উপর নিজেকে আলাদাকারী সাজিয়ে কে নাজাত পাবে আর কে ধ্বংস হবে তা ভাগ করার অনুমতি এ আয়াত কাউকে দেয় না। মুমিন যা পারে তা হলো আল্লাহর টানা রেখাটা চিনে নেওয়া, আর নিজে তার সঠিক পাশে সরে আসা।"
+          },
+          {
+            "en": "So the use of the verse begins close to home. Most of us keep a few matters blurred because the blur is comfortable: an earning we do not look into, a story we repeat without checking, a duty we keep calling optional. Take one of them this week to the verses that speak about it, and ask someone who knows them well. Then let the line stand where it falls. And when envy stirs over another's share, remember the report from Ibn 'Abbas (RA): provisions and terms are among the things that angels part.",
+            "bn": "আয়াতটির কাজ তাই শুরু হয় নিজের ঘর থেকে। আমাদের বেশির ভাগেরই কিছু বিষয় ঘোলাটে রাখা থাকে, কারণ ঘোলাটে থাকলেই আরাম। কোনো আয়, যার খোঁজ নিই না। কোনো কথা, যা যাচাই না করেই বলে বেড়াই। কোনো দায়িত্ব, যাকে বারবার ঐচ্ছিক বলি। এ সপ্তাহে এর একটা নিয়ে যান সেই আয়াতগুলোর কাছে, যেগুলো এ বিষয়ে কথা বলে। ভালো জানেন এমন কাউকে জিজ্ঞেসও করুন। তারপর রেখাটা যেখানে পড়ে, সেখানেই থাকতে দিন। আর অন্যের ভাগ দেখে হিংসা জাগলে ইবন আব্বাস (রাঃ)-এর বর্ণনাটি মনে করুন: ফেরেশতারা যা আলাদা করে, রিজিক আর আয়ু তার মধ্যেই আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "77:5": {
     "sections": [
       {

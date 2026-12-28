@@ -69323,6 +69323,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Knowing that Allah's reward is better is only the start. Ask Him for the patience to prefer it when the world shines, and correct others with pity, not pride.",
     "lessonBn": "আল্লাহর প্রতিদানই উত্তম, এটা জানা কেবল শুরু। দুনিয়া যখন ঝলমল করে, তখনো সেটাকেই বেছে নেওয়ার ধৈর্য তাঁর কাছে চান। আর অন্যকে শুধরে দিন দরদ দিয়ে, অহংকার দিয়ে নয়।"
+  },
+  "77:4": {
+    "reflectionEn": "Fa-l-fariqati farqa: then by those that separate, a separating. The verse does not say who they are. Some early explainers saw angels coming down with the difference between truth and falsehood. Some heard the Qur'an itself, marking the lawful from the forbidden verse by verse. Some looked up and saw winds pulling the clouds apart. Whoever they are, Allah swears by the act of making things distinct. I often prefer the opposite. I leave a doubtful matter cloudy because a clear answer would ask something of me. The line is not mine to draw, and it is not mine to hold over other people. But once it has reached me, do I let it part what I want from what is right?",
+    "reflectionBn": "ফাল ফারিকাতি ফারকা: তারপর শপথ তাদের, যারা আলাদা করে দেয়। তারা কারা, আয়াত তা বলে না। আগের যুগের ব্যাখ্যাকারদের কেউ এতে দেখেছেন ফেরেশতা, যাঁরা হক ও বাতিলের পার্থক্য নিয়ে নেমে আসেন। কেউ শুনেছেন খোদ কুরআনের কথা, যার আয়াতগুলো হালাল আর হারামকে আলাদা করে চিনিয়ে দেয়। কেউ আকাশে তাকিয়ে দেখেছেন বাতাস, যা মেঘকে ছিঁড়ে আলাদা করে। তারা যে-ই হোক, আল্লাহ শপথ করছেন আলাদা করে দেওয়ার এই কাজটির। অথচ আমার পছন্দ প্রায়ই উল্টো। সন্দেহের বিষয়টা আমি ঘোলাটেই রেখে দিই, কারণ স্পষ্ট জবাব পেলে আমাকে কিছু একটা করতে হবে। রেখা টানার মালিক আমি নই, সেই রেখা অন্যের মাথার উপর ধরে রাখার অধিকারও আমার নেই। কিন্তু রেখাটা যখন আমার কাছে পৌঁছে গেছে, আমার চাওয়া আর যা সঠিক, এ দুটোকে কি আমি আলাদা হতে দিই?",
+    "pointsEn": [
+      "Which matter in my life am I keeping blurred because a clear answer would cost me something?",
+      "When a verse draws a line I do not like, do I move, or do I start looking for a way around it?",
+      "Where have I mixed something true with something false this month, in what I said or passed on?",
+      "Do I use what I know of right and wrong to correct myself first, or mostly to sort other people?",
+      "If my provision and my years are portions already measured out, what would I stop envying today?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন বিষয়টা আমি ইচ্ছা করে ঘোলাটে রেখেছি, কারণ স্পষ্ট জবাব পেলে আমাকে কিছু ছাড়তে হবে?",
+      "কোনো আয়াত যখন এমন রেখা টানে যা আমার পছন্দ নয়, আমি কি নিজে সরে আসি, নাকি পাশ কাটানোর পথ খুঁজি?",
+      "এ মাসে আমার কথায় বা অন্যকে পাঠানো খবরে কোথায় সত্যের সঙ্গে মিথ্যা মিশিয়ে ফেলেছি?",
+      "ভালো-মন্দের যেটুকু জ্ঞান আমার আছে, তা দিয়ে কি আগে নিজেকে শুধরাই, নাকি বেশির ভাগ সময় অন্যদের বাছাই করি?",
+      "আমার রিজিক আর আয়ু যদি আগে থেকেই মাপা অংশ হয়, তবে আজ কোন হিংসাটা আমি ছেড়ে দিতাম?"
+    ],
+    "lessonEn": "Allah has sent down what parts truth from falsehood. Bring your blurred matters to it, stand on the right side of the line yourself, and leave the sorting of other people to Him.",
+    "lessonBn": "হক ও বাতিলকে যা আলাদা করে, আল্লাহ তা নাযিল করেছেন। নিজের ঘোলাটে বিষয়গুলো তার সামনে আনুন, নিজে রেখার সঠিক পাশে দাঁড়ান, আর অন্য মানুষকে বাছাই করার ভার আল্লাহর হাতে ছেড়ে দিন।"
   }
 };
 
