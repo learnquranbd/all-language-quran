@@ -3995,6 +3995,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:44": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Last Door of the Story",
+          "bn": "কাহিনির শেষ দরজা"
+        },
+        "p": [
+          {
+            "en": "The queen of Sheba has answered a question about a throne (27:42), and the surah has paused to say what had held her back until now (27:43). Here is the last scene of her story, and its twenty-eight Arabic words move quickly: an invitation, a mistake, a correction, a confession. Qila laha, it was said to her: udkhuli as-sarh, enter the palace. The verse does not name who gave the invitation, just as the question about the throne was put to her by a voice left unnamed.",
+            "bn": "সিংহাসন নিয়ে প্রশ্নের জবাব সাবার রানি দিয়ে ফেলেছেন (২৭:৪২)। এতদিন কী তাঁকে আটকে রেখেছিল, সূরা একটু থেমে তা-ও জানিয়েছে (২৭:৪৩)। এবার তাঁর কাহিনির শেষ দৃশ্য। আরবিতে ২৮টি শব্দ, আর ঘটনা এগোয় খুব দ্রুত: আমন্ত্রণ, ভুল, ভুল ভাঙা, তারপর স্বীকারোক্তি। কীলা লাহা, তাঁকে বলা হলো: উদখুলিস সারহ, প্রাসাদে প্রবেশ করুন। কে বললেন, আয়াত তা জানায় না। সিংহাসনের প্রশ্নটাও তাঁকে করা হয়েছিল এভাবেই, প্রশ্নকর্তার নাম না নিয়ে।"
+          },
+          {
+            "en": "Who corrects her is easier to tell. The verse says only qala, he said, and at-Tabari and al-Muyassar both supply the name: Sulayman (AS) told her. As-Sa'di leaves the voice general: it was said to her. Then it is she who speaks, to her Lord rather than to her host. A story that came to Sulayman (AS) as a hoopoe's news in 27:22 closes on her own words, and in 27:45 the surah turns to Thamud.",
+            "bn": "ভুলটা কে ধরিয়ে দিলেন, তা বোঝা তুলনায় সহজ। আয়াতে শুধু আছে কালা, তিনি বললেন। তাবারী ও মুয়াসসার দুজনেই নামটা বলে দেন: কথাটা সুলাইমান (আঃ)-এর। সা'দী বক্তার নাম নেন না, শুধু বলেন, তাঁকে বলা হলো। তারপর কথা বললেন রানি নিজে। আর তা মেজবানকে নয়, নিজের রবকে। যে কাহিনি ২৭:২২ আয়াতে হুদহুদের খবর হয়ে সুলাইমান (আঃ)-এর কাছে এসেছিল, তা শেষ হয় রানির নিজের কথায়। ২৭:৪৫ আয়াতে সূরা চলে যায় সামূদের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sarh, a Palace or a Court",
+          "bn": "সারহ: প্রাসাদ, না আঙিনা"
+        },
+        "p": [
+          {
+            "en": "What was she asked to enter? Ibn Kathir says that sarh, in the speech of the Arabs, is a palace, and any building raised high. Al-Qurtubi gives palace from Abu 'Ubayda and sets another sense beside it, the open court of a house. Al-Muyassar joins both: enter the palace, and its court was of glass with water beneath. At-Tabari describes something like a flat surface made of glass, and reports from Mujahid that it was a pool of water over which Sulayman (AS) had laid glass.",
+            "bn": "কোথায় ঢুকতে বলা হয়েছিল তাঁকে? ইবন কাসীর বলেন, আরবদের ভাষায় সারহ মানে প্রাসাদ, আবার উঁচু করে তোলা যেকোনো ইমারতও। কুরতুবী আবু উবাইদা থেকে প্রাসাদ অর্থটি আনেন, তার পাশে রাখেন আরেকটি অর্থ: বাড়ির খোলা আঙিনা। মুয়াসসার দুটোকে মিলিয়ে দেয়: প্রাসাদে প্রবেশ করুন, আর তার আঙিনা ছিল কাচের, নিচে পানি। তাবারীর বর্ণনায় জিনিসটা কাচের তৈরি সমতল ছাদের মতো। মুজাহিদ থেকে তিনি আনেন, সেটা ছিল পানির এক জলাধার, যার উপর সুলাইমান (আঃ) কাচ বিছিয়ে দিয়েছিলেন।"
+          },
+          {
+            "en": "The words that describe it are mumarradun min qawarir. Qawarir is glass. Mumarrad is smooth and level for al-Baghawi, firmly built and smooth for Ibn Kathir, and polished for al-Qurtubi, who also records the sense of something made tall. The verse does not say why it was made. Ibn Kathir's own explanation is that Sulayman (AS) made it for this queen to show her the greatness of his authority, an authority he goes on at once to describe as given by Allah. The same word, sarh, names the tower Pharaoh ordered from Haman; the reflection on 28:38 looks at that.",
+            "bn": "জিনিসটার বর্ণনা এসেছে এই শব্দে: মুমাররাদুম মিন কাওয়ারীর। কাওয়ারীর মানে কাচ। মুমাররাদ বাগাভীর কাছে মসৃণ ও সমান, ইবন কাসীরের কাছে মজবুত গাঁথুনির মসৃণ ইমারত, কুরতুবীর কাছে ঘষেমেজে পালিশ করা। কুরতুবী উঁচু করে বানানো অর্থটিও উল্লেখ করেন। কেন এটি বানানো হয়েছিল, আয়াত তা বলে না। ইবন কাসীরের নিজের ব্যাখ্যা, সুলাইমান (আঃ) এই রানির জন্যই এটি বানিয়েছিলেন, তাঁকে নিজের কর্তৃত্বের বিশালতা দেখাতে। সেই কর্তৃত্ব যে আল্লাহর দেওয়া, তা-ও তিনি পরপরই বলেন। হামানকে ফেরাউন যে ইমারত তুলতে বলেছিল, তার নামও সারহ। ২৮:৩৮ আয়াতের আলোচনায় সে কথা এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Glass Looks Like Water",
+          "bn": "কাচ যখন পানির মতো দেখায়"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma ra'athu hasibathu lujjah: when she saw it, she took it for a lujja. Ibn Jurayj, in at-Tabari, explains the word as a sea, and al-Baghawi as the great mass of water; al-Muyassar pictures water with its waves coming and going. The reflection on 24:40 meets a word from the same root in the deep sea of its parable. How could a floor look like that? As-Sa'di answers that glass is transparent, so the water beneath is seen as though it were running by itself, with nothing over it. At-Tabari points to its whiteness and to the water creatures moving beneath.",
+            "bn": "ফালাম্মা রাআতহু হাসিবাতহু লুজ্জাহ: তিনি যখন তা দেখলেন, ভাবলেন এ এক লুজ্জা। তাবারীর বর্ণনায় ইবন জুরাইজ শব্দটির অর্থ করেন সাগর, আর বাগাভী বলেন পানির বিপুল অংশ। মুয়াসসারের ছবিতে পানির ঢেউ আসছে, যাচ্ছে। ২৪:৪০ আয়াতের আলোচনায় একই ধাতুর একটি শব্দ আছে, সেই উপমার গভীর সাগরের বর্ণনায়। কিন্তু মেঝে এমন দেখাল কীভাবে? সা'দীর জবাব: কাচ স্বচ্ছ। তাই নিচের পানি দেখলে মনে হয় তা নিজে নিজেই বইছে, উপরে কিছুই নেই। তাবারী বলেন প্রাসাদের শুভ্রতার কথা, আর নিচে জলজ প্রাণীর নড়াচড়ার কথা।"
+          },
+          {
+            "en": "Ibn Kathir adds a remark that is fair to her: anyone who did not know how the place was made would think it was water, although the glass stood between the walker and the water. So the slip was no weakness of hers. The rest is this reflection's own observation. This is the woman who, in 27:42, would not claim more than she could be sure of. Careful people, too, can misread what lies in front of them.",
+            "bn": "ইবন কাসীর এমন একটা কথা যোগ করেন, যাতে রানির প্রতি ইনসাফ হয়। জায়গাটা কীভাবে বানানো, তা যার জানা নেই, সে-ই একে পানি ভাববে, অথচ হাঁটার মানুষ আর পানির মাঝখানে রয়েছে কাচ। অর্থাৎ ভুলটা তাঁর কোনো দুর্বলতা থেকে আসেনি। বাকি কথাটুকু এই আলোচনার নিজের পর্যবেক্ষণ। ইনি সেই মানুষ, যিনি ২৭:৪২ আয়াতে নিশ্চিত না হয়ে বাড়তি কিছু বলেননি। সাবধানী মানুষও সামনের জিনিস ভুল পড়তে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ready to Wade In",
+          "bn": "পানিতে নামার প্রস্তুতি"
+        },
+        "p": [
+          {
+            "en": "Wa-kashafat 'an saqayha: and she uncovered her shins. At-Tabari gives the reason in a phrase, to wade through it to Sulayman (AS), and al-Baghawi and al-Muyassar likewise say that she meant to wade. As-Sa'di finds credit in the gesture. This too, he says, came from her intelligence and her good manners. She did not refuse to enter the place she had been told to enter, because she knew that she had been summoned only to be honoured, and that the kingdom of Sulayman (AS) and its ordering were built on wisdom.",
+            "bn": "ওয়া কাশাফাত আন সাকাইহা: আর তিনি পায়ের গোছা থেকে কাপড় সরালেন। তাবারী এক কথায় কারণটা বলে দেন: পানি পেরিয়ে সুলাইমান (আঃ)-এর কাছে যাওয়ার জন্য। বাগাভী ও মুয়াসসারও বলেন, তিনি হেঁটে পানি পার হতে চেয়েছিলেন। সা'দী এই কাজে প্রশংসার কিছু দেখেন। তাঁর মতে এটাও এসেছে রানির বুদ্ধি আর আদব থেকে। যেখানে ঢুকতে বলা হয়েছে, সেখানে ঢুকতে তিনি আপত্তি করেননি। তিনি জানতেন, তাঁকে ডাকা হয়েছে শুধু সম্মান দেখাতে, আর সুলাইমান (আঃ)-এর রাজ্য ও তার ব্যবস্থাপনা দাঁড়িয়ে আছে হিকমতের উপর।"
+          },
+          {
+            "en": "It is worth staying where the verse stays. It mentions the gesture in passing, as what a person does before stepping into water, and moves at once to the correction. As-Sa'di hears that correction as sparing her the trouble: it is a palace smoothed out of glass, so you have no need to do this. What the verse is leading to is still ahead, and it is something she says.",
+            "bn": "আয়াত যেখানে থামে, সেখানেই থামা ভালো। কাজটার কথা এসেছে চলতি পথে, পানিতে নামার আগে মানুষ যা করে সেটুকুই। তারপরই আয়াত চলে যায় ভুল ভাঙানোর কথায়। সা'দীর ব্যাখ্যায় সে কথা রানিকে বাড়তি কষ্ট থেকে রেহাই দেয়: এ তো মসৃণ কাচের প্রাসাদ, তাই আপনার এর দরকার নেই। আয়াত যেদিকে নিয়ে যাচ্ছে তা এখনো সামনে, আর তা রানির মুখের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seeing Past the Glass",
+          "bn": "কাচ পেরিয়ে যা দেখা গেল"
+        },
+        "p": [
+          {
+            "en": "Between the correction and the confession the verse leaves a gap, and the commentators fill it differently. Ibn Kathir says that when she saw what Allah had given Sulayman (AS), and considered his affair with insight, she yielded to Allah's command and knew him for a noble prophet and a great king. Muqatil, in al-Baghawi, says that from the throne and the palace she knew his kingdom was from Allah. As-Sa'di speaks of her coming to know that he was a prophet and messenger. Ibn Zayd, in at-Tabari, says only that she knew she had been overcome.",
+            "bn": "ভুল ভাঙা আর স্বীকারোক্তির মাঝখানে আয়াত একটা ফাঁক রেখে দেয়। তাফসীরকারেরা তা ভরেন ভিন্ন ভিন্নভাবে। ইবন কাসীর বলেন, আল্লাহ সুলাইমান (আঃ)-কে যা দিয়েছেন রানি তা দেখলেন, তাঁর ব্যাপারটা গভীরভাবে ভাবলেন, তারপর আল্লাহর হুকুমের সামনে নত হলেন। তিনি বুঝলেন, ইনি একজন সম্মানিত নবী ও মহান বাদশাহ। বাগাভীর উদ্ধৃতিতে মুকাতিল বলেন, সিংহাসন আর প্রাসাদ দেখে রানি জানলেন, এ রাজত্ব আল্লাহর দেওয়া। সা'দী বলেন, সুলাইমান (আঃ) যে নবী ও রাসূল, তা তিনি জেনে গিয়েছিলেন। তাবারীর বর্ণনায় ইবন যাইদের কথা শুধু এটুকু: রানি বুঝলেন, তিনি হেরে গেছেন।"
+          },
+          {
+            "en": "These are not quite the same. In Ibn Zayd's few words she meets a strength greater than her own; in the others she looks through the strength to its source. The surah had prepared that second step, though the link drawn here is this reflection's own. When her throne stood before him in 27:40, Sulayman (AS) did not call it his achievement. He said it was from the favour of his Lord. Whatever might amaze a guest in such a house, its master had already said whose gift it was.",
+            "bn": "কথাগুলো হুবহু এক নয়। ইবন যাইদের অল্প কথায় রানি নিজের চেয়ে বড় এক শক্তির মুখোমুখি হন। অন্যদের কথায় তিনি সেই শক্তি ছাড়িয়ে তার উৎসের দিকে তাকান। এই দ্বিতীয় ধাপের জমি সূরা আগেই তৈরি করে রেখেছিল, তবে যোগসূত্রটা এই আলোচনার নিজের। ২৭:৪০ আয়াতে রানির সিংহাসন যখন সামনে এসে দাঁড়াল, সুলাইমান (আঃ) তাকে নিজের কৃতিত্ব বলেননি। বলেছেন, এ তাঁর রবের অনুগ্রহ। এমন ঘরে মেহমান যা দেখেই অবাক হোন না কেন, তা কার দান, ঘরের মালিক সেটা আগেই বলে রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Wrong She Meant",
+          "bn": "কোন জুলুমের কথা বললেন"
+        },
+        "p": [
+          {
+            "en": "Rabbi inni zalamtu nafsi: my Lord, I have wronged myself. The verse does not spell out the wrong, and most of the commentaries read here find it in her former worship. At-Tabari puts it in her own voice: in my worship of the sun and my prostration to what is other than You. Ibn Kathir names her earlier unbelief and idolatry, and the sun-worship she shared with her people. Al-Baghawi says unbelief, and passes on Muqatil's wording, by worshipping other than You. Al-Muyassar says the idolatry she had been upon.",
+            "bn": "রাব্বি ইন্নী যালামতু নাফসী: হে আমার রব, আমি নিজের উপর জুলুম করেছি। কোন জুলুম, আয়াত তা খুলে বলে না। এখানে দেখা বেশির ভাগ তাফসীর তা খুঁজে পায় তাঁর আগের ইবাদতে। তাবারী কথাটা রাখেন রানির নিজের মুখে: সূর্যের পূজা করে, আর আপনি ছাড়া অন্য কিছুকে সিজদা করে। ইবন কাসীর বলেন তাঁর আগের কুফর ও শিরকের কথা, আর নিজের জাতির সঙ্গে মিলে সূর্যপূজার কথা। বাগাভী বলেন কুফর, সঙ্গে মুকাতিলের ভাষ্যও আনেন: আপনাকে ছেড়ে অন্যের ইবাদত করে। মুয়াসসার বলে, যে শিরকের উপর তিনি ছিলেন সেটাই।"
+          },
+          {
+            "en": "Al-Qurtubi relays the same from Ibn Shajara, and from Sufyan that she meant a suspicion of her host; al-Baghawi passes that on as \"it is said\". As-Sa'di's account leaves no room for it. After what she had seen, he says, there was not the least doubt in her heart of any ill intent, and he describes her words as repentance and a turning back from unbelief. However the wrong is named, she lays it at her own door and says so to Allah, and the verse records no excuse beside it. The reflection on 7:23 stays with Adam (AS) and his wife as they too say, we have wronged ourselves.",
+            "bn": "কুরতুবী ইবন শাজারা থেকে একই কথা আনেন, আর সুফিয়ান থেকে আনেন, রানি বুঝিয়েছেন মেজবান সম্পর্কে তাঁর একটা সন্দেহের কথা; বাগাভীও তা উল্লেখ করেন, তবে শুধু 'বলা হয়' বলে। সা'দীর বর্ণনায় সেই সন্দেহের জায়গাই নেই। তিনি বলেন, এত কিছু দেখার পর কোনো মন্দ উদ্দেশ্য নিয়ে তাঁর অন্তরে সামান্য সন্দেহও ছিল না। রানির কথাগুলোকে তিনি বলেন তওবা, কুফর থেকে ফিরে আসা। জুলুমটার যে নামই দেওয়া হোক, তার দায় রানি নিজের কাঁধে নেন, আর সে কথা বলেন আল্লাহকে। পাশে কোনো অজুহাতের উল্লেখ আয়াতে নেই। আদম (আঃ) ও তাঁর স্ত্রীও বলেছিলেন, আমরা নিজেদের উপর জুলুম করেছি। ৭:২৩ আয়াতের আলোচনা সেই কথা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Beside Sulayman, Before Allah",
+          "bn": "সুলাইমানের পাশে, আল্লাহর সামনে"
+        },
+        "p": [
+          {
+            "en": "Wa-aslamtu ma'a Sulaymana lillahi rabbi al-'alamin: and I submit with Sulayman to Allah, Lord of the worlds. At-Tabari explains: I have yielded with Sulayman, submitting to Allah in His oneness and holding Him alone to be God and Lord. Ibn Kathir says she was following the religion of Sulayman (AS) in his worship of Allah alone, who created everything and measured it out. For al-Baghawi it means, I have made tawhid purely His. Al-Muyassar has her following Sulayman (AS) and entering the religion of the Lord of all the worlds. On all these readings the submission itself is to Allah.",
+            "bn": "ওয়া আসলামতু মাআ সুলাইমানা লিল্লাহি রাব্বিল আলামীন: আর আমি সুলাইমানের সঙ্গে আত্মসমর্পণ করলাম আল্লাহর কাছে, যিনি জগতসমূহের রব। তাবারীর ব্যাখ্যা: আমি সুলাইমানের সঙ্গে নত হলাম, আল্লাহর একত্ব মেনে নিলাম, আর ইলাহ ও রব বলে কেবল তাঁকেই মানলাম। ইবন কাসীর বলেন, সুলাইমান (আঃ) যেভাবে এক আল্লাহর ইবাদত করতেন, যিনি সবকিছু সৃষ্টি করে তার পরিমাপ ঠিক করে দিয়েছেন, রানি তাঁর সেই দ্বীনেরই অনুসারী হলেন। বাগাভীর কাছে এর অর্থ: আমি তাওহীদকে খাঁটিভাবে তাঁরই জন্য করলাম। মুয়াসসারের ভাষায়, তিনি সুলাইমান (আঃ)-এর অনুসরণ করে জগতসমূহের রবের দ্বীনে প্রবেশ করলেন। এঁদের সবার কথাতেই আত্মসমর্পণটা আল্লাহর কাছে।"
+          },
+          {
+            "en": "That small \"with\" deserves a second look. The reflection on 27:31 sets her words beside the letter's call to come as muslimin; what follows here is this reflection's own. With puts guest and host, both of them rulers, side by side, and before them is Allah alone. Then there is the name she calls Him by. She had ruled a people who bowed to the sun (27:24). The hoopoe had called Allah Lord of the Great Throne (27:26). She calls Him Lord of the worlds, and the sun is now simply among the things He owns.",
+            "bn": "ছোট্ট 'সঙ্গে' শব্দটার দিকে আরেকবার তাকানো দরকার। চিঠিতে ডাক ছিল মুসলিমীন হয়ে আসার; ২৭:৩১ আয়াতের আলোচনা রানির কথাকে সেই ডাকের পাশে রেখে দেখে। এর পরের কথাগুলো এই আলোচনার নিজের। 'সঙ্গে' শব্দটা মেহমান আর মেজবান, দুই শাসককেই পাশাপাশি রাখে, আর তাঁদের সামনে কেবল আল্লাহ। তারপর আসে সেই নাম, যে নামে রানি তাঁকে ডাকেন। তিনি শাসন করতেন এমন এক জাতিকে, যারা সূর্যকে সিজদা করত (২৭:২৪)। হুদহুদ আল্লাহকে বলেছিল মহান আরশের রব (২৭:২৬)। রানি তাঁকে ডাকেন জগতসমূহের রব বলে। সূর্য এখন তাঁর কাছে আল্লাহর মালিকানার আর দশটা জিনিসের মতোই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Story Closes on Her Words",
+          "bn": "তাঁর কথাতেই কাহিনির ইতি"
+        },
+        "p": [
+          {
+            "en": "What became of her afterwards? The verse does not say. Al-Baghawi reports through 'Awn ibn 'Abdullah that a man asked 'Abdullah ibn 'Utba whether Sulayman (AS) had married her. He answered that her affair ended at her words, I submit with Sulayman to Allah, Lord of the worlds; the meaning, the report explains, is that we have no knowledge beyond that. Ma'arif al-Qur'an likewise says the Qur'an is silent here. Al-Qurtubi records that some held no sound report had come on the matter either way.",
+            "bn": "এরপর তাঁর কী হলো? আয়াত তা বলে না। বাগাভী আওন ইবন আবদুল্লাহর সূত্রে আনেন, এক লোক আবদুল্লাহ ইবন উতবাকে জিজ্ঞেস করেছিল, সুলাইমান (আঃ) কি রানিকে বিয়ে করেছিলেন? তিনি জবাব দেন, রানির ব্যাপার শেষ হয়েছে তাঁর এই কথায়: সুলাইমানের সঙ্গে আমি জগতসমূহের রব আল্লাহর কাছে আত্মসমর্পণ করলাম। বর্ণনাতেই এর মানে বলা আছে: এর পরের কিছু আমাদের জানা নেই। মাআরিফুল কুরআনও বলে, কুরআন এখানে নীরব। কুরতুবী উল্লেখ করেন, একদলের মতে এ বিষয়ে পক্ষে বা বিপক্ষে কোনো সহীহ খবর আসেনি।"
+          },
+          {
+            "en": "The same restraint is owed to the other tales told around this verse. Ibn Kathir rejects a long narration of that kind outright, and thinks such accounts were most likely received from the People of the Book; Allah, he says, has freed us from needing them by what is sounder, clearer and more useful. As-Sa'di counsels turning away from them and keeping them out of tafsir altogether. They are not retold here. Nor do the commentaries read here bring a hadith, with a stated grading, that explains the words of this verse.",
+            "bn": "এ আয়াত ঘিরে আরও যেসব গল্প চালু আছে, সেগুলোর বেলাতেও একই সংযম দরকার। এমন একটি লম্বা বর্ণনা ইবন কাসীর সরাসরি নাকচ করে দেন। তাঁর ধারণা, এ ধরনের কাহিনি খুব সম্ভব আহলে কিতাবের কাছ থেকে নেওয়া। তিনি বলেন, আল্লাহ আমাদের এর চেয়ে বিশুদ্ধ, স্পষ্ট ও উপকারী জিনিস দিয়ে এসবের প্রয়োজন মিটিয়ে দিয়েছেন। সা'দীর পরামর্শ, এগুলো থেকে মুখ ফিরিয়ে নেওয়া, তাফসীরে একেবারেই না ঢোকানো। তাই এখানে সেসব বলা হলো না। এখানে দেখা তাফসীরগুলো এমন কোনো হাদিসও আনে না, যা মানের উল্লেখসহ এ আয়াতের কথার ব্যাখ্যা দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Our Own Floor Turns Clear",
+          "bn": "নিজের ভুল যখন ধরা পড়ে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes a ruler of long ago, her former worship and her turning to Allah. It licenses nothing against any living person or community: no contempt for anyone's upbringing or religion, no verdict on women or their judgement. The passage itself points the other way. A woman whose people bowed to the sun is given the closing words of her story, and they are words of faith that the Qur'an has kept for every reciter since.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বহুকাল আগের এক শাসকের কথা বলছে, তাঁর আগের পূজা আর আল্লাহর দিকে তাঁর ফেরার কথা। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার বা বলার অনুমতি এতে নেই। কারও বেড়ে ওঠা বা ধর্ম নিয়ে তাচ্ছিল্য করা চলে না, নারীদের বা তাঁদের বুদ্ধি নিয়ে রায় দেওয়াও চলে না। আয়াতের নিজের ইশারা বরং উল্টো দিকে। যাঁর জাতি সূর্যকে সিজদা করত, কাহিনির শেষ কথাটা তাঁকেই বলতে দেওয়া হয়েছে। সে কথা ঈমানের, আর কুরআন তা ধরে রেখেছে পরের সব তিলাওয়াতকারীর জন্য।"
+          },
+          {
+            "en": "Most of us have crossed some floor we had misread: a person we suspected, a habit we thought harmless, a certainty we never tested. When it turns clear, there is a short space in which we either defend ourselves or speak honestly. Her sentence fits that space. It opens with my Lord, it says I have wronged myself, and it ends with Him. It can be said today, quietly, with the particular wrong named, and in the company of others who worship Him.",
+            "bn": "কিছু না কিছু আমরা প্রায় সবাই ভুল পড়েছি। কাউকে অকারণে সন্দেহ করেছি, কোনো অভ্যাসকে নিরীহ ভেবেছি, কোনো ধারণাকে যাচাই না করেই নিশ্চিত ধরে নিয়েছি। ভুলটা যখন পরিষ্কার হয়, হাতে থাকে অল্প একটু সময়। তখন হয় নিজের পক্ষে সাফাই গাই, নয়তো সত্যটা বলি। রানির বাক্যটি ঠিক সেই সময়ের জন্য। শুরু হয় 'হে আমার রব' দিয়ে, মাঝে বলে 'আমি নিজের উপর জুলুম করেছি', আর শেষ হয় তাঁর কাছে গিয়েই। আজই তা বলা যায়, নীরবে, নির্দিষ্ট ভুলটার নাম নিয়ে, তাঁর ইবাদত করে এমন মানুষদের পাশে থেকে।"
+          }
+        ]
+      }
+    ]
+  },
   "27:45": {
     "sections": [
       {

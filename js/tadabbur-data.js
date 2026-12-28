@@ -70083,6 +70083,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When what you hold dear is refused, keep sharing it gently, and answer by where you stand: rely on the Most Merciful in every affair and keep returning to Him.",
     "lessonBn": "আপনার প্রিয় সত্যকে কেউ ফিরিয়ে দিলেও কোমলভাবে তা বলে যান। আর জবাব দিন নিজের অবস্থান দিয়ে: সব কাজে পরম দয়াময়ের উপর ভরসা রাখুন, বারবার তাঁর কাছেই ফিরুন।"
+  },
+  "27:44": {
+    "reflectionEn": "She steps towards what her eyes tell her is water, ready to wade. It is glass. A short sentence sets her right, and the verse records no excuse from her. She turns to her Lord: I have wronged myself. Then she says: I submit, with Sulayman, to Allah, Lord of the worlds. A ruler says this in another ruler's court, yet it is not her host she submits to. She stands beside him and faces the One he worships. There the verse leaves her, and it tells us nothing more of her life. Her last recorded words are an admission and a turning. When I find that something I was sure of was wrong, how long do I take to say so to Allah?",
+    "reflectionBn": "চোখ বলছে সামনে পানি। তিনি হেঁটে পার হওয়ার জন্য তৈরি হন। আসলে তা কাচ। ছোট্ট একটা কথায় তাঁর ভুল ভাঙে, আর আয়াতে তাঁর মুখে কোনো অজুহাত নেই। তিনি ফেরেন নিজের রবের দিকে: আমি নিজের উপর জুলুম করেছি। তারপর বলেন: সুলাইমানের সঙ্গে আমি আত্মসমর্পণ করলাম আল্লাহর কাছে, যিনি জগতসমূহের রব। এক শাসক কথাটা বলছেন আরেক শাসকের দরবারে, অথচ আত্মসমর্পণটা মেজবানের কাছে নয়। তিনি দাঁড়ান মেজবানের পাশে, মুখ ফেরান তাঁর দিকে, মেজবান নিজে যাঁর ইবাদত করেন। আয়াত তাঁকে এখানেই রেখে যায়, তাঁর জীবনের আর কোনো খবর দেয় না। তাঁর শেষ কথা হয়ে থাকে ভুল মেনে নেওয়া আর ফিরে আসা। যা নিয়ে নিশ্চিত ছিলাম তা ভুল জানার পর, আল্লাহর কাছে সেটা বলতে আমার কত দেরি হয়?",
+    "pointsEn": [
+      "What have I recently learned I was wrong about, and have I said so plainly to Allah yet?",
+      "When someone corrects me, do I thank them and look again, or start defending what I first saw?",
+      "What do I still lean on or serve in a way that belongs to Allah alone?",
+      "When I admire a gifted or powerful person, do I look past them to the One who gave it?",
+      "Who are the people I can stand beside in worship, so that they help me turn to Allah and not to themselves?"
+    ],
+    "pointsBn": [
+      "সম্প্রতি কোন বিষয়ে জেনেছি যে আমি ভুল ছিলাম? আল্লাহর কাছে কি তা সোজাসুজি বলেছি?",
+      "কেউ ভুল ধরিয়ে দিলে আমি কি শুকরিয়া জানিয়ে আবার তাকাই, নাকি প্রথমে যা দেখেছি তার পক্ষেই তর্ক জুড়ে দিই?",
+      "কোন জিনিসকে আমি আজও এমন ভরসা বা আনুগত্য দিই, যা কেবল আল্লাহরই প্রাপ্য?",
+      "গুণী বা ক্ষমতাবান কাউকে দেখে মুগ্ধ হলে আমি কি তাঁকে ছাড়িয়ে সেই সত্তার দিকে তাকাই, যিনি এসব দিয়েছেন?",
+      "ইবাদতে কাদের পাশে দাঁড়ালে তাঁরা আমাকে নিজেদের দিকে নয়, আল্লাহর দিকে ফিরতে সাহায্য করেন?"
+    ],
+    "lessonEn": "When the truth becomes clear, say it to your Lord without excuses, I have wronged myself, and take your place beside those who submit to Him alone.",
+    "lessonBn": "সত্য স্পষ্ট হয়ে গেলে অজুহাত ছাড়াই রবকে বলুন, আমি নিজের উপর জুলুম করেছি; আর দাঁড়ান তাঁদের পাশে, যাঁরা কেবল তাঁর কাছেই আত্মসমর্পণ করেন।"
   }
 };
 
