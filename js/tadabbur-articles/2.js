@@ -327,6 +327,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "The God-Conscious, Described",
+          "bn": "মুত্তাকীদের পরিচয় শুরু"
+        },
+        "p": [
+          {
+            "en": "Alladhina yu'minuna bi-l-ghaybi wa yuqimuna s-salata wa mimma razaqnahum yunfiqun: those who believe in the unseen, establish the prayer, and spend from what We have provided them. The verse before it (2:2) called the Book a guidance for the muttaqin, the God-conscious, and left the word standing alone. These eight Arabic words begin to fill it in. Al-Baghawi and al-Qurtubi read alladhina, those who, as a description of the muttaqin just named.",
+            "bn": "আল্লাযীনা ইউ'মিনূনা বিল গাইবি ওয়া ইউকীমূনাস সালাতা ওয়া মিম্মা রাযাকনাহুম ইউনফিকূন: যারা গায়বের প্রতি ঈমান আনে, নামায কায়েম করে, আর আমি তাদের যা দিয়েছি তা থেকে খরচ করে। আগের আয়াত (২:২) কিতাবকে বলেছে মুত্তাকীদের জন্য হিদায়াত, কিন্তু মুত্তাকী কারা তা খুলে বলেনি। আরবি আটটি শব্দের এই আয়াতে সেই পরিচয় শুরু হয়। বাগাভী ও কুরতুবীর মতে 'আল্লাযীনা', অর্থাৎ 'যারা', সদ্য উল্লেখ করা মুত্তাকীদেরই বিবরণ।"
+          },
+          {
+            "en": "For as-Sa'di, taqwa takes in beliefs, inward deeds and outward deeds, so Allah describes the God-conscious by all of them. Al-Qurtubi records a line that shares the verse out: faith in the unseen is the heart's portion, establishing the prayer is the body's portion, and spending is the portion of wealth. Who exactly is meant, and at-Tabari's choice in that, is told in the reflection on 2:4 and 2:5.",
+            "bn": "সা'দীর কথায়, তাকওয়ার ভেতরে আকীদা আছে, অন্তরের আমল আছে, বাইরের আমলও আছে। তাই আল্লাহ মুত্তাকীদের পরিচয় দিয়েছেন সবকিছু দিয়েই। কুরতুবী একটা কথা আনেন, যা আয়াতটাকে ভাগ করে দেয়: গায়বের প্রতি ঈমান অন্তরের অংশ, নামায কায়েম শরীরের অংশ, আর খরচ করা সম্পদের অংশ। ঠিক কাদের কথা বলা হয়েছে, আর তাতে তাবারীর পছন্দ কোনটা, সে আলোচনা আছে ২:৪ ও ২:৫ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hidden, Like Low Ground",
+          "bn": "নিচু জমির মতো আড়ালে"
+        },
+        "p": [
+          {
+            "en": "Ghayb is an everyday word before it is a matter of creed. At-Tabari gives its root sense: everything that is absent from you. Al-Qurtubi hears it in ordinary Arabic. The sun ghabat when it sets, and a sunken stretch of land is called ghayb because it is hidden from sight. Nothing in the word says the thing is not there.",
+            "bn": "গায়ব শব্দটা আকীদার আলোচনায় আসার আগে রোজকার কথার শব্দ। তাবারী এর মূল অর্থ বলেন: যা কিছু তোমার কাছ থেকে আড়ালে। কুরতুবী সাধারণ আরবি থেকেই উদাহরণ দেন। সূর্য ডুবলে বলা হয় 'গাবাত'। আবার নিচু জমিকেও গায়ব বলে, কারণ তা চোখের আড়ালে থাকে। জিনিসটা নেই, এমন কথা শব্দটার কোথাও নেই।"
+          },
+          {
+            "en": "What is the unseen here? At-Tabari's reports differ in wording. Ibn 'Abbas (RA), through 'Ikrima or Sa'id ibn Jubayr: what has come from Allah. As-Suddi's chain, from Ibn 'Abbas, Ibn Mas'ud and others of the Companions (RA): what is hidden from the servants about Paradise and the Fire, and what Allah mentioned in the Qur'an. Zirr: the Qur'an. Qatada: Paradise, the Fire, the raising after death and the Day of Resurrection. Ar-Rabi' ibn Anas starts his list with Allah, His angels and His messengers. At-Tabari sets these out and states no preference among them.",
+            "bn": "এখানে গায়ব বলতে কী বোঝানো হয়েছে? তাবারীর আনা বর্ণনাগুলোর ভাষা আলাদা। ইকরিমা অথবা সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাস (রাঃ) বলেন, যা আল্লাহর কাছ থেকে এসেছে। সুদ্দীর সনদে ইবন আব্বাস, ইবন মাসউদ ও আরও কয়েকজন সাহাবি (রাঃ) থেকে এসেছে: জান্নাত ও জাহান্নামের যা কিছু বান্দার আড়ালে, আর কুরআনে আল্লাহ যা উল্লেখ করেছেন। যির বলেন, কুরআন। কাতাদা বলেন জান্নাত, জাহান্নাম, মৃত্যুর পর পুনরুত্থান ও কিয়ামতের দিনের কথা। রাবী ইবন আনাস তালিকা শুরু করেন আল্লাহ, তাঁর ফেরেশতা ও তাঁর রাসূলদের দিয়ে। তাবারী মতগুলো তুলে ধরেন, নিজের কোনো পছন্দের কথা এখানে বলেন না।"
+          },
+          {
+            "en": "Al-Baghawi has Ibn 'Abbas (RA) say it is all you were told to believe in that is hidden from your sight, such as the angels and the Scale; al-Hasan the Hereafter; Zirr and Ibn Jurayj revelation; Ibn Kaysan the divine decree. Ibn Kathir reports the decree from Zayd ibn Aslam, and from 'Ata' that whoever believes in Allah has believed in the unseen. Al-Qurtubi reports a group who said the unseen here is Allah, and notes that Ibn al-'Arabi called this weak. Ibn Kathir finds all the reports close to one meaning, and all intended. Ibn 'Atiyya, in al-Qurtubi, says they do not conflict.",
+            "bn": "বাগাভীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, চোখের আড়ালে থাকা যা কিছুতে ঈমান আনতে বলা হয়েছে তার সবই, যেমন ফেরেশতা ও মীযান। হাসান বলেন আখিরাত, যির ও ইবন জুরাইজ বলেন ওহি, আর ইবন কাইসান বলেন তাকদীর। তাকদীরের কথা ইবন কাসীর যায়দ ইবন আসলাম থেকেও আনেন। আতা থেকে আনেন এই কথা: যে আল্লাহর প্রতি ঈমান এনেছে, সে গায়বের প্রতিই ঈমান এনেছে। কুরতুবী একদলের মত জানান, এখানে গায়ব মানে আল্লাহ; সঙ্গে জানান, ইবনুল আরাবী মতটিকে দুর্বল বলেছেন। ইবন কাসীরের চোখে সব বর্ণনা একই অর্থের কাছাকাছি, আর সবই উদ্দেশ্য। কুরতুবীর উদ্ধৃতিতে ইবন আতিয়্যা বলেন, মতগুলোর মধ্যে কোনো বিরোধ নেই।"
+          },
+          {
+            "en": "One reading turns the phrase round. Al-Qurtubi records that bi-l-ghayb may mean with their inner selves and hearts, unlike the hypocrites, and he calls it a good saying. He also sets beside this verse those who fear their Lord unseen, words found at 21:49. They fear Him in the private hours when they are away from people, because they know He sees them.",
+            "bn": "একটা ব্যাখ্যা কথাটাকে ঘুরিয়ে দেখে। কুরতুবী জানান, 'বিল গাইব' মানে হতে পারে মনের ভেতর থেকে, অন্তর দিয়ে, মুনাফিকদের উল্টো। এ কথাকে তিনি সুন্দর কথা বলেন। তিনি এ আয়াতের পাশে রাখেন তাদের কথা, যারা না দেখে তাদের রবকে ভয় করে; শব্দগুলো আছে ২১:৪৯ আয়াতে। মানুষের চোখের আড়ালে একা থাকার সময়েও তারা তাঁকে ভয় করে, কারণ তারা জানে তিনি তাদের দেখছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taking Him at His Word",
+          "bn": "যাঁর কথায় ভরসা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an explains iman with a piece of cloth. One man says the cloth is black, and another looks at it and agrees. That is confirmation, but it is not iman, because it rests on his own eyes and puts no trust in the speaker. Iman is to accept a person's statement with complete certainty because one trusts him. In the language of the Shari'ah, it is to accept what a prophet says out of trust in him, without needing to observe the thing oneself.",
+            "bn": "মাআরিফুল কুরআন ঈমান বোঝায় এক টুকরো কাপড় দিয়ে। একজন বলল কাপড়টা কালো, আরেকজন দেখে বলল, হ্যাঁ, কালো। এটা সমর্থন, কিন্তু ঈমান নয়। কারণ সে ভরসা করেছে নিজের চোখের উপর, যে বলেছে তার উপর নয়। ঈমান হলো কারও উপর আস্থা আছে বলে তার কথা পুরো নিশ্চয়তার সঙ্গে মেনে নেওয়া। শরীয়তের ভাষায়, নবীর উপর আস্থা রেখে তাঁর কথা মেনে নেওয়া, নিজের চোখে দেখার শর্ত না দিয়ে।"
+          },
+          {
+            "en": "For as-Sa'di too, what counts is not faith in what the senses witness but in the unseen, which we have not seen and believe because Allah and His Messenger have told us of it. The believer holds to all of it, he says, whether or not his own mind has found its way to it. Yet the mind is not sent away. Al-Qurtubi writes that Allah is hidden from the eyes and not seen in this world, but not hidden from reflection and reasoning.",
+            "bn": "সা'দীর কথাও একই: ইন্দ্রিয় দিয়ে যা ধরা যায়, তাতে বিশ্বাস করাটা এখানে আসল কথা নয়। আসল কথা সেই গায়ব, যা আমরা দেখিনি, অথচ মানি, কারণ আল্লাহ ও তাঁর রাসূল জানিয়েছেন। তিনি বলেন, মুমিন এর সবটাই মানে, নিজের বুদ্ধি সেখানে পৌঁছাক বা না পৌঁছাক। তাই বলে বুদ্ধিকে বিদায় দেওয়া হয়নি। কুরতুবী লেখেন, আল্লাহ চোখের আড়ালে, এ দুনিয়ায় তাঁকে দেখা যায় না, কিন্তু চিন্তা ও যুক্তির কাছে তিনি আড়ালে নন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Word, Conviction, and Work",
+          "bn": "মুখের কথা, অন্তর আর কাজ"
+        },
+        "p": [
+          {
+            "en": "On yu'minun, Ibn 'Abbas (RA) says they affirm the truth of it, and 'Abdullah (RA) says iman is affirmation. Ar-Rabi' says they fear, reverently. Az-Zuhri says iman is action. At-Tabari shows how they meet. Arabs call a man a believer in a thing when he affirms it in words, and they also call a man a believer when he bears out his word by his deed. Reverent fear of Allah, he adds, can enter into that meaning.",
+            "bn": "'ইউ'মিনূন' শব্দের ব্যাখ্যায় ইবন আব্বাস (রাঃ) বলেন, তারা সত্য বলে মানে। আবদুল্লাহ (রাঃ) বলেন, ঈমান মানে সত্যায়ন। রাবী বলেন, তারা ভয় করে, সশ্রদ্ধ ভয়। যুহরী বলেন, ঈমান হলো আমল। কথাগুলো কোথায় মেলে, তাবারী তা দেখান। কেউ মুখে কোনো কিছুকে সত্য বলে মানলে আরবরা তাকে সে বিষয়ে মুমিন বলে। আবার যে নিজের কথাকে কাজ দিয়ে সত্য করে দেখায়, তাকেও মুমিন বলে। তিনি যোগ করেন, আল্লাহর সশ্রদ্ধ ভয়ও এ অর্থের ভেতরে আসতে পারে।"
+          },
+          {
+            "en": "His own choice rests on what the verse leaves open. Allah did not limit these people to one meaning of faith, so at-Tabari finds it most fitting that they believe in the unseen in word, in conviction and in deed. Al-Baghawi says the reality of iman is the heart's affirmation, and that in the Shari'ah it is belief in the heart, acknowledgement on the tongue and work with the limbs. Ibn Kathir says the word can mean affirmation alone, but when it stands unrestricted, the iman the Shari'ah asks for is belief, speech and action.",
+            "bn": "তাবারীর নিজের পছন্দ দাঁড়িয়ে আছে আয়াতের খোলা রাখা জায়গাটার উপর। আল্লাহ এদের ঈমানকে কোনো একটি অর্থে বেঁধে দেননি। তাই তাবারীর কাছে সবচেয়ে মানানসই কথা, এরা গায়বের প্রতি ঈমান রাখে কথায়, বিশ্বাসে ও আমলে। বাগাভী বলেন, ঈমানের আসল হলো অন্তরের সত্যায়ন, আর শরীয়তে তা অন্তরের বিশ্বাস, মুখের স্বীকৃতি ও অঙ্গপ্রত্যঙ্গের আমল। ইবন কাসীর বলেন, শব্দটি শুধু সত্যায়ন অর্থেও আসে। তবে কোনো শর্ত ছাড়া এলে শরীয়ত যে ঈমান চায়, তা হলো বিশ্বাস, কথা ও আমল।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi both bring here the hadith in which Jibril (AS) asks the Prophet ﷺ about faith. Muslim (8) has it from 'Umar (RA). The answer on faith is quoted in the reflection on 2:285, and Abu Hurayra's (RA) telling is followed at 31:4. Al-Baghawi draws from it that Islam there names the deeds that show and iman the belief within, both parts of one religion. How faith rises and falls belongs to 8:2. None of this is a scale for weighing someone else.",
+            "bn": "জিবরীল (আঃ) যে হাদীসে নবী ﷺ-কে ঈমান সম্পর্কে জিজ্ঞেস করেন, কুরতুবী ও বাগাভী দুজনেই তা এখানে আনেন। সহীহ মুসলিমে (৮) তা উমর (রাঃ) থেকে বর্ণিত। ঈমান নিয়ে উত্তরটি উদ্ধৃত আছে ২:২৮৫ আয়াতের আলোচনায়, আর আবু হুরায়রা (রাঃ)-এর বর্ণনা নিয়ে কথা আছে ৩১:৪ আয়াতে। বাগাভী এ থেকে বোঝেন, সেখানে ইসলাম হলো প্রকাশ্য আমলের নাম, ঈমান ভেতরের বিশ্বাসের নাম, আর দুটিই একই দ্বীনের অংশ। ঈমান কীভাবে বাড়ে-কমে, সে আলোচনা ৮:২ আয়াতে। এসবের কোনোটিই অন্যের ঈমান মাপার পাল্লা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept Standing, Not Merely Done",
+          "bn": "শুধু আদায় নয়, কায়েম"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di notices a word the verse did not use. It did not say they do the prayer, because going through its outward form is not enough. Outwardly, establishing it means completing its pillars, obligations and conditions. Inwardly, it means establishing its spirit: the heart present, weighing what one says and does. Ma'arif al-Qur'an hears regularity, inward concentration and humility in the same verb.",
+            "bn": "আয়াতটি কোন শব্দ বলেনি, সা'দী সেটা লক্ষ করেন। 'তারা নামায পড়ে' বলা হয়নি, কারণ শুধু বাইরের রূপটা সেরে ফেলা যথেষ্ট নয়। বাইরের দিক থেকে কায়েম করা মানে এর রুকন, ওয়াজিব ও শর্ত পুরো করা। ভেতরের দিক থেকে মানে এর প্রাণ জাগিয়ে রাখা: অন্তর হাজির থাকবে, কী বলছে আর কী করছে তা নিয়ে ভাববে। মাআরিফুল কুরআন এই একই ক্রিয়ায় শোনে নিয়মিত থাকা, মনের একাগ্রতা ও বিনয়।"
+          },
+          {
+            "en": "At-Tabari gives the verb a market. Arabs said the people established their market when they did not leave it idle of buying and selling. So to establish the prayer is to perform it with its limits and obligations, as it was laid down. Through ad-Dahhak he carries Ibn 'Abbas's (RA) gloss: completing the bowing, prostration, recitation and humility, and turning to it with attention.",
+            "bn": "তাবারী ক্রিয়াটা বোঝান বাজারের উদাহরণে। আরবরা বলত, লোকেরা তাদের বাজার কায়েম রেখেছে, যখন তারা কেনাবেচা বন্ধ করে বাজার ফেলে রাখত না। তাই নামায কায়েম মানে তার সীমা ও ফরযগুলোসহ তা আদায় করা, যেভাবে তা ফরয করা হয়েছে। দাহহাকের সূত্রে তিনি ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা আনেন: রুকু, সিজদা, তিলাওয়াত ও খুশু পূর্ণ করা, আর মন দিয়ে নামাযের দিকে ফেরা।"
+          },
+          {
+            "en": "Al-Qurtubi looks at the root. Qama here is not a man standing on his feet; it is said of a thing that lasts and holds firm. Al-Baghawi has them keep the prayer going and guard its times. Which prayer? Ad-Dahhak, in at-Tabari, says the obligatory prayer, and al-Baghawi the five. Al-Qurtubi and as-Sa'di take in the voluntary prayers too.",
+            "bn": "কুরতুবী মূল শব্দের দিকে তাকান। এখানে 'কামা' মানে মানুষের পায়ে দাঁড়ানো নয়। যে জিনিস টিকে থাকে, স্থির থাকে, তার বেলায় এ শব্দ বলা হয়। বাগাভীর ভাষায়, তারা নামায সবসময় ধরে রাখে আর এর সময়গুলোর যত্ন নেয়। কোন নামায? তাবারীর বর্ণনায় দাহহাক বলেন ফরয নামায, বাগাভী বলেন পাঁচ ওয়াক্ত। কুরতুবী ও সা'দী নফলকেও এর ভেতরে ধরেন।"
+          },
+          {
+            "en": "Salah itself, at-Tabari says, means supplication in Arabic; al-Baghawi and Ibn Kathir say the same. At-Tabari suggests why the obligatory prayer carries that name: the one praying puts himself forward for Allah's reward by his deed, while asking his Lord for his needs, just as a person making du'a puts himself forward to be answered.",
+            "bn": "তাবারী বলেন, আরবিতে সালাত শব্দের অর্থই দুআ। বাগাভী ও ইবন কাসীরও তা-ই বলেন। ফরয নামাযের এ নাম কেন, তাবারী তার একটা কারণও দেখান। নামাযী নিজের আমল দিয়ে আল্লাহর সওয়াব পাওয়ার আশায় সামনে দাঁড়ায়, সঙ্গে রবের কাছে নিজের প্রয়োজনের কথাও বলে। যে দুআ করে, সেও তো এভাবেই জবাবের আশায় দাঁড়ায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Spending Is Meant?",
+          "bn": "কোন খরচের কথা এখানে?"
+        },
+        "p": [
+          {
+            "en": "On the spending at-Tabari reports a real difference. Ibn 'Abbas (RA), through two chains, says it is the zakah on their wealth. As-Suddi's chain, from Ibn 'Abbas, Ibn Mas'ud and others of the Companions (RA), says it is what a man spends on his family, before the zakah came down. Ad-Dahhak says such spending was a way to draw near to Allah, each by his means, until the obligations of charity came down in Surat at-Tawba.",
+            "bn": "খরচের প্রশ্নে তাবারী সত্যিকারের এক মতভেদ তুলে ধরেন। ইবন আব্বাস (রাঃ) দুটি সনদে বলেন, এটা তাদের সম্পদের যাকাত। সুদ্দীর সনদে ইবন আব্বাস, ইবন মাসউদ ও আরও কয়েকজন সাহাবি (রাঃ) থেকে এসেছে, এটা নিজের পরিবারের জন্য মানুষের খরচ, যাকাত নাযিল হওয়ার আগের কথা। দাহহাক বলেন, এমন খরচ ছিল আল্লাহর নৈকট্য পাওয়ার উপায়, যে যার সামর্থ্যমতো করত। পরে সূরা তাওবায় সদকার ফরয বিধান নাযিল হয়।"
+          },
+          {
+            "en": "At-Tabari's own choice is wide: they paid all that was due from their wealth, zakah or the upkeep of those who depended on them, because Allah praised their spending without singling out a kind. Al-Qurtubi, who lists other dues besides zakah as another view, also calls the general reading sound. As-Sa'di and al-Muyassar include recommended giving. On spending for the family, the hadith al-Qurtubi brings is quoted at 2:215. These are readings of a verse, not a ruling on what anybody owes.",
+            "bn": "তাবারীর নিজের পছন্দ ব্যাপক অর্থ। সম্পদে যা কিছু দেওয়া জরুরি ছিল, তারা তার সবই দিত, যাকাত হোক বা নির্ভরশীলদের ভরণপোষণ। কারণ আল্লাহ তাদের খরচের প্রশংসা করেছেন, কোনো এক ধরনকে আলাদা করেননি। কুরতুবী আরেকটা মতও তালিকায় রাখেন, যাকাতের বাইরে অন্য পাওনা। তিনিও ব্যাপক অর্থটাকেই সঠিক বলেন। সা'দী ও মুয়াসসার নফল দানকেও এর ভেতরে রাখেন। পরিবারের জন্য খরচ নিয়ে কুরতুবীর আনা হাদীসটি উদ্ধৃত আছে ২:২১৫ আয়াতে। এগুলো আয়াতের ব্যাখ্যা, কার উপর কত ওয়াজিব তার ফতোয়া নয়।"
+          },
+          {
+            "en": "The smallest word is min, out of. As-Sa'di hears kindness in it: Allah wanted only a small part of their wealth, not harmful or heavy, and they gain by giving it. We have provided them reminds us, he says, that what is in our hands did not come by our own strength. Al-Qurtubi passes on a reading from one of the earlier scholars: from what We have taught them, they teach. A person with an empty purse may still have something to give.",
+            "bn": "সবচেয়ে ছোট শব্দটা 'মিন', মানে 'তা থেকে'। সা'দী এতে দয়া দেখেন: আল্লাহ তাদের সম্পদের সামান্য একটা অংশই চেয়েছেন, যা দিলে ক্ষতিও হয় না, ভারীও লাগে না, বরং দিয়ে তারাই লাভবান হয়। তিনি বলেন, 'আমি তাদের যা দিয়েছি' কথাটা মনে করিয়ে দেয়, হাতে যা আছে তা নিজের জোরে আসেনি। কুরতুবী আগের যুগের একজনের ব্যাখ্যাও আনেন: আমি তাদের যা শিখিয়েছি, তা থেকে তারা শেখায়। যার পকেট খালি, তার হাতেও দেওয়ার মতো কিছু থাকতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Principles, Many Branches",
+          "bn": "পাঁচ ভিত্তি, অনেক শাখা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir counts both zakah and the upkeep a person owes under this verse's spending, and there he cites a hadith of Ibn 'Umar (RA) from the two Sahihs. Its gist, in al-Bukhari (8), is that Islam is built on five: the testimony that there is no god but Allah and that Muhammad ﷺ is His Messenger, the prayer, zakah, Hajj and the fast of Ramadan. The hadith is general and does not mention the verse, yet prayer and giving, which the verse names, both stand in it.",
+            "bn": "ইবন কাসীর এ আয়াতের খরচের ভেতরে যাকাত আর ওয়াজিব ভরণপোষণ দুটিকেই ধরেন। সেখানেই তিনি দুই সহীহ গ্রন্থ থেকে ইবন উমর (রাঃ)-এর একটি হাদীস আনেন। বুখারীতে (৮) এর সারকথা, ইসলাম দাঁড়িয়ে আছে পাঁচটি জিনিসের উপর: আল্লাহ ছাড়া কোনো ইলাহ নেই ও মুহাম্মাদ ﷺ তাঁর রাসূল, এই সাক্ষ্য, নামায, যাকাত, হজ ও রমযানের রোযা। হাদীসটি সাধারণ, এতে এ আয়াতের উল্লেখ নেই। তবু আয়াতে বলা নামায ও দান, দুটিই এর ভেতরে আছে।"
+          },
+          {
+            "en": "To show that deeds belong to faith, al-Baghawi brings a report of Abu Hurayra (RA). Muslim (35) has it: \"Faith has seventy-odd or sixty-odd branches. The best of them is saying that there is no god but Allah, and the lowest of them is removing what is harmful from the road; and modesty is a branch of faith\" (our translation). This too is general. Look at the lowest branch: something harmful moved out of a stranger's way.",
+            "bn": "আমল যে ঈমানের অংশ, তা দেখাতে বাগাভী আবু হুরায়রা (রাঃ)-এর একটি বর্ণনা আনেন। সহীহ মুসলিমে (৩৫) তা এভাবে আছে: \"ঈমানের সত্তরের কিছু বেশি, অথবা ষাটের কিছু বেশি শাখা আছে। এর মধ্যে সেরা হলো 'লা ইলাহা ইল্লাল্লাহ' বলা, আর সবচেয়ে নিচেরটি পথ থেকে কষ্টদায়ক জিনিস সরানো। আর লজ্জাও ঈমানের একটি শাখা।\" (আমাদের অনুবাদ) এ হাদীসও সাধারণ। সবচেয়ে নিচের শাখাটা দেখুন: অচেনা কারও পথ থেকে কষ্টের জিনিস সরিয়ে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Your Faith Feels Thin",
+          "bn": "ঈমান যখন দুর্বল লাগে"
+        },
+        "p": [
+          {
+            "en": "Perhaps your faith feels thin, and this verse sounds like someone else's portrait. Ibn Mas'ud's (RA) saying on how good it is to believe without seeing, told at 2:1, is kind to anyone born too late to see. And on this very verse al-Qurtubi quotes Qatada, who warned against waiting for energy before doing good, since the self leans towards weariness. The believer, he said, is he who bears up, gathers strength and presses on, and the believers kept saying our Lord, in secret and aloud, until He answered them. Tiredness, then, is not your verdict.",
+            "bn": "হয়তো আপনার ঈমান দুর্বল লাগে, আর এ আয়াত মনে হয় অন্য কারও ছবি। না দেখে ঈমান আনা কত উত্তম, তা নিয়ে ইবন মাসউদ (রাঃ)-এর কথাটি আছে ২:১ আয়াতের আলোচনায়। দেখার সুযোগ পাওয়ার অনেক পরে যাদের জন্ম, তাদের জন্য তাতে বড় মমতা আছে। আর ঠিক এ আয়াতেই কুরতুবী কাতাদার কথা আনেন। তিনি সাবধান করেছেন, ভালো কাজের জন্য উদ্যম আসার অপেক্ষায় থেকো না, কারণ মন ক্লান্তির দিকেই ঝোঁকে। তাঁর ভাষায়, মুমিন সে-ই, যে কষ্ট করে টিকে থাকে, শক্তি জোগাড় করে, এগিয়ে চলে। আর মুমিনরা গোপনে ও প্রকাশ্যে 'হে আমাদের রব' বলতেই থেকেছে, শেষে তিনি তাদের ডাকে সাড়া দিয়েছেন। তাই ক্লান্তি আপনার শেষ পরিচয় নয়।"
+          },
+          {
+            "en": "If a thought frightens you and you hate it, read what the Prophet ﷺ told Companions who had such thoughts, quoted at 7:200. Then begin small, in the verse's order. Tell Allah that you believe what He has told you, and ask Him to help you where you are weak. Pray the next prayer on time, understanding one sentence of it. Give a little of what He gave you. And take heavy doubts to someone of knowledge you trust.",
+            "bn": "কোনো ভাবনা যদি আপনাকে ভয় দেখায় আর আপনি তা ঘৃণা করেন, তবে এমন ভাবনায় পড়া সাহাবিদের নবী ﷺ কী বলেছিলেন, পড়ে নিন ৭:২০০ আয়াতের আলোচনায়। তারপর আয়াতের ক্রম ধরেই ছোট করে শুরু করুন। আল্লাহকে বলুন, তিনি যা জানিয়েছেন আপনি তা মানেন, আর দুর্বল জায়গায় তাঁর সাহায্য চান। পরের নামাযটা সময়মতো পড়ুন, অন্তত একটা বাক্য বুঝে। তিনি যা দিয়েছেন, তা থেকে সামান্য কিছু দিন। আর সন্দেহ ভারী হলে আস্থা আছে এমন কোনো আলেমের কাছে যান।"
+          }
+        ]
+      }
+    ]
+  },
   "2:4-5": {
     "sections": [
       {

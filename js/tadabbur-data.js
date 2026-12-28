@@ -70963,6 +70963,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When the one who reminds you of Allah is away, wait with what you were taught, and let neither the delay nor the empty place hand your worship to anything else.",
     "lessonBn": "যিনি আল্লাহর কথা মনে করিয়ে দেন, তিনি দূরে থাকলে যা শিখেছেন তা নিয়েই অপেক্ষা করুন। দেরি বা শূন্যতা যেন আপনার ইবাদত অন্য কিছুর হাতে তুলে না দেয়।"
+  },
+  "2:3": {
+    "reflectionEn": "The Book has just been called a guidance for the God-conscious, and now we meet them. Nothing is said of their names, tribe or learning. They trust what Allah has told them about things no eye has seen. They keep the prayer standing, not simply finished. And they let go of a little of what He placed in their hands. One of these belongs to the heart, one to the body, one to the purse. Perhaps yours are not equally strong; many of us are steady in one and shaky in another. The verse does not ask me to grade anyone else. It gives me places to begin: the next prayer, the next coin, the next quiet moment when I say, my Lord, I believe You.",
+    "reflectionBn": "একটু আগেই কিতাবকে বলা হলো মুত্তাকীদের জন্য হিদায়াত। এবার সেই মানুষগুলোর সঙ্গে দেখা। তাদের নাম, বংশ বা বিদ্যার কথা বলা হয়নি। চোখে না দেখা যেসব বিষয় আল্লাহ জানিয়েছেন, তারা তাতে ভরসা রাখে। নামায তারা শুধু শেষ করে না, কায়েম রাখে। আর তিনি হাতে যা দিয়েছেন, তা থেকে কিছুটা ছেড়ে দেয়। একটা অন্তরের কাজ, একটা শরীরের, একটা সম্পদের। তিনটিই হয়তো আপনার সমান মজবুত নয়। আমাদের অনেকেই একটায় স্থির, আরেকটায় নড়বড়ে। আয়াতটি আমাকে অন্য কারও নম্বর দিতে বলে না। শুরু করার জায়গা দেখিয়ে দেয়: পরের নামায, পরের দান, আর সেই নীরব মুহূর্ত, যখন বলি, হে আমার রব, আমি আপনার কথা মানি।",
+    "pointsEn": [
+      "What has Allah told me about the unseen that I say I believe, but rarely let change my day?",
+      "In my last prayer, was there one sentence I understood and meant while I said it?",
+      "When my faith feels weak, do I step back from good deeds, or lean on them until the feeling returns?",
+      "What has He given me besides money, such as time, knowledge or a skill, that I could share this week?",
+      "Which of the three is weakest in me now: the heart's trust, the standing prayer, or the open hand?"
+    ],
+    "pointsBn": [
+      "গায়বের কোন কথা আমি মানি বলে মুখে বলি, অথচ আমার দিনটাকে তা কমই বদলায়?",
+      "শেষ নামাযে এমন একটা বাক্যও কি ছিল, যা বুঝে, মন থেকে বলেছি?",
+      "ঈমান দুর্বল লাগলে আমি কি ভালো কাজ থেকে সরে আসি, নাকি মন ফিরে আসা পর্যন্ত তা আঁকড়ে থাকি?",
+      "টাকা ছাড়া তিনি আমাকে আর কী দিয়েছেন, সময়, জ্ঞান বা কোনো দক্ষতা, যা এ সপ্তাহে অন্যকে দিতে পারি?",
+      "তিনটির মধ্যে এখন আমার কোনটা সবচেয়ে দুর্বল: অন্তরের ভরসা, কায়েম নামায, নাকি খোলা হাত?"
+    ],
+    "lessonEn": "Trust what Allah has told you of the unseen, keep your prayer standing, and give a little of what He gave you, even on days when faith feels weak.",
+    "lessonBn": "আল্লাহ গায়বের যা জানিয়েছেন তাতে ভরসা রাখুন, নামায কায়েম রাখুন, আর তাঁর দেওয়া থেকে সামান্য হলেও দিন, ঈমান দুর্বল লাগার দিনেও।"
   }
 };
 
