@@ -5191,6 +5191,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:58": {
+    "sections": [
+      {
+        "h": {
+          "en": "How the Gift Is Received",
+          "bn": "দান হাতে পেয়ে কী করবে মানুষ"
+        },
+        "p": [
+          {
+            "en": "The previous verse tells all people what has come to them from their Lord: an admonition, a healing, a guidance and a mercy. The reflection on 10:57 goes through those four. This verse does not add a fifth. It turns to the people who have been given all that and says what to do with it: be glad. As-Sa'di makes the join plain. After describing the Book, he says that it is for this reason that Allah commanded joy in it.",
+            "bn": "আগের আয়াতে সব মানুষকে জানানো হয়েছে, রবের কাছ থেকে তাদের কাছে কী এসেছে: উপদেশ, আরোগ্য, হিদায়াত আর রহমত। এই চারটি নিয়ে কথা আছে ১০:৫৭ আয়াতের আলোচনায়। এ আয়াত তালিকায় নতুন কিছু জোড়ে না। যাদের এত কিছু দেওয়া হলো, এবার কথা তাদের নিয়ে। তারা কী করবে? খুশি হবে। দুই আয়াতের যোগসূত্রটা সা'দী খুলে বলেন। কিতাবের পরিচয় দেওয়ার পর তাঁর কথা, এ কারণেই আল্লাহ এ নিয়ে আনন্দ করতে আদেশ দিয়েছেন।"
+          },
+          {
+            "en": "The word qul, say, is addressed to the Prophet ﷺ, and the commentators differ on who is to be told. At-Tabari has him say it to those who denied him and denied what was sent down to him. The Muyassar has him say it to all people. Then comes the phrase itself: bi-fadli-llahi wa bi-rahmatihi, in the bounty of Allah and in His mercy, and right after it fa-bi-dhalika, so in that. The gift is named, and named again by a pointing word, before the verb of gladness is heard.",
+            "bn": "কুল, বলো: কথাটা নবী ﷺ-কে বলা। কিন্তু তিনি কাদের বলবেন, তা নিয়ে তাফসীরকারদের কথা এক নয়। তাবারীর মতে, যারা তাঁকে আর তাঁর উপর নাযিল হওয়া বাণীকে মিথ্যা বলেছিল, তাদের। মুয়াসসারের মতে, সব মানুষকে। এরপর আসে মূল কথাটা: বিফাদলিল্লাহি ওয়া বিরাহমাতিহী, আল্লাহর অনুগ্রহে আর তাঁর রহমতে। তার ঠিক পরেই ফাবিযালিকা, অতএব এতেই। আনন্দের ক্রিয়াটি কানে আসার আগেই দানের নাম বলা হয়ে যায়, তারপর আঙুল তুলে আবার সেটাই দেখিয়ে দেওয়া হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Islam, the Qur'an, and Which First",
+          "bn": "কোনটি অনুগ্রহ, কোনটি রহমত"
+        },
+        "p": [
+          {
+            "en": "What is the bounty, and what is the mercy? At-Tabari gives his own reading first. The bounty is Islam, which Allah made clear to people and called them to. The mercy is what He sent down to them, teaching them what they had not known of His Book and showing them the landmarks of their religion; that, he says, is the Qur'an. In support he brings reports from Hilal ibn Yasaf, Qatadah and al-Hasan, and a report from Ibn 'Abbas (RA). From Mujahid he brings a shorter answer: the Qur'an.",
+            "bn": "অনুগ্রহ কোনটি, আর রহমত কোনটি? তাবারী আগে নিজের মত জানান। অনুগ্রহ হলো ইসলাম, যা আল্লাহ মানুষের কাছে স্পষ্ট করেছেন, যার দিকে তাদের ডেকেছেন। আর রহমত হলো তা-ই, যা তিনি তাদের কাছে নাযিল করেছেন। এর মাধ্যমে তাঁর কিতাবের অজানা কথা তাদের শিখিয়েছেন, দ্বীনের পথচিহ্নগুলো দেখিয়েছেন। তাবারী বলেন, সেটা কুরআন। সমর্থনে তিনি বর্ণনা আনেন হিলাল ইবন ইয়াসাফ, কাতাদা ও হাসান থেকে, আর ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা। মুজাহিদ থেকে যা আনেন তা আরও সংক্ষিপ্ত: কুরআন।"
+          },
+          {
+            "en": "Under the words \"others said\" he then sets out the reverse: the bounty is the Qur'an and the mercy is Islam. He reports it from Zayd ibn Aslam, from ad-Dahhak, and from Ibn Zayd, who used to hear it from his father. Al-Qurtubi opens with this reading and gives it from Abu Sa'id al-Khudri and Ibn 'Abbas (RA). As-Sa'di stands near it. For him the bounty is the Qur'an, the greatest favour Allah has given His servants, and the mercy is religion and faith, and worshipping Allah, loving Him and knowing Him.",
+            "bn": "এরপর 'অন্যরা বলেছেন' বলে তাবারী উল্টো মতটি আনেন: অনুগ্রহ হলো কুরআন, রহমত হলো ইসলাম। এ মত তিনি বর্ণনা করেন যায়দ ইবন আসলাম থেকে, দাহহাক থেকে, আর ইবন যায়দ থেকে, যিনি কথাটা তাঁর বাবার মুখে শুনতেন। কুরতুবী শুরুই করেন এ মত দিয়ে, আর তা আনেন আবু সাঈদ খুদরী (রাঃ) ও ইবন আব্বাস (রাঃ) থেকে। সা'দীর কথা এর কাছাকাছি। তাঁর কাছে অনুগ্রহ হলো কুরআন, বান্দাদের উপর আল্লাহর সবচেয়ে বড় নিয়ামত। আর রহমত হলো দ্বীন ও ঈমান, আল্লাহর ইবাদত, তাঁর ভালোবাসা আর তাঁকে চেনা।"
+          },
+          {
+            "en": "A related reading keeps the Qur'an as the bounty and hears the mercy as something done for the listener: that Allah made you among its people. At-Tabari, al-Qurtubi and al-Baghawi all report it from Abu Sa'id (RA), and at-Tabari and al-Qurtubi also from Ibn 'Abbas (RA). Al-Qurtubi then gives, from al-Hasan, ad-Dahhak, Mujahid and Qatadah, that the bounty is faith and the mercy the Qur'an; al-Baghawi has this from Mujahid and Qatadah. The same early names stand under different readings in different books, and they are left that way here.",
+            "bn": "কাছাকাছি আরেকটি মতে অনুগ্রহ হলো কুরআনই, আর রহমত হলো শ্রোতার জন্য করা একটা কাজ: আল্লাহ তোমাদের কুরআনের ধারক বানিয়েছেন। তাবারী, কুরতুবী ও বাগাভী সবাই এটি বর্ণনা করেন আবু সাঈদ (রাঃ) থেকে। তাবারী ও কুরতুবী ইবন আব্বাস (রাঃ) থেকেও আনেন। কুরতুবী আবার হাসান, দাহহাক, মুজাহিদ ও কাতাদা থেকে জানান, অনুগ্রহ হলো ঈমান আর রহমত হলো কুরআন। বাগাভীতে এ মত আছে মুজাহিদ ও কাতাদা থেকে। দেখা যাচ্ছে, পূর্বসূরিদের একই নাম ভিন্ন ভিন্ন কিতাবে ভিন্ন মতের সঙ্গে এসেছে। এখানেও তা সেভাবেই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wider Readings of the Mercy",
+          "bn": "রহমতের আরও কয়েকটি অর্থ"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi carries the list further. Ibn 'Umar (RA) said the bounty is Islam and the mercy is Allah's making it beautiful in the heart. Khalid ibn Ma'dan said the bounty is Islam and the mercy the sunan, the plural of sunnah. A view given without a name has faith and Paradise. Ma'arif al-Qur'an relates from Ibn 'Abbas (RA) that the bounty is the Qur'an and the mercy is the Prophet ﷺ, and finds support in 21:107, where he is sent as a mercy for the worlds. The outcome, it adds, is no different from the earlier view, because acting on the Qur'an, or Islam, comes back to following his lead.",
+            "bn": "বাগাভী তালিকাটা আরও লম্বা করেন। ইবন উমর (রাঃ) বলেছেন, অনুগ্রহ হলো ইসলাম, আর রহমত হলো আল্লাহ অন্তরে সেই ইসলামকে সুন্দর করে দিয়েছেন। খালিদ ইবন মা'দানের কথা, অনুগ্রহ ইসলাম, রহমত হলো সুনান, যা সুন্নাহর বহুবচন। নাম ছাড়া আরেকটি মতে আছে ঈমান আর জান্নাত। মাআরিফুল কুরআন ইবন আব্বাস (রাঃ) থেকে বর্ণনা করে, অনুগ্রহ হলো কুরআন আর রহমত হলেন নবী ﷺ। এর সমর্থন তারা পায় ২১:১০৭ আয়াতে, যেখানে তাঁকে জগৎসমূহের জন্য রহমত করে পাঠানোর কথা আছে। সঙ্গে এ-ও বলে, ফল আগের মতটির চেয়ে আলাদা কিছু নয়, কারণ কুরআন বা ইসলাম মেনে চলা শেষ পর্যন্ত তাঁরই অনুসরণ।"
+          },
+          {
+            "en": "The Ma'arif also mentions a report raised to the Prophet ﷺ on the two words, credited to Ibn Marduwayh. No grading comes with it, so it is only noted here. Other commentators do not divide the pair at all. Ibn Kathir says: what came to them from Allah of guidance and the religion of truth. The Muyassar says the same and calls it Islam. Al-Qurtubi adds a point of language: the Arabs use dhalika, that, for one thing, for two and for many, so a single word can point to both gifts. The difference is real, and no side is taken here.",
+            "bn": "শব্দ দুটি নিয়ে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনার কথাও মাআরিফুল কুরআন জানায়, ইবন মারদুওয়াইহের সূত্রে। সঙ্গে কোনো মান বলা নেই, তাই এখানে শুধু উল্লেখটুকু থাকল। অন্য তাফসীরকারেরা শব্দ দুটিকে আলাদাই করেন না। ইবন কাসীর বলেন, আল্লাহর কাছ থেকে তাদের কাছে যে হিদায়াত আর সত্য দ্বীন এসেছে। মুয়াসসারও তা-ই বলে, আর তার নাম দেয় ইসলাম। কুরতুবী যোগ করেন ভাষার একটি কথা: আরবরা যালিকা শব্দটি একটি জিনিসের জন্য বলে, দুটির জন্য বলে, অনেকের জন্যও বলে। তাই এক শব্দেই দুই দানকে দেখানো যায়। মতভেদটা সত্যিকারের, এখানে কোনো পক্ষ নেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Let Them, or Let You",
+          "bn": "কথাটা তাদের, নাকি তোমাদের"
+        },
+        "p": [
+          {
+            "en": "Who are the \"they\" in let them rejoice, and in what they gather? At-Tabari hears the verse speaking about the idolaters: let them be glad of the Islam and the Qur'an they are called to, not of the wealth they gather. Al-Baghawi hears the believers in the first verb, glad that Allah made them its people, and the disbelievers in the second. He also records a view that both verbs are about the disbelievers. In other accepted recitations one verb or both say \"you\". All this describes people in the verse's own setting, and licenses nothing against any living person or community.",
+            "bn": "'তারা আনন্দিত হোক' আর 'তারা যা জমায়', এই তারা কারা? তাবারীর মতে কথাটা মুশরিকদের নিয়ে: তাদের যে ইসলাম আর কুরআনের দিকে ডাকা হচ্ছে, তা নিয়ে তারা খুশি হোক, জমানো সম্পদ নিয়ে নয়। বাগাভী প্রথম ক্রিয়ায় দেখেন মুমিনদের, আল্লাহ তাদের এর ধারক বানিয়েছেন বলে যারা খুশি। দ্বিতীয় ক্রিয়ায় দেখেন কাফিরদের। দুটি ক্রিয়াই কাফিরদের নিয়ে, এমন একটি মতও তিনি উল্লেখ করেন। স্বীকৃত অন্য কিরাআতে একটি বা দুটি ক্রিয়াতেই আছে 'তোমরা'। এসব কথা আয়াতের নিজের প্রেক্ষাপটের মানুষদের নিয়ে। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an finds a wisdom in the well-known \"let them\", and takes it from Ruh al-Ma'ani. The people really being addressed were those present or living at that time, so \"you\" might have been expected. But the mercy of the Prophet ﷺ, or of Islam, was not limited to them. It also takes in the generations that will be born until the Last Day. Heard that way, the third person leaves a door open. Whoever sits down with the verse today, centuries later and perhaps in another language, is among the people it calls to be glad.",
+            "bn": "বেশি পরিচিত 'তারা আনন্দিত হোক' পাঠে মাআরিফুল কুরআন একটি হিকমত দেখে, কথাটা এনেছে রূহুল মাআনী থেকে। আসলে সম্বোধন ছিল সেদিন যারা সামনে ছিল বা তখন বেঁচে ছিল, তাদের প্রতি। তাই 'তোমরা' বলাটাই স্বাভাবিক ছিল। কিন্তু নবী ﷺ-এর রহমত, অথবা ইসলামের রহমত, শুধু তাদের মধ্যে আটকে ছিল না। কিয়ামত পর্যন্ত যত প্রজন্ম জন্মাবে, তারাও এর মধ্যে আছে। এভাবে শুনলে 'তারা' শব্দটি একটা দরজা খোলা রাখে। এত শতাব্দী পরে, হয়তো অন্য কোনো ভাষায়, আজ যিনি আয়াতটি নিয়ে বসেছেন, আনন্দের এ ডাক তাঁর জন্যও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gladness With an Address",
+          "bn": "যে আনন্দের ঠিকানা বলা আছে"
+        },
+        "p": [
+          {
+            "en": "The Qur'an also blames a kind of gladness. Al-Qurtubi's answer to that is in the reflection on 11:10, Qarun's story is under 28:76, and joy over a gift received is discussed under 57:22 and 57:23. On this verse Ma'arif al-Qur'an gives two answers. The gladness forbidden is over the fleeting enjoyments of this world; the gladness commanded is over Allah's grace and mercy. And what is forbidden is not joy as such, but being carried away and intoxicated by it. As-Sa'di also blames joy in falsehood, and cites 40:83, about people content with the knowledge they had when their messengers brought clear proofs.",
+            "bn": "এক ধরনের আনন্দকে কুরআন নিন্দাও করে। এ নিয়ে কুরতুবীর জবাব আছে ১১:১০ আয়াতের আলোচনায়, কারূনের কাহিনি ২৮:৭৬ আয়াতের আলোচনায়, আর কিছু পেয়ে খুশি হওয়ার কথা ৫৭:২২ ও ৫৭:২৩ আয়াতের আলোচনায়। এ আয়াতে মাআরিফুল কুরআন দুটি জবাব দেয়। যে আনন্দ নিষেধ, তা দুনিয়ার ক্ষণস্থায়ী ভোগ নিয়ে। যে আনন্দের আদেশ, তা আল্লাহর অনুগ্রহ ও রহমত নিয়ে। আর নিষেধটা আনন্দ মাত্রের উপর নয়, আনন্দে ভেসে যাওয়া আর মাতাল হয়ে ওঠার উপর। সা'দী বাতিল নিয়ে আনন্দেরও নিন্দা করেন। তিনি আনেন ৪০:৮৩, যেখানে রাসূলেরা স্পষ্ট প্রমাণ নিয়ে এলে কিছু মানুষ নিজেদের কাছে থাকা জ্ঞান নিয়েই খুশি হয়ে রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Gather, Weighed",
+          "bn": "জমানো জিনিস পাল্লায় তুললে"
+        },
+        "p": [
+          {
+            "en": "Huwa khayrun mimma yajma'un: it is better than what they gather. At-Tabari reports that Hilal ibn Yasaf explained the gathering as gold and silver, and Ibn 'Abbas (RA) as wealth and other things. Ibn Kathir speaks of the world's passing splendour, which is certain to go. Ma'arif al-Qur'an says that however much a person has, it turns out to be less than he wished, and there is always the danger that it will start to shrink. As-Sa'di finds no comparison between the favour of religion, joined to happiness in both worlds, and everything this world holds.",
+            "bn": "হুয়া খাইরুম মিম্মা ইয়াজমাঊন: তারা যা জমায়, এটি তার চেয়ে উত্তম। জমানো জিনিস বলতে হিলাল ইবন ইয়াসাফ বুঝেছেন সোনা ও রূপা, আর ইবন আব্বাস (রাঃ) বুঝেছেন ধনসম্পদ ও অন্যান্য জিনিস। দুটি কথাই তাবারীর বর্ণনায় আছে। ইবন কাসীর বলেন দুনিয়ার ক্ষণিকের চাকচিক্যের কথা, যা একদিন যাবেই। মাআরিফুল কুরআন বলে, মানুষের হাতে যত কিছুই থাকুক, দেখা যায় তা চাওয়ার চেয়ে কম, আর কমতে শুরু করার ভয় তো লেগেই থাকে। সা'দী বলেন, দ্বীনের নিয়ামতের সঙ্গে জুড়ে আছে দুই জগতের সুখ। দুনিয়ার সবকিছু মিলিয়েও তার সঙ্গে কোনো তুলনা চলে না।"
+          },
+          {
+            "en": "The words \"better than what they gather\" also close 43:32, where it is your Lord's mercy that is better, and the reflection there gives the views on it. In neither place is earning or saving condemned. To call a thing better is to rank it, not to forbid the other. The very next verse here, 10:59, speaks of provision as something Allah sent down for you, and questions those who made part of it unlawful. And 62:10 tells people, once the prayer is over, to spread through the land and seek of Allah's bounty, using this verse's own word, fadl.",
+            "bn": "'তারা যা জমায় তার চেয়ে উত্তম' কথাটি দিয়ে ৪৩:৩২ আয়াতও শেষ হয়েছে। সেখানে উত্তম বলা হয়েছে আপনার রবের রহমতকে, আর এ নিয়ে নানা মত আছে ওই আয়াতের আলোচনায়। কোনো জায়গাতেই রোজগার বা সঞ্চয়ের নিন্দা নেই। একটাকে উত্তম বলা মানে তাকে উপরে রাখা, অন্যটাকে হারাম করা নয়। ঠিক পরের আয়াত ১০:৫৯ রিযকের কথা বলে এভাবে যে, আল্লাহ তা তোমাদের জন্য নাযিল করেছেন। যারা তার কিছু অংশ হারাম বানিয়েছিল, প্রশ্ন তোলে তাদেরই নিয়ে। আর ৬২:১০ বলে, নামাজ শেষ হলে জমিনে ছড়িয়ে পড়ো, আল্লাহর অনুগ্রহ খোঁজো। সেখানেও শব্দটি এ আয়াতেরই ফাদল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Umar Counts the Camels",
+          "bn": "উমর (রাঃ) উট গুনছেন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir brings a scene here from Ibn Abi Hatim's commentary on this verse. When the land revenue of Iraq reached 'Umar (RA), he went out with a mawla of his, a freedman or client, and began counting the camels, and they were more than that. 'Umar kept saying: all praise is for Allah, the Exalted. His mawla said: this, by Allah, is from the bounty of Allah and His mercy. 'Umar answered bluntly that what he had said was untrue. This is not what Allah speaks of in the verse, he told him, reciting it; this is from what they gather.",
+            "bn": "ইবন কাসীর এখানে একটি দৃশ্য তুলে আনেন, এ আয়াতের তাফসীরে ইবন আবি হাতিমের বর্ণনা থেকে। ইরাকের খারাজ, অর্থাৎ ভূমি-রাজস্ব উমর (রাঃ)-এর কাছে পৌঁছাল। তিনি তাঁর এক মাওলাকে, অর্থাৎ মুক্ত করা গোলাম বা আশ্রিত একজনকে, সঙ্গে নিয়ে বেরোলেন, উট গুনতে লাগলেন। দেখা গেল, উট তার চেয়েও বেশি। উমর (রাঃ) বারবার বলছিলেন, সব প্রশংসা মহান আল্লাহর। সঙ্গী বলল, আল্লাহর কসম, এ আল্লাহর অনুগ্রহ আর তাঁর রহমত থেকে। উমর (রাঃ) সোজাসুজি জানালেন, সে যা বলল তা সত্য নয়। আয়াতটি পড়ে শুনিয়ে তিনি বললেন, আল্লাহ এতে এটির কথা বলেননি, এ তো তারা যা জমায় তারই অংশ।"
+          },
+          {
+            "en": "Ibn Kathir notes that at-Tabarani recorded it too, with a chain. He gives no grading, so it is told here only as he relays it. In the scene as he gives it, 'Umar (RA) does not look down on the camels. He counts them, and he praises Allah over them. What he rejects is the name put on them. On our reading, that is the verse's own order: wealth can be a reason for thanks and still belong on the lower side of the comparison.",
+            "bn": "ইবন কাসীর জানান, তাবারানীও এটি সনদসহ বর্ণনা করেছেন। তবে তিনি কোনো মান বলেননি। তাই ঘটনাটি এখানে শুধু তাঁর বর্ণনা হিসেবেই বলা হলো। লক্ষ করুন, এ দৃশ্যে উমর (রাঃ) উটগুলোকে তুচ্ছ করছেন না। তিনি সেগুলো গুনছেন, তার জন্য আল্লাহর প্রশংসাও করছেন। তিনি মানছেন না কেবল নামটা। আমাদের পাঠে আয়াতের বিন্যাসও ঠিক এমনই। সম্পদ শুকরিয়ার কারণ হতে পারে, তবু তুলনায় তার জায়গা নিচের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When No Gladness Comes",
+          "bn": "মন যদি সাড়া না দেয়"
+        },
+        "p": [
+          {
+            "en": "Some will read this command and feel nothing, or feel sad. That is no reason for blame; this is our own word, not a commentator's. The commentaries read here speak about what deserves joy; none of them reproaches a reader whose heart is heavy. Grief and faith can live together. Ya'qub (AS) grieved until his eyes turned white (12:84), yet he told his sons not to despair of relief from Allah (12:87). The verse names the gift as Allah's bounty and His mercy, and it does not measure either of them by what a person is able to feel today.",
+            "bn": "এ আদেশ পড়ে কারও মনে হয়তো কিছুই জাগবে না, কারও হয়তো কষ্টই হবে। এতে দোষের কিছু নেই। কথাটা আমাদের, কোনো তাফসীরকারের নয়। এখানে পড়া তাফসীরগুলো বলে কোন জিনিস আনন্দের যোগ্য। ভারী মন নিয়ে যিনি পড়ছেন, তাঁকে কোনো তাফসীর তিরস্কার করে না। শোক আর ঈমান একসঙ্গেই থাকতে পারে। ইয়াকুব (আঃ) শোকে কাতর ছিলেন, তাঁর চোখ সাদা হয়ে গিয়েছিল (১২:৮৪)। তবু তিনি ছেলেদের বলেছিলেন আল্লাহর দেওয়া স্বস্তি থেকে নিরাশ না হতে (১২:৮৭)। আয়াত এই দানকে বলেছে আল্লাহর অনুগ্রহ, তাঁর রহমত। আজ কে কতটা অনুভব করতে পারছে, তা দিয়ে আয়াত এর মাপ নেয় না।"
+          },
+          {
+            "en": "This too is our own advice. If a low mood has stayed with you for some time, please do not carry it alone. Speak to someone near you whom you trust, or see a doctor. A low mood that lasts can be an illness, and there is help for it. Asking for that help takes nothing away from your faith. In the meantime the gift can be kept close in small ways: a few verses listened to, a line of meaning read slowly, a quiet word of thanks. None of these has to wait for a feeling.",
+            "bn": "এ পরামর্শও আমাদের নিজেদের। মন খারাপ যদি বেশ কিছুদিন ধরে আপনার সঙ্গে লেগে থাকে, দয়া করে তা একা বইবেন না। কাছের বিশ্বস্ত কারও সঙ্গে কথা বলুন, কিংবা ডাক্তার দেখান। দীর্ঘদিনের মন খারাপ অসুখও হতে পারে, আর তার জন্য সাহায্য আছে। সেই সাহায্য চাইলে ঈমান এতটুকু কমে না। এর মধ্যে ছোট ছোট উপায়ে দানটাকে কাছে রাখা যায়: কয়েকটা আয়াত শোনা, এক লাইন অর্থ ধীরে পড়া, মনে মনে একটু শুকরিয়া। এর কোনোটার জন্যই অনুভূতির অপেক্ষায় বসে থাকতে হয় না।"
+          },
+          {
+            "en": "A narration that none of these commentaries attaches to the verse shows what such gladness looked like among the Companions. Al-Bukhari records (3688) Anas (RA) saying how glad they were, more than ever before, at the Prophet's ﷺ word that a person will be with those he loves; the wording is in the reflection on 18:18. What gladdened them was a sentence, nothing that could be stored. So the verse may leave a small question for the end of a day: what reached me today from Allah's guidance, and did I notice that it was a gift?",
+            "bn": "সাহাবীদের মধ্যে এমন আনন্দ কেমন ছিল, তা দেখা যায় একটি হাদীসে। এ তাফসীরগুলোর কোনোটিই অবশ্য সেটিকে এ আয়াতের সঙ্গে জোড়েনি। বুখারী (৩৬৮৮) আনাস (রাঃ)-এর কথা এনেছেন: মানুষ যাদের ভালোবাসে তাদের সঙ্গেই থাকবে, নবী ﷺ-এর এ কথায় তাঁরা যত খুশি হয়েছিলেন, আগে কখনো তত হননি। শব্দগুলো আছে ১৮:১৮ আয়াতের আলোচনায়। তাঁদের খুশি করেছিল একটি বাক্য, জমিয়ে রাখার মতো কোনো জিনিস নয়। দিনের শেষে তাই নিজেকে ছোট একটা প্রশ্ন করা যায়: আল্লাহর হিদায়াত থেকে আজ আমার কাছে কী পৌঁছাল? সেটা যে একটা দান, তা কি আমি খেয়াল করেছি?"
+          }
+        ]
+      }
+    ]
+  },
   "10:59": {
     "sections": [
       {

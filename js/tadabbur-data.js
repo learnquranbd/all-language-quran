@@ -71963,6 +71963,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Call on Allah from inside your distress, for He saves the believers in the way and at the time He knows; and while you wait, let people near you help you carry it.",
     "lessonBn": "কষ্টের ভেতর থেকেই আল্লাহকে ডাকুন। মুমিনদের তিনি উদ্ধার করেন, কীভাবে আর কখন তা তিনিই জানেন। আর অপেক্ষার দিনগুলোতে কাছের মানুষকে আপনার ভার ভাগ করে নিতে দিন।"
+  },
+  "10:58": {
+    "reflectionEn": "Good news can arrive and find us too busy to be glad. This verse stops us and gives gladness a place to rest: the bounty of Allah and His mercy, in that let them rejoice. Then it sets that gift beside everything people gather and says that the gift is better. It does not tell us to stop earning, or to feel guilty over a full cupboard. It asks which of the two we would miss more. And if joy will not come today, because grief or tiredness has settled in, the verse does not scold. The gift is still there and can be received slowly. What has reached me from Allah's Book, and have I ever simply been glad that it came?",
+    "reflectionBn": "ভালো খবর এসে দেখে, খুশি হওয়ার ফুরসতই আমাদের নেই। এ আয়াত আমাদের থামায়, আর আনন্দকে একটা জায়গা দেখিয়ে দেয়: আল্লাহর অনুগ্রহ আর তাঁর রহমত, এতেই তারা আনন্দিত হোক। তারপর মানুষ যা কিছু জমায় তার পাশে এই দানকে রেখে বলে, দানটাই উত্তম। আয়াত রোজগার ছাড়তে বলে না, ভরা আলমারি দেখে অপরাধবোধে ভুগতেও বলে না। শুধু জানতে চায়, দুটোর মধ্যে কোনটা হারালে আমার বেশি লাগবে। আর শোক বা ক্লান্তি যদি মনে জেঁকে বসে, আজ যদি আনন্দ না-ই আসে, আয়াত ধমক দেয় না। দান তার জায়গাতেই আছে, ধীরে ধীরেও তা নেওয়া যায়। আল্লাহর কিতাব থেকে আমার কাছে কী পৌঁছেছে? তা এসেছে বলেই কি আমি কখনো মন খুলে খুশি হয়েছি?",
+    "pointsEn": [
+      "What made me gladdest this week, and would I still be glad of it in a year?",
+      "Which verse or teaching came to me at the right moment, and did I thank Allah for it?",
+      "When my savings grow or shrink, how much of my peace goes up and down with them?",
+      "Do I know someone whose joy has gone quiet, and could I sit with them this week without lecturing them?",
+      "If my own heart feels nothing today, whom can I tell, instead of blaming myself?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে সবচেয়ে বেশি খুশি হয়েছি কী নিয়ে? এক বছর পরেও কি তা নিয়ে খুশি থাকব?",
+      "কোন আয়াত বা কোন শিক্ষা ঠিক দরকারের সময়ে আমার কাছে এসেছিল? সেজন্য কি আল্লাহর শুকরিয়া করেছি?",
+      "জমানো টাকা বাড়লে বা কমলে আমার মনের শান্তি তার সঙ্গে কতটা ওঠে নামে?",
+      "চেনা কারও আনন্দ কি নিভে গেছে? উপদেশ না দিয়ে এ সপ্তাহে কি তার পাশে একটু বসতে পারি?",
+      "আজ যদি আমার নিজের মনেই কোনো সাড়া না জাগে, নিজেকে দোষ না দিয়ে কথাটা কাকে বলতে পারি?"
+    ],
+    "lessonEn": "Let your deepest gladness rest on Allah's guidance and mercy. Earn and save with thanks, know which gift is better, and be gentle with a heart that cannot feel joy yet.",
+    "lessonBn": "মনের সবচেয়ে গভীর আনন্দটা রাখুন আল্লাহর হিদায়াত আর রহমতে। শুকরিয়ার সঙ্গে রোজগার করুন, সঞ্চয় করুন, তবে কোন দানটা উত্তম তা মনে রাখুন। যে মন এখনো আনন্দ পাচ্ছে না, তার প্রতি কোমল হোন।"
   }
 };
 
