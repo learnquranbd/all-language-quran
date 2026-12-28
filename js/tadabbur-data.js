@@ -70643,6 +70643,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let the fear of that Day reach you while it can still change you; watch what you keep wanting more of, and never point the Fire at anyone else.",
     "lessonBn": "সেই দিনের ভয় মনে জায়গা দিন এখনই, যখন তা আপনাকে বদলাতে পারে। কিসের আরও চাইছেন, সেদিকে নজর রাখুন, আর জাহান্নামের কথা কখনো অন্যের দিকে ছুড়বেন না।"
+  },
+  "34:15": {
+    "reflectionEn": "Before anything goes wrong in this story, there is a good place. A people step out of their homes and find gardens on the right and gardens on the left. They are not told to refuse the fruit. They are told to eat, and to thank the One it came from. The land is good, and the Lord who gave it forgives. I read this and look at my own right and left: a working tap, a meal, someone at home, a day in which no harm came. How long since I called any of it a sign? The verse does not ask me to feel guilty for having enough. It asks whether the enough in front of me still leads me to Him, or only to wanting more.",
+    "reflectionBn": "এ কাহিনিতে কিছু বিগড়ে যাওয়ার আগে আছে সুন্দর এক জায়গা। মানুষ ঘর থেকে বেরোয়, দেখে ডানে বাগান, বামেও বাগান। ফল ছুঁতে তাদের মানা করা হয়নি। বলা হয়েছে, খাও, আর যাঁর কাছ থেকে এল তাঁর শোকর করো। দেশটা ভালো, আর যে রব তা দিয়েছেন তিনি ক্ষমা করেন। পড়তে পড়তে নিজের ডানে-বামে তাকাই। কলে পানি আছে, পাতে খাবার আছে, ঘরে আপন মানুষ আছে, দিনটা কেটে গেছে কোনো বিপদ ছাড়াই। এসবের কোনোটাকে শেষ কবে নিদর্শন ভেবেছি? যথেষ্ট আছে বলে অপরাধী হতে আয়াতটি আমাকে বলে না। জানতে চায়, সামনের এই যথেষ্টটুকু কি এখনো আমাকে তাঁর দিকে নিয়ে যায়, নাকি শুধু আরও চাওয়ার দিকে?",
+    "pointsEn": [
+      "What stands on my right and my left today that I stopped noticing long ago?",
+      "Which harm did not reach me this week, and did I thank Allah for its absence?",
+      "When I eat what I worked for, do I still call it my Lord's provision?",
+      "What one act, beyond words, would show thanks for the place I live in?",
+      "Do I ask forgiveness when life is good, or only when it breaks?"
+    ],
+    "pointsBn": [
+      "আজ আমার ডানে-বামে এমন কী আছে, যা অনেক দিন হলো আর চোখে পড়ে না?",
+      "এ সপ্তাহে কোন বিপদটা আমার কাছে আসেনি? না আসার জন্য কি আল্লাহর শোকর করেছি?",
+      "নিজের খাটুনির ফল যখন খাই, তখনও কি তাকে রবের রিযক বলে মানি?",
+      "যেখানে থাকি, সে জায়গার শোকর মুখের কথার বাইরে কোন একটা কাজে দেখাতে পারি?",
+      "জীবন যখন ভালো চলে তখনও কি মাফ চাই, নাকি শুধু ভেঙে পড়লে?"
+    ],
+    "lessonEn": "Enjoy what your Lord has provided and thank Him with your obedience while it is still in your hands; and in good days too, ask the forgiveness He offers.",
+    "lessonBn": "রবের দেওয়া রিযক ভোগ করুন, আর তা হাতে থাকতেই আনুগত্য দিয়ে তাঁর শোকর করুন। সুদিনেও তাঁর কাছে মাফ চান, তিনি তো ক্ষমা করতেই চান।"
   }
 };
 

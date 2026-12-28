@@ -1343,6 +1343,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "34:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "From One House to a People",
+          "bn": "এক ঘর থেকে এক জাতির দিকে"
+        },
+        "p": [
+          {
+            "en": "The surah has just spent five verses on a single house: the bounty given to Dawud (AS), the wind and the spring of copper given to Sulayman (AS), the call to work in thanks, and a king's death (34:10 to 34:14). Now it turns to a whole people. La-qad kana li-saba'in fi maskanihim ayah: there was for Saba', in their dwelling, a sign. Ma'arif al-Qur'an marks the change: after the miracles shown at the hands of past prophets, the text now speaks of the limitless blessings given to Saba', who were later punished for ingratitude.",
+            "bn": "সূরাটি এইমাত্র পাঁচ আয়াত জুড়ে এক ঘরের কথা বলেছে। দাউদ (আঃ)-কে দেওয়া অনুগ্রহ, সুলাইমান (আঃ)-এর বাতাস আর তামার ঝরনা, শোকরের সঙ্গে কাজ করার ডাক, শেষে এক বাদশাহর মৃত্যু (৩৪:১০ থেকে ৩৪:১৪)। এবার কথা ঘোরে গোটা এক জাতির দিকে। লাকাদ কানা লিসাবাইন ফী মাসকানিহিম আয়াহ: সাবার জন্য তাদের বাসভূমিতে ছিল এক নিদর্শন। মাআরিফুল কুরআন এই মোড়টা ধরিয়ে দেয়। আগের নবীদের হাতে দেখানো মুজিযার পর এখন আসছে সাবাকে দেওয়া অঢেল নিয়ামতের কথা, অকৃতজ্ঞতার জন্য পরে যাদের শাস্তি হয়েছিল।"
+          },
+          {
+            "en": "The verse itself holds only the blessing. Its twenty words name the people, the sign, two gardens, a command to eat and give thanks, a good land and a forgiving Lord. No fault has been mentioned yet, and no ruin. Those begin with the next verse, and they are left here to the reflections on 34:16, 34:18 and 34:19. What this verse lets us ask is a quieter question: what does it look like when a people have been given enough, and what are they told to do with it?",
+            "bn": "এ আয়াতে আছে শুধু নিয়ামত। বিশটি শব্দে আসে জাতির নাম, নিদর্শন, দুই বাগান, খাওয়া আর শোকরের আদেশ, ভালো এক দেশ আর ক্ষমাশীল রব। এখনো কোনো দোষের কথা নেই, ধ্বংসের কথাও নেই। সেসব শুরু হয় পরের আয়াতে। তাই তা তোলা রইল ৩৪:১৬, ৩৪:১৮ ও ৩৪:১৯ আয়াতের আলোচনার জন্য। এ আয়াত আমাদের জিজ্ঞেস করতে দেয় শান্ত এক প্রশ্ন। কোনো জাতি যখন যথেষ্ট পায়, তখন তাদের জীবনটা দেখতে কেমন হয়? আর তা নিয়ে কী করতে বলা হয় তাদের?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Tribe at Ma'rib",
+          "bn": "মা'রিবের সেই গোত্র"
+        },
+        "p": [
+          {
+            "en": "Who were they? As-Sa'di calls Saba' a well-known tribe in the nearer parts of Yemen, whose dwelling was a town called Ma'rib. Ibn Kathir widens the name to the kings of Yemen and its people, among them the rulers called the Tababi'a, and Bilqis, the queen of Sulayman's (AS) story, whose people the hoopoe reports on in 27:22. They lived, he says, in blessing and happiness, with wide provision, crops and fruits.",
+            "bn": "তারা কারা? সা'দী বলেন, সাবা ইয়ামানের কাছের দিকের এক পরিচিত গোত্র, তাদের বাস ছিল মা'রিব নামের এক জনপদে। ইবন কাসীর নামটাকে আরও ছড়িয়ে দেন: ইয়ামানের রাজা ও অধিবাসীরা। তাবাবিআ নামে পরিচিত শাসকেরা তাদেরই মধ্যে, আর সুলাইমান (আঃ)-এর কাহিনির রানি বিলকীসও, যাঁর জাতির খবর হুদহুদ আনে ২৭:২২ আয়াতে। তিনি বলেন, তারা ছিল সুখে ও নিয়ামতে, রিযক, ফসল আর ফলের প্রাচুর্যে।"
+          },
+          {
+            "en": "A narration from Farwah ibn Musayk (RA) about who Saba' was is brought here by at-Tabari, al-Baghawi, al-Qurtubi and Ibn Kathir. At-Tirmidhi (3222) grades it hasan gharib; Abu Dawud (3988) has it with no grading beside it. It is only mentioned here, and nothing on this page rests on it; the reflection on 34:16 gives what the scholars of descent wrote. Ibn Kathir also relays, from Ibn Abi Hatim, a version that would make it the occasion of these verses. He finds something strange in that, because it has the verse coming down in Madinah, while the surah is wholly Makkan. So no occasion is claimed here.",
+            "bn": "সাবা কে ছিলেন, এ নিয়ে ফারওয়া ইবন মুসাইক (রাঃ)-এর একটি বর্ণনা এখানে আনেন তাবারী, বাগাভী, কুরতুবী ও ইবন কাসীর। তিরমিযী (৩২২২) একে হাসান গরীব বলেছেন। আবু দাউদেও (৩৯৮৮) তা আছে, পাশে কোনো মান লেখা নেই। এখানে শুধু উল্লেখ রইল, এ পাতার কোনো কথা এর উপর দাঁড়িয়ে নেই। বংশবিদেরা কী লিখেছেন, তা আছে ৩৪:১৬ আয়াতের আলোচনায়। ইবন কাসীর ইবন আবী হাতিম থেকে এর এমন এক রূপও আনেন, যেখানে এটিই হয়ে দাঁড়ায় আয়াতগুলো নাযিলের উপলক্ষ। তাতে তিনি অদ্ভুত কিছু দেখেন, কারণ সেখানে আয়াতটি নাযিল হয় মদীনায়, অথচ সূরাটি পুরোপুরি মাক্কী। তাই এখানে কোনো উপলক্ষের দাবি করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Neighbour's Story, Kindly Told",
+          "bn": "পড়শির কাহিনি, দরদ করে বলা"
+        },
+        "p": [
+          {
+            "en": "Why tell of this people? As-Sa'di answers with a mercy. It is of Allah's favour and gentleness to people in general, he says, and to the Arabs in particular, that He told in the Qur'an the news of destroyed and punished peoples who had lived beside the Arabs. Their traces could be seen, and their story passed from mouth to mouth. That makes the account easier to believe, he says, and brings its counsel nearer.",
+            "bn": "এই জাতির কথা কেন বলা হলো? সা'দীর জবাবে আছে এক রহমতের কথা। তিনি বলেন, সব মানুষের প্রতি, বিশেষ করে আরবদের প্রতি এ আল্লাহর অনুগ্রহ ও কোমলতা যে কুরআনে তিনি এমন সব ধ্বংসপ্রাপ্ত ও শাস্তি পাওয়া জাতির খবর শুনিয়েছেন, যারা ছিল আরবদেরই পড়শি। তাদের চিহ্ন চোখে দেখা যেত, তাদের কাহিনি লোকের মুখে মুখে ফিরত। এতে কথাটা বিশ্বাস করা সহজ হয়, নসীহতও কাছে আসে।"
+          },
+          {
+            "en": "A neighbour's story can also be misused, so this needs saying plainly. This verse describes gifts given to a people of the distant past, and the verses after it describe their turning away. It licenses nothing against any living person or community, in Yemen or anywhere else, and it lays no blame on anyone who traces a family line to Saba'. By as-Sa'di's account the story was told out of gentleness, to bring counsel close. Whoever uses it to look down on a people has turned that purpose around.",
+            "bn": "পড়শির কাহিনির অপব্যবহারও হতে পারে, তাই কথাটা সোজাসুজি বলা দরকার। এ আয়াত বহু আগের এক জাতিকে দেওয়া নিয়ামতের বর্ণনা দেয়, পরের আয়াতগুলো বর্ণনা দেয় তাদের মুখ ফেরানোর। ইয়ামানে হোক বা অন্য কোথাও, কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। যাঁদের বংশ সাবায় গিয়ে মেলে, তাঁদের উপরও কোনো দোষ চাপায় না। সা'দীর কথায়, এ কাহিনি শোনানো হয়েছে কোমলতা থেকে, নসীহতকে কাছে আনতে। একে হাতে নিয়ে যে কোনো জাতিকে ছোট করে, সে উদ্দেশ্যটাই উল্টে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sign Where They Lived",
+          "bn": "যেখানে বাস, সেখানেই নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "Fi maskanihim, in their dwelling. Al-Baghawi says that Hamza and Hafs read the word as a singular, maskanihim, al-Kisa'i as a singular with another vowel, maskinihim, and the others as a plural, masakinihim, their dwellings. At-Tabari finds the readings close in meaning and holds whoever recites any of them to be right. An-Nahhas, in al-Qurtubi, allows that the singular may stand for the plural. Singular or plural, the word puts the sign at home. They did not have to travel to see it. They only had to look up from their own doorsteps.",
+            "bn": "ফী মাসকানিহিম, তাদের বাসভূমিতে। বাগাভী বলেন, হামযা ও হাফস শব্দটি একবচনে পড়েন, মাসকানিহিম। কিসাঈও একবচনে পড়েন, তবে অন্য স্বরে, মাসকিনিহিম। বাকিরা পড়েন বহুবচনে, মাসাকিনিহিম, তাদের বাসস্থানগুলোতে। তাবারীর মতে কিরাআতগুলোর অর্থ কাছাকাছি, যিনি যেটিই পড়ুন, ঠিক পড়েন। কুরতুবীর বর্ণনায় নাহহাস বলেন, একবচনটি বহুবচনের জায়গায়ও বসতে পারে। এক হোক বা অনেক, শব্দটি নিদর্শনকে রাখে ঘরের কাছে। তা দেখতে তাদের সফরে বেরোতে হতো না। নিজের দরজায় দাঁড়িয়ে চোখ তুললেই হতো।"
+          },
+          {
+            "en": "A sign of what? At-Tabari says: a clear mark and a plain proof that they had no lord except the One who had given them the favours they were living in. Al-Baghawi says: a pointer to Our oneness and Our power. Al-Qurtubi thinks about the fruit itself. If all creatures joined together to bring a fruit out of a piece of wood, he says, they could not do it, nor find their way to all its kinds, colours, tastes, scents and blossoms. Such things come only from One who knows and is able.",
+            "bn": "কীসের নিদর্শন? তাবারী বলেন: স্পষ্ট এক আলামত আর পরিষ্কার এক দলীল যে, যিনি তাদের এসব নিয়ামতে রেখেছেন তিনি ছাড়া তাদের কোনো রব নেই। বাগাভী বলেন: আমার একত্ব ও ক্ষমতার প্রমাণ। কুরতুবী ভাবেন খোদ ফলটা নিয়ে। তিনি বলেন, গোটা সৃষ্টি এক হয়ে চেষ্টা করলেও এক টুকরো কাঠ থেকে একটা ফল বের করতে পারত না। ফলের এত জাত, রং, স্বাদ, ঘ্রাণ আর ফুলের পথও তারা খুঁজে পেত না। এসব আসতে পারে শুধু এমন একজনের কাছ থেকে, যিনি জানেন এবং পারেন।"
+          },
+          {
+            "en": "As-Sa'di counts what was held back along with what was given. The sign, for him, is the blessings Allah poured on them and the harms He turned away from them, and both called on them to worship Him and thank Him. That is a wider sign than a garden. A garden can be pointed at. The illness that did not come and the fear that did not enter the house leave nothing to point at, and so they are the easiest gifts to miss. By his measure a day on which nothing went wrong is also asking for thanks.",
+            "bn": "যা দেওয়া হয়েছিল, তার সঙ্গে যা ঠেকিয়ে রাখা হয়েছিল, সা'দী দুটোই গোনেন। তাঁর মতে নিদর্শন হলো আল্লাহ তাদের উপর যে নিয়ামত ঢেলেছেন আর তাদের থেকে যে বিপদ সরিয়েছেন। দুটোই তাদের ডাকছিল তাঁর ইবাদত আর শোকরের দিকে। বাগানের চেয়ে এ নিদর্শন বড়। বাগান আঙুল দিয়ে দেখানো যায়। কিন্তু যে অসুখ আসেনি, যে ভয় ঘরে ঢোকেনি, তা দেখানোর উপায় নেই। তাই এই নিয়ামতগুলোই সবচেয়ে সহজে চোখ এড়ায়। তাঁর মাপে, যে দিনটায় কোনো অঘটন ঘটেনি, সে দিনও শোকর চায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Orchards on Either Hand",
+          "bn": "দুই পাশে ফলের বাগান"
+        },
+        "p": [
+          {
+            "en": "Jannatani 'an yaminin wa shimal: two gardens, on the right and on the left. At-Tabari, al-Baghawi and Ibn Kathir read these words as the explanation of the sign: the gardens were the sign. Ibn Zayd, in al-Qurtubi, held instead that the sign was a town where no gnat, fly, flea, scorpion or snake was ever seen; Qatada told of a woman's basket filling as she walked beneath the trees, a picture kept under 34:18. These are reports from early commentators, not words of the verse, which speaks only of two gardens.",
+            "bn": "জান্নাতানি আঁই ইয়ামীনিন ওয়া শিমাল: দুটি বাগান, ডানে আর বামে। তাবারী, বাগাভী ও ইবন কাসীর এ কথাকে পড়েন নিদর্শনের ব্যাখ্যা হিসেবে। বাগান দুটিই ছিল নিদর্শন। কুরতুবীর বর্ণনায় ইবন যায়দের মত আলাদা। তাঁর কাছে নিদর্শন ছিল এমন এক জনপদ, যেখানে কখনো মশা, মাছি, পিসু, বিচ্ছু বা সাপ দেখা যায়নি। কাতাদা বলেছেন গাছতলায় হাঁটতে হাঁটতে এক নারীর ঝুড়ি ভরে ওঠার কথা, সে ছবি আছে ৩৪:১৮ আয়াতের আলোচনায়। এগুলো আগের যুগের তাফসীরকারদের বর্ণনা, আয়াতের কথা নয়। আয়াত বলে শুধু দুটি বাগানের কথা।"
+          },
+          {
+            "en": "Right and left of what? At-Tabari says two orchards between two mountains, to the right and left of whoever came to them. Al-Baghawi says to the right and left of the valley, and gives the other with 'it is said'. Ibn Kathir sets them on the two mountain sides, with the town between. Al-Qushayri, in al-Qurtubi, thinks the count is not the point: the words mean to the right and to the left, a land full of orchards, trees and fruit, whose shade sheltered people. On any of these readings, whichever way a person turned, there was something to be thankful for.",
+            "bn": "কীসের ডানে, কীসের বামে? তাবারী বলেন, দুই পাহাড়ের মাঝে দুটি বাগান, যে সেখানে আসত তার ডানে আর বামে। বাগাভী বলেন, উপত্যকার ডানে আর বামে, অন্য কথাটি আনেন 'বলা হয়' বলে। ইবন কাসীর বাগান দুটিকে রাখেন দুই পাহাড়ের দিকে, মাঝখানে জনপদ। কুরতুবীর বর্ণনায় কুশাইরী মনে করেন, এখানে সংখ্যাটা আসল কথা নয়। অর্থ হলো ডান দিক আর বাম দিক, অর্থাৎ বাগান, গাছ আর ফলে ভরা এক দেশ, যার ছায়ায় মানুষ আশ্রয় পেত। যে ব্যাখ্যাই ধরা হোক, মানুষ যেদিকেই ফিরত, সেদিকেই শোকর করার মতো কিছু ছিল।"
+          },
+          {
+            "en": "As-Sa'di tells how they were watered. The people had a great valley into which many floods ran, and they built a firm dam where the water gathered. From there they shared it out to the orchards on the valley's right and left, and the two gardens gave them fruit enough. So there was planning here, and labour. Even so, the next words of the verse call the fruit your Lord's provision. The work of their hands did not change whose gift it was. What became of the dam is told under 34:16.",
+            "bn": "বাগানে পানি আসত কীভাবে, সা'দী তা বলেন। তাদের ছিল বিরাট এক উপত্যকা, অনেক ঢল এসে নামত সেখানে। তারা মজবুত এক বাঁধ গড়েছিল, পানি জমত সেখানে। সেখান থেকে উপত্যকার ডান আর বামের বাগানে তারা পানি ভাগ করে দিত, আর দুই বাগান তাদের যথেষ্ট ফল দিত। অর্থাৎ এর পেছনে বুদ্ধি ছিল, খাটুনিও ছিল। তবু আয়াতের পরের কথাই এই ফলকে বলে তোমাদের রবের রিযক। নিজ হাতে খাটলেও দানটা যাঁর, তাঁরই রইল। বাঁধের কী হলো, তা ৩৪:১৬ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eat First, Then Be Grateful",
+          "bn": "আগে খাও, তারপর শোকর করো"
+        },
+        "p": [
+          {
+            "en": "Kulu min rizqi rabbikum wa-shkuru lah: eat of your Lord's provision, and be grateful to Him. The verse does not name the speaker. Al-Baghawi supplies: it was said to them. Al-Qurtubi gives two explanations. In the first no command was actually spoken; they were given the means to enjoy these gifts. In the second, under 'it is said', the messengers told them that Allah had made this lawful for them, so let them thank Him with obedience. Ibn Kathir too speaks of messengers who told them to eat and to give thanks.",
+            "bn": "কুলূ মির রিযকি রব্বিকুম ওয়াশকুরূ লাহ: তোমাদের রবের রিযক থেকে খাও, আর তাঁর শোকর করো। কথাটা কে বলছেন, আয়াতে তা নেই। বাগাভী জুড়ে দেন: তাদের বলা হয়েছিল। কুরতুবী দুটি ব্যাখ্যা দেন। প্রথমটিতে মুখে কোনো আদেশ দেওয়া হয়নি, এসব নিয়ামত ভোগ করার সুযোগ তাদের দেওয়া হয়েছিল। দ্বিতীয়টি তিনি আনেন 'বলা হয়' বলে। রাসূলগণ তাদের বলেছিলেন, আল্লাহ তোমাদের জন্য এসব হালাল করেছেন, তাই আনুগত্য দিয়ে তাঁর শোকর করো। ইবন কাসীরও রাসূলদের কথা বলেন, যাঁরা তাদের খেতে আর শোকর করতে বলেছিলেন।"
+          },
+          {
+            "en": "Enjoyment comes first in the sentence, and nothing in it treats the fruit as a trap. Thanks is then explained by deeds. Al-Baghawi: the meaning is, act in obedience to Him. Ibn Kathir: thank Him by holding to His oneness and worshipping Him. The family of Dawud (AS) was told the same in 34:13, to work in thanks. No commentary read here attaches a hadith about eating and thanks to this verse. A general hadith, in Muslim (2734) from Anas (RA), says that Allah is pleased with a servant who praises Him over food and drink; the reflection on 36:34 has it.",
+            "bn": "বাক্যে আগে আসে ভোগ করার কথা, আর ফলকে কোথাও ফাঁদ বলা হয়নি। তারপর শোকরের ব্যাখ্যা আসে কাজ দিয়ে। বাগাভী বলেন, এর মানে তাঁর আনুগত্যে আমল করো। ইবন কাসীর বলেন, তাঁর তাওহীদ আঁকড়ে ধরে আর তাঁর ইবাদত করে শোকর করো। ৩৪:১৩ আয়াতে দাউদ (আঃ)-এর পরিবারকেও বলা হয়েছিল শোকরের সঙ্গে কাজ করতে। এখানে পড়া কোনো তাফসীর খাওয়া ও শোকর নিয়ে কোনো হাদীস এ আয়াতের সঙ্গে জোড়েনি। সাধারণ এক হাদীস আছে মুসলিমে (২৭৩৪), আনাস (রাঃ) থেকে: খাবার ও পানীয়ের জন্য যে বান্দা আল্লাহর প্রশংসা করে, তিনি তার উপর সন্তুষ্ট হন। তা আছে ৩৬:৩৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Soil, Air and Safety",
+          "bn": "মাটি, বাতাস আর নিরাপত্তা"
+        },
+        "p": [
+          {
+            "en": "Baldatun tayyibah: a good land. At-Tabari says the statement before it ends at 'be grateful to Him', and a new sentence opens here. What made it good? Not salt marsh, he says, and he recalls Ibn Zayd's report of a town free of pests. Al-Qurtubi offers its plentiful fruit first, then the same two. As-Sa'di names fine air, little that was unwholesome, and easy provision; al-Muyassar, generous soil and good air. Mujahid, in al-Qurtubi, says it was San'a. The praise falls on the place, and thanks for a place includes caring for it.",
+            "bn": "বালদাতুন তাইয়িবাহ: ভালো এক দেশ। তাবারী বলেন, আগের কথা শেষ হয়েছে 'তাঁর শোকর করো' পর্যন্ত, এখান থেকে নতুন কথা শুরু। দেশটা ভালো কীসে? তিনি বলেন, তা লোনা জলাভূমি ছিল না, আর মনে করিয়ে দেন ইবন যায়দের বর্ণনা, পোকামাকড়হীন এক জনপদের কথা। কুরতুবী আগে বলেন ফলের প্রাচুর্য, তারপর ওই দুটি কথাও। সা'দী বলেন চমৎকার বাতাস, অস্বাস্থ্যকর কিছু কম, আর সহজ রিযক। মুয়াসসার বলে উর্বর মাটি আর ভালো বাতাস। কুরতুবীর বর্ণনায় মুজাহিদ বলেন, এটি সান'আ। প্রশংসাটা জায়গার, আর জায়গার শোকরের মধ্যে তার যত্ন নেওয়াও পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Mention Forgiveness Here?",
+          "bn": "এখানে ক্ষমার কথা কেন?"
+        },
+        "p": [
+          {
+            "en": "Wa rabbun ghafur: and a forgiving Lord. No sin has been named, yet forgiveness is offered. At-Tabari reads: a Lord who forgives your sins, if you obey Him. Muqatil, in al-Baghawi, ties it to thanks: if you thank Him for what He provided, He forgives sins. Ibn Kathir: He forgives you if you continue upon tawhid. As-Sa'di counts it as a further blessing of theirs, a promise that if they were grateful He would forgive them and have mercy on them. A grateful people, then, is not imagined as a people without faults.",
+            "bn": "ওয়া রব্বুন গাফূর: আর ক্ষমাশীল এক রব। কোনো গুনাহের কথা বলা হয়নি, তবু ক্ষমার কথা এসে গেছে। তাবারী পড়েন: এমন রব, যিনি তোমাদের গুনাহ মাফ করবেন, যদি তাঁর আনুগত্য করো। বাগাভীর বর্ণনায় মুকাতিল একে বাঁধেন শোকরের সঙ্গে: তাঁর দেওয়া রিযকের শোকর করলে তিনি গুনাহ মাফ করেন। ইবন কাসীর বলেন, তাওহীদের উপর অটল থাকলে তিনি ক্ষমা করবেন। সা'দী একে তাদের আরেকটি নিয়ামত হিসেবে গোনেন। এ এক ওয়াদা: শোকর করলে তিনি মাফ করবেন, রহম করবেন। কৃতজ্ঞ জাতি মানে তাই নিষ্পাপ জাতি নয়।"
+          },
+          {
+            "en": "Al-Qurtubi looks at the pair. The One who favours you with this land, he says, is a Lord who covers your sins; He joined for them the forgiveness of their sins and the goodness of their land, and He did not join these for all His creation. He then relays two further views, each with 'it is said'. One takes the mention of forgiveness as a hint that provision may have something unlawful in it. The other takes the favour to be His sparing them, for a time, the punishment that uproots a people for denying earlier prophets.",
+            "bn": "কুরতুবী তাকান জোড়াটার দিকে। তিনি বলেন, যিনি তোমাদের এই দেশ দিয়ে অনুগ্রহ করেছেন, তিনি এমন রব যিনি তোমাদের গুনাহ ঢেকে দেন। তাদের জন্য তিনি গুনাহের মাফ আর দেশের সৌন্দর্য একসঙ্গে দিয়েছিলেন, সব সৃষ্টির জন্য এ দুটো এভাবে একত্র করেননি। তারপর তিনি 'বলা হয়' বলে আরও দুটি মত আনেন। এক মতে ক্ষমার কথাটা একটা ইশারা, রিযকের মধ্যে হারাম কিছু মিশে থাকতে পারে। আরেক মতে অনুগ্রহটা হলো, আগের নবীদের মিথ্যাবাদী বলার পরও সমূলে ধ্বংস করার শাস্তি থেকে তিনি কিছুকাল তাদের রেহাই দিয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While the Gardens Still Stand",
+          "bn": "বাগান যখন এখনো দাঁড়িয়ে"
+        },
+        "p": [
+          {
+            "en": "The next verse begins with their turning away (34:16). It is worth staying in this one a little longer. For the length of twenty words everything is still in place: water, shade, fruit, a command that asks for nothing cruel, a Lord ready to forgive. Many of our own days are like that. So name one thing on your right and one on your left today, and say whose provision it is. Do one act of obedience as thanks for it. And ask forgiveness now, in the good season, without waiting for a loss to teach you how.",
+            "bn": "পরের আয়াত শুরু হয় তাদের মুখ ফেরানো দিয়ে (৩৪:১৬)। তার আগে এ আয়াতে আরেকটু থামা ভালো। এই বিশ শব্দ জুড়ে সবকিছু এখনো ঠিকঠাক। পানি আছে, ছায়া আছে, ফল আছে, আছে এমন এক আদেশ যাতে কোনো কষ্ট চাপানো নেই, আর ক্ষমা করতে প্রস্তুত এক রব। আমাদের অনেক দিনও এমনই কাটে। আজ তাই নিজের ডানের একটা আর বামের একটা জিনিসের নাম নিন, আর বলুন এ কার রিযক। তার শোকরে একটা আনুগত্যের কাজ করুন। আর মাফ চান এখনই, এই সুদিনে। হারিয়ে শেখার জন্য বসে থাকবেন না।"
+          }
+        ]
+      }
+    ]
+  },
   "34:16": {
     "sections": [
       {
