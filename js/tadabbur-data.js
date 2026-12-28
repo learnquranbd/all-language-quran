@@ -69703,6 +69703,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Never put Allah's name to what He has not said, however much it would win you, and when others are about to, warn them while they can still stop.",
     "lessonBn": "যত লাভই হোক, আল্লাহ যা বলেননি তা কখনো তাঁর নামে চালাবেন না। আর কেউ তা করতে গেলে থামার সময় থাকতেই তাকে সাবধান করুন।"
+  },
+  "104:6-7": {
+    "reflectionEn": "The question has just been asked: what could make you know what the Crusher is? The answer comes in two short verses. It is the fire of Allah, kindled, and it reaches the hearts. The man of this surah had a tongue that mocked and a hand that counted, and those could be seen. What he believed about his money sat deeper, where nobody looked. A fire that reaches the heart leaves no inside to hide in. The verses name nobody, and they give me no verdict on anyone else. They send me to my own heart while it can still change. The contempt I never say aloud, the safety I quietly place in what I own: would I want them found there?",
+    "reflectionBn": "একটু আগেই প্রশ্ন এসেছে: তুমি কি জানো, সেই চূর্ণকারী কী? ছোট্ট দুটি আয়াতে তার জবাব। সে আল্লাহর আগুন, জ্বালানো আগুন, আর তা হৃদয় পর্যন্ত পৌঁছে যায়। এ সূরার লোকটির জিহ্বা বিদ্রূপ করত, হাত টাকা গুনত। এগুলো বাইরে থেকে দেখা যেত। কিন্তু টাকা নিয়ে তার মনের বিশ্বাসটা ছিল আরও গভীরে, যেখানে কারও চোখ যায়নি। যে আগুন হৃদয়ে পৌঁছায়, তার কাছে লুকানোর মতো কোনো ভেতর আর থাকে না। আয়াত দুটি কারও নাম নেয় না, অন্য কারও ব্যাপারে রায় দেওয়ার অধিকারও আমাকে দেয় না। বরং আমাকে পাঠায় আমার নিজের হৃদয়ের কাছে, যখন তা এখনো বদলানো যায়। যে তাচ্ছিল্য কখনো মুখে আনি না, নিজের সম্পদের উপর চুপচাপ যে ভরসা রাখি, সেগুলো সেখানে পাওয়া যাক, তা কি আমি চাই?",
+    "pointsEn": [
+      "Whom do I look down on without ever saying a word about it?",
+      "If my tongue has grown more careful, has my heart changed with it, or only my manners?",
+      "What do I secretly believe will keep me safe, and when did I last ask Allah for safety instead?",
+      "When I read verses about the Fire, whose face comes to my mind first, someone else's or my own?",
+      "What one thing in my heart would I most want to be rid of before I meet Allah?"
+    ],
+    "pointsBn": [
+      "মুখে একটি কথাও না বলে মনে মনে আমি কাকে ছোট করে দেখি?",
+      "আমার জিহ্বা যদি আগের চেয়ে সাবধান হয়ে থাকে, হৃদয়টাও কি বদলেছে, নাকি শুধু আদবকায়দা?",
+      "মনে মনে আমি কোন জিনিসকে নিজের নিরাপত্তা বলে ধরে রেখেছি? আর আল্লাহর কাছে শেষ কবে নিরাপত্তা চেয়েছি?",
+      "আগুনের আয়াত পড়লে প্রথমে কার মুখ মনে আসে, অন্য কারও, নাকি আমার নিজের?",
+      "আল্লাহর সামনে দাঁড়ানোর আগে হৃদয়ের কোন জিনিসটা থেকে আমি সবচেয়ে বেশি মুক্তি চাই?"
+    ],
+    "lessonEn": "This fire is described as reaching the hearts, so do not stop at guarding tongue and hand: clear your heart of contempt and of trust in wealth while you can.",
+    "lessonBn": "এ আগুন হৃদয় পর্যন্ত পৌঁছায় বলে বর্ণিত। তাই শুধু জিহ্বা আর হাত সামলে থেমে যাবেন না। সময় থাকতে হৃদয় থেকে তাচ্ছিল্য আর সম্পদের উপর ভরসা সরিয়ে ফেলুন।"
   }
 };
 

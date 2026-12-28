@@ -463,6 +463,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "104:6-7": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Answer Follows at Once",
+          "bn": "প্রশ্নের সঙ্গে সঙ্গেই উত্তর"
+        },
+        "p": [
+          {
+            "en": "Naru Allahi al-muqadah, allati tattali'u 'ala al-af'idah: the fire of Allah, kindled, which mounts up over the hearts. The two verses hold seven Arabic words, three and then four, and they make one sentence, since 104:7 opens with allati, which, and describes the fire that 104:6 has just named. They are read together here for that reason. They come as a reply. 104:5 has asked, and what can make you know what al-Hutamah is? At-Tabari joins the two: then He informed him about it, what it is, and said that it is the fire of Allah.",
+            "bn": "নারুল্লাহিল মূকাদাহ, আল্লাতী তাত্তালিউ আলাল আফইদাহ: আল্লাহর জ্বালানো আগুন, যা হৃদয়ের উপর উঠে আসে। দুই আয়াতে আরবি শব্দ সাতটি, প্রথমে তিনটি, পরে চারটি। দুটি মিলে একটিই বাক্য। কারণ ১০৪:৭ শুরু হয়েছে আল্লাতী দিয়ে, মানে 'যা', আর ১০৪:৬ যে আগুনের নাম নিল, তারই বর্ণনা দিচ্ছে। তাই এখানে দুটিকে একসঙ্গে পড়া হচ্ছে। আয়াত দুটি এসেছে জবাব হয়ে। ১০৪:৫ জিজ্ঞেস করেছে, তুমি কি জানো হুতামাহ কী? তাবারী প্রশ্ন আর উত্তরকে জুড়ে দেন এভাবে: এরপর আল্লাহ তাঁকে জানিয়ে দিলেন সেটা কী, বললেন, তা আল্লাহর আগুন।"
+          },
+          {
+            "en": "The phrase wa ma adraka, what can make you know, is taken up in the reflection on 90:12, and the name al-Hutamah, with the throw into it, in the reflection on 104:4. What remains for these verses is the answer itself. It does not say where this fire is or how large it is. It tells the listener whose fire it is, that it has been lit, and that it mounts up over the hearts. The closing over comes next, in 104:8, which has its own reflection.",
+            "bn": "ওয়া মা আদরাকা, 'তুমি কি জানো', এ কথাটির আলোচনা আছে ৯০:১২ আয়াতের প্রবন্ধে। হুতামাহ নামটি আর তাতে নিক্ষেপের কথা আছে ১০৪:৪ আয়াতের প্রবন্ধে। এ দুই আয়াতের জন্য বাকি থাকে খোদ উত্তরটা। আগুনটা কোথায়, কত বড়, উত্তরে সে কথা নেই। শ্রোতা জানতে পারে তিনটি জিনিস: আগুনটা কার, তা জ্বালানো হয়ে গেছে, আর তা হৃদয়ের উপর উঠে আসে। বন্ধ করে দেওয়ার কথা আসে এর পরে, ১০৪:৮ আয়াতে। তার আলোচনাও আলাদা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Fire This Is",
+          "bn": "এ আগুন কার"
+        },
+        "p": [
+          {
+            "en": "The first thing the answer gives is a name of belonging: naru Allah, the fire of Allah. In the text of the whole Qur'an the word nar, fire, stands directly joined to the name Allah only here. The adjective that follows, al-muqadah, is also found only here in this form, though other words from its root occur elsewhere. The Qur'an speaks of the Fire often and calls it by several names, but here it is tied directly to Allah's own name. None of the commentaries read here for these verses explains why, so no reason is offered as theirs.",
+            "bn": "উত্তরের প্রথম কথাটাই মালিকানার: নারুল্লাহ, আল্লাহর আগুন। পুরো কুরআনে নার, অর্থাৎ আগুন, শব্দটি আল্লাহ নামের সঙ্গে সরাসরি জুড়ে এসেছে শুধু এখানেই। এর পরের বিশেষণ আল-মূকাদাহও ঠিক এই রূপে আর কোথাও নেই, তবে একই ধাতুর অন্য শব্দ অন্য জায়গায় আছে। জাহান্নামের কথা কুরআনে বহুবার এসেছে, নানা নামে। কিন্তু এখানে আগুনকে সরাসরি জুড়ে দেওয়া হয়েছে আল্লাহর নিজের নামের সঙ্গে। কেন, তা এ দুই আয়াতের জন্য পড়া কোনো তাফসীরে বলা নেই। তাই কোনো কারণ তাঁদের নামে এখানে লেখা হলো না।"
+          },
+          {
+            "en": "A reader may still notice what stands nearby, as an observation and not as tafsir. In 104:3 the man supposes that maluhu, his wealth, has made him everlasting. The possessive there is his. Three verses later another possessive comes, and it is not his. What he called his own could not keep him, and what he now meets belongs to Allah.",
+            "bn": "তবু কাছেই কী আছে, পাঠক তা খেয়াল করতে পারেন। এটি নিছক একটি পর্যবেক্ষণ, তাফসীর নয়। ১০৪:৩ আয়াতে লোকটি ভাবে, মালুহু, 'তার সম্পদ', তাকে চিরস্থায়ী করেছে। সেখানে মালিক সে নিজে। তিনটি আয়াত পরে আবার মালিকানার কথা আসে, কিন্তু এবার মালিক সে নয়। যাকে সে নিজের বলত, তা তাকে টিকিয়ে রাখতে পারেনি। আর এখন সে যার মুখোমুখি, তা আল্লাহর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kindled and Not Dying Down",
+          "bn": "জ্বালানো আগুন, যা নিভে আসে না"
+        },
+        "p": [
+          {
+            "en": "Al-muqadah is a passive participle: kindled, set alight. Al-Muyassar explains it with al-mushta'ilah ash-shadidat al-lahab, burning, fierce in its flame. Al-Qurtubi draws out something else, that it does not go out: fa-hiya ghayru khamidah, so it is not dying down. He adds that Allah prepared it for al-'usat, those who disobey. He also gives a length of time for its kindling, but he names no source for the figure here, so it is left with him and not repeated as a fact.",
+            "bn": "আল-মূকাদাহ মানে যাকে জ্বালানো হয়েছে, যাতে আগুন ধরানো হয়েছে। মুয়াসসার শব্দটি খোলে এভাবে: আল-মুশতাইলাহ আশ-শাদীদাতুল লাহাব, জ্বলন্ত, যার শিখা প্রচণ্ড। কুরতুবী বের করে আনেন অন্য একটি দিক, এ আগুন নেভে না: ফাহিয়া গাইরু খামিদাহ, তাই তা স্তিমিত হয় না। তিনি আরও বলেন, আল্লাহ তা তৈরি রেখেছেন নাফরমানদের জন্য। কতকাল ধরে তা জ্বালানো হয়েছে, তার একটা হিসাবও তিনি দেন। তবে সে হিসাবের কোনো সূত্র এখানে বলেন না। তাই সেটা তাঁর কাছেই রইল, নিশ্চিত তথ্য হিসেবে এখানে আনা হলো না।"
+          },
+          {
+            "en": "As-Sa'di explains the word by what feeds the fire: whose fuel is people and stones. He gives no verse number, but the same description stands in 2:24 and again in 66:6, and waqud, fuel, shares its root with muqadah, kindled. So one word of the Qur'an is opened with another of the same family. The reflection on 66:6 treats that fuel in full. That verse is addressed to those who believe, about themselves and their own families.",
+            "bn": "সা'দী শব্দটি বোঝান আগুনের জ্বালানি দিয়ে: যার জ্বালানি মানুষ আর পাথর। আয়াতের নম্বর তিনি বলেন না, তবে একই বর্ণনা আছে ২:২৪ আয়াতে, আবার ৬৬:৬ আয়াতেও। জ্বালানি অর্থের ওয়াকূদ আর জ্বালানো অর্থের মূকাদাহ একই ধাতুর শব্দ। অর্থাৎ কুরআনের এক শব্দ খুলে যায় একই পরিবারের আরেক শব্দ দিয়ে। সে জ্বালানির পুরো আলোচনা ৬৬:৬ আয়াতের প্রবন্ধে আছে। সে আয়াতের ডাক যারা ঈমান এনেছে তাদেরই প্রতি, তাদের নিজেদের আর পরিবারের ব্যাপারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Did You Reach Our Land?",
+          "bn": "আমাদের এলাকায় কবে পৌঁছালে?"
+        },
+        "p": [
+          {
+            "en": "How does a fire mount up over hearts? At-Tabari answers with arrival: its pain and its blaze, alamuha wa-wahajuha, reach the hearts. Ittila', coming up over something, and bulugh, reaching it, can carry one meaning, he says, and he supports it with a saying heard from the Arabs: mata tala'ta ardana, when did you reach our land? Al-Baghawi reads the verse the same way, that its pain and its ache arrive at the hearts, and he brings the same saying to show it.",
+            "bn": "আগুন হৃদয়ের উপর চড়ে কীভাবে? তাবারীর জবাব, পৌঁছানোর অর্থে: আলামুহা ওয়া ওয়াহাজুহা, তার যন্ত্রণা আর তার তেজ হৃদয়ে গিয়ে পৌঁছায়। তাঁর মতে ইত্তিলা, কোনো কিছুর উপর উঠে আসা, আর বুলূগ, পৌঁছানো, দুটো একই অর্থে আসতে পারে। প্রমাণ হিসেবে আনেন আরবদের মুখে শোনা একটি কথা: মাতা তালা'তা আরদানা, আমাদের এলাকায় কবে পৌঁছালে? বাগাভীও আয়াতটি এভাবেই পড়েন, আগুনের ব্যথা আর কষ্ট হৃদয় পর্যন্ত পৌঁছে যায়। একই কথাটি তিনিও প্রমাণ হিসেবে আনেন।"
+          },
+          {
+            "en": "Al-Muyassar and as-Sa'di use a different verb, tanfudhu, it passes through. From the severity of its heat, says al-Muyassar, it passes from the bodies through to the hearts, and as-Sa'di says nearly the same in fewer words. The two pairs do not argue with each other, but the emphasis differs. In the first, pain arrives at the heart as a traveller arrives in a land. In the second, the fire passes through the body to the heart. All four have it reach the heart.",
+            "bn": "মুয়াসসার আর সা'দী নেন অন্য একটি ক্রিয়া, তানফুযু: ভেদ করে যায়। মুয়াসসারের কথায়, তাপের প্রচণ্ডতায় তা শরীর ভেদ করে হৃদয়ে পৌঁছায়। সা'দী প্রায় একই কথা বলেন আরও অল্প শব্দে। এই দুই জোড়া ব্যাখ্যার মধ্যে কোনো বিবাদ নেই, তবে জোর পড়ে আলাদা জায়গায়। প্রথম জোড়ায় যন্ত্রণা হৃদয়ে এসে পৌঁছায়, যেমন মুসাফির এসে পৌঁছায় কোনো দেশে। দ্বিতীয় জোড়ায় আগুন শরীর ভেদ করে হৃদয়ে যায়। হৃদয়ে পৌঁছানোর কথা চারজনই বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If a Fire Can Know",
+          "bn": "আগুন যদি জানতে পারে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records another reading, introduced with qila, it is said. In this view the verse means that the fire knows the measure of punishment each of them deserves. It knows this, the reading adds, through a sign pointing to it that Allah has left in place. The proof is again from speech: ittala'a fulan 'ala kadha, so-and-so came to know of such a thing. The verb is the verse's own, and so is the preposition 'ala. Only the sense has moved, from reaching a heart to knowing what its owner has earned.",
+            "bn": "কুরতুবী আরেকটি মতও আনেন, 'কীলা' বা 'বলা হয়' কথাটি দিয়ে। এ মতে আয়াতের অর্থ, তাদের প্রত্যেকে কতটুকু শাস্তির যোগ্য, আগুন তা জানে। কীভাবে জানে, তা-ও বলা আছে: আল্লাহ এমন এক আলামত রেখে দিয়েছেন, যা তা চিনিয়ে দেয়। প্রমাণ এবারও মানুষের মুখের ভাষা থেকে: ইত্তালাআ ফুলানুন আলা কাযা, অমুক ব্যক্তি অমুক বিষয় জানতে পেরেছে। ক্রিয়াটি আয়াতেরই ক্রিয়া, সঙ্গের আলা অব্যয়টিও তা-ই। বদলেছে শুধু অর্থ। হৃদয়ে পৌঁছানোর জায়গায় এসেছে হৃদয়ের মালিক কী কামাই করেছে তা জানা।"
+          },
+          {
+            "en": "Can a fire be said to know? The passage in al-Qurtubi answers from the Qur'an, quoting two verses without numbers. One is 70:17, where the fire calls whoever turned his back and turned away; the views on that call are set out in the reflection on it. The other is 25:12, where it sees them from a distant place and they hear its fury and its roaring. Allah has described it in such terms, the passage concludes, so it is not far-fetched that it should be described with knowledge. Both readings are kept here, and neither is ranked above the other.",
+            "bn": "আগুন জানে, এমন কথা কি বলা চলে? কুরতুবীর আলোচনায় জবাব আসে কুরআন থেকেই, নম্বর ছাড়া দুটি আয়াত দিয়ে। একটি ৭০:১৭। সেখানে আগুন ডাকে তাকে, যে পিঠ ফিরিয়েছিল আর মুখ ঘুরিয়ে নিয়েছিল। সে ডাক নিয়ে নানা মত ওই আয়াতের প্রবন্ধে আছে। অন্যটি ২৫:১২। সেখানে আগুন দূর থেকে তাদের দেখে, আর তারা শোনে তার ক্রোধ আর গর্জন। আলোচনার শেষ কথা, আল্লাহ যখন আগুনের এমন বর্ণনা দিয়েছেন, তখন জানার গুণে তার বর্ণনা দেওয়াটাও দূরের কিছু নয়। এখানে দুটি মতই রাখা হলো, কোনোটিকে অন্যটির উপরে তোলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Wordings, Kept Apart",
+          "bn": "তিন রকম বর্ণনা, আলাদা করেই"
+        },
+        "p": [
+          {
+            "en": "What happens once the heart is reached? The commentators carry an answer from Muhammad ibn Ka'b, and they do not carry it in the same words. The reflection on 104:1 gives the first half of it from Ibn Kathir, beside the weeping of Thabit al-Bunani, and it is not retold here. Ibn Kathir's wording then goes on: it returns upon his body. In al-Qurtubi's wording, when the fire has reached the heart they are created anew, and it goes back to consuming them.",
+            "bn": "হৃদয়ে পৌঁছানোর পর কী হয়? তাফসীরকারেরা এর একটা জবাব আনেন মুহাম্মাদ ইবন কা'ব থেকে, তবে সবার বর্ণনার শব্দ এক নয়। কথাটির প্রথম অংশ ইবন কাসীরের সূত্রে ১০৪:১ আয়াতের প্রবন্ধে আছে, সাবিত আল-বুনানীর কান্নার পাশেই। এখানে তা আবার বলা হচ্ছে না। ইবন কাসীরের বর্ণনা এরপর বলে, আগুন তার শরীরের উপর ফিরে আসে। কুরতুবীর বর্ণনায় আছে, আগুন হৃদয়ে পৌঁছালে তাদের নতুন করে সৃষ্টি করা হয়, আর আগুন আবার তাদের গ্রাস করতে থাকে।"
+          },
+          {
+            "en": "Al-Baghawi reports a shorter form, from al-Qurazi and al-Kalbi: it consumes everything of him until it ends at his heart. Nothing is said there of a return. On this verse he writes only al-Qurazi. On 6:109, beside the same al-Kalbi, he gives the name in full, Muhammad ibn Ka'b al-Qurazi, so this is most likely the same man. The wordings still differ, and joining them would create a saying that none of these books contains. They are kept apart here. What all three share is short and clear: the burning does not stop at the surface, and it goes as far as the heart.",
+            "bn": "বাগাভী আনেন আরও ছোট একটি বর্ণনা, কুরাযী ও কালবী থেকে: আগুন তার সবকিছু গ্রাস করে, শেষে গিয়ে থামে তার হৃদয়ে। ফিরে আসার কোনো কথা সেখানে নেই। এ আয়াতে তিনি শুধু 'কুরাযী' লেখেন। ৬:১০৯ আয়াতে একই কালবীর পাশে পুরো নামটি দেন, মুহাম্মাদ ইবন কা'ব আল-কুরাযী। তাই খুব সম্ভব ইনি একই ব্যক্তি। তবু বর্ণনার শব্দ আলাদা। তিনটিকে জুড়ে দিলে এমন এক উক্তি তৈরি হবে, যা এসব কিতাবের কোনোটিতেই নেই। তাই এখানে সেগুলো আলাদাই রইল। তিনটিরই মিল অল্প কথায় বলা যায়: পোড়া উপরে উপরে থেমে থাকে না, হৃদয় পর্যন্ত যায়।"
+          },
+          {
+            "en": "Al-Qurtubi also mentions a report on this subject that Khalid ibn Abi 'Imran relates from the Prophet ﷺ. His text names no Companion between the two, no collection and no grading, so only its existence is noted here and nothing is built on it. The commentaries read here attach no other narration from the Prophet ﷺ to these two verses. The explanations above are the words of commentators and early scholars, and they should be passed on as that and no more.",
+            "bn": "এ বিষয়ে কুরতুবী আরেকটি বর্ণনার উল্লেখ করেন, যা খালিদ ইবন আবী ইমরান নবী ﷺ থেকে বর্ণনা করেন। কুরতুবীর লেখায় দুজনের মাঝখানে কোনো সাহাবীর নাম নেই, কোনো হাদীসগ্রন্থের নাম নেই, বর্ণনাটির মান নিয়েও কিছু বলা নেই। তাই এখানে শুধু জানানো হলো যে বর্ণনাটি আছে, এর উপর কিছু দাঁড় করানো হলো না। এখানে পড়া তাফসীরগুলো এ দুই আয়াতের সঙ্গে নবী ﷺ-এর আর কোনো হাদীস যুক্ত করেনি। উপরের ব্যাখ্যাগুলো তাফসীরকার আর আগের যুগের আলেমদের কথা। অন্যকে জানাতে হলে সেভাবেই জানানো উচিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Hearts Are Named",
+          "bn": "হৃদয়ের কথাই কেন এল"
+        },
+        "p": [
+          {
+            "en": "Why name the hearts, out of everything in a body? Al-Qurtubi gives a reason: when pain comes to the heart, its owner dies. These people are in the state of one who is dying, and yet they do not die, as Allah says, he neither dies in it nor lives. He gives no number; the words la yamutu fiha wa la yahya stand in 20:74 and again in 87:13, and 20:74 has its own reflection. He closes with a short line: they are then living, in the sense of the dead.",
+            "bn": "শরীরে এত কিছু থাকতে হৃদয়ের নামই কেন? কুরতুবী একটা কারণ বলেন: যন্ত্রণা হৃদয়ে পৌঁছে গেলে মানুষ মারা যায়। এরা আছে মরণাপন্ন মানুষের অবস্থায়, অথচ মরে না। যেমন আল্লাহ বলেছেন, সেখানে সে মরবেও না, বাঁচবেও না। তিনি আয়াতের নম্বর দেন না। লা ইয়ামূতু ফীহা ওয়া লা ইয়াহইয়া কথাটি আছে ২০:৭৪ আয়াতে, আবার ৮৭:১৩ আয়াতেও। ২০:৭৪ নিয়ে আলাদা প্রবন্ধ আছে। কুরতুবী শেষ করেন ছোট্ট এক কথায়: তারা তাহলে এমন জীবিত, যারা মৃতেরই শামিল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, commenting on 104:7 to 104:9 together, comes at it by comparison. The fire of this world kills a person before it even gets to the heart. The fire described here reaches the heart while the person is still alive, and that, it says, is why this feature is singled out. So the two commentaries explain one word from two sides: one from what pain in the heart normally means, the other from what fire in this world normally does. In both, what is missing is the end that death would bring.",
+            "bn": "মাআরিফুল কুরআন ১০৪:৭ থেকে ১০৪:৯ পর্যন্ত একসঙ্গে ব্যাখ্যা করে, আর কারণটা দেখায় তুলনা দিয়ে। দুনিয়ার আগুন হৃদয়ে পৌঁছানোর আগেই মানুষকে মেরে ফেলে। আয়াতের আগুন হৃদয়ে পৌঁছায় মানুষ জীবিত থাকতেই। তাদের মতে এ বৈশিষ্ট্যটি আলাদা করে বলার কারণ এটাই। তাহলে দুই তাফসীর একটি শব্দকে বোঝায় দুই দিক থেকে। একটি দেখে হৃদয়ে যন্ত্রণা পৌঁছালে সাধারণত কী হয়, অন্যটি দেখে দুনিয়ার আগুন সাধারণত কী করে। দুটোতেই একটা জিনিস নেই: মৃত্যু এসে যে সমাপ্তি টানত, সেই সমাপ্তি।"
+          },
+          {
+            "en": "The word itself is al-af'idah, the plural of fu'ad. In the reflections on 16:78 and 23:78, commentators read it as the means by which people understand. The commentaries here do not bring that sense in; they speak of pain, and of what each person deserves. A reader may still recall, as an observation only, that this surah places one of its faults in a thought. Yahsabu, he supposes, says 104:3. The mocking and the counting could be seen from outside. The supposing went on within, and within is where this fire is said to reach.",
+            "bn": "শব্দটি আল-আফইদাহ, ফুআদের বহুবচন। ১৬:৭৮ ও ২৩:৭৮ আয়াতের প্রবন্ধে দেখা যায়, তাফসীরকারেরা সেখানে একে পড়েন মানুষের বোঝার মাধ্যম হিসেবে। এখানকার তাফসীরগুলো সে অর্থ টানে না। তারা বলে যন্ত্রণার কথা, আর কে কতটুকু শাস্তির যোগ্য সে কথা। তবু পাঠক মনে করতে পারেন, নিছক পর্যবেক্ষণ হিসেবে, এ সূরার একটি দোষ থাকে মনের ভাবনায়। ১০৪:৩ বলে, ইয়াহসাবু, সে মনে করে। বিদ্রূপ আর গোনা বাইরে থেকে দেখা যেত। মনে করাটা চলত ভেতরে, আর এ আগুনও পৌঁছায় সেই ভেতরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Going to the Heart First",
+          "bn": "আগে নিজের হৃদয়ের কাছে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. These verses describe a fire and its reach, within a portrait that the surah has drawn by conduct: mocking, slandering, hoarding, and trusting wealth to last. They name no person, no class and no community, and they license nothing against any living person or community. No one may look at a mocker or a miser and announce where he will end, or take pleasure in the thought. What lies in a heart, and what becomes of its owner, is for Allah to judge and not for a reader.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ দুই আয়াত বর্ণনা দেয় একটি আগুনের, আর তা কতদূর পৌঁছায় তার। যে ছবির ভেতরে এ বর্ণনা, সূরাটি তা এঁকেছে কাজ দিয়ে: বিদ্রূপ, বদনাম, সম্পদ জমিয়ে রাখা, আর সে সম্পদ চিরকাল থাকবে বলে ভরসা। এখানে কোনো ব্যক্তি, শ্রেণি বা সম্প্রদায়ের নাম নেই, আর জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও নেই। কোনো বিদ্রূপকারী বা কৃপণকে দেখিয়ে তার শেষ ঠিকানা ঘোষণা করা যায় না, তা ভেবে খুশি হওয়াও চলে না। কার হৃদয়ে কী আছে, তার পরিণতি কী, সে বিচার আল্লাহর, পাঠকের নয়।"
+          },
+          {
+            "en": "What a reader can do is go to the same place first. The faults that open the surah are heard on the tongue and seen in the hand, so it is easy to mend only what shows: to hold back the remark and keep the contempt, to give the coin and still lean on the rest. These verses speak of hearts, and the mending has to go that far too. Two honest questions would do for tonight. Whom do I look down on without ever saying so? And what do I secretly believe will keep me safe?",
+            "bn": "পাঠক যা পারেন তা হলো, আগে নিজেই সেই জায়গায় যাওয়া। সূরার শুরুর দোষগুলো জিহ্বায় শোনা যায়, হাতে দেখা যায়। তাই শুধু বাইরেরটুকু শুধরে নেওয়া সহজ। মন্তব্যটা গিলে ফেললাম, কিন্তু তাচ্ছিল্য রয়ে গেল। কিছু টাকা দিলাম, কিন্তু ভরসা রইল বাকি টাকার উপরেই। এ দুই আয়াত হৃদয়ের কথা বলে, শুধরে নেওয়াটাও তাই অতদূর যেতে হবে। আজ রাতের জন্য দুটি সৎ প্রশ্নই যথেষ্ট। মুখে না বলেও আমি কাকে ছোট করে দেখি? আর মনে মনে কোন জিনিসকে ভাবি আমার নিরাপত্তা?"
+          }
+        ]
+      }
+    ]
+  },
   "104:8": {
     "sections": [
       {
