@@ -311,6 +311,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "113:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between the Dark and the Envier",
+          "bn": "আঁধার আর হিংসুকের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Wa-min sharri an-naffathati fi al-'uqad: and from the evil of the blowers on knots. In Arabic the verse is five words. The surah has already asked refuge from the evil of all that Allah created, and now it is naming particular evils. The dark of 113:3 comes over everyone, and anyone can see it coming. The envier of 113:5 closes the list. Between them stands a harm that somebody chooses to do, often unseen.",
+            "bn": "ওয়া মিন শাররিন নাফফাসাতি ফিল উকাদ: আর গিঁটে ফুঁ দেয় যারা, তাদের অনিষ্ট থেকে। আরবিতে আয়াতটি পাঁচ শব্দের। আল্লাহ যা কিছু সৃষ্টি করেছেন তার সবকিছুর অনিষ্ট থেকে আশ্রয় চাওয়া আগেই হয়ে গেছে, এখন সূরাটি এক এক করে বিশেষ কিছু অনিষ্টের নাম নিচ্ছে। ১১৩:৩-এর আঁধার সবার উপর নামে, তাকে আসতে দেখা যায়। ১১৩:৫-এর হিংসুক দিয়ে তালিকা শেষ। মাঝখানে আছে এমন এক ক্ষতি, যা কেউ জেনেবুঝে করে, প্রায়ই চোখের আড়ালে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an takes naffathat from nafth, to blow, and 'uqad as the plural of 'uqda, a knot. As the reflection on 113:3 sets out, the dark and the envier each carry a limiting clause, while the blowers carry none. Ma'arif gives the reason in a few words: the harm of witchcraft is general. So the plea here is not tied to one moment. It asks for shelter from this evil whenever it is done.",
+            "bn": "মাআরিফুল কুরআন বলে, নাফফাসাত এসেছে নাফস থেকে, অর্থ ফুঁ দেওয়া। আর উকাদ হলো উকদার বহুবচন, উকদা মানে গিঁট। ১১৩:৩-এর আলোচনায় আছে, আঁধার আর হিংসুক দুইয়ের সঙ্গেই একটি করে শর্ত জোড়া, কিন্তু গিঁটে ফুঁ দেয় যারা, তাদের বেলায় কোনো শর্ত নেই। মাআরিফ কারণটা বলে অল্প কথায়: জাদুর ক্ষতি ব্যাপক। তাই এখানকার আরজি কোনো একটি মুহূর্তে বাঁধা নয়। এ কাজ যখনই হোক, তার অনিষ্ট থেকে আশ্রয় চাওয়া হচ্ছে।"
+          },
+          {
+            "en": "What is feared is neither breath nor thread. As-Sa'di says these are women magicians who use the blowing as a help for their magic, and the Muyassar adds the motive: with the aim of magic. This reflection describes the craft no further than the verse does. The verse teaches a person how to ask for shelter from it, and nothing about the thing itself is worth learning.",
+            "bn": "ভয়টা নিঃশ্বাসকে নয়, সুতাকেও নয়। সা'দী বলেন, এরা জাদুকর নারী, নিজেদের জাদুর কাজে ফুঁকে সহায় বানায়। মুয়াসসার উদ্দেশ্যটাও বলে দেয়: জাদু করার নিয়তে। কাজটির বিবরণে এ লেখা আয়াতের চেয়ে এক পা-ও এগোবে না। আয়াত শেখায় এর অনিষ্ট থেকে কীভাবে আশ্রয় চাইতে হয়। আসল জিনিসটার ভেতরে শেখার মতো কিছু নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Word Points To",
+          "bn": "শব্দটি কাদের দিকে ইশারা করে"
+        },
+        "p": [
+          {
+            "en": "The commentaries read here mostly take the word as women. At-Tabari says so in his own voice, the women magicians who blow on knots, then writes that the interpreters said the like and lists their reports. Ibn Zayd's words there are almost the same. Al-Baghawi, al-Qurtubi, as-Sa'di and the Muyassar also say women magicians. Ibn Kathir gives that meaning in one line from Mujahid, 'Ikrima, al-Hasan, Qatada and ad-Dahhak.",
+            "bn": "এখানে পড়া তাফসীরগুলো বেশির ভাগই শব্দটিকে নারী অর্থে নেয়। তাবারী নিজের কথাতেই তা বলেন: জাদুকর নারীরা, যারা গিঁটে ফুঁ দেয়। এরপর লেখেন, তাফসীরবিদেরাও এমনটাই বলেছেন, আর তাঁদের বর্ণনাগুলো একে একে আনেন। সেখানে ইবন যায়দের কথাও প্রায় একই। বাগাভী, কুরতুবী, সা'দী ও মুয়াসসারও জাদুকর নারীই বলেন। ইবন কাসীর একটি বাক্যেই এ অর্থ দেন মুজাহিদ, ইকরিমা, হাসান, কাতাদা ও দাহহাক থেকে।"
+          },
+          {
+            "en": "Around that reading stand a narrower one and a wider one. Al-Baghawi relays from Abu 'Ubayda that these are the daughters of Labid ibn al-A'sam, the man named in the report told on 113:1, and al-Qurtubi mentions the same with no more than it is said. At-Tabari has al-Hasan answering more widely, with two words, as-sawahir wa-s-sahara, the women magicians and the magicians. The second word is the one the Qur'an uses in 7:120 for the magicians of Pharaoh.",
+            "bn": "এর এক পাশে আছে আরও সরু পাঠ, অন্য পাশে আরও চওড়া পাঠ। একটি সরু পাঠ বাগাভী আনেন আবু উবাইদা থেকে: এরা লাবীদ ইবনুল আ'সামের মেয়েরা। ১১৩:১-এর আলোচনায় যে বর্ণনা আছে, লাবীদ সেখানকার সেই লোক। কুরতুবীও কথাটা আনেন, তবে শুধু 'বলা হয়' বলে। চওড়া পাঠটি তাবারীর গ্রন্থে হাসানের। তিনি জবাব দেন দুই শব্দে, আস-সাওয়াহির ওয়াস-সাহারা: জাদুকর নারীরা এবং জাদুকরেরা। দ্বিতীয় শব্দটিই কুরআন ৭:১২০ আয়াতে ফেরাউনের জাদুকরদের জন্য এনেছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an raises one more possibility. The noun behind the adjective may be nufus, souls, so that the verse speaks of evil souls who blow on knots, men and women alike. It does not rest there, though: it thinks womenfolk the more probable noun. No other commentary read here mentions souls. At-Tabari's own wording stays with women magicians, though he lists al-Hasan's wider answer among those who said the like. All of these are reported here, and none is chosen.",
+            "bn": "মাআরিফুল কুরআন আরেকটি সম্ভাবনার কথা তোলে। বিশেষণটির পেছনে উহ্য শব্দ হতে পারে নুফুস, অর্থাৎ আত্মা। তখন আয়াতের কথা দাঁড়ায় সেই মন্দ আত্মাদের নিয়ে, যারা গিঁটে ফুঁ দেয়, নারী হোক বা পুরুষ। তবে সে এখানেই থামে না, তার কাছে 'নারীরা' শব্দটি উহ্য থাকার সম্ভাবনাই বেশি। এখানে পড়া অন্য কোনো তাফসীর আত্মার কথা তোলেনি। তাবারীর নিজের ভাষ্য জাদুকর নারীতেই থাকে, যদিও হাসানের চওড়া জবাবটিও তিনি একই তালিকায় রাখেন। এ লেখা সব মতই জানাল, কোনোটি বেছে নিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Act, Not Womankind",
+          "bn": "দায় কাজের, নারী জাতির নয়"
+        },
+        "p": [
+          {
+            "en": "Even on the reading most of them give, what the verse names is a deed. It speaks of those who blow on knots for magic, and a woman who does no such thing is not in it. Nor does the Qur'an tie magic to women elsewhere. The magicians who faced Musa (AS) came at Pharaoh's call, and an early report given on 7:116 counts them as men. The reflection on 113:5 shows at-Tabari counting bewitchment among the acts of any envier at all. And the refuge of 113:2 has already covered the evil of everything created.",
+            "bn": "বেশির ভাগ তাফসীরকারের পাঠ ধরলেও আয়াত নাম নিচ্ছে একটি কাজের। কথাটা তাদের নিয়ে, যারা জাদুর জন্য গিঁটে ফুঁ দেয়। যে নারী এমন কিছু করেন না, তিনি এ কথার মধ্যে নেই। কুরআনের অন্য জায়গাতেও জাদু নারীদের সঙ্গে বাঁধা নয়। মূসা (আঃ)-এর মুখোমুখি জাদুকরেরা এসেছিল ফেরাউনের ডাকে, আর ৭:১১৬ আয়াতের আলোচনায় আনা এক পুরোনো বর্ণনায় তাদের পুরুষ বলেই গোনা হয়েছে। ১১৩:৫-এর আলোচনায় আছে, তাবারী জাদু করাকে যেকোনো হিংসুকের কাজের মধ্যেই ধরেন। আর ১১৩:২-এর আশ্রয় তো আগেই সৃষ্টির সবকিছুর অনিষ্টকে ঘিরে নিয়েছে।"
+          },
+          {
+            "en": "So, plainly: the verse describes what it describes, and it licenses nothing against any living person or community. It makes no woman a suspect: not a mother-in-law, not a daughter-in-law, not the widow at the end of the lane. Talk of magic can shame a person, break a family and put someone in danger, and nothing in these five words helps whoever starts such talk. A verse that sends me running to Allah cannot be used to send a crowd to someone's door.",
+            "bn": "তাই কথাটা সোজাসুজি বলা দরকার। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। জীবিত কোনো মানুষ বা কোনো জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কোনো নারীকে সে সন্দেহের পাত্র বানায় না: শাশুড়িকে নয়, ছেলের বউকে নয়, গলির শেষ মাথার বিধবাকেও নয়। জাদুর গুজব একজন মানুষকে অপমানিত করতে পারে, সংসার ভাঙতে পারে, কাউকে বিপদে ফেলতে পারে। এ গুজব যে ছড়ায়, এই পাঁচ শব্দে তার পক্ষে কিছুই নেই। যে আয়াত আমাকে আল্লাহর দিকে ছুটতে বলে, তাকে দিয়ে কারও দরজায় ভিড় পাঠানো চলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Magic Enters the Words",
+          "bn": "কথার ভেতরে যখন জাদু মেশে"
+        },
+        "p": [
+          {
+            "en": "Several of the early reports in at-Tabari look past the person to the words being used. Ibn 'Abbas (RA) explained the verse as ma khalata as-sihra min ar-ruqa, the charms that magic has mixed into. Qatada recited it and said: beware of whatever magic has mixed into among these charms. Al-Hasan, whenever he passed the verse, would say much the same: beware of what magic has mixed into. So the verse is heard as a warning as well as a plea.",
+            "bn": "তাবারীর আনা কয়েকটি পুরোনো বর্ণনা মানুষটিকে ছাড়িয়ে তাকায় মুখের কথাগুলোর দিকে। ইবন আব্বাস (রাঃ) আয়াতের ব্যাখ্যায় বলেন, মা খালাতাস সিহরা মিনার রুকা: যেসব ঝাড়ফুঁকের মধ্যে জাদু মিশেছে। কাতাদা আয়াতটি তিলাওয়াত করে বলেছিলেন, এসব ঝাড়ফুঁকের মধ্যে যাতে জাদু মিশেছে, তা থেকে সাবধান। হাসানও আয়াতটি পার হওয়ার সময় প্রায় একই কথা বলতেন: যাতে জাদু মিশেছে, তা থেকে সাবধান। তাই আয়াতটি যেমন আরজি, তেমনি সতর্কবার্তাও।"
+          },
+          {
+            "en": "That warning is worth hearing when fear sends a person out to look for help. Someone frightened may be handed words he does not understand, and mixed is the telling word in all three reports: what is wrong can come wrapped in something that sounds pious. Heard this way, the verse guards whoever seeks help as well as whoever has been harmed. Fear can lead a person into the very thing he is fleeing.",
+            "bn": "ভয় যখন মানুষকে সাহায্যের খোঁজে বের করে, তখন এ সতর্কবার্তা শোনার মতো। ভীত মানুষের হাতে এমন কথা ধরিয়ে দেওয়া হতে পারে, যা সে বোঝে না। তিনটি বর্ণনাতেই আসল শব্দটি হলো 'মিশেছে'। ভুল জিনিসও ধার্মিক শোনায় এমন কিছুতে মোড়া থাকতে পারে। এভাবে শুনলে আয়াতটি যার ক্ষতি হয়েছে তাকে যেমন আগলে রাখে, যে সাহায্য খুঁজছে তাকেও তেমনি। মানুষ যা থেকে পালাচ্ছে, ভয় তাকে ঠিক সেখানেই নিয়ে ফেলতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Kinds of Breath",
+          "bn": "দুই রকমের ফুঁ"
+        },
+        "p": [
+          {
+            "en": "What, then, of someone who recites the Qur'an over the sick and blows lightly? Al-Qurtubi opens this question under the verse and says people differed. 'Ikrima held that the reciter should not blow, nor wipe, nor tie a knot, and Ibrahim said they used to dislike blowing in ruqya. Ad-Dahhak, in pain, let a visitor seek refuge for him but asked him not to blow, and the visitor recited the two surahs of refuge over him.",
+            "bn": "তাহলে যে মানুষ অসুস্থের উপর কুরআন পড়ে হালকা ফুঁ দেয়, তার কী হবে? কুরতুবী এ আয়াতের নিচেই প্রশ্নটি তোলেন আর জানান, এতে মতভেদ আছে। ইকরিমার মতে, যে পড়বে সে ফুঁ দেবে না, হাত বোলাবে না, গিঁটও দেবে না। ইবরাহীম বলেন, রুকইয়ায় ফুঁ দেওয়া তাঁরা অপছন্দ করতেন। দাহহাক একবার ব্যথায় কাতর। যিনি দেখতে এসেছিলেন, তাঁকে তিনি আশ্রয়ের দোয়া পড়তে দেন, তবে ফুঁ দিতে মানা করেন। তিনি তখন আশ্রয়ের দুটি সূরা পড়ে দেন।"
+          },
+          {
+            "en": "Others allowed it. 'Ata' first said to recite without it, then said: blow if you wish. Ibn Sirin knew of no harm in it. When people differ, the text goes on, the Sunnah judges between them, and 'A'isha (RA) reported that the Prophet ﷺ used to blow in ruqya. Al-Qurtubi then answers 'Ikrima: that blowing on knots is blamed does not make blowing without knots blamed. The first is meant as harmful magic, the second is for the body's good, and what benefits is not measured by what harms.",
+            "bn": "অন্যেরা এর অনুমতি দেন। আতা প্রথমে ফুঁ ছাড়াই পড়তে বলেন, পরে বলেন, চাইলে ফুঁ দাও। ইবন সীরীন এতে কোনো দোষ দেখেননি। এরপর কুরতুবীর পাঠে আসে: মানুষ যখন মতভেদ করে, তখন ফয়সালা করবে সুন্নাহ। আর আয়েশা (রাঃ) বর্ণনা করেছেন, নবী ﷺ রুকইয়ায় ফুঁ দিতেন। কুরতুবী তারপর ইকরিমার কথার জবাব দেন। গিঁটে ফুঁ দেওয়া নিন্দনীয় বলেই গিঁট ছাড়া ফুঁ নিন্দনীয় হয়ে যায় না। প্রথমটির উদ্দেশ্য ক্ষতিকর জাদু, দ্বিতীয়টির উদ্দেশ্য শরীরের ভালো। যা উপকার করে, তাকে যা ক্ষতি করে তার মাপে মাপা চলে না।"
+          },
+          {
+            "en": "Such a report is in Sahih al-Bukhari 5016. In the published English: \"Narrated `Aisha: Whenever Allah's Messenger (ﷺ) became sick, he would recite Mu'awwidhat (Surat Al-Falaq and Surat An- Nas) and then blow his breath over his body. When he became seriously ill, I used to recite (these two Suras) and rub his hands over his body hoping for its blessings.\" So the surah that names an evil breath was itself recited with a gentle breath.",
+            "bn": "এমন একটি বর্ণনা আছে সহীহ বুখারী ৫০১৬-তে। প্রকাশিত ইংরেজির অনুবাদ: \"আয়েশা (রাঃ) বর্ণনা করেন, আল্লাহর রাসূল ﷺ যখনই অসুস্থ হতেন, মুআওয়িযাত (সূরা ফালাক ও সূরা নাস) পড়তেন, তারপর নিজের শরীরে ফুঁ দিতেন। যখন তাঁর অসুস্থতা গুরুতর হলো, আমি (এ দুটি সূরা) পড়তাম আর তাঁর হাত দুটি তাঁর শরীরে বুলিয়ে দিতাম, এর বরকতের আশায়।\" যে সূরা এক মন্দ ফুঁয়ের নাম নেয়, সেই সূরাই তাহলে পড়া হতো কোমল এক ফুঁয়ের সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How He Answered the Harm",
+          "bn": "তিনি যেভাবে সে ক্ষতির জবাব দিলেন"
+        },
+        "p": [
+          {
+            "en": "The report that magic was worked against the Prophet ﷺ is told on 113:1. Here is only its gist, as 'A'isha (RA) narrates it in Sahih al-Bukhari 5763 and Sahih Muslim 2189. He called on Allah, and went on calling. Allah let him know what had been done and by whom, and cured him. When she asked why he had not done more about it, he answered that Allah had cured him and that he disliked stirring up evil among people.",
+            "bn": "নবী ﷺ-এর বিরুদ্ধে জাদু করা হয়েছিল, এ বর্ণনাটি আছে ১১৩:১-এর আলোচনায়। এখানে শুধু সারকথা, সহীহ বুখারী ৫৭৬৩ ও সহীহ মুসলিম ২১৮৯-এ আয়েশা (রাঃ) যেমন বর্ণনা করেছেন। তিনি আল্লাহকে ডাকলেন, ডেকেই চললেন। কী করা হয়েছে আর কে করেছে, আল্লাহ তাঁকে তা জানিয়ে দিলেন এবং আরোগ্য দিলেন। আয়েশা (রাঃ) জানতে চাইলেন, এ নিয়ে তিনি আরও কিছু করলেন না কেন। জবাবে তিনি বললেন, আল্লাহ তাঁকে আরোগ্য দিয়েছেন, আর মানুষের মধ্যে অনিষ্ট উসকে দেওয়া তিনি অপছন্দ করেন।"
+          },
+          {
+            "en": "Neither of those two hadiths mentions this surah; how the commentators connect them is also told on 113:1. What stays with a reader is his conduct ﷺ. He turned to Allah, credited the cure to Allah, and let the matter end. Ibn Kathir writes that he did not reproach the man for it on any day; Allah was enough, and He healed and gave well-being. Someone truly wronged, who knew by whom, chose that his healing should not become a quarrel among people. Whoever only suspects has far less reason to start a quarrel.",
+            "bn": "ওই দুই হাদীসের কোনোটিতেই এ সূরার উল্লেখ নেই। তাফসীরকারেরা কীভাবে সম্পর্ক জোড়েন, তা-ও আছে ১১৩:১-এর আলোচনায়। পাঠকের মনে যা থেকে যায়, তা তাঁর আচরণ ﷺ। তিনি আল্লাহর দিকে ফিরেছেন, আরোগ্যকে আল্লাহর দান বলেছেন, তারপর ব্যাপারটা সেখানেই শেষ হতে দিয়েছেন। ইবন কাসীর লেখেন, তিনি কোনোদিনই লোকটিকে এ নিয়ে তিরস্কার করেননি। আল্লাহই যথেষ্ট হয়েছেন, তিনিই আরোগ্য ও সুস্থতা দিয়েছেন। যাঁর উপর সত্যিই অন্যায় হয়েছিল, আর কে করেছে তা যিনি জানতেন, তিনি চাননি তাঁর সেরে ওঠা মানুষের মধ্যে ঝগড়া হয়ে উঠুক। যে শুধু সন্দেহ করছে, তার ঝগড়া শুরু করার কারণ তো আরও অনেক কম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sickness Needs a Doctor Too",
+          "bn": "অসুখে ডাক্তারও লাগে"
+        },
+        "p": [
+          {
+            "en": "A long fever, a marriage in trouble, a sadness that does not lift: none of these is proof of magic, and this verse accuses nobody of it. It gives no sign for telling who has been harmed or who has done the harming. It recommends no healer, no amulet and no paid cure, and neither does this reflection. It sends the reader to the Lord of the daybreak, and that door asks for no fee and no go-between.",
+            "bn": "অনেক দিনের জ্বর, টানাপোড়েনের সংসার, কাটতে না চাওয়া মনখারাপ: এর কোনোটিই জাদুর প্রমাণ নয়, আর এ আয়াত কাউকে জাদুর দায়ে অভিযুক্ত করে না। কার ক্ষতি হয়েছে বা কে ক্ষতি করেছে, তা চেনার কোনো আলামতও সে দেয় না। কোনো ওঝা-কবিরাজ, কোনো তাবিজ, পয়সা দিয়ে কেনা কোনো প্রতিকারের পরামর্শ সে দেয় না, এ লেখাও দেয় না। পাঠককে সে পাঠায় ভোরের রবের কাছে। সে দরজায় টাকা লাগে না, মাঝখানে কাউকে ধরতেও হয় না।"
+          },
+          {
+            "en": "Prayer does not replace treatment. A general hadith, not attached to this verse, is in Jami' at-Tirmidhi 2038, narrated by Usama ibn Sharik (RA), and at-Tirmidhi grades it hasan sahih. In gist, some Bedouins asked whether they should seek treatment. The Prophet ﷺ said yes and told them to use remedies, since Allah has made a cure for every disease except one, old age. The reflection on 10:107 gives another hadith on this, from al-Bukhari, and says more about help that comes through human hands.",
+            "bn": "দোয়া চিকিৎসার জায়গা নেয় না। এ আয়াতের সঙ্গে জোড়া নয়, এমন একটি সাধারণ হাদীস আছে জামি তিরমিযী ২০৩৮-এ। বর্ণনা করেছেন উসামা ইবন শারীক (রাঃ), আর তিরমিযী একে হাসান সহীহ বলেছেন। সারকথা, কয়েকজন বেদুইন জানতে চাইলেন, তাঁরা চিকিৎসা নেবেন কি না। নবী ﷺ হ্যাঁ বললেন, চিকিৎসা নিতে বললেন, কারণ আল্লাহ একটি ছাড়া সব রোগেরই নিরাময় দিয়েছেন। সেই একটি হলো বার্ধক্য। এ বিষয়ে বুখারীর আরেকটি হাদীস আছে ১০:১০৭ আয়াতের আলোচনায়। মানুষের হাত ধরে যে সাহায্য আসে, তার কথাও সেখানে আরও আছে।"
+          },
+          {
+            "en": "So the two go together. Pain in the body is taken to a doctor, and so is distress in the mind, without embarrassment. The same person may recite these surahs at the bedside, asking Him who made the cure to let it work. What faith closes here is a third path, which begins with a frightened guess and ends with a neighbour's name.",
+            "bn": "তাই দুটি চলে পাশাপাশি। শরীরের ব্যথা নিয়ে ডাক্তারের কাছে যেতে হয়, মনের কষ্ট নিয়েও, কোনো সংকোচ না করে। সেই মানুষটিই বিছানার পাশে এই সূরাগুলো পড়তে পারে, আর নিরাময় যিনি সৃষ্টি করেছেন তাঁর কাছে চাইতে পারে, চিকিৎসায় যেন কাজ হয়। ঈমান এখানে যে পথটা বন্ধ করে, সেটা তৃতীয় পথ। তার শুরু ভয় থেকে করা এক অনুমানে, আর শেষ কোনো প্রতিবেশীর নামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fear Changes Hands",
+          "bn": "ভয়ের হাতবদল"
+        },
+        "p": [
+          {
+            "en": "Two verses keep this fear in its proper size. In 2:102 the Qur'an says of those who learned such things that they harm no one by it except by permission of Allah. In 20:69 it says that the magician does not succeed, wherever he comes. So the harm is real enough to ask refuge from, and never outside Allah's will. The surah does not tell me to hunt for the thing. It tells me whose shelter to enter.",
+            "bn": "এ ভয়কে তার ঠিক মাপে রাখে দুটি আয়াত। ২:১০২ আয়াতে কুরআন এসব যারা শিখেছিল তাদের সম্পর্কে বলে, আল্লাহর অনুমতি ছাড়া তারা এ দিয়ে কারও ক্ষতি করতে পারে না। ২০:৬৯ আয়াতে বলে, জাদুকর যেখানেই আসুক, সফল হয় না। তাহলে ক্ষতিটা এতটুকু সত্যি যে তা থেকে আশ্রয় চাইতে হয়, কিন্তু কখনোই আল্লাহর ইচ্ছার বাইরে নয়। সূরাটি আমাকে জিনিসটা খুঁজে বেড়াতে বলে না। বলে দেয় কার আশ্রয়ে ঢুকতে হবে।"
+          },
+          {
+            "en": "Among the reports Ibn Kathir gathers on the two surahs is one that an-Nasa'i records as hadith 5432, giving no grading. In gist, the Prophet ﷺ offered to tell Ibn 'Abis al-Juhani the best thing by which people seek refuge with Allah, and then named these two surahs. It speaks of both surahs whole, not of this line alone.",
+            "bn": "সূরা দুটি নিয়ে ইবন কাসীর যেসব বর্ণনা একত্র করেন, তার একটি নাসাঈর ৫৪৩২ নম্বর হাদীস। নাসাঈ সেখানে কোনো মান উল্লেখ করেননি। সারকথা, মানুষ যা দিয়ে আল্লাহর কাছে আশ্রয় চায় তার মধ্যে সবচেয়ে ভালোটি কী, নবী ﷺ ইবন আবিস আল-জুহানী (রাঃ)-কে তা জানাতে চাইলেন, তারপর এ দুটি সূরার নাম নিলেন। কথাটি গোটা দুই সূরা নিয়ে, শুধু এই আয়াত নিয়ে নয়।"
+          },
+          {
+            "en": "How the Prophet ﷺ recited them at night is told on 113:1, and 114:1 says why Allah is called the Lord of mankind. What this verse adds is a way to put one particular fear down. Name it to Him, leave it with Him, and look at the faces around you again without suspicion. He is the Lord of the daybreak, and no knot tied in the dark is hidden from Him.",
+            "bn": "রাতে নবী ﷺ এগুলো কীভাবে পড়তেন, তা আছে ১১৩:১-এর আলোচনায়। আর আল্লাহকে কেন মানুষের রব বলা হলো, তা আছে ১১৪:১-এর আলোচনায়। এ আয়াত যোগ করে একটি বিশেষ ভয় নামিয়ে রাখার পথ। তাঁর কাছেই তার নাম বলুন, তাঁর কাছেই রেখে দিন, আর চারপাশের মুখগুলোর দিকে আবার তাকান সন্দেহ ছাড়া। তিনি ভোরের রব। আঁধারে বাঁধা কোনো গিঁটই তাঁর কাছে লুকানো নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "113:5": {
     "sections": [
       {

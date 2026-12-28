@@ -71783,6 +71783,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Say only what you know, call a guess a guess, and look after your hearing, your sight and your heart as gifts you will be asked about.",
     "lessonBn": "যা জানেন শুধু তা-ই বলুন, অনুমানকে অনুমান বলুন, আর কান, চোখ ও অন্তরের যত্ন নিন এমন নেয়ামত হিসেবে, যা নিয়ে আপনাকে জিজ্ঞাসা করা হবে।"
+  },
+  "113:4": {
+    "reflectionEn": "Some harm comes with a face. This verse is about the kind that does not: something done out of sight by someone who means it to hurt. The surah does not tell me who did it, how it works, or how to find out. It gives me words to say. I seek refuge in the Lord of the daybreak, and the fear changes hands. The verse names an act. It does not name a neighbour, a relative, or women as such. So when sickness or loss enters my house, do I start looking for someone to blame? Or do I see a doctor, do what is in my power, and leave the rest with the One without whose permission nothing can harm me?",
+    "reflectionBn": "কিছু ক্ষতির চেহারা চেনা যায়। এ আয়াত সেই ক্ষতির কথা বলে, যার চেহারা নেই: চোখের আড়ালে এমন কারও করা কাজ, যে সত্যিই ক্ষতি চায়। কে করেছে, কীভাবে তা কাজ করে, কী করে তাকে খুঁজে বের করা যায়, সূরাটি আমাকে এর কিছুই বলে না। শুধু মুখে বলার মতো কথা দেয়। আমি ভোরের রবের কাছে আশ্রয় চাই, আর ভয়টা আমার হাত থেকে তাঁর হাতে চলে যায়। আয়াত একটি কাজের নাম নেয়। কোনো প্রতিবেশীর নাম নেয় না, কোনো আত্মীয়ের নয়, নারী জাতিরও নয়। তাহলে ঘরে অসুখ বা লোকসান ঢুকলে আমি কি দোষ দেওয়ার মানুষ খুঁজতে বসি? নাকি ডাক্তার দেখাই, সাধ্যে যা আছে করি, আর বাকিটা রেখে দিই তাঁর কাছে, যাঁর অনুমতি ছাড়া কিছুই আমার ক্ষতি করতে পারে না?",
+    "pointsEn": [
+      "Which fear have I been carrying about something I cannot see, and have I ever handed it to Allah in words?",
+      "Have I ever suspected a relative or neighbour of causing my trouble without any proof, and do I owe that person something now?",
+      "When illness comes, do I go to a doctor and pray as well, or do I let fear choose for me?",
+      "Do I share stories that make people see hidden enemies everywhere, or words that send them back to their Lord?",
+      "After I have asked for refuge, do I leave the matter with Allah, or pick the worry up again an hour later?"
+    ],
+    "pointsBn": [
+      "চোখে দেখা যায় না, এমন কোন ভয় আমি বয়ে বেড়াচ্ছি? সেটা কি কখনো মুখের কথায় আল্লাহর হাতে তুলে দিয়েছি?",
+      "কোনো প্রমাণ ছাড়াই কি কখনো আত্মীয় বা প্রতিবেশীকে নিজের বিপদের জন্য সন্দেহ করেছি? সেই মানুষটির কাছে কি এখন আমার কোনো দায় আছে?",
+      "অসুখ হলে আমি কি ডাক্তারের কাছে যাই আর দোয়াও করি, নাকি সিদ্ধান্তটা ভয়ের হাতে ছেড়ে দিই?",
+      "আমি কি এমন গল্প ছড়াই যা শুনে মানুষ চারপাশে লুকানো শত্রু দেখে, নাকি এমন কথা বলি যা তাকে রবের দিকে ফেরায়?",
+      "আশ্রয় চাওয়ার পর আমি কি ব্যাপারটা আল্লাহর কাছে রেখে আসি, নাকি এক ঘণ্টা পরেই দুশ্চিন্তাটা আবার কাঁধে তুলে নিই?"
+    ],
+    "lessonEn": "Hand the harm you cannot see to the Lord of the daybreak in words, accuse no one of it, and take illness to a doctor as well as to prayer.",
+    "lessonBn": "যে ক্ষতি চোখে দেখেন না, মুখের কথায় তা ভোরের রবের হাতে তুলে দিন। এ নিয়ে কাউকে দোষ দেবেন না, আর অসুখ হলে দোয়ার সঙ্গে ডাক্তারও দেখান।"
   }
 };
 
