@@ -69803,6 +69803,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask of every recitation where it leads; when you see that it guides to what is right, believe it, act on it, and set no one beside your Lord.",
     "lessonBn": "প্রতিটি তিলাওয়াতের কাছে জানতে চান, তা কোথায় নিয়ে যায়। সঠিক পথ দেখাচ্ছে বুঝলে তাতে ঈমান আনুন, সে অনুযায়ী আমল করুন, আর আপনার রবের পাশে কাউকে বসাবেন না।"
+  },
+  "52:41": {
+    "reflectionEn": "Is the Unseen with them, so that they write it down? People had decided that the Messenger ﷺ was wrong about the life to come, and some were counting on his death to settle the matter. The verse does not argue with their conclusions. It asks where they read them. No one in the heavens or the earth knows the Unseen except Allah, and the man He had told of it was the very man they refused to hear. I write such lines too: how a person will end, what tomorrow holds, whether Allah could still want me. What page am I copying from? And what would change if I left that line blank and trusted the One who knows?",
+    "reflectionBn": "গায়েব কি তাদের কাছে আছে, যে তারা লিখে ফেলছে? কিছু মানুষ ঠিক করে নিয়েছিল, পরকাল নিয়ে রাসূল ﷺ যা বলছেন তা ভুল। কেউ কেউ আবার তাঁর মৃত্যুর আশায় দিন গুনছিল, ভাবছিল তাতেই সব চুকে যাবে। আয়াত তাদের সিদ্ধান্ত নিয়ে তর্কে নামে না। শুধু জানতে চায়, এসব তারা পড়ল কোথায়। আসমান-যমীনে আল্লাহ ছাড়া কেউ গায়েব জানে না। আর যাঁকে তিনি এর খবর জানিয়েছেন, ঠিক তাঁর কথাই তারা শুনতে চায়নি। এমন লাইন আমিও লিখি: অমুকের শেষটা কেমন হবে, কাল কী ঘটবে, আল্লাহ আমাকে আর চাইবেন কি না। কোন পাতা দেখে টুকছি আমি? লাইনটা ফাঁকা রেখে যিনি জানেন তাঁর উপর ভরসা করলে কী বদলে যেত?",
+    "pointsEn": [
+      "What have I said this week about the future, or about someone's end, as if I had read it somewhere?",
+      "When I doubt something Allah has told us about the next life, what do I actually know that stands against it?",
+      "Whose failure or departure am I quietly counting on, and who told me it would come?",
+      "Have I written myself off before Allah, and on whose authority did I do it?",
+      "Which worry could I hand back to Allah today, simply because its ending is not mine to know?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে ভবিষ্যৎ বা কারও পরিণতি নিয়ে কোন কথাটা আমি এমনভাবে বলেছি, যেন কোথাও লেখা দেখে এসেছি?",
+      "পরকাল নিয়ে আল্লাহর জানানো কোনো কথায় যখন সন্দেহ জাগে, তার বিপরীতে আমি আসলে কী জানি?",
+      "মনে মনে কার ব্যর্থতা বা বিদায়ের আশায় আছি? সেটা যে আসবেই, আমাকে কে বলল?",
+      "আল্লাহর কাছে আমার আর জায়গা নেই, এমন রায় কি নিজেই নিজের নামে লিখে রেখেছি? কার অনুমতিতে?",
+      "কোন দুশ্চিন্তাটা আজ আল্লাহর হাতে ফিরিয়ে দিতে পারি, শুধু এ কারণে যে এর শেষ জানা আমার কাজ নয়?"
+    ],
+    "lessonEn": "Do not speak of what is hidden as though you had read it; hold to what Allah has told us through His Messenger ﷺ, and leave the rest to Him.",
+    "lessonBn": "গায়েবের কথা এমনভাবে বলবেন না, যেন লেখা দেখে এসেছেন। আল্লাহ তাঁর রাসূল ﷺ-এর মাধ্যমে যা জানিয়েছেন তা আঁকড়ে থাকুন, বাকিটা তাঁর উপর ছেড়ে দিন।"
   }
 };
 

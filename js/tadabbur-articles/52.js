@@ -3715,6 +3715,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "52:41": {
+    "sections": [
+      {
+        "h": {
+          "en": "Neither Treasuries nor the Unseen",
+          "bn": "ভান্ডারও নয়, গায়েবও নয়"
+        },
+        "p": [
+          {
+            "en": "Am 'indahumu l-ghaybu fa-hum yaktubun: or is the Unseen with them, so that they write? Five Arabic words make the whole verse, the thirteenth question in the run that the reflection on 52:39 counts as fifteen. The question before it asked about a payment the Messenger ﷺ never sought (52:40). Now money is left behind and the subject is knowledge. The people who dismissed his news of the next life spoke as if they knew better. The verse asks what they were reading from.",
+            "bn": "আম ইনদাহুমুল গাইবু ফাহুম ইয়াকতুবুন: নাকি গায়েব তাদের কাছে আছে, তাই তারা লিখছে? পাঁচটি আরবি শব্দেই পুরো আয়াত। ৫২:৩৯ আয়াতের লেখায় যে পনেরোটি প্রশ্ন গোনা হয়েছে, এটি তার তেরো নম্বর। আগের প্রশ্নটা ছিল এমন এক পারিশ্রমিক নিয়ে, যা রাসূল ﷺ কখনো চাননি (৫২:৪০)। এবার টাকাপয়সার কথা শেষ, প্রশ্ন জ্ঞান নিয়ে। পরকালের যে খবর তিনি আনলেন, যারা তা উড়িয়ে দিল, তাদের কথার ভঙ্গিতে মনে হতো তারাই বেশি জানে। আয়াত জানতে চায়, তারা পড়ছে কোথা থেকে।"
+          },
+          {
+            "en": "The word 'indahum, with them, was heard a few lines earlier. In 52:37 it was am 'indahum khaza'inu rabbika, are the treasuries of your Lord with them? Now it is the Unseen. Both stand together in 6:50, where the Prophet ﷺ himself is told to say that he claims neither the treasuries of Allah nor knowledge of the unseen, and follows only what is revealed to him. Setting the verses side by side is our own step. What he was told to disclaim, his deniers are asked whether they hold.",
+            "bn": "ইনদাহুম, মানে তাদের কাছে। শব্দটা কয়েক আয়াত আগেই একবার কানে এসেছে। ৫২:৩৭ আয়াতে প্রশ্ন ছিল, আম ইনদাহুম খাযাইনু রাব্বিকা, তোমার রবের ভান্ডারগুলো কি তাদের কাছে? এবার সেই জায়গায় এল গায়েব। ৬:৫০ আয়াতেও এ দুটো জিনিস পাশাপাশি আছে। সেখানে স্বয়ং নবী ﷺ-কে বলতে বলা হয়েছে, আল্লাহর ভান্ডার তাঁর কাছে আছে এমন দাবি তিনি করেন না, গায়েব জানেন এমন দাবিও না, তিনি চলেন শুধু তাঁর কাছে আসা ওহী মেনে। আয়াতগুলো পাশাপাশি রাখার কাজটা আমাদের। যে দাবি তাঁকে করতে মানা করা হলো, তাঁর অস্বীকারকারীদের জিজ্ঞেস করা হচ্ছে সে জিনিস তাদের হাতে আছে কি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hidden From Whom?",
+          "bn": "কার কাছে গোপন?"
+        },
+        "p": [
+          {
+            "en": "The commentators fill in the word al-ghayb in different ways. The broadest reading treats it as hidden knowledge in general. At-Tabari paraphrases: do they have knowledge of the unseen, so that they write it down for people, inform them of whatever they wish and tell them whatever they want? The Muyassar says nearly the same: they write it for people and tell them of it. Al-Qurtubi opens with this reading too, in half a line: they write for people what they wanted of the knowledge of hidden things.",
+            "bn": "আল-গাইব বলতে এখানে কী বোঝানো হচ্ছে, তাফসীরকারেরা তা নানাভাবে বলেছেন। সবচেয়ে চওড়া ব্যাখ্যায় এটা সাধারণভাবে গায়েবের জ্ঞান। তাবারী আয়াতটা খুলে বলেন এভাবে: তাদের কাছে কি গায়েবের জ্ঞান আছে, আর তারা মানুষের জন্য তা লিখে দিচ্ছে, যা খুশি জানাচ্ছে, যা ইচ্ছা খবর দিচ্ছে? মুয়াসসারের কথাও প্রায় একই: তারা মানুষের জন্য তা লেখে আর তাদের জানায়। কুরতুবীও শুরু করেন এ ব্যাখ্যা দিয়ে, আধা লাইনে: গায়েবের জ্ঞান থেকে যা তারা চেয়েছে, মানুষের জন্য তা-ই লেখে।"
+          },
+          {
+            "en": "The second reading is narrower. Al-Baghawi puts it first, and al-Qurtubi records it with the words it is said. Here the Unseen is what is absent from them, or, in al-Qurtubi's wording, from people: do they know it, so that they have found what the Messenger ﷺ tells them of the Resurrection to be false? Al-Qurtubi's version adds the Garden and the Fire. On this view the question is aimed at a denial. To declare that something hidden is not there, a person would first need to have seen into the hidden.",
+            "bn": "দ্বিতীয় ব্যাখ্যাটা আরও নির্দিষ্ট। বাগাভী এটাকেই আগে রাখেন, আর কুরতুবী আনেন 'বলা হয়েছে' বলে। এখানে গায়েব মানে যা তাদের চোখের আড়ালে, কুরতুবীর ভাষায় যা মানুষের আড়ালে। তারা কি তা জেনে ফেলেছে, আর জেনে বুঝেছে যে কিয়ামত নিয়ে রাসূল ﷺ-এর দেওয়া খবর মিথ্যা? কুরতুবীর বর্ণনায় জান্নাত আর জাহান্নামের কথাও আছে। এভাবে পড়লে প্রশ্নের নিশানা তাদের অস্বীকার। আড়ালের কোনো কিছু নেই, এ কথা জোর দিয়ে বলতে হলে আগে তো আড়ালের ওপারটা দেখে আসতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Date Nobody Had",
+          "bn": "যে তারিখ কারও জানা ছিল না"
+        },
+        "p": [
+          {
+            "en": "Qatada hears the verse as a reply. In 52:30 the deniers had said of the Prophet ﷺ: a poet, for whom we await rayb al-manun, the blow of fate. Al-Baghawi reports Qatada's words: this is an answer to that saying of theirs; do they have knowledge of the Unseen, so that they know Muhammad ﷺ will die before them? In al-Qurtubi's wording the question is when he will die, or what his affair will come to.",
+            "bn": "কাতাদা আয়াতটিকে শোনেন একটা জবাব হিসেবে। ৫২:৩০ আয়াতে অস্বীকারকারীরা নবী ﷺ সম্পর্কে বলেছিল, তিনি কবি, আমরা তাঁর জন্য রাইবাল মানূন, অর্থাৎ কালের আঘাতের অপেক্ষায় আছি। বাগাভী কাতাদার কথা আনেন: এ আয়াত তাদের সেই কথার উত্তর। তাদের কাছে কি গায়েবের জ্ঞান আছে, যাতে তারা জেনে গেছে যে মুহাম্মাদ ﷺ তাদের আগে মারা যাবেন? কুরতুবীর বর্ণনায় প্রশ্নটা হলো, তিনি কবে মারা যাবেন, কিংবা তাঁর ব্যাপারটা শেষে কোথায় গিয়ে দাঁড়াবে।"
+          },
+          {
+            "en": "Either way, the wait they had announced rested on something they had no means of knowing. The surah has already given one reply, in 52:31, where he is told to say that he too is waiting, and the reflection on that verse follows it. On Qatada's reading, 52:41 adds another. It makes no claim about how long he will live. It asks the people counting on his end how they learned what they were counting on.",
+            "bn": "যেভাবেই পড়ি, যে অপেক্ষার কথা তারা ঘোষণা করেছিল, তার ভিত্তি এমন কিছু, যা জানার কোনো উপায় তাদের ছিল না। সূরায় এর একটা জবাব আগেই এসেছে, ৫২:৩১ আয়াতে। সেখানে তাঁকে বলতে বলা হয়েছে, আমিও অপেক্ষায় আছি। সে আয়াতের লেখায় এ নিয়ে কথা হয়েছে। কাতাদার ব্যাখ্যা ধরলে ৫২:৪১ আরেকটা জবাব যোগ করে। তিনি কত দিন বাঁচবেন, আয়াত তা বলে না। যারা তাঁর শেষের আশায় দিন গুনছে, তাদের শুধু জিজ্ঞেস করে, যার ভরসায় গুনছ, তা জানলে কী করে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Copying From the Tablet",
+          "bn": "লাওহে মাহফূয দেখে লেখা"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Abbas names the hidden thing. Both al-Qurtubi and al-Baghawi carry his reading: do they have al-Lawh al-Mahfuz, the Preserved Tablet, so that they write down what is in it and inform people of it? Neither gives a chain for it in the passage read here. The Unseen is now a written record, and the verb yaktubun fits it closely, since one writing would be copied out from another. A reading of his on 19:78 also names the Tablet, about a single man's boast, and the reflection on that verse relates it.",
+            "bn": "গায়েব জিনিসটা কী, ইবন আব্বাস তার নামই বলে দেন। কুরতুবী আর বাগাভী দুজনেই তাঁর ব্যাখ্যাটা এনেছেন: তাদের কাছে কি লাওহে মাহফূয আছে, আর তারা তাতে যা আছে তা লিখে নিয়ে মানুষকে জানাচ্ছে? এখানে পড়া অংশে দুজনের কেউই এর সনদ দেননি। গায়েব এবার লিখিত এক দলিল। ইয়াকতুবুন ক্রিয়াটাও এর সঙ্গে ভালো মেলে, কারণ তখন এক লেখা দেখে আরেক লেখা তোলা হচ্ছে। ১৯:৭৮ আয়াতেও একজন লোকের বড়াই প্রসঙ্গে তাঁর এমন এক ব্যাখ্যায় লাওহে মাহফূযের কথা আসে। সে আয়াতের লেখায় তা বলা হয়েছে।"
+          },
+          {
+            "en": "These four readings of the Unseen need not be merged: hidden knowledge at large, the news of the Resurrection, the Prophet's ﷺ death, the Tablet. Al-Qurtubi sets all four down in a row and al-Baghawi gives three of them, and neither says which he prefers. What they share is the shape of the question. Each supposes a source that would have to be in these people's hands before their words could carry weight.",
+            "bn": "গায়েবের এ চার ব্যাখ্যাকে মিলিয়ে এক করার দরকার নেই: সাধারণভাবে গায়েবের জ্ঞান, কিয়ামতের খবর, নবী ﷺ-এর মৃত্যু, আর লাওহে মাহফূয। কুরতুবী চারটিই পরপর লিখে যান, বাগাভী দেন তিনটি। কোনটি তাঁদের পছন্দ, দুজনের কেউই তা বলেন না। মিল আছে প্রশ্নের গড়নে। প্রতিটি ব্যাখ্যাই এমন এক উৎসের কথা ধরে নেয়, যা হাতে থাকলে তবেই এদের কথার ওজন হতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Do They Write or Rule?",
+          "bn": "লেখা, নাকি ফয়সালা?"
+        },
+        "p": [
+          {
+            "en": "The fifth reading in al-Qurtubi concerns the verb. In at-Tabari, the Muyassar, Ibn 'Abbas's reading and al-Qurtubi's opening gloss, yaktubun is writing in the ordinary sense: writing for people, or writing and then telling them. From al-Qutabi, al-Qurtubi reports another sense: yaktubun means yahkumun, they judge, and al-kitab is al-hukm, the judgement. Al-Baghawi gives the same gloss without naming anyone, and places it before Ibn 'Abbas's reading. With that verb the question changes: is the Unseen with them, so that they hand down judgements on the strength of it?",
+            "bn": "কুরতুবীর পঞ্চম ব্যাখ্যাটা ক্রিয়াপদ নিয়ে। তাবারী, মুয়াসসার, ইবন আব্বাসের ব্যাখ্যা আর কুরতুবীর শুরুর কথায় ইয়াকতুবুন সাধারণ অর্থেই লেখা: মানুষের জন্য লেখা, কিংবা লিখে মানুষকে জানানো। কুরতুবী আরেকটা অর্থ আনেন কুতাবীর কাছ থেকে: ইয়াকতুবুন মানে ইয়াহকুমূন, তারা ফয়সালা দেয়, আর কিতাব মানে হুকুম। বাগাভীও একই অর্থ দেন, তবে কারও নাম নেন না, আর এটাকে রাখেন ইবন আব্বাসের ব্যাখ্যার আগে। ক্রিয়াটা এভাবে ধরলে প্রশ্নও বদলে যায়: গায়েব কি তাদের কাছে আছে, যার জোরে তারা রায় দিচ্ছে?"
+          },
+          {
+            "en": "The gloss comes with a verse to support it, kataba rabbukum 'ala nafsihi r-rahma, your Lord has written mercy upon Himself (6:54), where al-Qurtubi's text explains kataba as hakama, He decreed. The reflection on 6:54 takes up that verse for its own sake. Here it serves as evidence about a word: in the Qur'an, to write can mean to lay down a decision.",
+            "bn": "এ অর্থের পক্ষে একটা আয়াতও আনা হয়েছে: কাতাবা রাব্বুকুম আলা নাফসিহির রাহমাহ, তোমাদের রব নিজের উপর রহমত লিখে নিয়েছেন (৬:৫৪)। কুরতুবীর পাঠে এখানে কাতাবা মানে হাকামা, তিনি ফয়সালা করেছেন। ৬:৫৪ আয়াতের নিজের আলোচনা তার আলাদা লেখায় আছে। এখানে সেটা এসেছে একটা শব্দের সাক্ষী হয়ে: কুরআনে লেখা মানে সিদ্ধান্ত চূড়ান্ত করাও হতে পারে।"
+          },
+          {
+            "en": "Both commentators add a saying of the Prophet ﷺ, which al-Baghawi says was spoken to two men who had brought him a dispute: he would judge between them by the Book of Allah, that is, they explain, by Allah's judgement. They word it differently and name no collection. Al-Bukhari (6633) has it, with the same phrase bi-kitabi Llah, from Abu Hurayra and Zayd ibn Khalid (RA). There it opens his ruling in a case of its own, which has nothing to do with this verse and is not told here. It is cited only to show what kitab can mean.",
+            "bn": "দুই তাফসীরকারই নবী ﷺ-এর একটি কথা যোগ করেন। বাগাভী বলেন, কথাটা তিনি বলেছিলেন এমন দুজনকে, যারা তাঁর কাছে বিবাদ নিয়ে এসেছিল: তিনি আল্লাহর কিতাব দিয়ে তাদের মধ্যে ফয়সালা করবেন। তাঁদের ব্যাখ্যায় এর মানে আল্লাহর হুকুম দিয়ে। দুজনের শব্দ এক নয়, কোনো হাদীসগ্রন্থের নামও তাঁরা বলেননি। কথাটা বুখারীতে আছে (৬৬৩৩), একই বি-কিতাবিল্লাহ শব্দে, আবূ হুরায়রা ও যায়দ ইবন খালিদ (রাঃ) থেকে। সেখানে এটা আলাদা এক মামলায় তাঁর রায়ের শুরুর কথা। সে মামলার সঙ্গে এ আয়াতের কোনো সম্পর্ক নেই, তাই এখানে তা বলা হলো না। কিতাব শব্দের অর্থ দেখাতেই কেবল এর উল্লেখ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Same Words, Another Surah",
+          "bn": "একই শব্দ, আরেক সূরা"
+        },
+        "p": [
+          {
+            "en": "These five words return unchanged in 68:47, again straight after the question about payment, as the reflection on 52:40 notes. Ibn Kathir joins the two places: at 68:47 he says the explanation has already been given in Surah at-Tur. At-Tabari does not simply repeat himself. At 52:41 he spoke only of knowledge of the unseen. At 68:47 he asks whether they have the Preserved Tablet, in which is the news of what is to be, so that they write from it what is in it and argue with the Prophet ﷺ by it. What comes from Ibn 'Abbas in our passage is at-Tabari's own paraphrase there.",
+            "bn": "এ পাঁচটি শব্দ হুবহু ফিরে আসে ৬৮:৪৭ আয়াতে, সেখানেও ঠিক পারিশ্রমিকের প্রশ্নের পরে। ৫২:৪০ আয়াতের লেখায় এ কথা এসেছে। ইবন কাসীর দুই জায়গাকে জোড়েন: ৬৮:৪৭ আয়াতে তিনি বলেন, এর তাফসীর সূরা তূরে গেছে। তাবারী কিন্তু হুবহু একই কথা বলেন না। ৫২:৪১ আয়াতে তিনি বলেছিলেন শুধু গায়েবের জ্ঞানের কথা। ৬৮:৪৭ আয়াতে তাঁর প্রশ্ন, তাদের কাছে কি লাওহে মাহফূয আছে, যাতে যা ঘটবে তার খবর লেখা, আর তারা সেখান থেকে লিখে নিয়ে তা দিয়ে নবী ﷺ-এর সঙ্গে তর্ক করছে? আমাদের আয়াতে যে ব্যাখ্যা আসে ইবন আব্বাস থেকে, ওখানে সেটাই তাবারীর নিজের ভাষ্য।"
+          },
+          {
+            "en": "What they would be writing also becomes more specific there. The Muyassar, which at 52:41 has them writing the Unseen for people, at 68:47 has them writing from it what they judge in their own favour: that they stand higher with Allah than those who believe in Him. That line holds both senses weighed above, writing and judging. Al-Qurtubi there relays from Ibn 'Abbas that they write that they are better than you and will not be punished, and adds an unnamed view in which they judge for themselves as they please. These remain comments on al-Qalam, and none is carried back into at-Tur here.",
+            "bn": "তারা কী লিখছে, সেটাও ওখানে আরও নির্দিষ্ট হয়। মুয়াসসারে ৫২:৪১ আয়াতে তারা গায়েব লিখছে মানুষের জন্য। ৬৮:৪৭ আয়াতে তারা সেখান থেকে লিখছে নিজেদের পক্ষে দেওয়া রায়: আল্লাহর কাছে তাদের মর্যাদা ঈমানদারদের চেয়ে উঁচু। উপরে যে দুই অর্থের কথা হলো, লেখা আর ফয়সালা, এ লাইনে দুটোই আছে। কুরতুবী সেখানে ইবন আব্বাস থেকে আনেন, তারা লেখে যে তারা তোমাদের চেয়ে ভালো আর তাদের কোনো শাস্তি হবে না। সঙ্গে নাম না নিয়ে আরেকটা মত যোগ করেন: তারা নিজেদের জন্য ইচ্ছামতো ফয়সালা করে নেয়। এগুলো সূরা কলমের আয়াতেরই ব্যাখ্যা, সূরা তূরের উপর এখানে বসানো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Knows, Who Was Told",
+          "bn": "কে জানেন, কাকে জানানো হলো"
+        },
+        "p": [
+          {
+            "en": "The question comes without a reply, and two commentators write one in. Ibn Kathir: the matter is not so, for no one among the people of the heavens and the earth knows the Unseen except Allah. The Muyassar says the same in almost the same words. The sentence is close to 27:65, where the Prophet ﷺ is told to say it, though neither of them cites that verse here.",
+            "bn": "প্রশ্নটা আসে উত্তর ছাড়াই। উত্তরটা লিখে দেন দুই তাফসীরকার। ইবন কাসীর বলেন, ব্যাপারটা এমন নয়, কারণ আসমান ও যমীনের বাসিন্দাদের কেউ গায়েব জানে না, আল্লাহ ছাড়া। মুয়াসসারেও প্রায় একই ভাষায় একই কথা। বাক্যটা ২৭:৬৫ আয়াতের খুব কাছাকাছি, যেখানে নবী ﷺ-কে এ কথাই বলতে বলা হয়েছে। তবে এখানে দুজনের কেউ সে আয়াতের উল্লেখ করেন না।"
+          },
+          {
+            "en": "As-Sa'di looks at the other side of the argument. Did they know something of the hidden things, he asks, so that they had looked upon what the Messenger of Allah ﷺ had not, and opposed him on the strength of it? But they were known to be an unlettered people without such knowledge. The greater knowledge lay with the Messenger ﷺ, and Allah informed him of the unseen in a way He granted to nobody else in creation. So what he had of the Unseen was told to him. The reflection on 52:38 takes that point further, with 72:26 and 72:27.",
+            "bn": "সা'দী তাকান তর্কের অন্য পক্ষের দিকে। তিনি জিজ্ঞেস করেন, তারা কি গায়েবের কিছু জানত? আল্লাহর রাসূল ﷺ যা দেখেননি, তা কি তারা দেখে ফেলেছিল, আর তার জোরেই তাঁর বিরোধিতা করছিল? অথচ সবার জানা, তারা ছিল নিরক্ষর এক জাতি, এমন কোনো জ্ঞান তাদের ছিল না। জ্ঞানে সবার চেয়ে বড় হলেন রাসূল ﷺ নিজে। আল্লাহ তাঁকে গায়েবের এমন খবর জানিয়েছেন, যা সৃষ্টির আর কাউকে জানাননি। অর্থাৎ গায়েবের যেটুকু তিনি জানতেন, তা তাঁকে জানানো হয়েছিল। ৫২:৩৮ আয়াতের লেখায় ৭২:২৬ ও ৭২:২৭ আয়াতসহ এ নিয়ে আরও কথা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Verse Leaves Alone",
+          "bn": "আয়াত যেখানে থেমে যায়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse as its explanation, reports a separate occasion for it, or draws a ruling on any trade or practice from it, and this article draws none. The people questioned are those who rejected the Messenger ﷺ in this surah, and the verse describes a claim to knowledge that they could not support. It licenses nothing against any living person or community, and it gives nobody the right to announce what another person's end will be, since that too is hidden.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই আয়াতটির ব্যাখ্যা হিসেবে কোনো হাদীস আনে না, আলাদা কোনো শানে নুযূলও বলে না। কোনো পেশা বা কাজের বিধানও এ থেকে কেউ বের করেন না, এ লেখাও করে না। যাদের প্রশ্ন করা হচ্ছে, তারা এ সূরার সেই লোকেরা, যারা রাসূল ﷺ-কে প্রত্যাখ্যান করেছিল। আয়াতটি বর্ণনা করে জানার এমন এক দাবি, যার পক্ষে তারা কিছু দেখাতে পারেনি। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। কার শেষ পরিণতি কী হবে, তা ঘোষণা করার অধিকারও এ আয়াত কাউকে দেয় না, কারণ সেটাও গায়েব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lines I Have Already Written",
+          "bn": "যে লাইনগুলো আমিই লিখে রেখেছি"
+        },
+        "p": [
+          {
+            "en": "Few of us would claim to have seen the Preserved Tablet, but we do write in smaller ways. The reflection on 52:38 asks about the things we announce over others. This verse's verb can be turned on the lines we keep about ourselves: I will never change, this will end badly, after what I did Allah will not accept me. Each is about something hidden, and each can be spoken with the calm of someone copying from a page. Is the Unseen with me, that I am writing this? A sensible plan is different, because it knows that it may be wrong.",
+            "bn": "লাওহে মাহফূয দেখে এসেছি, এমন দাবি আমরা কজনই বা করি? তবে ছোট ছোট লেখা আমরাও লিখি। অন্যের ব্যাপারে আমরা যেসব কথা ঘোষণা করে দিই, ৫২:৩৮ আয়াতের লেখায় প্রশ্ন সেগুলো নিয়ে। এ আয়াতের ক্রিয়াটা ফেরানো যায় নিজের নামে লিখে রাখা লাইনগুলোর দিকে: আমি কোনোদিন বদলাব না, এর শেষ ভালো হবে না, যা করেছি তারপর আল্লাহ আমাকে আর কবুল করবেন না। প্রতিটি কথাই গায়েব নিয়ে, অথচ বলা যায় এমন নিশ্চিন্ত গলায়, যেন কোনো পাতা দেখে টুকছি। গায়েব কি আমার কাছে আছে, যে আমি এটা লিখছি? ভেবেচিন্তে করা পরিকল্পনার কথা আলাদা। সে জানে, তার ভুল হতে পারে।"
+          },
+          {
+            "en": "There is relief in the answer too. If no one in the heavens or on the earth knows the Unseen except Allah, then the verdict I dread has not been read by the people who announce it, nor by me. What I need of the hidden world has been told: that I will be raised and asked about what I did, and, in 6:54, that my Lord has written mercy upon Himself. The rest I can leave unwritten. I can put down the pen, ask Him for good, and do what today requires.",
+            "bn": "উত্তরটার মধ্যে স্বস্তিও আছে। আসমান-যমীনে আল্লাহ ছাড়া কেউ যদি গায়েব না জানে, তবে যে রায়ের ভয়ে আমি কুঁকড়ে থাকি, তা ঘোষণাকারীরা পড়ে আসেনি, আমিও না। গায়েবের যেটুকু আমার দরকার, তা জানিয়ে দেওয়া হয়েছে: আমাকে আবার ওঠানো হবে, আমার কাজের হিসাব চাওয়া হবে। আর ৬:৫৪ আয়াতে আছে, আমার রব নিজের উপর রহমত লিখে নিয়েছেন। বাকিটা না লিখলেও চলে। কলমটা নামিয়ে রাখি, তাঁর কাছে কল্যাণ চাই, আর আজকের কাজটুকু করি।"
+          }
+        ]
+      }
+    ]
+  },
   "52:42": {
     "sections": [
       {
