@@ -70423,6 +70423,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let each new moon remind you of what is due, and seek Allah by the door He opened, with taqwa, not by hardships you invented for yourself.",
     "lessonBn": "প্রতিটি নতুন চাঁদ আপনাকে মনে করিয়ে দিক কোন দায়িত্বের সময় হলো। আর আল্লাহকে খুঁজুন তাঁর খুলে দেওয়া দরজা দিয়ে, তাকওয়া নিয়ে, নিজের বানানো কষ্ট দিয়ে নয়।"
+  },
+  "4:86": {
+    "reflectionEn": "A greeting is over in a second. Someone wishes me peace, and the moment is already moving on to something else. This verse stops at that second and leaves me two ways to meet it: answer with something better, or give back as much as I was given. Giving back less is not among the choices. Then it closes with Allah's reckoning over every thing, as though the smallest exchange between two people had its own line in the account. So I look at my replies: the nod without a word, the answer thrown over my shoulder, the salam I pretended not to hear. Somebody asked Allah to keep me safe. What did I send back, and what would one more word have cost me?",
+    "reflectionBn": "একটা সালাম শেষ হতে এক মুহূর্তও লাগে না। কেউ আমার জন্য শান্তি চাইল, আর ততক্ষণে মন চলে গেছে অন্য কোথাও। এই আয়াত ঠিক সেই মুহূর্তে এসে থামে। সামনে রাখে দুটি পথ: আরও ভালো কিছু দিয়ে জবাব দিন, নয়তো যতটুকু পেয়েছেন ততটুকু ফিরিয়ে দিন। কম দেওয়ার কোনো পথ রাখা হয়নি। এরপর আয়াত শেষ হয় এই কথায় যে আল্লাহ সব কিছুর হিসাব রাখেন, যেন দুজন মানুষের সবচেয়ে ছোট লেনদেনটাও সেই হিসাবে লেখা থাকে। তাই নিজের জবাবগুলোর দিকে তাকাই। মুখে কিছু না বলে শুধু মাথা নাড়া, যেতে যেতে ছুড়ে দেওয়া উত্তর, না শোনার ভান করা সালাম। কেউ তো আল্লাহর কাছে আমার নিরাপত্তা চেয়েছিল। বদলে আমি কী দিলাম? আর একটা শব্দ বেশি বললে আমার কী এমন খরচ হতো?",
+    "pointsEn": [
+      "Whose greeting did I last answer without looking up, and how would I answer it if I had that moment again?",
+      "Is there someone whose salam I return coldly on purpose, and what am I hoping they will feel?",
+      "Do the people in my own home get a warmer reply from me than strangers do, or a poorer one?",
+      "When a kindness reaches me, is my habit to match it, to better it, or to let it pass unnoticed?",
+      "If small courtesies are being counted, what does the account of my last week look like?"
+    ],
+    "pointsBn": [
+      "শেষ কার সালামের জবাব দিয়েছি চোখ না তুলেই? মুহূর্তটা আবার পেলে কীভাবে জবাব দিতাম?",
+      "এমন কেউ কি আছে, যার সালামের জবাব আমি ইচ্ছে করেই ঠান্ডা গলায় দিই? তাকে আসলে কী বোঝাতে চাই?",
+      "আমার জবাবে উষ্ণতা কারা বেশি পায়, ঘরের মানুষ নাকি বাইরের অচেনা মানুষ?",
+      "কেউ ভালো ব্যবহার করলে আমার অভ্যাস কোনটা: সমান ফিরিয়ে দেওয়া, আরও ভালো কিছু দেওয়া, নাকি খেয়ালই না করা?",
+      "ছোট ছোট সৌজন্যেরও যদি হিসাব থাকে, তাহলে আমার গত সপ্তাহের হিসাবটা দেখতে কেমন?"
+    ],
+    "lessonEn": "Let no greeting fall flat with you: answer it with more warmth than it brought, or at least with as much, because Allah keeps account even of this.",
+    "lessonBn": "কোনো সালাম যেন আপনার কাছে এসে মিইয়ে না যায়। যতটা আন্তরিকতা এসেছে তার চেয়ে বেশি দিয়ে জবাব দিন, না পারলে অন্তত ততটুকু দিন। আল্লাহ এরও হিসাব রাখেন।"
   }
 };
 

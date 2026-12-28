@@ -7551,6 +7551,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:86": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Courtesy Amid the Battle Verses",
+          "bn": "যুদ্ধের আয়াতের মাঝে এক সৌজন্য"
+        },
+        "p": [
+          {
+            "en": "The verses on either side speak of fighting. 4:84 tells the Prophet ﷺ to urge the believers on, and 4:88 finds them divided over the hypocrites. In between, in fifteen Arabic words, comes a rule for the most ordinary moment of a day: wa idha huyyitum bi-tahiyyatin fa-hayyu bi-ahsana minha aw rudduha, and when you are greeted with a greeting, greet with better than it or return it. Then the close: inna Allaha kana 'ala kulli shay'in hasiba, Allah is ever, over every thing, a Reckoner.",
+            "bn": "এই আয়াতের আগে-পরে যুদ্ধের কথা। ৪:৮৪-এ নবী ﷺ-কে বলা হয়েছে মুমিনদের উদ্বুদ্ধ করতে। ৪:৮৮-এ দেখা যায়, মুনাফিকদের নিয়ে তারা ভাগ হয়ে গেছে। মাঝখানে পনেরোটি আরবি শব্দে এল দিনের সবচেয়ে সাধারণ মুহূর্তের এক নিয়ম: ওয়া ইযা হুয়্যীতুম বিতাহিয়্যাতিন ফাহাইয়ূ বিআহসানা মিনহা আও রুদ্দূহা, যখন তোমাদের সম্ভাষণ জানানো হয়, তখন তার চেয়ে ভালো দিয়ে সম্ভাষণ জানাও, অথবা সেটাই ফিরিয়ে দাও। তারপর সমাপ্তি: ইন্নাল্লাহা কানা আলা কুল্লি শাইইন হাসীবা, আল্লাহ সব কিছুর হিসাব গ্রহণকারী।"
+          },
+          {
+            "en": "Al-Qurtubi explains the setting. When you go out to strive as you were commanded, and on the road someone gives you the greeting of Islam, do not tell him that he is no believer; answer his salam. He is echoing 4:94, and the reflection on that verse tells the story behind it. The verse just before ours, 4:85, promises a share to whoever puts in a good word for another. Here the word is smaller still, and it too is counted.",
+            "bn": "প্রসঙ্গটা কুরতুবী বুঝিয়ে দেন। হুকুম মেনে জিহাদে বের হলে পথে কেউ যদি তোমাদের ইসলামের সালাম দেয়, তাকে বলো না যে তুমি মুমিন নও, বরং তার সালামের জবাব দাও। কথাটায় ৪:৯৪-এর প্রতিধ্বনি আছে, আর সেই আয়াতের পেছনের ঘটনা আছে তারই আলোচনায়। ঠিক আগের আয়াত ৪:৮৫ বলে, যে অন্যের জন্য ভালো সুপারিশ করে সে তার একটা ভাগ পায়। এখানে মুখের কথাটা আরও ছোট, তবু তারও হিসাব আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word That Prays for Life",
+          "bn": "যে শব্দে জীবনের দোয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi traces tahiyya to the verb hayyaytu and says that at its origin it is a prayer for life; al-Baghawi says the same. At-Tabari hears that prayer in the verse itself. When you are greeted means, for him, when someone prays that you may have long life, continuance and safety. So greet with better means: pray for whoever prayed for you, with something better than he asked for you.",
+            "bn": "কুরতুবী তাহিয়্যা শব্দের উৎস খোঁজেন হাইয়াইতু ক্রিয়ায়। তিনি বলেন, এর মূলে আছে জীবনের দোয়া, আর বাগাভীর কথাও তা-ই। তাবারী সেই দোয়া শুনতে পান আয়াতের ভেতরেই। তাঁর কাছে তোমাদের সম্ভাষণ জানানো হলে কথাটার মানে, কেউ যখন তোমাদের জন্য দীর্ঘ জীবন, স্থায়িত্ব আর নিরাপত্তার দোয়া করে। তাহলে তার চেয়ে ভালো দিয়ে জবাব দাও মানে, যে তোমাদের জন্য দোয়া করল, তার জন্য আরও ভালো দোয়া করো।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an recalls that before Islam people meeting each other would say hayyak Allah, may Allah keep you alive, and other such phrases. As-salamu 'alaykum took their place, and it asks for more than a long life: a life safe from calamity and sorrow. From Ibn al-'Arabi's Ahkam al-Qur'an it relays a saying of Ibn 'Uyayna: do you know what salam is? The one who gives it is saying, you are safe from me.",
+            "bn": "মাআরিফুল কুরআন মনে করিয়ে দেয়, ইসলামের আগে মানুষ দেখা হলে বলত হাইয়াকাল্লাহ, আল্লাহ তোমাকে বাঁচিয়ে রাখুন, কিংবা এ ধরনের আরও কিছু কথা। তার জায়গা নিল আসসালামু আলাইকুম। এতে শুধু দীর্ঘ জীবন চাওয়া হয় না, চাওয়া হয় বিপদ আর দুঃখ থেকে নিরাপদ জীবন। ইবনুল আরাবীর আহকামুল কুরআন থেকে সেখানে ইবন উয়াইনার একটি কথাও আনা হয়েছে: জানো, সালাম কী? যে সালাম দেয় সে বলে, আমার দিক থেকে তুমি নিরাপদ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better by a Word",
+          "bn": "এক শব্দ বেশি"
+        },
+        "p": [
+          {
+            "en": "What makes a reply better, and what makes it equal? At-Tabari sets out one answer. If you are told as-salamu 'alaykum, the better reply adds wa rahmatullah, and the mercy of Allah. To return it is to say the same words back, or wa 'alaykumu s-salam. As-Suddi says much the same. At-Tabari also records what people did: Shurayh gave the greeting back as it came, and Ibn 'Umar (RA) would say wa 'alaykum.",
+            "bn": "কোন জবাবটা বেশি ভালো, আর কোনটা সমান? তাবারী একটা উত্তর সাজিয়ে দেন। কেউ আসসালামু আলাইকুম বললে তার চেয়ে ভালো জবাবে যোগ হবে ওয়া রহমাতুল্লাহ, আল্লাহর রহমতও। আর ফিরিয়ে দেওয়া মানে একই কথা বলা, অথবা ওয়া আলাইকুমুস সালাম বলা। সুদ্দীর বর্ণনাও এ রকম। কে কেমন জবাব দিতেন, তাবারী সেটাও লিখেছেন। শুরাইহ যেমন সালাম পেতেন তেমনই ফিরিয়ে দিতেন, আর ইবন উমর (রাঃ) বলতেন ওয়া আলাইকুম।"
+          },
+          {
+            "en": "Al-Baghawi and al-Qurtubi climb step by step: peace is answered with mercy added, and peace with mercy is answered with blessings added. There the ladder ends. Al-Baghawi relays that Ibn 'Abbas (RA) told a man who said more that the salam ends at the blessing, a saying the reflection on 11:73 also meets. Someone greeted with the full form is given the same back, though al-Qurtubi still finds room to open the reply with wa, and. Ibn Kathir puts the rule in a line: adding is recommended, matching is obligatory.",
+            "bn": "বাগাভী ও কুরতুবী ধাপে ধাপে ওঠেন। শুধু সালাম পেলে জবাবে রহমত যোগ হয়, সালামের সঙ্গে রহমত পেলে যোগ হয় বরকত। সিঁড়ি ওখানেই শেষ। বাগাভী বর্ণনা করেন, একজন এর চেয়েও বেশি বললে ইবন আব্বাস (রাঃ) তাকে জানান, সালাম বরকতে গিয়ে শেষ হয়। কথাটা ১১:৭৩-এর আলোচনাতেও এসেছে। কেউ পুরোটা বলেই সালাম দিলে তাকে সেটাই ফিরিয়ে দেওয়া হয়। তবু কুরতুবী একটু জায়গা দেখেন: জবাবটা শুরু হবে ওয়া, অর্থাৎ এবং দিয়ে। ইবন কাসীর নিয়মটা এক লাইনে বলেন: বাড়িয়ে বলা মুস্তাহাব, সমান ফেরানো ফরজ।"
+          },
+          {
+            "en": "Words are not the whole of it. Al-Muyassar wants the reply to be better in wording and in cheerfulness, lafzan wa bashashatan, and as-Sa'di says the same, counting a bright face as part of the greeting itself. Al-Qurtubi relays from Ibrahim an-Nakha'i that even a single person is greeted in the plural, 'alaykum, because the angels are with him. For a better reply inside the Qur'an, see Ibrahim (AS) answering his guests, in the reflection on 51:24.",
+            "bn": "শুধু শব্দেই সব শেষ নয়। মুয়াসসার চায়, জবাব ভালো হোক কথায় আর হাসিমুখে, লাফযান ওয়া বাশাশাতান। সাদীর কথাও একই, তিনি হাসিমুখকে সম্ভাষণেরই অংশ ধরেন। ইবরাহীম নাখাঈ থেকে কুরতুবী বর্ণনা করেন, একজনকে সালাম দিলেও বহুবচনে আলাইকুম বলতে হয়, কারণ তার সঙ্গে ফেরেশতারা থাকেন। কুরআনের ভেতরেই আরও ভালো জবাবের নমুনা দেখতে চাইলে আছে মেহমানদের প্রতি ইবরাহীম (আঃ)-এর জবাব, ৫১:২৪-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Decides Between the Two",
+          "bn": "দুইয়ের মাঝে বেছে নেবে কে"
+        },
+        "p": [
+          {
+            "en": "The two replies are joined by aw, or. Qatada, in at-Tabari, divides them by who is greeting: better than it is for Muslims, return it is for the People of the Book. Ibn Zayd passes on much the same from his father, and al-Qurtubi gives such a reading to Ibn 'Abbas (RA) and others. At-Tabari and Ibn Kathir carry Ibn 'Abbas in broader words: whoever greets you of Allah's creation, answer him, even if he is a Magian, because Allah says so in this verse.",
+            "bn": "দুই জবাবের মাঝে আছে আও, অর্থাৎ অথবা। তাবারীতে কাতাদা ভাগ করেন সালামদাতাকে দেখে: তার চেয়ে ভালো কথাটা মুসলিমদের জন্য, ফিরিয়ে দাও কথাটা আহলে কিতাবের জন্য। ইবন যাইদ তাঁর বাবা থেকে প্রায় একই কথা বর্ণনা করেন। কুরতুবীও এমন ব্যাখ্যা ইবন আব্বাস (রাঃ) ও অন্যদের বলে জানান। তাবারী ও ইবন কাসীরের কাছে ইবন আব্বাসের কথাটা আরও প্রশস্ত: আল্লাহর সৃষ্টির যে কেউ তোমাকে সালাম দিক, জবাব দাও, সে মাজুসি হলেও, কারণ আল্লাহ এই আয়াতে সে কথাই বলেছেন।"
+          },
+          {
+            "en": "'Ata' reads the whole verse as about the people of Islam, and at-Tabari prefers that. Nothing in it, he argues, marks off any kind of greeter from another, so the choice between better and equal belongs to whoever is greeted, except where a Sunnah has set something particular. Ibn Kathir, too, finds Qatada's division open to question. How a reply to people of other faiths should be worded is a question of fiqh, and no position is taken on it here. The verse licenses no discourtesy towards any living person or community.",
+            "bn": "আতা পুরো আয়াতটিকে মুসলিমদের ব্যাপারে পড়েন, আর তাবারীর পছন্দও সেটাই। তাঁর যুক্তি, এক ধরনের সালামদাতাকে আরেক ধরন থেকে আলাদা করার কোনো ইঙ্গিত আয়াতে নেই। তাই বেশি ভালো না সমান, সেই পছন্দ যাকে সালাম দেওয়া হলো তারই, তবে সুন্নাহ কোথাও বিশেষ কিছু ঠিক করে দিলে সে কথা আলাদা। কাতাদার ভাগটা ইবন কাসীরের কাছেও প্রশ্নসাপেক্ষ। অন্য ধর্মের মানুষকে কী শব্দে জবাব দিতে হবে, তা ফিকহের প্রশ্ন, এখানে তাতে কোনো পক্ষ নেওয়া হচ্ছে না। জীবিত কোনো মানুষ বা সম্প্রদায়ের সঙ্গে অসৌজন্যের অনুমতি এই আয়াত দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sneeze, a Gift, a Salam",
+          "bn": "হাঁচি, হাদিয়া, নাকি সালাম"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi preserves two readings that take the greeting to be something other than a salam. Ibn Wahb and Ibn al-Qasim relate from Malik that the verse is about praying for a person who sneezes, and that person's reply. Al-Qurtubi sees no sign of this in the words, though he allows that the sneezer's reply may enter by analogy, which was Malik's line if the report is sound. The prayer itself, and the hadith that teaches it, are in the reflection on 47:3.",
+            "bn": "কুরতুবী এমন দুটি মত ধরে রেখেছেন, যেখানে তাহিয়্যা মানে সালাম নয়, অন্য কিছু। ইবন ওয়াহব ও ইবনুল কাসিম মালিক থেকে বর্ণনা করেন, আয়াতটি হাঁচিদাতার জন্য দোয়া করা আর তার জবাব নিয়ে। কুরতুবী শব্দগুলোতে এর কোনো ইঙ্গিত দেখেন না। তবে তিনি মানেন, হাঁচিদাতার জবাবটা কিয়াসের পথে এখানে আসতে পারে, আর মালিক থেকে বর্ণনাটা সহীহ হলে তাঁর ঝোঁক ছিল এদিকেই। দোয়াটা আর যে হাদীস তা শেখায়, দুটোই আছে ৪৭:৩-এর আলোচনায়।"
+          },
+          {
+            "en": "The other reading is a gift. Ibn Khuwayz Mandad allows the verse to be applied to a gift made in hope of a return: whoever receives it may hand it back, or accept it and repay its value. Al-Qurtubi reports a similar view from the companions of Abu Hanifa, who argued from rudduha, return it, since a spoken salam cannot itself be handed back. His own view is that the greeting is the salam, as the commentators in general hold, and he cites 58:8, where the same verb is used for greeting.",
+            "bn": "অন্য মতে তাহিয়্যা মানে উপহার। ইবন খুওয়াইয মানদাদ বলেন, বিনিময়ের আশায় দেওয়া উপহারের বেলায় আয়াতটি খাটানো চলে। যে পেল সে চাইলে তা ফেরত দেবে, চাইলে রেখে তার দাম শোধ করবে। কুরতুবী আবু হানীফার সঙ্গীদের থেকেও এমন মত জানান। তাঁদের যুক্তি রুদ্দূহা শব্দে, ওটাই ফিরিয়ে দাও, অথচ মুখে বলা সালাম হুবহু ফেরত দেওয়া যায় না। কুরতুবীর নিজের মত, তাহিয়্যা মানে সালাম, মুফাসসিরদের জামাতও এর উপর। দলিল হিসেবে তিনি আনেন ৫৮:৮, যেখানে সম্ভাষণের জন্য একই ক্রিয়া এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Free to Offer, Owed in Return",
+          "bn": "শুরু করা সুন্নত, জবাব ফরজ"
+        },
+        "p": [
+          {
+            "en": "Is the answer a duty? At-Tabari asks the question himself and says yes, as a number of the early Muslims held. He relays that Jabir ibn 'Abdullah (RA) took this verse as making it binding, and that al-Hasan said: the salam is voluntary, and the answer is an obligation. Ibn Kathir calls this the view of the scholars without exception, and adds that whoever leaves a greeting unanswered sins, since he has gone against Allah's command. Al-Qurtubi records the same agreement.",
+            "bn": "জবাব দেওয়া কি ফরজ? তাবারী নিজেই প্রশ্নটা তোলেন, আর বলেন হ্যাঁ, আগের যুগের একদল আলেমও তা-ই বলতেন। তিনি বর্ণনা করেন, জাবির ইবন আবদুল্লাহ (রাঃ) এই আয়াত থেকে জবাবকে ওয়াজিব মনে করতেন। হাসানের কথাও আনেন: সালাম দেওয়া নফল, জবাব দেওয়া ফরজ। ইবন কাসীর বলেন, এটা আলেমদের সবার মত, আর যে জবাব দেয় না সে গুনাহগার, কারণ সে আল্লাহর হুকুমের উল্টো করেছে। কুরতুবীও একই ঐকমত্য লিখেছেন।"
+          },
+          {
+            "en": "If a group is greeted, must each person answer? In al-Qurtubi, Malik and ash-Shafi'i hold that one reply is enough, while the scholars of Kufa say every person owes his own. Al-Baghawi says one reply lifts the duty from all. As for someone at prayer, al-Qurtubi lets him answer with a sign of the finger, or wait until he finishes and then reply. The reflection on 2:238 touches on salam during prayer.",
+            "bn": "একদল মানুষকে সালাম দেওয়া হলে কি প্রত্যেককেই জবাব দিতে হবে? কুরতুবীর বর্ণনায় মালিক ও শাফিঈর মতে একজনের জবাবই যথেষ্ট, আর কুফার আলেমরা বলেন, প্রত্যেকের জবাব তার নিজের দায়িত্ব। বাগাভী বলেন, একজন জবাব দিলে সবার উপর থেকে ফরজ নেমে যায়। আর নামাযরত মানুষ? কুরতুবী বলেন, সে আঙুলের ইশারায় জবাব দিতে পারে, অথবা নামায শেষ হওয়া পর্যন্ত অপেক্ষা করে তারপর জবাব দিতে পারে। নামাযের ভেতরে সালামের কথা আছে ২:২৩৮-এর আলোচনায়।"
+          },
+          {
+            "en": "A greeting can also arrive through someone else, and al-Qurtubi says it is owed an answer just as if it had been given face to face. He rests this on 'A'isha (RA). In al-Bukhari (6253) she relates that the Prophet ﷺ said to her, \"Jibril gives you the salam.\" She said, \"And upon him be peace and the mercy of Allah.\" (our translation) The report does not mention this verse. Still, the reply in it is the longer: peace came to her, and she sent back peace with mercy.",
+            "bn": "সালাম কখনো অন্যের হাত ঘুরেও আসে। কুরতুবী বলেন, সামনাসামনি সালামের মতো তারও জবাব দিতে হয়। এ কথার ভিত্তি আয়েশা (রাঃ)-এর বর্ণনা। বুখারীতে (৬২৫৩) তিনি বলেন, নবী ﷺ তাঁকে বললেন, \"জিবরীল তোমাকে সালাম দিচ্ছেন।\" তিনি বললেন, \"তাঁর উপরও শান্তি ও আল্লাহর রহমত বর্ষিত হোক।\" (আমাদের অনুবাদ) বর্ণনায় এই আয়াতের উল্লেখ নেই। তবু জবাবটা লম্বা: তাঁর কাছে এসেছিল সালাম, তিনি ফেরত দিলেন সালামের সঙ্গে রহমত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ten, Then Twenty, Then Thirty",
+          "bn": "দশ, তারপর বিশ, তারপর ত্রিশ"
+        },
+        "p": [
+          {
+            "en": "Abu Dawud (5195) records from 'Imran ibn Husayn (RA): \"A man came to the Prophet ﷺ and said: Peace be upon you. He returned the salam to him, then he sat, and the Prophet ﷺ said: Ten. Then another came and said: Peace be upon you, and the mercy of Allah. He returned it to him, and he sat, and he said: Twenty. Then another came and said: Peace be upon you, and the mercy of Allah and His blessings. He returned it to him, and he sat, and he said: Thirty.\" (our translation) Abu Dawud gives no grading; at-Tirmidhi grades his shorter version (2689) hasan sahih gharib.",
+            "bn": "ইমরান ইবন হুসাইন (রাঃ) থেকে আবু দাউদ (৫১৯৫) বর্ণনা করেন: \"এক লোক নবী ﷺ-এর কাছে এসে বলল, আসসালামু আলাইকুম। তিনি তার সালামের জবাব দিলেন, তারপর সে বসল। নবী ﷺ বললেন, দশটি। তারপর আরেকজন এসে বলল, আসসালামু আলাইকুম ওয়া রহমাতুল্লাহ। তিনি জবাব দিলেন, সে বসল। তিনি বললেন, বিশটি। তারপর আরেকজন এসে বলল, আসসালামু আলাইকুম ওয়া রহমাতুল্লাহি ওয়া বারাকাতুহু। তিনি জবাব দিলেন, সে বসল। তিনি বললেন, ত্রিশটি।\" (আমাদের অনুবাদ) আবু দাউদ এর কোনো মান বলেননি, আর তিরমিযী নিজের সংক্ষিপ্ত বর্ণনাটিকে (২৬৮৯) হাসান সহীহ গরীব বলেছেন।"
+          },
+          {
+            "en": "Al-Baghawi, al-Qurtubi and Ibn Kathir set the report beside this verse, though it does not name the verse. Al-Qurtubi explains the numbers as good deeds written for whoever greets, and says whoever answers is rewarded in the same way. At-Tabari and Ibn Kathir also relay from Salman (RA) a report of the Prophet ﷺ answering three greeters, in which this verse is cited. Neither grades it, so it is only mentioned here.",
+            "bn": "বাগাভী, কুরতুবী আর ইবন কাসীর বর্ণনাটি এই আয়াতের পাশে রাখেন, যদিও এতে আয়াতের নাম নেই। কুরতুবী বলেন, সংখ্যাগুলো হলো সালামদাতার জন্য লেখা নেকি, আর যে জবাব দেয় সেও এমন সওয়াব পায়। তাবারী ও ইবন কাসীর সালমান (রাঃ) থেকে আরেকটি বর্ণনা আনেন, যেখানে নবী ﷺ তিনজনের সালামের জবাব দেন আর এই আয়াতের কথা আসে। তাঁদের কেউ এর মান বলেননি, তাই এখানে শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "The verse commands only the reply, yet as-Sa'di finds in it an urging to greet first. A greeting that must be returned must itself be wanted, he reasons, and better implies that the first greeting was already good. Al-Baghawi adds a report from 'Abdullah ibn 'Amr (RA), found in al-Bukhari (28): asked which Islam is best, the Messenger of Allah ﷺ named giving food, and giving the salam to people known and unknown.",
+            "bn": "আয়াতে হুকুম শুধু জবাবের, তবু সাদী এতে আগে সালাম দেওয়ার উৎসাহ খুঁজে পান। তাঁর যুক্তি, যে সম্ভাষণ ফেরাতেই হয়, সেই সম্ভাষণ নিশ্চয়ই কাম্য। আর তার চেয়ে ভালো বলা মানে প্রথম সালামটাও ভালোই ছিল। বাগাভী এখানে আবদুল্লাহ ইবন আমর (রাঃ)-এর একটি হাদীসও আনেন, যা বুখারীতে (২৮) আছে। কোন ইসলাম সবচেয়ে ভালো, এই প্রশ্নে রাসূলুল্লাহ ﷺ বলেছিলেন খাবার খাওয়ানো আর চেনা-অচেনা মানুষকে সালাম দেওয়ার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Name That Counts",
+          "bn": "যে নামে হিসাব আছে"
+        },
+        "p": [
+          {
+            "en": "The verse ends on hasiba. At-Tabari explains that Allah is a keeper over everything you do, obedience or disobedience, until He repays you for it, and he gives hafiz, keeper, from Mujahid. The word, he says, comes from hisab in the sense of counting. Some language scholars of Basra took it to mean He who suffices, which at-Tabari rejects on grounds of usage and al-Baghawi cites from Abu 'Ubayda without objecting. Qatada, in al-Qurtubi, reads it as He who calls to account.",
+            "bn": "আয়াত শেষ হয় হাসীবা শব্দে। তাবারী বোঝান, আনুগত্য হোক বা নাফরমানি, তোমরা যা-ই করো আল্লাহ তার হেফাজতকারী, যতক্ষণ না তিনি তার প্রতিদান দেন। হাফীয, অর্থাৎ হেফাজতকারী, এই অর্থ তিনি মুজাহিদ থেকে আনেন। তাঁর মতে শব্দটা এসেছে হিসাব থেকে, গুনে রাখার অর্থে। বসরার কিছু ভাষাবিদ এর অর্থ করেছিলেন যিনি যথেষ্ট। ভাষার ব্যবহার দেখিয়ে তাবারী তা নাকচ করেন, আর বাগাভী আপত্তি ছাড়াই অর্থটি আবু উবাইদা থেকে উদ্ধৃত করেন। কুরতুবীতে কাতাদা পড়েন, যিনি হিসাব নেন।"
+          },
+          {
+            "en": "Al-Qurtubi says why the name suits this place: the verse is about a person who adds, or falls short, or gives in full measure what he was brought. As-Sa'di widens it to all the deeds of the servants, good and bad, small and great, kept and then repaid. Ma'arif al-Qur'an counts the salam and its answer among the rights that will have to be accounted for.",
+            "bn": "নামটা এখানে কেন মানায়, কুরতুবী তা বলেন: আয়াতের কথা তো এমন মানুষকে নিয়ে, যে তার কাছে আনা জিনিসের চেয়ে বাড়িয়ে দেয়, কমিয়ে দেয়, অথবা পুরোপুরি ফিরিয়ে দেয়। সাদী একে ছড়িয়ে দেন বান্দার সব আমলে, ভালো-মন্দ, ছোট-বড়, সব সংরক্ষিত থাকে, তারপর তার প্রতিদান আসে। মাআরিফুল কুরআন সালাম ও তার জবাবকেও সেই হকগুলোর মধ্যে ধরে, যেগুলোর হিসাব দিতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What My Reply Sends Back",
+          "bn": "আমার জবাবে কী ফেরে"
+        },
+        "p": [
+          {
+            "en": "The Qur'an comes back to this greeting often. At 6:54 the Prophet ﷺ is told to say peace be upon you to the believers who come to him. At 24:27 no one enters another's house before greeting its people, and at 24:61 those who enter houses greet each other with a greeting from Allah, blessed and good. Al-Qurtubi adds the report of Adam (AS) and the angels, who answered his salam with the mercy of Allah added; the reflection on 89:6 quotes it.",
+            "bn": "কুরআন এই সম্ভাষণের কাছে বারবার ফিরে আসে। ৬:৫৪-এ নবী ﷺ-কে বলা হয়েছে, যে মুমিনরা তাঁর কাছে আসে তাদের বলতে, তোমাদের উপর শান্তি। ২৪:২৭-এ অন্যের ঘরে ঢোকার আগে ঘরের মানুষকে সালাম দিতে বলা হয়েছে। ২৪:৬১-এ যারা ঘরে ঢোকে তারা একে অন্যকে সালাম দেয়, আল্লাহর পক্ষ থেকে আসা বরকতময়, পবিত্র সম্ভাষণ। কুরতুবী এখানে আদম (আঃ) ও ফেরেশতাদের হাদীসটিও আনেন, যেখানে তাঁর সালামের জবাবে ফেরেশতারা আল্লাহর রহমত যোগ করেছিলেন। ৮৯:৬-এর আলোচনায় সেটা উদ্ধৃত আছে।"
+          },
+          {
+            "en": "Set beside my own day, the verse asks for little, and asks it often. Someone greets me while my eyes are on a screen; I can grunt, or I can say the whole sentence with my face turned to them. I was offered two choices, better or equal, and silence was never one of them. The next salam that reaches me, I can answer aloud and add a word.",
+            "bn": "নিজের দিনের পাশে রাখলে দেখি, আয়াতটা চায় অল্প, কিন্তু চায় বারবার। চোখ পর্দায়, এমন সময় কেউ সালাম দিল। আমি অস্পষ্ট একটা শব্দ করে সারতে পারি, আবার মুখ ফিরিয়ে পুরো জবাবটাও দিতে পারি। আমাকে দেওয়া হয়েছিল দুটি পথ, আরও ভালো অথবা সমান। চুপ থাকা তার মধ্যে ছিল না। এরপর যে সালাম আমার কাছে পৌঁছাবে, তার জবাব শুনিয়ে দিতে পারি, আর একটা শব্দ বাড়িয়েও দিতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "4:87": {
     "sections": [
       {
