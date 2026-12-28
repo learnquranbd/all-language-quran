@@ -67845,6 +67845,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The ground that holds you, the water you drink and the limits that guard both were made by Allah alone; notice them, and let what you know show in whom you worship.",
     "lessonBn": "যে জমিন আপনাকে ধরে রাখে, যে পানি আপনি পান করেন, আর যে সীমারেখা দুটোকেই রক্ষা করে, সবই একা আল্লাহর বানানো। এগুলো খেয়াল করুন, আর আপনি যা জানেন তা যেন আপনার ইবাদতে দেখা যায়।"
+  },
+  "28:31": {
+    "reflectionEn": "He throws down the staff he has leaned on, and it comes alive on the ground, quick as a snake. He turns and runs, and does not look back. No scolding follows him. His name does: O Musa, come forward, do not fear, you are among the secure. He is asked to turn round and walk towards the very thing he ran from, and he is given a promise to walk on. I know the first half of this scene well. Something shakes me, and I leave the place where I was obeying Allah. The second half is what I need to learn: that being frightened did not end the conversation, and that the way back begins with listening for who is calling.",
+    "reflectionBn": "যে লাঠিতে ভর দিয়ে চলতেন, সেটাই তিনি মাটিতে ফেললেন। অমনি তা জ্যান্ত হয়ে সাপের মতো ছুটতে লাগল। তিনি ঘুরে দৌড় দিলেন, পেছনে তাকালেনও না। কোনো বকুনি তাঁর পিছু নেয়নি। পিছু নিয়েছে তাঁর নাম ধরে এক ডাক: হে মূসা, সামনে এসো, ভয় করো না, তুমি নিরাপদ। যা থেকে পালিয়েছেন, ঘুরে তার দিকেই হাঁটতে বলা হলো তাঁকে। আর হাঁটার ভরসা হিসেবে দেওয়া হলো একটা প্রতিশ্রুতি। এ দৃশ্যের প্রথম অর্ধেক আমার খুব চেনা। কিছু একটা আমাকে কাঁপিয়ে দেয়, আর আল্লাহর আনুগত্যের জায়গাটা ছেড়ে আমি সরে যাই। শেখার আছে দ্বিতীয় অর্ধেক। ভয় পাওয়াতেই কথা শেষ হয়ে যায়নি। কে ডাকছেন, সেদিকে কান পাতলেই ফেরার পথ শুরু হয়।",
+    "pointsEn": [
+      "What good thing did I walk away from because it frightened me, and what would one step back towards it look like?",
+      "When I am afraid, whose voice do I listen to first?",
+      "Do I treat my own fear as proof that I have failed, when the verse simply answers it?",
+      "What am I leaning on so heavily that I would struggle to put it down if Allah asked?",
+      "When someone near me runs from something, do I scold them, or call them back gently and by name?"
+    ],
+    "pointsBn": [
+      "ভয় পেয়ে কোন ভালো কাজটা থেকে আমি সরে এসেছি? সেদিকে এক পা ফিরতে হলে আজ কী করতে হবে?",
+      "ভয় পেলে আমি সবার আগে কার কথায় কান দিই?",
+      "আয়াতটি ভয়ের জবাব দিয়েছে। আমি কি তবু নিজের ভয়কে নিজের ব্যর্থতার প্রমাণ ধরে নিই?",
+      "কোন জিনিসে আমি এত বেশি ভর দিয়ে আছি যে আল্লাহ নামিয়ে রাখতে বললে আমার কষ্ট হবে?",
+      "কাছের কেউ ভয়ে কিছু থেকে পালালে আমি কি তাকে বকি, নাকি নাম ধরে নরম গলায় ফিরে ডাকি?"
+    ],
+    "lessonEn": "When fear turns you away from where Allah wants you, do not stay away. Turn round, come back, and trust His word over what your eyes are telling you.",
+    "lessonBn": "আল্লাহ যেখানে আপনাকে চান, ভয় সেখান থেকে সরিয়ে দিলে দূরে থেকে যাবেন না। ঘুরে দাঁড়ান, ফিরে আসুন। চোখ যা দেখাচ্ছে তার চেয়ে তাঁর কথায় বেশি ভরসা রাখুন।"
   }
 };
 

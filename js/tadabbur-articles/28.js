@@ -2675,6 +2675,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Call Goes On",
+          "bn": "ডাক তখনো থামেনি"
+        },
+        "p": [
+          {
+            "en": "The verse opens in the middle of a sentence: wa-an alqi 'asak, and throw down your staff. The small an ties it to the verse before, where Musa (AS) was called from the tree: an ya Musa, O Musa, I am Allah, Lord of the worlds (28:30). At-Tabari reads the two as one call. Musa was called: O Musa, I am Allah, Lord of the worlds, and, throw down your staff. Al-Qurtubi says the same in the language of grammar: this clause is joined to that an ya Musa.",
+            "bn": "আয়াতটি শুরু হয় কথার মাঝখান থেকে: ওয়া আন আলকি আসাক, আর তোমার লাঠি ফেলে দাও। ছোট্ট 'আন' শব্দটি একে আগের আয়াতের সঙ্গে বেঁধে রাখে। সেখানে গাছের দিক থেকে মূসা (আঃ)-কে ডাকা হয়েছিল: আন ইয়া মূসা, হে মূসা, আমিই আল্লাহ, জগতসমূহের রব (২৮:৩০)। তাবারী দুটিকে একই ডাক হিসেবে পড়েন। মূসাকে ডেকে বলা হলো: হে মূসা, আমিই আল্লাহ, জগতসমূহের রব, আর তোমার লাঠি ফেলে দাও। কুরতুবী ব্যাকরণের ভাষায় একই কথা বলেন: এই অংশ আগের 'আন ইয়া মূসা'-র সঙ্গে যুক্ত।"
+          },
+          {
+            "en": "So the order does not come from a stranger. Allah, who gives it, has just said who He is, and only then does He speak of the staff. The verse does not stop to say that Musa (AS) threw it. As-Sa'di supplies the step in a word, so he threw it, and at-Tabari and al-Muyassar add that it became a snake that moves. The telling goes straight from the command to what he saw, and the rest of the verse is about that sight and the words that met it.",
+            "bn": "তাই আদেশটা অচেনা কারও নয়। যিনি আদেশ দিচ্ছেন তিনি এইমাত্র নিজের পরিচয় দিয়েছেন, তারপর লাঠির কথা তুলেছেন। মূসা (আঃ) যে লাঠি ফেললেন, আয়াতটি সে কথা আলাদা করে বলে না। সাদী এক শব্দে ধাপটা জুড়ে দেন: তিনি তা ফেললেন। তাবারী ও মুয়াসসার যোগ করেন, আর তা হয়ে গেল ছুটন্ত সাপ। বর্ণনা আদেশ থেকে সোজা চলে যায় তিনি যা দেখলেন সেখানে। আয়াতের বাকিটা সেই দৃশ্য নিয়ে, আর সেই দৃশ্যের জবাবে আসা কথাগুলো নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Staff He Had Described",
+          "bn": "যে লাঠির বর্ণনা তিনিই দিয়েছিলেন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains your staff as what is in your hand, and takes the reader back to Ta-Ha. There Allah asked, and what is that in your right hand, O Musa? He answered that it was his staff: he leaned on it, he beat down leaves with it for his sheep, and he had other uses for it (20:17 and 20:18). The meaning here, Ibn Kathir says, is: this staff of yours, which you know, throw it down. The sign comes through a thing he knew by its ordinary uses.",
+            "bn": "'তোমার লাঠি' কথাটির ব্যাখ্যায় ইবন কাসীর বলেন, যেটা তোমার হাতে আছে। এরপর তিনি পাঠককে সূরা ত্বহায় নিয়ে যান। সেখানে আল্লাহ জিজ্ঞেস করেছিলেন, হে মূসা, তোমার ডান হাতে ওটা কী? তিনি বলেছিলেন, এ আমার লাঠি। এতে আমি ভর দিই, ভেড়ার জন্য পাতা ঝরাই, আরও নানা কাজে লাগাই (২০:১৭ ও ২০:১৮)। ইবন কাসীরের মতে এখানে অর্থ দাঁড়ায়: তোমার এই লাঠি, যেটা তুমি চেনো, সেটা ফেলে দাও। নিদর্শনটা এল এমন জিনিসের ভেতর দিয়ে, যাকে তিনি রোজকার কাজের জিনিস বলেই জানতেন।"
+          },
+          {
+            "en": "For Ibn Kathir, the change told Musa (AS) something about the voice. He threw it down and there it was, a snake, moving (20:20). Then he knew, and was certain, that He who was addressing him and speaking to him is He who says to a thing, Be, and it is. On this reading the sign taught Musa himself before it was shown to anyone else. The reflection on 20:20 follows the change in the wood; this verse follows what the change did to the man who was watching it.",
+            "bn": "ইবন কাসীরের দৃষ্টিতে এই বদল মূসা (আঃ)-কে জানিয়ে দিল কণ্ঠটি কার। তিনি লাঠি ফেললেন, আর দেখা গেল তা এক ছুটন্ত সাপ (২০:২০)। তখন তিনি নিশ্চিত জানলেন, যিনি তাঁকে ডাকছেন ও তাঁর সঙ্গে কথা বলছেন, তিনিই কোনো কিছুকে 'হও' বললে তা হয়ে যায়। এই ব্যাখ্যায় নিদর্শনটি অন্য কাউকে দেখানোর আগে মূসাকেই শিখিয়েছে। ২০:২০ আয়াতের আলোচনায় আছে কাঠের বদলে যাওয়ার কথা। এই আয়াত দেখায়, যিনি তাকিয়ে ছিলেন তাঁর উপর সেই বদলের কী প্রভাব পড়ল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Likeness, Several Snakes",
+          "bn": "এক উপমা, নানা রকম সাপ"
+        },
+        "p": [
+          {
+            "en": "He saw it tahtazzu, moving and shaking in at-Tabari's words, ka-annaha jann, as if it were a jann. On this very verse the commentators do not all picture the same animal. At-Tabari says the jann is a well-known kind of snake, and that some of the kind are large. Al-Baghawi says it is the small snake, and that the likeness lies in how fast this one moved. As-Sa'di says it is the great male among snakes, and describes this one as rushing hard, with a frightening fury.",
+            "bn": "তিনি দেখলেন সেটা তাহতাযযু, তাবারীর ভাষায় নড়ছে আর ছটফট করছে, কাআন্নাহা জান্ন, যেন তা জান্ন। ঠিক এই আয়াতেই তাফসীরকারেরা সবাই একই প্রাণীর ছবি আঁকেন না। তাবারী বলেন, জান্ন পরিচিত এক জাতের সাপ, আর এদের কতক বড় আকারের। বাগাভী বলেন, জান্ন ছোট সাপ, আর মিলটা হলো ছোটার গতিতে। সাদী বলেন, জান্ন হলো সাপের মধ্যে বিশাল পুরুষটি। তাঁর বর্ণনায় এটি প্রবল বেগে ছুটছিল, আর তার রোষ ছিল ভয় ধরানো।"
+          },
+          {
+            "en": "Ibn Kathir joins size and speed: it was like a jann in its quick movement, although it was huge, with a wide mouth and clashing teeth. He adds that it swallowed every rock it passed, and names no source for that here. The reflections on 20:20 and 27:10 set such readings beside the other names the Qur'an gives this snake. Whatever its true size, the wording stays with Musa (AS) and what stood before his eyes: when he saw it, as if it were.",
+            "bn": "ইবন কাসীর আকার আর গতিকে একসঙ্গে মেলান। দ্রুত নড়াচড়ায় সেটা ছিল জান্নের মতো, অথচ আকারে বিশাল, মুখ চওড়া, দাঁতে দাঁত ঠোকাঠুকি করছে। তিনি আরও বলেন, যে পাথরের পাশ দিয়ে যেত সেটাই গিলে ফেলত। এ কথার কোনো সূত্র তিনি এখানে দেননি। এই সাপের জন্য কুরআনের অন্য নামগুলোর পাশে এমন ব্যাখ্যা রাখা আছে ২০:২০ ও ২৭:১০ আয়াতের আলোচনায়। আসল আকার যা-ই হোক, আয়াতের ভাষা থাকে মূসা (আঃ)-এর চোখের সামনের দৃশ্যটুকুতে: যখন তিনি দেখলেন, যেন তা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turned, and Did Not Wait",
+          "bn": "ঘুরলেন, আর দাঁড়ালেন না"
+        },
+        "p": [
+          {
+            "en": "Walla mudbiran, he turned his back: fleeing from it, says Qatada in at-Tabari. On wa-lam yu'aqqib at-Tabari remarks that he has already given the early opinions in an earlier place, and will add here some of what he left out there. His own gloss is that Musa (AS) did not go back on his heels. Qatada says he did not look round, out of fright. As-Suddi says he did not wait. Not returning, not looking, not waiting: three ways of describing one departure.",
+            "bn": "ওয়াল্লা মুদবিরান, তিনি পিঠ ফেরালেন। তাবারীর কিতাবে কাতাদার ব্যাখ্যা: সেটা থেকে পালিয়ে। 'ওয়ালাম ইউআক্কিব' প্রসঙ্গে তাবারী জানান, প্রথম যুগের মতগুলো তিনি আগেই এক জায়গায় দিয়েছেন, এখানে শুধু সেখানে বাদ পড়া কিছু কথা যোগ করবেন। তাঁর নিজের ব্যাখ্যা, মূসা (আঃ) পায়ে পায়ে ফিরে আসেননি। কাতাদা বলেন, ভয়ে তিনি ফিরেও তাকাননি। সুদ্দী বলেন, তিনি অপেক্ষা করেননি। ফেরেননি, তাকাননি, দাঁড়াননি: একই চলে যাওয়ার তিনটি বর্ণনা।"
+          },
+          {
+            "en": "Al-Qurtubi notes that both phrases describe his state as he went: with his back to it, and not returning. The commentators who give a reason give it without a word of blame. As-Sa'di says that alarm had taken hold of his heart. Ibn Kathir says that he was not looking back, because human nature shrinks from such a thing. The Qur'an does not hide the moment, and it does not linger in it either. The very next words are a call.",
+            "bn": "কুরতুবী বলেন, দুটি অংশই তাঁর চলে যাওয়ার সময়কার অবস্থা জানায়: পিঠ ফেরানো, আর ফিরে না আসা। যাঁরা কারণ বলেছেন, তাঁরা দোষের একটি শব্দও বলেননি। সাদী বলেন, আতঙ্ক তাঁর মন দখল করে নিয়েছিল। ইবন কাসীর বলেন, তিনি পেছনে তাকাচ্ছিলেন না, কারণ মানুষের স্বভাবই এমন জিনিস থেকে সরে যায়। কুরআন মুহূর্তটা লুকায়নি, আবার সেখানে আটকেও থাকেনি। ঠিক পরের কথাটাই একটা ডাক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Command Found Only Here",
+          "bn": "যে আদেশ শুধু এখানেই"
+        },
+        "p": [
+          {
+            "en": "Ya Musa aqbil: O Musa, come forward. In 27:10 the call after the same flight is do not fear, and in Ta-Ha it is take it and do not fear (20:21). Only in this telling is he told to come. The command aqbil appears nowhere else in the Qur'an, and it answers the verse's own picture: he had gone off mudbiran, with his back turned, and now he is asked to bring his face round. The reflection on 37:90 sets the same two words against each other.",
+            "bn": "ইয়া মূসা আকবিল: হে মূসা, সামনে এসো। একই ঘটনায় ২৭:১০ আয়াতের ডাক হলো ভয় করো না। সূরা ত্বহায় আছে, ওটা ধরো, ভয় করো না (২০:২১)। শুধু এই বর্ণনাতেই তাঁকে আসতে বলা হয়েছে। 'আকবিল' আদেশটি কুরআনের আর কোথাও নেই। আয়াতের নিজের ছবির সঙ্গেও এটি মিলে যায়। তিনি গিয়েছিলেন মুদবির হয়ে, পিঠ ফিরিয়ে। এখন তাঁকে বলা হচ্ছে মুখ ঘোরাতে। ৩৭:৯০ আয়াতের আলোচনাতেও শব্দ দুটি মুখোমুখি রাখা হয়েছে।"
+          },
+          {
+            "en": "Come where? At-Tabari completes the phrase: come forward to Me, and do not fear the thing you are fleeing from. Al-Muyassar likewise has to Me. Al-Qurtubi relays from Wahb that he was told to go back to where he had been, and he went back. Ibn Kathir says that when Allah spoke these words to him, he returned and stood in his first place. The first answer names who is calling, the second names the spot he had left, and the two do not compete.",
+            "bn": "কোথায় আসবেন? তাবারী কথাটা পুরো করে দেন: আমার দিকে এসো, আর যা থেকে পালাচ্ছ তাকে ভয় করো না। মুয়াসসারেও আছে, আমার দিকে। কুরতুবী ওয়াহব থেকে আনেন, তাঁকে বলা হলো যেখানে ছিলে সেখানে ফিরে যাও, আর তিনি ফিরে গেলেন। ইবন কাসীর বলেন, আল্লাহ এ কথা বলার পর তিনি ফিরে এসে আগের জায়গায় দাঁড়ালেন। প্রথম জবাবে আছে কে ডাকছেন, দ্বিতীয়টিতে আছে কোন জায়গা তিনি ছেড়ে গিয়েছিলেন। দুটিতে কোনো বিরোধ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Phrases, No Gap Left",
+          "bn": "তিন কথা, কোনো ফাঁক নেই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di stops over the order of the three phrases, and calls them the most complete assurance there could be. Aqbil is a command, he says, and Musa (AS) had to obey it. Yet a person may come forward while the thing he dreads is still there. So Allah said wa-la takhaf, and do not fear. Now he is told two things: to come, and to come with no fear in his heart.",
+            "bn": "তিনটি কথা যে ক্রমে এসেছে, সাদী সেখানে থামেন। তাঁর মতে নিরাপত্তার আশ্বাস এর চেয়ে পূর্ণ হতে পারে না। তিনি বলেন, 'আকবিল' একটি আদেশ, মূসা (আঃ)-কে তা মানতেই হতো। কিন্তু মানুষ তো সামনে আসতে পারে এমন অবস্থাতেও, যখন ভয়ের জিনিসটা রয়েই গেছে। তাই আল্লাহ বললেন 'ওয়ালা তাখাফ', ভয় করো না। এখন তাঁকে বলা হলো দুটি কথা: আসতে হবে, আর মনে ভয় না রেখে আসতে হবে।"
+          },
+          {
+            "en": "One possibility was still open, as-Sa'di goes on. Someone may come forward, and be unafraid, and still not be protected from harm. So Allah said innaka min al-aminin, you are among the secure, and with that the danger was turned away on every side. Put simply, the first phrase moves the feet, the second speaks to the heart, and the third says what will actually happen. A brave man can still be hurt. Here courage is asked for, and safety is promised along with it.",
+            "bn": "সাদী বলেন, তখনো একটা সম্ভাবনা বাকি ছিল। কেউ এগিয়ে এল, ভয়ও পেল না, তবু ক্ষতি থেকে রক্ষা পেল না। তাই আল্লাহ বললেন 'ইন্নাকা মিনাল আমিনীন', তুমি নিরাপদদের একজন। এতে আশঙ্কার সব দিক বন্ধ হয়ে গেল। সোজা কথায়, প্রথম কথাটি পা চালায়, দ্বিতীয়টি মনকে বলে, আর তৃতীয়টি জানায় আসলে কী ঘটবে। সাহসী মানুষও আঘাত পেতে পারে। এখানে সাহস চাওয়া হয়েছে, আর সঙ্গে নিরাপত্তার কথাও দেওয়া হয়েছে।"
+          },
+          {
+            "en": "As-Sa'di then describes how he came: not afraid or terrified, but calm, trusting what his Lord had told him, his faith increased and his certainty complete. Ibn Zayd, in at-Tabari's commentary on 27:10, tells the calming in stages instead, and the reflection on 27:9 and 27:10 gives his account. Neither man cites a hadith for what he says. The verse gives the call, and does not describe what Musa (AS) felt as he answered it.",
+            "bn": "এরপর সাদী বলেন তিনি কীভাবে এলেন: ভয় বা আতঙ্ক নিয়ে নয়, শান্ত মনে, রবের দেওয়া খবরে ভরসা রেখে। তাঁর ঈমান বেড়ে গিয়েছিল, ইয়াকীন পূর্ণ হয়েছিল। ২৭:১০ আয়াতে তাবারীর কিতাবে ইবন যায়দ এই শান্ত হওয়ার কথা বলেন ধাপে ধাপে। তাঁর বর্ণনাটি আছে ২৭:৯ ও ২৭:১০ আয়াতের আলোচনায়। দুজনের কেউই নিজের কথার পক্ষে হাদীস আনেননি। আয়াতটি ডাকটুকু জানায়, সাড়া দেওয়ার সময় মূসা (আঃ)-এর মনে কী ছিল তা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Among the Secure, From What?",
+          "bn": "কী থেকে নিরাপদ?"
+        },
+        "p": [
+          {
+            "en": "The closing words can be taken narrowly or widely. At-Tabari keeps them with the snake: you are among those who are safe from its harming you, for it is only your staff. Al-Qurtubi says, safe from what you are wary of. Al-Muyassar opens them out: safe from everything disliked. None of the three argues against another reading. The narrow sense fits the moment on the ground. The wide one suits a man whose two signs are meant for Pharaoh and his chiefs, as the next verse says (28:32).",
+            "bn": "শেষ কথাটি ছোট অর্থেও নেওয়া যায়, বড় অর্থেও। তাবারী একে সাপের সঙ্গেই রাখেন: সেটা তোমার ক্ষতি করবে, এ থেকে তুমি নিরাপদ, ওটা তো তোমারই লাঠি। কুরতুবী বলেন, যা নিয়ে তুমি শঙ্কিত তা থেকে নিরাপদ। মুয়াসসার অর্থটা খুলে দেয়: অপছন্দের সবকিছু থেকে নিরাপদ। তিনজনের কেউ অন্য ব্যাখ্যার বিরুদ্ধে যুক্তি দেননি। ছোট অর্থটা ওই মুহূর্তের সঙ্গে মেলে। আর বড় অর্থটা মানায় এমন একজনকে, যাঁর দুই নিদর্শন ফেরাউন ও তার প্রধানদের জন্য, যেমন পরের আয়াত বলছে (২৮:৩২)।"
+          },
+          {
+            "en": "The wording also says more than you are safe. It is min al-aminin, one of the secure, so he is counted into a company. The Qur'an uses this plural in nine other verses, and only here does it carry al-, the. The people of the gardens are told to enter them in peace, aminin (15:46), and those who bring a good deed are aminun from the terror of that Day (27:89). The commentaries read here do not draw this link; it is offered only as an echo to listen for.",
+            "bn": "কথাটা শুধু 'তুমি নিরাপদ' নয়, তার চেয়ে বেশি। বলা হয়েছে 'মিনাল আমিনীন', নিরাপদদের একজন। অর্থাৎ তাঁকে একটা দলের মধ্যে গোনা হলো। এই বহুবচন কুরআনে আরও নয়টি আয়াতে আছে, কিন্তু 'আল' যুক্ত হয়ে এসেছে শুধু এখানে। জান্নাতের মানুষদের বলা হবে শান্তিতে, আমিনীন হয়ে প্রবেশ করতে (১৫:৪৬)। যারা নেকি নিয়ে আসবে, তারা সেদিনের আতঙ্ক থেকে আমিনূন (২৭:৮৯)। এখানে পড়া তাফসীরগুলো এই যোগসূত্র টানেনি। কান পেতে শোনার মতো একটা প্রতিধ্বনি হিসেবেই কথাটা রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Call With No Introduction",
+          "bn": "ভূমিকা ছাড়াই এক ডাক"
+        },
+        "p": [
+          {
+            "en": "Between the flight and the call the verse puts no word at all. It says that he did not turn back, and then at once, ya Musa, O Musa. In 20:21 the call has qala, He said, in front of it. Here, as in 27:10, it has none, and the commentators supply one. At-Tabari and al-Baghawi write, so he was called. Al-Muyassar writes, so his Lord called him. As-Sa'di writes, so Allah said to him. To this reflection's ear, the call reaches him while he is still going.",
+            "bn": "ছুটে যাওয়া আর ডাকের মাঝখানে আয়াতটি একটি শব্দও রাখেনি। বলা হলো তিনি ফিরে আসেননি, আর তার পরেই ইয়া মূসা, হে মূসা। ২০:২১ আয়াতে ডাকের আগে আছে 'কালা', তিনি বললেন। এখানে তা নেই, ২৭:১০ আয়াতেও নেই। তাফসীরকারেরা সেই কথাটুকু জুড়ে দেন। তাবারী ও বাগাভী লেখেন, তখন তাঁকে ডাকা হলো। মুয়াসসার লেখে, তখন তাঁর রব তাঁকে ডাকলেন। সাদী লেখেন, তখন আল্লাহ তাঁকে বললেন। এই আলোচনার কানে মনে হয়, তিনি তখনো চলে যাচ্ছেন, আর সেই অবস্থাতেই ডাকটা তাঁর কাছে পৌঁছায়।"
+          },
+          {
+            "en": "Al-Qurtubi also places under these words a story from Wahb about how Musa (AS) took hold of the snake, and al-Baghawi and Ibn Kathir carry a similar one on 20:21. It is a story, not a saying of the Prophet ﷺ, and nothing in this verse tells it, so it is only mentioned here. None of the commentaries read here attaches a hadith of his to this verse. What the verse itself gives is short and firm: his name, two commands and a promise.",
+            "bn": "এই কথার নিচে কুরতুবী ওয়াহব থেকে একটা কাহিনিও আনেন, মূসা (আঃ) কীভাবে সাপটিকে ধরলেন তা নিয়ে। ২০:২১ আয়াতে বাগাভী ও ইবন কাসীরও কাছাকাছি একটি কাহিনি এনেছেন। এটি একটি কাহিনি, নবী ﷺ-এর কথা নয়। এ আয়াতেও তার কিছু নেই, তাই এখানে শুধু উল্লেখটুকু করা হলো। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি। আয়াত নিজে যা দেয় তা ছোট, কিন্তু দৃঢ়: তাঁর নাম, দুটি আদেশ আর একটি প্রতিশ্রুতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Do Not Fear, Three Times",
+          "bn": "তিনবার 'ভয় করো না'"
+        },
+        "p": [
+          {
+            "en": "In this surah someone is told do not fear three times, and each time a reason follows. The mother of Musa hears it with do not grieve: We will return him to you (28:7). Musa (AS) hears it from the father of the two women: you have escaped from the wrongdoing people (28:25). Here he hears it from his Lord: you are among the secure. The first reason looks ahead to a return, the second looks back at an escape, and the third tells him where he stands now.",
+            "bn": "এ সূরায় তিনবার কাউকে বলা হয়েছে ভয় করো না, আর প্রতিবার সঙ্গে এসেছে একটা কারণ। মূসার মা শোনেন, ভয় করো না, দুঃখও করো না, আমি তাকে তোমার কাছে ফিরিয়ে দেব (২৮:৭)। মূসা (আঃ) শোনেন দুই নারীর বাবার মুখে: তুমি যালিম লোকদের হাত থেকে বেঁচে গেছ (২৮:২৫)। আর এখানে শোনেন নিজের রবের কাছ থেকে: তুমি নিরাপদদের একজন। প্রথম কারণটি তাকায় সামনের এক ফেরার দিকে, দ্বিতীয়টি পেছনে ফেলে আসা বিপদের দিকে। তৃতীয়টি জানায় তিনি এই মুহূর্তে কোথায় দাঁড়িয়ে আছেন।"
+          },
+          {
+            "en": "Fear does not leave the story after this. Two verses on he says he fears they will kill him (28:33), then that they will call him a liar (28:34), and again a promise answers: they will not reach you both (28:35). As-Sa'di says this sign was shown to him before he went to Pharaoh so that he would go with full certainty, bolder and firmer. Al-Baghawi and al-Qurtubi, on 20:21, give a practical purpose: that he should not be alarmed by it when he threw it down before Pharaoh.",
+            "bn": "এর পরেও কাহিনি থেকে ভয় মুছে যায় না। দুই আয়াত পরে তিনি বলেন, তারা তাঁকে মেরে ফেলবে বলে তিনি ভয় করেন (২৮:৩৩)। এরপর বলেন, তারা তাঁকে মিথ্যাবাদী বলবে (২৮:৩৪)। আবারও জবাবে আসে প্রতিশ্রুতি: তারা তোমাদের দুজনের কাছে পৌঁছাতে পারবে না (২৮:৩৫)। সাদী বলেন, ফেরাউনের কাছে যাওয়ার আগেই তাঁকে এ নিদর্শন দেখানো হলো, যেন তিনি পূর্ণ ইয়াকীন নিয়ে যান, আরও সাহসী ও দৃঢ় হয়ে। ২০:২১ আয়াতে বাগাভী ও কুরতুবী বলেন আরেকটি উদ্দেশ্য: ফেরাউনের সামনে লাঠি ফেলার সময় তিনি যেন তা দেখে ঘাবড়ে না যান।"
+          },
+          {
+            "en": "What can a reader carry away? This promise of safety was made to Musa (AS) by name. We cannot claim it for our own dangers, and a real danger still calls for care and for help. The movement in the verse can be learned, though. When something frightens you away from the place where you were obeying Allah, turn round and come back, weakness and all. Nothing in the verse asks him to explain why he ran. He is called by his name and told to come.",
+            "bn": "পাঠক এখান থেকে কী নিয়ে যাবেন? নিরাপত্তার এই কথা দেওয়া হয়েছিল মূসা (আঃ)-কে, তাঁর নাম ধরে। নিজেদের বিপদে আমরা তা দাবি করতে পারি না। সত্যিকারের বিপদে সাবধান হতে হবে, সাহায্যও চাইতে হবে। তবে আয়াতের ভেতরের চলাটুকু শেখা যায়। আল্লাহর আনুগত্যের জায়গা থেকে কোনো কিছু আপনাকে ভয় দেখিয়ে সরিয়ে দিলে ঘুরে দাঁড়ান, দুর্বলতা নিয়েই ফিরে আসুন। কেন দৌড় দিলেন, আয়াতে তাঁকে সে কৈফিয়ত দিতে বলা হয়নি। তাঁকে নাম ধরে ডাকা হয়েছে, আর বলা হয়েছে এসো।"
+          }
+        ]
+      }
+    ]
+  },
   "28:32": {
     "sections": [
       {
