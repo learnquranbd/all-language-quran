@@ -751,6 +751,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "36:13-14": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Example Set Before Them",
+          "bn": "তাদের সামনে রাখা এক দৃষ্টান্ত"
+        },
+        "p": [
+          {
+            "en": "Wa-drib lahum mathalan ashaba l-qaryati idh ja'aha l-mursalun: and set before them an example, the people of the town, when the messengers came to it. 36:12 closed on a register in which everything is counted; 36:13 opens a story. The command is given to the Prophet ﷺ. As for \"them\", at-Tabari says the idolaters of your people, Ibn Kathir says your people who denied you, and as-Sa'di says those who deny your message and turn away your call.",
+            "bn": "ওয়াদরিব লাহুম মাসালান আসহাবাল কারইয়াতি ইয জাআহাল মুরসালূন: তাদের সামনে একটি দৃষ্টান্ত রাখুন, সেই জনপদের লোকদের কথা, যখন তাদের কাছে রাসূলরা এলেন। ৩৬:১২ শেষ হয়েছিল এমন এক কিতাবের কথায়, যেখানে সবকিছু গোনা আছে। ৩৬:১৩ শুরু করে এক কাহিনি। আদেশটা নবী ﷺ-কে। আর 'তাদের' বলতে কারা? তাবারী বলেন, আপনার কওমের মুশরিকরা। ইবন কাসীর বলেন, আপনার কওমের যারা আপনাকে অস্বীকার করেছে। সা'দী বলেন, যারা আপনার রিসালাত অস্বীকার করে আর আপনার দাওয়াত ফিরিয়ে দেয়।"
+          },
+          {
+            "en": "What does it mean to set an example? Al-Baghawi paraphrases: mention to them a likeness of their own state, from the story of the people of the town. Ma'arif al-Qur'an says the expression is generally used to prove something by giving the example of a similar thing. As-Sa'di calls it something for them to take a lesson from, and an admonition if they are granted the way to good. Al-Qurtubi hears the warning in it: let what came upon the deniers of that town not come upon these.",
+            "bn": "দৃষ্টান্ত রাখা মানে কী? বাগাভী বুঝিয়ে বলেন: জনপদবাসীর কাহিনি থেকে তাদের নিজেদের অবস্থার মতো একটা নমুনা তাদের শোনান। মাআরিফুল কুরআন বলে, একই রকম কোনো কিছুর উদাহরণ দিয়ে একটা কথা প্রমাণ করতেই সাধারণত এ বাক্যরীতি ব্যবহার হয়। সা'দীর কথায়, এ থেকে তারা শিক্ষা নেবে, আর কল্যাণের তাওফীক পেলে এটাই তাদের জন্য নসিহত হবে। কুরতুবী এতে সতর্কবাণীও শোনেন: ওই জনপদের অস্বীকারকারীদের উপর যা নেমেছিল, এদের উপরও যেন তা না নামে।"
+          },
+          {
+            "en": "Al-Qurtubi allows two ways of building the sentence. Mathalan, an example, and ashab al-qaryah, the people of the town, may both be objects of the verb. Or the second may stand in place of the first, as if the words were: set before them the example of the people of the town. Either way, the town itself is put in front of the listener, and he is left to see the likeness.",
+            "bn": "বাক্যটার গঠন কুরতুবী দুই ভাবে বোঝান। মাসালান, অর্থাৎ দৃষ্টান্ত, আর আসহাবাল কারইয়াহ, অর্থাৎ জনপদের লোকেরা, দুটোই হতে পারে ক্রিয়ার কর্ম। অথবা দ্বিতীয়টা এসেছে প্রথমটার জায়গায়। তখন কথাটা দাঁড়ায়: তাদের সামনে জনপদবাসীর দৃষ্টান্ত রাখুন। যেভাবেই পড়ি, শ্রোতার সামনে এনে দাঁড় করানো হচ্ছে জনপদটাকেই। মিলটা খুঁজে নেওয়ার ভার তার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Town Left Without a Name",
+          "bn": "যে জনপদের নাম বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "Neither verse says which town this was. The reports that name Antioch, and the reasons for doubting them, are set out in the reflection on 36:16. The commentaries on 36:13 add a few more voices. At-Tabari has 'Ikrimah's answer in a single word: Antioch. Ibn Kathir says the same is related from Buraydah ibn al-Husayb (RA), 'Ikrimah, Qatadah and az-Zuhri. Al-Baghawi states the name outright. Yet in that same comment Ibn Kathir notes that some of the imams found it difficult, and he promises to say why once the story is finished.",
+            "bn": "কোন জনপদ, দুই আয়াতের কোনোটিই তা বলে না। যেসব বর্ণনায় আন্তাকিয়ার নাম আসে, আর যেসব কারণে তাতে আপত্তি উঠেছে, তার আলোচনা আছে ৩৬:১৬-এ। ৩৬:১৩-এর তাফসীরে আরও কয়েকজনের কথা পাওয়া যায়। তাবারী ইকরিমার জবাব আনেন এক শব্দে: আন্তাকিয়া। ইবন কাসীর বলেন, একই কথা বর্ণিত হয়েছে বুরাইদা ইবনুল হুসাইব (রাঃ), ইকরিমা, কাতাদা ও যুহরী থেকে। বাগাভী সরাসরিই এ নাম বলেন। তবু ওই একই জায়গায় ইবন কাসীর জানান, কোনো কোনো ইমামের কাছে এতে খটকা লেগেছে। কারণটা তিনি কাহিনি শেষ হলে বলবেন বলে কথা দেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an takes a longer road to a simple end. Leaning partly on a geographer's account of Antioch, it first finds that town likely. Then it gives Ibn Kathir's doubts, and notes that the author of Fath-ul-Mannan answered them, without repeating the answers. The easiest way out, it says, is that of Maulana Ashraf Thanavi: understanding these verses does not depend on locating the town, and since the Qur'an has kept it ambiguous, there is no need to labour over it. It adds a saying of the early generations, to leave ambiguous what Allah has left ambiguous.",
+            "bn": "মাআরিফুল কুরআন লম্বা পথ ঘুরে সহজ একটা কথায় পৌঁছায়। একজন ভূগোলবিদের লেখা আন্তাকিয়ার বিবরণের উপর কিছুটা ভর করে প্রথমে ওই শহরকেই সম্ভাব্য মনে করে। তারপর ইবন কাসীরের আপত্তি তুলে ধরে। সঙ্গে জানায়, ফাতহুল মান্নানের লেখক এসবের জবাব দিয়েছেন, তবে জবাবগুলো সেখানে তুলে দেওয়া হয়নি। সবচেয়ে সহজ সমাধান হিসেবে আনে মাওলানা আশরাফ থানভীর কথা: এ আয়াতগুলো বুঝতে জনপদটা কোথায় তা জানা জরুরি নয়। কুরআন যখন তা অস্পষ্ট রেখেছে, তখন এ নিয়ে এত খাটুনিরও দরকার নেই। শেষে জুড়ে দেয় পূর্বসূরিদের একটা কথা, আল্লাহ যা অস্পষ্ট রেখেছেন, তোমরাও তা অস্পষ্ট রাখো।"
+          },
+          {
+            "en": "As-Sa'di's warning against this search is told at 36:16. The same note on 36:13 goes on to say what is gained by letting it go. By keeping to what is established, he says, the soul grows pure and knowledge increases. A person without knowledge supposes that it increases by repeating opinions that have no proof behind them, when all they bring is a confused mind and the habit of dealing in doubtful things. So the missing name is no hole in the story. The lesson is complete without it.",
+            "bn": "এ খোঁজাখুঁজি নিয়ে সা'দীর সতর্কবাণী আছে ৩৬:১৬-এর আলোচনায়। ৩৬:১৩-এর ওই একই ব্যাখ্যায় তিনি আরও বলেন, এটা ছেড়ে দিলে কী লাভ। যা প্রমাণিত, তার সঙ্গে থাকলে মন পবিত্র হয়, জ্ঞানও বাড়ে। যে জানে না সে ভাবে, দলিলহীন নানা মত আওড়ালেই বুঝি জ্ঞান বাড়ে। অথচ তাতে মেলে শুধু মনের বিভ্রান্তি আর সন্দেহজনক বিষয়ে পড়ে থাকার অভ্যাস। তাই নামটা না থাকায় কাহিনিতে কোনো ফাঁক পড়েনি। নাম ছাড়াই শিক্ষাটা পুরো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Stands Behind We Sent",
+          "bn": "'আমি পাঠালাম' কথার পেছনে কে"
+        },
+        "p": [
+          {
+            "en": "In 36:14 the verb is arsalna, We sent. Did Allah send these messengers directly, or did 'Isa (AS) send them by His command? The two sides, and what each makes of this verb, are set out at 36:16. Here it is enough to add where a few voices stand. At-Tabari records both views on 36:13 and states no choice there or on 36:14. As-Sa'di writes that they were messengers from Allah. Ibn Kathir's abridged English edition carries Abu al-'Aliyah's reading of their words: sent to you from your Lord, who created you and commands you to worship Him alone.",
+            "bn": "৩৬:১৪-এর ক্রিয়াটি আরসালনা, আমি পাঠালাম। এ রাসূলদের কি আল্লাহ সরাসরি পাঠিয়েছিলেন, নাকি তাঁর আদেশে পাঠিয়েছিলেন ঈসা (আঃ)? দুই পক্ষের কথা, আর এ ক্রিয়াকে কে কীভাবে বোঝেন, তার আলোচনা আছে ৩৬:১৬-এ। এখানে শুধু কয়েকজনের অবস্থান যোগ করা যায়। তাবারী ৩৬:১৩-এ দুটো মতই লেখেন, কিন্তু সেখানে বা ৩৬:১৪-এ কোনোটা বেছে নেওয়ার কথা বলেন না। সা'দী লেখেন, তাঁরা আল্লাহর পক্ষ থেকে আসা রাসূল। ইবন কাসীরের সংক্ষেপিত ইংরেজি সংস্করণে রাসূলদের কথার অর্থ আসে আবুল আলিয়া থেকে: আমরা প্রেরিত তোমাদের রবের কাছ থেকে, যিনি তোমাদের সৃষ্টি করেছেন আর কেবল তাঁরই ইবাদত করতে আদেশ দেন।"
+          },
+          {
+            "en": "Ibn Kathir keeps his promise in his comment on 36:29. There he gives three reasons for doubting that the town was Antioch and the three were envoys of the Messiah (AS): the plain sense of the story, the history of that city, and the time of the disciples, after the Torah. The reflection on 36:16 sets each of them out. Two details can be added. The early saying behind his third reason, he notes, was given on 28:43. And he writes Allah knows best within the first reason, after the second, and again at the close. The reasons are his, and so is that caution.",
+            "bn": "ইবন কাসীর কথা রাখেন ৩৬:২৯-এর ব্যাখ্যায়। জনপদটি আন্তাকিয়া আর তিনজন মসীহ (আঃ)-এর দূত, এ কথায় তাঁর আপত্তির তিনটি কারণ তিনি সেখানে দেন: কাহিনির সোজা অর্থ, ওই শহরের ইতিহাস, আর হাওয়ারীদের সময়, যা তাওরাতের পরে। ৩৬:১৬-এর আলোচনায় প্রতিটি কারণ খুলে বলা আছে। এখানে দুটি কথা যোগ করা যায়। তৃতীয় কারণের পেছনে পূর্বসূরিদের যে কথা, তিনি জানান তা বলা হয়েছিল ২৮:৪৩-এর ব্যাখ্যায়। আর 'আল্লাহই ভালো জানেন' কথাটা তিনি লেখেন প্রথম কারণের ভেতরে, দ্বিতীয়টির পরে, আবার একেবারে শেষে। যুক্তিগুলো তাঁর নিজের, এই সতর্কতাও তাঁরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Came, Two Were Denied",
+          "bn": "দুজন এলেন, দুজনকেই অস্বীকার"
+        },
+        "p": [
+          {
+            "en": "Both verses use the small word idh, when. The first tells the arrival from the town's side: the messengers came to it. The second goes back and tells it from the side of Him who sent them: when We sent to them two. Only here does a number appear. At-Tabari says the two were calling the people to Allah. The Muyassar says they were sent to call them to faith in Allah and to leave the worship of anything else.",
+            "bn": "দুই আয়াতেই আছে ছোট্ট শব্দ 'ইয', যখন। প্রথম আয়াত আগমনের কথা বলে জনপদের দিক থেকে: তাদের কাছে রাসূলরা এলেন। দ্বিতীয় আয়াত একটু পেছনে গিয়ে সেই একই কথা বলে যিনি পাঠিয়েছেন তাঁর দিক থেকে: যখন আমি তাদের কাছে দুজনকে পাঠালাম। সংখ্যা প্রথম আসে এখানেই। তাবারী বলেন, দুজন লোকদের আল্লাহর দিকে ডাকছিলেন। মুয়াসসার বলে, তাঁদের পাঠানো হয়েছিল আল্লাহর উপর ঈমানের দিকে ডাকতে, আর তিনি ছাড়া অন্য সবকিছুর ইবাদত ছাড়াতে।"
+          },
+          {
+            "en": "The answer comes in one Arabic word, fa-kadhdhabuhuma: and they denied them both. Ibn Kathir hears haste in it; they hurried, he says, to call them liars. The verse adds nothing else about what was done to the two. Reports fill the space with names for the messengers, a king, a beating and a prison, but they do not agree with one another, and nothing here rests on them. 36:16 shows how far apart they stand. What the Qur'an itself puts on record is the denial.",
+            "bn": "জবাব আসে আরবির একটিমাত্র শব্দে: ফাকাযযাবূহুমা, অর্থাৎ তারা দুজনকেই মিথ্যাবাদী বলল। ইবন কাসীর এতে তাড়াহুড়া দেখতে পান। তাঁর কথায়, তারা দেরি না করেই দুজনকে মিথ্যাবাদী বলে বসে। দুজনের সঙ্গে আর কী করা হয়েছিল, আয়াত তা বলে না। বর্ণনাগুলো ফাঁকটা ভরে দেয় রাসূলদের নাম, এক রাজা, মারধর আর জেলের কথা দিয়ে। কিন্তু সেগুলো একে অন্যের সঙ্গে মেলে না, তাই এখানকার কোনো কথা সেগুলোর উপর দাঁড়িয়ে নেই। কতটা অমিল, তা দেখা যাবে ৩৬:১৬-এর আলোচনায়। কুরআন নিজে যা লিখে রেখেছে, তা ওই অস্বীকারটুকু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made Strong by a Third",
+          "bn": "তৃতীয়জনে বাড়ল শক্তি"
+        },
+        "p": [
+          {
+            "en": "Then fa-'azzazna bi-thalithin: so We strengthened with a third. At-Tabari explains it as We made the two firm with a third and gave them strength by him. From Mujahid he relays two glosses, We made firm and We increased. Ibn Zayd says: We made them three, and that is the strengthening, for the word means strength. Ibn Kathir writes that Allah supported the two and braced their backs with a third messenger. The first two were not withdrawn or replaced. Someone was sent to stand with them.",
+            "bn": "তারপর ফাআযযাযনা বিসালিস: তখন আমি তৃতীয় একজন দিয়ে শক্তি বাড়ালাম। তাবারী ব্যাখ্যা করেন, আমি তৃতীয়জনকে দিয়ে দুজনকে মজবুত করলাম, তাঁকে দিয়ে তাঁদের শক্তি জোগালাম। মুজাহিদ থেকে তিনি দুটি অর্থ আনেন: আমি মজবুত করলাম, আর আমি বাড়িয়ে দিলাম। ইবন যায়েদ বলেন, আমি তাঁদের তিনজন করে দিলাম, এটাই সেই শক্তি বাড়ানো, কারণ শব্দটার মানেই শক্তি। ইবন কাসীর লেখেন, তৃতীয় একজন রাসূল দিয়ে আল্লাহ দুজনকে শক্তি দিলেন, তাঁদের পিঠ মজবুত করলেন। প্রথম দুজনকে ফিরিয়ে নেওয়া হয়নি, বদলানোও হয়নি। তাঁদের পাশে দাঁড়াতে আরেকজনকে পাঠানো হয়েছে।"
+          },
+          {
+            "en": "The Arabic does not say whom or what was strengthened. Most of the commentaries read here supply the two messengers. Al-Qurtubi supplies the message: We strengthened and made firm the message with a third. As-Sa'di gives the purpose in two phrases. First comes care from Allah for them, where the Arabic pronoun can mean the messengers or the people of the town. The other is the establishing of the proof, by messengers coming to the town in succession. That second phrase shows what the refusal was met with: the town was given a further chance to hear.",
+            "bn": "কাকে বা কোন জিনিসকে শক্তিশালী করা হলো, আরবি বাক্যে তা বলা নেই। এখানে পড়া বেশির ভাগ তাফসীর সেখানে বসায় দুই রাসূলকে। কুরতুবী বসান বার্তাটাকে: আমি তৃতীয়জনকে দিয়ে রিসালাতকে জোরদার ও মজবুত করলাম। সা'দী উদ্দেশ্যটা বলেন দুটি কথায়। এক, এতে ছিল আল্লাহর যত্ন। যত্নটা কাদের প্রতি? আরবি সর্বনামটা রাসূলদেরও বোঝাতে পারে, জনপদের লোকদেরও। দুই, জনপদের কাছে একের পর এক রাসূল পাঠিয়ে প্রমাণ পূর্ণ করা। দ্বিতীয় কথাটা থেকে বোঝা যায়, প্রত্যাখ্যানের জবাবে কী এসেছিল। জনপদকে শোনার আরও সুযোগ দেওয়া হলো।"
+          },
+          {
+            "en": "The Qur'an speaks this way elsewhere. Musa (AS) asks for his brother Harun (AS) with the words ushdud bihi azri, strengthen my back through him (20:31), and is told sanashuddu 'adudaka bi-akhika, We will strengthen your arm through your brother (28:35). This comparison is our own; none of the commentaries read here draws it on these verses. Nor does any of them attach a hadith to the pair. A general narration, not tied to them, is in Sahih al-Bukhari (481) from Abu Musa (RA): it likens believers to a structure whose parts hold one another firm. Its wording is given in the reflection on 5:55.",
+            "bn": "কুরআনে এমন কথা অন্য জায়গাতেও আছে। মূসা (আঃ) ভাই হারূন (আঃ)-কে চেয়ে বলেন, উশদুদ বিহী আযরী, তাকে দিয়ে আমার পিঠ মজবুত করুন (২০:৩১)। জবাবে তাঁকে বলা হয়, সানাশুদ্দু আদুদাকা বিআখীকা, আমি তোমার ভাইকে দিয়ে তোমার বাহু শক্তিশালী করব (২৮:৩৫)। এ তুলনা আমাদের নিজেদের, এখানে পড়া কোনো তাফসীর এ দুই আয়াতে তা করেনি। কোনো হাদীসও সেগুলো এ দুই আয়াতের সঙ্গে যুক্ত করেনি। আয়াতের সঙ্গে যুক্ত নয় এমন একটা সাধারণ বর্ণনা আছে সহীহ বুখারীতে (৪৮১), আবু মূসা (রাঃ) থেকে। সেখানে মুমিনদের তুলনা এমন এক ইমারতের সঙ্গে, যার এক অংশ আরেক অংশকে মজবুত রাখে। মূল ভাষ্যটি আছে ৫:৫৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Doubled Letter, Two Readings",
+          "bn": "এক হরফে দুই কিরাআত"
+        },
+        "p": [
+          {
+            "en": "The verb is recited in two ways. Most readers double its middle letter, fa-'azzazna. The other reading has it single, fa-'azazna. At-Tabari attributes the single letter to 'Asim; al-Qurtubi and al-Baghawi attribute it to Abu Bakr's transmission from 'Asim. For at-Tabari the two differ in sense: doubled, it means We strengthened; single, it means We overcame. He prefers the doubled form, because the authorities among the readers agree on it, and because We overcame, he says, does not carry much meaning in this place.",
+            "bn": "ক্রিয়াটি দুভাবে পড়া হয়। বেশির ভাগ কারী মাঝের হরফে তাশদীদ দিয়ে পড়েন, ফাআযযাযনা। অন্য কিরাআতে তাশদীদ নেই, ফাআযাযনা। তাবারী এই তাশদীদহীন পাঠ আসিমের বলে উল্লেখ করেন। কুরতুবী ও বাগাভী বলেন, এটি আসিম থেকে আবু বকরের বর্ণনা। তাবারীর কাছে দুই পাঠের অর্থ আলাদা। তাশদীদসহ মানে আমি শক্তি বাড়ালাম, তাশদীদ ছাড়া মানে আমি পরাভূত করলাম। তিনি তাশদীদের পাঠ বেছে নেন, কারণ কারীদের মধ্যে যাঁদের পাঠ দলিল হিসেবে মানা হয়, তাঁরা এতে একমত। আর তাঁর কথায়, এ জায়গায় 'পরাভূত করলাম' তেমন অর্থ বহন করে না।"
+          },
+          {
+            "en": "Al-Qurtubi hears less distance between them. He cites al-Jawhari, that the word is said light or doubled and means We strengthened and made firm, and a line of poetry on which, he says, the two readings share one meaning. He then records the other view: the light form means We overcame, as in 38:23, wa-'azzani fi l-khitab, he overpowered me in speech. Al-Baghawi follows the same order, the shared meaning first and overcoming after it. The disagreement is over the lighter form; the doubled one all three read as strengthening.",
+            "bn": "কুরতুবীর কাছে দূরত্বটা এত বেশি নয়। তিনি জাওহারীর কথা আনেন: শব্দটা তাশদীদসহ ও তাশদীদ ছাড়া দুভাবেই বলা হয়, অর্থ আমি শক্তি দিলাম ও মজবুত করলাম। একটি কবিতার চরণও আনেন, যার ভিত্তিতে তিনি বলেন দুই কিরাআতের অর্থ এক। তারপর লেখেন অন্য মতটা: তাশদীদ ছাড়া মানে আমি পরাভূত করলাম, যেমন ৩৮:২৩-এ ওয়া আযযানী ফিল খিতাব, সে কথায় আমাকে হারিয়ে দিয়েছে। বাগাভীও একই ক্রমে এগোন, আগে অভিন্ন অর্থ, পরে পরাভূত করার অর্থ। মতভেদটা শুধু তাশদীদহীন পাঠ নিয়ে। তাশদীদসহ পাঠের অর্থ তিনজনের কাছেই শক্তি বাড়ানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Messengers, One Sentence",
+          "bn": "তিন রাসূলের একটাই কথা"
+        },
+        "p": [
+          {
+            "en": "Fa-qalu inna ilaykum mursalun: and they said, we have been sent to you. The verb is now plural, and at-Tabari and the Muyassar both say the speakers are all three. At-Tabari fills out what they were sent with: that you worship Allah alone, with no partner, and have nothing more to do with the gods and idols you serve. The verse gives the third messenger no separate speech. He adds his voice to what the two had already been denied for saying.",
+            "bn": "ফাকালূ ইন্না ইলাইকুম মুরসালূন: তাঁরা বললেন, আমরা তোমাদের কাছে প্রেরিত। ক্রিয়াটি এবার বহুবচন। তাবারী ও মুয়াসসার দুজনেই বলেন, কথাটা তিনজনেরই। কী নিয়ে তাঁরা প্রেরিত, তাবারী তা খুলে বলেন: তোমরা কেবল আল্লাহর ইবাদত করবে, তাঁর কোনো শরিক নেই, আর যেসব উপাস্য ও মূর্তির পূজা করো সেগুলোর সঙ্গে সম্পর্ক ছিন্ন করবে। তৃতীয় রাসূলের আলাদা কোনো কথা আয়াত জানায় না। যে কথা বলায় দুজনকে মিথ্যাবাদী বলা হয়েছিল, সেই কথাতেই তিনি নিজের কণ্ঠ মেলান।"
+          },
+          {
+            "en": "The story runs on to 36:29, and these two verses are only its first scene. The town's answer comes in 36:15 and the messengers' reply in 36:16. The talk of bad omens follows in 36:18 and 36:19, and the man who came running begins to speak in 36:20. The reflections on 36:23, 36:25 and 36:26 follow him, and those on 36:28 and 36:29 tell the town's end. Here three voices have spoken, and nobody has yet replied.",
+            "bn": "কাহিনি এগিয়ে যায় ৩৬:২৯ পর্যন্ত, এ দুই আয়াত তার প্রথম দৃশ্য মাত্র। জনপদের জবাব আসে ৩৬:১৫-এ, আর রাসূলদের উত্তর ৩৬:১৬-এ। অশুভ লক্ষণের কথা ওঠে ৩৬:১৮ ও ৩৬:১৯-এ। ছুটে আসা মানুষটি কথা শুরু করেন ৩৬:২০-এ। তাঁর কথা আর তাঁকে যা বলা হয়েছিল, তার আলোচনা আছে ৩৬:২৩, ৩৬:২৫ ও ৩৬:২৬-এ। জনপদের পরিণতির আলোচনা ৩৬:২৮ ও ৩৬:২৯-এ। এখানে কথা বলেছেন তিনজন, জবাব এখনো কেউ দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Example, Not an Accusation",
+          "bn": "এ দৃষ্টান্ত, কারও বিরুদ্ধে অভিযোগ নয়"
+        },
+        "p": [
+          {
+            "en": "This has to be said plainly. These verses describe one town's people denying the messengers sent to them. They license nothing against any living person or community: not the people of Antioch today, not Christians, not the people of any city or faith. The town itself is disputed, and the Qur'an does not name it. On the view that links the story to 'Isa (AS), the messengers it honours were his own disciples. Whoever turns this example into a charge against a neighbour has left what the verse says.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ দুই আয়াতে আছে একটি জনপদের লোকদের কথা, যারা তাদের কাছে পাঠানো রাসূলদের অস্বীকার করেছিল। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের আন্তাকিয়ার মানুষের বিরুদ্ধে নয়, খ্রিষ্টানদের বিরুদ্ধে নয়, কোনো শহর বা ধর্মের মানুষের বিরুদ্ধেই নয়। জনপদটা কোনটি, তা নিয়েই মতভেদ আছে, আর কুরআন তার নাম বলেনি। যে মতে কাহিনিটি ঈসা (আঃ)-এর সঙ্গে যুক্ত, সে মতে এখানে সম্মানিত রাসূলরা তাঁরই হাওয়ারী। এ দৃষ্টান্তকে যে প্রতিবেশীর বিরুদ্ধে অভিযোগ বানায়, সে আয়াতের কথা ছেড়ে অন্য দিকে চলে গেছে।"
+          },
+          {
+            "en": "The example was set for its listeners to see themselves in, and it offers a reader two places to stand. The first is beside the messengers. If someone near you is carrying a true word alone and being brushed aside, you can come and say it with them. The second is inside the town. When the same reminder comes from a second person, and then a third, that is the moment to stop calling it an annoyance and ask what it has been trying to tell you.",
+            "bn": "দৃষ্টান্তটা রাখা হয়েছে যাতে শ্রোতা এতে নিজেকে দেখতে পায়। পাঠক এখানে দুই জায়গায় দাঁড়াতে পারেন। প্রথমটা রাসূলদের পাশে। আপনার কাছের কেউ যদি একা একটা সত্য কথা বয়ে বেড়ান আর লোকে তাঁকে পাত্তা না দেয়, আপনি গিয়ে তাঁর সঙ্গে গলা মেলাতে পারেন। দ্বিতীয়টা জনপদের ভেতরে। একই নসিহত যখন দ্বিতীয় একজনের মুখে আসে, তারপর তৃতীয়জনের মুখেও, তখন আর বিরক্ত হওয়ার সময় নয়। তখন নিজেকে জিজ্ঞেস করার সময়, কথাটা এতদিন ধরে আমাকে কী বলতে চাইছে।"
+          }
+        ]
+      }
+    ]
+  },
   "36:16": {
     "sections": [
       {

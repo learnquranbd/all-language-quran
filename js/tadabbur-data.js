@@ -69563,6 +69563,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you forget a promise, admit it plainly and ask for patience; and when someone admits a first slip to you, make their way easy and go on together.",
     "lessonBn": "ওয়াদা ভুলে গেলে সোজাসুজি স্বীকার করে একটু ধৈর্য চান। আর কেউ তার প্রথম ভুল আপনার কাছে স্বীকার করলে তার পথ সহজ করে দিন, একসঙ্গে এগিয়ে যান।"
+  },
+  "36:13-14": {
+    "reflectionEn": "Two messengers came to a town, and the town called them liars. What came next was neither silence nor instant ruin. It was a third messenger. Then all three stood together and said one plain sentence: we have been sent to you. The Qur'an gives no name for the town and none for the three. It gives what a reader can use: a true word was refused, support was sent, and the word was said again. I can find myself on either side of that street. Some days I carry something true and am waved away. Other days I am the town, hearing from a second and a third voice what I would not take from the first. Whose voice am I still sending back?",
+    "reflectionBn": "এক জনপদে দুজন রাসূল এলেন, আর লোকেরা তাঁদের মিথ্যাবাদী বলল। এরপর নীরবতাও নামেনি, সঙ্গে সঙ্গে ধ্বংসও আসেনি। এলেন তৃতীয় একজন রাসূল। তারপর তিনজন একসঙ্গে দাঁড়িয়ে সোজা একটা কথা বললেন: আমরা তোমাদের কাছে প্রেরিত। কুরআন জনপদের নাম বলেনি, তিনজনের নামও না। বলেছে সেটুকু, যা পাঠকের কাজে লাগে। সত্য কথা ফিরিয়ে দেওয়া হলো, সাহায্য পাঠানো হলো, কথাটা আবার বলা হলো। এই পথের দুই পাশেই আমি নিজেকে খুঁজে পাই। কোনো দিন আমি সত্য কথা নিয়ে যাই, আর লোকে আমাকে ফিরিয়ে দেয়। আবার কোনো দিন আমিই সেই জনপদ। প্রথমজনের মুখে যা মানিনি, তা-ই শুনছি দ্বিতীয় আর তৃতীয়জনের মুখে। কার কথা আমি এখনো ফিরিয়ে দিচ্ছি?",
+    "pointsEn": [
+      "Which reminder has reached me from more than one person lately, and why have I still not acted on it?",
+      "Who near me is carrying a true word alone, and could I be the one who comes to stand beside them?",
+      "When someone tells me something hard, do I weigh it first, or do I hurry to call it false?",
+      "When my own advice is refused, do I go quiet, grow harsh, or say it again calmly with help?",
+      "Do I read stories of people who refused the truth to judge others, or to look at myself?"
+    ],
+    "pointsBn": [
+      "ইদানীং কোন নসিহতটা একাধিক মানুষের মুখে শুনেছি? তবু এখনো কেন তা মেনে কাজ শুরু করিনি?",
+      "আমার আশপাশে কে একা একা সত্য কথা বয়ে বেড়াচ্ছেন? আমি কি গিয়ে তাঁর পাশে দাঁড়াতে পারি?",
+      "কেউ কঠিন কোনো কথা বললে আমি কি আগে ভেবে দেখি, নাকি তাড়াহুড়া করে মিথ্যা বলে উড়িয়ে দিই?",
+      "আমার পরামর্শ কেউ না মানলে আমি কি চুপ হয়ে যাই, রেগে যাই, নাকি কারও সাহায্য নিয়ে শান্তভাবে আবার বলি?",
+      "যারা সত্য ফিরিয়ে দিয়েছিল, তাদের কাহিনি আমি কি অন্যকে বিচার করতে পড়ি, নাকি নিজেকে দেখতে?"
+    ],
+    "lessonEn": "When a true word is refused, stand beside the one who carries it. And when the same reminder reaches you from a second and a third voice, stop and listen.",
+    "lessonBn": "সত্য কথা কেউ ফিরিয়ে দিলে, যিনি তা বয়ে এনেছেন তাঁর পাশে দাঁড়ান। আর একই নসিহত যখন দ্বিতীয় ও তৃতীয় মুখেও শোনেন, তখন থেমে কান দিন।"
   }
 };
 
