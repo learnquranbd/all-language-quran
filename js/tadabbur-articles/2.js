@@ -27803,6 +27803,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:268": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Promises Over One Gift",
+          "bn": "এক দানের উপর দুই ওয়াদা"
+        },
+        "p": [
+          {
+            "en": "Ash-shaytanu ya'idukumu l-faqra wa ya'murukum bi l-fahsha': Satan promises you poverty and commands you to al-fahsha'. Wa-Allahu ya'idukum maghfiratan minhu wa fadla: and Allah promises you forgiveness from Him, and bounty. The whole verse is thirteen Arabic words, and it lays two promises side by side, both addressed to the same people, at the point where something is about to leave the hand. One speaks of what will be lost. The other speaks of what will be covered and what will be given.",
+            "bn": "আশ-শাইতানু ইয়াইদুকুমুল ফাকরা ওয়া ইয়ামুরুকুম বিল ফাহশা: শয়তান তোমাদের দারিদ্র্যের ওয়াদা দেয় আর ফাহশার আদেশ করে। ওয়াল্লাহু ইয়াইদুকুম মাগফিরাতাম মিনহু ওয়া ফাদলা: আর আল্লাহ তোমাদের ওয়াদা দেন তাঁর পক্ষ থেকে মাগফিরাত ও অনুগ্রহের। পুরো আয়াত আরবিতে মাত্র তেরোটি শব্দ, তার ভেতরে দুই ওয়াদা পাশাপাশি। দুটোই বলা হচ্ছে একই মানুষদের, যখন হাত থেকে কিছু বেরিয়ে যাওয়ার মুহূর্ত। একটি শোনায় কী হারাবে। অন্যটি জানায় কী ঢেকে দেওয়া হবে, কী দেওয়া হবে।"
+          },
+          {
+            "en": "The ground was laid in 2:267, where the believers were told to give from what is good and not to pick out the bad. Al-Qurtubi says this verse is joined to what precedes it, and that Satan has a hand in holding people back from spending in the way of Allah. Al-Muyassar makes the link outright: this miserliness, and this choosing of poor goods for charity, come from Satan. At-Tabari hears both charity and the obligatory zakat in it. The grain in 2:261 pictures what giving grows into. Here we are shown what is said to stop it.",
+            "bn": "ভূমিকাটা আছে ২:২৬৭ আয়াতে। সেখানে মুমিনদের বলা হয়েছিল ভালোটা থেকে দিতে, বেছে বেছে খারাপটা নয়। কুরতুবী বলেন, এ আয়াত আগের কথার সঙ্গেই জোড়া, আর আল্লাহর পথে খরচ থেকে মানুষকে পিছিয়ে রাখার কাজে শয়তানের হাত আছে। মুয়াসসার যোগসূত্রটা খুলেই বলে: এই কৃপণতা, আর দানের জন্য এই নিকৃষ্ট জিনিস বাছা, শয়তানের পক্ষ থেকে। তাবারী এতে সদকা আর ফরয যাকাত, দুটোর কথাই শোনেন। ২:২৬১ আয়াতের শস্যদানা দেখায়, দান বেড়ে কী হয়। এখানে দেখানো হচ্ছে, দান ঠেকাতে কী বলা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Threat Worded as a Promise",
+          "bn": "ওয়াদার শব্দে ভয় দেখানো"
+        },
+        "p": [
+          {
+            "en": "Why say promise of a thing nobody wants? Al-Baghawi answers from usage. Arabic says wa'adtuhu khayran, I promised him good, and also wa'adtuhu sharran, I promised him ill. He gives a verse for each: Allah has promised you many gains (48:20), and the Fire, which Allah has promised to those who disbelieve (22:72). Only when neither good nor ill is named do the forms part, wa'adtuhu for good and aw'adtuhu for ill. For al-Qurtubi, a promise left bare is for good, but once the thing promised is named it may be either, and this verse ties the word to both.",
+            "bn": "যে জিনিস কেউ চায় না, তার বেলায় ওয়াদা শব্দটা কেন? বাগাভী জবাব দেন আরবি ভাষার ব্যবহার থেকে। আরবিতে বলা হয় ওয়াআদতুহু খাইরান, তাকে ভালোর ওয়াদা দিলাম। আবার বলা হয় ওয়াআদতুহু শাররান, তাকে মন্দের ওয়াদা দিলাম। প্রতিটির জন্য তিনি একটি করে আয়াত আনেন: আল্লাহ তোমাদের বহু গনিমতের ওয়াদা দিয়েছেন (৪৮:২০), আর আগুন, আল্লাহ যার ওয়াদা দিয়েছেন কাফিরদের (২২:৭২)। ভালো-মন্দ কোনোটার নাম না থাকলে তবেই শব্দ আলাদা হয়, ভালোর জন্য ওয়াআদতুহু, মন্দের জন্য আওআদতুহু। কুরতুবীর কথায়, শুধু ওয়াদা বললে ভালো বোঝায়, কিন্তু কিসের ওয়াদা তা বলা থাকলে ভালোও হতে পারে, মন্দও। এ আয়াতে শব্দটি দুই অর্থেই এসেছে।"
+          },
+          {
+            "en": "So the commentators gloss the verb as yukhawwifukum, he frightens you; al-Baghawi, al-Qurtubi, Ibn Kathir and al-Muyassar all use it. Al-Baghawi puts the message into plain speech: hold on to your wealth, for if you give it in charity you will become poor. Ibn 'Abbas (RA), in at-Tabari, words it much the same: do not spend your wealth, keep it for yourself, for you will need it. Al-Baghawi calls faqr, poverty, a bad state with little in hand, and traces the word to the breaking of the faqar, the bones of the spine.",
+            "bn": "তাই তাফসীরকারেরা ক্রিয়াটির অর্থ করেন ইউখাওউইফুকুম, সে তোমাদের ভয় দেখায়। বাগাভী, কুরতুবী, ইবন কাসীর ও মুয়াসসার সবাই এ শব্দটাই এনেছেন। বাগাভী কথাটা সাদামাটা ভাষায় শোনান: তোমার সম্পদ ধরে রাখো, দান করলে গরিব হয়ে যাবে। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ)-এর কথাও প্রায় তা-ই: সম্পদ খরচ কোরো না, নিজের কাছে রেখে দাও, তোমার লাগবে। আর ফাকর, দারিদ্র্য? বাগাভীর ভাষায় তা হলো খারাপ অবস্থা আর হাতে সামান্য থাকা। শব্দটির মূল তিনি খুঁজে পান ফাকার, মেরুদণ্ডের হাড়, ভেঙে যাওয়ার মধ্যে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Fahsha' Covers Here",
+          "bn": "এখানে ফাহশা বলতে কী"
+        },
+        "p": [
+          {
+            "en": "The second half of Satan's work is an order, and the commentators do not all define it alike. At-Tabari's reading is wide, and it is the only one he gives: he commands you to acts of disobedience to Allah, and to leave obeying Him. Ibn Kathir is as wide. Along with forbidding you to spend for fear of want, he says, Satan orders you to sins, misdeeds, forbidden things and opposition to the Creator. Al-Muyassar mentions the lure to miserliness first, and then words the order itself as sins and opposing Allah.",
+            "bn": "শয়তানের কাজের দ্বিতীয় ভাগ হলো আদেশ, আর সেটার সংজ্ঞা সবাই একভাবে দেন না। তাবারীর ব্যাখ্যা ব্যাপক, আর তিনি এই একটিই দেন: সে তোমাদের আদেশ করে আল্লাহর নাফরমানি করতে আর তাঁর আনুগত্য ছেড়ে দিতে। ইবন কাসীরের ব্যাখ্যাও ততটাই ব্যাপক। তিনি বলেন, অভাবের ভয় দেখিয়ে খরচ করতে নিষেধ করার সঙ্গে সঙ্গে শয়তান আদেশ করে গুনাহ, অপরাধ, হারাম কাজ আর স্রষ্টার বিরোধিতার। মুয়াসসার আগে বলে কৃপণতার লোভ দেখানোর কথা, তারপর আদেশটিকে বলে গুনাহ ও আল্লাহর বিরোধিতার আদেশ।"
+          },
+          {
+            "en": "Al-Baghawi reads the word by its surroundings: miserliness, and withholding zakat. He then reports al-Kalbi's remark that every fahsha' in the Qur'an is zina, unlawful intercourse, except this one. Al-Qurtubi's own gloss is wide, sins and spending on sins. After it, under the words it was said, he passes on a reading close to al-Baghawi's: he orders you not to give charity, so that you disobey and cut ties with one another. As-Sa'di does not define the word; he says that Satan orders you to hold back. This page reports both readings and chooses neither.",
+            "bn": "বাগাভী শব্দটি পড়েন চারপাশের কথা ধরে: কৃপণতা, আর যাকাত আটকে রাখা। এরপর কালবীর একটি কথা আনেন, কুরআনে যত জায়গায় ফাহশা এসেছে সব জায়গায় অর্থ যিনা, শুধু এখানে ছাড়া। কুরতুবীর নিজের ব্যাখ্যা ব্যাপক: গুনাহ, আর গুনাহর কাজে খরচ। এরপর 'বলা হয়' কথাটি দিয়ে তিনি বাগাভীর কাছাকাছি একটি ব্যাখ্যা জানান: সে আদেশ করে যেন সদকা না দাও, ফলে নাফরমানি করো আর একে অন্যের সঙ্গে সম্পর্ক ছিন্ন করো। সা'দী শব্দটির সংজ্ঞা দেন না; বলেন, শয়তান তোমাদের হাত গুটিয়ে রাখতে আদেশ করে। এ লেখা দুটো ব্যাখ্যাই তুলে ধরে, কোনোটি বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forgiveness Set Against the Sin",
+          "bn": "গুনাহর জবাবে মাগফিরাত"
+        },
+        "p": [
+          {
+            "en": "Against the two things from Satan stand two from Allah. Ibn 'Abbas (RA) counts them that way, in at-Tabari and in al-Qurtubi: two from Allah and two from Satan. At-Tabari's report has him add that the forgiveness is for these sins. Qatada, in at-Tabari, matches them one to one: forgiveness for your fahsha', and bounty for your poverty. Ibn Kathir keeps the same balance, forgiveness facing what Satan ordered, and bounty facing the poverty he frightened you with.",
+            "bn": "শয়তানের দুই জিনিসের বিপরীতে আল্লাহর পক্ষ থেকেও দুই। ইবন আব্বাস (রাঃ) এভাবেই গোনেন, তাবারী ও কুরতুবী দুজনের বর্ণনায়: দুটি আল্লাহর পক্ষ থেকে, দুটি শয়তানের পক্ষ থেকে। তাবারীর বর্ণনায় তিনি আরও বলেন, মাগফিরাত এই গুনাহগুলোর জন্য। একই গ্রন্থে কাতাদা একটির সঙ্গে একটি মিলিয়ে দেন: তোমাদের ফাহশার জন্য মাগফিরাত, আর তোমাদের দারিদ্র্যের জন্য অনুগ্রহ। ইবন কাসীরও এই ভারসাম্য রাখেন। শয়তান যার আদেশ করেছিল তার মুখোমুখি মাগফিরাত, আর যে দারিদ্র্যের ভয় দেখিয়েছিল তার মুখোমুখি অনুগ্রহ।"
+          },
+          {
+            "en": "What is this forgiveness? At-Tabari starts from covering: Allah promises to veil your fahsha' by pardoning you its punishment, and so He forgives your sins through the charity you give. Al-Qurtubi too says that maghfira is covering, over His servants in this world and the next. Al-Baghawi and al-Muyassar say simply that it is for your sins. As-Sa'di joins to the forgiving of sins a cleansing of faults. The reflection on 2:271 returns to charity and the removal of sins.",
+            "bn": "এই মাগফিরাত কী? তাবারী শুরু করেন ঢেকে দেওয়া থেকে: আল্লাহ ওয়াদা দেন, শাস্তি মাফ করে তোমাদের ফাহশা ঢেকে দেবেন, আর যে সদকা তোমরা দাও তার বদৌলতে তোমাদের গুনাহ ক্ষমা করবেন। কুরতুবীও বলেন, মাগফিরাত মানে বান্দাদের দোষ ঢেকে রাখা, দুনিয়ায় ও আখিরাতে। বাগাভী ও মুয়াসসার সোজা কথায় বলেন, তোমাদের গুনাহর জন্য। সা'দী গুনাহ মাফের সঙ্গে যোগ করেন দোষত্রুটি থেকে পরিচ্ছন্ন করার কথা। সদকা আর গুনাহ মোচনের কথা আবার আসে ২:২৭১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far the Bounty Reaches",
+          "bn": "অনুগ্রহ কতদূর পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "On fadl, bounty, the commentators part a little. Some explain it as provision. Ibn 'Abbas (RA) says: in provision. Al-Baghawi says provision in place of what was given, and al-Muyassar ample provision. At-Tabari, giving his one reading, says that Allah will replace your charity, favour you from His gifts and widen your provision. Others reach further. For al-Qurtubi it is provision in this world, with ample room and bliss in the next. For as-Sa'di it is kindness in both: a swift replacement, an opened breast, delight of heart, spirit and grave, and the reward paid in full on the Day of Resurrection. This page does not choose.",
+            "bn": "ফাদল বা অনুগ্রহ নিয়ে তাফসীরকারদের কথায় কিছুটা তফাত আছে। কেউ কেউ একে রিযক দিয়ে ব্যাখ্যা করেন। ইবন আব্বাস (রাঃ) বলেন, রিযকে অনুগ্রহ। বাগাভী বলেন, যা দেওয়া হলো তার বদলে রিযক, আর মুয়াসসার বলে প্রশস্ত রিযক। তাবারী এখানে একটিই ব্যাখ্যা দেন: আল্লাহ তোমাদের সদকার বদলা দেবেন, নিজের দান থেকে অনুগ্রহ করবেন, রিযক বাড়িয়ে দেবেন। অন্যরা আরও দূরে যান। কুরতুবীর কাছে তা দুনিয়ায় রিযক, আর আখিরাতে প্রশস্ততা ও নিয়ামত। সা'দীর কাছে তা দুই জগতেরই ইহসান: দ্রুত বদলা, বুকের প্রশস্ততা, অন্তর, রূহ ও কবরের সুখ, আর কিয়ামতের দিন পুরো সওয়াব। এ লেখা কোনোটি বেছে নেয় না।"
+          },
+          {
+            "en": "Of all this, al-Qurtubi adds, Allah has given His promise. In the same discussion he cites 34:39, where whatever is spent is replaced. The reflection on 34:39 asks when that replacement comes, and carries an early caution against spending without measure on the strength of it. Whose wealth it is to begin with is the subject of 57:7. This verse itself names no amount for the bounty, and no date.",
+            "bn": "কুরতুবী যোগ করেন, এ সবকিছুর ওয়াদাই আল্লাহ দিয়েছেন। একই আলোচনায় তিনি ৩৪:৩৯ আয়াত আনেন, যেখানে আছে, যা খরচ করা হয় তার বদলা দেওয়া হয়। সে বদলা কখন আসে, সেই প্রশ্ন তোলা হয়েছে ৩৪:৩৯ আয়াতের আলোচনায়। সেখানে আগের যুগের একটি সাবধানবাণীও আছে, বদলার ভরসায় কেউ যেন বেহিসাব খরচ না করে। সম্পদটা গোড়ায় কার, সে কথা ৫৭:৭ আয়াতের বিষয়। আর এ আয়াত নিজে অনুগ্রহের কোনো অঙ্ক বলে না, কোনো তারিখও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Caller Am I Leaning Towards?",
+          "bn": "কোন ডাকের দিকে ঝুঁকছি?"
+        },
+        "p": [
+          {
+            "en": "One narration is tied to this verse directly, since it ends by reciting it. At-Tirmidhi records it (2988) from 'Abdullah ibn Mas'ud (RA), raised to the Prophet ﷺ; its topic is the prompting of the devil and the prompting of the angel. He grades it hasan gharib. At-Tabari also carries it as 'Abdullah's own words. Because its collector calls it gharib, it is only mentioned here, and nothing below rests on it.",
+            "bn": "একটি বর্ণনা সরাসরি এ আয়াতের সঙ্গে যুক্ত, কারণ তা শেষ হয় এ আয়াত তিলাওয়াত দিয়ে। তিরমিযী তা বর্ণনা করেন (২৯৮৮) আবদুল্লাহ ইবন মাসউদ (রাঃ) থেকে, নবী ﷺ-এর কথা হিসেবে। বিষয় শয়তানের প্ররোচনা আর ফেরেশতার প্রেরণা। তিনি একে হাসান গরীব বলেন। তাবারী এটি আবদুল্লাহর নিজের কথা হিসেবেও আনেন। সংকলক নিজে গরীব বলেছেন, তাই এখানে শুধু উল্লেখ করা হলো, নিচের কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "As-Sa'di hands the reader the question. Satan's warning, he says, is no sincere advice but the utmost deceit, and he cites 35:6. Then: let the servant look at himself, towards which of the two callers does he lean? Ma'arif al-Qur'an describes someone obsessed with the idea that charity will make him poor, who even after hearing Allah's warning turns from His promise and relies on Satan's. It traces that fear to Satan. The opposite thought, that sins will be forgiven and wealth increased, it traces to Allah, and says he should be grateful to Him for it.",
+            "bn": "প্রশ্নটা পাঠকের হাতে তুলে দেন সা'দী। তিনি বলেন, শয়তানের এই সতর্ক করা কোনো হিতোপদেশ নয়, চরম ধোঁকা। এ প্রসঙ্গে তিনি ৩৫:৬ আয়াত আনেন। তারপর বলেন, বান্দা নিজের দিকে তাকিয়ে দেখুক, দুই আহ্বানকারীর কার দিকে সে ঝুঁকছে। মাআরিফুল কুরআন এমন একজনের কথা বলে, যাকে পেয়ে বসেছে এই চিন্তা যে দান করলে সে গরিব হয়ে যাবে। আল্লাহর সতর্কবাণী শোনার পরও সে তাঁর ওয়াদা ছেড়ে শয়তানের ওয়াদায় ভরসা করে। মাআরিফ সেই ভয়কে শয়তানের দিক থেকে আসা বলে। আর উল্টো চিন্তাটি, যে গুনাহ মাফ হবে ও সম্পদ বাড়বে, তাকে বলে আল্লাহর পক্ষ থেকে, যার জন্য তাঁর শোকর করা উচিত।"
+          },
+          {
+            "en": "Ma'arif is speaking of one state of mind, and its words should not be stretched to every worry. This page cannot tell anyone where a particular thought came from, and the verse gives no tool for sorting other people's thoughts. What a person can often see is the direction. Does this thought help me plan so that I can give with care, or does it only say never, whatever I have?",
+            "bn": "মাআরিফ বলছে মনের একটি বিশেষ অবস্থার কথা। সে কথা টেনে সব দুশ্চিন্তার উপর বসানো ঠিক নয়। কোন চিন্তা কোথা থেকে এল, এ লেখা কাউকে তা বলে দিতে পারে না। আর অন্যের মনের কথা বাছাই করার কোনো যন্ত্রও আয়াতটি দেয় না। মানুষ অনেক সময় যা দেখতে পায়, তা হলো ভাবনাটা তাকে কোন দিকে নিচ্ছে। এ কি আমাকে হিসাব করে, যত্ন নিয়ে দিতে সাহায্য করছে? নাকি যা-ই থাকুক, শুধু বলছে কখনো না?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Blame for Having Enough",
+          "bn": "প্রয়োজনটুকু রাখলে দোষ নেই"
+        },
+        "p": [
+          {
+            "en": "Fear of being poor is human, and this verse does not scold anyone for feeling it. In a general narration al-Bukhari records (1419), not tied to this verse, the charity greatest in reward is the one given by someone healthy, tight with money, afraid of poverty and hoping for wealth; the reflection on 76:8 has the wording. The fear is there, and the gift is still the greatest.",
+            "bn": "গরিব হয়ে যাওয়ার ভয় মানুষের স্বাভাবিক ভয়, আর তা লাগে বলে এ আয়াত কাউকে বকে না। বুখারীর একটি সাধারণ বর্ণনায় (১৪১৯), যা এ আয়াতের সঙ্গে যুক্ত নয়, সবচেয়ে বেশি সওয়াবের দান সেটি, যা দেয় এমন মানুষ যে সুস্থ, টাকা ছাড়তে যার কষ্ট হয়, যে দারিদ্র্যের ভয় করে আর সচ্ছলতার আশা রাখে। ভাষ্যটি আছে ৭৬:৮ আয়াতের আলোচনায়। ভয়টা সেখানে আছে, তবু দানটা সবচেয়ে বড়।"
+          },
+          {
+            "en": "As-Sa'di words the command gently: obey your Lord, who orders you to spend in a way that is easy for you and does not harm you. Sahih Muslim (1036) has a general narration, not tied to this verse: \"Abu Umama reported Allah's Messenger (ﷺ) as saying: O son of Adam, it is better for you if you spend your surplus (wealth), but if you withhold it, it is evil for you. There is (however) no reproach for you (if you withhold means necessary) for a living. And begin (charity) with your dependents; and the upper hand is better than the lower hand.\"",
+            "bn": "সা'দী আদেশটি বলেন কোমল ভাষায়: তোমাদের রবের আনুগত্য করো, যিনি এমনভাবে খরচ করতে বলেন যা তোমাদের জন্য সহজ, যা তোমাদের ক্ষতি করে না। সহীহ মুসলিমে (১০৩৬) একটি সাধারণ বর্ণনা আছে, এ আয়াতের সঙ্গে যুক্ত নয়। আবু উমামা (রাঃ) থেকে বর্ণিত, আল্লাহর রাসূল ﷺ বলেছেন: \"হে আদম সন্তান, প্রয়োজনের অতিরিক্তটুকু খরচ করা তোমার জন্য ভালো, আর তা আটকে রাখা তোমার জন্য মন্দ। তবে জীবন চলার মতো যতটুকু লাগে, তা রাখার জন্য তোমার কোনো নিন্দা নেই। শুরু করো তাদের দিয়ে, যাদের ভরণপোষণ তোমার উপর। আর উপরের হাত নিচের হাতের চেয়ে উত্তম।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "So nobody in real need, and nobody weighed down by debt, is being accused here. Food, rent, medicine and what is owed are not Satan's poverty; they are duties, and dependents come first. The verse sets no amount for anyone, and this page gives no advice about money. It also licenses nothing against other people: not calling a hesitant giver a follower of Satan, not reading someone's hardship as a punishment, not pressing the poor to give by reciting this verse at them.",
+            "bn": "তাই যার সত্যিই অভাব, কিংবা যে ঋণের ভারে নুয়ে আছে, এখানে তার দিকে আঙুল তোলা হচ্ছে না। খাবার, ভাড়া, ওষুধ, পাওনাদারের টাকা, এগুলো শয়তানের দেখানো দারিদ্র্য নয়। এগুলো দায়িত্ব, আর যারা নির্ভর করে তারা আগে। আয়াতটি কারও জন্য কোনো অঙ্ক বেঁধে দেয় না, আর টাকাপয়সা নিয়ে এ লেখা কোনো পরামর্শও দেয় না। অন্যের বিরুদ্ধে কিছু করার অনুমতিও এতে নেই। দিতে দ্বিধা করছে বলে কাউকে শয়তানের অনুসারী বলা যাবে না। কারও কষ্টকে শাস্তি ভাবা যাবে না। এ আয়াত শুনিয়ে গরিব মানুষকে দানের জন্য চাপও দেওয়া যাবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Does This Verse Praise Poverty?",
+          "bn": "এ আয়াত কি দারিদ্র্যের প্রশংসা?"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi passes on an argument that an-Naqqash mentioned. Some people took this verse as support for the view that poverty is better than wealth: Satan only ever drives a servant away from good, and by making him afraid of poverty he drives him away from it. Ibn 'Atiyya replied that the verse holds no decisive proof of that, and that the counter-argument from it is strong. Al-Qurtubi leaves that counter-argument unstated. This page takes no side, and nobody in want should be told from this verse that want is good for them.",
+            "bn": "কুরতুবী একটি যুক্তির কথা জানান, যা নাক্কাশ উল্লেখ করেছিলেন। কেউ কেউ এ আয়াত দিয়ে এই মতের সমর্থন খুঁজেছেন যে ধনী হওয়ার চেয়ে গরিব থাকা ভালো। তাদের কথা, শয়তান তো বান্দাকে শুধু ভালো থেকেই দূরে সরায়, আর দারিদ্র্যের ভয় দেখিয়ে সে তাকে দারিদ্র্য থেকেই সরাচ্ছে। ইবন আতিয়্যা জবাব দেন, আয়াতে এর কোনো চূড়ান্ত প্রমাণ নেই, বরং এ আয়াত থেকেই উল্টো যুক্তিটা শক্তিশালী। সেই উল্টো যুক্তি কী, কুরতুবী তা খুলে বলেন না। এ লেখা কোনো পক্ষ নেয় না। আর যে অভাবে আছে, এ আয়াত শুনিয়ে তাকে বলা ঠিক নয় যে অভাবই তার জন্য ভালো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ample, and Aware of Each Gift",
+          "bn": "প্রাচুর্যময়, প্রতিটি দানের খবর রাখেন"
+        },
+        "p": [
+          {
+            "en": "Wa-Allahu Wasi'un 'Alim. The same two names close 2:261, and the reflection there explains them. Here at-Tabari ties them to the promise: ample in the bounty He promises to give you from the breadth of His stores, and knowing what you spend and give, counting it for you until He repays you in the Hereafter. Al-Qurtubi says He gives out of plenty and knows where to place it. As-Sa'di says none of this is great for Him, and that He knows what you give, little or much, secret or open.",
+            "bn": "ওয়াল্লাহু ওয়াসিউন আলীম। এই দুই নামেই শেষ হয় ২:২৬১ আয়াত, আর সে আয়াতের আলোচনায় নাম দুটির ব্যাখ্যা আছে। এখানে তাবারী নাম দুটিকে ওয়াদার সঙ্গে মেলান: যে অনুগ্রহের ওয়াদা তিনি দিচ্ছেন, নিজের প্রশস্ত ভান্ডার থেকে তা দেওয়ার মতো প্রাচুর্য তাঁর আছে। আর তোমরা যা খরচ ও দান করো তা তিনি জানেন, গুনে রাখেন, আখিরাতে তার প্রতিদান দেবেন বলে। কুরতুবী বলেন, তিনি প্রাচুর্য থেকে দেন, আর কোথায় দিতে হবে তা জানেন। সা'দী বলেন, এর কিছুই তাঁর জন্য বড় নয়, আর তোমাদের দান অল্প হোক বা বেশি, গোপন হোক বা প্রকাশ্য, সবই তিনি জানেন।"
+          },
+          {
+            "en": "The next verse, 2:269, turns to wisdom, and a hand that hesitates has use for it: to tell care from dread. The next time a gift is put off, the reason can be said out loud. If it is a real need, meet it without guilt. If it is only the picture of a need, put the other half of the verse beside it, forgiveness from Him and bounty, and give what is easy, even something small.",
+            "bn": "পরের আয়াত ২:২৬৯ হিকমতের কথা তোলে। দ্বিধায় থাকা হাতের সেটাই দরকার, যাতে সাবধানতা আর আতঙ্ককে আলাদা করে চেনা যায়। এরপর যখন কোনো দান পিছিয়ে দেবেন, কারণটা মুখে উচ্চারণ করে দেখুন। সত্যিকারের প্রয়োজন হলে অপরাধবোধ ছাড়াই তা মেটান। আর যদি তা কেবল প্রয়োজনের ছবি হয়, তবে তার পাশে রাখুন আয়াতের বাকি অর্ধেক, তাঁর পক্ষ থেকে মাগফিরাত ও অনুগ্রহ। তারপর যা সহজ তা-ই দিন, অল্প হলেও।"
+          }
+        ]
+      }
+    ]
+  },
   "2:269": {
     "sections": [
       {

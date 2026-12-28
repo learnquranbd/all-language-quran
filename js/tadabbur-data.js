@@ -71683,6 +71683,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a trial runs long, ask Allah 'when?' without shame and without letting go of His promise, for His Book says that His help is near.",
     "lessonBn": "পরীক্ষা লম্বা হলে লজ্জা না করে আল্লাহকে 'কখন?' জিজ্ঞেস করুন, তবে তাঁর ওয়াদা ছাড়বেন না। তাঁর কিতাবই বলে, তাঁর সাহায্য কাছে।"
+  },
+  "2:268": {
+    "reflectionEn": "My hand is already moving towards the purse when a sentence arrives: keep it, you will need it. It sounds like good sense, and sometimes it is. A family has to eat, and a debt has to be paid. But sometimes the need is not there, only a picture of it, and the picture grows each time I am about to give. This verse sets another promise beside that picture: forgiveness from Allah, and bounty. I am not told to stop being afraid. I am told whose word stands on the other side of the fear. So I can look honestly at what I have, take care of those who depend on me, and then ask which promise has been making my decisions.",
+    "reflectionBn": "হাতটা টাকার দিকে এগোচ্ছে, ঠিক তখনই মনে একটা কথা আসে: রেখে দাও, তোমার লাগবে। শুনতে বিবেচনার কথাই লাগে, কখনো কখনো তা সত্যিই বিবেচনার কথা। পরিবারকে খেতে হবে, ঋণ শোধ করতে হবে। কিন্তু কখনো প্রয়োজনটা থাকে না, থাকে শুধু তার একটা ছবি, আর দিতে গেলেই ছবিটা বড় হতে থাকে। এ আয়াত সেই ছবির পাশে রাখে আরেক ওয়াদা: আল্লাহর পক্ষ থেকে মাগফিরাত আর অনুগ্রহ। আমাকে বলা হয়নি, ভয় পেয়ো না। জানানো হয়েছে, ভয়ের উল্টো পাশে কার কথা দাঁড়িয়ে আছে। তাই নিজের যা আছে তা সৎভাবে দেখি, যারা আমার উপর নির্ভর করে তাদের দেখাশোনা করি, তারপর নিজেকে জিজ্ঞেস করি: এতদিন আমার সিদ্ধান্তগুলো কোন ওয়াদা নিয়ে আসছে?",
+    "pointsEn": [
+      "When I last put off giving, was there a real need in front of me, or only a picture of one?",
+      "Who depends on me, and have I cared for them before thinking of anyone else?",
+      "What does the fear of running short push me to do besides holding back?",
+      "Which do I remember more easily when money leaves my hand, what I lost or what Allah has promised?",
+      "Have I ever made someone in hardship feel guilty for having little to give?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন দান পিছিয়ে দিয়েছি, সামনে কি সত্যিকারের প্রয়োজন ছিল, নাকি শুধু প্রয়োজনের একটা ছবি?",
+      "কারা আমার উপর নির্ভর করে? অন্য কারও কথা ভাবার আগে আমি কি তাদের দেখাশোনা করেছি?",
+      "কমে যাওয়ার ভয় হাত গুটিয়ে রাখা ছাড়া আমাকে দিয়ে আর কী করায়?",
+      "হাত থেকে টাকা গেলে কোনটা সহজে মনে পড়ে, কী হারালাম, নাকি আল্লাহ কী ওয়াদা করেছেন?",
+      "কষ্টে থাকা কাউকে কি কখনো অল্প দিতে পারার জন্য অপরাধী বোধ করিয়েছি?"
+    ],
+    "lessonEn": "Care for those who depend on you, then give what you can, and let Allah's promise of forgiveness and bounty speak louder than the fear of running short.",
+    "lessonBn": "যারা আপনার উপর নির্ভর করে তাদের দেখাশোনা করুন, তারপর যতটুকু পারেন দিন। কমে যাওয়ার ভয়ের চেয়ে আল্লাহর মাগফিরাত আর অনুগ্রহের ওয়াদাকে বড় করে দেখুন।"
   }
 };
 
