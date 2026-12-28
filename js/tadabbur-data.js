@@ -70983,6 +70983,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Trust what Allah has told you of the unseen, keep your prayer standing, and give a little of what He gave you, even on days when faith feels weak.",
     "lessonBn": "আল্লাহ গায়বের যা জানিয়েছেন তাতে ভরসা রাখুন, নামায কায়েম রাখুন, আর তাঁর দেওয়া থেকে সামান্য হলেও দিন, ঈমান দুর্বল লাগার দিনেও।"
+  },
+  "2:6": {
+    "reflectionEn": "The Prophet ﷺ wanted everyone to believe. Then this verse told him that for some people his warning and his silence came to the same thing, and they would not believe. Allah knew who they were and how their lives would end. I do not know that about anyone. So I cannot look at a neighbour, a cousin or a stranger and say, this one will never believe. What the verse leaves with me is lighter and harder. Lighter, because hearts were never mine to turn. Harder, because I still have to speak kindly and clearly, and let the result go. And before I worry about who is not listening, I can ask what a warning still does to me.",
+    "reflectionBn": "নবী ﷺ চাইতেন সবাই ঈমান আনুক। এ আয়াত তাঁকে জানাল, কিছু মানুষের কাছে তাঁর সতর্ক করা আর চুপ থাকা সমান, তারা ঈমান আনবে না। তারা কারা, তাদের জীবন কীভাবে শেষ হবে, আল্লাহ তা জানতেন। আমি কারও ব্যাপারেই তা জানি না। তাই প্রতিবেশী, আত্মীয় বা অচেনা কাউকে দেখে আমি বলতে পারি না, এ কোনোদিন ঈমান আনবে না। আয়াতটি আমার হাতে যা রেখে যায় তা হালকাও, কঠিনও। হালকা, কারণ মানুষের মন ঘোরানোর দায় কখনো আমার ছিল না। কঠিন, কারণ দরদ দিয়ে পরিষ্কার করে বলার কাজটা আমারই, তারপর ফলটা ছেড়ে দিতে হয়। আর কে শুনছে না তা নিয়ে ভাবার আগে নিজেকে জিজ্ঞেস করতে পারি, সতর্কবাণী এখনো আমার ভেতরে কী করে?",
+    "pointsEn": [
+      "Is there someone I have quietly decided will never change, and who told me how their story ends?",
+      "When a verse warns me, does anything in my day become different?",
+      "When I advise someone, do they hear care in my voice, or only a threat?",
+      "Whose refusal am I still carrying as if it were my own failure?",
+      "What truth do I know well but keep covered because admitting it would cost me something?"
+    ],
+    "pointsBn": [
+      "এমন কেউ কি আছে, যার ব্যাপারে মনে মনে ধরে নিয়েছি সে আর বদলাবে না? তার শেষটা আমাকে কে জানাল?",
+      "কোনো আয়াত আমাকে সতর্ক করলে আমার দিনটায় কি কিছু বদলায়?",
+      "কাউকে উপদেশ দিলে সে কি আমার গলায় দরদ শোনে, নাকি শুধু হুমকি?",
+      "কার মুখ ফিরিয়ে নেওয়াকে আমি এখনো নিজের ব্যর্থতা ভেবে বয়ে বেড়াচ্ছি?",
+      "কোন সত্যটা আমি ভালো করেই জানি, তবু ঢেকে রাখি, কারণ মানলে কিছু ছাড়তে হবে?"
+    ],
+    "lessonEn": "Give the warning with kindness and leave the outcome to Allah, and never say of any living person that they will never believe, because only He knows how a life ends.",
+    "lessonBn": "দরদ দিয়ে সতর্ক করুন, ফলটা আল্লাহর হাতে ছেড়ে দিন। আর জীবিত কারও ব্যাপারে কখনো বলবেন না যে সে কোনোদিন ঈমান আনবে না; কার জীবন কীভাবে শেষ হবে, তা শুধু তিনিই জানেন।"
   }
 };
 

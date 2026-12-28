@@ -627,6 +627,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Five Verses of Praise",
+          "bn": "পাঁচ আয়াত প্রশংসার পরে"
+        },
+        "p": [
+          {
+            "en": "Inna alladhina kafaru sawa'un 'alayhim a-andhartahum am lam tundhirhum la yu'minun: those who disbelieved, it is the same for them whether you warn them or do not warn them; they will not believe. The verse has eleven Arabic words. Al-Qurtubi marks the turn it makes: after mentioning the believers and their states, Allah mentions the disbelievers and where they end. Ma'arif al-Qur'an maps the same ground. The first five verses describe those who draw full benefit from the Book, a portrait that closes at 2:4 and 2:5, and the next fifteen those who refuse it.",
+            "bn": "ইন্নাল্লাযীনা কাফারূ সাওয়াউন আলাইহিম আআনযারতাহুম আম লাম তুনযিরহুম লা ইউ'মিনূন: যারা কুফরী করেছে, তুমি তাদের সতর্ক করো বা না করো, তাদের কাছে দুটোই সমান; তারা ঈমান আনবে না। আয়াতে আরবি শব্দ ১১টি। কথা এখানে কোন দিকে মোড় নিল, কুরতুবী তা ধরিয়ে দেন: মুমিনদের আর তাদের অবস্থার কথা শেষ করে আল্লাহ এবার কাফিরদের কথা আর তাদের পরিণতির কথা বলছেন। মাআরিফুল কুরআনের হিসাবও তা-ই। প্রথম পাঁচ আয়াতে আছে তারা, যারা এ কিতাব থেকে পুরো উপকার পায়; সে বর্ণনা শেষ হয়েছে ২:৪ ও ২:৫ আয়াতে। পরের পনেরো আয়াতে আছে তারা, যারা একে মানতে চায় না।"
+          },
+          {
+            "en": "Within those fifteen, Ma'arif gives two verses, this verse and 2:7, to those who refused openly, and thirteen to people who hid their refusal, who are taken up in the reflection on 2:8 to 2:10. The seal on the hearts belongs to 2:7 and is left to its own reflection. Three questions belong here: who these people were, what kind of warning it was, and what the Prophet ﷺ, who gave it, was being told.",
+            "bn": "এই পনেরোটির মধ্যে মাআরিফ দুটি আয়াত, অর্থাৎ এটি আর ২:৭, রাখে তাদের জন্য যারা খোলাখুলি অস্বীকার করেছিল। বাকি তেরোটি তাদের নিয়ে, যারা অস্বীকারটা লুকিয়ে রাখত; ২:৮ থেকে ২:১০ আয়াতের আলোচনায় তাদের কথা আছে। অন্তরের মোহরের কথা ২:৭ আয়াতের, সে আলোচনা সেখানেই থাকল। এখানকার প্রশ্ন তিনটি: এরা কারা ছিল, সতর্ক করাটা কেমন ছিল, আর নবী ﷺ, যিনি সতর্ক করছিলেন, তাঁকে আসলে কী বলা হচ্ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports on Who They Were",
+          "bn": "তারা কারা, বর্ণনায় যা আছে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens by saying that the interpreters differed over who was meant. From Ibn 'Abbas (RA), through 'Ikrima or Sa'id ibn Jubayr, he brings this gloss: those who disbelieve in what was sent down to you, even if they say, we have believed in what came to us before you. Ibn 'Abbas, he explains, held that it came down about Jews living around Madina at that time who denied the Prophet ﷺ while knowing him to be Allah's messenger. It is a report about certain men of that time, not about a community, and it licenses nothing against any living person or community.",
+            "bn": "তাবারী শুরুতেই জানান, কাদের কথা বলা হয়েছে তা নিয়ে ব্যাখ্যাকারদের মতভেদ আছে। ইকরিমা অথবা সাঈদ ইবন জুবায়রের সূত্রে ইবন আব্বাস (রাঃ) থেকে তিনি এই ব্যাখ্যা আনেন: যারা তোমার কাছে নাযিল হওয়া ওহি অস্বীকার করে, যদিও মুখে বলে, তোমার আগে আমাদের কাছে যা এসেছে আমরা তাতে ঈমান এনেছি। তাবারী বুঝিয়ে বলেন, ইবন আব্বাসের মতে আয়াতটি নাযিল হয়েছিল সে সময়ে মদীনার আশপাশে বাস করা সেই ইহুদিদের নিয়ে, যারা নবী ﷺ-কে আল্লাহর রাসূল বলে জেনেও তাঁকে অস্বীকার করেছিল। বর্ণনাটি সেই যুগের নির্দিষ্ট কিছু লোককে নিয়ে, কোনো সম্প্রদায়কে নিয়ে নয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এটি দেয় না।"
+          },
+          {
+            "en": "A second report from Ibn 'Abbas (RA), through 'Ali ibn Abi Talha, names no group. It speaks of the Prophet's ﷺ eagerness that all people should believe, and ties faith and straying to what Allah had already decreed; the reflection on 10:99 gives it in full. A third view is that of ar-Rabi' ibn Anas: this verse and 2:7 are about the leaders of the confederates, the men who were killed on the day of Badr.",
+            "bn": "ইবন আব্বাস (রাঃ) থেকে দ্বিতীয় একটি বর্ণনা আসে আলী ইবন আবি তালহার সূত্রে। তাতে কোনো দলের নাম নেই। সেখানে আছে সব মানুষ ঈমান আনুক, নবী ﷺ-এর এই আকুলতার কথা; আর আছে, ঈমান আনা ও পথ হারানো আল্লাহর আগেই করা ফয়সালার সঙ্গে বাঁধা। পুরো বর্ণনাটি আছে ১০:৯৯ আয়াতের আলোচনায়। তৃতীয় মত রাবী ইবন আনাসের: এ আয়াত আর ২:৭ সম্মিলিত বাহিনীর নেতাদের নিয়ে, যারা বদরের দিন নিহত হয়েছিল।"
+          },
+          {
+            "en": "Al-Baghawi answers in a few words: the Arab polytheists are meant, though al-Kalbi named the people of the first report. Al-Qurtubi gives that view to Ibn 'Abbas (RA) and al-Kalbi together, and words it as concerning leaders among them. Ibn Kathir carries the report about the leaders of the confederates a step further back, from Abu al-'Aliya through ar-Rabi'. His version, like at-Tabari's, says that these are the men spoken of in 14:28 and 14:29, who exchanged Allah's favour for disbelief. The reflection on 14:28 takes that up.",
+            "bn": "বাগাভী অল্প কথায় বলেন, উদ্দেশ্য আরবের মুশরিকরা, তবে কালবী বলেছেন প্রথম বর্ণনার লোকদের কথা। সেই মতটি কুরতুবী ইবন আব্বাস (রাঃ) আর কালবী দুজনের নামেই আনেন, আর তাঁর কথায় তা ছিল তাদের নেতাদের নিয়ে। সম্মিলিত বাহিনীর নেতাদের বর্ণনাটি ইবন কাসীর আরও এক ধাপ পেছনে নিয়ে যান: রাবীর সূত্রে আবুল আলিয়া থেকে। তাবারীর মতো তাঁর বর্ণনাতেও আছে, এরাই ১৪:২৮ ও ১৪:২৯ আয়াতের সেই লোক, যারা আল্লাহর নেয়ামতের বদলে কুফর বেছে নিয়েছিল। তারা কারা, সে কথা ১৪:২৮ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Commentators, Two Preferences",
+          "bn": "দুই মুফাসসির, দুই পছন্দ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari grants that each view has a basis, then prefers the first report from Ibn 'Abbas (RA). His reason is the order of the surah. The verse follows directly on the praise of the believers among the People of the Book, so the word about those of them who refused, he argues, fits best right after it. From 2:40 the surah turns to the Children of Israel and the covenants taken from them. If the beginning and the end concern them, he says, the middle should too. He means the learned men who died upon their denial.",
+            "bn": "তাবারী মানেন, প্রতিটি মতেরই ভিত্তি আছে। তারপর তিনি অগ্রাধিকার দেন ইবন আব্বাস (রাঃ)-এর প্রথম বর্ণনাকে। তাঁর যুক্তি সূরার বিন্যাস। আয়াতটি এসেছে আহলে কিতাবের মুমিনদের প্রশংসার ঠিক পরেই। তাই তাঁর মতে, তাদের মধ্যে যারা মানেনি তাদের কথা এর পরপর আসাই সবচেয়ে মানানসই। ২:৪০ থেকে সূরা আবার ফেরে বনী ইসরাঈল আর তাদের কাছ থেকে নেওয়া অঙ্গীকারের দিকে। শুরু আর শেষ যদি তাদের নিয়ে হয়, তিনি বলেন, মাঝখানটাও তাদের নিয়ে হওয়াই সঙ্গত। তিনি বোঝান সেই আলেমদের, যারা অস্বীকারের উপরেই মারা গিয়েছিল।"
+          },
+          {
+            "en": "Ibn Kathir weighs the same reports and leans another way. The meaning he gave first, the one related from Ibn 'Abbas (RA) through 'Ali ibn Abi Talha, is in his judgement the more apparent, and the other verses of the same sense explain it. He had already cited 10:96 and 10:97, on those against whom the word of the Lord has come true: they will not believe, even if every sign comes to them. The two commentators part here, each with his reason, and the disagreement is left as it stands.",
+            "bn": "একই বর্ণনাগুলো সামনে রেখে ইবন কাসীর অন্য দিকে ঝোঁকেন। শুরুতে তিনি নিজে যে অর্থ দিয়েছিলেন, আলী ইবন আবি তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে যা বর্ণিত, তাঁর বিচারে সেটিই বেশি স্পষ্ট। একই অর্থের অন্য আয়াতগুলো তার ব্যাখ্যা করে। তিনি আগেই এনেছিলেন ১০:৯৬ ও ১০:৯৭, যেখানে আছে তাদের কথা যাদের উপর রবের কথা সত্য হয়ে গেছে: প্রতিটি নিদর্শন এলেও তারা ঈমান আনবে না। দুই মুফাসসির এখানে আলাদা পথ ধরেন, দুজনেরই যুক্তি আছে। এই মতভেদ আমরা যেমন আছে তেমনই রেখে দিলাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Allah Knew Them, None Singled Out",
+          "bn": "আল্লাহ জানতেন, কারও নাম বলেননি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi puts another reading first and calls it the more correct. The wording is general, but its meaning is particular: it concerns those against whom the word of punishment had come due, whom Allah already knew would die in disbelief. Allah wished it to be known, he writes, that there are people in this state, without singling anyone out. Whoever does name someone, he adds, is only giving the example of a person whose hidden end was uncovered when he died upon disbelief.",
+            "bn": "কুরতুবী সবার আগে রাখেন আরেকটি ব্যাখ্যা, আর সেটিকেই বলেন বেশি সঠিক। শব্দ এখানে ব্যাপক, কিন্তু অর্থ বিশেষ কিছু মানুষকে নিয়ে: যাদের উপর শাস্তির কথা অবধারিত হয়েছে, যাদের ব্যাপারে আল্লাহ আগে থেকেই জানতেন যে তারা কুফরের উপর মারা যাবে। তিনি লেখেন, আল্লাহ জানাতে চেয়েছেন যে মানুষের মধ্যে এমন অবস্থার লোক আছে, তবে নির্দিষ্ট করে কাউকে দেখাননি। কেউ যদি কারও নাম বলে, তবে সে কেবল এমন একজনের উদাহরণ দেয়, কুফরের উপর মৃত্যু যার গোপন পরিণতি প্রকাশ করে দিয়েছে।"
+          },
+          {
+            "en": "On this account a name could be given only by looking back. Ma'arif al-Qur'an sets the same limit from another side. The words they will not believe, it says, apply to those who refused to listen to the Prophet ﷺ and who, as Allah knew, were going to die as disbelievers. They do not apply to disbelievers in general, for many of them later accepted Islam. At-Tabari too, setting out the reasoning behind ar-Rabi's view, notes that after this surah came down Allah benefited some disbelievers through the Prophet's ﷺ warning.",
+            "bn": "এ কথা মানলে নাম বলা চলে কেবল পেছন ফিরে তাকিয়ে। মাআরিফুল কুরআন আরেক দিক থেকে একই সীমা টানে। 'তারা ঈমান আনবে না' কথাটি তাদের জন্য, যারা নবী ﷺ-এর কথা শুনতেই চায়নি আর আল্লাহ জানতেন যে তারা কাফির অবস্থায় মারা যাবে। সব কাফিরের বেলায় কথাটি খাটে না, কারণ তাদের অনেকেই পরে ইসলাম গ্রহণ করেছিল। রাবীর মতের পেছনের যুক্তি বোঝাতে গিয়ে তাবারীও বলেন, এ সূরা নাযিলের পরে নবী ﷺ-এর সতর্কবাণী দিয়ে আল্লাহ কোনো কোনো কাফিরের উপকার করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Night, Seed and Covered Truth",
+          "bn": "রাত, বীজ আর ঢাকা সত্য"
+        },
+        "p": [
+          {
+            "en": "Kafaru comes from kufr. At-Tabari says that here it means juhud, denial, and that among the Arabs its root sense is covering a thing. That is why they called the night kafir: its darkness covers whatever it wraps. He quotes Labid, on a night whose clouds covered the stars, where the verb for covering is kafara. Al-Qurtubi and al-Baghawi add the farmer, who is also called kafir because he covers the seed with soil, and al-Qurtubi cites 57:20, where the kuffar pleased by the crop are, he says, the farmers.",
+            "bn": "কাফারূ শব্দটি এসেছে কুফর থেকে। তাবারী বলেন, এখানে এর অর্থ জুহূদ, অর্থাৎ অস্বীকার। আর আরবদের ভাষায় এর মূল অর্থ কোনো কিছু ঢেকে দেওয়া। রাতকে তারা কাফির বলত এ কারণেই: রাত যা জড়িয়ে নেয়, তার অন্ধকার তা ঢেকে ফেলে। তিনি কবি লাবীদের কথা আনেন, এমন এক রাত যার মেঘ তারাগুলো ঢেকে দিয়েছিল; সেখানে ঢাকার ক্রিয়াটিই কাফারা। কুরতুবী আর বাগাভী যোগ করেন কৃষকের কথা। সে মাটি দিয়ে বীজ ঢাকে, তাই তাকেও কাফির বলা হয়। কুরতুবী ৫৭:২০ আয়াত দেখান, সেখানে ফসল দেখে খুশি হওয়া কুফফার তাঁর মতে কৃষকেরাই।"
+          },
+          {
+            "en": "The commentators then carry the picture over. The learned men he has in view, at-Tabari says, covered the matter of Muhammad ﷺ and hid it from people, although they knew it. Ibn Kathir words it more widely: they covered the truth and concealed it. Al-Baghawi says that the disbeliever covers the truth by his denial. Ma'arif al-Qur'an points to another use of the word, for ingratitude, since that hides the kindness someone has shown.",
+            "bn": "মুফাসসিররা এরপর ছবিটা মানুষের বেলায় নিয়ে আসেন। তাবারী যে আলেমদের কথা ভাবছেন, তাঁর ভাষায় তারা মুহাম্মাদ ﷺ-এর বিষয়টি ঢেকে রেখেছিল, জেনেশুনেও মানুষের কাছে গোপন করেছিল। ইবন কাসীরের কথা আরও ব্যাপক: তারা সত্যকে ঢেকে দিয়েছে, আড়াল করেছে। বাগাভী বলেন, কাফির তার অস্বীকার দিয়ে সত্যকে ঢাকে। মাআরিফুল কুরআন শব্দটির আরেকটি ব্যবহার দেখায়: অকৃতজ্ঞতা, কারণ তাতে অন্যের করা উপকার চাপা পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Level for Them, Either Way",
+          "bn": "তাদের কাছে দুটোই সমান"
+        },
+        "p": [
+          {
+            "en": "Sawa' means even. With them, at-Tabari explains, both things weigh the same, your warning and your leaving it, because they do not believe. The words that follow look like a question, have you warned them or have you not, yet he says they are a statement. Someone who says, we do not care whether you stood or sat, is telling, not asking. Al-Qurtubi also says the question form is there to express equality, and sets 26:136 beside it, where the people of 'Ad say such words about themselves.",
+            "bn": "সাওয়াউন মানে সমান। তাবারী বোঝান, তাদের কাছে দুটোরই ওজন এক, তোমার সতর্ক করা আর না করা, কারণ তারা ঈমান আনে না। পরের কথাটা দেখতে প্রশ্নের মতো: তুমি কি তাদের সতর্ক করেছ, নাকি করোনি? কিন্তু তাঁর মতে এটি প্রশ্ন নয়, খবর। কেউ যখন বলে, তুমি দাঁড়ালে না বসলে তাতে আমাদের কিছু যায় আসে না, সে কিছু জানতে চায় না, জানায়। কুরতুবীও বলেন, প্রশ্নের ঢংটা এসেছে সমতা বোঝাতে। পাশে রাখেন ২৬:১৩৬, যেখানে আদ জাতি নিজেদের ব্যাপারে এমন কথাই বলে।"
+          },
+          {
+            "en": "The evenness lies on their side: sawa'un 'alayhim, the same for them. The reflection on 7:193 compares this with the wording there, the same for you. As-Sa'di describes the state itself: disbelief had become a fixed quality of these people, so nothing held them back from it and no counsel worked in them. The Muyassar speaks of their arrogance and their persistence in falsehood; Ibn Kathir says that Allah had written it for them. Both are recorded as theirs, and no side is taken on how the two meet.",
+            "bn": "সমান হওয়াটা তাদের দিকে: সাওয়াউন আলাইহিম, তাদের কাছে সমান। ৭:১৯৩ আয়াতে আছে, তোমাদের জন্য সমান; সেই আলোচনায় দুটি কথা মিলিয়ে দেখা হয়েছে। সা'দী অবস্থাটার বর্ণনা দেন: কুফর এদের স্থায়ী স্বভাব হয়ে গিয়েছিল, তাই কোনো কিছুই তাদের ফেরাতে পারত না, কোনো নসিহতও কাজে লাগত না। মুয়াসসার বলে তাদের অহংকার আর বাতিলের উপর অটল থাকার কথা। ইবন কাসীর বলেন, আল্লাহ তাদের জন্য এটা লিখে রেখেছিলেন। দুটি কথাই তাঁদের ভাষ্য হিসেবে এখানে রইল। দুটো কীভাবে মেলে, সে প্রশ্নে আমরা কোনো পক্ষ নিচ্ছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Warned as Children Are Warned",
+          "bn": "সন্তানকে যেভাবে সাবধান করা হয়"
+        },
+        "p": [
+          {
+            "en": "What kind of warning was it? Al-Baghawi defines indhar as informing joined with frightening and cautioning: everyone who warns informs, but not everyone who informs warns. Al-Qurtubi's condition, that it leaves time to take care, is told at 22:49. Ma'arif al-Qur'an adds the motive. Indhar is not just any frightening of people; it comes from compassion and love, as people warn their children about fire, snakes or beasts. A bandit who threatens cannot be called a nadhir, a warner. That title, it says, is reserved for the prophets.",
+            "bn": "সতর্ক করাটা কেমন ছিল? বাগাভীর সংজ্ঞায় ইনযার মানে জানানো, সঙ্গে ভয় দেখানো আর সাবধান করা। যে সতর্ক করে সে জানায়ও, কিন্তু যে জানায় সে সবসময় সতর্ক করে না। কুরতুবীর শর্ত, সাবধান হওয়ার সময় হাতে থাকতে হবে; সে কথা ২২:৪৯ আয়াতের আলোচনায় আছে। মাআরিফুল কুরআন যোগ করে মনের দিকটা। ইনযার যেকোনো ভয় দেখানো নয়। তা আসে দরদ আর ভালোবাসা থেকে, মানুষ যেমন নিজের সন্তানকে আগুন, সাপ বা হিংস্র জন্তু থেকে সাবধান করে। যে ডাকাত হুমকি দেয়, তাকে নাযীর বা সতর্ককারী বলা যায় না। মাআরিফ বলে, এ উপাধি নবীদের জন্যই নির্দিষ্ট।"
+          },
+          {
+            "en": "The one report Ibn Kathir brings on this verse, from Ibn Abi Hatim, comes without any grading from him, so it is only mentioned. A general narration, not attached to the verse, shows the same compassion. In Sahih Muslim (2285), from Jabir ibn 'Abdullah (RA), the Prophet ﷺ likens himself to a man who keeps driving moths away from a fire. Its wording is given at 101:1, and a similar parable is quoted at 26:3.",
+            "bn": "এ আয়াতে ইবন কাসীর ইবন আবি হাতিম থেকে যে একটি হাদীস আনেন, তার কোনো মান তিনি বলেননি, তাই এখানে শুধু উল্লেখটুকুই থাকল। একটি সাধারণ হাদীসে, যা এ আয়াতের সঙ্গে যুক্ত নয়, সেই দরদ দেখা যায়। সহীহ মুসলিমে (২২৮৫) জাবির ইবন আব্দুল্লাহ (রাঃ) থেকে বর্ণিত, নবী ﷺ নিজেকে তুলনা করেছেন এমন একজনের সঙ্গে, যে আগুন থেকে পতঙ্গদের বারবার সরিয়ে দেয়। হাদীসটির কথাগুলো আছে ১০১:১ আয়াতের আলোচনায়, আর এ রকম আরেকটি উপমা উদ্ধৃত আছে ২৬:৩ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Comfort for the One Who Warned",
+          "bn": "যিনি সতর্ক করতেন, তাঁর সান্ত্বনা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di hears something in the verse meant for the Prophet ﷺ himself. It is as if it cut off his longing for their faith, he writes: do not grieve over them, and do not let your soul go out over them in regrets. Ma'arif al-Qur'an also says that the verse comforts him, by telling him that with these people his effort will not bear fruit. Neither blames him for caring. That sorrow is the subject of 26:3, and 10:99 shows that faith cannot be forced.",
+            "bn": "সা'দী এ আয়াতে নবী ﷺ-এর নিজের জন্যও একটি কথা শোনেন। তিনি লেখেন, এ যেন তাদের ঈমানের ব্যাপারে তাঁর আশার ইতি টেনে দেওয়া: তাদের জন্য দুঃখ কোরো না, আফসোসে নিজের প্রাণ শেষ কোরো না। মাআরিফুল কুরআনও বলে, আয়াতটি তাঁকে সান্ত্বনা দেয়; জানিয়ে দেয়, এই লোকদের বেলায় তাঁর চেষ্টা ফল দেবে না। দুজনের কেউই তাঁর দরদকে দোষ দেন না। সেই দুঃখের কথা ২৬:৩ আয়াতের আলোচনায়, আর ঈমান যে জোর করে আনানো যায় না, তা আছে ১০:৯৯ আয়াতে।"
+          },
+          {
+            "en": "Ibn Kathir says what remains his to do: deliver the message to them. Whoever answers has the fullest share, and whoever turns away is not to be grieved over. He supports this with two verses: only the delivery is upon you, and the reckoning is upon Us (13:40); and you are only a warner, and Allah is in charge of everything (11:12). The outcome is not his; the delivery still is. For these people, as-Sa'di says, the call brings no benefit beyond establishing the proof.",
+            "bn": "তাঁর কাজ কতটুকু, ইবন কাসীর তা বলে দেন: তাদের কাছে বার্তা পৌঁছে দাও। যে সাড়া দেবে, সে পাবে পুরো ভাগ। যে মুখ ফেরাবে, তার জন্য দুঃখ কোরো না। প্রমাণে তিনি দুটি আয়াত আনেন: তোমার দায়িত্ব শুধু পৌঁছানো, হিসাব আমার কাছে (১৩:৪০); আর তুমি তো কেবল সতর্ককারী, সব কিছুর ভার আল্লাহর হাতে (১১:১২)। ফল তাঁর হাতে নয়, তবে পৌঁছানোর কাজটা তাঁরই। সা'দী বলেন, এই লোকদের বেলায় দাওয়াত প্রমাণ পুরো করে দেওয়া ছাড়া আর কোনো উপকার দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never Say Never of the Living",
+          "bn": "জীবিত কারও ব্যাপারে শেষ কথা নয়"
+        },
+        "p": [
+          {
+            "en": "This has to be said plainly. No one today may say of any living person that he or she will never believe. The verse speaks of people whose end Allah knew, and we do not know anyone's end, not even our own. It describes what the text describes, people who refused the Prophet ﷺ in his own time, and it licenses nothing against any living person or community, of any faith. It gives no ground for contempt or harm, and none for giving up on anyone.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আজ কোনো জীবিত মানুষ সম্পর্কে কেউ বলতে পারে না যে সে কোনোদিন ঈমান আনবে না। আয়াতটি বলছে এমন লোকদের কথা, যাদের পরিণতি আল্লাহ জানতেন। আমরা কারও পরিণতি জানি না, নিজেরটাও না। আয়াত তা-ই বর্ণনা করে যা তার কথায় আছে: নবী ﷺ-এর নিজের যুগে যারা তাঁকে মানেনি তাদের কথা। কোনো ধর্মের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। কাউকে তাচ্ছিল্য করার বা কারও ক্ষতি করার যুক্তি এতে নেই, কারও ব্যাপারে হাল ছেড়ে দেওয়ার যুক্তিও নেই।"
+          },
+          {
+            "en": "The Prophet's ﷺ own hope points the same way. In Sahih al-Bukhari (3231), in a narration not attached to this verse, he is offered the destruction of people who had refused him harshly. He declines, hoping that their children will worship Allah alone. His words are quoted at 10:88, and the reflection on 6:58 tells the story of that day.",
+            "bn": "নবী ﷺ-এর নিজের আশাও সেদিকেই ইশারা করে। সহীহ বুখারীর (৩২৩১) এক বর্ণনায়, যা এ আয়াতের সঙ্গে যুক্ত নয়, তাঁকে কঠোরভাবে ফিরিয়ে দেওয়া লোকদের ধ্বংস করে দেওয়ার প্রস্তাব আসে। তিনি রাজি হননি, আশা করেছিলেন তাদের সন্তানেরা এক আল্লাহর ইবাদত করবে। তাঁর কথাটুকু আছে ১০:৮৮ আয়াতের আলোচনায়, আর সেদিনের ঘটনা ৬:৫৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "What I can examine is my own side of that word, the same. When a verse warns me, does anything move, or have warning and silence begun to feel alike? If I have stopped speaking to someone about what is good, was I ever kind and clear with them, or did I quietly decide how their story ends? Speak with the care of a parent near a fire. Leave the reckoning where 13:40 leaves it, and ask Allah to guide them and to guide you.",
+            "bn": "'সমান' কথাটা আমি যাচাই করতে পারি শুধু নিজের বেলায়। কোনো আয়াত আমাকে সতর্ক করলে ভেতরে কিছু কি নড়ে, নাকি সতর্কবাণী আর নীরবতা আমার কাছেও এক হয়ে আসছে? কারও সঙ্গে ভালো কথা বলা যদি বন্ধ করে দিয়ে থাকি, আমি কি কখনো তাকে দরদ দিয়ে, পরিষ্কার করে বলেছিলাম? নাকি মনে মনে তার গল্পের শেষটা নিজেই লিখে ফেলেছি? আগুনের কাছে যাওয়া সন্তানকে মা-বাবা যে দরদে ডাকেন, সেই দরদে কথা বলুন। হিসাবের ভার ছেড়ে দিন ১৩:৪০ যেখানে ছেড়েছে সেখানেই। আর আল্লাহর কাছে তার জন্যও হিদায়াত চান, নিজের জন্যও।"
+          }
+        ]
+      }
+    ]
+  },
   "2:7": {
     "sections": [
       {
