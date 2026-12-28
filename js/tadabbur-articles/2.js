@@ -10583,6 +10583,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:127": {
+    "sections": [
+      {
+        "h": {
+          "en": "Asked in Mid-Labour",
+          "bn": "কাজের মাঝখানে চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa-idh yarfa'u Ibrahimu al-qawa'ida mina al-bayti wa Isma'il: and when Ibrahim was raising the foundations of the House, and Isma'il. At-Tabari supplies the verb behind the opening: and remember when. Ibn Kathir hears it said to the Prophet ﷺ: recall for your people how Ibrahim and Isma'il (AS) built the House and raised its foundations while the two of them were saying, our Lord, accept from us; You are the Hearing, the Knowing. In fourteen Arabic words the verse holds two builders, one task and one request.",
+            "bn": "ওয়া ইয ইয়ারফাউ ইবরাহীমুল কাওয়াইদা মিনাল বাইতি ওয়া ইসমাঈল: আর যখন ইবরাহীম ঘরের ভিত তুলছিলেন, আর ইসমাঈলও। শুরুর পেছনে যে ক্রিয়া লুকিয়ে আছে, তাবারী তা বলে দেন: স্মরণ করো সেই সময়। ইবন কাসীরের কাছে কথাটা নবী ﷺ-কে বলা: আপনার কওমকে মনে করিয়ে দিন, ইবরাহীম ও ইসমাঈল (আঃ) কীভাবে ঘরটি বানালেন, তার ভিত তুললেন, আর মুখে বলছিলেন: হে আমাদের রব, আমাদের পক্ষ থেকে কবুল করুন, আপনিই সব শোনেন, সব জানেন। আরবিতে চৌদ্দটি শব্দ। তার মধ্যেই দুজন নির্মাতা, একটি কাজ আর একটি আবেদন।"
+          },
+          {
+            "en": "The verse stands in a run of scenes about one place. The reflection on 2:125 and 2:126 covers the House as a place of return and Ibrahim's prayer for the city. Here the building itself goes up, and 2:128 carries on the same prayer. As-Sa'di directs the eye to the state of the two men: remember them as they raised the foundations and kept on at this great work, and how they were between fear and hope, so that along with the work they called on Allah to accept it from them, and for its benefit to spread wide.",
+            "bn": "একই জায়গা নিয়ে পরপর কয়েকটি দৃশ্য, এ আয়াত তারই একটি। ঘরটি মানুষের ফিরে আসার জায়গা, আর শহরের জন্য ইবরাহীম (আঃ)-এর দু'আ, এ দুটি কথা আছে ২:১২৫ ও ২:১২৬ আয়াতের আলোচনায়। এখানে ঘরটাই উঠছে, আর ২:১২৮ আয়াতে একই দু'আ এগিয়ে চলে। সা'দী চোখ ফেরান দুজনের অবস্থার দিকে। স্মরণ করুন, তাঁরা ভিত তুলছেন, এই বিরাট কাজে লেগে আছেন, আর মনে একসঙ্গে ভয় ও আশা। তাই কাজের সঙ্গে সঙ্গেই তাঁরা আল্লাহকে ডেকেছেন, যেন তিনি তা কবুল করেন আর তাতে ব্যাপক উপকার হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Foundations, or Walls",
+          "bn": "ভিত, নাকি দেয়াল"
+        },
+        "p": [
+          {
+            "en": "Al-qawa'id is the plural of qa'idah. At-Tabari explains the qawa'id of the House as its asas, the base it stands on. He notes that the same plural is used of elderly women, but there the singular is qa'id, without the feminine ending. Ibn Kathir's own gloss is the pillar and the foundation, and the Muyassar says simply: the foundations of the Ka'bah.",
+            "bn": "কাওয়াইদ হলো কাইদাহ শব্দের বহুবচন। তাবারীর ব্যাখ্যায় ঘরের কাওয়াইদ মানে তার আসাস, যে ভিতের ওপর ঘর দাঁড়ায়। তিনি জানান, বৃদ্ধা নারীদের বেলায়ও একই বহুবচন চলে, তবে সেখানে একবচন কাইদ, শেষে স্ত্রীবাচক চিহ্ন নেই। ইবন কাসীরের নিজের ব্যাখ্যা: খুঁটি আর ভিত। মুয়াসসার সোজা কথায় বলে, কাবার ভিত।"
+          },
+          {
+            "en": "Al-Qurtubi records a second meaning. Abu 'Ubaydah and al-Farra' say foundations; al-Kisa'i says the walls. Al-Qurtubi adds that the known meaning is foundations, and al-Baghawi likewise puts foundations first and al-Kisa'i's walls after. The difference is small, but it moves the picture. On the first reading we see the base of the House being lifted out of the ground. On the second, the walls are already climbing. In both, the work is unfinished when the prayer is heard.",
+            "bn": "কুরতুবী আরেকটি অর্থও লিখে রাখেন। আবু উবাইদাহ ও ফাররা বলেন ভিত, আর কিসাঈ বলেন দেয়াল। কুরতুবী যোগ করেন, পরিচিত অর্থ ভিতই। বাগাভীও আগে ভিতের কথা বলেন, পরে কিসাঈর দেয়াল। তফাতটা ছোট, তবু ছবিটা একটু সরে যায়। প্রথম অর্থে দেখি, মাটি থেকে ঘরের গোড়াটা উঠে আসছে। দ্বিতীয় অর্থে দেয়াল ততক্ষণে উপরে উঠছে। দুই ছবিতেই দু'আটা যখন শোনা যায়, কাজ তখনো শেষ হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Older Base, or None",
+          "bn": "আগের ভিত ছিল কি?"
+        },
+        "p": [
+          {
+            "en": "Were the foundations there already? At-Tabari asks it directly: did the two of them bring these into being, or did the House have them before? Through Sa'id ibn Jubayr he relays Ibn 'Abbas (RA): they are the foundations the House had before that. A group, on a report from 'Ata', says Adam (AS) had built a house there at Allah's command, and its traces were later wiped away until Allah showed Ibrahim the place.",
+            "bn": "ভিত কি আগে থেকেই ছিল? তাবারী সরাসরি প্রশ্নটা তোলেন: এ ভিত কি তাঁরা দুজন নতুন গাঁথলেন, নাকি ঘরের এ ভিত তাঁদের আগেও ছিল? সাঈদ ইবন জুবাইরের সূত্রে তিনি ইবন আব্বাস (রাঃ)-এর কথা আনেন: এগুলো সেই ভিত, যা এর আগেও ঘরের ভিত ছিল। একদল আতার এক বর্ণনার ভিত্তিতে বলেন, আদম (আঃ) আল্লাহর আদেশে সেখানে ঘর বানিয়েছিলেন, পরে তার চিহ্ন মুছে যায়, শেষে আল্লাহ ইবরাহীম (আঃ)-কে জায়গাটা দেখিয়ে দেন।"
+          },
+          {
+            "en": "Others speak of a House sent down. In at-Tabari, 'Abdullah ibn 'Amr says it came down with Adam and was lifted at the time of the Flood; Qatada also has it set down with Adam. A third group, for whom he cites Mujahid, 'Ata' and 'Amr ibn Dinar, makes the site a red mound like a dome, on whose base Ibrahim built. Ibn Kathir, after quoting as-Suddi's account, says it points to foundations built before Ibrahim, to which he was guided, and that some have held this view.",
+            "bn": "অন্যরা বলেন, ঘরটি নামিয়ে দেওয়া হয়েছিল। তাবারীর বর্ণনায় আবদুল্লাহ ইবন আমর বলেন, ঘরটি আদম (আঃ)-এর সঙ্গে নামে আর প্লাবনের সময় তুলে নেওয়া হয়। কাতাদাও বলেন, তা আদম (আঃ)-এর সঙ্গে রাখা হয়েছিল। তৃতীয় দলের পক্ষে তিনি মুজাহিদ, আতা ও আমর ইবন দীনারের বর্ণনা আনেন। তাঁদের মতে জায়গাটা ছিল গম্বুজের মতো এক লাল টিলা, ইবরাহীম (আঃ) তার গোড়ার ওপর ঘর তোলেন। সুদ্দীর বর্ণনা উদ্ধৃত করে ইবন কাসীর বলেন, এতে বোঝা যায় ভিত ইবরাহীম (আঃ)-এর আগেই গাঁথা ছিল, তাঁকে সেদিকে পথ দেখানো হয়েছে, আর কেউ কেউ এ মতই নিয়েছেন।"
+          },
+          {
+            "en": "The other answer is that no one built the House before Ibrahim. Ibn Kathir reports that many who hold it argue from 22:26, and the reflection on that verse gives both cases. Under our verse the commentators also pass on much that is wondrous: in al-Baghawi, introduced with the narrators said, a ruby house with emerald doors; in al-Qurtubi, a tent from Paradise and a cloud with a head that spoke. They are named here only as reports. Nothing below is built on them.",
+            "bn": "আরেকটি উত্তর হলো, ইবরাহীম (আঃ)-এর আগে কেউ ঘরটি বানায়নি। ইবন কাসীর জানান, এ মতের অনেকেই ২২:২৬ আয়াত থেকে যুক্তি নেন। সে আয়াতের আলোচনায় দুই পক্ষের কথাই আছে। আমাদের আয়াতের নিচে তাফসীরকারেরা অনেক আশ্চর্য কথাও আনেন। বাগাভী 'বর্ণনাকারীরা বলেছেন' বলে আনেন পান্নার দরজাওয়ালা ইয়াকুতের ঘরের কথা। কুরতুবীতে আছে জান্নাতের এক তাঁবু, আর এক মেঘ, যার মাথা কথা বলেছিল। এখানে এগুলো শুধু বর্ণনা হিসেবেই বলা হলো। নিচের কোনো কথা এগুলোর ওপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where At-Tabari Will Not Guess",
+          "bn": "তাবারী যেখানে অনুমান করেন না"
+        },
+        "p": [
+          {
+            "en": "After pages of these reports at-Tabari gives his own judgement. What we know is what Allah has told us: Ibrahim and his son Isma'il raised the foundations of the Sacred House. The rest he takes in turn: a House sent down with Adam, a dome formed from the foam of the water, a ruby or a pearl from heaven, a building of Adam's that had collapsed. Before each he writes, it is possible. Then he says that we have no knowledge which of them it was.",
+            "bn": "এত সব বর্ণনার পর তাবারী নিজের রায় দেন। আমরা যা জানি, তা আল্লাহর জানানো কথাটুকু: ইবরাহীম ও তাঁর ছেলে ইসমাঈল (আঃ) সম্মানিত ঘরের ভিত তুলেছিলেন। বাকিগুলো তিনি একে একে ধরেন: আদম (আঃ)-এর সঙ্গে নামানো ঘর, পানির ফেনা থেকে গড়া গম্বুজ, আকাশ থেকে নামা ইয়াকুত বা মুক্তা, আদম (আঃ)-এর বানানো ঘর যা পরে ধসে পড়ে। প্রতিটির আগে তিনি লেখেন, হতে পারে। তারপর বলেন, এর মধ্যে কোনটি ঘটেছিল, সে জ্ঞান আমাদের নেই।"
+          },
+          {
+            "en": "His reason is a rule worth keeping. The truth of such a matter, he says, is reached only through a report from Allah or from His Messenger ﷺ that has been widely passed on. There is no report here strong enough to oblige us to accept it, and it is not something reasoning by comparison can work out. So he stops. The lesson of the verse does not wait for the answer. They were commanded to build, they built, and they asked for acceptance.",
+            "bn": "তাঁর কারণটা মনে রাখার মতো এক নীতি। তিনি বলেন, এমন বিষয়ের সত্য জানা যায় শুধু আল্লাহর বা তাঁর রাসূল ﷺ-এর কাছ থেকে আসা খবরে, যা বহু মানুষের মুখে ব্যাপকভাবে পৌঁছেছে। এখানে এমন কোনো খবর নেই, যা মেনে নেওয়া আমাদের ওপর আবশ্যক হয়ে যায়। তুলনা আর যুক্তি দিয়েও এ বের করার জিনিস নয়। তাই তিনি থেমে যান। আয়াতের শিক্ষাও এ উত্তরের অপেক্ষায় বসে নেই। তাঁদের বানাতে বলা হয়েছে, তাঁরা বানিয়েছেন, আর কবুল চেয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Laid, One Carried",
+          "bn": "একজন গাঁথেন, একজন বয়ে আনেন"
+        },
+        "p": [
+          {
+            "en": "In the Arabic, Isma'il's name comes after the House. Who, then, did the raising? At-Tabari records three answers. As-Suddi and 'Ubayd ibn 'Umayr say both of them. Ibn 'Abbas says Ibrahim built and Isma'il handed him the stones; in one report Isma'il carries them on his neck while the old man builds. A report from 'Ali (RA) has Ibrahim build while Isma'il was still a child. Ibn Kathir suggests that, if it is preserved, it may mean a first enclosure, before father and son built together.",
+            "bn": "আরবি বাক্যে ইসমাঈল (আঃ)-এর নাম আসে ঘরের কথার পরে। তাহলে ভিত তুললেন কে? তাবারী তিনটি উত্তর আনেন। সুদ্দী ও উবাইদ ইবন উমাইর বলেন, দুজনেই। ইবন আব্বাস (রাঃ) বলেন, ইবরাহীম (আঃ) গাঁথতেন আর ইসমাঈল (আঃ) পাথর এগিয়ে দিতেন। এক বর্ণনায় তিনি ঘাড়ে করে পাথর বইছেন, আর বৃদ্ধ বাবা গাঁথছেন। আলী (রাঃ)-এর এক বর্ণনায় ইবরাহীম (আঃ) ঘর বানান, ইসমাঈল (আঃ) তখনো শিশু। ইবন কাসীর বলেন, বর্ণনাটি সংরক্ষিত হলে হয়তো তা প্রথম একটা ঘেরের কথা, পরে বাবা-ছেলে মিলে ঘর তোলেন।"
+          },
+          {
+            "en": "At-Tabari's own view is that both raised it, and he shows how the second answer still fits. Suppose Ibrahim alone laid the stones and Isma'il passed them to him. They have still both raised the House, because one gave the building and the other the carrying and the help in setting stones in place. The Arabs, he says, do not refuse to credit a building to someone who was a cause of it and helped in it. The carrier is named in the verse along with the builder.",
+            "bn": "তাবারীর নিজের মত, দুজনেই ভিত তুলেছেন। দ্বিতীয় উত্তরটাও যে এর সঙ্গে মেলে, তিনি তা দেখিয়ে দেন। ধরুন, একা ইবরাহীম (আঃ) পাথর গাঁথলেন আর ইসমাঈল (আঃ) শুধু এগিয়ে দিলেন। তবু ঘর তুলেছেন দুজনেই। একজনের দিক থেকে এসেছে গাঁথুনি, অন্যজনের দিক থেকে পাথর বওয়া আর জায়গামতো বসাতে সাহায্য। তিনি বলেন, যে কোনো নির্মাণের কারণ হয় আর তাতে সাহায্য করে, নির্মাণটা তার নামে বলতে আরবদের আপত্তি নেই। যিনি বয়ে এনেছেন, আয়াতে তাঁর নামও নির্মাতার সঙ্গেই আছে।"
+          },
+          {
+            "en": "The verse has no they said; it goes straight to the prayer. At-Tabari notes that some gave the prayer to Isma'il alone. He holds, with the commentators generally, that both spoke it, and he reasons from it: Isma'il must have been a grown man, or a boy who already knew harm from benefit and was bound by Allah's commands. Such a son would not have left his father without help. Ibn Kathir also says the correct view is that both were raising and both were praying.",
+            "bn": "আয়াতে 'তাঁরা বললেন' কথাটা নেই, সরাসরি দু'আ শুরু হয়ে যায়। তাবারী জানান, কারও কারও মতে দু'আটি একা ইসমাঈল (আঃ)-এর। তাঁর নিজের মত, আর সাধারণভাবে তাফসীরকারদেরও মত, দুজনেই তা বলেছেন। এ থেকে তিনি যুক্তি টানেন: ইসমাঈল (আঃ) তখন হয় পূর্ণ পুরুষ, নয়তো এমন কিশোর, যে ক্ষতি আর লাভের তফাত বোঝে আর আল্লাহর হুকুম যার ওপর বর্তেছে। এমন ছেলে বাবাকে সাহায্য না করে থাকতেন না। ইবন কাসীরও বলেন, সঠিক কথা হলো দুজনেই ভিত তুলছিলেন, দুজনেই দু'আ করছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Will You Help Me?",
+          "bn": "তুমি কি আমাকে সাহায্য করবে?"
+        },
+        "p": [
+          {
+            "en": "Sahih al-Bukhari (3364) carries Ibn 'Abbas's long narration about Isma'il's mother; how it begins is told at 14:37. Its ending belongs here. Ibrahim returns and finds Isma'il under a tree near Zamzam, sharpening his arrows. He says that Allah has given him an order. Do it, says the son. Will you help me? I will. Then Ibrahim points to a mound standing above the land around it, and says that he has been ordered to build a house there.",
+            "bn": "সহীহ বুখারীতে (৩৩৬৪) ইসমাঈল (আঃ)-এর মাকে নিয়ে ইবন আব্বাস (রাঃ)-এর দীর্ঘ বর্ণনাটি আছে। তার শুরুর দিকটা বলা হয়েছে ১৪:৩৭ আয়াতের আলোচনায়। শেষটা এখানকার। ইবরাহীম (আঃ) ফিরে এসে দেখেন, যমযমের কাছে এক গাছের নিচে ইসমাঈল (আঃ) তির ধার দিচ্ছেন। বাবা জানালেন, আল্লাহ তাঁকে এক আদেশ দিয়েছেন। ছেলে বললেন, তবে তা-ই করুন। তুমি কি আমাকে সাহায্য করবে? করব। তখন তিনি আশপাশের জমি থেকে উঁচু এক টিলা দেখিয়ে বললেন, ওখানে একটি ঘর বানানোর আদেশ হয়েছে।"
+          },
+          {
+            "en": "So the son brings stones and the father builds. When the walls grow high, the son sets down a stone for him to stand on, and they go on round the House, building and repeating the words of this verse. A second version (3365) adds that the old man had become too weak to lift the stones. Ibn Kathir, who quotes both here, notes that the parts raised to the Prophet ﷺ are those where Ibn 'Abbas says so expressly. In both versions the prayer is not kept for the finish. It is said along the way, again and again.",
+            "bn": "এরপর ছেলে পাথর আনেন, বাবা গাঁথেন। দেয়াল উঁচু হলে ছেলে একটি পাথর এনে রাখেন, বাবা তার ওপর দাঁড়ান। এভাবে ঘরের চারদিক ঘুরে ঘুরে তাঁরা গাঁথতে থাকেন, আর এ আয়াতের কথাগুলো বলতে থাকেন। দ্বিতীয় এক বর্ণনায় (৩৩৬৫) আছে, পাথর তোলার শক্তি বৃদ্ধ বাবার আর ছিল না। ইবন কাসীর এখানে দুটি বর্ণনাই আনেন। তিনি জানান, এর যেসব জায়গায় ইবন আব্বাস (রাঃ) স্পষ্ট করে নবী ﷺ-এর নাম নিয়েছেন, সেগুলোই তাঁর কথা হিসেবে বর্ণিত। দুই বর্ণনাতেই দু'আটা কাজ শেষের জন্য তুলে রাখা হয়নি। কাজের পথে পথে তা বারবার বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Quraysh Left Outside",
+          "bn": "কুরাইশ যে ভিত বাইরে রাখল"
+        },
+        "p": [
+          {
+            "en": "Al-Bukhari sets one narration under this very verse, and Ibn Kathir quotes it here (Sahih al-Bukhari 4484): Narrated `Aisha: (The wife of the Prophet) Allah's Messenger (ﷺ) said, \"Don't you see that when your people built the Ka`ba, they did not build it on all Abraham's foundations?\" I said, \"O Allah's Messenger (ﷺ)! Why don't you rebuild it on Abraham's foundations?\" He said, \"Were your people not so close to (the period of Heathenism, i.e. the Period between their being Muslims and being infidels), I would do so.\"",
+            "bn": "বুখারী ঠিক এ আয়াতের অধীনেই একটি হাদীস রেখেছেন, আর ইবন কাসীর এখানে তা উদ্ধৃত করেন (সহীহ বুখারী ৪৪৮৪): নবী ﷺ-এর স্ত্রী আয়েশা (রাঃ) থেকে বর্ণিত, রাসূলুল্লাহ ﷺ বললেন: \"তুমি কি দেখোনি, তোমার কওম যখন কাবা বানাল, তখন ইবরাহীমের ভিতের পুরোটার ওপর বানায়নি?\" আমি বললাম: \"হে আল্লাহর রাসূল, আপনি কি তা ইবরাহীমের ভিতের ওপর ফিরিয়ে দেবেন না?\" তিনি বললেন: \"তোমার কওম যদি কুফরের এত কাছের সময়ের না হতো, তবে আমি তা করতাম।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The narration goes on with Ibn 'Umar's remark that this must be why the Prophet ﷺ did not touch the two corners facing the Hijr: the House did not reach Ibrahim's foundations there. In another narration, which al-Qurtubi quotes from Sahih Muslim (1333), the Prophet ﷺ tells 'A'isha that her people had run short of funds. Ibn Kathir explains the restraint: the Prophet ﷺ feared that the hearts of some, so new to Islam, would recoil from the change. He wished to restore the old base, and he let it be for their sake.",
+            "bn": "হাদীসের পরের অংশে ইবন উমর (রাঃ)-এর মন্তব্য আছে। তাঁর ধারণা, হিজরের দিকের দুটি কোণ নবী ﷺ এ কারণেই স্পর্শ করতেন না যে, ওদিকে ঘরটি ইবরাহীম (আঃ)-এর ভিত পর্যন্ত পৌঁছায়নি। কুরতুবী সহীহ মুসলিম (১৩৩৩) থেকে আরেকটি হাদীস আনেন। তাতে নবী ﷺ আয়েশা (রাঃ)-কে জানান, তাঁর কওমের খরচে টান পড়েছিল। ইবন কাসীর এ সংযমের কারণ বলেন: নবী ﷺ-এর ভয় ছিল, ইসলামে একেবারে নতুন কিছু মানুষের মন এ বদল মেনে নিতে পারবে না। পুরোনো ভিতে ঘরটি ফিরিয়ে দিতে তিনি চেয়েছিলেন। তবু তাদের কথা ভেবে তিনি তা যেমন ছিল তেমনই রেখে দিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Take This From Us",
+          "bn": "আমাদের থেকে এটুকু নিন"
+        },
+        "p": [
+          {
+            "en": "Rabbana taqabbal minna. At-Tabari fills out the request: accept from us our work, our obedience to You and our worship of You, in carrying out Your command to build Your House. Al-Baghawi is briefer: accept our building. The Muyassar includes the prayer itself: accept our righteous deeds and our supplication. At-Tabari then finds a proof in the prayer. Had they been making a home for themselves, asking for acceptance would have had no meaning, since that is no act of drawing near to Allah. So they raised it for everyone who wishes to worship Him.",
+            "bn": "রব্বানা তাকাব্বাল মিন্না। তাবারী আবেদনটা খুলে বলেন: আপনার ঘর বানানোর যে আদেশ আপনি দিয়েছেন, তা পালন করতে গিয়ে আমরা যে কাজ, যে আনুগত্য আর যে ইবাদত করছি, তা আমাদের থেকে কবুল করুন। বাগাভী অল্প কথায় বলেন, আমাদের এই নির্মাণ। মুয়াসসার দু'আটাকেও এর মধ্যে ধরে: আমাদের নেক আমল আর আমাদের দু'আ কবুল করুন। এরপর তাবারী এ দু'আর মধ্যেই একটি প্রমাণ পান। তাঁরা নিজেদের থাকার বাড়ি বানালে কবুল চাওয়ার কোনো মানে থাকত না, কারণ তাতে আল্লাহর নৈকট্য চাওয়ার কিছু নেই। তাই ঘরটি তাঁরা তুলেছেন এমন সবার জন্য, যারা আল্লাহর ইবাদত করতে চায়।"
+          },
+          {
+            "en": "Ibn Kathir pauses at the same place: they are busy with a righteous deed, and they ask Allah to accept it. He sets beside them the believers of 23:60, who give with fearful hearts. The words of Wuhayb ibn al-Ward, who wept as he recited this verse, are told at 2:128, and 'A'isha's question about those hearts at 23:60. The fear he describes is not doubt of Allah's generosity. It is the care of people who know that doing a thing and having it accepted are not the same.",
+            "bn": "ইবন কাসীরও এ জায়গায় থামেন: তাঁরা নেক কাজে ব্যস্ত, আর সেই কাজই কবুল করতে আল্লাহর কাছে চাইছেন। তাঁদের পাশে তিনি রাখেন ২৩:৬০ আয়াতের মুমিনদের, যারা দেয়, অথচ অন্তর ভয়ে কাঁপে। এ আয়াত পড়তে পড়তে কেঁদে ফেলা উহাইব ইবনুল ওয়ারদের কথা আছে ২:১২৮ আয়াতের আলোচনায়, আর সেই ভীত অন্তর নিয়ে আয়েশা (রাঃ)-এর প্রশ্ন আছে ২৩:৬০ আয়াতের আলোচনায়। এ ভয় আল্লাহর দয়ায় সন্দেহ নয়। এ তাঁদের সতর্কতা, যাঁরা জানেন কাজ করা আর কাজ কবুল হওয়া এক কথা নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an looks at the man himself. He had left the fertile land of Syria, settled his wife and child in a barren place, and now took up this labour. Someone who had borne so much might be expected to feel pleased with himself. But he knew the majesty of Allah, and knew that no creature can worship Him as is His due. So the greatest of tasks is no ground for pride. A servant asks Allah to accept the little he could do, and even that was by His grace.",
+            "bn": "মাআরিফুল কুরআন তাকায় মানুষটির দিকে। সিরিয়ার উর্বর জমি ছেড়ে তিনি স্ত্রী ও সন্তানকে রেখেছিলেন এক অনুর্বর জায়গায়, আর এবার হাতে নিলেন এই পরিশ্রমের কাজ। এত কিছু সয়ে আসা মানুষের নিজের ওপর একটু সন্তুষ্ট হওয়াই তো স্বাভাবিক। কিন্তু তিনি আল্লাহর মহিমা চিনতেন। জানতেন, তাঁর হক অনুযায়ী ইবাদত করা কোনো সৃষ্টির সাধ্যে নেই। তাই সবচেয়ে বড় কাজও গর্বের কারণ নয়। যতটুকু পারা গেল, তা কবুল করতে আল্লাহর কাছেই চাইতে হয়, আর সেটুকুও তাঁরই অনুগ্রহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard Aloud, Known Within",
+          "bn": "মুখের কথা, মনের খবর"
+        },
+        "p": [
+          {
+            "en": "The prayer closes on two names. As-Sami': at-Tabari explains, You hear our supplication and our asking You to accept. Al-'Alim: You know what our inner selves hold of submission to You, and what we show and hide of our deeds. Al-Baghawi has it shorter: hearing our prayer, knowing our intentions. Between them the names reach the two sides of any deed, the word spoken over it and the purpose under it.",
+            "bn": "দু'আটা শেষ হয় দুটি নামে। আস-সামী: তাবারীর ব্যাখ্যায়, আপনি আমাদের দু'আ শোনেন, কবুলের জন্য আমাদের এই চাওয়াও শোনেন। আল-আলীম: আপনার প্রতি যে আনুগত্য আমাদের মনের ভেতরে, আর আমলের যা আমরা দেখাই ও যা লুকাই, সবই আপনি জানেন। বাগাভী আরও ছোট করে বলেন: আমাদের দু'আ শোনেন, আমাদের নিয়ত জানেন। যেকোনো কাজের দুটি দিক, মুখে বলা কথা আর ভেতরের উদ্দেশ্য। এ দুই নাম দুটিকেই ছুঁয়ে যায়।"
+          },
+          {
+            "en": "So the verse can be carried into ordinary work. Cooking for a guest, sitting up with a sick parent, teaching a child to read, stacking chairs after the prayer: each has its stones to lift and its moment for this prayer, rabbana taqabbal minna, with the two names after it. Say it in the middle, before anyone has praised the result. If your part is only to hand things to someone else, say it still. Isma'il handed up stones, and the verse gives him the same prayer as his father.",
+            "bn": "তাই এ আয়াতকে রোজকার কাজেও সঙ্গে রাখা যায়। মেহমানের জন্য রান্না, অসুস্থ মা-বাবার পাশে রাত জাগা, বাচ্চাকে পড়তে শেখানো, নামাজের পর চেয়ার গুছিয়ে রাখা: সবখানেই তোলার মতো কিছু পাথর আছে, আর আছে রব্বানা তাকাব্বাল মিন্না ও তার পরের দুটি নাম বলার মুহূর্ত। কাজের মাঝখানেই বলুন, কেউ প্রশংসা করার আগে। আপনার কাজ যদি শুধু অন্যের হাতে জিনিস এগিয়ে দেওয়া হয়, তবু বলুন। ইসমাঈল (আঃ) পাথর এগিয়ে দিতেন, আর আয়াত তাঁকে বাবার সঙ্গে একই দু'আ দিয়েছে।"
+          }
+        ]
+      }
+    ]
+  },
   "2:128": {
     "sections": [
       {

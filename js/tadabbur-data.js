@@ -70023,6 +70023,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Honour the houses where Allah's name is mentioned: help to keep them clean and calm, and bring your own remembrance to them, morning and evening.",
     "lessonBn": "যেসব ঘরে আল্লাহর নাম নেওয়া হয়, সেগুলোর সম্মান রাখুন। পরিষ্কার ও শান্ত রাখতে হাত লাগান, আর সকাল-সন্ধ্যায় নিজের জিকিরটুকুও সেখানে নিয়ে যান।"
+  },
+  "2:127": {
+    "reflectionEn": "An old father lays the stones, his son carries them, and the building going up is the House of Allah itself. If any work could be left to speak for itself, surely it was this one. Yet their lips are busy with a small request: our Lord, accept it from us. They do not say, look what we have built. They do not wait until the last stone is in place. They ask while their hands are still full. I usually finish a good deed and look round for someone who noticed. This verse turns my face the other way. The One who matters has already heard what I said over the work, and He knows what I meant by it. Have I asked Him to take it?",
+    "reflectionBn": "বৃদ্ধ বাবা পাথর গাঁথছেন, ছেলে পাথর বয়ে আনছেন, আর যে ঘরটা উঠছে তা স্বয়ং আল্লাহর ঘর। কোনো কাজ যদি নিজের পরিচয়েই যথেষ্ট হতো, তবে সেটা এই কাজ। অথচ তাঁদের মুখে লেগে আছে ছোট্ট এক আবেদন: হে আমাদের রব, আমাদের পক্ষ থেকে কবুল করুন। তাঁরা বলেননি, দেখুন কী বানিয়েছি। শেষ পাথর বসানো পর্যন্ত অপেক্ষাও করেননি। হাতভরা কাজের মধ্যেই চেয়েছেন। আমি সাধারণত একটা ভালো কাজ সেরে চারপাশে তাকাই, কেউ দেখল কি না। এ আয়াত আমার মুখ অন্য দিকে ঘুরিয়ে দেয়। যাঁর দেখা আসল, তিনি কাজের সময় বলা কথাটা শুনেছেন, আর কী নিয়তে করেছি তা-ও জানেন। আমি কি তাঁকে বলেছি কাজটা কবুল করে নিতে?",
+    "pointsEn": [
+      "Which good deed have I treated as settled, without ever asking Allah to accept it?",
+      "While I am working for Allah, what are my lips busy with?",
+      "Whose stones am I carrying: whose good work could I help without needing my name on it?",
+      "When someone thanks me, does the thanks finish the matter for me, or do I still turn to Allah?",
+      "What did I begin for Allah this year that slowly became something for myself?"
+    ],
+    "pointsBn": [
+      "কোন ভালো কাজটাকে আমি হয়ে গেছে ধরে নিয়েছি, অথচ আল্লাহর কাছে একবারও কবুল চাইনি?",
+      "আল্লাহর জন্য কাজ করার সময় আমার মুখ কী নিয়ে ব্যস্ত থাকে?",
+      "আমি কার পাথর বয়ে দিচ্ছি? নিজের নাম না রেখেই কার ভালো কাজে হাত লাগাতে পারি?",
+      "কেউ ধন্যবাদ দিলে কি আমার কাছে ব্যাপারটা সেখানেই শেষ, নাকি এরপরও আল্লাহর দিকে ফিরি?",
+      "এ বছর আল্লাহর জন্য শুরু করা কোন কাজটা ধীরে ধীরে নিজের জন্য হয়ে গেছে?"
+    ],
+    "lessonEn": "Ask Allah to accept your good work while your hands are still in it; the size of a deed never makes the asking unnecessary.",
+    "lessonBn": "ভালো কাজে হাত থাকতে থাকতেই আল্লাহর কাছে তা কবুলের দু'আ করুন। কাজ যত বড়ই হোক, চাওয়ার দরকার ফুরায় না।"
   }
 };
 
