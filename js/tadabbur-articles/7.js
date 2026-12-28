@@ -18627,6 +18627,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:193": {
+    "sections": [
+      {
+        "h": {
+          "en": "Now the Test Is Guidance",
+          "bn": "এবার পরীক্ষা পথ চলার"
+        },
+        "p": [
+          {
+            "en": "Wa in tad'uhum ila l-huda la yattabi'ukum: and if you call them to guidance, they do not follow you. Sawa'un 'alaykum a-da'awtumuhum am antum samitun: it is the same for you whether you call them or you are silent. The verse has twelve Arabic words in two halves. The first half names an invitation and its result, which is nothing. The second half steps back and compares the invitation with saying nothing at all, and finds no difference between them.",
+            "bn": "ওয়া ইন তাদউহুম ইলাল হুদা লা ইয়াত্তাবিঊকুম: তোমরা তাদের হেদায়েতের দিকে ডাকলে তারা তোমাদের পেছনে আসে না। সাওয়াউন আলাইকুম আদাআওতুমূহুম আম আনতুম সামিতূন: তোমরা তাদের ডাকো বা চুপ থাকো, তোমাদের জন্য দুটোই সমান। আয়াতে আরবি শব্দ বারোটি, ভাগ দুটি। প্রথম ভাগে আছে এক আহ্বান আর তার ফল, আর সেই ফল শূন্য। দ্বিতীয় ভাগ একটু পিছিয়ে এসে ডাকাকে পাশাপাশি রাখে একেবারে কিছু না বলার সঙ্গে, আর দুইয়ের মধ্যে কোনো তফাত পায় না।"
+          },
+          {
+            "en": "Each verse in this run removes one claim. 7:191 says that those associated with Allah create nothing, and 7:192 that they give no help. Those verses have their own reflections. Here the subject is guidance: whether the one called can recognise a right road and walk on it. 7:198 will open with the same words, if you call them to guidance, and end differently, they do not hear. None of the commentaries read here attaches a narration of the Prophet ﷺ to 7:193, so none is given.",
+            "bn": "এই ধারার প্রতিটি আয়াত একটি করে দাবি সরিয়ে দেয়। ৭:১৯১ বলে, আল্লাহর সঙ্গে যাদের শরিক করা হয় তারা কিছুই সৃষ্টি করে না। ৭:১৯২ বলে, তারা সাহায্যও করতে পারে না। ওই আয়াতগুলোর আলাদা আলোচনা আছে। এখানে প্রসঙ্গ হেদায়েত: যাকে ডাকা হচ্ছে, সে কি সঠিক পথ চিনে সে পথে চলতে পারে? ৭:১৯৮ শুরু হবে একই কথায়, তাদের হেদায়েতের দিকে ডাকলে, কিন্তু শেষ হবে অন্যভাবে: তারা শোনে না। এখানে দেখা কোনো তাফসীরই ৭:১৯৩ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদিস জোড়েনি, তাই এখানেও কোনো হাদিস আনা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Idols, or Those Who Serve Them",
+          "bn": "মূর্তি, নাকি মূর্তির পূজারি"
+        },
+        "p": [
+          {
+            "en": "Who are they, the ones called? Most of the commentators read here say the idols. al-Qurtubi quotes al-Akhfash: if you call the idols to guidance, they do not follow you. at-Tabari takes the verse as Allah's description of what the polytheists associate with Him in worship, and a description of its defects. Ibn Kathir says that these idols do not hear the call of whoever calls them. as-Sa'di and al-Muyassar both address the sentence to the polytheists: if you call these idols that you have worshipped.",
+            "bn": "যাদের ডাকা হচ্ছে, তারা কারা? এখানে দেখা বেশির ভাগ তাফসীরকারের উত্তর: মূর্তি। কুরতুবী আখফাশের কথা আনেন: তোমরা যদি মূর্তিদের হেদায়েতের দিকে ডাকো, তারা তোমাদের অনুসরণ করবে না। তাবারীর মতে, মুশরিকরা ইবাদতে যাকে আল্লাহর শরিক করে, আল্লাহ এখানে তার পরিচয় দিচ্ছেন আর তার খুঁত ধরিয়ে দিচ্ছেন। ইবন কাসীর বলেন, এই মূর্তিগুলো কারও ডাকই শোনে না। সা'দী ও মুয়াসসার দুজনেই কথাটা মুশরিকদের দিকে ফেরান: তোমরা যে মূর্তিগুলোর ইবাদত করেছ, তাদের যদি ডাকো।"
+          },
+          {
+            "en": "al-Baghawi begins elsewhere. If you call the polytheists to Islam, he writes, they do not follow you; it is the same whether you call them to the religion or stay silent about calling them, they will not believe. He sets 2:6 beside it, where warning and not warning are the same for those who disbelieve. Only then does he add, under the words it is said, that the idols are meant, and that they do not follow because they have no understanding.",
+            "bn": "বাগাভী শুরু করেন অন্য জায়গা থেকে। তিনি লেখেন, তোমরা মুশরিকদের ইসলামের দিকে ডাকলে তারা তোমাদের অনুসরণ করবে না। দ্বীনের দিকে ডাকো বা ডাকা থেকে চুপ থাকো, একই কথা, তারা ঈমান আনবে না। এর পাশে তিনি রাখেন ২:৬ আয়াত, যেখানে কাফিরদের বেলায় সতর্ক করা আর না করা সমান। তার পরেই কেবল 'বলা হয়েছে' বলে তিনি জানান, উদ্দেশ্য মূর্তি। তারা অনুসরণ করে না, কারণ তাদের বোধ নেই।"
+          },
+          {
+            "en": "After al-Akhfash's idols, al-Qurtubi records another view, also under it is said and with no holder named: the verse means those of whom it was already in Allah's knowledge that they would not believe. The reading chosen also affects who you is. at-Tabari has it address people in general, as-Sa'di and al-Muyassar the polytheists. On al-Baghawi's first reading, though he does not say so, it would be those who call to Islam. A similar disagreement returns at 7:198. It is left open here, each view with the one who states or reports it.",
+            "bn": "আখফাশের মূর্তির কথার পর কুরতুবী আরেকটি মত উল্লেখ করেন, তিনিও 'বলা হয়েছে' বলে, কারও নাম না নিয়ে: উদ্দেশ্য তারা, যাদের ব্যাপারে আল্লাহর জ্ঞানে আগে থেকেই ছিল যে তারা ঈমান আনবে না। কোন মত নেওয়া হলো, তার প্রভাব পড়ে 'তোমরা' বলতে কাদের বোঝাবে তার উপরও। তাবারীর কাছে সম্বোধন সাধারণভাবে মানুষকে, সা'দী ও মুয়াসসারের কাছে মুশরিকদের। বাগাভীর প্রথম অর্থে, তিনি নিজে তা না বললেও, সম্বোধন হবে তাদের, যারা ইসলামের দিকে ডাকে। কাছাকাছি একটি মতভেদ ৭:১৯৮ আয়াতেও ফিরে আসে। এখানে কোনো রায় দেওয়া হলো না, প্রতিটি মত রইল যিনি বলেছেন বা উল্লেখ করেছেন তাঁর নামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Can the Unled Lead",
+          "bn": "যে পথ চেনে না, সে পথপ্রদর্শক?"
+        },
+        "p": [
+          {
+            "en": "at-Tabari builds the fullest argument on the verse. He glosses guidance as the straight road and the sound, correct course. Call the idols to it, he says, and they will not follow, because they understand nothing. They cannot leave a road that bends away from the goal, nor take the straight road. To follow, a thing must first be able to tell two roads apart. The idol fails before the journey starts, at the point where a choice would have to be made.",
+            "bn": "আয়াতটির উপর সবচেয়ে পূর্ণ যুক্তি দাঁড় করান তাবারী। হেদায়েতের অর্থ তিনি করেন সোজা পথ, আর সঠিক ও যথার্থ বিষয়। মূর্তিদের সেদিকে ডাকলে তারা আসবে না, কারণ তারা কিছুই বোঝে না। লক্ষ্য থেকে বেঁকে যাওয়া পথ ছাড়তে পারে না, সোজা পথও ধরতে পারে না। কারও পেছনে চলতে হলে আগে দুই পথের তফাত চিনতে হয়। মূর্তি আটকে যায় যাত্রা শুরুরও আগে, ঠিক যেখানে পথ বেছে নেওয়ার কথা।"
+          },
+          {
+            "en": "Then he says why Allah describes them so: to alert their worshippers to how great their error is and how ugly their choice. His question runs: how can something guide you to the right way when, if it is called to the right way and shown it, it does not recognise it, and does not know right from error? The worshipper wants direction from what he worships. The verse asks him to send the direction the other way, once, and watch. The reflection on 10:35 takes up the companion question, who deserves to be followed.",
+            "bn": "এরপর তিনি বলেন, আল্লাহ কেন তাদের এমন পরিচয় দিলেন: পূজারিরা যেন টের পায় তাদের ভুল কত বড় আর তাদের বাছাই কত কুৎসিত। তাঁর প্রশ্নটি এ রকম: যাকে সঠিক পথে ডাকলে আর পথটা চিনিয়ে দিলেও সে চেনে না, ঠিক আর ভুলের তফাত বোঝে না, সে তোমাদের সঠিক পথ দেখাবে কীভাবে? পূজারি তার উপাস্যের কাছে পথের দিশা চায়। আয়াত তাকে বলে, একবার উল্টোটা করে দেখো, তুমিই তাকে পথ দেখাও, তারপর কী হয় লক্ষ করো। কে অনুসরণের বেশি হকদার, এর সঙ্গী সেই প্রশ্নটি আছে ১০:৩৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "He finishes by turning from the idol to the Lord. The Lord who is worshipped, he writes, benefits whoever worships Him and harms whoever disobeys Him, helps His ally and forsakes His enemy, guides to the right way whoever obeys Him, and hears the call of whoever calls Him. The last two answer this verse directly. The idol cannot be guided, while He guides; the idol does not notice a voice, while He hears. The verse states only the lack, and at-Tabari names Him in whom there is no lack.",
+            "bn": "শেষে তিনি মূর্তি থেকে মুখ ফেরান রবের দিকে। তিনি লেখেন, যে রবের ইবাদত করা হয় তিনি তাঁর ইবাদতকারীর উপকার করেন, নাফরমানের ক্ষতি করেন। তিনি তাঁর বন্ধুকে সাহায্য করেন, শত্রুকে সাহায্যহীন ছেড়ে দেন। যে তাঁর আনুগত্য করে তাকে সঠিক পথ দেখান, আর যে তাঁকে ডাকে তার ডাক শোনেন। শেষ দুটি কথা সরাসরি এ আয়াতের জবাব। মূর্তিকে পথ দেখালেও সে পথ পায় না, আর তিনি পথ দেখান। মূর্তি কোনো আওয়াজ টের পায় না, আর তিনি শোনেন। আয়াত বলেছে শুধু ঘাটতির কথা। তাবারী নাম নেন তাঁর, যাঁর মধ্যে কোনো ঘাটতি নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Called Upon or Knocked Over",
+          "bn": "ডাকা হোক বা ফেলে দেওয়া হোক"
+        },
+        "p": [
+          {
+            "en": "In his Arabic commentary Ibn Kathir puts the second half of the verse into a play on sound. It is the same to the idols, he says, man da'aha wa man dahaha: who calls them and who throws them down. The two verbs differ by a single letter, and to the idol the two acts do not differ at all. The abridged English keeps the sense without the sound: the result is the same, whether calling the idols or shunning them. Honour and insult reach the same blank surface.",
+            "bn": "আরবি তাফসীরে ইবন কাসীর আয়াতের দ্বিতীয় ভাগটি ধরেন শব্দের খেলায়। তিনি বলেন, মূর্তির কাছে দুজনই সমান, মান দাআহা ওয়া মান দাহাহা: যে তাদের ডাকে আর যে তাদের ছুড়ে ফেলে। দুই ক্রিয়ার মাঝে তফাত মাত্র একটি হরফের, আর মূর্তির কাছে দুই কাজের মাঝে কোনো তফাতই নেই। সংক্ষিপ্ত ইংরেজি সংস্করণে অর্থটা আছে, ধ্বনির মিলটা নেই: মূর্তিকে ডাকা হোক বা এড়িয়ে চলা হোক, ফল একই। সম্মান আর অপমান গিয়ে ঠেকে একই নিষ্প্রাণ গায়ে।"
+          },
+          {
+            "en": "For a parallel he quotes Ibrahim (AS) in 19:42, asking his father why he worships what does not hear or see or avail him in anything; that question has its own reflection. al-Muyassar gives the reason in two pairs. Your calling them and your silence about them are equal, because they do not hear and do not see, and they neither guide nor are guided. The first pair explains why the voice is lost. The second explains why it would have made no difference even as a request for direction.",
+            "bn": "মিল দেখাতে তিনি আনেন ১৯:৪২ আয়াতে ইবরাহীম (আঃ)-এর কথা। তিনি পিতাকে জিজ্ঞেস করছেন, যা শোনে না, দেখে না, কোনো কাজেও আসে না, তার ইবাদত কেন করেন। সেই প্রশ্নের আলোচনা তার নিজের জায়গায় আছে। মুয়াসসার কারণটা দেয় দুই জোড়ায়। তাদের ডাকা আর তাদের ব্যাপারে চুপ থাকা সমান, কারণ তারা শোনে না ও দেখে না, পথ দেখায় না ও পথ পায়ও না। প্রথম জোড়া বলে, আওয়াজটা কেন হারিয়ে যায়। দ্বিতীয় জোড়া বলে, পথের দিশা চাইলেও কেন কোনো লাভ হতো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same for You",
+          "bn": "সমান, তবে তোমাদের জন্য"
+        },
+        "p": [
+          {
+            "en": "Look at where the verse places the equality. It says sawa'un 'alaykum, the same for you, and not the same for them. In 2:6, the verse al-Baghawi brings here, the wording is sawa'un 'alayhim, the same for them. The commentaries read here do not comment on this difference, and Ibn Kathir even words it the other way, the same to the idols. So what follows is this reflection's own observation, not theirs. In 7:193 it is the caller who is asked to notice. He has raised his voice and he has kept quiet, and he can compare them for himself.",
+            "bn": "সমান হওয়ার কথাটা আয়াত কোথায় রেখেছে, একটু দেখুন। বলা হয়েছে সাওয়াউন আলাইকুম, তোমাদের জন্য সমান। তাদের জন্য সমান, এমন বলা হয়নি। বাগাভী এখানে যে আয়াত আনেন, সেই ২:৬ আয়াতে কথাটি সাওয়াউন আলাইহিম, তাদের জন্য সমান। এখানে দেখা তাফসীরগুলো এ তফাত নিয়ে কিছু বলেনি, ইবন কাসীর বরং উল্টো দিক থেকে বলেন, মূর্তির কাছে সমান। তাই এরপরের কথাটুকু এ আলোচনার নিজস্ব পর্যবেক্ষণ, তাফসীরকারদের নয়। ৭:১৯৩ আয়াতে খেয়াল করতে বলা হচ্ছে যে ডাকছে তাকেই। সে গলা তুলে ডেকেছে, আবার চুপ করেও থেকেছে। দুটো মিলিয়ে সে নিজেই দেখতে পারে।"
+          },
+          {
+            "en": "If the idols are meant, this makes the verse an experiment within the worshipper's reach. He needs no scholar and no miracle, only an honest memory of what followed his words and what followed his silence. If people are meant, the equality lies in the outcome, for al-Baghawi completes the sentence with they will not believe. He does not say that the calling itself was worthless, or that the caller has nothing to show for it. That distinction matters, and the surah itself supplies the case for it.",
+            "bn": "উদ্দেশ্য মূর্তি হলে আয়াতটি হয়ে দাঁড়ায় এমন এক পরীক্ষা, যা পূজারি নিজেই করে দেখতে পারে। এতে আলেম লাগে না, অলৌকিক কিছুও লাগে না। লাগে শুধু সৎভাবে মনে করা: কথা বলার পরে কী ঘটেছিল, আর চুপ থাকার পরে কী। উদ্দেশ্য মানুষ হলে সমান কেবল ফলটুকু, কারণ বাগাভী বাক্যটা শেষ করেন এই বলে যে তারা ঈমান আনবে না। তিনি বলেন না যে ডাকাটাই বৃথা, বা যে ডেকেছে তার হাতে কিছুই রইল না। এ তফাতটা জরুরি, আর এর দৃষ্টান্ত এই সূরার ভেতরেই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Noun, One Doubled Letter",
+          "bn": "একটি বিশেষ্য, একটি তাশদীদ"
+        },
+        "p": [
+          {
+            "en": "The verse's grammar drew comment as well. After the past verb a-da'awtumuhum, did you call them, a listener expects a second verb, am samattum, or did you fall silent. Instead comes a pronoun and a noun: am antum samitun, or you are silent. at-Tabari points out that a noun has been joined to a past verb here, and supports the usage with a line of Arabic poetry. He treats it as a known habit of the language, and draws no further meaning from it.",
+            "bn": "আয়াতের ব্যাকরণ নিয়েও কথা হয়েছে। আদাআওতুমূহুম, তোমরা কি তাদের ডেকেছ, এই অতীত ক্রিয়ার পর শ্রোতা আরেকটি ক্রিয়াই আশা করে: আম সামাত্তুম, নাকি চুপ থেকেছ। তার বদলে আসে সর্বনাম আর বিশেষ্য: আম আনতুম সামিতূন, নাকি তোমরা নীরব। তাবারী দেখান, এখানে অতীত ক্রিয়ার সঙ্গে জোড়া হয়েছে বিশেষ্য। এমন ব্যবহারের পক্ষে তিনি আরবি কবিতার একটি চরণও আনেন। একে তিনি ভাষার চেনা রীতি হিসেবেই নেন, এর থেকে আলাদা কোনো অর্থ বের করেন না।"
+          },
+          {
+            "en": "al-Qurtubi reports two remarks. Ahmad ibn Yahya explained the form by its position: it stands at the end of a verse, and that is why samitun was said and not samattum. For Sibawayh, samitun and samattum are one and the same. A reader may be tempted to build a lesson on the choice of the noun, but neither remark offers one, and nor does this reflection.",
+            "bn": "কুরতুবী দুটি মন্তব্য তুলে ধরেন। আহমাদ ইবন ইয়াহইয়া রূপটির ব্যাখ্যা দেন তার জায়গা দিয়ে: এটি আয়াতের শেষ, তাই সামাত্তুম না বলে সামিতূন বলা হয়েছে। আর সীবাওয়াইহের কাছে সামিতূন ও সামাত্তুম একই কথা। বিশেষ্যটি বেছে নেওয়ার উপর কোনো শিক্ষা দাঁড় করানোর লোভ হতে পারে। কিন্তু মন্তব্য দুটির কোনোটিতেই তেমন কিছু নেই, এ আলোচনাতেও নেই।"
+          },
+          {
+            "en": "The verb of following is recited in two ways. al-Baghawi says Nafi' read it light, la yatba'ukum, and the others with a doubled letter, la yattabi'ukum, and he and al-Qurtubi both call these two dialects. al-Qurtubi adds that some scholars of language separated them: the light form for walking behind someone without catching up, the doubled form for walking behind and reaching him. Both recitations stand. On either one, the thing called does not take even the first step after the caller.",
+            "bn": "অনুসরণের ক্রিয়াটি দুভাবে পড়া হয়। বাগাভী জানান, নাফি' পড়েছেন তাশদীদ ছাড়া, লা ইয়াতবাঊকুম। অন্যরা পড়েছেন তাশদীদসহ, লা ইয়াত্তাবিঊকুম। তিনি ও কুরতুবী দুজনেই বলেন, এগুলো একই শব্দের দুটি আঞ্চলিক রূপ। কুরতুবী আরও জানান, ভাষাবিদদের কেউ কেউ দুটিকে আলাদা করেছেন: তাশদীদ ছাড়া মানে কারও পেছনে চলা কিন্তু নাগাল না পাওয়া, তাশদীদসহ মানে পেছনে চলে তাকে ধরে ফেলা। দুই পাঠই প্রতিষ্ঠিত। যেটাই পড়ুন, যাকে ডাকা হলো সে আহ্বানকারীর পেছনে প্রথম পা-টুকুও ফেলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Permission to Give Up",
+          "bn": "হাল ছাড়ার অনুমতি নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: the idols that were worshipped, or, on the other readings, the polytheists called to Islam, or people whose refusal was known to Allah. It licenses nothing against any living person or community. No one may look at a neighbour, a relative or a stranger and say that calling and silence are now the same for him. The view al-Qurtubi records rests on what was already in Allah's knowledge, and that is a knowledge no caller has.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যাদের কথা বলে, তাদের কথাই বলে: যে মূর্তিগুলোর পূজা হতো, অথবা অন্য মতগুলোতে সেই মুশরিকরা, যাদের ইসলামের দিকে ডাকা হয়েছিল, কিংবা সেই মানুষেরা, যাদের অস্বীকার আল্লাহর জানা ছিল। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। প্রতিবেশী, আত্মীয় বা অচেনা কারও দিকে তাকিয়ে কেউ বলতে পারে না, একে ডাকা আর না ডাকা এখন সমান। কুরতুবী যে মতটি উল্লেখ করেন, তার ভিত্তি আল্লাহর জ্ঞানে আগে থেকে যা ছিল। আর সে জ্ঞান কোনো আহ্বানকারীর নেই।"
+          },
+          {
+            "en": "Earlier in this surah, in 7:164, some people ask others why they admonish a people whom Allah is about to destroy or punish severely. The answer has two parts: to be absolved before your Lord, and perhaps they may fear Him. In his commentary on 7:164, at-Tabari explains the first as carrying out the duty Allah laid on them. as-Sa'di, also on 7:164, hears in the second a refusal to despair: we do not give up hope of their being guided, for the admonition may yet work on them. How that exchange ended is told in the reflection on 7:165.",
+            "bn": "এই সূরারই আগের দিকে, ৭:১৬৪ আয়াতে, একদল মানুষ অন্যদের জিজ্ঞেস করে: আল্লাহ যাদের ধ্বংস করবেন বা কঠিন শাস্তি দেবেন, তাদের উপদেশ দিচ্ছ কেন? জবাবে দুটি কথা আসে: তোমাদের রবের কাছে দায়মুক্ত হওয়ার জন্য, আর হয়তো তারা তাঁকে ভয় করবে। ৭:১৬৪ আয়াতের তাফসীরে প্রথমটির ব্যাখ্যায় তাবারী বলেন, এ হলো আল্লাহর দেওয়া দায়িত্ব পালন করা। দ্বিতীয়টিতে সা'দী, তিনিও ৭:১৬৪ আয়াতের তাফসীরে, শোনেন নিরাশ না হওয়ার কথা: তাদের হেদায়েতের আশা আমরা ছাড়ি না, উপদেশ হয়তো এখনো তাদের মনে কাজ করবে। এই কথোপকথনের পরিণতি আছে ৭:১৬৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Those speakers had every outward reason to stop, and they kept on. So whichever reading of 7:193 is taken, the caller's own duty is not cancelled by it. What the verse removes is a wrong measure: the idea that a call is worth making only when it is seen to succeed. The manner of calling, with wisdom and good instruction, is set out in 16:125, and the result remains with the One who guides.",
+            "bn": "বাইরে থেকে দেখলে ওই উপদেশদাতাদের থেমে যাওয়ার সব কারণই ছিল, তবু তারা থামেননি। তাই ৭:১৯৩ আয়াতের যে অর্থই নেওয়া হোক, যে ডাকে তার নিজের দায়িত্ব তাতে বাতিল হয় না। আয়াত সরিয়ে দেয় একটি ভুল মাপকাঠি: সফলতা চোখে দেখা গেলে তবেই ডাকার দাম আছে, এই ধারণা। ডাকতে হবে কীভাবে, হিকমত আর সুন্দর উপদেশ দিয়ে, তা বলা আছে ১৬:১২৫ আয়াতে। আর ফল থাকে তাঁরই হাতে, যিনি পথ দেখান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "You Can Still Be Called",
+          "bn": "আপনাকে তো ডাকা যায়"
+        },
+        "p": [
+          {
+            "en": "as-Sa'di closes with a comparison that turns toward the reader. The human being, he says, is in a better state than these idols, because they do not hear, do not see, do not guide and are not guided. Whoever is sensible and pictures this clearly, he adds, will be certain that their godhood is false. The compliment to the human being carries a duty. What sets a person above the carved thing in this verse is that he can be shown a road and take it.",
+            "bn": "সা'দী শেষ করেন এমন এক তুলনায়, যা ঘুরে আসে পাঠকের দিকে। তিনি বলেন, মানুষের অবস্থা এই মূর্তিদের চেয়ে ভালো, কারণ তারা শোনে না, দেখে না, পথ দেখায় না, পথ পায়ও না। তিনি যোগ করেন, বুদ্ধিমান কেউ ব্যাপারটা পরিষ্কার করে ভাবলে নিশ্চিত হয়ে যাবে যে এদের উপাস্য হওয়ার দাবি বাতিল। মানুষের এই মর্যাদার সঙ্গে একটা দায়ও আছে। এ আয়াতে খোদাই করা জিনিসের চেয়ে মানুষ এগিয়ে এখানেই যে, তাকে পথ দেখানো যায়, আর সে পথ সে ধরতেও পারে।"
+          },
+          {
+            "en": "So the verse can be read on oneself. Someone reminds me of a prayer I keep delaying, a debt, a person I have wronged. Is there any difference in me between his reminder and his silence? If not, I have let a living heart behave like the thing in the verse. The remedy is a request already on the tongue in every prayer, 1:6, guide us to the straight path. It asks the One who hears to guide, and it asks as someone willing to follow.",
+            "bn": "আয়াতটি তাই নিজের উপরও পড়া যায়। কেউ আমাকে মনে করিয়ে দেয় যে নামাজে আমি দেরি করেই চলেছি, একটা ঋণ শোধ হয়নি, কারও উপর অন্যায় করেছি। তার মনে করিয়ে দেওয়া আর তার চুপ থাকা, আমার ভেতরে কি এ দুইয়ের কোনো তফাত হয়? না হলে একটা জীবন্ত মনকে আমি আয়াতের ওই জিনিসটার মতোই হতে দিয়েছি। এর চিকিৎসা সেই চাওয়া, যা প্রতি নামাজেই মুখে আসে, ১:৬: আমাদের সরল পথ দেখান। এ চাওয়া তাঁর কাছে, যিনি শোনেন ও পথ দেখান। আর চায় এমন একজন, যে সে পথে চলতে রাজি।"
+          },
+          {
+            "en": "A few questions to keep. What do I follow without ever asking whether it knows the way? Who has stopped advising me, and was it because I made their words and their silence come to the same thing? Whom have I stopped inviting to good, having quietly decided the matter in Allah's place? And when I next ask Him for guidance, which step am I actually ready to take once it is shown?",
+            "bn": "কয়েকটি প্রশ্ন সঙ্গে রাখা যাক। কিসের পেছনে আমি চলছি, অথচ কখনো জিজ্ঞেস করিনি সে নিজে পথ চেনে কি না? কে আমাকে পরামর্শ দেওয়া বন্ধ করে দিয়েছে? তার কথা আর তার নীরবতাকে আমিই কি এক করে ফেলেছিলাম? কাকে আমি ভালোর দিকে ডাকা ছেড়ে দিয়েছি, আল্লাহর জায়গায় বসে মনে মনে ফয়সালা দিয়ে? আর এরপর যখন তাঁর কাছে হেদায়েত চাইব, পথ দেখানো হলে কোন পদক্ষেপটা নিতে আমি সত্যিই তৈরি?"
+          }
+        ]
+      }
+    ]
+  },
   "7:194": {
     "sections": [
       {

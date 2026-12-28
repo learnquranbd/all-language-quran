@@ -68345,6 +68345,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Qur'an comes from the One who knows every secret, yours included, and He is still Forgiving and Merciful. Stop hiding behind reasons and turn back to Him.",
     "lessonBn": "কুরআন এসেছে তাঁর কাছ থেকে, যিনি সব গোপন কথা জানেন, আপনারটাও। তবু তিনি ক্ষমাশীল, দয়ালু। অজুহাতের আড়াল ছেড়ে তাঁর দিকে ফিরে আসুন।"
+  },
+  "7:193": {
+    "reflectionEn": "The verse hands the idol-worshipper a small experiment. Call the thing you worship to guidance. It will not come along. Speak to it all day or say nothing at all, and nothing changes, because nothing there can hear. How could it ever lead, when it cannot even be led? Some read the verse as speaking of people who refused the call. Even then it tells us about their answer, and gives us no permission to stop caring about anyone. Either way, it turns round and finds me. I can hear. I can be shown a road and take it. So when I am called to something better, is there any difference in me between the caller's voice and his silence?",
+    "reflectionBn": "আয়াতটি মূর্তিপূজারির হাতে ছোট্ট একটা পরীক্ষা তুলে দেয়। যার ইবাদত করো, তাকে হেদায়েতের দিকে ডেকে দেখো। সে আসবে না। সারা দিন কথা বলো বা একদম চুপ থাকো, কিছুই বদলাবে না, কারণ সেখানে শোনার মতো কিছু নেই। যাকে পথ দেখানোই যায় না, সে পথ দেখাবে কীভাবে? কেউ কেউ বলেন, এখানে সেই মানুষদের কথা বলা হয়েছে, যারা ডাক ফিরিয়ে দিয়েছিল। তা হলেও আয়াত শুধু তাদের জবাবের কথা জানায়, কারও ব্যাপারে আশা ছেড়ে দেওয়ার অনুমতি দেয় না। যেভাবেই পড়ি, আয়াতটি ঘুরে এসে আমাকেই ধরে। আমি তো শুনতে পাই। আমাকে পথ দেখানো যায়, সে পথে আমি চলতেও পারি। তাহলে আরও ভালো কিছুর দিকে যখন আমাকে ডাকা হয়, তখন সেই ডাক আর নীরবতার মধ্যে আমার ভেতরে কি কোনো তফাত হয়?",
+    "pointsEn": [
+      "What do I follow every day without having asked whether it knows the way itself?",
+      "When was the last time someone's advice actually changed what I did next?",
+      "Is there a person I have stopped inviting to good because I decided, on my own, that it was useless?",
+      "Whose silence around me might mean that I have made speaking to me pointless?",
+      "If Allah showed me the next right step today, would I be willing to take it?"
+    ],
+    "pointsBn": [
+      "প্রতিদিন আমি কিসের পেছনে চলছি, অথচ কখনো ভেবে দেখিনি সে নিজে পথ চেনে কি না?",
+      "শেষ কবে কারও পরামর্শ শুনে আমি সত্যিই আমার কাজ বদলেছি?",
+      "এমন কেউ কি আছে, যাকে ভালোর দিকে ডাকা আমি ছেড়ে দিয়েছি, কারণ নিজেই ধরে নিয়েছি তাতে লাভ নেই?",
+      "আমার আশপাশে কার নীরবতার মানে হতে পারে যে আমার সঙ্গে কথা বলাটাই আমি অর্থহীন করে ফেলেছি?",
+      "আল্লাহ যদি আজ আমাকে পরের সঠিক পদক্ষেপটা দেখিয়ে দেন, আমি কি তা নিতে রাজি?"
+    ],
+    "lessonEn": "Worship and follow the One who hears and guides, and when you yourself are called to what is right, let the call make a difference in you.",
+    "lessonBn": "ইবাদত ও অনুসরণ করুন তাঁর, যিনি শোনেন ও পথ দেখান। আর আপনাকে যখন সঠিক কিছুর দিকে ডাকা হয়, সেই ডাক যেন আপনার ভেতরে কিছু একটা বদলায়।"
   }
 };
 
