@@ -143,6 +143,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "72:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nine Words in Three Steps",
+          "bn": "নয় শব্দে তিনটি ধাপ"
+        },
+        "p": [
+          {
+            "en": "Yahdi ila r-rushdi fa-amanna bihi, wa-lan nushrika bi-rabbina ahada: it guides to the right course, so we have believed in it, and we will never associate anyone with our Lord. The speakers are the company of jinn from 72:1, and this sentence completes what they began to say there, where they called the recitation a wonder. Who they were, where they listened and which reports tell of it belong to the reflection on 72:1. This verse holds what they made of what they heard.",
+            "bn": "ইয়াহদী ইলার রুশদি ফাআমান্না বিহী, ওয়ালান নুশরিকা বিরব্বিনা আহাদা: তা সঠিক পথ দেখায়, তাই আমরা তাতে ঈমান এনেছি, আর আমাদের রবের সঙ্গে কখনো কাউকে শরিক করব না। কথাগুলো ৭২:১ আয়াতের সেই জিনদের দলের। সেখানে তারা তিলাওয়াতকে বিস্ময়কর বলেছিল, এখানে সেই বাক্যটাই শেষ করছে। তারা কারা, কোথায় শুনেছিল, কোন কোন বর্ণনায় ঘটনাটি আছে, সেসব ৭২:১ আয়াতের আলোচনায় পাবেন। শোনার পর তারা কী বুঝল আর কী ঠিক করল, এ আয়াত সেটুকুই জানায়।"
+          },
+          {
+            "en": "The Arabic is nine words, and it moves in three steps. First comes a description: the recitation guides. Al-Qurtubi notes that yahdi stands here in the place of an adjective, as if they had said a guiding Qur'an. Then comes a response in the past tense, amanna, we have believed, tied to the description by a fa that marks the cause. Last comes a resolve about what lies ahead: lan nushrika, we will never associate. What the Book does, what they did, what they will not do.",
+            "bn": "আরবিতে শব্দ মাত্র নয়টি, আর কথা এগোয় তিনটি ধাপে। প্রথমে পরিচয়: এ তিলাওয়াত পথ দেখায়। কুরতুবী বলেন, ইয়াহদী এখানে বিশেষণের জায়গায় বসেছে, যেন তারা বলছে পথপ্রদর্শক এক কুরআন। তারপর সাড়া, অতীত কালের ক্রিয়ায়: আমান্না, আমরা ঈমান এনেছি। মাঝখানের ফা অক্ষরটি কারণ বোঝায়, অর্থাৎ পথ দেখায় বলেই ঈমান। শেষে সামনের দিনের সংকল্প: লান নুশরিকা, আমরা কখনো শরিক করব না। কিতাব কী করে, তারা কী করল, আর কী তারা করবে না, সবটাই এতে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Rushd Takes In",
+          "bn": "রুশদ শব্দের পরিধি"
+        },
+        "p": [
+          {
+            "en": "Everything in the sentence leans on rushd, and the commentators explain it in short phrases. At-Tabari treats the jinn's first two sentences together, under 72:1, and explains this sentence as: it points to the truth and to the way of what is right. Al-Baghawi says that it calls to what is right, and names what he has in mind: tawhid, the oneness of Allah, and faith. Ibn Kathir gives two words, soundness and success. Al-Muyassar, summing up 72:1 and 72:2 together, says the truth and guidance.",
+            "bn": "পুরো বাক্যের ভর রুশদ শব্দটির উপর। মুফাসসিররা এর অর্থ বলেছেন অল্প কথায়। তাবারী জিনদের প্রথম দুটি বাক্য একসঙ্গে ব্যাখ্যা করেছেন ৭২:১ আয়াতের অধীনে। এ অংশের অর্থ তিনি বলেন: তা হক আর সঠিক পথের সন্ধান দেয়। বাগাভী বলেন, তা সঠিক বিষয়ের দিকে ডাকে, আর সেটা কী তাও বলে দেন: তাওহীদ ও ঈমান। ইবন কাসীর দুটি শব্দ দেন, সঠিকতা আর সফলতা। মুয়াসসার ৭২:১ ও ৭২:২ আয়াতের সারকথা একসঙ্গে বলে, সেখানে শব্দ দুটি হলো হক ও হেদায়েত।"
+          },
+          {
+            "en": "Al-Qurtubi offers two explanations. The first is marashid al-umur, the right courses in affairs. The second, introduced only with the words it is said and given no name, is the knowledge of Allah, Exalted is He. As-Sa'di defines rushd as a name that gathers everything that directs people to what is good for them in their religion and in their worldly life. None of these commentators argues against another's gloss, and they stand here side by side, with none put first.",
+            "bn": "কুরতুবী দুটি ব্যাখ্যা দেন। প্রথমটি মারাশিদুল উমূর, অর্থাৎ নানা বিষয়ে সঠিক পথগুলো। দ্বিতীয়টি আনেন শুধু 'বলা হয়েছে' বলে, কারও নাম না নিয়ে: আল্লাহ তাআলাকে চেনা। সা'দীর সংজ্ঞায়, রুশদ এমন এক নাম, যার ভেতরে পড়ে সেই সবকিছু, যা মানুষকে তার দ্বীন ও দুনিয়ার কল্যাণের পথ দেখায়। এই মুফাসসিরদের কেউ অন্যের ব্যাখ্যা খণ্ডন করেননি। এখানেও ব্যাখ্যাগুলো পাশাপাশি রইল, কোনোটিকে এগিয়ে রাখা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Road Heard and Taken",
+          "bn": "পথ চিনল, পথ ধরল"
+        },
+        "p": [
+          {
+            "en": "In 72:1 the jinn called the recitation 'ajab, a wonder. A wonder can be admired and then left behind. Their next words say what kind of wonder this was: it leads somewhere. They do not describe its sound here, or say how it moved them; they name its direction. When they speak to their people in 46:30 they say something close to this at greater length, that it guides to the truth and to a straight path, and the reflection on that verse takes up those two phrases.",
+            "bn": "৭২:১ আয়াতে জিনেরা তিলাওয়াতকে বলেছিল আজাব, বিস্ময়কর। কিন্তু বিস্ময়ের জিনিস দেখে মুগ্ধ হয়েও মানুষ চলে যায়। পরের কথাতেই তারা জানায় এ কেমন বিস্ময়: এ কোথাও নিয়ে যায়। সুর কেমন ছিল বা মনে কেমন লেগেছিল, এখানে তারা সে কথা তোলে না। বলে শুধু গন্তব্যের কথা। ৪৬:৩০ আয়াতে নিজেদের সম্প্রদায়কে তারা কাছাকাছি কথাই আরেকটু খুলে বলে: তা হকের দিকে আর সরল পথের দিকে নিয়ে যায়। ওই দুটি কথার ব্যাখ্যা সেই আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "Two comparisons follow. Both are this article's own, made only from the wording of the verses, and none of the commentaries read here makes them. In 7:146 the same noun is used of those who are arrogant in the land without right: if they see the road of rushd they do not take it as a road, and if they see the road of ghayy, error, they take that. There the right road is seen and left; here it is heard of and taken. In 2:256 the two nouns meet again: rushd has become clear from ghayy.",
+            "bn": "এবার দুটি তুলনা। দুটিই এই আলোচনার নিজের, শুধু আয়াতের শব্দ দেখে করা। এখানে পড়া তাফসীরগুলোর কোনোটিতে এ তুলনা নেই। ৭:১৪৬ আয়াতে একই শব্দ এসেছে তাদের প্রসঙ্গে, যারা জমিনে অন্যায়ভাবে অহংকার করে: রুশদের পথ দেখলে তারা সে পথ ধরে না, আর গাই, অর্থাৎ ভ্রান্তির পথ দেখলে সেটাই ধরে। সেখানে সঠিক পথ চোখে দেখেও ছেড়ে দেওয়া হয়। এখানে সে পথের কথা শুনে তা ধরা হয়। ২:২৫৬ আয়াতে শব্দ দুটি আবার পাশাপাশি আসে: গাই থেকে রুশদ স্পষ্ট হয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "More Than Saying Yes",
+          "bn": "মুখের সম্মতির চেয়ে বেশি"
+        },
+        "p": [
+          {
+            "en": "Fa-amanna bihi: so we have believed in it. At-Tabari explains it with one verb, saddaqnahu, we held it true. Al-Qurtubi gives two: we were guided by it, and we held it true that it is from Allah. Al-Muyassar also has two, but its second is different: we held this Qur'an true, and we acted on it. So beside the assent that all three mention, one adds being led by the Book, and another adds doing what it says.",
+            "bn": "ফাআমান্না বিহী: তাই আমরা তাতে ঈমান এনেছি। তাবারী এর অর্থ বলেন এক ক্রিয়ায়, সাদ্দাকনাহু: আমরা একে সত্য বলে মেনেছি। কুরতুবী বলেন দুটি কথা: আমরা এর মাধ্যমে হেদায়েত পেয়েছি, আর সত্য বলে মেনেছি যে এ আল্লাহর কাছ থেকে এসেছে। মুয়াসসারেও দুটি কথা, তবে দ্বিতীয়টি আলাদা: আমরা এই কুরআনকে সত্য বলে মেনেছি এবং সে অনুযায়ী আমল করেছি। সত্য বলে মানার কথা তিনজনই বলেন। তার সঙ্গে একজন যোগ করেন কিতাবের দেখানো পথে চলা, আরেকজন কিতাবের কথামতো কাজ করা।"
+          },
+          {
+            "en": "As-Sa'di reaches a similar breadth from the word iman itself. He speaks here of the faith into which all the works of good enter. Read with him, the jinn's short amanna is no small claim. It covers the judgement that the recitation is true, and the deeds that follow from that judgement. The jinn come back to this moment in 72:13, where they say that when they heard the guidance they believed in it, and the reflection on that verse dwells on how closely belief followed hearing.",
+            "bn": "সা'দী কাছাকাছি জায়গায় পৌঁছান ঈমান শব্দটি ধরেই। এখানে তিনি এমন ঈমানের কথা বলেন, যার ভেতরে সব নেক আমল পড়ে। তাঁর সঙ্গে পড়লে জিনদের ছোট্ট 'আমান্না' আর ছোট দাবি থাকে না। তিলাওয়াতকে সত্য বলে মানা এর ভেতরে আছে, সেই মানা থেকে যে আমল আসে তাও আছে। ৭২:১৩ আয়াতে জিনেরা এই মুহূর্তের কথায় আবার ফেরে। সেখানে বলে, হেদায়েত শুনেই তারা তাতে ঈমান এনেছে। শোনা আর ঈমান আনার মাঝে ব্যবধান কত কম ছিল, সে কথা ওই আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Readings of One Vow",
+          "bn": "এক অঙ্গীকার, দুই ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Wa-lan nushrika bi-rabbina ahada: and we will never associate anyone with our Lord. Al-Qurtubi reports two ways of understanding the promise. The first he states in his own words: we will not go back to Iblis, and we will not obey him. The reason given is that it was Iblis who had sent them to bring him the news, and then the jinn were pelted with flames. The story of the guarded sky is told under 72:8. On this reading the vow breaks an old obedience.",
+            "bn": "ওয়ালান নুশরিকা বিরব্বিনা আহাদা: আর আমাদের রবের সঙ্গে কখনো কাউকে শরিক করব না। এই অঙ্গীকার বোঝার দুটি পথ কুরতুবী জানান। প্রথমটি তিনি বলেন নিজের কথায়: আমরা ইবলীসের কাছে আর ফিরব না, তার কথাও মানব না। কারণ হিসেবে বলা হয়, খবর আনতে ইবলীসই তাদের পাঠিয়েছিল, তারপর জিনদের উপর উল্কা ছোড়া হয়। পাহারায় ঘেরা আকাশের সেই ঘটনা ৭২:৮ আয়াতের আলোচনায় আছে। এই ব্যাখ্যায় অঙ্গীকারটি পুরোনো এক আনুগত্য ছিঁড়ে ফেলে।"
+          },
+          {
+            "en": "The second, introduced with it is said, is: we will not take another god along with Allah, because He is alone in lordship. Here the vow is about worship, and its reason lies in who Allah is, not in who had sent them. Al-Qurtubi names no one for either reading and argues for neither, and they are left here as he left them. Al-Muyassar's paraphrase stands nearer to the second: we will never associate anyone, in His worship, with our Lord who created us.",
+            "bn": "দ্বিতীয়টি আসে 'বলা হয়েছে' কথাটি দিয়ে: আমরা আল্লাহর সঙ্গে অন্য কোনো ইলাহ গ্রহণ করব না, কেননা রব হিসেবে তিনি একক। এখানে অঙ্গীকারটি ইবাদত নিয়ে। এর কারণ আল্লাহ নিজে কে, সেখানে। কে তাদের পাঠিয়েছিল, সেখানে নয়। দুটি ব্যাখ্যার কোনোটির সঙ্গেই কুরতুবী কারও নাম দেননি, কোনোটির পক্ষে যুক্তিও তোলেননি। এখানেও দুটি সেভাবেই থাকল। মুয়াসসারের কথা দ্বিতীয়টির বেশি কাছে: যে রব আমাদের সৃষ্টি করেছেন, তাঁর ইবাদতে আমরা কখনো কাউকে শরিক করব না।"
+          },
+          {
+            "en": "At-Tabari adds a short phrase after ahada, anyone: of His creation. On that wording no creature is left out, whether loved or feared, and Iblis is among them. The jinn also say our Lord, bi-rabbina: the One beside whom they will set nobody is the One they call their own. Their next sentence, that He has taken no consort and no child, belongs to 72:3.",
+            "bn": "আহাদা, অর্থাৎ 'কাউকে', এর পর তাবারী ছোট একটি কথা জোড়েন: তাঁর সৃষ্টির মধ্য থেকে। ভালোবাসার হোক বা ভয়ের, কোনো সৃষ্টিই তাহলে বাদ পড়ে না, ইবলীসও না। জিনেরা আরও বলে বিরব্বিনা, আমাদের রবের সঙ্গে। যাঁর পাশে তারা কাউকে বসাবে না, তাঁকেই তারা নিজেদের রব বলে ডাকছে। তিনি স্ত্রী বা সন্তান গ্রহণ করেননি, তাদের এই পরের কথাটি ৭২:৩ আয়াতের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reason They Gave",
+          "bn": "ঈমানের কারণ তারা নিজেরাই বলল"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di has the fullest comment on this verse. Once he has defined rushd, he notices a pair. The jinn, he says, joined faith and taqwa, mindfulness of Allah. He does not spell out which words carry which. To hear taqwa in the vow to join no partner is this article's own reading, not his statement. Then he notices the cause. What called them to faith, and to all that follows from it, was what they had learned of the Qur'an's directions, and what it contains of benefits and of keeping away from harms.",
+            "bn": "এ আয়াতে সবচেয়ে বিস্তারিত কথা সা'দীর। রুশদের সংজ্ঞা দেওয়ার পর তিনি একটি জোড়া দেখান: জিনেরা ঈমান আর তাকওয়াকে একত্র করেছে। কোন শব্দে কোনটি আছে, তা তিনি আলাদা করে বলেননি। শরিক না করার অঙ্গীকারে তাকওয়ার কথা শোনা এই আলোচনার নিজের পাঠ, তাঁর বলা কথা নয়। এরপর তিনি কারণটা দেখান। ঈমান আর ঈমানের সঙ্গে যা আসে, সেদিকে তাদের কী টানল? কুরআনের দিকনির্দেশনা থেকে তারা যা জেনেছিল, আর তাতে কল্যাণের যে কথা ও ক্ষতি থেকে বাঁচার যে শিক্ষা আছে, সেটাই।"
+          },
+          {
+            "en": "That, he says, is a great sign and a decisive proof for whoever seeks light from it and is guided by its guidance. The argument sits in the order of the verse. The jinn do not say here that they believed because they were afraid, or because the rest of the company did. They say: it guides to the right course, so we have believed in it. The proof they name is the Book's own guidance, and that proof can still be examined by anyone who reads it.",
+            "bn": "তাঁর কথায়, এটি বিরাট এক নিদর্শন আর অকাট্য দলিল তার জন্য, যে এর কাছে আলো খোঁজে আর এর দেখানো পথে চলে। আয়াতের কথার ক্রমেই যুক্তিটা আছে। জিনেরা এখানে বলে না যে ভয় পেয়ে ঈমান এনেছে, কিংবা দলের বাকিরা এনেছে বলে এনেছে। তারা বলে: তা সঠিক পথ দেখায়, তাই আমরা তাতে ঈমান এনেছি। যে দলিলের কথা তারা বলছে, তা কিতাবের নিজের হেদায়েত। আজও যে কেউ কিতাব খুলে সে দলিল যাচাই করতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faith Examined, Faith Only Inherited",
+          "bn": "জেনে মানা, অভ্যাসে মানা"
+        },
+        "p": [
+          {
+            "en": "From there as-Sa'di draws a contrast. Faith built on the guidance of the Qur'an is the faith that benefits and that bears the fruit of every good. He sets it against the faith of custom, of upbringing, of familiarity and the like. That, he says, is a faith of imitation, exposed to the danger of doubts and of many things that get in its way. The difference he points to is what the faith stands on, and so how it fares when a hard question comes.",
+            "bn": "এখান থেকে সা'দী একটি তুলনা টানেন। কুরআনের হেদায়েতের উপর গড়া ঈমানই উপকারী, সব কল্যাণের ফল ধরে তাতে। এর বিপরীতে তিনি রাখেন প্রথা, বেড়ে ওঠার পরিবেশ আর চেনা অভ্যাস থেকে পাওয়া ঈমানকে। তাঁর ভাষায় সে ঈমান অনুকরণের, নানা সংশয় আর বহু বাধার ঝুঁকিতে থাকে। ফারাকটা তিনি দেখান ভিত্তিতে। ঈমান কিসের উপর দাঁড়িয়ে আছে, কঠিন প্রশ্ন সামনে এলে তার উপরই নির্ভর করে সে ঈমান কেমন থাকবে।"
+          },
+          {
+            "en": "The remark needs careful handling. As-Sa'di describes two footings on which faith can stand. He names no person and no group, and nobody can see from outside which footing another's faith rests on. Nor is a believing home something to regret; for many it is where the Qur'an was first heard. The best use of the remark is private. Someone who was given faith early can go back to the Book and look there, as the jinn did, for the reason behind what they already hold.",
+            "bn": "কথাটা সাবধানে নেওয়া দরকার। সা'দী বলছেন ঈমান দাঁড়ানোর দুটি ভিত্তির কথা। কোনো ব্যক্তির নাম নেননি, কোনো দলেরও না। আর অন্যের ঈমান কোন ভিত্তিতে দাঁড়িয়ে, বাইরে থেকে তা কেউ দেখতে পায় না। ঈমানদার ঘরে বড় হওয়াও আফসোসের কিছু নয়, অনেকে তো কুরআন প্রথম শুনেছেন সেখানেই। কথাটা সবচেয়ে কাজে লাগে নিজের বেলায়। যিনি ছোটবেলাতেই ঈমান পেয়েছেন, তিনি আবার কিতাবের কাছে ফিরতে পারেন। যা এতদিন মেনে এসেছেন তার কারণটা, ওই জিনদের মতো, সেখানেই খুঁজতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Wonder Al-Qurtubi Points To",
+          "bn": "কুরতুবী যেখানে অবাক হতে বলেন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi sees one more purpose here. In this, he says, the believers are made to wonder at how the idolaters of Quraysh missed what the jinn grasped by pondering the Qur'an. His word is tadabbur: the jinn reached it by thinking the recitation over. The sharper form of the point, a rebuke, is told under 46:29. It concerns people who turned away from the Messenger ﷺ in his own day, and the verse licenses nothing against any living person or community.",
+            "bn": "কুরতুবী এখানে আরও একটি উদ্দেশ্য দেখেন। তাঁর কথায়, এতে মুমিনদের অবাক করা হয়েছে এই ভেবে যে, জিনেরা কুরআন নিয়ে চিন্তা করে যা ধরতে পারল, কুরাইশের মুশরিকদের তা হাতছাড়া হয়ে গেল। তাঁর শব্দটি তাদাব্বুর, অর্থাৎ জিনেরা সেখানে পৌঁছেছিল তিলাওয়াত নিয়ে ভেবে। একই কথার কঠিন রূপ, তিরস্কার, আছে ৪৬:২৯ আয়াতের আলোচনায়। কথাটি তাদের নিয়ে, যারা রাসূল ﷺ-এর নিজের সময়ে তাঁর দিক থেকে মুখ ফিরিয়েছিল। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to the meaning of these nine words in particular. Ibn Kathir likens the passage to 46:29 and says that the hadiths about the event, which he has already set out, need no repeating here. At-Tabari's narrations, placed under 72:1, explain how the jinn came to listen. Those reports, and the differences between them, are in the reflections on 72:1 and 46:29.",
+            "bn": "এই নয়টি শব্দের অর্থ বোঝাতে এখানে পড়া তাফসীরগুলোর কোনোটি আলাদা কোনো হাদীস আনেনি। ইবন কাসীর জায়গাটিকে ৪৬:২৯ আয়াতের সঙ্গে মেলান। বলেন, ঘটনাটির হাদীসগুলো তিনি আগেই এনেছেন, তাই এখানে আর বলার দরকার নেই। তাবারীর বর্ণনাগুলো আছে ৭২:১ আয়াতের অধীনে, আর সেগুলো জানায় জিনেরা কীভাবে শুনতে এল। বর্ণনাগুলো আর তাদের মধ্যকার পার্থক্য পাবেন ৭২:১ ও ৪৬:২৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Is It Taking Me?",
+          "bn": "এ কিতাব আমাকে কোথায় নিচ্ছে?"
+        },
+        "p": [
+          {
+            "en": "What the verse tells of the jinn stops with what they heard, believed and promised. It gives no ground for claims about jinn in anyone's life, and their unseen world is not its lesson. What it hands the reader is an order to follow. Ask first where the recitation leads. Let the answer become belief, and the belief become action. Then say plainly what you will not go back to, and that you will set no one beside your Lord.",
+            "bn": "জিনেরা কী শুনল, কী মানল আর কী কথা দিল, আয়াত তাদের সম্পর্কে এটুকু বলেই থামে। কারও জীবনে জিনের প্রভাব নিয়ে দাবি তোলার কোনো ভিত্তি এতে নেই। তাদের অদেখা জগৎও এ আয়াতের শিক্ষা নয়। পাঠকের হাতে এটি তুলে দেয় একটা ক্রম। আগে জিজ্ঞেস করুন, এ তিলাওয়াত কোন দিকে নিচ্ছে। উত্তরটা ঈমান হয়ে উঠুক, ঈমান হয়ে উঠুক আমল। তারপর পরিষ্কার করে বলুন, কোথায় আর ফিরবেন না, আর আপনার রবের পাশে কাউকে বসাবেন না।"
+          },
+          {
+            "en": "Many of us have the first step close at hand and seldom take it. We finish a page and could say how it sounded, but not which way it pointed. One verse, read slowly with that single question, may be enough for a day: what does this direct me to, in my faith or in my ordinary affairs? The jinn's sentence has the shape of an answer. It guides to this; so I believe it; and from now on, not that.",
+            "bn": "প্রথম ধাপটা আমাদের অনেকের হাতের কাছেই, তবু নেওয়া হয় কম। এক পাতা পড়ে শেষ করি। কেমন শোনাল বলতে পারি, কোন দিকে নিল বলতে পারি না। এই একটা প্রশ্ন মনে রেখে ধীরে পড়া একটি আয়াতই হয়তো এক দিনের জন্য যথেষ্ট: আমার ঈমানে, কিংবা রোজকার কাজে, এটি আমাকে কোন পথ দেখাচ্ছে? উত্তরের ছাঁচটা জিনদের বাক্যেই আছে। এ আমাকে এই পথ দেখায়, তাই আমি তা মানি, আর আজ থেকে ওই পথে আর নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "72:3": {
     "sections": [
       {

@@ -69783,6 +69783,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Speak as someone who hopes for a reward for the truth and fears the cost of a lie, most of all when you speak about Allah.",
     "lessonBn": "কথা বলুন এমন মানুষের মতো, যে সত্যের পুরস্কার আশা করে আর মিথ্যার পরিণামকে ভয় করে। সবচেয়ে বেশি সতর্ক থাকুন আল্লাহর ব্যাপারে কিছু বলার সময়।"
+  },
+  "72:2": {
+    "reflectionEn": "They have listened, and they can already say three things. It guides to the right course. So we have believed in it. And we will never set anyone beside our Lord. The jinn do not stop at calling the recitation a wonder. They say where it leads, they step onto that road, and they close the door on going back. I have heard the same Book many times. Could I say where it is leading me? Is my faith something I have looked into, or only something I grew up beside? And when I say that I believe, is there anything I have firmly put down because of it? Their whole answer fits into one short sentence. I would like mine to be as clear.",
+    "reflectionBn": "তারা শুনেছে, আর শুনেই তিনটি কথা বলতে পারছে। এ সঠিক পথ দেখায়। তাই আমরা এতে ঈমান এনেছি। আর আমাদের রবের পাশে কখনো কাউকে বসাব না। তিলাওয়াতকে বিস্ময়কর বলেই জিনেরা থেমে যায় না। কোন দিকে নেয় তা বলে, সেই পথে পা রাখে, তারপর ফেরার দরজাটা বন্ধ করে দেয়। একই কিতাব আমি কতবার শুনেছি। এ আমাকে কোথায় নিচ্ছে, বলতে পারব কি? আমার ঈমান কি আমি নিজে বুঝে দেখেছি, নাকি শুধু এর পাশে বড় হয়েছি? আর যখন বলি ঈমান এনেছি, তার জন্য শক্ত হাতে কিছু কি ছেড়েছি? তাদের পুরো জবাব একটা ছোট বাক্যেই ধরে যায়। আমার জবাবটাও এমন পরিষ্কার হোক।",
+    "pointsEn": [
+      "After my last reading of the Qur'an, could I say in one sentence what it directed me to?",
+      "If someone asked me why I believe, would my answer come from the Book or only from where I was raised?",
+      "Whose approval, or whose anger, do I sometimes weigh as if it stood beside my Lord's?",
+      "What have I promised to leave behind, and what keeps the way back to it open?",
+      "In which ordinary matter, money, family or work, have I not yet asked the Qur'an for the right course?"
+    ],
+    "pointsBn": [
+      "শেষবার কুরআন পড়ার পর এক বাক্যে কি বলতে পারতাম, তা আমাকে কোন দিকে পথ দেখাল?",
+      "কেউ যদি জিজ্ঞেস করে কেন ঈমান রাখি, আমার জবাব কি কিতাব থেকে আসবে, নাকি শুধু কোন ঘরে বড় হয়েছি সেখান থেকে?",
+      "কার খুশি বা কার রাগকে আমি মাঝে মাঝে এমন ওজন দিই, যেন তা আমার রবের পাশে রাখার মতো?",
+      "কী ছেড়ে দেব বলে কথা দিয়েছি, আর কোন জিনিসটা সেখানে ফেরার পথ এখনো খোলা রাখছে?",
+      "টাকাপয়সা, পরিবার বা কাজ, রোজকার কোন বিষয়ে সঠিক পথটা কুরআনের কাছে এখনো জানতে চাইনি?"
+    ],
+    "lessonEn": "Ask of every recitation where it leads; when you see that it guides to what is right, believe it, act on it, and set no one beside your Lord.",
+    "lessonBn": "প্রতিটি তিলাওয়াতের কাছে জানতে চান, তা কোথায় নিয়ে যায়। সঠিক পথ দেখাচ্ছে বুঝলে তাতে ঈমান আনুন, সে অনুযায়ী আমল করুন, আর আপনার রবের পাশে কাউকে বসাবেন না।"
   }
 };
 
