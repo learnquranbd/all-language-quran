@@ -1703,6 +1703,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "39:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "Good News Beside the Fire",
+          "bn": "আগুনের পাশেই সুখবর"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhina jtanabu t-taghuta an ya'buduha wa-anabu ila Allah, lahumu l-bushra, fa-bashshir 'ibad: those who kept away from taghut, lest they worship it, and turned back to Allah, for them is the good news; so give good news to My servants. As-Sa'di explains why the words come here. When Allah had mentioned the state of the guilty, he says, He mentioned the state of those who turn back, al-munibin, and their reward. The turning is therefore a turn in the surah as well: from the losers of 39:15 to people who chose otherwise.",
+            "bn": "ওয়াল্লাযীনাজ তানাবুত তাগূতা আন ইয়াবুদূহা ওয়া আনাবূ ইলাল্লাহ, লাহুমুল বুশরা, ফাবাশশির ইবাদ: যারা তাগূতের ইবাদত থেকে বাঁচতে দূরে থেকেছে আর আল্লাহর দিকে ফিরেছে, সুসংবাদ তাদেরই জন্য। কাজেই আমার বান্দাদের সুসংবাদ দাও। কথাটা ঠিক এখানে কেন, সা'দী তা বুঝিয়ে দেন। অপরাধীদের অবস্থা বলার পর আল্লাহ বললেন মুনীবীনের, মানে ফিরে আসা মানুষদের অবস্থা আর তাদের প্রতিদানের কথা। তাই মোড়টা সূরার ভেতরেও ঘোরে: ৩৯:১৫ আয়াতের ক্ষতিগ্রস্তদের থেকে এমন মানুষদের দিকে, যারা অন্য পথ বেছে নিয়েছে।"
+          },
+          {
+            "en": "The two groups are set down in matching words. Verse 39:16 begins lahum, for them, and what follows is canopies of fire. Here the same lahum is followed by al-bushra, the good news. In 39:15 the idolaters were told, as a warning, to worship what they wished besides Him; this verse describes people who wished for nothing besides Him. It is short, twelve Arabic words, and its second half needs 39:18 to finish it, since the servants who are to be told are described only there.",
+            "bn": "দুই দলের কথা বলা হয়েছে মিলিয়ে মিলিয়ে। ৩৯:১৬ আয়াতের শুরু লাহুম দিয়ে, তাদের জন্য, আর তারপরেই আগুনের ছাউনি। এখানেও সেই একই লাহুম, কিন্তু তারপরে আল-বুশরা, সুসংবাদ। ৩৯:১৫ আয়াতে মুশরিকদের সতর্ক করে বলা হয়েছিল, তাঁকে বাদ দিয়ে যার ইচ্ছা ইবাদত করো। এ আয়াতে আছে সেই মানুষেরা, যারা তাঁকে ছাড়া আর কাউকেই চায়নি। আয়াতটি ছোট, আরবিতে বারোটি শব্দ। শেষের অংশটা পূর্ণ হয় ৩৯:১৮ আয়াতে গিয়ে, কারণ যে বান্দাদের সুসংবাদ দিতে হবে তাদের পরিচয় সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Satan, Idols or the Soothsayer",
+          "bn": "শয়তান, মূর্তি, নাকি গণক"
+        },
+        "p": [
+          {
+            "en": "What exactly did they keep away from? At-Tabari begins wide: they avoided the worship of everything that is worshipped besides Allah, whatever it may be. Then he narrows it. In this place, he says, taghut is Satan, and he adds that here and elsewhere the word has one meaning in his view. He brings three early voices who say the same of this verse: Mujahid, as-Suddi and Ibn Zayd. How the interpreters differed over the word he had already set out earlier in his book.",
+            "bn": "তারা ঠিক কী থেকে দূরে থেকেছে? তাবারী শুরু করেন চওড়া অর্থ দিয়ে: আল্লাহ ছাড়া যা কিছুর ইবাদত করা হয়, তা যা-ই হোক, তার ইবাদত থেকে তারা দূরে থেকেছে। তারপর অর্থটা গুটিয়ে আনেন। তিনি বলেন, এ জায়গায় তাগূত মানে শয়তান। সঙ্গে জানিয়ে দেন, তাঁর মতে এখানে আর অন্যখানে শব্দটার অর্থ একই। এই আয়াতের ব্যাপারে একই কথা বলেছেন এমন তিনজনের বর্ণনাও তিনি আনেন: মুজাহিদ, সুদ্দী ও ইবন যায়দ। শব্দটা নিয়ে তাফসীরকারদের মতভেদ তিনি নিজের কিতাবে আগেই সাজিয়ে দিয়েছেন।"
+          },
+          {
+            "en": "Al-Qurtubi lays out a longer list. Mujahid and Ibn Zayd say Satan; ad-Dahhak and as-Suddi say the idols; and it is said to be the soothsayer. So as-Suddi appears under Satan in at-Tabari and under the idols in al-Qurtubi, and both reports are left as they are. Al-Baghawi writes simply: the idols. Al-Muyassar joins obedience to Satan with the worship of other than Allah, and as-Sa'di says that what is meant here is the worship of other than Allah. The command to avoid taghut, given through every messenger, is treated in the reflection on 16:36.",
+            "bn": "কুরতুবীর তালিকা আরেকটু লম্বা। মুজাহিদ ও ইবন যায়দ বলেন, শয়তান। দাহহাক ও সুদ্দী বলেন, মূর্তি। আর কারও কথা হিসেবে এসেছে, গণক। লক্ষ করার মতো, সুদ্দীর নাম তাবারীর কাছে শয়তান অর্থের নিচে, কুরতুবীর কাছে মূর্তি অর্থের নিচে। দুটো বর্ণনাই এখানে যেমন আছে তেমন রইল। বাগাভী এক কথায় লেখেন: মূর্তি। মুয়াসসার শয়তানের আনুগত্যের সঙ্গে আল্লাহ ছাড়া অন্যের ইবাদতকেও জোড়ে। সা'দীর মতে এখানে উদ্দেশ্য আল্লাহ ছাড়া অন্যের ইবাদত। প্রত্যেক রাসূলের মাধ্যমে তাগূত বর্জনের যে আদেশ এসেছে, তার আলোচনা আছে ১৬:৩৬ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Verse Says 'Her'",
+          "bn": "সর্বনামটি কেন স্ত্রীবাচক"
+        },
+        "p": [
+          {
+            "en": "The verse says an ya'buduha, that they should worship it, and the pronoun -ha is feminine. If taghut is Satan, why not a masculine one? At-Tabari meets the question through Ibn Zayd's comment: Satan, who is one here, while the word is a group. On Ibn Zayd's view, at-Tabari explains, taghut is a feminine singular, and that is why the verse says ya'buduha. He then records another answer: it was made feminine only because it carries the sense of a group. Al-Qurtubi gives al-Akhfash's view, which allows both: taghut is a plural, and it may also be a feminine singular.",
+            "bn": "আয়াতে আছে আন ইয়াবুদূহা, 'তার ইবাদত করা', আর শেষের 'হা' সর্বনামটি স্ত্রীবাচক। তাগূত যদি শয়তান হয়, তবে পুরুষবাচক সর্বনাম এল না কেন? তাবারী উত্তর খোঁজেন ইবন যায়দের কথায়: শয়তান, এখানে সে একজন, অথচ শব্দটা একটা দলের। তাবারী বুঝিয়ে দেন, ইবন যায়দের মতে তাগূত একবচন ও স্ত্রীবাচক, সেজন্যই ইয়াবুদূহা। এরপর আরেকটা উত্তরও লিখে রাখেন: শব্দটার ভেতরে দলের অর্থ আছে বলেই সর্বনামটা স্ত্রীবাচক। কুরতুবী আনেন আখফাশের মত, যেখানে দুটোরই জায়গা আছে: তাগূত বহুবচন, আবার স্ত্রীবাচক একবচনও হতে পারে।"
+          },
+          {
+            "en": "Where the word comes from is also left open. Al-Qurtubi reports two views without choosing. The first makes it a foreign name, like Talut, Jalut, Harut and Marut. The second makes it Arabic, derived from tughyan, going beyond the limit. That view lets the name describe the thing: whatever is worshipped in Allah's place has been carried past the limit of what it is. That last step is this reflection's own and not al-Qurtubi's.",
+            "bn": "শব্দটা কোথা থেকে এল, সে প্রশ্নও খোলা থেকে যায়। কুরতুবী দুটি মত জানান, কোনোটি বেছে নেন না। প্রথম মতে এটি অনারব নাম, যেমন তালূত, জালূত, হারূত ও মারূত। দ্বিতীয় মতে শব্দটা আরবি, এসেছে তুগইয়ান থেকে, যার অর্থ সীমা ছাড়িয়ে যাওয়া। এ মতে নামটাই জিনিসটার পরিচয় দেয়: আল্লাহর জায়গায় যার ইবাদত হয়, তাকে তার নিজের সীমার বাইরে তুলে নেওয়া হয়েছে। শেষের এই কথাটুকু এ লেখার নিজের, কুরতুবীর নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keeping to the Far Side",
+          "bn": "অনেকটা দূরে সরে থাকা"
+        },
+        "p": [
+          {
+            "en": "Ijtanabu is stronger than not doing something. Al-Qurtubi explains it with a picture: they put distance between themselves and taghut, and were off to one side of it, so they did not worship it. The distance comes first and the not worshipping follows from it. He then parses the phrase an ya'buduha as standing in place of the word taghut, so that the sense is: those who avoided the worship of taghut. The object is named, and then the verse says which dealing with it is meant.",
+            "bn": "ইজতানাবূ মানে শুধু কাজটা না করা নয়, কথাটা তার চেয়ে জোরালো। কুরতুবী বোঝান একটা ছবি দিয়ে: তারা তাগূত থেকে নিজেদের দূরে সরিয়ে নিয়েছে, থেকেছে তার থেকে আলাদা এক পাশে, ফলে তার ইবাদত করেনি। আগে দূরত্ব, আর ইবাদত না করাটা এসেছে সেই দূরত্ব থেকে। এরপর তিনি দেখান, আন ইয়াবুদূহা অংশটি বসেছে তাগূত শব্দেরই বদলে। তাহলে অর্থ দাঁড়ায়: যারা তাগূতের ইবাদত থেকে দূরে থেকেছে। আগে জিনিসটার নাম এল, তারপর আয়াত বলে দিল তার সঙ্গে কোন আচরণের কথা হচ্ছে।"
+          },
+          {
+            "en": "As-Sa'di admires exactly that phrase. He calls it one of the finest of careful qualifications, ihtiraz, from the All-Wise, the All-Knowing, because the praise reaches only the one who avoids these things in the matter of worshipping them. What is praised is a refusal to give worship to anyone but Allah. A person might stay away from an idol out of mere indifference. The words lest they worship it leave that kind of distance outside the praise, and ask about the reason a person keeps away.",
+            "bn": "সা'দী মুগ্ধ হন ঠিক এই অংশটুকুতেই। তিনি একে বলেন মহাপ্রজ্ঞাময়, সর্বজ্ঞ আল্লাহর পক্ষ থেকে ইহতিরাযের, মানে কথা মেপে সীমা টেনে দেওয়ার, সবচেয়ে সুন্দর নমুনাগুলোর একটি। কারণ প্রশংসা পৌঁছায় কেবল তার কাছে, যে এগুলোর ইবাদত করা থেকে দূরে থাকে। প্রশংসার বিষয় হলো আল্লাহ ছাড়া কাউকে ইবাদত দিতে রাজি না হওয়া। কেউ মূর্তি থেকে দূরে থাকতে পারে স্রেফ আগ্রহ নেই বলে। 'তার ইবাদত থেকে বাঁচতে' কথাটা সেই দূরত্বকে প্রশংসার বাইরে রাখে। প্রশ্ন ওঠে, মানুষটা দূরে থাকছে কেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Turning That Has Direction",
+          "bn": "যে ফেরার একটা দিক আছে"
+        },
+        "p": [
+          {
+            "en": "The second verb is anabu, they turned back, and the verse gives it a direction: ila Allah, to Allah. At-Tabari unfolds it as repenting to Allah and returning to the affirmation of His oneness, to acting in obedience to Him, and to disowning every god and rival besides Him. He adds two short glosses from earlier voices. Qatada says: they came forward to Allah. As-Suddi says: they answered Him. Al-Qurtubi has them returning to His worship and obedience, and al-Baghawi to His worship.",
+            "bn": "দ্বিতীয় ক্রিয়াটি আনাবূ, তারা ফিরে এসেছে। আয়াত এই ফেরার দিকটাও বলে দেয়: ইলাল্লাহ, আল্লাহর দিকে। তাবারী কথাটা খুলে বলেন: তারা আল্লাহর কাছে তওবা করেছে, ফিরে এসেছে তাঁর একত্বের স্বীকৃতিতে, তাঁর আনুগত্যের আমলে, আর তাঁকে ছাড়া যত উপাস্য ও শরিক আছে সব থেকে নিজেদের আলাদা করে নিয়েছে। আগের যুগের দুজনের ছোট দুটি ব্যাখ্যাও তিনি জুড়ে দেন। কাতাদা বলেন: তারা আল্লাহর দিকে এগিয়ে এসেছে। সুদ্দী বলেন: তারা তাঁর ডাকে সাড়া দিয়েছে। কুরতুবীর কথায় তারা ফিরেছে তাঁর ইবাদত ও আনুগত্যে, বাগাভীর কথায় তাঁর ইবাদতে।"
+          },
+          {
+            "en": "As-Sa'di describes the same turning from the inside. They turned to Allah by worshipping Him and making the religion sincerely His, so the things that used to draw them moved, he says, from the worship of idols to the worship of the King, the All-Knowing, and from shirk and sins to tawhid and acts of obedience. In his account the pull is given a new object. The two verbs need each other. Leaving with no turning leaves a person nowhere, and turning with no leaving keeps a hand on what was meant to be let go.",
+            "bn": "একই ফেরাকে সা'দী দেখেন মানুষের ভেতর থেকে। তারা আল্লাহর দিকে ফিরেছে তাঁর ইবাদত করে, দ্বীনকে খাঁটিভাবে তাঁর জন্য রেখে। ফলে ভেতরের যে টান তাদের চালাত, তা সরে এসেছে মূর্তির ইবাদত থেকে সর্বজ্ঞ বাদশাহর ইবাদতে, শিরক আর গুনাহ থেকে তাওহীদ আর নেক আমলে। তাঁর বর্ণনায় টানের লক্ষ্যটা বদলে গেছে। ক্রিয়া দুটির একটির অন্যটিকে দরকার। শুধু ছেড়ে এলে, কোনো দিকে না ফিরলে, মানুষ কোথাও পৌঁছায় না। আবার না ছেড়ে ফিরতে চাইলে এক হাত রয়ে যায় সেই জিনিসের উপরেই, যা ছেড়ে দেওয়ার কথা ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names Offered for the Verse",
+          "bn": "যাঁদের নাম আসে এ আয়াতে"
+        },
+        "p": [
+          {
+            "en": "Who were they? Ibn Kathir relays from 'Abd ar-Rahman ibn Zayd ibn Aslam, from his father, that it came down about Zayd ibn 'Amr ibn Nufayl, Abu Dharr and Salman al-Farisi. At-Tabari, under 39:18, has Ibn Zayd's fuller version from his father: three men who in the time of ignorance used to say there is no god but Allah. Al-Qurtubi relates another account: 'Uthman, 'Abd ar-Rahman ibn 'Awf, Sa'd, Sa'id, Talha and az-Zubayr asked Abu Bakr, he told them of his faith, and they believed. Al-Baghawi, under 39:18, gives that account from 'Ata', from Ibn 'Abbas.",
+            "bn": "কারা ছিলেন তাঁরা? ইবন কাসীর আবদুর রহমান ইবন যায়দ ইবন আসলামের সূত্রে তাঁর বাবার কথা আনেন: আয়াতটি নাযিল হয়েছে যায়দ ইবন আমর ইবন নুফাইল, আবু যার (রাঃ) ও সালমান ফারসী (রাঃ)-এর ব্যাপারে। তাবারী ৩৯:১৮ আয়াতের আলোচনায় ইবন যায়দ থেকে তাঁর বাবার কথাটা আরও পূর্ণভাবে দেন: এই তিনজন জাহিলিয়াতের যুগেও বলতেন, আল্লাহ ছাড়া কোনো ইলাহ নেই। কুরতুবী আরেকটি বর্ণনা আনেন। উসমান, আবদুর রহমান ইবন আওফ, সাদ, সাঈদ, তালহা ও যুবাইর (রাঃ) আবু বকর (রাঃ)-কে জিজ্ঞেস করলেন, তিনি নিজের ঈমানের কথা জানালেন, আর তাঁরাও ঈমান আনলেন। বাগাভী এটি ৩৯:১৮ আয়াতের আলোচনায় দেন আতার সূত্রে, ইবন আব্বাস (রাঃ) থেকে।"
+          },
+          {
+            "en": "None of these commentaries grades the chain of either account, so both stand here as ungraded reports. Ibn Kathir's own conclusion does not rest on choosing between names. What is correct, he says, is that the verse covers them and others too: whoever avoided the worship of idols and turned to the worship of the Most Merciful. The names then serve as examples, and the description stays open. Anyone who does the two things the verse names, in any age, is inside it.",
+            "bn": "এই তাফসীরগুলোর কোনোটিই বর্ণনা দুটির সনদের মান বলে দেয় না। তাই দুটোই এখানে মান-না-বলা বর্ণনা হিসেবেই রইল। ইবন কাসীরের নিজের সিদ্ধান্ত কোনো একটা নামের তালিকা বেছে নেওয়ার উপর দাঁড়িয়ে নেই। তাঁর মতে সঠিক কথা হলো, আয়াতটি তাঁদেরও ধরে, অন্যদেরও ধরে: যে-ই মূর্তির ইবাদত থেকে দূরে থেকেছে আর দয়াময়ের ইবাদতে ফিরে এসেছে। নামগুলো তখন উদাহরণ, আর পরিচয়টা সবার জন্য খোলা। আয়াতে বলা কাজ দুটি যে করবে, যে যুগেই হোক, সে এর ভেতরে আছে।"
+          },
+          {
+            "en": "One narration shows what such distance looked like in Zayd's life. It is general, and no commentary read here attaches it to this verse. Al-Bukhari (3826) records it from 'Abdullah ibn 'Umar and adds no grading. Before revelation came, a meal was presented to the Prophet ﷺ and he refused to eat. Zayd then said (one part of a longer report): \"I do not eat anything which you slaughter in the name of your stone idols. I eat none but those things on which Allah's Name has been mentioned at the time of slaughtering.\" His care for daughters others would have killed is told in the reflection on 2:62.",
+            "bn": "এমন দূরত্ব যায়দের জীবনে কেমন ছিল, একটি বর্ণনায় তার ছবি আছে। বর্ণনাটি সাধারণ, এখানে পড়া কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি। বুখারী (৩৮২৬) এটি এনেছেন আবদুল্লাহ ইবন উমর (রাঃ) থেকে, আলাদা করে মান বলেননি। তখনো ওহী আসেনি। নবী ﷺ-এর সামনে খাবার দেওয়া হলো, তিনি তা খেতে রাজি হলেন না। এরপর যায়দ যা বললেন, তা লম্বা একটি বর্ণনার একটা অংশ: \"তোমরা তোমাদের পাথরের মূর্তির নামে যা জবাই করো, আমি তা খাই না। যার উপর আল্লাহর নাম নেওয়া হয়েছে, আমি কেবল তা-ই খাই\" (আমাদের অনুবাদ)। অন্যেরা যে মেয়েদের মেরে ফেলতে চাইত, তাদের প্রতি তাঁর যত্নের কথা আছে ২:৬২ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Good News Arrives",
+          "bn": "সুসংবাদ কোথায় কোথায় পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "Lahumu l-bushra: the verse does not say what the news is, or when it comes. At-Tabari and al-Qurtubi read it as good news given in this world, and its content is the Garden in the next. Al-Baghawi divides it: good news in this world, and the Garden at the end. Ibn Kathir says they have good news in the life of this world and in the Hereafter. Al-Muyassar fills both halves: here, good praise and Allah's enabling them to do right; there, His pleasure and lasting bliss in the Garden.",
+            "bn": "লাহুমুল বুশরা: খবরটা কী, কখন আসবে, আয়াত তা খুলে বলে না। তাবারী ও কুরতুবীর পাঠে সুসংবাদটা দেওয়া হয় দুনিয়াতেই, আর খবরের বিষয় আখিরাতের জান্নাত। বাগাভী দুই ভাগ করেন: দুনিয়ায় সুসংবাদ, আর শেষে জান্নাত। ইবন কাসীর বলেন, সুসংবাদ তাদের জন্য দুনিয়ার জীবনেও, আখিরাতেও। মুয়াসসার দুটো ভাগই ভরে দেয়: এখানে মানুষের মুখে সুনাম আর আল্লাহর দেওয়া তাওফীক, ওখানে আল্লাহর সন্তুষ্টি আর জান্নাতের চিরস্থায়ী নিয়ামত।"
+          },
+          {
+            "en": "As-Sa'di says its measure cannot be reckoned and only those honoured with it know what it is like. Then he traces it along a whole life. In this world it is good praise, the righteous dream, and a care from Allah in which they see that He wants to honour them. After that it comes at death, in the grave and at the Resurrection. The last of it is what the generous Lord Himself tells them: that His pleasure, kindness and goodness will last, and that His safety has settled on them in the Garden.",
+            "bn": "সা'দী বলেন, এ সুসংবাদের পরিমাপ করা যায় না। কেমন তা জানে কেবল তারাই, আল্লাহ যাদের এ দিয়ে সম্মানিত করেছেন। এরপর গোটা জীবন ধরে তিনি এর পথটা দেখান। দুনিয়ায় এর রূপ মানুষের মুখে সুনাম, নেক স্বপ্ন, আর আল্লাহর এমন যত্ন যার ভেতরে তারা টের পায়, তিনি তাদের সম্মান দিতে চান। এরপর তা আসে মৃত্যুর সময়, কবরে, কিয়ামতে। আর সবশেষের সুসংবাদ শোনাবেন দয়াময় রব নিজে: তাঁর সন্তুষ্টি, দয়া আর অনুগ্রহ চিরকাল থাকবে, জান্নাতে তাদের উপর নেমে এসেছে তাঁর নিরাপত্তা।"
+          },
+          {
+            "en": "As-Sa'di names these stages without quoting a hadith, and the other commentaries read here attach none to the good news of this verse. Narrations on some of them are given elsewhere: the good dream and people's praise in the reflection on 10:62 to 10:64, where the same word bushra stands, and the glad tidings a believer is given at the time of death in the reflection on 56:89. What belongs to 39:17 is the order. The news is promised to people already described by what they left and by whom they turned to.",
+            "bn": "ধাপগুলোর নাম সা'দী বলেন কোনো হাদীস উদ্ধৃত না করেই। এখানে পড়া অন্য তাফসীরগুলোও এ আয়াতের সুসংবাদের সঙ্গে কোনো হাদীস জোড়ে না। এর কয়েকটি নিয়ে যে বর্ণনা আছে, তা পাওয়া যাবে অন্য লেখায়। নেক স্বপ্ন আর মানুষের প্রশংসার কথা আছে ১০:৬২ থেকে ১০:৬৪ আয়াতের লেখায়, সেখানেও শব্দটা বুশরা। মৃত্যুর সময় মুমিন যে সুসংবাদ পায়, তা আছে ৫৬:৮৯ আয়াতের লেখায়। ৩৯:১৭ আয়াতের নিজের কথা হলো ক্রমটা। খবরটা যাদের জন্য, তাদের পরিচয় আগেই দেওয়া হয়ে গেছে: তারা কী ছেড়েছে, আর কার দিকে ফিরেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told, and Told to Tell",
+          "bn": "খবরটি পৌঁছে দেওয়ার আদেশ"
+        },
+        "p": [
+          {
+            "en": "The verse could have ended at lahumu l-bushra. It goes on: fa-bashshir 'ibad, so give good news to My servants. As-Sa'di marks the step. When Allah had informed that the good news is theirs, He commanded that they be given it, and mentioned the quality by which they came to deserve it. At-Tabari spells out who is addressed: Allah says to His Prophet Muhammad ﷺ, give good news, O Muhammad, to My servants who listen to what is said. A promise that already stood was also to be carried to their ears.",
+            "bn": "লাহুমুল বুশরা বলেই আয়াতটি থামতে পারত। থামেনি। এরপর আছে ফাবাশশির ইবাদ, কাজেই আমার বান্দাদের সুসংবাদ দাও। সা'দী এই ধাপটা ধরিয়ে দেন। সুসংবাদ যে তাদের জন্য, সে কথা জানানোর পর আল্লাহ আদেশ দিলেন তা তাদের শোনাতে, আর বলে দিলেন কোন গুণে তারা এর যোগ্য হলো। আদেশটা কাকে, তাবারী তা স্পষ্ট করেন: আল্লাহ তাঁর নবী মুহাম্মাদ ﷺ-কে বলছেন, হে মুহাম্মাদ, আমার যে বান্দারা কথা শোনে তাদের সুসংবাদ দাও। প্রতিশ্রুতি আগে থেকেই ছিল, এবার তা তাদের কানে পৌঁছে দেওয়ারও আদেশ এল।"
+          },
+          {
+            "en": "The wording around it is worth noticing. In 39:13 and 39:15 the Prophet ﷺ was told to say words of fear and of loss. At the end of 39:16 Allah called out, O My servants, so fear Me. Now He again says My servants, and what He sends them is good news. The same possessive stands beside the warning and beside the comfort. Someone who has only ever been told what to be afraid of has heard half of this passage.",
+            "bn": "আশপাশের শব্দগুলোও খেয়াল করার মতো। ৩৯:১৩ আর ৩৯:১৫ আয়াতে নবী ﷺ-কে বলতে বলা হয়েছিল ভয় আর ক্ষতির কথা। ৩৯:১৬ আয়াতের শেষে আল্লাহ ডেকে বললেন, হে আমার বান্দারা, আমাকে ভয় করো। এবার আবার তিনি বলছেন, আমার বান্দারা, আর তাদের জন্য পাঠাচ্ছেন সুসংবাদ। 'আমার' কথাটা আছে সতর্কবাণীর পাশে, আছে সান্ত্বনার পাশেও। যে মানুষ সারা জীবন শুধু ভয়ের কথাই শুনে এসেছে, এই অংশের অর্ধেকটা তার শোনা বাকি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Do I Stand Away From",
+          "bn": "আমি কী থেকে দূরে থাকি"
+        },
+        "p": [
+          {
+            "en": "A limit first. The verse praises people for what they themselves kept away from. It describes certain people, and it licenses nothing against any living person or community: no name-calling, no contempt, no harm. A reader who takes up taghut as a label for a neighbour has left the verse, because its question was about his own worship.",
+            "bn": "আগে একটা সীমার কথা। আয়াতটি মানুষের প্রশংসা করে তারা নিজেরা কী থেকে দূরে থেকেছে তার জন্য। যাদের কথা বলা হয়েছে, বর্ণনাটা তাদেরই। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না: গালি নয়, অবজ্ঞা নয়, ক্ষতি নয়। কেউ যদি তাগূত শব্দটাকে প্রতিবেশীর গায়ে সেঁটে দেওয়ার তকমা বানায়, সে আয়াত থেকেই সরে গেল। কারণ প্রশ্নটা ছিল তার নিজের ইবাদত নিয়ে।"
+          },
+          {
+            "en": "So the use of the verse is close to home. Al-Qurtubi's picture of standing off to one side asks how near I live to what I say I have given up. As-Sa'di's picture of the pull changing its object asks where my longing goes once the old thing is gone. An hour freed from a wrong can be handed to prayer, to the Qur'an, to someone who needs help. And when the turning feels small and nobody has noticed it, the verse has already said that there is good news in it, and that Allah ordered it to be told.",
+            "bn": "আয়াতটা তাই কাজে লাগে একেবারে ঘরের ভেতরে। এক পাশে সরে থাকার যে ছবি কুরতুবী আঁকেন, তা জিজ্ঞেস করে: যা ছেড়ে দিয়েছি বলে বলি, তার কতটা কাছে আমার বসবাস? টানের লক্ষ্য বদলে যাওয়ার যে কথা সা'দী বলেন, তা জিজ্ঞেস করে: পুরোনো জিনিসটা চলে যাওয়ার পর আমার মন এখন কোন দিকে ছোটে? অন্যায় থেকে বাঁচানো একটা ঘণ্টা দেওয়া যায় নামাযে, কুরআনে, কিংবা সাহায্য দরকার এমন কাউকে। আর ফেরাটা যখন খুব ছোট মনে হয়, কেউ খেয়ালও করে না, তখন মনে রাখা যায়: এর জন্য সুসংবাদ আছে, আর আল্লাহ নিজেই তা শোনাতে আদেশ দিয়েছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "39:19": {
     "sections": [
       {

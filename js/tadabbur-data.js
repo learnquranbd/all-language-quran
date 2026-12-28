@@ -68045,6 +68045,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a reminder is true, let it in before pride takes a side; ask whether it is right, not whether you will look defeated.",
     "lessonBn": "উপদেশ সত্য হলে অহংকার পক্ষ নেওয়ার আগেই তাকে মনে জায়গা দিন। কথাটা ঠিক কি না তা-ই ভাবুন, হেরে গেলেন কি না তা নয়।"
+  },
+  "39:17": {
+    "reflectionEn": "Canopies of fire have just been described, and the next words open a door. There are people who kept away from false gods, so as not to worship them, and who turned back to Allah. For them there is good news. Two movements are praised together: stepping away from something, and turning towards Someone. I can manage half of that. I can leave a wrong and still stand facing nowhere, or speak of turning to Allah while staying close to what I should have left. Then comes something gentle. The verse says the good news is theirs, and at once orders that it be told to them. Allah wants His servants to hear it. What have I left for His sake, and have I turned all the way round?",
+    "reflectionBn": "একটু আগেই ছিল আগুনের ছাউনির কথা। তার পরের কথাতেই একটা দরজা খুলে যায়। কিছু মানুষ আছে, যারা মিথ্যা উপাস্যের ইবাদত থেকে বাঁচতে দূরে সরে থেকেছে, আর ফিরে এসেছে আল্লাহর দিকে। সুসংবাদ তাদেরই জন্য। প্রশংসা হচ্ছে দুটি কাজের, একসঙ্গে: একটা জিনিস থেকে সরে আসা, আর একজনের দিকে মুখ ফেরানো। এর অর্ধেকটা আমি পারি। অন্যায় ছেড়ে দিয়েও আমি দিকহারা দাঁড়িয়ে থাকতে পারি। আবার মুখে আল্লাহর দিকে ফেরার কথা বলেও, যা ছাড়ার কথা ছিল তার গা ঘেঁষে থাকতে পারি। এরপর আয়াতটি বড় কোমল একটা কাজ করে। সুসংবাদ তাদের জন্য, এটুকু বলেই থামে না, সঙ্গে সঙ্গে আদেশ দেয় খবরটা তাদের জানিয়ে দিতে। আল্লাহ চান, তাঁর বান্দারা কথাটা শুনুক। তাঁর জন্য আমি কী ছেড়েছি? আর আমার ফেরাটা কি পুরোপুরি হয়েছে?",
+    "pointsEn": [
+      "What do I obey, fear or chase in a way that belongs to Allah alone?",
+      "Is there something I say I have left, while I still live close enough to it to be pulled back?",
+      "When I gave up a wrong, did I turn towards Allah with the time and love it used to take, or leave the place empty?",
+      "Do I let myself hear the good news in the Qur'an, or do I only ever hear its warnings?",
+      "Who near me has quietly turned back to Allah and could use a word of good news from me today?"
+    ],
+    "pointsBn": [
+      "কোন জিনিসকে আমি এমনভাবে মানি, ভয় করি বা তার পেছনে ছুটি, যা কেবল আল্লাহর পাওনা?",
+      "এমন কিছু কি আছে, যা ছেড়ে দিয়েছি বলে দাবি করি, অথচ এখনো তার এত কাছে থাকি যে যেকোনো সময় আবার টেনে নিতে পারে?",
+      "কোনো অন্যায় ছাড়ার পর তার পেছনে যে সময় আর ভালোবাসা যেত, তা কি আল্লাহর দিকে ফিরিয়েছি, নাকি জায়গাটা খালিই পড়ে আছে?",
+      "কুরআনের সুসংবাদ কি আমি নিজের কানে পৌঁছাতে দিই, নাকি কেবল সতর্কবাণীটুকুই শুনি?",
+      "আমার কাছের কে নীরবে আল্লাহর দিকে ফিরে এসেছে, যাকে আজ আমি একটা সুখবরের কথা শোনাতে পারি?"
+    ],
+    "lessonEn": "Keep well away from whatever would take the worship that is due to Allah, turn wholly back to Him, and receive His good news as something He wanted you to hear.",
+    "lessonBn": "আল্লাহর পাওনা ইবাদতে যা ভাগ বসাতে চায়, তা থেকে দূরে থাকুন, পুরো মন নিয়ে তাঁর দিকে ফিরুন, আর তাঁর সুসংবাদ গ্রহণ করুন এই জেনে যে তিনি চেয়েছেন আপনি তা শুনুন।"
   }
 };
 
