@@ -70463,6 +70463,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A thought that comes uninvited is not yet a deed. Leave it for Allah's sake, hold on to what He has already shown you, and thank Him when He turns harm away.",
     "lessonBn": "যে চিন্তা না ডাকতেই আসে, তা এখনো কাজ নয়। আল্লাহর জন্য তা ছেড়ে দিন, তিনি আগেই যা দেখিয়েছেন তা আঁকড়ে থাকুন, আর তিনি মন্দ সরিয়ে দিলে তাঁর শোকর করুন।"
+  },
+  "107:7": {
+    "reflectionEn": "Someone knocks and asks for a bucket. It will be back by evening, unharmed. Nothing about the request is grand, and no one else will ever hear the answer. The surah has just spoken of people whose prayer is meant to be seen, and it ends here, at the door, where nobody is watching. They keep back al-ma'un: the due that Allah placed in their wealth, or the pot and the axe that neighbours lend, or any ordinary kindness, as readers have understood it. I cannot weigh another person's prayer by this verse, nor by the times they said no to me. I can look along my own shelves, and ask what has been sitting there while someone nearby went without it.",
+    "reflectionBn": "কেউ দরজায় কড়া নেড়ে একটা বালতি চাইল। সন্ধ্যার মধ্যেই ফেরত আসবে, অক্ষত। চাওয়াটা মোটেও বড় কিছু নয়, আর জবাবটা কী হলো তা আর কেউ কোনোদিন জানবে না। সূরাটি এইমাত্র বলেছে এমন লোকদের কথা, যাদের নামায মানুষকে দেখানোর জন্য। আর সূরা শেষ হচ্ছে এখানে, এই দরজায়, যেখানে কেউ তাকিয়ে নেই। তারা মাউন আটকে রাখে। পাঠকেরা এর অর্থ বুঝেছেন নানাভাবে: সম্পদে আল্লাহর ঠিক করে দেওয়া হক, কিংবা প্রতিবেশীদের মধ্যে ধার চলা হাঁড়ি আর কুড়াল, কিংবা যেকোনো সাধারণ উপকার। এ আয়াত দিয়ে আমি অন্য কারও নামায মাপতে পারি না। কে কবে আমাকে না বলেছে, তা দিয়েও না। আমি পারি নিজের তাকগুলোর দিকে তাকাতে। আর ভাবতে, কোন জিনিসটা সেখানে পড়ে আছে, অথচ কাছেরই কেউ তার অভাবে কষ্ট করেছে।",
+    "pointsEn": [
+      "What do I own that would come back to me whole if I lent it, and when did I last lend it?",
+      "Is there someone who used to ask me for small things and has stopped asking?",
+      "Is anything due from my wealth still unpaid, quietly, because no one but Allah would notice?",
+      "When I leave the prayer mat, does the next person who needs something from me find me easier to ask?",
+      "When someone refuses me a small favour, do I leave their reasons and their prayer to Allah?"
+    ],
+    "pointsBn": [
+      "আমার কোন জিনিসটা ধার দিলে অক্ষতই ফিরে আসবে? শেষ কবে সেটা কাউকে দিয়েছি?",
+      "এমন কেউ কি আছে, যে আগে আমার কাছে ছোটখাটো জিনিস চাইত, এখন আর চায় না?",
+      "আমার সম্পদের কোনো হক কি এখনো চুপচাপ বাকি পড়ে আছে, কারণ আল্লাহ ছাড়া আর কেউ তা টের পাবে না?",
+      "জায়নামায ছেড়ে ওঠার পর যার আমাকে দরকার, সে কি আমার কাছে চাইতে একটু সহজ বোধ করে?",
+      "কেউ আমাকে সামান্য কোনো উপকার করতে রাজি না হলে, তার কারণ আর তার নামাযের বিচার কি আমি আল্লাহর হাতে ছেড়ে দিই?"
+    ],
+    "lessonEn": "After the prayer, the surah turns to the hand: pay what is due, and lend the small thing that would come back to you whole.",
+    "lessonBn": "নামাযের কথার পর সূরাটি ফেরে হাতের দিকে। যা হক তা আদায় করুন, আর যে ছোট জিনিস অক্ষতই ফিরে আসবে, তা ধার দিন।"
   }
 };
 

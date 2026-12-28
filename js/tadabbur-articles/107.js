@@ -434,5 +434,149 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "107:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Word That Names the Surah",
+          "bn": "যে শব্দে সূরার নাম"
+        },
+        "p": [
+          {
+            "en": "Surat al-Ma'un ends on two Arabic words, and the second gives the surah its name: wa-yamna'una l-ma'un, and they withhold al-ma'un. The people meant are those of the verses just before, who are heedless of their prayer and make a show. The reflections on 107:1, 107:2 and 107:4 follow the denier, the orphan and the prayer. This one stays with the last word, because people asked the Companions what it meant, and did not all receive the same answer.",
+            "bn": "সূরা মাউন শেষ হয় দুটি আরবি শব্দে, আর দ্বিতীয়টিই সূরার নাম: ওয়া ইয়ামনাউনাল মাউন, আর তারা মাউন আটকে রাখে। কারা? ঠিক আগের আয়াতগুলোর সেই লোকেরা, যারা নিজেদের নামায সম্পর্কে উদাসীন আর যারা লোক দেখায়। অস্বীকারকারী, ইয়াতীম আর নামাযের কথা এসেছে ১০৭:১, ১০৭:২ ও ১০৭:৪-এর আলোচনায়। এখানে আমরা থাকব শেষ শব্দটির সঙ্গে। কারণ এর অর্থ কী, তা মানুষ সাহাবীদের কাছে জানতে চেয়েছিল, আর সবাই একই জবাব পায়নি।"
+          },
+          {
+            "en": "At-Tabari opens broadly: they withhold from people the benefits of what they have. The Muyassar comes closer to the shelf. They refuse to lend what does no harm to lend, vessels and other things, and so they have neither worshipped their Lord well nor treated His creation well. Ibn Kathir's Arabic tafsir says much the same, and adds the point 107:1 has already told: the thing asked for would stay whole and come back to its owner. Nothing would be lost by saying yes.",
+            "bn": "তাবারী শুরু করেন বড় অর্থ দিয়ে: নিজেদের কাছে যা আছে, তার উপকার তারা মানুষকে পেতে দেয় না। মুয়াসসার নেমে আসে ঘরের তাক পর্যন্ত। বাসনকোসন বা এমন যেসব জিনিস ধার দিলে কোনো ক্ষতি নেই, তা-ও তারা ধার দেয় না। তাই রবের ইবাদতও তারা ভালোভাবে করেনি, তাঁর সৃষ্টির সঙ্গেও ভালো আচরণ করেনি। ইবন কাসীর তাঁর আরবি তাফসীরে প্রায় একই কথা বলেন। সঙ্গে যোগ করেন সেই কথা, যা ১০৭:১-এর আলোচনায় এসেছে: জিনিসটা অক্ষত থাকত, মালিকের কাছে ফিরেও আসত। হ্যাঁ বললে কিছুই খোয়া যেত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rain, Help, or a Little",
+          "bn": "বৃষ্টি, সাহায্য, নাকি অল্প একটু"
+        },
+        "p": [
+          {
+            "en": "Where does the word come from? The reflection on 107:4 gives at-Tabari's root sense, benefit, and the rain that was called ma'un. He illustrates it with lines of Arabic poetry. Al-A'sha speaks of generosity with ma'un when the sky brings no cloud. Another poet describes a cloud pouring out ma'un. Then 'Ubayd ar-Ra'i speaks of a people who hold to Islam and have not withheld their ma'un, and there at-Tabari takes the word to mean obedience and zakah. In al-Qurtubi, who gives the lines before it too, the poet's people say they see in their wealth a due of zakah for Allah, and the word is explained as zakah alone.",
+            "bn": "শব্দটা এল কোথা থেকে? তাবারীর মতে এর গোড়ার অর্থ উপকার, আর বৃষ্টিকেও মাউন বলা হতো, সে কথা আছে ১০৭:৪-এর আলোচনায়। উদাহরণ হিসেবে তিনি আরবি কবিতার পঙ্‌ক্তি আনেন। আ'শা বলছেন আকাশে যখন মেঘ নেই, তখনও মাউন দিতে উদার থাকার কথা। আরেক কবি আঁকছেন এমন মেঘের ছবি, যা মাউন ঢেলে দেয়। এরপর উবাইদ আর-রাঈ বলছেন এমন এক কওমের কথা, যারা ইসলামের উপর আছে, নিজেদের মাউন আটকে রাখেনি। সেখানে তাবারী শব্দটির অর্থ ধরেন আনুগত্য ও যাকাত। কুরতুবীর তাফসীরে এর আগের পঙ্‌ক্তিগুলোও আছে। সেখানে কবির কওম বলে, নিজেদের সম্পদে তারা আল্লাহর জন্য যাকাতের হক দেখে। আর শব্দটির অর্থ বলা হয়েছে শুধু যাকাত।"
+          },
+          {
+            "en": "Al-Qurtubi gathers other derivations. Qutrub traced the word to littleness, as the reflection on 107:4 notes. Al-Jawhari relays that some people derive it from ma'una, assistance. Ibn al-'Arabi likewise ties it to a'ana, to help, and explains help as supplying the strength, the tools and the means that make a matter easy. So the same word has been heard as benefit, as a little, and as help. Different hands offered these explanations, and al-Qurtubi sets them down without choosing one.",
+            "bn": "কুরতুবী শব্দটির আরও কয়েকটি উৎসের কথা জড়ো করেন। কুতরুব একে মিলিয়েছেন স্বল্পতার সঙ্গে, ১০৭:৪-এর আলোচনায় সে কথা এসেছে। জাওহারী জানান, কারও কারও মতে এর মূল মাঊনা, অর্থাৎ সহায়তা। ইবনুল আরাবীও একে জোড়েন আআনা ক্রিয়ার সঙ্গে, যার অর্থ সাহায্য করা। সাহায্য বলতে তিনি বোঝান শক্তি, সরঞ্জাম আর এমন উপায় জোগানো, যাতে কাজ সহজ হয়। তাহলে একই শব্দে কেউ শুনেছেন উপকার, কেউ অল্প একটু, কেউ সাহায্য। ব্যাখ্যাগুলো এসেছে আলাদা আলাদা মানুষের কাছ থেকে, আর কুরতুবী কোনোটিকে বেছে না নিয়ে সবগুলোই লিখে রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Said Zakah",
+          "bn": "যাঁরা বলেছেন যাকাত"
+        },
+        "p": [
+          {
+            "en": "The first reading at-Tabari lists is the obligatory zakah. The reflection on 107:4 names seven who held it, from 'Ali and Ibn 'Umar (RA) to Sa'id ibn Jubayr. At-Tabari's chains bring it from 'Ali many times over, through Mujahid and through Abu Salih: in one wording it is the obligatory charity, in another, they withhold the zakah of their wealth. He also has it from Ibn Zayd and, in one chain, from Mujahid himself. Ibn Kathir's list adds 'Ikrima, 'Ata', 'Atiyya al-'Awfi and az-Zuhri. Al-Qurtubi has ad-Dahhak relate it from Ibn 'Abbas (RA), and says that Malik held it.",
+            "bn": "তাবারীর তালিকায় প্রথম মত ফরয যাকাত। এ মতের সাতজনের নাম আছে ১০৭:৪-এর আলোচনায়, আলী (রাঃ) ও ইবন উমর (রাঃ) থেকে সাঈদ ইবন জুবায়র পর্যন্ত। আলী (রাঃ) থেকে তাবারী কথাটা আনেন বহু সনদে, মুজাহিদ ও আবু সালিহের সূত্রে। এক বর্ণনার ভাষা ফরয সদকা, আরেকটির ভাষা: তারা নিজেদের সম্পদের যাকাত আটকে রাখে। একই মত তিনি আনেন ইবন যায়দ থেকে, আর একটি সনদে স্বয়ং মুজাহিদ থেকে। ইবন কাসীরের তালিকায় আরও আছেন ইকরিমা, আতা, আতিয়্যা আল-আওফী ও যুহরী। কুরতুবীর বর্ণনায় দাহহাক কথাটা বলেন ইবন আব্বাস (রাঃ) থেকে। কুরতুবী আরও জানান, মালিকের মতও এটাই।"
+          },
+          {
+            "en": "This reading hears the verse right beside the shown prayer. Al-Hasan, in at-Tabari, describes the hypocrite who withholds the zakah of his wealth: if he prays he shows off, and if the prayer passes him by he does not grieve over it. Zayd ibn Aslam, in Ibn Kathir, explains the pair: the prayer is in the open, so they prayed it; the zakah is out of sight, so they withheld it. In al-Qurtubi's version, had the prayer been as hidden for them as zakah is, they would not have prayed.",
+            "bn": "এ মতে আয়াতটি শোনা হয় লোক দেখানো নামাযের একেবারে পাশে রেখে। তাবারীর বর্ণনায় হাসান সেই মুনাফিকের কথা বলেন, যে নিজের সম্পদের যাকাত আটকে রাখে। সে নামায পড়লে লোক দেখায়, আর নামায ছুটে গেলে তার কোনো আফসোস হয় না। ইবন কাসীরের বর্ণনায় যায়দ ইবন আসলাম দুটোর যোগ ধরিয়ে দেন: নামায প্রকাশ্য, তাই তারা তা পড়েছে। যাকাত আড়ালের জিনিস, তাই তা আটকে রেখেছে। কুরতুবীর বর্ণনায় কথাটা এমন: যাকাত যেমন তাদের বেলায় আড়ালে থাকে, নামাযও তেমন আড়ালে থাকলে তারা নামায পড়ত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Axe, Pot and Bucket",
+          "bn": "কুড়াল, হাঁড়ি ও বালতি"
+        },
+        "p": [
+          {
+            "en": "The second reading is what people pass around among themselves. At-Tabari's chains return often to one questioner, Abu al-'Ubaydayn, a blind man of Banu Tamim who used to put questions to Ibn Mas'ud (RA). He asked what al-ma'un was. The answer, in one telling, was what people hand to one another: the axe, the pot, the bucket and things like them. The transmitters were careful with even this short list. One chain vouches for only two of the three, and Shu'ba adds that about the axe there is no doubt.",
+            "bn": "দ্বিতীয় মত: মানুষ নিজেদের মধ্যে যা দেওয়া-নেওয়া করে। তাবারীর সনদগুলো বারবার ফিরে আসে একজন প্রশ্নকর্তার কাছে। তিনি আবুল উবাইদাইন, বনু তামীমের এক দৃষ্টিহীন মানুষ, যিনি ইবন মাসউদ (রাঃ)-কে নানা প্রশ্ন করতেন। তিনি জানতে চাইলেন, মাউন কী? এক বর্ণনায় জবাবটা এমন: মানুষ একে অন্যের হাতে যা তুলে দেয়, কুড়াল, হাঁড়ি, বালতি আর এ ধরনের জিনিস। এই ছোট তালিকা নিয়েও বর্ণনাকারীরা কত সতর্ক! এক সনদে তিনটির মধ্যে মাত্র দুটির নিশ্চয়তা দেওয়া হয়েছে, আর শু'বা বলে দেন, কুড়ালের ব্যাপারে কোনো সন্দেহ নেই।"
+          },
+          {
+            "en": "Ibn Mas'ud did not present it as a private view. In at-Tabari's chains he says that the Companions of Muhammad ﷺ used to say among themselves that al-ma'un is the bucket, the axe and the pot, things one cannot do without. Sa'id ibn 'Iyad relates the same list from the Companions. Abu Dawud (1657) has a shorter report from Ibn Mas'ud, which places this understanding in the lifetime of the Messenger of Allah ﷺ and names the lending of a bucket and a cooking pot. Abu Dawud gives no grading there; the reflection on 107:4 carries the report.",
+            "bn": "ইবন মাসউদ (রাঃ) একে নিজের একার মত বলে পেশ করেননি। তাবারীর সনদে তিনি বলেন, মুহাম্মাদ ﷺ-এর সাহাবীরা নিজেদের মধ্যে বলতেন, মাউন হলো বালতি, কুড়াল আর হাঁড়ি, যেগুলো ছাড়া চলে না। সাঈদ ইবন ইয়াদও সাহাবীদের থেকে একই তালিকা বর্ণনা করেন। আবু দাউদে (১৬৫৭) ইবন মাসউদের একটি ছোট বর্ণনা আছে। তাতে এই বুঝটা রাসূলুল্লাহ ﷺ-এর জীবদ্দশার বলে জানানো হয়েছে, আর নাম এসেছে বালতি ও রান্নার হাঁড়ি ধার দেওয়ার। আবু দাউদ সেখানে এর কোনো মান উল্লেখ করেননি। বর্ণনাটি আছে ১০৭:৪-এর আলোচনায়।"
+          },
+          {
+            "en": "The list shifts a little from one report to the next. From Ibn 'Abbas (RA), at-Tabari has the axe and the bucket, the goods of the house, and simply lending. Ibrahim says it is what people lend: the axe, the pot, the bucket and the like. Abu Malik names the same three. Ibn Kathir has a report from 'Abdullah with the pot, the scales and the bucket. Al-Qurtubi, wording this view, adds fire. None of it is treasure. It is what a neighbour may lack on an ordinary day.",
+            "bn": "এক বর্ণনা থেকে আরেক বর্ণনায় তালিকাটা একটু একটু বদলায়। ইবন আব্বাস (রাঃ) থেকে তাবারী আনেন কুড়াল ও বালতি, ঘরের জিনিসপত্র, আবার শুধুই ধার দেওয়া। ইবরাহীম বলেন, মানুষ যা ধার দেয়: কুড়াল, হাঁড়ি, বালতি ইত্যাদি। আবু মালিকও ওই তিনটিরই নাম নেন। ইবন কাসীরের আনা আবদুল্লাহর এক বর্ণনায় আছে হাঁড়ি, দাঁড়িপাল্লা ও বালতি। এ মতটি লিখতে গিয়ে কুরতুবী যোগ করেন আগুন। এর কোনোটাই ধনরত্ন নয়। নিতান্ত সাধারণ একটা দিনে প্রতিবেশীর ঘরে যা না-ও থাকতে পারে, এ তা-ই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn 'Umar Keeps His Answer",
+          "bn": "ইবন উমর নিজের জবাবেই থাকেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari preserves an exchange in which the two readings meet. Ibn 'Umar (RA) was asked about al-ma'un, and he described a man who is asked for the due on his wealth and withholds it. He was told that Ibn Mas'ud (RA) says it is the pot, the bucket and the axe. Ibn 'Umar replied: it is what I am telling you. Elsewhere he words it as wealth whose due is not paid, or as being asked for the wealth of Allah and refusing. In another chain he says only that it is withholding what is due, and when he hears of the axe and the bucket he says it again.",
+            "bn": "তাবারী একটা কথোপকথন ধরে রেখেছেন, যেখানে মত দুটি মুখোমুখি হয়। ইবন উমর (রাঃ)-কে মাউন সম্পর্কে জিজ্ঞেস করা হলো। জবাবে তিনি এমন লোকের কথা বললেন, যার কাছে তার সম্পদের হক চাওয়া হয়, আর সে তা আটকে রাখে। তাঁকে জানানো হলো, ইবন মাসউদ (রাঃ) বলেন, মাউন হলো হাঁড়ি, বালতি আর কুড়াল। ইবন উমর বললেন, আমি তোমাদের যা বলছি, তা-ই। অন্য বর্ণনায় তাঁর ভাষা: যে সম্পদের হক আদায় করা হয় না, কিংবা যার কাছে আল্লাহর সম্পদ চাওয়া হলে সে দেয় না। আরেক সনদে তাঁর জবাব শুধু এটুকু: হক আটকে রাখা। কুড়াল আর বালতির কথা শুনেও তিনি আবার একই কথা বলেন।"
+          },
+          {
+            "en": "The exchange can be left as it stands: he heard the other answer and kept his own. Nor do the names fall neatly into two camps. 'Ali (RA), the first name given for zakah, is also reported by at-Tabari, through al-Harith, as saying that it is withholding zakah, the axe, the bucket and the pot; Ibn Kathir gives that chain with the axe, the pot and the bucket only. Sa'id ibn Jubayr and Mujahid are each quoted for zakah and for lending. And Ibn 'Abbas (RA) is reported as saying that people differed over it: some said they withhold zakah, some said obedience, and some said lending.",
+            "bn": "কথোপকথনটা যেমন আছে তেমনই থাকুক: অন্য জবাবটা তিনি শুনেছেন, নিজের জবাবেই থেকেছেন। নামগুলোও দুই দলে পরিষ্কার ভাগ হয়ে যায় না। যাকাতের পক্ষে প্রথম নাম আলী (রাঃ)। অথচ তাবারীতেই হারিসের সূত্রে তাঁর আরেকটি কথা আছে: মাউন হলো যাকাত, কুড়াল, বালতি আর হাঁড়ি আটকে রাখা। ইবন কাসীর এই সনদেই আনেন শুধু কুড়াল, হাঁড়ি আর বালতির কথা। সাঈদ ইবন জুবায়র ও মুজাহিদ, দুজনের নামেই যাকাতের কথাও আছে, ধার দেওয়ার কথাও আছে। আর এক বর্ণনায় ইবন আব্বাস (রাঃ) নিজেই বলেন, এ নিয়ে মানুষের মতভেদ হয়েছে। কেউ বলেছেন তারা যাকাত আটকে রাখে, কেউ বলেছেন আনুগত্য, কেউ বলেছেন ধার দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kindness, Wealth, Obedience, Water",
+          "bn": "সদাচার, সম্পদ, আনুগত্য, পানি"
+        },
+        "p": [
+          {
+            "en": "Muhammad ibn Ka'b answers with one word: al-ma'ruf, kindness. The reflection on 107:4 sets al-Kalbi beside him. Ibn Kathir joins a hadith to Ibn Ka'b's word. Muslim has it from Hudhayfa (RA), that the Prophet ﷺ said: \"Every act of goodness is sadaqa\" (Muslim 1005). It is a general saying, not reported there as an explanation of 107:7. In its Arabic, the word for goodness is ma'ruf, the same word Ibn Ka'b used for al-ma'un.",
+            "bn": "মুহাম্মাদ ইবন কা'ব জবাব দেন একটি শব্দে: মা'রূফ, অর্থাৎ সদাচার। তাঁর পাশে কালবীর নামও আছে ১০৭:৪-এর আলোচনায়। ইবন কা'বের কথার সঙ্গে ইবন কাসীর একটি হাদীস জোড়েন। মুসলিমে হুযায়ফা (রাঃ) থেকে বর্ণিত, নবী ﷺ বলেছেন: \"প্রতিটি ভালো কাজই সদকা\" (মুসলিম ১০০৫)। কথাটা সাধারণ, সেখানে এটি ১০৭:৭-এর ব্যাখ্যা হিসেবে আসেনি। হাদীসের আরবিতে ভালো কাজের জন্য যে শব্দ, তা মা'রূফ। মাউনের অর্থ বলতে গিয়ে ইবন কা'ব ঠিক এ শব্দটিই ব্যবহার করেছেন।"
+          },
+          {
+            "en": "The two who called it wealth, in the tongue of Quraysh, are named in the reflection on 107:4. For obedience, al-Qurtubi names the scholars of language az-Zajjaj, Abu 'Ubayd and al-Mubarrad: before Islam the word covered everything that held a benefit, little or much, even the axe, the pot and the bucket, and in Islam it came to mean obedience and zakah. He also has al-Akhfash quote an eloquent Bedouin who spoke of a she-camel giving you al-ma'un, that is, yielding to you.",
+            "bn": "কুরাইশের ভাষায় মাউন মানে সম্পদ, এ কথা যে দুজন বলেছেন, তাঁদের নাম আছে ১০৭:৪-এর আলোচনায়। আনুগত্যের অর্থে কুরতুবী নাম নেন ভাষাবিদ যাজ্জাজ, আবু উবাইদ ও মুবাররাদের। তাঁদের কথা হলো, ইসলামের আগে শব্দটি বোঝাত উপকারে লাগে এমন সবকিছু, অল্প হোক বা বেশি, এমনকি কুড়াল, হাঁড়ি আর বালতিও। ইসলামে এসে এর অর্থ দাঁড়াল আনুগত্য ও যাকাত। কুরতুবী আখফাশের সূত্রে এক বিশুদ্ধভাষী বেদুইনের কথাও আনেন। তিনি বলেছিলেন উটনীর মাউন দেওয়ার কথা, মানে তার পোষ মানা, বশে আসা।"
+          },
+          {
+            "en": "Al-Qurtubi's twelve views also include water and pasture; water alone, which al-Farra' heard from some Arabs; and whatever it is not lawful to withhold. For that last view he brings a report from 'A'isha (RA), raised to the Prophet ﷺ, which Ibn Majah records (2474), and says himself that there is weakness in its chain, so its words are not given here. Ibn Kathir brings a raised report that defines al-ma'un, and calls it very strange and its attribution to the Prophet ﷺ rejected. The word's meaning is therefore argued here from the Companions, their students and the language.",
+            "bn": "কুরতুবীর বারোটি মতের মধ্যে আরও আছে পানি ও ঘাস। আছে শুধু পানি, যা ফাররা কিছু আরবের মুখে শুনেছেন। আর আছে এমন সবকিছু, যা আটকে রাখা হালাল নয়। এই শেষ মতের পক্ষে তিনি আয়েশা (রাঃ)-এর একটি বর্ণনা আনেন, যা নবী ﷺ পর্যন্ত পৌঁছানো, আর যা ইবন মাজাহ সংকলন করেছেন (২৪৭৪)। তিনি নিজেই বলেন, এর সনদে দুর্বলতা আছে। তাই এর কথাগুলো এখানে দেওয়া হলো না। মাউনের অর্থ জানিয়ে নবী ﷺ-এর নামে আসা একটি বর্ণনা ইবন কাসীরও আনেন, আর বলেন সেটি খুবই অদ্ভুত, নবী ﷺ পর্যন্ত এর সম্পর্ক প্রত্যাখ্যাত। তাই এখানে শব্দটির অর্থ খোঁজা হয়েছে সাহাবীদের কথায়, তাঁদের ছাত্রদের কথায়, আর ভাষায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Leaves It General",
+          "bn": "তাবারী অর্থটা সাধারণই রাখেন"
+        },
+        "p": [
+          {
+            "en": "The reflection on 107:4 gives at-Tabari's conclusion: Allah spoke of the withholding in general terms, so it takes in both what people lend and what is due to the needy. He presents this as nearest to what is right in his own judgment, and his way there is worth noticing. In that closing passage he counts no names and weighs no chains. He begins from the sense he gave the word at the start, benefit, and he ends on it: all of this, he says, belongs to the benefits by which people profit from each other. A pot lent and a due paid are, for him, both benefits.",
+            "bn": "তাবারীর সিদ্ধান্তটি আছে ১০৭:৪-এর আলোচনায়: আল্লাহ আটকে রাখার কথা বলেছেন সাধারণভাবে, তাই মানুষ পরস্পরকে যা ধার দেয় আর অভাবীদের যা হক, দুটোই এর মধ্যে পড়ে। একে তিনি তাঁর নিজের বিচারে সঠিকের সবচেয়ে কাছের মত বলে পেশ করেন। কোন পথে তিনি সেখানে পৌঁছান, তা খেয়াল করার মতো। শেষের ওই অংশে তিনি নাম গোনেন না, সনদও মাপেন না। শুরু করেন শব্দটির সেই অর্থ দিয়ে, যা তিনি গোড়াতেই বলেছিলেন: উপকার। শেষও করেন সেখানে। তাঁর কথায়, এ সবই সেই উপকার, যা মানুষ একে অন্যের কাছ থেকে পায়। ধার দেওয়া হাঁড়ি আর আদায় করা হক, তাঁর কাছে দুটোই উপকার।"
+          },
+          {
+            "en": "'Ikrima's ranking of the meanings, and Ibn Kathir's praise for it, are told at 107:4. In the wording Ibn Kathir has, the lower end comes down to very small things: the sieve, the bucket and the needle. Ma'arif al-Qur'an keeps the verse to zakah, for a reason the reflection on 107:1 sets out. As-Sa'di speaks of what does no harm to give, whether as a loan or as a gift, the things people customarily give freely. He puts the refusal down to intense greed, and asks: if they withhold these, what of something greater? The positions are the commentators' own, and none is chosen here.",
+            "bn": "ইকরিমা অর্থগুলোকে যেভাবে স্তরে সাজান, আর ইবন কাসীর যেভাবে তার প্রশংসা করেন, তা আছে ১০৭:৪-এর আলোচনায়। ইবন কাসীরের আনা ভাষ্যে সবচেয়ে নিচের স্তরটি নেমে আসে খুব ছোট জিনিসে: চালুনি, বালতি ও সুঁই। মাআরিফুল কুরআন আয়াতটিকে যাকাতেই রাখে, তার কারণ আছে ১০৭:১-এর আলোচনায়। সা'দী বলেন এমন জিনিসের কথা, যা দিলে কোনো ক্ষতি নেই, ধার হিসেবে হোক বা উপহার হিসেবে, যা মানুষ সাধারণত খুশিমনে দিয়ে থাকে। না দেওয়ার কারণ হিসেবে তিনি বলেন তাদের তীব্র লোভের কথা। তারপর প্রশ্ন করেন: এগুলোই যদি আটকে রাখে, তবে এর চেয়ে বড় জিনিসের বেলায় কী হবে? মতগুলো তাফসীরকারদের নিজেদের, এখানে কোনোটি বেছে নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Closed Hand After Prayer",
+          "bn": "নামাযের পরে বন্ধ মুঠি"
+        },
+        "p": [
+          {
+            "en": "On any of these readings, the verse sets a closed hand beside a prayer performed for others to see. A prayer on show has its onlookers; a bucket lent over a wall has hardly any. That is a reader's observation, though it stands close to what Zayd ibn Aslam said of zakah. Al-Mawardi, quoted by al-Qurtubi, allows one more possible sense for the word: help that is light to do and that Allah has made weighty. The small favour, on that hearing, is small only in the effort it takes.",
+            "bn": "যে মতই নেওয়া হোক, আয়াতটি লোক দেখানো নামাযের পাশে এনে রাখে একটা বন্ধ মুঠি। দেখানো নামাযের দর্শক থাকে। দেয়ালের ওপার থেকে এগিয়ে দেওয়া বালতির দর্শক প্রায় থাকেই না। এ কথা একজন পাঠকের চোখে পড়া কথা, তবে যাকাত নিয়ে যায়দ ইবন আসলাম যা বলেছেন, তার খুব কাছাকাছি। কুরতুবীর উদ্ধৃতিতে মাওয়ারদী শব্দটির আরও একটি সম্ভাব্য অর্থ রাখেন: এমন সাহায্য, যা করতে হালকা, অথচ আল্লাহ যাকে ভারী করেছেন। এ অর্থে ছোট উপকার ছোট কেবল খাটুনির হিসাবে।"
+          },
+          {
+            "en": "The verse describes what the text describes, people whom Ibn Zayd, in at-Tabari, calls the hypocrites, and it licenses nothing against any living person or community. A neighbour who declines to lend has not been named by it, and no one may read the worth of his prayer from his refusal. 107:4 gives 'Ikrima's answer on who earns the woe, and al-Qurtubi's word that some of the rebuke reaches one who has some of the traits. For al-ma'un al-Qurtubi adds a measure: that applies where giving has become a person's duty, while outside a state of need the refusal is ugly as a matter of decency.",
+            "bn": "আয়াতটি বর্ণনা করে ঠিক তাদেরই, যাদের কথা পাঠে আছে। তাবারীর বর্ণনায় ইবন যায়দ তাদের বলেন মুনাফিক। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। যে প্রতিবেশী কিছু ধার দিতে রাজি হলো না, আয়াত তার নাম নেয়নি। তার না বলা দেখে তার নামাযের দাম ঠিক করার অধিকারও কারও নেই। দুর্ভোগ কার জন্য, সে ব্যাপারে ইকরিমার জবাব আছে ১০৭:৪-এর আলোচনায়। যার মধ্যে কিছু বৈশিষ্ট্য আছে, তিরস্কারের কিছুটা তার ভাগেও পড়ে, কুরতুবীর এ কথাও সেখানে আছে। মাউনের বেলায় কুরতুবী একটা মাপ যোগ করেন: কথাটা খাটে তখন, যখন দেওয়াটা কারও দায়িত্ব হয়ে দাঁড়ায়। আর ঠেকায় পড়ার অবস্থা না হলে না দেওয়াটা সৌজন্যের বিচারে কুৎসিত।"
+          },
+          {
+            "en": "107:4 tells how as-Sa'di closes the surah with what it urges. When he reaches the small loans, his examples are a vessel, a bucket and a book. The book is not in the older lists quoted above, and it shows how easily such a list can grow in any house. What the verse leaves behind is a modest question, one that can be answered before the day is over: what do I have that would come back to me whole, and who near me needs it and has not liked to ask?",
+            "bn": "সা'দী সূরাটি শেষ করেন এর আহ্বানগুলো দিয়ে, সে কথা আছে ১০৭:৪-এর আলোচনায়। ছোটখাটো ধারের প্রসঙ্গে তাঁর উদাহরণ তিনটি: বাসন, বালতি আর বই। উপরের পুরোনো তালিকাগুলোতে বই নেই। এ থেকেই বোঝা যায়, যেকোনো ঘরে তালিকাটা কত সহজে লম্বা হতে পারে। আয়াত শেষে রেখে যায় সাদামাটা একটা প্রশ্ন, যার জবাব আজকের দিন ফুরোনোর আগেই দেওয়া সম্ভব। আমার কাছে এমন কী আছে, যা দিলে অক্ষতই ফিরে আসবে? আর কাছের কার সেটা দরকার, অথচ সংকোচে সে চাইতে পারেনি?"
+          }
+        ]
+      }
+    ]
   }
 });
