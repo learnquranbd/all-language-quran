@@ -2455,6 +2455,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "A How That Wants No Information",
+          "bn": "যে প্রশ্ন তথ্য জানতে চায় না"
+        },
+        "p": [
+          {
+            "en": "Kayfa takfuruna billah: how can you disbelieve in Allah? At-Tabari says that kayfa here carries wonder and reproach and is not a request for information. It is as if the verse said: alas for you, how can you disbelieve in Allah? He sets 81:26 beside it, so where are you going? As-Sa'di hears three things in the question: wonder, reproach and rejection. Ma'arif al-Qur'an says the verse begins by expressing surprise at those who insist on being ungrateful to Allah and on denying Him.",
+            "bn": "কাইফা তাকফুরূনা বিল্লাহ: তোমরা কীভাবে আল্লাহকে অস্বীকার কর? তাবারী বলেন, এখানে কাইফা শব্দে আছে বিস্ময় আর তিরস্কার, কিছু জানতে চাওয়া নয়। যেন বলা হচ্ছে: হায় তোমাদের, কীভাবে তোমরা আল্লাহকে অস্বীকার কর? পাশে তিনি রাখেন ৮১:২৬ আয়াত: তাহলে তোমরা যাচ্ছ কোথায়? সা'দী প্রশ্নটিতে তিনটি সুর শোনেন: বিস্ময়, তিরস্কার আর প্রত্যাখ্যান। মাআরিফুল কুরআন বলে, যারা আল্লাহর প্রতি অকৃতজ্ঞ থাকতে আর তাঁকে অস্বীকার করতেই অনড়, তাদের ব্যাপারে বিস্ময় জানিয়ে আয়াতটি শুরু হয়।"
+          },
+          {
+            "en": "Al-Qurtubi explains the wonder: these people are a cause for wonder, since they disbelieved after the proof had been established against them. He also records another view, that the word only looks like a question and is really a reproach that makes them admit the truth: how do you deny His favours upon you, and this power of His? Then he quotes al-Wasiti, who calls it the utmost reproach, because lifeless things do not dispute with their maker over anything. The verse goes on to remind its hearers that they were once lifeless too.",
+            "bn": "বিস্ময়টা কেন, কুরতুবী তা বুঝিয়ে দেন: এদের দেখে অবাক হতেই হয়, কারণ প্রমাণ পুরোপুরি সামনে এসে যাওয়ার পরও এরা অস্বীকার করেছে। তিনি আরেকটি মতও আনেন। সে মতে শব্দটা দেখতে প্রশ্নের মতো, আসলে তা সত্য স্বীকার করানোর তিরস্কার: তোমাদের উপর তাঁর নেয়ামত আর তাঁর এই ক্ষমতা তোমরা কীভাবে অস্বীকার কর? এরপর তিনি ওয়াসিতীর কথা তুলে ধরেন। ওয়াসিতীর মতে এ হলো চূড়ান্ত তিরস্কার, কারণ প্রাণহীন জিনিস কোনো ব্যাপারেই তার নির্মাতার সঙ্গে ঝগড়া করে না। আয়াতটি এরপরই মনে করিয়ে দেয়, শ্রোতারাও একদিন প্রাণহীন ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Denial Is in Question",
+          "bn": "প্রশ্নটা কাদের করা হলো"
+        },
+        "p": [
+          {
+            "en": "The commentators do not all picture the same listener. At-Tabari takes the verse as a reproach to those who said, we believe in Allah and the Last Day (2:8), while their hearts held no such faith; what they denied was His power to give life after death. Al-Muyassar addresses the idolaters: how do you deny Allah's oneness, when the decisive proof of it is in your own selves? Ibn Kathir's paraphrase is wide: how can you deny His existence, or worship others beside Him? The verse, he says, argues for both His existence and His power.",
+            "bn": "শ্রোতা কারা, এ নিয়ে সব তাফসীরকারের ছবি এক নয়। তাবারীর মতে তিরস্কারটা তাদের জন্য, যারা মুখে বলত আমরা আল্লাহ ও শেষ দিনে ঈমান এনেছি (২:৮), অথচ অন্তরে সে ঈমান ছিল না। মৃত্যুর পর আবার জীবন দেওয়ার যে ক্ষমতা আল্লাহর, তারা সেটাই অস্বীকার করত। মুয়াসসার কথা বলে মুশরিকদের সঙ্গে: আল্লাহর একত্ব তোমরা কীভাবে অস্বীকার কর, যখন এর অকাট্য প্রমাণ তোমাদের নিজেদের ভেতরেই আছে? ইবন কাসীরের ব্যাখ্যা আরও ব্যাপক: তোমরা কীভাবে তাঁর অস্তিত্ব অস্বীকার কর, কিংবা তাঁর সঙ্গে অন্যের ইবাদত কর? পুরো আয়াতটিকে তিনি পড়েন আল্লাহর অস্তিত্ব আর ক্ষমতার দলিল হিসেবে।"
+          },
+          {
+            "en": "Two commentaries raise an objection. Had these people denied Allah at all? Al-Qurtubi asks it about the People of the Book, Ma'arif al-Qur'an about the disbelievers in general, and both answer through the Prophet ﷺ: Ma'arif says the Qur'an equates denial of him with denial of Allah Himself. The verse describes a denial and answers it; it names no person living today and licenses nothing against any person or community. Every hearer carries its proof: 2:22 pointed to earth, sky and rain, and this verse points to the hearer's own life.",
+            "bn": "দুটি তাফসীর এখানে একটা আপত্তি তোলে। এরা কি আদৌ আল্লাহকে অস্বীকার করেছিল? কুরতুবী প্রশ্নটা করেন আহলে কিতাবদের নিয়ে, মাআরিফুল কুরআন সাধারণভাবে কাফিরদের নিয়ে। দুই জায়গাতেই উত্তর আসে নবী ﷺ-এর সূত্রে। মাআরিফ বলে, নবীকে অস্বীকার করাকে কুরআন স্বয়ং আল্লাহকে অস্বীকার করার সমান ধরে। এ সবই এক অস্বীকারের বর্ণনা আর তার জবাব। আয়াতটি আজকের কোনো মানুষের নাম নেয় না, কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও দেয় না। এর প্রমাণটাও প্রত্যেক শ্রোতার সঙ্গেই আছে। ২:২২ দেখিয়েছিল জমিন, আকাশ আর বৃষ্টি, আর এ আয়াত দেখায় শ্রোতার নিজের জীবন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Deaths, Two Lives, Many Voices",
+          "bn": "অনেকের মুখে দুই মৃত্যু, দুই জীবন"
+        },
+        "p": [
+          {
+            "en": "Wa-kuntum amwatan fa-ahyakum: when you were dead, and He gave you life. The count with the most names behind it finds two deaths and two lives here: the lifeless state before creation, this life, the death that ends it, and the rising. At-Tabari brings it from Ibn 'Abbas (RA), and from Ibn Mas'ud (RA) and other Companions: you were nothing and He created you, then He causes you to die, then He gives you life on the Day of Resurrection. He brings the same from Mujahid and Abu al-'Aliyah. Ibn Kathir's list of Successors adds al-Hasan al-Basri, 'Ata' al-Khurasani and others.",
+            "bn": "ওয়া কুনতুম আমওয়াতান ফাআহইয়াকুম: অথচ তোমরা ছিলে মৃত, তারপর তিনি তোমাদের জীবন দিয়েছেন। সবচেয়ে বেশি নাম যে হিসাবের পাশে, তাতে এখানে মৃত্যু দুটি, জীবনও দুটি: সৃষ্টির আগের প্রাণহীন অবস্থা, এই জীবন, এর শেষে মৃত্যু, আর পুনরুত্থান। তাবারী এটি আনেন ইবন আব্বাস (রাঃ) থেকে, আর ইবন মাসউদ (রাঃ) ও আরও কয়েকজন সাহাবী থেকে: তোমরা কিছুই ছিলে না, তিনি তোমাদের সৃষ্টি করলেন, তারপর মৃত্যু দেবেন, তারপর কিয়ামতের দিন জীবন দেবেন। একই কথা তিনি আনেন মুজাহিদ ও আবুল আলিয়া থেকে। ইবন কাসীরের তালিকায় তাবিঈদের মধ্যে আরও আছেন হাসান বসরী, আতা আল-খুরাসানী ও অন্যরা।"
+          },
+          {
+            "en": "In at-Tabari's report 'Abdullah says that the twice and twice of 40:11 is like this verse. Who speaks there, and why, is told in the reflection on 40:11. Al-Muyassar and Ma'arif al-Qur'an give the same stages without naming anyone. Ibn Kathir describes the first of them as non-existence, out of which Allah brought you into being, and quotes 76:1: has there not come upon man a stretch of time when he was not a thing mentioned?",
+            "bn": "তাবারীর বর্ণনায় আবদুল্লাহ বলেন, ৪০:১১ আয়াতের দুবার মৃত্যু আর দুবার জীবনের কথা এ আয়াতের মতোই। সেখানে কারা কথা বলছে, কেন বলছে, তা আছে ৪০:১১ আয়াতের আলোচনায়। মুয়াসসার আর মাআরিফুল কুরআন কারও নাম না নিয়ে একই ধাপগুলো দেখায়। প্রথম ধাপটিকে ইবন কাসীর বলেন অস্তিত্বহীনতা, যেখান থেকে আল্লাহ তোমাদের অস্তিত্বে এনেছেন। তিনি ৭৬:১ আয়াত আনেন: মানুষের উপর কি এমন এক সময় আসেনি, যখন সে উল্লেখ করার মতো কিছুই ছিল না?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dead Before Ever Living",
+          "bn": "জন্মের আগেই মৃত, কোন অর্থে"
+        },
+        "p": [
+          {
+            "en": "Within this one count, the first death is placed differently. Qatada says they were dead in their fathers' loins; Allah gave them life, then the death that none escapes, then gave them life for the raising. Al-Baghawi likewise says drops in your fathers' loins, given life in the wombs and in the world. In ad-Dahhak's report from Ibn 'Abbas the beginning is dust: you were dust before He created you, and that is one death. At-Tabari explains Qatada's meaning: the drops had no spirit in them, so they were like any other lifeless thing.",
+            "bn": "হিসাব একই, কিন্তু প্রথম মৃত্যুটা কোথায়, সে ব্যাপারে কথা আলাদা। কাতাদা বলেন, তারা বাপদাদার পিঠে মৃত ছিল। আল্লাহ তাদের জীবন দিলেন, তারপর দিলেন সেই মৃত্যু যা থেকে কারও রেহাই নেই, তারপর পুনরুত্থানের জন্য জীবন দিলেন। বাগাভীও বলেন, তোমরা ছিলে বাপদাদার পিঠে নুতফা, তারপর জীবন পেলে মাতৃগর্ভে ও দুনিয়ায়। দাহহাকের সূত্রে ইবন আব্বাসের বর্ণনায় শুরুটা মাটি থেকে: সৃষ্টির আগে তোমরা মাটি ছিলে, সেটা এক মৃত্যু। কাতাদার কথাটা তাবারী এভাবে বোঝান: নুতফায় তখন রূহ ছিল না, তাই তা ছিল অন্য যেকোনো প্রাণহীন জিনিসের মতো।"
+          },
+          {
+            "en": "Why call someone dead who has never lived? At-Tabari answers from Arabic speech. The Arabs call a thing worn away, or a matter nobody mentions, dead, and they call a well-known matter living. He quotes the poet Abu Nukhayla: you brought my name to life, though I was not obscure, but some names are better known than others (our translation). So you were dead means you were unmentioned; He gave you life means He made you human beings who are known and spoken of; death returns you to being forgotten; and at the raising you will know each other again.",
+            "bn": "যে কখনো বাঁচেইনি, তাকে মৃত বলা কেন? তাবারী উত্তর খোঁজেন আরবদের কথার ধরনে। যে জিনিস মুছে গেছে, যে বিষয়ের কথা কেউ তোলে না, আরবরা তাকে বলে মৃত। আর যা সবার জানা, তাকে বলে জীবিত। তিনি কবি আবু নুখায়লার কথা আনেন: আপনি আমার নামকে জীবন দিয়েছেন, আমি অখ্যাত ছিলাম না, তবে কিছু নাম অন্য নামের চেয়ে বেশি পরিচিত (আমাদের অনুবাদ)। তাহলে তোমরা মৃত ছিলে মানে তোমাদের কথা কেউ বলত না। তিনি জীবন দিলেন মানে তোমাদের এমন মানুষ বানালেন, যাদের লোকে চেনে, যাদের কথা বলে। মৃত্যু আবার বিস্মৃতিতে ফিরিয়ে নেয়, আর পুনরুত্থানে তোমরা পরস্পরকে আবার চিনবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counts From Grave and Covenant",
+          "bn": "কবর ও অঙ্গীকার থেকে গোনা"
+        },
+        "p": [
+          {
+            "en": "Others counted from a different point. Abu Salih, in as-Suddi's report, says: He gives you life in the grave, then causes you to die. Weighing this kind of reading, at-Tabari reasons that it must make the verse an address to people in their graves, and he calls that far-fetched. Reproach there could only be for what is past. This verse, he says, calls people back from disobedience to obedience, and in the grave there is no turning back and no repentance. Ibn Kathir, for his part, lists Abu Salih among those who gave the common count as well.",
+            "bn": "কেউ কেউ গোনা শুরু করেন অন্য জায়গা থেকে। সুদ্দীর বর্ণনায় আবু সালিহ বলেন: তিনি কবরে তোমাদের জীবন দেবেন, তারপর মৃত্যু দেবেন। এ ধরনের ব্যাখ্যা নিয়ে তাবারীর যুক্তি হলো, এ কথা মানলে আয়াতটি কবরবাসীদের উদ্দেশে বলা ধরতে হয়, আর সে অর্থকে তিনি দূরের বলেন। সেখানে তিরস্কার হতে পারে কেবল ফেলে আসা কাজের জন্য। অথচ এ আয়াত মানুষকে নাফরমানি থেকে আনুগত্যে ফিরে আসতে ডাকে, আর কবরে ফিরে আসাও নেই, তওবাও নেই। ইবন কাসীর অবশ্য প্রচলিত হিসাবের পক্ষে যাঁদের নাম নেন, তাঁদের মধ্যেও আবু সালিহ আছেন।"
+          },
+          {
+            "en": "Ibn Zayd, commenting on 40:11, starts at the covenant of 7:172: a death after it, creation in the wombs, another death, then the raising. His report has its place in the reflection on 40:11; at-Tabari's answer belongs here. Even if the covenant was taken as described, he says, it is no part of what these two verses mean, because 40:11 says twice and twice, while Ibn Zayd's telling comes to three and three. More on the covenant is at 7:172.",
+            "bn": "ইবন যায়দ ৪০:১১ আয়াতের ব্যাখ্যায় শুরু করেন ৭:১৭২ আয়াতের অঙ্গীকার থেকে: তার পরে এক মৃত্যু, তারপর মাতৃগর্ভে সৃষ্টি, আবার মৃত্যু, তারপর পুনরুত্থান। তাঁর বর্ণনাটি আছে ৪০:১১ আয়াতের আলোচনায়, আর তাবারীর জবাবটা এখানকার। তিনি বলেন, অঙ্গীকার যেমন বলা হয়েছে সেভাবে নেওয়া হয়ে থাকলেও এ দুই আয়াতের অর্থ সেটা নয়। কারণ ৪০:১১ বলে দুবার আর দুবার, অথচ ইবন যায়দের কথায় দাঁড়ায় তিনবার আর তিনবার। অঙ্গীকারের কথা আরও আছে ৭:১৭২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari's Choice, and Other Verdicts",
+          "bn": "তাবারীর পছন্দ, অন্যদের রায়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari prefers the view he traces to Ibn Mas'ud (RA) and Ibn 'Abbas (RA), and his wording gathers several of the strands above. You were dead in mention, obscure drops in your fathers' loins, neither known nor spoken of. He gave you life by making you whole human beings, until you were known. He will take your spirits and return you to decayed remains, unknown again in the barzakh until you are raised. Then He will breathe the spirits into you for the Resurrection. He first grants that each reported view has a basis.",
+            "bn": "তাবারী বেছে নেন সেই মত, যা তিনি ইবন মাসউদ (রাঃ) ও ইবন আব্বাস (রাঃ) থেকে আনেন। তাঁর ভাষায় উপরের কয়েকটি কথা এক জায়গায় মেলে। তোমরা ছিলে নামহীন অর্থে মৃত, বাপদাদার পিঠে অখ্যাত নুতফা, কেউ চিনত না, কেউ তোমাদের কথা বলত না। তিনি তোমাদের পূর্ণ মানুষ বানিয়ে জীবন দিলেন, তোমরা পরিচিত হলে। তিনি তোমাদের রূহ কবজ করবেন, তোমরা হবে জীর্ণ দেহাবশেষ, পুনরুত্থান পর্যন্ত বারযাখে আবার অচেনা। তারপর কিয়ামতের জন্য তিনি তোমাদের মধ্যে রূহ ফুঁকে দেবেন। বাছাইয়ের আগে তিনি মানেন, বর্ণিত প্রতিটি মতেরই ব্যাখ্যার কোনো না কোনো ভিত্তি আছে।"
+          },
+          {
+            "en": "Ibn Kathir calls the reports from Abu Salih and Ibn Zayd gharib, strange. The count from Ibn Mas'ud, Ibn 'Abbas and those Successors is correct, he says, and he compares 45:26. Al-Qurtubi relays Ibn 'Atiyya's judgement on the same count: this is what the verse intends, and the disbelievers have no way round it. Since they admit being lifeless and non-existent, then living, then dying here, the later life presses on them with force, and denying it becomes a claim without proof. Each verdict belongs to the one who gave it, and this page adds none.",
+            "bn": "আবু সালিহ ও ইবন যায়দের বর্ণনাকে ইবন কাসীর বলেন গারীব, অর্থাৎ অপরিচিত ধরনের। ইবন মাসউদ, ইবন আব্বাস ও সেই তাবিঈদের হিসাবকে তিনি বলেন সঠিক, আর একে মেলান ৪৫:২৬ আয়াতের সঙ্গে। একই হিসাব নিয়ে কুরতুবী তুলে ধরেন ইবন আতিয়্যার রায়: আয়াতের উদ্দেশ্য এটাই, আর কাফিরদের এ থেকে সরে যাওয়ার পথ নেই। তারা মানে যে একসময় তারা প্রাণহীন ছিল, কিছুই ছিল না। তারপর এখানে জীবন পেল, এখানেই মারা যায়। এটুকু মেনে নিলে পরের জীবনটাও মানার দাবি তাদের উপর জোরালো হয়ে ওঠে, আর তাদের অস্বীকার হয়ে যায় দলিলহীন দাবি। প্রতিটি রায় যাঁর, তাঁরই। এ লেখা নিজের কোনো রায় যোগ করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Is Life in the Grave Counted?",
+          "bn": "কবরের জীবন কি গোনা হয়"
+        },
+        "p": [
+          {
+            "en": "If the count is two and two, where does life in the grave belong? Al-Qurtubi relays two answers. One says that on this reading it comes under the life of this world. The other says it was left uncounted, just as the death of someone whom Allah caused to die in this world and then revived in it is left uncounted. He also records a reading that counts it openly: drops, then life, then death, then life in the grave for the questioning, then death in the grave, then the life of the raising, which no death follows.",
+            "bn": "হিসাব যদি দুইয়ে দুইয়ে হয়, কবরের জীবন তাহলে কোথায় পড়ে? কুরতুবী দুটি উত্তর তুলে ধরেন। একটি বলে, এ ব্যাখ্যায় কবরের জীবন দুনিয়ার জীবনেরই হুকুমে পড়ে। অন্যটি বলে, একে আলাদা করে গোনা হয়নি। যেমন আল্লাহ দুনিয়াতেই যাকে মৃত্যু দিয়ে আবার দুনিয়াতেই জীবিত করেছেন, তার সেই মৃত্যুও গোনা হয়নি। তিনি এমন এক ব্যাখ্যাও আনেন যেখানে কবরের জীবন স্পষ্ট করে গোনা হয়: নুতফা, তারপর জীবন, তারপর মৃত্যু, তারপর প্রশ্নের জন্য কবরে জীবন, তারপর কবরে মৃত্যু, তারপর পুনরুত্থানের জীবন, যার পরে আর মৃত্যু নেই।"
+          },
+          {
+            "en": "That last reading, al-Qurtubi reckons, makes three deaths and three lives. He carries the sum on with other stages that have been named, such as the time in Adam's back, until he reaches a sixth death: that of sinners of this community who enter the Fire, from a hadith in Muslim (185). The reflection on 20:74 has part of its wording, and the one on 4:10 tells its hopeful end. As-Sa'di simply says that Allah recompenses you in your graves, between the death and the raising, and counts no separate life there.",
+            "bn": "কুরতুবীর হিসাবে শেষের ওই ব্যাখ্যায় মৃত্যু তিনটি, জীবনও তিনটি। অন্য যে ধাপগুলোর কথা বলা হয়েছে, যেমন আদম (আঃ)-এর পিঠে থাকার সময়, সেগুলো যোগ করতে করতে তিনি ষষ্ঠ এক মৃত্যুতে পৌঁছান। সেটি এই উম্মতের সেই গুনাহগারদের, যারা আগুনে যাবে। এর ভিত্তি মুসলিমের একটি হাদীস (১৮৫)। তার কিছু অংশ আছে ২০:৭৪ আয়াতের আলোচনায়, আর তার আশাভরা শেষটুকু আছে ৪:১০ আয়াতের আলোচনায়। সা'দী শুধু বলেন, মৃত্যু আর পুনরুত্থানের মাঝে আল্লাহ তোমাদের কবরে প্রতিফল দেন। সেখানে আলাদা কোনো জীবন তিনি গোনেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After Every Count, the Return",
+          "bn": "সব হিসাবের পর ফিরে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Thumma ilayhi turja'un: then to Him you will be returned. At-Tabari keeps this as a step of its own. Allah gives people life in their graves before the gathering, then gathers them to the place of reckoning, and he quotes 70:43 and 36:51, where they come out of the graves in haste. Al-Baghawi says you are brought back in the Hereafter and He recompenses you for your deeds. Al-Qurtubi gives two senses: to His punishment, for your disbelief; or to life and to the questioning, as 21:104 says, as We began the first creation, We shall repeat it.",
+            "bn": "সুম্মা ইলাইহি তুরজাঊন: তারপর তাঁরই কাছে তোমাদের ফিরিয়ে নেওয়া হবে। তাবারী এটিকে আলাদা এক ধাপ ধরেন। হাশরের আগে আল্লাহ মানুষকে কবরে জীবিত করবেন, তারপর হিসাবের ময়দানে জড়ো করবেন। তিনি ৭০:৪৩ ও ৩৬:৫১ আয়াত আনেন, যেখানে মানুষ কবর থেকে দ্রুত বেরিয়ে আসে। বাগাভী বলেন, আখিরাতে তোমাদের ফেরানো হবে, আর তিনি তোমাদের আমলের প্রতিদান দেবেন। কুরতুবী দুটি অর্থ দেন। এক, কুফরির কারণে তাঁর শাস্তির দিকে ফেরা। দুই, জীবনের দিকে ও প্রশ্নের দিকে ফেরা, যেমন ২১:১০৪ বলে: প্রথম সৃষ্টি যেভাবে শুরু করেছিলাম, সেভাবেই আবার করব।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an also reads the verse as a reminder of blessings, and puts life first among them, since without life a person cannot profit from any other. Its length is Allah's to set, and nobody should hurry towards its end. If yours feels heavy today, please do not carry that alone: tell someone you trust, and read the reflection on 4:29 and 4:30, which has a word for you. The next verse, 2:29, turns to what the earth holds for people, and 30:40 asks whether any partner creates, provides, gives death or gives life.",
+            "bn": "মাআরিফুল কুরআন আয়াতটিকে নেয়ামতের স্মরণ হিসেবেও পড়ে। তার মতে মানুষের সবচেয়ে বড় নেয়ামত জীবন, কারণ জীবন না থাকলে আর কোনো নেয়ামত কাজে লাগানো যায় না। এ জীবন কত দিনের, তা ঠিক করেন আল্লাহ। এর শেষের দিকে কারও তাড়াহুড়া করা উচিত নয়। আজ জীবনটা ভারী লাগলে দয়া করে একা সে ভার বইবেন না। বিশ্বস্ত কাউকে বলুন, আর ৪:২৯ ও ৪:৩০ আয়াতের আলোচনাটি পড়ুন, সেখানে আপনার জন্য কিছু কথা আছে। পরের আয়াত ২:২৯ বলে মানুষের জন্য জমিনে যা আছে তার কথা। আর ৩০:৪০ জিজ্ঞেস করে, শরিকদের কেউ কি সৃষ্টি করে, রিযিক দেয়, মৃত্যু দেয় বা জীবন দেয়?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reproach That Wants You Back",
+          "bn": "যে তিরস্কার ফিরে পেতে চায়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's answer to the reading of the grave holds a sentence to keep. This reproach, he says, comes from One who asks His servants to make amends, and calls His creation back from disobedience to obedience and from straying to turning to Him. So the sharp question is asked while an answer is still possible. As-Sa'di ends in the same direction. You live under Allah's disposal, His care and His commands, and afterwards under His recompense; does it suit you to disbelieve in Him? What suits you is to believe, be mindful of Him, thank Him, fear His punishment and hope for His reward.",
+            "bn": "কবর থেকে গোনার মতটির জবাবে তাবারী এমন একটি কথা বলেন, যা আলাদা করে মনে রাখার মতো। তিনি বলেন, এ তিরস্কার এমন একজনের, যিনি চান বান্দা নিজেকে শুধরে নিক, যিনি তাঁর সৃষ্টিকে ডাকছেন নাফরমানি থেকে আনুগত্যে, পথভ্রষ্টতা থেকে তাঁর দিকে ফিরে আসতে। তাই ধারালো প্রশ্নটা করা হচ্ছে এমন সময়ে, যখন জবাব দেওয়ার সুযোগ আছে। সা'দীর শেষ কথাও সেদিকে। তোমরা আছ আল্লাহর ব্যবস্থাপনা, অনুগ্রহ আর আদেশের অধীনে, পরে থাকবে তাঁর প্রতিদানের অধীনে। তাঁকে অস্বীকার করা কি তোমাদের মানায়? মানায় ঈমান আনা, তাকওয়া, শোকর, তাঁর শাস্তির ভয় আর তাঁর সওয়াবের আশা।"
+          },
+          {
+            "en": "Apart from the hadith behind al-Qurtubi's sixth death, the commentaries read here bring no narration from the Prophet ﷺ to explain this verse. A general narration, not tied to it, comes close. Muslim (2711) records from al-Bara' (RA) that on going to bed the Prophet ﷺ would speak of living and dying in Allah's name, and on getting up he would praise Allah for life after death and say that the rising is to Him. A very close wording, from Hudhayfa (RA), is quoted in the reflection on 25:47. The pairing is our own link. Learn the waking words there, and say them tomorrow.",
+            "bn": "কুরতুবীর ষষ্ঠ মৃত্যুর পেছনের হাদীসটি ছাড়া এখানে পড়া তাফসীরগুলো এ আয়াতের ব্যাখ্যায় নবী ﷺ থেকে কোনো বর্ণনা আনে না। তবে একটি সাধারণ বর্ণনা, যা এ আয়াতের সঙ্গে যুক্ত নয়, এর কাছাকাছি কথা বলে। মুসলিম (২৭১১) বারা (রাঃ) থেকে বর্ণনা করেন, বিছানায় যাওয়ার সময় নবী ﷺ আল্লাহর নামে বাঁচা আর মরার কথা বলতেন। ঘুম থেকে উঠে তিনি মৃত্যুর পর জীবন পাওয়ার জন্য আল্লাহর প্রশংসা করতেন, আর বলতেন, পুনরুত্থান তাঁরই কাছে। হুযাইফা (রাঃ) থেকে এর খুব কাছাকাছি একটি ভাষ্য উদ্ধৃত আছে ২৫:৪৭ আয়াতের আলোচনায়। দুটিকে পাশাপাশি রাখা আমাদের নিজেদের কাজ। জাগার কথাগুলো সেখান থেকে শিখে নিন, কাল সকালে বলুন।"
+          }
+        ]
+      }
+    ]
+  },
   "2:29": {
     "sections": [
       {

@@ -70543,6 +70543,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Name your wrong honestly, turn back to the One who made you, and trust that He accepts; He asks for your return, never for harm to yourself.",
     "lessonBn": "নিজের অন্যায়কে সৎভাবে তার নামে ডাকুন, যিনি আপনাকে বানিয়েছেন তাঁর দিকে ফিরুন, আর ভরসা রাখুন তিনি কবুল করেন। তিনি চান আপনার ফিরে আসা, নিজের ক্ষতি কখনো নয়।"
+  },
+  "2:28": {
+    "reflectionEn": "There was a time when no one had ever said my name, and nobody missed me. Then I was here: breathing, loved, full of opinions. I did not arrange that first crossing from lifeless to living, and I cannot refuse the next one. The verse counts the steps: dead, alive, dead, alive again, and after them a return. I am standing on the second, where I can still choose. The question it asks is sharp: how can you disbelieve in Allah? But a question like that is put to someone who can still turn round. So what does my day answer? Do I live as though I gave myself this life, or as someone who was given it, and is on the way back to the Giver?",
+    "reflectionBn": "এমন এক সময় ছিল, যখন আমার নাম কেউ কোনোদিন মুখে আনেনি, আমার অভাবও কেউ টের পায়নি। তারপর একদিন আমি এলাম। শ্বাস নিচ্ছি, ভালোবাসা পাচ্ছি, নিজের মত নিয়ে তর্ক করছি। প্রাণহীন থেকে প্রাণ পাওয়ার সেই প্রথম পার হওয়াটা আমার হাতে ছিল না, পরেরটাও আমি ঠেকাতে পারব না। আয়াতটি ধাপগুলো গুনে দেয়: মৃত, জীবিত, আবার মৃত্যু, আবার জীবন, তারপর ফিরে যাওয়া। আমি এখন দ্বিতীয় ধাপে, এখানে বেছে নেওয়ার সুযোগ এখনো আছে। প্রশ্নটা ধারালো: কীভাবে তোমরা আল্লাহকে অস্বীকার কর? তবে এমন প্রশ্ন তাকেই করা হয়, যে এখনো ফিরে আসতে পারে। আমার সারাটা দিন তাহলে কী জবাব দিচ্ছে? আমি কি এমনভাবে চলি, যেন জীবনটা নিজেই নিজেকে দিয়েছি? নাকি এমন একজনের মতো, যে এ জীবন পেয়েছে, আর দাতার কাছেই ফিরে যাচ্ছে?",
+    "pointsEn": [
+      "When did I last remember that there was a time when I was nothing, and what does that do to my pride today?",
+      "Which of my habits would look different if I kept the return to Allah in view from morning to night?",
+      "Is there a blessing I use every day while forgetting the One who gave me the life to enjoy it with?",
+      "When I am corrected sharply, do I hear only the sharpness, or also the wish that I would come back?",
+      "If raising the dead ever feels hard to picture, have I thought about how I came to be alive the first time?"
+    ],
+    "pointsBn": [
+      "একসময় আমি কিছুই ছিলাম না, এ কথা শেষ কবে মনে পড়েছে? আর মনে পড়লে আজকের অহংকারটুকুর কী হয়?",
+      "সকাল থেকে রাত পর্যন্ত আল্লাহর কাছে ফিরে যাওয়ার কথা মনে থাকলে আমার কোন অভ্যাসগুলো বদলে যেত?",
+      "এমন কোন নেয়ামত রোজ ভোগ করছি, অথচ ভোগ করার এই জীবনটা যিনি দিলেন তাঁকেই ভুলে আছি?",
+      "কেউ কড়া করে ভুল ধরিয়ে দিলে আমি কি শুধু কড়া সুরটাই শুনি, নাকি আমি ফিরে আসি এই চাওয়াটাও শুনতে পাই?",
+      "মৃতের আবার জীবিত হওয়া ভাবতে কঠিন লাগলে আমি কি ভেবে দেখেছি, প্রথমবার আমি প্রাণ পেলাম কীভাবে?"
+    ],
+    "lessonEn": "You were lifeless and Allah gave you life; let that first gift settle your faith in the second, and use the time between them to turn back to Him.",
+    "lessonBn": "আপনি প্রাণহীন ছিলেন, আল্লাহ আপনাকে জীবন দিয়েছেন। সেই প্রথম দান থেকেই দ্বিতীয় জীবনের উপর ঈমান মজবুত করুন, আর মাঝের এই সময়টুকু কাজে লাগান তাঁর দিকে ফিরে আসতে।"
   }
 };
 
