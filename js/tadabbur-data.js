@@ -68863,6 +68863,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take each command of Allah as a gift and each blessing with contentment, and do good now, while your 'before' is still being written.",
     "lessonBn": "আল্লাহর প্রতিটি হুকুম উপহার ভেবে নিন, প্রতিটি নিয়ামত নিন সন্তুষ্ট মনে, আর আপনার 'আগের' জীবন লেখা শেষ হওয়ার আগেই ভালো কাজ করুন।"
+  },
+  "33:44": {
+    "reflectionEn": "Most greetings are over in a second. This verse takes a single word and sets it on the greatest day a person will ever see, the day they meet their Lord, and the word is peace. It is for people who remembered Him morning and evening, and whom His mercy brought out of darkness into light. Whatever frightened them on the way has no hold on them now. Behind the word stands a reward He has already prepared, and He calls it noble. I say this same word many times a day, at a door, on the phone, at the end of my prayer, often without hearing myself. What if, each time, I remembered where I most hope to hear it?",
+    "reflectionBn": "বেশির ভাগ সালাম এক মুহূর্তেই ফুরিয়ে যায়। এ আয়াত একটিমাত্র শব্দকে নিয়ে বসিয়েছে মানুষের জীবনের সবচেয়ে বড় দিনে, যেদিন সে তার রবের সঙ্গে দেখা করবে। শব্দটি হলো সালাম, শান্তি। এ সালাম তাদের জন্য, যারা সকাল-সন্ধ্যা তাঁকে স্মরণ করেছে, আর যাদের তাঁর রহমত অন্ধকার থেকে আলোতে এনেছে। পথে যা কিছু তাদের ভয় দেখাত, আজ তার আর কোনো জোর নেই। এই শব্দের পেছনে আছে এক প্রতিদান, যা তিনি আগেই তৈরি করে রেখেছেন, আর তাকে বলেছেন সম্মানজনক। এই একই শব্দ আমি দিনে কতবার বলি: দরজায়, ফোনে, নামাযের শেষে। বেশির ভাগ সময় নিজের কানেও পৌঁছায় না। প্রতিবার বলার সময় যদি মনে পড়ত, কোথায় আমি এ শব্দ সবচেয়ে বেশি শুনতে চাই?",
+    "pointsEn": [
+      "If today were the day I met my Lord, what in my life would make me long for His greeting, and what would make me afraid?",
+      "When I say salam, do I mean safety for that person, from my tongue and my hand as well?",
+      "Whom have I stopped greeting, and what would it cost me to say the word first?",
+      "Do I picture the Hereafter only as things to enjoy, or also as being spoken to by Allah with kindness?",
+      "Which part of my morning or evening could I give to remembering the One I am going to meet?"
+    ],
+    "pointsBn": [
+      "আজই যদি রবের সঙ্গে আমার সাক্ষাতের দিন হতো, আমার জীবনের কোন জিনিস আমাকে তাঁর সালামের জন্য ব্যাকুল করত, আর কোনটা ভয় ধরাত?",
+      "আমি যখন সালাম দিই, তখন কি সত্যিই মানুষটার নিরাপত্তা চাই, আমার নিজের জবান আর হাত থেকেও?",
+      "কাকে সালাম দেওয়া আমি বন্ধ করে দিয়েছি? আগে সালাম দিতে আমার কীসে বাধে?",
+      "আখিরাত বলতে আমি কি শুধু ভোগের জিনিস ভাবি, নাকি আল্লাহ দয়া করে কথা বলবেন, সে কথাও ভাবি?",
+      "যাঁর সঙ্গে দেখা হবে, তাঁকে স্মরণ করার জন্য সকাল বা সন্ধ্যার কোন সময়টুকু আমি দিতে পারি?"
+    ],
+    "lessonEn": "Live towards the day you meet Allah hoping for His word of peace, and until then give that word sincerely to the people around you.",
+    "lessonBn": "আল্লাহর সঙ্গে সাক্ষাতের দিন তাঁর সালাম পাওয়ার আশা নিয়ে বাঁচুন, আর ততদিন চারপাশের মানুষকে মন থেকে সেই সালাম দিন।"
   }
 };
 

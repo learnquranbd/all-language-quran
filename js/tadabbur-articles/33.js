@@ -3891,6 +3891,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:44": {
+    "sections": [
+      {
+        "h": {
+          "en": "Mercy Carried Into the Next Life",
+          "bn": "আখিরাতে পৌঁছানো রহমত"
+        },
+        "p": [
+          {
+            "en": "The verse is eight Arabic words: tahiyyatuhum yawma yalqawnahu salam, wa-a'adda lahum ajran kariman. Their greeting on the day they meet Him is peace, and He has prepared for them a noble reward. The verse before it, 33:43, closes by saying that He is ever merciful to the believers. As-Sa'di reads this verse as the same mercy carried into the next life. His mercy to them in the Hereafter, he writes, is the greatest mercy and the best reward, and that is why Allah said these words.",
+            "bn": "আয়াতটিতে আরবি শব্দ আটটি: তাহিয়্যাতুহুম ইয়াওমা ইয়ালকাওনাহু সালাম, ওয়া আআদ্দা লাহুম আজরান কারীমা। যেদিন তারা তাঁর সঙ্গে সাক্ষাৎ করবে, সেদিন তাদের অভিবাদন হবে সালাম, আর তিনি তাদের জন্য তৈরি রেখেছেন সম্মানজনক প্রতিদান। আগের আয়াত ৩৩:৪৩ শেষ হয়েছে এ কথায় যে তিনি মুমিনদের প্রতি পরম দয়ালু। সা'দীর চোখে এ আয়াতে সেই রহমতই আখিরাতে গিয়ে পৌঁছেছে। তিনি লেখেন, আখিরাতে তাদের প্রতি আল্লাহর রহমত সবচেয়ে বড় রহমত, সবচেয়ে ভালো প্রতিদান। আর এ জন্যই আল্লাহ কথাগুলো বলেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi makes the same join in the first view he lists. Allah was merciful to the believers, so He makes them safe from His punishment on the Day of Resurrection, and that is the day they meet Him. Ma'arif al-Qur'an ties the greeting to the blessing Allah sends on the believers in 33:43 and calls it an explanation of that blessing. So the two verses can be read as one care at two stages. In this life it brings people out of darkness into light. In the next it meets them with a word.",
+            "bn": "কুরতুবী প্রথম যে মতটি আনেন, তাতেও এই যোগসূত্র আছে। আল্লাহ মুমিনদের প্রতি দয়ালু, তাই কিয়ামতের দিন তিনি তাদের নিজের আযাব থেকে নিরাপদ রাখবেন, আর সেদিনই তারা তাঁর সঙ্গে সাক্ষাৎ করবে। ৩৩:৪৩ আয়াতে আল্লাহ মুমিনদের উপর যে রহমত পাঠান, মাআরিফুল কুরআন এই সালামকে তারই ব্যাখ্যা বলে। দুটি আয়াতকে তাই একই যত্নের দুই ধাপ হিসেবে পড়া যায়। দুনিয়ায় সে যত্ন মানুষকে অন্ধকার থেকে আলোতে আনে। আখিরাতে তা একটি শব্দ নিয়ে তাদের সামনে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Speaks the Greeting?",
+          "bn": "সালামটা কে দেবেন?"
+        },
+        "p": [
+          {
+            "en": "Their greeting could be a greeting they receive or a greeting they give, and the commentators differ. Ibn Kathir says the apparent meaning, and Allah knows best, is a greeting from Allah: on the day they meet Him, He greets them with peace. He supports it with 36:58, peace, a word from a merciful Lord. Al-Baghawi says the same, that Allah greets them. Al-Muyassar also speaks of the greeting of these believers from Allah in the Garden. The reflection on 36:58 treats that verse in full.",
+            "bn": "তাদের অভিবাদন বলতে তারা যে সালাম পাবে তা-ও হতে পারে, যে সালাম দেবে তা-ও হতে পারে। এখানেই তাফসীরকারদের মত আলাদা। ইবন কাসীর বলেন, বাহ্যত অর্থ হলো আল্লাহর পক্ষ থেকে সালাম, আর আল্লাহই ভালো জানেন: যেদিন তারা তাঁর সঙ্গে সাক্ষাৎ করবে, তিনি তাদের সালাম দেবেন। দলিল হিসেবে তিনি আনেন ৩৬:৫৮, পরম দয়ালু রবের পক্ষ থেকে বলা কথা, সালাম। বাগাভীও বলেন, আল্লাহ তাদের সালাম দেবেন। মুয়াসসারের কথাও তা-ই: জান্নাতে আল্লাহর পক্ষ থেকে এই মুমিনদের অভিবাদন। ৩৬:৫৮ আয়াতের পুরো আলোচনা আছে সেই আয়াতের লেখায়।"
+          },
+          {
+            "en": "At-Tabari reads it the other way. It is the greeting of these believers in the Garden on the Day of Resurrection, he says, and they say it to each other. He rests this on Qatada, whose words he gives with a chain: the greeting of the people of the Garden is peace. Ibn Kathir reports this as Qatada's view and at-Tabari's choice. Then, though he prefers the other reading, he adds that 10:10 might be brought as evidence, where it is said of the people of the Garden that their greeting in it is peace.",
+            "bn": "তাবারী পড়েন উল্টো দিক থেকে। তিনি বলেন, এ হলো কিয়ামতের দিন জান্নাতে এই মুমিনদের অভিবাদন, যা তারা একে অন্যকে বলবে। তাঁর ভরসা কাতাদার কথায়, যা তিনি সনদসহ আনেন: জান্নাতবাসীদের অভিবাদন সালাম। ইবন কাসীর জানান, এটা কাতাদার মত, আর তাবারী এটাই বেছে নিয়েছেন। নিজে অন্য অর্থটিকে এগিয়ে রাখলেও তিনি যোগ করেন যে ১০:১০ আয়াত এখানে দলিল হিসেবে আনা যেতে পারে। সেখানে জান্নাতবাসীদের সম্পর্কে বলা হয়েছে, জান্নাতে তাদের অভিবাদন হবে সালাম।"
+          },
+          {
+            "en": "A third view appears in al-Baghawi, introduced only with it is said: the angels greet them and give them good news when they come out of their graves. Ma'arif al-Qur'an, reporting those who place the meeting at the entry to Paradise, has the greeting come from Allah and from the angels too. Al-Qurtubi sets down both main views, the believers to one another and Allah to them, and chooses neither. The difference is left standing here as well. On each of these views the word is the same, and so are the people who hear it.",
+            "bn": "তৃতীয় একটি মত আছে বাগাভীর তাফসীরে, শুধু 'বলা হয়' কথাটি দিয়ে: তারা যখন কবর থেকে বের হবে, ফেরেশতারা তাদের সালাম দেবেন আর সুসংবাদ শোনাবেন। যাঁরা এই সাক্ষাৎকে জান্নাতে ঢোকার সময়ের বলে মনে করেন, তাঁদের মত তুলে ধরে মাআরিফুল কুরআন বলে, সালাম আসবে আল্লাহর পক্ষ থেকে, ফেরেশতাদের পক্ষ থেকেও। কুরতুবী প্রধান দুটি মতই লেখেন, মুমিনরা একে অন্যকে আর আল্লাহ তাদেরকে, কিন্তু কোনোটি বেছে নেন না। এখানেও মতভেদটি যেমন আছে তেমনই থাকল। প্রতিটি মতেই শব্দ একটাই, আর যারা শুনবে তারাও একই মানুষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Does the Meeting Happen?",
+          "bn": "সাক্ষাৎটা কখন হবে?"
+        },
+        "p": [
+          {
+            "en": "The verse names a day without fixing it, and here too there is more than one reading. At-Tabari says the Day of Resurrection, in the Garden. Al-Qurtubi has the Day of Resurrection after the entry into the Garden, gives that sense to az-Zajjaj, and says he cited the words their greeting in it is peace, which are from 10:10. Al-Muyassar also places the meeting in the Garden. Al-Baghawi explains what meeting means: they see Allah. As-Sa'di counts the sight of Him among the mercies of the Hereafter, next to hearing His speech.",
+            "bn": "আয়াতে একটি দিনের কথা আছে, কিন্তু দিনটা ঠিক কবে তা বলা নেই। এখানেও একাধিক মত পাওয়া যায়। তাবারী বলেন, কিয়ামতের দিন, জান্নাতে। কুরতুবীর লেখায় আছে, কিয়ামতের দিন জান্নাতে ঢোকার পরে। এ অর্থ তিনি যাজ্জাজের বলে জানান, যিনি দলিল দিয়েছেন ১০:১০ আয়াতের এই কথা দিয়ে যে সেখানে তাদের অভিবাদন সালাম। মুয়াসসারও সাক্ষাৎটিকে জান্নাতেই রাখে। আর সাক্ষাৎ মানে কী, তা বলেন বাগাভী: তারা আল্লাহকে দেখবে। আখিরাতের রহমত গুনতে গিয়ে সা'দী আল্লাহকে দেখার কথা রাখেন তাঁর কথা শোনার পাশেই।"
+          },
+          {
+            "en": "Al-Qurtubi notes that the difference turns on the pronoun in yalqawnahu, they meet Him. Some take it as Allah. Others take it as the angel of death, so that the day becomes each believer's own last day. Ma'arif al-Qur'an gathers the opinions into three: the Day of Judgement, which it gives from Imam Raghib; the entry into Paradise; and the day of death, when a person leaves this world to be present before Allah. It then says that the word meeting is true of all three, that peace is sent on each occasion, and that there is no contradiction.",
+            "bn": "কুরতুবী ধরিয়ে দেন, মতভেদটা দাঁড়িয়ে আছে ইয়ালকাওনাহু শব্দের সর্বনামের উপর: তারা কার সঙ্গে সাক্ষাৎ করবে? কারও মতে আল্লাহর সঙ্গে। কারও মতে মৃত্যুর ফেরেশতার সঙ্গে, তখন দিনটি হয়ে যায় প্রত্যেক মুমিনের নিজের শেষ দিন। মাআরিফুল কুরআন মতগুলোকে তিনটি ভাগে সাজায়। প্রথমটি কিয়ামতের দিন, যা সে ইমাম রাগিবের সূত্রে আনে। দ্বিতীয়টি জান্নাতে ঢোকার সময়। তৃতীয়টি মৃত্যুর দিন, যখন মানুষ দুনিয়া ছেড়ে আল্লাহর সামনে হাজির হয়। তারপর সে বলে, সাক্ষাৎ শব্দটি তিনটি জায়গাতেই খাটে, তিন সময়েই সালাম পাঠানো হয়, তাই এখানে কোনো বিরোধ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Peace at the Last Breath",
+          "bn": "শেষ নিঃশ্বাসে সালাম"
+        },
+        "p": [
+          {
+            "en": "The reading about death comes from two Companions. From al-Bara' ibn 'Azib (RA), al-Qurtubi and al-Baghawi both relate that the verse speaks of meeting the angel of death, who does not take the soul of a believer without greeting him with peace. From Ibn Mas'ud (RA), al-Baghawi relates that when the angel of death comes to take the believer's soul, he tells him that his Lord sends him peace; Ma'arif al-Qur'an has it too. These are the words of Companions, not of the Prophet ﷺ, and the commentaries read here name no collection and give no grading for them.",
+            "bn": "মৃত্যুর সময়ের এই অর্থ এসেছে দুজন সাহাবী থেকে। বারা ইবন আযিব (রাঃ) থেকে কুরতুবী আর বাগাভী দুজনেই বর্ণনা করেন যে আয়াতে মৃত্যুর ফেরেশতার সঙ্গে সাক্ষাতের কথা বলা হয়েছে, যিনি সালাম না দিয়ে কোনো মুমিনের রূহ কবজ করেন না। ইবন মাসউদ (রাঃ) থেকে বাগাভী বর্ণনা করেন, মৃত্যুর ফেরেশতা মুমিনের রূহ নিতে এসে তাকে জানান যে তার রব তাকে সালাম পাঠিয়েছেন। মাআরিফুল কুরআনেও কথাটি আছে। এগুলো সাহাবীদের কথা, নবী ﷺ-এর নয়। এখানে পড়া তাফসীরগুলো এসবের জন্য কোনো হাদীসগ্রন্থের নাম বা মান জানায়নি।"
+          },
+          {
+            "en": "A sound narration touches the same moment, though it is general and none of these commentaries attaches it to this verse. Al-Bukhari (6507) records from 'Ubada ibn as-Samit (RA) that the Prophet ﷺ spoke of loving to meet Allah. When one of his wives said that they disliked death, he explained that he meant something else: as death comes to a believer, he is given good news of Allah's pleasure, and then nothing is dearer to him than what lies ahead. The reflection on 56:89 quotes Muslim's version from 'A'isha (RA). Neither mentions a greeting, but both place good news at that hour.",
+            "bn": "একটি সহীহ হাদীস এই মুহূর্তের কথাই বলে, তবে সেটি সাধারণ বর্ণনা, এ তাফসীরগুলোর কোনোটি তাকে এ আয়াতের সঙ্গে জোড়েনি। বুখারী (৬৫০৭) উবাদা ইবন সামিত (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ আল্লাহর সঙ্গে সাক্ষাৎ ভালোবাসার কথা বলেছিলেন। তাঁর এক স্ত্রী বললেন, মৃত্যু তো আমাদের অপছন্দ। তিনি বুঝিয়ে দিলেন, কথাটা তা নয়। মুমিনের মৃত্যু যখন আসে, তাকে আল্লাহর সন্তুষ্টির সুসংবাদ দেওয়া হয়, তখন সামনে যা আছে তার চেয়ে প্রিয় তার কাছে আর কিছু থাকে না। আয়েশা (রাঃ) থেকে মুসলিমের বর্ণনাটি ৫৬:৮৯ আয়াতের আলোচনায় উদ্ধৃত আছে। কোনোটিতেই সালামের কথা নেই, তবে দুটিতেই সেই সময়ে সুসংবাদের কথা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Safe From What?",
+          "bn": "কোন ভয় থেকে নিরাপত্তা?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari unfolds the word as the believers' own speech: safety for us and for you, now that we have entered here, from Allah ever punishing us with the Fire. Al-Qurtubi's wording of that view is close, safety for us and for you from the punishment of Allah. Read this way, salam is more than a courtesy. It says that the danger they feared most is behind them, and each tells the other so. Two people who once worried about the same end now give each other the news that it did not come.",
+            "bn": "তাবারী শব্দটিকে খুলে দেখান মুমিনদের মুখের কথা হিসেবে: আমরা এখানে ঢুকে পড়েছি, তাই আল্লাহ আমাদের আর কখনো আগুনের আযাব দেবেন না, এ নিরাপত্তা আমাদেরও, তোমাদেরও। কুরতুবীও এ মতটি কাছাকাছি ভাষায় আনেন: আল্লাহর আযাব থেকে আমাদেরও নিরাপত্তা, তোমাদেরও। এভাবে পড়লে সালাম শুধু ভদ্রতা থাকে না। যে বিপদকে তারা সবচেয়ে বেশি ভয় পেত তা পেছনে পড়ে গেছে, এ কথাই তারা একে অন্যকে জানায়। একই পরিণতির ভয়ে যে দুজন দিন কাটিয়েছে, তারাই এখন পরস্পরকে খবর দেয় যে সেই পরিণতি আসেনি।"
+          },
+          {
+            "en": "When the greeting is Allah's, the commentators hear the word doing what it says. Al-Baghawi writes that Allah greets them and keeps them safe from every harm. Al-Qurtubi gives two shades: He makes them safe from afflictions, or He gives them the good news of safety from all that is feared. Al-Muyassar sets the two side by side, peace, and security for them from the punishment of Allah. When we say salam to a friend we are asking for a safety we cannot hand over. Here He who says it also gives it.",
+            "bn": "সালাম যখন আল্লাহর পক্ষ থেকে, তখন তাফসীরকারদের কথায় শব্দটি নিজের অর্থ নিজেই ঘটিয়ে দেয়। বাগাভী লেখেন, আল্লাহ তাদের সালাম দেন আর সব রকম ক্ষতি থেকে নিরাপদ রাখেন। কুরতুবী দুটি দিক দেখান: তিনি তাদের বিপদ-আপদ থেকে বাঁচিয়ে রাখেন, অথবা ভয়ের সবকিছু থেকে নিরাপত্তার সুসংবাদ দেন। মুয়াসসার দুটি কথা পাশাপাশি রাখে, সালাম, আর আল্লাহর আযাব থেকে তাদের নিরাপত্তা। বন্ধুকে সালাম দিয়ে আমরা এমন নিরাপত্তা চাই, যা নিজের হাতে তুলে দেওয়ার সাধ্য আমাদের নেই। এখানে যিনি সালাম বলছেন, নিরাপত্তা দেওয়ার মালিকও তিনিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word Along the Whole Road",
+          "bn": "পুরো পথ জুড়ে একটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "The commentators bring two other verses here, 36:58 and 10:10. Some further verses, which they do not cite and which are offered only as parallels, use the same word. At 14:23 those who believed and did good are admitted to gardens where their greeting is peace. At 19:62 the people of the Garden hear no idle talk in it, only peace. At 56:25 and 56:26 they hear nothing vain and nothing sinful, only a saying: peace, peace. In these pictures of the Garden, the talk itself has become safe.",
+            "bn": "তাফসীরকারেরা এখানে আরও দুটি আয়াত আনেন, ৩৬:৫৮ আর ১০:১০। এর বাইরেও কয়েকটি আয়াতে একই শব্দ আছে। সেগুলো তাঁরা উল্লেখ করেননি, এখানে শুধু মিল দেখানোর জন্য আনা হলো। ১৪:২৩ আয়াতে ঈমানদার ও নেককারদের এমন বাগানে ঢোকানো হয়, যেখানে তাদের অভিবাদন সালাম। ১৯:৬২ আয়াতে জান্নাতবাসীরা সেখানে কোনো বাজে কথা শোনে না, শোনে শুধু সালাম। ৫৬:২৫ ও ৫৬:২৬ আয়াতে তারা অসার কথা শোনে না, গুনাহের কথাও না, শোনে শুধু সালাম, সালাম। জান্নাতের এসব ছবিতে মুখের কথাটাও নিরাপদ হয়ে গেছে।"
+          },
+          {
+            "en": "Angels say it too. At 16:32 they say peace be upon you to good people as they take them in death. At 39:73 the keepers of the Garden say it when its gates stand open, and at 13:23 and 13:24 angels say it to the patient as they come in from every gate. So the Qur'an has the word at death, at the entry and inside the Garden, three of the points where the commentators place the meeting of 33:44. That does not decide whose greeting our verse means. It shows how often this word waits on that road.",
+            "bn": "ফেরেশতারাও এ শব্দ বলেন। ১৬:৩২ আয়াতে নেক মানুষদের মৃত্যু দেওয়ার সময় তাঁরা বলেন, তোমাদের উপর সালাম। ৩৯:৭৩ আয়াতে জান্নাতের দরজা যখন খোলা, তখন তার রক্ষীরা সালাম বলেন। ১৩:২৩ ও ১৩:২৪ আয়াতে ফেরেশতারা প্রতিটি দরজা দিয়ে এসে ধৈর্যশীলদের সালাম দেন। তাহলে কুরআনে শব্দটি আছে মৃত্যুর সময়, জান্নাতে ঢোকার মুখে, আবার জান্নাতের ভেতরেও। ৩৩:৪৪ আয়াতের সাক্ষাৎকে তাফসীরকারেরা যেসব জায়গায় রাখেন, এ তিনটি তার মধ্যেই পড়ে। এতে ঠিক হয়ে যায় না যে আমাদের আয়াতে সালামটা কার। তবে বোঝা যায়, ওই পথে এ শব্দ কতবার অপেক্ষা করে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Prepared Already, and Called Noble",
+          "bn": "আগেই তৈরি, নাম তার সম্মানজনক"
+        },
+        "p": [
+          {
+            "en": "Then comes the second promise: wa-a'adda lahum ajran kariman, and He has prepared for them a noble reward. The verse says has prepared, not will prepare. The same wording of a reward already prepared stands earlier in the surah, at 33:29 for those of the Prophet's ﷺ wives who do good, and at 33:35 for the believing men and women; there the reward is called great. Here it is called karim, noble. The surah has used that adjective once before, for the noble provision promised to his wives at 33:31.",
+            "bn": "এরপর দ্বিতীয় প্রতিশ্রুতি: ওয়া আআদ্দা লাহুম আজরান কারীমা, আর তিনি তাদের জন্য তৈরি রেখেছেন সম্মানজনক প্রতিদান। আয়াত বলছে তৈরি রেখেছেন, তৈরি করবেন নয়। তৈরি রাখা প্রতিদানের এই কথা সূরায় আগেও এসেছে। ৩৩:২৯ আয়াতে নবী ﷺ-এর সেই স্ত্রীদের জন্য যাঁরা নেক কাজ করেন, আর ৩৩:৩৫ আয়াতে মুমিন পুরুষ ও নারীদের জন্য। সেখানে প্রতিদানকে বলা হয়েছে মহা প্রতিদান। এখানে বলা হলো কারীম, সম্মানজনক। এ বিশেষণ সূরায় আগে একবারই এসেছে, ৩৩:৩১ আয়াতে, তাঁর স্ত্রীদের জন্য সম্মানজনক রিযিকের প্রতিশ্রুতিতে।"
+          },
+          {
+            "en": "What is it? Qatada's answer, in at-Tabari, is the Garden, and at-Tabari calls it a reward for their obedience to Him in this world. Al-Baghawi and al-Muyassar also say the Garden. Ibn Kathir opens the word out: the Garden and what it holds of food and drink, clothing and homes, spouses, delights and sights, and what no eye has seen, no ear has heard and no human heart has imagined. He names no source for that last phrase here. It matches a hadith in al-Bukhari (3244), whose wording is given in the reflection on 4:67.",
+            "bn": "সেটা কী? তাবারীর তাফসীরে কাতাদার উত্তর: জান্নাত। তাবারী বলেন, দুনিয়ায় তারা আল্লাহর যে আনুগত্য করেছে, এ তারই প্রতিদান। বাগাভী আর মুয়াসসারও বলে জান্নাত। ইবন কাসীর কথাটি আরও খুলে বলেন: জান্নাত, আর সেখানকার খাবার ও পানীয়, পোশাক ও ঘরবাড়ি, জীবনসঙ্গী, স্বাদ-আনন্দ আর দেখার মতো দৃশ্য, আর এমন কিছু যা কোনো চোখ দেখেনি, কোনো কান শোনেনি, কোনো মানুষের মনে যার কল্পনাও আসেনি। শেষ কথাটির কোনো সূত্র তিনি এখানে দেননি। বুখারীর একটি হাদীসের (৩২৪৪) সঙ্গে তা মিলে যায়, যার ভাষা আছে ৪:৬৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "As-Sa'di's list begins elsewhere. He names winning the pleasure of their Lord, His greeting, listening to His majestic speech, seeing His beautiful face, and gaining the great reward, whose true nature no one knows except the One who gave it to them. In that list the greeting is no mere welcome at the door before the reward begins. It is counted among the gifts themselves. Whoever thinks of Paradise only as gardens and comfort has left out what as-Sa'di puts first: that Allah is pleased with them, and greets them.",
+            "bn": "সা'দীর তালিকা শুরু হয় অন্য জায়গা থেকে। তিনি বলেন রবের সন্তুষ্টি পাওয়ার কথা, তাঁর সালাম, তাঁর মহিমাময় কথা শোনা, তাঁর সুন্দর চেহারা দেখা, আর সেই বিরাট প্রতিদান পাওয়া, যার আসল রূপ কেউ জানে না, জানেন শুধু তিনি যিনি তা দিয়েছেন। এ তালিকায় সালাম মানে প্রতিদান শুরুর আগে দরজায় দাঁড়িয়ে একটু অভ্যর্থনা নয়। সালাম নিজেই একটি উপহার। জান্নাত বলতে যে শুধু বাগান আর আরাম বোঝে, সা'দী যা সবার আগে রেখেছেন সেটাই তার হিসাব থেকে বাদ পড়ে যায়: আল্লাহ তাদের উপর সন্তুষ্ট, আর তিনি তাদের সালাম দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Greeting Him, Then Greeting Others",
+          "bn": "আগে তাঁকে, তারপর মানুষকে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse. A general narration brings its two words, greeting and peace, into our daily prayer. Sahih al-Bukhari (7381) has it: Narrated `Abdullah: We used to pray behind the Prophet (ﷺ) and used to say: \"As-Salamu 'Al-Allah. The Prophet (ﷺ) said, \"Allah himself is As-Salam (Name of Allah), so you should say: 'at-Tahiyatu lil-lahi was-sala-watu wattaiyibatu, as-salamu `alaika aiyyuha-n-nabiyyu wa rahmatu-l-lahi wa barakatuhu, as-salamu `alaina wa `ala `ibadi-l-lahi as-salihin. Ashhadu an la ilaha il-lallah, wa ash-hadu anna Muhammadan `abduhu wa rasuluhu.\"'",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জোড়েনি। তবে একটি সাধারণ বর্ণনায় আয়াতের দুটি শব্দ, তাহিয়্যা আর সালাম, আমাদের প্রতিদিনের নামাযে এসে মেলে। সহীহ বুখারীতে (৭৩৮১) আবদুল্লাহ (রাঃ) বলেন: আমরা নবী ﷺ-এর পেছনে নামায পড়তাম আর বলতাম, আসসালামু আলাল্লাহ। নবী ﷺ বললেন, \"আল্লাহ নিজেই আস-সালাম। তোমরা বরং বলো: আত্তাহিয়্যাতু লিল্লাহি ওয়াস সালাওয়াতু ওয়াত্তাইয়্যিবাত, আসসালামু আলাইকা আইয়্যুহান নাবিয়্যু ওয়া রাহমাতুল্লাহি ওয়া বারাকাতুহ, আসসালামু আলাইনা ওয়া আলা ইবাদিল্লাহিস সালিহীন। আশহাদু আল্লা ইলাহা ইল্লাল্লাহ, ওয়া আশহাদু আন্না মুহাম্মাদান আবদুহু ওয়া রাসূলুহ।\""
+          },
+          {
+            "en": "Peace, then, is not something servants wish upon Allah, for He Himself is As-Salam. Greetings are offered to Him, and peace is asked for the Prophet ﷺ, for ourselves and for His righteous servants. Set beside 33:44, the direction is worth noticing. In the prayer it is the servant who brings greetings to Allah. On the day of meeting, in the reading Ibn Kathir prefers, it is Allah who greets the servant. The commentaries read here do not make this link; it is this article's own reflection, offered only as a thought to carry into the next prayer.",
+            "bn": "তাহলে সালাম এমন কিছু নয় যা বান্দা আল্লাহর জন্য কামনা করবে, কারণ তিনি নিজেই আস-সালাম। তাহিয়্যা নিবেদন করা হয় তাঁর কাছে, আর সালাম চাওয়া হয় নবী ﷺ-এর জন্য, আমাদের জন্য, তাঁর নেক বান্দাদের জন্য। ৩৩:৪৪ আয়াতের পাশে রাখলে দিকটা চোখে পড়ে। নামাযে বান্দা আল্লাহর কাছে তাহিয়্যা নিয়ে যায়। আর সাক্ষাতের দিন, ইবন কাসীর যে অর্থকে এগিয়ে রাখেন সে অনুযায়ী, আল্লাহ বান্দাকে সালাম দেন। এখানে পড়া তাফসীরগুলো এ সম্পর্ক টানেনি। এটি এ লেখার নিজের ভাবনা, শুধু পরের নামাযে সঙ্গে নেওয়ার মতো একটি কথা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an closes with a note: from this verse, when Muslims meet, their greeting should be assalamu 'alaykum, whether the older says it to the younger or the younger to the older. That is where the verse comes within reach. The day of meeting is not ours to hurry, but the word is already ours to give. To say it first to someone we have been avoiding, and then to let that person be safe from our tongue and our temper, is a small rehearsal for the day we hope to hear it.",
+            "bn": "মাআরিফুল কুরআন শেষে একটি কথা যোগ করে: এ আয়াত থেকে বোঝা যায়, মুসলমানদের দেখা হলে তাদের অভিবাদন হওয়া উচিত আসসালামু আলাইকুম, বড় ছোটকে বলুক বা ছোট বড়কে। আয়াতটি এখানেই আমাদের নাগালে আসে। সাক্ষাতের দিন এগিয়ে আনা আমাদের হাতে নেই, কিন্তু শব্দটি দেওয়া এখনই আমাদের হাতে আছে। যাকে এড়িয়ে চলছি তাকে আগে সালাম দেওয়া, তারপর আমার জবান আর মেজাজ থেকে তাকে নিরাপদ রাখা, এ হলো সেই দিনের ছোট্ট প্রস্তুতি, যেদিন এ শব্দ আমরা নিজেরা শুনতে চাই।"
+          }
+        ]
+      }
+    ]
+  },
   "33:45": {
     "sections": [
       {
