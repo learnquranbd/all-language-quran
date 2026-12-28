@@ -15667,6 +15667,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:184": {
+    "sections": [
+      {
+        "h": {
+          "en": "Few Enough to Count",
+          "bn": "হাতে গোনা কয়েকটা দিন"
+        },
+        "p": [
+          {
+            "en": "Ayyaman ma'dudat: numbered days. The duty announced in 2:183 is given a size before it is given a name. As-Sa'di hears reassurance in the phrase: the days are few, and as easy as can be. The abridged Ibn Kathir gives a reason for the fixed number, that fasting should not weigh on hearts until their resolve weakens. At-Tabari explains ma'dudat as days whose total and hours are kept in reckoning. What can be counted can also be finished.",
+            "bn": "আইয়ামাম মা'দূদাত: গোনা কয়েকটি দিন। ২:১৮৩ আয়াতে যে ফরজের ঘোষণা এসেছে, নাম জানানোর আগে তার পরিমাণটা জানিয়ে দেওয়া হলো। সা'দী এ কথায় সান্ত্বনা শোনেন: দিনগুলো অল্প, আর খুবই সহজ। দিনের সংখ্যা কেন বাঁধা, ইবন কাসীরের সংক্ষিপ্ত সংস্করণে তার একটা কারণ আছে: রোজা যেন মনের উপর ভারী হয়ে মানুষের হিম্মত কমিয়ে না দেয়। তাবারীর ব্যাখ্যায় মা'দূদাত মানে যে দিনের সংখ্যা আর সময় হিসাব করে রাখা। যা গোনা যায়, তা শেষও করা যায়।"
+          },
+          {
+            "en": "Which days are they? At-Tabari relates from 'Ata, Qatadah and, in a report, Ibn 'Abbas (RA) that three days of every month were prescribed before Ramadan. Others held that those three were voluntary and that the numbered days were always Ramadan. He chooses this, since no report strong enough to settle the matter shows another fast being made obligatory and then lifted. Al-Qurtubi and the Muyassar also read Ramadan; al-Baghawi records both. The early stages are told in the article on 2:183.",
+            "bn": "কোন দিন এগুলো? তাবারী আতা, কাতাদাহ আর এক বর্ণনায় ইবন আব্বাস (রাঃ) থেকে আনেন, রমজানের আগে প্রতি মাসে তিনটি রোজা ফরজ ছিল। অন্যদের মতে ওই তিনটি ছিল নফল, আর গোনা দিন বলতে শুরু থেকেই রমজান। তাবারী এ মতটিই নেন। তাঁর যুক্তি, আরেকটি রোজা ফরজ হয়ে পরে রহিত হয়েছে, এমন কথা প্রমাণ করার মতো কোনো বর্ণনা আসেনি। কুরতুবী ও মুয়াসসারও এখানে রমজানই পড়েন, বাগাভী দুটি মতই জানান। শুরুর ধাপগুলোর কথা আছে ২:১৮৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Exception Comes Early",
+          "bn": "ছাড়ের কথা এল আগেভাগেই"
+        },
+        "p": [
+          {
+            "en": "Before asking anything more, the verse makes room. Fa-man kana minkum maridan aw 'ala safar: whoever of you is ill or on a journey, then a count of other days. Al-Qurtubi hears words left unsaid: and breaks the fast. He separates two states of illness. In the first a person cannot fast at all, and must break it. In the second he could fast, but with harm and hardship; for him breaking it is recommended, and only someone ignorant, al-Qurtubi says, would fast.",
+            "bn": "আর কিছু চাওয়ার আগেই আয়াতটি জায়গা করে দেয়। ফামান কানা মিনকুম মারীদান আও আলা সাফার: তোমাদের যে অসুস্থ বা সফরে, সে অন্য দিনে গুনে নেবে। কুরতুবী এখানে একটি না-বলা কথা ধরেন: 'আর রোজা ভাঙে'। অসুস্থতার দুটি অবস্থা তিনি আলাদা করেন। প্রথম অবস্থায় মানুষ একেবারেই রোজা রাখতে পারে না, তখন রোজা ভাঙা তার জন্য ওয়াজিব। দ্বিতীয় অবস্থায় রাখতে পারে, তবে ক্ষতি আর কষ্ট সয়ে। তার জন্য রোজা ভাঙা মুস্তাহাব, আর কুরতুবীর ভাষায়, না-জানা লোক ছাড়া কেউ এ অবস্থায় রোজা রাখে না।"
+          },
+          {
+            "en": "How ill is ill? The answers are set out in the article on 2:185, but al-Qurtubi tells a story here. Al-Bukhari fell slightly ill in Nishapur during Ramadan, and Ishaq ibn Rahuyah came with some companions to visit. Had he broken his fast? Yes, he said. Ishaq replied that he had feared he would be too weak to accept the concession. Al-Bukhari then passed on what 'Ata said when asked which illness allows it: any illness at all, as Allah said. Others, al-Qurtubi notes, asked for more than that.",
+            "bn": "কতটা অসুখ হলে অসুস্থ বলা যায়? জবাবগুলো আছে ২:১৮৫ আয়াতের আলোচনায়, তবে কুরতুবী এখানে একটা ঘটনা শোনান। রমজানে নিশাপুরে বুখারীর হালকা অসুখ হলো। ইসহাক ইবন রাহূয়াহ কয়েকজন সঙ্গী নিয়ে দেখতে এলেন। জিজ্ঞেস করলেন, রোজা ভেঙেছেন? বুখারী বললেন, হ্যাঁ। ইসহাক বললেন, আমার ভয় ছিল আপনি ছাড়টুকু নিতে দুর্বল হয়ে পড়বেন। বুখারী তখন আতার কথা শোনালেন। কোন অসুখে রোজা ভাঙা যায়, এ প্রশ্নে আতা বলেছিলেন: যেকোনো অসুখে, আল্লাহ যেমন বলেছেন। কুরতুবী এও জানান, অন্যরা এর চেয়ে বেশি শর্ত দিয়েছেন।"
+          },
+          {
+            "en": "On travel, Ma'arif al-Qur'an notices the phrasing. The verse does not say musafir, traveller; it says 'ala safar, on a journey, so leaving the house is not enough. How long the journey must be the verse does not say, and the jurists al-Qurtubi lists differed widely. As-Sa'di names what the two cases share: hardship, in most instances, and so Allah gave them leave.",
+            "bn": "সফরের বেলায় মাআরিফুল কুরআন শব্দচয়নটা খেয়াল করে। আয়াতে 'মুসাফির' বলা হয়নি, বলা হয়েছে 'আলা সাফার', সফরের উপর আছে এমন। তাই শুধু ঘর থেকে বেরোলেই হয় না। সফর কত লম্বা হতে হবে, আয়াত তা বলেনি, আর কুরতুবী যেসব ফকিহের কথা আনেন তাঁদের মত অনেক রকম। দুই অবস্থার মিলটা সা'দী ধরিয়ে দেন: বেশির ভাগ সময়ে দুটিতেই কষ্ট থাকে, তাই আল্লাহ ছাড় দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nobody Blamed the Other",
+          "bn": "কেউ কাউকে দোষ দেয়নি"
+        },
+        "p": [
+          {
+            "en": "Does the verse then oblige a traveller to break the fast? Some read it so, al-Qurtubi reports: other days are due from him, nothing is left unsaid, and a fast on the road does not count. The majority supply the words and breaks the fast, so that days are owed only by someone who did. Al-Qurtubi calls this the sound reading. Which choice is better, with Hamzah's (RA) question about it, belongs to the article on 2:185.",
+            "bn": "তাহলে কি মুসাফিরকে রোজা ভাঙতেই হবে? কুরতুবী জানান, কেউ কেউ এভাবেই পড়েছেন: অন্য দিনে রোজা তার উপর এমনিতেই পাওনা, বাক্যে কোনো কথা উহ্য নেই, আর সফরে রাখা রোজা রোজা হিসেবে ধরা হবে না। অধিকাংশ আলিম 'আর রোজা ভাঙে' কথাটুকু উহ্য ধরেন। তাই যে রোজা ভেঙেছে, শুধু তার উপরই দিনগুলো বাকি থাকে। কুরতুবী একেই সঠিক বলেন। কোনটা উত্তম, আর এ নিয়ে হামযা (রাঃ)-এর প্রশ্ন, সে কথা ২:১৮৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "His evidence is a memory of Anas (RA), which al-Bukhari records (1947): \"We used to travel with the Prophet (ﷺ) and neither did the fasting persons criticize those who were not fasting, nor did those who were not fasting criticize the fasting ones.\" Both groups had the same leave on the same road. One took it, the other did not, and neither found fault. The journey on which the Prophet ﷺ himself broke his fast is in the article on 2:185.",
+            "bn": "তাঁর দলিল আনাস (রাঃ)-এর একটি স্মৃতি, যা বুখারী বর্ণনা করেছেন (১৯৪৭): \"আমরা নবী ﷺ-এর সঙ্গে সফর করতাম। রোজাদার রোজা না-রাখা লোককে দোষ দিত না, রোজা না-রাখা লোকও রোজাদারকে দোষ দিত না।\" (আমাদের অনুবাদ) একই পথে একই ছাড় ছিল দুই দলের সামনে। এক দল তা নিয়েছে, আরেক দল নেয়নি, আর কেউ কারও দোষ ধরেনি। যে সফরে নবী ﷺ নিজে রোজা ভেঙেছিলেন, তার কথা আছে ২:১৮৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Owed by the Day",
+          "bn": "যে কয়দিন বাকি, সে কয়দিনই"
+        },
+        "p": [
+          {
+            "en": "Fa-'iddatun min ayyamin ukhar: a number, out of other days. Suppose a town fasts 29 days while a man there lies ill all month; what does he owe? Most scholars say 29, al-Qurtubi reports, while al-Hasan ibn Salih and others said a month for a month, whatever its length. He quotes the reply that Allah said a count, not a month. As-Sa'di reads the wording the same way and finds a kindness in it too: short, cool days may stand in for long, hot ones.",
+            "bn": "ফাইদ্দাতুম মিন আইয়ামিন উখার: অন্য দিন থেকে একটা সংখ্যা। ধরুন, কোনো শহরে ২৯ দিন রোজা হলো, আর সেখানকার এক লোক সারা মাস অসুস্থ ছিল। তার কয়টা রোজা বাকি? কুরতুবী জানান, অধিকাংশ আলিমের মতে ২৯টি। হাসান ইবন সালিহ ও আরও কেউ কেউ বলেছেন মাসের বদলে মাস, দিন যত হোক। এর জবাবে কুরতুবী একটি কথা আনেন: আল্লাহ 'সংখ্যা' বলেছেন, 'মাস' বলেননি। সা'দীও শব্দটি থেকে তা-ই বোঝেন, আর তাতে একটা দয়াও দেখেন: লম্বা গরমের দিনের বদলে ছোট ঠান্ডা দিনেও কাজা রাখা যায়।"
+          },
+          {
+            "en": "By when? The words range over all times, al-Qurtubi says, without fixing any. He cites 'A'ishah (RA), whose words al-Bukhari records (1950): \"Sometimes I missed some days of Ramadan, but could not fast in lieu of them except in the month of Sha'ban.\" A narrator, Yahya, explains that she was occupied with the Prophet ﷺ. Still, al-Qurtubi recommends hurrying, in case death comes first. Ma'arif al-Qur'an adds that the days fall due only when the sick recover or the traveller returns, and lives long enough to fast them.",
+            "bn": "কবের মধ্যে? কুরতুবী বলেন, কথাটা সব সময়ের জন্য খোলা, কোনো সময় বেঁধে দেওয়া হয়নি। তিনি আয়েশা (রাঃ)-এর কথা আনেন, যা বুখারী বর্ণনা করেছেন (১৯৫০): \"আমার উপর রমজানের রোজা বাকি থাকত, কিন্তু শাবান ছাড়া তা কাজা করতে পারতাম না।\" (আমাদের অনুবাদ) বর্ণনাকারী ইয়াহইয়া কারণটা বলেন: নবী ﷺ-কে নিয়ে তাঁর ব্যস্ততা। তবু কুরতুবী তাড়াতাড়ি করাকে মুস্তাহাব বলেন, পাছে মৃত্যু আগে এসে যায়। মাআরিফুল কুরআন যোগ করে, অসুস্থ মানুষ সেরে উঠলে বা মুসাফির ফিরে এলে, আর রোজাগুলো রাখার মতো সময় বেঁচে থাকলে তবেই তা পাওনা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Choice in the Beginning",
+          "bn": "শুরুর দিনের সেই সুযোগ"
+        },
+        "p": [
+          {
+            "en": "Then comes the clause the commentators discuss most: wa-'ala alladhina yutiqunahu fidyatun ta'amu miskin. At its plainest it says that those who are able to fast owe a ransom, the food of a poor person. Able, and yet a ransom? Many explain it as a stage. People were not used to fasting, al-Baghawi says, and so that it would not be too hard Allah let them choose between fasting and feeding. As-Sa'di describes the wise Lord leading them up by degrees, along the easiest road.",
+            "bn": "এরপর সেই বাক্য, যা নিয়ে তাফসীরকারেরা সবচেয়ে বেশি কথা বলেছেন: ওয়া আলাল্লাযীনা ইউতীকূনাহু ফিদইয়াতুন তাআমু মিসকীন। সরল অর্থ দাঁড়ায়, যারা রোজা রাখতে সক্ষম তাদের উপর ফিদইয়া, এক মিসকীনের খাবার। সক্ষম, তবু ফিদইয়া? অনেকে একে একটা ধাপ হিসেবে বোঝেন। বাগাভী বলেন, মানুষ তখন রোজায় অভ্যস্ত ছিল না। তাদের কষ্ট যেন বেশি না হয়, তাই আল্লাহ রোজা রাখা আর খাওয়ানোর মধ্যে বেছে নেওয়ার সুযোগ দেন। সা'দীর ভাষায়, প্রজ্ঞাময় রব তাদের ধাপে ধাপে, সবচেয়ে সহজ পথে তুলে এনেছেন।"
+          },
+          {
+            "en": "Two Companions are quoted for this in Sahih al-Bukhari. Salamah ibn al-Akwa' (RA) says that once the clause was revealed, \"it was permissible for one to give a ransom and give up fasting, till the Verse succeeding it was revealed and abrogated it.\" (4507) Ibn 'Umar (RA) is briefer: \"This Verse is abrogated.\" (4506) Al-Baghawi calls it the view of most. What ended the choice, they say, is the command in 2:185 to fast the month. Ibrahim, in one report from at-Tabari, names instead the closing words of this very verse.",
+            "bn": "এ মতের পক্ষে সহীহ বুখারীতে দুজন সাহাবীর কথা আছে। সালামাহ ইবনুল আকওয়া (রাঃ) বলেন (৪৫০৭), বাক্যটি নাযিল হওয়ার পর \"যে রোজা না রেখে ফিদইয়া দিতে চাইত, সে তা করত। শেষে এর পরের আয়াত নাযিল হয়ে একে রহিত করে দিল।\" (আমাদের অনুবাদ) ইবন উমর (রাঃ) আরও সংক্ষেপে বলেন (৪৫০৬): \"এটি রহিত।\" (আমাদের অনুবাদ) বাগাভী একে অধিকাংশের মত বলেন। তাঁদের মতে সুযোগটা শেষ হয়েছে ২:১৮৫ আয়াতে মাসভর রোজার হুকুমে। তাবারীর একটি বর্ণনায় ইবরাহীম বরং এই আয়াতেরই শেষ কথাগুলোর নাম নেন।"
+          },
+          {
+            "en": "At-Tabari argues for this side. The pronoun in yutiqunahu goes back to the fast, he says, so the clause speaks of people who can fast. Yet Muslims are agreed that a healthy man at home, able to fast Ramadan, may not leave it and feed someone instead. The clause must therefore have been lifted. The accounts from the Companions, he adds, support this.",
+            "bn": "তাবারী এ পক্ষেই যুক্তি দেন। তাঁর কথা, 'ইউতীকূনাহু' শব্দের সর্বনাম ফিরে যায় রোজার দিকে, তাই বাক্যটি রোজা রাখতে সক্ষম মানুষের কথাই বলছে। অথচ মুসলিমরা একমত, নিজের এলাকায় থাকা যে সুস্থ পুরুষ রমজানের রোজা রাখতে পারে, সে রোজা ছেড়ে বদলে কাউকে খাওয়াতে পারে না। অতএব বাক্যটি রহিত। তিনি যোগ করেন, সাহাবীদের বর্ণনাগুলোও এর পক্ষে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Another View: Never Lifted",
+          "bn": "অন্য মতে, রহিত নয়"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Abbas (RA) says otherwise in al-Bukhari (4505): \"This Verse is not abrogated, but it is meant for old men and old women who have no strength to fast, so they should feed one poor person for each day of fasting (instead of fasting).\" Here the verb is heard as managing a thing only with strain, a gloss at-Tabari also gives from him. Al-Baghawi reports a group who read: those who were able when young, then lost the strength in old age. The Muyassar explains it of the very old and of the sick with no hope of recovery.",
+            "bn": "বুখারীতে ইবন আব্বাস (রাঃ) অন্য কথা বলেন (৪৫০৫): \"এটি রহিত নয়। এ হলো সেই বৃদ্ধ পুরুষ ও বৃদ্ধা নারীর জন্য, যারা রোজা রাখতে পারে না। তারা প্রতিটি দিনের বদলে একজন মিসকীনকে খাওয়াবে।\" (আমাদের অনুবাদ) এ পক্ষে ক্রিয়াটির অর্থ ধরা হয় খুব কষ্টে কোনো কিছু করা। তাবারীও তাঁর থেকে এ অর্থ আনেন। বাগাভী এক দল আলিমের কথা জানান, যাঁরা পড়েন: যৌবনে যারা পারত, পরে বার্ধক্যে সে শক্তি হারিয়েছে। মুয়াসসারের ব্যাখ্যায় এরা অতি বৃদ্ধ, আর সেই অসুস্থ যার সেরে ওঠার আশা নেই।"
+          },
+          {
+            "en": "A third account stands between them. Qatadah said the clause was a leave for old people who could still fast; 2:185 ended it for them, and scholars held that it remained for those who cannot. Reports from Ibn 'Abbas (RA) himself go more than one way: at-Tabari has him describing a leave later lifted from old people who are able, and also has him saying that the verse was not abrogated.",
+            "bn": "মাঝখানে আছে তৃতীয় একটি বিবরণ। কাতাদাহ বলেন, এ ছিল সেই বুড়ো মানুষদের ছাড়, যারা তখনো রোজা রাখতে পারত। ২:১৮৫ তাদের বেলায় ছাড়টি তুলে নেয়, আর আলিমদের মতে যারা একেবারেই পারে না তাদের জন্য তা থেকে যায়। খোদ ইবন আব্বাস (রাঃ) থেকেও বর্ণনা একরকম নয়। তাবারীতে তিনি এক জায়গায় বলেন, সক্ষম বৃদ্ধদের ছাড় পরে উঠে গেছে। আরেক জায়গায় বলেন, আয়াতটি রহিত নয়।"
+          },
+          {
+            "en": "How far apart are they? Al-Qurtubi accepts both, abrogated and not abrogated, and suggests that abrogation may here mean narrowing, since the earlier scholars often used the word so. Ibn Kathir's summary is that the choice is gone for the healthy person at home, while someone very old who cannot fast may leave it, with no days to make up. All three accounts are set down here with those who held them. This article takes no position among them, and nothing in it is a ruling.",
+            "bn": "মতগুলোর মধ্যে দূরত্ব কতটা? রহিত আর রহিত নয়, কুরতুবী দুটি কথাই মেনে নেন। তাঁর ধারণা, এখানে 'রহিত' মানে হতে পারে বিধানটিকে সীমিত করা, কারণ আগের যুগের আলিমরা শব্দটি প্রায়ই এ অর্থে বলতেন। ইবন কাসীরের সারকথা, নিজের এলাকায় থাকা সুস্থ মানুষের জন্য সেই সুযোগ আর নেই। আর যে অতি বৃদ্ধ রোজা রাখতে পারেন না, তিনি তা ছাড়তে পারেন, তাঁর কাজাও নেই। যাঁরা যা বলেছেন, তাঁদের নামসহ তিনটি বিবরণই এখানে রাখা হলো। এ লেখা কোনো পক্ষ নেয় না, আর এর কোনো কথাই ফতোয়া নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Bowl for Thirty Guests",
+          "bn": "তিরিশ মেহমানের জন্য এক গামলা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir quotes al-Bukhari: when Anas (RA) had grown old he left the fast for a year or two and fed a poor person bread and meat each day. Another account has him preparing a bowl of tharid, bread in broth, and calling thirty poor people to eat. Must the very old feed someone? Ibn 'Abbas, Anas and Abu Hurayrah (RA) said so, al-Qurtubi reports; Rabi'ah and Malik said nothing is due, though Malik liked it. That they may leave the fast, he says, is agreed.",
+            "bn": "ইবন কাসীর বুখারীর কথা আনেন: আনাস (রাঃ) বুড়ো হওয়ার পর এক-দুই বছর রোজা ছেড়ে প্রতিদিন একজন মিসকীনকে রুটি আর গোশত খাইয়েছেন। আরেক বর্ণনায় তিনি এক গামলা সারীদ, মানে ঝোলে ভেজানো রুটি, তৈরি করে তিরিশজন মিসকীনকে ডেকে খাওয়ান। অতি বৃদ্ধের কি খাওয়াতেই হবে? কুরতুবী জানান, ইবন আব্বাস, আনাস ও আবূ হুরাইরা (রাঃ) বলেছেন, হ্যাঁ। রাবীআহ ও মালিকের মতে কিছুই ওয়াজিব নয়, তবে মালিক তা পছন্দ করতেন। তাঁরা যে রোজা ছাড়তে পারেন, কুরতুবীর ভাষায় এতে সবাই একমত।"
+          },
+          {
+            "en": "On pregnant and nursing women who fear for themselves or their children, Ibn Kathir finds much disagreement: make up and feed, feed only, make up only, or neither. At-Tabari discusses a hadith that at-Tirmidhi records (715) and grades hasan, from another Anas ibn Malik, of Banu 'Abdullah ibn Ka'b: \"Indeed Allah Most High lifted (the fast and) half of the Salat from the traveler, and (He lifted) the fast - or fasting - from the pregnant person, or the breast-feeding person.\" If sound, at-Tabari says, it means until they are able. For her own case a woman should ask a scholar and her doctor.",
+            "bn": "গর্ভবতী ও দুধ খাওয়ানো মা যদি নিজের বা সন্তানের ক্ষতির ভয় করেন? ইবন কাসীর এখানে অনেক মতভেদ দেখেন: কাজাও করবেন, খাওয়াবেনও; শুধু খাওয়াবেন; শুধু কাজা করবেন; কোনোটিই নয়। তাবারী এখানে একটি হাদিস নিয়ে কথা বলেন, যা তিরমিযী বর্ণনা করে (৭১৫) হাসান বলেছেন। বর্ণনাকারী বনু আবদুল্লাহ ইবন কা'বের এক লোক, তাঁর নামও আনাস ইবন মালিক: \"আল্লাহ তাআলা মুসাফিরের উপর থেকে রোজা ও অর্ধেক নামাজ তুলে নিয়েছেন, আর গর্ভবতী বা দুধ খাওয়ানো নারীর উপর থেকে রোজা।\" (আমাদের অনুবাদ) তাবারী বলেন, বর্ণনাটি সহীহ হলে এর মানে, যতদিন তাঁরা সক্ষম না হন। নিজের বেলায় কী করণীয়, একজন মা তা জেনে নেবেন আলিমের কাছে, আর নিজের ডাক্তারের কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Another Place at the Table",
+          "bn": "দস্তরখানে আরেকজনের জায়গা"
+        },
+        "p": [
+          {
+            "en": "Fa-man tatawwa'a khayran fa-huwa khayrun lah: whoever does good of his own accord, it is better for him. Which good? Feeding another poor person, said Ibn 'Abbas (RA), Tawus and as-Suddi. More food for the same person, said Mujahid. Fasting as well as paying the ransom, said Ibn Shihab. At-Tabari keeps them all: Allah left the word good general and did not single out some kinds of it, and each of these is a good freely given.",
+            "bn": "ফামান তাতাওওয়াআ খাইরান ফাহুওয়া খাইরুল্লাহ: যে নিজের খুশিতে ভালো কিছু করে, তা তার জন্য আরও ভালো। কোন ভালো? ইবন আব্বাস (রাঃ), তাউস ও সুদ্দী বলেন, আরও একজন মিসকীনকে খাওয়ানো। মুজাহিদ বলেন, সেই একই মানুষকে বেশি খাবার দেওয়া। ইবন শিহাব বলেন, ফিদইয়ার সঙ্গে রোজাও রাখা। তাবারী সবগুলোই রাখেন: আল্লাহ 'ভালো' কথাটি খোলা রেখেছেন, কোনো এক ধরনের ভালোকে আলাদা করেননি, আর এর প্রতিটিই খুশিমনে করা ভালো কাজ।"
+          },
+          {
+            "en": "Look at what the ransom is made of. Fidyah, at-Tabari explains, is what is given in exchange for a thing, and here the exchange is ta'amu miskin, the food of a person in need, whom the Muyassar describes as lacking enough to cover his wants. A day somebody could not fast becomes a day somebody else eats. How much is due the commentators also discuss, and they differ.",
+            "bn": "ফিদইয়া কী দিয়ে হয়, দেখুন। তাবারীর ব্যাখ্যায় ফিদইয়া মানে কোনো কিছুর বদলে যা দেওয়া হয়। এখানে সেই বদল হলো তাআমু মিসকীন, অভাবী মানুষের খাবার। মুয়াসসারের ভাষায় মিসকীন সে, যার হাতে প্রয়োজন মেটানোর মতো যথেষ্ট নেই। একজন যেদিন রোজা রাখতে পারল না, সেদিন আরেকজনের পেটে খাবার গেল। কতটুকু দিতে হবে, তাফসীরকারেরা তা নিয়েও কথা বলেছেন, আর তাঁদের মত এক নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better for You, Meaning Whom?",
+          "bn": "উত্তম, কিন্তু কার জন্য?"
+        },
+        "p": [
+          {
+            "en": "Wa-an tasumu khayrun lakum: and that you fast is better for you. Said to whom? On the first reading, to those who had the choice: at-Tabari, like Ibn Shihab, takes it to mean that fasting is better than leaving it and paying. Others, al-Baghawi says, apply it to an old person who takes on the fast despite the strain. Al-Qurtubi records a further view: fasting on a journey, or in an illness that is not hard to bear.",
+            "bn": "ওয়া আন তাসূমূ খাইরুল্লাকুম: আর রোজা রাখাই তোমাদের জন্য উত্তম। কাদের বলা হলো? প্রথম পাঠে, যাদের বেছে নেওয়ার সুযোগ ছিল তাদের। ইবন শিহাবের মতো তাবারীও অর্থ করেন: রোজা ছেড়ে ফিদইয়া দেওয়ার চেয়ে রোজা রাখা উত্তম। বাগাভী জানান, অন্যরা কথাটা ধরেন সেই বৃদ্ধের বেলায়, যিনি কষ্ট হলেও রোজা রাখেন। কুরতুবী আরও একটি মত আনেন: সফরে রোজা রাখা, কিংবা এমন অসুখে যা কষ্টকর নয়।"
+          },
+          {
+            "en": "None of these turns the line into a stick for the sick. It stands in a verse that has just given them leave, and al-Qurtubi, as we saw, would have a person whom fasting harms break the fast. Someone who cannot fast has not been shut out of the good: the same verse speaks of other days, and of another person's meal.",
+            "bn": "এর কোনোটিই কথাটাকে অসুস্থ মানুষের জন্য লাঠি বানায় না। যে আয়াতে কথাটা আছে, সে আয়াতই একটু আগে তাদের ছাড় দিয়েছে। আর আমরা দেখেছি, রোজা যার ক্ষতি করে, কুরতুবী তাকে রোজা ভাঙতে বলেন। যে রোজা রাখতে পারে না, ভালোর দরজা তার জন্য বন্ধ হয়ে যায়নি। এই আয়াতেই আছে অন্য দিনের কথা, আছে আরেকজনের মুখে খাবার তুলে দেওয়ার কথা।"
+          },
+          {
+            "en": "In kuntum ta'lamun: if only you knew. At-Tabari completes it: if you knew which of the two is better for you. The Muyassar: if you knew the great merit fasting has with Allah. Al-Qurtubi hears a nudge: know this, and fast. No commentary read here gives the verse an occasion of its own; Salamah (RA) describes how people lived by it. The days are numbered and the exceptions named. What is left to me is honesty about where I stand.",
+            "bn": "ইন কুনতুম তা'লামূন: যদি তোমরা জানতে। তাবারী বাক্যটা পুরো করেন: যদি জানতে দুটির মধ্যে কোনটা তোমাদের জন্য ভালো। মুয়াসসার বলে: যদি জানতে আল্লাহর কাছে রোজার কত বড় ফজিলত। কুরতুবী শোনেন একটা তাগিদ: কথাটা জেনে নাও, আর রোজা রাখো। এ লেখার জন্য পড়া কোনো তাফসীরই আয়াতটি নাযিলের আলাদা কোনো ঘটনা বলে না। সালামাহ (রাঃ) শুধু জানান, মানুষ তখন কীভাবে এর উপর আমল করত। দিন গোনা আছে, ছাড়ের কথাও বলা আছে। আমার কাজ বাকি একটাই: আমি কোন দলে, নিজেকে তা সততার সঙ্গে বলা।"
+          }
+        ]
+      }
+    ]
+  },
   "2:185": {
     "sections": [
       {

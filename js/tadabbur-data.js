@@ -69963,6 +69963,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Invite with clarity, never with force; and for yourself, let go of every false claim on your heart and keep renewing your grip on Allah's handhold.",
     "lessonBn": "জোর করে নয়, সত্যকে পরিষ্কার করে দেখিয়ে ডাকুন। আর নিজের বেলায় অন্তরের উপর সব মিথ্যা দাবি ছেড়ে দিন, আল্লাহর দেওয়া হাতল ধরার মুঠো বারবার শক্ত করুন।"
+  },
+  "2:184": {
+    "reflectionEn": "The verse asks for something real, then keeps making room around it. The days are numbered, so I can see the end from the beginning. If I am ill or on the road, the days wait for me. If someone can no longer fast, a hungry person may eat because of it. Only then does it say that fasting is better for you, if only you knew. I am quick to misuse both halves: to stretch a small tiredness into an excuse, or to frown at someone whose illness I know nothing about. The leave and the call come from the same Lord. I want to answer the call when I am able, take the leave without shame when I am not, and leave other people's reasons to Him.",
+    "reflectionBn": "আয়াতটি সত্যিকারের একটা কিছু চায়, আবার তার চারপাশে বারবার জায়গা করে দেয়। দিনগুলো গোনা, তাই শুরুতেই শেষটা দেখা যায়। অসুস্থ হলে বা পথে থাকলে দিনগুলো আমার জন্য অপেক্ষা করে। কেউ যদি আর রোজা রাখতেই না পারে, তার বদলে একজন ক্ষুধার্ত মানুষ খেতে পায়। তারপরই শুনি, রোজা রাখাই তোমাদের জন্য উত্তম, যদি জানতে। খেয়াল করি, দুটি দিকেরই অপব্যবহার করতে আমি কত ওস্তাদ। সামান্য ক্লান্তিকে টেনে অজুহাত বানাই। আবার যার অসুখের কিছুই জানি না, তার দিকে ভুরু কুঁচকে তাকাই। অথচ ছাড় আর ডাক, দুটিই এসেছে একই রবের কাছ থেকে। যখন পারি, ডাকে সাড়া দিতে চাই। যখন পারি না, লজ্জা ছাড়াই ছাড়টুকু নিতে চাই। আর অন্যের কারণগুলো তাঁর হাতেই ছেড়ে দিতে চাই।",
+    "pointsEn": [
+      "When I feel unable to fast, do I look honestly at whether it is illness, travel, or only reluctance?",
+      "Do I owe any days from earlier years, and have I counted them exactly?",
+      "Who around me is too old or too unwell to fast, and have I ever made them feel less for it?",
+      "When did I last make sure that a person in need had a proper meal, beyond what I was obliged to give?",
+      "What good do I keep putting off because I forget that it has an end I can reach?"
+    ],
+    "pointsBn": [
+      "রোজা রাখতে পারব না মনে হলে আমি কি সৎভাবে দেখি, কারণটা অসুখ, সফর, নাকি নিছক অনীহা?",
+      "আগের বছরগুলোর কোনো রোজা কি আমার বাকি আছে? ঠিক কয়টা, তা কি গুনে দেখেছি?",
+      "আমার আশপাশে কে এত বৃদ্ধ বা অসুস্থ যে রোজা রাখতে পারেন না? আমার কোনো কথায় বা আচরণে তিনি কি কখনো নিজেকে ছোট মনে করেছেন?",
+      "যতটুকু দেওয়া জরুরি তার বাইরে গিয়ে, অভাবী কারও পাতে ভালো একবেলা খাবার শেষ কবে তুলে দিয়েছি?",
+      "কোন ভালো কাজ আমি শুধু ফেলে রাখছি, কারণ ভুলে যাই যে তারও একটা শেষ আছে, আর সেখানে পৌঁছানো যায়?"
+    ],
+    "lessonEn": "Fast the numbered days when you are able, take Allah's leave without shame when you are ill or travelling, and let someone in need eat because of you.",
+    "lessonBn": "সক্ষম থাকলে গোনা দিনগুলোর রোজা রাখুন। অসুস্থ হলে বা সফরে থাকলে আল্লাহর দেওয়া ছাড় বিনা লজ্জায় নিন, আর আপনার উসিলায় অভাবী কারও মুখে খাবার উঠুক।"
   }
 };
 
