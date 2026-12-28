@@ -67825,6 +67825,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A refusal repeated becomes a nature. Answer the true word while saying no to it is still a choice, before it hardens into who you are.",
     "lessonBn": "বারবার ফিরিয়ে দিতে দিতে প্রত্যাখ্যানই স্বভাব হয়ে যায়। সত্য কথায় সাড়া দিন এখনই, যখন মুখ ফেরানো না-ফেরানো আপনার হাতে আছে।"
+  },
+  "27:61": {
+    "reflectionEn": "I walked across a room this morning without once wondering whether the floor would hold. This verse stops me there. Who made the earth a place to settle? Who ran rivers through it, set firm mountains on it, and kept the sweet water and the salt from spoiling one another? Four times it says that He made, and then it asks: is there a god with Allah? The answer is easy on the tongue. What follows is harder: most of them do not know. They stood on the proof and missed it. So I ask how much of my own day rests on gifts so steady that I have stopped seeing them, and whether my worship shows that I know who gave them.",
+    "reflectionBn": "আজ সকালে ঘরের এ মাথা থেকে ও মাথা হেঁটে গেছি। পায়ের নিচের মেঝেটা টিকবে কি না, একবারও ভাবিনি। এ আয়াত আমাকে ঠিক সেখানেই থামায়। জমিনকে থাকার জায়গা কে বানালেন? কে তার ভেতর দিয়ে নদী বইয়ে দিলেন, তার উপর অটল পাহাড় বসালেন, আর মিষ্টি ও লোনা পানিকে একে অন্যকে নষ্ট করা থেকে আটকে রাখলেন? চারবার বলা হলো, তিনি বানিয়েছেন। তারপর প্রশ্ন: আল্লাহর সঙ্গে আর কোনো ইলাহ আছে কি? জবাবটা মুখে বলা সহজ। কঠিন হলো তার পরের কথাটা: তাদের অধিকাংশই জানে না। প্রমাণের উপর দাঁড়িয়ে থেকেও প্রমাণটা তাদের চোখে পড়েনি। তাই নিজেকে জিজ্ঞেস করি, আমার দিনের কতখানি এমন সব নেয়ামতের উপর দাঁড়িয়ে আছে, যেগুলো এত স্থির যে আমি আর দেখতেই পাই না? আর কে দিয়েছেন তা যে আমি জানি, আমার ইবাদতে কি তার ছাপ আছে?",
+    "pointsEn": [
+      "Which gift in my life has been so steady that I only notice it when it shakes?",
+      "When I drink fresh water today, will I think of the One who keeps it fresh?",
+      "Do I hold what I believe about Allah because I have looked and understood, or only because the people around me say it?",
+      "Is there a limit in my life that I resent, though it may be keeping something good from being spoiled?",
+      "If someone watched only my worship and my worries, what would they conclude that I know about Allah?"
+    ],
+    "pointsBn": [
+      "আমার জীবনের কোন নেয়ামতটা এত স্থির যে নড়ে না ওঠা পর্যন্ত আমি সেটা খেয়ালই করি না?",
+      "আজ মিঠা পানি খাওয়ার সময় কি তাঁর কথা মনে পড়বে, যিনি এই পানিকে মিঠা রেখেছেন?",
+      "আল্লাহ সম্পর্কে আমি যা বিশ্বাস করি, তা কি নিজে দেখে ও বুঝে, নাকি শুধু আশপাশের মানুষ বলে তাই?",
+      "আমার জীবনে এমন কোনো সীমারেখা কি আছে যা আমার ভালো লাগে না, অথচ সেটাই হয়তো ভালো কিছুকে নষ্ট হওয়া থেকে বাঁচাচ্ছে?",
+      "কেউ যদি শুধু আমার ইবাদত আর আমার দুশ্চিন্তাগুলো দেখত, আল্লাহ সম্পর্কে আমি কী জানি বলে তার মনে হতো?"
+    ],
+    "lessonEn": "The ground that holds you, the water you drink and the limits that guard both were made by Allah alone; notice them, and let what you know show in whom you worship.",
+    "lessonBn": "যে জমিন আপনাকে ধরে রাখে, যে পানি আপনি পান করেন, আর যে সীমারেখা দুটোকেই রক্ষা করে, সবই একা আল্লাহর বানানো। এগুলো খেয়াল করুন, আর আপনি যা জানেন তা যেন আপনার ইবাদতে দেখা যায়।"
   }
 };
 

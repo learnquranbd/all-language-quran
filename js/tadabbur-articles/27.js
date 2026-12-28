@@ -5163,6 +5163,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:61": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Makings, One Question",
+          "bn": "চারবার 'বানিয়েছেন', একটাই প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The verse before this one looked up to the sky and out over gardens. This one looks down. Amman ja'ala l-arda qararan: or who made the earth a place to settle? It is the second of the five questions that answer 27:59, and the reflections on 27:60 and 27:64 follow that series as a whole. Here one small verb does all the work. Ja'ala, He made, comes four times in twenty-one words: the earth, the rivers through it, the mountains upon it, and a barrier between two seas.",
+            "bn": "আগের আয়াতের দৃষ্টি ছিল আকাশের দিকে, আর বাগানগুলোর দিকে। এ আয়াতের দৃষ্টি নেমে আসে নিচে। আম্মান জাআলাল আরদা কারারা: নাকি তিনি, যিনি জমিনকে থাকার জায়গা বানিয়েছেন? ২৭:৫৯ আয়াতের জবাবে আসা পাঁচটি প্রশ্নের এটি দ্বিতীয়। পুরো ধারাটির কথা আছে ২৭:৬০ ও ২৭:৬৪ আয়াতের আলোচনায়। এখানে ছোট্ট একটি ক্রিয়াই সব কাজ করে। 'জাআলা', তিনি বানিয়েছেন, একুশটি শব্দের মধ্যে চারবার আসে, চারটি কাজের জন্য: জমিন, তার ভেতর দিয়ে নদী, তার উপর পাহাড়, আর দুই দরিয়ার মাঝে এক আড়াল।"
+          },
+          {
+            "en": "At-Tabari hears a comparison in the opening. Is it better, he paraphrases, to worship what you associate with your Lord, which neither harms nor benefits, or the One who made the earth a settling place for you? Al-Muyassar words it almost the same way. As-Sa'di describes the idols by what they lack: deficient in every respect, with no act, no provision and no benefit to their name.",
+            "bn": "শুরুর কথাটিতে তাবারী একটি তুলনা শোনেন। তাঁর ভাষ্যে প্রশ্নটা এমন: তোমরা রবের সঙ্গে যাদের শরীক কর, যারা না ক্ষতি করতে পারে, না উপকার, তাদের ইবাদত ভালো, নাকি তিনি, যিনি জমিনকে তোমাদের থাকার জায়গা বানিয়েছেন? মুয়াসসারের কথাও প্রায় একই। সা'দী মূর্তিগুলোর পরিচয় দেন তাদের অভাব দিয়ে: সব দিক থেকে অপূর্ণ, কোনো কাজ নেই, রিযিক দেওয়া নেই, উপকারও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Stillness Underfoot",
+          "bn": "পায়ের তলার স্থিরতা"
+        },
+        "p": [
+          {
+            "en": "Qararan is glossed simply. Al-Qurtubi says mustaqarr, a place of settling. At-Tabari says a qarar on which you settle, which does not sway with you, and al-Baghawi keeps only that last thought: it does not sway with its people. Ibn Kathir gathers several words for it: settled, still and firm, neither swaying nor moving with its inhabitants nor shaking under them. He sets 40:64 beside the verse, where the earth is called a qarar again, this time with the sky as a structure above it.",
+            "bn": "'কারার' শব্দটির ব্যাখ্যা সহজ। কুরতুবী বলেন মুস্তাকার, স্থির হয়ে থাকার জায়গা। তাবারী বলেন, এমন এক ঠিকানা যার উপর তোমরা থিতু হও, যা তোমাদের নিয়ে দুলে ওঠে না। বাগাভী শুধু শেষ কথাটুকু রাখেন: বাসিন্দাদের নিয়ে তা দোলে না। ইবন কাসীর কয়েকটি শব্দ একসঙ্গে আনেন: থিতু, শান্ত, মজবুত, যা অধিবাসীদের নিয়ে দোলে না, নড়ে না, তাদের নিচে কেঁপেও ওঠে না। পাশে তিনি রাখেন ৪০:৬৪ আয়াত। সেখানেও জমিনকে কারার বলা হয়েছে, আর তার উপরে আছে আকাশের ছাদ।"
+          },
+          {
+            "en": "Then he says why it matters. Had the earth been otherwise, living on it would not have been pleasant; instead Allah made it, min fadlihi wa rahmatihi, from His bounty and mercy, a level and steady bed. So for Ibn Kathir the stillness is not a neutral fact about the ground. It is a kindness. He and the others are describing the earth as its residents meet it, a floor that does not throw them off, and their words are reported here in that sense, not as statements of astronomy.",
+            "bn": "এর গুরুত্ব কোথায়, তা-ও তিনি বলেন। জমিন অন্য রকম হলে তার উপর জীবন কাটানো সুখের হতো না। কিন্তু আল্লাহ 'মিন ফাদলিহি ওয়া রাহমাতিহি', নিজের অনুগ্রহ ও রহমতে, একে করেছেন সমতল, স্থির এক বিছানা। তাই ইবন কাসীরের চোখে এই স্থিরতা মাটির একটা সাধারণ বৈশিষ্ট্য মাত্র নয়, এটা দয়া। তিনি ও অন্যরা জমিনের কথা বলছেন তার বাসিন্দাদের অভিজ্ঞতা থেকে: এমন এক মেঝে, যা তাদের ছিটকে ফেলে না। তাঁদের কথা এখানে সেই অর্থেই আনা হলো, জ্যোতির্বিজ্ঞানের বক্তব্য হিসেবে নয়।"
+          },
+          {
+            "en": "As-Sa'di turns the word into a list of days. On this earth the servants settle, and so they are able to live in houses, to plough, to build, and to go out and come back. Nothing in the list is rare. A door that opens where it did yesterday, a furrow that stays where it was cut, a road that still leads home: each depends on a ground that keeps its place.",
+            "bn": "সা'দী শব্দটিকে রোজকার জীবনের তালিকায় নামিয়ে আনেন। এই জমিনে বান্দারা থিতু হয়। তাই তারা ঘরে বাস করতে পারে, চাষ করতে পারে, দালান তুলতে পারে, বাইরে গিয়ে আবার ফিরে আসতে পারে। তালিকার কোনোটাই বিরল কিছু নয়। দরজাটা কাল যেখানে ছিল আজও সেখানেই খোলে, লাঙলের দাগ যেখানে কাটা হয়েছিল সেখানেই থাকে, পথটা এখনো বাড়ির দিকেই যায়। সবই নির্ভর করে এমন এক মাটির উপর, যা নিজের জায়গা ছাড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rivers Cut Through the Middle",
+          "bn": "বুক চিরে বয়ে যাওয়া নদী"
+        },
+        "p": [
+          {
+            "en": "Wa ja'ala khilalaha anharan: and made rivers through it. At-Tabari explains khilalaha as between it, while al-Baghawi and al-Qurtubi say wasataha, in its midst. Al-Qurtubi supports this with a line from the parable of the two gardens, 18:33, where a river is made to burst out through the middle of both. Al-Baghawi adds that these rivers run on with their waters. The picture is of water threaded through the land rather than lying at its edge.",
+            "bn": "ওয়া জাআলা খিলালাহা আনহারা: আর তার ফাঁকে ফাঁকে নদী বানিয়েছেন। তাবারী 'খিলালাহা'-র অর্থ করেন তার মাঝে মাঝে। বাগাভী ও কুরতুবী বলেন 'ওয়াসাতাহা', তার মধ্যখানে। প্রমাণ হিসেবে কুরতুবী আনেন দুই বাগানের উপমার একটি বাক্য, ১৮:৩৩, যেখানে দুই বাগানের মাঝ দিয়ে নদী বইয়ে দেওয়া হয়েছে। বাগাভী যোগ করেন, এসব নদী পানি নিয়ে বয়ে চলে। ছবিটা এমন পানির, যা জমিনের কিনারায় পড়ে নেই, তার ভেতর দিয়ে সুতোর মতো গাঁথা।"
+          },
+          {
+            "en": "Ibn Kathir follows the courses. Allah made the rivers fresh and good, he writes, cutting through the earth: large ones, small ones, and some in between. He sent them east and west, south and north, according to what is good for His servants in their different regions, wherever He scattered them across the earth, and so sent them their provision in the measure they need.",
+            "bn": "ইবন কাসীর নদীগুলোর গতিপথ ধরে এগোন। তিনি লেখেন, আল্লাহ নদীগুলোকে করেছেন মিষ্টি ও উত্তম, জমিন চিরে সেগুলো চলে: কোনোটা বড়, কোনোটা ছোট, কোনোটা মাঝারি। তিনি এগুলোকে পূর্বে ও পশ্চিমে, দক্ষিণে ও উত্তরে চালিয়েছেন, নানা অঞ্চলে তাঁর বান্দাদের যাতে কল্যাণ সেই অনুযায়ী, জমিনের যেখানে যেখানে তিনি তাদের ছড়িয়ে দিয়েছেন। এভাবেই যার যতটুকু দরকার, তার রিযিক তিনি পাঠিয়েছেন।"
+          },
+          {
+            "en": "As-Sa'di names those who receive it: the servants benefit from the rivers for their crops and their trees, for their own drinking and the drinking of their livestock. Field, orchard, household and herd all draw on one line of water. The previous verse credited gardens to rain sent down from the sky. This one follows water after it has reached the ground, and finds the same Giver behind the channel that carries it.",
+            "bn": "কারা তা পায়, সা'দী তাদের নাম করেন। বান্দারা নদী থেকে উপকার নেয় ফসলে ও গাছপালায়, নিজেদের পানে আর গবাদি পশুর পানে। খেত, বাগান, ঘর আর পশুর পাল, সবাই টানে পানির একই ধারা থেকে। আগের আয়াতে বাগান এসেছিল আকাশ থেকে নামা বৃষ্টির দানে। এ আয়াত পানিকে অনুসরণ করে মাটিতে পৌঁছানোর পরে। আর যে খাত সেই পানি বয়ে নেয়, তার পেছনেও দেখা যায় সেই একই দাতাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mountains Given to the Earth",
+          "bn": "জমিনকে দেওয়া পাহাড়"
+        },
+        "p": [
+          {
+            "en": "Wa ja'ala laha rawasiya: and made for it firm ones. At-Tabari explains rawasi as the fixed ones among the mountains; al-Baghawi and al-Qurtubi say firm mountains, and al-Qurtubi adds that they hold the earth and keep it from moving. Ibn Kathir calls them lofty mountains that anchor the earth and steady it so that it does not sway with you. As-Sa'di says they are pegs for it, awtad, lest it be shaken, which is the very word 78:7 uses for the mountains.",
+            "bn": "ওয়া জাআলা লাহা রাওয়াসিয়া: আর তার জন্য বানিয়েছেন অটল পাহাড়। তাবারীর ব্যাখ্যায় রাওয়াসি হলো পাহাড়গুলোর মধ্যে যেগুলো স্থির। বাগাভী ও কুরতুবী বলেন, মজবুত পাহাড়। কুরতুবী যোগ করেন, এগুলো জমিনকে ধরে রাখে, নড়তে দেয় না। ইবন কাসীর বলেন, এগুলো সুউচ্চ পাহাড়, যা জমিনকে নোঙরের মতো গেঁথে স্থির রাখে, যেন তা তোমাদের নিয়ে দুলে না ওঠে। সা'দী বলেন, এগুলো জমিনের খুঁটি, 'আওতাদ', যাতে তা কেঁপে না ওঠে। ৭৮:৭ আয়াতে পাহাড়ের জন্য ঠিক এই শব্দটিই এসেছে।"
+          },
+          {
+            "en": "The reason these commentators give, lest it sway, is not spoken in this verse. It is spoken in 16:15 and 21:31, and the reflections on those verses take it up. Here the wording is shorter and has a turn of its own: laha, for it. The mountains are described as something made for the earth, as the rivers are made through it.",
+            "bn": "তাফসীরকারেরা যে কারণটি বলেন, যেন তা দুলে না ওঠে, সেটি এ আয়াতের মুখে নেই। আছে ১৬:১৫ ও ২১:৩১ আয়াতে, আর সে দুটির আলোচনায় কথাটি এসেছে। এখানে বাক্যটি ছোট, আর তার নিজের একটা ভঙ্গি আছে: 'লাহা', তার জন্য। নদী যেমন জমিনের ভেতর দিয়ে, পাহাড় তেমনি জমিনের জন্য বানানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Barrier of Power or Land",
+          "bn": "আড়ালটি কুদরতের, না মাটির"
+        },
+        "p": [
+          {
+            "en": "Wa ja'ala bayna l-bahrayni hajizan: and made between the two seas a barrier. Which two seas is a disputed question at 55:19, and the reflection there sets the views out. On this verse the commentaries read here do not dispute it. At-Tabari, who argues at 55:19 for a sea of the sky and a sea of the earth, says here simply: between the sweet and the salt. Al-Baghawi, al-Qurtubi, Ibn Kathir, as-Sa'di and al-Muyassar all say the same.",
+            "bn": "ওয়া জাআলা বাইনাল বাহরাইনি হাজিযা: আর দুই দরিয়ার মাঝে বানিয়েছেন এক আড়াল। কোন দুই দরিয়া, এ নিয়ে ৫৫:১৯ আয়াতে মতভেদ আছে, আর সেখানকার আলোচনায় মতগুলো দেওয়া আছে। কিন্তু এ আয়াতে, এখানে পড়া তাফসীরগুলোতে, সে বিতর্ক নেই। ৫৫:১৯ আয়াতে তাবারী আকাশের দরিয়া ও জমিনের দরিয়ার পক্ষে যুক্তি দেন। অথচ এখানে তিনি সোজা বলেন: মিষ্টি ও লোনার মাঝে। বাগাভী, কুরতুবী, ইবন কাসীর, সা'দী ও মুয়াসসারও একই কথা বলেন।"
+          },
+          {
+            "en": "What the barrier is made of is another matter. Al-Qurtubi explains the noun from its root, al-hajz, which is holding back, and calls the barrier a preventer from Allah's power, so that the bitter does not mix with the sweet. He then gives Ibn 'Abbas (RA): sultanan min qudratihi, an authority from His power, so that neither of them changes the other. Nothing in either wording points to a strip of ground.",
+            "bn": "আড়ালটি কী দিয়ে তৈরি, সে আরেক প্রশ্ন। কুরতুবী শব্দটি বোঝান তার মূল 'হাজয' থেকে, যার অর্থ আটকে রাখা। তিনি বলেন, এটি আল্লাহর কুদরতের এক বাধা, যাতে তেতো পানি মিষ্টির সঙ্গে না মেশে। তারপর তিনি আনেন ইবন আব্বাস (রাঃ)-এর কথা: 'সুলতানান মিন কুদরাতিহি', তাঁর কুদরতের এক কর্তৃত্ব, ফলে এটি ওটিকে বদলায় না, ওটিও এটিকে বদলায় না। দুটি কথার কোনোটিতেই মাটির কোনো ফালির ইঙ্গিত নেই।"
+          },
+          {
+            "en": "As-Sa'di gives it a place on the ground: hajizan min al-ard, a barrier of land. Allah made the course of the rivers run in the earth at a distance from the seas, he explains, so that the purposes and benefits of the rivers are obtained. At-Tabari, al-Baghawi, Ibn Kathir and al-Muyassar say what the barrier prevents and do not say here what it consists of. The two answers are left side by side, as they stand in the books, and this reflection does not choose between them.",
+            "bn": "সা'দী আড়ালটিকে মাটির উপরেই জায়গা দেন: 'হাজিযান মিনাল আরদ', জমিনের এক আড়াল। তাঁর ব্যাখ্যায়, আল্লাহ নদীর গতিপথ রেখেছেন ডাঙার ভেতরে, সমুদ্র থেকে দূরে, যাতে নদীর উদ্দেশ্য ও উপকারগুলো পাওয়া যায়। তাবারী, বাগাভী, ইবন কাসীর ও মুয়াসসার বলেন আড়ালটি কী ঠেকায়। সেটি কী দিয়ে গড়া, এখানে তাঁরা তা বলেন না। দুটি জবাব কিতাবে যেমন আছে তেমনই পাশাপাশি রাখা হলো, এ আলোচনা কোনো একটিকে বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Water Spoiled",
+          "bn": "কোনো পানিই নষ্ট হয় না"
+        },
+        "p": [
+          {
+            "en": "On what the barrier is for, the commentators speak nearly as one. At-Tabari: lest one of the two spoil its companion. Al-Muyassar repeats the thought. As-Sa'di: it prevents their mixing, by which the benefit intended from each would be lost. Ibn Kathir reasons it out. Divine wisdom requires that each keep the quality meant for it. The sweet water is these rivers running among people, and it is meant to be fresh and pure so that animals, plants and fruits can be watered from it.",
+            "bn": "আড়ালটি কেন, এ বিষয়ে তাফসীরকারদের কথা প্রায় এক। তাবারী বলেন, যাতে একটি তার সঙ্গীকে নষ্ট না করে। মুয়াসসারও সে কথাই বলেন। সা'দী বলেন, আড়ালটি দুটিকে মিশতে দেয় না, মিশলে প্রতিটির কাছ থেকে যে উপকার চাওয়া হয়েছে তা হারিয়ে যেত। ইবন কাসীর যুক্তিটা খুলে বলেন। আল্লাহর হিকমতের দাবি হলো, প্রতিটি পানি তার জন্য ঠিক করা গুণটি ধরে রাখবে। মিষ্টি পানি হলো মানুষের মাঝে বয়ে চলা এই নদীগুলো। তা মিষ্টি ও স্বচ্ছ থাকবে, যাতে প্রাণী, গাছপালা ও ফলফলাদি তা থেকে পানি পায়।"
+          },
+          {
+            "en": "The salt water, in his account, is the seas that surround the lands on every side, and they too are as they should be: salt and bitter, lest the air be spoiled by their smell. As-Sa'di gives a similar reason at 35:12. These are the scholars' own explanations and are passed on as theirs. Neither water is treated as the failed version of the other. The barrier protects the salt from the sweet as well as the sweet from the salt.",
+            "bn": "তাঁর বর্ণনায় লোনা পানি হলো সেই সব সমুদ্র, যা চারদিক থেকে ভূখণ্ডগুলোকে ঘিরে আছে। সেগুলোও যেমন হওয়া দরকার তেমনই: লোনা ও তেতো, যাতে তার গন্ধে বাতাস নষ্ট না হয়। ৩৫:১২ আয়াতে সা'দীও কাছাকাছি একটি কারণ বলেন। এগুলো আলেমদের নিজেদের ব্যাখ্যা, তাঁদের কথা হিসেবেই এখানে আনা হলো। কোনো পানিকেই অন্যটির ব্যর্থ রূপ ভাবা হয়নি। আড়ালটি যেমন লোনা থেকে মিষ্টিকে বাঁচায়, তেমনি মিষ্টি থেকে লোনাকেও বাঁচায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Did This, or Is Worshipped",
+          "bn": "কে করেছে, কার ইবাদত"
+        },
+        "p": [
+          {
+            "en": "A-ilahun ma'a Allah: is there a god with Allah? Ibn Kathir hears two possible questions: is there a god who did this, or a god who is to be worshipped? On this verse he adds a short judgement, wa kilahuma mutalazimun sahih: the two go together, and both are correct. If no one else made the ground, no one else has a claim to be worshipped on it.",
+            "bn": "আ-ইলাহুম মাআল্লাহ: আল্লাহর সঙ্গে আর কোনো ইলাহ আছে কি? ইবন কাসীর এতে দুটি সম্ভাব্য প্রশ্ন শোনেন: এমন কোনো ইলাহ আছে কি যে এ কাজ করেছে, নাকি এমন কোনো ইলাহ যার ইবাদত করা হবে? এ আয়াতে তিনি ছোট একটি রায়ও যোগ করেন, 'ওয়া কিলাহুমা মুতালাযিমুন সহীহ': দুটি একে অন্যের সঙ্গে বাঁধা, আর দুটিই সঠিক। জমিন যদি আর কেউ না বানিয়ে থাকে, তবে সেই জমিনে ইবাদত পাওয়ার দাবিও আর কারও নেই।"
+          },
+          {
+            "en": "The others join the two in their own ways. At-Tabari: is there a god besides Him who did these things, so that you made him a partner in your worship? Al-Muyassar and as-Sa'di build the same bridge from doing to worship. Al-Qurtubi puts it as an argument: once it is established that no one else is able to do this, why do they worship what neither harms nor benefits? None of the commentaries read here attaches a hadith to this verse, so none is quoted; they let its own question carry the proof.",
+            "bn": "অন্যরাও নিজের মতো করে দুটিকে জোড়া দেন। তাবারী: তিনি ছাড়া আর কোনো ইলাহ কি এসব করেছে, যার জন্য তোমরা তাকে নিজেদের ইবাদতে শরীক করলে? মুয়াসসার ও সা'দীও কাজ থেকে ইবাদত পর্যন্ত একই সেতু গড়েন। কুরতুবী একে যুক্তির রূপ দেন: যখন প্রমাণিত হলো যে আর কেউ এ কাজ করতে সক্ষম নয়, তখন যা ক্ষতিও করে না উপকারও করে না, তার ইবাদত তারা কেন করে? এখানে পড়া কোনো তাফসীরই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই কোনো হাদীস আনা হলো না। প্রমাণের ভার তাঁরা আয়াতের প্রশ্নের উপরেই রেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Most of Them Missed",
+          "bn": "অধিকাংশের যা অজানা রয়ে গেল"
+        },
+        "p": [
+          {
+            "en": "Bal aktharuhum la ya'lamun: rather, most of them do not know. Do not know what? At-Tabari answers with three things: the measure of Allah's greatness, the harm that falls on them for associating others in His worship, and the benefit they would have in singling Him out and being free of every other object of worship. Al-Baghawi says they do not know the oneness of their Lord and His authority. Al-Qurtubi says it is as though they are ignorant of Allah, and so do not know the oneness that is His due.",
+            "bn": "বাল আকসারুহুম লা ইয়া'লামূন: বরং তাদের অধিকাংশই জানে না। কী জানে না? তাবারী তিনটি জিনিসের কথা বলেন: আল্লাহর মহত্ত্ব কতখানি, তাঁর ইবাদতে অন্যকে শরীক করায় তাদের কী ক্ষতি, আর একমাত্র তাঁকেই ইলাহ মেনে অন্য সব উপাস্য থেকে মুক্ত হলে তাদের কী লাভ। বাগাভী বলেন, তারা তাদের রবের একত্ব ও তাঁর কর্তৃত্বের কথা জানে না। কুরতুবী বলেন, তারা যেন আল্লাহকেই চেনে না, তাই যে একত্ব তাঁর প্রাপ্য তা-ও জানে না।"
+          },
+          {
+            "en": "Compare something at-Tabari said one verse earlier. On 27:60 he wrote that these idolaters swerved from the truth knowingly, following their forefathers, and not out of ignorance. Here he says most of them do not know. He does not comment on the pair; what follows is this reflection's own observation, not his. The things he lists here are different: not who made the earth, but how great He is, and what is lost or gained by the way they worship. A person can know the first and never have weighed the second.",
+            "bn": "কথাটি মিলিয়ে দেখা যায় তাবারীর এক আয়াত আগের একটি কথার সঙ্গে। ২৭:৬০ আয়াতে তিনি লিখেছেন, এই মুশরিকরা সত্য থেকে সরে গেছে জেনেশুনে, বাপদাদার পথ ধরে, না জানার কারণে নয়। অথচ এখানে তিনি বলেন, তাদের অধিকাংশই জানে না। দুটি কথা মিলিয়ে তিনি কোনো মন্তব্য করেন না। এর পরের কথাটুকু তাই এই আলোচনার নিজের পর্যবেক্ষণ, তাবারীর নয়। এখানে তাঁর তালিকার জিনিসগুলো আলাদা। জমিন কে বানিয়েছেন, তা নয়। তিনি কত মহান, আর তাদের ইবাদতের ধরনে কী হারায় বা কী মেলে, সেটাই। প্রথমটা জেনেও একজন মানুষ দ্বিতীয়টা কখনো ওজন করে না-ও দেখতে পারে।"
+          },
+          {
+            "en": "Two commentators name what fills the gap. As-Sa'di says they associate others with Allah in imitation of their leaders; had they known as knowledge deserves, they would not have done it. Al-Muyassar says they do so out of imitation and wrongdoing. The verse says most, not all, and it speaks of the idolaters it was addressing. It describes what it describes and licenses nothing against any living person or community. What it leaves with a reader is a question about borrowed belief, and that question can be put to anyone's faith.",
+            "bn": "সেই ফাঁকটা কী দিয়ে ভরে, দুজন তাফসীরকার তা বলেন। সা'দীর কথায়, তারা নেতাদের অন্ধ অনুকরণে আল্লাহর সঙ্গে শরীক করে। সত্যিকার জানা জানলে তারা তা করত না। মুয়াসসার বলেন, তারা এমন করে অন্ধ অনুকরণে ও যুলুম করে। আয়াতটি বলে অধিকাংশ, সবাই নয়, আর কথাটি সেই মুশরিকদের নিয়ে, যাদের উদ্দেশে তখন বলা হচ্ছিল। আয়াত যা বর্ণনা করে তা-ই বর্ণনা করে, আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুর অনুমতি দেয় না। পাঠকের কাছে যা রেখে যায় তা হলো ধার করা বিশ্বাস নিয়ে একটি প্রশ্ন, আর সে প্রশ্ন যে কারও ঈমানকেই করা চলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Settled Here, Bound for There",
+          "bn": "এখানে থিতু, গন্তব্য ওখানে"
+        },
+        "p": [
+          {
+            "en": "The Qur'an uses this verse's first noun elsewhere for a longer stay. In 40:39 a believer from Pharaoh's people tells them that the life of this world is a passing enjoyment, and that the Hereafter is dar al-qarar, the home of settling. The earth is a qarar too, and Ibn Kathir calls its steadiness mercy; but it is the place where we settle for a time. A person can be grateful for firm ground and still remember that it is not the last address.",
+            "bn": "এ আয়াতের প্রথম বিশেষ্যটি কুরআন অন্য জায়গায় ব্যবহার করেছে আরও দীর্ঘ এক অবস্থানের জন্য। ৪০:৩৯ আয়াতে ফিরআউনের সম্প্রদায়ের একজন মুমিন তাদের বলেন, দুনিয়ার এই জীবন সামান্য ভোগ মাত্র, আর আখিরাতই হলো 'দারুল কারার', স্থায়ীভাবে থাকার ঘর। জমিনও একটি কারার, আর তার স্থিরতাকে ইবন কাসীর রহমত বলেছেন। তবে এখানে আমরা থিতু হই কিছু সময়ের জন্য। পায়ের নিচের শক্ত মাটির জন্য মানুষ কৃতজ্ঞ হতে পারে, আবার মনেও রাখতে পারে যে এটাই শেষ ঠিকানা নয়।"
+          },
+          {
+            "en": "Until then the verse gives the day a simple exercise. Put a foot down and notice that the floor holds. Pour a glass of water and notice that it is sweet. Look at a hill, or a shoreline, and notice that it is where it was. Each of these was made, the verse says, and it asks who else was there when it was done. Then let the answer reach the place it was meant for, the next prayer, said to Him alone by someone who knows why.",
+            "bn": "তত দিন পর্যন্ত আয়াতটি প্রতিটি দিনের জন্য একটা সহজ অনুশীলন দেয়। পা ফেলুন, আর খেয়াল করুন মেঝেটা আপনাকে ধরে রেখেছে। এক গ্লাস পানি ঢালুন, আর খেয়াল করুন পানিটা মিষ্টি। একটা পাহাড় বা সমুদ্রের কিনারার দিকে তাকান, আর খেয়াল করুন সেটা আগের জায়গাতেই আছে। আয়াত বলছে, এর প্রতিটিই বানানো হয়েছে, আর জিজ্ঞেস করছে, বানানোর সময় আর কে ছিল? তারপর জবাবটাকে পৌঁছাতে দিন তার আসল জায়গায়, আপনার পরের নামাজে। সে নামাজ শুধু তাঁরই জন্য, আর যে পড়ছে সে জানে কেন।"
+          }
+        ]
+      }
+    ]
+  },
   "27:62": {
     "sections": [
       {
