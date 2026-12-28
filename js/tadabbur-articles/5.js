@@ -9423,6 +9423,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:96": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Sea Opened, the Land Withheld",
+          "bn": "সাগর খোলা, স্থলের শিকার বন্ধ"
+        },
+        "p": [
+          {
+            "en": "Uhilla lakum saydu l-bahr, made lawful for you is the game of the sea; wa hurrima 'alaykum saydu l-barr, and forbidden to you is the game of the land. Two verbs face each other, one opening and one closing, with the same noun, sayd, after each. A provision is named, and people on the road; then a time limit, as long as you are in ihram; and last one command over both halves: fear Allah, to whom you will be gathered.",
+            "bn": "উহিল্লা লাকুম সাইদুল বাহর: তোমাদের জন্য সাগরের শিকার হালাল করা হলো। ওয়া হুররিমা আলাইকুম সাইদুল বার: আর তোমাদের উপর স্থলের শিকার হারাম করা হলো। দুটি ক্রিয়া মুখোমুখি দাঁড়িয়ে, একটি খুলে দেয়, অন্যটি বন্ধ করে। দুটির পরেই একই শব্দ, সাইদ। মাঝখানে আছে খাবার, ভোগের সামগ্রী আর পথের মানুষ। তারপর সময়ের সীমা: যতক্ষণ তোমরা ইহরামে আছ। সবশেষে একটি আদেশ, যা দুই অংশকেই ঘিরে রাখে: আল্লাহকে ভয় করো, যাঁর কাছে তোমাদের জড়ো করা হবে।"
+          },
+          {
+            "en": "The surah has come back to hunting several times. 5:1 and 5:2 give the ban in ihram and its end, 5:94 announces the test, and 5:95 forbids the killing and sets what a breach costs. Each has its own reflection. As-Sa'di explains how this verse joins them: since the word game covers land and sea alike, Allah took the game of the sea out of the ban. At-Tabari paraphrases the permission as holding in ihram and outside it.",
+            "bn": "এ সূরা শিকারের কথায় কয়েকবার ফিরে এসেছে। ৫:১ ও ৫:২ জানায় ইহরামে শিকার নিষেধ আর কখন সে নিষেধ শেষ হয়। ৫:৯৪ পরীক্ষার খবর দেয়। ৫:৯৫ শিকার হত্যা করতে মানা করে, আর তা ভাঙলে কী দিতে হবে তাও ঠিক করে। প্রতিটির আলাদা আলোচনা আছে। সা'দী বুঝিয়ে দেন এ আয়াত কীভাবে তাদের সঙ্গে জোড়া লাগে: শিকার শব্দটা স্থল আর সাগর দুটোকেই ধরে, তাই আল্লাহ সাগরের শিকারকে নিষেধের বাইরে রাখলেন। তাবারীর ব্যাখ্যায় এই অনুমতি ইহরামের ভেতরেও, বাইরেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Wide Is the Sea",
+          "bn": "সাগর বলতে কতটুকু"
+        },
+        "p": [
+          {
+            "en": "Which water is meant? At-Tabari says that the sea in this place means all rivers, because the Arabs call rivers seas, and he cites 30:41, where corruption appears on land and sea. Al-Baghawi says it means all waters. On that reading a man fishing an inland river is addressed too. The two waters of 35:12, sweet and salt, and the fresh meat of 16:14 have their own reflections.",
+            "bn": "কোন পানি বোঝানো হয়েছে? তাবারী বলেন, এখানে সাগর মানে সব নদী, কারণ আরবরা নদীকেও সাগর বলে। দলিল হিসেবে তিনি আনেন ৩০:৪১, যেখানে স্থলে ও সাগরে বিপর্যয় ছড়িয়ে পড়ার কথা আছে। বাগাভী বলেন, এর মানে সব ধরনের পানি। এভাবে পড়লে দেশের ভেতরে নদীর ধারে যে মাছ ধরে, আয়াতের কথা তার জন্যও। ৩৫:১২ আয়াতের মিঠা আর লোনা দুই পানি, আর ১৬:১৪ আয়াতের তাজা গোশত নিয়ে আলাদা আলোচনা আছে।"
+          },
+          {
+            "en": "Sayd can mean the hunting or the thing hunted; al-Qurtubi takes it here as the catch. The early reports in at-Tabari on this phrase stand close together. 'Umar (RA) said its game is what is caught from it. Ibn 'Abbas (RA) and Sa'id ibn Jubayr said the fresh; as-Suddi, fresh fish; Sa'id ibn al-Musayyab, what you catch fresh; Mujahid, its fish. Ibn Kathir gives, as the well-known report from Ibn 'Abbas, what is taken from it alive. Al-Muyassar and as-Sa'di also explain it by the living.",
+            "bn": "সাইদ মানে শিকার করাও হতে পারে, শিকার হওয়া প্রাণীও হতে পারে। কুরতুবী এখানে দ্বিতীয়টি নেন। এই প্রথম অংশ নিয়ে তাবারীর আনা প্রাচীন বর্ণনাগুলো কাছাকাছি। উমর (রাঃ) বলেন, সাগরের শিকার হলো যা সেখান থেকে ধরা হয়। ইবন আব্বাস (রাঃ) আর সাঈদ ইবন জুবাইর বলেন, তাজাটা। সুদ্দী বলেন তাজা মাছ, সাঈদ ইবনুল মুসাইয়িব বলেন যা তুমি তাজা ধরো, আর মুজাহিদ বলেন তার মাছ। ইবন কাসীর ইবন আব্বাসের প্রসিদ্ধ বর্ণনা হিসেবে আনেন: যা সেখান থেকে জীবিত তোলা হয়। মুয়াসসার আর সা'দীও একে জীবিত প্রাণী দিয়েই বোঝান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "And Its Food: Three Answers",
+          "bn": "তার খাবার, তিনটি উত্তর"
+        },
+        "p": [
+          {
+            "en": "The real disagreement is over the next word, ta'amuhu, its food. At-Tabari gathers three answers. The first is what the sea casts up dead on its shore. He reports it from Abu Bakr, 'Umar, Ibn 'Abbas, Ibn 'Umar, Abu Ayyub and Abu Hurayrah (RA), and from 'Ikrimah and Qatada. Ibn Kathir adds Zayd ibn Thabit and 'Abdullah ibn 'Amr (RA), and after them Abu Salamah, Ibrahim an-Nakha'i and al-Hasan al-Basri. Al-Muyassar and as-Sa'di explain the word the same way, as what is dead of it.",
+            "bn": "আসল মতভেদ পরের শব্দ তআমুহু নিয়ে, অর্থাৎ তার খাবার। তাবারী তিনটি উত্তর জড়ো করেন। প্রথমটি হলো, সাগর যা মৃত অবস্থায় তীরে ছুড়ে ফেলে। এ কথা তিনি আনেন আবু বকর, উমর, ইবন আব্বাস, ইবন উমর, আবু আইয়ুব ও আবু হুরায়রা (রাঃ) থেকে, আর ইকরিমা ও কাতাদা থেকে। ইবন কাসীর যোগ করেন যায়েদ ইবন সাবিত ও আবদুল্লাহ ইবন আমর (রাঃ)-এর নাম, তাঁদের পরে আবু সালামা, ইবরাহীম নাখাঈ ও হাসান বসরীর নাম। মুয়াসসার আর সা'দীও শব্দটির এ অর্থই করেন: তার মধ্যে যা মৃত।"
+          },
+          {
+            "en": "The second answer is salted fish. At-Tabari gives it from Ibn 'Abbas (RA), 'Ikrimah, Sa'id ibn Jubayr, Ibrahim, Qatada, Mujahid, as-Suddi, Sa'id ibn al-Musayyab and Jabir ibn Zayd. Sa'id ibn Jubayr draws a small scene. A man comes to the people of the sea and says, feed me. If he asks for something fresh, they cast their net for him; if he asks for some of their food, they give him their salted fish.",
+            "bn": "দ্বিতীয় উত্তর: লবণ দেওয়া মাছ। তাবারী এটি আনেন ইবন আব্বাস (রাঃ), ইকরিমা, সাঈদ ইবন জুবাইর, ইবরাহীম, কাতাদা, মুজাহিদ, সুদ্দী, সাঈদ ইবনুল মুসাইয়িব ও জাবির ইবন যায়েদ থেকে। সাঈদ ইবন জুবাইর ছোট্ট এক দৃশ্য আঁকেন। কেউ সাগরপাড়ের মানুষের কাছে এসে বলে, আমাকে খাওয়াও। তাজা কিছু চাইলে তারা তার জন্য জাল ফেলে। আর তাদের খাবার থেকে কিছু চাইলে তারা দেয় নিজেদের লবণ দেওয়া মাছ।"
+          },
+          {
+            "en": "The third answer is the widest: its food is whatever is in it. At-Tabari gives it from 'Ikrimah, who also said, whatever the sea brings in any way, and from Mujahid, everything caught from it. So some names return: 'Ikrimah stands under all three answers, and Ibn 'Abbas (RA), Qatada, Ibrahim and Mujahid under two. A saying of Abu Bakr (RA), that it is all that is in the sea, is carried by at-Tabari under the first answer. Al-Qurtubi records one more view without names: the salt that forms from its water, with the plants and other things in it.",
+            "bn": "তৃতীয় উত্তর সবচেয়ে চওড়া: সাগরে যা আছে সবই তার খাবার। তাবারী এটি আনেন ইকরিমা থেকে, যিনি আরও বলেছেন, সাগর যেভাবেই যা এনে দেয়। মুজাহিদ থেকে আনেন: সেখান থেকে যা কিছু ধরা হয়। তাই কিছু নাম ঘুরে আসে: ইকরিমা আছেন তিনটি উত্তরেই, আর ইবন আব্বাস (রাঃ), কাতাদা, ইবরাহীম ও মুজাহিদ দুটি করে উত্তরে। আবু বকর (রাঃ)-এর একটি কথা, সাগরে যা আছে সবই, তাবারী রেখেছেন প্রথম উত্তরের নিচে। কুরতুবী নাম না নিয়ে আরও এক মত জানান: সাগরের পানি থেকে জমে ওঠা লবণ, আর তার উদ্ভিদ ও অন্যান্য জিনিস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The First Answer, and Its Reason",
+          "bn": "তাবারীর পছন্দ আর তার যুক্তি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari states his preference: its food is what the sea cast up, or drew back from, and was found dead on its shore. He argues from the wording. The verse has just named what is caught, so what is joined to it should be what was not caught. Salted fish was caught before it was salted, so it already sits inside the first phrase. To repeat it would add nothing, and Allah, he says, is above addressing His servants with what gives them no benefit.",
+            "bn": "তাবারী নিজের পছন্দ জানিয়ে দেন: তার খাবার হলো সাগর যা ছুড়ে ফেলেছে, বা পানি সরে যাওয়ায় যা তীরে মৃত পাওয়া গেছে। যুক্তি তিনি আনেন শব্দ থেকেই। আয়াত এইমাত্র ধরা জিনিসের নাম নিয়েছে। কাজেই তার সঙ্গে যা জোড়া হলো তা হবে এমন কিছু যা ধরা হয়নি। লবণ দেওয়া মাছ তো লবণ মাখানোর আগেই ধরা হয়েছে, তাই সেটা প্রথম অংশের ভেতরেই আছে। আবার বললে নতুন কিছু যোগ হয় না। আর আল্লাহ, তাবারী বলেন, বান্দাদের এমন কথা বলার ঊর্ধ্বে যাতে তাদের কোনো ফায়দা নেই।"
+          },
+          {
+            "en": "He adds that a report to the same effect is raised to the Prophet ﷺ through Abu Hurayrah (RA), while some of its transmitters stop it at Abu Hurayrah. He gives it no grading, so it is only mentioned here. He also tells of Ibn 'Umar (RA). Asked about many dead fish the sea had thrown up, Ibn 'Umar said not to eat them. Then at home he took the mushaf, read Surah al-Ma'idah as far as this verse, and sent word that the man should eat, for it is its food.",
+            "bn": "তিনি যোগ করেন, এই অর্থের একটি বর্ণনা আবু হুরায়রা (রাঃ)-এর মাধ্যমে নবী ﷺ পর্যন্ত পৌঁছানো হয়েছে, আবার কোনো কোনো বর্ণনাকারী তা আবু হুরায়রা পর্যন্তই থামিয়ে দেন। তাবারী এর কোনো মান বলেননি, তাই এখানে শুধু উল্লেখ করা হলো। ইবন উমর (রাঃ)-এর এক ঘটনাও তিনি আনেন। সাগর অনেক মরা মাছ তীরে ফেলেছে, এ নিয়ে জিজ্ঞেস করা হলে ইবন উমর খেতে মানা করলেন। তারপর বাড়ি গিয়ে মুসহাফ নিলেন, সূরা মায়িদা পড়তে পড়তে এ আয়াতে পৌঁছালেন, আর খবর পাঠালেন, লোকটি যেন খায়, কারণ এটাই তো তার খাবার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Shore Held for Them",
+          "bn": "তীরে তাদের জন্য যা রাখা ছিল"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir, al-Qurtubi and al-Baghawi all set beside this verse the expedition that Abu 'Ubaydah (RA) led to the coast. Jabir (RA) told how they went hungry until the sea cast up a huge dead creature called al-'Anbar, which fed them for many days. One narration of it, al-Bukhari 5493, is quoted in full in the reflection on 16:14, and it ends with a rider passing under one of the bones. Two others, al-Bukhari 4362 and Muslim 1935, follow the men home to Madinah.",
+            "bn": "ইবন কাসীর, কুরতুবী আর বাগাভী তিনজনই এ আয়াতের পাশে রাখেন সেই অভিযানের কথা, আবু উবাইদা (রাঃ) যার নেতৃত্ব দিয়ে উপকূলের দিকে গিয়েছিলেন। জাবির (রাঃ) বলেছেন, ক্ষুধা তাঁদের চেপে ধরেছিল, আর তখন সাগর তীরে ছুড়ে দিল আম্বার নামের বিশাল এক মৃত প্রাণী। তা খেয়ে তাঁদের বহু দিন চলেছিল। এর একটি বর্ণনা, বুখারী ৫৪৯৩, ১৬:১৪ আয়াতের আলোচনায় পুরো উদ্ধৃত আছে। সেটি শেষ হয় হাড়ের নিচ দিয়ে এক আরোহীর চলে যাওয়ায়। আরও দুটি বর্ণনা, বুখারী ৪৩৬২ ও মুসলিম ১৯৩৫, তাঁদের সঙ্গে মদিনা পর্যন্ত আসে।"
+          },
+          {
+            "en": "In Muslim's narration Abu 'Ubaydah first said the creature was dead, then told the men to eat, since they were the Messenger's envoys, in the path of Allah, and in hard need. In Madinah they told the Prophet ﷺ. He spoke of it as provision that Allah had brought out for them, and asked for some if any was left. They sent him a share, and he ate it.",
+            "bn": "মুসলিমের বর্ণনায় আবু উবাইদা প্রথমে বললেন, প্রাণীটি মৃত। তারপর সঙ্গীদের খেতে বললেন, কারণ তাঁরা রাসূলের পাঠানো লোক, আল্লাহর পথে আছেন, আর কঠিন অভাবে পড়েছেন। মদিনায় ফিরে তাঁরা নবী ﷺ-কে জানালেন। তিনি একে আল্লাহর বের করে দেওয়া রিজিক বললেন, আর কিছু বাকি থাকলে নিজেও চাইলেন। তাঁরা একটা অংশ পাঠালেন, তিনি তা খেলেন।"
+          },
+          {
+            "en": "The second report they attach is the answer to a man who sailed with little fresh water and asked whether he could make wudu from the sea. At-Tirmidhi (69) records it and grades it hasan sahih, and its wording is quoted in the reflection on 14:32. It speaks of the sea's water and also of its dead. The jurists differed over fish found floating dead and over sea creatures other than fish. This page takes no side and gives no ruling; such questions go to a qualified scholar.",
+            "bn": "দ্বিতীয় যে হাদীস তাঁরা আনেন, তা এক ব্যক্তির প্রশ্নের জবাব। তিনি অল্প মিঠা পানি নিয়ে সাগরে চলতেন, জানতে চেয়েছিলেন সাগরের পানিতে ওযু করা যাবে কি না। তিরমিযী (৬৯) এটি বর্ণনা করে হাসান সহীহ বলেছেন, আর এর কথাগুলো ১৪:৩২ আয়াতের আলোচনায় উদ্ধৃত আছে। তাতে সাগরের পানির কথাও আছে, তার মৃত প্রাণীর কথাও। মরে ভেসে ওঠা মাছ আর মাছ ছাড়া সাগরের অন্য প্রাণী নিয়ে ফকীহদের মতভেদ আছে। এ পাতা কোনো পক্ষ নেয় না, ফতোয়াও দেয় না; এমন প্রশ্ন নিয়ে যেতে হবে যোগ্য আলেমের কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For the Table and the Road",
+          "bn": "ঘরের জন্য, পথের জন্যও"
+        },
+        "p": [
+          {
+            "en": "Mata'an lakum wa li-s-sayyarah: a provision for you and for travellers. At-Tabari reads mata' as benefit: for whoever is resident or present in his own town and enjoys eating it, and for those who journey from land to land and carry it salted. Sayyarah, he says, is the plural of sayyar. 'Ikrimah divides it by place: you are those at the sea's edge, and the others are travellers. Al-Hasan said the sayyarah are the people in ihram.",
+            "bn": "মাতাআল লাকুম ওয়া লিসসাইয়ারাহ: তোমাদের আর মুসাফিরদের ভোগের জন্য। তাবারী মাতা' শব্দের অর্থ করেন উপকার। একদিকে তার জন্য, যে নিজের শহরে আছে আর তা খেয়ে উপভোগ করে। অন্যদিকে তাদের জন্য, যারা এক দেশ থেকে আরেক দেশে যায় আর লবণ দিয়ে তা পথের খাবার হিসেবে নেয়। তিনি বলেন, সাইয়ারাহ হলো সাইয়ার শব্দের বহুবচন। ইকরিমা ভাগ করেন জায়গা ধরে: তোমরা মানে সাগরপাড়ের মানুষ, আর অন্যরা মুসাফির। হাসান বলেন, সাইয়ারাহ হলো ইহরামে থাকা মানুষ।"
+          },
+          {
+            "en": "Mujahid took the two groups as villagers and townspeople. At-Tabari finds no clear sense in that unless he meant travellers from the towns, since the word does not cover people who stay at home. Al-Qurtubi records two views: that it joins the resident and the traveller, as Abu 'Ubaydah's men ate on their journey and the Prophet ﷺ ate at home, or that it means those who ride the sea. As-Sa'di reads it as the companions who travel along with you.",
+            "bn": "মুজাহিদ দুই দলকে ধরেন গ্রামের মানুষ আর শহরের মানুষ। তাবারী এর স্পষ্ট কোনো অর্থ পান না, যদি না মুজাহিদ শহর থেকে বের হওয়া মুসাফির বুঝিয়ে থাকেন। কারণ যারা নিজের শহরেই থাকে, শব্দটা তাদের বোঝায় না। কুরতুবী দুটি মত আনেন। একটি হলো, এতে মুকিম আর মুসাফির দুজনই আছে: আবু উবাইদার সঙ্গীরা খেয়েছিলেন সফরে, আর নবী ﷺ খেয়েছিলেন নিজের শহরে। অন্যটি হলো, এরা সাগরে চলা মানুষ। সা'দীর কাছে এরা আপনার সঙ্গে চলা সফরসঙ্গী।"
+          },
+          {
+            "en": "An observation of this page's own: the word sayyarah comes in only two other verses, 12:10 and 12:19, both about the travellers who would lift Yusuf (AS) out of the well. And the phrase mata'an lakum returns in 79:33 and 80:32, where the yield of the earth is a provision for you and for your livestock. Here, on the side of the sea, the ones named next to you are people on the road.",
+            "bn": "এখানে এ লেখার নিজের একটি পর্যবেক্ষণ। সাইয়ারাহ শব্দটি আর মাত্র দুটি আয়াতে আছে, ১২:১০ আর ১২:১৯। দুটিই সেই পথিকদের নিয়ে, যারা ইউসুফ (আঃ)-কে কূপ থেকে তুলবে। আর মাতাআল লাকুম কথাটি ফিরে আসে ৭৯:৩৩ ও ৮০:৩২ আয়াতে। সেখানে জমিনের ফলন তোমাদের আর তোমাদের গবাদি পশুর ভোগের জন্য। এখানে সাগরের বেলায় আপনার পাশে যাদের নাম এল, তারা পথের মানুষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Ban Measured by a State",
+          "bn": "অবস্থা দিয়ে মাপা এক নিষেধ"
+        },
+        "p": [
+          {
+            "en": "Wa hurrima 'alaykum saydu l-barri ma dumtum huruma: the game of the land is forbidden as long as you are in ihram. At-Tabari explains: until you come out of it. Al-Muyassar names hajj or umrah. Al-Qurtubi remarks that forbidding is not a quality of things but attaches to acts. As-Sa'di draws from the word game that the animal must be wild and of a kind that is eaten. The test and the cost of a breach belong to 5:94 and 5:95. Jurists differ on whether someone in ihram may eat what another person hunted; a pilgrim facing that should ask a qualified scholar.",
+            "bn": "ওয়া হুররিমা আলাইকুম সাইদুল বাররি মা দুমতুম হুরুমা: যতক্ষণ তোমরা ইহরামে, স্থলের শিকার তোমাদের উপর হারাম। তাবারী সীমাটা বোঝান এভাবে: ইহরাম থেকে বের না হওয়া পর্যন্ত। মুয়াসসার হজ বা উমরার নাম নেয়। কুরতুবী বলেন, হারাম হওয়া কোনো বস্তুর গুণ নয়, তা জুড়ে থাকে কাজের সঙ্গে। সা'দী শিকার শব্দটি থেকে বের করেন, প্রাণীটি বন্য হতে হবে, আর এমন যা খাওয়া হয়। পরীক্ষার কথা আর নিষেধ ভাঙার দায় আছে ৫:৯৪ ও ৫:৯৫ আয়াতে। অন্যের শিকার করা প্রাণী মুহরিম খেতে পারবে কি না, তা নিয়ে ফকীহদের মতভেদ আছে। এমন অবস্থায় পড়লে হাজি যেন যোগ্য আলেমের কাছে জেনে নেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Return Behind Both Rules",
+          "bn": "দুই বিধানের পেছনে এক ফেরা"
+        },
+        "p": [
+          {
+            "en": "Wattaqu Allaha alladhi ilayhi tuhsharun: and fear Allah, to whom you will be gathered. At-Tabari calls it a warning given in advance: guard yourselves by obeying Him in what these verses ordered and forbade, from wine and gambling to the game of the land in ihram, for your return is to Him, and He will punish disobedience and reward obedience. Al-Qurtubi hears emphasis: after allowing and forbidding, the gathering is mentioned to strengthen the warning.",
+            "bn": "ওয়াত্তাকুল্লাহাল্লাযী ইলাইহি তুহশারুন: আর আল্লাহকে ভয় করো, যাঁর কাছে তোমাদের জড়ো করা হবে। তাবারী একে বলেন আগেভাগে দেওয়া সতর্কবার্তা। মদ আর জুয়া থেকে শুরু করে ইহরামে স্থলের শিকার পর্যন্ত এসব আয়াতে যা আদেশ আর নিষেধ এসেছে, তাতে তাঁর আনুগত্য করে নিজেদের বাঁচাও। ফেরা তো তাঁরই কাছে। নাফরমানির শাস্তি তিনি দেবেন, আনুগত্যের প্রতিদানও দেবেন। কুরতুবী এতে জোর দেওয়ার সুর শোনেন: হালাল আর হারাম জানানোর পর আল্লাহ হাশরের কথা তুললেন, যাতে সতর্কতা আরও প্রবল হয়।"
+          },
+          {
+            "en": "As-Sa'di finds help in the same words: seek aid for your taqwa in knowing that you will be gathered to Him, for He will repay you according to whether you kept it. The full closing returns word for word in 58:9, on private talk, and nearly so in 2:203, on pilgrims as they depart. The command follows the permission here as well as the ban.",
+            "bn": "এই কথাতেই সা'দী সাহায্যও খুঁজে পান: তোমরা তাঁর কাছে জড়ো হবে, এই জানাটাকেই তাকওয়ার সহায় বানাও। তাকওয়া রক্ষা করেছ কি না, তিনি সে অনুযায়ীই প্রতিদান দেবেন। পুরো সমাপ্তিটা হুবহু ফিরে আসে ৫৮:৯ আয়াতে, গোপন আলাপের প্রসঙ্গে। আর প্রায় একই কথা আছে ২:২০৩ আয়াতে, হাজিদের ফিরে যাওয়ার প্রসঙ্গে। এখানে আদেশটা নিষেধের পরে যেমন, অনুমতির পরেও তেমনই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking Myself at the Shore",
+          "bn": "তীরে দাঁড়িয়ে নিজেকে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "When a meal is plainly lawful, do I still say whose gift it is? Is there something I am asked to leave for a set time, and do I count the days or value them? Who is on the road near me, and could my provision reach them? Ibn 'Umar (RA) changed his answer after reading the verse again. When did I last let a verse change mine?",
+            "bn": "খাবার যখন স্পষ্ট হালাল, তখনও কি মুখে আনি এ কার দান? কোনো কিছু কি আমাকে কিছু দিনের জন্য ছাড়তে বলা হয়েছে? আমি কি শুধু দিন গুনছি, নাকি দিনগুলোর দাম বুঝছি? আমার কাছের পথে কে চলছে, আমার রিজিক কি তার কাছে পৌঁছাতে পারে? ইবন উমর (রাঃ) আয়াতটি আবার পড়ে নিজের উত্তর বদলেছিলেন। শেষ কবে কোনো আয়াতকে আমি আমার উত্তর বদলাতে দিয়েছি?"
+          },
+          {
+            "en": "A supplication can be made from the verse's own meaning, offered as that and not as a transmitted text: O Allah, bless us in what You have opened to us, and make it easy to leave what You have closed. Let our provision reach those who travel. And on the Day You gather us, let us be among those who feared You in the permission as well as in the ban.",
+            "bn": "আয়াতের অর্থ থেকেই একটি দোয়া করা যায়। এটি হাদীসে বর্ণিত দোয়া নয়, নিজের ভাষায় চাওয়া: হে আল্লাহ, আমাদের জন্য যা খুলে দিয়েছেন তাতে বরকত দিন, আর যা বন্ধ করেছেন তা ছেড়ে থাকা সহজ করে দিন। আমাদের রিজিক যেন পথের মানুষের কাছেও পৌঁছায়। আর যেদিন আমাদের জড়ো করবেন, সেদিন আমাদের রাখুন তাদের মধ্যে, যারা নিষেধের সময় যেমন, অনুমতির সময়ও তেমনই আপনাকে ভয় করেছে।"
+          }
+        ]
+      }
+    ]
+  },
   "5:97": {
     "sections": [
       {

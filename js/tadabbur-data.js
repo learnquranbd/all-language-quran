@@ -70763,6 +70763,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask Allah for others as well as yourself, take the step He sets before you, enjoy what He provides, and never turn the strength it gives you to spreading harm.",
     "lessonBn": "নিজের সঙ্গে অন্যদের জন্যও আল্লাহর কাছে চান, তিনি যে পদক্ষেপ সামনে রাখেন তা নিন, তাঁর রিযিক ভোগ করুন, আর সেই রিযিকের শক্তি কখনো ক্ষতি ছড়ানোর কাজে লাগাবেন না।"
+  },
+  "5:96": {
+    "reflectionEn": "Two doors stand in one sentence. The sea is opened: its catch and its food are made lawful, a provision for you and for people on the road. The land's game is closed, but only for a time: as long as you are in ihram. Then one command is laid over both: fear Allah, to whom you will be gathered. It is easy to think of Him when something is forbidden and to forget Him when something is allowed. This verse does not leave me that habit. What I am given is also something I will answer for, and what I am asked to leave, I am asked to leave for His sake. The open hand and the held-back hand are both on their way to Him.",
+    "reflectionBn": "এক বাক্যে দুটি দরজা। সাগরের দরজা খোলা: তার শিকার আর তার খাবার হালাল, আপনার জন্যও, পথে থাকা মানুষের জন্যও। স্থলের শিকারের দরজা বন্ধ, তবে কিছু সময়ের জন্য, যতক্ষণ আপনি ইহরামে আছেন। তারপর দুটির উপরেই একটি আদেশ: আল্লাহকে ভয় করো, যাঁর কাছে তোমাদের জড়ো করা হবে। কিছু নিষেধ হলে তাঁর কথা সহজেই মনে পড়ে, আর কিছু হালাল হলে তাঁকে ভুলে যাওয়াও সহজ। এ আয়াত আমাকে সেই অভ্যাসে থাকতে দেয় না। যা পেলাম তারও জবাব দিতে হবে, আর যা ছাড়তে বলা হলো তা ছাড়ব তাঁরই জন্য। যে হাত বাড়িয়ে নেয় আর যে হাত গুটিয়ে রাখে, দুটোই তাঁর দিকে চলেছে।",
+    "pointsEn": [
+      "When something is plainly allowed to me, do I still remember who allowed it?",
+      "What have I been asked to leave only for a time, and do I treat that time as a burden or as a way of drawing near to Him?",
+      "The provision is for you and for travellers. Who is passing through my life now that I could feed from what I have?",
+      "Have I ever taken what others say about a verse without opening it and reading it again for myself?",
+      "If I knew I would be gathered to Allah tonight, which of my ordinary, lawful habits would I want to put right?"
+    ],
+    "pointsBn": [
+      "যা আমার জন্য স্পষ্ট হালাল, তা নেওয়ার সময় কি মনে থাকে কে তা হালাল করেছেন?",
+      "কোন জিনিসটা আমাকে কেবল কিছু সময়ের জন্য ছাড়তে বলা হয়েছে? সেই সময়টাকে আমি বোঝা ভাবি, নাকি তাঁর কাছে যাওয়ার পথ?",
+      "এই রিজিক আপনার জন্য, আবার মুসাফিরের জন্যও। এখন আমার জীবনের পথ ধরে কে যাচ্ছে, যাকে আমার যা আছে তা থেকে খাওয়াতে পারি?",
+      "কোনো আয়াত নিয়ে লোকের কথা শুনেই কি থেমে গেছি, নিজে খুলে আরেকবার পড়ে দেখিনি?",
+      "আজ রাতেই আল্লাহর কাছে জড়ো হতে হবে জানলে আমার রোজকার কোন হালাল অভ্যাসটা আগে ঠিক করতে চাইতাম?"
+    ],
+    "lessonEn": "Take with thanks what Allah opens, leave what He closes for as long as He closes it, and in both remember that you will be gathered to Him.",
+    "lessonBn": "আল্লাহ যা খুলে দেন তা শোকরের সঙ্গে নিন, যা বন্ধ করেন তা যতদিন বন্ধ ততদিন ছেড়ে থাকুন, আর দুই অবস্থাতেই মনে রাখুন, আপনাকে তাঁর কাছেই জড়ো হতে হবে।"
   }
 };
 
