@@ -69903,6 +69903,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask for the road of those Allah has favoured, then mind both gaps in yourself: do what you already know, and learn before you act.",
     "lessonBn": "আল্লাহ যাঁদের অনুগ্রহ করেছেন, তাঁদের পথ চান। তারপর নিজের দুটি ফাঁকই খেয়াল রাখুন: যা জানেন তা করুন, আর করার আগে জেনে নিন।"
+  },
+  "2:124": {
+    "reflectionEn": "Ibrahim (AS) is given words to act on, and he completes them. Only then comes the promise: you will be someone people follow. His first thought is his children: and from them too? The answer is open and guarded at once. It can be theirs, but My covenant does not reach the wrongdoers. So the line he founded carries no automatic claim, and no one inherits nearness to Allah the way one inherits a house. The verse names nobody, and it gives us nobody to point at. It turns me instead to two things within my reach: to finish what I have been asked to do, and to pray that those who come after me will be upright before they are important.",
+    "reflectionBn": "ইবরাহীম (আঃ)-কে কিছু কথা দেওয়া হলো, আমল করার জন্য। তিনি সবগুলো পুরো করলেন। প্রতিশ্রুতি এলো তার পরে: মানুষ আপনাকে অনুসরণ করবে। শুনেই তাঁর মনে পড়ল সন্তানদের কথা: আর আমার বংশধরদের থেকেও? উত্তরে দরজা খোলা আছে, আবার পাহারাও আছে। তারাও পেতে পারে, তবে আমার অঙ্গীকার জালিমদের কাছে পৌঁছায় না। তাই তাঁর বংশে জন্ম নিলেই কোনো দাবি তৈরি হয় না। বাড়িঘর উত্তরাধিকারে মেলে, আল্লাহর নৈকট্য সেভাবে মেলে না। আয়াতে কারও নাম নেই, আঙুল তোলার মতো কাউকে আমাদের হাতে তুলেও দেওয়া হয়নি। আমার সামনে বরং থাকে নিজের সাধ্যের দুটি কাজ। আমাকে যা করতে বলা হয়েছে, তা শেষ করা। আর দু'আ করা, আমার পরে যারা আসবে তারা যেন বড় মানুষ হওয়ার আগে সৎ মানুষ হয়।",
+    "pointsEn": [
+      "Which duty have I started and left half done, and what would completing it look like this week?",
+      "Who is already copying me, at home or at work, and what are they learning from the way I behave when I am tired?",
+      "When I pray for my children or for the young people I love, do I ask for their success first, or for their uprightness?",
+      "Have I ever leaned on my family's name or piety as if it could stand in for my own obedience?",
+      "Is there someone I am wronging, even in a small way, while I ask Allah to honour me?"
+    ],
+    "pointsBn": [
+      "কোন দায়িত্বটা শুরু করে আধাআধি ফেলে রেখেছি? এ সপ্তাহে সেটা পুরো করতে গেলে কী করতে হবে?",
+      "ঘরে বা কাজের জায়গায় কে এখনই আমাকে দেখে শিখছে? আমি ক্লান্ত থাকলে যে আচরণ করি, তা থেকে সে কী শিখছে?",
+      "সন্তানের জন্য, বা যে ছোটদের ভালোবাসি তাদের জন্য দু'আ করতে গিয়ে আগে কী চাই, সাফল্য নাকি সততা?",
+      "পরিবারের নাম বা দ্বীনদারির উপর এমনভাবে ভর দিয়েছি কি, যেন তা আমার নিজের আনুগত্যের জায়গা নিতে পারে?",
+      "আল্লাহর কাছে সম্মান চাইছি, অথচ অল্প হলেও কারও উপর জুলুম করে যাচ্ছি, এমন কেউ কি আছে?"
+    ],
+    "lessonEn": "Finish what Allah has asked of you before you hope to be followed, and pray for your descendants' uprightness, because His covenant passes by character and not by blood.",
+    "lessonBn": "মানুষ আপনাকে অনুসরণ করবে, এ আশার আগে আল্লাহ যা করতে বলেছেন তা পুরো করুন। আর বংশধরদের সততার জন্য দু'আ করুন, কারণ তাঁর অঙ্গীকার রক্তের সূত্রে নয়, চরিত্রের সূত্রে পৌঁছায়।"
   }
 };
 

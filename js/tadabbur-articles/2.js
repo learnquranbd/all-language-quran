@@ -10099,6 +10099,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:124": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Father Everyone Claims",
+          "bn": "সবাই যাঁকে নিজের বলে"
+        },
+        "p": [
+          {
+            "en": "Wa-idhi btala Ibrahima rabbuhu: and when his Lord tried Ibrahim (AS). The long address that ended at 2:123 spoke to a people; this verse turns to one man. Al-Qurtubi gives the link: the Ka'bah and the qiblah had been mentioned, and that leads on to Ibrahim, who built the House. The verses that follow stay with him at that House.",
+            "bn": "ওয়া ইযিবতালা ইবরাহীমা রাব্বুহু: আর যখন ইবরাহীম (আঃ)-কে তাঁর রব পরীক্ষা করলেন। ২:১২৩ আয়াতে যে দীর্ঘ সম্বোধন শেষ হলো, তার শ্রোতা ছিল একটি সম্প্রদায়। এ আয়াত ফিরল একজন মানুষের দিকে। কুরতুবী যোগসূত্রটা ধরিয়ে দেন: কা'বা আর কিবলার কথা এসেছিল, সেখান থেকেই আসে ইবরাহীমের কথা, যিনি ঘরটি বানিয়েছেন। পরের আয়াতগুলোও তাঁর সঙ্গে সেই ঘরের কাছেই থাকে।"
+          },
+          {
+            "en": "Ibn Kathir reads the opening as an instruction to the Prophet ﷺ: remind those who claim Ibrahim's way of how Allah tried him. As-Sa'di remarks that the People of the Book and the idolaters alike claimed him. Ibn Kathir sets 3:68 beside this: the people nearest to Ibrahim are those who followed him. The verse tells how he reached his rank, by being tried and completing what he was given, and that speaks to anyone proud of a forebear, a Muslim family included.",
+            "bn": "ইবন কাসীর শুরুটা পড়েন নবী ﷺ-এর প্রতি নির্দেশ হিসেবে: যারা ইবরাহীমের পথের দাবিদার, তাদের মনে করিয়ে দিন আল্লাহ তাঁকে কীভাবে পরীক্ষা করেছিলেন। সা'দী বলেন, আহলে কিতাব আর মুশরিক সবাই তাঁকে নিজেদের বলে দাবি করত। ইবন কাসীর এর পাশে রাখেন ৩:৬৮: ইবরাহীমের সবচেয়ে কাছের মানুষ তারাই, যারা তাঁকে অনুসরণ করেছে। আয়াত বলছে তিনি সেই মর্যাদায় পৌঁছালেন কীভাবে: পরীক্ষা দিয়ে, আর যা দেওয়া হয়েছিল তা পুরো করে। পূর্বপুরুষ নিয়ে যে-ই গর্ব করে, কথাটা তার জন্যও, মুসলিম পরিবারও এর বাইরে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tried by the One Who Nurtures",
+          "bn": "যিনি গড়ে তোলেন, তিনিই পরখ করেন"
+        },
+        "p": [
+          {
+            "en": "Ibtala means He tested, at-Tabari says, and he compares 4:6, where guardians are told to test the orphans. Al-Baghawi guards against a wrong idea here: Allah does not try His servants in order to learn their state, for He knows them; He does it so that they may know it, and know one another. As-Sa'di adds that a trial sorts the false claimant from the truthful, whose gold comes out pure.",
+            "bn": "ইবতালা মানে পরীক্ষা করলেন, বলেন তাবারী। তুলনায় আনেন ৪:৬, যেখানে অভিভাবকদের বলা হয়েছে এতিমদের পরখ করে দেখতে। বাগাভী এখানে একটা ভুল ধারণা ঠেকান। বান্দার অবস্থা জানার জন্য আল্লাহ পরীক্ষা করেন না, তিনি তো তাদের জানেনই। তিনি পরীক্ষা করেন যাতে বান্দারা নিজেদের অবস্থা জানে, একে অন্যকেও চেনে। সা'দী যোগ করেন, পরীক্ষায় মিথ্যা দাবিদার টেকে না, আর যে সত্যবাদী তার সোনা খাঁটি হয়ে বেরিয়ে আসে।"
+          },
+          {
+            "en": "In the Arabic, Ibrahim comes before his Lord in the sentence. Al-Qurtubi says he is placed first out of concern for him, since it is already known that it is the Lord who tries, and the attached pronoun requires that order too. Ma'arif al-Qur'an sees honour in it, and lingers on the name Rabb, He who brings a thing to completeness stage by stage. This trial, it says, was no punishment and no search for something hidden, but part of that nurturing.",
+            "bn": "আরবি বাক্যে আগে আসে ইবরাহীমের নাম, পরে তাঁর রবের কথা। কুরতুবী বলেন, নামটা আগে এসেছে গুরুত্ব বোঝাতে, কারণ পরীক্ষা যে রবই করেন তা তো জানা কথা। শেষে জুড়ে থাকা সর্বনামটিও এই ক্রম দাবি করে। মাআরিফুল কুরআন এতে সম্মান দেখে, আর রব নামটির কাছে একটু থামে: যিনি কোনো কিছুকে ধাপে ধাপে পূর্ণতায় পৌঁছে দেন। তাই এ পরীক্ষা কোনো অপরাধের শাস্তি ছিল না, লুকানো কিছু খুঁজে বের করাও ছিল না। ছিল সেই গড়ে তোলারই অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Were the Words?",
+          "bn": "কথাগুলো কী ছিল"
+        },
+        "p": [
+          {
+            "en": "The words, for at-Tabari, are duties Allah revealed to Ibrahim and charged him to carry out. Which duties? He lays out the answers in turn, and several go back to Ibn Abbas (RA). Through Ikrimah: the laws of Islam, thirty shares of them, counted from 9:112, 33:35 and passages in Surahs 23 and 70. Through Tawus: ten acts of cleanliness, five for the head and five for the body, the tooth-stick, the nails and circumcision among them. Through Hanash: ten again, six for the body and four from the rites of Hajj.",
+            "bn": "তাবারীর কাছে এই কথাগুলো হলো এমন কিছু দায়িত্ব, যা আল্লাহ ইবরাহীমকে ওহী করে পালন করতে বলেছিলেন। কোন দায়িত্ব? তিনি মতগুলো একে একে সাজান। কয়েকটি ইবন আব্বাস (রাঃ) থেকে এসেছে। ইকরিমার সূত্রে: ইসলামের বিধান, মোট ত্রিশ ভাগ, যা গোনা হয় ৯:১১২, ৩৩:৩৫ আর ২৩ ও ৭০ নম্বর সূরার কিছু আয়াত থেকে। তাউসের সূত্রে: পরিচ্ছন্নতার দশটি কাজ, পাঁচটি মাথার আর পাঁচটি শরীরের, যার মধ্যে মিসওয়াক, নখ কাটা ও খতনা আছে। হানাশের সূত্রে: এখানেও দশটি, তবে ছয়টি শরীরের আর চারটি হজের কাজ।"
+          },
+          {
+            "en": "The rites of Hajj alone is another answer from Ibn Abbas. Ash-Sha'bi says only that circumcision was among the words. Al-Hasan names the star, the moon and the sun, the fire, the migration and circumcision, and in another report the sacrifice of his son; through the first three, he says, Ibrahim knew that his Lord is everlasting. Ibn Kathir adds, from Ibn Abbas through Ibn Ishaq: parting from his people, arguing with Nimrod, the fire, leaving his homeland, caring for guests, and the command about his son.",
+            "bn": "ইবন আব্বাস থেকে আরেকটি উত্তর: শুধু হজের কাজগুলো। শা'বী কেবল এটুকু বলেন যে খতনা সেগুলোর একটি। হাসান বলেন তারা, চাঁদ ও সূর্য, আগুন, হিজরত আর খতনার কথা, অন্য এক বর্ণনায় ছেলেকে কুরবানি করার কথাও। প্রথম তিনটির বেলায়, তিনি বলেন, ইবরাহীম জেনেছেন যে তাঁর রব চিরস্থায়ী। ইবন কাসীর ইবন ইসহাকের সূত্রে ইবন আব্বাসের আরও একটি কথা আনেন: নিজের জাতিকে ছেড়ে আসা, নমরূদের সঙ্গে যুক্তিতর্ক, আগুন, দেশত্যাগ, মেহমানদারি আর ছেলের ব্যাপারে সেই আদেশ।"
+          },
+          {
+            "en": "One group looks no further than the passage itself. Mujahid says Ibrahim was tried by the verses that come next, beginning with I am making you an imam for the people. Abu Salih counts that sentence and the verses about the rites, and ar-Rabi' carries the list on through 2:125 and 2:127. As-Suddi chooses the prayers of 2:127 to 2:129. A longer report from Mujahid makes it a conversation of request after request.",
+            "bn": "একদল উত্তর খোঁজেন এই আয়াতগুলোর ভেতরেই। মুজাহিদ বলেন, ইবরাহীমের পরীক্ষা হয়েছিল পরের আয়াতগুলো দিয়ে, যার শুরু আমি আপনাকে মানুষের ইমাম বানাচ্ছি কথাটি থেকে। আবু সালিহ ধরেন এই বাক্য আর হজের কাজের আয়াতগুলো। রাবী' তালিকাটা টেনে নেন ২:১২৫ ও ২:১২৭ পর্যন্ত। সুদ্দী বেছে নেন ২:১২৭ থেকে ২:১২৯ আয়াতের দু'আগুলো। মুজাহিদের একটি লম্বা বর্ণনায় ব্যাপারটা কথোপকথনের মতো, যেখানে আবেদন আসে একের পর এক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where At-Tabari Stops",
+          "bn": "তাবারী যেখানে রায় দেন না"
+        },
+        "p": [
+          {
+            "en": "After setting all this out, at-Tabari declines to choose. What is certain is that Allah tried Ibrahim with words and he completed them. They may be everything these authorities named, or part of it, for by the reports he was tested in all of it and obeyed. But no one may say that Allah meant one of these in particular, or meant them all, without a proof that has to be accepted: a report from the Messenger ﷺ or a consensus. No such report, he says, is sound.",
+            "bn": "সব মত সাজিয়ে তাবারী কোনো একটি বেছে নেন না। নিশ্চিত শুধু এটুকু: আল্লাহ ইবরাহীমকে কিছু কথা দিয়ে পরীক্ষা করেছেন, আর তিনি তা পুরো করেছেন। কথাগুলো এঁদের বলা সবকিছুই হতে পারে, আবার তার কিছু অংশও হতে পারে। কারণ বর্ণনামতে এর সবগুলোতেই তাঁর পরীক্ষা হয়েছে, আর তিনি মেনেছেন। তবে আল্লাহ ঠিক এটিই বুঝিয়েছেন, বা সবগুলোই বুঝিয়েছেন, এমন কথা বলতে হলে মেনে নেওয়ার মতো দলিল লাগবে: রাসূল ﷺ-এর কোনো হাদীস, নয়তো ইজমা। তেমন কোনো হাদীস, তিনি বলেন, সহীহ সূত্রে নেই।"
+          },
+          {
+            "en": "He mentions two narrations near the subject and says that their chains are open to question; the reflection on 53:36 takes up that material. He repeats that his first answer is the right one, then allows that preferring Mujahid, Abu Salih and ar-Rabi' would still be a position one could hold, since the verses that follow read like an explanation of the words. Ibn Kathir finds the earlier statement stronger, with the words covering everything mentioned, because the context, he says, points away from what that group held.",
+            "bn": "কাছাকাছি বিষয়ে তিনি দুটি বর্ণনার উল্লেখ করেন। বলেন, দুটির সনদেই আপত্তির জায়গা আছে। ৫৩:৩৬ আয়াতের আলোচনায় সেগুলোর কথা এসেছে। এরপর আবার বলেন, তাঁর প্রথম কথাটিই সঠিক। তবে মেনে নেন, কেউ মুজাহিদ, আবু সালিহ আর রাবী'র মতকে এগিয়ে রাখলে সেটাও একটা মত হতে পারে, কারণ পরের আয়াতগুলো পড়তে কথাগুলোর ব্যাখ্যার মতোই লাগে। ইবন কাসীরের কাছে আগের বক্তব্যটিই বেশি জোরালো, যেখানে উল্লেখ করা সবকিছুই কথাগুলোর মধ্যে পড়ে। তাঁর যুক্তি, আয়াতের প্রসঙ্গ ওই দলের মতের দিকে যায় না।"
+          },
+          {
+            "en": "Al-Qurtubi asks something else: who is the subject of fa-atammahunna, and he completed them? In Mujahid's conversation, he says, it would be Allah who completed, granting what was asked. In the report about cleanliness it is Ibrahim, and that is the plain sense of the Qur'an; he calls this report the sounder of the two. Then he quotes az-Zajjaj, that these sayings do not contradict each other, since Ibrahim was tried with all of it.",
+            "bn": "কুরতুবীর প্রশ্ন অন্য জায়গায়: ফাআতাম্মাহুন্না, অর্থাৎ পুরো করলেন, কিন্তু কে? তিনি বলেন, মুজাহিদের কথোপকথন ধরলে পুরো করেছেন আল্লাহ, যা চাওয়া হয়েছে তা দিয়ে। পরিচ্ছন্নতার বর্ণনা ধরলে পুরো করেছেন ইবরাহীম, আর কুরআনের সরল অর্থ এটাই। দুটির মধ্যে এই বর্ণনাকেই তিনি বেশি সহীহ বলেন। এরপর যাজ্জাজের কথা আনেন: মতগুলো একে অন্যের বিরোধী নয়, কারণ এর সবকিছু দিয়েই ইবরাহীমের পরীক্ষা হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Small Acts on the List",
+          "bn": "তালিকার ছোট ছোট কাজ"
+        },
+        "p": [
+          {
+            "en": "No commentary read here attaches a sound hadith that names the words. Beside the report about cleanliness Ibn Kathir places one he calls close to it, from A'isha (RA) in Sahih Muslim (261). There the Prophet ﷺ counts ten acts as part of the fitra, among them clipping the moustache, the tooth-stick, water in the nose and cutting the nails. The narrator had forgotten the tenth, and thought it may have been rinsing the mouth. The hadith mentions neither Ibrahim nor this verse.",
+            "bn": "কথাগুলো কী, তা বলে দেয় এমন কোনো সহীহ হাদীস এখানে পড়া তাফসীরগুলোর কোনোটি এ আয়াতের সঙ্গে জুড়ে দেয়নি। পরিচ্ছন্নতার বর্ণনাটির পাশে ইবন কাসীর সহীহ মুসলিমের (261) একটি হাদীস রাখেন, আয়েশা (রাঃ) থেকে, তাঁর ভাষায় এটি তার কাছাকাছি। সেখানে নবী ﷺ দশটি কাজকে ফিতরাতের অংশ হিসেবে গোনেন, যার মধ্যে আছে গোঁফ ছাঁটা, মিসওয়াক, নাকে পানি দেওয়া আর নখ কাটা। বর্ণনাকারী দশমটি ভুলে গিয়েছিলেন, তাঁর ধারণা সেটা কুলি করা হতে পারে। হাদীসটিতে ইবরাহীমের কথা নেই, এ আয়াতের কথাও নেই।"
+          },
+          {
+            "en": "The answers cover a wide range: a fire and a command about a son, but also nails and a tooth-stick. Few of us will meet anything like the first pair; the second comes round every week. Ibn Abbas explains fa-atammahunna as he carried them out, and Qatadah as he acted on them and completed them; at-Tabari ties it to 53:37, Ibrahim who fulfilled. If the small acts are on the list, faithfulness in them is part of completing it.",
+            "bn": "উত্তরগুলো পাশাপাশি রাখলে পরিসরটা চোখে পড়ে। একদিকে আগুন আর ছেলের ব্যাপারে সেই আদেশ, অন্যদিকে নখ আর মিসওয়াক। প্রথম দুটির মতো কিছু আমাদের বেশির ভাগের জীবনে আসবে না। পরের দুটি ফিরে আসে প্রতি সপ্তাহে। ফাআতাম্মাহুন্না কথাটির ব্যাখ্যায় ইবন আব্বাস বলেন, তিনি সেগুলো আদায় করেছেন। কাতাদাহ বলেন, সেগুলোর উপর আমল করে পুরো করেছেন। তাবারী একে জোড়েন ৫৩:৩৭ আয়াতের সঙ্গে: ইবরাহীম, যিনি পূর্ণ করেছিলেন। ছোট কাজগুলোও যদি তালিকায় থাকে, তবে সেগুলোতে যত্নবান হওয়াও পুরো করারই অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Imam Is Someone Followed",
+          "bn": "ইমাম মানে যাঁর পেছনে চলা হয়"
+        },
+        "p": [
+          {
+            "en": "Inni ja'iluka lil-nasi imama: I am making you an imam for the people. At-Tabari explains imam as someone followed and taken as an example. He spells the promise out: believers after you will have you ahead of them, following your guidance and the practice you keep by My command and revelation. Al-Qurtubi notes that the builder's line is called an imam, and the road too, because people make their way by it.",
+            "bn": "ইন্নী জাইলুকা লিন্নাসি ইমামা: আমি আপনাকে মানুষের ইমাম বানাচ্ছি। তাবারীর ব্যাখ্যায় ইমাম তিনি, যাঁকে অনুসরণ করা হয়, যাঁকে আদর্শ ধরা হয়। প্রতিশ্রুতিটা তিনি খুলে বলেন: আপনার পরে যারা ঈমান আনবে, আপনি থাকবেন তাদের সামনে। তারা চলবে আপনার দেখানো পথে, আর আমার আদেশ ও ওহী মেনে আপনি যে সুন্নাহ পালন করেন সেই সুন্নাহয়। কুরতুবী জানান, রাজমিস্ত্রির সুতাকেও ইমাম বলে, রাস্তাকেও, কারণ মানুষ তা ধরেই গন্তব্যে যায়।"
+          },
+          {
+            "en": "Ibn Kathir calls the promise a recompense: as Ibrahim kept the commands and left what was forbidden, Allah made him an example to be followed. As-Sa'di describes people walking behind him to their lasting happiness; the tools of this station, he says, are patience and certainty. Ma'arif al-Qur'an finds the same pair in 32:24, about leaders who guided by Allah's command. It takes imam here to mean above all a prophet, with the general sense of a leader included.",
+            "bn": "ইবন কাসীর একে বলেন প্রতিদান। ইবরাহীম আদেশ মেনেছেন, নিষেধ থেকে সরে থেকেছেন, তাই আল্লাহ তাঁকে অনুসরণীয় আদর্শ বানালেন। সা'দীর ছবিতে মানুষ তাঁর পেছনে হেঁটে চিরস্থায়ী সুখের দিকে যায়। এ মর্যাদার হাতিয়ার, তিনি বলেন, সবর আর ইয়াকীন। মাআরিফুল কুরআন এই জোড়াটি পায় ৩২:২৪ আয়াতে, যেখানে সেই নেতাদের কথা আছে যাঁরা আল্লাহর আদেশে পথ দেখাতেন। মাআরিফের মতে এখানে ইমাম মানে সবার আগে নবী, সাধারণ অর্থে নেতাও এর ভেতরে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Asks for His Children",
+          "bn": "সন্তানদের জন্য চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa min dhurriyyati, two words in Arabic: and from my descendants. At-Tabari fills in what is left unsaid: make from them imams who are followed, as You have made me. Some held that he was asking for his line to stay on his religion, as in 14:35. At-Tabari disagrees: the request comes straight after the promise of imamate, and had Ibrahim wanted something different he would have said so. Al-Qurtubi also records a view that hears a question: and my descendants, Lord, what of them?",
+            "bn": "ওয়া মিন যুররিয়্যাতী, আরবিতে মাত্র দুটি শব্দ: আর আমার বংশধরদের থেকেও। যা বলা হয়নি, তাবারী তা পূরণ করেন: তাদের মধ্য থেকেও এমন ইমাম বানান যাদের অনুসরণ করা হবে, যেমন আমাকে বানিয়েছেন। কেউ কেউ বলেছেন, তিনি চেয়েছিলেন তাঁর বংশ তাঁর দ্বীনের উপর থাকুক, যেমন ১৪:৩৫ আয়াতে। তাবারী এতে একমত নন। আবেদনটা এসেছে ইমামতের প্রতিশ্রুতির ঠিক পরে, অন্য কিছু চাইলে ইবরাহীম তা বলেই দিতেন। কুরতুবী আরেকটি মতও আনেন, যেখানে কথাটা প্রশ্ন: হে রব, আর আমার বংশধরেরা, তাদের কী হবে?"
+          },
+          {
+            "en": "As-Sa'di hears care in it. Ibrahim was glad of the station and asked for it for his offspring, so that his rank and theirs might rise. This too, he says, was part of being an imam: his sincerity towards the servants of Allah, and his love that those who guide should be many among them. The Muyassar words the request modestly, as make some of my offspring imams, by Your favour.",
+            "bn": "সা'দী এতে দরদ শোনেন। ইবরাহীম সেই মর্যাদা পেয়ে খুশি হলেন, আর সন্তানদের জন্যও তা চাইলেন, যাতে তাঁর আর তাদের মর্যাদা বাড়ে। সা'দী বলেন, এটাও তাঁর ইমামতেরই অংশ: আল্লাহর বান্দাদের জন্য তাঁর আন্তরিক কল্যাণকামিতা, আর তাদের মধ্যে পথ দেখানোর মানুষ বাড়ুক, এই ভালোবাসা। মুয়াসসারের ভাষায় আবেদনটি বিনয়ের: আপনার অনুগ্রহে আমার বংশের কিছু মানুষকে ইমাম বানান।"
+          },
+          {
+            "en": "Was he answered? Ibn Kathir says yes, and gives 29:27 as the proof: Allah placed prophethood and the Book among his descendants. At-Tabari says Allah told him He would do it, except for those of them who were people of wrongdoing. As-Sa'di draws the hopeful half out of the wording: whoever is not a wrongdoer can reach this imamate, provided he takes the means to it. The reflections on 2:125, 2:126 and 2:128 show how Ibrahim's next prayers already carry this answer inside them.",
+            "bn": "তিনি কি সাড়া পেলেন? ইবন কাসীর বলেন, পেয়েছেন, আর প্রমাণ হিসেবে আনেন ২৯:২৭: আল্লাহ তাঁর বংশধরদের মধ্যে নবুওয়াত ও কিতাব রেখেছেন। তাবারী বলেন, আল্লাহ জানালেন যে তিনি তা করবেন, তবে তাদের মধ্যে যারা জুলুমের পথে চলে তারা বাদ। সা'দী কথাটির আশার দিকটা বের করে আনেন: যে জালিম নয়, সে এ ইমামত পেতে পারে, যদি সে তার উপায়গুলো ধরে। ইবরাহীমের পরের দু'আগুলোতে এ উত্তর কীভাবে মিশে আছে, তা আছে ২:১২৫, ২:১২৬ ও ২:১২৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Covenant Does Not Reach",
+          "bn": "অঙ্গীকার যেখানে পৌঁছায় না"
+        },
+        "p": [
+          {
+            "en": "La yanalu 'ahdi al-zalimin: My covenant does not reach the wrongdoers. At-Tabari reads it as Allah informing us that a wrongdoer will not be an imam whom people of good follow, because this honour belongs to those close to Him and obedient to Him. He also explains the grammar: the covenant is the subject, the thing that does not arrive, and the wrongdoers are its object.",
+            "bn": "লা ইয়ানালু আহদিয যালিমীন: আমার অঙ্গীকার জালিমদের কাছে পৌঁছায় না। তাবারীর মতে আল্লাহ এখানে জানিয়ে দিচ্ছেন, জালিম এমন ইমাম হবে না যাকে ভালো মানুষেরা অনুসরণ করে। কারণ এ সম্মান তাঁর বন্ধু ও অনুগতদের জন্য। বাক্যের গড়নটাও তিনি বুঝিয়ে দেন: এখানে কর্তা হলো অঙ্গীকার, সেটিই পৌঁছায় না, আর যাদের কাছে পৌঁছায় না তারা জালিম।"
+          },
+          {
+            "en": "What is the covenant? As-Suddi: prophethood. Mujahid and Ikrimah: imamate, so that no wrongdoer is an imam to be followed. Qatadah: safety with Allah on the Day of Resurrection, though in this world the wrongdoer has had a share of it and lives by it. Ar-Rabi' and ad-Dahhak: Allah's religion, and ar-Rabi' cites 37:113, where the offspring of Ibrahim and Ishaq include both the doer of good and the plain wronger of himself. 'Ata': His command, in at-Tabari, and mercy, in al-Baghawi. Ibn Abbas, in a report at-Tabari gives: no covenant binds you to obey a wrongdoer in his wrong.",
+            "bn": "অঙ্গীকারটা কী? সুদ্দী বলেন, নবুওয়াত। মুজাহিদ ও ইকরিমা বলেন, ইমামত, তাই কোনো জালিম অনুসরণীয় ইমাম হয় না। কাতাদাহ বলেন, কিয়ামতের দিন আল্লাহর কাছে নিরাপত্তা, যদিও দুনিয়ায় জালিমও তার ভাগ পেয়েছে, তা দিয়েই বেঁচে আছে। রাবী' ও দাহহাক বলেন, আল্লাহর দ্বীন। রাবী' আনেন ৩৭:১১৩, যেখানে ইবরাহীম ও ইসহাকের বংশে সৎকর্মশীলও আছে, আবার নিজের উপর স্পষ্ট জুলুম করে এমন মানুষও আছে। আতা বলেন, তাঁর আদেশ, এটি তাবারীর বর্ণনা, আর বাগাভীর বর্ণনায় রহমত। তাবারীর আনা বর্ণনায় ইবন আব্বাস বলেন, জুলুমের কাজে জালিমের কথা মানতে কোনো অঙ্গীকার আপনাকে বাধ্য করে না।"
+          },
+          {
+            "en": "At the end at-Tabari gathers rather than chooses. The covenant is prophethood and imamate for people of good in this world, and also the covenant that saves, in the next, whoever kept it here. Under the statement he hears news given to Ibrahim: some of his children would associate others with Allah and wrong themselves and His servants. Al-Baghawi settles on prophethood and imamate, then records a view that it means safety from the Fire, with the wrongdoer being the idolater, as in 6:82.",
+            "bn": "শেষে তাবারী একটি বেছে না নিয়ে কয়েকটিকে একত্র করেন। এ অঙ্গীকার দুনিয়ায় নবুওয়াত আর ভালো মানুষদের জন্য ইমামত। আবার সেই অঙ্গীকারও, যা এখানে পূরণ করলে মানুষ আখিরাতে মুক্তি পায়। কথাটার ভেতরে তিনি ইবরাহীমের জন্য একটা খবরও শোনেন: তাঁর সন্তানদের কেউ কেউ আল্লাহর সঙ্গে শরীক করবে, নিজের উপর আর তাঁর বান্দাদের উপর জুলুম করবে। বাগাভী স্থির হন নবুওয়াত ও ইমামতে। তারপর আরেকটি মত আনেন: এর মানে আগুন থেকে নিরাপত্তা, আর জালিম মানে মুশরিক, যেমন ৬:৮২ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer That Names No One",
+          "bn": "যে উত্তরে কারও নাম নেই"
+        },
+        "p": [
+          {
+            "en": "The answer names a quality and no person. It says that wrongdoing shuts a person out, and it licenses nothing against any living person, family, community or ruler. It gives no reader the right to announce who is cut off from Allah's covenant. What the words do settle holds for every family line, the noblest included: birth does not carry a wrongdoer in.",
+            "bn": "উত্তরে একটা দোষের কথা আছে, কোনো মানুষের নাম নেই। আয়াত বলছে, জুলুমই মানুষকে বাইরে রাখে। জীবিত কোনো ব্যক্তি, পরিবার, সম্প্রদায় বা শাসকের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। আল্লাহর অঙ্গীকার থেকে কে বাদ পড়ল, তা ঘোষণা করার অধিকারও কোনো পাঠককে দেয় না। আয়াত যা স্থির করে দেয়, তা সব বংশের বেলায় খাটে, সবচেয়ে সম্মানিত বংশেরও: জন্মের জোরে জালিম ভেতরে ঢোকে না।"
+          },
+          {
+            "en": "Someone is probably following you already: a child who copies how you speak when you are angry, a younger colleague who watches what you let pass. Ibrahim was told he would be followed after he had completed what was asked of him, so begin there: finish one duty you left half done. Then borrow his request for those who come after you. Ask for their guidance before their honour, and ask that you and they be kept from the wrongdoing the answer warns about.",
+            "bn": "আপনাকে হয়তো এখনই কেউ অনুসরণ করছে। কোনো শিশু শিখছে রাগলে আপনি কীভাবে কথা বলেন, কোনো ছোট সহকর্মী দেখছে আপনি কোন জিনিসটা চোখ বুজে ছেড়ে দেন। ইবরাহীমকে যা বলা হয়েছিল তা পুরো করার পরেই তিনি অনুসরণীয় হওয়ার কথা শুনেছিলেন। আপনিও সেখান থেকে শুরু করুন: আধাআধি পড়ে থাকা একটা দায়িত্ব শেষ করুন। তারপর যারা আপনার পরে আসবে, তাদের জন্য তাঁর মতো করে চান। সম্মান চাওয়ার আগে তাদের হেদায়েত চান। আর যে জুলুমের কথা উত্তরে আছে, তা থেকে নিজের জন্য ও তাদের জন্য আশ্রয় চান।"
+          }
+        ]
+      }
+    ]
+  },
   "2:125-126": {
     "sections": [
       {
