@@ -67945,6 +67945,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Spend your tiredness on what leads to the home where no tiredness reaches, and when good comes to you, name Allah's bounty before your own effort.",
     "lessonBn": "যে ঘরে কোনো ক্লান্তি পৌঁছায় না, সেই ঘরের পথেই নিজের ক্লান্তি খরচ করুন। আর ভালো কিছু পেলে নিজের চেষ্টার আগে আল্লাহর অনুগ্রহের কথা বলুন।"
+  },
+  "37:52": {
+    "reflectionEn": "In Paradise a man remembers a companion, and what comes back is not a name or a face but a question: are you really one of those who hold this to be true? The companion was not asking in order to learn. He had made up his mind, and he found it strange that someone so close to him had not done the same. The man in Paradise does not say that he won the argument. He only repeats what was said to him, from the very place he had believed in. Someone may put that question to me one day, kindly or with a smirk. What will I answer? And before I say a word, do my giving, my prayer and my patience already answer yes?",
+    "reflectionBn": "জান্নাতে বসে এক মানুষের পুরোনো এক সাথীর কথা মনে পড়ে। নাম নয়, চেহারা নয়, মনে পড়ে তার একটা প্রশ্ন: তুমি কি সত্যিই তাদের একজন, যারা এসব সত্য বলে মানে? সাথীটি জানার জন্য জিজ্ঞেস করত না। তার সিদ্ধান্ত নেওয়া হয়ে গিয়েছিল। এত কাছের একজন মানুষ কেন তার মতো ভাবে না, এটাই তার কাছে অদ্ভুত লাগত। জান্নাতের মানুষটি বলেন না যে তর্কে তিনি জিতেছিলেন। যে জায়গার উপর ঈমান এনেছিলেন, সেখানে বসে শুধু সেই কথাটা আবার শোনান। একদিন আমাকেও কেউ এ প্রশ্ন করতে পারে, নরম গলায় কিংবা ঠোঁট বাঁকিয়ে। আমি কী জবাব দেব? আর মুখ খোলার আগেই আমার দান, আমার নামাজ, আমার সবর কি হ্যাঁ বলে দেয়?",
+    "pointsEn": [
+      "If someone close to me asked today whether I truly believe in the life to come, would I answer plainly or change the subject?",
+      "What have I given up or given away that makes sense only if the Day of Recompense is real?",
+      "When I question someone about their faith, am I trying to understand them or to make them feel small?",
+      "Whose surprise at my belief has made me quieter about it than I used to be?",
+      "What sentence of mine might someone still be repeating years from now, and would I be glad to hear it again?"
+    ],
+    "pointsBn": [
+      "কাছের কেউ আজ যদি জানতে চায় আমি সত্যিই আখিরাতে বিশ্বাস করি কি না, আমি কি সোজাসুজি জবাব দেব, নাকি প্রসঙ্গ পাল্টাব?",
+      "এমন কী ছেড়েছি বা দান করেছি, যার মানে দাঁড়ায় কেবল প্রতিদানের দিন সত্য হলেই?",
+      "কারও ঈমান নিয়ে প্রশ্ন করার সময় আমি কি তাকে বুঝতে চাই, নাকি ছোট করতে চাই?",
+      "আমার বিশ্বাস দেখে কার অবাক হওয়া আমাকে আগের চেয়ে চুপচাপ করে দিয়েছে?",
+      "আমার বলা কোন কথাটা কেউ হয়তো বহু বছর পরও মনে করে বলবে? সে কথা আবার শুনলে কি আমার ভালো লাগবে?"
+    ],
+    "lessonEn": "Being asked in disbelief whether you really believe is no reason to believe less. Answer calmly, let your deeds say yes, and never use a question to shame someone out of faith.",
+    "lessonBn": "কেউ অবিশ্বাসের সুরে জানতে চাইল আপনি সত্যিই মানেন কি না, তাতে ঈমান কমার কিছু নেই। শান্তভাবে জবাব দিন, আপনার আমলই হ্যাঁ বলুক। আর প্রশ্নের খোঁচায় কাউকে ঈমান নিয়ে লজ্জায় ফেলবেন না।"
   }
 };
 

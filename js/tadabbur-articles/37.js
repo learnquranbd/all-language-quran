@@ -3679,6 +3679,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:52": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Sentence He Still Remembers",
+          "bn": "যে কথাটা আজও মনে আছে"
+        },
+        "p": [
+          {
+            "en": "Yaqulu a-innaka la-mina l-musaddiqin: he would say, are you really among those who affirm? In Arabic the verse is four words. A man in Paradise has just told the others that he once had a companion (37:51), and this is the first thing he tells them about him. He gives no name and no trade. He gives what the companion used to say. As-Sa'di adds a single word to the opening, li, to me: he used to say to me. The English Ibn Kathir also hears a habit in it: who used to say.",
+            "bn": "ইয়াকূলু আইন্নাকা লামিনাল মুসাদ্দিকীন: সে বলত, তুমি কি সত্যিই তাদের দলে, যারা সত্য বলে মানে? আরবিতে আয়াতটিতে আছে চারটি শব্দ। জান্নাতের এক মানুষ এইমাত্র সঙ্গীদের বলেছেন, তাঁর একজন সাথী ছিল (৩৭:৫১)। সেই সাথীর ব্যাপারে প্রথমেই তিনি শোনান এ কথা। নাম বলেন না, পেশাও বলেন না, বলেন সে কী বলত। সা'দী শুরুতে একটি শব্দ জুড়ে দেন, লী, আমাকে: সে আমাকে বলত। ইংরেজি ইবন কাসীরেও অভ্যাসের সুরটা আছে: যে বলত।"
+          },
+          {
+            "en": "The sentence does not end here. The companion's words run on into 37:53, with its dust and bones, and al-Muyassar explains the two verses together as a single speech. Yet the pause between them is worth keeping. The second half asks about bodies and what becomes of them. This first half asks about a person: you, are you one of them? Before the companion says what he finds impossible, he says whom he finds hard to understand. The reflection on 37:53 studies the rest of his speech, and this one stays with the opening.",
+            "bn": "কথাটা এখানে শেষ হয় না। সাথীর কথা গড়িয়ে যায় ৩৭:৫৩ আয়াতে, মাটি আর হাড়ের প্রসঙ্গে। মুয়াসসার দুটি আয়াতকে মিলিয়ে একটি বক্তব্য হিসেবেই ব্যাখ্যা করে। তবু মাঝখানের বিরতিটুকু খেয়াল করার মতো। পরের অংশের প্রশ্ন দেহ নিয়ে, দেহের কী হবে তা নিয়ে। আর এই প্রথম অংশের প্রশ্ন মানুষটাকে নিয়ে: তুমি, তুমিও কি ওদের একজন? কোন জিনিস তার অসম্ভব লাগে তা বলার আগে সে বলছে, কোন মানুষটাকে সে বুঝে উঠতে পারে না। বাকি কথার আলোচনা আছে ৩৭:৫৩ আয়াতের ভাবনায়। এখানে আমরা শুরুটুকু নিয়েই থাকব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Affirm What, Exactly",
+          "bn": "কী সত্য বলে মানা"
+        },
+        "p": [
+          {
+            "en": "Al-musaddiqin are those who hold something to be true, and the verse does not say what. The commentators supply it, each at his own length. Al-Baghawi needs one word: bil-ba'th, the resurrection. Al-Qurtubi names two things, the raising and the recompense. Ibn Kathir lists four: the resurrection, the coming forth, the reckoning and the recompense. At-Tabari puts the companion's meaning into a full question: do you affirm that you will be raised after your death, and be recompensed for your deeds, and be called to account?",
+            "bn": "মুসাদ্দিকীন মানে যারা কোনো কিছুকে সত্য বলে মানে। কী সেটা, আয়াতে বলা নেই। তাফসীরকারেরা তা জুড়ে দেন, কেউ অল্প কথায়, কেউ একটু বেশি কথায়। বাগাভীর লাগে একটি শব্দ: বিল-বা'স, পুনরুত্থান। কুরতুবী বলেন দুটি জিনিসের কথা, পুনরুত্থান ও প্রতিদান। ইবন কাসীরের তালিকায় আছে চারটি: পুনরুত্থান, কবর থেকে উঠে আসা, হিসাব ও প্রতিদান। তাবারী সাথীর মনের কথাটা পুরো একটা প্রশ্নে সাজান: তুমি কি মানো যে মৃত্যুর পর তোমাকে তোলা হবে, তোমার আমলের প্রতিদান দেওয়া হবে, আর তোমার হিসাব নেওয়া হবে?"
+          },
+          {
+            "en": "These lists differ in length, not in direction. Al-Baghawi names the event, and the others go on to say what the event is for. That second step changes the weight of the question. A person might be asked whether the dead will rise and treat it as a puzzle about nature. At-Tabari's wording does not leave it there, because each part of it is addressed to you: your death, your deeds, your account. On his reading, what the companion could not accept was that his own friend expected to answer for his life.",
+            "bn": "তালিকাগুলো কোনোটা ছোট, কোনোটা বড়, কিন্তু সবগুলোর মুখ একই দিকে। বাগাভী ঘটনাটার নাম নেন, আর বাকিরা বলে দেন ঘটনাটা কিসের জন্য। এই বাড়তি ধাপে প্রশ্নের ওজন বদলে যায়। মৃতেরা উঠবে কি না, এ প্রশ্নকে কেউ প্রকৃতির এক ধাঁধা ভেবে সরিয়ে রাখতে পারে। তাবারীর ভাষায় সে সুযোগ নেই। কারণ তাঁর বাক্যের প্রতিটি অংশ বলছে তোমার কথা: তোমার মৃত্যু, তোমার আমল, তোমার হিসাব। তাঁর ব্যাখ্যায় সাথীটি যা মানতে পারছিল না তা হলো, তারই বন্ধু নিজের জীবনের জবাব দেওয়ার অপেক্ষায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Names for His Tone",
+          "bn": "তার সুরের পাঁচ নাম"
+        },
+        "p": [
+          {
+            "en": "Words like these can be said in many voices, and Ibn Kathir tells us which voice this was. The companion said it, he writes, by way of ta'ajjub, takdhib, istib'ad, kufr and 'inad: astonishment, calling it a lie, deeming it far-fetched, disbelief and stubbornness. The list begins with surprise and ends with a will that has set itself. Astonishment alone can be innocent, since anyone may be amazed by news of the resurrection. Stubbornness is another matter. By the end of Ibn Kathir's list, no answer the believer could give was going to be weighed.",
+            "bn": "এমন কথা নানা সুরে বলা যায়। ইবন কাসীর জানিয়ে দেন, এখানে সুরটা কেমন ছিল। তিনি লেখেন, সাথীটি এ কথা বলত তাআজ্জুব, তাকযীব, ইসতিবআদ, কুফর আর ইনাদের সঙ্গে: বিস্ময়, মিথ্যা বলে উড়িয়ে দেওয়া, অসম্ভব ভাবা, অবিশ্বাস ও জেদ। তালিকার শুরু বিস্ময় দিয়ে, শেষ এমন এক মন দিয়ে যে আগেই বেঁকে বসেছে। শুধু বিস্ময়ে দোষ নেই, পুনরুত্থানের খবরে যে কেউ অবাক হতে পারে। জেদ আলাদা জিনিস। তালিকার শেষে পৌঁছে বোঝা যায়, মুমিন যে জবাবই দিক, তা আর ওজন করে দেখা হতো না।"
+          },
+          {
+            "en": "Two others describe the same tone from different sides. Al-Muyassar rewrites the question with how: how can you affirm the resurrection, which is strange in the extreme? There the weight falls on the claim, which the companion treats as absurd on its face. At-Tabari puts it on the man. He describes the words as the companion's rejection of his friend's affirming, inkar qarinihi 'alayhi at-tasdiq. For al-Muyassar the companion cannot get past the idea. For at-Tabari he is objecting to a person who holds it. The two glosses fit together, and neither hears a sincere enquiry.",
+            "bn": "আরও দুজন একই সুরকে দুই দিক থেকে দেখান। মুয়াসসার প্রশ্নটা সাজায় 'কীভাবে' দিয়ে: যে পুনরুত্থান চরম অদ্ভুত ব্যাপার, তা তুমি কীভাবে সত্য বলে মানো? এখানে জোরটা দাবির উপর, যা সাথীর চোখে শুনলেই আজগুবি। তাবারী জোর দেন মানুষটার উপর। তাঁর বর্ণনায় এ হলো বন্ধুর সত্য মানাকেই সাথীর প্রত্যাখ্যান, ইনকারু কারীনিহি আলাইহিত তাসদীক। মুয়াসসারের ব্যাখ্যায় সাথী ধারণাটাই হজম করতে পারে না। তাবারীর ব্যাখ্যায় তার আপত্তি সেই মানুষকে নিয়ে, যে ধারণাটা ধরে আছে। দুটি ব্যাখ্যা পাশাপাশি খাপ খায়, আর কোনোটাতেই আন্তরিক জিজ্ঞাসার সুর নেই।"
+          },
+          {
+            "en": "At-Tabari also passes on, under the verse before, a report from Ibn 'Abbas in which the companion is an idolater whose friend is a person of faith. There his words are given as: you really do affirm that you will be raised after death, when we have been dust? In that paraphrase the question has almost become a statement. The companion already knows the answer. He has lived beside this man and seen what he holds. He is not finding out whether his friend believes. He is telling him how it looks from outside. Others took the companion for a devil; the reflection on 37:51 sets out both views.",
+            "bn": "আগের আয়াতের অধীনে তাবারী ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনাও আনেন। সেখানে সাথীটি মুশরিক, আর তার বন্ধু ঈমানদার। বর্ণনায় তার কথাটা এ রকম: তুমি তো সত্যিই মানো যে মৃত্যুর পর তোমাকে তোলা হবে, যখন আমরা মাটি হয়ে গেছি? এভাবে বললে প্রশ্নটা প্রায় বিবৃতি হয়ে যায়। সাথী জবাব আগে থেকেই জানে। সে এই মানুষটার পাশে থেকেছে, সে কী মানে তা দেখেছে। বন্ধু বিশ্বাস করে কি না, তা সে খুঁজে বের করছে না। বাইরে থেকে ব্যাপারটা কেমন দেখায়, সেটাই শুনিয়ে দিচ্ছে। অন্য এক মতে সাথীটি ছিল শয়তান। দুটি মতই আছে ৩৭:৫১ আয়াতের ভাবনায়।"
+          },
+          {
+            "en": "So the fault here is not that a question was asked. The Qur'an itself records Ibrahim (AS) asking his Lord to show him how He gives life to the dead; asked whether he had not believed, he said yes, but only that his heart may be satisfied (2:260). None of the commentaries read here makes that comparison, and it is offered only as a contrast between two questions on one subject. Ibrahim's comes from belief and seeks rest for the heart. The companion's comes from denial and seeks to unsettle someone else's.",
+            "bn": "কাজেই প্রশ্ন করাটা এখানে দোষ নয়। কুরআন নিজেই জানায়, ইবরাহীম (আঃ) তাঁর রবের কাছে দেখতে চেয়েছিলেন তিনি কীভাবে মৃতকে জীবন দেন। তিনি কি বিশ্বাস করেন না, এ কথার জবাবে বলেছিলেন, অবশ্যই করি, তবে যেন আমার মন প্রশান্ত হয় (২:২৬০)। এখানে পড়া কোনো তাফসীরে এ তুলনা নেই। একই বিষয়ে করা দুটি প্রশ্নের ফারাক দেখাতেই কথাটা তোলা। ইবরাহীম (আঃ)-এর প্রশ্ন আসে ঈমান থেকে, চায় মনের প্রশান্তি। সাথীর প্রশ্ন আসে অস্বীকার থেকে, চায় আরেকজনের মন টলিয়ে দিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Story As-Suddi Told",
+          "bn": "সুদ্দীর মুখে শোনা কাহিনি"
+        },
+        "p": [
+          {
+            "en": "Further on in the surah, under 37:61, Ibn Kathir brings a story from Ibn Abi Hatim about these very words. It is a commentator's story, not a hadith and not an established fact. 'Umar ibn 'Abd ar-Rahman al-Abbar asked as-Suddi about the companion and his question. As-Suddi wanted to know what had brought it to mind; he had just recited it, he said, and wished to ask. Then memorise this, as-Suddi told him. There were two partners among the Children of Israel, one a believer and one a disbeliever, and they parted with six thousand dinars, three thousand each.",
+            "bn": "সূরার আরও সামনে, ৩৭:৬১ আয়াতের অধীনে, ইবন কাসীর ঠিক এই কথাগুলো নিয়েই ইবন আবী হাতিমের সূত্রে একটি কাহিনি আনেন। এটি একজন তাফসীরকারের বলা কাহিনি, হাদীস নয়, প্রমাণিত ঘটনাও নয়। উমর ইবন আবদুর রহমান আল-আব্বার সুদ্দীকে জিজ্ঞেস করেছিলেন সেই সাথী আর তার প্রশ্নের কথা। সুদ্দী জানতে চান, হঠাৎ এ কথা মনে এল কেন। তিনি বলেন, এইমাত্র আয়াতটা পড়েছি, তাই জিজ্ঞেস করতে ইচ্ছা হলো। সুদ্দী বলেন, তাহলে মনে গেঁথে রাখো। বনী ইসরাঈলে দুজন অংশীদার ছিল, একজন মুমিন, একজন কাফির। ৬ হাজার দীনার ভাগ করে তারা আলাদা হয়ে যায়, প্রত্যেকে পায় ৩ হাজার।"
+          },
+          {
+            "en": "What follows has the same outline as the story told in the reflection on 18:32: one man buys, and the other gives the like sum to the poor and asks Allah for its match in Paradise. As-Suddi tells what came next in fuller detail. The believer is left with nothing. He puts on a cotton shirt and a woollen wrap and labours with his hands, then hires himself out to tend another man's animals, and is struck and accused of stealing their barley. So he goes to his old partner, hoping to work his land for a crust a day and something to wear.",
+            "bn": "এর পরের কাঠামোটা ১৮:৩২ আয়াতের ভাবনায় বলা কাহিনির মতোই। একজন কেনে, অন্যজন সমান টাকা গরিবদের দিয়ে আল্লাহর কাছে জান্নাতে তার মতো জিনিস চায়। তবে এরপর কী হলো, সুদ্দী তা আরও বিস্তারিত বলেন। মুমিনের হাতে আর কিছুই থাকে না। সুতির জামা আর পশমি চাদর গায়ে দিয়ে সে গতর খাটায়। তারপর আরেকজনের পশু দেখাশোনার কাজ নেয়, সেখানে মার খায়, পশুর যব চুরির অপবাদও শোনে। শেষে সে পুরোনো অংশীদারের কাছে যায়। আশা, তার জমিতে খেটে রোজ এক টুকরো রুটি আর গায়ের কাপড়টুকু পাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Handshake Broken Off",
+          "bn": "মাঝপথে ছাড়িয়ে নেওয়া হাত"
+        },
+        "p": [
+          {
+            "en": "The partner rides out, recognises him, greets him and takes his hand. Did you not receive as much money as I did? What did you do with it? Do not ask me, says the believer, but the other insists: he will see no kindness until he tells. So he tells. 'I lent it.' To whom? 'To the One of ample means, who pays in full.' Who is that? 'Allah, my Lord' (our translation). The hands are still joined. The partner pulls his away, says the words of 37:52 and 37:53, and leaves him standing there.",
+            "bn": "অংশীদার বাহনে চড়ে বেরিয়ে আসে, তাকে চিনতে পারে, সালাম দেয়, হাত মেলায়। আমি যত পেয়েছিলাম তুমিও কি তত টাকা পাওনি? কী করলে তা দিয়ে? মুমিন বলে, ও কথা জিজ্ঞেস কোরো না। কিন্তু সে ছাড়ে না: না বললে আমার কাছ থেকে কোনো ভালো ব্যবহার পাবে না। তখন মুমিন বলে, 'ধার দিয়েছি।' কাকে? 'এমন একজনকে, যিনি সচ্ছল, যিনি পুরোটা শোধ করেন।' কে তিনি? 'আল্লাহ, আমার রব' (আমাদের অনুবাদ)। হাত তখনো হাতে ধরা। অংশীদার নিজের হাত ছাড়িয়ে নেয়, ৩৭:৫২ ও ৩৭:৫৩ আয়াতের কথাগুলো বলে, তারপর তাকে সেখানেই রেখে চলে যায়।"
+          },
+          {
+            "en": "In this telling the question has an occasion. It answers a man who has acted on what he believes, so the companion is mocking a deed as much as an idea. The believer's word, lent, also has a home in the Qur'an, though as-Suddi does not point to it: who is it that would loan Allah a goodly loan, so He will multiply it for him (57:11)? To someone who expects no reckoning, such a loan is money thrown away. The sum makes sense only if the Day comes, and that is exactly what the companion will not grant.",
+            "bn": "এ বর্ণনায় প্রশ্নটার একটা উপলক্ষ আছে। যাকে বলা হচ্ছে, সে নিজের বিশ্বাস অনুযায়ী কাজ করে ফেলেছে। তাই সাথীর বিদ্রূপ যতটা বিশ্বাস নিয়ে, ততটাই আমল নিয়ে। মুমিনের মুখের 'ধার' শব্দটা কুরআনেও আছে, যদিও সুদ্দী তা দেখিয়ে দেন না: কে আছে যে আল্লাহকে উত্তম ঋণ দেবে, ফলে তিনি তা তার জন্য বহু গুণ বাড়িয়ে দেবেন (৫৭:১১)? যে হিসাবের দিনে বিশ্বাস করে না, তার কাছে এমন ঋণ মানে টাকা পানিতে ফেলা। হিসাবটা মেলে কেবল সেই দিন এলে। আর ঠিক ওটাই সাথী মানতে নারাজ।"
+          },
+          {
+            "en": "This must be held at its proper weight. It is a story as-Suddi told about two men of the Children of Israel, not a hadith of the Prophet ﷺ. Ibn Kathir gives no grading beside it and says only that such partner stories fall within the general sense of 37:61. Al-Qurtubi goes further about the pair in al-Kahf and says these verses were revealed about them; the reflection on 18:32 takes that up. None of the commentaries read here attaches a hadith to 37:52. Nor is the story a rule about how much to give away.",
+            "bn": "কাহিনিটাকে তার ঠিক ওজনেই রাখতে হবে। এ হলো বনী ইসরাঈলের দুজন মানুষ নিয়ে সুদ্দীর বলা একটা কাহিনি, নবী ﷺ-এর হাদীস নয়। ইবন কাসীর এর পাশে কোনো মান উল্লেখ করেননি। শুধু বলেছেন, দুই অংশীদারের এমন কাহিনি ৩৭:৬১ আয়াতের সাধারণ অর্থের ভেতরে পড়ে। সূরা কাহফের দুজনের ব্যাপারে কুরতুবী আরও এগিয়ে বলেন, এ আয়াতগুলো তাদের নিয়েই নাযিল হয়েছে। সে আলোচনা আছে ১৮:৩২ আয়াতের ভাবনায়। এখানে পড়া কোনো তাফসীর ৩৭:৫২ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি। কতটা দান করতে হবে, সে নিয়মও এ কাহিনি থেকে আসে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard on Earth, Repeated Above",
+          "bn": "দুনিয়ায় শোনা, জান্নাতে বলা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari places a different partners' story under this very verse, from Furat ibn Tha'laba, and the reflection on 37:53 tells it. What matters here is where our sentence falls. In Furat's account no one is shown saying it on earth. It appears only at the end, when the charitable man has been led through his house and gardens and says: I had a companion who used to say, are you really among those who affirm? As-Suddi's account has it twice, once at the broken handshake and once in Paradise.",
+            "bn": "ঠিক এই আয়াতের অধীনে তাবারী দুই অংশীদারের আরেকটি কাহিনি আনেন, ফুরাত ইবন সা'লাবার সূত্রে। ৩৭:৫৩ আয়াতের ভাবনায় সেটি বলা আছে। এখানে দেখার বিষয়, আমাদের বাক্যটা কোথায় আসে। ফুরাতের বর্ণনায় দুনিয়ায় কাউকে এ কথা বলতে দেখা যায় না। কথাটা আসে একেবারে শেষে। দানশীল মানুষটিকে তাঁর ঘর আর বাগান ঘুরিয়ে দেখানো হয়, তখন তিনি বলেন: আমার এক সাথী ছিল, সে বলত, তুমি কি সত্যিই তাদের দলে, যারা এসব মানে? সুদ্দীর বর্ণনায় কথাটা আসে দুবার, একবার ছাড়িয়ে নেওয়া হাতের মুহূর্তে, আরেকবার জান্নাতে।"
+          },
+          {
+            "en": "The details move from one telling to another: the sums, the purchases, the last meeting. What stays fixed is the Qur'an's own sentence, and in both accounts it returns to the believer at the same point, when he is looking at what he was promised. As-Suddi has him pass land, palms and rivers and ask whose they are, and be told they are his. Only then does he remember the companion. The question that was meant to make his hope look foolish comes back to him while he stands inside what he had hoped for.",
+            "bn": "এক বর্ণনা থেকে আরেক বর্ণনায় খুঁটিনাটি বদলায়: টাকার অঙ্ক, কেনাকাটা, শেষ দেখা। বদলায় না কুরআনের নিজের বাক্যটা। আর দুই বর্ণনাতেই সেটা মুমিনের মনে ফেরে একই মুহূর্তে, যখন তাঁকে দেওয়া ওয়াদা তাঁর চোখের সামনে। সুদ্দীর বর্ণনায় তিনি জমি, খেজুর গাছ আর নহরের পাশ দিয়ে যান, জানতে চান এসব কার, আর শোনেন এগুলো তাঁরই। তার পরেই মনে পড়ে সাথীর কথা। যে প্রশ্ন তাঁর আশাকে বোকামি বানাতে চেয়েছিল, সেটাই ফিরে আসে যখন তিনি সেই আশার জিনিসের ভেতরে দাঁড়িয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Verb, Honoured",
+          "bn": "একই শব্দ, এবার সম্মানে"
+        },
+        "p": [
+          {
+            "en": "The companion says musaddiqin as if it were something to be ashamed of. The Qur'an uses the same verb as praise. Earlier in this surah the Prophet ﷺ is said to have come with the truth and saddaqa, confirmed, the messengers (37:37). Later Ibrahim (AS) is told, saddaqta, you have fulfilled the vision (37:105). In 70:26 those who yusaddiquna, affirm, the Day of Recompense are counted among the people of prayer. The commentaries read here do not gather these verses; they are set side by side only to show the company the word keeps.",
+            "bn": "সাথীর মুখে মুসাদ্দিকীন শব্দটা যেন লজ্জার কিছু। কুরআনে একই ক্রিয়া আসে প্রশংসা হয়ে। এ সূরারই আগের অংশে বলা হয়েছে, নবী ﷺ সত্য নিয়ে এসেছেন এবং রাসূলদের সত্য বলে সমর্থন করেছেন, সাদ্দাকা (৩৭:৩৭)। পরে ইবরাহীম (আঃ)-কে বলা হয়, সাদ্দাকতা, তুমি স্বপ্নকে সত্যে পরিণত করেছ (৩৭:১০৫)। আর ৭০:২৬ আয়াতে যারা প্রতিদানের দিনকে সত্য বলে মানে, ইউসাদ্দিকূনা, তাদের গোনা হয়েছে নামাজি মানুষদের মধ্যে। এখানে পড়া তাফসীরগুলো এ আয়াতগুলো একত্র করেনি। শব্দটা কুরআনে কাদের সঙ্গে থাকে, তা দেখাতেই এদের পাশাপাশি রাখা।"
+          },
+          {
+            "en": "In 56:57 the question is turned around. We created you, Allah says, so why do you not affirm? The companion thought the believer owed him an explanation. That verse asks the explanation of the one who denies, and gives the reason in the same breath: he has already been made once. Its own reflection follows that argument. Beside 37:52 it does something simpler. It reminds a believer who has been made to feel strange that affirming is not the position in need of an excuse.",
+            "bn": "৫৬:৫৭ আয়াতে প্রশ্নটা উল্টো দিকে ঘুরে যায়। আল্লাহ বলেন, আমিই তোমাদের সৃষ্টি করেছি, তাহলে তোমরা সত্য বলে মানো না কেন? সাথী ভাবত, কৈফিয়ত দেওয়ার দায় মুমিনের। ওই আয়াত কৈফিয়ত চায় যে অস্বীকার করে তার কাছে, আর কারণটাও বলে দেয় একই সঙ্গে: তাকে তো আগেই একবার বানানো হয়েছে। সেই যুক্তির আলোচনা আছে ওই আয়াতের নিজের ভাবনায়। ৩৭:৫২ আয়াতের পাশে রাখলে তা আরও সহজ একটা কথা মনে করায়। যে মুমিনকে অদ্ভুত মানুষ বানিয়ে দেওয়া হয়েছে, সে জেনে রাখুক, সত্য মানার জন্য অজুহাত লাগে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Someone Asks You",
+          "bn": "কেউ যদি আপনাকে জিজ্ঞেস করে"
+        },
+        "p": [
+          {
+            "en": "The verse reports what one companion used to say to one believer, and 37:55 shows where that companion ended. It describes those two and licenses nothing against any living person or community. A friend, a relative or a stranger who asks whether you really believe in the resurrection may be curious, grieving or half persuaded. Nobody can hear stubbornness in another's heart, and the verse gives no one leave to treat a questioner as this companion or to speak of anyone's end. An honest question deserves a patient and honest answer.",
+            "bn": "আয়াতটি জানায় একজন সাথী একজন মুমিনকে কী বলত, আর ৩৭:৫৫ আয়াত দেখায় সেই সাথীর পরিণতি। কথাটা ওই দুজনকে নিয়েই। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কোনো বন্ধু, আত্মীয় বা অচেনা মানুষ যদি জানতে চায় আপনি সত্যিই পুনরুত্থানে বিশ্বাস করেন কি না, সে হয়তো কৌতূহলী, হয়তো শোকে আছে, হয়তো অর্ধেক মেনেই নিয়েছে। কারও মনের জেদ বাইরে থেকে শোনা যায় না। প্রশ্ন করলেই কাউকে এই সাথী ভাবার বা কারও পরিণতি নিয়ে রায় দেওয়ার অধিকার এ আয়াত দেয় না। সৎ প্রশ্নের পাওনা ধৈর্য নিয়ে দেওয়া সৎ জবাব।"
+          },
+          {
+            "en": "And when the question does come with a smirk, the man in Paradise shows that it can be outlived. The verse does not record what he answered. It records that he remembered, and where he was when he did. Being thought strange was never evidence against him. A reader can prepare a plain yes, and can let it be seen in things that make sense only if the Day is real: a gift no one hears of, a wrong left unavenged, a prayer kept when nobody would have known.",
+            "bn": "আর প্রশ্নটা যদি সত্যিই ঠোঁট বাঁকিয়ে আসে, জান্নাতের মানুষটি দেখিয়ে দেন, সেটাও পেরিয়ে যাওয়া যায়। তিনি কী জবাব দিয়েছিলেন, আয়াতে তা নেই। আছে তাঁর মনে পড়ার কথা, আর মনে পড়ার সময় তিনি কোথায় ছিলেন সে কথা। লোকে তাঁকে অদ্ভুত ভাবত, কিন্তু তা কখনোই তাঁর বিরুদ্ধে কোনো প্রমাণ ছিল না। পাঠকও একটা সোজা হ্যাঁ তৈরি রাখতে পারেন। সেই হ্যাঁ দেখা যাক এমন কাজে, যার মানে হয় কেবল সেই দিন সত্য হলেই: যে দানের কথা কেউ জানে না, যে অন্যায়ের বদলা নেওয়া হয়নি, যে নামাজ ছেড়ে দিলেও কেউ টের পেত না।"
+          }
+        ]
+      }
+    ]
+  },
   "37:53": {
     "sections": [
       {
