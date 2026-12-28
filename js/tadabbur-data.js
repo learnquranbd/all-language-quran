@@ -71563,6 +71563,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep asking Allah's forgiveness while the asking is open to you; it is a shelter for your own soul, never a measure for judging someone else's trouble.",
     "lessonBn": "ক্ষমা চাওয়ার সুযোগ যতক্ষণ আছে, আল্লাহর কাছে চাইতে থাকুন। ইস্তিগফার নিজের জন্য আশ্রয়, অন্যের বিপদ মাপার দাঁড়িপাল্লা নয়।"
+  },
+  "18:83": {
+    "reflectionEn": "People came with a question meant as a test: tell us about the one with the two horns. The answer promises only a mention of him. No birthplace follows, no dates, no family line. What follows is what he was given, how he treated people, and whom he thanked when the work was done. I notice how much I want the missing parts, and how easily I could collect facts about a life without letting it change mine. He held more power than I ever will, and when his great work stood finished he called it a mercy from his Lord. If only a short mention of me were kept, what would be in it? And would it show that I knew who gave me everything?",
+    "reflectionBn": "কিছু মানুষ পরীক্ষা করার জন্য প্রশ্ন নিয়ে এসেছিল: দুই শিংওয়ালা সেই মানুষটির কথা বলো। জবাবে কথা দেওয়া হলো শুধু তাঁর কিছু বৃত্তান্তের। জন্মস্থান নেই, সাল-তারিখ নেই, বংশের তালিকাও নেই। আছে তাঁকে কী দেওয়া হয়েছিল, মানুষের সঙ্গে তিনি কেমন ব্যবহার করেছিলেন, আর কাজ শেষে কার শোকর করেছিলেন। যা বলা হয়নি, আমার মন বারবার সেদিকেই যায়। একটা জীবন সম্পর্কে কত তথ্য জোগাড় করি, অথচ নিজের জীবন একটুও বদলায় না। আমার কোনোদিন যত ক্ষমতা হবে, তাঁর ছিল তার চেয়ে ঢের বেশি। তবু বিরাট কাজটা শেষ করে তিনি বলেছিলেন, এ আমার রবের রহমত। আমার কথা যদি অল্প কয়েক লাইনে লেখা থাকত, তাতে কী থাকত? সবকিছু কে দিয়েছেন তা যে আমি জানতাম, সেটুকু কি বোঝা যেত?",
+    "pointsEn": [
+      "When I ask a question about faith, am I looking for something to live by, or testing the person who has to answer?",
+      "Which detail do I keep chasing that Allah chose not to tell, and what has He told me that I have not yet acted on?",
+      "What power do I hold over others today, at home or at work, and do they feel it as help or as weight?",
+      "The last time something I built succeeded, whose name did I mention first?",
+      "If only a few lines about my life were kept, which deed would I want them to tell?"
+    ],
+    "pointsBn": [
+      "দ্বীনের কোনো বিষয়ে যখন প্রশ্ন করি, আমি কি মেনে চলার মতো কিছু খুঁজি, নাকি যিনি জবাব দেবেন তাঁকে যাচাই করি?",
+      "আল্লাহ যা বলেননি, এমন কোন খুঁটিনাটির পেছনে আমি ছুটছি? আর তিনি যা বলেছেন, তার কোনটা এখনো আমল করা হয়নি?",
+      "ঘরে বা কাজের জায়গায় আজ কার উপর আমার ক্ষমতা আছে? তারা কি সেটাকে সাহায্য মনে করে, নাকি বোঝা?",
+      "শেষবার আমার গড়া কোনো কাজ যখন সফল হলো, সবার আগে কার নাম নিয়েছিলাম?",
+      "আমার জীবনের অল্প কয়েকটা লাইন যদি রয়ে যায়, আমি চাইব তাতে কোন কাজটার কথা থাকুক?"
+    ],
+    "lessonEn": "Ask in order to act, be content with what Allah has chosen to tell, and whatever strength you hold, name the One who gave it to you.",
+    "lessonBn": "আমল করার জন্য প্রশ্ন করুন, আল্লাহ যতটুকু জানিয়েছেন তাতে সন্তুষ্ট থাকুন, আর যে শক্তিই হাতে থাকুক, যিনি দিয়েছেন তাঁর নাম নিন।"
   }
 };
 

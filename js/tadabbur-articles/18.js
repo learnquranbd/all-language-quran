@@ -8235,6 +8235,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:83": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Third of Three Questions",
+          "bn": "তিন প্রশ্নের শেষেরটি"
+        },
+        "p": [
+          {
+            "en": "Wa yas'alunaka 'an dhi l-qarnayn: and they ask you about Dhul-Qarnayn. Qul sa-atlu 'alaykum minhu dhikra: say, I will recite to you a mention of him. The verse has nine Arabic words, and two voices: a question that people brought, and an answer that Allah puts on the tongue of His Messenger ﷺ. The story of Musa (AS) and his teacher has just closed with the wall and the orphans (18:82). The account of Dhul-Qarnayn itself begins only in the next verse.",
+            "bn": "ওয়া ইয়াসআলূনাকা আন যিল কারনাইন: তারা আপনাকে যুলকারনাইন সম্পর্কে জিজ্ঞেস করে। কুল সাআতলূ আলাইকুম মিনহু যিকরা: বলুন, আমি তোমাদের কাছে তাঁর কিছু বৃত্তান্ত পড়ে শোনাব। আরবিতে মাত্র নয়টি শব্দ, তার মধ্যে দুটি কণ্ঠ। একটি মানুষের আনা প্রশ্ন, অন্যটি সেই জবাব, যা আল্লাহ তাঁর রাসূল ﷺ-এর মুখে তুলে দিচ্ছেন। মূসা (আঃ) আর তাঁর শিক্ষকের কাহিনি এইমাত্র দেয়াল ও দুই এতিমের কথায় শেষ হয়েছে (১৮:৮২)। যুলকারনাইনের আসল বৃত্তান্ত শুরু হবে পরের আয়াতে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an counts this as the last of three questions put to the Prophet ﷺ as a test. One was about the spirit, and its answer stands in 17:85. One was about the youths of the cave, whose story opens at 18:9. This is the third. The reply about the spirit ends by saying how little knowledge people have been given. The replies about the youths and about this traveller each give a story, though not every detail a listener might want.",
+            "bn": "মাআরিফুল কুরআনের হিসাবে নবী ﷺ-কে পরীক্ষা করতে তিনটি প্রশ্ন আনা হয়েছিল, এটি তার শেষটি। একটি ছিল রূহ নিয়ে, তার জবাব আছে ১৭:৮৫ আয়াতে। একটি গুহার যুবকদের নিয়ে, তাদের কাহিনি শুরু হয় ১৮:৯ থেকে। তৃতীয়টি এখানে। রূহের জবাব শেষ হয় এই বলে যে মানুষকে জ্ঞান দেওয়া হয়েছে সামান্যই। যুবকদের আর এই মুসাফিরের বেলায় মেলে কাহিনি, যদিও শ্রোতা যত খুঁটিনাটি চাইতে পারে তার সব নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Came With the Question",
+          "bn": "প্রশ্নটা কারা এনেছিল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari paraphrases the opening in his own voice: these idolaters ask you, Muhammad, about Dhul-Qarnayn, what his affair was and what his story was. The Muyassar says the same, the idolaters of your people, and Ma'arif al-Qur'an names them as the Quraysh of Makkah. At-Tabari then adds that it has also been said the askers were a group from the People of the Book, and for that view he sets down a report from 'Uqba ibn 'Amir (RA). It is only noted here, without its content. As-Sa'di leaves both possible.",
+            "bn": "তাবারী শুরুটা নিজের ভাষায় খুলে বলেন: হে মুহাম্মদ, এই মুশরিকরা আপনাকে যুলকারনাইন সম্পর্কে জিজ্ঞেস করে, তাঁর ব্যাপারটা কী ছিল, তাঁর কাহিনি কী। মুয়াসসারও তা-ই বলে, আপনার কওমের মুশরিকরা। মাআরিফুল কুরআন নাম ধরে বলে, তারা মক্কার কুরাইশ। তাবারী এরপর যোগ করেন, এ কথাও বলা হয়েছে যে প্রশ্নকারীরা ছিল আহলে কিতাবের একদল লোক। সেই মতের পক্ষে তিনি উকবা ইবন আমির (রাঃ)-এর একটি বর্ণনা আনেন। এখানে শুধু জানানো হলো যে বর্ণনাটি আছে, তার কথাগুলো আনা হলো না। সা'দী দুটোকেই সম্ভব বলে রেখে দেন।"
+          },
+          {
+            "en": "The verse itself gives the askers no name. Ibn Kathir's account, in which both groups have a part, is told in the reflection on 18:84. He and Ma'arif al-Qur'an describe a question used as a test, at a particular moment, by the people who brought it. The verse reports the asking and nothing wider. It licenses nothing against any living person or community, and it does not blame anyone for wanting to know. The wait that some reports place between the questions and their answers is told in the reflection on 18:23 and 18:24.",
+            "bn": "আয়াত নিজে প্রশ্নকারীদের কোনো নাম দেয় না। ইবন কাসীরের বিবরণে দুই দলেরই ভূমিকা আছে, সেটি বলা হয়েছে ১৮:৮৪ আয়াতের আলোচনায়। তাঁর ও মাআরিফুল কুরআনের বর্ণনায় এ ছিল পরীক্ষার প্রশ্ন, বিশেষ এক সময়ে বিশেষ কিছু মানুষের আনা। আয়াত সেই জিজ্ঞাসাটুকুর খবর দেয়, এর বেশি কিছু নয়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই। জানতে চাওয়ার জন্য কাউকে দোষও দেওয়া হয়নি। প্রশ্ন আর জবাবের মাঝখানে কিছু বর্ণনায় যে অপেক্ষার কথা আছে, তা বলা হয়েছে ১৮:২৩ ও ১৮:২৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mention, Not Everything",
+          "bn": "কিছু বৃত্তান্ত, সবটা নয়"
+        },
+        "p": [
+          {
+            "en": "What is promised is a dhikr. At-Tabari explains the reply as I will relate to you a report of him, and al-Baghawi gives the single word khabar, a report. Others bring out remembrance. The Muyassar has: a mention by which you may be reminded and take a lesson. As-Sa'di calls it useful news and wondrous speech, and explains: I will recite to you those of his circumstances in which there is something to remember and a lesson. One word is heard as the news and as its purpose.",
+            "bn": "কথা দেওয়া হচ্ছে একটি যিকিরের। তাবারী জবাবটা বোঝান এভাবে: আমি তোমাদের তাঁর একটি খবর শোনাব। বাগাভীও এক শব্দে বলেন, খবর। অন্যরা সামনে আনেন উপদেশের দিকটা। মুয়াসসারে আছে, এমন বৃত্তান্ত যা থেকে তোমরা উপদেশ নেবে, শিক্ষা নেবে। সা'দী একে বলেন উপকারী সংবাদ আর বিস্ময়কর কথা। তাঁর ব্যাখ্যা: তাঁর অবস্থার সেটুকু তোমাদের শোনাব, যাতে মনে রাখার মতো কিছু আছে, আছে শিক্ষা। একই শব্দে কেউ শুনেছেন খবর, কেউ শুনেছেন খবরের উদ্দেশ্য।"
+          },
+          {
+            "en": "Then there is the small word minhu, of him. Ma'arif al-Qur'an asks why the verse does not use a shorter phrase, simply his mention. Its answer is that min, together with the indefinite ending of dhikra, shows that the Qur'an has not promised the entire story of Dhul-Qarnayn in its historical setting. It has promised a part. As-Sa'di reaches the same place more simply: what lay beyond this of his circumstances, He did not recite to them. The gaps in the story were left by the One telling it.",
+            "bn": "এরপর ছোট্ট শব্দ মিনহু, তাঁর থেকে কিছু। মাআরিফুল কুরআন প্রশ্ন তোলে, আরও ছোট করে শুধু ‘তাঁর বৃত্তান্ত’ বলা হলো না কেন? জবাবে বলে, মিন শব্দটি আর যিকরা শব্দের শেষের অনির্দিষ্ট রূপ মিলে বুঝিয়ে দেয়, ইতিহাসের পটভূমিসহ যুলকারনাইনের পুরো কাহিনি শোনানোর কথা কুরআন দেয়নি। কথা দিয়েছে একটা অংশের। সা'দী আরও সহজ পথে একই জায়গায় পৌঁছান: এর বাইরে তাঁর যেসব অবস্থা, আল্লাহ তা তাদের শোনাননি। কাহিনির ফাঁকগুলো রেখেছেন তিনিই, যিনি কাহিনিটা বলছেন।"
+          },
+          {
+            "en": "The surah has done something like this already. On the number of the youths in the cave it lists what people will say, then tells the Prophet ﷺ to answer that his Lord knows their number best, and not to dispute about them except in what is plain (18:22). The comparison is this article's own, not the commentators'. In both places curiosity is met and also given a limit.",
+            "bn": "সূরাটি আগেও এমন করেছে। গুহার যুবকেরা কতজন ছিল, সে বিষয়ে মানুষ কী কী বলবে তা একে একে জানায়। তারপর নবী ﷺ-কে বলতে বলে, তাদের সংখ্যা আমার রবই ভালো জানেন, আর যা স্পষ্ট তার বাইরে এ নিয়ে তর্ক না করতে (১৮:২২)। তুলনাটা এই লেখার নিজের, তাফসীরকারদের নয়। দুই জায়গাতেই কৌতূহলের জবাব মেলে, আবার একটা সীমাও টানা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Two Horns?",
+          "bn": "দুই শিং কেন?"
+        },
+        "p": [
+          {
+            "en": "The name means possessor of the two horns, and at-Tabari records that the people of knowledge differed over the reason for it. The first view he lists rests on 'Ali (RA), through Abu at-Tufayl: the man called his people to Allah, and they struck him on his qarn, a side of his head, and then again. That report, in which he dies and is given life, is told in the reflection on 18:84. Al-Qurtubi's version of 'Ali's answer differs: they wounded him on each side of his head in turn, and no death is mentioned.",
+            "bn": "নামটির মানে দুই শিংয়ের অধিকারী। তাবারী জানান, এর কারণ নিয়ে আলেমদের মতভেদ আছে। তাঁর তালিকার প্রথম মতটি দাঁড়িয়ে আছে আবুত তুফাইলের সূত্রে আসা আলী (রাঃ)-এর কথার উপর। মানুষটি নিজের কওমকে আল্লাহর দিকে ডেকেছিলেন, তারা তাঁর কার্নে, মানে মাথার এক পাশে আঘাত করে, পরে আবার করে। সেই বর্ণনায় তাঁর মৃত্যু আর জীবন ফিরে পাওয়ার কথা আছে, তা বলা হয়েছে ১৮:৮৪ আয়াতের আলোচনায়। কুরতুবীর আনা বর্ণনায় আলী (রাঃ)-এর জবাবটা অন্য রকম: তারা প্রথমে এক পাশে, পরে অন্য পাশে তাঁকে জখম করে। সেখানে মৃত্যুর উল্লেখ নেই।"
+          },
+          {
+            "en": "At-Tabari then turns to Wahb ibn Munabbih, who says the People of the Book differed over it. Some said he ruled Rome and Persia. Some said there was something like two horns on his head. Others said the two sides of his head were of copper, and a second report gives that explanation as Wahb's own. At-Tabari sets these beside 'Ali's words and stops. On this verse he states no preference, and the order of his list should not be mistaken for a verdict.",
+            "bn": "তাবারী এরপর আনেন ওয়াহব ইবন মুনাব্বিহের কথা। তিনি বলেন, এ নিয়ে আহলে কিতাবের মধ্যেই মতভেদ ছিল। কেউ বলেছে, তিনি রোম ও পারস্য শাসন করতেন। কেউ বলেছে, তাঁর মাথায় দুটি শিংয়ের মতো কিছু ছিল। অন্যরা বলেছে, তাঁর মাথার দুই পাশ ছিল তামার। আরেক বর্ণনায় এই শেষ ব্যাখ্যাটি ওয়াহবের নিজের কথা হিসেবেই এসেছে। আলী (রাঃ)-এর কথার পাশে এগুলো রেখে তাবারী থেমে যান। এ আয়াতে তিনি কোনো মতকে এগিয়ে রাখেননি। কোনটা আগে লিখেছেন, তা দেখে তাঁর পছন্দ ধরে নেওয়া ঠিক হবে না।"
+          },
+          {
+            "en": "Others lengthen the list, and several of their reasons are in the reflection on 18:84. Al-Qurtubi, who calls the disagreement great, has the most. He cites ath-Tha'labi and others for two plaits of hair, since plaits are called the horns of the head. From Wahb he brings two horns hidden under a turban. Without naming anyone he adds noble descent through both father and mother, and two generations, each a qarn, that passed away while he lived.",
+            "bn": "অন্যরা তালিকাটা আরও লম্বা করেন, তাঁদের বলা কয়েকটি কারণ আছে ১৮:৮৪ আয়াতের আলোচনায়। সবচেয়ে বেশি কারণ আনেন কুরতুবী, তাঁর ভাষায় মতভেদটা অনেক। সা'লাবী ও অন্যদের সূত্রে তিনি বলেন চুলের দুটি বেণির কথা, কারণ বেণিকে মাথার শিং বলা হয়। ওয়াহব থেকে আনেন পাগড়ির নিচে ঢাকা দুটি শিংয়ের কথা। কারও নাম না নিয়ে আরও বলেন বাবা ও মা দুই দিক থেকেই উঁচু বংশের কথা, আর তাঁর জীবদ্দশায় দুটি প্রজন্ম, মানে দুটি কার্ন, শেষ হয়ে যাওয়ার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Servant, King or Prophet?",
+          "bn": "বান্দা, বাদশাহ, না নবী?"
+        },
+        "p": [
+          {
+            "en": "What was he? Al-Baghawi says that they differed over his prophethood. Some said he was a prophet; al-Qurtubi too records, under it is said, that he was a prophet sent, through whom Allah opened the earth. Neither puts a name to that view. Most, says al-Baghawi, held that he was a just and righteous king. Wahb ibn Munabbih calls him a king in at-Tabari and Ibn Kathir, the Muyassar the righteous king, and Ma'arif al-Qur'an a righteous and just king.",
+            "bn": "তিনি আসলে কী ছিলেন? বাগাভী বলেন, তাঁর নবুওয়াত নিয়ে মতভেদ আছে। কেউ কেউ বলেছেন তিনি নবী ছিলেন। কুরতুবীও ‘বলা হয়েছে’ বলে আনেন যে তিনি ছিলেন প্রেরিত নবী, যাঁর হাতে আল্লাহ পৃথিবী জয় করান। দুজনের কেউই এই মতের সঙ্গে কোনো নাম জোড়েননি। বাগাভীর ভাষায়, অধিকাংশের মতে তিনি ছিলেন ন্যায়পরায়ণ নেককার বাদশাহ। তাবারী ও ইবন কাসীরের আনা বর্ণনায় ওয়াহব ইবন মুনাব্বিহ তাঁকে বাদশাহ বলেন। মুয়াসসার বলে নেককার বাদশাহ, মাআরিফুল কুরআন বলে নেককার ও ন্যায়পরায়ণ বাদশাহ।"
+          },
+          {
+            "en": "'Ali (RA) is reported with another answer. In at-Tabari he is asked whether Dhul-Qarnayn was a prophet, and says he was a righteous servant who loved Allah, and Allah loved him. In al-Baghawi and al-Qurtubi he is asked to choose between prophet and a word whose letters can be read as king or as angel, and he turns down both. Yet al-Qurtubi also relays from him a servant, a king, righteous, and spells out the vowel for king. Ma'arif al-Qur'an reads his reply as neither prophet nor angel, and says most scholars give it more weight.",
+            "bn": "আলী (রাঃ) থেকে আসে আরেক রকম জবাব। তাবারীর বর্ণনায় তাঁকে জিজ্ঞেস করা হয়, যুলকারনাইন কি নবী ছিলেন? তিনি বলেন, তিনি ছিলেন নেককার বান্দা, আল্লাহকে ভালোবাসতেন, আল্লাহও তাঁকে ভালোবাসতেন। বাগাভী ও কুরতুবীর বর্ণনায় তাঁকে দুটির একটি বেছে নিতে বলা হয়: নবী, নাকি এমন এক শব্দ যার হরফগুলো বাদশাহও পড়া যায়, ফেরেশতাও পড়া যায়। তিনি দুটোই নাকচ করেন। আবার কুরতুবী তাঁর থেকেই আনেন ‘নেককার বান্দা, বাদশাহ’, আর বাদশাহ বোঝাতে হরকতটাও বলে দেন। মাআরিফুল কুরআন তাঁর জবাবটা পড়ে ‘নবীও নন, ফেরেশতাও নন’, আর বলে অধিকাংশ আলেমের কাছে এ মতের ওজনই বেশি।"
+          },
+          {
+            "en": "That vowel matters because of another report. 'Umar (RA) is said to have heard a man call another Dhul-Qarnayn, and to have objected that people were not content with the names of prophets until they took the names of angels. Al-Baghawi brings it with it is narrated; al-Qurtubi has it through Khalid ibn Ma'dan, with a similar saying from 'Ali. This article takes no side among these views. How the question returns when Allah addresses him in 18:86 is told in the reflection on 18:87.",
+            "bn": "হরকতটা জরুরি হয়ে ওঠে আরেকটি বর্ণনার কারণে। বলা হয়, উমর (রাঃ) একজনকে শুনলেন আরেকজনকে যুলকারনাইন বলে ডাকতে। তিনি আপত্তি করলেন: নবীদের নাম রেখেও মানুষের মন ভরল না, শেষে ফেরেশতাদের নাম রাখা শুরু করল। বাগাভী এটি আনেন ‘বর্ণিত আছে’ বলে। কুরতুবী আনেন খালিদ ইবন মা'দানের সূত্রে, সঙ্গে আলী (রাঃ) থেকেও কাছাকাছি একটি কথা। এই লেখা মতগুলোর কোনোটির পক্ষ নেয় না। ১৮:৮৬ আয়াতে আল্লাহ তাঁকে সম্বোধন করলে প্রশ্নটা আবার ওঠে। সে আলোচনা আছে ১৮:৮৭ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Title Without a Biography",
+          "bn": "উপাধি আছে, জীবনী নেই"
+        },
+        "p": [
+          {
+            "en": "Was he a ruler known to history? The names put forward, and Ibn Kathir's case that Alexander the Macedonian was a different man, are in the reflection on 18:84. Ma'arif al-Qur'an also rejects that identification, notes that some leading commentators accepted it, relays other proposals, and declines to choose. What the Qur'an does not claim and hadith does not explain, it says, we have not been obliged to settle. None of the names is established, and this article offers none.",
+            "bn": "ইতিহাসের চেনা কোনো শাসক কি তিনি? যেসব নাম বলা হয়েছে, আর মেসিডোনিয়ার আলেকজান্ডার যে অন্য এক মানুষ, ইবন কাসীরের সেই বক্তব্য, দুটোই আছে ১৮:৮৪ আয়াতের আলোচনায়। মাআরিফুল কুরআনও দুজনকে এক বলে মানে না। তবে জানায় যে কয়েকজন বড় তাফসীরকার তা মেনেছেন, আরও কিছু মত তুলে ধরে, আর কোনোটি বেছে নেয় না। তার কথায়, কুরআন যা দাবি করেনি, হাদীসও যা খুলে বলেনি, তা মীমাংসা করার দায়িত্ব আমাদের দেওয়া হয়নি। কোনো নামই প্রমাণিত নয়, এই লেখাও কোনো নাম প্রস্তাব করে না।"
+          },
+          {
+            "en": "Much of this material comes from old histories and from what the People of the Book related. Ma'arif al-Qur'an says that commentators passed such narratives on with the standing of history only, that no aim of the Qur'an depends on them, and that no authentic hadith gives these details. The Companions and the generation after them, it adds, paid the matter no particular attention. Of the reasons for the name it lists several, then says only that Allah knows best.",
+            "bn": "এসব কথার অনেকটাই এসেছে পুরোনো ইতিহাস আর আহলে কিতাবের বর্ণনা থেকে। মাআরিফুল কুরআন বলে, তাফসীরকারেরা এগুলো এনেছেন কেবল ইতিহাসের মর্যাদায়, কুরআনের কোনো উদ্দেশ্য এগুলোর উপর নির্ভর করে না, আর কোনো সহীহ হাদীসেও এসব খুঁটিনাটি নেই। আরও বলে, সাহাবীরা আর তাঁদের পরের প্রজন্ম এ বিষয়ে আলাদা করে মনোযোগ দেননি। নামটির কয়েকটি কারণ একে একে জানিয়ে তাফসীরটি শুধু বলে, আল্লাহই ভালো জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Telling Keeps",
+          "bn": "কাহিনিতে যা রাখা হলো"
+        },
+        "p": [
+          {
+            "en": "Read on, and the selection shows. The account tells how he was given means (18:84), how he dealt with a people in the west (18:86 to 18:88), that he reached a people under the rising sun (18:90), and how he answered a people who asked for a barrier (18:94 to 18:97). It gives no father's name, no capital and no date. Ma'arif al-Qur'an explains the pattern: of history the Qur'an mentions only what benefits this life or the next, or what is needed to understand something necessary.",
+            "bn": "সামনে পড়লেই বাছাইটা চোখে পড়ে। বৃত্তান্তে আছে তাঁকে কীভাবে উপায়-উপকরণ দেওয়া হলো (১৮:৮৪), পশ্চিমের এক জাতির সঙ্গে তিনি কী আচরণ করলেন (১৮:৮৬ থেকে ১৮:৮৮), উদীয়মান সূর্যের নিচে এক জাতির কাছে পৌঁছালেন (১৮:৯০), আর যারা একটা প্রাচীর চাইল তাদের কী জবাব দিলেন (১৮:৯৪ থেকে ১৮:৯৭)। বাবার নাম নেই, রাজধানীর নাম নেই, সাল নেই। মাআরিফুল কুরআন এই ধরনটার কারণ বলে: ইতিহাস থেকে কুরআন শুধু সেটুকুই আনে, যা দুনিয়া বা আখিরাতে উপকারে আসে, কিংবা জরুরি কিছু বুঝতে যা লাগে।"
+          },
+          {
+            "en": "The account opens with what Allah did for him, a point taken up in the reflection on 18:84. A question set as a test asks whether the one answering knows. This answer turns to the listener: what will you do with whatever you have been given? The details that might settle an argument are absent. Those that can correct a ruler, a builder or a parent are there.",
+            "bn": "বৃত্তান্ত শুরু হয় আল্লাহ তাঁর জন্য কী করেছিলেন তা দিয়ে। সে কথা আছে ১৮:৮৪ আয়াতের আলোচনায়। পরীক্ষার প্রশ্ন জানতে চায়, যিনি জবাব দেবেন তিনি জানেন কি না। আর এই জবাব ফিরে তাকায় শ্রোতার দিকে: তোমাকে যা দেওয়া হয়েছে, তা নিয়ে তুমি কী করবে? যে খুঁটিনাটিতে তর্ক মিটত, সেগুলো নেই। যে কথায় একজন শাসক, একজন নির্মাতা বা একজন মা-বাবা নিজেকে শুধরে নিতে পারেন, সেগুলো আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strength That Names Its Giver",
+          "bn": "যে শক্তি দাতার নাম নেয়"
+        },
+        "p": [
+          {
+            "en": "How does such a man speak of his own power? Offered payment for the barrier, he says that what his Lord has established him in is better (18:95). Ibn Kathir, on that verse, explains it as the dominion Allah had given him, better than what they would collect, and compares Sulayman (AS) turning down a gift (27:36). When the barrier stands, he says: this is a mercy from my Lord (18:98). Both sentences come from a man at the height of his reach, and both point to his Lord.",
+            "bn": "এমন মানুষ নিজের ক্ষমতার কথা কীভাবে বলেন? প্রাচীরের জন্য পারিশ্রমিক দিতে চাইলে তিনি বলেন, আমার রব আমাকে যে সামর্থ্য দিয়েছেন, তা-ই উত্তম (১৮:৯৫)। সেখানে ইবন কাসীরের ব্যাখ্যা: আল্লাহ তাঁকে যে রাজত্ব দিয়েছেন, তা ওদের জোগাড় করা সম্পদের চেয়ে ভালো। পাশে তিনি আনেন সুলাইমান (আঃ)-এর উপহার ফিরিয়ে দেওয়ার কথা (২৭:৩৬)। প্রাচীর দাঁড়িয়ে গেলে তিনি বলেন, এ আমার রবের রহমত (১৮:৯৮)। দুটো কথাই ক্ষমতার চূড়ায় থাকা একজন মানুষের, আর দুটোই আঙুল তোলে তাঁর রবের দিকে।"
+          },
+          {
+            "en": "As-Sa'di comments on 18:98 that he ascribed the favour to its Giver. This, he says, is the way of righteous rulers: when Allah grants them great favours, their thanks and acknowledgement grow. He cites Sulayman (AS), who said of the throne set before him: this is from the favour of my Lord, to test me, whether I give thanks or am ungrateful (27:40). Against this he places Qarun, who said of his treasures: I was given it only because of knowledge I have (28:78).",
+            "bn": "১৮:৯৮ আয়াতে সা'দী বলেন, নিয়ামত যিনি দিয়েছেন, যুলকারনাইন তা তাঁর দিকেই ফিরিয়ে দিলেন। তাঁর কথায়, নেককার শাসকেরা এমনই হন। আল্লাহ তাঁদের বড় নিয়ামত দিলে তাঁদের শোকর আর স্বীকৃতি আরও বাড়ে। উদাহরণ দেন সুলাইমান (আঃ)-এর। সামনে সিংহাসন হাজির দেখে তিনি বলেছিলেন, এ আমার রবের অনুগ্রহ, তিনি আমাকে পরীক্ষা করবেন, আমি শোকর করি না নাশোকরি (২৭:৪০)। এর উল্টো দিকে সা'দী রাখেন কারূনকে। নিজের ধনভান্ডার নিয়ে সে বলেছিল, এ তো আমি পেয়েছি আমার জ্ঞানের জোরে (২৮:৭৮)।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a sound hadith to this verse, and the verse gives no one a claim to rule or conquer in Dhul-Qarnayn's name. Its lesson is open to anyone who holds a little power: a team, a classroom, a household, a skill others need. If someone asked about you, which part would be worth reciting? Perhaps only what you did with what you were given, and whom you thanked for it.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। যুলকারনাইনের নাম নিয়ে শাসন বা দখলের দাবি তোলার অধিকারও আয়াত কাউকে দেয় না। তবে যার হাতে একটুখানি ক্ষমতা আছে, শিক্ষাটা তার জন্যও খোলা: একটা দল, একটা ক্লাসরুম, একটা সংসার, এমন কোনো দক্ষতা যা অন্যের দরকার। কেউ আপনার কথা জিজ্ঞেস করলে কোন অংশটুকু শোনানোর মতো হতো? হয়তো শুধু এটুকু: যা পেয়েছিলেন তা দিয়ে কী করেছেন, আর তার জন্য কার শোকর করেছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "18:84": {
     "sections": [
       {
