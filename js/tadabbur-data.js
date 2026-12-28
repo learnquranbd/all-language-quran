@@ -69303,6 +69303,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Count your faith first among the gifts Allah has given you: thank Him for it, take no pride in it over anyone, and be glad when He gives it to someone else.",
     "lessonBn": "আল্লাহর দেওয়া নিয়ামতের তালিকায় ঈমানকে রাখুন সবার আগে। এর জন্য শোকর করুন, এ নিয়ে কারও উপর বড়াই করবেন না, আর অন্য কেউ তা পেলে খুশি হোন।"
+  },
+  "28:80": {
+    "reflectionEn": "The procession is still passing and the wish is still in the air when another voice speaks up in the same crowd. These people have seen the same clothes and the same wealth. They were given knowledge, and it lets them see how small the scene is. Woe to you, they say, and there is grief in the word. The reward of Allah is better for whoever believes and does right. Then comes the line that stops me: only the patient are granted it. So knowing this is not enough. I already know that what Allah keeps is better. Do I still know it when something beautiful goes by and it belongs to someone else? What would I say then, and would I say it kindly?",
+    "reflectionBn": "শোভাযাত্রা তখনো যাচ্ছে, আক্ষেপের কথাটাও তখনো বাতাসে ভাসছে। এমন সময় ওই ভিড় থেকেই আরেকটা কণ্ঠ শোনা যায়। এরাও একই পোশাক দেখেছে, একই ধনসম্পদ দেখেছে। তবে এদের জ্ঞান দেওয়া হয়েছে, তাই দৃশ্যটা যে কত ছোট তা এরা বুঝতে পারে। এরা বলে, ধিক তোমাদের! সেই শব্দে মিশে আছে কষ্ট। যে ঈমান আনে আর সৎকাজ করে, তার জন্য আল্লাহর প্রতিদানই উত্তম। এরপর যে কথাটা আসে, তা আমাকে থামিয়ে দেয়: এ শুধু ধৈর্যশীলেরাই পায়। তাহলে শুধু জানা থাকলেই হয় না। আল্লাহর কাছে যা আছে তা-ই উত্তম, এ কথা তো আমি জানি। কিন্তু সুন্দর কিছু যখন চোখের সামনে দিয়ে যায়, আর সেটা অন্য কারও, তখনো কি কথাটা মনে থাকে? তখন আমি কী বলতাম? আর বললেও কি দরদ নিয়ে বলতাম?",
+    "pointsEn": [
+      "What do I know to be better, yet keep putting second when something attractive appears?",
+      "When a friend longs for something that will not last, do I feel pain for them, or only pleasure at being right?",
+      "Which pull of this world do I need patience against this week, and what would holding back look like?",
+      "Has what I have learned about Allah changed what I admire, or only what I can say?",
+      "When did worship last feel sweet to me, and what had I set aside to make room for it?"
+    ],
+    "pointsBn": [
+      "কোন জিনিসটা উত্তম বলে জানি, অথচ লোভনীয় কিছু সামনে এলেই সেটাকে পেছনে ঠেলে দিই?",
+      "কোনো বন্ধু যখন এমন কিছুর জন্য আকুল হয় যা টিকবে না, তখন কি তার জন্য আমার কষ্ট হয়, নাকি আমিই ঠিক, এই ভেবে শুধু ভালো লাগে?",
+      "এ সপ্তাহে দুনিয়ার কোন টানের সামনে আমার ধৈর্য দরকার? নিজেকে সামলে রাখলে সেটা দেখতে কেমন হবে?",
+      "আল্লাহ সম্পর্কে যা শিখেছি, তা কি আমার মুগ্ধ হওয়ার জিনিসগুলো বদলেছে, নাকি শুধু মুখের কথা বাড়িয়েছে?",
+      "ইবাদতে শেষ কবে স্বাদ পেয়েছি? তার জায়গা করে দিতে তখন কী সরিয়ে রেখেছিলাম?"
+    ],
+    "lessonEn": "Knowing that Allah's reward is better is only the start. Ask Him for the patience to prefer it when the world shines, and correct others with pity, not pride.",
+    "lessonBn": "আল্লাহর প্রতিদানই উত্তম, এটা জানা কেবল শুরু। দুনিয়া যখন ঝলমল করে, তখনো সেটাকেই বেছে নেওয়ার ধৈর্য তাঁর কাছে চান। আর অন্যকে শুধরে দিন দরদ দিয়ে, অহংকার দিয়ে নয়।"
   }
 };
 

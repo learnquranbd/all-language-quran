@@ -7171,6 +7171,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:80": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Second Voice Speaks Up",
+          "bn": "ভিড়ের ভেতর আরেক কণ্ঠ"
+        },
+        "p": [
+          {
+            "en": "Wa-qala alladhina utu l-ʿilma: and those who had been given knowledge said. Just before this, Qarun went out before his people in his finery, and those who want the life of this world wished aloud for what he had. The reflection on 28:79 stays with that procession and that wish. Here a second voice answers. At-Tabari says these people spoke when they saw Qarun coming out to them in his adornment. Ibn Kathir says they spoke when they heard what the others had said.",
+            "bn": "ওয়া কালাল্লাযীনা ঊতুল ইলমা: আর যাদের জ্ঞান দেওয়া হয়েছিল, তারা বলল। এর ঠিক আগে কারূন জাঁকজমক নিয়ে তার লোকদের সামনে বেরিয়েছিল। যারা দুনিয়ার জীবন চায়, তারা মুখ ফুটে বলেছিল, তার মতো যদি আমাদেরও থাকত! সেই শোভাযাত্রা আর সেই আক্ষেপের কথা আছে ২৮:৭৯ আয়াতের আলোচনায়। এখানে জবাব দেয় দ্বিতীয় এক কণ্ঠ। তাবারী বলেন, কারূনকে সাজসজ্জা নিয়ে তাদের সামনে বেরোতে দেখে তারা কথাটা বলেছিল। ইবন কাসীর বলেন, অন্যদের কথা শুনে তারা মুখ খুলেছিল।"
+          },
+          {
+            "en": "One contrast here is this article's own observation, not taken from the commentaries. In 28:78 Qarun says of his wealth, utituhu, I was given it, because of knowledge I have. In 28:79 the crowd sighs for ma utiya Qarun, what Qarun was given. Now the same verb, again in the passive, utu, describes people who were given something else: knowledge. Qarun spoke of knowledge as his own and as the reason for his riches. Here knowledge is named as something received, and the first thing its owners do with it is turn to the people beside them and speak.",
+            "bn": "এখানে একটা বৈপরীত্য এ লেখার নিজের পর্যবেক্ষণ, তাফসীর থেকে নেওয়া নয়। ২৮:৭৮ আয়াতে কারূন নিজের সম্পদ নিয়ে বলে, ঊতীতুহু, এ আমাকে দেওয়া হয়েছে আমার জ্ঞানের কারণে। ২৮:৭৯ আয়াতে ভিড়ের লোকেরা আক্ষেপ করে মা ঊতিয়া কারূন নিয়ে, কারূনকে যা দেওয়া হয়েছে। এবার সেই একই ক্রিয়া, আবারও কর্মবাচ্যে, ঊতূ, এল এমন লোকদের বেলায় যাদের দেওয়া হয়েছে অন্য কিছু: জ্ঞান। কারূন জ্ঞানকে বলেছিল নিজের জিনিস, নিজের ধনের কারণ। এখানে জ্ঞান এসেছে পাওয়া জিনিস হিসেবে। আর যারা তা পেয়েছে, তারা প্রথমেই পাশের মানুষগুলোর দিকে ফিরে কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Looking Past the Surface",
+          "bn": "বাইরের দিক পেরিয়ে দেখা"
+        },
+        "p": [
+          {
+            "en": "Who were they? One answer names a group. Al-Baghawi reports from Ibn 'Abbas (RA) that they were the ahbar, the rabbis, of the Children of Israel, and al-Qurtubi says the same without naming a source. On this reading they are learned people of Qarun's own nation, since 28:76 places him among the people of Musa (AS). The verse itself gives no name, number or rank. It marks them only by what had been given to them, just as 28:79 marked the others only by what they wanted.",
+            "bn": "এরা কারা? একটি জবাবে নির্দিষ্ট এক দলের কথা আসে। বাগাভী ইবন আব্বাস (রাঃ) থেকে জানান, এরা ছিলেন বনী ইসরাঈলের আহবার, অর্থাৎ ধর্মীয় পণ্ডিতেরা। কুরতুবীও একই কথা বলেন, তবে কার কাছ থেকে তা বলেন না। এ ব্যাখ্যায় তাঁরা কারূনের নিজের জাতিরই আলেম, কারণ ২৮:৭৬ আয়াত তাকে মূসা (আঃ)-এর সম্প্রদায়ের লোক বলেছে। আয়াত নিজে কোনো নাম, সংখ্যা বা পদমর্যাদা জানায় না। তাদের চেনায় শুধু যা তাদের দেওয়া হয়েছিল তা দিয়ে, যেমন ২৮:৭৯ অন্যদের চিনিয়েছিল শুধু তাদের চাওয়া দিয়ে।"
+          },
+          {
+            "en": "Other glosses describe the knowledge itself. Muqatil, in al-Baghawi, says they were given knowledge of what Allah has promised in the Hereafter. At-Tabari says it was knowledge of Allah. The Muyassar widens this to knowledge of Allah and of His law, held by people who recognised how things really are. Ibn Kathir calls them the people of beneficial knowledge. These answers can stand together, and beside the first. Each points to a knowledge that alters what a person counts as worth having.",
+            "bn": "অন্য ব্যাখ্যাগুলো জ্ঞানটারই পরিচয় দেয়। বাগাভীর উদ্ধৃতিতে মুকাতিল বলেন, আখিরাতে আল্লাহ যা ওয়াদা করেছেন, সেই জ্ঞান তাদের দেওয়া হয়েছিল। তাবারী বলেন, এ ছিল আল্লাহকে জানার জ্ঞান। মুয়াসসার কথাটা আরও খুলে বলে: আল্লাহ ও তাঁর শরীয়তের জ্ঞান, আর তারা চিনত কোন জিনিসের আসল চেহারা কী। ইবন কাসীর তাদের বলেন উপকারী জ্ঞানের অধিকারী। এসব জবাব একসঙ্গে টিকতে পারে, প্রথমটির সঙ্গেও। প্রতিটিই এমন এক জ্ঞানের কথা বলে, যা পেলে মানুষের কাছে কোন জিনিসের দাম কত, সেই হিসাব বদলে যায়।"
+          },
+          {
+            "en": "As-Sa'di explains the difference by where each group was looking. These were people who knew the realities of things, he says, and who looked at the inside of this world when the others looked at its outside. The finery was real, there to be seen. Surah ar-Rum speaks of people who know what is apparent of the life of this world while they are heedless of the Hereafter (30:7). The people of 28:80 saw the same surface, and did not stop at it.",
+            "bn": "সা'দী তফাতটা বোঝান কে কোন দিকে তাকিয়েছিল তা দিয়ে। তিনি বলেন, এরা জিনিসের আসল রূপ চিনত। অন্যরা যখন দুনিয়ার বাইরের দিকটা দেখছিল, এরা তখন দেখছিল তার ভেতরটা। যারা মুগ্ধ হয়েছিল, তারা জাঁকজমকটা কল্পনা করেনি, সেটা সত্যিই চোখের সামনে ছিল। সূরা রূমে এমন লোকদের কথা আছে, যারা দুনিয়ার জীবনের বাইরের দিকটুকু জানে, অথচ আখিরাত সম্পর্কে গাফেল (৩০:৭)। ২৮:৮০ আয়াতের মানুষগুলো সেই একই বাইরের দিক দেখেছিল, তবে সেখানেই থেমে যায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Woe, Said With Pity",
+          "bn": "ধিক্কারে মেশানো দরদ"
+        },
+        "p": [
+          {
+            "en": "Their first word is waylakum, woe to you. It is a hard word, and the Qur'an puts it in the mouths of people who want someone to turn back in time. Musa (AS) says it in 20:61, warning those before him not to invent a lie against Allah. In 46:17 a mother and father, calling on Allah for help, say it to their child: woe to you, believe. At-Tabari and the Muyassar fill in the same kind of appeal here: woe to you, fear Allah and obey Him.",
+            "bn": "তাদের মুখের প্রথম শব্দ ওয়াইলাকুম, ধিক তোমাদের। শব্দটা কঠিন। কুরআনে তা এমন মানুষের মুখেও শোনা যায়, যারা চায় সময় থাকতে কেউ ফিরে আসুক। ২০:৬১ আয়াতে মূসা (আঃ) সামনের লোকদের এই শব্দ দিয়েই সাবধান করেন, আল্লাহর নামে মিথ্যা বানিয়ো না। ৪৬:১৭ আয়াতে মা-বাবা আল্লাহর কাছে সাহায্য চাইতে চাইতে সন্তানকে বলেন: ধিক তোমাকে, ঈমান আনো। তাবারী ও মুয়াসসার এখানেও তেমনই এক আহ্বান জুড়ে দেন: ধিক তোমাদের, আল্লাহকে ভয় করো, তাঁর কথা মেনে চলো।"
+          },
+          {
+            "en": "As-Sa'di hears three things in the word at once. The speakers were pained by what the others had wished for themselves, they grieved over the state they were in, and they disapproved of what they had said. The disapproval is real; they do not let the wish pass as harmless. Yet in his list it comes third, after the pain and the pity. Someone hurt by another's loss does not sound like someone who enjoys being right, even when both use the same word.",
+            "bn": "সা'দী এই এক শব্দে একসঙ্গে তিনটি জিনিস শোনেন। লোকগুলো নিজেদের জন্য যা চেয়ে বসেছে, তাতে তাঁরা ব্যথা পেয়েছিলেন। তাদের অবস্থা দেখে তাঁদের দুঃখ হয়েছিল। আর তাদের কথাটা তাঁরা মেনে নেননি। এই আপত্তি খাঁটি, আক্ষেপটাকে তাঁরা নির্দোষ বলে ছেড়ে দেননি। তবু সা'দীর তালিকায় আপত্তি আসে তিন নম্বরে, ব্যথা আর দুঃখের পরে। অন্যের ক্ষতি দেখে যে কষ্ট পায়, আর নিজে ঠিক বলে যে খুশি হয়, দুজন একই শব্দ বললেও শুনতে এক রকম লাগে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighed Against the Finery",
+          "bn": "জাঁকজমকের পাশে রেখে মাপা"
+        },
+        "p": [
+          {
+            "en": "Thawabu llahi khayrun: the reward of Allah is better. Better than what? The verse leaves the other side of the comparison unspoken, and the commentators supply it from the scene. Ibn Kathir says better than what you see. As-Sa'di says better than this thing you wished for and desired. Al-Baghawi and at-Tabari name it: what Qarun was given, which at-Tabari spells out as his adornment and his wealth. Nobody denies his gift. It is set beside something greater.",
+            "bn": "সাওয়াবুল্লাহি খাইরুন: আল্লাহর প্রতিদানই উত্তম। কিসের চেয়ে উত্তম? তুলনার অন্য দিকটা আয়াত মুখে বলেনি, তাফসীরকারেরা দৃশ্যটা থেকেই তা ভরে দেন। ইবন কাসীর বলেন, তোমরা যা দেখছ তার চেয়ে উত্তম। সা'দী বলেন, যে জিনিসের আকাঙ্ক্ষা তোমরা করলে, তার চেয়ে উত্তম। বাগাভী ও তাবারী সরাসরি নাম নেন: কারূনকে যা দেওয়া হয়েছে তার চেয়ে। তাবারী খুলে বলেন, তার সাজসজ্জা আর ধনসম্পদ। কারূন যে কিছু পেয়েছিল, তা কেউ অস্বীকার করে না। শুধু সেটাকে রাখা হয় আরও বড় কিছুর পাশে।"
+          },
+          {
+            "en": "And what is the reward? Al-Qurtubi answers with one word, the Garden. The abridged English Ibn Kathir supports the comparison with the hadith in which Allah speaks of what He has prepared for His righteous servants, beyond all that has been seen, heard or imagined; it is quoted whole in the reflection on 32:17. A general narration in al-Bukhari (3250), not attached to this verse, ranks even a whip's length of room in Paradise above this whole world; its wording is in the reflection on 3:185.",
+            "bn": "সেই প্রতিদান কী? কুরতুবীর জবাব এক শব্দে: জান্নাত। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ তুলনাটার সমর্থনে একটি হাদিস আনে। সেখানে আল্লাহ বলেন, নেক বান্দাদের জন্য তিনি যা তৈরি রেখেছেন, তা দেখা, শোনা আর কল্পনার সীমানার বাইরে। হাদিসটি পুরো আছে ৩২:১৭ আয়াতের আলোচনায়। বুখারীর আরেকটি বর্ণনা (৩২৫০) সাধারণ, এ আয়াতের সঙ্গে যুক্ত নয়। তাতে জান্নাতে চাবুক রাখার মতো একটু জায়গাকেও গোটা দুনিয়ার উপরে রাখা হয়েছে। তার ভাষা পাবেন ৩:১৮৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The sentence also says for whom. Li-man amana wa-ʿamila salihan: for whoever believes and does what is right. At-Tabari explains this as believing in Allah and His messengers and doing the good deeds His messengers brought; al-Baghawi adds affirming His oneness. Man, whoever, is a wide word. The people being corrected can still be among those it describes. 28:67 has already named faith and right action, together with repentance, as the way to success. Nothing in the condition asks how much a person owns.",
+            "bn": "এ প্রতিদান কার জন্য, বাক্যটা তা-ও বলে দেয়। লিমান আমানা ওয়া আমিলা সালিহান: যে ঈমান আনে আর সৎকাজ করে, তার জন্য। তাবারীর ব্যাখ্যায় এর মানে আল্লাহ ও তাঁর রাসূলদের উপর ঈমান আনা, আর রাসূলেরা যেসব নেক আমল নিয়ে এসেছেন তা করা। বাগাভী যোগ করেন আল্লাহর একত্ব মেনে নেওয়ার কথা। 'মান', যে কেউ, শব্দটা প্রশস্ত। যাদের শুধরে দেওয়া হচ্ছে, তারাও এর ভেতরে আসতে পারে। ২৮:৬৭ আয়াত আগেই তওবার সঙ্গে এই ঈমান আর সৎকাজকে সফলতার পথ বলেছে। কার কত সম্পদ, এ শর্তে সে প্রশ্নই নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sweetness Before the Garden",
+          "bn": "জান্নাতের আগেই যে স্বাদ"
+        },
+        "p": [
+          {
+            "en": "Several commentators read here look to the Hereafter. At-Tabari and Ibn Kathir place the reward there in so many words, and al-Qurtubi names the Garden. As-Sa'di divides it in two. Part of it comes soon: the delight of worship and of loving Allah, turning back to Him and facing toward Him. The rest comes later: the Garden and what is in it, of all that souls desire and eyes find sweet. Both together, he says, are better than what the admirers had wished for.",
+            "bn": "এখানে দেখা কয়েকটি তাফসীরের চোখ আখিরাতের দিকে। তাবারী ও ইবন কাসীর স্পষ্ট করেই বলেন, এ প্রতিদান আখিরাতে। কুরতুবী বলেন জান্নাতের কথা। সা'দী একে দুই ভাগ করেন। এক ভাগ আসে আগেভাগেই: ইবাদতের স্বাদ, আল্লাহকে ভালোবাসার স্বাদ, তাঁর দিকে ফিরে আসা, তাঁর দিকেই মন দেওয়া। অন্য ভাগ আসে পরে: জান্নাত আর তার ভেতরে যা আছে, মন যা চায় আর চোখ যাতে জুড়ায়। তাঁর কথায়, মুগ্ধ লোকেরা যা চেয়েছিল, এই সবই তার চেয়ে উত্তম।"
+          },
+          {
+            "en": "On his reading, the comparison can be felt before the Last Day. The admirers looked at what Qarun had that day and wished for the like. As-Sa'di places something in the present as well, something no procession can display: a prayer that was sweet, a heart that came back to its Lord. The other commentaries read here do not mention this on the verse, so it stands as his own reading. It takes nothing away from the later reward, which he names in the same sentence.",
+            "bn": "তাঁর ব্যাখ্যায় তুলনাটা কিয়ামতের আগেও টের পাওয়া যায়। মুগ্ধ লোকেরা সেদিন কারূনের যা ছিল তা দেখেছিল, আর তেমনটাই চেয়েছিল। সা'দী বর্তমানের ঘরেও একটা জিনিস রাখেন, যা কোনো শোভাযাত্রায় দেখানো যায় না: স্বাদ পাওয়া একটা নামাজ, রবের কাছে ফিরে আসা একটা মন। এখানে দেখা অন্য তাফসীরগুলো এ আয়াতে কথাটা তোলেনি, তাই এটি তাঁর নিজের ব্যাখ্যা হিসেবেই থাকল। এতে পরের প্রতিদান একটুও কমে না, সেটার কথাও তিনি একই বাক্যে বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Is It They Receive?",
+          "bn": "ধৈর্যশীলেরা কী পায়?"
+        },
+        "p": [
+          {
+            "en": "Wa-la yulaqqaha illa s-sabirun: and none is granted it except the patient. The clause ends its verb with -ha, it, and does not say what it is. At-Tabari answers: this saying. None is enabled to say these words, that Allah's reward is better for whoever believes and does right, except the patient. Al-Baghawi records the same view, introduced with it is said. The verb and its pronoun return in 41:35 in another setting, and the reflection there takes them up.",
+            "bn": "ওয়া লা ইউলাক্কাহা ইল্লাস সাবিরূন: আর ধৈর্যশীলেরা ছাড়া কেউ তা পায় না। ক্রিয়ার শেষে আছে 'হা', মানে তা। কিন্তু সেটা কী, আয়াত বলে না। তাবারীর জবাব: এই কথাটাই। যে ঈমান আনে ও সৎকাজ করে, তার জন্য আল্লাহর প্রতিদানই উত্তম, এ কথা বলার তাওফীক ধৈর্যশীলেরা ছাড়া কেউ পায় না। 'বলা হয়' কথাটি জুড়ে বাগাভীও এই মত এনেছেন। একই ক্রিয়া আর একই সর্বনাম অন্য এক প্রসঙ্গে ফিরে আসে ৪১:৩৫ আয়াতে, সেখানকার আলোচনায় তা আছে।"
+          },
+          {
+            "en": "Others hear the Garden. Ibn Kathir reports it from as-Suddi: none is granted the Garden except the patient. Al-Qurtubi gives this as one of two possibilities and explains the pronoun by saying that the Garden is what the reward of Allah meant. His other possibility is righteous deeds, granted only to those who are patient in obeying Allah. Muqatil, in al-Baghawi, also says righteous deeds. Al-Kalbi, quoted beside him, says only that it is not given in the Hereafter except to them.",
+            "bn": "অন্যরা এখানে জান্নাতের কথা শোনেন। ইবন কাসীর সুদ্দী থেকে জানান: ধৈর্যশীলেরা ছাড়া কেউ জান্নাত পায় না। কুরতুবীর কাছে এটি দুই সম্ভাবনার একটি। সর্বনামটা কেন জান্নাতের দিকে যেতে পারে, তা-ও তিনি বলেন: আল্লাহর প্রতিদান বলতে জান্নাতই বোঝানো হয়েছে। তাঁর অন্য সম্ভাবনা নেক আমল, যা পায় কেবল আল্লাহর আনুগত্যে ধৈর্যশীলেরা। বাগাভীর উদ্ধৃতিতে মুকাতিলও বলেন নেক আমল। পাশেই উদ্ধৃত কালবী শুধু এটুকু বলেন, আখিরাতে তা এদের ছাড়া আর কাউকে দেওয়া হবে না।"
+          },
+          {
+            "en": "The Muyassar and as-Sa'di stand near at-Tabari. In the Muyassar, none accepts this advice, is enabled to it and acts on it, except one who strives against himself, is patient in obeying his Lord and avoids disobeying Him. As-Sa'di says that not everyone who knows this truth prefers the higher to the lower; that preference is what only the patient are granted. So the answers are a saying, an advice lived by, a preference, righteous deeds, and the Garden. No commentator read here argues another down.",
+            "bn": "মুয়াসসার ও সা'দী তাবারীর কাছাকাছি থাকেন। মুয়াসসারের কথায়, এই উপদেশ মেনে নেওয়া, তার তাওফীক পাওয়া আর সে অনুযায়ী চলা কেবল তারই হয়, যে নিজের নফসের সঙ্গে লড়ে, রবের আনুগত্যে ধৈর্য ধরে আর তাঁর নাফরমানি এড়িয়ে চলে। সা'দী বলেন, এ সত্য যারা জানে, তারা সবাই ছোটটা ছেড়ে বড়টা বেছে নেয় না। ওই বেছে নেওয়াটাই কেবল ধৈর্যশীলেরা পায়। জবাব তাহলে কয়েকটি: একটি কথা, মেনে চলা একটি উপদেশ, বড়টাকে বেছে নেওয়া, নেক আমল, আর জান্নাত। এখানে দেখা কোনো তাফসীরকার অন্যের মত খণ্ডন করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Their Speech Ends",
+          "bn": "তাদের কথা কোথায় শেষ"
+        },
+        "p": [
+          {
+            "en": "Are the people of knowledge still speaking in that last clause? Ibn Kathir notices that the glosses bear on the question. When as-Suddi explains it as the Garden, he says, it is as though he made the clause the completion of what they said. They tell the admirers that Allah's reward is better, and add that only the patient receive it. Heard this way, everything after the opening words is one piece of advice, passed from some people to others.",
+            "bn": "শেষ বাক্যটাও কি ওই জ্ঞানী মানুষগুলোরই কথা? ইবন কাসীর খেয়াল করেন, ব্যাখ্যার সঙ্গে এ প্রশ্নেরও সম্পর্ক আছে। তিনি বলেন, সুদ্দী যখন এর অর্থ করেন জান্নাত, তখন যেন তিনি বাক্যটাকে তাদের কথারই শেষ অংশ ধরেন। তারা মুগ্ধ লোকদের বলে, আল্লাহর প্রতিদানই উত্তম। তারপর নিজেরাই যোগ করে, তা শুধু ধৈর্যশীলেরাই পায়। এভাবে শুনলে শুরুর শব্দ কটির পর গোটা আয়াতটাই একটানা উপদেশ, একদল মানুষের মুখ থেকে আরেক দলের কানে।"
+          },
+          {
+            "en": "With at-Tabari's gloss, he goes on, it is as though at-Tabari cut the clause off from their speech and made it the words of Allah, telling us about it. The people speak, and then Allah says who is able to speak so. Ibn Kathir writes as though both times: he is drawing out what each gloss suggests. The passage of at-Tabari read here explains the pronoun and does not itself say whose words these are. Ibn Kathir states no preference, and both hearings remain.",
+            "bn": "এরপর ইবন কাসীর বলেন, তাবারীর ব্যাখ্যায় যেন বাক্যটা তাদের কথা থেকে আলাদা হয়ে যায়। তখন তা আল্লাহর নিজের কথা, তিনিই আমাদের খবরটা জানাচ্ছেন। মানুষেরা কথা বলল, তারপর আল্লাহ জানালেন এমন কথা কারা বলতে পারে। দুবারই ইবন কাসীর লেখেন 'যেন', কারণ কোন ব্যাখ্যা কোন দিকে ইশারা করে তিনি সেটাই বের করে আনছেন। তাবারীর যে অংশ এখানে দেখা হয়েছে, তাতে সর্বনামের ব্যাখ্যা আছে, কথাটা কার তা সরাসরি বলা নেই। ইবন কাসীর কোনোটিকে এগিয়ে রাখেননি, তাই দুটোই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Holding Still While It Passes",
+          "bn": "টানের মুখে স্থির থাকা"
+        },
+        "p": [
+          {
+            "en": "Which patience is meant? At-Tabari ties it to the scene. They are those who held back from seeking the adornment of this life, who preferred the ample reward Allah keeps for righteous deeds over the world's pleasures and appetites, and who worked hard at obeying Him. His word for what they held back from is zina, the word 28:79 used for Qarun's finery. The view al-Baghawi records is similar: patient in obeying Allah, and patient in staying away from the adornment of this world.",
+            "bn": "এখানে কোন ধৈর্যের কথা? তাবারী তা এই দৃশ্যের সঙ্গেই বেঁধে দেন। এরা সেই মানুষ, যারা দুনিয়ার সাজসজ্জার পেছনে ছোটা থেকে নিজেদের সামলে রেখেছে। দুনিয়ার স্বাদ আর কামনার চেয়ে তারা বড় করে দেখেছে নেক আমলের জন্য আল্লাহর কাছে রাখা বিপুল সওয়াবকে, আর তাঁর আনুগত্যে খেটেছে। যা থেকে তারা নিজেদের সামলেছে, তার জন্য তাবারীর শব্দ যীনা, ২৮:৭৯ আয়াতে কারূনের জাঁকজমকের জন্যও এই শব্দই এসেছে। বাগাভীর আনা মতটাও কাছাকাছি: আল্লাহর আনুগত্যে ধৈর্য, আর দুনিয়ার সাজ থেকে দূরে থাকার ধৈর্য।"
+          },
+          {
+            "en": "As-Sa'di counts more widely. They held themselves to obeying Allah, back from disobeying Him, and steady under His painful decrees. And they were patient against the pulls of the world and its appetites, so that these would not distract them from their Lord or come between them and what they were created for. Pull suits the roadside well: the procession forced no one, it only drew them. A general narration in al-Bukhari (1469), not attached to this verse, calls patience the best and widest of gifts; it is quoted in the reflection on 11:115.",
+            "bn": "সা'দীর তালিকা আরও লম্বা। তারা নিজেদের ধরে রেখেছে আল্লাহর আনুগত্যে, সামলে রেখেছে তাঁর নাফরমানি থেকে, স্থির রেখেছে তাঁর কষ্টের ফয়সালায়। দুনিয়ার টান আর কামনার সামনেও তারা ধৈর্য ধরেছে, যাতে সেগুলো তাদের রবকে ভুলিয়ে না দেয়, যে জন্য তাদের সৃষ্টি তার পথে দাঁড়িয়ে না যায়। টান শব্দটা এ দৃশ্যে বেশ মানায়। শোভাযাত্রা কাউকে জোর করেনি, শুধু টেনেছে। বুখারীর একটি বর্ণনা (১৪৬৯) সাধারণ, এ আয়াতের সঙ্গে যুক্ত নয়। তাতে ধৈর্যকে বলা হয়েছে সবচেয়ে ভালো ও প্রশস্ত দান। তা উদ্ধৃত আছে ১১:১১৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said First to Oneself",
+          "bn": "কথাটা আগে নিজেকে"
+        },
+        "p": [
+          {
+            "en": "This verse reports one reply, given by some people to others, inside one story. It licenses nothing against any living person or community. It does not say that the wealthy have no part in Allah's reward: the condition it names is faith and right action, and 28:77 told Qarun himself to seek the Hereafter through what he had been given. Nor does it permit contempt for those who admire wealth, or hand people of learning a height to look down from. In 28:82 the very people who had wished for his place speak differently.",
+            "bn": "এ আয়াত একটি কাহিনির ভেতরে একদল মানুষকে দেওয়া আরেক দলের একটি জবাব জানায়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। ধনীদের জন্য আল্লাহর প্রতিদান নেই, এমন কথাও এখানে নেই। শর্ত হলো ঈমান আর সৎকাজ, আর ২৮:৭৭ আয়াতে খোদ কারূনকেই বলা হয়েছিল, যা পেয়েছ তা দিয়ে আখিরাত খোঁজো। যারা সম্পদ দেখে মুগ্ধ হয়, তাদের তুচ্ছ করার অনুমতিও এখানে নেই। জ্ঞানী মানুষকেও এমন কোনো উঁচু আসন দেওয়া হয়নি, যেখান থেকে অন্যকে ছোট করে দেখা যায়। ২৮:৮২ আয়াতে ওই আক্ষেপ করা লোকেরাই অন্য সুরে কথা বলে।"
+          },
+          {
+            "en": "The verse leaves a sentence worth learning, easiest to quote at someone else. The first person who needs it is often the one holding it, when another's good fortune goes by and the heart begins to count. As-Sa'di's remark is the honest measure here: to know that Allah's reward is better is not yet to prefer it. Between the two lies patience, and that can be asked for and practised in small things: a purchase left alone, a prayer not hurried, a comparison dropped halfway.",
+            "bn": "আয়াতটি শেখার মতো একটা বাক্য রেখে যায়, আর সেটা অন্যকে শোনানোই সবচেয়ে সহজ। অথচ প্রায়ই কথাটা সবার আগে দরকার হয় তারই, যে তা মুখে নিয়ে আছে, যখন অন্যের সৌভাগ্য পাশ দিয়ে যায় আর মন হিসাব কষতে শুরু করে। এখানে সা'দীর কথাটাই খাঁটি মাপকাঠি: আল্লাহর প্রতিদান উত্তম বলে জানা, আর সেটাকেই বেছে নেওয়া এক কথা নয়। দুইয়ের মাঝখানে আছে ধৈর্য। তা চাওয়া যায়, ছোট ছোট কাজে তার চর্চাও করা যায়: একটা জিনিস না কেনা, একটা নামাজে তাড়াহুড়া না করা, একটা তুলনা মাঝপথেই থামিয়ে দেওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "28:81": {
     "sections": [
       {
